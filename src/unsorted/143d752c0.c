@@ -10,8 +10,7 @@ int8_t sub_143d752c0(void)
     uint16_t v2;
 
     v1 = *(ptr_u *)&g_1493f35d8;
-    v2 = v1->f0x3a50_16;
-    v1->f0x3a50_16 = v2 - 1;
+    v2 = atomic_add16((uint64_t)&v1->f0x3a50_16, 0xffff);
     if (v2 == 1) {
         sub_1402b5780(v1, v1->f0x38dc_32, 0);
     }

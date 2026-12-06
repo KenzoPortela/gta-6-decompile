@@ -57,5 +57,5 @@ void sub_1420739b0(struct s_1420739b0_0 *a1)
     v9 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v8 << 3));
     v10 = (uint32_t)(((uint64_t)a1 - v9->f0x0_64) / v9->f0x8_32) & 0x1ffff;
     *(uint32_u *)(v3 + (v7 << 2)) = (((uint32_t)v8 & 0x1f) << 17) | v10 | ((*(uint32_u *)(v9->f0x28_64 + ((uint64_t)v10 << 2)) << 5) & 0xffc00000);
-    sub_144d9dab0(&g_149247ef0); return;
+    sub_144d9dab0(&g_149247ef0, 0, __noarg); return;
 }

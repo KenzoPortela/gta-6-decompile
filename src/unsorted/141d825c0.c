@@ -23,7 +23,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145d0e230.h"
 
-uint64_t sub_141d825c0(struct s_141d825c0_0 *a1, void *a2, uint8_t a3, uint64_t a4, uint8_t a5, uint8_t a6)
+void sub_141d825c0(struct s_141d825c0_0 *a1, void *a2, uint8_t a3, uint64_t a4, uint8_t a5, uint8_t a6)
 {
     uint128_t v1;
     uint8_t v2, v5;
@@ -111,9 +111,9 @@ uint64_t sub_141d825c0(struct s_141d825c0_0 *a1, void *a2, uint8_t a3, uint64_t 
         if ((v8 >> 9) & 1) {
             v7->f0x10_32 = v8 & 0xfffffdff;
             if ((v7->f0x28_64 | v7->f0x18_64) != 0) {
-                v7 = (struct s_141d825c0_34 *)((fn_t)v7->f0x30_64)((void *)v7 + 24, 9);
+                ((fn_t)v7->f0x30_64)((void *)v7 + 24, 9);
             }
         }
     }
-    return (uint64_t)v7;
+    return;
 }

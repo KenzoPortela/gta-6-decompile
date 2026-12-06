@@ -19,13 +19,16 @@ int8_t sub_14011c7c0(struct s_14011c7c0_0 *a1, void *a2)
         return 0;
     }
     v2 = v1->f0xfa_8;
-    if (v2 > 14 || !(((uint32_t)0x718d >> ((uint32_t)v2 & 0x1f)) & 1)) {
+    if (v2 > 14) {
+        return 0;
+    }
+    if (!(((uint32_t)0x718d >> ((uint32_t)v2 & 0x1f)) & 1)) {
         return 0;
     }
     if (v2 > 11) {
         return 0;
     }
-    v3 = sub_144eb3780(v1->f0x9c_32);
+    v3 = ((uint64_t (*)(FD_ANYARGS))sub_144eb3780)(v1->f0x9c_32, 141);
     if (v3 != 0) {
         v4 = sub_1450e1d80(v3 + 64, a1);
         if ((uint8_t)sub_145305050(v1, (uint32_t)v4) != 0) {

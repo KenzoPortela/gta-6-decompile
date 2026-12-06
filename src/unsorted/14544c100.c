@@ -8,13 +8,13 @@
 
 uint64_t sub_14544c100(void *a1, uint32_t a2, uint8_t a3)
 {
-    uint32_t v1, v3, v5, v6, v8, v12, v14, v16, v17, v18, v19, v21;
+    uint32_t v1, v3, v5, v6, v8, v12, v14, v17, v18, v19, v20, v22;
     struct s_14544c100_32 *v2;
     void *v4, *v9, *v11;
-    uint64_t v7, v15;
+    uint64_t v7, v15, v16;
     bool v10;
     struct s_14544c100_33 *v13;
-    struct s_14544c100_34 *v20;
+    struct s_14544c100_34 *v21;
 
     if ((uint16_t)a2 == 0) {
         return 0;
@@ -56,28 +56,29 @@ uint64_t sub_14544c100(void *a1, uint32_t a2, uint8_t a3)
     if ((((uint16_t)a2 == 1) | (*(uint32_u *)(v9 + 368) != 5)) != 0) {
         return (uint64_t)v9;
     }
-    v15 = 1;
+    v15 = (uint16_t)((uint16_t)a2 > 2 ? a2 : 2);
+    v16 = 1;
     for (;;) {
-        v16 = *(uint32_u *)(a1 + (v15 << 2));
-        if (v16 != 0x1ffff) {
-            v17 = v16 & 0x1ffff;
-            v18 = *(uint32_u *)(v4 + ((uint64_t)v17 << 2));
-            if ((v16 ^ v18) <= 0x1ffff && (v18 & v6) == v6) {
-                v11 = (void *)(v7 + v17 * v8);
+        v17 = *(uint32_u *)(a1 + (v16 << 2));
+        if (v17 != 0x1ffff) {
+            v18 = v17 & 0x1ffff;
+            v19 = *(uint32_u *)(v4 + ((uint64_t)v18 << 2));
+            if ((v17 ^ v19) <= 0x1ffff && (v19 & v6) == v6) {
+                v11 = (void *)(v7 + v18 * v8);
                 if ((*(uint8_t *)(v11 + 252) & 0x40) != 0) {
-                    v19 = *(uint32_u *)(v11 + 348);
-                    if (v19 != 0x1ffff) {
-                        v20 = *(ptr_u *)&g_14abbe2e8;
-                        v21 = *(uint32_u *)(v20->f0x28_64 + ((uint64_t)(v19 & 0x1ffff) << 2));
-                        if ((~v21 & v20->f0x30_32) == 0 && (v21 & 0x7fe0000) == (v19 & 0xfffe0000) && v20->f0x0_64 != 0) {
+                    v20 = *(uint32_u *)(v11 + 348);
+                    if (v20 != 0x1ffff) {
+                        v21 = *(ptr_u *)&g_14abbe2e8;
+                        v22 = *(uint32_u *)(v21->f0x28_64 + ((uint64_t)(v20 & 0x1ffff) << 2));
+                        if ((~v22 & v21->f0x30_32) == 0 && (v22 & 0x7fe0000) == (v20 & 0xfffe0000) && v21->f0x0_64 != 0) {
                             return (uint64_t)v11;
                         }
                     }
                 }
             }
         }
-        v15 = v15 + 1;
-        if ((uint16_t)((uint16_t)a2 > 2 ? a2 : 2) == v15) {
+        v16 = v16 + 1;
+        if (v15 == v16) {
             return (uint64_t)v9;
         }
     }

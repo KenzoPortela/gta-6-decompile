@@ -20,7 +20,7 @@ void sub_141b5d4b0(void *a1)
         v3 = *(ptr_u *)v1;
         if (v3 == NULL) goto continue_b2;
         local_28 = *(uint128_t *)(v3 + 96);
-        if ((uint8_t)VCALL(a1, 22)(a1, &local_28)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 22))(a1, &local_28)   != 0) {
             sub_140f033a0((uint32_t)v2);
         }
     continue_b2:

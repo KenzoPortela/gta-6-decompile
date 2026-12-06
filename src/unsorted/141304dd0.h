@@ -69,10 +69,9 @@ struct s_140369a80_0;
 extern uint8_t g_14855f472[];
 extern uint16_t g_14855f474;
 extern uint8_t g_14855f476[];
-extern uint8_t g_1497e0060[];
 
-void sub_141304dd0(struct s_141304de0_0 *a1);
-void sub_141304de0(struct s_141304de0_0 *a1);
+int8_t sub_141304dd0(struct s_141304de0_0 *a1);
+int8_t sub_141304de0(struct s_141304de0_0 *a1);
 
 #ifdef __cplusplus
 }

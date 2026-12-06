@@ -47,8 +47,10 @@ uint64_t sub_14556a170(uint64_t a1)
                 if (v6 != NULL) {
                     v7 = v6->f0x10_32;
                     if ((uint8_t)sub_144def740(v7, 64) != 0) {
-                        if ((uint8_t)sub_144def740(v7, 8) == 0 && (v5->f0xe8_8 & 2) == 0) {
-                            return (uint64_t)v5;
+                        if ((uint8_t)sub_144def740(v7, 8) == 0) {
+                            if ((v5->f0xe8_8 & 2) == 0) {
+                                return (uint64_t)v5;
+                            }
                         }
                     }
                 }
@@ -64,8 +66,10 @@ uint64_t sub_14556a170(uint64_t a1)
                 if (v9 != NULL) {
                     v10 = v9->f0x10_32;
                     if ((uint8_t)sub_144def740(v10, 64) != 0) {
-                        if ((uint8_t)sub_144def740(v10, 8) == 0 && (v5->f0xe8_8 & 2) == 0) {
-                            return (uint64_t)v5;
+                        if ((uint8_t)sub_144def740(v10, 8) == 0) {
+                            if ((v5->f0xe8_8 & 2) == 0) {
+                                return (uint64_t)v5;
+                            }
                         }
                     }
                 }
@@ -75,7 +79,7 @@ uint64_t sub_14556a170(uint64_t a1)
     v11 = (struct s_144f02e30_0 *)sub_144f02de0(v2);
     if (v11 != NULL) {
         v12 = (struct s_14556a170_40 *)sub_144f02e30(v11, 0);
-        if (v12 != NULL) goto L_b14;
+        if (v12 != NULL) goto L_b15;
     }
     v13 = (struct s_14556a170_36 *)sub_144f03110(v2);
     if (v13 == NULL) {
@@ -88,7 +92,10 @@ uint64_t sub_14556a170(uint64_t a1)
     v15 = *(ptr_u *)&g_14abb6918;
     v16 = v14 & 0x1ffff;
     v17 = *(uint32_u *)(v15->f0x28_64 + ((uint64_t)v16 << 2));
-    if ((~v17 & v15->f0x30_32) != 0 || (v17 & 0x7fe0000) != (v14 & 0xfffe0000)) {
+    if ((~v17 & v15->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v17 & 0x7fe0000) != (v14 & 0xfffe0000)) {
         return 0;
     }
     v18 = (void *)v15->f0x0_64;
@@ -104,7 +111,7 @@ uint64_t sub_14556a170(uint64_t a1)
     if (v12 == NULL) {
         return 0;
     }
-L_b14:
+L_b15:
     v5 = (struct s_14556a170_38 *)sub_144f3a220(v12->f0xe80_32);
     if (v5 == NULL || (void *)v5 == v1) {
         return 0;

@@ -8,7 +8,7 @@
 #include "unsorted/1455b1eb0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_145ddd4e0(void)
+uint64_t sub_145ddd4e0(void)
 {
     *(uint32_u *)&g_149975270 = 0xfffffff;
     atexit(sub_143f588a0);
@@ -21,5 +21,5 @@ void sub_145ddd4e0(void)
     *(v256_u *)&g_149975318 = v256(0, 0, 0, 0);
     *(v256_u *)&g_149975338 = v256(0, 0, 0, 0);
     *(v256_u *)&g_149975358 = v256(0, 0, 0, 0);
-    return;
+    return (uint64_t)sub_1455b1eb0;
 }

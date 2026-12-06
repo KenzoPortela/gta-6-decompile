@@ -1,7 +1,6 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145bac530.h"
-#include "unsorted/140003340.h"
 #include "unsorted/140003fc0.h"
 #include "unsorted/14020ab20.h"
 #include "unsorted/141db5280.h"
@@ -11,25 +10,26 @@
 
 struct s_145bac590_0 *sub_145bac530(void)
 {
-    uint32_t v1;
+    uint32_t v1, v3;
     uint64_t v2;
-    void *v3;
-    struct s_145bac590_0 *v4;
+    void *v4;
+    struct s_145bac590_0 *v5;
 
     v1 = *(uint32_u *)&g_147b98dec;
     if (v1 != *(uint32_u *)&g_147b98de8) {
         v2 = v1;
     } else {
-        sub_145bac5b0((v1 > 1 ? v1 >> 1 : 1) + v1);
+        v3 = v1 >> 1;
+        sub_145bac5b0((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = *(uint32_u *)&g_147b98dec;
     }
-    v3 = *(ptr_u *)&g_147b98df0;
+    v4 = *(ptr_u *)&g_147b98df0;
     *(uint32_u *)&g_147b98dec = v2 + 1;
-    v4 = v3 + (uint64_t)(uint32_t)v2 * 40;
-    if (v3 != NULL) {
-        sub_145bac590(v4);
+    v5 = v4 + (uint64_t)(uint32_t)v2 * 40;
+    if (v4 != NULL) {
+        sub_145bac590(v5);
     }
-    return v4;
+    return v5;
 }
 
 struct s_145bac590_0 *sub_145bac590(struct s_145bac590_0 *a1)

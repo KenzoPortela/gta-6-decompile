@@ -32,13 +32,13 @@ int32_t class_1464f2ed0::vf11(uint64_t a2, struct s_143709250_2 *a3)
     if (v3 == 0x1ffff) {
         return 0;
     }
-    v4 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe8c8));
+    v4 = *(ptr_u *)&g_14abbe8c8;
     v5 = v3 & 0x1ffff;
     v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
     if ((~v6 & v4->f0x30_32) == 0 && (v6 & 0x7fe0000) == (v3 & 0xfffe0000)) {
         v7 = (void *)v4->f0x0_64;
         if (v7 != NULL) {
-            return (uint32_t)(this->f0x20_32 == *(uint8_t *)(((char *)(v7)) + v5 * v4->f0x8_32 + 250));
+            return (uint32_t)(this->f0x20_32 == *(uint8_t *)(v7 + v5 * v4->f0x8_32 + 250));
         }
     }
     return 0;

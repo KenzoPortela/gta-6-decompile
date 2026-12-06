@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_145945560_1 s_140014c20_0
 #define s_145945560_32 s_14003d350_38
-#define s_145945560_33 s_1400044d0_32
+#define s_145945560_33 s_1400044d0_16
 
 struct s_145945560_0 {
     union {
@@ -26,7 +26,7 @@ _Static_assert(sizeof(struct s_145945560_0) == 96, "");
 struct s_145945560_0;
 struct s_140014c20_0;
 
-uint64_t sub_145945560(struct s_145945560_0 *a1, struct s_145945560_1 *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint8_t a10, uint8_t a11, uint8_t a12);
+void sub_145945560(struct s_145945560_0 *a1, struct s_145945560_1 *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint8_t a10, uint8_t a11, uint8_t a12);
 
 #ifdef __cplusplus
 }

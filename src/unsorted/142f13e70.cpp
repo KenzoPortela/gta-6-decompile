@@ -8,7 +8,7 @@ struct class_14639b610 *class_14639b610::ctor_2(void *a2)
 {
     uint64_t v1;
 
-    this->vt = ((struct class_14639b610_vtbl *)((void *)&g_14639b610));
+    this->vt = (void *)&g_14639b610;
     if (a2 == NULL) {
         v1 = 0;
     } else {

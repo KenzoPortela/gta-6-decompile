@@ -6,13 +6,13 @@
 
 struct class_1463fa358 *class_1463fa358::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_1463fa358_vtbl *)((void *)&g_1463fa358));
-    sub_144fefc30(((char *)((void *)this)) + 44);
-    sub_144fefc30(((char *)((void *)this)) + 40);
-    sub_144fefc30(((char *)((void *)this)) + 36);
-    sub_144fefc30(((char *)((void *)this)) + 32);
+    this->vt = (void *)&g_1463fa358;
+    sub_144fefc30((void *)this + 44);
+    sub_144fefc30((void *)this + 40);
+    sub_144fefc30((void *)this + 36);
+    sub_144fefc30((void *)this + 32);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 56);
     }
     return this;
 }

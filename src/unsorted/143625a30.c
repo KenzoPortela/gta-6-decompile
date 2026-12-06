@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143625a30.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140034db0.h"
 #include "unsorted/140066af0.h"
 #include "unsorted/1401ff730.h"
@@ -46,11 +46,10 @@ void sub_143625a30(struct s_143625a30_0 *a1, struct s_143625a30_1 *a2)
             v6 = v3;
         }
         sub_1402f0770(v4, v5, v6);
-        v7 = v3->f0x30_32;
-        v3->f0x30_32 = v7 - 1;
+        v7 = atomic_add32((uint64_t)&v3->f0x30_32, 0xffffffff);
         if (v7 == 1) {
             sub_144e3f350(v3);
-            sub_144d9c130(v3);
+            sub_144d9c130(v3, 64);
         }
     }
     if (a1->f0x19_8 != 1) {
@@ -69,11 +68,10 @@ void sub_143625a30(struct s_143625a30_0 *a1, struct s_143625a30_1 *a2)
         v11 = v8;
     }
     sub_1402f0770(v9, v10, v11);
-    v12 = v8->f0x30_32;
-    v8->f0x30_32 = v12 - 1;
+    v12 = atomic_add32((uint64_t)&v8->f0x30_32, 0xffffffff);
     if (v12 == 1) {
         sub_144e3f350(v8);
-        sub_144d9c130(v8); return;
+        sub_144d9c130(v8, 64); return;
     }
     return;
 }

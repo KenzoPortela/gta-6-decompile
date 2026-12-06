@@ -10,10 +10,10 @@
 void *sub_140466ff0(uint32_t a1, int32_t a2, uint32_t a3, void *a4)
 {
     struct s_140466ff0_32 *v1;
-    uint64_t v2, v6;
+    uint64_t v2, v7;
     uint16_t v3;
-    float v4, v7;
-    void *v5;
+    float v4, v5, v8;
+    void *v6;
     uint8_t local_68[32];
     uint8_t local_48[32];
 
@@ -30,19 +30,20 @@ void *sub_140466ff0(uint32_t a1, int32_t a2, uint32_t a3, void *a4)
     if (v3 == 0) {
         return NULL;
     }
-    v4 = 0.0f;
-    v5 = (void *)v1->f0x0_64;
-    v6 = 0;
+    v4 = (float)(int32_t)v2 * 0.00027777778f;
+    v5 = 0.0f;
+    v6 = (void *)v1->f0x0_64;
+    v7 = 0;
     for (;;) {
-        v7 = v4 + *(float_u *)(v5 + 44);
-        if (v7 > (float)(int32_t)v2 * 0.00027777778f) break;
-        v6 = v6 + 1;
-        if (v3 == v6) {
+        v8 = v5 + *(float_u *)(v6 + 44);
+        v5 = v8;
+        if (v8 > v4) break;
+        v7 = v7 + 1;
+        if (v3 == v7) {
             return NULL;
         }
-        v4 = v7;
-        v5 = v5 + 48;
+        v6 = v6 + 48;
     }
-    *(uint32_u *)a4 = v6;
-    return v5;
+    *(uint32_u *)a4 = v7;
+    return v6;
 }

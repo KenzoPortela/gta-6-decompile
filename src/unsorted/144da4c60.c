@@ -70,7 +70,8 @@ void class_14667aad0__vf2(struct class_14667aad0 *self, struct s_144da5670_0 *a2
     struct s_144da4db0_0 *v2;
     struct s_144da4d50_33 *v3;
     uint64_t v4, v5;
-    uint8_t local_18[16];
+    uint64_t local_18;
+    uint64_t local_10;
 
     if (*(uint8_t *)a4 != 0) {
         return;
@@ -84,9 +85,9 @@ void class_14667aad0__vf2(struct class_14667aad0 *self, struct s_144da5670_0 *a2
     } else {
         v5 = v3->f0x40_64;
     }
-    *(uint64_u *)local_18 = v5;
-    *(uint64_u *)&local_18[8] = v4;
-    sub_144da5670(a2, v2, a3, local_18);
+    local_18 = v5;
+    local_10 = v4;
+    sub_144da5670(a2, v2, a3);
     sub_144da4db0(v2);
     return;
 }

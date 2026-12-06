@@ -21,14 +21,14 @@ int32_t class_1466ca4b0::vf28()
     struct s_142137470_34 *v4;
     struct s_142137470_35 *v5;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = *(uint32_u *)(this->f0x10_64 + 156);
     if ((uint8_t)sub_144e72530(v1) == 0) {
         v2 = 1;
         sub_144ecf9b0();
         return v2;
     }
-    if ((uint8_t)sub_145311e80(((struct s_1401013c0_1 *)(((char *)((void *)this)) + 304))) == 0) {
+    if ((uint8_t)sub_145311e80((void *)this + 304) == 0) {
         v2 = 1;
         sub_144ecf9b0();
         return v2;
@@ -54,7 +54,7 @@ int32_t class_1466ca4b0::vf28()
         if (v5 == NULL) {
             v2 = 0;
         } else {
-            v5->f0x62_8 = 1;
+            (void)(atomic_xchg8((uint64_t)&v5->f0x62_8, 1));
             v2 = 0;
         }
     }

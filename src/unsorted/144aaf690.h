@@ -5,16 +5,16 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_144aaf690_33 s_140531b60_38
 #define s_144ab0f00_33 s_140531b60_38
-#define s_144aaf920_35 s_14079a8e0_32
-#define s_144aafc20_36 s_14079a8e0_32
-#define s_144aaff30_33 s_14079a8e0_32
-#define s_144ab00a0_43 s_14079a8e0_32
-#define s_144ab04a0_34 s_14079a8e0_32
-#define s_144ab0620_33 s_14079a8e0_32
-#define s_144ab0790_33 s_14079a8e0_32
+#define s_144aaf920_35 s_1406b19e0_16
+#define s_144aafc20_36 s_1406b19e0_16
+#define s_144aaff30_33 s_1406b19e0_16
+#define s_144ab00a0_43 s_1406b19e0_16
+#define s_144ab04a0_34 s_1406b19e0_16
+#define s_144ab0620_33 s_1406b19e0_16
+#define s_144ab0790_33 s_1406b19e0_16
 #define s_144aaf690_32 s_140049890_33
 #define s_144aaf690_34 s_14014bac0_33
-#define s_144aaf690_35 s_140003ab0_36
+#define s_144aaf690_35 s_140001140_32
 #define s_144aaf800_0 s_1400f8e20_33
 #define s_144aaf800_32 s_140049890_33
 #define s_144aaf800_33 s_1404a1f50_33
@@ -94,7 +94,7 @@ void sub_144aaf920(uint64_t a1, void *a2);
 void sub_144aafc20(uint64_t a1, uint64_t a2);
 void sub_144aaff30(struct s_144aaff30_0 *a1, void *a2);
 int32_t sub_144ab00a0(struct s_144ab00a0_0 *a1, uint64_t a2);
-uint64_t sub_144ab04a0(struct s_144ab04a0_0 *a1, void *a2);
+void sub_144ab04a0(struct s_144ab04a0_0 *a1, void *a2);
 void sub_144ab0620(struct s_144ab0620_0 *a1, uint32_t a2, void *a3);
 void sub_144ab0790(struct s_144ab0790_0 *a1, uint32_t a2, struct s_144ab0790_2 *a3, void *a4);
 int32_t sub_144ab0a20(uint32_t a1, uint64_t a2);

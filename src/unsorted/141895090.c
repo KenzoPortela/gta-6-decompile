@@ -91,7 +91,7 @@ uint64_t sub_1418950b0(struct s_1418950b0_0 *a1, uint32_t a2, struct s_140b62870
         if ((uint64_t)v16 + 24 != (uint64_t)v18 && v18 != NULL) {
             sub_144d9c130(v18);
         }
-        sub_144d9c130(v16);
+        sub_144d9c130(v16, 64);
         a1->f0x1a20_32 = a1->f0x1a20_32 - 1;
         break;
     continue_141895111:

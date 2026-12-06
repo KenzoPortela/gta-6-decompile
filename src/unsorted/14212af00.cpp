@@ -6,5 +6,5 @@
 
 void class_146698980::vf4()
 {
-    sub_140f9db30(((struct s_140034e90_1 *)(this->f0x120_64))); return;
+    sub_140f9db30(this->f0x120_64); return;
 }

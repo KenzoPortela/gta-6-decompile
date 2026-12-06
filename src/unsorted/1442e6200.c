@@ -47,7 +47,7 @@ int32_t sub_1442e6270(struct s_1442e6270_0 *a1, uint128_t a2)
     uint8_t v3, v11;
     float v4;
     uint64_t v5, v10, v13;
-    uint32_t v6, v12;
+    uint32_t v6, v12, v14;
     struct s_1442e6270_34 *v7;
     uint128_t v8, v9;
     uint32_t local_6c;
@@ -91,7 +91,7 @@ int32_t sub_1442e6270(struct s_1442e6270_0 *a1, uint128_t a2)
             if ((uint8_t)sub_144dd12a0(v11, *(uint32_u *)(v10 + 156), &local_6c) != 0) {
                 v12 = local_6c;
                 v13 = *(uint64_u *)(*(uint64_u *)(g_14a951468 + ((uint64_t)v11 << 3)) + 16) + ((uint64_t)(v12 >> 5) << 2);
-                *(uint32_u *)v13 = *(uint32_u *)v13 | ((uint32_t)1 << ((uint8_t)v12 & 0x1f));
+                v14 = atomic_or32(v13, (uint32_t)1 << ((uint8_t)v12 & 0x1f));
             }
         }
     }

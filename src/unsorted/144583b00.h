@@ -51,7 +51,7 @@ void sub_144583b00(struct s_144583b00_0 *a1);
 void sub_144583b60(struct s_144583b60_0 *a1, void *a2, uint64_t a3);
 void sub_144583bd0(struct s_144583bd0_0 *a1, void *a2);
 uint64_t sub_144583c10(struct s_144583c10_0 *a1, struct s_14503e5b0_0 *a2);
-void sub_144583ca0(struct s_144583ca0_0 *a1);
+uint64_t sub_144583ca0(struct s_144583ca0_0 *a1);
 void sub_144583cb0(struct s_144583cb0_0 *a1, struct s_14503e5b0_0 *a2);
 void sub_144583cf0(struct s_144583cf0_0 *a1, void *a2);
 uint64_t class_146631be0__vf18(void);

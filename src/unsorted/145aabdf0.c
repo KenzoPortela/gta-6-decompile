@@ -22,7 +22,7 @@
 #include "unsorted/1451a6750.h"
 #include "unsorted/145244d50.h"
 
-void sub_145aabdf0(void)
+int32_t sub_145aabdf0(void)
 {
     if (*(uint32_u *)(*(uint64_u *)&g_149c3b740 + 8) != 3) {
         sub_1403a9100();
@@ -30,7 +30,7 @@ void sub_145aabdf0(void)
     sub_145aabe90();
     sub_145aabe20();
     sub_145aabef0();
-    sub_145aabe50(); return;
+    return sub_145aabe50();
 }
 
 void sub_145aabe20(void)
@@ -55,18 +55,15 @@ int32_t sub_145aabe50(void)
     return 0;
 }
 
-int32_t sub_145aabe90(void)
+void sub_145aabe90(void)
 {
-    uint32_t v1;
-
     *(uint32_u *)&g_14aaf6ddc = 0;
     *(uint32_u *)&g_14aafadec = 0;
     *(uint32_u *)&g_14aaf6bd4 = 0;
     *(uint32_u *)&g_14aaf8de4 = 0;
     *(uint32_u *)&g_14aafeef4 = 0;
-    v1 = *(uint32_u *)&g_14aaf6bd4;
-    *(uint32_u *)&g_14aaf6bd4 = 0;
-    return v1;
+    (void)(atomic_xchg32((uint64_t)&g_14aaf6bd4, 0));
+    return;
 }
 
 void sub_145aabef0(void)

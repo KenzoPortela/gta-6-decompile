@@ -3,7 +3,9 @@
 #include "unsorted/1459ae4f0.h"
 #include "unsorted/141ca3460.h"
 
-void sub_1459ae4f0(uint64_t a1)
+void sub_1459ae4f0(void)
 {
-    sub_141ca3460(a1); return;
+    uint64_t rcx;
+
+    sub_141ca3460(rcx); return;
 }

@@ -69,7 +69,7 @@ L_b9:
     v8 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5024;
     a1->f0x18_64 = v8;
     v9 = *(uint16_u *)v8;
-    *(uint16_u *)v8 = v9 + 1;
+    *(uint16_u *)v8 = (uint32_t)v9 + 1;
     if (v9 != 0) {
         return;
     }
@@ -100,18 +100,16 @@ L_b9:
     for (;;) {
     continue_b25:
         if ((v15 & 0x1ff0000) == 0) {
-            v16 = *(uint32_u *)&g_14aad4568;
+            v16 = atomic_cas32((uint64_t)&g_14aad4568, v15, v15 + 1);
             v17 = v15 == v16;
-            *(uint32_u *)&g_14aad4568 = v17 ? v15 + 1 : v16;
             if (v17) {
                 return;
             }
             v15 = v17 ? (uint64_t)v15 : (uint64_t)v16;
         } else {
             v18 = v15;
-            v19 = *(uint32_u *)&g_14aad4568;
+            v19 = atomic_cas32((uint64_t)&g_14aad4568, v15, v15 + 256);
             v20 = v15 == v19;
-            *(uint32_u *)&g_14aad4568 = v20 ? v15 + 256 : v19;
             if (v15 != v19) {
                 v15 = v20 ? v18 : (uint64_t)v19;
                 continue;
@@ -124,9 +122,8 @@ L_b9:
                     pause();
                     v21 = *(uint64_u *)&g_14aad4570;
                 } else {
-                    v24 = *(uint64_u *)&g_14aad4570;
+                    v24 = atomic_cas64((uint64_t)&g_14aad4570, (uint64_t)v21, (uint64_t)(v21 + -4294967296));
                     v25 = v21 == v24;
-                    *(uint64_u *)&g_14aad4570 = v25 ? v21 + -4294967296 : v24;
                     v26 = v25 ? v21 : v24;
                     if (v21 == v26) {
                         v15 = v18;
@@ -145,9 +142,8 @@ L_b9:
                         goto continue_b25;
                     }
                 }
-                v28 = *(uint64_u *)&g_14aad4570;
+                v28 = atomic_cas64((uint64_t)&g_14aad4570, (uint64_t)v27, (uint64_t)(v27 + -4294967296));
                 v29 = v27 == v28;
-                *(uint64_u *)&g_14aad4570 = v29 ? v27 + -4294967296 : v28;
                 v27 = v29 ? v27 : v28;
             } while (local_30 != (uint64_t)v27);
             v15 = v18;

@@ -4,7 +4,7 @@
 #include "unsorted/14040df00.h"
 #include "unsorted/1416a2f10.h"
 
-void class_1465368d0::vf22()
+uint64_t class_1465368d0::vf22()
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23;
@@ -12,7 +12,7 @@ void class_1465368d0::vf22()
     uint128_t local_98;
     uint8_t local_88[48];
 
-    v1 = v_shuffle32x4(0, *(uint128_u *)(((char *)((void *)this)) + 32), 4, 5, 6, 3);
+    v1 = v_shuffle32x4(0, *(uint128_u *)((void *)this + 32), 4, 5, 6, 3);
     v2 = v_fmul32x4(v1, u128(0x3f22f9833f22f983, 0x3f22f9833f22f983));
     v3 = (v2 & u128(0x8000000080000000, 0x8000000080000000)) | u128(0x3f0000003f000000, 0x3f0000003f000000);
     v4 = v_ftosi_rtz32x4(v_fadd32x4(v2, v3));
@@ -37,9 +37,8 @@ void class_1465368d0::vf22()
     *(uint128_t *)local_88 = v_fmul32x4(v16, v_shuffle32x4(v14, v15, 1, 1, 5, 4));
     *(uint128_t *)&local_88[16] = v_fmuladd32x4(v17, v21, v_fmul32x4(v22, v19));
     *(uint128_t *)&local_88[32] = v_fmuladd32x4(v_fneg32x4(v19), v17, v_fmul32x4(v22, v21));
-    v23 = *(uint128_t *)(((char *)((void *)this)) + 48);
+    v23 = *(uint128_t *)((void *)this + 48);
     local_98 = v_fadd32x4(v23, v23);
-    local_a8 = *(uint128_t *)(((char *)((void *)this)) + 16);
-    sub_1416a2f10(&local_a8, local_88, &local_98);
-    return;
+    local_a8 = *(uint128_t *)((void *)this + 16);
+    return sub_1416a2f10(&local_a8, local_88, &local_98);
 }

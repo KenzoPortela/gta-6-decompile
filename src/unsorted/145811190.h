@@ -19,7 +19,7 @@ extern const uint8_t g_1465b5d20[];
 int32_t sub_145811a90(uint8_t a1);
 void *sub_145811ab0(struct s_145811ab0_0 *a1, void *a2);
 void sub_145811ae0(uint32_t a1, void *a2);
-void *sub_145811af0(uint32_t a1, void *a2, uint32_t a3);
+void sub_145811af0(uint32_t a1, void *a2, uint32_t a3);
 void *sub_145811b70(void);
 
 #ifdef __cplusplus

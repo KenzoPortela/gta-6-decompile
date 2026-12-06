@@ -82,7 +82,11 @@ int32_t sub_145bab2a0(struct s_145bab2a0_0 *a1, uint8_t a2, uint64_t a3)
     }
     v9 = sub_14108d2a0(a3);
     v10 = *(ptr_u *)*(uint64_u *)(v8->f0x20_64 + 248);
-    if ((uint32_t)v9 == (uint32_t)(int16_t)v10->f0xac_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0xaa_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0xa8_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0xa6_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x22_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x20_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x1e_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x1c_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x18_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x14_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x12_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x10_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0xe_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0xa_16) {
+    if ((uint32_t)v9 == (uint32_t)(int16_t)v10->f0xac_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0xaa_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0xa8_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0xa6_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x22_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x20_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x1e_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x1c_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x18_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x14_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x12_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0x10_16) {
+        v1 = 0;
+        return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
+    }
+    if ((uint32_t)v9 == (uint32_t)(int16_t)v10->f0xe_16 || (uint32_t)v9 == (uint32_t)(int16_t)v10->f0xa_16) {
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }

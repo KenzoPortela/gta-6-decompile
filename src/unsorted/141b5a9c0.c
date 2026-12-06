@@ -68,15 +68,15 @@ void sub_141b5a9c0(void *a1, struct s_141b5a9c0_1 *a2, uint8_t a3)
                     while ((uint64_t)v4 != v5) {
                         v6 = *(uint32_u *)v4;
                         v7 = (uint64_t)v6 & 0x1ffff;
-                        if (v7 == 0x1ffff) goto continue_141b5ab76;
+                        if (v7 == 0x1ffff) goto continue_b14;
                         v8 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3));
-                        if (v8 == NULL) goto continue_141b5ab76;
+                        if (v8 == NULL) goto continue_b14;
                         v9 = *(uint32_u *)(v8->f0x28_64 + (v7 << 2));
-                        if (((v9 >> 17) & 0x3ff) != v6 >> 22) goto continue_141b5ab76;
+                        if (((v9 >> 17) & 0x3ff) != v6 >> 22) goto continue_b14;
                         v10 = v8->f0x30_32;
-                        if ((v9 & v10) != v10) goto continue_141b5ab76;
+                        if ((v9 & v10) != v10) goto continue_b14;
                         v11 = (void *)v8->f0x0_64;
-                        if (v11 == NULL) goto continue_141b5ab76;
+                        if (v11 == NULL) goto continue_b14;
                         v12 = v11 + (uint32_t)v7 * v8->f0x8_32;
                         for (;;) {
                             v13 = sub_145234970(v12, 0, 0);
@@ -172,13 +172,15 @@ void sub_141b5a9c0(void *a1, struct s_141b5a9c0_1 *a2, uint8_t a3)
                                 v62 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v60 >> 17) & 0x1f) << 3));
                                 if (v62 == NULL) continue;
                                 v63 = *(uint32_u *)(v62->f0x28_64 + (v61 << 2));
-                                if (((v63 >> 17) & 0x3ff) != v60 >> 22 || (v64 = v62->f0x30_32, (v63 & v64) != v64)) continue;
+                                if (((v63 >> 17) & 0x3ff) != v60 >> 22) continue;
+                                v64 = v62->f0x30_32;
+                                if ((v63 & v64) != v64) continue;
                                 v65 = (void *)v62->f0x0_64;
                                 if (v65 != NULL) break;
                             }
                             v12 = v65 + (uint32_t)v61 * v62->f0x8_32;
                         }
-                    continue_141b5ab76:
+                    continue_b14:
                         v4 = v4 + 4;
                     }
                 }

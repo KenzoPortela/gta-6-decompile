@@ -13,11 +13,11 @@ int32_t class_1466fe7f0::vf14()
     struct s_140243830_0 *v2;
     uint64_t local_20;
 
-    v1 = ((char *)((void *)this)) + 80;
-    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v1)), 2) == 0) {
+    v1 = (void *)this + 80;
+    if ((uint8_t)sub_14503fa60(v1, 2) == 0) {
         v2 = NULL;
     } else {
-        sub_145100600(((struct s_1403805c0_0 *)(v1)), &local_20);
+        sub_145100600(v1, &local_20);
         v2 = (struct s_140243830_0 *)local_20;
     }
     sub_1402422a0(this, v2);

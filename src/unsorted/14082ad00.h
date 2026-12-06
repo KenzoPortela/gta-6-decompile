@@ -21,7 +21,7 @@ struct s_14001b020_1;
 struct s_14001b020_1;
 
 void sub_14082ad00(struct s_14082ad00_0 *a1, struct s_14082ad00_1 *a2);
-int16_t sub_14082ad60(uint64_t a1, uint16_t a2, struct s_14082ad60_2 *a3);
+void sub_14082ad60(uint64_t a1, uint16_t a2, struct s_14082ad60_2 *a3);
 
 #ifdef __cplusplus
 }

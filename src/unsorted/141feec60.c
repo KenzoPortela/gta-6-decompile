@@ -14,6 +14,7 @@ int8_t sub_141feec60(uint32_t a1, uint32_t a2)
     struct s_141feec60_32 *v1;
     uint32_t v2, v4;
     uint64_t v3, v5;
+    uint8_t v6;
     uint32_t local_1c;
 
     if ((uint8_t)sub_144db7b40(a1) == 0) {
@@ -30,8 +31,9 @@ int8_t sub_141feec60(uint32_t a1, uint32_t a2)
         v4 = (uint32_t)sub_144dc06d0(v2, (uint32_t)v3);
         if (v4 <= 0x240c83ff) {
             v5 = sub_1404cb5d0(a1);
+            v6 = 1;
             if ((int32_t)v4 < (int32_t)v5) {
-                return 1;
+                return v6;
             }
         }
     }

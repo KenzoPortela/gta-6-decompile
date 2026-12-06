@@ -16,12 +16,12 @@
 #include "unsorted/144edcc50.h"
 #include "unsorted/14501ee50.h"
 
-void class_146415e10::vf143(struct s_1400016d0_33 *a2, uint128_t a3, uint64_t a4, uint64_t a5)
+uint64_t class_146415e10::vf143(struct s_1400016d0_33 *a2, uint128_t a3, uint64_t a4, uint64_t a5)
 {
-    ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf143(a2, a3, a4, a5); return;
+    return ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf143(a2, a3, a4, a5);
 }
 
-void class_1465f5630::vf143(struct s_1400016d0_33 *a2, uint128_t a3, uint32_t a4, uint64_t a5)
+uint64_t class_1465f5630::vf143(struct s_1400016d0_33 *a2, uint128_t a3, uint32_t a4, uint64_t a5)
 {
     uint32_t v1, v12;
     void *v2, *v3;
@@ -41,10 +41,10 @@ void class_1465f5630::vf143(struct s_1400016d0_33 *a2, uint128_t a3, uint32_t a4
     v2 = (void *)a5;
     v3 = (void *)sub_144d9f7c0(v1);
     v4 = (struct s_1457c9c40_32 *)sub_144da10f0(v1);
-    local_198 = *(uint128_t *)(((char *)((void *)a2)) + 112);
+    local_198 = *(uint128_t *)((void *)a2 + 112);
     sub_144dc3790(&local_198, &local_1b8);
     if (v2 == NULL) {
-        v5 = ((struct s_1401645b0_0 *)(*(ptr_u *)(v4->f0x668_64 + 32)));
+        v5 = *(ptr_u *)(v4->f0x668_64 + 32);
         if (v5 != NULL && v5->f0x68_32 != 0) {
             v6 = (struct s_1457c9c40_35 *)v5->f0x20_64;
             if (v6 != NULL && (v6->f0xd0_32 & 0x7ff) == 269) {
@@ -63,11 +63,11 @@ void class_1465f5630::vf143(struct s_1400016d0_33 *a2, uint128_t a3, uint32_t a4
             v9 = 0;
             v10 = f32_max_x86(0.0f, as_f32((uint32_t)v7));
         } else {
-            v10 = f32_max_x86(f32_min_x86(1.5f, as_f32((uint32_t)sub_144e2d5a0(((struct s_140341340_1 *)(((char *)(v3)) + 5264)), a2, local_178, 2, 0))), as_f32((uint32_t)v7));
+            v10 = f32_max_x86(f32_min_x86(1.5f, as_f32((uint32_t)sub_144e2d5a0(v3 + 5264, a2, local_178, 2, 0))), as_f32((uint32_t)v7));
             v11 = (struct s_1457c9c40_36 *)sub_144edcb10(v3);
             v12 = v11->f0x10_32;
             local_1a8 = *(uint128_t *)v11;
-            ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_1a8, v12, 1,   &v9);
+            sub_144edcc50(&local_1a8, v12, 1,   &v9);
         }
         v13 = cosf(v9);
         v14 = as_u128(sinf(v9)) ^ u128(0x8000000080000000, 0x8000000080000000);
@@ -80,6 +80,5 @@ void class_1465f5630::vf143(struct s_1400016d0_33 *a2, uint128_t a3, uint32_t a4
     ((struct class_1466e16d8 *)((struct class_1466e16d8 *)local_178))->ctor_5(a3);
     this->vt->vf134(this, local_178);
     local_188 = local_1b8;
-    this->vt->vf144(this, a2, &local_188, 1);
-    return;
+    return this->vt->vf144(this, a2, &local_188, 1);
 }

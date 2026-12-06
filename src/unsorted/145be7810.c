@@ -60,7 +60,7 @@ void sub_145be7810(void)
     v3 = (struct s_145be7810_36 *)sub_145be7eb0();
     if (v3 != NULL) {
         v4 = (struct s_145be7810_37 *)v3->f0x8_64;
-        if ((uint16_t)(v4->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+        if ((uint16_t)((uint32_t)v4->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             *(uint16_u *)&local_20[4] = v3->f0x16_16;
             *(uint32_u *)local_20 = v3->f0x12_32;
             v2->f0x121a4_8 = 1;
@@ -81,7 +81,7 @@ void sub_145be7810(void)
     }
     v9 = (struct s_145be7810_38 *)sub_141de01b0();
     if (v9 != NULL) {
-        if ((uint16_t)(v9->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+        if ((uint16_t)((uint32_t)v9->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             v2->f0x121a4_8 = 1;
             *(uint32_u *)local_20 = 0xffffffff;
             *(uint16_u *)&local_20[4] = 0xffff;
@@ -103,7 +103,7 @@ void sub_145be7810(void)
     }
     v15 = (struct s_145be7810_40 *)sub_141de01c0();
     if (v15 != NULL) {
-        if ((uint16_t)(v15->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+        if ((uint16_t)((uint32_t)v15->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             v2->f0x121a4_8 = 1;
             *(uint32_u *)local_20 = 0xffffffff;
             *(uint16_u *)&local_20[4] = 0xffff;
@@ -127,7 +127,7 @@ void sub_145be7810(void)
         v21 = (struct s_145be7810_56 *)sub_1426242f0();
         if (v21 != NULL) {
             v22 = (struct s_145be7810_57 *)v21->f0x8_64;
-            if ((uint16_t)(v22->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+            if ((uint16_t)((uint32_t)v22->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
                 *(uint16_u *)&local_20[4] = v21->f0x1c_16;
                 *(uint32_u *)local_20 = v21->f0x18_32;
                 v2->f0x121a4_8 = 1;
@@ -230,7 +230,7 @@ L_b24:
     v46 = *(ptr_u *)(*(uint64_u *)(v45 == NULL ? (uint64_t)&g_14a958670 : (uint64_t)v45 + 8) + 40);
     if (v46 != NULL) {
         v47 = (struct s_145be7810_52 *)v46->f0x8_64;
-        if ((uint16_t)(v47->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+        if ((uint16_t)((uint32_t)v47->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             v48 = *(ptr_u *)v1;
             *(uint16_u *)&local_20[4] = v46->f0x16_16;
             *(uint32_u *)local_20 = v46->f0x12_32;

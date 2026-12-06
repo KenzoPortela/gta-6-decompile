@@ -67,7 +67,7 @@ extern const uint8_t g_14652df68[];
 extern const uint8_t g_146673198[];
 
 uint64_t sub_141d7a880(struct class_14652df90 *a1, uint64_t a2, uint64_t a3);
-uint64_t sub_141d7aaa0(struct class_14652df90 *a1, uint64_t a2, uint64_t a3);
+void sub_141d7aaa0(struct class_14652df90 *a1, uint64_t a2, uint64_t a3);
 uint64_t sub_141d7af70(struct class_14652df90 *a1);
 
 #ifdef __cplusplus

@@ -16,7 +16,7 @@ struct s_144e62960_33;
 #define s_145566c20_2 class_146699e40
 struct class_146699e40;
 
-uint64_t sub_145566c20(struct s_145566c20_0 *a1, struct s_145566c20_1 *a2, struct s_145566c20_2 *a3);
+void sub_145566c20(struct s_145566c20_0 *a1, struct s_145566c20_1 *a2, struct s_145566c20_2 *a3);
 
 #ifdef __cplusplus
 }

@@ -92,7 +92,7 @@ void sub_143769f20(struct s_143769f20_0 *a1, struct s_143769f20_1 *a2, struct s_
         }
         if (a1->f0x2d_8 == 1) {
             v16 = (struct s_143769f20_34 *)a2->f0x8_64;
-            if ((int32_t)VCALL(v16, 11)(v16)   >= 1) {
+            if (((int32_t (*)(FD_ANYARGS))VCALL(v16, 11))(v16)   >= 1) {
                 v17 = 0;
                 for (;;) {
                     v18 = (struct s_143769f20_34 *)a2->f0x8_64;
@@ -104,7 +104,7 @@ void sub_143769f20(struct s_143769f20_0 *a1, struct s_143769f20_1 *a2, struct s_
                     }
                     v20 = (struct s_143769f20_34 *)a2->f0x8_64;
                     v21 = v17 + 1;
-                    if (v21 < (int32_t)VCALL(v20, 11)(v20)) {
+                    if (v21 < ((int32_t (*)(FD_ANYARGS))VCALL(v20, 11))(v20)) {
                         v17 = v21;
                     } else {
                         break;
@@ -115,7 +115,7 @@ void sub_143769f20(struct s_143769f20_0 *a1, struct s_143769f20_1 *a2, struct s_
     }
 L_b35:
     v22 = (struct s_143769f20_34 *)a2->f0x8_64;
-    if ((int32_t)VCALL(v22, 11)(v22)   >= 1) {
+    if (((int32_t (*)(FD_ANYARGS))VCALL(v22, 11))(v22)   >= 1) {
         v23 = 0;
         for (;;) {
             v24 = (struct s_143769f20_34 *)a2->f0x8_64;
@@ -160,7 +160,7 @@ L_b35:
         continue_b49:
             v40 = (struct s_143769f20_34 *)a2->f0x8_64;
             v41 = v23 + 1;
-            if (v41 < (int32_t)VCALL(v40, 11)(v40)) {
+            if (v41 < ((int32_t (*)(FD_ANYARGS))VCALL(v40, 11))(v40)) {
                 v23 = v41;
             } else {
                 break;
@@ -170,7 +170,7 @@ L_b35:
     v42 = a2->f0x10_64;
     if ((v42 | 0x100000000000) == 0x100000080000) {
         v43 = (struct s_143769f20_34 *)a2->f0x8_64;
-        if ((int32_t)VCALL(v43, 11)(v43, 0x100000080000)   >= 1) {
+        if (((int32_t (*)(FD_ANYARGS))VCALL(v43, 11))(v43, 0x100000080000)   >= 1) {
             v44 = 0;
             for (;;) {
                 v45 = (struct s_143769f20_34 *)a2->f0x8_64;
@@ -182,7 +182,7 @@ L_b35:
                 }
                 v49 = (struct s_143769f20_34 *)a2->f0x8_64;
                 v50 = v44 + 1;
-                if (v50 < (int32_t)VCALL(v49, 11)(v49)) {
+                if (v50 < ((int32_t (*)(FD_ANYARGS))VCALL(v49, 11))(v49)) {
                     v44 = v50;
                 } else {
                     break;

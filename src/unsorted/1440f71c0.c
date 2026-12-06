@@ -2,10 +2,9 @@
 #include "imports.h"
 #include "unsorted/1440f71c0.h"
 
-uint128_t sub_1440f71c0(struct s_1440f71c0_0 *a1, void *a2, void *a3)
+void sub_1440f71c0(struct s_1440f71c0_0 *a1, void *a2, void *a3)
 {
-    uint128_t xmm0;
-    uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10;
+    uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11;
 
     if (a1->f0x10b0_8 == 1 && a1->f0xf70_64 == (uint64_t)a2) {
         v1 = a1->f0x1080_32;
@@ -17,9 +16,9 @@ uint128_t sub_1440f71c0(struct s_1440f71c0_0 *a1, void *a2, void *a3)
         v7 = v_shuffle32x4(v5, v2, 0, 1, 2, 7);
         v8 = v_fround_rtz32x4(v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v6), u128(0x4200000042000000, 0x4200000042000000), u128(0x3f8000003f800000, 0x3f8000003f800000)), v6, v6), v7));
         v9 = (uint32_t)v_truncsats32to16x4(v_ftosi_rtz32x4(v8));
-        xmm0 = v_shuffle32x4(v_shuffle32x4(v5, v_fmuladd32x4(v_fneg32x4(v8), u128(0x4200000042000000, 0x4200000042000000), v7), 4, 5, 2, 3), v_add16x8(v_shuffle32x4(v9, v9, 0, 0, 0, 0), v2), 0, 1, 2, 7);
-        v10 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(xmm0, xmm0, 4, 12, 5, 13, 6, 14, 7, 15), 16));
-        *(uint128_t *)&a1->f0x1080_32 = v_fmuladd32x4(v_shuffle64x2(v10, v10, 1, 3), 0x4200000042000000, xmm0);
+        v10 = v_shuffle32x4(v_shuffle32x4(v5, v_fmuladd32x4(v_fneg32x4(v8), u128(0x4200000042000000, 0x4200000042000000), v7), 4, 5, 2, 3), v_add16x8(v_shuffle32x4(v9, v9, 0, 0, 0, 0), v2), 0, 1, 2, 7);
+        v11 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v10, v10, 4, 12, 5, 13, 6, 14, 7, 15), 16));
+        *(uint128_t *)&a1->f0x1080_32 = v_fmuladd32x4(v_shuffle64x2(v11, v11, 1, 3), 0x4200000042000000, v10);
     }
-    return xmm0;
+    return;
 }

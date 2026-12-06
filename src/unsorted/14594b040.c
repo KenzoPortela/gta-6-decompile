@@ -15,9 +15,9 @@
 int32_t sub_14594b040(struct s_141c729d0_1 *a1, uint64_t a2)
 {
     struct s_14594b040_32 *v1;
-    uint64_t v2, v3, v4, v6;
-    uint32_t v5;
-    void *v7;
+    uint64_t v2, v3, v4, v7;
+    uint32_t v5, v6;
+    void *v8;
     uint64_t local_30;
 
     v1 = (struct s_14594b040_32 *)sub_144f97130(224);
@@ -38,14 +38,15 @@ int32_t sub_14594b040(struct s_141c729d0_1 *a1, uint64_t a2)
     sub_141c729d0(v1, a1, a2);
     v5 = *(uint32_u *)&g_14a4b9c2c;
     if (v5 == *(uint32_u *)&g_14a4b9c28) {
-        sub_14594b170((v5 > 1 ? v5 >> 1 : 1) + v5);
-        v6 = *(uint32_u *)&g_14a4b9c2c;
+        v6 = v5 >> 1;
+        sub_14594b170((v5 > 1 ? v6 : 1) + v5, (uint8_t)v6);
+        v7 = *(uint32_u *)&g_14a4b9c2c;
     } else {
-        v6 = v5;
+        v7 = v5;
     }
-    v7 = *(ptr_u *)&g_14a4b9c30;
-    *(uint32_u *)&g_14a4b9c2c = v6 + 1;
-    *(ptr_u *)(v7 + ((uint64_t)(uint32_t)v6 << 3)) = v1;
+    v8 = *(ptr_u *)&g_14a4b9c30;
+    *(uint32_u *)&g_14a4b9c2c = v7 + 1;
+    *(ptr_u *)(v8 + ((uint64_t)(uint32_t)v7 << 3)) = v1;
     return v1->f0x10_32;
 }
 
@@ -53,26 +54,27 @@ int8_t sub_14594b130(uint32_t a1)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
-    struct s_14594b130_32 *v4;
-    bool v5;
-    uint8_t v6;
+    uint64_t v3, v4;
+    struct s_14594b130_32 *v5;
+    bool v6;
+    uint8_t v7;
 
     v1 = *(uint32_u *)&g_14a4b9c2c;
     if (v1 != 0) {
         v2 = *(ptr_u *)&g_14a4b9c30;
-        v3 = 0;
+        v3 = ((uint64_t)v1 << 3) - 8;
+        v4 = 0;
         for (;;) {
-            v4 = *(ptr_u *)(v2 + v3);
-            v5 = v4->f0x10_32 == a1;
-            v6 = v5;
-            if (v5) {
-                return v6;
+            v5 = *(ptr_u *)(v2 + v4);
+            v6 = v5->f0x10_32 == a1;
+            v7 = v6;
+            if (v6) {
+                return v7;
             }
-            if (((uint64_t)v1 << 3) - 8 == v3) {
-                return v6;
+            if (v3 == v4) {
+                return v7;
             }
-            v3 = v3 + 8;
+            v4 = v4 + 8;
         }
     }
     return 0;

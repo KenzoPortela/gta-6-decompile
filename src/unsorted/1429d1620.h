@@ -147,7 +147,7 @@ void sub_1429d3fd0(uint32_t a1);
 void sub_1429d41a0(uint32_t a1);
 void sub_1429d4380(uint32_t a1);
 void sub_1429d43d0(struct s_1429d43d0_0 *a1, uint8_t a2);
-struct s_1429d4730_0 *sub_1429d4730(struct s_1429d4730_0 *a1, struct s_1429d4730_1 *a2, uint64_t a3);
+struct s_1429d4730_0 *sub_1429d4730(struct s_1429d4730_0 *a1, struct s_1429d4730_1 *a2);
 void sub_1429d4970(uint32_t a1, uint8_t a2);
 int8_t sub_1429d49b0(void);
 void sub_1429d4a20(struct s_1429d4a20_0 *a1, uint32_t a2);
@@ -155,14 +155,14 @@ void sub_1429d4cb0(struct s_1429d4cb0_0 *a1, uint32_t a2);
 struct s_1429d4d20_0 *sub_1429d4d20(struct s_1429d4d20_0 *a1);
 void sub_1429d4d90(struct s_1429d4d90_0 *a1, uint32_t a2);
 void sub_1429d4df0(struct s_1429d4df0_0 *a1, struct s_1429d4df0_1 *a2);
-void *sub_1429d4ff0(struct s_1429d4ff0_0 *a1, void *a2);
+void sub_1429d4ff0(struct s_1429d4ff0_0 *a1, void *a2);
 void sub_1429d5070(struct s_1429d5070_0 *a1, struct s_1429d5070_1 *a2);
 void sub_1429d51b0(struct s_1429d51b0_0 *a1, struct s_1429d51b0_1 *a2);
 void sub_1429d52b0(void);
 void sub_1429d52c0(struct class_146308290 *a1);
 int8_t sub_1429d5410(struct s_1429d5410_0 *a1, void *a2);
 uint64_t sub_1429d58a0(struct s_1429d58a0_0 *a1, struct s_1429d58a0_1 *a2);
-struct s_1429d59c0_1 *sub_1429d59c0(struct s_1429d59c0_0 *a1, struct s_1429d59c0_1 *a2);
+void sub_1429d59c0(struct s_1429d59c0_0 *a1, struct s_1429d59c0_1 *a2);
 void sub_1429d5a40(void *a1);
 
 #ifdef __cplusplus

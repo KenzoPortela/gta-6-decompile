@@ -32,7 +32,7 @@ void sub_145e95e30(struct s_145e95e30_0 *a1, struct s_145e95e30_1 *a2)
     if (local_a8 != 0) {
         sub_145100c00(v4, &local_b0);
         v5 = (void *)local_b0;
-        if ((uint32_t)VCALL(v5, 6)(v5, &local_b0)   != 80) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v5, 6))(v5, &local_b0)   != 80) {
             sub_14550f720(&local_a8, "%u", v2);
         } else {
             sub_14550f720(&local_a8, "%u_%u", v2, a1->f0xa0_32);

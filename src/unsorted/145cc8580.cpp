@@ -22,7 +22,7 @@ int32_t class_146221f30::vf86(struct s_140001440_32 *a2)
             v2 = 470;
         } else {
             v3 = v1->f0x158_32;
-            v2 = (*(uint32_u *)(((char *)((void *)this)) + ((uint64_t)(v3 >> 5) << 2) + 212) >> (v3 & 0x1f)) & 1 ? (uint32_t)1 : 471;
+            v2 = (*(uint32_u *)((void *)this + ((uint64_t)(v3 >> 5) << 2) + 212) >> (v3 & 0x1f)) & 1 ? (uint32_t)1 : 471;
         }
     }
     return v2;

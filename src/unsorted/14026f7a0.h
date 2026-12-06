@@ -163,10 +163,14 @@ struct s_14026f7a0_34 {
     uint32_t f0x30_32;
     uint8_t _pad_0x34[4];
     uint64_t f0x38_64;
+    uint8_t _pad_0x40[456];
+    uint32_t f0x208_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_14026f7a0_34) == 64, "");
+_Static_assert(sizeof(struct s_14026f7a0_34) == 524, "");
 struct s_14026f7a0_38 {
-    uint8_t _pad_0x0[16];
+    uint8_t _pad_0x0[4];
+    uint32_t f0x4_32;
+    uint8_t _pad_0x8[8];
     union { uint32_t f0x10_32; float f0x10_f32; };
     uint8_t _pad_0x14[212];
     union { uint32_t f0xe8_32; float f0xe8_f32; };

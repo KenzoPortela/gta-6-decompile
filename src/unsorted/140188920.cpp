@@ -4,17 +4,19 @@
 #include "unsorted/14001cc30.h"
 #include "unsorted/144df2420.h"
 
-void class_1465e61e0::vf13()
+uint64_t class_1465e61e0::vf13()
 {
-    void *v1;
+    uint64_t v1;
+    void *v2;
     uint128_t local_18;
 
     local_18 = *(uint128_t *)(((char *)((void *)this)) + 48);
-    if ((uint8_t)sub_144e09620(&local_18) != 0) {
+    v1 = sub_144e09620(&local_18);
+    if ((uint8_t)v1 != 0) {
         if ((this->f0x50_8 & 1) == 0) {
-            return;
+            return (v1 & 0xffffffffffffff00) | 1;
         }
     }
-    v1 = (void *)this->f0x20_64;
-    VCALL(v1, 13)(v1); return;
+    v2 = (void *)this->f0x20_64;
+    return VCALL(v2, 13)(v2);
 }

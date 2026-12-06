@@ -17,10 +17,10 @@ int32_t sub_1417883c0(uint32_t a1)
     if (v1 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v1, 1)(v1, 0x6a590873)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x6a590873)   != 0) {
         v2 = sub_142cef710(v1);
     } else {
-        if ((uint8_t)VCALL(v1, 1)(v1, 0xf9c09f8b)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0xf9c09f8b)   == 0) {
             return 0;
         }
         v2 = sub_141788480(v1);

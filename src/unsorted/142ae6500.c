@@ -8,18 +8,19 @@
 void sub_142ae6500(uint64_t a1, struct s_142ae6500_1 *a2)
 {
     uint16_t v1;
-    uint64_t v2, v3;
+    uint64_t v2, v3, v4;
 
     v1 = a2->f0x12_16;
     if (v1 == 0) {
         return;
     }
     v2 = a2->f0x8_64;
-    v3 = 0;
+    v3 = (uint64_t)v1 * 192;
+    v4 = 0;
     do {
-        sub_1416aa920(v2 + v3);
-        v3 = v3 + 192;
-    } while ((uint64_t)v1 * 192 != v3);
+        sub_1416aa920(v2 + v4);
+        v4 = v4 + 192;
+    } while (v3 != v4);
     if (v2 != 0) {
         sub_144d9c130(v2); return;
     }

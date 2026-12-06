@@ -6,18 +6,18 @@
 #include "unsorted/141672d50.h"
 #include "unsorted/141dfbe60.h"
 
-void sub_1430316f0(struct s_1430316f0_0 *a1)
+struct s_1430316f0_16 *sub_1430316f0(struct s_1430316f0_0 *a1)
 {
-    struct s_1430316f0_33 *v1;
+    struct s_1430316f0_16 *v1;
     uint32_t v2, v5, v6, v7, v9, v10, v12, v14;
     uint64_t v3, v11;
-    struct s_1430316f0_34 *v4;
-    struct s_1430316f0_36 *v8;
-    struct s_1430316f0_35 *v13;
+    struct s_1430316f0_33 *v4;
+    struct s_1430316f0_35 *v8;
+    struct s_1430316f0_34 *v13;
 
-    v1 = (struct s_1430316f0_33 *)sub_140a0aa60(*(uint32_u *)(a1->f0x8_64 + 156));
+    v1 = (struct s_1430316f0_16 *)sub_140a0aa60(*(uint32_u *)(a1->f0x8_64 + 156));
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v2 = a1->f0x0_32;
     if (v2 == 0x1ffff) {
@@ -63,5 +63,5 @@ void sub_1430316f0(struct s_1430316f0_0 *a1)
         v1->f0x147_8 = v1->f0x147_8 | 4;
         v1->f0x308_32 = *(uint32_u *)&g_149090078;
     }
-    return;
+    return v1;
 }

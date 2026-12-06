@@ -20,7 +20,7 @@
 #include "unsorted/145a9e120.h"
 #include "unsorted/145de1f20.h"
 
-void sub_14405b890(void)
+uint64_t sub_14405b890(void)
 {
     uint64_t v1;
 
@@ -79,5 +79,5 @@ void sub_14405b890(void)
     *(uint64_u *)&g_1499a6c78 = 0x1000009;
     *(uint64_u *)&g_1499a6c90 = 0x1000009;
     *(ptr_u *)&g_1499a6c50 = (void *)&g_1499a6c38;
-    return;
+    return (uint64_t)&g_1462feb60;
 }

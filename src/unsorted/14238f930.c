@@ -16,7 +16,7 @@ int32_t sub_14238f930(uint32_t a1, void *a2, uint32_t a3)
         v2 = 3000;
     } else {
         sub_14238d2d0(local_1c);
-        if ((uint8_t)VCALL(v1, 0)(v1, local_1c)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, local_1c)   == 0) {
             v2 = 3000;
         } else {
             v3 = v1->f0x24_32;

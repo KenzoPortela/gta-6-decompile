@@ -16,7 +16,7 @@ extern uint16_t g_149e41b9a;
 void sub_1446a9dd0(void);
 void sub_1446a9de0(void);
 void sub_1446a9df0(void);
-void sub_1446a9e00(void);
+uint64_t sub_1446a9e00(void);
 void sub_1446a9e10(void);
 void sub_1446a9e20(void);
 void sub_1446a9e30(void);

@@ -76,9 +76,9 @@ struct s_144f37d00_0;
 void sub_144f373c0(struct s_144f373c0_0 *a1, struct s_144f373c0_1 *a2);
 void sub_144f37510(struct s_144f37510_0 *a1, uint64_t a2, uint32_t a3);
 int32_t sub_144f37580(struct s_144f37580_0 *a1, struct s_144f37580_1 *a2);
-uint64_t sub_144f37b70(struct s_144f37b70_0 *a1);
+void sub_144f37b70(struct s_144f37b70_0 *a1);
 struct s_144f37c20_0 *sub_144f37c20(struct s_144f37c20_0 *a1, struct s_144f37c20_1 *a2);
-uint128_t sub_144f37c80(uint32_t a1, uint32_t a2, void *a3, struct s_144f37c80_3 *a4);
+void sub_144f37c80(uint32_t a1, uint32_t a2, void *a3, struct s_144f37c80_3 *a4);
 uint64_t sub_144f37d00(struct s_144f37d00_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

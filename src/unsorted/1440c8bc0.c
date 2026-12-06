@@ -42,7 +42,7 @@ void sub_1440c8bc0(struct s_1440c8bc0_0 *a1, uint32_t a2)
             v5 = v6;
         }
         *(uint64_u *)v4 = v5->f0x18_64;
-        sub_144d9c130(v5);
+        sub_144d9c130(v5, 32);
         a1->f0x590_32 = a1->f0x590_32 - 1;
         break;
     continue_1440c8bf3:

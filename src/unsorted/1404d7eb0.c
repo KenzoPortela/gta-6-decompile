@@ -22,7 +22,7 @@ int32_t sub_1404d7eb0(uint32_t a1, uint32_t a2, uint32_t a3)
     uint8_t local_138[256];
 
     v1 = ((*(uint32_u *)&g_14abcc4c4 & 0x3f) << 22) | (a2 & 0x3fffff);
-    v2 = (struct s_1452d2830_0 *)sub_145406060(a1);
+    v2 = (struct s_1452d2830_0 *)((uint64_t (*)(FD_ANYARGS))sub_145406060)(a1, (uint8_t)a2);
     v3 = *(ptr_u *)&g_14ab7ee48;
     v4 = v3->f0x0_32;
     v5 = (void *)v3->f0x8_64;

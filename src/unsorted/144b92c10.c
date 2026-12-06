@@ -4,7 +4,7 @@
 #include "unsorted/14010a570.h"
 #include "unsorted/140682190.h"
 
-void sub_144b92c10(uint64_t a1, void *a2)
+void *sub_144b92c10(uint64_t a1, void *a2)
 {
     uint128_t v1, v2, v3, v4;
     void *v5;
@@ -19,5 +19,5 @@ void sub_144b92c10(uint64_t a1, void *a2)
     local_48 = v_fmuladd32x4(0x4200000042000000, v_shuffle64x2(v3, v3, 1, 3), v2);
     local_38 = v_fmuladd32x4(0x4200000042000000, v_shuffle64x2(v4, v4, 1, 3), v1);
     sub_140682df0(v5, &local_38, &local_48);
-    return;
+    return v5;
 }

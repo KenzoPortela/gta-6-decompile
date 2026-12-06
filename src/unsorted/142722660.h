@@ -53,13 +53,13 @@ extern uint64_t g_14690b3e8;
 
 struct class_14659e650 *sub_142722660(void);
 struct class_14659e650 *sub_142722670(void);
-void sub_142722680(void);
+struct s_1427227b0_0 *sub_142722680(void);
 void sub_1427226b0(uint64_t a1, struct s_1427227b0_0 *a2);
 void sub_1427226c0(uint64_t a1, struct s_1427226c0_1 *a2);
 struct s_1427227b0_0 *sub_1427227b0(struct s_1427227b0_0 *a1);
 struct class_14659e650 *sub_142722800(void);
 struct class_14659e650 *sub_142722810(void);
-void sub_142722820(void);
+struct s_142722860_0 *sub_142722820(void);
 void sub_142722850(uint64_t a1, struct s_142722860_0 *a2);
 struct s_142722860_0 *sub_142722860(struct s_142722860_0 *a1);
 void sub_1427228b0(struct s_1427228b0_0 *a1);

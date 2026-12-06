@@ -36,7 +36,7 @@ void sub_141b92c10(struct s_141b92c10_0 *a1)
         local_58 = v4;
         local_68 = v4;
         if ((uint8_t)sub_144ea88c0(&local_38, &local_48, &local_58, &local_68) == 0) goto continue_b2;
-        if ((uint8_t)VCALL(v5, 8)(v5, &local_78, &local_58, &local_68)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 8))(v5, &local_78, &local_58, &local_68)   != 0) {
             sub_140f033a0((uint32_t)v2);
         }
     continue_b2:

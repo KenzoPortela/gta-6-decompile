@@ -8,10 +8,10 @@
 #include "unsorted/14003c8e0.h"
 #include "unsorted/1400b28f0.h"
 #include "unsorted/1401167b0.h"
+#include "unsorted/1401d85a0.h"
 #include "unsorted/1401ea900.h"
 #include "unsorted/1401eb240.h"
 #include "unsorted/1402e5390.h"
-#include "unsorted/140323c90.h"
 #include "unsorted/1403f7e30.h"
 #include "unsorted/14050ce60.h"
 #include "unsorted/140748680.h"
@@ -46,17 +46,17 @@
 #include "unsorted/145269790.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_14498e720(void *a1)
+void *sub_14498e720(void *a1)
 {
     struct s_14498e720_32 *v1;
-    uint64_t v2;
+    void *v2;
 
     v1 = *(ptr_u *)a1;
-    v2 = sub_144dd7540(v1->f0x9c_32);
-    if (v2 == 0) {
-        return;
+    v2 = (void *)sub_144dd7540(v1->f0x9c_32);
+    if (v2 == NULL) {
+        return v2;
     }
-    sub_14498e760(v2 + 1232, v1); return;
+    return sub_14498e760(v2 + 1232, v1);
 }
 
 uint64_t sub_14498e760(struct s_14498e760_0 *a1, struct s_14498e760_1 *a2)
@@ -72,8 +72,8 @@ uint64_t sub_14498e760(struct s_14498e760_0 *a1, struct s_14498e760_1 *a2)
     struct s_14498e760_36 *v13;
     int32_t v14;
     struct s_141a41f10_0 *v20;
-    struct s_14498e760_39 *v21;
-    struct s_14498e760_40 *v25;
+    struct s_14498e760_40 *v21;
+    struct s_14498e760_37 *v25;
     struct s_14498e760_41 *v26;
     struct s_14498e760_42 *v27;
     struct s_141466e70_1 *v28;
@@ -194,7 +194,7 @@ L_b23:
             local_84 = v19;
             local_85 = !((v19 >> 28) & 1);
             v20 = (struct s_141a41f10_0 *)(v2 + 5136);
-            v21 = (struct s_14498e760_39 *)sub_140fba6c0(v20, 0);
+            v21 = (struct s_14498e760_40 *)sub_140fba6c0(v20, 0);
             v22 = v21->f0x0_64;
             local_80 = (uint64_t)v21;
             v23 = (v21->f0x8_64 != 0) & (v22 != 0) & local_85;
@@ -213,7 +213,7 @@ L_b23:
             }
             if (a1->f0x74_32 != 1) goto L_b50;
             if ((v13->f0x13_8 & 0x10) == 0 && (int8_t)v13->f0x14_8 > -1) goto L_b50;
-            v25 = (struct s_14498e760_40 *)local_80;
+            v25 = (struct s_14498e760_37 *)local_80;
             if (v25->f0x0_64 == 0 || v25->f0x8_64 == 0) goto L_b50;
             v26 = (struct s_14498e760_41 *)sub_140c59a30(a2->f0x9c_32, v25);
             if (v26 == NULL) goto L_b50;

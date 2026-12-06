@@ -7,12 +7,12 @@
 #include "unsorted/144dd79f0.h"
 #include "unsorted/144ecf830.h"
 
-void class_146413570::vf31()
+uint64_t class_146413570::vf31()
 {
     struct s_142026ee0_33 *v1;
     struct s_142026ee0_34 *v2;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = (struct s_142026ee0_33 *)sub_144dd79f0(*(uint32_u *)(this->f0x10_64 + 156));
     if (v1 != NULL) {
         v2 = (struct s_142026ee0_34 *)v1->f0x11e8_64;
@@ -21,5 +21,5 @@ void class_146413570::vf31()
         }
     }
     ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31();
-    sub_144ecf9b0(); return;
+    return sub_144ecf9b0();
 }

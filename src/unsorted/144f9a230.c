@@ -17,7 +17,7 @@ int32_t sub_144f9a230(struct s_144f9a230_0 *a1)
         return v2;
     }
     if ((a1->f0xe1_8 & 0x20) != 0) {
-        if ((uint32_t)VCALL(a1, 117)(a1)   != 0) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(a1, 117))(a1)   != 0) {
             return v2;
         }
     }

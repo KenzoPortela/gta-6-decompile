@@ -8,7 +8,7 @@
 #include "unsorted/140cae420.h"
 #include "unsorted/1436a72f0.h"
 
-void class_1464ca9d0__vf61(void)
+uint64_t class_1464ca9d0__vf61(void)
 {
     uint64_t v1;
     uint64_t local_28;
@@ -22,7 +22,7 @@ void class_1464ca9d0__vf61(void)
         local_28 = v1;
         *(ptr_u *)&local_20[16] = (void *)sub_1401167b0;
         *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-        sub_1402e5b80(4, local_20);
+        v1 = sub_1402e5b80(4, local_20);
     }
-    return;
+    return v1;
 }

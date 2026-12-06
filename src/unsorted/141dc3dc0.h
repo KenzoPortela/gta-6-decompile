@@ -15,7 +15,7 @@ extern "C" {
 struct class_14658fcd0_vtbl { FD_SLOTS_class_14658fcd0 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14658fcd0_vtbl) == 24, "");
 #define FD_FIELDS_class_14658fcd0 \
-    union { uint64_t f0x8_64; struct class_146568df0 *f0x8_p; }; \
+    uint64_t f0x8_64;  \
     uint32_t f0x10_32; \
     uint32_t f0x14_32; \
     uint32_t f0x18_32; \
@@ -25,7 +25,7 @@ _Static_assert(sizeof(struct class_14658fcd0_vtbl) == 24, "");
     uint64_t f0x30_64;
 struct class_14658fcd0 { union { struct class_14658fcd0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14658fcd0 
 #ifdef __cplusplus
-struct class_14658fcd0 * deleting_dtor(uint32_t a2); void vf1(struct class_146568df0 *a2); void vf2(struct s_145b13190_1 *a2);
+struct class_14658fcd0 * deleting_dtor(uint32_t a2); uint64_t vf2(struct s_140343b00_0 *a2); void vf1(struct class_146568df0 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14658fcd0) == 56, "");

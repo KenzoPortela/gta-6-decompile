@@ -42,7 +42,7 @@ uint64_t sub_14333a770(struct s_14333a770_0 *a1, uint32_t a2)
 {
     uint32_t v1, v4;
     void *v2, *v5;
-    uint64_t v3, v6;
+    uint64_t v3, v6, v7;
 
     v1 = a1->f0x14_32;
     if (v1 != 0) {
@@ -59,14 +59,15 @@ uint64_t sub_14333a770(struct s_14333a770_0 *a1, uint32_t a2)
     v4 = a1->f0x24_32;
     if (v4 != 0) {
         v5 = (void *)a1->f0x28_64;
-        v6 = 0;
+        v6 = (uint64_t)v4 << 3;
+        v7 = 0;
         do {
-            v2 = (void *)sub_14333a770(*(uint64_u *)(v5 + v6), a2);
+            v2 = (void *)sub_14333a770(*(uint64_u *)(v5 + v7), a2);
             if (v2 != NULL) {
                 return (uint64_t)v2;
             }
-            v6 = v6 + 8;
-        } while ((uint64_t)v4 << 3 != v6);
+            v7 = v7 + 8;
+        } while (v6 != v7);
     }
     return 0;
 }

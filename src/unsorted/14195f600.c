@@ -19,7 +19,7 @@ int8_t sub_14195f600(uint32_t a1, uint32_t a2, uint8_t a3)
     if (v1 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v1, 3)(v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 3))(v1)   == 0) {
         return 0;
     }
     v2 = v1->f0x58_32;
@@ -29,7 +29,10 @@ int8_t sub_14195f600(uint32_t a1, uint32_t a2, uint8_t a3)
     v3 = *(ptr_u *)&g_14abb6918;
     v4 = v2 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-    if ((~v5 & v3->f0x30_32) != 0 || (v5 & 0x7fe0000) != (v2 & 0xfffe0000)) {
+    if ((~v5 & v3->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v5 & 0x7fe0000) != (v2 & 0xfffe0000)) {
         return 0;
     }
     v6 = (void *)v3->f0x0_64;

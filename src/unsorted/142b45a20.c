@@ -19,7 +19,7 @@ int32_t sub_142b45a20(struct s_142b45a20_0 *a1, uint64_t a2, uint64_t a3, uint32
             if (v3 >= a1->f0x68_32) goto continue_b5;
             v4 = *(ptr_u *)((void *)a1 + (v3 << 3) + 32);
             if (v4 != NULL) {
-                v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 | (uint8_t)VCALL(v4, 75)(v4, a2, a3, a4));
+                v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 | ((uint8_t (*)(FD_ANYARGS))VCALL(v4, 75))(v4, a2, a3, a4));
             }
         continue_b5:
             v3 = v3 + 1;

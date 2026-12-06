@@ -12,8 +12,8 @@ extern "C" {
 struct s_140123730_33;
 struct s_14006be10_32;
 
-uint64_t sub_145a29170(void *a1, struct s_145a29180_1 *a2);
-uint64_t sub_145a29180(struct s_145a29180_0 *a1, struct s_145a29180_1 *a2);
+void sub_145a29170(void *a1, struct s_145a29180_1 *a2);
+void sub_145a29180(struct s_145a29180_0 *a1, struct s_145a29180_1 *a2);
 
 #ifdef __cplusplus
 }

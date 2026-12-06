@@ -8,36 +8,35 @@
 int8_t sub_143a724c0(struct s_143a724c0_0 *a1, uint64_t a2, uint8_t a3)
 {
     uint32_t v1;
-    uint64_t v2, v6;
-    uint8_t v3, v4, v7, v9;
-    bool v5, v8, v10;
+    void *v2;
+    uint64_t v3, v7;
+    uint8_t v4, v5, v8, v10;
+    bool v6, v9, v11;
     uint64_t local_38;
 
     v1 = a1->f0x28_32;
     if (v1 != (uint32_t)a2) {
         return v1 == (uint32_t)a2;
     }
+    v2 = (void *)a1 + 32;
     sub_14516b880(&local_38);
-    ((void (*)(FD_ANYARGS))sub_14025b880)(*(uint64_u *)local_38, (void *)a1 + 32,   &v2);
-    v3 = 1;
-    v4 = a1->f0xed_8;
-    v5 = v4 == 2;
-    a1->f0xed_8 = v5 ? 4 : v4;
-    v6 = v5 ? (v2 & 0xffffffffffffff00) | 2 : (v2 & 0xffffffffffffff00) | v4;
-    if (!v5) {
-        v7 = a1->f0xed_8;
-        v8 = v7 == 3;
-        a1->f0xed_8 = v8 ? 4 : v7;
-        v6 = v8 ? (v6 & 0xffffffffffffff00) | 3 : (v6 & 0xffffffffffffff00) | v7;
-        if (!v8) {
-            v9 = a1->f0xed_8;
-            v10 = v9 == 5;
-            a1->f0xed_8 = v10 ? 4 : v9;
-            v6 = v10 ? (v6 & 0xffffffffffffff00) | 5 : (v6 & 0xffffffffffffff00) | v9;
-            v3 = v10;
+    sub_14025b880(*(uint64_u *)local_38, v2,   &v3);
+    v4 = 1;
+    v5 = atomic_cas8((uint64_t)&a1->f0xed_8, 2, 4);
+    v6 = v5 == 2;
+    v7 = v6 ? (v3 & 0xffffffffffffff00) | 2 : (v3 & 0xffffffffffffff00) | v5;
+    if (!v6) {
+        v8 = atomic_cas8((uint64_t)&a1->f0xed_8, 3, 4);
+        v9 = v8 == 3;
+        v7 = v9 ? (v7 & 0xffffffffffffff00) | 3 : (v7 & 0xffffffffffffff00) | v8;
+        if (!v9) {
+            v10 = atomic_cas8((uint64_t)&a1->f0xed_8, 5, 4);
+            v11 = v10 == 5;
+            v7 = v11 ? (v7 & 0xffffffffffffff00) | 5 : (v7 & 0xffffffffffffff00) | v10;
+            v4 = v11;
         }
     }
-    if (((v3 ^ 1) | ((uint8_t)v6 == 3)) == 0) {
+    if (((v4 ^ 1) | ((uint8_t)v7 == 3)) == 0) {
         if (a3 != 0) {
             a1->f0x38_32 = 18;
         }

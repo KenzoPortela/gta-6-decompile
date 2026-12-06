@@ -12,23 +12,23 @@
 int32_t sub_1454bf380(struct s_1454bf380_0 *a1, struct s_1454bf380_1 *a2, uint32_t a3)
 {
     uint64_t rsi;
-    uint32_t v1, v2, v10, v12, v19, v28, v33, v35;
+    uint32_t v1, v2, v10, v12, v19, v29, v34, v36;
     uint16_t v3, v13, v23, v24;
     struct s_1454bf380_1 *v4, *v11, *v20;
     struct s_1454bf380_35 *v5, *v7;
-    uint64_t v6, v8, v15, v17, v29, v31, v36;
-    void *v9, *v18, *v25, *v27, *v32;
+    uint64_t v6, v8, v15, v17, v27, v28, v30, v32, v37;
+    void *v9, *v18, *v25, *v33;
     struct s_1454bf380_36 *v14, *v16;
     bool v21;
     struct s_1454bf380_32 *v22;
-    struct s_1454bf380_33 *v26, *v30;
-    struct s_1454bf380_34 *v34;
+    struct s_1454bf380_33 *v26, *v31;
+    struct s_1454bf380_34 *v35;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
     if (a2->f0x138_32 == a3) {
         return v1;
     }
-    if ((uint8_t)VCALL(a2, 1)(a2, 0x77b14c55)   == 0 || (a2->f0x278_8 & 0x20) == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x77b14c55)   == 0 || (a2->f0x278_8 & 0x20) == 0) {
         if ((a2->f0x3b_8 & 1) == 0) {
             v2 = a2->f0x98_32;
             if (v2 != 0) {
@@ -92,7 +92,7 @@ int32_t sub_1454bf380(struct s_1454bf380_0 *a1, struct s_1454bf380_1 *a2, uint32
             if ((uint8_t)sub_144f14c70(v22->f0x14_32, 1) != 0) {
                 return 0;
             }
-            if ((uint8_t)sub_14526a040(v22->f0x8_64) != 0) {
+            if ((uint8_t)sub_14526a040(v22->f0x8_64, 1)   != 0) {
                 return 0;
             }
         }
@@ -105,32 +105,33 @@ int32_t sub_1454bf380(struct s_1454bf380_0 *a1, struct s_1454bf380_1 *a2, uint32
         } else {
             v25 = (void *)a2->f0x160_64;
             v26 = *(ptr_u *)&g_14ab72eb8;
-            v27 = v25;
+            v27 = ((uint32_t)v23 << 4) + (uint64_t)v25;
+            v28 = ((uint32_t)v24 << 4) + (uint64_t)v26;
             do {
-                v28 = *(uint32_u *)v27;
-                v29 = v24;
-                v30 = v26;
+                v29 = *(uint32_u *)v25;
+                v30 = v24;
+                v31 = v26;
                 do {
-                    v31 = v29 >> 1;
-                    v32 = (void *)v30 + (v31 << 4);
-                    v33 = *(uint32_u *)v32;
-                    v29 = v33 >= v28 ? v31 : ~v31 + v29;
-                    v30 = (struct s_1454bf380_33 *)(v33 < v28 ? (uint64_t)v32 + 16 : (uint64_t)v30);
-                } while ((int64_t)v29 > 0);
-                if ((uint64_t)v30 == ((uint32_t)v24 << 4) + (uint64_t)v26 || v30->f0x0_32 != v28) goto continue_1454bf4b4;
-                v34 = (struct s_1454bf380_34 *)v30->f0x8_64;
-                if (v34 == NULL) goto continue_1454bf4b4;
-                if (v34->f0x138_32 == a3) {
-                    return (v29 & 0xffffffffffffff00) | 1;
+                    v32 = v30 >> 1;
+                    v33 = (void *)v31 + (v32 << 4);
+                    v34 = *(uint32_u *)v33;
+                    v30 = v34 >= v29 ? v32 : ~v32 + v30;
+                    v31 = (struct s_1454bf380_33 *)(v34 < v29 ? (uint64_t)v33 + 16 : (uint64_t)v31);
+                } while ((int64_t)v30 > 0);
+                if ((uint64_t)v31 == v28 || v31->f0x0_32 != v29) goto continue_1454bf4b4;
+                v35 = (struct s_1454bf380_34 *)v31->f0x8_64;
+                if (v35 == NULL) goto continue_1454bf4b4;
+                if (v35->f0x138_32 == a3) {
+                    return (v30 & 0xffffffffffffff00) | 1;
                 }
-                v35 = v34->f0x44_32;
+                v36 = v35->f0x44_32;
                 if (v21) {
-                    return (v35 & 4) >> 2;
+                    return (v36 & 4) >> 2;
                 }
-                return (v35 & 8) >> 3;
+                return (v36 & 8) >> 3;
             continue_1454bf4b4:
-                v27 = v27 + 16;
-            } while ((uint64_t)v27 != ((uint32_t)v23 << 4) + (uint64_t)v25);
+                v25 = v25 + 16;
+            } while ((uint64_t)v25 != v27);
             v1 = 0;
         }
     } else {
@@ -138,12 +139,12 @@ int32_t sub_1454bf380(struct s_1454bf380_0 *a1, struct s_1454bf380_1 *a2, uint32
             if (v21) {
                 return 0;
             }
-            v36 = a2->f0x118_32;
+            v37 = a2->f0x118_32;
         } else {
-            v36 = a2->f0x108_32;
+            v37 = a2->f0x108_32;
         }
-        if ((uint32_t)v36 != 0) {
-            if (sub_14058c230(v36) == 0) {
+        if ((uint32_t)v37 != 0) {
+            if (sub_14058c230(v37) == 0) {
                 v1 = 0;
             }
         } else {

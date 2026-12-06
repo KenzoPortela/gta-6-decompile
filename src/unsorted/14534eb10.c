@@ -4,9 +4,9 @@
 #include "unsorted/140001000.h"
 #include "unsorted/1400c2400.h"
 
-void class_14667c1b0__vf18(struct class_14667c1b0 *self, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6)
+int8_t class_14667c1b0__vf18(struct class_14667c1b0 *self, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6)
 {
-    uint64_t v1, v2, v4;
+    uint64_t v1, v2, v4, v5;
     uint128_t v3;
     uint64_t local_78;
     uint64_t local_70;
@@ -31,11 +31,11 @@ void class_14667c1b0__vf18(struct class_14667c1b0 *self, void *a2, void *a3, voi
         local_58 = (uint64_t)local_50;
         local_68 = (uint64_t)local_18;
         local_60 = (uint64_t)local_28;
-        ((fn_t)v4)(self, v3, &local_48, &local_38, a4);
+        v5 = ((fn_t)v4)(self, v3, &local_48, &local_38, a4);
     } else {
-        class_14667c1b0__vf17(self, &local_48, &local_38, a4, v2, v1, local_18, local_28, local_50);
+        v5 = class_14667c1b0__vf17(self, &local_48, &local_38, a4, v2, v1, local_18, local_28, local_50);
     }
-    return;
+    return (int32_t)v5 > 0;
 }
 
 int32_t class_14667c1b0__vf17(struct class_14667c1b0 *self, struct s_14534ebe0_1 *a2, struct s_14534ebe0_2 *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9)

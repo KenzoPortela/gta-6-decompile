@@ -66,7 +66,7 @@ struct s_14185dc80_1;
 
 void sub_14185da30(struct s_14185da30_0 *a1);
 void sub_14185dac0(struct s_14185dac0_0 *a1, struct s_14185dac0_1 *a2, uint32_t a3);
-float sub_14185dc80(struct s_14185dc80_0 *a1, struct s_14185dc80_1 *a2, void *a3);
+void sub_14185dc80(struct s_14185dc80_0 *a1, struct s_14185dc80_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

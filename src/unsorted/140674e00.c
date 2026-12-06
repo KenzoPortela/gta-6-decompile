@@ -9,7 +9,7 @@ uint64_t sub_140674e00(uint32_t a1)
 
 uint64_t sub_140674e10(uint32_t a1)
 {
-    int16_t v1;
+    uint16_t v1;
     void *v2;
     uint64_t v3;
 

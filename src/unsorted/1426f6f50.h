@@ -26,14 +26,14 @@ struct class_1462be650 { union { struct class_1462be650_vtbl *vt; uint64_t f0x0_
 struct class_1462be650 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1462be650) == 1040, "");
+_Static_assert(sizeof(struct class_1462be650) == 1640, "");
 #define FD_FIELDS_class_14622d970 FD_FIELDS_class_1462be650
 struct class_14622d970 { union { struct class_14622d970_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14622d970 
 #ifdef __cplusplus
 int32_t vf7(struct s_14003aff0_32 *a2, uint64_t a3); struct class_14622d970 * ctor(void *a2, void *a3, uint32_t a4); struct class_14622d970 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14622d970) == 1040, "");
+_Static_assert(sizeof(struct class_14622d970) == 1640, "");
 
 struct class_14622d970;
 struct class_1462be650;

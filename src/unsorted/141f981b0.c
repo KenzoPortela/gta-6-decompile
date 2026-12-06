@@ -18,7 +18,7 @@ void sub_141f981b0(struct s_141f981b0_0 *a1)
             if (v4 == NULL) goto continue_b5;
             do {
                 v5 = (struct s_141f981b0_32 *)v4->f0x8_64;
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 16);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = a1->f0xc0_32;

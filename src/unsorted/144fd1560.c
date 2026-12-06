@@ -8,23 +8,27 @@
 #include "unsorted/144e7f410.h"
 #include "unsorted/144fd16b0.h"
 
-void sub_144fd1560(struct s_144fd15c0_0 *a1, void *a2, int32_t a3, uint32_t a4, uint32_t a5)
+uint64_t sub_144fd1560(struct s_144fd15c0_0 *a1, void *a2, int32_t a3, uint32_t a4, uint32_t a5)
 {
     int32_t v1;
-    uint64_t v2, v3;
+    void *v2;
+    uint64_t v3, v4;
+    int64_t v5;
 
     v1 = a4 << 6;
-    v2 = a5 + v1;
-    v3 = 0;
+    v2 = a2 + ((int64_t)v1 << 3);
+    v3 = a5 + v1;
+    v4 = 0;
     do {
-        if ((int64_t)(v1 + v3) >= a3) break;
-        sub_144fd15c0(a1, *(uint64_u *)(a2 + ((int64_t)v1 << 3) + (v3 << 3)), (uint32_t)(v2 + v3));
-        v3 = v3 + 1;
-    } while (v3 != 64);
-    return;
+        v5 = v1 + v4;
+        if (v5 >= a3) break;
+        v5 = sub_144fd15c0(a1, *(uint64_u *)(v2 + (v4 << 3)), (uint32_t)(v3 + v4));
+        v4 = v4 + 1;
+    } while (v4 != 64);
+    return v5;
 }
 
-void sub_144fd15c0(struct s_144fd15c0_0 *a1, struct s_144fd15c0_1 *a2, uint32_t a3)
+int32_t sub_144fd15c0(struct s_144fd15c0_0 *a1, struct s_144fd15c0_1 *a2, uint32_t a3)
 {
     uint32_t v1, v3, v4, v5, v6, v9;
     uint64_t v2, v8, v10, v13;
@@ -60,5 +64,5 @@ void sub_144fd15c0(struct s_144fd15c0_0 *a1, struct s_144fd15c0_1 *a2, uint32_t 
         }
     }
     sub_140068c00(a2, v2);
-    sub_144fd16b0(a1, a2->f0x30_8); return;
+    return sub_144fd16b0(a1, a2->f0x30_8);
 }

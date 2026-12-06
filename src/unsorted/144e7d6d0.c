@@ -8,34 +8,32 @@
 #include "unsorted/140055660.h"
 #include "unsorted/140055b30.h"
 
-uint64_t sub_144e7d6d0(struct class_1461d96f0 *a1, struct s_1400552e0_1 *a2)
+void sub_144e7d6d0(struct class_1461d96f0 *a1, struct s_1400552e0_1 *a2)
 {
     uint32_t v1;
-    uint64_t v2;
 
     v1 = a1->f0x38c_32;
     if (v1 == 2) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_1400552e0)(a1, a2);
+        sub_1400552e0(a1, a2); return;
     }
     if (v1 > 5) {
-        return v1;
+        return;
     }
     switch ((uint64_t)v1) {
     case 0:
-        return ((uint64_t (*)(FD_ANYARGS))sub_140055420)(a1);
+        sub_140055420(a1); return;
     case 1:
-        return ((uint64_t (*)(FD_ANYARGS))sub_140055460)(a1, a2);
+        sub_140055460(a1, a2, g_14674dee8); return;
     case 2:
-        v2 = *(int32_u *)(g_14674dee8 + ((uint64_t)v1 << 2)) + (uint64_t)g_14674dee8;
         break;
     case 3:
-        return ((uint64_t (*)(FD_ANYARGS))sub_140055a10)(a1, a2);
+        sub_140055a10(a1, a2, g_14674dee8); return;
     case 4:
-        return ((uint64_t (*)(FD_ANYARGS))sub_1400555e0)(a1, a2);
+        sub_1400555e0(a1, a2, g_14674dee8); return;
     case 5:
-        return ((uint64_t (*)(FD_ANYARGS))sub_140055b30)(a1);
+        sub_140055b30(a1); return;
     default:
         __unreachable();
     }
-    return v2;
+    return;
 }

@@ -95,7 +95,7 @@ int64_t sub_145a08cf0(uint128_t a1, uint32_t a2, uint32_t a3);
 void sub_145a08d30(struct class_1465b08e0 *a1);
 void *sub_145a08da0(struct class_1465b08e0 *a1, void *a2);
 void sub_145a08e10(int32_t a1);
-void sub_145a08e20(void);
+uint64_t sub_145a08e20(void);
 uint64_t sub_145a08e40(void *a1, int32_t a2);
 uint64_t sub_145a08e50(void);
 int32_t sub_145a08ed0(struct class_1465b08e0 *a1);

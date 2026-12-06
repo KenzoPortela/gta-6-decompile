@@ -5,8 +5,8 @@
 #include "unsorted/140004380.h"
 #include "unsorted/14012ae30.h"
 #include "unsorted/1402e5390.h"
+#include "unsorted/140439a60.h"
 #include "unsorted/1408d04c0.h"
-#include "unsorted/1408d06b0.h"
 #include "unsorted/140a4f9e0.h"
 #include "unsorted/140fe6340.h"
 #include "unsorted/1413395e0.h"
@@ -16,16 +16,16 @@
 #include "unsorted/144f3aef0.h"
 #include "unsorted/1452cbb00.h"
 
-void sub_1413c4c30(struct s_1413c4c30_0 *a1, struct s_1413c4c30_1 *a2)
+struct s_14012ae30_0 *sub_1413c4c30(struct s_1413c4c30_0 *a1, struct s_1413c4c30_1 *a2)
 {
     struct s_1413c4c30_32 *v1;
     uint32_t v2, v5, v6;
-    uint64_t v3;
+    uint64_t v3, v11;
     struct s_1413c4c30_33 *v4;
-    void *v7, *v8, *v12;
+    void *v7, *v8, *v13;
     struct s_142089560_0 *v9;
     uint8_t v10;
-    struct s_140fe6750_0 *v11;
+    struct s_140fe6750_0 *v12;
     uint8_t local_60[16];
     uint8_t local_50[32];
 
@@ -48,7 +48,8 @@ void sub_1413c4c30(struct s_1413c4c30_0 *a1, struct s_1413c4c30_1 *a2)
                                 sub_142089560(v9, v8);
                             }
                             v10 = *(uint8_t *)(v8 + 48);
-                            if (sub_1413397d0(a1->f0x1a0_32, a1->f0x1f0_8) != (v10 == 3 ? (uint64_t)v8 : 0)) {
+                            v11 = v10 == 3 ? (uint64_t)v8 : 0;
+                            if (sub_1413397d0(a1->f0x1a0_32, a1->f0x1f0_8) != v11) {
                                 if (a1->f0xa70_16 != 0) {
                                     a1->f0xa84_8 = 0;
                                     a1->f0xa70_16 = 0;
@@ -70,16 +71,15 @@ void sub_1413c4c30(struct s_1413c4c30_0 *a1, struct s_1413c4c30_1 *a2)
                 }
             }
         }
-        v11 = (struct s_140fe6750_0 *)sub_144eda700(v1->f0x9c_32);
-        if (v11 != NULL) {
-            sub_140fe6750(v11, a2);
+        v12 = (struct s_140fe6750_0 *)sub_144eda700(v1->f0x9c_32);
+        if (v12 != NULL) {
+            sub_140fe6750(v12, a2);
         }
     }
-    v12 = (void *)a1 + 320;
-    if ((uint8_t)sub_1400028d0(v12, a2) == 0) {
+    v13 = (void *)a1 + 320;
+    if ((uint8_t)sub_1400028d0(v13, a2) == 0) {
         *(uint128_t *)((void *)a1 + 2240) = 0;
         sub_1446393c0(a1);
     }
-    sub_14012ae30(v12, a2);
-    return;
+    return (struct s_14012ae30_0 *)sub_14012ae30(v13, a2);
 }

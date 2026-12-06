@@ -64,7 +64,7 @@ extern uint8_t g_147131d47;
 
 int8_t sub_1407a5e70(void);
 void sub_1407a5ea0(void);
-int8_t sub_1407a5eb0(void);
+void sub_1407a5eb0(void);
 int32_t sub_1407a5f00(void);
 int32_t sub_1407a5f90(struct s_1407a5f90_0 *a1);
 void sub_1407a5fe0(struct class_1463dc7f0 *a1);

@@ -6,7 +6,7 @@
 #include "unsorted/14100c8e0.h"
 #include "unsorted/14225e140.h"
 
-void class_146625840::vf3(void *a2)
+uint64_t class_146625840::vf3(void *a2)
 {
     v256_t v1;
     uint8_t local_48[32];
@@ -18,6 +18,5 @@ void class_146625840::vf3(void *a2)
     *(ptr_u *)&local_20[16] = (void *)sub_1403a85f0;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
     *(v256_u *)local_48 = v1;
-    this->vt->vf21(this, trunc128_256(v1), local_20, sub_140004380, sub_1403a85f0);
-    return;
+    return this->vt->vf21(this, trunc128_256(v1), local_20, sub_140004380, sub_1403a85f0);
 }

@@ -9,6 +9,7 @@ void sub_140792300(struct s_140792300_0 *a1, void *a2)
     uint32_t v1;
     struct s_140792300_32 *v2;
     uint64_t v3;
+    uint16_t v4;
 
     a1->f0x70_8 = 1;
     v1 = *(uint32_u *)a2;
@@ -16,7 +17,7 @@ void sub_140792300(struct s_140792300_0 *a1, void *a2)
         v2 = (struct s_140792300_32 *)sub_144e929d0(v1);
         if (v2 != NULL) {
             v3 = v2->f0xf8_64 + 2264;
-            *(uint16_u *)v3 = *(uint16_u *)v3 + 1;
+            v4 = atomic_add16(v3, 1);
         }
     }
     return;

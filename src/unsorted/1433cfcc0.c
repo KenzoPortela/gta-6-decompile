@@ -8,7 +8,7 @@
 #include "unsorted/140c8c650.h"
 #include "unsorted/144eb14c0.h"
 
-void sub_1433cfcc0(void *a1)
+uint64_t sub_1433cfcc0(void *a1)
 {
     struct s_1433cfcc0_32 *v1;
     struct s_140c8c650_0 *v2;
@@ -19,9 +19,9 @@ void sub_1433cfcc0(void *a1)
         sub_14052a0c0(*(uint64_u *)&g_14ab56e30, v1, v1->f0xc0_16, 0x30023, 1, 1, 1, 1, 5);
         v2 = (struct s_140c8c650_0 *)sub_144eb34d0(v1->f0x9c_32);
         if (v2 == NULL) {
-            return;
+            return (uint64_t)v2;
         }
     }
-    sub_140c8c650(v2, 1, 0xffffffff, 0xffffffff, 1, 0, 1);
-    return;
+    v2 = (struct s_140c8c650_0 *)sub_140c8c650(v2, 1, 0xffffffff, 0xffffffff, 1, 0, 1);
+    return (uint64_t)v2;
 }

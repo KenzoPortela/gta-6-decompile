@@ -40,7 +40,7 @@ extern uint32_t g_147c747e4;
 
 int32_t sub_1452c97b0(struct s_1452c97b0_0 *a1, void *a2, void *a3);
 int32_t sub_1452c9860(struct s_1452c9860_0 *a1, uint32_t a2);
-float sub_1452c98b0(struct s_1452c98b0_0 *a1, void *a2, void *a3, void *a4);
+void sub_1452c98b0(struct s_1452c98b0_0 *a1, void *a2, void *a3, void *a4);
 int32_t sub_1452c99b0(struct s_1452c99b0_0 *a1);
 int8_t sub_1452c9ab0(struct s_1452c9ab0_0 *a1);
 

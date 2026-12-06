@@ -14,7 +14,7 @@ struct class_146632fc0 *sub_14457a810(struct class_146632fc0 *a1, uint32_t a2)
         VCALL(v1, 2)(v1);
     }
     if (a2 != 0) {
-        sub_144d9c130(a1);
+        sub_144d9c130(a1, 40);
     }
     return a1;
 }

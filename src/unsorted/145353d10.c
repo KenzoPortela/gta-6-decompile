@@ -280,7 +280,7 @@ void sub_145353d10(struct s_145353d10_0 *a1)
     return;
 }
 
-int32_t sub_145354820(struct s_145354820_0 *a1, uint8_t a2)
+void sub_145354820(struct s_145354820_0 *a1, uint8_t a2)
 {
     uint64_t v1;
 
@@ -336,7 +336,7 @@ int32_t sub_145354820(struct s_145354820_0 *a1, uint8_t a2)
     a1->f0x7d0_64 = 0x7f7fffff7f7fffff;
     a1->f0x7d8_16 = 0;
     a1->f0x7da_8 = 0;
-    return 0;
+    return;
 }
 
 int8_t sub_1453549c0(uint32_t a1, void *a2, void *a3, uint8_t a4)

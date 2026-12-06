@@ -28,8 +28,10 @@ void sub_141391620(void *a1)
 
 void sub_141391660(struct s_141391660_0 *a1)
 {
+    uint8_t v1;
+
     if (a1->f0x1c_8 != 0) {
-        a1->f0x1c_8 = a1->f0x1c_8 - 1;
+        v1 = atomic_add8((uint64_t)&a1->f0x1c_8, 255);
     }
     return;
 }

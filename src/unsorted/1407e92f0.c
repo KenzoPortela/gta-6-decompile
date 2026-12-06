@@ -3,7 +3,7 @@
 #include "unsorted/1407e92f0.h"
 #include "unsorted/1407e93b0.h"
 
-void sub_1407e92f0(void *a1, void *a2, void *a3, void *a4, uint32_t a5, uint32_t a6)
+uint64_t sub_1407e92f0(void *a1, void *a2, void *a3, void *a4, uint32_t a5, uint32_t a6)
 {
     uint32_t v1, v2;
     uint64_t v3;
@@ -21,7 +21,7 @@ void sub_1407e92f0(void *a1, void *a2, void *a3, void *a4, uint32_t a5, uint32_t
     } else {
         VCALL(v4, 9)(v4);
         VCALL(v4, 10)(v4, a1, a2, v1, v2);
-        VCALL(v4, 11)(v4, a3, a4, v1, v2);
+        v4 = (void *)VCALL(v4, 11)(v4, a3, a4, v1, v2);
     }
-    return;
+    return (uint64_t)v4;
 }

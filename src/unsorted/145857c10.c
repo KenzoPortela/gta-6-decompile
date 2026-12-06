@@ -87,18 +87,13 @@ void sub_145857de0(struct s_145857de0_0 *a1, uint32_t a2, struct s_145857de0_2 *
     return;
 }
 
-uint128_t sub_145857e00(struct s_145857e00_0 *a1, uint32_t a2, struct s_145857e00_2 *a3, uint128_t a4)
+void sub_145857e00(struct s_145857e00_0 *a1, uint32_t a2, struct s_145857e00_2 *a3, float a4)
 {
-    uint128_t xmm0;
-    float v1;
-
     if (a2 == 1) {
         a3->f0x10_32 = a1->f0x0_32;
-        v1 = as_f32((uint32_t)a4) * a1->f0x4_f32;
-        a3->f0x14_f32 = v1;
-        xmm0 = insert128(a4, as_u32(v1), 0, 32);
+        a3->f0x14_f32 = a4 * a1->f0x4_f32;
     }
-    return xmm0;
+    return;
 }
 
 void sub_145857e20(struct s_145857e20_0 *a1, uint32_t a2, struct s_145857e20_2 *a3)
@@ -132,23 +127,19 @@ void sub_145857e70(uint32_t a1, uint32_t a2, void *a3)
     return;
 }
 
-int8_t sub_145857eb0(struct s_145857eb0_0 *a1, struct s_145857eb0_1 *a2, float a3)
+void sub_145857eb0(struct s_145857eb0_0 *a1, struct s_145857eb0_1 *a2, float a3)
 {
-    uint8_t v1, v2, v3;
+    uint8_t v1;
 
     v1 = a1->f0x0_8;
     a2->f0x80_8 = v1;
-    if (v1 != 1) {
-        v2 = v1;
-    } else {
+    if (v1 == 1) {
         a2->f0x84_f32 = a3 * a1->f0x4_f32;
         a2->f0x88_32 = a1->f0x8_32;
         *(uint128_t *)((void *)a2 + 144) = v_fmul32x4(v_sitof32x4(pshufb(*(uint128_u *)a1, u128(0x8080800f8080800e, 0x8080800d8080800c))), u128(0x3b8080813b808081, 0x3b8080813b808081));
-        v3 = a1->f0x10_8;
-        a2->f0xa0_8 = v3;
-        v2 = v3;
+        a2->f0xa0_8 = a1->f0x10_8;
     }
-    return v2;
+    return;
 }
 
 int32_t sub_145857f10(struct s_145857f10_0 *a1, struct s_145857f10_1 *a2)

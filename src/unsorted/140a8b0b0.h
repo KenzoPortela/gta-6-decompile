@@ -19,9 +19,9 @@ uint64_t sub_140a8b280(struct s_1440ab850_0 *a1, void *a2);
 void sub_140a8b2d0(struct s_144da64b0_0 *a1, void *a2);
 void sub_140a8b330(struct s_144da64b0_0 *a1, void *a2);
 void sub_140a8b380(struct s_1440ab850_0 *a1, uint32_t a2);
-void sub_140a8b3f0(struct s_1440ab850_0 *a1, uint32_t a2);
+uint64_t sub_140a8b3f0(struct s_1440ab850_0 *a1, uint32_t a2);
 void sub_140a8b460(struct s_144da64b0_0 *a1, void *a2);
-void sub_140a8b4c0(struct s_1440ab850_0 *a1, uint32_t a2);
+uint64_t sub_140a8b4c0(struct s_1440ab850_0 *a1, uint32_t a2);
 void sub_140a8b530(struct s_144da64b0_0 *a1, void *a2);
 
 #ifdef __cplusplus

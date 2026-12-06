@@ -51,7 +51,7 @@ void sub_1425f51e0(void *a1, struct s_1425f51e0_1 *a2, struct s_1425f51e0_2 *a3)
         v7 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);
         v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
         v9 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7)));
-        v10 = sub_141c13070(!(25.0f >= v9) ? (!(625.0f >= v9) ? (uint32_t)0xe24d9586 : 0x4a0a5d89) : 0x116489f8);
+        v10 = sub_141c13070(!(25.0f >= v9) ? (!(625.0f >= v9) ? (uint32_t)0xe24d9586 : 0x4a0a5d89) : 0x116489f8, __noarg);
         if ((uint32_t)v10 != 0) {
             sub_140b2cb00((uint32_t)v10, 0, 0, 1.0f, 0);
             local_48 = *(uint128_t *)a1;

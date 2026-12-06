@@ -14,41 +14,43 @@ void class_146699ce0::vf13()
     if (v1 == NULL) {
         return;
     }
-    sub_140c40bc0(((struct s_140c40bc0_0 *)(((char *)((void *)v1)) + 560)));
-    sub_140c40b50(((struct s_140c40b50_0 *)(this->f0x90_64))); return;
+    sub_140c40bc0((void *)v1 + 560);
+    sub_140c40b50(this->f0x90_64); return;
 }
 
-void sub_140c40b50(struct s_140c40b50_0 *a1)
+int32_t sub_140c40b50(struct s_140c40b50_0 *a1)
 {
-    int32_t v1, v3;
-    int64_t v2;
+    int32_t v1;
+    uint32_t v2;
+    int64_t v3;
     void *v4;
 
     v1 = a1->f0x7d0_32;
     if (v1 <= 0) {
+        v2 = v1;
         a1->f0x7d0_32 = 0;
-        return;
+        return v2;
     }
-    v2 = 0;
-    v3 = v1;
+    v3 = 0;
+    v2 = v1;
     for (;;) {
-        v4 = ((char *)((void *)a1)) + (v2 << 3);
-        if (*(uint16_u *)(((char *)(v4)) + 1794) != 0) {
-            sub_144fe1540(((struct class_14668ad08 *)(*(uint64_u *)&g_14a95dee0 + 0x20ba0)), *(uint32_u *)(((char *)(v4)) + 1792));
-            v3 = a1->f0x7d0_32;
+        v4 = (void *)a1 + (v3 << 3);
+        if (*(uint16_u *)(v4 + 1794) != 0) {
+            sub_144fe1540(*(uint64_u *)&g_14a95dee0 + 0x20ba0, *(uint32_u *)(v4 + 1792));
+            v2 = a1->f0x7d0_32;
         }
-        v2 = v2 + 1;
-        if (v2 >= v3) break;
+        v3 = v3 + 1;
+        if (v3 >= (int32_t)v2) break;
     }
     a1->f0x7d0_32 = 0;
-    return;
+    return v2;
 }
 
 void sub_140c40bc0(struct s_140c40bc0_0 *a1)
 {
     uint32_t v1;
-    uint64_t v2;
-    void *v3;
+    uint64_t v2, v3;
+    void *v4;
 
     a1->f0xcc_32 = 0;
     a1->f0xb4_32 = 0x3f800000;
@@ -57,14 +59,15 @@ void sub_140c40bc0(struct s_140c40bc0_0 *a1)
         a1->f0x4_32 = 0;
         return;
     }
-    v2 = 0;
+    v2 = (uint64_t)v1 << 3;
+    v3 = 0;
     for (;;) {
-        v3 = *(ptr_u *)(((char *)((void *)a1)) + v2 + 8);
-        if (v3 != NULL) {
-            sub_1404c30c0(v3, 224);
+        v4 = *(ptr_u *)((void *)a1 + v3 + 8);
+        if (v4 != NULL) {
+            sub_1404c30c0(v4, 224);
         }
-        v2 = v2 + 8;
-        if ((uint64_t)v1 << 3 == v2) break;
+        v3 = v3 + 8;
+        if (v2 == v3) break;
     }
     a1->f0x4_32 = 0;
     return;

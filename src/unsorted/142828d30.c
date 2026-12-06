@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/142828d30.h"
 #include "unsorted/140001000.h"
+#include "unsorted/14000aa70.h"
 #include "unsorted/140040480.h"
 #include "unsorted/14025cfe0.h"
 #include "unsorted/144e72cf0.h"
@@ -14,12 +15,13 @@ int32_t sub_142828d30(struct s_142828d30_0 *a1)
 {
     uint64_t rbx;
     struct s_1453219e0_0 *v1;
-    uint64_t v2, v4, v10, v15, v16;
-    uint32_t v3, v6, v7, v8, v17;
+    uint64_t v2, v4, v11, v17;
+    uint32_t v3, v6, v7, v8, v9, v18;
     struct s_142828d30_32 *v5;
-    void *v9, *v11, *v12;
-    uint8_t v13, v14;
-    struct s_145234970_0 *v18;
+    void *v10, *v12, *v13;
+    uint8_t v14, v15;
+    struct s_1451ae730_16 *v16;
+    struct s_145234970_0 *v19;
 
     if (a1->f0x24_32 == 0) {
         rbx = 0;
@@ -38,34 +40,35 @@ int32_t sub_142828d30(struct s_142828d30_0 *a1)
         v7 = (v6 >> 17) & 0x3ff;
         if (v7 != v3 >> 22) goto continue_b16;
         v8 = v5->f0x30_32;
-        if ((v6 & v8) != v8) goto continue_b16;
-        v9 = (void *)v5->f0x0_64;
-        if (v9 == NULL) goto continue_b16;
-        v10 = (uint32_t)v4 * v5->f0x8_32;
-        v11 = v9 + v10;
-        v12 = v11 + 48;
-        v13 = *(uint8_t *)v12;
-        if (v13 != 3) {
-            v14 = v13;
+        v9 = v6 & v8;
+        if (v9 != v8) goto continue_b16;
+        v10 = (void *)v5->f0x0_64;
+        if (v10 == NULL) goto continue_b16;
+        v11 = (uint32_t)v4 * v5->f0x8_32;
+        v12 = v10 + v11;
+        v13 = v12 + 48;
+        v14 = *(uint8_t *)v13;
+        if (v14 != 3) {
+            v15 = v14;
         } else {
-            v15 = sub_1451ae730(v11, __noarg, __noarg, v7);
-            if (v15 != 0) {
+            v16 = (struct s_1451ae730_16 *)sub_1451ae730(v12, (uint8_t)v8, (uint8_t)v9, v7);
+            if (v16 != NULL) {
                 rbx = (rbx & 0xffffffffffffff00) | 1;
                 return rbx;
             }
-            v14 = *(uint8_t *)v12;
+            v15 = *(uint8_t *)v13;
         }
-        if (v14 != 2) goto continue_b16;
-        v16 = sub_145234970(v11, 0, 0);
+        if (v15 != 2) goto continue_b16;
+        v17 = sub_145234970(v12, 0, 0);
         rbx = (rbx & 0xffffffffffffff00) | 1;
-        if (v16 != 0) {
+        if (v17 != 0) {
             return rbx;
         }
-        v17 = *(uint32_u *)(v11 + 156);
-        if ((uint8_t)sub_1452efd70(v17) == 0) goto continue_b16;
-        v18 = (struct s_145234970_0 *)sub_144e72cf0(v17);
-        if (v18 != NULL) {
-            if (sub_145234970(v18, 0, 0) != 0) {
+        v18 = *(uint32_u *)(v12 + 156);
+        if ((uint8_t)sub_1452efd70(v18) == 0) goto continue_b16;
+        v19 = (struct s_145234970_0 *)sub_144e72cf0(v18);
+        if (v19 != NULL) {
+            if (sub_145234970(v19, 0, 0) != 0) {
                 return rbx;
             }
         }

@@ -4,7 +4,7 @@
 #include "unsorted/140004b40.h"
 #include "unsorted/140358c00.h"
 #include "unsorted/1406046c0.h"
-#include "unsorted/1406f0740.h"
+#include "unsorted/14108e940.h"
 #include "unsorted/1410cabd0.h"
 #include "unsorted/1415ad1e0.h"
 #include "unsorted/144d9dab0.h"
@@ -16,9 +16,8 @@ void sub_1458e4d40(struct s_1458e4d40_0 *a1, struct s_1458e4d40_1 *a2)
     struct s_1458e4d40_1 *v1;
     uint32_t v2, v3;
     float v4;
-    uint64_t v5;
+    uint64_t v5, v8;
     uint128_t v6, v7;
-    void *v8;
     int8_t v9;
     uint8_t v10;
     struct s_1458e4e80_0 *v11;
@@ -31,18 +30,17 @@ void sub_1458e4d40(struct s_1458e4d40_0 *a1, struct s_1458e4d40_1 *a2)
     v3 = v2 - 6;
     if (v3 > 4) {
         v4 = v1->f0xd0_f32;
-        v5 = ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v2, v1->f0xd4_32,   &v6);
+        v5 = sub_1410ced30(v2, v1->f0xd4_32,   &v6);
         v7 = insert128(v6, as_u32(as_f32((uint32_t)v6) * v4), 0, 32);
     } else {
         v7 = v1->f0xd8_32;
     }
-    v8 = (void *)a1 + 16;
+    v8 = (uint64_t)a1 + 16;
     *(uint128_t *)v8 = v_shuffle32x4(*(uint128_t *)((void *)v1 + 32), v7, 0, 1, 2, 4);
     v9 = a1->f0xb4_8;
+    v10 = v9;
     if (v9 < 0) {
-        if (v1->f0xb8_64 != (uint64_t)v8) {
-            v10 = v9;
-        } else {
+        if (v1->f0xb8_64 == v8) {
             sub_1406048f0(v1);
             v10 = a1->f0xb4_8;
         }
@@ -54,7 +52,7 @@ void sub_1458e4d40(struct s_1458e4d40_0 *a1, struct s_1458e4d40_1 *a2)
             sub_145aa2b30(a1);
         }
     } else {
-        a2->f0xb8_64 = (uint64_t)v8;
+        a2->f0xb8_64 = v8;
     }
     v11 = (struct s_1458e4e80_0 *)a1->f0xc0_64;
     if (v11 == NULL) {

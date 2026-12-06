@@ -11,7 +11,7 @@ struct s_1409ef500_0 *sub_1409ef500(struct s_1409ef500_0 *a1, struct s_1409ef500
 {
     uint32_t v1;
     uint64_t v2, v4;
-    void *v3, *v5, *v6;
+    void *v3, *v5, *v6, *v7;
 
     *(uint128_u *)a1 = 0;
     v1 = a2->f0x4_32;
@@ -29,8 +29,9 @@ struct s_1409ef500_0 *sub_1409ef500(struct s_1409ef500_0 *a1, struct s_1409ef500
     v5 = (void *)(v4 + 72);
     v6 = v3 + 72;
     do {
+        v7 = v5 - 72;
         if ((uint64_t)v5 != 72) {
-            sub_1409ef5a0(v5 - 72, v6 - 72);
+            sub_1409ef5a0(v7, v6 - 72);
             *(uint128_u *)(v5 - 16) = *(uint128_u *)(v6 - 16);
             sub_1409ef500(v5, v6);
         }

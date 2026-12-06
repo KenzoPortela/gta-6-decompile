@@ -16,10 +16,10 @@ void class_14654fca0::sub_142099620()
         if (this->f0x2c0_64 != 0) {
             v1 = (struct s_142099620_32 *)this->f0x270_64;
             if ((v1->f0x110_8 & 2) != 0) {
-                sub_140070a30(&local_18, ((void *)(v1->f0x124_32 + v1->f0xf0_64)), v1->f0x118_32, 1);
+                sub_140070a30(&local_18, v1->f0x124_32 + v1->f0xf0_64, v1->f0x118_32, 1);
                 v2 = local_18;
                 this->f0x2c8_64 = v2;
-                sub_1400709f0(((void *)(this->f0x2c0_64)), *(uint32_u *)(this->f0x270_64 + 280), v2);
+                sub_1400709f0(this->f0x2c0_64, *(uint32_u *)(this->f0x270_64 + 280), v2);
                 this->f0x2d8_8 = 1;
             }
         }

@@ -6,7 +6,7 @@
 #include "unsorted/145014420.h"
 #include "unsorted/145d9b6b0.h"
 
-void sub_143a13500(void *a1, struct s_143a13500_1 *a2)
+int8_t sub_143a13500(void *a1, struct s_143a13500_1 *a2)
 {
     struct s_143a13500_32 *v1;
     uint32_t v2;
@@ -14,6 +14,7 @@ void sub_143a13500(void *a1, struct s_143a13500_1 *a2)
     void *v4;
     float v6, v8, v9;
     uint128_t v7;
+    uint8_t v10;
     uint128_t local_78;
     uint128_t local_68;
     uint128_t local_58;
@@ -53,6 +54,7 @@ void sub_143a13500(void *a1, struct s_143a13500_1 *a2)
     *(float_u *)(v5 + 48) = *(float_u *)(g_146521450 + ((uint64_t)a2->f0x19_8 << 2)) - v8;
     v9 = *(float_u *)(g_146521450 + ((uint64_t)a2->f0x1a_8 << 2));
     *(float_u *)(v5 + 52) = v9;
-    *(float_u *)(v5 + 56) = *(float_u *)(g_146521450 + ((uint64_t)a2->f0x1b_8 << 2)) - v9;
-    return;
+    v10 = a2->f0x1b_8;
+    *(float_u *)(v5 + 56) = *(float_u *)(g_146521450 + ((uint64_t)v10 << 2)) - v9;
+    return v10;
 }

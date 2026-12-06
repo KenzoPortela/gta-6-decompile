@@ -6,7 +6,7 @@
 
 void sub_1448895c0(struct s_1448895c0_0 *a1)
 {
-    uint8_t v1;
+    uint8_t v1, v2;
     uint8_t local_30[48];
 
     *(uint64_u *)&local_30[4] = 3;
@@ -18,9 +18,10 @@ void sub_1448895c0(struct s_1448895c0_0 *a1)
     *(uint64_u *)&local_30[40] = 0;
     *(uint32_u *)local_30 = a1->f0x8_32;
     v1 = a1->f0xc_8;
-    *(uint8_t *)&local_30[16] = v1 ^ 1;
+    v2 = v1 ^ 1;
+    *(uint8_t *)&local_30[16] = v2;
     *(uint8_t *)&local_30[15] = v1;
     *(uint8_t *)&local_30[17] = 1;
-    sub_141a899a0(a1->f0x0_64, local_30);
+    sub_141a899a0(a1->f0x0_64, local_30, v2);
     return;
 }

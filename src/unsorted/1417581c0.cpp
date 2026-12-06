@@ -7,7 +7,7 @@
 #include "unsorted/141758170.h"
 #include "unsorted/144fab520.h"
 
-void class_146204a30::vf2()
+uint64_t class_146204a30::vf2()
 {
     struct s_144fac3c0_0 *v1;
     struct class_146204a30 *v2;
@@ -16,12 +16,12 @@ void class_146204a30::vf2()
     if (v1 != NULL) {
         v2 = (struct class_146204a30 *)sub_144fac3c0(v1, 168, 16);
         if (v2 != NULL) {
-            v2->vt = ((struct class_146204a30_vtbl *)((void *)&g_146204a50));
+            v2->vt = (void *)&g_146204a50;
             v2->f0x8_64 = this->f0x8_64;
-            v2->vt = ((struct class_146204a30_vtbl *)((void *)&g_146204a30));
-            memcpy(((char *)((void *)v2)) + 16, ((char *)((void *)this)) + 16, 148);
-            return;
+            v2->vt = (void *)&g_146204a30;
+            memcpy((void *)v2 + 16, (void *)this + 16, 148);
+            return (uint64_t)v2;
         }
     }
-    return;
+    return 0;
 }

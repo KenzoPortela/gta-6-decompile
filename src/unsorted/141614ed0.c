@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141614ed0.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140018d40.h"
 #include "unsorted/1400554e0.h"
 #include "unsorted/1400f0e10.h"
@@ -23,15 +24,16 @@ void sub_141614ed0(struct s_141614ed0_0 *a1)
 
 void sub_141614f30(uint32_t a1, struct s_145376d50_0 *a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a1 != 0) {
         v1 = (uint64_t)a1 << 3;
         for (;;) {
             sub_145376d50(a2);
-            if (v1 == 8) break;
             a2 = (void *)a2 + 8;
-            v1 = v1 - 8;
+            v2 = v1 - 8;
+            if (v1 == 8) break;
+            v1 = v2;
         }
     }
     return;
@@ -39,15 +41,16 @@ void sub_141614f30(uint32_t a1, struct s_145376d50_0 *a2)
 
 void sub_141614f70(uint32_t a1, struct s_144de8220_0 *a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a1 != 0) {
         v1 = (uint64_t)a1 << 4;
         for (;;) {
             sub_144de8220(a2);
-            if (v1 == 16) break;
             a2 = (void *)a2 + 16;
-            v1 = v1 - 16;
+            v2 = v1 - 16;
+            if (v1 == 16) break;
+            v1 = v2;
         }
     }
     return;
@@ -55,15 +58,16 @@ void sub_141614f70(uint32_t a1, struct s_144de8220_0 *a2)
 
 void sub_141614fb0(uint32_t a1, struct s_140b2ab70_0 *a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a1 != 0) {
         v1 = (uint64_t)a1 << 3;
         for (;;) {
             sub_140b2ab70(a2);
-            if (v1 == 8) break;
             a2 = (void *)a2 + 8;
-            v1 = v1 - 8;
+            v2 = v1 - 8;
+            if (v1 == 8) break;
+            v1 = v2;
         }
     }
     return;
@@ -71,15 +75,16 @@ void sub_141614fb0(uint32_t a1, struct s_140b2ab70_0 *a2)
 
 void sub_141614ff0(uint32_t a1, struct s_142badb70_0 *a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a1 != 0) {
         v1 = (uint64_t)a1 << 3;
         for (;;) {
             sub_142badb70(a2);
-            if (v1 == 8) break;
             a2 = (void *)a2 + 8;
-            v1 = v1 - 8;
+            v2 = v1 - 8;
+            if (v1 == 8) break;
+            v1 = v2;
         }
     }
     return;
@@ -87,15 +92,16 @@ void sub_141614ff0(uint32_t a1, struct s_142badb70_0 *a2)
 
 void sub_141615030(uint32_t a1, struct s_140018d40_0 *a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a1 != 0) {
         v1 = (uint64_t)a1 << 4;
         for (;;) {
             sub_140018d40(a2);
-            if (v1 == 16) break;
             a2 = (void *)a2 + 16;
-            v1 = v1 - 16;
+            v2 = v1 - 16;
+            if (v1 == 16) break;
+            v1 = v2;
         }
     }
     return;
@@ -103,15 +109,16 @@ void sub_141615030(uint32_t a1, struct s_140018d40_0 *a2)
 
 void sub_141615070(uint32_t a1, struct s_14150de40_0 *a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a1 != 0) {
         v1 = (uint64_t)a1 << 3;
         for (;;) {
             sub_14150de40(a2);
-            if (v1 == 8) break;
             a2 = (void *)a2 + 8;
-            v1 = v1 - 8;
+            v2 = v1 - 8;
+            if (v1 == 8) break;
+            v1 = v2;
         }
     }
     return;

@@ -15,16 +15,14 @@ uint64_t sub_14586f440(struct s_14586f440_0 *a1)
 
     sub_14586f4b0(a1);
     if (a1->f0x48_64 != 0) {
-        sub_144042420(((char *)((void *)a1)) + 72);
+        sub_144042420((void *)a1 + 72);
     }
     v1 = (struct s_14586f440_32 *)a1->f0x20_64;
     if (v1 != NULL) {
-        v2 = v1->f0x8_32;
-        v1->f0x8_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 1)(v1);
-            v3 = v1->f0xc_32;
-            v1->f0xc_32 = v3 - 1;
+            v3 = atomic_add32((uint64_t)&v1->f0xc_32, 0xffffffff);
             if (v3 == 1) {
                 VCALL(v1, 2)(v1);
             }

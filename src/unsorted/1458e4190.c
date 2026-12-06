@@ -27,7 +27,7 @@ int32_t sub_1458e4190(struct class_14652e0f0 *a1)
     if (v3 != NULL && (a1->f0xca_8 & 1) == 0) {
         if ((v3->f0xd0_32 & 0x7ff) != 114) {
             v4 = a1->f0xd4_f32 * 1000.0f;
-            if (v4 > (float)(int64_t)(uint64_t)(uint32_t)VCALL(v1, 7)(v1)) {
+            if (v4 > (float)(int64_t)(uint64_t)((uint32_t (*)(FD_ANYARGS))VCALL(v1, 7))(v1)) {
                 return v2;
             }
         }

@@ -2,9 +2,10 @@
 #include "imports.h"
 #include "unsorted/1452a41e0.h"
 #include "unsorted/140003c80.h"
+#include "unsorted/140004ce0.h"
 #include "unsorted/14048de20.h"
 
-void sub_1452a41e0(struct s_1452a41e0_0 *a1, void *a2)
+void sub_1452a41e0(struct s_1452a41e0_0 *a1, struct s_1452a41e0_1 *a2)
 {
     struct s_14048de20_0 *v1;
     uint128_t v2, v3, v4, v5, v6;
@@ -23,5 +24,5 @@ void sub_1452a41e0(struct s_1452a41e0_0 *a1, void *a2)
     *(uint128_t *)((void *)v1 + 32) = v_fmul32x4(v_fadd32x4(v2, v3), u128(0x3f0000003f000000, 0x3f0000003f000000));
     *(uint128_t *)((void *)v1 + 48) = v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v4, v6, u128(0xbf800000bf800000, 0xbf800000bf800000))), v6, v6), u128(0x477ffe00477ffe00, 0x477ffe00477ffe00));
     *(uint128_t *)((void *)v1 + 64) = v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v5), u128(0x477ffe00477ffe00, 0x477ffe00477ffe00), u128(0x3f8000003f800000, 0x3f8000003f800000)), v5, v5), v4);
-    sub_14048de20(a1->f0xa0_64, *(uint64_u *)a2); return;
+    sub_14048de20(a1->f0xa0_64, a2->f0x0_64, (uint8_t)a2->f0x8_32); return;
 }

@@ -45,9 +45,9 @@ struct class_146699e40;
 
 extern const uint8_t g_14633b800[];
 
-uint128_t sub_144eddd90(struct s_144eddd90_0 *a1, void *a2, struct s_144ede150_2 *a3, uint8_t a4, uint8_t a5);
+void sub_144eddd90(struct s_144eddd90_0 *a1, void *a2, struct s_144ede150_2 *a3, uint8_t a4, uint8_t a5);
 int8_t sub_144eddfa0(uint8_t a1);
-uint128_t sub_144eddfb0(struct s_144eddfb0_0 *a1, void *a2);
+void sub_144eddfb0(struct s_144eddfb0_0 *a1, void *a2);
 void sub_144ede010(struct s_144ede010_0 *a1, void *a2, void *a3);
 void sub_144ede0a0(struct s_144ede0a0_0 *a1, struct s_144ede150_2 *a2);
 void sub_144ede150(void *a1, struct s_144ede150_1 *a2, struct s_144ede150_2 *a3, void *a4, uint64_t a5, uint8_t a6);

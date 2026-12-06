@@ -10,14 +10,14 @@
 #include "unsorted/144dd1a60.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_140314510(void *a1, struct s_140314510_1 *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint8_t a7)
+uint64_t sub_140314510(void *a1, struct s_140314510_1 *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint8_t a7)
 {
     void *v1, *v3, *v4, *v38;
     uint32_t v2, v8, v9, v10, v13, v22, v23, v24, v27, v28, v37;
-    uint8_t v5, v41;
+    uint8_t v5, v42;
     struct s_140314510_34 *v6, *v20;
     struct s_144dd1a60_0 *v7, *v21;
-    uint64_t v11, v12, v25, v26, v36, v39, v40, v42, v43;
+    uint64_t v11, v12, v25, v26, v36, v39, v40, v41, v43, v44;
     struct s_140314510_37 *v14, *v29;
     uint128_t v15, v16, v17, v18, v30, v31, v32, v33;
     float v19, v34;
@@ -153,20 +153,21 @@ void sub_140314510(void *a1, struct s_140314510_1 *a2, void *a3, void *a4, uint6
     v36 = local_88;
     v37 = v35->f0x3c_32;
     if (v37 == 0) {
-        return;
+        return (uint64_t)v35;
     }
     v38 = (void *)v35->f0x40_64;
-    v39 = 0;
+    v39 = (uint64_t)v37 << 3;
+    v40 = 0;
     do {
-        v40 = *(uint64_u *)(v38 + v39);
-        if (v40 != 0) {
-            v41 = a7;
-            v42 = local_80;
-            v43 = a6;
+        v41 = *(uint64_u *)(v38 + v40);
+        if (v41 != 0) {
+            v42 = a7;
+            v43 = local_80;
+            v44 = a6;
             local_68 = *(uint128_t *)a1;
-            sub_140314510(&local_68, v40, v42, v36, v1, v43, v41);
+            v35 = (struct s_140314510_42 *)sub_140314510(&local_68, v41, v43, v36, v1, v44, v42);
         }
-        v39 = v39 + 8;
-    } while ((uint64_t)v37 << 3 != v39);
-    return;
+        v40 = v40 + 8;
+    } while (v39 != v40);
+    return (uint64_t)v35;
 }

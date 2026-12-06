@@ -12,28 +12,29 @@
 #include "unsorted/144e98dd0.h"
 #include "unsorted/145828b60.h"
 
-void sub_145834c40(struct s_145834c40_0 *a1, uint64_t a2, struct s_145834c40_2 *a3)
+uint64_t sub_145834c40(struct s_145834c40_0 *a1, uint64_t a2, struct s_145834c40_2 *a3)
 {
-    uint32_t v1;
-    void *v2, *v3;
+    uint64_t v1, v4;
+    uint32_t v2;
+    void *v3;
 
     a3->f0x8_64 = a2;
-    ((struct class_146378490 *)((struct class_146378490 *)a3))->vf1();
-    v1 = a1->f0xc_32;
-    if (v1 != 0) {
-        v2 = (void *)a1->f0x10_64;
-        v3 = v2;
+    v1 = ((struct class_146378490 *)((struct class_146378490 *)a3))->vf1();
+    v2 = a1->f0xc_32;
+    if (v2 != 0) {
+        v3 = (void *)a1->f0x10_64;
+        v4 = ((uint64_t)v2 << 4) + (uint64_t)v3;
         do {
-            ((fn_t)*(uint64_u *)(((char *)(v3)) + 8))(*(uint64_u *)v3, a3);
-            v3 = ((char *)(v3)) + 16;
-        } while ((uint64_t)v3 != ((uint64_t)v1 << 4) + (uint64_t)v2);
+            v1 = ((fn_t)*(uint64_u *)(v3 + 8))(*(uint64_u *)v3, a3);
+            v3 = v3 + 16;
+        } while ((uint64_t)v3 != v4);
     }
-    return;
+    return v1;
 }
 
 void sub_145834c90(struct s_145834c90_0 *a1, uint64_t a2)
 {
-    sub_145834cb0(a1->f0x4_32, ((struct s_145834cb0_1 *)(a1->f0x8_64)), a2); return;
+    sub_145834cb0(a1->f0x4_32, a1->f0x8_64, a2); return;
 }
 
 void sub_145834cb0(int32_t a1, struct s_145834cb0_1 *a2, uint64_t a3)
@@ -48,7 +49,7 @@ void sub_145834cb0(int32_t a1, struct s_145834cb0_1 *a2, uint64_t a3)
         if (v1 != NULL) {
             v2 = (struct s_144e98dd0_0 *)v1->f0x10_64;
             if (v2 != NULL) {
-                v3 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499ab248));
+                v3 = *(ptr_u *)&g_1499ab248;
                 v4 = (a3 - v3->f0x0_64) / v3->f0x8_32;
                 sub_144e98dd0(v2, v4, 1); return;
             }
@@ -57,7 +58,7 @@ void sub_145834cb0(int32_t a1, struct s_145834cb0_1 *a2, uint64_t a3)
     return;
 }
 
-void class_146378490::vf1()
+uint64_t class_146378490::vf1()
 {
     uint64_t rax;
     uint8_t v1;
@@ -65,7 +66,7 @@ void class_146378490::vf1()
     v1 = *(uint8_t *)&g_14a1e8941;
     *(uint8_t *)&g_14a1e8941 = ((rax & 0xffffffffffffff00) | v1) + 1;
     this->f0x1450_8 = v1;
-    sub_145828ea0(((char *)((void *)this)) + 4496);
-    sub_141aef780(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 4480)));
-    sub_141aef9a0(this->f0x8_64 & 0xfffffffffffffff0); return;
+    sub_145828ea0((void *)this + 4496);
+    sub_141aef780((void *)this + 4480);
+    return sub_141aef9a0(this->f0x8_64 & 0xfffffffffffffff0);
 }

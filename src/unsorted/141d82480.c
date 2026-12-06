@@ -14,11 +14,11 @@
 
 void sub_141d82480(void)
 {
-    void *v1, *v6;
+    void *v1, *v7;
     struct s_141d82480_32 *v2;
-    uint32_t v3;
-    uint64_t v4, v7;
-    struct s_141d82480_33 *v5;
+    uint32_t v3, v5;
+    uint64_t v4, v8;
+    struct s_141d82480_33 *v6;
     uint8_t local_e8[32];
     uint8_t local_c8[32];
     uint8_t local_a8[32];
@@ -50,22 +50,23 @@ void sub_141d82480(void)
         v3 = v2->f0x4_32 + 1;
         v4 = 0xffffffffffffff40;
         for (;;) {
+            v5 = v3 - 1;
             if (v3 == 1) {
-                v5 = (void *)v2 + 96;
+                v6 = (void *)v2 + 96;
                 break;
             }
-            v6 = (void *)v2->f0x8_64;
-            v7 = v4 + 192;
-            if (*(uint32_u *)(v6 + v4 + 336) == 514) {
-                v5 = v6 + v7;
+            v7 = (void *)v2->f0x8_64;
+            v8 = v4 + 192;
+            if (*(uint32_u *)(v7 + v4 + 336) == 514) {
+                v6 = v7 + v8;
                 break;
             }
-            v3 = v3 - 1;
-            v4 = v7;
+            v3 = v5;
+            v4 = v8;
         }
         sub_1403c9020(local_68);
-        if (v5->f0x94_32 != -1) {
-            sub_145b25910(v5, v1);
+        if (v6->f0x94_32 != -1) {
+            sub_145b25910(v6, v1);
         }
     }
     *(ptr_u *)&g_147c32a30 = v1;

@@ -4,7 +4,7 @@
 #include "unsorted/140260530.h"
 #include "unsorted/1414ede50.h"
 
-void class_1465a9c60::vf31()
+int8_t class_1465a9c60::vf31()
 {
-    this->vf1(); return;
+    return this->vf1();
 }

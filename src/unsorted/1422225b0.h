@@ -22,7 +22,7 @@ struct class_14618df20;
 
 extern const uint8_t g_14618df20[];
 
-void sub_1422225b0(void);
+struct class_14618df20 *sub_1422225b0(void);
 void sub_1422225e0(uint64_t a1, struct class_14618df20 *a2);
 
 #ifdef __cplusplus

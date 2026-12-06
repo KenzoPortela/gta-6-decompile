@@ -5,8 +5,8 @@
 #include "unsorted/140004b40.h"
 #include "unsorted/140018d40.h"
 #include "unsorted/1400535c0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/1400fbb70.h"
-#include "unsorted/1401774e0.h"
 #include "unsorted/140438fa0.h"
 #include "unsorted/140a76730.h"
 #include "unsorted/140be7770.h"
@@ -49,7 +49,7 @@ void sub_1426b0510(struct s_1426b0510_0 *a1, struct s_1426b0510_1 *a2, uint8_t a
     v5 = a1->f0x8b6_8;
     v6 = (struct s_1426b0510_32 *)a1->f0x8a0_64;
     local_49 = a3;
-    if ((uint8_t)VTCALL(v1, 52)(a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VTCALL(v1, 52))(a2)   == 0) {
         v7 = (void *)a1 + 64;
         if (v6 == NULL) {
             sub_1412f5170(v7, a2, v3, v4);
@@ -88,7 +88,7 @@ void sub_1426b0510(struct s_1426b0510_0 *a1, struct s_1426b0510_1 *a2, uint8_t a
         }
     }
     if (v6 == NULL) {
-        if ((uint8_t)VCALL(a2, 35)(a2, v10)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 35))(a2, v10)   == 0) {
             VCALL(a2, 99)(a2, a1->f0x30_64); return;
         }
         VCALL(a2, 141)(a2, a1->f0x30_64);
@@ -172,7 +172,7 @@ L_b12:
                 sub_141121d40(v11->f0x650_64, v24);
             }
         }
-    } else if ((uint8_t)VCALL(a2, 32)(a2, v10)   == 0) {
+    } else if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 32))(a2, v10)   == 0) {
         v23 = 1;
     } else {
         v25 = 2;
@@ -185,7 +185,7 @@ L_b12:
             sub_141f7d170(v26, v2 == 0 ? (uint64_t)v6 : 0, v5);
         }
     }
-    if ((uint8_t)VCALL(a2, 102)(a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 102))(a2)   == 0) {
         if (v6 == NULL) {
             VCALL(a2, 99)(a2, a1->f0x30_64); return;
         }

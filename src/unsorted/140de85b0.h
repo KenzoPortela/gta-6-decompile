@@ -34,7 +34,6 @@ struct s_140bf2610_0;
 
 int32_t sub_140de85b0(struct class_146627820 *a1, void *a2, void *a3, void *a4);
 int8_t sub_140de8620(void *a1, void *a2, void *a3, void *a4);
-void class_146627e80__vf35(struct class_146627e80 *self);
 double sub_140de8730(struct s_140bf49b0_0 *a1);
 double sub_140de8760(struct s_140de8760_0 *a1);
 double sub_140de87a0(struct s_140de87a0_0 *a1);

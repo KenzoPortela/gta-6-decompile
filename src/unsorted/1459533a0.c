@@ -2,14 +2,14 @@
 #include "imports.h"
 #include "unsorted/1459533a0.h"
 #include "unsorted/14002fb50.h"
-#include "unsorted/140137a80.h"
+#include "unsorted/140137a60.h"
 #include "unsorted/144d9a260.h"
 
 struct class_146402000 *sub_1459533a0(void)
 {
     struct class_146402000 *v1;
 
-    v1 = (struct class_146402000 *)sub_144d9c160(1928);
+    v1 = (struct class_146402000 *)sub_144d9c160(1928, 8);
     if (v1 != NULL) {
         sub_14002fc20((void *)v1 + 8);
         sub_14002fc20((void *)v1 + 72);

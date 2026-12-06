@@ -108,7 +108,7 @@ extern uint32_t g_14999ebbc;
 extern uint32_t g_1499f76e4;
 extern uint32_t g_1499f771c;
 
-void class_14633e180__vf6_off1(struct class_1462e6510 *self, struct s_140a5db50_1 *a2, struct s_140a5db50_2 *a3, uint64_t a4, uint64_t a5);
+int8_t class_14633e180__vf6_off1(struct class_1462e6510 *self, struct s_140a5db50_1 *a2, struct s_140a5db50_2 *a3, uint64_t a4, uint64_t a5);
 
 #ifdef __cplusplus
 }

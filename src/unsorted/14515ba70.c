@@ -23,7 +23,7 @@ void *sub_14515ba70(struct s_14515ba70_0 *a1, uint32_t a2)
     struct s_14515ba70_36 *v6;
     uint64_t v7, v10;
     uint32_t v8;
-    void *v9;
+    struct class_14663bde0 *v9;
     v256_t v13;
     uint32_t local_44;
     uint8_t local_40[12];
@@ -53,7 +53,7 @@ void *sub_14515ba70(struct s_14515ba70_0 *a1, uint32_t a2)
                     v9 = *(ptr_u *)&g_14abcc310;
                     v10 = v6->f0x20_64;
                     local_44 = 2;
-                    v4 = (struct class_146638f90 *)VCALL(v9, 14)(v9, v10, 0x6f28, &local_44);
+                    v4 = (struct class_146638f90 *)v9->vt->vf14__purecall(v9, v10, 0x6f28, &local_44);
                     v4->f0x6f20_64 = 0;
                     v11 = (struct class_146638f90 *)v6->f0x8_64;
                     *(ptr_u *)(v11 == NULL ? (uint64_t)v6 : (uint64_t)&v11->f0x6f20_64) = v4;
@@ -90,19 +90,20 @@ void *sub_14515ba70(struct s_14515ba70_0 *a1, uint32_t a2)
     return (void *)v4;
 }
 
-int32_t sub_14515bc60(void *a1, uint32_t a2, struct class_14663fbb0 *a3)
+void sub_14515bc60(void *a1, uint32_t a2, struct class_14663fbb0 *a3)
 {
     *(ptr_u *)(a1 + ((uint64_t)a2 << 3) + 40) = a3;
-    return a2;
+    return;
 }
 
 void *sub_14515bc70(struct s_14515bc70_0 *a1, struct s_14515bc70_1 *a2, uint32_t a3)
 {
     struct s_14515bc70_32 *v1, *v2, *v3;
     uint32_t v4, v5, v9;
-    void *v6, *v10, *v11, *v12;
+    struct class_14663bde0 *v6;
     struct s_14515bc70_35 *v7;
     struct s_14515bc70_33 *v8;
+    void *v10, *v11, *v12;
     uint64_t v13;
 
     v1 = (void *)a1 + 24;
@@ -119,7 +120,7 @@ void *sub_14515bc70(struct s_14515bc70_0 *a1, struct s_14515bc70_1 *a2, uint32_t
         v3 = (void *)a1 + 32;
     }
     v6 = *(ptr_u *)&g_14abcc310;
-    v7 = (struct s_14515bc70_35 *)VCALL(v6, 14)(v6, v1, 1008, 0);
+    v7 = (struct s_14515bc70_35 *)v6->vt->vf14__purecall(v6, v1, 1008, 0);
     v3->f0x0_64 = (uint64_t)v7;
     v2->f0x0_64 = (uint64_t)v7;
     v7->f0x0_64 = 0;
@@ -132,7 +133,7 @@ L_b2:
     v9 = a2->f0x8_32;
     v10 = (void *)v2 + ((uint64_t)v5 << 5);
     v11 = v10 + 16;
-    *(uint64_u *)v11 = sub_14515bd50(v8, v9);
+    *(uint64_u *)v11 = sub_14515bd50(v8, v9, __noarg);
     *(ptr_u *)(v10 + 24) = a1;
     v12 = *(ptr_u *)(v8->f0x20_64 + 24);
     if (v12 == NULL) {

@@ -57,6 +57,7 @@ void sub_14269f2d0(struct s_14269f2d0_0 *a1, struct s_144e3cb70_0 *a2, uint64_t 
     sub_1454526b0(local_158, a1, 0);
     v2 = *(ptr_u *)local_158;
     v3 = *(uint8_t *)&local_158[8];
+    v4 = v3;
     *(uint64_u *)local_130 = 0;
     *(uint8_t *)&local_130[8] = 255;
     *(uint32_u *)&local_130[12] = 0xffffffff;
@@ -64,7 +65,6 @@ void sub_14269f2d0(struct s_14269f2d0_0 *a1, struct s_144e3cb70_0 *a2, uint64_t 
     *(uint16_u *)&local_130[20] = 0;
     if (((v3 != 255) | (v2 != NULL)) == 1) {
         *(ptr_u *)&local_158[32] = a2;
-        v4 = v3;
         do {
             v5 = sub_1401c0010(v2, *(uint16_u *)(*(uint64_u *)(v2->f0x30_64 + 24) + (uint64_t)v4 * 432 + 386));
             v6 = *(ptr_u *)local_158;

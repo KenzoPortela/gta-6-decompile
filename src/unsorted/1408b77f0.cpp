@@ -25,7 +25,7 @@ int32_t class_146696ce0::vf43(struct s_14002cd70_0 *a2, uint32_t a3)
     if ((uint8_t)v2 != 0) {
         return v3;
     }
-    v4 = (uint32_t)this->vt->vf32(this, a2);
+    v4 = ((uint32_t (*)(FD_ANYARGS))this->vt->vf32)(this, a2);
     if (v4 == 3) {
         v5 = *(v256_u *)(((char *)((void *)a2)) + 80);
         *(v256_u *)&local_68[16] = *(v256_u *)(((char *)((void *)a2)) + 96);

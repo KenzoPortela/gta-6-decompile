@@ -14,7 +14,7 @@
 int32_t class_1466026f0::vf4(struct s_14004dc20_0 *a2)
 {
     struct s_1444296c0_32 *v1;
-    uint64_t v2, v5, v10;
+    uint64_t v2, v5, v10, v16;
     uint32_t v3, v4, v7, v9, v12, v13, v15;
     struct s_142ff3450_0 *v6;
     struct s_1444296c0_33 *v8;
@@ -38,7 +38,7 @@ int32_t class_1466026f0::vf4(struct s_14004dc20_0 *a2)
         v5 = 1;
         v2 = ((uint64_t)v3 & 0xffffffffffffff00) | 1;
         for (;;) {
-            v6 = ((struct s_1400016d0_33 *)(*(ptr_u *)(local_88 + (v5 << 3) + 24)));
+            v6 = *(ptr_u *)(local_88 + (v5 << 3) + 24);
             if (v6 != NULL) {
                 v7 = this->f0x18_32;
                 if (v7 == (uint32_t)sub_142ff3450(v6)) {
@@ -59,24 +59,30 @@ int32_t class_1466026f0::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    v9 = *(uint32_u *)(((char *)(sub_140081ac0(((struct s_14156c390_33 *)(v8->f0x30_64)), ((void *)(v8->f0x40_64)), v3))) + 8);
+    v9 = *(uint32_u *)(sub_140081ac0(v8->f0x30_64, v8->f0x40_64, v3) + 8);
     v10 = (uint64_t)v9 & 0x1ffff;
     if (v10 == 0x1ffff) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    v11 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v9 >> 17) & 0x1f) << 3))));
+    v11 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v9 >> 17) & 0x1f) << 3));
     if (v11 == NULL) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
     v12 = *(uint32_u *)(v11->f0x28_64 + (v10 << 2));
-    if (((v12 >> 17) & 0x3ff) == v9 >> 22 && (v13 = v11->f0x30_32, (v12 & v13) == v13)) {
+    if (((v12 >> 17) & 0x3ff) != v9 >> 22) {
+        v2 = 0;
+        return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
+    }
+    v13 = v11->f0x30_32;
+    if ((v12 & v13) == v13) {
         v14 = (void *)v11->f0x0_64;
         if (v14 != NULL) {
             v15 = this->f0x18_32;
-            if (v15 == (uint32_t)sub_142ff3450(((struct s_1400016d0_33 *)(((char *)(v14)) + (uint32_t)v10 * v11->f0x8_32)))) {
-                v2 = ((uint64_t)v3 & 0xffffffffffffff00) | 1;
+            v16 = sub_142ff3450(v14 + (uint32_t)v10 * v11->f0x8_32);
+            v2 = ((uint64_t)v3 & 0xffffffffffffff00) | 1;
+            if (v15 == (uint32_t)v16) {
                 return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
             }
         }

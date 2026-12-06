@@ -8,7 +8,7 @@
 #include "unsorted/141785ac0.h"
 #include "unsorted/141785ae0.h"
 
-void class_1463295e0::vf1(void *a2)
+uint64_t class_1463295e0::vf1(void *a2)
 {
     struct s_141785a00_32 *v1;
     struct s_141785a00_33 *v2;
@@ -18,13 +18,14 @@ void class_1463295e0::vf1(void *a2)
     uint128_t local_38;
     uint128_t local_28;
 
-    v1 = ((struct s_140003340_34 *)(*(ptr_u *)a2));
-    if ((uint8_t)sub_141785aa0(this->f0x8_8, ((struct s_1400010f0_32 *)(v1))) != 0) {
-        return;
+    v1 = *(ptr_u *)a2;
+    v2 = (struct s_141785a00_33 *)sub_141785aa0(this->f0x8_8, v1);
+    if ((uint8_t)(uint64_t)v2 != 0) {
+        return (uint64_t)v2;
     }
     v2 = (struct s_141785a00_33 *)sub_1406ecc50(v1->f0x10_32);
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
     v3 = (void *)v2->f0x18_64;
     if (v3 == NULL) {
@@ -36,6 +37,6 @@ void class_1463295e0::vf1(void *a2)
     local_28 = local_48;
     sub_141785ae0(&local_28, v4);
     local_38 = local_48;
-    sub_141785ac0(&local_38, v4);
-    return;
+    v2 = (struct s_141785a00_33 *)sub_141785ac0(&local_38, v4);
+    return (uint64_t)v2;
 }

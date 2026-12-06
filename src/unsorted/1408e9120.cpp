@@ -19,12 +19,12 @@ int32_t class_1461b2890::vf5(struct s_140173500_0 *a2)
 {
     uint64_t v1, v2, v3, v6;
     struct s_144dda200_0 *v4;
-    int8_t v5;
+    uint8_t v5;
     uint8_t local_140[28];
     uint64_t local_120;
     uint8_t local_118[258];
 
-    if (__builtin_expect(!!((uint8_t)((struct class_1461a9480 *)((struct class_1461a9480 *)this))->vf5(a2) == 0), 0)) {
+    if ((uint8_t)((struct class_1461a9480 *)((struct class_1461a9480 *)this))->vf5(a2) == 0) {
         return 0;
     }
     v1 = *(uint64_u *)&g_14ab56e38;
@@ -80,11 +80,11 @@ int8_t class_1461a9480::vf5(struct s_140173500_0 *a2)
     uint32_t v3;
 
     v1 = (struct s_1408e9250_32 *)this->f0x50_64;
-    if (__builtin_expect(!!(v1 == NULL), 0)) {
+    if (v1 == NULL) {
         v2 = 0;
     } else {
         v3 = a2->f0x18_32;
-        if (__builtin_expect(!!(v3 != 0), 0)) {
+        if (v3 != 0) {
             return sub_1408e9280(v1->f0x3c_32, ((struct s_14000e2a0_40 *)(v1->f0x40_64)), v3);
         }
         v2 = 1;

@@ -22,11 +22,8 @@ void sub_145886720(struct s_144f1f360_0 *a1, struct s_145886720_1 *a2, uint32_t 
     return;
 }
 
-uint128_t sub_145886770(void *a1, void *a2)
+void sub_145886770(void *a1, void *a2)
 {
-    uint128_t v1;
-
-    v1 = *(uint128_t *)a2;
-    *(uint128_t *)(a1 + 2880) = v1;
-    return v1;
+    *(uint128_t *)(a1 + 2880) = *(uint128_t *)a2;
+    return;
 }

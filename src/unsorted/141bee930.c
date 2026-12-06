@@ -68,7 +68,7 @@ int8_t sub_141bee930(struct s_141bee930_0 *a1, uint32_t a2, uint32_t a3)
                 v11 = VCALL(v10, 8)(v10, &local_78, &local_a8, &local_b8);
                 if ((uint8_t)v11 == 0) {
                     v12 = (void *)v4->f0x18_64;
-                    if ((uint8_t)VCALL(v12, 13)(v12, &local_f8, &local_108)   == 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v12, 13))(v12, &local_f8, &local_108)   == 0) {
                         v5 = 0;
                     } else {
                         class_1462e6510__vf70((struct class_1462e6510 *)v3, local_68);
@@ -103,10 +103,9 @@ int8_t sub_141bee930(struct s_141bee930_0 *a1, uint32_t a2, uint32_t a3)
                                 v5 = 0;
                             } else {
                                 v36 = VCALL(v35, 8)(v35, &local_118, v34, v18);
+                                v5 = 1;
                                 if ((uint8_t)v36 == 0) {
                                     v5 = 0;
-                                } else {
-                                    v5 = 1;
                                 }
                             }
                         }

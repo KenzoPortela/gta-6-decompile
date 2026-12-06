@@ -4,23 +4,24 @@
 
 void *sub_1456ad760(uint32_t a1, void *a2)
 {
-    uint64_t v1, v3;
-    float v2, v5;
-    struct s_1456ad760_32 *v4;
+    uint64_t v1, v2, v4;
+    float v3, v6;
+    struct s_1456ad760_32 *v5;
 
     if (a1 != 0) {
-        v1 = 0;
-        v2 = 1.1754944e-38f;
-        v3 = 0;
+        v1 = (uint64_t)a1 << 3;
+        v2 = 0;
+        v3 = 1.1754944e-38f;
+        v4 = 0;
         for (;;) {
-            v4 = *(ptr_u *)(a2 + v1);
-            v5 = *(float_u *)(v4->f0xe0_64 + 12);
-            v3 = !(v2 >= v5) ? (uint64_t)v4 : v3;
-            v1 = v1 + 8;
-            if ((uint64_t)a1 << 3 == v1) {
-                return (void *)v3;
+            v5 = *(ptr_u *)(a2 + v2);
+            v6 = *(float_u *)(v5->f0xe0_64 + 12);
+            v4 = !(v3 >= v6) ? (uint64_t)v5 : v4;
+            v2 = v2 + 8;
+            if (v1 == v2) {
+                return (void *)v4;
             }
-            v2 = f32_max_x86(v2, v5);
+            v3 = f32_max_x86(v3, v6);
         }
     }
     return NULL;

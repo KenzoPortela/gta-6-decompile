@@ -3,18 +3,18 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_14480db70_1 s_140003ab0_36
-#define s_14480db70_2 s_140003ab0_36
+#define s_14480db70_1 s_140001140_32
+#define s_14480db70_2 s_140001140_32
 #define s_14480dda0_32 s_14480db70_32
 #define s_14480e470_33 s_14480db70_32
 #define s_14480dda0_1 s_140007210_32
 #define s_14480dda0_2 s_140007210_32
 #define s_14480e470_32 s_140123730_33
 #define s_14480e5e0_0 s_140038110_0
-#define s_14480e850_1 s_140003ab0_36
-#define s_14480e850_2 s_140003ab0_36
-#define s_14480e8c0_1 s_140003ab0_36
-#define s_14480e8c0_2 s_140003ab0_36
+#define s_14480e850_1 s_140001140_32
+#define s_14480e850_2 s_140001140_32
+#define s_14480e8c0_1 s_140001140_32
+#define s_14480e8c0_2 s_140001140_32
 #define s_14480e8c0_3 s_14480dda0_3
 
 struct s_14480db70_32 {
@@ -37,16 +37,16 @@ _Static_assert(sizeof(struct s_14480dda0_3) == 16, "");
 struct class_14667f040;
 struct class_14667f0c0;
 struct class_14667f140;
-struct s_140003ab0_36;
-struct s_140003ab0_36;
+struct s_140001140_32;
+struct s_140001140_32;
 struct s_140007210_32;
 struct s_140007210_32;
 struct s_14480dda0_3;
 struct s_140038110_0;
-struct s_140003ab0_36;
-struct s_140003ab0_36;
-struct s_140003ab0_36;
-struct s_140003ab0_36;
+struct s_140001140_32;
+struct s_140001140_32;
+struct s_140001140_32;
+struct s_140001140_32;
 struct s_14480dda0_3;
 
 extern const uint8_t g_14667f140[];

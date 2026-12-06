@@ -9,7 +9,7 @@
 #include "unsorted/1431ad220.h"
 #include "unsorted/1450bc930.h"
 
-void sub_141ada500(struct class_1466582e0 *a1, struct s_141ada500_1 *a2)
+struct s_1406b0800_0 *sub_141ada500(struct class_1466582e0 *a1, struct s_141ada500_1 *a2)
 {
     float v1;
     struct s_1406b0800_0 *v2;
@@ -36,8 +36,8 @@ void sub_141ada500(struct class_1466582e0 *a1, struct s_141ada500_1 *a2)
     if (v2 != NULL) {
         v3 = a1->f0x6d0_32;
         if (v3 != 0) {
-            sub_1406b0800(v2, v3, 45); return;
+            return sub_1406b0800(v2, v3, 45);
         }
     }
-    return;
+    return v2;
 }

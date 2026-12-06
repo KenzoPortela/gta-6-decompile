@@ -41,7 +41,7 @@ _Static_assert(sizeof(struct class_1465fcc30) == 24, "");
 
 struct class_1465fcc30;
 
-void class_1465fcc30__vf8(struct class_1465fcc30 *self);
+uint64_t class_1465fcc30__vf8(struct class_1465fcc30 *self);
 
 #ifdef __cplusplus
 }

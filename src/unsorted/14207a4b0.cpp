@@ -25,7 +25,7 @@ int32_t class_14652c520::vf2()
                 return v5;
             }
         }
-        v2 = *(uint32_u *)(((char *)(sub_144db6340(v3))) + 1704);
+        v2 = *(uint32_u *)(sub_144db6340(v3) + 1704);
     }
     return v2;
 }

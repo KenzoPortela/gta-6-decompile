@@ -5,8 +5,11 @@
 #include "unsorted/140828960.h"
 #include "unsorted/14372ef40.h"
 
-void class_1464ef250::vf8(struct s_140829800_32 *a2)
+int32_t class_1464ef250::vf8(struct s_140829800_32 *a2)
 {
-    *(uint32_u *)(*(uint64_u *)a2->f0x148_64 + this->f0xc_32 + 4) = *(uint32_u *)&g_14abbef40;
-    return;
+    uint32_t v1;
+
+    v1 = this->f0xc_32;
+    *(uint32_u *)(*(uint64_u *)a2->f0x148_64 + v1 + 4) = *(uint32_u *)&g_14abbef40;
+    return v1;
 }

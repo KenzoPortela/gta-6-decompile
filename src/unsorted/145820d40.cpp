@@ -15,11 +15,11 @@ void sub_145820d40(uint64_t a1, uint8_t a2)
 
     v1 = (void *)(a1 & 0xfffffffffffffff0);
     if ((((v1 == NULL) | a2) & 1) == 0) {
-        if ((uint8_t)sub_14506d5a0(*(uint32_u *)(((char *)(v1)) + 156)) != 0) {
+        if ((uint8_t)sub_14506d5a0(*(uint32_u *)(v1 + 156)) != 0) {
             local_d = 0;
             local_c = 4;
             local_e = 0;
-            sub_145820d90(((struct s_140001440_32 *)(v1)), &local_e, &local_c, &local_d);
+            sub_145820d90(v1, &local_e, &local_c, &local_d);
         }
     }
     return;

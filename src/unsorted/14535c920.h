@@ -36,7 +36,7 @@ struct s_140231120_60;
 struct s_140427a00_1;
 struct s_14007cb40_32;
 
-int32_t sub_14535c920(struct s_14535c920_0 *a1, struct s_14535c920_1 *a2);
+void sub_14535c920(struct s_14535c920_0 *a1, struct s_14535c920_1 *a2);
 int32_t sub_14535cb30(struct s_14535cb30_0 *a1, struct s_14535cb30_1 *a2, struct s_1401d6340_0 *a3, uint8_t a4, uint32_t a5);
 
 #ifdef __cplusplus

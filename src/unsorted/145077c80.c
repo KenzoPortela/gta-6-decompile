@@ -80,6 +80,6 @@ int32_t sub_145077e00(struct s_144da64b0_0 *a1)
 {
     uint64_t local_10;
 
-    sub_144debac0(&local_10, sub_140092680(a1, 0x4be7fbd5, 0xff06455f));
-    return sub_144f21480(local_10, 0);
+    sub_144debac0(&local_10, sub_140092680(a1, 0x4be7fbd5, 0xff06455f), 95);
+    return sub_144f21480(local_10, 0, 95);
 }

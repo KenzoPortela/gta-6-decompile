@@ -3,6 +3,7 @@
 #include "unsorted/1409cc560.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140003340.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14000a040.h"
 #include "unsorted/14002fb50.h"
 #include "unsorted/140070290.h"
@@ -86,7 +87,7 @@ __regs_t sub_1409cc560(struct class_1463c0050 *a1, uint64_t a2)
                     }
                 }
                 sub_1409ccfe0(a1, (uint8_t)a2, (void *)a1 + 864, (void *)a1 + 868);
-                ((float (*)(FD_ANYARGS))sub_1409cce30)(a1, (uint8_t)a2, (void *)a1 + 884,   &v5,   &v3);
+                ((void (*)(FD_ANYARGS))sub_1409cce30)(a1, (uint8_t)a2, (void *)a1 + 884,   &v5,   &v3);
                 v6 = 1;
                 goto L_b16;
             }
@@ -227,7 +228,7 @@ void *sub_1409cc960(struct s_1452feca0_0 *a1, void *a2)
     if (v1 == 0) {
         v2 = NULL;
     } else {
-        v2 = (void *)((uint8_t)VCALL(v1, 1)(v1, 0xb0220d24)   != 0 ? v1 : 0);
+        v2 = (void *)(((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0xb0220d24)   != 0 ? v1 : 0);
     }
     return v2;
 }
@@ -381,7 +382,7 @@ int32_t sub_1409ccda0(struct class_1463c0050 *a1)
     return sub_1409ccde0(a1->f0xd0_32, a1->f0x1e0_64, v1);
 }
 
-int32_t sub_1409ccde0(uint32_t a1, struct s_1452feca0_0 *a2, struct s_1409ccde0_2 *a3)
+int32_t sub_1409ccde0(uint32_t a1, struct class_1463c0040 *a2, struct s_1409ccde0_2 *a3)
 {
     uint64_t v1, v2;
     uint32_t v3;
@@ -400,7 +401,7 @@ int32_t sub_1409ccde0(uint32_t a1, struct s_1452feca0_0 *a2, struct s_1409ccde0_
     return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
 }
 
-float sub_1409cce30(struct class_1463c0050 *a1, uint8_t a2, void *a3)
+void sub_1409cce30(struct class_1463c0050 *a1, uint8_t a2, void *a3)
 {
     struct s_1409cce30_32 *v1;
     uint64_t v2, v7, v8;
@@ -455,7 +456,7 @@ float sub_1409cce30(struct class_1463c0050 *a1, uint8_t a2, void *a3)
             if (!(v13 > v12)) {
                 v15 = as_u32(v13);
                 *(uint32_u *)a3 = v15;
-                return as_f32(v15);
+                return;
             }
             v16 = f32_fma(v14, -0.75f, v13);
             v15 = as_u32(v16);
@@ -476,14 +477,14 @@ float sub_1409cce30(struct class_1463c0050 *a1, uint8_t a2, void *a3)
         v15 = v19;
     }
     *(uint32_u *)a3 = v15;
-    return as_f32(v15);
+    return;
 }
 
-float sub_1409ccfe0(struct class_1463c0050 *a1, uint8_t a2, void *a3, void *a4)
+void sub_1409ccfe0(struct class_1463c0050 *a1, uint8_t a2, void *a3, void *a4)
 {
     struct s_1409ccfe0_32 *v1;
     uint128_t v2, v14, v20, v26;
-    uint32_t v3, v7, v8, v10, v11, v36;
+    uint32_t v3, v7, v8, v10, v11;
     uint64_t v4, v5, v12, v13, v17;
     struct s_1409ccfe0_33 *v6;
     bool v9, v32, v35;
@@ -635,7 +636,6 @@ L_b4:
     }
 L_b45:
     *(float_u *)a3 = v18;
-    v36 = a1->f0x36c_32;
-    *(uint32_u *)a4 = v36;
-    return as_f32(v36);
+    *(uint32_u *)a4 = a1->f0x36c_32;
+    return;
 }

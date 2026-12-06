@@ -24,11 +24,11 @@ void sub_14136cf90(struct s_144f1f360_0 *a1, struct s_14136cf90_1 *a2, uint32_t 
     return;
 }
 
-uint128_t sub_14136cfe0(struct s_14136cfe0_0 *a1, struct s_14136cfe0_1 *a2)
+void sub_14136cfe0(struct s_14136cfe0_0 *a1, struct s_14136cfe0_1 *a2)
 {
     void *v1;
 
     v1 = (void *)a1 + 160;
     sub_1412e9b50(v1, a1->f0x10c_32, insert128(0x3c8efa35, as_u32(0.017453292f * a2->f0x0_f32), 0, 32));
-    return sub_1412e9b80(v1, a1->f0x114_32, insert128(0x3c8efa35, as_u32(0.017453292f * a2->f0x4_f32), 0, 32));
+    sub_1412e9b80(v1, a1->f0x114_32, insert128(0x3c8efa35, as_u32(0.017453292f * a2->f0x4_f32), 0, 32)); return;
 }

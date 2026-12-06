@@ -56,7 +56,7 @@ void sub_145369400(struct s_145369400_0 *a1)
     uint64_t v5, v7, v12, v14;
     bool v8;
     struct s_145369400_34 *v9;
-    uint8_t v10, v13;
+    uint8_t v10, v13, v15;
     uint32_t v11;
     uint64_t local_2c0;
     uint128_t local_2b8;
@@ -111,8 +111,9 @@ void sub_145369400(struct s_145369400_0 *a1)
             *(ptr_u *)&local_298[32] = a1;
             *(uint32_u *)&local_298[40] = (uint32_t)((uint64_t)v6 >> 3) + 65;
             *(uint64_u *)&local_298[44] = 0x3f800000ffffffff;
-            *(uint8_t *)&local_298[52] = (uint8_t)(v8 ? (uint32_t)19 : 7) | (v13 & 0xe0);
-            sub_140691ce0(local_298);
+            v15 = (uint8_t)(v8 ? (uint32_t)19 : 7) | (v13 & 0xe0);
+            *(uint8_t *)&local_298[52] = v15;
+            sub_140691ce0(local_298, v15);
         continue_b6:
             v3 = *(ptr_u *)&local_250[8];
             v2 = v2 + 8;

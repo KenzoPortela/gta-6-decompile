@@ -17,9 +17,9 @@ void sub_145984fb0(struct s_145984fb0_0 *a1, void *a2)
     uint16_t v2;
     struct s_145984fb0_33 *v3;
     uint64_t v4, v6;
-    uint32_t v5;
-    void *v7, *v11;
-    v256_t v8, v9, v10;
+    uint32_t v5, v7;
+    void *v8, *v12;
+    v256_t v9, v10, v11;
     uint64_t local_a0;
     uint8_t local_98[128];
 
@@ -46,19 +46,20 @@ void sub_145984fb0(struct s_145984fb0_0 *a1, void *a2)
     if (v5 != a1->f0xa8_32) {
         v6 = v5;
     } else {
-        sub_141c8f4e0((void *)a1 + 168, (v5 > 1 ? v5 >> 1 : 1) + v5);
+        v7 = v5 >> 1;
+        sub_141c8f4e0((void *)a1 + 168, (v5 > 1 ? v7 : 1) + v5, (uint8_t)v7);
         v6 = a1->f0xac_32;
     }
-    v7 = (void *)a1->f0xb0_64;
+    v8 = (void *)a1->f0xb0_64;
     a1->f0xac_32 = v6 + 1;
-    v8 = *(v256_u *)local_98;
-    v9 = *(v256_u *)&local_98[32];
-    v10 = *(v256_u *)&local_98[64];
-    v11 = v7 + ((uint64_t)(uint32_t)v6 << 7);
-    *(v256_u *)(v11 + 96) = *(v256_u *)&local_98[96];
-    *(v256_u *)(v11 + 64) = v10;
-    *(v256_u *)(v11 + 32) = v9;
-    *(v256_u *)v11 = v8;
+    v9 = *(v256_u *)local_98;
+    v10 = *(v256_u *)&local_98[32];
+    v11 = *(v256_u *)&local_98[64];
+    v12 = v8 + ((uint64_t)(uint32_t)v6 << 7);
+    *(v256_u *)(v12 + 96) = *(v256_u *)&local_98[96];
+    *(v256_u *)(v12 + 64) = v11;
+    *(v256_u *)(v12 + 32) = v10;
+    *(v256_u *)v12 = v9;
     return;
 }
 

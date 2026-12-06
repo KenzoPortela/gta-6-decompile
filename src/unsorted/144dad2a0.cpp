@@ -8,6 +8,6 @@ int32_t class_1466d0cb0::vf6()
 {
     uint8_t local_10[12];
 
-    sub_144dad2c0(this, ((struct s_14001b020_1 *)(local_10)));
+    sub_144dad2c0(this, local_10);
     return *(uint32_u *)&local_10[8];
 }

@@ -6,8 +6,9 @@
 #include "unsorted/140ec27e0.h"
 #include "unsorted/1456b1090.h"
 
-void sub_1454cabc0(struct s_1454cabc0_0 *a1, uint64_t a2)
+void sub_1454cabc0(struct s_1454cabc0_0 *a1)
 {
+    uint64_t rdx;
     uint64_t v1;
     uint32_t v2, v3, v4, v5, v6;
 
@@ -16,7 +17,7 @@ void sub_1454cabc0(struct s_1454cabc0_0 *a1, uint64_t a2)
     }
     v1 = *(uint64_u *)(a1->f0x0_64 + 736);
     if (v1 != (uint64_t)sub_1456b1090) {
-        if ((uint8_t)((fn_t)v1)(a1, a2, sub_1456b1090)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))((fn_t)v1))(a1, rdx, sub_1456b1090)   != 0) {
             v2 = a1->f0x88_32;
             if ((v2 >> 26) & 1) {
                 v3 = v2;

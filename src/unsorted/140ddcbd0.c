@@ -8,8 +8,7 @@ void sub_140ddcbd0(struct s_140ddcbd0_0 *a1)
 {
     struct s_140ddcc00_0 *v1;
 
-    v1 = (struct s_140ddcc00_0 *)a1->f0x0_64;
-    a1->f0x0_64 = 0;
+    v1 = (struct s_140ddcc00_0 *)atomic_xchg64((uint64_t)a1, 0);
     if (v1 != NULL) {
         sub_140ddcc00(v1, a1);
         sub_14503e5c0(v1); return;
@@ -24,7 +23,7 @@ void sub_140ddcc00(struct s_140ddcc00_0 *a1, struct s_140ddcc00_1 *a2)
     struct s_140ddcc00_32 *v3, *v4;
 
     v1 = (void *)a1 + 16;
-    ((uint64_t (*)(FD_ANYARGS))sub_14515adb0)(v1,   &v2);
+    sub_14515adb0(v1,   &v2);
     v3 = (struct s_140ddcc00_32 *)a2->f0x8_64;
     if (v3 != NULL) {
         v4 = (struct s_140ddcc00_32 *)v3->f0x10_64;

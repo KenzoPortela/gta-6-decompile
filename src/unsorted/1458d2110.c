@@ -12,7 +12,7 @@ int8_t sub_1458d2110(struct s_140b2f8c0_0 *a1, struct s_1458d2140_1 *a2, struct 
     uint128_t v1;
     uint128_t local_18;
 
-    ((void (*)(FD_ANYARGS))sub_1458d2140)(a1, a2, a3,   &v1);
+    sub_1458d2140(a1, a2, a3,   &v1);
     local_18 = *(uint128_t *)((void *)a2 + 112);
     return sub_140b2f400(&local_18, v1);
 }

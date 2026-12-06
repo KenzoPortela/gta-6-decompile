@@ -7,17 +7,19 @@
 
 int8_t sub_1430bff60(struct s_140047dc0_0 *a1, void *a2, struct s_1430bff60_2 *a3)
 {
-    uint8_t v1, v2;
+    void *v1;
+    uint8_t v2, v3;
 
     *(uint64_u *)a2 = 0xffffffffffffffff;
+    v1 = a2 + 4;
     a3->f0x0_64 = 0;
-    v1 = (uint8_t)sub_140047dc0(a1, 0x4fb3fd73, a2);
-    if (v1 != 0) {
+    v2 = (uint8_t)sub_140047dc0(a1, 0x4fb3fd73, a2);
+    if (v2 != 0) {
         a3->f0x0_32 = 0x4fb3fd73;
     }
-    v2 = (uint8_t)sub_140047dc0(a1, 0x7881cf0e, a2 + 4);
-    if (v2 != 0) {
+    v3 = (uint8_t)sub_140047dc0(a1, 0x7881cf0e, v1);
+    if (v3 != 0) {
         a3->f0x4_32 = 0x7881cf0e;
     }
-    return v1 & v2;
+    return v2 & v3;
 }

@@ -5,13 +5,14 @@
 
 void sub_1458f9540(struct s_1458f9540_0 *a1)
 {
-    int32_t v1, v2, v22;
+    int32_t v1, v2, v23;
     struct s_1458f9540_32 *v3;
     uint32_t v4, v5, v8, v9, v10, v15;
     uint64_t v6, v7, v13, v14, v16;
     int64_t v11, v12;
     float v17, v19, v20, v21;
     void *v18;
+    bool v22;
 
     v1 = a1->f0x8_32;
     v2 = a1->f0x10_32;
@@ -48,7 +49,8 @@ void sub_1458f9540(struct s_1458f9540_0 *a1)
                 v20 = *(float_u *)(v18 + 72);
                 v21 = *(float_u *)(v18 + 76);
                 if (v17 == 1.0f) {
-                    if (v19 == 0.0f) break;
+                    v22 = f32_unordered(v19, 0.0f);
+                    if (!f32_lessgreater(v19, 0.0f) && !v22) break;
                 }
                 if (!(v21 >= v20)) {
                     if (!(v17 >= v19)) {
@@ -72,12 +74,12 @@ void sub_1458f9540(struct s_1458f9540_0 *a1)
         } else if ((v5 & v9) != 0) {
             return;
         }
-        v22 = (uint32_t)v7 - 1;
+        v23 = (uint32_t)v7 - 1;
         a1->f0x8_32 = v7 - 2;
-        if (v22 <= v2) {
+        if (v23 <= v2) {
             return;
         }
-        v7 = (uint32_t)v22;
+        v7 = (uint32_t)v23;
     }
     a1->f0x1c_32 = v5 | v9;
     return;

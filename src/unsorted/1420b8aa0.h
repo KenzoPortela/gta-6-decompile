@@ -5,7 +5,6 @@ extern "C" {
 #include "fd_prelude.h"
 #include "unsorted/140260530.h"
 #define s_1420b8aa0_16 s_140014c20_0
-#define s_1420b8aa0_32 s_140014c20_0
 
 #define FD_SLOTS_class_1465b8970 FD_SLOTS_class_1465c0eb0
 struct class_1465b8970_vtbl { FD_SLOTS_class_1465b8970 } __attribute__((packed));

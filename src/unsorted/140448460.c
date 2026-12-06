@@ -28,7 +28,7 @@ struct s_140448460_1 *sub_140448460(struct s_140448460_0 *a1, struct s_140448460
                 return a2;
             }
             local_30 = 0xffffffff00000000;
-            if ((uint8_t)VCALL(v3, 47)(v3, a3, &local_30, a4)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 47))(v3, a3, &local_30, a4)   == 0) {
                 a2->f0x0_64 = 0;
                 return a2;
             }

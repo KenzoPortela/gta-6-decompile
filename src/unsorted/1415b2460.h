@@ -5,11 +5,12 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1415b2460_1 s_1400dd220_36
 #define s_1415b2460_3 s_140007de0_32
-#define s_1415b2460_33 s_1415b2460_32
+#define s_1415b2460_32 s_1415b2460_16
+#define s_1415b2460_33 s_1415b2460_16
 #define s_1415b26c0_32 s_140014c20_0
 #define s_1415b26c0_33 s_140014c60_34
 
-struct s_1415b2460_32 {
+struct s_1415b2460_16 {
     uint8_t _pad_0x0[16];
     uint32_t f0x10_32;
     uint8_t _pad_0x14[4];
@@ -17,7 +18,7 @@ struct s_1415b2460_32 {
     uint8_t _pad_0x1c[4];
     uint64_t f0x20_64;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1415b2460_32) == 40, "");
+_Static_assert(sizeof(struct s_1415b2460_16) == 40, "");
 #define s_1415b26c0_0 class_1463e2020
 
 struct class_1463e2020;

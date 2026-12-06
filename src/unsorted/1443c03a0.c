@@ -26,7 +26,7 @@ uint64_t sub_1443c03a0(uint32_t a1, uint32_t a2)
     do {
         v4 = *(ptr_u *)(local_78 + (v3 << 3) + 32);
         if (v4 != NULL) {
-            if ((uint32_t)VCALL(v4, 8)(v4)   == 9) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 8))(v4)   == 9) {
                 return (uint64_t)v4;
             }
         }

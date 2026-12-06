@@ -30,7 +30,7 @@ extern uint64_t g_148fcfa98;
 extern uint8_t g_1492acaa0[];
 extern uint8_t g_1492acac0[];
 
-void sub_1401a5220(struct s_1401a5220_0 *a1, uint32_t a2, struct s_1401a5220_2 *a3, uint64_t a4);
+uint64_t sub_1401a5220(struct s_1401a5220_0 *a1, uint32_t a2, struct s_1401a5220_2 *a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

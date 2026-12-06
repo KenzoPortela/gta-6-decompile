@@ -20,7 +20,7 @@ struct s_145cac7f0_0 *sub_145cac7f0(struct s_145cac7f0_0 *a1, uint64_t a2, uint8
         a1->f0x10_64 = sub_145014330(a1->f0x8_64, 0);
         sub_1450498a0(local_18);
     } else {
-        a1->f0x10_64 = sub_140104070(sub_144fc99c0(0, 0), a2);
+        a1->f0x10_64 = sub_140104070(sub_144fc99c0(0, 0), a2, 16);
     }
     return a1;
 }

@@ -9,13 +9,12 @@
 #include "unsorted/1456b2d40.h"
 #include "unsorted/1456b2de0.h"
 
-uint64_t sub_14032f010(struct s_14032f010_0 *a1, struct s_14032f010_1 *a2)
+void sub_14032f010(struct s_14032f010_0 *a1, struct s_14032f010_1 *a2)
 {
-    uint32_t v1, v2, v8;
-    struct s_14032f010_32 *v3, *v6;
-    uint64_t v4, v5;
-    void *v7;
-    uint8_t v9;
+    uint32_t v1, v2, v5;
+    struct s_14032f010_32 *v3, *v7;
+    uint64_t v4, v6;
+    void *v8;
 
     v1 = a1->f0xc_32;
     if (v1 != 0) {
@@ -25,7 +24,7 @@ uint64_t sub_14032f010(struct s_14032f010_0 *a1, struct s_14032f010_1 *a2)
         do {
             if (v3->f0x78_32 != v2) goto continue_b3;
             if (v3->f0xa8_8 == a2->f0x20_8) {
-                return sub_1435efff0((void *)a1 + 8, v3);
+                sub_1435efff0((void *)a1 + 8, v3); return;
             }
         continue_b3:
             v3 = (void *)v3 + 176;
@@ -33,24 +32,23 @@ uint64_t sub_14032f010(struct s_14032f010_0 *a1, struct s_14032f010_1 *a2)
         } while (v4 != 0);
     }
     if (v1 == a1->f0x8_32) {
-        sub_14032f1f0((void *)a1 + 8, (v1 > 1 ? v1 >> 1 : 1) + v1);
-        v5 = a1->f0xc_32;
+        v5 = v1 >> 1;
+        ((void (*)(FD_ANYARGS))sub_14032f1f0)((void *)a1 + 8, (v1 > 1 ? v5 : 1) + v1, (uint8_t)v5);
+        v6 = a1->f0xc_32;
     } else {
-        v5 = v1;
+        v6 = v1;
     }
-    v6 = (struct s_14032f010_32 *)a1->f0x10_64;
-    a1->f0xc_32 = v5 + 1;
-    v7 = (void *)v6 + (uint64_t)(uint32_t)v5 * 176;
-    if (v6 != NULL) {
-        sub_14032f0d0(v7);
+    v7 = (struct s_14032f010_32 *)a1->f0x10_64;
+    a1->f0xc_32 = v6 + 1;
+    v8 = (void *)v7 + (uint64_t)(uint32_t)v6 * 176;
+    if (v7 != NULL) {
+        sub_14032f0d0(v8);
     }
-    sub_14032f110(v7);
-    *(ptr_u *)(v7 + 80) = a1;
-    v8 = a2->f0x0_32;
-    *(uint32_u *)(v7 + 120) = v8;
-    v9 = a2->f0x20_8;
-    *(uint8_t *)(v7 + 168) = v9;
-    return ((uint64_t)v8 & 0xffffffffffffff00) | v9;
+    sub_14032f110(v8);
+    *(ptr_u *)(v8 + 80) = a1;
+    *(uint32_u *)(v8 + 120) = a2->f0x0_32;
+    *(uint8_t *)(v8 + 168) = a2->f0x20_8;
+    return;
 }
 
 struct s_14032f0d0_0 *sub_14032f0d0(struct s_14032f0d0_0 *a1)

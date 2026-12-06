@@ -5,37 +5,37 @@
 #include "unsorted/144e68150.h"
 #include "unsorted/1450a9db0.h"
 
-void sub_1401f1610(struct s_1401f1610_0 *a1, void *a2, void *a3)
+uint64_t sub_1401f1610(struct s_1401f1610_0 *a1, void *a2, void *a3)
 {
-    sub_1401f1630(a1->f0x9c_32, a2, a3); return;
+    return sub_1401f1630(a1->f0x9c_32, a2, a3);
 }
 
-void sub_1401f1620(struct s_1401f1620_0 *a1, void *a2, void *a3)
+uint64_t sub_1401f1620(struct s_1401f1620_0 *a1, void *a2, void *a3)
 {
-    sub_1401f1660(a1->f0x9c_32, a2, a3); return;
+    return sub_1401f1660(a1->f0x9c_32, a2, a3);
 }
 
-void sub_1401f1630(uint32_t a1, void *a2, void *a3)
+struct s_1401f1630_16 *sub_1401f1630(uint32_t a1, void *a2, void *a3)
 {
-    struct s_1401f1630_32 *v1;
+    struct s_1401f1630_16 *v1;
     uint32_t v2;
 
-    v1 = (struct s_1401f1630_32 *)sub_144e68150(a1);
+    v1 = (struct s_1401f1630_16 *)sub_144e68150(a1);
     if (v1 != NULL) {
         v2 = v1->f0x4b8_32;
         *(uint32_u *)a2 = v2;
         *(uint32_u *)a3 = v2;
     }
-    return;
+    return v1;
 }
 
-void sub_1401f1660(uint32_t a1, void *a2, void *a3)
+struct s_1401f1660_16 *sub_1401f1660(uint32_t a1, void *a2, void *a3)
 {
-    struct s_1401f1660_32 *v1;
+    struct s_1401f1660_16 *v1;
     struct s_1401f16a0_0 *v2;
     float v3;
 
-    v1 = (struct s_1401f1660_32 *)sub_1450ab0f0(a1);
+    v1 = (struct s_1401f1660_16 *)sub_1450ab0f0(a1);
     if (v1 != NULL) {
         v2 = (struct s_1401f16a0_0 *)v1->f0x18_64;
         if (v2 != NULL) {
@@ -44,7 +44,7 @@ void sub_1401f1660(uint32_t a1, void *a2, void *a3)
             *(float_u *)a3 = v3 + 4.0f;
         }
     }
-    return;
+    return v1;
 }
 
 float sub_1401f16a0(struct s_1401f16a0_0 *a1)

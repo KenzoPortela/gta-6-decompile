@@ -23,7 +23,7 @@ void sub_1439c5560(struct s_1439c5560_0 *a1)
     return;
 }
 
-void sub_1439c55a0(struct s_1439c55a0_0 *a1)
+uint64_t sub_1439c55a0(struct s_1439c55a0_0 *a1)
 {
     void *v1;
     uint64_t v2;
@@ -35,8 +35,8 @@ void sub_1439c55a0(struct s_1439c55a0_0 *a1)
     if (v2 != 0) {
         v3 = (struct s_1455ba040_0 *)sub_144e6e9f0(v2);
         local_11 = 255;
-        sub_140ac7480(v3, 0x970c2141, sub_1439c5560, v1, &local_11);
+        v2 = sub_140ac7480(v3, 0x970c2141, sub_1439c5560, v1, &local_11);
         a1->f0x671_8 = 1;
     }
-    return;
+    return v2;
 }

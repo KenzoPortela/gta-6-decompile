@@ -144,7 +144,7 @@ extern const uint8_t g_146183910[];
 int32_t sub_140b40850(struct s_140b40850_0 *a1, uint8_t a2);
 int8_t sub_140b40890(struct s_140b40890_0 *a1, struct s_140b40890_1 *a2, int8_t a3, int8_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
 void sub_140b40a10(struct class_1466ccc30 *a1);
-void sub_140b40c90(void *a1);
+uint64_t sub_140b40c90(void *a1);
 void sub_140b40ca0(struct class_1466ccc30 *a1);
 int32_t sub_140b40f60(struct class_1466ccc30 *a1, struct s_140b40f60_1 *a2, struct s_140b40f60_2 *a3, struct s_140b40f60_3 *a4, uint64_t a5, uint64_t a6, uint8_t a7, uint32_t a8, uint32_t a9, uint32_t a10, uint64_t a11);
 __regs_t sub_140b416f0(struct s_144dc76b0_0 *a1, struct s_140b416f0_1 *a2, uint64_t a3, float a4, uint32_t a5, uint64_t a6);

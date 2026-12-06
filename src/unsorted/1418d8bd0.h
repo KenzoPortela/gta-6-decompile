@@ -51,8 +51,8 @@ struct s_1418d9770_32 {
 _Static_assert(sizeof(struct s_1418d9770_32) == 16, "");
 #define s_1418d8bd0_0 class_1463036d0
 #define s_1418d9b50_0 class_1463036d0
-#define s_1418d8ef0_32 class_1463c0040
 #define s_1418d9770_34 class_1463c0040
+#define s_1418d8ef0_32 class_146628a10
 
 #define s_1418d8bd0_0 class_1463036d0
 struct class_1463036d0;

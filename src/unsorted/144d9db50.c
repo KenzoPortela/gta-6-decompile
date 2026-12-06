@@ -55,7 +55,7 @@ void sub_144d9db50(uint32_t a1)
 
 void sub_144d9dbe0(void *a1)
 {
-    struct s_144d9dbe0_32 *v1, *v2, *v3;
+    struct s_144d9dbe0_32 *v1, *v2, *v3, *v5;
     bool v4;
 
     v1 = *(ptr_u *)a1;
@@ -67,11 +67,12 @@ void sub_144d9dbe0(void *a1)
         if (v1->f0x74_32 - v1->f0x78_32 + v1->f0x60_8 == 0) {
             v3 = (struct s_144d9dbe0_32 *)v1->f0x18_64;
             v4 = (uint64_t)v1 == *(uint64_u *)a1;
+            v5 = v4 ? v3 : v2;
             *(ptr_u *)(v4 ? (uint64_t)a1 : (uint64_t)&v2->f0x18_64) = v3;
             sub_140004390(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 144);
             v1 = v3;
-            v2 = v4 ? v3 : v2;
+            v2 = v5;
         } else {
             v2 = v1;
             v1 = (struct s_144d9dbe0_32 *)v1->f0x18_64;

@@ -6,12 +6,12 @@
 #include "unsorted/141c46350.h"
 #include "unsorted/14495b560.h"
 
-void sub_14495b700(struct s_141c46350_0 *a1, uint8_t a2)
+int8_t sub_14495b700(struct s_141c46350_0 *a1, uint8_t a2)
 {
-    sub_141c46350(a1, a2); return;
+    return sub_141c46350(a1, a2);
 }
 
-void sub_14495b710(void *a1)
+int8_t sub_14495b710(void *a1)
 {
     struct s_14495b710_32 *v1;
     uint64_t v2, v4, v5;
@@ -31,6 +31,5 @@ void sub_14495b710(void *a1)
             v3 = (struct s_14495b710_33 *)local_8;
         }
     }
-    sub_14495b700(v3->f0x10_64, v1->f0x8_32 != 0);
-    return;
+    return sub_14495b700(v3->f0x10_64, v1->f0x8_32 != 0);
 }

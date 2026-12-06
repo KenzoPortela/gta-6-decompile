@@ -11,7 +11,7 @@ uint64_t class_146325730::vf2(void *a2, void *a3, float a4)
     uint64_t v11, v13;
 
     v1 = this->f0x18_f32;
-    if (__builtin_expect(!!(v1 >= 0.0f), 0)) {
+    if (v1 >= 0.0f) {
         v2 = this->f0x1c_f32;
         if (!(v2 >= 0.0f)) {
             v3 = 3.4028235e38f;

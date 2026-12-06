@@ -8,7 +8,7 @@
 #include "unsorted/144eacc20.h"
 #include "unsorted/1451ae730.h"
 
-int32_t sub_142f4dfa0(struct s_142f4dfa0_0 *a1, struct s_142f4dfa0_1 *a2, uint64_t a3, uint32_t a4)
+int32_t sub_142f4dfa0(struct s_142f4dfa0_0 *a1, struct s_142f4dfa0_1 *a2, uint8_t a3, uint32_t a4)
 {
     void *v1;
     uint128_t v2, v3, v5, v6;
@@ -16,7 +16,7 @@ int32_t sub_142f4dfa0(struct s_142f4dfa0_0 *a1, struct s_142f4dfa0_1 *a2, uint64
     uint128_t local_38;
     uint128_t local_28;
 
-    if (sub_1451ae730(a2, __noarg, __noarg, a4) != 0) {
+    if (sub_1451ae730(a2, a2, a3, a4) != 0) {
         return 0;
     }
     if ((uint8_t)sub_144eacc20(a2->f0x9c_32) == 0) {

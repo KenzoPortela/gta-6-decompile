@@ -50,54 +50,54 @@ void sub_144fb2170(struct s_144fb2170_0 *a1, struct s_144fb2170_1 *a2)
 uint64_t sub_144fb2290(struct s_144fb2290_0 *a1)
 {
     uint8_t v1;
-    struct s_144fb2290_32 *v2, *v4, *v5, *v6, *v7;
-    uint32_t v3;
+    struct s_144fb2290_32 *v2, *v5, *v7, *v9, *v11;
+    uint32_t v3, v4, v6, v8, v10, v12;
 
     v1 = a1->f0xf_8;
     if (v1 == 29) {
         v2 = (struct s_144fb2290_32 *)a1->f0x10_64;
-        v2->f0x10_32 = v2->f0x10_32 + 1;
+        v3 = atomic_add32((uint64_t)&v2->f0x10_32, 1);
         return   (uint64_t)v2;
     }
-    v3 = (uint32_t)v1 - 17;
-    if (v3 > 19) {
-        return   v3;
+    v4 = (uint32_t)v1 - 17;
+    if (v4 > 19) {
+        return   v4;
     }
-    v2 = (void *)g_14676d404 + *(int32_u *)(g_14676d404 + ((uint64_t)v3 << 2));
-    switch ((uint64_t)v3) {
+    v2 = (void *)g_14676d404 + *(int32_u *)(g_14676d404 + ((uint64_t)v4 << 2));
+    switch ((uint64_t)v4) {
     case 0: case 1: case 6: case 10: case 15: case 16: case 17:
-        v4 = (struct s_144fb2290_32 *)a1->f0x10_64;
-        v4->f0x10_32 = v4->f0x10_32 + 1;
-        v2 = (struct s_144fb2290_32 *)v4->f0x18_64;
+        v5 = (struct s_144fb2290_32 *)a1->f0x10_64;
+        v6 = atomic_add32((uint64_t)&v5->f0x10_32, 1);
+        v2 = (struct s_144fb2290_32 *)v5->f0x18_64;
         if (v2 != NULL) {
-            v2->f0x10_32 = v2->f0x10_32 + 1;
+            v3 = atomic_add32((uint64_t)&v2->f0x10_32, 1);
             return   (uint64_t)v2;
         }
         return   (uint64_t)v2;
     case 2:
-        v5 = (struct s_144fb2290_32 *)a1->f0x10_64;
-        v5->f0x8_32 = v5->f0x8_32 + 1;
-        return   (uint64_t)v5;
+        v7 = (struct s_144fb2290_32 *)a1->f0x10_64;
+        v8 = atomic_add32((uint64_t)&v7->f0x8_32, 1);
+        return   (uint64_t)v7;
     case 3:
-        v6 = (struct s_144fb2290_32 *)a1->f0x10_64;
-        v6->f0x30_32 = v6->f0x30_32 + 1;
-        return   (uint64_t)v6;
+        v9 = (struct s_144fb2290_32 *)a1->f0x10_64;
+        v10 = atomic_add32((uint64_t)&v9->f0x30_32, 1);
+        return   (uint64_t)v9;
     case 4: case 5: case 11: case 13: case 14: case 19:
         break;
     case 7:
-        return ((uint64_t (*)(FD_ANYARGS))sub_144ff22e0)(a1->f0x10_64);
+        return sub_144ff22e0(a1->f0x10_64, 4);
     case 8:
-        v7 = (struct s_144fb2290_32 *)a1->f0x10_64;
-        v7->f0x18_32 = v7->f0x18_32 + 1;
-        return   (uint64_t)v7;
+        v11 = (struct s_144fb2290_32 *)a1->f0x10_64;
+        v12 = atomic_add32((uint64_t)&v11->f0x18_32, 1);
+        return   (uint64_t)v11;
     case 9:
-        return ((uint64_t (*)(FD_ANYARGS))sub_144e4e0f0)(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 48) + 16));
+        return sub_144e4e0f0(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 48) + 16), 4);
     case 12: case 18:
         return   (uint64_t)v2;
     default:
         __unreachable();
     }
     v2 = (struct s_144fb2290_32 *)a1->f0x10_64;
-    v2->f0x10_32 = v2->f0x10_32 + 1;
+    v3 = atomic_add32((uint64_t)&v2->f0x10_32, 1);
     return   (uint64_t)v2;
 }

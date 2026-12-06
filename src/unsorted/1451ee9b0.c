@@ -14,7 +14,7 @@ void sub_1451ee9b0(struct s_1451ee9b0_0 *a1, void *a2)
     } else {
         v2 = *(uint64_u *)(a1->f0x0_64 + 128);
         if (v2 != (uint64_t)class_1466227b0__vf16) {
-            v1 = (uint32_t)((fn_t)v2)(a1, a2, class_1466227b0__vf16);
+            v1 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v2))(a1, a2, class_1466227b0__vf16);
         } else {
             v1 = a1->f0x64_32;
         }

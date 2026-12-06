@@ -5,11 +5,10 @@
 #include "unsorted/140fe71a0.h"
 #include "unsorted/141130930.h"
 
-int32_t sub_1454e4390(struct s_1454e4390_0 *a1, struct s_1454e4390_1 *a2)
+void sub_1454e4390(struct s_1454e4390_0 *a1, struct s_1454e4390_1 *a2)
 {
-    int32_t v1;
+    int32_t v1, v3;
     int64_t v2;
-    uint32_t v3;
     uint64_t v4, v7;
     uint8_t v5;
     void *v6, *v8, *v9, *v10, *v11, *v12;
@@ -18,7 +17,7 @@ int32_t sub_1454e4390(struct s_1454e4390_0 *a1, struct s_1454e4390_1 *a2)
 
     v1 = a1->f0x34_32;
     if (v1 < 1) {
-        return v1;
+        return;
     }
     v2 = 0;
     v3 = v1;
@@ -41,6 +40,6 @@ int32_t sub_1454e4390(struct s_1454e4390_0 *a1, struct s_1454e4390_1 *a2)
             v3 = a1->f0x34_32;
         }
         v2 = v2 + 1;
-    } while (v2 < (int32_t)v3);
-    return v3;
+    } while (v2 < v3);
+    return;
 }

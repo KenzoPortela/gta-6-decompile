@@ -57,8 +57,8 @@ void sub_1424f7660(struct s_1424f7840_0 *a1, uint128_t a2)
     sub_140dd72b0(local_258, a2);
     sub_140dd72d0(local_258, 0);
     sub_14053f610(local_258, 4);
-    if ((uint8_t)sub_1406382f0(*(uint8_t *)&local_1858[5616]) != 0) {
-        sub_140638300(local_1858);
+    if ((uint8_t)sub_1406382f0(*(uint8_t *)&local_1858[5616], 4)   != 0) {
+        sub_140638300(local_1858, 4);
     }
     *(uint8_t *)&local_1858[5610] = *(uint8_t *)&local_1858[5610] | 1;
     *(v256_u *)&local_1858[4880] = v256(0, 0, 0, 0);

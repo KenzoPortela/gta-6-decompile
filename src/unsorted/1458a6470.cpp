@@ -7,8 +7,8 @@
 struct class_146380040 *class_146380040::ctor()
 {
     ((struct class_14637ff80 *)((struct class_14637ff80 *)this))->ctor();
-    this->vt = ((struct class_146380040_vtbl *)((void *)&g_146380040));
-    *(uint128_t *)(((char *)((void *)this)) + 48) = 0;
+    this->vt = (void *)&g_146380040;
+    *(uint128_t *)((void *)this + 48) = 0;
     this->f0x40_64 = 0xbf80000000000000;
     return this;
 }

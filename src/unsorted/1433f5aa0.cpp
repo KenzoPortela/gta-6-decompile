@@ -29,17 +29,17 @@ void sub_1433f5ac0(void)
 
 void sub_1433f5ad0(void)
 {
-    sub_1447a8ec0(((struct s_141035750_0 *)(&g_14875f078))); return;
+    sub_1447a8ec0(&g_14875f078); return;
 }
 
 void sub_1433f5ae0(void)
 {
-    sub_1447a8ee0(((struct s_141035750_0 *)(&g_14875f078))); return;
+    sub_1447a8ee0(&g_14875f078); return;
 }
 
 void sub_1433f5af0(void)
 {
-    sub_1447a8ec0(((struct s_141035750_0 *)(&g_14875f0c8))); return;
+    sub_1447a8ec0(&g_14875f0c8); return;
 }
 
 void sub_1433f5b00(void)

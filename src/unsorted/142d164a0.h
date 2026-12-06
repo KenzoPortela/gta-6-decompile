@@ -6,6 +6,7 @@ extern "C" {
 #define s_142d17430_0 s_140003fc0_0
 #define s_142d17740_0 s_140003fc0_0
 #define s_142d17740_1 s_140003fc0_0
+#define s_142d178b0_16 s_142d178b0_1
 #define s_142d178b0_32 s_142d178b0_1
 
 #define FD_SLOTS_class_14641add0 \
@@ -94,6 +95,7 @@ _Static_assert(sizeof(struct s_142d178b0_1) == 22, "");
 struct class_14641add0;
 struct class_14641ade8;
 struct class_14659e650;
+struct s_1406298e0_0;
 struct s_140003fc0_0;
 struct s_140003fc0_0;
 struct s_140003fc0_0;
@@ -115,7 +117,7 @@ extern uint16_t g_147c32692;
 void sub_142d164a0(void);
 void sub_142d16600(void);
 struct class_14659e650 *sub_142d16620(void);
-void sub_142d16630(void);
+struct s_1406298e0_0 *sub_142d16630(void);
 struct class_14659e650 *sub_142d16660(void);
 struct class_14659e650 *sub_142d16670(void);
 int8_t sub_142d16680(uint64_t a1, void *a2);

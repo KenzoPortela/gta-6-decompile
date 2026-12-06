@@ -22,9 +22,9 @@ int32_t class_1461b2d20::vf17(struct s_14131c370_1 *a2)
     uint8_t local_1c[4];
 
     sub_1416f6f60(local_1c);
-    if ((uint8_t)VCALL(a2, 0)(a2, local_1c)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_1c)   == 0) {
         sub_1416f6f70(local_1c);
-        if ((uint8_t)VCALL(a2, 0)(a2, local_1c)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_1c)   != 0) {
             v1 = this->f0x488_32;
             v2 = (v1 == a2->f0x10_32) & (v1 != 0);
             v3 = v2;
@@ -36,9 +36,9 @@ int32_t class_1461b2d20::vf17(struct s_14131c370_1 *a2)
             v5 = 0;
         } else {
             sub_1416f6f80(local_1c);
-            if ((uint8_t)VCALL(a2, 0)(a2, local_1c)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_1c)   == 0) {
                 sub_1416f6f90(local_1c);
-                if ((uint8_t)VCALL(a2, 0)(a2, local_1c)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_1c)   != 0) {
                     v6 = a2->f0x10_32;
                     if (((v6 != 0) & (this->f0x488_32 == 0)) != 1) {
                         v4 = 0;
@@ -52,7 +52,7 @@ int32_t class_1461b2d20::vf17(struct s_14131c370_1 *a2)
                     return (v4 & 0xffffffffffffff00) | 1;
                 }
                 sub_1416f6fa0(local_1c);
-                if ((uint8_t)VCALL(a2, 0)(a2, local_1c)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_1c)   != 0) {
                     v9 = this->f0x488_32;
                     v10 = (v9 == a2->f0x10_32) & (v9 != 0);
                     v3 = v10;
@@ -63,7 +63,7 @@ int32_t class_1461b2d20::vf17(struct s_14131c370_1 *a2)
                     }
                     v4 = sub_144e236f0(this->f0x22_8);
                     if ((uint8_t)v4 == 0) {
-                        ((void (*)(FD_ANYARGS))sub_142354a70)(this,   &v4);
+                        sub_142354a70(this,   &v4);
                         a2->f0x14_8 = v3;
                         return (v4 & 0xffffffffffffff00) | 1;
                     }
@@ -72,14 +72,14 @@ int32_t class_1461b2d20::vf17(struct s_14131c370_1 *a2)
                     return (v4 & 0xffffffffffffff00) | 1;
                 }
                 sub_1416f6fb0(local_1c);
-                if ((uint8_t)VCALL(a2, 0)(a2, local_1c)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_1c)   != 0) {
                     v11 = this->f0x488_32;
                     a2->f0x10_32 = v11;
                     v4 = v11;
                     return (v4 & 0xffffffffffffff00) | 1;
                 }
                 sub_1416f6fc0(local_1c);
-                if ((uint8_t)VCALL(a2, 0)(a2, local_1c)   == 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_1c)   == 0) {
                     v12 = ((struct class_1461a9480 *)((struct class_1461a9480 *)this))->vf17(a2);
                     return v12;
                 }

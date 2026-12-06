@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_14390d650_44 s_140007c20_0
 #define s_14390d650_38 s_14002cd70_38
-#define s_14390d2e0_35 s_140076200_34
+#define s_14390d2e0_35 s_140123d80_1
 #define s_14390b4a0_32 s_140001550_32
 #define s_14390b4a0_34 s_140006c10_32
 #define s_14390b4a0_35 s_140006c10_32
@@ -22,22 +22,22 @@ extern "C" {
 #define s_14390b4a0_49 s_14003afa0_32
 #define s_14390b4a0_50 s_14003afa0_32
 #define s_14390b4a0_53 s_140006c10_32
-#define s_14390b4a0_54 s_14006bd80_33
+#define s_14390b4a0_54 s_140036d30_32
 #define s_14390b4a0_55 s_140006c10_32
 #define s_14390b4a0_56 s_140006c10_32
 #define s_14390c900_32 s_14003afa0_32
 #define s_14390c900_33 s_140f60180_32
+#define s_14390caf0_16 s_14011f7a0_16
 #define s_14390caf0_32 s_140001550_32
 #define s_14390caf0_33 s_140003a10_33
-#define s_14390caf0_34 s_14011f7a0_34
+#define s_14390cb40_16 s_140494690_34
 #define s_14390cb40_32 s_140001550_32
 #define s_14390cb40_33 s_140003a10_33
-#define s_14390cb40_34 s_140494690_34
 #define s_14390cf20_34 s_14056f5c0_33
 #define s_14390d2e0_32 s_140001550_32
 #define s_14390d2e0_33 s_140003a10_33
 #define s_14390d2e0_34 s_14063a3b0_34
-#define s_14390d390_32 s_140003ab0_36
+#define s_14390d390_32 s_140001140_32
 #define s_14390d420_32 s_1400095e0_32
 #define s_14390d420_37 s_140055dd0_32
 #define s_14390d650_32 s_140001550_32
@@ -218,11 +218,11 @@ struct s_14390b4a0_52 {
     uint64_t f0x198_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14390b4a0_52) == 416, "");
-struct s_14390ca90_32 {
+struct s_14390ca90_16 {
     uint8_t _pad_0x0[134192];
     uint32_t f0x20c30_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_14390ca90_32) == 134196, "");
+_Static_assert(sizeof(struct s_14390ca90_16) == 134196, "");
 struct s_14390cbc0_32 {
     uint8_t _pad_0x0[24];
     uint64_t f0x18_64;
@@ -352,6 +352,9 @@ _Static_assert(sizeof(struct s_14390df70_33) == 82297, "");
 
 struct class_14651ca30;
 struct class_14651cab8;
+struct s_14390ca90_16;
+struct s_14011f7a0_16;
+struct s_140494690_34;
 struct s_14390d650_0;
 
 extern const uint8_t g_14651cab8[];
@@ -394,12 +397,12 @@ extern v256_t g_14a94db10;
 extern uint8_t g_14a95df10;
 
 void sub_14390b4a0(void);
-void sub_14390c8f0(uint32_t a1, uint32_t a2);
-uint64_t sub_14390c900(void);
-void sub_14390ca90(void);
+int32_t sub_14390c8f0(uint32_t a1, uint32_t a2);
+void sub_14390c900(void);
+struct s_14390ca90_16 *sub_14390ca90(void);
 uint64_t sub_14390cab0(uint64_t a1, void *a2, uint64_t a3, void *a4, uint64_t a5);
-void sub_14390caf0(void);
-void sub_14390cb40(void);
+struct s_14390caf0_16 *sub_14390caf0(void);
+struct s_14390cb40_16 *sub_14390cb40(void);
 void sub_14390cf20(void);
 void sub_14390d2a0(void);
 void sub_14390d2b0(void);

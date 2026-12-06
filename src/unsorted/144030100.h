@@ -59,9 +59,9 @@ extern uint32_t g_146c70d10;
 extern uint32_t g_146c70db8;
 extern uint32_t g_146c70ed8;
 
-void class_14658eba0__vf1(uint64_t a1, void *a2);
-void class_14658eba0__vf2(uint64_t a1, void *a2);
-void sub_144030150(uint64_t a1, void *a2);
+int8_t class_14658eba0__vf1(uint64_t a1, void *a2);
+void *class_14658eba0__vf2(uint64_t a1, void *a2);
+void *sub_144030150(uint64_t a1, void *a2);
 void sub_1440302b0(struct class_14658eba0 *a1);
 void sub_1440302c0(struct s_1440302c0_0 *a1, void *a2);
 void sub_1440302e0(struct class_14658eba0 *a1);

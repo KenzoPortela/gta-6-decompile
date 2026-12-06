@@ -8,13 +8,13 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1450caf90.h"
 
-int32_t sub_145713910(struct s_145713910_0 *a1, struct s_145713910_1 *a2)
+void sub_145713910(struct s_145713910_0 *a1, struct s_145713910_1 *a2)
 {
     uint32_t v1, v2;
     struct s_1413ac500_0 *v3;
-    uint64_t v4, v6, v9;
-    void *v5, *v7;
-    struct s_1450caf90_0 *v8;
+    uint64_t v4, v6, v10;
+    void *v5, *v7, *v8;
+    struct s_1450caf90_0 *v9;
 
     v1 = a2->f0x4_32;
     if (v1 != 0 && a2->f0x0_32 == 0) {
@@ -26,15 +26,16 @@ int32_t sub_145713910(struct s_145713910_0 *a1, struct s_145713910_1 *a2)
             v5 = (void *)(a1->f0x8_64 + 16);
             v6 = 16;
             for (;;) {
+                v7 = v5 - 16;
                 if ((uint64_t)v5 == 16) goto continue_b11;
-                v7 = (void *)v3 + v6;
-                *(uint128_t *)(v5 - 16) = *(uint128_t *)(v7 - 16);
-                v8 = *(ptr_u *)v7;
-                *(ptr_u *)v5 = v8;
-                if (v8 != NULL) {
-                    sub_1450caf90(v8, v5);
+                v8 = (void *)v3 + v6;
+                *(uint128_t *)v7 = *(uint128_t *)(v8 - 16);
+                v9 = *(ptr_u *)v8;
+                *(ptr_u *)v5 = v9;
+                if (v9 != NULL) {
+                    sub_1450caf90(v9, v5);
                 }
-                *(uint128_u *)(v5 + 8) = *(uint128_u *)(v7 + 8);
+                *(uint128_u *)(v5 + 8) = *(uint128_u *)(v8 + 8);
             continue_b11:
                 if (v6 - v4 != -32) {
                     v5 = v5 + 48;
@@ -52,13 +53,13 @@ int32_t sub_145713910(struct s_145713910_0 *a1, struct s_145713910_1 *a2)
     }
     a1->f0x0_64 = a2->f0x0_64;
     a2->f0x0_64 = 0;
-    v9 = a1->f0x8_64;
-    if (v9 != 0) {
-        sub_144d9c130(v9);
+    v10 = a1->f0x8_64;
+    if (v10 != 0) {
+        sub_144d9c130(v10);
     }
     a1->f0x8_64 = 0;
     a1->f0x8_64 = a2->f0x8_64;
     a2->f0x8_64 = 0;
     a2->f0x0_32 = 0;
-    return 0;
+    return;
 }

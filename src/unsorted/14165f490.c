@@ -45,10 +45,10 @@ int32_t sub_14165f490(void *a1, void *a2)
         }
         v3 = (struct s_14165f490_34 *)v2->f0x10_64;
         v5 = v5 + 1;
+        v4 = v4 + 12;
         if (v5 >= v3->f0xc_8) {
             return 0;
         }
-        v4 = v4 + 12;
     }
 }
 

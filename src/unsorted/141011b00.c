@@ -4,10 +4,13 @@
 #include "unsorted/1400535c0.h"
 #include "unsorted/141011f20.h"
 
-void sub_141011b00(struct s_141011b00_0 *a1, void *a2, uint64_t a3, void *a4)
+uint64_t sub_141011b00(struct s_141011b00_0 *a1, void *a2, uint64_t a3, void *a4)
 {
-    if ((uint8_t)sub_141011f20(a1, a2) == 0) {
-        return;
+    uint64_t v1;
+
+    v1 = sub_141011f20(a1, a2);
+    if ((uint8_t)v1 == 0) {
+        return v1;
     }
-    VCALL(a1, 4)(a1, a2, a3, a4); return;
+    return VCALL(a1, 4)(a1, a2, a3, a4);
 }

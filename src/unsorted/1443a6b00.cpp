@@ -14,7 +14,7 @@ uint64_t class_1465f51a0::vf28()
         v3 = 0;
         for (;;) {
             v4 = v2 + 1;
-            v3 = v3 + *(uint8_t *)(((char *)((void *)this)) + v2 + 168) * *(uint64_u *)(((char *)((void *)this)) + (v2 << 3) + 104);
+            v3 = v3 + *(uint8_t *)((void *)this + v2 + 168) * *(uint64_u *)((void *)this + (v2 << 3) + 104);
             if ((uint64_t)v1 == v4) {
                 return v3;
             }

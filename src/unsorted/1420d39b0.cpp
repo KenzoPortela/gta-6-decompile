@@ -16,10 +16,10 @@ struct class_1465f8200 *class_1465f8200::ctor()
     uint64_t v2, v3;
 
     ((struct class_1465f9120 *)((struct class_1465f9120 *)self))->ctor_2();
-    self->vt = ((struct class_1465f8200_vtbl *)((void *)&g_1465f8200));
+    self->vt = (void *)&g_1465f8200;
     self->f0x100_64 = 2;
     __unknown("unlifted vcvtps2ph",   1.0f,   &v1);
-    *(uint128_u *)(((char *)((void *)self)) + 272) = 0;
+    *(uint128_u *)((void *)self + 272) = 0;
     self->f0x120_16 = v1;
     self->f0x122_16 = v1;
     self->f0x124_16 = v1;
@@ -92,7 +92,7 @@ struct class_1465f8200 *class_1465f8200::ctor()
     self->f0x1aa_16 = v1;
     self->f0x1ac_16 = v1;
     self->f0x1ae_8 = 0;
-    *(v256_u *)(((char *)((void *)self)) + 432) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)self + 432) = v256(0, 0, 0, 0);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
@@ -136,7 +136,7 @@ struct class_1465f8200 *class_1465f8200::ctor()
     if (v3 == 0) {
         self->f0x1f0_32 = 0;
     }
-    sub_144ddb0d0(((char *)((void *)self)) + 512);
+    sub_144ddb0d0((void *)self + 512);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
@@ -145,9 +145,9 @@ struct class_1465f8200 *class_1465f8200::ctor()
     self->f0x208_64 = 0;
     self->f0x1f8_64 = 0;
     *(uint64_u *)&self->f0x1e8_32 = 0;
-    *(uint64_u *)(((char *)((void *)self)) + 496) = 0x100000000;
+    *(uint64_u *)((void *)self + 496) = 0x100000000;
     self->f0x1e0_32 = 0;
-    *(uint128_u *)(((char *)((void *)self)) + 464) = 0;
+    *(uint128_u *)((void *)self + 464) = 0;
     self->f0x204_32 = 0xffffffff;
     return self;
 }

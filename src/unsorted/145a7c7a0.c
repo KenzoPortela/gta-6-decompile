@@ -6,15 +6,15 @@
 #include "unsorted/142b8fb20.h"
 #include "unsorted/1450cc300.h"
 
-void sub_145a7c7a0(void)
+uint64_t sub_145a7c7a0(void)
 {
     struct s_145a7c7a0_32 *v1;
 
     v1 = *(ptr_u *)&g_14abbeef0;
-    sub_145a7c7d0((int64_t)(int32_t)sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0xc18243c4, 1)); return;
+    return sub_145a7c7d0((int64_t)(int32_t)sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0xc18243c4, 1));
 }
 
-void sub_145a7c7d0(uint64_t a1)
+uint64_t sub_145a7c7d0(uint64_t a1)
 {
-    sub_1417abae0(&g_147c17cd8, 88, a1, 8); return;
+    return sub_1417abae0(&g_147c17cd8, 88, a1, 8);
 }

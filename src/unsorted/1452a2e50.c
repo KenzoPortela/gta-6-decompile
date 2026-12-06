@@ -36,8 +36,7 @@ int32_t sub_1452a2e50(void *a1, uint32_t a2)
             v10 = v9 + v6 * v5->f0x8_32;
             v1 = (int32_t)a2;
             v11 = (uint64_t)v10 + v1 + 540;
-            v12 = *(uint8_t *)v11;
-            *(uint8_t *)v11 = v12 + 1;
+            v12 = atomic_add8(v11, 1);
             if (v12 == 0) {
                 *(uint8_t *)(v10 + 575) = 1;
                 *(uint8_t *)(v10 + 573) = 1;

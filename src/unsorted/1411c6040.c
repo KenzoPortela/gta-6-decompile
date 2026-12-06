@@ -5,5 +5,5 @@
 
 uint64_t sub_1411c6040(int64_t a1)
 {
-    return ((uint64_t (*)(FD_ANYARGS))sub_144ed0ab0)(a1);
+    return sub_144ed0ab0(a1);
 }

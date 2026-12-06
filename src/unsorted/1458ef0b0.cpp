@@ -18,6 +18,7 @@ void class_146309b20::vf5()
     struct s_1416c2a70_0 *v2;
     void *v3;
     struct s_1458ef0b0_33 *v4;
+    uint8_t v5;
     uint32_t local_24;
 
     if (this->f0x10_32 == 0) {
@@ -34,7 +35,7 @@ void class_146309b20::vf5()
     v3 = (void *)sub_140c1a840();
     v4 = (struct s_1458ef0b0_33 *)sub_140c1a850(v3, this->f0x10_32);
     if (v4 != NULL) {
-        v4->f0x149_8 = v4->f0x149_8 - 1;
+        v5 = atomic_add8((uint64_t)&v4->f0x149_8, 255);
     }
     if (v2 != NULL) {
         sub_1416c2a70(v2, &local_24, this->f0x10_32);

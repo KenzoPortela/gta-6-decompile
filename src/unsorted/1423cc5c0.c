@@ -13,7 +13,7 @@
 #include "unsorted/1452fc9c0.h"
 #include "unsorted/1452fcc00.h"
 
-void sub_1423cc5c0(struct s_1423cc5c0_0 *a1, uint32_t a2, uint64_t a3)
+struct s_1452fcc00_16 *sub_1423cc5c0(struct s_1423cc5c0_0 *a1, uint32_t a2, uint64_t a3)
 {
     uint64_t v1, v3, v4;
     uint32_t v2;
@@ -47,6 +47,5 @@ void sub_1423cc5c0(struct s_1423cc5c0_0 *a1, uint32_t a2, uint64_t a3)
         sub_14054bc80();
     }
     sub_144e3af50(&local_230);
-    sub_1452fcc00();
-    return;
+    return (struct s_1452fcc00_16 *)sub_1452fcc00();
 }

@@ -11,7 +11,7 @@ extern "C" {
 #define s_143396cc0_43 s_14167ac30_43
 #define s_143396cc0_45 s_1400095a0_32
 #define s_143396cc0_47 s_14003d350_38
-#define s_143397a30_33 s_1401f7500_156
+#define s_143397a30_33 s_1401f7500_153
 #define s_143397a30_34 s_14001b020_1
 #define s_143397a30_35 s_1400c0460_35
 #define s_143397a30_37 s_1400019e0_34
@@ -120,7 +120,7 @@ struct s_143397c60_0;
 
 void sub_143396cc0(struct s_143396cc0_0 *a1);
 void sub_143397a30(struct s_143397a30_0 *a1);
-uint64_t sub_143397c60(struct s_143397c60_0 *a1);
+void sub_143397c60(struct s_143397c60_0 *a1);
 
 #ifdef __cplusplus
 }

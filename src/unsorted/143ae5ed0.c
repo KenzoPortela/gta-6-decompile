@@ -23,5 +23,6 @@ void sub_143ae5ed0(void *a1)
             }
         }
     }
-    sub_14501d5c0(0, 0); return;
+    v5 = NULL;
+    sub_14501d5c0(v5, 0); return;
 }

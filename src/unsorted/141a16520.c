@@ -144,7 +144,7 @@ void sub_141a16610(struct s_141a16610_0 *a1, struct s_141a16610_1 *a2)
         *(uint128_t *)&a1->f0x90_32 = v12;
         if ((a1->f0xd1_8 & 8) != 0) {
             if ((uint8_t)sub_144e238f0(v1->f0x9c_32) != 0) {
-                v13 = (struct s_141a16610_36 *)((uint64_t (*)(FD_ANYARGS))sub_141083560)(v1,   &v14);
+                v13 = (struct s_141a16610_36 *)sub_141083560(v1,   &v14);
                 if (v13 != NULL) {
                     sub_14501bda0(v13->f0x308_64, v13->f0x2a45_8, &local_b8, v13->f0x2b58_16, v13->f0x2b5a_8);
                     v15 = *(uint32_u *)&g_14a9b3f50;

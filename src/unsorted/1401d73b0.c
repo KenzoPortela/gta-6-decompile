@@ -38,8 +38,8 @@ void sub_1401d73b0(struct class_14646f330 *a1, struct s_1401d73b0_1 *a2, struct 
                 }
             }
             v3 = v3 + 1;
-            if ((uint64_t)v2 == v3) break;
             v4 = v4 + 112;
+            if ((uint64_t)v2 == v3) break;
         }
     } else {
         v10 = a3->f0x4_32;

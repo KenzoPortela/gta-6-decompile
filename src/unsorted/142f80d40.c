@@ -21,10 +21,13 @@ void sub_142f80d40(void *a1)
         return;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
-    if (((v4 >> 17) & 0x3ff) == v1 >> 22 && (v5 = v3->f0x30_32, (v4 & v5) == v5)) {
-        v6 = (void *)v3->f0x0_64;
-        if (v6 != NULL) {
-            sub_1438efdd0(v6 + (uint32_t)v2 * v3->f0x8_32, 1.0f); return;
+    if (((v4 >> 17) & 0x3ff) == v1 >> 22) {
+        v5 = v3->f0x30_32;
+        if ((v4 & v5) == v5) {
+            v6 = (void *)v3->f0x0_64;
+            if (v6 != NULL) {
+                sub_1438efdd0(v6 + (uint32_t)v2 * v3->f0x8_32, 1.0f); return;
+            }
         }
     }
     return;

@@ -22,15 +22,15 @@ int8_t sub_1421f2020(void)
     struct s_1421f2020_33 *v2;
     struct s_1421f2020_34 *v3;
 
-    v1 = ((struct class_1461867f0 *)(*(ptr_u *)&g_1499aad40));
-    sub_1421c6d70(((void *)(v1->f0x6e0_64)), ((void *)(v1->f0x6f0_64)));
-    v2 = ((struct s_1421f2020_33 *)(*(ptr_u *)&g_14ab56e30));
+    v1 = *(ptr_u *)&g_1499aad40;
+    sub_1421c6d70(v1->f0x6e0_64, v1->f0x6f0_64);
+    v2 = *(ptr_u *)&g_14ab56e30;
     if ((v1->f0x70_8 & 2) != 0) {
-        sub_1402b5780(((struct class_146186550 *)(v1)), v2->f0xf2c_32, 0);
+        sub_1402b5780(v1, v2->f0xf2c_32, 0);
     } else {
-        sub_144116c40(((struct class_1465a8b10 *)(v2)));
-        v3 = ((struct s_1421f2020_34 *)(*(ptr_u *)&g_1499aad30));
-        if ((uint8_t)sub_140698270(((struct s_140698270_0 *)(v3))) != 0) {
+        sub_144116c40(v2);
+        v3 = *(ptr_u *)&g_1499aad30;
+        if ((uint8_t)sub_140698270(v3) != 0) {
             if (v3->f0x388c_8 == 0) {
                 ((struct class_1461867f0 *)(v1))->sub_1451c3d00(0);
             }

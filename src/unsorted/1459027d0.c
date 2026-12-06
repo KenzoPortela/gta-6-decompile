@@ -21,20 +21,21 @@ void sub_1459027d0(void)
 
 void sub_145902820(uint64_t a1)
 {
-    uint32_t v1;
+    uint32_t v1, v3;
     uint64_t v2;
-    void *v3;
+    void *v4;
 
     v1 = *(uint32_u *)&g_14983c0b4;
     if (v1 != *(uint32_u *)&g_14983c0b0) {
         v2 = v1;
     } else {
-        sub_145902870((v1 > 1 ? v1 >> 1 : 1) + v1);
+        v3 = v1 >> 1;
+        sub_145902870((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = *(uint32_u *)&g_14983c0b4;
     }
-    v3 = *(ptr_u *)&g_14983c0b8;
+    v4 = *(ptr_u *)&g_14983c0b8;
     *(uint32_u *)&g_14983c0b4 = v2 + 1;
-    *(uint64_u *)(v3 + ((uint64_t)(uint32_t)v2 << 3)) = a1;
+    *(uint64_u *)(v4 + ((uint64_t)(uint32_t)v2 << 3)) = a1;
     return;
 }
 

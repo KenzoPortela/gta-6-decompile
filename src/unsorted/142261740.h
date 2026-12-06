@@ -93,7 +93,7 @@ int32_t sub_1422627b0(struct s_1422627b0_0 *a1, uint32_t a2);
 int32_t sub_142262800(struct s_142262800_0 *a1, uint32_t a2);
 int32_t sub_142262880(struct s_142262880_0 *a1, uint32_t a2);
 void sub_1422628d0(struct s_1422628d0_0 *a1, uint32_t a2);
-void sub_142262920(struct s_142262920_0 *a1, uint32_t a2);
+uint64_t sub_142262920(struct s_142262920_0 *a1, uint32_t a2);
 int8_t sub_142262a00(struct s_142262a00_0 *a1, uint32_t a2, uint32_t a3);
 
 #ifdef __cplusplus

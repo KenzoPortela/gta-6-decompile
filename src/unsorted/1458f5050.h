@@ -17,10 +17,10 @@ struct s_1405b6780_0;
 struct s_14018e5b0_0;
 struct s_14018e5b0_0;
 
-void sub_1458f5050(struct s_1458f5050_0 *a1);
+struct s_1458f5180_1 *sub_1458f5050(struct s_1458f5050_0 *a1);
 uint64_t sub_1458f50f0(void *a1, uint64_t a2);
 uint64_t sub_1458f5140(void *a1, uint8_t a2);
-void sub_1458f5180(struct s_1458f5180_0 *a1, struct s_1458f5180_1 *a2);
+int8_t sub_1458f5180(struct s_1458f5180_0 *a1, struct s_1458f5180_1 *a2);
 int8_t sub_1458f5280(struct s_1458f5280_0 *a1, int32_t a2, uint8_t a3, uint64_t a4, uint64_t a5, uint64_t a6);
 
 #ifdef __cplusplus

@@ -4,6 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 
+extern uint8_t g_1499fbcb0[];
 extern uint8_t g_1499fbcc0[];
 extern uint8_t g_1499fbcd0[];
 extern uint8_t g_1499fbce0[];

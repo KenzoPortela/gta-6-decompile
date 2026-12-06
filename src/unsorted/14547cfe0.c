@@ -11,12 +11,12 @@
 
 void sub_14547cfe0(struct s_14547cfe0_0 *a1)
 {
-    uint64_t v1, v10, v11, v12;
+    uint64_t v1, v10, v11, v12, v13;
     struct s_14547cfe0_32 *v2;
     struct s_14547cfe0_33 *v3;
     float v4;
-    uint32_t v5, v7, v8, v9, v14;
-    void *v6, *v13;
+    uint32_t v5, v7, v8, v9, v15;
+    void *v6, *v14;
     uint8_t local_99;
     uint128_t local_98;
     uint8_t local_88[16];
@@ -74,27 +74,28 @@ void sub_14547cfe0(struct s_14547cfe0_0 *a1)
     v10 = (uint64_t)v7 * 9;
     v11 = (uint64_t)(v8 >> 4) * 144 + ((uint64_t)(v8 & 0xf) << 3);
     if (v11 != v10) {
-        v12 = v11 + 16;
+        v12 = v10 + 16;
+        v13 = v11 + 16;
         for (;;) {
-            v13 = v6 + v12;
-            sub_144e90390(v2, *(uint32_u *)v13, *(uint32_u *)(v13 + 4));
+            v14 = v6 + v13;
+            sub_144e90390(v2, *(uint32_u *)v14, *(uint32_u *)(v14 + 4));
             if (v8 == v7) {
-                v14 = v7;
+                v15 = v7;
             } else {
-                v14 = v8 + 1;
+                v15 = v8 + 1;
                 for (;;) {
-                    if (v14 >= v7) {
-                        if (v14 == v7) {
-                            v14 = v7;
+                    if (v15 >= v7) {
+                        if (v15 == v7) {
+                            v15 = v7;
                             break;
                         }
-                    } else if (!sub_overflow_s8(0, *(uint8_t *)(v6 + (uint64_t)(v14 >> 4) * 144 + (v14 & 0xf)))) break;
-                    v14 = v14 + 1;
+                    } else if (!sub_overflow_s8(0, *(uint8_t *)(v6 + (uint64_t)(v15 >> 4) * 144 + (v15 & 0xf)))) break;
+                    v15 = v15 + 1;
                 }
             }
-            v12 = (uint64_t)(v14 >> 4) * 144 + ((uint64_t)(v14 & 0xf) << 3) + 16;
-            if (v12 == v10 + 16) break;
-            v8 = v14;
+            v13 = (uint64_t)(v15 >> 4) * 144 + ((uint64_t)(v15 & 0xf) << 3) + 16;
+            if (v13 == v12) break;
+            v8 = v15;
         }
     }
     if (local_99 != 0) {

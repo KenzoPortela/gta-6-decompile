@@ -10,10 +10,10 @@
 #include "unsorted/14501d700.h"
 #include "unsorted/1451048f0.h"
 
-void sub_14055e2a0(struct s_14055e2a0_0 *a1, uint64_t a2, uint64_t a3)
+uint64_t sub_14055e2a0(struct s_14055e2a0_0 *a1, uint64_t a2, uint64_t a3)
 {
     uint8_t v1;
-    uint64_t v2;
+    uint64_t v2, v5, v6;
     struct s_14055e360_0 *v3, *v4;
 
     v1 = a1->f0x30_8;
@@ -33,17 +33,19 @@ void sub_14055e2a0(struct s_14055e2a0_0 *a1, uint64_t a2, uint64_t a3)
         }
     } else {
         v4 = (struct s_14055e360_0 *)sub_14055e350(*(uint64_u *)*(uint64_u *)&g_149975a58);
-        if ((uint8_t)sub_14055e730(v4, a1->f0x9c_32) == 0) {
+        v5 = sub_14055e730(v4, a1->f0x9c_32);
+        v2 = (__clobbered_rcx & 0xffffffffffffff00) | 2;
+        if ((uint8_t)v5 == 0) {
             sub_14055e360(v4, a1);
             v2 = (__clobbered_rcx & 0xffffffffffffff00) | a1->f0x30_8;
             a3 = __clobbered_r8;
         } else {
-            v2 = (__clobbered_rcx & 0xffffffffffffff00) | 2;
             a3 = __clobbered_r8;
         }
     }
-    if (sub_144eae8a0(v2, a1->f0x9c_32) != 0) {
-        sub_1451048f0(*(uint64_u *)*(uint64_u *)&g_149975a58, a1, (a3 & 0xffffffffffffff00) | 2, 0); return;
+    v6 = sub_144eae8a0(v2, a1->f0x9c_32);
+    if (v6 != 0) {
+        return sub_1451048f0(*(uint64_u *)*(uint64_u *)&g_149975a58, a1, (a3 & 0xffffffffffffff00) | 2, 0);
     }
-    return;
+    return v6;
 }

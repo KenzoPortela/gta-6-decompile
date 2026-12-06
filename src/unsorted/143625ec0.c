@@ -51,13 +51,13 @@ void sub_143625ec0(uint64_t a1, uint32_t a2, uint8_t a3, struct s_143625ec0_3 *a
             } else {
                 v12 = ((fn_t)v10)(v11, v9, v5);
             }
-            if ((uint8_t)v12 == 0) goto L_143625f9a;
+            if ((uint8_t)v12 == 0) goto L_b10;
             if (a3 == 0) {
                 return;
             }
             return;
         }
-    L_143625f9a:
+    L_b10:
         sub_14549f490(local_68);
         v13 = *(uint32_u *)&local_68[8];
         if (v13 < *(int32_u *)&local_68[16]) {

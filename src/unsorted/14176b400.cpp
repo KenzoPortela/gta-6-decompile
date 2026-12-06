@@ -12,16 +12,16 @@
 #include "unsorted/144ecf830.h"
 #include "unsorted/144faa920.h"
 
-void class_146519440::vf31()
+uint64_t class_146519440::vf31()
 {
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     if ((uint8_t)sub_14176b440(this) != 0) {
         sub_14176b4a0(this);
     }
     if (this->f0x344_32 != 0) {
         sub_140255b70();
     }
-    sub_144ecf9b0(); return;
+    return sub_144ecf9b0();
 }
 
 int8_t sub_14176b440(struct class_146519440 *a1)
@@ -34,7 +34,7 @@ int8_t sub_14176b440(struct class_146519440 *a1)
     if (v1 != NULL) {
         v2 = (struct s_14176b440_33 *)sub_144fab120(v1->f0x9c_32);
         if (v2 != NULL) {
-            v3 = sub_14176b490(((struct s_140001830_35 *)(v2->f0x160_64)), ((char *)((void *)a1)) + 448);
+            v3 = sub_14176b490(v2->f0x160_64, (void *)a1 + 448);
             if ((uint8_t)v3 != 0) {
                 return 1;
             }
@@ -64,7 +64,7 @@ void sub_14176b4a0(struct class_146519440 *a1)
         *(ptr_u *)&local_20[8] = (void *)sub_1438b8350;
         *(ptr_u *)&local_20[16] = (void *)sub_1401167b0;
         *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-        sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_20)));
+        sub_1402e5b80(4, local_20);
     }
     return;
 }

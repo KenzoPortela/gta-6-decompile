@@ -17,7 +17,7 @@ extern "C" {
 #define s_140fac740_39 s_140fac740_37
 #define s_140fac740_43 s_140e28840_40
 #define s_140fac740_45 s_1402af490_56
-#define s_140fac740_46 s_140003ab0_36
+#define s_140fac740_46 s_140001140_32
 #define s_140fac740_48 s_140884fa0_43
 #define s_140fac740_49 s_140001440_32
 #define s_140fac740_50 s_1402fa200_33
@@ -29,7 +29,7 @@ extern "C" {
 #define s_140fac740_56 s_1402af490_56
 #define s_140fac740_57 s_1400e0280_47
 #define s_140fac740_58 s_1402af490_56
-#define s_140facf70_32 s_140003ab0_36
+#define s_140facf70_32 s_140001140_32
 #define s_1454ded80_2 s_14018a690_0
 
 struct s_140fac740_36 {

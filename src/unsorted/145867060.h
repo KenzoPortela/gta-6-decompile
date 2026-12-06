@@ -30,7 +30,7 @@ struct s_1400feec0_32;
 void sub_145867060(uint64_t a1, uint32_t a2);
 void sub_145867070(uint32_t a1, uint64_t a2);
 int8_t sub_145867230(uint8_t a1);
-uint64_t sub_145867240(struct s_145867240_0 *a1, struct s_145867240_1 *a2);
+void sub_145867240(struct s_145867240_0 *a1, struct s_145867240_1 *a2);
 struct s_1458672a0_0 *sub_1458672a0(struct s_1458672a0_0 *a1, uint8_t a2, uint32_t a3, uint64_t a4);
 
 #ifdef __cplusplus

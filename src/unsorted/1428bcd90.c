@@ -45,7 +45,7 @@ int8_t sub_1428bcd90(struct s_1428bcd90_0 *a1)
             a1->f0x34_32 = 3;
             return 0;
         }
-        ((uint64_t (*)(FD_ANYARGS))sub_1428d4990)(a1->f0x10_32,   &v2);
+        sub_1428d4990(a1->f0x10_32,   &v2);
         break;
     case 3:
         if ((uint8_t)sub_1428d4970(a1->f0x10_32, &local_a, (void *)a1 + 48) == 0) {

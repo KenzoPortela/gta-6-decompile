@@ -39,7 +39,7 @@ struct s_1400016d0_33;
 struct s_140007b80_0;
 
 int32_t sub_14534ad60(struct s_14534ad60_0 *a1, void *a2);
-void sub_14534ae00(struct s_14534ae00_0 *a1, struct s_14534ae00_1 *a2);
+uint64_t sub_14534ae00(struct s_14534ae00_0 *a1, struct s_14534ae00_1 *a2);
 void *sub_14534ae40(uint32_t a1, uint32_t a2, uint8_t a3);
 int8_t sub_14534aec0(uint32_t a1);
 

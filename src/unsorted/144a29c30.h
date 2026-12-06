@@ -53,7 +53,7 @@ struct s_144a29c30_0;
 
 extern const uint8_t g_1466c85b0[];
 
-void sub_144a29c30(struct s_144a29c30_0 *a1, uint64_t a2);
+void sub_144a29c30(struct s_144a29c30_0 *a1);
 int8_t sub_144a29c60(struct s_144a29c60_0 *a1);
 void sub_144a29d70(struct s_144a29d70_0 *a1, void *a2, void *a3);
 uint64_t sub_144a29f70(struct s_144a29f70_0 *a1, uint32_t a2, void *a3, void *a4, uint64_t a5);

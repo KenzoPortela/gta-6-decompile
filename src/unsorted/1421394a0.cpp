@@ -6,7 +6,7 @@
 #include "unsorted/140b402d0.h"
 #include "unsorted/144db7a10.h"
 
-void class_1466ccc30::vf4()
+uint64_t class_1466ccc30::vf4()
 {
     struct s_140b40850_0 *v1;
 
@@ -14,12 +14,14 @@ void class_1466ccc30::vf4()
     this->f0x26c_32 = 0;
     this->f0x4a9_16 = 0;
     this->f0x4ab_8 = 0;
-    if (this->f0x4a8_8 == 0) {
+    if (this->f0x4a8_8 != 0) {
+        v1 = NULL;
+    } else {
         v1 = (struct s_140b40850_0 *)sub_144db7a10(*(uint32_u *)(this->f0x8_64 + 156));
         if (v1 != NULL) {
-            sub_140b40850(v1, 0);
+            v1 = (struct s_140b40850_0 *)sub_140b40850(v1, 0);
         }
     }
     this->f0x4a8_8 = 0;
-    return;
+    return (uint64_t)v1;
 }

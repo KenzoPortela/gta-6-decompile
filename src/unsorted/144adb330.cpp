@@ -16,7 +16,7 @@ int8_t class_1466d0d20::vf8()
         v1 = 0;
     } else {
         v2 = (uint32_t)*(uint8_t *)(*(uint64_u *)&g_14a943ab0 + 1) << 7;
-        v1 = *(uint32_u *)(((char *)((void *)this)) + v2 + 748) < 512;
+        v1 = *(uint32_u *)((void *)this + v2 + 748) < 512;
     }
     return v1;
 }

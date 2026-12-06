@@ -190,7 +190,7 @@ void sub_1403dde80(struct s_1403dde80_0 *a1, struct s_1403de000_2 *a2);
 void sub_1403ddef0(struct s_1403ddef0_0 *a1);
 void sub_1403de000(struct s_1403de000_0 *a1, struct s_1403de100_1 *a2, struct s_1403de000_2 *a3, uint64_t a4);
 void sub_1403de100(struct s_1403de100_0 *a1, struct s_1403de100_1 *a2);
-uint64_t sub_1403de170(struct s_144ecff10_0 *a1);
+void sub_1403de170(struct s_144ecff10_0 *a1);
 void sub_1403de280(void *a1, uint32_t a2);
 int8_t sub_1403de2c0(struct s_1403de2c0_0 *a1, uint32_t a2, void *a3);
 void sub_1403de360(struct s_1403de360_0 *a1, struct s_1403de360_1 *a2, struct s_1403de360_2 *a3);

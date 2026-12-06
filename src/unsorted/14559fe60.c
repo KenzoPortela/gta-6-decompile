@@ -26,7 +26,7 @@ void *sub_14559fe60(struct s_14559fe60_0 *a1)
             if (v5 == (uint64_t)sub_140426320) {
                 return v4;
             }
-            if ((uint32_t)((fn_t)v5)(v4)   == 1) {
+            if (((uint32_t (*)(FD_ANYARGS))((fn_t)v5))(v4)   == 1) {
                 return *(ptr_u *)(a1->f0x8_64 + v3);
             }
             v2 = v2 + 1;

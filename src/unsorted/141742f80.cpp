@@ -6,26 +6,26 @@
 #include "unsorted/14086fec0.h"
 #include "unsorted/141743130.h"
 
-void class_14621d5c0::vf140()
+struct class_14621d5c0 *class_14621d5c0::vf140()
 {
-    struct s_141742f80_32 *v1;
+    struct s_141742f80_16 *v1;
     uint32_t v2, v6, v7, v8, v9, v10, v14, v15;
     uint64_t v3, v11;
     struct s_141743130_3 *v4;
-    struct s_141742f80_33 *v5;
+    struct s_141742f80_32 *v5;
     struct s_141743130_1 *v12;
-    struct s_141742f80_34 *v13;
+    struct s_141742f80_33 *v13;
 
-    v1 = (struct s_141742f80_32 *)sub_140871a00();
+    v1 = (struct s_141742f80_16 *)sub_140871a00();
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v2 = this->f0xbc_32;
     v3 = (uint64_t)v2 & 0x1ffff;
     if (v3 == 0x1ffff) {
         v4 = NULL;
     } else {
-        v5 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
+        v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
         if (v5 == NULL) {
             v4 = NULL;
         } else {
@@ -41,7 +41,7 @@ void class_14621d5c0::vf140()
     if (v11 == 0x1ffff) {
         v12 = NULL;
     } else {
-        v13 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v9 >> 17) & 0x1f) << 3))));
+        v13 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v9 >> 17) & 0x1f) << 3));
         if (v13 == NULL) {
             v12 = NULL;
         } else {
@@ -60,5 +60,5 @@ void class_14621d5c0::vf140()
     v1->f0xec_8 = this->f0xec_8;
     v1->f0xe0_32 = this->f0xe0_32;
     v1->f0xd8_32 = this->f0xd8_32;
-    return;
+    return v1;
 }

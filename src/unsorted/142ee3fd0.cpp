@@ -7,7 +7,7 @@ int32_t class_14655d0b0::vf5()
 {
     uint32_t v1;
 
-    if (ne1_256(*(v256_u *)(((char *)((void *)this)) + 8), v256(0, 0, 0, 0))) {
+    if (ne1_256(*(v256_u *)((void *)this + 8), v256(0, 0, 0, 0))) {
         v1 = 0;
     } else if ((this->f0x2c_32 | this->f0x28_32 | this->f0x30_32) != 0 || this->f0x38_8 != 0) {
         v1 = 0;

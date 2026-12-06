@@ -45,7 +45,7 @@ void sub_1410bf590(struct class_1463b0070 *a1, uint8_t a2)
     if (v5 == NULL) {
         v6 = 0;
     } else {
-        v6 = (uint32_t)VCALL(v5, 6)(v5);
+        v6 = ((uint32_t (*)(FD_ANYARGS))VCALL(v5, 6))(v5);
     }
     v7 = sub_142f87dd0(v6);
     sub_1407393d0(v4, (uint32_t)v7, 0, 1); return;

@@ -33,7 +33,7 @@ extern uint32_t g_14684f598;
 
 int8_t class_1461a6010__vf1(uint64_t a1, void *a2);
 void *class_1461a6010__vf2(uint64_t a1, void *a2);
-void class_1461a6010__vf7(void);
+int8_t class_1461a6010__vf7(void);
 int8_t sub_1422d2210(void);
 void sub_1422d2250(void *a1);
 struct class_14659e650 *sub_1422d2260(void);

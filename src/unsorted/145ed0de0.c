@@ -51,7 +51,7 @@ void sub_145ed0de0(struct class_1463b0070 *a1, uint64_t a2)
     if (v5 != NULL) {
         v6 = *(ptr_u *)(v5->f0x660_64 + 32);
         if (v6 != NULL) {
-            if ((uint8_t)VCALL(v6, 47)(v6)   != 0 && (v6->f0xd0_32 & 0x7ff) == 14) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 47))(v6)   != 0 && (v6->f0xd0_32 & 0x7ff) == 14) {
                 v6->f0x49c_32 = 0x40400000;
             }
         }
@@ -66,10 +66,10 @@ void sub_145ed0de0(struct class_1463b0070 *a1, uint64_t a2)
             }
         }
     }
-    if ((((uint8_t)sub_1451565c0(a1->f0x878_32, a1->f0x890_32) ^ 1) | (uint8_t)a2) == 0) {
+    if ((((uint8_t)sub_1451565c0(a1->f0x878_32, a1->f0x890_32, 0)   ^ 1) | (uint8_t)a2) == 0) {
         v9 = (struct s_14529f360_0 *)sub_144dd79f0(v1->f0x9c_32);
         if (v9 != NULL) {
-            sub_1419f18e0(v9, (void *)a1 + 2104);
+            sub_1419f18e0(v9, (void *)a1 + 2104, 0);
             v10 = a1->f0x150_64;
             if ((v10 & 0x200000000200000) != 0) {
                 a1->f0x150_64 = v10 & 0xfdffffffffdfffff;

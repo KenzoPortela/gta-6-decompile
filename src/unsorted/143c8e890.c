@@ -5,6 +5,8 @@
 
 void sub_143c8e890(struct s_143c8e890_0 *a1)
 {
-    a1->f0xec9_8 = a1->f0xec9_8 & 0xfd;
+    uint8_t v1;
+
+    v1 = atomic_and8((uint64_t)&a1->f0xec9_8, 253);
     return;
 }

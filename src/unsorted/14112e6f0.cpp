@@ -20,9 +20,9 @@ int32_t class_146601910::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = (struct s_14112e6f0_33 *)sub_144da10f0(v1->f0x9c_32);
         if (v2 != NULL) {
-            v3 = (struct s_14112e6f0_34 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v2->f0x650_64)), 114);
+            v3 = (struct s_14112e6f0_34 *)sub_144f3ea40(v2->f0x650_64, 114);
             if (v3 != NULL) {
-                return sub_14112e750(v3->f0xd0_32, ((struct s_140b9df80_37 *)(v3->f0x748_64)));
+                return sub_14112e750(v3->f0xd0_32, v3->f0x748_64);
             }
         }
     }
@@ -36,10 +36,10 @@ int8_t sub_14112e750(uint32_t a1, struct s_14112e750_1 *a2)
 
     v1 = (int32_t)(a1 << 7) >> 25;
     v2 = v1 - 10;
-    if (__builtin_expect(!!(v2 < 3), 0)) {
+    if (v2 < 3) {
         v3 = 1;
     } else {
-        if (__builtin_expect(!!(v1 == 15 && a2 != NULL), 0)) {
+        if (v1 == 15 && a2 != NULL) {
             return sub_1454c57f0(a2->f0x90_32, a2->f0x284_8);
         }
         v3 = 0;

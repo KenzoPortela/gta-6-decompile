@@ -59,11 +59,11 @@ struct s_1400016d0_33;
 extern uint32_t g_14a94affc;
 extern uint32_t g_14a94b2fc;
 
-void sub_142f45cd0(struct s_142f45cd0_0 *a1);
+uint64_t sub_142f45cd0(struct s_142f45cd0_0 *a1);
 int8_t sub_142f45cf0(struct class_146399310 *a1, struct s_142f45cf0_1 *a2);
-void sub_142f45d50(struct s_142f45d50_0 *a1);
+uint64_t sub_142f45d50(struct s_142f45d50_0 *a1);
 void sub_142f45d60(struct class_146399310 *a1, struct s_142f45d60_1 *a2);
-void sub_142f46f60(uint32_t a1, uint64_t a2);
+uint64_t sub_142f46f60(uint32_t a1, uint64_t a2);
 void sub_142f46ff0(uint32_t a1);
 
 #ifdef __cplusplus

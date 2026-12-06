@@ -101,8 +101,8 @@ uint64_t sub_1441ae330(struct s_1441ae330_0 *a1, uint32_t a2, void *a3, uint32_t
 void sub_1441ae670(struct s_1441ae670_0 *a1, struct s_1441ae670_1 *a2, uint32_t a3, uint32_t a4, uint64_t a5, uint32_t a6, uint64_t a7, uint32_t a8, uint64_t a9);
 int8_t sub_1441ae8c0(uint32_t a1);
 void sub_1441ae8e0(struct s_1441ae8e0_0 *a1, uint64_t a2);
-void sub_1441ae990(struct s_1441ae990_0 *a1);
-void sub_1441ae9a0(struct s_1441ae9a0_0 *a1, uint32_t a2);
+uint64_t sub_1441ae990(struct s_1441ae990_0 *a1);
+uint64_t sub_1441ae9a0(struct s_1441ae9a0_0 *a1, uint32_t a2);
 void sub_1441ae9d0(struct s_1441ae9d0_0 *a1, struct s_140522a80_2 *a2, uint32_t a3, uint64_t a4, uint32_t a5, uint32_t a6, uint64_t a7, uint32_t a8, uint32_t a9, uint8_t a10);
 void sub_1441aeb70(uint32_t a1, struct s_1441add70_1 *a2, uint16_t a3, uint32_t a4, uint32_t a5, uint64_t a6, uint32_t a7);
 

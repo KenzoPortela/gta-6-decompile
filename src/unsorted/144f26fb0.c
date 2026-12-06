@@ -3,7 +3,7 @@
 #include "unsorted/144f26fb0.h"
 #include "unsorted/1418fb1a0.h"
 
-uint128_t sub_144f26fb0(struct s_144f26fb0_0 *a1, void *a2, void *a3)
+void sub_144f26fb0(struct s_144f26fb0_0 *a1, void *a2, void *a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8;
 
@@ -17,5 +17,5 @@ uint128_t sub_144f26fb0(struct s_144f26fb0_0 *a1, void *a2, void *a3)
     v8 = v_shuffle32x4(v7, v7, 0, 0, 0, 0);
     *(uint128_t *)a2 = v_fmuladd32x4(v8, *(uint128_u *)((void *)a1 + 112), v_fmuladd32x4(v6, *(uint128_u *)((void *)a1 + 96), v_fmuladd32x4(v4, *(uint128_u *)((void *)a1 + 80), v_fmul32x4(v2, *(uint128_u *)((void *)a1 + 64)))));
     *(uint128_t *)a3 = v_fmuladd32x4(v8, *(uint128_u *)((void *)a1 + 176), v_fmuladd32x4(v6, *(uint128_u *)((void *)a1 + 160), v_fmuladd32x4(v4, *(uint128_u *)((void *)a1 + 144), v_fmul32x4(v2, *(uint128_u *)((void *)a1 + 128)))));
-    return v8;
+    return;
 }

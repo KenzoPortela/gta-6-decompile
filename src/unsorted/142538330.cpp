@@ -8,9 +8,9 @@
 
 void class_1461fb4c0::vf13(uint32_t a2)
 {
-    uint64_t v1, v6;
+    uint64_t v1, v6, v7;
     struct s_142538330_32 *v2;
-    uint32_t v3, v7;
+    uint32_t v3, v8;
     uint128_t v4;
     void *v5;
 
@@ -29,13 +29,14 @@ void class_1461fb4c0::vf13(uint32_t a2)
         v4 = 0;
     }
     v5 = (void *)v2->f0x8_64;
-    v6 = 0;
+    v6 = (uint64_t)v3 * 9 + (uint64_t)v3 * 18 + v3;
+    v7 = 0;
     do {
-        v7 = *(uint32_u *)(((char *)(v5)) + v6 + 16);
-        if (v7 != 0) {
-            sub_1400b09a0(((struct class_1462e6510 *)(*(uint64_u *)(this->f0x20_64 + 832))), v7, v4);
+        v8 = *(uint32_u *)(v5 + v7 + 16);
+        if (v8 != 0) {
+            sub_1400b09a0(*(uint64_u *)(this->f0x20_64 + 832), v8, v4);
         }
-        v6 = v6 + 28;
-    } while ((uint64_t)v3 * 9 + (uint64_t)v3 * 18 + v3 != v6);
+        v7 = v7 + 28;
+    } while (v6 != v7);
     return;
 }

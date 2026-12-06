@@ -29,10 +29,10 @@ void sub_1457e6290(struct s_1457e6290_0 *a1, float a2)
     sub_1457e6360(v5, v2); return;
 }
 
-int32_t sub_1457e62f0(struct s_1457e62f0_0 *a1, uint64_t a2)
+void sub_1457e62f0(struct s_1457e62f0_0 *a1, uint64_t a2)
 {
     int32_t v1, v3, v4;
-    uint32_t v2, v5, v6;
+    uint32_t v2;
 
     if ((uint32_t)a2 == -1) {
         a2 = *(uint32_u *)&g_14a02e22c;
@@ -42,18 +42,14 @@ int32_t sub_1457e62f0(struct s_1457e62f0_0 *a1, uint64_t a2)
     if (v1 > -1) {
         v3 = a1->f0xbc_32;
         v4 = v3 - (uint32_t)sub_144dc06d0((uint32_t)v1, v2);
-        v5 = v4 > -1 ? (v4 < v3 ? v4 : v3) : 0;
-        if (v5 >= (uint32_t)a2) {
-            return v5;
+        if ((uint32_t)(v4 > -1 ? (v4 < v3 ? v4 : v3) : 0) >= (uint32_t)a2) {
+            return;
         }
         a2 = (uint32_t)a2;
-        v6 = v5;
-    } else {
-        v6 = v1;
     }
     a1->f0xbc_32 = a2;
     a1->f0xc0_32 = v2;
-    return v6;
+    return;
 }
 
 void sub_1457e6360(struct s_1457e6360_0 *a1, uint64_t a2)

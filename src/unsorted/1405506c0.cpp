@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1405506c0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/1400637d0.h"
 #include "unsorted/140321750.h"
 #include "unsorted/14042eb80.h"
@@ -10,7 +10,7 @@
 #include "unsorted/14050c660.h"
 #include "unsorted/144f917a0.h"
 
-uint64_t class_1463fc300::vf132()
+uint64_t class_1463fc300::vf132(uint64_t x1)
 {
     return sub_140550710(this);
 }
@@ -25,7 +25,7 @@ void sub_1405506d0(struct s_14042fa70_0 *a1, uint32_t a2, uint128_t a3)
 
 void *sub_1405506e0(struct s_1405506e0_0 *a1, uint32_t a2)
 {
-    if (__builtin_expect(!!(a2 == 0 || a1 == NULL || (a1->f0xd0_32 & 0x7ff) != 141), 0)) {
+    if (a2 == 0 || a1 == NULL || (a1->f0xd0_32 & 0x7ff) != 141) {
         a1 = NULL;
     }
     return (void *)a1;
@@ -38,7 +38,7 @@ uint64_t sub_140550710(struct class_1463fc300 *a1)
     struct s_140550710_32 *v4;
 
     v1 = ((struct class_1463fbe50 *)((struct class_1463fbe50 *)a1))->vf132();
-    if (__builtin_expect(!!(v1 != 0), 1)) {
+    if (v1 != 0) {
         return v1;
     }
     v2 = a1->f0x2c0_32;
@@ -67,11 +67,14 @@ uint64_t class_1463fbe50::vf132()
     v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14ab7f648));
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((v1 ^ v4) <= 0x1ffff && (v5 = v2->f0x30_32, (v4 & v5) == v5)) {
-        v6 = (void *)v2->f0x0_64;
-        if (v6 != NULL) {
-            v7 = ((char *)(v6)) + v3 * v2->f0x8_32;
-            return ((uint64_t)(sub_144f92180(((uint64_t)v2 & 0xffffffffffffff00) | *(uint8_t *)(((char *)(v7)) + 28), *(uint64_u *)(((char *)(v7)) + 32))));
+    if ((v1 ^ v4) <= 0x1ffff) {
+        v5 = v2->f0x30_32;
+        if ((v4 & v5) == v5) {
+            v6 = (void *)v2->f0x0_64;
+            if (v6 != NULL) {
+                v7 = ((char *)(v6)) + v3 * v2->f0x8_32;
+                return ((uint64_t)(sub_144f92180(((uint64_t)v2 & 0xffffffffffffff00) | *(uint8_t *)(((char *)(v7)) + 28), *(uint64_u *)(((char *)(v7)) + 32))));
+            }
         }
     }
     return 0;

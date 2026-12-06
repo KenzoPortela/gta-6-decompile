@@ -24,7 +24,7 @@ void sub_142c29d30(struct s_142c29d30_0 *a1)
             v4 = *(ptr_u *)(a1->f0x10_64 + (v2 << 3));
             if (v4 != NULL) {
                 sub_142c29360(v4 + 8);
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 24);
                 v3 = a1->f0xc_32;
             }
             v2 = v2 + 1;

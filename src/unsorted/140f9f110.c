@@ -47,7 +47,7 @@ int8_t sub_140f9f160(uint32_t a1)
     if (v2 != NULL && v2->f0x68_32 != 0) {
         v3 = (struct s_140f9f160_34 *)v2->f0x20_64;
         if (v3 != NULL) {
-            if ((uint8_t)VCALL(v3, 162)(v3)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 162))(v3)   != 0) {
                 v4 = (struct s_140f9f160_34 *)v2->f0x20_64;
                 return (v4->f0x658_8 & 2) >> 1;
             }

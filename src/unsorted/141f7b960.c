@@ -88,9 +88,9 @@ L_b6:
         v10 = (struct s_141f7b960_33 *)sub_140aaaec0(*(uint32_u *)(a3->f0x0_64 + v8));
         if (v10 == NULL || (void *)v10 != v7 || v10->f0x30_8 != 2) goto continue_b21;
         v11 = (struct s_141f7b960_34 *)sub_144e25990(v10->f0x9c_32);
+        v4 = (v4 & 0xffffffffffffff00) | 1;
         v12 = sub_140193d70(v11->f0x18_64, *(uint64_u *)(a3->f0x0_64 + v8), 1);
         if ((uint32_t)sub_1413fc900(v7, (uint16_t)v12) == -1) {
-            v4 = (v4 & 0xffffffffffffff00) | 1;
             return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);
         }
         v4 = 0;

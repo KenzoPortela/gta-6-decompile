@@ -16,9 +16,11 @@ struct class_1465e9240 * vf1();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465e9240) == 16, "");
 
+struct class_1465e9240;
+
 extern const uint8_t g_1465e9240[];
 
-void sub_14434f960(void);
+struct class_1465e9240 *sub_14434f960(void);
 
 #ifdef __cplusplus
 }

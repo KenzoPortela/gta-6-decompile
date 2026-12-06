@@ -11,15 +11,15 @@
 void sub_14529faa0(struct s_14529faa0_0 *a1, uint64_t a2, int32_t a3, uint64_t a4)
 {
     uint64_t r15;
-    uint64_t v1, v3, v5, v6, v9, v10, v13, v14, v20, v26, v42, v47, v48, v59, v67, v78;
+    uint64_t v1, v3, v5, v6, v10, v13, v14, v20, v26, v42, v47, v48, v59, v67, v78;
     uint32_t v2, v7, v11, v15, v16, v17, v24, v28, v29, v34, v35, v39, v40, v41, v43, v46, v54, v57, v61,
         v66, v71, v77;
     int32_t v4, v12, v22, v25, v32, v51, v55, v58, v64, v74;
-    struct s_14529faa0_0 *v8;
+    void *v8, *v23, *v27, *v30, *v31, *v33, *v37, *v44, *v49, *v50, *v52, *v56, *v60, *v62, *v63, *v65,
+        *v68, *v69, *v72, *v73, *v75;
+    struct s_14529faa0_0 *v9;
     uint8_t v18, v19;
     uint16_t v21;
-    void *v23, *v27, *v30, *v31, *v33, *v37, *v44, *v49, *v50, *v52, *v56, *v60, *v62, *v63, *v65, *v68,
-        *v69, *v72, *v73, *v75;
     struct s_1450caf90_0 *v36;
     struct s_1450cb0e0_0 *v38;
     struct s_1450cb0e0_0 *v45;
@@ -43,12 +43,12 @@ void sub_14529faa0(struct s_14529faa0_0 *a1, uint64_t a2, int32_t a3, uint64_t a
     }
     v6 = (int64_t)v4 << 2;
     v7 = ((uint32_t)a4 << 8) | ((a3 << 12) | ((uint32_t)a2 << 16));
-    v8 = a1;
-    v9 = v6;
+    v8 = (void *)a1 + v6;
+    v9 = a1;
     do {
-        if ((v8->f0x0_32 ^ v7) >= 256) goto continue_14529fb13;
-        if ((uint64_t)v8 == (uint64_t)a1 + v6) break;
-        v10 = (uint64_t)v8 - (uint64_t)a1;
+        if ((v9->f0x0_32 ^ v7) >= 256) goto continue_14529fb13;
+        if (v9 == v8) break;
+        v10 = (uint64_t)v9 - (uint64_t)a1;
         if ((uint32_t)(~v10 >> 2) == 0) break;
         v11 = v4 - 1;
         a1->f0x68_32 = v11;
@@ -305,9 +305,9 @@ void sub_14529faa0(struct s_14529faa0_0 *a1, uint64_t a2, int32_t a3, uint64_t a
         a1->f0x70_64 = v5;
         return;
     continue_14529fb13:
-        v8 = (void *)v8 + 4;
-        v9 = v9 - 4;
-    } while (v9 != 0);
+        v9 = (void *)v9 + 4;
+        v6 = v6 - 4;
+    } while (v6 != 0);
     v78 = 0;
     do {
         if (((uint32_t)*(uint16_u *)((void *)a1 + (v78 << 2) + 2) & 0x3f) == v2) {

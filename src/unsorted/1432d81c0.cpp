@@ -22,10 +22,10 @@ struct class_1463e2890 *class_1463e8800::vf4()
     }
     v2 = *(uint64_u *)&g_148fe1118;
     if (v2 == 0) {
-        v2 = ((uint64_t)(sub_145d4f1e0()));
+        v2 = sub_145d4f1e0();
     }
     local_14 = v1 != NULL ? (uint32_t)(uint64_t)v1 - *(uint32_u *)&g_14ab83ec0 : 0;
-    sub_145d14050(((struct s_140003fc0_0 *)(v2 + 16)), &local_14);
+    sub_145d14050(v2 + 16, &local_14);
     *(uint8_t *)(v2 + 34) = 1;
     *(uint8_t *)(v2 + 33) = *(uint8_t *)(v2 + 32);
     *(uint8_t *)(v2 + 36) = 1;

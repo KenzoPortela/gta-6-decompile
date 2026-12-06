@@ -80,15 +80,15 @@ void sub_142cd74d0(struct s_142cd74d0_0 *a1, uint8_t a2)
     return;
 }
 
-void sub_142cd7590(void)
+struct class_14635f3a0 *sub_142cd7590(void)
 {
     struct class_14635f3a0 *v1;
 
-    v1 = (struct class_14635f3a0 *)sub_144d9c160(8);
+    v1 = (struct class_14635f3a0 *)sub_144d9c160(8, 8);
     if (v1 != NULL) {
         v1->vt = (void *)&g_14635f3a0;
     }
-    return;
+    return v1;
 }
 
 int8_t class_14635f3a0__vf1(uint64_t a1, uint32_t a2)

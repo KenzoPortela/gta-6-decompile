@@ -24,7 +24,7 @@ void sub_145ba9920(struct s_145ba9920_0 *a1, uint32_t a2, uint32_t a3, uint8_t a
         } else {
             v7 = v3 > v5 ? v3 : v5;
         }
-    } else if (v2 >= (uint32_t)VCALL(&a1->f0x8_64, 20)((void *)a1 + 8, v4)) {
+    } else if (v2 >= ((uint32_t (*)(FD_ANYARGS))VCALL(&a1->f0x8_64, 20))((void *)a1 + 8, v4)) {
         a1->f0x118_32 = (uint32_t)sub_142301ee0(a2, v2);
         v7 = sub_142301f00(a3 + a2, v2);
     } else {

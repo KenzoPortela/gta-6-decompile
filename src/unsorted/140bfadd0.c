@@ -23,7 +23,7 @@ void sub_140bfae10(void *a1, struct s_140bfae10_1 *a2)
     if (a2 != NULL) {
         v1 = 0;
         for (;;) {
-            if ((uint32_t)VCALL(a2, 4)(a2)   == 1 && a2->f0x48_16 == 0) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(a2, 4))(a2)   == 1 && a2->f0x48_16 == 0) {
                 v1 = v_fadd32x4(v1, *(uint128_u *)((void *)a2 + 48));
             }
             a2 = (struct s_140bfae10_1 *)a2->f0x8_64;

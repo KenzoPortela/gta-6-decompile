@@ -16,7 +16,7 @@ int8_t class_146643c10::vf4()
     float v5;
     uint128_t local_28;
 
-    v1 = (struct s_142103e40_32 *)sub_144ed2720(((struct class_1465b7930 *)(sub_144ed2680())));
+    v1 = (struct s_142103e40_32 *)sub_144ed2720(sub_144ed2680());
     if (v1 != NULL) {
         v2 = (struct s_144e40a00_0 *)sub_144db7a10(v1->f0x9c_32);
         if (v2 != NULL) {

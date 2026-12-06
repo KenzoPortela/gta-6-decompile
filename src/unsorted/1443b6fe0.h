@@ -10,7 +10,7 @@ extern "C" {
 #define s_1443b7020_33 s_140437550_32
 #define s_1443b7020_34 s_140003340_34
 #define s_1443b7020_35 s_1402c2360_34
-#define s_1443b71b0_2 s_1400044d0_32
+#define s_1443b71b0_2 s_1400044d0_16
 #define s_1443b71b0_32 s_140001550_32
 #define s_1443b71b0_33 s_140001550_33
 #define s_1443b71b0_34 s_140574d80_33
@@ -53,7 +53,7 @@ struct s_1443b6fe0_0;
 struct s_1400016d0_33;
 struct s_1443b6fe0_0;
 struct s_1400016d0_33;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 
 void sub_1443b6fe0(struct s_1443b6fe0_0 *a1, struct s_1443b7020_1 *a2, uint8_t a3);
 int8_t sub_1443b7020(uint8_t a1, struct s_1443b7020_1 *a2);

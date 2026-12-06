@@ -11,7 +11,7 @@ void sub_14055dc80(struct s_14055dc80_0 *a1, uint8_t a2)
 {
     struct s_14112ff80_0 *v1;
 
-    if (__builtin_expect(!!((a2 & 0x10) != 0), 0)) {
+    if ((a2 & 0x10) != 0) {
         v1 = (struct s_14112ff80_0 *)sub_144fdf400(a1->f0x9c_32);
         if (v1 != NULL) {
             if ((uint8_t)sub_14055dcc0() != 0) {

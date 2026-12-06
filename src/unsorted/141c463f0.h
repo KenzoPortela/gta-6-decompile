@@ -52,7 +52,7 @@ struct s_1415031e0_0;
 struct s_140001440_32;
 struct s_1415031e0_0;
 
-uint64_t sub_141c463f0(struct s_141c463f0_0 *a1, void *a2);
+void sub_141c463f0(struct s_141c463f0_0 *a1, void *a2);
 void sub_141c466a0(struct s_141c466a0_0 *a1, struct s_141c466a0_1 *a2);
 void sub_141c46850(struct s_141c46850_0 *a1, void *a2);
 

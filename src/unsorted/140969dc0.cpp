@@ -11,47 +11,48 @@ void class_1465f4ad0::vf5(uint32_t a2)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
-    struct s_140969dc0_32 *v4;
-    uint16_t v5, v6, v7, v8, v9;
+    uint64_t v3, v4;
+    struct s_140969dc0_32 *v5;
+    uint16_t v6, v7, v8, v9, v10;
 
     v1 = this->f0x10c_32;
     if (v1 != 0) {
         v2 = (void *)this->f0x110_64;
-        v3 = 0;
+        v3 = (uint64_t)v1 << 3;
+        v4 = 0;
         do {
-            v4 = ((struct s_140878a10_32 *)(*(ptr_u *)(((char *)(v2)) + v3)));
-            if (v4 == NULL) goto continue_b5;
-            if (v4->f0x1a6_8 == a2) {
-                sub_140969ea0(((struct s_140969ea0_0 *)(v4)));
+            v5 = ((struct s_140878a10_32 *)(*(ptr_u *)(((char *)(v2)) + v4)));
+            if (v5 == NULL) goto continue_b5;
+            if (v5->f0x1a6_8 == a2) {
+                sub_140969ea0(((struct s_140969ea0_0 *)(v5)));
             }
         continue_b5:
-            v3 = v3 + 8;
-        } while ((uint64_t)v1 << 3 != v3);
+            v4 = v4 + 8;
+        } while (v3 != v4);
     }
-    v5 = this->f0x26_16;
-    this->f0x26_16 = v5 - 1;
-    if (v5 != 1) {
+    v6 = this->f0x26_16;
+    this->f0x26_16 = v6 - 1;
+    if (v6 != 1) {
         return;
     }
-    v6 = this->f0x8_16;
-    if (v6 != 0xffff) {
-        sub_144e59e70(((struct s_14005b720_0 *)(*(uint64_u *)&g_14a923120)), v6);
-        this->f0x8_16 = 0xffff;
-    }
-    v7 = this->f0xa_16;
+    v7 = this->f0x8_16;
     if (v7 != 0xffff) {
         sub_144e59e70(((struct s_14005b720_0 *)(*(uint64_u *)&g_14a923120)), v7);
-        this->f0xa_16 = 0xffff;
+        this->f0x8_16 = 0xffff;
     }
-    v8 = this->f0xc_16;
+    v8 = this->f0xa_16;
     if (v8 != 0xffff) {
         sub_144e59e70(((struct s_14005b720_0 *)(*(uint64_u *)&g_14a923120)), v8);
-        this->f0xc_16 = 0xffff;
+        this->f0xa_16 = 0xffff;
     }
-    v9 = this->f0xe_16;
+    v9 = this->f0xc_16;
     if (v9 != 0xffff) {
         sub_144e59e70(((struct s_14005b720_0 *)(*(uint64_u *)&g_14a923120)), v9);
+        this->f0xc_16 = 0xffff;
+    }
+    v10 = this->f0xe_16;
+    if (v10 != 0xffff) {
+        sub_144e59e70(((struct s_14005b720_0 *)(*(uint64_u *)&g_14a923120)), v10);
         this->f0xe_16 = 0xffff;
     }
     return;

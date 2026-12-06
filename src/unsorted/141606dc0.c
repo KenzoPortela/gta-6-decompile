@@ -64,7 +64,7 @@ void sub_141606e10(struct s_141606e10_0 *a1, void *a2)
     return;
 }
 
-uint128_t sub_141606f60(void *a1, void *a2, void *a3)
+void sub_141606f60(void *a1, void *a2, void *a3)
 {
     uint128_t v1, v2, v3;
     uint128_t local_48;
@@ -80,5 +80,5 @@ uint128_t sub_141606f60(void *a1, void *a2, void *a3)
         v3 = 0;
     }
     *(uint128_t *)a3 = v3;
-    return v3;
+    return;
 }

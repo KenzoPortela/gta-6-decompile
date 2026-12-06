@@ -39,28 +39,19 @@ struct s_1418064e0_16 *sub_1418064e0(struct s_1418064e0_0 *a1, uint8_t a2, uint8
 
 int8_t sub_141806550(struct s_141806550_0 *a1)
 {
-    uint8_t v1;
-
-    v1 = a1->f0x169a_8;
-    a1->f0x169a_8 = 1;
-    return v1;
+    return atomic_xchg8((uint64_t)&a1->f0x169a_8, 1);
 }
 
-int32_t sub_141806560(void *a1, uint8_t a2, uint8_t a3, uint8_t a4)
+void sub_141806560(void *a1, uint8_t a2, uint8_t a3, uint8_t a4)
 {
     void *v1, *v3, *v5;
     uint8_t v2, v4, v6;
-    bool v7;
 
     v1 = a1 + 5898;
-    v2 = *(uint8_t *)v1;
-    *(uint8_t *)v1 = v2 == 0 ? a2 : v2;
+    v2 = atomic_cas8((uint64_t)v1, 0, a2);
     v3 = a1 + 5899;
-    v4 = *(uint8_t *)v3;
-    *(uint8_t *)v3 = v4 == 0 ? a3 : v4;
+    v4 = atomic_cas8((uint64_t)v3, 0, a3);
     v5 = a1 + 5900;
-    v6 = *(uint8_t *)v5;
-    v7 = v6 == 0;
-    *(uint8_t *)v5 = v7 ? a4 : v6;
-    return v7 ? 0 : (uint64_t)v6;
+    v6 = atomic_cas8((uint64_t)v5, 0, a4);
+    return;
 }

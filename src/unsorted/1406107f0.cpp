@@ -10,7 +10,7 @@ void class_1463c2af0::vf134(struct s_1406107f0_1 *a2)
 
     v1 = (struct s_1406107f0_32 *)this->f0x18_64;
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 1)(v1, 0x342fb499)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x342fb499)   != 0) {
             ((struct class_1463c1d50 *)((struct class_1463c1d50 *)v1))->vf134(a2); return;
         }
     }
@@ -19,16 +19,16 @@ void class_1463c2af0::vf134(struct s_1406107f0_1 *a2)
     return;
 }
 
-void class_1463c1d50::vf134(struct s_1406107f0_1 *a2)
+struct s_140610840_16 *class_1463c1d50::vf134(struct s_1406107f0_1 *a2)
 {
     struct s_140610840_33 *v1;
-    struct s_140610840_34 *v2;
+    struct s_140610840_16 *v2;
     uint32_t v3;
     uint8_t v4;
 
     v1 = (struct s_140610840_33 *)sub_144d9f7c0(*(uint32_u *)(this->f0x10_64 + 156));
     *(uint128_u *)a2 = 0;
-    v2 = (struct s_140610840_34 *)v1->f0x28d8_64;
+    v2 = (struct s_140610840_16 *)v1->f0x28d8_64;
     if (v2 == NULL) {
         a2->f0x0_64 = 0x409d70a43ff5c28f;
         a2->f0x8_32 = 0x409d70a4;
@@ -46,5 +46,5 @@ void class_1463c1d50::vf134(struct s_1406107f0_1 *a2)
     }
     a2->f0xc_32 = v3;
     a2->f0x10_8 = 0;
-    return;
+    return v2;
 }

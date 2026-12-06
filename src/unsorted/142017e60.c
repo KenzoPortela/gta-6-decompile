@@ -72,11 +72,11 @@ void sub_142017e60(struct s_142017e60_0 *a1, struct s_142017e60_1 *a2)
         v13 = a1->f0xd8_f32;
     } else {
         v14 = a1->f0xd0_f32;
-        ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v12, a1->f0xd4_32,   &v15);
+        sub_1410ced30(v12, a1->f0xd4_32,   &v15);
         v13 = as_f32((uint32_t)v15) * v14;
     }
     sub_144e90390(v10, 0xe420eadd, insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v13)), 0, 32));
-    ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(a1->f0xc4_32, a1->f0xd4_32,   &v16);
+    sub_1410ced30(a1->f0xc4_32, a1->f0xd4_32,   &v16);
     sub_144e90390(v10, 0xccd36e93, insert128(0x3f800000, as_u32(f32_min_x86(1.0f, as_f32((uint32_t)v16))), 0, 32));
     if (local_a9 == 1) {
         sub_140b6c9d0(v10); return;

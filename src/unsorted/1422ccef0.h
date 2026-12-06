@@ -9,7 +9,6 @@ extern "C" {
 #define s_1422ccf50_1 s_141d578c0_1
 #define s_1422ccff0_33 s_140676570_33
 #define s_1422cd290_16 s_14020fcb0_36
-#define s_1422cd290_32 s_14020fcb0_36
 #define s_1422cd490_32 s_1402a2610_37
 #define s_1422cd490_34 s_14096d100_52
 #define s_1405949f0_0 s_14052fd40_0
@@ -46,7 +45,7 @@ extern uint32_t g_146850df0;
 
 int8_t class_14619cf10__vf3(uint64_t a1, void *a2);
 void *class_14619cf10__vf4(uint64_t a1, void *a2);
-uint128_t sub_1422cd430(struct s_1405949f0_0 *a1, uint64_t a2, void *a3, uint128_t a4);
+void sub_1422cd430(struct s_1405949f0_0 *a1, uint64_t a2, void *a3, uint128_t a4);
 void sub_1422cd720(void *a1, uint32_t a2, uint32_t a3);
 void sub_1422cd730(void *a1, uint32_t a2, uint32_t a3);
 int8_t sub_1422cd750(void *a1, uint32_t a2, struct s_141517f60_0 *a3, uint32_t a4);

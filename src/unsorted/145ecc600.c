@@ -7,9 +7,9 @@
 
 struct s_145ecc600_0 *sub_145ecc600(struct s_145ecc600_0 *a1, struct s_145ecc600_1 *a2)
 {
-    void *v1, *v3, *v5, *v7, *v8;
+    void *v1, *v3, *v5, *v8, *v9;
     uint32_t v2;
-    uint64_t v4, v6;
+    uint64_t v4, v6, v7;
 
     v1 = (void *)a1 + 16;
     a1->f0x8_64 = (uint64_t)v1;
@@ -29,15 +29,16 @@ struct s_145ecc600_0 *sub_145ecc600(struct s_145ecc600_0 *a1, struct s_145ecc600
         a1->f0x0_32 = v2;
         v1 = v5;
     }
-    v6 = 0;
+    v6 = v4 + (uint64_t)v3;
+    v7 = 0;
     do {
-        v7 = v3 + v6;
-        v8 = v1 + v6;
-        *(uint32_u *)v8 = *(uint32_u *)v7;
-        *(v256_u *)(v8 + 4) = *(v256_u *)(v7 + 4);
-        *(uint64_u *)(v8 + 33) = *(uint64_u *)(v7 + 33);
-        v6 = v6 + 44;
-    } while ((uint64_t)v7 + 44 != v4 + (uint64_t)v3);
+        v8 = v3 + v7;
+        v9 = v1 + v7;
+        *(uint32_u *)v9 = *(uint32_u *)v8;
+        *(v256_u *)(v9 + 4) = *(v256_u *)(v8 + 4);
+        *(uint64_u *)(v9 + 33) = *(uint64_u *)(v8 + 33);
+        v7 = v7 + 44;
+    } while ((uint64_t)v8 + 44 != v6);
     a1->f0x4_32 = v2;
     return a1;
 }

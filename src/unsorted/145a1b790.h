@@ -61,7 +61,7 @@ void sub_145a1bb50(struct s_145a1bb50_0 *a1);
 void sub_145a1bb90(struct class_1466503a0 *a1, struct s_145a1bb90_1 *a2);
 uint64_t sub_145a1bc70(struct class_1466503a0 *a1);
 uint64_t sub_145a1be40(void *a1);
-void sub_145a1bfc0(void *a1);
+uint64_t sub_145a1bfc0(void *a1);
 void sub_145a1bfd0(struct s_145a1bfd0_0 *a1);
 
 #ifdef __cplusplus

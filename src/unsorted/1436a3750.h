@@ -20,9 +20,9 @@ struct s_1436a3750_34 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1436a3750_34) == 4272, "");
 
+struct class_1464d3470;
 struct s_1436a3750_1;
 
-int32_t class_1464d3470__vf50(uint64_t a1, struct s_1436a3750_1 *a2);
 
 #ifdef __cplusplus
 }

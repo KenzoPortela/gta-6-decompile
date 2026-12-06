@@ -29,7 +29,7 @@ int8_t sub_141cbf7c0(struct s_141cbf7c0_0 *a1)
         if (v9 != NULL) {
             do {
                 v10 = (struct s_141cbf7c0_32 *)v9->f0x10_64;
-                sub_144d9c130(v9);
+                sub_144d9c130(v9, 24);
                 v6 = v6 - 1;
                 v9 = v10;
             } while (v9 != NULL);

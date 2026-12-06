@@ -5,7 +5,6 @@
 #include "unsorted/140003c30.h"
 #include "unsorted/140006c10.h"
 #include "unsorted/1400095e0.h"
-#include "unsorted/14001cc30.h"
 #include "unsorted/1402ee070.h"
 #include "unsorted/14088add0.h"
 #include "unsorted/140b2cb00.h"
@@ -46,7 +45,7 @@ void sub_141bd9410(struct s_141bd9410_0 *a1, uint32_t a2, uint128_t a3)
     if (v2 == NULL) {
         return;
     }
-    ((uint64_t (*)(FD_ANYARGS))sub_141bd96c0)(a1, 1,   &v3);
+    sub_141bd96c0(a1, 1,   &v3);
     if (as_f32((uint32_t)v3) > 0.0f) {
         v4 = (void *)sub_140fb16d0(0xdc135bf6);
     } else {
@@ -55,7 +54,7 @@ void sub_141bd9410(struct s_141bd9410_0 *a1, uint32_t a2, uint128_t a3)
     if (v4 == NULL) {
         return;
     }
-    ((uint64_t (*)(FD_ANYARGS))sub_14088b860)(a1,   &v5);
+    sub_14088b860(a1,   &v5);
     v6 = sub_144e8f130(insert128(a3, as_u32(as_f32((uint32_t)a3) / as_f32((uint32_t)v5)), 0, 32), 0.0f, 1.0f);
     if (as_f32((uint32_t)a3) >= as_f32((uint32_t)v5)) {
         v7 = (uint8_t)sub_144e71070(a1->f0x9c_32);
@@ -143,10 +142,9 @@ L_b16:
     return;
 }
 
-uint64_t sub_141bd96c0(struct s_141bd96c0_0 *a1, uint32_t a2)
+void sub_141bd96c0(struct s_141bd96c0_0 *a1, uint64_t a2)
 {
-    struct s_141bd96c0_32 *v1;
-    struct s_140c65750_1 *v2;
+    struct s_140c65750_1 *v1;
     uint8_t local_b0[24];
     uint8_t local_98[24];
     uint8_t local_80[24];
@@ -154,21 +152,17 @@ uint64_t sub_141bd96c0(struct s_141bd96c0_0 *a1, uint32_t a2)
     uint8_t local_50[24];
     uint8_t local_38[24];
 
-    v1 = (struct s_141bd96c0_32 *)sub_144db7b80(a1->f0x9c_32);
-    if (v1 == NULL) {
-        v2 = (struct s_140c65750_1 *)sub_140c65620(a1);
-        if (v2 != NULL) {
+    if (sub_144db7b80(a1->f0x9c_32) == 0) {
+        v1 = (struct s_140c65750_1 *)sub_140c65620(a1);
+        if (v1 != NULL) {
             sub_1413adb60(local_b0);
             sub_1413adb60(local_98);
             sub_1413adb60(local_80);
             sub_1413adb60(local_68);
             sub_1413adb60(local_50);
             sub_1413adb60(local_38);
-            sub_140c65750(a1, v2, local_b0);
-            v2 = (struct s_140c65750_1 *)((uint64_t)a2 * 3);
+            sub_140c65750(a1, v1, local_b0);
         }
-    } else {
-        v2 = (struct s_140c65750_1 *)v1->f0x20_64;
     }
-    return (uint64_t)v2;
+    return;
 }

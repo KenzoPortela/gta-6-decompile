@@ -3,10 +3,10 @@
 #include "unsorted/141a1cc30.h"
 #include "unsorted/140084520.h"
 
-uint128_t sub_141a1cc30(struct s_141a1cc30_0 *a1, struct s_141a1cc30_1 *a2)
+void sub_141a1cc30(struct s_141a1cc30_0 *a1, struct s_141a1cc30_1 *a2)
 {
     uint32_t v1, v6, v8, v10, v13, v16, v19, v22;
-    uint128_t v2, v3, v4, v5, v7, v9, v11, v12, v14, v15, v17, v18, v20, v21, v23, v24, v25;
+    uint128_t v2, v3, v4, v5, v7, v9, v11, v12, v14, v15, v17, v18, v20, v21, v23, v24;
 
     v1 = a1->f0x10_32;
     v2 = *(uint128_t *)&a2->f0x10_32;
@@ -56,7 +56,6 @@ uint128_t sub_141a1cc30(struct s_141a1cc30_0 *a1, struct s_141a1cc30_1 *a2)
     v24 = v_shuffle32x4(v23, (uint128_t)a1->f0x24_32, 0, 4, 2, 3);
     *(uint128_t *)&a2->f0x70_32 = v24;
     *(uint128_t *)&a2->f0x70_32 = v_shuffle32x4(v24, (uint128_t)a1->f0x28_32, 0, 1, 4, 3);
-    v25 = v_fmul32x4(v_fadd32x4(*(uint128_t *)&a1->f0x10_32, *(uint128_u *)&a1->f0x20_32), u128(0x3f0000003f000000, 0x3f0000003f000000));
-    *(uint128_t *)((void *)a2 + 128) = v25;
-    return v25;
+    *(uint128_t *)((void *)a2 + 128) = v_fmul32x4(v_fadd32x4(*(uint128_t *)&a1->f0x10_32, *(uint128_u *)&a1->f0x20_32), u128(0x3f0000003f000000, 0x3f0000003f000000));
+    return;
 }

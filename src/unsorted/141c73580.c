@@ -157,7 +157,7 @@ void sub_141c73580(void)
             v1 = v1 + 72;
             v2 = v3;
         } while (v1 != 4608);
-        sub_1455db934(&g_149a48030); return;
+        sub_1455db934(&g_149a48030, 0); return;
     }
     return;
 }

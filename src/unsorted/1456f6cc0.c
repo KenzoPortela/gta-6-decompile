@@ -15,13 +15,13 @@
 #include "unsorted/14504c1b0.h"
 #include "unsorted/1454933c0.h"
 
-void sub_1456f6cc0(void)
+uint64_t sub_1456f6cc0(void)
 {
     uint32_t v1;
 
     sub_1456f6ce0();
     v1 = *(uint32_u *)(sub_14504c1b0() + 168);
-    sub_140bfb0b0(v1); return;
+    return sub_140bfb0b0(v1);
 }
 
 void sub_1456f6ce0(void)
@@ -40,37 +40,37 @@ void sub_1456f6ce0(void)
     v1 = *(ptr_u *)&g_148406368;
     if (v1 != NULL) {
         sub_1427cc510(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 64);
         *(uint64_u *)&g_148406368 = 0;
     }
     v2 = *(ptr_u *)&g_148406410;
     if (v2 != NULL) {
         sub_1427cc510(v2);
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 64);
         *(uint64_u *)&g_148406410 = 0;
     }
     v3 = *(ptr_u *)&g_148406418;
     if (v3 != NULL) {
         sub_1427cc510(v3);
-        sub_144d9c130(v3);
+        sub_144d9c130(v3, 64);
         *(uint64_u *)&g_148406418 = 0;
     }
     v4 = *(ptr_u *)&g_148406420;
     if (v4 != NULL) {
         sub_1427cc510(v4);
-        sub_144d9c130(v4);
+        sub_144d9c130(v4, 64);
         *(uint64_u *)&g_148406420 = 0;
     }
     v5 = *(ptr_u *)&g_148406428;
     if (v5 != NULL) {
         sub_1427cc510(v5);
-        sub_144d9c130(v5);
+        sub_144d9c130(v5, 64);
         *(uint64_u *)&g_148406428 = 0;
     }
     v6 = *(ptr_u *)&g_148406370;
     if (v6 != NULL) {
         sub_1427cc510(v6);
-        sub_144d9c130(v6);
+        sub_144d9c130(v6, 64);
         *(uint64_u *)&g_148406370 = 0;
     }
     v7 = *(ptr_u *)&g_148406378;
@@ -81,13 +81,13 @@ void sub_1456f6ce0(void)
     v8 = *(ptr_u *)&g_14840dcb8;
     if (v8 != NULL) {
         sub_1427cc510(v8);
-        sub_144d9c130(v8);
+        sub_144d9c130(v8, 64);
         *(uint64_u *)&g_14840dcb8 = 0;
     }
     v9 = *(ptr_u *)&g_14840dcc0;
     if (v9 != NULL) {
         sub_1427cc510(v9);
-        sub_144d9c130(v9);
+        sub_144d9c130(v9, 64);
         *(uint64_u *)&g_14840dcc0 = 0;
     }
     v10 = *(ptr_u *)&g_14840dc98;
@@ -118,7 +118,7 @@ void sub_1456f6ce0(void)
 void sub_1456f6f90(void)
 {
     uint32_t v1;
-    uint64_t v2;
+    uint64_t v2, v3;
 
     sub_1454933c0(0, 0);
     sub_140bfaea0(0);
@@ -128,13 +128,14 @@ void sub_1456f6f90(void)
     v1 = *(uint32_u *)&g_14840a4f4;
     *(uint64_u *)&g_14840db28 = 0;
     if (v1 != 0) {
-        v2 = 0;
+        v2 = (uint64_t)v1 * 1120;
+        v3 = 0;
         for (;;) {
-            *(uint32_u *)(g_14840a59c + v2) = 0;
-            *(uint32_u *)(g_14840a5ac + v2) = 0;
-            *(uint32_u *)(g_14840a5bc + v2) = 0;
-            v2 = v2 + 1120;
-            if ((uint64_t)v1 * 1120 == v2) break;
+            *(uint32_u *)(g_14840a59c + v3) = 0;
+            *(uint32_u *)(g_14840a5ac + v3) = 0;
+            *(uint32_u *)(g_14840a5bc + v3) = 0;
+            v3 = v3 + 1120;
+            if (v2 == v3) break;
         }
     }
     *(uint64_u *)&g_14840db10 = 0;

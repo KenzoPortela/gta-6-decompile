@@ -14,7 +14,7 @@ int8_t sub_142c88ad0(void *a1)
         return 0;
     }
     if ((uint8_t)sub_1450e1330(v1, 23) != 0) {
-        v2 = (struct s_142c88ad0_32 *)sub_140ba8560(a1);
+        v2 = (struct s_142c88ad0_32 *)sub_140ba8560(a1, 23);
         if (v2 != NULL) {
             v2 = (struct s_142c88ad0_32 *)v2->f0x10_64;
             if (v2->f0x30_32 == 4) {

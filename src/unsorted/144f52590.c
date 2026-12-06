@@ -4,12 +4,12 @@
 #include "unsorted/14002cd70.h"
 #include "unsorted/144f527c0.h"
 
-uint128_t sub_144f52590(struct s_144f527c0_0 *a1, void *a2, void *a3, void *a4)
+void sub_144f52590(struct s_144f527c0_0 *a1, void *a2, void *a3, void *a4)
 {
     v256_t v1;
     void *v2;
     uint128_t v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
-        v22, v23, v24, v25, v26, v27, v28, v29, v30;
+        v22, v23, v24, v25, v26, v27, v28, v29;
     uint8_t local_138[64];
     uint8_t local_f8[48];
 
@@ -51,7 +51,6 @@ uint128_t sub_144f52590(struct s_144f527c0_0 *a1, void *a2, void *a3, void *a4)
     v29 = v_fadd32x4(v_shuffle32x4(v23, v22, 0, 2, 4, 6), v_shuffle32x4(v23, v22, 1, 3, 5, 7));
     *(uint128_t *)(a2 + 48) = v_fadd32x4(v_shuffle32x4(v28, v29, 0, 2, 4, 6), v_shuffle32x4(v28, v29, 1, 3, 5, 7));
     sub_144f527c0(a1, local_f8, (__clobbered_r8 & 0xffffffffffffff00) | 1, 0.0, 0);
-    v30 = *(uint128_t *)&local_f8[32];
-    *(uint128_t *)a4 = v30;
-    return v30;
+    *(uint128_t *)a4 = *(uint128_t *)&local_f8[32];
+    return;
 }

@@ -20,8 +20,8 @@ int32_t class_146265ec0::vf86(struct s_1400016d0_33 *a2)
     } else if ((void *)v1 == a2) {
         v2 = 197;
     } else {
-        v3 = ((uint64_t)(sub_145282ce0(a2, 1, (__clobbered_r8 & 0xffffffffffffff00) | 1, 0)));
-        if (v3 != ((uint64_t)(sub_145282ce0(v1, 1, 0, 0)))) {
+        v3 = sub_145282ce0(a2, 1, (__clobbered_r8 & 0xffffffffffffff00) | 1, 0);
+        if (v3 != sub_145282ce0(v1, 1, 0, 0)) {
             v2 = 176;
         } else {
             v4 = (uint32_t)((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf86(a2);

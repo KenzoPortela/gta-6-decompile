@@ -37,7 +37,7 @@ int32_t class_1463b4e50::vf9(struct s_142fcc210_1 *a2)
     if ((v3 >> 59) & 1) {
         a2->f0x18_64 = v3 & 0xf7ffffffffffffff;
     } else {
-        v4 = (struct s_140cebb50_0 *)sub_144f3ea40(((struct s_14019bd30_0 *)(*(uint64_u *)(sub_144da10f0(v2->f0x9c_32) + 1640))), 298);
+        v4 = (struct s_140cebb50_0 *)sub_144f3ea40(*(uint64_u *)(sub_144da10f0(v2->f0x9c_32) + 1640), 298);
         if (v4 == NULL) {
             return v1;
         }

@@ -72,7 +72,6 @@ void sub_1407be060(void *a1);
 uint64_t sub_1407be070(struct class_1463100a0 *a1, struct s_1407be070_1 *a2, struct s_1407be070_2 *a3);
 int32_t sub_1407be180(struct class_1463100a0 *a1);
 int8_t sub_1407be1e0(uint32_t a1, uint32_t a2);
-float sub_1407be1f0(struct class_1463100a0 *self, int32_t a2, int32_t a3);
 int32_t sub_1407be2b0(struct class_1463100a0 *a1);
 uint128_t sub_1407be310(uint128_t a1);
 uint64_t sub_1407be5b0(void *a1, uint64_t a2);

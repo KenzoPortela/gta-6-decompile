@@ -74,7 +74,7 @@ extern const uint8_t g_1466cd0b0[];
 
 void sub_145756580(struct s_145756580_0 *a1, uint32_t a2);
 void sub_1457565d0(struct s_1457565d0_0 *a1, uint32_t a2);
-int32_t sub_1457565f0(struct s_1457565f0_0 *a1, uint32_t a2);
+void sub_1457565f0(struct s_1457565f0_0 *a1, uint32_t a2);
 void sub_145756610(struct s_145756610_0 *a1);
 void sub_145756660(struct s_145756660_0 *a1);
 struct class_1466cd0b0 *sub_145756690(struct s_1406e4b60_1 *a1);

@@ -19,14 +19,13 @@
 #include "unsorted/145458010.h"
 #include "unsorted/14583c070.h"
 
-void sub_143324910(struct s_143324910_0 *a1, struct s_143324910_1 *a2)
+uint64_t sub_143324910(struct s_143324910_0 *a1, struct s_143324910_1 *a2)
 {
     uint8_t local_10[12];
 
     *(uint32_u *)&local_10[8] = a2->f0x8_32;
     *(uint64_u *)local_10 = a2->f0x0_64;
-    sub_143324950(a1->f0x0_64, local_10, a1->f0x8_32, a1->f0x10_64);
-    return;
+    return sub_143324950(a1->f0x0_64, local_10, a1->f0x8_32, a1->f0x10_64);
 }
 
 uint64_t sub_143324950(struct s_141ab0690_0 *a1, struct s_143324950_1 *a2, float a3, uint64_t a4)
@@ -67,7 +66,7 @@ uint64_t sub_143324950(struct s_141ab0690_0 *a1, struct s_143324950_1 *a2, float
     case 1:
         *(uint32_u *)&local_68[8] = a2->f0x8_32;
         *(uint64_u *)local_68 = a2->f0x0_64;
-        ((void (*)(FD_ANYARGS))sub_140affa10)(v1, local_68,   &v5);
+        sub_140affa10(v1, local_68,   &v5);
         *(float_u *)local_c8 = as_f32((uint32_t)v5) - a3;
         v3 = (uint64_t)local_c8;
         local_d8 = a4;

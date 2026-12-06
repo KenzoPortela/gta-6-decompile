@@ -25,13 +25,13 @@ void sub_1459241d0(struct s_1459241d0_0 *a1, uint64_t a2)
     return;
 }
 
-int8_t sub_145924210(struct s_145924210_0 *a1, struct s_145924210_1 *a2)
+void sub_145924210(struct s_145924210_0 *a1, struct s_145924210_1 *a2)
 {
     struct s_145924210_32 *v1;
     struct s_145924210_33 *v2;
     bool v3;
     uint64_t v4, v10, v18, v20, v25;
-    uint8_t v5, v8, v27, v28;
+    uint8_t v5, v8, v27;
     struct s_145924210_34 *v6;
     uint32_t v7, v9, v12, v13, v14, v15, v22, v26;
     struct s_145924210_35 *v11;
@@ -148,7 +148,6 @@ int8_t sub_145924210(struct s_145924210_0 *a1, struct s_145924210_1 *a2)
     v27 = (a1->f0x128_8 & 0xfe) | (v1->f0x128_8 & 1);
     a1->f0x128_8 = v27;
     a1->f0xe8_32 = v1->f0xe8_32;
-    v28 = v1->f0x128_8 & 4;
-    a1->f0x128_8 = (v27 & 0xfb) | v28;
-    return v28;
+    a1->f0x128_8 = (v27 & 0xfb) | (v1->f0x128_8 & 4);
+    return;
 }

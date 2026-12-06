@@ -3,10 +3,13 @@
 #include "unsorted/14488b210.h"
 #include "unsorted/140c39770.h"
 
-void class_146687f10::vf23()
+uint64_t class_146687f10::vf23()
 {
-    if (*(uint32_u *)(this->f0x8_64 + 136) - 1 > 1) {
-        return;
+    uint32_t v1;
+
+    v1 = *(uint32_u *)(this->f0x8_64 + 136) - 1;
+    if (v1 > 1) {
+        return v1;
     }
-    this->vt->vf63(this); return;
+    return this->vt->vf63(this);
 }

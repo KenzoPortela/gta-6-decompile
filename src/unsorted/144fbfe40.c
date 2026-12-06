@@ -136,7 +136,7 @@ L_b18:
     sub_1418b4060(v16, v1, &local_4c);
     v17 = (void *)v16->f0x0_64;
     if (local_4c == 1) {
-        if ((uint8_t)VTCALL(v17, 35)(v16)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VTCALL(v17, 35))(v16)   == 0) {
             v17 = (void *)v16->f0x0_64;
             ((fn_t)*(uint64_u *)v17)(v16, 1);
             return v15;
@@ -237,22 +237,24 @@ int32_t sub_144fc0140(struct s_144fc0140_0 *a1, struct s_144fc0140_1 *a2)
                     v11 = v8->f0x3b8_32;
                     if (v11 >= 1) {
                         v12 = 0;
-                        do {
-                            if ((uint32_t)*(uint16_u *)((void *)v8 + (v12 << 2) + 850) << 16 == 0x18e0000) {
-                                v5 = 5;
-                                goto L_b5;
-                            }
+                        for (;;) {
+                            if ((uint32_t)*(uint16_u *)((void *)v8 + (v12 << 2) + 850) << 16 == 0x18e0000) break;
                             v12 = v12 + 1;
-                        } while ((uint64_t)v11 != v12);
+                            if ((uint64_t)v11 == v12) goto L_b29;
+                        }
+                        v5 = 5;
+                        goto L_b5;
                     }
                 }
+            L_b29:
                 if ((v10 >> 21) & 1) {
                     v13 = v8->f0x3b8_32;
                     if (v13 < 1) {
                         v5 = 4;
                     } else {
                         v14 = 0;
-                        while ((uint32_t)*(uint16_u *)((void *)v8 + (v14 << 2) + 850) << 16 != 0x1550000) {
+                        for (;;) {
+                            if ((uint32_t)*(uint16_u *)((void *)v8 + (v14 << 2) + 850) << 16 == 0x1550000) break;
                             v14 = v14 + 1;
                             if ((uint64_t)v13 == v14) {
                                 v5 = 4;

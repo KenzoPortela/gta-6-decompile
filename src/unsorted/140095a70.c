@@ -39,7 +39,9 @@ __regs_t sub_140095aa0(uint32_t a1)
 
 void sub_140095b00(struct s_140095b00_0 *a1)
 {
-    a1->f0x30_32 = a1->f0x30_32 + 1;
+    uint32_t v1;
+
+    v1 = atomic_add32((uint64_t)&a1->f0x30_32, 1);
     return;
 }
 
@@ -53,6 +55,8 @@ void sub_140095b10(struct s_140095b10_0 *a1)
 
 void sub_140095b30(struct s_140095b30_0 *a1)
 {
-    a1->f0xcd_8 = a1->f0xcd_8 + 1;
+    uint8_t v1;
+
+    v1 = atomic_add8((uint64_t)&a1->f0xcd_8, 1);
     return;
 }

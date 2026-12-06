@@ -9,11 +9,11 @@
 #include "unsorted/14346a870.h"
 #include "unsorted/144d9f7c0.h"
 
-void class_14640cc30::vf30()
+uint64_t class_14640cc30::vf30()
 {
     sub_1411712f0(this);
-    sub_140d83a90(((struct class_146400d50 *)(((char *)((void *)this)) + 488)));
-    sub_1408ff6b0(((struct class_14632f570 *)(this))); return;
+    sub_140d83a90((void *)this + 488);
+    return sub_1408ff6b0(this);
 }
 
 void sub_1411712f0(struct class_14640cc30 *a1)
@@ -28,9 +28,9 @@ void sub_141171300(struct class_14640cc30 *a1)
 
     v1 = (struct s_141171300_32 *)a1->f0x208_64;
     if (v1 != NULL) {
-        v2 = ((uint64_t)(sub_144d9f7c0(v1->f0x9c_32)));
+        v2 = sub_144d9f7c0(v1->f0x9c_32);
         if (v2 != 0) {
-            sub_140986280(((struct s_140030170_0 *)(v2 + 8144)), ((uint64_t)(sub_14346a870)), ((char *)((void *)a1)) + 520);
+            sub_140986280(v2 + 8144, sub_14346a870, (void *)a1 + 520);
         }
         *(uint128_u *)&a1->f0x208_64 = 0;
     }

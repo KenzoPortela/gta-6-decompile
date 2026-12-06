@@ -25,7 +25,7 @@ struct s_141184690_0;
 struct s_140038110_0;
 
 void sub_141184640(struct s_141184640_0 *a1);
-int8_t sub_141184690(struct s_141184690_0 *a1);
+void sub_141184690(struct s_141184690_0 *a1);
 void sub_1411846f0(void *a1, void *a2);
 void sub_141184730(void *a1, struct s_141184730_1 *a2);
 

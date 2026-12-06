@@ -6,15 +6,15 @@
 #include "unsorted/141031860.h"
 #include "unsorted/144d9a260.h"
 
-void sub_14483fcd0(void)
+void *sub_14483fcd0(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(56);
+    v1 = (void *)sub_144d9c160(56, 8);
     if (v1 != NULL) {
         sub_14483fd60(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_14483fd00(uint64_t a1, void *a2)

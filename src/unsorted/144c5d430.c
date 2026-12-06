@@ -9,7 +9,7 @@
 #include "unsorted/1452f06f0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_144c5d430(uint64_t a1)
+struct class_1467137d0 *sub_144c5d430(uint64_t a1)
 {
     struct class_1467137d0 *v1;
     uint64_t v2;
@@ -41,7 +41,7 @@ void sub_144c5d430(uint64_t a1)
         v4 = v3->f0x8_8;
         v1->vt = (void *)&g_1467137d0;
         if (v4 == 0) {
-            sub_1455db994();
+            sub_1455db994(0);
         }
     } else {
         v1->f0x48_32 = 0;
@@ -54,10 +54,10 @@ void sub_144c5d430(uint64_t a1)
         v1->f0x60_32 = 0;
     }
     v1->f0x64_32 = 0;
-    return;
+    return v1;
 }
 
-void sub_144c5d570(uint64_t a1, void *a2)
+struct class_1467137d0 *sub_144c5d570(uint64_t a1, void *a2)
 {
     struct class_1467137d0 *v1;
     uint64_t v2;
@@ -95,5 +95,5 @@ void sub_144c5d570(uint64_t a1, void *a2)
     v1->f0x64_32 = 0;
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 112;
-    return;
+    return v1;
 }

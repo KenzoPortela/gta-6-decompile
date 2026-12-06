@@ -18,11 +18,11 @@ uint64_t class_14639c3d0::vf53(uint32_t a2)
     for (;;) {
         v4 = v2 << 3;
         v5 = *(ptr_u *)(this->f0x20_64 + v4);
-        v6 = (uint32_t)VCALL(v5, 52)(v5);
+        v6 = ((uint32_t (*)(FD_ANYARGS))VCALL(v5, 52))(v5);
         v7 = v1 - v6;
         if (v1 < v6) break;
         v2 = v2 + 1;
-        if (__builtin_expect(!!(v2 >= this->f0x28_16), 1)) {
+        if (v2 >= this->f0x28_16) {
             return 0;
         }
         v1 = v7;

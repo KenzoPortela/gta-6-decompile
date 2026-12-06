@@ -5,14 +5,18 @@
 #include "unsorted/14007a980.h"
 #include "unsorted/144e59680.h"
 
-void class_1465f4d30::vf4()
+int32_t class_1465f4d30::vf4()
 {
     uint16_t v1;
+    uint64_t v2;
 
     v1 = this->f0x26_16;
     this->f0x26_16 = v1 + 1;
-    if (v1 == 0) {
-        this->f0x8_16 = (uint16_t)sub_144e59e00(((struct s_14005b720_0 *)(*(uint64_u *)&g_14a923120)));
+    if (v1 != 0) {
+        v2 = v1;
+    } else {
+        v2 = sub_144e59e00(*(uint64_u *)&g_14a923120);
+        this->f0x8_16 = v2;
     }
-    return;
+    return v2;
 }

@@ -215,11 +215,11 @@ extern v256_t g_1490999d8;
 extern uint64_t g_149a62934;
 
 uint64_t sub_141562b60(void *a1, uint64_t a2, uint32_t a3, struct class_14651f080 *a4);
-void sub_141562c90(struct s_141562c90_0 *a1, uint64_t a2, struct s_141562c90_2 *a3);
+uint64_t sub_141562c90(struct s_141562c90_0 *a1, uint64_t a2, struct s_141562c90_2 *a3);
 void sub_141562ce0(struct s_141562ce0_0 *a1, uint64_t a2);
-uint128_t sub_141562d90(struct s_141562d90_0 *a1, void *a2);
+void sub_141562d90(struct s_141562d90_0 *a1, void *a2);
 void sub_141562dc0(struct s_141562dc0_0 *a1, void *a2);
-uint128_t sub_141562e00(struct s_141562e00_0 *a1, uint128_t a2);
+void sub_141562e00(struct s_141562e00_0 *a1, float a2);
 struct s_1400eedb0_0 *sub_141563080(struct s_1400eedb0_0 *a1);
 struct s_1415630e0_0 *sub_1415630e0(struct s_1415630e0_0 *a1);
 void *sub_141563110(void *a1);

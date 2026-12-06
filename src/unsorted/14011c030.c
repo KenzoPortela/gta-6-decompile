@@ -10,9 +10,9 @@
 
 void class_146514960__vf32(struct class_146514960 *self, struct s_144fcc8f0_0 *a2, struct class_14646f650 *a3, struct s_14011c030_3 *a4, uint8_t a5)
 {
-    uint64_t v1, v2, v5;
-    uint32_t v3, v7;
-    void *v4, *v6;
+    uint64_t v1, v2, v5, v6;
+    uint32_t v3, v8;
+    void *v4, *v7;
     uint8_t local_48;
 
     if (a5 == 0) {
@@ -29,17 +29,18 @@ void class_146514960__vf32(struct class_146514960 *self, struct s_144fcc8f0_0 *a
             return;
         }
         v4 = (void *)a3->f0x388_64;
-        v5 = 0;
+        v5 = ((uint64_t)v3 << 3) + ((uint64_t)v3 << 4);
+        v6 = 0;
         do {
-            v6 = v4 + v5;
-            if (*(uint64_u *)(v6 + 16) != (uint64_t)self) goto continue_b7;
-            v7 = *(uint32_u *)(v6 + 8) & (uint32_t)v2;
-            if ((((uint8_t)v7 == 0) | (v7 < 256)) == 0) {
-                sub_144fcc8f0(a2, *(uint64_u *)v6, a3, self, a4);
+            v7 = v4 + v6;
+            if (*(uint64_u *)(v7 + 16) != (uint64_t)self) goto continue_b7;
+            v8 = *(uint32_u *)(v7 + 8) & (uint32_t)v2;
+            if ((((uint8_t)v8 == 0) | (v8 < 256)) == 0) {
+                sub_144fcc8f0(a2, *(uint64_u *)v7, a3, self, a4);
             }
         continue_b7:
-            v5 = v5 + 24;
-        } while (((uint64_t)v3 << 3) + ((uint64_t)v3 << 4) != v5);
+            v6 = v6 + 24;
+        } while (v5 != v6);
     }
     return;
 }

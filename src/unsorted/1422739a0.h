@@ -147,7 +147,7 @@ void sub_1422739f0(struct s_1422739f0_0 *a1);
 void sub_142273a50(struct s_142273a50_0 *a1);
 void sub_142273df0(struct s_142273df0_0 *a1);
 struct class_14659e650 *sub_142273ec0(void);
-void sub_142273ed0(void);
+struct s_142273f20_0 *sub_142273ed0(void);
 void sub_142273f00(uint64_t a1, struct s_142273f20_0 *a2);
 void sub_142273f10(uint64_t a1, struct s_1422739f0_0 *a2);
 struct s_142273f20_0 *sub_142273f20(struct s_142273f20_0 *a1);

@@ -78,8 +78,7 @@ void sub_1402e4dc0(struct s_1402e4dc0_0 *a1, void *a2, struct s_1402e4dc0_2 *a3)
         v12 = ((struct s_1400189b0_35 *)(*(ptr_u *)v11));
         *(uint64_u *)v11 = v10;
         if (v12 != NULL) {
-            v13 = v12->f0x10_32;
-            v12->f0x10_32 = v13 - 1;
+            v13 = atomic_add32((uint64_t)&v12->f0x10_32, 0xffffffff);
             if (v13 == 1) {
                 VCALL(v12, 0)(v12, 1, v10);
             }

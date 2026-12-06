@@ -14,7 +14,7 @@ uint64_t class_1463c8f20::vf5(struct s_1400016d0_33 *a2, void *a3)
     if (v1 != NULL) {
         v2 = (struct s_143093480_2 *)this->vt->vf6__purecall(this, a2);
         if ((uint8_t)(uint64_t)v2 == 0) {
-            ((float (*)(FD_ANYARGS))sub_143093480)(a2, a3, v1, 1, 0,   &v3);
+            sub_143093480(a2, a3, v1, 1, 0,   &v3);
             return v3;
         }
         v1 = v2;

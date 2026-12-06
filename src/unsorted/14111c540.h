@@ -41,9 +41,10 @@ extern const uint8_t g_1463dda80[];
 extern uint8_t g_1484e27d0[];
 extern uint8_t g_1484e27e0[];
 extern uint8_t g_1484e2b48[];
+extern uint8_t g_1497e0060[];
 
-void sub_14111c540(struct s_14111c550_0 *a1, uint32_t a2);
-void sub_14111c550(struct s_14111c550_0 *a1, uint32_t a2);
+int8_t sub_14111c540(struct s_14111c550_0 *a1, uint32_t a2);
+int8_t sub_14111c550(struct s_14111c550_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

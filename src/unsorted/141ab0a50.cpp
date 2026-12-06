@@ -90,16 +90,21 @@ void class_146685d60::vf69()
         this->f0x175_8 = v2 & 0xdf;
         return;
     }
-    v5 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3))));
+    v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
     if (v5 == NULL) {
         this->f0x175_8 = v2 & 0xdf;
         return;
     }
     v6 = *(uint32_u *)(v5->f0x28_64 + (v4 << 2));
-    if (((v6 >> 17) & 0x3ff) == v3 >> 22 && (v7 = v5->f0x30_32, (v6 & v7) == v7)) {
+    if (((v6 >> 17) & 0x3ff) != v3 >> 22) {
+        this->f0x175_8 = v2 & 0xdf;
+        return;
+    }
+    v7 = v5->f0x30_32;
+    if ((v6 & v7) == v7) {
         v8 = (void *)v5->f0x0_64;
         if (v8 != NULL) {
-            v9 = (struct s_141ab0b60_33 *)sub_1406663a0(*(uint32_u *)(((char *)(v8)) + (uint32_t)v4 * v5->f0x8_32 + 156));
+            v9 = (struct s_141ab0b60_33 *)sub_1406663a0(*(uint32_u *)(v8 + (uint32_t)v4 * v5->f0x8_32 + 156));
             if (v9 != NULL) {
                 v9->f0x140_8 = v9->f0x140_8 & 0xfe;
                 v2 = this->f0x175_8;

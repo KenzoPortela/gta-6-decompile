@@ -5,7 +5,7 @@
 #include "unsorted/1419bcb90.h"
 #include "unsorted/144f97130.h"
 
-void class_1465e8280::vf3()
+struct class_1465e8280 *class_1465e8280::vf3()
 {
     struct class_1465e8280 *v1;
     void *v2;
@@ -17,8 +17,8 @@ void class_1465e8280::vf3()
     }
     v1->f0x8_8 = this->f0x8_8;
     v1->f0x18_32 = this->f0x18_32;
-    *(uint128_t *)(((char *)((void *)v1)) + 32) = *(uint128_t *)(((char *)((void *)this)) + 32);
-    *(uint128_t *)(((char *)((void *)v1)) + 48) = *(uint128_t *)(((char *)((void *)this)) + 48);
+    *(uint128_t *)((void *)v1 + 32) = *(uint128_t *)((void *)this + 32);
+    *(uint128_t *)((void *)v1 + 48) = *(uint128_t *)((void *)this + 48);
     v2 = (void *)this->f0x10_64;
     if (v2 != NULL) {
         v3 = VCALL(v2, 1)(v2);
@@ -27,5 +27,5 @@ void class_1465e8280::vf3()
     }
     v1->f0x10_64 = v3;
     v1->f0x40_32 = this->f0x40_32;
-    return;
+    return v1;
 }

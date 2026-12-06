@@ -5,10 +5,11 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/140bc0a40.h"
 
-void sub_1420a1d70(struct s_1420a1d70_0 *a1)
+void *sub_1420a1d70(struct s_1420a1d70_0 *a1)
 {
     struct s_1420a1d70_32 *v1;
     uint64_t v2, v3, v4, v5;
+    void *v6;
     uint64_t local_40;
     uint8_t local_38[32];
 
@@ -27,6 +28,7 @@ void sub_1420a1d70(struct s_1420a1d70_0 *a1)
     }
     sub_140bc0b00(v3 + 8, local_38, v1->f0x8_32);
     *(uint128_u *)a1->f0x8_64 = *(uint128_t *)local_38;
-    *(uint128_u *)(a1->f0x8_64 + 16) = *(uint128_t *)&local_38[16];
-    return;
+    v6 = (void *)a1->f0x8_64;
+    *(uint128_u *)(v6 + 16) = *(uint128_t *)&local_38[16];
+    return v6;
 }

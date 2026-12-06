@@ -13,5 +13,5 @@ void sub_142971f20(struct s_142971f20_0 *a1)
     }
     ((struct class_1462e6510 *)((struct class_1462e6510 *)a1))->class_14633e180__vf41_off1(0, 0, 0);
     ((struct class_1462e6510 *)((struct class_1462e6510 *)a1))->class_14633e180__vf60_off1(2, 0, 0);
-    class_14633e180__vf79_off1((struct class_1462e6510 *)a1); return;
+    ((struct class_1462e6510 *)((struct class_1462e6510 *)a1))->class_14633e180__vf79_off1(); return;
 }

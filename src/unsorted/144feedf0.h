@@ -7,7 +7,6 @@ extern "C" {
 #define s_144feedf0_1 s_140005a50_0
 #define s_144feedf0_2 s_140005a50_0
 #define s_144feedf0_3 s_140005a50_0
-#define s_144feedf0_32 s_144feedf0_16
 
 struct s_144feedf0_16 {
     uint8_t _pad_0x0[72];

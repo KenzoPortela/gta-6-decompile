@@ -3,17 +3,17 @@
 #include "unsorted/142238b70.h"
 #include "unsorted/14000aa70.h"
 
-void class_1464eba00::vf10(uint64_t a2, uint64_t a3)
+uint64_t class_1464eba00::vf10(uint64_t a2, uint64_t a3)
 {
     uint64_t v1, v2;
 
     v1 = this->f0x18_64;
     if (v1 == 0) {
-        return;
+        return v1;
     }
     v2 = this->f0x10_64;
     if (v2 == 0) {
-        ((fn_t)v1)(a2, (uint32_t)a3, a3); return;
+        return ((fn_t)v1)(a2, (uint32_t)a3, a3);
     }
-    ((fn_t)v1)(v2, a2, a3); return;
+    return ((fn_t)v1)(v2, a2, a3);
 }

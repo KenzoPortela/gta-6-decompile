@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1459303d0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140070400.h"
 #include "unsorted/1400c8190.h"
 #include "unsorted/14020c490.h"
@@ -14,34 +14,36 @@ void sub_1459303d0(struct class_1466503a0 *a1)
 {
     struct s_1459303d0_32 *v1;
     struct s_1459303d0_33 *v2;
-    struct s_1459303d0_34 *v3;
-    void *v4;
-    uint32_t v5;
+    uint32_t v3;
+    struct class_14633aab0 *v4;
+    void *v5;
 
     v1 = (struct s_1459303d0_32 *)a1->f0x10_64;
     v2 = (struct s_1459303d0_33 *)sub_144eda700(v1->f0x9c_32);
     if (v2 == NULL) {
-        sub_14546c910(a1, 2); return;
+        v3 = 2;
+        sub_14546c910(a1, v3); return;
     }
     if ((v2->f0x12_8 & 0x40) == 0) {
-        sub_14546c910(a1, 2); return;
+        v3 = 2;
+        sub_14546c910(a1, v3); return;
     }
-    v3 = (struct s_1459303d0_34 *)a1->f0x280_64;
-    v4 = (void *)a1 + 560;
-    if (v3 == NULL) {
-        if ((uint8_t)sub_1402130b0(v4) != 0) {
-            sub_1404b27c0(v4, v1, 0);
+    v4 = (struct class_14633aab0 *)a1->f0x280_64;
+    v5 = (void *)a1 + 560;
+    if (v4 == NULL) {
+        if ((uint8_t)sub_1402130b0(v5) != 0) {
+            sub_1404b27c0(v5, v1, 0);
         }
-        v3 = (struct s_1459303d0_34 *)a1->f0x280_64;
-        if (v3 == NULL) {
+        v4 = (struct class_14633aab0 *)a1->f0x280_64;
+        if (v4 == NULL) {
             return;
         }
     }
-    if ((v3->f0x22c_8 & 2) != 0) {
-        v5 = 1;
+    if ((v4->f0x22c_8 & 2) != 0) {
+        v3 = 1;
     } else {
-        sub_140210500(v4);
-        v5 = 1;
+        sub_140210500(v5);
+        v3 = 1;
     }
-    sub_14546c910(a1, v5); return;
+    sub_14546c910(a1, v3); return;
 }

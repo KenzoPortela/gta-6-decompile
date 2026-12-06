@@ -7,8 +7,8 @@
 void sub_144c2fcf0(struct s_144c2fcf0_0 *a1, void *a2)
 {
     uint32_t v1, v4, v5;
-    uint64_t v2, v7, v8, v11, v12;
-    void *v3, *v6, *v9, *v10, *v13, *v14;
+    uint64_t v2, v7, v8, v12;
+    void *v3, *v6, *v9, *v10, *v11, *v13, *v14;
 
     v1 = a1->f0x4_32;
     if (v1 != a1->f0x0_32) {
@@ -31,9 +31,9 @@ void sub_144c2fcf0(struct s_144c2fcf0_0 *a1, void *a2)
                 v9 = v3 + v8;
                 if (v9 != NULL) {
                     v10 = v6 + v8;
-                    v11 = *(uint64_u *)v10;
+                    v11 = *(ptr_u *)v10;
                     *(uint64_u *)v10 = 0;
-                    *(uint64_u *)v9 = v11;
+                    *(ptr_u *)v9 = v11;
                 }
                 v8 = v8 + 8;
             } while (v7 != v8);

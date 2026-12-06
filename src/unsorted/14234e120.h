@@ -14,9 +14,10 @@ struct s_14234e120_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14234e120_0) == 344, "");
 
+struct class_1461b6a70;
 struct s_14234e120_0;
 
-void sub_14234e120(struct s_14234e120_0 *a1, uint32_t a2);
+struct class_1461b6a70 *sub_14234e120(struct s_14234e120_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

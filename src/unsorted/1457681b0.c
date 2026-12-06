@@ -15,7 +15,7 @@ void sub_1457681b0(void)
 {
     struct s_1457681b0_35 *v1;
     uint64_t v2;
-    void *v3;
+    struct class_146540c90 *v3;
     uint8_t local_28[8];
     uint8_t local_20[32];
 
@@ -30,7 +30,7 @@ void sub_1457681b0(void)
         v2 = *(uint64_u *)(v1->f0x8_64 + 624);
         if (v2 != 0) {
             v3 = *(ptr_u *)&g_1492e0478;
-            VCALL(v3, 0)(v3, local_20, sub_140004380, sub_1401167b0, v2, local_28, sub_145769070, sub_1401167b0, sub_140004380);
+            v3->vt->vf0(v3, local_20, sub_140004380, sub_1401167b0, v2, local_28, sub_145769070, sub_1401167b0, sub_140004380);
         }
     }
     return;
@@ -40,7 +40,7 @@ struct class_146540c90 *sub_145768260(void)
 {
     struct class_146540c90 *v1;
 
-    v1 = (struct class_146540c90 *)sub_144d9c160(32);
+    v1 = (struct class_146540c90 *)sub_144d9c160(32, 8);
     if (v1 != NULL) {
         v1->f0x18_64 = 0;
         v1->vt = (void *)&g_146540c90;

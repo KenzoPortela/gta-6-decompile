@@ -3,20 +3,20 @@
 #include "unsorted/144f9c280.h"
 #include "unsorted/14052fa30.h"
 
-void sub_144f9c280(struct s_144f9c280_0 *a1, void *a2, struct s_144f9c280_2 *a3, uint64_t a4, uint32_t a5)
+int32_t sub_144f9c280(struct s_144f9c280_0 *a1, void *a2, struct s_144f9c280_2 *a3, uint64_t a4, uint32_t a5)
 {
     int32_t v1;
     uint32_t v2;
     void *v3, *v6, *v7, *v8, *v9, *v11, *v12, *v13;
-    uint64_t v4, v5, v10;
+    uint64_t v4, v5, v10, v14;
 
     v1 = a5;
     if (v1 < 1) {
-        return;
+        return (uint64_t)(uint32_t)v1;
     }
     v2 = a1->f0x30_32;
     if (v2 == 0) {
-        return;
+        return (uint64_t)(uint32_t)v1;
     }
     v3 = *(ptr_u *)(a1->f0x1c8_64 + 16);
     v4 = (uint32_t)v1;
@@ -37,13 +37,14 @@ void sub_144f9c280(struct s_144f9c280_0 *a1, void *a2, struct s_144f9c280_2 *a3,
             v10 = v10 + 1;
             v9 = v9 + 3;
         } while (v2 != v10);
+        v14 = (uint32_t)(v4 - 1);
         if ((int32_t)v4 > 1) {
             a4 = (uint32_t)a4 + 1;
             a2 = a2 + 8;
-            v4 = (uint32_t)(v4 - 1);
+            v4 = v14;
         } else {
             break;
         }
     }
-    return;
+    return v14;
 }

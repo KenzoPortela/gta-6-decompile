@@ -30,7 +30,7 @@ void class_146661070__vf9(uint64_t a1, uint64_t a2, void *a3);
 void *class_146661070__vf13(uint64_t a1, void *a2);
 int32_t sub_1446a6250(struct s_1446a6250_0 *a1);
 int32_t sub_1446a6270(void *a1, uint32_t a2);
-void sub_1446a6370(struct s_140d005a0_0 *a1);
+int32_t sub_1446a6370(struct s_140d005a0_0 *a1);
 
 #ifdef __cplusplus
 }

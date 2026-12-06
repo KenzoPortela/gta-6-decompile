@@ -38,7 +38,7 @@ void sub_14293f380(uint32_t a1)
             if (v4 != 0) {
                 sub_144d9c130(v4);
             }
-            sub_144d9c130(v3);
+            sub_144d9c130(v3, 16);
             *(uint64_u *)&g_14aae3828 = 0;
         }
     }

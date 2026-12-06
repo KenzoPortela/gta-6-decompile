@@ -16,5 +16,5 @@ void sub_1458f4f40(struct s_1458f4f40_0 *a1, uint64_t a2, uint64_t a3)
     a1->f0x18_64 = a3 / a1->f0x28_64;
     a1->f0x10_64 = a2;
     a1->f0x38_8 = 0;
-    sub_1415dd8c0(a1); return;
+    sub_1415dd8c0(a1, __noarg); return;
 }

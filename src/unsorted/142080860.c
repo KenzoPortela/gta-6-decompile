@@ -8,7 +8,7 @@
 #include "unsorted/14501f4a0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_142080860(void)
+int32_t sub_142080860(void)
 {
     uint64_t v1;
 
@@ -23,5 +23,5 @@ void sub_142080860(void)
     *(uint64_u *)&g_149c3e1a0 = 0;
     *(uint64_u *)&g_149c3e1b8 = 0;
     *(uint32_u *)&g_149c3e1b0 = 0;
-    atexit(sub_143bdcf20); return;
+    return atexit(sub_143bdcf20);
 }

@@ -17,8 +17,8 @@ struct class_1463ff360 *class_1463ff360::ctor_2()
 {
     uint64_t v1, v2;
 
-    this->vt = ((struct class_1463ff360_vtbl *)((void *)&g_1463ff360));
-    *(v256_u *)(((char *)((void *)this)) + 8) = v256(0, 0, 0, 0);
+    this->vt = (void *)&g_1463ff360;
+    *(v256_u *)((void *)this + 8) = v256(0, 0, 0, 0);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

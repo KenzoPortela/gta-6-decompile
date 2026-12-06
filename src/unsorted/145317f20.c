@@ -5,13 +5,13 @@
 #include "unsorted/1405d1f50.h"
 #include "unsorted/1414af520.h"
 
-uint128_t sub_145317f20(struct s_1405d57c0_0 *a1, float a2, float a3)
+void sub_145317f20(struct s_1405d57c0_0 *a1, float a2, float a3)
 {
     if (0.001f > a2 && a3 >= 0.001f) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_1414afa90)(a1);
+        sub_1414afa90(a1); return;
     }
     if (!(a2 >= 0.001f) || !(0.001f > a3)) {
-        return 0x3a83126f;
+        return;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_1405d57c0)(a1);
+    sub_1405d57c0(a1); return;
 }

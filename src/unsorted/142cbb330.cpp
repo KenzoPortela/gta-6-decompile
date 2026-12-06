@@ -13,12 +13,12 @@ struct class_146351d00 *class_146351d00::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 40);
     }
     return this;
 }
 
-void class_146351d00::vf4()
+struct class_146351d00 *class_146351d00::vf4()
 {
     struct class_146351d00 *v1;
     struct s_142cbb360_32 *v2;
@@ -37,7 +37,7 @@ void class_146351d00::vf4()
     v1->f0x24_8 = this->f0x24_8;
     v2 = (struct s_142cbb360_32 *)this->f0x10_64;
     if (v2 == NULL) {
-        return;
+        return v1;
     }
     v3 = (struct s_142cbb360_33 *)sub_144f97130(40);
     if (v3 == NULL) {
@@ -47,7 +47,7 @@ void class_146351d00::vf4()
         v1->f0x10_64 = (uint64_t)v3;
         v3->f0x0_8 = v2->f0x0_8;
         if ((void *)v2 == v3) {
-            return;
+            return v1;
         }
         v3->f0xc_32 = 0;
         v4 = v2->f0xc_32;
@@ -68,13 +68,13 @@ void class_146351d00::vf4()
                 }
                 v3->f0x8_32 = v4;
             }
-            memcpy(((void *)(v3->f0x10_64)), v5, v6);
+            memcpy(v3->f0x10_64, v5, v6);
             v3->f0xc_32 = v4;
         }
         v3->f0x1c_32 = 0;
         v9 = v2->f0x1c_32;
         if (v9 == 0) {
-            return;
+            return v1;
         }
         v10 = (void *)v2->f0x20_64;
         v11 = (uint64_t)v9 << 2;
@@ -92,10 +92,10 @@ void class_146351d00::vf4()
             }
             v3->f0x18_32 = v9;
         }
-        memcpy(((void *)(v3->f0x20_64)), v10, v11);
+        memcpy(v3->f0x20_64, v10, v11);
         v3->f0x1c_32 = v9;
     }
-    return;
+    return v1;
 }
 
 void class_146351d00::dtor()
@@ -103,7 +103,7 @@ void class_146351d00::dtor()
     struct s_142cbb4f0_32 *v1;
     uint64_t v2, v3;
 
-    this->vt = ((struct class_146351d00_vtbl *)((void *)&g_146351d00));
+    this->vt = (void *)&g_146351d00;
     v1 = (struct s_142cbb4f0_32 *)this->f0x10_64;
     if (v1 == NULL) {
         return;
@@ -120,5 +120,5 @@ void class_146351d00::dtor()
     if (v3 != 0) {
         sub_144d9c130(v3);
     }
-    sub_144d9c130(((uint64_t)(v1))); return;
+    sub_144d9c130(v1, 40); return;
 }

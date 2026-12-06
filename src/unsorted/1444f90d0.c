@@ -21,7 +21,7 @@ int32_t sub_1444f90d0(uint32_t a1, uint32_t a2, float a3)
 
     v1 = *(ptr_u *)&g_149e24970;
     sub_14193d060(local_58);
-    v2 = (uint8_t)VCALL(&v1->f0x18_64, 2)((void *)v1 + 24, local_58);
+    v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(&v1->f0x18_64, 2))((void *)v1 + 24, local_58);
     local_80 = a2;
     *(ptr_u *)local_58 = &local_80;
     *(ptr_u *)&local_58[8] = &local_7c;

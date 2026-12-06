@@ -10,10 +10,10 @@
 #include "unsorted/145304c50.h"
 #include "unsorted/145304c60.h"
 
-void class_1464812d0::vf5(struct s_140558c40_1 *a2)
+uint64_t class_1464812d0::vf5(struct s_140558c40_1 *a2)
 {
     sub_1413f96c0(this, a2);
-    ((struct class_146481d30 *)((struct class_146481d30 *)this))->vf5(a2); return;
+    return ((struct class_146481d30 *)((struct class_146481d30 *)this))->vf5(a2);
 }
 
 void sub_1413f96c0(struct class_1464812d0 *a1, struct s_1413f96c0_1 *a2)
@@ -31,14 +31,14 @@ void sub_1413f96c0(struct class_1464812d0 *a1, struct s_1413f96c0_1 *a2)
     *(ptr_u *)&local_48[24] = (void *)sub_140004380;
     v1 = (void *)a1->vt->vf22(a1, local_48, sub_140004380, sub_140004380);
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 1)(v1, 0x8be601eb)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x8be601eb)   == 0) {
             v2 = 0;
         } else {
             v3 = (struct s_1413f96c0_32 *)a1->f0x18_64;
             if (v3 == NULL) {
                 v2 = 0;
             } else {
-                v4 = (struct s_145304c50_0 *)sub_141bb1210(((struct s_140212fd0_33 *)(v3->f0x20_64)));
+                v4 = (struct s_145304c50_0 *)sub_141bb1210(v3->f0x20_64);
                 if (v4 == NULL) {
                     v2 = 0;
                 } else {
@@ -51,6 +51,6 @@ void sub_1413f96c0(struct class_1464812d0 *a1, struct s_1413f96c0_1 *a2)
     } else {
         v2 = 0;
     }
-    sub_1411356a0(((struct s_140804ee0_0 *)(a1->f0x20_64)), ((struct s_1400095e0_32 *)(a1->f0xa0_64 + 24)), a2->f0x8_64, a2->f0x10_64, v2);
+    sub_1411356a0(a1->f0x20_64, a1->f0xa0_64 + 24, a2->f0x8_64, a2->f0x10_64, v2);
     return;
 }

@@ -88,7 +88,7 @@ extern uint32_t g_14a9ec594;
 void sub_14087f680(void *a1);
 void sub_14087f770(struct s_14087f780_0 *a1);
 void sub_14087f780(struct s_14087f780_0 *a1);
-int32_t sub_14087f790(struct s_14087f790_0 *a1);
+void sub_14087f790(struct s_14087f790_0 *a1);
 void sub_14087f940(struct s_14087f940_0 *a1, uint32_t a2);
 void sub_14087f9a0(void);
 

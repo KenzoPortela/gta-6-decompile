@@ -17,7 +17,7 @@ void sub_1416aaad0(struct s_1416aaad0_0 *a1)
         if (v2 != 0) {
             sub_144d9c130(v2);
         }
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 80);
     }
     a1->f0x8_64 = 0;
     return;

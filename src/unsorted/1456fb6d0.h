@@ -43,7 +43,7 @@ extern uint8_t g_147bc6844;
 extern uint32_t g_14999aae0;
 extern uint32_t g_14999aae4;
 
-void sub_1456fb6d0(struct s_1456fb6d0_0 *a1, uint8_t a2);
+int32_t sub_1456fb6d0(struct s_1456fb6d0_0 *a1, uint8_t a2);
 int8_t sub_1456fb710(void);
 void sub_1456fb720(struct s_14066a280_0 *a1);
 void sub_1456fb780(struct s_1456fb780_0 *a1);

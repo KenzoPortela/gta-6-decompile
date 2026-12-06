@@ -40,7 +40,7 @@ struct s_14002cd70_0;
 #define s_145080170_2 class_14667ad00
 struct class_14667ad00;
 
-uint64_t sub_145080170(struct s_145080170_0 *a1, struct s_145080170_1 *a2, struct s_145080170_2 *a3, uint32_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint64_t a11, uint64_t a12);
+void sub_145080170(struct s_145080170_0 *a1, struct s_145080170_1 *a2, struct s_145080170_2 *a3, uint32_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint64_t a11, uint64_t a12);
 
 #ifdef __cplusplus
 }

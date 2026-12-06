@@ -3,7 +3,7 @@
 #include "unsorted/144e74500.h"
 #include "unsorted/1450b3c40.h"
 
-uint128_t sub_144e74500(void *a1, void *a2, void *a3, void *a4)
+void sub_144e74500(void *a1, void *a2, void *a3, void *a4)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13;
     uint128_t local_58;
@@ -23,11 +23,11 @@ uint128_t sub_144e74500(void *a1, void *a2, void *a3, void *a4)
         v11 = v_shuffle32x4(v10, v8, 0, 5, 2, 7);
         v12 = v_shuffle32x4(v10, v8, 4, 1, 2, 7);
         local_58 = v_fmuladd32x4(v_shuffle32x4(v7, v7, 2, 2, 6, 6), v_shuffle32x4(v12, v12, 1, 0, 7, 6), v_fmuladd32x4(v_shuffle32x4(v7, v7, 1, 1, 5, 5), v_shuffle64x2(v8, v10, 1, 2), v_fmuladd32x4(v_shuffle32x4(v9, v9, 0, 0, 0, 0), v_shuffle32x4(v11, v11, 3, 2, 5, 4), v_fmul32x4(v_shuffle32x4(v7, v7, 3, 3, 7, 7), v8))));
-        v1 = sub_1450b3c40(&local_48, &local_58);
+        sub_1450b3c40(&local_48, &local_58);
         v13 = v_fmul32x4(v5, local_48);
     } else {
         v13 = 0;
     }
     *(uint128_t *)a1 = v13;
-    return v1;
+    return;
 }

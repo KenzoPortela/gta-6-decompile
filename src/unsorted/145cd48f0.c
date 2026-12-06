@@ -9,10 +9,11 @@
 #include "unsorted/1417bd7f0.h"
 #include "unsorted/141ae32a0.h"
 
-void sub_145cd48f0(struct s_145cd48f0_0 *a1)
+uint64_t sub_145cd48f0(struct s_145cd48f0_0 *a1)
 {
     uint8_t v1, v4;
     uint16_t v2, v3;
+    uint64_t v5;
     uint8_t local_38[32];
 
     v1 = *(uint8_t *)(*(uint64_u *)&g_147b94388 + 19);
@@ -35,6 +36,7 @@ void sub_145cd48f0(struct s_145cd48f0_0 *a1)
     sub_14175c6c0(local_38, a1->f0xb0_64, a1->f0xb8_8, 3);
     a1->f0xe0_64 = sub_141ae32a0(local_38);
     sub_14175c6c0(local_38, a1->f0xb0_64, a1->f0xb8_8, 1);
-    a1->f0xd0_64 = sub_141ae32a0(local_38);
-    return;
+    v5 = sub_141ae32a0(local_38);
+    a1->f0xd0_64 = v5;
+    return v5;
 }

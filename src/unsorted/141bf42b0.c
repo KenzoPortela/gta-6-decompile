@@ -21,11 +21,10 @@ void sub_141bf42b0(struct s_141bf42b0_0 *a1, struct s_1457b7040_0 *a2, struct s_
 
 void sub_141bf42e0(uint64_t a1, struct s_1457b7040_0 *a2, uint32_t a3, struct s_141bf42e0_3 *a4)
 {
-    struct s_141bf42e0_3 *v1;
-    uint32_t v2, v14, v18, v20, v23;
-    void *v3, *v13, *v21, *v25;
+    uint64_t v1, v5, v7, v15, v17, v22, v23, v25, v27;
+    uint32_t v2, v14, v18, v20, v24;
+    void *v3, *v13, *v21, *v26;
     struct s_14553b9c0_1 *v4;
-    uint64_t v5, v7, v15, v17, v22, v24, v26;
     struct s_141bf42e0_32 *v6;
     int32_t v8;
     int64_t v9, v10;
@@ -33,19 +32,19 @@ void sub_141bf42e0(uint64_t a1, struct s_1457b7040_0 *a2, uint32_t a3, struct s_
     uint16_t v12;
     struct s_141bf42e0_34 *v16;
     struct s_141bf42e0_35 *v19;
-    uint8_t v27;
+    uint8_t v28;
     uint8_t local_1a8[88];
     uint8_t local_150[268];
 
     if (a3 == 0) {
         return;
     }
-    v1 = a4;
+    v1 = ((uint64_t)a3 << 5) + (uint64_t)a4;
     for (;;) {
-        v2 = v1->f0x4_32;
+        v2 = a4->f0x4_32;
         if (v2 != 0) {
-            if (v1->f0x14_32 != 0) {
-                v3 = (void *)v1->f0x8_64;
+            if (a4->f0x14_32 != 0) {
+                v3 = (void *)a4->f0x8_64;
                 v4 = *(ptr_u *)&g_1469444e8;
                 *(uint64_u *)&local_1a8[72] = a1;
                 *(uint64_u *)&local_1a8[64] = a1;
@@ -117,35 +116,36 @@ void sub_141bf42e0(uint64_t a1, struct s_1457b7040_0 *a2, uint32_t a3, struct s_
                 *(uint64_u *)&local_1a8[40] = v5;
                 if (v5 != 0 && v6 != NULL) {
                     v19 = (struct s_141bf42e0_35 *)sub_1457b7040(a2);
-                    v20 = v1->f0x14_32;
+                    v20 = a4->f0x14_32;
                     if (v20 != 0) {
-                        v21 = (void *)v1->f0x18_64;
-                        v22 = 0;
+                        v21 = (void *)a4->f0x18_64;
+                        v22 = (uint64_t)v20 << 5;
+                        v23 = 0;
                         do {
-                            v23 = v19->f0x4_32;
-                            if (v23 != v19->f0x0_32) {
-                                v24 = v23;
+                            v24 = v19->f0x4_32;
+                            if (v24 != v19->f0x0_32) {
+                                v25 = v24;
                             } else {
-                                sub_1458dce90(v19, (v23 < 2 ? v18 : v23 >> 1) + v23);
-                                v24 = v19->f0x4_32;
+                                sub_1458dce90(v19, (v24 < 2 ? v18 : v24 >> 1) + v24);
+                                v25 = v19->f0x4_32;
                             }
-                            v25 = (void *)v19->f0x8_64;
-                            v26 = v22 + 32;
-                            v19->f0x4_32 = v24 + 1;
-                            *(v256_u *)(v25 + ((uint64_t)(uint32_t)v24 << 5)) = *(v256_u *)(v21 + v22);
-                            v22 = v26;
-                        } while ((uint64_t)v20 << 5 != v22);
+                            v26 = (void *)v19->f0x8_64;
+                            v27 = v23 + 32;
+                            v19->f0x4_32 = v25 + 1;
+                            *(v256_u *)(v26 + ((uint64_t)(uint32_t)v25 << 5)) = *(v256_u *)(v21 + v23);
+                            v23 = v27;
+                        } while (v22 != v23);
                     }
                     v19->f0x10_64 = *(uint64_u *)&local_1a8[40];
-                    v27 = *(uint8_t *)(v6->f0x8_64 + 28);
+                    v28 = *(uint8_t *)(v6->f0x8_64 + 28);
                     a2 = *(ptr_u *)&local_1a8[56];
                     a1 = *(uint64_u *)&local_1a8[64];
-                    v19->f0x18_8 = (uint8_t)((uint64_t)0x13808380700 >> (v27 & 0x3f)) & (v27 < 41);
+                    v19->f0x18_8 = (uint8_t)((uint64_t)0x13808380700 >> (v28 & 0x3f)) & (v28 < 41);
                 }
             }
         }
-        v1 = (void *)v1 + 32;
-        if ((uint64_t)v1 == ((uint64_t)a3 << 5) + (uint64_t)a4) break;
+        a4 = (void *)a4 + 32;
+        if ((uint64_t)a4 == v1) break;
     }
     return;
 }

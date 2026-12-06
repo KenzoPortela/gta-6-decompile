@@ -9,6 +9,7 @@
 struct class_1465e6290 *class_1465e6290::ctor(struct s_140003340_34 *a2, struct s_140003340_34 *a3, struct class_1465e96e0 *a4, uint8_t a5)
 {
     uint8_t v1;
+    uint32_t v2, v3, v4;
 
     v1 = a5;
     ((struct class_146209118 *)((struct class_146209118 *)this))->ctor_14();
@@ -18,11 +19,11 @@ struct class_1465e6290 *class_1465e6290::ctor(struct s_140003340_34 *a2, struct 
     *(uint64_u *)(((char *)((void *)this)) + 32) = 0x4cbebc204cbebc20;
     *(uint64_u *)(((char *)((void *)this)) + 40) = 0x4cbebc204cbebc20;
     this->f0x30_64 = (uint64_t)a2;
-    a2->f0x10_32 = a2->f0x10_32 + 1;
+    v2 = atomic_add32((uint64_t)&a2->f0x10_32, 1);
     this->f0x38_64 = (uint64_t)a3;
-    a3->f0x10_32 = a3->f0x10_32 + 1;
+    v3 = atomic_add32((uint64_t)&a3->f0x10_32, 1);
     this->f0x40_64 = (uint64_t)a4;
-    a4->f0x10_32 = a4->f0x10_32 + 1;
+    v4 = atomic_add32((uint64_t)&a4->f0x10_32, 1);
     this->f0x48_8 = v1;
     this->f0x49_8 = 1;
     this->f0x4c_32 = 0xffffffff;

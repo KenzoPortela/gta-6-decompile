@@ -3,7 +3,7 @@
 #include "unsorted/145712e50.h"
 #include "unsorted/1400095e0.h"
 
-void *sub_145712e50(struct s_145712e50_0 *a1, void *a2)
+void sub_145712e50(struct s_145712e50_0 *a1, void *a2)
 {
     uint64_t v1, v4;
     void *v2, *v3, *v6, *v8, *v10;
@@ -34,5 +34,5 @@ void *sub_145712e50(struct s_145712e50_0 *a1, void *a2)
     a1->f0x4_32 = v9;
     v10 = v2 + (uint64_t)v9 * 96;
     VCALL(v10, 0)(v10, 0, v2, v9);
-    return a2;
+    return;
 }

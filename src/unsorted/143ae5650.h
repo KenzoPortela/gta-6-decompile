@@ -39,7 +39,7 @@ void sub_143ae5650(struct s_143ae5650_0 *a1);
 void sub_143ae57b0(void);
 int32_t sub_143ae57f0(void *a1);
 int32_t sub_143ae5990(struct s_143ae5990_0 *a1, struct s_143ae5990_1 *a2);
-void sub_143ae59a0(void *a1, uint32_t a2);
+void *sub_143ae59a0(void *a1, uint32_t a2);
 void sub_143ae5bf0(uint32_t a1);
 
 #ifdef __cplusplus

@@ -4,9 +4,9 @@
 #include "unsorted/140001000.h"
 #include "unsorted/144dc06e0.h"
 
-uint128_t sub_142e48810(struct s_142e48810_0 *a1, void *a2, void *a3, void *a4)
+void sub_142e48810(struct s_142e48810_0 *a1, void *a2, void *a3, void *a4)
 {
-    uint128_t v1, v2, v3, v4, v6;
+    uint128_t v1, v2, v3, v4;
     uint64_t v5;
     uint8_t local_68[32];
     uint8_t local_48[32];
@@ -23,7 +23,6 @@ uint128_t sub_142e48810(struct s_142e48810_0 *a1, void *a2, void *a3, void *a4)
         v5 = (uint64_t)local_68;
     }
     *(uint128_t *)a3 = v4;
-    v6 = *(uint128_t *)v5;
-    *(uint128_t *)a4 = v6;
-    return v6;
+    *(uint128_t *)a4 = *(uint128_t *)v5;
+    return;
 }

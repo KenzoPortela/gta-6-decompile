@@ -17,9 +17,5 @@ int8_t sub_1456d6d20(struct s_1456d6d20_0 *a1)
 
 int8_t sub_1456d6d40(struct s_1456d6d40_0 *a1)
 {
-    uint32_t v1;
-
-    v1 = a1->f0x4c0_32;
-    a1->f0x4c0_32 = 0;
-    return v1 != 0;
+    return atomic_xchg32((uint64_t)&a1->f0x4c0_32, 0) != 0;
 }

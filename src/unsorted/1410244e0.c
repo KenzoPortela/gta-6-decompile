@@ -34,7 +34,7 @@ int32_t sub_1410244e0(struct s_1410244e0_0 *a1, struct s_1410244e0_1 *a2)
                 std__Xbad_function_call(v11, v10, v6, v9);
                 __trap("bp");
             }
-            v4 = v4 + (uint8_t)VCALL(v11, 2)(v11, v10 + v7 * v6->f0x8_32, v6, v9);
+            v4 = v4 + ((uint8_t (*)(FD_ANYARGS))VCALL(v11, 2))(v11, v10 + v7 * v6->f0x8_32, v6, v9);
         continue_b9:
             v2 = v2 + 1;
             if ((uint64_t)v1 == v2) {

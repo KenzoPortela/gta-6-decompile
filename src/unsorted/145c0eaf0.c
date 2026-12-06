@@ -12,7 +12,7 @@
 #include "unsorted/14415cf70.h"
 #include "unsorted/144d9a260.h"
 
-int32_t sub_145c0eaf0(void)
+void sub_145c0eaf0(void)
 {
     *(uint64_u *)&g_149aa5420 = 0x3f80000000000000;
     *(uint64_u *)((void *)&g_149aa5420 + 8) = 0x3ca3d70a3dcccccd;
@@ -20,7 +20,7 @@ int32_t sub_145c0eaf0(void)
     *(uint16_u *)&g_149aa5438 = 257;
     *(uint32_u *)&g_149aa543c = 0;
     *(uint32_u *)&g_149aa543f = 0;
-    return 0;
+    return;
 }
 
 void sub_145c0eb30(void)
@@ -234,7 +234,7 @@ void sub_145c0ef10(void)
     v2 = *(ptr_u *)&g_14ab47f38;
     if (v2 != NULL) {
         sub_14415d3a0(v2);
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 24);
         *(uint64_u *)&g_14ab47f38 = 0;
     }
     return;

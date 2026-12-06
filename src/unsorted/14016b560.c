@@ -14,8 +14,7 @@ void sub_14016b560(int32_t a1)
     }
     v1 = (uint32_t)a1;
     v2 = (v1 << 2) + (uint64_t)g_149af3e10;
-    v3 = *(uint32_u *)v2;
-    *(uint32_u *)v2 = v3 - 1;
+    v3 = atomic_add32(v2, 0xffffffff);
     if (v3 != 1) {
         return;
     }
@@ -36,9 +35,8 @@ void sub_14016b560(int32_t a1)
                 v7 = v9;
             } else {
                 v10 = v7 + 1;
-                v11 = *(uint32_u *)&g_149af3f18;
+                v11 = atomic_cas32((uint64_t)&g_149af3f18, (uint32_t)v7, v10);
                 v12 = (uint32_t)v7 == v11;
-                *(uint32_u *)&g_149af3f18 = v12 ? v10 : v11;
                 v13 = v12 ? v7 : (uint64_t)v11;
                 if ((uint32_t)v7 == v11) {
                     v14 = (uint32_t)v13 & v6;

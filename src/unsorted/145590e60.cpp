@@ -16,9 +16,9 @@ void sub_145590e60(uint32_t a1, void *a2)
     }
     v1 = 0;
     do {
-        v2 = ((struct class_1462e6510 *)(*(ptr_u *)(((char *)(a2)) + (v1 << 3))));
+        v2 = *(ptr_u *)(a2 + (v1 << 3));
         if ((v2->f0xe9_8 & 2) == 0) {
-            sub_140193010(v2, ((struct s_140193010_1 *)(((struct class_1462f7170 *)((struct class_1462f7170 *)v2))->vf95())));
+            sub_140193010(v2, ((struct class_1462f7170 *)((struct class_1462f7170 *)v2))->vf95());
         }
         v1 = v1 + 1;
     } while (a1 != v1);

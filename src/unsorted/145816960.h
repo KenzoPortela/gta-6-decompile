@@ -30,9 +30,9 @@ struct s_140003fc0_0;
 
 extern const uint8_t g_1466a2760[];
 
-void sub_145816960(void *a1);
-void sub_1458169e0(struct s_1416a3ec0_0 *a1, uint32_t a2, uint32_t a3);
-void sub_1458169f0(struct s_1416a3ec0_0 *a1, uint32_t a2, uint32_t a3);
+int32_t sub_145816960(void *a1);
+int32_t sub_1458169e0(struct s_1416a3ec0_0 *a1, uint32_t a2, uint32_t a3);
+int32_t sub_1458169f0(struct s_1416a3ec0_0 *a1, uint32_t a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

@@ -38,7 +38,7 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 
 void sub_140bb4aa0(struct s_140bb4aa0_0 *a1);
-uint128_t sub_140bb4d00(struct s_144e25680_0 *a1, uint32_t a2, struct s_140bb4d00_2 *a3, void *a4, uint64_t a5);
+void sub_140bb4d00(struct s_144e25680_0 *a1, uint32_t a2, struct s_140bb4d00_2 *a3, void *a4, uint64_t a5);
 void *sub_140bb4dc0(struct s_140bb4dc0_0 *a1);
 void sub_140bb4f10(struct s_140bb4f10_0 *a1);
 

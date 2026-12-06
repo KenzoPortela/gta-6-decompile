@@ -20,16 +20,17 @@
 void sub_140154070(struct s_140154070_0 *a1, struct s_140154070_1 *a2)
 {
     uint32_t v1;
-    void *v2, *v3;
+    void *v2;
+    uint64_t v3;
 
     v1 = a1->f0x9c_32;
     if (v1 != 0) {
         v2 = (void *)a1->f0xa0_64;
-        v3 = v2;
+        v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         do {
-            ((fn_t)*(uint64_u *)(((char *)(v3)) + 8))(*(uint64_u *)v3);
-            v3 = ((char *)(v3)) + 16;
-        } while ((uint64_t)v3 != ((uint64_t)v1 << 4) + (uint64_t)v2);
+            ((fn_t)*(uint64_u *)(((char *)(v2)) + 8))(*(uint64_u *)v2);
+            v2 = ((char *)(v2)) + 16;
+        } while ((uint64_t)v2 != v3);
     }
     ((struct class_146528800 *)((struct class_146528800 *)a2))->vf2();
     a2->f0x8_64 = 0;
@@ -41,8 +42,8 @@ void sub_1401540c0(struct s_1401540c0_0 *a1, uint64_t a2)
     struct s_1401540c0_33 *v1;
     struct s_1401540c0_34 *v2;
     struct s_1401540c0_35 *v3;
-    uint32_t v4;
-    uint64_t v5, v7, v8, v9;
+    uint32_t v4, v9, v11;
+    uint64_t v5, v7, v8, v10;
     uint8_t v6;
 
     if ((int32_t)a1->f0x4_32 < 74) {
@@ -72,10 +73,10 @@ void sub_1401540c0(struct s_1401540c0_0 *a1, uint64_t a2)
     v6 = (uint8_t)v4 & 0x1f;
     v7 = (v4 >> 3) & 0x1ffc;
     v8 = v2->f0x10_64 + v7;
-    *(uint32_u *)v8 = *(uint32_u *)v8 | shl32(1, v6);
+    v9 = atomic_or32(v8, shl32(1, v6));
     sub_144e98dd0(((struct s_14179e3c0_0 *)(v2)), v4, 2);
-    v9 = v2->f0x10_64 + v7;
-    *(uint32_u *)v9 = *(uint32_u *)v9 & rol32(0xfffffffe, v6);
+    v10 = v2->f0x10_64 + v7;
+    v11 = atomic_and32(v10, rol32(0xfffffffe, v6));
     return;
 }
 

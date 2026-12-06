@@ -6,15 +6,15 @@
 #include "unsorted/140ddecd0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_14214a1d0(void)
+struct class_14671dde8 *sub_14214a1d0(void)
 {
     struct class_14671dde8 *v1;
 
-    v1 = (struct class_14671dde8 *)sub_144d9c160(112);
+    v1 = (struct class_14671dde8 *)sub_144d9c160(112, 16);
     if (v1 != NULL) {
         ((struct class_14671b038 *)((struct class_14671b038 *)v1))->ctor();
-        v1->vt = ((struct class_14671dde8_vtbl *)((void *)&g_14671dde8));
-        *(uint128_u *)(((char *)((void *)v1)) + 96) = 0;
+        v1->vt = (void *)&g_14671dde8;
+        *(uint128_u *)((void *)v1 + 96) = 0;
     }
-    return;
+    return v1;
 }

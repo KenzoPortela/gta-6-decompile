@@ -4,10 +4,10 @@
 #include "unsorted/140004b40.h"
 #include "unsorted/140006170.h"
 #include "unsorted/14003bf10.h"
+#include "unsorted/140250010.h"
 #include "unsorted/1402e3f20.h"
 #include "unsorted/140311360.h"
 #include "unsorted/140341f90.h"
-#include "unsorted/14037ffb0.h"
 #include "unsorted/140629aa0.h"
 #include "unsorted/140976720.h"
 #include "unsorted/1431b8250.h"
@@ -19,12 +19,12 @@
 int32_t sub_1409765d0(struct s_1409765d0_0 *a1)
 {
     struct s_1409765d0_32 *v1;
-    uint32_t v2, v5, v6, v7, v9, v11, v12;
+    uint32_t v2, v5, v6, v7, v9, v12, v13;
     struct s_1409765d0_33 *v3;
     struct s_1409765d0_34 *v4;
-    void *v8, *v10;
-    struct s_1409765d0_35 *v13;
-    uint64_t v14, v15;
+    void *v8, *v10, *v11;
+    struct s_1409765d0_35 *v14;
+    uint64_t v15, v16;
     uint32_t local_24;
 
     v1 = (struct s_1409765d0_32 *)a1->f0x8_64;
@@ -49,27 +49,28 @@ int32_t sub_1409765d0(struct s_1409765d0_0 *a1)
             v10 = v8 + (uint64_t)v9 * 12;
             if (*(uint32_u *)v10 != v5) goto continue_140976672;
             if ((~*(uint32_u *)(v10 + 4) & 0x3fffff) == 0) break;
-            sub_1402e3f60((void *)a1 + 88, v2, 1, (uint32_t)sub_140341f90(v3->f0x78_32, 1));
+            v11 = (void *)a1 + 88;
+            sub_1402e3f60(v11, v2, 1, (uint32_t)sub_140341f90(v3->f0x78_32, 1));
             v7 = 1;
             return v7;
         continue_140976672:
-            v11 = *(uint32_u *)(v10 + 8);
-            v9 = v11;
+            v12 = *(uint32_u *)(v10 + 8);
+            v9 = v12;
         } while (v9 != -1);
         v7 = 0;
-        v12 = v7;
+        v13 = v7;
     } else {
         sub_140004b40(&g_1492d7b08);
-        v13 = (struct s_1409765d0_35 *)sub_143c40820();
-        if (v13 != NULL) {
-            sub_1431b8250(v13);
+        v14 = (struct s_1409765d0_35 *)sub_143c40820();
+        if (v14 != NULL) {
+            sub_1431b8250(v14);
         }
-        a1->f0x50_64 = (uint64_t)v13;
-        v14 = sub_140341f90(v3->f0x78_32, 1);
-        sub_143c40530(v13, v2, (uint32_t)v14);
-        v15 = sub_140006170(*(uint32_u *)a1->f0x50_64);
+        a1->f0x50_64 = (uint64_t)v14;
+        v15 = sub_140341f90(v3->f0x78_32, 1);
+        sub_143c40530(v14, v2, (uint32_t)v15);
+        v16 = sub_140006170(*(uint32_u *)a1->f0x50_64);
         sub_144d9dab0(&g_1492d7b08);
-        v12 = v15;
+        v13 = v16;
     }
-    return v12;
+    return v13;
 }

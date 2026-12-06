@@ -24,7 +24,6 @@ struct s_141391b60_33 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141391b60_33) == 16, "");
 #define s_1413919e0_16 class_146215cb0
-#define s_1413919e0_33 class_146215cb0
 
 struct class_146215cb0;
 #define s_1413919e0_16 class_146215cb0
@@ -34,7 +33,7 @@ struct s_1400016d0_33;
 
 extern const uint8_t g_146215cb0[];
 
-void sub_141391a90(void *a1);
+uint64_t sub_141391a90(void *a1);
 int8_t sub_141391c50(uint32_t a1);
 int8_t sub_141391c90(struct s_141391c90_0 *a1);
 

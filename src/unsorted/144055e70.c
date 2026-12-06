@@ -5,6 +5,8 @@
 
 void sub_144055e70(uint64_t a1, struct s_144055e70_1 *a2)
 {
+    void *v1;
+
     if (a2 == NULL) {
         return;
     }
@@ -17,5 +19,6 @@ void sub_144055e70(uint64_t a1, struct s_144055e70_1 *a2)
     a2->f0x58_64 = 0;
     a2->f0x60_16 = 1;
     a2->f0x68_32 = 0x3fffff;
-    sub_141bbd920((void *)a2 + 112); return;
+    v1 = (void *)a2 + 112;
+    sub_141bbd920(v1); return;
 }

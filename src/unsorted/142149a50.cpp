@@ -7,7 +7,7 @@
 #include "unsorted/145227760.h"
 #include "unsorted/14544ed30.h"
 
-void class_14670ca10::vf44()
+uint64_t class_14670ca10::vf44()
 {
     uint64_t v1;
     struct s_142149a50_32 *v2;
@@ -15,13 +15,13 @@ void class_14670ca10::vf44()
 
     v1 = sub_14544ed30(8, 2);
     this->f0x80_32 = this->f0x80_32 | (uint32_t)v1;
-    sub_140a21bd0(((char *)((void *)this)) + 152);
-    sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_18);
+    sub_140a21bd0((void *)this + 152);
+    sub_145227d00((void *)this + 80, &local_18);
     v2 = (struct s_142149a50_32 *)local_18;
     if (v2 != NULL) {
-        if ((uint8_t)VCALL(v2, 17)(v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 17))(v2)   != 0) {
             v2->f0x39f_8 = 1;
         }
     }
-    sub_140c92be0(((struct class_146707380 *)(this)), 1); return;
+    return sub_140c92be0(this, 1);
 }

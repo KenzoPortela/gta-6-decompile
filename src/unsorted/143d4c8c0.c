@@ -6,7 +6,7 @@
 void sub_143d4c8c0(struct s_143d4c8c0_0 *a1, struct s_143d4c8c0_1 *a2)
 {
     uint32_t v1;
-    uint64_t v2;
+    uint64_t v2, v3;
 
     if (a1 == NULL) {
         return;
@@ -20,11 +20,12 @@ void sub_143d4c8c0(struct s_143d4c8c0_0 *a1, struct s_143d4c8c0_1 *a2)
     if (v1 >= 25) {
         a1->f0x0_32 = v1;
     }
-    v2 = 0;
+    v2 = (uint64_t)v1 << 2;
+    v3 = 0;
     do {
-        *(uint32_u *)((void *)a1 + v2 + 8) = *(uint32_u *)((void *)a2 + v2 + 8);
-        v2 = v2 + 4;
-    } while ((uint64_t)v1 << 2 != v2);
+        *(uint32_u *)((void *)a1 + v3 + 8) = *(uint32_u *)((void *)a2 + v3 + 8);
+        v3 = v3 + 4;
+    } while (v2 != v3);
     a1->f0x4_32 = v1;
     a1->f0x68_32 = a2->f0x68_32;
     return;

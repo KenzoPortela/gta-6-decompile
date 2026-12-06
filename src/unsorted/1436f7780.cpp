@@ -14,7 +14,7 @@ void class_1464c2eb0::vf63(struct s_1400016d0_33 *a2)
     struct s_1436f7780_32 *v1;
     struct s_143aff6a0_0 *v2;
 
-    if ((uint8_t)this->vt->vf23(this)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf23)(this)   == 0) {
         v1 = (struct s_1436f7780_32 *)sub_1436f7eb0(this->f0x58_32);
         if (v1 != NULL) {
             v2 = (struct s_143aff6a0_0 *)sub_140adfb80(v1->f0x9c_32);

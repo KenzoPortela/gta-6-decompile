@@ -18,7 +18,7 @@ void sub_14150bae0(struct s_14150bae0_0 *a1)
     if (v1 == NULL) {
         return;
     }
-    sub_142a96170(((struct s_14056f5c0_33 *)(v1->f0x20_64)), v1->f0x2a_16);
+    sub_142a96170(v1->f0x20_64, v1->f0x2a_16);
     if (v1->f0x1a_16 != 0) {
         v2 = v1->f0x10_64;
         if (v2 != 0) {
@@ -27,9 +27,9 @@ void sub_14150bae0(struct s_14150bae0_0 *a1)
     }
     v3 = v1->f0xa_16;
     if (v3 != 0) {
-        sub_142a95d60(((struct s_142a95d60_0 *)(v1->f0x0_64)), v3);
+        sub_142a95d60(v1->f0x0_64, v3);
     }
-    sub_144d9c130(((uint64_t)(v1)));
+    sub_144d9c130(v1, 88);
     a1->f0x60_64 = 0;
     return;
 }

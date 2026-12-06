@@ -4,9 +4,10 @@
 #include "unsorted/14322d7f0.h"
 #include "unsorted/144ea4d00.h"
 
-void class_1465b18f0::vf17()
+uint64_t class_1465b18f0::vf17()
 {
     void *v1, *v2;
+    uint64_t v3;
     uint32_t local_18;
     uint32_t local_14;
 
@@ -17,11 +18,11 @@ void class_1465b18f0::vf17()
             v2 = (void *)this->f0x38_64;
             VCALL(v2, 2)(v2, &local_18);
             if (local_18 != 0x49beaa0a) {
-                return;
+                return 0;
             }
         }
-        sub_144ea4d00();
-        return;
+        v3 = *(uint64_u *)(sub_144ea4d00() + 232);
+        return v3;
     }
-    return;
+    return 0;
 }

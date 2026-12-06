@@ -5,7 +5,7 @@
 #include "unsorted/14237fda0.h"
 #include "unsorted/144f97130.h"
 
-void sub_1459e0550(uint64_t a1, uint64_t a2)
+struct class_1461cd350 *sub_1459e0550(uint64_t a1, uint64_t a2)
 {
     struct class_1461cd350 *v1;
 
@@ -13,12 +13,12 @@ void sub_1459e0550(uint64_t a1, uint64_t a2)
     if (v1 != NULL) {
         ((struct class_1461cd350 *)(v1))->ctor(a2);
     }
-    return;
+    return v1;
 }
 
 struct class_1461cd350 *class_1461cd350::ctor(uint64_t a2)
 {
-    this->vt = ((struct class_1461cd350_vtbl *)((void *)&g_1461cd350));
+    this->vt = (void *)&g_1461cd350;
     this->f0x18_64 = a2;
     this->f0x10_64 = 0;
     this->f0x8_32 = 0;
@@ -43,7 +43,7 @@ uint64_t sub_1459e05c0(struct s_1459e05c0_0 *a1)
     v4 = (void *)v1->f0x0_64;
     v3 = 0;
     do {
-        v5 = *(uint64_u *)(((char *)(v4)) + (v3 << 3));
+        v5 = *(uint64_u *)(v4 + (v3 << 3));
         a1->f0x10_64 = v5;
         if (v5 != 0) {
             a1->f0x8_32 = v3;

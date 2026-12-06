@@ -13,6 +13,7 @@ extern "C" {
 #define s_141a884b0_37 s_14041bc50_35
 #define s_141a884b0_38 s_14005b270_35
 #define s_141a884b0_39 s_14005c700_42
+#define s_144ecf9b0_16 s_140f1af60_33
 
 struct s_141a88390_33 {
     uint8_t _pad_0x0[784];
@@ -91,8 +92,9 @@ struct class_1466db020;
 struct s_141a88a50_0;
 struct s_14047f840_33;
 struct s_141a88aa0_3;
+struct s_140f1af60_33;
 
-void sub_141a884b0(struct class_1466db020 *a1);
+uint64_t sub_141a884b0(struct class_1466db020 *a1);
 struct s_141a88a50_0 *sub_141a88a50(struct s_141a88a50_0 *a1);
 void sub_141a88aa0(struct s_141a88aa0_0 *a1, void *a2, int32_t a3, struct s_141a88aa0_3 *a4);
 

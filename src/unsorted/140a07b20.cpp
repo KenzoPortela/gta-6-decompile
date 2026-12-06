@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/140a07b20.h"
 #include "unsorted/140007b80.h"
+#include "unsorted/14001cc30.h"
 #include "unsorted/140040870.h"
 #include "unsorted/140066af0.h"
 #include "unsorted/140a07ae0.h"
@@ -14,11 +15,11 @@ void class_1466399a0::vf2(struct s_140007b80_0 *a2)
 {
     uint64_t v1, v5, v7, v8, v9, v14, v16, v17, v18, v21, v22;
     void *v2, *v4, *v6, *v20;
-    struct class_146639710 *v3;
+    struct s_140a07b20_32 *v3;
     uint8_t v10, v11;
     double v12;
     uint32_t v13, v15;
-    struct s_140a07b20_32 *v19;
+    struct s_140a07b20_33 *v19;
     uint8_t local_d8[16];
     uint8_t local_c0[24];
     uint8_t local_a8[16];
@@ -68,10 +69,10 @@ void class_1466399a0::vf2(struct s_140007b80_0 *a2)
                     if (v10 != 115) goto L_b33;
                     v11 = *(uint8_t *)(((char *)(v6)) + 1);
                     if (v11 == 119) {
-                        v3 = (struct class_146639710 *)sub_142100420(((struct s_142100420_0 *)(this->f0x8_64 + 480)));
+                        v3 = (struct s_140a07b20_32 *)sub_142100420(((struct s_142100420_0 *)(this->f0x8_64 + 480)));
                         if (v3 != NULL) {
                             v12 = this->f0x38_f64;
-                            ((struct class_146639710 *)(v3))->ctor(this->f0x8_64, f64_to_i32_trunc(as_f64((uint64_t)v_select64x2((uint128_t)(uint64_t)-(int32_t)(0.0 < v12), u128(0x3fe0000000000000, 0x3fe0000000000000), u128(0xbfe0000000000000, 0xbfe0000000000000))) + v12));
+                            ((struct class_146639710 *)((struct class_146639710 *)v3))->ctor(this->f0x8_64, f64_to_i32_trunc(as_f64((uint64_t)v_select64x2((uint128_t)(uint64_t)-(int32_t)(0.0 < v12), u128(0x3fe0000000000000, 0x3fe0000000000000), u128(0xbfe0000000000000, 0xbfe0000000000000))) + v12));
                         }
                         *(uint64_u *)local_d8 = *(uint64_u *)local_d8 + *(uint64_u *)&local_d8[8];
                         *(uint64_u *)&local_d8[8] = 0;
@@ -140,7 +141,7 @@ void class_1466399a0::vf2(struct s_140007b80_0 *a2)
             goto continue_b41;
         }
     L_b33:
-        v19 = (struct s_140a07b20_32 *)this->f0x8_64;
+        v19 = (struct s_140a07b20_33 *)this->f0x8_64;
         v20 = (void *)v19->f0x20_64;
         if (v20 == NULL) {
             v1 = v5;
@@ -148,7 +149,7 @@ void class_1466399a0::vf2(struct s_140007b80_0 *a2)
             *(ptr_u *)local_c0 = v19;
             *(ptr_u *)&local_c0[8] = local_d8;
             *(ptr_u *)&local_c0[16] = local_58;
-            v3 = (struct class_146639710 *)VCALL(v20, 1)(v20, local_c0, local_58, 58);
+            v3 = (struct s_140a07b20_32 *)VCALL(v20, 1)(v20, local_c0, local_58, 58);
             v1 = *(uint64_u *)&local_d8[8];
         }
     continue_b41:
@@ -161,7 +162,7 @@ break_b7:
         *(uint64_u *)local_c0 = v22 + a2->f0x0_64;
         *(uint64_u *)&local_c0[8] = v21 - v22;
         if (v21 > v8) {
-            v3->vt->vf2(v3, local_c0);
+            VCALL(v3, 2)(v3, local_c0);
         }
         sub_1445d7940(((struct s_143b99e10_0 *)(this->f0x8_64)), this, v3);
     }

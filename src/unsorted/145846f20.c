@@ -93,7 +93,7 @@ void sub_145846f20(void)
     v10 = *(uint64_u *)(v9 + ((uint64_t)((*(uint32_u *)(v8 + ((uint64_t)*(uint8_t *)&g_147457bfa << 2)) >> 15) & 0x1ff) << 3) + 8);
     v11 = *(uint64_u *)(v9 + ((uint64_t)((*(uint32_u *)(v8 + ((uint64_t)*(uint8_t *)&g_147457bfc << 2)) >> 15) & 0x1ff) << 3));
     *(uint128_t *)local_98 = 0;
-    sub_14586fd90(local_98, 2);
+    sub_14586fd90(local_98, 2, 2319);
     v12 = *(ptr_u *)&local_98[8];
     v12->f0x0_64 = v10;
     v12->f0x8_64 = v6;

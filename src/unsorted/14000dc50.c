@@ -1,9 +1,8 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14000dc50.h"
-#include "unsorted/14000ae60.h"
 
-void sub_14000dc50(struct class_1463cd510 *a1, float a2)
+void sub_14000dc50(struct s_14000dc50_0 *a1, float a2)
 {
     uint64_t v1;
     uint8_t v2, v6;

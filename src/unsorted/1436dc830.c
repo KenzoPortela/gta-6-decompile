@@ -18,7 +18,7 @@ void sub_1436dc830(void *a1, struct s_1436dc830_1 *a2)
     v2 = (struct s_1436dc830_33 *)v1->f0x88_64;
     if (v2 != NULL) {
         if (v2->f0x1c_32 != 0) {
-            if ((uint8_t)VCALL(a2, 91)(a2)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 91))(a2)   != 0) {
                 sub_1436c2d00(*(uint64_u *)a1, v2->f0x1c_32, v2->f0x18_32); return;
             }
         }

@@ -14,8 +14,8 @@ struct s_14185a870_0;
 
 extern uint64_t g_149a62470;
 
-void sub_14185a860(struct s_14185a870_0 *a1);
-void sub_14185a870(struct s_14185a870_0 *a1);
+uint64_t sub_14185a860(struct s_14185a870_0 *a1);
+uint64_t sub_14185a870(struct s_14185a870_0 *a1);
 
 #ifdef __cplusplus
 }

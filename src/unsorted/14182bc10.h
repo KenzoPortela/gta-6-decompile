@@ -68,8 +68,8 @@ uint64_t sub_14182bc10(struct class_146697c50 *a1, uint32_t a2);
 void sub_14182bfa0(struct s_14036ec00_0 *a1, uint32_t a2);
 void sub_14182bfe0(struct class_146697c50 *a1, struct class_146699460 *a2);
 void sub_14182c150(struct class_146697c50 *a1);
-float sub_14182c210(struct class_146697c50 *a1, struct class_146699460 *a2);
-float sub_14182c3c0(struct class_146697c50 *a1, struct class_146699460 *a2);
+void sub_14182c210(struct class_146697c50 *a1, struct class_146699460 *a2);
+void sub_14182c3c0(struct class_146697c50 *a1, struct class_146699460 *a2);
 void sub_14182c820(struct class_146699460 *a1);
 void sub_14182c8e0(struct class_146697c50 *a1, void *a2, struct class_146699460 *a3, uint32_t a4);
 

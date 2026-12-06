@@ -13,11 +13,11 @@ struct class_1465007b0 *class_1465007b0::deleting_dtor(uint32_t a2)
 
     v1 = this->f0x3c2_16;
     if (v1 != 0) {
-        sub_143749e60(((void *)(this->f0x3b8_64)), v1);
+        sub_143749e60(this->f0x3b8_64, v1);
     }
     ((struct class_1465004b0 *)((struct class_1465004b0 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 240);
     }
     return this;
 }

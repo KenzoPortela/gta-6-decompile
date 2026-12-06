@@ -16,12 +16,13 @@ int8_t sub_14038d1f0(struct s_14038d1f0_0 *a1)
     struct s_14038d1f0_32 *v1;
     float v2;
     struct s_14038d1f0_33 *v3;
-    uint32_t v4, v5, v9, v13;
-    uint64_t v6, v12;
+    uint32_t v4, v5, v9, v14;
+    uint64_t v6, v13;
     struct s_14038d1f0_34 *v7;
     uint16_t v8;
-    uint8_t v10, v14;
-    void *v11;
+    bool v10;
+    uint8_t v11, v15;
+    void *v12;
     uint128_t local_148;
     uint8_t local_138[12];
     uint8_t local_128[24];
@@ -48,12 +49,13 @@ int8_t sub_14038d1f0(struct s_14038d1f0_0 *a1)
             if (v7 != NULL) {
                 v8 = v7->f0x8_16;
                 v9 = v5 >> 16;
-                v10 = v7->f0x48_16 != 0;
-                if (v9 < v8 && ((v8 != 0) | v10) != 0) {
-                    v11 = (void *)v7->f0x0_64;
-                    if (v11 != NULL) {
-                        v12 = (uint64_t)v9 * 52;
-                        if ((*(uint8_t *)(v11 + v12 + 12) & 0x20) != 0) {
+                v10 = v8 != 0;
+                v11 = v7->f0x48_16 != 0;
+                if (v9 < v8 && (v10 | v11) != 0) {
+                    v12 = (void *)v7->f0x0_64;
+                    if (v12 != NULL) {
+                        v13 = (uint64_t)v9 * 52;
+                        if ((*(uint8_t *)(v12 + v13 + 12) & 0x20) != 0) {
                             a1->f0x24_32 = 0;
                             a1->f0x40_8 = 1;
                             return 1 & 1;
@@ -71,17 +73,17 @@ int8_t sub_14038d1f0(struct s_14038d1f0_0 *a1)
     *(ptr_u *)&local_108[192] = a1;
     sub_14038d0d0(local_108, v1, 0);
     *(uint8_t *)local_108 = 0;
-    v13 = a1->f0xc_32;
-    *(uint32_u *)&local_108[176] = v13;
+    v14 = a1->f0xc_32;
+    *(uint32_u *)&local_108[176] = v14;
     sub_14014cfb0(local_138);
     local_148 = *(uint128_t *)(a1->f0x0_64 + 112);
     sub_144dc3790(&local_148, local_128);
-    *(uint32_u *)&local_138[8] = v13;
+    *(uint32_u *)&local_138[8] = v14;
     *(ptr_u *)local_138 = (void *)sub_142036b20;
     *(ptr_u *)&local_128[16] = local_108;
     sub_14038d060(local_138);
     a1->f0x24_32 = *(uint32_u *)&local_108[176];
-    v14 = *(uint8_t *)&local_108[169] | *(uint8_t *)&local_108[170];
-    a1->f0x40_8 = v14 & 1;
-    return v14 & 1;
+    v15 = *(uint8_t *)&local_108[169] | *(uint8_t *)&local_108[170];
+    a1->f0x40_8 = v15 & 1;
+    return v15 & 1;
 }

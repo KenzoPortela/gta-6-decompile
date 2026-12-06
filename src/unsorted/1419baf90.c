@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1419baf90.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140007b80.h"
 #include "unsorted/14000aa70.h"
 #include "unsorted/14016d020.h"
@@ -12,7 +12,7 @@
 #include "unsorted/144e3bfa0.h"
 #include "unsorted/144e8b4f0.h"
 
-uint128_t sub_1419baf90(struct s_1419baf90_0 *a1)
+void sub_1419baf90(struct s_1419baf90_0 *a1)
 {
     uint64_t v1, v2, v6;
     struct s_141363ea0_0 *v3;
@@ -26,7 +26,7 @@ uint128_t sub_1419baf90(struct s_1419baf90_0 *a1)
     *(uint64_u *)&local_28[8] = v2;
     if (v1 == 0) {
         *(uint128_u *)a1 = 0;
-        return 0;
+        return;
     }
     v3 = (struct s_141363ea0_0 *)sub_14133bbd0(local_28);
     if (v3 != NULL) {
@@ -40,7 +40,7 @@ uint128_t sub_1419baf90(struct s_1419baf90_0 *a1)
         }
     }
     *(uint128_u *)a1 = 0;
-    return 0;
+    return;
 }
 
 void sub_1419bb030(struct s_141363ea0_0 *a1)

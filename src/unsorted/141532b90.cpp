@@ -38,11 +38,11 @@ int32_t class_1466854c0::vf2(struct s_14023f840_35 *a2, uint64_t a3)
         if ((uint32_t)v1 != 0) {
             return v2;
         }
-        v3 = ((uint64_t)(sub_1450fb340(this->f0x110_32)));
+        v3 = sub_1450fb340(this->f0x110_32);
         if (v3 == 0) {
             return v2;
         }
-        if ((uint32_t)VCALL(a2, 6)(a2)   != 3) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(a2, 6))(a2)   != 3) {
             return v2;
         }
         v4 = (struct s_141532b90_36 *)sub_1404e2c40(a2->f0x110_32);
@@ -83,8 +83,8 @@ int32_t class_1466854c0::vf2(struct s_14023f840_35 *a2, uint64_t a3)
         if (v11 == NULL) {
             return v2;
         }
-        sub_1454f86a0(((struct s_140005030_32 *)(&local_28)), v5->f0x60_32, 0);
-        if ((uint8_t)sub_140e23a00(v11, local_28) == 0) {
+        sub_1454f86a0(&local_28, v5->f0x60_32, 0);
+        if ((uint8_t)sub_140e23a00(v11, local_28, 0)   == 0) {
             return v2;
         }
     }

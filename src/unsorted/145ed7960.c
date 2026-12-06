@@ -30,8 +30,8 @@ void sub_145ed7960(struct s_145ed7960_0 *a1)
             a1->f0x4_32 = v5;
             v3 = v5;
         }
-        if (v3 == 0) break;
         v2 = (void *)v2 + 80;
+        if (v3 == 0) break;
     }
     return;
 }

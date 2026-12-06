@@ -20,7 +20,7 @@ struct s_144432120_0;
 
 extern const uint8_t g_146622b80[];
 
-void sub_144432120(struct s_144432120_0 *a1, uint64_t a2, void *a3);
+uint64_t sub_144432120(struct s_144432120_0 *a1, uint64_t a2, void *a3);
 
 #ifdef __cplusplus
 }

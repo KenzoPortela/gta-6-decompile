@@ -75,7 +75,9 @@ int32_t sub_142e35160(struct s_142e35160_0 *a1)
                 v24 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v22 >> 17) & 0x1f) << 3));
                 if (v24 == NULL) goto continue_142e353ed;
                 v25 = *(uint32_u *)(v24->f0x28_64 + (v23 << 2));
-                if (((v25 >> 17) & 0x3ff) != v22 >> 22 || (v26 = v24->f0x30_32, (v25 & v26) != v26)) goto continue_142e353ed;
+                if (((v25 >> 17) & 0x3ff) != v22 >> 22) goto continue_142e353ed;
+                v26 = v24->f0x30_32;
+                if ((v25 & v26) != v26) goto continue_142e353ed;
                 v27 = (void *)v24->f0x0_64;
                 if (v27 != NULL) break;
             continue_142e353ed:

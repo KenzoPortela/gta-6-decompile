@@ -23,12 +23,12 @@ int32_t sub_141437170(void)
         return 0;
     }
     v1 = (void *)sub_144e76200();
-    if ((uint8_t)VCALL(v1, 16)(v1, 1, 0)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 16))(v1, 1, 0)   != 0) {
         return 0;
     }
     v2 = (void *)sub_144f4a070(1);
     if (v2 != NULL) {
-        if ((uint8_t)VCALL(v2, 1)(v2, 0x38e933fa)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2, 0x38e933fa)   != 0) {
             return 0;
         }
     }

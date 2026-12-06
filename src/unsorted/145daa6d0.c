@@ -4,6 +4,7 @@
 #include "unsorted/140004380.h"
 #include "unsorted/1401167b0.h"
 #include "unsorted/1401175d0.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/14079a840.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/141bf2cb0.h"
@@ -12,8 +13,9 @@
 
 int32_t sub_145daa6d0(void *a1)
 {
-    uint64_t v1, v3, v4, v5, v6, v8;
+    uint64_t v1, v4, v5, v6, v8;
     uint16_t v2;
+    struct s_140aeb590_16 *v3;
     uint32_t v7;
     uint8_t local_50[12];
     uint64_t local_40;
@@ -30,21 +32,21 @@ int32_t sub_145daa6d0(void *a1)
     *(ptr_u *)&local_38[24] = (void *)sub_140004380;
     sub_141bf2cb0(147, local_38, sub_140004380, sub_1401167b0);
     v2 = *(uint16_u *)&local_50[8];
-    v3 = sub_140aeb590(v2, 0, &g_14abc4288);
-    *(uint64_u *)a1 = v3;
+    v3 = (struct s_140aeb590_16 *)sub_140aeb590(v2, 0, &g_14abc4288);
+    *(ptr_u *)a1 = v3;
     v4 = *(uint64_u *)&g_14abce178;
-    if (v4 <= v3 && v4 + 0x1fffff >= v3) {
+    if (v4 <= (uint64_t)v3 && v4 + 0x1fffff >= (uint64_t)v3) {
         v5 = *(uint64_u *)&g_14abce1e8;
         v6 = (uint64_t)a1 - v5;
         if (((v6 > 0xffffff) | ((uint64_t)a1 < v5)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v6 >> 9)) = 1;
-            v3 = *(uint64_u *)a1;
+            v3 = *(ptr_u *)a1;
         }
     }
-    if (v2 == 0 || v3 == 0) {
+    if (v2 == 0 || v3 == NULL) {
         v7 = 0;
     } else {
-        memcpy(v3 + 40, *(uint64_u *)local_50, (uint64_t)v2 << 2);
+        memcpy((void *)v3 + 40, *(uint64_u *)local_50, (uint64_t)v2 << 2);
         v7 = v2;
     }
     if (*(uint16_u *)&local_50[10] != 0) {

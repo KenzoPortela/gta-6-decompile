@@ -718,7 +718,7 @@ extern uint64_t g_1491f90a0;
 extern uint64_t g_1491f9470;
 extern uint16_t g_14a9e88b0;
 
-void sub_1419f0ba0(uint8_t a1);
+uint64_t sub_1419f0ba0(uint8_t a1);
 void sub_1419f14b0(struct s_1419f14b0_0 *a1);
 void sub_1419f1510(void);
 int8_t sub_1419f1600(void *a1);

@@ -13,9 +13,9 @@ struct class_1465e9640 *class_1465e9640::vf1()
 
     v1 = (struct class_1465e9640 *)sub_144f97130(48);
     *(v256_u *)v1 = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)v1)) + 16) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)v1 + 16) = v256(0, 0, 0, 0);
     ((struct class_1465e7f00 *)((struct class_1465e7f00 *)v1))->ctor();
-    v1->vt = ((struct class_1465e9640_vtbl *)((void *)&g_1465e9640));
-    ((struct class_1465e7f00 *)(this))->sub_1458bf440(((struct class_1465e7f00 *)(v1)));
+    v1->vt = (void *)&g_1465e9640;
+    ((struct class_1465e7f00 *)(this))->sub_1458bf440(v1);
     return v1;
 }

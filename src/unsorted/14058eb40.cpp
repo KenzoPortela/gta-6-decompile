@@ -10,7 +10,7 @@ uint64_t class_1462b4ca0::vf22(void *a2)
     uint64_t v4;
     uint128_t local_28;
 
-    if (__builtin_expect(!!(this->f0x20_8 != 1), 1)) {
+    if (this->f0x20_8 != 1) {
         return 0;
     }
     v1 = *(uint128_t *)a2;

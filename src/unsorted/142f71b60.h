@@ -13,7 +13,7 @@ extern uint8_t g_147efeec8[];
 
 uint64_t sub_142f71b60(uint32_t a1, uint32_t a2, uint32_t a3);
 void sub_142f71c20(uint32_t a1);
-void sub_142f71c50(void);
+uint64_t sub_142f71c50(void);
 
 #ifdef __cplusplus
 }

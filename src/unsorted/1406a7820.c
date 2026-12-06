@@ -23,7 +23,7 @@ void sub_1406a7820(uint8_t a1, uint64_t a2)
     struct s_1406a7820_34 *v6;
 
     v1 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-    if (__builtin_expect(!!(a1 == 0), 0)) {
+    if (a1 == 0) {
         if (v1 == 0) {
             sub_1455db994();
             a2 = (uint32_t)a2;
@@ -42,7 +42,7 @@ void sub_1406a7820(uint8_t a1, uint64_t a2)
             sub_140a295b0(v3, a2);
         }
     } else {
-        if (__builtin_expect(!!(v1 == 0), 0)) {
+        if (v1 == 0) {
             sub_1455db994();
         }
         v4 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4248) + 24);
@@ -76,8 +76,7 @@ void sub_1406a79a0(void)
     if (v1 == 1) {
         if (*(uint32_u *)&g_149c3a8fc != 0) {
             *(uint32_u *)&g_149c3a900 = 0;
-            v2 = *(uint32_u *)&g_149c3a900;
-            *(uint32_u *)&g_149c3a900 = v2 + 1;
+            v2 = atomic_add32((uint64_t)&g_149c3a900, 1);
             if (v2 == 0) {
                 sub_144f23ad0(); return;
             }

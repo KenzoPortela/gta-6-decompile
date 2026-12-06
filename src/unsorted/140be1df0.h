@@ -25,6 +25,9 @@ struct class_14633e180 {
         struct __attribute__((packed)) { union { struct class_14633e180_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14633e180 };
         struct __attribute__((packed)) { uint8_t _at_class_1462e6510_base[1]; struct class_1462e6510 class_1462e6510_base; };
     };
+#ifdef __cplusplus
+struct class_14633e180 * ctor(uint32_t a2); struct class_14633e180 * ctor(uint32_t a2, uint64_t x1);
+#endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14633e180) == 172233, "");
 struct s_140be1df0_32 {

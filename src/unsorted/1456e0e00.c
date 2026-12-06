@@ -77,18 +77,20 @@ void sub_1456e0e70(uint32_t a1)
     return;
 }
 
-void sub_1456e0ef0(struct s_141b5cb70_0 *a1)
+uint64_t sub_1456e0ef0(struct s_141b5cb70_0 *a1)
 {
+    uint64_t v1;
     uint64_t local_10;
 
     sub_141b5cb70(a1, &local_10, 0x27abd5b9, 1, 0, 0x3f800000);
-    *(uint64_u *)&g_149e48498 = local_10;
-    return;
+    v1 = local_10;
+    *(uint64_u *)&g_149e48498 = v1;
+    return v1;
 }
 
 void sub_1456e0f30(struct s_1456e0f30_0 *a1, uint32_t a2)
 {
-    void *v1, *v6, *v8;
+    void *v1, *v6, *v8, *v11;
     uint128_t v2, v3;
     uint32_t v4, v7, v9, v10;
     uint64_t v5;
@@ -129,13 +131,14 @@ void sub_1456e0f30(struct s_1456e0f30_0 *a1, uint32_t a2)
     }
 L_b6:
     a1->f0x9928_32 = v5;
+    v11 = (void *)a1 + 0x992c;
     sub_1451d0a60(&local_14, v5, *(uint32_u *)&g_14ab42e94);
-    sub_144fefc40((void *)a1 + 0x992c, local_14, (__clobbered_r8 & 0xffffffffffff0000) | 38); return;
+    sub_144fefc40(v11, local_14, (__clobbered_r8 & 0xffffffffffff0000) | 38); return;
 }
 
-void sub_1456e1020(struct s_141b5cb70_0 *a1)
+uint64_t sub_1456e1020(struct s_141b5cb70_0 *a1)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
     uint64_t local_30;
     uint32_t local_24;
 
@@ -150,8 +153,9 @@ void sub_1456e1020(struct s_141b5cb70_0 *a1)
     local_24 = 0;
     *(uint64_u *)&g_149e48488 = v1;
     sub_141b5ccc0(a1, &local_30, 0x1196047a, 1, &local_24);
-    *(uint64_u *)&g_149e48490 = local_30;
-    return;
+    v2 = local_30;
+    *(uint64_u *)&g_149e48490 = v2;
+    return v2;
 }
 
 struct s_1456e1130_0 *sub_1456e1130(struct s_1456e1130_0 *a1)

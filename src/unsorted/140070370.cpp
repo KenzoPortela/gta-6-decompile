@@ -5,11 +5,11 @@
 
 int8_t class_146483000::vf1(uint32_t a2, uint32_t a3)
 {
-    uint32_t v1, v3, v5, v8;
-    uint8_t v2, v10;
+    uint32_t v1, v3, v6, v9;
+    uint8_t v2, v11;
     void *v4;
-    uint64_t v6, v7;
-    bool v9;
+    uint64_t v5, v7, v8;
+    bool v10;
 
     if (a3 == 1) {
         if (this->f0x10_32 < a2) {
@@ -28,20 +28,21 @@ int8_t class_146483000::vf1(uint32_t a2, uint32_t a3)
         return v2;
     }
     v4 = (void *)this->f0x20_64;
-    v5 = 0;
+    v5 = ((uint64_t)v3 << 3) - 8;
     v6 = 0;
+    v7 = 0;
     for (;;) {
-        v7 = sub_140070340(((struct class_14647b780 *)(*(uint64_u *)(((char *)(v4)) + v6))));
-        v8 = v5 + 1;
-        v9 = (uint32_t)v7 <= a2;
-        v10 = v9 | (v8 < v1);
-        v2 = v10;
-        if (v10 != 1) {
+        v8 = sub_140070340(((struct class_14647b780 *)(*(uint64_u *)(((char *)(v4)) + v7))));
+        v9 = v6 + 1;
+        v10 = (uint32_t)v8 <= a2;
+        v6 = v10 ? v6 : v9;
+        v11 = v10 | (v9 < v1);
+        v2 = v11;
+        if (v11 != 1) {
             return v2;
         }
-        if (((uint64_t)v3 << 3) - 8 != v6) {
-            v5 = v9 ? v5 : v8;
-            v6 = v6 + 8;
+        if (v5 != v7) {
+            v7 = v7 + 8;
         } else {
             break;
         }

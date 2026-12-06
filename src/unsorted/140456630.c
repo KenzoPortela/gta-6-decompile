@@ -9,7 +9,7 @@ struct s_140456630_16 *sub_140456630(struct s_140456630_0 *a1, void *a2)
     float v3;
 
     v1 = (struct s_140456630_16 *)VCALL(a2, 2)(a2);
-    v2 = (uint32_t)VCALL(v1, 1)(v1);
+    v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1);
     if (v2 > 6) {
         return v1;
     }

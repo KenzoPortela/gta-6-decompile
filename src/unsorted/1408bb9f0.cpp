@@ -9,7 +9,7 @@
 #include "unsorted/1408bbb00.h"
 #include "unsorted/144eac4a0.h"
 
-void class_146698710::vf9(uint64_t a2)
+uint64_t class_146698710::vf9(uint64_t a2)
 {
     uint64_t v1;
     struct s_1408bb9f0_32 *v2;
@@ -33,8 +33,7 @@ void class_146698710::vf9(uint64_t a2)
         sub_1408bb6c0(this);
     }
     sub_140645130();
-    sub_140644920(((struct s_140005030_32 *)(local_48)));
-    return;
+    return sub_140644920(((struct s_140005030_32 *)(local_48)));
 }
 
 void sub_1408bbac0(struct s_1408bbac0_0 *a1, uint64_t a2, struct class_146698710 *a3)
@@ -44,8 +43,8 @@ void sub_1408bbac0(struct s_1408bbac0_0 *a1, uint64_t a2, struct class_146698710
     return;
 }
 
-uint128_t sub_1408bbad0(void *a1)
+void sub_1408bbad0(void *a1)
 {
     *(uint128_u *)(((char *)(a1)) + 8) = 0;
-    return 0;
+    return;
 }

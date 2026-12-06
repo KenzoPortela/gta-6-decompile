@@ -14,9 +14,9 @@
 void *sub_1441a8020(struct s_1441a8020_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4)
 {
     uint32_t v1;
-    void *v2, *v5;
-    uint64_t v3;
-    struct s_1441a8020_32 *v4;
+    void *v2, *v6;
+    uint64_t v3, v4;
+    struct s_1441a8020_32 *v5;
     uint32_t local_48;
     uint32_t local_44;
 
@@ -25,21 +25,22 @@ void *sub_1441a8020(struct s_1441a8020_0 *a1, uint32_t a2, uint32_t a3, uint32_t
         return NULL;
     }
     v2 = (void *)a1->f0x280_64;
+    v3 = (uint64_t)v1 << 3;
     local_48 = a4;
-    v3 = 0;
+    v4 = 0;
     for (;;) {
-        v4 = *(ptr_u *)(v2 + v3);
-        sub_140019da0(*(uint32_u *)v4->f0x0_64, &local_44);
+        v5 = *(ptr_u *)(v2 + v4);
+        sub_140019da0(*(uint32_u *)v5->f0x0_64, &local_44);
         if (local_44 == 0x17f4c9d0) break;
-        v3 = v3 + 8;
-        if ((uint64_t)v1 << 3 == v3) {
+        v4 = v4 + 8;
+        if (v3 == v4) {
             return NULL;
         }
     }
-    v5 = (void *)sub_1441a80c0(v4, a2, a3, local_48);
-    if (v5 != NULL) {
+    v6 = (void *)sub_1441a80c0(v5, a2, a3, local_48);
+    if (v6 != NULL) {
         a1->f0x3c0_32 = a1->f0x3c0_32 + 1;
-        return v5;
+        return v6;
     }
     return NULL;
 }

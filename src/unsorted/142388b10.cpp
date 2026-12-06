@@ -32,19 +32,23 @@ void *sub_142388b60(uint64_t a1, void *a2)
     return a2;
 }
 
-void class_1461cc420::vf6()
+uint64_t class_1461cc420::vf6()
 {
     struct s_142388b80_32 *v1;
-    uint32_t v2;
+    uint32_t v2, v3;
 
     v1 = (struct s_142388b80_32 *)sub_141b36c20(this->f0x10_32);
     if (v1 != NULL) {
         v2 = (uint32_t)sub_1451ccc70(v1->f0x144_32) - 2;
-        if (v2 <= 5 && ((uint32_t)47 >> (v2 & 0x1f)) & 1) {
-            this->f0x14_32 = *(uint32_u *)(g_1461ce234 + ((uint64_t)v2 << 2));
+        if (v2 > 5 || !(((uint32_t)47 >> (v2 & 0x1f)) & 1)) {
+            v1 = (struct s_142388b80_32 *)(uint64_t)v2;
+        } else {
+            v3 = *(uint32_u *)(g_1461ce234 + ((uint64_t)v2 << 2));
+            this->f0x14_32 = v3;
+            v1 = (struct s_142388b80_32 *)(uint64_t)v3;
         }
     }
-    return;
+    return (uint64_t)v1;
 }
 
 void sub_142388bd0(void *a1)

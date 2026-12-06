@@ -4,11 +4,11 @@
 #include "unsorted/141116ab0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142bb0ac0(void)
+uint64_t sub_142bb0ac0(void)
 {
     uint64_t v1, v2;
 
-    v1 = sub_144d9c160(480);
+    v1 = sub_144d9c160(480, 8);
     if (v1 != 0) {
         v2 = 0;
         do {
@@ -16,5 +16,5 @@ void sub_142bb0ac0(void)
             v2 = v2 + 120;
         } while (v2 != 480);
     }
-    return;
+    return v1;
 }

@@ -10,7 +10,7 @@ uint64_t class_146347150::vf8(struct s_1400016d0_33 *a2)
 {
     uint64_t v1;
 
-    if ((uint8_t)this->vt->vf9(this)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf9)(this)   != 0) {
         v1 = sub_142c27790(this, a2);
         if (v1 != 0) {
             return v1;

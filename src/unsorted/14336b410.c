@@ -40,7 +40,7 @@ void sub_14336b410(uint64_t a1, struct s_14336b410_1 *a2)
     *(ptr_u *)&local_7b1[73] = (void *)sub_140004380;
     *(ptr_u *)&local_7b1[81] = (void *)sub_140004380;
     if (*(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994();
+        sub_1455db994(128, 128);
     }
     local_900 = *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4792);
     sub_1451d17a0(local_758);

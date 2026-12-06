@@ -16,10 +16,10 @@ int8_t sub_1403d5ae0(struct s_144da64b0_0 *a1, void *a2)
     uint32_t local_24;
     uint64_t local_20;
 
-    sub_140092750(&local_20, sub_140092790(a1, 0xf5cdc36a, 0xff06455f));
+    ((void * (*)(FD_ANYARGS))sub_140092750)(&local_20, sub_140092790(a1, 0xf5cdc36a, 0xff06455f), 95);
     v1 = (struct s_140092760_0 *)local_20;
     local_24 = 0;
-    v2 = sub_140092760(v1, &local_24);
+    v2 = ((int8_t (*)(FD_ANYARGS))sub_140092760)(v1, &local_24, 95);
     if ((uint8_t)v2 == 0) {
         v3 = 0;
     } else {

@@ -52,7 +52,7 @@ struct class_1464f6650;
 
 extern const uint8_t g_1464f6650[];
 
-void sub_141aac640(void);
+struct class_1464f6650 *sub_141aac640(void);
 
 #ifdef __cplusplus
 }

@@ -48,7 +48,7 @@ extern uint32_t g_14a9b0574;
 extern uint32_t g_14a9b0578;
 extern uint8_t g_14a9b057c[];
 
-float sub_1457c46d0(struct s_1457c46d0_0 *a1, void *a2, struct s_1457c46d0_2 *a3);
+void sub_1457c46d0(struct s_1457c46d0_0 *a1, void *a2, struct s_1457c46d0_2 *a3);
 
 #ifdef __cplusplus
 }

@@ -109,8 +109,8 @@ extern uint32_t g_14a95d090;
 extern uint8_t g_14a95d124[];
 
 void sub_140d0bac0(void);
-int32_t sub_140d0bb40(void);
-uint64_t sub_140d0bbb0(void);
+void sub_140d0bb40(void);
+void sub_140d0bbb0(void);
 
 #ifdef __cplusplus
 }

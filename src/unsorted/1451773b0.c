@@ -10,6 +10,7 @@ uint64_t sub_1451773b0(struct s_1451773b0_0 *a1, uint64_t a2)
     int32_t v1, v6;
     uint64_t v2, v3, v4, v7;
     struct s_1451773b0_32 *v5;
+    uint32_t v8;
 
     v1 = a1->f0x18_32;
     v2 = (uint64_t)(uint32_t)v1 & 0x7fffffff;
@@ -27,8 +28,9 @@ uint64_t sub_1451773b0(struct s_1451773b0_0 *a1, uint64_t a2)
                 return 0;
             }
             v5 = (struct s_1451773b0_32 *)((v6 < 0 ? v4 : v3) + v7);
+            v8 = (uint32_t)a2 - 1;
             if ((uint32_t)a2 == 1) break;
-            a2 = (uint32_t)a2 - 1;
+            a2 = v8;
         }
     }
     return (uint64_t)v5;

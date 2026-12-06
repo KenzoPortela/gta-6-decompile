@@ -17,7 +17,7 @@ int32_t sub_14046ac30(struct s_14046ac30_0 *a1)
 
 int8_t sub_14046ac60(void *a1)
 {
-    if (__builtin_expect(!!(*(uint8_t *)(a1 + 4248) != 0), 0)) {
+    if (*(uint8_t *)(a1 + 4248) != 0) {
         return 0;
     }
     return *(uint8_t *)(a1 + 4224) == 0;

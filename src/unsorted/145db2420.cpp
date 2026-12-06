@@ -7,6 +7,6 @@ int32_t class_14654bfa0::vf23()
 {
     uint32_t v1;
 
-    v1 = (uint8_t)this->vt->vf16__purecall(this)   != 0 ? (uint32_t)0 : 239;
+    v1 = ((uint8_t (*)(FD_ANYARGS))this->vt->vf16__purecall)(this)   != 0 ? (uint32_t)0 : 239;
     return v1;
 }

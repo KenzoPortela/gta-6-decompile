@@ -23,7 +23,7 @@ struct s_140005030_32;
 struct s_140196350_32;
 
 float sub_144dee390(struct s_144dee390_0 *a1, struct s_144dee390_1 *a2, struct s_144dee390_2 *a3);
-uint128_t sub_144dee4c0(void *a1, void *a2, void *a3, void *a4);
+void sub_144dee4c0(void *a1, void *a2, void *a3, void *a4);
 
 #ifdef __cplusplus
 }

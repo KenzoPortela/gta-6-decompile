@@ -43,10 +43,6 @@ extern "C" {
 #define s_1408ec770_38 s_14006bfa0_0
 #define s_1408ecf50_37 s_14006bfa0_0
 #define s_1408ed600_0 s_14006d010_1
-#define s_1408f1210_0 s_1401774e0_36
-#define s_1408f13d0_0 s_1401774e0_36
-#define s_1408f2e80_0 s_1401774e0_36
-#define s_1408f33e0_0 s_1401774e0_36
 #define s_1408f1970_33 s_1402f3050_32
 #define s_1408f3200_32 s_1402f3050_32
 #define s_1408eef70_0 s_1402f8ab0_0
@@ -118,7 +114,7 @@ extern "C" {
 #define s_1408f21d0_34 s_14006a130_0
 #define s_1408f21d0_36 s_1400095a0_32
 #define s_1408f21d0_39 s_14012c050_35
-#define s_1408f21d0_41 s_140003ab0_36
+#define s_1408f21d0_41 s_140001140_32
 #define s_1408f21d0_42 s_140001440_32
 #define s_1408f21d0_43 s_140007210_32
 #define s_1408f21d0_44 s_1401d04d0_50
@@ -138,7 +134,7 @@ _Static_assert(sizeof(struct class_1466a92e0_vtbl) == 1128, "");
 #define FD_FIELDS_class_1466a92e0 FD_FIELDS_class_1466c1a00
 struct class_1466a92e0 { union { struct class_1466a92e0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1466a92e0 
 #ifdef __cplusplus
-int32_t vf27(uint32_t a2, uint32_t a3); int32_t vf28(); struct class_1466a92e0 * ctor(struct s_140fdecc0_1 *a2, uint16_t a3); struct class_1466a92e0 * deleting_dtor(uint32_t a2); struct class_1466a92e0 * vf4(); void vf138();
+int32_t vf27(uint32_t a2, uint32_t a3); int32_t vf28(); struct class_1466a92e0 * ctor(struct s_140fdecc0_1 *a2, uint16_t a3); struct class_1466a92e0 * deleting_dtor(uint32_t a2); struct class_1466a92e0 * vf4(); uint64_t vf138();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466a92e0) == 2936, "");
@@ -618,6 +614,10 @@ struct s_1408f2ed0_33 {
 _Static_assert(sizeof(struct s_1408f2ed0_33) == 5496, "");
 #define s_1408ed810_32 class_1461f7650
 #define s_1408f13d0_32 class_14632f570
+#define s_1408f1210_0 class_1463ca1c0
+#define s_1408f13d0_0 class_1463ca1c0
+#define s_1408f2e80_0 class_1463ca1c0
+#define s_1408f33e0_0 class_1463ca1c0
 #define s_1408eeb30_34 class_1463e5de0
 #define s_1408f21d0_45 class_1463e5de0
 #define s_1408f1970_44 class_146628a10
@@ -686,8 +686,8 @@ void sub_1408ed1c0(struct s_1408ed1c0_0 *a1, struct s_1408ed1c0_1 *a2);
 void sub_1408ed600(struct s_1408ed600_0 *a1, float a2);
 int8_t sub_1408ed6f0(struct s_1408ed6f0_0 *a1);
 void sub_1408ed810(struct s_1408ed810_0 *a1, struct s_1408ed810_1 *a2);
-uint64_t sub_1408edd50(struct s_1408edd50_0 *a1);
-int32_t sub_1408ee440(struct s_1408ee440_0 *a1);
+void sub_1408edd50(struct s_1408edd50_0 *a1);
+void sub_1408ee440(struct s_1408ee440_0 *a1);
 uint128_t sub_1408ee460(uint32_t a1, uint8_t a2, float a3);
 int8_t sub_1408ee500(uint32_t a1, uint8_t a2);
 float sub_1408ee590(struct s_1408ee590_0 *a1, float a2);
@@ -699,7 +699,7 @@ int8_t sub_1408eef50(uint64_t a1);
 uint64_t sub_1408eef70(struct s_1408eef70_0 *a1, struct s_14028e4e0_1 *a2);
 uint128_t sub_1408ef010(struct s_1408ef010_0 *a1, uint128_t a2);
 float sub_1408ef090(struct s_1408ef090_0 *a1, struct s_1408ef090_1 *a2);
-uint64_t sub_1408ef160(struct s_1408ef160_0 *a1);
+void sub_1408ef160(struct s_1408ef160_0 *a1);
 uint128_t sub_1408ef680(uint32_t a1, uint64_t a2, float a3, float a4, uint32_t a5);
 int32_t sub_1408ef6f0(struct s_1408ef6f0_0 *a1, struct s_1408ef6f0_1 *a2);
 void sub_1408f0030(struct class_1466beff0 *a1, struct s_1408f0030_1 *a2, void *a3, void *a4, uint64_t a5);
@@ -709,10 +709,10 @@ uint64_t sub_1408f0f80(struct s_1408f0f80_0 *a1, uint8_t a2);
 int32_t sub_1408f1100(struct s_1408f1100_0 *a1);
 int32_t sub_1408f11f0(void *a1, uint32_t a2);
 void sub_1408f1210(struct class_1466beff0 *a1, struct s_1408f1210_1 *a2);
-uint64_t sub_1408f1310(struct class_1466beff0 *a1);
+void sub_1408f1310(struct class_1466beff0 *a1);
 int8_t sub_1408f1370(struct s_1408f1370_0 *a1);
 void sub_1408f13d0(struct class_1466beff0 *a1);
-uint64_t sub_1408f14b0(struct s_1408f14b0_0 *a1);
+void sub_1408f14b0(struct s_1408f14b0_0 *a1);
 void sub_1408f1970(struct s_1408f1970_0 *a1, uint128_t a2, uint8_t a3);
 void sub_1408f21d0(struct s_1408f21d0_0 *a1, uint128_t a2, uint8_t a3);
 void sub_1408f2e80(struct class_1466beff0 *a1, struct s_1408f2e80_1 *a2);

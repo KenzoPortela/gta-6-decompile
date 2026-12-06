@@ -27,11 +27,11 @@ extern const uint8_t g_1461b6458[];
 extern const uint8_t g_1461b6468[];
 extern const uint8_t g_1461b6478[];
 
-void sub_14233ee90(void);
+struct class_1461b63a0 *sub_14233ee90(void);
 void sub_14233eec0(uint64_t a1, struct class_1461b63a0 *a2);
-void sub_14233eed0(uint64_t a1, struct s_14233eee0_0 *a2);
-void sub_14233eee0(struct s_14233eee0_0 *a1);
-void sub_14233ef70(void *a1, uint32_t a2);
+uint64_t sub_14233eed0(uint64_t a1, struct s_14233eee0_0 *a2);
+uint64_t sub_14233eee0(struct s_14233eee0_0 *a1);
+uint64_t sub_14233ef70(void *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

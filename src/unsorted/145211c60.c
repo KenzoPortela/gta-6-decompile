@@ -66,8 +66,8 @@ int8_t sub_145211da0(float a1)
 
 void sub_145211db0(struct s_145211db0_0 *a1)
 {
-    uint32_t v1, v4;
-    uint64_t v2, v3;
+    uint32_t v1, v3;
+    uint64_t v2, v4;
     void *v5;
 
     v1 = a1->f0x2cc_32;
@@ -75,16 +75,16 @@ void sub_145211db0(struct s_145211db0_0 *a1)
         return;
     }
     v2 = 0;
-    v3 = 0;
-    v4 = v1;
+    v3 = v1;
+    v4 = 0;
     do {
         v5 = (void *)(a1->f0x2d0_64 + v2);
         if (*(uint64_u *)(v5 + 16) != 0) {
             sub_14035e180(v5);
-            v4 = a1->f0x2cc_32;
+            v3 = a1->f0x2cc_32;
         }
-        v3 = v3 + 1;
+        v4 = v4 + 1;
         v2 = v2 + 24;
-    } while (v3 < v4);
+    } while (v4 < v3);
     return;
 }

@@ -6,6 +6,7 @@ extern "C" {
 #define s_1422f8230_0 s_140003fc0_0
 #define s_1422f82d0_0 s_140003fc0_0
 #define s_1416a8970_0 s_140003fc0_0
+#define s_144fd9d80_16 s_1401ebae0_34
 
 #define FD_SLOTS_class_146625940 \
     fn_t vf0_deleting_dtor; \
@@ -37,6 +38,7 @@ struct class_146625940 * deleting_dtor(uint32_t a2);
 _Static_assert(sizeof(struct class_146625940) == 48, "");
 
 struct class_146315ad0;
+struct class_146317120;
 struct class_146317150;
 struct class_14659e650;
 struct class_146625940;
@@ -45,6 +47,7 @@ struct s_141cbf850_0;
 struct s_1422e40a0_0;
 struct s_140003fc0_0;
 struct s_140003fc0_0;
+struct s_1401ebae0_34;
 
 extern uint64_t g_14685b2d8;
 extern uint64_t g_14685b3b8;
@@ -62,27 +65,27 @@ extern uint8_t g_146860190[];
 extern uint8_t g_146860198[];
 
 uint64_t sub_1422f7fc0(uint64_t a1, uint32_t a2);
-void sub_1422f7fe0(void);
+struct s_141cbf850_0 *sub_1422f7fe0(void);
 void sub_1422f8010(uint64_t a1, struct s_141cbf850_0 *a2);
 void sub_1422f8020(uint64_t a1, struct s_1416a8970_0 *a2);
 uint64_t sub_1422f8030(uint64_t a1, uint32_t a2);
-void sub_1422f8050(void);
+struct class_146625940 *sub_1422f8050(void);
 void sub_1422f80b0(uint64_t a1, struct class_146625940 *a2);
 uint64_t sub_1422f8100(uint64_t a1, uint32_t a2);
 uint64_t sub_1422f8120(uint64_t a1, uint32_t a2);
-void sub_1422f8140(void);
+struct class_146315ad0 *sub_1422f8140(void);
 void sub_1422f8170(uint64_t a1, struct class_146315ad0 *a2);
 uint64_t sub_1422f8180(uint64_t a1, uint32_t a2);
 struct class_14659e650 *sub_1422f81a0(void);
 void sub_1422f81b0(uint64_t a1, struct s_1422e40a0_0 *a2);
 struct class_14659e650 *sub_1422f81c0(void);
 uint128_t sub_1422f81d0(uint128_t a1, void *a2);
-void sub_1422f81f0(uint64_t a1, struct s_1422f82d0_0 *a2);
+uint64_t sub_1422f81f0(uint64_t a1, struct s_1422f82d0_0 *a2);
 uint64_t sub_1422f8210(uint64_t a1, uint32_t a2);
 void sub_1422f8230(struct s_1422f8230_0 *a1);
-void sub_1422f82d0(struct s_1422f82d0_0 *a1);
+struct s_144fd9d80_16 *sub_1422f82d0(struct s_1422f82d0_0 *a1);
 struct class_14659e650 *sub_1422f83a0(void);
-void sub_1422f83b0(void);
+struct class_146317120 *sub_1422f83b0(void);
 void sub_1422f83e0(uint64_t a1, struct class_146317150 *a2);
 uint64_t sub_1422f8430(uint64_t a1, uint32_t a2);
 uint64_t sub_1422f8450(uint64_t a1, uint32_t a2);

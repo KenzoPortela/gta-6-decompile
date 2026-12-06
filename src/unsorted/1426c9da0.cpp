@@ -11,7 +11,7 @@ void *class_14627b560::vf72(void *a2)
     uint64_t v1;
     uint128_t local_28;
 
-    v1 = ((uint64_t)(sub_145403e20(((struct class_14625ec90 *)(this)))));
+    v1 = sub_145403e20(this);
     if (v1 == 0) {
         *(uint128_t *)a2 = *(uint128_t *)sub_140420340(this);
     } else {

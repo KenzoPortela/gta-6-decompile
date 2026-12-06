@@ -17,11 +17,11 @@ void sub_141ddd350(struct s_141ddd350_0 *a1, void *a2)
     uint64_t rdi;
     uint64_t rbx;
     uint64_t rax;
-    uint16_t v1, v6;
-    uint64_t v2, v4, v8;
+    uint16_t v1, v8;
+    uint64_t v2, v4, v5, v6, v10;
     uint32_t v3;
-    struct s_141ddd350_0 *v5;
-    struct s_145bdefc0_0 *v7;
+    struct s_141ddd350_0 *v7;
+    struct s_145bdefc0_0 *v9;
     uint64_t local_48;
     uint64_t local_40;
     uint64_t local_38;
@@ -56,31 +56,33 @@ void sub_141ddd350(struct s_141ddd350_0 *a1, void *a2)
         return;
     }
     v3 = (((uint32_t)(v2 + 7) >> 3) + 63) >> 6;
+    v4 = v3 << 3;
+    v5 = (uint32_t)(((uint64_t)v3 << 3) + 15) & 0xfffffff0;
     __chkstk();
-    v4 = (uint64_t)&local_48 - ((uint32_t)(((uint64_t)v3 << 3) + 15) & 0xfffffff0);
-    memset(v4, 0, v3 << 3);
-    v5 = a1;
+    v6 = (uint64_t)&local_48 - v5;
+    memset(v6, 0, v4);
+    v7 = a1;
     do {
-        if (v5->f0x1c_32 == 0x80000002) {
-            *(uint8_t *)v4 = *(uint8_t *)v4 | 0x12;
+        if (v7->f0x1c_32 == 0x80000002) {
+            *(uint8_t *)v6 = *(uint8_t *)v6 | 0x12;
         } else {
-            v6 = v5->f0x76_16;
-            if (v6 == 0) goto continue_b12;
-            v7 = (struct s_145bdefc0_0 *)v5->f0x38_64;
-            v8 = (uint64_t)((uint32_t)v6 << 3) * 3;
+            v8 = v7->f0x76_16;
+            if (v8 == 0) goto continue_b12;
+            v9 = (struct s_145bdefc0_0 *)v7->f0x38_64;
+            v10 = (uint64_t)((uint32_t)v8 << 3) * 3;
             do {
-                sub_145bdefc0(v7, v5->f0x50_64, v4, 0);
-                v7 = (void *)v7 + 24;
-                v8 = v8 - 24;
-            } while (v8 != 0);
+                sub_145bdefc0(v9, v7->f0x50_64, v6, 0);
+                v9 = (void *)v9 + 24;
+                v10 = v10 - 24;
+            } while (v10 != 0);
         }
     continue_b12:
-        v5 = (struct s_141ddd350_0 *)v5->f0x20_64;
-    } while (v5 != NULL);
+        v7 = (struct s_141ddd350_0 *)v7->f0x20_64;
+    } while (v7 != NULL);
     if ((a1->f0x6e_8 & 0x40) == 0) {
-        sub_140070a30(a2, v4, v2, 0);
+        sub_140070a30(a2, v6, v2, 0);
         return;
     }
-    *(uint64_u *)a2 = ((v2 | (*(uint64_u *)v4 << 12)) & 0x7ffffffffffffff8) | 5;
+    *(uint64_u *)a2 = ((v2 | (*(uint64_u *)v6 << 12)) & 0x7ffffffffffffff8) | 5;
     return;
 }

@@ -41,14 +41,15 @@ uint64_t sub_1402a79c0(void *a1, void *a2)
                             v8 = *(ptr_u *)&g_149e4ff08;
                             v9 = v8;
                             v10 = ((uint64_t)(uint32_t)v7 << 3) + ((uint64_t)(uint32_t)v7 << 4);
-                            do {
+                            for (;;) {
                                 if (v9->f0x0_64 == (uint64_t)v3) {
                                     v9->f0x10_8 = 0;
                                     break;
                                 }
+                                if (v10 == 24) break;
                                 v9 = (void *)v9 + 24;
                                 v10 = v10 - 24;
-                            } while (v10 != 0);
+                            }
                             if (v7 >= 1) {
                                 v11 = v7 - 1;
                                 v12 = (void *)v8 + (uint64_t)v11 * 24;
@@ -83,7 +84,7 @@ uint64_t sub_1402a79c0(void *a1, void *a2)
                     *(uint64_u *)v19 = v14;
                     *(uint64_u *)(v19 + 8) = v13;
                     *(uint8_t *)(v19 + 16) = 1;
-                    sub_144ec6670();
+                    ((uint64_t (*)(FD_ANYARGS))sub_144ec6670)(__noarg);
                     *(uint64_u *)&g_149e4ff20 = *(uint64_u *)&g_149e4ff20 + v13;
                 }
                 v4 = (uint32_t)v1;
@@ -110,7 +111,7 @@ uint64_t sub_1402a79c0(void *a1, void *a2)
                     *(uint64_u *)v25 = v14;
                     *(uint64_u *)(v25 + 8) = v20;
                     *(uint8_t *)(v25 + 16) = 1;
-                    sub_144ec6670();
+                    ((uint64_t (*)(FD_ANYARGS))sub_144ec6670)(__noarg);
                     *(uint64_u *)&g_149e4ff20 = *(uint64_u *)&g_149e4ff20 + v20;
                 } else {
                     v14 = sub_144d9c140(0, v20);
@@ -139,14 +140,15 @@ uint64_t sub_1402a79c0(void *a1, void *a2)
         v30 = *(ptr_u *)&g_149e4ff08;
         v31 = v30;
         v32 = ((uint64_t)(uint32_t)v29 << 3) + ((uint64_t)(uint32_t)v29 << 4);
-        do {
+        for (;;) {
             if (v31->f0x0_64 == v27) {
                 v31->f0x10_8 = 0;
                 break;
             }
+            if (v32 == 24) break;
             v31 = (void *)v31 + 24;
             v32 = v32 - 24;
-        } while (v32 != 0);
+        }
         if (v29 >= 1) {
             v33 = v29 - 1;
             v34 = (void *)v30 + (uint64_t)v33 * 24;

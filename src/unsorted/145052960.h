@@ -22,7 +22,7 @@ extern "C" {
 #define s_145052960_34 s_144e9b730_32
 #define s_145052960_35 s_144e9b730_32
 #define s_145052960_39 s_140006c10_32
-#define s_145052960_42 s_140003ab0_36
+#define s_145052960_42 s_140001140_32
 #define s_145052960_43 s_1400095e0_35
 #define s_145052960_44 s_1401994f0_35
 #define s_145052960_45 s_1401994f0_36
@@ -131,7 +131,7 @@ struct s_1401994f0_38;
 void sub_145052960(struct s_145052960_0 *a1, struct s_145052960_1 *a2, struct s_145052960_2 *a3);
 int8_t sub_145053980(struct s_145053980_0 *a1);
 void *sub_1450539b0(void *a1, struct s_1450539b0_1 *a2);
-uint64_t sub_145053a00(struct s_145053a00_0 *a1, struct s_145053a00_1 *a2);
+void sub_145053a00(struct s_145053a00_0 *a1, struct s_145053a00_1 *a2);
 void sub_145053c40(struct s_145053c40_0 *a1, struct s_145053c40_1 *a2, struct s_145053c40_2 *a3, int32_t a4, uint32_t a5, uint32_t a6);
 int8_t sub_145053e90(struct s_145053e90_0 *a1, uint64_t a2, uint32_t a3);
 int32_t sub_145053f30(struct s_145053f30_0 *a1, void *a2, uint8_t a3, struct s_145053f30_3 *a4);

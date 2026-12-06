@@ -13,7 +13,7 @@ int32_t sub_143eaf420(uint32_t a1, uint8_t a2)
         return 0xfffffffe;
     }
     if (a2 == 0) {
-        if ((uint8_t)VCALL(v1, 17)(v1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 17))(v1)   != 0) {
             return 0xfffffffe;
         }
     }

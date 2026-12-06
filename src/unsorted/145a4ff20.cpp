@@ -8,7 +8,7 @@ struct class_1463e3410 *class_1463e3410::ctor()
     uint128_t v1, v2, v3, v4;
 
     __unknown("unlifted vcvtps2ph",   0.0,   &v1);
-    this->vt = ((struct class_1463e3410_vtbl *)((void *)&g_1463e3410));
+    this->vt = (void *)&g_1463e3410;
     this->f0x8_32 = 0;
     __unknown("unlifted vcvtps2ph",   1.0f,   &v2);
     v3 = v_shuffle16x8(v2, v1, 0, 8, 1, 9, 2, 10, 3, 11);

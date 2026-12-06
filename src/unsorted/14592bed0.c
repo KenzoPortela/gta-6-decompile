@@ -26,20 +26,21 @@ void sub_14592bee0(struct s_14592bee0_0 *a1)
 
 void sub_14592bf20(uint32_t a1, void *a2)
 {
-    uint64_t v1;
-    void *v2;
+    uint64_t v1, v2;
+    void *v3;
 
     if (a1 == 0) {
         return;
     }
-    v1 = 0;
+    v1 = (uint64_t)a1 << 3;
+    v2 = 0;
     for (;;) {
-        v2 = *(ptr_u *)(a2 + v1);
-        if (v2 != NULL) {
-            VCALL(v2, 0)(v2, 1);
+        v3 = *(ptr_u *)(a2 + v2);
+        if (v3 != NULL) {
+            VCALL(v3, 0)(v3, 1);
         }
-        v1 = v1 + 8;
-        if ((uint64_t)a1 << 3 == v1) break;
+        v2 = v2 + 8;
+        if (v1 == v2) break;
     }
     return;
 }

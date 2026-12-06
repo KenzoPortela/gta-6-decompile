@@ -40,7 +40,7 @@ void sub_140542700(struct s_140542700_0 *a1, uint32_t a2)
             if (v10 != NULL) {
                 v10->f0x1608_64 = 123;
                 sub_1404b6840(v10);
-                sub_144d9c130(v10);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 48);
             }
             v9 = v9 + 8;
         } while (v4 != v9);

@@ -12,7 +12,7 @@ int32_t class_14619ce68::sub_1456d23c0(uint128_t a2)
     if ((uint8_t)this->sub_145389140() == 0) {
         if (this->f0xf20_8 != 1 || (this->f0x204_32 & 2) == 0) {
             sub_1406fcbc0(3);
-            return (((uint64_t (*)(FD_ANYARGS))sub_1456d2340)(this, a2)   & 0xffffffffffffff00) | 1;
+            return (this->sub_1456d2340(a2)   & 0xffffffffffffff00) | 1;
         }
     }
     this->sub_1406faf80();

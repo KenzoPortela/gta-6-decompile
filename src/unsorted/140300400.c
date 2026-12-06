@@ -11,7 +11,7 @@ int32_t sub_140300400(struct s_140300400_0 *a1, uint8_t a2)
     uint8_t v6;
 
     if (a2 != 0) {
-        if ((uint8_t)VCALL(a1, 1)(a1, 0x77b14c55)   != 0 && (a1->f0x278_8 & 8) != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, 0x77b14c55)   != 0 && (a1->f0x278_8 & 8) != 0) {
             return 0;
         }
     }

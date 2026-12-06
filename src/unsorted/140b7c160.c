@@ -20,9 +20,12 @@ void sub_140b7c160(uint32_t a1, uint32_t a2)
 
 void sub_140b7c190(struct s_140b7c190_0 *a1, uint32_t a2)
 {
+    uint32_t v1;
+
     if (a1 != NULL) {
-        sub_140ba38e0(a1);
-        a1->f0x50_32 = a2 | 2;
+        v1 = a2 | 2;
+        sub_140ba38e0(a1, (uint8_t)v1);
+        a1->f0x50_32 = v1;
         sub_140ba38f0(a1);
         sub_140ba38d0(a1); return;
     }

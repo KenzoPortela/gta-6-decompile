@@ -4,10 +4,13 @@
 #include "unsorted/14041ca30.h"
 #include "unsorted/1450cc300.h"
 
-void sub_141f8db00(void)
+int32_t sub_141f8db00(void)
 {
-    if ((uint8_t)sub_1450cde00() != 0) {
+    uint64_t v1;
+
+    v1 = sub_1450cde00();
+    if ((uint8_t)v1 != 0) {
         sub_14041ca30(2);
     }
-    return;
+    return v1;
 }

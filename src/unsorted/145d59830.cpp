@@ -12,7 +12,7 @@ int32_t class_146404790::vf28()
     uint32_t v1;
     struct s_145d59830_33 *v2;
 
-    if ((uint8_t)sub_145311e80(((struct s_1401013c0_1 *)(((char *)((void *)this)) + 304))) == 0) {
+    if ((uint8_t)sub_145311e80((void *)this + 304) == 0) {
         v1 = 1;
     } else {
         v2 = (struct s_145d59830_33 *)sub_144d9f7c0(*(uint32_u *)(this->f0x10_64 + 156));

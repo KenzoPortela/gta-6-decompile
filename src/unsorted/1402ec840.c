@@ -13,8 +13,9 @@ void sub_1402ec840(struct s_1402ec840_0 *a1, struct s_1402ec840_1 *a2)
 {
     uint64_t v1, v4, v5, v6, v7, v10, v11, v12, v13, v15;
     uint32_t v2, v8;
-    struct s_1402ec840_32 *v3, *v9, *v16, *v17;
+    struct s_1402ec840_32 *v3, *v9, *v16, *v18;
     uint16_t v14;
+    void *v17;
 
     if (a1->f0x70_32 - 3 <= 1) {
         return;
@@ -81,14 +82,15 @@ L_b10:
     v15 = (uint32_t)v14 << 6;
     v16 = (struct s_1402ec840_32 *)sub_144f97130(v15);
     if (v14 != 0 && v16 != NULL) {
-        v17 = v16;
+        v17 = (void *)v16 + v15;
+        v18 = v16;
         do {
-            *(v256_u *)((void *)v17 + 16) = v256(0, 0, 0, 0);
-            *(v256_u *)v17 = v256(0, 0, 0, 0);
-            v17->f0x20_64 = 0xffffffff00000000;
-            v17->f0x28_16 = 0xffff;
-            v17 = (void *)v17 + 64;
-        } while ((uint64_t)v17 != (uint64_t)v16 + v15);
+            *(v256_u *)((void *)v18 + 16) = v256(0, 0, 0, 0);
+            *(v256_u *)v18 = v256(0, 0, 0, 0);
+            v18->f0x20_64 = 0xffffffff00000000;
+            v18->f0x28_16 = 0xffff;
+            v18 = (void *)v18 + 64;
+        } while (v18 != v17);
     }
     a1->f0x50_64 = (uint64_t)v16;
     sub_144ec6670();

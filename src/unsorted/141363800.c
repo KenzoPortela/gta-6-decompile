@@ -88,10 +88,10 @@ void sub_141363800(struct s_141363800_0 *a1)
     return;
 }
 
-uint128_t sub_141363a00(struct s_141363a00_0 *a1)
+void sub_141363a00(struct s_141363a00_0 *a1)
 {
     a1->f0xf4_64 = 0x41c8000041c80000;
-    return u128(0x41c8000041c80000, 0x41c8000041c80000);
+    return;
 }
 
 void sub_141363a20(struct s_141363a20_0 *a1, uint8_t a2)
@@ -131,7 +131,7 @@ void sub_141363a20(struct s_141363a20_0 *a1, uint8_t a2)
                 if (v5 == NULL) {
                     v2 = 0;
                 } else {
-                    ((int32_t (*)(FD_ANYARGS))sub_145038660)(v5,   &v6);
+                    sub_145038660(v5,   &v6);
                     v1 = (struct s_141363a20_32 *)a1->f0x848_64;
                     v2 = (uint32_t)v6;
                 }

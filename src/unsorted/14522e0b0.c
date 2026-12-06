@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14522e0b0.h"
 
-int32_t sub_14522e0b0(struct s_14522e0b0_0 *a1)
+void sub_14522e0b0(struct s_14522e0b0_0 *a1)
 {
     v256_t v1;
 
@@ -27,5 +27,5 @@ int32_t sub_14522e0b0(struct s_14522e0b0_0 *a1)
     a1->f0xe0_32 = 0;
     a1->f0x104_32 = 0x3c23d70a;
     *(v256_u *)((void *)a1 + 228) = v1;
-    return 0;
+    return;
 }

@@ -48,7 +48,7 @@ struct s_14068d9d0_1;
 extern const uint8_t g_146500c90[];
 extern uint32_t g_146ba7c34;
 
-void sub_14068d990(struct s_14068d9d0_1 *a1, uint64_t a2, uint64_t a3, uint64_t a4);
+struct class_146500c90 *sub_14068d990(struct s_14068d9d0_1 *a1, uint64_t a2, uint64_t a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

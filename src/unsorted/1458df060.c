@@ -3,8 +3,8 @@
 #include "unsorted/1458df060.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140049600.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/1400fbbe0.h"
-#include "unsorted/1401774e0.h"
 #include "unsorted/1401ad270.h"
 #include "unsorted/1403495d0.h"
 #include "unsorted/1408866d0.h"
@@ -48,7 +48,7 @@ void sub_1458df060(struct s_1458df060_0 *a1, struct class_146282220 *a2)
     }
     v4 = (struct s_140b162f0_0 *)sub_144fa1860(v1->f0x9c_32);
     if (v4 != NULL) {
-        ((void * (*)(FD_ANYARGS))sub_140b162f0)(v4, 77,   &v5);
+        sub_140b162f0(v4, 77,   &v5);
         v6 = *(uint64_u *)&g_146df5b88;
         v7 = (uint64_t)(uint32_t)v6 * 0x5cdcfaa7 + (v6 >> 32);
         *(uint64_u *)&g_146df5b88 = v7;

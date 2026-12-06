@@ -6,18 +6,22 @@
 #include "unsorted/144ead3c0.h"
 #include "unsorted/144f136d0.h"
 
-void sub_1420696b0(struct s_1420696b0_0 *a1)
+uint64_t sub_1420696b0(struct s_1420696b0_0 *a1)
 {
     struct s_1420696b0_32 *v1;
+    uint64_t v2;
 
     v1 = (struct s_1420696b0_32 *)sub_144d9f7c0(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));
     if (v1 != NULL) {
-        if ((uint8_t)sub_144f14c70(v1->f0x14_32, 1) == 0) {
-            if ((uint8_t)sub_144eada80(v1, 1) == 0) {
-                return;
+        v2 = sub_144f14c70(v1->f0x14_32, 1);
+        if ((uint8_t)v2 == 0) {
+            v2 = sub_144eada80(v1, 1);
+            if ((uint8_t)v2 == 0) {
+                return v2;
             }
         }
         a1->f0x2f4_8 = a1->f0x2f4_8 | 1;
+        v1 = (struct s_1420696b0_32 *)v2;
     }
-    return;
+    return (uint64_t)v1;
 }

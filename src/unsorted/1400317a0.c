@@ -5,23 +5,25 @@
 
 void sub_1400317a0(struct s_1400317a0_0 *a1, uint16_t a2, void *a3)
 {
-    uint64_t v1, v3;
-    uint32_t v2;
-    void *v4;
+    uint64_t v1, v5;
+    uint32_t v2, v4;
+    void *v3, *v6;
 
     v1 = a1->f0x8_64 & 0xfffffffffffffffc;
     v2 = *(uint8_t *)(v1 + 11) + (uint32_t)*(uint8_t *)(v1 + 10);
     if (v2 == 0) {
         return;
     }
-    v3 = 0;
+    v3 = (void *)(v1 + 24);
+    v4 = (uint32_t)a2 >> 2;
+    v5 = 0;
     for (;;) {
-        v4 = (void *)(v1 + 24 + (v3 << 2));
-        if ((*(uint32_u *)v4 & 0x7ff) == (uint32_t)a2 >> 2) break;
-        v3 = v3 + 1;
-        if (v2 == v3) {
+        v6 = v3 + (v5 << 2);
+        if ((*(uint32_u *)v6 & 0x7ff) == v4) break;
+        v5 = v5 + 1;
+        if (v2 == v5) {
             return;
         }
     }
-    sub_144fd2b30(a1, v4, a3); return;
+    sub_144fd2b30(a1, v6, a3); return;
 }

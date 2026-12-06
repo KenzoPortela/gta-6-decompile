@@ -9,10 +9,10 @@
 struct class_1463537f0 *class_1463537f0::ctor()
 {
     ((struct class_146353160 *)((struct class_146353160 *)this))->ctor();
-    this->vt = ((struct class_1463537f0_vtbl *)((void *)&g_1463537f0));
-    *(uint128_t *)(((char *)((void *)this)) + 256) = 0;
+    this->vt = (void *)&g_1463537f0;
+    *(uint128_t *)((void *)this + 256) = 0;
     this->f0x110_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 280) = 0;
+    *(uint128_u *)((void *)this + 280) = 0;
     this->f0x128_64 = 0;
     return this;
 }

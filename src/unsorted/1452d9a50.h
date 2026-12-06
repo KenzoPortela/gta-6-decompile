@@ -50,7 +50,7 @@ void sub_1452d9c60(struct s_1452d9c60_0 *a1);
 void sub_1452d9cc0(struct s_1452d9cc0_0 *a1);
 void sub_1452d9d40(struct s_1452d9d40_0 *a1);
 void sub_1452d9df0(struct s_1452d9df0_0 *a1);
-float sub_1452d9ea0(struct s_1452d9ea0_0 *a1);
+void sub_1452d9ea0(struct s_1452d9ea0_0 *a1);
 void sub_1452d9fd0(struct s_1452d9fd0_0 *a1);
 void sub_1452da110(struct s_1452da110_0 *a1);
 

@@ -7,19 +7,21 @@
 void sub_145d2b8a0(struct s_145d2b8a0_0 *a1)
 {
     uint32_t v1;
-    struct s_145d2b8a0_32 *v2;
+    uint64_t v2;
+    struct s_145d2b8a0_32 *v3;
 
     v1 = a1->f0x4_32;
     if (v1 != 0) {
-        v2 = (void *)a1 + 8;
+        v2 = (uint64_t)a1 + (uint64_t)v1 * 408 + 8;
+        v3 = (void *)a1 + 8;
         do {
-            v2->f0x0_64 = 0;
-            sub_14003d200((void *)v2 + 8);
-            v2->f0x194_32 = 0;
-            sub_14003d200((void *)v2 + 8);
-            v2->f0x8_64 = 96;
-            v2 = (void *)v2 + 408;
-        } while ((uint64_t)v2 != (uint64_t)a1 + (uint64_t)v1 * 408 + 8);
+            v3->f0x0_64 = 0;
+            sub_14003d200((void *)v3 + 8);
+            v3->f0x194_32 = 0;
+            sub_14003d200((void *)v3 + 8);
+            v3->f0x8_64 = 96;
+            v3 = (void *)v3 + 408;
+        } while ((uint64_t)v3 != v2);
     }
     a1->f0x0_64 = 8;
     return;

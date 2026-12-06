@@ -7,7 +7,7 @@
 #include "unsorted/1407b8090.h"
 #include "unsorted/144ed1440.h"
 
-void sub_144adf250(void *a1, uint64_t a2, struct s_144adf250_2 *a3)
+uint64_t sub_144adf250(void *a1, uint64_t a2, struct s_144adf250_2 *a3)
 {
     struct s_14017f0a0_0 *v1;
     struct s_144adf250_32 *v2;
@@ -22,7 +22,7 @@ void sub_144adf250(void *a1, uint64_t a2, struct s_144adf250_2 *a3)
     a3->f0x1090_64 = sub_1407b9250(v1, *(uint32_u *)(a3->f0x0_64 + 560));
     v2 = (struct s_144adf250_32 *)a3->f0x0_64;
     if (v2->f0x40_16 == 0) {
-        return;
+        return (uint64_t)v2;
     }
     v3 = 0;
     v4 = (void *)a3 + 8;
@@ -45,5 +45,5 @@ void sub_144adf250(void *a1, uint64_t a2, struct s_144adf250_2 *a3)
         v3 = v3 + 1;
         v4 = v4 + 12;
     } while (v3 < v2->f0x40_16);
-    return;
+    return (uint64_t)v2;
 }

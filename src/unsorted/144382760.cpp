@@ -16,9 +16,9 @@ uint64_t class_1465e6290::vf12()
         return 0;
     }
     if (this->f0x40_64 != 0) {
-        if ((uint8_t)VCALL(v1, 12)(v1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 12))(v1)   != 0) {
             v2 = (void *)this->f0x38_64;
-            if ((uint8_t)VCALL(v2, 12)(v2)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 12))(v2)   != 0) {
                 v3 = (struct class_1465e96e0 *)this->f0x40_64;
                 return v3->vt->vf22__purecall(v3);
             }

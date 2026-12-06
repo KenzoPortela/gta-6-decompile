@@ -3,14 +3,15 @@
 #include "unsorted/141c17700.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140064f50.h"
+#include "unsorted/140670e00.h"
 #include "unsorted/1407c5f70.h"
 #include "unsorted/1412d1940.h"
 #include "unsorted/1414a1d50.h"
-#include "unsorted/14192ce10.h"
 #include "unsorted/141acdd30.h"
 #include "unsorted/143345820.h"
 #include "unsorted/145171ec0.h"
 #include "unsorted/145171ef0.h"
+#include "unsorted/1452b9690.h"
 #include "unsorted/1455db8cc.h"
 #include "unsorted/1458ffd90.h"
 
@@ -19,9 +20,10 @@ void sub_141c17700(struct s_1458ffd90_0 *a1, void *a2, uint32_t a3)
     void *v1, *v10;
     struct s_141c17700_35 *v2;
     struct s_141c17700_38 *v3;
-    uint64_t v4, v8, v9, v12, v13;
+    uint64_t v4, v8, v9, v12;
     struct s_141c17700_36 *v5, *v7;
     uint32_t v6, v11, v15;
+    struct s_1412d1d40_16 *v13;
     bool v14;
     uint8_t local_58[12];
     uint8_t local_48[32];
@@ -64,18 +66,18 @@ void sub_141c17700(struct s_1458ffd90_0 *a1, void *a2, uint32_t a3)
             }
         }
     }
-    v13 = sub_1412d1d40(v3, 0);
-    v14 = v13 == 0;
+    v13 = (struct s_1412d1d40_16 *)sub_1412d1d40(v3, 0);
+    v14 = v13 == NULL;
     if (v14) {
-        v13 = 0;
+        v13 = NULL;
         v15 = 0xffffffff;
     } else {
         v15 = (uint32_t)sub_145171ec0(v13);
     }
     sub_141acdd30(local_48, v13, a2);
-    *(uint64_u *)local_58 = v13;
+    *(ptr_u *)local_58 = v13;
     *(uint32_u *)&local_58[8] = 0xffffffff;
-    if (v13 != 0) {
+    if (v13 != NULL) {
         *(uint32_u *)&local_58[8] = (uint32_t)sub_145171ec0(v13);
     }
     sub_1458ffd90(a1, local_58, local_48);

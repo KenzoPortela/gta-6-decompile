@@ -49,7 +49,7 @@ struct s_140aca430_0;
 
 uint64_t sub_140aca3d0(void *a1, uint8_t a2, uint128_t a3, uint128_t a4);
 uint64_t sub_140aca3e0(void *a1, uint8_t a2, uint128_t a3, uint128_t a4);
-uint128_t sub_140aca3f0(struct s_140aca3f0_0 *a1, uint8_t a2, uint128_t a3, uint128_t a4);
+void sub_140aca3f0(struct s_140aca3f0_0 *a1, uint8_t a2, uint128_t a3, uint128_t a4);
 int8_t sub_140aca430(struct s_140aca430_0 *a1, uint8_t a2, float a3, float a4);
 
 #ifdef __cplusplus

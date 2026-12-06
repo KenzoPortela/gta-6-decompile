@@ -27,7 +27,7 @@ int8_t class_1463aca40::vf4(struct s_140151410_33 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = ((struct s_1401416f0_33 *)(*(ptr_u *)v1));
+    v2 = *(ptr_u *)v1;
     if (v2 == NULL) {
         return 0;
     }

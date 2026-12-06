@@ -25,7 +25,7 @@ int32_t sub_140396140(struct s_140396140_0 *a1, struct s_140396140_1 *a2, struct
     uint8_t local_68[16];
 
     v1 = (struct s_140396140_32 *)sub_1450572a0(a1->f0x9c_32);
-    if (__builtin_expect(!!(v1 == NULL), 1)) {
+    if (v1 == NULL) {
         v2 = 0;
     } else if ((v1->f0x10_8 & 4) == 0) {
         v2 = 0;
@@ -73,35 +73,36 @@ int32_t sub_140396140(struct s_140396140_0 *a1, struct s_140396140_1 *a2, struct
 int8_t sub_1403962c0(uint32_t a1, struct s_1403962c0_1 *a2)
 {
     uint8_t v1;
-    uint64_t v2, v3;
-    void *v4, *v5;
+    uint64_t v2, v3, v4;
+    void *v5, *v6;
 
-    if (__builtin_expect(!!(a1 == 0), 0)) {
+    if (a1 == 0) {
         v1 = 0;
     } else {
         if (a2->f0x8c_8 == 1) {
-            if (__builtin_expect(!!(a2->f0x88_f32 > 0.0f), 0)) {
+            if (a2->f0x88_f32 > 0.0f) {
                 return 1;
             }
         }
         v2 = a1;
-        v3 = 0;
-        v4 = (void *)a2 + 428;
+        v3 = v2 - 1;
+        v4 = 0;
+        v5 = (void *)a2 + 428;
         for (;;) {
-            if (v2 - 1 == v3) {
-                v3 = v2;
+            if (v3 == v4) {
+                v4 = v2;
                 break;
             }
-            v3 = v3 + 1;
-            v5 = v4 + 288;
-            if (*(uint8_t *)v4 != 1) {
-                v4 = v5;
+            v4 = v4 + 1;
+            v6 = v5 + 288;
+            if (*(uint8_t *)v5 != 1) {
+                v5 = v6;
                 continue;
             }
-            if (*(float_u *)(v4 - 4) > 0.0f) break;
-            v4 = v5;
+            if (*(float_u *)(v5 - 4) > 0.0f) break;
+            v5 = v6;
         }
-        v1 = v3 < v2;
+        v1 = v4 < v2;
     }
     return v1;
 }

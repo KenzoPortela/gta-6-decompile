@@ -74,18 +74,18 @@ void sub_1418cf8b0(struct s_1418cf8b0_0 *a1, uint8_t a2)
         sub_140cde400(v6);
         v14 = (struct s_1418cf8b0_36 *)sub_144dd7540(*(uint32_u *)v7);
         if (v14 == NULL) {
-            sub_140cde330(v6);
+            sub_140cde330(v6, 0);
         } else if ((uint8_t)sub_14501bf10(v14) == 0) {
-            sub_140cde330(v6);
+            sub_140cde330(v6, 0);
         } else {
             v15 = (struct s_1418cf8b0_37 *)v14->f0x898_64;
             if ((uint64_t)v15 == sub_1407dddb0(*(uint64_u *)(a1->f0x20_64 + 64))) {
-                sub_140cde330(v6);
+                sub_140cde330(v6, 0);
             } else {
-                sub_140cde330(v6);
+                sub_140cde330(v6, 0);
                 if (v15 != NULL) {
-                    if ((uint8_t)VCALL(v15, 62)(v15)   != 0) {
-                        sub_1409ea7e0(v15);
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v15, 62))(v15)   != 0) {
+                        sub_1409ea7e0(v15, 0);
                     }
                 }
             }

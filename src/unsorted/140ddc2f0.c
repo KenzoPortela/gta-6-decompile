@@ -8,7 +8,7 @@
 #include "unsorted/144e98ba0.h"
 #include "unsorted/1453f82d0.h"
 
-void sub_140ddc2f0(uint32_t a1)
+uint64_t sub_140ddc2f0(uint32_t a1)
 {
     struct s_1453f84b0_1 *v1;
     struct s_140ddc330_0 *v2;
@@ -17,19 +17,22 @@ void sub_140ddc2f0(uint32_t a1)
     if (v1 != NULL) {
         v2 = (struct s_140ddc330_0 *)sub_144e98ba0(a1);
         if (v2 != NULL) {
-            sub_140ddc330(v2, v1); return;
+            return sub_140ddc330(v2, v1);
         }
+        v1 = (struct s_1453f84b0_1 *)v2;
     }
-    return;
+    return (uint64_t)v1;
 }
 
-void sub_140ddc330(struct s_140ddc330_0 *a1, struct s_1453f84b0_1 *a2)
+uint64_t sub_140ddc330(struct s_140ddc330_0 *a1, struct s_1453f84b0_1 *a2)
 {
     void *v1;
+    uint64_t v2;
 
     v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
-    if ((uint8_t)sub_1453f84b0(v1, a2) == 0) {
-        return;
+    v2 = sub_1453f84b0(v1, a2);
+    if ((uint8_t)v2 == 0) {
+        return v2;
     }
-    sub_14084ed40(v1, (void *)a1 + 48, (__clobbered_r8 & 0xffffffffffffff00) | (uint8_t)((~a1->f0x10_8 & 0x18) == 0)); return;
+    return sub_14084ed40(v1, (void *)a1 + 48, (__clobbered_r8 & 0xffffffffffffff00) | (uint8_t)((~a1->f0x10_8 & 0x18) == 0));
 }

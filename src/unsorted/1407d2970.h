@@ -55,7 +55,7 @@ extern uint64_t g_14a91d1d0;
 extern uint64_t g_14a91d260;
 extern uint64_t g_14a91d2f0;
 
-void sub_1407d2970(struct s_1407d2970_0 *a1);
+uint64_t sub_1407d2970(struct s_1407d2970_0 *a1);
 void sub_1407d2e80(struct s_1407d2e80_0 *a1);
 void sub_1407d2f70(struct s_1407d2f70_0 *a1, uint64_t a2, uint64_t a3);
 

@@ -6,7 +6,7 @@ uint64_t sub_141c878c0(uint64_t a1, int32_t a2, uint8_t a3, uint8_t a4)
 {
     uint32_t v1;
     bool v2;
-    uint64_t v3, v4, v5, v6, v7;
+    uint64_t v3, v4, v5, v6, v7, v8;
 
     v1 = (uint32_t)a1 << 26;
     v2 = a3 != 0;
@@ -19,25 +19,26 @@ uint64_t sub_141c878c0(uint64_t a1, int32_t a2, uint8_t a3, uint8_t a4)
             v4 = v4 | 0x10000000;
         }
     }
+    v5 = (((uint32_t)a1 & 0x80) + ((uint64_t)((uint32_t)a1 & 0x10) << 2)) | (((uint8_t)a1 & 8) != 0 ? v4 : v4 | 0x100) | (v1 & 0x80000000) | ((uint64_t)((uint32_t)a1 & 0x40) << 34) | (((uint32_t)a1 << 4) & 0x2000);
     if (a2 > -1) {
-        v5 = (uint32_t)(a1 << 1) & 0x10000;
+        v6 = (uint32_t)(a1 << 1) & 0x10000;
     } else {
-        v5 = 2048;
+        v6 = 2048;
     }
-    v6 = (((uint32_t)a1 & 0x80) + ((uint64_t)((uint32_t)a1 & 0x10) << 2)) | (((uint8_t)a1 & 8) != 0 ? v4 : v4 | 0x100) | (v1 & 0x80000000) | ((uint64_t)((uint32_t)a1 & 0x40) << 34) | (((uint32_t)a1 << 4) & 0x2000) | v5;
+    v7 = v5 | v6;
     if ((a1 >> 10) & 1) {
-        v7 = 0x200004000000;
-        return v6 | v7;
+        v8 = 0x200004000000;
+        return v7 | v8;
     }
     if (!((a1 >> 11) & 1)) {
         if (!v2) {
-            return v6 | 0x4000000;
+            return v7 | 0x4000000;
         }
         if (a4 == 0) {
-            v7 = 0x200004000000;
-            return v6 | v7;
+            v8 = 0x200004000000;
+            return v7 | v8;
         }
     }
-    v7 = 0x400000004000000;
-    return v6 | v7;
+    v8 = 0x400000004000000;
+    return v7 | v8;
 }

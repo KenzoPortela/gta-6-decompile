@@ -15,7 +15,7 @@ extern "C" {
 #define s_1457aa9c0_0 s_140003fc0_0
 #define s_1457aaaa0_0 s_1409ce280_0
 #define s_1457aabf0_0 s_140003fc0_0
-#define s_1457aba30_32 s_140003ab0_36
+#define s_1457aba30_32 s_140001140_32
 #define s_1457ac1b0_0 s_140003fc0_0
 #define s_1457ac870_32 s_140014250_35
 #define s_1457ac870_33 s_140014250_35
@@ -25,22 +25,22 @@ extern "C" {
 #define s_1457ade00_0 s_140003fc0_0
 #define s_1457adea0_0 s_140003fc0_0
 #define s_1457af6e0_32 s_140014c60_34
-#define s_1457b0540_32 s_140003ab0_36
+#define s_1457b0540_32 s_140001140_32
 #define s_1457b1760_0 s_140003fc0_0
 #define s_1457b17d0_0 s_140003fc0_0
 #define s_1457b2320_32 s_14005c700_37
 #define s_1457b2320_33 s_14005c700_37
-#define s_1457b2320_34 s_140003ab0_36
-#define s_1457b2320_35 s_140003ab0_36
-#define s_1457b2650_32 s_140003ab0_36
+#define s_1457b2320_34 s_140001140_32
+#define s_1457b2320_35 s_140001140_32
+#define s_1457b2650_32 s_140001140_32
 #define s_1457b3240_0 s_140003fc0_0
 #define s_1457b32d0_0 s_140003fc0_0
 #define s_1457b3550_0 s_140003fc0_0
-#define s_1457b3be0_33 s_140003ab0_36
-#define s_1457b3db0_33 s_140003ab0_36
-#define s_1457b3f80_33 s_140003ab0_36
+#define s_1457b3be0_33 s_140001140_32
+#define s_1457b3db0_33 s_140001140_32
+#define s_1457b3f80_33 s_140001140_32
 #define s_1457b4150_33 s_140007210_32
-#define s_1457b48b0_0 s_14080e220_1
+#define s_1457b48b0_0 s_140a4e3c0_0
 #define s_142bc1ef0_0 s_1400277e0_0
 
 struct s_1457a9e60_0 {
@@ -361,7 +361,7 @@ struct s_140003fc0_0;
 struct s_140003fc0_0;
 struct s_140003fc0_0;
 struct s_141238120_0;
-struct s_14080e220_1;
+struct s_140a4e3c0_0;
 
 extern const uint8_t g_1461ce3d0[];
 extern const uint8_t g_1461ce4e0[];

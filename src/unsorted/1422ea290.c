@@ -2,28 +2,31 @@
 #include "imports.h"
 #include "unsorted/1422ea290.h"
 #include "unsorted/140003fc0.h"
+#include "unsorted/1401ebae0.h"
 #include "unsorted/144d9a260.h"
 #include "unsorted/144fc9930.h"
 #include "unsorted/144fd8e70.h"
 
-void sub_1422ea290(struct s_1422ea290_0 *a1)
+struct s_144fd9d80_16 *sub_1422ea290(struct s_1422ea290_0 *a1)
 {
-    void *v1, *v4;
+    void *v1, *v5;
     uint32_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
+    struct s_144fd9d80_16 *v6;
     uint64_t local_28;
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 * 232;
+        v4 = 0;
         do {
-            v4 = *(ptr_u *)(v1 + v3);
-            if (v4 != NULL) {
-                VCALL(v4, 0)(v4, 1);
+            v5 = *(ptr_u *)(v1 + v4);
+            if (v5 != NULL) {
+                VCALL(v5, 0)(v5, 1);
             }
-            v3 = v3 + 232;
-        } while ((uint64_t)v2 * 232 != v3);
+            v4 = v4 + 232;
+        } while (v3 != v4);
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;
@@ -35,7 +38,7 @@ void sub_1422ea290(struct s_1422ea290_0 *a1)
     a1->f0x8_64 = 0;
     a1->f0x0_32 = 0;
     sub_144fc9930(&local_28, 0);
-    sub_144fd9d80(local_28);
+    v6 = (struct s_144fd9d80_16 *)sub_144fd9d80(local_28);
     a1->f0x8_64 = 0;
-    return;
+    return v6;
 }

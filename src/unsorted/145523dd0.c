@@ -6,9 +6,10 @@
 
 int8_t sub_145523dd0(uint32_t a1)
 {
-    uint32_t v1, v2, v3, v4, v5, v8, v9, v11;
+    uint32_t v1, v2, v3, v4, v5, v8, v10, v12;
     uint64_t v6, v7;
-    uint8_t v10;
+    void *v9;
+    uint8_t v11;
 
     v1 = *(uint32_u *)&g_147bbaaa8;
     if (v1 == 0) {
@@ -27,16 +28,17 @@ int8_t sub_145523dd0(uint32_t a1)
     if (v8 == 0x3fffff) {
         return 0;
     }
-    v9 = v8;
-    v10 = v3;
+    v9 = (void *)(v6 + 4);
+    v10 = v8;
+    v11 = v3;
     do {
-        v10 = v2 == v9;
-        if (v2 == v9) {
-            return v10;
+        v11 = v2 == v10;
+        if (v2 == v10) {
+            return v11;
         }
-        v7 = v3 & (uint32_t)((v6 + 4 + (v7 << 2) - v6) >> 2);
-        v11 = *(uint32_u *)(v6 + (v7 << 2)) & 0x3fffff;
-        v9 = v11;
-    } while (v9 != 0x3fffff);
-    return v10;
+        v7 = v3 & (uint32_t)(((uint64_t)v9 + (v7 << 2) - v6) >> 2);
+        v12 = *(uint32_u *)(v6 + (v7 << 2)) & 0x3fffff;
+        v10 = v12;
+    } while (v10 != 0x3fffff);
+    return v11;
 }

@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14208df20.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/1408f6da0.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/140e5eee0.h"
@@ -15,7 +15,7 @@
 uint64_t sub_14208df20(uint32_t a1, uint32_t a2, uint32_t a3)
 {
     void *v1, *v10;
-    struct s_140e5eee0_0 *v2;
+    struct s_140aeb590_16 *v2;
     uint64_t v3;
     bool v4;
     uint32_t v5, v9, v11, v12, v14;
@@ -32,7 +32,7 @@ uint64_t sub_14208df20(uint32_t a1, uint32_t a2, uint32_t a3)
         v3 = VCALL(v1, 9)(v1, a3);
         v4 = a3 != 0;
         if (v4) {
-            v5 = (uint32_t)VCALL(v1, 9)(v1, 0);
+            v5 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 9))(v1, 0);
         } else {
             v5 = v3;
         }
@@ -43,12 +43,12 @@ uint64_t sub_14208df20(uint32_t a1, uint32_t a2, uint32_t a3)
             v8 = (struct s_1451a42f0_0 *)sub_141c03370(v6, 0xfb9ed3d410edb0d9, 1);
             v6->f0x268_64 = (uint64_t)v8;
             if (v8 != NULL) {
-                v2 = (struct s_140e5eee0_0 *)sub_140aeb590(0, (uint32_t)v3, v8);
+                v2 = (struct s_140aeb590_16 *)sub_140aeb590(0, (uint32_t)v3, v8);
             } else {
                 v2 = NULL;
             }
         } else {
-            v2 = (struct s_140e5eee0_0 *)sub_140aeb590(0, (uint32_t)v3, v7);
+            v2 = (struct s_140aeb590_16 *)sub_140aeb590(0, (uint32_t)v3, v7);
         }
         if (v5 == 0) {
             return (uint64_t)v2;

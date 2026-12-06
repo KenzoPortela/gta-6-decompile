@@ -31,7 +31,7 @@ void sub_140b78ed0(uint64_t a1, float a2)
         return;
     }
     v5 = *(float_u *)&g_14a94bb0c;
-    ((uint64_t (*)(FD_ANYARGS))sub_14088b860)(v1,   &v6);
+    sub_14088b860(v1,   &v6);
     v7 = v5 - v4;
     if (v7 >= 1e-6f) {
         v8 = (v3 - v4) / v7;

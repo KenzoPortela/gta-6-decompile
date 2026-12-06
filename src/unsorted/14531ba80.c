@@ -7,12 +7,12 @@ uint64_t sub_14531ba80(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, u
 {
     struct s_14531ba80_32 *v1, *v2, *v46, *v51;
     int32_t v3;
-    uint64_t v4, v5, v6, v9, v10, v42, v47, v52, v53, v54, v56, v57;
+    uint64_t v4, v5, v6, v9, v10, v42, v47, v52, v53, v54, v55, v57, v58;
     void *v7, *v30, *v37, *v43, *v48;
     bool v8;
     float v11, v12, v15, v19;
     uint128_t v13, v14, v16, v17, v18, v20, v21, v22, v23, v24, v25, v26, v27, v28, v31, v32, v33, v34,
-        v35, v55;
+        v35, v56;
     uint32_t v29, v36, v38, v39, v40, v41, v44, v45, v49, v50;
     uint8_t local_108[80];
 
@@ -23,6 +23,7 @@ uint64_t sub_14531ba80(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, u
     if (v3 < 1) {
         v4 = v3;
     } else {
+        v4 = -(int64_t)v3;
         v5 = 1;
         v6 = 0;
         do {
@@ -71,7 +72,6 @@ uint64_t sub_14531ba80(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, u
             v5 = v5 + 1;
             v6 = v6 + 16;
         } while (v8);
-        v4 = -(int64_t)v3;
     }
     if (v1 == v2) {
         return v4;
@@ -130,19 +130,20 @@ uint64_t sub_14531ba80(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, u
         memcpy(v48 + v52, v52 + v51->f0x8_64, (v50 - v42) << 4);
     }
     if ((uint32_t)v42 != 0) {
-        v53 = 0;
+        v53 = (uint64_t)(uint32_t)v42 << 4;
+        v54 = 0;
         do {
-            v54 = v2->f0x8_64 + v53;
-            v55 = *(uint128_t *)v54;
-            v56 = v1->f0x8_64 + v53;
-            *(uint128_t *)v54 = *(uint128_t *)v56;
-            *(uint128_t *)v56 = v55;
-            v53 = v53 + 16;
-        } while ((uint64_t)(uint32_t)v42 << 4 != v53);
+            v55 = v2->f0x8_64 + v54;
+            v56 = *(uint128_t *)v55;
+            v57 = v1->f0x8_64 + v54;
+            *(uint128_t *)v55 = *(uint128_t *)v57;
+            *(uint128_t *)v57 = v56;
+            v54 = v54 + 16;
+        } while (v53 != v54);
     }
     v4 = v1->f0x0_64;
-    v57 = v2->f0x0_64;
+    v58 = v2->f0x0_64;
     v2->f0x0_64 = v4;
-    v1->f0x0_64 = v57;
+    v1->f0x0_64 = v58;
     return v4;
 }

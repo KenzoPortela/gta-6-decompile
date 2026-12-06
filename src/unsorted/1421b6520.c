@@ -7,9 +7,9 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144fefc30.h"
 
-void sub_1421b6520(void)
+uint64_t sub_1421b6520(void)
 {
-    sub_1421b6530(); return;
+    return sub_1421b6530();
 }
 
 uint128_t sub_1421b6530(void)

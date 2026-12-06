@@ -25,7 +25,7 @@ void sub_141b32e60(struct s_141b32e60_0 *a1)
     a1->f0xb0_32 = 0xffffffff;
     v2 = (struct s_141b32e60_33 *)sub_140087ad0(a1, 0);
     if (v2 != NULL && v2->f0x70_64 != 0) {
-        sub_140d89840((void *)v2 + 88);
+        sub_140d89840((void *)v2 + 88, 0);
     }
     v3 = sub_1450e1520(*(uint32_u *)(a1->f0x10_64 + 156));
     if (v3 != 0) {

@@ -13,7 +13,7 @@
 struct s_14148dce0_0 *sub_14148dce0(struct s_14148dce0_0 *a1, uint32_t a2, uint32_t a3, uint64_t a4, uint8_t a5, uint64_t a6)
 {
     uint8_t v1;
-    uint64_t v2, v8, v9, v10, v14;
+    uint64_t v2, v8, v9, v10, v14, v15;
     uint32_t v3, v5;
     struct s_14148dce0_32 *v4;
     struct s_14148dce0_33 *v6;
@@ -64,11 +64,12 @@ struct s_14148dce0_0 *sub_14148dce0(struct s_14148dce0_0 *a1, uint32_t a2, uint3
                 v12 = a1->f0x30_16;
                 if (v12 != 0) {
                     v13 = (void *)v6->f0x8_64;
-                    v14 = 0;
+                    v14 = (uint32_t)v12 << 4;
+                    v15 = 0;
                     do {
-                        *(uint128_u *)(v9 + v14) = *(uint128_u *)(v13 + v14);
-                        v14 = v14 + 16;
-                    } while ((uint32_t)v12 << 4 != v14);
+                        *(uint128_u *)(v9 + v15) = *(uint128_u *)(v13 + v15);
+                        v15 = v15 + 16;
+                    } while (v14 != v15);
                 }
             }
         }

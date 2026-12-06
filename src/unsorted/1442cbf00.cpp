@@ -23,6 +23,6 @@ void *class_1465cd2e0::vf1(void *a2, struct s_14004dc20_0 *a3)
             v2 = *(uint64_u *)(g_1465d99d0 + ((uint64_t)v3 << 3));
         }
     }
-    *(uint32_u *)a2 = *(uint32_u *)(((char *)((void *)this)) + v2);
+    *(uint32_u *)a2 = *(uint32_u *)((void *)this + v2);
     return a2;
 }

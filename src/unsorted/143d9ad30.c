@@ -15,6 +15,6 @@ void *sub_143d9ad30(void *a1, ...)
     *(uint64_u *)shadow_2 = r8;
     *(uint64_u *)&shadow_2[8] = r9;
     local_10 = (uint64_t)shadow_2;
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a1,   &v1);
+    sub_144fc2180(0, a1,   &v1);
     return (void *)sub_140fea710((uint32_t)v1, 0, 0, shadow_2);
 }

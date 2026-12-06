@@ -9,10 +9,11 @@
 #include "unsorted/1430f42b0.h"
 #include "unsorted/145206a40.h"
 
-void sub_145db0340(struct s_145db0340_0 *a1, void *a2)
+uint64_t sub_145db0340(struct s_145db0340_0 *a1, void *a2)
 {
     uint16_t v1;
     struct s_145db0340_32 *v2;
+    uint64_t v3;
     uint32_t local_44;
     uint32_t local_40;
     uint16_t local_3c;
@@ -27,14 +28,19 @@ void sub_145db0340(struct s_145db0340_0 *a1, void *a2)
     v1 = local_3c;
     if (v1 < *(uint16_u *)&g_14a951d10) {
         v2 = *(ptr_u *)(*(uint64_u *)&g_14a951d08 + ((uint64_t)v1 << 3));
-        if (v2 != NULL) {
+        if (v2 == NULL) {
+            v3 = v1;
+        } else {
             local_44 = 0xffffffff;
             local_38 = *(uint128_t *)a2;
-            if ((uint8_t)sub_14126ceb0(v2, &local_38, &local_44) != 0) {
+            v3 = sub_14126ceb0(v2, &local_38, &local_44);
+            if ((uint8_t)v3 != 0) {
                 sub_1430f6fc0(v2->f0x0_64, v2->f0x8_16, &local_40, a1->f0x8_64 & 0xfffffffffffffff0, local_44, 0);
-                sub_140c8c650(a1, 1, 0xffffffff, local_40, 1, 0, 1);
+                v3 = sub_140c8c650(a1, 1, 0xffffffff, local_40, 1, 0, 1);
             }
         }
+    } else {
+        v3 = v1;
     }
-    return;
+    return v3;
 }

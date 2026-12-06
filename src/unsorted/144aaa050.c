@@ -13,7 +13,7 @@ void sub_144aaa050(void *a1, uint32_t a2)
     v1 = (void *)sub_140e49db0(a2);
     if (v1 == NULL) {
         v2 = 0;
-    } else if ((uint8_t)VCALL(v1, 20)(v1, local_a8)   == 0) {
+    } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 20))(v1, local_a8)   == 0) {
         v2 = 0;
     } else {
         v3 = *(uint32_u *)&local_a8[24];

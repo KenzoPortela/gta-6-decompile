@@ -13,8 +13,8 @@ struct class_1465e8400 *class_1465e8400::vf1()
     if (v1 != NULL) {
         ((struct class_1465e8400 *)(v1))->ctor();
     }
-    sub_141ada480(((struct class_1465e83c0 *)(this)), ((struct class_1465e83c0 *)(v1)));
-    *(uint128_t *)(((char *)((void *)v1)) + 32) = *(uint128_t *)(((char *)((void *)this)) + 32);
+    sub_141ada480(this, v1);
+    *(uint128_t *)((void *)v1 + 32) = *(uint128_t *)((void *)this + 32);
     v1->f0x30_32 = this->f0x30_32;
     return v1;
 }

@@ -26,12 +26,12 @@ struct s_1400016d0_33;
 struct s_144534c90_0;
 struct s_144534cd0_0;
 
-uint128_t sub_144534be0(struct s_144534be0_0 *a1);
+void sub_144534be0(struct s_144534be0_0 *a1);
 __regs_t sub_144534c20(struct s_144534c20_0 *a1);
 uint64_t sub_144534c60(void *a1);
 void sub_144534c90(struct s_144534c90_0 *a1);
 uint64_t sub_144534ca0(void *a1);
-uint128_t sub_144534cd0(struct s_144534cd0_0 *a1);
+void sub_144534cd0(struct s_144534cd0_0 *a1);
 
 #ifdef __cplusplus
 }

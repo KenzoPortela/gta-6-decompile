@@ -43,7 +43,7 @@ extern uint64_t g_1475e7438;
 
 int32_t sub_1412b9300(struct s_1412b9340_0 *a1);
 int32_t sub_1412b9340(struct s_1412b9340_0 *a1);
-uint128_t sub_1412b9680(struct s_1412b9680_0 *a1);
+void sub_1412b9680(struct s_1412b9680_0 *a1);
 void sub_1412b96b0(struct s_1412b96b0_0 *a1, uint32_t a2);
 void sub_1412b9800(uint64_t a1, uint64_t a2);
 

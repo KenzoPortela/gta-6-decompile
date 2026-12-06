@@ -5,9 +5,9 @@
 #include "unsorted/1400738c0.h"
 #include "unsorted/140155f70.h"
 
-void sub_144fff460(struct s_144fff460_0 *a1)
+int8_t sub_144fff460(struct s_144fff460_0 *a1)
 {
-    sub_144fff470(a1->f0x9c_32); return;
+    return sub_144fff470(a1->f0x9c_32);
 }
 
 int8_t sub_144fff470(uint32_t a1)

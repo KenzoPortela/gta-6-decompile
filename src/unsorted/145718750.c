@@ -8,7 +8,7 @@
 #include "unsorted/144ec8b40.h"
 #include "unsorted/1451cc600.h"
 
-void sub_145718750(struct s_1457187d0_0 *a1)
+uint64_t sub_145718750(struct s_1457187d0_0 *a1)
 {
     uint8_t v1;
     uint32_t v2;
@@ -26,7 +26,7 @@ void sub_145718750(struct s_1457187d0_0 *a1)
     } else {
         v3 = sub_145718840(a1, v2);
     }
-    sub_1457187d0(a1, (uint32_t)v3); return;
+    return sub_1457187d0(a1, (uint32_t)v3);
 }
 
 int32_t sub_1457187b0(uint32_t a1)

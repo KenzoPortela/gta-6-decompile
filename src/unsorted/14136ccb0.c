@@ -16,7 +16,7 @@ struct s_14136ccc0_0 *sub_14136ccc0(struct s_14136ccc0_0 *a1)
 {
     uint64_t v1;
 
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v1);
+    sub_144fc2180(0, &g_14678d1bb,   &v1);
     a1->f0x10_32 = v1;
     a1->f0x40_32 = 0;
     a1->f0x30_32 = 0;

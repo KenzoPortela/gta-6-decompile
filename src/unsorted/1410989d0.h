@@ -124,9 +124,9 @@ extern uint64_t g_14788fbf0;
 extern uint32_t g_1498e6384;
 extern uint64_t g_1498e6388;
 
-void sub_1410989d0(void);
+void sub_1410989d0(uint64_t a1, uint64_t a2);
 int8_t sub_141099010(void);
-void sub_141099030(void);
+uint64_t sub_141099030(void);
 void sub_141099120(void);
 void sub_141099140(struct s_141099140_0 *a1);
 void sub_1410992c0(struct s_1410992c0_0 *a1);
@@ -143,7 +143,7 @@ void sub_141099a60(struct s_141099dd0_0 *a1, void *a2, uint16_t a3, void *a4, ui
 void sub_141099ab0(void *a1, int32_t a2);
 void sub_141099b40(void);
 void sub_141099ba0(struct s_141099ba0_0 *a1, struct s_141099ba0_1 *a2);
-uint64_t sub_141099dd0(struct s_141099dd0_0 *a1, void *a2, uint16_t a3, uint64_t a4, uint8_t a5);
+void sub_141099dd0(struct s_141099dd0_0 *a1, void *a2, uint16_t a3, uint64_t a4, uint8_t a5);
 
 #ifdef __cplusplus
 }

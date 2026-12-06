@@ -41,7 +41,7 @@ extern "C" {
 #define s_144f9bce0_0 s_141fee7a0_33
 #define s_144f9bd50_0 s_1402af490_44
 #define s_144f9bdc0_0 s_140450eb0_36
-#define s_144f9be30_0 s_1403aa150_32
+#define s_144f9be30_0 s_1403aa150_16
 #define s_144f9bea0_2 s_144f9bea0_1
 
 struct s_144f9a670_1 {
@@ -189,34 +189,34 @@ struct s_1400f3720_67;
 struct s_141fee7a0_33;
 struct s_1402af490_44;
 struct s_140450eb0_36;
-struct s_1403aa150_32;
+struct s_1403aa150_16;
 struct s_144f9bea0_1;
 
 void sub_144f9a670(struct s_144f9a670_0 *a1, struct s_144f9a670_1 *a2);
 int32_t sub_144f9b690(struct s_144f9b690_0 *a1, uint32_t a2, uint8_t a3);
-uint128_t sub_144f9b6b0(struct s_144f9b6b0_0 *a1, uint128_t a2);
-uint128_t sub_144f9b6d0(struct s_144f9b6d0_0 *a1, uint128_t a2);
-uint128_t sub_144f9b6f0(struct s_144f9b6f0_0 *a1, uint128_t a2);
-uint128_t sub_144f9b710(struct s_144f9b710_0 *a1, uint128_t a2);
-uint128_t sub_144f9b730(struct s_144f9b730_0 *a1, uint128_t a2);
-uint128_t sub_144f9b750(struct s_144f9b750_0 *a1, uint128_t a2);
-uint128_t sub_144f9b770(struct s_144f9b770_0 *a1, uint128_t a2);
-uint128_t sub_144f9b790(struct s_144f9b790_0 *a1, uint128_t a2);
-uint128_t sub_144f9b7b0(struct s_144f9b7b0_0 *a1, uint128_t a2);
-uint128_t sub_144f9b7d0(struct s_144f9b7d0_0 *a1, uint128_t a2);
-uint128_t sub_144f9b7f0(struct s_144f9b7f0_0 *a1, uint128_t a2);
-uint128_t sub_144f9b810(struct s_144f9b810_0 *a1, uint128_t a2);
-uint128_t sub_144f9b830(struct s_144f9b830_0 *a1, uint128_t a2);
+void sub_144f9b6b0(struct s_144f9b6b0_0 *a1, uint128_t a2);
+void sub_144f9b6d0(struct s_144f9b6d0_0 *a1, uint128_t a2);
+void sub_144f9b6f0(struct s_144f9b6f0_0 *a1, uint128_t a2);
+void sub_144f9b710(struct s_144f9b710_0 *a1, uint128_t a2);
+void sub_144f9b730(struct s_144f9b730_0 *a1, uint128_t a2);
+void sub_144f9b750(struct s_144f9b750_0 *a1, uint128_t a2);
+void sub_144f9b770(struct s_144f9b770_0 *a1, uint128_t a2);
+void sub_144f9b790(struct s_144f9b790_0 *a1, uint128_t a2);
+void sub_144f9b7b0(struct s_144f9b7b0_0 *a1, uint128_t a2);
+void sub_144f9b7d0(struct s_144f9b7d0_0 *a1, uint128_t a2);
+void sub_144f9b7f0(struct s_144f9b7f0_0 *a1, uint128_t a2);
+void sub_144f9b810(struct s_144f9b810_0 *a1, uint128_t a2);
+void sub_144f9b830(struct s_144f9b830_0 *a1, uint128_t a2);
 float sub_144f9b850(struct s_144f9b850_0 *a1);
-float sub_144f9b870(struct s_144f9b870_0 *a1, float a2);
-uint128_t sub_144f9b890(struct s_144f9b890_0 *a1, float a2);
-uint128_t sub_144f9b8c0(struct s_144f9b8c0_0 *a1, uint128_t a2);
-uint128_t sub_144f9b8e0(struct s_144f9b8e0_0 *a1, uint128_t a2);
-uint128_t sub_144f9b900(struct s_144f9b900_0 *a1, uint128_t a2);
-uint128_t sub_144f9b920(struct s_144f9b920_0 *a1, uint128_t a2);
-uint128_t sub_144f9b940(struct s_144f9b940_0 *a1, uint128_t a2);
-uint128_t sub_144f9b960(struct s_144f9b960_0 *a1, uint128_t a2);
-uint128_t sub_144f9b980(struct s_144f9b980_0 *a1, uint128_t a2);
+void sub_144f9b870(struct s_144f9b870_0 *a1, float a2);
+void sub_144f9b890(struct s_144f9b890_0 *a1, float a2);
+void sub_144f9b8c0(struct s_144f9b8c0_0 *a1, uint128_t a2);
+void sub_144f9b8e0(struct s_144f9b8e0_0 *a1, uint128_t a2);
+void sub_144f9b900(struct s_144f9b900_0 *a1, uint128_t a2);
+void sub_144f9b920(struct s_144f9b920_0 *a1, uint128_t a2);
+void sub_144f9b940(struct s_144f9b940_0 *a1, uint128_t a2);
+void sub_144f9b960(struct s_144f9b960_0 *a1, uint128_t a2);
+void sub_144f9b980(struct s_144f9b980_0 *a1, uint128_t a2);
 void sub_144f9b9a0(struct s_144f9b9a0_0 *a1, uint128_t a2);
 void sub_144f9ba10(struct s_144f9ba10_0 *a1, uint128_t a2);
 void sub_144f9ba80(struct s_144f9ba80_0 *a1, uint128_t a2);

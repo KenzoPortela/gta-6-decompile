@@ -31,7 +31,7 @@ void *sub_142f65300(struct s_142f65300_0 *a1, uint32_t a2)
     }
     do {
         v5 = (struct s_142f65300_33 *)v4->f0x8_64;
-        if ((uint8_t)VCALL(v5, 1)(v5, 0)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5, 0)   == 0) {
             sub_142f636d0(v5, &local_34);
             if (local_34 == a2) {
                 return (void *)v5;

@@ -8,6 +8,7 @@ extern "C" {
 #define s_14478bd80_32 s_14478b570_32
 #define s_14478c140_32 s_14478b570_32
 #define s_14478b870_1 s_140004550_0
+#define s_14478b870_16 s_1424eadf0_40
 #define s_14478b870_32 s_1424eadf0_40
 #define s_14478bc50_1 s_140fa5050_34
 #define s_14478bc50_2 s_140005a50_0
@@ -72,7 +73,7 @@ void sub_14478b570(struct s_14478b570_0 *a1, struct s_144da0e70_0 *a2, void *a3)
 int32_t sub_14478b750(uint8_t a1, uint8_t a2);
 void sub_14478b770(uint32_t a1, struct s_144f64640_0 *a2, void *a3, void *a4);
 void sub_14478b870(void *a1, struct s_14478b870_1 *a2);
-int32_t sub_14478bc50(void *a1, struct s_14478bc50_1 *a2, struct s_14478bc50_2 *a3);
+void sub_14478bc50(void *a1, struct s_14478bc50_1 *a2, struct s_14478bc50_2 *a3);
 float sub_14478bd50(struct s_14478c900_0 *a1, void *a2, void *a3, uint128_t a4);
 void sub_14478bd80(struct s_14478bd80_0 *a1, uint64_t a2, void *a3, struct s_14478bd80_3 *a4);
 void sub_14478c140(struct s_14478c140_0 *a1, struct s_144da0e70_0 *a2, float a3, void *a4);

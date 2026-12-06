@@ -6,17 +6,17 @@
 #include "unsorted/144efb860.h"
 #include "unsorted/144f62e80.h"
 
-void sub_144970830(struct s_144efb860_0 *a1, uint8_t a2)
+void *sub_144970830(struct s_144efb860_0 *a1, uint8_t a2)
 {
     void *v1;
 
     v1 = *(ptr_u *)(sub_144f62e80(a1) + 48);
     *(uint8_t *)(v1 + 216) = a2;
     *(uint8_t *)(v1 + 217) = 0;
-    return;
+    return v1;
 }
 
-void sub_144970860(void *a1)
+void *sub_144970860(void *a1)
 {
     struct s_144970860_32 *v1;
     uint64_t v2, v4, v5;
@@ -36,6 +36,5 @@ void sub_144970860(void *a1)
             v1 = *(ptr_u *)a1;
         }
     }
-    sub_144970830(*(uint64_u *)(*(uint64_u *)(v3->f0x10_64 + 0x3b30) + 8), (uint8_t)v1->f0x8_32);
-    return;
+    return (void *)sub_144970830(*(uint64_u *)(*(uint64_u *)(v3->f0x10_64 + 0x3b30) + 8), (uint8_t)v1->f0x8_32);
 }

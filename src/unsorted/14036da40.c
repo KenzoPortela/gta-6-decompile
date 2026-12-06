@@ -18,7 +18,7 @@ uint64_t sub_14036da40(struct s_14036da40_0 *a1)
     struct s_14036da40_32 *v1;
     struct s_14036da40_0 *v2;
     uint16_t v3;
-    uint64_t v4, v5, v6;
+    uint64_t v4, v5, v6, v7;
     uint8_t local_68[12];
     uint8_t local_58[12];
     uint64_t local_28;
@@ -42,21 +42,22 @@ uint64_t sub_14036da40(struct s_14036da40_0 *a1)
         v4 = 0;
         v5 = (uint64_t)local_68;
     } else {
+        v6 = (uint32_t)v3 * 48;
         __chkstk();
-        v4 = (uint64_t)local_68 - (uint32_t)v3 * 48;
+        v4 = (uint64_t)local_68 - v6;
         v5 = v4;
     }
     if (v2 != NULL) {
         *(uint64_u *)local_58 = v4;
         *(uint32_u *)&local_58[8] = v3;
-        v6 = v5 - 48;
+        v7 = v5 - 48;
     } else {
         *(uint64_u *)local_58 = v4;
         *(uint32_u *)&local_58[8] = v3;
-        v6 = v5 - 48;
+        v7 = v5 - 48;
         v2 = a1;
     }
-    *(uint64_u *)(v6 + 32) = 0;
+    *(uint64_u *)(v7 + 32) = 0;
     sub_140034860(v2, 1, local_58, a1, 0);
     *(uint64_u *)local_68 = v4;
     *(uint32_u *)&local_68[8] = v3;

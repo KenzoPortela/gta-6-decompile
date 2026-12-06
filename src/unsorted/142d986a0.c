@@ -58,7 +58,7 @@ void sub_142d986a0(uint64_t a1)
             }
             v9 = v8;
         }
-        sub_14121cce0(v6, v9);
+        sub_14121cce0(v6, v9, __noarg);
         v7->f0xfc_32 = (uint32_t)sub_144fd53c0();
     }
     return;

@@ -55,7 +55,7 @@ __regs_t sub_1402ef760(void *a1, uint32_t a2)
     uint128_t xmm0;
     uint64_t v1, v2;
 
-    if (__builtin_expect(!!(a2 != 3), 0)) {
+    if (a2 != 3) {
         if (a2 != 4) {
             return __regs(  88,   xmm0);
         }
@@ -83,7 +83,11 @@ void sub_1402ef780(uint32_t a1)
         return;
     }
     v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v1 << 2));
-    if (((v3 >> 17) & 0x3ff) == a1 >> 22 && (v4 = v2->f0x30_32, (v3 & v4) == v4)) {
+    if (((v3 >> 17) & 0x3ff) != a1 >> 22) {
+        return;
+    }
+    v4 = v2->f0x30_32;
+    if ((v3 & v4) == v4) {
         v5 = (void *)v2->f0x0_64;
         if (v5 != NULL) {
             v6 = (struct s_1402ef780_33 *)sub_1451b7e20(*(uint32_u *)(v5 + v1 * v2->f0x8_32 + 156));

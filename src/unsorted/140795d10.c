@@ -3,7 +3,7 @@
 #include "unsorted/140795d10.h"
 #include "unsorted/14073a4f0.h"
 
-void sub_140795d10(struct s_140795d20_0 *a1, uint64_t a2)
+void sub_140795d10(struct s_140795d20_0 *a1)
 {
     sub_140795d20(a1); return;
 }
@@ -23,7 +23,7 @@ void sub_140795d20(struct s_140795d20_0 *a1)
         sub_140795d90(a1->f0x38_64);
     }
     v3 = (void *)a1->f0x40_64;
-    if (__builtin_expect(!!(v3 != NULL), 0)) {
+    if (v3 != NULL) {
         VCALL(v3, 1)(v3);
         sub_140795d90(a1->f0x40_64); return;
     }

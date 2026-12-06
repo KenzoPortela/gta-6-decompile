@@ -22,16 +22,18 @@ struct class_146678840 *class_146678840::vf0(uint32_t a2)
 
 void sub_140865970(struct class_146678840 *a1)
 {
-    sub_144ea30b0(240, ((struct class_146675620 *)(a1))); return;
+    sub_144ea30b0(240, ((struct class_1466768c0 *)(a1))); return;
 }
 
 void class_14668bc00::ctor()
 {
-    struct s_140865980_32 *v1;
-    uint32_t v2;
+    void *v1;
+    struct s_140865980_32 *v2;
+    uint32_t v3;
 
     this->vt = ((struct class_14668bc00_vtbl *)((void *)&g_14668bc00));
     this->vf1();
+    v1 = ((char *)((void *)this)) + 72;
     sub_144e2aa90(((char *)((void *)this)) + 208);
     sub_144e2aa90(((char *)((void *)this)) + 200);
     sub_144e2aa90(((char *)((void *)this)) + 192);
@@ -48,13 +50,12 @@ void class_14668bc00::ctor()
     sub_144e2aa90(((char *)((void *)this)) + 104);
     sub_144e2aa90(((char *)((void *)this)) + 96);
     sub_144e2aa90(((char *)((void *)this)) + 88);
-    sub_144e29fd0(((struct s_1405283a0_0 *)(((char *)((void *)this)) + 72)));
-    v1 = (struct s_140865980_32 *)this->f0x40_64;
-    if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
-        if (v2 == 1) {
-            VCALL(v1, 0)(v1, 1);
+    sub_144e29fd0(((struct s_1405283a0_0 *)(v1)));
+    v2 = (struct s_140865980_32 *)this->f0x40_64;
+    if (v2 != NULL) {
+        v3 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
+        if (v3 == 1) {
+            VCALL(v2, 0)(v2, 1);
         }
     }
     ((struct class_14668b4c0 *)((struct class_14668b4c0 *)this))->ctor(); return;

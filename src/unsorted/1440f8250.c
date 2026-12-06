@@ -15,6 +15,7 @@ int8_t sub_1440f8250(struct s_1440f8250_0 *a1, struct s_1440f8250_1 *a2)
     uint64_t v4, v6, v14, v15;
     struct s_1440f8250_1 *v5;
     struct s_1440f8250_34 *v11;
+    uint8_t v16;
 
     if (a2 == NULL) {
         return 0;
@@ -59,8 +60,9 @@ int8_t sub_1440f8250(struct s_1440f8250_0 *a1, struct s_1440f8250_1 *a2)
     v14 = (((v9 >> 22) ^ ((v13 >> 17) & 0x3ff)) | ((v13 & v12) ^ v12)) == 0 ? v10 * v11->f0x8_32 + v11->f0x0_64 : 0;
     if (v14 != v6 && v6 != 0 && v14 != 0) {
         v15 = sub_144dc06c0(v2->f0x15b0_32);
+        v16 = 1;
         if ((uint32_t)v15 <= 1999) {
-            return 1;
+            return v16;
         }
     }
     return 0;

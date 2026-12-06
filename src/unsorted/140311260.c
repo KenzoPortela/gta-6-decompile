@@ -44,7 +44,7 @@ void sub_1403112f0(struct s_1403112f0_0 *a1, struct s_1403112f0_1 *a2)
     struct s_1403112f0_33 *v3;
 
     v1 = (struct s_1403112f0_32 *)a2->f0x18_64;
-    if (__builtin_expect(!!((void *)v1 == a2), 0)) {
+    if ((void *)v1 == a2) {
         v2 = 0;
         a1->f0x0_64 = v2;
     } else {

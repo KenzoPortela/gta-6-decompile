@@ -14,16 +14,16 @@ int32_t class_1461b1bf0::vf1(void *a2, void *a3, struct s_1400fcfb0_32 *a4)
 {
     struct s_141b0f490_32 *v1;
     void *v2;
-    int32_t v3, v9;
+    int32_t v3, v9, v13;
     uint64_t v4, v7;
-    uint32_t v5, v6, v8, v10, v11, v12, v13;
+    uint32_t v5, v6, v8, v10, v11, v12, v14;
     uint32_t local_58;
     uint8_t local_44[4];
     uint8_t local_40[4];
     uint32_t local_3c;
 
     sub_141b19fe0(local_44);
-    if ((uint8_t)VCALL(a4, 0)(a4, local_44)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a4, 0))(a4, local_44)   == 0) {
         return 1;
     }
     sub_14066a3d0(local_40);
@@ -79,8 +79,9 @@ int32_t class_1461b1bf0::vf1(void *a2, void *a3, struct s_1400fcfb0_32 *a4)
     case 4:
         v11 = a4->f0xc_32;
         v12 = a4->f0x10_32;
+        v13 = v3 - v11 - v12;
         sub_14148f5a0(this, v1, v11, v12);
-        if ((int32_t)(v3 - v11 - v12) < 1) {
+        if (v13 < 1) {
             v6 = 2;
         } else {
             sub_1422e5460(v1, v2, v11, 0);
@@ -88,8 +89,8 @@ int32_t class_1461b1bf0::vf1(void *a2, void *a3, struct s_1400fcfb0_32 *a4)
         }
         break;
     case 5:
-        v13 = a4->f0xc_32;
-        sub_1422e4460(v1, v13, v13);
+        v14 = a4->f0xc_32;
+        sub_1422e4460(v1, v14, v14);
         v6 = 2;
         break;
     default:

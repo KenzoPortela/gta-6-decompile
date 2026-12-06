@@ -188,7 +188,7 @@
 #include "unsorted/145de1320.h"
 #include "unsorted/145de1330.h"
 
-void sub_145c7cbf0(void)
+int32_t sub_145c7cbf0(void)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30;
@@ -1678,7 +1678,7 @@ void sub_145c7cbf0(void)
     *(ptr_u *)&g_1499a4f00 = (void *)sub_145aa9010;
     *(ptr_u *)&g_1499a4f08 = (void *)&g_1499a4ef0;
     *(ptr_u *)&g_14abce390 = (void *)&g_1499a4f00;
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "VFX_TRANSMISSION_OLD",   &v23);
+    sub_144fc2180(0, "VFX_TRANSMISSION_OLD",   &v23);
     *(uint64_u *)&g_1499a4f20 = 0;
     *(uint16_u *)&g_1499a4f28 = 0;
     *(uint16_u *)&g_1499a4f2a = 0;
@@ -2589,5 +2589,5 @@ void sub_145c7cbf0(void)
     *(ptr_u *)&g_14abce390 = (void *)&g_1499a69c0;
     *(uint64_u *)&g_1499a69a8 = v30;
     *(ptr_u *)&g_1499a69c8 = (void *)&g_1499a69b0;
-    atexit(sub_14404ecf0); return;
+    return atexit(sub_14404ecf0);
 }

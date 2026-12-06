@@ -9,7 +9,7 @@ int8_t class_14633c140::vf34()
 {
     struct s_141fc9c00_32 *v1;
 
-    if ((uint32_t)this->vt->vf26(this)   == 0) {
+    if (((uint32_t (*)(FD_ANYARGS))this->vt->vf26)(this)   == 0) {
         v1 = (struct s_141fc9c00_32 *)sub_1450c0e90(this->f0x28_32);
         if (v1 != NULL) {
             return v1->f0x41c_32 != 0x3e7d5826;

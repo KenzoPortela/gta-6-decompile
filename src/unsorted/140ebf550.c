@@ -17,7 +17,7 @@ int32_t sub_140ebf550(void *a1, void *a2, uint64_t a3)
     v3 = 0;
     for (;;) {
         v4 = *(uint16_u *)(a2 + (v2 << 1));
-        if ((uint32_t)((fn_t)v1)(v4)   == 0) break;
+        if (((uint32_t (*)(FD_ANYARGS))((fn_t)v1))(v4)   == 0) break;
         v5 = (uint32_t)v3 << 4;
         v6 = sub_140ebe790(v4);
         if ((uint32_t)(v6 - 48) > 9) {

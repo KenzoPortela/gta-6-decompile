@@ -39,7 +39,7 @@ uint64_t class_1465e2180__vf14(struct class_1465e2180 *self)
     if (v3 != (uint64_t)class_1463ce850__vf63) {
         return ((fn_t)v3)(v1, v2, class_1463ce850__vf63);
     }
-    return class_1463ce850__vf63((struct class_1463ce850 *)__noarg, v2);
+    return class_1463ce850__vf63((struct class_1463ce850 *)__noarg, v2, class_1463ce850__vf63);
 }
 
 uint64_t class_1463ce850__vf63(uint64_t a1, struct class_14633bb20 *a2)
@@ -53,7 +53,7 @@ uint64_t class_1463ce850__vf63(uint64_t a1, struct class_14633bb20 *a2)
     v1 = *(ptr_u *)a2->f0x8_64;
     v2 = *(uint64_u *)(v1->f0x0_64 + 256);
     if (v2 == (uint64_t)class_1462e68f0__vf32) {
-        return sub_144e258f0(v1);
+        return sub_144e258f0(v1, 32);
     }
     return ((fn_t)v2)(v1, class_1462e68f0__vf32);
 }

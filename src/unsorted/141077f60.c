@@ -9,7 +9,7 @@
 #include "unsorted/1425a3930.h"
 #include "unsorted/144fcb2d0.h"
 
-void sub_141077f60(struct s_141077f60_0 *a1)
+uint64_t sub_141077f60(struct s_141077f60_0 *a1)
 {
     uint64_t v1, v2, v3, v4, v5;
     uint64_t local_10;
@@ -27,7 +27,7 @@ void sub_141077f60(struct s_141077f60_0 *a1)
     }
     v5 = sub_141077fe0(v1 + 8);
     *(uint64_u *)a1->f0x8_64 = v5;
-    return;
+    return v5;
 }
 
 uint64_t sub_141077fe0(struct s_141078010_0 *a1)
@@ -42,10 +42,12 @@ uint64_t sub_141077fe0(struct s_141078010_0 *a1)
 void sub_141078010(struct s_141078010_0 *a1)
 {
     uint64_t v1;
+    uint32_t v2;
 
     v1 = a1->f0x8_64;
+    v2 = (uint32_t)v1 & 3;
     sub_144fcb2d0(&g_1498ca514, 256, "0x%I64x", *(uint64_u *)((v1 & 0xfffffffffffffff8) + 16));
-    if (((uint32_t)v1 & 3) == 1) {
+    if (v2 == 1) {
         sub_1425a7300(&g_1498ca514, "[]");
     }
     if ((a1->f0x8_8 & 2) != 0) {

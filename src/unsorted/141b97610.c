@@ -18,6 +18,7 @@ void sub_141b97610(struct s_141b97610_0 *a1, uint32_t a2)
     struct s_141b97610_32 *v1, *v4;
     struct s_141b97610_33 *v2;
     struct s_14071aa20_0 *v3;
+    void *v5;
 
     v1 = (struct s_141b97610_32 *)a1->f0x88_64;
     if (v1 != NULL && v1->f0x4c_32 == a2) {
@@ -30,6 +31,7 @@ void sub_141b97610(struct s_141b97610_0 *a1, uint32_t a2)
     if (v4 != NULL) {
         sub_1414a7eb0(v2, v4);
     }
+    v5 = (void *)a1 + 128;
     if (v3 == NULL) {
         sub_144d9dab0(&g_149e40620);
         v3 = NULL;
@@ -37,5 +39,5 @@ void sub_141b97610(struct s_141b97610_0 *a1, uint32_t a2)
         sub_1416fe580(v3);
         sub_144d9dab0(&g_149e40620);
     }
-    sub_141f98300((void *)a1 + 128, v3); return;
+    sub_141f98300(v5, v3); return;
 }

@@ -3,10 +3,10 @@
 #include "unsorted/140467d20.h"
 #include "unsorted/140467d30.h"
 
-void sub_140467d20(void *a1, struct s_140467d20_1 *a2)
+int8_t sub_140467d20(void *a1, struct s_140467d20_1 *a2)
 {
     struct s_140467d40_0 *v1;
 
     v1 = (struct s_140467d40_0 *)a2->f0x40_64;
-    sub_140467d30(v1, *(uint8_t *)a1); return;
+    return sub_140467d30(v1, *(uint8_t *)a1);
 }

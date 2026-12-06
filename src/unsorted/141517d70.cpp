@@ -17,13 +17,13 @@ struct class_1461ad750 *class_1461ad750::ctor(uint32_t a2, uint64_t a3, uint32_t
     v2 = (struct s_141517d70_32 *)a6;
     v3 = a7;
     ((struct class_1461ad520 *)((struct class_1461ad520 *)this))->ctor_2(a2);
-    this->vt = ((struct class_1461ad750_vtbl *)((void *)&g_1461ad750));
+    this->vt = (void *)&g_1461ad750;
     this->f0x10_64 = a3;
     this->f0x18_32 = a4;
     this->f0x1c_32 = 0;
     this->f0x20_64 = *(uint64_u *)v1;
     if (v2 == NULL) {
-        sub_140438820(((char *)((void *)this)) + 40);
+        sub_140438820((void *)this + 40);
     } else {
         this->f0x28_64 = v2->f0x0_64;
         this->f0x30_64 = v2->f0x8_64;

@@ -39,7 +39,10 @@ int8_t sub_142f56520(uint32_t a1, uint32_t a2)
     }
     v7 = a2 & 0x1ffff;
     v8 = *(uint32_u *)(v3 + ((uint64_t)v7 << 2));
-    if ((~v8 & v4) != 0 || (v8 & 0x7fe0000) != (a2 & 0xfffe0000)) {
+    if ((~v8 & v4) != 0) {
+        return 0;
+    }
+    if ((v8 & 0x7fe0000) != (a2 & 0xfffe0000)) {
         return 0;
     }
     v9 = v1->f0x8_32;

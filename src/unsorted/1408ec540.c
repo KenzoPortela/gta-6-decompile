@@ -33,7 +33,7 @@ int32_t sub_1408ec540(struct s_1408ec540_0 *a1, struct s_1408ec540_1 *a2)
         return v2 == 0 ? (uint32_t)0 : 6;
     }
     v4 = (void *)a2->f0x20_64;
-    if ((uint8_t)VCALL(v4, 16)(v4, &g_148fe3020)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 16))(v4, &g_148fe3020)   != 0) {
         return 0;
     }
     if (v2 != 0 || a2->f0x30_8 != 3) {

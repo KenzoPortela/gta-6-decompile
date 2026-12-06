@@ -10,11 +10,12 @@ void sub_144969da0(uint32_t a1)
     sub_144366360(a1); return;
 }
 
-void sub_144969db0(struct s_144969db0_0 *a1)
+void *sub_144969db0(struct s_144969db0_0 *a1)
 {
     uint64_t v1, v3, v4;
     struct s_144969db0_32 *v2;
     uint128_t v5;
+    void *v6;
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce178;
@@ -28,8 +29,9 @@ void sub_144969db0(struct s_144969db0_0 *a1)
             v2 = (struct s_144969db0_32 *)local_10;
         }
     }
-    ((void (*)(FD_ANYARGS))sub_144969da0)(*(uint32_u *)(v2->f0x10_64 + 40),   &v5);
+    sub_144969da0(*(uint32_u *)(v2->f0x10_64 + 40),   &v5);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v5;
-    return;
+    v6 = (void *)a1->f0x8_64;
+    *(uint32_u *)v6 = v5;
+    return v6;
 }

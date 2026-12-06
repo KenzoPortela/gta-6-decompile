@@ -30,17 +30,17 @@ void sub_141f8be10(uint32_t a1)
             }
             v6 = 0;
             do {
-                if (v3 == v6) goto continue_141f8be63;
+                if (v3 == v6) goto continue_b7;
                 v7 = *(uint32_u *)(v1 + (v6 << 3) + 7);
                 if (v7 == v5->f0xe0_32) {
                     *(uint32_u *)(v4 + 11) = v7;
-                    goto break_141f8be71;
+                    goto break_b10;
                 }
-            continue_141f8be63:
+            continue_b7:
                 v6 = v6 + 1;
             } while (v2 != v6);
         }
-    break_141f8be71:
+    break_b10:
         v3 = v3 + 1;
     } while (v3 != v2);
     return;

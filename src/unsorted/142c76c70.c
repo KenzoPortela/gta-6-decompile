@@ -3,11 +3,10 @@
 #include "unsorted/142c76c70.h"
 #include "unsorted/140001000.h"
 #include "unsorted/14003c8e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/1400b1780.h"
 #include "unsorted/14014ede0.h"
-#include "unsorted/1401774e0.h"
 #include "unsorted/141095fa0.h"
-#include "unsorted/141408f50.h"
 #include "unsorted/1425571c0.h"
 #include "unsorted/144d9a260.h"
 
@@ -94,7 +93,7 @@ void *sub_142c76e50(struct s_142c76e50_0 *a1)
     if (v1 != NULL) {
         return (void *)v1;
     }
-    v1 = (struct s_142c76e50_32 *)sub_144d9c160(160);
+    v1 = (struct s_142c76e50_32 *)sub_144d9c160(160, 16);
     if (v1 == NULL) {
         v2 = (struct s_142c76e50_32 *)a1->f0x570_64;
         a1->f0x570_64 = 0;
@@ -115,7 +114,7 @@ void *sub_142c76e50(struct s_142c76e50_0 *a1)
             }
         }
     }
-    sub_144d9c130(v2);
+    sub_144d9c130(v2, 160);
     return (void *)a1->f0x570_64;
 }
 

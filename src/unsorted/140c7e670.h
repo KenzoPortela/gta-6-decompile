@@ -21,7 +21,7 @@ struct class_146523ca0;
 
 extern uint32_t g_149aa31e8;
 
-uint64_t sub_140c7e670(struct class_146523ca0 *a1, void *a2);
+void sub_140c7e670(struct class_146523ca0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

@@ -88,12 +88,12 @@ struct s_140433210_33;
 struct s_140014c20_0;
 struct s_140014c20_0;
 
-void sub_143194a00(struct s_143194a00_0 *a1);
-void sub_143194a80(struct s_143194a80_0 *a1);
-void sub_143194b00(struct s_143194b00_0 *a1);
+uint64_t sub_143194a00(struct s_143194a00_0 *a1);
+uint64_t sub_143194a80(struct s_143194a80_0 *a1);
+int8_t sub_143194b00(struct s_143194b00_0 *a1);
 void sub_143194b90(void *a1);
 void sub_143194c20(void *a1);
-void sub_143194cb0(struct s_143194cb0_0 *a1);
+int8_t sub_143194cb0(struct s_143194cb0_0 *a1);
 void sub_143194d50(void *a1);
 void sub_143194dd0(uint32_t a1, uint32_t a2);
 int32_t sub_143194e60(uint32_t a1, uint32_t a2, uint32_t a3, void *a4);

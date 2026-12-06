@@ -99,12 +99,12 @@ struct s_140007b80_0;
 struct s_140005030_32;
 struct s_140007b80_0;
 
-void sub_1438269a0(struct s_1438269a0_0 *a1);
-void sub_143826a10(struct s_143826a10_0 *a1);
-void sub_143826a80(struct s_143826a80_0 *a1);
-void sub_143826ae0(struct s_143826ae0_0 *a1);
-void sub_143826b40(struct s_143826b40_0 *a1);
-void sub_143826ba0(struct s_143826ba0_0 *a1);
+uint64_t sub_1438269a0(struct s_1438269a0_0 *a1);
+uint64_t sub_143826a10(struct s_143826a10_0 *a1);
+uint64_t sub_143826a80(struct s_143826a80_0 *a1);
+uint64_t sub_143826ae0(struct s_143826ae0_0 *a1);
+uint64_t sub_143826b40(struct s_143826b40_0 *a1);
+uint64_t sub_143826ba0(struct s_143826ba0_0 *a1);
 void sub_143826c00(struct s_143826c00_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4);
 void sub_143826c90(struct s_143826c90_0 *a1, uint64_t a2, uint8_t a3);
 void sub_143826cf0(struct s_143826cf0_0 *a1, void *a2);

@@ -8,13 +8,16 @@
 
 void sub_1458101a0(struct s_144ec2da0_0 *a1, uint128_t a2, uint32_t a3)
 {
-    float v1;
+    bool v1, v3;
+    float v2;
     uint8_t local_60[8];
     uint128_t local_58;
 
-    if (!f32_lessgreater(as_f32((uint32_t)a2), 0.0f) && !f32_unordered(as_f32((uint32_t)a2), 0.0f)) {
-        v1 = as_f32((uint32_t)sub_145334cd0(a1));
-        if (v1 == 0.0f) {
+    v1 = f32_unordered(as_f32((uint32_t)a2), 0.0f);
+    if (!f32_lessgreater(as_f32((uint32_t)a2), 0.0f) && !v1) {
+        v2 = as_f32((uint32_t)sub_145334cd0(a1));
+        v3 = f32_unordered(v2, 0.0f);
+        if (!f32_lessgreater(v2, 0.0f) && !v3) {
             return;
         }
     }

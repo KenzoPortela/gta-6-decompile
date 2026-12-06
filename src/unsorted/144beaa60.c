@@ -5,7 +5,7 @@
 #include "unsorted/140007b80.h"
 #include "unsorted/1401175d0.h"
 #include "unsorted/1403731f0.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/140e5eee0.h"
 #include "unsorted/141074e60.h"
@@ -18,14 +18,14 @@
 
 void sub_144beaa60(struct s_144beaa60_0 *a1, void *a2)
 {
-    uint64_t v1, v2, v3, v4, v5, v6, v12, v18, v19, v22, v26, v30;
-    struct s_144beaa60_32 *v7;
+    struct s_144beaa60_32 *v1, *v20;
+    uint64_t v2, v3, v4, v5, v6, v12, v18, v19, v22, v26, v30;
+    struct s_144beaa60_33 *v7;
     struct s_140373390_0 *v8;
     void *v9, *v10, *v16, *v34;
     uint32_t v11, v14, v15, v21, v24, v25, v28, v29, v32, v33;
-    struct s_144beaa60_33 *v13;
+    struct s_144beaa60_34 *v13;
     struct s_144ef3fe0_0 *v17;
-    struct s_144beaa60_34 *v20;
     float v23;
     struct s_144beaa60_35 *v27;
     struct s_144beaa60_36 *v31;
@@ -33,10 +33,10 @@ void sub_144beaa60(struct s_144beaa60_0 *a1, void *a2)
     uint8_t local_80[16];
     uint8_t local_70[24];
 
-    v1 = sub_140aeb590(0, 32, &g_14abc47d8);
-    *(uint64_u *)a2 = v1;
+    v1 = (struct s_144beaa60_32 *)sub_140aeb590(0, 32, &g_14abc47d8);
+    *(ptr_u *)a2 = v1;
     v2 = *(uint64_u *)&g_14abce178;
-    if (((v2 + 0x1fffff >= v1) & (v2 <= v1)) == 1) {
+    if (((v2 + 0x1fffff >= (uint64_t)v1) & (v2 <= (uint64_t)v1)) == 1) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)a2 - v3;
         if (((v4 > 0xffffff) | ((uint64_t)a2 < v3)) == 0) {
@@ -50,7 +50,7 @@ void sub_144beaa60(struct s_144beaa60_0 *a1, void *a2)
     if (v5 == 0) {
         return;
     }
-    v7 = (struct s_144beaa60_32 *)sub_14526e340(local_70);
+    v7 = (struct s_144beaa60_33 *)sub_14526e340(local_70);
     if (v7 == NULL) {
         return;
     }
@@ -97,7 +97,7 @@ void sub_144beaa60(struct s_144beaa60_0 *a1, void *a2)
                     v24 = f32_to_i64_trunc(v23 + v23);
                     v22 = (v21 == v24) + v24;
                 }
-                v20 = (struct s_144beaa60_34 *)sub_140aeb590(v21, v22, v20->f0x20_64);
+                v20 = (struct s_144beaa60_32 *)sub_140aeb590(v21, v22, v20->f0x20_64);
                 sub_1410752f0(v20, *(uint64_u *)a2);
             }
             sub_140e5eee0(v20, local_80);

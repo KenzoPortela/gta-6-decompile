@@ -9,7 +9,7 @@
 #include "unsorted/1409e4590.h"
 #include "unsorted/1409e4610.h"
 
-void sub_1409e42c0(struct s_1409e43b0_0 *a1, uint32_t a2, uint8_t a3, uint32_t a4, uint8_t a5, uint32_t a6, uint32_t a7, uint32_t a8)
+uint64_t sub_1409e42c0(struct s_1409e43b0_0 *a1, uint32_t a2, uint8_t a3, uint32_t a4, uint8_t a5, uint32_t a6, uint32_t a7, uint32_t a8)
 {
     uint8_t v1;
     uint128_t v2, v3, v4;
@@ -26,5 +26,5 @@ void sub_1409e42c0(struct s_1409e43b0_0 *a1, uint32_t a2, uint8_t a3, uint32_t a
     sub_1409e4390(a1, v4);
     sub_1409e4390(a1, v3);
     sub_1409e4390(a1, v2);
-    sub_1409e4590(a1, 0); return;
+    return sub_1409e4590(a1, 0);
 }

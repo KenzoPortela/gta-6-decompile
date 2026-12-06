@@ -377,7 +377,7 @@ void sub_1442200a0(struct s_1442200a0_0 *a1);
 void sub_144220640(void *a1, struct s_144220640_1 *a2, void *a3);
 float sub_1442207f0(struct s_1442207f0_0 *a1);
 int32_t sub_1442211d0(struct s_1442211d0_0 *a1, void *a2, void *a3);
-int32_t sub_144221880(struct s_144221880_0 *a1, uint32_t a2);
+void sub_144221880(struct s_144221880_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

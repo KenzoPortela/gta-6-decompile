@@ -7,20 +7,21 @@
 #include "unsorted/1400686d0.h"
 #include "unsorted/144eaee50.h"
 
-void class_1463763a0::vf24(struct s_1400682f0_1 *a2, struct s_1400682f0_2 *a3)
+int32_t class_1463763a0::vf24(struct s_1400682f0_1 *a2, struct s_1400682f0_2 *a3)
 {
     struct s_1400686d0_0 *v1;
     float v2, v8, v9;
-    uint128_t v3, v4, v5, v6, v7, v10, v11, v12, v13, v21, v22, v23, v24, v25, v33, v34, v35;
+    uint128_t v3, v4, v5, v6, v7, v10, v11, v12, v13, v21, v22, v23, v24, v25, v35, v36, v37;
     struct s_1400682f0_32 *v14;
     struct s_140068600_0 *v15;
     uint16_t v16;
     struct s_1400682f0_33 *v17;
-    uint32_t v18, v19, v36;
-    uint64_t v20, v30, v31, v32, v37;
+    uint32_t v18, v19, v38, v40;
+    uint64_t v20, v31, v32, v33, v34;
     int32_t v26, v28;
     bool v27;
-    struct s_140068600_0 *v29;
+    void *v29, *v39;
+    struct s_140068600_0 *v30;
     uint8_t local_328[48];
     uint128_t local_2f8;
     uint128_t local_2e8;
@@ -91,25 +92,27 @@ void class_1463763a0::vf24(struct s_1400682f0_1 *a2, struct s_1400682f0_2 *a3)
                 v18 = v28;
             } while (v18 != 0 || v17 != NULL);
             if (v19 != 0) {
-                v29 = ((struct s_140068600_0 *)(*(ptr_u *)&local_328[40]));
-                v30 = 0;
-                v31 = a3->f0x28_32;
+                v29 = ((char *)((void *)a3)) + 44;
+                v30 = ((struct s_140068600_0 *)(*(ptr_u *)&local_328[40]));
+                v31 = (uint64_t)v19 << 4;
+                v32 = 0;
+                v33 = a3->f0x28_32;
                 do {
-                    v32 = (uint64_t)local_328 + v30;
-                    v33 = *(uint128_t *)(v32 + 192);
-                    v34 = *(uint32_u *)(v32 + 204);
-                    v35 = v_shuffle32x4(v34, v34, 0, 0, 0, 0);
-                    local_2f8 = v_fadd32x4(v35, v33);
-                    local_2e8 = v_fsub32x4(v33, v35);
-                    sub_1400685d0(v29, ((struct s_140068600_1 *)(local_2bc)), &local_2e8, &local_2f8);
-                    v36 = v31 + 1;
-                    v30 = v30 + 16;
-                    a3->f0x28_32 = v36;
-                    v37 = (uint64_t)a3 + 44 + (uint64_t)(uint32_t)v31 * 36;
-                    *(uint32_u *)(v37 + 32) = *(uint32_u *)&local_2bc[32];
-                    *(v256_u *)v37 = *(v256_u *)local_2bc;
-                    v31 = v36;
-                } while ((uint64_t)v19 << 4 != v30);
+                    v34 = (uint64_t)local_328 + v32;
+                    v35 = *(uint128_t *)(v34 + 192);
+                    v36 = *(uint32_u *)(v34 + 204);
+                    v37 = v_shuffle32x4(v36, v36, 0, 0, 0, 0);
+                    local_2f8 = v_fadd32x4(v37, v35);
+                    local_2e8 = v_fsub32x4(v35, v37);
+                    sub_1400685d0(v30, ((struct s_140068600_1 *)(local_2bc)), &local_2e8, &local_2f8);
+                    v38 = v33 + 1;
+                    v32 = v32 + 16;
+                    a3->f0x28_32 = v38;
+                    v39 = ((char *)(v29)) + (uint64_t)(uint32_t)v33 * 36;
+                    *(uint32_u *)(((char *)(v39)) + 32) = *(uint32_u *)&local_2bc[32];
+                    *(v256_u *)v39 = *(v256_u *)local_2bc;
+                    v33 = v38;
+                } while (v31 != v32);
             }
         }
         v15 = ((struct s_140068600_0 *)(*(ptr_u *)&local_328[40]));
@@ -117,7 +120,8 @@ void class_1463763a0::vf24(struct s_1400682f0_1 *a2, struct s_1400682f0_2 *a3)
     local_298 = v4;
     local_288 = v3;
     sub_1400685d0(v15, ((struct s_140068600_1 *)(local_278)), &local_288, &local_298);
-    a3->f0x20_32 = *(uint32_u *)&local_278[32];
+    v40 = *(uint32_u *)&local_278[32];
+    a3->f0x20_32 = v40;
     *(v256_u *)a3 = *(v256_u *)local_278;
-    return;
+    return v40;
 }

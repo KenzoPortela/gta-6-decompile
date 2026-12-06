@@ -92,9 +92,8 @@ int8_t sub_14516e2d0(struct s_14516e2d0_0 *a1, uint32_t a2)
             v10 = v7;
             break;
         }
-        v11 = *(uint32_u *)v6;
+        v11 = atomic_cas32(v6, (uint32_t)v8, (uint32_t)(v8 + 1));
         v12 = (uint32_t)v8 == v11;
-        *(uint32_u *)v6 = v12 ? (uint32_t)(v8 + 1) : v11;
         v9 = v12 ? v8 : (uint64_t)v11;
         if ((uint32_t)v8 == v11) {
             v13 = *(ptr_u *)(g_1484ce148 + v2);

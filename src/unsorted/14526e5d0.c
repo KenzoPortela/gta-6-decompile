@@ -57,7 +57,7 @@ uint64_t sub_14526e620(struct s_14526e620_0 *a1, struct s_1404381d0_0 *a2)
         if ((uint8_t)v4 != 0) {
             v1 = (struct s_14526e620_32 *)v4;
         } else {
-            v1 = (struct s_14526e620_32 *)sub_140e21f70(v3, *(uint64_u *)((void *)v1 + 1864));
+            v1 = (struct s_14526e620_32 *)sub_140e21f70(v3, *(uint64_u *)((void *)v1 + 1864), 0);
             if ((uint8_t)(uint64_t)v1 == 0) {
                 a1->f0x256_8 = a1->f0x256_8 & 0xdf;
             }

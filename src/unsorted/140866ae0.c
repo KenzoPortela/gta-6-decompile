@@ -12,19 +12,19 @@ void sub_140866af0(struct s_140866af0_0 *a1)
 {
     uint64_t v1, v2, v3, v4;
 
-    if (__builtin_expect(!!(a1 == NULL), 1)) {
+    if (a1 == NULL) {
         return;
     }
     a1->f0x9c_32 = 0;
     v1 = a1->f0xa0_64;
-    if (__builtin_expect(!!(v1 != 0), 0)) {
+    if (v1 != 0) {
         sub_144d9c130(v1);
     }
     a1->f0x98_32 = 0;
     a1->f0xa0_64 = 0;
     a1->f0x8c_32 = 0;
     v2 = a1->f0x90_64;
-    if (__builtin_expect(!!(v2 != 0), 0)) {
+    if (v2 != 0) {
         sub_144d9c130(v2);
     }
     a1->f0x88_32 = 0;
@@ -41,5 +41,5 @@ void sub_140866af0(struct s_140866af0_0 *a1)
     if (v4 != 0) {
         sub_144d9c130(v4);
     }
-    sub_144d9c130(a1); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 168); return;
 }

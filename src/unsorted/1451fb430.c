@@ -17,11 +17,11 @@ int8_t sub_1451fb430(struct s_1451fb430_0 *a1, struct s_1451fb430_1 *a2)
     uint64_t rsi;
     uint64_t rdi;
     uint64_t rbx;
-    uint32_t v1, v3, v4, v6, v8;
-    uint64_t v2, v9;
-    void *v5;
-    struct s_1451fb430_32 *v7;
-    uint8_t v10;
+    uint32_t v1, v4, v5, v7, v9;
+    uint64_t v2, v3, v10, v11;
+    void *v6;
+    struct s_1451fb430_32 *v8;
+    uint8_t v12;
     uint64_t local_38;
     uint64_t local_30;
     uint64_t local_28;
@@ -41,33 +41,35 @@ int8_t sub_1451fb430(struct s_1451fb430_0 *a1, struct s_1451fb430_1 *a2)
     if (v1 == 0) {
         return 0;
     }
+    v2 = (((uint64_t)v1 << 3) + 15) & 0xfffffffffffffff0;
     __chkstk();
-    v2 = (uint64_t)&local_38 - ((((uint64_t)v1 << 3) + 15) & 0xfffffffffffffff0);
-    v3 = 0;
+    v3 = (uint64_t)&local_38 - v2;
     v4 = 0;
+    v5 = 0;
     do {
-        v5 = *(ptr_u *)((void *)a2 + a2->f0x10_32 * v3 + 40);
-        if ((uint8_t)sub_140343c50(a1->f0x8_64, v5, 0) == 0) {
-            *(ptr_u *)(v2 + ((uint64_t)v4 << 3)) = v5;
-            v4 = v4 + 1;
+        v6 = *(ptr_u *)((void *)a2 + a2->f0x10_32 * v4 + 40);
+        if ((uint8_t)sub_140343c50(a1->f0x8_64, v6, 0) == 0) {
+            *(ptr_u *)(v3 + ((uint64_t)v5 << 3)) = v6;
+            v5 = v5 + 1;
         }
-        v6 = v3 + 1;
-        v3 = v6;
-    } while (v3 < a2->f0x8_32);
-    if (v4 != 0) {
-        v7 = (struct s_1451fb430_32 *)a1->f0x8_64;
-        v8 = v7->f0x64_32 + v4;
-        if (v7->f0x60_32 < v8) {
-            sub_1451fb510((void *)v7 + 96, v8);
+        v7 = v4 + 1;
+        v4 = v7;
+    } while (v4 < a2->f0x8_32);
+    if (v5 != 0) {
+        v8 = (struct s_1451fb430_32 *)a1->f0x8_64;
+        v9 = v8->f0x64_32 + v5;
+        if (v8->f0x60_32 < v9) {
+            sub_1451fb510((void *)v8 + 96, v9);
         }
-        v9 = 0;
+        v10 = (uint64_t)v5 << 3;
+        v11 = 0;
         do {
-            sub_140343d20(a1->f0x8_64, *(uint64_u *)(v2 + v9));
-            v9 = v9 + 8;
-        } while ((uint64_t)v4 << 3 != v9);
-        v10 = 1;
+            sub_140343d20(a1->f0x8_64, *(uint64_u *)(v3 + v11));
+            v11 = v11 + 8;
+        } while (v10 != v11);
+        v12 = 1;
     } else {
-        v10 = 0;
+        v12 = 0;
     }
-    return v10;
+    return v12;
 }

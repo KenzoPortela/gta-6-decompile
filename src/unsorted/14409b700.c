@@ -3,9 +3,8 @@
 #include "unsorted/14409b700.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140358c00.h"
+#include "unsorted/14044f900.h"
 #include "unsorted/1410c8f20.h"
-#include "unsorted/143210fb0.h"
-#include "unsorted/144077970.h"
 #include "unsorted/14409b7f0.h"
 #include "unsorted/144f97130.h"
 #include "unsorted/144fb5b20.h"
@@ -16,8 +15,8 @@
 void sub_14409b700(struct s_14409b700_0 *a1, struct s_144fb5b20_1 *a2)
 {
     struct s_14409b700_33 *v1;
-    uint64_t v2, v3, v5;
-    struct s_144fcb220_0 *v4;
+    uint64_t v2, v4, v5;
+    struct s_144fcb220_0 *v3;
 
     v1 = (struct s_14409b700_33 *)sub_144f97130(104);
     if (v1 != NULL) {
@@ -37,13 +36,13 @@ void sub_14409b700(struct s_14409b700_0 *a1, struct s_144fb5b20_1 *a2)
         sub_144fb5b70(v1, "Items", 1);
     }
     v2 = a1->f0x18_64;
-    v3 = (uint64_t)a1->f0x14_32 & 0x7fffffff;
-    if (v3 != 0) {
-        v4 = (struct s_144fcb220_0 *)(v2 != 1 ? v2 + (uint64_t)a1 + 24 : 0);
-        v5 = v3 << 4;
+    v3 = (struct s_144fcb220_0 *)(v2 != 1 ? v2 + (uint64_t)a1 + 24 : 0);
+    v4 = (uint64_t)a1->f0x14_32 & 0x7fffffff;
+    if (v4 != 0) {
+        v5 = v4 << 4;
         do {
-            sub_14409b7f0(v1, v4);
-            v4 = (void *)v4 + 16;
+            sub_14409b7f0(v1, v3);
+            v3 = (void *)v3 + 16;
             v5 = v5 - 16;
         } while (v5 != 0);
     }

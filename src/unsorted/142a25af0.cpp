@@ -18,7 +18,7 @@ struct s_142a25af0_0 *sub_142a25af0(struct s_142a25af0_0 *a1, uint32_t a2)
     a1->f0x18_64 = (uint64_t)&g_1461aa930;
     a1->f0x20_64 = (uint64_t)&g_1461aa940;
     a1->f0x28_64 = (uint64_t)&g_1461aa950;
-    sub_144fb0750(((void *)(a1->f0x80_64)));
+    sub_144fb0750(a1->f0x80_64);
     a1->f0x0_64 = (uint64_t)&g_1463175c0;
     a1->f0x8_64 = (uint64_t)&g_14619e6c8;
     a1->f0x10_64 = (uint64_t)&g_1461aa920;
@@ -39,7 +39,7 @@ struct s_142a25af0_0 *sub_142a25af0(struct s_142a25af0_0 *a1, uint32_t a2)
     }
     ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)a1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(a1)));
+        sub_144d9c130(a1, 176);
     }
     return a1;
 }

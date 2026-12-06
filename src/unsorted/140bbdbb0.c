@@ -57,7 +57,7 @@ int8_t sub_140bbdbb0(struct s_140bbdbb0_0 *a1, int32_t a2, float a3, void *a4, u
     if (v5 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v5, 22)(v5)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 22))(v5)   == 0) {
         return 0;
     }
     v6 = (struct s_140bbdbb0_34 *)v5->f0x170_64;

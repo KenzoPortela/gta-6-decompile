@@ -110,7 +110,7 @@ struct s_143153110_0 *sub_143153110(struct s_143153110_0 *a1);
 void sub_143153140(struct s_143153140_0 *a1);
 int32_t sub_143153170(void *a1, uint16_t a2);
 void *sub_1431535f0(uint32_t a1);
-void sub_1431536c0(void *a1);
+uint64_t sub_1431536c0(void *a1);
 void sub_143153720(struct s_143153720_0 *a1);
 int8_t sub_143153990(uint64_t a1, uint64_t a2);
 

@@ -89,7 +89,7 @@ struct s_14060a860_0;
 extern uint8_t g_14a94f9c0;
 
 int8_t sub_14060a5a0(struct s_14060a5a0_0 *a1, void *a2, int32_t a3, struct s_14060a5a0_3 *a4);
-uint128_t sub_14060a860(struct s_14060a860_0 *a1);
+void sub_14060a860(struct s_14060a860_0 *a1);
 int32_t sub_14060a890(uint32_t a1);
 
 #ifdef __cplusplus

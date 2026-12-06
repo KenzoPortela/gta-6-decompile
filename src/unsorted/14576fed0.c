@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14576fed0.h"
-#include "unsorted/1401ff730.h"
+#include "unsorted/140066af0.h"
 #include "unsorted/1403b4dc0.h"
 #include "unsorted/1403c8350.h"
 #include "unsorted/140a53010.h"
@@ -28,7 +28,7 @@ void sub_14576fed0(struct class_1463b57f0 *a1, struct s_14576fed0_1 *a2)
     if (v1 == NULL) {
         return;
     }
-    if ((uint8_t)a1->vt->vf36(a1, 0)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))a1->vt->vf36)(a1, 0)   == 0) {
         return;
     }
     if ((uint8_t)sub_14159e370(a1, v1) != 0) {

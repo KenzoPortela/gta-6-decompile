@@ -6,11 +6,11 @@
 struct class_146555288 *class_146555288::ctor()
 {
     this->f0x8_32 = 0;
-    this->vt = ((struct class_146555288_vtbl *)((void *)&g_146555288));
-    *(uint64_u *)(((char *)((void *)this)) + 16) = 0xa0000000a;
-    *(uint64_u *)(((char *)((void *)this)) + 24) = 0xa0000000a;
-    *(uint64_u *)(((char *)((void *)this)) + 32) = 0xa0000000a;
-    *(uint64_u *)(((char *)((void *)this)) + 40) = 10;
+    this->vt = (void *)&g_146555288;
+    *(uint64_u *)((void *)this + 16) = 0xa0000000a;
+    *(uint64_u *)((void *)this + 24) = 0xa0000000a;
+    *(uint64_u *)((void *)this + 32) = 0xa0000000a;
+    *(uint64_u *)((void *)this + 40) = 10;
     this->f0x34_64 = 0x300000000;
     this->f0x2f_32 = 0;
     this->f0x3c_8 = 0;

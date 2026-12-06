@@ -3,7 +3,7 @@
 #include "unsorted/141353ae0.h"
 #include "unsorted/145244870.h"
 
-uint128_t sub_141353ae0(void *a1, uint128_t a2, uint128_t a3)
+void sub_141353ae0(void *a1, uint128_t a2, uint128_t a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15;
     uint128_t local_78;
@@ -24,5 +24,6 @@ uint128_t sub_141353ae0(void *a1, uint128_t a2, uint128_t a3)
     v14 = v_select32x4(v_eq32x4(v12, 0), v13, v11);
     v15 = v_select32x4(v_sub32x4(0, v12), v13, v11);
     local_78 = v_shuffle32x4(0, v_shuffle32x4(v_select32x4(v_eq32x4(v7 & u128(0x200000002, 0x200000002), 0), v14, v14 ^ u128(0x8000000080000000, 0x8000000080000000)), v_select32x4(v_eq32x4(v_sub32x4(v7, v_eq32x4(v6, v6)) & u128(0x200000002, 0x200000002), 0), v15, v15 ^ u128(0x8000000080000000, 0x8000000080000000)), 0, 4, 1, 5), 0, 1, 6, 7);
-    return sub_145244870(a1, &local_78);
+    sub_145244870(a1, &local_78);
+    return;
 }

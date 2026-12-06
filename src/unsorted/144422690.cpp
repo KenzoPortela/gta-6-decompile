@@ -12,7 +12,7 @@ int8_t class_146605db0::vf4()
     uint8_t v6;
 
     v1 = *(uint32_u *)(*(uint64_u *)(*(uint64_u *)&g_149dc5c28 + 176) + ((uint64_t)this->f0x10_32 << 2));
-    v2 = (uint32_t)sub_145351dc0(((struct s_14012ea30_0 *)(&g_14ab5cdc0)), 1970);
+    v2 = (uint32_t)sub_145351dc0(&g_14ab5cdc0, 1970);
     v3 = v2 - v1;
     if (v2 > v1) {
         v4 = v3 / 0x15180;

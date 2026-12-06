@@ -53,10 +53,10 @@ struct s_1437a1900_0;
 
 extern uint64_t g_146bbc780;
 
-int32_t sub_1437a1900(struct s_1437a1900_0 *a1);
+void sub_1437a1900(struct s_1437a1900_0 *a1);
 void sub_1437a1980(struct s_1437a1980_0 *a1);
 struct class_14659e650 *sub_1437a1a20(void);
-void sub_1437a1a30(void);
+struct s_1437a1a80_0 *sub_1437a1a30(void);
 void sub_1437a1a60(uint64_t a1, struct s_1437a1a80_0 *a2);
 void sub_1437a1a70(uint64_t a1, struct s_1437a1980_0 *a2);
 struct s_1437a1a80_0 *sub_1437a1a80(struct s_1437a1a80_0 *a1);

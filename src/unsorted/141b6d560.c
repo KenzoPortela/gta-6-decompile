@@ -7,9 +7,9 @@
 
 struct s_141b6d560_0 *sub_141b6d560(struct s_141b6d560_0 *a1, struct s_141b6d560_1 *a2)
 {
-    uint32_t v1, v7;
-    void *v2, *v3, *v5, *v6, *v8, *v10;
-    uint64_t v4, v9;
+    uint32_t v1, v8;
+    void *v2, *v3, *v6, *v7, *v9, *v11;
+    uint64_t v4, v5, v10;
 
     *(uint128_u *)a1 = 0;
     v1 = a2->f0x4_32;
@@ -19,29 +19,30 @@ struct s_141b6d560_0 *sub_141b6d560(struct s_141b6d560_0 *a1, struct s_141b6d560
     v2 = (void *)a2->f0x8_64;
     sub_14586fd90(a1, v1);
     v3 = (void *)a1->f0x8_64;
-    v4 = 0;
+    v4 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
+    v5 = 0;
     do {
-        v5 = v3 + v4;
-        if (v5 == NULL) goto continue_b7;
-        *(uint128_u *)v5 = 0;
-        v6 = v2 + v4;
-        v7 = *(uint32_u *)(v6 + 4);
-        if (v7 != 0) {
-            v8 = *(ptr_u *)(v6 + 8);
-            v9 = ((uint64_t)v7 << 2) + ((uint64_t)v7 << 3);
-            v10 = (void *)sub_144d9c140(4, v9);
-            *(ptr_u *)(v5 + 8) = v10;
-            if (v10 == NULL) {
+        v6 = v3 + v5;
+        if (v6 == NULL) goto continue_b7;
+        *(uint128_u *)v6 = 0;
+        v7 = v2 + v5;
+        v8 = *(uint32_u *)(v7 + 4);
+        if (v8 != 0) {
+            v9 = *(ptr_u *)(v7 + 8);
+            v10 = ((uint64_t)v8 << 2) + ((uint64_t)v8 << 3);
+            v11 = (void *)sub_144d9c140(4, v10);
+            *(ptr_u *)(v6 + 8) = v11;
+            if (v11 == NULL) {
                 __trap("bp");
             }
-            *(uint32_u *)v5 = v7;
-            memcpy(v10, v8, v9);
-            *(uint32_u *)(v5 + 4) = v7;
+            *(uint32_u *)v6 = v8;
+            memcpy(v11, v9, v10);
+            *(uint32_u *)(v6 + 4) = v8;
         }
-        *(uint64_u *)(v5 + 16) = *(uint64_u *)(v6 + 16);
+        *(uint64_u *)(v6 + 16) = *(uint64_u *)(v7 + 16);
     continue_b7:
-        v4 = v4 + 24;
-    } while (((uint64_t)v1 << 3) + ((uint64_t)v1 << 4) != v4);
+        v5 = v5 + 24;
+    } while (v4 != v5);
     a1->f0x4_32 = v1;
     return a1;
 }

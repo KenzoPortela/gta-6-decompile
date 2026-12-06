@@ -6,13 +6,13 @@
 #include "unsorted/140ca40b0.h"
 #include "unsorted/140ed5ec0.h"
 
-int8_t sub_142141570(struct s_142141570_0 *a1, void *a2, uint8_t a3, uint128_t a4)
+void sub_142141570(struct s_142141570_0 *a1, void *a2, uint8_t a3, uint128_t a4)
 {
-    uint64_t v1, v19;
-    uint128_t v2, v3, v4, v5, v6, v8, v9, v10, v11, v12, v13, v14;
-    float v7, v16, v17;
+    uint64_t v1, v22;
+    uint128_t v2, v3, v4, v5, v6, v8, v9, v10, v11, v12, v13, v14, v20, v21;
+    float v7, v16, v17, v18;
     struct s_142141570_32 *v15;
-    uint8_t v18, v20, v21;
+    uint8_t v19, v23;
     uint128_t local_88;
 
     v1 = sub_140885d90();
@@ -38,12 +38,14 @@ int8_t sub_142141570(struct s_142141570_0 *a1, void *a2, uint8_t a3, uint128_t a
         v2 = v4;
     }
     v15 = (struct s_142141570_32 *)a1->f0x10_64;
-    v16 = v15->f0x24_f32;
-    v17 = v15->f0x28_f32;
-    v18 = v15->f0x1_8;
-    v19 = sub_140aa6380(a1->f0xec_32, a1->f0xf0_64);
-    v20 = a1->f0x21c_8;
-    v21 = (((uint8_t)v19 ^ 1) & v18 & ((v15->f0x3_8 ^ 1) | ((v20 & 2) == 0)) & ((a3 != 0) | (uint8_t)(v_fcmp_ugt32x4(insert128(v2, as_u32(as_f32((uint32_t)v2) * as_f32((uint32_t)v2) * v7), 0, 32), (uint128_t)as_u32(v16 * v16)) | v_fcmp_ugt32x4(a4, (uint128_t)as_u32(v17 * v17))))) << 2;
-    a1->f0x21c_8 = (v20 & 0xfb) | v21;
-    return v21;
+    v16 = as_f32((uint32_t)v2) * as_f32((uint32_t)v2);
+    v17 = v15->f0x24_f32;
+    v18 = v15->f0x28_f32;
+    v19 = v15->f0x1_8;
+    v20 = (uint128_t)as_u32(v17 * v17);
+    v21 = (uint128_t)as_u32(v18 * v18);
+    v22 = sub_140aa6380(a1->f0xec_32, a1->f0xf0_64);
+    v23 = a1->f0x21c_8;
+    a1->f0x21c_8 = (v23 & 0xfb) | ((((uint8_t)v22 ^ 1) & v19 & ((v15->f0x3_8 ^ 1) | ((v23 & 2) == 0)) & ((a3 != 0) | (uint8_t)(v_fcmp_ugt32x4(insert128(v2, as_u32(v16 * v7), 0, 32), v20) | v_fcmp_ugt32x4(a4, v21)))) << 2);
+    return;
 }

@@ -28,7 +28,7 @@ float sub_144432070(struct s_144432070_0 *a1)
         v5 = v3 & 0xffff000000000000;
         v6 = (struct s_144432070_32 *)a1->f0x10_64;
     } else {
-        ((uint64_t (*)(FD_ANYARGS))sub_1401c0010)(v1, v2->f0xc_16,   &v4);
+        sub_1401c0010(v1, v2->f0xc_16,   &v4);
         v6 = (struct s_144432070_32 *)a1->f0x10_64;
         v7 = v6->f0x10_32;
         v3 = v7 + (v7 == 0);

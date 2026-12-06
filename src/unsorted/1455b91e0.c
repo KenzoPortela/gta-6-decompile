@@ -20,9 +20,9 @@ int8_t sub_1455b91e0(struct s_1455b91e0_0 *a1, struct s_1455b91e0_1 *a2)
         v2 = a2->f0x28_f32;
     }
     v3 = (struct s_1455b91e0_32 *)a2->f0x20_64;
-    v4 = (uint8_t)VCALL(v3, 1)(v3, 0xe20e974)   != 0 ? v3 : NULL;
+    v4 = ((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0xe20e974)   != 0 ? v3 : NULL;
     v5 = (struct s_1455b91e0_32 *)a2->f0x20_64;
-    if ((uint8_t)VCALL(v5, 1)(v5, 0xc9f0d617)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5, 0xc9f0d617)   == 0) {
         if (v4 == NULL) {
             return 0;
         }

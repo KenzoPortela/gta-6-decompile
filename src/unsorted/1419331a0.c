@@ -5,7 +5,7 @@
 #include "unsorted/14154ded0.h"
 #include "unsorted/1419331f0.h"
 
-void sub_1419331a0(struct s_1419331a0_0 *a1)
+int32_t sub_1419331a0(struct s_1419331a0_0 *a1)
 {
     uint32_t v1;
 
@@ -16,5 +16,5 @@ void sub_1419331a0(struct s_1419331a0_0 *a1)
     if (a1->f0x140_64 != 0) {
         sub_1410f65f0((void *)a1 + 320, (void *)a1 + 328);
     }
-    sub_1419331f0(a1, 5); return;
+    return sub_1419331f0(a1, 5);
 }

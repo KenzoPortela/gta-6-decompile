@@ -42,27 +42,27 @@ int8_t sub_1450089b0(struct s_145008a20_0 *a1)
 int8_t sub_145008a20(struct s_145008a20_0 *a1, uint8_t a2)
 {
     int32_t v1;
-    uint8_t v2, v5;
-    uint64_t v3;
-    void *v4;
+    uint8_t v2, v3;
+    uint64_t v4;
+    void *v5;
     bool v6;
 
     v1 = a1->f0x25dc_32;
     if (v1 < 1) {
         v2 = 0;
     } else {
-        v3 = (int64_t)v1 + 1;
+        v3 = (uint32_t)1 << (a2 & 7);
+        v4 = (int64_t)v1 + 1;
         v2 = 1;
         do {
-            v4 = (void *)a1 + (v3 << 2);
-            v5 = (uint32_t)1 << (a2 & 7);
-            v6 = (*(uint8_t *)(v4 + 9669) & v5) != 0;
+            v5 = (void *)a1 + (v4 << 2);
+            v6 = (*(uint8_t *)(v5 + 9669) & v3) != 0;
             v2 = v6;
-            if (v6 || ((*(uint8_t *)(v4 + 9670) & v5) != 0 && *(uint8_t *)(v4 + 9671) != 1)) {
+            if (v6 || ((*(uint8_t *)(v5 + 9670) & v3) != 0 && *(uint8_t *)(v5 + 9671) != 1)) {
                 return v2;
             }
-            v3 = v3 - 1;
-        } while (v3 > 1);
+            v4 = v4 - 1;
+        } while (v4 > 1);
     }
     return v2;
 }

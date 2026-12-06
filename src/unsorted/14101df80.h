@@ -4,9 +4,9 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_14101e060_0 s_1406af460_1
-#define s_14101e060_32 s_1400bf940_32
+#define s_14101e060_32 s_1400bf940_16
 #define s_14101e060_33 s_140001440_34
-#define s_14101e060_34 s_1400bf940_32
+#define s_14101e060_34 s_1400bf940_16
 #define s_14101e060_35 s_140001440_34
 
 struct s_14101e020_0 {
@@ -31,7 +31,7 @@ extern uint32_t g_14a4a0254;
 
 void sub_14101df80(void);
 void sub_14101e020(struct s_14101e020_0 *a1);
-void sub_14101e060(struct s_14101e060_0 *a1, void *a2);
+uint64_t sub_14101e060(struct s_14101e060_0 *a1, void *a2);
 void sub_14101e2e0(struct s_14101e2e0_0 *a1);
 
 #ifdef __cplusplus

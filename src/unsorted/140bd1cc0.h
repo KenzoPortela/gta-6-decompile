@@ -21,10 +21,10 @@ extern uint8_t g_147f0e088[];
 extern uint32_t g_147f0e090;
 extern uint8_t g_14a15e008[];
 
-uint128_t sub_140bd1cc0(void);
+void sub_140bd1cc0(void);
 float sub_140bd1f70(void);
 int8_t sub_140bd1f80(void);
-uint128_t sub_140bd1fb0(void *a1, void *a2, uint128_t a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint32_t a10);
+void sub_140bd1fb0(void *a1, void *a2, uint128_t a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint32_t a10);
 
 #ifdef __cplusplus
 }

@@ -22,7 +22,7 @@ void sub_1439968c0(struct s_1439968c0_0 *a1)
     void *v1, *v6, *v20, *v22, *v33, *v36;
     uint32_t v2, v16, v17, v18, v28, v35;
     struct s_1439968c0_32 *v3;
-    uint64_t v4, v5, v23, v24, v25, v37;
+    uint64_t v4, v5, v23, v24, v25, v37, v38;
     uint8_t v7, v8, v9, v10, v11, v12, v13, v15, v19, v29, v30, v32;
     struct s_1439968c0_33 *v14;
     uint16_t v21, v26;
@@ -93,17 +93,16 @@ void sub_1439968c0(struct s_1439968c0_0 *a1)
     if (v18 != 0) {
         v20 = (void *)a1->f0x158_64;
         v21 = v14->f0xe0_16;
-        v22 = v20;
+        v22 = v20 + ((uint64_t)v18 << 3);
         v23 = v18;
         do {
-            v24 = *(uint64_u *)v22 + 1124;
+            v24 = *(uint64_u *)v20 + 1124;
             v23 = (v23 & 0xffffffffffff0000) | *(uint16_u *)v24;
             for (;;) {
                 if ((uint16_t)v23 <= v21) break;
                 v25 = (uint32_t)v23;
-                v26 = *(uint16_u *)v24;
+                v26 = atomic_cas16(v24, (uint16_t)v23, v21);
                 v27 = (uint16_t)v23 == v26;
-                *(uint16_u *)v24 = v27 ? v21 : v26;
                 v28 = v27 ? v25 : (v25 & 0xffffffffffff0000) | v26;
                 if ((uint16_t)v23 == (uint16_t)v28) {
                     v23 = v28;
@@ -111,8 +110,8 @@ void sub_1439968c0(struct s_1439968c0_0 *a1)
                 }
                 v23 = v28;
             }
-            v22 = v22 + 8;
-        } while ((uint64_t)v22 != (uint64_t)v20 + ((uint64_t)v18 << 3));
+            v20 = v20 + 8;
+        } while (v20 != v22);
     }
     v29 = a1->f0x2f0_8;
     sub_144f3f630(a1, (uint8_t)((uint8_t)v17 < 4 ? (v19 == 0 ? (uint32_t)(uint8_t)(2 - ((uint8_t)v17 < 3)) : 0) : 3));
@@ -146,13 +145,14 @@ void sub_1439968c0(struct s_1439968c0_0 *a1)
     v35 = a1->f0x154_32;
     if (v35 != 0) {
         v36 = (void *)a1->f0x158_64;
-        v37 = 0;
+        v37 = (uint64_t)v35 << 3;
+        v38 = 0;
         do {
-            if (*(uint64_u *)(*(uint64_u *)(v36 + v37) + 792) != 0) {
+            if (*(uint64_u *)(*(uint64_u *)(v36 + v38) + 792) != 0) {
                 return;
             }
-            v37 = v37 + 8;
-        } while ((uint64_t)v35 << 3 != v37);
+            v38 = v38 + 8;
+        } while (v37 != v38);
     }
     sub_140cfb550(v34, v17);
     return;

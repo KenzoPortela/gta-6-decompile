@@ -40,7 +40,7 @@ void sub_145caec00(struct s_145caec00_0 *a1)
     if (0.9f > *(float_u *)(a1->f0x1160_64 + 104)) {
         return;
     }
-    ((int8_t (*)(FD_ANYARGS))sub_14553f3e0)(a1, local_998,   &v1);
+    sub_14553f3e0(a1, local_998,   &v1);
     v2 = (struct s_145caec00_33 *)sub_1452cd380(a1->f0x110_64);
     v3 = (struct s_145caec00_34 *)sub_1450f21c0(v2->f0x9c_32);
     if (v3 == NULL) {

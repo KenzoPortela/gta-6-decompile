@@ -7,7 +7,7 @@
 #include "unsorted/144dd9c90.h"
 #include "unsorted/1452cbb00.h"
 
-void class_14662d490::vf31()
+struct s_1400b2010_0 *class_14662d490::vf31()
 {
     void *v1;
     struct s_144dd9c90_0 *v2;
@@ -17,7 +17,7 @@ void class_14662d490::vf31()
     v2 = (struct s_144dd9c90_0 *)VCALL(v1, 45)(v1);
     v3 = (struct s_1452cda60_0 *)sub_144dd9c90(v2, 0x172feb5a);
     if (v3 == NULL) {
-        return;
+        return v3;
     }
-    sub_1452cda60(v3, v2, 0, 1); return;
+    return sub_1452cda60(v3, v2, 0, 1);
 }

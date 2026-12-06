@@ -22,7 +22,7 @@ struct s_1423cd4a0_0;
 
 extern const uint8_t g_1461cff40[];
 
-void sub_1423cd4a0(struct s_1423cd4a0_0 *a1);
+uint64_t sub_1423cd4a0(struct s_1423cd4a0_0 *a1);
 struct s_1423cd4a0_0 *sub_1423cd640(struct s_1423cd4a0_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

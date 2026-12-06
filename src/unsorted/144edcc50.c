@@ -6,9 +6,10 @@
 __regs_t sub_144edcc50(void *a1, uint128_t a2, uint8_t a3)
 {
     uint128_t v1, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
-        v22, v23, v24, v27;
+        v22, v23, v24, v28;
     uint64_t v2;
-    float v25, v26, v28;
+    bool v25;
+    float v26, v27, v29;
     uint128_t local_88;
 
     v1 = *(uint128_t *)a1;
@@ -40,13 +41,14 @@ __regs_t sub_144edcc50(void *a1, uint128_t a2, uint8_t a3)
         v24 = v_fmul32x4(v_select32x4(v_fcmp_oeq32x4(v13, v16), v_select32x4(v_fcmp_olt32x4(0, v14), u128(0x3fc90fdb3fc90fdb, 0x3fc90fdb3fc90fdb), u128(0xbfc90fdbbfc90fdb, 0xbfc90fdbbfc90fdb)), v_select32x4(v_fcmp_olt32x4(v13, v16), v_fadd32x4(v23, v_select32x4(v_fcmp_olt32x4(v14, 0), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb))), v23)), ~v11 & u128(0x3f8000003f800000, 0x3f8000003f800000));
         v3 = v_shuffle64x2(v24, v24, 1, 2);
         if (a3 != 0) {
-            if (f32_lessgreater(as_f32((uint32_t)a2), 0.0f) || f32_unordered(as_f32((uint32_t)a2), 0.0f)) {
-                v25 = as_f32((uint32_t)v3) + as_f32((uint32_t)a2);
-                v26 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v25), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
-                fmodf(v26 + v25, 6.2831855f);
-                v28 = as_f32((uint32_t)v27) - v26;
+            v25 = f32_unordered(as_f32((uint32_t)a2), 0.0f);
+            if (f32_lessgreater(as_f32((uint32_t)a2), 0.0f) || v25) {
+                v26 = as_f32((uint32_t)v3) + as_f32((uint32_t)a2);
+                v27 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v26), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
+                fmodf(v27 + v26, 6.2831855f,   &v28);
+                v29 = as_f32((uint32_t)v28) - v27;
                 v2 = __clobbered_rax;
-                v3 = v_select32x4(insert128(v27, (uint32_t)-(int32_t)(v28 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v27, as_u32(v28), 0, 32));
+                v3 = v_select32x4(insert128(v28, (uint32_t)-(int32_t)(v29 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v28, as_u32(v29), 0, 32));
             }
         }
     }

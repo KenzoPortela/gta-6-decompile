@@ -39,9 +39,9 @@ float sub_144c1f790(struct s_144c1f790_0 *a1, uint8_t a2, uint8_t a3)
     int32_t v4;
     struct s_144c1f790_36 *v5;
     uint16_t v6, v33;
-    uint128_t v7, v8, v9, v16, v17, v39;
-    uint32_t v10, v19, v22, v26, v27, v29, v37;
-    v256_t v11, v12, v13, v14, v15;
+    uint32_t v7, v11, v19, v22, v26, v27, v29, v37;
+    uint128_t v8, v9, v10, v16, v17, v39;
+    v256_t v12, v13, v14, v15;
     uint64_t v18, v20, v25, v34, v36;
     void *v21, *v24, *v32, *v38, *v40;
     bool v28;
@@ -72,21 +72,21 @@ float sub_144c1f790(struct s_144c1f790_0 *a1, uint8_t a2, uint8_t a3)
                 if (a3 == 0) {
                     v4 = (uint32_t)v6 + 1;
                 } else {
-                    v7 = 0;
+                    v7 = (uint32_t)v6 & 0xfffffff8;
                     v8 = 0;
-                    v9 = v_add16x8(v_shuffle16x8((uint128_t)(uint16_t)v2, (uint128_t)(uint16_t)v2, 0, 0, 0, 0, 0, 0, 0, 0), u128(0x7000600050004, 0x3000200010000));
-                    v10 = (uint32_t)((uint64_t)v6 + 8) & 0xfffffff8;
+                    v9 = 0;
+                    v10 = v_add16x8(v_shuffle16x8((uint128_t)(uint16_t)v2, (uint128_t)(uint16_t)v2, 0, 0, 0, 0, 0, 0, 0, 0), u128(0x7000600050004, 0x3000200010000));
+                    v11 = (uint32_t)((uint64_t)v6 + 8) & 0xfffffff8;
                     do {
-                        v11 = concat256_128(v8, v7);
-                        v12 = v_add32x8(v11, and256(v_zext16to32x8(v_eq16x8(v9, 0) ^ v_eq32x4(xmm6, xmm6)), v256(0x100000001, 0x100000001, 0x100000001, 0x100000001)));
-                        v7 = trunc128_256(v12);
-                        v8 = extract128_256(v12, 128);
-                        v9 = v_add16x8(v9, u128(0x8000800080008, 0x8000800080008));
-                        v10 = v10 - 8;
-                    } while (v10 != 0);
-                    v13 = zext256_32((uint32_t)v6 & 0xfffffff8);
-                    v14 = or256(v_shuffle32x8(v13, v13, 0, 0, 0, 0, 0, 0, 0, 0), *(v256_u *)&g_145f43820);
-                    v15 = v_select32x8(v_eq32x8(v14, v_umin32x8(v14, v_shuffle32x8(zext256_16(v6), zext256_16(v6), 0, 0, 0, 0, 0, 0, 0, 0))), v12, v11);
+                        v12 = concat256_128(v9, v8);
+                        v13 = v_add32x8(v12, and256(v_zext16to32x8(v_eq16x8(v10, 0) ^ v_eq32x4(xmm6, xmm6)), v256(0x100000001, 0x100000001, 0x100000001, 0x100000001)));
+                        v8 = trunc128_256(v13);
+                        v9 = extract128_256(v13, 128);
+                        v10 = v_add16x8(v10, u128(0x8000800080008, 0x8000800080008));
+                        v11 = v11 - 8;
+                    } while (v11 != 0);
+                    v14 = or256(v_shuffle32x8(zext256_32(v7), zext256_32(v7), 0, 0, 0, 0, 0, 0, 0, 0), *(v256_u *)&g_145f43820);
+                    v15 = v_select32x8(v_eq32x8(v14, v_umin32x8(v14, v_shuffle32x8(zext256_16(v6), zext256_16(v6), 0, 0, 0, 0, 0, 0, 0, 0))), v13, v12);
                     v16 = v_add32x4(v_shuffle32x4(extract128_256(v15, 128), trunc128_256(v15), 0, 2, 4, 6), v_shuffle32x4(extract128_256(v15, 128), trunc128_256(v15), 1, 3, 5, 7));
                     v17 = v_add32x4(v_shuffle32x4(v16, v16, 0, 2, 4, 6), v_shuffle32x4(v16, v16, 1, 3, 5, 7));
                     v4 = v_add32x4(v_shuffle32x4(v17, v17, 0, 2, 4, 6), v_shuffle32x4(v17, v17, 1, 3, 5, 7));
@@ -182,7 +182,7 @@ float sub_144c1f790(struct s_144c1f790_0 *a1, uint8_t a2, uint8_t a3)
         v38 = (void *)v1->f0x8_64;
         v39 = VCALL(v38, 6)(v38);
         v40 = *(ptr_u *)(v1->f0x1a8_64 + 16);
-        v37 = as_u32(as_f32((uint32_t)v39) / as_f32((uint32_t)VCALL(v40, 6)(v40)));
+        v37 = as_u32(as_f32((uint32_t)v39) / as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v40, 6))(v40)));
     }
     return as_f32(v37);
 }

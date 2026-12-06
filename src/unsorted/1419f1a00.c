@@ -32,7 +32,7 @@ int8_t sub_1419f1a10(void *a1, struct s_1419f1a10_1 *a2)
             sub_1441d3460(a1, a2->f0x4_32);
             return 1;
         }
-        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146dd5b58, 4, __noarg, 92, 0xafdc3286, 3, v5);
+        sub_1402675a0(&g_146dd5b58, 4, __noarg, 92, 0xafdc3286, 3, v5);
         v1 = (struct s_1457d1ec0_0 *)&g_146dd5b58;
         v2 = 1;
         v3 = 92;

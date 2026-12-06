@@ -4,21 +4,21 @@
 #include "unsorted/1411d3050.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1411d2ff0(void)
+struct class_14639df10 *sub_1411d2ff0(void)
 {
     struct class_14639df10 *v1;
 
-    v1 = (struct class_14639df10 *)sub_144d9c160(40);
+    v1 = (struct class_14639df10 *)sub_144d9c160(40, 8);
     if (v1 != NULL) {
         ((struct class_14639df10 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_14639df10 *class_14639df10::ctor()
 {
     ((struct class_14639ca80 *)((struct class_14639ca80 *)this))->ctor();
-    this->vt = ((struct class_14639df10_vtbl *)((void *)&g_14639df10));
+    this->vt = (void *)&g_14639df10;
     this->f0x18_8 = 0;
     return this;
 }

@@ -16,11 +16,11 @@ struct class_14629c4d0 *class_14629c4d0::ctor_2(struct s_1400016d0_33 *a2, struc
     v1 = a6;
     v2 = a5;
     ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->ctor();
-    this->vt = ((struct class_14629c4d0_vtbl *)((void *)&g_14629c4d0));
+    this->vt = (void *)&g_14629c4d0;
     this->f0x10_32 = 396;
-    local_58 = *(uint128_t *)(((char *)((void *)a2)) + 112);
+    local_58 = *(uint128_t *)((void *)a2 + 112);
     sub_144dc3790(&local_58, local_48);
-    sub_140872830(((struct class_14625c0a0 *)(this)), local_48, a2, a3);
+    sub_140872830(this, local_48, a2, a3);
     this->f0x130_32 = a4;
     this->f0x134_8 = v2;
     this->f0x135_8 = v1;

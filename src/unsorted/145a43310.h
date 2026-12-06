@@ -12,7 +12,6 @@ extern "C" {
 struct class_1465b7af0;
 struct s_14129d560_40;
 
-float sub_145a43310(struct class_1465b7af0 *self, struct s_145a435b0_1 *a2, void *a3, void *a4, uint64_t a5);
 
 #ifdef __cplusplus
 }

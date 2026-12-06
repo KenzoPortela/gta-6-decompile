@@ -11,9 +11,9 @@ void sub_142efae40(uint64_t a1, struct class_1463adb90 *a2)
     if (a2 != NULL) {
         ((struct class_1463a2290 *)((struct class_1463a2290 *)a2))->ctor();
         a2->f0x20_32 = 0;
-        a2->vt = ((struct class_1463adb90_vtbl *)((void *)&g_1463adb90));
+        a2->vt = (void *)&g_1463adb90;
         a2->f0x38_64 = 0;
-        *(uint128_u *)(((char *)((void *)a2)) + 40) = 0;
+        *(uint128_u *)((void *)a2 + 40) = 0;
     }
     return;
 }

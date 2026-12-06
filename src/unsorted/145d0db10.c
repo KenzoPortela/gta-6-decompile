@@ -63,7 +63,7 @@ void sub_145d0db10(struct s_145d0db10_0 *a1, struct s_145d0db10_1 *a2)
     v13 = (uint64_t)(uint32_t)v9 * 0x5cdcfaa7 + (v9 >> 32);
     *(uint64_u *)&g_146df5b88 = v13;
     *(uint32_u *)&local_c8[64] = f32_to_i32_trunc((float)(int32_t)(v11 - v12) * 3.0517578e-5f * (float)(int32_t)((uint32_t)v13 & 0x7fff)) + v12;
-    if ((uint8_t)sub_140fbd330(a2, local_1e8) != 0) {
+    if ((uint8_t)sub_140fbd330(a2, local_1e8, (uint8_t)v13)   != 0) {
         sub_141774140(&g_147c31f84, *(uint32_u *)&g_14a94b2e0, *(uint32_u *)&g_14a94afe0);
     }
     sub_1403c9020(local_c8);

@@ -21,13 +21,18 @@ void class_146659830::sub_142107060(void *a2)
         *(uint64_u *)a2 = 0xffffffff00000000;
         return;
     }
-    v3 = ((struct s_14000b5b0_33 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
+    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
     if (v3 == NULL) {
         *(uint64_u *)a2 = 0xffffffff00000000;
         return;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
-    if (((v4 >> 17) & 0x3ff) == v1 >> 22 && (v5 = v3->f0x30_32, (v4 & v5) == v5) && v3->f0x0_64 != 0) {
+    if (((v4 >> 17) & 0x3ff) != v1 >> 22) {
+        *(uint64_u *)a2 = 0xffffffff00000000;
+        return;
+    }
+    v5 = v3->f0x30_32;
+    if ((v4 & v5) == v5 && v3->f0x0_64 != 0) {
         v6 = (void *)sub_144de7c70(v1);
         v7 = this->f0xe0_16;
         if (v7 == 0xffff) {

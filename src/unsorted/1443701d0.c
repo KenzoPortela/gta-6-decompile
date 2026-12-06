@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1443701d0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1400189b0.h"
 #include "unsorted/14016d020.h"
 #include "unsorted/1407cc710.h"
@@ -9,10 +9,12 @@
 
 void sub_1443701d0(struct s_1443701d0_0 *a1, void *a2, struct s_14016e410_3 *a3)
 {
-    uint64_t v1;
+    void *v1;
+    uint64_t v2;
 
-    v1 = sub_14016dcd0(a1->f0x8_64);
-    sub_144370210((void *)a1 + 32, a2, a1, a3, v1);
+    v1 = (void *)a1 + 32;
+    v2 = sub_14016dcd0(a1->f0x8_64);
+    sub_144370210(v1, a2, a1, a3, v2);
     return;
 }
 
@@ -26,8 +28,7 @@ void sub_144370210(struct s_14016e410_0 *a1, void *a2, struct s_14016e410_2 *a3,
     sub_144370260(a2, &local_18);
     v1 = (struct s_144370210_32 *)local_18;
     if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
         }

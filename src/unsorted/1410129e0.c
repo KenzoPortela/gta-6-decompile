@@ -23,14 +23,14 @@ int32_t sub_1410129e0(struct s_1410129e0_0 *a1, void *a2, uint8_t a3)
     v2 = *(uint128_t *)a2;
     v3 = (struct s_141012a60_0 *)v1->f0x90_64;
     v4 = (void *)v3 + ((uint32_t)v1->f0x98_16 << 6);
-    if (__builtin_expect(!!(a3 != 0), 0)) {
+    if (a3 != 0) {
         local_38 = v2;
         v5 = sub_1426703b0(v3, v4, &local_38, a1);
     } else {
         local_28 = v2;
         v5 = sub_141012a60(v3, v4, &local_28);
     }
-    if (__builtin_expect(!!(v5 == (uint64_t)v4), 1)) {
+    if (v5 == (uint64_t)v4) {
         v6 = 0xffffffff;
     } else {
         v6 = (uint32_t)((v5 - (uint64_t)v3) >> 6);

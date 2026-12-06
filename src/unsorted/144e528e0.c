@@ -9,7 +9,7 @@
 #include "unsorted/144e52aa0.h"
 #include "unsorted/145647140.h"
 
-void sub_144e528e0(struct s_14003ef50_0 *a1, uint64_t a2, uint64_t a3, uint128_t a4)
+void sub_144e528e0(struct s_14003ef50_0 *a1, void *a2, uint64_t a3, uint128_t a4)
 {
     uint8_t local_4049;
     uint8_t local_4048[48];

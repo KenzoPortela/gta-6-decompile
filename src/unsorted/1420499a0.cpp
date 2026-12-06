@@ -20,7 +20,7 @@ int8_t class_1464ecf90::vf1(struct s_14004dc20_0 *a2, void *a3)
         if ((uint8_t)sub_144f47560(v2) != 0) {
             v3 = sub_1420580b0(v2);
             if (v3 != 0) {
-                sub_144ed0120(a3, this->f0xc_32, ((void *)(v3)));
+                sub_144ed0120(a3, this->f0xc_32, v3);
                 return 1;
             }
         }

@@ -5,8 +5,8 @@
 #include "unsorted/1400053d0.h"
 #include "unsorted/1400f0e10.h"
 #include "unsorted/14023cba0.h"
-#include "unsorted/1406e27b0.h"
 #include "unsorted/14148d010.h"
+#include "unsorted/141628870.h"
 #include "unsorted/1450f85a0.h"
 
 void *sub_142149c10(struct class_1466ff250 *a1, struct s_140240750_0 *a2)
@@ -40,7 +40,7 @@ void *sub_142149c10(struct class_1466ff250 *a1, struct s_140240750_0 *a2)
     if (v7 == NULL) {
         return NULL;
     }
-    if ((uint8_t)VCALL(v7, 18)(v7)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 18))(v7)   == 0) {
         return NULL;
     }
     v8 = (struct s_142149c10_33 *)sub_1450fb340(v7->f0x110_32);

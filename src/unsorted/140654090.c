@@ -29,10 +29,10 @@ int32_t sub_140654090(struct s_140654090_0 *a1)
 int8_t sub_140654100(uint64_t a1)
 {
     uint8_t v1;
-    uint64_t v2;
+    uint64_t v2, v5;
     struct s_140654100_33 *v3;
     struct s_140654100_35 *v4;
-    uint16_t v5;
+    uint16_t v6;
 
     v1 = 1;
     if ((uint32_t)a1 == 0) {
@@ -50,12 +50,13 @@ int8_t sub_140654100(uint64_t a1)
     if (v4 == NULL) {
         return 0;
     }
+    v5 = a1 >> 32;
     if ((uint16_t)(a1 >> 32) == 0xfffe || v4->f0x10_8 != 6) {
         return v1;
     }
-    v5 = (uint16_t)sub_1403dc2f0(v3, a1 >> 32);
-    if (v5 != 0xffff && v5 < v4->f0x9a_16) {
-        return *(uint64_u *)(v4->f0x70_64 + ((uint64_t)v5 << 3)) != 0;
+    v6 = (uint16_t)sub_1403dc2f0(v3, v5);
+    if (v6 != 0xffff && v6 < v4->f0x9a_16) {
+        return *(uint64_u *)(v4->f0x70_64 + ((uint64_t)v6 << 3)) != 0;
     }
     return 0;
 }

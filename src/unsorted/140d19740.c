@@ -4,6 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140080df0.h"
 #include "unsorted/1400b28f0.h"
+#include "unsorted/1401d85a0.h"
 #include "unsorted/140229980.h"
 #include "unsorted/140668d50.h"
 #include "unsorted/140a36880.h"
@@ -54,8 +55,9 @@ int32_t sub_140d19740(struct s_140d19740_0 *a1, uint8_t a2, uint8_t a3)
     local_19 = 0;
     local_1a = 0;
     if ((uint8_t)sub_140a37870(a1, &local_19, &local_1a, 0) != 0) {
+        v4 = (v4 & 0xffffffffffffff00) | 1;
         if (sub_140d149e0(a1, local_19, local_1a, 1, 0, 0) != 0) {
-            return (v4 & 0xffffffffffffff00) | 1;
+            return v4;
         }
     }
     return 0;

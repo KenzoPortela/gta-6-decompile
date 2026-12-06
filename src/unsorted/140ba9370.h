@@ -162,7 +162,7 @@ int8_t sub_140baa2a0(struct s_144edb730_0 *a1);
 uint128_t sub_140baa2c0(struct s_140baa2c0_0 *a1);
 int8_t sub_140baa350(uint32_t a1);
 int32_t sub_140baa370(struct s_140baa370_0 *a1);
-uint64_t sub_140baa3b0(struct s_140baa3b0_0 *a1, uint32_t a2);
+void sub_140baa3b0(struct s_140baa3b0_0 *a1, uint32_t a2);
 int8_t sub_140baa7a0(uint32_t a1, uint32_t a2);
 void sub_140baa7b0(struct s_140baa7b0_0 *a1);
 int32_t sub_140baa870(struct s_140baa870_0 *a1);

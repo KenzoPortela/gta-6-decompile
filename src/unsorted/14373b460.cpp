@@ -19,12 +19,12 @@ int32_t class_1463568c0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = ((uint64_t)(sub_144f01400(v1->f0x9c_32)));
+        v3 = sub_144f01400(v1->f0x9c_32);
         if (v3 == 0) {
             v2 = 0;
         } else {
             local_18 = this->f0x10_64;
-            v2 = (uint32_t)sub_142cf9280(((struct s_1402112f0_0 *)(v3 + 16)), &local_18);
+            v2 = (uint32_t)sub_142cf9280(v3 + 16, &local_18);
         }
     }
     return v2;

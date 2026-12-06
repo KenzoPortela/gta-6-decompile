@@ -4,8 +4,9 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_140cf0990_34 s_140117510_16
+#define s_140cf0990_16 s_140014c20_0
 #define s_140cf0990_32 s_1400065c0_32
-#define s_140cf0990_33 s_140003ab0_36
+#define s_140cf0990_33 s_140001140_32
 #define s_140cf0990_35 s_140014c20_0
 
 struct s_140cf0990_0 {

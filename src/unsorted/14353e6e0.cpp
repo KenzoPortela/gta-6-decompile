@@ -13,12 +13,12 @@ float class_14641c040::vf9(struct s_140006d10_37 *a2)
     float v27;
 
     v1 = self->f0x30_32;
-    v2 = ((char *)((void *)a2)) + 48;
+    v2 = (void *)a2 + 48;
     v3 = *(uint128_t *)v2;
     v4 = self->f0x34_32;
     v5 = self->f0x38_32;
-    v6 = ((char *)((void *)a2)) + 16;
-    v7 = ((char *)((void *)a2)) + 32;
+    v6 = (void *)a2 + 16;
+    v7 = (void *)a2 + 32;
     v8 = v_fmuladd32x4(v_shuffle32x4(v5, v5, 0, 0, 0, 0), *(uint128_u *)v7, v_fmuladd32x4(v_shuffle32x4(v4, v4, 0, 0, 0, 0), *(uint128_u *)v6, v_fmuladd32x4(v_shuffle32x4(v1, v1, 0, 0, 0, 0), *(uint128_u *)a2, v3)));
     v9 = rcpps(u128(0x4200000042000000, 0x4200000042000000));
     v10 = v_shuffle32x4(v8, v3, 0, 1, 2, 7);

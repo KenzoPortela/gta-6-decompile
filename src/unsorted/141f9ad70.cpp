@@ -14,7 +14,7 @@ int32_t class_14626b050::vf68(struct s_140001440_32 *a2)
 
     v1 = (struct s_141f9ad70_32 *)this->vf58();
     if (v1 == NULL) {
-        return sub_14096a5d0(((struct class_14620ae90 *)(this)), a2);
+        return sub_14096a5d0(this, a2);
     }
     v2 = sub_144ef6280(v1->f0x9c_32);
     if (v2 != 0) {
@@ -22,5 +22,5 @@ int32_t class_14626b050::vf68(struct s_140001440_32 *a2)
             return 0;
         }
     }
-    return sub_14096a5d0(((struct class_14620ae90 *)(this)), a2);
+    return sub_14096a5d0(this, a2);
 }

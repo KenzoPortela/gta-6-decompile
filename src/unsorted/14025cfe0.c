@@ -27,10 +27,13 @@ uint64_t sub_14025cfe0(struct s_14025cfe0_0 *a1)
         return sub_14025d090(a1);
     }
     v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-    if (((v5 >> 17) & 0x3ff) == v2 >> 22 && (v6 = v4->f0x30_32, (v5 & v6) == v6)) {
-        v7 = (void *)v4->f0x0_64;
-        if (v7 != NULL) {
-            sub_142b1d770(*(uint32_u *)(v7 + (uint32_t)v3 * v4->f0x8_32 + 156), a1->f0x8_32);
+    if (((v5 >> 17) & 0x3ff) == v2 >> 22) {
+        v6 = v4->f0x30_32;
+        if ((v5 & v6) == v6) {
+            v7 = (void *)v4->f0x0_64;
+            if (v7 != NULL) {
+                sub_142b1d770(*(uint32_u *)(v7 + (uint32_t)v3 * v4->f0x8_32 + 156), a1->f0x8_32);
+            }
         }
     }
     return sub_14025d090(a1);

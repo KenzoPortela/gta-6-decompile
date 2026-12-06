@@ -9,17 +9,17 @@
 #include "unsorted/14099ada0.h"
 #include "unsorted/144d9a260.h"
 
-void class_1463c1270::vf30()
+uint64_t class_1463c1270::vf30()
 {
-    sub_14020f240(((struct s_1400196d0_0 *)(((char *)((void *)this)) + 888)));
-    sub_14020f240(((struct s_1400196d0_0 *)(((char *)((void *)this)) + 984)));
-    sub_14020f240(((struct s_1400196d0_0 *)(((char *)((void *)this)) + 1080)));
-    sub_14099b200(((struct s_140003c80_0 *)(((char *)((void *)this)) + 776)));
-    sub_144d9c190(((struct s_140003c80_0 *)(((char *)((void *)this)) + 1176)));
-    sub_144d9c190(((struct s_140003c80_0 *)(((char *)((void *)this)) + 1192)));
-    sub_144d9c190(((struct s_140003c80_0 *)(((char *)((void *)this)) + 1208)));
-    sub_140003970(((struct s_140003910_0 *)(((char *)((void *)this)) + 1224)));
-    sub_140003c80(((struct s_140003c80_0 *)(((char *)((void *)this)) + 1264)));
-    sub_144d9c190(((struct s_140003c80_0 *)(((char *)((void *)this)) + 1280)));
-    sub_1408ff770(((struct class_14632f570 *)(this))); return;
+    sub_14020f240((void *)this + 888);
+    sub_14020f240((void *)this + 984);
+    sub_14020f240((void *)this + 1080);
+    sub_14099b200((void *)this + 776);
+    sub_144d9c190((void *)this + 1176);
+    sub_144d9c190((void *)this + 1192);
+    sub_144d9c190((void *)this + 1208);
+    sub_140003970((void *)this + 1224);
+    sub_140003c80((void *)this + 1264);
+    sub_144d9c190((void *)this + 1280);
+    return sub_1408ff770(this);
 }

@@ -95,11 +95,11 @@ struct s_140001550_33;
 #define s_14054e290_3 class_1463cbb20
 struct class_1463cbb20;
 
-uint64_t sub_14054c640(uint32_t a1);
+void sub_14054c640(uint32_t a1);
 uint64_t class_14670fb80__vf10(struct class_14670fb80 *self);
 int8_t sub_14054c7d0(void *a1);
 void sub_14054ceb0(struct s_14054ceb0_0 *a1, struct s_14054ceb0_1 *a2);
-void sub_14054e290(void *a1, struct s_14054e290_1 *a2, uint8_t a3, struct s_14054e290_3 *a4);
+uint64_t sub_14054e290(void *a1, struct s_14054e290_1 *a2, uint8_t a3, struct s_14054e290_3 *a4);
 
 #ifdef __cplusplus
 }

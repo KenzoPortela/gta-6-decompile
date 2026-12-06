@@ -8,7 +8,7 @@ float class_1465b8e30::vf3()
 {
     float v1;
 
-    ((struct class_1465bb960 *)((struct class_1465bb960 *)((uint64_t)this + 24)))->vf10();
+    ((struct class_1465bb960 *)((struct class_1465bb960 *)((uint64_t)this + 24)))->vf10(0);
     v1 = f32_max_x86(this->f0x8_f32, 0.001f);
     this->f0x8_f32 = v1;
     return v1;

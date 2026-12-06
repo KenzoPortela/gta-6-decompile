@@ -28,7 +28,7 @@ extern uint32_t g_14a9e9104;
 
 struct class_14659e650 *class_1462fba50__vf8(void);
 void sub_14288f7e0(void *a1, void *a2);
-int8_t sub_14288f820(struct s_14288f820_0 *a1, struct s_14288f820_1 *a2);
+void sub_14288f820(struct s_14288f820_0 *a1, struct s_14288f820_1 *a2);
 
 #ifdef __cplusplus
 }

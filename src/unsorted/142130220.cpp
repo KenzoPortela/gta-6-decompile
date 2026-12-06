@@ -4,20 +4,22 @@
 #include "unsorted/1402180a0.h"
 #include "unsorted/140a61530.h"
 
-void class_1466976d0::vf9(struct class_14669b390 *a2)
+uint64_t class_1466976d0::vf9(struct class_14669b390 *a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
-    if ((uint32_t)a2->vt->vf1(a2)   == 0) {
-        sub_140a615b0(this, 7, a2, 0); return;
+    if (((uint32_t (*)(FD_ANYARGS))a2->vt->vf1)(a2)   == 0) {
+        v1 = 7;
+        return sub_140a615b0(this, v1, a2, 0);
     }
-    if ((uint32_t)a2->vt->vf1(a2, 7)   == 3) {
+    if (((uint32_t (*)(FD_ANYARGS))a2->vt->vf1)(a2, 7)   == 3) {
         v1 = 8;
     } else {
-        if ((uint32_t)a2->vt->vf1(a2)   != 0x37f6ee1) {
-            return;
+        v2 = a2->vt->vf1(a2);
+        if ((uint32_t)v2 != 0x37f6ee1) {
+            return v2;
         }
         v1 = 9;
     }
-    sub_140a615b0(this, v1, a2, 0); return;
+    return sub_140a615b0(this, v1, a2, 0);
 }

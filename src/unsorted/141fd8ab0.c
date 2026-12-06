@@ -48,7 +48,7 @@ void sub_141fd8ab0(struct s_141fd8ab0_0 *a1, void *a2, struct s_141fd8ab0_2 *a3,
             v4 = (void *)a1 + 112;
             local_38 = *(uint128_t *)v4;
             sub_144dc3790(&local_38, &local_58);
-            if ((uint8_t)VCALL(v3, 13)(v3, &local_58, local_68)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 13))(v3, &local_58, local_68)   != 0) {
                 local_48 = *(uint128_t *)v4;
                 sub_144dc3790(&local_48, &local_58);
                 v5 = v_fsub32x4(local_58, *(uint128_u *)local_68);

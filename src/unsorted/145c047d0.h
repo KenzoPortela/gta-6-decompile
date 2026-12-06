@@ -282,7 +282,7 @@ struct s_145c05980_0;
 void sub_145c047d0(uint32_t a1);
 void sub_145c04840(void *a1);
 void sub_145c04870(struct s_145c04870_0 *a1, uint8_t a2);
-int32_t sub_145c04d50(struct s_145c04d50_0 *a1);
+void sub_145c04d50(struct s_145c04d50_0 *a1);
 void sub_145c04d60(struct s_145c04d60_0 *a1);
 void sub_145c04d90(struct s_145c04d90_0 *a1);
 void sub_145c04dc0(struct s_145c04dc0_0 *a1);

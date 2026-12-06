@@ -9,23 +9,24 @@
 void sub_141431550(struct s_141431550_0 *a1, uint8_t a2)
 {
     int32_t v1;
-    uint64_t v2;
-    uint16_t v3;
+    uint64_t v2, v3;
+    uint16_t v4;
     uint16_t local_2a;
 
     v1 = a1->f0x54_32;
     if (v1 == 0) {
         return;
     }
-    v2 = 0;
+    v2 = (int64_t)v1 << 1;
+    v3 = 0;
     do {
-        v3 = *(uint16_u *)((void *)a1 + v2 + 20);
-        local_2a = v3;
-        if (v3 <= 2047) {
+        v4 = *(uint16_u *)((void *)a1 + v3 + 20);
+        local_2a = v4;
+        if (v4 <= 2047) {
             sub_1414315c0(*(uint64_u *)&g_14924f9a0, &local_2a, a2, a1->f0x8_64 & 0xfffffffffffffff0);
         }
-        v2 = v2 + 2;
-    } while ((uint64_t)((int64_t)v1 << 1) != v2);
+        v3 = v3 + 2;
+    } while (v2 != v3);
     return;
 }
 

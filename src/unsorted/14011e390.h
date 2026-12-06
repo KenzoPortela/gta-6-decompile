@@ -95,7 +95,7 @@ struct s_14011e390_2;
 
 extern const uint8_t g_1465164e0[];
 
-uint64_t sub_14011e390(struct s_14011e390_0 *a1, uint64_t a2, struct s_14011e390_2 *a3, uint8_t a4, uint64_t a5, uint64_t a6, uint8_t a7);
+void sub_14011e390(struct s_14011e390_0 *a1, uint64_t a2, struct s_14011e390_2 *a3, uint8_t a4, uint64_t a5, uint64_t a6, uint8_t a7);
 
 #ifdef __cplusplus
 }

@@ -24,10 +24,10 @@ int32_t sub_1458049d0(struct s_1458049d0_0 *a1, uint32_t a2, struct s_1458049d0_
 
     sub_1452b3070(local_3e8);
     v1 = a4 == 0 ? (uint64_t)local_3e8 : a4;
-    *(uint32_u *)(v1 + 676) = (uint32_t)VCALL(a1, 6)(a1);
+    *(uint32_u *)(v1 + 676) = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 6))(a1);
     v2 = v1 + 919;
     if (sub_overflow_s8(0, *(uint8_t *)v2 & 0xc0)) {
-        if ((uint8_t)VCALL(a1, 10)(a1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 10))(a1)   != 0) {
             *(uint8_t *)v2 = (*(uint8_t *)v2 & 0x3f) | 0x40;
         }
     }

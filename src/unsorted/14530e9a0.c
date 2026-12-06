@@ -50,13 +50,13 @@ struct s_144f21c60_0 *sub_14530e9a0(struct s_14530e9a0_0 *a1, struct s_144f21c60
     return (struct s_144f21c60_0 *)sub_144f21c60(a2, &local_88, &local_a8);
 }
 
-float sub_14530eaf0(struct s_14530eaf0_0 *a1, struct s_14530eaf0_1 *a2, struct s_14530eaf0_2 *a3)
+void sub_14530eaf0(struct s_14530eaf0_0 *a1, struct s_14530eaf0_1 *a2, struct s_14530eaf0_2 *a3)
 {
     uint64_t v1, v2;
-    uint32_t v3, v6, v17;
+    uint32_t v3, v6;
     uint128_t v4, v5, v7, v8;
     struct s_14530eaf0_32 *v9;
-    float v10, v11, v12, v13, v14, v15, v16, v18, v19;
+    float v10, v11, v12, v13, v14, v15, v16, v17, v18, v19;
 
     v1 = sub_14530ed40(a1);
     v2 = sub_14530ecb0(a1);
@@ -93,13 +93,13 @@ float sub_14530eaf0(struct s_14530eaf0_0 *a1, struct s_14530eaf0_1 *a2, struct s
         a3->f0x0_f32 = v14;
     }
     if ((uint32_t)v2 > 3) {
-        return v10;
+        return;
     }
     switch ((uint64_t)(uint32_t)v2) {
     case 0:
-        v17 = as_u32(as_f32((uint32_t)v7) + a3->f0x4_f32);
-        a3->f0x4_32 = v17;
-        return as_f32(v17);
+        v17 = as_f32((uint32_t)v7) + a3->f0x4_f32;
+        a3->f0x4_f32 = v17;
+        return;
     case 1: case 3:
         v18 = f32_fma(0.5f, as_f32((uint32_t)v7) - as_f32((uint32_t)v8), a3->f0x4_f32);
         v19 = (v11 - v10) * 0.5f;
@@ -112,9 +112,9 @@ float sub_14530eaf0(struct s_14530eaf0_0 *a1, struct s_14530eaf0_1 *a2, struct s
         __unreachable();
     }
     a3->f0x4_f32 = v18;
-    v17 = as_u32(f32_fma(v19, a2->f0x4_f32, v18));
-    a3->f0x4_32 = v17;
-    return as_f32(v17);
+    v17 = f32_fma(v19, a2->f0x4_f32, v18);
+    a3->f0x4_f32 = v17;
+    return;
 }
 
 float sub_14530ec80(float a1, float a2)

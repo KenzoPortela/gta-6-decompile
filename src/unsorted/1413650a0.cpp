@@ -4,14 +4,14 @@
 #include "unsorted/140096e60.h"
 #include "unsorted/144e6d7e0.h"
 
-int8_t class_146618130::vf4(struct s_140096f50_48 *a2)
+int8_t class_146618130::vf4(struct s_140096f50_44 *a2)
 {
     uint64_t v1;
     void *v2;
     uint128_t v3;
     float v4, v5;
 
-    v1 = ((uint64_t)(sub_144e6ea20(((struct s_14004dc20_0 *)(a2)), this->f0x10_32)));
+    v1 = sub_144e6ea20(a2, this->f0x10_32);
     if (v1 == 0) {
         return 0;
     }

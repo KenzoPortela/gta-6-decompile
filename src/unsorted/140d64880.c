@@ -11,9 +11,9 @@
 #include "unsorted/1421022a0.h"
 #include "unsorted/145490090.h"
 
-void sub_140d64880(struct s_140d64890_0 *a1, struct s_140d64890_1 *a2, struct s_141d5d5b0_0 *a3)
+int32_t sub_140d64880(struct s_140d64890_0 *a1, struct s_140d64890_1 *a2, struct s_141d5d5b0_0 *a3)
 {
-    sub_140d64890(a1, a2, a3); return;
+    return sub_140d64890(a1, a2, a3);
 }
 
 int32_t sub_140d64890(struct s_140d64890_0 *a1, struct s_140d64890_1 *a2, struct s_141d5d5b0_0 *a3)

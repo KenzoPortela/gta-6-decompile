@@ -28,11 +28,14 @@ void sub_14573f0f0(struct s_14573f140_0 *a1, uint32_t a2)
     memset((void *)a1 + 32, 0, 0x9600); return;
 }
 
-void sub_14573f140(struct s_14573f140_0 *a1)
+int32_t sub_14573f140(struct s_14573f140_0 *a1)
 {
+    uint32_t v1;
+
     a1->f0x14690_64 = 0;
     a1->f0x14699_16 = 256;
-    a1->f0x1469c_32 = *(uint32_u *)&g_14abbef40;
+    v1 = *(uint32_u *)&g_14abbef40;
+    a1->f0x1469c_32 = v1;
     a1->f0x14698_8 = 0;
-    return;
+    return v1;
 }

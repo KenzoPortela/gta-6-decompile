@@ -20,7 +20,7 @@ void sub_1426f2a00(struct s_1426f2a00_0 *a1)
         return;
     }
     ((struct class_146209880 *)((struct class_146209880 *)v2))->ctor();
-    v2->vt = ((struct class_146714550_vtbl *)((void *)&g_146714550));
+    v2->vt = (void *)&g_146714550;
     v2->f0x10_32 = 344;
     v2->f0xa0_16 = 0;
     v2->f0xa8_64 = (uint64_t)v1;

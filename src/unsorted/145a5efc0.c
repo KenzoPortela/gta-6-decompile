@@ -41,7 +41,7 @@ void sub_145a5efc0(struct s_145a5efc0_0 *a1, uint8_t a2, uint8_t a3, struct s_14
     local_102 = v9;
     v11 = v10 + ((uint64_t)((uint16_t)v9 + (uint32_t)(uint16_t)v8) << 1);
     if ((uint32_t)v11 > a4->f0xa_16) {
-        sub_144f00b30(a4, v11, v10);
+        sub_144f00b30(a4, v11, v10, 0);
     }
     a4->f0x8_16 = v11;
     if (v4 == -1) {

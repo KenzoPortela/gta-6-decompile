@@ -90,8 +90,8 @@ extern uint8_t g_14745750d;
 extern uint8_t g_147457b6d;
 
 void sub_142a50d20(struct s_142a50d20_0 *a1, uint32_t a2);
-struct s_142a51440_0 *sub_142a51440(struct s_142a51440_0 *a1, struct s_142a514d0_1 *a2, uint64_t a3);
-int32_t sub_142a514d0(struct s_142a514d0_0 *a1, struct s_142a514d0_1 *a2);
+struct s_142a51440_0 *sub_142a51440(struct s_142a51440_0 *a1, struct s_142a514d0_1 *a2);
+void sub_142a514d0(struct s_142a514d0_0 *a1, struct s_142a514d0_1 *a2);
 void sub_142a51a50(struct s_142a51a50_0 *a1);
 void sub_142a51c30(struct s_142a51c30_0 *a1);
 void sub_142a52080(struct s_142a52080_0 *a1);

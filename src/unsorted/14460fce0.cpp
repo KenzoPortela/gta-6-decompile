@@ -21,7 +21,7 @@ int32_t class_146642f00::vf4()
         if (v2 == NULL) {
             return 0;
         }
-        v3 = ((uint64_t)(sub_145440e00(((struct class_1463c0040 *)(v2->f0x1e0_64)), ((void *)(v2->f0x3f0_64)))));
+        v3 = sub_145440e00(v2->f0x1e0_64, v2->f0x3f0_64);
         if (v3 != 0) {
             v4 = this->f0x10_32;
             if ((*(uint32_u *)(v3 + ((uint64_t)(v4 >> 5) << 2) + 56) >> (v4 & 0x1f)) & 1) {

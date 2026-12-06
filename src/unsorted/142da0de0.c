@@ -17,7 +17,7 @@ int32_t sub_142da0de0(struct s_142da0de0_0 *a1)
             v1->f0xad_8 = v1->f0xad_8 & 0xfd;
         }
         VCALL(v1, 11)(v1);
-        v2 = (uint32_t)VCALL(v1, 10)(v1);
+        v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 10))(v1);
     }
     v3 = (struct s_142da0de0_33 *)a1->f0x78_64;
     if (v3 != NULL) {
@@ -26,7 +26,7 @@ int32_t sub_142da0de0(struct s_142da0de0_0 *a1)
             v3->f0xad_8 = v3->f0xad_8 & 0xfd;
         }
         VCALL(v3, 11)(v3);
-        v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 | (uint8_t)VCALL(v3, 10)(v3));
+        v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 | ((uint8_t (*)(FD_ANYARGS))VCALL(v3, 10))(v3));
     }
     return v2;
 }

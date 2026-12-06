@@ -6,76 +6,74 @@
 #include "unsorted/140188d30.h"
 #include "unsorted/1402f0b40.h"
 #include "unsorted/1408ec6a0.h"
-#include "unsorted/141713c10.h"
 #include "unsorted/144e24670.h"
 
-void class_1466a92e0::vf138()
+uint64_t class_1466a92e0::vf138()
 {
-    uint64_t v1, v6, v7, v8;
+    uint64_t v1, v6, v8, v10;
     struct s_1421338f0_32 *v2;
-    uint32_t v3, v4, v5, v12, v13, v14, v15;
-    bool v9;
-    struct s_1421338f0_33 *v10;
-    struct s_1421338f0_34 *v11;
+    uint32_t v3, v4, v5, v7, v9, v13, v14, v15, v16;
+    bool v11;
+    struct s_1421338f0_33 *v12;
 
     v1 = this->f0x308_64;
     if (v1 != 0) {
-        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a0206d0));
+        v2 = *(ptr_u *)&g_14a0206d0;
         v3 = (v1 - v2->f0x0_64) / v2->f0x8_32;
         v4 = (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3;
         v5 = v4 < 0xfffe0000 ? v4 + 0x20000 : (v3 & 0x1ffff) | 0x20000;
         v6 = v2->f0x20_64;
-        v2->f0x10_32 = v2->f0x10_32 - 1;
-        v7 = v5 & 0x1ffff;
+        v7 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
+        v8 = v5 & 0x1ffff;
+        v9 = v5 & 0xfffe0000;
         for (;;) {
-            *(uint32_u *)(v2->f0x28_64 + (v7 << 2)) = ((uint32_t)v6 & 0x1ffff) | (v5 & 0xfffe0000);
-            v8 = v2->f0x20_64;
-            v9 = v6 == v8;
-            v2->f0x20_64 = v9 ? ((v6 & 0xffffffff00000000) | v7) + 0x100000000 : v8;
-            if (v6 != v8) {
-                v6 = v9 ? v6 : v8;
+            *(uint32_u *)(v2->f0x28_64 + (v8 << 2)) = ((uint32_t)v6 & 0x1ffff) | v9;
+            v10 = atomic_cas64((uint64_t)&v2->f0x20_64, v6, ((v6 & 0xffffffff00000000) | v8) + 0x100000000);
+            v11 = v6 == v10;
+            if (v6 != v10) {
+                v6 = v11 ? v6 : v10;
             } else {
                 break;
             }
         }
         if (v2->f0x18_64 != 0) {
-            sub_140189080(v2, ((void *)(v1)));
+            sub_140189080(v2, v1);
         }
         this->f0x308_64 = 0;
     }
-    v10 = (struct s_1421338f0_33 *)this->f0x10_64;
-    if (v10 == NULL) {
-        return;
+    v12 = (struct s_1421338f0_33 *)this->f0x10_64;
+    if (v12 == NULL) {
+        return (uint64_t)v12;
     }
-    v11 = (struct s_1421338f0_34 *)sub_144e24670(v10->f0x9c_32);
-    if (v11 == NULL) {
-        return;
+    v12 = (struct s_1421338f0_33 *)sub_144e24670(v12->f0x9c_32);
+    if (v12 == NULL) {
+        return (uint64_t)v12;
     }
-    v12 = v11->f0x14_32;
-    if (((uint8_t)v12 & 0x20) != 0) {
-        v13 = v12 & 0xffffffdf;
-        v11->f0x14_32 = v13;
-        if ((v11->f0x30_64 | v11->f0x20_64) == 0) {
-            v14 = v13;
+    v13 = *(uint32_u *)((void *)v12 + 20);
+    if (((uint8_t)v13 & 0x20) != 0) {
+        v14 = v13 & 0xffffffdf;
+        *(uint32_u *)((void *)v12 + 20) = v14;
+        if ((*(uint64_u *)((void *)v12 + 48) | *(uint64_u *)((void *)v12 + 32)) == 0) {
+            v15 = v14;
         } else {
-            ((fn_t)v11->f0x38_64)(((char *)((void *)v11)) + 32, 37);
-            v14 = v11->f0x14_32;
+            ((fn_t)*(uint64_u *)((void *)v12 + 56))((void *)v12 + 32, 37);
+            v15 = *(uint32_u *)((void *)v12 + 20);
         }
     } else {
-        v14 = v12;
+        v15 = v13;
     }
-    if ((v14 >> 12) & 1) {
-        v11->f0x14_32 = v14 & 0xffffefff;
-        if ((v11->f0x30_64 | v11->f0x20_64) != 0) {
-            ((fn_t)v11->f0x38_64)(((char *)((void *)v11)) + 32, 44);
+    if ((v15 >> 12) & 1) {
+        *(uint32_u *)((void *)v12 + 20) = v15 & 0xffffefff;
+        if ((*(uint64_u *)((void *)v12 + 48) | *(uint64_u *)((void *)v12 + 32)) != 0) {
+            ((fn_t)*(uint64_u *)((void *)v12 + 56))((void *)v12 + 32, 44);
         }
     }
-    v15 = v11->f0x18_32;
-    if (((uint8_t)v15 & 0x20) != 0) {
-        v11->f0x18_32 = v15 & 0xffffffdf;
-        if ((v11->f0x30_64 | v11->f0x20_64) != 0) {
-            ((fn_t)v11->f0x38_64)(((char *)((void *)v11)) + 32, 69); return;
+    v16 = *(uint32_u *)((void *)v12 + 24);
+    if (((uint8_t)v16 & 0x20) != 0) {
+        *(uint32_u *)((void *)v12 + 24) = v16 & 0xffffffdf;
+        if ((*(uint64_u *)((void *)v12 + 48) | *(uint64_u *)((void *)v12 + 32)) != 0) {
+            return ((fn_t)*(uint64_u *)((void *)v12 + 56))((void *)v12 + 32, 69);
         }
     }
-    return;
+    return (uint64_t)v12;
 }

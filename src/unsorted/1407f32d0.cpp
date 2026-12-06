@@ -5,7 +5,7 @@
 #include "unsorted/1407f32f0.h"
 #include "unsorted/144e6d7e0.h"
 
-void class_14661d530::vf4(struct s_14004dc20_0 *a2)
+int8_t class_14661d530::vf4(struct s_14004dc20_0 *a2)
 {
-    sub_1407f32f0(((struct s_1400016d0_33 *)(sub_144e6ea00(a2, this->f0x10_32)))); return;
+    return sub_1407f32f0(((struct s_1400016d0_33 *)(sub_144e6ea00(a2, this->f0x10_32))));
 }

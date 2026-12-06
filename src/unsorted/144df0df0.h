@@ -20,7 +20,7 @@ struct s_14001ae10_0;
 struct s_14001ae10_0;
 
 void sub_144df0df0(struct s_144df0df0_0 *a1, int32_t a2, int32_t a3);
-void sub_144df0f80(struct s_144df0f80_0 *a1, uint32_t a2);
+uint64_t sub_144df0f80(struct s_144df0f80_0 *a1, uint32_t a2);
 int8_t sub_144df1470(void *a1, uint32_t a2, uint32_t a3, uint64_t a4);
 void sub_144df14a0(struct s_144df14a0_0 *a1, uint32_t a2);
 

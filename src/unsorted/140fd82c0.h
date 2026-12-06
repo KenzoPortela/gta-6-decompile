@@ -112,9 +112,9 @@ extern uint8_t g_14a49ec78;
 
 void sub_140fd82c0(struct s_140fd8470_1 *a1, struct s_140fd82c0_1 *a2, uint32_t a3);
 void sub_140fd8430(uint64_t a1);
-void sub_140fd8465(void);
-void sub_140fd846b(void);
-void sub_140fd846e(void);
+uint64_t sub_140fd8465(void);
+uint64_t sub_140fd846b(void);
+uint64_t sub_140fd846e(void);
 void sub_140fd8470(struct s_140fd8470_0 *a1, struct s_140fd8470_1 *a2, void *a3, uint32_t a4, uint32_t a5);
 void sub_140fd8890(struct s_140fd8890_0 *a1, struct s_140fd8890_1 *a2);
 

@@ -10,15 +10,16 @@
 void sub_14575ac00(struct s_14575ac00_0 *a1)
 {
     void *v1, *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
     uint8_t local_30[24];
 
     *(uint128_u *)&g_1484db790 = 0;
     v1 = (void *)a1->f0x8_64;
     v2 = (void *)a1->f0x0_64;
     v3 = (uint64_t)v1 - (uint64_t)v2;
+    v4 = v3 >> 3;
     if ((uint32_t)(v3 >> 3) != 0) {
-        sub_1454d35e0(&g_1484db790, v3 >> 3);
+        sub_1454d35e0(&g_1484db790, v4);
         v2 = (void *)a1->f0x0_64;
         v1 = (void *)a1->f0x8_64;
     }

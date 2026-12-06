@@ -17,7 +17,7 @@ int32_t class_1464eb800::vf5(void *a2)
         if ((this->f0xab_8 & 2) == 0) {
             v2 = (void *)sub_144f200a0(this->f0x48_32);
             if (v2 != NULL) {
-                if ((uint8_t)sub_140f03790(((struct s_1400016d0_33 *)(*(uint64_u *)a2)), v2, 1, 1) != 0) {
+                if ((uint8_t)sub_140f03790(*(uint64_u *)a2, v2, 1, 1) != 0) {
                     return 56;
                 }
             }

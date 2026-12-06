@@ -153,7 +153,7 @@ extern uint8_t g_14a183f98[];
 extern uint8_t g_14a183fd4[];
 
 void sub_1405eb640(struct s_1405eb640_0 *a1, uint8_t a2);
-int32_t sub_1405eb7b0(struct s_1405eb7b0_0 *a1);
+void sub_1405eb7b0(struct s_1405eb7b0_0 *a1);
 void sub_1405eb7d0(struct s_1405eb7d0_0 *a1);
 void sub_1405eb930(struct s_1405eb930_0 *a1, struct s_1405eb930_1 *a2);
 void sub_1405ec0d0(struct s_1405ec100_0 *a1, void *a2);

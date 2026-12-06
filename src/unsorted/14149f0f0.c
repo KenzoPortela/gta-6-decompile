@@ -204,8 +204,11 @@ int32_t sub_14149f390(struct s_14149f390_0 *a1, uint8_t a2, uint64_t a3)
             v10 = *(ptr_u *)(local_168 + ((int64_t)v8 << 3) + 40);
             if ((v10->f0xd0_32 & 0x7ff) == 347) {
                 v11 = sub_141927050(v10, 0);
-                if (v11 != (uint64_t)v4 || v4 == NULL || v11 == 0) break;
-                return 0;
+                if (v11 != (uint64_t)v4 || v4 == NULL) break;
+                if (v11 != 0) {
+                    return 0;
+                }
+                break;
             }
             v12 = v10->f0x68_32;
             v8 = v8 - 1;
@@ -238,7 +241,7 @@ int32_t sub_14149f390(struct s_14149f390_0 *a1, uint8_t a2, uint64_t a3)
             if ((v18->f0xd0_32 & 0x7ff) == 13) {
                 v19 = (void *)sub_141778ed0(v18->f0x158_64, v18->f0x3a4_32);
                 if (v19 == NULL) break;
-                if ((uint32_t)VCALL(v19, 6)(v19)   != 3) break;
+                if (((uint32_t (*)(FD_ANYARGS))VCALL(v19, 6))(v19)   != 3) break;
                 v20 = (void *)sub_141778ed0(v18->f0x158_64, v18->f0x3a4_32);
                 v21 = VCALL(v20, 10)(v20);
                 if (v4 == NULL) break;

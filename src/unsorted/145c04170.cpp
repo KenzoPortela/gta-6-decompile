@@ -13,9 +13,9 @@ struct class_14668cff0 *class_14668cff0::ctor()
     uint64_t v1, v2;
 
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->ctor();
-    this->vt = ((struct class_14668cff0_vtbl *)((void *)&g_14668cff0));
-    *(uint64_u *)(((char *)((void *)this)) + 152) = 0;
-    *(uint64_u *)(((char *)((void *)this)) + 160) = 0xbf8000003f800000;
+    this->vt = (void *)&g_14668cff0;
+    *(uint64_u *)((void *)this + 152) = 0;
+    *(uint64_u *)((void *)this + 160) = 0xbf8000003f800000;
     this->f0xa8_64 = 0xbf800000;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -37,16 +37,16 @@ struct class_14668cff0 *class_14668cff0::ctor()
     this->f0xc8_32 = 0;
     this->f0xd0_64 = 0;
     this->f0xd8_32 = 0;
-    *(uint64_u *)(((char *)((void *)this)) + 220) = 0xbf8000003f800000;
-    *(uint64_u *)(((char *)((void *)this)) + 228) = 0xbf800000bf800000;
+    *(uint64_u *)((void *)this + 220) = 0xbf8000003f800000;
+    *(uint64_u *)((void *)this + 228) = 0xbf800000bf800000;
     this->f0xec_64 = 2;
     this->f0xf4_32 = 0;
     this->f0xf8_64 = 0x4334000043340000;
     this->f0x100_8 = 1;
     this->f0x118_64 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 264) = 0;
-    *(v256_u *)(((char *)((void *)this)) + 56) = v256(0xbf800000bf800000, 0xbf800000bf800000, 0xbf800000bf800000, 0xbf800000bf800000);
-    *(v256_u *)(((char *)((void *)this)) + 88) = v256(0xbf800000bf800000, 0xbf800000bf800000, 0xbf800000bf800000, 0xbf800000bf800000);
-    *(v256_u *)(((char *)((void *)this)) + 120) = v256(0xbf800000bf800000, 0xbf800000bf800000, 0xbf800000bf800000, 0xbf800000bf800000);
+    *(uint128_u *)((void *)this + 264) = 0;
+    *(v256_u *)((void *)this + 56) = v256(0xbf800000bf800000, 0xbf800000bf800000, 0xbf800000bf800000, 0xbf800000bf800000);
+    *(v256_u *)((void *)this + 88) = v256(0xbf800000bf800000, 0xbf800000bf800000, 0xbf800000bf800000, 0xbf800000bf800000);
+    *(v256_u *)((void *)this + 120) = v256(0xbf800000bf800000, 0xbf800000bf800000, 0xbf800000bf800000, 0xbf800000bf800000);
     return this;
 }

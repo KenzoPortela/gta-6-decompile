@@ -12,13 +12,13 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/144fc2280.h"
 
-void class_14631cdd0::vf101(uint32_t a2, uint64_t a3)
+uint64_t class_14631cdd0::vf101(uint32_t a2, uint64_t a3)
 {
     void *v1, *v2;
 
     v1 = *(ptr_u *)(*(uint64_u *)(((char *)((void *)this)) + ((uint64_t)((uint32_t)(uint16_t)a2 >> 10) << 3) + 9640) + (a2 & 0x3ff) * 48 + 32);
     v2 = (void *)sub_140968480(v1, 1);
-    sub_1409686d0(this, v2, VCALL(v2, 5)(v2, v1, a3), (uint16_t)a2); return;
+    return sub_1409686d0(this, v2, VCALL(v2, 5)(v2, v1, a3), (uint16_t)a2);
 }
 
 uint64_t sub_140968480(void *a1, uint8_t a2)
@@ -28,39 +28,40 @@ uint64_t sub_140968480(void *a1, uint8_t a2)
 
 uint64_t sub_140968490(void *a1, uint8_t a2)
 {
-    uint64_t v1, v4, v5;
-    uint8_t v2, v3, v6;
-    uint32_t v7;
+    uint64_t v1, v4, v5, v6;
+    uint8_t v2, v3, v7;
+    uint32_t v8;
     uint8_t local_28[16];
 
     v1 = strlen(a1);
     v2 = *(uint8_t *)a1;
     v3 = v2;
+    v4 = v1 < 15 ? v1 : 15;
     if (((v1 == 0) | (v2 == 58)) != 0) {
-        v4 = (uint64_t)local_28;
+        v5 = (uint64_t)local_28;
     } else {
-        v4 = (uint64_t)local_28;
-        v5 = 1;
+        v5 = (uint64_t)local_28;
+        v6 = 1;
         for (;;) {
-            *(uint8_t *)v4 = v3;
-            v4 = v4 + 1;
-            v6 = *(uint8_t *)(((char *)(a1)) + v5);
-            v3 = v6;
-            if (v6 == 58) break;
-            if (v5 >= (v1 < 15 ? v1 : 15)) break;
+            *(uint8_t *)v5 = v3;
             v5 = v5 + 1;
+            v7 = *(uint8_t *)(((char *)(a1)) + v6);
+            v3 = v7;
+            if (v7 == 58) break;
+            if (v6 >= v4) break;
+            v6 = v6 + 1;
         }
     }
     if (v3 == 58) {
-        *(uint8_t *)v4 = 0;
-        v7 = (uint32_t)sub_144fc2280(local_28, 0);
-        if (v7 == 0xb37535d9) {
+        *(uint8_t *)v5 = 0;
+        v8 = (uint32_t)sub_144fc2280(local_28, 0);
+        if (v8 == 0xb37535d9) {
             return (uint64_t)&g_1478f6250;
         }
-        if (v7 == 0x46b0fb26) {
+        if (v8 == 0x46b0fb26) {
             return (uint64_t)&g_1478f6888;
         }
-        if (v7 == 0x5dccb711) {
+        if (v8 == 0x5dccb711) {
             return (uint64_t)&g_1478f6880;
         }
     }

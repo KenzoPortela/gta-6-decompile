@@ -6,7 +6,7 @@
 
 int32_t sub_1457edfa0(uint16_t a1, uint16_t a2)
 {
-    uint64_t v1, v5;
+    uint64_t v1, v5, v6;
     struct s_1457edfa0_32 *v2;
     int32_t v3;
     void *v4;
@@ -24,7 +24,9 @@ int32_t sub_1457edfa0(uint16_t a1, uint16_t a2)
     }
     v4 = (void *)v2 + 1648;
     v5 = (int64_t)v3 << 3;
-    for (; *(uint32_u *)v4 != (uint32_t)v1; v4 = (uint64_t)v4 + 8, v5 = v5 - 8) {
+    for (; *(uint32_u *)v4 != (uint32_t)v1; v5 = v6) {
+        v4 = v4 + 8;
+        v6 = v5 - 8;
         if (v5 == 8) {
             return v1;
         }

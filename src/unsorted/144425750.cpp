@@ -19,7 +19,7 @@ int8_t class_1466048b0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        ((void * (*)(FD_ANYARGS))sub_14062de50)(v1,   &v3);
+        sub_14062de50(v1,   &v3);
         if (this->f0x14_8 != 1) {
             v4 = sub_1403871b0(v1);
         } else {

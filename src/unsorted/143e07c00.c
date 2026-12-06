@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/143e07c00.h"
 #include "unsorted/140001000.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/1407c5f70.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/1413fe390.h"
@@ -9,7 +10,7 @@
 #include "unsorted/143e03150.h"
 #include "unsorted/14549ce50.h"
 
-void sub_143e07c00(struct s_143e07c00_0 *a1, struct s_143e06b50_0 *a2)
+struct s_140aeb590_16 *sub_143e07c00(struct s_143e07c00_0 *a1, struct s_143e06b50_0 *a2)
 {
     struct s_143e07c00_32 *v1;
     struct s_143e07c00_33 *v2;
@@ -23,7 +24,7 @@ void sub_143e07c00(struct s_143e07c00_0 *a1, struct s_143e06b50_0 *a2)
     v1 = (struct s_143e07c00_32 *)a1->f0x20_64;
     v2 = (struct s_143e07c00_33 *)v1->f0x50_64;
     if (v2 == NULL) {
-        sub_140aeb590(0, 0, &g_14abc3cb0); return;
+        return sub_140aeb590(0, 0, &g_14abc3cb0);
     }
     v3 = (struct s_143e07c00_34 *)a1->f0x18_64;
     v4 = v1->f0x1c_32;
@@ -33,8 +34,7 @@ void sub_143e07c00(struct s_143e07c00_0 *a1, struct s_143e06b50_0 *a2)
         v7 = local_24;
         if (v7 == 0) {
             v8 = 0;
-            sub_143e06b50(a2, v6, v8, v2);
-            return;
+            return (struct s_140aeb590_16 *)sub_143e06b50(a2, v6, v8, v2);
         }
         v9 = v3->f0xc_32;
         v10 = 0xffffffff;
@@ -47,8 +47,7 @@ void sub_143e07c00(struct s_143e07c00_0 *a1, struct s_143e06b50_0 *a2)
             local_24 = v7 + v10;
             if (v7 == (uint32_t)v11) {
                 v8 = 0;
-                sub_143e06b50(a2, v6, v8, v2);
-                return;
+                return (struct s_140aeb590_16 *)sub_143e06b50(a2, v6, v8, v2);
             }
             v10 = v10 - 1;
             v12 = v12 - 1;
@@ -56,8 +55,7 @@ void sub_143e07c00(struct s_143e07c00_0 *a1, struct s_143e06b50_0 *a2)
         v13 = (uint32_t)v12 + v7;
         if (v13 < 2) {
             v8 = 1;
-            sub_143e06b50(a2, v6, v8, v2);
-            return;
+            return (struct s_140aeb590_16 *)sub_143e06b50(a2, v6, v8, v2);
         }
         v14 = (void *)v6 + 36;
         v15 = 1;
@@ -65,8 +63,7 @@ void sub_143e07c00(struct s_143e07c00_0 *a1, struct s_143e06b50_0 *a2)
         while ((*(uint32_u *)v14 & 0xffffff) == v9) {
             if (v16 == 1) {
                 v8 = v13;
-                sub_143e06b50(a2, v6, v8, v2);
-                return;
+                return (struct s_140aeb590_16 *)sub_143e06b50(a2, v6, v8, v2);
             }
             v14 = v14 + 20;
             v15 = v15 + 1;
@@ -77,8 +74,7 @@ void sub_143e07c00(struct s_143e07c00_0 *a1, struct s_143e06b50_0 *a2)
         v17 = local_24;
         if (v17 == 0) {
             v8 = 0;
-            sub_143e06b50(a2, v6, v8, v2);
-            return;
+            return (struct s_140aeb590_16 *)sub_143e06b50(a2, v6, v8, v2);
         }
         v18 = v3->f0xc_32;
         v19 = 0xffffffff;
@@ -90,8 +86,7 @@ void sub_143e07c00(struct s_143e07c00_0 *a1, struct s_143e06b50_0 *a2)
             local_24 = v17 + v19;
             if (v17 == (uint32_t)v20) {
                 v8 = 0;
-                sub_143e06b50(a2, v6, v8, v2);
-                return;
+                return (struct s_140aeb590_16 *)sub_143e06b50(a2, v6, v8, v2);
             }
             v19 = v19 - 1;
             v21 = v21 - 1;
@@ -99,8 +94,7 @@ void sub_143e07c00(struct s_143e07c00_0 *a1, struct s_143e06b50_0 *a2)
         v22 = (uint32_t)v21 + v17;
         if (v22 < 2) {
             v8 = 1;
-            sub_143e06b50(a2, v6, v8, v2);
-            return;
+            return (struct s_140aeb590_16 *)sub_143e06b50(a2, v6, v8, v2);
         }
         v23 = (void *)v6 + 36;
         v15 = 1;
@@ -108,8 +102,7 @@ void sub_143e07c00(struct s_143e07c00_0 *a1, struct s_143e06b50_0 *a2)
         while (v18 == *(uint16_u *)v23) {
             if (v24 == 1) {
                 v8 = v22;
-                sub_143e06b50(a2, v6, v8, v2);
-                return;
+                return (struct s_140aeb590_16 *)sub_143e06b50(a2, v6, v8, v2);
             }
             v23 = v23 + 20;
             v15 = v15 + 1;
@@ -118,6 +111,5 @@ void sub_143e07c00(struct s_143e07c00_0 *a1, struct s_143e06b50_0 *a2)
     }
     local_24 = v15;
     v8 = (uint32_t)v15;
-    sub_143e06b50(a2, v6, v8, v2);
-    return;
+    return (struct s_140aeb590_16 *)sub_143e06b50(a2, v6, v8, v2);
 }

@@ -9,7 +9,7 @@
 #include "unsorted/142bea710.h"
 #include "unsorted/143bec150.h"
 
-void class_14633f070::vf3(struct s_143bec0c0_1 *a2)
+uint64_t class_14633f070::vf3(struct s_143bec0c0_1 *a2)
 {
     struct s_143bec0c0_32 *v1;
     uint8_t v2;
@@ -20,7 +20,7 @@ void class_14633f070::vf3(struct s_143bec0c0_1 *a2)
 
     v1 = (struct s_143bec0c0_32 *)a2->f0x8_64;
     v2 = v1->f0x30_8;
-    v3 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v2 << 3))));
+    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v2 << 3));
     v4 = (uint32_t)(((uint64_t)v1 - v3->f0x0_64) / v3->f0x8_32) & 0x1ffff;
     *(uint32_u *)local_28 = (((uint32_t)v2 & 0x1f) << 17) | v4 | ((*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) << 5) & 0xffc00000);
     v5 = this->f0x8_32;
@@ -29,6 +29,5 @@ void class_14633f070::vf3(struct s_143bec0c0_1 *a2)
     *(ptr_u *)&local_20[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
     *(uint32_u *)&local_28[4] = v5;
-    sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_20)));
-    return;
+    return sub_1402e5b80(4, local_20);
 }

@@ -68,7 +68,7 @@ void sub_140ee35e0(struct s_144ecff10_0 *a1, struct s_140ee35e0_1 *a2)
         if (v11 != 0) {
             v12 = *(ptr_u *)(v10->f0x28_64 + ((uint64_t)((uint32_t)v11 - 1) << 3));
             if (v12 != NULL && v12->f0xa_8 == 0) {
-                ((void (*)(FD_ANYARGS))sub_1411c3a00)(v12, 0,   &v13);
+                sub_1411c3a00(v12, 0,   &v13);
                 v14 = sub_140fc8c60(v5);
                 v9 = as_f32((uint32_t)v14) / as_f32((uint32_t)v13);
                 a2->f0x43c_32 = as_u32(v9);

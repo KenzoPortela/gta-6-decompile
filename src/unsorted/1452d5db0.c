@@ -20,7 +20,7 @@ uint128_t sub_1452d5db0(struct s_1452d5e50_0 *a1, uint32_t a2, uint8_t a3, void 
     v2 = *(float_u *)&g_147650508;
     v3 = (uint32_t)-(int32_t)(0.0f != *(float_u *)&g_1468b6cdc);
     local_58 = *(uint128_t *)a4;
-    ((void (*)(FD_ANYARGS))sub_1452d5e50)(a1, a2, a3, &local_58,   &v4);
+    sub_1452d5e50(a1, a2, a3, &local_58,   &v4);
     v5 = (as_f32((uint32_t)v4) - v1) * as_f32((uint32_t)v_select32x4(v3, insert128(0x3f800000, as_u32(1.0f / (v2 - v1)), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000)));
     return ~insert128(v4, (uint32_t)-(int32_t)(v5 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v5)), 0, 32);
 }

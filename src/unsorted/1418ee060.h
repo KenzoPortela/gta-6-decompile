@@ -6,9 +6,9 @@ extern "C" {
 #define s_1418ee060_32 s_1400016d0_33
 #define s_1418ee4b0_33 s_1412eab00_33
 #define s_1418ee5d0_32 s_1414726c0_0
-#define s_1418ee060_33 s_141334520_32
+#define s_1418ee060_33 s_141334520_16
 #define s_1418ee410_32 s_140001440_34
-#define s_1418ee4b0_32 s_14007cb10_32
+#define s_1418ee4b0_32 s_14007cb10_16
 #define s_1418ee5d0_34 s_140d23e40_36
 
 struct s_1418ee5d0_0 {

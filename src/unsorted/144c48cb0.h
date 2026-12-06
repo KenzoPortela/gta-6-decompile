@@ -84,10 +84,10 @@ struct s_144c49d30_0;
 
 int8_t sub_144c48f80(struct s_144c48f80_0 *a1, struct class_1463bd850 *a2);
 int32_t sub_144c49900(uint32_t a1);
-uint128_t sub_144c49ab0(void *a1, uint64_t a2, struct s_1403805c0_0 *a3);
+void sub_144c49ab0(void *a1, uint64_t a2, struct s_1403805c0_0 *a3);
 void sub_144c49c00(struct s_144c49c00_0 *a1);
 void sub_144c49d30(struct s_144c49d30_0 *a1, struct s_144c49d30_1 *a2);
-uint128_t sub_144c49de0(void *a1, float a2, uint128_t a3);
+void sub_144c49de0(void *a1, float a2, uint128_t a3);
 
 #ifdef __cplusplus
 }

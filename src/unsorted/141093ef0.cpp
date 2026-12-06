@@ -19,7 +19,7 @@ __regs_t class_14639b670::vf23()
     v1 = (struct class_14639b670 *)this->f0x8_64;
     if (v1 == NULL) {
         v2 = this->vt->vf20(this,   &v3);
-        if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
+        if ((uint8_t)v2 != 0) {
             return __regs(  (v2 & 0xffffffffffffff00) | 1,   v3);
         }
         v1 = this;

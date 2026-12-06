@@ -95,6 +95,7 @@ extern "C" {
 #define s_1439ba150_35 s_1421de9a0_35
 #define s_1439baac0_35 s_1421de9a0_35
 #define s_1439bb330_35 s_1421de9a0_35
+#define s_1439b1210_16 s_1401457e0_32
 #define s_1439b1210_32 s_140c99400_33
 #define s_1439b1210_33 s_14003d350_40
 #define s_1439b1210_34 s_140183fc0_32
@@ -267,7 +268,7 @@ extern "C" {
 #define s_1439b4ff0_32 s_140001440_34
 #define s_1439b4ff0_33 s_140001440_34
 #define s_1439b4ff0_34 s_140001440_34
-#define s_1439b5230_32 s_140096f50_53
+#define s_1439b5230_32 s_140096f50_49
 #define s_1439b5230_33 s_140231120_60
 #define s_1439b5390_32 s_140001440_34
 #define s_1439b5390_33 s_140001440_34
@@ -1010,7 +1011,7 @@ void sub_1439b31e0(struct s_1439bcc80_0 *a1);
 void sub_1439b31f0(struct s_1439bc3e0_0 *a1);
 int8_t sub_1439b3200(void);
 void sub_1439b3220(struct s_1439bbb70_0 *a1);
-void sub_1439b3230(void);
+int8_t sub_1439b3230(void);
 void sub_1439b3240(struct s_14179e3c0_0 *a1);
 void sub_1439b3250(struct s_1439ba9f0_0 *a1);
 void sub_1439b3260(struct s_1439ba080_0 *a1);

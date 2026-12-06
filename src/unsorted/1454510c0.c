@@ -5,12 +5,12 @@
 #include "unsorted/140a36880.h"
 #include "unsorted/144d9a260.h"
 
-struct s_1454510c0_1 *sub_1454510c0(struct s_1454510c0_0 *a1, struct s_1454510c0_1 *a2)
+void sub_1454510c0(struct s_1454510c0_0 *a1, struct s_1454510c0_1 *a2)
 {
     uint16_t v1, v2, v3, v4;
-    uint64_t v5, v6, v8;
+    uint64_t v5, v6, v8, v9;
     void *v7;
-    v256_t v9;
+    v256_t v10;
 
     a2->f0x10_32 = a1->f0x2c0_32;
     *(uint128_t *)a2 = *(uint128_t *)((void *)a1 + 688);
@@ -47,16 +47,17 @@ struct s_1454510c0_1 *sub_1454510c0(struct s_1454510c0_0 *a1, struct s_1454510c0
         }
         if (v4 != 0) {
             v7 = (void *)a1->f0x2e0_64;
-            v8 = 0;
+            v8 = (uint32_t)v4 << 2;
+            v9 = 0;
             do {
-                *(uint32_u *)(v6 + v8) = *(uint32_u *)(v7 + v8);
-                v8 = v8 + 4;
-            } while ((uint32_t)v4 << 2 != v8);
+                *(uint32_u *)(v6 + v9) = *(uint32_u *)(v7 + v9);
+                v9 = v9 + 4;
+            } while (v8 != v9);
         }
     }
 L_14545116b:
-    v9 = *(v256_u *)((void *)a1 + 752);
+    v10 = *(v256_u *)((void *)a1 + 752);
     *(v256_u *)((void *)a2 + 96) = *(v256_u *)((void *)a1 + 784);
-    *(v256_u *)((void *)a2 + 64) = v9;
-    return a2;
+    *(v256_u *)((void *)a2 + 64) = v10;
+    return;
 }

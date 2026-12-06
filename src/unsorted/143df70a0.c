@@ -17,18 +17,18 @@ int32_t sub_143df70a0(struct s_143df70a0_0 *a1, uint32_t a2)
     return sub_143df73f0(a1->f0x28_64, a2);
 }
 
-void sub_143df70d0(struct s_143df70d0_0 *a1)
+int32_t sub_143df70d0(struct s_143df70d0_0 *a1)
 {
     struct s_143df70d0_32 *v1;
-    uint64_t v2;
+    int64_t v2;
 
     v1 = (struct s_143df70d0_32 *)a1->f0x0_64;
     v2 = sub_143df70a0(v1->f0x0_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v2;
-    return;
+    return v2;
 }
 
-void sub_143df7100(struct s_143df7100_0 *a1)
+int32_t sub_143df7100(struct s_143df7100_0 *a1)
 {
     struct s_143df7100_32 *v1;
     uint64_t v2;
@@ -36,7 +36,7 @@ void sub_143df7100(struct s_143df7100_0 *a1)
     v1 = (struct s_143df7100_32 *)a1->f0x0_64;
     v2 = sub_143df70a0(v1->f0x0_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint32_t)v2;
-    return;
+    return v2;
 }
 
 uint64_t sub_143df7130(struct s_143df7130_0 *a1, uint32_t a2)
@@ -50,7 +50,7 @@ uint64_t sub_143df7130(struct s_143df7130_0 *a1, uint32_t a2)
     return sub_143df7400(a1->f0x28_64, a2);
 }
 
-void sub_143df7160(struct s_143df7160_0 *a1)
+uint64_t sub_143df7160(struct s_143df7160_0 *a1)
 {
     struct s_143df7160_32 *v1;
     uint64_t v2;
@@ -58,7 +58,7 @@ void sub_143df7160(struct s_143df7160_0 *a1)
     v1 = (struct s_143df7160_32 *)a1->f0x0_64;
     v2 = sub_143df7130(v1->f0x0_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = v2;
-    return;
+    return v2;
 }
 
 int32_t sub_143df7190(struct s_143df7190_0 *a1, uint32_t a2)
@@ -79,18 +79,18 @@ int32_t sub_143df7190(struct s_143df7190_0 *a1, uint32_t a2)
     return v1;
 }
 
-void sub_143df71c0(struct s_143df71c0_0 *a1)
+int16_t sub_143df71c0(struct s_143df71c0_0 *a1)
 {
     struct s_143df71c0_32 *v1;
-    uint64_t v2;
+    int64_t v2;
 
     v1 = (struct s_143df71c0_32 *)a1->f0x0_64;
     v2 = sub_143df7190(v1->f0x0_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (int16_t)v2;
-    return;
+    return v2;
 }
 
-void sub_143df71f0(struct s_143df71f0_0 *a1)
+int16_t sub_143df71f0(struct s_143df71f0_0 *a1)
 {
     struct s_143df71f0_32 *v1;
     uint64_t v2;
@@ -98,21 +98,21 @@ void sub_143df71f0(struct s_143df71f0_0 *a1)
     v1 = (struct s_143df71f0_32 *)a1->f0x0_64;
     v2 = sub_143df7190(v1->f0x0_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint16_t)v2;
-    return;
+    return v2;
 }
 
-void sub_143df7220(struct s_143df7220_0 *a1)
+int8_t sub_143df7220(struct s_143df7220_0 *a1)
 {
     struct s_143df7220_32 *v1;
-    uint64_t v2;
+    int64_t v2;
 
     v1 = (struct s_143df7220_32 *)a1->f0x0_64;
     v2 = sub_143df7190(v1->f0x0_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (int8_t)v2;
-    return;
+    return v2;
 }
 
-void sub_143df7250(struct s_143df7250_0 *a1)
+int8_t sub_143df7250(struct s_143df7250_0 *a1)
 {
     struct s_143df7250_32 *v1;
     uint64_t v2;
@@ -120,7 +120,7 @@ void sub_143df7250(struct s_143df7250_0 *a1)
     v1 = (struct s_143df7250_32 *)a1->f0x0_64;
     v2 = sub_143df7190(v1->f0x0_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v2;
-    return;
+    return v2;
 }
 
 float sub_143df7280(struct s_143df72d0_0 *a1, uint128_t a2)
@@ -131,14 +131,16 @@ float sub_143df7280(struct s_143df72d0_0 *a1, uint128_t a2)
     return v1;
 }
 
-void sub_143df72a0(struct s_143df72a0_0 *a1, uint128_t a2)
+void *sub_143df72a0(struct s_143df72a0_0 *a1, uint128_t a2)
 {
     uint128_t v1;
+    void *v2;
 
     v1 = sub_143df7280(*(uint64_u *)a1->f0x0_64, a2);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v1;
-    return;
+    v2 = (void *)a1->f0x8_64;
+    *(uint32_u *)v2 = v1;
+    return v2;
 }
 
 uint128_t sub_143df72d0(struct s_143df72d0_0 *a1, uint128_t a2)
@@ -229,13 +231,15 @@ uint128_t sub_143df72d0(struct s_143df72d0_0 *a1, uint128_t a2)
     }
 }
 
-void sub_143df73c0(struct s_143df73c0_0 *a1, uint128_t a2)
+void *sub_143df73c0(struct s_143df73c0_0 *a1, uint128_t a2)
 {
     uint128_t v1;
+    void *v2;
 
     v1 = sub_143df72d0(*(uint64_u *)a1->f0x0_64, a2);
-    *(uint64_u *)a1->f0x8_64 = v1;
-    return;
+    v2 = (void *)a1->f0x8_64;
+    *(uint64_u *)v2 = v1;
+    return v2;
 }
 
 int32_t sub_143df73f0(void *a1, uint32_t a2)

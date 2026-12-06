@@ -56,7 +56,7 @@ uint64_t sub_1400bec80(struct class_146515190 *a1, struct s_1400bec80_1 *a2, str
         *(v256_u *)&local_88[32] = *(v256_u *)(v9 + 32);
         *(v256_u *)local_88 = v10;
         if (v4 >= 0) {
-            if ((uint8_t)a1->vt->vf35(a1, v1)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))a1->vt->vf35)(a1, v1)   != 0) {
                 a1->vt->vf3__purecall(a1, local_d8, local_88, v1);
                 v11 = (uint32_t)sub_144e51980(a3->f0x18_32, (uint8_t)v7);
                 v12 = sub_1438a5ec0(a1, (void *)a1 + 392, a2, v2, a3, local_d8, local_88, (int32_t)v4, v11);

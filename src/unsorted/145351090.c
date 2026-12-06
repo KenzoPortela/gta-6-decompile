@@ -10,12 +10,12 @@
 
 struct s_145351090_0 *sub_145351090(struct s_145351090_0 *a1, struct s_145351090_1 *a2, uint32_t a3)
 {
-    struct s_145351090_1 *v1, *v7;
-    uint32_t v2, v8;
-    void *v3, *v9, *v11;
-    uint64_t v4, v10;
-    struct s_145351090_32 *v5;
-    struct s_145351090_33 *v6;
+    struct s_145351090_1 *v1, *v8;
+    uint32_t v2, v9;
+    void *v3, *v10, *v13;
+    uint64_t v4, v5, v11, v12;
+    struct s_145351090_32 *v6;
+    struct s_145351090_33 *v7;
 
     a1->f0x0_8 = a1->f0x0_8 & 0x80;
     a1->f0x2_16 = 0xffff;
@@ -36,29 +36,31 @@ struct s_145351090_0 *sub_145351090(struct s_145351090_0 *a1, struct s_145351090
     v2 = v1->f0x44_32;
     if (v2 != 0) {
         v3 = (void *)v1->f0x48_64;
-        v4 = 0;
+        v4 = (uint64_t)v2 << 3;
+        v5 = 0;
         do {
-            v5 = *(ptr_u *)(v3 + v4);
-            if ((uint8_t)VCALL(v5, 0)(v5, 0x52b81f07)   != 0) {
-                v6 = *(ptr_u *)&g_14ab5d000;
-                a1->f0x2_16 = (uint16_t)sub_1407ba7e0(v6->f0x2920_64, v6->f0x2928_16, v5->f0x8_32);
+            v6 = *(ptr_u *)(v3 + v5);
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 0))(v6, 0x52b81f07)   != 0) {
+                v7 = *(ptr_u *)&g_14ab5d000;
+                a1->f0x2_16 = (uint16_t)sub_1407ba7e0(v7->f0x2920_64, v7->f0x2928_16, v6->f0x8_32);
                 break;
             }
-            v4 = v4 + 8;
-        } while ((uint64_t)v2 << 3 != v4);
+            v5 = v5 + 8;
+        } while (v4 != v5);
     }
-    v7 = (struct s_145351090_1 *)a1->f0x40_64;
-    v8 = v7->f0x44_32;
-    if (v8 == 0) {
+    v8 = (struct s_145351090_1 *)a1->f0x40_64;
+    v9 = v8->f0x44_32;
+    if (v9 == 0) {
         return a1;
     }
-    v9 = (void *)v7->f0x48_64;
-    v10 = 0;
+    v10 = (void *)v8->f0x48_64;
+    v11 = (uint64_t)v9 << 3;
+    v12 = 0;
     for (;;) {
-        v11 = *(ptr_u *)(v9 + v10);
-        if ((uint8_t)VCALL(v11, 0)(v11, 0xf4b0c458)   != 0) break;
-        v10 = v10 + 8;
-        if ((uint64_t)v8 << 3 == v10) {
+        v13 = *(ptr_u *)(v10 + v12);
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 0))(v13, 0xf4b0c458)   != 0) break;
+        v12 = v12 + 8;
+        if (v11 == v12) {
             return a1;
         }
     }

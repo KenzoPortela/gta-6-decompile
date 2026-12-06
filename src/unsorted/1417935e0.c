@@ -61,7 +61,7 @@ void sub_141793630(struct s_14552f650_1 *a1)
     }
     v3 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5024;
     v4 = *(uint16_u *)v3;
-    *(uint16_u *)v3 = v4 + 1;
+    *(uint16_u *)v3 = (uint32_t)v4 + 1;
     if (v4 == 0) {
         sub_1400716e0(&g_14aad4568);
     }

@@ -114,10 +114,10 @@ extern uint32_t g_149c3d7d8;
 extern uint32_t g_149c3d7dc;
 extern uint32_t g_149c3d7e0;
 
-void sub_1443c2fd0(void);
-void sub_1443c2fe0(void);
-void sub_1443c2ff0(void);
-void sub_1443c3030(void);
+uint64_t sub_1443c2fd0(void);
+uint64_t sub_1443c2fe0(void);
+uint64_t sub_1443c2ff0(void);
+uint64_t sub_1443c3030(void);
 struct class_14630bae0 *sub_1443c3070(struct class_14630bae0 *a1, uint32_t a2);
 void sub_1443c30a0(struct s_1443c30a0_0 *a1, uint64_t a2);
 int8_t sub_1443c30b0(void);
@@ -126,7 +126,7 @@ void sub_1443c3860(struct class_14641ce20 *a1, uint32_t a2, uint32_t a3, uint32_
 void sub_1443c3890(struct s_1443c3890_0 *a1);
 void sub_1443c38a0(struct class_14641ce20 *a1);
 int8_t sub_1443c4140(uint64_t a1);
-void *sub_1443c4370(struct s_1443c4370_0 *a1, struct s_1443c4370_1 *a2, struct s_1443c4370_2 *a3);
+void sub_1443c4370(struct s_1443c4370_0 *a1, struct s_1443c4370_1 *a2, struct s_1443c4370_2 *a3);
 
 #ifdef __cplusplus
 }

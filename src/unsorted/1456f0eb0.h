@@ -20,7 +20,7 @@ struct class_14625a9d0 { union { struct class_14625a9d0_vtbl *vt; uint64_t f0x0_
 struct class_14625a9d0 * ctor(struct s_1400016d0_33 *a2); struct class_14625a9d0 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14625a9d0) == 1040, "");
+_Static_assert(sizeof(struct class_14625a9d0) == 1640, "");
 struct s_1456f1080_16 {
     uint8_t _pad_0x0[1372];
     uint64_t f0x55c_64;
@@ -63,7 +63,7 @@ struct s_1456f1120_0;
 extern const uint8_t g_14625a9d0[];
 
 void sub_1456f1080(uint32_t a1);
-int32_t sub_1456f1120(struct s_1456f1120_0 *a1);
+void sub_1456f1120(struct s_1456f1120_0 *a1);
 
 #ifdef __cplusplus
 }

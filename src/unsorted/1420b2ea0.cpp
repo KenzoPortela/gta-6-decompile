@@ -5,8 +5,8 @@
 #include "unsorted/1410c9510.h"
 #include "unsorted/141196f10.h"
 
-void class_1465a9830::vf31()
+uint64_t class_1465a9830::vf31()
 {
     sub_141196f10(this);
-    sub_1410c9550(this); return;
+    return sub_1410c9550(this);
 }

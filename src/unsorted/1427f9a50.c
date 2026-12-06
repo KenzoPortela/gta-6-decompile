@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1427f9a50.h"
 
-void sub_1427f9a50(void)
+uint64_t sub_1427f9a50(void)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10;
 
@@ -44,7 +44,7 @@ void sub_1427f9a50(void)
     }
     v10 = *(uint64_u *)&g_1478afc98;
     if (v10 == 0) {
-        return;
+        return v10;
     }
-    ((fn_t)v10)(0x1478afc40); return;
+    return ((fn_t)v10)(0x1478afc40);
 }

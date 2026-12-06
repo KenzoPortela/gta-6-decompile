@@ -31,8 +31,8 @@ struct s_14128f0b0_3;
 struct s_1418b0270_0;
 struct s_141091bb0_1;
 
-uint128_t sub_1418b0270(struct s_1418b0270_0 *a1, float a2, uint64_t a3);
-void sub_1418b0290(struct s_1418b0290_0 *a1, struct s_14172b5c0_1 *a2, struct s_14172b330_0 *a3);
+void sub_1418b0270(struct s_1418b0270_0 *a1, float a2, uint64_t a3);
+int32_t sub_1418b0290(struct s_1418b0290_0 *a1, struct s_14172b5c0_1 *a2, struct s_14172b330_0 *a3);
 
 #ifdef __cplusplus
 }

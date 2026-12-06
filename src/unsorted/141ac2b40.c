@@ -8,7 +8,7 @@
 #include "unsorted/140d078b0.h"
 #include "unsorted/140ea7550.h"
 
-void sub_141ac2b40(uint64_t a1, struct s_141ac2b40_1 *a2, struct s_141ac2b40_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6)
+uint64_t sub_141ac2b40(uint64_t a1, struct s_141ac2b40_1 *a2, struct s_141ac2b40_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6)
 {
     struct s_141ac2b40_35 *v1;
     struct s_141ac2b40_32 *v2;
@@ -28,18 +28,18 @@ void sub_141ac2b40(uint64_t a1, struct s_141ac2b40_1 *a2, struct s_141ac2b40_2 *
     v5 = (struct s_141ac2b40_33 *)a3->f0x10_64;
     *(uint32_u *)v4 = *(uint32_u *)v4 + 1;
     if (a2->f0xb8_8 == 0) {
-        sub_141ac2bc0(v5->f0x88_64, v2->f0x0_64);
+        v4 = (void *)sub_141ac2bc0(v5->f0x88_64, v2->f0x0_64);
         a2 = (struct s_141ac2b40_1 *)__clobbered_rdx;
     }
     v6 = v2->f0x18_32;
     v2->f0x18_32 = v6 - 1;
     if (v6 == 1) {
-        sub_140d0a190(v2, a2); return;
+        return sub_140d0a190(v2, a2);
     }
-    return;
+    return (uint64_t)v4;
 }
 
-void sub_141ac2bc0(struct s_141ac2bc0_0 *a1, void *a2)
+uint64_t sub_141ac2bc0(struct s_141ac2bc0_0 *a1, void *a2)
 {
     uint64_t v1, v2;
 
@@ -52,5 +52,5 @@ void sub_141ac2bc0(struct s_141ac2bc0_0 *a1, void *a2)
         v2 = a1->f0xe0_64 + 334;
         *(uint8_t *)v2 = *(uint8_t *)v2 & 0xbf;
     }
-    sub_140eb5080(a1); return;
+    return sub_140eb5080(a1);
 }

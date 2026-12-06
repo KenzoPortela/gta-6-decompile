@@ -19,7 +19,7 @@ void sub_141fbb600(uint32_t a1)
     if (v1 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(v1, 11)(v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 11))(v1)   == 0) {
         return;
     }
     if (v1->f0x398_8 != 1) {
@@ -30,7 +30,7 @@ void sub_141fbb600(uint32_t a1)
         do {
             v3 = *(ptr_u *)(*(uint64_u *)&g_149df7858 + (v2 << 3));
             if ((void *)v3 == v1) goto continue_b10;
-            if ((uint8_t)VCALL(v3, 11)(v3)   == 0) goto continue_b10;
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 11))(v3)   == 0) goto continue_b10;
             if ((v3->f0x344_8 != 3 && v3->f0x344_8 != 2 && v3->f0x344_8 != 1) || v3->f0x398_8 != 1 || v3->f0x410_32 != v1->f0x410_32 || v3->f0x414_32 != v1->f0x414_32 || v3->f0x418_32 != v1->f0x418_32) goto continue_b10;
             if (v3->f0x41c_32 == v1->f0x41c_32) {
                 return;

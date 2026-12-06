@@ -71,10 +71,10 @@ struct s_145944a20_1;
 extern uint64_t g_146c72de0;
 
 struct class_14659e650 *class_14655c3b0__vf1(void);
-void sub_1459449c0(struct s_145944a20_0 *a1, struct s_145944a20_1 *a2);
+uint64_t sub_1459449c0(struct s_145944a20_0 *a1, struct s_145944a20_1 *a2);
 void *sub_1459449d0(void *a1);
-uint128_t sub_145944a00(void *a1);
-void sub_145944a20(struct s_145944a20_0 *a1, struct s_145944a20_1 *a2);
+void sub_145944a00(void *a1);
+uint64_t sub_145944a20(struct s_145944a20_0 *a1, struct s_145944a20_1 *a2);
 
 #ifdef __cplusplus
 }

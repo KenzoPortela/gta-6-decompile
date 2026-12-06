@@ -6,13 +6,13 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_143790fa0(void)
+struct class_14650ddf0 *sub_143790fa0(void)
 {
     struct class_14650ddf0 *v1;
 
-    v1 = (struct class_14650ddf0 *)sub_144d9c160(24);
+    v1 = (struct class_14650ddf0 *)sub_144d9c160(24, 8);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v1->vt = (void *)&g_14650a740;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -23,5 +23,5 @@ void sub_143790fa0(void)
     }
     v1->vt = (void *)&g_14650ddf0;
     v1->f0x10_32 = 0;
-    return;
+    return v1;
 }

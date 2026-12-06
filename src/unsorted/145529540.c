@@ -15,9 +15,9 @@ void sub_145529540(struct s_145529540_0 *a1)
 {
     struct s_145529540_33 *v1;
     uint64_t v2, v5, v6, v9;
-    uint128_t v3, v4, v17;
+    uint128_t v3, v4, v18;
     struct s_145529540_32 *v7;
-    uint32_t v8, v11, v12, v13, v14, v15, v16;
+    uint32_t v8, v11, v12, v13, v14, v15, v16, v17;
     void *v10;
     uint64_t local_b8;
     uint32_t local_b0;
@@ -73,22 +73,23 @@ void sub_145529540(struct s_145529540_0 *a1)
                 v13 = v7->f0xc_32;
                 v14 = v9 + 1;
                 v15 = v13 > v14 ? v13 : v14;
+                v16 = v15 - 1;
                 for (;;) {
-                    if (v15 - 1 == (uint32_t)v9) break;
-                    v16 = (uint32_t)v9 + 1;
-                    if ((~*(uint32_u *)(v7->f0x28_64 + ((uint64_t)(v16 & 0x1ffff) << 2)) & v7->f0x30_32) == 0) {
-                        v9 = v16;
+                    if (v16 == (uint32_t)v9) break;
+                    v17 = (uint32_t)v9 + 1;
+                    if ((~*(uint32_u *)(v7->f0x28_64 + ((uint64_t)(v17 & 0x1ffff) << 2)) & v7->f0x30_32) == 0) {
+                        v9 = v17;
                         goto continue_b8;
                     }
-                    v9 = v16;
+                    v9 = v17;
                 }
                 v9 = v15;
             }
         }
-        v17 = *(uint128_t *)((void *)a1 + 16);
+        v18 = *(uint128_t *)((void *)a1 + 16);
         local_98 = 2;
         local_a0 = 0;
-        v4 = v_shuffle32x4(v17, 0x43160000, 0, 1, 2, 4);
+        v4 = v_shuffle32x4(v18, 0x43160000, 0, 1, 2, 4);
         local_a8 = 1;
         local_b0 = 1;
         local_b8 = (uint64_t)&g_14aad4060;

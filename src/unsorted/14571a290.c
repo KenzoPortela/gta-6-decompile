@@ -5,7 +5,7 @@
 #include "unsorted/140073530.h"
 #include "unsorted/1401167b0.h"
 #include "unsorted/14023cba0.h"
-#include "unsorted/14036afc0.h"
+#include "unsorted/14036b000.h"
 #include "unsorted/1403a85f0.h"
 #include "unsorted/140810f10.h"
 #include "unsorted/140ca90e0.h"
@@ -14,8 +14,8 @@
 void sub_14571a290(struct s_14571a290_0 *a1, uint64_t a2, uint64_t a3)
 {
     uint32_t v1;
-    void *v2, *v4;
-    uint64_t v3;
+    void *v2, *v5;
+    uint64_t v3, v4;
     uint8_t local_a8[32];
     uint8_t local_88[32];
     uint64_t local_68;
@@ -26,13 +26,14 @@ void sub_14571a290(struct s_14571a290_0 *a1, uint64_t a2, uint64_t a3)
         return;
     }
     v2 = (void *)a1->f0x2e0_64;
-    v3 = 0;
+    v3 = (uint64_t)v1 << 3;
+    v4 = 0;
     do {
-        v4 = *(ptr_u *)(v2 + v3);
+        v5 = *(ptr_u *)(v2 + v4);
         *(ptr_u *)local_88 = local_a8;
         *(ptr_u *)&local_88[8] = (void *)sub_1441ac880;
         *(ptr_u *)&local_88[16] = (void *)sub_1403a85f0;
-        *(ptr_u *)local_a8 = v4;
+        *(ptr_u *)local_a8 = v5;
         *(ptr_u *)&local_a8[8] = a1;
         *(uint64_u *)&local_a8[16] = a2;
         *(uint64_u *)&local_a8[24] = a3;
@@ -43,11 +44,11 @@ void sub_14571a290(struct s_14571a290_0 *a1, uint64_t a2, uint64_t a3)
             *(ptr_u *)local_60 = &local_68;
             *(ptr_u *)&local_60[8] = (void *)sub_140819990;
             *(ptr_u *)&local_60[16] = (void *)sub_1401167b0;
-            local_68 = (uint64_t)v4;
+            local_68 = (uint64_t)v5;
             *(ptr_u *)&local_60[24] = (void *)sub_140004380;
-            sub_140caa600(local_a8, *(uint32_u *)v4, local_60);
+            sub_140caa600(local_a8, *(uint32_u *)v5, local_60);
         }
-        v3 = v3 + 8;
-    } while ((uint64_t)v1 << 3 != v3);
+        v4 = v4 + 8;
+    } while (v3 != v4);
     return;
 }

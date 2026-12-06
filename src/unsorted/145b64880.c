@@ -16,17 +16,19 @@ void sub_145b64880(uint32_t a1)
     sub_145b648a0(); return;
 }
 
-void sub_145b648a0(void)
+uint64_t sub_145b648a0(void)
 {
-    void *v1;
+    void *v1, *v2;
 
-    sub_141d815c0();
+    v1 = (void *)sub_141d815c0();
     if (*(uint64_u *)&g_149fd6550 == 0) {
-        v1 = (void *)sub_144f97130(16);
-        if (v1 != NULL) {
-            sub_145741480(v1);
+        v2 = (void *)sub_144f97130(16);
+        if (v2 == NULL) {
+            v1 = v2;
+        } else {
+            v1 = (void *)sub_145741480(v2);
         }
-        *(ptr_u *)&g_149fd6550 = v1;
+        *(ptr_u *)&g_149fd6550 = v2;
     }
-    return;
+    return (uint64_t)v1;
 }

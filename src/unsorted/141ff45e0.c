@@ -35,12 +35,12 @@ uint64_t sub_141ff45e0(uint64_t a1)
         if ((uint8_t)v2 == 0) {
             return v2;
         }
+        v7 = (__clobbered_r9 & 0xffffffffffff0000) | 2;
         local_20 = 0x41700000;
         local_24 = 0x3f000000;
         sub_14017c310(v3, 0xc0b78f38, &local_20, 2);
         v5 = 0xd54389cf;
         v6 = (uint64_t)&local_24;
-        v7 = (__clobbered_r9 & 0xffffffffffff0000) | 2;
     }
     v2 = sub_14017c310(v3, v5, v6, v7);
     return v2;

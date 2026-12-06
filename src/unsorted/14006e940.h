@@ -40,7 +40,7 @@ struct s_1400262f0_0;
 
 extern uint8_t g_147bdcb10[];
 
-void sub_14006e940(uint64_t a1, struct s_1452c84d0_1 *a2, struct class_146334660 *a3, struct s_1452c83e0_0 *a4, uint32_t a5);
+uint64_t sub_14006e940(uint64_t a1, struct s_1452c84d0_1 *a2, struct class_146334660 *a3, struct s_1452c83e0_0 *a4, uint32_t a5);
 
 #ifdef __cplusplus
 }

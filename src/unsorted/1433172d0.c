@@ -17,7 +17,7 @@ void sub_1433172d0(struct s_1433172d0_0 *a1, struct s_1433172d0_1 *a2)
     sub_1401807d0(local_1c, a1->f0x12c_32, a2->f0x18_32, 0);
     sub_141795010(local_1c, a2->f0x10_32);
     sub_1401807d0(local_28, 0x68cd5281, a2->f0x18_32, 0);
-    if ((uint8_t)sub_140b18a70(local_28) != 0) {
+    if ((uint8_t)sub_140b18a70(local_28, 129)   != 0) {
         sub_141795010(local_28, 1);
     }
     return;

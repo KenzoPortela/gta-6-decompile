@@ -6,13 +6,15 @@
 int32_t sub_14257ee50(struct s_14257ee50_0 *a1, struct s_14257ee50_1 *a2)
 {
     double v1, v2;
+    bool v3;
 
     v1 = a1->f0x30_f64;
     v2 = a2->f0x30_f64;
     if (v2 > v1) {
         return 1;
     }
-    if (v1 != v2) {
+    v3 = f64_unordered(v1, v2);
+    if (f64_lessgreater(v1, v2) || v3) {
         return 0;
     }
     return (uint32_t)(a2->f0x38_f64 >= a1->f0x38_f64);

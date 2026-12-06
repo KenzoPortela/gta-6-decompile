@@ -8,7 +8,7 @@
 #include "unsorted/144ebbf60.h"
 #include "unsorted/14512f280.h"
 
-__regs_t sub_14026c540(void *a1, struct s_14026c540_1 *a2, struct s_14026c540_2 *a3, uint64_t a4)
+__regs_t sub_14026c540(void *a1, struct s_14026c540_1 *a2, struct s_14026c540_2 *a3)
 {
     uint64_t v1, v3, v18;
     uint128_t v2, v12, v13;

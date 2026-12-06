@@ -8,11 +8,11 @@
 #include "unsorted/140c65040.h"
 #include "unsorted/140f03270.h"
 
-float sub_141f828d0(struct s_141f828d0_0 *a1)
+void sub_141f828d0(struct s_141f828d0_0 *a1)
 {
-    uint32_t v1, v10;
+    uint32_t v1;
     struct s_141f828d0_32 *v2;
-    float v3, v5, v7, v9;
+    float v3, v5, v7, v9, v10;
     struct s_141f828d0_34 *v4;
     uint64_t v6, v8;
 
@@ -33,13 +33,13 @@ float sub_141f828d0(struct s_141f828d0_0 *a1)
     a1->f0x10d8_f32 = f32_max_x86(0.001f, v9 * a1->f0x1188_f32);
     if ((uint32_t)sub_140c65020(v1) != 0) {
         a1->f0x10dc_f32 = f32_max_x86(0.001f, *(float_u *)(sub_140c65040(v1) + 80));
-        v10 = as_u32(f32_max_x86(0.001f, *(float_u *)(sub_140c65040(v1) + 84)));
+        v10 = f32_max_x86(0.001f, *(float_u *)(sub_140c65040(v1) + 84));
     } else {
         a1->f0x10dc_32 = 0;
-        v10 = 0;
+        v10 = 0.0f;
     }
-    a1->f0x10e0_32 = v10;
+    a1->f0x10e0_32 = as_u32(v10);
     a1->f0x1133_8 = 0;
     a1->f0x1138_32 = 0;
-    return as_f32(v10);
+    return;
 }

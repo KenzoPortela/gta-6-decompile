@@ -34,7 +34,7 @@ uint64_t sub_142076aa0(struct class_146528920 *a1)
                 return   (uint64_t)v2;
             }
         }
-        return ((uint64_t (*)(FD_ANYARGS))sub_145218c30)(a1->f0x8_64 & 0xfffffffffffffff0);
+        return sub_145218c30(a1->f0x8_64 & 0xfffffffffffffff0);
     }
     if (((uint8_t)v1 & 1) == 0) {
         return   (uint64_t)v2;

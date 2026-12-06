@@ -1,11 +1,11 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143bb54b0.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140049600.h"
 #include "unsorted/14037ffb0.h"
 
-int32_t sub_143bb54b0(void *a1, uint16_t a2, void *a3)
+void sub_143bb54b0(void *a1, uint16_t a2, void *a3)
 {
     uint32_t v1;
     uint64_t v2, v3;
@@ -22,7 +22,7 @@ int32_t sub_143bb54b0(void *a1, uint16_t a2, void *a3)
         v1 = *(uint32_u *)a1;
     }
     *(uint32_u *)a3 = v1;
-    return v1;
+    return;
 }
 
 void *sub_143bb5510(void *a1, uint16_t a2, struct s_1403854c0_0 *a3)

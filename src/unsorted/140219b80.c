@@ -27,13 +27,13 @@ void sub_140219b80(struct s_140219b80_0 *a1)
     uint16_t v1;
     struct s_140219b80_32 *v2;
     void *v3;
-    double v4, v15;
+    double v4, v10, v16;
     struct s_140219b80_34 *v5;
-    uint64_t v6, v10, v12;
-    uint32_t v7, v9, v11, v13;
+    uint64_t v6, v11, v13;
+    uint32_t v7, v9, v12, v14;
     struct s_140219b80_37 *v8;
-    struct s_140219b80_35 *v14;
-    struct s_140219b80_36 *v16;
+    struct s_140219b80_35 *v15;
+    struct s_140219b80_36 *v17;
 
     v1 = a1->f0x8_16;
     if ((uint8_t)sub_144ddb170(v1) == 0) {
@@ -74,34 +74,35 @@ L_b7:
     if (v9 == 0) {
         sub_144d9dab0(v3); return;
     }
-    v10 = v9 - 1;
-    v11 = v9;
+    v10 = v4 + 5.0;
+    v11 = v9 - 1;
+    v12 = v9;
     do {
-        v12 = v10 << 3;
-        v13 = (uint32_t)sub_144fd3f20(*(uint64_u *)(a1->f0x18_64 + v12)) - 1;
-        if (v13 <= 4) {
-            switch ((uint64_t)v13) {
+        v13 = v11 << 3;
+        v14 = (uint32_t)sub_144fd3f20(*(uint64_u *)(a1->f0x18_64 + v13)) - 1;
+        if (v14 <= 4) {
+            switch ((uint64_t)v14) {
             case 0:
-                v14 = *(ptr_u *)(a1->f0x18_64 + v12);
-                v15 = v14->f0x80_f64;
-                if (!(v15 >= 0.0) || !(v4 + 5.0 > v15)) goto continue_b17;
-                if ((uint32_t)sub_1401276e0(v14) != 2) goto continue_b17;
+                v15 = *(ptr_u *)(a1->f0x18_64 + v13);
+                v16 = v15->f0x80_f64;
+                if (!(v16 >= 0.0) || !(v10 > v16)) goto continue_b17;
+                if ((uint32_t)sub_1401276e0(v15) != 2) goto continue_b17;
                 break;
             case 1: case 3: case 4:
                 goto continue_b17;
             case 2:
-                v16 = *(ptr_u *)(a1->f0x18_64 + v12);
-                if (!(v16->f0x80_f64 >= 0.0)) goto continue_b17;
-                sub_140c40c20(a1->f0x8_16, v16);
+                v17 = *(ptr_u *)(a1->f0x18_64 + v13);
+                if (!(v17->f0x80_f64 >= 0.0)) goto continue_b17;
+                sub_140c40c20(a1->f0x8_16, v17);
                 goto continue_b17;
             default:
                 __unreachable();
             }
         }
-        sub_1414794a0(a1, (uint32_t)v10);
+        sub_1414794a0(a1, (uint32_t)v11);
     continue_b17:
-        v10 = v10 - 1;
         v11 = v11 - 1;
-    } while (v11 != 0);
+        v12 = v12 - 1;
+    } while (v12 != 0);
     sub_144d9dab0(v3); return;
 }

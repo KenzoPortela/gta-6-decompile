@@ -32,9 +32,10 @@ struct s_14234d520_36 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14234d520_36) == 24, "");
 
+struct class_1461a9ca0;
 struct s_14234d520_0;
 
-void sub_14234d520(struct s_14234d520_0 *a1, uint32_t a2);
+struct class_1461a9ca0 *sub_14234d520(struct s_14234d520_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

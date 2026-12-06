@@ -32,7 +32,7 @@ void sub_1410d6220(struct s_1410d6220_0 *a1, int32_t a2);
 void sub_1410d6400(void);
 uint64_t sub_1410d6410(void);
 void sub_1410d6460(void);
-void sub_1410d6520(void);
+uint64_t sub_1410d6520(void);
 uint64_t sub_1410d6590(void);
 void sub_1410d65b0(void *a1, uint32_t a2);
 

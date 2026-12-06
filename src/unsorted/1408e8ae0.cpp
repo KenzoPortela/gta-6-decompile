@@ -21,7 +21,7 @@ int32_t class_14639d600::vf6(uint64_t a2)
     } else {
         v2 = (void *)this->f0x8_64;
         if (v2 != NULL) {
-            if ((uint8_t)VCALL(v2, 6)(v2)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   != 0) {
                 v3 = this->vt->vf15(this);
                 v4 = (rdi & 0xffffffffffffff00) | 1;
                 if ((uint8_t)v3 == 0) {

@@ -4,11 +4,11 @@
 #include "unsorted/1400720b0.h"
 #include "unsorted/143b9a5a0.h"
 
-void class_146534c30::vf7(struct s_1400720b0_37 *a2)
+void *class_146534c30::vf7(struct s_1400720b0_37 *a2)
 {
     void *v1;
 
     v1 = (void *)a2->f0x48_64;
     *(uint64_u *)v1 = ((uint32_t)this->f0x50_8 << 8) | (*(uint64_u *)v1 & 0xfffffffffffffeff);
-    return;
+    return v1;
 }

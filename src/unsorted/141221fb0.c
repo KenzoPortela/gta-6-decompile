@@ -5,8 +5,8 @@
 #include "unsorted/1400b25e0.h"
 #include "unsorted/1402191e0.h"
 
-void class_1463d6d70__vf7(uint64_t a1, struct s_1400b25e0_0 *a2)
+uint64_t class_1463d6d70__vf7(uint64_t a1, struct s_1400b25e0_0 *a2)
 {
     sub_1402191e0(a2, 0x2ddf53b2);
-    sub_1400b25e0(a2, 0x5596ea20); return;
+    return sub_1400b25e0(a2, 0x5596ea20);
 }

@@ -20,7 +20,7 @@ struct class_1462e6510;
 struct s_1400016d0_33;
 
 int8_t class_1464ce790__vf88(uint64_t a1, struct s_14504fd40_0 *a2);
-void sub_1436a5270(struct s_1436a5270_0 *a1);
+uint64_t sub_1436a5270(struct s_1436a5270_0 *a1);
 uint64_t sub_1436a52d0(struct s_14504fd40_0 *a1);
 
 #ifdef __cplusplus

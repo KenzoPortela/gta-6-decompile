@@ -49,7 +49,7 @@ extern const uint8_t g_1467224d0[];
 extern const uint8_t g_1467224e0[];
 extern const uint8_t g_1467224f0[];
 
-void sub_141c6ee90(struct class_146722510 *a1, struct s_144f64640_0 *a2);
+uint64_t sub_141c6ee90(struct class_146722510 *a1, struct s_144f64640_0 *a2);
 void sub_141c70d80(void *a1, void *a2, void *a3);
 void sub_141c711c0(struct s_141c711c0_0 *a1, struct s_141c711c0_1 *a2, struct s_141c711c0_2 *a3);
 

@@ -40,7 +40,7 @@ void sub_145b72640(void)
     *(uint128_u *)&g_1492dfdb8 = 0;
     *(uint32_u *)&g_1492dfe3b = 0;
     *(uint32_u *)&g_1492dfe38 = 0;
-    sub_141d8ba50();
+    sub_141d8ba50(192);
     sub_141d8baf0();
     sub_141d8ba90(); return;
 }

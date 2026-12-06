@@ -16,7 +16,7 @@ uint64_t sub_145767d60(struct s_145767d60_0 *a1)
         v1 = (struct class_1466413e0 *)sub_144f97130(48);
         if (v1 != NULL) {
             ((struct class_1466413e0 *)(v1))->ctor();
-            sub_1406ec2f0(a1, ((char *)((void *)v1)) + 32, sub_145767d00());
+            sub_1406ec2f0(a1, (void *)v1 + 32, sub_145767d00());
             v1->f0x8_32 = a1->f0x8_32;
             return (uint64_t)v1;
         }

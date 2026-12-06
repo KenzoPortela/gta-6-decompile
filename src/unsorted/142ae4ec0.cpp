@@ -11,6 +11,6 @@ void *class_146324140::vf1(void *a2)
     v2 = sinf(v1);
     v3 = cosf(v1);
     v4 = (uint128_t)as_u32(this->f0x54_f32 + this->f0x40_f32);
-    *(uint128_t *)a2 = v_fmuladd32x4(v_shuffle32x4(v_shuffle32x4(v3, v2, 0, 4, -1, -1), v3, 0, 1, -1, 4), v_shuffle32x4(v4, v4, 0, 0, 0, 0), *(uint128_u *)(((char *)((void *)this)) + 48));
+    *(uint128_t *)a2 = v_fmuladd32x4(v_shuffle32x4(v_shuffle32x4(v3, v2, 0, 4, -1, -1), v3, 0, 1, -1, 4), v_shuffle32x4(v4, v4, 0, 0, 0, 0), *(uint128_u *)((void *)this + 48));
     return a2;
 }

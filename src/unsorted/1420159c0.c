@@ -4,7 +4,7 @@
 #include "unsorted/142015990.h"
 #include "unsorted/144e74ba0.h"
 
-void sub_1420159c0(void *a1, uint128_t a2)
+uint64_t sub_1420159c0(void *a1, uint128_t a2)
 {
     uint64_t v1;
     uint128_t v2;
@@ -13,10 +13,9 @@ void sub_1420159c0(void *a1, uint128_t a2)
 
     v1 = *(uint64_u *)a1;
     if (v1 != (uint64_t)sub_142015990) {
-        ((fn_t)v1)(sub_142015990, a2); return;
+        return ((fn_t)v1)(sub_142015990, a2);
     }
     v2 = (uint32_t)a2;
     local_28 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);
-    sub_144e76110(local_18, &local_28);
-    return;
+    return sub_144e76110(local_18, &local_28);
 }

@@ -7,9 +7,10 @@
 
 void sub_145f1a030(void *a1, uint64_t a2)
 {
-    void *v1, *v4;
+    void *v1;
     struct s_145f1a030_32 *v2;
     uint32_t v3;
+    struct class_14663bde0 *v4;
 
     if (a2 == 0) {
         return;
@@ -23,7 +24,7 @@ void sub_145f1a030(void *a1, uint64_t a2)
         if (v3 == 1) {
             sub_140eaf320(v2);
             v4 = *(ptr_u *)&g_14abcc310;
-            VCALL(v4, 12)(v4, v2);
+            v4->vt->vf12__purecall(v4, v2);
         }
     continue_b5:
         v1 = v1 - 24;

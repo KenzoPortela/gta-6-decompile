@@ -3,10 +3,10 @@
 #include "unsorted/142247760.h"
 #include "unsorted/1400ff5d0.h"
 
-void sub_142247760(void)
+uint64_t sub_142247760(void)
 {
     struct class_146194cc0 *v1;
 
     v1 = *(ptr_u *)(*(uint64_u *)&g_14aad3ce0 + 8);
-    v1->vt->vf21(v1); return;
+    return v1->vt->vf21(v1);
 }

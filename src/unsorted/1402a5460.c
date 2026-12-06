@@ -11,10 +11,10 @@
 void sub_1402a5460(void)
 {
     struct s_1402a5460_32 *v1;
-    uint64_t v2, v3, v7;
+    uint64_t v2, v3, v7, v8;
     struct s_144ed6550_0 *v4;
     uint32_t v5;
-    void *v6, *v8;
+    void *v6, *v9;
     uint8_t local_f8[16];
     uint8_t local_e0[18];
     uint8_t local_c8[108];
@@ -37,12 +37,13 @@ void sub_1402a5460(void)
         v5 = *(uint32_u *)&local_c8[104];
         if (v5 == 0) continue;
         v6 = *(ptr_u *)&local_c8[96];
-        v7 = 0;
+        v7 = ((uint64_t)v5 << 2) + ((uint64_t)v5 << 4);
+        v8 = 0;
         for (;;) {
-            v8 = v6 + v7;
-            *(uint32_u *)(v8 + 8) = *(uint32_u *)(v8 + 4);
-            v7 = v7 + 20;
-            if (((uint64_t)v5 << 2) + ((uint64_t)v5 << 4) == v7) break;
+            v9 = v6 + v8;
+            *(uint32_u *)(v9 + 8) = *(uint32_u *)(v9 + 4);
+            v8 = v8 + 20;
+            if (v7 == v8) break;
         }
     }
     return;

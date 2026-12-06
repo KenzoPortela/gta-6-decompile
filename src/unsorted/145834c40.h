@@ -27,7 +27,7 @@ struct class_146378490;
 struct s_145834c90_0;
 struct s_145834cb0_1;
 
-void sub_145834c40(struct s_145834c40_0 *a1, uint64_t a2, struct s_145834c40_2 *a3);
+uint64_t sub_145834c40(struct s_145834c40_0 *a1, uint64_t a2, struct s_145834c40_2 *a3);
 void sub_145834c90(struct s_145834c90_0 *a1, uint64_t a2);
 void sub_145834cb0(int32_t a1, struct s_145834cb0_1 *a2, uint64_t a3);
 

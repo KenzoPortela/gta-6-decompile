@@ -12,7 +12,6 @@ extern "C" {
 #define s_14133acd0_0 s_140007de0_32
 #define s_14133b050_0 s_14133ad10_0
 #define s_14133add0_16 s_1400f25f0_32
-#define s_14133add0_33 s_1400f25f0_32
 #define s_140f3d620_0 s_1401cb250_33
 
 struct s_14133a950_0 {
@@ -122,13 +121,13 @@ struct s_14133ad10_0;
 
 extern v128_t g_1475a0e50;
 
-uint64_t sub_14133a950(struct s_14133a950_0 *a1);
+void sub_14133a950(struct s_14133a950_0 *a1);
 void sub_14133ac30(struct s_14133ac30_0 *a1, struct s_14133ac30_1 *a2);
 struct s_14133acd0_0 *sub_14133acd0(struct s_14133acd0_0 *a1);
 void sub_14133ad10(struct s_14133ad10_0 *a1, uint32_t a2, uint32_t a3);
 struct s_14133add0_16 *sub_14133add0(struct s_14133add0_0 *a1, void *a2, void *a3);
 int32_t sub_14133af30(struct s_140f3d620_0 *a1, void *a2);
-int32_t sub_14133b050(struct s_14133b050_0 *a1);
+void sub_14133b050(struct s_14133b050_0 *a1);
 void *sub_14133b240(void);
 void *sub_14133b280(uint32_t a1);
 

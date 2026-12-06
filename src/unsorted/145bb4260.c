@@ -66,7 +66,7 @@ void sub_145bb4260(struct class_1465b6020 *a1, struct s_1450bc1b0_1 *a2)
         v3 = VCALL(v2, 1)(v2, 0x1f13c983);
         v4 = (struct s_145bb4260_32 *)a1->f0x910_64;
         if ((uint8_t)v3 == 0) {
-            if ((uint8_t)VCALL(v4, 1)(v4, 0xa2e92989)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0xa2e92989)   == 0) {
                 v5 = 0;
             } else {
                 sub_14420cd90(a1->f0x910_64, a1->f0x918_64);
@@ -95,7 +95,7 @@ void sub_145bb4260(struct class_1465b6020 *a1, struct s_1450bc1b0_1 *a2)
             v14 = (struct s_145bb4260_35 *)a1->f0x918_64;
             if (v14 == NULL) {
                 v5 = 0;
-            } else if ((uint8_t)VCALL(v14, 1)(v14, 0xa2e92989)   != 0) {
+            } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v14, 1))(v14, 0xa2e92989)   != 0) {
                 if (sub_144f96b80() == 0) {
                     v5 = 0;
                 } else {

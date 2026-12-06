@@ -11,7 +11,7 @@ void sub_145b92d80(void)
     struct s_145b92dc0_0 *v1;
 
     if (*(uint64_u *)&g_149aa4188 == 0) {
-        v1 = (struct s_145b92dc0_0 *)sub_144d9c160(304);
+        v1 = (struct s_145b92dc0_0 *)sub_144d9c160(304, 8);
         if (v1 != NULL) {
             sub_145b92dc0(v1);
         }

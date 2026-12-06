@@ -110,7 +110,7 @@ void *sub_141b7b390(struct s_141b7b390_0 *a1, uint32_t a2)
         v2 = 0;
         do {
             v3 = *(ptr_u *)(a1->f0x38_64 + (v2 << 3));
-            if ((uint8_t)VCALL(v3, 1)(v3, a2)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, a2)   != 0) {
                 return v3;
             }
             v2 = v2 + 1;

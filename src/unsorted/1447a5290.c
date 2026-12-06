@@ -21,6 +21,7 @@ void sub_1447a5290(void *a1)
     struct s_1447a5290_33 *v3;
     uint64_t v5;
     uint32_t v6;
+    int64_t v7;
 
     v1 = *(ptr_u *)a1;
     v2 = (struct s_141549fc0_0 *)sub_144f1bf10(v1->f0x9c_32);
@@ -81,12 +82,13 @@ void sub_1447a5290(void *a1)
     }
     v6 = 83;
     do {
+        v7 = v6;
         sub_1458c5420(*(uint64_u *)a1, v6);
         sub_1420937b0(v2, v6, 0);
         if ((uint8_t)sub_14010b190(v3->f0x8_64, v3->f0x10_16, v6) == 0) {
             sub_142093850(v2, v6, -1.0f, 1);
         } else {
-            sub_141549fc0(v2, v6, -1.0f, 1);
+            sub_141549fc0(v2, v7, -1.0f, 1);
         }
         v6 = v6 + 1;
     } while (v6 != 95);

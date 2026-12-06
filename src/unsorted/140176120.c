@@ -6,13 +6,13 @@
 
 uint64_t sub_140176120(uint32_t a1)
 {
-    void *v1;
+    struct class_14654d200 *v1;
 
     if (a1 > 3) {
         ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31b38, 1, __noarg, 694, 0xe9c0d73e, 2, a1);
     } else if (sub_14502b2e0() != 0) {
-        v1 = (void *)sub_14502b2e0();
-        return VCALL(v1, 16)(v1, a1);
+        v1 = (struct class_14654d200 *)sub_14502b2e0();
+        return v1->vt->vf16(v1, a1);
     }
     return 0;
 }

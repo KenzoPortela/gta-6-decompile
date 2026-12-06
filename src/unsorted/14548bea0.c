@@ -10,25 +10,27 @@
 void *sub_14548bea0(uint32_t a1)
 {
     struct s_14548bea0_32 *v1;
-    uint64_t v2;
-    uint32_t v3;
-    struct s_14548bea0_33 *v4;
+    void *v2;
+    uint64_t v3;
+    uint32_t v4;
+    struct s_14548bea0_33 *v5;
 
     v1 = (struct s_14548bea0_32 *)sub_144eb3780(a1);
     if (v1 == NULL) {
         return NULL;
     }
-    v2 = sub_144db6280(v1->f0x8_64);
-    v3 = 0;
+    v2 = (void *)v1 + 64;
+    v3 = sub_144db6280(v1->f0x8_64);
+    v4 = 0;
     for (;;) {
-        if ((uint32_t)v2 == v3) break;
-        v4 = (struct s_14548bea0_33 *)sub_144db6390((void *)v1 + 64, v3);
-        if (v4 == NULL) goto continue_14548beda;
-        if ((uint8_t)sub_144da28f0(v4->f0x9c_32) != 0) {
-            return (void *)v4;
+        if ((uint32_t)v3 == v4) break;
+        v5 = (struct s_14548bea0_33 *)sub_144db6390(v2, v4);
+        if (v5 == NULL) goto continue_14548beda;
+        if ((uint8_t)sub_144da28f0(v5->f0x9c_32) != 0) {
+            return (void *)v5;
         }
     continue_14548beda:
-        v3 = v3 + 1;
+        v4 = v4 + 1;
     }
     return NULL;
 }

@@ -15,18 +15,15 @@ void sub_1432e97c0(struct s_1432e97c0_0 *a1, struct s_1432e97c0_1 *a2, void *a3,
     sub_1432e97f0(a1->f0x10_64, a3, a4); return;
 }
 
-uint64_t sub_1432e97f0(struct s_1432e97f0_0 *a1, void *a2, uint8_t a3)
+void sub_1432e97f0(struct s_1432e97f0_0 *a1, void *a2, uint8_t a3)
 {
-    uint64_t v1;
-    uint32_t v2;
+    uint32_t v1;
 
-    v1 = a3;
     if (a1->f0x5c_32 <= a3) {
-        v2 = 0x2a13d29a;
+        v1 = 0x2a13d29a;
     } else {
-        v2 = *(uint32_u *)(a1->f0x60_64 + v1 * 20 + 4);
-        v1 = v1 * 5;
+        v1 = *(uint32_u *)(a1->f0x60_64 + (uint64_t)a3 * 20 + 4);
     }
-    *(uint32_u *)a2 = v2;
-    return v1;
+    *(uint32_u *)a2 = v1;
+    return;
 }

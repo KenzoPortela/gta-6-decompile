@@ -90,9 +90,9 @@ void sub_1457189a0(struct s_1457189a0_0 *a1, void *a2, uint32_t a3)
 uint64_t sub_145718a70(uint32_t a1, void *a2, uint64_t a3)
 {
     uint32_t v1;
-    uint64_t v2, v3, v4, v6, v8;
-    void *v5;
-    uint8_t v7, v9;
+    uint64_t v2, v3, v4, v6, v9;
+    void *v5, *v8;
+    uint8_t v7, v10;
 
     if (a1 == 0) {
         return 0;
@@ -108,13 +108,14 @@ uint64_t sub_145718a70(uint32_t a1, void *a2, uint64_t a3)
     v6 = *(uint64_u *)v5;
     v7 = v6 != 0;
     if (((v6 == a3) | (v6 == 0)) == 0) {
+        v8 = a2 + 24;
         for (;;) {
-            v4 = ((uint32_t)(((uint64_t)a2 + 24 + v4 * 24 - (uint64_t)a2) >> 3) * 0xaaaaaaab) & v1;
+            v4 = ((uint32_t)(((uint64_t)v8 + v4 * 24 - (uint64_t)a2) >> 3) * 0xaaaaaaab) & v1;
             v5 = a2 + v4 * 24;
-            v8 = *(uint64_u *)v5;
-            v9 = v8 != 0;
-            v7 = v9;
-            if ((v9 & (v8 != a3)) == 0) {
+            v9 = *(uint64_u *)v5;
+            v10 = v9 != 0;
+            v7 = v10;
+            if ((v10 & (v9 != a3)) == 0) {
                 if (v7 == 0) {
                     v5 = NULL;
                 }

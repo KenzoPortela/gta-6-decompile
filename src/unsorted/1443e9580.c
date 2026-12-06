@@ -66,7 +66,8 @@ int8_t sub_1443e9580(struct s_1443e9580_0 *a1, void *a2)
             v12 = (void *)v2->f0x10_64;
             v13 = v3->f0x4_32;
             v14 = 0;
-            while (((uint8_t)(~v13 & *(uint32_u *)(v12 + (v14 << 2))) & 0x1f) != 0) {
+            for (;;) {
+                if (((uint8_t)(~v13 & *(uint32_u *)(v12 + (v14 << 2))) & 0x1f) == 0) break;
                 v14 = v14 + 1;
                 if (v5 == v14) {
                     v6 = v5;

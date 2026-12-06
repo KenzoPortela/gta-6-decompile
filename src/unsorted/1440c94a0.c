@@ -37,10 +37,8 @@ int32_t sub_1440c94a0(struct s_1440c94a0_0 *a1, uint8_t a2, uint8_t a3, uint8_t 
         }
     } else {
         v2 = (a1->f0x10_8 & 2) >> 1;
-        if (((a2 ^ 1) | v2) != 0) {
-            v3 = v2;
-            goto L_b6;
-        }
+        v3 = v2;
+        if (((a2 ^ 1) | v2) != 0) goto L_b6;
     }
     v4 = sub_144fe4680(v1);
     v5 = v4 != 0;

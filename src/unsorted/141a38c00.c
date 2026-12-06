@@ -2,14 +2,13 @@
 #include "imports.h"
 #include "unsorted/141a38c00.h"
 #include "unsorted/140001000.h"
-#include "unsorted/14086fec0.h"
+#include "unsorted/140be8e70.h"
 
-int8_t sub_141a38c00(struct class_146216120 *a1, struct s_141a38c00_1 *a2)
+void sub_141a38c00(struct class_146216120 *a1, struct s_141a38c00_1 *a2)
 {
     uint32_t v1, v3, v4;
     struct s_141a38c00_32 *v2;
     uint64_t v5;
-    uint8_t v6;
 
     a2->f0xa0_64 = a1->f0xa0_64;
     v1 = a1->f0x100_32;
@@ -29,7 +28,6 @@ int8_t sub_141a38c00(struct class_146216120 *a1, struct s_141a38c00_1 *a2)
     }
     VCALL(a2, 140)(a2, v5);
     a2->f0xfc_8 = a1->f0xfc_8;
-    v6 = a1->f0xfd_8;
-    a2->f0xfd_8 = v6;
-    return v6;
+    a2->f0xfd_8 = a1->f0xfd_8;
+    return;
 }

@@ -10,7 +10,8 @@ uint64_t sub_143e01930(uint8_t a1, void *a2)
     uint8_t v1;
     uint32_t v2;
     void *v3;
-    uint64_t v4, v5, v6, v7;
+    uint64_t v4, v5, v6;
+    struct s_1406b19e0_16 *v7;
     uint8_t local_138[16];
     uint8_t local_128[264];
 
@@ -38,12 +39,12 @@ uint64_t sub_143e01930(uint8_t a1, void *a2)
     if (*(uint8_t *)v3 == 0) {
         v4 = 1;
     } else {
-        ((uint64_t (*)(FD_ANYARGS))atoi)(v3,   &v5);
+        atoi(v3,   &v5);
         v4 = (int32_t)v5;
     }
     sub_1400b8000(local_138, "%%.*%c", v2);
     sub_144e4cc20(local_128, local_138, v4, a1);
     v6 = strlen(local_128);
-    v7 = sub_1406b19e0(local_128, (uint32_t)v6, 0);
-    return v7;
+    v7 = (struct s_1406b19e0_16 *)sub_1406b19e0(local_128, (uint32_t)v6, 0);
+    return (uint64_t)v7;
 }

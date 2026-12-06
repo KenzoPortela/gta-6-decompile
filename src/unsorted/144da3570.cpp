@@ -9,5 +9,5 @@ uint64_t sub_144da3570(struct class_14670d520 *a1)
     uint64_t v1;
 
     v1 = sub_144da3590();
-    return ((uint64_t)(((struct class_14670d520 *)(a1))->ctor((uint32_t)v1, 0)));
+    return ((struct class_14670d520 *)(a1))->ctor((uint32_t)v1, 0);
 }

@@ -9,15 +9,17 @@
 
 void sub_141bfc550(void)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v3;
+    uint32_t v2;
     uint8_t local_48[40];
 
     v1 = 0;
     for (;;) {
+        v2 = v1 + 1;
         sub_145373ee0(local_48, "PROPS_%d", v1);
-        v2 = sub_144fc21d0(local_48, 0);
-        if ((uint8_t)sub_1454aaa40(&g_149e581c0, (uint32_t)v2, 0x8da61c38, 0) != 0) {
-            v1 = (uint32_t)(v1 + 1);
+        v3 = sub_144fc21d0(local_48, 0);
+        if ((uint8_t)sub_1454aaa40(&g_149e581c0, (uint32_t)v3, 0x8da61c38, 0) != 0) {
+            v1 = v2;
         } else {
             break;
         }

@@ -1,9 +1,13 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145eafe10.h"
+#include "unsorted/142a80060.h"
 
-void sub_145eafe10(void)
+struct s_145eafe10_16 *sub_145eafe10(void)
 {
-    *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 1728) = 20;
-    return;
+    struct s_145eafe10_16 *v1;
+
+    v1 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
+    v1->f0x6c0_64 = 20;
+    return v1;
 }

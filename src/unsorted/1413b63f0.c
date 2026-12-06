@@ -22,7 +22,7 @@ void sub_1413b63f0(struct s_1450ec120_0 *a1, struct s_1413b63f0_1 *a2, uint32_t 
     return;
 }
 
-void sub_1413b6440(struct s_1413b6440_0 *a1, void *a2)
+int32_t sub_1413b6440(struct s_1413b6440_0 *a1, void *a2)
 {
     uint128_t v1, v4;
     uint32_t v2, v3, v5, v6;
@@ -46,5 +46,5 @@ void sub_1413b6440(struct s_1413b6440_0 *a1, void *a2)
         v6 = v5 & 0xff7fffff;
     }
     a1->f0x90_32 = v6;
-    return;
+    return v6;
 }

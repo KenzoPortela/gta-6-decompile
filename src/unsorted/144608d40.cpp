@@ -12,9 +12,9 @@ uint64_t class_1466444e0::vf4()
     uint64_t v3;
 
     if (sub_145073c10() != 0) {
-        v1 = *(ptr_u *)(((char *)(sub_145073c10())) + 568);
+        v1 = *(ptr_u *)(sub_145073c10() + 568);
         if (v1 != NULL) {
-            v2 = *(uint32_u *)(((char *)(sub_145162240(((struct s_1405cb100_0 *)(((char *)(v1)) + 408))))) + 6900);
+            v2 = *(uint32_u *)(sub_145162240(v1 + 408) + 6900);
             v3 = (uint32_t)(v_fcmp_ole32x4(insert128(0x3c8efa35, as_u32(0.017453292f * this->f0x10_f32), 0, 32), v2) & v_fcmp_ole32x4(v2, insert128(0x3c8efa35, as_u32(0.017453292f * this->f0x14_f32), 0, 32)));
             return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
         }

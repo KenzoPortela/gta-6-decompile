@@ -29,7 +29,7 @@ int8_t class_14660ab50::vf4(struct s_14004dc20_0 *a2)
     v4 = (void *)v3->f0x10_64;
     v5 = v3->f0xc_32;
     v6 = (uint64_t)v5 << 2;
-    v7 = ((char *)(v4)) + v6;
+    v7 = v4 + v6;
     if (v5 == 0) {
         return v4 != v7;
     }
@@ -38,7 +38,7 @@ int8_t class_14660ab50::vf4(struct s_14004dc20_0 *a2)
         if (*(uint32_u *)v4 == v8) {
             return v4 != v7;
         }
-        v4 = ((char *)(v4)) + 4;
+        v4 = v4 + 4;
         v6 = v6 - 4;
     } while (v6 != 0);
     v4 = v7;

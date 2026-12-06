@@ -72,11 +72,11 @@ int32_t sub_1452c9860(struct s_1452c9860_0 *a1, uint32_t a2)
     return v1;
 }
 
-float sub_1452c98b0(struct s_1452c98b0_0 *a1, void *a2, void *a3, void *a4)
+void sub_1452c98b0(struct s_1452c98b0_0 *a1, void *a2, void *a3, void *a4)
 {
-    uint32_t v1, v7;
+    uint32_t v1;
     struct s_1452c98b0_32 *v2;
-    float v3, v5, v6, v8, v9, v10, v11;
+    float v3, v5, v6, v7, v8, v9, v10, v11;
     struct s_1452c98b0_33 *v4;
 
     v1 = a1->f0x9c_32;
@@ -94,7 +94,7 @@ float sub_1452c98b0(struct s_1452c98b0_0 *a1, void *a2, void *a3, void *a4)
         *(float_u *)a2 = v5 * v5;
         v6 = v3 + 15.0f;
         *(float_u *)a3 = v6 * v6;
-        v7 = *(uint32_u *)&g_147c747e4;
+        v7 = *(float_u *)&g_147c747e4;
     } else {
         v8 = *(float_u *)&g_14a4a7690 * *(float_u *)(a1->f0x20_64 + 548);
         v9 = f32_fma(v8, *(float_u *)&g_147c747d0, v3);
@@ -102,10 +102,10 @@ float sub_1452c98b0(struct s_1452c98b0_0 *a1, void *a2, void *a3, void *a4)
         v10 = f32_fma(v8, *(float_u *)&g_147c747d4, v3);
         *(float_u *)a3 = v10 * v10;
         v11 = v8 * *(float_u *)&g_147c747d8;
-        v7 = as_u32(v11 * v11);
+        v7 = v11 * v11;
     }
-    *(uint32_u *)a4 = v7;
-    return as_f32(v7);
+    *(float_u *)a4 = v7;
+    return;
 }
 
 int32_t sub_1452c99b0(struct s_1452c99b0_0 *a1)

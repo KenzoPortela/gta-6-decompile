@@ -13,7 +13,7 @@ extern "C" {
 struct class_146706290;
 struct s_14023cbc0_0;
 
-int8_t sub_143149260(struct s_143149260_0 *a1, struct class_146706290 *a2, uint8_t a3, uint64_t a4);
+void sub_143149260(struct s_143149260_0 *a1, struct class_146706290 *a2, uint8_t a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

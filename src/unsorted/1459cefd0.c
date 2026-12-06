@@ -19,8 +19,7 @@ void sub_1459cefd0(struct s_1459cefd0_0 *a1, uint8_t a2)
         if (a1 == NULL) {
             sub_144d9dab0(&g_14984dbe8); return;
         }
-        v1 = a1->f0x20_64;
-        a1->f0x20_64 = v1 == 0 ? (uint64_t)&g_14984dc18 : v1;
+        v1 = atomic_cas64((uint64_t)&a1->f0x20_64, 0, (uint64_t)&g_14984dc18);
         if (-v1 != 0) {
             sub_144d9dab0(&g_14984dbe8); return;
         }
@@ -48,8 +47,7 @@ void sub_1459cefd0(struct s_1459cefd0_0 *a1, uint8_t a2)
         if (a1 == NULL) {
             sub_144d9dab0(&g_14984dbe8); return;
         }
-        v7 = a1->f0x20_64;
-        a1->f0x20_64 = v7 == 0 ? (uint64_t)&g_14984dc38 : v7;
+        v7 = atomic_cas64((uint64_t)&a1->f0x20_64, 0, (uint64_t)&g_14984dc38);
         if (-v7 != 0) {
             sub_144d9dab0(&g_14984dbe8); return;
         }

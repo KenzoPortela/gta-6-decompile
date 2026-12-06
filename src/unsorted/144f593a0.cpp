@@ -18,8 +18,8 @@ struct class_14667c190 *class_14667c190::ctor(struct s_1400ebd90_0 *a2, uint32_t
     this->f0x20_32 = a2->f0x300_32;
     this->f0x28_32 = 0;
     this->f0x30_64 = 0;
-    this->vt = ((struct class_14667c190_vtbl *)((void *)&g_14667c190));
-    v1 = (struct s_144f593a0_33 *)sub_144f59440(((void *)(a2->f0x230_64)), ((void *)(*(uint64_u *)(a2->f0x2f8_64 + 8))), a3);
+    this->vt = (void *)&g_14667c190;
+    v1 = (struct s_144f593a0_33 *)sub_144f59440(a2->f0x230_64, *(uint64_u *)(a2->f0x2f8_64 + 8), a3);
     if (v1 == NULL) {
         return this;
     }

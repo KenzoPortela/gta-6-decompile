@@ -33,7 +33,7 @@ int32_t sub_140576e10(uint32_t a1)
     if (v2 == NULL) {
         return ((uint64_t)a1 & 0xffffffffffffff00) | (((uint8_t)a1 & 0x40) >> 6);
     }
-    v3 = (struct s_140576e10_34 *)sub_1452f0240(((struct s_14019bd30_0 *)(v2->f0x650_64)));
+    v3 = (struct s_140576e10_34 *)sub_1452f0240(((struct class_146628a10 *)(v2->f0x650_64)));
     if (v3 == NULL) {
         return ((uint64_t)a1 & 0xffffffffffffff00) | (((uint8_t)a1 & 0x40) >> 6);
     }

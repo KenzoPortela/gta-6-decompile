@@ -118,9 +118,9 @@ void sub_142150da0(struct s_142150da0_0 *a1, void *a2, struct s_144f64640_0 *a3)
             }
         }
         a1 = *(ptr_u *)&local_158[24];
+        v4 = v4 + 16;
         v3 = *(uint64_u *)&local_158[16] + 1;
         if (v3 >= v5) break;
-        v4 = v4 + 16;
     }
     return;
 }

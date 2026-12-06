@@ -21,16 +21,15 @@ void sub_141a30940(struct s_141a309b0_0 *a1, uint8_t a2, struct s_141a30940_2 *a
     return;
 }
 
-uint8_t sub_141a309b0(struct s_141a309b0_0 *a1, void *a2)
+void sub_141a309b0(struct s_141a309b0_0 *a1, void *a2)
 {
-    uint8_t v1;
+    uint8_t v1, v2;
 
-    v1 = a1->f0x8fd4_8;
-    a1->f0x8fd4_8 = v1 + 1;
+    v1 = atomic_add8((uint64_t)&a1->f0x8fd4_8, 1);
     if (v1 > 23) {
-        a1->f0x8fd4_8 = a1->f0x8fd4_8 - 1;
-        return v1;
+        v2 = atomic_add8((uint64_t)&a1->f0x8fd4_8, 255);
+        return;
     }
     *(uint64_u *)((void *)a1 + ((uint64_t)v1 << 3) + 3840) = *(uint64_u *)a2;
-    return v1;
+    return;
 }

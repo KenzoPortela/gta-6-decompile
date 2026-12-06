@@ -30,22 +30,22 @@ int32_t sub_142006b70(struct s_142006b70_0 *a1, struct s_142006b70_1 *a2)
     }
     if (a1->f0x7f0_64 == 0) {
         v2 = a2->f0x5c_f32;
-        ((void (*)(FD_ANYARGS))sub_14026c2d0)(a2,   &v3);
+        sub_14026c2d0(a2,   &v3);
         v4 = 0;
     } else if (a1->f0x7f8_64 == 0) {
         v2 = a2->f0x5c_f32;
-        ((void (*)(FD_ANYARGS))sub_14026c2d0)(a2,   &v3);
+        sub_14026c2d0(a2,   &v3);
         v4 = 0;
     } else {
         v5 = (struct s_142006b70_32 *)a1->f0x800_64;
         if (v5 == NULL) {
             v2 = a2->f0x5c_f32;
-            ((void (*)(FD_ANYARGS))sub_14026c2d0)(a2,   &v3);
+            sub_14026c2d0(a2,   &v3);
             v4 = 0;
         } else {
             v2 = a2->f0x5c_f32;
             v6 = v5->f0x30_32;
-            ((void (*)(FD_ANYARGS))sub_14026c2d0)(a2,   &v3);
+            sub_14026c2d0(a2,   &v3);
             if (v6 == 128 || v6 == 256) {
                 if (v2 >= as_f32((uint32_t)v3)) {
                     v4 = v6;

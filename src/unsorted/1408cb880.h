@@ -189,7 +189,7 @@ void sub_1408cb960(struct s_1408cbd20_0 *a1, uint8_t a2, uint8_t a3);
 void sub_1408cb990(struct s_1408cb990_0 *a1, uint32_t a2, uint8_t a3, uint8_t a4);
 void sub_1408cbcd0(struct s_1451d15d0_0 *a1, float a2, uint128_t a3);
 void sub_1408cbd20(struct s_1408cbd20_0 *a1, uint8_t a2, uint128_t a3, uint8_t a4);
-uint128_t sub_1408cbdb0(void *a1, void *a2, struct s_1408cbdb0_2 *a3);
+void sub_1408cbdb0(void *a1, void *a2, struct s_1408cbdb0_2 *a3);
 void sub_1408cbed0(void *a1);
 void sub_1408cc5d0(struct s_1408cc5d0_0 *a1, struct s_1408cc5d0_1 *a2);
 

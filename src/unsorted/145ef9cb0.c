@@ -5,43 +5,44 @@
 #include "unsorted/1401a0620.h"
 #include "unsorted/14196a530.h"
 
-void sub_145ef9cb0(struct s_145ef9cb0_0 *a1)
+uint64_t sub_145ef9cb0(struct s_145ef9cb0_0 *a1)
 {
     struct s_145ef9cb0_32 *v1;
-    uint16_t v2, v8;
-    void *v3, *v4, *v6, *v9;
-    uint32_t v5;
-    struct s_145ef9cb0_33 *v7;
-    uint64_t v10;
+    uint16_t v2, v7;
+    void *v3, *v5, *v8;
+    uint32_t v4;
+    struct s_145ef9cb0_33 *v6;
+    uint64_t v9, v10;
 
     v1 = *(ptr_u *)&g_14929bbc0;
     v2 = v1->f0x18_16;
     if (v2 == 0) {
         v3 = NULL;
         a1->f0x10_64 = (uint64_t)v3;
-        return;
+        return (uint64_t)v1;
     }
-    v4 = (void *)v1->f0x10_64;
-    v5 = a1->f0x0_32;
-    v6 = v4;
+    v1 = (struct s_145ef9cb0_32 *)v1->f0x10_64;
+    v4 = a1->f0x0_32;
+    v5 = (void *)v1 + ((uint64_t)v2 << 3);
     do {
-        v7 = *(ptr_u *)v6;
-        v8 = v7->f0x18_16;
-        if (v8 == 0) goto continue_145ef9d00;
-        v9 = (void *)v7->f0x10_64;
+        v6 = *(ptr_u *)v1;
+        v7 = v6->f0x18_16;
+        if (v7 == 0) goto continue_145ef9d00;
+        v8 = (void *)v6->f0x10_64;
+        v9 = (uint32_t)v7 << 3;
         v10 = 0;
         do {
-            v3 = *(ptr_u *)(v9 + v10);
-            if (v3 != NULL && v5 == *(uint32_u *)v3) {
+            v3 = *(ptr_u *)(v8 + v10);
+            if (v3 != NULL && v4 == *(uint32_u *)v3) {
                 a1->f0x10_64 = (uint64_t)v3;
-                return;
+                return (uint64_t)v1;
             }
             v10 = v10 + 8;
-        } while ((uint32_t)v8 << 3 != v10);
+        } while (v9 != v10);
     continue_145ef9d00:
-        v6 = v6 + 8;
-    } while ((uint64_t)v6 != (uint64_t)v4 + ((uint64_t)v2 << 3));
+        v1 = (void *)v1 + 8;
+    } while (v1 != v5);
     v3 = NULL;
     a1->f0x10_64 = (uint64_t)v3;
-    return;
+    return (uint64_t)v1;
 }

@@ -7,25 +7,28 @@
 #include "unsorted/1428ad490.h"
 #include "unsorted/14402c550.h"
 
-void class_1462f0d00__vf1(uint64_t a1, void *a2)
+int8_t class_1462f0d00__vf1(uint64_t a1, void *a2)
 {
-    uint32_t v1;
+    uint64_t v1, v3;
+    uint32_t v2;
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1427dd910(&local_14);
-    v1 = *(uint32_u *)a2;
-    if (local_14 != v1) {
-        local_18 = v1;
-        sub_14402c660(((uint64_t)((struct class_146209118 *)__noarg)), &local_18);
+    sub_1427dd910(&local_14,   &v1);
+    v2 = *(uint32_u *)a2;
+    if (local_14 == v2) {
+        v3 = (v1 & 0xffffffffffffff00) | 1;
+    } else {
+        local_18 = v2;
+        v3 = sub_14402c660((struct class_146209118 *)__noarg, &local_18);
     }
-    return;
+    return v3;
 }
 
-void class_1462f0d00__vf2(uint64_t a1, void *a2)
+void *class_1462f0d00__vf2(uint64_t a1, void *a2)
 {
     sub_1427dd910(a2);
-    return;
+    return a2;
 }
 
 int8_t class_1462f0d00::vf9()
@@ -48,7 +51,7 @@ int8_t class_1462f0d00::vf9()
 
 uint64_t class_1462f0d00::vf10()
 {
-    uint32_t v1, v4;
+    uint32_t v1, v4, v5;
     uint64_t v2;
     bool v3;
 
@@ -59,16 +62,19 @@ uint64_t class_1462f0d00::vf10()
             if ((uint8_t)sub_1428bbe80() != 0) {
                 v3 = (uint8_t)v2 == 0;
                 v4 = 0xff6220a6;
-                return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_140864100)(((struct class_1462f1ef0 *)(this)), v3 ? v4 : 0x2988f032)));
+                v5 = 0x2988f032;
+                return sub_140864100(this, v3 ? v4 : v5);
             }
         }
         v3 = (uint8_t)v2 == 0;
         v4 = 0x4bcd2941;
-        return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_140864100)(((struct class_1462f1ef0 *)(this)), v3 ? v4 : 0x816e1cbd)));
+        v5 = 0x816e1cbd;
+        return sub_140864100(this, v3 ? v4 : v5);
     }
     v3 = (uint8_t)v2 == 0;
     v4 = 0xff6220a6;
-    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_140864100)(((struct class_1462f1ef0 *)(this)), v3 ? v4 : 0x2988f032)));
+    v5 = 0x2988f032;
+    return sub_140864100(this, v3 ? v4 : v5);
 }
 
 void sub_1427dd910(void *a1)

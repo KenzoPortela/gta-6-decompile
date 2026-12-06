@@ -13,6 +13,7 @@ void sub_14338f4e0(struct s_14338f4e0_0 *a1)
     uint64_t v2;
     void *v3, *v4;
     v256_t v5;
+    uint32_t v6;
 
     sub_140004b40(&g_149588618);
     v1 = *(uint16_u *)&g_149588640;
@@ -31,6 +32,7 @@ void sub_14338f4e0(struct s_14338f4e0_0 *a1)
     *(v256_u *)(v4 + 32) = *(v256_u *)((void *)a1 + 32);
     *(v256_u *)(v4 + 48) = v5;
     *(uint8_t *)(v4 + 84) = a1->f0x54_8;
-    *(uint32_u *)(v4 + 80) = a1->f0x50_32;
-    sub_144d9dab0(&g_149588618); return;
+    v6 = a1->f0x50_32;
+    *(uint32_u *)(v4 + 80) = v6;
+    sub_144d9dab0(&g_149588618, (uint8_t)v6); return;
 }

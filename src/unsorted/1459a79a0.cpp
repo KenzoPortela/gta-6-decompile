@@ -6,13 +6,13 @@
 
 struct class_146384ce8 *class_146384ce8::ctor()
 {
-    this->vt = ((struct class_146384ce8_vtbl *)((void *)&g_146384ce8));
+    this->vt = (void *)&g_146384ce8;
     this->f0x8_64 = 0;
     this->f0x10_32 = 0;
     this->f0x18_64 = 0;
     this->f0x20_32 = 0;
     this->f0x28_64 = 0;
     this->f0x30_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 56) = 0;
+    *(uint128_u *)((void *)this + 56) = 0;
     return this;
 }

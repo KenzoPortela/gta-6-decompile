@@ -36,7 +36,7 @@ void sub_1414c01a0(struct s_1414c01a0_0 *a1, struct s_1414c01a0_1 *a2)
     if (v1 == 0) {
         v2 = 0;
     } else {
-        ((void (*)(FD_ANYARGS))sub_1402b5e20)(v1,   &v2);
+        sub_1402b5e20(v1,   &v2);
     }
     if (f32_max_x86(as_f32((uint32_t)(v2 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)v2)) > *(float_u *)(*(uint64_u *)&g_147647d90 + 56)) {
         sub_14166ac50(a1); return;

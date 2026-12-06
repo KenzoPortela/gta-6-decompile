@@ -49,16 +49,16 @@ int32_t sub_1450c1120(struct s_1450c1120_0 *a1)
 int32_t sub_1450c1170(struct s_1450c1170_0 *a1)
 {
     uint64_t rsi;
-    uint64_t v1, v3, v9, v23, v25;
+    uint64_t v1, v3, v9, v23, v26;
     struct s_1450c1170_32 *v2;
     struct s_1450c1170_34 *v4;
     int32_t v5;
-    uint32_t v6, v7, v10, v12, v14, v21, v26;
+    uint32_t v6, v7, v10, v12, v14, v21, v27;
     bool v8, v11, v16, v20;
     int64_t v13, v15, v17, v18, v19;
-    void *v22;
+    void *v22, *v25;
     struct s_1450c1170_35 *v24;
-    struct s_1450c1170_33 *v27;
+    struct s_1450c1170_33 *v28;
     uint8_t local_f8[32];
     uint8_t local_d8[16];
     uint8_t local_c8[8];
@@ -83,16 +83,14 @@ int32_t sub_1450c1170(struct s_1450c1170_0 *a1)
                     v6 = v4->f0x0_32;
                     for (;;) {
                         if ((v6 & 0x1ff0000) == 0) {
-                            v7 = v4->f0x0_32;
+                            v7 = atomic_cas32((uint64_t)v4, v6, v6 + 1);
                             v8 = v6 == v7;
-                            v4->f0x0_32 = v8 ? v6 + 1 : v7;
                             if (v6 == v7) break;
                             v6 = v8 ? (uint64_t)v6 : (uint64_t)v7;
                         } else {
                             v9 = v6;
-                            v10 = v4->f0x0_32;
+                            v10 = atomic_cas32((uint64_t)v4, v6, v6 + 256);
                             v11 = v6 == v10;
-                            v4->f0x0_32 = v11 ? v6 + 256 : v10;
                             if (v6 != v10) {
                                 v6 = v11 ? v9 : (uint64_t)v10;
                                 continue;
@@ -105,9 +103,8 @@ int32_t sub_1450c1170(struct s_1450c1170_0 *a1)
                                     pause();
                                     v13 = v4->f0x8_64;
                                 } else {
-                                    v15 = v4->f0x8_64;
+                                    v15 = atomic_cas64((uint64_t)&v4->f0x8_64, (uint64_t)v13, (uint64_t)(v13 + -4294967296));
                                     v16 = v13 == v15;
-                                    v4->f0x8_64 = v16 ? v13 + -4294967296 : v15;
                                     v17 = v16 ? v13 : v15;
                                     if (v13 == v17) goto L_b26;
                                     v13 = v17;
@@ -120,9 +117,8 @@ int32_t sub_1450c1170(struct s_1450c1170_0 *a1)
                                 for (; v18 <= 4294967295; v18 = *(uint64_u *)local_d8) {
                                     if ((uint8_t)sub_140006180((void *)v4 + 8, 1, local_d8) != 0) goto L_b26;
                                 }
-                                v19 = v4->f0x8_64;
+                                v19 = atomic_cas64((uint64_t)&v4->f0x8_64, (uint64_t)v18, (uint64_t)(v18 + -4294967296));
                                 v20 = v18 == v19;
-                                v4->f0x8_64 = v20 ? v18 + -4294967296 : v19;
                                 v18 = v20 ? v18 : v19;
                             } while (*(uint64_u *)local_d8 != (uint64_t)v18);
                         L_b26:
@@ -153,14 +149,15 @@ int32_t sub_1450c1170(struct s_1450c1170_0 *a1)
             }
             v2 = *(ptr_u *)&local_d8[8];
         }
-        v25 = sub_144db6280(v2->f0x8_64);
-        v26 = 0;
+        v25 = (void *)v2 + 64;
+        v26 = sub_144db6280(v2->f0x8_64);
+        v27 = 0;
         for (;;) {
-            v1 = (v1 & 0xffffffffffffff00) | (uint8_t)((uint32_t)v25 != v26);
-            if ((uint32_t)v25 == v26) break;
-            v27 = (struct s_1450c1170_33 *)sub_144db6390((void *)v2 + 64, v26);
-            if (v27 != NULL && (v27->f0xe8_32 & 0x3c0000) == 0x1c0000) break;
-            v26 = v26 + 1;
+            v1 = (v1 & 0xffffffffffffff00) | (uint8_t)((uint32_t)v26 != v27);
+            if ((uint32_t)v26 == v27) break;
+            v28 = (struct s_1450c1170_33 *)sub_144db6390(v25, v27);
+            if (v28 != NULL && (v28->f0xe8_32 & 0x3c0000) == 0x1c0000) break;
+            v27 = v27 + 1;
         }
     }
     return v1;

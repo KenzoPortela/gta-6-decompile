@@ -8,12 +8,15 @@
 
 uint64_t sub_144ffd8c0(uint64_t a1)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (*(uint64_u *)&g_1471bfaa8 != 0) {
         v1 = *(uint64_u *)&g_149e1dad0;
-        if (a1 >= v1 && v1 + *(uint64_u *)&g_149e1dac8 > a1) {
-            return sub_144ffd900((a1 - v1) >> 16);
+        v2 = a1 - v1;
+        if (a1 >= v1) {
+            if (v1 + *(uint64_u *)&g_149e1dac8 > a1) {
+                return sub_144ffd900(v2 >> 16);
+            }
         }
     }
     return 0;

@@ -85,7 +85,7 @@ void sub_141fadba0(struct class_1462f70a0 *a1)
             v42 = v_fadd32x4(v_shuffle32x4(v41, v41, 0, 2, 4, 6), v_shuffle32x4(v41, v41, 1, 3, 5, 7));
             v43 = rsqrtps(v42);
             v44 = v_select32x4(v_fcmp_olt32x4(u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac), v42), v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v43, v43), v42), u128(0x3f0000003f000000, 0x3f0000003f000000)), v43, v43), v39), v7);
-            ((uint64_t (*)(FD_ANYARGS))sub_1404b52b0)(v3, 0x5ea25be0, local_f8, 0x8000,   &v45);
+            sub_1404b52b0(v3, 0x5ea25be0, local_f8, 0x8000,   &v45);
             *(uint128_t *)local_138 = v_shuffle32x4(v45, v29, -1, -1, 4, -1);
             sub_1404b52b0(v3, 0x616fc5b2, local_138, 0x8000);
             v46 = v_fmul32x4(v44, v44);

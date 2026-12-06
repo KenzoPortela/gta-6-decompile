@@ -37,7 +37,7 @@ void *sub_1443b86b0(struct class_14640ee90 *a1)
         if (v5->f0x68_32 == 4) {
             v6 = (void *)v5->f0x48_64;
             if (v6 != NULL) {
-                if ((uint8_t)VCALL(v6, 1)(v6, 0x7159034b)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 1))(v6, 0x7159034b)   != 0) {
                     return v6;
                 }
             }

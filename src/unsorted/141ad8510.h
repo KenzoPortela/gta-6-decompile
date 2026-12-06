@@ -86,7 +86,7 @@ extern uint32_t g_14aaeb6f0;
 
 int32_t sub_141ad8510(struct s_141ad8510_0 *a1, uint8_t a2, uint32_t a3);
 int32_t sub_141ad8a60(struct s_141ad8e10_0 *a1, uint32_t a2);
-void sub_141ad8a70(uint32_t a1);
+uint64_t sub_141ad8a70(uint32_t a1);
 int32_t sub_141ad8ab0(uint32_t a1, uint32_t a2, struct s_141ad8ab0_2 *a3);
 uint64_t sub_141ad8d40(void *a1, void *a2, uint8_t a3);
 int32_t sub_141ad8e10(struct s_141ad8e10_0 *a1, uint32_t a2, uint8_t a3);

@@ -5,7 +5,7 @@
 #include "unsorted/14172d6a0.h"
 #include "unsorted/143a8cdc0.h"
 
-void class_146370c50::vf1(struct s_14172d530_1 *a2)
+int32_t class_146370c50::vf1(struct s_14172d530_1 *a2)
 {
     v256_t v1;
     float v2, v3, v5;
@@ -15,8 +15,8 @@ void class_146370c50::vf1(struct s_14172d530_1 *a2)
     uint8_t local_a8[147];
 
     v1 = *(v256_u *)a2;
-    *(v256_u *)(((char *)((void *)this)) + 26) = *(v256_u *)(((char *)((void *)a2)) + 10);
-    *(v256_u *)(((char *)((void *)this)) + 16) = v1;
+    *(v256_u *)((void *)this + 26) = *(v256_u *)((void *)a2 + 10);
+    *(v256_u *)((void *)this + 16) = v1;
     this->f0x3c_64 = a2->f0x2c_64;
     v2 = a2->f0x14_f32;
     *(uint64_u *)local_a8 = 0;
@@ -52,14 +52,15 @@ void class_146370c50::vf1(struct s_14172d530_1 *a2)
     v6 = this->f0x34_32;
     if (v6 != 0) {
         if (v6 != 1) {
+            v7 = v6;
             this->f0x50_32 = 1;
-            return;
+            return v7;
         }
-        v7 = sub_143a8fcf0(((struct s_143a8fd00_0 *)(local_a8)));
+        v7 = sub_143a8fcf0(local_a8);
     } else {
-        v7 = sub_14172d6a0(((struct s_14172d6b0_0 *)(local_a8)));
+        v7 = sub_14172d6a0(local_a8);
     }
     this->f0xc70_32 = v7;
     this->f0x50_32 = 1;
-    return;
+    return v7;
 }

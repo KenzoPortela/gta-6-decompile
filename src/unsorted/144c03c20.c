@@ -42,7 +42,7 @@ void sub_144c03c20(struct s_144c03c20_0 *a1, int32_t a2)
         v7 = a2 + 1;
         if (v7 != v6) {
             v8 = sub_144db6390((void *)v5 + 64, v6);
-            if ((((uint64_t)(sub_144db6390((void *)v5 + 64, v7))) | v8) == 0) {
+            if ((sub_144db6390((void *)v5 + 64, v7) | v8) == 0) {
                 sub_14411b450(v5, (uint8_t)v7, 1); return;
             }
         }

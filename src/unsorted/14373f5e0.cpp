@@ -20,13 +20,13 @@ int32_t class_1465ed9a0::vf4(struct s_14002fbc0_0 *a2)
     uint128_t local_48;
     uint128_t local_38;
 
-    v1 = (struct s_14373f5e0_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
+    v1 = (struct s_14373f5e0_32 *)sub_144e6ea00(a2, 0);
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        local_38 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+        local_38 = *(uint128_t *)((void *)v1 + 112);
         sub_144dc3790(&local_38, &local_78);
-        v3 = ((uint64_t)(sub_1451f5350(a2->f0xc0_64)));
+        v3 = sub_1451f5350(a2->f0xc0_64);
         if (v3 == 0) {
             v2 = 0;
         } else {

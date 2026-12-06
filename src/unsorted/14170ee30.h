@@ -4,8 +4,8 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "unsorted/14010ab40.h"
-#define s_14170ee30_36 s_140115100_35
-#define s_14170ee30_33 s_140096f50_41
+#define s_14170ee30_36 s_1401936f0_33
+#define s_14170ee30_33 s_140096f50_37
 #define s_14170ee30_34 s_1400095e0_35
 #define s_14170ee30_35 s_1400095e0_35
 #define s_14170ee30_37 s_140003340_34
@@ -59,7 +59,7 @@ _Static_assert(sizeof(struct class_146698410_vtbl) == 144, "");
     };
 struct class_146698410 { union { struct class_146698410_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146698410 
 #ifdef __cplusplus
-struct class_146698410 * deleting_dtor(uint32_t a2); void dtor(); void vf1(); void vf10(); void vf17(uint32_t a2, struct s_1448fab10_2 *a3); void vf3(); void vf9(struct s_14170ee30_1 *a2);
+int32_t vf1(); struct class_1465e2a40 * vf3(); struct class_146698410 * deleting_dtor(uint32_t a2); uint64_t vf9(struct s_14170ee30_1 *a2); void dtor(); void vf10(); void vf17(uint32_t a2, struct s_1448fab10_2 *a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146698410) == 272, "");

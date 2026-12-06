@@ -226,10 +226,10 @@ extern const uint8_t g_146673140[];
 uint64_t sub_1416278f0(void *a1, uint64_t a2, uint32_t a3, struct class_146377ed0 *a4);
 void sub_141627a20(struct s_141627a20_0 *a1, uint64_t a2, struct s_141627a20_2 *a3);
 void sub_141627a70(struct s_141627a70_0 *a1, uint64_t a2);
-uint128_t sub_141627d10(void *a1);
+void sub_141627d10(void *a1);
 void sub_141627d30(struct s_141627d30_0 *a1);
-uint128_t sub_141627d70(struct s_141627d70_0 *a1);
-uint128_t sub_1416283e0(struct s_1416283e0_0 *a1);
+void sub_141627d70(struct s_141627d70_0 *a1);
+void sub_1416283e0(struct s_1416283e0_0 *a1);
 
 #ifdef __cplusplus
 }

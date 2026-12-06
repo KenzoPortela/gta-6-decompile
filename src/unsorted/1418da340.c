@@ -9,10 +9,10 @@
 #include "unsorted/144eae470.h"
 #include "unsorted/145206b00.h"
 
-void sub_1418da340(struct s_1418da340_0 *a1, void *a2, uint8_t a3)
+uint64_t sub_1418da340(struct s_1418da340_0 *a1, void *a2, uint8_t a3)
 {
-    uint64_t v1;
-    struct s_1418da340_32 *v2;
+    uint64_t v1, v2;
+    struct s_1418da340_32 *v3;
     uint128_t local_58;
     uint128_t local_48;
     uint128_t local_38;
@@ -20,17 +20,19 @@ void sub_1418da340(struct s_1418da340_0 *a1, void *a2, uint8_t a3)
     local_48 = *(uint128_t *)(a2 + 112);
     sub_144dc3790(&local_48, &local_38);
     local_58 = local_38;
-    if ((uint8_t)sub_145206b00(a1, &local_58, 1) != 0) {
+    v1 = sub_145206b00(a1, &local_58, 1);
+    if ((uint8_t)v1 != 0) {
         if (a1->f0x8_16 != 0) {
-            v1 = 0;
+            v2 = 0;
             do {
-                v2 = *(ptr_u *)(a1->f0x0_64 + (v1 << 3));
-                sub_1418da3d0(v2->f0x8_64, v2->f0x5c_8, a2, a3);
-                v1 = v1 + 1;
-            } while (v1 < a1->f0x8_16);
+                v3 = *(ptr_u *)(a1->f0x0_64 + (v2 << 3));
+                sub_1418da3d0(v3->f0x8_64, v3->f0x5c_8, a2, a3);
+                v1 = a1->f0x8_16;
+                v2 = v2 + 1;
+            } while (v2 < v1);
         }
     }
-    return;
+    return v1;
 }
 
 void sub_1418da3d0(struct s_1418da3d0_0 *a1, uint8_t a2, void *a3, uint8_t a4)
@@ -53,27 +55,26 @@ void sub_1418da3d0(struct s_1418da3d0_0 *a1, uint8_t a2, void *a3, uint8_t a4)
     return;
 }
 
-int16_t sub_1418da430(struct s_1418da430_0 *a1, uint8_t a2)
+void sub_1418da430(struct s_1418da430_0 *a1, uint8_t a2)
 {
-    uint64_t rax;
     uint8_t v1;
     struct s_1418da430_32 *v2;
-    uint16_t v3;
+    uint16_t v3, v4;
 
     v1 = a1->f0x19_8;
     if ((v1 & 1) == a2) {
-        return (rax & 0xffffffffffffff00) | v1;
+        return;
     }
     a1->f0x19_8 = (v1 & 0xfe) | a2;
     v2 = (struct s_1418da430_32 *)sub_1404714f0((uint16_t)a1->f0x0_32);
     if (a2 != 0) {
         v3 = 1;
     } else {
-        v3 = 0xffff;
         if (v2->f0x126_16 == 0) {
-            return v3;
+            return;
         }
+        v3 = 0xffff;
     }
-    v2->f0x126_16 = v2->f0x126_16 + v3;
-    return v3;
+    v4 = atomic_add16((uint64_t)&v2->f0x126_16, v3);
+    return;
 }

@@ -66,23 +66,18 @@ void sub_140dc5ab0(struct s_1406b70d0_0 *a1)
     sub_1406b70d0(a1); return;
 }
 
-int32_t sub_140dc5ae0(void *a1, uint8_t a2)
+void sub_140dc5ae0(void *a1, uint8_t a2)
 {
-    uint64_t v1;
-    void *v2, *v3;
-    uint32_t v4;
+    void *v1, *v2;
     uint32_t local_14;
 
-    v1 = a2;
-    v2 = a1 + (v1 << 2);
-    if ((~*(uint32_u *)v2 & 0x3fffff) != 0) {
-        v3 = v2 + 12;
-        sub_144f16940(v3, &local_14);
-        v4 = ~local_14;
-        if ((v4 & 0xfffffff) != 0) {
-            return sub_144fefc30(v3);
+    v1 = a1 + ((uint64_t)a2 << 2);
+    if ((~*(uint32_u *)v1 & 0x3fffff) != 0) {
+        v2 = v1 + 12;
+        sub_144f16940(v2, &local_14);
+        if ((~local_14 & 0xfffffff) != 0) {
+            sub_144fefc30(v2); return;
         }
-        v1 = v4;
     }
-    return v1;
+    return;
 }

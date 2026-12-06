@@ -10,26 +10,26 @@ struct class_14639a690 *class_14639a690::deleting_dtor(uint32_t a2)
     uint32_t v2;
     uint64_t v3;
 
-    this->vt = ((struct class_14639a690_vtbl *)((void *)&g_14639a690));
+    this->vt = (void *)&g_14639a690;
     v1 = (struct s_1416aa180_0 *)this->f0x18_64;
     v2 = this->f0x14_32;
     if (v2 != 0) {
         v3 = (uint64_t)v2 << 5;
         do {
             sub_1416aa180(v1);
-            v1 = ((struct s_140594db0_1 *)(((char *)((void *)v1)) + 32));
+            v1 = (void *)v1 + 32;
             v3 = v3 - 32;
         } while (v3 != 0);
         v1 = (struct s_1416aa180_0 *)this->f0x18_64;
     }
     this->f0x14_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1);
     }
     this->f0x10_32 = 0;
     this->f0x18_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 48);
     }
     return this;
 }

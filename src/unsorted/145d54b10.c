@@ -12,7 +12,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145d54c10.h"
 
-void sub_145d54b10(void)
+uint64_t sub_145d54b10(void)
 {
     uint64_t v1;
 
@@ -38,5 +38,5 @@ void sub_145d54b10(void)
     *(ptr_u *)&g_14875b6e8 = (void *)sub_140e46ff0;
     *(ptr_u *)&g_14875b700 = (void *)&g_14875b6e8;
     *(uint64_u *)&g_14875b6f0 = v1;
-    return;
+    return (uint64_t)&g_14875b6e8;
 }

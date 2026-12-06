@@ -19,8 +19,8 @@ struct s_1411d2f10_1;
 struct s_1401af510_1;
 struct s_1411d2f50_2;
 
-void sub_1411d2f10(struct s_1411d2f10_0 *a1, struct s_1411d2f10_1 *a2, struct s_1411d2f50_2 *a3);
-void sub_1411d2f40(struct class_146495c20 *a1, struct s_1411d2f50_1 *a2, struct s_1411d2f50_2 *a3);
+uint64_t sub_1411d2f10(struct s_1411d2f10_0 *a1, struct s_1411d2f10_1 *a2, struct s_1411d2f50_2 *a3);
+int32_t sub_1411d2f40(struct class_146495c20 *a1, struct s_1411d2f50_1 *a2, struct s_1411d2f50_2 *a3);
 
 #ifdef __cplusplus
 }

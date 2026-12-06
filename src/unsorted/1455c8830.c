@@ -7,7 +7,7 @@ void sub_1455c8830(void *a1, void *a2, uint32_t a3, uint32_t a4)
     uint64_t rsi;
     uint32_t v1, v2;
     void *v3;
-    uint64_t v4, v5, v6, v9, v11, v18, v19;
+    uint64_t v4, v5, v6, v9, v11, v18, v19, v20;
     uint128_t v7, v8, v12, v13, v14, v17;
     uint16_t v10;
     v256_t v15, v16;
@@ -52,11 +52,12 @@ void sub_1455c8830(void *a1, void *a2, uint32_t a3, uint32_t a4)
         }
     }
     __unknown("unlifted vcvtps2ph",   0.0,   0,   &v17);
-    v18 = 0;
+    v18 = (uint64_t)v2 << 4;
+    v19 = 0;
     do {
-        v19 = v18 + 16;
-        *(uint128_u *)(a1 + ((uint32_t)v18 & 0xfffffff0)) = v17;
-        v18 = v19;
-    } while ((uint64_t)v2 << 4 != v18);
+        v20 = v19 + 16;
+        *(uint128_u *)(a1 + ((uint32_t)v19 & 0xfffffff0)) = v17;
+        v19 = v20;
+    } while (v18 != v19);
     return;
 }

@@ -16,12 +16,14 @@ void *sub_141ff7030(struct class_1466dfd90 *a1)
     }
     if (v2 != NULL) {
         if (sub_14528f110(a1, 1) == 0) {
-            return sub_14528f110(a1, 0);
+            v3 = 0;
+            return sub_14528f110(a1, v3);
         }
     }
     if (sub_14528f110(a1, 0) == 0) {
         if (sub_14528f110(a1, 1) != 0) {
-            return sub_14528f110(a1, 1);
+            v3 = 1;
+            return sub_14528f110(a1, v3);
         }
     }
     v3 = !(0.5f >= a1->f0x33c_f32);

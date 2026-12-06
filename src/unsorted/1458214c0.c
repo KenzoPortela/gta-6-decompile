@@ -10,7 +10,7 @@ int8_t sub_1458214c0(void *a1, int32_t a2)
 
     v1 = sub_145821500((uint32_t)a2);
     v2 = *(ptr_u *)(a1 + ((int64_t)a2 << 3) + 4264);
-    v3 = (uint32_t)VCALL(v2, 15)(v2)   >= (uint8_t)v1;
+    v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 15))(v2)   >= (uint8_t)v1;
     return v3;
 }
 

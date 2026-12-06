@@ -3,9 +3,9 @@
 #include "unsorted/144dbbdc0.h"
 #include "unsorted/144dd1590.h"
 
-uint128_t sub_144dbbdc0(void *a1, float a2, float a3, void *a4, uint64_t a5, uint64_t a6)
+void sub_144dbbdc0(void *a1, float a2, float a3, void *a4, uint64_t a5, uint64_t a6)
 {
-    uint128_t v1, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16;
+    uint128_t v1, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15;
     void *v2, *v3;
     uint128_t local_78;
     uint128_t local_68;
@@ -39,18 +39,16 @@ uint128_t sub_144dbbdc0(void *a1, float a2, float a3, void *a4, uint64_t a5, uin
     *(uint128_t *)v2 = local_78;
     local_68 = *(uint64_u *)v3;
     sub_144dbbf20(&local_78, &local_68);
-    v16 = local_78;
-    *(uint128_t *)v3 = v16;
-    return v16;
+    *(uint128_t *)v3 = local_78;
+    return;
 }
 
-uint128_t sub_144dbbf20(void *a1, void *a2)
+void sub_144dbbf20(void *a1, void *a2)
 {
-    uint128_t v1, v2, v3;
+    uint128_t v1, v2;
 
     v1 = *(uint128_t *)a2;
     v2 = v_fcmp_uge32x4(v1, 0) & v_fmin_x86_32x4(u128(0x40e0000040e00000, 0x40e0000040e00000), v1);
-    v3 = v_shuffle32x4(v2, v2, 0, 1, 4, 4);
-    *(uint128_t *)a1 = v3;
-    return v3;
+    *(uint128_t *)a1 = v_shuffle32x4(v2, v2, 0, 1, 4, 4);
+    return;
 }

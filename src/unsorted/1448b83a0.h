@@ -83,7 +83,7 @@ struct class_146694640;
 extern const uint8_t g_146694640[];
 extern const uint8_t g_14671dfa8[];
 
-void sub_1448b83a0(void);
+struct class_146694640 *sub_1448b83a0(void);
 void sub_1448b83d0(uint64_t a1, struct class_146694640 *a2);
 struct class_14659e650 *class_14671dfa8__vf1(void);
 

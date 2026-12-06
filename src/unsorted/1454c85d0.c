@@ -26,9 +26,8 @@ void sub_1454c85d0(struct class_1461f7650 *a1)
     v1 = *(uint32_u *)&g_147129258;
     for (;;) {
         if ((v1 & 0x10000ff) == 0) {
-            v2 = *(uint32_u *)&g_147129258;
+            v2 = atomic_cas32((uint64_t)&g_147129258, v1, v1 | 0x1000000);
             v3 = v1 == v2;
-            *(uint32_u *)&g_147129258 = v3 ? v1 | 0x1000000 : v2;
             if (v1 != v2) {
                 v1 = v3 ? (uint64_t)v1 : (uint64_t)v2;
                 continue;
@@ -186,9 +185,8 @@ void sub_1454c85d0(struct class_1461f7650 *a1)
             sub_140465670(&g_147129258); return;
         }
         v50 = v1;
-        v51 = *(uint32_u *)&g_147129258;
+        v51 = atomic_cas32((uint64_t)&g_147129258, v1, v1 + 0x10000);
         v52 = v1 == v51;
-        *(uint32_u *)&g_147129258 = v52 ? v1 + 0x10000 : v51;
         if (v1 != v51) {
             v1 = v52 ? v50 : (uint64_t)v51;
             continue;
@@ -201,9 +199,8 @@ void sub_1454c85d0(struct class_1461f7650 *a1)
                 pause();
                 v53 = *(uint64_u *)&g_147129268;
             } else {
-                v56 = *(uint64_u *)&g_147129268;
+                v56 = atomic_cas64((uint64_t)&g_147129268, (uint64_t)v53, (uint64_t)(v53 + -4294967296));
                 v57 = v53 == v56;
-                *(uint64_u *)&g_147129268 = v57 ? v53 + -4294967296 : v56;
                 v58 = v57 ? v53 : v56;
                 if (v53 == v58) goto L_b14;
                 v53 = v58;
@@ -216,9 +213,8 @@ void sub_1454c85d0(struct class_1461f7650 *a1)
             for (; v59 <= 4294967295; v59 = *(uint64_u *)local_58) {
                 if ((uint8_t)sub_140006180(&g_147129268, 1, local_58) != 0) goto L_b14;
             }
-            v60 = *(uint64_u *)&g_147129268;
+            v60 = atomic_cas64((uint64_t)&g_147129268, (uint64_t)v59, (uint64_t)(v59 + -4294967296));
             v61 = v59 == v60;
-            *(uint64_u *)&g_147129268 = v61 ? v59 + -4294967296 : v60;
             v59 = v61 ? v59 : v60;
         } while (*(uint64_u *)local_58 != (uint64_t)v59);
     L_b14:

@@ -12,13 +12,13 @@
 
 uint64_t class_146635500::vf34(uint128_t a2)
 {
-    uint64_t v1, v5, v8, v10, v17;
+    uint64_t v1, v5, v8, v10, v18;
     uint8_t v2;
-    uint128_t v3, v11;
+    uint128_t v3, v11, v16;
     struct s_140b60680_33 *v4, *v7;
     struct s_140b60680_35 *v6;
     uint32_t v9;
-    double v12, v14, v15, v16;
+    double v12, v14, v15, v17;
     float v13;
     uint8_t local_98[32];
 
@@ -41,7 +41,7 @@ uint64_t class_146635500::vf34(uint128_t a2)
     v4->f0x18_64 = a2;
     v5 = this->f0x48_64;
     if (v5 != 0) {
-        if ((*(uint8_t *)(((char *)(sub_145159620(((void *)(v5))))) + 11) & 2) != 0) {
+        if ((*(uint8_t *)(sub_145159620(v5) + 11) & 2) != 0) {
             return this->vt->vf14(this);
         }
     }
@@ -59,11 +59,12 @@ uint64_t class_146635500::vf34(uint128_t a2)
     v13 = (float)f64_fma(as_f64((uint64_t)v3), 0.017453292519943295, -as_f64((uint64_t)v11));
     v14 = v12 / (100.0 * as_f64((uint64_t)sub_140623b60(v10, v_shuffle32x4((uint128_t)v8, (uint128_t)v8, 1, 1, 3, 3))));
     v15 = v7->f0x8_f64;
-    v16 = v15 / (100.0 * as_f64((uint64_t)sub_140623b40(v9, v8)));
-    sub_140624060(((struct s_140014c50_0 *)(local_98)), insert128((uint128_t)as_u64(v16), as_u32((float)v16), 0, 32), insert128((uint128_t)as_u64(v14), as_u32((float)v14), 0, 32), v13);
-    v17 = sub_140623b80(((struct s_1405951c0_1 *)(local_98)));
-    if ((uint8_t)v17 != 0) {
-        v17 = this->vt->vf4(this, local_98);
+    v16 = insert128((uint128_t)as_u64(v14), as_u32((float)v14), 0, 32);
+    v17 = v15 / (100.0 * as_f64((uint64_t)sub_140623b40(v9, v8)));
+    sub_140624060(local_98, insert128((uint128_t)as_u64(v17), as_u32((float)v17), 0, 32), v16, v13);
+    v18 = sub_140623b80(local_98);
+    if ((uint8_t)v18 != 0) {
+        v18 = this->vt->vf4(this, local_98);
     }
-    return v17;
+    return v18;
 }

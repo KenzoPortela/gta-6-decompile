@@ -17,7 +17,7 @@ struct class_146528920;
 struct class_146535450;
 struct s_14575e120_1;
 
-void sub_14575e1b0(void *a1, uint64_t a2);
+void sub_14575e1b0(void *a1);
 
 #ifdef __cplusplus
 }

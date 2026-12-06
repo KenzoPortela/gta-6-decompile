@@ -6,8 +6,8 @@ void sub_1428c17f0(struct s_1428c17f0_0 *a1, uint32_t a2, uint8_t a3, uint8_t a4
 {
     uint8_t v1, v2;
     uint16_t v3, v4;
-    void *v5, *v10;
-    uint32_t v6, v7, v8, v9;
+    void *v5, *v12;
+    uint32_t v6, v7, v8, v9, v10, v11;
 
     v1 = a6;
     v2 = a5;
@@ -32,18 +32,20 @@ void sub_1428c17f0(struct s_1428c17f0_0 *a1, uint32_t a2, uint8_t a3, uint8_t a4
     } else {
         v7 = a1->f0x2c_32;
     }
+    v8 = v7 | v6;
     if (v2 == 0) {
-        v8 = 0;
-    } else {
-        v8 = a1->f0x30_32;
-    }
-    if (v1 == 0) {
         v9 = 0;
     } else {
-        v9 = a1->f0x34_32;
+        v9 = a1->f0x30_32;
     }
-    v10 = (void *)a1->f0x18_64;
+    v10 = v8 | v9;
+    if (v1 == 0) {
+        v11 = 0;
+    } else {
+        v11 = a1->f0x34_32;
+    }
+    v12 = (void *)a1->f0x18_64;
     a1->f0x20_16 = v4 + 1;
-    *(uint32_u *)(v10 + ((uint64_t)v4 << 2)) = v7 | v6 | v8 | v9;
+    *(uint32_u *)(v12 + ((uint64_t)v4 << 2)) = v10 | v11;
     return;
 }

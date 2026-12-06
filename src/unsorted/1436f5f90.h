@@ -21,7 +21,7 @@ struct s_1401af510_1;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 
-void sub_1436f62b0(struct class_1464b6fd0 *a1, struct s_1436f62b0_1 *a2);
+uint64_t sub_1436f62b0(struct class_1464b6fd0 *a1, struct s_1436f62b0_1 *a2);
 
 #ifdef __cplusplus
 }

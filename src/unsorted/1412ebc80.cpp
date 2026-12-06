@@ -7,7 +7,7 @@
 #include "unsorted/1411e2ba0.h"
 #include "unsorted/144da3550.h"
 
-void sub_1412ebc80(struct s_1412ebc80_0 *a1)
+int32_t sub_1412ebc80(struct s_1412ebc80_0 *a1)
 {
     struct s_1412ebc80_32 *v1;
     uint64_t v2, v4, v5;
@@ -33,7 +33,7 @@ void sub_1412ebc80(struct s_1412ebc80_0 *a1)
     v6 = local_14;
     *(uint64_u *)a1->f0x8_64 = 0;
     *(uint32_u *)a1->f0x8_64 = v6;
-    return;
+    return v6;
 }
 
 void sub_1412ebd20(uint64_t a1, void *a2, uint32_t a3)
@@ -44,7 +44,7 @@ void sub_1412ebd20(uint64_t a1, void *a2, uint32_t a3)
     if ((uint8_t)sub_144da3550(*(uint64_u *)&local_30[8]) == 0) {
         *(uint32_u *)a2 = 0;
     } else {
-        sub_140e3f280(((struct s_140014c20_0 *)(local_30)), a2, a3);
+        sub_140e3f280(local_30, a2, a3);
     }
     return;
 }

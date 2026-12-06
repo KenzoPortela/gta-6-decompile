@@ -5,15 +5,14 @@
 #include "unsorted/140003fc0.h"
 #include "unsorted/140004b40.h"
 #include "unsorted/140007b80.h"
-#include "unsorted/140037fc0.h"
-#include "unsorted/140072420.h"
+#include "unsorted/140066af0.h"
 #include "unsorted/1400f8e20.h"
 #include "unsorted/1401808c0.h"
-#include "unsorted/1402ad250.h"
 #include "unsorted/140437210.h"
 #include "unsorted/1404dd870.h"
 #include "unsorted/1407ba630.h"
 #include "unsorted/140826460.h"
+#include "unsorted/140a5b440.h"
 #include "unsorted/140aedd90.h"
 #include "unsorted/140aede00.h"
 #include "unsorted/140c14570.h"
@@ -2603,14 +2602,14 @@ int32_t sub_144475aa0(uint32_t a1)
 
 int32_t sub_144475c40(uint32_t a1, uint32_t a2)
 {
-    void *v1, *v12, *v15, *v17;
+    void *v1, *v12, *v16, *v18;
     struct s_144475c40_34 *v2, *v7;
-    uint32_t v3, v6, v9, v11, v14;
-    uint64_t v4, v13;
+    uint32_t v3, v6, v9, v11, v15;
+    uint64_t v4, v13, v14;
     struct s_144475c40_35 *v5;
     struct s_142a053b0_0 *v8;
     struct s_144475c40_37 *v10;
-    uint8_t v16, v18;
+    uint8_t v17, v19;
     uint8_t local_85;
     uint32_t local_84;
     uint64_t local_80;
@@ -2628,7 +2627,7 @@ int32_t sub_144475c40(uint32_t a1, uint32_t a2)
     local_85 = v2->f0x11b0_8;
     local_84 = v3;
     local_80 = v4;
-    v5 = (struct s_144475c40_35 *)sub_140aedd90(sub_14546c500());
+    v5 = (struct s_144475c40_35 *)sub_140aedd90(sub_14546c500(__noarg, (uint8_t)v3));
     v6 = v5->f0x4_32;
     if (*(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -2651,34 +2650,35 @@ int32_t sub_144475c40(uint32_t a1, uint32_t a2)
                 v9 = 0;
             } else {
                 v12 = (void *)v10->f0x10_64;
-                v13 = 0;
+                v13 = (uint64_t)v11 << 2;
+                v14 = 0;
                 v9 = 0;
                 do {
-                    v14 = *(uint32_u *)(v12 + v13);
+                    v15 = *(uint32_u *)(v12 + v14);
                     local_78 = 0;
                     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                         sub_1455db994();
                     }
-                    if ((uint8_t)sub_142a05390(v8, v14, *(uint32_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4532), &local_78) != 0) {
+                    if ((uint8_t)sub_142a05390(v8, v15, *(uint32_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4532), &local_78) != 0) {
                         local_68 = local_78;
                         v9 = v9 + ((uint8_t)sub_144471370(&local_68, a2, 0) ^ 1);
                     }
-                    v13 = v13 + 4;
-                } while ((uint64_t)v11 << 2 != v13);
+                    v14 = v14 + 4;
+                } while (v13 != v14);
             }
         }
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
-        v15 = (void *)*(uint64_t __seg_gs *)0x58;
-        v16 = *(uint8_t *)(*(uint64_u *)(v15 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-        *(uint8_t *)(*(uint64_u *)v15 + 4528) = local_85;
-        if (v16 == 0) {
+        v16 = (void *)*(uint64_t __seg_gs *)0x58;
+        v17 = *(uint8_t *)(*(uint64_u *)(v16 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
+        *(uint8_t *)(*(uint64_u *)v16 + 4528) = local_85;
+        if (v17 == 0) {
             sub_1455db994();
-            v17 = (void *)*(uint64_t __seg_gs *)0x58;
-            v18 = *(uint8_t *)(*(uint64_u *)(v17 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-            *(uint32_u *)(*(uint64_u *)v17 + 4532) = local_84;
-            if (v18 != 0) {
+            v18 = (void *)*(uint64_t __seg_gs *)0x58;
+            v19 = *(uint8_t *)(*(uint64_u *)(v18 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
+            *(uint32_u *)(*(uint64_u *)v18 + 4532) = local_84;
+            if (v19 != 0) {
                 *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4536) = local_80;
                 return v9;
             }

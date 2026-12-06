@@ -49,7 +49,7 @@ struct s_1407e49d0_0;
 int8_t sub_1407e4740(struct s_1407e4740_0 *a1);
 int32_t sub_1407e4880(struct s_1407e4880_0 *a1, void *a2, uint64_t a3, uint32_t a4);
 int32_t sub_1407e48e0(uint32_t a1, void *a2, uint64_t a3, uint128_t a4);
-int32_t sub_1407e4970(struct s_1407e4970_0 *a1, uint64_t a2, uint128_t a3, uint64_t a4);
+int32_t sub_1407e4970(struct s_1407e4970_0 *a1, uint64_t a2, uint128_t a3);
 int8_t sub_1407e49d0(struct s_1407e49d0_0 *a1, double a2);
 
 #ifdef __cplusplus

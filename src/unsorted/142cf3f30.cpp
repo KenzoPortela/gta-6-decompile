@@ -4,40 +4,44 @@
 #include "unsorted/1400b4580.h"
 #include "unsorted/142cf3ec0.h"
 
-void class_146354640::vf1(uint32_t a2)
+uint64_t class_146354640::vf1(uint32_t a2)
 {
     uint32_t v1;
-    uint64_t v2, v3, v5, v6, v7, v8;
-    void *v4;
+    uint64_t v2, v3, v4, v6, v7, v9;
+    void *v5, *v8, *v10;
 
     v1 = this->f0x34_32;
     if (v1 >= a2) {
-        if (v1 > a2) {
-            v2 = a2;
-            v3 = (v2 << 5) + (v2 << 6);
-            v4 = ((char *)((void *)this)) + v3 + 56;
-            v5 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 6) - v3;
+        if (v1 <= a2) {
+            v2 = v1;
+        } else {
+            v3 = a2;
+            v4 = (v3 << 5) + (v3 << 6);
+            v5 = (void *)this + v4 + 56;
+            v6 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 6) - v4;
             do {
-                VCALL(v4, 0)(v4, 0);
-                v4 = ((char *)(v4)) + 96;
-                v5 = v5 - 96;
-            } while (v5 != 0);
+                v2 = VCALL(v5, 0)(v5, 0);
+                v5 = v5 + 96;
+                v6 = v6 - 96;
+            } while (v6 != 0);
         }
     } else {
-        v6 = a2;
-        v7 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 6);
+        v7 = a2;
+        v8 = (void *)this + 124;
+        v9 = (v7 << 5) + (v7 << 6);
+        v2 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 6);
         do {
-            v8 = (uint64_t)this + 124 + v7;
-            *(v256_u *)(v8 - 60) = v256(0, 0, 0, 0);
-            *(uint32_u *)(v8 - 28) = 0;
-            *(ptr_u *)(v8 - 68) = (void *)&g_1462f9ce8;
-            *(uint128_u *)(v8 - 20) = 0;
-            *(uint32_u *)(v8 - 4) = 0x1ffff;
-            *(uint128_u *)v8 = 0;
-            *(uint64_u *)(v8 + 16) = 0;
-            v7 = v7 + 96;
-        } while ((v6 << 5) + (v6 << 6) != v7);
+            v10 = v8 + v2;
+            *(v256_u *)(v10 - 60) = v256(0, 0, 0, 0);
+            *(uint32_u *)(v10 - 28) = 0;
+            *(ptr_u *)(v10 - 68) = (void *)&g_1462f9ce8;
+            *(uint128_u *)(v10 - 20) = 0;
+            *(uint32_u *)(v10 - 4) = 0x1ffff;
+            *(uint128_u *)v10 = 0;
+            *(uint64_u *)(v10 + 16) = 0;
+            v2 = v2 + 96;
+        } while (v9 != v2);
     }
     this->f0x34_32 = a2;
-    return;
+    return v2;
 }

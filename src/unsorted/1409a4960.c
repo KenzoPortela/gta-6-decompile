@@ -13,10 +13,10 @@
 #include "unsorted/145086440.h"
 #include "unsorted/1450864d0.h"
 
-uint64_t sub_1409a4960(struct s_1409a4960_0 *a1, struct s_1409a4960_1 *a2, struct s_1409a4960_2 *a3)
+void sub_1409a4960(struct s_1409a4960_0 *a1, struct s_1409a4960_1 *a2, struct s_1409a4960_2 *a3)
 {
     bool v1;
-    uint8_t v2, v11, v12;
+    uint8_t v2, v11;
     struct s_14030b6b0_0 *v3;
     struct s_1409a4960_33 *v4, *v6;
     uint64_t v5, v7;
@@ -72,36 +72,34 @@ uint64_t sub_1409a4960(struct s_1409a4960_0 *a1, struct s_1409a4960_1 *a2, struc
         v8 = (struct s_1409a4960_32 *)sub_144dd3550(v10, *(uint32_u *)local_48, 57);
     }
     if (((v8 != NULL) | v1) == 0) {
-        v11 = a3->f0x30_8 != 2;
-        if ((~v2 & v11) != 0) {
-            v8 = (struct s_1409a4960_32 *)(((uint64_t)v8 & 0xffffffffffffff00) | v11);
+        if ((~v2 & (a3->f0x30_8 != 2)) != 0) {
             a1->f0x0_32 = 41;
-            return (uint64_t)v8;
+            return;
         }
         sub_1450864d0(&g_149d17610, &local_34);
         v8 = (struct s_1409a4960_32 *)sub_145086440(local_34, local_48, 57);
     }
     if (v8 == NULL) {
         a1->f0x0_32 = 41;
-        return (uint64_t)v8;
+        return;
     }
     a1->f0x0_32 = v8->f0x4_8;
     a1->f0x4_32 = v8->f0xc_8;
     a1->f0x8_32 = v8->f0x8_32;
     a1->f0xc_32 = v8->f0x10_32;
     a1->f0x14_32 = v8->f0x18_32;
-    v12 = v8->f0x14_8;
-    if (v12 == 1) {
+    v11 = v8->f0x14_8;
+    if (v11 == 1) {
         a1->f0x10_32 = 0x41c80000;
-        return v12;
+        return;
     }
-    if (v12 == 0) {
+    if (v11 == 0) {
         a1->f0x10_32 = 0;
-        return v12;
+        return;
     }
-    if (v12 != 2) {
-        return v12;
+    if (v11 != 2) {
+        return;
     }
     a1->f0x10_32 = 0x422f0000;
-    return v12;
+    return;
 }

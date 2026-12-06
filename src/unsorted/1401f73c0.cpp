@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/1401f73c0.h"
 #include "unsorted/14000ae60.h"
+#include "unsorted/14002d130.h"
 #include "unsorted/14006fe50.h"
-#include "unsorted/140077680.h"
 #include "unsorted/1401bcc70.h"
 #include "unsorted/14132b750.h"
 #include "unsorted/141f81db0.h"
@@ -14,7 +14,7 @@
 #include "unsorted/144f2aa50.h"
 #include "unsorted/14518c6d0.h"
 
-void class_146545240::vf25()
+uint64_t class_146545240::vf25()
 {
     uint64_t v1, v9, v10;
     void *v2, *v7;
@@ -22,7 +22,7 @@ void class_146545240::vf25()
     struct s_1401f73c0_32 *v4;
     int32_t v8;
     uint128_t v11;
-    struct s_1401f73c0_36 *v12;
+    struct s_1401f73c0_35 *v12;
 
     this->f0x4d0_8 = this->f0x4d0_8 & 0xf9;
     this->f0x4d1_8 = this->f0x4d1_8 & 0x83;
@@ -56,15 +56,17 @@ void class_146545240::vf25()
     v11 = this->f0x220_64;
     this->f0x220_64 = v_shuffle32x4(v11 & 0xfffbffff, v11 | u128(0x8000000080, 0x8000000080), 0, 5, 2, 3);
     sub_1401bcc70(((struct class_1461fd800 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_1499a9f80 + 1088) + 248))), this);
-    if (sub_144e98ab0(this->f0x8_64) == 0) {
-        return;
+    v12 = (struct s_1401f73c0_35 *)sub_144e98ab0(this->f0x8_64);
+    if (v12 == NULL) {
+        return (uint64_t)v12;
     }
-    if (*(uint8_t *)(*(uint64_u *)(v1 + 56) + 342) == 1) {
-        v12 = (struct s_1401f73c0_36 *)sub_144da0df0(*(uint32_u *)v2);
-        if (v12 != NULL && (v12->f0x28_8 & 6) == 0) {
+    v12 = ((struct s_14002d130_34 *)(*(ptr_u *)(v1 + 56)));
+    if (v12->f0x156_8 == 1) {
+        v12 = (struct s_1401f73c0_35 *)sub_144da0df0(*(uint32_u *)v2);
+        if (v12 != NULL && (*(uint8_t *)(((char *)((void *)v12)) + 40) & 6) == 0) {
             this->f0x225_8 = this->f0x225_8 | 1;
-            sub_142066f90(((struct class_14651c9a0 *)(*(uint64_u *)&g_1499a9f80)), this); return;
+            return sub_142066f90(((struct class_14651c9a0 *)(*(uint64_u *)&g_1499a9f80)), this);
         }
     }
-    return;
+    return (uint64_t)v12;
 }

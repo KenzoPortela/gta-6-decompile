@@ -5,7 +5,7 @@
 #include "unsorted/144e6a3a0.h"
 #include "unsorted/144e6a930.h"
 
-void sub_1421c3b20(struct s_1421c3b20_0 *a1)
+int32_t sub_1421c3b20(struct s_1421c3b20_0 *a1)
 {
     uint32_t v1;
     int32_t v2;
@@ -18,5 +18,5 @@ void sub_1421c3b20(struct s_1421c3b20_0 *a1)
             v1 = v2;
         } while ((int32_t)v1 < (int32_t)a1->f0x0_32);
     }
-    sub_144e6a4b0(a1->f0x8_64, 0xffffffff); return;
+    return sub_144e6a4b0(a1->f0x8_64, 0xffffffff);
 }

@@ -10,8 +10,8 @@
 void sub_14230f750(struct s_14230f750_0 *a1, uint32_t a2)
 {
     uint32_t v1;
-    uint64_t v2, v4;
-    void *v3, *v5;
+    uint64_t v2, v4, v5;
+    void *v3;
     uint64_t local_30;
 
     v1 = a1->f0x0_32;
@@ -40,12 +40,12 @@ void sub_14230f750(struct s_14230f750_0 *a1, uint32_t a2)
         }
         a1->f0x0_32 = a2;
     }
-    v5 = v3;
+    v5 = v2 + (uint64_t)v3;
     for (;;) {
-        *(uint64_u *)v5 = 0x8080808080808080;
-        *(uint64_u *)(v5 + 8) = 0x8080808080808080;
-        v5 = v5 + 784;
-        if ((uint64_t)v5 == v2 + (uint64_t)v3) {
+        *(uint64_u *)v3 = 0x8080808080808080;
+        *(uint64_u *)(v3 + 8) = 0x8080808080808080;
+        v3 = v3 + 784;
+        if ((uint64_t)v3 == v5) {
             return;
         }
     }

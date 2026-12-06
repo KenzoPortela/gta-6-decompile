@@ -25,7 +25,7 @@ int8_t class_14664eb50__vf4(void)
         if (v3 != NULL) {
             v4 = (struct s_144606d20_33 *)v3->f0x278_64;
             if (v4 != NULL) {
-                if ((uint8_t)VCALL(v4, 1)(v4, 0xe5205f72)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0xe5205f72)   != 0) {
                     v5 = *(uint32_u *)(v3->f0x278_64 + 760) - 7;
                     return v5 < 4;
                 }

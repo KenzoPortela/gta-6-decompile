@@ -120,22 +120,31 @@ void *sub_144e665b0(struct s_144e665b0_0 *a1, uint32_t a2, uint32_t a3, uint32_t
                             v33 = v32 == 1;
                             v11 = (v11 & 0xffffffffffffff00) | v33;
                             if ((*(uint32_u *)(v18 + 52) | (uint32_t)v30) == 0) {
-                                if (v7 == -1 || v22 < v10 || v31 < v13) {
+                                if (v7 == -1) {
+                                    v16 = *(uint32_u *)(v18 + 36);
+                                } else if (v22 < v10) {
                                     v16 = *(uint32_u *)(v18 + 36);
                                 } else {
-                                    if (v22 != v10) {
+                                    if (v31 >= v13) {
+                                        if (v22 != v10) {
+                                            v22 = v10;
+                                            v28 = v13;
+                                            goto continue_b26;
+                                        }
+                                        v34 = *(uint32_u *)(v18 + 36);
+                                        if (v34 < (uint32_t)v16) {
+                                            if (((v33 | (v12 ^ 1)) & 1) != 0) {
+                                                v16 = v34;
+                                                goto L_b41;
+                                            }
+                                        }
                                         v22 = v10;
                                         v28 = v13;
                                         goto continue_b26;
                                     }
-                                    v34 = *(uint32_u *)(v18 + 36);
-                                    if (v34 >= (uint32_t)v16 || ((v33 | (v12 ^ 1)) & 1) == 0) {
-                                        v22 = v10;
-                                        v28 = v13;
-                                        goto continue_b26;
-                                    }
-                                    v16 = v34;
+                                    v16 = *(uint32_u *)(v18 + 36);
                                 }
+                            L_b41:
                                 local_60 = v16;
                                 local_84 = v9;
                                 v28 = v31;

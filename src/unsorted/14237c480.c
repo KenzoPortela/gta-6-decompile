@@ -12,10 +12,11 @@
 uint64_t class_1461cd730__vf6(uint64_t a1, int32_t a2, struct s_14127ac00_0 *a3, uint64_t a4, uint8_t a5, uint64_t a6)
 {
     uint64_t rbx;
-    uint64_t v1, v5;
+    uint64_t v1, v6;
     struct s_14237c480_32 *v2;
     uint8_t v3;
-    int64_t v4;
+    uint32_t v4;
+    int64_t v5;
     uint8_t local_c8[32];
     uint64_t local_a8;
     uint64_t local_a0;
@@ -30,7 +31,8 @@ uint64_t class_1461cd730__vf6(uint64_t a1, int32_t a2, struct s_14127ac00_0 *a3,
     } else {
         v2 = (struct s_14237c480_32 *)a6;
         v3 = a5;
-        v4 = (uint32_t)a2;
+        v4 = (rbx & 0xffffffffffffff00) | v3;
+        v5 = (uint32_t)a2;
         sub_1422ecef0((uint32_t)a2, local_c8, &local_c8[8], &local_c8[16], &local_c8[24], &local_a8, &local_a0, &local_98);
         if (eq1_256(and256(v_fcmp_olt64x4(*(v256_u *)local_c8, v256(0x3ff0000000000000, 0x3ff0000000000000, 0x3ff0000000000000, 0x3ff0000000000000)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), v256(0, 0, 0, 0))) {
             if (!(1.0 > as_f64(local_a8)) && !(1.0 > as_f64(local_a0)) && !(1.0 > as_f64(local_98))) {
@@ -38,11 +40,11 @@ uint64_t class_1461cd730__vf6(uint64_t a1, int32_t a2, struct s_14127ac00_0 *a3,
                 sub_14375d050(&local_78, (uint32_t)a2);
                 *(uint32_u *)local_88 = 0;
                 *(uint16_u *)&local_88[4] = 0xff01;
-                v5 = (uint32_t)sub_14100beb0(&local_78);
+                v6 = (uint32_t)sub_14100beb0(&local_78);
                 *(uint32_u *)local_90 = v2->f0x0_32;
                 *(uint8_t *)&local_90[4] = v2->f0x4_8;
                 *(uint8_t *)&local_90[5] = v2->f0x5_8;
-                v1 = sub_140592930(a3, a4, (uint32_t)((rbx & 0xffffffffffffff00) | v3), local_90, &local_78, v5, 11, local_88);
+                v1 = sub_140592930(a3, a4, v4, local_90, &local_78, v6, 11, local_88);
                 return v1;
             }
         }

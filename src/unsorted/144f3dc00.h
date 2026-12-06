@@ -54,7 +54,7 @@ struct s_144f3df50_0;
 void sub_144f3dc00(struct s_144f3dc00_0 *a1);
 int8_t sub_144f3dc70(struct s_144f3dc70_0 *a1);
 void sub_144f3dc90(struct s_144f3dc90_0 *a1);
-int32_t sub_144f3df50(struct s_144f3df50_0 *a1);
+void sub_144f3df50(struct s_144f3df50_0 *a1);
 
 #ifdef __cplusplus
 }

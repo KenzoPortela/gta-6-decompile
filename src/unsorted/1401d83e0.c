@@ -8,16 +8,14 @@
 #include "unsorted/145097530.h"
 #include "unsorted/145097560.h"
 
-float sub_1401d83e0(void)
+void sub_1401d83e0(void)
 {
     uint64_t v1, v2;
-    float v3;
 
     v1 = sub_1401d8430();
     v2 = sub_1401d8420();
-    v3 = (float)(int64_t)(uint64_t)((uint32_t)sub_140128800() + (uint32_t)v2) / (float)(int64_t)(uint64_t)(uint32_t)v1;
-    *(float_u *)&g_149df79e4 = v3;
-    return v3;
+    *(float_u *)&g_149df79e4 = (float)(int64_t)(uint64_t)((uint32_t)sub_140128800() + (uint32_t)v2) / (float)(int64_t)(uint64_t)(uint32_t)v1;
+    return;
 }
 
 int32_t sub_1401d8420(void)
@@ -43,6 +41,7 @@ void sub_1401d8470(void)
     struct s_1401d8470_32 *v1;
     struct s_1401d8470_33 *v2;
     float v3;
+    bool v4;
 
     v1 = (struct s_1401d8470_32 *)sub_144f93de0(134);
     if (v1 == NULL) {
@@ -51,6 +50,7 @@ void sub_1401d8470(void)
     v2 = (struct s_1401d8470_33 *)sub_144f93d60(v1->f0x24_32, v1->f0x28_64, 134);
     if (v2 != NULL) {
         v3 = v2->f0x8_f32;
+        v4 = f32_unordered(v3, 0.5f);
     }
     return;
 }

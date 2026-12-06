@@ -47,7 +47,7 @@ void sub_142bc8660(uint32_t a1)
                         sub_144d9c130(v7);
                     }
                 }
-                sub_144d9c130(v6);
+                sub_144d9c130(v6, 16);
                 v2 = *(uint32_u *)&g_14abcdbd0;
             }
             v5 = (struct s_142bc8660_32 *)v5->f0x10_64;
@@ -83,7 +83,7 @@ L_b18:
         if (v16 == NULL) goto continue_b23;
         do {
             v17 = (struct s_142bc8660_34 *)v16->f0x10_64;
-            sub_144d9c130(v16);
+            sub_144d9c130(v16, 24);
             v13 = v13 - 1;
             v16 = v17;
         } while (v16 != NULL);

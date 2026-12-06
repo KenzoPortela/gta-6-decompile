@@ -17,10 +17,10 @@ void sub_145acced0(uint64_t a1, struct class_146647fe0 *a2)
 struct class_146647fe0 *class_146647fe0::ctor()
 {
     ((struct class_146647ba0 *)((struct class_146647ba0 *)this))->ctor();
-    this->vt = ((struct class_146647fe0_vtbl *)((void *)&g_146647fe0));
-    sub_141885ad0(((char *)((void *)this)) + 64);
-    *(uint64_u *)(((char *)((void *)this)) + 80) = 0x8ca0000003e8;
-    *(uint64_u *)(((char *)((void *)this)) + 88) = 0x100000001;
+    this->vt = (void *)&g_146647fe0;
+    sub_141885ad0((void *)this + 64);
+    *(uint64_u *)((void *)this + 80) = 0x8ca0000003e8;
+    *(uint64_u *)((void *)this + 88) = 0x100000001;
     this->f0x60_64 = 0x4120000000000000;
     this->f0x68_32 = 0x3f800000;
     this->f0x6c_16 = 257;

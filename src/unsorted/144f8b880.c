@@ -29,10 +29,10 @@ int32_t sub_144f8b8f0(struct s_144f8b8f0_0 *a1, struct s_144f8b8f0_1 *a2, struct
 {
     uint64_t rbx;
     struct s_144f8b8f0_32 *v1, *v18, *v29, *v35;
-    uint32_t v2, v6, v9, v11, v15, v21, v22, v31, v32, v36, v41, v42, v50, v54, v56;
-    uint64_t v3, v4, v7, v8, v12, v13, v16, v17, v23, v25, v28, v30, v33, v34, v37, v44, v47, v49, v51,
-        v52, v55;
-    struct s_144f8b8f0_33 *v5, *v14, *v19, *v38, *v48, *v53;
+    uint32_t v2, v6, v9, v11, v15, v21, v22, v31, v32, v36, v41, v42, v50, v51, v55;
+    uint64_t v3, v4, v7, v8, v12, v13, v16, v17, v23, v25, v28, v30, v33, v34, v37, v44, v47, v49, v52,
+        v53, v56;
+    struct s_144f8b8f0_33 *v5, *v14, *v19, *v38, *v48, *v54;
     struct s_144f8b8f0_34 *v10, *v39;
     uint8_t v20, v40;
     void *v24, *v43;
@@ -172,29 +172,30 @@ int32_t sub_144f8b8f0(struct s_144f8b8f0_0 *a1, struct s_144f8b8f0_1 *a2, struct
             v47 = VCALL(v39, 30)(v39, a2->f0x8_32);
             v48 = (struct s_144f8b8f0_33 *)a3->f0x0_64;
             v49 = VCALL(v48, 30)(v48, a3->f0x8_32);
-            return sub_144e06070(v46, (uint32_t)v49, (uint32_t)v47);
+            v50 = v47;
+            return sub_144e06070(v46, (uint32_t)v49, v50);
         }
         v43 = (void *)v39->f0x0_64;
-        v50 = a2->f0x8_32;
+        v51 = a2->f0x8_32;
     } else {
-        v50 = v41;
+        v51 = v41;
         v45 = (void *)v39 + 16;
     }
-    v51 = *(uint64_u *)(v43 + 240);
-    if (v51 != (uint64_t)sub_144e05fe0) {
-        v52 = ((fn_t)v51)(v39, v50);
+    v52 = *(uint64_u *)(v43 + 240);
+    if (v52 != (uint64_t)sub_144e05fe0) {
+        v53 = ((fn_t)v52)(v39, v51);
     } else {
-        v52 = sub_144e05fe0(v39, v50);
+        v53 = sub_144e05fe0(v39, v51);
     }
-    v53 = (struct s_144f8b8f0_33 *)a3->f0x0_64;
-    v54 = a3->f0x8_32;
-    v55 = *(uint64_u *)(v53->f0x0_64 + 240);
-    if (v55 != (uint64_t)sub_144e05fe0) {
-        v49 = ((fn_t)v55)(v53, v54);
+    v54 = (struct s_144f8b8f0_33 *)a3->f0x0_64;
+    v55 = a3->f0x8_32;
+    v56 = *(uint64_u *)(v54->f0x0_64 + 240);
+    if (v56 != (uint64_t)sub_144e05fe0) {
+        v49 = ((fn_t)v56)(v54, v55);
     } else {
-        v49 = sub_144e05fe0(v53, v54);
+        v49 = sub_144e05fe0(v54, v55);
     }
-    v56 = v52;
+    v50 = v53;
     v46 = (struct s_144e05fa0_0 *)v45->f0x8_64;
-    return sub_144e06070(v46, (uint32_t)v49, v56);
+    return sub_144e06070(v46, (uint32_t)v49, v50);
 }

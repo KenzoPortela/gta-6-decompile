@@ -64,7 +64,7 @@ extern uint8_t g_147c27f34;
 extern uint8_t g_147c27f84;
 extern uint8_t g_147c27fd4;
 
-float sub_142cef6a0(struct s_142cef6a0_0 *a1, void *a2, void *a3);
+void sub_142cef6a0(struct s_142cef6a0_0 *a1, void *a2, void *a3);
 int32_t sub_142cef710(void *a1);
 void sub_142cefa20(void);
 int32_t sub_142cefa90(void *a1, void *a2, void *a3);

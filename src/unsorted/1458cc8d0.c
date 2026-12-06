@@ -43,12 +43,10 @@ void sub_1458cc8d0(struct s_141df37c0_0 *a1, struct s_140468000_0 *a2, void *a3)
         }
         v1 = *(ptr_u *)&local_c8[8];
         if (v1 != NULL) {
-            v2 = v1->f0x8_32;
-            v1->f0x8_32 = v2 - 1;
+            v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
             if (v2 == 1) {
                 v1->vt->vf1(v1);
-                v3 = v1->f0xc_32;
-                v1->f0xc_32 = v3 - 1;
+                v3 = atomic_add32((uint64_t)&v1->f0xc_32, 0xffffffff);
                 if (v3 == 1) {
                     v1->vt->vf2(v1);
                 }
@@ -73,12 +71,12 @@ int8_t sub_1458cc9b0(struct s_1458cc9b0_0 *a1)
     return 0;
 }
 
-int32_t sub_1458cc9e0(struct s_141df37c0_0 *a1, void *a2, struct s_140468000_0 *a3, void *a4)
+void sub_1458cc9e0(struct s_141df37c0_0 *a1, void *a2, struct s_140468000_0 *a3, void *a4)
 {
-    uint32_t v1, v7, v8;
-    uint64_t v2, v3, v4;
-    uint8_t v5;
-    struct class_14633d7c0 *v6;
+    uint64_t v1, v2, v3;
+    uint8_t v4;
+    struct class_14633d7c0 *v5;
+    uint32_t v6, v7;
     uint8_t local_71;
     uint64_t local_70;
     uint64_t local_68;
@@ -86,14 +84,11 @@ int32_t sub_1458cc9e0(struct s_141df37c0_0 *a1, void *a2, struct s_140468000_0 *
     uint8_t local_58[16];
 
     sub_140467f00(local_58);
-    if ((uint8_t)sub_140467df0(a3, "value", local_58) == 0) {
-        v1 = 0;
-    } else {
+    if ((uint8_t)sub_140467df0(a3, "value", local_58) != 0) {
         local_60 = 0x7fffffff;
-        v2 = sub_1458ccbf0(local_58, &local_60);
-        if ((uint32_t)v2 == -1) {
+        v1 = sub_1458ccbf0(local_58, &local_60);
+        if ((uint32_t)v1 == -1) {
             sub_1457d1ec0(&g_146c69a78, 1, 1108, 0xd538c4a);
-            v1 = 0;
         } else {
             local_68 = 0;
             sub_1458ccb70(a3, "start", &local_68);
@@ -101,34 +96,31 @@ int32_t sub_1458cc9e0(struct s_141df37c0_0 *a1, void *a2, struct s_140468000_0 *
             sub_1458ccb70(a3, "end", &local_70);
             local_71 = 1;
             sub_141be6540(a3, "checkForCRC", &local_71);
-            v3 = sub_141be64d0(a2);
-            v1 = ((uint64_t)a2 & 0xffffffffffffff00) | (uint8_t)((uint32_t)v3 != 0);
-            if ((uint32_t)v3 != 0) {
-                v4 = local_60;
-                v5 = local_71;
-                if ((uint8_t)sub_141be64c0(a1, (uint32_t)v3, v4, (uint32_t)v2, local_68, local_70, v5) == 0) {
+            v2 = sub_141be64d0(a2);
+            if ((uint32_t)v2 != 0) {
+                v3 = local_60;
+                v4 = local_71;
+                if ((uint8_t)sub_141be64c0(a1, (uint32_t)v2, v3, (uint32_t)v1, local_68, local_70, v4) == 0) {
                     sub_1457d1ec0(&g_146c69a78, 1, 1144, 0x956a21f1);
                 }
-                if (v5 != 0) {
-                    sub_141be6500(a4, (uint32_t)v3, v4);
+                if (v4 != 0) {
+                    sub_141be6500(a4, (uint32_t)v2, v3);
                 }
             }
         }
     }
-    v6 = *(ptr_u *)&local_58[8];
-    if (v6 != NULL) {
-        v7 = v6->f0x8_32;
-        v6->f0x8_32 = v7 - 1;
-        if (v7 == 1) {
-            v6->vt->vf1(v6);
-            v8 = v6->f0xc_32;
-            v6->f0xc_32 = v8 - 1;
-            if (v8 == 1) {
-                v6->vt->vf2(v6);
+    v5 = *(ptr_u *)&local_58[8];
+    if (v5 != NULL) {
+        v6 = atomic_add32((uint64_t)&v5->f0x8_32, 0xffffffff);
+        if (v6 == 1) {
+            v5->vt->vf1(v5);
+            v7 = atomic_add32((uint64_t)&v5->f0xc_32, 0xffffffff);
+            if (v7 == 1) {
+                v5->vt->vf2(v5);
             }
         }
     }
-    return v1;
+    return;
 }
 
 void sub_1458ccb70(struct s_140468000_0 *a1, void *a2, void *a3)
@@ -143,12 +135,10 @@ void sub_1458ccb70(struct s_140468000_0 *a1, void *a2, void *a3)
     }
     v1 = *(ptr_u *)&local_40[8];
     if (v1 != NULL) {
-        v2 = v1->f0x8_32;
-        v1->f0x8_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             v1->vt->vf1(v1);
-            v3 = v1->f0xc_32;
-            v1->f0xc_32 = v3 - 1;
+            v3 = atomic_add32((uint64_t)&v1->f0xc_32, 0xffffffff);
             if (v3 == 1) {
                 v1->vt->vf2(v1);
             }

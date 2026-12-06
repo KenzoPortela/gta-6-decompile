@@ -88,9 +88,12 @@ void sub_1438aa490(struct class_146519000 *a1)
     }
     v14 = *(ptr_u *)&g_14ab7f648;
     v15 = *(uint32_u *)(v14->f0x28_64 + ((uint64_t)(v13 & 0x1ffff) << 2));
-    if ((v13 ^ v15) <= 0x1ffff && (v16 = v14->f0x30_32, (v15 & v16) == v16) && v14->f0x0_64 != 0) {
-        sub_14145f0e0(a1);
-        sub_144ecf9b0(); return;
+    if ((v13 ^ v15) <= 0x1ffff) {
+        v16 = v14->f0x30_32;
+        if ((v15 & v16) == v16 && v14->f0x0_64 != 0) {
+            sub_14145f0e0(a1);
+            sub_144ecf9b0(); return;
+        }
     }
     sub_1408faca0(a1);
     sub_144ecf9b0(); return;

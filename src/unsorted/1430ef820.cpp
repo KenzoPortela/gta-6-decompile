@@ -6,10 +6,10 @@
 
 struct class_1463cc720 *class_1463cc720::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_1463cc720_vtbl *)((void *)&g_1463cc720));
+    this->vt = (void *)&g_1463cc720;
     this->f0x30_64 = 35;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 208);
     }
     return this;
 }

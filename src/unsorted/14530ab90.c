@@ -40,7 +40,7 @@ void sub_14530ab90(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t
     local_148 = v5;
     local_128 = v_fadd32x4(v1, v2);
     local_138 = v_fadd32x4(v5, v4);
-    v6 = ((int8_t (*)(FD_ANYARGS))sub_145202c80)(&local_14c, &local_150, &local_140, &local_128, &local_148, &local_138, 0,   &v7);
+    v6 = sub_145202c80(&local_14c, &local_150, &local_140, &local_128, &local_148, &local_138, 0,   &v7);
     v8 = 1;
     if ((uint8_t)v6 == 0) {
         v9 = __clobbered_xmm1;

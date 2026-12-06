@@ -42,7 +42,7 @@ int32_t sub_1401292b0(uint32_t a1)
                 return 9;
             }
             v2 = *(ptr_u *)&g_146c32280;
-            if ((uint32_t)VCALL(v2, 5)(v2, v1)   == v1) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 5))(v2, v1)   == v1) {
                 return 12;
             }
             if (*(uint32_u *)&g_14764a92c == v1) {
@@ -83,7 +83,7 @@ int32_t sub_1401292b0(uint32_t a1)
         v8 = local_1c;
         local_21 = 0;
         local_22 = 0;
-        if ((uint8_t)VCALL(v7, 32)(v7, v8, &local_21, &local_22)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 32))(v7, v8, &local_21, &local_22)   == 0) {
             v6 = 2;
         } else if (local_21 != 0) {
             v6 = 3;

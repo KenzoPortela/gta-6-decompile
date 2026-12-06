@@ -15,7 +15,7 @@ struct class_1466762b0 *class_1466762b0::ctor(struct s_1400548c0_2 *a2)
     uint64_t v1, v2;
 
     ((struct class_146204a50 *)((struct class_146204a50 *)self))->ctor_2(4, 0xb19959da, 0);
-    self->vt = ((struct class_1466762b0_vtbl *)((void *)&g_1466762b0));
+    self->vt = (void *)&g_1466762b0;
     v1 = a2->f0x0_64;
     if (v1 == 0) {
         v2 = a2->f0x8_64;

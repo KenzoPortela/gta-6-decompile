@@ -56,6 +56,6 @@ int8_t sub_145099f80(struct s_145099f80_0 *a1)
     }
     v15 = a1->f0x11a_8 & 1;
     local_28 = local_38;
-    ((uint64_t (*)(FD_ANYARGS))sub_144ea5840)(&local_28, v14, v15,   &v16);
+    sub_144ea5840(&local_28, v14, v15,   &v16);
     return as_f32((uint32_t)v16) > *(float_u *)&g_1468b6ce4;
 }

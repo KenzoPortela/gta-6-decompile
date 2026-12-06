@@ -46,13 +46,13 @@ uint64_t sub_143dfdd40(struct s_143dfdd40_0 *a1)
         v14 = *(uint64_u *)&g_14abce1e8;
         v15 = (uint64_t)v13 - v14;
         v16 = (v15 > 0xffffff) | ((uint64_t)v13 < v14);
+        v9 = (v15 & 0xffffffffffffff00) | v16;
         if (v16 == 0) {
             return sub_1453c7fe0(v13, (void *)v1 + 16, v12);
         }
         if ((void *)v13 != &v1->f0x10_64) {
             return memmove(v13, (void *)v1 + 16, v12);
         }
-        v9 = (v15 & 0xffffffffffffff00) | v16;
     }
     return v9;
 }

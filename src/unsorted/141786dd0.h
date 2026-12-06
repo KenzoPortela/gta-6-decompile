@@ -16,7 +16,7 @@ struct class_1461d96f0;
 
 extern uint8_t g_1475a0ac0[];
 
-uint64_t sub_141786f80(struct class_1461d96f0 *a1, uint8_t a2);
+void sub_141786f80(struct class_1461d96f0 *a1, uint8_t a2);
 
 #ifdef __cplusplus
 }

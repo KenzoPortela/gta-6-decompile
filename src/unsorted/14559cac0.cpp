@@ -35,7 +35,7 @@ int8_t class_1466462a0::vf4(struct s_14004dc20_0 *a2)
     if (this->f0x15_8 == 1) {
         return v2->f0x12c_32 == 0;
     }
-    if ((uint8_t)VCALL(v3, 132)(v3, 0.0)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 132))(v3, 0.0)   == 0) {
         return 0;
     }
     v4 = (struct s_14559cac0_34 *)sub_1411d14d0(v3->f0x140_32);

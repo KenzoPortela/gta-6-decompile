@@ -26,27 +26,28 @@ int8_t sub_1412e4a70(struct s_1412e4a70_0 *a1)
 int32_t sub_1412e4ac0(uint32_t a1, void *a2)
 {
     uint64_t rdi;
-    uint64_t v1, v2, v4;
-    void *v3;
+    uint64_t v1, v2, v3, v5;
+    void *v4;
 
     if (a1 == 0) {
         rdi = 0;
         return rdi;
     }
     v1 = a1;
-    v2 = 0;
+    v2 = (v1 << 2) + (v1 << 4);
+    v3 = 0;
     do {
-        v3 = a2 + v2;
-        v4 = sub_1401eab30(*(uint32_u *)(v3 + 12));
+        v4 = a2 + v3;
+        v5 = sub_1401eab30(*(uint32_u *)(v4 + 12));
         rdi = (rdi & 0xffffffffffffff00) | 1;
-        if ((uint8_t)v4 != 0) {
+        if ((uint8_t)v5 != 0) {
             return rdi;
         }
-        if ((uint8_t)sub_1401eab30(*(uint32_u *)(v3 + 16)) != 0) {
+        if ((uint8_t)sub_1401eab30(*(uint32_u *)(v4 + 16)) != 0) {
             return rdi;
         }
-        v2 = v2 + 20;
-    } while ((v1 << 2) + (v1 << 4) != v2);
+        v3 = v3 + 20;
+    } while (v2 != v3);
     rdi = 0;
     return rdi;
 }

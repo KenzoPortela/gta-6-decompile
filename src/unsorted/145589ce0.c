@@ -10,7 +10,7 @@ int8_t sub_145589ce0(struct s_145589ce0_0 *a1, void *a2)
     struct s_145589ce0_32 *v1;
     uint32_t v2, v5, v8, v9;
     struct s_145589ce0_33 *v3;
-    uint64_t v4, v6;
+    uint64_t v4, v6, v10;
     struct s_145589ce0_34 *v7;
 
     if (a1 == NULL) {
@@ -41,9 +41,10 @@ int8_t sub_145589ce0(struct s_145589ce0_0 *a1, void *a2)
                 }
             }
         }
-        if (v4 == 12) break;
         v3 = (void *)v3 + 12;
-        v4 = v4 - 12;
+        v10 = v4 - 12;
+        if (v4 == 12) break;
+        v4 = v10;
     }
     return 0;
 }

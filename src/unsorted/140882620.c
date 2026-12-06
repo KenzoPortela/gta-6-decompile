@@ -79,14 +79,15 @@ struct s_140882620_0 *sub_140882620(struct s_140882620_0 *a1, struct s_140882620
                 v18 = *(ptr_u *)&g_149e4ff08;
                 v19 = v18;
                 v20 = ((uint64_t)(uint32_t)v17 << 3) + ((uint64_t)(uint32_t)v17 << 4);
-                do {
+                for (;;) {
                     if (v19->f0x0_64 == v15) {
                         v19->f0x10_8 = 0;
                         break;
                     }
+                    if (v20 == 24) break;
                     v19 = (void *)v19 + 24;
                     v20 = v20 - 24;
-                } while (v20 != 0);
+                }
                 if (v17 >= 1) {
                     v21 = v17 - 1;
                     v22 = (void *)v18 + (uint64_t)v21 * 24;

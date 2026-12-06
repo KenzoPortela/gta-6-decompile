@@ -17,7 +17,7 @@ struct class_14622dde0 { union { struct class_14622dde0_vtbl *vt; uint64_t f0x0_
 int32_t vf7(void *a2, uint32_t a3); struct class_14622dde0 * ctor(struct s_14003d350_38 *a2, struct s_1404e9720_34 *a3, struct s_14003d350_38 *a4, uint64_t a5); struct class_14622dde0 * ctor_2(struct s_1400016d0_33 *a2, struct s_1404e9720_34 *a3, uint32_t a4, uint32_t a5, uint8_t a6, uint32_t a7, uint32_t a8, uint64_t a9, uint32_t a10); struct class_14622dde0 * vf1(); uint64_t vf61();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14622dde0) == 1040, "");
+_Static_assert(sizeof(struct class_14622dde0) == 1640, "");
 
 struct class_14622dde0;
 

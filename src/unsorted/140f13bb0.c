@@ -10,7 +10,7 @@ int8_t sub_140f13bb0(uint32_t a1, struct s_140f13bb0_1 *a2, float a3)
     uint128_t v2;
 
     v1 = a3 * a2->f0x0_f32 * (1.0f - a2->f0x4_f32) * 0.008333334f;
-    ((void (*)(FD_ANYARGS))sub_140f13c00)(a2, a1,   &v2);
+    sub_140f13c00(a2, a1,   &v2);
     return as_f32((uint32_t)v2) > v1;
 }
 

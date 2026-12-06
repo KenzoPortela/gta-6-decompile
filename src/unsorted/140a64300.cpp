@@ -16,7 +16,7 @@ int8_t class_14652b910::vf18(struct s_140a64300_1 *a2)
         if (v1 != NULL) {
             v2 = (void *)v1->f0x10_64;
             if (v2 != NULL) {
-                v3 = sub_1408319a0(((struct s_1408319a0_0 *)(((char *)(v2)) + 16)));
+                v3 = sub_1408319a0(v2 + 16);
                 return (uint8_t)v3 ^ 1;
             }
         }

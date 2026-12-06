@@ -7,7 +7,7 @@
 #include "unsorted/142cc2920.h"
 #include "unsorted/144e6d7e0.h"
 
-void class_1463670f0::vf19(struct s_14004dc20_0 *a2)
+struct s_1400016d0_33 *class_1463670f0::vf19(struct s_14004dc20_0 *a2)
 {
     struct s_140d91ee0_0 *v1;
     uint32_t v2;
@@ -16,8 +16,8 @@ void class_1463670f0::vf19(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = this->f0xc_32;
         if (v2 != 0) {
-            sub_140d91ee0(v1, v2, 0); return;
+            return sub_140d91ee0(v1, v2, 0);
         }
     }
-    return;
+    return v1;
 }

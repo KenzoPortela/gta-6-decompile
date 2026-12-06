@@ -10,7 +10,7 @@ void sub_143e95500(uint32_t a1, float a2, uint8_t a3)
     v1 = (struct s_143e95500_32 *)sub_141397390(a1);
     if (v1 != NULL && v1->f0x2b58_32 == 1) {
         if (a3 == 0) {
-            if ((uint8_t)VCALL(v1, 17)(v1)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 17))(v1)   != 0) {
                 return;
             }
         }

@@ -32,28 +32,33 @@ void sub_1457e2150(struct class_146663950 *a1)
                 v5 = v4->f0x4e4_32;
                 if (v5 > 1643448260) {
                     if (v5 == 1643448261) {
-                        sub_140ecd880(a1, 38); return;
+                        v3 = 38;
+                        sub_140ecd880(a1, v3); return;
                     }
                     if (v5 == 1790933046) {
                         a1->f0xca_8 = a1->f0xca_8 | 2;
-                        sub_140ecd880(a1, 35); return;
+                        v3 = 35;
+                        sub_140ecd880(a1, v3); return;
                     }
                 } else {
                     if (v5 == -1023576859) {
                         a1->f0xca_8 = a1->f0xca_8 | 2;
-                        sub_140ecd880(a1, 36); return;
+                        v3 = 36;
+                        sub_140ecd880(a1, v3); return;
                     }
                     if (v5 == 811469809) {
                         a1->f0xca_8 = a1->f0xca_8 | 2;
-                        sub_140ecd880(a1, 34); return;
+                        v3 = 34;
+                        sub_140ecd880(a1, v3); return;
                     }
                 }
             }
         }
         if ((uint8_t)sub_141951ae0(a1) != 0) {
-            sub_140ecd880(a1, 38); return;
+            v3 = 38;
+            sub_140ecd880(a1, v3); return;
         }
-        if ((uint8_t)sub_1446d9d40(a1) != 0) {
+        if ((uint8_t)sub_1446d9d40(a1, 38)   != 0) {
             a1->f0xca_8 = a1->f0xca_8 | 2;
             v3 = 34;
         } else if ((uint8_t)sub_1446dcb60(v1, v2->f0x9c_32) == 0) {

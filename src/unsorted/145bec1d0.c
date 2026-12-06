@@ -55,7 +55,7 @@ void sub_145bec230(struct s_145bec230_0 *a1)
         sub_1452b3070(local_3c8);
         *(uint8_t *)&local_4e[28] = *(uint8_t *)&local_4e[28] | 4;
         sub_1452b3020(local_3c8, 0x4e488da2);
-        v2 = *(uint32_u *)(sub_144da3240(a1->f0x40_64) + 156);
+        v2 = *(uint32_u *)(sub_144da3240(a1->f0x40_64, 162)   + 156);
         sub_145225c60(sub_144fa1020(v2), &local_3f8, 0);
         *(uint128_t *)local_3c8 = local_3f8;
         v3 = (struct s_145bec230_32 *)a1->f0x40_64;

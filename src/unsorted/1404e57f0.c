@@ -3,8 +3,8 @@
 #include "unsorted/1404e57f0.h"
 #include "unsorted/1404e5810.h"
 
-float sub_1404e57f0(void *a1)
+void sub_1404e57f0(void *a1)
 {
     *(uint64_u *)a1 = *(uint64_u *)&g_147b94390;
-    return sub_1404e5810(&g_147b94390);
+    sub_1404e5810(&g_147b94390); return;
 }

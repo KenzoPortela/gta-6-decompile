@@ -28,7 +28,9 @@ struct class_1465ccd00 * ctor(); uint64_t vf1(void *a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465ccd00) == 32, "");
 
-void sub_1442d3320(void);
+struct class_1465ccd00;
+
+struct class_1465ccd00 *sub_1442d3320(void);
 
 #ifdef __cplusplus
 }

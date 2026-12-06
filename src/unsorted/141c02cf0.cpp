@@ -8,7 +8,7 @@
 struct class_1462223b0 *class_1462223b0::ctor(uint32_t a2, uint32_t a3, uint32_t a4)
 {
     ((struct class_14620ae90 *)((struct class_14620ae90 *)this))->ctor();
-    this->vt = ((struct class_1462223b0_vtbl *)((void *)&g_1462223b0));
+    this->vt = (void *)&g_1462223b0;
     this->f0xb8_32 = a2;
     this->f0xbc_32 = a3;
     this->f0xc0_32 = a4;

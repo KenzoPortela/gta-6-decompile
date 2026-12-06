@@ -7,12 +7,12 @@
 #include "unsorted/14000aa70.h"
 #include "unsorted/14509c0b0.h"
 
-void sub_1439ffca0(struct s_1439ffca0_0 *a1, uint64_t a2, struct s_1439ffca0_2 *a3)
+uint64_t sub_1439ffca0(struct s_1439ffca0_0 *a1, uint64_t a2, struct s_1439ffca0_2 *a3)
 {
-    uint64_t v1;
+    uint64_t v1, v5;
     uint32_t v2, v4;
     struct s_1439ffca0_32 *v3;
-    void *v5;
+    void *v6;
 
     v1 = a1->f0x0_64 + ((uint64_t)a1->f0x8_32 << 7);
     *(v256_u *)(v1 + 144) = *(v256_u *)((void *)a1 + 96);
@@ -27,8 +27,8 @@ void sub_1439ffca0(struct s_1439ffca0_0 *a1, uint64_t a2, struct s_1439ffca0_2 *
         v2 = (*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000) | v4;
     }
     *(uint32_u *)(v1 + 176) = v2;
-    sub_14509c0b0(a3, a3->f0xa0_32, 0, 0);
-    v5 = (void *)(v1 + 180);
-    *(uint8_t *)v5 = *(uint8_t *)v5 & 0xfd;
-    return;
+    v5 = sub_14509c0b0(a3, a3->f0xa0_32, 0, 0);
+    v6 = (void *)(v1 + 180);
+    *(uint8_t *)v6 = *(uint8_t *)v6 & 0xfd;
+    return v5;
 }

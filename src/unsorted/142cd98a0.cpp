@@ -19,7 +19,7 @@ void class_14635e3a0::vf19(struct s_14002dec0_36 *a2)
     struct s_14167eb70_0 *v3;
     uint64_t v4;
 
-    v1 = (struct s_142cd98a0_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x8_32);
+    v1 = (struct s_142cd98a0_32 *)sub_144e6ea00(a2, this->f0x8_32);
     if (v1 == NULL) {
         return;
     }
@@ -27,7 +27,7 @@ void class_14635e3a0::vf19(struct s_14002dec0_36 *a2)
     if (v2 != NULL) {
         v3 = (struct s_14167eb70_0 *)sub_14154dce0(v2->f0x128_32);
         if (v3 != NULL) {
-            v4 = ((uint64_t)(sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0xc_32)));
+            v4 = sub_144e6ea00(a2, this->f0xc_32);
             if (v4 != 0) {
                 sub_142cc3ee0(a2->f0x80_64);
                 sub_1424d16a0(v3, v4, v1); return;

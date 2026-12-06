@@ -38,8 +38,8 @@ void sub_1458032a0(struct s_1458032a0_0 *a1)
                 a1->f0x44_32 = v4;
                 v3 = v4;
             }
-            if (v3 == 0) break;
             v2 = v2 + 16;
+            if (v3 == 0) break;
         }
     }
     v5 = a1->f0x54_32;
@@ -53,8 +53,8 @@ void sub_1458032a0(struct s_1458032a0_0 *a1)
                 a1->f0x54_32 = v8;
                 v7 = v8;
             }
-            if (v7 == 0) break;
             v6 = v6 + 56;
+            if (v7 == 0) break;
         }
     }
     a1->f0xf0_32 = 0;
@@ -79,8 +79,8 @@ void sub_1458032a0(struct s_1458032a0_0 *a1)
                             a1->f0x6c_32 = v14;
                             v13 = v14;
                         }
-                        if (v13 == 0) break;
                         v12 = v12 + 8;
+                        if (v13 == 0) break;
                     }
                 }
                 a1->f0x80_16 = 0;
@@ -116,8 +116,8 @@ void sub_1458032a0(struct s_1458032a0_0 *a1)
                         a1->f0xbc_32 = v20;
                         v19 = v20;
                     }
-                    if (v19 == 0) break;
                     v18 = v18 + 16;
+                    if (v19 == 0) break;
                 }
                 return;
             }

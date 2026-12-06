@@ -103,7 +103,7 @@ int8_t sub_14113bc70(struct s_14113bc70_0 *a1, void *a2, void *a3, uint64_t a4)
         sub_14113ca60(v17, &local_128, &local_118, &local_108, &local_f8, (uint8_t)v18);
         local_138 = *(uint128_t *)a2;
         local_148 = *(uint128_t *)a3;
-        ((void (*)(FD_ANYARGS))sub_14113c510)(v17, &local_148, &local_138,   &v22);
+        sub_14113c510(v17, &local_148, &local_138,   &v22);
         if (v17->f0x10_32 != 0) {
             return 1;
         }
@@ -168,10 +168,11 @@ void sub_14113c1f0(uint64_t a1, uint8_t a2, void *a3)
 
 int32_t sub_14113c250(uint64_t a1, uint8_t a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
-    v1 = sub_140a06b70(a1, a2);
-    return (int32_t)*(int16_u *)(*(uint64_u *)*(uint64_u *)(*(uint64_u *)((a1 & 0xfffffffffffffff0) + 32) + 248) + ((uint64_t)(uint8_t)v1 << 1) + 1194);
+    v1 = a1 & 0xfffffffffffffff0;
+    v2 = sub_140a06b70(a1, a2);
+    return (int32_t)*(int16_u *)(*(uint64_u *)*(uint64_u *)(*(uint64_u *)(v1 + 32) + 248) + ((uint64_t)(uint8_t)v2 << 1) + 1194);
 }
 
 void *sub_14113c280(uint32_t a1)

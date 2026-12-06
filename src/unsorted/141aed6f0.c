@@ -8,7 +8,7 @@
 struct s_141aed6f0_0 *sub_141aed6f0(struct s_141aed6f0_0 *a1, struct s_141aed6f0_1 *a2)
 {
     uint16_t v1, v2, v3, v4;
-    uint64_t v5, v6, v8;
+    uint64_t v5, v6, v8, v9;
     void *v7;
 
     if ((void *)a1 == a2) {
@@ -45,11 +45,12 @@ struct s_141aed6f0_0 *sub_141aed6f0(struct s_141aed6f0_0 *a1, struct s_141aed6f0
     }
     if (v4 != 0) {
         v7 = (void *)a2->f0x0_64;
-        v8 = 0;
+        v8 = (uint32_t)v4 << 3;
+        v9 = 0;
         do {
-            *(uint64_u *)(v6 + v8) = *(uint64_u *)(v7 + v8);
-            v8 = v8 + 8;
-        } while ((uint32_t)v4 << 3 != v8);
+            *(uint64_u *)(v6 + v9) = *(uint64_u *)(v7 + v9);
+            v9 = v9 + 8;
+        } while (v8 != v9);
     }
     return a1;
 }

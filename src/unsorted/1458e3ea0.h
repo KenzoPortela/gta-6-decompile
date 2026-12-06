@@ -47,8 +47,8 @@ struct s_1458e3ee0_1;
 struct s_1458e3f20_0;
 struct s_1458e3f20_1;
 
-void sub_1458e3ea0(struct s_1458e3f20_0 *a1, struct s_1458e3f20_1 *a2);
-void sub_1458e3eb0(struct s_1458e3eb0_0 *a1);
+uint64_t sub_1458e3ea0(struct s_1458e3f20_0 *a1, struct s_1458e3f20_1 *a2);
+uint64_t sub_1458e3eb0(struct s_1458e3eb0_0 *a1);
 double sub_1458e3ee0(struct s_1458e3ee0_0 *a1, struct s_1458e3ee0_1 *a2);
 struct s_1458e3f20_0 *sub_1458e3f20(struct s_1458e3f20_0 *a1, struct s_1458e3f20_1 *a2);
 

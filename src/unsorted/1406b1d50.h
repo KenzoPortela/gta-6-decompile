@@ -11,7 +11,7 @@ extern "C" {
 #define s_1406b3bf0_0 s_14016c040_0
 #define s_1406b3bf0_32 s_1402a20c0_32
 #define s_1406b1f70_0 s_1406b1d50_2
-#define s_1406b1d50_32 s_140003ab0_36
+#define s_1406b1d50_32 s_140001140_32
 #define s_144d9e2f0_0 s_1400525e0_35
 
 struct s_1406b1d50_2 {
@@ -266,8 +266,8 @@ uint128_t sub_1406b3600(struct s_144d9e2f0_0 *a1);
 uint128_t sub_1406b3670(struct s_144d9e2f0_0 *a1);
 uint128_t sub_1406b36e0(struct s_144d9e2f0_0 *a1);
 uint128_t sub_1406b3750(struct s_144d9e2f0_0 *a1);
-float sub_1406b37c0(struct s_1406b37c0_0 *a1);
-float sub_1406b3990(struct s_1406b3990_0 *a1);
+void sub_1406b37c0(struct s_1406b37c0_0 *a1);
+void sub_1406b3990(struct s_1406b3990_0 *a1);
 void sub_1406b3bf0(struct s_1406b3bf0_0 *a1, struct s_144d9e2f0_0 *a2);
 void sub_1406b45f0(struct s_144d9e2f0_0 *a1, int32_t a2);
 void sub_1406b4640(struct s_144d9e2f0_0 *a1, int32_t a2);

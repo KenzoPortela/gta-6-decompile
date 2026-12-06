@@ -26,7 +26,7 @@ uint64_t sub_145793bd0(struct s_145793bd0_0 *a1)
         } else {
             rax = (void *)sub_1408fea70(a1->f0x238_64);
             if (rax != NULL) {
-                return ((uint64_t (*)(FD_ANYARGS))sub_145793c10)(rax);
+                return sub_145793c10(rax);
             }
         }
     }

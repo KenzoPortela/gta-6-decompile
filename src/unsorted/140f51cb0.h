@@ -20,9 +20,9 @@ struct class_1465ad8c0;
 extern uint8_t g_1498c14e4;
 extern uint8_t g_1498c14e5;
 
-float sub_140f51cb0(struct s_140f51cb0_0 *a1);
-uint128_t sub_140f52230(void *a1, uint16_t a2, void *a3);
-uint64_t sub_140f522a0(void);
+void sub_140f51cb0(struct s_140f51cb0_0 *a1);
+void sub_140f52230(void *a1, uint16_t a2, void *a3);
+void sub_140f522a0(void);
 
 #ifdef __cplusplus
 }

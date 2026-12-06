@@ -22,7 +22,7 @@ void sub_1435c4620(struct s_1402ec470_0 *a1)
 struct class_14646f7f0 *class_14646f7f0::ctor(uint64_t a2, uint64_t a3)
 {
     this->f0x8_32 = 0;
-    this->vt = ((struct class_14646f7f0_vtbl *)((void *)&g_14646f7f0));
+    this->vt = (void *)&g_14646f7f0;
     this->f0x10_64 = a2;
     this->f0x18_64 = a3;
     return this;

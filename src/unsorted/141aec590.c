@@ -40,7 +40,7 @@ void sub_141aec590(struct class_1463c9130 *a1, uint8_t a2)
     if (a2 == 0) {
         v6 = a1->f0x4f8_64;
         if (!((v6 >> 38) & 1)) {
-            if ((uint8_t)sub_1457f9590(a1, (uint16_t)v2->f0x1e00_32) == 0) goto L_141aec610;
+            if ((uint8_t)sub_1457f9590(a1, (uint16_t)v2->f0x1e00_32, 65)   == 0) goto L_b5;
         }
         a1->f0x4f8_64 = v6 | 0x4000000000;
         if ((uint8_t)v4 == 0) {
@@ -50,7 +50,7 @@ void sub_141aec590(struct class_1463c9130 *a1, uint8_t a2)
         sub_14049c360(v3, 0xb0b01e11);
         sub_1430af840(a1, v1, v2); return;
     }
-L_141aec610:
+L_b5:
     sub_14089ac80(v3, 0xe057cb41);
     sub_14049c360(v3, 0xb0b01e11);
     if ((uint8_t)v4 != 0) {

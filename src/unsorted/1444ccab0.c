@@ -8,7 +8,7 @@
 #include "unsorted/1444d1190.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_1444ccab0(struct s_1444ccab0_0 *a1)
+uint64_t sub_1444ccab0(struct s_1444ccab0_0 *a1)
 {
     uint64_t v1, v2, v3, v4;
     uint64_t local_10;
@@ -29,6 +29,5 @@ void sub_1444ccab0(struct s_1444ccab0_0 *a1)
         }
     }
     sub_1444d1190(v1);
-    sub_144d9dab0(&g_14aad44e0);
-    return;
+    return sub_144d9dab0(&g_14aad44e0);
 }

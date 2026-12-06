@@ -92,7 +92,7 @@ void sub_14074c480(struct s_14074c480_0 *a1, uint64_t a2)
                     v3 = a2;
                     v16 = v1->f0x12ea_16;
                     v17 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-                    v1->f0x12ea_16 = v16 + 1;
+                    v1->f0x12ea_16 = (uint32_t)v16 + 1;
                     if (v17 != 0) {
                         v18 = v16;
                     } else {

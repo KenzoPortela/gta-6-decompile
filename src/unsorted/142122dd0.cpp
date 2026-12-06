@@ -3,11 +3,11 @@
 #include "unsorted/142122dd0.h"
 #include "unsorted/1419a3090.h"
 
-void class_1466867e0::vf43()
+uint64_t class_1466867e0::vf43()
 {
-    uint32_t v1, v3, v4, v5, v10;
-    void *v2, *v9;
-    uint64_t v6, v7, v8;
+    uint32_t v1, v3, v4, v5;
+    void *v2, *v11;
+    uint64_t v6, v7, v8, v9, v10;
 
     v1 = this->f0x108_32;
     v2 = (void *)this->f0x110_64;
@@ -17,7 +17,7 @@ void class_1466867e0::vf43()
     } else {
         v4 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v4 >> 4) * 272 + (v4 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 272 + (v4 & 0xf)))) break;
             v5 = v4 + 1;
             if (v3 == v5) {
                 v4 = v3;
@@ -27,33 +27,35 @@ void class_1466867e0::vf43()
         }
     }
     v6 = (uint64_t)(v1 & 0xfffffff) * 272;
-    v7 = (uint64_t)(v4 >> 4) * 272 + (uint8_t)(v4 << 4);
-    if (v7 == v6) {
-        return;
+    v7 = (uint64_t)(v4 >> 4) * 272;
+    v8 = v7 + (uint8_t)(v4 << 4);
+    if (v8 == v6) {
+        return v7;
     }
-    v8 = v7 + 16;
+    v9 = v6 + 16;
+    v10 = v8 + 16;
     do {
-        v9 = *(ptr_u *)(((char *)(v2)) + v8 + 8);
-        if (v9 != NULL) {
-            VCALL(v9, 5)(v9);
+        v11 = *(ptr_u *)(v2 + v10 + 8);
+        if (v11 != NULL) {
+            VCALL(v11, 5)(v11);
         }
         if (v4 == v3) {
-            v10 = v3;
+            v7 = v3;
             goto continue_b16;
         }
-        v10 = v4 + 1;
+        v7 = v4 + 1;
         for (;;) {
-            if (v10 >= v3) {
-                if (v10 == v3) {
-                    v10 = v3;
+            if ((uint32_t)v7 >= v3) {
+                if ((uint32_t)v7 == v3) {
+                    v7 = v3;
                     break;
                 }
-            } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v10 >> 4) * 272 + (v10 & 0xf)))) break;
-            v10 = v10 + 1;
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)((uint32_t)v7 >> 4) * 272 + ((uint32_t)v7 & 0xf)))) break;
+            v7 = (uint32_t)v7 + 1;
         }
     continue_b16:
-        v8 = (uint64_t)(v10 >> 4) * 272 + (uint8_t)(v10 << 4) + 16;
-        v4 = v10;
-    } while (v8 != v6 + 16);
-    return;
+        v10 = (uint64_t)((uint32_t)v7 >> 4) * 272 + (uint8_t)((uint32_t)v7 << 4) + 16;
+        v4 = v7;
+    } while (v10 != v9);
+    return v7;
 }

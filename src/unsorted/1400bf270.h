@@ -12,6 +12,7 @@ extern "C" {
 #define s_1400bf480_39 s_140003a10_33
 #define s_1400bf480_40 s_140050480_35
 #define s_1400bf900_32 s_140036ff0_33
+#define s_1400bf940_32 s_1400bf940_16
 #define s_1400bf970_32 s_14003afa0_32
 
 struct s_1400bf480_34 {
@@ -37,11 +38,11 @@ struct s_1400bf7d0_0 {
     union { uint32_t f0x58_32; float f0x58_f32; };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1400bf7d0_0) == 92, "");
-struct s_1400bf940_32 {
+struct s_1400bf940_16 {
     uint8_t _pad_0x0[88];
     uint32_t f0x58_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1400bf940_32) == 92, "");
+_Static_assert(sizeof(struct s_1400bf940_16) == 92, "");
 struct s_1400bf970_33 {
     uint8_t _pad_0x0[76];
     union { uint32_t f0x4c_32; float f0x4c_f32; };
@@ -102,7 +103,7 @@ uint64_t sub_1400bf7d0(struct s_1400bf7d0_0 *a1, void *a2);
 uint64_t sub_1400bf810(uint64_t a1, void *a2, uint8_t a3);
 void *sub_1400bf900(uint32_t a1);
 void sub_1400bf940(void);
-float sub_1400bf970(uint8_t a1);
+void sub_1400bf970(uint8_t a1);
 
 #ifdef __cplusplus
 }

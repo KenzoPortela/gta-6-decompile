@@ -137,13 +137,13 @@ struct s_1400155c0_1;
 struct s_14006bfa0_0;
 
 void sub_145362830(struct s_145362830_0 *a1, struct s_144e682e0_0 *a2, uint32_t a3);
-uint64_t sub_145362dc0(struct s_145362dc0_0 *a1, void *a2, uint64_t a3);
+void sub_145362dc0(struct s_145362dc0_0 *a1, void *a2, uint64_t a3);
 uint64_t sub_1453633d0(void *a1);
 int8_t sub_1453633e0(void);
 uint64_t sub_1453633f0(void *a1);
 void sub_145363420(struct s_145363420_0 *a1);
 void sub_1453640e0(struct s_1453640e0_0 *a1, struct s_1453640e0_1 *a2, void *a3);
-uint64_t sub_145364400(struct s_145364400_0 *a1, struct s_145364400_1 *a2, void *a3);
+void sub_145364400(struct s_145364400_0 *a1, struct s_145364400_1 *a2, void *a3);
 void sub_145364810(struct s_145364810_0 *a1);
 
 #ifdef __cplusplus

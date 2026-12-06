@@ -16,7 +16,7 @@ int32_t class_1466cb1e0::vf29()
     uint8_t v3;
     struct s_14093d200_34 *v4;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     this->f0xb29_8 = this->f0xb29_8 & 0xfe;
     if (this->f0x10_64 == 0) {
         sub_144ecf9b0();
@@ -38,7 +38,7 @@ int32_t class_1466cb1e0::vf29()
             }
         }
     }
-    sub_14093d2e0(((struct s_1403c9470_0 *)(((char *)((void *)this)) + 1952)));
+    sub_14093d2e0(((struct s_14093d2e0_0 *)(((char *)((void *)this)) + 1952)));
     if (this->f0x9d8_8 == 1) {
         this->f0x9da_8 = 0;
     }

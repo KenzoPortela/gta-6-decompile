@@ -8,5 +8,5 @@ uint128_t class_1462e7bc0::sub_142722070()
 {
     this->f0x152_8 = this->f0x152_8 & 0xfd;
     this->f0x148_32 = 0xffffffff;
-    return sub_144f1fb10(((char *)((void *)this)) + 312);
+    return sub_144f1fb10((void *)this + 312);
 }

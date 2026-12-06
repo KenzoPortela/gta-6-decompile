@@ -38,7 +38,7 @@ struct s_14027ed50_0;
 
 extern uint32_t g_14a95de00;
 
-void sub_14027ed50(struct s_14027ed50_0 *a1, int32_t a2, int32_t a3);
+uint64_t sub_14027ed50(struct s_14027ed50_0 *a1, int32_t a2, int32_t a3);
 
 #ifdef __cplusplus
 }

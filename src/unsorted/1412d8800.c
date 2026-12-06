@@ -18,8 +18,7 @@ uint64_t sub_1412d8800(struct s_1412d8800_0 *a1, struct class_1462feb60 *a2)
     uint64_t v3;
     uint8_t local_18[8];
 
-    v1 = a1->f0x80_32;
-    a1->f0x80_32 = v1 + 1;
+    v1 = atomic_add32((uint64_t)&a1->f0x80_32, 1);
     if (v1 == 0) {
         sub_144daa2b0(local_18);
         *(uint128_u *)((void *)a1 + 112) = *(uint128_u *)((void *)a2 + 8);

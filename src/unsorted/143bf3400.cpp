@@ -6,10 +6,10 @@
 #include "unsorted/143336050.h"
 #include "unsorted/144dc06e0.h"
 
-void class_14633f220::vf3(void *a2)
+uint64_t class_14633f220::vf3(void *a2)
 {
-    uint32_t v1, v2, v3, v5;
-    uint64_t v4;
+    uint32_t v1, v3, v5;
+    uint64_t v2, v4;
     uint8_t v6;
     uint128_t local_58;
     uint32_t local_3c;
@@ -20,16 +20,16 @@ void class_14633f220::vf3(void *a2)
     sub_144dc3790(&local_38, local_28);
     v1 = this->f0x8_32;
     local_58 = 0;
-    sub_142f6a2b0(&local_3c, local_28, 10.0f, v1, __unset(stack_28), __unset(stack_30));
-    v2 = local_3c;
-    if (v2 == 0) {
-        return;
+    v2 = sub_142f6a2b0(&local_3c, local_28, 10.0f, v1, __unset(stack_28), __unset(stack_30));
+    v3 = local_3c;
+    if (v3 == 0) {
+        return v2;
     }
-    v3 = (uint32_t)sub_142f69460(v2);
-    if (v3 != this->f0xc_32 || v3 > 12) {
-        return;
+    v2 = sub_142f69460(v3);
+    if ((uint32_t)v2 != this->f0xc_32 || (uint32_t)v2 > 12) {
+        return v2;
     }
-    switch ((uint64_t)v3) {
+    switch ((uint64_t)(uint32_t)v2) {
     case 0:
         v4 = this->f0x10_32;
         break;
@@ -71,7 +71,7 @@ void class_14633f220::vf3(void *a2)
         if (((uint8_t)v5 & 7) == 0) {
             v4 = v5;
         } else {
-            v6 = (uint8_t)sub_142f6be10(v2, 7) ^ 1;
+            v6 = (uint8_t)sub_142f6be10(v3, 7) ^ 1;
             sub_143336050(v6);
             v4 = v5;
         }
@@ -79,5 +79,5 @@ void class_14633f220::vf3(void *a2)
     default:
         __unreachable();
     }
-    sub_142f6bd70(v2, v4); return;
+    return sub_142f6bd70(v3, v4);
 }

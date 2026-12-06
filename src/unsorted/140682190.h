@@ -59,14 +59,16 @@ _Static_assert(sizeof(struct class_1466d25d8_vtbl) == 16, "");
     };
 struct class_1466d25d8 { union { struct class_1466d25d8_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1466d25d8 
 #ifdef __cplusplus
-void vf1(struct s_144adf4b0_1 *a2, void *a3);
+int32_t vf1(struct s_144adf4b0_1 *a2, void *a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466d25d8) == 85, "");
 struct s_140682190_0 {
     union {
         struct __attribute__((packed)) {
-            uint8_t _pad_0x0[32];
+            uint8_t _pad_0x0[8];
+            uint8_t f0x8_8;
+            uint8_t _pad_0x9[23];
             uint32_t f0x20_32;
             uint8_t _pad_0x24[4];
             uint64_t f0x28_64;
@@ -76,9 +78,8 @@ struct s_140682190_0 {
             uint64_t f0x60_64;
             uint8_t _pad_0x68[40];
             uint32_t f0x90_32;
-            union { uint32_t f0x94_32; float f0x94_f32; };
-            uint8_t _pad_0x98[4];
-            uint32_t f0x9c_32;
+            uint32_t f0x94_32;
+            uint8_t _pad_0x98[8];
             uint32_t f0xa0_32;
             uint8_t _pad_0xa4[60];
             uint32_t f0xe0_32;
@@ -356,11 +357,11 @@ int8_t sub_1406829d0(void *a1, void *a2, void *a3);
 int8_t sub_140682a40(void *a1, void *a2, void *a3);
 void sub_140682a80(struct s_140682a80_0 *a1, void *a2, uint32_t a3, uint8_t a4, uint8_t a5);
 int32_t sub_140682b00(void *a1, void *a2, void *a3);
-uint128_t sub_140682df0(void *a1, void *a2, void *a3);
+void sub_140682df0(void *a1, void *a2, void *a3);
 struct s_140682e10_0 *sub_140682e10(struct s_140682e10_0 *a1);
 void sub_140682e70(struct s_140682e70_0 *a1);
-uint128_t sub_1406833e0(void *a1, void *a2, void *a3, void *a4);
-uint128_t sub_1406834c0(struct s_1406834c0_0 *a1, void *a2, float a3, float a4, uint32_t a5, uint32_t a6);
+void sub_1406833e0(void *a1, void *a2, void *a3, void *a4);
+void sub_1406834c0(struct s_1406834c0_0 *a1, void *a2, float a3, float a4, uint32_t a5, uint32_t a6);
 void sub_140683690(struct s_140683690_0 *a1);
 int8_t sub_140683e60(void *a1);
 float sub_140683eb0(void *a1, void *a2);

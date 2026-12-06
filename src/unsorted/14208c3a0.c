@@ -85,7 +85,7 @@ L_b17:
     if ((v15 & 1) == 0) {
     L_b22:
         if (a1->f0x15a8_32 == 0) goto L_b11;
-        if ((uint8_t)VCALL(v10, 144)(v10, 1)   == 0) goto L_b11;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 144))(v10, 1)   == 0) goto L_b11;
         if ((uint32_t)sub_144dc06c0(a1->f0x15a8_32) > 1999) goto L_b11;
         a1->f0x15ac_8 = 1;
         goto L_b11;

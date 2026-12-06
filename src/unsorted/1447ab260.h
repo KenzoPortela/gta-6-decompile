@@ -21,7 +21,6 @@ struct s_141122990_36;
 extern const uint8_t g_14667a520[];
 extern uint8_t g_149e4e8f8[];
 
-int8_t class_14667a520__vf4(uint64_t a1, uint32_t a2);
 uint64_t class_14667a520__vf16(void);
 int8_t sub_1447ab620(void *a1, uint16_t a2, uint64_t a3, uint32_t a4, uint64_t a5);
 struct s_1447ab690_0 *sub_1447ab690(struct s_1447ab690_0 *a1, struct s_1447ab690_1 *a2);

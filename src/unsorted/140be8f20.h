@@ -21,7 +21,6 @@ struct class_146216120;
 
 extern const uint8_t g_146216120[];
 
-void class_146216120__dtor(struct class_146216120 *self, uint64_t a2);
 
 #ifdef __cplusplus
 }

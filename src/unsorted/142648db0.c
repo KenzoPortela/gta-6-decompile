@@ -9,10 +9,10 @@ int32_t sub_142648db0(struct s_142648db0_0 *a1, void *a2, void *a3, uint16_t a4,
 {
     int32_t v1, v2, v3, v4, v5;
     uint8_t v6;
-    uint64_t v7, v9;
-    void *v8, *v10, *v11;
-    float v12;
-    uint128_t v13, v14;
+    uint64_t v7, v9, v10;
+    void *v8, *v11, *v12;
+    float v13;
+    uint128_t v14, v15;
     uint128_t local_98;
     uint128_t local_88;
     uint128_t local_78;
@@ -33,33 +33,34 @@ int32_t sub_142648db0(struct s_142648db0_0 *a1, void *a2, void *a3, uint16_t a4,
     v6 = 1;
     v8 = (void *)a1 + ((uint64_t)(uint32_t)v2 << 6);
     if ((*(uint16_u *)(v8 + 72) & a4) == 0) {
-        v9 = (uint64_t)(uint32_t)v2 - 1;
-        v10 = v8 + 136;
+        v9 = 1 - (uint64_t)(uint32_t)(v5 + 1);
+        v10 = (uint64_t)(uint32_t)v2 - 1;
+        v11 = v8 + 136;
         for (;;) {
-            if (1 - (uint64_t)(uint32_t)(v5 + 1) + v9 == -1) {
+            if (v9 + v10 == -1) {
                 v7 = 0;
                 return (v7 & 0xffffffffffffff00) | ((uint8_t)v7 & v6);
             }
-            v9 = v9 + 1;
-            if ((*(uint16_u *)v10 & a4) == 0) {
-                v10 = v10 + 64;
+            v10 = v10 + 1;
+            if ((*(uint16_u *)v11 & a4) == 0) {
+                v11 = v11 + 64;
             } else {
                 break;
             }
         }
-        v11 = v10 - 40;
-        v7 = v9 < (uint32_t)v5;
+        v12 = v11 - 40;
+        v7 = v10 < (uint32_t)v5;
     } else {
-        v11 = v8 + 32;
+        v12 = v8 + 32;
         v7 = 1;
     }
-    v12 = as_f32(a5);
-    if (!(v12 > 0.0f)) {
+    v13 = as_f32(a5);
+    if (!(v13 > 0.0f)) {
         return (v7 & 0xffffffffffffff00) | ((uint8_t)v7 & v6);
     }
     local_88 = *(uint128_t *)a2;
-    ((void (*)(FD_ANYARGS))sub_140cfd620)(a1, &local_88,   &v13);
-    local_98 = *(uint128_t *)v11;
-    ((void (*)(FD_ANYARGS))sub_140cfd620)(a1, &local_98,   &v14);
-    return (v7 & 0xffffffffffffff00) | ((uint8_t)v7 & (v12 > as_f32((uint32_t)v14) - as_f32((uint32_t)v13)));
+    sub_140cfd620(a1, &local_88,   &v14);
+    local_98 = *(uint128_t *)v12;
+    sub_140cfd620(a1, &local_98,   &v15);
+    return (v7 & 0xffffffffffffff00) | ((uint8_t)v7 & (v13 > as_f32((uint32_t)v15) - as_f32((uint32_t)v14)));
 }

@@ -26,12 +26,17 @@ struct s_140087b10_16 {
     uint64_t f0x10_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140087b10_16) == 24, "");
+struct s_140087b10_32 {
+    uint64_t f0x0_64;
+    uint64_t f0x8_64;
+    uint64_t f0x10_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140087b10_32) == 24, "");
 
 struct s_140087b10_0;
 struct s_140087b10_1;
-struct s_140087b10_16;
 
-struct s_140087b10_16 *sub_140087b10(struct s_140087b10_0 *a1, struct s_140087b10_1 *a2, void *a3);
+void sub_140087b10(struct s_140087b10_0 *a1, struct s_140087b10_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

@@ -14,7 +14,7 @@ extern "C" {
 #define s_14183fe10_35 s_1400b7600_35
 #define s_14183fe10_36 s_140040120_33
 #define s_14183fe10_37 s_14005b8c0_36
-#define s_14183fe10_39 s_140003ab0_36
+#define s_14183fe10_39 s_140001140_32
 #define s_14183fe10_40 s_14005bce0_43
 #define s_14183fe10_41 s_140014c20_0
 

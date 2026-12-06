@@ -32,8 +32,8 @@ void sub_14585f530(struct s_14585f530_0 *a1)
     if (v5 == NULL) {
         return;
     }
-    if ((uint32_t)VCALL(v5, 6)(v5)   != 2) {
-        if ((uint32_t)VCALL(v5, 6)(v5)   != 3) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v5, 6))(v5)   != 2) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v5, 6))(v5)   != 3) {
             v6 = a1->f0x10_32;
             if (v6 != -1) {
                 VCALL(v5, 5)(v5, v6); return;

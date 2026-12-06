@@ -8,10 +8,8 @@
 #include "unsorted/1439eb890.h"
 #include "unsorted/144d9dab0.h"
 
-int8_t sub_1439eb8b0(struct s_1439eb8b0_0 *a1, struct s_1439eb8b0_1 *a2)
+void sub_1439eb8b0(struct s_1439eb8b0_0 *a1, struct s_1439eb8b0_1 *a2)
 {
-    uint8_t v1;
-
     *(uint128_t *)a1 = *(uint128_t *)((void *)a2 + 16);
     *(uint128_t *)((void *)a1 + 16) = *(uint128_t *)((void *)a2 + 96);
     a1->f0x20_32 = a2->f0x20_32;
@@ -27,9 +25,8 @@ int8_t sub_1439eb8b0(struct s_1439eb8b0_0 *a1, struct s_1439eb8b0_1 *a2)
     a1->f0x51_8 = a2->f0x81_8;
     a1->f0x3c_32 = a2->f0x90_32;
     a1->f0x40_32 = a2->f0x94_32;
-    v1 = a2->f0x83_8;
-    a1->f0x52_8 = v1;
-    return v1;
+    a1->f0x52_8 = a2->f0x83_8;
+    return;
 }
 
 void sub_1439eb950(struct s_1439eb950_0 *a1)

@@ -10,7 +10,7 @@ int32_t class_146309050::vf19(uint32_t a2)
     struct s_141fba200_33 *v2;
     uint32_t v3;
 
-    v1 = (struct s_141fba200_32 *)sub_14003b530(((struct class_146306520 *)(this)), a2);
+    v1 = (struct s_141fba200_32 *)sub_14003b530(this, a2);
     v2 = (struct s_141fba200_33 *)v1->f0x0_64;
     if (v2 == NULL) {
         v3 = 0;

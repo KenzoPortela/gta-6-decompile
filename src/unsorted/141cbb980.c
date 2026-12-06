@@ -9,6 +9,7 @@ int8_t sub_141cbb980(uint32_t a1)
 {
     uint64_t v1, v3;
     void *v2;
+    uint8_t v4;
 
     v1 = sub_14193b8b0(a1);
     if ((uint32_t)v1 <= 1) {
@@ -16,8 +17,9 @@ int8_t sub_141cbb980(uint32_t a1)
         if (*(uint32_u *)(v2 + 8) != 1) {
             sub_145810100(v2, (uint32_t)v1);
             v3 = sub_1458e20f0(v2);
+            v4 = 1;
             if ((uint8_t)v3 != 0) {
-                return 1;
+                return v4;
             }
         }
     }

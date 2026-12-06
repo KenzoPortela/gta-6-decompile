@@ -204,13 +204,13 @@ void sub_1425d8db0(uint64_t a1, void *a2, void *a3)
                 memcpy(v4, v36, 280);
                 memcpy(v36, local_158, 280);
             }
+            v36 = v36 + 280;
             memcpy(local_158, v4, 280);
             memcpy(v4, v35, 280);
             memcpy(v35, local_158, 280);
             v35 = v35 + 280;
             v34 = local_170;
             v4 = v4 + 280;
-            v36 = v36 + 280;
             v37 = a2;
         } else {
             v37 = v40 - 280;

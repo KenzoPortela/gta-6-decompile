@@ -10,7 +10,7 @@ int8_t class_146281cb0::vf55(struct s_1400016d0_33 *a2)
     uint8_t v1;
 
     if (a2 != NULL) {
-        if ((uint8_t)sub_140b68330(a2, ((struct class_14626b050 *)(this)), 0) == 0) {
+        if ((uint8_t)sub_140b68330(a2, this, 0) == 0) {
             return 73;
         }
         v1 = this->f0xb3_8;

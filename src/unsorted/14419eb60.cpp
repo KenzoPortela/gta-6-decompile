@@ -7,22 +7,25 @@
 #include "unsorted/144171a20.h"
 #include "unsorted/144198240.h"
 
-void class_1465b0f60::vf7()
+uint64_t class_1465b0f60::vf7()
 {
-    struct s_14419eb60_32 *v1, *v2;
+    uint64_t v1;
+    struct s_14419eb60_32 *v2, *v3;
     uint32_t local_1c;
 
-    ((struct class_1465b0510 *)((struct class_1465b0510 *)this))->vf7();
-    v1 = (struct s_14419eb60_32 *)this->f0x20_64;
-    if (v1 == NULL) {
-        return;
+    v1 = ((struct class_1465b0510 *)((struct class_1465b0510 *)this))->vf7();
+    v2 = (struct s_14419eb60_32 *)this->f0x20_64;
+    if (v2 == NULL) {
+        return v1;
     }
-    if ((uint8_t)VCALL(v1, 1)(v1, 0xdeb1ccc5)   != 0) {
-        v2 = (struct s_14419eb60_32 *)this->f0x20_64;
+    v1 = VCALL(v2, 1)(v2, 0xdeb1ccc5);
+    if ((uint8_t)v1 != 0) {
+        v3 = (struct s_14419eb60_32 *)this->f0x20_64;
         local_1c = 0;
-        if ((uint8_t)sub_144176250(((struct s_144176250_0 *)(v2)), &local_1c) != 0) {
-            return;
+        v1 = sub_144176250(v3, &local_1c);
+        if ((uint8_t)v1 != 0) {
+            return v1;
         }
     }
-    return;
+    return v1;
 }

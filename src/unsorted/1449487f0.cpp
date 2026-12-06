@@ -17,7 +17,7 @@ float class_1466a2170::vf2(void *a2)
     if (v2 >= 0.0f) {
         v3 = (void *)this->f0x10_64;
         if (v3 != NULL) {
-            v2 = as_f32((uint32_t)VCALL(v3, 1)(v3, v2, 0.0));
+            v2 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, v2, 0.0));
         }
         v4 = this->f0x8_f32;
         this->f0x8_f32 = f32_fma(v2, this->f0xc_f32 - v4, v4);

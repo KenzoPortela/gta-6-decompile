@@ -20,6 +20,7 @@ int32_t sub_140675780(struct s_140675780_0 *a1, void *a2)
     uint64_t rbx;
     uint32_t v1;
     uint16_t v2;
+    uint64_t v3;
 
     v1 = *(uint32_u *)a2;
     if (v1 == 0) {
@@ -89,8 +90,9 @@ int32_t sub_140675780(struct s_140675780_0 *a1, void *a2)
         v2 = *(uint32_u *)a2;
     }
     if ((v2 >> 11) & 1) {
-        if ((uint8_t)sub_1406db410(a1->f0x9c_32) != 0) {
-            rbx = (rbx & 0xffffffffffffff00) | 1;
+        v3 = sub_1406db410(a1->f0x9c_32);
+        rbx = (rbx & 0xffffffffffffff00) | 1;
+        if ((uint8_t)v3 != 0) {
             return rbx;
         }
     }

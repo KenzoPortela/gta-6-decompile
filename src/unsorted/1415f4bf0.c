@@ -16,19 +16,20 @@
 #include "unsorted/1453c8090.h"
 #include "unsorted/1455060a0.h"
 
-float sub_1415f4bf0(struct s_1415f4bf0_0 *a1, void *a2, void *a3, uint128_t a4, uint32_t a5)
+void sub_1415f4bf0(struct s_1415f4bf0_0 *a1, void *a2, void *a3, uint128_t a4, uint32_t a5)
 {
     uint128_t v1, v3, v6, v7, v8;
-    void *v2, *v4, *v5, *v9, *v26;
+    void *v2, *v4, *v5, *v9, *v28;
     struct s_1415f4bf0_32 *v10;
-    uint64_t v11, v12, v14, v17, v21, v22, v23, v25;
+    uint64_t v11, v12, v14, v17, v21, v22, v23, v24, v27;
     struct s_1415f4bf0_33 *v13, *v15;
     uint8_t v16;
     struct s_1415f4bf0_34 *v18;
-    float v19, v29;
+    float v19;
     struct s_1415f4bf0_35 *v20;
-    bool v24;
-    struct s_1415f4bf0_36 *v27, *v28;
+    bool v25;
+    uint32_t v26;
+    struct s_1415f4bf0_36 *v29, *v30;
     uint64_t local_30;
 
     v1 = *(uint128_t *)a2;
@@ -140,41 +141,40 @@ L_b4:
         for (;;) {
             if ((uint32_t)v21 == 0x1fffe) break;
             v22 = (uint64_t)(uint32_t)v21 << 2;
-            v23 = v20->f0x20_64;
-            v24 = v21 == v23;
-            v20->f0x20_64 = v24 ? (*(uint32_u *)(v20->f0x28_64 + v22) & 0x1ffff) | (v21 & 0xffffffff00000000) : v23;
-            if (v21 == v23) {
-                v20->f0x10_32 = v20->f0x10_32 + 1;
-                v25 = v20->f0x28_64 + v22;
-                *(uint32_u *)v25 = *(uint32_u *)v25 | v20->f0x30_32;
-                v26 = (void *)v20->f0x0_64;
-                if (v26 == NULL) break;
-                v27 = v26 + v20->f0x8_32 * (uint32_t)v21;
+            v23 = (*(uint32_u *)(v20->f0x28_64 + v22) & 0x1ffff) | (v21 & 0xffffffff00000000);
+            v24 = atomic_cas64((uint64_t)&v20->f0x20_64, v21, v23);
+            v25 = v21 == v24;
+            if (v21 == v24) {
+                v26 = atomic_add32((uint64_t)&v20->f0x10_32, 1);
+                v27 = v20->f0x28_64 + v22;
+                *(uint32_u *)v27 = *(uint32_u *)v27 | v20->f0x30_32;
+                v28 = (void *)v20->f0x0_64;
+                if (v28 == NULL) break;
+                v29 = v28 + v20->f0x8_32 * (uint32_t)v21;
                 if (v20->f0x18_64 != 0) {
-                    sub_14004c030(v20, v27);
+                    sub_14004c030(v20, v29);
                 }
-                sub_144e95ce0(v27);
-                a1->f0x50_64 = (uint64_t)v27;
+                sub_144e95ce0(v29);
+                a1->f0x50_64 = (uint64_t)v29;
                 goto L_b12;
             }
-            v21 = v24 ? v21 : v23;
+            v21 = v25 ? v21 : v24;
         }
         __trap("bp");
     }
-    v28 = (struct s_1415f4bf0_36 *)a1->f0x50_64;
-    *(uint128_u *)v28 = 0;
-    v28->f0x10_64 = 0;
-    v27 = (struct s_1415f4bf0_36 *)a1->f0x50_64;
+    v30 = (struct s_1415f4bf0_36 *)a1->f0x50_64;
+    *(uint128_u *)v30 = 0;
+    v30->f0x10_64 = 0;
+    v29 = (struct s_1415f4bf0_36 *)a1->f0x50_64;
 L_b12:
     a1->f0x11d_8 = 2;
-    v27->f0x8_32 = 0x3f800000;
-    v29 = v19 * 0.5f;
+    v29->f0x8_32 = 0x3f800000;
     *(uint32_u *)(a1->f0x50_64 + 12) = 0;
     *(uint32_u *)(a1->f0x50_64 + 16) = 0;
     *(uint32_u *)(a1->f0x50_64 + 20) = 0;
     *(float_u *)a1->f0x50_64 = v19;
-    *(float_u *)(a1->f0x50_64 + 4) = v29;
+    *(float_u *)(a1->f0x50_64 + 4) = v19 * 0.5f;
     a1->f0x122_16 = ((uint32_t)a1->f0x122_16 & 1) | 0xfffc;
     a1->f0x124_32 = 0xfffff;
-    return v29;
+    return;
 }

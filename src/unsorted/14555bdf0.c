@@ -19,5 +19,6 @@ int8_t sub_14555bdf0(void *a1)
             return sub_145229600(v3->f0x22_8);
         }
     }
-    return sub_145229600(*(uint8_t *)(a1 + 24 + 34));
+    v3 = a1 + 24;
+    return sub_145229600(v3->f0x22_8);
 }

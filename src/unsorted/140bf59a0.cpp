@@ -13,7 +13,7 @@
 #include "unsorted/145a09f90.h"
 #include "unsorted/145a4e1b0.h"
 
-void class_146627e80::vf13()
+int32_t class_146627e80::vf13()
 {
     struct s_1409519a0_0 *v1;
     int32_t v2, v5, v10;
@@ -22,12 +22,12 @@ void class_146627e80::vf13()
     int64_t v6, v11;
     struct s_145a4e1b0_0 *v8;
 
-    sub_1450268f0(((char *)((void *)this)) + 1524);
+    sub_1450268f0((void *)this + 1524);
     this->f0x600_32 = 0xffffffff;
     this->f0x608_64 = 0;
     this->f0x614_32 = 0;
     this->f0x62c_32 = 0;
-    v1 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 1516)));
+    v1 = (struct s_1409519a0_0 *)sub_144da31b0((void *)this + 1516);
     if (v1 != NULL) {
         sub_1409519a0(v1, 1, 0x7585d45d);
     }
@@ -51,11 +51,11 @@ void class_146627e80::vf13()
         v6 = (uint64_t)(uint32_t)v5 + 1;
         for (;;) {
             v7 = v6 << 3;
-            sub_145a09f90(((struct s_145a09f90_0 *)(*(uint64_u *)(this->f0x658_64 + v7 - 8))));
-            v8 = ((struct s_145a4e1b0_0 *)(*(ptr_u *)(this->f0x658_64 + v7 - 8)));
+            sub_145a09f90(*(uint64_u *)(this->f0x658_64 + v7 - 8));
+            v8 = *(ptr_u *)(this->f0x658_64 + v7 - 8);
             if (v8 != NULL) {
                 sub_145a4e1b0(v8);
-                sub_144d9c130(((uint64_t)(v8)));
+                sub_144d9c130(v8, 192);
             }
             if (v6 > 1) {
                 v6 = v6 - 1;
@@ -76,10 +76,10 @@ void class_146627e80::vf13()
         v11 = (uint64_t)(uint32_t)v10 + 1;
         for (;;) {
             v12 = v11 << 3;
-            sub_140765620(((struct s_140003c30_33 *)(*(uint64_u *)(this->f0x668_64 + v12 - 8))));
+            sub_140765620(*(uint64_u *)(this->f0x668_64 + v12 - 8));
             v13 = *(uint64_u *)(this->f0x668_64 + v12 - 8);
             if (v13 != 0) {
-                sub_144d9c130(v13);
+                sub_144d9c130(v13, 24);
             }
             if (v11 > 1) {
                 v11 = v11 - 1;
@@ -97,5 +97,5 @@ void class_146627e80::vf13()
     this->f0x660_32 = 0;
     this->f0x680_32 = 0x3f800000;
     this->f0x684_8 = 0;
-    ((struct class_146627d10 *)((struct class_146627d10 *)this))->vf13(__noarg, __noarg, __noarg); return;
+    return ((struct class_146627d10 *)((struct class_146627d10 *)this))->vf13(__noarg, __noarg, __noarg);
 }

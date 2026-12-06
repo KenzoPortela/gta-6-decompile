@@ -21,7 +21,7 @@ struct s_140219020_35 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140219020_35) == 520, "");
 
-void class_1465e3950__vf13(uint64_t a1, void *a2);
+uint64_t class_1465e3950__vf13(uint64_t a1, void *a2);
 
 #ifdef __cplusplus
 }

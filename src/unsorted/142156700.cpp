@@ -11,9 +11,9 @@ void class_1467481e0::vf11(uint32_t a2, struct s_140aa0d40_1 *a3)
     uint8_t local_19[1];
 
     if (a2 != 0) {
-        sub_140d3f3e0(a3, &local_1a, ((char *)((void *)this)) + 64);
+        sub_140d3f3e0(a3, &local_1a, (void *)this + 64);
         if (a2 != 1 && local_1a != 0) {
-            sub_140d3f3e0(((struct s_140aa0d40_1 *)(((char *)((void *)a3)) + 32)), local_19, ((char *)((void *)this)) + 72);
+            sub_140d3f3e0((void *)a3 + 32, local_19, (void *)this + 72);
         }
     }
     return;

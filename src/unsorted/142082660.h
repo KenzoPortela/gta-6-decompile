@@ -3,9 +3,9 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_142082660_38 s_14079a8e0_32
+#define s_142082660_32 s_1406b19e0_16
+#define s_142082660_38 s_1406b19e0_16
 #define s_142082660_2 s_140007b80_0
-#define s_142082660_32 s_140014c20_0
 #define s_142082660_33 s_140001440_32
 #define s_142082660_34 s_1400262f0_0
 #define s_142082660_35 s_1400019e0_34

@@ -73,7 +73,7 @@ void sub_145c18450(void)
         v3->f0x2040_8 = 0;
         if ((uint8_t)sub_1413afa60(v3, v4, 1, 1) == 0) {
             sub_1416f2b60(v3);
-            sub_144d9c130(v3);
+            sub_144d9c130(v3, 72);
         } else {
             v5 = *(uint32_u *)&g_14aabed74;
             *(uint32_u *)&g_14aabed74 = v5 + 1;

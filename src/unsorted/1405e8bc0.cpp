@@ -7,7 +7,7 @@
 #include "unsorted/141153790.h"
 #include "unsorted/141a0ea10.h"
 
-void class_1463ae1c0::vf18(void *a2, struct s_1400016d0_33 *a3)
+uint64_t class_1463ae1c0::vf18(void *a2, struct s_1400016d0_33 *a3)
 {
     uint64_t v1, v2;
     uint32_t v3;
@@ -33,6 +33,5 @@ void class_1463ae1c0::vf18(void *a2, struct s_1400016d0_33 *a3)
     *(uint8_t *)&local_78[61] = 0;
     *(uint8_t *)&local_78[53] = 1;
     sub_141a0ea10(((struct s_140004b40_0 *)(&g_14ab5ce68)), ((struct s_141a0ea80_0 *)(local_78)));
-    sub_141153750(((struct s_141153750_0 *)(local_78)));
-    return;
+    return sub_141153750(((struct s_141153750_0 *)(local_78)));
 }

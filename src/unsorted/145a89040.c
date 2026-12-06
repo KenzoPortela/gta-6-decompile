@@ -6,19 +6,20 @@
 
 void sub_145a89040(struct s_145a89040_0 *a1, uint32_t a2)
 {
-    uint32_t v1;
+    uint32_t v1, v3;
     uint64_t v2;
-    void *v3;
+    void *v4;
 
     v1 = a1->f0x2c_32;
     if (v1 != a1->f0x28_32) {
         v2 = v1;
     } else {
-        sub_14571fe80((void *)a1 + 40, (v1 > 1 ? v1 >> 1 : 1) + v1);
+        v3 = v1 >> 1;
+        sub_14571fe80((void *)a1 + 40, (v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = a1->f0x2c_32;
     }
-    v3 = (void *)a1->f0x30_64;
+    v4 = (void *)a1->f0x30_64;
     a1->f0x2c_32 = v2 + 1;
-    *(uint32_u *)(v3 + ((uint64_t)(uint32_t)v2 << 2)) = a2;
+    *(uint32_u *)(v4 + ((uint64_t)(uint32_t)v2 << 2)) = a2;
     return;
 }

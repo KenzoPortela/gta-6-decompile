@@ -11,9 +11,9 @@ int32_t class_146478e00::vf4(struct s_14004dc20_0 *a2)
 {
     struct s_142038f70_32 *v1;
     struct s_142038f70_33 *v2;
-    uint32_t v3, v4, v6;
-    uint64_t v5;
-    uint8_t v7;
+    uint32_t v3, v4, v7;
+    uint8_t v5;
+    uint64_t v6;
 
     v1 = (struct s_142038f70_32 *)sub_144e6ea00(a2, 0);
     if (v1 == NULL) {
@@ -24,18 +24,17 @@ int32_t class_146478e00::vf4(struct s_14004dc20_0 *a2)
         v3 = 0;
     } else {
         v4 = this->f0x10_32;
+        v5 = 1;
         if (v4 == 0) {
-            v5 = 1;
+            v6 = 1;
         } else {
-            v5 = (~v2->f0x10_32 & v4) == 0;
+            v6 = (~v2->f0x10_32 & v4) == 0;
         }
-        v6 = this->f0x14_32;
-        if (v6 != 0) {
-            v7 = (~v2->f0x10_32 & v6) != 0;
-        } else {
-            v7 = 1;
+        v7 = this->f0x14_32;
+        if (v7 != 0) {
+            v5 = (~v2->f0x10_32 & v7) != 0;
         }
-        v3 = (v5 & 0xffffffffffffff00) | ((uint8_t)v5 & v7);
+        v3 = (v6 & 0xffffffffffffff00) | ((uint8_t)v6 & v5);
     }
     return v3;
 }

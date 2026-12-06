@@ -40,8 +40,7 @@ int8_t class_14631ed10::vf2()
     this->f0x1e0_64 = 0;
     v5 = (struct s_140951630_32 *)this->f0x1d8_64;
     if (v5 != NULL) {
-        v6 = v5->f0x10_32;
-        v5->f0x10_32 = v6 - 1;
+        v6 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
         if (v6 == 1) {
             VCALL(v5, 0)(v5, 1);
         }

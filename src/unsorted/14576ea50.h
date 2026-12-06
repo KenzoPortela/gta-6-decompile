@@ -26,7 +26,7 @@ struct s_140040120_33;
 
 extern uint16_t g_14a9d7562;
 
-uint64_t sub_14576ea50(struct s_14576ea50_0 *a1);
+void sub_14576ea50(struct s_14576ea50_0 *a1);
 void sub_14576ebb0(uint8_t a1);
 void sub_14576ec50(struct s_14576ec50_0 *a1);
 void sub_14576ecb0(struct s_14576ecb0_0 *a1);

@@ -3,7 +3,11 @@
 #include "unsorted/145838190.h"
 #include "unsorted/140007d30.h"
 
-void class_146699e40::vf56(uint64_t a2, uint64_t a3, uint64_t a4)
+uint64_t class_146699e40::vf56(uint64_t x1, uint64_t x2, uint64_t x3)
 {
-    this->vt->vf57(this, a2, a3, a4); return;
+    uint64_t rdx;
+    uint64_t r8;
+    uint64_t r9;
+
+    return this->vt->vf57(this, rdx, r8, r9);
 }

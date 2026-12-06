@@ -190,7 +190,7 @@ void sub_145446590(struct s_145446590_0 *a1)
         if (v30 == 0) goto continue_b10;
         local_108 = *(uint128_t *)(v30 + 112);
         sub_144dc3790(&local_108, local_f8);
-        ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(local_f8,   &v31);
+        sub_144ea5f40(local_f8,   &v31);
         *(uint32_u *)(v29 + 4) = v31;
         v32 = *(uint32_u *)v29;
         if (v32 == -1) goto continue_b10;

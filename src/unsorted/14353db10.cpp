@@ -15,7 +15,7 @@ int8_t class_14641c220::vf8()
     struct s_14353db10_35 *v5;
 
     v1 = this->f0x28_64 + 156;
-    v2 = ((uint64_t)(((char *)(sub_144e371c0(*(uint32_u *)v1))) + 20));
+    v2 = sub_144e371c0(*(uint32_u *)v1) + 20;
     *(uint8_t *)v2 = *(uint8_t *)v2 | 4;
     v3 = *(uint32_u *)v1;
     if ((*(uint8_t *)(sub_144fa1860(v3) + 3648) & 4) != 0) {

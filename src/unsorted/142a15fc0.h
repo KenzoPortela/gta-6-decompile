@@ -119,7 +119,7 @@ struct s_140058f30_0;
 struct s_140058f30_0;
 
 void sub_142a15fc0(struct s_142a15fc0_0 *a1, void *a2, uint64_t a3);
-void sub_142a16340(struct s_142a16340_0 *a1);
+uint64_t sub_142a16340(struct s_142a16340_0 *a1);
 void sub_142a16830(void *a1, void *a2);
 void sub_142a16aa0(struct s_142a16aa0_0 *a1, void *a2);
 struct s_142a16dc0_0 *sub_142a16dc0(struct s_142a16dc0_0 *a1, struct s_142a16dc0_1 *a2, void *a3);
@@ -128,7 +128,7 @@ struct s_142a174c0_0 *sub_142a174c0(struct s_142a174c0_0 *a1, struct s_142a174c0
 struct s_142a17700_0 *sub_142a17700(struct s_142a17700_0 *a1, struct s_142a17700_1 *a2);
 struct s_142a177c0_0 *sub_142a177c0(struct s_142a177c0_0 *a1, struct s_142a177c0_1 *a2);
 void sub_142a17a30(void *a1, int64_t a2, uint64_t a3, struct s_142a17a30_3 *a4);
-int32_t sub_142a17cf0(struct s_142a17cf0_0 *a1, struct s_142a17cf0_1 *a2);
+void sub_142a17cf0(struct s_142a17cf0_0 *a1, struct s_142a17cf0_1 *a2);
 
 #ifdef __cplusplus
 }

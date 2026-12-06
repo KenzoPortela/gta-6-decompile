@@ -13,11 +13,11 @@ extern "C" {
 #define s_1458e9580_33 s_140001440_32
 #define s_1458e9680_33 s_140001440_32
 
-struct s_1458e95e0_32 {
+struct s_1458e95e0_16 {
     uint8_t _pad_0x0[2704];
     uint64_t f0xa90_64;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1458e95e0_32) == 2712, "");
+_Static_assert(sizeof(struct s_1458e95e0_16) == 2712, "");
 struct s_1458e9770_32 {
     uint8_t _pad_0x0[336];
     uint64_t f0x150_64;
@@ -35,12 +35,13 @@ _Static_assert(sizeof(struct s_1458e9770_32) == 2521, "");
 
 struct class_1463b4f30;
 struct s_141bffd90_0;
+struct s_1458e95e0_16;
 #define s_1458e9610_0 class_1463b5c60
 struct class_1463b5c60;
 #define s_1458e9770_0 class_1463b5c60
 struct class_1463b5c60;
 
-void sub_1458e95e0(struct s_141bffd90_0 *a1);
+struct s_1458e95e0_16 *sub_1458e95e0(struct s_141bffd90_0 *a1);
 void sub_1458e9610(struct s_1458e9610_0 *a1);
 void sub_1458e9770(struct s_1458e9770_0 *a1);
 

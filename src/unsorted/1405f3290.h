@@ -118,13 +118,13 @@ struct s_1400016d0_33;
 struct s_14077b0f0_0;
 struct s_1400016d0_33;
 
-int32_t sub_1405f3290(struct s_1405f3430_1 *a1, struct s_1405f3290_1 *a2, struct s_1405f3290_2 *a3, uint8_t a4);
+void sub_1405f3290(struct s_1405f3430_1 *a1, struct s_1405f3290_1 *a2, struct s_1405f3290_2 *a3, uint8_t a4);
 int8_t sub_1405f3370(uint8_t a1, struct s_1405f3430_1 *a2, void *a3);
 void *sub_1405f3390(struct s_1405f3390_0 *a1, uint32_t a2);
-int32_t sub_1405f33c0(struct s_1405f33c0_0 *a1);
-void sub_1405f33f0(struct s_1405f34a0_0 *a1, void *a2);
+void sub_1405f33c0(struct s_1405f33c0_0 *a1);
+uint64_t sub_1405f33f0(struct s_1405f34a0_0 *a1, void *a2);
 int8_t sub_1405f3430(void *a1, struct s_1405f3430_1 *a2);
-void sub_1405f34a0(struct s_1405f34a0_0 *a1, void *a2, struct s_1405f34a0_2 *a3);
+uint64_t sub_1405f34a0(struct s_1405f34a0_0 *a1, void *a2, struct s_1405f34a0_2 *a3);
 void sub_1405f3540(struct s_14077b0f0_0 *a1, struct s_14077b0f0_1 *a2, struct s_1405f39c0_1 *a3);
 uint64_t sub_1405f3590(struct s_1405f3590_0 *a1, struct s_1405f3590_1 *a2, struct s_1405f3590_2 *a3);
 void sub_1405f3720(struct s_1406ffcb0_0 *a1);

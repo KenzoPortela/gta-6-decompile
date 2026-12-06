@@ -37,9 +37,11 @@ int8_t vf1(uint32_t a2); struct class_14618dfa0 * deleting_dtor(uint32_t a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14618dfa0) == 64, "");
 
+struct class_14618dfa0;
+
 extern const uint8_t g_14618dfa0[];
 
-void sub_142222450(void);
+struct class_14618dfa0 *sub_142222450(void);
 
 #ifdef __cplusplus
 }

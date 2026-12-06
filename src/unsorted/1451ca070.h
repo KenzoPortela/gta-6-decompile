@@ -42,7 +42,7 @@ struct s_14001b020_1;
 
 extern const uint8_t g_146681b10[];
 
-float sub_1451ca070(struct s_1451ca070_0 *a1);
+void sub_1451ca070(struct s_1451ca070_0 *a1);
 void sub_1451cab60(void *a1, struct s_1451cab60_1 *a2, uint32_t a3, uint32_t a4);
 
 #ifdef __cplusplus

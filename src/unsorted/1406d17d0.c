@@ -7,33 +7,33 @@
 #include "unsorted/1406d1940.h"
 #include "unsorted/1406d1ae0.h"
 
-uint64_t sub_1406d17d0(struct s_1406d17d0_0 *a1, struct s_1406d1880_0 *a2)
+void sub_1406d17d0(struct s_1406d17d0_0 *a1, struct s_1406d1880_0 *a2)
 {
     uint64_t v1;
     struct s_1406d17d0_32 *v2;
     uint32_t v3;
 
     if (a1->f0x8_32 - 3 >= 3) {
-        return sub_1406d1850(a1->f0x80_64, a1->f0x194_16, a2);
+        sub_1406d1850(a1->f0x80_64, a1->f0x194_16, a2); return;
     }
     v1 = sub_1406d1940(a1);
     if (v1 == 0) {
-        return sub_1406d1ae0(a2);
+        sub_1406d1ae0(a2); return;
     }
     v2 = *(ptr_u *)&g_149df7ab0;
     v3 = (uint32_t)((v1 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
-    return sub_1406d18b0(a2, (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3);
+    sub_1406d18b0(a2, (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3); return;
 }
 
-uint64_t sub_1406d1850(struct s_1406d1850_0 *a1, uint16_t a2, struct s_1406d1880_0 *a3)
+void sub_1406d1850(struct s_1406d1850_0 *a1, uint16_t a2, struct s_1406d1880_0 *a3)
 {
     uint64_t v1;
 
     if (a1->f0x4c_32 <= a2) {
-        return sub_1406d1ae0(a3);
+        sub_1406d1ae0(a3); return;
     }
     v1 = a1->f0x50_64 + (uint64_t)a2 * 240;
-    return sub_1406d1880(a3, v1 + 200, *(uint32_u *)(v1 + 100));
+    sub_1406d1880(a3, v1 + 200, *(uint32_u *)(v1 + 100)); return;
 }
 
 struct s_1406d1880_0 *sub_1406d1880(struct s_1406d1880_0 *a1, struct s_1406d1880_1 *a2, float a3)
@@ -52,7 +52,7 @@ struct s_1406d18b0_0 *sub_1406d18b0(struct s_1406d18b0_0 *a1, uint32_t a2)
     struct s_1406d18b0_32 *v1;
     uint32_t v2, v3, v4;
     void *v5, *v6;
-    uint32_t v7;
+    int32_t v7;
     float v8;
 
     a1->f0x0_32 = 0;

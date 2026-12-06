@@ -18,8 +18,8 @@ struct class_14654fde0 *class_14654fde0::ctor()
     v3 = *(uint32_u *)&g_1498c1974;
     v4 = sub_1458d00a0(v3);
     v5 = *(uint32_u *)&g_1498c1970;
-    ((struct class_14654fd20 *)((struct class_14654fd20 *)this))->ctor(0, ((void *)(sub_1458d00a0(v5))), v5, v4, v3, v2, v1);
-    this->vt = ((struct class_14654fde0_vtbl *)((void *)&g_14654fde0));
+    ((struct class_14654fd20 *)((struct class_14654fd20 *)this))->ctor(0, sub_1458d00a0(v5), v5, v4, v3, v2, v1);
+    this->vt = (void *)&g_14654fde0;
     return this;
 }
 

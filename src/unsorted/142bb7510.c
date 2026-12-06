@@ -9,13 +9,15 @@
 
 void sub_142bb7510(void *a1, uint64_t a2, uint64_t a3)
 {
-    uint64_t v1;
+    void *v1;
+    uint64_t v2;
     uint64_t local_28;
 
+    v1 = a1 + 168;
     sub_14065fea0(&local_28, a3);
-    v1 = local_28;
+    v2 = local_28;
     sub_14065fe80(&local_28);
-    sub_144839c50(a1 + 168, a2, v1);
+    sub_144839c50(v1, a2, v2);
     return;
 }
 

@@ -3,12 +3,12 @@
 #include "unsorted/140291880.h"
 #include "unsorted/1452cbad0.h"
 
-void sub_140291880(struct s_140291880_0 *a1)
+int8_t sub_140291880(struct s_140291880_0 *a1)
 {
     uint32_t v1;
 
     v1 = a1->f0x9c_32;
-    sub_1402918a0(v1, a1->f0xe8_32); return;
+    return sub_1402918a0(v1, a1->f0xe8_32);
 }
 
 int8_t sub_1402918a0(uint32_t a1, uint32_t a2)

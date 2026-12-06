@@ -57,7 +57,7 @@ struct s_1401af5d0_0;
 struct s_1400016d0_33;
 
 void sub_142bed770(struct s_142bed770_0 *a1);
-void sub_142bed800(struct s_142bed800_0 *a1);
+uint64_t sub_142bed800(struct s_142bed800_0 *a1);
 void sub_142bed820(struct s_142bed820_0 *a1, uint32_t a2, uint64_t a3, struct s_1450caf90_0 *a4, uint64_t a5, uint8_t a6, uint8_t a7);
 void sub_142beda30(struct s_142beda30_0 *a1);
 int8_t sub_142bedb00(struct s_142bedf20_0 *a1, uint32_t a2, uint32_t a3);

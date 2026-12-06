@@ -103,7 +103,7 @@ struct s_14301fb10_0;
 
 int8_t sub_14301f320(uint32_t a1, void *a2, struct s_14301f320_2 *a3);
 void *sub_14301f3c0(struct s_14301f3c0_0 *a1, uint64_t a2);
-int32_t sub_14301f7d0(struct s_14301f7d0_0 *a1, struct s_14301f7d0_1 *a2);
+void sub_14301f7d0(struct s_14301f7d0_0 *a1, struct s_14301f7d0_1 *a2);
 void sub_14301fac0(void *a1, uint32_t a2);
 void sub_14301fb10(struct s_14301fb10_0 *a1);
 void sub_14301fdb0(struct s_14301f3c0_0 *a1, void *a2, uint64_t a3, uint64_t a4, uint64_t a5);

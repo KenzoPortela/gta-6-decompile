@@ -16,9 +16,9 @@ struct s_140003fc0_0;
 struct s_140063300_0;
 struct s_140003fc0_0;
 
-void class_1463d0f20__vf4(uint64_t a1, uint32_t a2);
-void sub_140be4580(void *a1, uint32_t a2);
-void sub_140be45b0(struct s_140be45b0_0 *a1, uint64_t a2);
+int32_t class_1463d0f20__vf4(uint64_t a1, uint32_t a2);
+uint64_t sub_140be4580(void *a1, uint32_t a2);
+uint64_t sub_140be45b0(struct s_140be45b0_0 *a1, uint64_t a2);
 int32_t sub_140be4700(struct s_140be4700_0 *a1, uint64_t a2);
 void sub_140be4910(struct s_140be4910_0 *a1, uint32_t a2);
 

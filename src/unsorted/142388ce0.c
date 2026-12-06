@@ -3,18 +3,18 @@
 #include "unsorted/142388ce0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142388ce0(void)
+struct class_1461cc3a0 *sub_142388ce0(void)
 {
     struct class_1461cc3a0 *v1;
 
-    v1 = (struct class_1461cc3a0 *)sub_144d9c160(48);
+    v1 = (struct class_1461cc3a0 *)sub_144d9c160(48, 8);
     if (v1 != NULL) {
         v1->f0x8_32 = 0;
         v1->vt = (void *)&g_1461cc3a0;
         v1->f0x10_64 = 0;
         v1->f0x20_64 = 0;
     }
-    return;
+    return v1;
 }
 
 void sub_142388d20(uint64_t a1, struct class_1461cc3a0 *a2)

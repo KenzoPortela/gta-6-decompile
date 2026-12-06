@@ -11,15 +11,14 @@
 #include "unsorted/1450517b0.h"
 #include "unsorted/1451a1110.h"
 
-float sub_14109cc80(void)
+void sub_14109cc80(void)
 {
-    uint32_t v1, v6;
+    uint32_t v1, v5;
     uint8_t v2;
-    float v3;
-    int32_t v4, v9;
-    struct s_14109cc80_32 *v5;
-    void *v7;
-    struct s_145051b60_1 *v8;
+    int32_t v3, v8;
+    struct s_14109cc80_32 *v4;
+    void *v6;
+    struct s_145051b60_1 *v7;
     uint32_t local_10;
     uint32_t local_c;
 
@@ -28,33 +27,32 @@ float sub_14109cc80(void)
     *(uint32_u *)&g_1488cd848 = v1;
     sub_144e3af40(&g_1488cd84c);
     v2 = *(uint8_t *)&g_14aaec155;
-    v3 = *(float_u *)&g_14ab48df4 * *(float_u *)&g_146b5324c;
-    *(float_u *)&g_148958dd0 = v3;
+    *(float_u *)&g_148958dd0 = *(float_u *)&g_14ab48df4 * *(float_u *)&g_146b5324c;
     if (v2 != 0) {
-        return v3;
+        return;
     }
     if ((uint8_t)sub_144d9d7a0((uint16_t)v1, v1 >> 16) != 0) {
-        return v3;
+        return;
     }
-    v4 = *(uint32_u *)&g_146b55c68;
-    if (v4 < 0) {
-        return v3;
+    v3 = *(uint32_u *)&g_146b55c68;
+    if (v3 < 0) {
+        return;
     }
-    v5 = *(ptr_u *)&g_149e576c8;
-    v6 = (uint32_t)v4 & 0xffffff;
-    if ((~*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & v5->f0x30_32) != 0) {
-        return v3;
+    v4 = *(ptr_u *)&g_149e576c8;
+    v5 = (uint32_t)v3 & 0xffffff;
+    if ((~*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & v4->f0x30_32) != 0) {
+        return;
     }
-    v7 = (void *)v5->f0x0_64;
-    if (v7 != NULL) {
-        v8 = *(ptr_u *)(v7 + v6 * v5->f0x8_32 + 200);
-        if (v8 != NULL) {
-            v9 = *(uint32_u *)&g_146b55c6c;
-            if (v9 >= 0) {
-                sub_145051b60(&local_10, v8, (uint32_t)v9);
+    v6 = (void *)v4->f0x0_64;
+    if (v6 != NULL) {
+        v7 = *(ptr_u *)(v6 + v5 * v4->f0x8_32 + 200);
+        if (v7 != NULL) {
+            v8 = *(uint32_u *)&g_146b55c6c;
+            if (v8 >= 0) {
+                sub_145051b60(&local_10, v7, (uint32_t)v8);
                 *(uint32_u *)&g_1488cd84c = local_10;
             }
         }
     }
-    return v3;
+    return;
 }

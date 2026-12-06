@@ -6,15 +6,18 @@
 void sub_145eb1800(struct class_1461de130 *a1)
 {
     int32_t v1;
-    uint64_t v2;
+    void *v2;
+    uint64_t v3, v4;
 
     v1 = a1->f0xec_32 - 1;
     if (v1 > -1) {
-        v2 = (uint64_t)(uint32_t)v1 * 9 + (uint64_t)(uint32_t)v1 * 18 + (uint32_t)v1;
+        v2 = (void *)a1 + 240;
+        v3 = (uint64_t)(uint32_t)v1 * 9 + (uint64_t)(uint32_t)v1 * 18 + (uint32_t)v1;
         for (;;) {
-            sub_140c07500((void *)a1 + 240 + v2);
-            if (v2 == 0) break;
-            v2 = v2 - 28;
+            sub_140c07500(v2 + v3);
+            v4 = v3 - 28;
+            if (v3 == 0) break;
+            v3 = v4;
         }
     }
     a1->f0xec_32 = 0;

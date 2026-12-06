@@ -19,7 +19,7 @@ int32_t sub_14036a3b0(struct s_14036a3b0_0 *a1, void *a2, void *a3)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v2 = (uint32_t)VCALL(v1, 12)(v1, a2, a3);
+        v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 12))(v1, a2, a3);
     }
     sub_1402c59f0(local_20);
     return v2;

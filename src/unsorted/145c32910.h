@@ -4,15 +4,14 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_145c32910_34 s_1400016d0_33
-#define s_145c32910_38 s_1400016d0_33
 #define s_145c32910_39 s_1400016d0_33
 #define s_145c32910_33 s_14134ea40_32
 #define s_145c32910_0 s_144bbe530_1
 #define s_145c32910_32 s_140001550_32
 #define s_145c32910_35 s_140082570_33
-#define s_145c32910_37 s_141097e90_35
+#define s_145c32910_37 s_140003a10_33
+#define s_145c32910_38 s_140003fc0_33
 #define s_145c32910_40 s_1400019e0_34
-#define s_144f3ea40_0 s_14019bd30_0
 
 struct s_145c32910_1 {
     union {
@@ -35,7 +34,8 @@ _Static_assert(sizeof(struct s_145c32910_1) == 120, "");
 #define s_145c32910_36 class_146660100
 
 struct class_146209ce0;
-struct s_14019bd30_0;
+#define s_144f3ea40_0 class_146628a10
+struct class_146628a10;
 struct s_144bbe530_1;
 struct s_145c32910_1;
 

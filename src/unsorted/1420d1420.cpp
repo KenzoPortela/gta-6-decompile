@@ -24,13 +24,13 @@ int32_t class_1465f7880::vf16(uint64_t a2, uint64_t a3)
         if (v3 == NULL) {
             v2 = 1;
         } else {
-            v4 = *(ptr_u *)(((char *)(v3)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
+            v4 = *(ptr_u *)(v3 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
             if (v4 == NULL) {
                 v2 = 1;
             } else {
-                v5 = ((char *)(v4)) + v1 * *(uint32_u *)&g_14ab73a88;
+                v5 = v4 + v1 * *(uint32_u *)&g_14ab73a88;
                 sub_144ead240(v5, this->f0x30_64);
-                v6 = (uint32_t)sub_144de14c0(((struct class_1465f7e20 *)(v5)), ((void *)(a2)), (a3 & 0xffffffffffffff00) | ((this->f0xf8_8 & 0x20) >> 5), (uint8_t)a3, ((uint32_t)this->f0xfe_8 >> 4) & 3);
+                v6 = (uint32_t)sub_144de14c0(v5, a2, (a3 & 0xffffffffffffff00) | ((this->f0xf8_8 & 0x20) >> 5), (uint8_t)a3, ((uint32_t)this->f0xfe_8 >> 4) & 3);
                 v2 = v6 > 1 ? (uint32_t)v6 : (uint32_t)(v6 != 0);
             }
         }

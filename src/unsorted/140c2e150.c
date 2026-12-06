@@ -21,12 +21,10 @@ void sub_140c2e150(struct s_140c2e150_0 *a1)
     a1->f0x58_64 = 0;
     v2 = (struct s_140c2e150_32 *)a1->f0x28_64;
     if (v2 != NULL) {
-        v3 = v2->f0x8_32;
-        v2->f0x8_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v2, 1)(v2);
-            v4 = v2->f0xc_32;
-            v2->f0xc_32 = v4 - 1;
+            v4 = atomic_add32((uint64_t)&v2->f0xc_32, 0xffffffff);
             if (v4 == 1) {
                 VCALL(v2, 2)(v2); return;
             }

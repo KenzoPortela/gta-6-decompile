@@ -73,7 +73,7 @@ struct s_140caaeb0_0;
 extern uint32_t g_149955034;
 extern uint64_t g_149955038;
 
-void sub_140caac80(struct s_140caac80_0 *a1, struct s_140caac80_1 *a2);
+uint64_t sub_140caac80(struct s_140caac80_0 *a1, struct s_140caac80_1 *a2);
 void sub_140caada0(uint32_t a1);
 void sub_140caadf0(struct s_140caadf0_0 *a1, uint64_t a2);
 void sub_140caaeb0(struct s_140caaeb0_0 *a1, uint64_t a2);

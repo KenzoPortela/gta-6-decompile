@@ -26,6 +26,6 @@ struct class_14667bd60 *sub_1456a6bb0(struct class_14667bd60 *a1, struct class_1
     v1 = a2->f0xd4_32;
     *(uint64_u *)local_18 = a2->f0x88_64;
     *(uint32_u *)&local_18[8] = v1;
-    ((struct class_14667bd60 *)(a1))->ctor(a2->f0xd0_32, ((struct s_140004ce0_1 *)(local_18)));
+    ((struct class_14667bd60 *)(a1))->ctor(a2->f0xd0_32, local_18);
     return a1;
 }

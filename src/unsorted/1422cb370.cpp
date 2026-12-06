@@ -10,22 +10,22 @@
 #include "unsorted/144fb0750.h"
 #include "unsorted/1457988c0.h"
 
-void sub_1422cb370(struct s_1422cb370_0 *a1, uint32_t a2)
+struct class_14630f060 *sub_1422cb370(struct s_1422cb370_0 *a1, uint32_t a2)
 {
-    void *v1;
+    struct class_14630f060 *v1;
 
-    v1 = ((char *)((void *)a1)) - 16;
-    sub_140c1b950(((char *)((void *)a1)) + 536);
-    class_1461ac380__dtor((struct class_1461ac380 *)((uint64_t)a1 + 424));
-    class_1461ac380__dtor((struct class_1461ac380 *)((uint64_t)a1 + 408));
-    class_1461ac380__dtor((struct class_1461ac380 *)((uint64_t)a1 + 392));
-    class_1461ac380__dtor((struct class_1461ac380 *)((uint64_t)a1 + 376));
-    class_1461ac380__dtor((struct class_1461ac380 *)((uint64_t)a1 + 360));
-    class_1461ac380__dtor((struct class_1461ac380 *)((uint64_t)a1 + 344));
-    sub_144fb0750(((void *)(a1->f0x150_64)));
-    ((struct class_14630f060 *)((struct class_14630f060 *)v1))->dtor();
+    v1 = (void *)a1 - 16;
+    sub_140c1b950((void *)a1 + 536);
+    ((struct class_1461ac380 *)((struct class_1461ac380 *)((uint64_t)a1 + 424)))->dtor();
+    ((struct class_1461ac380 *)((struct class_1461ac380 *)((uint64_t)a1 + 408)))->dtor();
+    ((struct class_1461ac380 *)((struct class_1461ac380 *)((uint64_t)a1 + 392)))->dtor();
+    ((struct class_1461ac380 *)((struct class_1461ac380 *)((uint64_t)a1 + 376)))->dtor();
+    ((struct class_1461ac380 *)((struct class_1461ac380 *)((uint64_t)a1 + 360)))->dtor();
+    ((struct class_1461ac380 *)((struct class_1461ac380 *)((uint64_t)a1 + 344)))->dtor();
+    sub_144fb0750(a1->f0x150_64);
+    ((struct class_14630f060 *)(v1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 96);
     }
-    return;
+    return v1;
 }

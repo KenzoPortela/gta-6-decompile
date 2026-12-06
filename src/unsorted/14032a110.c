@@ -64,7 +64,7 @@ int32_t sub_14032a1b0(struct s_14032a1b0_0 *a1, uint64_t a2, uint32_t a3, uint8_
 
     v1 = a1->f0x74_32;
     v2 = v1 < 1;
-    if (__builtin_expect(!!(v2), 1)) {
+    if (v2) {
         return 0xffffffff;
     }
     v3 = (void *)a1->f0x78_64;

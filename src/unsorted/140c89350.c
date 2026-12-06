@@ -11,7 +11,7 @@ uint64_t sub_140c89350(void)
     struct class_14669fa10 *v1;
 
     if (*(uint64_u *)&g_149fedd68 != 0) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_140c893d0)();
+        return sub_140c893d0();
     }
     v1 = (struct class_14669fa10 *)sub_1407f2880(160);
     if (v1 != NULL) {
@@ -27,7 +27,7 @@ uint64_t sub_140c89350(void)
     return (uint64_t)v1;
 }
 
-void sub_140c893d0(void)
+struct class_1463d2150 *sub_140c893d0(void)
 {
     struct class_1463d2150 *v1;
 
@@ -42,5 +42,5 @@ void sub_140c893d0(void)
         v1->f0x30_64 = 0;
         v1->vt = (void *)&g_1463d2150;
     }
-    return;
+    return v1;
 }

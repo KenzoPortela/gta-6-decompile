@@ -8,10 +8,9 @@ int64_t sub_1455d5810(uint8_t a1)
     float v1, v2, v3;
 
     v1 = f32_fma(*(float_u *)(g_14a15e260 + ((uint64_t)a1 << 2)), 0.0011111111f, -0.6666667f);
+    v2 = v1;
     if (v1 > 1.0f) {
         v2 = 1.0f;
-    } else {
-        v2 = v1;
     }
     if (0.0f > v1) {
         v3 = 0.0f;

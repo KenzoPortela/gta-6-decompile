@@ -28,7 +28,7 @@ int32_t sub_1450e1670(struct s_144db62b0_0 *a1, uint32_t a2, uint32_t a3)
         v2 = 0;
         do {
             v3 = (struct s_1450e1670_33 *)sub_144ed5ad0(a1, v2);
-            if (v3 != NULL && v3->f0x34_32 != a3) goto continue_1450e1717;
+            if (v3 != NULL && v3->f0x34_32 != a3) goto continue_b13;
             v4 = (struct s_1450e1670_34 *)sub_1450e1790(a1, v2);
             if (v4->f0x2c_32 != 0) {
                 v5 = (uint32_t)sub_1402176e0(v4, a2);
@@ -40,7 +40,7 @@ int32_t sub_1450e1670(struct s_144db62b0_0 *a1, uint32_t a2, uint32_t a3)
             if (v5 == v6) {
                 return v2;
             }
-        continue_1450e1717:
+        continue_b13:
             v7 = v2 + 1;
             v2 = v7;
         } while (v1 != v2);

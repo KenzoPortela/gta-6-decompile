@@ -6,9 +6,9 @@
 
 void sub_142d9d3d0(struct s_142d9d3d0_0 *a1, uint8_t a2)
 {
-    uint32_t v1, v5;
+    uint32_t v1, v6;
     void *v2;
-    uint64_t v3, v4;
+    uint64_t v3, v4, v5;
 
     if (a2 == 0) {
         if (a1->f0x34_32 == 0 && a1->f0x1c_32 != 0) {
@@ -21,15 +21,16 @@ void sub_142d9d3d0(struct s_142d9d3d0_0 *a1, uint8_t a2)
             return;
         }
         v2 = (void *)a1->f0x20_64;
-        v3 = 0;
+        v3 = (uint64_t)v1 << 3;
+        v4 = 0;
         do {
-            v4 = *(uint64_u *)(v2 + v3) + 252;
-            v5 = *(uint32_u *)v4;
-            if ((v5 >> 11) & 1) {
-                *(uint32_u *)v4 = v5 & 0xfffff5ff;
+            v5 = *(uint64_u *)(v2 + v4) + 252;
+            v6 = *(uint32_u *)v5;
+            if ((v6 >> 11) & 1) {
+                *(uint32_u *)v5 = v6 & 0xfffff5ff;
             }
-            v3 = v3 + 8;
-        } while ((uint64_t)v1 << 3 != v3);
+            v4 = v4 + 8;
+        } while (v3 != v4);
     }
     return;
 }

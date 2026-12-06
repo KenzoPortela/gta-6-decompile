@@ -31,11 +31,11 @@ struct s_1444ba5d0_35;
 struct s_1444ba5d0_35;
 
 void sub_145030740(struct s_145030740_0 *a1, uint32_t a2, uint32_t a3, uint64_t a4, uint64_t a5);
-int32_t sub_1450307f0(void *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint32_t a5);
+void sub_1450307f0(void *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint32_t a5);
 uint64_t sub_145030a20(void);
 void sub_145030a40(struct s_145030a40_0 *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint8_t a5, uint8_t a6);
-uint64_t sub_145030ac0(struct s_145030ac0_0 *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint8_t a5, uint8_t a6);
-uint64_t sub_145030b60(struct s_140178310_0 *a1, uint32_t a2, int32_t a3, int32_t a4, uint64_t a5, uint32_t a6, uint32_t a7);
+void sub_145030ac0(struct s_145030ac0_0 *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint8_t a5, uint8_t a6);
+void sub_145030b60(struct s_140178310_0 *a1, uint32_t a2, int32_t a3, int32_t a4, uint64_t a5, uint32_t a6, uint32_t a7);
 
 #ifdef __cplusplus
 }

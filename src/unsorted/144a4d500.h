@@ -27,8 +27,8 @@ struct s_144a4d500_0;
 struct s_144a4d500_1;
 struct s_140e18df0_33;
 
-void class_1466cad90__vf0_off256(struct s_144a4d500_0 *a1, struct s_144a4d500_1 *a2);
-uint64_t sub_144a4d5b0(uint8_t a1, struct s_144a4d5b0_1 *a2, void *a3);
+int32_t class_1466cad90__vf0_off256(struct s_144a4d500_0 *a1, struct s_144a4d500_1 *a2);
+void sub_144a4d5b0(uint8_t a1, struct s_144a4d5b0_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

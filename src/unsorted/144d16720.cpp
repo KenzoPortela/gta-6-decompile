@@ -8,18 +8,19 @@
 
 struct class_146730f60 *class_146730f60::deleting_dtor(uint64_t a2)
 {
-    void *v1, *v6;
+    void *v1;
     uint64_t v2, v3;
     struct s_144d16720_32 *v4;
     uint32_t v5;
+    struct class_14663bde0 *v6;
 
-    this->vt = ((struct class_146730f60_vtbl *)((void *)&g_146730f60));
+    this->vt = (void *)&g_146730f60;
     v1 = (void *)this->f0x18_64;
     v2 = this->f0x20_64;
     if (v2 != 0) {
         v3 = a2;
         do {
-            v4 = ((struct s_1402bd670_32 *)(*(ptr_u *)(((char *)(v1)) + (v2 << 3) - 8)));
+            v4 = *(ptr_u *)(v1 + (v2 << 3) - 8);
             if (v4 == NULL) goto continue_b4;
             v5 = v4->f0x18_32;
             v4->f0x18_32 = v5 - 1;
@@ -33,9 +34,9 @@ struct class_146730f60 *class_146730f60::deleting_dtor(uint64_t a2)
         v1 = (void *)this->f0x18_64;
     }
     v6 = *(ptr_u *)&g_14abcc310;
-    VCALL(v6, 12)(v6, v1);
+    v6->vt->vf12__purecall(v6, v1);
     if ((uint32_t)a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 56);
     }
     return this;
 }

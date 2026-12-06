@@ -153,7 +153,7 @@ void sub_14154cb20(struct s_14154cb20_0 *a1, uint64_t a2, struct s_14154cb20_2 *
 void sub_14154cb70(struct s_14154cb70_0 *a1, uint64_t a2);
 struct s_14154cc70_0 *sub_14154cc70(struct s_14154cc70_0 *a1);
 void sub_14154d1b0(struct s_14154d1b0_0 *a1, uint32_t a2);
-void sub_14154d1d0(struct s_14154d1d0_0 *a1);
+uint64_t sub_14154d1d0(struct s_14154d1d0_0 *a1);
 int32_t sub_14154d220(struct s_14154d220_0 *a1, struct s_14154d290_1 *a2);
 int8_t sub_14154d240(struct s_14154d240_0 *a1, struct s_14154d240_1 *a2);
 void sub_14154d290(struct s_14154d290_0 *a1, struct s_14154d290_1 *a2);

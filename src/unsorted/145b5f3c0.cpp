@@ -17,10 +17,10 @@ void sub_145b5f3c0(uint64_t a1, struct class_14671cc10 *a2)
 struct class_14671cc10 *class_14671cc10::ctor()
 {
     this->f0x8_32 = 0;
-    this->vt = ((struct class_14671cc10_vtbl *)((void *)&g_14671cc10));
+    this->vt = (void *)&g_14671cc10;
     this->f0x10_64 = 0;
     this->f0x18_32 = 0x3f800000;
-    *(uint128_u *)(((char *)((void *)this)) + 28) = 0;
+    *(uint128_u *)((void *)this + 28) = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

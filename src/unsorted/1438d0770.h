@@ -6,9 +6,9 @@ extern "C" {
 #define s_1438d0770_0 s_1402cde80_32
 
 
-struct class_14651ad40;
+struct s_1402cde80_32;
 
-void sub_1438d0770(struct class_14651ad40 *a1);
+void sub_1438d0770(struct s_1438d0770_0 *a1);
 
 #ifdef __cplusplus
 }

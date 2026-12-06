@@ -54,7 +54,7 @@ int32_t sub_140467f40(struct s_140467f40_0 *a1, struct s_140468070_0 *a2);
 int32_t sub_140468000(struct s_140468000_0 *a1, struct s_140468070_0 *a2);
 int8_t sub_140468070(struct s_140468070_0 *a1, struct s_140468070_1 *a2, uint32_t a3);
 int32_t sub_1404682c0(void *a1, uint32_t a2, uint32_t a3);
-uint128_t sub_140468320(struct s_140468320_0 *a1);
+void sub_140468320(struct s_140468320_0 *a1);
 int32_t sub_140468370(void *a1, uint32_t a2, uint32_t a3);
 
 #ifdef __cplusplus

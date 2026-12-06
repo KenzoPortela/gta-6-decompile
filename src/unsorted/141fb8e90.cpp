@@ -6,5 +6,5 @@
 
 void class_146306bb0::vf18()
 {
-    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 16)), ((uint64_t)(&g_147bbd190))); return;
+    sub_145098bb0((void *)this + 16, &g_147bbd190); return;
 }

@@ -21,7 +21,7 @@ void sub_145becf40(void)
         if (v2 != 0) {
             sub_144d9c130(v2);
         }
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 16);
     }
     v3 = sub_144f97130(16);
     if (v3 != 0) {

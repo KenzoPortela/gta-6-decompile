@@ -9,18 +9,20 @@
 #include "unsorted/14487ac70.h"
 #include "unsorted/145009300.h"
 
-void class_1466899e0::vf53(struct s_1400580f0_0 *a2)
+uint64_t class_1466899e0::vf53(struct s_1400580f0_0 *a2)
 {
+    uint64_t v1;
     uint64_t local_38;
     uint8_t local_30[32];
 
-    if ((uint8_t)sub_145009300(((struct s_14023cbc0_0 *)(a2))) != 0 && (int8_t)a2->f0x4a_8 <= -1) {
+    v1 = sub_145009300(a2);
+    if ((uint8_t)v1 != 0 && (int8_t)a2->f0x4a_8 <= -1) {
         *(ptr_u *)local_30 = &local_38;
         *(ptr_u *)&local_30[8] = (void *)sub_14487ac70;
         *(ptr_u *)&local_30[16] = (void *)sub_1401167b0;
         local_38 = (uint64_t)this;
         *(ptr_u *)&local_30[24] = (void *)sub_140004380;
-        sub_140242550(local_30);
+        v1 = sub_140242550(local_30);
     }
-    return;
+    return v1;
 }

@@ -3,16 +3,19 @@
 #include "unsorted/1458dcd20.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140355ca0.h"
-#include "unsorted/14086fec0.h"
+#include "unsorted/140be8e70.h"
 #include "unsorted/141187270.h"
 
-void class_146216120::vf109(struct s_1400016d0_33 *a2, struct s_141187ca0_2 *a3)
+int8_t class_146216120::vf109(struct s_1400016d0_33 *a2, struct s_141187ca0_2 *a3)
 {
-    sub_141187ca0(((struct class_146209880 *)(this)), a2, a3);
-    if ((uint8_t)sub_1458dcd60(this->f0x10_32, ((struct s_1458dcd60_1 *)(this->f0xb0_64))) != 0) {
+    uint64_t v1;
+
+    sub_141187ca0(this, a2, a3);
+    v1 = sub_1458dcd60(this->f0x10_32, this->f0xb0_64);
+    if ((uint8_t)v1 != 0) {
         a3->f0xbe_8 = 1;
     }
-    return;
+    return v1;
 }
 
 int8_t sub_1458dcd60(uint32_t a1, struct s_1458dcd60_1 *a2)

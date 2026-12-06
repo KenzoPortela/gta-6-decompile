@@ -38,7 +38,7 @@ void class_1465eaa20::sub_145e0df00(struct s_14013b5a0_40 *a2)
         *(uint32_u *)(this->f0x60_64 + 16) = local_24;
         sub_145077d90(&local_24, a2->f0xc_32, a2->f0x10_32);
         v2 = (struct class_1465e78c0 *)this->f0x60_64;
-        sub_141c7ec10(local_24, ((char *)((void *)v2)) + 20, ((char *)((void *)v2)) + 24);
+        sub_141c7ec10(local_24, (void *)v2 + 20, (void *)v2 + 24);
     }
     return;
 }

@@ -18,7 +18,7 @@ void sub_145b3ba70(struct s_145b3ba70_0 *a1, uint32_t a2, struct class_1466e56c0
     if (v1 != 0) {
         if (((v1 == 279) | ((uint8_t)sub_145b3baf0() ^ 1)) == 0) {
             ((struct class_1466e56c0 *)((struct class_1466e56c0 *)a1))->ctor_2(a2, 279, 0);
-            sub_145bd86d0(((struct s_140003fc0_0 *)(((char *)((void *)a1)) + 560)), a3);
+            sub_145bd86d0((void *)a1 + 560, a3);
             a1->f0x240_8 = 1;
             return;
         }

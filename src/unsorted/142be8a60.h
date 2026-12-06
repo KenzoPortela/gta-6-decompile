@@ -40,6 +40,7 @@ struct s_14170ed20_0;
 struct s_14170ed80_0;
 struct s_142bea430_0;
 struct s_142bea480_0;
+struct s_1458ae790_0;
 
 extern uint64_t g_1469cb238;
 extern uint64_t g_1469cb530;
@@ -53,7 +54,7 @@ void sub_142bea3e0(struct s_142bea3e0_0 *a1);
 void sub_142bea430(struct s_142bea430_0 *a1);
 void sub_142bea480(struct s_142bea480_0 *a1);
 struct class_14659e650 *sub_142bea510(void);
-void sub_142bea520(void);
+struct s_1458ae790_0 *sub_142bea520(void);
 void sub_142bea550(uint64_t a1, struct s_142bea430_0 *a2);
 struct class_14659e650 *sub_142bea560(void);
 struct class_14659e650 *sub_142bea570(void);

@@ -18,7 +18,7 @@ void class_1462f97e0::sub_1440af8b0(void *a2, uint8_t a3)
     } else {
         v1 = 0;
     }
-    v2 = ((char *)((void *)this)) + 288;
+    v2 = (void *)this + 288;
     v3 = *(uint128_t *)v2;
     v4 = (float)(int64_t)(uint64_t)*(uint32_u *)&g_14a943778 * 4.0f;
     if (as_f32((uint32_t)v1) > as_f32((uint32_t)v3)) {

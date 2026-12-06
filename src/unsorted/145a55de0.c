@@ -9,10 +9,9 @@
 #include "unsorted/143b790e0.h"
 #include "unsorted/144079490.h"
 
-void sub_145a55de0(struct s_144079490_0 *a1, void *a2)
+int32_t sub_145a55de0(struct s_144079490_0 *a1, void *a2)
 {
-    sub_141795170(a1, a2, &g_14678d1bb, sub_145a55e20(), &g_1492977d0);
-    return;
+    return sub_141795170(a1, a2, &g_14678d1bb, sub_145a55e20(), &g_1492977d0);
 }
 
 struct class_14659e650 *sub_145a55e20(void)

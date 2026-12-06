@@ -156,7 +156,7 @@
 #include "unsorted/145e123e0.h"
 #include "unsorted/145e12430.h"
 
-void sub_145e0e2c0(void)
+uint64_t sub_145e0e2c0(void)
 {
     uint64_t v1, v2;
 
@@ -564,5 +564,5 @@ void sub_145e0e2c0(void)
     *(ptr_u *)&g_149ab1448 = (void *)&g_149ab1430;
     *(ptr_u *)&g_149ab1438 = (void *)&g_149ab1420;
     *(ptr_u *)&g_149ab1458 = (void *)&g_149ab1440;
-    return;
+    return (uint64_t)&g_149ab1430;
 }

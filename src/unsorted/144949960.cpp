@@ -27,14 +27,14 @@ void *class_1466a2030::vf1(void *a2, uint64_t a3, int32_t a4)
                 return a2;
             }
             if (a4 == 854951812) {
-                v2 = *(uint128_t *)(((char *)((void *)this)) + 48);
+                v2 = *(uint128_t *)((void *)this + 48);
                 v3 = (uint64_t)local_68;
             } else {
                 if (a4 != 1202796717) {
                     *(uint128_t *)a2 = 0;
                     return a2;
                 }
-                v2 = *(uint128_t *)(((char *)((void *)this)) + 16);
+                v2 = *(uint128_t *)((void *)this + 16);
                 v3 = (uint64_t)local_88;
             }
         } else if (a4 > 1761240012) {
@@ -47,7 +47,7 @@ void *class_1466a2030::vf1(void *a2, uint64_t a3, int32_t a4)
                 sub_1448fe3a0(a2, v1);
                 return a2;
             }
-            v2 = *(uint128_t *)(((char *)((void *)this)) + 96);
+            v2 = *(uint128_t *)((void *)this + 96);
             v3 = (uint64_t)local_38;
         } else {
             if (a4 == 1337865412) {
@@ -59,7 +59,7 @@ void *class_1466a2030::vf1(void *a2, uint64_t a3, int32_t a4)
                 *(uint128_t *)a2 = 0;
                 return a2;
             }
-            v2 = *(uint128_t *)(((char *)((void *)this)) + 80);
+            v2 = *(uint128_t *)((void *)this + 80);
             v3 = (uint64_t)local_48;
         }
     } else if (a4 < -1112314074) {
@@ -69,7 +69,7 @@ void *class_1466a2030::vf1(void *a2, uint64_t a3, int32_t a4)
             return a2;
         }
         if (a4 == -1342477066) {
-            local_78 = *(uint128_t *)(((char *)((void *)this)) + 32);
+            local_78 = *(uint128_t *)((void *)this + 32);
             sub_1415d0f00(a2, &local_78);
             return a2;
         }
@@ -77,7 +77,7 @@ void *class_1466a2030::vf1(void *a2, uint64_t a3, int32_t a4)
             *(uint128_t *)a2 = 0;
             return a2;
         }
-        v2 = *(uint128_t *)(((char *)((void *)this)) + 64);
+        v2 = *(uint128_t *)((void *)this + 64);
         v3 = (uint64_t)local_58;
     } else if (a4 > -548738917) {
         if (a4 == -548738916) {
@@ -89,7 +89,7 @@ void *class_1466a2030::vf1(void *a2, uint64_t a3, int32_t a4)
             *(uint128_t *)a2 = 0;
             return a2;
         }
-        v2 = *(uint128_t *)(((char *)((void *)this)) + 128);
+        v2 = *(uint128_t *)((void *)this + 128);
         v3 = (uint64_t)local_18;
     } else {
         if (a4 != -1112314074) {
@@ -101,10 +101,10 @@ void *class_1466a2030::vf1(void *a2, uint64_t a3, int32_t a4)
             sub_1448fe3a0(a2, v1);
             return a2;
         }
-        v2 = *(uint128_t *)(((char *)((void *)this)) + 112);
+        v2 = *(uint128_t *)((void *)this + 112);
         v3 = (uint64_t)local_28;
     }
     *(uint128_t *)v3 = v2;
-    sub_144946a70(a2, ((void *)(v3)));
+    sub_144946a70(a2, v3);
     return a2;
 }

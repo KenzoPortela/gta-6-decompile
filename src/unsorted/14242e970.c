@@ -4,7 +4,7 @@
 #include "unsorted/14001ae10.h"
 #include "unsorted/1407c38a0.h"
 
-void sub_14242e970(struct s_14242e970_0 *a1)
+uint64_t sub_14242e970(struct s_14242e970_0 *a1)
 {
     uint8_t local_28[34];
 
@@ -14,6 +14,5 @@ void sub_14242e970(struct s_14242e970_0 *a1)
     *(uint32_u *)local_28 = 2;
     *(uint32_u *)&local_28[4] = a1->f0x8_32;
     *(uint32_u *)&local_28[12] = 0;
-    sub_1407c38a0(local_28, 0);
-    return;
+    return sub_1407c38a0(local_28, 0);
 }

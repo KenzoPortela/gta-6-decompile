@@ -8,7 +8,7 @@ int8_t sub_140638610(void)
     return 1;
 }
 
-int32_t sub_140638620(void)
+void sub_140638620(void)
 {
     *(uint32_u *)&g_148fe6ea0 = 0xffffffff;
     *(uint32_u *)&g_148fe6ec8 = 0xffffffff;
@@ -16,5 +16,5 @@ int32_t sub_140638620(void)
     *(uint32_u *)&g_148fe6f18 = 0xffffffff;
     *(uint32_u *)&g_148fe6f40 = 0xffffffff;
     *(uint32_u *)&g_148fe6f68 = 0xffffffff;
-    return 0xffffffff;
+    return;
 }

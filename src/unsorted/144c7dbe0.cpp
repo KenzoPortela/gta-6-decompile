@@ -39,7 +39,7 @@ void *class_14670f6c0::vf51(void *a2)
     v4 = (struct s_144d9f880_0 *)VCALL(v2, 1)(v2);
     v5 = *(ptr_u *)&g_146dd99b8;
     v6 = sub_144d9f880(v4, v5);
-    v7 = ((struct s_144c7dbe0_33 *)(*(ptr_u *)(this->f0x8_64 + 64)));
+    v7 = *(ptr_u *)(this->f0x8_64 + 64);
     if ((uint8_t)v6 != 0) {
         v8 = v7->f0xc_32;
         if (v8 == 0) {
@@ -54,24 +54,24 @@ void *class_14670f6c0::vf51(void *a2)
         return a2;
     }
     v11 = (struct s_144d9f880_0 *)VCALL(v7, 1)(v7, v5);
-    if ((uint8_t)sub_144d9f880(v11, ((void *)(*(uint64_u *)&g_146dd99d8))) != 0) {
-        v12 = ((struct s_144c7dbe0_33 *)(*(ptr_u *)(this->f0x8_64 + 64)));
-        sub_1453588a0(((struct class_1463cda20 *)(this->f0x48_64)), &local_28);
-        sub_140240750(((struct class_1463cd830 *)(local_28)), &local_30, v12->f0x10_32, 1, 0);
+    if ((uint8_t)sub_144d9f880(v11, *(uint64_u *)&g_146dd99d8) != 0) {
+        v12 = *(ptr_u *)(this->f0x8_64 + 64);
+        sub_1453588a0(this->f0x48_64, &local_28);
+        sub_140240750(local_28, &local_30, v12->f0x10_32, 1, 0);
         v13 = (struct s_144c7dbe0_34 *)local_30;
         if (v13 != NULL) {
-            if ((uint32_t)VCALL(v13, 6)(v13)   == 40) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v13, 6))(v13)   == 40) {
                 *(uint32_u *)a2 = 0;
-                sub_14488fa00(((struct s_141babfa0_32 *)(v13->f0x8_64)), a2);
+                sub_14488fa00(v13->f0x8_64, a2);
                 return a2;
             }
         }
     }
-    v14 = ((struct s_144c7dbe0_33 *)(*(ptr_u *)(this->f0x8_64 + 64)));
+    v14 = *(ptr_u *)(this->f0x8_64 + 64);
     v15 = (struct s_144d9f880_0 *)VCALL(v14, 1)(v14);
-    if ((uint8_t)sub_144d9f880(v15, ((void *)(*(uint64_u *)&g_146dd99f8))) != 0) {
-        v16 = ((struct s_1401167c0_32 *)(*(ptr_u *)&g_14ab5ce10));
-        v17 = ((struct s_144c7dbe0_33 *)(*(ptr_u *)(this->f0x8_64 + 64)));
+    if ((uint8_t)sub_144d9f880(v15, *(uint64_u *)&g_146dd99f8) != 0) {
+        v16 = *(ptr_u *)&g_14ab5ce10;
+        v17 = *(ptr_u *)(this->f0x8_64 + 64);
         *(uint32_u *)a2 = 0;
         sub_143150970(v16, v17->f0x8_32, a2, &local_30);
         return a2;

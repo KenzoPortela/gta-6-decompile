@@ -4,10 +4,12 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_1456c07b0_32 s_14455af10_0
-#define s_1456c00f0_32 s_140003ab0_36
-#define s_1456c0630_32 s_1456c00f0_32
+#define s_1456c00f0_16 s_140001140_32
+#define s_1456c0630_16 s_1456c00f0_16
+#define s_1456c00f0_32 s_140001140_32
 #define s_1456c07f0_0 s_1456c0540_0
 #define s_1456c05d0_0 s_140064f50_2
+#define s_1456c0630_32 s_140007210_32
 #define s_1456c07f0_33 s_140007210_32
 #define s_1456c07f0_36 s_140001830_35
 
@@ -154,7 +156,7 @@ void sub_1456c0630(struct s_1456c0630_0 *a1);
 void sub_1456c06f0(struct s_1456c06f0_0 *a1);
 void sub_1456c0740(struct s_1456c0740_0 *a1);
 void sub_1456c07b0(struct s_1456c07b0_0 *a1);
-int32_t sub_1456c07f0(struct s_1456c07f0_0 *a1);
+void sub_1456c07f0(struct s_1456c07f0_0 *a1);
 void sub_1456c09d0(struct s_1456c09d0_0 *a1, uint64_t a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint32_t a7, uint64_t a8);
 struct s_1456c0bd0_0 *sub_1456c0bd0(struct s_1456c0bd0_0 *a1, uint32_t a2, uint64_t a3, struct s_14503e5b0_0 *a4);
 void *sub_1456c0c50(void *a1, void *a2, uint64_t a3, uint32_t a4, uint64_t a5, uint32_t a6);

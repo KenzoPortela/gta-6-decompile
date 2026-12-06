@@ -5,11 +5,11 @@
 #include "unsorted/140073ec0.h"
 #include "unsorted/1455db8cc.h"
 
-float sub_1401a7930(uint32_t a1, void *a2, void *a3)
+void sub_1401a7930(uint32_t a1, void *a2, void *a3)
 {
     uint64_t v1, v3, v6;
-    uint32_t v2, v4, v7;
-    float v5;
+    uint32_t v2, v4;
+    float v5, v7;
 
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -32,30 +32,30 @@ float sub_1401a7930(uint32_t a1, void *a2, void *a3)
     if (a1 <= 48) {
         v6 = (uint64_t)a1 & 0x3f;
         if (lshr64(0x100001fc00000, v6) & 1) {
-            v7 = as_u32(f32_min_x86(*(float_u *)&g_1468bd190, 1.0f));
-            *(uint32_u *)a3 = v7;
-            return as_f32(v7);
+            v7 = f32_min_x86(*(float_u *)&g_1468bd190, 1.0f);
+            *(float_u *)a3 = v7;
+            return;
         }
         if (lshr64(0x80000040000, v6) & 1) goto L_1401a79e5;
     }
     if (a1 == 85) {
-        v7 = as_u32(f32_min_x86(*(float_u *)&g_1468bd190, 1.0f));
-        *(uint32_u *)a3 = v7;
-        return as_f32(v7);
+        v7 = f32_min_x86(*(float_u *)&g_1468bd190, 1.0f);
+        *(float_u *)a3 = v7;
+        return;
     }
     if (a1 != 86) {
-        v7 = *(uint32_u *)&g_1468bd190;
-        *(uint32_u *)a3 = v7;
-        return as_f32(v7);
+        v7 = *(float_u *)&g_1468bd190;
+        *(float_u *)a3 = v7;
+        return;
     }
 L_1401a79e5:
     *(float_u *)a2 = v5 * *(float_u *)&g_1468bd13c;
     if (a1 - 22 > 6 && a1 != 48 && a1 != 85) {
-        v7 = *(uint32_u *)&g_1468bd190;
-        *(uint32_u *)a3 = v7;
-        return as_f32(v7);
+        v7 = *(float_u *)&g_1468bd190;
+        *(float_u *)a3 = v7;
+        return;
     }
-    v7 = as_u32(f32_min_x86(*(float_u *)&g_1468bd190, 1.0f));
-    *(uint32_u *)a3 = v7;
-    return as_f32(v7);
+    v7 = f32_min_x86(*(float_u *)&g_1468bd190, 1.0f);
+    *(float_u *)a3 = v7;
+    return;
 }

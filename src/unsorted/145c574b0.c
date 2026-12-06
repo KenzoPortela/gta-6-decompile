@@ -20,7 +20,7 @@
 #include "unsorted/145d279b0.h"
 #include "unsorted/145d279c0.h"
 
-void sub_145c574b0(void)
+uint64_t sub_145c574b0(void)
 {
     uint64_t v1;
 
@@ -124,5 +124,5 @@ void sub_145c574b0(void)
     *(ptr_u *)&g_147f03908 = (void *)&g_147f038f0;
     *(ptr_u *)&g_147f03918 = (void *)&g_147f03900;
     *(ptr_u *)&g_14abce390 = (void *)&g_147f03910;
-    return;
+    return (uint64_t)&g_147f038f0;
 }

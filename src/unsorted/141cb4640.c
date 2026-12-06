@@ -62,7 +62,7 @@ int8_t sub_141cb4640(struct class_1463d8fe0 *a1)
             if (a1->f0x18_32 == 0) {
                 return 0;
             }
-            ((void (*)(FD_ANYARGS))sub_1419e4b80)(1,   &v19);
+            sub_1419e4b80(1,   &v19);
             v20 = (uint32_t)v19 + a1->f0x30c_32;
             a1->f0x30c_32 = v20;
             v4 = (struct s_141cb4640_32 *)a1->f0x2d0_64;

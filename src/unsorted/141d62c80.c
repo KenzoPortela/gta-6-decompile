@@ -6,16 +6,17 @@
 
 void sub_141d62c80(uint64_t a1, uint16_t a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a2 == 0) {
         return;
     }
-    v1 = 8;
+    v1 = (uint64_t)((uint32_t)a2 << 3) * 0xfffffffffffffffb;
+    v2 = 8;
     for (;;) {
-        sub_1436ccd30(a1 + v1);
-        if ((uint64_t)((uint32_t)a2 << 3) * 0xfffffffffffffffb + v1 != -32) {
-            v1 = v1 + 40;
+        sub_1436ccd30(a1 + v2);
+        if (v1 + v2 != -32) {
+            v2 = v2 + 40;
         } else {
             break;
         }

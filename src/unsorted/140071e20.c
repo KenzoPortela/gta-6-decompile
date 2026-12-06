@@ -21,10 +21,10 @@ int32_t sub_140071e40(struct s_140071e40_0 *a1, int32_t a2, uint32_t a3)
     uint64_t v3, v5;
     float v4;
 
-    if (__builtin_expect(!!(a3 == 32), 0)) {
+    if (a3 == 32) {
         v1 = a2;
     } else {
-        if (__builtin_expect(!!((int32_t)a3 < 33), 0)) {
+        if ((int32_t)a3 < 33) {
             return 0;
         }
         v2 = a3 >> 5;

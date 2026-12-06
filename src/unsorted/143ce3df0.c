@@ -13,7 +13,7 @@ int8_t sub_143ce3df0(struct s_143ce3df0_0 *a1)
     return sub_143ce3e90(*(uint64_u *)(a1->f0x0_64 + 16), a1->f0x8_64);
 }
 
-void sub_143ce3e00(struct s_143ce3e00_0 *a1)
+int8_t sub_143ce3e00(struct s_143ce3e00_0 *a1)
 {
     void *v1;
     uint64_t v2, v3, v4, v5, v6;
@@ -35,7 +35,7 @@ void sub_143ce3e00(struct s_143ce3e00_0 *a1)
     local_18 = *(uint128_u *)(v1 + 8);
     v6 = sub_143ce3df0(&local_18);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
-    return;
+    return v6;
 }
 
 int8_t sub_143ce3e90(uint64_t a1, uint64_t a2)
@@ -50,7 +50,7 @@ int8_t sub_143ce3e90(uint64_t a1, uint64_t a2)
     return v2;
 }
 
-void sub_143ce3ee0(struct s_143ce3ee0_0 *a1)
+int8_t sub_143ce3ee0(struct s_143ce3ee0_0 *a1)
 {
     struct s_143ce3ee0_32 *v1;
     uint64_t v2, v3, v4, v5, v6;
@@ -70,5 +70,5 @@ void sub_143ce3ee0(struct s_143ce3ee0_0 *a1)
     }
     v6 = sub_143ce3e90(*(uint64_u *)(v1->f0x8_64 + 16), v1->f0x10_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
-    return;
+    return v6;
 }

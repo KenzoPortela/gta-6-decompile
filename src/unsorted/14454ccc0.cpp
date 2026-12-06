@@ -14,7 +14,7 @@ uint64_t class_14662af30::vf24()
     struct s_144ec2da0_0 *v2;
     uint64_t v3;
 
-    v1 = *(uint32_u *)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
+    v1 = *(uint32_u *)(sub_140007d70(this->f0x40_64) + 156);
     v2 = (struct s_144ec2da0_0 *)sub_144ec2d10(v1);
     if (v2 != NULL) {
         if ((uint8_t)sub_143d1f3a0(v2) != 0) {
@@ -22,7 +22,7 @@ uint64_t class_14662af30::vf24()
             return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
         }
     }
-    if (sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 104))) != 0) {
+    if (sub_144da31b0((void *)this + 104) != 0) {
         v3 = 0;
         return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
     }
@@ -30,15 +30,15 @@ uint64_t class_14662af30::vf24()
         v3 = 0;
         return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
     }
-    if (sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 140))) != 0 || (f32_lessgreater(0.0f, this->f0x98_f32) && f32_lessgreater(this->f0xa0_f32, 0.0f))) {
+    if (sub_144da31b0((void *)this + 140) != 0 || (f32_lessgreater(0.0f, this->f0x98_f32) && f32_lessgreater(this->f0xa0_f32, 0.0f))) {
         v3 = 0;
         return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
     }
-    if (sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 176))) != 0 || (f32_lessgreater(0.0f, this->f0xbc_f32) && f32_lessgreater(this->f0xc4_f32, 0.0f))) {
+    if (sub_144da31b0((void *)this + 176) != 0 || (f32_lessgreater(0.0f, this->f0xbc_f32) && f32_lessgreater(this->f0xc4_f32, 0.0f))) {
         v3 = 0;
         return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
     }
-    if (sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 212))) != 0 || (f32_lessgreater(0.0f, this->f0xe0_f32) && f32_lessgreater(this->f0xe8_f32, 0.0f))) {
+    if (sub_144da31b0((void *)this + 212) != 0 || (f32_lessgreater(0.0f, this->f0xe0_f32) && f32_lessgreater(this->f0xe8_f32, 0.0f))) {
         v3 = 0;
         return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
     }

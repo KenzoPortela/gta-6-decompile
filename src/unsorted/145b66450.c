@@ -7,7 +7,7 @@
 #include "unsorted/141d825c0.h"
 #include "unsorted/1452cbad0.h"
 
-uint64_t sub_145b66450(struct class_146523ca0 *a1, struct s_145b66450_1 *a2, uint64_t a3, uint64_t a4)
+void sub_145b66450(struct class_146523ca0 *a1, struct s_145b66450_1 *a2, uint64_t a3, uint64_t a4)
 {
     uint32_t v1, v5, v6;
     uint64_t v2, v8, v10;
@@ -45,5 +45,6 @@ uint64_t sub_145b66450(struct class_146523ca0 *a1, struct s_145b66450_1 *a2, uin
     } else {
         v9 = 0;
     }
-    return sub_141d825c0(a2, v4, a3, a4, (v7 & 0x20) >> 5, v9);
+    sub_141d825c0(a2, v4, a3, a4, (v7 & 0x20) >> 5, v9);
+    return;
 }

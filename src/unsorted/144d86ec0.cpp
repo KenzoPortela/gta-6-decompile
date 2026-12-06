@@ -9,14 +9,14 @@
 
 struct class_146736300 *class_146736300::vf2(uint32_t a2)
 {
-    void *v1;
+    struct class_14663bde0 *v1;
 
-    this->vt = ((struct class_146736300_vtbl *)((void *)&g_146736300));
-    sub_145af4ac0(((char *)((void *)this)) + 152);
+    this->vt = (void *)&g_146736300;
+    sub_145af4ac0((void *)this + 152);
     ((struct class_14672a790 *)((struct class_14672a790 *)this))->ctor();
     if (a2 != 0) {
         v1 = *(ptr_u *)&g_14abcc310;
-        VCALL(v1, 12)(v1, this);
+        v1->vt->vf12__purecall(v1, this);
     }
     return this;
 }

@@ -40,7 +40,7 @@ extern uint64_t g_14a951690;
 
 void sub_141516800(struct s_141516800_0 *a1);
 void sub_1415168f0(struct s_1415168f0_0 *a1);
-void sub_141516920(struct s_140054d50_0 *a1, void *a2);
+int32_t sub_141516920(struct s_140054d50_0 *a1, void *a2);
 uint64_t sub_141516940(uint64_t a1);
 void *sub_1415169d0(void *a1);
 void sub_141516a70(struct s_141516a70_0 *a1, struct s_141516a70_1 *a2, void *a3);

@@ -17,15 +17,15 @@ void sub_140196c60(uint32_t a1)
 
 void class_146209258::sub_140196c80(uint32_t a2)
 {
+    struct class_146209258 *self = this;
     uint32_t v1, v2;
 
-    v1 = this->f0xa4_32;
+    v1 = self->f0xa4_32;
     if (v1 > a2) {
         for (;;) {
-            v2 = this->f0x1b0_32;
-            this->f0x1b0_32 = v2 + 1;
+            v2 = atomic_add32((uint64_t)&self->f0x1b0_32, 1);
             if (v2 >= v1) break;
-            sub_144e72e10(((struct s_140007c20_0 *)(*(uint64_u *)(this->f0xa8_64 + ((uint64_t)v2 << 3)))));
+            sub_144e72e10(((struct s_140007c20_0 *)(*(uint64_u *)(self->f0xa8_64 + ((uint64_t)v2 << 3)))));
         }
     }
     return;

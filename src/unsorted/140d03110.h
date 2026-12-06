@@ -226,12 +226,12 @@ void sub_140d032e0(void *a1, struct s_140d032e0_1 *a2);
 int8_t sub_140d03310(struct s_140d03720_0 *a1, struct s_140d03310_1 *a2, struct s_140d03310_2 *a3);
 int8_t sub_140d03400(struct s_140d03720_0 *a1, struct s_140d03720_1 *a2, struct s_140d03720_2 *a3);
 int8_t sub_140d03410(struct s_140d03720_0 *a1, struct s_140d03720_1 *a2, struct s_140d03720_2 *a3);
-uint128_t sub_140d03420(struct s_140d03420_0 *a1);
+void sub_140d03420(struct s_140d03420_0 *a1);
 void *sub_140d034b0(void *a1, struct s_140d034b0_1 *a2);
 int8_t sub_140d03720(struct s_140d03720_0 *a1, struct s_140d03720_1 *a2, struct s_140d03720_2 *a3, uint64_t a4);
 void sub_140d03cf0(struct s_140d03cf0_0 *a1, struct s_140d03cf0_1 *a2);
 int8_t sub_140d03e60(struct s_140d03e60_0 *a1, struct s_140d03e60_1 *a2);
-uint128_t sub_140d04290(struct s_140d04290_0 *a1, void *a2);
+void sub_140d04290(struct s_140d04290_0 *a1, void *a2);
 void sub_140d042c0(struct s_140d042c0_0 *a1, void *a2);
 
 #ifdef __cplusplus

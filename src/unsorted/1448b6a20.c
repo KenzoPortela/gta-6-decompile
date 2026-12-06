@@ -36,8 +36,7 @@ void sub_1448b6a20(struct s_1448b6a20_0 *a1, uint32_t a2)
         do {
             v9 = *(ptr_u *)(v3 + v8);
             if (v9 == NULL) goto continue_b12;
-            v10 = v9->f0x18_32;
-            v9->f0x18_32 = v10 - 1;
+            v10 = atomic_add32((uint64_t)&v9->f0x18_32, 0xffffffff);
             if (v10 == 1) {
                 VCALL(v9, 0)(v9, 1);
             }

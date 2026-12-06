@@ -4,86 +4,79 @@
 #include "unsorted/14002fb50.h"
 #include "unsorted/140079270.h"
 #include "unsorted/1402e9420.h"
-#include "unsorted/1406353b0.h"
 #include "unsorted/144d9f7c0.h"
 #include "unsorted/144e634f0.h"
 #include "unsorted/144eea5f0.h"
 #include "unsorted/144f47580.h"
 
-uint64_t sub_141029dd0(struct s_141029dd0_0 *a1, void *a2, uint32_t a3)
+void sub_141029dd0(struct s_141029dd0_0 *a1, void *a2, uint32_t a3)
 {
-    uint64_t v1;
-    struct s_141029dd0_32 *v2;
+    uint64_t v1, v2;
     uint32_t v3, v5, v8, v9;
-    uint8_t v4;
+    bool v4;
     void *v6, *v7;
 
     v1 = (a1->f0x8_64 & 0xfffffffffffffff0) + 156;
-    v2 = (struct s_141029dd0_32 *)sub_144f47580(*(uint32_u *)v1, 0, 0);
+    v2 = sub_144f47580(*(uint32_u *)v1, 0, 0);
     v3 = a1->f0x660_32;
+    v4 = v3 == 0;
     if (v3 == 9) {
         *(uint32_u *)a2 = 4;
-        return (uint64_t)v2;
+        return;
     }
-    v4 = (uint8_t)(uint64_t)v2 & (v3 == 0);
-    if (v4 != 0) {
-        v2 = (struct s_141029dd0_32 *)(((uint64_t)v2 & 0xffffffffffffff00) | v4);
+    if (((uint8_t)v2 & v4) != 0) {
         *(uint32_u *)a2 = 4;
-        return (uint64_t)v2;
+        return;
     }
     v5 = (uint8_t)a3;
-    v2 = (struct s_141029dd0_32 *)(uint64_t)(v5 >> 5);
-    v6 = (void *)a1 + ((uint64_t)v2 << 2);
+    v6 = (void *)a1 + ((uint64_t)(v5 >> 5) << 2);
     v7 = v6 + 1204;
     v8 = *(uint32_u *)v7;
     if (((*(uint32_u *)(v6 + 1200) | v8) >> (v5 & 0x1f)) & 1) {
         *(uint32_u *)a2 = 10;
         *(uint32_u *)v7 = ~((uint32_t)1 << ((uint8_t)a3 & 0x1f)) & v8;
-        return (uint64_t)v2;
+        return;
     }
-    v2 = (struct s_141029dd0_32 *)sub_141029ef0(a1, a3);
-    if ((uint8_t)(uint64_t)v2 != 0) {
+    if ((uint8_t)sub_141029ef0(a1, a3) != 0) {
         *(uint32_u *)a2 = 9;
-        return (uint64_t)v2;
+        return;
     }
     v9 = a1->f0x660_32;
     if (v9 > 7) {
-        return v9;
+        return;
     }
-    v2 = (void *)g_146759870 + *(int32_u *)(g_146759870 + ((uint64_t)v9 << 2));
     switch ((uint64_t)v9) {
     case 0:
-        v2 = (struct s_141029dd0_32 *)sub_144e63d10(*(uint32_u *)v1);
-        if (!(0.05f >= v2->f0x6cc_f32)) {
-            return (uint64_t)v2;
+        if (!(0.05f >= *(float_u *)(sub_144e63d10(*(uint32_u *)v1) + 1740))) {
+            return;
         }
         *(uint32_u *)a2 = 3;
-        return (uint64_t)v2;
+        return;
     case 1:
         *(uint32_u *)a2 = 0;
-        return (uint64_t)v2;
+        return;
     case 2:
         *(uint32_u *)a2 = 1;
-        return (uint64_t)v2;
+        return;
     case 3:
         break;
     case 4:
         *(uint32_u *)a2 = 5;
-        return (uint64_t)v2;
+        return;
     case 5:
         *(uint32_u *)a2 = 6;
-        return (uint64_t)v2;
+        return;
     case 6:
         *(uint32_u *)a2 = 7;
-        return (uint64_t)v2;
+        return;
     case 7:
         *(uint32_u *)a2 = 8;
-        return (uint64_t)v2;
+        return;
     default:
         __unreachable();
     }
     *(uint32_u *)a2 = 4;
-    return (uint64_t)v2;
+    return;
 }
 
 int8_t sub_141029ef0(struct s_141029ef0_0 *a1, uint32_t a2)

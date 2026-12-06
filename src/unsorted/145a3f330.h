@@ -43,7 +43,7 @@ int8_t sub_145a3f520(struct s_145a3f590_0 *a1, struct s_145a3f520_1 *a2);
 int8_t sub_145a3f590(struct s_145a3f590_0 *a1, struct class_146302060 *a2);
 void sub_145a3f620(void *a1);
 int8_t sub_145a3f630(struct s_145a3f630_0 *a1, struct class_146302060 *a2);
-int32_t sub_145a3f7a0(struct s_145a3f7a0_0 *a1, uint32_t a2);
+void sub_145a3f7a0(struct s_145a3f7a0_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

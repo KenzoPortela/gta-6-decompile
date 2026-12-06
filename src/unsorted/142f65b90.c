@@ -25,7 +25,7 @@ __regs_t sub_142f65b90(struct class_1463a0480 *a1, uint64_t a2)
         return __regs(  (uint64_t)rax,   xmm0);
     }
     v1 = *(ptr_u *)&g_14ab5d000;
-    rax = (void *)((void * (*)(FD_ANYARGS))sub_14513c8c0)(v1->f0x0_32, v1->f0x8_64, a2,   &xmm0);
+    rax = (void *)sub_14513c8c0(v1->f0x0_32, v1->f0x8_64, a2,   &xmm0);
     if (rax == NULL) {
         return __regs(  (uint64_t)rax,   xmm0);
     }

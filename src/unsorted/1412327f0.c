@@ -61,11 +61,11 @@ int32_t sub_1412327f0(struct s_1412327f0_0 *a1, struct s_1412329f0_1 *a2, struct
 int32_t sub_141232930(void *a1, struct s_141232930_1 *a2)
 {
     struct s_141232930_32 *v1;
-    struct s_141232930_33 *v2, *v6;
+    struct s_141232930_33 *v2, *v7;
     int64_t v3;
     uint64_t v4;
     uint8_t v5;
-    uint32_t v7;
+    uint32_t v6, v8;
     uint8_t local_1c[4];
 
     v1 = (struct s_141232930_32 *)a2->f0x60_64;
@@ -97,14 +97,15 @@ int32_t sub_141232930(void *a1, struct s_141232930_1 *a2)
         sub_144d9d8a0(v1->f0x52_16, local_1c);
         v5 = *(uint32_u *)local_1c;
     }
-    v6 = (struct s_141232930_33 *)a2->f0x58_64;
-    if (v6 == NULL || v6->f0x30_8 == 0) {
-        v7 = 0;
+    v6 = (uint32_t)1 << (v5 & 0x1f);
+    v7 = (struct s_141232930_33 *)a2->f0x58_64;
+    if (v7 == NULL || v7->f0x30_8 == 0) {
+        v8 = 0;
     } else {
-        sub_144d9d8a0(v6->f0x52_16, local_1c);
-        v7 = *(uint32_u *)local_1c;
+        sub_144d9d8a0(v7->f0x52_16, local_1c);
+        v8 = *(uint32_u *)local_1c;
     }
-    return ((uint32_t)1 << (v5 & 0x1f)) | ((uint32_t)1 << (v7 & 0x1f));
+    return v6 | ((uint32_t)1 << (v8 & 0x1f));
 }
 
 void sub_1412329f0(struct s_1412329f0_0 *a1, struct s_1412329f0_1 *a2, uint32_t a3, uint32_t a4)

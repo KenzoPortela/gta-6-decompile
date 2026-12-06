@@ -5,10 +5,11 @@
 #include "unsorted/141bffd90.h"
 #include "unsorted/1440cbe30.h"
 
-void sub_1440cbe50(struct s_1440cbe50_0 *a1, uint32_t a2, uint8_t a3)
+uint64_t sub_1440cbe50(struct s_1440cbe50_0 *a1, uint32_t a2, uint8_t a3)
 {
     struct s_1440cbe50_32 *v1;
     uint32_t v2;
+    uint64_t v3;
 
     v1 = (struct s_1440cbe50_32 *)sub_141bffd90(a1);
     if (v1 != NULL) {
@@ -17,11 +18,14 @@ void sub_1440cbe50(struct s_1440cbe50_0 *a1, uint32_t a2, uint8_t a3)
         }
     }
     v2 = a1->f0x180_32;
-    if ((uint8_t)((v2 >> 13) & 1) != a3) {
+    if ((uint8_t)((v2 >> 13) & 1) == a3) {
+        v3 = v2;
+    } else {
         a1->f0x180_32 = (v2 & 0xffffdfff) | ((uint32_t)a3 << 13);
-        if ((a1->f0x198_64 | a1->f0x188_64) != 0) {
-            ((fn_t)a1->f0x1a0_64)((void *)a1 + 392, 13); return;
+        v3 = a1->f0x198_64 | a1->f0x188_64;
+        if (v3 != 0) {
+            return ((fn_t)a1->f0x1a0_64)((void *)a1 + 392, 13);
         }
     }
-    return;
+    return v3;
 }

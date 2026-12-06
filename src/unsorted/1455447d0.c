@@ -8,22 +8,21 @@
 void *sub_1455447d0(void *a1, struct s_1455447d0_1 *a2)
 {
     struct s_1455447d0_1 *v1;
-    uint32_t v2;
+    uint32_t v2, v3;
 
     v1 = *(ptr_u *)a1;
     if (v1 == a2) {
         return a1;
     }
     if (a2 != NULL) {
-        a2->f0x30_32 = a2->f0x30_32 + 1;
+        v2 = atomic_add32((uint64_t)&a2->f0x30_32, 1);
         v1 = *(ptr_u *)a1;
     }
     if (v1 != NULL) {
-        v2 = v1->f0x30_32;
-        v1->f0x30_32 = v2 - 1;
-        if (v2 == 1) {
+        v3 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
+        if (v3 == 1) {
             sub_144e3f350(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 64);
         }
     }
     *(ptr_u *)a1 = a2;

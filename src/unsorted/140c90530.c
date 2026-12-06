@@ -6,14 +6,11 @@
 #include "unsorted/140510ca0.h"
 #include "unsorted/144e7c540.h"
 
-int8_t sub_140c90530(struct s_140c90530_0 *a1)
+void sub_140c90530(struct s_140c90530_0 *a1)
 {
-    uint8_t v1;
-
     sub_140c90550(a1);
-    v1 = a1->f0x678_8;
-    a1->f0x678_8 = 1;
-    return v1;
+    (void)(atomic_xchg8((uint64_t)&a1->f0x678_8, 1));
+    return;
 }
 
 void sub_140c90550(void *a1)

@@ -7,9 +7,9 @@
 #include "unsorted/144e3ee00.h"
 #include "unsorted/1451e17c0.h"
 
-void sub_140af53e0(uint64_t a1, uint64_t a2, uint64_t a3, uint32_t a4)
+void sub_140af53e0(uint64_t a1, uint8_t a2, uint8_t a3, uint32_t a4)
 {
-    sub_140af53f0(__noarg, __noarg, __noarg, a4); return;
+    sub_140af53f0(__noarg, a2, a3, a4); return;
 }
 
 void sub_140af53f0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)

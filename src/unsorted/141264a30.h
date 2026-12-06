@@ -53,7 +53,7 @@ struct s_141264a30_0;
 struct s_141264a30_0;
 
 int8_t sub_141264a30(struct s_141264a30_0 *a1);
-uint64_t sub_141264ab0(struct s_141264ab0_0 *a1);
+void sub_141264ab0(struct s_141264ab0_0 *a1);
 
 #ifdef __cplusplus
 }

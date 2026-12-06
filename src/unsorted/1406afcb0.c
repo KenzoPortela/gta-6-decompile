@@ -8,7 +8,7 @@
 #include "unsorted/140445690.h"
 #include "unsorted/144e23700.h"
 
-uint64_t sub_1406afcb0(struct s_1406afcb0_0 *a1, struct s_1406afcb0_1 *a2)
+void sub_1406afcb0(struct s_1406afcb0_0 *a1, struct s_1406afcb0_1 *a2)
 {
     uint64_t v1, v2, v3;
     uint8_t local_28[16];
@@ -32,7 +32,7 @@ uint64_t sub_1406afcb0(struct s_1406afcb0_0 *a1, struct s_1406afcb0_1 *a2)
     a1->f0x4_32 = (uint32_t)(v1 >> 32);
     a1->f0x8_32 = v2;
     a1->f0xc_32 = (uint32_t)(v2 >> 32);
-    return v1 >> 32;
+    return;
 }
 
 uint64_t sub_1406afd10(uint32_t a1)

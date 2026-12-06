@@ -6,8 +6,8 @@ extern "C" {
 #define s_141c74c40_32 s_141ba8980_0
 #define s_141c74c40_0 s_141c746a0_0
 #define s_141c74a30_2 s_140014c50_0
-#define s_141c74c40_35 s_1400044d0_32
-#define s_141c74c40_36 s_1400044d0_32
+#define s_141c74c40_35 s_1400044d0_16
+#define s_141c74c40_36 s_1400044d0_16
 #define s_141c74c40_38 s_1400189b0_35
 
 struct s_141c746a0_0 {

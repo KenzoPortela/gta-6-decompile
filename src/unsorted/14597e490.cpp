@@ -30,11 +30,11 @@ void class_146704d40::vf40(uint64_t a2, uint32_t a3)
     if (*(uint32_u *)(this->f0x8_64 + 76) > 2) {
         return;
     }
-    v1 = (struct s_14597e490_33 *)sub_145228e00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
+    v1 = (struct s_14597e490_33 *)sub_145228e00((void *)this + 80);
     if (v1 == NULL) {
         return;
     }
-    v2 = (void *)sub_145228e00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 152)));
+    v2 = (void *)sub_145228e00((void *)this + 152);
     v3 = (struct s_14597e490_32 *)this->f0x8_64;
     if (v3->f0x40_32 != 0 && (v2 == NULL || v2 == v1)) {
         return;
@@ -49,12 +49,12 @@ void class_146704d40::vf40(uint64_t a2, uint32_t a3)
     } else {
         v7 = sub_14597e640(0);
         if (v3->f0x4c_32 == 1) {
-            v8 = (struct s_14597e490_35 *)sub_144eda750(((struct s_140004b40_0 *)(v4->f0x1b0_64)), (uint8_t)v7);
+            v8 = (struct s_14597e490_35 *)sub_144eda750(v4->f0x1b0_64, (uint8_t)v7);
             if (v8 == NULL) {
                 v9 = 0x1ffff;
             } else {
                 v10 = v8->f0x30_8;
-                v11 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v10 << 3))));
+                v11 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v10 << 3));
                 v12 = (uint32_t)(((uint64_t)v8 - v11->f0x0_64) / v11->f0x8_32) & 0x1ffff;
                 v9 = (((uint32_t)v10 & 0x1f) << 17) | v12 | ((*(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2)) << 5) & 0xffc00000);
             }
@@ -70,12 +70,12 @@ void class_146704d40::vf40(uint64_t a2, uint32_t a3)
     }
     v13 = sub_14597e640(1);
     if (v3->f0x4c_32 == 1) {
-        v14 = (struct s_14597e490_37 *)sub_144eda750(((struct s_140004b40_0 *)(v4->f0x1b0_64)), (uint8_t)v13);
+        v14 = (struct s_14597e490_37 *)sub_144eda750(v4->f0x1b0_64, (uint8_t)v13);
         if (v14 == NULL) {
             v15 = 0x1ffff;
         } else {
             v16 = v14->f0x30_8;
-            v17 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v16 << 3))));
+            v17 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v16 << 3));
             v18 = (uint32_t)(((uint64_t)v14 - v17->f0x0_64) / v17->f0x8_32) & 0x1ffff;
             v15 = (((uint32_t)v16 & 0x1f) << 17) | v18 | ((*(uint32_u *)(v17->f0x28_64 + ((uint64_t)v18 << 2)) << 5) & 0xffc00000);
         }

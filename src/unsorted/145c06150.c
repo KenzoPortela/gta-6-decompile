@@ -13,11 +13,11 @@ __regs_t sub_145c06150(struct s_145c06150_0 *a1, void *a2, struct s_1414a67c0_0 
     uint64_t v1;
     uint128_t v2;
 
-    v1 = ((int32_t (*)(FD_ANYARGS))sub_1410dcc90)(a1,   &v2);
+    v1 = sub_1410dcc90(a1,   &v2);
     if ((uint8_t)v1 == 0) {
         return __regs(  v1,   v2);
     }
-    v1 = ((int8_t (*)(FD_ANYARGS))sub_145c061c0)(a1,   &v2);
+    v1 = sub_145c061c0(a1,   &v2);
     if ((uint8_t)v1 == 0) {
         if ((uint8_t)sub_145c061f0(a1->f0x10_64, *(uint32_u *)a2, a3) == 0) {
             return __tailcall(sub_1423d7a10(a1, a2, a3));

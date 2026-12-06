@@ -7,9 +7,10 @@
 #include "unsorted/14133ea10.h"
 #include "unsorted/1451e8d80.h"
 
-void sub_14496da20(struct class_146696f80 *a1, uint32_t a2, uint32_t a3, void *a4, uint64_t a5)
+int8_t sub_14496da20(struct class_146696f80 *a1, uint32_t a2, uint32_t a3, void *a4, uint64_t a5)
 {
     void *v1;
+    uint8_t v2;
     uint8_t local_60[24];
     uint8_t local_48[17];
 
@@ -17,11 +18,12 @@ void sub_14496da20(struct class_146696f80 *a1, uint32_t a2, uint32_t a3, void *a
     sub_1451e9330(a2 == -1 ? 0 : (uint64_t)a1, a2, local_60, a3);
     sub_141342c90(local_60, local_48);
     *(uint128_t *)a4 = *(uint128_t *)local_48;
-    *(uint32_u *)v1 = *(uint8_t *)&local_48[16];
-    return;
+    v2 = *(uint8_t *)&local_48[16];
+    *(uint32_u *)v1 = v2;
+    return v2;
 }
 
-void sub_14496da80(void *a1)
+int8_t sub_14496da80(void *a1)
 {
     struct s_14496da80_32 *v1;
     uint64_t v2, v4, v5;
@@ -41,6 +43,5 @@ void sub_14496da80(void *a1)
             v3 = (struct s_14496da80_33 *)local_8;
         }
     }
-    sub_14496da20(v3->f0x10_64, v1->f0x8_32, v1->f0x10_32, v1->f0x18_64, v1->f0x20_64);
-    return;
+    return sub_14496da20(v3->f0x10_64, v1->f0x8_32, v1->f0x10_32, v1->f0x18_64, v1->f0x20_64);
 }

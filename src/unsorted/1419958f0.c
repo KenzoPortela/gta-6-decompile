@@ -265,13 +265,15 @@ int32_t sub_141995d10(struct s_141995d10_0 *a1, uint32_t a2, void *a3, uint8_t a
             v12 = *(ptr_u *)&g_14abb6918;
             v13 = v11 & 0x1ffff;
             v14 = *(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2));
-            if ((~v14 & v12->f0x30_32) == 0 && (v14 & 0x7fe0000) == (v11 & 0xfffe0000)) {
-                v15 = (void *)v12->f0x0_64;
-                if (v15 != NULL) {
-                    if ((uint8_t)sub_144fe0120(v15 + v13 * v12->f0x8_32, v10, 0, 0, 1, 1) != 0) {
-                        return 0;
+            if ((~v14 & v12->f0x30_32) == 0) {
+                if ((v14 & 0x7fe0000) == (v11 & 0xfffe0000)) {
+                    v15 = (void *)v12->f0x0_64;
+                    if (v15 != NULL) {
+                        if ((uint8_t)sub_144fe0120(v15 + v13 * v12->f0x8_32, v10, 0, 0, 1, 1) != 0) {
+                            return 0;
+                        }
+                        rdi = 0;
                     }
-                    rdi = 0;
                 }
             }
         }

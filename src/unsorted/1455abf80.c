@@ -6,56 +6,58 @@
 
 void sub_1455abf80(struct class_1461d96f0 *a1)
 {
-    uint32_t v1, v2;
-    float v3, v4, v5, v6, v7, v8, v9;
+    uint32_t v1, v3;
+    bool v2;
+    float v4, v5, v6, v7, v8, v9, v10;
 
     v1 = a1->f0x390_32;
+    v2 = v1 < 4;
     if (v1 == 4) {
         return;
     }
-    if (v1 >= 4) {
-        v2 = 4;
-        a1->f0x390_32 = v2;
+    if (!v2) {
+        v3 = 4;
+        a1->f0x390_32 = v3;
         return;
     }
     switch ((uint64_t)v1) {
     case 0:
-        v3 = f32_min_x86(f32_fma(a1->f0x3b0_f32, *(float_u *)&g_14abbef4c, a1->f0x3b8_f32), 1.0f);
-        a1->f0x3b8_f32 = v3;
-        v4 = 1.0f;
-        v2 = 4;
+        v4 = f32_min_x86(f32_fma(a1->f0x3b0_f32, *(float_u *)&g_14abbef4c, a1->f0x3b8_f32), 1.0f);
+        a1->f0x3b8_f32 = v4;
+        v5 = 1.0f;
+        v3 = 4;
         break;
     case 1:
-        v5 = f32_max_x86(f32_fma(-a1->f0x3b0_f32, *(float_u *)&g_14abbef4c, a1->f0x3b8_f32), 0.0f);
-        a1->f0x3b8_f32 = v5;
-        if (0.0f >= v5) {
-            v2 = 4;
-            a1->f0x390_32 = v2;
+        v6 = f32_max_x86(f32_fma(-a1->f0x3b0_f32, *(float_u *)&g_14abbef4c, a1->f0x3b8_f32), 0.0f);
+        a1->f0x3b8_f32 = v6;
+        if (0.0f >= v6) {
+            v3 = 4;
+            a1->f0x390_32 = v3;
             return;
         }
         return;
     case 2:
-        v6 = a1->f0x3b4_f32;
-        v2 = 0;
-        v7 = v6 - *(float_u *)&g_14abbef4c;
-        a1->f0x3b4_f32 = v7;
-        v3 = 0.0f;
-        v4 = v7;
+        v7 = a1->f0x3b4_f32;
+        v3 = 0;
+        v8 = v7 - *(float_u *)&g_14abbef4c;
+        a1->f0x3b4_f32 = v8;
+        v4 = 0.0f;
+        v5 = v8;
         break;
     case 3:
-        v8 = a1->f0x3b4_f32;
-        v2 = 1;
-        v9 = v8 - *(float_u *)&g_14abbef4c;
-        a1->f0x3b4_f32 = v9;
-        v3 = 0.0f;
-        v4 = v9;
+        v9 = a1->f0x3b4_f32;
+        v3 = 1;
+        v10 = v9 - *(float_u *)&g_14abbef4c;
+        a1->f0x3b4_f32 = v10;
+        v4 = 0.0f;
+        v5 = v10;
         break;
     default:
         __unreachable();
     }
-    if (!(v3 >= v4)) {
+    if (!(v4 >= v5)) {
         return;
     }
-    a1->f0x390_32 = v2;
+    a1->f0x390_32 = v3;
     return;
 }

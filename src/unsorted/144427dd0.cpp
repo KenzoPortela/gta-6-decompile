@@ -23,7 +23,7 @@ int8_t class_1466036b0::vf4(struct s_144427dd0_1 *a2)
             return v1->f0x141_8;
         }
     }
-    v3 = (struct s_1426a2960_0 *)sub_144e6ea20(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
+    v3 = (struct s_1426a2960_0 *)sub_144e6ea20(a2, this->f0x10_32);
     if (v3 == NULL) {
         return 0;
     }

@@ -66,7 +66,7 @@ int32_t sub_140c3d6f0(struct s_140c3d6f0_0 *a1, uint32_t a2, void *a3, void *a4,
         v13 = (void *)a5;
         v14 = as_f32((uint32_t)sub_144ec2d90(*(uint32_u *)local_60, v10));
         *(uint8_t *)a3 = !f32_lessgreater(v14, 1.0f) & !f32_unordered(v14, 1.0f);
-        v15 = as_f32((uint32_t)VCALL(v9, 2)(v9, 0));
+        v15 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v9, 2))(v9, 0));
         *(uint8_t *)a4 = !f32_lessgreater(v15, 1.0f) & !f32_unordered(v15, 1.0f);
         *(uint8_t *)v13 = v9->f0x8_8;
         return v12;

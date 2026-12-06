@@ -45,7 +45,7 @@ int8_t sub_140c64e70(struct s_140c64e70_0 *a1, struct s_140c64e70_1 *a2)
         v16 = *(uint128_t *)((void *)a1 + 112);
         local_88 = *(uint128_t *)((void *)a1 + 96);
         local_d8 = v16;
-        ((void (*)(FD_ANYARGS))sub_140c65070)(local_78, &local_88, &local_d8,   &v17);
+        sub_140c65070(local_78, &local_88, &local_d8,   &v17);
         v18 = v_fsub32x4(v8, *(uint128_u *)&local_78[48]);
         v19 = *(uint128_t *)local_78;
         v20 = *(uint128_t *)&local_78[32];

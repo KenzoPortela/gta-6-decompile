@@ -24,10 +24,10 @@ void sub_1412cb120(uint32_t a1, void *a2, uint16_t a3)
     uint64_t local_1e8;
 
     ((struct class_14620dfe0 *)((struct class_14620dfe0 *)&local_1e8))->ctor(a1, a2, a3);
-    v1 = ((struct class_1462b0840 *)(*(ptr_u *)&g_149df7890));
+    v1 = *(ptr_u *)&g_149df7890;
     if (v1 == NULL) {
         sub_145bd9160();
-        v1 = ((struct class_1462b0840 *)(*(ptr_u *)&g_149df7890));
+        v1 = *(ptr_u *)&g_149df7890;
     }
     v1->vt->vf1(v1, &local_1e8, 0);
     local_1e8 = (uint64_t)&g_146622e80;

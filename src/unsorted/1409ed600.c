@@ -14,8 +14,7 @@ void sub_1409ed600(struct s_1409ed600_0 *a1, void *a2)
     uint8_t v7;
     struct s_1409ed600_33 *v8;
 
-    v1 = *(uint32_u *)a2;
-    *(uint32_u *)a2 = v1 + 1;
+    v1 = atomic_add32((uint64_t)a2, 1);
     if (v1 >= a1->f0x3bc_32) {
         return;
     }
@@ -33,8 +32,7 @@ void sub_1409ed600(struct s_1409ed600_0 *a1, void *a2)
             v6 = (((uint32_t)v7 & 0x1f) << 17) | v9 | ((*(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2)) << 5) & 0xffc00000);
         }
         *(uint32_u *)(v5 + v3) = v6;
-        v10 = *(uint32_u *)a2;
-        *(uint32_u *)a2 = v10 + 1;
+        v10 = atomic_add32((uint64_t)a2, 1);
         v2 = v10;
     } while (v2 < a1->f0x3bc_32);
     return;

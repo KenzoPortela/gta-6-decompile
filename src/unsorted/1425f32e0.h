@@ -17,10 +17,10 @@ extern "C" {
 #define s_1425f32e0_39 s_140003a10_33
 #define s_1425f32e0_41 s_140003a10_33
 #define s_1425f32e0_42 s_1401218b0_32
-#define s_140a9e810_1 s_1400bf940_32
+#define s_140a9e810_1 s_1400bf940_16
 
 
-struct s_1400bf940_32;
+struct s_1400bf940_16;
 struct s_1420c16c0_36;
 struct s_14005a470_37;
 

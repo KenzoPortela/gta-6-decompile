@@ -44,7 +44,7 @@ int32_t sub_145304d00(struct s_145304d00_0 *a1)
                 v5 = sub_145304d00(v2);
             }
         } else {
-            v5 = class_1464801c0__vf40((struct class_1464801c0 *)v2);
+            v5 = class_1464801c0__vf40((struct class_1464801c0 *)v2, 128);
         }
         v3 = (v3 & 0xffffffffffffff00) | ((uint8_t)v1 | (uint8_t)v5);
     }

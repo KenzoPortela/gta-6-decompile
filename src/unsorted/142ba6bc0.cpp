@@ -5,7 +5,7 @@
 #include "unsorted/14010a790.h"
 #include "unsorted/144dd0bd0.h"
 
-void class_14633c140::vf15(void *a2)
+void *class_14633c140::vf15(void *a2)
 {
     struct s_142ba6bc0_32 *v1;
     struct s_142ba6bc0_33 *v2;
@@ -17,10 +17,10 @@ void class_14633c140::vf15(void *a2)
         if (v2 != NULL) {
             v3 = v2->f0x60_64;
             *(uint64_u *)a2 = v3;
-            return;
+            return a2;
         }
     }
     v3 = 0;
     *(uint64_u *)a2 = v3;
-    return;
+    return a2;
 }

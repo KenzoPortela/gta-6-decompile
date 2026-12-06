@@ -53,7 +53,7 @@ void sub_141fe5680(void *a1, struct s_141fe5680_1 *a2, struct s_141fe5680_2 *a3)
         }
     }
     v4 = (void *)VCALL(a2, 7)(a2);
-    if ((uint8_t)VCALL(v4, 4)(v4, a3->f0x48_64)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 4))(v4, a3->f0x48_64)   == 0) {
         *(uint8_t *)a1 = *(uint8_t *)a1 | 4;
     }
     return;

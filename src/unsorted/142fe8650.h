@@ -52,7 +52,7 @@ int8_t sub_142fe8650(struct s_142fe8650_0 *a1);
 void sub_142fe87e0(struct s_142fe8830_0 *a1, void *a2);
 void sub_142fe8830(struct s_142fe8830_0 *a1, void *a2, void *a3, uint64_t a4);
 void sub_142fe8990(void *a1, void *a2, struct s_142fde700_1 *a3);
-int8_t sub_142fe8a00(struct s_142fe8a00_0 *a1, struct s_142fe8a00_1 *a2, uint64_t a3, uint128_t a4);
+int8_t sub_142fe8a00(struct s_142fe8a00_0 *a1, struct s_142fe8a00_1 *a2, uint8_t a3, uint128_t a4);
 int8_t sub_142fe8ac0(struct s_142fe8ac0_0 *a1, void *a2);
 
 #ifdef __cplusplus

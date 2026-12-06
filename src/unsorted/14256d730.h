@@ -3,10 +3,10 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_14256d730_1 s_14256d6e0_32
+#define s_14256d730_1 s_14256d6e0_16
 
 
-struct s_14256d6e0_32;
+struct s_14256d6e0_16;
 
 void sub_14256d730(uint64_t a1, struct s_14256d730_1 *a2);
 

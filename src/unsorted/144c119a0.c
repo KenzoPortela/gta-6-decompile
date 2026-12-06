@@ -8,7 +8,7 @@ void sub_144c119a0(void *a1)
 {
     struct class_1466fdce0 *v1;
 
-    v1 = (struct class_1466fdce0 *)sub_144d9c160(8);
+    v1 = (struct class_1466fdce0 *)sub_144d9c160(8, 8);
     if (v1 != NULL) {
         v1->vt = (void *)&g_1466fdce0;
     }

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/142429e90.h"
 
-void sub_142429e90(void)
+uint64_t sub_142429e90(void)
 {
-    return;
+    return 0xdd9382de;
 }

@@ -31,7 +31,7 @@ _Static_assert(sizeof(struct s_1422b76a0_33) == 112, "");
 struct class_1461a2c90;
 struct s_1422b7670_0;
 
-void sub_1422b7670(struct s_1422b7670_0 *a1, void *a2);
+uint64_t sub_1422b7670(struct s_1422b7670_0 *a1, void *a2);
 uint64_t sub_1422b76a0(struct s_141561e30_0 *a1, uint64_t a2, void *a3, uint64_t a4);
 void sub_1422b7990(void *a1, void *a2, int64_t a3);
 void sub_1422b8210(void *a1, int64_t a2, uint64_t a3, void *a4);

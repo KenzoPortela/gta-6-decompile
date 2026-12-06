@@ -32,8 +32,8 @@ struct s_140196350_32 *class_146681970::vf17(struct s_140196350_32 *a2)
     *(uint64_u *)local_60 = 0;
     *(uint64_u *)&local_60[8] = 0xffffffff00000000;
     *(uint32_u *)&local_60[16] = 0;
-    sub_1453c08a0(((struct s_14132ad80_0 *)(local_60)), this->f0x1f4_64);
-    v1 = ((struct s_1407e85d0_32 *)(*(ptr_u *)local_60));
+    sub_1453c08a0(local_60, this->f0x1f4_64);
+    v1 = *(ptr_u *)local_60;
     v2 = (uint32_t)sub_1451fcdb0(v1);
     if (v2 != 0 && v1 != NULL) {
         v3 = 0;
@@ -45,7 +45,7 @@ struct s_140196350_32 *class_146681970::vf17(struct s_140196350_32 *a2)
                 v3 = v5 + 1;
             } else {
                 if (v6 == 0xb162ee85) {
-                    sub_145213f90(((struct s_140196350_32 *)(local_68)), v1, *(uint32_u *)&local_60[12], v5);
+                    sub_145213f90(local_68, v1, *(uint32_u *)&local_60[12], v5);
                     goto L_b11;
                 }
                 v4 = v5 - 1;
@@ -66,7 +66,7 @@ L_b11:
                 v8 = v10 + 1;
             } else {
                 if (v11 == 0xb1b58791) {
-                    sub_145213f90(((struct s_140196350_32 *)(&local_70)), v1, *(uint32_u *)&local_60[12], v10);
+                    sub_145213f90(&local_70, v1, *(uint32_u *)&local_60[12], v10);
                     goto L_b21;
                 }
                 v9 = v10 - 1;
@@ -77,12 +77,12 @@ L_b11:
 L_b21:
     if (this->f0x1ec_32 >= 3) {
         v12 = *(uint32_u *)&g_14ab4344c;
-        sub_145213ee0(((struct s_140196350_32 *)(&local_70)), ((struct s_140196350_32 *)(local_68)));
+        sub_145213ee0(&local_70, local_68);
         if (*(uint32_u *)local_68 - 1 <= 0xfffffffc) {
             *(uint64_u *)local_68 = v12 | 0xffffffff00000000;
-            sub_145213ee0(((struct s_140196350_32 *)(local_68)), ((struct s_140196350_32 *)(&local_40)));
+            sub_145213ee0(local_68, &local_40);
             v13 = local_40;
-            sub_145213ee0(((struct s_140196350_32 *)(&local_70)), ((struct s_140196350_32 *)(&local_48)));
+            sub_145213ee0(&local_70, &local_48);
             if (v13 != local_48) {
                 a2->f0x0_64 = local_70;
             }

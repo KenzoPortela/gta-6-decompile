@@ -9,7 +9,8 @@
 
 void sub_144f50610(void *a1, void *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint8_t a6)
 {
-    uint64_t v1, v2, v3, v4;
+    uint64_t v1, v2, v3, v5;
+    void *v4;
 
     v1 = a5;
     if (a6 != 0) {
@@ -31,10 +32,11 @@ void sub_144f50610(void *a1, void *a2, uint64_t a3, uint64_t a4, uint64_t a5, ui
     if ((uint64_t)a2 >= a3) {
         return;
     }
+    v4 = a1 + 6464;
     do {
-        v4 = *(uint64_u *)a2 & 0xfffffffffffffff8;
-        if (((v4 >= v1) | (v4 < a4)) == 0) {
-            sub_144f506c0(a1 + 6464, v4);
+        v5 = *(uint64_u *)a2 & 0xfffffffffffffff8;
+        if (((v5 >= v1) | (v5 < a4)) == 0) {
+            sub_144f506c0(v4, v5);
         }
         a2 = a2 + 8;
     } while ((uint64_t)a2 < a3);

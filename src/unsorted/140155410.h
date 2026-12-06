@@ -70,7 +70,7 @@ _Static_assert(sizeof(struct class_146529170_vtbl) == 40, "");
     };
 struct class_146529170 { union { struct class_146529170_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146529170 
 #ifdef __cplusplus
-struct class_146529170 * ctor(); struct class_146529170 * vf0(uint32_t a2); void vf4();
+struct class_146529170 * ctor(); struct class_146529170 * vf0(uint32_t a2); uint64_t vf4();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146529170) == 653, "");
@@ -83,7 +83,7 @@ struct class_146529170;
 
 extern uint64_t g_1499ab018;
 
-void sub_140155410(struct s_140155410_0 *a1, uint32_t a2, struct s_140155570_0 *a3);
+uint64_t sub_140155410(struct s_140155410_0 *a1, uint32_t a2, struct s_140155570_0 *a3);
 void sub_140155570(struct s_140155570_0 *a1);
 
 #ifdef __cplusplus

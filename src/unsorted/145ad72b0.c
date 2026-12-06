@@ -29,10 +29,11 @@
 
 int32_t sub_145ad72b0(struct s_145ad72b0_0 *a1, uint32_t a2, uint32_t a3, void *a4)
 {
-    uint64_t v1, v2, v5, v8, v9, v10, v11, v12;
+    uint64_t v1, v2, v5, v8, v9, v11, v12, v13;
     struct s_145ad72b0_32 *v3;
     uint32_t v4, v6;
     struct s_145ad72b0_33 *v7;
+    void *v10;
     uint64_t local_60;
     uint8_t local_58[48];
 
@@ -77,16 +78,17 @@ int32_t sub_145ad72b0(struct s_145ad72b0_0 *a1, uint32_t a2, uint32_t a3, void *
     }
     v8 = *(uint64_u *)a4;
     v9 = *(uint64_u *)&g_14abce178;
+    v10 = (void *)v7 + 8;
     local_60 = v8;
     if (v9 <= v8 && v9 + 0x1fffff >= v8) {
-        v10 = *(uint64_u *)&g_14abce1e8;
-        v11 = (uint64_t)&local_60 - v10;
-        if (((v11 > 0xffffff) | ((uint64_t)&local_60 < v10)) == 0) {
-            *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v11 >> 9)) = 1;
+        v11 = *(uint64_u *)&g_14abce1e8;
+        v12 = (uint64_t)&local_60 - v11;
+        if (((v12 > 0xffffff) | ((uint64_t)&local_60 < v11)) == 0) {
+            *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v12 >> 9)) = 1;
         }
     }
-    v12 = sub_145ad7410((void *)v7 + 8, local_58, &local_60);
-    return v12;
+    v13 = sub_145ad7410(v10, local_58, &local_60);
+    return v13;
 }
 
 int32_t sub_145ad7410(struct s_145ad7410_0 *a1, struct s_145ad7410_1 *a2, void *a3)

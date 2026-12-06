@@ -28,7 +28,7 @@ int32_t class_14627aff0::vf86(struct s_1400016d0_33 *a2)
     }
     v3 = 0;
     for (;;) {
-        if ((uint32_t)*(uint16_u *)(((char *)((void *)v1)) + (v3 << 2) + 290) << 16 == 0x1920000) break;
+        if ((uint32_t)*(uint16_u *)((void *)v1 + (v3 << 2) + 290) << 16 == 0x1920000) break;
         v3 = v3 + 1;
         if ((uint64_t)v2 == v3) {
             return ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf86(a2);

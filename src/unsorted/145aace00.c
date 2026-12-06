@@ -4,7 +4,7 @@
 #include "unsorted/141330030.h"
 #include "unsorted/141d1f530.h"
 
-uint128_t sub_145aace00(struct s_145aace00_0 *a1)
+void sub_145aace00(struct s_145aace00_0 *a1)
 {
     v256_t v1, v2, v3;
 
@@ -18,5 +18,5 @@ uint128_t sub_145aace00(struct s_145aace00_0 *a1)
     *(v256_u *)((void *)a1 + 0x28270) = v2;
     *(v256_u *)((void *)a1 + 0x28290) = v3;
     a1->f0x282b0_32 = 0;
-    return trunc128_256(v1);
+    return;
 }

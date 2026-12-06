@@ -18,8 +18,8 @@ void sub_1413455a0(struct s_1413455a0_0 *a1)
         for (;;) {
             sub_140c3c670(v1);
             v2 = v2 + 1;
-            if (v2 >= a1->f0x2f4_32) break;
             v1 = (void *)v1 + 12;
+            if (v2 >= a1->f0x2f4_32) break;
         }
     }
     a1->f0x2f0_64 = 4;

@@ -44,7 +44,7 @@ int8_t sub_14060c420(struct s_14060c420_0 *a1, struct s_14060c420_1 *a2)
     local_9b = 0;
     local_99 = 0;
     local_9a = 0;
-    if ((uint8_t)VCALL(a1, 136)(a1, a2, &local_9b, &local_99, &local_9a, 1, 1, 1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 136))(a1, a2, &local_9b, &local_99, &local_9a, 1, 1, 1)   == 0) {
         return 0;
     }
     v2 = VCALL(a1, 42)(a1, a2);

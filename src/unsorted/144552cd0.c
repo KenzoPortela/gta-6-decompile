@@ -25,18 +25,18 @@
 
 int32_t sub_144552cd0(struct s_144552cd0_0 *a1, struct s_144552cd0_1 *a2)
 {
-    uint64_t v1, v7, v12, v16;
-    void *v2;
+    uint64_t v1, v7, v12;
+    void *v2, *v14, *v17;
     struct s_144552cd0_32 *v3;
     int32_t v4;
     bool v5;
-    uint32_t v6, v14, v15, v17;
+    uint32_t v6, v15, v16, v18;
     struct s_144552cd0_34 *v8;
     struct s_144552cd0_36 *v9;
     uint16_t v10, v11;
     struct s_144552cd0_38 *v13;
-    struct s_144552cd0_37 *v18;
-    struct s_1452cda60_1 *v19;
+    struct s_144552cd0_37 *v19;
+    struct s_1452cda60_1 *v20;
     uint32_t local_3c;
 
     v1 = sub_1415cb260(a2->f0x68_64);
@@ -83,27 +83,28 @@ int32_t sub_144552cd0(struct s_144552cd0_0 *a1, struct s_144552cd0_1 *a2)
             }
         }
     L_b19:
+        v14 = (void *)v3 + 112;
         if (v5) {
-            v14 = v4;
+            v15 = v4;
         } else {
-            v15 = v3->f0x6c_32;
-            v3->f0x6c_32 = v15 + 1;
-            v14 = v15;
+            v16 = v3->f0x6c_32;
+            v3->f0x6c_32 = v16 + 1;
+            v15 = v16;
         }
-        v16 = (uint64_t)v3 + 112 + (uint64_t)v14 * 24;
-        *(ptr_u *)v16 = a2;
-        *(uint64_u *)(v16 + 8) = v1;
-        *(uint64_u *)(v16 + 16) = 0xffffffffffffffff;
+        v17 = v14 + (uint64_t)v15 * 24;
+        *(ptr_u *)v17 = a2;
+        *(uint64_u *)(v17 + 8) = v1;
+        *(uint64_u *)(v17 + 16) = 0xffffffffffffffff;
         v3->f0x208_32 = v3->f0x208_32 + 1;
         a2->f0xf1_8 = 0;
-        v17 = ((uint64_t)a2 & 0xffffffffffffff00) | 1;
+        v18 = ((uint64_t)a2 & 0xffffffffffffff00) | 1;
     } else {
-        v17 = 0;
+        v18 = 0;
     }
-    v18 = (struct s_144552cd0_37 *)v3->f0x48_64;
-    v19 = (struct s_1452cda60_1 *)sub_1452cda10(v3->f0x40_64);
-    sub_1452cda60(v18, v19, 1, 1);
-    return v17;
+    v19 = (struct s_144552cd0_37 *)v3->f0x48_64;
+    v20 = (struct s_1452cda60_1 *)sub_1452cda10(v3->f0x40_64);
+    sub_1452cda60(v19, v20, 1, 1);
+    return v18;
 }
 
 int32_t sub_144552ec0(struct s_144552ec0_0 *a1)

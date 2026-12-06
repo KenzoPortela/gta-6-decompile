@@ -99,8 +99,8 @@ struct s_144d50d70_1;
 struct s_144d56710_0;
 struct s_14000b810_32;
 
-void sub_145b19540(uint64_t a1, uint64_t a2, struct s_145b19540_2 *a3, uint64_t a4, uint32_t a5, uint64_t a6);
-void sub_145b19560(struct s_145b19560_0 *a1, uint32_t a2, struct s_145b195a0_2 *a3);
+int8_t sub_145b19540(uint64_t a1, uint64_t a2, struct s_145b19540_2 *a3, uint64_t a4, uint32_t a5, uint64_t a6);
+int8_t sub_145b19560(struct s_145b19560_0 *a1, uint32_t a2, struct s_145b195a0_2 *a3);
 void sub_145b195a0(void *a1, uint32_t a2, struct s_145b195a0_2 *a3, struct class_14663f008 *a4);
 void sub_145b19b10(struct s_145b19b10_0 *a1, struct s_145b19b10_1 *a2);
 int32_t sub_145b19b70(struct s_141126b80_0 *a1, struct s_141827150_1 *a2, void *a3, struct s_141126d90_0 *a4);

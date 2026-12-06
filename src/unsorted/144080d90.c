@@ -18,8 +18,8 @@ void sub_144080d90(struct s_144080d90_0 *a1, struct s_144080d90_1 *a2, uint32_t 
     uint64_t v3, v12, v17;
     void *v4, *v13;
     struct s_144080d90_35 *v5;
-    uint8_t v6, v8;
-    v256_t v7, v9;
+    uint8_t v6, v7;
+    v256_t v8, v9;
     bool v10;
     struct s_144080d90_36 *v14;
     struct s_1400f2190_1 *v15;
@@ -43,22 +43,22 @@ void sub_144080d90(struct s_144080d90_0 *a1, struct s_144080d90_1 *a2, uint32_t 
         __trap("bp");
     }
     v6 = a2->f0x8_8;
+    v7 = v6;
     sub_144e95c10(a1);
     if ((v6 & 2) != 0) {
         if (a3 != 2) {
             if (a3 == 0) {
                 sub_144e95360(a2, local_58, 1);
-                v7 = *(v256_u *)local_58;
+                v8 = *(v256_u *)local_58;
                 a1->f0x20_64 = *(uint64_u *)&local_58[32];
-                *(v256_u *)a1 = v7;
+                *(v256_u *)a1 = v8;
                 return;
             }
-            v8 = v6;
         } else {
             sub_144ec6720();
-            v8 = a2->f0x8_8;
+            v7 = a2->f0x8_8;
         }
-        if ((v8 & 4) != 0) {
+        if ((v7 & 4) != 0) {
             sub_140059e60(a2, local_58);
             v9 = *(v256_u *)local_58;
             a1->f0x20_64 = *(uint64_u *)&local_58[32];

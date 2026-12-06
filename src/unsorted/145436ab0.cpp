@@ -9,8 +9,8 @@ void sub_145436ab0(void *a1)
     ((struct class_1463d5f30 *)((struct class_1463d5f30 *)((uint64_t)a1 + 40)))->vf1(); return;
 }
 
-void class_1463d5f30::vf1()
+uint64_t class_1463d5f30::vf1()
 {
-    sub_145436af0(((struct class_146400d50 *)(((char *)((void *)this)) + 40)));
-    sub_145436af0(((struct class_146400d50 *)(((char *)((void *)this)) + 64))); return;
+    sub_145436af0((void *)this + 40);
+    return sub_145436af0((void *)this + 64);
 }

@@ -8,7 +8,7 @@ uint64_t class_14639b670::vf53(uint32_t a2)
 
     v1 = (void *)this->f0x8_64;
     if (v1 != NULL) {
-        if ((uint32_t)VCALL(v1, 52)(v1)   > a2) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v1, 52))(v1)   > a2) {
             v2 = (void *)this->f0x8_64;
             return VCALL(v2, 53)(v2, a2);
         }

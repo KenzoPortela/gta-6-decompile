@@ -31,7 +31,7 @@ void sub_1404dc640(struct s_1404dc640_0 *a1, struct s_1404dc640_1 *a2)
     v9 = *(uint128_t *)&g_1497df640;
     local_48 = *(uint128_t *)&g_1497df650;
     local_58 = v9;
-    ((float (*)(FD_ANYARGS))sub_1404dc790)(0, &local_58, &local_48, local_38, &g_1497df678, &g_1497df67c, &g_1497df680, &g_1497df684,   &v10);
+    ((void (*)(FD_ANYARGS))sub_1404dc790)(0, &local_58, &local_48, local_38, &g_1497df678, &g_1497df67c, &g_1497df680, &g_1497df684,   &v10);
     *(uint8_t *)&g_1497df630 = v10;
     return;
 }

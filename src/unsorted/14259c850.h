@@ -517,7 +517,7 @@ extern uint32_t g_149e38b84;
 extern uint8_t g_149e58150[];
 extern uint8_t g_149e58190[];
 
-void sub_14259c850(void);
+uint64_t sub_14259c850(void);
 
 #ifdef __cplusplus
 }

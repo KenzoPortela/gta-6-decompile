@@ -8,20 +8,22 @@
 
 void sub_1429702b0(struct s_1429702b0_0 *a1, struct s_1429702b0_1 *a2)
 {
-    uint64_t v1;
-    uint8_t v2, v3;
+    void *v1;
+    uint64_t v2;
+    uint8_t v3, v4;
 
     if (a2->f0x8_16 == 0) {
         return;
     }
-    v1 = 0;
+    v1 = (void *)a1 + 5152;
     v2 = 0;
+    v3 = 0;
     do {
-        v3 = v2 | (uint8_t)sub_142d5e270((void *)a1 + 5152, *(uint32_u *)(a2->f0x0_64 + (v1 << 2)));
-        v1 = v1 + 1;
-        v2 = v3;
-    } while (v1 < a2->f0x8_16);
-    if ((v3 & 1) != 0) {
+        v4 = v3 | (uint8_t)sub_142d5e270(v1, *(uint32_u *)(a2->f0x0_64 + (v2 << 2)));
+        v2 = v2 + 1;
+        v3 = v4;
+    } while (v2 < a2->f0x8_16);
+    if ((v4 & 1) != 0) {
         sub_141fb8190(a1->f0x8_64); return;
     }
     return;

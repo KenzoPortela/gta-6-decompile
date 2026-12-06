@@ -50,7 +50,7 @@ extern uint8_t g_14aaf4764[];
 extern uint8_t g_14aaf4768[];
 extern uint8_t g_14aaf4770[];
 
-uint64_t sub_14547d500(struct s_14547d500_0 *a1);
+void sub_14547d500(struct s_14547d500_0 *a1);
 
 #ifdef __cplusplus
 }

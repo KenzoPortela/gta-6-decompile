@@ -85,7 +85,7 @@ extern uint8_t g_147bc684c;
 void sub_142a56aa0(struct s_142a56aa0_0 *a1, void *a2);
 void sub_142a56b40(struct s_142a56b40_0 *a1);
 int32_t sub_142a56c70(uint32_t a1, void *a2, void *a3);
-int32_t sub_142a56cb0(struct s_142a56cb0_0 *a1, struct s_142a56cb0_1 *a2);
+void sub_142a56cb0(struct s_142a56cb0_0 *a1, struct s_142a56cb0_1 *a2);
 uint64_t sub_142a56e30(struct s_142a56e30_0 *a1, uint32_t a2, struct s_142a56e30_2 *a3);
 void sub_142a56f50(struct s_142a56f50_0 *a1, uint8_t a2);
 void sub_142a56f70(uint64_t a1, struct s_142a56f70_1 *a2);

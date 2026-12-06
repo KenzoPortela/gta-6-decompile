@@ -35,8 +35,8 @@ struct class_1466c7160;
 void sub_144282c20(struct class_1466c7160 *a1);
 void sub_144282ce0(struct class_1465bfae0 *a1);
 void sub_144282d80(struct class_1465bfae0 *a1, uint32_t a2);
-float sub_144282f90(struct class_1465bfae0 *a1, void *a2);
-void sub_1442830b0(struct class_1465bfae0 *a1);
+void sub_144282f90(struct class_1465bfae0 *a1, void *a2);
+uint64_t sub_1442830b0(struct class_1465bfae0 *a1);
 
 #ifdef __cplusplus
 }

@@ -51,9 +51,8 @@ void sub_145edb2c0(struct s_145edb2c0_0 *a1)
     v14 = *(uint64_u *)&g_1492ab5c0;
     for (;;) {
         *(uint16_u *)(v11 + v12) = (uint16_t)(v14 >> 32);
-        v15 = *(uint64_u *)&g_1492ab5c0;
+        v15 = atomic_cas64((uint64_t)&g_1492ab5c0, v14, (uint32_t)(v14 + 1) | (((v14 & 0xffff000000000000) | v13) + 0x1000000000000));
         v16 = v14 == v15;
-        *(uint64_u *)&g_1492ab5c0 = v16 ? (uint32_t)(v14 + 1) | (((v14 & 0xffff000000000000) | v13) + 0x1000000000000) : v15;
         if (v14 != v15) {
             v14 = v16 ? v14 : v15;
         } else {

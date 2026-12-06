@@ -7,15 +7,16 @@
 #include "unsorted/1403d2730.h"
 #include "unsorted/1451d2260.h"
 
-void sub_141a9a8e0(struct s_141a9a8f0_0 *a1, struct s_1451d2260_0 *a2)
+int32_t sub_141a9a8e0(struct s_141a9a8f0_0 *a1, struct s_1451d2260_0 *a2)
 {
-    sub_141a9a8f0(a1, a2); return;
+    return sub_141a9a8f0(a1, a2);
 }
 
-void sub_141a9a8f0(struct s_141a9a8f0_0 *a1, struct s_1451d2260_0 *a2)
+int32_t sub_141a9a8f0(struct s_141a9a8f0_0 *a1, struct s_1451d2260_0 *a2)
 {
-    uint32_t v1, v3;
+    uint32_t v1;
     void *v2;
+    uint64_t v3;
 
     sub_1451d2260(a2, (void *)a1 + 8, 4);
     sub_1451d2260(a2, (void *)a1 + 12, 4);
@@ -29,13 +30,13 @@ void sub_141a9a8f0(struct s_141a9a8f0_0 *a1, struct s_1451d2260_0 *a2)
         sub_1451d2260(a2, v2, 4);
         v2 = v2 + 4;
     }
-    v3 = (uint32_t)sub_140311770(v1);
-    if (v3 != 2) {
-        if (v3 != 1) {
-            return;
+    v3 = sub_140311770(v1);
+    if ((uint32_t)v3 != 2) {
+        if ((uint32_t)v3 != 1) {
+            return v3;
         }
         sub_1451d2260(a2, v2, 4);
         v2 = v2 + 4;
     }
-    sub_1451d2260(a2, v2, 4); return;
+    return sub_1451d2260(a2, v2, 4);
 }

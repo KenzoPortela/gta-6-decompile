@@ -12,9 +12,9 @@
 
 void sub_140091790(struct s_140091790_0 *a1, void *a2, uint16_t a3, struct s_144db7bf0_0 *a4)
 {
-    uint64_t v1, v4, v7, v9, v10, v11, v17, v20;
+    uint64_t v1, v4, v7, v9, v10, v11, v17, v21;
     void *v2;
-    uint32_t v3, v5, v8, v12, v13, v14, v15, v16, v19;
+    uint32_t v3, v5, v8, v12, v13, v14, v15, v16, v19, v20;
     int32_t v6;
     uint128_t v18;
     uint32_t local_bc;
@@ -59,10 +59,11 @@ void sub_140091790(struct s_140091790_0 *a1, void *a2, uint16_t a3, struct s_144
             v18 = (uint128_t)as_u32(0.003921569f * *(float_u *)local_b8);
             v19 = (uint32_t)pshufb(v_ftosi_rtz32x4(v_fmin_x86_32x4(v_fmax_x86_32x4(v_fmuladd32x4(u128(0x437f0000437f0000, 0x437f0000437f0000), v_shuffle32x4(v_fmul32x4(v_shuffle32x4(v18, v18, 0, 0, 0, 0), v_sitof32x4(v_zext8to32x4(v16))), 0x3f800000, 0, 1, 2, 4), u128(0x3f0000003f000000, 0x3f0000003f000000)), 0), u128(0x437f0000437f0000, 0x437f0000437f0000))), 0x80400) & 0xffffff;
             if (v19 == 0) goto continue_b10;
-            v20 = *(uint32_u *)(v1 + 44) + (uint32_t)v4;
-            v9 = v20 * 9 + v20 * 18 + v20 + a1->f0x28_64;
+            v20 = v19 | ((uint32_t)(v6 << 12) & 0x7000000);
+            v21 = *(uint32_u *)(v1 + 44) + (uint32_t)v4;
+            v9 = v21 * 9 + v21 * 18 + v21 + a1->f0x28_64;
             v10 = (uint32_t)sub_1455c0500((uint32_t)v6);
-            v8 = v19 | ((uint32_t)(v6 << 12) & 0x7000000);
+            v8 = v20;
         }
         local_a8 = *(uint128_t *)a2;
         sub_144db7bf0(a4, &local_a8, v8, v10, v9);

@@ -6,19 +6,19 @@
 #include "unsorted/140d04cd0.h"
 #include "unsorted/140d04ce0.h"
 #include "unsorted/141a1b690.h"
-#include "unsorted/141ac0ac0.h"
+#include "unsorted/144d1e620.h"
 #include "unsorted/145282af0.h"
 #include "unsorted/145490090.h"
 #include "unsorted/145829d10.h"
 
-void class_146729c40__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_144d1e9d0_2 *a3)
+uint64_t class_146729c40__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_144d1e9d0_2 *a3)
 {
     struct class_146729ae0 *v1;
-    uint64_t v2;
+    uint64_t v2, v4;
     uint32_t v3;
     uint32_t local_30;
 
-    v1 = (struct class_146729ae0 *)sub_140d04ce0(a3->f0x80_32, ((void *)(*(uint64_u *)(a3->f0x98_64 + 72))));
+    v1 = (struct class_146729ae0 *)sub_140d04ce0(a3->f0x80_32, *(uint64_u *)(a3->f0x98_64 + 72));
     if (v1 != NULL) {
         ((struct class_146729ae0 *)(v1))->ctor(a3);
         v2 = (uint64_t)&local_30;
@@ -28,15 +28,15 @@ void class_146729c40__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_144d1
     }
     *(uint32_u *)v2 = 0;
     *(uint64_u *)(v2 + 8) = 0;
-    sub_140d04cd0(((struct s_1409d5650_0 *)(v2)), v1);
-    sub_145490090(a2, ((struct s_140d5fa90_0 *)(&local_30)));
+    sub_140d04cd0(v2, v1);
+    sub_145490090(a2, &local_30);
     v3 = local_30;
-    if ((v3 & 0x1e) >= 10) {
-        if ((v3 >> 9) & 1) {
-            sub_141a1bbd0(((struct s_14041fc70_0 *)(&local_30)));
-        } else {
-            sub_145282af0(((struct s_14041fc70_0 *)(&local_30)));
-        }
+    if ((v3 & 0x1e) < 10) {
+        v4 = v3;
+    } else if ((v3 >> 9) & 1) {
+        sub_141a1bbd0(&local_30,   &v4);
+    } else {
+        v4 = sub_145282af0(&local_30);
     }
-    return;
+    return v4;
 }

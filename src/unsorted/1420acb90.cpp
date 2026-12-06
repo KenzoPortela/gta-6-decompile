@@ -17,7 +17,7 @@ void sub_1420acb90(struct s_1420acb90_0 *a1)
         ((struct class_146209118 *)((struct class_146209118 *)v1))->ctor_5();
     }
     a1->f0x0_64 = (uint64_t)v1;
-    memcpy(((char *)((void *)v1)) + 16, ((void *)(a1->f0x90_64)), (uint64_t)a1->f0x98_32 - 8);
+    memcpy((void *)v1 + 16, a1->f0x90_64, (uint64_t)a1->f0x98_32 - 8);
     v2 = a1->f0xa0_64;
     v1->f0x38_64 = v2;
     v3 = v1->f0x4c_16;

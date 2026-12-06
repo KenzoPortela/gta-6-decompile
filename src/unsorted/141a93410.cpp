@@ -32,7 +32,7 @@ void sub_141a93410(struct s_141a93410_0 *a1, void *a2, void *a3, void *a4, uint6
         if (v5 == 0) {
             v6 = 0x1ffff;
         } else {
-            v7 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abbe2e8));
+            v7 = *(ptr_u *)&g_14abbe2e8;
             v8 = (uint32_t)((v5 - v7->f0x0_64) / v7->f0x8_32) & 0x1ffff;
             v6 = (*(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2)) & 0xfffe0000) | v8;
         }
@@ -49,11 +49,11 @@ struct class_146213390 *class_146213390::ctor(void *a2, void *a3, void *a4, uint
 
     v1 = a5;
     ((struct class_146209880 *)((struct class_146209880 *)this))->ctor();
-    this->vt = ((struct class_146213390_vtbl *)((void *)&g_146213390));
+    this->vt = (void *)&g_146213390;
     this->f0xa0_32 = v1;
     this->f0xa4_32 = *(uint32_u *)a2;
-    *(uint128_t *)(((char *)((void *)this)) + 176) = *(uint128_t *)a3;
-    *(uint128_t *)(((char *)((void *)this)) + 192) = *(uint128_t *)a4;
+    *(uint128_t *)((void *)this + 176) = *(uint128_t *)a3;
+    *(uint128_t *)((void *)this + 192) = *(uint128_t *)a4;
     this->f0xd0_8 = 0;
     this->f0x10_32 = 74;
     return this;

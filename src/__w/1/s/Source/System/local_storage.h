@@ -103,14 +103,14 @@ extern const uint8_t vtable_std__basic_ofstream_char_struct_std_char_traits_char
 struct s_145638c30_0 *sub_145638c30(struct s_145638c30_0 *a1, struct s_145638c30_1 *a2);
 void sub_145638ce0(struct s_145638ce0_0 *a1);
 struct s_145638d10_0 *sub_145638d10(struct s_145638d10_0 *a1, void *a2);
-void xbox__services__system__LocalStorage__DefaultWrite(void *a1, void *a2, uint64_t a3, uint32_t a4, uint64_t a5, uint64_t a6, uint64_t a7);
-void xbox__services__system__LocalStorage__DefaultRead(void *a1, void *a2, uint64_t a3, void *a4);
-void xbox__services__system__LocalStorage__DefaultClear(void *a1, void *a2, uint64_t a3, void *a4);
+uint64_t xbox__services__system__LocalStorage__DefaultWrite(void *a1, void *a2, uint64_t a3, uint32_t a4, uint64_t a5, uint64_t a6, uint64_t a7);
+uint64_t xbox__services__system__LocalStorage__DefaultRead(void *a1, void *a2, uint64_t a3, void *a4);
+uint64_t xbox__services__system__LocalStorage__DefaultClear(void *a1, void *a2, uint64_t a3, void *a4);
 struct s_145639be0_0 *sub_145639be0(struct s_145639be0_0 *a1, struct s_145639be0_1 *a2, void *a3);
 struct std__basic_filebuf_char_struct_std_char_traits_char *sub_145639d00(struct std__basic_filebuf_char_struct_std_char_traits_char *a1, uint64_t a2, uint32_t a3, uint32_t a4);
-void sub_145639e50(void *a1, uint8_t a2);
-void sub_145639e90(void *a1);
-void std__basic_ofstream_char_struct_std_char_traits_char__vf0_off168(void *a1, uint8_t a2);
+void *sub_145639e50(void *a1, uint8_t a2);
+uint64_t sub_145639e90(void *a1);
+uint64_t std__basic_ofstream_char_struct_std_char_traits_char__vf0_off168(void *a1, uint8_t a2);
 
 #ifdef __cplusplus
 }

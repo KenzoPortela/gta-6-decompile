@@ -55,7 +55,7 @@ void *sub_141a7c760(struct s_141a7c760_0 *a1, void *a2)
         if (v1 != NULL) {
             v2 = (void *)v1->f0x10_64;
             if (v2 != NULL) {
-                *(uint32_u *)a2 = (uint32_t)VCALL(v2, 1)(v2);
+                *(uint32_u *)a2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2);
                 return *(ptr_u *)(v2 + ((uint64_t)*(uint8_t *)&g_148efed94 << 3) + 112);
             }
         }

@@ -16,9 +16,9 @@ int32_t sub_141b351d0(uint32_t a1, struct s_141b351d0_1 *a2)
     uint8_t v3;
     bool v4;
     uint32_t v5, v6, v7;
-    uint64_t v8, v9, v10, v11, v12, v15;
-    uint128_t v13, v16;
-    void *v14, *v17;
+    void *v8, *v12, *v15, *v18;
+    uint64_t v9, v10, v11, v13, v16;
+    uint128_t v14, v17;
 
     if (a1 == 0) {
         return 19;
@@ -76,9 +76,8 @@ int32_t sub_141b351d0(uint32_t a1, struct s_141b351d0_1 *a2)
         }
         v2 = (void *)v1 + 0x642f0;
     }
-    v3 = v2->f0xcd_8;
+    v3 = atomic_cas8((uint64_t)&v2->f0xcd_8, 5, 6);
     v4 = v3 == 5;
-    v2->f0xcd_8 = v4 ? 6 : v3;
     if ((uint8_t)((uint8_t)(v4 ? 5 : (uint64_t)v3) - 5) > 1) {
         v5 = 21;
     } else {
@@ -87,26 +86,27 @@ int32_t sub_141b351d0(uint32_t a1, struct s_141b351d0_1 *a2)
             v7 = v2->f0xb68_32;
             a2->f0xb40_32 = v7;
             if (v7 != 0) {
-                v8 = 0;
-                v9 = 1024;
-                v10 = 2048;
+                v8 = (void *)v2 + 360;
+                v9 = 0;
+                v10 = 1024;
+                v11 = 2048;
                 do {
-                    v11 = (uint64_t)v2 + 360 + (int64_t)(int32_t)v8 * 40;
-                    v12 = *(uint64_u *)(v11 + 4);
-                    v13 = *(uint32_u *)v11;
-                    v14 = (void *)a2 + v9;
-                    *(uint128_t *)(v14 - 1024) = v_shuffle32x4(v_shuffle32x4(insert128(v13, v12, 64, 64), (uint128_t)v12, 0, 2, 5, 7), v13, 0, 1, 2, 4);
-                    v15 = *(uint64_u *)(v11 + 16);
-                    v16 = *(uint32_u *)(v11 + 12);
-                    *(uint128_t *)v14 = v_shuffle32x4(v_shuffle32x4(insert128(v16, v15, 64, 64), (uint128_t)v15, 0, 2, 5, 7), v16, 0, 1, 2, 4);
-                    v17 = (void *)a2 + v10;
-                    *(uint32_u *)(v17 + 8) = *(uint32_u *)(v11 + 32);
-                    *(uint64_u *)v17 = *(uint64_u *)(v11 + 24);
-                    *(uint8_t *)((void *)a2 + v8 + 2816) = *(uint8_t *)(v11 + 36);
-                    v8 = v8 + 1;
-                    v9 = v9 + 16;
-                    v10 = v10 + 12;
-                } while ((uint32_t)v8 < a2->f0xb40_32);
+                    v12 = v8 + (int64_t)(int32_t)v9 * 40;
+                    v13 = *(uint64_u *)(v12 + 4);
+                    v14 = *(uint32_u *)v12;
+                    v15 = (void *)a2 + v10;
+                    *(uint128_t *)(v15 - 1024) = v_shuffle32x4(v_shuffle32x4(insert128(v14, v13, 64, 64), (uint128_t)v13, 0, 2, 5, 7), v14, 0, 1, 2, 4);
+                    v16 = *(uint64_u *)(v12 + 16);
+                    v17 = *(uint32_u *)(v12 + 12);
+                    *(uint128_t *)v15 = v_shuffle32x4(v_shuffle32x4(insert128(v17, v16, 64, 64), (uint128_t)v16, 0, 2, 5, 7), v17, 0, 1, 2, 4);
+                    v18 = (void *)a2 + v11;
+                    *(uint32_u *)(v18 + 8) = *(uint32_u *)(v12 + 32);
+                    *(uint64_u *)v18 = *(uint64_u *)(v12 + 24);
+                    *(uint8_t *)((void *)a2 + v9 + 2816) = *(uint8_t *)(v12 + 36);
+                    v9 = v9 + 1;
+                    v10 = v10 + 16;
+                    v11 = v11 + 12;
+                } while ((uint32_t)v9 < a2->f0xb40_32);
             }
         }
         v2->f0x8_32 = 0;

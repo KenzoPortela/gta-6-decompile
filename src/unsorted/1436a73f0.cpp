@@ -10,7 +10,7 @@ int32_t class_1464ca4b0::vf106()
     struct s_1436a73f0_32 *v1;
     uint32_t v2;
 
-    v1 = (struct s_1436a73f0_32 *)sub_1450735b0(this->f0xf0_64, ((struct s_140100bd0_0 *)(this->f0x1e0_64)));
+    v1 = (struct s_1436a73f0_32 *)sub_1450735b0(this->f0xf0_64, this->f0x1e0_64);
     if (v1 == NULL) {
         v2 = 0;
     } else {

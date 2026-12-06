@@ -13,8 +13,8 @@ void sub_14587a540(struct s_14587a540_0 *a1, void *a2)
     return;
 }
 
-void sub_14587a550(void *a1, void *a2)
+int32_t sub_14587a550(void *a1, void *a2)
 {
     VCALL(a1, 2)(a1);
-    sub_14587a5f0(*(uint64_u *)&g_14abcd240, a2, a1); return;
+    return sub_14587a5f0(*(uint64_u *)&g_14abcd240, a2, a1);
 }

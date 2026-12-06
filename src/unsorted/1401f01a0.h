@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1401f01a0_1 s_140008b80_1
+#define s_1401f01a0_1 s_14005feb0_1
 #define s_1401f01a0_34 s_1400ba810_32
 #define s_1401f01a0_37 s_14013b5a0_40
 #define s_1401f01a0_38 s_14013b5a0_41
@@ -50,7 +50,7 @@ _Static_assert(sizeof(struct s_1401f01a0_45) == 51, "");
 
 #define s_1401f01a0_0 class_1462e68f0
 struct class_1462e68f0;
-struct s_140008b80_1;
+struct s_14005feb0_1;
 struct s_14016a970_36;
 
 extern const uint8_t g_146521450[];

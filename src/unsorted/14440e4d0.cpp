@@ -33,17 +33,17 @@ int32_t class_14660ec90::vf4(struct s_14004dc20_0 *a2)
             if (v4 >= 1) {
                 v5 = 0;
                 do {
-                    if ((uint32_t)*(uint16_u *)(((char *)((void *)v3)) + (v5 << 2) + 850) << 16 == 0x1300000) {
+                    if ((uint32_t)*(uint16_u *)((void *)v3 + (v5 << 2) + 850) << 16 == 0x1300000) {
                         return ((uint64_t)v2 & 0xffffffffffffff00) | 1;
                     }
                     v5 = v5 + 1;
                 } while ((uint64_t)v4 != v5);
             }
         }
-        v6 = (struct s_14440e4d0_34 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v3->f0x668_64)), 438);
+        v6 = (struct s_14440e4d0_34 *)sub_144f3ea40(v3->f0x668_64, 438);
         if (v6 != NULL) {
-            v7 = sub_144b11a20(((struct s_140001440_32 *)(v6->f0x10_64)), v6->f0x5b4_32);
-            ((void (*)(FD_ANYARGS))sub_14147d0f0)(v1,   &v8,   &v9);
+            v7 = sub_144b11a20(v6->f0x10_64, v6->f0x5b4_32);
+            sub_14147d0f0(v1,   &v8,   &v9);
             v10 = ((uint64_t)v2 & 0xffffffffffffff00) | 1;
             if (!(as_f32((uint32_t)v7) > as_f32((uint32_t)v9))) {
                 v11 = (int32_t)(v6->f0xd0_32 << 7) >> 25;
@@ -68,7 +68,7 @@ int32_t class_14660ec90::vf4(struct s_14004dc20_0 *a2)
                 return (v10 & 0xffffffffffffff00) | ((uint8_t)v10 & (uint8_t)(uint64_t)v12);
             }
             v14 = sub_141a0fee0(v12->f0x8_64, v12->f0x6eb8_32);
-            ((void (*)(FD_ANYARGS))sub_14147d0f0)(v1,   &v15,   &v16);
+            sub_14147d0f0(v1,   &v15,   &v16);
             v12 = (struct s_14440e4d0_35 *)((v15 & 0xffffffffffffff00) | (uint8_t)(as_f32((uint32_t)v14) > as_f32((uint32_t)v16)));
             return (v10 & 0xffffffffffffff00) | ((uint8_t)v10 & (uint8_t)(uint64_t)v12);
         }

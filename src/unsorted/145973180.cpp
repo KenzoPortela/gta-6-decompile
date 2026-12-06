@@ -7,12 +7,12 @@
 #include "unsorted/1458c25b0.h"
 #include "unsorted/145a11c70.h"
 
-void class_146310820::vf47()
+uint64_t class_146310820::vf47()
 {
-    sub_145973190(this); return;
+    return sub_145973190(this);
 }
 
-void sub_145973190(struct class_146310820 *a1)
+uint64_t sub_145973190(struct class_146310820 *a1)
 {
     struct class_14630fc60 *v1;
 
@@ -24,5 +24,5 @@ void sub_145973190(struct class_146310820 *a1)
         }
         a1->f0xf0_64 = (uint64_t)v1;
     }
-    sub_1458c25b0(v1); return;
+    return sub_1458c25b0(v1);
 }

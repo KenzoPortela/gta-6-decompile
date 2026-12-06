@@ -16,8 +16,8 @@ int32_t class_1465d91b0::vf4(struct s_14002dec0_36 *a2)
     uint32_t v3;
     struct s_1442b0700_33 *v4;
 
-    v1 = ((uint64_t)(sub_144f96a30(a2->f0x80_64)));
-    v2 = (struct s_1442b0700_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
+    v1 = sub_144f96a30(a2->f0x80_64);
+    v2 = (struct s_1442b0700_32 *)sub_144e6ea00(a2, 0);
     if (((v2 == NULL) | (v1 == 0)) != 0) {
         v3 = 0;
     } else {

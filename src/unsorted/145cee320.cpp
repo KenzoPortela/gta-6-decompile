@@ -7,7 +7,7 @@
 #include "unsorted/1410f1500.h"
 #include "unsorted/1450efd40.h"
 
-void class_146330fe0::vf31()
+uint64_t class_146330fe0::vf31()
 {
     struct s_145cee320_32 *v1;
     struct s_145cee320_33 *v2;
@@ -19,5 +19,5 @@ void class_146330fe0::vf31()
             v2->f0x10_8 = v2->f0x10_8 & 0xfb;
         }
     }
-    sub_140c30d20(((struct class_14632f570 *)(this))); return;
+    return sub_140c30d20(this);
 }

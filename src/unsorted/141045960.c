@@ -16,7 +16,7 @@ int8_t sub_141045970(struct s_141045970_0 *a1)
     uint8_t v1;
     uint128_t v2;
 
-    if (__builtin_expect(!!(a1->f0x1e8_32 == 3), 0)) {
+    if (a1->f0x1e8_32 == 3) {
         v1 = 0;
     } else {
         v2 = VCALL(a1, 26)(a1);

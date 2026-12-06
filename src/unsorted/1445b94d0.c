@@ -3,7 +3,7 @@
 #include "unsorted/1445b94d0.h"
 #include "unsorted/1445ede70.h"
 
-void sub_1445b94d0(void *a1, void *a2, struct s_1445f0040_2 *a3, struct s_1445f0040_3 *a4)
+uint64_t sub_1445b94d0(void *a1, void *a2, struct s_1445f0040_2 *a3, struct s_1445f0040_3 *a4)
 {
-    class_14663d2d0__vf22_off344(a1, a2, a3, a4); return;
+    return class_14663d2d0__vf22_off344(a1, a2, a3, a4);
 }

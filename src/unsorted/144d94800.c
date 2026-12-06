@@ -3,15 +3,15 @@
 #include "unsorted/144d94800.h"
 #include "unsorted/144d9a260.h"
 
-void sub_144d94800(void)
+void *sub_144d94800(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(96);
+    v1 = (void *)sub_144d9c160(96, 16);
     if (v1 != NULL) {
         sub_144d94840(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_144d94830(uint64_t a1, void *a2)

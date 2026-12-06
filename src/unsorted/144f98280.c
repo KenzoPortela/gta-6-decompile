@@ -15,12 +15,12 @@ int8_t sub_144f98280(struct s_144f98280_0 *a1)
         return (uint8_t)v2 ^ 1;
     }
     if ((v1 & 2) != 0) {
-        if ((uint8_t)VCALL(a1, 24)(a1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 24))(a1)   == 0) {
             v2 = sub_144f982e0(a1->f0x30_32);
             return (uint8_t)v2 ^ 1;
         }
     }
-    if ((uint8_t)VCALL(a1, 110)(a1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 110))(a1)   != 0) {
         return 0;
     }
     v2 = sub_144f982e0(a1->f0x30_32);

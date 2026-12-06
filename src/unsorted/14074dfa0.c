@@ -16,7 +16,7 @@ int8_t sub_14074dfa0(uint32_t a1, void *a2)
 
     if ((a1 & 0x3e0000) == 0x40000) {
         v1 = *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 26) << 1));
-        if (__builtin_expect(!!(v1 != 0xffff), 0)) {
+        if (v1 != 0xffff) {
             v2 = *(ptr_u *)&g_14abbe000;
             v3 = v2->f0x1a0_64;
             if (v3 != 0) {

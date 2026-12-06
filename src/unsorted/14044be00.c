@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14044be00.h"
 
-void class_1465f5c80__vf4(struct class_1465f5c80 *self, uint128_t a2)
+uint64_t class_1465f5c80__vf4(struct class_1465f5c80 *self, uint128_t a2)
 {
     int32_t v1;
     uint32_t v2;
@@ -10,7 +10,7 @@ void class_1465f5c80__vf4(struct class_1465f5c80 *self, uint128_t a2)
     void *v4;
 
     v1 = self->f0x188_32;
-    if (__builtin_expect(!!(v1 < 0 || *(uint64_u *)((void *)self + ((int64_t)v1 << 3) + 32) != 0), 1)) {
+    if (v1 < 0 || *(uint64_u *)((void *)self + ((int64_t)v1 << 3) + 32) != 0) {
         v2 = v1;
     } else {
         v3 = self->vt->vf12(self);
@@ -18,5 +18,5 @@ void class_1465f5c80__vf4(struct class_1465f5c80 *self, uint128_t a2)
         ((struct class_1465f5c80_vtbl *)v4)->vf8(self, v3, (uint32_t)v1, v4);
         v2 = self->f0x188_32;
     }
-    self->vt->vf9(self, 0, v2, a2); return;
+    return self->vt->vf9(self, 0, v2, a2);
 }

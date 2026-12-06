@@ -34,7 +34,7 @@ struct s_1414aaf80_0;
 extern const v256_t g_146175e20;
 extern const uint8_t g_146520eb8[];
 
-void sub_1414aaf50(void);
+struct s_1414aaf80_0 *sub_1414aaf50(void);
 struct s_1414aaf80_0 *sub_1414aaf80(struct s_1414aaf80_0 *a1);
 
 #ifdef __cplusplus

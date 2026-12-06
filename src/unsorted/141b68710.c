@@ -29,8 +29,8 @@ int32_t sub_141b68710(struct class_146673230 *a1)
     if ((a1->f0x178_8 & 0x20) != 0) {
         v3 = (struct s_1451dc740_0 *)sub_14546afb0(a1->f0x200_64);
         if (v3 != NULL) {
+            rdi = (rdi & 0xffffffffffffff00) | 1;
             if ((uint8_t)sub_1451dc740(v3, 1) != 0) {
-                rdi = (rdi & 0xffffffffffffff00) | 1;
                 return rdi;
             }
         }

@@ -5,17 +5,17 @@
 #include "unsorted/14218ff2c.h"
 #include "unsorted/14567a28a.h"
 
-int8_t sub_145686add(struct s_145686add_0 *a1, struct s_145686add_1 *a2, struct s_145686add_2 *a3, uint64_t a4)
+void sub_145686add(struct s_145686add_0 *a1, struct s_145686add_1 *a2, struct s_145686add_2 *a3, uint64_t a4)
 {
     uint64_t v1, v2, v4, v5, v7, v8, v10, v11, v13, v14, v16, v17, v19, v20, v22, v23, v25, v26, v28,
         v29, v31, v32, v34, v35, v37, v38, v40, v41, v43, v44, v46, v47, v49, v50, v52, v53, v55, v56,
         v58, v59, v61, v62, v64, v65, v67, v68, v70, v71, v73, v74, v76, v77, v79, v80, v82, v83, v85,
         v86, v88, v89, v91, v92, v94, v95, v97, v98, v100, v101, v103, v104, v106, v107, v109, v110, v112,
         v113, v115, v116, v118, v119, v121, v122, v124, v125, v127, v128, v130, v131, v133, v134, v136,
-        v137, v139, v140, v142, v143;
+        v137, v139, v140, v141, v142;
     bool v3, v6, v9, v12, v15, v18, v21, v24, v27, v30, v33, v36, v39, v42, v45, v48, v51, v54, v57, v60,
         v63, v66, v69, v72, v75, v78, v81, v84, v87, v90, v93, v96, v99, v102, v105, v108, v111, v114,
-        v117, v120, v123, v126, v129, v132, v135, v138, v141;
+        v117, v120, v123, v126, v129, v132, v135, v138;
 
     v1 = a2->f0x0_64;
     v2 = pext(a3->f0x0_64, a4);
@@ -203,10 +203,9 @@ int8_t sub_145686add(struct s_145686add_0 *a1, struct s_145686add_1 *a2, struct 
     v139 = a2->f0x170_64;
     v140 = pext(a3->f0x170_64, a4);
     a1->f0x168_64 = v136 - v137 - v135;
-    v141 = sbb_borrow_u64(v139, v140, v138);
-    v142 = a2->f0x178_64;
-    v143 = pext(a3->f0x178_64, a4);
+    v141 = a2->f0x178_64;
+    v142 = pext(a3->f0x178_64, a4);
     a1->f0x170_64 = v139 - v140 - v138;
-    a1->f0x178_64 = v142 - v143 - v141;
-    return (int64_t)-(int32_t)sbb_borrow_u64(v142, v143, v141);
+    a1->f0x178_64 = v141 - v142 - sbb_borrow_u64(v139, v140, v138);
+    return;
 }

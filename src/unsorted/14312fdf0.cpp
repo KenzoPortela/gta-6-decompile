@@ -11,7 +11,7 @@ struct class_1463ce370 *sub_14312fdf0(uint64_t a1)
 
     v1 = (struct class_1463ce370 *)sub_144f97130(40);
     ((struct class_1463cdf10 *)((struct class_1463cdf10 *)v1))->ctor(a1);
-    v1->vt = ((struct class_1463ce370_vtbl *)((void *)&g_1463ce370));
+    v1->vt = (void *)&g_1463ce370;
     return v1;
 }
 
@@ -19,9 +19,9 @@ struct class_1463ce370 *sub_14312fe30(uint64_t a1, void *a2)
 {
     struct class_1463ce370 *v1;
 
-    v1 = ((struct class_1463ce370 *)(*(ptr_u *)a2));
+    v1 = *(ptr_u *)a2;
     ((struct class_1463cdf10 *)((struct class_1463cdf10 *)v1))->ctor(a1);
-    v1->vt = ((struct class_1463ce370_vtbl *)((void *)&g_1463ce370));
+    v1->vt = (void *)&g_1463ce370;
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 48;
     return v1;

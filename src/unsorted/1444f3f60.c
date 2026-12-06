@@ -35,7 +35,7 @@ int8_t sub_1444f3f60(struct s_1444f3f60_0 *a1, struct s_1444f3f60_1 *a2)
         local_48 = v4;
         local_58 = v4;
         if ((uint8_t)sub_144ea88c0(&local_28, &local_38, &local_48, &local_58) != 0) {
-            if ((uint8_t)VCALL(v2, 8)(v2, &local_68, &local_48, &local_58)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 8))(v2, &local_68, &local_48, &local_58)   != 0) {
                 v5 = (void *)a1->f0x0_64;
                 *(uint8_t *)v5 = 1;
                 return 1;

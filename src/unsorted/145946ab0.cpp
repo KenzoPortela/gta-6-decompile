@@ -14,7 +14,7 @@ void sub_145946ab0(uint64_t a1, struct class_146477760 *a2)
 struct class_146477760 *class_146477760::ctor()
 {
     this->f0x8_32 = 0;
-    this->vt = ((struct class_146477760_vtbl *)((void *)&g_146477760));
+    this->vt = (void *)&g_146477760;
     this->f0x10_32 = 0;
     return this;
 }

@@ -5,9 +5,9 @@
 #include "unsorted/141cb93a0.h"
 #include "unsorted/1459d64a0.h"
 
-void sub_144770840(void)
+int32_t sub_144770840(void)
 {
-    sub_144770870(); return;
+    return sub_144770870();
 }
 
 void sub_144770850(void)
@@ -21,11 +21,13 @@ void sub_144770860(void)
     return;
 }
 
-void sub_144770870(void)
+int32_t sub_144770870(void)
 {
-    sub_144770890();
+    uint64_t v1;
+
+    v1 = sub_144770890();
     *(uint64_u *)&g_149e47720 = 0;
-    return;
+    return v1;
 }
 
 int32_t sub_144770890(void)

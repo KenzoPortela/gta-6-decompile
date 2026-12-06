@@ -6,8 +6,8 @@
 #include "unsorted/140139670.h"
 #include "unsorted/144ff4550.h"
 
-void class_146681da0__vf7(struct class_146681da0 *self)
+int32_t class_146681da0__vf7(struct class_146681da0 *self)
 {
     ((struct class_146681970 *)((struct class_146681970 *)self))->vf7();
-    sub_140139670(self, 1); return;
+    return sub_140139670(self, 1);
 }

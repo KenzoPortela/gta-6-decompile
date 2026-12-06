@@ -71,7 +71,10 @@ int32_t sub_1420717d0(struct s_1420717d0_0 *a1, struct s_1420717d0_1 *a2, struct
                     v19 = (void *)(v17 + 4);
                     if (*(uint16_u *)v19 == 0xffff) goto continue_b29;
                     v20 = (struct s_1420717d0_43 *)sub_144f0eb80(v18, 0);
-                    if (v20 == NULL || (v21 = *(uint16_u *)v19, v22 = ((v21 >> 2) * 0x5817) >> 21, (*(uint8_t *)(*(uint64_u *)(*(uint64_u *)(v20->f0x98_64 + 16) + (v22 << 4)) + (uint64_t)(v22 * 0xfffffe8c + v21) * 44 + 27) & 0x40) != 0)) goto continue_b29;
+                    if (v20 == NULL) goto continue_b29;
+                    v21 = *(uint16_u *)v19;
+                    v22 = ((v21 >> 2) * 0x5817) >> 21;
+                    if ((*(uint8_t *)(*(uint64_u *)(*(uint64_u *)(v20->f0x98_64 + 16) + (v22 << 4)) + (uint64_t)(v22 * 0xfffffe8c + v21) * 44 + 27) & 0x40) != 0) goto continue_b29;
                     v23 = a3->f0x4_32;
                     v24 = (v23 >> 4) & 0xfffff;
                     v25 = *(ptr_u *)(a4->f0x80_64 + 16);

@@ -8,15 +8,15 @@
 #include "unsorted/144ecf830.h"
 #include "unsorted/144f9fd70.h"
 
-void class_146537e10::vf31()
+uint64_t class_146537e10::vf31()
 {
     struct s_142085f80_33 *v1;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = (struct s_142085f80_33 *)sub_144fa1860(*(uint32_u *)(this->f0x10_64 + 156));
     if (v1 != NULL) {
         v1->f0xe43_8 = v1->f0xe43_8 & 0x7f;
     }
     ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31();
-    sub_144ecf9b0(); return;
+    return sub_144ecf9b0();
 }

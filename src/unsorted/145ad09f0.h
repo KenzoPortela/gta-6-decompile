@@ -52,10 +52,10 @@ extern uint32_t g_1484de750;
 extern uint32_t g_1484de758;
 extern uint32_t g_1484de75c;
 
-float sub_145ad09f0(struct s_145ad09f0_0 *a1);
+void sub_145ad09f0(struct s_145ad09f0_0 *a1);
 void sub_145ad0af0(void);
 int32_t sub_145ad0b10(void);
-uint128_t sub_145ad0b50(uint128_t a1);
+void sub_145ad0b50(uint128_t a1);
 
 #ifdef __cplusplus
 }

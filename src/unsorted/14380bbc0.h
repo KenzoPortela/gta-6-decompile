@@ -69,9 +69,9 @@ extern const uint8_t g_146622d04[];
 extern const uint8_t g_146622d08[];
 
 void sub_14380bbc0(struct s_14380bbc0_0 *a1);
-uint64_t sub_14380c180(struct s_14380c180_0 *a1, struct s_144e98ae0_0 *a2, float a3);
+void sub_14380c180(struct s_14380c180_0 *a1, struct s_144e98ae0_0 *a2, float a3);
 void sub_14380c500(void *a1);
-int8_t sub_14380c680(void *a1, struct s_14380c680_1 *a2);
+void sub_14380c680(void *a1, struct s_14380c680_1 *a2);
 
 #ifdef __cplusplus
 }

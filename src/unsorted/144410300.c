@@ -25,7 +25,7 @@ int32_t class_14660e450__vf4(uint64_t a1, struct s_144410300_1 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v2, 0)(v2, 16)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 16)   == 0) {
         return 0;
     }
     v3 = sub_142de9640(v2);

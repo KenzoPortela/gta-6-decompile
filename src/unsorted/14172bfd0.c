@@ -68,10 +68,10 @@ void *sub_14172c050(struct s_14172c050_0 *a1)
         return NULL;
     }
     v3 = (void *)a1->f0x50_64;
-    v4 = v3;
+    v4 = v3 + ((uint64_t)v2 << 3);
     v5 = NULL;
     for (;;) {
-        v6 = *(ptr_u *)v4;
+        v6 = *(ptr_u *)v3;
         if ((v6->f0x78_8 & 8) == 0) goto continue_b5;
         v7 = (struct s_14172c050_34 *)v6->f0x8_64;
         sub_1437a2f50(&local_3c, v1->f0x9c_32, v7);
@@ -122,8 +122,8 @@ void *sub_14172c050(struct s_14172c050_0 *a1)
             }
         }
     continue_b5:
-        v4 = v4 + 8;
-        if ((uint64_t)v4 == (uint64_t)v3 + ((uint64_t)v2 << 3)) {
+        v3 = v3 + 8;
+        if (v3 == v4) {
             return (void *)v5;
         }
     }

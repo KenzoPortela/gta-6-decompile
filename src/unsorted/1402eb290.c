@@ -8,8 +8,8 @@ int8_t sub_1402eb290(struct s_1402eb290_0 *a1, void *a2)
     uint128_t v1, v4, v5, v7;
     uint32_t v2, v3;
     float v6;
-    void *v8, *v10;
-    uint64_t v9, v11;
+    void *v8, *v11;
+    uint64_t v9, v10, v12;
     uint128_t local_38;
 
     v1 = *(uint128_t *)a2;
@@ -26,17 +26,18 @@ int8_t sub_1402eb290(struct s_1402eb290_0 *a1, void *a2)
         return v6 * v6 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7)));
     }
     v8 = (void *)a1->f0x8_64;
-    v9 = 0;
+    v9 = (uint64_t)v3 << 3;
+    v10 = 0;
     do {
-        v10 = *(ptr_u *)(v8 + v9);
-        if (v10 == NULL) goto continue_b5;
+        v11 = *(ptr_u *)(v8 + v10);
+        if (v11 == NULL) goto continue_b5;
         local_38 = *(uint128_t *)a2;
-        v11 = sub_14556b7e0(*(uint64_u *)v10, &local_38);
-        if ((uint8_t)v11 != 0) {
+        v12 = sub_14556b7e0(*(uint64_u *)v11, &local_38);
+        if ((uint8_t)v12 != 0) {
             return 1;
         }
     continue_b5:
-        v9 = v9 + 8;
-    } while ((uint64_t)v3 << 3 != v9);
+        v10 = v10 + 8;
+    } while (v9 != v10);
     return 0;
 }

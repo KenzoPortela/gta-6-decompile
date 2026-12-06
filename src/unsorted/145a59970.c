@@ -15,7 +15,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145a59a60.h"
 
-void sub_145a59970(void)
+uint64_t sub_145a59970(void)
 {
     v256_t v1;
 
@@ -29,12 +29,12 @@ void sub_145a59970(void)
     atexit(sub_1421b5dd0);
     sub_144e523e0(&g_1498f8270, 1);
     *(uint128_u *)&g_1471275a0 = 0;
-    atexit(sub_1421b5de0);
+    atexit(sub_1421b5de0, 1);
     *(uint32_u *)&g_1471275b0 = 0xfffffff;
     atexit(sub_1421b5e20);
     *(uint64_u *)&g_1471275e0 = 0;
     *(v256_u *)&g_1471275c0 = v256(0, 0, 0, 0);
     *(ptr_u *)&g_1471275c8 = (void *)sub_14037f390;
     atexit(sub_1421b5e30);
-    sub_144daa2b0(&g_1471275f0); return;
+    return sub_144daa2b0(&g_1471275f0);
 }

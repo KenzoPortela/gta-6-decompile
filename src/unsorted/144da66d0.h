@@ -41,11 +41,11 @@ struct s_14007c4d0_32;
 struct s_140006000_1;
 
 void sub_144da66d0(struct s_144da6750_0 *a1, void *a2, uint16_t a3, struct s_144da6750_2 *a4);
-int32_t sub_144da6750(struct s_144da6750_0 *a1, uint16_t a2, struct s_144da6750_2 *a3);
-int16_t sub_144da6bc0(uint16_t a1, struct s_144da6bc0_1 *a2, void *a3);
-int16_t sub_144da6bf0(uint16_t a1, struct s_144da6bf0_1 *a2, void *a3);
+void sub_144da6750(struct s_144da6750_0 *a1, uint16_t a2, struct s_144da6750_2 *a3);
+void sub_144da6bc0(uint16_t a1, struct s_144da6bc0_1 *a2, void *a3);
+void sub_144da6bf0(uint16_t a1, struct s_144da6bf0_1 *a2, void *a3);
 float sub_144da6c30(struct s_144da6c30_0 *a1, uint32_t a2);
-int8_t sub_144da6c80(uint64_t a1, uint64_t a2, uint64_t a3, uint32_t a4, uint32_t a5, uint64_t a6);
+void sub_144da6c80(uint64_t a1, uint64_t a2, uint64_t a3, uint32_t a4, uint32_t a5, uint64_t a6);
 
 #ifdef __cplusplus
 }

@@ -2,10 +2,11 @@
 #include "imports.h"
 #include "unsorted/144cebc80.h"
 
-void class_1467256f0__vf7(uint64_t a1, void *a2)
+int32_t class_1467256f0__vf7(uint64_t a1, void *a2)
 {
     void *v1, *v3, *v4, *v5;
     uint8_t v2, v6;
+    uint32_t v7;
 
     v1 = a2 + 512;
     v2 = *(uint8_t *)v1;
@@ -17,7 +18,8 @@ void class_1467256f0__vf7(uint64_t a1, void *a2)
     v5 = a2 + 515;
     v6 = *(uint8_t *)v5;
     *(uint8_t *)(v3 + 5) = v6;
-    *(uint8_t *)v1 = (uint32_t)v2 + 1;
+    v7 = (uint32_t)v2 + 1;
+    *(uint8_t *)v1 = v7;
     *(uint8_t *)v5 = v6 + 1;
-    return;
+    return v7;
 }

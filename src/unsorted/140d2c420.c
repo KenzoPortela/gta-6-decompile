@@ -8,6 +8,7 @@
 #include "unsorted/14004b660.h"
 #include "unsorted/1400c8190.h"
 #include "unsorted/14062ec80.h"
+#include "unsorted/14072e590.h"
 #include "unsorted/1409c5710.h"
 #include "unsorted/140b21bb0.h"
 #include "unsorted/140b22650.h"
@@ -205,15 +206,14 @@ void sub_140d2c940(struct s_140d2c940_0 *a1, uint32_t a2, struct s_140b22f70_0 *
                             v6 = (struct s_140d2c940_32 *)v6->f0x80_64;
                             if (v6 != NULL) {
                                 v14 = (struct s_140b22f70_1 *)v6->f0x68_64;
+                                v19 = v19 + 1;
                                 if (v14 != NULL) break;
-                                goto continue_140d2cb3a;
+                                continue;
                             }
                         }
                         v20 = (struct s_140b22f70_1 *)v10->f0x68_64;
                         v14 = v20 != NULL ? v20 : (struct s_140b22f70_1 *)&g_14abbef20;
                         break;
-                    continue_140d2cb3a:
-                        v19 = v19 + 1;
                     }
                 }
             }

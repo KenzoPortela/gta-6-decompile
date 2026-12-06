@@ -20,8 +20,8 @@ void sub_143bdd2e0(void)
                 *(uint32_u *)&g_1492a7f3c = v5;
                 v4 = v5;
             }
-            if (v4 == 0) break;
             v3 = v3 + 16;
+            if (v4 == 0) break;
         }
     }
     if (v1 != NULL) {

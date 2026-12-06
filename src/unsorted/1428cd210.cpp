@@ -6,9 +6,6 @@
 
 struct class_1462fd480 *class_1462fd890::vf16()
 {
-    struct class_1462fd480 *v1;
-
-    v1 = (struct class_1462fd480 *)this->f0x58_64;
-    this->f0x58_64 = 0;
-    return v1;
+    struct class_1462fd890 *self = this;
+    return (struct class_1462fd480 *)atomic_xchg64((uint64_t)&self->f0x58_64, 0);
 }

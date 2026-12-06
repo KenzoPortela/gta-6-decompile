@@ -32,7 +32,7 @@
 #include "unsorted/1455db860.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_141238760(struct s_141238760_0 *a1, struct s_141238760_1 *a2)
+uint64_t sub_141238760(struct s_141238760_0 *a1, struct s_141238760_1 *a2)
 {
     uint32_t v1, v2, v4;
     uint128_t v3, v5;
@@ -48,27 +48,29 @@ void sub_141238760(struct s_141238760_0 *a1, struct s_141238760_1 *a2)
     v1 = a2->f0x0_32;
     if (v1 - 21 >= 8) {
         v2 = v1 - 48;
-        if (v2 > 37 || !(((uint64_t)0x3000000001 >> ((uint64_t)v2 & 0x3f)) & 1)) {
-            if ((a1->f0x125_8 & 0x10) != 0) {
-                v3 = 0;
-            } else {
-                v3 = sub_144e552d0((uint8_t)a1->f0xc4_32);
-            }
-            sub_144e55600(v3);
-            sub_14557d730(a1->f0x118_16);
-            v4 = a1->f0xe0_32;
-            VCALL(a1, 24)(a1, local_38);
-            sub_144e3fb70(local_38, v4, a2->f0x0_32, a2->f0x10_32);
-            if (a2->f0x28_8 == 1 && (a1->f0x123_8 & 8) != 0) {
-                VCALL(a1, 39)(a1);
-            }
+        if (v2 <= 37) {
+            if (((uint64_t)0x3000000001 >> ((uint64_t)v2 & 0x3f)) & 1) goto L_b3;
+        }
+        if ((a1->f0x125_8 & 0x10) != 0) {
+            v3 = 0;
+        } else {
+            v3 = sub_144e552d0((uint8_t)a1->f0xc4_32);
+        }
+        sub_144e55600(v3);
+        sub_14557d730(a1->f0x118_16);
+        v4 = a1->f0xe0_32;
+        VCALL(a1, 24)(a1, local_38);
+        sub_144e3fb70(local_38, v4, a2->f0x0_32, a2->f0x10_32);
+        if (a2->f0x28_8 == 1 && (a1->f0x123_8 & 8) != 0) {
+            VCALL(a1, 39)(a1);
         }
     }
+L_b3:
     if ((a1->f0x124_8 & 0x20) != 0) {
         sub_144e3dcc0(a1->f0xe4_32);
     }
     if (a2->f0x0_32 - 10 <= 5) {
-        ((uint128_t (*)(FD_ANYARGS))sub_144ea5700)(a1,   &v5);
+        sub_144ea5700(a1,   &v5);
         sub_1453b3b70(v5);
     }
     sub_144efb9c0(a1, 1);
@@ -119,6 +121,5 @@ void sub_141238760(struct s_141238760_0 *a1, struct s_141238760_1 *a2)
         v12 = a1->f0x129_8;
     }
     sub_1455cc380((v12 & 0x10) != 0 ? (uint64_t)a1 + 48 : 0);
-    sub_144d9f8a0(a1->f0x118_16, 1);
-    return;
+    return sub_144d9f8a0(a1->f0x118_16, 1);
 }

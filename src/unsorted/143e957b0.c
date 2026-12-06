@@ -6,14 +6,14 @@
 #include "unsorted/1408dd4d0.h"
 #include "unsorted/142226040.h"
 
-uint128_t sub_143e957b0(uint128_t a1)
+void sub_143e957b0(float a1)
 {
-    float v1, v2, v3, v4, v5, v6;
+    float v1, v2, v3, v4, v5, v6, v7;
 
     if (*(uint8_t *)&g_1498f8278 != 0) {
-        return a1;
+        return;
     }
-    *(uint32_u *)&g_146dd88f4 = a1;
+    *(float_u *)&g_146dd88f4 = a1;
     v1 = *(float_u *)&g_146dd88f0;
     v2 = *(float_u *)&g_146dd88f8;
     v3 = *(float_u *)&g_146dd88fc;
@@ -21,10 +21,10 @@ uint128_t sub_143e957b0(uint128_t a1)
     v5 = *(float_u *)&g_146dd8904;
     v6 = *(float_u *)&g_146dd8908;
     if (*(uint32_u *)&g_14ab778b0 == 0) {
-        a1 = (uint128_t)as_u32(f32_min_x86(v6, f32_min_x86(v5, f32_min_x86(v4, f32_min_x86(v3, f32_min_x86(v2, f32_min_x86(as_f32((uint32_t)a1), v1)))))));
+        v7 = f32_min_x86(v6, f32_min_x86(v5, f32_min_x86(v4, f32_min_x86(v3, f32_min_x86(v2, f32_min_x86(a1, v1))))));
     } else {
-        a1 = (uint128_t)as_u32(f32_max_x86(v6, f32_max_x86(v5, f32_max_x86(v4, f32_max_x86(v3, f32_max_x86(v2, f32_max_x86(as_f32((uint32_t)a1), v1)))))));
+        v7 = f32_max_x86(v6, f32_max_x86(v5, f32_max_x86(v4, f32_max_x86(v3, f32_max_x86(v2, f32_max_x86(a1, v1))))));
     }
-    *(uint32_u *)&g_146df5b80 = a1;
-    return a1;
+    *(float_u *)&g_146df5b80 = v7;
+    return;
 }

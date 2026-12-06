@@ -350,7 +350,7 @@ extern uint32_t g_1499fb3f0;
 extern v128_t g_1499fb3f4;
 extern uint8_t g_1499fb670[];
 
-void sub_145bd09a0(void);
+int32_t sub_145bd09a0(void);
 
 #ifdef __cplusplus
 }

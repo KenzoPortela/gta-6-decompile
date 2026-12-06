@@ -25,7 +25,7 @@ struct s_1419102e0_32;
 extern uint32_t g_14ab54e84;
 
 uint64_t sub_1419102e0(uint64_t a1, uint64_t a2, uint8_t a3);
-int8_t sub_1419105a0(struct s_1419105a0_0 *a1, uint64_t a2, uint8_t a3);
+void sub_1419105a0(struct s_1419105a0_0 *a1, uint64_t a2, uint8_t a3);
 void sub_1419105c0(uint32_t a1);
 
 #ifdef __cplusplus

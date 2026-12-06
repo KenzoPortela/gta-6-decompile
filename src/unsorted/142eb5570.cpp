@@ -30,11 +30,11 @@ void class_146397520::vf4(struct s_140001440_32 *a2, uint64_t a3, uint64_t a4, u
         v2 = a7;
         v3 = (struct s_1415a4f20_0 *)a5;
         local_208 = *(uint128_t *)&g_14abb6900;
-        ((struct class_14671a1e0 *)((struct class_14671a1e0 *)local_1f8))->ctor_2(this->f0x18_32, this->f0x1c_32, v2, ((uint64_t)(&local_208)), 0);
+        ((struct class_14671a1e0 *)((struct class_14671a1e0 *)local_1f8))->ctor_2(this->f0x18_32, this->f0x1c_32, v2, &local_208, 0);
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
-        sub_1415a4f20(v3, ((struct s_1408f87b0_0 *)(local_1f8)), 0);
+        sub_1415a4f20(v3, local_1f8, 0);
         ((struct class_14671a1e0 *)((struct class_14671a1e0 *)local_1f8))->dtor();
     }
     return;

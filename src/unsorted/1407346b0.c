@@ -9,7 +9,7 @@
 #include "unsorted/140734810.h"
 #include "unsorted/14495e870.h"
 
-void sub_1407346b0(struct s_1407346b0_0 *a1)
+int8_t sub_1407346b0(struct s_1407346b0_0 *a1)
 {
     struct s_1407346b0_32 *v1;
     uint64_t v2, v3, v4, v5, v6;
@@ -30,7 +30,7 @@ void sub_1407346b0(struct s_1407346b0_0 *a1)
     }
     v6 = sub_140734740(v3 + 8, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
-    return;
+    return v6;
 }
 
 int8_t sub_140734740(struct s_140734750_0 *a1, uint32_t a2)
@@ -50,7 +50,7 @@ int8_t sub_140734750(struct s_140734750_0 *a1, uint32_t a2)
         v3 = (void *)sub_140734810(v2->f0x4_32, v2->f0x8_64, a2);
         if (v3 != NULL) {
             v4 = *(ptr_u *)v3;
-            if ((uint32_t)VTCALL(v4, 1)(v3, v4, a2)   == 3) {
+            if (((uint32_t (*)(FD_ANYARGS))VTCALL(v4, 1))(v3, v4, a2)   == 3) {
                 v5 = v3 + 16;
                 return *(uint8_t *)v5;
             }

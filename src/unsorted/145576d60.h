@@ -13,7 +13,7 @@ struct class_1462e6510;
 #define s_145576d60_1 class_14646f650
 struct class_14646f650;
 
-int32_t sub_145576d60(struct s_145576d60_0 *a1, struct s_145576d60_1 *a2, void *a3);
+void sub_145576d60(struct s_145576d60_0 *a1, struct s_145576d60_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

@@ -27,7 +27,7 @@ struct class_1462e6510;
 
 extern v128_t g_14a4a7680;
 
-uint64_t sub_140ac07d0(struct s_140ac07d0_0 *a1, struct s_140ac07d0_1 *a2);
+void sub_140ac07d0(struct s_140ac07d0_0 *a1, struct s_140ac07d0_1 *a2);
 
 #ifdef __cplusplus
 }

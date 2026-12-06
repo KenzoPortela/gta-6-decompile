@@ -39,7 +39,7 @@ extern const uint8_t g_1465357d0[];
 extern v128_t g_1492ab2b0;
 
 uint64_t sub_14049f4f0(void *a1, uint64_t a2, uint32_t a3, struct class_1465357d0 *a4);
-void sub_14049f660(struct s_14049f660_0 *a1, uint64_t a2, struct s_14049f660_2 *a3);
+uint64_t sub_14049f660(struct s_14049f660_0 *a1, uint64_t a2, struct s_14049f660_2 *a3);
 void sub_14049f6b0(struct s_14049f6b0_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus

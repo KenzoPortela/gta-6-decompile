@@ -37,7 +37,7 @@ void sub_141b5eae0(struct s_141b5eae0_0 *a1)
     }
     v4 = *(uint128_t *)((void *)v1 + 32);
     v5 = v1->f0xd0_f32;
-    ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v2, v1->f0xd4_32,   &v6);
+    sub_1410ced30(v2, v1->f0xd4_32,   &v6);
     v7 = v_fsub32x4(v4, v3);
     v8 = (uint128_t)as_u32(as_f32((uint32_t)v6) * v5);
     v9 = v_shuffle32x4(v8, v8, 0, 0, 0, 0);

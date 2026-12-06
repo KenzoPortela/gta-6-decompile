@@ -6,17 +6,18 @@
 
 void sub_14048eb80(void)
 {
-    uint8_t v1;
-    uint64_t v2;
+    uint8_t v1, v2;
+    uint64_t v3;
 
     v1 = (uint8_t)sub_14048ebc0();
-    if (__builtin_expect(!!(v1 >> 1 != (uint8_t)sub_14048ebd0()), 0)) {
+    v2 = v1 >> 1;
+    if (v2 != (uint8_t)sub_14048ebd0()) {
         if (v1 < 2) {
-            v2 = 0;
+            v3 = 0;
         } else {
-            v2 = sub_144e4ba80();
+            v3 = sub_144e4ba80();
         }
-        *(uint32_u *)&g_1499ffa70 = v2;
+        *(uint32_u *)&g_1499ffa70 = v3;
     }
     sub_14048ebe0(); return;
 }

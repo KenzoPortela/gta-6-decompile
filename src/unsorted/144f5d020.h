@@ -41,9 +41,9 @@ struct s_144f5d3a0_0;
 #define s_144f5d3a0_1 class_14668c1e0
 struct class_14668c1e0;
 
-void sub_144f5d020(struct s_144f5d020_0 *a1, struct s_144f5d3a0_0 *a2, uint8_t a3, uint64_t a4, uint8_t a5, uint8_t a6, uint32_t a7, uint32_t a8);
+uint64_t sub_144f5d020(struct s_144f5d020_0 *a1, struct s_144f5d3a0_0 *a2, uint8_t a3, uint64_t a4, uint8_t a5, uint8_t a6, uint32_t a7, uint32_t a8);
 void sub_144f5d390(void *a1, void *a2, uint64_t a3);
-void sub_144f5d3a0(struct s_144f5d3a0_0 *a1, struct s_144f5d3a0_1 *a2, uint128_t a3, uint128_t a4, uint8_t a5, uint8_t a6, uint8_t a7);
+uint64_t sub_144f5d3a0(struct s_144f5d3a0_0 *a1, struct s_144f5d3a0_1 *a2, uint128_t a3, uint128_t a4, uint8_t a5, uint8_t a6, uint8_t a7);
 
 #ifdef __cplusplus
 }

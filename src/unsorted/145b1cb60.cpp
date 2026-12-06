@@ -22,16 +22,16 @@ struct class_1463a5750 *class_1463a5750::vf1()
     v2 = this->f0xe0_32;
     v3 = (uint64_t)v2 & 0x1ffff;
     if (v3 != 0x1ffff) {
-        v4 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
+        v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
         if (v4 != NULL) {
             v5 = v4->f0x30_32;
             v6 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
             v7 = (struct s_145b1cc10_2 *)((((v2 >> 22) ^ ((v6 >> 17) & 0x3ff)) | ((v6 & v5) ^ v5)) == 0 ? v4->f0x8_32 * (uint32_t)v3 + v4->f0x0_64 : 0);
-            ((struct class_1463a5750 *)(v1))->ctor(((char *)((void *)this)) + 160, v7);
+            ((struct class_1463a5750 *)(v1))->ctor((void *)this + 160, v7);
             return v1;
         }
     }
     v7 = NULL;
-    ((struct class_1463a5750 *)(v1))->ctor(((char *)((void *)this)) + 160, v7);
+    ((struct class_1463a5750 *)(v1))->ctor((void *)this + 160, v7);
     return v1;
 }

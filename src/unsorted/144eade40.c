@@ -99,7 +99,7 @@ void *sub_144eade40(struct s_144eade40_0 *a1)
                 sub_1455db994();
                 v17 = v8->f0x12ea_16;
                 v18 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-                v8->f0x12ea_16 = v17 + 1;
+                v8->f0x12ea_16 = (uint32_t)v17 + 1;
                 if (v18->f0x8_8 != 0) {
                     v19 = v17;
                 } else {

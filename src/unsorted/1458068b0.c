@@ -3,7 +3,7 @@
 #include "unsorted/1458068b0.h"
 #include "unsorted/141a15e40.h"
 
-float sub_1458068b0(struct s_1458068b0_0 *a1, uint128_t a2)
+void sub_1458068b0(struct s_1458068b0_0 *a1, uint128_t a2)
 {
     float v1, v2, v3;
 
@@ -14,5 +14,5 @@ float sub_1458068b0(struct s_1458068b0_0 *a1, uint128_t a2)
         a1->f0x3c_f32 = v3;
         a1->f0x4a_8 = 1;
     }
-    return v3;
+    return;
 }

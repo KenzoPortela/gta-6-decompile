@@ -10,6 +10,7 @@ int8_t class_146397260::vf2(struct s_1408f87b0_35 *a2)
 {
     v256_t v1;
     uint128_t v2, v3;
+    uint8_t v4;
     uint8_t local_40[57];
 
     v1 = *(v256_t *)&g_146162b20;
@@ -18,8 +19,9 @@ int8_t class_146397260::vf2(struct s_1408f87b0_35 *a2)
     *(uint32_u *)&local_40[48] = this->f0x58_32;
     __unknown("unlifted vpermps mem=read",   this,   trunc128_256(v1),   extract128_256(v1, 128),   &v2,   &v3);
     *(v256_u *)&local_40[8] = concat256_128(v2, v3);
-    *(uint8_t *)&local_40[56] = this->f0x5c_8;
+    v4 = this->f0x5c_8;
+    *(uint8_t *)&local_40[56] = v4;
     *(uint32_u *)&local_40[52] = this->f0x60_32;
-    sub_142ee3f70(a2, ((uint64_t)(local_40)));
+    sub_142ee3f70(a2, local_40, v4);
     return 1;
 }

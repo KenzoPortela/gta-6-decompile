@@ -17,9 +17,10 @@ int8_t sub_140d07300(struct s_140d07300_0 *a1, struct s_140d07300_1 *a2, struct 
     uint8_t v1, v4;
     struct s_140d07300_32 *v2;
     uint64_t v3, v6, v13;
-    void *v5, *v8, *v9, *v11, *v12;
+    void *v5, *v8, *v9, *v12;
     struct s_140d09320_0 *v7;
     uint32_t v10, v15;
+    struct class_14663bde0 *v11;
     struct s_140d07710_0 *v14;
     uint64_t local_88;
     uint64_t local_80;
@@ -56,11 +57,10 @@ int8_t sub_140d07300(struct s_140d07300_0 *a1, struct s_140d07300_1 *a2, struct 
         }
         v8 = (void *)(local_60 & 0xfffffffffffffffc);
         v9 = v8 + 8;
-        v10 = *(uint32_u *)v9;
-        *(uint32_u *)v9 = v10 - 1;
+        v10 = atomic_add32((uint64_t)v9, 0xffffffff);
         if (v10 == 1) {
             v11 = *(ptr_u *)&g_14abcc310;
-            VCALL(v11, 12)(v11, v8);
+            v11->vt->vf12__purecall(v11, v8);
         }
         if ((uint8_t)v6 != 0) {
             v12 = *(ptr_u *)local_78;
@@ -83,7 +83,7 @@ int8_t sub_140d07300(struct s_140d07300_0 *a1, struct s_140d07300_1 *a2, struct 
         v15 = v2->f0x18_32;
         v2->f0x18_32 = v15 - 1;
         if (v15 == 1) {
-            ((struct s_140d0a190_0 * (*)(FD_ANYARGS))sub_140d0a190)(v2, a2,   &v2);
+            sub_140d0a190(v2, a2,   &v2);
             a3 = (struct s_140d07300_2 *)local_88;
         }
         if (a1 == NULL) {

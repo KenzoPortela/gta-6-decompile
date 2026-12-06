@@ -18,14 +18,14 @@
 
 void *sub_1457c1b20(struct class_146409f00 *a1)
 {
-    uint64_t v1, v9;
+    uint64_t v1, v10, v11;
     struct s_1457c1b20_33 *v2;
-    float v3;
+    float v3, v9;
     struct s_1457c1b20_32 *v4;
     struct s_1453f7240_0 *v5;
     void *v6;
     uint32_t v7;
-    uint128_t v8, v10, v11, v12;
+    uint128_t v8, v12, v13, v14;
     uint8_t local_274[9];
     uint128_t local_268;
     uint128_t local_258;
@@ -55,22 +55,24 @@ void *sub_1457c1b20(struct class_146409f00 *a1)
         v7 = *(uint32_u *)&local_208[4];
         if (v7 != 0) {
             v8 = local_248;
-            v9 = 0;
+            v9 = v3 * v3;
+            v10 = (uint64_t)v7 << 3;
+            v11 = 0;
             for (;;) {
-                v2 = *(ptr_u *)(v6 + v9);
+                v2 = *(ptr_u *)(v6 + v11);
                 if (v2 == NULL) goto continue_b11;
                 sub_1406d39d0(local_274);
                 if ((uint8_t)sub_1406d39f0(v2->f0x9c_32, local_274) == 0 || (*(uint8_t *)&local_274[8] & 1) != 0) {
                     local_268 = *(uint128_t *)((void *)v2 + 112);
                     sub_144dc3790(&local_268, &local_258);
-                    v10 = v_fsub32x4(v8, local_258);
-                    v11 = v_shuffle32x4(v_fmul32x4(v10, v10), 0, 0, 1, 2, 7);
-                    v12 = v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7));
-                    if (!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7))) >= v3 * v3)) break;
+                    v12 = v_fsub32x4(v8, local_258);
+                    v13 = v_shuffle32x4(v_fmul32x4(v12, v12), 0, 0, 1, 2, 7);
+                    v14 = v_fadd32x4(v_shuffle32x4(v13, v13, 0, 2, 4, 6), v_shuffle32x4(v13, v13, 1, 3, 5, 7));
+                    if (!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7))) >= v9)) break;
                 }
             continue_b11:
-                v9 = v9 + 8;
-                if ((uint64_t)v7 << 3 == v9) {
+                v11 = v11 + 8;
+                if (v10 == v11) {
                     v2 = NULL;
                     break;
                 }

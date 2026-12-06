@@ -35,7 +35,7 @@ int32_t sub_141d0c6f0(void *a1, void *a2, void *a3, uint32_t a4)
             v7 = 0;
             do {
                 v8 = (uint64_t)local_188 + v7 + 64;
-                *(uint8_t *)v8 = (uint8_t)((fn_t)v6)((uint32_t)*(int8_t *)v8);
+                *(uint8_t *)v8 = ((uint8_t (*)(FD_ANYARGS))((fn_t)v6))((uint32_t)*(int8_t *)v8);
                 v7 = v7 + 1;
             } while (v3 != v7);
         }

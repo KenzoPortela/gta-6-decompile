@@ -1,7 +1,6 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14312c8b0.h"
-uint64_t g_146ab9140(FD_ANYARGS);
 
 uint64_t class_1463ce620__vf5(void)
 {

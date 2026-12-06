@@ -34,7 +34,7 @@ void sub_1407f4c20(struct s_1407f4c20_0 *a1)
     v1 = a1->f0x8_64;
     v2 = (struct s_1407f4c20_32 *)sub_145265e00(v1);
     v3 = ((struct s_14079f860_32 *)(*(ptr_u *)&g_14a952388));
-    v4 = ((uint64_t)(sub_1400ff260(((struct s_1400ff260_0 *)(v3->f0x80_64)), v3->f0x88_16, 0x1a10b2a1)));
+    v4 = ((uint64_t)(sub_1400ff260(((struct s_1400262f0_0 *)(v3->f0x80_64)), v3->f0x88_16, 0x1a10b2a1)));
     if (v2 == NULL || v4 == 0) {
         a1->f0x8c_32 = 0;
         return;

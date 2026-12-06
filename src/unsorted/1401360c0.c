@@ -2,12 +2,14 @@
 #include "imports.h"
 #include "unsorted/1401360c0.h"
 
-void sub_1401360c0(void *a1, uint64_t a2)
+int32_t sub_1401360c0(void *a1, uint64_t a2)
 {
-    void *v1;
+    uint32_t v1;
+    void *v2;
 
-    v1 = a1 + ((uint64_t)(*(uint32_u *)(a1 + 36) & 1) << 2);
-    *(uint32_u *)(v1 + 16) = a2;
-    *(uint32_u *)(v1 + 24) = (uint32_t)(a2 >> 32);
-    return;
+    v1 = *(uint32_u *)(a1 + 36) & 1;
+    v2 = a1 + ((uint64_t)v1 << 2);
+    *(uint32_u *)(v2 + 16) = a2;
+    *(uint32_u *)(v2 + 24) = (uint32_t)(a2 >> 32);
+    return v1;
 }

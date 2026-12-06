@@ -4,6 +4,7 @@
 #include "unsorted/14002eb40.h"
 #include "unsorted/140074fa0.h"
 #include "unsorted/140076c60.h"
+#include "unsorted/140115100.h"
 #include "unsorted/140253860.h"
 #include "unsorted/1402feac0.h"
 #include "unsorted/14140b5f0.h"
@@ -47,9 +48,8 @@ void sub_1451e5070(struct s_1451e5070_0 *a1, struct s_1451e5070_1 *a2)
         v8 = a2->f0x0_64;
         for (;;) {
             *(uint16_u *)v5 = (uint16_t)(v8 >> 32);
-            v9 = a2->f0x0_64;
+            v9 = atomic_cas64((uint64_t)a2, v8, (uint32_t)(v8 + 1) | (((v8 & 0xffff000000000000) | v7) + 0x1000000000000));
             v10 = v8 == v9;
-            a2->f0x0_64 = v10 ? (uint32_t)(v8 + 1) | (((v8 & 0xffff000000000000) | v7) + 0x1000000000000) : v9;
             if (v8 != v9) {
                 v8 = v10 ? v8 : v9;
             } else {
@@ -63,7 +63,7 @@ void sub_1451e5070(struct s_1451e5070_0 *a1, struct s_1451e5070_1 *a2)
     return;
 }
 
-uint128_t sub_1451e5110(struct s_1451e5110_0 *a1)
+void sub_1451e5110(struct s_1451e5110_0 *a1)
 {
     struct s_1451e5110_32 *v1, *v3;
     struct s_1451e5110_33 *v2;
@@ -80,9 +80,8 @@ uint128_t sub_1451e5110(struct s_1451e5110_0 *a1)
             v5 = v2->f0x130_64;
             for (;;) {
                 v1->f0x0_16 = (uint16_t)(v5 >> 32);
-                v6 = v2->f0x130_64;
+                v6 = atomic_cas64((uint64_t)&v2->f0x130_64, v5, (uint32_t)(v5 + 1) | (((v5 & 0xffff000000000000) | v4) + 0x1000000000000));
                 v7 = v5 == v6;
-                v2->f0x130_64 = v7 ? (uint32_t)(v5 + 1) | (((v5 & 0xffff000000000000) | v4) + 0x1000000000000) : v6;
                 if (v5 != v6) {
                     v5 = v7 ? v5 : v6;
                 } else {
@@ -96,5 +95,5 @@ uint128_t sub_1451e5110(struct s_1451e5110_0 *a1)
     a1->f0x22_8 = 0;
     a1->f0x20_16 = 0xffff;
     *(v256_u *)a1 = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }

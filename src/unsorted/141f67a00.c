@@ -6,23 +6,24 @@
 
 void sub_141f67a00(void *a1, uint32_t a2)
 {
-    uint64_t v1, v3;
-    void *v2;
+    uint64_t v1, v2, v4;
+    void *v3;
 
-    v1 = 0;
+    v1 = (uint64_t)a2 * 152;
+    v2 = 0;
     do {
-        v2 = a1 + v1;
-        if (*(uint16_u *)(v2 + 50) == 0) goto continue_b2;
-        v3 = *(uint64_u *)(v2 + 40);
-        if (v3 != 0) {
-            sub_144d9c130(v3);
+        v3 = a1 + v2;
+        if (*(uint16_u *)(v3 + 50) == 0) goto continue_b2;
+        v4 = *(uint64_u *)(v3 + 40);
+        if (v4 != 0) {
+            sub_144d9c130(v4);
         }
     continue_b2:
-        sub_144fb0750(*(uint64_u *)(v2 + 16));
-        sub_144fb0750(*(uint64_u *)(v2 + 8));
-        sub_144fb0750(*(uint64_u *)v2);
-        v1 = v1 + 152;
-    } while ((uint64_t)a2 * 152 != v1);
+        sub_144fb0750(*(uint64_u *)(v3 + 16));
+        sub_144fb0750(*(uint64_u *)(v3 + 8));
+        sub_144fb0750(*(uint64_u *)v3);
+        v2 = v2 + 152;
+    } while (v1 != v2);
     if (a1 == NULL) {
         return;
     }

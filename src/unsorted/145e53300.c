@@ -16,7 +16,7 @@ void sub_145e53300(void *a1)
         sub_140bd3130((__clobbered_rcx & 0xffffffffffff0000) | 16, *(uint32_u *)a1);
     } else if (sub_140a54d90() != 0) {
         v1 = (void *)sub_140a54d90();
-        if ((uint8_t)VCALL(v1, 21)(v1, 16, *(uint32_u *)a1, 0, 1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 21))(v1, 16, *(uint32_u *)a1, 0, 1)   == 0) {
             return;
         }
     }

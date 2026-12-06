@@ -83,10 +83,9 @@ void sub_144f50d70(struct s_144f50d70_0 *a1, uint128_t a2, float a3, float a4, u
         v19 = as_f32((uint32_t)v_select32x4(insert128(0x3fa00001, (uint32_t)-(int32_t)(v22 < 0.0f), 0, 32), u128(0x3f3333333f333333, 0x3f3333333f333333), insert128(0x3f000001, as_u32(f32_fma(f32_min_x86(1.0f, v22), 0.50000006f, 0.7f)), 0, 32)));
     L_b10:
         v23 = f32_fma(v18 * v19, as_f32((uint32_t)a2), v15);
+        v24 = insert128(a2, as_u32(v23), 0, 32);
         if (v23 > 180.0f) {
             v24 = 0x43340000;
-        } else {
-            v24 = insert128(a2, as_u32(v23), 0, 32);
         }
         *(uint32_u *)v17 = v_select32x4(insert128(a2, (uint32_t)-(int32_t)(v23 < v8), 0, 32), v9, v24);
     }

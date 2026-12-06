@@ -20,7 +20,7 @@ struct class_146486df0;
 
 extern const uint8_t g_146486df0[];
 
-void sub_1436785a0(void);
+struct class_146486df0 *sub_1436785a0(void);
 void sub_1436785e0(uint64_t a1, struct class_146486df0 *a2);
 
 #ifdef __cplusplus

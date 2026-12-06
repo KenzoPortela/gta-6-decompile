@@ -6,23 +6,25 @@
 #include "unsorted/14047bdf0.h"
 #include "unsorted/14047c220.h"
 
-void class_146401850::vf3(uint8_t a2)
+uint64_t class_146401850::vf3(uint8_t a2)
 {
+    uint64_t v1;
     uint8_t local_18[16];
 
-    if ((uint8_t)this->sub_14529be30(a2) == 0) {
-        return;
+    v1 = this->sub_14529be30(a2);
+    if ((uint8_t)v1 == 0) {
+        return v1;
     }
     this->sub_14047bdf0();
     this->sub_14529be70(0);
     if (this->f0x15c_32 != 0 && this->f0x184_8 == 0) {
         this->sub_14047bce0(local_18, 0);
     }
-    this->sub_14529be70(1);
+    v1 = this->sub_14529be70(1);
     if (this->f0x160_32 != 0 && this->f0x185_8 == 0) {
-        this->sub_14047bce0(local_18, 1);
+        this->sub_14047bce0(local_18, 1, (uint64_t)(&v1));
     }
-    return;
+    return v1;
 }
 
 int8_t class_146401850::sub_14529be30(uint8_t a2)
@@ -44,15 +46,20 @@ int8_t class_146401850::sub_14529be30(uint8_t a2)
     return v2;
 }
 
-void class_146401850::sub_14529be70(uint32_t a2)
+int32_t class_146401850::sub_14529be70(uint32_t a2)
 {
-    uint64_t v1;
+    uint64_t v1, v3;
+    uint32_t v2;
 
     v1 = (uint64_t)this + ((uint64_t)a2 << 2) + 348;
-    if (*(uint32_u *)v1 - 1 < 2) {
-        if ((uint8_t)this->sub_14047c220(a2) == 0) {
+    v2 = *(uint32_u *)v1 - 1;
+    if (v2 < 2) {
+        v3 = this->sub_14047c220(a2);
+        if ((uint8_t)v3 == 0) {
             *(uint32_u *)v1 = 3;
         }
+    } else {
+        v3 = v2;
     }
-    return;
+    return v3;
 }

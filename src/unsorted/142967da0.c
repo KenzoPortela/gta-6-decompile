@@ -4,13 +4,18 @@
 #include "unsorted/14003aff0.h"
 #include "unsorted/1431ad220.h"
 
-void sub_142967da0(struct s_142967da0_0 *a1, uint32_t a2)
+uint64_t sub_142967da0(struct s_142967da0_0 *a1, uint32_t a2)
 {
+    uint64_t v1;
+    uint32_t v2;
     uint32_t local_c;
 
     local_c = 0;
-    if (sub_1431ad630(a2, &local_c) != 0) {
-        a1->f0x20_32 = local_c;
+    v1 = sub_1431ad630(a2, &local_c);
+    if (v1 != 0) {
+        v2 = local_c;
+        a1->f0x20_32 = v2;
+        v1 = v2;
     }
-    return;
+    return v1;
 }

@@ -14,7 +14,7 @@ void sub_1405e9e10(void *a1, uint32_t a2, void *a3, uint32_t a4, uint32_t a5)
 
     v1 = a5;
     if (v1 >= 1) {
-        if (__builtin_expect(!!(a4 != 0 && a2 != 0), 1)) {
+        if (a4 != 0 && a2 != 0) {
             memcpy(a1, a3, (uint64_t)(uint32_t)v1 << 6); return;
         }
     }

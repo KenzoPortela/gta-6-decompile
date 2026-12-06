@@ -6,18 +6,17 @@
 #include "unsorted/144dd7160.h"
 #include "unsorted/144e6d7e0.h"
 
-void class_1465d5440__vf1(uint64_t a1, struct s_14004dc20_0 *a2)
+uint64_t class_1465d5440__vf1(uint64_t a1, struct s_14004dc20_0 *a2)
 {
     struct s_1420c2170_32 *v1;
-    struct s_1420c2170_33 *v2;
 
     v1 = (struct s_1420c2170_32 *)sub_144e6ea00(a2, 0);
     if (v1 != NULL) {
-        v2 = (struct s_1420c2170_33 *)sub_144dd7540(v1->f0x9c_32);
-        if (v2 != NULL) {
-            v2->f0x878_32 = *(uint32_u *)&g_14abbef40;
-            v2->f0x870_32 = v2->f0x874_32;
+        v1 = (struct s_1420c2170_32 *)sub_144dd7540(v1->f0x9c_32);
+        if (v1 != NULL) {
+            *(uint32_u *)((void *)v1 + 2168) = *(uint32_u *)&g_14abbef40;
+            *(uint32_u *)((void *)v1 + 2160) = *(uint32_u *)((void *)v1 + 2164);
         }
     }
-    return;
+    return (uint64_t)v1;
 }

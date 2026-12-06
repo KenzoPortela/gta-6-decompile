@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14200dde0.h"
+#include "unsorted/14032b490.h"
 #include "unsorted/1403a8f50.h"
 #include "unsorted/1406b6700.h"
 #include "unsorted/1407b4fc0.h"
@@ -8,8 +9,9 @@
 #include "unsorted/14111c540.h"
 #include "unsorted/14132b9a0.h"
 #include "unsorted/144ff02e0.h"
+#include "unsorted/144ff03c0.h"
 
-void class_1463dd9c0::vf13()
+struct s_14032b530_0 *class_1463dd9c0::vf13()
 {
     uint64_t v1, v2, v3;
     int32_t v4;
@@ -23,16 +25,15 @@ void class_1463dd9c0::vf13()
         if ((int32_t)this->f0x49e8_32 >= 1) {
             v3 = 0;
             do {
-                sub_144ff02e0(((struct class_1463dd760 *)(this)), (uint32_t)(v3 + 23), ((uint64_t)(sub_14111c540)), (uint32_t)v3, 0);
+                sub_144ff02e0(this, (uint32_t)(v3 + 23), sub_14111c540, (uint32_t)v3, 0);
                 v4 = (uint32_t)v3 + 1;
                 v3 = (uint32_t)v4;
             } while (v4 < (int32_t)this->f0x49e8_32);
         }
-        sub_144ff02e0(((struct class_1463dd760 *)(this)), 48, ((uint64_t)(sub_14132b9a0)), 0, 0);
+        sub_144ff02e0(this, 48, sub_14132b9a0, 0, 0);
         local_28 = 0;
         v1 = 27;
         v2 = (uint64_t)sub_1406b6700;
     }
-    sub_144ff02e0(((struct class_1463dd760 *)(this)), v1, v2, 0, local_28);
-    return;
+    return (struct s_144ff03c0_16 *)sub_144ff02e0(this, v1, v2, 0, local_28);
 }

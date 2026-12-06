@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_14484fdd0_2 s_140014c20_0
-#define s_14484fe20_3 s_140becc00_33
+#define s_14484fe20_3 s_140c91f00_32
 #define s_14484fe20_32 s_140072420_39
 #define s_1448501a0_32 s_140005030_32
 #define s_144850860_0 s_140261fe0_0
@@ -53,7 +53,7 @@ _Static_assert(sizeof(struct s_144851310_39) == 24, "");
 
 struct class_146682210;
 struct s_140014c20_0;
-struct s_140becc00_33;
+struct s_140c91f00_32;
 struct s_144850830_0;
 struct s_144850830_1;
 struct s_140261fe0_0;
@@ -84,8 +84,8 @@ extern uint8_t g_149eddba8[];
 extern uint32_t g_149eddc78;
 
 float sub_14484fda0(uint8_t a1);
-void sub_14484fdd0(uint64_t a1, void *a2, struct s_14484fdd0_2 *a3);
-int8_t sub_144850830(struct s_144850830_0 *a1, struct s_144850830_1 *a2);
+uint64_t sub_14484fdd0(uint64_t a1, void *a2, struct s_14484fdd0_2 *a3);
+void sub_144850830(struct s_144850830_0 *a1, struct s_144850830_1 *a2);
 struct s_144850860_0 *sub_144850860(struct s_144850860_0 *a1);
 void sub_144850880(uint32_t a1);
 void sub_144851210(void);

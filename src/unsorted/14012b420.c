@@ -6,8 +6,8 @@
 void *sub_14012b420(struct s_14012b420_0 *a1, void *a2)
 {
     uint32_t v1;
-    void *v2;
-    uint8_t v3;
+    void *v2, *v3;
+    uint8_t v4;
 
     if ((uint8_t)sub_14501bbd0(a1->f0x11c0_32, a1->f0x1210_8) != 0) {
         v1 = 9;
@@ -37,9 +37,10 @@ void *sub_14012b420(struct s_14012b420_0 *a1, void *a2)
         v1 = 1;
         v2 = (void *)a1 + 2144;
     } else {
-        v3 = (uint8_t)sub_14501bbd0(a1->f0x7a0_32, a1->f0x7f0_8);
-        v1 = (uint64_t)v3 - 1;
-        v2 = (void *)(v3 != 0 ? (uint64_t)a1 + 1856 : 0);
+        v3 = (void *)a1 + 1856;
+        v4 = (uint8_t)sub_14501bbd0(a1->f0x7a0_32, a1->f0x7f0_8);
+        v1 = (uint64_t)v4 - 1;
+        v2 = v4 != 0 ? v3 : NULL;
     }
     *(uint32_u *)a2 = v1;
     return v2;

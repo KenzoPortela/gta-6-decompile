@@ -126,7 +126,7 @@ struct s_14149e090_0 *sub_14149e090(struct s_14149e090_0 *a1, struct s_14149e090
     return a1;
 }
 
-int32_t sub_14149e120(struct s_14149e120_0 *a1, struct s_14149e120_1 *a2)
+void sub_14149e120(struct s_14149e120_0 *a1, struct s_14149e120_1 *a2)
 {
     uint32_t v1, v2;
     uint64_t v3, v7, v9;
@@ -172,5 +172,5 @@ int32_t sub_14149e120(struct s_14149e120_0 *a1, struct s_14149e120_1 *a2)
     a1->f0x8_64 = a2->f0x8_64;
     a2->f0x8_64 = 0;
     a2->f0x0_32 = 0;
-    return 0;
+    return;
 }

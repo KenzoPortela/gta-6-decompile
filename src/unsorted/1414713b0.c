@@ -10,7 +10,7 @@
 #include "unsorted/145ea6120.h"
 #include "unsorted/145ea6180.h"
 
-void sub_1414713b0(void)
+int32_t sub_1414713b0(void)
 {
     struct s_1414713b0_33 *v1;
 
@@ -42,5 +42,5 @@ void sub_1414713b0(void)
     v1->f0x3f8_64 = 0;
     v1->f0x400_32 = 0;
     memset((void *)v1 + 488, 0, 524);
-    sub_1455dc7f4(sub_145ea6180); return;
+    return sub_1455dc7f4(sub_145ea6180);
 }

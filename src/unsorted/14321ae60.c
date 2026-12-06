@@ -11,7 +11,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/14507f990.h"
 
-void sub_14321ae60(void *a1)
+uint64_t sub_14321ae60(void *a1)
 {
     struct s_14321ae60_32 *v1;
     uint64_t v2, v4, v5, v12, v13, v16, v20;
@@ -40,20 +40,20 @@ void sub_14321ae60(void *a1)
     }
     v6 = v1->f0x8_32;
     if (v6 == 0) {
-        return;
+        return (uint64_t)v1;
     }
     v7 = v1->f0x10_32;
     if (v7 == 0) {
-        return;
+        return (uint64_t)v1;
     }
     v8 = v1->f0x18_32;
     if (v8 < 0) {
-        return;
+        return (uint64_t)v1;
     }
-    sub_14421d980(sub_14507f990(), &local_74, v6);
+    v1 = (struct s_14321ae60_32 *)sub_14421d980(sub_14507f990(), &local_74, v6);
     v9 = local_74;
     if (v9 == 0) {
-        return;
+        return (uint64_t)v1;
     }
     sub_1441f92a0(v6, v7, (uint32_t)v8);
     v10 = v3->f0x18_32;
@@ -96,8 +96,9 @@ L_b16:
         v14->f0x0_32 = v18;
         v16 = v14->f0x4_32;
     }
+    v1 = (struct s_14321ae60_32 *)(uint64_t)(uint32_t)v16;
     v14->f0x4_32 = v16 + 1;
-    *(uint32_u *)(v17 + ((uint64_t)(uint32_t)v16 << 3)) = v7;
-    *(uint32_u *)(v17 + ((uint64_t)(uint32_t)v16 << 3) + 4) = v8;
-    return;
+    *(uint32_u *)(v17 + ((uint64_t)v1 << 3)) = v7;
+    *(uint32_u *)(v17 + ((uint64_t)v1 << 3) + 4) = v8;
+    return (uint64_t)v1;
 }

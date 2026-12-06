@@ -132,6 +132,7 @@ int32_t sub_140346240(void)
 void sub_140346300(struct s_140346300_0 *a1)
 {
     struct s_140346300_32 *v1;
+    void *v2, *v3, *v4, *v5, *v6, *v7, *v8;
     uint32_t local_34;
     uint32_t local_30;
     uint32_t local_2c;
@@ -144,18 +145,25 @@ void sub_140346300(struct s_140346300_0 *a1)
     if (v1 == NULL) {
         return;
     }
+    v2 = (void *)a1 + 72;
     sub_144dd3330(v1->f0x28_32, &local_1c);
-    sub_144f86e10((void *)a1 + 72, local_1c);
+    sub_144f86e10(v2, local_1c);
+    v3 = (void *)a1 + 128;
     sub_144dd3330(*(uint32_u *)(a1->f0x10_64 + 44), &local_20);
-    sub_144f86e10((void *)a1 + 128, local_20);
+    sub_144f86e10(v3, local_20);
+    v4 = (void *)a1 + 184;
     sub_144dd3330(*(uint32_u *)(a1->f0x10_64 + 48), &local_24);
-    sub_144f86e10((void *)a1 + 184, local_24);
+    sub_144f86e10(v4, local_24);
+    v5 = (void *)a1 + 240;
     sub_144dd3330(*(uint32_u *)(a1->f0x10_64 + 52), &local_28);
-    sub_144f86e10((void *)a1 + 240, local_28);
+    sub_144f86e10(v5, local_28);
+    v6 = (void *)a1 + 296;
     sub_144dd3330(*(uint32_u *)(a1->f0x10_64 + 48), &local_2c);
-    sub_144f86e10((void *)a1 + 296, local_2c);
+    sub_144f86e10(v6, local_2c);
+    v7 = (void *)a1 + 352;
     sub_144dd3330(*(uint32_u *)(a1->f0x10_64 + 52), &local_30);
-    sub_144f86e10((void *)a1 + 352, local_30);
+    sub_144f86e10(v7, local_30);
+    v8 = (void *)a1 + 408;
     sub_144dd3330(*(uint32_u *)(a1->f0x10_64 + 72), &local_34);
-    sub_144f86e10((void *)a1 + 408, local_34); return;
+    sub_144f86e10(v8, local_34); return;
 }

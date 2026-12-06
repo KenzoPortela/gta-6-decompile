@@ -33,7 +33,7 @@ void sub_141475380(struct s_141475380_0 *a1)
 void sub_1414753f0(struct s_1414753f0_0 *a1, uint32_t a2, void *a3)
 {
     void *v1, *v2, *v4;
-    uint64_t v3, v6, v7;
+    uint64_t v3, v6, v7, v8;
     struct s_1414753f0_33 *v5;
     uint8_t local_51[17];
 
@@ -48,10 +48,11 @@ void sub_1414753f0(struct s_1414753f0_0 *a1, uint32_t a2, void *a3)
         v5 = *(ptr_u *)(*(uint64_u *)&local_51[1] + 200);
         if (v5 == v2) goto continue_b7;
         v6 = *(uint64_u *)(v4 + 8);
+        v7 = (uint64_t)(uint32_t)v3 << 5;
         do {
-            v7 = *(uint64_u *)(v5->f0x38_64 + ((uint64_t)(uint32_t)v3 << 5) + 24);
-            if (v7 != 0) {
-                sub_142101500(a1, local_51, v7, v6, (uint32_t)v3, 0);
+            v8 = *(uint64_u *)(v5->f0x38_64 + v7 + 24);
+            if (v8 != 0) {
+                sub_142101500(a1, local_51, v8, v6, (uint32_t)v3, 0);
             }
             v5 = (struct s_1414753f0_33 *)v5->f0x78_64;
         } while (v5 != v2);
@@ -64,7 +65,7 @@ void sub_1414753f0(struct s_1414753f0_0 *a1, uint32_t a2, void *a3)
 void sub_1414754a0(struct s_1414754a0_0 *a1, uint32_t a2, void *a3)
 {
     void *v1, *v2, *v4;
-    uint64_t v3, v6, v7;
+    uint64_t v3, v6, v7, v8;
     struct s_1414754a0_33 *v5;
     uint8_t local_51[17];
 
@@ -79,10 +80,11 @@ void sub_1414754a0(struct s_1414754a0_0 *a1, uint32_t a2, void *a3)
         v5 = *(ptr_u *)(*(uint64_u *)&local_51[1] + 200);
         if (v5 == v2) goto continue_b7;
         v6 = *(uint64_u *)(v4 + 8);
+        v7 = (uint64_t)(uint32_t)v3 << 5;
         do {
-            v7 = *(uint64_u *)(v5->f0x48_64 + ((uint64_t)(uint32_t)v3 << 5) + 24);
-            if (v7 != 0) {
-                sub_142101500(a1, local_51, v7, v6, (uint32_t)v3, 0);
+            v8 = *(uint64_u *)(v5->f0x48_64 + v7 + 24);
+            if (v8 != 0) {
+                sub_142101500(a1, local_51, v8, v6, (uint32_t)v3, 0);
             }
             v5 = (struct s_1414754a0_33 *)v5->f0x78_64;
         } while (v5 != v2);
@@ -95,7 +97,7 @@ void sub_1414754a0(struct s_1414754a0_0 *a1, uint32_t a2, void *a3)
 void sub_141475550(struct s_141475550_0 *a1, uint32_t a2, void *a3)
 {
     void *v1, *v2, *v4;
-    uint64_t v3, v6, v7;
+    uint64_t v3, v6, v7, v8;
     struct s_141475550_33 *v5;
     uint8_t local_51[17];
 
@@ -110,10 +112,11 @@ void sub_141475550(struct s_141475550_0 *a1, uint32_t a2, void *a3)
         v5 = *(ptr_u *)(*(uint64_u *)&local_51[1] + 200);
         if (v5 == v2) goto continue_b7;
         v6 = *(uint64_u *)(v4 + 8);
+        v7 = (uint64_t)(uint32_t)v3 << 5;
         do {
-            v7 = *(uint64_u *)(v5->f0x40_64 + ((uint64_t)(uint32_t)v3 << 5) + 24);
-            if (v7 != 0) {
-                sub_142101500(a1, local_51, v7, v6, (uint32_t)v3, 1);
+            v8 = *(uint64_u *)(v5->f0x40_64 + v7 + 24);
+            if (v8 != 0) {
+                sub_142101500(a1, local_51, v8, v6, (uint32_t)v3, 1);
             }
             v5 = (struct s_141475550_33 *)v5->f0x78_64;
         } while (v5 != v2);

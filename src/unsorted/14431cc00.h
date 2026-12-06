@@ -19,7 +19,7 @@ extern "C" {
 #define s_14431ce80_39 s_144314970_42
 #define s_14431ce80_40 s_140050480_35
 #define s_14431d030_32 s_140003c30_33
-#define s_14431d030_33 s_1402018a0_1
+#define s_14431d030_33 s_140213530_1
 #define s_14431d120_36 s_140003c30_33
 #define s_14431d120_38 s_144315220_32
 #define s_14431d120_39 s_1434953f0_32
@@ -35,7 +35,7 @@ _Static_assert(sizeof(struct class_1465c58b0_vtbl) == 104, "");
     uint8_t f0x38_8;
 struct class_1465c58b0 { union { struct class_1465c58b0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465c58b0 
 #ifdef __cplusplus
-struct class_1465c58b0 * ctor(struct class_1465c5d30 *a2, void *a3); struct class_1465c58b0 * vf3(uint32_t a2); void ctor_2(); void vf12(); void vf8();
+struct class_1465c58b0 * ctor(struct class_1465c5d30 *a2, void *a3); struct class_1465c58b0 * vf3(uint32_t a2); struct class_1465c58b0 * vf8(); void ctor_2(); void vf12();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465c58b0) == 57, "");
@@ -72,13 +72,15 @@ struct s_14431d120_35 {
     union { uint32_t f0x7c_32; float f0x7c_f32; };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14431d120_35) == 128, "");
-#define s_14431ce30_32 class_1465c58b0
+#define s_14431ce30_16 class_1465c58b0
 #define s_14431d030_0 class_1465c58b0
 #define s_14431cc00_32 class_146628a10
 #define s_14431cd60_32 class_146628a10
 
 struct class_1465c58b0;
 struct class_1465c5d30;
+#define s_14431ce30_16 class_1465c58b0
+struct class_1465c58b0;
 struct s_14431cff0_0;
 #define s_14431d030_0 class_1465c58b0
 struct class_1465c58b0;
@@ -91,7 +93,7 @@ int8_t class_1465c5d30__vf5(uint64_t a1, uint32_t a2);
 void *class_1465c5d30__vf6(uint64_t a1, void *a2);
 int8_t class_1465c58b0__vf0(uint64_t a1, uint32_t a2);
 void *class_1465c58b0__vf1(uint64_t a1, void *a2);
-int8_t sub_14431cff0(struct s_14431cff0_0 *a1, float a2, float a3);
+void sub_14431cff0(struct s_14431cff0_0 *a1, float a2, float a3);
 void sub_14431d030(struct s_14431d030_0 *a1);
 int32_t sub_14431d120(struct s_14431d120_0 *a1);
 void sub_14431d9b0(struct s_14431d9b0_0 *a1);

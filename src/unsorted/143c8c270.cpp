@@ -18,13 +18,13 @@ void class_14653d9a0::sub_143c8c270()
     struct s_140997540_0 *v4;
 
     v1 = (void *)(this->f0x8_64 & 0xfffffffffffffff0);
-    v2 = (struct s_143c8c270_32 *)sub_144e59150(*(uint32_u *)(((char *)(v1)) + 156));
+    v2 = (struct s_143c8c270_32 *)sub_144e59150(*(uint32_u *)(v1 + 156));
     if (v2 != NULL) {
         v3 = v2->f0x160_32;
         if (v3 != 0) {
-            sub_140004b40(((struct s_140004b40_0 *)(&g_149e40620)));
-            v4 = (struct s_140997540_0 *)sub_141ad1590(((struct s_14041b2e0_0 *)(*(uint64_u *)&g_14a9e8908)), v3);
-            sub_144d9dab0(((struct s_140004b40_0 *)(&g_149e40620)));
+            sub_140004b40(&g_149e40620);
+            v4 = (struct s_140997540_0 *)sub_141ad1590(*(uint64_u *)&g_14a9e8908, v3);
+            sub_144d9dab0(&g_149e40620);
             this->f0xa50_64 = (uint64_t)v4;
             if (v4 == NULL) {
                 return;

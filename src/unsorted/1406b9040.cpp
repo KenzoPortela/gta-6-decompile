@@ -10,7 +10,7 @@ int32_t class_1463a3430::vf4(struct s_1404bed30_32 *a2)
     void *v1;
 
     v1 = (void *)a2->f0xc8_64;
-    if (__builtin_expect(!!(v1 != NULL), 1)) {
+    if (v1 != NULL) {
         self = (struct class_1463a3430 *)self->f0x10_64;
         if (self == NULL) {
             rax = 0;

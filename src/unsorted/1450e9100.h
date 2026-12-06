@@ -15,7 +15,7 @@ extern uint8_t g_149f36234[];
 extern uint8_t g_149f36238[];
 extern uint8_t g_149f3623c[];
 
-float sub_1450e9100(void *a1, float a2, uint32_t a3, float a4, uint32_t a5, uint64_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint16_t a10, uint32_t a11, uint32_t a12, uint32_t a13, uint64_t a14);
+void sub_1450e9100(void *a1, float a2, uint32_t a3, float a4, uint32_t a5, uint64_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint16_t a10, uint32_t a11, uint32_t a12, uint32_t a13, uint64_t a14);
 
 #ifdef __cplusplus
 }

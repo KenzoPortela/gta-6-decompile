@@ -26,10 +26,13 @@ int32_t sub_1413c9c50(struct s_1413c9c50_0 *a1)
     v3 = *(ptr_u *)&g_149eddc80;
     v4 = v1 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-    if ((v1 ^ v5) <= 0x1ffff && (v6 = v3->f0x30_32, (v5 & v6) == v6)) {
-        v7 = (void *)v3->f0x0_64;
-        if (v7 != NULL) {
-            v2 = (uint32_t)sub_1413c9cd0(v7 + v4 * v3->f0x8_32);
+    if ((v1 ^ v5) <= 0x1ffff) {
+        v6 = v3->f0x30_32;
+        if ((v5 & v6) == v6) {
+            v7 = (void *)v3->f0x0_64;
+            if (v7 != NULL) {
+                v2 = (uint32_t)sub_1413c9cd0(v7 + v4 * v3->f0x8_32);
+            }
         }
     }
     sub_144d9dab0(&g_147bc1488);
@@ -56,7 +59,7 @@ int32_t sub_1413c9cd0(struct s_1413c9cd0_0 *a1)
     do {
         v6 = *(ptr_u *)(a1->f0x8_64 + (v4 << 3));
         if (v6 == NULL) goto continue_b5;
-        if ((uint8_t)VCALL(v6, 2)(v6)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 2))(v6)   == 0) {
             v3 = 0;
             break;
         }

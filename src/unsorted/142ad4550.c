@@ -3,9 +3,9 @@
 #include "unsorted/142ad4550.h"
 #include "unsorted/140007b80.h"
 
-void class_14632dfd0__vf5(uint64_t a1, struct s_142ad4550_1 *a2)
+uint64_t class_14632dfd0__vf5(uint64_t a1, struct s_142ad4550_1 *a2)
 {
-    uint64_t v1, v2, v3, v4;
+    uint64_t v1, v2, v3, v4, v5;
     uint32_t local_10;
     uint32_t local_c;
 
@@ -21,9 +21,9 @@ void class_14632dfd0__vf5(uint64_t a1, struct s_142ad4550_1 *a2)
     v3 = a2->f0x0_64;
     v4 = a2->f0x8_64;
     if (v3 == 0) {
-        ((fn_t)v4)(&local_10);
+        v5 = ((fn_t)v4)(&local_10);
     } else {
-        ((fn_t)v4)(v3, &local_10);
+        v5 = ((fn_t)v4)(v3, &local_10);
     }
-    return;
+    return v5;
 }

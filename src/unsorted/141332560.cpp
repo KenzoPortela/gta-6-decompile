@@ -8,10 +8,10 @@
 
 struct class_146622e80 *sub_141332560(struct class_146622e80 *a1, uint32_t a2)
 {
-    a1->vt = ((struct class_146622e80_vtbl *)((void *)&g_146622e80));
+    a1->vt = (void *)&g_146622e80;
     ((struct class_1466c7160 *)((struct class_1466c7160 *)a1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(a1)));
+        sub_144d9c130(a1, 48);
     }
     return a1;
 }

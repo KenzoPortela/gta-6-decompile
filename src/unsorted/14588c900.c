@@ -7,21 +7,22 @@
 
 void sub_14588c900(uint64_t a1)
 {
-    uint32_t v1;
+    uint32_t v1, v3;
     uint64_t v2;
-    void *v3;
+    void *v4;
 
     if ((uint8_t)sub_14588c960(a1) == 0) {
         v1 = *(uint32_u *)&g_1475a4154;
         if (v1 != *(uint32_u *)&g_1475a4150) {
             v2 = v1;
         } else {
-            sub_14588c9a0((v1 > 1 ? v1 >> 1 : 1) + v1);
+            v3 = v1 >> 1;
+            sub_14588c9a0((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
             v2 = *(uint32_u *)&g_1475a4154;
         }
-        v3 = *(ptr_u *)&g_1475a4158;
+        v4 = *(ptr_u *)&g_1475a4158;
         *(uint32_u *)&g_1475a4154 = v2 + 1;
-        *(uint64_u *)(v3 + ((uint64_t)(uint32_t)v2 << 3)) = a1;
+        *(uint64_u *)(v4 + ((uint64_t)(uint32_t)v2 << 3)) = a1;
     }
     return;
 }

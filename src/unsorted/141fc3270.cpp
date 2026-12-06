@@ -8,12 +8,12 @@
 #include "unsorted/144ecf830.h"
 #include "unsorted/14519f120.h"
 
-void class_14632dbd0::vf1(struct s_140466780_0 *a2)
+uint64_t class_14632dbd0::vf1(struct s_140466780_0 *a2)
 {
-    uint64_t v1, v4;
+    uint64_t v1, v3, v5;
     uint16_t v2;
-    void *v3, *v5;
-    struct class_146600350 *v6;
+    void *v4, *v6;
+    struct class_146600350 *v7;
     uint8_t local_128[258];
 
     v1 = *(uint64_u *)&g_14ab56e38;
@@ -30,31 +30,31 @@ void class_14632dbd0::vf1(struct s_140466780_0 *a2)
     *(v256_u *)&local_128[184] = v256(0, 0, 0, 0);
     *(v256_u *)&local_128[216] = v256(0, 0, 0, 0);
     *(uint8_t *)&local_128[257] = 1;
-    sub_144ed0120(local_128, 0, ((void *)(v1)));
+    sub_144ed0120(local_128, 0, v1);
     v2 = this->f0x30_16;
     if (v2 == 0) {
-        sub_140466780(a2);
-        return;
+        v3 = sub_140466780(a2);
+        return v3;
     }
-    v3 = (void *)this->f0x28_64;
-    v4 = (uint32_t)v2 << 4;
+    v4 = (void *)this->f0x28_64;
+    v5 = (uint32_t)v2 << 4;
     for (;;) {
-        v5 = *(ptr_u *)v3;
-        if (v5 == NULL) goto continue_b5;
-        v6 = ((struct class_146600350 *)(*(ptr_u *)(((char *)(v3)) + 8)));
-        if (v6 == NULL) break;
-        if ((uint8_t)sub_14519fae0(v6, ((struct s_1400704c0_1 *)(local_128))) != 0) {
-            v5 = *(ptr_u *)v3;
+        v6 = *(ptr_u *)v4;
+        if (v6 == NULL) goto continue_b5;
+        v7 = *(ptr_u *)(v4 + 8);
+        if (v7 == NULL) break;
+        if ((uint8_t)sub_14519fae0(v7, local_128) != 0) {
+            v6 = *(ptr_u *)v4;
             break;
         }
     continue_b5:
-        if (v4 == 16) {
-            sub_140466780(a2);
-            return;
+        if (v5 == 16) {
+            v3 = sub_140466780(a2);
+            return v3;
         }
-        v3 = ((char *)(v3)) + 16;
-        v4 = v4 - 16;
+        v4 = v4 + 16;
+        v5 = v5 - 16;
     }
-    VCALL(v5, 1)(v5);
-    return;
+    v3 = VCALL(v6, 1)(v6);
+    return v3;
 }

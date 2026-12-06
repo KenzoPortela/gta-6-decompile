@@ -28,7 +28,10 @@ int32_t sub_141be68f0(struct s_141be68f0_0 *a1)
     }
     v2 = *(ptr_u *)&g_14abb6918;
     v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
-    if ((~v3 & v2->f0x30_32) != 0 || (v3 & 0x7fe0000) != (v1 & 0xfffe0000)) {
+    if ((~v3 & v2->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v3 & 0x7fe0000) != (v1 & 0xfffe0000)) {
         return 0;
     }
     if (v2->f0x0_64 == 0) {

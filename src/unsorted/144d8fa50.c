@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/144d8fa50.h"
 
-void sub_144d8fa50(struct s_144d8fa50_0 *a1, void *a2, uint64_t a3, int32_t a4)
+int32_t sub_144d8fa50(struct s_144d8fa50_0 *a1, void *a2, uint64_t a3, int32_t a4)
 {
     uint32_t v1, v5;
     void *v2, *v4;
@@ -11,7 +11,7 @@ void sub_144d8fa50(struct s_144d8fa50_0 *a1, void *a2, uint64_t a3, int32_t a4)
 
     v1 = a1->f0x74_32;
     if (((v1 == 0) | (a4 < 1)) != 0) {
-        return;
+        return v1;
     }
     v2 = *(ptr_u *)(a1->f0x250_64 + 48);
     v3 = 0;
@@ -27,5 +27,5 @@ void sub_144d8fa50(struct s_144d8fa50_0 *a1, void *a2, uint64_t a3, int32_t a4)
         } while (v5 != 0);
         v3 = v3 + 1;
     } while (v3 != (uint32_t)a4);
-    return;
+    return v1;
 }

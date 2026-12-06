@@ -6,7 +6,7 @@
 #include "unsorted/14015dbd0.h"
 #include "unsorted/144e7c540.h"
 
-int32_t sub_14053e950(struct class_14651ca30 *a1, void *a2)
+void sub_14053e950(struct class_14651ca30 *a1, void *a2)
 {
     struct s_14053e950_32 *v1;
     uint32_t v2, v5;
@@ -20,5 +20,5 @@ int32_t sub_14053e950(struct class_14651ca30 *a1, void *a2)
     v4 = *(ptr_u *)&g_1499aad70;
     v5 = v4->f0x8_32;
     v6 = ((uint64_t)a2 - v4->f0x0_64) / v5;
-    return sub_144e7c6d0(*(uint64_u *)(a1->f0x440_64 + 80), v6, v5);
+    sub_144e7c6d0(*(uint64_u *)(a1->f0x440_64 + 80), v6, v5); return;
 }

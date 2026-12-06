@@ -3,10 +3,9 @@
 #include "unsorted/142459540.h"
 #include "unsorted/14013b5a0.h"
 
-float sub_142459540(struct s_142459540_0 *a1, struct s_142459540_1 *a2, uint128_t a3)
+void sub_142459540(struct s_142459540_0 *a1, struct s_142459540_1 *a2, uint128_t a3)
 {
-    uint32_t v1, v2;
-    uint128_t v3;
+    uint32_t v1, v2, v3;
 
     v1 = (uint32_t)sub_1424595c0(a3, a2->f0x0_32, a2->f0x4_32);
     a1->f0x0_32 = v1;
@@ -14,11 +13,11 @@ float sub_142459540(struct s_142459540_0 *a1, struct s_142459540_1 *a2, uint128_
     v2 = (uint32_t)sub_1424595c0(a3, a2->f0x8_32, a2->f0xc_32);
     a1->f0x8_32 = v2;
     a1->f0xc_32 = v2;
-    v3 = sub_1424595c0(a3, a2->f0x10_32, a2->f0x14_32);
+    v3 = (uint32_t)sub_1424595c0(a3, a2->f0x10_32, a2->f0x14_32);
     a1->f0x10_32 = v3;
     a1->f0x14_32 = v3;
     a1->f0x134_8 = 1;
-    return as_f32((uint32_t)v3);
+    return;
 }
 
 float sub_1424595c0(float a1, uint128_t a2, uint128_t a3)

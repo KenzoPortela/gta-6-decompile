@@ -17,7 +17,7 @@ int8_t sub_140116100(struct s_144e258f0_0 *a1, uint32_t a2)
     int16_t v9;
     uint128_t v10;
     uint32_t v12, v13, v14;
-    uint16_t v15;
+    uint16_t v15, v16;
 
     v1 = (struct s_140116100_32 *)sub_144e258f0(a1);
     if (v1 == NULL) {
@@ -57,13 +57,18 @@ int8_t sub_140116100(struct s_144e258f0_0 *a1, uint32_t a2)
     }
     v14 = v12;
     v15 = v13 - 1;
-    do {
+    for (;;) {
         v5 = sub_144e3f970(v3, (uint16_t)v14);
+        v16 = v15 - 1;
         if ((uint8_t)v5 != 0) {
             return v5;
         }
-        v14 = v14 + 1;
-        v15 = v15 - 1;
-    } while (v15 != 0xffff);
+        if (v15 != 0) {
+            v14 = v14 + 1;
+            v15 = v16;
+        } else {
+            break;
+        }
+    }
     return v5;
 }

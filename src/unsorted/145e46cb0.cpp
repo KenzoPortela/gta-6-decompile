@@ -12,6 +12,6 @@ void sub_145e46cb0(uint64_t a1, struct class_146621670 *a2)
     }
     a2->f0x8_32 = 0xffff0000;
     a2->f0xc_8 = 1;
-    a2->vt = ((struct class_146621670_vtbl *)((void *)&g_146621670));
+    a2->vt = (void *)&g_146621670;
     ((struct class_14634aba8 *)((struct class_14634aba8 *)((uint64_t)a2 + 24)))->ctor(); return;
 }

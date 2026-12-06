@@ -7,7 +7,7 @@
 #include "unsorted/143237060.h"
 #include "unsorted/144171a20.h"
 
-int8_t class_1465af8e0::vf38(struct s_1400044d0_32 *a2, void *a3)
+int8_t class_1465af8e0::vf38(struct s_1400044d0_16 *a2, void *a3)
 {
     uint128_t v1, v3, v4;
     uint32_t v2;
@@ -31,9 +31,9 @@ int8_t class_1465af8e0::vf38(struct s_1400044d0_32 *a2, void *a3)
     *(uint32_u *)&local_48[16] = v2;
     *(uint32_u *)&local_48[20] = 0x3f000000;
     if (this->f0x18_32 == 0) {
-        sub_140352630(((struct s_140049ac0_43 *)(local_48)), ((char *)((void *)this)) + 1416, &local_4c, __noarg);
+        sub_140352630(local_48, (void *)this + 1416, &local_4c, __noarg);
     }
-    v6 = (struct s_144194340_32 *)sub_140352630(((struct s_140049ac0_43 *)(local_48)), ((char *)((void *)this)) + 1416, &local_4c, __noarg);
+    v6 = (struct s_144194340_32 *)sub_140352630(local_48, (void *)this + 1416, &local_4c, __noarg);
     if ((uint8_t)(uint64_t)v6 != 0) {
         v6 = (struct s_144194340_32 *)this->f0x580_64;
         if (a2->f0x8_f32 > as_f32(local_4c) - v6->f0x344_f32) {

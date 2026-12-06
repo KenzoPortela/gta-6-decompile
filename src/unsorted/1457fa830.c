@@ -28,7 +28,7 @@ void sub_1457fa830(struct s_1457fa830_0 *a1, uint32_t a2)
     v5 = (uint64_t)a2 << 3;
     v6 = *(uint64_u *)(a1->f0x3818_64 + v5);
     if (v6 != 0) {
-        sub_144d9c130(v6);
+        sub_144d9c130(v6, 160);
     }
     v7 = sub_144f97130(928);
     if (v7 != 0) {

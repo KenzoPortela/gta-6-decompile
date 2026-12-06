@@ -29,7 +29,7 @@ _Static_assert(sizeof(struct s_145b6c200_0) == 992, "");
 
 struct s_145b6c200_0;
 
-void sub_145b6c1d0(void);
+struct s_145b6c200_0 *sub_145b6c1d0(void);
 struct s_145b6c200_0 *sub_145b6c200(struct s_145b6c200_0 *a1);
 
 #ifdef __cplusplus

@@ -13,8 +13,8 @@ void *sub_140be3e50(struct s_140be3e50_0 *a1)
 {
     uint32_t v1, v3, v5, v8, v9;
     struct s_140be3e50_32 *v2;
-    uint64_t v4, v6, v10;
-    void *v7, *v11;
+    uint64_t v4, v6, v10, v11;
+    void *v7, *v12;
     uint32_t local_30;
     uint32_t local_2c;
 
@@ -42,14 +42,15 @@ void *sub_140be3e50(struct s_140be3e50_0 *a1)
     if (v8 == 0) {
         return v7;
     }
-    v10 = 0;
+    v10 = ((uint64_t)v8 << 3) + ((uint64_t)v8 << 4);
+    v11 = 0;
     for (;;) {
-        v11 = v7 + v10;
-        if (*(uint32_u *)v11 == v9) break;
-        v10 = v10 + 24;
-        if (((uint64_t)v8 << 3) + ((uint64_t)v8 << 4) == v10) {
+        v12 = v7 + v11;
+        if (*(uint32_u *)v12 == v9) break;
+        v11 = v11 + 24;
+        if (v10 == v11) {
             return v7;
         }
     }
-    return v11;
+    return v12;
 }

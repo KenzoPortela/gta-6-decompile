@@ -16,7 +16,7 @@ int8_t class_14628f0c0::vf55(struct s_1400016d0_33 *a2)
     if (a2 == NULL) {
         v1 = (uint8_t)(uint64_t)this;
     } else {
-        v2 = (struct s_144fe0120_0 *)sub_145245780(((struct class_14626b050 *)(this)));
+        v2 = (struct s_144fe0120_0 *)sub_145245780(this);
         if (v2 == NULL) {
             v1 = __clobbered_rcx;
         } else {

@@ -52,11 +52,12 @@ void sub_1417af740(struct class_1463b0020 *a1, struct class_1463b4f30 *a2, struc
             v8 = *(ptr_u *)(local_258 + (v7 << 3) + 32);
             if (v8 != NULL && (int8_t)v8->f0x145_8 < 0) {
                 a1->f0x70_8 = a1->f0x70_8 | 0x10;
-                break;
+                goto L_b9;
             }
             v7 = v7 + 1;
         } while ((uint64_t)v6 != v7);
     }
+L_b9:
     if ((uint8_t)sub_145d246d0(a3) != 0) {
         a1->f0x70_8 = a1->f0x70_8 | 0x40;
     }

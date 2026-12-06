@@ -79,19 +79,20 @@ void sub_145afb2e0(struct s_145afb2e0_0 *a1)
 
 void sub_145afb360(void *a1, uint16_t a2)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     if (a2 == 0) {
         return;
     }
-    v1 = 0;
+    v1 = (uint32_t)a2 << 3;
+    v2 = 0;
     for (;;) {
-        v2 = *(uint64_u *)(a1 + v1);
-        if (v2 != 0) {
-            sub_144d9c130(v2);
+        v3 = *(uint64_u *)(a1 + v2);
+        if (v3 != 0) {
+            sub_144d9c130(v3, 24);
         }
-        v1 = v1 + 8;
-        if ((uint32_t)a2 << 3 == v1) break;
+        v2 = v2 + 8;
+        if (v1 == v2) break;
     }
     return;
 }

@@ -14,9 +14,8 @@ void sub_14134acc0(struct s_14134acc0_0 *a1, struct class_14638d570 *a2)
     v2 = a1->f0x0_64;
     for (;;) {
         *(uint16_u *)a2 = (uint16_t)(v2 >> 32);
-        v3 = a1->f0x0_64;
+        v3 = atomic_cas64((uint64_t)a1, v2, (uint32_t)(v2 + 1) | (((v2 & 0xffff000000000000) | v1) + 0x1000000000000));
         v4 = v2 == v3;
-        a1->f0x0_64 = v4 ? (uint32_t)(v2 + 1) | (((v2 & 0xffff000000000000) | v1) + 0x1000000000000) : v3;
         if (v2 != v3) {
             v2 = v4 ? v2 : v3;
         } else {

@@ -57,8 +57,8 @@ struct s_141b510d0_0 *sub_141b510d0(struct s_141b510d0_0 *a1, struct s_141b510d0
 
 int32_t sub_141b51110(struct s_141485670_0 *a1, void *a2, struct s_141191ba0_0 *a3)
 {
-    struct s_141b51110_32 *v1;
-    uint32_t v2;
+    uint32_t v1;
+    struct s_141b51110_32 *v2;
     uint64_t v3, v4, v7, v8, v9, v10, v11, v12;
     struct s_141b51110_33 *v5;
     void *v6;
@@ -66,18 +66,16 @@ int32_t sub_141b51110(struct s_141485670_0 *a1, void *a2, struct s_141191ba0_0 *
     uint32_t local_40;
 
     sub_141485640(a1);
-    v1 = *(ptr_u *)a2;
+    v1 = ((uint64_t)a2 & 0xffffffffffffff00) | 1;
+    v2 = *(ptr_u *)a2;
     for (;;) {
-        if (v1 == NULL) {
-            v2 = ((uint64_t)a2 & 0xffffffffffffff00) | 1;
-            break;
-        }
-        v3 = VCALL(v1, 7)(v1);
+        if (v2 == NULL) break;
+        v3 = VCALL(v2, 7)(v2);
         v4 = (uint32_t)v3;
         v5 = (struct s_141b51110_33 *)sub_141191ba0(a3, (uint32_t)v3);
-        v6 = (void *)v1->f0x0_64;
+        v6 = (void *)v2->f0x0_64;
         if (v5 == NULL) {
-            v7 = VTCALL(v6, 3)(v1, v4);
+            v7 = VTCALL(v6, 3)(v2, v4);
             local_40 = v3;
             local_48 = v7;
             sub_1402675a0(&g_146cb4b88, 4, __noarg, 3979, 0x1fccd182, 56);
@@ -86,8 +84,8 @@ int32_t sub_141b51110(struct s_141485670_0 *a1, void *a2, struct s_141191ba0_0 *
             v10 = 3979;
             v11 = 0xfbd36cda;
         } else {
-            if ((uint8_t)VTCALL(v6, 11)(v1, v5, v4)   != 0) goto continue_141b51172;
-            v12 = VCALL(v1, 3)(v1);
+            if (((uint8_t (*)(FD_ANYARGS))VTCALL(v6, 11))(v2, v5, v4)   != 0) goto continue_141b51172;
+            v12 = VCALL(v2, 3)(v2);
             local_40 = v3;
             local_48 = v12;
             sub_1402675a0(&g_146cb4b88, 4, __noarg, 3980, 0xc0feaa56, 56);
@@ -101,7 +99,7 @@ int32_t sub_141b51110(struct s_141485670_0 *a1, void *a2, struct s_141191ba0_0 *
     continue_141b51172:
         v5->f0x18_64 = 0;
         sub_141758140(a1, v5);
-        v1 = (struct s_141b51110_32 *)v1->f0x18_64;
+        v2 = (struct s_141b51110_32 *)v2->f0x18_64;
     }
-    return v2;
+    return v1;
 }

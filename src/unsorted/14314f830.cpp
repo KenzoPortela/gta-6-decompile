@@ -17,12 +17,12 @@ int8_t class_14671db60::vf2(struct s_140241ae0_1 *a2)
     uint32_t local_24;
     uint64_t local_20;
 
-    sub_140240750(((struct class_1463cd830 *)(a2->f0x18_64)), &local_20, this->f0x10_32, 1, 0);
+    sub_140240750(a2->f0x18_64, &local_20, this->f0x10_32, 1, 0);
     v1 = (struct s_14314f830_32 *)local_20;
     if (v1 == NULL) {
         return 0;
     }
-    if ((uint32_t)VCALL(v1, 6)(v1)   != 2) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v1, 6))(v1)   != 2) {
         return 0;
     }
     v2 = (struct s_14314f830_33 *)sub_1450fb340(v1->f0x110_32);

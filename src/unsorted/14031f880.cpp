@@ -39,6 +39,7 @@ void class_1461b2670::vf19()
         v3 = (uint8_t)v4 ^ 1;
     }
     if ((((uint8_t)sub_142356570(this) ^ 1) | v3 | (uint8_t)v1) == 0) {
+        v2 = 1;
         *(uint128_t *)local_48 = 0;
         *(uint128_u *)&local_48[12] = 0;
         local_4c = 0;
@@ -47,8 +48,7 @@ void class_1461b2670::vf19()
         if (v5) {
             v6 = ((struct s_14131c200_0 *)(*(ptr_u *)&g_149e24e10));
             ((struct class_1461a9a50 *)((struct class_1461a9a50 *)local_48))->ctor(0x2c790e9c, 0x71c21326);
-            sub_14583f040(v6, ((struct s_14131c280_1 *)(local_48)));
-            v2 = 1;
+            ((int32_t (*)(FD_ANYARGS))sub_14583f040)(v6, local_48, 38);
         } else {
             v2 = 0;
         }

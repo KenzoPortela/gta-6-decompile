@@ -81,7 +81,11 @@ uint64_t sub_144677d20(uint32_t a1)
     v5 = *(ptr_u *)&g_14abbe2e8;
     v6 = v4 & 0x1ffff;
     v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
-    if ((~v7 & v5->f0x30_32) != 0 || (v7 & 0x7fe0000) != (v4 & 0xfffe0000)) {
+    if ((~v7 & v5->f0x30_32) != 0) {
+        v2 = 0;
+        return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
+    }
+    if ((v7 & 0x7fe0000) != (v4 & 0xfffe0000)) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }

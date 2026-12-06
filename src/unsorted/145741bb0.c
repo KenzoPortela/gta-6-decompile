@@ -17,31 +17,32 @@ __regs_t sub_145741bd0(struct class_1463dc000 *a1)
 {
     uint128_t xmm0;
     uint16_t v1;
-    void *v2, *v4;
-    uint64_t v3, v6;
-    struct class_1463dc0e0 *v5;
+    void *v2, *v5;
+    uint64_t v3, v4, v7;
+    struct class_1463dc0e0 *v6;
 
     v1 = a1->f0x38_16;
     if (v1 != 0) {
         v2 = (void *)a1->f0x30_64;
-        v3 = 0;
+        v3 = (uint32_t)v1 << 3;
+        v4 = 0;
         do {
-            v4 = *(ptr_u *)(v2 + v3);
-            VCALL(v4, 4)(v4,   &xmm0);
-            v3 = v3 + 8;
-        } while ((uint32_t)v1 << 3 != v3);
+            v5 = *(ptr_u *)(v2 + v4);
+            VCALL(v5, 4)(v5,   &xmm0);
+            v4 = v4 + 8;
+        } while (v3 != v4);
     }
-    v5 = (struct class_1463dc0e0 *)a1->f0x40_64;
-    if (v5 != NULL) {
-        v5->vt->vf4(v5,   &xmm0);
-        v5 = (struct class_1463dc0e0 *)__clobbered_rcx;
+    v6 = (struct class_1463dc0e0 *)a1->f0x40_64;
+    if (v6 != NULL) {
+        v6->vt->vf4(v6,   &xmm0);
+        v6 = (struct class_1463dc0e0 *)__clobbered_rcx;
     }
-    v6 = *(uint64_u *)&g_14aae3b70;
-    if (*(uint8_t *)(v6 + 428) == 0) {
-        v6 = sub_144da4370(((uint64_t)v5 & 0xffffffffffffff00) | *(uint8_t *)(v6 + 256));
-        if ((uint8_t)v6 == 0) {
+    v7 = *(uint64_u *)&g_14aae3b70;
+    if (*(uint8_t *)(v7 + 428) == 0) {
+        v7 = sub_144da4370(((uint64_t)v6 & 0xffffffffffffff00) | *(uint8_t *)(v7 + 256));
+        if ((uint8_t)v7 == 0) {
             return __tailcall(sub_1411d9b30(a1));
         }
     }
-    return __regs(  v6,   xmm0);
+    return __regs(  v7,   xmm0);
 }

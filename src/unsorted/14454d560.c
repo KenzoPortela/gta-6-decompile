@@ -23,7 +23,7 @@ void sub_14454d560(struct class_14662aab0 *a1, uint128_t a2, uint128_t a3, uint1
     uint8_t local_7e[29];
 
     v1 = *(uint32_u *)(sub_140007d70(a1->f0x40_64) + 156);
-    ((struct s_145020cc0_16 * (*)(FD_ANYARGS))sub_145020cc0)(sub_14506c3d0(v1),   &v2);
+    sub_145020cc0(sub_14506c3d0(v1),   &v2);
     if (as_f32((uint32_t)v2) >= 1.0f) {
         if ((uint8_t)sub_144e6bf20() == 0) {
             return;

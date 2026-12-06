@@ -5,8 +5,6 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1416fe7c0_32 s_1400016d0_33
 #define s_1416fe8e0_0 s_1400016d0_33
-#define s_1416fe7c0_0 s_1401774e0_36
-#define s_1416ff040_0 s_1401774e0_36
 #define s_1416ff040_37 s_1403d5620_0
 #define s_1416ff040_39 s_1403d5620_0
 #define s_1416fe8e0_33 s_1408f6bd0_33
@@ -129,6 +127,8 @@ struct s_1416ff040_36 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1416ff040_36) == 1775, "");
 #define s_1416ff040_33 class_1462e6510
+#define s_1416fe7c0_0 class_1463ca1c0
+#define s_1416ff040_0 class_1463ca1c0
 #define s_1416fe8e0_35 class_146628a10
 #define s_1416fe8e0_36 class_146628a10
 #define s_1416fe8e0_39 class_146628a10
@@ -145,7 +145,7 @@ extern uint32_t g_149e39438;
 int32_t sub_1416fe7c0(struct class_146655fc0 *a1);
 int8_t sub_1416fe8c0(uint32_t a1, uint8_t a2);
 void sub_1416fe8e0(struct s_1416fe8e0_0 *a1, uint32_t a2);
-int32_t sub_1416fec20(struct class_146655fc0 *a1);
+void sub_1416fec20(struct class_146655fc0 *a1);
 void sub_1416ff040(struct class_146655fc0 *a1);
 
 #ifdef __cplusplus

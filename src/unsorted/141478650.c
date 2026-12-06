@@ -27,12 +27,9 @@ void sub_141478650(struct s_141478650_0 *a1, void *a2)
     return;
 }
 
-uint128_t sub_1414786e0(uint128_t a1)
+void sub_1414786e0(uint128_t a1)
 {
-    uint128_t v1;
-
-    v1 = v_eq32x4(a1, a1);
     *(uint32_u *)&g_148d7aba8 = 0xffffffff;
-    *(uint128_u *)&g_148d7ab98 = v1;
-    return v1;
+    *(uint128_u *)&g_148d7ab98 = v_eq32x4(a1, a1);
+    return;
 }

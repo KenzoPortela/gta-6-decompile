@@ -30,7 +30,7 @@ uint64_t sub_145eddcc0(void)
         if (v8 != NULL) {
             do {
                 v9 = (struct s_145eddcc0_32 *)v8->f0x10_64;
-                sub_144d9c130(v8);
+                sub_144d9c130(v8, 24);
                 v6 = v6 - 1;
                 v8 = v9;
             } while (v8 != NULL);

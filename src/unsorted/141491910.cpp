@@ -14,14 +14,13 @@ int32_t class_1464ff7d0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    return ((int32_t)(((int32_t (*)(FD_ANYARGS))sub_141491950)(this->f0x14_32, v1->f0x9c_32)));
+    return sub_141491950(this->f0x14_32, v1->f0x9c_32);
 }
 
-void sub_141491950(uint32_t a1, uint32_t a2)
+int8_t sub_141491950(uint32_t a1, uint32_t a2)
 {
     uint128_t local_18;
 
     local_18 = 0;
-    sub_1451ac800(a1, a2, 0x1ffff, &local_18);
-    return;
+    return sub_1451ac800(a1, a2, 0x1ffff, &local_18);
 }

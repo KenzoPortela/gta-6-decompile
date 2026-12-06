@@ -5,12 +5,12 @@
 #include "unsorted/142dbecc0.h"
 #include "unsorted/1450bc1b0.h"
 
-int8_t sub_142080220(struct s_142080220_0 *a1, struct s_142080220_1 *a2)
+void sub_142080220(struct s_142080220_0 *a1, struct s_142080220_1 *a2)
 {
     uint32_t v1, v4, v5, v6;
     struct s_1450bc1b0_1 *v2;
     struct s_142080220_32 *v3;
-    uint8_t v7, v8, v9;
+    uint8_t v7, v8;
 
     v1 = a2->f0x5d50_32;
     if (v1 == 0x1ffff) {
@@ -51,7 +51,6 @@ int8_t sub_142080220(struct s_142080220_0 *a1, struct s_142080220_1 *a2)
     a1->f0x30_8 = v7;
     v8 = (v7 & 0xfe) | ((uint8_t)(a2->f0x10_32 >> 13) & 1);
     a1->f0x30_8 = v8;
-    v9 = a2->f0x5dde_8 << 2;
-    a1->f0x30_8 = (v8 & 0xfb) | v9;
-    return v9;
+    a1->f0x30_8 = (v8 & 0xfb) | (a2->f0x5dde_8 << 2);
+    return;
 }

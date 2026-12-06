@@ -6,7 +6,7 @@
 #include "unsorted/1450cb0e0.h"
 #include "unsorted/14546b690.h"
 
-void *sub_145716700(struct s_145716700_0 *a1, void *a2)
+void sub_145716700(struct s_145716700_0 *a1, void *a2)
 {
     void *v1, *v3, *v4, *v6;
     uint64_t v2;
@@ -33,5 +33,5 @@ void *sub_145716700(struct s_145716700_0 *a1, void *a2)
         sub_1450cb0e0(v7, v6);
     }
     *(uint64_u *)v6 = 0;
-    return a2;
+    return;
 }

@@ -14,9 +14,8 @@ int16_t sub_1458f7f40(struct s_1458f7f40_0 *a1)
             v2 = v1;
             break;
         }
-        v3 = a1->f0x1628_16;
+        v3 = atomic_cas16((uint64_t)&a1->f0x1628_16, v1, (uint16_t)(v1 - 1));
         v4 = v1 == v3;
-        a1->f0x1628_16 = v4 ? (uint16_t)(v1 - 1) : v3;
         if (v1 == v3) {
             v2 = v4 ? (uint64_t)v1 : (uint64_t)v3;
             break;

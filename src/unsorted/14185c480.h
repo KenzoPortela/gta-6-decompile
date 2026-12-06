@@ -450,11 +450,11 @@ struct s_140f03270_0;
 struct s_140f03270_0;
 struct s_140f03270_0;
 
-void sub_14185c480(uint32_t a1, uint128_t a2);
+uint64_t sub_14185c480(uint32_t a1, uint128_t a2);
 void sub_14185c4e0(struct s_14185c4e0_0 *a1, uint128_t a2);
 int8_t sub_14185c5a0(struct s_14185c5a0_0 *a1);
 void sub_14185c5f0(struct s_14185c5f0_0 *a1);
-float sub_14185c640(struct s_14185c640_0 *a1);
+void sub_14185c640(struct s_14185c640_0 *a1);
 void sub_14185c7a0(struct s_14185c7a0_0 *a1);
 void sub_14185c920(struct s_14185c920_0 *a1);
 void sub_14185cb50(struct s_14185cb50_0 *a1);

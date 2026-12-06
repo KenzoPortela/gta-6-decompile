@@ -10,40 +10,42 @@
 
 void sub_145378790(void)
 {
-    uint32_t v1, v5;
-    uint64_t v2, v4, v6, v8;
-    struct class_1461d7230 *v3;
-    struct class_1461d7230 *v7;
+    uint32_t v1, v6;
+    uint64_t v2, v3, v5, v7, v8, v10;
+    struct class_1461d7230 *v4;
+    struct class_1461d7230 *v9;
 
     v1 = *(uint32_u *)&g_14759a33c;
     if (v1 != 0) {
-        v2 = 0;
+        v2 = (uint64_t)v1 << 3;
+        v3 = 0;
         do {
-            v3 = *(ptr_u *)(g_14759a340 + v2);
-            v4 = (uint64_t)v3->vt->vf1;
-            if (v4 != (uint64_t)class_1461d7230__vf1) {
-                ((fn_t)v4)(v3);
+            v4 = *(ptr_u *)(g_14759a340 + v3);
+            v5 = (uint64_t)v4->vt->vf1;
+            if (v5 != (uint64_t)class_1461d7230__vf1) {
+                ((fn_t)v5)(v4);
             } else {
-                class_1461d7230__vf1(v3);
+                class_1461d7230__vf1(v4);
             }
-            v2 = v2 + 8;
-        } while ((uint64_t)v1 << 3 != v2);
+            v3 = v3 + 8;
+        } while (v2 != v3);
     }
-    v5 = *(uint32_u *)&g_14759a3ec;
-    if (v5 == 0) {
+    v6 = *(uint32_u *)&g_14759a3ec;
+    if (v6 == 0) {
         return;
     }
-    v6 = 0;
+    v7 = (uint64_t)v6 << 3;
+    v8 = 0;
     do {
-        v7 = *(ptr_u *)(g_14759a3f0 + v6);
-        v8 = (uint64_t)v7->vt->vf1;
-        if (v8 != (uint64_t)class_1461d7230__vf1) {
-            ((fn_t)v8)(v7);
+        v9 = *(ptr_u *)(g_14759a3f0 + v8);
+        v10 = (uint64_t)v9->vt->vf1;
+        if (v10 != (uint64_t)class_1461d7230__vf1) {
+            ((fn_t)v10)(v9);
         } else {
-            class_1461d7230__vf1(v7);
+            class_1461d7230__vf1(v9);
         }
-        v6 = v6 + 8;
-    } while ((uint64_t)v5 << 3 != v6);
+        v8 = v8 + 8;
+    } while (v7 != v8);
     return;
 }
 
@@ -52,6 +54,7 @@ uint128_t class_1461d7230__vf1(struct class_1461d7230 *self)
     uint128_t xmm0;
     uint64_t v1, v2, v4;
     uint8_t v3;
+    void *v5;
 
     if (self->f0x50_32 != 2) {
         return xmm0;
@@ -68,8 +71,9 @@ uint128_t class_1461d7230__vf1(struct class_1461d7230 *self)
         if (self->f0x20_16 != 0) {
             return sub_140fd60c0(self, (void *)self + 8);
         }
+        v5 = (void *)self + 40;
         sub_140fd60f0(self, 0);
-        *(v256_u *)((void *)self + 40) = v256(0, 0, 0, 0);
+        *(v256_u *)v5 = v256(0, 0, 0, 0);
         xmm0 = 0;
     }
     return xmm0;

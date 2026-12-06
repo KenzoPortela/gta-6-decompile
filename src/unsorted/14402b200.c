@@ -12,8 +12,8 @@ void sub_14402b200(uint64_t a1, struct s_14402b210_0 *a2)
 void sub_14402b210(struct s_14402b210_0 *a1)
 {
     uint16_t v1;
-    uint64_t v2, v4;
-    void *v3, *v5;
+    uint64_t v2, v4, v5;
+    void *v3, *v6;
 
     v1 = a1->f0x8_16;
     if (v1 == 0) {
@@ -26,14 +26,15 @@ void sub_14402b210(struct s_14402b210_0 *a1)
         return;
     }
     v3 = (void *)a1->f0x0_64;
-    v4 = 0;
+    v4 = (uint32_t)v1 << 3;
+    v5 = 0;
     do {
-        v5 = *(ptr_u *)(v3 + v4);
-        if (v5 != NULL) {
-            VCALL(v5, 4)(v5, 1);
+        v6 = *(ptr_u *)(v3 + v5);
+        if (v6 != NULL) {
+            VCALL(v6, 4)(v6, 1);
         }
-        v4 = v4 + 8;
-    } while ((uint32_t)v1 << 3 != v4);
+        v5 = v5 + 8;
+    } while (v4 != v5);
     if (a1->f0xa_16 != 0) {
         v2 = a1->f0x0_64;
         if (v2 != 0) {

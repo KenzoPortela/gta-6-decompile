@@ -89,7 +89,7 @@ void sub_144a9b810(struct s_144a9b810_0 *a1, uint32_t a2, uint32_t a3, void *a4,
         for (;;) {
             v17 = *(ptr_u *)(local_188 + (v16 << 3) + 176);
             if (v17 != v14) goto continue_b25;
-            if ((uint32_t)VCALL(v14, 28)(v14)   != 1) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v14, 28))(v14)   != 1) {
                 VCALL(v17, 17)(v17, 1);
                 local_138 = *(uint128_t *)a4;
                 VCALL(v17, 32)(v17, &local_138);
@@ -109,7 +109,7 @@ void sub_144a9b810(struct s_144a9b810_0 *a1, uint32_t a2, uint32_t a3, void *a4,
     do {
         v19 = *(ptr_u *)(local_188 + (v18 << 3) + 176);
         if (v19 != v14) goto continue_b18;
-        if ((uint32_t)VCALL(v14, 28)(v14)   != 1) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v14, 28))(v14)   != 1) {
             VCALL(v19, 17)(v19, 1);
             local_138 = *(uint128_t *)a4;
             VCALL(v19, 32)(v19, &local_138);

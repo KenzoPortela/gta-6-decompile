@@ -55,7 +55,7 @@ extern uint64_t g_148fdc900;
 void sub_141759120(uint64_t a1, struct s_141759120_1 *a2);
 void sub_141759280(struct s_141759280_0 *a1, void *a2, uint32_t a3);
 int8_t sub_1417592b0(struct s_1417592b0_0 *a1, uint64_t a2);
-uint64_t sub_141759320(void *a1, void *a2);
+void sub_141759320(void *a1, void *a2);
 void sub_1417593b0(void *a1, void *a2);
 void sub_1417593e0(void *a1, uint32_t a2, uint32_t a3, void *a4, uint64_t a5, uint64_t a6);
 void sub_1417594e0(struct s_1417594e0_0 *a1, struct s_1417594e0_1 *a2);

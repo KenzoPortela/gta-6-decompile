@@ -37,7 +37,7 @@ uint64_t sub_140a1c290(uint64_t a1, uint8_t a2, uint64_t a3)
                     v7->f0x38_8 = 1;
                     *(uint8_t *)v8 = 1;
                     v6->f0x121a4_8 = 1;
-                    sub_142482ae0(v6, v7, v5);
+                    ((uint64_t (*)(FD_ANYARGS))sub_142482ae0)(v6, v7, v5, __noarg);
                 }
                 v9 = *(uint64_u *)&g_1475dedb0 >> 32;
                 if (v9 == 0xffffffff) {

@@ -23,7 +23,7 @@ void sub_140194110(uint8_t a1)
     *(uint64_u *)&g_149c3e078 = *(uint64_u *)&g_149c3e078 + *(uint64_u *)(*(uint64_u *)&g_149c3e070 + ((uint64_t)*(uint8_t *)&g_149c3e0bc << 3));
     v1 = (struct s_140194110_32 *)sub_144f8eca0();
     v2 = (void *)v1->f0x10_64;
-    if ((uint8_t)VCALL(v2, 72)(v2, v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 72))(v2, v1)   == 0) {
         __trap("bp");
     }
     *(uint8_t *)&g_149c3e0c0 = *(uint8_t *)&g_149c3e0c0 + 1;

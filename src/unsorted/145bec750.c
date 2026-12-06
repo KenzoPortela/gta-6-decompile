@@ -35,7 +35,7 @@ struct s_145bec750_0 *sub_145bec750(struct s_145bec750_0 *a1, struct s_145bec7d0
     return a1;
 }
 
-int32_t sub_145bec7d0(struct s_145bec7d0_0 *a1, struct s_145bec7d0_1 *a2)
+void sub_145bec7d0(struct s_145bec7d0_0 *a1, struct s_145bec7d0_1 *a2)
 {
     uint32_t v1, v2;
     struct s_142400fa0_1 *v3, *v6;
@@ -77,5 +77,5 @@ int32_t sub_145bec7d0(struct s_145bec7d0_0 *a1, struct s_145bec7d0_1 *a2)
     a1->f0x8_64 = a2->f0x8_64;
     a2->f0x8_64 = 0;
     a2->f0x0_32 = 0;
-    return 0;
+    return;
 }

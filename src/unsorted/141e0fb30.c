@@ -13,10 +13,10 @@
 #include "unsorted/145c46e90.h"
 #include "unsorted/145eb1d80.h"
 
-void sub_141e0fb30(struct s_141e0fb30_0 *a1, struct s_141e0fb30_1 *a2)
+int32_t sub_141e0fb30(struct s_141e0fb30_0 *a1, struct s_141e0fb30_1 *a2)
 {
     uint128_t v1;
-    uint32_t v2, v5, v6, v9, v13;
+    uint32_t v2, v5, v6, v9, v13, v14;
     uint8_t v3, v4;
     uint64_t v7, v10, v12;
     struct s_141e0fb30_32 *v8;
@@ -74,6 +74,7 @@ void sub_141e0fb30(struct s_141e0fb30_0 *a1, struct s_141e0fb30_1 *a2)
     v13 = a1->f0x210_32;
     *(uint32_u *)&g_1498f84ac = f32_to_i64_trunc(1000000.0f / (float)(int32_t)(v13 == 0 ? 1000 : (v13 < 1000 ? v13 : 1000)));
     a2->f0x154_32 = (uint32_t)a1->f0x20c_8 | 2;
-    a2->f0x1a8_f32 = (float)(int64_t)(uint64_t)a2->f0x114_32 / (float)(int64_t)(uint64_t)a2->f0x118_32;
-    return;
+    v14 = a2->f0x114_32;
+    a2->f0x1a8_f32 = (float)(int64_t)(uint64_t)v14 / (float)(int64_t)(uint64_t)a2->f0x118_32;
+    return v14;
 }

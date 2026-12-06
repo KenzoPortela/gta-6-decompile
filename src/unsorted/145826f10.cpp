@@ -8,7 +8,7 @@
 #include "unsorted/144ebe690.h"
 #include "unsorted/1453c08a0.h"
 
-void class_14662dfd0::vf29()
+uint64_t class_14662dfd0::vf29()
 {
     struct s_145826f10_33 *v1;
     struct s_145826f10_32 *v2;
@@ -16,20 +16,20 @@ void class_14662dfd0::vf29()
     uint32_t v4;
     uint8_t local_58[64];
 
-    sub_141ab7b10(((struct s_140118050_0 *)(local_58)), ((struct s_1400016d0_33 *)(*(uint64_u *)(this->f0x40_64 + 176))));
-    *(uint128_t *)(((char *)((void *)this)) + 128) = *(uint128_t *)&local_58[48];
+    sub_141ab7b10(local_58, *(uint64_u *)(this->f0x40_64 + 176));
+    *(uint128_t *)((void *)this + 128) = *(uint128_t *)&local_58[48];
     v1 = (struct s_145826f10_33 *)this->f0x48_64;
     v1->f0x1e_16 = v1->f0x1e_16 | 0x200;
     v2 = (struct s_145826f10_32 *)this->f0x40_64;
     if (v2->f0xa2_16 != 0xffff) {
         sub_144ebeeb0(v2, 0xccb57927, this->f0xb0_32);
-        sub_144ebeeb0(((struct class_1465fb480 *)(this->f0x40_64)), 0xfea29a5, 0.0f);
+        sub_144ebeeb0(this->f0x40_64, 0xfea29a5, 0.0f);
         v1 = (struct s_145826f10_33 *)this->f0x48_64;
     }
     v3 = v1->f0x10_64 + 96;
     v4 = (uint32_t)sub_144e66270(*(uint32_u *)v3);
     if (v4 != 0xe38fcf16 && v4 != 0) {
-        sub_1453c08a0(((struct s_14132ad80_0 *)(((char *)((void *)this)) + 248)), *(uint64_u *)v3);
+        sub_1453c08a0((void *)this + 248, *(uint64_u *)v3);
     }
-    sub_140a85e10(this, 0); return;
+    return sub_140a85e10(this, 0);
 }

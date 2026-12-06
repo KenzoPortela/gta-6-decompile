@@ -14,6 +14,7 @@ void sub_141fc0120(struct class_14631e160 *a1, int32_t a2)
     uint8_t v2;
     struct s_141fc0120_33 *v3;
     struct s_141fc0120_32 *v7;
+    void *v11;
 
     v1 = a1->f0x8_32;
     v2 = 1;
@@ -41,5 +42,6 @@ void sub_141fc0120(struct class_14631e160 *a1, int32_t a2)
     if ((v9 & v10) != v10) {
         sub_141417630(a1, 0); return;
     }
-    sub_141417630(a1, v8 * v7->f0x8_32 + v7->f0x0_64); return;
+    v11 = (void *)(v8 * v7->f0x8_32 + v7->f0x0_64);
+    sub_141417630(a1, v11); return;
 }

@@ -23,16 +23,16 @@ uint64_t class_1465f87a0::vf16(uint64_t a2, uint8_t a3, uint128_t a4)
         v4 = 1;
         v5 = v1;
         do {
-            v6 = *(uint16_u *)(((char *)((void *)this)) + ((int64_t)(int32_t)v3 << 1) + 180);
+            v6 = *(uint16_u *)((void *)this + ((int64_t)(int32_t)v3 << 1) + 180);
             if (v6 == 0xffff) goto continue_b7;
             v7 = *(ptr_u *)&g_14ab73aa0;
             if (v7 == NULL) goto continue_b7;
-            v8 = *(ptr_u *)(((char *)(v7)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
+            v8 = *(ptr_u *)(v7 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
             if (v8 == NULL) goto continue_b7;
-            v9 = ((char *)(v8)) + v6 * *(uint32_u *)&g_14ab73a88;
-            sub_144f1e610(((struct class_1465f7e20 *)(this)), __noarg, __noarg, a4);
+            v9 = v8 + v6 * *(uint32_u *)&g_14ab73a88;
+            sub_144f1e610(this, __noarg, __noarg, a4);
             sub_144ead240(v9, this->f0x30_64);
-            v2 = ((uint64_t)(sub_144de14c0(((struct class_1465f7e20 *)(v9)), ((void *)(a2)), (__clobbered_r8 & 0xffffffffffffff00) | ((this->f0xf8_8 & 0x20) >> 5), a3, ((uint32_t)this->f0xfe_8 >> 4) & 3)));
+            v2 = sub_144de14c0(v9, a2, (__clobbered_r8 & 0xffffffffffffff00) | ((this->f0xf8_8 & 0x20) >> 5), a3, ((uint32_t)this->f0xfe_8 >> 4) & 3);
             if ((int32_t)v2 > 1) {
                 return v2;
             }

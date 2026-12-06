@@ -8,8 +8,8 @@
 
 int32_t sub_143ea5470(struct s_143ea5470_0 *a1, struct s_143ea5470_1 *a2)
 {
-    uint32_t v1, v5, v6, v10, v14, v15;
-    uint64_t v2, v3, v12, v13, v16;
+    uint32_t v1, v5, v6, v10, v15, v16;
+    uint64_t v2, v3, v12, v13, v14, v17;
     struct s_143ea5470_32 *v4;
     struct s_143ea5470_33 *v7;
     struct s_143ea5470_34 *v8;
@@ -54,33 +54,34 @@ L_b8:
     v10 = v8->f0x4_32;
     if (v10 != 0) {
         v11 = *(uint128_u *)a2;
-        v12 = 0;
+        v12 = (uint64_t)v10 << 4;
+        v13 = 0;
         do {
-            if (v11 == *(uint128_u *)(v9 + v12)) {
+            if (v11 == *(uint128_u *)(v9 + v13)) {
                 return 1;
             }
-            v12 = v12 + 16;
-        } while ((uint64_t)v10 << 4 != v12);
+            v13 = v13 + 16;
+        } while (v12 != v13);
     }
     if (v10 != v8->f0x0_32) {
-        v13 = v10;
+        v14 = v10;
     } else {
-        v14 = (v10 > 1 ? v10 >> 1 : 1) + v10;
-        v9 = (void *)sub_144d9c140(8, (uint64_t)v14 << 4);
-        v15 = v8->f0x4_32;
-        if (v15 != 0) {
-            memcpy(v9, v8->f0x8_64, (uint64_t)v15 << 4);
-        }
-        v16 = v8->f0x8_64;
+        v15 = (v10 > 1 ? v10 >> 1 : 1) + v10;
+        v9 = (void *)sub_144d9c140(8, (uint64_t)v15 << 4);
+        v16 = v8->f0x4_32;
         if (v16 != 0) {
-            sub_144d9c130(v16);
+            memcpy(v9, v8->f0x8_64, (uint64_t)v16 << 4);
+        }
+        v17 = v8->f0x8_64;
+        if (v17 != 0) {
+            sub_144d9c130(v17);
         }
         v8->f0x8_64 = (uint64_t)v9;
-        v8->f0x0_32 = v14;
-        v13 = v8->f0x4_32;
+        v8->f0x0_32 = v15;
+        v14 = v8->f0x4_32;
     }
-    v8->f0x4_32 = (uint32_t)v13 + 1;
-    *(uint128_u *)(v9 + (v13 << 4)) = *(uint128_u *)a2;
+    v8->f0x4_32 = (uint32_t)v14 + 1;
+    *(uint128_u *)(v9 + (v14 << 4)) = *(uint128_u *)a2;
     *(uint8_t *)v7->f0x8_64 = 1;
     return 1;
 }

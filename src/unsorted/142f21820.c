@@ -20,10 +20,10 @@ uint64_t sub_142f21820(void *a1)
                 return v4;
             }
             v2 = v2 + 1;
+            v1 = v1 + 32;
             if (v2 >= *(uint16_u *)&g_149e40888) {
                 return v4;
             }
-            v1 = v1 + 32;
         }
     }
     return 0;

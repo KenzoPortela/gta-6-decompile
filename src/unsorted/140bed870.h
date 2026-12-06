@@ -24,10 +24,10 @@ extern uint8_t g_14ab4ba68[];
 extern uint32_t g_14ab4ba6c;
 
 uint64_t sub_140bed870(struct s_140bed870_0 *a1);
-float sub_140beda60(struct s_140beda60_0 *a1, float a2);
-uint128_t sub_140beda80(void *a1, void *a2);
-uint128_t sub_140bedaa0(void *a1, void *a2);
-uint128_t sub_140bedae0(void *a1, void *a2, uint128_t a3);
+void sub_140beda60(struct s_140beda60_0 *a1, float a2);
+void sub_140beda80(void *a1, void *a2);
+void sub_140bedaa0(void *a1, void *a2);
+void sub_140bedae0(void *a1, void *a2, uint128_t a3);
 
 #ifdef __cplusplus
 }

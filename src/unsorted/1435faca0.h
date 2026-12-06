@@ -97,15 +97,15 @@ struct class_14659e650 *class_1464729c0__vf2(void);
 struct class_14659e650 *class_1464729a0__vf2(void);
 struct class_14659e650 *class_146472980__vf2(void);
 struct class_14659e650 *class_146472b60__vf2(void);
-void sub_1435fae50(void);
+struct class_146472b40 *sub_1435fae50(void);
 void sub_1435fae80(uint64_t a1, struct class_146472b40 *a2);
 struct class_14659e650 *class_146472b40__vf2(void);
 uint64_t sub_1435faf40(struct s_1435faf40_0 *a1);
 int32_t sub_1435faf70(struct s_140312470_1 *a1);
-void sub_1435fafa0(void);
+struct class_146472b20 *sub_1435fafa0(void);
 void sub_1435fafd0(uint64_t a1, struct class_146472b20 *a2);
 struct class_14659e650 *class_146472b20__vf2(void);
-void sub_1435fb140(void);
+struct class_146472b00 *sub_1435fb140(void);
 void sub_1435fb170(uint64_t a1, struct class_146472b00 *a2);
 struct class_14659e650 *class_146472b00__vf2(void);
 

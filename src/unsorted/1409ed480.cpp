@@ -7,7 +7,7 @@
 #include "unsorted/144ebbc30.h"
 #include "unsorted/144fc2180.h"
 
-void class_14631cdd0::vf86(uint32_t a2)
+int32_t class_14631cdd0::vf86(uint32_t a2)
 {
     void *v1;
     uint8_t local_108[256];
@@ -17,8 +17,7 @@ void class_14631cdd0::vf86(uint32_t a2)
     if (v1 != NULL) {
         *(uint8_t *)v1 = 0;
     }
-    sub_144fc21d0(local_108, 0);
-    return;
+    return sub_144fc21d0(local_108, 0);
 }
 
 void *class_14631cdd0::vf89(uint32_t a2, void *a3, int32_t a4, uint32_t a5)

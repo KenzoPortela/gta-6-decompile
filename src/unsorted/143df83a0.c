@@ -1,9 +1,9 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143df83a0.h"
-#include "unsorted/140003ab0.h"
-#include "unsorted/140014c20.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1401175d0.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/14132b790.h"
 
@@ -52,19 +52,19 @@ void sub_143df83a0(void *a1)
 void sub_143df84a0(struct s_143df84a0_0 *a1, int32_t a2, uint8_t a3)
 {
     uint32_t v1;
-    uint64_t v2, v3, v5, v6, v7;
+    struct s_143df84a0_32 *v2, *v9;
+    uint64_t v3, v5, v6, v7;
     uint8_t v4, v8;
-    struct s_143df84a0_32 *v9;
 
     if (a2 < 1) {
         return;
     }
     v1 = (uint32_t)(a2 + 7) >> 3;
-    v2 = sub_140aeb590(v1, v1, &g_14abc40f0);
-    a1->f0x8_64 = v2;
+    v2 = (struct s_143df84a0_32 *)sub_140aeb590(v1, v1, &g_14abc40f0);
+    a1->f0x8_64 = (uint64_t)v2;
     v3 = *(uint64_u *)&g_14abce178;
-    v4 = v3 <= v2;
-    if (((v3 + 0x1fffff >= v2) & v4) != 1) {
+    v4 = v3 <= (uint64_t)v2;
+    if (((v3 + 0x1fffff >= (uint64_t)v2) & v4) != 1) {
         v5 = (v3 & 0xffffffffffffff00) | v4;
     } else {
         v6 = *(uint64_u *)&g_14abce1e8;

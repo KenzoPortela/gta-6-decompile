@@ -23,18 +23,18 @@ int8_t class_1464f4d90::vf4(struct s_14004dc20_0 *a2)
 
     v1 = (struct s_14371ffb0_1 *)sub_144e6ea00(a2, this->f0x14_32);
     v2 = sub_14371ffb0(this->f0x10_32, v1);
-    ((uint64_t (*)(FD_ANYARGS))sub_14528ff20)(local_50, (uint32_t)v2,   &v3);
+    sub_14528ff20(local_50, (uint32_t)v2,   &v3);
     if (*(uint8_t *)&local_50[52] != 1) {
         return 0;
     }
     v4 = *(uint16_u *)&g_14ab76988;
     if (v4 != 0) {
-        v5 = ((struct s_143720080_32 *)(*(ptr_u *)&g_14ab76980));
+        v5 = *(ptr_u *)&g_14ab76980;
         v6 = v4;
         v3 = v5;
         do {
             v7 = v6 >> 1;
-            v8 = ((char *)((void *)v3)) + (v7 << 4);
+            v8 = (void *)v3 + (v7 << 4);
             v9 = *(uint32_u *)v8;
             v6 = v9 >= (uint32_t)v2 ? v7 : ~v7 + v6;
             v3 = (struct s_143720080_32 *)(v9 < (uint32_t)v2 ? (uint64_t)v8 + 16 : (uint64_t)v3);

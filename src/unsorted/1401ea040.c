@@ -117,7 +117,7 @@ void sub_1401ea040(struct s_1450a7300_0 *a1, struct s_1401ea040_1 *a2, uint32_t 
                 sub_1455db994();
                 v17 = v10->f0x12ea_16;
                 v18 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-                v10->f0x12ea_16 = v17 + 1;
+                v10->f0x12ea_16 = (uint32_t)v17 + 1;
                 if (v18->f0x8_8 != 0) {
                     v19 = v17;
                 } else {

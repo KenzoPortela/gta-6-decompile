@@ -2,14 +2,14 @@
 #include "imports.h"
 #include "unsorted/1424d3470.h"
 
-uint128_t sub_1424d3470(void *a1, uint32_t a2, void *a3, uint8_t a4)
+void sub_1424d3470(void *a1, uint32_t a2, void *a3, uint8_t a4)
 {
     uint128_t v1;
 
     if (a4 == 0) {
         if (a2 > 4) {
             *(uint128_t *)a1 = 0;
-            return 0;
+            return;
         }
         switch ((uint64_t)a2) {
         case 0: case 1:
@@ -27,7 +27,7 @@ uint128_t sub_1424d3470(void *a1, uint32_t a2, void *a3, uint8_t a4)
     } else {
         if (a2 > 4) {
             *(uint128_t *)a1 = 0;
-            return 0;
+            return;
         }
         switch ((uint64_t)a2) {
         case 0: case 1:
@@ -44,5 +44,5 @@ uint128_t sub_1424d3470(void *a1, uint32_t a2, void *a3, uint8_t a4)
         }
     }
     *(uint128_t *)a1 = v1;
-    return v1;
+    return;
 }

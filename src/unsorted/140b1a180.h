@@ -68,11 +68,11 @@ struct s_140b1a640_0;
 struct s_140007b80_0;
 struct s_140004430_0;
 
-void sub_140b1a180(void *a1, struct s_140b1a1d0_1 *a2);
+uint64_t sub_140b1a180(void *a1, struct s_140b1a1d0_1 *a2);
 void sub_140b1a270(struct s_144e6cf90_0 *a1, struct s_140b1a270_1 *a2);
 void sub_140b1a2f0(struct s_140b1a2f0_0 *a1);
 void sub_140b1a580(struct s_140b1a580_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4);
-void sub_140b1a640(struct s_140b1a640_0 *a1, struct s_140b1a640_1 *a2, uint64_t a3, uint64_t a4);
+uint64_t sub_140b1a640(struct s_140b1a640_0 *a1, struct s_140b1a640_1 *a2, uint64_t a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

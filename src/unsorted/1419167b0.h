@@ -58,8 +58,8 @@ struct s_1416b6b50_33;
 struct s_1416b6b50_33;
 struct s_1401eb240_34;
 
-uint64_t sub_1419167b0(uint64_t a1, struct s_1419167b0_1 *a2, uint64_t a3, uint8_t a4);
-uint64_t sub_1419167e0(void *a1, struct s_1419167e0_1 *a2, struct s_1419167e0_2 *a3, void *a4, uint8_t a5);
+void sub_1419167b0(uint64_t a1, struct s_1419167b0_1 *a2, uint64_t a3, uint8_t a4);
+void sub_1419167e0(void *a1, struct s_1419167e0_1 *a2, struct s_1419167e0_2 *a3, void *a4, uint8_t a5);
 
 #ifdef __cplusplus
 }

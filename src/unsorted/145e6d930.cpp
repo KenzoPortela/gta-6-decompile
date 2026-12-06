@@ -11,7 +11,7 @@ void class_146670a50::vf31()
     uint64_t v1;
 
     v1 = this->f0x10_64 + 156;
-    sub_1418edba0(((char *)((void *)this)) + 340, *(uint32_u *)v1);
-    sub_14541a710(*(uint32_u *)v1, ((char *)((void *)this)) + 1084, 0);
-    sub_14181cff0(*(uint32_u *)v1, ((char *)((void *)this)) + 1088, 0, 1000); return;
+    sub_1418edba0((void *)this + 340, *(uint32_u *)v1);
+    sub_14541a710(*(uint32_u *)v1, (void *)this + 1084, 0);
+    sub_14181cff0(*(uint32_u *)v1, (void *)this + 1088, 0, 1000); return;
 }

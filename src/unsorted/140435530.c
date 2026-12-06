@@ -43,7 +43,7 @@ __regs_t sub_1404355a0(struct s_1404355a0_0 *a1)
     v3 = *(uint32_u *)&g_14ab73138 - v1;
     v4 = (float)v3 / (float)v2;
     v5 = as_f32((uint32_t)~(int32_t)-(int32_t)(v4 < 0.0f) & as_u32(f32_min_x86(1.0f, v4)));
-    if (__builtin_expect(!!(a1->f0x10_8 == 0), 0)) {
+    if (a1->f0x10_8 == 0) {
         v5 = 1.0f - v5;
     }
     a1->f0xc_f32 = v5;

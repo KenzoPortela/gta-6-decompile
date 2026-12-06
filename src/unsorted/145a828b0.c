@@ -2,10 +2,9 @@
 #include "imports.h"
 #include "unsorted/145a828b0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/1408d06b0.h"
 #include "unsorted/140a516f0.h"
-#include "unsorted/1415bba80.h"
 #include "unsorted/141b46040.h"
+#include "unsorted/14469c440.h"
 #include "unsorted/144d9a260.h"
 #include "unsorted/1450cb0e0.h"
 #include "unsorted/1455db8cc.h"
@@ -34,7 +33,7 @@ void sub_145a82900(void *a1)
 {
     struct s_145a829b0_0 *v1;
 
-    v1 = (struct s_145a829b0_0 *)sub_144d9c160(192);
+    v1 = (struct s_145a829b0_0 *)sub_144d9c160(192, 16);
     if (v1 != NULL) {
         sub_145a829b0(v1);
     }
@@ -59,7 +58,7 @@ void sub_145a82940(struct s_145a82940_0 *a1)
     if (v2 != NULL) {
         sub_1450cb0e0(v2, (void *)a1 + 16);
     }
-    sub_144d9c130(a1); return;
+    sub_144d9c130(a1, 192); return;
 }
 
 struct s_145a829b0_0 *sub_145a829b0(struct s_145a829b0_0 *a1)

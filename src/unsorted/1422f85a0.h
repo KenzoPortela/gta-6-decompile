@@ -23,10 +23,12 @@ struct class_146625220 * deleting_dtor(uint32_t a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146625220) == 64, "");
 
+struct class_146625220;
+
 extern const uint8_t g_146625220[];
 extern const uint8_t g_146625250[];
 
-void sub_1422f85a0(void);
+struct class_146625220 *sub_1422f85a0(void);
 
 #ifdef __cplusplus
 }

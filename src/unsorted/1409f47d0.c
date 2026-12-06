@@ -56,7 +56,7 @@ void sub_1409f47d0(void)
         *(v256_u *)(v7 + 64) = *(v256_t *)&g_1478abd00;
         *(v256_u *)(v7 + 32) = *(v256_t *)&g_1478abce0;
         *(v256_u *)v7 = *(v256_t *)&g_1478abcc0;
-        sub_144e8abd0(local_58);
+        ((void (*)(FD_ANYARGS))sub_144e8abd0)(local_58, (uint8_t)v6);
     }
     v8 = *(ptr_u *)&g_14a9d60c8;
     v9 = *(ptr_u *)((void *)v8 + ((uint64_t)(uint32_t)sub_144e6cf90(v8) << 3));

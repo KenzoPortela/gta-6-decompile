@@ -90,13 +90,12 @@ L_b3:
     return;
 }
 
-uint128_t sub_1403c9dd0(void *a1, void *a2, void *a3)
+void sub_1403c9dd0(void *a1, void *a2, void *a3)
 {
-    uint128_t v1, v2;
+    uint128_t v1;
 
     v1 = *(uint128_t *)a3;
     *(uint128_t *)a1 = *(uint128_t *)a2;
-    v2 = v_fmax_x86_32x4(v_fmin_x86_32x4(*(uint128_t *)a1, insert128(v1, 0x7f8000007f800000, 64, 64)), v_shuffle32x4(v1, u128(0xff800000ff800000, 0xff800000ff800000), 4, 5, 2, 3));
-    *(uint128_t *)a1 = v2;
-    return v2;
+    *(uint128_t *)a1 = v_fmax_x86_32x4(v_fmin_x86_32x4(*(uint128_t *)a1, insert128(v1, 0x7f8000007f800000, 64, 64)), v_shuffle32x4(v1, u128(0xff800000ff800000, 0xff800000ff800000), 4, 5, 2, 3));
+    return;
 }

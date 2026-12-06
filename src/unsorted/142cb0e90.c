@@ -5,7 +5,7 @@
 #include "unsorted/141e297a0.h"
 #include "unsorted/1423c3de0.h"
 
-void sub_142cb0e90(void)
+uint64_t sub_142cb0e90(void)
 {
     sub_1423c4ec0(&g_147c2a2f0);
     sub_1423c4ec0(&g_147c2a0a0);
@@ -22,5 +22,5 @@ void sub_142cb0e90(void)
     sub_1423c4ec0(&g_147c28730);
     sub_1423c4ec0(&g_147c284e0);
     sub_1423c4ec0(&g_147c28290);
-    sub_1423c4ec0(&g_147c28040); return;
+    return sub_1423c4ec0(&g_147c28040);
 }

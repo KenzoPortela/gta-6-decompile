@@ -106,8 +106,8 @@ struct class_1463153c0;
 struct s_1427f1e30_0;
 struct s_1427f1f10_0;
 
-void sub_1427f1e10(struct class_1463153c0 *a1, uint32_t a2);
-uint64_t sub_1427f1e30(struct s_1427f1e30_0 *a1);
+uint64_t sub_1427f1e10(struct class_1463153c0 *a1, uint32_t a2);
+void sub_1427f1e30(struct s_1427f1e30_0 *a1);
 void sub_1427f1f10(struct s_1427f1f10_0 *a1);
 
 #ifdef __cplusplus

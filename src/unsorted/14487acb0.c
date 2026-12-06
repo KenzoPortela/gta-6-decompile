@@ -29,7 +29,7 @@ void sub_14487acb0(struct s_14487acb0_0 *a1, void *a2, uint64_t a3, uint128_t a4
         *(v256_u *)a2 = v3;
         v2 = trunc128_256(v4);
     }
-    if ((uint8_t)VCALL(a1, 66)(a1, v2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 66))(a1, v2)   == 0) {
         sub_1450fcbe0(a1->f0x48_64, local_78);
         v5 = a2 + 16;
         v6 = *(uint128_t *)v5;

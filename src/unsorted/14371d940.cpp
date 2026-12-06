@@ -35,9 +35,9 @@ int8_t class_1464f5990::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v5 = v3->f0x138_32;
-    v6 = ((char *)((void *)v3)) + 56;
+    v6 = (void *)v3 + 56;
     v7 = (int64_t)v5 << 2;
-    v8 = ((char *)((void *)v3)) + v7 + 56;
+    v8 = (void *)v3 + v7 + 56;
     if (v5 == 0) {
         return v6 != v8;
     }
@@ -47,7 +47,7 @@ int8_t class_1464f5990::vf4(struct s_14004dc20_0 *a2)
             v4 = (struct s_14371d940_35 *)(uint64_t)v9;
             return v6 != v8;
         }
-        v6 = ((char *)(v6)) + 4;
+        v6 = v6 + 4;
         v7 = v7 - 4;
     } while (v7 != 0);
     v6 = v8;

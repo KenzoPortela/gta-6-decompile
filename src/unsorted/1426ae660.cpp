@@ -12,8 +12,8 @@ uint64_t sub_1426ae660(struct class_1462b06e0 *a1, struct s_145b7cdb0_1 *a2, uin
 {
     uint64_t v1;
 
-    sub_140004b40(((struct s_140004b40_0 *)(&g_14ab7f9a0)));
-    v1 = ((uint64_t)(((struct class_1462b06e0 *)(a1))->vf1(a2, a3)));
-    sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab7f9a0)));
+    sub_140004b40(&g_14ab7f9a0);
+    v1 = ((struct class_1462b06e0 *)(a1))->vf1(a2, a3);
+    sub_144d9dab0(&g_14ab7f9a0);
     return v1;
 }

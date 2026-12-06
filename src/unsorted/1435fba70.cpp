@@ -12,8 +12,8 @@ uint64_t class_146472960::vf1(uint64_t a2)
     struct s_1435fba70_32 *v1;
     void *v2;
 
-    v1 = ((struct s_140a3e1f0_36 *)(*(ptr_u *)&g_149dc5c20));
-    v2 = (void *)sub_14172ce30(((struct s_1400ff260_0 *)(v1->f0x40_64)), v1->f0x48_16, this->f0x8_32);
+    v1 = *(ptr_u *)&g_149dc5c20;
+    v2 = (void *)sub_14172ce30(v1->f0x40_64, v1->f0x48_16, this->f0x8_32);
     if (v2 == NULL) {
         return 0;
     }

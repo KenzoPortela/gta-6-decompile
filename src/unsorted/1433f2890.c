@@ -6,7 +6,7 @@
 #include "unsorted/14003c8e0.h"
 #include "unsorted/1400aea90.h"
 #include "unsorted/1400c6d90.h"
-#include "unsorted/140bec8d0.h"
+#include "unsorted/140c91500.h"
 #include "unsorted/14132c240.h"
 #include "unsorted/14439b040.h"
 #include "unsorted/144dc06e0.h"
@@ -17,9 +17,9 @@
 
 int32_t sub_1433f2890(struct s_1433f2890_0 *a1, uint64_t a2, struct s_1433f2890_2 *a3)
 {
-    uint64_t v1, v10;
+    uint64_t v1, v4, v10;
     uint32_t v2, v9, v12, v13;
-    struct s_144fcae50_0 *v3, *v4;
+    struct s_144fcae50_0 *v3;
     struct s_1433f2890_33 *v5;
     int32_t v6;
     int64_t v7;
@@ -32,9 +32,9 @@ int32_t sub_1433f2890(struct s_1433f2890_0 *a1, uint64_t a2, struct s_1433f2890_
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
     v3 = (struct s_144fcae50_0 *)a3->f0x48_64;
-    v4 = v3;
+    v4 = (uint64_t)v2 * 288 + (uint64_t)v3;
     do {
-        v5 = (struct s_1433f2890_33 *)sub_144fcae50(v4);
+        v5 = (struct s_1433f2890_33 *)sub_144fcae50(v3);
         if (v5 == NULL) goto continue_b16;
         if (v5->f0x30_8 != 4) goto continue_b16;
         v6 = a1->f0x34_32 - 1;
@@ -70,8 +70,8 @@ int32_t sub_1433f2890(struct s_1433f2890_0 *a1, uint64_t a2, struct s_1433f2890_
             }
         }
     continue_b16:
-        v4 = (void *)v4 + 288;
-    } while ((uint64_t)v4 != (uint64_t)v2 * 288 + (uint64_t)v3);
+        v3 = (void *)v3 + 288;
+    } while ((uint64_t)v3 != v4);
     return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
 }
 

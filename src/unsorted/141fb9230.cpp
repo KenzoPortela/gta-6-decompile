@@ -6,7 +6,7 @@
 #include "unsorted/140669b90.h"
 #include "unsorted/140f2ad50.h"
 
-void class_146306770::vf11(struct s_140001830_35 *a2, struct s_140f2ad50_2 *a3)
+uint64_t class_146306770::vf11(struct s_140001830_35 *a2, struct s_140f2ad50_2 *a3)
 {
-    sub_140669bf0(this, ((struct s_140f2ad50_1 *)(a2)), a3, a2->f0x10_64 + 0xd9f0); return;
+    return sub_140669bf0(this, a2, a3, a2->f0x10_64 + 0xd9f0);
 }

@@ -296,8 +296,8 @@ extern uint32_t g_14a01e7cc;
 extern uint64_t g_14a01e7d0;
 extern uint8_t g_14a01e7e8[];
 
-void sub_141c15290(struct s_141c152a0_0 *a1);
-void sub_141c152a0(struct s_141c152a0_0 *a1);
+int32_t sub_141c15290(struct s_141c152a0_0 *a1);
+int32_t sub_141c152a0(struct s_141c152a0_0 *a1);
 struct s_141c153b0_0 *sub_141c153b0(struct s_141c153b0_0 *a1, struct s_141c153b0_1 *a2);
 void sub_141c15850(uint32_t a1);
 

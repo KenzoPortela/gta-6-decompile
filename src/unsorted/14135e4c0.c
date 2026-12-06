@@ -6,7 +6,7 @@
 #include "unsorted/140428560.h"
 #include "unsorted/145267140.h"
 
-void sub_14135e4c0(struct s_14135e4c0_0 *a1, uint64_t a2)
+void sub_14135e4c0(struct s_14135e4c0_0 *a1)
 {
     struct s_14135e4c0_32 *v1;
     uint32_t v2, v4, v5, v6;
@@ -25,7 +25,7 @@ void sub_14135e4c0(struct s_14135e4c0_0 *a1, uint64_t a2)
     do {
         v3 = *(ptr_u *)(v1->f0x8_64 + ((uint64_t)v2 << 4) + 8);
         if (v3 == NULL) goto continue_b5;
-        v4 = (uint32_t)VCALL(v3, 2)(v3);
+        v4 = ((uint32_t (*)(FD_ANYARGS))VCALL(v3, 2))(v3);
         if (v4 != 0x66716f8f) {
             if (v4 == 0xa287799e) {
                 v5 = v3->f0x8_32;

@@ -28,12 +28,12 @@ void sub_144978f40(struct s_144978f40_0 *a1, struct s_144978f40_1 *a2)
     } else {
         v3 = *(uint32_u *)(g_146698ff8 + ((int64_t)v2 << 2));
     }
-    v4 = (uint32_t)VCALL(v1, 4)(v1, v3);
+    v4 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 4))(v1, v3);
     *(uint64_u *)local_50 = v4 == -1 ? 0 : (uint64_t)v1;
     *(uint32_u *)&local_50[8] = v4;
     v5 = (struct s_144978f40_32 *)a1->f0x20_64;
     v6 = (struct s_144978f40_36 *)sub_14139c410(*(uint64_u *)(v5->f0x3b30_64 + 8));
-    v7 = (uint32_t)VCALL(v5, 4)(v5, v6->f0x50_32 == -1 ? (uint32_t)0 : 0x405767fb);
+    v7 = ((uint32_t (*)(FD_ANYARGS))VCALL(v5, 4))(v5, v6->f0x50_32 == -1 ? (uint32_t)0 : 0x405767fb);
     *(uint64_u *)local_40 = v7 == -1 ? 0 : (uint64_t)v5;
     *(uint32_u *)&local_40[8] = v7;
     if ((uint8_t)sub_144f8a830(local_40, local_50) == 0) {

@@ -193,7 +193,6 @@ struct s_140001550_33;
 extern uint8_t g_14908f6c6;
 extern uint8_t g_14908f6c8;
 
-int32_t class_146514a70__vf6(struct class_146514a70 *self, struct s_144f47bd0_1 *a2, struct s_144f47bd0_2 *a3, uint64_t a4, uint8_t a5, uint64_t a6, uint64_t a7, uint32_t a8, uint8_t a9);
 int8_t sub_144f48090(int32_t a1, int32_t a2);
 void sub_144f480a0(struct s_144f480a0_0 *a1, uint8_t a2);
 int32_t sub_144f480c0(void);

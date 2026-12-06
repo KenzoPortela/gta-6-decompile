@@ -25,16 +25,18 @@ void sub_144267180(struct class_1465bf760 *a1, uint64_t a2, void *a3, struct s_1
     if (!v1 && *(uint32_u *)a3 == 0) {
         v2 = (void *)a1->f0x58_64;
         v3 = (struct s_144267180_32 *)VCALL(v2, 4)(v2);
-        if (v3 != NULL && ((uint32_t)28 >> (v3->f0x30_32 & 0x1f)) & 1) {
-            v4 = (struct s_144fe4920_0 *)sub_1450bb780(v3->f0x9c_32);
-            if (v4 != NULL) {
-                sub_144fe4920(v4, local_78);
-                v5 = *(uint128_t *)local_78;
-                v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
-                v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
-                v8 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7)));
-                v9 = as_f32(rsqrtss(as_u32(v8)));
-                sub_14519d310(a4->f0x14_32, a4->f0x18_64, insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v8), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v9 * v9 * v8, -0.5f, 0.5f), v9, v9) * v8), 0, 32));
+        if (v3 != NULL) {
+            if (((uint32_t)28 >> (v3->f0x30_32 & 0x1f)) & 1) {
+                v4 = (struct s_144fe4920_0 *)sub_1450bb780(v3->f0x9c_32, 28);
+                if (v4 != NULL) {
+                    sub_144fe4920(v4, local_78);
+                    v5 = *(uint128_t *)local_78;
+                    v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
+                    v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
+                    v8 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7)));
+                    v9 = as_f32(rsqrtss(as_u32(v8)));
+                    sub_14519d310(a4->f0x14_32, a4->f0x18_64, insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v8), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v9 * v9 * v8, -0.5f, 0.5f), v9, v9) * v8), 0, 32));
+                }
             }
         }
     }
@@ -63,7 +65,7 @@ __regs_t sub_1442672d0(struct class_1465bf760 *a1, uint64_t a2)
     struct class_146647c50 *v3;
     uint8_t v4;
 
-    ((void (*)(FD_ANYARGS))sub_144267180)(a1, a2, a1->f0x48_64 + 112, a1->f0x1d8_64,   &v1,   &v2);
+    sub_144267180(a1, a2, a1->f0x48_64 + 112, a1->f0x1d8_64,   &v1,   &v2);
     v3 = (struct class_146647c50 *)a1->f0x48_64;
     if (v3->f0x88_8 != 1) {
         return __regs(  (uint64_t)v1,   v2);

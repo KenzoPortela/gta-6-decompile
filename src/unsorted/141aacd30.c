@@ -42,7 +42,7 @@ int32_t sub_141aacd30(struct s_141aacd30_0 *a1, uint8_t a2)
 int32_t sub_141aacda0(void *a1, void *a2)
 {
     uint64_t rbx;
-    uint64_t v1, v2, v3;
+    uint64_t v1, v2, v3, v4;
 
     sub_140004b40(&g_14a9e7c50);
     if (*(uint8_t *)(a1 + 0x6f78) == 1) {
@@ -70,8 +70,9 @@ int32_t sub_141aacda0(void *a1, void *a2)
         }
     }
     if (*(uint8_t *)(a1 + 0x19878) == 1) {
-        if ((uint8_t)sub_140ed0370(a1 + 0x13580, a2) != 0) {
-            rbx = (rbx & 0xffffffffffffff00) | 1;
+        v4 = sub_140ed0370(a1 + 0x13580, a2);
+        rbx = (rbx & 0xffffffffffffff00) | 1;
+        if ((uint8_t)v4 != 0) {
             sub_144d9dab0(&g_14a9e7c50);
             return rbx;
         }

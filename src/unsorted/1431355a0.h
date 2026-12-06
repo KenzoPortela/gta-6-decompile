@@ -16,7 +16,7 @@ struct class_1463cdbb0;
 struct class_1463cdc30;
 struct s_1402ca950_34;
 
-void sub_1431355a0(struct class_1463cdb30 *a1, uint64_t a2);
+void sub_1431355a0(struct class_1463cdb30 *a1);
 void sub_1431355b0(struct class_1463cdb30 *a1);
 struct class_1463cdc30 *sub_143135600(struct s_1405e5d30_1 *a1);
 struct class_1463cdbb0 *sub_143135710(struct s_1405e5d30_1 *a1);

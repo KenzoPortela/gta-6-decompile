@@ -11,9 +11,10 @@ int32_t sub_140b9b8a0(struct s_140b9b8a0_0 *a1, struct s_140b9b8a0_1 *a2, uint8_
 {
     uint64_t rdi;
     uint32_t v1;
-    uint64_t v2, v4, v6, v7, v9;
-    int64_t v3, v8;
-    void *v5;
+    uint64_t v2, v5, v7, v8, v10;
+    int64_t v3, v9;
+    bool v4, v11;
+    void *v6;
     uint8_t local_51;
     uint64_t local_50;
     uint8_t local_48[24];
@@ -30,50 +31,52 @@ int32_t sub_140b9b8a0(struct s_140b9b8a0_0 *a1, struct s_140b9b8a0_1 *a2, uint8_
         }
     }
     v3 = a1->f0x20_64;
+    v4 = v3 < 0;
     if (v3 == 0) {
         rdi = (rdi & 0xffffffffffffff00) | 1;
         return rdi;
     }
-    if (v3 < 0) {
-        v4 = 0xab0603bc;
+    if (v4) {
+        v5 = 0xab0603bc;
     } else {
-        v5 = (void *)a1 + 16;
-        *(uint128_t *)local_48 = *(uint128_u *)v5;
-        v6 = a1->f0x38_64;
+        v6 = (void *)a1 + 16;
+        *(uint128_t *)local_48 = *(uint128_u *)v6;
+        v7 = a1->f0x38_64;
         local_51 = 0;
         local_50 = 0;
-        *(uint64_u *)&local_48[16] = v6;
-        v7 = sub_1408f79a0(local_48, a2, &local_51, &local_50);
+        *(uint64_u *)&local_48[16] = v7;
+        v8 = sub_1408f79a0(local_48, a2, &local_51, &local_50);
         rdi = (rdi & 0xffffffffffffff00) | 1;
         if (local_51 != 0) {
             return rdi;
         }
-        v8 = local_50;
-        v9 = a1->f0x20_64;
-        if (((v8 > 0) & (v8 < (int64_t)v9)) != 0) {
-            v4 = 0x59cd03f1;
-            sub_142eb5c00(a2, v4);
+        v9 = local_50;
+        v10 = a1->f0x20_64;
+        if (((v9 > 0) & (v9 < (int64_t)v10)) != 0) {
+            v5 = 0x59cd03f1;
+            sub_142eb5c00(a2, v5);
             rdi = 0;
             return rdi;
         }
         if (a3 == 0) {
             if (*(uint128_u *)((void *)a1 + 104) == *(uint128_u *)a1) {
-                if (*(uint128_u *)((void *)a1 + 120) == *(uint128_u *)v5 && a1->f0x3c_32 == a1->f0xa4_32) {
-                    v9 = v9 - a1->f0x88_64;
+                if (*(uint128_u *)((void *)a1 + 120) == *(uint128_u *)v6 && a1->f0x3c_32 == a1->f0xa4_32) {
+                    v10 = v10 - a1->f0x88_64;
                 }
             }
         }
-        if ((int64_t)v9 < 1) {
+        if ((int64_t)v10 < 1) {
             return rdi;
         }
-        if ((int64_t)v7 >= 0) {
-            if (((v7 >= v9) | a3) != 0) {
+        v11 = v8 >= v10;
+        if ((int64_t)v8 >= 0) {
+            if ((v11 | a3) != 0) {
                 return rdi;
             }
         }
-        v4 = 0x59cd03f1;
+        v5 = 0x59cd03f1;
     }
-    sub_142eb5c00(a2, v4);
+    sub_142eb5c00(a2, v5);
     rdi = 0;
     return rdi;
 }

@@ -10,8 +10,8 @@ void sub_144043e50(struct s_144043e50_0 *a1)
 {
     uint16_t v1;
     void *v2;
-    uint64_t v3;
-    struct s_14402b210_0 *v4;
+    uint64_t v3, v4;
+    struct s_14402b210_0 *v5;
 
     v1 = a1->f0x8_16;
     if (v1 == 0) {
@@ -21,15 +21,16 @@ void sub_144043e50(struct s_144043e50_0 *a1)
         return;
     }
     v2 = (void *)a1->f0x0_64;
-    v3 = 0;
+    v3 = (uint32_t)v1 << 3;
+    v4 = 0;
     for (;;) {
-        v4 = *(ptr_u *)(v2 + v3);
-        if (v4 != NULL) {
-            sub_14402b210(v4);
-            sub_144d9c130(v4);
+        v5 = *(ptr_u *)(v2 + v4);
+        if (v5 != NULL) {
+            sub_14402b210(v5);
+            sub_144d9c130(v5, 24);
         }
-        v3 = v3 + 8;
-        if ((uint32_t)v1 << 3 == v3) break;
+        v4 = v4 + 8;
+        if (v3 == v4) break;
     }
     if (a1->f0xa_16 != 0) {
         sub_145507240(a1->f0x0_64); return;

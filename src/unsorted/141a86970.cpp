@@ -33,7 +33,7 @@ void sub_141a86970(void *a1, void *a2, void *a3, struct s_141a86970_3 *a4, uint6
         v8 = *(uint32_u *)v4;
         *(uint128_t *)local_58 = *(uint128_u *)a4;
         *(uint64_u *)&local_58[16] = a4->f0x10_64;
-        ((struct class_14621c380 *)(v5))->ctor(((struct s_1400016d0_33 *)(*(uint64_u *)a2)), ((struct s_1400016d0_33 *)(*(uint64_u *)a3)), ((struct s_140001830_35 *)(local_58)), v8, v7, ((uint64_t)(&local_78)), ((uint64_t)(&local_68)));
+        ((struct class_14621c380 *)(v5))->ctor(*(uint64_u *)a2, *(uint64_u *)a3, local_58, v8, v7, &local_78, &local_68);
         v6 = (struct s_141a86970_32 *)local_80;
     }
     sub_140871790(v6->f0x9c_32, v5); return;

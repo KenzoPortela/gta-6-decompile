@@ -27,7 +27,7 @@ uint64_t class_14672f820::vf25(uint32_t a2, struct s_144d2faa0_2 *a3)
     struct s_144d2faa0_37 *v13;
     uint8_t local_30[16];
 
-    v1 = ((struct s_1402bc1e0_32 *)(*(ptr_u *)(this->f0x28_64 + 152)));
+    v1 = *(ptr_u *)(this->f0x28_64 + 152);
     if (a2 == 1) {
         v2 = a3->f0x0_32;
         v3 = (struct s_144d2faa0_34 *)a3->f0x10_64;
@@ -56,12 +56,12 @@ uint64_t class_14672f820::vf25(uint32_t a2, struct s_144d2faa0_2 *a3)
             if ((uint64_t)v7 + 128 != (uint64_t)v3) goto L_b20;
         }
     L_b19:
-        v3 = (struct s_144d2faa0_34 *)sub_140d64af0(((struct class_14663e220 *)(*(uint64_u *)(v1->f0x208_64 + 208))));
+        v3 = (struct s_144d2faa0_34 *)sub_140d64af0(*(uint64_u *)(v1->f0x208_64 + 208));
     L_b20:
         v11 = (struct s_144d2faa0_39 *)v3->f0x28_64;
         v12 = v11->f0x90_32 - 2;
         if (v12 > 3) {
-            return ((uint64_t)(sub_140d42460(this, v11)));
+            return sub_140d42460(this, v11);
         }
         switch ((uint64_t)v12) {
         case 0:
@@ -80,9 +80,9 @@ uint64_t class_14672f820::vf25(uint32_t a2, struct s_144d2faa0_2 *a3)
     v9 = (struct s_144d2faa0_36 *)v1->f0x10_64;
     v10 = 1128;
 L_b10:
-    sub_1417f52e0(((struct s_1400262f0_0 *)(v8)), v10, ((struct class_146634c98 *)(v9->f0x218_64)));
-    sub_1445df7b0(v1, ((void *)(v8)));
-    v13 = ((struct s_1402bd670_32 *)(*(ptr_u *)(v8 + 8)));
+    sub_1417f52e0(v8, v10, v9->f0x218_64);
+    sub_1445df7b0(v1, v8);
+    v13 = *(ptr_u *)(v8 + 8);
     v14 = v13->f0x18_32;
     v13->f0x18_32 = v14 - 1;
     if (v14 == 1) {

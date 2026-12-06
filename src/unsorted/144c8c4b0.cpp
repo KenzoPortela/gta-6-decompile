@@ -12,7 +12,7 @@ void class_1466ff390::vf3(uint64_t a2, uint8_t a3)
 
     v1 = (void *)this->f0x98_64;
     if (v1 != NULL) {
-        sub_1453588a0(((struct class_1463cda20 *)(this->f0x48_64)), &local_30);
+        sub_1453588a0(this->f0x48_64, &local_30);
         VCALL(v1, 14)(v1, local_30, this, a2, a3);
     }
     this->sub_1415594b0(1, a3); return;

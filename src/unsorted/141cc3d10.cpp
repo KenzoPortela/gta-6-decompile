@@ -34,7 +34,7 @@ int8_t class_1466736f0::sub_141cc3d10()
         }
     }
     if ((this->f0x130_8 & 0x20) != 0) {
-        if ((uint8_t)this->vt->vf132(this)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf132)(this)   == 0) {
             return 0;
         }
         v7 = this->f0x4d4_f32;

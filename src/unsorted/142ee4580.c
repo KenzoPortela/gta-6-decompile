@@ -26,7 +26,7 @@ uint64_t sub_142ee45a0(struct s_142ee45a0_0 *a1, void *a2)
             a1 = NULL;
             break;
         }
-        if ((uint8_t)VCALL(a1, 0)(a1, 0x4dd307d3)   != 0) break;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0x4dd307d3)   != 0) break;
         v1 = (struct s_142ee45a0_0 *)__clobbered_rcx;
     }
     return (uint64_t)a1;

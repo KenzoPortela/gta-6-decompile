@@ -8,6 +8,6 @@ struct class_146623640 *class_146623640::ctor_4()
 {
     this->f0x10_64 = 0;
     this->f0x8_64 = (uint64_t)"bad allocation";
-    this->vt = ((struct class_146623640_vtbl *)((void *)&g_146623640));
+    this->vt = (void *)&g_146623640;
     return this;
 }

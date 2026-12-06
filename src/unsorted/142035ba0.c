@@ -9,11 +9,11 @@
 #include "unsorted/144e3ab00.h"
 #include "unsorted/144e6cf90.h"
 
-void sub_142035ba0(struct s_142035ba0_0 *a1)
+uint64_t sub_142035ba0(struct s_142035ba0_0 *a1)
 {
-    uint64_t v1, v2, v3, v4, v8, v10, v12, v13, v14, v15, v16, v17;
+    uint64_t v1, v2, v3, v4, v8, v9, v10, v13, v14, v15, v16, v17, v18;
     struct s_142035ba0_32 *v5;
-    void *v6, *v9, *v11;
+    void *v6, *v11, *v12;
     uint32_t v7;
     uint8_t local_2d[1];
     uint8_t local_2c[6];
@@ -37,34 +37,36 @@ void sub_142035ba0(struct s_142035ba0_0 *a1)
     v6 = (void *)v5->f0x8_64;
     v7 = v5->f0x4_32;
     if (v7 == 0) {
-        return;
+        return v7;
     }
-    v8 = 0;
+    v8 = (uint64_t)v7 << 3;
+    v9 = v8 + ((uint64_t)v7 << 6);
+    v10 = 0;
     do {
-        v9 = v6 + v8;
-        if (*(uint64_u *)v9 != 0 && *(uint32_u *)(v9 + 56) != 0) goto continue_b6;
-        v10 = *(uint64_u *)(v9 + 32);
-        if (v10 == 0) goto continue_b6;
-        v11 = v9 + 48;
-        if (*(uint64_u *)v11 == 0) goto continue_b6;
-        v12 = a1->f0x20_64;
-        v13 = a1->f0x28_64;
-        if (v12 == 0) {
-            ((fn_t)v13)(v10, 40, 5, 6, 0);
+        v11 = v6 + v10;
+        if (*(uint64_u *)v11 != 0 && *(uint32_u *)(v11 + 56) != 0) goto continue_b6;
+        v8 = *(uint64_u *)(v11 + 32);
+        if (v8 == 0) goto continue_b6;
+        v12 = v11 + 48;
+        if (*(uint64_u *)v12 == 0) goto continue_b6;
+        v13 = a1->f0x20_64;
+        v14 = a1->f0x28_64;
+        if (v13 == 0) {
+            ((fn_t)v14)(v8, 40, 5, 6, 0);
         } else {
-            ((fn_t)v13)(v12, v10, 40, 5, 6, 0);
+            ((fn_t)v14)(v13, v8, 40, 5, 6, 0);
         }
-        v14 = *(uint64_u *)v11;
-        v15 = a1->f0x20_64;
-        v16 = a1->f0x28_64;
-        v17 = (uint64_t)*(uint32_u *)(v9 + 60) << 2;
-        if (v15 == 0) {
-            ((fn_t)v16)(v14, v17, 5, 1, 0);
+        v15 = *(uint64_u *)v12;
+        v16 = a1->f0x20_64;
+        v17 = a1->f0x28_64;
+        v18 = (uint64_t)*(uint32_u *)(v11 + 60) << 2;
+        if (v16 == 0) {
+            v8 = ((fn_t)v17)(v15, v18, 5, 1, 0);
         } else {
-            ((fn_t)v16)(v15, v14, v17, 5, 1, 0);
+            v8 = ((fn_t)v17)(v16, v15, v18, 5, 1, 0);
         }
     continue_b6:
-        v8 = v8 + 72;
-    } while (((uint64_t)v7 << 3) + ((uint64_t)v7 << 6) != v8);
-    return;
+        v10 = v10 + 72;
+    } while (v9 != v10);
+    return v8;
 }

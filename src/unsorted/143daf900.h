@@ -20,7 +20,7 @@ struct s_143daf900_0;
 
 extern uint8_t g_146c32038[];
 
-void sub_143daf900(struct s_143daf900_0 *a1);
+uint64_t sub_143daf900(struct s_143daf900_0 *a1);
 uint64_t class_14654f550__vf7(void);
 uint64_t class_14654f550__vf8(void);
 

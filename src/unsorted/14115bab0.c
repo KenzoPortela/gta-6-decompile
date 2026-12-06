@@ -13,12 +13,12 @@ void sub_14115bab0(struct s_14115bab0_0 *a1, uint32_t a2, void *a3)
     if (a2 == 0) {
         return;
     }
-    v1 = a3;
+    v1 = a3 + ((uint64_t)a2 << 2);
     do {
-        sub_14115bb90(a1, *(uint32_u *)v1);
+        sub_14115bb90(a1, *(uint32_u *)a3);
         v2 = *(uint32_u *)&g_149aaefb0;
         if (v2 == 0) goto continue_b6;
-        v3 = *(uint32_u *)v1;
+        v3 = *(uint32_u *)a3;
         if (v3 == 0) goto continue_b6;
         v4 = *(uint64_u *)&g_149aaefb8;
         v5 = v2 - 1;
@@ -39,7 +39,7 @@ void sub_14115bab0(struct s_14115bab0_0 *a1, uint32_t a2, void *a3)
         } else if (v7 == 0) goto continue_b6;
         a1->f0x20_32 = a1->f0x20_32 | *(uint32_u *)(v4 + (v6 << 3) + 4);
     continue_b6:
-        v1 = v1 + 4;
-    } while ((uint64_t)v1 != (uint64_t)a3 + ((uint64_t)a2 << 2));
+        a3 = a3 + 4;
+    } while (a3 != v1);
     return;
 }

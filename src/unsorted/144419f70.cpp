@@ -35,14 +35,14 @@ int32_t class_14660a1f0::vf4(struct s_14004dc20_0 *a2)
     if ((uint8_t)sub_144edc5f0(v1->f0x9c_32) == 0) {
         return 0;
     }
-    v3 = (struct s_144419f70_33 *)sub_144fa4cb0(((struct s_1401004e0_38 *)(*(uint64_u *)&g_14ab7f650)), v2, 0);
+    v3 = (struct s_144419f70_33 *)sub_144fa4cb0(*(uint64_u *)&g_14ab7f650, v2, 0);
     if (v3 == NULL) {
         return 0;
     }
     v4 = v3->f0x78_32;
     if (v4 != 0) {
-        v5 = ((struct s_141b3d080_38 *)(*(ptr_u *)&g_14ab7f650));
-        v6 = (struct s_142f80350_1 *)sub_1400ff260(((struct s_1400ff260_0 *)(v5->f0x1d8_64)), v5->f0x1e0_16, v4);
+        v5 = *(ptr_u *)&g_14ab7f650;
+        v6 = (struct s_142f80350_1 *)sub_1400ff260(v5->f0x1d8_64, v5->f0x1e0_16, v4);
         if (v6 != NULL) {
             sub_142f80350(&local_1c, v6, v1);
             return ((uint64_t)&local_1c & 0xffffffffffffff00) | (uint8_t)(local_1c != 0);

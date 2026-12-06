@@ -48,7 +48,7 @@ void sub_1423ad8b0(struct s_1423ad8b0_0 *a1, struct s_1423ad8b0_1 *a2)
 {
     int32_t v1;
     void *v2;
-    uint64_t v3, v4;
+    uint64_t v3, v4, v5;
 
     if ((void *)&a1->f0x150_64 == a2) {
         return;
@@ -59,11 +59,12 @@ void sub_1423ad8b0(struct s_1423ad8b0_0 *a1, struct s_1423ad8b0_1 *a2)
     if (v1 == 0) {
         v3 = 0;
     } else {
-        v4 = 0;
+        v4 = (int64_t)v1 << 2;
+        v5 = 0;
         do {
-            *(uint32_u *)(v2 + v4) = *(uint32_u *)((void *)a2 + v4 + 16);
-            v4 = v4 + 4;
-        } while ((uint64_t)((int64_t)v1 << 2) != v4);
+            *(uint32_u *)(v2 + v5) = *(uint32_u *)((void *)a2 + v5 + 16);
+            v5 = v5 + 4;
+        } while (v4 != v5);
         v3 = (int32_t)a1->f0x220_32;
     }
     a1->f0x150_64 = (uint64_t)v2;

@@ -14,16 +14,6 @@ extern "C" {
 #define s_1433bb300_34 s_1400016d0_33
 #define s_1433bb520_32 s_1400016d0_33
 #define s_1433bbc00_0 s_1400ff690_0
-#define s_1433b9600_0 s_1401774e0_36
-#define s_1433b9990_0 s_1401774e0_36
-#define s_1433b9bb0_0 s_1401774e0_36
-#define s_1433ba1e0_0 s_1401774e0_36
-#define s_1433baeb0_0 s_1401774e0_36
-#define s_1433bb300_0 s_1401774e0_36
-#define s_1433bb4c0_0 s_1401774e0_36
-#define s_1433bb520_0 s_1401774e0_36
-#define s_1433bb760_0 s_1401774e0_36
-#define s_1433bb870_0 s_1401774e0_36
 #define s_1433b9590_0 s_140321750_0
 #define s_1433b9f70_0 s_140321750_0
 #define s_1433ba040_0 s_140321750_0
@@ -56,6 +46,7 @@ extern "C" {
 #define s_1433b9a60_33 s_140d48a90_32
 #define s_1433b9a60_34 s_1405c28e0_33
 #define s_1433b9b10_0 s_140001440_32
+#define s_1433b9b10_16 s_140d48a90_32
 #define s_1433b9b10_32 s_1405c28e0_33
 #define s_1433b9b10_33 s_140d48a90_32
 #define s_1433b9bb0_32 s_140001550_32
@@ -93,6 +84,7 @@ extern "C" {
 #define s_1433ba9c0_35 s_1400019e0_34
 #define s_1433ba9c0_36 s_14000b5b0_33
 #define s_1433ba9c0_37 s_140002320_36
+#define s_1433babb0_16 s_140d48a90_32
 #define s_1433babb0_33 s_140d48a90_32
 #define s_1433bac30_33 s_1405c28e0_33
 #define s_1433bac30_34 s_1400019e0_34
@@ -126,6 +118,7 @@ extern "C" {
 #define s_1433bb9d0_34 s_14003d350_38
 #define s_1433bb9d0_35 s_1418914d0_37
 #define s_1433bb9d0_36 s_14208c3a0_32
+#define s_1433bbbe0_16 s_1415c3230_33
 #define s_1433bbbe0_32 s_1415c3230_33
 #define s_1433bbc00_32 s_1400019e0_34
 #define s_1433bbc00_33 s_140002320_36
@@ -163,6 +156,16 @@ _Static_assert(sizeof(struct s_1433ba850_35) == 248, "");
 #define s_1433ba9c0_32 class_1462e6510
 #define s_1433babb0_32 class_1462e6510
 #define s_1433bb9d0_32 class_1462e6510
+#define s_1433b9600_0 class_1463ca1c0
+#define s_1433b9990_0 class_1463ca1c0
+#define s_1433b9bb0_0 class_1463ca1c0
+#define s_1433ba1e0_0 class_1463ca1c0
+#define s_1433baeb0_0 class_1463ca1c0
+#define s_1433bb300_0 class_1463ca1c0
+#define s_1433bb4c0_0 class_1463ca1c0
+#define s_1433bb520_0 class_1463ca1c0
+#define s_1433bb760_0 class_1463ca1c0
+#define s_1433bb870_0 class_1463ca1c0
 #define s_1433b9eb0_0 class_1463fb190
 #define s_1433baba0_0 class_1463fb190
 #define s_1433bae00_0 class_1463fb190
@@ -198,8 +201,8 @@ extern uint32_t g_148f029f8;
 
 void sub_1433b9590(struct class_1463fb190 *a1);
 void sub_1433b9600(struct class_1463fb190 *a1);
-uint64_t sub_1433b9990(struct class_1463fb190 *a1);
-int8_t sub_1433b9a20(struct class_1463fb190 *a1);
+void sub_1433b9990(struct class_1463fb190 *a1);
+void sub_1433b9a20(struct class_1463fb190 *a1);
 void sub_1433b9a60(struct class_1463fb190 *a1);
 void sub_1433b9b10(struct s_1433b9b10_0 *a1);
 void sub_1433b9bb0(struct class_1463fb190 *a1);

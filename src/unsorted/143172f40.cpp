@@ -10,9 +10,10 @@
 int8_t class_1463d0bd0::vf3(struct s_1431720f0_1 *a2, uint64_t a3, uint64_t a4)
 {
     uint8_t v1;
-    uint32_t v2, v3, v4, v7, v8, v9, v10, v11, v12;
-    struct s_143172f40_32 *v5;
-    struct s_143172f40_33 *v6;
+    uint32_t v2, v3, v4, v10, v11, v12, v13, v14, v15;
+    bool v5, v6, v7;
+    struct s_143172f40_32 *v8;
+    struct s_143172f40_33 *v9;
 
     if (a2 == NULL) {
         v1 = 0;
@@ -37,30 +38,33 @@ int8_t class_1463d0bd0::vf3(struct s_1431720f0_1 *a2, uint64_t a3, uint64_t a4)
     if (this->f0x18_32 > 1) {
         return 0;
     }
-    if ((((v4 == 2) | (v3 == 2)) & ((a4 == 0) | (a3 == 0))) != 0 || (((v3 == 1) | (v4 == 1)) & ((a3 | a4) == 0)) != 0) {
+    v5 = v3 == 1;
+    v6 = v4 == 1;
+    v7 = (a3 | a4) == 0;
+    if ((((v4 == 2) | (v3 == 2)) & ((a4 == 0) | (a3 == 0))) != 0 || ((v5 | v6) & v7) != 0) {
         return 0;
     }
-    v5 = (struct s_143172f40_32 *)sub_1431721a0(((struct s_140057970_32 *)(a2->f0x40_64)), a2->f0x48_16, v2, v3, a3, a4);
-    if (v5 == NULL) {
+    v8 = (struct s_143172f40_32 *)sub_1431721a0(a2->f0x40_64, a2->f0x48_16, v2, v3, a3, a4);
+    if (v8 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v5, 4)(v5)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 4))(v8)   == 0) {
         return 0;
     }
-    v6 = (struct s_143172f40_33 *)sub_1431721a0(((struct s_140057970_32 *)(a2->f0x40_64)), a2->f0x48_16, this->f0x10_32, this->f0x14_32, a3, a4);
-    if (v6 != NULL) {
-        if ((uint8_t)VCALL(v6, 4)(v6)   != 0) {
-            v7 = v5->f0x28_32;
-            v8 = v6->f0x28_32;
-            v9 = *(uint32_u *)&g_14abbef40;
-            v10 = this->f0x18_32;
-            if (v10 == 1) {
-                v11 = v8 + v7;
-                return v9 > v11;
+    v9 = (struct s_143172f40_33 *)sub_1431721a0(a2->f0x40_64, a2->f0x48_16, this->f0x10_32, this->f0x14_32, a3, a4);
+    if (v9 != NULL) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 4))(v9)   != 0) {
+            v10 = v8->f0x28_32;
+            v11 = v9->f0x28_32;
+            v12 = *(uint32_u *)&g_14abbef40;
+            v13 = this->f0x18_32;
+            if (v13 == 1) {
+                v14 = v11 + v10;
+                return v12 > v14;
             }
-            if (v10 == 0) {
-                v12 = v8 + v7;
-                v1 = v9 <= v12;
+            if (v13 == 0) {
+                v15 = v11 + v10;
+                v1 = v12 <= v15;
                 goto L_b16;
             }
         }

@@ -78,7 +78,7 @@ struct s_140a8ad00_0;
 
 struct s_141072810_0 *sub_141072810(struct s_141072810_0 *a1);
 struct s_141072a70_0 *sub_141072a70(struct s_141072a70_0 *a1);
-uint128_t sub_141072aa0(struct s_141072aa0_0 *a1);
+void sub_141072aa0(struct s_141072aa0_0 *a1);
 
 #ifdef __cplusplus
 }

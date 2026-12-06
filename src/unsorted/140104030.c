@@ -14,8 +14,7 @@ uint64_t sub_140104030(void *a1)
     v2 = *(uint16_u *)a1;
     if (v2 < 8964) {
         v3 = ((uint64_t)v2 << 1) + (uint64_t)g_149e4a210;
-        v4 = *(uint16_u *)v3;
-        *(uint16_u *)v3 = v4 - 1;
+        v4 = atomic_add16(v3, 0xffff);
         if (v4 == 1) {
             v1 = (struct s_1400b2470_0 *)sub_1400b2470(v1, v2);
         }

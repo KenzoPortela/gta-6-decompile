@@ -30,7 +30,7 @@
 
 int8_t sub_144dd7160(struct s_144dd7160_0 *a1, struct s_144dd7160_1 *a2, void *a3, void *a4)
 {
-    uint8_t v1, v3, v9, v11, v14, v22, v29;
+    uint8_t v1, v3, v9, v11, v14, v22, v30;
     uint32_t v2, v5, v6, v15, v17;
     struct s_144dd7160_32 *v4, *v25;
     struct s_144dd7160_34 *v7;
@@ -41,7 +41,7 @@ int8_t sub_144dd7160(struct s_144dd7160_0 *a1, struct s_144dd7160_1 *a2, void *a
     struct s_144dd7160_33 *v16;
     int32_t v18;
     void *v19, *v21, *v24;
-    uint64_t v20, v26, v27, v28;
+    uint64_t v20, v26, v27, v28, v29, v31;
 
     *(uint8_t *)a3 = 0;
     *(uint8_t *)a4 = 0;
@@ -97,8 +97,10 @@ int8_t sub_144dd7160(struct s_144dd7160_0 *a1, struct s_144dd7160_1 *a2, void *a
                         return 0;
                     }
                 }
-            } else if (v9 == 3 && v8->f0x8_32 != 0x4cd03748) {
-                return 0;
+            } else if (v9 == 3) {
+                if (v8->f0x8_32 != 0x4cd03748) {
+                    return 0;
+                }
             }
             if ((uint8_t)sub_144dd7700(v6) != 0) {
                 return 0;
@@ -192,22 +194,24 @@ int8_t sub_144dd7160(struct s_144dd7160_0 *a1, struct s_144dd7160_1 *a2, void *a
     }
     v24 = (void *)a1->f0x23360_64;
     v25 = (struct s_144dd7160_32 *)a2->f0x20_64;
-    v26 = 0;
+    v26 = ((uint64_t)v23 << 2) - 4;
+    v27 = 0;
     for (;;) {
         if (v25 == NULL) {
-            v27 = 0;
+            v28 = 0;
         } else {
-            v27 = v25->f0x60_64;
+            v28 = v25->f0x60_64;
         }
-        v28 = *(uint32_u *)(v24 + v26);
-        v29 = v27 != v28;
-        if (v27 == v28) {
-            return v29;
+        v29 = *(uint32_u *)(v24 + v27);
+        v30 = v28 != v29;
+        if (v28 == v29) {
+            return v30;
         }
-        if (((uint64_t)v23 << 2) - 4 == v26) {
-            return v29;
+        v31 = v27 + 4;
+        if (v26 == v27) {
+            return v30;
         }
-        v26 = v26 + 4;
+        v27 = v31;
     }
 }
 

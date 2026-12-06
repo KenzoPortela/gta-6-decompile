@@ -13,7 +13,7 @@ int8_t class_1463a35b0::vf4(struct s_1404bed30_32 *a2)
 
     v1 = (void *)a2->f0xc8_64;
     if (v1 != NULL) {
-        v2 = (uint32_t)sub_1406b9120(((struct s_140163360_0 *)(*(uint64_u *)v1)), ((char *)((void *)this)) + 16, 0);
+        v2 = (uint32_t)sub_1406b9120(*(uint64_u *)v1, (void *)this + 16, 0);
         if (v2 != 0) {
             v3 = v2 + (uint32_t)f32_to_i64_trunc(this->f0x14_f32 * 1000.0f);
             if (*(uint32_u *)&g_14abbef40 > v3) {

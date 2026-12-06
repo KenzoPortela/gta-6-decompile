@@ -6,11 +6,11 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f61e80.h"
 
-uint64_t sub_143cdddf0(void *a1, uint8_t a2, uint8_t a3)
+void sub_143cdddf0(void *a1, uint8_t a2, uint8_t a3)
 {
-    uint32_t v1, v4, v5, v11;
-    uint64_t v2, v7, v8, v12;
-    void *v3, *v6, *v9, *v10, *v13;
+    uint32_t v1, v4, v5, v12;
+    uint64_t v2, v7, v8, v9;
+    void *v3, *v6, *v10, *v11, *v13;
     uint32_t local_2c;
 
     sub_144f61e80(&local_2c);
@@ -30,17 +30,18 @@ uint64_t sub_143cdddf0(void *a1, uint8_t a2, uint8_t a3)
         v6 = *(ptr_u *)&g_1492df968;
         if (v5 != 0) {
             v7 = v5;
-            v8 = 0;
+            v8 = (v7 << 3) + (v7 << 4);
+            v9 = 0;
             do {
-                v9 = v3 + v8;
-                if (v9 != NULL) {
-                    v10 = v6 + v8;
-                    *(uint16_u *)(v9 + 16) = *(uint16_u *)(v10 + 16);
-                    *(uint128_u *)v9 = *(uint128_u *)v10;
-                    *(uint32_u *)(v9 + 20) = *(uint32_u *)(v10 + 20);
+                v10 = v3 + v9;
+                if (v10 != NULL) {
+                    v11 = v6 + v9;
+                    *(uint16_u *)(v10 + 16) = *(uint16_u *)(v11 + 16);
+                    *(uint128_u *)v10 = *(uint128_u *)v11;
+                    *(uint32_u *)(v10 + 20) = *(uint32_u *)(v11 + 20);
                 }
-                v8 = v8 + 24;
-            } while ((v7 << 3) + (v7 << 4) != v8);
+                v9 = v9 + 24;
+            } while (v8 != v9);
             v6 = *(ptr_u *)&g_1492df968;
         }
         if (((v6 == NULL) | ((void *)v6 == &g_1492df970)) == 0) {
@@ -52,14 +53,12 @@ uint64_t sub_143cdddf0(void *a1, uint8_t a2, uint8_t a3)
     }
     *(uint32_u *)&g_1492df964 = v2 + 1;
     if (v3 != NULL) {
-        v11 = local_2c;
-        v12 = (uint32_t)v2;
-        v13 = v3 + v12 * 24;
+        v12 = local_2c;
+        v13 = v3 + (uint64_t)(uint32_t)v2 * 24;
         *(uint128_u *)v13 = *(uint128_u *)a1;
         *(uint8_t *)(v13 + 16) = a2;
         *(uint8_t *)(v13 + 17) = a3;
-        *(uint32_u *)(v13 + 20) = v11;
-        v2 = v12 * 3;
+        *(uint32_u *)(v13 + 20) = v12;
     }
-    return v2;
+    return;
 }

@@ -5,13 +5,13 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_142cccbc0(void)
+struct class_146362fa0 *sub_142cccbc0(void)
 {
     struct class_146362fa0 *v1;
 
-    v1 = (struct class_146362fa0 *)sub_144d9c160(32);
+    v1 = (struct class_146362fa0 *)sub_144d9c160(32, 8);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v1->vt = (void *)&g_146362fa0;
     v1->f0xc_32 = 0;
@@ -21,5 +21,5 @@ void sub_142cccbc0(void)
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
         v1->f0x10_64 = 0;
     }
-    return;
+    return v1;
 }

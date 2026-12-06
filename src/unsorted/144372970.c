@@ -10,20 +10,19 @@
 void sub_144372970(struct s_144372970_0 *a1, struct s_144372970_1 *a2)
 {
     struct s_144372970_1 *v1;
-    uint32_t v2;
+    uint32_t v2, v3;
 
     v1 = (struct s_144372970_1 *)a1->f0x70_64;
     if (v1 == a2) {
         a2 = v1;
     } else {
         if (a2 != NULL) {
-            a2->f0x10_32 = a2->f0x10_32 + 1;
+            v2 = atomic_add32((uint64_t)&a2->f0x10_32, 1);
             v1 = (struct s_144372970_1 *)a1->f0x70_64;
         }
         if (v1 != NULL) {
-            v2 = v1->f0x10_32;
-            v1->f0x10_32 = v2 - 1;
-            if (v2 == 1) {
+            v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
+            if (v3 == 1) {
                 VCALL(v1, 0)(v1, 1);
             }
         }
@@ -34,7 +33,7 @@ void sub_144372970(struct s_144372970_0 *a1, struct s_144372970_1 *a2)
 
 void sub_1443729d0(struct s_1443729d0_0 *a1, struct s_1443729d0_1 *a2)
 {
-    uint32_t v1, v4, v5, v13, v17;
+    uint32_t v1, v4, v5, v13, v17, v18;
     uint64_t v2, v3, v7, v8, v11, v14, v15;
     void *v6, *v9, *v10;
     struct s_1443729d0_33 *v12;
@@ -65,8 +64,7 @@ void sub_1443729d0(struct s_1443729d0_0 *a1, struct s_1443729d0_1 *a2)
             do {
                 v12 = *(ptr_u *)(v6 + v11);
                 if (v12 == NULL) goto continue_b22;
-                v13 = v12->f0x10_32;
-                v12->f0x10_32 = v13 - 1;
+                v13 = atomic_add32((uint64_t)&v12->f0x10_32, 0xffffffff);
                 if (v13 == 1) {
                     VCALL(v12, 0)(v12, 1);
                 }
@@ -94,13 +92,12 @@ void sub_1443729d0(struct s_1443729d0_0 *a1, struct s_1443729d0_1 *a2)
         return;
     }
     if (a2 != NULL) {
-        a2->f0x10_32 = a2->f0x10_32 + 1;
+        v17 = atomic_add32((uint64_t)&a2->f0x10_32, 1);
         v16 = *(ptr_u *)(v3 + (v15 << 3));
     }
     if (v16 != NULL) {
-        v17 = v16->f0x10_32;
-        v16->f0x10_32 = v17 - 1;
-        if (v17 == 1) {
+        v18 = atomic_add32((uint64_t)&v16->f0x10_32, 0xffffffff);
+        if (v18 == 1) {
             VCALL(v16, 0)(v16, 1);
         }
     }

@@ -9,27 +9,29 @@
 
 void sub_141415390(void *a1)
 {
-    uint32_t v1;
-    struct s_141415390_32 *v2;
-    struct s_1401d89d0_1 *v3;
-    struct s_141415390_33 *v4;
-    struct s_141415400_0 *v5;
+    void *v1;
+    uint32_t v2;
+    struct s_141415390_32 *v3;
+    struct s_1401d89d0_1 *v4;
+    struct s_141415390_33 *v5;
+    struct s_141415400_0 *v6;
 
-    v1 = 0;
+    v1 = a1 + 5136;
+    v2 = 0;
     do {
-        v2 = (struct s_141415390_32 *)sub_140087ad0(a1 + 5136, v1);
-        if (v2 == NULL) goto continue_b2;
-        v3 = (struct s_1401d89d0_1 *)v2->f0x0_64;
+        v3 = (struct s_141415390_32 *)sub_140087ad0(v1, v2);
         if (v3 == NULL) goto continue_b2;
-        v4 = (struct s_141415390_33 *)sub_1401d89d0((void *)v2 + 128, v3);
+        v4 = (struct s_1401d89d0_1 *)v3->f0x0_64;
         if (v4 == NULL) goto continue_b2;
-        v5 = (struct s_141415400_0 *)sub_144eaa5c0(v4->f0x9c_32);
-        if (v5 != NULL) {
-            sub_141415400(v5, v2);
+        v5 = (struct s_141415390_33 *)sub_1401d89d0((void *)v3 + 128, v4);
+        if (v5 == NULL) goto continue_b2;
+        v6 = (struct s_141415400_0 *)sub_144eaa5c0(v5->f0x9c_32);
+        if (v6 != NULL) {
+            sub_141415400(v6, v3);
         }
     continue_b2:
-        v1 = v1 + 1;
-    } while (v1 != 18);
+        v2 = v2 + 1;
+    } while (v2 != 18);
     return;
 }
 
@@ -39,9 +41,8 @@ void sub_141415400(struct s_141415400_0 *a1, struct s_141415420_0 *a2)
     uint8_t v1;
     bool v2;
 
-    v1 = a1->f0x2059_8;
+    v1 = atomic_cas8((uint64_t)&a1->f0x2059_8, 1, 0);
     v2 = v1 == 1;
-    a1->f0x2059_8 = v2 ? 0 : v1;
     if ((uint8_t)(v2 ? (rax & 0xffffffffffffff00) | 1 : (rax & 0xffffffffffffff00) | v1) == 0) {
         return;
     }

@@ -132,7 +132,7 @@ L_b15:
     if (v25 == v26) {
         v27 = v25;
     } else if ((uint8_t)sub_144e06070(v12, v23->f0x48_16, v19) == 0) {
-        if ((uint8_t)v22->vt->vf36(v22, v25)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))v22->vt->vf36)(v22, v25)   == 0) {
             return 0;
         }
         v27 = v23->f0x1c_32;
@@ -145,7 +145,7 @@ L_b15:
         return v8;
     }
     if ((uint8_t)sub_144e06070(v12, v23->f0x48_16, v19) == 0) {
-        v8 = (uint32_t)v22->vt->vf36(v22, v28);
+        v8 = ((uint32_t (*)(FD_ANYARGS))v22->vt->vf36)(v22, v28);
     }
     return v8;
 }

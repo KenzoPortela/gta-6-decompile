@@ -31,7 +31,8 @@ void sub_144d05fc0(uint64_t a1, struct s_144d05fc0_1 *a2, struct s_141126550_0 *
     struct s_144d05fc0_36 *v11;
     uint8_t v14;
     struct s_144d05fc0_37 *v15;
-    void *v20, *v21, *v23;
+    void *v20, *v21;
+    struct class_14663bde0 *v23;
     struct s_144d05fc0_38 *v24;
     uint8_t local_61;
     uint64_t local_60;
@@ -150,14 +151,13 @@ void sub_144d05fc0(uint64_t a1, struct s_144d05fc0_1 *a2, struct s_141126550_0 *
                 a4->f0x10_32 = v18;
                 v20 = (void *)(*(uint64_u *)local_48 & 0xfffffffffffffffc);
                 v21 = v20 + 8;
-                v22 = *(uint32_u *)v21;
-                *(uint32_u *)v21 = v22 - 1;
+                v22 = atomic_add32((uint64_t)v21, 0xffffffff);
                 if (v22 != 1) {
                     sub_1445dbb40(&local_60);
                     v5 = __clobbered_rdx;
                 } else {
                     v23 = *(ptr_u *)&g_14abcc310;
-                    VCALL(v23, 12)(v23, v20);
+                    v23->vt->vf12__purecall(v23, v20);
                     sub_1445dbb40(&local_60);
                     v5 = __clobbered_rdx;
                 }

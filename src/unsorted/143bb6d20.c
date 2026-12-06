@@ -19,7 +19,7 @@
 #include "unsorted/145efa950.h"
 #include "unsorted/145efa970.h"
 
-void sub_143bb6d20(uint128_t a1)
+uint64_t sub_143bb6d20(uint128_t a1)
 {
     uint64_t v1, v2;
     uint8_t v3;
@@ -138,5 +138,5 @@ void sub_143bb6d20(uint128_t a1)
     *(uint64_u *)&g_14929c610 = 0xffffffff00000000;
     *(uint32_u *)&g_14929c620 = 0;
     *(uint32_u *)&g_14929c62c = 1000;
-    return;
+    return 0xffffffff00000000;
 }

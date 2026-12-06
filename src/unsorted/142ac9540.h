@@ -296,13 +296,13 @@ struct s_142ac9ee0_0;
 
 extern uint64_t g_1469a0908;
 
-void sub_142ac9540(void);
+struct s_142ac9c60_0 *sub_142ac9540(void);
 void sub_142ac9570(uint64_t a1, struct s_142ac9c60_0 *a2);
 void sub_142ac9580(uint64_t a1, struct s_142ac9580_1 *a2);
 void sub_142ac96c0(struct s_142ac96c0_0 *a1);
 struct s_142ac9c60_0 *sub_142ac9c60(struct s_142ac9c60_0 *a1);
 struct class_14659e650 *sub_142ac9e80(void);
-void sub_142ac9e90(void);
+struct s_142ac9ee0_0 *sub_142ac9e90(void);
 void sub_142ac9ec0(uint64_t a1, struct s_142ac9ee0_0 *a2);
 void sub_142ac9ed0(uint64_t a1, struct s_142ac96c0_0 *a2);
 struct s_142ac9ee0_0 *sub_142ac9ee0(struct s_142ac9ee0_0 *a1);

@@ -15,16 +15,17 @@ void sub_142ac5470(struct s_142ac5470_0 *a1)
 {
     void *v1;
     uint32_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 5;
+        v4 = 0;
         do {
-            sub_1400fc320(*(uint64_u *)(v1 + v3));
-            v3 = v3 + 32;
-        } while ((uint64_t)v2 << 5 != v3);
+            sub_1400fc320(*(uint64_u *)(v1 + v4));
+            v4 = v4 + 32;
+        } while (v3 != v4);
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;

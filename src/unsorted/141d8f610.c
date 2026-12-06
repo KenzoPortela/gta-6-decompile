@@ -10,7 +10,7 @@ int32_t sub_141d8f610(struct s_141d8f610_0 *a1)
 {
     struct s_141522400_0 *v1;
     int32_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = (struct s_141522400_0 *)sub_142427070(a1, 0xf2e0deb8);
     if (v1 != NULL) {
@@ -19,11 +19,12 @@ int32_t sub_141d8f610(struct s_141d8f610_0 *a1)
     }
     v2 = a1->f0x840_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (int64_t)v2 << 3;
+        v4 = 0;
         do {
-            sub_1415222b0(*(uint64_u *)((void *)a1 + v3 + 64));
-            v3 = v3 + 8;
-        } while ((uint64_t)((int64_t)v2 << 3) != v3);
+            sub_1415222b0(*(uint64_u *)((void *)a1 + v4 + 64));
+            v4 = v4 + 8;
+        } while (v3 != v4);
     }
     sub_140e12db0((void *)a1 + 2300, 0x9969025f, -24.0f);
     sub_140e12db0((void *)a1 + 2316, 0x10e16283, -18.0f);

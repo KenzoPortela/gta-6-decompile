@@ -6,6 +6,6 @@
 
 int8_t class_1466fdc30::vf4()
 {
-    sub_140613977(((char *)((void *)this)) + 64);
+    sub_140613977((void *)this + 64);
     return 1;
 }

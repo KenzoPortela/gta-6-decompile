@@ -8,7 +8,7 @@
 
 void sub_143d1c370(struct s_143d1c370_0 *a1, struct s_143d1c370_1 *a2)
 {
-    uint32_t v1, v3, v5;
+    uint32_t v1, v3, v5, v7;
     struct s_143d1c370_32 *v2;
     struct s_143d1c3f0_0 *v4;
     struct s_143d1c370_33 *v6;
@@ -32,7 +32,7 @@ void sub_143d1c370(struct s_143d1c370_0 *a1, struct s_143d1c370_1 *a2)
         a1->f0x3e90_32 = v5;
         v6 = (struct s_143d1c370_33 *)sub_144dc4490(v5);
         if (v6 != NULL) {
-            v6->f0x3e94_32 = v6->f0x3e94_32 + 1;
+            v7 = atomic_add32((uint64_t)&v6->f0x3e94_32, 1);
         }
     }
     return;
@@ -40,6 +40,8 @@ void sub_143d1c370(struct s_143d1c370_0 *a1, struct s_143d1c370_1 *a2)
 
 void sub_143d1c3f0(struct s_143d1c3f0_0 *a1)
 {
-    a1->f0x3e94_32 = a1->f0x3e94_32 - 1;
+    uint32_t v1;
+
+    v1 = atomic_add32((uint64_t)&a1->f0x3e94_32, 0xffffffff);
     return;
 }

@@ -9,7 +9,7 @@
 #include "unsorted/1445533a0.h"
 #include "unsorted/1453df200.h"
 
-void sub_1445532d0(struct s_1445532d0_0 *a1, uint32_t a2, uint32_t a3)
+uint64_t sub_1445532d0(struct s_1445532d0_0 *a1, uint32_t a2, uint32_t a3)
 {
     uint8_t v1;
     struct s_1407e3090_0 *v2;
@@ -32,7 +32,7 @@ void sub_1445532d0(struct s_1445532d0_0 *a1, uint32_t a2, uint32_t a3)
         *(ptr_u *)&local_40[16] = (void *)sub_1408d04c0;
         *(uint32_u *)&local_50[12] = 0;
         *(ptr_u *)&local_40[24] = (void *)sub_140004380;
-        sub_1407e3090(v2, a1, 0x49bf041c, local_40);
+        v2 = (struct s_1407e3090_0 *)sub_1407e3090(v2, a1, 0x49bf041c, local_40);
     }
-    return;
+    return (uint64_t)v2;
 }

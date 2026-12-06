@@ -47,7 +47,7 @@ struct class_146720890;
 
 extern const uint8_t g_146720890[];
 
-void sub_144cacdb0(void);
+struct class_146720890 *sub_144cacdb0(void);
 void sub_144cace00(uint64_t a1, struct class_146720890 *a2);
 
 #ifdef __cplusplus

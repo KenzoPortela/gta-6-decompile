@@ -11,13 +11,14 @@
 #include "unsorted/142107020.h"
 #include "unsorted/144e71070.h"
 
-void class_1466546c0::vf193()
+uint64_t class_1466546c0::vf193()
 {
     struct s_1413e0800_32 *v1;
     struct s_140004b40_0 *v2;
     uint32_t v3, v4;
     struct s_1413e0800_34 *v5;
     struct s_1413e0800_35 *v6;
+    uint64_t v7;
 
     v1 = (struct s_1413e0800_32 *)this->f0x10_64;
     v2 = (struct s_140004b40_0 *)sub_141223540(v1->f0x9c_32, 1);
@@ -25,7 +26,7 @@ void class_1466546c0::vf193()
     if (v3 != 0) {
         v4 = *(uint32_u *)&g_14a9e88f8;
         if (v4 != 0) {
-            v5 = ((struct s_1413e0800_34 *)(*(ptr_u *)(*(uint64_u *)&g_14a9e88f0 + ((uint64_t)(v3 % v4) << 3))));
+            v5 = *(ptr_u *)(*(uint64_u *)&g_14a9e88f0 + ((uint64_t)(v3 % v4) << 3));
             for (;;) {
                 if (v5 == NULL) break;
                 if (v5->f0x0_32 != v3) goto continue_1413e0853;
@@ -38,13 +39,15 @@ void class_1466546c0::vf193()
             }
         }
     }
-    if ((uint8_t)sub_144e71070(v1->f0x9c_32) != 0) {
-        sub_1412dd3d0(v2, 10, 1); return;
+    v7 = sub_144e71070(v1->f0x9c_32);
+    if ((uint8_t)v7 != 0) {
+        return sub_1412dd3d0(v2, 10, 1);
     }
     if (this->f0x6c1_8 == 0 && (this->f0x658_8 & 2) == 0) {
-        if ((uint8_t)this->vf165() == 0) {
-            sub_141a11410(this); return;
+        v7 = this->vf165();
+        if ((uint8_t)v7 == 0) {
+            return sub_141a11410(this);
         }
     }
-    return;
+    return v7;
 }

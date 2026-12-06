@@ -5,7 +5,7 @@
 #include "unsorted/1407f2800.h"
 #include "unsorted/1411aca00.h"
 
-void class_1466a1e90::vf1(uint16_t a2, float a3, float a4, uint32_t a5, uint32_t a6)
+struct class_1466a1ec0 *class_1466a1e90::vf1(uint16_t a2, float a3, float a4, uint32_t a5, uint32_t a6)
 {
     uint32_t v1, v2;
     struct class_1466a1ec0 *v3;
@@ -20,14 +20,14 @@ void class_1466a1e90::vf1(uint16_t a2, float a3, float a4, uint32_t a5, uint32_t
         v3->f0x1c_32 = v1;
         v3->f0x20_32 = v2;
         v3->f0x24_32 = as_u32(a3);
-        v3->vt = ((struct class_1466a1ec0_vtbl *)((void *)&g_1466a1ec0));
+        v3->vt = (void *)&g_1466a1ec0;
     }
-    return;
+    return v3;
 }
 
 struct class_1466a1ec0 *class_1466a1ec0::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_1466a1ec0_vtbl *)((void *)&g_1466a1ec0));
+    this->vt = (void *)&g_1466a1ec0;
     if (a2 != 0) {
         sub_1404c30c0(this, 40);
     }

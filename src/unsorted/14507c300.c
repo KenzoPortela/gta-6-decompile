@@ -21,11 +21,11 @@ __regs_t sub_14507c300(struct s_14507c300_0 *a1, void *a2, uint64_t a3, uint64_t
     uint128_t xmm7;
     uint128_t xmm6;
     uint128_t xmm0;
-    void *v1, *v6, *v7, *v9;
+    void *v1, *v6, *v8, *v9, *v12;
     uint32_t v2, v5;
     uint16_t v3;
-    uint64_t v4, v8, v11;
-    uint8_t v10;
+    uint64_t v4, v7, v10, v11, v14;
+    uint8_t v13;
     uint64_t local_c0;
     uint128_t local_b8;
     uint128_t local_a8;
@@ -68,17 +68,20 @@ __regs_t sub_14507c300(struct s_14507c300_0 *a1, void *a2, uint64_t a3, uint64_t
     v5 = a1->f0x16_16;
     v6 = (void *)a1 + 32;
     local_c0 = v2;
-    v7 = (void *)a1 + v4 + 32 + v3 * (uint32_t)a3;
-    v8 = 0;
+    v7 = (v5 + 63) >> 6;
+    v8 = (void *)a1 + v4 + 32 + v3 * (uint32_t)a3;
+    v9 = v8 + v3;
+    v10 = 0;
     for (;;) {
-        v9 = v1 + v8 * 6;
-        v10 = *(uint8_t *)v9;
-        if (v10 <= 10) break;
-        v8 = v8 + 1;
-        if (v8 == v2) {
+        v11 = v10 * 3;
+        v12 = v1 + v10 * 6;
+        v13 = *(uint8_t *)v12;
+        if (v13 <= 10) break;
+        v10 = v10 + 1;
+        if (v10 == v2) {
             return __regs(  (uint64_t)a1,   xmm0);
         }
     }
-    v11 = *(int32_u *)(g_14676d570 + ((uint64_t)v10 << 2)) + (uint64_t)g_14676d570;
-    __indirect_jump(v11,   a1,   v6 + ((uint64_t)*(uint16_u *)(v9 + 2) << 2),   a2,   g_14676d570,   (v5 + 63) >> 6,   v6,   v1,   *(uint8_t *)(v9 + 1),   v9,   v11,   v8 * 3,   (uint32_t)a3,   v8,   v7 + v3,   v7);
+    v14 = *(int32_u *)(g_14676d570 + ((uint64_t)v13 << 2)) + (uint64_t)g_14676d570;
+    __indirect_jump(v14,   a1,   v6 + ((uint64_t)*(uint16_u *)(v12 + 2) << 2),   a2,   g_14676d570,   v7,   v6,   v1,   *(uint8_t *)(v12 + 1),   v12,   v14,   v11,   (uint32_t)a3,   v10,   v9,   v8);
 }

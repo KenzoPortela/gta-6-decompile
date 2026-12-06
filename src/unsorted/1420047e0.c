@@ -15,7 +15,7 @@ void sub_1420047e0(void)
     uint64_t v1, v2, v7, v9, v10, v11, v16, v17, v20;
     void *v3, *v12, *v21;
     struct s_1420047e0_32 *v4;
-    uint32_t v5, v8, v13, v14, v15, v19, v22, v23, v25, v26, v27, v28;
+    uint32_t v5, v8, v13, v14, v15, v19, v22, v23, v25, v26, v27, v28, v29;
     uint128_t v6;
     struct s_1420047e0_33 *v18;
     struct s_1431da0d0_0 *v24;
@@ -95,14 +95,15 @@ void sub_1420047e0(void)
                         v25 = v18->f0xc_32;
                         v26 = v20 + 1;
                         v27 = v25 > v26 ? v25 : v26;
+                        v28 = v27 - 1;
                         for (;;) {
-                            if (v27 - 1 == (uint32_t)v20) break;
-                            v28 = (uint32_t)v20 + 1;
-                            if ((~*(uint32_u *)(v18->f0x28_64 + ((uint64_t)(v28 & 0x1ffff) << 2)) & v18->f0x30_32) == 0) {
-                                v20 = v28;
+                            if (v28 == (uint32_t)v20) break;
+                            v29 = (uint32_t)v20 + 1;
+                            if ((~*(uint32_u *)(v18->f0x28_64 + ((uint64_t)(v29 & 0x1ffff) << 2)) & v18->f0x30_32) == 0) {
+                                v20 = v29;
                                 goto continue_b19;
                             }
-                            v20 = v28;
+                            v20 = v29;
                         }
                         v20 = v27;
                     }

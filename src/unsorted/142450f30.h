@@ -46,7 +46,7 @@ struct s_1407e85d0_32;
 
 void sub_142450f30(struct s_142450f40_0 *a1, uint128_t a2);
 void sub_142450f40(struct s_142450f40_0 *a1, uint32_t a2, float a3);
-void sub_142451010(struct s_142451010_0 *a1);
+uint64_t sub_142451010(struct s_142451010_0 *a1);
 void sub_142451170(struct s_1451fcd90_0 *a1, uint32_t a2, void *a3, uint32_t a4);
 void sub_142451210(struct s_1404a7310_0 *a1, void *a2, struct s_142451210_2 *a3, uint128_t a4);
 void sub_142451300(void *a1, uint128_t a2, struct s_142451300_2 *a3);

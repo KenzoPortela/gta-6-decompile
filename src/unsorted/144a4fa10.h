@@ -49,7 +49,7 @@ struct s_1400016d0_33;
 struct class_1466cb1e0;
 
 void *sub_144a4fa10(struct s_144a4fa10_0 *a1);
-uint64_t sub_144a4fab0(struct s_144a4fab0_0 *a1, struct s_144a4fab0_1 *a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint8_t a10, uint8_t a11);
+void sub_144a4fab0(struct s_144a4fab0_0 *a1, struct s_144a4fab0_1 *a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint8_t a10, uint8_t a11);
 void sub_144a4fe40(struct s_144a4fe40_0 *a1, void *a2, uint32_t a3);
 
 #ifdef __cplusplus

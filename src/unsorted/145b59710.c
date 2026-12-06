@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/145b59710.h"
 #include "unsorted/14003afa0.h"
+#include "unsorted/1401ebae0.h"
 #include "unsorted/140551300.h"
 #include "unsorted/1416cbe00.h"
 #include "unsorted/144f97130.h"
@@ -17,7 +18,7 @@ void sub_145b59710(void)
     return;
 }
 
-void sub_145b59720(void)
+struct s_144fd9d80_16 *sub_145b59720(void)
 {
     struct s_145b59720_32 *v1;
     uint64_t v2, v4;
@@ -26,7 +27,7 @@ void sub_145b59720(void)
 
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0xb0ad3bd0, 1);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5));
+    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 208), 208);
     v3 = (struct s_145b59720_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;
@@ -34,6 +35,5 @@ void sub_145b59720(void)
     }
     v4 = local_18;
     *(ptr_u *)&g_14ab83d70 = v3;
-    sub_144fd9d80(v4);
-    return;
+    return (struct s_144fd9d80_16 *)sub_144fd9d80(v4);
 }

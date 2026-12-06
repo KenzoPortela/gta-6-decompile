@@ -48,7 +48,7 @@ uint64_t sub_141d5d7c0(void *a1, uint64_t a2, uint32_t a3)
         *(uint32_u *)&g_147bba0cc = v11 + 1;
         v12 = (void *)g_147bba0d0 + ((uint64_t)v11 << 2);
         *(uint32_u *)v12 = 0xfffffff;
-        sub_1451d0a60(&local_1c, v10, v8);
+        sub_1451d0a60(&local_1c, v10, v8, 200);
         v2 = sub_144fefc40(v12, local_1c, a3);
         return v2;
     }

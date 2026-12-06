@@ -21,14 +21,14 @@ void sub_1421451c0(void *a1, struct s_1421451c0_1 *a2, float a3)
     if (v1 == 0) {
         return;
     }
-    v3 = (struct s_1421451c0_32 *)sub_14526e340(((struct s_1404372d0_0 *)(local_68)));
+    v3 = (struct s_1421451c0_32 *)sub_14526e340(local_68);
     if (v3 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(v3, 81)(v3)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 81))(v3)   == 0) {
         v4 = 0xffffffff;
     } else {
-        sub_14006e840(((struct class_146699e40 *)(VCALL(v3, 21)(v3))), ((struct s_14002cac0_1 *)(local_68)), 0x8133de19);
+        sub_14006e840(VCALL(v3, 21)(v3), local_68, 0x8133de19);
         if (*(uint8_t *)local_68 == 0) {
             v4 = 0xffffffff;
         } else {

@@ -3,7 +3,7 @@
 #include "unsorted/140cd9730.h"
 #include "unsorted/1408e96e0.h"
 
-void sub_140cd9730(struct s_1408e97a0_0 *a1)
+int8_t sub_140cd9730(struct s_1408e97a0_0 *a1)
 {
-    sub_1408e97a0(a1); return;
+    return sub_1408e97a0(a1);
 }

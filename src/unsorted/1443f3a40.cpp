@@ -13,11 +13,11 @@ int8_t class_14661b070::vf4(struct s_14004dc20_0 *a2)
     int32_t v3;
     uint8_t v4;
 
-    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
+    v1 = sub_144e6ea00(a2, this->f0x10_32);
     if (v1 == 0) {
         v2 = 0;
     } else {
-        v2 = sub_141088f70(((struct s_140613120_0 *)(*(uint64_u *)(*(uint64_u *)&g_14a9ec5b0 + 8))), ((void *)(v1)));
+        v2 = sub_141088f70(*(uint64_u *)(*(uint64_u *)&g_14a9ec5b0 + 8), v1);
     }
     v3 = this->f0x14_32;
     if (v3 < 0 || v3 <= (int32_t)v2) {

@@ -360,7 +360,9 @@ L_b24:
             v128 = (int16_t)v130;
             for (;;) {
                 v140 = *(uint16_u *)(v139 + (uint64_t)(uint32_t)v128 * 24 + 8);
-                if (v140 != -1 && *(uint16_u *)(v124->f0x180_64 + ((uint64_t)(uint32_t)v140 << 1)) != 0xffff) break;
+                if (v140 != -1) {
+                    if (*(uint16_u *)(v124->f0x180_64 + ((uint64_t)(uint32_t)v140 << 1)) != 0xffff) break;
+                }
                 v128 = v128 + 1;
                 if ((uint16_t)v129 == (uint16_t)v128) {
                     v128 = (uint32_t)v129;
@@ -388,7 +390,7 @@ L_b24:
         if (*(uint16_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5028) == 0) goto L_b52;
     }
     if ((uint8_t)(uint64_t)v144 == 0) {
-        ((void (*)(FD_ANYARGS))sub_1455db994)(  &v144);
+        sub_1455db994(  &v144);
     }
     if (*(uint16_u *)v145 == 0) {
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -412,7 +414,7 @@ L_b52:
     }
     v40 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5024;
     v148 = *(uint16_u *)v40;
-    *(uint16_u *)v40 = v148 + 1;
+    *(uint16_u *)v40 = (uint32_t)v148 + 1;
     if (v148 != 0) {
         *(uint64_u *)&local_1b8[48] = v40;
         *(ptr_u *)&local_1b8[16] = (void *)&g_14aad4568;
@@ -626,7 +628,9 @@ L_b57:
             v128 = (int16_t)v245;
             for (;;) {
                 v246 = *(uint16_u *)(v40 + (uint64_t)(uint32_t)v128 * 24 + 8);
-                if (v246 != -1 && *(uint16_u *)(v155->f0x180_64 + ((uint64_t)(uint32_t)v246 << 1)) != 0xffff) break;
+                if (v246 != -1) {
+                    if (*(uint16_u *)(v155->f0x180_64 + ((uint64_t)(uint32_t)v246 << 1)) != 0xffff) break;
+                }
                 v128 = v128 + 1;
                 if ((uint64_t)(int16_t)v129 == v128) goto break_b92;
             }
@@ -652,7 +656,7 @@ break_b92:
         v40 = *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5176);
     }
     if (v40 != (uint64_t)v248) {
-        ((uint64_t (*)(FD_ANYARGS))sub_1402c59f0)(*(uint64_u *)&local_1b8[16],   &v40);
+        sub_1402c59f0(*(uint64_u *)&local_1b8[16],   &v40);
     }
     return (v40 & 0xffffffffffffff00) | local_1bd;
 }

@@ -3,10 +3,10 @@
 #include "unsorted/14024fb40.h"
 #include "unsorted/1400f0e10.h"
 
-uint128_t sub_14024fb40(struct s_14024fb40_0 *a1, void *a2)
+void sub_14024fb40(struct s_14024fb40_0 *a1, void *a2)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
-        v21, v22, v23, v24, v25, v26, v27, v28, v30, v31;
+        v21, v22, v23, v24, v25, v26, v27, v28, v30;
     uint64_t v29;
 
     v1 = *(uint128_t *)&a1->f0x10_32;
@@ -41,7 +41,6 @@ uint128_t sub_14024fb40(struct s_14024fb40_0 *a1, void *a2)
     v29 = v_truncsats32to16x4(v_ftosi_rtz32x4(v28));
     v30 = rsqrtps(v21);
     *(uint128_t *)(a2 + 16) = v_shuffle32x4(v_shuffle32x4(v6, v_fmuladd32x4(v_fneg32x4(v28), u128(0x4200000042000000, 0x4200000042000000), v6), 4, 5, 2, 3), ((uint128_t)v29 << 64) | v29, 0, 1, 2, 4);
-    v31 = v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v21) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v30, v30), v21), u128(0x3f0000003f000000, 0x3f0000003f000000)), v30, v30), v21);
-    *(uint128_t *)(a2 + 32) = v31;
-    return v31;
+    *(uint128_t *)(a2 + 32) = v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v21) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v30, v30), v21), u128(0x3f0000003f000000, 0x3f0000003f000000)), v30, v30), v21);
+    return;
 }

@@ -34,9 +34,9 @@ void sub_140bdb990(struct s_140bdb990_0 *a1)
                 sub_1456f5d70((void *)a1 + 288, (uint32_t)v3);
             }
         }
-        a1->f0x124_32 = 0;
+        (void)(atomic_xchg32((uint64_t)&a1->f0x124_32, 0));
     } else if (v2 != 0) {
-        a1->f0x124_32 = 0;
+        (void)(atomic_xchg32((uint64_t)&a1->f0x124_32, 0));
         v4 = a1->f0x128_64;
         if (v4 != 0) {
             sub_144d9c130(v4);

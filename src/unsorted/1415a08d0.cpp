@@ -21,15 +21,18 @@ void class_146367fc0::vf19(struct s_14055b390_1 *a2)
     if (v2 == 0x1ffff) {
         return;
     }
-    v3 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
+    v3 = *(ptr_u *)&g_14abb6918;
     v4 = v2 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-    if ((~v5 & v3->f0x30_32) == 0 && (v5 & 0x7fe0000) == (v2 & 0xfffe0000)) {
+    if ((~v5 & v3->f0x30_32) != 0) {
+        return;
+    }
+    if ((v5 & 0x7fe0000) == (v2 & 0xfffe0000)) {
         v6 = (void *)v3->f0x0_64;
         if (v6 != NULL) {
-            v7 = sub_144dd79f0(*(uint32_u *)(((char *)(v6)) + v4 * v3->f0x8_32 + 156));
+            v7 = sub_144dd79f0(*(uint32_u *)(v6 + v4 * v3->f0x8_32 + 156));
             if (v7 != 0) {
-                sub_1415a0960(((struct s_1415a0960_0 *)(v7 + 560)), this->f0xc_8, this->f0x8_32); return;
+                sub_1415a0960(v7 + 560, this->f0xc_8, this->f0x8_32); return;
             }
         }
     }

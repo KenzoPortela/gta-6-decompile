@@ -20,7 +20,7 @@ uint64_t sub_141088fc0(void *a1, uint16_t a2, uint32_t a3)
 {
     uint64_t v1;
 
-    if (__builtin_expect(!!((int32_t)a3 < 0 || a2 <= a3), 0)) {
+    if ((int32_t)a3 < 0 || a2 <= a3) {
         v1 = 0;
     } else {
         v1 = *(uint64_u *)(*(uint64_u *)(a1 + ((uint64_t)a3 << 3)) + 8);

@@ -5,9 +5,9 @@
 #include "unsorted/1400947e0.h"
 #include "unsorted/1401294b0.h"
 
-void class_146306770::vf14(struct s_1404e1bc0_1 *a2)
+uint64_t class_146306770::vf14(struct s_1404e1bc0_1 *a2)
 {
-    sub_1404e1bf0(this->f0x1d4_32, *(uint32_u *)(a2->f0x0_64 + 1052), ((struct s_1401294b0_1 *)(*(uint64_u *)(a2->f0x8_64 + 144))), ((struct s_1400947e0_0 *)(a2->f0x10_64 + 0xd9f0))); return;
+    return sub_1404e1bf0(this->f0x1d4_32, *(uint32_u *)(a2->f0x0_64 + 1052), ((struct s_1401294b0_1 *)(*(uint64_u *)(a2->f0x8_64 + 144))), ((struct s_1400947e0_0 *)(a2->f0x10_64 + 0xd9f0)));
 }
 
 float sub_1404e1bf0(uint128_t a1, uint128_t a2, struct s_1404e1bf0_2 *a3, struct s_1404e1bf0_3 *a4)

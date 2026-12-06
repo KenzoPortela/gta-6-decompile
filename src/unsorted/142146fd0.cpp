@@ -5,7 +5,7 @@
 #include "unsorted/1417b83b0.h"
 #include "unsorted/14544ed30.h"
 
-void class_146718720::vf44()
+uint64_t class_146718720::vf44()
 {
     uint64_t v1, v2, v3, v4, v5;
     uint32_t v6;
@@ -19,5 +19,5 @@ void class_146718720::vf44()
     v6 = *(uint32_u *)&g_14ab4e7b8;
     this->f0xa0_32 = v6;
     *(uint32_u *)&g_14ab4e7b8 = v6 + 1;
-    sub_140c92be0(((struct class_146707380 *)(this)), 1); return;
+    return sub_140c92be0(this, 1);
 }

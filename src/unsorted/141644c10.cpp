@@ -6,7 +6,7 @@
 #include "unsorted/141644c50.h"
 #include "unsorted/141645130.h"
 
-void class_14663e7d0::vf26(struct class_14663e700 *a2)
+uint64_t class_14663e7d0::vf26(struct class_14663e700 *a2)
 {
     void *v1;
 
@@ -15,5 +15,5 @@ void class_14663e7d0::vf26(struct class_14663e700 *a2)
         VCALL(v1, 26)(v1);
     }
     sub_141644c50(this, a2);
-    sub_141644c60(this, a2); return;
+    return sub_141644c60(this, a2);
 }

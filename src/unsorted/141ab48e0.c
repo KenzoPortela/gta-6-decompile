@@ -6,7 +6,7 @@
 #include "unsorted/144eda820.h"
 #include "unsorted/145302dc0.h"
 
-int32_t sub_141ab48e0(struct s_141ab48e0_0 *a1, struct s_141ab48e0_1 *a2)
+void sub_141ab48e0(struct s_141ab48e0_0 *a1, struct s_141ab48e0_1 *a2)
 {
     struct s_141ab48e0_32 *v1;
     struct s_141ab48e0_33 *v2;
@@ -24,7 +24,7 @@ int32_t sub_141ab48e0(struct s_141ab48e0_0 *a1, struct s_141ab48e0_1 *a2)
 
     v1 = (struct s_141ab48e0_32 *)sub_144eda820(a2->f0x9c_32);
     if (v1 == NULL) {
-        return 0;
+        return;
     }
     v2 = (struct s_141ab48e0_33 *)a2->f0x20_64;
     if (v2 == NULL) {
@@ -34,7 +34,7 @@ int32_t sub_141ab48e0(struct s_141ab48e0_0 *a1, struct s_141ab48e0_1 *a2)
     }
     v4 = a1->f0x18_16;
     if (v4 == 0) {
-        return 0;
+        return;
     }
     v5 = (struct s_141ab48e0_34 *)a1->f0x10_64;
     v6 = v4;
@@ -50,7 +50,7 @@ int32_t sub_141ab48e0(struct s_141ab48e0_0 *a1, struct s_141ab48e0_1 *a2)
         v8 = v6;
     } while (v8 > 0);
     if ((uint64_t)v7 == (uint64_t)v5 + (uint64_t)v4 * 88 || v7->f0x0_32 != v3) {
-        return 0;
+        return;
     }
     v10 = (struct s_141ab48e0_35 *)v7->f0x10_64;
     if (v10 != NULL && v10->f0x4_32 != 0) {
@@ -86,13 +86,13 @@ int32_t sub_141ab48e0(struct s_141ab48e0_0 *a1, struct s_141ab48e0_1 *a2)
     }
     v16 = (struct s_141ab48e0_39 *)v7->f0x50_64;
     if (v16 == NULL) {
-        return 0;
+        return;
     }
     if (v16->f0x4_32 == 0) {
-        return 0;
+        return;
     }
     if (v7->f0x48_64 != 0) {
-        return 0;
+        return;
     }
     v11 = (void *)v7 + 72;
     v12 = 4;
@@ -100,5 +100,5 @@ L_b32:
     sub_145302dc0(v11, a2);
     v1->f0x328_32 = *(uint32_u *)(a1->f0x0_64 + 56);
     v1->f0x32c_32 = v12;
-    return (__clobbered_rcx & 0xffffffffffffff00) | 1;
+    return;
 }

@@ -6,7 +6,7 @@ extern "C" {
 #define s_143d0aab0_0 s_1402c4000_32
 #define s_143d0aab0_32 s_140049ac0_32
 #define s_143d0aab0_33 s_14004a9e0_33
-#define s_143d0aab0_34 s_1400044d0_32
+#define s_143d0aab0_34 s_1400044d0_16
 
 
 struct s_1402c4000_32;

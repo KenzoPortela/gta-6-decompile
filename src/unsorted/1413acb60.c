@@ -41,10 +41,10 @@ void sub_1413acb70(void)
 
 void sub_1413acbe0(struct s_1413acbe0_0 *a1)
 {
-    uint32_t v1, v4, v7, v8;
-    uint64_t v2, v5;
-    void *v3, *v9, *v10;
-    struct s_1413acbe0_32 *v6;
+    uint32_t v1, v5, v8, v9;
+    uint64_t v2, v3, v6;
+    void *v4, *v10, *v11;
+    struct s_1413acbe0_32 *v7;
 
     if (a1->f0xb04_8 != 1 || a1->f0xb05_8 != 0) {
         return;
@@ -53,28 +53,29 @@ void sub_1413acbe0(struct s_1413acbe0_0 *a1)
     if (v1 == 0) {
         return;
     }
-    v2 = 0;
+    v2 = (uint64_t)v1 * 56;
+    v3 = 0;
     do {
-        v3 = (void *)a1 + v2;
-        v4 = *(uint32_u *)(v3 + 152);
-        v5 = (uint64_t)v4 & 0x1ffff;
-        if (v5 == 0x1ffff) goto continue_b6;
-        v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
-        if (v6 == NULL) goto continue_b6;
-        v7 = *(uint32_u *)(v6->f0x28_64 + (v5 << 2));
-        if (((v7 >> 17) & 0x3ff) != v4 >> 22) goto continue_b6;
-        v8 = v6->f0x30_32;
-        if ((v7 & v8) != v8) goto continue_b6;
-        v9 = (void *)v6->f0x0_64;
-        if (v9 == NULL || *(uint8_t *)(v3 + 184) != 1) goto continue_b6;
-        v10 = v9 + (uint32_t)v5 * v6->f0x8_32;
-        if (*(uint8_t *)(v3 + 185) != 1) {
-            sub_1413acdc0(v10, *(uint32_u *)(v3 + 180));
+        v4 = (void *)a1 + v3;
+        v5 = *(uint32_u *)(v4 + 152);
+        v6 = (uint64_t)v5 & 0x1ffff;
+        if (v6 == 0x1ffff) goto continue_b6;
+        v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3));
+        if (v7 == NULL) goto continue_b6;
+        v8 = *(uint32_u *)(v7->f0x28_64 + (v6 << 2));
+        if (((v8 >> 17) & 0x3ff) != v5 >> 22) goto continue_b6;
+        v9 = v7->f0x30_32;
+        if ((v8 & v9) != v9) goto continue_b6;
+        v10 = (void *)v7->f0x0_64;
+        if (v10 == NULL || *(uint8_t *)(v4 + 184) != 1) goto continue_b6;
+        v11 = v10 + (uint32_t)v6 * v7->f0x8_32;
+        if (*(uint8_t *)(v4 + 185) != 1) {
+            sub_1413acdc0(v11, *(uint32_u *)(v4 + 180));
         } else {
-            sub_1413acce0(v10, *(uint8_t *)(v3 + 186));
+            sub_1413acce0(v11, *(uint8_t *)(v4 + 186));
         }
     continue_b6:
-        v2 = v2 + 56;
-    } while ((uint64_t)v1 * 56 != v2);
+        v3 = v3 + 56;
+    } while (v2 != v3);
     return;
 }

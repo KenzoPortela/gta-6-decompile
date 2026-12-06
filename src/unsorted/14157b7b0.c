@@ -1,12 +1,12 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14157b7b0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1401175d0.h"
 #include "unsorted/144e523e0.h"
 #include "unsorted/144e52400.h"
 
-void sub_14157b7b0(void *a1)
+uint64_t sub_14157b7b0(void *a1)
 {
     struct s_14157b7b0_32 *v1, *v5;
     uint64_t v2, v3, v4, v6, v7, v8;
@@ -37,20 +37,18 @@ void sub_14157b7b0(void *a1)
             v5 = (struct s_14157b7b0_32 *)local_10;
         }
     }
-    sub_14157b890((void *)v5 + 8);
-    return;
+    return sub_14157b890((void *)v5 + 8);
 }
 
-void sub_14157b890(void *a1)
+uint64_t sub_14157b890(void *a1)
 {
     uint32_t local_18;
 
     QueryPerformanceCounter(&local_18);
-    sub_14157b8c0(a1, local_18);
-    return;
+    return sub_14157b8c0(a1, local_18);
 }
 
-void sub_14157b8c0(void *a1, uint32_t a2)
+uint64_t sub_14157b8c0(void *a1, uint32_t a2)
 {
-    sub_144e52400(a1 + 8, a2); return;
+    return sub_144e52400(a1 + 8, a2);
 }

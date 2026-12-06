@@ -51,10 +51,9 @@ void sub_14081cad0(void)
                 v10 = v2 + v9;
                 v11 = v10 + 188;
                 v12 = *(uint8_t *)v11;
+                v13 = v12;
                 if ((v12 & 0x10) == 0) {
-                    if (v4 > 3) {
-                        v13 = v12;
-                    } else {
+                    if (v4 <= 3) {
                         v14 = VCALL(v10, 2)(v10);
                         if ((uint8_t)v14 != 0) goto L_b7;
                         v13 = *(uint8_t *)v11;
@@ -91,8 +90,8 @@ void sub_14081cad0(void)
                     v8 = *(uint32_u *)&g_149ab806c;
                     v2 = *(ptr_u *)&g_14a9246e8;
                 } else {
-                    v4 = v4 + (uint8_t)VCALL(v10, 2)(v10);
                     v7 = v7 + 1;
+                    v4 = v4 + ((uint8_t (*)(FD_ANYARGS))VCALL(v10, 2))(v10);
                     sub_1455cbf00(v10);
                     v8 = *(uint32_u *)&g_149ab806c;
                     v2 = *(ptr_u *)&g_14a9246e8;

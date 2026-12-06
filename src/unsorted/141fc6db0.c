@@ -14,10 +14,9 @@ int8_t sub_141fc6db0(struct s_141fc6db0_0 *a1)
 
     v1 = sub_1406382f0(a1->f0x15f0_8);
     if ((uint8_t)v1 != 0) {
-        ((uint64_t (*)(FD_ANYARGS))sub_140638300)(a1,   &v1);
+        sub_140638300(a1,   &v1);
     }
-    v2 = a1->f0x15e9_8;
-    a1->f0x15e9_8 = 1;
+    v2 = atomic_xchg8((uint64_t)&a1->f0x15e9_8, 1);
     if (v2 == 1) {
         return v2;
     }
@@ -33,7 +32,6 @@ int8_t sub_141fc6db0(struct s_141fc6db0_0 *a1)
     }
     a1->f0x44_32 = 0;
     a1->f0x40_32 = 150;
-    v6 = a1->f0x15e9_8;
-    a1->f0x15e9_8 = 0;
+    v6 = atomic_xchg8((uint64_t)&a1->f0x15e9_8, 0);
     return v6;
 }

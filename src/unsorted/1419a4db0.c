@@ -1,17 +1,19 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1419a4db0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1419a4e50.h"
 #include "unsorted/1419a4e80.h"
 
-void sub_1419a4db0(struct s_1419a4db0_0 *a1)
+uint64_t sub_1419a4db0(struct s_1419a4db0_0 *a1)
 {
+    uint64_t v1;
     uint64_t local_18;
 
     sub_1419a4de0(&local_18);
-    *(uint64_u *)a1->f0x8_64 = local_18;
-    return;
+    v1 = local_18;
+    *(uint64_u *)a1->f0x8_64 = v1;
+    return v1;
 }
 
 void sub_1419a4de0(void *a1)

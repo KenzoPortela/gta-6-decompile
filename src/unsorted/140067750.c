@@ -36,7 +36,7 @@ void sub_140067750(struct s_140067750_0 *a1, uint32_t a2)
         *(uint128_t *)&local_528[16] = *(uint128_u *)v4;
         v3->vt->vf5(v3);
         *(uint128_t *)local_528 = *(uint128_u *)v4;
-        *(uint32_u *)(v2 + 28) = (uint32_t)v3->vt->vf4(v3, local_528, local_4f8);
+        *(uint32_u *)(v2 + 28) = ((uint32_t (*)(FD_ANYARGS))v3->vt->vf4)(v3, local_528, local_4f8);
     }
     return;
 }

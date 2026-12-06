@@ -18,8 +18,9 @@ int32_t sub_142f6f6f0(struct s_142f6f6f0_0 *a1)
     if (v1 != 0) {
         v3 = v2;
         v4 = 0;
-        for (; *(uint32_u *)v3 == 0; v3 = (uint64_t)v3 + 96) {
+        while (*(uint32_u *)v3 == 0) {
             v4 = v4 + 1;
+            v3 = v3 + 96;
             if (v1 == v4) goto L_b2;
         }
     } else {

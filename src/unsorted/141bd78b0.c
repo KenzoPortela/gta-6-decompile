@@ -1,7 +1,6 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141bd78b0.h"
-#include "unsorted/140095400.h"
 #include "unsorted/140180fe0.h"
 #include "unsorted/140343780.h"
 #include "unsorted/1407d4d30.h"
@@ -13,10 +12,17 @@
 void sub_141bd78b0(struct s_141bd78b0_0 *a1, struct s_140ebbaa0_0 *a2)
 {
     uint64_t v1, v3, v5, v8, v10, v11, v13, v14, v16, v17, v18, v20, v22, v24, v25, v26, v28;
-    void *v2, *v6, *v12, *v15, *v19, *v21, *v23, *v27, *v29, *v30;
+    void *v2, *v6, *v12;
     int32_t v4;
     uint32_t v7;
     uint8_t v9;
+    struct class_14663bde0 *v15;
+    struct class_14663bde0 *v19;
+    struct class_14663bde0 *v21;
+    struct class_14663bde0 *v23;
+    struct class_14663bde0 *v27;
+    struct class_14663bde0 *v29;
+    struct class_14663bde0 *v30;
     uint32_t local_5c;
     uint8_t local_58[24];
 
@@ -57,7 +63,7 @@ void sub_141bd78b0(struct s_141bd78b0_0 *a1, struct s_140ebbaa0_0 *a2)
                             v14 = *(uint64_u *)local_58;
                             if (v14 != 0) {
                                 v15 = *(ptr_u *)&g_14abcc310;
-                                VCALL(v15, 12)(v15, v14, v7);
+                                v15->vt->vf12__purecall(v15, v14, v7);
                                 v16 = 0;
                                 *(uint64_u *)local_58 = v16;
                             }
@@ -67,11 +73,11 @@ void sub_141bd78b0(struct s_141bd78b0_0 *a1, struct s_140ebbaa0_0 *a2)
                             if (v17 == 0) {
                                 v19 = *(ptr_u *)&g_14abcc310;
                                 local_5c = 2;
-                                v20 = VCALL(v19, 10)(v19, v18, &local_5c);
+                                v20 = v19->vt->vf10__purecall(v19, v18, &local_5c);
                                 *(uint64_u *)local_58 = v20;
                             } else {
                                 v21 = *(ptr_u *)&g_14abcc310;
-                                v22 = VCALL(v21, 11)(v21, v17, v18);
+                                v22 = v21->vt->vf11__purecall(v21, v17, v18);
                                 *(uint64_u *)local_58 = v22;
                             }
                         }
@@ -82,7 +88,7 @@ void sub_141bd78b0(struct s_141bd78b0_0 *a1, struct s_140ebbaa0_0 *a2)
                 sub_140ebbaa0(a2, v12, v1);
             }
             v23 = *(ptr_u *)&g_14abcc310;
-            VCALL(v23, 12)(v23, v12);
+            v23->vt->vf12__purecall(v23, v12);
             return;
         }
         v24 = v1 + 1;
@@ -102,7 +108,7 @@ void sub_141bd78b0(struct s_141bd78b0_0 *a1, struct s_140ebbaa0_0 *a2)
                     goto continue_b5;
                 }
                 v27 = *(ptr_u *)&g_14abcc310;
-                VCALL(v27, 12)(v27, v2, v7);
+                v27->vt->vf12__purecall(v27, v2, v7);
                 v2 = NULL;
                 v28 = 0;
                 *(ptr_u *)local_58 = v2;
@@ -111,11 +117,11 @@ void sub_141bd78b0(struct s_141bd78b0_0 *a1, struct s_140ebbaa0_0 *a2)
                 if (v2 == NULL) {
                     v29 = *(ptr_u *)&g_14abcc310;
                     local_5c = 2;
-                    v2 = (void *)VCALL(v29, 10)(v29, v28, &local_5c);
+                    v2 = (void *)v29->vt->vf10__purecall(v29, v28, &local_5c);
                     *(ptr_u *)local_58 = v2;
                 } else {
                     v30 = *(ptr_u *)&g_14abcc310;
-                    v2 = (void *)VCALL(v30, 11)(v30, v2, v28);
+                    v2 = (void *)v30->vt->vf11__purecall(v30, v2, v28);
                     *(ptr_u *)local_58 = v2;
                 }
             }

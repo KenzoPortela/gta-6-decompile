@@ -16,11 +16,11 @@
 
 void sub_145bfaa80(struct s_145bfaa80_0 *a1, uint64_t a2, uint8_t a3, struct s_145bfaa80_3 *a4, uint64_t a5)
 {
-    uint64_t v1, v12, v13, v14, v15, v17;
+    uint64_t v1, v12, v13, v14, v15, v16, v18;
     uint128_t v2, v3, v5, v6, v9, v10;
     struct s_145bfaa80_32 *v4;
     float v7, v8;
-    uint32_t v11, v16;
+    uint32_t v11, v17;
     uint64_t local_400;
     uint128_t local_3f8;
     uint8_t local_3e8[72];
@@ -39,7 +39,7 @@ void sub_145bfaa80(struct s_145bfaa80_0 *a1, uint64_t a2, uint8_t a3, struct s_1
     }
     *(uint8_t *)&local_6e[28] = *(uint8_t *)&local_6e[28] | 0x80;
     if (a3 != 0) {
-        ((uint64_t (*)(FD_ANYARGS))sub_1451e3ee0)(0x9d8e5c19,   &v2);
+        sub_1451e3ee0(0x9d8e5c19,   &v2);
         *(uint32_u *)&local_6e[18] = v2;
         *(uint8_t *)&local_6e[29] = *(uint8_t *)&local_6e[29] | 4;
     }
@@ -69,16 +69,17 @@ void sub_145bfaa80(struct s_145bfaa80_0 *a1, uint64_t a2, uint8_t a3, struct s_1
                     v15 = (uint64_t)local_3a0;
                     goto L_b11;
                 }
-                if (v14 == 8) break;
                 v13 = v13 + 8;
-                v14 = v14 - 8;
+                v16 = v14 - 8;
+                if (v14 == 8) break;
+                v14 = v16;
             }
         }
         sub_14544b920(local_3e8, 0xe31d2f0a, v9, 1);
-        v16 = *(uint32_u *)&local_3e8[68];
-        if (v16 != 0) {
+        v17 = *(uint32_u *)&local_3e8[68];
+        if (v17 != 0) {
             v15 = (uint64_t)local_3a0;
-            v12 = (uint64_t)v16 << 3;
+            v12 = (uint64_t)v17 << 3;
             do {
             L_b11:
                 if (*(uint32_u *)v15 == 0x1136f646) {
@@ -92,8 +93,8 @@ void sub_145bfaa80(struct s_145bfaa80_0 *a1, uint64_t a2, uint8_t a3, struct s_1
         sub_14544b920(local_3e8, 0x1136f646, v10, 1);
     }
 L_b14:
-    v17 = sub_145bface0(a2);
-    sub_1451fcd00(a1->f0xf0_64, a1->f0xfc_32, &local_400, (uint32_t)v17);
+    v18 = sub_145bface0(a2);
+    sub_1451fcd00(a1->f0xf0_64, a1->f0xfc_32, &local_400, (uint32_t)v18);
     sub_1404a7310(a1, local_400, 0, local_3e8, 1);
     sub_144de1380(local_6e);
     return;

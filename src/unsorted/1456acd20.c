@@ -11,7 +11,7 @@ struct class_14654d438 *sub_1456acd20(struct class_14654d438 *a1, uint32_t a2)
     a1->vt = (void *)&g_14654d438;
     sub_141973e10((void *)a1 + 64);
     if (a2 != 0) {
-        sub_144d9c130(a1);
+        sub_144d9c130(a1, 0);
     }
     return a1;
 }

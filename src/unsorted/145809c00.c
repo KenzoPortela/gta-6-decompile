@@ -3,7 +3,7 @@
 #include "unsorted/145809c00.h"
 #include "unsorted/140007b80.h"
 
-void sub_145809c00(void *a1, uint64_t a2)
+uint64_t sub_145809c00(void *a1, uint64_t a2)
 {
     struct s_145809c00_32 *v1;
     uint64_t v2, v3;
@@ -12,7 +12,7 @@ void sub_145809c00(void *a1, uint64_t a2)
     v2 = v1->f0x0_64;
     v3 = v1->f0x8_64;
     if (v2 == 0) {
-        ((fn_t)v3)(a2, a2); return;
+        return ((fn_t)v3)(a2, a2);
     }
-    ((fn_t)v3)(v2, a2); return;
+    return ((fn_t)v3)(v2, a2);
 }

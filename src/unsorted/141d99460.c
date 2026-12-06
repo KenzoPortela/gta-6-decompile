@@ -50,8 +50,8 @@ void sub_141d99460(struct s_141d99460_0 *a1, struct s_141d99460_1 *a2)
             if ((int32_t)v13 < 0) goto L_b12;
             v15 = *(uint32_u *)(v3 + ((uint64_t)(v13 >> 5) << 2) + 24);
             if (!((v15 >> (v13 & 0x1f)) & 1)) goto L_b12;
-            if (v14 > 1) goto L_b13;
             v16 = 3;
+            if (v14 > 1) goto L_b13;
             goto L_b18;
         continue_141d994e4:
             v9 = (uint32_t)((v10 + 8) >> 3) & v8;

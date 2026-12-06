@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/1445c3f90.h"
 #include "unsorted/14001a900.h"
-#include "unsorted/140151c40.h"
 #include "unsorted/140180fe0.h"
 #include "unsorted/14025e270.h"
 #include "unsorted/14025ea20.h"
@@ -17,11 +16,12 @@ void sub_1445c3f90(struct s_1445c3f90_0 *a1, uint64_t a2, struct s_1445c3f90_2 *
 {
     uint64_t v1, v8, v10;
     struct s_1445c3f90_32 *v2;
-    void *v3, *v5, *v7, *v9, *v11, *v12, *v14, *v15;
+    void *v3, *v5, *v7, *v11, *v12, *v14, *v15;
     struct class_14663f008 *v4;
-    struct s_14503e5c0_0 *v6;
+    struct class_14663f008 *v6;
+    struct class_14663bde0 *v9;
     uint8_t v13, v16;
-    struct s_14503e5c0_0 *v17;
+    struct class_14663f008 *v17;
     uint8_t local_c8[16];
     uint8_t local_b8[32];
     uint8_t local_98[32];
@@ -55,12 +55,12 @@ void sub_1445c3f90(struct s_1445c3f90_0 *a1, uint64_t a2, struct s_1445c3f90_2 *
     sub_140283d50(local_b8, local_98);
     *(v256_u *)v5 = *(v256_u *)local_b8;
     v7 = (void *)a3->f0x18_64;
-    if ((uint32_t)VCALL(v7, 3)(v7, local_98)   == 0) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v7, 3))(v7, local_98)   == 0) {
         if (a1->f0x30_64 == 0) {
             v8 = *(uint64_u *)&local_c8[8] + 16;
         } else {
             v9 = *(ptr_u *)&g_14abcc310;
-            v10 = VCALL(v9, 15)(v9, a1);
+            v10 = v9->vt->vf15__purecall(v9, a1);
             *(uint32_u *)local_78 = 3;
             *(uint64_u *)&local_78[8] = v10;
             *(uint64_u *)&local_78[16] = 0x100000001;

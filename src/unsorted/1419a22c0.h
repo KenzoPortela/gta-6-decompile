@@ -84,7 +84,7 @@ int8_t sub_1419a2a50(void *a1, uint32_t a2);
 struct s_1419a2b70_0 *sub_1419a2b70(struct s_1419a2b70_0 *a1, uint64_t a2, void *a3, void *a4);
 void *sub_1419a2c20(struct s_142e7c930_0 *a1, struct s_1419a2c20_1 *a2);
 struct s_1419a2cb0_0 *sub_1419a2cb0(struct s_1419a2cb0_0 *a1);
-uint64_t sub_1419a2de0(void *a1, uint32_t a2);
+void sub_1419a2de0(void *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

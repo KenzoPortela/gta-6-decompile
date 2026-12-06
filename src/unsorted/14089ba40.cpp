@@ -2,11 +2,11 @@
 #include "imports.h"
 #include "unsorted/14089ba40.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14005b270.h"
 #include "unsorted/14006a130.h"
 #include "unsorted/140080df0.h"
 #include "unsorted/1400b28f0.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/1401ad270.h"
 #include "unsorted/1402e2f00.h"
 #include "unsorted/14031ed60.h"
@@ -30,7 +30,7 @@
 uint64_t class_1465b7b40::vf5()
 {
     struct s_144f3ea40_0 *r15;
-    uint8_t v1, v2, v5, v16, v18, v20, v21, v24, v25, v28, v34, v35, v36, v37, v41, v42, v43;
+    uint8_t v1, v2, v5, v16, v18, v19, v21, v24, v25, v28, v34, v35, v36, v37, v41, v42, v43;
     struct s_14089ba40_33 *v3;
     bool v4;
     uint16_t v6, v23;
@@ -42,7 +42,7 @@ uint64_t class_1465b7b40::vf5()
     struct s_14089ba40_38 *v14;
     struct s_14089ba40_39 *v15;
     struct s_14089ba40_40 *v17;
-    struct s_14089ba40_41 *v19;
+    struct s_14089ba40_41 *v20;
     struct s_14089ba40_42 *v22;
     uint64_t v26, v30, v39;
     struct s_14089ba40_43 *v27;
@@ -118,13 +118,13 @@ uint64_t class_1465b7b40::vf5()
         }
     }
     v18 = (this->f0x80_8 & 0xf7) | v16;
+    v19 = v18;
     this->f0x80_8 = v18;
-    v19 = (struct s_14089ba40_41 *)sub_144da10f0(v8->f0x9c_32);
-    if (v19 == NULL) {
-        v20 = v18;
+    v20 = (struct s_14089ba40_41 *)sub_144da10f0(v8->f0x9c_32);
+    if (v20 == NULL) {
         v21 = 0;
     } else {
-        v22 = (struct s_14089ba40_42 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v19->f0x650_64)), 264);
+        v22 = (struct s_14089ba40_42 *)sub_144f3ea40(((struct class_146628a10 *)(v20->f0x650_64)), 264);
         if (v22 != NULL) {
             v23 = v22->f0xd2_16;
             v24 = (((uint32_t)v23 & 0x1fc) == 0) << 3;
@@ -132,29 +132,28 @@ uint64_t class_1465b7b40::vf5()
             v24 = 0;
         }
         v25 = v18 | v24;
+        v19 = v25;
         this->f0x80_8 = v25;
-        v26 = sub_144e92640(((struct s_1404e0980_0 *)(((char *)((void *)v19)) + 848)), 233);
-        r15 = (struct s_144f3ea40_0 *)v19->f0x650_64;
+        v26 = sub_144e92640(((struct s_1404e0980_0 *)(((char *)((void *)v20)) + 848)), 233);
+        r15 = (struct s_144f3ea40_0 *)v20->f0x650_64;
         v21 = (uint32_t)v26 != -1;
         v27 = (struct s_14089ba40_43 *)sub_144f3ea40(r15, 445);
         if (v27 != NULL) {
             v28 = (v25 & 0xfb) | (((v27->f0xd0_32 & 0x1fc0000) == 0x180000) << 2);
             this->f0x80_8 = v28;
-            r15 = (struct s_144f3ea40_0 *)v19->f0x650_64;
-            v20 = v28;
-        } else {
-            v20 = v25;
+            r15 = (struct s_144f3ea40_0 *)v20->f0x650_64;
+            v19 = v28;
         }
         v29 = (struct s_14421e620_1 *)sub_144f3ea40(r15, 13);
         if (v29 != NULL) {
             this->sub_14421e620(v29);
-            v20 = this->f0x80_8;
+            v19 = this->f0x80_8;
         }
     }
-    if ((v20 & 0x20) == 0) {
+    if ((v19 & 0x20) == 0) {
         v30 = ((uint64_t)(sub_145073c10()));
-        if ((v21 | (((uint64_t)(sub_1450ea1c0())) != v30) | ((v20 & 8) >> 3)) == 1) {
-            this->f0x80_8 = v20 & 0x9f;
+        if ((v21 | (((uint64_t)(sub_1450ea1c0())) != v30) | ((v19 & 8) >> 3)) == 1) {
+            this->f0x80_8 = v19 & 0x9f;
         }
     }
     sub_144ec8b40();
@@ -209,9 +208,9 @@ uint64_t class_1465b7b40::vf5()
     return ((uint64_t)v32 & 0xffffffffffffff00) | v43;
 }
 
-int8_t class_1465b7b40::sub_14089be60(void *a2)
+void class_1465b7b40::sub_14089be60(void *a2)
 {
-    uint8_t v1, v3, v4, v11;
+    uint8_t v1, v3, v4;
     bool v2;
     struct class_1466459d0 *v5;
     float v6, v7, v8, v9, v10;
@@ -228,7 +227,7 @@ int8_t class_1465b7b40::sub_14089be60(void *a2)
         v4 = v1;
     }
     if ((v4 & 1) == 0) {
-        return v4;
+        return;
     }
     v5 = (struct class_1466459d0 *)this->f0x8_64;
     v6 = this->f0x28_f32;
@@ -242,10 +241,8 @@ int8_t class_1465b7b40::sub_14089be60(void *a2)
     }
     this->f0x7c_f32 = v10;
     if (v5->f0x20_f32 >= v10) {
-        v11 = v4 & 0xfe;
         this->f0x7c_32 = 0;
-        this->f0x80_8 = v11;
-        v4 = v11;
+        this->f0x80_8 = v4 & 0xfe;
     }
-    return v4;
+    return;
 }

@@ -2,32 +2,28 @@
 #include "imports.h"
 #include "unsorted/141d567c0.h"
 
-uint64_t sub_141d567c0(struct s_141d567c0_0 *a1, struct s_141d567c0_1 *a2)
+void sub_141d567c0(struct s_141d567c0_0 *a1, struct s_141d567c0_1 *a2)
 {
     uint64_t v1;
-    bool v2;
-    struct s_141d567c0_1 *v3;
+    struct s_141d567c0_1 *v2;
 
-    v1 = a2->f0x20_64;
-    v2 = v1 == 0;
-    a2->f0x20_64 = v2 ? (uint64_t)&a1->f0x138_64 : v1;
+    v1 = atomic_cas64((uint64_t)&a2->f0x20_64, 0, (uint64_t)&a1->f0x138_64);
     if (-v1 != 0) {
-        return v2 ? 0 : v1;
+        return;
     }
-    v3 = (struct s_141d567c0_1 *)a1->f0x140_64;
-    if (v3 == NULL) {
+    v2 = (struct s_141d567c0_1 *)a1->f0x140_64;
+    if (v2 == NULL) {
         a1->f0x140_64 = (uint64_t)a2;
     } else {
-        v3->f0x10_64 = (uint64_t)a2;
-        v3 = (struct s_141d567c0_1 *)a1->f0x140_64;
-        a2->f0x18_64 = (uint64_t)v3;
+        v2->f0x10_64 = (uint64_t)a2;
+        a2->f0x18_64 = a1->f0x140_64;
         a1->f0x140_64 = (uint64_t)a2;
         if (a1->f0x138_64 != 0) {
             a1->f0x148_64 = a1->f0x148_64 + 1;
-            return (uint64_t)v3;
+            return;
         }
     }
     a1->f0x138_64 = (uint64_t)a2;
     a1->f0x148_64 = a1->f0x148_64 + 1;
-    return (uint64_t)v3;
+    return;
 }

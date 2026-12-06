@@ -51,11 +51,10 @@ void sub_14010ff10(struct s_14010ff10_0 *a1)
 
     v1 = sub_140004b40(&g_149ab3cf8);
     v2 = a1->f0xbc_8;
+    v3 = v2;
     if ((v2 & 2) == 0 || a1->f0xa0_8 != 0) {
         if (a1->f0x1c_32 == 0) {
-            if (a1->f0xa0_8 != 1) {
-                v3 = v2;
-            } else {
+            if (a1->f0xa0_8 == 1) {
                 if ((uint8_t)sub_142219590(*(uint64_u *)(g_149ab7de0 + ((int64_t)(int8_t)a1->f0xb9_8 << 3))) == 0) {
                     sub_144d9dab0(&g_149ab3cf8); return;
                 }

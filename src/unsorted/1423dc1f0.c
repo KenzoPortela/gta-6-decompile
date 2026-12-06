@@ -35,7 +35,7 @@ void sub_1423dc1f0(struct s_1423dc1f0_0 *a1, void *a2)
         v1->f0x8_64 = v3->f0x8_64;
     }
     v2->f0x28_64 = 0;
-    sub_144d9c130(v3);
+    sub_144d9c130(v3, 16);
     a1->f0x68_32 = a1->f0x68_32 - 1;
     sub_1419b0b30(a1); return;
 }

@@ -214,7 +214,7 @@ L_b16:
     }
     v22 = sub_1450e52e0(v21 + 16, 234);
     if ((uint32_t)v22 != 0) {
-        if ((uint32_t)sub_144dc06c0((uint32_t)v22) < 751) {
+        if ((uint32_t)sub_144dc06c0((uint32_t)v22, 234)   < 751) {
             return;
         }
     }
@@ -235,7 +235,7 @@ uint64_t sub_141476b70(struct s_141476b70_0 *a1)
 
     v1 = sub_144f87230(a1);
     if ((uint8_t)v1 == 0) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_1409c4310)(a1);
+        return sub_1409c4310(a1);
     }
     a1->f0x42c0_8 = 1;
     return   v1;

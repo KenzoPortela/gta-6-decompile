@@ -16,7 +16,7 @@ void sub_1406bce60(struct s_1406bce60_0 *a1)
     if (a1 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(a1, 7)(a1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 7))(a1)   != 0) {
         v1 = a1->f0x68_32;
         if (v1 >= 1) {
             v2 = 0;

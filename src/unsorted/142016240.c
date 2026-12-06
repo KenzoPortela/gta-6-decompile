@@ -6,7 +6,7 @@
 #include "unsorted/14336d9f0.h"
 #include "unsorted/144f11d80.h"
 
-void sub_142016240(void *a1, float a2)
+uint64_t sub_142016240(void *a1, float a2)
 {
     uint128_t v1;
     uint8_t local_48[20];
@@ -19,6 +19,5 @@ void sub_142016240(void *a1, float a2)
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
     *(uint128_t *)local_48 = v1;
     *(float_u *)&local_48[16] = a2 * a2;
-    sub_144f11d80(local_20);
-    return;
+    return sub_144f11d80(local_20);
 }

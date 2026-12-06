@@ -59,32 +59,33 @@ void sub_145bee9f0(struct s_145bee9f0_0 *a1)
 
 void sub_145beebf0(struct s_145beebf0_0 *a1, uint64_t a2, uint32_t a3)
 {
-    uint32_t v1, v3, v4, v5, v6, v10;
-    uint8_t v2;
-    uint64_t v7, v9, v11;
-    void *v8;
+    uint32_t v1, v2, v4, v5, v6, v7, v11;
+    uint8_t v3;
+    uint64_t v8, v10, v12;
+    void *v9;
 
-    v1 = clz32(a3 - 1);
-    a1->f0x1c_32 = 32 - v1;
-    v2 = (uint8_t)-v1 & 0x1f;
-    v3 = shl32(1, v2);
-    a1->f0x20_32 = v3;
-    v4 = -v3 & (uint32_t)(a2 + v3 - 1);
-    v5 = lshr32(v4, v2);
-    a1->f0x10_32 = v4;
-    a1->f0x14_32 = v5;
-    v6 = (v5 + 63) >> 6;
-    a1->f0x18_32 = v6;
-    v7 = sub_144d9c140(16, v4 + ((uint64_t)v6 << 3));
-    a1->f0x0_64 = v7;
-    v8 = (void *)(a1->f0x10_32 + v7);
-    v9 = (uint64_t)a1->f0x18_32 << 3;
-    a1->f0x8_64 = (uint64_t)v8;
-    memset(v8, (__clobbered_rdx & 0xffffffffffffff00) | 255, v9);
-    v10 = a1->f0x14_32 & 0x3f;
-    if (v10 != 0) {
-        v11 = a1->f0x8_64 + ((uint64_t)(a1->f0x18_32 - 1) << 3);
-        *(uint64_u *)v11 = *(uint64_u *)v11 & ((int64_t)(INT64_MIN) >> (((uint8_t)v10 - 1) & 0x3f));
+    v1 = a3 - 1;
+    v2 = clz32(v1);
+    a1->f0x1c_32 = 32 - v2;
+    v3 = (uint8_t)-v2 & 0x1f;
+    v4 = shl32(1, v3);
+    a1->f0x20_32 = v4;
+    v5 = -v4 & (uint32_t)(a2 + v4 - 1);
+    v6 = lshr32(v5, v3);
+    a1->f0x10_32 = v5;
+    a1->f0x14_32 = v6;
+    v7 = (v6 + 63) >> 6;
+    a1->f0x18_32 = v7;
+    v8 = sub_144d9c140(16, v5 + ((uint64_t)v7 << 3), (uint8_t)v1);
+    a1->f0x0_64 = v8;
+    v9 = (void *)(a1->f0x10_32 + v8);
+    v10 = (uint64_t)a1->f0x18_32 << 3;
+    a1->f0x8_64 = (uint64_t)v9;
+    memset(v9, (__clobbered_rdx & 0xffffffffffffff00) | 255, v10);
+    v11 = a1->f0x14_32 & 0x3f;
+    if (v11 != 0) {
+        v12 = a1->f0x8_64 + ((uint64_t)(a1->f0x18_32 - 1) << 3);
+        *(uint64_u *)v12 = *(uint64_u *)v12 & ((int64_t)(INT64_MIN) >> (((uint8_t)v11 - 1) & 0x3f));
     }
     return;
 }

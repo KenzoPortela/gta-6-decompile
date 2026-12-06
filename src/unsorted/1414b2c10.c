@@ -11,7 +11,7 @@
 #include "unsorted/144438c00.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1414b2c10(struct s_1414b2c10_0 *a1)
+uint64_t sub_1414b2c10(struct s_1414b2c10_0 *a1)
 {
     uint32_t v1, v3, v6, v8, v14;
     struct s_1414b2c10_33 *v2;
@@ -22,11 +22,10 @@ void sub_1414b2c10(struct s_1414b2c10_0 *a1)
     struct s_1444390d0_0 *v13;
     uint8_t local_31;
 
-    v1 = a1->f0x110_32;
-    a1->f0x110_32 = v1 + 1;
+    v1 = atomic_add32((uint64_t)&a1->f0x110_32, 1);
     v2 = (struct s_1414b2c10_33 *)a1->f0x108_64;
     if (v1 >= v2->f0x4_32) {
-        return;
+        return (uint64_t)v2;
     }
     v3 = v1;
     do {
@@ -64,9 +63,8 @@ void sub_1414b2c10(struct s_1414b2c10_0 *a1)
             v7 = v7 + 1;
         } while (v7 < *(uint32_u *)(v2->f0x8_64 + v4 + 4));
     continue_b11:
-        v14 = a1->f0x110_32;
-        a1->f0x110_32 = v14 + 1;
+        v14 = atomic_add32((uint64_t)&a1->f0x110_32, 1);
         v3 = v14;
     } while (v3 < v2->f0x4_32);
-    return;
+    return (uint64_t)v2;
 }

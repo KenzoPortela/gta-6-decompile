@@ -41,19 +41,21 @@ struct class_146597ff0 * ctor();
 _Static_assert(sizeof(struct class_146597ff0) == 408, "");
 
 struct class_146597ff0;
+struct class_14659e650;
 
 extern const uint8_t g_146597ff0[];
+extern uint64_t g_146c70b48;
 extern uint32_t g_146c70b58;
 extern uint32_t g_146c70b78;
 
-void class_1465980c0__vf1(uint64_t a1, void *a2);
-void class_1465980c0__vf2(uint64_t a1, void *a2);
+int8_t class_1465980c0__vf1(uint64_t a1, void *a2);
+void *class_1465980c0__vf2(uint64_t a1, void *a2);
 void sub_144031d40(void *a1);
-void class_146597ff0__vf24(void);
-void sub_144031d60(void);
+struct class_14659e650 *class_146597ff0__vf24(void);
+struct class_146597ff0 *sub_144031d60(void);
 void sub_144031d90(uint64_t a1, struct class_146597ff0 *a2);
-void class_146597ff0__vf1(uint64_t a1, void *a2);
-void class_146597ff0__vf2(uint64_t a1, void *a2);
+int8_t class_146597ff0__vf1(uint64_t a1, void *a2);
+void *class_146597ff0__vf2(uint64_t a1, void *a2);
 void sub_144031e50(void *a1);
 
 #ifdef __cplusplus

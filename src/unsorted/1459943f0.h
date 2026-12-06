@@ -121,17 +121,17 @@ struct s_1400668b0_32;
 
 void sub_1459943f0(struct class_146697800 *a1, struct class_1466998a0 *a2);
 void sub_1459948e0(struct s_145994930_0 *a1, void *a2, struct s_14133ea40_1 *a3, void *a4);
-uint128_t sub_145994930(struct s_145994930_0 *a1, struct s_145994b70_0 *a2, struct s_14133ea40_1 *a3, void *a4);
+void sub_145994930(struct s_145994930_0 *a1, struct s_145994b70_0 *a2, struct s_14133ea40_1 *a3, void *a4);
 int32_t sub_1459949e0(struct s_145994e30_0 *a1, struct s_145994e30_1 *a2, struct class_1466998a0 *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint64_t a11, uint32_t a12, uint8_t a13);
-uint128_t sub_145994b70(struct s_145994b70_0 *a1, void *a2, void *a3);
+void sub_145994b70(struct s_145994b70_0 *a1, void *a2, void *a3);
 void sub_145994e30(struct s_145994e30_0 *a1, struct s_145994e30_1 *a2, struct class_1466998a0 *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint32_t a9, uint8_t a10);
 int32_t sub_145995430(struct s_145995430_0 *a1, void *a2, struct class_1466998a0 *a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint32_t a10);
-uint128_t sub_145995c60(void *a1, void *a2, void *a3);
+void sub_145995c60(void *a1, void *a2, void *a3);
 void sub_145995cc0(struct class_1466998a0 *a1, void *a2, uint32_t a3, void *a4, uint64_t a5);
 void sub_145995d50(void *a1, void *a2, void *a3, struct s_145995d50_3 *a4, uint32_t a5, uint64_t a6, uint64_t a7);
 int32_t sub_145995e70(struct s_145995e70_0 *a1, struct s_145995e70_1 *a2, struct class_1466998a0 *a3, uint64_t a4, uint64_t a5);
 void sub_145995fa0(void *a1, struct s_141a59070_0 *a2, struct s_145995fa0_2 *a3, void *a4, uint64_t a5, uint64_t a6);
-uint128_t sub_145996130(void *a1, void *a2, void *a3, void *a4);
+void sub_145996130(void *a1, void *a2, void *a3, void *a4);
 void sub_145996180(void *a1, struct s_145996180_1 *a2, struct class_1466998a0 *a3, struct s_141c04160_1 *a4, uint64_t a5, uint64_t a6, uint64_t a7);
 void sub_145996390(void *a1, void *a2, void *a3, void *a4, uint64_t a5);
 

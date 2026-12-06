@@ -28,8 +28,8 @@ void sub_145be5fb0(void)
                 v2 = *(ptr_u *)&g_14ab72eb8;
             }
             v4 = v4 + 1;
-            if (v4 >= v5) break;
             v3 = v3 + 16;
+            if (v4 >= v5) break;
         }
     }
     if (v2 != NULL) {

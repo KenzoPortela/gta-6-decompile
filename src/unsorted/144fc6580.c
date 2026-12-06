@@ -27,17 +27,18 @@ struct s_144fc6580_16 *sub_144fc6580(void *a1, void *a2, uint32_t a3, void *a4, 
         v5 = v4->f0x188_32;
         if (v5 >= 1) {
             v6 = 0;
-            do {
-                if ((uint32_t)*(uint16_u *)((void *)v4 + (v6 << 2) + 290) << 16 == 0x16e0000) {
-                    v7 = v_fmul32x4(v3, v3);
-                    v8 = u128(0x358637bd358637bd, 0x358637bd358637bd);
-                    v9 = 0x3f800000;
-                    goto L_b3;
-                }
+            for (;;) {
+                if ((uint32_t)*(uint16_u *)((void *)v4 + (v6 << 2) + 290) << 16 == 0x16e0000) break;
                 v6 = v6 + 1;
-            } while ((uint64_t)v5 != v6);
+                if ((uint64_t)v5 == v6) goto L_b2;
+            }
+            v7 = v_fmul32x4(v3, v3);
+            v8 = u128(0x358637bd358637bd, 0x358637bd358637bd);
+            v9 = 0x3f800000;
+            goto L_b3;
         }
     }
+L_b2:
     v7 = v_fmul32x4(v3, v3);
     if (0.001f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7)))) {
         if (as_f32((uint32_t)v_shuffle64x2(v3, v3, 1, 2)) > 0.0f) {

@@ -3,7 +3,7 @@
 #include "unsorted/142f34860.h"
 #include "unsorted/140040120.h"
 
-void *sub_142f34860(struct s_142f34860_0 *a1, void *a2, void *a3)
+void sub_142f34860(struct s_142f34860_0 *a1, void *a2, void *a3)
 {
     uint16_t v1;
     uint64_t v2;
@@ -12,7 +12,7 @@ void *sub_142f34860(struct s_142f34860_0 *a1, void *a2, void *a3)
     v256_t v6;
 
     if (a2 == a3) {
-        return a2;
+        return;
     }
     v1 = a1->f0x8_16;
     v2 = ((uint32_t)v1 << 6) + a1->f0x0_64;
@@ -32,5 +32,5 @@ void *sub_142f34860(struct s_142f34860_0 *a1, void *a2, void *a3)
         v3 = a1->f0x8_16;
     }
     a1->f0x8_16 = v3 - (((uint32_t)(uint64_t)a3 - (uint32_t)(uint64_t)a2) >> 6);
-    return a2;
+    return;
 }

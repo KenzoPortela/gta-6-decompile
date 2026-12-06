@@ -6,7 +6,7 @@
 #include "unsorted/141513d50.h"
 #include "unsorted/144f97130.h"
 
-void class_1463100a0::vf47()
+uint64_t class_1463100a0::vf47()
 {
     struct class_14630f7a0 *v1;
 
@@ -18,5 +18,5 @@ void class_1463100a0::vf47()
         }
         this->f0xf0_64 = (uint64_t)v1;
     }
-    sub_14066bb50(v1); return;
+    return sub_14066bb50(v1);
 }

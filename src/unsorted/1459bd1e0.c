@@ -7,7 +7,7 @@
 
 void sub_1459bd1e0(struct s_1459bd1e0_0 *a1)
 {
-    struct s_143825630_1 *v1;
+    struct s_143825630_1 *v1, *v5;
     struct s_143825630_0 *v2;
     uint64_t v3;
     v256_t v4;
@@ -30,12 +30,13 @@ void sub_1459bd1e0(struct s_1459bd1e0_0 *a1)
             sub_143825630(v2, v1);
         }
         v4 = *(v256_u *)((void *)v1 + 0x3520);
+        v5 = (void *)v1 + 0x3560;
         v3 = v3 + 1;
         *(v256_u *)((void *)v2 + 0x353d) = *(v256_u *)((void *)v1 + 0x353d);
         *(v256_u *)((void *)v2 + 0x3520) = v4;
-        if ((uint64_t)(((int64_t)(a1->f0x8_64 - a1->f0x0_64) >> 5) * 3456064463458464003) <= v3) break;
-        v1 = (void *)v1 + 0x3560;
         v2 = (void *)v2 + 0x3560;
+        if ((uint64_t)(((int64_t)(a1->f0x8_64 - a1->f0x0_64) >> 5) * 3456064463458464003) <= v3) break;
+        v1 = v5;
     }
     return;
 }

@@ -9,13 +9,13 @@
 #include "unsorted/140bbfb40.h"
 #include "unsorted/144e7de50.h"
 
-float sub_140bbf880(struct s_140bbf880_0 *a1, uint128_t a2, uint128_t a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7)
+void sub_140bbf880(struct s_140bbf880_0 *a1, uint128_t a2, uint128_t a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7)
 {
     uint32_t v1;
     uint64_t v2;
     int32_t v3, v4;
     struct s_144e7de50_0 *v5;
-    float v6, v8, v12, v20, v27;
+    float v6, v8, v12, v20;
     struct s_140bbf880_34 *v7;
     struct s_140bbf880_32 *v9;
     struct s_14026e160_1 *v10;
@@ -85,10 +85,9 @@ float sub_140bbf880(struct s_140bbf880_0 *a1, uint128_t a2, uint128_t a3, float 
         v26 = rsqrtps(v25);
         v20 = as_f32((uint32_t)v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v25) & (uint32_t)v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v26, v26), v25), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v26, v26), v25));
     }
-    v27 = f32_max_x86(a1->f0x204_f32, f32_max_x86(v20, v12));
-    a1->f0x204_f32 = v27;
+    a1->f0x204_f32 = f32_max_x86(a1->f0x204_f32, f32_max_x86(v20, v12));
     a1->f0x2a8_8 = 1;
     a1->f0x298_32 = *(uint32_u *)&g_14abbef40;
     a1->f0x2a9_8 = 0;
-    return v27;
+    return;
 }

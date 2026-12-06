@@ -48,9 +48,9 @@ void sub_141a85530(struct s_141a85530_0 *a1, struct s_144d9e2f0_0 *a2)
     uint64_t local_70;
 
     v1 = (struct s_141a85b70_2 *)a1->f0x240_64;
-    ((float (*)(FD_ANYARGS))sub_141a85970)(a1->f0x10_64, v1, 1,   &v2);
+    sub_141a85970(a1->f0x10_64, v1, 1,   &v2);
     sub_144debac0(&local_70, sub_144d9e2f0(a2, 0x6d27fc59));
-    ((int8_t (*)(FD_ANYARGS))sub_144debd30)(local_70,   &v3);
+    sub_144debd30(local_70,   &v3);
     v4 = (struct s_141a85530_32 *)a1->f0x10_64;
     v5 = (struct s_141a85530_33 *)a1->f0x250_64;
     v6 = v5 == NULL;
@@ -146,7 +146,7 @@ int32_t sub_141a85730(struct s_141a85730_0 *a1, uint8_t a2, void *a3, void *a4)
                     if (a2 == 0) {
                         v13 = 0;
                     } else {
-                        ((void (*)(FD_ANYARGS))sub_141a85900)(v2,   &v13);
+                        sub_141a85900(v2,   &v13);
                     }
                     v14 = f32_fma((float)(int64_t)(uint64_t)v2->f0x2e8_32, 0.001f, v2->f0x354_f32);
                     if (v14 > 0.0f) {

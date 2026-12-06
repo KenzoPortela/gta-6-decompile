@@ -10,14 +10,14 @@ struct class_14659da20 *class_14659da20::deleting_dtor(uint64_t a2)
 {
     uint16_t v1;
 
-    this->vt = ((struct class_14659da20_vtbl *)((void *)&g_14659da20));
+    this->vt = (void *)&g_14659da20;
     v1 = this->f0x2a_16;
     if (v1 != 0) {
-        sub_141b4b560(((void *)(this->f0x20_64)), v1);
+        sub_141b4b560(this->f0x20_64, v1);
         a2 = (uint32_t)a2;
     }
     if ((uint32_t)a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 48);
     }
     return this;
 }

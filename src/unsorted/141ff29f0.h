@@ -16,7 +16,7 @@ extern uint8_t g_1492de74b;
 extern uint8_t g_1492de74c;
 extern uint32_t g_1492de750;
 
-uint128_t sub_141ff29f0(struct class_1463c0050 *a1);
+void sub_141ff29f0(struct class_1463c0050 *a1);
 
 #ifdef __cplusplus
 }

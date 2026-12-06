@@ -10,14 +10,13 @@ uint64_t sub_1400bd3c0(struct s_1400bd3c0_0 *a1)
     uint8_t v1;
     bool v2, v6;
     uint64_t v3, v7;
-    int32_t v4, v5;
+    uint32_t v4, v5;
 
     if (*(int16_u *)&g_14928d7e8 < 1) {
         return VCALL(a1, 29)(a1);
     }
-    v1 = a1->f0x74_8;
+    v1 = atomic_cas8((uint64_t)&a1->f0x74_8, 0, 1);
     v2 = v1 == 0;
-    a1->f0x74_8 = v2 ? 1 : v1;
     v3 = v2 ? 0 : (uint64_t)v1;
     if (((uint8_t)v3 & 1) != 0) {
         return v3;
@@ -28,9 +27,8 @@ uint64_t sub_1400bd3c0(struct s_1400bd3c0_0 *a1)
         if ((uint32_t)v3 == v4) {
             return v3;
         }
-        v5 = *(uint32_u *)&g_149274040;
+        v5 = atomic_cas32((uint64_t)&g_149274040, (uint32_t)v3, (uint32_t)(v3 + 1));
         v6 = (uint32_t)v3 == v5;
-        *(uint32_u *)&g_149274040 = v6 ? (uint32_t)(v3 + 1) : v5;
         v7 = v6 ? v3 : (uint64_t)v5;
         if ((uint32_t)v3 != v5) {
             v3 = v7;

@@ -34,29 +34,25 @@ void sub_140c90b30(struct s_140c90b30_0 *a1)
     return;
 }
 
-uint128_t sub_140c90ba0(struct s_140c90ba0_0 *a1, struct s_140c90ba0_1 *a2)
+void sub_140c90ba0(struct s_140c90ba0_0 *a1, struct s_140c90ba0_1 *a2)
 {
-    uint128_t xmm0;
     float v1, v2, v3;
-    uint128_t v4;
 
     if (a1->f0xd4_8 != 1) {
-        return xmm0;
+        return;
     }
     v1 = a2->f0x43c_f32;
     if (v1 >= 0.0f) {
         v2 = a2->f0x3d8_f32;
         if (1.0f > v2) {
             v3 = *(float_u *)&g_14abbef4c / v1 + v2;
-            v4 = ~(uint128_t)(uint32_t)-(int32_t)(v3 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v3)), 0, 32);
-            a2->f0x3d8_32 = v4;
-            return v4;
+            a2->f0x3d8_32 = ~(uint128_t)(uint32_t)-(int32_t)(v3 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v3)), 0, 32);
+            return;
         }
     }
     a1->f0xd4_8 = 0;
     a2->f0x3d8_32 = 0xbf800000;
-    xmm0 = (uint128_t)as_u32(v1);
-    return xmm0;
+    return;
 }
 
 void sub_140c90c10(struct s_140c90c10_0 *a1, struct s_140c90c10_1 *a2)

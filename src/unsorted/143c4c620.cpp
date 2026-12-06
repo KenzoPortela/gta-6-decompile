@@ -9,7 +9,7 @@ struct class_146536fc0 *class_146536fc0::vf0(uint32_t a2)
     this->f0x44_64 = 5;
     this->f0x24_64 = 5;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 96);
     }
     return this;
 }

@@ -40,7 +40,7 @@ void sub_14159b340(struct s_14159b340_0 *a1)
         v2 = (struct s_14159b3d0_0 *)a1->f0x8_64;
         if (v2 != NULL) {
             sub_1422f2510(v2);
-            sub_144d9c130(((uint64_t)(v2)));
+            sub_144d9c130(v2, 56);
         }
         a1->f0x8_64 = 0;
     }
@@ -53,7 +53,7 @@ void sub_14159b340(struct s_14159b340_0 *a1)
         v4 = (struct s_14159b3d0_0 *)a1->f0x10_64;
         if (v4 != NULL) {
             sub_1422f2510(v4);
-            sub_144d9c130(((uint64_t)(v4)));
+            sub_144d9c130(v4, 56);
         }
         a1->f0x10_64 = 0;
     }
@@ -70,12 +70,12 @@ int32_t sub_14159b3d0(struct s_14159b3d0_0 *a1)
 
     v1 = (void *)a1->f0x10_64;
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 11)(v1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 11))(v1)   == 0) {
             return 0;
         }
     }
     v2 = (void *)a1->f0x18_64;
-    if ((uint8_t)VCALL(v2, 8)(v2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 8))(v2)   == 0) {
         return 0;
     }
     v3 = (rdi & 0xffffffffffffff00) | 1;
@@ -84,19 +84,19 @@ int32_t sub_14159b3d0(struct s_14159b3d0_0 *a1)
     }
     v4 = (void *)a1->f0x30_64;
     for (;;) {
-        v5 = ((struct s_1403c2530_0 *)(*(ptr_u *)v4));
+        v5 = *(ptr_u *)v4;
         sub_14159b490(v5, a1);
-        if ((uint8_t)sub_14159b3d0(((struct s_14159b3d0_0 *)(v5)))   == 0) {
-            sub_1422f2510(((struct s_14159b3d0_0 *)(v5)));
-            sub_144d9c130(((uint64_t)(v5)));
-            v6 = ((char *)(v4)) + 8;
+        if ((uint8_t)sub_14159b3d0(v5)   == 0) {
+            sub_1422f2510(v5);
+            sub_144d9c130(v5, 56);
+            v6 = v4 + 8;
             memmove(v4, v6, ((uint64_t)a1->f0x2c_32 << 3) + a1->f0x30_64 - (uint64_t)v6);
             v7 = a1->f0x2c_32 - 1;
             a1->f0x2c_32 = v7;
             v8 = v7;
         } else {
             v8 = a1->f0x2c_32;
-            v4 = ((char *)(v4)) + 8;
+            v4 = v4 + 8;
         }
         if ((uint64_t)v4 == ((uint64_t)v8 << 3) + a1->f0x30_64) {
             return v3;

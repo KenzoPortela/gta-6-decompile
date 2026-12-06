@@ -15,8 +15,7 @@ void sub_144fd37c0(void *a1, struct s_144fd37c0_1 *a2)
     v1 = *(int32_u *)&g_146dcc3a4;
     v2 = a1 + (v1 << 2);
     v3 = v2 + 8;
-    v4 = *(uint32_u *)v3;
-    *(uint32_u *)v3 = v4 + 1;
+    v4 = atomic_add32((uint64_t)v3, 1);
     v5 = *(v256_u *)a2;
     v6 = *(v256_u *)((void *)a2 + 32);
     v7 = *(v256_u *)((void *)a2 + 64);

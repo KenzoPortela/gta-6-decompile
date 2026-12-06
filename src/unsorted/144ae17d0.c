@@ -41,7 +41,7 @@ int32_t sub_144ae17d0(struct s_145211700_0 *a1, struct s_144ae17d0_1 *a2, void *
         do {
             local_88 = *(uint128_t *)a3;
             v6 = (struct s_144ae17d0_32 *)sub_1451c86c0(a1, v4);
-            if ((uint8_t)((fn_t)*(uint64_u *)*(uint64_u *)&g_146dd0418)(&g_146dd0418, v6, &local_88)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)*(uint64_u *)&g_146dd0418))(&g_146dd0418, v6, &local_88)   != 0) {
                 v7 = *(uint128_t *)a3;
                 sub_1451c86b0(v6, &local_98);
                 v3 = (v3 & 0xffffffffffffff00) | 1;

@@ -30,7 +30,7 @@ _Static_assert(sizeof(struct s_145bd4c20_0) == 713, "");
 struct class_1463d9c70;
 struct s_140f31930_1;
 
-int32_t sub_145bd4c20(struct class_1463d9c70 *a1);
+void sub_145bd4c20(struct class_1463d9c70 *a1);
 void sub_145bd4c90(struct class_1463d9c70 *a1);
 
 #ifdef __cplusplus

@@ -6,14 +6,14 @@
 #include "unsorted/140fde840.h"
 #include "unsorted/144d9a260.h"
 
-void sub_141f6a390(void)
+struct class_1461a7f60 *sub_141f6a390(void)
 {
     struct class_1461a7f60 *v1;
 
-    v1 = (struct class_1461a7f60 *)sub_144d9c160(392);
+    v1 = (struct class_1461a7f60 *)sub_144d9c160(392, 8);
     if (v1 != NULL) {
         ((struct class_1461a2120 *)((struct class_1461a2120 *)v1))->deleting_dtor();
-        v1->vt = ((struct class_1461a7f60_vtbl *)((void *)&g_1461a7f60));
+        v1->vt = (void *)&g_1461a7f60;
         v1->f0x8_64 = (uint64_t)&g_1461a8160;
         v1->f0x10_64 = (uint64_t)&g_1461a8170;
         v1->f0x18_64 = (uint64_t)&g_1461a8180;
@@ -21,5 +21,5 @@ void sub_141f6a390(void)
         v1->f0x28_64 = (uint64_t)&g_1461a81a0;
         v1->f0x178_64 = 0;
     }
-    return;
+    return v1;
 }

@@ -32,7 +32,7 @@ void *class_146488a90::vf1(void *a2, struct s_1400704c0_1 *a3)
             *(uint32_u *)a2 = v2;
             return a2;
         }
-        v3 = ((struct s_140323ec0_32 *)(((char *)((void *)v3)) + 16));
+        v3 = (void *)v3 + 16;
         v4 = v4 - 16;
     }
     v2 = v3->f0x0_32;

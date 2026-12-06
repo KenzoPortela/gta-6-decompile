@@ -4,13 +4,13 @@
 #include "unsorted/14276f220.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1428dedb0(void)
+struct s_1428dedb0_16 *sub_1428dedb0(void)
 {
-    struct s_1428dedb0_32 *v1;
+    struct s_1428dedb0_16 *v1;
     uint64_t v2;
     void *v3;
 
-    v1 = (struct s_1428dedb0_32 *)sub_144d9c160(88);
+    v1 = (struct s_1428dedb0_16 *)sub_144d9c160(88, 4);
     if (v1 != NULL) {
         v1->f0x0_8 = 0;
         v1->f0x4_64 = 0x41200000;
@@ -25,5 +25,5 @@ void sub_1428dedb0(void)
             v2 = v2 + 24;
         } while (v2 != 72);
     }
-    return;
+    return v1;
 }

@@ -11,7 +11,7 @@ void class_1463f0560::vf3()
     uint64_t v1;
 
     ((struct class_1463f0500 *)((struct class_1463f0500 *)this))->vf3();
-    if ((uint8_t)this->vt->vf6(this)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf6)(this)   == 0) {
         return;
     }
     v1 = sub_140203d00();
@@ -35,7 +35,7 @@ void class_1463f0500::vf3()
         this->vt->vf10(this, v2, 0); return;
     }
     if ((uint8_t)sub_140638db0(this->f0x60_32, v1, 0) != 0) {
-        if ((uint8_t)this->vt->vf6(this)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf6)(this)   != 0) {
             v3 = (uint32_t)sub_140203d00();
             sub_140203d60(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 64)), v3);
             v4 = v3 + this->f0x6c_32;

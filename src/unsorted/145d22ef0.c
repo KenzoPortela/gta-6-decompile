@@ -3,22 +3,22 @@
 #include "unsorted/145d22ef0.h"
 #include "unsorted/1406d14d0.h"
 
-void sub_145d22ef0(void)
+uint64_t sub_145d22ef0(void)
 {
-    sub_1406d14d0(&g_146a76168); return;
+    return sub_1406d14d0(&g_146a76168);
 }
 
-void sub_145d22f00(void)
+uint64_t sub_145d22f00(void)
 {
-    sub_1406d14d0(&g_146a76188); return;
+    return sub_1406d14d0(&g_146a76188);
 }
 
-void sub_145d22f10(void)
+uint64_t sub_145d22f10(void)
 {
-    sub_1406d14d0(&g_146a761a8); return;
+    return sub_1406d14d0(&g_146a761a8);
 }
 
-void sub_145d22f20(void)
+uint64_t sub_145d22f20(void)
 {
-    sub_1406d14d0(&g_146a761c8); return;
+    return sub_1406d14d0(&g_146a761c8);
 }

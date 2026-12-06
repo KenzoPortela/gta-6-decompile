@@ -22,7 +22,7 @@ struct class_146207480 { union { struct class_146207480_vtbl *vt; uint64_t f0x0_
 struct class_146207480 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146207480) == 1040, "");
+_Static_assert(sizeof(struct class_146207480) == 1640, "");
 struct s_142650800_0 {
     union {
         struct __attribute__((packed)) {

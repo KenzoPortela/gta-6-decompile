@@ -23,7 +23,7 @@ void sub_145acc6c0(void)
     sub_145acc730(); return;
 }
 
-int32_t sub_145acc730(void)
+void sub_145acc730(void)
 {
     int8_t v1;
     bool v2;
@@ -61,10 +61,10 @@ int32_t sub_145acc730(void)
     *(uint64_u *)&g_14ab44000 = 0;
     *(uint64_u *)&g_14ab44008 = 0xffffffff00000000;
     *(uint32_u *)&g_14ab44010 = 0;
-    return 0;
+    return;
 }
 
-int32_t sub_145acc810(void)
+void sub_145acc810(void)
 {
     v256_t v1;
 
@@ -73,5 +73,5 @@ int32_t sub_145acc810(void)
     *(uint128_t *)&g_14ab44040 = 0;
     *(uint32_u *)&g_14ab44074 = 0;
     *(v256_u *)&g_14ab44054 = v1;
-    return 0;
+    return;
 }

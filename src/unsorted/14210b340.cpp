@@ -17,7 +17,7 @@ int32_t class_146660a50::vf21()
     struct s_14210b340_33 *v2;
     uint32_t v3;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = (struct s_14210b340_32 *)this->f0x10_64;
     v2 = (struct s_14210b340_33 *)sub_144e371c0(v1->f0x9c_32);
     if ((v2->f0x63_8 & 2) != 0) {

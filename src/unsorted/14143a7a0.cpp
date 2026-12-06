@@ -29,16 +29,16 @@ void sub_14143a7c0(struct s_14143a7c0_0 *a1, uint32_t a2)
     if (v1 == 0) {
         return;
     }
-    v2 = ((struct s_14143a7c0_32 *)(*(ptr_u *)(a1->f0x12f0_64 + ((uint64_t)(a2 % v1) << 3))));
+    v2 = *(ptr_u *)(a1->f0x12f0_64 + ((uint64_t)(a2 % v1) << 3));
     for (;;) {
         if (v2 == NULL) break;
         if (v2->f0x0_32 != a2) goto continue_14143a7f7;
-        v3 = ((struct s_140004ce0_1 *)(*(ptr_u *)&g_14abb6918));
-        sub_14541a710(*(uint32_u *)(v3->f0x0_64 + (a1->f0x0_32 & 0x1ffff) * v3->f0x8_32 + 156), ((char *)((void *)v2)) + 4, v2->f0x8_32);
+        v3 = *(ptr_u *)&g_14abb6918;
+        sub_14541a710(*(uint32_u *)(v3->f0x0_64 + (a1->f0x0_32 & 0x1ffff) * v3->f0x8_32 + 156), (void *)v2 + 4, v2->f0x8_32);
         v4 = a1->f0x12f8_32;
         if (v4 == 0) break;
         v5 = (void *)(a1->f0x12f0_64 + ((uint64_t)(a2 % v4) << 3));
-        v6 = ((struct s_14143a7c0_34 *)(*(ptr_u *)v5));
+        v6 = *(ptr_u *)v5;
         if (v6 == NULL) break;
         if (v6->f0x0_32 != a2) {
             for (;;) {
@@ -52,11 +52,11 @@ void sub_14143a7c0(struct s_14143a7c0_0 *a1, uint32_t a2)
                     break;
                 }
             }
-            v5 = ((char *)((void *)v6)) + 16;
+            v5 = (void *)v6 + 16;
             v6 = v7;
         }
         *(uint64_u *)v5 = v6->f0x10_64;
-        sub_144d9c130(((uint64_t)(v6)));
+        sub_144d9c130(v6, 24);
         a1->f0x1300_32 = a1->f0x1300_32 - 1;
         break;
     continue_14143a7f7:

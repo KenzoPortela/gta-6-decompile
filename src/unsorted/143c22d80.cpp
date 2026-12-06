@@ -26,5 +26,5 @@ int32_t sub_143c22d80(struct s_143c22d80_0 *a1, uint128_t a2, void *a3, float a4
     }
     local_88 = *(uint128_t *)a1;
     ((struct class_146309620 *)((struct class_146309620 *)local_70))->ctor(&local_88, a2, v2, a4, v1);
-    return sub_1419f4530(sub_140a54d90(), ((uint64_t)(local_70)));
+    return sub_1419f4530(sub_140a54d90());
 }

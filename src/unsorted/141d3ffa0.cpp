@@ -15,5 +15,5 @@ void class_146509ef8::sub_141d3ffa0()
     this->sub_1437cbb60(6);
     this->sub_1437cbb60(7);
     *(uint32_u *)&g_146bc85ac = 1;
-    this->sub_145b5d470(); return;
+    this->sub_145b5d470((uint64_t)(7)); return;
 }

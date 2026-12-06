@@ -35,10 +35,10 @@ uint64_t class_1463f1670::vf7(struct s_14003aff0_32 *a2)
             if (v3 < *(uint32_u *)self->f0x70_64) {
                 return v3;
             }
-            sub_140638dd0(((struct s_1401807d0_0 *)(((char *)((void *)self)) + 48)), v3);
-            sub_141176e90(((struct s_1401807d0_0 *)(((char *)((void *)self)) + 64)), self->f0x94_32);
-            sub_140203d60(((struct s_1401807d0_0 *)(((char *)((void *)self)) + 16)), self->f0x88_32);
-            sub_1407c9130(((struct s_1401807d0_0 *)(((char *)((void *)self)) + 32)), self->f0x90_32);
+            sub_140638dd0((void *)self + 48, v3);
+            sub_141176e90((void *)self + 64, self->f0x94_32);
+            sub_140203d60((void *)self + 16, self->f0x88_32);
+            sub_1407c9130((void *)self + 32, self->f0x90_32);
             self->f0x88_32 = 0;
             self->f0x90_32 = 0;
             return 0;

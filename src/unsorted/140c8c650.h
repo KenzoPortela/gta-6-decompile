@@ -18,7 +18,7 @@ _Static_assert(sizeof(struct s_140c8c650_33) == 191, "");
 #define s_140c8c650_0 class_146545150
 struct class_146545150;
 
-void sub_140c8c650(struct s_140c8c650_0 *a1, uint8_t a2, uint32_t a3, uint32_t a4, uint64_t a5, uint8_t a6, uint8_t a7);
+uint64_t sub_140c8c650(struct s_140c8c650_0 *a1, uint8_t a2, uint32_t a3, uint32_t a4, uint64_t a5, uint8_t a6, uint8_t a7);
 
 #ifdef __cplusplus
 }

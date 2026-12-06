@@ -13,7 +13,7 @@ void sub_144792160(struct s_144792160_0 *a1, void *a2)
     if (v1 != 0) {
         v2 = 0;
         do {
-            ((uint64_t (*)(FD_ANYARGS))sub_14003a6f0)(a1, (uint32_t)v2,   &v3);
+            sub_14003a6f0(a1, (uint32_t)v2,   &v3);
             *(uint32_u *)(a2 + (v2 << 2)) = v3;
             v2 = v2 + 1;
         } while (v1 != v2);

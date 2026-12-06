@@ -18,12 +18,12 @@ void sub_141f97990(struct s_141f97990_0 *a1, uint128_t a2, void *a3, void *a4)
     v1 = (struct s_141f97990_32 *)a1->f0x0_64;
     if (v1 != NULL && v1->f0x155_8 == 4) {
         a1->f0x54_8 = a1->f0x54_8 | 0x20;
-        v2 = ((char *)((void *)v1)) + 368;
-        sub_1453808b0(((struct s_140007c20_0 *)(v2)), a2);
+        v2 = (void *)v1 + 368;
+        sub_1453808b0(v2, a2);
         local_38 = *(uint128_t *)a3;
         ((struct class_1466227b0 *)((struct class_1466227b0 *)v2))->vf14(&local_38, 0xffff);
         local_48 = *(uint128_t *)a4;
-        sub_144ee47b0(((char *)((void *)v1)) + 480, &local_48);
+        sub_144ee47b0((void *)v1 + 480, &local_48);
     }
     return;
 }

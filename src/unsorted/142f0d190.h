@@ -22,7 +22,7 @@ struct class_1463ac180;
 
 extern const uint8_t g_1463ac180[];
 
-void sub_142f0d190(void);
+struct class_1463ac180 *sub_142f0d190(void);
 void sub_142f0d1d0(uint64_t a1, struct class_1463ac180 *a2);
 int8_t class_1463ac180__vf0(uint64_t a1, void *a2);
 void *class_1463ac180__vf1(uint64_t a1, void *a2);

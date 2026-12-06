@@ -29,8 +29,8 @@ void *sub_145b28cd0(void);
 void sub_145b28d40(uint32_t a1);
 struct s_145b28e40_0 *sub_145b28e40(struct s_145b28e40_0 *a1, struct s_145b28e40_1 *a2);
 void sub_145b28f90(struct s_145b28f90_0 *a1);
-int32_t sub_145b29000(struct s_145b29000_0 *a1, struct s_145b29000_1 *a2);
-int32_t sub_145b29110(struct s_145b29110_0 *a1, struct s_145b29110_1 *a2);
+void sub_145b29000(struct s_145b29000_0 *a1, struct s_145b29000_1 *a2);
+void sub_145b29110(struct s_145b29110_0 *a1, struct s_145b29110_1 *a2);
 
 #ifdef __cplusplus
 }

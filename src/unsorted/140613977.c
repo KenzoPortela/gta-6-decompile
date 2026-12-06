@@ -33,7 +33,7 @@ void sub_140613977(void *a1)
         v6 = v6 + 8;
         v7 = v8;
     } while (v7 > 7);
-    if (__builtin_expect(!!(((uint32_t)(uint8_t)-(uint8_t)(uint64_t)a1 & 7) + (uint32_t)v6 != 336), 1)) {
+    if (((uint32_t)(uint8_t)-(uint8_t)(uint64_t)a1 & 7) + (uint32_t)v6 != 336) {
         do {
             *(uint8_t *)(v2 + v6) = 0;
             v6 = v6 + 1;

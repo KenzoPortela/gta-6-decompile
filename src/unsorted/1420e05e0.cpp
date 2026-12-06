@@ -17,8 +17,8 @@ int8_t class_14661b790::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        sub_1406d39d0(((struct s_140119bf0_0 *)(local_1c)));
-        v3 = sub_1406d39f0(v1->f0x9c_32, ((struct s_14001b020_1 *)(local_1c)));
+        sub_1406d39d0(local_1c);
+        v3 = sub_1406d39f0(v1->f0x9c_32, local_1c);
         v2 = ((*(uint8_t *)&local_1c[8] & 4) >> 2) & (uint8_t)v3;
     }
     return v2;

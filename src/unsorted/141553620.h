@@ -202,7 +202,7 @@ extern uint8_t g_14909ead0[];
 void sub_141553620(struct s_141553620_0 *a1, struct s_141553620_1 *a2);
 int32_t sub_1415542e0(struct s_1415542e0_0 *a1, int32_t a2, void *a3);
 void *sub_141554350(struct s_141554350_0 *a1);
-uint128_t sub_141554400(void *a1, void *a2, void *a3);
+void sub_141554400(void *a1, void *a2, void *a3);
 void sub_141554470(struct s_141554470_0 *a1, void *a2, struct s_141554470_2 *a3, void *a4);
 int32_t sub_141554890(struct s_141554890_0 *a1, struct s_141554890_1 *a2, void *a3, uint32_t a4);
 

@@ -9,26 +9,26 @@
 #include "unsorted/144eed250.h"
 #include "unsorted/1450556f0.h"
 
-void sub_1450ea580(struct s_1450ea580_0 *a1, void *a2, struct s_144da75c0_2 *a3)
+uint64_t sub_1450ea580(struct s_1450ea580_0 *a1, void *a2, struct s_144da75c0_2 *a3)
 {
     uint64_t v1;
 
     v1 = *(uint64_u *)(a1->f0x0_64 + 24);
     if (v1 == (uint64_t)sub_144da75c0) {
-        sub_144da75c0(a1, a2, a3); return;
+        return sub_144da75c0(a1, a2, a3, 192);
     }
     if (v1 == (uint64_t)class_146600110__vf3) {
-        class_146600110__vf3((struct class_146600110 *)a1, a2, a3); return;
+        return class_146600110__vf3((struct class_146600110 *)a1, a2, a3, class_146600110__vf3);
     }
     if (v1 == (uint64_t)sub_144ecb0f0) {
-        sub_144ecb0f0(a1); return;
+        return sub_144ecb0f0(a1);
     }
-    ((fn_t)v1)(a1, a2, a3, sub_144ecb0f0); return;
+    return ((fn_t)v1)(a1, a2, a3, sub_144ecb0f0);
 }
 
-void class_146600110__vf3(struct class_146600110 *self, void *a2, struct s_1450ea5c0_2 *a3)
+int32_t class_146600110__vf3(struct class_146600110 *self, void *a2, struct s_1450ea5c0_2 *a3)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     v1 = *(uint64_u *)(a3->f0x0_64 + 32);
     if (v1 != (uint64_t)class_14659e6c0__vf4) {
@@ -36,6 +36,7 @@ void class_146600110__vf3(struct class_146600110 *self, void *a2, struct s_1450e
     } else {
         v2 = class_14659e6c0__vf4((struct class_14659e6c0 *)a3);
     }
-    self->f0x28_32 = (uint32_t)sub_144eed250(self->f0x28_32, a2, (uint32_t)v2);
-    return;
+    v3 = sub_144eed250(self->f0x28_32, a2, (uint32_t)v2);
+    self->f0x28_32 = v3;
+    return v3;
 }

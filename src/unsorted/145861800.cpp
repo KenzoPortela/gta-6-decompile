@@ -3,7 +3,7 @@
 #include "unsorted/145861800.h"
 #include "unsorted/140007980.h"
 #include "unsorted/140188d30.h"
-#include "unsorted/1407fb6a0.h"
+#include "unsorted/14030ad90.h"
 #include "unsorted/140d9bc20.h"
 #include "unsorted/1417c7ef0.h"
 #include "unsorted/141b4d6d0.h"
@@ -16,7 +16,7 @@ struct class_1465ba3d0 *class_1465ba3d0::deleting_dtor(uint32_t a2)
 
     this->dtor();
     if (a2 != 0) {
-        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e38458));
+        v1 = *(ptr_u *)&g_149e38458;
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);
@@ -29,7 +29,7 @@ void class_1465ba3d0::dtor()
 {
     uint64_t v1;
 
-    this->vt = ((struct class_1465ba3d0_vtbl *)((void *)&g_1465ba3d0));
+    this->vt = (void *)&g_1465ba3d0;
     sub_1458618a0(this);
     this->f0x64_32 = 0;
     v1 = this->f0x68_64;
@@ -43,8 +43,8 @@ void class_1465ba3d0::dtor()
 
 void sub_1458618a0(struct class_1465ba3d0 *a1)
 {
-    uint64_t v1, v4, v6;
-    void *v2, *v5, *v7;
+    uint64_t v1, v4, v5, v7, v8;
+    void *v2, *v6, *v9;
     uint32_t v3;
 
     v1 = a1->f0x58_64;
@@ -55,22 +55,24 @@ void sub_1458618a0(struct class_1465ba3d0 *a1)
             a1->f0x64_32 = 0;
             return;
         }
-        v4 = 0;
+        v4 = (uint64_t)v3 << 3;
+        v5 = 0;
         do {
-            v5 = *(ptr_u *)(((char *)(v2)) + v4);
-            if (v5 != NULL) {
-                VCALL(v5, 0)(v5, 1);
+            v6 = *(ptr_u *)(v2 + v5);
+            if (v6 != NULL) {
+                VCALL(v6, 0)(v6, 1);
             }
-            v4 = v4 + 8;
-        } while ((uint64_t)v3 << 3 != v4);
+            v5 = v5 + 8;
+        } while (v4 != v5);
     } else if (v3 != 0) {
-        v6 = 0;
+        v7 = (uint64_t)v3 << 3;
+        v8 = 0;
         do {
-            v7 = *(ptr_u *)(((char *)(v2)) + v6);
-            VCALL(v7, 4)(v7, v1);
-            VCALL(v7, 0)(v7, 1);
-            v6 = v6 + 8;
-        } while ((uint64_t)v3 << 3 != v6);
+            v9 = *(ptr_u *)(v2 + v8);
+            VCALL(v9, 4)(v9, v1);
+            VCALL(v9, 0)(v9, 1);
+            v8 = v8 + 8;
+        } while (v7 != v8);
     }
     a1->f0x64_32 = 0;
     return;

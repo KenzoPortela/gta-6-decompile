@@ -5,26 +5,29 @@
 #include "unsorted/14080bae0.h"
 #include "unsorted/144f61e40.h"
 
-void class_1463a0030::vf2(uint32_t a2)
+uint64_t class_1463a0030::vf2(uint32_t a2)
 {
-    struct s_14080bca0_32 *v1;
-    uint32_t v2, v4;
-    void *v3;
+    uint64_t v1;
+    struct s_14080bca0_32 *v2;
+    uint32_t v3, v5;
+    void *v4;
 
-    v1 = ((struct s_140003340_34 *)(*(ptr_u *)(this->f0x20_64 + ((uint64_t)a2 << 3))));
-    if (v1 == NULL) {
-        return;
+    v1 = this->f0x20_64;
+    v2 = ((struct s_140003340_34 *)(*(ptr_u *)(v1 + ((uint64_t)a2 << 3))));
+    if (v2 == NULL) {
+        return v1;
     }
-    v2 = v1->f0x10_32;
-    if ((uint8_t)sub_144f61e40((uint8_t)v2) == 0) {
-        v3 = (void *)this->f0x18_64;
-        if (v3 == NULL) {
-            v4 = v2;
+    v3 = v2->f0x10_32;
+    v1 = sub_144f61e40((uint8_t)v3);
+    if ((uint8_t)v1 == 0) {
+        v4 = (void *)this->f0x18_64;
+        if (v4 == NULL) {
+            v5 = v3;
         } else {
-            VCALL(v3, 6)(v3, this, v1, 0);
-            v4 = v1->f0x10_32;
+            v1 = VCALL(v4, 6)(v4, this, v2, 0);
+            v5 = v2->f0x10_32;
         }
-        v1->f0x10_32 = v4 & 0xffffffbf;
+        v2->f0x10_32 = v5 & 0xffffffbf;
     }
-    return;
+    return v1;
 }

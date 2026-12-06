@@ -8,7 +8,7 @@
 #include "unsorted/1422ed5b0.h"
 #include "unsorted/145055f40.h"
 
-void class_1461ae430::vf3(uint64_t a2, uint64_t a3, uint8_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint8_t a8, uint64_t a9)
+uint64_t class_1461ae430::vf3(uint64_t a2, uint64_t a3, uint8_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint8_t a8, uint64_t a9)
 {
     struct s_14100c1d0_32 *v1;
     uint64_t v2, v3, v6;
@@ -25,12 +25,11 @@ void class_1461ae430::vf3(uint64_t a2, uint64_t a3, uint8_t a4, uint64_t a5, uin
     *(uint32_u *)local_30 = v1->f0x0_32;
     *(uint8_t *)&local_30[4] = v1->f0x4_8;
     *(uint8_t *)&local_30[5] = v1->f0x5_8;
-    v6 = this->sub_14100c420(v2, v3, v4, ((uint64_t)(local_30)));
+    v6 = this->sub_14100c420(v2, v3, v4, local_30);
     *(uint32_u *)local_38 = v5->f0x0_32;
     *(uint8_t *)&local_38[4] = v5->f0x4_8;
     *(uint8_t *)&local_38[5] = v5->f0x5_8;
-    this->vt->vf6(this, (uint32_t)v6, a2, a3, a4, local_38);
-    return;
+    return this->vt->vf6(this, (uint32_t)v6, a2, a3, a4, local_38);
 }
 
 uint64_t class_1461ae3f0::vf6(uint64_t a2, struct s_14127ac00_0 *a3, uint64_t a4, uint8_t a5, uint64_t a6)
@@ -49,7 +48,7 @@ uint64_t class_1461ae3f0::vf6(uint64_t a2, struct s_14127ac00_0 *a3, uint64_t a4
         *(uint32_u *)local_30 = v2->f0x0_32;
         *(uint8_t *)&local_30[4] = v2->f0x4_8;
         *(uint8_t *)&local_30[5] = v2->f0x5_8;
-        v4 = sub_1422ed5b0(v1, (uint8_t)a2, a3, a4, v3, ((uint64_t)(local_30)));
+        v4 = sub_1422ed5b0(v1, (uint8_t)a2, a3, a4, v3, local_30);
         if ((uint32_t)v4 != 0) {
             return v4;
         }
@@ -58,7 +57,7 @@ uint64_t class_1461ae3f0::vf6(uint64_t a2, struct s_14127ac00_0 *a3, uint64_t a4
     *(uint32_u *)local_38 = v2->f0x0_32;
     *(uint8_t *)&local_38[4] = v2->f0x4_8;
     *(uint8_t *)&local_38[5] = v2->f0x5_8;
-    v4 = class_1461ae430__vf6(((uint64_t)((struct class_1461ae430 *)local_38)), a2, a3, a4, v3, ((uint64_t)(local_38)));
+    v4 = class_1461ae430__vf6((struct class_1461ae430 *)local_38, a2, a3, a4, v3, local_38);
     return v4;
 }
 
@@ -78,7 +77,7 @@ uint64_t class_1461ae430__vf6(uint64_t a1, uint8_t a2, struct s_14127ac00_0 *a3,
     *(uint32_u *)local_20 = v1->f0x0_32;
     *(uint8_t *)&local_20[4] = v1->f0x4_8;
     *(uint8_t *)&local_20[5] = v1->f0x5_8;
-    return sub_14100c3a0(a3, a4, v2, ((struct s_140063cc0_0 *)(local_20)), ((uint64_t)(&local_21)), 1, 0, ((uint64_t)(local_18)));
+    return sub_14100c3a0(a3, a4, v2, local_20, &local_21, 1, 0, local_18);
 }
 
 uint64_t sub_14100c3a0(struct s_14127ac00_0 *a1, uint64_t a2, uint32_t a3, struct s_14100c3a0_3 *a4, uint64_t a5, uint64_t a6, uint8_t a7, uint64_t a8)
@@ -100,7 +99,7 @@ uint64_t sub_14100c3a0(struct s_14127ac00_0 *a1, uint64_t a2, uint32_t a3, struc
     *(uint8_t *)&local_18[4] = a4->f0x4_8;
     *(uint8_t *)&local_18[5] = a4->f0x5_8;
     local_38 = v2;
-    return sub_140592930(a1, a2, a3, ((struct s_140063cc0_0 *)(local_18)), __unset(stack_28), __unset(stack_30), v3, ((uint64_t)(local_10)));
+    return sub_140592930(a1, a2, a3, local_18, __unset(stack_28), __unset(stack_30), v3, local_10);
 }
 
 int8_t class_1461ae430::sub_14100c420(uint64_t a2, uint64_t a3, uint8_t a4, uint64_t a5)
@@ -128,7 +127,7 @@ int8_t class_1461ae430::sub_14100c420(uint64_t a2, uint64_t a3, uint8_t a4, uint
         *(uint32_u *)local_58 = 0;
         *(uint16_u *)&local_58[4] = 0xff00;
         *(uint8_t *)&local_50[5] = v4;
-        sub_140592930(((struct s_14127ac00_0 *)(&local_61)), 1, 0, ((struct s_140063cc0_0 *)(local_58)), a2, a3, a4, ((uint64_t)(local_50)));
+        sub_140592930(&local_61, 1, 0, local_58, a2, a3, a4, local_50);
         v5 = local_61;
     } else {
         v6 = v1->f0x4_16;
@@ -137,7 +136,7 @@ int8_t class_1461ae430::sub_14100c420(uint64_t a2, uint64_t a3, uint8_t a4, uint
         VCALL(v2, 4)(v2, local_60);
         v7 = VCALL(v2, 3)(v2);
         v8 = VCALL(v2, 2)(v2);
-        v9 = sub_145055f40(((struct s_145055f40_0 *)(VCALL(v2, 1)(v2))), v8, (uint8_t)v7, ((struct s_140063cc0_0 *)(local_60)), a2, a3, a4, ((uint64_t)(local_48)));
+        v9 = sub_145055f40(VCALL(v2, 1)(v2), v8, (uint8_t)v7, local_60, a2, a3, a4, local_48);
         v10 = this->f0x18_32;
         if (v10 > 5) {
             v5 = 0;

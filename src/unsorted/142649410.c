@@ -2,9 +2,10 @@
 #include "imports.h"
 #include "unsorted/142649410.h"
 #include "unsorted/14001ae10.h"
+#include "unsorted/14041fe20.h"
 #include "unsorted/14119c8f0.h"
 
-struct s_142649410_1 *sub_142649410(struct s_142649410_0 *a1, struct s_142649410_1 *a2, void *a3, fn_t a4)
+void sub_142649410(struct s_142649410_0 *a1, struct s_142649410_1 *a2, void *a3, fn_t a4)
 {
     void *v1, *v8, *v14, *v17, *v22, *v24, *v25, *v29, *v32, *v35, *v36, *v37, *v38, *v41, *v43, *v45,
         *v50, *v65, *v74, *v75, *v77, *v80;
@@ -227,7 +228,7 @@ L_b26:
         if (v56 == a3 && v61 == a2) {
             a1->f0x0_64 = (uint64_t)v6;
             a1->f0x8_64 = (uint64_t)v57;
-            return v6;
+            return;
         }
         if (v61 == a2) {
             if (v57 != v56) {

@@ -26,16 +26,16 @@ int8_t sub_143d19fc0(uint64_t a1, void *a2)
     }
     v2 = *(uint16_u *)(v1->f0x48_64 + 30);
     if ((v2 & 8) != 0) {
-        ((struct class_146283270 *)((struct class_146283270 *)&local_158))->ctor_2(((struct s_1400016d0_33 *)(a1 & 0xfffffffffffffff0)), v1->f0x8d_8);
-        sub_140dbdf50(((struct s_140185da0_0 *)(local_190)));
-        sub_140dbe000(((struct class_14625c0a0 *)(&local_158)), ((struct s_140057960_0 *)(local_190)));
+        ((struct class_146283270 *)((struct class_146283270 *)&local_158))->ctor_2(a1 & 0xfffffffffffffff0, v1->f0x8d_8);
+        sub_140dbdf50(local_190);
+        sub_140dbe000(&local_158, local_190);
         local_158 = (uint64_t)&g_1467149b0;
         v3 = (struct s_1450cb0e0_0 *)local_58;
         if (v3 != NULL) {
             sub_1450cb0e0(v3, &local_58);
         }
         local_58 = 0;
-        class_146209880__dtor((struct class_146209880 *)&local_158);
+        ((struct class_146209880 *)((struct class_146209880 *)&local_158))->dtor();
         return 1;
     }
     if ((v2 & 2) != 0) {

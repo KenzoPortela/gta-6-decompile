@@ -60,7 +60,7 @@ int8_t sub_1419fecc0(struct s_1419fecc0_0 *a1, struct s_1419fecc0_1 *a2, struct 
         *(uint32_u *)&local_c8[28] = 32;
         *(uint64_u *)&local_c8[32] = v4;
         *(uint32_u *)&local_c8[40] = v5;
-        v6 = (struct s_1419fecc0_34 *)sub_144f3f090(local_c8);
+        v6 = (struct s_1419fecc0_34 *)sub_144f3f090(local_c8, (uint8_t)v5);
         if (v6->f0x0_64 == 0) {
             v7 = v1;
         } else {

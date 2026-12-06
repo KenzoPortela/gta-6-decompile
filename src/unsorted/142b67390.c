@@ -12,15 +12,13 @@
 #include "unsorted/145302dc0.h"
 #include "unsorted/145491cc0.h"
 
-uint64_t sub_142b67390(struct s_142b67390_0 *a1, void *a2)
+void sub_142b67390(struct s_142b67390_0 *a1, void *a2)
 {
     struct s_142b67390_32 *v1;
     uint64_t v2;
     struct s_1405c0200_0 *v3;
     struct s_145302dc0_1 *v4;
     void *v5, *v6, *v7, *v8;
-    uint32_t v9;
-    uint8_t v10;
 
     v1 = (struct s_142b67390_32 *)sub_145491cc0(a1->f0x90_32, a1->f0x94_8);
     v2 = sub_145491cc0(a1->f0x90_32, a1->f0x94_8);
@@ -45,12 +43,8 @@ uint64_t sub_142b67390(struct s_142b67390_0 *a1, void *a2)
     a1->f0xf0_8 = a1->f0x1b0_8;
     v7 = (void *)a1 + 272;
     v8 = (void *)a1 + 464;
-    v9 = movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)v7, *(uint128_u *)v8));
-    v10 = ~(uint8_t)v9;
-    if ((v10 & 7) == 0) {
-        v8 = (void *)(((uint64_t)v9 & 0xffffffffffffff00) | v10);
-    } else {
+    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)v7, *(uint128_u *)v8)) & 7) != 0) {
         *(uint128_t *)v7 = *(uint128_t *)v8;
     }
-    return (uint64_t)v8;
+    return;
 }

@@ -97,7 +97,7 @@ void sub_14140a660(void *a1, struct s_14140a660_1 *a2, void *a3);
 int8_t sub_14140aaf0(void *a1, void *a2, void *a3, void *a4);
 void sub_14140ab50(struct s_14140ab50_0 *a1, struct s_14140ab50_1 *a2);
 void sub_14140ac50(struct s_14140ac50_0 *a1, uint8_t a2, void *a3, void *a4, uint64_t a5);
-uint64_t sub_14140ada0(struct s_14140ada0_0 *a1, uint128_t a2, uint128_t a3, float a4, uint8_t a5, uint8_t a6, uint32_t a7, uint8_t a8, uint32_t a9, uint32_t a10);
+void sub_14140ada0(struct s_14140ada0_0 *a1, uint128_t a2, uint128_t a3, float a4, uint8_t a5, uint8_t a6, uint32_t a7, uint8_t a8, uint32_t a9, uint32_t a10);
 
 #ifdef __cplusplus
 }

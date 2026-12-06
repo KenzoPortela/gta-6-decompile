@@ -5,12 +5,12 @@
 
 void class_14651c340::vf5()
 {
+    struct class_14651c340 *self = this;
     uint32_t v1;
 
-    v1 = this->f0x2c0_32;
-    this->f0x2c0_32 = v1 - 1;
+    v1 = atomic_add32((uint64_t)&self->f0x2c0_32, 0xffffffff);
     if (v1 != 1) {
         return;
     }
-    this->vt->vf0_deleting_dtor(this, 1); return;
+    self->vt->vf0_deleting_dtor(self, 1); return;
 }

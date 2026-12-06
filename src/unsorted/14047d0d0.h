@@ -11,7 +11,7 @@ extern "C" {
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 
-void sub_14047d0d0(struct s_14047d0e0_0 *a1);
+int32_t sub_14047d0d0(struct s_14047d0e0_0 *a1);
 int32_t sub_14047d0e0(struct s_14047d0e0_0 *a1);
 void *sub_14047d150(uint32_t a1);
 int8_t sub_14047d170(struct s_144db62b0_0 *a1);

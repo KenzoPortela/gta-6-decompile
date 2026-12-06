@@ -45,7 +45,7 @@ _Static_assert(sizeof(struct s_142054740_34) == 4784, "");
 
 extern uint8_t g_148fca224[];
 
-uint64_t sub_142054740(float a1);
+void sub_142054740(float a1);
 
 #ifdef __cplusplus
 }

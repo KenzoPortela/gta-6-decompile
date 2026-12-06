@@ -14,9 +14,9 @@ void class_14673fbf0::vf11(uint32_t a2, struct s_140aa0d40_1 *a3)
 
     ((struct class_14673d360 *)((struct class_14673d360 *)this))->vf11(a2, a3);
     if (a2 >= 4) {
-        sub_141126550(((struct s_140aa0d40_1 *)(((char *)((void *)a3)) + 96)), local_19, ((char *)((void *)this)) + 96);
+        sub_141126550((void *)a3 + 96, local_19, (void *)this + 96);
         if (a2 != 4) {
-            sub_141126550(((struct s_140aa0d40_1 *)(((char *)((void *)a3)) + 128)), local_1a, ((char *)((void *)this)) + 104);
+            sub_141126550((void *)a3 + 128, local_1a, (void *)this + 104);
         }
     }
     return;

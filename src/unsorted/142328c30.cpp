@@ -34,20 +34,20 @@ void *class_1461ba7c0__vf1(uint64_t a1, void *a2)
 
 struct class_1461ba7c0 *class_1461ba7c0::vf4(uint32_t a2)
 {
-    sub_142300ee0(((void *)(this->f0x8_64)));
+    sub_142300ee0(this->f0x8_64);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 24);
     }
     return this;
 }
 
-int32_t class_1461ba7c0::vf8(uint64_t a2, struct s_14050c330_0 *a3)
+int32_t class_1461ba7c0::vf8(uint64_t a2, struct s_14050c330_0 *a3, uint64_t a4, uint32_t a5)
 {
-    this->sub_142328cd0(a3);
+    this->sub_142328cd0(a3, (uint64_t)((uint8_t)a5));
     return 0;
 }
 
-void class_1461ba7c0::sub_142328cd0(struct s_14050c330_0 *a2)
+void class_1461ba7c0::sub_142328cd0(struct s_14050c330_0 *a2, uint64_t x1)
 {
     struct s_142a81cc0_0 *v1;
     uint32_t local_1c;

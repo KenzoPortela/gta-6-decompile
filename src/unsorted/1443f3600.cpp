@@ -24,7 +24,7 @@ uint64_t class_14661b250::vf4(struct s_14004dc20_0 *a2)
     }
     v2 = (struct s_1443f3600_33 *)sub_144da10f0(v1->f0x9c_32);
     if (v2 != NULL) {
-        v3 = (struct s_1443f3600_34 *)sub_1452f0240(((struct s_14019bd30_0 *)(v2->f0x650_64)));
+        v3 = (struct s_1443f3600_34 *)sub_1452f0240(v2->f0x650_64);
         if (v3 != NULL) {
             v4 = (struct s_1443f3600_35 *)v3->f0x128_64;
             if (v4 != NULL) {

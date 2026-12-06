@@ -31,7 +31,7 @@ void *sub_14154f340(uint32_t a1, uint8_t a2)
         }
         v3 = sub_140504440(v4, v2, a1);
         if (((v3 == 0) | a2) == 0) {
-            v3 = (uint8_t)VCALL(v3, 1)(v3, 0)   != 0 ? 0 : v3;
+            v3 = ((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0)   != 0 ? 0 : v3;
         }
     }
     return (void *)v3;

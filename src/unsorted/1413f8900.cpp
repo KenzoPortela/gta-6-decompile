@@ -6,7 +6,7 @@
 #include "unsorted/1413f8920.h"
 #include "unsorted/1452290f0.h"
 
-void class_1463cbb20::vf23(struct class_1462e6510 *a2)
+int32_t class_1463cbb20::vf23(struct class_1462e6510 *a2)
 {
-    sub_1413f8920(((struct s_1402da0c0_46 *)(((char *)((void *)this)) + 320)), a2, 0xffffffff); return;
+    return sub_1413f8920((void *)this + 320, a2, 0xffffffff);
 }

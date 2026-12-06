@@ -14,7 +14,7 @@ void class_146708f10::vf40(uint64_t a2, uint32_t a3)
     struct s_144c3ed40_33 *v2;
 
     if (a3 == 1) {
-        v1 = (struct s_144c3ed40_32 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
+        v1 = (struct s_144c3ed40_32 *)sub_14503fa30((void *)this + 80);
         if (v1 != NULL) {
             v2 = (struct s_144c3ed40_33 *)sub_140dcade0(v1->f0x9c_32);
             if (v2 != NULL) {

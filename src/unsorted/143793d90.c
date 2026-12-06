@@ -18,7 +18,7 @@ int32_t class_14650d440__vf5(uint64_t a1, struct s_143793d90_1 *a2)
     if (v2 != NULL) {
         v4 = (struct s_143793d90_34 *)v2->f0x10_64;
         if (v4 != NULL) {
-            if ((uint8_t)VCALL(v4, 0)(v4, 11)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 0))(v4, 11)   != 0) {
                 v3 = (rbx & 0xffffffffffffff00) | (uint8_t)(2 - v4->f0x1f5_8);
             }
         }

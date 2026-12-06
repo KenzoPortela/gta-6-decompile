@@ -7,8 +7,8 @@
 void sub_1420817b0(void *a1, struct s_1420817b0_1 *a2, struct s_1420817b0_2 *a3)
 {
     uint16_t v1;
-    void *v2, *v4;
-    uint64_t v3;
+    void *v2, *v5;
+    uint64_t v3, v4;
 
     a3->f0x1c_32 = 3;
     if (a1 != NULL) {
@@ -19,13 +19,14 @@ void sub_1420817b0(void *a1, struct s_1420817b0_1 *a2, struct s_1420817b0_2 *a3)
         return;
     }
     v2 = (void *)a2->f0x48_64;
-    v3 = 0;
+    v3 = (uint32_t)v1 << 3;
+    v4 = 0;
     do {
-        v4 = *(ptr_u *)(v2 + v3);
-        if (v4 != NULL) {
-            VCALL(v4, 1)(v4, a3);
+        v5 = *(ptr_u *)(v2 + v4);
+        if (v5 != NULL) {
+            VCALL(v5, 1)(v5, a3);
         }
-        v3 = v3 + 8;
-    } while ((uint32_t)v1 << 3 != v3);
+        v4 = v4 + 8;
+    } while (v3 != v4);
     return;
 }

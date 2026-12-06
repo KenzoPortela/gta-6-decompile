@@ -45,9 +45,9 @@ int32_t sub_145939b90(struct s_141c56ac0_0 *a1, void *a2);
 void sub_145939ba0(struct class_146670a50 *a1);
 int32_t sub_145939c40(uint32_t a1);
 void sub_145939d00(struct class_146670a50 *a1);
-uint128_t sub_145939e30(struct s_145939e30_0 *a1, void *a2, void *a3);
+void sub_145939e30(struct s_145939e30_0 *a1, void *a2, void *a3);
 int32_t sub_145939e90(struct s_145939e90_0 *a1, uint64_t a2);
-int8_t sub_145939f10(struct s_145939f10_0 *a1, uint32_t a2, void *a3, float a4);
+void sub_145939f10(struct s_145939f10_0 *a1, uint32_t a2, void *a3, float a4);
 void sub_14593a040(struct class_146670a50 *a1);
 
 #ifdef __cplusplus

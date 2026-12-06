@@ -6,10 +6,10 @@
 #include "unsorted/144e6a3a0.h"
 #include "unsorted/144e6a930.h"
 
-void sub_1420970c0(void *a1)
+int32_t sub_1420970c0(void *a1)
 {
-    uint32_t v1, v3, v4, v5, v6, v7, v8;
-    void *v2;
+    uint32_t v1, v3, v4, v5, v6, v7, v9, v10;
+    void *v2, *v8;
 
     v1 = *(uint32_u *)&g_14a3b87e4;
     v2 = *(ptr_u *)a1;
@@ -17,13 +17,15 @@ void sub_1420970c0(void *a1)
     v4 = v1 / v3 + 1;
     v5 = v1 % v3 == 0;
     v6 = v4 - v5;
+    v7 = v6 < 6 ? v6 : 6;
     if (v4 != v5) {
-        v7 = 0;
+        v8 = v2 + 0x3808;
+        v9 = 0;
         do {
-            sub_144e6a930(v2 + 0x3808, v7, 7, 0);
-            v8 = v7 + 1;
-            v7 = v8;
-        } while (v7 < (v6 < 6 ? v6 : 6));
+            sub_144e6a930(v8, v9, 7, 0);
+            v10 = v9 + 1;
+            v9 = v10;
+        } while (v9 < v7);
     }
-    sub_144e6a4b0(v2 + 0x3808, 0xffffffff); return;
+    return sub_144e6a4b0(v2 + 0x3808, 0xffffffff);
 }

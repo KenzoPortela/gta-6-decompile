@@ -6,17 +6,17 @@
 #include "unsorted/14043b460.h"
 #include "unsorted/14043b510.h"
 
-void sub_14415bc90(struct s_14043b460_1 *a1, struct s_14415bc90_1 *a2)
+uint64_t sub_14415bc90(struct s_14043b460_1 *a1, struct s_14415bc90_1 *a2)
 {
-    uint32_t v1, v6, v7, v9;
+    uint32_t v1, v7, v8, v10;
     void *v2;
-    uint64_t v3, v4;
+    uint64_t v3, v4, v6;
     struct s_14415bc90_32 *v5;
-    struct s_14415bc90_33 *v8;
+    struct s_14415bc90_33 *v9;
 
     v1 = a2->f0x4_32;
     if (!((v1 >> 12) & 1)) {
-        return;
+        return v1;
     }
     v2 = (void *)a2 + 8;
     v3 = (v1 >> 5) & 0x3f;
@@ -24,26 +24,26 @@ void sub_14415bc90(struct s_14043b460_1 *a1, struct s_14415bc90_1 *a2)
     v5 = v2 + (v4 << 2) + (v3 << 2);
     for (;;) {
         if (v5->f0x0_32 != 0x772ebd7e) goto continue_14415bcc9;
-        sub_14043b460(v5, a1, 3, 4);
-        v6 = a2->f0x4_32;
-        if ((v6 >> 12) & 1) {
-            v4 = v6 & 0x1f;
-            v3 = (v6 >> 5) & 0x3f;
+        v6 = sub_14043b460(v5, a1, 3, 4);
+        v7 = a2->f0x4_32;
+        if ((v7 >> 12) & 1) {
+            v4 = v7 & 0x1f;
+            v3 = (v7 >> 5) & 0x3f;
             break;
         }
-        return;
+        return v6;
     continue_14415bcc9:
-        v7 = v5->f0x4_32;
-        if (v7 <= 8191) break;
-        v5 = (void *)v5 + ((uint64_t)(v7 >> 13) << 2) + 8;
+        v8 = v5->f0x4_32;
+        if (v8 <= 8191) break;
+        v5 = (void *)v5 + ((uint64_t)(v8 >> 13) << 2) + 8;
     }
-    v8 = v2 + (v4 << 2) + (v3 << 2);
-    while (v8->f0x0_32 != 0x5ae1d944) {
-        v9 = v8->f0x4_32;
-        if (v9 <= 8191) {
-            return;
+    v9 = v2 + (v4 << 2) + (v3 << 2);
+    while (v9->f0x0_32 != 0x5ae1d944) {
+        v10 = v9->f0x4_32;
+        if (v10 <= 8191) {
+            return v10;
         }
-        v8 = (void *)v8 + ((uint64_t)(v9 >> 13) << 2) + 8;
+        v9 = (void *)v9 + ((uint64_t)(v10 >> 13) << 2) + 8;
     }
-    sub_14043b460(v8, (void *)a1 + 16, 3, 4); return;
+    return sub_14043b460(v9, (void *)a1 + 16, 3, 4);
 }

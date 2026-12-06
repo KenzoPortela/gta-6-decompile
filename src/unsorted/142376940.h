@@ -22,7 +22,7 @@ extern uint8_t g_14752599d[];
 extern uint8_t g_14752599e[];
 extern uint8_t g_14752599f[];
 
-void sub_142376940(void);
+uint64_t sub_142376940(void);
 
 #ifdef __cplusplus
 }

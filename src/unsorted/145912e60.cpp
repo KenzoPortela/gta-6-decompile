@@ -17,9 +17,9 @@ void class_146401f40::vf19()
 
     sub_145912f30(this);
     v1 = *(ptr_u *)(*(uint64_u *)(this->f0x28_64 + 56) + 152);
-    v2 = *(uint8_t *)(((char *)(v1)) + *(uint8_t *)&g_14a95df30 + 192);
+    v2 = *(uint8_t *)(v1 + *(uint8_t *)&g_14a95df30 + 192);
     if (v2 != 255) {
-        v3 = ((struct s_14153c960_0 *)(*(ptr_u *)(((char *)(v1)) + ((uint64_t)v2 << 3) + 16)));
+        v3 = *(ptr_u *)(v1 + ((uint64_t)v2 << 3) + 16);
         if (v3 != NULL) {
             local_48 = u128(0x3f80000000000000, 0x0);
             sub_14153ca80(v3, 0x1a53c632, &local_48);
@@ -36,6 +36,6 @@ void class_146401f40::vf19()
 
 void sub_145912f30(struct class_146401f40 *a1)
 {
-    sub_140a63270(((char *)((void *)a1)) + 288);
-    sub_140a63270(((char *)((void *)a1)) + 296); return;
+    sub_140a63270((void *)a1 + 288);
+    sub_140a63270((void *)a1 + 296); return;
 }

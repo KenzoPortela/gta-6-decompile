@@ -15,7 +15,7 @@ struct s_1402b2330_0;
 struct s_140004ce0_1;
 struct s_140004ce0_1;
 
-uint64_t sub_145030dd0(struct s_145030dd0_0 *a1, struct s_145030dd0_1 *a2, struct s_145030dd0_2 *a3, struct s_145030dd0_3 *a4);
+void sub_145030dd0(struct s_145030dd0_0 *a1, struct s_145030dd0_1 *a2, struct s_145030dd0_2 *a3, struct s_145030dd0_3 *a4);
 uint64_t class_14638d570__vf4(uint64_t a1, void *a2);
 
 #ifdef __cplusplus

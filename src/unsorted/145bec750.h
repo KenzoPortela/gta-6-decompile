@@ -25,7 +25,7 @@ struct s_142401230_0;
 struct s_145bec7d0_1;
 
 struct s_145bec750_0 *sub_145bec750(struct s_145bec750_0 *a1, struct s_145bec7d0_1 *a2);
-int32_t sub_145bec7d0(struct s_145bec7d0_0 *a1, struct s_145bec7d0_1 *a2);
+void sub_145bec7d0(struct s_145bec7d0_0 *a1, struct s_145bec7d0_1 *a2);
 
 #ifdef __cplusplus
 }

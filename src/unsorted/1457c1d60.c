@@ -20,8 +20,9 @@ void sub_1457c1d60(struct class_146409f00 *a1, uint32_t a2, uint128_t a3, uint12
 {
     struct s_140c181f0_0 *v1;
     uint64_t v2;
-    uint128_t v3;
-    v256_t v4, v5, v6, v7;
+    void *v3;
+    uint128_t v4;
+    v256_t v5, v6, v7, v8;
     uint8_t local_248[136];
     uint8_t local_1b8[21];
     uint8_t local_1a0[76];
@@ -40,31 +41,32 @@ void sub_1457c1d60(struct class_146409f00 *a1, uint32_t a2, uint128_t a3, uint12
     if ((uint8_t)sub_1457c1f90(a3, a4) != 0) {
         *(uint32_u *)&local_248[112] = (uint32_t)sub_141798a60(a1, a3, a4);
     }
+    v3 = (void *)a1 + 1472;
     *(uint64_u *)&local_1b8[13] = a1->f0x10d_64;
     *(uint128_t *)local_1b8 = *(uint128_t *)((void *)a1 + 256);
     sub_1453c60b0(local_1a0, (void *)a1 + 280);
     *(uint64_u *)&local_1a0[24] = a1->f0x130_64;
     *(uint8_t *)&local_248[94] = (uint8_t)sub_140c181f0(v1, 0) ^ 1;
     *(uint32_u *)&local_248[120] = *(uint32_u *)&local_248[120] | 0x4000010;
-    v3 = *(uint128_u *)&local_248[12];
-    v4 = *(v256_u *)&local_248[32];
+    v4 = *(uint128_u *)&local_248[12];
+    v5 = *(v256_u *)&local_248[32];
     *(uint64_u *)local_148 = *(uint64_u *)local_248;
     *(uint32_u *)&local_148[8] = *(uint32_u *)&local_248[8];
-    *(uint128_u *)&local_148[12] = v3;
-    *(v256_u *)&local_148[32] = v4;
+    *(uint128_u *)&local_148[12] = v4;
+    *(v256_u *)&local_148[32] = v5;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    v5 = *(v256_u *)&local_248[72];
-    v6 = *(v256_u *)&local_248[104];
+    v6 = *(v256_u *)&local_248[72];
+    v7 = *(v256_u *)&local_248[104];
     *(uint64_u *)&local_148[64] = *(uint64_u *)&local_248[64];
-    *(v256_u *)&local_148[72] = v5;
-    *(v256_u *)&local_148[104] = v6;
+    *(v256_u *)&local_148[72] = v6;
+    *(v256_u *)&local_148[104] = v7;
     sub_145072400(local_b8, local_1b8);
-    v7 = *(v256_u *)&local_1a0[40];
+    v8 = *(v256_u *)&local_1a0[40];
     *(uint32_u *)&local_b8[96] = *(uint32_u *)&local_1a0[72];
-    *(v256_u *)&local_b8[64] = v7;
-    sub_14179b2e0((void *)a1 + 1472, v1, local_148, 1032);
+    *(v256_u *)&local_b8[64] = v8;
+    sub_14179b2e0(v3, v1, local_148, 1032);
     a1->f0x500_32 = 0;
     return;
 }

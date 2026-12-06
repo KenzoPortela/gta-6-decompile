@@ -38,5 +38,6 @@ void sub_1445d1480(struct s_1445d1480_0 *a1, uint8_t a2)
         sub_14503e5c0(v3);
     }
     v3->f0xa0_8 = v3->f0xa0_8 | 2;
-    sub_14503e5c0(v3); return;
+    v1 = v3;
+    sub_14503e5c0(v1); return;
 }

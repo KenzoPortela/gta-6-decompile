@@ -5,8 +5,8 @@
 
 void sub_1450f75c0(void *a1)
 {
-    void *v1;
-    uint64_t v2, v3, v4, v5, v6;
+    void *v1, *v2, *v4;
+    uint64_t v3, v5, v6, v7;
 
     if (*(uint64_u *)&g_149e1dac0 != *(uint64_u *)&g_149e1dad0) {
         return;
@@ -15,17 +15,18 @@ void sub_1450f75c0(void *a1)
     if (*(uint8_t *)v1 == 0) {
         return;
     }
-    v2 = *(uint8_t *)a1;
+    v2 = a1 + 16;
+    v3 = *(uint8_t *)a1;
     do {
-        v3 = (uint64_t)a1 + 16 + v2 * 24;
-        v4 = *(uint64_u *)(v3 + 8);
-        v5 = *(uint64_u *)(v3 + 16) + v4 - 1;
-        v6 = v4 & 0xffffffffffffffc0;
+        v4 = v2 + v3 * 24;
+        v5 = *(uint64_u *)(v4 + 8);
+        v6 = *(uint64_u *)(v4 + 16) + v5 - 1;
+        v7 = v5 & 0xffffffffffffffc0;
         do {
-            __unknown("unlifted clwb mem=read",   v6);
-            v6 = v6 + 64;
-        } while (v6 <= v5);
-        v2 = v2 + 1;
-    } while (v2 < *(uint8_t *)v1 + (uint64_t)*(uint8_t *)a1);
+            __unknown("unlifted clwb mem=read",   v7);
+            v7 = v7 + 64;
+        } while (v7 <= v6);
+        v3 = v3 + 1;
+    } while (v3 < *(uint8_t *)v1 + (uint64_t)*(uint8_t *)a1);
     return;
 }

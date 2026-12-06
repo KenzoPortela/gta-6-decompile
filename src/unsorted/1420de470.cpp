@@ -19,7 +19,7 @@ uint64_t class_14661f330::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = sub_144e6ea40(v1->f0x9c_32);
         if (v2 != 0) {
-            sub_1404dccd0(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v2))))), &local_28, 0xe9284407);
+            sub_1404dccd0(sub_144e6e9f0(v2), &local_28, 0xe9284407);
             v3 = this->f0x14_32;
             local_38 = local_28;
             v4 = sub_140d7f840(v1, &local_38, v3);

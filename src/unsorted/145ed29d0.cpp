@@ -17,10 +17,10 @@ int32_t class_1463c9130::vf32(uint32_t a2, struct s_1400189b0_35 *a3)
     if (a3 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(a3, 34)(a3, this->f0x10_64, 0)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 34))(a3, this->f0x10_64, 0)   != 0) {
         return v1;
     }
-    if ((int32_t)VCALL(a3, 3)(a3)   > 456) {
+    if (((int32_t (*)(FD_ANYARGS))VCALL(a3, 3))(a3)   > 456) {
         return v1;
     }
     v2 = a3->f0x10_32;
@@ -34,7 +34,7 @@ int32_t class_1463c9130::vf32(uint32_t a2, struct s_1400189b0_35 *a3)
         return v1;
     }
     if (v2 == 125) {
-        return sub_1430af4f0(((struct s_141667fe0_0 *)(this)), 1, __noarg, __noarg);
+        return sub_1430af4f0(this, 1, __noarg, __noarg);
     }
     return 0;
 }

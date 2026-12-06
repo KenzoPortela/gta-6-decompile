@@ -8,15 +8,15 @@
 #include "unsorted/145efa950.h"
 #include "unsorted/145efa970.h"
 
-void sub_143bb72e0(void)
+struct s_145efa970_0 *sub_143bb72e0(void)
 {
     struct s_145efa970_0 *v1;
 
-    v1 = (struct s_145efa970_0 *)sub_144d9c160(64);
+    v1 = (struct s_145efa970_0 *)sub_144d9c160(64, 4);
     if (v1 != NULL) {
         sub_143bb7320(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_143bb7310(uint64_t a1, struct s_145efa970_0 *a2)

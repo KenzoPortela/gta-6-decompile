@@ -20,7 +20,7 @@ extern "C" {
 struct class_1463cd390;
 struct s_14000e2a0_36;
 
-uint128_t sub_1451c2a40(struct s_1451c2a40_0 *a1, void *a2, struct s_1451c2a40_2 *a3, uint8_t a4, uint8_t a5, uint8_t a6, uint8_t a7);
+void sub_1451c2a40(struct s_1451c2a40_0 *a1, void *a2, struct s_1451c2a40_2 *a3, uint8_t a4, uint8_t a5, uint8_t a6, uint8_t a7);
 
 #ifdef __cplusplus
 }

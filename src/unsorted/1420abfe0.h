@@ -11,7 +11,7 @@ struct s_140857930_34;
 
 extern uint32_t g_14a95e68c;
 
-float sub_1420abfe0(struct s_1420abfe0_0 *a1);
+void sub_1420abfe0(struct s_1420abfe0_0 *a1);
 
 #ifdef __cplusplus
 }

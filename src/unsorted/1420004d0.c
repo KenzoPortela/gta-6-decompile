@@ -71,13 +71,13 @@ int32_t sub_1420004d0(struct s_1420004d0_0 *a1, uint32_t a2)
         v9 = 0.0f;
     } else {
         v10 = (void *)sub_144dd1490(v3->f0x20_64, v3->f0x38_64);
-        v9 = as_f32((uint32_t)VCALL(v10, 6)(v10));
+        v9 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v10, 6))(v10));
     }
     if (sub_144dd1490(a1->f0x20_64, a1->f0x38_64) == 0) {
         v11 = 0.0f;
     } else {
         v12 = (void *)sub_144dd1490(a1->f0x20_64, a1->f0x38_64);
-        v11 = as_f32((uint32_t)VCALL(v12, 6)(v12)) * 3.0f;
+        v11 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v12, 6))(v12)) * 3.0f;
     }
     v13 = v3->f0x30_8;
     if (v13 != 4) {

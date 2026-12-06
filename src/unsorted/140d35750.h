@@ -89,7 +89,7 @@ extern uint32_t g_1492e2888;
 
 int8_t sub_140d35750(uint128_t a1);
 void sub_140d35760(uint128_t a1);
-uint128_t sub_140d35770(uint128_t a1);
+void sub_140d35770(void);
 void *sub_140d35ab0(void *a1, uint32_t a2, uint32_t a3);
 int32_t sub_140d35af0(struct s_140d35af0_0 *a1, uint32_t a2, void *a3);
 int8_t sub_140d36010(void *a1, uint32_t a2);

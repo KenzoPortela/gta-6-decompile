@@ -5,25 +5,28 @@
 #include "unsorted/140591410.h"
 #include "unsorted/14402c520.h"
 
-void class_146598670__vf1(uint64_t a1, void *a2)
+int8_t class_146598670__vf1(uint64_t a1, void *a2)
 {
-    uint32_t v1;
+    uint64_t v1, v3;
+    uint32_t v2;
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_14402c650(&local_14);
-    v1 = *(uint32_u *)a2;
-    if (local_14 != v1) {
-        local_18 = v1;
-        sub_14402c660(((uint64_t)((struct class_146209118 *)__noarg)), &local_18);
+    sub_14402c650(&local_14,   &v1);
+    v2 = *(uint32_u *)a2;
+    if (local_14 == v2) {
+        v3 = (v1 & 0xffffffffffffff00) | 1;
+    } else {
+        local_18 = v2;
+        v3 = sub_14402c660((struct class_146209118 *)__noarg, &local_18);
     }
-    return;
+    return v3;
 }
 
-void class_146598670__vf2(uint64_t a1, void *a2)
+void *class_146598670__vf2(uint64_t a1, void *a2)
 {
     sub_14402c650(a2);
-    return;
+    return a2;
 }
 
 float class_146598670::vf8()
@@ -39,7 +42,7 @@ float class_146598670::vf8()
     if (v2 == 0) {
         v3 = as_u32(v1);
     } else {
-        v4 = sub_140591f60(((struct s_1455aabc0_0 *)(*(uint64_u *)&g_14999abf0)), v2);
+        v4 = sub_140591f60(*(uint64_u *)&g_14999abf0, v2);
         if (v4 == 0) {
             v3 = as_u32(v1);
         } else {
@@ -60,10 +63,10 @@ float class_146598670::vf9(float a2)
     return v1;
 }
 
-void sub_14402c620(uint64_t a1, void *a2)
+void *sub_14402c620(uint64_t a1, void *a2)
 {
     sub_14402c640(a2);
-    return;
+    return a2;
 }
 
 void sub_14402c640(void *a1)

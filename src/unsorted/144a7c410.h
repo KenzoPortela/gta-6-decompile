@@ -14,7 +14,7 @@ struct s_140034e90_1;
 #define s_144a7c410_1 class_146699e40
 struct class_146699e40;
 
-uint64_t sub_144a7c410(struct s_144a7c410_0 *a1, struct s_144a7c410_1 *a2, void *a3, uint64_t a4);
+uint64_t sub_144a7c410(struct s_144a7c410_0 *a1, struct s_144a7c410_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

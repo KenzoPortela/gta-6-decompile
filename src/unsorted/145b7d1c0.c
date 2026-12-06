@@ -7,7 +7,7 @@
 #include "unsorted/14317e430.h"
 #include "unsorted/145b7d260.h"
 
-int8_t sub_145b7d1c0(void *a1)
+void sub_145b7d1c0(void *a1)
 {
     uint64_t v1;
     uint8_t local_28[20];
@@ -24,5 +24,5 @@ int8_t sub_145b7d1c0(void *a1)
     if (v1 != 0) {
         sub_1403243e0(*(uint64_u *)&g_146abb718, &g_148008630);
     }
-    return *(uint8_t *)&g_1480086a8 != 0;
+    return;
 }

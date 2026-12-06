@@ -206,13 +206,13 @@ int32_t sub_1453033d0(struct s_1453033d0_0 *a1, uint64_t a2, uint64_t a3, uint64
     }
     v3 = ((uint8_t)a3 ^ 1) | (v1 != 2);
     if (v3 == 0) {
-        if ((uint8_t)VCALL(a1, 31)(a1, a2, v3)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 31))(a1, a2, v3)   != 0) {
             return v2;
         }
         a4 = (uint32_t)a4;
     }
     if ((uint8_t)a4 != 0) {
-        if ((uint8_t)VCALL(a1, 32)(a1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 32))(a1)   != 0) {
             return v2;
         }
     }

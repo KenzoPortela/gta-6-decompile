@@ -47,7 +47,6 @@ _Static_assert(sizeof(struct s_144fb3fc0_32) == 20, "");
 struct class_146629a40;
 #define s_144fb3d90_0 class_1461f7650
 struct class_1461f7650;
-struct s_14004a9e0_33;
 struct s_144fb3f40_0;
 struct s_144fb3f40_0;
 #define s_144fb3fc0_0 class_1461f7650
@@ -57,7 +56,7 @@ float sub_144fb3d10(struct class_146629a40 *a1, uint64_t a2);
 float sub_144fb3d70(struct s_144fb3fc0_0 *a1);
 float sub_144fb3d90(struct s_144fb3d90_0 *a1);
 uint128_t sub_144fb3de0(uint32_t a1);
-struct s_144fb3e40_16 *sub_144fb3e40(uint32_t a1);
+void sub_144fb3e40(uint32_t a1);
 float sub_144fb3e60(uint32_t a1, uint8_t a2);
 float sub_144fb3f40(struct s_144fb3f40_0 *a1);
 void sub_144fb3fa0(struct s_144fb3fa0_0 *a1);

@@ -53,7 +53,7 @@ extern "C" {
 #define s_140e642a0_0 s_140e62850_0
 #define s_140e64670_0 s_140e62850_0
 #define s_140e62b50_0 s_14006aff0_33
-#define s_140e62b50_32 s_140003ab0_36
+#define s_140e62b50_32 s_140001140_32
 #define s_140e62b50_33 s_14006e6b0_32
 #define s_140e62cf0_32 s_140001440_34
 #define s_140e62cf0_33 s_1400019e0_34
@@ -478,11 +478,11 @@ void sub_140e638a0(struct s_140e638a0_0 *a1, struct s_140e638a0_1 *a2, struct s_
 uint64_t sub_140e63960(struct s_140e63960_0 *a1, uint32_t a2, struct s_140e63960_2 *a3);
 void sub_140e63a50(struct s_140e63a50_0 *a1, struct s_140e64c40_1 *a2, struct s_140e63a50_2 *a3);
 void sub_140e63af0(struct s_140e63af0_0 *a1, struct s_140e63af0_1 *a2);
-uint64_t sub_140e63bf0(struct s_140e63bf0_0 *a1, void *a2, void *a3);
+void sub_140e63bf0(struct s_140e63bf0_0 *a1, void *a2, void *a3);
 int8_t sub_140e63d00(struct s_140e63d00_0 *a1);
 void sub_140e63e00(struct s_140e63e00_0 *a1, struct s_140e63e00_1 *a2);
 int32_t sub_140e63f20(struct s_140e63f20_0 *a1, struct s_140e63f20_1 *a2, float a3, float a4);
-uint64_t sub_140e64040(struct s_140e64040_0 *a1, struct s_140e64040_1 *a2, struct s_142ab3460_1 *a3);
+void sub_140e64040(struct s_140e64040_0 *a1, struct s_140e64040_1 *a2, struct s_142ab3460_1 *a3);
 void sub_140e64170(struct s_140e64170_0 *a1, struct s_142ab3460_0 *a2, struct s_140ac7e00_0 *a3);
 void sub_140e642a0(struct s_140e642a0_0 *a1, struct s_140e64c40_1 *a2, struct s_140e642a0_2 *a3);
 void sub_140e64370(uint32_t a1);
@@ -495,7 +495,7 @@ int8_t sub_140e64670(struct s_140e64670_0 *a1);
 void sub_140e646a0(struct s_140e646a0_0 *a1, struct s_140e646a0_1 *a2, float a3, float a4, uint32_t a5);
 int8_t sub_140e647f0(uint32_t a1, uint32_t a2);
 void sub_140e64870(struct s_140e64870_0 *a1, int32_t a2, struct s_140e64870_2 *a3);
-void sub_140e64980(uint32_t a1, uint32_t a2, struct s_140e64980_2 *a3, uint32_t a4, uint64_t a5, uint64_t a6);
+int32_t sub_140e64980(uint32_t a1, uint32_t a2, struct s_140e64980_2 *a3, uint32_t a4, uint64_t a5, uint64_t a6);
 int32_t sub_140e64ac0(uint8_t a1, uint32_t a2, float a3);
 void sub_140e64c40(struct s_140e64c40_0 *a1, struct s_140e64c40_1 *a2, uint32_t a3);
 

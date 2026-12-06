@@ -13,11 +13,11 @@ int8_t sub_1454f6990(void *a1, void *a2, float a3)
 {
     float v1;
     void *v2, *v8, *v9, *v19;
-    uint64_t v3, v10, v11, v23, v24, v25, v26;
-    uint32_t v4, v6, v7, v18, v20, v21, v22, v31;
+    uint64_t v3, v10, v11, v23, v24, v25, v26, v27;
+    uint32_t v4, v6, v7, v18, v20, v21, v22, v32;
     struct s_1454f6990_32 *v5;
-    uint128_t v12, v13, v14, v15, v16, v17, v27, v28, v29;
-    bool v30;
+    uint128_t v12, v13, v14, v15, v16, v17, v28, v29, v30;
+    bool v31, v33;
     uint128_t local_98;
     uint128_t local_88;
     uint64_t local_78;
@@ -79,33 +79,35 @@ int8_t sub_1454f6990(void *a1, void *a2, float a3)
     if (v25 == v23) {
         return 0;
     }
-    v26 = v25 + 16;
+    v26 = v23 + 16;
+    v27 = v25 + 16;
     for (;;) {
-        v27 = v_fsub32x4(*(uint128_t *)(v19 + v26 + 16), *(uint128_u *)a1);
-        v28 = v_shuffle32x4(v_fmul32x4(v27, v27), 0, 0, 1, 2, 7);
-        v29 = v_fadd32x4(v_shuffle32x4(v28, v28, 0, 2, 4, 6), v_shuffle32x4(v28, v28, 1, 3, 5, 7));
-        v30 = v1 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v29, v29, 0, 2, 4, 6), v_shuffle32x4(v29, v29, 1, 3, 5, 7)));
-        v24 = (v24 & 0xffffffffffffff00) | (uint8_t)v30;
-        if (v30) {
+        v28 = v_fsub32x4(*(uint128_t *)(v19 + v27 + 16), *(uint128_u *)a1);
+        v29 = v_shuffle32x4(v_fmul32x4(v28, v28), 0, 0, 1, 2, 7);
+        v30 = v_fadd32x4(v_shuffle32x4(v29, v29, 0, 2, 4, 6), v_shuffle32x4(v29, v29, 1, 3, 5, 7));
+        v31 = v1 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v30, v30, 0, 2, 4, 6), v_shuffle32x4(v30, v30, 1, 3, 5, 7)));
+        v24 = (v24 & 0xffffffffffffff00) | (uint8_t)v31;
+        if (v31) {
             return v24;
         }
         if (v21 != v20) {
-            v31 = v21 + 1;
+            v32 = v21 + 1;
             for (;;) {
-                if (v31 >= v20) {
-                    if (v31 == v20) break;
-                } else if (!sub_overflow_s8(0, *(uint8_t *)(v19 + (uint64_t)(v31 >> 4) * 528 + (v31 & 0xf)))) goto L_b22;
-                v31 = v31 + 1;
+                v33 = v32 == v20;
+                if (v32 >= v20) {
+                    if (v33) break;
+                } else if (!sub_overflow_s8(0, *(uint8_t *)(v19 + (uint64_t)(v32 >> 4) * 528 + (v32 & 0xf)))) goto L_b22;
+                v32 = v32 + 1;
             }
-            v31 = v20;
+            v32 = v20;
         } else {
-            v31 = v20;
+            v32 = v20;
         }
     L_b22:
-        v26 = (uint64_t)(v31 >> 4) * 528 + ((v31 & 0xf) << 5) + 16;
-        if (v26 == v23 + 16) {
+        v27 = (uint64_t)(v32 >> 4) * 528 + ((v32 & 0xf) << 5) + 16;
+        if (v27 == v26) {
             return v24;
         }
-        v21 = v31;
+        v21 = v32;
     }
 }

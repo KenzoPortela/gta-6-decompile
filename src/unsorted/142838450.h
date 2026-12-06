@@ -391,7 +391,7 @@ extern uint8_t g_14a9ada90[];
 
 struct s_142838450_0 *sub_142838450(struct s_142838450_0 *a1);
 void sub_142838bf0(struct s_142838bf0_0 *a1, void *a2);
-uint128_t sub_142838c00(struct s_142838c00_0 *a1);
+void sub_142838c00(struct s_142838c00_0 *a1);
 void sub_142838fe0(struct s_142838fe0_0 *a1);
 
 #ifdef __cplusplus

@@ -9,46 +9,49 @@
 #include "unsorted/145335670.h"
 #include "unsorted/14571fe80.h"
 
-void sub_142bece70(struct s_142bece70_0 *a1, struct class_1462e68f0 *a2)
+int32_t sub_142bece70(struct s_142bece70_0 *a1, struct class_1462e68f0 *a2)
 {
     struct s_142bece70_32 *v1;
     uint16_t v2;
-    void *v3, *v9;
-    uint64_t v4, v5, v8;
-    uint32_t v6, v7;
+    void *v3, *v11;
+    uint64_t v4, v5, v6, v10;
+    uint32_t v7, v8, v9;
     uint64_t local_40;
     uint128_t local_38;
     uint128_t local_28;
 
-    ((struct class_1462e68f0 *)(a2))->vf15(((struct s_1402452f0_33 *)(&local_28)));
+    ((struct class_1462e68f0 *)(a2))->vf15(&local_28);
     local_38 = local_28;
     sub_145335670(&local_38, &local_40);
     v1 = (struct s_142bece70_32 *)a1->f0x40_64;
     v2 = v1->f0x28_16;
     if (v2 == 0) {
-        return;
+        return (uint64_t)v2;
     }
     v3 = (void *)v1->f0x20_64;
     v4 = local_40;
-    v5 = 0;
-    while (*(uint64_u *)(((char *)(v3)) + v5) != v4) {
-        v5 = v5 + 8;
-        if ((uint32_t)v2 << 3 == v5) {
-            return;
+    v5 = (uint32_t)v2 << 3;
+    v6 = 0;
+    while (*(uint64_u *)(v3 + v6) != v4) {
+        v6 = v6 + 8;
+        if (v5 == v6) {
+            return v5;
         }
     }
     ((struct class_1462e6510 *)((struct class_1462e6510 *)a2))->class_14633e180__vf60_off1(0, 0, 0);
     ((struct class_1462e6510 *)((struct class_1462e6510 *)a2))->class_14633e180__vf41_off1(1, 0, 6);
-    v6 = a2->f0x9c_32;
-    v7 = a1->f0x64_32;
-    if (v7 == a1->f0x60_32) {
-        sub_14571fe80(((struct s_140196e10_32 *)(((char *)((void *)a1)) + 96)), (v7 > 1 ? v7 >> 1 : 1) + v7);
-        v8 = a1->f0x64_32;
+    v7 = a2->f0x9c_32;
+    v8 = a1->f0x64_32;
+    if (v8 == a1->f0x60_32) {
+        v9 = v8 >> 1;
+        sub_14571fe80((void *)a1 + 96, (v8 > 1 ? v9 : 1) + v8, (uint8_t)v9);
+        v10 = a1->f0x64_32;
     } else {
-        v8 = v7;
+        v10 = v8;
     }
-    v9 = (void *)a1->f0x68_64;
-    a1->f0x64_32 = v8 + 1;
-    *(uint32_u *)(((char *)(v9)) + ((uint64_t)(uint32_t)v8 << 2)) = v6;
-    return;
+    v11 = (void *)a1->f0x68_64;
+    v5 = (uint32_t)v10;
+    a1->f0x64_32 = v10 + 1;
+    *(uint32_u *)(v11 + (v5 << 2)) = v7;
+    return v5;
 }

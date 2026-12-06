@@ -19,24 +19,28 @@
 #include "unsorted/1452b3070.h"
 #include "unsorted/1452d5180.h"
 
-void class_14662bba0::vf2()
+uint64_t class_14662bba0::vf2()
 {
-    struct s_1404df270_32 *v1;
-    uint128_t v2;
+    void *v1;
+    uint128_t v2, v5;
+    uint64_t v3;
+    struct s_1404df270_32 *v4;
 
     sub_1404df420(this);
     sub_1404df350(this);
-    this->f0x720_32 = (uint32_t)sub_1404df2f0(((struct s_1400016d0_33 *)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))))), ((struct s_140004c80_0 *)(((char *)((void *)this)) + 1768)));
-    v1 = (struct s_1404df270_32 *)this->f0x40_64;
-    if (v1->f0xa2_16 == 0xffff) {
-        return;
+    v1 = ((char *)((void *)this)) + 1768;
+    v2 = ((float (*)(FD_ANYARGS))sub_1404df2f0)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))), v1,   &v3);
+    this->f0x720_32 = v2;
+    v4 = (struct s_1404df270_32 *)this->f0x40_64;
+    if (v4->f0xa2_16 == 0xffff) {
+        return v3;
     }
     if (this->f0x724_8 != 0) {
-        v2 = 0x3f800000;
+        v5 = 0x3f800000;
     } else {
-        v2 = 0;
+        v5 = 0;
     }
-    sub_144ebeeb0(v1, 0x5a7f5642, v2); return;
+    return sub_144ebeeb0(v4, 0x5a7f5642, v5);
 }
 
 float sub_1404df2f0(struct s_14083c210_0 *a1, struct s_1404df2f0_1 *a2)

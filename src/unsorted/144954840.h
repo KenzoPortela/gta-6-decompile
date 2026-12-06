@@ -34,10 +34,10 @@ struct s_14001cf40_32;
 struct s_14001cf40_32;
 
 int8_t sub_144954840(struct s_144954840_0 *a1);
-void sub_1449548b0(struct s_1449548b0_0 *a1, void *a2);
-void sub_144954b70(struct s_144954b70_0 *a1, void *a2);
+uint64_t sub_1449548b0(struct s_1449548b0_0 *a1, void *a2);
+uint64_t sub_144954b70(struct s_144954b70_0 *a1, void *a2);
 void sub_144954f70(uint64_t a1, void *a2);
-void sub_144955090(struct s_144955090_0 *a1, struct s_144955090_1 *a2, struct s_144955090_2 *a3);
+uint64_t sub_144955090(struct s_144955090_0 *a1, struct s_144955090_1 *a2, struct s_144955090_2 *a3);
 
 #ifdef __cplusplus
 }

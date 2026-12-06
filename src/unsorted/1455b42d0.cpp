@@ -14,7 +14,7 @@ struct class_1466d3e00 *class_1466d3e00::ctor(struct s_1400548c0_2 *a2, struct s
 
     self->f0x8_64 = 0;
     self->f0x10_8 = 1;
-    self->vt = ((struct class_1466d3e00_vtbl *)((void *)&g_1466d3e00));
+    self->vt = (void *)&g_1466d3e00;
     v1 = a2->f0x0_64;
     if (v1 != 0) {
         ((fn_t)a2->f0x10_64)(((uint64_t)self + 39) & 0xfffffffffffffff0, v1, a3);

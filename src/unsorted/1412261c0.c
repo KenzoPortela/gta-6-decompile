@@ -3,11 +3,10 @@
 #include "unsorted/1412261c0.h"
 #include "unsorted/140078fe0.h"
 
-float sub_1412261c0(struct s_1412261c0_0 *a1, float a2, float a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint32_t a10)
+void sub_1412261c0(struct s_1412261c0_0 *a1, float a2, float a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint32_t a10)
 {
     uint32_t v1, v2, v3, v4, v5, v6;
     uint64_t v7, v8, v9;
-    float v10;
 
     v1 = a5;
     v2 = a6;
@@ -30,8 +29,7 @@ float sub_1412261c0(struct s_1412261c0_0 *a1, float a2, float a3, float a4, uint
     a1->f0x29_8 = 0.5f > (float)(int32_t)((uint32_t)v8 & 0x7fffff) * 1.1920929e-7f;
     v9 = (uint64_t)(uint32_t)v8 * 0x5cdcfaa7 + (v8 >> 32);
     *(uint64_u *)&g_14ab7ef38 = v9;
-    v10 = (float)(int32_t)((uint32_t)v9 & 0x7fffff) * 1.1920929e-7f;
-    a1->f0x2a_8 = 0.5f > v10;
+    a1->f0x2a_8 = 0.5f > (float)(int32_t)((uint32_t)v9 & 0x7fffff) * 1.1920929e-7f;
     a1->f0x28_8 = 1;
-    return v10;
+    return;
 }

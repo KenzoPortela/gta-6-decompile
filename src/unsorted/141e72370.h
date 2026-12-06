@@ -232,7 +232,7 @@ extern uint32_t g_14aa282d0;
 extern uint16_t g_14aa282d4;
 extern uint8_t g_14aa282d6;
 
-void sub_141e72370(void);
+int32_t sub_141e72370(void);
 
 #ifdef __cplusplus
 }

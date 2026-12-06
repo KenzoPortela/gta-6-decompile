@@ -300,7 +300,7 @@ extern uint32_t g_148562678;
 
 void sub_1427c0400(void);
 uint64_t sub_1427c1500(void);
-void sub_1427c15a0(struct class_14646e7e0 *a1, void *a2, struct s_1427c15a0_2 *a3, uint64_t a4);
+void sub_1427c15a0(struct class_14646e7e0 *a1, void *a2, struct s_1427c15a0_2 *a3);
 int32_t sub_1427c2090(void *a1, uint32_t a2, uint32_t a3);
 
 #ifdef __cplusplus

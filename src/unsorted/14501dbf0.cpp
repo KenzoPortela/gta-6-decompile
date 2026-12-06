@@ -11,12 +11,12 @@ void class_14634d450::ctor()
     struct s_1452e2b10_0 *v1;
     struct s_1452e2b10_0 *v2;
 
-    this->vt = ((struct class_14634d450_vtbl *)((void *)&g_14634d450));
+    this->vt = (void *)&g_14634d450;
     if (this->f0x10_64 != 0) {
-        sub_144fdb1c0(((struct s_140c8d450_0 *)(((char *)((void *)this)) + 8)), 0);
+        sub_144fdb1c0((void *)this + 8, 0);
     }
     if (this->f0x20_64 != 0) {
-        sub_144fdb1c0(((struct s_140c8d450_0 *)(((char *)((void *)this)) + 24)), 0);
+        sub_144fdb1c0((void *)this + 24, 0);
         v1 = (struct s_1452e2b10_0 *)this->f0x20_64;
         if (v1 != NULL) {
             sub_1452e2b10(v1, this->f0x18_16);

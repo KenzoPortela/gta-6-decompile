@@ -3,7 +3,7 @@
 #include "unsorted/1400bc850.h"
 #include "unsorted/144f4b6f0.h"
 
-uint128_t sub_1400bc850(struct s_1400bc850_0 *a1)
+void sub_1400bc850(struct s_1400bc850_0 *a1)
 {
     sub_144f4b6f0(a1);
     sub_144f4b6f0((void *)a1 + 64);
@@ -47,5 +47,5 @@ uint128_t sub_1400bc850(struct s_1400bc850_0 *a1)
     sub_144f4b6f0((void *)a1 + 2496);
     a1->f0xa20_32 = 0;
     *(v256_u *)((void *)a1 + 2560) = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }

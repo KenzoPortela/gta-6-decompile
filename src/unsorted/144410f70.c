@@ -16,7 +16,7 @@ int8_t class_14660df70__vf4(uint64_t a1, struct s_144410f70_1 *a2)
     if (v1 != NULL) {
         v2 = (struct s_144410f70_32 *)sub_14055a9a0(v1 + 8);
         if (v2 != NULL) {
-            if ((uint8_t)VCALL(v2, 0)(v2, 11)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 11)   != 0) {
                 v3 = sub_142de20e0(v2->f0x11c_32, v2->f0x120_64, 0);
                 if ((uint8_t)v3 != 0) {
                     return 1;

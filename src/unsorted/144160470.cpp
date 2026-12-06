@@ -17,8 +17,7 @@ struct class_1465adc00 *class_1465adc00::deleting_dtor(uint32_t a2)
 
     v1 = (struct s_144160470_32 *)this->f0x9e0_64;
     if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
         }
@@ -30,14 +29,14 @@ struct class_1465adc00 *class_1465adc00::deleting_dtor(uint32_t a2)
     }
     this->f0x9d0_32 = 0;
     this->f0x9d8_64 = 0;
-    sub_140424e30(((struct s_1400fbd40_0 *)(((char *)((void *)this)) + 32)));
+    sub_140424e30((void *)this + 32);
     v4 = (struct s_1452e2b10_0 *)this->f0x18_64;
     if (v4 != NULL) {
         sub_1452e2b10(v4, this->f0x10_16);
     }
     this->f0x18_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 240);
     }
     return this;
 }

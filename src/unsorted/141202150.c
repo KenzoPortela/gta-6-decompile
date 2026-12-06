@@ -213,7 +213,7 @@ int32_t sub_141202150(struct s_141202150_0 *a1, struct s_141202150_1 *a2)
                     local_78 = *(uint128_t *)((void *)v2 + 112);
                     sub_144dc3790(&local_78, local_98);
                     v26 = *(uint128_t *)((void *)v20 + 0x2ad0);
-                    v27 = as_f32((uint32_t)VCALL(v20, 22)(v20, local_98));
+                    v27 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v20, 22))(v20, local_98));
                     v20 = (struct s_141202150_37 *)(((uint64_t)v20 & 0xffffffffffffff00) | 1);
                     v28 = v_fsub32x4(*(uint128_t *)local_98, v26);
                     v29 = v_shuffle32x4(v_fmul32x4(v28, v28), 0, 0, 1, 2, 7);
@@ -377,7 +377,7 @@ int8_t sub_141202760(struct s_141202760_0 *a1, struct s_141202760_1 *a2)
     }
     v11 = (void *)v10 + 16;
     if ((uint32_t)sub_1450e52e0(v11, 53) + 0x2710 > v9) {
-        v6 = (struct s_141202760_33 *)sub_1404e2c40(v10->f0xaa8_32);
+        v6 = (struct s_141202760_33 *)sub_1404e2c40(v10->f0xaa8_32, 53);
         if ((void *)v6 == a2) {
             return 1;
         }

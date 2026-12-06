@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/14036cd20.h"
 #include "unsorted/140003340.h"
-#include "unsorted/1401ea720.h"
 #include "unsorted/1401ef860.h"
 #include "unsorted/14036cfa0.h"
 #include "unsorted/1407aa590.h"
@@ -11,12 +10,13 @@
 
 uint64_t sub_14036cd20(void *a1, void *a2, uint64_t a3, void *a4)
 {
-    uint32_t v1, v3, v4, v5, v9, v11, v12, v13, v21, v22, v23;
-    void *v2, *v8, *v10, *v18;
-    uint64_t v6, v7, v14, v15, v17, v24;
-    struct s_1401ef860_0 *v16;
-    struct s_14036d120_1 *v19;
-    struct s_14036d050_0 *v20;
+    uint32_t v1, v3, v4, v5, v9, v11, v12, v13, v22, v24, v25;
+    void *v2, *v8, *v10, *v19;
+    uint64_t v6, v7, v14, v15, v16, v18, v27;
+    struct s_1401ef860_0 *v17;
+    struct s_14036d120_1 *v20;
+    struct s_14036d050_0 *v21;
+    bool v23, v26;
     uint32_t local_90;
     uint32_t local_8c;
     uint64_t local_88;
@@ -78,52 +78,55 @@ uint64_t sub_14036cd20(void *a1, void *a2, uint64_t a3, void *a4)
         v14 = (uint64_t)v11 * 5;
         v15 = (uint64_t)(v12 >> 4) * 80 + ((uint64_t)(v12 & 0xf) << 2);
         if (v15 != v14) {
-            v16 = *(ptr_u *)(local_88 + v6);
-            v17 = v15 + 16;
+            v16 = v14 + 16;
+            v17 = *(ptr_u *)(local_88 + v6);
+            v18 = v15 + 16;
             do {
-                v18 = v10 + v17;
-                sub_1443703b0(local_60, *(uint32_u *)v18, v16);
-                v19 = (struct s_14036d120_1 *)sub_1407aa840(local_70, *(uint32_u *)v18, v16, local_68, local_60);
-                v20 = (struct s_14036d050_0 *)local_78;
-                if (v19 != NULL) {
-                    sub_14036d050(v20, v19);
+                v19 = v10 + v18;
+                sub_1443703b0(local_60, *(uint32_u *)v19, v17);
+                v20 = (struct s_14036d120_1 *)sub_1407aa840(local_70, *(uint32_u *)v19, v17, local_68, local_60);
+                v21 = (struct s_14036d050_0 *)local_78;
+                if (v20 != NULL) {
+                    sub_14036d050(v21, v20);
                 }
-                sub_1443703d0(v20, local_60);
+                sub_1443703d0(v21, local_60);
                 if (v12 == v11) {
-                    v21 = v11;
+                    v22 = v11;
                     goto continue_b25;
                 }
-                v21 = v12 + 1;
+                v22 = v12 + 1;
                 for (;;) {
-                    if (v21 >= v11) {
-                        if (v21 == v11) break;
-                    } else if (!sub_overflow_s8(0, *(uint8_t *)(v10 + (uint64_t)(v21 >> 4) * 80 + (v21 & 0xf)))) goto continue_b25;
-                    v21 = v21 + 1;
+                    v23 = v22 == v11;
+                    if (v22 >= v11) {
+                        if (v23) break;
+                    } else if (!sub_overflow_s8(0, *(uint8_t *)(v10 + (uint64_t)(v22 >> 4) * 80 + (v22 & 0xf)))) goto continue_b25;
+                    v22 = v22 + 1;
                 }
-                v21 = v11;
+                v22 = v11;
             continue_b25:
-                v17 = (uint64_t)(v21 >> 4) * 80 + ((uint64_t)(v21 & 0xf) << 2) + 16;
-                v12 = v21;
-            } while (v17 != v14 + 16);
+                v18 = (uint64_t)(v22 >> 4) * 80 + ((uint64_t)(v22 & 0xf) << 2) + 16;
+                v12 = v22;
+            } while (v18 != v16);
         }
-        v22 = local_90;
-        v23 = local_8c;
+        v24 = local_90;
+        v25 = local_8c;
         v2 = (void *)local_88;
-        if (v23 == v22) {
-            v4 = v22;
+        if (v25 == v24) {
+            v4 = v24;
             goto continue_b34;
         }
-        v4 = v23 + 1;
+        v4 = v25 + 1;
         for (;;) {
-            if (v4 >= v22) {
-                if (v4 == v22) break;
+            v26 = v4 == v24;
+            if (v4 >= v24) {
+                if (v26) break;
             } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 3344 + (v4 & 0xf)))) goto continue_b34;
             v4 = v4 + 1;
         }
-        v4 = v22;
+        v4 = v24;
     continue_b34:
-        v24 = (uint64_t)(v4 >> 4) * 3344 + (v4 & 0xf) * 208;
-        v6 = v24 + 16;
-    } while (v24 != (uint64_t)(*(uint32_u *)local_80 & 0xfffffff) * 3344);
+        v27 = (uint64_t)(v4 >> 4) * 3344 + (v4 & 0xf) * 208;
+        v6 = v27 + 16;
+    } while (v27 != (uint64_t)(*(uint32_u *)local_80 & 0xfffffff) * 3344);
     return v6;
 }

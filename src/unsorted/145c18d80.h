@@ -22,7 +22,7 @@ struct s_145c18db0_1;
 extern const v256_t g_14617ada0;
 extern const uint8_t g_1465b7d70[];
 
-void class_146645d50__vf2_off1(struct s_145c18db0_1 *a1);
+struct class_1465b7d70 *class_146645d50__vf2_off1(struct s_145c18db0_1 *a1);
 
 #ifdef __cplusplus
 }

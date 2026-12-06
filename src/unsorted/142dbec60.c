@@ -4,10 +4,14 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140668d50.h"
 
-void sub_142dbec60(void *a1, struct s_140669080_0 *a2)
+uint64_t sub_142dbec60(void *a1, struct s_140669080_0 *a2)
 {
-    if ((uint32_t)sub_140668f90(sub_140669080(a2, 0, 0)) == 4) {
-        *(uint8_t *)*(uint64_u *)a1 = 1;
+    uint64_t v1;
+
+    v1 = sub_140668f90(sub_140669080(a2, 0, 0));
+    if ((uint32_t)v1 == 4) {
+        v1 = *(uint64_u *)a1;
+        *(uint8_t *)v1 = 1;
     }
-    return;
+    return v1;
 }

@@ -43,7 +43,7 @@ void sub_142e7ba60(struct s_142e7ba60_0 *a1)
     v6 = (struct s_142e7ba60_33 *)sub_1453b1570(*(uint64_u *)(*(uint64_u *)local_2120 + 0x141a8), v5);
     while (v6 != NULL) {
         v7 = v6->f0x48_64;
-        if (((v7 == 0) | ((v6->f0x154_8 & 1) == 0)) != 0) goto continue_142e7bbbc;
+        if (((v7 == 0) | ((v6->f0x154_8 & 1) == 0)) != 0) goto continue_b11;
         v8 = a1->f0x1c_32;
         if (v8 != a1->f0x18_32) {
             v9 = v8;
@@ -65,7 +65,7 @@ void sub_142e7ba60(struct s_142e7ba60_0 *a1)
         }
         a1->f0x1c_32 = v9 + 1;
         *(uint64_u *)(v10 + ((uint64_t)(uint32_t)v9 << 3)) = v7;
-    continue_142e7bbbc:
+    continue_b11:
         v6 = (struct s_142e7ba60_33 *)sub_140740520(v5);
     }
     sub_140740bc0(local_2120);

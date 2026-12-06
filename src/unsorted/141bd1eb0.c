@@ -41,7 +41,7 @@ void sub_141bd1eb0(struct s_141bd1eb0_0 *a1, struct s_141bd1eb0_1 *a2, uint8_t a
             if (v7 != NULL) {
                 do {
                     v8 = (struct s_141bd1eb0_33 *)v7->f0x10_64;
-                    sub_144d9c130(v7);
+                    sub_144d9c130(v7, 24);
                     v4 = v4 - 1;
                     v7 = v8;
                 } while (v7 != NULL);

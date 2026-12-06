@@ -41,12 +41,12 @@ extern uint16_t g_147451fc6;
 extern uint16_t g_147451fc8;
 extern uint64_t g_1474523d8;
 
-void sub_1443a2730(struct s_1443a2730_0 *a1);
+int32_t sub_1443a2730(struct s_1443a2730_0 *a1);
 int32_t sub_1443a2800(struct s_1443a2800_0 *a1);
-void sub_1443a2a00(struct s_1443a2a00_0 *a1);
+uint64_t sub_1443a2a00(struct s_1443a2a00_0 *a1);
 int32_t sub_1443a2a10(uint32_t a1);
 void sub_1443a2a30(struct s_1443a2a30_0 *a1);
-void sub_1443a2a80(struct s_1443a2a80_0 *a1, uint64_t a2);
+uint64_t sub_1443a2a80(struct s_1443a2a80_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus
 }

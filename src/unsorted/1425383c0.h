@@ -83,7 +83,7 @@ extern const uint8_t g_14674efec[];
 
 int8_t class_1461fb3a0__vf1(uint64_t a1, uint32_t a2);
 void *class_1461fb3a0__vf2(uint64_t a1, void *a2);
-void sub_1425387d0(struct class_1461fb3a0 *a1);
+uint64_t sub_1425387d0(struct class_1461fb3a0 *a1);
 uint64_t sub_142538980(struct s_142538980_0 *a1, struct s_142538980_1 *a2);
 void *sub_142538d80(void *a1, void *a2);
 uint64_t sub_142538d90(struct s_142538d90_0 *a1);

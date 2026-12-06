@@ -17,8 +17,8 @@ int8_t class_1464fcb30::vf4(struct s_1400fabc0_1 *a2)
     uint32_t v4;
     struct s_1420448a0_33 *v5;
 
-    v1 = ((uint64_t)(sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32)));
-    v2 = (struct s_14096f9f0_0 *)sub_14047ce60(((struct s_14004dc20_0 *)(a2)), this->f0x14_32);
+    v1 = sub_144e6ea00(a2, this->f0x10_32);
+    v2 = (struct s_14096f9f0_0 *)sub_14047ce60(a2, this->f0x14_32);
     v3 = (struct s_1420448a0_32 *)sub_144f96a30(a2->f0xf8_64);
     if (v1 == 0 || v2 == NULL || v3 == NULL) {
         return 0;

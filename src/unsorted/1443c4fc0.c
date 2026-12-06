@@ -25,7 +25,7 @@ void sub_1443c4fc0(void)
             v5 = v3->f0x18_32;
             *(uint64_u *)&g_149c3e0d0 = *(uint64_u *)&g_149c3e0d0 - v5;
             sub_14041dbe0(v3->f0x8_64, v5);
-            sub_144d9c130(v3);
+            sub_144d9c130(v3, 40);
             v3 = v4;
         }
         v6 = (struct s_1443c4fc0_32 *)v2->f0x10_64;

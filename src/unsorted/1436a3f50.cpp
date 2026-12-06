@@ -17,21 +17,26 @@ int32_t class_1464d0650::vf74()
     if (v2 == 0x1ffff) {
         return 33;
     }
-    v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
+    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
     if (v3 == NULL) {
         return 33;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
-    if (((v4 >> 17) & 0x3ff) != v1 >> 22 || (v5 = v3->f0x30_32, (v4 & v5) != v5)) {
-        v6 = 33;
+    if (((v4 >> 17) & 0x3ff) != v1 >> 22) {
+        v5 = 33;
     } else {
-        v7 = (void *)v3->f0x0_64;
-        if (v7 == NULL) {
-            v6 = 33;
+        v6 = v3->f0x30_32;
+        if ((v4 & v6) != v6) {
+            v5 = 33;
         } else {
-            sub_141986710(*(uint32_u *)(((char *)(v7)) + (uint32_t)v2 * v3->f0x8_32 + 156));
-            v6 = 1;
+            v7 = (void *)v3->f0x0_64;
+            if (v7 == NULL) {
+                v5 = 33;
+            } else {
+                sub_141986710(*(uint32_u *)(v7 + (uint32_t)v2 * v3->f0x8_32 + 156));
+                v5 = 1;
+            }
         }
     }
-    return v6;
+    return v5;
 }

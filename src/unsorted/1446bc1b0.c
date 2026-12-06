@@ -16,7 +16,7 @@
 #include "unsorted/14518c6d0.h"
 #include "unsorted/145c1ae50.h"
 
-void sub_1446bc1b0(struct s_1446bc1b0_0 *a1)
+struct s_145c1ae50_0 *sub_1446bc1b0(struct s_1446bc1b0_0 *a1)
 {
     struct s_145c1ae50_0 *v1;
     struct s_1446bc1b0_33 *v2;
@@ -33,11 +33,11 @@ void sub_1446bc1b0(struct s_1446bc1b0_0 *a1)
 
     v1 = (struct s_145c1ae50_0 *)sub_14096f9f0(a1->f0x0_64, a1->f0x8_32);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v2 = (struct s_1446bc1b0_33 *)sub_145c1ae50(v1, 0);
     if (v2 == NULL) {
-        sub_143394cb0(a1->f0x0_64); return;
+        return sub_143394cb0(a1->f0x0_64);
     }
     v3 = (struct s_1446bc1b0_32 *)a1->f0x0_64;
     v4 = (struct s_1413b7360_1 *)v2->f0x48_64;
@@ -55,7 +55,7 @@ void sub_1446bc1b0(struct s_1446bc1b0_0 *a1)
     v10 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
     v11 = rsqrtps(v10);
     v12 = v_fmul32x4(v_fmul32x4(v11, v11), v10);
-    v13 = (uint32_t)VCALL(v6, 6)(v6, v10, u128(0x4120000041200000, 0x4120000041200000), v12);
+    v13 = ((uint32_t (*)(FD_ANYARGS))VCALL(v6, 6))(v6, v10, u128(0x4120000041200000, 0x4120000041200000), v12);
     v14 = *(ptr_u *)(v2->f0x8_64 + 32);
     v15 = v14->f0x54_32;
     v16 = v14->f0x58_32;
@@ -68,5 +68,5 @@ void sub_1446bc1b0(struct s_1446bc1b0_0 *a1)
     local_98 = v20;
     sub_1451986d0(v2, &local_a0);
     sub_141707f00(v2, local_a0, &local_98, &local_88, &local_78);
-    sub_143394cb0(a1->f0x0_64); return;
+    return sub_143394cb0(a1->f0x0_64);
 }

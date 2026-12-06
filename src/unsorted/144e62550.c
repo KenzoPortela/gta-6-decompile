@@ -3,12 +3,12 @@
 #include "unsorted/144e62550.h"
 #include "unsorted/140014650.h"
 
-void sub_144e62550(struct s_144e62550_0 *a1, float a2, uint8_t a3)
+struct s_144e62550_16 *sub_144e62550(struct s_144e62550_0 *a1, float a2, uint8_t a3)
 {
-    struct s_144e62550_32 *v1;
+    struct s_144e62550_16 *v1;
     float v2, v3;
 
-    v1 = (struct s_144e62550_32 *)a1->f0x0_64;
+    v1 = (struct s_144e62550_16 *)a1->f0x0_64;
     if (v1 == NULL) {
         v2 = f32_max_x86(a2, 0.0f);
     } else {
@@ -34,5 +34,5 @@ void sub_144e62550(struct s_144e62550_0 *a1, float a2, uint8_t a3)
         a1->f0x40_f32 = v2;
         a1->f0x5f_8 = 1;
     }
-    return;
+    return v1;
 }

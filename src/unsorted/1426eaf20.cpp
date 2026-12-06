@@ -5,7 +5,7 @@
 #include "unsorted/1426ea300.h"
 #include "unsorted/145824000.h"
 
-void class_1462145b0::vf140()
+struct class_1462145b0 *class_1462145b0::vf140()
 {
     struct class_1462145b0 *v1;
     uint32_t v2;
@@ -19,5 +19,5 @@ void class_1462145b0::vf140()
         local_10 = this->f0xb8_32;
         ((struct class_1462145b0 *)(v1))->ctor(&local_10, &local_c, v2);
     }
-    return;
+    return v1;
 }

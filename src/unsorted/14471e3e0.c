@@ -21,7 +21,7 @@ void sub_14471e3e0(struct class_14666dee0 *a1)
         if (v3 == NULL) {
             v2 = 2;
         } else {
-            v2 = (uint64_t)((uint8_t)sub_144dd0a60(v3->f0x9c_32) ^ 1) * 5 + 2;
+            v2 = (uint64_t)((uint8_t)sub_144dd0a60(v3->f0x9c_32, 2)   ^ 1) * 5 + 2;
         }
     }
     sub_1458f2e80(a1, v2); return;

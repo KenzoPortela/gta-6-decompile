@@ -7,7 +7,7 @@
 uint128_t class_14628bfd0::vf154()
 {
     if (*(uint8_t *)&g_146a9c634 == 0) {
-        return ((uint128_t)(((uint128_t (*)(FD_ANYARGS))sub_14060d3b0)(this)));
+        return sub_14060d3b0(this);
     }
     return 0x3fc00000;
 }

@@ -5,7 +5,8 @@
 #include "unsorted/140031d50.h"
 #include "unsorted/144e332b0.h"
 
-uint64_t sub_144e33280(struct s_144e332b0_0 *a1, struct s_144e332b0_1 *a2, uint32_t a3, void *a4, uint16_t a5)
+void sub_144e33280(struct s_144e332b0_0 *a1, struct s_144e332b0_1 *a2, uint32_t a3, void *a4, uint16_t a5)
 {
-    return sub_144e332b0(a1, a2, a3, a4, a5, 0, 0);
+    sub_144e332b0(a1, a2, a3, a4, a5, 0, 0);
+    return;
 }

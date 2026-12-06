@@ -8,8 +8,8 @@
 void sub_14211f700(struct s_14211f700_0 *a1)
 {
     uint32_t v1;
-    void *v2, *v4;
-    uint64_t v3, v5;
+    void *v2, *v5;
+    uint64_t v3, v4, v6;
     uint8_t local_f8[232];
 
     *(uint32_u *)&local_f8[128] = 0;
@@ -28,18 +28,19 @@ void sub_14211f700(struct s_14211f700_0 *a1)
     v1 = *(uint32_u *)&local_f8[192];
     if (v1 != 0) {
         v2 = *(ptr_u *)&local_f8[184];
-        v3 = 0;
+        v3 = ((uint64_t)v1 << 2) + ((uint64_t)v1 << 4);
+        v4 = 0;
         for (;;) {
-            v4 = v2 + v3;
-            *(uint32_u *)(v4 + 8) = *(uint32_u *)(v4 + 4);
-            v3 = v3 + 20;
-            if (((uint64_t)v1 << 2) + ((uint64_t)v1 << 4) == v3) break;
+            v5 = v2 + v4;
+            *(uint32_u *)(v5 + 8) = *(uint32_u *)(v5 + 4);
+            v4 = v4 + 20;
+            if (v3 == v4) break;
         }
     }
     a1->f0xa4_32 = 0;
-    v5 = a1->f0xa8_64;
-    if (v5 != 0) {
-        sub_144d9c130(v5);
+    v6 = a1->f0xa8_64;
+    if (v6 != 0) {
+        sub_144d9c130(v6);
     }
     a1->f0xa8_64 = 0;
     a1->f0xa0_32 = 0;

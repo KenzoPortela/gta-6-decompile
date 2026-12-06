@@ -22,7 +22,7 @@ void class_146710b70::vf37()
     struct s_145228090_0 *v5;
     uint64_t local_20;
 
-    v1 = (struct s_144c781e0_32 *)sub_143c43ee0(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
+    v1 = (struct s_144c781e0_32 *)sub_143c43ee0((void *)this + 80);
     if (v1 == NULL) {
         return;
     }
@@ -30,11 +30,11 @@ void class_146710b70::vf37()
     if (v2 == NULL) {
         return;
     }
-    v3 = (struct s_144c781e0_34 *)sub_145050850(v2->f0x754_32, ((void *)(v2->f0x758_64)), 0xa370096);
+    v3 = (struct s_144c781e0_34 *)sub_145050850(v2->f0x754_32, v2->f0x758_64, 0xa370096);
     if (v3 != NULL) {
-        v4 = ((char *)((void *)this)) + 152;
-        if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v4)), 5) != 0) {
-            sub_145100600(((struct s_1403805c0_0 *)(v4)), &local_20);
+        v4 = (void *)this + 152;
+        if ((uint8_t)sub_14503fa60(v4, 5) != 0) {
+            sub_145100600(v4, &local_20);
             v5 = (struct s_145228090_0 *)local_20;
             if (v5 != NULL) {
                 sub_145228090(v5, (__clobbered_rdx & 0xffffffffffffff00) | ((v3->f0x2c_8 & 4) >> 2), 1); return;

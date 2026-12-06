@@ -20,11 +20,11 @@ int32_t class_1465f7970::vf6(void *a2)
         if (v3 == NULL) {
             v2 = 0;
         } else {
-            v4 = *(ptr_u *)(((char *)(v3)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
+            v4 = *(ptr_u *)(v3 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
             if (v4 == NULL) {
                 v2 = 0;
             } else {
-                local_14 = (uint32_t)sub_144f1eaf0(((struct class_1465f7e20 *)(((char *)(v4)) + v1 * *(uint32_u *)&g_14ab73a88)), a2);
+                local_14 = (uint32_t)sub_144f1eaf0(v4 + v1 * *(uint32_u *)&g_14ab73a88, a2);
                 sub_144f1eac0(this->f0x30_64, this->f0xfe_8, &local_14);
                 v2 = local_14;
             }

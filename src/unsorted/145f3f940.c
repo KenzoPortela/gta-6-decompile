@@ -8,7 +8,7 @@ int32_t sub_145f3f940(uint64_t a1, struct s_145f3f940_1 *a2)
 {
     uint64_t v1;
 
-    ((void (*)(FD_ANYARGS))sub_1455f3b70)(  &v1);
+    sub_1455f3b70(  &v1);
     a2->f0x38_8 = (uint32_t)v1 != 0;
     return 0;
 }

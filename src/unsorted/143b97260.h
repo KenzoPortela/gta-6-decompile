@@ -104,7 +104,7 @@ void sub_143b97260(void);
 void sub_143b97270(struct s_143b97270_0 *a1);
 struct class_14659e650 *class_146531508__vf1(void);
 struct class_14659e650 *sub_143b97480(void);
-void sub_143b97490(void);
+struct s_145c63130_0 *sub_143b97490(void);
 void sub_143b974c0(uint64_t a1, struct s_145c63130_0 *a2);
 void sub_143b974d0(uint64_t a1, struct s_143b97270_0 *a2);
 

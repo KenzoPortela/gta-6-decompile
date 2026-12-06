@@ -31,7 +31,7 @@ void *sub_145077900(struct s_145077900_0 *a1, struct s_145077900_1 *a2)
         return NULL;
     }
     v2 = *(ptr_u *)(a2->f0x8_64 + 24);
-    if ((uint8_t)VCALL(v2, 13)(v2)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 13))(v2)   != 0) {
         return NULL;
     }
     if ((uint8_t)sub_1450b1e00(a2) == 0) {

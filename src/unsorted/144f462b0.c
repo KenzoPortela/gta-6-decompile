@@ -74,12 +74,12 @@ void sub_144f462b0(struct s_1400bb540_0 *a1, uint8_t a2, uint64_t a3, uint64_t a
 
 void sub_144f46340(struct s_144f46340_0 *a1)
 {
-    void *v1;
-    uint32_t v2, v6;
-    struct s_144f46340_32 *v3;
-    uint64_t v4, v8;
-    uint128_t v5, v9;
-    struct s_144f46340_33 *v7;
+    void *v1, *v3, *v8;
+    uint32_t v2, v7;
+    struct s_144f46340_32 *v4;
+    uint64_t v5, v10;
+    uint128_t v6, v11;
+    struct s_144f46340_33 *v9;
     uint128_t local_58;
     uint128_t local_48;
 
@@ -89,27 +89,29 @@ void sub_144f46340(struct s_144f46340_0 *a1)
     }
     v2 = a1->f0xc_32;
     if (v2 != 0) {
-        v3 = (struct s_144f46340_32 *)a1->f0x10_64;
-        v4 = (uint64_t)v2 << 6;
+        v3 = v1 + 768;
+        v4 = (struct s_144f46340_32 *)a1->f0x10_64;
+        v5 = (uint64_t)v2 << 6;
         do {
-            v5 = v3->f0x2c_32;
-            local_48 = v_shuffle32x4(v5, v5, 0, 0, 0, 0);
-            sub_144f463f0(v1 + 768, v3, &local_48);
-            v3 = (void *)v3 + 64;
-            v4 = v4 - 64;
-        } while (v4 != 0);
+            v6 = v4->f0x2c_32;
+            local_48 = v_shuffle32x4(v6, v6, 0, 0, 0, 0);
+            sub_144f463f0(v3, v4, &local_48);
+            v4 = (void *)v4 + 64;
+            v5 = v5 - 64;
+        } while (v5 != 0);
     }
-    v6 = a1->f0x1c_32;
-    if (v6 != 0) {
-        v7 = (struct s_144f46340_33 *)a1->f0x20_64;
-        v8 = ((uint64_t)v6 << 4) + ((uint64_t)v6 << 6);
+    v7 = a1->f0x1c_32;
+    if (v7 != 0) {
+        v8 = v1 + 768;
+        v9 = (struct s_144f46340_33 *)a1->f0x20_64;
+        v10 = ((uint64_t)v7 << 4) + ((uint64_t)v7 << 6);
         do {
-            v9 = v7->f0x2c_32;
-            local_58 = v_shuffle32x4(v9, v9, 0, 0, 0, 0);
-            sub_144f463f0(v1 + 768, v7, &local_58);
-            v7 = (void *)v7 + 80;
-            v8 = v8 - 80;
-        } while (v8 != 0);
+            v11 = v9->f0x2c_32;
+            local_58 = v_shuffle32x4(v11, v11, 0, 0, 0, 0);
+            sub_144f463f0(v8, v9, &local_58);
+            v9 = (void *)v9 + 80;
+            v10 = v10 - 80;
+        } while (v10 != 0);
     }
     return;
 }

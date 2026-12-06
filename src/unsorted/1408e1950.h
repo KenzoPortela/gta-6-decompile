@@ -25,7 +25,6 @@ extern "C" {
 #define s_1408e42c0_1 s_14002dec0_36
 #define s_1408e4320_0 s_1408e3690_33
 #define s_1408e4560_0 s_1401bcff0_0
-#define s_1408e4be0_0 s_1401bd0b0_0
 #define s_1408e4e50_0 s_14000b810_32
 #define s_1408e4f50_0 s_140004550_1
 #define s_1408e5280_0 s_140455620_36
@@ -111,7 +110,8 @@ struct s_1408e3690_33;
 struct s_1408e44d0_0;
 struct s_1401bcff0_0;
 struct s_1408e49b0_0;
-struct s_1401bd0b0_0;
+#define s_1408e4be0_0 class_1465b4690
+struct class_1465b4690;
 struct s_1408e4d10_0;
 struct s_1408e4df0_0;
 struct s_14000b810_32;
@@ -167,10 +167,10 @@ void sub_1408e2310(struct class_14647f7a0 *a1);
 uint64_t sub_1408e2410(struct class_146480360 *a1);
 void sub_1408e24e0(struct s_1408e24e0_0 *a1);
 uint64_t sub_1408e24f0(struct s_14020cc20_0 *a1);
-void sub_1408e26b0(struct s_1408e26b0_0 *a1);
+int32_t sub_1408e26b0(struct s_1408e26b0_0 *a1);
 void sub_1408e2870(struct s_1408e2870_0 *a1, struct s_1408e3980_3 *a2);
 void class_1465d26b0__vf3(uint64_t a1, struct s_1408e28d0_1 *a2, void *a3);
-int32_t sub_1408e2970(void *a1, uint32_t a2);
+void sub_1408e2970(void *a1, uint32_t a2);
 int32_t sub_1408e2980(struct s_140214ba0_0 *a1, void *a2);
 void sub_1408e2990(void *a1, struct s_1408e2990_1 *a2);
 void sub_1408e2cb0(struct s_1408e2cb0_0 *a1, struct s_1408e2cb0_1 *a2);
@@ -184,8 +184,8 @@ struct class_1463c7440 *class_1463d8720__vf6(uint64_t a1, uint64_t a2, uint64_t 
 void sub_1408e3b20(struct class_146481d30 *a1, uint32_t a2, void *a3, struct s_1408e3b20_3 *a4);
 void sub_1408e3c50(struct s_1408e3c50_0 *a1, uint64_t a2, struct s_1408e3c50_2 *a3);
 void sub_1408e4190(struct s_1408e4190_0 *a1, void *a2);
-void class_1465d8330__vf1(uint64_t a1, struct s_1408e42c0_1 *a2);
-uint64_t sub_1408e4320(struct s_1408e4320_0 *a1);
+uint64_t class_1465d8330__vf1(uint64_t a1, struct s_1408e42c0_1 *a2);
+void sub_1408e4320(struct s_1408e4320_0 *a1);
 int32_t sub_1408e44d0(struct s_1408e44d0_0 *a1);
 int32_t sub_1408e4560(struct s_1408e4560_0 *a1);
 struct s_1408e49b0_0 *sub_1408e49b0(struct s_1408e49b0_0 *a1);

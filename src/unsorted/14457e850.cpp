@@ -7,7 +7,7 @@
 #include "unsorted/14457e370.h"
 #include "unsorted/14511e760.h"
 
-void class_146633790::vf11(void *a2, void *a3, uint64_t a4)
+uint64_t class_146633790::vf11(void *a2, void *a3, uint64_t a4)
 {
     struct s_14457e850_32 *v1, *v3;
     float v2;
@@ -16,16 +16,15 @@ void class_146633790::vf11(void *a2, void *a3, uint64_t a4)
     uint8_t local_58[32];
 
     *(v256_u *)local_98 = *(v256_t *)&g_14617a100;
-    v1 = ((struct class_1466315c0 *)(*(ptr_u *)a2));
-    v2 = as_f32((uint32_t)VCALL(v1, 40)(v1));
+    v1 = *(ptr_u *)a2;
+    v2 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v1, 40))(v1));
     *(uint32_u *)local_58 = 0x40000000;
     *(uint128_u *)&local_58[4] = 0;
     *(float_u *)&local_58[20] = v2 + v2;
     *(uint64_u *)&local_58[24] = 0;
-    sub_14511e990(((struct s_140185980_3 *)(local_58)), ((struct s_14455fc50_35 *)(local_98)));
+    sub_14511e990(local_58, local_98);
     *(v256_u *)local_78 = *(v256_u *)local_58;
-    sub_1406fe770(((struct class_1466315c0 *)(*(uint64_u *)a2)), (uint32_t)*(uint8_t *)(this->f0x8_64 + 80) + 15, 1, 1);
-    v3 = ((struct class_1466315c0 *)(*(ptr_u *)a2));
-    VCALL(v3, 69)(v3, *(uint64_u *)a3, local_78, a4 + 32, 0xffffffff);
-    return;
+    sub_1406fe770(*(uint64_u *)a2, (uint32_t)*(uint8_t *)(this->f0x8_64 + 80) + 15, 1, 1);
+    v3 = *(ptr_u *)a2;
+    return VCALL(v3, 69)(v3, *(uint64_u *)a3, local_78, a4 + 32, 0xffffffff);
 }

@@ -4,10 +4,10 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_142c2a7f0_0 s_1412d9470_36
+#define s_142c2a860_16 s_141509ef0_0
 #define s_142c2a860_32 s_140001550_32
-#define s_142c2a860_33 s_141509ef0_0
-#define s_142c2a860_34 s_140003a10_33
-#define s_142c2a860_35 s_140003fc0_33
+#define s_142c2a860_33 s_140003a10_33
+#define s_142c2a860_34 s_140003fc0_33
 #define s_142c2a8d0_1 s_141509ef0_0
 #define s_142c2a8d0_32 s_140001550_32
 #define s_142c2a8d0_33 s_140003a10_33
@@ -56,6 +56,7 @@ struct class_14659e650;
 struct s_142c2a720_0;
 struct s_1412d9470_36;
 struct s_141509ef0_0;
+struct s_141509ef0_0;
 struct s_142c2a990_0;
 struct s_142c2aa60_0;
 
@@ -67,15 +68,15 @@ extern uint64_t g_1469cfe60;
 void sub_142c2a720(struct s_142c2a720_0 *a1);
 void sub_142c2a7f0(struct s_142c2a7f0_0 *a1);
 struct class_14659e650 *sub_142c2a850(void);
-void sub_142c2a860(void);
+struct s_142c2a860_16 *sub_142c2a860(void);
 void sub_142c2a8d0(uint64_t a1, struct s_142c2a8d0_1 *a2);
 struct class_14659e650 *sub_142c2a930(void);
-void sub_142c2a940(void);
+struct s_142c2a990_0 *sub_142c2a940(void);
 void sub_142c2a970(uint64_t a1, struct s_142c2a990_0 *a2);
 void sub_142c2a980(uint64_t a1, struct s_142c2a720_0 *a2);
 struct s_142c2a990_0 *sub_142c2a990(struct s_142c2a990_0 *a1);
 struct class_14659e650 *sub_142c2aa10(void);
-void sub_142c2aa20(void);
+struct s_142c2aa60_0 *sub_142c2aa20(void);
 void sub_142c2aa50(uint64_t a1, struct s_142c2aa60_0 *a2);
 struct s_142c2aa60_0 *sub_142c2aa60(struct s_142c2aa60_0 *a1);
 struct class_14659e650 *sub_142c2aa80(void);

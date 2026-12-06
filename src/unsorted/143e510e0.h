@@ -8,7 +8,7 @@ extern "C" {
 
 struct s_140271470_46;
 
-void sub_143e510e0(void);
+struct s_143e51120_0 *sub_143e510e0(void);
 void sub_143e51110(uint64_t a1, struct s_143e51120_0 *a2);
 struct s_143e51120_0 *sub_143e51120(struct s_143e51120_0 *a1);
 

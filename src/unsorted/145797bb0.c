@@ -44,8 +44,8 @@ void sub_145797bb0(struct s_145797bb0_0 *a1, struct class_14650a110 *a2, uint32_
     v11 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7)));
     if (v11 > 6.25f) {
         v12 = f32_min_x86(1.0f / f32_round_floor(f32_sqrt(v11) * 0.6666667f), 0.5f);
+        v13 = insert128(0x3f800000, as_u32(v12), 0, 32);
         if (0.99f > v12) {
-            v13 = insert128(0x3f800000, as_u32(v12), 0, 32);
             do {
                 v14 = (uint32_t)v13;
                 v15 = v_shuffle32x4(v14, v14, 0, 0, 0, 0);

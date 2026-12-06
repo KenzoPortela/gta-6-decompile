@@ -45,7 +45,7 @@ struct s_14405cb60_1;
 struct s_14405cb60_1;
 
 struct s_14405cb60_0 *sub_14405cb60(struct s_14405cb60_0 *a1, struct s_14405cb60_1 *a2, void *a3);
-int32_t sub_14405d110(struct s_14405d110_0 *a1, struct s_14405d110_1 *a2, struct s_14405d110_2 *a3);
+void sub_14405d110(struct s_14405d110_0 *a1, struct s_14405d110_1 *a2, struct s_14405d110_2 *a3);
 
 #ifdef __cplusplus
 }

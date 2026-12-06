@@ -31,9 +31,9 @@ void class_14637d9c0::vf33(struct s_1400016d0_33 *a2, uint32_t a3)
         }
     }
     if (a3 != 0x33202f8f && this->f0x68_32 != 0) {
-        sub_1412482b0(((struct class_14637e0e0 *)(this)), 0);
+        sub_1412482b0(this, 0);
     }
-    sub_141a90f20(((struct class_14637e0e0 *)(this)), 1, 0);
-    sub_141857b00(((struct class_14637e0e0 *)(this)));
-    sub_141248390(((struct class_14637e0e0 *)(this)), a2, a3); return;
+    sub_141a90f20(this, 1, 0);
+    sub_141857b00(this);
+    sub_141248390(this, a2, a3); return;
 }

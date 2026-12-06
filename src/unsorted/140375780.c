@@ -84,7 +84,7 @@ void sub_1403757a0(struct s_1403757a0_0 *a1, struct s_1413cf5b0_1 *a2)
 L_b4:
     v5 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5024;
     v6 = *(uint16_u *)v5;
-    *(uint16_u *)v5 = v6 + 1;
+    *(uint16_u *)v5 = (uint32_t)v6 + 1;
     if (v6 != 0) {
         v4 = (struct s_1403757a0_35 *)&g_14aad4568;
     } else {

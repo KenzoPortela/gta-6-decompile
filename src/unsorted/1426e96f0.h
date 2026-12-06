@@ -32,12 +32,12 @@ extern "C" {
 #define s_1426e9f10_1 s_140001440_32
 #define s_1426e9f10_32 s_14000b5b0_33
 #define s_1426e9f10_33 s_14000b5b0_33
+#define s_1426ea080_32 s_140002320_36
 #define s_1426ea080_33 s_140002320_36
 #define s_1426ea080_34 s_140002320_36
-#define s_1426ea080_35 s_140002320_36
 #define s_1426cf400_1 s_140001440_32
 
-#define s_1426ea080_32 class_1462137f0
+#define s_1426ea080_16 class_1462137f0
 
 struct class_1462137f0;
 struct class_1463b7370;
@@ -48,6 +48,8 @@ struct s_141188200_2;
 struct s_140001440_32;
 struct s_140886cc0_0;
 struct s_140001440_32;
+#define s_1426ea080_16 class_1462137f0
+struct class_1462137f0;
 
 extern const uint8_t g_1462137f0[];
 

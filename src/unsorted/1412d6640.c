@@ -51,7 +51,7 @@ uint64_t sub_1412d6740(uint128_t a1, uint128_t a2, uint128_t a3)
     return ((uint64_t)v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
 }
 
-uint128_t sub_1412d6760(void *a1, float a2)
+void sub_1412d6760(void *a1, float a2)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7;
 
@@ -63,8 +63,7 @@ uint128_t sub_1412d6760(void *a1, float a2)
     v6 = v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v5, v5), v4), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v5, v5);
     if (as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= as_f32((uint32_t)v4)) & as_u32(as_f32((uint32_t)v6) * as_f32((uint32_t)v4))) > a2) {
         v7 = (uint128_t)as_u32(a2);
-        v1 = v_fmul32x4(v_fcmp_olt32x4(0, v4) & v_fmul32x4(v6, v1), v_shuffle32x4(v7, v7, 0, 0, 0, 0));
-        *(uint128_t *)a1 = v1;
+        *(uint128_t *)a1 = v_fmul32x4(v_fcmp_olt32x4(0, v4) & v_fmul32x4(v6, v1), v_shuffle32x4(v7, v7, 0, 0, 0, 0));
     }
-    return v1;
+    return;
 }

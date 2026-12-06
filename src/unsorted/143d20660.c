@@ -6,8 +6,8 @@
 int8_t sub_143d20660(struct s_143d20660_0 *a1)
 {
     uint32_t v1;
-    uint64_t v2, v4;
-    struct s_143d20660_32 *v3;
+    uint64_t v2, v3, v5;
+    struct s_143d20660_32 *v4;
 
     if (a1 == NULL) {
         return 0;
@@ -16,18 +16,19 @@ int8_t sub_143d20660(struct s_143d20660_0 *a1)
     if (v1 == 0) {
         return 0;
     }
-    v2 = 0;
+    v2 = (uint64_t)v1 << 3;
+    v3 = 0;
     do {
-        v3 = *(ptr_u *)((void *)a1 + v2 + 16);
-        if (v3 == NULL) goto continue_b5;
-        if ((uint8_t)VCALL(v3, 0)(v3, 0xad173297)   == 0) goto continue_b5;
-        v4 = VCALL(v3, 0)(v3, 0xad173297);
-        if ((uint8_t)v4 == 0) {
+        v4 = *(ptr_u *)((void *)a1 + v3 + 16);
+        if (v4 == NULL) goto continue_b5;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 0))(v4, 0xad173297)   == 0) goto continue_b5;
+        v5 = VCALL(v4, 0)(v4, 0xad173297);
+        if ((uint8_t)v5 == 0) {
             return 0;
         }
-        return v3->f0x46_8;
+        return v4->f0x46_8;
     continue_b5:
-        v2 = v2 + 8;
-    } while ((uint64_t)v1 << 3 != v2);
+        v3 = v3 + 8;
+    } while (v2 != v3);
     return 0;
 }

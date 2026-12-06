@@ -151,7 +151,7 @@ void sub_1453e5260(struct s_1453e5260_0 *a1, struct s_1453e5260_1 *a2, uint64_t 
             v54 = v8 * v49;
             local_198 = v52;
             local_188 = v4;
-            ((float (*)(FD_ANYARGS))sub_1453b0680)(v53, v54, &local_188, &local_198, v51,   &v55);
+            sub_1453b0680(v53, v54, &local_188, &local_198, v51,   &v55);
             if (!(a2->f0x18_f32 >= 0.0f) || as_f32((uint32_t)v55) > a2->f0x1c_f32) {
                 a2->f0x18_f32 = v54;
                 a2->f0x38_32 = v53;
@@ -194,7 +194,7 @@ void sub_1453e5260(struct s_1453e5260_0 *a1, struct s_1453e5260_1 *a2, uint64_t 
             v69 = a1->f0x1370_32;
             local_1d8 = 0;
             local_1c8 = v4;
-            ((float (*)(FD_ANYARGS))sub_1453b0680)(5, v68, &local_1c8, &local_1d8, v69,   &v70);
+            sub_1453b0680(5, v68, &local_1c8, &local_1d8, v69,   &v70);
             if (!(v65 >= 0.0f) || as_f32((uint32_t)v70) > a2->f0x1c_f32) {
                 v71 = (struct s_1453e5260_35 *)v64->f0x108_64;
                 v72 = v71->f0x3e0_64;
@@ -216,8 +216,8 @@ void sub_1453e5260(struct s_1453e5260_0 *a1, struct s_1453e5260_1 *a2, uint64_t 
             }
         }
         v66 = v66 + 1;
-        if ((uint64_t)v63 == v66) break;
         v64 = (void *)v64 + 272;
+        if ((uint64_t)v63 == v66) break;
     }
     return;
 }

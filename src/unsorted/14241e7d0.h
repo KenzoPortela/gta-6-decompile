@@ -3,11 +3,11 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_14241e7f0_33 s_1400016d0_33
 #define s_14241ec60_0 s_140d8aae0_0
 #define s_14241e7f0_2 s_140f345e0_36
 #define s_14241e7f0_0 s_1400b2080_37
 #define s_14241e7f0_32 s_140003730_35
+#define s_14241e7f0_33 s_14000c2f0_34
 #define s_14241ebd0_1 s_1400fd960_32
 #define s_14241ec60_32 s_1400095a0_32
 #define s_14241ec60_34 s_1400095a0_32

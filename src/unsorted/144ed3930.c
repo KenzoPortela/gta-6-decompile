@@ -9,23 +9,24 @@
 
 int32_t sub_144ed3930(uint32_t a1, void *a2)
 {
-    uint64_t v1, v2;
-    struct s_144ed3930_32 *v3;
+    uint64_t v1, v2, v3;
+    struct s_144ed3930_32 *v4;
 
     if (a1 != 0) {
-        v1 = 0;
+        v1 = (uint64_t)a1 << 3;
         v2 = 0;
+        v3 = 0;
         for (;;) {
-            v3 = *(ptr_u *)(a2 + v1);
-            v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 | (uint8_t)sub_144ed3980(v3->f0xc_32, v3->f0x10_64));
-            v1 = v1 + 8;
-            if ((uint64_t)a1 << 3 == v1) {
-                return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
+            v4 = *(ptr_u *)(a2 + v2);
+            v3 = (v3 & 0xffffffffffffff00) | ((uint8_t)v3 | (uint8_t)sub_144ed3980(v4->f0xc_32, v4->f0x10_64));
+            v2 = v2 + 8;
+            if (v1 == v2) {
+                return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
             }
         }
     }
-    v2 = 0;
-    return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
+    v3 = 0;
+    return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
 }
 
 int8_t sub_144ed3980(uint32_t a1, void *a2)

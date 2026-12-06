@@ -16,10 +16,10 @@
 #include "unsorted/145073c10.h"
 #include "unsorted/145402560.h"
 
-void sub_145bd6440(struct s_145bd6470_0 *a1, struct s_145bd6440_1 *a2)
+uint64_t sub_145bd6440(struct s_145bd6470_0 *a1, struct s_145bd6440_1 *a2)
 {
     sub_145bd6470(a1, a2->f0x8_64);
-    sub_145402560((void *)a1 + 1464); return;
+    return sub_145402560((void *)a1 + 1464);
 }
 
 void sub_145bd6470(struct s_145bd6470_0 *a1, struct s_144d9e2f0_0 *a2)
@@ -42,8 +42,8 @@ void sub_145bd6470(struct s_145bd6470_0 *a1, struct s_144d9e2f0_0 *a2)
         return;
     }
     sub_1403c6660(a2, &local_40);
-    ((int8_t (*)(FD_ANYARGS))sub_1431a8110)(a2,   &v2);
-    ((int8_t (*)(FD_ANYARGS))sub_1403c6620)(a2,   &v3);
+    sub_1431a8110(a2,   &v2);
+    sub_1403c6620(a2,   &v3);
     v4 = (struct s_141c80a00_0 *)sub_140d9b720(sub_145073c10());
     if (v4 == NULL) {
         v4 = (struct s_141c80a00_0 *)sub_1406becf0();

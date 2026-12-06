@@ -1,36 +1,38 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143e4e3c0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/141408da0.h"
 #include "unsorted/14239abd0.h"
 
-void class_14655a4d0__vf13(uint64_t a1, void *a2, struct s_143e4e3d0_1 *a3)
+uint64_t class_14655a4d0__vf13(uint64_t a1, void *a2, struct s_143e4e3d0_1 *a3)
 {
-    sub_143e4e3d0(a2, a3); return;
+    return sub_143e4e3d0(a2, a3);
 }
 
-void sub_143e4e3d0(void *a1, struct s_143e4e3d0_1 *a2)
+uint64_t sub_143e4e3d0(void *a1, struct s_143e4e3d0_1 *a2)
 {
-    void *v1;
-    uint64_t v2, v3;
+    uint64_t v1, v3;
+    void *v2;
 
-    if ((uint8_t)sub_143e4e420(a1, a2) != 0) {
-        return;
+    v1 = sub_143e4e420(a1, a2);
+    if ((uint8_t)v1 != 0) {
+        return v1;
     }
-    v1 = *(ptr_u *)a2->f0x8_64;
-    if (v1 == NULL) {
-        v2 = 0xffffffff;
+    v1 = a2->f0x8_64;
+    v2 = *(ptr_u *)v1;
+    if (v2 == NULL) {
+        v3 = 0xffffffff;
     } else {
-        v3 = VCALL(v1, 1)(v1, *(uint32_u *)&g_1498d4abc);
-        if (v3 == 0) {
-            v2 = 0xffffffff;
+        v1 = VCALL(v2, 1)(v2, *(uint32_u *)&g_1498d4abc);
+        if (v1 == 0) {
+            v3 = 0xffffffff;
         } else {
-            v2 = *(int32_u *)v3;
+            v3 = *(int32_u *)v1;
         }
     }
-    *(uint64_u *)a1 = v2;
-    return;
+    *(uint64_u *)a1 = v3;
+    return v1;
 }
 
 int8_t sub_143e4e420(void *a1, struct s_143e4e420_1 *a2)

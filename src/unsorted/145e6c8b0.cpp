@@ -7,10 +7,10 @@
 
 struct class_146663950 *class_146663950::vf4()
 {
-    struct class_146663950 *v1;
+    struct s_145e6c8b0_16 *v1;
 
-    v1 = (struct class_146663950 *)sub_14130ca10();
-    ((struct class_146663950 *)(v1))->ctor(((struct s_1417731a0_1 *)(((char *)((void *)this)) + 256)));
+    v1 = (struct s_145e6c8b0_16 *)sub_14130ca10();
+    ((struct class_146663950 *)((struct class_146663950 *)v1))->ctor((void *)this + 256);
     v1->f0x7c0_32 = this->f0x7c0_32;
-    return (struct class_146663950 *)v1;
+    return v1;
 }

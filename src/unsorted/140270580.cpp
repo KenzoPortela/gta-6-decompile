@@ -104,7 +104,7 @@ void *class_14667ad00::vf39(void *a2, uint64_t a3)
                         sub_1455db994();
                         v17 = v10->f0x12ea_16;
                         v18 = ((struct s_140003a10_33 *)(*(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3))));
-                        v10->f0x12ea_16 = v17 + 1;
+                        v10->f0x12ea_16 = (uint32_t)v17 + 1;
                         if (v18->f0x8_8 != 0) {
                             v19 = v17;
                         } else {

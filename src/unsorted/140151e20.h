@@ -19,7 +19,7 @@ struct s_140151f80_0;
 
 extern uint64_t g_1499aafd0;
 
-void sub_140151e20(struct s_140151e20_0 *a1, uint32_t a2, struct s_140151f80_0 *a3);
+uint64_t sub_140151e20(struct s_140151e20_0 *a1, uint32_t a2, struct s_140151f80_0 *a3);
 void sub_140151f80(struct s_140151f80_0 *a1);
 
 #ifdef __cplusplus

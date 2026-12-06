@@ -17,10 +17,10 @@ void class_146675920::vf2(struct s_140014c20_0 *a2)
     if (a2->f0x8_32 != 0x10003) {
         return;
     }
-    sub_144ea49f0(((struct s_140034d40_0 *)(*(uint64_u *)(*(uint64_u *)(this->f0x8_64 + 40) + 16))), this->f0x30_32, 1);
+    sub_144ea49f0(*(uint64_u *)(*(uint64_u *)(this->f0x8_64 + 40) + 16), this->f0x30_32, 1);
     v1 = (struct s_144ea4960_34 *)this->f0x28_64;
     if (v1 == NULL) {
-        sub_144ea36a0(((struct class_146675d60 *)(this)));
+        sub_144ea36a0(this);
         return;
     }
     v2 = this->f0x30_32;
@@ -33,6 +33,6 @@ void class_146675920::vf2(struct s_140014c20_0 *a2)
         VCALL(v3, 2)(v3, local_28);
         v3 = v4;
     }
-    sub_144ea36a0(((struct class_146675d60 *)(this)));
+    sub_144ea36a0(this);
     return;
 }

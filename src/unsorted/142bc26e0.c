@@ -7,53 +7,54 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144de8000.h"
 
-void sub_142bc26e0(uint32_t a1)
+uint64_t sub_142bc26e0(uint32_t a1)
 {
     struct s_142bc26e0_32 *v1;
     uint16_t v2;
-    void *v3, *v6, *v10;
-    uint64_t v4;
-    struct s_142bc26e0_33 *v5;
-    uint32_t v7, v8, v11;
-    struct s_142bc26e0_34 *v9;
+    uint64_t v3;
+    struct s_142bc26e0_33 *v4;
+    void *v5, *v9;
+    uint32_t v6, v7, v10;
+    struct s_142bc26e0_34 *v8;
 
     v1 = *(ptr_u *)&g_147bde278;
     v2 = v1->f0x68_16;
     if (v2 == 0) {
-        return;
+        return (uint64_t)v1;
     }
-    v3 = (void *)v1->f0x60_64;
-    v4 = (uint64_t)v2 - 1;
+    v1 = (struct s_142bc26e0_32 *)v1->f0x60_64;
+    v3 = (uint64_t)v2 - 1;
     for (;;) {
-        v5 = *(ptr_u *)(v3 + (v4 << 3));
-        if (v5 == NULL) goto continue_142bc271f;
-        v6 = (void *)v5->f0x8_64;
-        if (v6 == NULL) {
-            v7 = 0;
+        v4 = *(ptr_u *)((void *)v1 + (v3 << 3));
+        if (v4 == NULL) goto continue_142bc271f;
+        v5 = (void *)v4->f0x8_64;
+        if (v5 == NULL) {
+            v6 = 0;
         } else {
-            v7 = *(uint32_u *)(v6 - 4);
+            v6 = *(uint32_u *)(v5 - 4);
         }
-        if (v7 != a1) goto continue_142bc271f;
-        v8 = v5->f0x0_32;
-        v5->f0x0_32 = v8 - 1;
-        if (v8 != 1) {
-            return;
+        if (v6 != a1) goto continue_142bc271f;
+        v7 = v4->f0x0_32;
+        v4->f0x0_32 = v7 - 1;
+        if (v7 != 1) {
+            return (uint64_t)v1;
         }
-        sub_144de8220((void *)v5 + 8);
-        sub_144de8220((void *)v5 + 8);
-        sub_144d9c130(v5);
-        v9 = *(ptr_u *)&g_147bde278;
-        v10 = (void *)v9->f0x60_64;
-        v11 = v9->f0x68_32 - 1;
-        v9->f0x68_16 = v11;
-        *(uint64_u *)(v10 + ((uint64_t)((uint32_t)v4 & 0xffff) << 3)) = *(uint64_u *)(v10 + ((uint64_t)(v11 & 0xffff) << 3));
-        return;
+        sub_144de8220((void *)v4 + 8);
+        sub_144de8220((void *)v4 + 8);
+        sub_144d9c130(v4, 24);
+        v8 = *(ptr_u *)&g_147bde278;
+        v9 = (void *)v8->f0x60_64;
+        v10 = v8->f0x68_32 - 1;
+        v8->f0x68_16 = v10;
+        v1 = *(ptr_u *)(v9 + ((uint64_t)(v10 & 0xffff) << 3));
+        *(ptr_u *)(v9 + ((uint64_t)((uint32_t)v3 & 0xffff) << 3)) = v1;
+        return (uint64_t)v1;
     continue_142bc271f:
-        if (v4 + 1 > 1) {
-            v4 = v4 - 1;
+        if (v3 + 1 > 1) {
+            v3 = v3 - 1;
         } else {
             break;
         }
     }
-    return;
+    return (uint64_t)v1;
 }

@@ -16,7 +16,7 @@ int32_t sub_14053c100(struct s_14053c150_0 *a1)
     }
     v2 = (void *)sub_1452fb8a0(v1->f0x56f0_32, 1);
     if (v2 != NULL) {
-        if ((uint8_t)VCALL(v2, 17)(v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 17))(v2)   != 0) {
             return 0;
         }
     }

@@ -22,7 +22,7 @@ int8_t sub_1410a1c20(struct s_1410a1c20_0 *a1, struct s_1410a1c20_1 *a2)
     uint8_t local_b8[32];
 
     v1 = (void *)a2->f0x188_64;
-    if ((uint8_t)VCALL(v1, 1)(v1, a1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, a1)   == 0) {
         return 0;
     }
     v2 = a1->f0x155_8;

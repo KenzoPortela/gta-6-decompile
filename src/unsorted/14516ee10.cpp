@@ -8,10 +8,10 @@
 int32_t class_14667f140::vf11()
 {
     uint16_t v1;
-    uint32_t v2, v7, v8, v10;
+    uint32_t v2, v8, v9, v11;
     struct s_14516ee10_32 *v3;
-    uint64_t v4, v5;
-    int32_t v6, v9, v11, v12, v13, v14, v15, v16;
+    uint64_t v4, v5, v6;
+    int32_t v7, v10, v12, v13, v14, v15, v16, v17;
     uint32_t local_48;
     uint32_t local_44;
 
@@ -24,39 +24,40 @@ int32_t class_14667f140::vf11()
         if (v1 == 1) {
             return v2;
         }
-        v4 = 0;
+        v4 = (uint64_t)v1 - 2;
+        v5 = 0;
         for (;;) {
-            v5 = v4 + 1;
-            v6 = -v2;
-            v7 = f32_to_i32_trunc(*(float_u *)(((char *)((void *)v3)) + (v5 << 5) + 20));
-            v8 = v6 < 0 ? v2 : (uint32_t)v6;
-            local_48 = v8;
-            v9 = -v7;
-            v10 = v9 < 0 ? v7 : (uint32_t)v9;
-            local_44 = v10;
-            if (v8 <= v10) {
-                v11 = v8;
-                v12 = v10;
+            v6 = v5 + 1;
+            v7 = -v2;
+            v8 = f32_to_i32_trunc(*(float_u *)((void *)v3 + (v6 << 5) + 20));
+            v9 = v7 < 0 ? v2 : (uint32_t)v7;
+            local_48 = v9;
+            v10 = -v8;
+            v11 = v10 < 0 ? v8 : (uint32_t)v10;
+            local_44 = v11;
+            if (v9 <= v11) {
+                v12 = v9;
+                v13 = v11;
             } else {
                 sub_144f67a40(&local_48, &local_44);
-                v11 = local_48;
-                v12 = local_44;
+                v12 = local_48;
+                v13 = local_44;
             }
-            if (v11 == 0) {
-                v13 = v12;
+            if (v12 == 0) {
+                v14 = v13;
             } else {
                 do {
-                    v13 = v11;
-                    v14 = v12 % v11;
-                    v11 = v14;
-                    v12 = v13;
-                } while (v11 != 0);
+                    v14 = v12;
+                    v15 = v13 % v12;
+                    v12 = v15;
+                    v13 = v14;
+                } while (v12 != 0);
             }
-            v15 = v2 * v7;
-            v16 = -v15;
-            v2 = (v16 < 0 ? v15 : v16) / v13;
-            if (v4 != (uint64_t)v1 - 2) {
-                v4 = v5;
+            v16 = v2 * v8;
+            v17 = -v16;
+            v2 = (v17 < 0 ? v16 : v17) / v14;
+            if (v5 != v4) {
+                v5 = v6;
             } else {
                 break;
             }

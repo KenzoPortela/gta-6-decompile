@@ -5,12 +5,10 @@
 #include "unsorted/14011c6a0.h"
 #include "unsorted/14048a1e0.h"
 
-uint64_t sub_141fa92f0(struct s_141fa92f0_0 *a1)
+void sub_141fa92f0(struct s_141fa92f0_0 *a1)
 {
-    uint64_t rax;
-    uint64_t v1;
-    uint8_t v2;
-    struct s_14048ab40_0 *v3;
+    uint32_t v1;
+    struct s_14048ab40_0 *v2;
 
     if (a1->f0x23c_8 != 0) {
         v1 = 18;
@@ -49,19 +47,18 @@ uint64_t sub_141fa92f0(struct s_141fa92f0_0 *a1)
     } else if (a1->f0x22b_8 != 0) {
         v1 = 1;
     } else {
-        v2 = a1->f0x22a_8;
-        if (v2 == 0) {
+        if (a1->f0x22a_8 == 0) {
             a1->f0x210_32 = 0xffffffff;
             a1->f0x23e_8 = 0;
-            v3 = (struct s_14048ab40_0 *)a1->f0x178_64;
-            if (v3 != NULL) {
-                return sub_14048ab40(v3);
+            v2 = (struct s_14048ab40_0 *)a1->f0x178_64;
+            if (v2 != NULL) {
+                sub_14048ab40(v2); return;
             }
-            return (rax & 0xffffffffffffff00) | v2;
+            return;
         }
         v1 = 0;
     }
     a1->f0x210_32 = v1;
     a1->f0x23e_8 = 0;
-    return v1;
+    return;
 }

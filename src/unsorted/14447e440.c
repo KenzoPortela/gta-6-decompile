@@ -3,8 +3,11 @@
 #include "unsorted/14447e440.h"
 #include "unsorted/140188910.h"
 
-void sub_14447e440(void *a1, struct s_14447e440_1 *a2)
+void *sub_14447e440(void *a1, struct s_14447e440_1 *a2)
 {
-    *(uint8_t *)*(uint64_u *)a1 = (int32_t)a2->f0x64_32 > 1;
-    return;
+    void *v1;
+
+    v1 = *(ptr_u *)a1;
+    *(uint8_t *)v1 = (int32_t)a2->f0x64_32 > 1;
+    return v1;
 }

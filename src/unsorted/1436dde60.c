@@ -5,8 +5,8 @@
 
 void sub_1436dde60(uint32_t a1, void *a2)
 {
-    uint64_t v1, v2;
-    void *v3;
+    uint64_t v1, v2, v3;
+    void *v4;
 
     v1 = *(uint64_u *)&g_14ab56e38;
     if (v1 == 0) {
@@ -15,14 +15,15 @@ void sub_1436dde60(uint32_t a1, void *a2)
     if (a1 == 0) {
         return;
     }
-    v2 = 0;
+    v2 = (uint64_t)a1 << 3;
+    v3 = 0;
     for (;;) {
-        v3 = *(ptr_u *)(a2 + v2);
-        if (v3 != NULL) {
-            VCALL(v3, 68)(v3, v1);
+        v4 = *(ptr_u *)(a2 + v3);
+        if (v4 != NULL) {
+            VCALL(v4, 68)(v4, v1);
         }
-        v2 = v2 + 8;
-        if ((uint64_t)a1 << 3 == v2) break;
+        v3 = v3 + 8;
+        if (v2 == v3) break;
     }
     return;
 }

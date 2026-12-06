@@ -18,7 +18,7 @@ void sub_14355cb20(void);
 void sub_14355cb80(void);
 void sub_14355cbe0(void);
 void sub_14355cdc0(void);
-uint64_t sub_14355ce40(void);
+void sub_14355ce40(void);
 
 #ifdef __cplusplus
 }

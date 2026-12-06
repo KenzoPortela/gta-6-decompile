@@ -32,7 +32,7 @@ void sub_144b05250(void);
 void sub_144b05260(void);
 void sub_144b05270(void);
 void sub_144b05280(void);
-void sub_144b05290(void);
+uint64_t sub_144b05290(void);
 void sub_144b052a0(void);
 void sub_144b052f0(void);
 void sub_144b05300(void);

@@ -6,13 +6,12 @@
 #include "unsorted/140677900.h"
 #include "unsorted/1408f4670.h"
 
-double sub_140677760(struct class_1465b8c00 *a1)
+void sub_140677760(struct class_1465b8c00 *a1)
 {
     struct s_140677760_35 *v1;
     float v2;
     uint128_t v3, v4, v6, v7;
     void *v5, *v8;
-    uint64_t v9;
     uint8_t local_48[16];
 
     if ((*(uint8_t *)(a1->f0x30_64 + 496) & 4) != 0 || *(uint8_t *)(a1->f0x20_64 + 444) == 1) {
@@ -43,7 +42,6 @@ double sub_140677760(struct class_1465b8c00 *a1)
         a1->f0x1c88_64 = *(uint64_u *)local_48;
         *(uint128_t *)&a1->f0x10_64 = *(uint128_t *)v8;
     }
-    v9 = a1->f0x10_64;
-    a1->f0x1c80_64 = v9;
-    return as_f64(v9);
+    a1->f0x1c80_64 = a1->f0x10_64;
+    return;
 }

@@ -9,8 +9,9 @@ int32_t sub_142033340(void *a1, uint128_t a2, uint128_t a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6;
     int32_t v7, v8, v9, v10;
-    void *v11;
-    uint64_t v12, v13;
+    uint32_t v11, v12;
+    void *v13;
+    uint64_t v14, v15;
     uint128_t local_78;
     uint128_t local_68;
     uint128_t local_58;
@@ -37,18 +38,20 @@ int32_t sub_142033340(void *a1, uint128_t a2, uint128_t a3)
     if (v9 > v10) {
         return 0;
     }
-    v11 = (void *)(((int64_t)v7 << 8) + v9 + *(uint64_u *)(g_1497df868 + ((uint64_t)*(uint32_u *)&g_14877dee0 << 3)));
-    v12 = v7;
+    v11 = v8 + 1;
+    v12 = v10 - v9 + 1;
+    v13 = (void *)(((int64_t)v7 << 8) + v9 + *(uint64_u *)(g_1497df868 + ((uint64_t)*(uint32_u *)&g_14877dee0 << 3)));
+    v14 = v7;
     do {
-        v13 = 0;
+        v15 = 0;
         do {
-            if (*(int8_t *)(v11 + v13) > -1) {
+            if (*(int8_t *)(v13 + v15) > -1) {
                 return 1;
             }
-            v13 = v13 + 1;
-        } while ((uint32_t)(v10 - v9 + 1) != (uint32_t)v13);
-        v12 = v12 + 1;
-        v11 = v11 + 256;
-    } while ((uint32_t)(v8 + 1) != (uint32_t)v12);
+            v15 = v15 + 1;
+        } while (v12 != (uint32_t)v15);
+        v14 = v14 + 1;
+        v13 = v13 + 256;
+    } while (v11 != (uint32_t)v14);
     return 0;
 }

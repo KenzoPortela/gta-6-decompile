@@ -56,12 +56,12 @@
 #include "unsorted/1455bca30.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_141353d40(struct s_141353d50_0 *a1)
+int8_t sub_141353d40(struct s_141353d50_0 *a1)
 {
-    sub_141353d50(a1); return;
+    return sub_141353d50(a1);
 }
 
-void sub_141353d50(struct s_141353d50_0 *a1)
+int8_t sub_141353d50(struct s_141353d50_0 *a1)
 {
     void *v1, *v8, *v11, *v38;
     uint64_t v2, v9, v14, v15, v16, v21, v25, v35, v39, v43, v45, v46;
@@ -131,8 +131,7 @@ void sub_141353d50(struct s_141353d50_0 *a1)
     }
     v7 = ((v5 & 6) != 0) | v5;
     if (((v7 | v6) & 1) == 0) {
-        sub_145003da0();
-        return;
+        return sub_145003da0();
     }
     if ((~v5 & 0x18) == 0) {
         sub_14202e510();
@@ -317,20 +316,20 @@ void sub_141353d50(struct s_141353d50_0 *a1)
         v41 = (struct s_141353d50_54 *)sub_1450cf770();
         v42 = (struct s_141353d50_55 *)v41->f0x8_64;
         if ((v42->f0x10_16 & 0x1f80) != 2432) {
-            if ((uint16_t)(v42->f0x12_16 - 1) >= *(uint16_u *)&g_14a943ab8) goto L_1413544a2;
+            if ((uint16_t)(v42->f0x12_16 - 1) >= *(uint16_u *)&g_14a943ab8) goto L_b61;
             v40->f0x121a4_8 = 1;
             *(uint32_u *)local_108 = 0xffffffff;
             *(uint16_u *)&local_108[4] = 0xffff;
             v43 = (uint64_t)local_108;
         } else {
-            if ((uint16_t)(v42->f0x12_16 - 1) >= *(uint16_u *)&g_14a943ab8) goto L_1413544a2;
+            if ((uint16_t)(v42->f0x12_16 - 1) >= *(uint16_u *)&g_14a943ab8) goto L_b61;
             *(uint16_u *)&local_108[4] = v41->f0x16_16;
             *(uint32_u *)local_108 = v41->f0x12_32;
             v40->f0x121a4_8 = 1;
             v43 = (uint64_t)local_108;
         }
         sub_144dbce00(v40, 0, v42, v43, 259);
-    L_1413544a2:
+    L_b61:
         sub_144ff4a70(local_108);
         *(ptr_u *)&local_108[8] = (void *)sub_145383100;
         v44 = *(ptr_u *)&g_149c3b740;
@@ -350,7 +349,7 @@ void sub_141353d50(struct s_141353d50_0 *a1)
             v50->f0x12741_8 = 0;
             v52 = v50->f0x12742_8;
             v50->f0x12742_8 = v51;
-            sub_14013a8c0();
+            sub_14013a8c0(__noarg);
             sub_144ff4760(*(uint64_u *)(v46 + 528) + 432, 0, 1, v45, 1, 0xffffffff, local_108, 0);
             sub_144e55d80(1.0f);
             sub_1401399d0();
@@ -376,7 +375,7 @@ void sub_141353d50(struct s_141353d50_0 *a1)
             v57->f0x12741_8 = 0;
             v59 = v57->f0x12742_8;
             v57->f0x12742_8 = v58;
-            sub_14013a8c0();
+            sub_14013a8c0(__noarg);
             sub_144ff4760(*(uint64_u *)(v46 + 528) + 384, 0, 1, v45, 1, 0xffffffff, local_108, 0);
             sub_144e55d80(1.0f);
             sub_1401399d0();
@@ -402,7 +401,7 @@ void sub_141353d50(struct s_141353d50_0 *a1)
             v64->f0x12741_8 = 0;
             v66 = v64->f0x12742_8;
             v64->f0x12742_8 = v65;
-            sub_14013a8c0();
+            sub_14013a8c0(__noarg);
             sub_144ff4760(*(uint64_u *)(v46 + 528) + 480, 0, 1, v45, 1, 0xffffffff, local_108, 0);
             sub_144e55d80(1.0f);
             sub_1401399d0();
@@ -429,8 +428,7 @@ void sub_141353d50(struct s_141353d50_0 *a1)
     }
     sub_14202d380();
     if ((~a1->f0x73a0_8 & 0x18) != 0) {
-        sub_145003da0();
-        return;
+        return sub_145003da0();
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -454,13 +452,12 @@ void sub_141353d50(struct s_141353d50_0 *a1)
     v75 = *(ptr_u *)(*(uint64_u *)(sub_144e6b070() + 8) + 40);
     if (v75 != NULL) {
         v76 = (struct s_141353d50_73 *)v75->f0x8_64;
-        if ((uint16_t)(v76->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+        if ((uint16_t)((uint32_t)v76->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             *(uint16_u *)&local_108[4] = v75->f0x16_16;
             *(uint32_u *)local_108 = v75->f0x12_32;
             v74->f0x121a4_8 = 1;
             sub_144dbce00(v74, 0, v76, local_108, 271);
         }
     }
-    sub_145003da0();
-    return;
+    return sub_145003da0();
 }

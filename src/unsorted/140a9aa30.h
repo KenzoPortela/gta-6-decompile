@@ -30,7 +30,7 @@ struct s_140004430_0;
 extern uint8_t g_14a9253d8[];
 
 uint64_t sub_140a9aa30(void);
-void sub_140a9aaa0(void);
+int8_t sub_140a9aaa0(void);
 int8_t sub_140a9aab0(void);
 void sub_140a9aad0(struct s_140a9aad0_0 *a1);
 

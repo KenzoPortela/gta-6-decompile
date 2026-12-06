@@ -22,12 +22,14 @@ _Static_assert(sizeof(struct class_1462fb2f0_vtbl) == 72, "");
     uint64_t f0x10_64;
 struct class_1462fb2f0 { union { struct class_1462fb2f0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1462fb2f0 
 #ifdef __cplusplus
-struct class_1462fb2f0 * ctor(); struct class_1462fb2f0 * deleting_dtor(uint32_t a2); void dtor(); void vf1(); void vf2();
+struct class_1462fb2f0 * ctor(); struct class_1462fb2f0 * deleting_dtor(uint32_t a2); uint64_t vf1(); void dtor(); void vf2();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1462fb2f0) == 24, "");
 
-void sub_1428789f0(void);
+struct class_1462fb2f0;
+
+struct class_1462fb2f0 *sub_1428789f0(void);
 
 #ifdef __cplusplus
 }

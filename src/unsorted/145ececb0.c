@@ -9,7 +9,7 @@ int32_t sub_145ececb0(struct s_145ececb0_0 *a1)
 {
     uint32_t v1;
     struct s_144fa9920_0 *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = a1->f0xc_32;
     if (v1 != 0) {
@@ -17,9 +17,10 @@ int32_t sub_145ececb0(struct s_145ececb0_0 *a1)
         v3 = (uint64_t)v1 * 216;
         for (;;) {
             sub_144fa98f0(v2);
-            if (v3 == 216) break;
             v2 = (void *)v2 + 216;
-            v3 = v3 - 216;
+            v4 = v3 - 216;
+            if (v3 == 216) break;
+            v3 = v4;
         }
     }
     a1->f0xc_32 = 0;

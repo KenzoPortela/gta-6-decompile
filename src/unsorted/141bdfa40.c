@@ -30,9 +30,9 @@ int32_t sub_141bdfa40(struct s_140daac10_0 *a1, void *a2, struct s_141bdfab0_2 *
 
 int32_t sub_141bdfab0(struct s_140daac10_0 *a1, void *a2, struct s_141bdfab0_2 *a3, uint8_t a4)
 {
-    uint64_t v1, v6;
-    uint32_t v2, v4, v10;
-    void *v3, *v5, *v7, *v8, *v9;
+    uint64_t v1, v4, v7;
+    uint32_t v2, v5, v11;
+    void *v3, *v6, *v8, *v9, *v10;
     uint8_t local_89;
     uint8_t local_88[32];
     uint8_t local_68[32];
@@ -47,34 +47,35 @@ int32_t sub_141bdfab0(struct s_140daac10_0 *a1, void *a2, struct s_141bdfab0_2 *
     v2 = a3->f0x24_32;
     if (v2 != 0) {
         v3 = (void *)a3->f0x28_64;
+        v4 = ((uint64_t)v2 << 2) + ((uint64_t)v2 << 3);
         sub_145a4d9c0(local_68, v2);
-        memcpy(*(uint64_u *)&local_68[8], v3, ((uint64_t)v2 << 2) + ((uint64_t)v2 << 3));
+        memcpy(*(uint64_u *)&local_68[8], v3, v4);
         *(uint32_u *)&local_68[4] = v2;
     }
     *(uint128_u *)&local_68[16] = 0;
-    v4 = a3->f0x34_32;
-    if (v4 != 0) {
-        v5 = (void *)a3->f0x38_64;
-        v6 = (uint64_t)v4 << 2;
-        v7 = (void *)sub_144d9c140(4, v6);
-        *(ptr_u *)&local_68[24] = v7;
-        if (v7 == NULL) {
+    v5 = a3->f0x34_32;
+    if (v5 != 0) {
+        v6 = (void *)a3->f0x38_64;
+        v7 = (uint64_t)v5 << 2;
+        v8 = (void *)sub_144d9c140(4, v7);
+        *(ptr_u *)&local_68[24] = v8;
+        if (v8 == NULL) {
             __trap("bp");
         }
-        *(uint32_u *)&local_68[16] = v4;
-        memcpy(v7, v5, v6);
-        *(uint32_u *)&local_68[20] = v4;
+        *(uint32_u *)&local_68[16] = v5;
+        memcpy(v8, v6, v7);
+        *(uint32_u *)&local_68[20] = v5;
     }
-    v8 = (void *)sub_142ed5bf0(a1, &local_89, local_88);
-    if (v8 == NULL) {
-        v9 = (void *)&g_14ab3cd80;
-    } else if ((uint8_t)sub_140daac10(a1, v8) == 0) {
-        VCALL(v8, 3)(v8, 1);
-        v9 = (void *)&g_14ab3cd80;
+    v9 = (void *)sub_142ed5bf0(a1, &local_89, local_88);
+    if (v9 == NULL) {
+        v10 = (void *)&g_14ab3cd80;
+    } else if ((uint8_t)sub_140daac10(a1, v9) == 0) {
+        VCALL(v9, 3)(v9, 1);
+        v10 = (void *)&g_14ab3cd80;
     } else {
-        v9 = v8 + 8;
+        v10 = v9 + 8;
     }
-    v10 = *(uint32_u *)v9;
-    *(uint32_u *)a2 = v10;
-    return v10;
+    v11 = *(uint32_u *)v10;
+    *(uint32_u *)a2 = v11;
+    return v11;
 }

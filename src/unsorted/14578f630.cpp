@@ -14,6 +14,6 @@ struct class_1465e2860 *sub_14578f630(struct s_140b98260_0 *a1, uint32_t a2)
     if (v1 != NULL) {
         ((struct class_1465e2860 *)(v1))->ctor(a2);
     }
-    sub_140b98260(a1, ((struct class_1465e2540 *)(v1)));
+    sub_140b98260(a1, v1);
     return v1;
 }

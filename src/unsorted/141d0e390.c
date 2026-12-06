@@ -4,7 +4,7 @@
 #include "unsorted/141897770.h"
 #include "unsorted/145a8c9d0.h"
 
-uint64_t sub_141d0e390(struct s_141d0e390_0 *a1, struct s_141d0e390_1 *a2)
+void sub_141d0e390(struct s_141d0e390_0 *a1, struct s_141d0e390_1 *a2)
 {
     struct s_141d0e390_1 *v1, *v2, *v3, *v4, *v5, *v6, *v7, *v8, *v9, *v10, *v12, *v14;
     uint8_t v11;
@@ -115,10 +115,10 @@ L_141d0e3e4:
         }
     }
     if (v11 == 0 && (v1->f0x28_8 & 1) == 0) {
-        v1 = (struct s_141d0e390_1 *)sub_145a8c9d0(v9);
+        sub_145a8c9d0(v9);
     }
     a2->f0x38_64 = 0;
     *(uint128_u *)&a2->f0x28_8 = 0;
     *(uint64_u *)&g_149a46d50 = *(uint64_u *)&g_149a46d50 - 1;
-    return (uint64_t)v1;
+    return;
 }

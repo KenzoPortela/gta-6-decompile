@@ -4,7 +4,7 @@
 #include "unsorted/140091ce0.h"
 #include "unsorted/144f1fb10.h"
 
-uint128_t sub_140091c80(struct s_140091c80_0 *a1)
+void sub_140091c80(struct s_140091c80_0 *a1)
 {
     sub_140091ce0(a1);
     sub_144f1fb10((void *)a1 + 144);
@@ -14,5 +14,5 @@ uint128_t sub_140091c80(struct s_140091c80_0 *a1)
     *(v256_u *)((void *)a1 + 186) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 206) = v256(0, 0, 0, 0);
     a1->f0xb9_8 = a1->f0xb9_8 & 0xfc;
-    return 0;
+    return;
 }

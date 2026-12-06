@@ -16,19 +16,19 @@
 
 int8_t sub_142c125a0(struct s_142c125a0_0 *a1)
 {
-    uint32_t v1, v3, v6, v8, v9, v10, v12, v15, v17, v18, v20, v23, v25, v29, v32, v34, v35, v37, v38,
-        v39, v44;
+    uint32_t v1, v3, v6, v8, v9, v10, v12, v15, v17, v18, v20, v23, v25, v29, v32, v34, v35, v37, v39,
+        v40, v45;
     struct s_145307670_0 *v2;
-    uint64_t v4, v13, v30, v41, v43;
-    void *v5, *v7, *v14, *v16, *v19, *v27, *v31, *v33;
+    uint64_t v4, v13, v30, v42, v44;
+    void *v5, *v7, *v14, *v16, *v19, *v27, *v31, *v33, *v38;
     struct s_144fc5850_0 *v11;
     struct s_1400746e0_0 *v21;
     uint128_t v22;
     uint8_t v24, v26;
     struct s_142c06a80_0 *v28;
     struct s_142c125a0_32 *v36;
-    struct s_142c125a0_33 *v40;
-    struct s_142c125a0_34 *v42;
+    struct s_142c125a0_33 *v41;
+    struct s_142c125a0_34 *v43;
     uint32_t local_bc;
     uint8_t local_b8[120];
 
@@ -176,24 +176,25 @@ L_b30:
     if (v37 == 0) {
         return (~a1->f0x48_32 & 0x3fffff) != 0;
     }
-    v38 = v37;
-    v39 = 0;
+    v38 = (void *)(((uint64_t)a1 + 103) & 0xfffffffffffffff0);
+    v39 = v37;
+    v40 = 0;
     do {
-        v40 = (struct s_142c125a0_33 *)sub_1400aea10(v38, v36->f0x30_64, v39);
-        if (v40 == NULL) goto continue_b39;
-        v41 = a1->f0xa8_64;
-        if (v41 == 0) goto continue_b39;
-        v42 = (struct s_142c125a0_34 *)sub_1450d94f0(v40->f0x9c_32);
-        if (v42 == NULL) {
-            v43 = 0;
+        v41 = (struct s_142c125a0_33 *)sub_1400aea10(v39, v36->f0x30_64, v40);
+        if (v41 == NULL) goto continue_b39;
+        v42 = a1->f0xa8_64;
+        if (v42 == 0) goto continue_b39;
+        v43 = (struct s_142c125a0_34 *)sub_1450d94f0(v41->f0x9c_32);
+        if (v43 == NULL) {
+            v44 = 0;
         } else {
-            v43 = (__clobbered_r8 & 0xffffffffffffff00) | v42->f0x64_8;
+            v44 = (__clobbered_r8 & 0xffffffffffffff00) | v43->f0x64_8;
         }
-        ((fn_t)v41)(((uint64_t)a1 + 103) & 0xfffffffffffffff0, v40, v43);
-        v38 = v36->f0x2c_32;
+        ((fn_t)v42)(v38, v41, v44);
+        v39 = v36->f0x2c_32;
     continue_b39:
-        v44 = v39 + 1;
-        v39 = v44;
-    } while (v39 < v38);
+        v45 = v40 + 1;
+        v40 = v45;
+    } while (v40 < v39);
     return (~a1->f0x48_32 & 0x3fffff) != 0;
 }

@@ -21,11 +21,11 @@ int32_t sub_14587cb50(struct s_14587cb50_0 *a1, uint8_t a2)
         v2 = VTCALL(v1, 7)(a1);
     }
     if ((uint8_t)v2 == 0) {
-        if ((uint32_t)VCALL(a1, 5)(a1)   != 1) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1)   != 1) {
             return 7;
         }
     }
-    v3 = (uint32_t)VCALL(a1, 5)(a1);
+    v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1);
     if (v3 - 2 <= 2) {
         return 4;
     }

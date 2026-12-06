@@ -106,7 +106,7 @@ void sub_144555b00(struct s_144555b00_0 *a1)
     return;
 }
 
-void sub_144555b70(struct s_144555b70_0 *a1)
+uint64_t sub_144555b70(struct s_144555b70_0 *a1)
 {
     uint64_t v1;
     void *v2;
@@ -121,5 +121,5 @@ void sub_144555b70(struct s_144555b70_0 *a1)
     sub_145213fe0((uint8_t)v1, (uint32_t)(v1 >> 32), &local_28);
     sub_14241d260(a1, local_38);
     v2 = (void *)a1->f0x40_64;
-    VCALL(v2, 51)(v2); return;
+    return VCALL(v2, 51)(v2);
 }

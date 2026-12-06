@@ -4,10 +4,13 @@
 #include "unsorted/140215840.h"
 #include "unsorted/14546c910.h"
 
-void sub_142b45920(struct class_1463fa7c0 *a1)
+uint64_t sub_142b45920(struct class_1463fa7c0 *a1)
 {
-    if (((uint32_t)a1->f0xd2_16 & 0x1fc) == 0) {
-        return;
+    uint16_t v1;
+
+    v1 = a1->f0xd2_16;
+    if (((uint32_t)v1 & 0x1fc) == 0) {
+        return v1;
     }
-    sub_14546c910(a1, 0); return;
+    return sub_14546c910(a1, 0);
 }

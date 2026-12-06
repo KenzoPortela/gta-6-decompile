@@ -4,6 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_142face80_32 s_140001440_32
+#define s_1440cbe50_0 s_141312a20_38
 
 struct s_142face80_0 {
     uint32_t f0x0_32;
@@ -14,8 +15,9 @@ struct s_142face80_0 {
 _Static_assert(sizeof(struct s_142face80_0) == 16, "");
 
 struct s_142face80_0;
+struct s_141312a20_38;
 
-void sub_142face80(struct s_142face80_0 *a1);
+struct s_1440cbe50_0 *sub_142face80(struct s_142face80_0 *a1);
 
 #ifdef __cplusplus
 }

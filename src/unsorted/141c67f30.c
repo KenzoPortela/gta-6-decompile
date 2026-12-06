@@ -19,12 +19,12 @@ void sub_141c67f30(struct s_141c67f30_0 *a1)
 {
     struct s_141a9d4b0_0 *v1;
     struct s_141c67f30_32 *v2;
-    uint64_t v3, v5, v9, v11;
+    uint64_t v3, v5, v9, v12;
     struct s_141c67f30_33 *v4;
-    uint32_t v6, v8;
+    uint32_t v6, v8, v11;
     struct s_141c67f30_34 *v7;
     struct s_141c67f30_35 *v10;
-    struct s_141c67f30_36 *v12;
+    struct s_141c67f30_36 *v13;
     uint128_t local_38;
 
     v1 = (struct s_141a9d4b0_0 *)a1->f0x6d0_64;
@@ -64,15 +64,15 @@ void sub_141c67f30(struct s_141c67f30_0 *a1)
     v10 = (struct s_141c67f30_35 *)a1->f0x6d8_64;
     local_38 = *(uint128_t *)&a1->f0x6d0_64;
     if (v10 != NULL) {
-        v10->f0x8_32 = v10->f0x8_32 + 1;
+        v11 = atomic_add32((uint64_t)&v10->f0x8_32, 1);
     }
     sub_1459401b0(v2, &local_38, (v9 & 0x4000000000) != 0);
     if (v4 != NULL) {
-        v11 = sub_1450da490(v4->f0x9c_32);
-        if (v11 != 0) {
-            v12 = *(ptr_u *)(v11 + ((uint64_t)(uint8_t)sub_141c680f0(a1) << 3) + 368);
-            if (v12 != NULL && v12->f0x0_32 == a1->f0x5f4_32) {
-                sub_1459400d0(v2, v12);
+        v12 = sub_1450da490(v4->f0x9c_32);
+        if (v12 != 0) {
+            v13 = *(ptr_u *)(v12 + ((uint64_t)(uint8_t)sub_141c680f0(a1) << 3) + 368);
+            if (v13 != NULL && v13->f0x0_32 == a1->f0x5f4_32) {
+                sub_1459400d0(v2, v13);
             }
         }
     }

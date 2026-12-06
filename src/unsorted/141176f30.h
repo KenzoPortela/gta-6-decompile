@@ -23,7 +23,7 @@ struct s_141176f30_0;
 struct s_141176fd0_0;
 struct s_140001550_33;
 
-void sub_141176f30(struct s_141176f30_0 *a1);
+int32_t sub_141176f30(struct s_141176f30_0 *a1);
 int32_t sub_141176fc0(struct s_141176fd0_0 *a1, uint32_t a2);
 int32_t sub_141176fd0(struct s_141176fd0_0 *a1, uint32_t a2);
 void *sub_141177040(struct s_141177040_0 *a1, uint32_t a2);

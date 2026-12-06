@@ -7,9 +7,9 @@
 void *sub_1453c6260(struct s_1453c6260_0 *a1, uint64_t a2, uint64_t a3, uint8_t a4)
 {
     uint16_t v1;
-    void *v2, *v5;
+    void *v2, *v6;
     uint8_t v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     v1 = a1->f0x98_16;
     v2 = (void *)sub_144f97130((uint32_t)v1 << 4);
@@ -17,13 +17,14 @@ void *sub_1453c6260(struct s_1453c6260_0 *a1, uint64_t a2, uint64_t a3, uint8_t 
     a1->f0x88_64 = (uint64_t)v2;
     a1->f0x9c_8 = ((-a4 ^ v3) & 0x20) ^ (v3 | 1);
     if (v1 != 0) {
-        v4 = 0;
+        v4 = (uint32_t)v1 << 1;
+        v5 = 0;
         do {
-            v5 = v2 + (v4 << 3);
-            *(uint64_u *)v5 = a2;
-            *(uint64_u *)(v5 + 8) = a3;
-            v4 = v4 + 2;
-        } while (v4 < (uint32_t)v1 << 1);
+            v6 = v2 + (v5 << 3);
+            *(uint64_u *)v6 = a2;
+            *(uint64_u *)(v6 + 8) = a3;
+            v5 = v5 + 2;
+        } while (v5 < v4);
     }
     return v2;
 }

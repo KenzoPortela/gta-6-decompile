@@ -52,7 +52,7 @@ int8_t sub_141159920(struct s_141159920_0 *a1);
 int8_t sub_141159950(struct s_141159950_0 *a1);
 int8_t sub_1411599c0(uint32_t a1);
 int8_t sub_1411599f0(struct s_1411599f0_0 *a1);
-float sub_141159b60(uint8_t a1);
+void sub_141159b60(uint8_t a1);
 uint64_t sub_141159b80(struct s_141159b80_0 *a1, struct s_1435077f0_1 *a2);
 int8_t sub_141159c20(struct s_141159c20_0 *a1);
 uint64_t sub_141159e20(struct s_141159e50_0 *a1);

@@ -6,6 +6,6 @@
 
 void class_146698410::vf10()
 {
-    sub_141372fb0(((struct s_14036ec40_0 *)(this)), 4, 0);
-    sub_141372fb0(((struct s_14036ec40_0 *)(this)), 5, 0); return;
+    sub_141372fb0(this, 4, 0);
+    sub_141372fb0(this, 5, 0); return;
 }

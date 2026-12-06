@@ -54,7 +54,7 @@ void sub_1442718a0(struct class_1465bfd80 *a1);
 void sub_144271960(struct class_1465bfd80 *a1);
 void sub_1442719f0(struct class_1465bfd80 *a1);
 uint64_t sub_144271fa0(struct s_144271fa0_0 *a1, void *a2, void *a3, void *a4, uint64_t a5);
-uint128_t sub_1442720d0(struct class_1465bfd80 *a1);
+void sub_1442720d0(struct class_1465bfd80 *a1);
 int8_t sub_144272120(struct class_1465bfd80 *a1);
 int32_t sub_1442722b0(struct s_140e18330_0 *a1, struct s_1442722b0_1 *a2);
 int8_t sub_144272300(struct s_144272310_0 *a1, struct s_144272310_2 *a2);

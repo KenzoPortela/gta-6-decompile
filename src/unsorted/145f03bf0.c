@@ -2,12 +2,12 @@
 #include "imports.h"
 #include "unsorted/145f03bf0.h"
 
-void sub_145f03bf0(void)
+int32_t sub_145f03bf0(void)
 {
     *(uint32_u *)&g_1499fd0b0 = 0;
     *(uint64_u *)&g_1499fd0b8 = 127;
     *(uint64_u *)&g_1499fd0c0 = 127;
     *(uint64_u *)&g_1499fd0c8 = 0xffffffffffffffff;
     *(uint8_t *)&g_1499fd0d0 = 0;
-    return;
+    return 127;
 }

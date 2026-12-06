@@ -5,12 +5,11 @@
 #include "unsorted/140031d50.h"
 #include "unsorted/144f2aa50.h"
 
-int32_t sub_145576d60(struct s_145576d60_0 *a1, struct s_145576d60_1 *a2, void *a3)
+void sub_145576d60(struct s_145576d60_0 *a1, struct s_145576d60_1 *a2, void *a3)
 {
     uint128_t v1, v2, v3, v4, v6, v7, v11, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23;
     uint64_t v5, v10;
-    uint8_t v8;
-    uint32_t v9;
+    uint8_t v8, v9;
     struct s_145576d60_32 *v12;
     uint8_t local_e8[32];
     uint8_t local_c8[32];
@@ -52,7 +51,7 @@ L_b6:
     if (v12 != NULL && (v12->f0x53_8 & 2) != 0) {
         v13 = v_fadd32x4(v13, u128(0x3dcccccd3dcccccd, 0x3dcccccd3dcccccd));
     }
-    if ((uint8_t)v9 != 0) {
+    if (v9 != 0) {
         v14 = *(uint128_t *)local_e8;
         v15 = *(uint128_t *)&local_e8[16];
         v1 = 0x3f800000;
@@ -75,5 +74,5 @@ L_b6:
     *(uint128_t *)(a3 + 32) = v1;
     *(uint128_t *)(a3 + 48) = v2;
     *(uint128_t *)(a3 + 64) = v3;
-    return v9;
+    return;
 }

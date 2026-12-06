@@ -17,10 +17,10 @@ struct class_146559720 *class_146559720::ctor()
     v256_t v1;
 
     v1 = *(v256_t *)&g_1461793e0;
-    this->vt = ((struct class_146559720_vtbl *)((void *)&g_146559720));
-    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    this->vt = (void *)&g_146559720;
+    *(uint128_u *)((void *)this + 8) = 0;
     this->f0x18_64 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 32) = v1;
+    *(v256_u *)((void *)this + 32) = v1;
     this->f0x40_32 = 0x3f000000;
     return this;
 }

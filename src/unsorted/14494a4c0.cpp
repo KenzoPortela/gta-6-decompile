@@ -9,6 +9,6 @@ void *class_1466981a0::vf1(void *a2, uint64_t a3, uint32_t a4)
         *(uint128_t *)a2 = 0;
         return a2;
     }
-    *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)this)) + 16);
+    *(uint128_t *)a2 = *(uint128_t *)((void *)this + 16);
     return a2;
 }

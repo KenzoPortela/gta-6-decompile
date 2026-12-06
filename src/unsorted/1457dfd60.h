@@ -4,7 +4,8 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 
-int8_t class_1465adf70__vf24(uint64_t a1, uint64_t a2);
+struct class_1465adf70;
+
 
 #ifdef __cplusplus
 }

@@ -11,7 +11,7 @@ int8_t sub_141a341c0(void *a1, void *a2, uint64_t a3, void *a4, uint64_t a5)
     } else if (a2 == NULL || a4 == NULL) {
         v1 = 0;
     } else {
-        if ((uint8_t)VCALL(a1, 3)(a1, a2, a4, a3)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 3))(a1, a2, a4, a3)   != 0) {
             VCALL(a1, 1)(a1, a2, a4, a3);
         }
         VCALL(a1, 4)(a1, a2, a4, a3);

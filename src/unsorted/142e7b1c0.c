@@ -5,12 +5,12 @@
 #include "unsorted/145153c90.h"
 #include "unsorted/1455b8ae0.h"
 
-void sub_142e7b1c0(uint64_t a1, struct s_142e7b1c0_1 *a2)
+uint64_t sub_142e7b1c0(uint64_t a1, struct s_142e7b1c0_1 *a2)
 {
     uint32_t v1;
     uint64_t v2;
 
     v1 = a2->f0x20_32;
     v2 = sub_1455b8ae0();
-    sub_145153c90((uint32_t)v2, v1); return;
+    return sub_145153c90((uint32_t)v2, v1);
 }

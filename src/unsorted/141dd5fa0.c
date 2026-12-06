@@ -40,7 +40,7 @@
 #include "unsorted/145d0e850.h"
 #include "unsorted/145dac690.h"
 
-uint64_t sub_141dd5fa0(struct s_141dd5fa0_0 *a1, void *a2, uint32_t a3)
+void sub_141dd5fa0(struct s_141dd5fa0_0 *a1, void *a2, uint32_t a3)
 {
     uint32_t v1, v8, v10, v17, v19;
     struct s_141dd5fa0_32 *v2;
@@ -49,7 +49,7 @@ uint64_t sub_141dd5fa0(struct s_141dd5fa0_0 *a1, void *a2, uint32_t a3)
     struct s_145d0e470_0 *v11;
     struct s_141dd5fa0_33 *v12;
     struct s_141dd5fa0_34 *v13;
-    uint64_t v15, v16, v24;
+    uint64_t v15, v16;
     struct s_141dd5fa0_35 *v18;
     struct s_143c8ba00_0 *v20;
     struct s_141525020_0 *v21;
@@ -125,7 +125,7 @@ uint64_t sub_141dd5fa0(struct s_141dd5fa0_0 *a1, void *a2, uint32_t a3)
     }
     v21 = (struct s_141525020_0 *)sub_144e29d60(v19);
     if (v21 != NULL) {
-        ((void (*)(FD_ANYARGS))sub_141525020)(v21,   &v21);
+        sub_141525020(v21);
     }
     v22 = v2->f0x2b_8;
     if (((((v22 & 2) == 0) | v22) & 1) == 0) {
@@ -141,9 +141,7 @@ uint64_t sub_141dd5fa0(struct s_141dd5fa0_0 *a1, void *a2, uint32_t a3)
         sub_145d0e750(v23, local_70, a1);
         sub_145d0e7d0(v23, local_70, a1);
         sub_145d0e850(v23, local_70, a1);
-        v24 = sub_145d0e400(v23, a1);
-    } else {
-        v24 = ((uint64_t)v21 & 0xffffffffffffff00) | v22;
+        sub_145d0e400(v23, a1);
     }
-    return v24;
+    return;
 }

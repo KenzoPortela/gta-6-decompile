@@ -4,7 +4,7 @@
 #include "unsorted/140de50d0.h"
 #include "unsorted/1416fb7d0.h"
 
-void class_1465cf990::vf4()
+uint64_t class_1465cf990::vf4()
 {
-    sub_1416fb980(((struct class_1465cf8b0 *)(this))); return;
+    return sub_1416fb980(this);
 }

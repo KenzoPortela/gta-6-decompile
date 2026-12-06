@@ -147,7 +147,7 @@ extern v128_t g_14a9f4960;
 extern uint8_t g_14aa31a7c[];
 extern uint8_t g_14abbef44[];
 
-uint64_t sub_14003ef50(struct s_14003ef50_0 *a1, uint64_t a2, uint64_t a3, uint128_t a4);
+void sub_14003ef50(struct s_14003ef50_0 *a1, uint64_t a2, uint64_t a3, uint128_t a4);
 
 #ifdef __cplusplus
 }

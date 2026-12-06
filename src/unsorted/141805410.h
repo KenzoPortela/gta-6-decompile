@@ -262,9 +262,9 @@ struct s_141805460_0;
 #define s_141805600_0 class_146545c10
 struct class_146545c10;
 
-void sub_141805410(struct s_141805410_0 *a1, struct s_141805410_1 *a2);
+uint64_t sub_141805410(struct s_141805410_0 *a1, struct s_141805410_1 *a2);
 void sub_141805460(struct s_141805460_0 *a1, uint64_t a2);
-uint64_t sub_141805600(struct s_141805600_0 *a1);
+void sub_141805600(struct s_141805600_0 *a1);
 
 #ifdef __cplusplus
 }

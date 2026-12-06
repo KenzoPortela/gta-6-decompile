@@ -7,10 +7,10 @@ uint64_t sub_140ca69e0(void *a1, int32_t a2, void *a3)
     uint64_t v1;
 
     if (a2 != -2079800307) {
-        if (__builtin_expect(!!(a2 > 928086517), 0)) {
-            if (__builtin_expect(!!(a2 > 1426109370), 0)) {
+        if (a2 > 928086517) {
+            if (a2 > 1426109370) {
                 if (a2 > 1847637312) {
-                    if (__builtin_expect(!!(a2 != 1847637313), 0)) {
+                    if (a2 != 1847637313) {
                         if (a2 != 2052871693) {
                             return 0;
                         }

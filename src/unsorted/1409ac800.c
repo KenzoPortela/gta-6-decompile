@@ -70,9 +70,10 @@ float sub_1409ac800(struct s_1409ac800_0 *a1)
     return as_f32(v2);
 }
 
-uint128_t sub_1409ac970(void *a1, void *a2, void *a3)
+void sub_1409ac970(void *a1, void *a2, void *a3)
 {
-    uint128_t v1, v2, v3, v4, v5;
+    uint128_t v1, v2, v3, v4;
+    float v5;
     uint128_t local_68;
     uint128_t local_58;
     uint128_t local_48;
@@ -86,9 +87,9 @@ uint128_t sub_1409ac970(void *a1, void *a2, void *a3)
     v2 = v_fsub32x4(local_48, local_38);
     v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);
     v4 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));
-    v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
-    if (*(float_u *)a3 > as_f32((uint32_t)v5)) {
-        *(uint32_u *)a3 = v5;
+    v5 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7)));
+    if (*(float_u *)a3 > v5) {
+        *(float_u *)a3 = v5;
     }
-    return v5;
+    return;
 }

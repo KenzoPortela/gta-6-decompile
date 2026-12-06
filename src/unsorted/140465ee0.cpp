@@ -13,7 +13,7 @@ void class_1462f76c0::sub_140465ee0()
     uint32_t v2;
 
     if ((this->f0xa9_8 & 2) == 0) {
-        ((uint64_t (*)(FD_ANYARGS))sub_140465f70)(this,   &v1);
+        ((void (*)(FD_ANYARGS))sub_140465f70)(this,   &v1);
         if (1.1920929e-7f > as_f32((uint32_t)v1)) {
             v2 = this->f0x68_32;
             if ((uint8_t)sub_140465f30(v2) != 0) {

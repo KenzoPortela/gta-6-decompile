@@ -15,12 +15,12 @@
 
 uint64_t sub_1406bcb70(struct s_1406bcb70_0 *a1, uint32_t a2)
 {
-    uint64_t v1, v2, v4, v9, v10, v11, v14;
+    uint64_t v1, v2, v4, v9, v11, v13, v16;
     struct s_1406bcb70_32 *v3;
     struct s_1406bcb70_33 *v5;
-    uint32_t v6, v7, v8, v13;
-    bool v12;
-    void *v15;
+    uint32_t v6, v7, v8, v10, v12, v15;
+    bool v14;
+    void *v17;
 
     v1 = a2;
     v2 = v1 << 3;
@@ -35,15 +35,15 @@ uint64_t sub_1406bcb70(struct s_1406bcb70_0 *a1, uint32_t a2)
     v7 = (*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
     v8 = v7 < 0xfffe0000 ? v7 + 0x20000 : (v6 & 0x1ffff) | 0x20000;
     v9 = v5->f0x20_64;
-    v5->f0x10_32 = v5->f0x10_32 - 1;
-    v10 = v8 & 0x1ffff;
+    v10 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
+    v11 = v8 & 0x1ffff;
+    v12 = v8 & 0xfffe0000;
     for (;;) {
-        *(uint32_u *)(v5->f0x28_64 + (v10 << 2)) = ((uint32_t)v9 & 0x1ffff) | (v8 & 0xfffe0000);
-        v11 = v5->f0x20_64;
-        v12 = v9 == v11;
-        v5->f0x20_64 = v12 ? ((v9 & 0xffffffff00000000) | v10) + 0x100000000 : v11;
-        if (v9 != v11) {
-            v9 = v12 ? v9 : v11;
+        *(uint32_u *)(v5->f0x28_64 + (v11 << 2)) = ((uint32_t)v9 & 0x1ffff) | v12;
+        v13 = atomic_cas64((uint64_t)&v5->f0x20_64, v9, ((v9 & 0xffffffff00000000) | v11) + 0x100000000);
+        v14 = v9 == v13;
+        if (v9 != v13) {
+            v9 = v14 ? v9 : v13;
         } else {
             break;
         }
@@ -51,17 +51,17 @@ uint64_t sub_1406bcb70(struct s_1406bcb70_0 *a1, uint32_t a2)
     if (v5->f0x18_64 != 0) {
         sub_140189080(v5, v3);
     }
-    v13 = a1->f0x4_32 - 1;
-    if (v13 == a2) {
-        v14 = v13;
+    v15 = a1->f0x4_32 - 1;
+    if (v15 == a2) {
+        v16 = v15;
     } else {
-        v15 = (void *)a1->f0x8_64;
-        v14 = *(uint64_u *)(v15 + ((uint64_t)v13 << 3));
-        *(uint64_u *)(v15 + v2) = v14;
+        v17 = (void *)a1->f0x8_64;
+        v16 = *(uint64_u *)(v17 + ((uint64_t)v15 << 3));
+        *(uint64_u *)(v17 + v2) = v16;
         v1 = a1->f0x4_32 - 1;
     }
     a1->f0x4_32 = v1;
-    return v14;
+    return v16;
 }
 
 void sub_1406bcc90(struct s_1406bcc90_0 *a1)

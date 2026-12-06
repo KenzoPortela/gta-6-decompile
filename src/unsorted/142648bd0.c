@@ -9,7 +9,7 @@ int32_t sub_142648bd0(struct s_142648bd0_0 *a1, void *a2, void *a3)
     int32_t v1, v2, v3, v4, v5, v6;
     uint64_t v7, v8, v10;
     void *v9;
-    uint32_t v11;
+    uint32_t v11, v12;
     uint128_t local_58;
     uint128_t local_48;
 
@@ -39,13 +39,14 @@ int32_t sub_142648bd0(struct s_142648bd0_0 *a1, void *a2, void *a3)
             return (v7 & 0xffffffffffffff00) | ((uint8_t)v7 & 1);
         }
         v7 = (v7 & 0xffffffffffffff00) | (uint8_t)(v10 < (uint32_t)v6);
+        v12 = v11 - 1;
         if (v11 == 0) {
             return (v7 & 0xffffffffffffff00) | ((uint8_t)v7 & 1);
         }
         if ((*(uint8_t *)v9 & 5) == 0) {
             v9 = v9 + 64;
             v10 = v10 + 1;
-            v11 = v11 - 1;
+            v11 = v12;
         } else {
             break;
         }

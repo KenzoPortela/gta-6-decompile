@@ -5,7 +5,7 @@
 #include "unsorted/141282a20.h"
 #include "unsorted/141a6da50.h"
 
-void sub_142db5250(struct s_142db5250_0 *a1, void *a2)
+uint64_t sub_142db5250(struct s_142db5250_0 *a1, void *a2)
 {
     uint64_t v1;
     uint32_t v2;
@@ -14,8 +14,8 @@ void sub_142db5250(struct s_142db5250_0 *a1, void *a2)
     if ((uint32_t)v1 < (uint32_t)(int16_t)a1->f0x2d8_16) {
         v2 = (int16_t)a1->f0x2d4_16;
         if ((uint32_t)v1 != v2) {
-            sub_141282a20(a1, (uint32_t)v1, v2); return;
+            return sub_141282a20(a1, (uint32_t)v1, v2);
         }
     }
-    return;
+    return v1;
 }

@@ -12,12 +12,12 @@
 
 void sub_144c554b0(struct s_144c554b0_0 *a1)
 {
-    uint32_t v1, v3, v4, v9;
+    uint32_t v1, v3, v4, v8, v10;
     struct s_144c554b0_32 *v2;
-    void *v5, *v10;
+    void *v5, *v11;
     struct s_144c554b0_33 *v6;
     struct s_144c554b0_34 *v7;
-    uint64_t v8;
+    uint64_t v9;
     uint64_t local_20;
 
     v1 = a1->f0x10_32;
@@ -41,18 +41,18 @@ void sub_144c554b0(struct s_144c554b0_0 *a1)
     if (v6 != NULL) {
         v7 = (struct s_144c554b0_34 *)a1->f0x0_64;
         v7->f0x98_32 = v7->f0x98_32 | 2;
-        v6->f0x34_32 = v6->f0x34_32 + 1;
-        v8 = sub_144c555d0(v7->f0x8_64, v7->f0x48_64);
-        v9 = v6->f0x38_32;
-        v6->f0x38_32 = v9 > (uint32_t)v8 ? v9 : (uint32_t)v8;
+        v8 = atomic_add32((uint64_t)&v6->f0x34_32, 1);
+        v9 = sub_144c555d0(v7->f0x8_64, v7->f0x48_64);
+        v10 = v6->f0x38_32;
+        v6->f0x38_32 = v10 > (uint32_t)v9 ? v10 : (uint32_t)v9;
         if (a1->f0x8_8 == 1) {
             v6->f0x10_8 = v6->f0x10_8 | 2;
             sub_142dbe1a0(v6);
             sub_142dbe190(v6, a1->f0xc_32);
         }
-        v10 = (void *)v7 + 80;
-        sub_14503fa60(v10, 2);
-        sub_145100600(v10, &local_20);
+        v11 = (void *)v7 + 80;
+        sub_14503fa60(v11, 2);
+        sub_145100600(v11, &local_20);
         sub_14065de60(local_20, v7);
         v7->f0xa4_32 = 0x1ffff;
     }

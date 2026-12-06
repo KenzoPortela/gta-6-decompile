@@ -12,11 +12,11 @@
 
 int8_t sub_1453f0e70(struct s_1453f0e70_0 *a1, struct s_1453f1020_1 *a2, struct s_1453f0e70_2 *a3, uint64_t a4, uint64_t a5)
 {
-    uint64_t v1;
+    uint64_t v1, v9;
     struct s_1453f0e70_33 *v2;
     struct s_1453f0e70_32 *v3;
-    uint128_t v4, v5, v9, v10, v11;
-    uint32_t v6, v12;
+    uint128_t v4, v5, v10, v11, v12;
+    uint32_t v6, v13;
     float v7;
     struct s_1453f0e70_35 *v8;
     uint128_t local_58;
@@ -45,18 +45,19 @@ int8_t sub_1453f0e70(struct s_1453f0e70_0 *a1, struct s_1453f1020_1 *a2, struct 
         v7 = v3->f0x218_f32;
         if (v7 > 0.0f) {
             v8 = (struct s_1453f0e70_35 *)v2->f0x98_64;
-            sub_1450deea0(v2, (uint32_t)(((uint64_t)a3 - *(uint64_u *)(v8->f0x10_64 + ((uint32_t)(uint8_t)v6 << 4))) >> 2) * 0xba2e8ba3 + *(uint32_u *)(v8->f0x18_64 + ((uint64_t)(uint8_t)v6 << 2)), &local_58);
-            v9 = v_fsub32x4(*(uint128_t *)((void *)v3 + 288), local_58);
-            v10 = v_shuffle32x4(v_fmul32x4(v9, v9), 0, 0, 1, 2, 7);
-            v11 = v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7));
-            if (v7 * v7 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7)))) {
+            v9 = (uint64_t)a3 - *(uint64_u *)(v8->f0x10_64 + ((uint32_t)(uint8_t)v6 << 4));
+            sub_1450deea0(v2, (uint32_t)(v9 >> 2) * 0xba2e8ba3 + *(uint32_u *)(v8->f0x18_64 + ((uint64_t)(uint8_t)v6 << 2)), &local_58, v9 >> 2);
+            v10 = v_fsub32x4(*(uint128_t *)((void *)v3 + 288), local_58);
+            v11 = v_shuffle32x4(v_fmul32x4(v10, v10), 0, 0, 1, 2, 7);
+            v12 = v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7));
+            if (v7 * v7 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7)))) {
                 return 0;
             }
         }
     }
-    v12 = v3->f0xdc_32;
-    if (((uint8_t)v12 & 4) == 0 || (a3->f0x19_8 & 4) == 0) {
-        if (!((v12 >> 21) & 1) || (a3->f0x26_8 & 0x10) == 0) {
+    v13 = v3->f0xdc_32;
+    if (((uint8_t)v13 & 4) == 0 || (a3->f0x19_8 & 4) == 0) {
+        if (!((v13 >> 21) & 1) || (a3->f0x26_8 & 0x10) == 0) {
             return 1;
         }
     }

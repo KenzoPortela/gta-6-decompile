@@ -47,8 +47,7 @@ void sub_144cd6000(struct s_144cd6000_0 *a1)
     a1->f0x5a6_32 = 0x2000302;
     v2 = (struct s_144cd6000_32 *)a1->f0x348_64;
     if (v2 != NULL) {
-        v3 = v2->f0x8_32;
-        v2->f0x8_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v2, 0)(v2, 1);
         }
@@ -61,16 +60,16 @@ void sub_144cd60a0(struct s_144cd60a0_0 *a1, struct s_144cd60a0_1 *a2)
 {
     uint64_t v1, v2, v14;
     void *v3, *v12, *v15;
-    uint8_t v4, v5, v6, v7, v8, v9, v21, v35;
+    uint8_t v4, v5, v6, v7, v8, v9, v21, v32, v36;
     struct s_144cd60a0_34 *v10;
     struct s_144cd60a0_35 *v11;
-    uint32_t v13, v30, v37;
+    uint32_t v13, v30, v38;
     bool v16;
     float v17, v19, v20;
     struct s_144cd60a0_36 *v18;
-    uint128_t v22, v23, v24, v25, v26, v27, v28, v29, v32, v33, v34;
+    uint128_t v22, v23, v24, v25, v26, v27, v28, v29, v33, v34, v35;
     v256_t v31;
-    struct s_144cd60a0_37 *v36;
+    struct s_144cd60a0_37 *v37;
     uint32_t local_cc;
 
     if (a1->f0x318_64 == 0) {
@@ -145,33 +144,33 @@ void sub_144cd60a0(struct s_144cd60a0_0 *a1, struct s_144cd60a0_1 *a2)
                 a1->f0x164_32 = v25;
                 a1->f0x174_32 = v25;
                 a1->f0x184_32 = v25;
+                v32 = v21 & 0xfc;
                 a1->f0x168_64 = 0;
                 a1->f0x178_32 = v30;
-                v32 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v17 < v19), v22, v23);
-                a1->f0x17c_32 = v32;
+                v33 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v17 < v19), v22, v23);
+                a1->f0x17c_32 = v33;
                 a1->f0x13c_32 = v27;
                 a1->f0x188_32 = v27;
-                __unknown("unlifted vpermps",   v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v28, v26, 0, 4, 2, 3), v24, 0, 1, 4, 3), v25, 0, 1, 2, 4),   trunc128_256(v31),   0,   extract128_256(v31, 128),   &v33,   &v34);
-                *(v256_u *)((void *)a1 + 320) = concat256_128(v33, v34);
+                __unknown("unlifted vpermps",   v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v28, v26, 0, 4, 2, 3), v24, 0, 1, 4, 3), v25, 0, 1, 2, 4),   trunc128_256(v31),   0,   extract128_256(v31, 128),   &v34,   &v35);
+                *(v256_u *)((void *)a1 + 320) = concat256_128(v34, v35);
                 a1->f0x18c_32 = v29;
                 a1->f0x1a0_32 = 0x3f800000;
                 a1->f0x198_64 = 0x3f8000003f800000;
                 a1->f0x5aa_8 = a1->f0x5aa_8 & 0x5f;
-                v35 = a1->f0x5ab_8;
+                v36 = a1->f0x5ab_8;
                 a1->f0x350_64 = 0;
-                a1->f0x5ab_8 = (v35 & 0x40) + 1;
+                a1->f0x5ab_8 = (v36 & 0x40) + 1;
                 a1->f0x5ac_8 = (a1->f0x5ac_8 & 0x44) + 1;
                 a1->f0x5ad_8 = 5;
                 a1->f0x5af_8 = a1->f0x5af_8 & 0xf8;
-                a1->f0x5ae_8 = v21 & 0xfc;
+                a1->f0x5ae_8 = v32;
                 a1->f0x58c_8 = 7;
                 a1->f0x5a6_32 = 0x2000302;
-                v36 = (struct s_144cd60a0_37 *)a1->f0x348_64;
-                if (v36 != NULL) {
-                    v37 = v36->f0x8_32;
-                    v36->f0x8_32 = v37 - 1;
-                    if (v37 == 1) {
-                        VCALL(v36, 0)(v36, 1, v32, trunc128_256(v31));
+                v37 = (struct s_144cd60a0_37 *)a1->f0x348_64;
+                if (v37 != NULL) {
+                    v38 = atomic_add32((uint64_t)&v37->f0x8_32, 0xffffffff);
+                    if (v38 == 1) {
+                        VCALL(v37, 0)(v37, 1, v33, trunc128_256(v31));
                     }
                     a1->f0x348_64 = 0;
                 }

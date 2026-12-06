@@ -7,5 +7,5 @@
 
 void class_1465ccdf0::vf7()
 {
-    sub_140829890(((void *)(*(uint64_u *)(*(uint64_u *)&g_149feefc8 + 280))), *(uint32_u *)(*(uint64_u *)(this->f0x10_64 + 16) + 156), ((struct class_14647da00 *)(this)), *(uint32_u *)&g_149aa0928); return;
+    sub_140829890(*(uint64_u *)(*(uint64_u *)&g_149feefc8 + 280), *(uint32_u *)(*(uint64_u *)(this->f0x10_64 + 16) + 156), this, *(uint32_u *)&g_149aa0928); return;
 }

@@ -3,7 +3,7 @@
 #include "unsorted/140334af0.h"
 #include "unsorted/140178600.h"
 
-void class_14667cfd0::vf1(void *a2, void *a3, void *a4, uint64_t a5)
+void *class_14667cfd0::vf1(void *a2, void *a3, void *a4, uint64_t a5)
 {
     void *v1, *v7, *v8, *v20, *v36;
     uint128_t v2, v3, v4, v5, v6, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v21, v22, v23,
@@ -67,5 +67,5 @@ void class_14667cfd0::vf1(void *a2, void *a3, void *a4, uint64_t a5)
     v51 = v_fadd32x4(v_shuffle32x4(v50, v50, 0, 2, 4, 6), v_shuffle32x4(v50, v50, 1, 3, 5, 7));
     *(uint128_t *)a4 = v_fadd32x4(v48, v_fmuladd32x4(v22, v_fadd32x4(v_shuffle32x4(v51, v51, 0, 2, 4, 6), v_shuffle32x4(v51, v51, 1, 3, 5, 7)), v_fneg32x4(v49)));
     *(uint128_t *)v1 = v45;
-    return;
+    return v1;
 }

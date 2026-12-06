@@ -52,7 +52,7 @@ struct class_14634dc60;
 
 extern const uint8_t g_14634dc60[];
 
-void sub_142ce8130(void);
+struct class_14634dc60 *sub_142ce8130(void);
 void sub_142ce8160(uint64_t a1, struct class_14634dc60 *a2);
 
 #ifdef __cplusplus

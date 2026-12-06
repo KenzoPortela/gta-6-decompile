@@ -35,15 +35,15 @@ extern uint8_t g_14a94e164[];
 extern v256_t g_14ab83d15;
 
 void sub_145b22a60(void);
-uint128_t sub_145b22a70(void);
+void sub_145b22a70(void);
 void sub_145b22a90(void);
 void sub_145b22ab0(void);
 void sub_145b22b00(void);
-uint128_t sub_145b22b60(void);
+void sub_145b22b60(void);
 void sub_145b22d10(void);
 void sub_145b22d80(void);
-void sub_145b22e20(void);
-int32_t sub_145b22f00(void);
+uint64_t sub_145b22e20(void);
+void sub_145b22f00(void);
 
 #ifdef __cplusplus
 }

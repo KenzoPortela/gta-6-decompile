@@ -28,13 +28,14 @@ void sub_1458d2430(struct class_146663950 *a1)
         return;
     }
     v1 = (struct s_14167d380_0 *)a1->f0x10_64;
-    v2 = sub_1458d2550(a1);
+    v2 = sub_1458d2550(a1, 188);
     if ((uint8_t)sub_1458d2670(a1) != 0) {
         v3 = *(uint32_u *)(sub_1450fb340(a1->f0x140_32) + 156);
         v4 = (struct s_14167d380_1 *)sub_1410eabc0(v3, a1->f0x314_32, 0, 1);
         if ((uint8_t)sub_1446dc850(a1) == 0) {
             sub_14210dd90(a1, a1->f0x314_32);
-            sub_140ecd880(a1, 48); return;
+            v5 = 48;
+            sub_140ecd880(a1, v5); return;
         }
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();

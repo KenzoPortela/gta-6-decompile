@@ -3,7 +3,7 @@
 #include "unsorted/1401989b0.h"
 #include "unsorted/144d9a260.h"
 
-uint128_t sub_1401989b0(struct s_1401989b0_0 *a1)
+void sub_1401989b0(struct s_1401989b0_0 *a1)
 {
     uint64_t v1;
 
@@ -15,5 +15,5 @@ uint128_t sub_1401989b0(struct s_1401989b0_0 *a1)
     }
     a1->f0x10_64 = 0;
     *(uint128_u *)a1 = 0;
-    return 0;
+    return;
 }

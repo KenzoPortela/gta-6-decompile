@@ -118,7 +118,7 @@ void sub_140535f10(struct s_140535f10_0 *a1, struct s_140535f10_1 *a2)
             if (v23 != NULL) {
                 ((struct class_146242ae0 *)((struct class_146242ae0 *)local_120))->ctor_2(((struct s_140001440_32 *)(local_128)), ((struct s_140001440_32 *)(a2->f0x18_64)), ((struct s_140007b80_0 *)(v9)));
                 v23->vt->vf1(v23, local_120, 0);
-                class_146209880__dtor((struct class_146209880 *)local_120);
+                ((struct class_146209880 *)((struct class_146209880 *)local_120))->dtor();
             }
         continue_b28:
             v9 = ((struct s_140535f10_35 *)(((char *)((void *)v9)) + 72));

@@ -18,8 +18,8 @@ int32_t class_1465cb4e0::vf4(struct s_140a7ba40_1 *a2)
     struct s_1442e8d90_33 *v4;
     uint64_t v6;
 
-    v1 = (struct s_1442e8d90_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
-    v2 = sub_140ab8580(((struct class_1463e5de0 *)(v1->f0x20_64)), v1->f0x9c_32);
+    v1 = (struct s_1442e8d90_32 *)sub_144e6ea00(a2, 0);
+    v2 = sub_140ab8580(v1->f0x20_64, v1->f0x9c_32);
     v3 = (struct s_140a7bac0_0 *)a2->f0x90_64;
     v4 = (struct s_1442e8d90_33 *)sub_140a7bac0(v3);
     if (v4 == NULL) {

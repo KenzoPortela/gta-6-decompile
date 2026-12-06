@@ -20,7 +20,7 @@
 int32_t sub_1457e50c0(struct s_1457e50c0_0 *a1, uint128_t a2, uint128_t a3)
 {
     struct s_1457e50c0_32 *v1;
-    uint64_t v2, v15, v16, v18, v20;
+    uint64_t v2, v15, v16, v18, v20, v43;
     uint128_t v3, v4, v5, v6, v7, v8, v10, v12, v24, v25, v26, v28, v29, v32, v33, v34, v35, v36, v37,
         v38, v39, v41, v42;
     struct s_144e2d5a0_0 *v9;
@@ -118,9 +118,10 @@ int32_t sub_1457e50c0(struct s_1457e50c0_0 *a1, uint128_t a2, uint128_t a3)
                 }
             }
             v2 = (v2 & 0xffffffffffffff00) | (uint8_t)(v18 < v16);
-            if (v18 == (uint32_t)v14) break;
+            v43 = v18 + 1;
             v15 = v15 + 16;
-            v18 = v18 + 1;
+            if (v18 == (uint32_t)v14) break;
+            v18 = v43;
         }
     }
     return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);

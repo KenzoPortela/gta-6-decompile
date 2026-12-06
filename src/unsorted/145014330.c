@@ -43,7 +43,7 @@ int8_t sub_145014370(struct s_145014370_0 *a1)
     if (v4 != (uint64_t)sub_1450143f0) {
         v5 = ((fn_t)v4)(v3, v2, a1);
     } else {
-        v5 = sub_1450143f0(__noarg, v2, a1);
+        v5 = sub_1450143f0(v3, v2, a1);
     }
     if ((uint8_t)v5 == 0) {
         v6 = 0;
@@ -54,7 +54,7 @@ int8_t sub_145014370(struct s_145014370_0 *a1)
     return v6;
 }
 
-int32_t sub_1450143f0(uint64_t a1, void *a2, struct s_14014c640_1 *a3)
+int32_t sub_1450143f0(void *a1, void *a2, struct s_14014c640_1 *a3)
 {
     sub_144f8ec40();
     return sub_14014c640(a2 + 56, a3);

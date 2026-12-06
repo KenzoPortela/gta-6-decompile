@@ -51,16 +51,13 @@ void sub_14469d5e0(struct class_146660a50 *a1, struct s_14469d5e0_1 *a2)
     sub_14546c910(a1, 0); return;
 }
 
-int8_t sub_14469d6d0(struct class_146660a50 *a1)
+void sub_14469d6d0(struct class_146660a50 *a1)
 {
-    uint8_t v1;
-
     if (a1->f0x354_32 == 1) {
         sub_145436af0((void *)a1 + 832);
     }
-    v1 = (a1->f0x33c_8 & 0xf9) | 2;
-    a1->f0x33c_8 = v1;
-    return v1;
+    a1->f0x33c_8 = (a1->f0x33c_8 & 0xf9) | 2;
+    return;
 }
 
 void sub_14469d710(struct class_146660a50 *a1, struct s_14469d710_1 *a2)

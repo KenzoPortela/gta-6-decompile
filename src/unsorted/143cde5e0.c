@@ -40,20 +40,19 @@ void sub_143cde620(uint128_t a1, uint8_t a2)
     sub_143cde6e0(v3, v2, v1); return;
 }
 
-float sub_143cde680(uint128_t a1, void *a2, void *a3, void *a4)
+void sub_143cde680(uint128_t a1, void *a2, void *a3, void *a4)
 {
-    float v1, v2;
-    int32_t v3;
-    uint32_t v4;
+    float v1;
+    int32_t v2;
+    uint32_t v3;
 
     v1 = as_f32((uint32_t)sub_14337c4d0(a1));
-    v2 = v1 * 1440.0001f;
-    v3 = f32_to_i32_trunc(v1 * 24.0f);
-    *(uint32_u *)a2 = v3;
-    v4 = v3 * -60 + f32_to_i32_trunc(v2);
-    *(uint32_u *)a3 = v4;
-    *(uint32_u *)a4 = v4 * 0xffffffc4 + (*(uint32_u *)a2 * 0xfffff1f0 + f32_to_i32_trunc(v1 * 86400.0f));
-    return v2;
+    v2 = f32_to_i32_trunc(v1 * 24.0f);
+    *(uint32_u *)a2 = v2;
+    v3 = v2 * -60 + f32_to_i32_trunc(v1 * 1440.0001f);
+    *(uint32_u *)a3 = v3;
+    *(uint32_u *)a4 = v3 * 0xffffffc4 + (*(uint32_u *)a2 * 0xfffff1f0 + f32_to_i32_trunc(v1 * 86400.0f));
+    return;
 }
 
 void sub_143cde6e0(uint32_t a1, uint32_t a2, uint32_t a3)

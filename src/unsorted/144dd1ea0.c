@@ -18,8 +18,7 @@ void sub_144dd1ea0(struct s_144dd1ea0_0 *a1, struct s_144dd1ea0_1 *a2, uint64_t 
     if (v3 != NULL) {
         sub_140013900(v3, (void *)a1 + 544, a1, a7, a11, a12, a13, a4, a5, a6, a8, a3);
     }
-    v4 = a1->f0x2b0_32;
-    a1->f0x2b0_32 = v4 + 1;
+    v4 = atomic_add32((uint64_t)&a1->f0x2b0_32, 1);
     if (v4 <= 22) {
         *(ptr_u *)((void *)a1 + ((uint64_t)v4 << 3) + 352) = v3;
     }

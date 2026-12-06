@@ -12,7 +12,7 @@ uint64_t sub_145ea88e0(struct s_145ea88e0_0 *a1, struct s_145ea88e0_1 *a2, struc
     v1 = a3->f0x2d8_32;
     if (a2->f0x2d8_32 != v1) {
         a1->f0x50_32 = v1;
-        return ((uint64_t (*)(FD_ANYARGS))sub_145eaa4c0)(a1);
+        return sub_145eaa4c0(a1);
     }
     return   v1;
 }

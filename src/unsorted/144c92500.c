@@ -39,7 +39,7 @@ void sub_144c92500(struct s_144c92500_0 *a1)
     v7 = v3->f0x7c_32;
     if (v7 == 0) {
         v8 = 0xffffffff;
-    } else if ((uint8_t)VCALL(v2, 81)(v2)   == 0) {
+    } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 81))(v2)   == 0) {
         v8 = 0xffffffff;
     } else {
         sub_14006e840(VCALL(v2, 21)(v2), local_e8, v7);
@@ -67,7 +67,7 @@ void sub_144c92500(struct s_144c92500_0 *a1)
             v17 = 0xffffffff;
         } else {
             v18 = (struct s_144c92500_40 *)a1->f0x8_64;
-            if ((uint8_t)VCALL(v18, 81)(v18, v11, 8)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v18, 81))(v18, v11, 8)   == 0) {
                 v17 = 0xffffffff;
             } else {
                 sub_14006e840(VCALL(v18, 21)(v18, __noarg, 0xffffffff), local_e8, v16);

@@ -12,7 +12,7 @@
 #include "unsorted/144f3e760.h"
 #include "unsorted/145073c10.h"
 
-void *class_1464ee180::vf14(void *a2, struct s_140096f50_48 *a3)
+void *class_1464ee180::vf14(void *a2, struct s_140096f50_44 *a3)
 {
     struct s_143735de0_32 *v1;
     void *v2;
@@ -39,12 +39,12 @@ void *class_1464ee180::vf14(void *a2, struct s_140096f50_48 *a3)
         *(uint128_t *)a2 = 0;
     } else {
         if (v1->f0x30_8 != 3) {
-            v4 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+            v4 = *(uint128_t *)((void *)v1 + 112);
             v5 = (uint64_t)local_48;
         } else {
             v6 = v1->f0x9c_32;
             if ((uint8_t)sub_144da28f0(v6) != 0) {
-                v7 = ((struct s_140316980_32 *)(*(ptr_u *)(((char *)(sub_145073c10())) + 2320)));
+                v7 = *(ptr_u *)(sub_145073c10() + 2320);
                 if (v7 != NULL) {
                     v8 = *(uint128_t *)(((v7->f0x29c_8 & 2) == 0 ? (uint64_t)v7 + 32 : (uint64_t)v7 + 208) + 48);
                     v9 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v8, v8, 4, 12, 5, 13, 6, 14, 7, 15), 16));
@@ -54,12 +54,12 @@ void *class_1464ee180::vf14(void *a2, struct s_140096f50_48 *a3)
             }
             v10 = (struct s_143735de0_35 *)sub_144f3e9a0(v6, 0, 0xffffffff);
             if (v10 == NULL) {
-                v4 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+                v4 = *(uint128_t *)((void *)v1 + 112);
                 v5 = (uint64_t)local_48;
             } else {
-                v11 = ((uint64_t)(sub_140a09cc0(((void *)(v10->f0x138_64)), v10->f0x140_16)));
+                v11 = sub_140a09cc0(v10->f0x138_64, v10->f0x140_16);
                 if (v11 == 0) {
-                    v4 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+                    v4 = *(uint128_t *)((void *)v1 + 112);
                     v5 = (uint64_t)local_48;
                 } else {
                     v4 = *(uint128_t *)(v11 + 112);
@@ -68,7 +68,7 @@ void *class_1464ee180::vf14(void *a2, struct s_140096f50_48 *a3)
             }
         }
         *(uint128_t *)v5 = v4;
-        sub_144dc3790(((void *)(v5)), a2);
+        sub_144dc3790(v5, a2);
     }
     return a2;
 }

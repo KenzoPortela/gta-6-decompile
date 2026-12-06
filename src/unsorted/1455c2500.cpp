@@ -7,7 +7,7 @@ uint128_t class_146622660::vf15()
 {
     v256_t v1;
 
-    v1 = *(v256_u *)(((char *)((void *)this)) + 208);
-    *(v256_u *)(((char *)((void *)this)) + 336) = v1;
+    v1 = *(v256_u *)((void *)this + 208);
+    *(v256_u *)((void *)this + 336) = v1;
     return trunc128_256(v1);
 }

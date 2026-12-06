@@ -17,7 +17,7 @@ int32_t class_146287e90::vf86(struct s_1400016d0_33 *a2)
     struct s_141f98bd0_33 *v2;
     struct s_141f98bd0_34 *v3;
 
-    v1 = (struct s_141f98bd0_32 *)sub_145245780(((struct class_14626b050 *)(this)));
+    v1 = (struct s_141f98bd0_32 *)sub_145245780(this);
     if (v1 == NULL) {
         return ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf86(a2);
     }

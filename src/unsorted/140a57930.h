@@ -29,7 +29,7 @@ extern uint8_t g_14765a058[];
 extern v256_t g_14765a078;
 extern uint8_t g_14765a094[];
 
-uint128_t sub_140a57930(struct s_140a57930_0 *a1, uint64_t a2);
+void sub_140a57930(struct s_140a57930_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus
 }

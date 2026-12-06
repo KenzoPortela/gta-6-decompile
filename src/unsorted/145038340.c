@@ -17,7 +17,7 @@
 void sub_145038340(struct s_145038340_0 *a1, uint8_t a2)
 {
     struct s_145038340_32 *v1;
-    uint32_t v2, v5, v6, v7, v21, v22, v23, v24;
+    uint32_t v2, v5, v6, v7, v21, v22, v23, v24, v25;
     uint64_t v3, v10, v17, v20;
     void *v4, *v8, *v9, *v11, *v18, *v19;
     uint128_t v12, v13, v14, v15;
@@ -100,17 +100,18 @@ void sub_145038340(struct s_145038340_0 *a1, uint8_t a2)
         v21 = v1->f0xc_32;
         v22 = v3 + 1;
         v23 = v21 > v22 ? v21 : v22;
+        v24 = v23 - 1;
         for (;;) {
-            if (v23 - 1 == (uint32_t)v3) {
+            if (v24 == (uint32_t)v3) {
                 v3 = v23;
                 break;
             }
-            v24 = (uint32_t)v3 + 1;
-            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v24 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
-                v3 = v24;
+            v25 = (uint32_t)v3 + 1;
+            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v25 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
+                v3 = v25;
                 break;
             }
-            v3 = v24;
+            v3 = v25;
         }
     } while ((uint32_t)v3 != v2);
     return;

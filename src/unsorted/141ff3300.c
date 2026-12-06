@@ -3,20 +3,18 @@
 #include "unsorted/141ff3300.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/1401a7520.h"
-#include "unsorted/140551300.h"
 #include "unsorted/1405780c0.h"
 #include "unsorted/1407b64d0.h"
 #include "unsorted/1409cc560.h"
 #include "unsorted/140d6b460.h"
 #include "unsorted/140d8a980.h"
 #include "unsorted/1452fec40.h"
-#include "unsorted/1452feca0.h"
 #include "unsorted/145440e00.h"
 
 int32_t sub_141ff3300(struct class_1463c0050 *a1)
 {
     struct s_141ff3300_32 *v1;
-    struct s_1452feca0_0 *v2;
+    struct class_1463c0040 *v2;
     struct s_141ff3300_33 *v3;
     uint16_t v4;
     struct s_141ff3300_34 *v5, *v8;
@@ -25,7 +23,7 @@ int32_t sub_141ff3300(struct class_1463c0050 *a1)
     void *v10;
 
     v1 = (struct s_141ff3300_32 *)a1->f0x3f0_64;
-    v2 = (struct s_1452feca0_0 *)a1->f0x1e0_64;
+    v2 = (struct class_1463c0040 *)a1->f0x1e0_64;
     v3 = (struct s_141ff3300_33 *)sub_145440e00(v2, v1);
     if (v3 == NULL) {
         return 0;

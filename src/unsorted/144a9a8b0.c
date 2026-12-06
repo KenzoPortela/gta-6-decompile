@@ -24,7 +24,7 @@ __regs_t sub_144a9a8b0(void *a1)
         rax = (struct s_144a9a8b0_32 *)((uint64_t)(uint32_t)(v1 >> 32) << 32);
         return __regs(  (uint64_t)rax,   v1);
     }
-    rax = (struct s_144a9a8b0_32 *)((uint64_t (*)(FD_ANYARGS))sub_140d35050)(local_10,   &v1);
+    rax = (struct s_144a9a8b0_32 *)sub_140d35050(local_10,   &v1);
     if (rax != NULL) {
         rax = (struct s_144a9a8b0_32 *)sub_144db7a10(rax->f0x9c_32);
         if (rax != NULL) {

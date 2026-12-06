@@ -7,42 +7,43 @@
 #include "unsorted/1443cb690.h"
 #include "unsorted/14544b420.h"
 
-void class_1465f9ee0::vf26(struct s_1402232b0_2 *a2)
+uint64_t class_1465f9ee0::vf26(struct s_1402232b0_2 *a2)
 {
-    int32_t v1, v3;
-    int64_t v2;
-    void *v4, *v8;
-    uint32_t v5, v6, v7;
-    uint64_t v9;
+    int32_t v1, v4;
+    void *v2, *v5, *v9;
+    int64_t v3;
+    uint32_t v6, v7, v8;
+    uint64_t v10;
 
     v1 = this->f0x1d0_32;
     if (v1 < 1) {
-        ((struct class_1465f9120 *)((struct class_1465f9120 *)this))->vf26(a2); return;
+        return ((struct class_1465f9120 *)((struct class_1465f9120 *)this))->vf26(a2);
     }
-    v2 = 0;
-    v3 = v1;
+    v2 = (void *)a2 + 72;
+    v3 = 0;
+    v4 = v1;
     do {
-        if ((*(uint32_u *)(((char *)((void *)this)) + ((uint64_t)((uint32_t)v2 >> 5) << 2) + 468) >> ((uint32_t)v2 & 0x1f)) & 1) goto continue_b9;
-        v4 = ((char *)((void *)this)) + (v2 << 3);
-        v5 = *(uint32_u *)(((char *)(v4)) + 420);
-        v6 = *(uint32_u *)(((char *)(v4)) + 416);
-        v7 = a2->f0x44_32;
-        if (v7 != 0) {
-            v8 = ((char *)((void *)a2)) + 72;
-            v9 = (uint64_t)v7 << 3;
+        if ((*(uint32_u *)((void *)this + ((uint64_t)((uint32_t)v3 >> 5) << 2) + 468) >> ((uint32_t)v3 & 0x1f)) & 1) goto continue_b9;
+        v5 = (void *)this + (v3 << 3);
+        v6 = *(uint32_u *)(v5 + 420);
+        v7 = *(uint32_u *)(v5 + 416);
+        v8 = a2->f0x44_32;
+        if (v8 != 0) {
+            v9 = v2;
+            v10 = (uint64_t)v8 << 3;
             do {
-                if (*(uint32_u *)v8 == v6) {
-                    *(uint32_u *)(((char *)(v8)) + 4) = v5;
+                if (*(uint32_u *)v9 == v7) {
+                    *(uint32_u *)(v9 + 4) = v6;
                     goto continue_b9;
                 }
-                v8 = ((char *)(v8)) + 8;
-                v9 = v9 - 8;
-            } while (v9 != 0);
+                v9 = v9 + 8;
+                v10 = v10 - 8;
+            } while (v10 != 0);
         }
-        sub_14544b920(a2, v6, v5, 1);
-        v3 = this->f0x1d0_32;
+        sub_14544b920(a2, v7, v6, 1);
+        v4 = this->f0x1d0_32;
     continue_b9:
-        v2 = v2 + 1;
-    } while (v2 < v3);
-    ((struct class_1465f9120 *)((struct class_1465f9120 *)this))->vf26(a2); return;
+        v3 = v3 + 1;
+    } while (v3 < v4);
+    return ((struct class_1465f9120 *)((struct class_1465f9120 *)this))->vf26(a2);
 }

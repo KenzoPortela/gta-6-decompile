@@ -15,8 +15,7 @@ void class_14669cd90::vf4()
 
     v1 = (struct s_144913d10_32 *)this->f0xd0_64;
     if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
         }
@@ -24,11 +23,10 @@ void class_14669cd90::vf4()
     }
     v3 = (struct s_144913d10_33 *)this->f0xc8_64;
     if (v3 != NULL) {
-        v4 = v3->f0x30_32;
-        v3->f0x30_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x30_32, 0xffffffff);
         if (v4 == 1) {
             sub_144e3f350(v3);
-            sub_144d9c130(((uint64_t)(v3)));
+            sub_144d9c130(v3, 64);
         }
         this->f0xc8_64 = 0;
     }

@@ -12,18 +12,18 @@ int8_t sub_1419bc980(struct s_144ffa0a0_0 *a1, struct s_1419bc980_1 *a2, void *a
     uint128_t local_78;
     uint128_t local_68;
 
-    if ((uint8_t)VCALL(a2, 2)(a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 2))(a2)   == 0) {
         return 0;
     }
-    if ((uint8_t)VCALL(a2, 11)(a2)   != 0 || (a2->f0x54_8 & 0x20) != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 11))(a2)   != 0 || (a2->f0x54_8 & 0x20) != 0) {
         return 0;
     }
     v1 = a6;
-    if ((((uint8_t)VCALL(a2, 7)(a2)   ^ 1) | v1) != 1) {
+    if (((((uint8_t (*)(FD_ANYARGS))VCALL(a2, 7))(a2)   ^ 1) | v1) != 1) {
         return 0;
     }
     v2 = a5;
-    if ((((uint8_t)VCALL(a2, 8)(a2)   ^ 1) | v2) != 1) {
+    if (((((uint8_t (*)(FD_ANYARGS))VCALL(a2, 8))(a2)   ^ 1) | v2) != 1) {
         return 0;
     }
     v3 = a7;

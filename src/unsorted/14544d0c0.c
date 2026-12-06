@@ -13,7 +13,7 @@ uint128_t sub_14544d0c0(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, 
         return insert128(xmm4, as_u32((float)*(int32_u *)&g_1499aa7c8), 0, 32);
     }
     if ((v_sgt32x4(v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(a1, a2, 0, 4, 2, 3), a3, 0, 1, 4, 3), a4, 0, 1, 2, 4) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff)) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_140a13670)(a1, a2, a3, a4, a5, a6, a7);
+        return sub_140a13670(a1, a2, a3, a4, a5, a6, a7);
     }
     return 0;
 }

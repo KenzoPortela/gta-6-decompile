@@ -78,7 +78,7 @@ int32_t sub_141319640(struct s_1413199d0_0 *a1, struct s_141319640_1 *a2, struct
             *(uint64_u *)&local_50[8] = v1;
             *(uint32_u *)&local_50[36] = v2;
             *(uint32_u *)&local_50[26] = 0x1010101;
-            if ((uint8_t)sub_141319730(a1, local_50) == 0) {
+            if ((uint8_t)sub_141319730(a1, local_50, v2)   == 0) {
                 return 0;
             }
             rsi = 0;

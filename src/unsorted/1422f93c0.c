@@ -99,7 +99,7 @@ int32_t sub_1422f9480(void *a1, void *a2, uint64_t a3, uint64_t a4, uint8_t a5, 
             *(uint32_u *)local_c8 = v11;
             *(uint16_u *)&local_c0[4] = v12;
             *(uint16_u *)&local_c8[4] = v10;
-            v13 = (uint32_t)VCALL(v5, 3)(v5, v7, v8, v6, local_c8, a3, a4, a5, local_c0);
+            v13 = ((uint32_t (*)(FD_ANYARGS))VCALL(v5, 3))(v5, v7, v8, v6, local_c8, a3, a4, a5, local_c0);
             if (v13 != 0) {
                 return v13;
             }

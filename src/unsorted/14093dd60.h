@@ -12,7 +12,7 @@ extern const uint8_t g_146683890[];
 extern v128_t g_149e2a920;
 extern uint32_t g_149e2a928;
 
-void sub_14093dd60(struct s_14093dd60_0 *a1);
+int8_t sub_14093dd60(struct s_14093dd60_0 *a1);
 
 #ifdef __cplusplus
 }

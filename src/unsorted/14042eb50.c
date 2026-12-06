@@ -3,9 +3,9 @@
 #include "unsorted/14042eb50.h"
 #include "unsorted/140080cb0.h"
 
-void sub_14042eb50(struct s_14042eb50_0 *a1)
+int8_t sub_14042eb50(struct s_14042eb50_0 *a1)
 {
-    sub_14042eb60(a1->f0xfa_8); return;
+    return sub_14042eb60(a1->f0xfa_8);
 }
 
 int8_t sub_14042eb60(uint8_t a1)

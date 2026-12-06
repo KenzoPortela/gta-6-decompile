@@ -59,7 +59,8 @@ void sub_144e31d70(struct s_144e31d70_0 *a1)
             v9 = v9 + 16;
         }
     }
-    sub_144e4b670(0, a1->f0x30_32); return;
+    v7 = 0;
+    sub_144e4b670(v7, a1->f0x30_32); return;
 }
 
 void *sub_144e31e90(void *a1)

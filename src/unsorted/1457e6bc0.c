@@ -19,7 +19,7 @@ struct class_1463e61b0 *sub_1457e6bc0(struct class_1463e61b0 *a1, uint64_t a2)
     a1->f0x10_32 = 0;
     a1->f0x18_64 = 0;
     if ((uint32_t)a2 != 0) {
-        sub_144d9c130(a1);
+        sub_144d9c130(a1, 40);
     }
     return a1;
 }

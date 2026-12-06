@@ -25,9 +25,9 @@ void sub_143a57dc0(uint32_t a1, float a2);
 void sub_143a57de0(void);
 void sub_143a57e20(void);
 int32_t sub_143a57fd0(struct s_143a57fd0_0 *a1, void *a2);
-float sub_143a581e0(uint32_t a1);
+void sub_143a581e0(uint32_t a1);
 void sub_143a58290(uint32_t a1);
-float sub_143a582b0(void);
+void sub_143a582b0(void);
 
 #ifdef __cplusplus
 }

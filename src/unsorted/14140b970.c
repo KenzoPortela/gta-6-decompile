@@ -11,10 +11,10 @@ void sub_14140b970(void *a1, struct s_14140b970_1 *a2)
         *v46, *v51, *v53, *v54, *v60, *v62, *v63, *v64, *v67, *v70, *v71, *v73;
     uint32_t v3, v23, v36, v48, v69;
     uint16_t v4, v7, v8, v12, v15, v25, v30, v41, v43, v52, v58, v61;
-    uint64_t v5, v9, v10, v11, v14, v17, v19, v20, v39, v56, v68;
+    uint64_t v5, v9, v10, v11, v14, v17, v19, v20, v39, v57, v68;
     struct s_14140b970_33 *v6;
     uint8_t v28, v37, v40, v49, v50, v55, v66, v75;
-    int8_t v34, v42, v57, v59, v65;
+    int8_t v34, v42, v56, v59, v65;
     int32_t v35, v47, v72, v74;
     uint8_t local_19e[22];
     uint64_t local_188;
@@ -133,9 +133,9 @@ void sub_14140b970(void *a1, struct s_14140b970_1 *a2)
                     v53 = v2 + ((uint32_t)((uint64_t)v52 * 9) << 4);
                     v54 = v53 + 138;
                     v55 = *(uint8_t *)v54;
+                    v56 = v55;
                     if (v55 != 1) {
-                        v56 = v52;
-                        v57 = v55;
+                        v57 = v52;
                         v58 = v19;
                         v59 = 254;
                         v43 = v52;
@@ -154,15 +154,15 @@ void sub_14140b970(void *a1, struct s_14140b970_1 *a2)
                         *(uint16_u *)v51 = v61;
                         v19 = *(uint16_u *)v18;
                         v67 = v2 + ((uint32_t)(v19 * 9) << 4);
-                        v56 = *(uint16_u *)(v67 + 134);
-                        v68 = (uint32_t)(v56 * 9) << 4;
-                        v57 = *(uint8_t *)(v2 + v68 + 138);
+                        v57 = *(uint16_u *)(v67 + 134);
+                        v68 = (uint32_t)(v57 * 9) << 4;
+                        v56 = *(uint8_t *)(v2 + v68 + 138);
                         v58 = v19;
                         v59 = *(uint8_t *)(v67 + 138);
-                        v43 = v56;
+                        v43 = v57;
                     }
-                    v69 = v57;
-                    v70 = v2 + ((uint32_t)(v56 * 9) << 4);
+                    v69 = v56;
+                    v70 = v2 + ((uint32_t)(v57 * 9) << 4);
                     v71 = v70 + 136;
                     v72 = -v69;
                     v73 = v2 + ((uint32_t)(v19 * 9) << 4);
@@ -170,7 +170,7 @@ void sub_14140b970(void *a1, struct s_14140b970_1 *a2)
                     *(uint16_u *)v71 = v58;
                     v74 = (uint32_t)v59 + (uint64_t)(uint32_t)(~(v72 >> 31) & v72) + 1;
                     *(uint8_t *)(v73 + 138) = v74;
-                    v75 = v57 + (uint8_t)(~(v74 >> 31) & v74) + 1;
+                    v75 = v56 + (uint8_t)(~(v74 >> 31) & v74) + 1;
                     *(uint8_t *)(v70 + 138) = v75;
                     v50 = v75;
                 }

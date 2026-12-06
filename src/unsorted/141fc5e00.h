@@ -10,7 +10,7 @@ extern "C" {
 
 struct s_1400095e0_32;
 
-uint64_t sub_141fc5e00(struct s_141fc5e00_0 *a1, uint32_t a2, void *a3);
+void sub_141fc5e00(struct s_141fc5e00_0 *a1, uint32_t a2, void *a3);
 
 #ifdef __cplusplus
 }

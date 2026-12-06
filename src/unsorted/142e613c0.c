@@ -15,7 +15,7 @@ void sub_142e613c0(struct s_142e613c0_0 *a1, uint64_t a2, struct s_142e613c0_2 *
     if (a3 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(a3, 2)(a3, 0x6c0950e9)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 2))(a3, 0x6c0950e9)   == 0) {
         return;
     }
     v1 = a3->f0x10_32;

@@ -70,58 +70,10 @@ extern "C" {
 #define s_143b85fb0_37 s_14011c6a0_32
 #define s_143b872f0_0 s_14011c6a0_32
 #define s_143b87500_38 s_14011c6a0_32
-#define s_143b7f620_0 s_1401774e0_36
-#define s_143b80760_0 s_1401774e0_36
-#define s_143b80a90_0 s_1401774e0_36
-#define s_143b82d30_32 s_1401774e0_36
-#define s_143b83640_0 s_1401774e0_36
-#define s_143b85fb0_36 s_1401774e0_36
-#define s_143b86630_0 s_1401774e0_36
-#define s_143b86630_33 s_1401774e0_36
 #define s_143b87500_41 s_140280e60_34
 #define s_143b85fb0_33 s_1402ee3f0_37
 #define s_143b87500_40 s_1403e5eb0_0
 #define s_143b82190_33 s_1404e9720_34
-#define s_143b7f760_0 s_14139f5f0_0
-#define s_143b7fbc0_32 s_14139f5f0_0
-#define s_143b7fc80_0 s_14139f5f0_0
-#define s_143b7fcd0_0 s_14139f5f0_0
-#define s_143b7fe20_0 s_14139f5f0_0
-#define s_143b7fea0_0 s_14139f5f0_0
-#define s_143b802f0_0 s_14139f5f0_0
-#define s_143b80400_0 s_14139f5f0_0
-#define s_143b806d0_0 s_14139f5f0_0
-#define s_143b808e0_0 s_14139f5f0_0
-#define s_143b80c00_0 s_14139f5f0_0
-#define s_143b81230_0 s_14139f5f0_0
-#define s_143b812c0_0 s_14139f5f0_0
-#define s_143b81480_0 s_14139f5f0_0
-#define s_143b816f0_0 s_14139f5f0_0
-#define s_143b81a10_0 s_14139f5f0_0
-#define s_143b81c40_0 s_14139f5f0_0
-#define s_143b82190_0 s_14139f5f0_0
-#define s_143b826a0_0 s_14139f5f0_0
-#define s_143b82b60_0 s_14139f5f0_0
-#define s_143b82ce0_0 s_14139f5f0_0
-#define s_143b82d30_0 s_14139f5f0_0
-#define s_143b82f80_0 s_14139f5f0_0
-#define s_143b83020_0 s_14139f5f0_0
-#define s_143b832c0_0 s_14139f5f0_0
-#define s_143b835b0_0 s_14139f5f0_0
-#define s_143b83750_0 s_14139f5f0_0
-#define s_143b83850_0 s_14139f5f0_0
-#define s_143b83f30_0 s_14139f5f0_0
-#define s_143b841a0_0 s_14139f5f0_0
-#define s_143b84460_0 s_14139f5f0_0
-#define s_143b845d0_0 s_14139f5f0_0
-#define s_143b84890_33 s_14139f5f0_0
-#define s_143b85630_0 s_14139f5f0_0
-#define s_143b85ba0_0 s_14139f5f0_0
-#define s_143b85c60_0 s_14139f5f0_0
-#define s_143b85e80_0 s_14139f5f0_0
-#define s_143b85fb0_0 s_14139f5f0_0
-#define s_143b87390_32 s_14139f5f0_0
-#define s_143b87500_0 s_14139f5f0_0
 #define s_143b7e4f0_33 s_140006c10_32
 #define s_143b7e4f0_34 s_140082c10_34
 #define s_143b7e4f0_35 s_14000e2a0_37
@@ -187,6 +139,7 @@ extern "C" {
 #define s_143b826a0_36 s_14003aff0_32
 #define s_143b826a0_37 s_14005d3e0_34
 #define s_143b826a0_39 s_140082c10_34
+#define s_143b82a70_16 s_14114df40_33
 #define s_143b82a70_32 s_14114df40_33
 #define s_143b82ce0_32 s_140003c30_33
 #define s_143b83020_32 s_14098f910_34
@@ -250,8 +203,8 @@ extern "C" {
 #define s_143b85ba0_34 s_14025d7f0_35
 #define s_143b85ba0_35 s_14006a130_0
 #define s_143b85c10_32 s_140001440_32
+#define s_143b85c40_16 s_140050480_35
 #define s_143b85c40_32 s_140001440_32
-#define s_143b85c40_33 s_140050480_35
 #define s_143b85c60_32 s_140001440_32
 #define s_143b85c60_34 s_14193fa00_36
 #define s_143b85c60_36 s_140082c10_34
@@ -276,6 +229,8 @@ extern "C" {
 #define s_1419dbb00_1 s_1400016d0_33
 #define s_1419dbe60_1 s_1400016d0_33
 #define s_1452c44c0_0 s_1400016d0_33
+#define s_14589cde0_0 s_14589cc50_36
+#define s_14589cc50_36 s_143119910_33
 
 #define FD_SLOTS_class_14652f690 FD_SLOTS_class_14620ae90
 struct class_14652f690_vtbl { FD_SLOTS_class_14652f690 } __attribute__((packed));
@@ -286,10 +241,10 @@ _Static_assert(sizeof(struct class_1466ad230_vtbl) == 1128, "");
 #define FD_FIELDS_class_14652f690 FD_FIELDS_class_14620ae90
 struct class_14652f690 { union { struct class_14652f690_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14652f690 
 #ifdef __cplusplus
-void vf140();
+struct class_14652f690 * vf140();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14652f690) == 1040, "");
+_Static_assert(sizeof(struct class_14652f690) == 1640, "");
 #define FD_FIELDS_class_1466ad230 FD_FIELDS_class_1466c1a00
 struct class_1466ad230 { union { struct class_1466ad230_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1466ad230 
 #ifdef __cplusplus
@@ -445,11 +400,59 @@ struct s_143b87390_36 {
     };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_143b87390_36) == 204, "");
+#define s_143b7f620_0 class_1463ca1c0
+#define s_143b80760_0 class_1463ca1c0
+#define s_143b80a90_0 class_1463ca1c0
+#define s_143b82d30_32 class_1463ca1c0
+#define s_143b83640_0 class_1463ca1c0
+#define s_143b85fb0_36 class_1463ca1c0
+#define s_143b86630_0 class_1463ca1c0
+#define s_143b86630_33 class_1463ca1c0
 #define s_143b7f270_0 class_14652e0f0
 #define s_143b7f580_0 class_14652e0f0
+#define s_143b7f760_0 class_14652e0f0
+#define s_143b7fbc0_32 class_14652e0f0
 #define s_143b7fc40_0 class_14652e0f0
+#define s_143b7fc80_0 class_14652e0f0
+#define s_143b7fcd0_0 class_14652e0f0
+#define s_143b7fe20_0 class_14652e0f0
+#define s_143b7fea0_0 class_14652e0f0
+#define s_143b802f0_0 class_14652e0f0
+#define s_143b80400_0 class_14652e0f0
+#define s_143b806d0_0 class_14652e0f0
+#define s_143b808e0_0 class_14652e0f0
+#define s_143b80c00_0 class_14652e0f0
+#define s_143b81230_0 class_14652e0f0
+#define s_143b812c0_0 class_14652e0f0
+#define s_143b81480_0 class_14652e0f0
+#define s_143b816f0_0 class_14652e0f0
+#define s_143b81a10_0 class_14652e0f0
+#define s_143b81c40_0 class_14652e0f0
+#define s_143b82190_0 class_14652e0f0
+#define s_143b826a0_0 class_14652e0f0
 #define s_143b82a70_0 class_14652e0f0
+#define s_143b82b60_0 class_14652e0f0
+#define s_143b82ce0_0 class_14652e0f0
+#define s_143b82d30_0 class_14652e0f0
+#define s_143b82f80_0 class_14652e0f0
+#define s_143b83020_0 class_14652e0f0
+#define s_143b832c0_0 class_14652e0f0
+#define s_143b835b0_0 class_14652e0f0
+#define s_143b83750_0 class_14652e0f0
 #define s_143b837b0_0 class_14652e0f0
+#define s_143b83850_0 class_14652e0f0
+#define s_143b83f30_0 class_14652e0f0
+#define s_143b841a0_0 class_14652e0f0
+#define s_143b84460_0 class_14652e0f0
+#define s_143b845d0_0 class_14652e0f0
+#define s_143b84890_33 class_14652e0f0
+#define s_143b85630_0 class_14652e0f0
+#define s_143b85ba0_0 class_14652e0f0
+#define s_143b85c60_0 class_14652e0f0
+#define s_143b85e80_0 class_14652e0f0
+#define s_143b85fb0_0 class_14652e0f0
+#define s_143b87390_32 class_14652e0f0
+#define s_143b87500_0 class_14652e0f0
 #define s_143b7eb50_36 class_146628a10
 #define s_143b7eb50_40 class_146628a10
 #define s_143b7eb50_43 class_146628a10
@@ -528,11 +531,13 @@ struct s_140001440_32;
 struct s_1401ca7b0_38;
 struct s_1401ca7b0_38;
 struct s_143b85c10_0;
+struct s_140050480_35;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_14011c6a0_32;
 struct s_143b87390_0;
 struct s_1400016d0_33;
+struct s_143119910_33;
 
 extern const uint8_t g_146177d00[];
 extern const uint8_t g_14652f300[];
@@ -574,7 +579,7 @@ int32_t sub_143b7fe20(struct class_14652e0f0 *a1, struct s_141813040_1 *a2);
 void sub_143b7fea0(struct class_14652e0f0 *a1, struct s_141813040_1 *a2, void *a3);
 void sub_143b7ffa0(struct s_143b7ffa0_0 *a1, void *a2, void *a3);
 void sub_143b80050(struct s_143b80050_0 *a1);
-int32_t sub_143b80090(struct s_143b80090_0 *a1);
+void sub_143b80090(struct s_143b80090_0 *a1);
 int8_t sub_143b802b0(uint8_t a1, void *a2, uint32_t a3);
 void sub_143b802f0(struct class_14652e0f0 *a1, uint32_t a2);
 struct s_143b803d0_0 *sub_143b803d0(struct s_143b803d0_0 *a1);
@@ -624,22 +629,22 @@ void sub_143b84ed0(void *a1, int32_t a2, void *a3, struct s_143b84ed0_3 *a4, uin
 void sub_143b84fb0(struct class_14652e0f0 *a1, void *a2);
 void sub_143b85030(struct s_143b85030_0 *a1);
 void sub_143b850b0(struct s_143b850b0_0 *a1);
-void sub_143b85380(struct s_143b85380_0 *a1);
-void sub_143b855f0(struct s_143b855f0_0 *a1);
-void sub_143b85610(struct s_143b85610_0 *a1);
+void *sub_143b85380(struct s_143b85380_0 *a1);
+uint64_t sub_143b855f0(struct s_143b855f0_0 *a1);
+uint64_t sub_143b85610(struct s_143b85610_0 *a1);
 void sub_143b85630(struct class_14652e0f0 *a1);
 void sub_143b85810(struct s_143b85810_0 *a1);
 void sub_143b85850(struct s_143b85850_0 *a1, void *a2, void *a3);
 struct s_143b85b40_0 *sub_143b85b40(struct s_143b85b40_0 *a1);
 struct s_143b85b70_0 *sub_143b85b70(struct s_143b85b70_0 *a1);
 int32_t sub_143b85ba0(struct class_14652e0f0 *a1);
-void sub_143b85c10(struct s_143b85c10_0 *a1);
-void sub_143b85c40(void *a1);
+struct s_14589cde0_0 *sub_143b85c10(struct s_143b85c10_0 *a1);
+struct s_143b85c40_16 *sub_143b85c40(void *a1);
 int8_t sub_143b85c60(struct class_14652e0f0 *a1);
 int8_t sub_143b85e80(struct class_14652e0f0 *a1);
 int32_t sub_143b85f40(struct s_143b85f40_0 *a1, void *a2);
 int8_t sub_143b85f90(void *a1);
-uint64_t sub_143b85fa0(void *a1);
+void sub_143b85fa0(void *a1);
 int32_t sub_143b85fb0(struct class_14652e0f0 *a1);
 uint64_t sub_143b86630(struct class_14652e0f0 *a1, struct s_143b86630_1 *a2);
 void sub_143b86e80(struct s_1408a52a0_0 *a1, void *a2);

@@ -20,7 +20,7 @@ void sub_143d3e810(struct s_143d3e810_0 *a1, uint32_t a2)
     v1 = *(ptr_u *)(a1->f0x18_64 + ((uint64_t)a2 << 3));
     if ((v1->f0x8_8 & 2) != 0) {
         v2 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
-        if ((uint8_t)VCALL(v1, 10)(v1, v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 10))(v1, v2)   != 0) {
             sub_140d1e6b0(v1, v2);
             sub_143810af0(v1->f0x10_16, v2);
             if ((v1->f0x8_8 & 1) != 0) {

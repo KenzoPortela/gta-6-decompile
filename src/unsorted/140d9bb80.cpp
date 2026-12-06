@@ -4,15 +4,17 @@
 #include "unsorted/140989c90.h"
 #include "unsorted/145714b60.h"
 
-void class_1465bef80::vf5()
+uint64_t class_1465bef80::vf5()
 {
-    this->vt->vf11(this);
+    uint64_t v1;
+
+    v1 = this->vt->vf11(this);
     if (this->f0x58_64 != 0) {
         if (this->f0x30_32 == 2) {
             this->f0x45_8 = 1;
         }
-        sub_145714ef0(this);
+        sub_145714ef0(this,   &v1);
         this->f0x44_8 = 1;
     }
-    return;
+    return v1;
 }

@@ -161,7 +161,7 @@ int32_t sub_141e46a10(void *a1)
             if (v35 == NULL) goto continue_b11;
             do {
                 v36 = (struct s_141e46a10_33 *)v35->f0x100_64;
-                sub_144d9c130(v35);
+                sub_144d9c130(v35, 16);
                 v35 = v36;
             } while (v35 != NULL);
             v34 = *(uint32_u *)&local_78[8];

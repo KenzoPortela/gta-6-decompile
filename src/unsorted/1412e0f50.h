@@ -5,22 +5,23 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1412e1630_1 s_1400016d0_33
 #define s_1412e0ff0_32 s_1400b2bd0_32
+#define s_1412e0ff0_33 s_1400b2bd0_32
 #define s_1412e1260_32 s_1400b2bd0_32
+#define s_1412e1260_33 s_1400b2bd0_32
 #define s_1412e1510_32 s_1400b2bd0_32
+#define s_1412e1510_33 s_1400b2bd0_32
 #define s_1412e1630_34 s_1400b2bd0_32
 #define s_1412e17b0_33 s_1400b2bd0_32
+#define s_1412e17b0_34 s_1400b2bd0_32
 #define s_1412e19b0_32 s_1400b2bd0_32
 #define s_1412e1f80_32 s_1400b2bd0_32
-#define s_1412e0ff0_33 s_1400b2cf0_1
-#define s_1412e1260_33 s_1400b2cf0_1
-#define s_1412e1510_33 s_1400b2cf0_1
-#define s_1412e17b0_34 s_1400b2cf0_1
-#define s_1412e1f80_33 s_1400b2cf0_1
-#define s_1412e2330_1 s_1400b2cf0_1
-#define s_1412e1f80_37 s_1400b2cf0_34
-#define s_1412e2330_32 s_1400b2cf0_34
+#define s_1412e1f80_33 s_1400b2bd0_32
+#define s_1412e2330_1 s_1400b2bd0_32
 #define s_1412e10d0_0 s_1400b3550_1
 #define s_1412e2350_0 s_1400b3550_1
+#define s_1412e19b0_36 s_1401d85a0_36
+#define s_1412e1f80_37 s_1401d85a0_36
+#define s_1412e2330_32 s_1401d85a0_36
 #define s_1412e0f50_0 s_1401eadd0_0
 #define s_1412e0ff0_0 s_1401eadd0_0
 #define s_1412e1260_0 s_1401eadd0_0
@@ -33,7 +34,6 @@ extern "C" {
 #define s_1412e1cc0_0 s_14047fa70_0
 #define s_1412e1510_1 s_1406bc060_32
 #define s_1412e1510_34 s_14076fbd0_38
-#define s_1412e19b0_36 s_140a48150_34
 #define s_1412e22f0_0 s_140dfa9c0_35
 #define s_1412e1260_34 s_141017110_45
 #define s_1412e11a0_32 s_140040480_32
@@ -43,7 +43,7 @@ extern "C" {
 #define s_1412e1510_35 s_140001440_32
 #define s_1412e1510_36 s_1400095e0_32
 #define s_1412e1630_32 s_14003aff0_32
-#define s_1412e1630_33 s_140323c90_41
+#define s_1412e1630_33 s_1401d85a0_34
 #define s_1412e17b0_32 s_140049890_33
 #define s_1412e17b0_35 s_140049890_34
 #define s_1412e17b0_37 s_1400535c0_34
@@ -53,9 +53,9 @@ extern "C" {
 #define s_1412e1c80_32 s_1400f9050_37
 #define s_1412e1cc0_32 s_140025f40_2
 #define s_1412e1d30_32 s_140001550_33
-#define s_1412e1d30_33 s_140003ab0_36
+#define s_1412e1d30_33 s_140001140_32
 #define s_1412e1d30_34 s_140001550_33
-#define s_1412e1d30_35 s_140003ab0_36
+#define s_1412e1d30_35 s_140001140_32
 #define s_1412e1f80_35 s_140057c80_38
 #define s_140dfa9c0_35 s_140051d40_34
 #define s_14550c740_0 s_1400b3550_1
@@ -110,7 +110,7 @@ struct s_1401eadd0_0;
 struct s_14047fa70_0;
 struct s_1401eadd0_0;
 struct s_140051d40_34;
-struct s_1400b2cf0_1;
+struct s_1400b2bd0_32;
 struct s_1400b3550_1;
 struct s_1400b3550_1;
 

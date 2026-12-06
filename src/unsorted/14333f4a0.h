@@ -30,9 +30,11 @@ int8_t vf10(struct s_14333f500_1 *a2); void vf9(uint64_t a2, struct s_140001440_
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463f8f80) == 24, "");
 
+struct class_1463f8f80;
+
 extern const uint8_t g_1463f8f80[];
 
-void sub_14333f4a0(void);
+struct class_1463f8f80 *sub_14333f4a0(void);
 
 #ifdef __cplusplus
 }

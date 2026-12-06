@@ -27,7 +27,7 @@ int32_t class_146532f30::vf86(struct s_140001440_32 *a2)
             return 15;
         }
     }
-    v3 = ((struct s_14057d2e0_33 *)(*(ptr_u *)(*(uint64_u *)&g_14a9ec5b0 + 24)));
+    v3 = *(ptr_u *)(*(uint64_u *)&g_14a9ec5b0 + 24);
     if (v3 == NULL) {
         v4 = v1;
     } else {
@@ -46,5 +46,5 @@ int32_t class_146532f30::vf86(struct s_140001440_32 *a2)
     if ((uint8_t)sub_1453d8230(v4) != 0) {
         return 9;
     }
-    return sub_145245880(((struct class_14620b310 *)(this)));
+    return sub_145245880(this);
 }

@@ -1,9 +1,9 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141c195a0.h"
-#include "unsorted/1406f0740.h"
+#include "unsorted/14108e940.h"
 
-uint128_t sub_141c195a0(struct s_141c195a0_0 *a1, void *a2, void *a3)
+void sub_141c195a0(struct s_141c195a0_0 *a1, void *a2, void *a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27;
@@ -40,5 +40,5 @@ uint128_t sub_141c195a0(struct s_141c195a0_0 *a1, void *a2, void *a3)
         v6 = v_fsub32x4(v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v5) & v_fmul32x4(v9, v5), v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v26) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v27, v27), v26), u128(0x3f0000003f000000, 0x3f0000003f000000)), v27, v27), v26));
     }
     *(uint128_t *)a2 = v6;
-    return v6;
+    return;
 }

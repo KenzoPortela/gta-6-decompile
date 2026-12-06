@@ -67,6 +67,7 @@ void sub_1407a0210(struct s_1407a0210_0 *a1, void *a2, uint32_t a3, uint32_t a4)
         v5 = a1->f0x9c_32;
         v2 = (struct s_140c5fab0_2 *)a1->f0xa0_64;
         v9 = (void *)a1 + 40;
+        v4 = (void *)a1 + 8;
         if ((uint8_t)v8 == 0) {
             local_20 = a3;
             local_38 = (uint64_t)v9;
@@ -78,7 +79,6 @@ void sub_1407a0210(struct s_1407a0210_0 *a1, void *a2, uint32_t a3, uint32_t a4)
             local_28 = 255;
             local_30 = 0xf4f6bfcc;
         }
-        v4 = (void *)a1 + 8;
         sub_140c5fab0(a2, v5, v2, v4, local_38, local_30, local_28, local_20);
         return;
     case 4:

@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/1400c8190.h"
 
-void sub_144d8bee0(struct s_144d8bee0_0 *a1, struct s_144d8bee0_1 *a2, void *a3, uint64_t a4, uint32_t a5)
+void *sub_144d8bee0(struct s_144d8bee0_0 *a1, struct s_144d8bee0_1 *a2, void *a3, uint64_t a4, uint32_t a5)
 {
     void *v1, *v2, *v6, *v18;
     uint32_t v3, v5, v13, v16, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33,
@@ -167,5 +167,5 @@ void sub_144d8bee0(struct s_144d8bee0_0 *a1, struct s_144d8bee0_1 *a2, void *a3,
         *(uint8_t *)(v51 + v57) = v56;
         v46 = v46 + 8;
     } while (v46 != 71);
-    return;
+    return v1;
 }

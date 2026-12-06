@@ -68,8 +68,8 @@ void sub_1452929c0(void *a1, uint32_t a2, uint32_t a3, struct s_144e32cc0_2 *a4)
             }
         }
         v4 = v4 + 1;
-        if (v4 >= v5) break;
         v3 = (void *)v3 + 24;
+        if (v4 >= v5) break;
     }
     return;
 }

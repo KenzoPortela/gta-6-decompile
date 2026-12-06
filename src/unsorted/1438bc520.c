@@ -7,7 +7,7 @@
 #include "unsorted/1404a2380.h"
 #include "unsorted/1452af620.h"
 
-void *sub_1438bc520(struct s_1438bc520_0 *a1)
+void sub_1438bc520(struct s_1438bc520_0 *a1)
 {
     uint64_t v1;
     struct s_1438bc520_32 *v2;
@@ -26,7 +26,7 @@ void *sub_1438bc520(struct s_1438bc520_0 *a1)
         v4 = *(ptr_u *)(v2->f0x20_64 + ((uint64_t)(uint32_t)v3 << 3));
         if (v4 != NULL) {
             if ((uint8_t)sub_1404a2380(v4, v1, 0) != 0) {
-                return (void *)&g_14a9504a8;
+                return;
             }
             v2 = *(ptr_u *)&g_14a9ec8e0;
         }
@@ -36,9 +36,9 @@ void *sub_1438bc520(struct s_1438bc520_0 *a1)
         v6 = *(ptr_u *)(v2->f0x20_64 + ((uint64_t)(uint32_t)v5 << 3));
         if (v6 != NULL) {
             if ((uint8_t)sub_1404a2380(v6, v1, 0) != 0) {
-                return (void *)&g_14a9504b0;
+                return;
             }
         }
     }
-    return (void *)&g_14a9504b4;
+    return;
 }

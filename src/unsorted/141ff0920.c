@@ -12,7 +12,7 @@ int32_t sub_141ff0920(struct s_14522cfc0_0 *a1)
 {
     uint64_t rsi;
     uint32_t v1;
-    uint64_t v2, v3;
+    uint64_t v2, v3, v7;
     struct s_141ff0920_32 *v4;
     struct s_141ff0920_33 *v5;
     struct s_141ff0920_34 *v6;
@@ -34,8 +34,9 @@ int32_t sub_141ff0920(struct s_14522cfc0_0 *a1)
             if (v6 != NULL && (v6->f0xb1_8 & 1) != 0) break;
         }
         v2 = (v2 & 0xffffffffffffff00) | (uint8_t)(v3 >= v1);
+        v7 = v3 + 1;
         if (v3 == v1) break;
-        v3 = v3 + 1;
+        v3 = v7;
     }
     return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
 }

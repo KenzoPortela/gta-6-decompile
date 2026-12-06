@@ -13,7 +13,7 @@ uint64_t sub_142cf7030(struct s_142cf7030_0 *a1, void *a2, struct s_142cf7030_2 
     if (v1 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v1, 13)(v1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 13))(v1)   != 0) {
         return 0;
     }
     v2 = (void *)a1->f0xff8_64;

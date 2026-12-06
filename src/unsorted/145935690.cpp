@@ -19,7 +19,7 @@ struct class_1463999d0 *class_1463999d0::vf2()
 
 struct class_1463999d0 *class_1463999d0::ctor(struct class_1463999d0 *a2)
 {
-    ((struct class_1463998b0 *)((struct class_1463998b0 *)this))->ctor_3(((struct class_1463998b0 *)(a2)));
-    this->vt = ((struct class_1463999d0_vtbl *)((void *)&g_1463999d0));
+    ((struct class_1463998b0 *)((struct class_1463998b0 *)this))->ctor_3(a2);
+    this->vt = (void *)&g_1463999d0;
     return this;
 }

@@ -15,7 +15,7 @@ _Static_assert(sizeof(struct class_1463ca700_vtbl) == 1320, "");
 #define FD_FIELDS_class_1463ca700 FD_FIELDS_class_1466503a0
 struct class_1463ca700 { union { struct class_1463ca700_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463ca700 
 #ifdef __cplusplus
-int32_t vf27(int32_t a2, uint32_t a3); struct class_1463ca700 * ctor(); struct class_1463ca700 * deleting_dtor(uint32_t a2); void vf31(); void vf33();
+int32_t vf27(int32_t a2, uint32_t a3); struct class_1463ca700 * ctor(); struct class_1463ca700 * deleting_dtor(uint32_t a2); uint64_t vf31(); void * vf33();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463ca700) == 2974, "");

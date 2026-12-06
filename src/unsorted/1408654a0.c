@@ -31,7 +31,7 @@ int8_t sub_1408654a0(void)
 
 int8_t sub_1408654f0(struct s_1408654f0_0 *a1)
 {
-    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)&g_149e24de0 + 444) != 0), 0)) {
+    if (*(uint8_t *)(*(uint64_u *)&g_149e24de0 + 444) != 0) {
         return 1;
     }
     return a1->f0x8_32 != a1->f0x4_32;

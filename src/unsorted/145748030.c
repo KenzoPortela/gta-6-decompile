@@ -32,7 +32,7 @@ void sub_145748030(struct class_14640f810 *a1, uint64_t a2, uint64_t a3, uint32_
     sub_140881990(a1->f0x10_64, 0x1dfbbb00, 1, __noarg);
     sub_14125c3e0(a1, 2, 1, 4, a1->f0x520_32);
     sub_1454640f0(a1, 3, 1);
-    sub_1412636b0(a1);
+    sub_1412636b0(a1, 3);
     v1 = (struct s_145748030_32 *)a1->f0x10_64;
     v2 = sub_14526f780(v1->f0x9c_32);
     if (v2 != 0) {

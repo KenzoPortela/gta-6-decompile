@@ -9,18 +9,18 @@
 #include "unsorted/143dddad0.h"
 #include "unsorted/143df75f0.h"
 
-void sub_143df7bc0(struct s_143df7bc0_0 *a1, void *a2)
+uint64_t sub_143df7bc0(struct s_143df7bc0_0 *a1, void *a2)
 {
     uint64_t v1;
 
     v1 = sub_143df7920(a1->f0x8_64, a2);
     if ((uint32_t)v1 == -1) {
-        return;
+        return v1;
     }
-    sub_143df7c80(a1, (uint32_t)v1, __noarg, __noarg); return;
+    return sub_143df7c80(a1, (uint32_t)v1, __noarg, __noarg);
 }
 
-void sub_143df7bf0(void *a1)
+uint64_t sub_143df7bf0(void *a1)
 {
     struct s_143df7bf0_32 *v1;
     uint64_t v2, v3, v4, v5;
@@ -39,19 +39,18 @@ void sub_143df7bf0(void *a1)
             v3 = local_8;
         }
     }
-    sub_143df7bc0(v3 + 8, v1->f0x8_64);
-    return;
+    return sub_143df7bc0(v3 + 8, v1->f0x8_64);
 }
 
-void sub_143df7c80(struct s_143df7c80_0 *a1, uint32_t a2, uint64_t a3, uint128_t a4)
+uint64_t sub_143df7c80(struct s_143df7c80_0 *a1, uint32_t a2, uint64_t a3, uint128_t a4)
 {
     uint128_t ymm3h;
     struct s_143df7c80_32 *v1;
     uint32_t v2;
-    uint64_t v3, v5, v8;
-    v256_t v4, v7, v9;
+    uint64_t v3, v5, v7, v10;
+    v256_t v4, v8, v9, v11;
     void *v6;
-    uint128_t v10, v11;
+    uint128_t v12, v13;
 
     v1 = (struct s_143df7c80_32 *)a1->f0x8_64;
     v2 = v1->f0x8_32 - 1;
@@ -60,20 +59,22 @@ void sub_143df7c80(struct s_143df7c80_0 *a1, uint32_t a2, uint64_t a3, uint128_t
         v4 = concat256_128(ymm3h, a4);
         v5 = v2 - v3;
         v6 = (void *)v1 + (v3 << 3) + 48;
-        v7 = zext256_64(v5 - 1);
-        v8 = 0;
+        v7 = (v5 + 3) & 0xfffffffffffffffc;
+        v8 = zext256_64(v5 - 1);
+        v9 = xor256(v_shuffle64x4(v8, v8, 0, 0, 0, 0), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000));
+        v10 = 0;
         do {
-            v9 = xor256(v_sgt64x4(xor256(or256(v_shuffle64x4(zext256_64(v8), zext256_64(v8), 0, 0, 0, 0), v256(0x3, 0x2, 0x1, 0x0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), xor256(v_shuffle64x4(v7, v7, 0, 0, 0, 0), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000))), v_eq32x8(v4, v4));
-            __unknown("unlifted vpmaskmovq mem=read",   v6,   v8,   trunc128_256(v9),   extract128_256(v9, 128),   &v10,   &v11);
-            __unknown("unlifted vpmaskmovq mem=rw",   v6,   v8,   trunc128_256(v9),   v11,   extract128_256(v9, 128),   v10);
-            v8 = v8 + 4;
-        } while (((v5 + 3) & 0xfffffffffffffffc) != v8);
+            v11 = xor256(v_sgt64x4(xor256(or256(v_shuffle64x4(zext256_64(v10), zext256_64(v10), 0, 0, 0, 0), v256(0x3, 0x2, 0x1, 0x0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), v9), v_eq32x8(v4, v4));
+            __unknown("unlifted vpmaskmovq mem=read",   v6,   v10,   trunc128_256(v11),   extract128_256(v11, 128),   &v12,   &v13);
+            __unknown("unlifted vpmaskmovq mem=rw",   v6,   v10,   trunc128_256(v11),   v13,   extract128_256(v11, 128),   v12);
+            v10 = v10 + 4;
+        } while (v7 != v10);
         v1 = (struct s_143df7c80_32 *)a1->f0x8_64;
     }
-    sub_143de0410(v1); return;
+    return sub_143de0410(v1);
 }
 
-void sub_143df7d10(void *a1, uint64_t a2, uint64_t a3, uint128_t a4)
+uint64_t sub_143df7d10(void *a1, uint64_t a2, uint64_t a3, uint128_t a4)
 {
     struct s_143df7d10_32 *v1;
     uint64_t v2, v3, v4, v5;
@@ -92,6 +93,5 @@ void sub_143df7d10(void *a1, uint64_t a2, uint64_t a3, uint128_t a4)
             v3 = local_8;
         }
     }
-    sub_143df7c80(v3 + 8, v1->f0x8_32, __noarg, a4);
-    return;
+    return sub_143df7c80(v3 + 8, v1->f0x8_32, __noarg, a4);
 }

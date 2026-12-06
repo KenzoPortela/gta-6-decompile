@@ -11,10 +11,10 @@ void sub_145c66330(void)
     return;
 }
 
-uint128_t sub_145c66350(void)
+void sub_145c66350(void)
 {
     *(uint8_t *)&g_149e4eeb7 = 0;
     *(uint32_u *)&g_149e4eeb0 = 0;
     *(uint128_u *)&g_149e4eea0 = 0;
-    return 0;
+    return;
 }

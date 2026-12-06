@@ -16,16 +16,17 @@ uint64_t sub_14068df50(void *a1, uint16_t a2)
 void *sub_14068df90(void *a1, uint16_t a2, uint64_t a3)
 {
     uint64_t v1;
-    uint32_t v2;
+    uint32_t v2, v3;
 
     if (a2 != 0) {
         v1 = a2;
         do {
             v2 = *(uint32_u *)(a1 + 16);
+            v3 = (uint32_t)a3 - v2;
             if ((uint32_t)a3 <= v2) {
                 return a1;
             }
-            a3 = (uint32_t)a3 - v2;
+            a3 = v3;
             a1 = a1 + 48;
             v1 = v1 - 1;
         } while (v1 != 0);

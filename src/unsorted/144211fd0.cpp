@@ -8,11 +8,11 @@ int32_t class_1465bc330::vf7()
 {
     uint64_t v1;
 
-    v1 = sub_143220860(((struct class_1465bbed0 *)(((char *)((void *)this)) + 64)));
+    v1 = sub_143220860((void *)this + 64);
     if ((uint8_t)v1 == 0) {
-        v1 = sub_143220860(((struct class_1465bbed0 *)(((char *)((void *)this)) + 224)));
+        v1 = sub_143220860((void *)this + 224);
         if ((uint8_t)v1 == 0) {
-            return sub_143220860(((struct class_1465bbed0 *)(((char *)((void *)this)) + 384)));
+            return sub_143220860((void *)this + 384);
         }
     }
     return (v1 & 0xffffffffffffff00) | 1;

@@ -34,7 +34,8 @@ int32_t class_1465ff990::vf4(struct s_14004dc20_0 *a2)
             v3 = (struct s_1420dbf00_33 *)v5->f0x10_64;
         }
         v2 = (struct s_1420dbf00_32 *)sub_144de6230(v4);
-    } while (v2 != NULL && ((uint32_t)28 >> (v2->f0x30_32 & 0x1f)) & 1);
+        if (v2 == NULL) break;
+    } while (((uint32_t)28 >> (v2->f0x30_32 & 0x1f)) & 1);
     if (v3 != NULL) {
         return ((uint64_t)v4 & 0xffffffffffffff00) | (uint8_t)(v3->f0x8_32 - 7 < 2);
     }

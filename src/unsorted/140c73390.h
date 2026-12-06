@@ -135,7 +135,7 @@ _Static_assert(sizeof(struct class_1465e3ea0_vtbl) == 312, "");
             uint8_t _pad2_0x2d[3]; \
             uint32_t f0x30_32; \
             uint32_t f0x34_32; \
-            uint32_t f0x38_32; \
+            union { uint32_t f0x38_32; float f0x38_f32; }; \
             uint16_t f0x3c_16; \
             uint8_t _pad2_0x3e[2]; \
             uint32_t f0x40_32; \
@@ -152,7 +152,7 @@ _Static_assert(sizeof(struct class_1465e3ea0_vtbl) == 312, "");
             union { uint32_t f0x2c_32; float f0x2c_f32; }; \
             union { uint64_t f0x30_64; struct class_146209118 *f0x30_p; }; \
             union { uint64_t f0x38_64; struct class_146209118 *f0x38_p; }; \
-            union { uint64_t f0x40_64; struct class_146209118 *f0x40_p; }; \
+            union { uint64_t f0x40_64; struct class_1462f2660 *f0x40_p; }; \
         }; \
         struct __attribute__((packed)) { \
             uint8_t _pad4_0x8[12]; \
@@ -167,7 +167,7 @@ _Static_assert(sizeof(struct class_1465e3ea0_vtbl) == 312, "");
         struct __attribute__((packed)) { \
             uint8_t _pad5_0x8[14]; \
             uint16_t f0x16_16; \
-            union { uint64_t f0x18_64; struct class_1465a20b8 *f0x18_p; }; \
+            uint64_t f0x18_64;  \
             uint8_t _pad5_0x20[3]; \
             uint64_t f0x23_64; \
             uint8_t _pad5_0x2b[17]; \

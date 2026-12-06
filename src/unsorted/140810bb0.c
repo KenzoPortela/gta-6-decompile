@@ -12,7 +12,7 @@
 #include "unsorted/1455aebf0.h"
 #include "unsorted/1455aec40.h"
 
-void sub_140810bb0(uint32_t a1)
+uint64_t sub_140810bb0(uint32_t a1)
 {
     uint32_t v1;
     struct s_140810bb0_32 *v2;
@@ -27,7 +27,7 @@ void sub_140810bb0(uint32_t a1)
         sub_1455aec40(a1, 0);
         v2 = (struct s_140810bb0_32 *)sub_144da2430(*(uint64_u *)&g_14abcd200, *(uint16_u *)&g_14abcd208, a1);
         sub_144da2470(v2->f0x8_32, v2->f0xc_32, &local_1c, a1);
-        VCALL(v2, 29)(v2, local_1c, &local_1c); return;
+        return VCALL(v2, 29)(v2, local_1c, &local_1c);
     }
     __trap("bp");
 }

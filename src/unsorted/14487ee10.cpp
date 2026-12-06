@@ -8,7 +8,7 @@ struct class_146688fa0 *sub_14487ee10(uint64_t a1, void *a2)
 {
     struct class_146688fa0 *v1;
 
-    v1 = ((struct class_146688fa0 *)(*(ptr_u *)a2));
+    v1 = *(ptr_u *)a2;
     ((struct class_146688fa0 *)(v1))->ctor(a1);
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 352;

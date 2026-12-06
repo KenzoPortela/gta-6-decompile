@@ -29,10 +29,10 @@ _Static_assert(sizeof(struct class_1466467e0_vtbl) == 32, "");
 #define FD_FIELDS_class_1465bde70 FD_FIELDS_class_1466c7160
 struct class_1465bde70 { union { struct class_1465bde70_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465bde70 
 #ifdef __cplusplus
-struct class_1465bde70 * ctor(struct class_1466467e0 *a2); struct class_1465bde70 * deleting_dtor_2(uint32_t a2); void deleting_dtor(); void sub_1409f1060(); void vf5(); void vf8(); void vf9();
+struct class_1465bde70 * ctor(struct class_1466467e0 *a2); struct class_1465bde70 * deleting_dtor_2(uint32_t a2); uint64_t vf8(); void deleting_dtor(); void sub_1409f1060(); void vf5(); void vf9();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465bde70) == 1040, "");
+_Static_assert(sizeof(struct class_1465bde70) == 1640, "");
 #define FD_FIELDS_class_1466467e0 FD_FIELDS_class_146647b40 \
     union { \
         struct __attribute__((packed)) { \
@@ -120,11 +120,11 @@ int8_t sub_1409f13f0(void *a1);
 struct class_14659e650 *class_1466467d0__vf1(void);
 float sub_1409f1420(uint128_t a1, uint128_t a2, uint128_t a3, float a4, uint8_t a5);
 float sub_1409f1490(uint128_t a1, uint128_t a2, float a3, uint128_t a4, uint32_t a5);
-int8_t sub_1409f1520(struct class_1465bde70 *a1, uint128_t a2, uint128_t a3);
-int8_t sub_1409f1620(struct class_1465bde70 *a1, uint128_t a2, uint128_t a3);
-int8_t sub_1409f1720(struct class_1465bde70 *a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5);
-int8_t sub_1409f1890(struct class_1465bde70 *a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5, uint32_t a6, uint32_t a7);
-float sub_1409f1a60(struct class_1465bde70 *a1, uint128_t a2, float a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8);
+void sub_1409f1520(struct class_1465bde70 *a1, uint128_t a2, uint128_t a3);
+void sub_1409f1620(struct class_1465bde70 *a1, uint128_t a2, uint128_t a3);
+void sub_1409f1720(struct class_1465bde70 *a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5);
+void sub_1409f1890(struct class_1465bde70 *a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5, uint32_t a6, uint32_t a7);
+void sub_1409f1a60(struct class_1465bde70 *a1, uint128_t a2, float a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8);
 uint64_t sub_1409f1c40(struct class_1465bde70 *a1);
 
 #ifdef __cplusplus

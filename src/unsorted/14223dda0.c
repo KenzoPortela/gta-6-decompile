@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140095400.h"
 #include "unsorted/1401175d0.h"
-#include "unsorted/14037ffb0.h"
+#include "unsorted/140250010.h"
 #include "unsorted/1407ccb90.h"
 #include "unsorted/14223d9a0.h"
 #include "unsorted/14501bc50.h"
@@ -18,7 +18,7 @@ uint64_t sub_14223dda0(struct s_14501bc50_0 *a1)
     return sub_14501bce0(sub_14501bc50(a1), 0, 0.5f, v1);
 }
 
-void sub_14223ddd0(struct s_14223ddd0_0 *a1)
+int8_t sub_14223ddd0(struct s_14223ddd0_0 *a1)
 {
     uint64_t v1, v3, v4, v5;
     struct s_14223ddd0_32 *v2;
@@ -37,5 +37,5 @@ void sub_14223ddd0(struct s_14223ddd0_0 *a1)
     }
     v5 = sub_14223dda0(v2->f0x38_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v5;
-    return;
+    return v5;
 }

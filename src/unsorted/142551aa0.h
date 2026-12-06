@@ -4,9 +4,9 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_142551ab0_40 s_1400b2bd0_32
+#define s_142551ab0_41 s_1400b2bd0_32
 #define s_142551fd0_43 s_1400b2bd0_32
-#define s_142551ab0_41 s_1400b2cf0_1
-#define s_142551fd0_44 s_1400b2cf0_1
+#define s_142551fd0_44 s_1400b2bd0_32
 #define s_142551ab0_0 s_140216c50_0
 #define s_142551fd0_0 s_140216c50_0
 #define s_142551fd0_36 s_140216c50_0
@@ -97,10 +97,10 @@ struct s_140216c50_0;
 struct s_1400856c0_33;
 
 void sub_142551aa0(struct s_142551ab0_0 *a1, struct s_142551ab0_1 *a2, struct s_142551ab0_2 *a3);
-uint64_t sub_142551ab0(struct s_142551ab0_0 *a1, struct s_142551ab0_1 *a2, struct s_142551ab0_2 *a3);
+void sub_142551ab0(struct s_142551ab0_0 *a1, struct s_142551ab0_1 *a2, struct s_142551ab0_2 *a3);
 void sub_142551df0(struct s_142551df0_0 *a1, struct s_141019110_0 *a2);
 void *sub_142551e70(uint64_t a1, struct s_142551fd0_2 *a2);
-uint64_t sub_142551fd0(struct s_142551fd0_0 *a1, uint64_t a2, struct s_142551fd0_2 *a3);
+void sub_142551fd0(struct s_142551fd0_0 *a1, uint64_t a2, struct s_142551fd0_2 *a3);
 void *sub_1425522c0(struct s_142551ab0_1 *a1, struct s_142551ab0_2 *a2);
 
 #ifdef __cplusplus

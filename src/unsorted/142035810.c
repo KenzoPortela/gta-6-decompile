@@ -6,10 +6,10 @@
 
 void sub_142035810(void *a1)
 {
-    uint32_t v1, v2, v10, v11, v12, v13, v16, v17, v18, v19, v21, v22;
-    float v3, v4, v5, v6, v7, v8, v9, v15, v20;
+    uint32_t v1, v2, v10, v11, v12, v13, v16, v17, v19, v20, v22, v23;
+    float v3, v4, v5, v6, v7, v8, v9, v15, v18, v21;
     uint8_t v14;
-    uint64_t v23;
+    uint64_t v24;
     uint8_t local_e8[108];
 
     v1 = *(uint32_u *)&g_148d3b9cc;
@@ -33,6 +33,7 @@ void sub_142035810(void *a1)
     v16 = *(uint32_u *)&g_148d3b9ac;
     v17 = *(uint32_u *)&g_148d3b9b0;
     *(uint32_u *)&local_e8[76] = v12;
+    v18 = v5 - v4;
     *(float_u *)&local_e8[12] = v15 - v5;
     *(uint32_u *)&local_e8[28] = v11;
     *(float_u *)&local_e8[60] = v9 - v8;
@@ -42,26 +43,26 @@ void sub_142035810(void *a1)
     *(float_u *)&local_e8[52] = v7 - v6;
     *(float_u *)&local_e8[48] = v6;
     *(uint32_u *)&local_e8[88] = v13;
-    v18 = *(uint32_u *)&g_148d3bbf0;
-    v19 = *(uint32_u *)&g_146b52714;
+    v19 = *(uint32_u *)&g_148d3bbf0;
+    v20 = *(uint32_u *)&g_146b52714;
     *(float_u *)&local_e8[92] = 1.0f / (float)(int64_t)(uint64_t)v13;
     *(uint32_u *)&local_e8[96] = *(uint32_u *)&g_146b5271c;
     *(uint32_u *)&local_e8[40] = *(uint32_u *)&g_146b52720;
     *(uint32_u *)&local_e8[44] = *(uint32_u *)&g_146b52724;
-    v20 = *(float_u *)&g_14ab4a924;
-    *(float_u *)&local_e8[32] = v20;
-    *(float_u *)&local_e8[80] = v20 * *(float_u *)&g_146b52710;
-    *(uint32_u *)&local_e8[84] = v19;
-    *(uint32_u *)&local_e8[100] = v18;
+    v21 = *(float_u *)&g_14ab4a924;
+    *(float_u *)&local_e8[32] = v21;
+    *(float_u *)&local_e8[80] = v21 * *(float_u *)&g_146b52710;
+    *(uint32_u *)&local_e8[84] = v20;
+    *(uint32_u *)&local_e8[100] = v19;
     if ((v14 & 1) != 0) {
-        v21 = 0;
+        v22 = 0;
     } else {
-        v21 = *(uint32_u *)&g_146b52728;
+        v22 = *(uint32_u *)&g_146b52728;
     }
-    v22 = *(uint32_u *)&g_148d3bc2c;
-    v23 = *(uint16_u *)&g_148d3bc40;
-    *(uint32_u *)&local_e8[104] = v21;
-    *(uint32_u *)&local_e8[36] = v22;
-    VCALL(a1, 23)(a1, v23, local_e8, 112, v3, v5 - v4, v10, v17);
+    v23 = *(uint32_u *)&g_148d3bc2c;
+    v24 = *(uint16_u *)&g_148d3bc40;
+    *(uint32_u *)&local_e8[104] = v22;
+    *(uint32_u *)&local_e8[36] = v23;
+    VCALL(a1, 23)(a1, v24, local_e8, 112, v3, v18, v10, v17);
     return;
 }

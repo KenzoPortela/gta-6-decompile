@@ -15,7 +15,7 @@ int8_t sub_140b87a40(void)
     return 1;
 }
 
-int32_t sub_140b87a50(void)
+void sub_140b87a50(void)
 {
     uint32_t v1, v4;
     uint8_t v2, v3, v5, v6;
@@ -27,9 +27,8 @@ int32_t sub_140b87a50(void)
             *(uint32_u *)&g_147658340 = 0;
             *(uint8_t *)&g_147658344 = 0;
             v3 = 2;
-            v4 = v1;
             *(uint8_t *)&g_147658346 = v3 - 1;
-            return v4;
+            return;
         }
         if ((v2 & 1) == 0) {
             v4 = 1;
@@ -69,5 +68,5 @@ int32_t sub_140b87a50(void)
         v3 = v6;
         *(uint8_t *)&g_147658346 = v3 - 1;
     }
-    return v4;
+    return;
 }

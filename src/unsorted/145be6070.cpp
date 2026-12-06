@@ -9,9 +9,9 @@ void class_146398d60::sub_145be6070()
 {
     uint64_t v1, v2, v3, v4;
 
-    *(v256_u *)(((char *)((void *)this)) + 0x2c81) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 0x2c74) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 0x2c54) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 0x2c81) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 0x2c74) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 0x2c54) = v256(0, 0, 0, 0);
     v1 = this->f0x29c0_64;
     if (v1 != 0) {
         sub_144d9c130(v1);
@@ -24,7 +24,7 @@ void class_146398d60::sub_145be6070()
     }
     this->f0x29d0_64 = 0;
     this->f0x29d8_32 = 0;
-    sub_145be6160(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 0x29e0)));
+    sub_145be6160((void *)this + 0x29e0);
     v3 = this->f0x29e8_64;
     if (v3 != 0) {
         sub_144d9c130(v3);

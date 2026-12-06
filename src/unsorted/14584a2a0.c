@@ -15,6 +15,6 @@ int8_t sub_14584a2a0(struct class_146416900 *a1, struct s_14584a2a0_1 *a2)
     sub_144ecf9d0(a1);
     v1 = (struct s_14584a2a0_32 *)sub_144fa1860(a2->f0x9c_32);
     v2 = (a1->f0xd4_f32 > 0.25f) & ((v1->f0xe40_8 & 0x10) == 0);
-    sub_144ecf9b0();
+    sub_144ecf9b0(v2);
     return v2;
 }

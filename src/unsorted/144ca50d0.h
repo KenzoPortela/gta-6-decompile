@@ -35,7 +35,7 @@ uint64_t class_14671d1d0__vf4(void);
 struct class_14659e650 *class_14671d1f8__vf1(void);
 void sub_144ca5340(struct s_144ca5340_0 *a1);
 struct class_14659e650 *sub_144ca5380(void);
-void sub_144ca5390(void);
+struct s_144ca53e0_0 *sub_144ca5390(void);
 void sub_144ca53c0(uint64_t a1, struct s_144ca53e0_0 *a2);
 void sub_144ca53d0(uint64_t a1, struct s_144ca5340_0 *a2);
 struct s_144ca53e0_0 *sub_144ca53e0(struct s_144ca53e0_0 *a1);

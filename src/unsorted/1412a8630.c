@@ -7,7 +7,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f97130.h"
 
-void sub_1412a8630(struct s_1412a8630_0 *a1, void *a2, void *a3)
+struct s_1412a8630_16 *sub_1412a8630(struct s_1412a8630_0 *a1, void *a2, void *a3)
 {
     uint32_t v1, v4, v6, v8, v15, v16;
     int32_t v2;
@@ -15,7 +15,7 @@ void sub_1412a8630(struct s_1412a8630_0 *a1, void *a2, void *a3)
     uint8_t v5;
     void *v7, *v10, *v14, *v17;
     struct s_1412a8630_32 *v12, *v13;
-    struct s_1412a8630_33 *v19;
+    struct s_1412a8630_16 *v19;
 
     v1 = a1->f0x8_32;
     if (v1 == 0) {
@@ -73,12 +73,12 @@ void sub_1412a8630(struct s_1412a8630_0 *a1, void *a2, void *a3)
     v16 = *(uint32_u *)a2;
     v17 = v7 + ((uint64_t)(v16 % v4) << 3);
     v18 = *(uint64_u *)v17;
-    v19 = (struct s_1412a8630_33 *)sub_144f97130(32);
+    v19 = (struct s_1412a8630_16 *)sub_144f97130(32);
     if (v19 != NULL) {
         v19->f0x0_32 = v16;
         *(uint128_u *)((void *)v19 + 8) = *(uint128_u *)a3;
         v19->f0x18_64 = v18;
     }
     *(ptr_u *)v17 = v19;
-    return;
+    return v19;
 }

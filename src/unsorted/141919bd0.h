@@ -22,7 +22,7 @@ extern "C" {
 #define s_141919c90_46 s_1404e8560_0
 #define s_141919c90_47 s_141702d20_0
 #define s_141919c90_48 s_140003730_35
-#define s_141919c90_49 s_140003ab0_36
+#define s_141919c90_49 s_140001140_32
 #define s_141919c90_50 s_1404af9f0_34
 #define s_141919c90_51 s_140004850_16
 #define s_141919c90_52 s_140003730_35
@@ -105,10 +105,10 @@ extern uint64_t g_14abbed98;
 extern uint16_t g_14abbeda0;
 extern uint64_t g_14abbeda8;
 
-void sub_141919c90(struct s_141919c90_0 *a1, struct s_144f64640_0 *a2);
+uint64_t sub_141919c90(struct s_141919c90_0 *a1, struct s_144f64640_0 *a2);
 int8_t sub_14191c9b0(uint128_t a1);
 void sub_14191c9d0(void *a1, struct s_144f64640_0 *a2);
-uint128_t sub_14191ca10(struct s_14191ca10_0 *a1, void *a2, void *a3);
+void sub_14191ca10(struct s_14191ca10_0 *a1, void *a2, void *a3);
 void *sub_14191cbb0(struct s_14191cbb0_0 *a1);
 void sub_14191ccb0(struct s_14191ccb0_0 *a1, struct s_14186db00_0 *a2, void *a3, void *a4);
 void sub_14191cdc0(struct s_144f64640_0 *a1, void *a2, void *a3, void *a4, uint64_t a5);

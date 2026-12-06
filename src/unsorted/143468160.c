@@ -7,7 +7,7 @@
 #include "unsorted/1452a2530.h"
 #include "unsorted/1452a2590.h"
 
-void sub_143468160(struct s_143468160_0 *a1)
+uint64_t sub_143468160(struct s_143468160_0 *a1)
 {
     uint32_t local_41c;
     uint8_t local_418[148];
@@ -22,6 +22,5 @@ void sub_143468160(struct s_143468160_0 *a1)
     local_41c = 0xffffffff;
     sub_1452a2530(a1->f0x0_64, &local_41c, local_278, 1);
     sub_1452a2430(local_f0);
-    sub_1452a2430(local_290);
-    return;
+    return sub_1452a2430(local_290);
 }

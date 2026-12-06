@@ -16,7 +16,7 @@ extern "C" {
 #define s_14531c9a0_1 s_140050480_35
 #define s_14531ca20_1 s_1407ccb30_0
 #define s_14531d860_3 s_14531ca20_3
-#define s_14531ca20_32 s_140003ab0_36
+#define s_14531ca20_32 s_140001140_32
 #define s_14531ca20_33 s_140007210_32
 #define s_14531ca20_34 s_140e5f1b0_36
 #define s_14531ca20_35 s_1401811e0_34
@@ -27,7 +27,7 @@ extern "C" {
 #define s_14531ca20_40 s_1400c87d0_33
 #define s_14531ca20_41 s_1400c87d0_33
 #define s_14531d860_0 s_14531ca20_43
-#define s_14531d7f0_0 s_140003ab0_36
+#define s_14531d7f0_0 s_140001140_32
 #define s_14531d810_2 s_140050480_35
 
 struct s_14531c4a0_33 {
@@ -190,7 +190,7 @@ struct s_140050480_35;
 struct s_14531ca20_0;
 struct s_1407ccb30_0;
 struct s_14531ca20_3;
-struct s_140003ab0_36;
+struct s_140001140_32;
 struct s_140e5f1b0_37;
 struct s_14531d810_1;
 struct s_140050480_35;

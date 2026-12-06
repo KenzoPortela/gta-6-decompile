@@ -6,5 +6,5 @@
 
 void class_1464032b0::sub_1420233a0()
 {
-    sub_140f2fa80(((struct s_140f2fa80_0 *)(this))); return;
+    sub_140f2fa80(this); return;
 }

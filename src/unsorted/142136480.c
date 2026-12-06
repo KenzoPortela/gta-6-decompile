@@ -21,7 +21,7 @@ uint64_t sub_142136480(struct class_1466cb1e0 *a1)
         sub_14034bbb0(v2, 2);
     }
     if ((a1->f0x500_8 & 4) != 0 || (int8_t)a1->f0xb2d_8 < 0) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_14034bbb0)((void *)a1 + 2304, 1);
+        return sub_14034bbb0((void *)a1 + 2304, 1);
     }
     return   (uint64_t)v2;
 }

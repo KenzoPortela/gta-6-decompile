@@ -4,10 +4,10 @@
 #include "unsorted/14044f1f0.h"
 #include "unsorted/1453afbe0.h"
 
-void class_1465add40__vf14(struct class_1465add40 *self)
+int8_t class_1465add40__vf14(struct class_1465add40 *self)
 {
     uint32_t v1, v3;
-    uint8_t v2, v4;
+    uint8_t v2, v4, v5;
 
     v1 = self->f0x30c_32;
     if (v1 != 3 && (self->f0x314_8 & 1) != 0) {
@@ -29,6 +29,7 @@ void class_1465add40__vf14(struct class_1465add40 *self)
     } else {
         v4 = 0;
     }
-    self->f0x314_8 = (v2 & 0xfd) | v4;
-    return;
+    v5 = (v2 & 0xfd) | v4;
+    self->f0x314_8 = v5;
+    return v5;
 }

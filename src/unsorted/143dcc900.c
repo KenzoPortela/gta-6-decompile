@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/143dcc900.h"
 #include "unsorted/140007b80.h"
+#include "unsorted/14000aa70.h"
 #include "unsorted/1401ad270.h"
 #include "unsorted/144dee960.h"
 
@@ -28,8 +29,8 @@ uint64_t sub_143dcc940(uint32_t a1, struct s_143dcc970_1 *a2)
 
 uint64_t sub_143dcc970(uint32_t a1, struct s_143dcc970_1 *a2)
 {
-    void *v1;
+    struct class_14654d350 *v1;
 
-    v1 = (void *)sub_144dee960();
-    return VCALL(v1, 9)(v1, a1, a2->f0x0_64, a2->f0x8_64);
+    v1 = (struct class_14654d350 *)sub_144dee960();
+    return v1->vt->vf9(v1, a1, a2->f0x0_64, a2->f0x8_64);
 }

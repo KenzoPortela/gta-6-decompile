@@ -27,7 +27,7 @@ void sub_142717a50(uint32_t a1)
             v3 = *(ptr_u *)((void *)v1 + (v2 << 3) + 200);
             if (v3 != NULL) {
                 sub_141f981b0(v3);
-                sub_144d9c130(v3);
+                sub_144d9c130(v3, 32);
                 v1 = *(ptr_u *)&g_1492c7410;
             }
             v2 = v2 + 1;

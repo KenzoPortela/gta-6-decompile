@@ -9,7 +9,7 @@
 void *sub_14202a840(uint32_t a1)
 {
     void *v1, *v2, *v6, *v8;
-    uint64_t v3, v4, v5, v9;
+    uint64_t v3, v4, v5, v9, v10;
     uint16_t v7;
 
     v1 = *(ptr_u *)&g_148766ab8;
@@ -41,9 +41,10 @@ void *sub_14202a840(uint32_t a1)
         v9 = (uint64_t)v7 * 152;
         for (;;) {
             VCALL(v8, 0)(v8, 0);
-            if (v9 == 152) break;
             v8 = v8 + 152;
-            v9 = v9 - 152;
+            v10 = v9 - 152;
+            if (v9 == 152) break;
+            v9 = v10;
         }
     }
     if (v1 != NULL) {

@@ -7,6 +7,6 @@
 
 void class_1464812d0::vf8()
 {
-    sub_140b0a100(((struct s_140804ee0_0 *)(this->f0x20_64)));
+    sub_140b0a100(this->f0x20_64);
     ((struct class_146481d30 *)((struct class_146481d30 *)this))->vf8(); return;
 }

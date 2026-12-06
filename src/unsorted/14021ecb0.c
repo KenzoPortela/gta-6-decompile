@@ -29,27 +29,29 @@ void sub_14021ecb0(struct s_14021ecb0_0 *a1)
     }
     v2 = (struct s_14021ecb0_32 *)a1->f0x8_64;
     if (v2->f0x2c_32 == 2) {
-        if ((v2->f0x18_8 & 3) == 0 && (a1->f0x58_32 & 0x60000) == 0) {
-            v3 = a1->f0x1c_32;
-            if (v3 == 2) {
-                if ((uint8_t)sub_14205ca50(v2->f0x30_32, a1->f0x10_64) == 0) goto L_b11;
-                *(ptr_u *)local_30 = &local_38;
-                local_38 = (uint64_t)a1;
-                *(ptr_u *)&local_30[8] = (void *)sub_14380c700;
-                *(ptr_u *)&local_30[16] = (void *)sub_1401167b0;
-                v4 = (uint64_t)sub_140004380;
-                v5 = (uint64_t)local_30;
-            } else {
-                if (v3 != 1) goto L_b11;
-                *(ptr_u *)local_30 = &local_38;
-                local_38 = (uint64_t)a1;
-                *(ptr_u *)&local_30[8] = (void *)sub_14380c700;
-                *(ptr_u *)&local_30[16] = (void *)sub_1401167b0;
-                v4 = (uint64_t)sub_140004380;
-                v5 = (uint64_t)local_30;
+        if ((v2->f0x18_8 & 3) == 0) {
+            if ((a1->f0x58_32 & 0x60000) == 0) {
+                v3 = a1->f0x1c_32;
+                if (v3 == 2) {
+                    if ((uint8_t)sub_14205ca50(v2->f0x30_32, a1->f0x10_64) == 0) goto L_b11;
+                    *(ptr_u *)local_30 = &local_38;
+                    local_38 = (uint64_t)a1;
+                    *(ptr_u *)&local_30[8] = (void *)sub_14380c700;
+                    *(ptr_u *)&local_30[16] = (void *)sub_1401167b0;
+                    v4 = (uint64_t)sub_140004380;
+                    v5 = (uint64_t)local_30;
+                } else {
+                    if (v3 != 1) goto L_b11;
+                    *(ptr_u *)local_30 = &local_38;
+                    local_38 = (uint64_t)a1;
+                    *(ptr_u *)&local_30[8] = (void *)sub_14380c700;
+                    *(ptr_u *)&local_30[16] = (void *)sub_1401167b0;
+                    v4 = (uint64_t)sub_140004380;
+                    v5 = (uint64_t)local_30;
+                }
+                *(uint64_u *)(v5 + 24) = v4;
+                sub_1402e5b80(4, v5);
             }
-            *(uint64_u *)(v5 + 24) = v4;
-            sub_1402e5b80(4, v5);
         }
     }
 L_b11:

@@ -31,7 +31,7 @@ int32_t sub_141bcd930(struct s_141bcd930_0 *a1, struct s_1458b60f0_0 *a2)
     return v1;
 }
 
-float sub_141bcd9b0(struct s_141bcd9b0_0 *a1)
+void sub_141bcd9b0(struct s_141bcd9b0_0 *a1)
 {
     float v1, v3;
     uint32_t v2;
@@ -41,16 +41,16 @@ float sub_141bcd9b0(struct s_141bcd9b0_0 *a1)
         if (((uint32_t)a1->f0xa4_16 & 2) == 0) {
             v2 = as_u32(v1);
             a1->f0x58_32 = v2;
-            return as_f32(v2);
+            return;
         }
     }
     v3 = a1->f0x58_f32;
     if (v3 > 0.0f) {
         v2 = as_u32(v3);
         a1->f0x58_32 = v2;
-        return as_f32(v2);
+        return;
     }
     v2 = 0x44480000;
     a1->f0x58_32 = v2;
-    return as_f32(v2);
+    return;
 }

@@ -63,8 +63,7 @@ int32_t sub_1414715d0(struct s_1414715d0_0 *a1)
     a1->f0x210_8 = 0;
     sub_144f1fc70((void *)a1 + 529);
     if (a1->f0x218_32 == 1) {
-        v1 = a1->f0x218_32;
-        a1->f0x218_32 = v1 == 1 ? 4 : v1;
+        v1 = atomic_cas32((uint64_t)&a1->f0x218_32, 1, 4);
     }
     a1->f0x21c_32 = 0;
     a1->f0x218_32 = 0;
@@ -73,7 +72,7 @@ int32_t sub_1414715d0(struct s_1414715d0_0 *a1)
     return 0;
 }
 
-int32_t sub_141471650(struct s_141471650_0 *a1)
+void sub_141471650(struct s_141471650_0 *a1)
 {
     sub_144f1fc30(a1);
     a1->f0x28_16 = 0;
@@ -84,7 +83,7 @@ int32_t sub_141471650(struct s_141471650_0 *a1)
     a1->f0x24_32 = 0xce9c9a1b;
     a1->f0x10_16 = 0;
     a1->f0x8_64 = 0;
-    return 0;
+    return;
 }
 
 void sub_1414716a0(uint64_t a1)

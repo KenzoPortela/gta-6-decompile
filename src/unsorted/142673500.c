@@ -3,14 +3,15 @@
 #include "unsorted/142673500.h"
 #include "unsorted/142bf8980.h"
 
-void sub_142673500(void *a1)
+uint64_t sub_142673500(void *a1)
 {
-    void *v1;
+    uint64_t v1;
+    void *v2;
 
-    sub_142bffcc0(*(uint64_u *)a1);
-    v1 = *(ptr_u *)a1;
-    if (v1 == NULL) {
-        return;
+    v1 = sub_142bffcc0(*(uint64_u *)a1);
+    v2 = *(ptr_u *)a1;
+    if (v2 == NULL) {
+        return v1;
     }
-    VCALL(v1, 0)(v1, 1); return;
+    return VCALL(v2, 0)(v2, 1);
 }

@@ -2,9 +2,6 @@
 #include "imports.h"
 #include "unsorted/142ce0ef0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/14004ca20.h"
-#include "unsorted/140113ab0.h"
-#include "unsorted/14067b880.h"
 #include "unsorted/1406817a0.h"
 #include "unsorted/140f36b30.h"
 #include "unsorted/142f4e0f0.h"
@@ -12,15 +9,14 @@
 #include "unsorted/144f200a0.h"
 #include "unsorted/144fce000.h"
 
-void class_14635c3b0__vf19(uint64_t a1, struct s_142ce0ef0_1 *a2)
+uint64_t class_14635c3b0__vf19(uint64_t a1, struct s_142ce0ef0_1 *a2)
 {
     struct s_142ce0ef0_32 *v1;
     uint32_t v2, v5, v6;
     struct s_142ce0ef0_34 *v3;
     struct s_142ce0ef0_33 *v4;
-    struct s_142ce0ef0_35 *v7;
-    struct s_142ce0ef0_36 *v8;
-    struct s_142ce0ef0_37 *v9;
+    void *v7;
+    uint64_t v8;
 
     v1 = (struct s_142ce0ef0_32 *)a2->f0x108_64;
     v2 = v1->f0x0_32;
@@ -38,22 +34,26 @@ void class_14635c3b0__vf19(uint64_t a1, struct s_142ce0ef0_1 *a2)
             v3 = (struct s_142ce0ef0_34 *)(v5 * v4->f0x8_32 + v4->f0x0_64);
         }
     }
-    if (sub_144f200a0(v1->f0x68_32) == 0) {
-        return;
-    }
-    v7 = (struct s_142ce0ef0_35 *)sub_144ef6310(v3->f0x9c_32);
+    v7 = (void *)sub_144f200a0(v1->f0x68_32);
     if (v7 == NULL) {
-        return;
+        return (uint64_t)v7;
     }
-    v8 = (struct s_142ce0ef0_36 *)sub_144fce000(v7->f0x14_32);
-    if (v8 == NULL) {
-        return;
+    v7 = (void *)sub_144ef6310(v3->f0x9c_32);
+    if (v7 == NULL) {
+        return (uint64_t)v7;
     }
-    if ((uint8_t)VCALL(v8, 3)(v8)   != 0) {
-        v9 = (struct s_142ce0ef0_37 *)sub_140f371e0(v8->f0x88_32);
-        if (v9 != NULL && v9->f0x2b58_32 == 1) {
-            sub_142f52170(v9); return;
+    v7 = (void *)sub_144fce000(*(uint32_u *)(v7 + 20));
+    if (v7 == NULL) {
+        return (uint64_t)v7;
+    }
+    v8 = VCALL(v7, 3)(v7);
+    if ((uint8_t)v8 == 0) {
+        v7 = (void *)v8;
+    } else {
+        v7 = (void *)sub_140f371e0(*(uint32_u *)(v7 + 136));
+        if (v7 != NULL && *(uint32_u *)(v7 + 0x2b58) == 1) {
+            return sub_142f52170(v7);
         }
     }
-    return;
+    return (uint64_t)v7;
 }

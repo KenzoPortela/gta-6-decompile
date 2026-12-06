@@ -119,9 +119,9 @@ extern uint8_t g_14aa41254[];
 extern uint64_t g_14aa4125c;
 extern uint8_t g_14aa41264[];
 
-uint64_t sub_141bcdea0(void);
-float sub_141bce320(struct s_141bce320_0 *a1, float a2, float a3);
-float sub_141bce400(struct s_141bce400_0 *a1);
+void sub_141bcdea0(void);
+void sub_141bce320(struct s_141bce320_0 *a1, float a2, float a3);
+void sub_141bce400(struct s_141bce400_0 *a1);
 
 #ifdef __cplusplus
 }

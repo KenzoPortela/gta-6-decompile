@@ -32,13 +32,10 @@ int32_t sub_144e27570(struct s_144e27570_0 *a1, void *a2, void *a3)
     return 1;
 }
 
-float sub_144e275f0(void *a1, void *a2)
+void sub_144e275f0(void *a1, void *a2)
 {
-    float v1;
-
-    v1 = *(float_u *)a1;
-    if (v1 > *(float_u *)a2) {
-        return sub_144e9ec20(a1, a2);
+    if (*(float_u *)a1 > *(float_u *)a2) {
+        sub_144e9ec20(a1, a2); return;
     }
-    return v1;
+    return;
 }

@@ -21,7 +21,7 @@ void sub_145b1d950(uint32_t a1)
         return;
     }
     if (*(uint64_u *)&g_14a922f90 == 0) {
-        v1 = (struct s_145b1d990_0 *)sub_144d9c160(160);
+        v1 = (struct s_145b1d990_0 *)sub_144d9c160(160, 8);
         if (v1 != NULL) {
             sub_145b1d990(v1);
         }

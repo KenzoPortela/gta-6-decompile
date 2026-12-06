@@ -7,11 +7,12 @@ float sub_14000be40(struct s_14000be40_0 *a1, float a2)
 {
     int32_t v1, v2;
     void *v3;
-    float v4, v5, v6, v9, v16, v17, v18, v19, v20;
-    uint8_t v7, v10, v11, v12;
-    uint64_t v8;
-    int8_t v13, v14;
-    uint32_t v15;
+    float v4, v5, v7, v10, v17, v18, v19, v20, v21;
+    bool v6;
+    uint8_t v8, v11, v12, v13;
+    uint64_t v9;
+    int8_t v14, v15;
+    uint32_t v16;
 
     if (0.0f > a2) {
         return 0.0f;
@@ -23,35 +24,36 @@ float sub_14000be40(struct s_14000be40_0 *a1, float a2)
     v2 = f32_to_i32_trunc(a2);
     v3 = (void *)a1 + (int64_t)v2 * 160;
     v4 = *(float_u *)(v3 + 164);
-    if (__builtin_expect(!!(v1 - 1 == v2), 1)) {
+    if (v1 - 1 == v2) {
         return v4;
     }
     v5 = (float)v2;
-    if (v5 == a2) {
+    v6 = f32_unordered(v5, a2);
+    if (!f32_lessgreater(v5, a2) && !v6) {
         return v4;
     }
-    v6 = a2 - v5;
-    v7 = *(uint8_t *)(v3 + 173);
-    v8 = (uint64_t)a1 + 16 + (int64_t)(v2 + 1) * 160;
-    v9 = *(float_u *)(v8 + 148);
-    v10 = *(uint8_t *)(v8 + 157);
-    v11 = v7 << 4;
-    v12 = v10 << 4;
-    v13 = (int8_t)(v11 == 240 ? (uint32_t)v7 : (uint32_t)v11) >> 4;
-    v14 = (int8_t)(v12 == 240 ? (uint32_t)v10 : (uint32_t)v12) >> 4;
-    if (__builtin_expect(!!(v13 == v14), 0)) {
-        v15 = as_u32(f32_fma(v9 - v4, v6, v4));
+    v7 = a2 - v5;
+    v8 = *(uint8_t *)(v3 + 173);
+    v9 = (uint64_t)a1 + 16 + (int64_t)(v2 + 1) * 160;
+    v10 = *(float_u *)(v9 + 148);
+    v11 = *(uint8_t *)(v9 + 157);
+    v12 = v8 << 4;
+    v13 = v11 << 4;
+    v14 = (int8_t)(v12 == 240 ? (uint32_t)v8 : (uint32_t)v12) >> 4;
+    v15 = (int8_t)(v13 == 240 ? (uint32_t)v11 : (uint32_t)v13) >> 4;
+    if (v14 == v15) {
+        v16 = as_u32(f32_fma(v10 - v4, v7, v4));
     } else {
-        v16 = *(float_u *)(g_14615d3c8 + ((uint64_t)(v13 < v14) << 2));
-        v17 = v16 * v4;
-        v18 = 1.0f - v17;
-        v19 = f32_fma(v16, v9, 1.0f) + v18;
-        v20 = v19 * v6;
-        if (!(v6 >= v18 / v19)) {
-            v15 = as_u32(f32_fma(v20, v16, v4));
+        v17 = *(float_u *)(g_14615d3c8 + ((uint64_t)(v14 < v15) << 2));
+        v18 = v17 * v4;
+        v19 = 1.0f - v18;
+        v20 = f32_fma(v17, v10, 1.0f) + v19;
+        v21 = v20 * v7;
+        if (!(v7 >= v19 / v20)) {
+            v16 = as_u32(f32_fma(v21, v17, v4));
         } else {
-            v15 = as_u32((v17 + -2.0f + v20) * v16);
+            v16 = as_u32((v18 + -2.0f + v21) * v17);
         }
     }
-    return as_f32(v15);
+    return as_f32(v16);
 }

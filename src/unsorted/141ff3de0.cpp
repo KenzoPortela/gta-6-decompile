@@ -5,7 +5,7 @@
 #include "unsorted/14047ee80.h"
 #include "unsorted/144ead3c0.h"
 
-void class_1463c1270::vf12(struct s_140088f00_0 *a2)
+uint64_t class_1463c1270::vf12(struct s_140088f00_0 *a2)
 {
-    sub_144ead560(*(uint32_u *)(this->f0x10_64 + 156), a2); return;
+    return sub_144ead560(*(uint32_u *)(this->f0x10_64 + 156), a2);
 }

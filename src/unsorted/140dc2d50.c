@@ -6,28 +6,25 @@
 #include "unsorted/140b8d6d0.h"
 #include "unsorted/145647140.h"
 
-uint64_t sub_140dc2d50(struct s_140dc2d50_0 *a1)
+void sub_140dc2d50(struct s_140dc2d50_0 *a1)
 {
-    uint32_t v1, v8, v10;
-    uint64_t v2, v6, v7, v9;
+    uint32_t v1, v2, v8;
     v256_t v3, v4, v5;
+    uint64_t v6, v7;
     uint8_t local_4458[32];
     uint8_t local_4438[17449];
 
     __chkstk();
     v1 = a1->f0x0_32;
     if (v1 == 0) {
-        return (uint64_t)a1;
+        return;
     }
-    v2 = sub_140b8fe70(v1, 3);
-    if ((uint32_t)v2 != 0) {
-        if ((uint32_t)v2 != 1) {
-            if ((uint32_t)v2 != 2) {
-                a1 = (struct s_140dc2d50_0 *)v2;
-            } else {
+    v2 = (uint32_t)sub_140b8fe70(v1, 3);
+    if (v2 != 0) {
+        if (v2 != 1) {
+            if (v2 == 2) {
                 a1->f0x0_32 = 0;
                 a1->f0x70_32 = 4;
-                a1 = (struct s_140dc2d50_0 *)v2;
             }
         } else {
             v3 = *(v256_t *)&g_14615d2a0;
@@ -49,26 +46,19 @@ uint64_t sub_140dc2d50(struct s_140dc2d50_0 *a1)
             *(uint64_u *)&local_4438[17440] = 0;
             v8 = (uint32_t)sub_140dc2e70(a1->f0x0_32, local_4438);
             if (v8 == 0) {
-                v9 = ((fn_t)a1->f0x58_64)(((uint64_t)a1 + 23) & 0xfffffffffffffff0, local_4438);
+                ((fn_t)a1->f0x58_64)(((uint64_t)a1 + 23) & 0xfffffffffffffff0, local_4438);
                 a1->f0x70_32 = 2;
+            } else if (v8 - 5 > 2) {
+                a1->f0x70_32 = 4;
             } else {
-                v10 = v8 - 5;
-                if (v10 > 2) {
-                    a1->f0x70_32 = 4;
-                    v9 = v10;
-                } else {
-                    a1->f0x70_32 = 3;
-                    v9 = v10;
-                }
+                a1->f0x70_32 = 3;
             }
             a1->f0x0_32 = 0;
-            a1 = (struct s_140dc2d50_0 *)v9;
         }
     } else {
         a1->f0x70_32 = 1;
-        a1 = (struct s_140dc2d50_0 *)v2;
     }
-    return (uint64_t)a1;
+    return;
 }
 
 int32_t sub_140dc2e70(uint32_t a1, struct s_140dc2e80_1 *a2)
@@ -140,9 +130,8 @@ int32_t sub_140dc2e80(uint32_t a1, struct s_140dc2e80_1 *a2)
         }
         v2 = (void *)v1 + 0x642f0;
     }
-    v3 = v2->f0xcd_8;
+    v3 = atomic_cas8((uint64_t)&v2->f0xcd_8, 5, 6);
     v4 = v3 == 5;
-    v2->f0xcd_8 = v4 ? 6 : v3;
     if ((uint8_t)((uint8_t)(v4 ? 5 : (uint64_t)v3) - 5) > 1) {
         v5 = 21;
     } else {

@@ -38,14 +38,16 @@ void *sub_1413ca700(struct s_1401331f0_1 *a1, struct s_1413ca700_1 *a2)
     }
     v3 = (struct s_1413ca700_32 *)sub_144fcdf30(a1);
     if (v3 != NULL) {
-        if ((uint8_t)VCALL(v3, 17)(v3)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 17))(v3)   == 0) {
             v4 = v3->f0xac34_32;
             if (v4 != 0x1ffff) {
                 v5 = *(ptr_u *)&g_14abbe8c8;
                 v6 = v4 & 0x1ffff;
                 v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
-                if ((~v7 & v5->f0x30_32) == 0 && (v7 & 0x7fe0000) == (v4 & 0xfffe0000) && v6 * v5->f0x8_32 + v5->f0x0_64 == (uint64_t)a2) {
-                    return sub_1451ad2b0(v3->f0x2a78_32);
+                if ((~v7 & v5->f0x30_32) == 0) {
+                    if ((v7 & 0x7fe0000) == (v4 & 0xfffe0000) && v6 * v5->f0x8_32 + v5->f0x0_64 == (uint64_t)a2) {
+                        return sub_1451ad2b0(v3->f0x2a78_32);
+                    }
                 }
             }
         }

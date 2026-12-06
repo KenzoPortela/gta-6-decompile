@@ -27,13 +27,13 @@ int8_t class_1464ece70::vf1(struct s_14004dc20_0 *a2, void *a3)
     if (v3 == 0x1ffff) {
         return 0;
     }
-    v4 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14abb6918));
+    v4 = *(ptr_u *)&g_14abb6918;
     v5 = v3 & 0x1ffff;
     v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
     if ((~v6 & v4->f0x30_32) == 0 && (v6 & 0x7fe0000) == (v3 & 0xfffe0000)) {
         v7 = v4->f0x0_64;
         if (v7 != 0) {
-            sub_144ed0120(a3, this->f0xc_32, ((void *)(v7 + v5 * v4->f0x8_32)));
+            sub_144ed0120(a3, this->f0xc_32, v7 + v5 * v4->f0x8_32);
             return 1;
         }
     }

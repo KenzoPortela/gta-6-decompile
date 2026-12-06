@@ -6,7 +6,7 @@ extern "C" {
 #define s_144d25cf0_35 s_1402bd670_32
 #define s_144d25cf0_38 s_1402bd670_32
 #define s_144d25cf0_34 s_1412dc7a0_34
-#define s_144d25cf0_37 s_140096f50_45
+#define s_144d25cf0_37 s_140096f50_41
 #define s_144d25cf0_39 s_140adf960_34
 #define s_144d25cf0_40 s_1404a4970_32
 
@@ -47,7 +47,7 @@ struct s_144d25cf0_1;
 struct s_144d25cf0_2;
 
 void sub_144d25cd0(void *a1, void *a2);
-void class_14672bdc0__vf16(uint64_t a1, struct s_144d25cf0_1 *a2, struct s_144d25cf0_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
+uint64_t class_14672bdc0__vf16(uint64_t a1, struct s_144d25cf0_1 *a2, struct s_144d25cf0_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
 
 #ifdef __cplusplus
 }

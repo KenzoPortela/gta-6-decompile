@@ -15,8 +15,7 @@ _Static_assert(sizeof(struct class_1466755b0_vtbl) == 24, "");
         struct __attribute__((packed)) { \
             uint32_t f0x8_32; \
             uint32_t f0xc_32; \
-            uint32_t f0x10_32; \
-            uint8_t _pad_0x14[4]; \
+            uint64_t f0x10_64;  \
             uint32_t f0x18_32; \
             uint32_t f0x1c_32; \
             uint64_t f0x20_64;  \
@@ -294,11 +293,8 @@ _Static_assert(sizeof(struct class_1466755b0_vtbl) == 24, "");
             uint64_t f0x710_64;  \
         }; \
         struct __attribute__((packed)) { \
-            uint8_t _pad1_0x8[8]; \
-            uint64_t f0x10_64;  \
-            uint64_t f0x18_64;  \
-            uint8_t _pad1_0x20[40]; \
-            uint64_t f0x48_64; \
+            uint8_t _pad1_0x8[16]; \
+            uint64_t f0x18_64; \
         }; \
     };
 struct class_1466755b0 { union { struct class_1466755b0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1466755b0 

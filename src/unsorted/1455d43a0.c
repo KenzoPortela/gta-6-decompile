@@ -11,9 +11,8 @@ uint64_t sub_1455d43a0(void)
     v1 = *(uint64_u *)&g_149fe5f00;
     for (;;) {
         v2 = ctz64(v1);
-        v3 = *(uint64_u *)&g_149fe5f00;
+        v3 = atomic_cas64((uint64_t)&g_149fe5f00, v1, (int32_t)rol32(0xfffffffe, (uint8_t)v2 & 0x1f) & v1);
         v4 = v1 == v3;
-        *(uint64_u *)&g_149fe5f00 = v4 ? (int32_t)rol32(0xfffffffe, (uint8_t)v2 & 0x1f) & v1 : v3;
         if (v1 != v3) {
             v1 = v4 ? v1 : v3;
         } else {

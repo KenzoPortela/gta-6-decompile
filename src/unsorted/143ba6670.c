@@ -15,11 +15,11 @@
 
 int8_t sub_143ba6670(struct s_143ba6670_0 *a1)
 {
-    void *v1, *v13, *v15;
+    void *v1, *v13, *v15, *v17;
     struct s_143ba6670_32 *v2;
     uint128_t v3;
     int32_t v4;
-    uint64_t v5, v7, v16, v17;
+    uint64_t v5, v7, v16, v18;
     struct s_143ba6670_33 *v6;
     struct s_143ba6670_34 *v8, *v9, *v10, *v14;
     v256_t v11, v12;
@@ -39,7 +39,7 @@ int8_t sub_143ba6670(struct s_143ba6670_0 *a1)
     if (a1->f0x178_64 != 0) {
         return a1->f0x18c_8;
     }
-    v4 = (uint32_t)VCALL(v1, 11)(v1);
+    v4 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 11))(v1);
     a1->f0x188_32 = v4;
     if (v4 < 1) {
         a1->f0x18c_8 = 1;
@@ -78,7 +78,7 @@ int8_t sub_143ba6670(struct s_143ba6670_0 *a1)
         *(v256_u *)&local_78[32] = v12;
         *(v256_u *)local_78 = v11;
         v13 = (void *)a1->f0x180_64;
-        if ((uint8_t)VCALL(v13, 15)(v13, v8, (uint32_t)v4, 0, local_78, 0x41200000, 0x3f800000)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 15))(v13, v8, (uint32_t)v4, 0, local_78, 0x41200000, 0x3f800000)   != 0) {
             return a1->f0x18c_8;
         }
         v14 = (struct s_143ba6670_34 *)a1->f0x178_64;
@@ -89,11 +89,12 @@ int8_t sub_143ba6670(struct s_143ba6670_0 *a1)
         v15 = (void *)v14 - 8;
         v16 = *(uint64_u *)v15;
         if (v16 != 0) {
-            v17 = (v16 << 3) + (v16 << 5);
+            v17 = (void *)v14 - 40;
+            v18 = (v16 << 3) + (v16 << 5);
             do {
-                sub_144e510e0((void *)v14 - 40 + v17);
-                v17 = v17 - 40;
-            } while (v17 != 0);
+                sub_144e510e0(v17 + v18);
+                v18 = v18 - 40;
+            } while (v18 != 0);
         }
         sub_140108890(v15);
         a1->f0x178_64 = 0;

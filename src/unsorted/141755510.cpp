@@ -7,7 +7,6 @@
 #include "unsorted/140086830.h"
 #include "unsorted/1400c8190.h"
 #include "unsorted/14015dbd0.h"
-#include "unsorted/1401ea720.h"
 #include "unsorted/1401ef860.h"
 #include "unsorted/1406578a0.h"
 #include "unsorted/1408983b0.h"
@@ -24,8 +23,8 @@ int8_t class_1466e2430::vf21()
     uint64_t v1;
     uint8_t v2;
 
-    v1 = this->sub_141755560(0x29b486ef, ((struct s_141755560_2 *)(this->f0xc60_8 != 0 ? (uint64_t)this + 3104 : (uint64_t)this + 2960)));
-    v2 = (uint8_t)this->sub_141755560(0x69d507, ((struct s_141755560_2 *)(((char *)((void *)this)) + 3024))) | (uint8_t)v1;
+    v1 = this->sub_141755560(0x29b486ef, this->f0xc60_8 != 0 ? (uint64_t)this + 3104 : (uint64_t)this + 2960);
+    v2 = (uint8_t)this->sub_141755560(0x69d507, (void *)this + 3024) | (uint8_t)v1;
     return v2;
 }
 
@@ -55,7 +54,7 @@ int8_t class_1466e2430::sub_141755560(uint32_t a2, struct s_141755560_2 *a3)
 
     local_13c = a2;
     v1 = (struct s_141755560_32 *)this->f0xd20_64;
-    v2 = ((uint64_t)(class_1462e6510__vf36((struct class_1462e6510 *)v1)));
+    v2 = class_1462e6510__vf36((struct class_1462e6510 *)v1);
     if (v2 == 0) {
         return 0;
     }
@@ -63,7 +62,7 @@ int8_t class_1466e2430::sub_141755560(uint32_t a2, struct s_141755560_2 *a3)
     if (v3 == 255) {
         return 0;
     }
-    v4 = ((struct s_1400cf4b0_33 *)(*(ptr_u *)(v2 + ((uint64_t)v3 << 3) + 16)));
+    v4 = *(ptr_u *)(v2 + ((uint64_t)v3 << 3) + 16);
     if (v4 == NULL) {
         return 0;
     }
@@ -87,7 +86,7 @@ int8_t class_1466e2430::sub_141755560(uint32_t a2, struct s_141755560_2 *a3)
         v10 = __clobbered_rcx;
         return (v8 != NULL) & v10;
     }
-    v11 = ((struct class_1463ce850 *)(*(ptr_u *)&g_14a9b1b48));
+    v11 = *(ptr_u *)&g_14a9b1b48;
     v12 = *(uint64_u *)local_130;
     v13 = *(uint128_u *)(this->f0xd20_64 + 80);
     local_f8 = v_fadd32x4(v_shuffle32x4(v13, v13, 3, 3, 3, 3), u128(0x3f8000003f800000, 0x3f8000003f800000));
@@ -126,7 +125,7 @@ int8_t class_1466e2430::sub_141755560(uint32_t a2, struct s_141755560_2 *a3)
     sub_141824ad0(&local_138, &local_118);
     v42 = local_118;
     if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v_fadd32x4(u128(0xba83126fba83126f, 0xba83126fba83126f), v42), v41) & v_fcmp_ole32x4(v41, v_fadd32x4(u128(0x3a83126f3a83126f, 0x3a83126f3a83126f), v42))) & 7) == 0) {
-        sub_140899670(((struct s_1400df830_32 *)(local_138)), 3);
+        sub_140899670(local_138, 3);
     }
     v43 = (struct s_1400e0270_0 *)local_138;
     v44 = v_shuffle32x4(v_fmul32x4(v40, v40), 0, 0, 1, 2, 7);
@@ -166,16 +165,16 @@ int8_t class_1466e2430::sub_141755560(uint32_t a2, struct s_141755560_2 *a3)
     v78 = v_select32x4(v_fcmp_oeq32x4(v68, v73), v_select32x4(v_fcmp_olt32x4(0, v67), u128(0x3fc90fdb3fc90fdb, 0x3fc90fdb3fc90fdb), u128(0xbfc90fdbbfc90fdb, 0xbfc90fdbbfc90fdb)), v_select32x4(v_fcmp_olt32x4(v68, v73), v_fadd32x4(v77, v_select32x4(v_fcmp_olt32x4(v67, 0), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb))), v77));
     v79 = v_shuffle32x4(v_select32x4(v66, v78, (uint128_t)(uint64_t)v_fmul32x4(u128(0xbfc90fdbbfc90fdb, 0xbfc90fdbbfc90fdb), v59)), v78, 4, 1, 2, 3);
     local_128 = v79;
-    sub_145358920(((struct s_1400df830_32 *)(v43)), &local_128);
+    sub_145358920(v43, &local_128);
     v80 = *(uint128_t *)(sub_1400e0260(v43) + 32);
     if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v_fadd32x4(u128(0xba83126fba83126f, 0xba83126fba83126f), v80), v79) & v_fcmp_ole32x4(v79, v_fadd32x4(u128(0x3a83126f3a83126f, 0x3a83126f3a83126f), v80))) & 7) == 0) {
-        sub_1416f47d0(((struct s_1400df830_32 *)(v43)));
+        sub_1416f47d0(v43);
     }
-    v9 = (struct s_141755560_34 *)sub_1408989b0(((struct s_1400df830_32 *)(v43)), 0);
+    v9 = (struct s_141755560_34 *)sub_1408989b0(v43, 0);
     if ((uint8_t)(uint64_t)v9 != 0) {
         v10 = 1;
     } else {
-        v9 = (struct s_141755560_34 *)sub_1420cb040(((struct s_1400df830_32 *)(v43)));
+        v9 = (struct s_141755560_34 *)sub_1420cb040(v43);
         v10 = (uint8_t)(uint64_t)v9;
     }
     return (v8 != NULL) & v10;

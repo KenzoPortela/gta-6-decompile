@@ -41,9 +41,9 @@ extern const uint8_t g_1465f45d0[];
 
 void sub_144f20630(void);
 void sub_144f208e0(void);
-void class_1465f4730__vf2(struct class_1465f4730 *self);
+uint64_t class_1465f4730__vf2(struct class_1465f4730 *self);
 void sub_144f20950(void);
-uint64_t sub_144f20990(struct s_144f20990_0 *a1, uint8_t a2);
+void sub_144f20990(struct s_144f20990_0 *a1, uint8_t a2);
 int8_t sub_144f20a60(int32_t a1);
 void sub_144f20ad0(struct s_144f20ad0_0 *a1);
 

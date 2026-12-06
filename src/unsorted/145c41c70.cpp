@@ -17,25 +17,25 @@ uint64_t class_14662ff10__vf1(uint64_t a1, uint64_t a2)
     struct s_145c41c70_32 *v1;
     struct class_14662bf00 *v2;
 
-    sub_140004b40(((struct s_140004b40_0 *)(&g_149e2e968)));
-    v1 = ((struct s_14003bf10_33 *)(*(ptr_u *)&g_149e2e960));
+    sub_140004b40(&g_149e2e968);
+    v1 = *(ptr_u *)&g_149e2e960;
     if (v1->f0xc_32 != v1->f0x10_32) {
         v2 = (struct class_14662bf00 *)sub_141e3a8c0();
         if (v2 != NULL) {
             ((struct class_14662bf00 *)(v2))->ctor(a2);
-            sub_144d9dab0(((struct s_140004b40_0 *)(&g_149e2e968)));
+            sub_144d9dab0(&g_149e2e968);
             return (uint64_t)v2;
         }
     }
     v2 = NULL;
-    sub_144d9dab0(((struct s_140004b40_0 *)(&g_149e2e968)));
+    sub_144d9dab0(&g_149e2e968);
     return (uint64_t)v2;
 }
 
 struct class_14662bf00 *class_14662bf00::ctor(uint64_t a2)
 {
     struct class_14662bf00 *self = this;
-    uint8_t v1;
+    uint8_t v1, v2;
     uint64_t local_a0;
     uint64_t local_98;
     uint64_t local_90;
@@ -50,7 +50,7 @@ struct class_14662bf00 *class_14662bf00::ctor(uint64_t a2)
     uint64_t local_48;
 
     ((struct class_1461d2110 *)((struct class_1461d2110 *)self))->ctor(a2);
-    self->vt = ((struct class_14662bf00_vtbl *)((void *)&g_14662bf00));
+    self->vt = (void *)&g_14662bf00;
     self->f0x68_64 = 8;
     self->f0x130_32 = 0;
     self->f0x134_16 = self->f0x134_16 | 0x7ff;
@@ -136,7 +136,8 @@ struct class_14662bf00 *class_14662bf00::ctor(uint64_t a2)
     self->f0x1ee_8 = (self->f0x1ee_8 & 0xe0) | 0xf;
     self->f0x1f0_32 = 0;
     self->f0x1f4_16 = self->f0x1f4_16 | 0x7ff;
-    self->f0x1f6_8 = (self->f0x1f6_8 & 0xe0) | 0xf;
+    v2 = (self->f0x1f6_8 & 0xe0) | 0xf;
+    self->f0x1f6_8 = v2;
     self->f0x1f8_32 = 0;
     self->f0x1fc_16 = self->f0x1fc_16 | 0x7ff;
     self->f0x1fe_8 = (self->f0x1fe_8 & 0xe0) | 0xf;
@@ -146,25 +147,25 @@ struct class_14662bf00 *class_14662bf00::ctor(uint64_t a2)
     self->f0x150_64 = 0;
     *(v256_u *)&self->f0x130_32 = v256(0, 0, 0, 0);
     local_a0 = (uint64_t)&self->f0x1f0_32;
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 344)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 352)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 360)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 368)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 376)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 384)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 392)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 400)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 408)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 416)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 424)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 432)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 440)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 448)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 456)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 464)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 472)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 480)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 488)), 0);
-    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)self)) + 496)), 0);
+    sub_14513ccb0((void *)self + 344, 0, v2);
+    sub_14513ccb0((void *)self + 352, 0);
+    sub_14513ccb0((void *)self + 360, 0);
+    sub_14513ccb0((void *)self + 368, 0);
+    sub_14513ccb0((void *)self + 376, 0);
+    sub_14513ccb0((void *)self + 384, 0);
+    sub_14513ccb0((void *)self + 392, 0);
+    sub_14513ccb0((void *)self + 400, 0);
+    sub_14513ccb0((void *)self + 408, 0);
+    sub_14513ccb0((void *)self + 416, 0);
+    sub_14513ccb0((void *)self + 424, 0);
+    sub_14513ccb0((void *)self + 432, 0);
+    sub_14513ccb0((void *)self + 440, 0);
+    sub_14513ccb0((void *)self + 448, 0);
+    sub_14513ccb0((void *)self + 456, 0);
+    sub_14513ccb0((void *)self + 464, 0);
+    sub_14513ccb0((void *)self + 472, 0);
+    sub_14513ccb0((void *)self + 480, 0);
+    sub_14513ccb0((void *)self + 488, 0);
+    sub_14513ccb0((void *)self + 496, 0);
     return self;
 }

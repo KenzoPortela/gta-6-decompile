@@ -28,9 +28,8 @@ void sub_142210220(void)
         }
         for (;;) {
             if (v1 == NULL) continue;
-            v2 = v1->f0x20_64;
+            v2 = atomic_cas64((uint64_t)&v1->f0x20_64, (uint64_t)&g_149aea488, 0);
             v3 = v2 == (uint64_t)&g_149aea488;
-            v1->f0x20_64 = v3 ? 0 : v2;
             if ((v3 ? (uint64_t)&g_149aea488 : v2) == (uint64_t)&g_149aea488) {
                 v4 = *(ptr_u *)&g_149aea4a0;
                 for (; v4 != NULL; v4 = v4->f0x0_64) {

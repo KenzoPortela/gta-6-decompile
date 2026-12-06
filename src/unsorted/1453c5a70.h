@@ -31,9 +31,9 @@ struct s_140790350_3;
 struct s_144dee9d0_44;
 struct s_1453c5c10_0;
 
-int32_t sub_1453c5a70(void);
+void sub_1453c5a70(void);
 int8_t sub_1453c5af0(uint64_t a1, uint32_t a2);
-int32_t sub_1453c5b00(struct s_1453c5b00_0 *a1);
+void sub_1453c5b00(struct s_1453c5b00_0 *a1);
 int8_t sub_1453c5bf0(struct s_1453c5bf0_0 *a1);
 int32_t sub_1453c5c10(struct s_1453c5c10_0 *a1);
 

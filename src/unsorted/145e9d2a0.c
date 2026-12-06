@@ -214,7 +214,7 @@
 #include "unsorted/1459d2870.h"
 #include "unsorted/145b2bc10.h"
 
-void sub_145e9d2a0(void)
+uint64_t sub_145e9d2a0(void)
 {
     uint8_t v1, v3;
     uint64_t v2, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13;
@@ -2008,5 +2008,5 @@ void sub_145e9d2a0(void)
     *(ptr_u *)&g_14abcaa08 = "http://adobe.com/AS3/2006/builtin";
     *(uint64_u *)&g_14abcaa10 = (*(uint64_u *)&g_14abcaa10 & 0xffffffff00000000) | 0x400440;
     *(ptr_u *)&g_14abcaa18 = (void *)&g_14673041c;
-    return;
+    return (uint64_t)&g_14673041c;
 }

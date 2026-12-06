@@ -14,10 +14,10 @@ struct s_1453fa130_32 {
     uint64_t f0x18_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1453fa130_32) == 32, "");
-#define s_1453fa130_1 class_1461f5e20
+#define s_1453fa130_1 class_1461f5e00
 
-#define s_1453fa130_1 class_1461f5e20
-struct class_1461f5e20;
+#define s_1453fa130_1 class_1461f5e00
+struct class_1461f5e00;
 struct s_140f32df0_33;
 
 uint64_t sub_1453fa130(uint32_t a1, struct s_1453fa130_1 *a2, uint64_t a3);

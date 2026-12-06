@@ -22,22 +22,22 @@ int32_t class_1463248d0::vf16(void *a2, void *a3)
     uint8_t local_f8[64];
 
     *(ptr_u *)local_f8 = (void *)&g_1465368d0;
-    *(uint128_t *)&local_f8[16] = *(uint128_t *)(((char *)((void *)this)) + 16);
-    *(uint128_t *)&local_f8[48] = *(uint128_t *)(((char *)((void *)this)) + 32);
-    *(uint128_t *)&local_f8[32] = *(uint128_t *)(((char *)((void *)this)) + 48);
+    *(uint128_t *)&local_f8[16] = *(uint128_t *)((void *)this + 16);
+    *(uint128_t *)&local_f8[48] = *(uint128_t *)((void *)this + 32);
+    *(uint128_t *)&local_f8[32] = *(uint128_t *)((void *)this + 48);
     if ((uint8_t)((struct class_1465368d0 *)((struct class_1465368d0 *)local_f8))->vf16(a2, a3) == 0) {
         a3 = NULL;
     } else {
         local_108 = 0;
-        v1 = ((char *)(a3)) + 48;
+        v1 = a3 + 48;
         *(uint128_t *)local_f8 = *(uint128_t *)v1;
         this->vt->vf13(this, local_f8, &local_108);
         v2 = *(uint128_t *)a3;
-        v3 = *(uint128_t *)(((char *)(a3)) + 16);
-        v4 = *(uint128_t *)(((char *)(a3)) + 32);
+        v3 = *(uint128_t *)(a3 + 16);
+        v4 = *(uint128_t *)(a3 + 32);
         v5 = *(uint128_t *)v1;
         v6 = *(uint128_t *)a2;
-        v7 = *(uint128_t *)(((char *)(a2)) + 16);
+        v7 = *(uint128_t *)(a2 + 16);
         v8 = v_shuffle32x4(v2, v2, 1, 2, 4, 7);
         v9 = v_shuffle32x4(v3, v3, 2, 0, 5, 7);
         v10 = v_shuffle32x4(v2, v2, 2, 0, 5, 7);
@@ -85,19 +85,19 @@ int32_t class_1463248d0::vf16(void *a2, void *a3)
         if ((uint8_t)v40 != 0) {
             return (uint64_t)a3;
         }
-        if ((uint8_t)this->vt->vf8(this, &local_128)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf8)(this, &local_128)   != 0) {
             return (uint64_t)a3;
         }
-        if ((uint8_t)this->vt->vf8(this, &local_138)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf8)(this, &local_138)   != 0) {
             return (uint64_t)a3;
         }
-        if ((uint8_t)this->vt->vf8(this, &local_148)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf8)(this, &local_148)   != 0) {
             return (uint64_t)a3;
         }
-        if ((uint8_t)this->vt->vf15(this, &local_118, &local_128, 0)   == 0) {
-            if ((uint8_t)this->vt->vf15(this, &local_128, &local_138, 0)   == 0) {
-                if ((uint8_t)this->vt->vf15(this, &local_138, &local_148, 0)   == 0) {
-                    a3 = (void *)(uint64_t)(uint32_t)this->vt->vf15(this, &local_148, &local_118, 0);
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf15)(this, &local_118, &local_128, 0)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))this->vt->vf15)(this, &local_128, &local_138, 0)   == 0) {
+                if (((uint8_t (*)(FD_ANYARGS))this->vt->vf15)(this, &local_138, &local_148, 0)   == 0) {
+                    a3 = (void *)(uint64_t)((uint32_t (*)(FD_ANYARGS))this->vt->vf15)(this, &local_148, &local_118, 0);
                 }
             }
         }

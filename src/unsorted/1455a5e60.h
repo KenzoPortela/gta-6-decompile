@@ -42,7 +42,7 @@ struct s_1450e3700_33;
 struct class_1466d0d20;
 struct s_1401803e0_3;
 
-float sub_1455a5e60(struct s_1455a5e60_0 *a1, struct s_1455a5e60_1 *a2, struct s_1455a5e60_2 *a3, struct s_1455a5e60_3 *a4, uint64_t a5, uint32_t a6);
+void sub_1455a5e60(struct s_1455a5e60_0 *a1, struct s_1455a5e60_1 *a2, struct s_1455a5e60_2 *a3, struct s_1455a5e60_3 *a4, uint64_t a5, uint32_t a6);
 
 #ifdef __cplusplus
 }

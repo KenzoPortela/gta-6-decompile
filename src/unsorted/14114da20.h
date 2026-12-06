@@ -170,7 +170,6 @@ struct s_14114fe10_3 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14114fe10_3) == 16, "");
 #define s_14114da20_38 class_1463c0040
-#define s_14114f610_33 class_1463c0040
 #define s_14114ddd0_0 class_1463c0050
 #define s_14114de40_0 class_1463c0050
 #define s_14114df40_0 class_1463c0050
@@ -178,6 +177,7 @@ _Static_assert(sizeof(struct s_14114fe10_3) == 16, "");
 #define s_14114e680_0 class_1463c0050
 #define s_14114e7f0_0 class_1463c0050
 #define s_1411500a0_0 class_1463c0050
+#define s_14114f610_33 class_146628a10
 
 struct class_1463c0050;
 struct s_140551590_0;

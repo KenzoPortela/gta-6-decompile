@@ -23,7 +23,7 @@ struct s_140aca500_1;
 struct s_140aca500_1;
 
 int32_t sub_140aca500(struct s_140aca500_0 *a1, struct s_140aca500_1 *a2, uint128_t a3, uint128_t a4, uint32_t a5, uint32_t a6);
-uint128_t sub_140aca940(void *a1, struct s_140aca940_1 *a2, float a3);
+void sub_140aca940(void *a1, struct s_140aca940_1 *a2, float a3);
 
 #ifdef __cplusplus
 }

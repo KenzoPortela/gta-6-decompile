@@ -9,7 +9,7 @@ void *sub_1455293a0(uint64_t a1, void *a2)
 {
     struct s_1455293a0_32 *v1;
     uint128_t v2, v14, v15, v16;
-    uint32_t v3, v6, v7, v9, v19, v21, v22, v23;
+    uint32_t v3, v6, v7, v9, v19, v21, v22, v23, v24;
     uint64_t v4, v18, v20;
     void *v5, *v8, *v12, *v13;
     float v10, v17;
@@ -69,17 +69,18 @@ void *sub_1455293a0(uint64_t a1, void *a2)
         }
         v21 = v4 + 1;
         v22 = v3 > v21 ? v3 : v21;
+        v23 = v22 - 1;
         for (;;) {
-            if (v22 - 1 == (uint32_t)v4) {
+            if (v23 == (uint32_t)v4) {
                 v4 = v22;
                 break;
             }
-            v23 = (uint32_t)v4 + 1;
-            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v23 & 0xffffff) << 2)) & v1->f0x30_32) == 0) {
-                v4 = v23;
+            v24 = (uint32_t)v4 + 1;
+            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v24 & 0xffffff) << 2)) & v1->f0x30_32) == 0) {
+                v4 = v24;
                 break;
             }
-            v4 = v23;
+            v4 = v24;
         }
     } while ((uint32_t)v4 != v3);
     return v12;

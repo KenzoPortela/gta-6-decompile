@@ -8,7 +8,7 @@ extern "C" {
 
 #define s_143b42060_34 class_146628a10
 
-void sub_143b42060(void *a1);
+int8_t sub_143b42060(void *a1);
 
 #ifdef __cplusplus
 }

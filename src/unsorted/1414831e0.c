@@ -40,8 +40,9 @@ int32_t sub_1414831e0(struct class_1462e6510 *a1)
         v2 = (uint32_t)(((uint64_t)v1->f0x6c_16 << 1) + 15) & 0xfffffff0;
         __chkstk();
         v3 = (uint64_t)local_38 - v2;
+        v4 = (rbx & 0xffffffffffffff00) | 1;
         if ((uint8_t)sub_140ea0a30(a1, v3, local_2c, 1) != 0) {
-            return (rbx & 0xffffffffffffff00) | 1;
+            return v4;
         }
         v4 = (uint32_t)sub_141483280(v1, v3, local_2c);
         return v4;

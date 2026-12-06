@@ -25,14 +25,14 @@
 #include "unsorted/145975410.h"
 #include "unsorted/145b6bd50.h"
 
-void sub_145b6bbd0(void)
+int32_t sub_145b6bbd0(void)
 {
     *(uint64_u *)&g_1498c13c8 = 4;
     *(uint32_u *)&g_1498c1440 = 0xffffffff;
     sub_145b6bd50(&g_1498c1438);
     *(uint32_u *)&g_1498c1450 = 0xffffffff;
     sub_145b6bd50(&g_1498c1448);
-    sub_145b6bd70();
+    sub_145b6bd70(72);
     atexit(sub_143ddbe60);
     sub_140809010(&g_14a02cf40);
     *(uint64_u *)&g_1498c1470 = 0;
@@ -64,5 +64,5 @@ void sub_145b6bbd0(void)
     *(uint64_u *)&g_1498c14c8 = 0;
     atexit(sub_143ddc0e0);
     *(uint64_u *)&g_1498c14d8 = 0;
-    atexit(sub_143ddc110); return;
+    return atexit(sub_143ddc110);
 }

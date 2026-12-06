@@ -16,9 +16,9 @@ int8_t class_146719470::vf23(struct s_140005a50_0 *a2, struct s_140005a50_0 *a3,
         return 0;
     }
     local_a8 = *(uint128_t *)a2;
-    if ((uint8_t)this->vt->vf22(this, &local_a8)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf22)(this, &local_a8)   != 0) {
         local_b8 = *(uint128_t *)a3;
-        if ((uint8_t)this->vt->vf22(this, &local_b8)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf22)(this, &local_b8)   != 0) {
             return 0;
         }
     }

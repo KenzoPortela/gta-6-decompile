@@ -96,8 +96,8 @@ extern v256_t g_148527b7c;
 extern uint32_t g_148527b9c;
 extern uint32_t g_148527bb0;
 
-void sub_141353d40(struct s_141353d50_0 *a1);
-void sub_141353d50(struct s_141353d50_0 *a1);
+int8_t sub_141353d40(struct s_141353d50_0 *a1);
+int8_t sub_141353d50(struct s_141353d50_0 *a1);
 
 #ifdef __cplusplus
 }

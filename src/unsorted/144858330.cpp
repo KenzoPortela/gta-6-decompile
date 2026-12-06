@@ -11,7 +11,7 @@ float class_1461de410::vf10()
     uint64_t rdx;
     uint128_t xmm2;
 
-    ((void (*)(FD_ANYARGS))class_146682670__vf10)((struct class_146682670 *)this, rdx, xmm2);
+    ((struct class_146682670 *)((struct class_146682670 *)this))->vf10((uint64_t)(rdx), (uint64_t)(xmm2));
     return this->sub_144858350();
 }
 
@@ -20,7 +20,7 @@ float class_1461de410::sub_144858350()
     uint128_t v1, v2, v3, v4, v5, v6, v7, v9, v10, v12, v13, v14, v15;
     float v8, v11, v16, v17;
 
-    v1 = sub_1407aebe0(((struct s_1407aebe0_0 *)(this)));
+    v1 = sub_1407aebe0(this);
     if (1.0f > as_f32((uint32_t)v1) || this->f0x1a8_8 == 0) {
         v2 = this->f0xe8_64;
         v3 = this->f0xf4_64;
@@ -32,11 +32,11 @@ float class_1461de410::sub_144858350()
         v8 = as_f32((uint32_t)v7) - as_f32((uint32_t)v6);
         this->f0x134_64 = v7;
         this->f0x130_32 = (uint32_t)-(int32_t)(0.0f < v8) & as_u32(1.0f / v8);
-        v9 = *(uint128_u *)(((char *)((void *)this)) + 256);
-        v10 = v_fmuladd32x4(v5, v_fsub32x4(*(uint128_u *)(((char *)((void *)this)) + 384), v9), v9);
+        v9 = *(uint128_u *)((void *)this + 256);
+        v10 = v_fmuladd32x4(v5, v_fsub32x4(*(uint128_u *)((void *)this + 384), v9), v9);
         v11 = as_f32((uint32_t)v10) - as_f32((uint32_t)v7);
         this->f0x13c_32 = (uint32_t)-(int32_t)(0.0f < v11) & as_u32(1.0f / v11);
-        *(uint128_u *)(((char *)((void *)this)) + 320) = v10;
+        *(uint128_u *)((void *)this + 320) = v10;
         v12 = this->f0x114_64;
         v13 = v_fmuladd32x4(v5, v_fsub32x4((uint128_t)this->f0x194_64, v12), v12);
         this->f0x154_64 = v13;

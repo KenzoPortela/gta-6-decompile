@@ -28,7 +28,7 @@ uint64_t sub_143b62770(uint32_t a1)
     void *v3;
     uint64_t v4;
 
-    v1 = ((struct s_140040120_33 *)(*(ptr_u *)&g_14926ab90));
+    v1 = *(ptr_u *)&g_14926ab90;
     v2 = v1->f0x8_16;
     if (v2 != 0) {
         v3 = (void *)v1->f0x0_64;
@@ -37,7 +37,7 @@ uint64_t sub_143b62770(uint32_t a1)
             if (*(uint32_u *)v3 == a1) {
                 return (uint64_t)v3;
             }
-            v3 = ((char *)(v3)) + 24;
+            v3 = v3 + 24;
             v4 = v4 - 1;
         } while (v4 != 0);
     }

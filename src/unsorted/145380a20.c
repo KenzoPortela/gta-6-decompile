@@ -15,7 +15,7 @@ int32_t sub_145380a20(uint64_t a1, uint32_t a2)
     }
     v1 = a1 & 0xfffffffffffffff0;
     v2 = *(uint32_u *)(v1 + 156);
-    v3 = sub_144ef6280(v2);
+    v3 = sub_144ef6280(v2, 1);
     v4 = (v1 & 0xffffffffffffff00) | 1;
     if (v3 == 0) {
         return v4;

@@ -36,7 +36,7 @@ void *class_146483790::vf4(void *a2, struct s_14364a9b0_2 *a3)
     }
     v4 = sub_144e6ea40(v3->f0x9c_32);
     if (v4 != 0) {
-        v5 = (uint32_t)sub_1402648b0(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v4))))), (uint64_t)v2 | 0x300000000);
+        v5 = (uint32_t)sub_1402648b0(sub_144e6e9f0(v4), (uint64_t)v2 | 0x300000000);
         if ((int32_t)v5 >= 0) {
             if (v5 >= this->f0x28_16) {
                 v1 = 0;

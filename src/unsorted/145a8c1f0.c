@@ -112,13 +112,13 @@ void sub_145a8c1f0(struct s_145a8c1f0_0 *a1, uint64_t a2)
     a1->f0x88_8 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v20, 0xaab998f6);
     a1->f0x89_8 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v20, 0x5ff677e1);
     a1->f0x84_8 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v20, 0x61857099);
-    a1->f0x9e_16 = (uint16_t)sub_1408e8930(0x37f2f968, 3);
+    a1->f0x9e_16 = (uint16_t)sub_1408e8930(0x37f2f968, 3, 153);
     a1->f0xa0_16 = (uint16_t)sub_1408e8930(0xaf7035, 3);
     a1->f0x78_16 = (uint16_t)sub_1408e8930(0xd21dc24e, 1);
     a1->f0x7a_16 = (uint16_t)sub_1408e8930(0x99822a87, 1);
     v21 = (struct s_145a8c1f0_33 *)local_78;
     a1->f0x85_8 = (uint8_t)sub_144f28cd0(v21->f0xc80_64, v21->f0xcf8_16, 0xeb47ba1);
-    a1->f0x8e_16 = (uint16_t)sub_1408e8930(0xcd7f345e, 0);
+    a1->f0x8e_16 = (uint16_t)sub_1408e8930(0xcd7f345e, 0, 161);
     a1->f0x90_16 = (uint16_t)sub_1408e8930(0xcc183bb5, 0);
     a1->f0x92_16 = (uint16_t)sub_1408e8930(0xc3b7b49c, 0);
     a1->f0xa2_16 = (uint16_t)sub_1408e8930(0x482bfeaf, 3);

@@ -72,7 +72,7 @@ extern const uint8_t g_1463f0b80[];
 
 void sub_1433149e0(void *a1, struct s_1433149e0_1 *a2);
 void sub_143314b10(struct s_140b18a90_1 *a1, uint8_t a2);
-void sub_143314b80(struct s_143314b80_0 *a1, struct s_143314b80_1 *a2);
+uint64_t sub_143314b80(struct s_143314b80_0 *a1, struct s_143314b80_1 *a2);
 void sub_143314bd0(struct s_143314bd0_0 *a1, struct s_143314bd0_1 *a2);
 
 #ifdef __cplusplus

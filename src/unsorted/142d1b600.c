@@ -11,14 +11,14 @@
 int32_t class_1463766a0__vf7(uint64_t a1, uint64_t a2, uint64_t a3, void *a4)
 {
     uint64_t rbx;
-    struct s_142d1b600_32 *v1, *v4;
+    struct s_142d1b600_32 *v1;
     int32_t v2, v16;
     uint64_t v3, v8;
+    void *v4, *v10, *v14;
     uint32_t v5;
     struct s_1446a0f30_0 *v6;
     uint128_t v7, v11, v12, v13;
     uint8_t v9;
-    void *v10, *v14;
     struct s_142d1b600_33 *v15;
     uint64_t local_c0;
     uint64_t local_b8;
@@ -33,13 +33,13 @@ int32_t class_1463766a0__vf7(uint64_t a1, uint64_t a2, uint64_t a3, void *a4)
         v3 = 0;
     } else {
         local_b8 = a2;
+        v4 = (void *)v1 + 880;
         local_c0 = a3;
         local_b0 = (uint64_t)v1;
-        v4 = v1;
         v5 = 0;
         v3 = (rbx & 0xffffffffffffff00) | 1;
         do {
-            v6 = (struct s_1446a0f30_0 *)sub_1453a7bd0(v4->f0x2a070_64, v5);
+            v6 = (struct s_1446a0f30_0 *)sub_1453a7bd0(v1->f0x2a070_64, v5);
             if (v6 == NULL) goto continue_b11;
             if ((uint8_t)sub_1446a0f30(v6) == 0) goto continue_b11;
             sub_1446a9680(&local_a8, v6);
@@ -47,8 +47,8 @@ int32_t class_1463766a0__vf7(uint64_t a1, uint64_t a2, uint64_t a3, void *a4)
             v8 = 0;
             v9 = 0;
             do {
-                v10 = (void *)v1 + 880 + v8;
-                if ((uint8_t)VCALL(v10, 2)(v10)   != 0 && (*(uint8_t *)(v10 + 84) & 8) != 0) {
+                v10 = v4 + v8;
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 2))(v10)   != 0 && (*(uint8_t *)(v10 + 84) & 8) != 0) {
                     VCALL(v10, 4)(v10, &local_98);
                     v11 = v_fsub32x4(local_98, v7);
                     v12 = v_shuffle32x4(v_fmul32x4(v11, v11), 0, 0, 1, 2, 7);
@@ -66,7 +66,7 @@ int32_t class_1463766a0__vf7(uint64_t a1, uint64_t a2, uint64_t a3, void *a4)
                 v15->f0x54_8 = v15->f0x54_8 | 8;
                 return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
             }
-            v4 = (struct s_142d1b600_32 *)local_b0;
+            v1 = (struct s_142d1b600_32 *)local_b0;
         continue_b11:
             v16 = v5 + 1;
             v3 = (v3 & 0xffffffffffffff00) | (uint8_t)(v16 < v2);

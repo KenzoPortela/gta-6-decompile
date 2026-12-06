@@ -52,7 +52,7 @@ void sub_141787430(struct s_141787430_0 *a1)
         v9 = (void *)(*(uint64_u *)&g_147efe958 + v5);
         memmove(v9 - 8, v9, v3 + ((uint64_t)*(uint32_u *)&g_147efe954 << 3));
         *(uint32_u *)&g_147efe954 = *(uint32_u *)&g_147efe954 - 1;
-        if ((uint8_t)VCALL(v6, 3)(v6)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 3))(v6)   != 0) {
             VCALL(v6, 0)(v6, 1);
         }
     continue_b6:

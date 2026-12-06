@@ -2,12 +2,13 @@
 #include "imports.h"
 #include "unsorted/140c32040.h"
 #include "unsorted/140048420.h"
+#include "unsorted/1400c8190.h"
 #include "unsorted/14011d5f0.h"
-#include "unsorted/140196dd0.h"
 #include "unsorted/1401dda30.h"
 #include "unsorted/140c321a0.h"
 #include "unsorted/1435c9e90.h"
 #include "unsorted/144d9a260.h"
+#include "unsorted/144fd0db0.h"
 #include "unsorted/14509e250.h"
 #include "unsorted/14509f4f0.h"
 
@@ -16,7 +17,7 @@ uint64_t sub_140c32040(struct s_140c32040_0 *a1, struct s_1401dfde0_1 *a2, uint8
     uint32_t v1, v4, v5, v13;
     uint64_t v2, v6, v7, v10, v11;
     void *v3;
-    struct s_14509eb20_2 *v8;
+    struct s_144fd0e40_0 *v8;
     uint8_t v9, v12, v14;
 
     v1 = a1->f0xe4_32;
@@ -43,9 +44,9 @@ uint64_t sub_140c32040(struct s_140c32040_0 *a1, struct s_1401dfde0_1 *a2, uint8
     if ((uint8_t)sub_14509f4f0(a2) == 0) {
         a1->f0x10d_8 = a1->f0x10d_8 & 0xef;
     }
-    ((__regs_t (*)(FD_ANYARGS))sub_140c321a0)(a2, a1, a1->f0x100_64,   &v7);
+    sub_140c321a0(a2, a1, a1->f0x100_64,   &v7);
     if (a3 == 0) {
-        v8 = (struct s_14509eb20_2 *)sub_1435ca710((void *)a1 + 240);
+        v8 = (struct s_144fd0e40_0 *)sub_1435ca710((void *)a1 + 240);
         sub_14509e250(a1, a1->f0x100_64 + 64, a2, v8, 1, 1);
         v9 = a1->f0x10c_8;
         if ((v9 & 4) == 0) {

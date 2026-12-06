@@ -9,7 +9,9 @@
 
 int32_t sub_1450ebcd0(struct s_1450ebcd0_0 *a1, uint8_t a2)
 {
-    a1->f0xf78_32 = a1->f0xf78_32 | ((uint32_t)1 << (a2 & 0x1f));
+    uint32_t v1;
+
+    v1 = atomic_or32((uint64_t)&a1->f0xf78_32, (uint32_t)1 << (a2 & 0x1f));
     return sub_1450ebd10(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 392), a1);
 }
 

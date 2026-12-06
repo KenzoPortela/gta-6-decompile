@@ -11,17 +11,18 @@
 #include "unsorted/144f9fd70.h"
 #include "unsorted/145268520.h"
 
-void class_146498930::vf162()
+uint64_t class_146498930::vf162()
 {
     struct s_1436c7930_32 *v1;
     struct s_1436c7930_33 *v2;
     struct s_1436c7930_34 *v3;
+    uint32_t v4;
 
-    sub_140986710(((struct class_146495c20 *)(this)));
+    sub_140986710(this);
     this->f0xa60_8 = 0;
-    v1 = (struct s_1436c7930_32 *)sub_140629100(((struct s_140001200_32 *)(*(uint64_u *)&g_14a9b3e18)), 0x137e3a95);
+    v1 = (struct s_1436c7930_32 *)sub_140629100(*(uint64_u *)&g_14a9b3e18, 0x137e3a95);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     if ((uint8_t)sub_144f9fed0(v1) != 0) {
         v2 = (struct s_1436c7930_33 *)v1->f0x1f0_64;
@@ -41,8 +42,12 @@ void class_146498930::vf162()
         }
     }
 L_1436c79ae:
-    if (v1->f0x70_32 - 2 <= 4) {
+    v4 = v1->f0x70_32 - 2;
+    if (v4 > 4) {
+        v1 = (struct s_1436c7930_32 *)(uint64_t)v4;
+    } else {
         this->f0xa60_8 = 1;
+        v1 = (struct s_1436c7930_32 *)(uint64_t)v4;
     }
-    return;
+    return (uint64_t)v1;
 }

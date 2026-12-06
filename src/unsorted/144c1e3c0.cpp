@@ -27,7 +27,7 @@ void sub_144c1e3c0(struct s_144c1e3c0_0 *a1)
     } else {
         v7 = *(uint32_u *)(v5 + 8);
     }
-    ((struct class_146204120 *)((struct class_146204120 *)local_240))->ctor(a1->f0x0_32, a1->f0x4_32, ((void *)(v6 ? v5 : v5 + 40)), v7, v2 ? v1 : v1 + 40, v3, v4);
+    ((struct class_146204120 *)((struct class_146204120 *)local_240))->ctor(a1->f0x0_32, a1->f0x4_32, v6 ? v5 : v5 + 40, v7, v2 ? v1 : v1 + 40, v3, v4);
     *(uint64_u *)&local_240[560] = sub_14263c760();
     sub_141894c10(local_240);
     return;

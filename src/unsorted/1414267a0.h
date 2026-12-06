@@ -12,9 +12,9 @@ extern "C" {
 
 struct class_1461d7240;
 
-void sub_1414267b0(struct class_1461d7240 *a1);
-float sub_141426820(struct class_1461d7240 *a1, float a2);
-float sub_141426840(struct class_1461d7240 *a1, float a2);
+uint64_t sub_1414267b0(struct class_1461d7240 *a1);
+void sub_141426820(struct class_1461d7240 *a1, float a2);
+void sub_141426840(struct class_1461d7240 *a1, float a2);
 
 #ifdef __cplusplus
 }

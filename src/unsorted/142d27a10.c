@@ -5,7 +5,7 @@
 #include "unsorted/14003c8e0.h"
 #include "unsorted/142d27940.h"
 
-void sub_142d27a10(struct s_142d27a10_0 *a1, uint32_t a2, uint32_t a3, struct s_142d27a10_3 *a4, uint64_t a5)
+void sub_142d27a10(struct class_14636cb60 *a1, uint32_t a2, uint32_t a3, struct s_142d27a10_3 *a4, uint64_t a5)
 {
     void *v1;
     uint32_t v2, v6, v7, v8, v11;

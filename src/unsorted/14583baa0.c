@@ -3,7 +3,7 @@
 #include "unsorted/14583baa0.h"
 #include "unsorted/1407f2800.h"
 
-void class_1465eafb0__vf3(void)
+struct class_1465eb058 *class_1465eafb0__vf3(void)
 {
     struct class_1465eb058 *v1;
 
@@ -16,5 +16,5 @@ void class_1465eafb0__vf3(void)
         *(uint128_u *)((void *)v1 + 28) = 0;
         v1->f0x2c_64 = 0x1007f7fffff;
     }
-    return;
+    return v1;
 }

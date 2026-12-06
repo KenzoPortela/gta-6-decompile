@@ -35,7 +35,7 @@ void sub_1458ed610(struct class_1465bdcb0 *a1)
     uint64_t v1, v4;
     struct s_1458ed610_32 *v2;
     v256_t v3;
-    uint8_t v5, v6, v7, v8;
+    uint8_t v5, v6, v7, v8, v9;
 
     v1 = sub_14520d610();
     v2 = (struct s_1458ed610_32 *)a1->f0xc8_64;
@@ -59,9 +59,10 @@ void sub_1458ed610(struct class_1465bdcb0 *a1)
     if (*(int8_t *)(v4 + 52) >= 0 && (v5 & 1) == 0) {
         v6 = (v5 >> 6) & 1;
     }
-    v7 = ((*(uint8_t *)(v4 + 54) & 2) >> 1) & (v5 >> 4);
-    v8 = v7 | *(uint8_t *)(sub_140450a70() + 189);
+    v7 = v5 >> 4;
+    v8 = ((*(uint8_t *)(v4 + 54) & 2) >> 1) & v7;
+    v9 = v8 | *(uint8_t *)(sub_140450a70(v7)   + 189);
     a1->f0xba_8 = v6;
-    a1->f0xbb_8 = v8;
+    a1->f0xbb_8 = v9;
     return;
 }

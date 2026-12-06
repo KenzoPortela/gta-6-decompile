@@ -58,7 +58,7 @@ int32_t sub_141662c80(void *a1, void *a2)
     *(uint32_u *)&local_98[52] = 2048;
     *(uint64_u *)&local_98[20] = 0x7ffffffffffff;
     sub_1403fc0d0(local_98, 0);
-    if ((uint8_t)sub_14014cec0(local_98) != 0) {
+    if ((uint8_t)sub_14014cec0(local_98, 0)   != 0) {
         local_a8 = *(uint128_t *)a1;
         v1 = (uint32_t)sub_141662d10(&local_a8, local_60, local_5c, a2);
     } else {

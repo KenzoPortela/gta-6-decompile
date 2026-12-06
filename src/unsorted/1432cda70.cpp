@@ -19,7 +19,7 @@ void class_1463e3630::vf2()
     }
     this->f0xa8_64 = 0;
     this->f0xa0_32 = 0;
-    sub_145bd3bc0(((struct class_1463df5c0 *)(this)));
+    sub_145bd3bc0(this);
     sub_143339fa0(&g_14a9e89a8);
-    sub_1458146d0(((struct s_1408b9590_0 *)(&g_148fe6e28))); return;
+    sub_1458146d0(&g_148fe6e28); return;
 }

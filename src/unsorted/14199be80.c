@@ -13,6 +13,7 @@ void sub_14199be80(uint64_t a1)
     struct s_14199be80_32 *v1;
     struct s_14199be80_33 *v2;
     void *v3;
+    uint32_t v4;
     uint8_t local_1c[4];
     uint8_t local_18[16];
 
@@ -26,11 +27,11 @@ void sub_14199be80(uint64_t a1)
     sub_14050c420(v1, local_18, local_1c);
     v2 = *(ptr_u *)&local_18[8];
     if (v2 != NULL) {
-        if ((uint8_t)VCALL(v2, 0)(v2, 0x7c63cf00)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0x7c63cf00)   != 0) {
             sub_14199bf00(v2);
         }
         v3 = *(ptr_u *)local_18;
-        *(uint32_u *)v3 = *(uint32_u *)v3 - 1;
+        v4 = atomic_add32((uint64_t)v3, 0xffffffff);
     }
     return;
 }

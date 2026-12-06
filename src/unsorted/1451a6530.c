@@ -56,10 +56,10 @@ L_b4:
 
 int32_t sub_1451a6620(uint64_t a1)
 {
-    uint64_t v1, v3;
+    uint64_t v1, v3, v4;
     struct s_1451a6620_33 *v2;
-    struct s_1451a6620_35 *v4;
-    uint16_t v5;
+    struct s_1451a6620_35 *v5;
+    uint16_t v6;
 
     v1 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)a1 << 4);
     if (*(uint16_u *)(v1 + 8) != (uint16_t)(a1 >> 16)) {
@@ -70,19 +70,20 @@ int32_t sub_1451a6620(uint64_t a1)
         return ((uint32_t)0 >> 19) & 1;
     }
     v3 = v2->f0xf8_64;
+    v4 = a1 >> 32;
     if ((uint16_t)(a1 >> 32) == 0xfffe) {
         return ((uint32_t)v3 >> 19) & 1;
     }
-    v4 = *(ptr_u *)(v2->f0x8_64 + 32);
-    if (v4->f0x10_8 != 6) {
+    v5 = *(ptr_u *)(v2->f0x8_64 + 32);
+    if (v5->f0x10_8 != 6) {
         return ((uint32_t)v3 >> 19) & 1;
     }
-    if (v4->f0x88_64 == 0) {
+    if (v5->f0x88_64 == 0) {
         return ((uint32_t)v3 >> 19) & 1;
     }
-    v5 = (uint16_t)sub_1403dc2f0(v2, a1 >> 32);
-    if (v5 != 0xffff) {
-        return ((uint32_t)(v3 & *(uint64_u *)(v4->f0x88_64 + ((uint32_t)v5 << 4))) >> 19) & 1;
+    v6 = (uint16_t)sub_1403dc2f0(v2, v4);
+    if (v6 != 0xffff) {
+        return ((uint32_t)(v3 & *(uint64_u *)(v5->f0x88_64 + ((uint32_t)v6 << 4))) >> 19) & 1;
     }
     return ((uint32_t)0 >> 19) & 1;
 }
@@ -90,10 +91,10 @@ int32_t sub_1451a6620(uint64_t a1)
 int32_t sub_1451a66b0(struct s_1451a66b0_0 *a1, uint64_t a2)
 {
     uint32_t v1;
-    uint64_t v2, v3;
+    uint64_t v2, v3, v6;
     struct s_1451a66b0_33 *v4;
     struct s_1451a66b0_35 *v5;
-    uint16_t v6;
+    uint16_t v7;
 
     if (a1 == NULL || a1->f0x30_8 != 2) {
         v1 = 0;
@@ -111,15 +112,16 @@ int32_t sub_1451a66b0(struct s_1451a66b0_0 *a1, uint64_t a2)
                 if (v5->f0x10_8 != 6) {
                     return ((uint32_t)v3 >> 25) & 1;
                 }
+                v6 = a2 >> 32;
                 if ((uint16_t)(a2 >> 32) == 0xfffe) {
                     return ((uint32_t)v3 >> 25) & 1;
                 }
                 if (v5->f0x88_64 != 0) {
-                    v6 = (uint16_t)sub_1403dc2f0(v4, a2 >> 32);
-                    if (v6 == 0xffff) {
+                    v7 = (uint16_t)sub_1403dc2f0(v4, v6);
+                    if (v7 == 0xffff) {
                         v3 = 0;
                     } else {
-                        v3 = v3 & *(uint64_u *)(v5->f0x88_64 + ((uint32_t)v6 << 4));
+                        v3 = v3 & *(uint64_u *)(v5->f0x88_64 + ((uint32_t)v7 << 4));
                     }
                 }
             }

@@ -14,7 +14,7 @@ int8_t sub_140c213e0(uint32_t a1)
     uint128_t v7, v11;
 
     v1 = *(uint32_u *)&g_14a02e358;
-    if (__builtin_expect(!!(v1 == 0), 0)) {
+    if (v1 == 0) {
         return 0;
     }
     v2 = v1 - 1;

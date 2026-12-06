@@ -84,10 +84,13 @@ void sub_142137db0(void *a1, uint32_t a2, struct s_14012d160_0 *a3)
         return;
     }
     v52 = *(uint32_u *)(v51->f0x28_64 + ((uint64_t)v30 << 2));
-    if (((v52 >> 17) & 0x3ff) == a2 >> 22 && (v53 = v51->f0x30_32, (v52 & v53) == v53)) {
-        v54 = (void *)v51->f0x0_64;
-        if (v54 != NULL) {
-            sub_14012d160(a3, v54 + v30 * v51->f0x8_32); return;
+    if (((v52 >> 17) & 0x3ff) == a2 >> 22) {
+        v53 = v51->f0x30_32;
+        if ((v52 & v53) == v53) {
+            v54 = (void *)v51->f0x0_64;
+            if (v54 != NULL) {
+                sub_14012d160(a3, v54 + v30 * v51->f0x8_32); return;
+            }
         }
     }
     return;

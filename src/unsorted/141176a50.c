@@ -30,7 +30,7 @@ void *sub_141176a50(void)
     } while ((int64_t)v4 > 0);
     if ((uint64_t)v5 != (uint64_t)v3 + ((uint32_t)v2 << 4) && v5->f0x0_32 == 0x224a628d) {
         v9 = (void *)v5->f0x8_64;
-        v10 = (uint8_t)VCALL(v9, 5)(v9, 0x6f2472a4, v4, v6)   != 0 ? v9 : NULL;
+        v10 = ((uint8_t (*)(FD_ANYARGS))VCALL(v9, 5))(v9, 0x6f2472a4, v4, v6)   != 0 ? v9 : NULL;
         return v10;
     }
     return NULL;

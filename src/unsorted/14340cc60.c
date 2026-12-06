@@ -28,7 +28,7 @@ int32_t sub_14340cc60(struct s_14340cc60_0 *a1)
         }
     } else {
         v4 = *(ptr_u *)&local_3b78[15184];
-        v5 = (uint32_t)VCALL(v4, 4)(v4, 0xff8e8534);
+        v5 = ((uint32_t (*)(FD_ANYARGS))VCALL(v4, 4))(v4, 0xff8e8534);
         *(uint64_u *)local_3b88 = v5 != -1 ? (uint64_t)v4 : 0;
         *(uint32_u *)&local_3b88[8] = v5;
         v3 = sub_144f62fb0(a1, v4, local_3b88);

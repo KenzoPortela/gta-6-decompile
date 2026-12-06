@@ -6,11 +6,13 @@
 
 uint64_t sub_142125510(struct s_142125510_0 *a1, void *a2)
 {
-    uint64_t v1;
-    uint128_t v2;
+    void *v1;
+    uint64_t v2;
+    uint128_t v3;
 
+    v1 = (void *)a1 + 96;
     *(uint128_t *)((void *)a1 + 112) = *(uint128_t *)a2;
-    v1 = a1->f0x20_64;
-    __unknown("unlifted vcvtps2ph",   -1.0f,   &v2);
-    return sub_1409bca50((void *)a1 + 96, 1, v1, (uint32_t)(uint16_t)v2 | 0x10000);
+    v2 = a1->f0x20_64;
+    __unknown("unlifted vcvtps2ph",   -1.0f,   &v3);
+    return sub_1409bca50(v1, 1, v2, (uint32_t)(uint16_t)v3 | 0x10000);
 }

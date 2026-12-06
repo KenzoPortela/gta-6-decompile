@@ -13,22 +13,21 @@ void sub_140da0b00(struct class_1465a8b10 *a1)
 {
     uint32_t v1;
 
-    v1 = a1->f0xf20_32;
-    a1->f0xf20_32 = v1 - 1;
+    v1 = atomic_add32((uint64_t)&a1->f0xf20_32, 0xffffffff);
     if (v1 == 1) {
         sub_140da0b10(a1); return;
     }
     return;
 }
 
-int32_t sub_140da0b10(struct class_1465a8b10 *a1)
+void sub_140da0b10(struct class_1465a8b10 *a1)
 {
-    uint64_t v1, v10, v11, v15, v17, v18;
-    int32_t v2, v4, v5, v6, v7, v13, v14, v16;
+    uint64_t v1, v10, v11, v15, v18, v20;
+    uint32_t v2, v4, v5, v6, v7, v13, v14, v16, v17, v19;
     struct s_140da0b10_32 *v3;
     void *v8, *v9;
     struct s_140da0b10_33 *v12;
-    bool v19;
+    bool v21;
 
     sub_1402b5780(*(uint64_u *)&g_1499aad40, a1->f0xf2c_32, 0);
     if (a1->f0x68c_32 != 0) {
@@ -59,15 +58,15 @@ int32_t sub_140da0b10(struct class_1465a8b10 *a1)
             v14 = (*(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2)) & 0xfffe0000) | v13;
             v15 = v12->f0x20_64;
             v16 = v14 < 0xfffe0000 ? v14 + 0x20000 : (v13 & 0x1ffff) | 0x20000;
-            v12->f0x10_32 = v12->f0x10_32 - 1;
-            v17 = v16 & 0x1ffff;
+            v17 = atomic_add32((uint64_t)&v12->f0x10_32, 0xffffffff);
+            v18 = v16 & 0x1ffff;
+            v19 = v16 & 0xfffe0000;
             for (;;) {
-                *(uint32_u *)(v12->f0x28_64 + (v17 << 2)) = ((uint32_t)v15 & 0x1ffff) | (v16 & 0xfffe0000);
-                v18 = v12->f0x20_64;
-                v19 = v15 == v18;
-                v12->f0x20_64 = v19 ? ((v15 & 0xffffffff00000000) | v17) + 0x100000000 : v18;
-                if (v15 != v18) {
-                    v15 = v19 ? v15 : v18;
+                *(uint32_u *)(v12->f0x28_64 + (v18 << 2)) = ((uint32_t)v15 & 0x1ffff) | v19;
+                v20 = atomic_cas64((uint64_t)&v12->f0x20_64, v15, ((v15 & 0xffffffff00000000) | v18) + 0x100000000);
+                v21 = v15 == v20;
+                if (v15 != v20) {
+                    v15 = v21 ? v15 : v20;
                 } else {
                     break;
                 }
@@ -81,5 +80,5 @@ int32_t sub_140da0b10(struct class_1465a8b10 *a1)
     }
     a1->f0xc34_32 = 0;
     a1->f0x68c_32 = 0;
-    return 0;
+    return;
 }

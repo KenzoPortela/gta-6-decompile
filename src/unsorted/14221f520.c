@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14221f520.h"
 
-void sub_14221f520(void *a1)
+void *sub_14221f520(void *a1)
 {
     void *v1, *v2, *v4;
     uint16_t v3;
@@ -25,5 +25,5 @@ void sub_14221f520(void *a1)
         v1 = (void *)g_1475e7800 + (uint64_t)v2;
     }
     *(uint16_u *)v1 = 0;
-    return;
+    return v1;
 }

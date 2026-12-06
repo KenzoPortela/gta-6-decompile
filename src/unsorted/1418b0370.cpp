@@ -15,7 +15,7 @@ struct s_1402c5990_0 *class_1462f7170::vf35(struct s_1402c5990_0 *a2, uint64_t a
 
     v1 = a5;
     if (a4 == NULL) {
-        a4 = ((struct s_14002cd70_0 *)(*(ptr_u *)(((char *)(sub_144e25990(this->f0x9c_32))) + 24)));
+        a4 = *(ptr_u *)(sub_144e25990(this->f0x9c_32) + 24);
         a3 = (uint32_t)a3;
     }
     ((struct class_1462e68f0 *)((struct class_1462e68f0 *)this))->vf35(a2, a3, a4, v1);

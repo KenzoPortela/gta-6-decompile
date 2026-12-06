@@ -22,7 +22,7 @@ struct class_14651b180;
 
 extern const uint8_t g_14651b180[];
 
-uint128_t sub_1438d0780(struct class_14651b180 *a1, float a2, float a3, void *a4);
+void sub_1438d0780(struct class_14651b180 *a1, float a2, float a3, void *a4);
 
 #ifdef __cplusplus
 }

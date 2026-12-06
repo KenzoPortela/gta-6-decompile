@@ -9,5 +9,5 @@ int32_t class_146682210::vf11(uint32_t a2)
     if (this->f0x3dc_32 <= a2) {
         return 0;
     }
-    return sub_144e7ac10(((void *)(this->f0x3e0_64 + ((uint64_t)a2 << 5) + 8)));
+    return sub_144e7ac10(this->f0x3e0_64 + ((uint64_t)a2 << 5) + 8);
 }

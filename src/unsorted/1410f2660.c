@@ -14,8 +14,11 @@ void sub_1410f2660(uint64_t a1, struct s_1410f26b0_0 *a2)
 
 struct s_1410f26b0_0 *sub_1410f2670(struct s_1410f26b0_0 *a1)
 {
+    void *v1;
+
     sub_1410f26b0(a1);
+    v1 = (void *)a1 + 296;
     memset((void *)a1 + 24, 0, 272);
-    sub_1410f26d0((void *)a1 + 296);
+    sub_1410f26d0(v1);
     return a1;
 }

@@ -83,8 +83,8 @@ extern uint32_t g_148f235f4;
 extern uint32_t g_148f235f8;
 extern uint32_t g_148f235fc;
 
-float sub_14144ad10(struct s_14144ad10_0 *a1, float a2);
-uint128_t sub_14144ad60(void *a1, float a2, float a3);
+void sub_14144ad10(struct s_14144ad10_0 *a1, float a2);
+void sub_14144ad60(void *a1, float a2, float a3);
 uint64_t sub_14144ae20(void *a1);
 void sub_14144aed0(void *a1, uint128_t a2, uint128_t a3);
 void sub_14144aee0(struct s_14144aee0_0 *a1, float a2, float a3);

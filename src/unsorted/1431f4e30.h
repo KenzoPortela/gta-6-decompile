@@ -28,7 +28,7 @@ struct s_14050f9d0_2;
 int8_t sub_1431f4e30(struct class_1463d7670 *a1);
 void sub_1431f4e40(void *a1, void *a2);
 void sub_1431f5010(void *a1, void *a2);
-int8_t sub_1431f5120(struct s_1431f5120_0 *a1, struct s_1431f5120_1 *a2, uint8_t a3);
+void sub_1431f5120(struct s_1431f5120_0 *a1, struct s_1431f5120_1 *a2, uint8_t a3);
 int8_t class_1463d7670__vf0(uint64_t a1, uint32_t a2);
 void *class_1463d7670__vf1(uint64_t a1, void *a2);
 

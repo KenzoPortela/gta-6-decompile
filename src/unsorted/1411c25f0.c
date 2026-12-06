@@ -7,14 +7,15 @@
 
 void sub_1411c25f0(uint32_t a1, void *a2, struct s_1411c2640_1 *a3, void *a4)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a1 != 0) {
-        v1 = 0;
+        v1 = (uint64_t)a1 << 3;
+        v2 = 0;
         do {
-            sub_1411c2640(*(uint64_u *)(a2 + v1), a3, a4);
-            v1 = v1 + 8;
-        } while ((uint64_t)a1 << 3 != v1);
+            sub_1411c2640(*(uint64_u *)(a2 + v2), a3, a4);
+            v2 = v2 + 8;
+        } while (v1 != v2);
     }
     return;
 }

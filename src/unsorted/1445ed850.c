@@ -13,12 +13,18 @@ uint64_t sub_1445ed850(struct s_1445ed850_0 *a1)
     uint64_t rdx;
     struct s_1445ed850_32 *v1;
     uint64_t v2, v3, v4, v8, v12, v13, v14, v18, v22, v23, v24, v25, v29, v33;
-    void *v5, *v6, *v7, *v9, *v10, *v15, *v16, *v17, *v19, *v20, *v28, *v30, *v34;
+    void *v5, *v6, *v9, *v15, *v16, *v19, *v30;
+    struct class_14663bde0 *v7;
+    struct class_14663bde0 *v10;
     struct s_1445ed850_33 *v11;
+    struct class_14663bde0 *v17;
+    struct class_14663bde0 *v20;
     struct s_1445ed850_34 *v21;
     struct s_1445ed850_35 *v26;
     uint32_t v27, v32;
+    struct class_14663bde0 *v28;
     struct s_1445ed850_36 *v31;
+    struct class_14663bde0 *v34;
 
     v1 = (struct s_1445ed850_32 *)a1->f0x90_64;
     if (v1 != NULL) {
@@ -36,7 +42,7 @@ uint64_t sub_1445ed850(struct s_1445ed850_0 *a1)
             v3 = v3 + 32;
         } while (v4 <= v2);
         v7 = *(ptr_u *)&g_14abcc310;
-        VCALL(v7, 12)(v7, a1->f0x90_64);
+        v7->vt->vf12__purecall(v7, a1->f0x90_64);
         a1->f0x90_64 = 0;
         rdx = __clobbered_rdx;
     }
@@ -54,7 +60,7 @@ uint64_t sub_1445ed850(struct s_1445ed850_0 *a1)
             rdx = a1->f0xa0_64;
             if (rdx != 0) {
                 v10 = *(ptr_u *)&g_14abcc310;
-                VCALL(v10, 12)(v10, rdx);
+                v10->vt->vf12__purecall(v10, rdx);
                 a1->f0xa0_64 = 0;
                 rdx = __clobbered_rdx;
             }
@@ -78,7 +84,7 @@ uint64_t sub_1445ed850(struct s_1445ed850_0 *a1)
             v13 = v13 + 32;
         } while (v14 <= v12);
         v17 = *(ptr_u *)&g_14abcc310;
-        VCALL(v17, 12)(v17, a1->f0x58_64);
+        v17->vt->vf12__purecall(v17, a1->f0x58_64);
         a1->f0x58_64 = 0;
         rdx = __clobbered_rdx;
     }
@@ -96,7 +102,7 @@ uint64_t sub_1445ed850(struct s_1445ed850_0 *a1)
             rdx = a1->f0x68_64;
             if (rdx != 0) {
                 v20 = *(ptr_u *)&g_14abcc310;
-                VCALL(v20, 12)(v20, rdx);
+                v20->vt->vf12__purecall(v20, rdx);
                 a1->f0x68_64 = 0;
                 rdx = __clobbered_rdx;
             }
@@ -125,7 +131,7 @@ uint64_t sub_1445ed850(struct s_1445ed850_0 *a1)
             v23 = v23 + 32;
         } while (v24 <= v22);
         v28 = *(ptr_u *)&g_14abcc310;
-        v21 = (struct s_1445ed850_34 *)VCALL(v28, 12)(v28, a1->f0x20_64);
+        v21 = (struct s_1445ed850_34 *)v28->vt->vf12__purecall(v28, a1->f0x20_64);
         a1->f0x20_64 = 0;
         rdx = __clobbered_rdx;
     }
@@ -149,7 +155,7 @@ uint64_t sub_1445ed850(struct s_1445ed850_0 *a1)
         v33 = a1->f0x30_64;
         if (v33 != 0) {
             v34 = *(ptr_u *)&g_14abcc310;
-            v21 = (struct s_1445ed850_34 *)VCALL(v34, 12)(v34, v33);
+            v21 = (struct s_1445ed850_34 *)v34->vt->vf12__purecall(v34, v33);
             a1->f0x30_64 = 0;
         }
         a1->f0x40_64 = 0;

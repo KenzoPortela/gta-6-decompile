@@ -6,13 +6,13 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_143a93f90(void)
+struct class_146528500 *sub_143a93f90(void)
 {
     struct class_146528500 *v1;
 
-    v1 = (struct class_146528500 *)sub_144d9c160(64);
+    v1 = (struct class_146528500 *)sub_144d9c160(64, 16);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v1->vt = (void *)&g_1465284e0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -27,7 +27,7 @@ void sub_143a93f90(void)
     *(uint64_u *)((void *)v1 + 32) = 0xff7fffffff7fffff;
     *(uint64_u *)((void *)v1 + 40) = 0xff7fffffff7fffff;
     v1->f0xc_32 = 0;
-    return;
+    return v1;
 }
 
 void sub_143a94030(uint64_t a1, struct class_146528500 *a2)
@@ -61,13 +61,13 @@ struct class_14659e650 *class_1465284e0__vf1(void)
     return *(ptr_u *)&g_146bfeab8;
 }
 
-void sub_143a940e0(void)
+struct class_1465284f0 *sub_143a940e0(void)
 {
     struct class_1465284f0 *v1;
 
-    v1 = (struct class_1465284f0 *)sub_144d9c160(48);
+    v1 = (struct class_1465284f0 *)sub_144d9c160(48, 16);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v1->vt = (void *)&g_1465284e0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -78,7 +78,7 @@ void sub_143a940e0(void)
     }
     v1->vt = (void *)&g_1465284f0;
     v1->f0xc_32 = 1;
-    return;
+    return v1;
 }
 
 void sub_143a94160(uint64_t a1, struct class_1465284f0 *a2)
@@ -103,13 +103,13 @@ struct class_14659e650 *class_1465284f0__vf1(void)
     return *(ptr_u *)&g_146bfeb48;
 }
 
-void sub_143a941e0(void)
+struct class_1465284e0 *sub_143a941e0(void)
 {
     struct class_1465284e0 *v1;
 
-    v1 = (struct class_1465284e0 *)sub_144d9c160(16);
+    v1 = (struct class_1465284e0 *)sub_144d9c160(16, 8);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v1->vt = (void *)&g_1465284e0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -118,7 +118,7 @@ void sub_143a941e0(void)
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
         v1->f0x8_32 = 0;
     }
-    return;
+    return v1;
 }
 
 void sub_143a94250(uint64_t a1, struct class_1465284e0 *a2)

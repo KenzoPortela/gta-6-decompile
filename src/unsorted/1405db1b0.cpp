@@ -48,22 +48,22 @@ void class_1461dd360::vf19()
                     v12 = v10 + 1;
                     v13 = this->f0x28_64 + v11;
                     *(uint128_u *)(v13 - 16) = *(uint128_u *)v13;
+                    v11 = v11 + 16;
                     v14 = (uint32_t)this->f0x30_16 - 1;
                     if (v14 <= v12) {
                         v15 = v14;
                         break;
                     }
                     v10 = v12;
-                    v11 = v11 + 16;
                 }
             } else {
                 v15 = v9;
             }
             this->f0x30_16 = v15;
         }
+        v4 = (uint32_t)v4 - 1;
         if (v3 < 2) break;
         v3 = v5;
-        v4 = (uint32_t)v4 - 1;
     }
     return;
 }

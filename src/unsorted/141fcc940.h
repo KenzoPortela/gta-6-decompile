@@ -21,9 +21,11 @@ struct class_146340520 * deleting_dtor(uint32_t a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146340520) == 24, "");
 
+struct class_146340520;
+
 extern const uint8_t g_146340520[];
 
-void sub_141fcc940(void);
+struct class_146340520 *sub_141fcc940(void);
 
 #ifdef __cplusplus
 }

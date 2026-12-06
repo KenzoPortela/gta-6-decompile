@@ -21,10 +21,11 @@ _Static_assert(sizeof(struct class_1461d20b0_vtbl) == 40, "");
             uint16_t f0x10_16; \
             uint8_t f0x12_8; \
             uint8_t _pad_0x13[5]; \
-            union { uint64_t f0x18_64; struct class_146522400 *f0x18_p; }; \
+            union { uint64_t f0x18_64; struct class_146522460 *f0x18_p; }; \
             uint32_t f0x20_32; \
             uint32_t f0x24_32; \
-            uint32_t f0x28_32; \
+            uint16_t f0x28_16; \
+            uint16_t f0x2a_16; \
             uint8_t _pad_0x2c[1]; \
             uint64_t f0x2d_64; \
             uint8_t _pad_0x35[3]; \
@@ -41,29 +42,40 @@ _Static_assert(sizeof(struct class_1461d20b0_vtbl) == 40, "");
             uint32_t f0x68_32; \
             uint8_t _pad_0x6c[4]; \
             uint64_t f0x70_64; \
-            uint8_t _pad_0x78[16]; \
-            uint64_t f0x88_64; \
-            uint8_t _pad_0x90[8]; \
+            uint64_t f0x78_64; \
+            uint64_t f0x80_64; \
+            uint32_t f0x88_32; \
+            uint32_t f0x8c_32; \
+            uint32_t f0x90_32; \
+            uint8_t _pad_0x94[4]; \
             uint32_t f0x98_32; \
             uint8_t _pad_0x9c[4]; \
             uint64_t f0xa0_64; \
-            uint8_t _pad_0xa8[8]; \
+            uint64_t f0xa8_64; \
             uint32_t f0xb0_32; \
             uint8_t _pad_0xb4[4]; \
-            uint64_t f0xb8_64; \
-            uint8_t _pad_0xc0[8]; \
+            uint32_t f0xb8_32; \
+            uint32_t f0xbc_32; \
+            uint32_t f0xc0_32; \
+            uint8_t _pad_0xc4[4]; \
             uint32_t f0xc8_32; \
             uint8_t _pad_0xcc[4]; \
             uint64_t f0xd0_64; \
-            uint8_t _pad_0xd8[16]; \
-            uint64_t f0xe8_64; \
-            uint8_t _pad_0xf0[8]; \
+            uint64_t f0xd8_64; \
+            uint64_t f0xe0_64; \
+            uint32_t f0xe8_32; \
+            uint32_t f0xec_32; \
+            uint32_t f0xf0_32; \
+            uint8_t _pad_0xf4[4]; \
             uint32_t f0xf8_32; \
             uint8_t _pad_0xfc[4]; \
             uint64_t f0x100_64; \
-            uint8_t _pad_0x108[16]; \
-            uint64_t f0x118_64; \
-            uint8_t _pad_0x120[16]; \
+            uint64_t f0x108_64; \
+            uint64_t f0x110_64; \
+            uint32_t f0x118_32; \
+            uint32_t f0x11c_32; \
+            uint32_t f0x120_32; \
+            uint8_t _pad_0x124[12]; \
             uint32_t f0x130_32; \
             uint32_t f0x134_32; \
             uint8_t _pad_0x138[8]; \
@@ -98,14 +110,25 @@ _Static_assert(sizeof(struct class_1461d20b0_vtbl) == 40, "");
             uint8_t _pad1_0xc[4]; \
             uint64_t f0x10_64;  \
             uint8_t _pad1_0x18[8]; \
-            uint64_t f0x20_64;  \
-            uint64_t f0x28_64;  \
+            union { uint64_t f0x20_64; struct class_146522530 *f0x20_p; }; \
+            uint32_t f0x28_32; \
+            uint8_t _pad1_0x2c[4]; \
             uint64_t f0x30_64;  \
-            uint64_t f0x38_64; \
-            uint32_t f0x40_32; \
-            uint8_t _pad1_0x44[144]; \
+            uint64_t f0x38_64;  \
+            uint16_t f0x40_16; \
+            uint16_t f0x42_16; \
+            uint8_t _pad1_0x44[68]; \
+            uint64_t f0x88_64; \
+            uint8_t _pad1_0x90[32]; \
+            uint64_t f0xb0_64; \
+            uint64_t f0xb8_64; \
+            uint8_t _pad1_0xc0[20]; \
             uint8_t f0xd4_8; \
-            uint8_t _pad1_0xd5[175]; \
+            uint8_t _pad1_0xd5[19]; \
+            uint64_t f0xe8_64; \
+            uint8_t _pad1_0xf0[40]; \
+            uint64_t f0x118_64; \
+            uint8_t _pad1_0x120[100]; \
             uint32_t f0x184_32; \
             uint8_t _pad1_0x188[172]; \
             uint32_t f0x234_32; \
@@ -114,12 +137,12 @@ _Static_assert(sizeof(struct class_1461d20b0_vtbl) == 40, "");
         }; \
         struct __attribute__((packed)) { \
             uint64_t f0x8_64;  \
-            uint8_t _pad2_0x10[26]; \
-            uint16_t f0x2a_16; \
-            uint8_t _pad2_0x2c[8]; \
+            uint8_t _pad2_0x10[24]; \
+            uint64_t f0x28_64;  \
+            uint8_t _pad2_0x30[4]; \
             uint8_t f0x34_8; \
-            uint8_t _pad2_0x35[13]; \
-            uint16_t f0x42_16; \
+            uint8_t _pad2_0x35[11]; \
+            uint32_t f0x40_32; \
             uint8_t _pad2_0x44[144]; \
             uint32_t f0xd4_32; \
         }; \

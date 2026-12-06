@@ -160,13 +160,15 @@ int32_t sub_141a26a10(struct s_141a26a10_0 *a1, struct s_141a26a10_1 *a2, struct
                     v7 = (struct s_141a26a10_35 *)v6->f0x340_64;
                     if (v7 != NULL) {
                         v8 = (struct s_141a26a10_36 *)sub_144de6230(v7->f0x9c_32);
-                        if (v8 != NULL && ((uint32_t)28 >> (v8->f0x30_32 & 0x1f)) & 1) {
-                            if (sub_144fe4680(v8) == (uint64_t)a1) {
-                                return 40;
-                            }
-                            v9 = (struct s_141a26a10_37 *)sub_1450da490(v8->f0x9c_32);
-                            if (v9 != NULL && v9->f0x1d0_32 == 2) {
-                                return 40;
+                        if (v8 != NULL) {
+                            if (((uint32_t)28 >> (v8->f0x30_32 & 0x1f)) & 1) {
+                                if (sub_144fe4680(v8, 28)   == (uint64_t)a1) {
+                                    return 40;
+                                }
+                                v9 = (struct s_141a26a10_37 *)sub_1450da490(v8->f0x9c_32);
+                                if (v9 != NULL && v9->f0x1d0_32 == 2) {
+                                    return 40;
+                                }
                             }
                         }
                     }

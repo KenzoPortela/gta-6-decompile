@@ -10,11 +10,11 @@
 struct class_146509f00 *class_146509f00::ctor_2(uint64_t a2)
 {
     ((struct class_1465f6400 *)((struct class_1465f6400 *)this))->ctor();
-    this->vt = ((struct class_146509f00_vtbl *)((void *)&g_146509f00));
-    *(uint128_t *)(((char *)((void *)this)) + 32) = 0;
+    this->vt = (void *)&g_146509f00;
+    *(uint128_t *)((void *)this + 32) = 0;
     this->f0x30_64 = 0;
     this->f0x38_64 = a2;
-    *(v256_u *)(((char *)((void *)this)) + 64) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 64) = v256(0, 0, 0, 0);
     this->f0x5d_64 = 0;
     this->vf5();
     return this;

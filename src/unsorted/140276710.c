@@ -7,7 +7,7 @@ void sub_140276710(struct s_140276710_0 *a1)
     void *v1;
 
     v1 = (void *)a1->f0x50_64;
-    if (__builtin_expect(!!(v1 != NULL), 0)) {
+    if (v1 != NULL) {
         VCALL(v1, 18)(v1);
         if ((a1->f0x58_8 & 2) != 0) {
             VCALL(a1, 29)(a1);

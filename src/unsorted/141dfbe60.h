@@ -6,7 +6,7 @@ extern "C" {
 #include "unsorted/1426fbc40.h"
 #define s_141dfbe60_32 s_1400016d0_33
 #define s_141dfbe60_51 s_1401f16c0_32
-#define s_141dfbe60_45 s_1401f7500_46
+#define s_141dfbe60_45 s_1401f7500_45
 #define s_141dfbe60_34 s_1401d36d0_35
 #define s_141dfbe60_35 s_140002320_36
 #define s_141dfbe60_37 s_140127da0_36
@@ -30,7 +30,7 @@ struct class_146232070 { union { struct class_146232070_vtbl *vt; uint64_t f0x0_
 struct class_146232070 * ctor(struct s_1400016d0_33 *a2, uint8_t a3, uint32_t a4, uint64_t a5); struct class_146232070 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146232070) == 1040, "");
+_Static_assert(sizeof(struct class_146232070) == 1640, "");
 struct s_141dfbe60_36 {
     uint8_t _pad_0x0[327];
     uint8_t f0x147_8;

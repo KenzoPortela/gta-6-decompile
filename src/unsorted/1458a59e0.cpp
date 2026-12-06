@@ -21,7 +21,7 @@ struct class_146721db0 *class_146721db0::deleting_dtor(uint32_t a2)
 
     this->dtor();
     if (a2 != 0) {
-        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14abbd420));
+        v1 = *(ptr_u *)&g_14abbd420;
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);
@@ -36,11 +36,10 @@ void class_146721db0::dtor()
     uint32_t v2;
     struct s_1400cb560_0 *v3;
 
-    this->vt = ((struct class_146721db0_vtbl *)((void *)&g_146721db0));
+    this->vt = (void *)&g_146721db0;
     v1 = (struct class_1465a20c0 *)this->f0x448_64;
     if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             v1->vt->vf0_deleting_dtor(v1, 1);
         }
@@ -61,7 +60,7 @@ void sub_1458a5aa0(struct class_146721db0 *a1)
     v1 = (struct s_1458a5ae0_0 *)a1->f0x438_64;
     if (v1 != NULL) {
         sub_1458a5ae0(v1);
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 40);
         a1->f0x438_64 = 0;
     }
     return;
@@ -73,7 +72,7 @@ void sub_1458a5ae0(struct s_1458a5ae0_0 *a1)
         return;
     }
     sub_141bb5890(a1);
-    sub_1458a5b10(((struct s_1458a5b10_0 *)(a1))); return;
+    sub_1458a5b10(a1); return;
 }
 
 void sub_1458a5b10(struct s_1458a5b10_0 *a1)
@@ -86,25 +85,25 @@ void sub_1458a5b10(struct s_1458a5b10_0 *a1)
     v1 = (struct s_144e510e0_0 *)a1->f0x0_64;
     if (v1 != NULL) {
         sub_144e510e0(v1);
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 40);
         a1->f0x0_64 = 0;
     }
     v2 = (struct s_144e510e0_0 *)a1->f0x8_64;
     if (v2 != NULL) {
         sub_144e510e0(v2);
-        sub_144d9c130(((uint64_t)(v2)));
+        sub_144d9c130(v2, 40);
         a1->f0x8_64 = 0;
     }
     v3 = (struct s_144e510e0_0 *)a1->f0x10_64;
     if (v3 != NULL) {
         sub_144e510e0(v3);
-        sub_144d9c130(((uint64_t)(v3)));
+        sub_144d9c130(v3, 40);
         a1->f0x10_64 = 0;
     }
     v4 = (struct s_144e510e0_0 *)a1->f0x18_64;
     if (v4 != NULL) {
         sub_144e510e0(v4);
-        sub_144d9c130(((uint64_t)(v4)));
+        sub_144d9c130(v4, 40);
         a1->f0x18_64 = 0;
     }
     return;

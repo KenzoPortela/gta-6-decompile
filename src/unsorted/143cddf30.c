@@ -7,11 +7,11 @@
 
 void sub_143cddf30(uint64_t a1, uint128_t a2, uint8_t a3, void *a4, uint8_t a5)
 {
-    struct s_142c180c0_0 *v1;
+    struct s_1417ca600_16 *v1;
     uint8_t v2;
     uint128_t local_38;
 
-    v1 = (struct s_142c180c0_0 *)sub_1417ca600(a1);
+    v1 = (struct s_1417ca600_16 *)sub_1417ca600(a1);
     if (v1 != NULL) {
         v2 = a5;
         local_38 = *(uint128_t *)a4;

@@ -30,12 +30,15 @@ int32_t sub_145478bf0(struct s_145478bf0_0 *a1, void *a2, float a3, float a4, ui
         v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
         if (v4 != NULL) {
             v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-            if (((v5 >> 17) & 0x3ff) == v2 >> 22 && (v6 = v4->f0x30_32, (v5 & v6) == v6)) {
-                v7 = (void *)v4->f0x0_64;
-                if (v7 != NULL) {
-                    local_98 = *(uint128_t *)(v7 + (uint32_t)v3 * v4->f0x8_32 + 112);
-                    sub_144dc3790(&local_98, &local_b8);
-                    v1 = local_b8;
+            if (((v5 >> 17) & 0x3ff) == v2 >> 22) {
+                v6 = v4->f0x30_32;
+                if ((v5 & v6) == v6) {
+                    v7 = (void *)v4->f0x0_64;
+                    if (v7 != NULL) {
+                        local_98 = *(uint128_t *)(v7 + (uint32_t)v3 * v4->f0x8_32 + 112);
+                        sub_144dc3790(&local_98, &local_b8);
+                        v1 = local_b8;
+                    }
                 }
             }
         }

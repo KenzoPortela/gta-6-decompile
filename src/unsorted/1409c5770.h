@@ -5,16 +5,16 @@ extern "C" {
 #include "fd_prelude.h"
 #include "unsorted/1400773e0.h"
 #define s_1409c5c10_2 s_140003fc0_0
-#define s_1409c5c10_3 s_140003ab0_36
+#define s_1409c5c10_3 s_140001140_32
 #define s_1409c5c10_32 s_14003aff0_32
 #define s_1409c5c10_33 s_140049890_33
 #define s_1409c5c10_34 s_140049890_33
 #define s_1409c5c10_36 s_140049890_33
 #define s_1409c5c10_37 s_140049890_33
 #define s_1409c6920_1 s_140003fc0_0
-#define s_1409c6920_2 s_140003ab0_36
+#define s_1409c6920_2 s_140001140_32
 #define s_1409c6920_32 s_140049890_33
-#define s_1409c6920_34 s_140049890_33
+#define s_1409c6920_33 s_140049890_33
 
 #define FD_SLOTS_class_1463e3290 \
     fn_t vf0; \
@@ -87,7 +87,7 @@ _Static_assert(sizeof(struct class_1463e32e0_vtbl) == 56, "");
     };
 struct class_1463e3290 { union { struct class_1463e3290_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463e3290 
 #ifdef __cplusplus
-int8_t sub_14543ff60(uint32_t a2); struct class_1463e3290 * ctor(); struct class_1463e3290 * deleting_dtor(uint64_t a2); void vf4(); void vf6();
+int8_t sub_14543ff60(uint32_t a2); struct class_1463e3290 * ctor(); struct class_1463e3290 * deleting_dtor(uint64_t a2); struct class_1463e32e0 * vf4(); void vf6();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463e3290) == 192, "");
@@ -97,7 +97,7 @@ struct class_1463e32e0 { union { struct class_1463e32e0_vtbl *vt; uint64_t f0x0_
 int8_t vf4(uint8_t a2); struct class_1463e32e0 * ctor(struct class_1463e3290 *a2); struct class_1463e32e0 * deleting_dtor(uint32_t a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1463e32e0) == 1040, "");
+_Static_assert(sizeof(struct class_1463e32e0) == 1640, "");
 struct s_1409c5810_0 {
     uint8_t _pad_0x0[320];
     uint64_t f0x140_64;
@@ -119,7 +119,7 @@ _Static_assert(sizeof(struct s_1409c5c10_1) == 16, "");
 #define s_1409c58b0_32 class_1463e3290
 #define s_1409c5a10_1 class_1463e3290
 #define s_1409c5c10_35 class_1463e3290
-#define s_1409c6920_33 class_1463e3290
+#define s_1409c6920_16 class_1463e3290
 #define s_1409c57c0_0 class_1463e32e0
 #define s_1409c5820_0 class_1463e32e0
 #define s_1409c58b0_0 class_1463e32e0
@@ -132,9 +132,9 @@ struct s_1409c5810_0;
 struct s_1409c5a10_0;
 struct s_1409c5c10_1;
 struct s_140003fc0_0;
-struct s_140003ab0_36;
+struct s_140001140_32;
 struct s_140003fc0_0;
-struct s_140003ab0_36;
+struct s_140001140_32;
 
 extern uint64_t g_148fe1148;
 extern uint64_t g_14a922f70;

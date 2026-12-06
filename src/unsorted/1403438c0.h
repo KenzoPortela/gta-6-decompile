@@ -34,7 +34,7 @@ struct s_14004cb50_0;
 struct s_140095400_0;
 
 void sub_1403438e0(struct s_1403438e0_0 *a1);
-void sub_140343910(struct s_140343910_0 *a1);
+void *sub_140343910(struct s_140343910_0 *a1);
 void sub_1403439c0(struct s_1403439c0_0 *a1);
 void sub_140343a50(struct s_140343a50_0 *a1);
 void sub_140343a80(struct s_140343a90_0 *a1);

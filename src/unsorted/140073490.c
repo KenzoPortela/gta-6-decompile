@@ -19,7 +19,7 @@ void sub_140073490(struct s_140073490_0 *a1, struct s_140073490_1 *a2)
         v6 = 0;
     } else {
         v7 = a2->f0xd6_8;
-        if (__builtin_expect(!!(v7 == 2), 0)) {
+        if (v7 == 2) {
             v6 = v4 | 4;
         } else if (v7 == 1) {
             v6 = v4 | 0x10;

@@ -30,14 +30,14 @@ void class_1463def08::sub_143285160(struct s_143285160_1 *a2, struct s_1401218b0
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    v1 = ((struct s_140004430_0 *)(*(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776)));
+    v1 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776);
     if (a3 != NULL) {
         v2 = (struct s_143285160_36 *)a3->f0x8_64;
         if ((uint16_t)(v2->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             *(uint16_u *)&local_28[4] = a3->f0x16_16;
             *(uint32_u *)local_28 = a3->f0x12_32;
             v1->f0x121a4_8 = 1;
-            sub_144dbce00(v1, 1, v2, ((struct s_140037f30_1 *)(local_28)), 261);
+            sub_144dbce00(v1, 1, v2, local_28, 261);
         }
     }
     v3 = this->f0x334_16;
@@ -48,7 +48,7 @@ void class_1463def08::sub_143285160(struct s_143285160_1 *a2, struct s_1401218b0
             v1->f0x20_64 = v1->f0x20_64 | ((uint64_t)16 << ((uint8_t)v3 & 3));
         }
     }
-    v5 = ((uint64_t)(this->sub_14525c170()));
+    v5 = this->sub_14525c170();
     v6 = this->f0x318_16;
     if (v6 != 0) {
         v7 = (uint32_t)v6 >> 2;
@@ -57,14 +57,14 @@ void class_1463def08::sub_143285160(struct s_143285160_1 *a2, struct s_1401218b0
             *(uint64_u *)v8 = v5;
             v1->f0x20_64 = v1->f0x20_64 | ((uint64_t)1 << ((uint8_t)v6 & 3));
             sub_144d9dcb0(v1, v6, 0);
-            *(uint16_u *)(((char *)((void *)v1)) + (v7 << 1) + 0x6200) = 0;
+            *(uint16_u *)((void *)v1 + (v7 << 1) + 0x6200) = 0;
         }
     }
-    v9 = sub_144fd1a30(this->f0x8_32, ((struct class_1461e0498 *)(this->f0x248_64)));
+    v9 = sub_144fd1a30(this->f0x8_32, this->f0x248_64);
     v10 = (struct s_143285160_37 *)this->f0x240_64;
     v11 = v10->f0xc70_64 + (((*(uint32_u *)(v10->f0xc68_64 + ((uint64_t)this->f0x308_8 << 2)) >> 15) & 0x1ff) + (uint64_t)(uint8_t)v9 + 4) * 24;
     v1->f0x12298_64 = v11;
-    v12 = ((struct s_140032520_39 *)(*(ptr_u *)(v10->f0xc60_64 + ((uint64_t)*(uint8_t *)(v11 + 5) << 3))));
+    v12 = *(ptr_u *)(v10->f0xc60_64 + ((uint64_t)*(uint8_t *)(v11 + 5) << 3));
     v13 = (struct s_143285160_38 *)v1->f0x10_64;
     if (v13 != v12) {
         if (v12 == NULL || v13 == NULL) {

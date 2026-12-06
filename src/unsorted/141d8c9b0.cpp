@@ -13,7 +13,7 @@ struct class_14634d190 *class_14634d190::ctor()
     uint8_t local_78[67];
     uint8_t local_35[37];
 
-    sub_144fc2180(0, ((void *)("Horse Collision Response")));
+    sub_144fc2180(0, "Horse Collision Response");
     v1 = *(v256_u *)&g_14634d268;
     *(uint16_u *)&local_78[64] = 0x89fb;
     *(v256_u *)&local_78[32] = v1;
@@ -26,7 +26,7 @@ struct class_14634d190 *class_14634d190::ctor()
         v2 = v2 + 1;
         v3 = v3 - 1;
     } while (v2 != 34);
-    this->vt = ((struct class_14634d190_vtbl *)((void *)&g_146727710));
+    this->vt = (void *)&g_146727710;
     this->f0x8_32 = 0x5aadec0;
     sub_141279100(this, local_35, 1);
     if (*(uint8_t *)&local_78[66] == 1) {
@@ -36,6 +36,6 @@ struct class_14634d190 *class_14634d190::ctor()
             v5 = v5 + 1;
         } while (v5 != 0);
     }
-    this->vt = ((struct class_14634d190_vtbl *)((void *)&g_14634d190));
+    this->vt = (void *)&g_14634d190;
     return this;
 }

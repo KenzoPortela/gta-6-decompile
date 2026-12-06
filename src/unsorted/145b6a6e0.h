@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_145b6a810_0 s_1452bb1f0_0
-#define s_145b6a8b0_32 s_140003ab0_36
+#define s_145b6a8b0_32 s_140001140_32
 #define s_145b6a9a0_32 s_14036b6e0_35
 #define s_145b6acb0_32 s_140b5adc0_32
 #define s_144079490_0 s_1400f2190_33
@@ -45,10 +45,10 @@ extern uint16_t g_147bc680e;
 extern uint16_t g_147bc6810;
 
 void sub_145b6a6e0(void *a1, uint32_t a2);
-void sub_145b6a790(void);
+int32_t sub_145b6a790(void);
 int32_t sub_145b6a7b0(void *a1);
 void sub_145b6a7e0(struct s_145b6a7e0_0 *a1);
-void sub_145b6a810(struct s_145b6a810_0 *a1);
+int32_t sub_145b6a810(struct s_145b6a810_0 *a1);
 void sub_145b6a8b0(struct s_145b6a8b0_0 *a1, uint32_t a2);
 void *sub_145b6a980(void *a1, void *a2);
 void *sub_145b6a990(void *a1, void *a2);

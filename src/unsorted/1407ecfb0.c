@@ -14,7 +14,7 @@
 #include "unsorted/144f8c2c0.h"
 #include "unsorted/1450bb4a0.h"
 
-int8_t sub_1407ecfb0(struct s_1407ecfb0_0 *a1, uint64_t a2, void *a3)
+void sub_1407ecfb0(struct s_1407ecfb0_0 *a1, uint64_t a2, void *a3)
 {
     uint64_t v1, v2, v9, v15, v18, v20, v21, v22, v26, v30;
     struct s_1450bb7f0_0 *v3;
@@ -136,7 +136,7 @@ int8_t sub_1407ecfb0(struct s_1407ecfb0_0 *a1, uint64_t a2, void *a3)
                                     a1->f0x7_8 = v35;
                                     a1->f0x8_64 = v30;
                                     a1->f0x10_32 = v31;
-                                    return v32;
+                                    return;
                                 }
                             }
                         }
@@ -150,5 +150,5 @@ L_b16:
     a1->f0x10_32 = 0;
     a1->f0x0_32 = 0;
     a1->f0x4_8 = 0;
-    return 0;
+    return;
 }

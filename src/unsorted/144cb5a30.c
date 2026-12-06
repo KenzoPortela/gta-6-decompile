@@ -10,9 +10,9 @@
 #include "unsorted/1451cf650.h"
 #include "unsorted/14521ffa0.h"
 
-void sub_144cb5a30(void *a1, struct s_144cb5a30_1 *a2)
+int32_t sub_144cb5a30(void *a1, struct s_144cb5a30_1 *a2)
 {
-    sub_144cb5ad0(a2->f0x40_64, *(uint8_t *)a1); return;
+    return sub_144cb5ad0(a2->f0x40_64, *(uint8_t *)a1);
 }
 
 void sub_144cb5a40(struct s_144cb5a40_0 *a1, struct s_144cb5a40_1 *a2, uint32_t a3)
@@ -43,8 +43,11 @@ void sub_144cb5a80(struct s_144cb5a80_0 *a1, struct s_144cb5a80_1 *a2, uint32_t 
     return;
 }
 
-void sub_144cb5ad0(struct s_144cb5ad0_0 *a1, uint8_t a2)
+int32_t sub_144cb5ad0(struct s_144cb5ad0_0 *a1, uint8_t a2)
 {
-    a1->f0x80_16 = (a1->f0x80_32 & 0xfffffffb) + ((uint64_t)a2 << 2);
-    return;
+    uint32_t v1;
+
+    v1 = (a1->f0x80_32 & 0xfffffffb) + ((uint64_t)a2 << 2);
+    a1->f0x80_16 = v1;
+    return v1;
 }

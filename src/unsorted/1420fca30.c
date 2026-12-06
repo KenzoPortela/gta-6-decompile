@@ -5,10 +5,10 @@
 #include "unsorted/141201b50.h"
 #include "unsorted/144d9dab0.h"
 
-void class_14662f9d0__vf5(uint64_t a1, uint8_t a2)
+uint64_t class_14662f9d0__vf5(uint64_t a1, uint8_t a2)
 {
     if (a2 == 0) {
-        sub_144d9dab0(&g_149e2d038); return;
+        return sub_144d9dab0(&g_149e2d038);
     }
-    sub_140004b40(&g_149e2d038); return;
+    return sub_140004b40(&g_149e2d038);
 }

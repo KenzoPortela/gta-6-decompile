@@ -25,8 +25,7 @@ void sub_142ba89d0(struct s_142ba89d0_0 *a1)
             *(uint64_u *)&local_48[8] = 0;
             VCALL(v1, 2)(v1, local_48);
             *(uint128_u *)((void *)v1 + 16) = 0;
-            v5 = v1->f0x8_32;
-            v1->f0x8_32 = v5 - 1;
+            v5 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
             if (v5 == 1) {
                 VCALL(v1, 0)(v1, 1);
             }

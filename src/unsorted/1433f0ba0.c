@@ -4,6 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140003730.h"
 #include "unsorted/14000ae60.h"
+#include "unsorted/1403693c0.h"
 #include "unsorted/140369600.h"
 #include "unsorted/1433ec150.h"
 #include "unsorted/1450caf90.h"
@@ -14,6 +15,7 @@ int32_t sub_1433f0ba0(struct s_1433f0ba0_0 *a1, struct s_1450caf90_0 *a2)
     uint32_t v1, v3, v4, v6;
     struct s_1433f0ba0_32 *v2;
     uint64_t v5;
+    struct s_14526df80_0 *v7;
 
     v1 = a1->f0xc0_32;
     if (v1 == 0x1ffff) {
@@ -30,7 +32,8 @@ int32_t sub_1433f0ba0(struct s_1433f0ba0_0 *a1, struct s_1450caf90_0 *a2)
     } else {
         v6 = a1->f0xfc_32;
         if (((uint8_t)v6 & 2) != 0) {
-            v5 = sub_14526df80(a1->f0x18_64, (uint8_t)v6);
+            v7 = (struct s_14526df80_0 *)a1->f0x18_64;
+            v5 = sub_14526df80(v7, (uint8_t)v6);
             if ((uint8_t)v5 != 0) {
                 return sub_1433ec920(a1, a2, 1);
             }

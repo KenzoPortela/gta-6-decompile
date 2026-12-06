@@ -4,7 +4,7 @@
 #include "unsorted/14013d990.h"
 #include "unsorted/1411ca9e0.h"
 
-void sub_14290b300(void)
+int32_t sub_14290b300(void)
 {
     void *v1, *v3, *v5;
     uint64_t v2, v4, v6;
@@ -44,5 +44,5 @@ void sub_14290b300(void)
         *(uint32_u *)(v5 + (v6 << 3) + 4) = 0;
     }
     *(uint32_u *)(v5 + (v6 << 3) + 4) = 0xd98e505f;
-    return;
+    return v6;
 }

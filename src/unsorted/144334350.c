@@ -135,8 +135,9 @@ int8_t sub_144334570(struct s_144334570_0 *a1, struct s_144334570_1 *a2)
             return 0;
         }
     }
+    v3 = 1;
     if ((a2->f0xd5_8 & 8) == 0) {
         return 0;
     }
-    return 1;
+    return v3;
 }

@@ -17,7 +17,6 @@ extern const uint8_t g_14674d504[];
 extern uint64_t g_149e25fb8;
 
 int8_t sub_14583b4f0(struct s_14583b4f0_0 *a1);
-uint64_t sub_14583b500(struct class_1461dcb50 *self, uint64_t a2);
 void sub_14583b600(uint32_t a1);
 void sub_14583b640(uint32_t a1);
 

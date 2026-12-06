@@ -5,12 +5,12 @@
 #include "unsorted/144e8b4f0.h"
 #include "unsorted/144fc59d0.h"
 
-void sub_1406e2eb0(void *a1)
+int32_t sub_1406e2eb0(void *a1)
 {
     struct s_1406e2ed0_0 *v1;
 
     v1 = (struct s_1406e2ed0_0 *)sub_144e8f430(a1 + 16, *(uint32_u *)&g_14999e6cc);
-    sub_1406e2ed0(v1); return;
+    return sub_1406e2ed0(v1);
 }
 
 int32_t sub_1406e2ed0(struct s_1406e2ed0_0 *a1)

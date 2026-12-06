@@ -84,7 +84,7 @@ void sub_1422b1860(struct s_1422b1860_0 *a1, uint32_t a2);
 void sub_1422b1970(uint32_t a1, void *a2, struct s_1422b1860_0 *a3, uint32_t a4);
 int32_t sub_1422b1990(struct s_1422b1990_0 *a1, uint32_t a2);
 int32_t sub_1422b19f0(struct s_1422b19f0_0 *a1);
-uint64_t sub_1422b1a60(struct s_1422b1a60_0 *a1);
+void sub_1422b1a60(struct s_1422b1a60_0 *a1);
 uint64_t sub_1422b1bb0(struct s_1422b1bb0_0 *a1, uint8_t a2);
 int32_t sub_1422b1c80(struct s_1422b1c80_0 *a1, uint32_t a2);
 int32_t sub_1422b1ce0(struct s_1422b1ce0_0 *a1);

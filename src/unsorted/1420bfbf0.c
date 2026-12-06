@@ -182,8 +182,9 @@ int32_t sub_1420bfbf0(struct s_1420bfbf0_0 *a1, struct s_1420bfbf0_1 *a2, struct
     v32 = (void *)sub_144f3a1d0(v2->f0x9c_32);
     if (v32 != NULL) {
         v33 = (struct s_1420bfbf0_44 *)sub_144f3a0a0(v32);
+        v12 = (__clobbered_rcx & 0xffffffffffffff00) | 1;
         if (v33 != NULL && *(uint32_u *)(v33->f0x28_64 + 4) != 1) {
-            return (__clobbered_rcx & 0xffffffffffffff00) | 1;
+            return v12;
         }
     }
     return 0;

@@ -115,7 +115,7 @@ void sub_145866c10(void *a1, uint32_t a2)
         if (v1->f0x34_32 == 0) continue;
         v2 = *(uint128_t *)((void *)v1 + 32);
         local_38 = v2;
-        if ((uint8_t)VCALL(a1, 27)(a1, &local_38, &local_48)   == 0) continue;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 27))(a1, &local_38, &local_48)   == 0) continue;
         v3 = v_fsub32x4(v2, local_48);
         v4 = v_fmul32x4(v2, v2);
         v5 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
@@ -163,7 +163,7 @@ void sub_145866cd0(void *a1, uint8_t a2)
             if ((v1->f0x2ea_8 & 2) == 0) {
                 v5 = *(uint128_t *)&local_a8[48];
                 local_d8 = v5;
-                if ((uint8_t)VCALL(a1, 27)(a1, &local_d8, local_a8)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 27))(a1, &local_d8, local_a8)   != 0) {
                     v6 = VCALL(v4, 66)(v4);
                     v7 = v_fsub32x4(v5, *(uint128_u *)local_a8);
                     v8 = (uint128_t)as_u32(as_f32((uint32_t)v6) * as_f32((uint32_t)v6));

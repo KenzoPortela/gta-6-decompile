@@ -3,9 +3,9 @@
 #include "unsorted/14225bce0.h"
 #include "unsorted/140037f30.h"
 
-void sub_14225bce0(uint64_t a1, struct s_14225bce0_1 *a2)
+struct s_14225bce0_1 *sub_14225bce0(uint64_t a1, struct s_14225bce0_1 *a2)
 {
     a2->f0x0_32 = 10;
     a2->f0x4_16 = 0xff01;
-    return;
+    return a2;
 }

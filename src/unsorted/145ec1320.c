@@ -6,9 +6,9 @@
 int32_t sub_145ec1320(uint32_t a1, void *a2, void *a3)
 {
     uint64_t v1;
-    uint128_t v2, v6, v8;
-    uint32_t v3, v4, v7, v9, v10, v11, v12;
-    void *v5;
+    uint32_t v2, v4, v5, v8, v11, v12, v13, v14;
+    uint128_t v3, v7, v9;
+    void *v6, *v10;
     uint128_t local_28;
 
     if (a1 == 0) {
@@ -16,30 +16,32 @@ int32_t sub_145ec1320(uint32_t a1, void *a2, void *a3)
     }
     local_28 = *(uint128_u *)a3;
     v1 = sub_144dd1900(&local_28, 16, 0);
-    v2 = (uint8_t)v1 & 0x7f;
-    v3 = (uint32_t)v1 >> 7;
+    v2 = a1 - 1;
+    v3 = (uint8_t)v1 & 0x7f;
+    v4 = (uint32_t)v1 >> 7;
     for (;;) {
-        v4 = v3 & (a1 - 1);
-        v5 = a2 + (uint64_t)v4 * 400;
-        v6 = *(uint128_t *)v5;
-        v7 = movemask8x16(v_eq8x16(v6, v_shuffle8x16(v2, v2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v7 != 0) {
-            v8 = *(uint128_u *)a3;
-            v9 = (uint16_t)v7;
+        v5 = v4 & v2;
+        v6 = a2 + (uint64_t)v5 * 400;
+        v7 = *(uint128_t *)v6;
+        v8 = movemask8x16(v_eq8x16(v7, v_shuffle8x16(v3, v3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
+        if (v8 != 0) {
+            v9 = *(uint128_u *)a3;
+            v10 = v6 + 16;
+            v11 = (uint16_t)v8;
             do {
-                v10 = ctz32(v9);
-                if (v8 == *(uint128_u *)(v5 + 16 + (uint64_t)v10 * 24)) {
-                    return v10 | (v4 << 4);
+                v12 = ctz32(v11);
+                if (v9 == *(uint128_u *)(v10 + (uint64_t)v12 * 24)) {
+                    return v12 | (v5 << 4);
                 }
-                v11 = (v9 - 1) & v9;
-                v9 = v11;
-            } while (v9 != 0);
+                v13 = (v11 - 1) & v11;
+                v11 = v13;
+            } while (v11 != 0);
         }
-        if (movemask8x16(v_select8x16(v6, v_neg8x16(v6), v6) & v_ne8x16(v6, 0)) != 0) {
-            v12 = 0xffffffff;
+        if (movemask8x16(v_select8x16(v7, v_neg8x16(v7), v7) & v_ne8x16(v7, 0)) != 0) {
+            v14 = 0xffffffff;
             break;
         }
-        v3 = v4 + 1;
+        v4 = v5 + 1;
     }
-    return v12;
+    return v14;
 }

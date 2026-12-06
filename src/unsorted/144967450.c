@@ -7,18 +7,19 @@
 #include "unsorted/145a8b920.h"
 #include "unsorted/145bab840.h"
 
-void sub_144967450(struct s_145a8b920_0 *a1, uint64_t a2, uint64_t a3, void *a4, uint64_t a5)
+uint64_t sub_144967450(struct s_145a8b920_0 *a1, uint64_t a2, uint64_t a3, void *a4, uint64_t a5)
 {
+    uint64_t v1;
     uint128_t local_28;
     uint128_t local_18;
 
     local_18 = *(uint128_t *)a5;
     local_28 = *(uint128_t *)a4;
-    sub_145bab840(a1, a2, a3, &local_28, &local_18);
-    return;
+    sub_145bab840(a1, a2, a3, &local_28, &local_18,   &v1);
+    return v1;
 }
 
-void sub_144967490(void *a1)
+uint64_t sub_144967490(void *a1)
 {
     struct s_144967490_32 *v1;
     uint64_t v2, v4, v5;
@@ -42,6 +43,5 @@ void sub_144967490(void *a1)
     }
     local_18 = *(uint128_u *)((void *)v1 + 40);
     local_28 = *(uint128_u *)((void *)v1 + 24);
-    sub_144967450(v3->f0x10_64, v1->f0x8_64, v1->f0x10_64, &local_28, &local_18);
-    return;
+    return sub_144967450(v3->f0x10_64, v1->f0x8_64, v1->f0x10_64, &local_28, &local_18);
 }

@@ -88,8 +88,9 @@ void sub_1452bd040(struct s_1452bd040_0 *a1)
     if (v2 != 0) {
         v4 = v3;
         v5 = 0;
-        for (; *(uint32_u *)v4 == 0; v4 = (uint64_t)v4 + 96) {
+        while (*(uint32_u *)v4 == 0) {
             v5 = v5 + 1;
+            v4 = v4 + 96;
             if (v2 == v5) {
                 return;
             }

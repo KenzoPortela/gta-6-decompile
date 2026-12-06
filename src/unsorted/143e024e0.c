@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140095400.h"
 #include "unsorted/1401175d0.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/1407c5f70.h"
 #include "unsorted/1407cd470.h"
 #include "unsorted/14088a550.h"
@@ -21,7 +21,7 @@ uint64_t sub_143e024e0(uint64_t a1)
     uint64_t v1, v8, v11;
     void *v2, *v3;
     uint16_t v4;
-    struct s_1453c7f30_0 *v5;
+    struct s_140aeb590_16 *v5;
     bool v6;
     uint32_t v7, v9, v12;
     struct s_143e024e0_32 *v10;
@@ -42,7 +42,7 @@ uint64_t sub_143e024e0(uint64_t a1)
         return 0;
     }
     v4 = *(uint16_u *)(v1 + 116);
-    v5 = (struct s_1453c7f30_0 *)sub_140aeb590(v4, v4, *(uint64_u *)&g_149e24c90);
+    v5 = (struct s_140aeb590_16 *)sub_140aeb590(v4, v4, *(uint64_u *)&g_149e24c90);
     v6 = v5 == NULL;
     if (v6) {
         local_50 = 0xffffffff;
@@ -77,7 +77,7 @@ uint64_t sub_143e024e0(uint64_t a1)
     return 0;
 }
 
-void sub_143e02630(struct s_143e02630_0 *a1)
+uint64_t sub_143e02630(struct s_143e02630_0 *a1)
 {
     uint64_t v1, v3, v4, v5;
     struct s_143e02630_32 *v2;
@@ -96,5 +96,5 @@ void sub_143e02630(struct s_143e02630_0 *a1)
     }
     v5 = sub_143e024e0(v2->f0x10_64);
     *(uint64_u *)a1->f0x8_64 = v5;
-    return;
+    return v5;
 }

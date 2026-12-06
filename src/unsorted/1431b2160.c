@@ -10,7 +10,7 @@
 #include "unsorted/140060340.h"
 #include "unsorted/1400682f0.h"
 #include "unsorted/14006afe0.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/140215840.h"
 #include "unsorted/14053c770.h"
 #include "unsorted/14087e0c0.h"
@@ -83,7 +83,7 @@ uint64_t sub_1431b21d0(uint32_t a1, void *a2, uint32_t a3, uint32_t a4)
             return   rax;
         }
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_1431b2200)(v2, a4);
+    return sub_1431b2200(v2, a4);
 }
 
 void sub_1431b2200(struct s_1431b2200_0 *a1, uint32_t a2)

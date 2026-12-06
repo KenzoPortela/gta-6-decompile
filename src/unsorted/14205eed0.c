@@ -34,7 +34,7 @@ void sub_14205eed0(uint32_t a1, struct s_14205eed0_1 *a2, uint8_t a3)
         for (;;) {
             v6 = (struct s_14205eed0_33 *)sub_140562f00(v1, *(uint32_u *)(*(uint64_u *)(v3 + v5) + 8));
             if (v6 == NULL) goto continue_b7;
-            if ((uint8_t)VCALL(v6, 8)(v6, 0x4e711233)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 8))(v6, 0x4e711233)   != 0) {
                 local_3c = 0;
                 local_40 = 0x3f800000;
                 VCALL(v6, 5)(v6, 0, &local_3c, &local_40);
@@ -53,7 +53,7 @@ void sub_14205eed0(uint32_t a1, struct s_14205eed0_1 *a2, uint8_t a3)
     for (;;) {
         v10 = (struct s_14205eed0_35 *)sub_140562f00(v1, *(uint32_u *)(*(uint64_u *)(v3 + v9) + 8));
         if (v10 != NULL) {
-            if ((uint8_t)VCALL(v10, 8)(v10, 0x4e711233)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 8))(v10, 0x4e711233)   != 0) {
                 local_3c = 0;
                 local_40 = 0x3f800000;
                 VCALL(v10, 5)(v10, 0, &local_3c, &local_40);

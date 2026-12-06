@@ -12,5 +12,5 @@ void class_146712b10::vf54(uint128_t a2, uint8_t a3)
     if (v1 == 0) {
         return;
     }
-    sub_140384de0(((struct class_14633ab50 *)(*(uint64_u *)v1)), a2, a3); return;
+    sub_140384de0(*(uint64_u *)v1, a2, a3); return;
 }

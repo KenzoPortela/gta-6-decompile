@@ -9,6 +9,6 @@ int8_t class_14660c110::vf4(struct s_14004dc20_0 *a2)
 {
     uint64_t v1;
 
-    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
+    v1 = sub_144e6ea00(a2, this->f0x10_32);
     return (this->f0x14_32 == 4) & (v1 != 0);
 }

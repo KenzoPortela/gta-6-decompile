@@ -20,7 +20,7 @@ void class_14647cb10::vf12(uint64_t a2, struct s_1400095e0_32 *a3)
         v3 = (uint64_t)v1 * 56;
         do {
             sub_1419ec440(v2, a3);
-            v2 = ((struct s_1419ec440_0 *)(((char *)((void *)v2)) + 56));
+            v2 = (void *)v2 + 56;
             v3 = v3 - 56;
         } while (v3 != 0);
     }
@@ -31,9 +31,9 @@ void sub_1419ec440(struct s_1419ec440_0 *a1, struct s_1419ec440_1 *a2)
 {
     void *v1;
 
-    v1 = ((char *)((void *)a1)) + 16;
+    v1 = (void *)a1 + 16;
     if (a1->f0x18_64 == 0) {
-        sub_14364d7e0(((struct s_14364d7e0_0 *)(v1)), a1->f0x8_32, a2->f0x4_32, ((void *)(a2->f0x8_64))); return;
+        sub_14364d7e0(v1, a1->f0x8_32, a2->f0x4_32, a2->f0x8_64); return;
     }
-    sub_1454f1130(((struct s_14364d7e0_0 *)(v1)), a2); return;
+    sub_1454f1130(v1, a2); return;
 }

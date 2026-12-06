@@ -25,7 +25,7 @@ void sub_14521f420(struct s_14521f420_0 *a1)
     if (v2 != (uint64_t)sub_144f48560) {
         v3 = ((fn_t)v2)(v1, sub_144f48560);
     } else {
-        v3 = sub_144f48560(v1);
+        v3 = sub_144f48560(v1, 96);
     }
     sub_14521f580(a1, v3, &local_38, &local_48);
     v4 = (void *)a1 + 3072;

@@ -19,7 +19,7 @@ uint64_t sub_141616af0(uint32_t a1, uint32_t a2)
         *(uint8_t *)v3 = v4;
         v5 = (v1 & 0xffffffffffffff00) | v4;
     } else {
-        v6 = (uint16_t)((fn_t)*(uint64_u *)*(uint64_u *)&g_146842f88)(*(uint64_u *)&g_147528a10);
+        v6 = ((uint16_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)*(uint64_u *)&g_146842f88))(*(uint64_u *)&g_147528a10);
         v5 = sub_141616b50(a1, v6);
         v7 = (void *)(v2 + 20);
         *(uint8_t *)v7 = *(uint8_t *)v7 & 0xfd;

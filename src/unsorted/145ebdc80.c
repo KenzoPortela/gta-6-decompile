@@ -22,7 +22,8 @@ float sub_145ebdc80(uint128_t a1)
     } else {
         if (!(v1 > -5.2601776f) || !(-0.7447275f > v1)) {
             if (!(v1 >= -0.7447275f) || !(4.6738124f > v1)) {
-                return powf(10.0f, 4.0f);
+                v2 = 0x40800000;
+                return powf(10.0f, v2);
             }
             v3 = f32_fma(v1, 0.5536547f, 0.41232184f);
             v4 = (uint64_t)local_88 + ((int64_t)(int32_t)f32_to_i32_trunc(v3) << 2);

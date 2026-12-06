@@ -4,7 +4,7 @@
 #include "unsorted/140007b80.h"
 #include "unsorted/14005a470.h"
 
-uint64_t sub_140294db0(struct s_140294db0_0 *a1, void *a2, uint64_t a3)
+void sub_140294db0(struct s_140294db0_0 *a1, void *a2, uint64_t a3)
 {
     uint32_t v1, v4;
     struct s_140294db0_32 *v2;
@@ -25,7 +25,7 @@ uint64_t sub_140294db0(struct s_140294db0_0 *a1, void *a2, uint64_t a3)
     VCALL(a2, 53)(a2, a1->f0x50_64, 1);
     VCALL(a2, 39)(a2, *(uint16_u *)&g_147c82136, a1->f0x30_64);
     VCALL(a2, 39)(a2, *(uint16_u *)&g_147c82138, a1->f0x50_64);
-    if (__builtin_expect(!!(a3 == 0), 0)) {
+    if (a3 == 0) {
         VCALL(a2, 62)(a2, a1->f0x88_64, 5);
         VCALL(a2, 62)(a2, a1->f0x78_64, 5);
         VCALL(a2, 18)(a2, *(uint16_u *)&g_147c82146, a1->f0x78_64);
@@ -42,7 +42,7 @@ uint64_t sub_140294db0(struct s_140294db0_0 *a1, void *a2, uint64_t a3)
     v5 = (void *)v2->f0xc70_64;
     v6 = *(uint8_t *)(v5 + (uint64_t)(((*(uint32_u *)(v2->f0xc68_64 + ((uint64_t)*(uint8_t *)&g_147c82130 << 2)) >> 15) & 0x1ff) + v1) * 24 + 5);
     VCALL(a2, 12)(a2, *(uint64_u *)(v3 + ((uint64_t)v6 << 3)), v3, v5);
-    return VCALL(a2, 44)(a2, v4, v4, 1);
+    VCALL(a2, 44)(a2, v4, v4, 1); return;
 }
 
 void sub_140294f80(struct s_140294f80_0 *a1, void *a2, struct s_140294f80_2 *a3, struct s_140294f80_3 *a4, uint64_t a5)

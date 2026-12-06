@@ -15,7 +15,7 @@ float class_1461d94a0::vf25()
     if (v1 == NULL) {
         v2 = 0x3f800000;
     } else {
-        ((struct s_144fb3e40_16 * (*)(FD_ANYARGS))sub_144fb3e40)(v1->f0x9c_32,   &v3);
+        sub_144fb3e40(v1->f0x9c_32,   &v3);
         v2 = as_u32(1.0f - as_f32((uint32_t)v3));
     }
     return as_f32(v2);

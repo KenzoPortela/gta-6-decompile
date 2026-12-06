@@ -29,40 +29,40 @@ void sub_145034960(struct s_145034960_0 *a1)
 void sub_1450349c0(struct s_1450349c0_0 *a1, uint64_t a2, struct s_1450349c0_2 *a3, uint8_t a4, uint8_t a5)
 {
     uint8_t v1;
-    void *v2;
-    uint64_t v3, v6;
-    struct s_1450349c0_32 *v4;
-    uint32_t v5;
+    uint32_t v2, v6;
+    void *v3;
+    uint64_t v4, v7;
+    struct s_1450349c0_32 *v5;
 
     v1 = a5;
     if (a3 != NULL) {
-        a3->f0x3c_32 = a3->f0x3c_32 + 1;
+        v2 = atomic_add32((uint64_t)&a3->f0x3c_32, 1);
     }
-    v2 = (void *)a1->f0x70_64;
-    v3 = (uint64_t)(uint16_t)a2 << 3;
-    v4 = *(ptr_u *)(v2 + v3);
-    if (v4 == NULL) {
-        v5 = 0;
+    v3 = (void *)a1->f0x70_64;
+    v4 = (uint64_t)(uint16_t)a2 << 3;
+    v5 = *(ptr_u *)(v3 + v4);
+    if (v5 == NULL) {
+        v6 = 0;
     } else {
         if (a4 == 0) {
-            v6 = 0;
+            v7 = 0;
         } else {
-            v6 = (a2 & 0xffffffffffffff00) | (uint8_t)((a1->f0x9c_8 & 0x10) == 0);
+            v7 = (a2 & 0xffffffffffffff00) | (uint8_t)((a1->f0x9c_8 & 0x10) == 0);
         }
-        v5 = v4->f0x18_32;
-        sub_14017dc60(v4, v6);
-        v2 = (void *)a1->f0x70_64;
+        v6 = v5->f0x18_32;
+        sub_14017dc60(v5, v7);
+        v3 = (void *)a1->f0x70_64;
     }
-    *(ptr_u *)(v2 + v3) = a3;
+    *(ptr_u *)(v3 + v4) = a3;
     if (v1 != 0) {
-        sub_14017dc90(a1, (uint16_t)a2, v5); return;
+        sub_14017dc90(a1, (uint16_t)a2, v6); return;
     }
     return;
 }
 
-int8_t sub_145034a50(struct s_145034a50_0 *a1)
+void sub_145034a50(struct s_145034a50_0 *a1)
 {
-    uint8_t v1, v2, v5;
+    uint8_t v1, v2;
     struct s_145034a50_32 *v3;
     uint64_t v4;
 
@@ -70,7 +70,7 @@ int8_t sub_145034a50(struct s_145034a50_0 *a1)
     v2 = v1;
     if ((v1 & 2) == 0) {
         a1->f0x90_64 = 0;
-        return v2;
+        return;
     }
     if ((v1 & 0x40) == 0) {
         v3 = (struct s_145034a50_32 *)a1->f0x90_64;
@@ -80,13 +80,11 @@ int8_t sub_145034a50(struct s_145034a50_0 *a1)
             if (v4 != 0) {
                 sub_144d9c130(v4);
             }
-            sub_144d9c130(v3);
+            sub_144d9c130(v3, 16);
             v2 = a1->f0x9c_8;
         }
     }
-    v5 = v2 & 0xbd;
-    a1->f0x9c_8 = v5;
-    v2 = v5;
+    a1->f0x9c_8 = v2 & 0xbd;
     a1->f0x90_64 = 0;
-    return v2;
+    return;
 }

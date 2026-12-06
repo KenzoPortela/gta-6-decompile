@@ -21,10 +21,12 @@ void sub_144519ee0(void *a1, struct s_144519ee0_1 *a2)
         v3 = 0;
     } else {
         v4 = (struct s_144519ee0_32 *)sub_1407ba630(local_18);
-        if (v4 == NULL || !(((uint32_t)28 >> (v4->f0x30_32 & 0x1f)) & 1)) {
+        if (v4 == NULL) {
             v3 = 0;
+        } else if (((uint32_t)28 >> (v4->f0x30_32 & 0x1f)) & 1) {
+            v3 = *(uint128_t *)(*(uint64_u *)(*(uint64_u *)(sub_144e258f0(v4, 28)   + 8) + 32) + 80);
         } else {
-            v3 = *(uint128_t *)(*(uint64_u *)(*(uint64_u *)(sub_144e258f0(v4) + 8) + 32) + 80);
+            v3 = 0;
         }
     }
     *(uint128_t *)a1 = v3;

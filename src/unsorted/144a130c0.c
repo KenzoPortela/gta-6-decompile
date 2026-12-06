@@ -10,7 +10,7 @@ void sub_144a130c0(struct s_144a130c0_0 *a1, struct s_144a130c0_1 *a2, struct s_
 {
     uint32_t v1, v7;
     void *v2, *v6, *v8;
-    uint64_t v3, v4, v5;
+    uint64_t v3, v4, v5, v9;
 
     if ((void *)&a1->f0x250_32 != a2) {
         a1->f0x254_32 = 0;
@@ -42,8 +42,9 @@ void sub_144a130c0(struct s_144a130c0_0 *a1, struct s_144a130c0_1 *a2, struct s_
         v7 = a3->f0x4_32;
         if (v7 != 0) {
             v8 = (void *)a3->f0x8_64;
+            v9 = (uint64_t)v7 << 2;
             sub_1457d8360(v6, v7);
-            memcpy(a1->f0x268_64, v8, (uint64_t)v7 << 2);
+            memcpy(a1->f0x268_64, v8, v9);
             a1->f0x264_32 = v7;
         }
     }

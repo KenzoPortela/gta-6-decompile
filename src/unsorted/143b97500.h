@@ -14,9 +14,9 @@ extern uint8_t g_14929bb10[];
 extern uint64_t g_14929bb20;
 extern uint16_t g_14929bb28;
 
-void sub_143b97500(uint32_t a1);
-void sub_143b97510(uint32_t a1);
-void sub_143b97520(uint32_t a1);
+uint64_t sub_143b97500(uint32_t a1);
+uint64_t sub_143b97510(uint32_t a1);
+uint64_t sub_143b97520(uint32_t a1);
 uint64_t sub_143b97530(uint32_t a1);
 uint64_t sub_143b975a0(uint32_t a1);
 uint64_t sub_143b97620(uint32_t a1);

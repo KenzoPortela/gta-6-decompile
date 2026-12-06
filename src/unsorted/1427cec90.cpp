@@ -187,7 +187,7 @@
 #include "unsorted/145ccf080.h"
 #include "unsorted/145ccf0a0.h"
 
-void sub_1427cec90(void)
+uint64_t sub_1427cec90(void)
 {
     uint64_t v1, v2, v5, v10, v11;
     uint32_t v3, v4, v6, v7, v8, v9;
@@ -353,7 +353,7 @@ void sub_1427cec90(void)
     if ((*(uint64_u *)&g_1478ad1b8 | *(uint64_u *)&g_1478ad1a8) == 0) {
         v4 = *(uint32_u *)&g_1478ad1a0;
     } else {
-        v4 = (uint32_t)((fn_t)*(uint64_u *)&g_1478ad1c0)(&g_1478ad1a8);
+        v4 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_1478ad1c0))(&g_1478ad1a8);
     }
     *(uint8_t *)&g_1478ad1c8 = (uint8_t)sub_1409d3e70(v4 + v3, (__clobbered_rdx & 0xffffffffffffff00) | 1);
     atexit(sub_1427d1070);
@@ -559,7 +559,7 @@ void sub_1427cec90(void)
     if ((*(uint64_u *)&g_1478ad890 | *(uint64_u *)&g_1478ad880) == 0) {
         v7 = *(uint32_u *)&g_1478ad878;
     } else {
-        v7 = (uint32_t)((fn_t)*(uint64_u *)&g_1478ad898)(&g_1478ad880);
+        v7 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_1478ad898))(&g_1478ad880);
     }
     *(uint32_u *)&g_1478ad8a0 = (uint32_t)sub_141849450(v7 + v6, 6);
     atexit(sub_1427d1090);
@@ -570,7 +570,7 @@ void sub_1427cec90(void)
     if ((*(uint64_u *)&g_1478ad8c8 | *(uint64_u *)&g_1478ad8b8) == 0) {
         v9 = *(uint32_u *)&g_1478ad8b0;
     } else {
-        v9 = (uint32_t)((fn_t)*(uint64_u *)&g_1478ad8d0)(&g_1478ad8b8);
+        v9 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_1478ad8d0))(&g_1478ad8b8);
     }
     *(uint8_t *)&g_1478ad8d8 = (uint8_t)sub_1409d3e70(v9 + v8, 0);
     atexit(sub_1427d10a0);
@@ -997,5 +997,5 @@ void sub_1427cec90(void)
     *(uint64_u *)&g_1478aee48 = v11;
     *(ptr_u *)&g_1478aee70 = (void *)sub_1459b3b70;
     *(ptr_u *)&g_1478aee78 = (void *)&g_1478aee60;
-    return;
+    return (uint64_t)&g_1478aee60;
 }

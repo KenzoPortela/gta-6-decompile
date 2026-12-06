@@ -23,7 +23,7 @@ struct class_1465c0a50;
 #define s_1442014f0_0 class_1465b8c00
 struct class_1465b8c00;
 
-float sub_1442014f0(struct s_1442014f0_0 *a1, void *a2, void *a3);
+void sub_1442014f0(struct s_1442014f0_0 *a1, void *a2, void *a3);
 
 #ifdef __cplusplus
 }

@@ -15,7 +15,7 @@ struct class_1463a98c0 { union { struct class_1463a98c0_vtbl *vt; uint64_t f0x0_
 struct class_1463a98c0 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1463a98c0) == 1040, "");
+_Static_assert(sizeof(struct class_1463a98c0) == 1640, "");
 #define s_145d223d0_0 class_146399310
 
 struct class_146399310;

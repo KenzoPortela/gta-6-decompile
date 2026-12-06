@@ -11,7 +11,7 @@ void sub_140866c90(struct s_140866c90_0 *a1)
     uint64_t local_18;
 
     sub_140866cd0(a1);
-    if (__builtin_expect(!!(a1->f0xdc_32 != -1), 0)) {
+    if (a1->f0xdc_32 != -1) {
         sub_1427bfeb0(&local_18);
         sub_142bc5100(a1->f0xdc_32);
         sub_1402a8f50(local_18);
@@ -67,9 +67,8 @@ void sub_140866d00(uint16_t a1)
                 v8 = v10;
             } else {
                 v11 = v8 + 1;
-                v12 = *(uint32_u *)&g_147bdf020;
+                v12 = atomic_cas32((uint64_t)&g_147bdf020, (uint32_t)v8, v11);
                 v13 = (uint32_t)v8 == v12;
-                *(uint32_u *)&g_147bdf020 = v13 ? v11 : v12;
                 v14 = v13 ? v8 : (uint64_t)v12;
                 if ((uint32_t)v8 == v12) {
                     v15 = (uint32_t)v14 & v7;

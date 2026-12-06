@@ -15,5 +15,5 @@ void sub_144c1deb0(struct s_14186c090_0 *a1)
     if (v1 == NULL) {
         return;
     }
-    sub_1429e1210(((struct s_140004550_1 *)(((struct class_14640af60 *)(v1))->vf6())), a1); return;
+    sub_1429e1210(((struct class_14640af60 *)(v1))->vf6(), a1); return;
 }

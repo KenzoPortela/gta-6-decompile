@@ -26,7 +26,7 @@ void sub_145c3ed70(uint32_t a1)
             if (v2 != 0) {
                 sub_144d9c130(v2);
             }
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 16);
         }
     }
     v3 = sub_144f97130(16);

@@ -9,7 +9,7 @@
 #include "unsorted/14497bb50.h"
 #include "unsorted/14497bc20.h"
 
-void sub_14497b570(struct s_14497b570_0 *a1, uint64_t a2)
+int32_t sub_14497b570(struct s_14497b570_0 *a1, uint64_t a2)
 {
     struct s_14497b570_32 *v1;
     bool v2;
@@ -20,7 +20,7 @@ void sub_14497b570(struct s_14497b570_0 *a1, uint64_t a2)
     struct s_14497b570_35 *v11;
     int32_t v12;
     struct s_14497b570_34 *v14;
-    uint32_t v15, v21;
+    uint32_t v15, v21, v25;
     struct s_14497b570_33 *v20;
 
     v1 = (struct s_14497b570_32 *)a1->f0x1e0_64;
@@ -125,7 +125,8 @@ void sub_14497b570(struct s_14497b570_0 *a1, uint64_t a2)
     }
     v1->f0x54_64 = 0;
     v1->f0x30_64 = 0;
-    v1->f0x68_32 = a1->f0x10c_32;
+    v25 = a1->f0x10c_32;
+    v1->f0x68_32 = v25;
     v1->f0x6c_32 = 0;
-    return;
+    return v25;
 }

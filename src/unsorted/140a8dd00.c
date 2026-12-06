@@ -15,12 +15,12 @@
 #include "unsorted/145003f30.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_140a8dd00(struct s_140a8dd10_0 *a1)
+uint64_t sub_140a8dd00(struct s_140a8dd10_0 *a1)
 {
-    sub_140a8dd10(a1); return;
+    return sub_140a8dd10(a1);
 }
 
-void sub_140a8dd10(struct s_140a8dd10_0 *a1)
+uint64_t sub_140a8dd10(struct s_140a8dd10_0 *a1)
 {
     uint64_t v1, v2;
     uint8_t v3;
@@ -41,7 +41,7 @@ void sub_140a8dd10(struct s_140a8dd10_0 *a1)
     }
     sub_140369a50(*(uint64_u *)v2, 11);
     sub_145004160();
-    sub_144f5da20((uint32_t)v1); return;
+    return sub_144f5da20((uint32_t)v1);
 }
 
 __regs_t sub_140a8dde0(uint32_t a1)
@@ -58,7 +58,7 @@ __regs_t sub_140a8dde0(uint32_t a1)
     }
     sub_142e79550(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776));
     sub_1429273e0((uint8_t)a1);
-    ((void (*)(FD_ANYARGS))sub_142623bd0)(a1,   &xmm0);
+    sub_142623bd0(a1,   &xmm0);
     rax = sub_140a74f40();
     if ((uint8_t)rax == 0) {
         sub_142623db0();

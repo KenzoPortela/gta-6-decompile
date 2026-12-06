@@ -10,8 +10,7 @@ uint64_t class_146631be0::vf24(void *a2, uint32_t a3, uint32_t a4)
     uint32_t v2;
 
     v1 = (struct s_141336320_32 *)this->vt->vf26__purecall(this);
-    v2 = v1->f0x14_32;
-    v1->f0x14_32 = v2 == 0 ? 0xffffffff : v2;
+    v2 = atomic_cas32((uint64_t)&v1->f0x14_32, 0, 0xffffffff);
     if (-v2 != 0) {
         v3 = (struct s_141336320_32 *)this->vt->vf27__purecall(this);
         if (v3 == NULL) {
@@ -20,7 +19,7 @@ uint64_t class_146631be0::vf24(void *a2, uint32_t a3, uint32_t a4)
     } else {
         v3 = v1;
     }
-    if ((uint8_t)VCALL(v3, 1)(v3, a2, a3, a4)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, a2, a3, a4)   != 0) {
         return (uint64_t)v3;
     }
     if (v3 == v1) {

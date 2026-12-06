@@ -19,9 +19,9 @@ void class_1464c9550__vf63(uint64_t a1, uint64_t a2)
         return;
     }
     if (v1->f0x3d7_8 == 1) {
-        if ((uint8_t)VCALL(v1, 13)(v1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 13))(v1)   != 0) {
             sub_140177370(local_50, sub_142433a50(*(uint64_u *)&g_14ab5cdf8, v1->f0x1c0_64), 0xffffffff, 4);
-            sub_14173bd90(v1, local_50, 1);
+            sub_14173bd90(v1, local_50, 1, 4);
             return;
         }
     }

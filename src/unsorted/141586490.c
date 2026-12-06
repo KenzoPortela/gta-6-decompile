@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/141586490.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/140014c20.h"
 #include "unsorted/1401175d0.h"
 #include "unsorted/140977140.h"
@@ -53,13 +52,13 @@ void sub_141586490(void *a1)
 
 void sub_1415865a0(struct s_1415865a0_0 *a1, uint64_t a2)
 {
-    uint64_t v1, v2, v3, v4, v8, v10, v15, v16, v17;
+    uint64_t v1, v2, v3, v4, v8, v10, v11, v16, v17, v19;
     struct s_1415865a0_35 *v5;
     void *v6, *v9;
-    uint32_t v7, v13, v18, v19, v21;
-    bool v11, v20;
-    uint16_t v12;
-    uint8_t v14;
+    uint32_t v7, v14, v18, v20, v21, v22, v23, v25;
+    bool v12, v24;
+    uint16_t v13;
+    uint8_t v15;
     uint64_t local_30;
 
     a1->f0x8_32 = 0;
@@ -88,39 +87,39 @@ void sub_1415865a0(struct s_1415865a0_0 *a1, uint64_t a2)
     }
     for (;;) {
         v9 = v6 + (uint16_t)(v8 >> 32) * v7;
-        v10 = v5->f0x1588_64;
-        v11 = v8 == v10;
-        v5->f0x1588_64 = v11 ? (uint32_t)(v8 + 1) | ((v8 & 0xffff000000000000) + 0xffff000000000000) | ((uint64_t)*(uint16_u *)v9 << 32) : v10;
-        v8 = v11 ? v8 : v10;
-        if (v11) break;
+        v10 = (uint32_t)(v8 + 1) | ((v8 & 0xffff000000000000) + 0xffff000000000000) | ((uint64_t)*(uint16_u *)v9 << 32);
+        v11 = atomic_cas64((uint64_t)&v5->f0x1588_64, v8, v10);
+        v12 = v8 == v11;
+        v8 = v12 ? v8 : v11;
+        if (v12) break;
         if ((~v8 & 0xffff00000000) == 0) {
             __trap("bp");
         }
     }
-    v12 = ((uint32_t)(uint64_t)v9 - v5->f0x1590_32) / v5->f0x159c_32;
+    v13 = ((uint32_t)(uint64_t)v9 - v5->f0x1590_32) / v5->f0x159c_32;
     *(uint64_u *)v9 = (v4 & 0xffffffffffffff) + 0x100000000000000;
-    v13 = v12;
-    v14 = (uint8_t)v12 & 0x1f;
-    v15 = v13 >> 5 << 2;
-    v16 = v5->f0x15a0_64 + v15;
-    *(uint32_u *)v16 = *(uint32_u *)v16 | shl32(1, v14);
-    v17 = v5->f0x15b0_64 + v15;
-    *(uint32_u *)v17 = *(uint32_u *)v17 & rol32(0xfffffffe, v14);
-    v18 = v5->f0x15c0_32;
+    v14 = v13;
+    v15 = (uint8_t)v13 & 0x1f;
+    v16 = v14 >> 5 << 2;
+    v17 = v5->f0x15a0_64 + v16;
+    v18 = atomic_or32(v17, shl32(1, v15));
+    v19 = v5->f0x15b0_64 + v16;
+    v20 = atomic_and32(v19, rol32(0xfffffffe, v15));
+    v21 = (uint64_t)v13 + 1;
+    v22 = v5->f0x15c0_32;
     for (;;) {
-        if (v18 > v13) break;
-        v19 = v5->f0x15c0_32;
-        v20 = v18 == v19;
-        v5->f0x15c0_32 = v20 ? (uint32_t)((uint64_t)v12 + 1) : v19;
-        v21 = v20 ? (uint64_t)v18 : (uint64_t)v19;
-        if (v18 != v21) {
-            v18 = v21;
+        if (v22 > v14) break;
+        v23 = atomic_cas32((uint64_t)&v5->f0x15c0_32, v22, v21);
+        v24 = v22 == v23;
+        v25 = v24 ? (uint64_t)v22 : (uint64_t)v23;
+        if (v22 != v25) {
+            v22 = v25;
         } else {
             break;
         }
     }
-    if (v13 != v5->f0x1598_32) {
-        a1->f0x8_32 = (v13 << 4) | (v5->f0x17d0_32 << 28) | 0x80000000;
+    if (v14 != v5->f0x1598_32) {
+        a1->f0x8_32 = (v14 << 4) | (v5->f0x17d0_32 << 28) | 0x80000000;
         return;
     }
     __trap("bp");

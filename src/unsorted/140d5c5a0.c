@@ -60,7 +60,7 @@ void sub_140d5c5f0(struct s_140d5c5f0_0 *a1, uint8_t a2, uint32_t a3)
         if (v3 == NULL) {
             v4 = 0;
         } else {
-            v4 = (uint8_t)VCALL(v3, 34)(v3);
+            v4 = ((uint8_t (*)(FD_ANYARGS))VCALL(v3, 34))(v3);
         }
     } else {
         v3 = (struct s_140d5c5f0_33 *)sub_1451d1df0();
@@ -69,7 +69,7 @@ void sub_140d5c5f0(struct s_140d5c5f0_0 *a1, uint8_t a2, uint32_t a3)
         }
         v4 = 0;
     }
-    ((__regs_t (*)(FD_ANYARGS))sub_140d0ca20)(v1,   &v5);
+    sub_140d0ca20(v1,   &v5);
     v6 = *(ptr_u *)&g_1499aadf0;
     if (v6 == NULL) {
         return;

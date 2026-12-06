@@ -4,11 +4,11 @@
 #include "unsorted/140095400.h"
 #include "unsorted/143dff650.h"
 
-void sub_143dffe80(struct s_143dffe80_0 *a1)
+int8_t sub_143dffe80(struct s_143dffe80_0 *a1)
 {
     uint64_t v1;
 
     v1 = sub_143dff650(*(uint64_u *)a1->f0x0_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v1;
-    return;
+    return v1;
 }

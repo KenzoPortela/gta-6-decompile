@@ -2,14 +2,13 @@
 #include "imports.h"
 #include "unsorted/14013d190.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/14000aa70.h"
 #include "unsorted/140067880.h"
 #include "unsorted/140067d10.h"
 #include "unsorted/1404e20c0.h"
 #include "unsorted/1452d75d0.h"
 
-float class_146376da0::vf10(struct s_140003ab0_36 *a2, struct class_146661740 *a3)
+float class_146376da0::vf10(struct s_140001140_32 *a2, struct class_146661740 *a3)
 {
     struct s_14013d190_32 *v1;
     uint32_t v2, v5, v6, v7, v8, v24;

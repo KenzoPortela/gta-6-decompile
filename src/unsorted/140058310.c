@@ -15,7 +15,7 @@ void *sub_140058310(struct s_140058310_0 *a1, uint32_t a2, void *a3, uint8_t a4,
     uint32_t local_5c;
     uint8_t local_58[24];
 
-    if ((uint8_t)((fn_t)*(uint64_u *)(*(uint64_u *)&g_146b16378 + 536))(*(uint64_u *)&g_14a92da40)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)(*(uint64_u *)&g_146b16378 + 536)))(*(uint64_u *)&g_14a92da40)   == 0) {
         v1 = NULL;
     } else {
         v2 = a6;

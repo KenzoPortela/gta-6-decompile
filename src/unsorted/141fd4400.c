@@ -18,7 +18,7 @@ float sub_141fd4400(struct s_141fd4400_0 *a1)
     v1 = (struct s_141fd4400_32 *)sub_144ecfea0(a1);
     v2 = v1->f0x10_32;
     local_38 = *(uint128_t *)v1;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_38, v2, 1,   &v3);
+    sub_144edcc50(&local_38, v2, 1,   &v3);
     v4 = as_f32((uint32_t)sub_1451b8f90((uint8_t)a1->f0x174_32, a1->f0x1560_32)) + as_f32((uint32_t)v3);
     v5 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v4), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
     v6 = fmodf(v5 + v4, 6.2831855f);

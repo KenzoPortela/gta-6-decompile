@@ -13,21 +13,21 @@ int32_t class_146197250::vf26(uint64_t a2)
     void *v2;
     uint128_t local_28;
 
-    if (((uint64_t)(this->vf23())) != a2) {
+    if (this->vf23() != a2) {
         v1 = 0;
     } else {
         if ((this->f0x4b_8 & 1) != 0) {
             v1 = 1;
         } else {
             this->vt->vf6(this, &local_28, 3);
-            v2 = ((char *)((void *)this)) + 48;
+            v2 = (void *)this + 48;
             this->vf5();
             *(uint128_t *)v2 = v_fadd32x4(*(uint128_t *)v2, local_28);
-            this->vf10(((char *)((void *)this)) + 72);
+            this->vf10((void *)this + 72);
             v1 = 2;
         }
         this->sub_14134fbc0();
-        sub_141522ad0(((struct class_14667eec0 *)(this)), 0, 0);
+        sub_141522ad0(this, 0, 0);
     }
     return v1;
 }

@@ -80,9 +80,8 @@ uint64_t sub_140a0c0e0(struct s_140a0c0e0_0 *a1, void *a2)
         a1->f0x8_32 = v10;
         v6 = (struct s_140a0c0e0_34 *)sub_145348500(v10, v7, v4, v9);
         if ((uint32_t)(uint64_t)v6 == -1) {
-            v13 = *(float_u *)&g_149c377a4;
+            v13 = as_f32(atomic_cas32((uint64_t)&g_149c377a4, v7, (uint32_t)v10));
             v14 = v7 == as_u32(v13);
-            *(uint32_u *)&g_149c377a4 = v14 ? (uint32_t)v10 : as_u32(v13);
             v6 = (struct s_140a0c0e0_34 *)(v14 ? (uint64_t)v7 : (uint64_t)as_u32(v13));
         }
     } while (a2 != NULL);

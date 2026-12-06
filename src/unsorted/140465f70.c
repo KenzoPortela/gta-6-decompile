@@ -7,11 +7,11 @@
 #include "unsorted/144dc06d0.h"
 #include "unsorted/14526a080.h"
 
-uint64_t sub_140465f70(struct s_140465f70_0 *a1)
+void sub_140465f70(struct s_140465f70_0 *a1)
 {
     uint8_t v1, v3;
     uint32_t v2;
-    uint64_t v4, v5, v11, v12, v13, v15;
+    uint64_t v4, v5, v11, v12, v13;
     bool v6;
     struct s_140465f70_32 *v7;
     float v8, v14;
@@ -47,6 +47,6 @@ uint64_t sub_140465f70(struct s_140465f70_0 *a1)
         v9 = *(uint32_u *)(v13 + v12);
         v10 = (uint128_t)(uint32_t)-(int32_t)(0.0f < v14) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, (float)(int64_t)(uint64_t)(uint32_t)v5 * 0.001f / v14)), 0, 32);
     }
-    v15 = sub_14526a080(v9, v10);
-    return v15;
+    sub_14526a080(v9, v10);
+    return;
 }

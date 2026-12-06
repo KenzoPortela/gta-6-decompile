@@ -11,28 +11,30 @@
 void sub_1445b96e0(struct s_1445b96e0_0 *a1, void *a2)
 {
     void *v1;
-    struct class_146639810 *v2, *v3;
-    uint64_t v4;
+    struct class_14663bde0 *v2;
+    struct class_146639810 *v3, *v4;
+    uint64_t v5;
 
+    v1 = (void *)a1 + 488;
     for (;;) {
         if ((uint8_t)sub_14544b360(a1) == 0) break;
         if (a1->f0x3f0_64 < 112) {
-            v1 = (void *)a1->f0x1e0_64;
-            if (v1 == NULL) {
-                v1 = *(ptr_u *)&g_14abcc310;
+            v2 = (struct class_14663bde0 *)a1->f0x1e0_64;
+            if (v2 == NULL) {
+                v2 = *(ptr_u *)&g_14abcc310;
             }
-            v2 = (struct class_146639810 *)VCALL(v1, 9)(v1, 112, 8, 0);
+            v3 = (struct class_146639810 *)v2->vt->vf9__purecall(v2, 112, 8, 0);
         } else {
-            v2 = (struct class_146639810 *)a1->f0x3e8_64;
-            v3 = (struct class_146639810 *)((((uint64_t)v2 + 111) & 0xfffffffffffffff8) + 8);
-            a1->f0x3e8_64 = (uint64_t)v3;
-            v4 = (uint64_t)v3 - ((uint64_t)a1 + 488);
-            a1->f0x3f0_64 = v4 < 513 ? 512 - v4 : 0;
+            v3 = (struct class_146639810 *)a1->f0x3e8_64;
+            v4 = (struct class_146639810 *)((((uint64_t)v3 + 111) & 0xfffffffffffffff8) + 8);
+            a1->f0x3e8_64 = (uint64_t)v4;
+            v5 = (uint64_t)v4 - (uint64_t)v1;
+            a1->f0x3f0_64 = v5 < 513 ? 512 - v5 : 0;
         }
-        if (v2 != NULL) {
-            ((struct class_146639810 *)(v2))->ctor(a1, ((void *)(*(uint64_u *)a2)));
+        if (v3 != NULL) {
+            ((struct class_146639810 *)(v3))->ctor(a1, *(uint64_u *)a2);
         }
-        sub_140a079f0(a1, v2, 1);
+        sub_140a079f0(a1, v3, 1);
     }
     a1->f0x9_8 = a1->f0x9_8 + 1;
     return;

@@ -8,5 +8,5 @@
 uint64_t sub_1410a20a0(struct s_1410a20c0_0 *a1)
 {
     sub_14193d3d0(a1);
-    return ((uint64_t (*)(FD_ANYARGS))sub_1410a20c0)(a1, 4);
+    return sub_1410a20c0(a1, 4);
 }

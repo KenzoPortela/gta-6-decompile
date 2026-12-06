@@ -6,10 +6,10 @@
 #include "unsorted/142a23a40.h"
 #include "unsorted/14457f990.h"
 
-struct class_1466311e0 *class_14631ca90::vf1()
+struct s_142a23ae0_16 *class_14631ca90::vf1()
 {
-    void *v1;
-    struct class_1466311e0 *v2;
+    struct class_14663bde0 *v1;
+    struct s_142a23ae0_16 *v2;
     struct s_142a23ae0_32 *v3;
     struct s_142a23ae0_33 *v4;
     struct s_142a23ae0_34 *v5;
@@ -17,9 +17,9 @@ struct class_1466311e0 *class_14631ca90::vf1()
     struct s_142a23ae0_36 *v7;
 
     v1 = *(ptr_u *)&g_14abcc310;
-    v2 = (struct class_1466311e0 *)VCALL(v1, 10)(v1, 104, 0);
+    v2 = (struct s_142a23ae0_16 *)v1->vt->vf10__purecall(v1, 104, 0);
     if (v2 != NULL) {
-        ((struct class_1466311e0 *)(v2))->ctor();
+        ((struct class_1466311e0 *)((struct class_1466311e0 *)v2))->ctor();
     }
     v3 = (struct s_142a23ae0_32 *)this->sub_142a23c20(0);
     v2->f0x18_32 = v3->f0x0_32;
@@ -51,5 +51,5 @@ struct class_1466311e0 *class_14631ca90::vf1()
 
 void *class_14631ca90::sub_142a23c20(uint32_t a2)
 {
-    return ((char *)((void *)this)) + (a2 < 4 ? ((uint64_t)a2 << 4) + 16 : 80);
+    return (void *)this + (a2 < 4 ? ((uint64_t)a2 << 4) + 16 : 80);
 }

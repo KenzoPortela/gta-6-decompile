@@ -13,12 +13,13 @@
 int32_t sub_142568c30(struct s_142568c30_0 *a1, void *a2)
 {
     struct s_142568c30_32 *v1;
-    uint32_t v2, v4, v6, v13;
+    uint32_t v2, v4, v6, v15;
     uint64_t v3;
-    void *v5, *v7, *v10;
-    uint8_t v8;
+    void *v5, *v7, *v12;
+    uint8_t v8, v10;
     struct s_142568c30_33 *v9;
-    uint128_t v11, v12;
+    bool v11;
+    uint128_t v13, v14;
     uint128_t local_a8;
     uint128_t local_98;
     uint128_t local_88;
@@ -46,25 +47,27 @@ int32_t sub_142568c30(struct s_142568c30_0 *a1, void *a2)
                 v9 = (struct s_142568c30_33 *)sub_144eb3750(v9->f0x9c_32);
             }
         }
-        if ((v8 & 1) == 0 || ((a2 == NULL) | (v9 == a2)) == 0) goto continue_b14;
+        v10 = a2 == NULL;
+        v11 = v9 == a2;
+        if ((v8 & 1) == 0 || (v10 | v11) == 0) goto continue_b14;
         local_58 = *(uint128_t *)((*(uint64_u *)(v7 + 8) & 0xfffffffffffffff0) + 112);
         sub_144dc3790(&local_58, &local_a8);
-        v10 = (void *)a1->f0x18_64;
-        if (v10 == NULL) goto continue_b14;
-        v11 = *(uint128_t *)((void *)a1 + 144);
-        v12 = local_a8;
+        v12 = (void *)a1->f0x18_64;
+        if (v12 == NULL) goto continue_b14;
+        v13 = *(uint128_t *)((void *)a1 + 144);
+        v14 = local_a8;
         local_78 = *(uint128_t *)((void *)a1 + 160);
-        local_68 = v11;
-        local_88 = v12;
-        local_98 = v12;
+        local_68 = v13;
+        local_88 = v14;
+        local_98 = v14;
         if ((uint8_t)sub_144ea88c0(&local_68, &local_78, &local_88, &local_98) == 0) goto continue_b14;
-        if ((uint8_t)VCALL(v10, 8)(v10, &local_a8, &local_88, &local_98)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v12, 8))(v12, &local_a8, &local_88, &local_98)   != 0) {
             return (v3 & 0xffffffffffffff00) | 1;
         }
         v4 = v1->f0xc_32;
     continue_b14:
-        v13 = (uint32_t)v3 + 1;
-        v3 = v13;
-    } while (v13 < v4);
+        v15 = (uint32_t)v3 + 1;
+        v3 = v15;
+    } while (v15 < v4);
     return 0;
 }

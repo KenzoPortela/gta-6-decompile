@@ -53,8 +53,7 @@ void sub_14093d730(void *a1)
     v6 = v5->f0x50_32;
     if (v6 < 0 && (((*(uint32_u *)&g_14a9437ac << 4) ^ v6) & 0x7ffffff0) != 0) {
         v7 = (uint32_t)sub_144f244b0((uint8_t)v5->f0x54_32, (uint32_t)(v6 + 1) & 0xf);
-        v8 = v5->f0x50_32;
-        v5->f0x50_32 = (uint32_t)v6 == v8 ? v7 : v8;
+        v8 = atomic_cas32((uint64_t)&v5->f0x50_32, (uint32_t)v6, v7);
         v9 = v7;
     } else {
         v9 = v6;
@@ -65,8 +64,7 @@ void sub_14093d730(void *a1)
     v12 = v11->f0x50_32;
     if (v12 < 0 && (((*(uint32_u *)&g_14a9437ac << 4) ^ v12) & 0x7ffffff0) != 0) {
         v13 = (uint32_t)sub_144f244b0((uint8_t)v11->f0x54_32, (uint32_t)(v12 + 1) & 0xf);
-        v14 = v11->f0x50_32;
-        v11->f0x50_32 = (uint32_t)v12 == v14 ? v13 : v14;
+        v14 = atomic_cas32((uint64_t)&v11->f0x50_32, (uint32_t)v12, v13);
         v15 = v13;
     } else {
         v15 = v12;

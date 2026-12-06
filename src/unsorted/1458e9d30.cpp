@@ -24,12 +24,12 @@ uint128_t class_1463153c0::vf17(struct s_140007b80_0 *a2)
     self->f0xa9c_f32 = v2;
     self->f0xaa0_f32 = v2;
     v6 = v_shuffle32x4((uint128_t)as_u32(v2), (uint128_t)as_u32(v2), 0, 0, 0, 0);
-    v7 = ((char *)((void *)self)) + 2832;
+    v7 = (void *)self + 2832;
     *(uint128_t *)v7 = *(uint128_t *)&self->f0xb00_32;
     v8 = *(uint128_t *)v7;
     *(uint128_t *)v7 = v_shuffle32x4(v_fadd32x4(v8, v6), v_fsub32x4(v8, v6), 0, 5, 6, 3);
     v9 = v_fmuladd32x4((uint128_t)v4, (uint128_t)self->f0xb34_64, v_fneg32x4(v6));
     v10 = insert128(v_fmul32x4(v9, v9), v4, 64, 64);
-    *(uint128_u *)(((char *)((void *)self)) + 2732) = v10;
+    *(uint128_u *)((void *)self + 2732) = v10;
     return v10;
 }

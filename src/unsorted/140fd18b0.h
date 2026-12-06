@@ -38,8 +38,8 @@ struct s_1400095e0_35;
 struct s_140fd1d90_0;
 
 void sub_140fd18b0(struct s_140fd18b0_0 *a1, uint32_t a2, void *a3, void *a4, uint64_t a5);
-void sub_140fd1960(struct s_140fd1960_0 *a1, void *a2, uint32_t a3);
-void sub_140fd1990(struct s_140fd1990_0 *a1, void *a2, uint32_t a3);
+uint64_t sub_140fd1960(struct s_140fd1960_0 *a1, void *a2, uint32_t a3);
+uint64_t sub_140fd1990(struct s_140fd1990_0 *a1, void *a2, uint32_t a3);
 uint64_t sub_140fd1a00(void *a1, uint32_t a2, uint64_t a3, uint32_t a4);
 void sub_140fd1d90(struct s_140fd1d90_0 *a1, void *a2);
 

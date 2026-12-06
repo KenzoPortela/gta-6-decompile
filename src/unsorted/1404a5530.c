@@ -59,13 +59,15 @@ int32_t sub_1404a5560(struct s_1404a5560_0 *a1, struct s_144e6e530_1 *a2)
             v6 = *(ptr_u *)&g_14abb6918;
             v7 = v5 & 0x1ffff;
             v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
-            if ((~v8 & v6->f0x30_32) == 0 && (v8 & 0x7fe0000) == (v5 & 0xfffe0000)) {
-                v9 = (void *)v6->f0x0_64;
-                if (v9 != NULL) {
-                    v10 = sub_144ef6280(*(uint32_u *)(v9 + v7 * v6->f0x8_32 + 156));
-                    if (v10 != 0) {
-                        if ((*(uint8_t *)(v10 + 129) & 0x10) != 0 || (*(uint8_t *)(v10 + 269) & 0x10) != 0) {
-                            if ((uint8_t)sub_14201f2e0(v4) == 0) goto continue_b14;
+            if ((~v8 & v6->f0x30_32) == 0) {
+                if ((v8 & 0x7fe0000) == (v5 & 0xfffe0000)) {
+                    v9 = (void *)v6->f0x0_64;
+                    if (v9 != NULL) {
+                        v10 = sub_144ef6280(*(uint32_u *)(v9 + v7 * v6->f0x8_32 + 156));
+                        if (v10 != 0) {
+                            if ((*(uint8_t *)(v10 + 129) & 0x10) != 0 || (*(uint8_t *)(v10 + 269) & 0x10) != 0) {
+                                if ((uint8_t)sub_14201f2e0(v4) == 0) goto continue_b14;
+                            }
                         }
                     }
                 }
@@ -106,20 +108,21 @@ int32_t sub_1404a56c0(uint32_t a1, void *a2, struct s_144e6e530_1 *a3)
 {
     uint64_t rsi;
     uint32_t v1;
-    uint64_t v2;
-    struct class_146600350 *v3;
+    uint64_t v2, v3;
+    struct class_146600350 *v4;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
     if (a1 == 0) {
         return v1;
     }
-    v2 = 0;
+    v2 = (uint64_t)a1 << 3;
+    v3 = 0;
     for (;;) {
-        v3 = *(ptr_u *)(a2 + v2);
-        if (v3 == NULL) break;
-        if ((uint8_t)sub_14519fae0(v3, a3) == 0) break;
-        v2 = v2 + 8;
-        if ((uint64_t)a1 << 3 == v2) {
+        v4 = *(ptr_u *)(a2 + v3);
+        if (v4 == NULL) break;
+        if ((uint8_t)sub_14519fae0(v4, a3) == 0) break;
+        v3 = v3 + 8;
+        if (v2 == v3) {
             return v1;
         }
     }

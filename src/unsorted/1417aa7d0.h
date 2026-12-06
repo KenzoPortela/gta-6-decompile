@@ -46,12 +46,12 @@ struct s_141043640_1;
 
 extern uint64_t g_14ab6c818;
 
-void sub_1417aa7d0(uint64_t a1, void *a2);
-void sub_1417aaa90(struct s_140b86c00_0 *a1);
+uint64_t sub_1417aa7d0(uint64_t a1, void *a2);
+uint64_t sub_1417aaa90(struct s_140b86c00_0 *a1);
 struct s_1417aaab0_0 *sub_1417aaab0(struct s_1417aaab0_0 *a1);
 void sub_1417aabd0(struct s_1417aabd0_0 *a1, void *a2);
 int32_t sub_1417aaca0(void);
-void sub_1417aad10(struct s_1417aad10_0 *a1, uint32_t a2);
+int32_t sub_1417aad10(struct s_1417aad10_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

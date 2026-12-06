@@ -49,7 +49,7 @@
 #include "unsorted/145eb5d70.h"
 #include "unsorted/145eb6270.h"
 
-void sub_14259c850(void)
+uint64_t sub_14259c850(void)
 {
     uint64_t v1, v2, v5;
     v256_t v3, v4;
@@ -139,7 +139,7 @@ void sub_14259c850(void)
     sub_144e523e0(&g_14ab7ef38, 1);
     *(uint64_u *)&g_149f13f30 = 0x7e50015b00000001;
     *(uint64_u *)((void *)&g_149f13f30 + 8) = 0x2291212a09c5f917;
-    sub_144f86dc0(&g_14764b6d8);
+    sub_144f86dc0(&g_14764b6d8, 1);
     *(uint64_u *)&g_14764b720 = 0x3f80000000000000;
     *(uint64_u *)((void *)&g_14764b720 + 8) = 0;
     *(uint64_u *)&g_14764b730 = 0x3f800000;
@@ -148,7 +148,7 @@ void sub_14259c850(void)
     *(uint64_u *)((void *)&g_14764b740 + 8) = 0x8000000080000000;
     *(uint64_u *)&g_14764b750 = 0x80000000bf800000;
     *(uint64_u *)((void *)&g_14764b750 + 8) = 0x8000000080000000;
-    sub_145eb5d70();
+    sub_145eb5d70(216, 1);
     sub_141ac4360(&g_14764b764);
     atexit(sub_14259e590);
     sub_141ac4360(&g_14764b774);
@@ -765,5 +765,5 @@ void sub_14259c850(void)
     sub_144d9e5f0(&g_147650150);
     sub_144d9e5f0(&g_1476501f0);
     sub_144d9e5f0(&g_147650290);
-    sub_144d9e5f0(&g_147650330); return;
+    return sub_144d9e5f0(&g_147650330);
 }

@@ -65,8 +65,8 @@ extern uint64_t g_149aa40a8;
 
 void sub_141b65530(struct s_141b65530_0 *a1, struct s_141b65530_1 *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint8_t a7);
 int8_t sub_141b65d80(uint64_t a1, uint32_t a2, void *a3);
-uint128_t sub_141b65e80(void *a1, void *a2, void *a3, void *a4);
-int8_t sub_141b66140(void *a1, struct s_141b66140_1 *a2, void *a3, void *a4);
+void sub_141b65e80(void *a1, void *a2, void *a3, void *a4);
+void sub_141b66140(void *a1, struct s_141b66140_1 *a2, void *a3, void *a4);
 
 #ifdef __cplusplus
 }

@@ -59,17 +59,17 @@ void sub_1419e6300(struct s_141b852c0_0 *a1, void *a2, struct s_1419e6300_2 *a3,
         if ((uint8_t)sub_144eb1320(a3->f0x9c_32) != 0) {
             return;
         }
-        if ((uint32_t)sub_140668f90(((struct s_1400b2cf0_1 *)(sub_140669080(a3, 0, 0)))) == 4) {
+        if ((uint32_t)sub_140668f90(sub_140669080(a3, 0, 0)) == 4) {
             local_518 = *(uint128_t *)a2;
-            sub_14060d1c0(((struct s_14060d1c0_0 *)(local_4d8)), &local_518);
-            sub_1457c3d40(a1, ((struct class_1462e6510 *)(a3)), v1);
+            sub_14060d1c0(local_4d8, &local_518);
+            sub_1457c3d40(a1, a3, v1);
         } else {
             v2 = (uint8_t)sub_141371910(a3->f0x9c_32) != 0 ? (uint32_t)0x5353c18a : 0x623aad01;
             sub_1419f2110(a1, v2, 0.9f, 0xffffffff);
         }
     }
     v3 = a6;
-    sub_1419e67e0(((struct s_1419e67e0_0 *)(local_500)), a3->f0x9c_32);
+    sub_1419e67e0(local_500, a3->f0x9c_32);
     v4 = *(uint32_u *)&local_500[8];
     if (v4 != 0) {
         v5 = v4;
@@ -82,7 +82,7 @@ void sub_1419e6300(struct s_141b852c0_0 *a1, void *a2, struct s_1419e6300_2 *a3,
             local_540 = v8;
             v9 = (struct s_1406b8d70_0 *)sub_144fab120(v8);
             if (v9 != NULL) {
-                if (*(uint32_u *)(((char *)(sub_1406b8d70(v9))) + 628) != 0) {
+                if (*(uint32_u *)(sub_1406b8d70(v9) + 628) != 0) {
                     if (v1 == 0) {
                         v10 = (uint64_t)local_538;
                         v11 = local_540;
@@ -109,7 +109,7 @@ void sub_1419e6300(struct s_141b852c0_0 *a1, void *a2, struct s_1419e6300_2 *a3,
         v11 = a3->f0x9c_32;
         v12 = v6->f0x130_32;
     L_b8:
-        sub_1419e6720(((void *)(v10)), v7, v11);
+        sub_1419e6720(v10, v7, v11);
         sub_1419e6790(a1, *(uint32_u *)v10, v12, 1.0f);
     }
 L_1419e6419:
@@ -117,18 +117,18 @@ L_1419e6419:
         return;
     }
     local_528 = *(uint128_t *)a2;
-    ((struct class_1466e1680 *)((struct class_1466e1680 *)local_4d8))->ctor(((struct s_140007b80_0 *)(&g_14a94ff78)), &local_528);
+    ((struct class_1466e1680 *)((struct class_1466e1680 *)local_4d8))->ctor(&g_14a94ff78, &local_528);
     if (a4 == NULL || (a4->f0xd0_32 & 0x7ff) != 207) {
         v16 = 0;
         a4 = NULL;
     } else {
-        sub_140401cf0(((struct s_1401774e0_36 *)(a4)), &local_53c);
+        sub_140401cf0(a4, &local_53c);
         v17 = local_53c;
         if (v17 != 0) {
-            sub_140401e00(((struct s_140401e00_0 *)(local_4d8)), v17);
+            sub_140401e00(local_4d8, v17);
         }
         *(uint64_u *)&local_120[24] = (((uint32_t)a4->f0xb72_8 >> 1) & 0x10) | (*(uint64_u *)&local_120[24] & 0xffffffffffffffef);
-        v18 = sub_1410edbd0(((struct s_1401774e0_36 *)(a4)));
+        v18 = sub_1410edbd0(a4);
         *(uint32_u *)&local_120[32] = ((uint32_t)(uint8_t)v18 << 18) | (*(uint32_u *)&local_120[32] & 0xfffbffff);
         v16 = 1;
     }
@@ -145,21 +145,21 @@ L_1419e6419:
     *(uint32_u *)&local_120[32] = ((uint32_t)v20 << 5) | (*(uint32_u *)&local_120[32] & 0xffffffdf);
     *(uint8_t *)&local_4d8[912] = 1;
     if (v16 != 0) {
-        if ((uint8_t)sub_140401ea0(((struct s_1401774e0_36 *)(a4)), a3, __noarg) != 0) {
-            sub_140402500(((struct s_140401680_1 *)(local_4d8)), 0);
+        if ((uint8_t)sub_140401ea0(a4, a3, __noarg) != 0) {
+            sub_140402500(local_4d8, 0);
         }
     }
     v21 = (struct class_14641c458 *)sub_144f97130(864);
     if (v21 != NULL) {
-        ((struct class_14641c458 *)(v21))->ctor(((struct s_1403f7a80_1 *)(local_4d8)));
+        ((struct class_14641c458 *)(v21))->ctor(local_4d8);
     }
-    sub_141bb17e0(((struct s_140096f50_50 *)(a1)), v21);
+    sub_141bb17e0(a1, v21);
     *(ptr_u *)local_4d8 = (void *)&g_1466e1680;
     v22 = *(uint16_u *)&local_120[18];
     if (v22 != 0) {
-        sub_140155e40(((void *)(*(uint64_u *)&local_120[8])), v22);
+        sub_140155e40(*(uint64_u *)&local_120[8], v22);
     }
-    v23 = ((struct s_1400016d0_33 *)(*(ptr_u *)local_120));
+    v23 = *(ptr_u *)local_120;
     if (v23 != NULL) {
         sub_1450cb0e0(v23, local_120);
     }

@@ -4,18 +4,19 @@
 #include "unsorted/1401d5fa0.h"
 #include "unsorted/141607eb0.h"
 
-void class_14640dfd0::vf152()
+uint64_t class_14640dfd0::vf152()
 {
     struct s_1434772b0_32 *v1;
 
     v1 = (struct s_1434772b0_32 *)sub_1416082c0(this);
     if (v1 != NULL) {
         if (v1->f0x4b8_f32 >= 0.0f) {
-            return;
+            return (uint64_t)v1;
         }
     }
-    if ((uint8_t)this->vf155() != 0) {
-        return;
+    v1 = (struct s_1434772b0_32 *)this->vf155();
+    if ((uint8_t)(uint64_t)v1 != 0) {
+        return (uint64_t)v1;
     }
-    return;
+    return (uint64_t)v1;
 }

@@ -129,16 +129,14 @@ struct s_140aa5f70_0;
 struct s_140aa6000_1;
 struct s_140aa5f70_0;
 
-extern uint8_t g_14a958380[];
-
 void sub_140aa5ec0(struct s_140aa5ec0_0 *a1, void *a2, float a3, void *a4, uint32_t a5, uint8_t a6);
 void sub_140aa5f70(struct s_140aa5f70_0 *a1, struct s_140aa6000_1 *a2, void *a3);
-float sub_140aa6000(struct s_140aa6000_0 *a1, struct s_140aa6000_1 *a2, uint128_t a3);
+void sub_140aa6000(struct s_140aa6000_0 *a1, struct s_140aa6000_1 *a2, uint128_t a3);
 int8_t sub_140aa6380(uint32_t a1, void *a2);
-float sub_140aa63c0(struct s_140aa63c0_0 *a1, struct s_140aa63c0_1 *a2, void *a3);
+void sub_140aa63c0(struct s_140aa63c0_0 *a1, struct s_140aa63c0_1 *a2, void *a3);
 uint64_t sub_140aa68b0(void);
 int8_t sub_140aa68c0(void *a1, int32_t a2, void *a3);
-float sub_140aa6930(struct s_140aa6930_0 *a1, uint8_t a2);
+void sub_140aa6930(struct s_140aa6930_0 *a1, uint8_t a2);
 
 #ifdef __cplusplus
 }

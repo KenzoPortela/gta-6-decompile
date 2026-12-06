@@ -47,12 +47,16 @@ void sub_14584a340(struct s_14584a340_0 *a1)
 
 void sub_14584a370(struct class_146416900 *a1, struct s_140920e90_0 *a2)
 {
+    uint64_t v1;
+
     if ((uint8_t)sub_140920e90(a2) != 0) {
         if ((a1->f0x224_8 & 0x10) != 0) {
-            sub_14546c910(a1, 1); return;
+            v1 = 1;
+            sub_14546c910(a1, v1); return;
         }
     }
-    sub_14546c910(a1, 2); return;
+    v1 = 2;
+    sub_14546c910(a1, v1); return;
 }
 
 void sub_14584a3b0(uint32_t a1, uint32_t a2, struct class_146416900 *a3)

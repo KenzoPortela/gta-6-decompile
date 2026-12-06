@@ -3,7 +3,7 @@
 #include "unsorted/140521e60.h"
 #include "unsorted/140001000.h"
 
-void sub_140521e60(struct s_140521e60_0 *a1, void *a2)
+uint64_t sub_140521e60(struct s_140521e60_0 *a1, void *a2)
 {
     struct s_140521ec0_0 *v1;
     uint32_t v2, v4, v5;
@@ -19,15 +19,16 @@ void sub_140521e60(struct s_140521e60_0 *a1, void *a2)
         if ((~v5 & v3->f0x30_32) == 0) {
             if ((v5 & 0x7fe0000) == (v2 & 0xfffe0000)) {
                 v6 = v4 * v3->f0x8_32 + v3->f0x0_64;
-                sub_140521ec0(v1, v6, *(uint64_u *)a2); return;
+                return sub_140521ec0(v1, v6, *(uint64_u *)a2);
             }
         }
     }
-    sub_140521ec0(v1, 0, *(uint64_u *)a2); return;
+    v6 = 0;
+    return sub_140521ec0(v1, v6, *(uint64_u *)a2);
 }
 
-void sub_140521ec0(struct s_140521ec0_0 *a1, uint64_t a2, uint64_t a3)
+uint64_t sub_140521ec0(struct s_140521ec0_0 *a1, uint64_t a2, uint64_t a3)
 {
     a1->f0x90_64 = a3;
-    VCALL(a1, 7)(a1, a2, a3); return;
+    return VCALL(a1, 7)(a1, a2, a3);
 }

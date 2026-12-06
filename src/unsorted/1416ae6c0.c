@@ -22,7 +22,7 @@ void sub_1416ae6c0(struct s_1416ae6c0_0 *a1)
         if (v3 != 0) {
             sub_144d9c130(v3);
         }
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 40);
     }
     a1->f0xc_32 = 0;
     v4 = a1->f0x10_64;

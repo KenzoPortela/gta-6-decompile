@@ -8,8 +8,8 @@ void *sub_142301190(struct s_142301190_0 *a1, uint32_t a2)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3, v4;
-    struct s_142301190_32 *v5;
+    uint64_t v3, v4, v5;
+    struct s_142301190_32 *v6;
 
     if (a2 == 0xb51a6a1a) {
         return (void *)a1->f0x20_64;
@@ -19,14 +19,15 @@ void *sub_142301190(struct s_142301190_0 *a1, uint32_t a2)
         return NULL;
     }
     v2 = (void *)a1->f0x30_64;
-    v3 = 0;
+    v3 = (uint64_t)v1 << 3;
     v4 = 0;
+    v5 = 0;
     do {
-        v5 = *(ptr_u *)(v2 + v3);
-        if (v5 != NULL) {
-            v4 = v5->f0x8_32 == a2 ? (uint64_t)v5 : v4;
+        v6 = *(ptr_u *)(v2 + v4);
+        if (v6 != NULL) {
+            v5 = v6->f0x8_32 == a2 ? (uint64_t)v6 : v5;
         }
-        v3 = v3 + 8;
-    } while ((uint64_t)v1 << 3 != v3);
-    return (void *)v4;
+        v4 = v4 + 8;
+    } while (v3 != v4);
+    return (void *)v5;
 }

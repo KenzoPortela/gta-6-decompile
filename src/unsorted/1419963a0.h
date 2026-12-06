@@ -11,11 +11,10 @@ extern "C" {
 #define s_1419963a0_33 s_140014c50_0
 #define s_1419963a0_34 s_140014c50_0
 #define s_1419963a0_35 s_140007b80_0
-#define s_1419963a0_36 s_140becc00_33
+#define s_1419963a0_36 s_140c91f00_32
 #define s_141996a30_32 s_14001b020_1
 #define s_141996ab0_32 s_140007b80_0
 #define s_141996fb0_32 s_140007b80_0
-#define s_140343780_0 s_140095400_0
 
 struct s_1419963a0_0 {
     uint8_t _pad_0x0[228];
@@ -27,10 +26,10 @@ struct s_1419963a0_0 {
 _Static_assert(sizeof(struct s_1419963a0_0) == 392, "");
 
 struct s_1419963a0_0;
-struct s_140095400_0;
+struct s_140343780_0;
 struct s_140ebbce0_1;
 struct s_14025ea20_1;
-struct s_140095400_0;
+struct s_140343780_0;
 
 void sub_1419963a0(struct s_1419963a0_0 *a1, struct s_1419963a0_1 *a2, struct s_1419963a0_2 *a3, struct s_1419963a0_3 *a4);
 void sub_141996a30(void *a1, struct s_141996a30_1 *a2);

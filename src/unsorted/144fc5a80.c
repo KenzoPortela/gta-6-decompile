@@ -17,7 +17,7 @@ uint64_t sub_144fc5a80(struct s_144fc5a80_0 *a1, void *a2, struct s_140118360_2 
     v1 = (void *)a1->f0x0_64;
     v2 = *(uint64_u *)(v1 + 496);
     if (v2 != (uint64_t)sub_144f6f700) {
-        if ((uint8_t)((fn_t)v2)(a1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))((fn_t)v2))(a1)   == 0) {
             v3 = *(uint64_u *)(a1->f0x0_64 + 504);
             if (v3 != (uint64_t)sub_144e89130) {
                 return ((fn_t)v3)(a1, a2, a3);

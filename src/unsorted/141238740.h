@@ -22,7 +22,7 @@ struct s_141238740_1;
 #define s_141238760_0 class_14646f650
 struct class_14646f650;
 
-void sub_141238740(struct s_141238760_0 *a1, struct s_141238740_1 *a2);
+uint64_t sub_141238740(struct s_141238760_0 *a1, struct s_141238740_1 *a2);
 
 #ifdef __cplusplus
 }

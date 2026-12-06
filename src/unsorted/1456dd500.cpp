@@ -10,7 +10,7 @@ struct class_1462fd890 *class_1462fd890::vf0(uint32_t a2)
 {
     this->sub_1456dd530();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 96);
     }
     return this;
 }
@@ -18,13 +18,13 @@ struct class_1462fd890 *class_1462fd890::vf0(uint32_t a2)
 void class_1462fd890::sub_1456dd530()
 {
     uint16_t v1;
-    void *v2, *v5, *v8;
-    uint64_t v3, v6, v7, v9;
+    void *v2, *v5, *v9;
+    uint64_t v3, v6, v7, v8, v10;
     uint32_t v4;
 
     v1 = this->f0xc_16;
     if (v1 != 0xffff) {
-        sub_1456dd5f0(((struct s_1456dd5f0_0 *)(*(uint64_u *)&g_1498d4b30)), v1);
+        sub_1456dd5f0(*(uint64_u *)&g_1498d4b30, v1);
         this->f0xc_16 = 0xffff;
     }
     v2 = (void *)this->f0x10_64;
@@ -36,39 +36,41 @@ void class_1462fd890::sub_1456dd530()
         v4 = this->f0x4c_32;
         if (v4 != 0) {
             v5 = (void *)this->f0x50_64;
-            v6 = 0;
+            v6 = (uint64_t)v4 << 3;
+            v7 = 0;
             for (;;) {
-                v7 = *(uint64_u *)(((char *)(v5)) + v6);
-                if (v7 != -1) {
-                    v8 = (void *)this->f0x10_64;
-                    VCALL(v8, 18)(v8, v7);
+                v8 = *(uint64_u *)(v5 + v7);
+                if (v8 != -1) {
+                    v9 = (void *)this->f0x10_64;
+                    VCALL(v9, 18)(v9, v8);
                 }
-                v6 = v6 + 8;
-                if ((uint64_t)v4 << 3 == v6) break;
+                v7 = v7 + 8;
+                if (v6 == v7) break;
             }
         }
         this->f0x10_64 = 0;
     }
     this->f0x4c_32 = 0;
-    v9 = this->f0x50_64;
-    if (v9 != 0) {
-        sub_144d9c130(v9);
+    v10 = this->f0x50_64;
+    if (v10 != 0) {
+        sub_144d9c130(v10);
     }
     this->f0x48_32 = 0;
     this->f0x50_64 = 0;
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 56))); return;
+    sub_1403c9020((void *)this + 56); return;
 }
 
 void sub_1456dd5f0(struct s_1456dd5f0_0 *a1, uint16_t a2)
 {
-    uint64_t v1;
+    uint16_t v1;
+    uint64_t v2;
 
-    a1->f0x2_16 = a1->f0x2_16 - 1;
+    v1 = atomic_add16((uint64_t)&a1->f0x2_16, 0xffff);
     if (a2 < 1000) {
-        v1 = ((uint32_t)a2 << 3) + a1->f0x10_64;
+        v2 = ((uint32_t)a2 << 3) + a1->f0x10_64;
     } else {
-        v1 = ((uint64_t)((uint32_t)a2 - 1000) << 3) + a1->f0x20_64;
+        v2 = ((uint64_t)((uint32_t)a2 - 1000) << 3) + a1->f0x20_64;
     }
-    *(uint64_u *)v1 = 0;
+    *(uint64_u *)v2 = 0;
     return;
 }

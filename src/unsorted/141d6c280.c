@@ -15,12 +15,12 @@ void sub_141d6c280(void)
 {
     struct s_141d6c280_32 *v1;
     int32_t v2;
-    uint64_t v3, v5, v7, v8;
-    int64_t v4;
-    struct s_141d6c280_33 *v6;
-    uint32_t v9;
-    void *v10;
-    struct s_141d6c280_34 *v11;
+    uint64_t v3, v5, v8, v9;
+    int64_t v4, v6;
+    struct s_141d6c280_33 *v7;
+    uint32_t v10;
+    void *v11;
+    struct s_141d6c280_34 *v12;
     uint8_t local_d8[32];
     uint8_t local_b8[32];
     uint8_t local_98[32];
@@ -46,40 +46,41 @@ void sub_141d6c280(void)
     v4 = v3 + 1;
     v5 = (v3 << 6) + (v3 << 7);
     for (;;) {
+        v6 = v4 - 1;
         if (v4 < 2) {
-            v6 = (void *)v1 + 96;
+            v7 = (void *)v1 + 96;
             break;
         }
-        v7 = v1->f0x8_64;
-        v8 = v5 - 192;
-        if (*(uint32_u *)(v7 + v5 - 48) == 318) {
-            v6 = (struct s_141d6c280_33 *)(v7 + v8);
+        v8 = v1->f0x8_64;
+        v9 = v5 - 192;
+        if (*(uint32_u *)(v8 + v5 - 48) == 318) {
+            v7 = (struct s_141d6c280_33 *)(v8 + v9);
             break;
         }
-        v4 = v4 - 1;
-        v5 = v8;
+        v4 = v6;
+        v5 = v9;
     }
     sub_1403c9020(local_58);
-    if (v6->f0x94_32 != -1) {
-        sub_145b52910(*(uint64_u *)&g_14abcd240, v6);
+    if (v7->f0x94_32 != -1) {
+        sub_145b52910(*(uint64_u *)&g_14abcd240, v7);
     }
-    v9 = *(uint32_u *)&g_14a9e7c20;
-    if (v9 == 0) {
-        v10 = NULL;
+    v10 = *(uint32_u *)&g_14a9e7c20;
+    if (v10 == 0) {
+        v11 = NULL;
     } else {
-        v11 = *(ptr_u *)(*(uint64_u *)&g_14a9e7c18 + ((0xe4df46d5 % (uint64_t)v9) << 3));
+        v12 = *(ptr_u *)(*(uint64_u *)&g_14a9e7c18 + ((0xe4df46d5 % (uint64_t)v10) << 3));
         for (;;) {
-            if (v11 == NULL) {
-                v10 = NULL;
+            if (v12 == NULL) {
+                v11 = NULL;
                 break;
             }
-            if (v11->f0x0_32 == 0xe4df46d5) {
-                v10 = (void *)v11 + 4;
+            if (v12->f0x0_32 == 0xe4df46d5) {
+                v11 = (void *)v12 + 4;
                 break;
             }
-            v11 = (struct s_141d6c280_34 *)v11->f0x108_64;
+            v12 = (struct s_141d6c280_34 *)v12->f0x108_64;
         }
     }
-    *(ptr_u *)&g_14a9e7c10 = v10;
+    *(ptr_u *)&g_14a9e7c10 = v11;
     return;
 }

@@ -16,6 +16,7 @@ int32_t sub_142bc8420(void *a1)
     uint64_t rbx;
     bool v1;
     struct s_145b14230_0 *v2;
+    uint32_t v3;
     uint8_t local_238[8];
     uint8_t local_230[20];
     uint8_t local_218[512];
@@ -29,10 +30,11 @@ int32_t sub_142bc8420(void *a1)
     v1 = *(uint8_t *)&g_147bdf538 != 0;
     if (v1) {
         v2 = *(ptr_u *)&g_147bdf4c0;
+        v3 = (rbx & 0xffffffffffffff00) | (uint8_t)v1;
         *(ptr_u *)&g_14800a0f0 = v2;
         sub_145b14230(v2);
         sub_145bd8bb0();
-        return (rbx & 0xffffffffffffff00) | (uint8_t)v1;
+        return v3;
     }
     __trap("bp");
 }

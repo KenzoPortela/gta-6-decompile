@@ -60,6 +60,8 @@ struct class_1462e68f0;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1402112f0_0;
+#define s_1456cb340_16 class_146416900
+struct class_146416900;
 struct s_1400016d0_33;
 struct s_1402112f0_0;
 struct s_1456cb8f0_0;
@@ -74,7 +76,7 @@ int8_t sub_1456cb280(uint32_t a1);
 void sub_1456cb2a0(struct s_1400bd870_0 *a1, struct s_1400bd860_0 *a2, float a3, float a4, uint8_t a5);
 void sub_1456cb650(struct s_1405b28d0_1 *a1, struct s_1456cb650_1 *a2);
 void sub_1456cb7e0(struct s_1456cb7e0_0 *a1, uint32_t a2, uint8_t a3);
-int8_t sub_1456cb8f0(struct s_1456cb8f0_0 *a1);
+void sub_1456cb8f0(struct s_1456cb8f0_0 *a1);
 
 #ifdef __cplusplus
 }

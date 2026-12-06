@@ -24,7 +24,7 @@ struct s_141431760_1;
 struct s_14132fc50_39;
 struct s_140179e90_34;
 
-uint64_t sub_141431740(void *a1, struct s_141431760_1 *a2, uint32_t a3, struct s_141431760_3 *a4, uint64_t a5);
+int64_t sub_141431740(void *a1, struct s_141431760_1 *a2, uint32_t a3, struct s_141431760_3 *a4, uint64_t a5);
 int64_t sub_141431760(void *a1, struct s_141431760_1 *a2, uint32_t a3, struct s_141431760_3 *a4, uint64_t a5, uint8_t a6);
 int32_t sub_141431c80(struct s_141431c80_0 *a1, uint32_t a2, uint32_t a3, void *a4, uint8_t a5, uint8_t a6, uint8_t a7, uint64_t a8, uint16_t a9);
 

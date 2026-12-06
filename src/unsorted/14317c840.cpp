@@ -17,7 +17,7 @@ void class_1463cf2e0::vf4(struct s_140001440_32 *a2)
     if (this->f0x20_32 == 0) {
         return;
     }
-    v1 = ((struct s_140047d40_32 *)(*(ptr_u *)(((char *)(sub_144f12500(a2->f0x9c_32))) + 2000)));
+    v1 = *(ptr_u *)(sub_144f12500(a2->f0x9c_32) + 2000);
     if (v1 != NULL) {
         if (v1->f0x44_32 != 0) {
             v2 = this->f0x20_64;

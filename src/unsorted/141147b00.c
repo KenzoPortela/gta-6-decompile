@@ -26,7 +26,7 @@ int32_t sub_141147b00(struct s_141147b00_0 *a1)
     void *v5, *v19, *v21, *v24;
     struct s_141147b00_33 *v11;
     bool v14;
-    uint32_t v15, v17, v18, v27;
+    uint32_t v15, v17, v18, v27, v28;
     struct s_141147b00_34 *v16;
     struct s_141147b00_35 *v22;
     struct s_141147b00_36 *v25;
@@ -75,7 +75,8 @@ int32_t sub_141147b00(struct s_141147b00_0 *a1)
             v16 = *(ptr_u *)&g_14abb6918;
             v17 = v15 & 0x1ffff;
             v18 = *(uint32_u *)(v16->f0x28_64 + ((uint64_t)v17 << 2));
-            if ((~v18 & v16->f0x30_32) != 0 || (v18 & 0x7fe0000) != (v15 & 0xfffe0000)) goto continue_b16;
+            if ((~v18 & v16->f0x30_32) != 0) goto continue_b16;
+            if ((v18 & 0x7fe0000) != (v15 & 0xfffe0000)) goto continue_b16;
             v19 = (void *)v16->f0x0_64;
             if (v19 == NULL) goto continue_b16;
             v20 = v17 * v16->f0x8_32;
@@ -104,10 +105,9 @@ int32_t sub_141147b00(struct s_141147b00_0 *a1)
                     goto continue_b16;
                 }
             }
-            v27 = *(uint32_u *)&g_14a952bc8;
-            *(uint32_u *)&g_14a952bc8 = v27 + 1;
+            v27 = atomic_add32((uint64_t)&g_14a952bc8, 1);
             if (v27 > 255) {
-                *(uint32_u *)&g_14a952bc8 = *(uint32_u *)&g_14a952bc8 - 1;
+                v28 = atomic_add32((uint64_t)&g_14a952bc8, 0xffffffff);
             } else {
                 sub_14037cfd0(g_14a952bd0 + ((uint64_t)v27 << 5), v24, v5, v23);
             }

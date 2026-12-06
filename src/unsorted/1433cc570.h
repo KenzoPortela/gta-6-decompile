@@ -20,8 +20,8 @@ struct s_1433cc570_0;
 #define s_1433cc5a0_0 class_1462e6510
 struct class_1462e6510;
 
-void sub_1433cc570(struct s_1433cc570_0 *a1);
-void sub_1433cc5a0(struct s_1433cc5a0_0 *a1, void *a2, uint128_t a3);
+uint64_t sub_1433cc570(struct s_1433cc570_0 *a1);
+uint64_t sub_1433cc5a0(struct s_1433cc5a0_0 *a1, void *a2, uint128_t a3);
 
 #ifdef __cplusplus
 }

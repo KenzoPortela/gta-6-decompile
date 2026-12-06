@@ -10,7 +10,7 @@ void sub_1431413d0(struct s_145757840_0 *a1)
 {
     if (a1 != NULL) {
         sub_145757840(a1);
-        sub_144d9c130(a1); return;
+        sub_144d9c130(a1, 24); return;
     }
     return;
 }

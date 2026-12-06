@@ -3,21 +3,21 @@
 #include "unsorted/140d31730.h"
 #include "unsorted/140901c60.h"
 
-int32_t sub_140d31730(struct s_140d31730_0 *a1)
+void sub_140d31730(struct s_140d31730_0 *a1)
 {
     if (a1->f0xa0_32 != -1) {
         a1->f0xa0_32 = 0xffffffff;
     }
-    if (__builtin_expect(!!(a1->f0x40_32 != -1), 0)) {
+    if (a1->f0x40_32 != -1) {
         a1->f0x40_32 = 0xffffffff;
     }
-    if (__builtin_expect(!!(a1->f0x58_32 != 0), 0)) {
+    if (a1->f0x58_32 != 0) {
         a1->f0x58_32 = 0;
     }
-    if (__builtin_expect(!!(a1->f0x70_32 != 0), 0)) {
+    if (a1->f0x70_32 != 0) {
         a1->f0x70_32 = 0;
     }
-    if (__builtin_expect(!!(a1->f0x88_32 != 0), 0)) {
+    if (a1->f0x88_32 != 0) {
         a1->f0x88_32 = 0;
     }
     if (a1->f0x338_32 != 0) {
@@ -38,5 +38,5 @@ int32_t sub_140d31730(struct s_140d31730_0 *a1)
         a1->f0x350_32 = 0;
     }
     a1->f0x374_64 = 5;
-    return 0;
+    return;
 }

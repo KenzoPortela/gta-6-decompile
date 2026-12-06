@@ -38,9 +38,11 @@ void vf19(struct s_141bc2c90_1 *a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146366350) == 16, "");
 
+struct class_146366350;
+
 extern const uint8_t g_146366350[];
 
-void sub_142cc4cb0(void);
+struct class_146366350 *sub_142cc4cb0(void);
 
 #ifdef __cplusplus
 }

@@ -13,7 +13,7 @@ void sub_141d8ba50(void)
     if (v1 != NULL) {
         *(uint8_t *)&g_1492dfb88 = 0;
         sub_142eee900(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 208);
         *(uint64_u *)&g_1492dfb80 = 0;
     }
     return;
@@ -27,7 +27,7 @@ void sub_141d8ba90(void)
     if (v1 != NULL) {
         *(uint8_t *)&g_1492dfb98 = 0;
         sub_142eee520(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 184);
         *(uint64_u *)&g_1492dfb90 = 0;
         *(uint32_u *)&g_1492dfba4 = 0;
         *(uint32_u *)&g_1492dfbb4 = 0;

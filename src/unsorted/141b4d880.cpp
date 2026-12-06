@@ -12,16 +12,16 @@ struct class_1461e0480 *class_1461e0480::ctor()
     uint64_t v1;
     void *v2;
 
-    this->vt = ((struct class_1461e0480_vtbl *)((void *)&g_1461e0480));
+    this->vt = (void *)&g_1461e0480;
     v1 = 0x7440;
     do {
-        v2 = ((char *)((void *)this)) + v1;
+        v2 = (void *)this + v1;
         ((struct class_1461e0340 *)((struct class_1461e0340 *)v2))->ctor_2();
-        *(uint64_u *)(((char *)(v2)) + 56) = 0;
+        *(uint64_u *)(v2 + 56) = 0;
         *(ptr_u *)v2 = (void *)&g_1461e0360;
         v1 = v1 + 64;
     } while (v1 != 0xda40);
-    sub_145861c40(((struct s_1424751f0_0 *)(((char *)((void *)this)) + 0x121b0)));
+    sub_145861c40((void *)this + 0x121b0);
     this->f0x12295_8 = 4;
     this->sub_141b4d8f0(__noarg);
     return this;

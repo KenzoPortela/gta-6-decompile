@@ -31,7 +31,7 @@ struct class_14655c560 *class_14655c560__deleting_dtor(struct class_14655c560 *s
     self->f0x28_64 = 0;
     self->f0x30_32 = 0;
     if ((uint32_t)a2 != 0) {
-        sub_144d9c130(self);
+        sub_144d9c130(self, 144);
     }
     return self;
 }

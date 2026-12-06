@@ -12,7 +12,7 @@ void sub_140dab6f0(void *a1, uint32_t a2)
         __trap("bp");
     }
     v1 = (void *)sub_144efc9f0(*(uint64_u *)&g_1498d4b30, a2);
-    if ((uint16_t)VCALL(v1, 122)(v1)   != 0) {
+    if (((uint16_t (*)(FD_ANYARGS))VCALL(v1, 122))(v1)   != 0) {
         *(uint128_u *)(a1 + 16) = 0;
         return;
     }

@@ -24,7 +24,7 @@ extern "C" {
 #define s_14571eb00_34 s_1400b6b50_32
 #define s_14571ec20_36 s_14003aff0_32
 #define s_14571efd0_32 s_1400699b0_34
-#define s_14571efd0_35 s_140003ab0_36
+#define s_14571efd0_35 s_140001140_32
 
 struct s_14571eb00_32 {
     uint8_t _pad_0x0[336];
@@ -44,14 +44,14 @@ struct s_14041fc70_0;
 
 extern const uint8_t g_14663fd18[];
 
-void sub_14571e570(struct s_14571e570_0 *a1);
+uint64_t sub_14571e570(struct s_14571e570_0 *a1);
 void sub_14571e5e0(void *a1, uint64_t a2, void *a3, uint64_t a4);
 void sub_14571e6a0(void *a1, uint64_t a2);
 void sub_14571e6e0(void *a1, void *a2, void *a3);
 void sub_14571eb00(struct s_14571eb00_0 *a1);
 void sub_14571ec20(struct s_14571ec20_0 *a1, struct s_14571ec20_1 *a2);
-void sub_14571ef40(void *a1, uint32_t a2, uint64_t a3);
-void sub_14571ef90(void *a1, void *a2, ...);
+uint64_t sub_14571ef40(void *a1, uint32_t a2, uint64_t a3);
+uint64_t sub_14571ef90(void *a1, void *a2, ...);
 void sub_14571efd0(void *a1, struct s_14571efd0_1 *a2, uint64_t a3, struct s_14571efd0_3 *a4, uint64_t a5);
 
 #ifdef __cplusplus

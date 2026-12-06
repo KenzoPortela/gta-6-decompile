@@ -76,10 +76,11 @@ void *sub_14149e750(struct s_14149e750_0 *a1, uint32_t a2, uint64_t a3)
 void *sub_14149e820(uint32_t a1, struct s_14149e820_1 *a2, struct s_14149e820_2 *a3)
 {
     struct s_14149e820_32 *v1;
-    uint64_t v2, v7, v8, v12;
+    int64_t v2;
     uint8_t v3;
     uint32_t v4, v5;
     void *v6;
+    uint64_t v7, v8, v12;
     uint16_t v9, v10, v11;
 
     if ((*(uint8_t *)&g_14aa31c52 == 0 && (a3 == NULL || (a3->f0x396_8 & 0x40) == 0)) || *(uint8_t *)&g_149e68a1c != 1) {

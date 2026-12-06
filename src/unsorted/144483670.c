@@ -10,8 +10,9 @@ uint128_t sub_144483670(uint32_t a1, uint8_t a2)
     struct s_144483670_32 *v2;
     uint16_t v3;
     bool v5;
-    uint128_t v6;
-    void *v7;
+    uint8_t v6;
+    uint128_t v7;
+    void *v8;
 
     v1 = a1 & 0xffff;
     if (v1 == 0xffff || v1 > 4799) {
@@ -23,22 +24,23 @@ uint128_t sub_144483670(uint32_t a1, uint8_t a2)
     }
     v3 = v2->f0x8_16;
     v4 = a1 >> 16;
-    v5 = v2->f0x48_16 != 0;
+    v5 = v3 != 0;
+    v6 = v2->f0x48_16 != 0;
     if (v4 >= v3) {
         return 0xbf800000;
     }
-    if (((v3 != 0) | v5) == 0) {
-        v6 = 0xbf800000;
+    if ((v5 | v6) == 0) {
+        v7 = 0xbf800000;
     } else {
-        v7 = (void *)v2->f0x0_64;
-        if (v7 == NULL) {
-            v6 = 0xbf800000;
+        v8 = (void *)v2->f0x0_64;
+        if (v8 == NULL) {
+            v7 = 0xbf800000;
         } else {
-            __unknown("unlifted vcvtph2ps",   *(uint32_u *)(v7 + (uint64_t)v4 * 52 + 36),   &v6);
+            __unknown("unlifted vcvtph2ps",   *(uint32_u *)(v8 + (uint64_t)v4 * 52 + 36),   &v7);
             if (a2 != 0) {
-                return sub_14127b340(v6);
+                return sub_14127b340(v7);
             }
         }
     }
-    return v6;
+    return v7;
 }

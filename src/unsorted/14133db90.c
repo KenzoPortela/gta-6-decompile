@@ -43,7 +43,7 @@ void sub_14133dc30(void *a1)
 
     if (a1 != NULL) {
         local_1 = 1;
-        sub_1401272f0(a1 + 16, &local_1);
+        sub_1401272f0(a1 + 16);
     }
     return;
 }

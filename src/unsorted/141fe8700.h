@@ -20,9 +20,11 @@ void * vf3(void *a2, struct s_14003d080_35 *a3);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463acd30) == 32, "");
 
+struct class_1463acd30;
+
 extern const uint8_t g_1463acd30[];
 
-void sub_141fe8700(void);
+struct class_1463acd30 *sub_141fe8700(void);
 
 #ifdef __cplusplus
 }

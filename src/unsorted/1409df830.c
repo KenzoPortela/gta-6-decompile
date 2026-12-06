@@ -21,11 +21,11 @@ void sub_1409df830(struct s_1409df830_0 *a1)
     }
     v2 = a1->f0x38_64;
     if (v2 != 0) {
-        sub_144d9c130(v2);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 56);
     }
     v3 = (struct s_14025d693_0 *)a1->f0x70_64;
     if (v3 != NULL) {
         sub_14025d693(v3);
     }
-    sub_144d9c130(a1); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 120); return;
 }

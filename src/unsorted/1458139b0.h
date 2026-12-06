@@ -18,8 +18,8 @@ struct class_1461fd800;
 #define s_1458139b0_0 class_146535860
 struct class_146535860;
 
-void sub_1458139b0(struct s_1458139b0_0 *a1);
-void sub_1458139e0(struct s_140054d50_0 *a1, void *a2);
+int32_t sub_1458139b0(struct s_1458139b0_0 *a1);
+int32_t sub_1458139e0(struct s_140054d50_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

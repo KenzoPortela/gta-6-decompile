@@ -83,7 +83,7 @@ void sub_140a4f3e0(struct class_14665a4f0 *a1, struct s_140a4f3e0_1 *a2)
                     if (v5) {
                         v6 = 0;
                     } else {
-                        v7 = (struct s_140a4f3e0_36 *)sub_145311f50(a2->f0x9c_32);
+                        v7 = (struct s_140a4f3e0_36 *)sub_145311f50(a2->f0x9c_32, 98);
                         if (v7 == NULL) {
                             v6 = 0;
                         } else {
@@ -200,40 +200,42 @@ void sub_140a4f3e0(struct class_14665a4f0 *a1, struct s_140a4f3e0_1 *a2)
                             v38 = (struct s_140a4f3e0_44 *)sub_14096f9f0(v3, v37);
                             if (v38 != NULL) {
                                 v39 = v38->f0x60_32;
-                                if (v39 <= 19 && ((uint32_t)0xc0005 >> (v39 & 0x1f)) & 1) {
-                                    *(ptr_u *)local_148 = local_98;
-                                    *(ptr_u *)&local_148[8] = (void *)sub_144690740;
-                                    *(ptr_u *)local_98 = v38;
-                                    *(ptr_u *)&local_148[16] = (void *)sub_1401167b0;
-                                    *(ptr_u *)&local_148[24] = (void *)sub_140004380;
-                                    sub_1402e5b80(4, local_148);
-                                    a1->f0x9f9_8 = a1->f0x9f9_8 | 0x40;
-                                    if (v5) goto L_b7;
-                                    v40 = v1->f0x1880_64;
-                                    if (v40 == 0) goto L_b3;
-                                    v41 = *(uint128_t *)((void *)v3 + 80);
-                                    v42 = v3->f0x54_32;
-                                    sub_1406e5a30(sub_144e63d10(a2->f0x9c_32) + 1600, &local_b8);
-                                    v43 = v_fmuladd32x4(v41, u128(0x3ecccccd3ecccccd, 0x3ecccccd3ecccccd), local_b8);
-                                    v44 = atan2f(v41 ^ u128(0x8000000080000000, 0x8000000080000000), v42);
-                                    v45 = a2->f0xa0_32;
-                                    v46 = sub_144d9d7a0((uint16_t)v45, v45 >> 16);
-                                    *(uint128_t *)local_148 = v43;
-                                    *(ptr_u *)local_98 = local_148;
-                                    *(ptr_u *)&local_98[8] = (void *)sub_144690750;
-                                    *(uint128_t *)&local_148[16] = 0;
-                                    *(uint32_u *)&local_148[32] = v44;
-                                    *(ptr_u *)&local_98[16] = (void *)sub_1424eb140;
-                                    *(ptr_u *)&local_98[24] = (void *)sub_140004380;
-                                    *(uint64_u *)&local_148[36] = 0x23fc00000;
-                                    *(uint64_u *)&local_148[44] = 2;
-                                    *(uint16_u *)&local_148[52] = 0;
-                                    *(uint8_t *)&local_148[54] = v46;
-                                    *(uint8_t *)&local_148[55] = v6;
-                                    *(uint8_t *)&local_148[56] = 1;
-                                    *(uint64_u *)&local_148[64] = v40;
-                                    sub_1402e5b80(4, local_98);
-                                    goto L_b3;
+                                if (v39 <= 19) {
+                                    if (((uint32_t)0xc0005 >> (v39 & 0x1f)) & 1) {
+                                        *(ptr_u *)local_148 = local_98;
+                                        *(ptr_u *)&local_148[8] = (void *)sub_144690740;
+                                        *(ptr_u *)local_98 = v38;
+                                        *(ptr_u *)&local_148[16] = (void *)sub_1401167b0;
+                                        *(ptr_u *)&local_148[24] = (void *)sub_140004380;
+                                        sub_1402e5b80(4, local_148);
+                                        a1->f0x9f9_8 = a1->f0x9f9_8 | 0x40;
+                                        if (v5) goto L_b7;
+                                        v40 = v1->f0x1880_64;
+                                        if (v40 == 0) goto L_b3;
+                                        v41 = *(uint128_t *)((void *)v3 + 80);
+                                        v42 = v3->f0x54_32;
+                                        sub_1406e5a30(sub_144e63d10(a2->f0x9c_32) + 1600, &local_b8);
+                                        v43 = v_fmuladd32x4(v41, u128(0x3ecccccd3ecccccd, 0x3ecccccd3ecccccd), local_b8);
+                                        v44 = atan2f(v41 ^ u128(0x8000000080000000, 0x8000000080000000), v42);
+                                        v45 = a2->f0xa0_32;
+                                        v46 = sub_144d9d7a0((uint16_t)v45, v45 >> 16);
+                                        *(uint128_t *)local_148 = v43;
+                                        *(ptr_u *)local_98 = local_148;
+                                        *(ptr_u *)&local_98[8] = (void *)sub_144690750;
+                                        *(uint128_t *)&local_148[16] = 0;
+                                        *(uint32_u *)&local_148[32] = v44;
+                                        *(ptr_u *)&local_98[16] = (void *)sub_1424eb140;
+                                        *(ptr_u *)&local_98[24] = (void *)sub_140004380;
+                                        *(uint64_u *)&local_148[36] = 0x23fc00000;
+                                        *(uint64_u *)&local_148[44] = 2;
+                                        *(uint16_u *)&local_148[52] = 0;
+                                        *(uint8_t *)&local_148[54] = v46;
+                                        *(uint8_t *)&local_148[55] = v6;
+                                        *(uint8_t *)&local_148[56] = 1;
+                                        *(uint64_u *)&local_148[64] = v40;
+                                        sub_1402e5b80(4, local_98);
+                                        goto L_b3;
+                                    }
                                 }
                             }
                         }

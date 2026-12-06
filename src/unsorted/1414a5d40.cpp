@@ -17,10 +17,10 @@ int32_t class_1465f9580::vf6(void *a2)
         v2 = v1;
     } else if (sub_145181df0(this->f0x7c_16) == 0) {
         v2 = 0xffffffff;
-    } else if (*(uint64_u *)(((char *)(sub_145181df0(this->f0x7c_16))) + 208) == 0) {
+    } else if (*(uint64_u *)(sub_145181df0(this->f0x7c_16) + 208) == 0) {
         v2 = 0xffffffff;
     } else {
-        v2 = (uint32_t)sub_1414a5de0(((struct s_1414a5de0_0 *)(*(uint64_u *)(((char *)(sub_145181df0(this->f0x7c_16))) + 208))));
+        v2 = (uint32_t)sub_1414a5de0(*(uint64_u *)(sub_145181df0(this->f0x7c_16) + 208));
     }
     v3 = (struct s_1414a5d40_34 *)sub_145181df0(this->f0x7c_16);
     if (v3 == NULL) {
@@ -43,10 +43,10 @@ int32_t class_1465f9580::vf6(void *a2)
 int32_t sub_1414a5de0(struct s_1414a5de0_0 *a1)
 {
     uint32_t v1, v2;
-    float v3;
-    uint64_t v4;
-    void *v5;
-    int32_t v6;
+    uint64_t v3, v5;
+    float v4;
+    void *v6;
+    int32_t v7;
 
     if (a1 == NULL) {
         v1 = 0xffffffff;
@@ -55,15 +55,16 @@ int32_t sub_1414a5de0(struct s_1414a5de0_0 *a1)
         if (v2 == 0) {
             v1 = 0xffffffff;
         } else {
-            v3 = (float)(int32_t)(uint32_t)a1->f0x19_8;
-            v4 = 0;
+            v3 = (uint64_t)v2 << 4;
+            v4 = (float)(int32_t)(uint32_t)a1->f0x19_8;
+            v5 = 0;
             v1 = 0xffffffff;
             do {
-                v5 = ((char *)((void *)a1)) + v4;
-                v6 = f32_to_i64_trunc(f32_round_floor((float)(int64_t)(uint64_t)*(uint32_u *)(((char *)(v5)) + 16) * 1000.0f / ((float)(int32_t)(uint32_t)*(uint16_u *)(((char *)(v5)) + 22) * v3)));
-                v1 = (int32_t)v1 > v6 ? v1 : (uint32_t)v6;
-                v4 = v4 + 16;
-            } while ((uint64_t)v2 << 4 != v4);
+                v6 = (void *)a1 + v5;
+                v7 = f32_to_i64_trunc(f32_round_floor((float)(int64_t)(uint64_t)*(uint32_u *)(v6 + 16) * 1000.0f / ((float)(int32_t)(uint32_t)*(uint16_u *)(v6 + 22) * v4)));
+                v1 = (int32_t)v1 > v7 ? v1 : (uint32_t)v7;
+                v5 = v5 + 16;
+            } while (v3 != v5);
         }
     }
     return v1;

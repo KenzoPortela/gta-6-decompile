@@ -14,7 +14,7 @@
 #include "unsorted/145e8eaf0.h"
 #include "unsorted/145e8eb50.h"
 
-void sub_145bddbb0(void)
+int32_t sub_145bddbb0(void)
 {
     uint64_t v1;
 
@@ -55,5 +55,5 @@ void sub_145bddbb0(void)
     ((struct class_1466e2720 *)((struct class_1466e2720 *)&g_14a95e078))->ctor();
     atexit(sub_144bb78f0);
     *(uint128_u *)&g_14a95e098 = 0;
-    atexit(sub_144bb7900); return;
+    return atexit(sub_144bb7900);
 }

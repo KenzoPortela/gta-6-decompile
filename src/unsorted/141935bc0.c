@@ -105,7 +105,7 @@ L_b13:
 int32_t sub_141935d90(uint32_t a1, struct s_141935d90_1 *a2)
 {
     uint64_t rbx;
-    uint32_t v1, v4;
+    uint32_t v1, v4, v9;
     struct s_141935d90_32 *v2;
     uint64_t v3, v5, v6, v7, v8;
 
@@ -141,11 +141,12 @@ int32_t sub_141935d90(uint32_t a1, struct s_141935d90_1 *a2)
         return 0;
     }
     v7 = sub_1450e52e0(v6 + 16, 45);
-    v8 = sub_144dc06c0((uint32_t)v7);
+    v8 = sub_144dc06c0((uint32_t)v7, 45);
+    v9 = (rbx & 0xffffffffffffff00) | 1;
     if ((uint32_t)v8 <= *(uint32_u *)&g_14a94b450) {
         return 0;
     }
-    return (rbx & 0xffffffffffffff00) | 1;
+    return v9;
 }
 
 void sub_141935e60(void *a1, struct s_141935e60_1 *a2, struct s_141935e60_2 *a3)

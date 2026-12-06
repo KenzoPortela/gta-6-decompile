@@ -52,7 +52,7 @@ void sub_144e6cdc0(void *a1, uint16_t a2, uint32_t a3, uint64_t a4);
 void *sub_144e6cdd0(void);
 void sub_144e6cdf0(void *a1, uint16_t a2, uint32_t a3, uint64_t a4);
 uint64_t sub_144e6ce20(uint8_t a1, struct s_144e6ce20_1 *a2);
-void class_1466d0d20__vf10(uint64_t a1, struct s_144e6ce60_1 *a2);
+uint64_t class_1466d0d20__vf10(uint64_t a1, struct s_144e6ce60_1 *a2);
 void *sub_144e6ce90(struct s_144e6ce90_0 *a1);
 
 #ifdef __cplusplus

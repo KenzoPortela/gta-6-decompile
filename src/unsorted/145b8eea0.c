@@ -5,15 +5,12 @@
 #include "unsorted/141044b60.h"
 #include "unsorted/1457e60a0.h"
 
-uint128_t sub_145b8eea0(void)
+void sub_145b8eea0(void)
 {
-    uint128_t v1;
-
     *(uint32_u *)&g_147c32240 = 0x41a00000;
     *(uint32_u *)&g_147c32248 = 0x45fa0000;
-    v1 = sub_145b8ef60(1909.8593f);
-    *(uint32_u *)&g_147c32244 = v1;
-    return v1;
+    *(uint32_u *)&g_147c32244 = (uint32_t)sub_145b8ef60(1909.8593f);
+    return;
 }
 
 struct s_145b8eee0_0 *sub_145b8eee0(struct s_145b8eee0_0 *a1)

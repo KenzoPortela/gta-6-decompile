@@ -111,7 +111,7 @@ struct class_146352350 { union { struct class_146352350_vtbl *vt; uint64_t f0x0_
 struct class_146352350 * ctor(); struct class_146352350 * deleting_dtor(uint32_t a2); void dtor();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146352350) == 1040, "");
+_Static_assert(sizeof(struct class_146352350) == 1640, "");
 #define FD_FIELDS_class_146392050 FD_FIELDS_class_1463fa7c0
 struct class_146392050 { union { struct class_146392050_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146392050 
 #ifdef __cplusplus
@@ -284,7 +284,7 @@ int32_t sub_142d04660(struct s_142d04660_0 *a1);
 void sub_142d046e0(struct s_142d046e0_0 *a1);
 int32_t sub_142d047d0(struct s_142d047d0_0 *a1);
 float sub_142d04820(struct s_142d04820_0 *a1);
-uint64_t sub_142d04870(struct s_142d04870_0 *a1, uint128_t a2, struct s_142d04870_2 *a3);
+void sub_142d04870(struct s_142d04870_0 *a1, uint128_t a2, struct s_142d04870_2 *a3);
 uint128_t sub_142d04950(uint128_t a1);
 void sub_142d04970(struct s_142d04970_0 *a1, void *a2);
 int8_t sub_142d04a30(struct s_142d04a30_0 *a1, void *a2);
@@ -292,13 +292,13 @@ int8_t sub_142d04a90(struct s_142d04a90_0 *a1, struct s_142d04a90_1 *a2, struct 
 int8_t sub_142d04b10(struct s_142d04b10_0 *a1, void *a2, struct s_142d04b10_2 *a3);
 int32_t sub_142d04c70(uint32_t a1, struct s_142d04da0_0 *a2);
 void sub_142d04ce0(uint128_t a1, uint32_t a2);
-float sub_142d04d20(void *a1);
+void sub_142d04d20(void *a1);
 uint128_t sub_142d04d60(void *a1, uint32_t a2);
 int32_t sub_142d04da0(struct s_142d04da0_0 *a1);
 int8_t sub_142d04e80(struct s_142d04e80_0 *a1, void *a2, void *a3);
-int32_t sub_142d05080(struct s_142d05080_0 *a1);
-uint128_t sub_142d05290(struct s_144fb8980_0 *a1, void *a2, uint128_t a3);
-uint128_t sub_142d05330(struct s_142d05330_0 *a1, void *a2, void *a3);
+void sub_142d05080(struct s_142d05080_0 *a1);
+void sub_142d05290(struct s_144fb8980_0 *a1, void *a2, uint128_t a3);
+void sub_142d05330(struct s_142d05330_0 *a1, void *a2, void *a3);
 void sub_142d053a0(struct s_142d05330_0 *a1, void *a2, void *a3, void *a4);
 float sub_142d053f0(struct s_142d053f0_0 *a1);
 int32_t sub_142d05450(struct s_142d05450_0 *a1);

@@ -1,34 +1,19 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14320a0d0.h"
-#include "unsorted/140006c10.h"
 #include "unsorted/140007210.h"
 #include "unsorted/14004ca20.h"
 #include "unsorted/14027f120.h"
 #include "unsorted/144e6d7e0.h"
 
-float sub_14320a0d0(struct s_14320a0d0_0 *a1)
+void sub_14320a0d0(struct s_14320a0d0_0 *a1)
 {
-    uint32_t v1;
-    struct s_14320a0d0_32 *v2;
-    struct s_14320a0d0_33 *v3;
+    struct s_14320a0d0_32 *v1;
 
-    if (a1 == NULL) {
-        v1 = 0x3e4ccccd;
-    } else {
-        v2 = (struct s_14320a0d0_32 *)a1->f0xed0_64;
-        if (v2 == NULL) {
-            v1 = 0x3e4ccccd;
-        } else {
-            v3 = (struct s_14320a0d0_33 *)v2->f0x50_64;
-            if (v3 == NULL) {
-                v1 = 0x3e4ccccd;
-            } else {
-                v1 = v3->f0xc_32;
-            }
-        }
+    if (a1 != NULL) {
+        v1 = (struct s_14320a0d0_32 *)a1->f0xed0_64;
     }
-    return as_f32(v1);
+    return;
 }
 
 void sub_14320a100(struct s_14320a100_0 *a1)

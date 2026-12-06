@@ -15,8 +15,7 @@ uint64_t sub_141d4a290(struct s_141d4a290_0 *a1)
         sub_1441d4360((void *)a1 + 96);
     }
     a1->f0x64_32 = 0;
-    v1 = a1->f0x60_32;
-    a1->f0x60_32 = 0;
+    v1 = atomic_xchg32((uint64_t)&a1->f0x60_32, 0);
     v2 = (struct s_14190a010_0 *)a1->f0x58_64;
     if (v2 == NULL) {
         v3 = v1;

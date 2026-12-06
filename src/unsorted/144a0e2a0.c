@@ -9,6 +9,7 @@ int8_t sub_144a0e2a0(struct s_144a0e2a0_0 *a1, uint32_t a2)
     uint64_t rax;
     uint32_t v1, v2, v3;
     struct s_144a0e2a0_32 *v4;
+    uint8_t v5;
 
     v1 = a1->f0x250_32;
     v2 = a1->f0x254_32;
@@ -29,8 +30,9 @@ int8_t sub_144a0e2a0(struct s_144a0e2a0_0 *a1, uint32_t a2)
         if (v4 == NULL) {
             v3 = v1;
         } else {
+            v5 = 1;
             if ((v4->f0x10_8 & 2) != 0) {
-                return 1;
+                return v5;
             }
             v3 = v1;
         }

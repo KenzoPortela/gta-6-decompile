@@ -8,9 +8,10 @@
 #include "unsorted/140c3be70.h"
 #include "unsorted/144da31b0.h"
 
-void sub_144ff46f0(struct s_144ff46f0_0 *a1)
+int32_t sub_144ff46f0(struct s_144ff46f0_0 *a1)
 {
     struct s_1409519a0_0 *v1;
+    uint32_t v2;
 
     v1 = (struct s_1409519a0_0 *)sub_144da31b0((void *)a1 + 16);
     if (v1 != NULL) {
@@ -20,8 +21,9 @@ void sub_144ff46f0(struct s_144ff46f0_0 *a1)
         sub_1408925f0((void *)a1 + 8);
         a1->f0x8_64 = 0;
     }
-    a1->f0x18_64 = (uint64_t)*(uint32_u *)&g_14ab4344c | 0xffffffff00000000;
+    v2 = *(uint32_u *)&g_14ab4344c;
+    a1->f0x18_64 = (uint64_t)v2 | 0xffffffff00000000;
     a1->f0x0_64 = 0;
     a1->f0x20_16 = 0;
-    return;
+    return v2;
 }

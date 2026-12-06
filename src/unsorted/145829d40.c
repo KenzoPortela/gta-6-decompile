@@ -7,12 +7,12 @@
 uint64_t sub_145829d40(void)
 {
     if (*(uint64_u *)&g_149fedc40 != 0) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_145829d60)();
+        return sub_145829d60();
     }
     return 0;
 }
 
-void sub_145829d60(void)
+void *sub_145829d60(void)
 {
     void *v1;
 
@@ -20,7 +20,7 @@ void sub_145829d60(void)
     if (v1 != NULL) {
         sub_145829d90(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_145829d90(void *a1)

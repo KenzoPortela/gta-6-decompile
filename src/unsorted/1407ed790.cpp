@@ -126,7 +126,7 @@ L_b19:
         }
     }
     v15 = (struct s_1407ed7d0_37 *)sub_1429260b0(v1);
-    if (__builtin_expect(!!(v11 || v6 || v15 == NULL), 0)) {
+    if (v11 || v6 || v15 == NULL) {
         return (uint64_t)v1;
     }
     v16 = ((char *)((void *)v5)) + 48;
@@ -148,13 +148,13 @@ L_b19:
     *(ptr_u *)&local_258[32] = a2;
     *(uint64_u *)&local_298[40] = 0;
     v20 = (uint32_t)sub_1453325c0(((struct s_1453325c0_0 *)(((char *)((void *)v4)) + 16)), ((struct s_1453325c0_1 *)(local_258)), ((struct s_1453325c0_2 *)(local_298)));
-    if (__builtin_expect(!!(v20 == 0), 1)) {
+    if (v20 == 0) {
         return (uint64_t)v1;
     }
     ((struct class_1465f4440 *)((struct class_1465f4440 *)local_258))->ctor_2();
     sub_1456da340(((struct class_1465f4440 *)(local_258)), ((struct s_14098c0e0_32 *)(v15->f0x8_64)));
     v21 = *(uint32_u *)(*(uint64_u *)(v15->f0x8_64 + 64) + 312);
-    if (__builtin_expect(!!(v21 <= 1023), 1)) {
+    if (v21 <= 1023) {
         ((struct class_1465f4440 *)((struct class_1465f4440 *)local_258))->dtor();
         return (uint64_t)v1;
     }
@@ -203,7 +203,7 @@ L_b19:
     return (uint64_t)v1;
 }
 
-int32_t sub_1407edc70(struct s_1407edc70_0 *a1)
+void sub_1407edc70(struct s_1407edc70_0 *a1)
 {
     a1->f0xe0_32 = 4;
     a1->f0x0_64 = 0;
@@ -222,7 +222,7 @@ int32_t sub_1407edc70(struct s_1407edc70_0 *a1)
     a1->f0xb0_32 = 0x7f7fffff;
     *(v256_u *)(((char *)((void *)a1)) + 184) = v256(0, 0, 0, 0);
     a1->f0xd8_32 = 0xff7fffff;
-    return 0;
+    return;
 }
 
 int8_t sub_1407edce0(uint32_t a1)
@@ -231,7 +231,7 @@ int8_t sub_1407edce0(uint32_t a1)
 
     v1 = (struct s_1407edce0_32 *)sub_144f80af0(a1);
     if (v1 != NULL && (v1->f0x610_8 & 2) != 0) {
-        if (__builtin_expect(!!(v1->f0x5b4_f32 > 0.0f), 0)) {
+        if (v1->f0x5b4_f32 > 0.0f) {
             return 1;
         }
     }
@@ -242,7 +242,7 @@ uint128_t sub_1407edd20(void *a1, void *a2)
 {
     uint128_t v1, v2, v3, v4, v5;
 
-    if (__builtin_expect(!!(*(uint64_u *)&g_14ab760c8 == (uint64_t)a1), 0)) {
+    if (*(uint64_u *)&g_14ab760c8 == (uint64_t)a1) {
         return 0;
     }
     v1 = *(uint128_t *)(((char *)(a1)) + 112);
@@ -270,12 +270,16 @@ void sub_1407edd70(void)
     v5 = 0;
     v6 = v1;
     do {
-        if (__builtin_expect(!!(*(uint32_u *)v2 == v3), 0)) {
+        if (*(uint32_u *)v2 == v3) {
             v7 = *(uint32_u *)v4;
             if (v7 != 0x1ffff) {
                 v8 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abbe8c8));
                 v9 = *(uint32_u *)(v8->f0x28_64 + ((uint64_t)(v7 & 0x1ffff) << 2));
-                if ((~v9 & v8->f0x30_32) == 0 && (v9 & 0x7fe0000) == (v7 & 0xfffe0000) && v8->f0x0_64 != 0) goto continue_b4;
+                if ((~v9 & v8->f0x30_32) == 0) {
+                    if ((v9 & 0x7fe0000) == (v7 & 0xfffe0000)) {
+                        if (v8->f0x0_64 != 0) goto continue_b4;
+                    }
+                }
             }
         }
         sub_1407ede20((uint32_t)v5);
@@ -332,13 +336,15 @@ void sub_1407edec0(void)
             v5 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe8c8));
             v6 = v4 & 0x1ffff;
             v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
-            if ((~v7 & v5->f0x30_32) == 0 && (v7 & 0x7fe0000) == (v4 & 0xfffe0000)) {
-                v8 = (void *)v5->f0x0_64;
-                if (v8 != NULL) {
-                    v9 = ((struct s_1407eecc0_0 *)(*(ptr_u *)(((char *)(v8)) + v6 * v5->f0x8_32 + 40)));
-                    if ((uint8_t)sub_1407eecc0(v9) != 0) {
-                        *(ptr_u *)v2 = v9;
-                        goto continue_b9;
+            if ((~v7 & v5->f0x30_32) == 0) {
+                if ((v7 & 0x7fe0000) == (v4 & 0xfffe0000)) {
+                    v8 = (void *)v5->f0x0_64;
+                    if (v8 != NULL) {
+                        v9 = ((struct s_1407eecc0_0 *)(*(ptr_u *)(((char *)(v8)) + v6 * v5->f0x8_32 + 40)));
+                        if ((uint8_t)sub_1407eecc0(v9) != 0) {
+                            *(ptr_u *)v2 = v9;
+                            goto continue_b9;
+                        }
                     }
                 }
             }

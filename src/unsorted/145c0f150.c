@@ -6,7 +6,10 @@
 
 struct s_145c0f150_0 *sub_145c0f150(struct s_145c0f150_0 *a1)
 {
+    void *v1;
+
     a1->f0x0_8 = 254;
+    v1 = (void *)a1 + 40;
     a1->f0x8_64 = 0;
     a1->f0x10_16 = 0;
     *(uint128_u *)((void *)a1 + 24) = 0;
@@ -19,6 +22,6 @@ struct s_145c0f150_0 *sub_145c0f150(struct s_145c0f150_0 *a1)
     a1->f0x8060_8 = 0;
     a1->f0x8068_64 = 0;
     a1->f0x8070_32 = 0;
-    sub_141dff300((void *)a1 + 40);
+    sub_141dff300(v1);
     return a1;
 }

@@ -84,7 +84,7 @@ extern uint32_t g_147659970;
 extern uint32_t g_147659974;
 extern uint32_t g_147659978;
 
-float sub_140b96aa0(uint32_t a1);
+void sub_140b96aa0(uint32_t a1);
 int8_t sub_140b96f50(struct s_140b96f50_0 *a1, struct s_140b96f50_1 *a2, struct s_140b96f50_2 *a3);
 
 #ifdef __cplusplus

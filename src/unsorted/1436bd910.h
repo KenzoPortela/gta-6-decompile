@@ -20,7 +20,7 @@ extern "C" {
 #define s_1436bde20_32 s_140001440_32
 #define s_1436bde20_34 s_140e9ee90_33
 #define s_1436bde20_35 s_140450750_33
-#define s_1436bde20_36 s_140096f50_53
+#define s_1436bde20_36 s_140096f50_49
 #define s_1436be020_32 s_140001440_33
 #define s_1436be020_33 s_140002320_36
 #define s_1436be080_32 s_14056fec0_46
@@ -71,12 +71,12 @@ extern "C" {
 #define s_1436bf7b0_41 s_140003a10_33
 #define s_1436bf7b0_42 s_140003a10_33
 #define s_1436bfd30_32 s_140450750_33
-#define s_1436bfe50_32 s_140096f50_53
+#define s_1436bfe50_32 s_140096f50_49
 #define s_1436bff40_32 s_1405f7830_33
 #define s_1436c0260_0 s_14001b020_1
 #define s_1436c0390_0 s_14001b020_1
 #define s_1436c03e0_0 s_1400601e0_33
-#define s_1436c03e0_32 s_140096f50_53
+#define s_1436c03e0_32 s_140096f50_49
 #define s_141a289f0_2 s_1400beae0_2
 #define s_145072400_1 s_1404e9720_34
 
@@ -96,7 +96,7 @@ _Static_assert(sizeof(struct class_14649ee40_vtbl) == 1384, "");
 #define FD_FIELDS_class_14649ee40 FD_FIELDS_class_146488ca0
 struct class_14649ee40 { union { struct class_14649ee40_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14649ee40 
 #ifdef __cplusplus
-int32_t sub_1436beee0(struct s_1436bda50_1 *a2); int32_t vf50(struct s_1436bda50_1 *a2); int32_t vf51(); int32_t vf56(struct s_1436be980_1 *a2); int32_t vf74(struct s_1436be080_1 *a2); struct class_14649ee40 * ctor(uint32_t a2, struct s_1400beae0_2 *a3, struct s_1404e9720_34 *a4); uint64_t sub_1436be930(); void dtor(); void sub_1436be640(struct s_140001440_32 *a2); void sub_1436be850(struct s_140001440_32 *a2, uint32_t a3); void sub_1436bec30(); void vf172(); void vf46(struct s_1436bf060_1 *a2); void vf47(); void vf63(struct s_140001440_32 *a2); void vf68(struct s_140001440_32 *a2); void vf71(struct s_1401af510_1 *a2, struct s_1436be500_2 *a3); void vf84(struct s_140001440_32 *a2);
+int32_t sub_1436beee0(struct s_1436bda50_1 *a2); int32_t vf50(struct s_1436bda50_1 *a2); int32_t vf51(); int32_t vf56(struct s_1436be980_1 *a2); int32_t vf74(struct s_1436be080_1 *a2); struct class_14649ee40 * ctor(uint32_t a2, struct s_1400beae0_2 *a3, struct s_1404e9720_34 *a4); uint64_t sub_1436be640(struct s_140001440_32 *a2); uint64_t sub_1436be850(struct s_140001440_32 *a2, uint32_t a3); uint64_t sub_1436be930(); uint64_t vf172(); uint64_t vf46(struct s_1436bf060_1 *a2); uint64_t vf63(struct s_140001440_32 *a2); uint64_t vf68(struct s_140001440_32 *a2); uint64_t vf71(struct s_1401af510_1 *a2, struct s_1436be500_2 *a3); uint64_t vf84(struct s_140001440_32 *a2); void dtor(); void sub_1436bec30(); void vf47();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14649ee40) == 172232, "");
@@ -236,25 +236,25 @@ extern const uint8_t g_14649f3b0[];
 extern const uint8_t g_14649f920[];
 extern uint32_t g_148efe7c8;
 
-void class_14649ee40__vf59(void);
+uint64_t class_14649ee40__vf59(void);
 int8_t sub_1436bddc0(uint64_t a1, uint32_t a2);
 void *class_14649f920__vf163(uint64_t a1, void *a2);
 uint64_t sub_1436bdfd0(struct class_14649ee40 *a1);
 void sub_1436be010(void *a1);
 void *sub_1436be020(uint32_t a1);
 void sub_1436be2d0(struct class_14649ee40 *a1, struct s_1436be2d0_1 *a2, struct s_1436be2d0_2 *a3);
-void sub_1436be590(struct class_14649f920 *a1, struct s_1436be590_1 *a2);
-void sub_1436be940(void);
+uint64_t sub_1436be590(struct class_14649f920 *a1, struct s_1436be590_1 *a2);
+uint64_t sub_1436be940(void);
 int8_t sub_1436bec90(struct class_14649ee40 *a1, void *a2);
 uint64_t sub_1436bf040(struct class_14649ee40 *a1);
 void sub_1436bf050(void *a1);
 void *class_14649f3b0__vf163(uint64_t a1, void *a2);
-void class_14649f3b0__vf164(void);
+int32_t class_14649f3b0__vf164(void);
 void sub_1436bfdb0(void);
 int32_t sub_1436bfe00(struct class_14649f3b0 *a1, uint8_t a2);
 int8_t sub_1436bfe50(struct class_14649f3b0 *a1);
 uint64_t sub_1436bff00(void);
-void sub_1436bff20(void);
+int32_t sub_1436bff20(void);
 void sub_1436bff40(struct class_14649f3b0 *a1, struct s_1436bff40_1 *a2);
 int8_t sub_1436c01b0(struct class_14649f3b0 *a1);
 void sub_1436c0200(struct class_14649f3b0 *a1, uint64_t a2, uint32_t a3);

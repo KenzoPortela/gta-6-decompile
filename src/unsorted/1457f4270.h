@@ -3,13 +3,13 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1457f4470_0 s_1401774e0_36
 #define s_1457f43f0_0 s_1419a5950_32
 #define s_1457f4390_32 s_140031a00_38
 #define s_1457f4470_32 s_14082e1a0_33
 #define s_1419a5950_32 s_140001440_32
 
 #define s_1457f4520_0 class_14632f570
+#define s_1457f4470_0 class_1463ca1c0
 #define s_1457f4390_0 class_146519440
 
 struct class_146516e30;

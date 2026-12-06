@@ -22,12 +22,12 @@
 #include "unsorted/14515d910.h"
 #include "unsorted/1452b3070.h"
 
-void sub_144545bd0(struct class_14662c810 *a1)
+int32_t sub_144545bd0(struct class_14662c810 *a1)
 {
     struct s_144545bd0_34 *v1;
     uint32_t v2, v4;
     struct s_144545bd0_36 *v3;
-    uint64_t v5, v8, v17, v18, v20, v21;
+    uint64_t v5, v8, v17, v18, v20, v21, v30;
     struct s_144546020_0 *v6;
     struct s_144545bd0_32 *v7;
     uint128_t v9, v10, v11, v14, v15;
@@ -138,8 +138,9 @@ L_b8:
         sub_1409519a0(v29, 1, 0x7585d45d);
     }
 L_b10:
-    a1->f0x84_32 = (uint32_t)sub_144e66270((uint32_t)v17);
-    return;
+    v30 = sub_144e66270((uint32_t)v17);
+    a1->f0x84_32 = v30;
+    return v30;
 }
 
 int8_t sub_144546020(struct s_144546020_0 *a1)

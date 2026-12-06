@@ -54,8 +54,10 @@ struct s_140057300_32 {
     uint64_t f0x28_64;
     uint8_t _pad_0x30[40];
     uint64_t f0x58_64;
+    uint8_t _pad_0x60[8];
+    uint64_t f0x68_64;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_140057300_32) == 96, "");
+_Static_assert(sizeof(struct s_140057300_32) == 112, "");
 
 struct s_140056f60_0;
 struct s_140056f60_0;

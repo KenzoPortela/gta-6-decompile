@@ -237,7 +237,7 @@
 #include "unsorted/145ca05e0.h"
 #include "unsorted/145ca0630.h"
 
-void sub_145c9c3f0(void)
+uint64_t sub_145c9c3f0(void)
 {
     uint64_t v1, v5, v6;
     uint32_t v2, v3;
@@ -645,7 +645,7 @@ void sub_145c9c3f0(void)
     *(ptr_u *)&g_1474f9930 = (void *)&g_1474f9918;
     *(ptr_u *)&g_1474f9940 = (void *)&g_1474f9928;
     *(ptr_u *)&g_14abce390 = (void *)&g_1474f9938;
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "COLOR_MISSING",   &v5);
+    sub_144fc2180(0, "COLOR_MISSING",   &v5);
     v6 = *(uint64_u *)&g_14abce390;
     *(uint32_u *)&g_1474f9948 = v5;
     *(uint64_u *)&g_1474f99a8 = 0;
@@ -987,5 +987,5 @@ void sub_145c9c3f0(void)
     *(ptr_u *)&g_1474fa530 = (void *)&g_1474fa518;
     *(ptr_u *)&g_14abce390 = (void *)&g_1474fa548;
     *(ptr_u *)&g_1474fa550 = (void *)&g_1474fa538;
-    return;
+    return (uint64_t)&g_1474fa528;
 }

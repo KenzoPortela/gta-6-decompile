@@ -22,7 +22,7 @@ void class_146683eb0::vf2(uint64_t a2, struct class_146683a80 *a3)
     if (this->f0x8_64 == 0) {
         return;
     }
-    if ((uint32_t)VCALL(a3, 9)(a3)   == 0) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a3, 9))(a3)   == 0) {
         return;
     }
     sub_1407f3730(a3, local_58);
@@ -53,7 +53,7 @@ L_b9:
         v6 = a3->f0x8_64;
         v7 = 0;
         do {
-            if (*(uint64_u *)(*(uint64_u *)(((char *)(v5)) + (v7 << 3)) + 8) == v6) {
+            if (*(uint64_u *)(*(uint64_u *)(v5 + (v7 << 3)) + 8) == v6) {
                 return;
             }
             v7 = v7 + 1;
@@ -64,7 +64,7 @@ L_b9:
         v9 = (void *)sub_144d9c140(8, (uint64_t)v8 << 3);
         v10 = v3->f0x4_32;
         if (v10 != 0) {
-            memcpy(v9, ((void *)(v3->f0x8_64)), (uint64_t)v10 << 3);
+            memcpy(v9, v3->f0x8_64, (uint64_t)v10 << 3);
         }
         v11 = v3->f0x8_64;
         if (v11 != 0) {
@@ -78,6 +78,6 @@ L_b9:
         v9 = (void *)v3->f0x8_64;
     }
     v3->f0x4_32 = v12 + 1;
-    *(ptr_u *)(((char *)(v9)) + ((uint64_t)(uint32_t)v12 << 3)) = a3;
+    *(ptr_u *)(v9 + ((uint64_t)(uint32_t)v12 << 3)) = a3;
     return;
 }

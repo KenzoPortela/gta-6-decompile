@@ -26,10 +26,10 @@ struct s_1400ca9a0_35;
 struct s_140a4a390_1;
 struct s_140a4a390_1;
 
-void sub_142eb0600(struct s_142eb0600_0 *a1);
-void sub_142eb0610(struct s_142eb0610_0 *a1);
-void sub_142eb0620(struct s_142eb0620_0 *a1, struct s_142eb0620_1 *a2);
-void sub_142eb0640(struct s_142eb0640_0 *a1, struct s_142eb0640_1 *a2);
+int16_t sub_142eb0600(struct s_142eb0600_0 *a1);
+int32_t sub_142eb0610(struct s_142eb0610_0 *a1);
+int32_t sub_142eb0620(struct s_142eb0620_0 *a1, struct s_142eb0620_1 *a2);
+int16_t sub_142eb0640(struct s_142eb0640_0 *a1, struct s_142eb0640_1 *a2);
 
 #ifdef __cplusplus
 }

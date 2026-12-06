@@ -26,12 +26,12 @@ int8_t class_1464f42b0::vf4(struct s_14004dc20_0 *a2)
     if (v3 == NULL || v4 == NULL) {
         v5 = 0;
     } else {
-        v6 = ((uint64_t)(sub_1410fe9d0(v3)));
+        v6 = sub_1410fe9d0(v3);
         if (v6 == 0) {
             v7 = v6;
             v8 = __clobbered_rcx;
         } else {
-            v7 = ((uint64_t)(sub_1410fe9d0(v4)));
+            v7 = sub_1410fe9d0(v4);
             v8 = v6 == v7;
         }
         v5 = (v6 != 0) & v8;

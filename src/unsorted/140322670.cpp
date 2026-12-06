@@ -19,11 +19,11 @@ int8_t class_14631ee50::vf11(void *a2, void *a3)
     } else {
         v3 = *(uint32_u *)(g_14aa31a7c + ((uint64_t)this->f0xa84_32 << 5)) - v1;
         v4 = (uint32_t)sub_1403220f0(this->f0xa60_32, this->f0xa6c_32);
+        v5 = v3 - v4;
         if (v3 < v4) {
             v5 = 0;
             v6 = v4 - v3;
         } else {
-            v5 = v3 - v4;
             v6 = 0;
         }
         *(uint32_u *)a3 = v5;

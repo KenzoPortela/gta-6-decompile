@@ -138,7 +138,7 @@ extern uint64_t g_146dfd398;
 extern uint64_t g_146dfd540;
 extern uint64_t g_146dfdb40;
 
-void sub_144d93ec0(void);
+struct class_14674b4b0 *sub_144d93ec0(void);
 void sub_144d93ef0(uint64_t a1, struct class_14674b4b0 *a2);
 struct class_14659e650 *class_14674b480__vf1(void);
 struct class_14659e650 *class_14674b490__vf1(void);

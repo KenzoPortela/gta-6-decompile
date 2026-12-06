@@ -7,7 +7,7 @@
 
 void *sub_141d83d00(uint32_t a1, void *a2, uint8_t a3)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     if (a1 != 0) {
         v1 = a1;
@@ -16,9 +16,10 @@ void *sub_141d83d00(uint32_t a1, void *a2, uint8_t a3)
             if (*(uint8_t *)a2 == a3) {
                 return a2;
             }
-            if (v2 == 12) break;
             a2 = a2 + 12;
-            v2 = v2 - 12;
+            v3 = v2 - 12;
+            if (v2 == 12) break;
+            v2 = v3;
         }
     }
     if (*(int32_u *)&g_148565edc <= *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {

@@ -108,7 +108,7 @@ int8_t sub_14159f850(int32_t a1);
 void sub_14159f930(struct s_14159f930_0 *a1, struct s_141778490_0 *a2, uint8_t a3);
 int8_t sub_14159fa00(uint32_t a1);
 int32_t sub_14159fa10(struct s_14159fa10_0 *a1);
-void sub_14159fc60(struct s_14159fc60_0 *a1, struct s_14159fc60_1 *a2);
+uint64_t sub_14159fc60(struct s_14159fc60_0 *a1, struct s_14159fc60_1 *a2);
 void sub_14159fce0(struct s_14159fce0_0 *a1, struct s_14159fce0_1 *a2);
 
 #ifdef __cplusplus

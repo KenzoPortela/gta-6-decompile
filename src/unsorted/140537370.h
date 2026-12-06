@@ -49,7 +49,7 @@ struct class_14655c3d0;
 
 extern const uint8_t g_14655c3d0[];
 
-void sub_140537370(void);
+struct class_14655c3d0 *sub_140537370(void);
 
 #ifdef __cplusplus
 }

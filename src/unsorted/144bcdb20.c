@@ -9,7 +9,7 @@
 #include "unsorted/14526e340.h"
 #include "unsorted/145e8f270.h"
 
-void sub_144bcdb20(struct s_144bcdb20_0 *a1)
+uint64_t sub_144bcdb20(struct s_144bcdb20_0 *a1)
 {
     struct s_144bcdb20_32 *v1;
     uint64_t v2, v3;
@@ -34,5 +34,5 @@ void sub_144bcdb20(struct s_144bcdb20_0 *a1)
     v5 = sub_145e8f270(v4);
     *(uint64_u *)a1->f0x8_64 = 0;
     *(uint32_u *)a1->f0x8_64 = v5;
-    sub_144d9dab0(&g_14aad44e0); return;
+    return sub_144d9dab0(&g_14aad44e0);
 }

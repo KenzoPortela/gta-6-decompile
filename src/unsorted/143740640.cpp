@@ -19,7 +19,7 @@ int8_t class_1465ee360::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = (struct s_143740640_33 *)sub_144fbf8e0(v1->f0x9c_32);
         if (v2 != NULL) {
-            v3 = (struct s_143740640_34 *)sub_141583e90(v2->f0x1c_32, ((void *)(v2->f0x20_64)), this->f0x14_32);
+            v3 = (struct s_143740640_34 *)sub_141583e90(v2->f0x1c_32, v2->f0x20_64, this->f0x14_32);
             if (v3 != NULL) {
                 return (v3->f0xfc_8 & 2) >> 1;
             }

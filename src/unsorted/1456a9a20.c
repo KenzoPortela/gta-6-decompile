@@ -14,19 +14,20 @@
 void sub_1456a9a20(struct s_1456a9a20_0 *a1, uint64_t a2, struct s_1456a9af0_0 *a3)
 {
     uint32_t v1;
-    void *v2, *v3;
+    void *v2;
+    uint64_t v3;
 
     v1 = a1->f0x12c_32;
     if (v1 == 0) {
         sub_1456a9a90(a1, a2, a3); return;
     }
     v2 = (void *)a1->f0x130_64;
-    v3 = v2;
+    v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
     for (;;) {
-        if ((uint8_t)((fn_t)*(uint64_u *)(v3 + 8))(*(uint64_u *)v3)   != 0) break;
-        v3 = v3 + 16;
+        if (((uint8_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)(v2 + 8)))(*(uint64_u *)v2)   != 0) break;
+        v2 = v2 + 16;
         a2 = (uint32_t)a2;
-        if ((uint64_t)v3 == ((uint64_t)v1 << 4) + (uint64_t)v2) {
+        if ((uint64_t)v2 == v3) {
             sub_1456a9a90(a1, a2, a3); return;
         }
     }

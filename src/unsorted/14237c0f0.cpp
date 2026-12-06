@@ -6,7 +6,7 @@
 #include "unsorted/14127ac00.h"
 #include "unsorted/1422eaf50.h"
 
-void class_1461c9e70::vf3(struct s_14127ac00_0 *a2, uint64_t a3, uint32_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint8_t a8, uint64_t a9)
+uint64_t class_1461c9e70::vf3(struct s_14127ac00_0 *a2, uint64_t a3, uint32_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint8_t a8, uint64_t a9)
 {
     uint32_t v1;
     struct s_14237c0f0_32 *v2;
@@ -61,6 +61,5 @@ void class_1461c9e70::vf3(struct s_14127ac00_0 *a2, uint64_t a3, uint32_t a4, ui
         local_70 = (uint64_t)&local_44;
         *(uint8_t *)&local_30[5] = v8;
     }
-    sub_1422eaf80(this, a2, a3, a4, local_78, local_70, local_68, local_60, local_58);
-    return;
+    return sub_1422eaf80(this, a2, a3, a4, local_78, local_70, local_68, local_60, local_58);
 }

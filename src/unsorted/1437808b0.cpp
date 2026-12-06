@@ -10,14 +10,14 @@
 #include "unsorted/14377cf60.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1437808b0(void)
+uint64_t sub_1437808b0(void)
 {
-    sub_1406d14d0(((struct s_1410dc7e0_33 *)(&g_146bc35c0))); return;
+    return sub_1406d14d0(&g_146bc35c0);
 }
 
-void sub_1437808c0(void)
+uint64_t sub_1437808c0(void)
 {
-    sub_14257f700(((struct s_1401424c0_35 *)(&g_148fe31c0))); return;
+    return sub_14257f700(&g_148fe31c0);
 }
 
 void sub_1437808d0(void)

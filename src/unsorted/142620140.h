@@ -11,8 +11,6 @@ extern "C" {
 #define s_142624040_35 s_140004430_0
 #define s_142624180_35 s_140004430_0
 #define s_142624230_35 s_140004430_0
-#define s_1426247f0_35 s_140004430_0
-#define s_1426247f0_56 s_140006660_38
 #define s_1426247f0_39 s_140031a00_35
 #define s_142622140_37 s_140032520_39
 #define s_1426226f0_44 s_140032520_39
@@ -105,9 +103,9 @@ extern "C" {
 #define s_1426229f0_51 s_140003a10_33
 #define s_1426229f0_52 s_140003a10_33
 #define s_1426229f0_53 s_14002dec0_36
+#define s_142622e60_16 s_140fe48b0_45
 #define s_142622e60_32 s_140001550_32
 #define s_142622e60_33 s_140003a10_33
-#define s_142622e60_35 s_140fe48b0_45
 #define s_142622eb0_32 s_140001550_32
 #define s_142622eb0_33 s_140003a10_33
 #define s_142622eb0_34 s_1400313f0_36
@@ -178,7 +176,6 @@ extern "C" {
 #define s_142624330_36 s_140003a10_33
 #define s_1426247f0_32 s_140001550_32
 #define s_1426247f0_33 s_140003a10_33
-#define s_1426247f0_34 s_14005a470_34
 #define s_1426247f0_36 s_140003a10_33
 #define s_1426247f0_37 s_140003a10_33
 #define s_1426247f0_38 s_140003a10_33
@@ -196,6 +193,7 @@ extern "C" {
 #define s_1426247f0_52 s_140003a10_33
 #define s_1426247f0_53 s_140003a10_33
 #define s_1426247f0_54 s_140003a10_33
+#define s_1426247f0_56 s_1400715f0_33
 #define s_1426247f0_57 s_140003a10_33
 #define s_1426247f0_58 s_140003a10_33
 #define s_1426247f0_59 s_140003a10_33
@@ -231,6 +229,30 @@ struct s_142622e60_34 {
     uint64_t f0x12a8_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_142622e60_34) == 4784, "");
+struct s_142623810_16 {
+    union {
+        struct __attribute__((packed)) {
+            uint8_t _pad_0x0[74592];
+            uint64_t f0x12360_64;
+            uint32_t f0x12368_32;
+            uint8_t f0x1236c_8;
+            uint8_t _pad_0x1236d[1];
+            uint16_t f0x1236e_16;
+            uint8_t _pad_0x12370[120];
+            uint32_t f0x123e8_32;
+            uint8_t f0x123ec_8;
+            uint8_t _pad_0x123ed[1];
+            uint16_t f0x123ee_16;
+            uint8_t _pad_0x123f0[304];
+            uint64_t f0x12520_64;
+        };
+        struct __attribute__((packed)) {
+            uint8_t _pad1_0x0[75042];
+            uint8_t f0x12522_8;
+        };
+    };
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_142623810_16) == 75048, "");
 struct s_142623810_34 {
     uint8_t _pad_0x0[4776];
     uint64_t f0x12a8_64;
@@ -239,7 +261,9 @@ _Static_assert(sizeof(struct s_142623810_34) == 4784, "");
 struct s_142623810_35 {
     union {
         struct __attribute__((packed)) {
-            uint8_t _pad_0x0[74592];
+            uint8_t _pad_0x0[8];
+            uint8_t f0x8_8;
+            uint8_t _pad_0x9[74583];
             uint64_t f0x12360_64;
             uint32_t f0x12368_32;
             uint8_t f0x1236c_8;
@@ -298,6 +322,62 @@ struct s_142624630_0 {
     };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_142624630_0) == 48, "");
+struct s_1426247f0_34 {
+    uint8_t _pad_0x0[4776];
+    uint64_t f0x12a8_64;
+    uint8_t _pad_0x12b0[8];
+    uint64_t f0x12b8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1426247f0_34) == 4800, "");
+struct s_1426247f0_35 {
+    union {
+        struct __attribute__((packed)) {
+            uint8_t _pad_0x0[74136];
+            uint64_t f0x12198_64;
+            uint8_t _pad_0x121a0[4];
+            uint8_t f0x121a4_8;
+            uint8_t _pad_0x121a5[379];
+            uint64_t f0x12320_64;
+            uint8_t _pad_0x12328[56];
+            uint64_t f0x12360_64;
+            uint32_t f0x12368_32;
+            uint8_t f0x1236c_8;
+            uint8_t _pad_0x1236d[1];
+            uint16_t f0x1236e_16;
+            uint8_t _pad_0x12370[8];
+            uint16_t f0x12378_16;
+            uint8_t _pad_0x1237a[3];
+            uint8_t f0x1237d_8;
+            uint8_t _pad_0x1237e[106];
+            uint32_t f0x123e8_32;
+            uint8_t f0x123ec_8;
+            uint8_t _pad_0x123ed[1];
+            uint16_t f0x123ee_16;
+            uint8_t _pad_0x123f0[13];
+            uint8_t f0x123fd_8;
+            uint8_t _pad_0x123fe[290];
+            uint64_t f0x12520_64;
+            uint8_t _pad_0x12528[8];
+            uint32_t f0x12530_32;
+            uint8_t _pad_0x12534[525];
+            uint8_t f0x12741_8;
+            uint8_t f0x12742_8;
+            uint8_t _pad_0x12743[5];
+            uint64_t f0x12748_64;
+            uint8_t f0x12750_8;
+            uint8_t _pad_0x12751[1];
+            uint16_t f0x12752_16;
+            uint16_t f0x12754_16;
+            uint8_t _pad_0x12756[2];
+            uint32_t f0x12758_32;
+        };
+        struct __attribute__((packed)) {
+            uint8_t _pad1_0x0[75042];
+            uint8_t f0x12522_8;
+        };
+    };
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1426247f0_35) == 75612, "");
 struct s_1426247f0_43 {
     uint16_t f0x0_16;
     uint16_t f0x2_16;
@@ -323,6 +403,7 @@ _Static_assert(sizeof(struct s_1426247f0_43) == 48, "");
 struct s_140047530_1;
 struct s_140005030_32;
 struct s_140005030_32;
+struct s_140fe48b0_45;
 struct s_142624630_0;
 struct s_140031a00_0;
 struct s_1453e4c60_0;
@@ -422,7 +503,7 @@ void sub_1426225d0(struct s_140047530_1 *a1);
 void sub_1426226b0(void);
 uint64_t sub_1426226f0(void);
 void sub_1426229f0(void);
-void sub_142622e60(void);
+struct s_142622e60_16 *sub_142622e60(void);
 void sub_142622eb0(void);
 void sub_142623370(void);
 int8_t sub_142623520(void);
@@ -441,7 +522,7 @@ void *sub_142624300(void);
 void sub_142624310(void);
 __regs_t sub_142624330(void);
 void sub_142624510(void);
-uint128_t sub_142624530(void);
+void sub_142624530(void);
 int8_t sub_142624580(void);
 void sub_1426245a0(void);
 void sub_1426245e0(void);

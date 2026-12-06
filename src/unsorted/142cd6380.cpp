@@ -31,15 +31,17 @@ void class_14635fa80::vf19(struct s_14004dc20_0 *a2)
     struct s_142cd6380_33 *v4;
     struct s_142cd6380_34 *v5;
     struct s_144f01450_0 *v6;
-    uint64_t v7, v16, v19, v21, v24;
+    uint64_t v7, v16, v21;
     bool v8;
     struct s_142cd6380_35 *v11;
     void *v12, *v13;
     uint8_t v14;
     struct s_142cd6380_36 *v17;
     struct s_142cd6380_37 *v18;
+    struct s_140871920_16 *v19;
     struct s_142cd6380_38 *v22;
     struct s_142cd6380_39 *v23;
+    struct s_140871920_16 *v24;
     uint8_t local_130[200];
 
     v1 = (struct s_142cd6380_32 *)sub_144e6ea20(a2, this->f0x8_32);
@@ -58,7 +60,7 @@ void class_14635fa80::vf19(struct s_14004dc20_0 *a2)
     }
     v6 = (struct s_144f01450_0 *)sub_144f013e0(v3);
     sub_140133280(local_130, 1, 1);
-    v7 = ((uint64_t)(sub_144f01450(v6)));
+    v7 = sub_144f01450(v6);
     if (v7 == 0) {
         sub_140133500(*(uint8_t *)local_130, *(uint8_t *)&local_130[1]);
     } else {
@@ -73,21 +75,21 @@ void class_14635fa80::vf19(struct s_14004dc20_0 *a2)
         if (v11 == NULL) {
             ((struct class_14621d5c0 *)((struct class_14621d5c0 *)local_130))->ctor(v2, v9, v1, 0, 0xffffffff);
             *(uint32_u *)&local_130[196] = v10;
-            v12 = ((char *)((void *)v5)) + 64;
-            v13 = ((char *)((void *)this)) + 25;
+            v12 = (void *)v5 + 64;
+            v13 = (void *)this + 25;
         } else {
             v14 = v11->f0x30_32;
             ((struct class_14621d5c0 *)((struct class_14621d5c0 *)local_130))->ctor(v2, v9, v1, 0, 0xffffffff);
             *(uint32_u *)&local_130[196] = v10;
-            v12 = ((char *)((void *)v5)) + 64;
+            v12 = (void *)v5 + 64;
             if ((v14 & 1) == 0) {
-                v13 = ((char *)((void *)this)) + 25;
+                v13 = (void *)this + 25;
             } else {
                 v15 = 0;
                 for (;;) {
                     v16 = v5->f0x8_64;
                     if (v15 >= (uint32_t)sub_144db6280(v16)) {
-                        sub_140557e50(((struct class_146209880 *)(local_130)));
+                        sub_140557e50(local_130);
                         return;
                     }
                     v17 = (struct s_142cd6380_36 *)sub_145305110(v16, v15);
@@ -95,8 +97,8 @@ void class_14635fa80::vf19(struct s_14004dc20_0 *a2)
                     v18 = (struct s_142cd6380_37 *)sub_144db6390(v12, v15);
                     if ((((void *)v18 == v1) | (v18 == NULL)) != 0 || (this->f0x19_8 == 1 && (v17->f0x30_8 & 1) == 0)) goto continue_b15;
                     if ((uint8_t)sub_14506d5a0(v18->f0x9c_32) != 0) {
-                        v19 = ((uint64_t)(sub_140871920(((struct class_14625c0a0 *)(local_130)))));
-                        sub_140871790(v18->f0x9c_32, ((void *)(v19)));
+                        v19 = (struct s_140871920_16 *)sub_140871920(local_130);
+                        sub_140871790(v18->f0x9c_32, v19);
                     }
                 continue_b15:
                     v15 = v15 + 1;
@@ -107,7 +109,7 @@ void class_14635fa80::vf19(struct s_14004dc20_0 *a2)
         for (;;) {
             v21 = v5->f0x8_64;
             if (v20 >= (uint32_t)sub_144db6280(v21)) {
-                sub_140557e50(((struct class_146209880 *)(local_130)));
+                sub_140557e50(local_130);
                 return;
             }
             v22 = (struct s_142cd6380_38 *)sub_145305110(v21, v20);
@@ -115,8 +117,8 @@ void class_14635fa80::vf19(struct s_14004dc20_0 *a2)
             v23 = (struct s_142cd6380_39 *)sub_144db6390(v12, v20);
             if ((((void *)v23 == v1) | (v23 == NULL)) != 0 || (*(uint8_t *)v13 == 1 && (v22->f0x30_8 & 1) != 0)) goto continue_b26;
             if ((uint8_t)sub_14506d5a0(v23->f0x9c_32) != 0) {
-                v24 = ((uint64_t)(sub_140871920(((struct class_14625c0a0 *)(local_130)))));
-                sub_140871790(v23->f0x9c_32, ((void *)(v24)));
+                v24 = (struct s_140871920_16 *)sub_140871920(local_130);
+                sub_140871790(v23->f0x9c_32, v24);
             }
         continue_b26:
             v20 = v20 + 1;

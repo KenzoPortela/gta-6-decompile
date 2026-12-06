@@ -122,7 +122,7 @@ int32_t sub_144ae1430(struct s_145211700_0 *a1, uint64_t a2, struct s_144ae1430_
                 if ((uint8_t)sub_140d77fb0(v17) != 0) {
                     v18 = (struct s_140070620_0 *)sub_144d9f7c0(v15);
                     if (v18 == NULL) goto L_b24;
-                    ((void (*)(FD_ANYARGS))sub_140070290)(v18,   &v19);
+                    sub_140070290(v18,   &v19);
                     v20 = cosf(v19);
                     v21 = as_u128(sinf(v19)) ^ u128(0x8000000080000000, 0x8000000080000000);
                     xmm6 = v_shuffle32x4(v_shuffle32x4(v21, v20, 0, 4, -1, -1), v21, 0, 1, -1, 4);

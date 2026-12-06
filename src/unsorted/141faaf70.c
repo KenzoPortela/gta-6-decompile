@@ -8,7 +8,7 @@
 void sub_141faaf70(struct s_141faaf70_0 *a1, int32_t a2, uint32_t a3)
 {
     void *v1, *v7, *v8, *v9, *v14, *v16, *v17;
-    uint64_t v2, v3, v4, v5, v6, v10, v11, v12, v15;
+    uint64_t v2, v3, v4, v5, v6, v10, v11, v12, v15, v18;
     uint16_t v13;
     uint64_t local_48;
 
@@ -60,9 +60,10 @@ void sub_141faaf70(struct s_141faaf70_0 *a1, int32_t a2, uint32_t a3)
             }
             *(uint32_u *)(v14 - 16) = 4;
             *(uint64_u *)v16 = 0;
-            if (v15 == 168) break;
             v14 = v14 + 168;
-            v15 = v15 - 168;
+            v18 = v15 - 168;
+            if (v15 == 168) break;
+            v15 = v18;
         }
     }
     if (v1 != NULL) {

@@ -14,8 +14,8 @@ __regs_t sub_143541ef0(struct s_143541ef0_0 *a1)
     uint64_t v2;
     struct s_143541ef0_32 *v3;
     void *v5;
-    float v6, v8;
-    uint128_t v7;
+    float v6, v9;
+    uint128_t v7, v8;
 
     if (a1->f0x108_32 == -1 || a1->f0x128_32 == -1) {
         return __regs(  rax,   xmm1);
@@ -39,10 +39,11 @@ __regs_t sub_143541ef0(struct s_143541ef0_0 *a1)
                 rax = v4;
             } else {
                 v6 = (float)(int32_t)(uint32_t)*(uint16_u *)(v5 + (v4 << 6) + 48) * 0.017453292f;
-                fmodf(v6 + 3.1415927f, 6.2831855f);
-                v8 = as_f32((uint32_t)v7) + -3.1415927f;
+                v7 = insert128(xmm2, as_u32(v6), 0, 32);
+                fmodf(v6 + 3.1415927f, 6.2831855f,   &v8);
+                v9 = as_f32((uint32_t)v8) + -3.1415927f;
                 rax = __clobbered_rax;
-                xmm1 = v_select32x4(insert128(xmm2, (uint32_t)-(int32_t)(v6 <= 3.1415927f), 0, 32), insert128(xmm2, as_u32(v6), 0, 32), v_select32x4(insert128(v7, (uint32_t)-(int32_t)(v8 <= -3.1415927f), 0, 32), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), insert128(v7, as_u32(v8), 0, 32)));
+                xmm1 = v_select32x4(insert128(xmm2, (uint32_t)-(int32_t)(v6 <= 3.1415927f), 0, 32), v7, v_select32x4(insert128(v8, (uint32_t)-(int32_t)(v9 <= -3.1415927f), 0, 32), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), insert128(v8, as_u32(v9), 0, 32)));
             }
         }
     }

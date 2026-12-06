@@ -171,14 +171,14 @@ void sub_1430f2130(void *a1);
 int32_t sub_1430f21b0(void *a1, uint32_t a2, uint8_t a3, uint8_t a4);
 void sub_1430f21c0(struct s_1430f21c0_0 *a1, struct s_1430f21c0_1 *a2);
 void sub_1430f2370(struct s_1430f2370_0 *a1, void *a2, void *a3);
-uint128_t sub_1430f2400(void *a1, struct s_1430f2400_1 *a2, struct s_144fe3410_0 *a3);
+void sub_1430f2400(void *a1, struct s_1430f2400_1 *a2, struct s_144fe3410_0 *a3);
 int8_t sub_1430f2490(uint8_t a1, uint16_t a2);
 int32_t sub_1430f24a0(struct s_1430f24a0_0 *a1);
 void sub_1430f24b0(struct s_1430f24b0_0 *a1);
 void sub_1430f37b0(struct s_1430f37b0_0 *a1, void *a2);
 void sub_1430f39f0(void *a1, uint32_t a2);
 uint64_t sub_1430f3ad0(uint8_t a1, uint64_t a2);
-uint128_t sub_1430f3ae0(struct s_1430f3ae0_0 *a1, float a2);
+void sub_1430f3ae0(struct s_1430f3ae0_0 *a1, float a2);
 
 #ifdef __cplusplus
 }

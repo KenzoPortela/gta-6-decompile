@@ -21,9 +21,8 @@ void sub_145caba60(void)
             if ((uint8_t)sub_1400062d0(&g_1475e0e78, 1, &local_10) != 0) break;
             v1 = local_10;
         } else {
-            v2 = *(uint64_u *)&g_1475e0e78;
+            v2 = atomic_cas64((uint64_t)&g_1475e0e78, (uint64_t)v1, (uint64_t)(v1 + 4294967296));
             v3 = v1 == v2;
-            *(uint64_u *)&g_1475e0e78 = v3 ? v1 + 4294967296 : v2;
             v1 = v3 ? v1 : v2;
             if (local_10 == (uint64_t)v1) break;
             local_10 = v1;

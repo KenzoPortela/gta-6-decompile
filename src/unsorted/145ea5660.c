@@ -3,11 +3,11 @@
 #include "unsorted/145ea5660.h"
 #include "unsorted/1414face0.h"
 
-void sub_145ea5660(void)
+uint64_t sub_145ea5660(void)
 {
     *(uint64_u *)&g_14ab56590 = 127;
     *(uint64_u *)&g_14ab56588 = 0xffffffff00000000;
     *(uint32_u *)&g_14ab56598 = 0;
     *(uint32_u *)&g_14ab565a4 = 1000;
-    return;
+    return 0xffffffff00000000;
 }

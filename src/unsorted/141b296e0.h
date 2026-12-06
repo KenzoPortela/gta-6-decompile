@@ -37,8 +37,8 @@ struct class_1463b4f30;
 extern uint8_t g_147f01028[];
 extern uint8_t g_147f01038[];
 
-void sub_141b29a30(struct s_141b29a30_0 *a1, uint32_t a2, uint64_t a3);
-uint64_t sub_141b29a60(struct s_141b29a60_0 *a1, void *a2, uint64_t a3);
+void sub_141b29a30(struct s_141b29a30_0 *a1, uint32_t a2);
+void sub_141b29a60(struct s_141b29a60_0 *a1, void *a2, uint64_t a3);
 
 #ifdef __cplusplus
 }

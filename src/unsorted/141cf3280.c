@@ -27,7 +27,7 @@ void sub_141cf3280(struct s_141cf3280_0 *a1, uint32_t a2, uint64_t a3, uint64_t 
     *(uint32_u *)&local_58[4] = a4;
     *(uint32_u *)&local_58[8] = v1;
     *(uint32_u *)&local_58[12] = 1;
-    v3 = (uint32_t)VCALL(v2, 15)(v2);
+    v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 15))(v2);
     v4 = sub_144de8620();
     v5 = a4 * v3;
     *(uint64_u *)local_48 = a3;

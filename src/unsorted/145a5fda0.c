@@ -51,16 +51,16 @@ struct s_145a5fe90_0 *sub_145a5fe90(struct s_145a5fe90_0 *a1)
     return a1;
 }
 
-int32_t sub_145a5fee0(struct s_145a5fee0_0 *a1)
+void sub_145a5fee0(struct s_145a5fee0_0 *a1)
 {
     a1->f0x0_64 = 0x3f800000;
     a1->f0x7_32 = 0;
     a1->f0xb_8 = 255;
     a1->f0xc_32 = 0;
-    return 0;
+    return;
 }
 
-uint128_t sub_145a5ff00(void)
+void sub_145a5ff00(void)
 {
     v256_t v1;
 
@@ -89,5 +89,5 @@ uint128_t sub_145a5ff00(void)
     *(uint64_u *)((void *)&g_149251cd4 + 8) = 0x3ecccccd3f428f5c;
     *(uint64_u *)&g_149251ce4 = 0x40a000003ca3d70a;
     *(uint64_u *)&g_149251cec = 0x41200000;
-    return u128(0xffffffffffffffff, 0xffffffffffffffff);
+    return;
 }

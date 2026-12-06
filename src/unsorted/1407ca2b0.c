@@ -8,8 +8,8 @@ void *sub_1407ca2b0(struct s_1407ca2b0_0 *a1, uint32_t a2)
     uint16_t v1;
     void *v2, *v5;
     uint32_t v3;
-    uint64_t v4, v6;
-    bool v7;
+    uint64_t v4, v6, v7;
+    bool v8;
 
     v1 = a1->f0x6_16;
     if (a2 == 0) {
@@ -31,11 +31,11 @@ void *sub_1407ca2b0(struct s_1407ca2b0_0 *a1, uint32_t a2)
     }
     for (;;) {
         v5 = v2 + (uint16_t)(v4 >> 32) * v3;
-        v6 = a1->f0x0_64;
-        v7 = v4 == v6;
-        a1->f0x0_64 = v7 ? (uint32_t)(v4 + 1) | ((v4 & 0xffff000000000000) + 0xffff000000000000) | ((uint64_t)*(uint16_u *)v5 << 32) : v6;
-        v4 = v7 ? v4 : v6;
-        if (v7) break;
+        v6 = (uint32_t)(v4 + 1) | ((v4 & 0xffff000000000000) + 0xffff000000000000) | ((uint64_t)*(uint16_u *)v5 << 32);
+        v7 = atomic_cas64((uint64_t)a1, v4, v6);
+        v8 = v4 == v7;
+        v4 = v8 ? v4 : v7;
+        if (v8) break;
         if ((~v4 & 0xffff00000000) == 0) {
             return NULL;
         }

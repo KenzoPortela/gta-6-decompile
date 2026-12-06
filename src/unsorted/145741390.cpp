@@ -7,7 +7,7 @@
 #include "unsorted/1411cf0f0.h"
 #include "unsorted/141b46aa0.h"
 
-int8_t class_1463e5380::vf4()
+int8_t class_1463e5380::vf4(uint64_t x1)
 {
     struct s_145741390_32 *v1, *v2;
     uint64_t v3;
@@ -15,7 +15,7 @@ int8_t class_1463e5380::vf4()
 
     v1 = (struct s_145741390_32 *)this->f0x10_64;
     ((struct class_1465f0b10 *)((struct class_1465f0b10 *)local_28))->ctor(v1->f0x10_8, v1->f0x11_8, v1->f0x12_8);
-    sub_1411cf0f0(((struct class_1465f0b10 *)(((char *)((void *)this)) + 40)), ((struct s_140cde470_1 *)(local_28)));
+    sub_1411cf0f0((void *)this + 40, local_28);
     v2 = (struct s_145741390_32 *)this->f0x10_64;
     this->f0x40_32 = v2->f0xc_32;
     v3 = v2->f0x10_64;
@@ -26,7 +26,7 @@ int8_t class_1463e5380::vf4()
 struct class_1465f0b10 *class_1465f0b10::ctor(uint8_t a2, uint8_t a3, uint8_t a4)
 {
     ((struct class_1465f0a70 *)((struct class_1465f0a70 *)this))->ctor(5);
-    this->vt = ((struct class_1465f0b10_vtbl *)((void *)&g_1465f0b10));
+    this->vt = (void *)&g_1465f0b10;
     this->f0x10_8 = a2;
     this->f0x11_8 = a3;
     this->f0x12_8 = a4;

@@ -6,9 +6,9 @@
 
 uint32_t sub_1432e8390(uint32_t a1, void *a2, uint32_t a3)
 {
-    void *v1;
+    void *v1, *v4;
     uint32_t v2;
-    uint64_t v3, v4;
+    uint64_t v3;
 
     if (a1 == 0) {
         v1 = a2;
@@ -16,17 +16,17 @@ uint32_t sub_1432e8390(uint32_t a1, void *a2, uint32_t a3)
         return v2 < a1 ? v2 : 0xffffffff;
     }
     v3 = (uint64_t)a1 << 2;
+    v4 = a2 + v3;
     v1 = a2;
-    v4 = v3;
     do {
         if (*(uint32_u *)v1 == a3) {
             v2 = (uint32_t)(((uint64_t)v1 - (uint64_t)a2) >> 2);
             return v2 < a1 ? v2 : 0xffffffff;
         }
         v1 = v1 + 4;
-        v4 = v4 - 4;
-    } while (v4 != 0);
-    v1 = a2 + v3;
+        v3 = v3 - 4;
+    } while (v3 != 0);
+    v1 = v4;
     v2 = (uint32_t)(((uint64_t)v1 - (uint64_t)a2) >> 2);
     return v2 < a1 ? v2 : 0xffffffff;
 }

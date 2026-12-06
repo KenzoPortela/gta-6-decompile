@@ -91,7 +91,7 @@ int32_t sub_140cdcc50(void *a1, uint8_t a2)
                 v6 = 0;
                 return (uint64_t)v6;
             }
-            if ((uint8_t)VCALL(v15, 98)(v15, 0)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v15, 98))(v15, 0)   == 0) {
                 v6 = 0;
                 return (uint64_t)v6;
             }

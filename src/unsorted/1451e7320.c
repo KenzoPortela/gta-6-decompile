@@ -81,9 +81,11 @@ int32_t sub_1451e7460(struct s_1451e7460_0 *a1, struct s_144db9200_0 *a2, uint16
     uint64_t rbx;
     struct s_1451e7460_32 *v1;
     uint8_t v2;
+    uint32_t v3;
 
     v1 = (struct s_1451e7460_32 *)a5;
     v2 = (a3 != 0) & (a2 != NULL);
+    v3 = (rbx & 0xffffffffffffff00) | v2;
     if (v2 == 1) {
         v1->f0x0_64 = (uint64_t)a1;
         v1->f0x8_64 = (uint64_t)a2;
@@ -91,5 +93,5 @@ int32_t sub_1451e7460(struct s_1451e7460_0 *a1, struct s_144db9200_0 *a2, uint16
         v1->f0x1a_8 = a4;
         v1->f0x10_64 = sub_144db9180(a2, (uint32_t)a3 << 2, a1->f0x1b8_64);
     }
-    return (rbx & 0xffffffffffffff00) | v2;
+    return v3;
 }

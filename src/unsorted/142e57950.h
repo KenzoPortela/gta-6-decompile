@@ -42,7 +42,9 @@ int32_t vf4(); struct class_14638b620 * ctor(); struct class_14638b620 * deletin
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14638b620) == 48, "");
 
-void sub_142e57950(void);
+struct class_14638b620;
+
+struct class_14638b620 *sub_142e57950(void);
 
 #ifdef __cplusplus
 }

@@ -10,11 +10,11 @@ struct class_1461da040 *class_1461da040::ctor()
     v256_t v1;
 
     ((struct class_1461d8840 *)((struct class_1461d8840 *)this))->ctor();
-    this->vt = ((struct class_1461da040_vtbl *)((void *)&g_1461da040));
-    memset(((char *)((void *)this)) + 176, 0, 264);
+    this->vt = (void *)&g_1461da040;
+    memset((void *)this + 176, 0, 264);
     v1 = *(v256_t *)&g_14615be80;
     this->f0x1b8_64 = 0x3f35c28f;
-    *(v256_u *)(((char *)((void *)this)) + 448) = v1;
+    *(v256_u *)((void *)this + 448) = v1;
     this->f0x1e0_32 = 0;
     this->f0x1e4_8 = 0;
     this->f0x1f0_32 = 0;

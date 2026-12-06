@@ -14,7 +14,7 @@ void sub_1403412b0(struct s_1451f7910_0 *a1, uint32_t a2)
     uint64_t v1, v3, v4, v5, v6, v7, v8;
     int64_t v2;
 
-    if (__builtin_expect(!!(a2 == 0), 1)) {
+    if (a2 == 0) {
         return;
     }
     v1 = (int64_t)(int32_t)(a2 > 16 ? a2 : 16) * 100 + 86;

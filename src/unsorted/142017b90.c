@@ -46,7 +46,7 @@ void sub_142017b90(struct s_142017b90_0 *a1)
             local_88 = v7;
             local_98 = v7;
             if ((uint8_t)sub_144ea88c0(&local_68, &local_78, &local_88, &local_98) != 0) {
-                if ((uint8_t)VCALL(v3, 8)(v3, &local_58, &local_88, &local_98)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 8))(v3, &local_58, &local_88, &local_98)   != 0) {
                     sub_141804a60((uint32_t)v6);
                 }
             }

@@ -44,7 +44,7 @@ void sub_1403e3090(struct s_1403e3090_0 *a1)
     sub_144e510e0((void *)v8 + 184);
     sub_144e510e0((void *)v8 + 144);
     if ((uint8_t)v10 == 0) {
-        sub_144d9c130(v8);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 64);
     } else {
         sub_1403e31f0(*(uint64_u *)&g_14760e898, v8);
     }

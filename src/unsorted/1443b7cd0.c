@@ -4,7 +4,7 @@
 #include "unsorted/14005c700.h"
 #include "unsorted/14067fcb0.h"
 
-uint128_t sub_1443b7cd0(void *a1, void *a2, struct s_1443b7cd0_2 *a3, void *a4)
+void sub_1443b7cd0(void *a1, void *a2, struct s_1443b7cd0_2 *a3, void *a4)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v12, v13, v15, v16, v17, v18, v19, v20, v21, v22,
         v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41,
@@ -78,11 +78,10 @@ uint128_t sub_1443b7cd0(void *a1, void *a2, struct s_1443b7cd0_2 *a3, void *a4)
         v11 = f32_min_x86(v57, v11);
     } while (3.1415927f > v58);
     if (f32_lessgreater(as_f32((uint32_t)v13), -1.0f) || f32_unordered(as_f32((uint32_t)v13), -1.0f)) {
-        v12 = v_fadd32x4(v12, v12);
         *(uint128_t *)a2 = v9;
         *(uint32_u *)a4 = v13;
-        a3->f0x0_64 = v12;
+        a3->f0x0_64 = v_fadd32x4(v12, v12);
         a3->f0x8_32 = 0;
     }
-    return v12;
+    return;
 }

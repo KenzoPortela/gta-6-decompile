@@ -50,13 +50,13 @@ void sub_14249ff50(struct s_14249ff50_0 *a1)
 
 void sub_14249ffd0(struct s_14249ffd0_0 *a1)
 {
-    struct s_14249ffd0_32 *v1, *v8;
+    struct s_14249ffd0_32 *v1, *v9;
     struct s_14249ffd0_33 *v2;
     struct s_14249ffd0_34 *v3;
     uint32_t v4;
     void *v5;
-    uint64_t v6;
-    struct s_1453b7c50_0 *v7;
+    uint64_t v6, v7;
+    struct s_1453b7c50_0 *v8;
     uint64_t local_50;
     uint8_t local_48[32];
 
@@ -73,14 +73,15 @@ void sub_14249ffd0(struct s_14249ffd0_0 *a1)
                 v4 = v3->f0x14_32;
                 if (v4 != 0) {
                     v5 = (void *)v3->f0x18_64;
-                    v6 = 0;
+                    v6 = (uint64_t)v4 << 3;
+                    v7 = 0;
                     for (;;) {
-                        v7 = *(ptr_u *)(v5 + v6);
-                        if (v7 != NULL) {
-                            if ((uint8_t)sub_1453b7c50(v7) != 0) goto L_b11;
+                        v8 = *(ptr_u *)(v5 + v7);
+                        if (v8 != NULL) {
+                            if ((uint8_t)sub_1453b7c50(v8) != 0) goto L_b11;
                         }
-                        v6 = v6 + 8;
-                        if ((uint64_t)v4 << 3 == v6) {
+                        v7 = v7 + 8;
+                        if (v6 == v7) {
                             v1 = (struct s_14249ffd0_32 *)a1->f0x8_64;
                             break;
                         }
@@ -98,9 +99,9 @@ void sub_14249ffd0(struct s_14249ffd0_0 *a1)
 L_b11:
     if (a1->f0x8_64 != 0) {
         sub_140004b40(&g_14abbf350);
-        v8 = (struct s_14249ffd0_32 *)a1->f0x8_64;
-        if (v8 != NULL) {
-            sub_1452dfd90(v8, (void *)a1 + 8);
+        v9 = (struct s_14249ffd0_32 *)a1->f0x8_64;
+        if (v9 != NULL) {
+            sub_1452dfd90(v9, (void *)a1 + 8);
         }
         a1->f0x8_64 = 0;
         sub_144d9dab0(&g_14abbf350);

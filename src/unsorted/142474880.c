@@ -24,9 +24,8 @@ int32_t sub_142474880(struct s_142474880_0 *a1, uint64_t a2)
         v6 = *(uint64_u *)(v2 + ((uint64_t)((uint32_t)v5 & 0x3f) << 3));
         if ((uint32_t)(v6 >> 56) > 254) break;
         if ((uint8_t)sub_144dad000(v6)   == 0) break;
-        v7 = *(uint64_u *)v3;
+        v7 = atomic_cas64((uint64_t)v3, v4, v5 & 0xffffffffffffff);
         v8 = v4 == v7;
-        *(uint64_u *)v3 = v8 ? v5 & 0xffffffffffffff : v7;
         v4 = v8 ? v4 : v7;
         if (((v4 - a2) & 0x80000000000000) == 0) {
             return v1;

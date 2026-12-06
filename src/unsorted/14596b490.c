@@ -47,12 +47,11 @@ void sub_14596b490(struct s_14596b490_0 *a1, struct s_1450caf90_0 *a2, uint64_t 
     return;
 }
 
-int8_t sub_14596b570(struct s_14596b570_0 *a1, struct s_14596b570_1 *a2)
+void sub_14596b570(struct s_14596b570_0 *a1, struct s_14596b570_1 *a2)
 {
     uint16_t v1;
     uint64_t v2;
     void *v3;
-    uint8_t v4;
 
     v1 = a1->f0x8_16;
     if (v1 == a1->f0xa_16) {
@@ -66,8 +65,7 @@ int8_t sub_14596b570(struct s_14596b570_0 *a1, struct s_14596b570_1 *a2)
     if (v3 != a2) {
         sub_145302dc0(v3, a2->f0x0_64);
     }
-    v4 = a2->f0x18_8;
-    *(uint8_t *)(v3 + 24) = v4;
+    *(uint8_t *)(v3 + 24) = a2->f0x18_8;
     *(uint128_u *)(v3 + 8) = *(uint128_u *)((void *)a2 + 8);
-    return v4;
+    return;
 }

@@ -4,7 +4,6 @@
 #include "unsorted/140004b40.h"
 #include "unsorted/140007b80.h"
 #include "unsorted/14026bb10.h"
-#include "unsorted/1406f0740.h"
 #include "unsorted/14108e940.h"
 #include "unsorted/1415ad1e0.h"
 #include "unsorted/144d9dab0.h"
@@ -13,11 +12,11 @@
 void sub_141180bc0(struct s_141180bc0_0 *a1, struct s_141180bc0_1 *a2, uint32_t a3)
 {
     void *v1;
-    struct s_141180bc0_32 *v2, *v4, *v15;
+    struct s_141180bc0_32 *v2, *v4, *v17;
     uint8_t v3, v11;
     struct s_1415ad1e0_0 *v5;
-    uint64_t v6, v7, v8, v12, v13, v14;
-    uint32_t v9, v10;
+    uint64_t v6, v7, v8, v12, v13, v15;
+    uint32_t v9, v10, v14, v16;
 
     v1 = (void *)a1 + 48;
     sub_140004b40(v1);
@@ -43,9 +42,9 @@ void sub_141180bc0(struct s_141180bc0_0 *a1, struct s_141180bc0_1 *a2, uint32_t 
             v11 = (uint8_t)v10 & 0x1f;
             v12 = v10 >> 5 << 2;
             v13 = *(uint64_u *)&g_14ab4e8a8 + v12;
-            *(uint32_u *)v13 = *(uint32_u *)v13 & rol32(0xfffffffe, v11);
-            v14 = *(uint64_u *)&g_14ab4e8b0 + v12;
-            *(uint32_u *)v14 = *(uint32_u *)v14 | shl32(1, v11);
+            v14 = atomic_and32(v13, rol32(0xfffffffe, v11));
+            v15 = *(uint64_u *)&g_14ab4e8b0 + v12;
+            v16 = atomic_or32(v15, shl32(1, v11));
             if (v4 == NULL) {
                 v2 = (struct s_141180bc0_32 *)a1->f0x50_64;
                 v3 = 1;
@@ -56,13 +55,15 @@ void sub_141180bc0(struct s_141180bc0_0 *a1, struct s_141180bc0_1 *a2, uint32_t 
             }
             if (v2 == NULL) break;
         } else {
-            v15 = (struct s_141180bc0_32 *)v2->f0x8_64;
-            if (v15 == NULL) {
-                if ((v3 & 1) != 0) break;
-                sub_144d9dab0(v1); return;
+            v17 = (struct s_141180bc0_32 *)v2->f0x8_64;
+            if (v17 == NULL) {
+                if ((v3 & 1) == 0) {
+                    sub_144d9dab0(v1); return;
+                }
+                break;
             }
             v4 = v2;
-            v2 = v15;
+            v2 = v17;
         }
     }
     sub_14512ee70(a1);

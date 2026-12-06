@@ -6,7 +6,7 @@
 #include "unsorted/141754360.h"
 #include "unsorted/144fdef30.h"
 
-void sub_1426b1390(struct s_1426b1390_0 *a1)
+struct s_141754360_0 *sub_1426b1390(struct s_1426b1390_0 *a1)
 {
     struct s_141754360_0 *v1;
     uint32_t v2, v5, v6, v7, v9, v10;
@@ -17,7 +17,7 @@ void sub_1426b1390(struct s_1426b1390_0 *a1)
 
     v1 = (struct s_141754360_0 *)sub_144fdf400(*(uint32_u *)(a1->f0x8_64 + 156));
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v2 = a1->f0x0_32;
     if (v2 == 0x1ffff) {
@@ -36,7 +36,7 @@ void sub_1426b1390(struct s_1426b1390_0 *a1)
     }
     v7 = a1->f0x4_32;
     if (v7 == 0x1ffff) {
-        return;
+        return v1;
     }
     v8 = *(ptr_u *)&g_14abb6918;
     v9 = v7 & 0x1ffff;
@@ -44,8 +44,8 @@ void sub_1426b1390(struct s_1426b1390_0 *a1)
     if ((~v10 & v8->f0x30_32) == 0 && (v10 & 0x7fe0000) == (v7 & 0xfffe0000)) {
         v11 = (void *)v8->f0x0_64;
         if (((v11 == NULL) | (v3 == NULL)) == 0) {
-            sub_141754360(v1, v3, v11 + v9 * v8->f0x8_32); return;
+            return sub_141754360(v1, v3, v11 + v9 * v8->f0x8_32);
         }
     }
-    return;
+    return v1;
 }

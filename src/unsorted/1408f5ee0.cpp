@@ -58,7 +58,7 @@ int32_t class_1461f7650::vf127(uint64_t a2)
     if (v1 > 6 || !(((uint32_t)98 >> ((uint32_t)v1 & 0x1f)) & 1)) {
         v2 = this->f0x9c_32;
     } else {
-        if ((uint8_t)this->vt->vf144(this, 1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf144)(this, 1)   != 0) {
             return 0;
         }
         v3 = this->f0x9c_32;
@@ -66,7 +66,7 @@ int32_t class_1461f7650::vf127(uint64_t a2)
         if (v4 == NULL) {
             v2 = v3;
         } else {
-            v5 = (struct s_1408f5ee0_33 *)sub_1451a56d0(((struct s_14019bd30_0 *)(v4->f0x78_64)));
+            v5 = (struct s_1408f5ee0_33 *)sub_1451a56d0(((struct class_146628a10 *)(v4->f0x78_64)));
             if (v5 != NULL && (v5->f0x143_8 & 1) != 0) {
                 return 0;
             }

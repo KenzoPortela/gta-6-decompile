@@ -34,14 +34,14 @@ int32_t sub_14410add0(void)
     return v1->f0xc_32 - v1->f0x10_32;
 }
 
-void sub_14410ade0(struct s_1419c3240_0 *a1)
+uint64_t sub_14410ade0(struct s_1419c3240_0 *a1)
 {
-    sub_1419c3240(a1); return;
+    return sub_1419c3240(a1);
 }
 
-void sub_14410adf0(struct s_14410adf0_0 *a1)
+uint64_t sub_14410adf0(struct s_14410adf0_0 *a1)
 {
-    sub_141a3e770(a1->f0x9c_32); return;
+    return sub_141a3e770(a1->f0x9c_32);
 }
 
 void *sub_14410ae00(uint32_t a1)

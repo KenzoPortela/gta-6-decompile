@@ -149,24 +149,24 @@ void sub_14157f970(struct s_14157f970_0 *a1, void *a2)
     return;
 }
 
-void sub_14157f9b0(struct s_14157f9b0_0 *a1)
+uint64_t sub_14157f9b0(struct s_14157f9b0_0 *a1)
 {
-    sub_14157f9c0(a1->f0x0_64, a1->f0x8_64); return;
+    return sub_14157f9c0(a1->f0x0_64, a1->f0x8_64);
 }
 
-void sub_14157f9c0(struct s_14157f9f0_0 *a1, struct s_14157f9f0_1 *a2)
+uint64_t sub_14157f9c0(struct s_14157f9f0_0 *a1, struct s_14157f9f0_1 *a2)
 {
-    sub_14157f9f0(a1, a2); return;
+    return sub_14157f9f0(a1, a2);
 }
 
-void sub_14157f9d0(struct s_14157f9d0_0 *a1)
+uint64_t sub_14157f9d0(struct s_14157f9d0_0 *a1)
 {
-    sub_14157f9e0(a1->f0x0_64, a1->f0x8_64); return;
+    return sub_14157f9e0(a1->f0x0_64, a1->f0x8_64);
 }
 
-void sub_14157f9e0(void *a1, void *a2)
+uint64_t sub_14157f9e0(void *a1, void *a2)
 {
-    sub_1410a35f0(a1, a2); return;
+    return sub_1410a35f0(a1, a2);
 }
 
 struct s_14157f9f0_0 *sub_14157f9f0(struct s_14157f9f0_0 *a1, struct s_14157f9f0_1 *a2)

@@ -9,7 +9,7 @@ int32_t sub_14130ff90(struct s_14130ff90_0 *a1, uint64_t a2, uint64_t a3)
     uint64_t rdi;
     uint64_t rbp;
     struct s_14130ff90_32 *v1, *v8, *v13, *v18;
-    uint64_t v2;
+    uint64_t v2, v23;
     void *v3;
     uint32_t v4, v5, v6, v9, v10, v11, v14, v15, v16, v19, v20, v21;
     uint8_t v7, v12, v17, v22;
@@ -156,11 +156,12 @@ int32_t sub_14130ff90(struct s_14130ff90_0 *a1, uint64_t a2, uint64_t a3)
     }
     v21 = v1->f0x4_32;
     v22 = v21 > (uint32_t)(a2 >> 32);
+    v23 = (a3 & 0xffffffffffffff00) | v22;
     if (((v20 + v21 <= (uint32_t)(a2 >> 32)) | v22) != 0) {
         rbp = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 | (uint8_t)rbp);
     }
-    if ((uint8_t)sub_14130ff90(v1, a2, (a3 & 0xffffffffffffff00) | v22)   == 0) {
+    if ((uint8_t)sub_14130ff90(v1, a2, v23)   == 0) {
         v2 = 0;
         rbp = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 | (uint8_t)rbp);

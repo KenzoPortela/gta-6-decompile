@@ -44,6 +44,6 @@ void sub_145e52b90(void *a1, int32_t a2)
         v4 = 0;
     }
     *(uint128_t *)v3 = v2;
-    sub_141a5f680(((struct s_141322e40_0 *)(v3)), ((struct s_1400016d0_33 *)(v1)), 180, v4, local_68, __noarg, local_58, local_50, local_48);
+    sub_141a5f680(v3, v1, 180, v4, local_68, __noarg, local_58, local_50, local_48);
     return;
 }

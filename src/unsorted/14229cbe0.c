@@ -12,7 +12,7 @@
 #include "unsorted/144f2aa50.h"
 #include "unsorted/144f97130.h"
 
-void sub_14229cbe0(struct class_14619bac0 *a1, uint64_t a2, uint32_t a3)
+void sub_14229cbe0(struct class_14619bac0 *a1, void *a2, uint32_t a3)
 {
     uint32_t v1;
     uint64_t v2, v4, v6, v11;
@@ -38,7 +38,7 @@ void sub_14229cbe0(struct class_14619bac0 *a1, uint64_t a2, uint32_t a3)
         if (v4 != 0) {
             ((fn_t)v4)(((uint64_t)v3 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v3);
+        sub_144d9c130(v3, 104);
     }
     v5 = (struct s_14229cbe0_33 *)sub_144f97130(104);
     if (v5 != NULL) {
@@ -71,7 +71,7 @@ void sub_14229cbe0(struct class_14619bac0 *a1, uint64_t a2, uint32_t a3)
         v11 = v8->f0xf08_16;
     }
     v8->f0xf08_16 = v11 + 1;
-    *(uint64_u *)(v12 + ((uint64_t)(uint16_t)v11 << 3)) = a2;
+    *(ptr_u *)(v12 + ((uint64_t)(uint16_t)v11 << 3)) = a2;
     v7->f0xf6_8 = 1;
     return;
 }

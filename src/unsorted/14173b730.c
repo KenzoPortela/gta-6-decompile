@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14173b730.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140178600.h"
 #include "unsorted/14072cf50.h"
 #include "unsorted/140db6c50.h"
@@ -84,7 +84,7 @@ void sub_14173b770(struct s_14173b770_0 *a1, uint32_t a2, uint32_t a3, uint64_t 
         *(ptr_u *)local_138 = v11;
         local_f8 = v19;
         v21 = (uint64_t)v14 + v16 + 12;
-        ((void (*)(FD_ANYARGS))sub_1447fbb30)(v17, *(uint32_u *)v21, &local_f8, v11, v15, v20,   &v22);
+        sub_1447fbb30(v17, *(uint32_u *)v21, &local_f8, v11, v15, v20,   &v22);
         v23 = (struct s_14173b770_35 *)v17->f0x2f8_64;
         *(uint64_u *)local_128 = v16;
         v24 = *(uint32_u *)v21;
@@ -99,7 +99,7 @@ void sub_14173b770(struct s_14173b770_0 *a1, uint32_t a2, uint32_t a3, uint64_t 
                 v30 = 0;
             } else {
                 v31 = *(float_u *)(v11 + 32);
-                ((__regs_t (*)(FD_ANYARGS))sub_14072cf50)(v25->f0x18_64,   &v32);
+                sub_14072cf50(v25->f0x18_64,   &v32);
                 v30 = 2.857143f / as_f32((uint32_t)v32) > v31;
             }
             if (!(as_f32((uint32_t)v22) > 0.25f) && ((v25->f0x30_32 != 1) & v30) != 1) {

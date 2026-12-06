@@ -22,16 +22,16 @@ uint64_t class_146484050::vf1(struct s_143640860_1 *a2)
         if (v2 == NULL) {
             return 0;
         }
-        local_48 = *(uint128_t *)(((char *)((void *)this)) + 32);
-        local_58 = *(uint128_t *)(((char *)((void *)this)) + 16);
+        local_48 = *(uint128_t *)((void *)this + 32);
+        local_58 = *(uint128_t *)((void *)this + 16);
         sub_140173a20(v2, this->f0x30_32, &local_58, &local_48);
     } else {
         if (v2 == NULL) {
             return 0;
         }
-        local_28 = *(uint128_t *)(((char *)((void *)this)) + 32);
-        local_38 = *(uint128_t *)(((char *)((void *)this)) + 16);
-        sub_141c7ed60(v2, a2->f0x38_32, a2->f0x34_32, this->f0x30_32, ((uint64_t)(&local_38)), ((uint64_t)(&local_28)));
+        local_28 = *(uint128_t *)((void *)this + 32);
+        local_38 = *(uint128_t *)((void *)this + 16);
+        sub_141c7ed60(v2, a2->f0x38_32, a2->f0x34_32, this->f0x30_32, &local_38, &local_28);
     }
     return (uint64_t)v2;
 }

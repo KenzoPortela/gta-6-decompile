@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/145efd210.h"
 
-uint128_t sub_145efd210(void *a1, void *a2, uint32_t a3)
+void sub_145efd210(void *a1, void *a2, uint32_t a3)
 {
     uint32_t v1, v2;
     uint128_t v3;
@@ -12,7 +12,7 @@ uint128_t sub_145efd210(void *a1, void *a2, uint32_t a3)
         if (v1 >= 11) {
             *(uint64_u *)a1 = 0;
             *(uint64_u *)(a1 + 8) = 0x3f800000;
-            return u128(0x3f800000, 0x0);
+            return;
         }
         v2 = v1 & 0x1f;
         if (lshr32(682, v2) & 1) {
@@ -26,5 +26,5 @@ uint128_t sub_145efd210(void *a1, void *a2, uint32_t a3)
         v3 = *(uint128_t *)(a2 + 80);
     }
     *(uint128_t *)a1 = v3;
-    return v3;
+    return;
 }

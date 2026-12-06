@@ -7,21 +7,21 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1458f21a0.h"
 
-void sub_1458f2110(void)
+struct class_1461b39c0 *sub_1458f2110(void)
 {
     struct class_1461b39c0 *v1;
 
-    v1 = (struct class_1461b39c0 *)sub_144d9c160(72);
+    v1 = (struct class_1461b39c0 *)sub_144d9c160(72, 8);
     if (v1 != NULL) {
         ((struct class_1461b39c0 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_1461b39c0 *class_1461b39c0::ctor()
 {
     ((struct class_1461b34d0 *)((struct class_1461b34d0 *)this))->ctor();
-    this->vt = ((struct class_1461b39c0_vtbl *)((void *)&g_1461b39c0));
+    this->vt = (void *)&g_1461b39c0;
     this->f0x8_64 = (uint64_t)&g_1461b3968;
     this->f0x10_64 = (uint64_t)&g_1461b3978;
     this->f0x18_64 = (uint64_t)&g_1461b3988;

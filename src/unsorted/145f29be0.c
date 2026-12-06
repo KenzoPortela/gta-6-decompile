@@ -6,10 +6,10 @@
 #include "unsorted/14160bca0.h"
 #include "unsorted/145ba7050.h"
 
-void class_14667d9c0__vf10(struct class_14667d9c0 *self)
+uint64_t class_14667d9c0__vf10(struct class_14667d9c0 *self)
 {
     uint64_t v1, v4, v6, v11;
-    uint32_t v2, v3, v5, v7, v8;
+    uint32_t v2, v3, v5, v7, v8, v12;
     struct s_145f29be0_32 *v9, *v10;
 
     v1 = self->f0x28_64;
@@ -23,7 +23,7 @@ void class_14667d9c0__vf10(struct class_14667d9c0 *self)
             v4 = self->f0x30_64;
             self->f0x30_64 = self->f0x40_64;
             self->f0x40_64 = v4;
-            return;
+            return v4;
         }
     }
     if ((uint32_t)(v1 >> 32) <= v2) {
@@ -58,8 +58,9 @@ void class_14667d9c0__vf10(struct class_14667d9c0 *self)
     v5 = self->f0x3c_32;
     v6 = self->f0x28_64;
 L_b13:
-    self->f0x28_32 = self->f0x38_32;
+    v12 = self->f0x38_32;
+    self->f0x28_32 = v12;
     self->f0x2c_32 = v5;
     self->f0x38_64 = v6;
-    return;
+    return v12;
 }

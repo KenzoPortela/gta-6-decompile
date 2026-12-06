@@ -4,13 +4,12 @@
 #include "unsorted/14045f6e0.h"
 #include "unsorted/144dda430.h"
 
-float sub_140b29190(struct class_1465f9fd0 *a1, uint64_t a2, uint8_t a3, uint128_t a4)
+void sub_140b29190(struct class_1465f9fd0 *a1, uint64_t a2, uint8_t a3, uint128_t a4)
 {
     uint8_t v1, v3, v5, v12, v13;
     uint128_t v2, v7;
     int32_t v4, v10, v11;
-    float v6, v8, v9;
-    uint32_t v14;
+    float v6, v8, v9, v14;
 
     v1 = *(uint8_t *)(a1->f0x18_64 + ((uint32_t)a1->f0xfc_16 & 0x1ff) + 5);
     v2 = sub_144ddfdc0(a1, a1->f0x198_64, a3, a4);
@@ -50,10 +49,10 @@ float sub_140b29190(struct class_1465f9fd0 *a1, uint64_t a2, uint8_t a3, uint128
     a1->f0x1af_8 = v13;
     a1->f0x1a4_32 = v2;
     if (v12 == v13) {
-        v14 = 0;
+        v14 = 0.0f;
     } else {
-        v14 = as_u32(v8 - (float)(int32_t)(uint32_t)v12);
+        v14 = v8 - (float)(int32_t)(uint32_t)v12;
     }
-    a1->f0x1a0_32 = v14;
-    return as_f32(v14);
+    a1->f0x1a0_32 = as_u32(v14);
+    return;
 }

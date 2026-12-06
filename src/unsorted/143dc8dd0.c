@@ -1,11 +1,11 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143dc8dd0.h"
-#include "unsorted/14030b630.h"
+#include "unsorted/142205bd0.h"
 #include "unsorted/143dc7ec0.h"
 #include "unsorted/1457d1ec0.h"
 
-int8_t sub_143dc8dd0(struct s_143dc8dd0_0 *a1, uint64_t a2)
+int8_t sub_143dc8dd0(struct class_146547050 *a1, uint64_t a2)
 {
     if ((uint32_t)a2 > 3) {
         sub_1457d1ec0(&g_146c31ac0, 1, 210, 0xb6e4ce46);

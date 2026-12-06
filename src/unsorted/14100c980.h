@@ -51,9 +51,9 @@ extern const uint8_t g_146625940[];
 int32_t sub_14100c980(void *a1);
 void *sub_14100ca20(void *a1, void *a2);
 uint64_t sub_14100ca60(uint64_t a1, void *a2);
-void sub_14100ca90(struct s_14100ca90_0 *a1, uint32_t a2, struct s_14100ca90_2 *a3);
-void sub_14100cca0(struct s_14100cca0_0 *a1, uint64_t a2);
-uint64_t sub_14100ccd0(struct s_14100ccd0_0 *a1, struct s_14100ccd0_1 *a2);
+uint64_t sub_14100ca90(struct s_14100ca90_0 *a1, uint32_t a2, struct s_14100ca90_2 *a3);
+uint64_t sub_14100cca0(struct s_14100cca0_0 *a1, uint64_t a2);
+void sub_14100ccd0(struct s_14100ccd0_0 *a1, struct s_14100ccd0_1 *a2);
 int32_t sub_14100cdb0(uint32_t a1, void *a2);
 
 #ifdef __cplusplus

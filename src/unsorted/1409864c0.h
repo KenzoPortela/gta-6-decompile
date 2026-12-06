@@ -21,7 +21,7 @@ extern v128_t g_149251680;
 extern uint64_t g_149251690;
 extern uint32_t g_1492516a0;
 
-void sub_1409864c0(struct s_1409864d0_0 *a1);
+int8_t sub_1409864c0(struct s_1409864d0_0 *a1);
 int8_t sub_1409864d0(struct s_1409864d0_0 *a1);
 
 #ifdef __cplusplus

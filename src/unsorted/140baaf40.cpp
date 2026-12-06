@@ -24,8 +24,8 @@ void class_1461f8040::vf3()
         this->f0x120_32 = v1 & 0xffffffef;
     } else {
         v2 = 1;
-        v3 = v_fmul32x4(u128(0x3fb504f33fb504f3, 0x3fb504f33fb504f3), *(uint128_u *)(((char *)((void *)this)) + 96));
-        v4 = v_fmul32x4(u128(0x3fb504f33fb504f3, 0x3fb504f33fb504f3), *(uint128_u *)(((char *)((void *)this)) + 112));
+        v3 = v_fmul32x4(u128(0x3fb504f33fb504f3, 0x3fb504f33fb504f3), *(uint128_u *)((void *)this + 96));
+        v4 = v_fmul32x4(u128(0x3fb504f33fb504f3, 0x3fb504f33fb504f3), *(uint128_u *)((void *)this + 112));
         if (*(uint8_t *)&g_14abbe2e0 == 0) {
             if ((uint8_t)sub_144f7b6a0() == 0) {
                 v2 = *(uint8_t *)&g_14abbe2e1;
@@ -59,7 +59,7 @@ void class_1461f8040::vf3()
                     v27 = f32_min_x86(0.0f, this->f0x130_f32) - *(float_u *)&g_14abbef4c;
                     this->f0x130_f32 = v27;
                     v28 = (uint128_t)as_u32(f32_max_x86(as_f32(as_u32(v27) ^ 0x80000000), v27));
-                    v29 = v_fdiv32x4(v_shuffle32x4(v28, v28, 0, 0, 0, 0), v_shuffle32x4(*(uint128_u *)(((char *)((void *)this)) + 232), (uint128_t)this->f0xf0_32, 0, 4, 2, 3));
+                    v29 = v_fdiv32x4(v_shuffle32x4(v28, v28, 0, 0, 0, 0), v_shuffle32x4(*(uint128_u *)((void *)this + 232), (uint128_t)this->f0xf0_32, 0, 4, 2, 3));
                     v30 = v_fcmp_uge32x4(v29, 0) & v_fmin_x86_32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v29);
                     this->f0x134_32 = (uint32_t)sub_1453ede80(this->f0x134_32, v26, v_shuffle32x4(v30, v30, 1, 1, 7, 7));
                     this->f0x138_32 = (uint32_t)sub_1453ede80(this->f0x138_32, v_shuffle64x2(v26, v26, 1, 2), v30);
@@ -99,9 +99,9 @@ void class_1461f8040::vf3()
                 }
             }
             v55 = this->f0x134_64;
-            v56 = ((char *)((void *)this)) + ((uint64_t)this->f0xd4_8 << 3);
-            v57 = v_shuffle32x4(*(uint128_u *)(((char *)((void *)this)) + 188), (uint128_t)*(uint32_u *)(((char *)(v56)) + 196), 0, 4, 2, 3);
-            this->f0x134_64 = v_select32x4(v_fcmp_olt32x4(v55, v57), v57, v_fmin_x86_32x4(v_shuffle32x4(*(uint128_t *)(((char *)((void *)this)) + 192), (uint128_t)*(uint32_u *)(((char *)(v56)) + 200), 0, 4, 2, 3), v55));
+            v56 = (void *)this + ((uint64_t)this->f0xd4_8 << 3);
+            v57 = v_shuffle32x4(*(uint128_u *)((void *)this + 188), (uint128_t)*(uint32_u *)(v56 + 196), 0, 4, 2, 3);
+            this->f0x134_64 = v_select32x4(v_fcmp_olt32x4(v55, v57), v57, v_fmin_x86_32x4(v_shuffle32x4(*(uint128_t *)((void *)this + 192), (uint128_t)*(uint32_u *)(v56 + 200), 0, 4, 2, 3), v55));
             this->f0x120_32 = (v6 & 0xfffffff0) | 2;
             this->f0xcc_64 = 0;
             this->f0xd4_8 = 0;

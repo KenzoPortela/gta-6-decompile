@@ -1,22 +1,26 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/142147360.h"
+#include "unsorted/1400580f0.h"
 #include "unsorted/1412dcb50.h"
 #include "unsorted/1453587f0.h"
 
-void class_146707560::vf7()
+uint64_t class_146707560::vf7()
 {
     uint32_t v1;
+    struct s_142147360_32 *v2;
     uint64_t local_20;
 
     v1 = this->f0x90_32;
     this->f0x90_32 = v1 | 0x40201;
-    sub_1453588a0(((struct class_1463cda20 *)(this->f0x48_64)), &local_20);
-    if ((*(uint8_t *)(local_20 + 74) & 0x40) == 0) {
-        if ((*(uint8_t *)(this->f0x8_64 + 64) & 0x10) == 0) {
-            return;
+    sub_1453588a0(this->f0x48_64, &local_20);
+    v2 = (struct s_142147360_32 *)local_20;
+    if ((v2->f0x4a_8 & 0x40) == 0) {
+        v2 = (struct s_142147360_32 *)this->f0x8_64;
+        if ((*(uint8_t *)((void *)v2 + 64) & 0x10) == 0) {
+            return (uint64_t)v2;
         }
     }
     this->f0x90_32 = v1 | 0x240201;
-    return;
+    return (uint64_t)v2;
 }

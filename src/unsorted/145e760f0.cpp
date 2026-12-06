@@ -23,7 +23,7 @@ void class_14668a5a0::vf2(uint8_t a2)
         }
     }
     if (this->f0x12_16 != 0) {
-        sub_14517f350(((struct s_1400910d0_0 *)(*(uint64_u *)&g_14a95dee0 + 0x20ba0)), ((struct class_14668a800 *)(this))); return;
+        sub_14517f350(*(uint64_u *)&g_14a95dee0 + 0x20ba0, this); return;
     }
     return;
 }

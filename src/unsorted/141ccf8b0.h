@@ -151,7 +151,7 @@ void sub_141cd0110(struct s_141cd0110_0 *a1, struct s_141cd0110_1 *a2);
 void sub_141cd0190(struct s_141cd0190_0 *a1, struct s_141cd0190_1 *a2);
 void sub_141cd05a0(struct s_141cd05a0_0 *a1, uint32_t a2, uint32_t a3);
 struct s_141cd06a0_0 *sub_141cd06a0(struct s_141cd06a0_0 *a1, struct s_141cd06a0_1 *a2);
-uint64_t sub_141cd0960(struct s_141cd0960_0 *a1, uint64_t a2, struct s_141cd0960_2 *a3, void *a4);
+void sub_141cd0960(struct s_141cd0960_0 *a1, uint64_t a2, struct s_141cd0960_2 *a3, void *a4);
 void sub_141cd0f00(struct s_141cd0f00_0 *a1, struct s_141cd0f00_0 *a2, uint64_t a3);
 
 #ifdef __cplusplus

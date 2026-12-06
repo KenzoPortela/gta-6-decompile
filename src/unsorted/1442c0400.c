@@ -4,7 +4,7 @@
 #include "unsorted/140180fe0.h"
 #include "unsorted/140adf130.h"
 
-void sub_1442c0400(struct s_1442c0400_0 *a1)
+uint64_t sub_1442c0400(struct s_1442c0400_0 *a1)
 {
     uint64_t v1;
     uint8_t local_98[136];
@@ -44,6 +44,5 @@ void sub_1442c0400(struct s_1442c0400_0 *a1)
         *(uint64_u *)&local_98[96] = 24;
         *(uint32_u *)&local_98[16] = (int16_t)a1->f0x10_16;
     }
-    sub_140adf130(a1->f0x0_64, local_98);
-    return;
+    return sub_140adf130(a1->f0x0_64, local_98, 0);
 }

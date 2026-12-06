@@ -7,10 +7,10 @@ extern "C" {
 #define s_142bc8db0_1 s_140004ce0_1
 
 
-struct s_1400525e0_33;
+struct class_14633aab0;
 struct s_140004ce0_1;
 
-void sub_142bc8db0(struct s_142bc8db0_0 *a1, struct s_142bc8db0_1 *a2);
+void sub_142bc8db0(struct class_14633aab0 *a1, struct s_142bc8db0_1 *a2);
 
 #ifdef __cplusplus
 }

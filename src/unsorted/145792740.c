@@ -19,7 +19,7 @@ int32_t sub_145792740(struct s_145792740_0 *a1, struct s_145792740_1 *a2)
     float v2, v5, v6, v7, v9;
     struct s_145792740_32 *v3;
     bool v4;
-    uint64_t v10;
+    uint64_t v10, v13;
     uint16_t v11;
     struct s_143c73b40_0 *v12;
 
@@ -94,10 +94,12 @@ int32_t sub_145792740(struct s_145792740_0 *a1, struct s_145792740_1 *a2)
                             }
                             v12 = (struct s_143c73b40_0 *)v3->f0x10_64;
                             if ((v3->f0x1d5_8 & 1) != 0) {
-                                if ((uint8_t)sub_143c73b40(v12) == 0) {
+                                v13 = sub_143c73b40(v12);
+                                v1 = ((uint64_t)a1 & 0xffffffffffffff00) | 38;
+                                if ((uint8_t)v13 == 0) {
                                     return 0;
                                 }
-                                return ((uint64_t)a1 & 0xffffffffffffff00) | 38;
+                                return v1;
                             }
                             if ((uint8_t)sub_1457929e0(v12) != 0) {
                                 return ((uint64_t)a1 & 0xffffffffffffff00) | 38;

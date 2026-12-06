@@ -7,17 +7,17 @@
 
 struct class_1465121a0 *class_1465121a0::ctor()
 {
-    this->vt = ((struct class_1465121a0_vtbl *)((void *)&g_1465121a0));
+    this->vt = (void *)&g_1465121a0;
     this->f0x8_32 = 0;
     this->f0xc_16 = 1;
     this->f0xe_8 = 0;
     this->f0x10_64 = 0x3f8000003ecccccd;
     this->f0x18_16 = 0;
     this->f0x1a_8 = 0;
-    *(uint64_u *)(((char *)((void *)this)) + 28) = 0x3f8000003f800000;
-    *(uint64_u *)(((char *)((void *)this)) + 36) = 0x3ecccccd3f4ccccd;
-    *(uint64_u *)(((char *)((void *)this)) + 44) = 0xfa3ecccccd;
-    *(uint64_u *)(((char *)((void *)this)) + 52) = 0x7d0000001f4;
+    *(uint64_u *)((void *)this + 28) = 0x3f8000003f800000;
+    *(uint64_u *)((void *)this + 36) = 0x3ecccccd3f4ccccd;
+    *(uint64_u *)((void *)this + 44) = 0xfa3ecccccd;
+    *(uint64_u *)((void *)this + 52) = 0x7d0000001f4;
     this->f0x3c_64 = 0x3f59999a3e99999a;
     this->f0x44_64 = 0x1f4000001f4;
     this->f0x4c_8 = 0;

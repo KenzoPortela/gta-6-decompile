@@ -43,7 +43,11 @@ int8_t sub_141150200(uint32_t a1, uint32_t a2)
     v6 = *(ptr_u *)&g_147f0df28;
     v7 = a2 & 0x1ffff;
     v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
-    if ((a2 ^ v8) > 0x1ffff || (v9 = v6->f0x30_32, (v8 & v9) != v9) || v1 == NULL) {
+    if ((a2 ^ v8) > 0x1ffff) {
+        return 0;
+    }
+    v9 = v6->f0x30_32;
+    if ((v8 & v9) != v9 || v1 == NULL) {
         return 0;
     }
     v10 = (void *)v6->f0x0_64;

@@ -17,9 +17,11 @@ int32_t vf3(struct s_14127ac00_0 *a2, uint64_t a3, uint32_t a4, uint64_t a5, uin
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146546f00) == 24, "");
 
+struct class_146546f00;
+
 extern const uint8_t g_146546f00[];
 
-void sub_1422ec680(void);
+struct class_146546f00 *sub_1422ec680(void);
 
 #ifdef __cplusplus
 }

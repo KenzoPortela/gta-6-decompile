@@ -26,7 +26,7 @@ struct s_1450ecc40_35 {
 _Static_assert(sizeof(struct s_1450ecc40_35) == 2288, "");
 #define s_1450ecc40_37 class_1462e68f0
 
-uint64_t sub_1450ecc40(void);
+void sub_1450ecc40(void);
 
 #ifdef __cplusplus
 }

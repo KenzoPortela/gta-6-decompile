@@ -8,7 +8,7 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/144f96a30.h"
 
-void class_1465d7d50__vf1(uint64_t a1, struct s_140fd1320_1 *a2)
+uint64_t class_1465d7d50__vf1(uint64_t a1, struct s_140fd1320_1 *a2)
 {
     struct s_140fd1320_32 *v1;
     struct s_140fd1320_33 *v2;
@@ -17,12 +17,14 @@ void class_1465d7d50__vf1(uint64_t a1, struct s_140fd1320_1 *a2)
     v1 = (struct s_140fd1320_32 *)sub_144e6ea00(a2, 0);
     if (v1 != NULL) {
         v2 = (struct s_140fd1320_33 *)sub_144f96a30(a2->f0x80_64);
-        if (v2 != NULL) {
+        if (v2 == NULL) {
+            v1 = (struct s_140fd1320_32 *)v2;
+        } else {
             sub_140fd1380(v2->f0x18_64, &local_14);
-            sub_140fd1390(v1->f0x9c_32, local_14);
+            v1 = (struct s_140fd1320_32 *)sub_140fd1390(v1->f0x9c_32, local_14);
         }
     }
-    return;
+    return (uint64_t)v1;
 }
 
 void sub_140fd1380(struct s_140fd1380_0 *a1, void *a2)
@@ -38,7 +40,7 @@ void sub_140fd1380(struct s_140fd1380_0 *a1, void *a2)
     return;
 }
 
-void sub_140fd1390(uint32_t a1, uint32_t a2)
+uint64_t sub_140fd1390(uint32_t a1, uint32_t a2)
 {
     uint64_t v1;
     struct s_1404b8950_0 *v2;
@@ -48,7 +50,7 @@ void sub_140fd1390(uint32_t a1, uint32_t a2)
     if (v1 != 0) {
         v2 = (struct s_1404b8950_0 *)sub_144e6e9f0(v1);
         local_c = a2;
-        sub_1404b8950(v2, 0x6d7d619c, &local_c, 10);
+        v1 = sub_1404b8950(v2, 0x6d7d619c, &local_c, 10);
     }
-    return;
+    return v1;
 }

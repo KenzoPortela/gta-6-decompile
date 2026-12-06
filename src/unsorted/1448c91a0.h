@@ -57,6 +57,7 @@ struct class_14668ff10 * ctor(); struct class_14668ff10 * deleting_dtor(uint32_t
 _Static_assert(sizeof(struct class_14668ff10) == 128, "");
 
 struct class_14659e650;
+struct class_14668fb90;
 struct class_14668ff10;
 struct class_14668ff70;
 
@@ -76,9 +77,9 @@ uint64_t class_14668ffa0__vf1(void);
 struct class_14659e650 *class_14668ffa0__vf2(void);
 uint64_t class_14668ffa0__vf3(void);
 uint64_t class_14668ffa0__vf4(void);
-void sub_1448c92a0(void);
+struct class_14668ff70 *sub_1448c92a0(void);
 void sub_1448c92d0(uint64_t a1, struct class_14668ff70 *a2);
-void sub_1448c92e0(void);
+struct class_14668ff10 *sub_1448c92e0(void);
 void sub_1448c9310(uint64_t a1, struct class_14668ff10 *a2);
 uint64_t class_14668ff10__vf1(void);
 struct class_14659e650 *class_14668ff10__vf2(void);
@@ -86,7 +87,7 @@ uint64_t class_14668ff10__vf3(void);
 uint64_t class_14668ff10__vf4(void);
 uint64_t class_14668fd50__vf1(void);
 struct class_14659e650 *class_14668fd50__vf2(void);
-void sub_1448c9550(void);
+struct class_14668fb90 *sub_1448c9550(void);
 uint64_t class_14668fb90__vf1(void);
 
 #ifdef __cplusplus

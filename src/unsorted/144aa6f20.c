@@ -41,7 +41,7 @@ uint64_t sub_144aa6f20(struct s_144aa6f20_0 *a1)
     do {
         v8 = *(ptr_u *)((void *)v4 + (v6 << 3) + 88);
         if (v8 == NULL) goto continue_b8;
-        if ((uint32_t)VCALL(v8, 28)(v8)   == 1) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v8, 28))(v8)   == 1) {
             return VCALL(v8, 30)(v8);
         }
         v7 = v4->f0xc4_32;

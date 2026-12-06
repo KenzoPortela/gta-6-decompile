@@ -60,10 +60,10 @@ uint64_t sub_1456f7130(struct s_1456f7130_0 *a1, void *a2, void *a3, uint32_t a4
                 }
             }
             v5 = v5 + 1;
+            v2 = v2 + 208;
             if (v5 >= (int32_t)a1->f0x84_32) {
                 return v4;
             }
-            v2 = v2 + 208;
         }
     }
     return 0;

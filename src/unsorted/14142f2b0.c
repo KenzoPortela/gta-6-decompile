@@ -13,7 +13,7 @@ int8_t sub_14142f2b0(struct s_14142f2b0_0 *a1, uint8_t a2, uint8_t a3, uint8_t a
     void *v1;
     struct s_140daf580_0 *v2;
     uint64_t v3;
-    uint8_t v4;
+    uint8_t v4, v5;
     uint8_t local_49;
     uint8_t local_48[32];
 
@@ -39,10 +39,11 @@ int8_t sub_14142f2b0(struct s_14142f2b0_0 *a1, uint8_t a2, uint8_t a3, uint8_t a
         local_49 = *(uint8_t *)v1;
         v3 = sub_140daf580(v2, a1, 5.0f, 1, 0, 1, a4, 0, &local_49, 0, 0, local_48);
         v4 = (int32_t)v3 > 0;
+        v5 = v4;
         if ((a2 | v4) == 0) {
             return sub_14142f3c0(a1);
         }
-        return v4;
+        return v5;
     }
     if (a2 != 0) {
         return 0;

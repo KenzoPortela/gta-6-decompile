@@ -35,10 +35,10 @@ struct s_140385840_0;
 extern uint32_t g_149feedc8;
 extern uint32_t g_149feedf8;
 
-void sub_1410c0d70(void *a1, void *a2, uint64_t a3, uint64_t a4);
-void sub_1410c0da0(void *a1, void *a2, uint64_t a3, uint64_t a4);
-void sub_1410c0dd0(struct s_1410c0dd0_0 *a1, void *a2);
-void sub_1410c0e90(struct class_1466a57b0 *a1);
+uint64_t sub_1410c0d70(void *a1, void *a2, uint64_t a3);
+void sub_1410c0da0(void *a1, void *a2);
+void *sub_1410c0dd0(struct s_1410c0dd0_0 *a1, void *a2);
+uint64_t sub_1410c0e90(struct class_1466a57b0 *a1);
 void sub_1410c0ee0(struct s_1410c0ee0_0 *a1, void *a2);
 
 #ifdef __cplusplus

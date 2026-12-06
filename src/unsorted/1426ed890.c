@@ -29,7 +29,7 @@ int32_t class_146218060__vf86(uint64_t a1, struct s_1426ed890_1 *a2)
                     if ((v3->f0xb79_8 & 8) == 0) {
                         return 163;
                     }
-                    if (sub_1450021b0(v3->f0x688_64) != 0) goto L_1426ed968;
+                    if (sub_1450021b0(v3->f0x688_64) != 0) goto L_b10;
                     return 163;
                 }
             }
@@ -43,7 +43,7 @@ int32_t class_146218060__vf86(uint64_t a1, struct s_1426ed890_1 *a2)
     if (((v5 != NULL) & (v4->f0x10_8 >> 5)) != 1 || (uint8_t)(v5->f0xfa_8 - 9) > 2) {
         return 163;
     }
-L_1426ed968:
+L_b10:
     v6 = (struct s_1426ed890_40 *)sub_144fa1860(v1);
     if (v6 != NULL) {
         if ((v6->f0xe48_8 & 0x40) != 0) {

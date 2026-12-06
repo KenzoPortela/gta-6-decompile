@@ -5,19 +5,17 @@
 #include "unsorted/144dac8f0.h"
 #include "unsorted/145268620.h"
 
-uint64_t sub_141ba2cb0(uint64_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint8_t a8, uint32_t a9)
+void sub_141ba2cb0(uint64_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint8_t a8, uint32_t a9)
 {
-    uint64_t v1;
-    uint8_t v2;
+    uint8_t v1;
     uint8_t local_150[320];
 
-    v1 = a3;
-    v2 = a8;
-    if (v2 != 1 && v2 != 33 && v2 != 6) {
-        ((struct class_14654cc80 *)((struct class_14654cc80 *)local_150))->ctor(a1, a2, a3, a4, a5, a6, a7, v2, a9);
-        v1 = sub_140bb9680((uint32_t)sub_145268620(), local_150);
+    v1 = a8;
+    if (v1 != 1 && v1 != 33 && v1 != 6) {
+        ((struct class_14654cc80 *)((struct class_14654cc80 *)local_150))->ctor(a1, a2, a3, a4, a5, a6, a7, v1, a9);
+        sub_140bb9680((uint32_t)sub_145268620(), local_150);
     }
-    return v1;
+    return;
 }
 
 struct class_14654cc80 *class_14654cc80::ctor(uint64_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint8_t a9, uint32_t a10)
@@ -36,7 +34,7 @@ struct class_14654cc80 *class_14654cc80::ctor(uint64_t a2, uint32_t a3, uint32_t
     this->f0x8_64 = 0;
     this->f0x10_32 = 0;
     this->f0x18_64 = 0;
-    this->vt = ((struct class_14654cc80_vtbl *)((void *)&g_14654cc80));
+    this->vt = (void *)&g_14654cc80;
     this->f0x120_32 = a3;
     this->f0x124_32 = a4;
     this->f0x128_32 = v6;
@@ -45,6 +43,6 @@ struct class_14654cc80 *class_14654cc80::ctor(uint64_t a2, uint32_t a3, uint32_t
     this->f0x134_32 = v3;
     this->f0x138_8 = v2;
     this->f0x13c_32 = v1;
-    sub_144dac8f0(((char *)((void *)this)) + 32, &local_28, 256);
+    sub_144dac8f0((void *)this + 32, &local_28, 256);
     return this;
 }

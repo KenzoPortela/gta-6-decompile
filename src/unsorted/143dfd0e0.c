@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143dfd0e0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1419a4e80.h"
 
 void sub_143dfd0e0(void *a1)
@@ -13,11 +13,13 @@ void sub_143dfd0e0(void *a1)
     return;
 }
 
-void sub_143dfd120(struct s_143dfd120_0 *a1)
+uint64_t sub_143dfd120(struct s_143dfd120_0 *a1)
 {
+    uint64_t v1;
     uint64_t local_18;
 
     sub_143dfd0e0(&local_18);
-    *(uint64_u *)a1->f0x8_64 = local_18;
-    return;
+    v1 = local_18;
+    *(uint64_u *)a1->f0x8_64 = v1;
+    return v1;
 }

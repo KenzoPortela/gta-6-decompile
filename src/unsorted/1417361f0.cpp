@@ -3,33 +3,33 @@
 #include "unsorted/1417361f0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1417361f0(void)
+struct class_1463b4208 *sub_1417361f0(void)
 {
     struct class_1463b4208 *v1;
 
-    v1 = (struct class_1463b4208 *)sub_144d9c160(176);
+    v1 = (struct class_1463b4208 *)sub_144d9c160(176, 16);
     if (v1 != NULL) {
         ((struct class_1463b4208 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_1463b4208 *class_1463b4208::ctor()
 {
     this->f0x8_32 = 0;
-    this->vt = ((struct class_1463b4208_vtbl *)((void *)&g_1463b4208));
-    *(uint64_u *)(((char *)((void *)this)) + 16) = 0xbf800000bf800000;
-    *(uint64_u *)(((char *)((void *)this)) + 24) = 0;
+    this->vt = (void *)&g_1463b4208;
+    *(uint64_u *)((void *)this + 16) = 0xbf800000bf800000;
+    *(uint64_u *)((void *)this + 24) = 0;
     this->f0x20_64 = 0xbf800000bf800000;
     this->f0x28_32 = 0x3e4ccccd;
-    *(uint128_u *)(((char *)((void *)this)) + 44) = 0;
+    *(uint128_u *)((void *)this + 44) = 0;
     this->f0x3c_64 = 0xbf800000;
-    *(uint64_u *)(((char *)((void *)this)) + 68) = 0x41700000bf800000;
-    *(uint64_u *)(((char *)((void *)this)) + 76) = 0xbf800000bf800000;
+    *(uint64_u *)((void *)this + 68) = 0x41700000bf800000;
+    *(uint64_u *)((void *)this + 76) = 0xbf800000bf800000;
     this->f0x54_64 = 0xbf800000bf800000;
     this->f0x5c_32 = 0xbf800000;
-    *(uint64_u *)(((char *)((void *)this)) + 96) = 0x3f80000000000000;
-    *(uint64_u *)(((char *)((void *)this)) + 104) = 0;
+    *(uint64_u *)((void *)this + 96) = 0x3f80000000000000;
+    *(uint64_u *)((void *)this + 104) = 0;
     this->f0x70_64 = 0xbf800000;
     this->f0x78_32 = 0;
     this->f0x80_64 = 0;

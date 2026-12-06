@@ -163,10 +163,10 @@ extern v256_t g_148770368;
 extern uint32_t g_149003435;
 extern v256_t g_14908f000;
 
-uint128_t sub_145eb67d0(void);
+void sub_145eb67d0(void);
 void sub_145eb67f0(void);
-int32_t sub_145eb6990(void);
-int32_t sub_145eb6be0(void);
+void sub_145eb6990(void);
+void sub_145eb6be0(void);
 void sub_145eb6c70(void);
 struct class_14659e650 *sub_145eb6cd0(void);
 struct class_14659e650 *sub_145eb6ce0(void);
@@ -186,9 +186,9 @@ int8_t sub_145eb6fb0(void);
 int16_t sub_145eb6fc0(void);
 int16_t sub_145eb6fd0(void);
 int16_t sub_145eb6fe0(void);
-void sub_145eb6ff0(void *a1, struct s_145378d50_0 *a2);
-void sub_145eb7010(void *a1, struct s_144e39ed0_1 *a2);
-uint128_t sub_145eb7030(void);
+uint64_t sub_145eb6ff0(void *a1, struct s_145378d50_0 *a2);
+uint64_t sub_145eb7010(void *a1, struct s_144e39ed0_1 *a2);
+void sub_145eb7030(void);
 void sub_145eb7200(struct s_145eb7200_0 *a1);
 void sub_145eb7280(uint8_t a1);
 int32_t sub_145eb7290(struct s_145eb7290_0 *a1, struct s_145eb7290_1 *a2);
@@ -197,7 +197,7 @@ void sub_145eb72f0(void);
 void sub_145eb7410(void);
 void sub_145eb7420(void *a1, void *a2, void *a3);
 void sub_145eb7440(uint32_t a1);
-int8_t sub_145eb75d0(uint8_t a1, struct class_1463de7c0 *a2);
+void sub_145eb75d0(uint8_t a1, struct class_1463de7c0 *a2);
 
 #ifdef __cplusplus
 }

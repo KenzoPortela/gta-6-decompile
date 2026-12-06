@@ -5,7 +5,7 @@
 #include "unsorted/141288090.h"
 #include "unsorted/1432402b0.h"
 
-int32_t sub_145d414d0(struct s_145d414d0_0 *a1)
+void sub_145d414d0(struct s_145d414d0_0 *a1)
 {
     if (a1->f0x68_32 == 1) {
         sub_143da14e0((void *)a1 + 104);
@@ -17,5 +17,5 @@ int32_t sub_145d414d0(struct s_145d414d0_0 *a1)
     a1->f0x94_32 = 0;
     a1->f0x9c_16 = 0xffff;
     a1->f0x9e_8 = 0;
-    return 0;
+    return;
 }

@@ -50,10 +50,10 @@ uint64_t sub_143dfdbb0(struct s_143dfdbb0_0 *a1, uint32_t a2, void *a3)
     return (uint64_t)a1;
 }
 
-void sub_143dfdcb0(void *a1)
+uint64_t sub_143dfdcb0(void *a1)
 {
     struct s_143dfdcb0_32 *v1;
 
     v1 = *(ptr_u *)a1;
-    sub_143dfdbb0(v1->f0x0_64, v1->f0x8_32, v1->f0x10_64); return;
+    return sub_143dfdbb0(v1->f0x0_64, v1->f0x8_32, v1->f0x10_64);
 }

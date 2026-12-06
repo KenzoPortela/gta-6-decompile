@@ -25,7 +25,11 @@ int32_t sub_145299340(struct s_145299340_0 *a1)
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
     v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-    if (((v5 >> 17) & 0x3ff) != v1 >> 22 || (v6 = v4->f0x30_32, (v5 & v6) != v6)) {
+    if (((v5 >> 17) & 0x3ff) != v1 >> 22) {
+        return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
+    }
+    v6 = v4->f0x30_32;
+    if ((v5 & v6) != v6) {
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
     v7 = (void *)v4->f0x0_64;

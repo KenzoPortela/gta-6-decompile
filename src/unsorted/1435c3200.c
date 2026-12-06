@@ -72,7 +72,7 @@ void sub_1435c3200(uint8_t a1)
         v9 = *(ptr_u *)&g_149589070;
         if (v9 != NULL) {
             v10 = (struct s_1435c3200_41 *)v9->f0x8_64;
-            if ((uint16_t)(v10->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+            if ((uint16_t)((uint32_t)v10->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
                 *(uint16_u *)&local_2c[4] = v9->f0x1c_16;
                 *(uint32_u *)local_2c = v9->f0x18_32;
                 v7->f0x121a4_8 = 1;

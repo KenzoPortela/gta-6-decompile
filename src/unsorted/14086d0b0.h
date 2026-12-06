@@ -32,7 +32,7 @@ struct s_14086d0b0_0;
 struct s_14086d0b0_0;
 
 void sub_14086d0b0(struct s_14086d0b0_0 *a1, void *a2, uint128_t a3, uint128_t a4, uint64_t a5);
-float sub_14086d430(struct s_14086d430_0 *a1, void *a2, uint128_t a3, uint128_t a4, uint32_t a5);
+void sub_14086d430(struct s_14086d430_0 *a1, void *a2, uint128_t a3, uint128_t a4, uint32_t a5);
 
 #ifdef __cplusplus
 }

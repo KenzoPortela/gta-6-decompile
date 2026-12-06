@@ -20,9 +20,9 @@ void sub_141aad150(void)
     uint32_t v1, v3, v5, v6, v7, v8, v9, v10, v11, v15, v17;
     struct s_141aad150_32 *v2;
     void *v4, *v13, *v16;
-    uint64_t v12, v18;
+    uint64_t v12, v18, v19;
     uint16_t v14;
-    struct s_141aad150_33 *v19;
+    struct s_141aad150_33 *v20;
 
     v1 = *(uint32_u *)&g_1469c5204;
     if (v1 == 0x1ffff) {
@@ -53,7 +53,10 @@ void sub_141aad150(void)
     }
     v10 = *(uint32_u *)(v4 + ((uint64_t)(v9 & 0x1ffff) << 2));
     v11 = ~v10 & v5;
-    if (v11 != 0 || (v10 & 0x7fe0000) != (v9 & 0xfffe0000)) {
+    if (v11 != 0) {
+        return;
+    }
+    if ((v10 & 0x7fe0000) != (v9 & 0xfffe0000)) {
         return;
     }
     v12 = v2->f0x0_64 + v3 * v2->f0x8_32;
@@ -66,15 +69,16 @@ void sub_141aad150(void)
     if (v15 != 0) {
         v16 = *(ptr_u *)&g_147c1cfa0;
         v17 = *(uint32_u *)&g_1469c5204;
-        v18 = 0;
+        v18 = (uint64_t)v15 << 5;
+        v19 = 0;
         do {
-            if (*(uint32_u *)(v16 + v18) == v17) goto L_b19;
-            v18 = v18 + 32;
-        } while ((uint64_t)v15 << 5 != v18);
+            if (*(uint32_u *)(v16 + v19) == v17) goto L_b19;
+            v19 = v19 + 32;
+        } while (v18 != v19);
     }
-    v19 = (struct s_141aad150_33 *)sub_141fcdab0();
-    v19->f0x0_32 = *(uint32_u *)&g_1469c5204;
-    v19->f0x4_32 = 1;
+    v20 = (struct s_141aad150_33 *)sub_141fcdab0();
+    v20->f0x0_32 = *(uint32_u *)&g_1469c5204;
+    v20->f0x4_32 = 1;
     *(uint8_t *)&g_147c1efee = 1;
 L_b19:
     *(uint32_u *)&g_147c1efc4 = 0;

@@ -33,9 +33,9 @@ struct s_140008d40_0;
 struct s_140008d40_0;
 struct s_14156abb0_0;
 
-float sub_14156a060(struct s_14156a060_0 *a1, struct s_14156a060_1 *a2);
+void sub_14156a060(struct s_14156a060_0 *a1, struct s_14156a060_1 *a2);
 void sub_14156a170(struct s_14156a170_0 *a1, struct s_14156a170_1 *a2);
-int8_t sub_14156a350(struct s_14156a350_0 *a1, struct s_14156a350_1 *a2);
+void sub_14156a350(struct s_14156a350_0 *a1, struct s_14156a350_1 *a2);
 uint64_t sub_14156a660(struct s_14156a660_0 *a1, void *a2);
 void sub_14156a790(struct s_14156a790_0 *a1, void *a2, void *a3);
 uint64_t sub_14156abb0(struct s_14156abb0_0 *a1, void *a2);

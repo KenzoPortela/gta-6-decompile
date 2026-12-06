@@ -5,5 +5,5 @@
 
 uint64_t sub_140de72a0(uint64_t a1, uint64_t a2)
 {
-    return sub_144d9c160(a2 << 2);
+    return sub_144d9c160(a2 << 2, a1);
 }

@@ -11,7 +11,7 @@ void *sub_1404e2bd0(void *a1, struct s_1404e2c30_0 *a2, void *a3)
     *(ptr_u *)a1 = a3;
     sub_1404e2c30(a2, a1);
     sub_144ed0120(a2, 0, *(uint64_u *)&g_14ab56e38);
-    sub_144ed0120(a2, 1, sub_1404e2c40(*(uint32_u *)a3));
+    sub_144ed0120(a2, 1, ((void * (*)(FD_ANYARGS))sub_1404e2c40)(*(uint32_u *)a3, 0));
     return a1;
 }
 

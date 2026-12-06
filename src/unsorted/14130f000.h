@@ -106,7 +106,7 @@ struct s_14130f670_1;
 void sub_14130f000(struct s_14130f000_0 *a1);
 void sub_14130f030(struct s_14130f030_0 *a1);
 int8_t sub_14130f520(uint32_t a1, uint32_t a2);
-int8_t sub_14130f670(struct s_14130f670_0 *a1, struct s_14130f670_1 *a2, uint32_t a3, uint32_t a4, uint8_t a5, uint8_t a6, uint64_t a7, uint64_t a8);
+void sub_14130f670(struct s_14130f670_0 *a1, struct s_14130f670_1 *a2, uint32_t a3, uint32_t a4, uint8_t a5, uint8_t a6, uint64_t a7, uint64_t a8);
 
 #ifdef __cplusplus
 }

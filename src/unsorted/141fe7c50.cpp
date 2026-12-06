@@ -16,9 +16,9 @@ int8_t class_1463ae400::vf4(struct s_1404bed30_32 *a2)
 
     v1 = (void *)a2->f0xc8_64;
     if (v1 != NULL) {
-        v2 = ((struct s_140163360_0 *)(*(ptr_u *)v1));
+        v2 = *(ptr_u *)v1;
         v3 = sub_140f2e360(v2->f0x1e4_32);
-        ((void (*)(FD_ANYARGS))sub_1405e6470)(v2, ((char *)((void *)self)) + 16,   &v4);
+        sub_1405e6470(v2, (void *)self + 16,   &v4);
         self = (struct class_1463ae400 *)((__clobbered_rcx & 0xffffffffffffff00) | (uint8_t)(as_f32((uint32_t)v3) >= as_f32((uint32_t)v4)));
     }
     return (v1 != NULL) & (uint8_t)(uint64_t)self;

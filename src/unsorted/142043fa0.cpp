@@ -23,7 +23,7 @@ int8_t class_1464fdaf0::vf4(struct s_14004dc20_0 *a2)
         if (this->f0x14_8 != 1) {
             return (v2->f0xcc8d_8 & 8) >> 3;
         }
-        return sub_1454387e0(((struct s_1409f1ff0_33 *)(v2)));
+        return sub_1454387e0(v2);
     }
     return 0;
 }

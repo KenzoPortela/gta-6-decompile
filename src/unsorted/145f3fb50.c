@@ -13,12 +13,10 @@ void sub_145f3fb50(void)
     if (v1 == NULL) {
         return;
     }
-    v2 = v1->f0x8_32;
-    v1->f0x8_32 = v2 - 1;
+    v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
     if (v2 == 1) {
         v1->vt->vf0(v1);
-        v3 = v1->f0xc_32;
-        v1->f0xc_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v1->f0xc_32, 0xffffffff);
         if (v3 == 1) {
             v1->vt->vf1(v1);
         }

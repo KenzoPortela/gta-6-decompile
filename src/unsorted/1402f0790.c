@@ -7,7 +7,7 @@
 #include "unsorted/144ecf830.h"
 #include "unsorted/144edcc50.h"
 
-uint128_t sub_1402f0790(struct class_1466503a0 *a1)
+void sub_1402f0790(struct class_1466503a0 *a1)
 {
     struct s_1402f0790_33 *v1;
     float v2, v6, v7, v9, v13, v17;
@@ -38,8 +38,7 @@ uint128_t sub_1402f0790(struct class_1466503a0 *a1)
         v17 = as_f32((uint32_t)v16) * as_f32(as_u32(v13) ^ 0x80000000);
         v18 = v_select32x4(insert128(v10, (uint32_t)-(int32_t)(as_f32((uint32_t)v10) < v17), 0, 32), insert128(v16, as_u32(v17), 0, 32), insert128(v16, as_u32(f32_min_x86(as_f32((uint32_t)v16) * v13, as_f32((uint32_t)v10))), 0, 32));
         v19 = insert128(v18, as_u32(as_f32((uint32_t)v18) + as_f32((uint32_t)v12)), 0, 32);
-        v12 = v_shuffle32x4(v_shuffle32x4(v19, v12, 0, 5, 2, 3), v19, 0, 1, 4, 4);
-        *(uint128_t *)v11 = v12;
+        *(uint128_t *)v11 = v_shuffle32x4(v_shuffle32x4(v19, v12, 0, 5, 2, 3), v19, 0, 1, 4, 4);
     }
-    return v12;
+    return;
 }

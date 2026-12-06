@@ -26,7 +26,7 @@ struct s_14032aa60_0;
 
 extern const uint8_t g_146393780[];
 
-void sub_14032aa60(struct s_14032aa60_0 *a1);
+uint64_t sub_14032aa60(struct s_14032aa60_0 *a1);
 
 #ifdef __cplusplus
 }

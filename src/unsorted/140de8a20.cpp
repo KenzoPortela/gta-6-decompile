@@ -27,7 +27,7 @@ void sub_140de8a20(struct s_140de8a20_0 *a1, struct s_1402be610_1 *a2, struct s_
     }
     a4->f0x2c_32 = v2;
     sub_14518b010(a4, a3);
-    VCALL(a4, 4)(a4, ((char *)((void *)a3)) + 32);
+    VCALL(a4, 4)(a4, (void *)a3 + 32);
     VCALL(a4, 19)(a4, a3->f0x48_32);
     a4->f0x68_16 = a3->f0x60_16;
     VCALL(a4, 17)(a4, a3->f0x64_8);

@@ -4,12 +4,12 @@
 #include "unsorted/14004c9c0.h"
 #include "unsorted/140948610.h"
 
-void class_1465639b0__vf3(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
+struct s_145ae80a0_16 *class_1465639b0__vf3(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
-    struct s_145ae80a0_32 *v1;
+    struct s_145ae80a0_16 *v1;
 
     v1 = *(ptr_u *)&g_14abbeee8;
     v1->f0x2c0_64 = a3;
     v1->f0x2c8_64 = a4;
-    return;
+    return v1;
 }

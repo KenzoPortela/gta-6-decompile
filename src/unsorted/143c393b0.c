@@ -10,7 +10,7 @@ void sub_143c393b0(struct s_143c393b0_0 *a1, float a2, float a3, float a4, uint3
 {
     uint64_t v1, v2, v3;
     struct s_143c393b0_32 *v4;
-    uint32_t v5, v6;
+    uint32_t v5, v6, v7;
     uint8_t local_98[92];
 
     v1 = a1->f0x0_64;
@@ -28,7 +28,8 @@ void sub_143c393b0(struct s_143c393b0_0 *a1, float a2, float a3, float a4, uint3
             v5 = (uint32_t)((v3 - v4->f0x0_64) / v4->f0x8_32) & 0x1ffff;
             v6 = a5;
             *(uint32_u *)local_98 = (*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & 0xfffe0000) | v5;
-            *(uint32_u *)&local_98[4] = v6 != 0 ? v6 : 0x6686685c;
+            v7 = v6 != 0 ? v6 : 0x6686685c;
+            *(uint32_u *)&local_98[4] = v7;
             *(uint128_t *)&local_98[32] = 0;
             *(uint32_u *)&local_98[48] = 0x41a00000;
             *(float_u *)&local_98[52] = a2;
@@ -36,7 +37,7 @@ void sub_143c393b0(struct s_143c393b0_0 *a1, float a2, float a3, float a4, uint3
             *(float_u *)&local_98[60] = a4;
             *(uint64_u *)&local_98[68] = 0x3f8000003f800000;
             *(uint8_t *)&local_98[84] = 1;
-            sub_14337ee40(local_98);
+            sub_14337ee40(local_98, (uint8_t)v6, (uint8_t)v7);
         }
     }
     return;

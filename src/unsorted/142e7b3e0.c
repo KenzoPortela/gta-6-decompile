@@ -32,7 +32,7 @@ void sub_142e7b3e0(struct s_142e7b3e0_0 *a1, void *a2)
         *(uint32_u *)a2 = v4;
         return;
     }
-    if ((uint8_t)VCALL(v5, 22)(v5, a2, v3, v2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 22))(v5, a2, v3, v2)   == 0) {
         v4 = 0;
         *(uint32_u *)a2 = v4;
         return;

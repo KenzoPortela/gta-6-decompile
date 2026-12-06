@@ -4,7 +4,7 @@
 #include "unsorted/141077b30.h"
 #include "unsorted/141bdf820.h"
 
-void class_1461abc90::vf13()
+int32_t class_1461abc90::vf13()
 {
-    sub_141077b30(((struct s_141077b30_0 *)(((char *)((void *)this)) + 616))); return;
+    return sub_141077b30((void *)this + 616);
 }

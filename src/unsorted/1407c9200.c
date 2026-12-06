@@ -10,8 +10,8 @@ int32_t sub_1407c9200(struct s_1407c9200_0 *a1)
     uint64_t rsi;
     uint32_t v1, v2;
     void *v3;
-    uint64_t v4;
-    struct s_1407c9200_32 *v5;
+    uint64_t v4, v5;
+    struct s_1407c9200_32 *v6;
 
     v1 = a1->f0x6c_32;
     v2 = (rsi & 0xffffffffffffff00) | 1;
@@ -19,13 +19,14 @@ int32_t sub_1407c9200(struct s_1407c9200_0 *a1)
         return v2;
     }
     v3 = (void *)a1->f0x70_64;
-    v4 = 0;
+    v4 = (uint64_t)v1 << 3;
+    v5 = 0;
     for (;;) {
-        v5 = *(ptr_u *)(v3 + v4);
-        if (v5 == NULL) break;
-        if ((uint8_t)sub_1452b2e40(v5->f0x10_64, v5->f0x1c_32) == 0) break;
-        v4 = v4 + 8;
-        if ((uint64_t)v1 << 3 == v4) {
+        v6 = *(ptr_u *)(v3 + v5);
+        if (v6 == NULL) break;
+        if ((uint8_t)sub_1452b2e40(v6->f0x10_64, v6->f0x1c_32) == 0) break;
+        v5 = v5 + 8;
+        if (v4 == v5) {
             return v2;
         }
     }

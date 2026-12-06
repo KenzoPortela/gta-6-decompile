@@ -32,9 +32,8 @@ int32_t sub_140217e10(struct s_140217e10_0 *a1, float a2, uint8_t a3)
                 if ((uint8_t)sub_1400062d0((void *)a1 + 8, 1, &local_60) != 0) break;
                 v3 = local_60;
             } else {
-                v4 = a1->f0x8_64;
+                v4 = atomic_cas64((uint64_t)&a1->f0x8_64, (uint64_t)v3, (uint64_t)(v3 + 4294967296));
                 v5 = v3 == v4;
-                a1->f0x8_64 = v5 ? v3 + 4294967296 : v4;
                 v3 = v5 ? v3 : v4;
                 if (local_60 == (uint64_t)v3) break;
                 local_60 = v3;
@@ -48,28 +47,29 @@ int32_t sub_140217e10(struct s_140217e10_0 *a1, float a2, uint8_t a3)
     } else {
         v6 = a1->f0x8_64;
         v7 = ((uint32_t)a1->f0x8_64 >> 7) & 0xffffff;
-        v8 = v7;
-        while (v8 != 0) {
-            if (v6 < 4294967296) {
-                pause();
-                v6 = a1->f0x8_64;
-            } else {
-                v9 = a1->f0x8_64;
-                v10 = v6 == v9;
-                a1->f0x8_64 = v10 ? v6 + -4294967296 : v9;
-                v11 = v10 ? v6 : v9;
-                if (v6 == v11) goto L_b23;
-                v6 = v11;
+        if (v7 != 0) {
+            v8 = v7;
+            for (;;) {
+                if (v6 < 4294967296) {
+                    pause();
+                    v6 = a1->f0x8_64;
+                } else {
+                    v9 = atomic_cas64((uint64_t)&a1->f0x8_64, (uint64_t)v6, (uint64_t)(v6 + -4294967296));
+                    v10 = v6 == v9;
+                    v11 = v10 ? v6 : v9;
+                    if (v6 == v11) goto L_b23;
+                    v6 = v11;
+                }
+                if (v8 == 1) break;
+                v8 = v8 - 1;
             }
-            v8 = v8 - 1;
         }
         v11 = a1->f0x8_64;
         local_60 = v11;
         for (;;) {
             if (v11 > 4294967295) {
-                v12 = a1->f0x8_64;
+                v12 = atomic_cas64((uint64_t)&a1->f0x8_64, (uint64_t)v11, (uint64_t)(v11 + -4294967296));
                 v13 = v11 == v12;
-                a1->f0x8_64 = v13 ? v11 + -4294967296 : v12;
                 v11 = v13 ? v11 : v12;
                 if (local_60 == (uint64_t)v11) break;
                 local_60 = v11;
@@ -113,9 +113,9 @@ int32_t sub_140217e10(struct s_140217e10_0 *a1, float a2, uint8_t a3)
             VCALL(a1, 17)(a1, (uint32_t)(int8_t)a1->f0x60_8, &local_60, 0);
         L_b32:
             v20 = a1->f0x62_8;
+            v14 = v20;
             if ((v20 & 2) == 0) break;
             if ((uint32_t)v15 < 3) {
-                v14 = v20;
                 v15 = (uint32_t)(v15 + 1);
             } else {
                 break;

@@ -68,7 +68,7 @@ extern const uint8_t g_1465450a0[];
 extern uint32_t g_1492e1c80;
 
 uint64_t sub_1411dcbe0(void *a1, uint64_t a2, uint32_t a3, struct class_1465450a0 *a4);
-void sub_1411dcd10(struct s_1411dcd10_0 *a1, uint64_t a2, struct s_1411dcd10_2 *a3);
+uint64_t sub_1411dcd10(struct s_1411dcd10_0 *a1, uint64_t a2, struct s_1411dcd10_2 *a3);
 void sub_1411dcd60(struct s_1411dcd60_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus

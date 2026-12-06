@@ -113,7 +113,7 @@ int8_t sub_1452ed900(struct s_1452ed900_0 *a1)
     uint16_t v1;
     uint8_t v2;
     void *v3;
-    uint64_t v4, v5;
+    uint64_t v4, v5, v6;
 
     v1 = a1->f0x18_16;
     if (v1 == 0) {
@@ -122,16 +122,17 @@ int8_t sub_1452ed900(struct s_1452ed900_0 *a1)
         v3 = (void *)a1->f0x10_64;
         v4 = sub_1453e4e20(*(uint32_u *)(*(uint64_u *)*(uint64_u *)v3 + 3344));
         if ((uint32_t)v4 != 6) {
-            v5 = 0;
+            v5 = (uint64_t)v1 - 1;
+            v6 = 0;
             do {
-                if ((uint64_t)v1 - 1 == v5) {
-                    v5 = v1;
+                if (v5 == v6) {
+                    v6 = v1;
                     break;
                 }
-                v4 = sub_1453e4e20(*(uint32_u *)(*(uint64_u *)*(uint64_u *)(v3 + (v5 << 3) + 8) + 3344));
-                v5 = v5 + 1;
+                v4 = sub_1453e4e20(*(uint32_u *)(*(uint64_u *)*(uint64_u *)(v3 + (v6 << 3) + 8) + 3344));
+                v6 = v6 + 1;
             } while ((uint32_t)v4 != 6);
-            v2 = v5 >= v1;
+            v2 = v6 >= v1;
         } else {
             v2 = 0;
         }

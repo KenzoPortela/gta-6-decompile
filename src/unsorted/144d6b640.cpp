@@ -8,6 +8,6 @@
 void *class_146740190::vf27(void *a2)
 {
     ((struct class_14673d360 *)((struct class_14673d360 *)this))->vf27(a2);
-    *(uint128_u *)(*(uint64_u *)a2 + 96) = *(uint128_u *)(((char *)((void *)this)) + 96);
+    *(uint128_u *)(*(uint64_u *)a2 + 96) = *(uint128_u *)((void *)this + 96);
     return a2;
 }

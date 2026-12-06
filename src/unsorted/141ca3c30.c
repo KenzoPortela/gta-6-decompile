@@ -12,7 +12,7 @@ int32_t sub_141ca3c30(struct class_14654d6e0 *a1)
 {
     void *v1;
     uint64_t v2;
-    uint32_t v3;
+    uint32_t v3, v5;
     bool v4;
 
     v1 = (void *)a1 + 296;
@@ -22,12 +22,12 @@ int32_t sub_141ca3c30(struct class_14654d6e0 *a1)
         sub_141499910(v1, __noarg);
         a1->f0x2128_32 = 1;
         a1->f0x212c_32 = 0xffffffff;
-        v3 = a1->f0x2128_32;
+        v3 = atomic_cas32((uint64_t)&a1->f0x2128_32, 1, 2);
         v4 = v3 == 1;
-        a1->f0x2128_32 = v4 ? 2 : v3;
+        v5 = v4 ? 1 : (uint64_t)v3;
         v2 = (uint32_t)v2;
         if (!v4) {
-            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, (uint32_t)(v4 ? 1 : (uint64_t)v3));
+            sub_1402675a0(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, v5);
         }
     }
     return v2;

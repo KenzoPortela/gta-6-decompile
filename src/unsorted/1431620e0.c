@@ -41,7 +41,7 @@ void sub_1431620e0(struct s_1431620e0_0 *a1, uint32_t a2)
         sub_1402499a0(v1, &local_28, a2, 1, 1);
         v2 = (struct s_1431620e0_33 *)local_28;
         if (v2 != NULL) {
-            if ((uint8_t)VCALL(v2, 17)(v2)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 17))(v2)   != 0) {
                 sub_145e75930(v2);
             }
         }

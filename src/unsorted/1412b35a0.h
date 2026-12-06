@@ -17,7 +17,7 @@ struct s_140adf960_34;
 struct s_1412b35a0_2;
 
 void sub_1412b35a0(uint64_t a1, struct s_1412b35a0_1 *a2, struct s_1412b35a0_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
-void sub_1412b35d0(void *a1, uint128_t a2);
+uint64_t sub_1412b35d0(void *a1, uint128_t a2);
 
 #ifdef __cplusplus
 }

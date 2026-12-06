@@ -8,8 +8,6 @@ extern "C" {
 #define s_144a122c0_1 s_1400016d0_33
 #define s_144a12860_1 s_1400016d0_33
 #define s_144a12a20_1 s_1400016d0_33
-#define s_144a120c0_0 s_1401774e0_36
-#define s_144a126e0_0 s_1401774e0_36
 #define s_144a11cb0_2 s_1400095e0_32
 #define s_144a12860_32 s_140bca1e0_32
 #define s_144a12a20_32 s_140e80030_32
@@ -28,6 +26,8 @@ int32_t vf27(uint32_t a2, uint32_t a3); struct class_1466b7220 * ctor(struct s_1
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466b7220) == 2936, "");
 #define s_144a126e0_32 class_14632f570
+#define s_144a120c0_0 class_1463ca1c0
+#define s_144a126e0_0 class_1463ca1c0
 #define s_144a11df0_32 class_146628a10
 #define s_144a11ec0_32 class_146628a10
 #define s_144a125d0_32 class_146628a10

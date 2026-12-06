@@ -27,9 +27,9 @@ void sub_145118a30(struct s_145118a30_0 *a1, struct s_142157654_3 *a2, uint64_t 
     uint64_t rdi;
     uint64_t rbx;
     uint8_t v1;
-    uint64_t v2, v4, v6;
-    struct s_14025d693_0 *v3;
-    void *v5;
+    uint64_t v2, v3, v5, v7;
+    struct s_14025d693_0 *v4;
+    void *v6;
     uint8_t local_38[8];
     uint64_t local_30;
     uint64_t local_28;
@@ -47,22 +47,23 @@ void sub_145118a30(struct s_145118a30_0 *a1, struct s_142157654_3 *a2, uint64_t 
     if (a3 == 0) {
         a3 = sub_145118a20(v1);
     }
+    v2 = (a3 + 15) & 0xfffffffffffffff0;
     __chkstk();
-    v2 = (uint64_t)local_38 - ((a3 + 15) & 0xfffffffffffffff0);
+    v3 = (uint64_t)local_38 - v2;
     if (v1 != 13) {
         if (v1 == 3) {
             memcpy(a2, (void *)a1 + 12, a1->f0x8_32); return;
         }
     } else {
         local_30 = 0;
-        v3 = (struct s_14025d693_0 *)sub_145118b00(v2);
-        v4 = a1->f0x8_32;
-        v5 = (void *)a1 + 12;
-        v6 = (uint64_t)a1->f0x4_32 - 12;
-        *(ptr_u *)(v2 - 8) = &local_30;
-        *(uint64_u *)(v2 - 16) = v4;
-        sub_14025d6a0(v3, v5, v6, a2, __unset(stack_28), __unset(stack_30));
-        sub_14025d693(v3);
+        v4 = (struct s_14025d693_0 *)sub_145118b00(v3);
+        v5 = a1->f0x8_32;
+        v6 = (void *)a1 + 12;
+        v7 = (uint64_t)a1->f0x4_32 - 12;
+        *(ptr_u *)(v3 - 8) = &local_30;
+        *(uint64_u *)(v3 - 16) = v5;
+        sub_14025d6a0(v4, v6, v7, a2, __unset(stack_28), __unset(stack_30));
+        sub_14025d693(v4);
     }
     return;
 }

@@ -23,7 +23,7 @@ struct class_146472a40;
 
 extern const uint8_t g_146472a40[];
 
-void sub_1435fb510(void);
+struct class_146472a40 *sub_1435fb510(void);
 void sub_1435fb540(uint64_t a1, struct class_146472a40 *a2);
 
 #ifdef __cplusplus

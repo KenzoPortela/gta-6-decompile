@@ -28,8 +28,8 @@ struct s_140005030_32;
 struct s_1400095e0_32;
 struct s_140005030_32;
 
-void sub_1422f9f40(struct s_1422f9f40_0 *a1, struct s_1422f9f40_1 *a2);
-void sub_1422fa000(struct s_1422fa000_0 *a1, struct s_1422fa000_1 *a2);
+uint64_t sub_1422f9f40(struct s_1422f9f40_0 *a1, struct s_1422f9f40_1 *a2);
+void *sub_1422fa000(struct s_1422fa000_0 *a1, struct s_1422fa000_1 *a2);
 
 #ifdef __cplusplus
 }

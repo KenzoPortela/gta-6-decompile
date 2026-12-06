@@ -47,7 +47,7 @@ extern const uint8_t g_1464e4690[];
 
 int32_t sub_1436a1020(struct class_1464e3c50 *a1);
 void sub_1436a10b0(struct s_1436a10b0_0 *a1);
-void sub_1436a1240(struct class_1464da570 *a1, struct s_1436a1240_1 *a2, void *a3);
+uint64_t sub_1436a1240(struct class_1464da570 *a1, struct s_1436a1240_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

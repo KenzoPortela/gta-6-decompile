@@ -229,7 +229,7 @@ void sub_1440b05b0(struct s_1440b05b0_0 *a1, struct s_1440b05b0_1 *a2, void *a3,
 void sub_1440b0870(struct s_1440b0870_0 *a1);
 void sub_1440b0920(struct s_1440b0920_0 *a1, struct s_1440b0920_1 *a2);
 void sub_1440b09a0(struct s_1440b09a0_0 *a1, struct s_1440b09a0_1 *a2);
-uint64_t sub_1440b0d00(void *a1, struct s_1440b0d00_1 *a2, struct s_1440b0d00_2 *a3);
+void sub_1440b0d00(void *a1, struct s_1440b0d00_1 *a2, struct s_1440b0d00_2 *a3);
 void sub_1440b1200(uint32_t a1, void *a2, void *a3);
 void *sub_1440b1240(uint32_t a1, void *a2, struct s_1440b1240_2 *a3);
 void *sub_1440b12b0(struct s_1440b12b0_0 *a1);

@@ -39,12 +39,14 @@ int8_t sub_140c3cc10(struct class_1463ba0c0 *a1, struct s_140c3cc10_1 *a2)
 int8_t sub_140c3cca0(uint8_t a1, uint32_t a2)
 {
     struct s_140c3cca0_32 *v1;
+    uint8_t v2;
 
     if (a1 == 3) {
         v1 = (struct s_140c3cca0_32 *)sub_144e63d10(a2);
         if (v1 != NULL) {
+            v2 = 1;
             if ((v1->f0x234_8 & 4) != 0) {
-                return 1;
+                return v2;
             }
         }
     }

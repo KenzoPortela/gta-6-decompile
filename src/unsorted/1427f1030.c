@@ -44,12 +44,14 @@ uint64_t sub_1427f10b0(struct s_142a85bf0_0 *a1, void *a2)
 {
     uint64_t rax;
     uint8_t v1;
+    uint64_t v2;
     uint8_t local_19;
 
     sub_14220ecf0(&local_19);
     v1 = *(uint8_t *)a2;
+    v2 = (rax & 0xffffffffffffff00) | v1;
     if (v1 != local_19) {
-        return (rax & 0xffffffffffffff00) | v1;
+        return v2;
     }
     return sub_142a884d0(a1, (void *)a1 + 1008);
 }

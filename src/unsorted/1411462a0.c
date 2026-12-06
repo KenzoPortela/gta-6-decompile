@@ -36,8 +36,8 @@ void sub_1411462a0(struct class_1463c0050 *a1, uint32_t a2)
     if ((uint8_t)sub_141146370(v2->f0x48_32, 0x853d63c4) == 0) {
         return;
     }
-    if ((uint8_t)VCALL(v4, 16)(v4, &g_14875e670)   == 0) {
-        if ((uint8_t)VCALL(v4, 16)(v4, &g_14875e690)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 16))(v4, &g_14875e670)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 16))(v4, &g_14875e690)   == 0) {
             return;
         }
         v5 = 225;

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1421c6d70.h"
 
-int32_t sub_1421c6d70(void *a1, void *a2)
+void sub_1421c6d70(void *a1, void *a2)
 {
     *(uint8_t *)(a1 + 12) = 0;
     *(uint8_t *)(a2 + 12) = 0;
@@ -20,5 +20,5 @@ int32_t sub_1421c6d70(void *a1, void *a2)
     *(uint8_t *)(a2 + 108) = 0;
     *(uint8_t *)(a1 + 124) = 0;
     *(uint8_t *)(a2 + 124) = 0;
-    return 0;
+    return;
 }

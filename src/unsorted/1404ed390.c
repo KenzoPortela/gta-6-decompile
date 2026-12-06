@@ -6,6 +6,6 @@ void *sub_1404ed390(void *a1)
 {
     uint32_t v1;
 
-    v1 = (uint32_t)VCALL(a1, 6)(a1);
+    v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 6))(a1);
     return (void *)((((int32_t)v1 < 0 ? 0 : (v1 >= *(uint16_u *)&g_1478b1ad8 ? 0 : (uint64_t)v1)) << 5) + *(uint64_u *)&g_1478b1ad0);
 }

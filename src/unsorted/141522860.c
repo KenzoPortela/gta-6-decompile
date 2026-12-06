@@ -24,24 +24,22 @@ void sub_141522860(struct class_1465007f0 *a1, void *a2)
     sub_1415228b0(a1, (uint32_t)v1); return;
 }
 
-int32_t sub_1415228b0(struct class_1465007f0 *a1, uint64_t a2)
+void sub_1415228b0(struct class_1465007f0 *a1, uint64_t a2)
 {
     uint64_t v1;
-    uint32_t v2, v3;
-    void *v4;
+    uint32_t v2;
+    void *v3;
 
     v1 = (uint64_t)(uint32_t)a2 << 3;
     *(uint32_u *)(a1->f0x168_64 + v1) = 0x1ffff;
     v2 = a1->f0x164_32 - 1;
-    if (v2 == (uint32_t)a2) {
-        v3 = a2;
-    } else {
-        v4 = (void *)a1->f0x168_64;
-        *(uint64_u *)(v4 + v1) = *(uint64_u *)(v4 + ((uint64_t)v2 << 3));
-        v3 = a1->f0x164_32 - 1;
+    if (v2 != (uint32_t)a2) {
+        v3 = (void *)a1->f0x168_64;
+        *(uint64_u *)(v3 + v1) = *(uint64_u *)(v3 + ((uint64_t)v2 << 3));
+        a2 = a1->f0x164_32 - 1;
     }
-    a1->f0x164_32 = v3;
-    return a2;
+    a1->f0x164_32 = a2;
+    return;
 }
 
 void sub_141522900(struct class_1465007f0 *a1, struct s_141522900_1 *a2)
@@ -59,7 +57,10 @@ void sub_141522900(struct class_1465007f0 *a1, struct s_141522900_1 *a2)
     v2 = *(ptr_u *)&g_14abb6918;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((~v4 & v2->f0x30_32) != 0 || (v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
+    if ((~v4 & v2->f0x30_32) != 0) {
+        return;
+    }
+    if ((v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
         return;
     }
     v5 = (void *)v2->f0x0_64;

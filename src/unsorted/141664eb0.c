@@ -42,7 +42,7 @@ void *sub_141664eb0(struct s_141664eb0_0 *a1)
         }
     }
 L_b11:
-    if ((uint8_t)VCALL(v2, 144)(v2, 1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 144))(v2, 1)   != 0) {
         return NULL;
     }
     if ((uint8_t)sub_144f1bda0(v2->f0x68_32) == 0) {

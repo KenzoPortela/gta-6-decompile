@@ -75,7 +75,7 @@ extern "C" {
 #define s_1437efcc0_2 s_140003340_34
 #define s_1437efcc0_34 s_1400095a0_32
 #define s_1437efcc0_37 s_140066dc0_40
-#define s_1437f0d00_0 s_14006bd80_33
+#define s_1437f0d00_0 s_140036d30_32
 #define s_1437f0d20_0 s_140088fc0_0
 #define s_1437f0d20_32 s_1400095a0_32
 #define s_1437f0d20_37 s_1400095a0_32
@@ -306,7 +306,7 @@ struct s_140003340_34;
 struct s_1437eec10_60;
 struct s_1437eec10_56;
 struct s_140003340_34;
-struct s_14006bd80_33;
+struct s_140036d30_32;
 struct s_140088fc0_0;
 struct s_1437f0d20_1;
 struct s_140fdd7d0_51;

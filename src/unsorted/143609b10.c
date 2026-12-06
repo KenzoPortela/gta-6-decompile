@@ -48,7 +48,7 @@ void *class_146479c20__vf1(uint64_t a1, void *a2, struct s_143609b10_2 *a3)
         *(uint32_u *)a2 = v3;
         return a2;
     }
-    if ((uint8_t)VCALL(v5, 1)(v5, 0xc7d3cbaa)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5, 0xc7d3cbaa)   == 0) {
         v3 = 0;
         *(uint32_u *)a2 = v3;
         return a2;

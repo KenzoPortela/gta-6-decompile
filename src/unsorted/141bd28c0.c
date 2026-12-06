@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/141bd28c0.h"
 #include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/140180fe0.h"
 #include "unsorted/1402bc1e0.h"
@@ -26,7 +26,7 @@ void sub_141bd28c0(uint32_t a1, int32_t a2, void *a3, struct s_141bd28c0_3 *a4, 
 {
     uint32_t v1, v7, v11, v12, v18, v28, v39, v44, v45, v46, v49;
     struct s_141bd28c0_32 *v2;
-    void *v3, *v4, *v15, *v22, *v24, *v29, *v30, *v33, *v35, *v40, *v41;
+    void *v3, *v4, *v15, *v22, *v24, *v33, *v35;
     uint64_t v5, v13, v25, v36, v43;
     struct s_140dc9370_1 *v6, *v8, *v9;
     uint8_t v10;
@@ -38,8 +38,12 @@ void sub_141bd28c0(uint32_t a1, int32_t a2, void *a3, struct s_141bd28c0_3 *a4, 
     struct s_141bd28c0_35 *v21, *v42, *v47;
     struct s_141bd28c0_41 *v26;
     struct s_141bd28c0_40 *v27;
+    struct class_14663bde0 *v29;
+    struct class_14663bde0 *v30;
     struct s_141bd28c0_37 *v37;
     struct s_141bd28c0_36 *v38;
+    struct class_14663bde0 *v40;
+    struct class_14663bde0 *v41;
     struct s_141bd28c0_42 *v48;
     uint64_t local_98;
     uint64_t local_90;
@@ -183,9 +187,9 @@ void sub_141bd28c0(uint32_t a1, int32_t a2, void *a3, struct s_141bd28c0_3 *a4, 
                             v24 = (void *)v26->f0x8_64;
                         }
                         v29 = *(ptr_u *)&g_14abcc310;
-                        VCALL(v29, 12)(v29, v24);
+                        v29->vt->vf12__purecall(v29, v24);
                         v30 = *(ptr_u *)&g_14abcc310;
-                        VCALL(v30, 12)(v30, v26);
+                        v30->vt->vf12__purecall(v30, v26);
                         a4 = (struct s_141bd28c0_3 *)local_90;
                     }
                 }
@@ -235,9 +239,9 @@ void sub_141bd28c0(uint32_t a1, int32_t a2, void *a3, struct s_141bd28c0_3 *a4, 
                             v35 = (void *)v37->f0x8_64;
                         }
                         v40 = *(ptr_u *)&g_14abcc310;
-                        VCALL(v40, 12)(v40, v35);
+                        v40->vt->vf12__purecall(v40, v35);
                         v41 = *(ptr_u *)&g_14abcc310;
-                        VCALL(v41, 12)(v41, v37);
+                        v41->vt->vf12__purecall(v41, v37);
                     }
                 }
                 v31->f0xb0_64 = (uint64_t)v34;

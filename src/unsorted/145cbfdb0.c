@@ -30,7 +30,7 @@
 #include "unsorted/145cc0430.h"
 #include "unsorted/145cc0480.h"
 
-void sub_145cbfdb0(void)
+uint64_t sub_145cbfdb0(void)
 {
     uint64_t v1, v3;
     uint32_t v2;
@@ -175,5 +175,5 @@ void sub_145cbfdb0(void)
     *(ptr_u *)&g_14abce390 = (void *)&g_1477aeff8;
     *(ptr_u *)&g_1477aefe0 = (void *)&g_1477aefc8;
     *(ptr_u *)&g_1477af000 = (void *)&g_1477aefe8;
-    return;
+    return (uint64_t)&g_1477aefd8;
 }

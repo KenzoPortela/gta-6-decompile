@@ -3,7 +3,7 @@
 #include "unsorted/1417fb3b0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140004b40.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140066af0.h"
 #include "unsorted/14062ec60.h"
 #include "unsorted/14085fee0.h"
@@ -16,10 +16,13 @@
 #include "unsorted/1417fb6b0.h"
 #include "unsorted/145450f20.h"
 
-void class_146657060::vf185()
+int8_t class_146657060::vf185()
 {
-    this->f0x6a8_8 = (uint8_t)sub_1417fb3d0(this) ^ 1;
-    return;
+    uint8_t v1;
+
+    v1 = (uint8_t)sub_1417fb3d0(this) ^ 1;
+    this->f0x6a8_8 = v1;
+    return v1;
 }
 
 int8_t sub_1417fb3d0(struct class_146657060 *a1)
@@ -76,7 +79,7 @@ int8_t sub_1417fb3d0(struct class_146657060 *a1)
             *(uint32_u *)&local_120[192] = 0xffffffff;
             *(uint16_u *)&local_120[196] = 0;
             *(ptr_u *)local_120 = (void *)&g_14665a2a0;
-            v7 = sub_1412dd620(v1, v6, ((struct class_14665a2d0 *)(local_120)));
+            v7 = sub_1412dd620(v1, v6, local_120);
             if ((uint8_t)v7 != 0) {
                 v8 = *(uint32_u *)&local_120[20];
                 if (v8 != -1) {
@@ -109,16 +112,17 @@ int8_t sub_1417fb3d0(struct class_146657060 *a1)
         if ((((uint32_t)(v11 - 10) < 0xfffffffe) & v14) != 1) {
             v12 = (v13 & 0xffffffffffffff00) | v14;
         } else {
-            ((uint64_t (*)(FD_ANYARGS))sub_1412dd3d0)(v1, (uint32_t)v11, 0,   &v12);
+            sub_1412dd3d0(v1, (uint32_t)v11, 0,   &v12);
         }
     continue_b19:
+        v9 = (v12 & 0xffffffffffffff00) | 1;
         if ((uint32_t)v11 != 17) {
             v11 = (uint32_t)v11 + 1;
         } else {
             break;
         }
     }
-    return (uint8_t)(uint32_t)((v12 & 0xffffffffffffff00) | 1) & 1;
+    return (uint8_t)v9 & 1;
 }
 
 int32_t class_146657060::vf165()
@@ -139,12 +143,12 @@ int32_t class_146657060::vf165()
 
 int8_t sub_1417fb650(struct class_146657060 *a1)
 {
-    struct s_14112fc80_0 *v1;
+    struct class_14633aab0 *v1;
     uint32_t local_20;
     uint32_t local_1c;
 
     local_1c = 0;
-    v1 = (struct s_14112fc80_0 *)a1->f0x378_64;
+    v1 = (struct class_14633aab0 *)a1->f0x378_64;
     sub_14112fd20(v1, 0x67d26872, &local_1c);
     sub_14112fc80(v1, &local_20, 0x77a848c7);
     return ((local_1c & 0x1000) | (local_20 ^ 0xf312ea27)) == 0;

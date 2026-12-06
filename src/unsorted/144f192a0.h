@@ -115,9 +115,9 @@ extern uint8_t g_148fcee14[];
 extern uint8_t g_148fcee18[];
 
 uint64_t sub_144f192a0(uint32_t a1, uint128_t a2, void *a3, uint64_t a4);
-uint64_t sub_144f19610(uint64_t a1);
-void sub_144f199d0(void *a1);
-uint64_t sub_144f19dc0(float a1);
+void sub_144f19610(uint64_t a1);
+uint64_t sub_144f199d0(void *a1);
+void sub_144f19dc0(float a1);
 
 #ifdef __cplusplus
 }

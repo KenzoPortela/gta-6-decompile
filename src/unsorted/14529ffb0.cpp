@@ -7,7 +7,7 @@ void class_14671af50::dtor()
 {
     void *v1;
 
-    this->vt = ((struct class_14671af50_vtbl *)((void *)&g_14671af50));
+    this->vt = (void *)&g_14671af50;
     if ((this->f0x10_8 & 1) != 0) {
         v1 = (void *)this->f0x8_64;
         if (v1 != NULL) {

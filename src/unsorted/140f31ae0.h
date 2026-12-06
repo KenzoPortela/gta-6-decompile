@@ -121,7 +121,7 @@ int32_t sub_140f31c80(struct s_140f31c80_0 *a1, struct s_140f31c80_1 *a2);
 void sub_140f31f70(struct s_140f31f70_0 *a1);
 int32_t sub_140f32160(struct s_140f32160_0 *a1, struct s_140f32160_1 *a2);
 void *sub_140f32450(int16_t a1);
-uint128_t sub_140f32490(struct s_140f32490_0 *a1);
+void sub_140f32490(struct s_140f32490_0 *a1);
 int8_t sub_140f324d0(struct s_140f324d0_0 *a1);
 void *sub_140f325d0(struct s_140f325d0_0 *a1, uint32_t a2);
 void *sub_140f32710(struct s_140f32710_0 *a1, uint32_t a2, uint32_t a3);

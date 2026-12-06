@@ -21,7 +21,7 @@ void sub_1429885c0(struct s_1429885c0_0 *a1, uint64_t a2, uint32_t a3, uint32_t 
     v3 = a6;
     v4 = a7;
     a1->f0x10_32 = a4;
-    ((__regs_t (*)(FD_ANYARGS))sub_142988820)(a4, v1,   &v5);
+    sub_142988820(a4, v1,   &v5);
     a1->f0x58_8 = v4;
     sub_14501f4a0(local_68, (uint8_t)v5, (uint16_t)a2, (uint16_t)a3, v3, 0, 255, 1, 1);
     v6 = *(uint64_u *)local_68;
@@ -102,8 +102,9 @@ void sub_1429885c0(struct s_1429885c0_0 *a1, uint64_t a2, uint32_t a3, uint32_t 
     return;
 }
 
-__regs_t sub_142988820(uint32_t a1, uint64_t a2)
+__regs_t sub_142988820(uint32_t a1)
 {
+    uint64_t rdx;
     uint64_t r9;
     uint64_t r10;
     uint64_t r11;
@@ -111,18 +112,18 @@ __regs_t sub_142988820(uint32_t a1, uint64_t a2)
     uint64_t v1, v2, v3;
 
     v1 = a1;
-    v2 = (uint32_t)a2;
+    v2 = (uint32_t)rdx;
     v3 = *(int32_u *)(g_146751d78 + (v1 << 2)) + (uint64_t)g_146751d78;
     switch (v1) {
     case 0:
-        return __regs(  (v2 & 0xffffffffffffff00) | (uint8_t)((uint8_t)a2 + 71),   xmm0);
+        return __regs(  (v2 & 0xffffffffffffff00) | (uint8_t)((uint8_t)rdx + 71),   xmm0);
     case 1:
-        return __regs(  (v2 & 0xffffffffffffff00) | (uint8_t)((uint8_t)a2 + 77),   xmm0);
+        return __regs(  (v2 & 0xffffffffffffff00) | (uint8_t)((uint8_t)rdx + 77),   xmm0);
     case 2:
         return __regs(  (v2 & 0xffffffffffffff00) | 83,   xmm0);
     case 3:
-        return __regs(  (v2 & 0xffffffffffffff00) | ((uint8_t)a2 | 0x62),   xmm0);
+        return __regs(  (v2 & 0xffffffffffffff00) | ((uint8_t)rdx | 0x62),   xmm0);
     default:
-        __indirect_jump(__undef64(),   v2,   v3,   a2,   g_146751d78,   r9,   r10,   r11);
+        __indirect_jump(__undef64(),   v2,   v3,   rdx,   g_146751d78,   r9,   r10,   r11);
     }
 }

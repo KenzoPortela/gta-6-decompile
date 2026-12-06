@@ -49,8 +49,8 @@ int32_t sub_143740590(uint32_t a1)
     struct s_143740590_32 *v1;
     uint32_t v2;
     void *v3;
-    uint64_t v4;
-    struct s_143740590_33 *v5;
+    uint64_t v4, v5;
+    struct s_143740590_33 *v6;
 
     v1 = (struct s_143740590_32 *)sub_144fbf8e0(a1);
     if (v1 == NULL) {
@@ -63,18 +63,19 @@ int32_t sub_143740590(uint32_t a1)
         return rsi;
     }
     v3 = (void *)v1->f0x20_64;
-    v4 = 0;
+    v4 = (uint64_t)v2 << 3;
+    v5 = 0;
     do {
-        v5 = *(ptr_u *)(v3 + v4);
+        v6 = *(ptr_u *)(v3 + v5);
         rsi = (rsi & 0xffffffffffffff00) | 1;
-        if ((v5->f0xfc_8 & 1) != 0) {
+        if ((v6->f0xfc_8 & 1) != 0) {
             return rsi;
         }
-        if ((uint8_t)sub_14526dfb0(v5) != 0) {
+        if ((uint8_t)sub_14526dfb0(v6) != 0) {
             return rsi;
         }
-        v4 = v4 + 8;
-    } while ((uint64_t)v2 << 3 != v4);
+        v5 = v5 + 8;
+    } while (v4 != v5);
     rsi = 0;
     return rsi;
 }

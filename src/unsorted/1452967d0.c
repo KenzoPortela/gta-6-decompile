@@ -45,7 +45,7 @@
 void sub_1452967d0(struct s_1452967d0_0 *a1, struct s_1452967d0_1 *a2, uint8_t a3)
 {
     uint64_t v1, v3, v8, v11, v12, v25, v26, v31, v32, v33, v37, v45, v50, v53, v56, v60, v65, v66, v67,
-        v69, v71, v74, v76, v77;
+        v69, v71, v74, v76, v77, v78;
     struct s_1409c4330_0 *v2;
     uint32_t v4, v5, v7, v9, v10, v17, v21, v34, v42, v49, v51, v59, v64, v75;
     struct s_1452967d0_34 *v6;
@@ -220,7 +220,7 @@ void sub_1452967d0(struct s_1452967d0_0 *a1, struct s_1452967d0_1 *a2, uint8_t a
                                 a1 = (struct s_1452967d0_0 *)local_720;
                                 goto continue_b45;
                             }
-                            if ((uint8_t)VCALL(v24, 1)(v24, 0xa47eab50, v26)   != 0) {
+                            if (((uint8_t (*)(FD_ANYARGS))VCALL(v24, 1))(v24, 0xa47eab50, v26)   != 0) {
                                 a1 = (struct s_1452967d0_0 *)local_720;
                                 goto continue_b45;
                             }
@@ -299,7 +299,7 @@ void sub_1452967d0(struct s_1452967d0_0 *a1, struct s_1452967d0_1 *a2, uint8_t a
                         v49 = v47->f0x1b8_32;
                         v50 = *(uint64_u *)(v48->f0x0_64 + 88);
                         if (v50 != (uint64_t)sub_140004810) {
-                            if ((uint8_t)((fn_t)v50)(v48, v47)   == 0) {
+                            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v50))(v48, v47)   == 0) {
                                 v51 = v49;
                             } else {
                                 v52 = *(ptr_u *)&local_6c8[16];
@@ -415,7 +415,7 @@ void sub_1452967d0(struct s_1452967d0_0 *a1, struct s_1452967d0_1 *a2, uint8_t a
                                         a1 = (struct s_1452967d0_0 *)local_720;
                                         *(uint32_u *)&local_5b8[4] = v64;
                                     }
-                                    *(uint64_u *)&local_700[32] = (((uint64_t)(sub_14046e350(local_5b0 + *(uint64_u *)&local_700[16], v36))) & 0xffffffffffffff00) | 1;
+                                    *(uint64_u *)&local_700[32] = (sub_14046e350(local_5b0 + *(uint64_u *)&local_700[16], v36) & 0xffffffffffffff00) | 1;
                                 }
                             }
                         L_b51:
@@ -521,9 +521,10 @@ void sub_1452967d0(struct s_1452967d0_0 *a1, struct s_1452967d0_1 *a2, uint8_t a
             v77 = (uint64_t)v75 * 184;
             for (;;) {
                 sub_14094b3d0(v76);
-                if (v77 == 184) break;
                 v76 = v76 + 184;
-                v77 = v77 - 184;
+                v78 = v77 - 184;
+                if (v77 == 184) break;
+                v77 = v78;
             }
         }
     }

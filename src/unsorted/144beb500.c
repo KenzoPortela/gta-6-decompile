@@ -10,6 +10,7 @@ void sub_144beb500(void *a1, void *a2, void *a3)
 {
     struct s_144beb500_32 *v1;
     uint64_t v2;
+    void *v3;
     uint128_t local_28;
 
     local_28 = *(uint128_u *)a1;
@@ -18,8 +19,9 @@ void sub_144beb500(void *a1, void *a2, void *a3)
         *(uint32_u *)a2 = 0;
         v2 = 0;
     } else {
+        v3 = (void *)v1 + 32;
         *(uint32_u *)a2 = sub_144f3a220(v1->f0xe80_32) != 0;
-        v2 = sub_145264d00((void *)v1 + 32);
+        v2 = sub_145264d00(v3);
     }
     *(uint32_u *)a3 = v2;
     return;

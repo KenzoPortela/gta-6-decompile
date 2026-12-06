@@ -10,16 +10,17 @@ void sub_1459bc3a0(struct s_1459bc3a0_0 *a1)
 {
     uint16_t v1;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = a1->f0xa_16;
     v2 = (void *)a1->f0x0_64;
     if (v1 != 0) {
-        v3 = 0;
+        v3 = (uint32_t)v1 << 3;
+        v4 = 0;
         for (;;) {
-            sub_144fb0750(*(uint64_u *)(v2 + v3));
-            v3 = v3 + 8;
-            if ((uint32_t)v1 << 3 == v3) break;
+            sub_144fb0750(*(uint64_u *)(v2 + v4));
+            v4 = v4 + 8;
+            if (v3 == v4) break;
         }
     }
     if (v2 != NULL) {

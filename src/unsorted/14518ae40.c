@@ -44,10 +44,10 @@ void sub_14518ae60(struct s_14518ae60_0 *a1, struct s_140de8da0_1 *a2, struct s_
     v6 = (void *)v5->f0x0_64;
     v7 = *(uint64_u *)(v6 + 416);
     if (v7 != (uint64_t)class_1466357b0__vf52) {
-        if ((uint8_t)((fn_t)v7)(v5)   != 0) goto L_b5;
+        if (((uint8_t (*)(FD_ANYARGS))((fn_t)v7))(v5)   != 0) goto L_b5;
         v6 = (void *)v5->f0x0_64;
     } else if ((uint8_t)class_1466357b0__vf52((struct class_1466357b0 *)v5) != 0) goto L_b5;
-    if ((uint8_t)((fn_t)*(uint64_u *)(v6 + 424))(v5)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)(v6 + 424)))(v5)   == 0) {
         return;
     }
     VCALL(v5, 54)(v5, 1);

@@ -25,7 +25,7 @@ uint64_t sub_14526f7b0(struct s_14526f7b0_0 *a1, void *a2, struct s_14526f7b0_2 
     __unknown("unlifted vcvtph2ps mem=read",   a3,   &v1,   &v2);
     *(v256_u *)local_e8 = concat256_128(v1, v2);
     local_c8 = *(uint128_t *)((void *)a3 + 16);
-    v3 = ((uint128_t (*)(FD_ANYARGS))sub_14526fbf0)((void *)a1 + 16, a2, &local_c8,   &v4);
+    v3 = sub_14526fbf0((void *)a1 + 16, a2, &local_c8,   &v4);
     if (!(as_f32((uint32_t)v3) > 0.0f)) {
         return v4;
     }

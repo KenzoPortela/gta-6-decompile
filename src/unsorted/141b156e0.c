@@ -30,17 +30,16 @@ void sub_141b156e0(struct s_141b156e0_0 *a1)
             *(uint32_u *)(v5 + 0xc8a4) = 0xbf800000;
             *(uint64_u *)((void *)a1 + (v2 << 3) + 0x122b0) = 0;
             v2 = v2 + 1;
-            if ((uint32_t)v1 == v2) break;
             v3 = v3 + 16;
+            if ((uint32_t)v1 == v2) break;
         }
     }
     return;
 }
 
-uint128_t sub_141b15780(void *a1)
+void sub_141b15780(void *a1)
 {
     void *v1, *v2;
-    uint128_t v3;
 
     v1 = a1 + 16;
     *(uint64_u *)v1 = 0x477a0000477a0000;
@@ -49,7 +48,6 @@ uint128_t sub_141b15780(void *a1)
     v2 = a1 + 48;
     *(uint64_u *)v2 = 0x477a0000477a0000;
     *(uint64_u *)(v2 + 8) = 0x477a0000477a0000;
-    v3 = *(uint128_t *)v2;
-    *(uint128_t *)(a1 + 32) = v3;
-    return v3;
+    *(uint128_t *)(a1 + 32) = *(uint128_t *)v2;
+    return;
 }

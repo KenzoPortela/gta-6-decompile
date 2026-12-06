@@ -19,10 +19,12 @@
 
 void sub_145857530(struct class_1466cd260 *a1)
 {
-    uint64_t v1;
+    void *v1;
+    uint64_t v2;
 
-    v1 = sub_1458575a0(a1);
-    sub_141b41b50((void *)a1 + 48, (uint8_t)v1);
+    v1 = (void *)a1 + 48;
+    v2 = sub_1458575a0(a1);
+    sub_141b41b50(v1, (uint8_t)v2);
     a1->f0xc8_64 = 0;
     a1->f0xb0_32 = 0;
     a1->f0xbd_8 = 0;
@@ -69,7 +71,10 @@ int8_t sub_1458575a0(struct class_1466cd260 *a1)
     v4 = *(ptr_u *)&g_14abbe2e8;
     v5 = v3 & 0x1ffff;
     v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
-    if ((~v6 & v4->f0x30_32) != 0 || (v6 & 0x7fe0000) != (v3 & 0xfffe0000)) {
+    if ((~v6 & v4->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v6 & 0x7fe0000) != (v3 & 0xfffe0000)) {
         return 0;
     }
     v7 = (void *)v4->f0x0_64;

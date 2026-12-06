@@ -6,7 +6,7 @@ extern "C" {
 #define s_140a296e0_1 s_1400016d0_33
 #define s_140a29650_0 s_140068730_0
 #define s_140a29660_32 s_140060340_1
-#define s_140a296e0_32 s_1400bf940_32
+#define s_140a296e0_32 s_1400bf940_16
 
 struct s_140a29660_0 {
     uint8_t _pad_0x0[80];
@@ -27,7 +27,7 @@ struct s_1400016d0_33;
 
 int32_t sub_140a29650(struct s_140a29650_0 *a1, struct s_140a296e0_1 *a2);
 int8_t sub_140a29660(struct s_140a29660_0 *a1, struct s_140a296e0_1 *a2);
-uint64_t sub_140a296e0(void *a1, struct s_140a296e0_1 *a2);
+void sub_140a296e0(void *a1, struct s_140a296e0_1 *a2);
 
 #ifdef __cplusplus
 }

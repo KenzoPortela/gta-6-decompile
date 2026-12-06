@@ -185,16 +185,18 @@ struct s_1408068b0_0;
 struct s_1408068b0_0;
 struct s_1408065c0_2;
 
+extern const uint8_t g_146770328[];
+
 void sub_1408065c0(struct s_1408068b0_0 *a1, uint32_t a2, struct s_1408065c0_2 *a3);
 void sub_1408068b0(struct s_1408068b0_0 *a1, void *a2, uint32_t a3, struct s_1408068b0_3 *a4);
 void sub_140806ac0(struct s_140806ac0_0 *a1, struct s_140806ac0_1 *a2);
 void sub_140806c20(struct s_140806c20_0 *a1, struct s_140806c20_1 *a2);
-int32_t sub_140806dd0(struct s_140806dd0_0 *a1);
+void sub_140806dd0(struct s_140806dd0_0 *a1);
 void sub_140806e10(struct s_140806e10_0 *a1);
 void *sub_140806f50(struct s_140806f50_0 *a1);
 __regs_t sub_140807070(struct s_140807070_0 *a1);
 void sub_140807290(struct s_140807290_0 *a1);
-float sub_1408072b0(struct s_1408072b0_0 *a1, void *a2, void *a3);
+void sub_1408072b0(struct s_1408072b0_0 *a1, void *a2, void *a3);
 int8_t sub_140807300(struct s_140807300_0 *a1);
 uint64_t sub_140807350(struct s_140807350_0 *a1, struct s_140807350_1 *a2);
 

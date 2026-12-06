@@ -13,7 +13,7 @@ __regs_t sub_140743730(struct s_140743730_0 *a1)
 {
     struct s_140743730_33 *v1;
     float v2;
-    uint32_t v3, v4, v10;
+    uint32_t v3, v4, v10, v11;
     uint128_t v5, v8, v9;
     struct s_144fe3470_1 *v6;
     uint64_t v7;
@@ -42,17 +42,17 @@ __regs_t sub_140743730(struct s_140743730_0 *a1)
             v5 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
             if (0.25f > as_f32((uint32_t)v5)) {
                 a1->f0x3dcd_8 = a1->f0x3dcd_8 | 4;
-                v1->f0x14_32 = v1->f0x14_32 | 0x10;
+                v10 = atomic_or32((uint64_t)&v1->f0x14_32, 16);
                 return __regs(  v7,   v5);
             }
         }
         v7 = a1->f0x2784_32 | a1->f0x1574_32;
     } else {
-        v10 = a1->f0x2784_32 | a1->f0x1574_32;
-        if (v10 == 0) {
-            return __regs(  v10,   v5);
+        v11 = a1->f0x2784_32 | a1->f0x1574_32;
+        if (v11 == 0) {
+            return __regs(  v11,   v5);
         }
-        v7 = v10;
+        v7 = v11;
     }
     sub_140743850(v1);
     return __regs(  v7,   v5);

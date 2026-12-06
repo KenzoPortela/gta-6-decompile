@@ -27,7 +27,7 @@ void sub_1458093f0(struct class_146416460 *a1, struct s_1458093f0_1 *a2)
     void *v3, *v5;
     uint32_t v4, v10, v12;
     v256_t v6;
-    uint128_t v7, v8, v9, v13, v14, v15, v16, v17, v18, v19, v22, v30;
+    uint128_t v7, v8, v9, v13, v14, v15, v16, v17, v18, v19, v22, v30, v31;
     struct s_1458093f0_34 *v11;
     float v20, v21, v24, v29;
     struct s_1458093f0_35 *v23;
@@ -67,7 +67,7 @@ void sub_1458093f0(struct class_146416460 *a1, struct s_1458093f0_1 *a2)
     v11 = (struct s_1458093f0_34 *)sub_144ecfea0(sub_144d9f7c0(v10));
     v12 = v11->f0x10_32;
     local_118 = *(uint128_t *)v11;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_118, v12, 1,   &v13);
+    sub_144edcc50(&local_118, v12, 1,   &v13);
     v14 = v_shuffle32x4(v9, v13, 0, 4, 2, 3);
     v15 = v_select32x4(v_fcmp_ole32x4(0, v14), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb));
     v16 = v_fadd32x4(v15, v14);
@@ -100,18 +100,19 @@ void sub_1458093f0(struct class_146416460 *a1, struct s_1458093f0_1 *a2)
         v24 = 1.4f;
     }
     v29 = as_f32((uint32_t)v22) - v21;
+    v30 = insert128(v22, as_u32(v29), 0, 32);
     if ((uint8_t)v28 != 0) {
         v24 = 1.0f;
     }
-    v25 = (uint32_t)!(as_f32((uint32_t)v_select32x4(insert128(v22, (uint32_t)-(int32_t)(v29 <= -3.1415927f), 0, 32), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), insert128(v22, as_u32(v29), 0, 32) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff))) > v24) + 1;
+    v25 = (uint32_t)!(as_f32((uint32_t)v_select32x4(insert128(v22, (uint32_t)-(int32_t)(v29 <= -3.1415927f), 0, 32), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), v30 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff))) > v24) + 1;
 L_b14:
     sub_14546c910(a1, v25);
     if (v2->f0x70_64 == 0) {
         if (a1->f0x1e0_16 >= 2048) {
-            v30 = v2->f0x50_32;
+            v31 = v2->f0x50_32;
             local_f8 = u128(0x3eb333333fa00000, 0x3eb333333eb33333);
             local_108 = v_fadd32x4(*(uint128_t *)v3, u128(0x80000000bf000000, 0x8000000080000000));
-            ((void (*)(FD_ANYARGS))sub_140681290)(local_e8, &local_108, &local_f8, v30, 39, 0x1ffff);
+            sub_140681290(local_e8, &local_108, &local_f8, v31, 39, 0x1ffff);
             a1->f0x1e0_16 = *(uint16_u *)local_e8;
         }
     }

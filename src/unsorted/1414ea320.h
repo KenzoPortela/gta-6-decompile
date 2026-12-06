@@ -25,7 +25,7 @@ struct s_1414ea6b0_0;
 
 void sub_1414ea320(struct class_1463fc300 *a1);
 void sub_1414ea370(struct class_1463fc300 *a1);
-uint128_t sub_1414ea5e0(struct s_1414ea5e0_0 *a1, void *a2);
+void sub_1414ea5e0(struct s_1414ea5e0_0 *a1, void *a2);
 int8_t sub_1414ea620(struct s_1414ea620_0 *a1, void *a2);
 int32_t sub_1414ea6b0(struct s_1414ea6b0_0 *a1, void *a2, uint128_t a3, void *a4);
 int32_t sub_1414ea850(void *a1, void *a2, uint128_t a3, void *a4);

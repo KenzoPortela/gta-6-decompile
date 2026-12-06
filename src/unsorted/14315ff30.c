@@ -34,7 +34,7 @@ int32_t sub_14315ff30(struct s_14315ff30_0 *a1, uint32_t a2)
         v3 = (struct s_14315ff30_33 *)local_30;
         if (v3 == NULL) {
             v2 = 0;
-        } else if ((uint8_t)VCALL(v3, 17)(v3)   == 0) {
+        } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 17))(v3)   == 0) {
             v2 = 0;
         } else {
             v2 = (uint32_t)sub_140ce9b60(v3);

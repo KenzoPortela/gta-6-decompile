@@ -48,7 +48,7 @@ void sub_144ab2740(struct s_1402a6520_1 *a1, struct s_144ab2740_1 *a2)
     do {
         v7 = (struct s_144ab2740_34 *)sub_144f2e340(v4->f0x28_64, v5);
         if (v7 == NULL) goto continue_b11;
-        if ((uint32_t)VCALL(v7, 8)(v7, v5)   != 3) goto continue_b11;
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v7, 8))(v7, v5)   != 3) goto continue_b11;
         v8 = v7->f0x64_32;
         v9 = (uint64_t)v8 & 0x1ffff;
         if (v9 != 0x1ffff) {

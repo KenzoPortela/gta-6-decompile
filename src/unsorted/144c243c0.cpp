@@ -24,9 +24,8 @@ int8_t class_14670bb00::vf15()
         if ((uint32_t)v4 == v3) {
             return v2 ^ 1;
         }
-        v5 = *(uint32_u *)&g_14ab56464;
+        v5 = atomic_cas32((uint64_t)&g_14ab56464, (uint32_t)v4, (uint32_t)(v4 + 1));
         v6 = (uint32_t)v4 == v5;
-        *(uint32_u *)&g_14ab56464 = v6 ? (uint32_t)(v4 + 1) : v5;
         v7 = v6 ? v4 : (uint64_t)v5;
         if ((uint32_t)v4 != v5) {
             v4 = v7;
@@ -35,6 +34,6 @@ int8_t class_14670bb00::vf15()
         }
     }
     v8 = *(ptr_u *)&g_14ab56468;
-    *(ptr_u *)(((char *)(v8)) + ((uint64_t)(uint32_t)v7 << 3)) = this;
+    *(ptr_u *)(v8 + ((uint64_t)(uint32_t)v7 << 3)) = this;
     return this->f0x98_8 ^ 1;
 }

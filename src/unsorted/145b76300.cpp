@@ -13,13 +13,13 @@ struct class_14659dba0 *class_14659dba0::vf0(uint32_t a2)
     uint16_t v1;
     struct s_145b76300_32 *v2;
 
-    this->vt = ((struct class_14659dba0_vtbl *)((void *)&g_14659dba0));
+    this->vt = (void *)&g_14659dba0;
     v1 = this->f0x1a_16;
     if (v1 != 0) {
-        sub_145b76360(((void *)(this->f0x10_64)), v1);
+        sub_145b76360(this->f0x10_64, v1);
     }
     if (a2 != 0) {
-        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14999ecb0));
+        v2 = *(ptr_u *)&g_14999ecb0;
         sub_14551cc70(v2, this);
         if (v2->f0x18_64 != 0) {
             sub_140189080(v2, this);

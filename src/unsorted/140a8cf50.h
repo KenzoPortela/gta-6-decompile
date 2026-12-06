@@ -17,8 +17,8 @@ struct s_140007210_32;
 struct s_140066da0_32;
 
 int32_t sub_140a8cf50(struct s_140a8d630_0 *a1, struct s_140a8cf50_1 *a2, struct s_140a8d630_1 *a3, void *a4);
-uint128_t sub_140a8d5e0(struct s_140a8d5e0_0 *a1, void *a2, void *a3);
-uint128_t sub_140a8d610(void *a1, void *a2, void *a3);
+void sub_140a8d5e0(struct s_140a8d5e0_0 *a1, void *a2, void *a3);
+void sub_140a8d610(void *a1, void *a2, void *a3);
 uint64_t sub_140a8d630(struct s_140a8d630_0 *a1, struct s_140a8d630_1 *a2, struct s_140a8d6a0_2 *a3, struct s_140a8d6a0_2 *a4);
 
 #ifdef __cplusplus

@@ -11,12 +11,12 @@
 #include "unsorted/143ddc830.h"
 #include "unsorted/144f9fd70.h"
 
-uint128_t sub_144a240b0(struct s_144a24120_0 *a1, struct s_144a241e0_0 *a2, uint128_t a3, void *a4, uint64_t a5)
+void sub_144a240b0(struct s_144a24120_0 *a1, struct s_144a241e0_0 *a2, uint128_t a3, void *a4, uint64_t a5)
 {
-    return sub_144a240c0(a1, a2, a3, a4, a5);
+    sub_144a240c0(a1, a2, a3, a4, a5); return;
 }
 
-uint128_t sub_144a240c0(struct s_144a24120_0 *a1, struct s_144a241e0_0 *a2, uint128_t a3, void *a4, uint64_t a5)
+void sub_144a240c0(struct s_144a24120_0 *a1, struct s_144a241e0_0 *a2, uint128_t a3, void *a4, uint64_t a5)
 {
     uint64_t v1;
     uint8_t local_58[32];
@@ -24,7 +24,8 @@ uint128_t sub_144a240c0(struct s_144a24120_0 *a1, struct s_144a241e0_0 *a2, uint
     v1 = a5;
     *(v256_u *)local_58 = v256(0, 0, 0, 0);
     sub_144a24120(a1, a2, local_58);
-    return sub_144a241e0(a2, local_58, a3, a4, v1);
+    sub_144a241e0(a2, local_58, a3, a4, v1);
+    return;
 }
 
 void sub_144a24120(struct s_144a24120_0 *a1, struct s_144a245a0_1 *a2, void *a3)
@@ -61,11 +62,11 @@ void sub_144a24120(struct s_144a24120_0 *a1, struct s_144a245a0_1 *a2, void *a3)
     return;
 }
 
-uint128_t sub_144a241e0(struct s_144a241e0_0 *a1, struct s_144a241e0_1 *a2, uint128_t a3, void *a4, uint64_t a5)
+void sub_144a241e0(struct s_144a241e0_0 *a1, struct s_144a241e0_1 *a2, uint128_t a3, void *a4, uint64_t a5)
 {
     uint128_t v1, v3, v4, v5, v7, v8, v9, v12, v13, v14, v15, v16, v17, v18, v19, v20, v22, v23, v24,
         v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v38, v39, v40, v41, v42, v43, v47,
-        v48, v49, v50, v51, v52, v53, v54, v55, v56;
+        v48, v49, v50, v51, v52, v53, v54, v55;
     void *v2, *v6, *v10, *v11;
     uint64_t v21, v37;
     float v44, v45, v46;
@@ -134,25 +135,25 @@ uint128_t sub_144a241e0(struct s_144a241e0_0 *a1, struct s_144a241e0_1 *a2, uint
     v53 = v_shuffle32x4(v52, v49, 0, 1, 2, 7);
     v54 = v_fround_rtz32x4(v_fmul32x4(v19, v53));
     v55 = (uint32_t)v_truncsats32to16x4(v_ftosi_rtz32x4(v54));
-    v56 = v_shuffle32x4(v_shuffle32x4(v52, v_fmuladd32x4(v_fneg32x4(v54), u128(0x4200000042000000, 0x4200000042000000), v53), 4, 5, 2, 3), v_add16x8(v_shuffle32x4(v55, v55, 0, 0, 0, 0), v49), 0, 1, 2, 7);
-    *(uint128_t *)v2 = v56;
-    return v56;
+    *(uint128_t *)v2 = v_shuffle32x4(v_shuffle32x4(v52, v_fmuladd32x4(v_fneg32x4(v54), u128(0x4200000042000000, 0x4200000042000000), v53), 4, 5, 2, 3), v_add16x8(v_shuffle32x4(v55, v55, 0, 0, 0, 0), v49), 0, 1, 2, 7);
+    return;
 }
 
 uint128_t sub_144a24550(float a1, uint128_t a2, float a3)
 {
-    float v1;
+    float v1, v2;
 
-    v1 = as_f32((uint32_t)as_u128(tanf(a3 * 0.008726646f)));
-    return insert128(0x358637bd, (uint32_t)-(int32_t)(1e-6f < f32_max_x86(as_f32(as_u32(v1) ^ 0x80000000), v1)), 0, 32) & insert128(a2, as_u32((as_f32((uint32_t)a2) + a1) / v1), 0, 32);
+    v1 = as_f32((uint32_t)a2) + a1;
+    v2 = as_f32((uint32_t)as_u128(tanf(a3 * 0.008726646f)));
+    return insert128(0x358637bd, (uint32_t)-(int32_t)(1e-6f < f32_max_x86(as_f32(as_u32(v2) ^ 0x80000000), v2)), 0, 32) & insert128(a2, as_u32(v1 / v2), 0, 32);
 }
 
-float sub_144a245a0(struct s_144a245a0_0 *a1, struct s_144a245a0_1 *a2, void *a3)
+void sub_144a245a0(struct s_144a245a0_0 *a1, struct s_144a245a0_1 *a2, void *a3)
 {
     v256_t v1;
     void *v2;
     uint128_t v3, v4, v5, v6, v7, v8, v9;
-    float v10, v11, v12;
+    float v10, v11;
     uint128_t local_78;
     uint8_t local_68[64];
 
@@ -172,23 +173,23 @@ float sub_144a245a0(struct s_144a245a0_0 *a1, struct s_144a245a0_1 *a2, void *a3
     v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));
     v10 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7)));
     v11 = as_f32(rsqrtss(as_u32(v10)));
-    v12 = as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v10), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v11 * v11 * v10, -0.5f, 0.5f), v11, v11) * v10), 0, 32))) - a2->f0x54_f32;
-    a1->f0x8_f32 = v12;
-    return v12;
+    a1->f0x8_f32 = as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v10), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v11 * v11 * v10, -0.5f, 0.5f), v11, v11) * v10), 0, 32))) - a2->f0x54_f32;
+    return;
 }
 
-uint128_t sub_144a246a0(struct s_144a24700_0 *a1, struct s_144a241e0_0 *a2, void *a3, uint64_t a4)
+void sub_144a246a0(struct s_144a24700_0 *a1, struct s_144a241e0_0 *a2, void *a3, uint64_t a4)
 {
-    return sub_144a246b0(a1, a2, a3, a4);
+    sub_144a246b0(a1, a2, a3, a4); return;
 }
 
-uint128_t sub_144a246b0(struct s_144a24700_0 *a1, struct s_144a241e0_0 *a2, void *a3, uint64_t a4)
+void sub_144a246b0(struct s_144a24700_0 *a1, struct s_144a241e0_0 *a2, void *a3, uint64_t a4)
 {
     uint8_t local_48[32];
 
     *(v256_u *)local_48 = v256(0, 0, 0, 0);
     sub_144a24700(a1, local_48);
-    return sub_144a241e0(a2, local_48, 0.0, a3, a4);
+    sub_144a241e0(a2, local_48, 0.0, a3, a4);
+    return;
 }
 
 void sub_144a24700(struct s_144a24700_0 *a1, void *a2)

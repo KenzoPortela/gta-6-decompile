@@ -4,9 +4,9 @@
 #include "unsorted/14003ef50.h"
 #include "unsorted/1402769a0.h"
 
-void class_146401c40::vf6()
+int32_t class_146401c40::vf6()
 {
-    uint32_t v1, v2, v3;
+    uint32_t v1, v2, v3, v4;
 
     v1 = *(uint32_u *)&g_14abbef44;
     if (this->f0x138_32 != v1) {
@@ -24,7 +24,7 @@ void class_146401c40::vf6()
         }
     }
     if (this->f0x268_32 == v1) {
-        return;
+        return v1;
     }
     this->f0x26c_8 = 0;
     v3 = this->f0x25c_32;
@@ -35,8 +35,11 @@ void class_146401c40::vf6()
             this->f0x264_8 = 1;
         }
     }
-    if (this->f0x264_8 == 0) {
+    if (this->f0x264_8 != 0) {
+        v4 = v3;
+    } else {
         this->f0x258_32 = 0;
+        v4 = v3;
     }
-    return;
+    return v4;
 }

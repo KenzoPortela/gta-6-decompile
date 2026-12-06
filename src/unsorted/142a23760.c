@@ -6,9 +6,12 @@
 
 void sub_142a23760(uint64_t a1, struct class_14631cab0 *a2)
 {
+    void *v1;
+
     if (a2 == NULL) {
         return;
     }
     a2->vt = (void *)&g_14631cab0;
-    sub_141968260((void *)a2 + 8); return;
+    v1 = (void *)a2 + 8;
+    sub_141968260(v1); return;
 }

@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/145cd3ed0.h"
 #include "unsorted/144dac8f0.h"
-uint64_t g_14693a380(FD_ANYARGS);
 
 void sub_145cd3ed0(uint64_t a1)
 {

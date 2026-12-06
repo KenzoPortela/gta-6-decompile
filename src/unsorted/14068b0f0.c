@@ -25,7 +25,7 @@ void sub_14068b0f0(struct s_14068b0f0_0 *a1)
                 v3 = v2 << 3;
                 v4 = *(ptr_u *)(a1->f0x8_64 + v3);
                 if (v4 == NULL) goto continue_b10;
-                if ((uint8_t)VCALL(v4, 2)(v4)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 2))(v4)   != 0) {
                     sub_14173f820(*(uint64_u *)(a1->f0x8_64 + v3));
                 }
             continue_b10:

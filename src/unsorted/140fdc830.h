@@ -46,7 +46,7 @@ struct s_1411a5670_0;
 struct s_1411a5670_2;
 struct s_140001550_33;
 
-int32_t sub_140fdc830(struct s_140fdc830_0 *a1);
+void sub_140fdc830(struct s_140fdc830_0 *a1);
 struct s_140fdc900_0 *sub_140fdc900(struct s_140fdc900_0 *a1, uint32_t a2);
 int8_t sub_140fdc920(struct s_140fdc920_0 *a1, struct s_140fdc920_1 *a2);
 int32_t sub_140fdc990(struct s_1411a5670_0 *a1, uint8_t a2, struct s_1411a6cb0_0 *a3, struct s_1411a5670_2 *a4);

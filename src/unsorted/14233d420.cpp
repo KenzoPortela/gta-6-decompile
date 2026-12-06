@@ -23,9 +23,9 @@ void class_1461b6ca0::vf8(struct s_14102d320_1 *a2)
     uint8_t local_2c[4];
 
     sub_140591570(local_30);
-    if ((uint8_t)VCALL(a2, 0)(a2, local_30)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_30)   == 0) {
         sub_14233d570(local_2c);
-        if ((uint8_t)VCALL(a2, 0)(a2, local_2c)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_2c)   == 0) {
             ((struct class_1461b5af0 *)((struct class_1461b5af0 *)this))->vf8(a2);
             return;
         }
@@ -37,8 +37,8 @@ void class_1461b6ca0::vf8(struct s_14102d320_1 *a2)
             v5 = 0;
             do {
                 v6 = v5 << 2;
-                v7 = ((char *)(v3)) + v6;
-                v8 = *(float_u *)(((char *)((void *)v2)) + ((int64_t)*(int32_u *)(((char *)(v4)) + v6) << 2));
+                v7 = v3 + v6;
+                v8 = *(float_u *)((void *)v2 + ((int64_t)*(int32_u *)(v4 + v6) << 2));
                 v9 = *(float_u *)v7 - v8;
                 if (!(0.01f >= f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v9) ^ u128(0x8000000080000000, 0x8000000080000000))), v9))) {
                     this->f0x1a0_8 = 1;
@@ -47,14 +47,14 @@ void class_1461b6ca0::vf8(struct s_14102d320_1 *a2)
                 v5 = v5 + 1;
             } while (v1 != v5);
         }
-        sub_141f6bdd0(((struct class_1461b5c70 *)(this)), ((struct s_1400016d0_33 *)(a2->f0x8_64)));
+        sub_141f6bdd0(this, a2->f0x8_64);
     } else {
         if (this->f0x1a0_8 != 1) {
             ((struct class_1461b5af0 *)((struct class_1461b5af0 *)this))->vf8(a2);
             return;
         }
         v10 = (struct s_1409e43b0_0 *)a2->f0x10_64;
-        if ((uint8_t)sub_1409e4610(v10, ((uint64_t)("UpdateInstruments"))) == 0) {
+        if ((uint8_t)sub_1409e4610(v10, "UpdateInstruments") == 0) {
             ((struct class_1461b5af0 *)((struct class_1461b5af0 *)this))->vf8(a2);
             return;
         }

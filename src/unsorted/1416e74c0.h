@@ -39,14 +39,15 @@ struct s_1416e7620_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1416e7620_0) == 16, "");
 
+struct s_1406b19e0_16;
 struct s_1416e74c0_0;
 struct s_140450a80_32;
 struct s_1416e7620_0;
 
-void sub_1416e74c0(struct s_1416e74c0_0 *a1);
+uint64_t sub_1416e74c0(struct s_1416e74c0_0 *a1);
 uint64_t sub_1416e7540(struct s_1416e7620_0 *a1, struct s_1416e7540_1 *a2);
 void *sub_1416e7620(struct s_1416e7620_0 *a1, void *a2);
-uint64_t sub_1416e7750(float a1, void *a2);
+struct s_1406b19e0_16 *sub_1416e7750(float a1, void *a2);
 uint64_t sub_1416e7800(uint32_t a1, void *a2);
 uint64_t sub_1416e78d0(uint32_t a1, void *a2);
 

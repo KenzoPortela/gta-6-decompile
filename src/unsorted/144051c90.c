@@ -22,13 +22,15 @@ void sub_144051cd0(void *a1, uint32_t a2)
 {
     uint64_t v1, v3;
     struct s_144fb0780_0 *v2;
+    void *v4;
 
     v1 = a2;
     v2 = a1 + 104;
     v3 = (v1 << 7) + (v1 << 3);
     do {
+        v4 = (void *)v2 - 32;
         sub_144fb0780(v2);
-        sub_144fb0780((void *)v2 - 32);
+        sub_144fb0780(v4);
         v2 = (void *)v2 + 136;
         v3 = v3 - 136;
     } while (v3 != 0);
@@ -48,15 +50,15 @@ struct class_14659e650 *sub_144051d50(void)
     return *(ptr_u *)&g_146c89ea0;
 }
 
-void sub_144051d60(void)
+struct s_145af7500_0 *sub_144051d60(void)
 {
     struct s_145af7500_0 *v1;
 
-    v1 = (struct s_145af7500_0 *)sub_144d9c160(296);
+    v1 = (struct s_145af7500_0 *)sub_144d9c160(296, 8);
     if (v1 != NULL) {
         sub_145af7500(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_144051d90(uint64_t a1, struct s_145af7500_0 *a2)

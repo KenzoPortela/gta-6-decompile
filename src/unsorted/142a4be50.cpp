@@ -73,7 +73,7 @@ void sub_142a4bf20(uint64_t a1, struct class_1463191a0 *a2)
         a2->f0x18_64 = 0xe21d2ebd00000000;
         a2->f0x20_32 = 0x3f000000;
         a2->f0x24_8 = 0;
-        a2->vt = ((struct class_1463191a0_vtbl *)((void *)&g_1463191a0));
+        a2->vt = (void *)&g_1463191a0;
     }
     return;
 }
@@ -105,13 +105,13 @@ void sub_142a4bfb0(void *a1)
 
 struct class_14659e650 *class_1463190f0__vf16(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_14696f908));
+    return *(ptr_u *)&g_14696f908;
 }
 
 void sub_142a4bfd0(uint64_t a1, struct class_1463190f0 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = ((struct class_1463190f0_vtbl *)((void *)&g_1463190f0));
+        a2->vt = (void *)&g_1463190f0;
         a2->f0x8_16 = 1500;
     }
     return;
@@ -147,7 +147,7 @@ int32_t class_1463190f0::vf12(void *a2, void *a3)
 
     v1 = sub_140dc15f0(*(uint32_u *)(*(uint64_u *)a3 + 8));
     if ((float)(int32_t)v1 >= (float)(int32_t)(uint32_t)this->f0x8_16) {
-        sub_1418ff730(((struct s_1401f1400_1 *)(*(uint64_u *)a2)));
+        sub_1418ff730(*(uint64_u *)a2);
     }
     return 2;
 }

@@ -6,5 +6,5 @@
 
 uint64_t class_146712de0::vf51(uint64_t a2, uint64_t a3, uint64_t a4)
 {
-    return ((uint64_t)(sub_145229410(((struct s_140188290_32 *)(this->f0x118_64)), __noarg, __noarg, ((void *)(a4)))));
+    return sub_145229410(this->f0x118_64, __noarg, __noarg, a4);
 }

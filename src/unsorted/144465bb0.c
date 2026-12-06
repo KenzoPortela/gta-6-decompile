@@ -7,10 +7,10 @@
 #include "unsorted/144465b40.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_144465bb0(struct s_144465bb0_0 *a1)
+uint64_t sub_144465bb0(struct s_144465bb0_0 *a1)
 {
     struct s_144465bb0_32 *v1;
-    uint32_t v2;
+    uint32_t v2, v3;
     uint8_t local_18[7];
 
     if ((int32_t)a1->f0x10_32 < 0) {
@@ -19,8 +19,9 @@ void sub_144465bb0(struct s_144465bb0_0 *a1)
     sub_140004b40(&g_14aad44e0);
     v1 = (struct s_144465bb0_32 *)a1->f0x0_64;
     v2 = v1->f0x8_32;
-    *(uint32_u *)&local_18[3] = v1->f0xb_32;
+    v3 = v1->f0xb_32;
+    *(uint32_u *)&local_18[3] = v3;
     *(uint32_u *)local_18 = v2;
-    sub_141b9ca80(v1->f0x0_32, local_18);
-    sub_144d9dab0(&g_14aad44e0); return;
+    sub_141b9ca80(v1->f0x0_32, local_18, (uint8_t)v3);
+    return sub_144d9dab0(&g_14aad44e0);
 }

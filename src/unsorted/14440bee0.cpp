@@ -32,7 +32,7 @@ int32_t class_1466101f0::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     if (v3 != NULL) {
-        v4 = (struct s_14440bee0_34 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v3->f0x660_64)), 251);
+        v4 = (struct s_14440bee0_34 *)sub_144f3ea40(v3->f0x660_64, 251);
         if (v4 == NULL || (v4->f0xd0_32 & 0x1fc0000) != 0x180000) {
             return 0;
         }

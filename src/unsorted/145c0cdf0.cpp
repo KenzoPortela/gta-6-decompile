@@ -34,7 +34,7 @@
 #include "unsorted/145de4770.h"
 #include "unsorted/145de4780.h"
 
-void sub_145c0cdf0(void)
+int32_t sub_145c0cdf0(void)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7;
 
@@ -147,5 +147,5 @@ void sub_145c0cdf0(void)
     *(uint128_u *)&g_1499a9ed0 = 0;
     *(ptr_u *)&g_14abce390 = (void *)&g_1499a9ec0;
     *(uint64_u *)&g_1499a9ec8 = v7;
-    atexit(sub_1440af410); return;
+    return atexit(sub_1440af410);
 }

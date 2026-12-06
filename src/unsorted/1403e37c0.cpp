@@ -19,7 +19,7 @@ void class_146309280::vf18(void *a2)
     uint128_t local_48;
     uint128_t local_38;
 
-    if (__builtin_expect(!!((uint16_t)VCALL(a2, 1)(a2)   != 2), 0)) {
+    if (((uint16_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2)   != 2) {
         v1 = NULL;
     } else {
         v1 = (struct s_1403e3a00_0 *)VCALL(a2, 16)(a2);
@@ -45,7 +45,7 @@ void class_146309280::vf18(void *a2)
             }
         }
     }
-    if (__builtin_expect(!!(this->f0x48_64 != 0), 1)) {
+    if (this->f0x48_64 != 0) {
         if (v1 == NULL) {
             return;
         }
@@ -82,7 +82,7 @@ int8_t sub_1403e3910(void *a1, uint16_t a2)
     return ((uint64_t)*(uint128_t *)a1 != 0) | (a2 != 0);
 }
 
-void class_14618c2a0::vf18(void *a2)
+uint64_t class_14618c2a0::vf18(void *a2)
 {
     void *v1, *v2, *v3;
     uint64_t v4;
@@ -90,7 +90,7 @@ void class_14618c2a0::vf18(void *a2)
 
     v1 = ((char *)((void *)this)) + 88;
     sub_140004b40(((struct s_140004b40_0 *)(v1)));
-    if (__builtin_expect(!!(VCALL(a2, 5)(a2)   != 0), 1)) {
+    if (VCALL(a2, 5)(a2)   != 0) {
         v2 = (void *)VCALL(a2, 5)(a2);
         v3 = (void *)VCALL(v2, 2)(v2);
         v4 = this->vt->vf5__purecall(this);
@@ -98,20 +98,20 @@ void class_14618c2a0::vf18(void *a2)
         v5 = (struct s_1403e3930_32 *)this->f0x20_64;
         if (v5 == NULL) {
             VCALL(a2, 8)(a2);
-            sub_144d9dab0(((struct s_140004b40_0 *)(v1))); return;
+            return ((uint64_t)(sub_144d9dab0(((struct s_140004b40_0 *)(v1)))));
         }
         while (v5->f0x8_64 != (uint64_t)a2) {
             v5 = (struct s_1403e3930_32 *)v5->f0x10_64;
             if (v5 == NULL) {
                 VCALL(a2, 8)(a2);
-                sub_144d9dab0(((struct s_140004b40_0 *)(v1))); return;
+                return ((uint64_t)(sub_144d9dab0(((struct s_140004b40_0 *)(v1)))));
             }
         }
         sub_1411ccb40(((struct s_1411ccb40_0 *)(((char *)((void *)this)) + 32)), v5);
         this->sub_1413c6be0(a2);
         VCALL(v5, 0)(v5, 1);
-        sub_144d9dab0(((struct s_140004b40_0 *)(v1))); return;
+        return ((uint64_t)(sub_144d9dab0(((struct s_140004b40_0 *)(v1)))));
     }
     sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146ddf668)), 1, 348, 0x8f26d683);
-    sub_144d9dab0(((struct s_140004b40_0 *)(v1))); return;
+    return ((uint64_t)(sub_144d9dab0(((struct s_140004b40_0 *)(v1)))));
 }

@@ -22,7 +22,8 @@ void sub_143ce9200(struct s_143ce9200_0 *a1, struct s_143ce9200_1 *a2, uint64_t 
     uint64_t rbx;
     uint64_t rax;
     uint16_t v1;
-    uint64_t v2, v3, v4;
+    uint64_t v2, v3, v5, v6;
+    void *v4;
     uint64_t local_48;
     uint64_t local_40;
     uint64_t local_38;
@@ -50,18 +51,20 @@ void sub_143ce9200(struct s_143ce9200_0 *a1, struct s_143ce9200_1 *a2, uint64_t 
     if (v1 == 0) {
         return;
     }
+    v2 = (uint32_t)((uint64_t)v1 * 24 + 15) & 0xfffffff0;
     __chkstk();
-    v2 = (uint64_t)&local_48 - ((uint32_t)((uint64_t)v1 * 24 + 15) & 0xfffffff0);
-    v3 = 0;
-    v4 = v2;
+    v3 = (uint64_t)&local_48 - v2;
+    v4 = (void *)a2 + 40;
+    v5 = 0;
+    v6 = v3;
     do {
-        if ((uint8_t)sub_143ce9450((void *)a2 + 40 + a2->f0x10_32 * (uint32_t)v3, v4) == 0) {
+        if ((uint8_t)sub_143ce9450(v4 + a2->f0x10_32 * (uint32_t)v5, v6) == 0) {
             return;
         }
-        v3 = v3 + 1;
-        v4 = v4 + 24;
-    } while (v1 != v3);
-    ((fn_t)local_48)(a1->f0x8_64, v2, v1);
+        v5 = v5 + 1;
+        v6 = v6 + 24;
+    } while (v1 != v5);
+    ((fn_t)local_48)(a1->f0x8_64, v3, v1);
     return;
 }
 

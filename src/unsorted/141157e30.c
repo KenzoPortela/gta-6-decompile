@@ -11,7 +11,7 @@ int32_t sub_141157e30(struct s_141157e30_0 *a1, struct s_1411550a0_0 *a2)
     uint64_t v1;
     void *v2;
 
-    ((__regs_t (*)(FD_ANYARGS))sub_1411550a0)(a2, 3, 0,   &v1);
+    sub_1411550a0(a2, 3, 0,   &v1);
     if ((uint8_t)v1 != 0) {
         v2 = (void *)a1->f0x90_64;
         VCALL(v2, 8)(v2, a2, 0);

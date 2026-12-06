@@ -19,30 +19,30 @@ void class_14651e2d0::sub_1412fbb10()
     if (v1 == NULL) {
         return;
     }
-    if ((uint8_t)sub_14550d550(*(uint32_u *)(((char *)(v1)) + 52), *(uint32_u *)(((char *)(v1)) + 156)) == 0) {
-        sub_1454d8760(((struct s_14046d820_33 *)(((char *)((void *)this)) + 176))); return;
+    if ((uint8_t)sub_14550d550(*(uint32_u *)(v1 + 52), *(uint32_u *)(v1 + 156)) == 0) {
+        sub_1454d8760((void *)this + 176); return;
     }
     v2 = this->f0xb8_32;
     if (v2 < 1) {
-        sub_1454d8760(((struct s_14046d820_33 *)(((char *)((void *)this)) + 176))); return;
+        sub_1454d8760((void *)this + 176); return;
     }
     v3 = (void *)this->f0xb0_64;
     v4 = 0;
     for (;;) {
-        v5 = ((struct s_1412fbb10_32 *)(*(ptr_u *)(((char *)(v3)) + (v4 << 3))));
+        v5 = *(ptr_u *)(v3 + (v4 << 3));
         if (v5 != NULL) break;
         v4 = v4 + 1;
         if ((uint64_t)v2 == v4) {
-            sub_1454d8760(((struct s_14046d820_33 *)(((char *)((void *)this)) + 176))); return;
+            sub_1454d8760((void *)this + 176); return;
         }
     }
     for (;;) {
         v6 = v5->f0x0_32;
         if (v5->f0x11_8 == 1) {
-            sub_143b28cd0(((struct s_1400016d0_33 *)(v1)), 0, v6, 0);
+            sub_143b28cd0(v1, 0, v6, 0);
         }
         if (v5->f0x10_8 == 1) {
-            sub_143b29de0(((struct s_1400016d0_33 *)(v1)), v6, 0);
+            sub_143b29de0(v1, v6, 0);
         }
         v5 = (struct s_1412fbb10_32 *)v5->f0x18_64;
         if (v5 == NULL) {
@@ -52,7 +52,7 @@ void class_14651e2d0::sub_1412fbb10()
                 v9 = (void *)this->f0xb0_64;
                 v10 = (int64_t)v8 + 1;
                 for (;;) {
-                    v5 = ((struct s_1412fbb10_32 *)(*(ptr_u *)(((char *)(v9)) + (v10 << 3) - 8)));
+                    v5 = *(ptr_u *)(v9 + (v10 << 3) - 8);
                     if (v5 != NULL) break;
                     if (v10 < v7) {
                         v10 = v10 + 1;
@@ -65,5 +65,5 @@ void class_14651e2d0::sub_1412fbb10()
         }
         if (v5 == NULL) break;
     }
-    sub_1454d8760(((struct s_14046d820_33 *)(((char *)((void *)this)) + 176))); return;
+    sub_1454d8760((void *)this + 176); return;
 }

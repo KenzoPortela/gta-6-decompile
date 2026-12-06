@@ -4,20 +4,23 @@
 #include "unsorted/141925170.h"
 #include "unsorted/145220e10.h"
 
-void sub_140a79080(void)
+int32_t sub_140a79080(void)
 {
-    sub_140a79090(); return;
+    return sub_140a79090();
 }
 
-void sub_140a79090(void)
+int32_t sub_140a79090(void)
 {
-    sub_140a790a0(); return;
+    return sub_140a790a0();
 }
 
-void sub_140a790a0(void)
+int32_t sub_140a790a0(void)
 {
-    if ((uint8_t)sub_145220e10() == 0) {
-        return;
+    uint64_t v1;
+
+    v1 = sub_145220e10();
+    if ((uint8_t)v1 == 0) {
+        return v1;
     }
-    sub_141925170(); return;
+    return sub_141925170();
 }

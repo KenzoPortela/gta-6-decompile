@@ -6,7 +6,7 @@ uint64_t sub_1404b1ec0(void *a1, uint64_t a2, void *a3)
 {
     uint64_t v1, v2;
 
-    if ((uint8_t)VCALL(a1, 88)(a1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 88))(a1)   != 0) {
         v1 = VCALL(a1, 86)(a1, a2);
         *(uint32_u *)a3 = v1;
         if ((uint32_t)v1 <= 7) {

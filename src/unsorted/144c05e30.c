@@ -10,6 +10,7 @@
 #include "unsorted/140560460.h"
 #include "unsorted/140b436b0.h"
 #include "unsorted/1417880e0.h"
+#include "unsorted/1418f1140.h"
 #include "unsorted/143ba6b30.h"
 #include "unsorted/144dd7160.h"
 #include "unsorted/144e3fa30.h"
@@ -21,16 +22,16 @@
 
 void sub_144c05e30(struct s_144c05e30_0 *a1)
 {
-    struct s_144c05e30_32 *v1;
+    struct class_14665a330 *v1;
     uint128_t local_28;
 
     if ((uint8_t)sub_144c05ea0(a1) == 0) {
         return;
     }
     local_28 = 0x3f800000;
-    v1 = (struct s_144c05e30_32 *)sub_143baf540(a1, sub_144e58980(a1->f0x9c_32), &local_28, 0);
+    v1 = (struct class_14665a330 *)sub_143baf540(a1, sub_144e58980(a1->f0x9c_32), &local_28, 0);
     sub_1417880e0(a1, v1);
-    VCALL(v1, 0)(v1, 1); return;
+    v1->vt->vf0(v1, 1); return;
 }
 
 int32_t sub_144c05ea0(struct s_144c05ea0_0 *a1)

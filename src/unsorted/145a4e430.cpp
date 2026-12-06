@@ -15,10 +15,10 @@ struct class_146640af8 *class_146640af8::ctor()
 {
     this->f0x8_64 = 0;
     this->f0x10_32 = 0;
-    this->vt = ((struct class_146640af8_vtbl *)((void *)&g_146640af8));
+    this->vt = (void *)&g_146640af8;
     this->f0x18_32 = 0;
-    *(uint64_u *)(((char *)((void *)this)) + 28) = 0x3f80000000000000;
-    *(uint64_u *)(((char *)((void *)this)) + 36) = 0xbf800000;
+    *(uint64_u *)((void *)this + 28) = 0x3f80000000000000;
+    *(uint64_u *)((void *)this + 36) = 0xbf800000;
     this->f0x2c_32 = 0x3f800000;
     return this;
 }

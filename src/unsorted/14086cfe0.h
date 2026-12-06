@@ -28,7 +28,7 @@ _Static_assert(sizeof(struct s_14086cfe0_34) == 32, "");
 
 struct s_14086cfe0_0;
 
-void sub_14086cfe0(struct s_14086cfe0_0 *a1);
+int32_t sub_14086cfe0(struct s_14086cfe0_0 *a1);
 uint32_t sub_14086d080(uint32_t a1, uint32_t a2);
 int32_t sub_14086d0a0(uint32_t a1);
 

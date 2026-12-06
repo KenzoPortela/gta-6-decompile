@@ -10,14 +10,14 @@ struct class_146627a50 *sub_1418f9cc0(struct class_146627a50 *a1, uint32_t a2)
 {
     ((struct class_146627a50 *)(a1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(a1)));
+        sub_144d9c130(a1, 168);
     }
     return a1;
 }
 
 void class_146627a50::dtor()
 {
-    this->vt = ((struct class_146627a50_vtbl *)((void *)&g_146627a50));
+    this->vt = (void *)&g_146627a50;
     sub_144ddb0c0(this->f0x90_16);
     ((struct class_146307460 *)((struct class_146307460 *)this))->dtor(); return;
 }

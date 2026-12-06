@@ -23,10 +23,10 @@ int8_t class_1463cd210::sub_1453bbbc0(uint64_t a2, void *a3, void *a4)
         return 0;
     }
     *(uint32_u *)a3 = 0xffffffff;
-    v1 = *(uint32_u *)(((char *)((void *)this)) + (int64_t)(int32_t)a2 * 160 + 104);
+    v1 = *(uint32_u *)((void *)this + (int64_t)(int32_t)a2 * 160 + 104);
     v2 = *(uint64_u *)&g_14a9e88c0;
     if ((uint16_t)v1 != 0xffff && (uint16_t)v1 <= 4799) {
-        v3 = ((struct s_14000b0e0_35 *)(*(ptr_u *)(v2 + ((uint64_t)(uint16_t)v1 << 3) + 3120)));
+        v3 = *(ptr_u *)(v2 + ((uint64_t)(uint16_t)v1 << 3) + 3120);
         if (v3 != NULL) {
             v4 = v1 >> 16;
             v5 = v3->f0x8_16;
@@ -38,7 +38,7 @@ int8_t class_1463cd210::sub_1453bbbc0(uint64_t a2, void *a3, void *a4)
             }
             if (v4 < v5 && (uint8_t)rbx != 0) {
                 v7 = (void *)v3->f0x0_64;
-                if (v7 != NULL && *(uint8_t *)(((char *)(v7)) + (uint64_t)v4 * 52 + 44) > 2) {
+                if (v7 != NULL && *(uint8_t *)(v7 + (uint64_t)v4 * 52 + 44) > 2) {
                     v8 = 0;
                     goto L_b22;
                 }
@@ -49,11 +49,11 @@ int8_t class_1463cd210::sub_1453bbbc0(uint64_t a2, void *a3, void *a4)
         return 0;
     }
     v9 = (uint32_t)a2 + 1;
-    v10 = *(uint32_u *)(((char *)((void *)this)) + 16 + (int64_t)v9 * 160 + 88);
+    v10 = *(uint32_u *)((void *)this + 16 + (int64_t)v9 * 160 + 88);
     if ((uint16_t)v10 == 0xffff || (uint16_t)v10 > 4799) {
         return 0;
     }
-    v11 = ((struct s_14000b0e0_35 *)(*(ptr_u *)(v2 + ((uint64_t)(uint16_t)v10 << 3) + 3120)));
+    v11 = *(ptr_u *)(v2 + ((uint64_t)(uint16_t)v10 << 3) + 3120);
     if (v11 == NULL) {
         return 0;
     }
@@ -69,7 +69,7 @@ int8_t class_1463cd210::sub_1453bbbc0(uint64_t a2, void *a3, void *a4)
         return 0;
     }
     v16 = (void *)v11->f0x0_64;
-    if (v16 == NULL || *(uint8_t *)(((char *)(v16)) + (uint64_t)v12 * 52 + 44) <= 2) {
+    if (v16 == NULL || *(uint8_t *)(v16 + (uint64_t)v12 * 52 + 44) <= 2) {
         return 0;
     }
     v8 = 1;

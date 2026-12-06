@@ -21,7 +21,7 @@ int32_t class_14661a530::vf4(struct s_14004dc20_0 *a2)
         if (v2 == NULL) {
             return 0;
         }
-        v3 = (struct s_1420e0c30_34 *)sub_145440e00(((struct class_1463c0040 *)(v2->f0x1e0_64)), ((void *)(v2->f0x3f0_64)));
+        v3 = (struct s_1420e0c30_34 *)sub_145440e00(v2->f0x1e0_64, v2->f0x3f0_64);
         if (v3 != NULL) {
             return (uint32_t)((v3->f0x3c_8 & 0x40) >> 6);
         }

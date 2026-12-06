@@ -17,7 +17,7 @@ void sub_1410f1f60(struct s_1410f1f60_0 *a1, struct s_1410f1f60_1 *a2)
     a1->f0x38_32 = a2->f0x0_32;
     v1 = a2->f0x8_64;
     a1->f0x28_64 = v1;
-    sub_141135680(*(uint64_u *)a1->f0x18_64, a1->f0x8_64 + 24, v1);
+    sub_141135680(*(uint64_u *)a1->f0x18_64, a1->f0x8_64 + 24, v1, 0);
     if (a1->f0x30_64 != 0) {
         sub_144ecfad0(local_7708, (void *)a1 + 16);
         v2 = (void *)a1->f0x30_64;

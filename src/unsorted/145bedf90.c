@@ -7,20 +7,20 @@
 
 void sub_145bedf90(void)
 {
-    void *v1, *v3, *v4, *v6, *v7, *v8, *v9;
+    void *v1, *v4, *v6, *v7, *v8, *v9;
     uint32_t v2;
-    uint64_t v5;
+    uint64_t v3, v5;
 
     v1 = *(ptr_u *)&g_14a4acad8;
     v2 = *(uint32_u *)&g_14a4acad0;
     if (v2 != 0) {
-        v3 = v1 + 40;
-        v4 = v1;
+        v3 = (uint64_t)v2 * 1552 + (uint64_t)v1;
+        v4 = v1 + 40;
         do {
             v5 = 0;
-            v6 = v3;
+            v6 = v4;
             do {
-                v7 = v4 + v5;
+                v7 = v1 + v5;
                 if (sub_overflow_s8(0, *(uint8_t *)v7)) goto continue_b8;
                 *(uint8_t *)v7 = 128;
                 *(uint32_u *)(v6 - 12) = 0;
@@ -35,9 +35,9 @@ void sub_145bedf90(void)
                 v5 = v5 + 1;
                 v6 = v6 + 96;
             } while (v5 != 16);
+            v1 = v1 + 1552;
             v4 = v4 + 1552;
-            v3 = v3 + 1552;
-        } while ((uint64_t)v4 != (uint64_t)v2 * 1552 + (uint64_t)v1);
+        } while ((uint64_t)v1 != v3);
         v1 = *(ptr_u *)&g_14a4acad8;
     }
     *(uint32_u *)&g_14a4acad4 = 0;

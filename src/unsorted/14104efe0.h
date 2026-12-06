@@ -13,7 +13,7 @@ extern "C" {
 #define s_14104fc30_32 s_14000b0e0_35
 #define s_14104fc30_33 s_1400065c0_32
 #define s_14104fc30_34 s_14000b0e0_35
-#define s_1410500d0_0 s_1400044d0_32
+#define s_1410500d0_0 s_1400044d0_16
 #define s_1410500d0_32 s_1401279b0_32
 #define s_1410500d0_33 s_1401279b0_32
 #define s_1410500d0_34 s_1401279b0_32
@@ -92,7 +92,7 @@ _Static_assert(sizeof(struct s_141050e00_37) == 92, "");
 
 struct s_14104f830_0;
 struct s_14104fc30_1;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 
 extern uint32_t g_14a9f4928;
 extern uint8_t g_14a9f49e0[];

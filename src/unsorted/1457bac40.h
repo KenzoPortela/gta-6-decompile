@@ -18,8 +18,8 @@ struct class_146343980;
 extern const uint8_t g_146343860[];
 extern const uint8_t g_146343980[];
 
-void class_14634b320__vf1(uint64_t a1, uint64_t a2);
-void sub_1457bada0(struct class_146343980 *a1);
+struct class_146343860 *class_14634b320__vf1(uint64_t a1, uint64_t a2);
+uint64_t sub_1457bada0(struct class_146343980 *a1);
 
 #ifdef __cplusplus
 }

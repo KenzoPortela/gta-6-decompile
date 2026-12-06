@@ -9,7 +9,7 @@
 void *sub_145037a50(void)
 {
     uint64_t v1, v4;
-    uint32_t v2, v5;
+    uint32_t v2, v5, v6;
     int32_t v3;
 
     v1 = sub_145037ab0();
@@ -20,11 +20,10 @@ void *sub_145037a50(void)
         v4 = v2;
         for (;;) {
             if ((int32_t)v4 > 0) goto continue_145037a9c;
-            v5 = *(uint32_u *)&g_14a9246f0;
-            *(uint32_u *)&g_14a9246f0 = (uint32_t)v4 == v5 ? (uint32_t)(v4 - 1) : v5;
+            v5 = atomic_cas32((uint64_t)&g_14a9246f0, (uint32_t)v4, (uint32_t)(v4 - 1));
             if ((uint32_t)v4 == v5) {
                 v3 = *(uint32_u *)&g_14a924824;
-                *(uint32_u *)&g_14a9246f0 = *(uint32_u *)&g_14a9246f0 + 1;
+                v6 = atomic_add32((uint64_t)&g_14a9246f0, 1);
                 break;
             }
         continue_145037a9c:

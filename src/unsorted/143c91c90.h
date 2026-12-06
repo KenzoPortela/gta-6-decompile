@@ -14,7 +14,7 @@ struct s_143c91c90_0;
 
 extern const uint8_t g_146540b64[];
 
-float sub_143c91c90(struct s_143c91c90_0 *a1, uint32_t a2);
+void sub_143c91c90(struct s_143c91c90_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

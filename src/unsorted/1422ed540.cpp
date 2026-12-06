@@ -8,7 +8,7 @@ void class_1461ae430::dtor()
 {
     void *v1;
 
-    this->vt = ((struct class_1461ae430_vtbl *)((void *)&g_1461ae430));
+    this->vt = (void *)&g_1461ae430;
     v1 = (void *)this->f0x10_64;
     if (v1 == NULL) {
         return;

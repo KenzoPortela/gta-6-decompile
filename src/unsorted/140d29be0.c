@@ -36,7 +36,10 @@ float sub_140d29be0(struct s_140d29be0_0 *a1, struct s_140d29be0_1 *a2)
     v2 = *(ptr_u *)&g_14abb6918;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((~v4 & v2->f0x30_32) != 0 || (v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
+    if ((~v4 & v2->f0x30_32) != 0) {
+        return 0.0f;
+    }
+    if ((v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
         return 0.0f;
     }
     v5 = (void *)v2->f0x0_64;
@@ -79,7 +82,7 @@ float sub_140d29be0(struct s_140d29be0_0 *a1, struct s_140d29be0_1 *a2)
     if (sub_144ffa120(v8, v13) == 0) {
         v14 = 0;
     } else {
-        ((void (*)(FD_ANYARGS))sub_140631d80)(a2, v9,   &v15);
+        sub_140631d80(a2, v9,   &v15);
         v14 = as_u32(f32_min_x86(as_f32((uint32_t)v15), 1.0f));
     }
     return as_f32(v14);

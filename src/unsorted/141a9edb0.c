@@ -10,11 +10,11 @@ int32_t class_14648f5a0__vf49(void)
     uint32_t v2;
 
     v1 = (void *)sub_144e76200();
-    if ((uint8_t)VCALL(v1, 3)(v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 3))(v1)   == 0) {
         v2 = 436;
     } else {
         v3 = (void *)sub_144e76200();
-        if ((uint8_t)VCALL(v3, 27)(v3)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 27))(v3)   != 0) {
             v2 = 217;
         } else {
             if (*(uint8_t *)(sub_14049e1a0() + 1888) == 1) {

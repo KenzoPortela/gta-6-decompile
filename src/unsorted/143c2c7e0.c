@@ -12,6 +12,7 @@ int32_t sub_143c2c7e0(struct s_143c2c7e0_0 *a1)
     uint64_t v1, v2, v3, v6, v8;
     struct s_143c2c7e0_32 *v4, *v5;
     uint32_t v7;
+    bool v9;
     uint8_t local_18[16];
 
     v1 = a1->f0x0_64;
@@ -42,10 +43,11 @@ int32_t sub_143c2c7e0(struct s_143c2c7e0_0 *a1)
             v7 = 0;
         } else {
             v8 = v5->f0x20_64;
+            v9 = v8 < v3;
             if (v8 > v3) {
                 v7 = 0;
             } else {
-                v7 = (v3 & 0xffffffffffffff00) | (((int32_t)v5->f0x28_32 < 0) | (v8 < v3));
+                v7 = (v3 & 0xffffffffffffff00) | (((int32_t)v5->f0x28_32 < 0) | v9);
             }
         }
     } else {

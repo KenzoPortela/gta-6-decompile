@@ -5,7 +5,7 @@
 #include "unsorted/144e469d0.h"
 #include "unsorted/144e46a00.h"
 
-void sub_140188a60(void *a1, uint64_t a2, uint32_t a3)
+uint64_t sub_140188a60(void *a1, uint64_t a2, uint32_t a3)
 {
     uint128_t local_58;
     uint8_t local_48[40];
@@ -16,5 +16,5 @@ void sub_140188a60(void *a1, uint64_t a2, uint32_t a3)
     sub_140188ad0(local_48, a3);
     VCALL(a1, 37)(a1, a3);
     VCALL(a1, 29)(a1, local_48, a2);
-    return;
+    return a2;
 }

@@ -3,15 +3,18 @@
 #include "unsorted/1437a1ed0.h"
 #include "unsorted/1437a1e80.h"
 
-void class_14650a510::vf4(uint64_t a2, struct s_1437a1ed0_2 *a3)
+int32_t class_14650a510::vf4(uint64_t a2, struct s_1437a1ed0_2 *a3)
 {
-    *(uint128_u *)a3 = *(uint128_u *)(((char *)((void *)this)) + 8);
+    uint32_t v1;
+
+    *(uint128_u *)a3 = *(uint128_u *)((void *)this + 8);
     a3->f0x10_64 = this->f0x18_64;
     a3->f0x18_32 = this->f0x20_32;
     a3->f0x1c_64 = this->f0x24_64;
     a3->f0x24_32 = this->f0x2c_32;
     a3->f0x28_32 = this->f0x30_32;
-    *(uint128_u *)(((char *)((void *)a3)) + 44) = *(uint128_u *)(((char *)((void *)this)) + 52);
-    a3->f0x3c_32 = this->f0x44_32;
-    return;
+    *(uint128_u *)((void *)a3 + 44) = *(uint128_u *)((void *)this + 52);
+    v1 = this->f0x44_32;
+    a3->f0x3c_32 = v1;
+    return v1;
 }

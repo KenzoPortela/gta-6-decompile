@@ -24,8 +24,8 @@ void sub_145897190(uint32_t a1)
     sub_141b37510(416, &g_14ab5d180, 1); return;
 }
 
-void sub_1458971f0(void)
+uint64_t sub_1458971f0(void)
 {
     sub_141ba6300();
-    sub_141ba64c0(); return;
+    return sub_141ba64c0();
 }

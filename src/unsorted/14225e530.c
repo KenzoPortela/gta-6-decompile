@@ -4,48 +4,49 @@
 #include "unsorted/14005b720.h"
 #include "unsorted/144f97130.h"
 
-void sub_14225e530(struct s_14225e530_0 *a1)
+int32_t sub_14225e530(struct s_14225e530_0 *a1)
 {
     struct class_146197df0 *v1;
-    uint32_t v2, v3, v4, v6, v7, v8, v9, v13;
-    uint64_t v5, v11, v12;
-    bool v10;
+    uint32_t v2, v3, v4, v5, v7, v8, v9, v10, v14, v15;
+    uint64_t v6, v12, v13;
+    bool v11;
 
     v1 = (struct class_146197df0 *)sub_144f97130(8);
     if (v1 != NULL) {
         v1->vt = (void *)&g_146197df0;
     }
-    v2 = a1->f0x0_32;
-    if (a1->f0x8_32 - a1->f0x4_32 >= v2) {
-        return;
+    v2 = a1->f0x8_32 - a1->f0x4_32;
+    v3 = a1->f0x0_32;
+    if (v2 >= v3) {
+        return (uint64_t)v2;
     }
-    v3 = v2;
+    v4 = v3;
     do {
-        v4 = v3 - 1;
-        v5 = a1->f0x8_32;
+        v5 = v4 - 1;
+        v6 = a1->f0x8_32;
         for (;;) {
-            v6 = *(uint32_u *)(a1->f0x10_64 + ((uint64_t)((uint32_t)v5 & v4) << 2));
-            if (v6 != (uint32_t)v5) {
-                v7 = a1->f0x8_32;
-                if (v6 < (uint32_t)v5) break;
-                v5 = v7;
+            v7 = *(uint32_u *)(a1->f0x10_64 + ((uint64_t)((uint32_t)v6 & v5) << 2));
+            if (v7 != (uint32_t)v6) {
+                v8 = a1->f0x8_32;
+                if (v7 < (uint32_t)v6) break;
+                v6 = v8;
             } else {
-                v8 = v5 + 1;
-                v9 = a1->f0x8_32;
-                v10 = (uint32_t)v5 == v9;
-                a1->f0x8_32 = v10 ? v8 : v9;
-                v11 = v10 ? v5 : (uint64_t)v9;
-                if ((uint32_t)v5 == v9) {
-                    v12 = (uint32_t)v11 & v4;
-                    *(ptr_u *)(a1->f0x18_64 + (v12 << 3)) = v1;
-                    *(uint32_u *)(a1->f0x10_64 + (v12 << 2)) = v8;
-                    return;
+                v9 = v6 + 1;
+                v10 = atomic_cas32((uint64_t)&a1->f0x8_32, (uint32_t)v6, v9);
+                v11 = (uint32_t)v6 == v10;
+                v12 = v11 ? v6 : (uint64_t)v10;
+                if ((uint32_t)v6 == v10) {
+                    v13 = (uint32_t)v12 & v5;
+                    *(ptr_u *)(a1->f0x18_64 + (v13 << 3)) = v1;
+                    *(uint32_u *)(a1->f0x10_64 + (v13 << 2)) = v9;
+                    return v13;
                 }
-                v5 = v11;
+                v6 = v12;
             }
         }
-        v13 = a1->f0x0_32;
-        v3 = v13;
-    } while (v7 - a1->f0x4_32 < v3);
-    return;
+        v14 = v8 - a1->f0x4_32;
+        v15 = a1->f0x0_32;
+        v4 = v15;
+    } while (v14 < v4);
+    return (uint64_t)v14;
 }

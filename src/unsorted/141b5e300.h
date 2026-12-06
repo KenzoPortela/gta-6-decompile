@@ -8,11 +8,11 @@ extern "C" {
 #define s_141b5e300_1 s_14035ca10_32
 #define s_141b5e430_2 s_14035ca10_32
 #define s_141b5e5d0_1 s_14035ca10_32
-#define s_141b5e300_32 s_1406f0c70_33
-#define s_141b5e430_0 s_1406f0c70_33
 #define s_141b5e5d0_0 s_1406f5e70_0
 #define s_141b5e990_0 s_1406f5e70_0
-#define s_141b5e430_34 s_140096f50_48
+#define s_141b5e300_32 s_14108ec20_1
+#define s_141b5e430_0 s_14108ec20_1
+#define s_141b5e430_34 s_140096f50_44
 #define s_141b5e430_35 s_1400b6b80_33
 #define s_141b5e5d0_32 s_1401bd830_32
 #define s_141b5e5d0_33 s_140026270_2
@@ -46,7 +46,7 @@ _Static_assert(sizeof(struct s_141b5e5d0_36) == 60, "");
 
 struct s_140337170_32;
 struct s_14035ca10_32;
-struct s_1406f0c70_33;
+struct s_14108ec20_1;
 struct s_140337170_32;
 struct s_14035ca10_32;
 struct s_1406f5e70_0;

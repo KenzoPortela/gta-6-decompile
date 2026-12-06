@@ -69,7 +69,7 @@ int8_t sub_1424c7950(struct s_1424c7950_0 *a1, struct s_1424c7950_1 *a2, void *a
     *(uint128_t *)v1 = 0;
     *(uint128_t *)v2 = 0;
     *(uint128_t *)v3 = 0;
-    ((uint64_t (*)(FD_ANYARGS))sub_140ab0400)(a1,   &v10);
+    sub_140ab0400(a1,   &v10);
     v11 = (struct s_1424c7950_32 *)a1->f0x12d8_64;
     if (v11 == NULL) {
         v11 = (struct s_1424c7950_32 *)a1->f0x12d0_64;

@@ -16,8 +16,8 @@ void class_1461b6ee0::vf13()
         return;
     }
     this->f0x48_64 = 0;
-    this->f0x40_64 = ((uint64_t)(sub_140bdcb00(this, ((uint64_t)(sub_141601920)), 0, ((char *)((void *)this)) + 72)));
+    this->f0x40_64 = sub_140bdcb00(this, sub_141601920, 0, (void *)this + 72);
     sub_144ec8b40();
     v1 = (struct s_141ac5340_0 *)sub_141601b80();
-    sub_141ac5340(v1, this->f0x68_32, ((struct s_141ac5340_2 *)(((char *)((void *)this)) + 64))); return;
+    sub_141ac5340(v1, this->f0x68_32, (void *)this + 64); return;
 }

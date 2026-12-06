@@ -31,7 +31,7 @@ void sub_140ca79f0(struct s_140ca79f0_0 *a1)
         if (v4 != NULL) {
             sub_1452e2b10(v4, v1->f0x0_16);
         }
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 64);
         a1->f0x10_64 = 0;
     }
     v5 = (struct s_1452e2b10_0 *)a1->f0x160_64;

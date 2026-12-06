@@ -16,7 +16,7 @@ void sub_145b81550(void)
     if (*(uint64_u *)&g_14926a9b0 != 0) {
         return;
     }
-    v1 = (struct s_140004b40_0 *)sub_144d9c160(96);
+    v1 = (struct s_140004b40_0 *)sub_144d9c160(96, 8);
     sub_145b815c0(v1);
     *(ptr_u *)&g_14926a9b0 = v1;
     sub_140004b40(v1);

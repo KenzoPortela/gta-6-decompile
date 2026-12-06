@@ -30,15 +30,16 @@ void sub_1456d0070(void)
 
 void sub_1456d00b0(void)
 {
-    uint64_t v1, v2;
+    void *v1;
+    uint64_t v2;
     struct s_144ec5bb0_1 *v3;
     struct s_145a8c840_2 *v4;
     uint8_t local_3c[12];
     uint8_t local_30[37];
 
-    v1 = sub_140660e50();
+    v1 = (void *)sub_140660e50();
     v2 = *(uint64_u *)&g_14876e0f8;
-    *(uint64_u *)local_30 = v1;
+    *(ptr_u *)local_30 = v1;
     *(uint64_u *)&local_30[8] = 0x80000;
     *(uint128_u *)&local_30[16] = 0;
     *(uint64_u *)&local_30[29] = 0;
@@ -48,7 +49,7 @@ void sub_1456d00b0(void)
     *(uint64_u *)local_3c = 0xffffffff00000000;
     *(uint32_u *)&local_3c[8] = 0;
     *(uint64_u *)&g_14876e100 = sub_145a8c840(v3, local_3c, v4);
-    if (v1 != 0) {
+    if (v1 != NULL) {
         sub_144d9c130(v1);
     }
     return;

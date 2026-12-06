@@ -16,7 +16,7 @@ int32_t sub_1412ea250(struct s_1412ea250_0 *a1)
     uint64_t v3;
     void *v4;
 
-    if ((uint8_t)VCALL(a1, 36)(a1, 0)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 36))(a1, 0)   == 0) {
         return 0;
     }
     v1 = (struct s_1412ea250_32 *)sub_14134cfa0(a1, 0);

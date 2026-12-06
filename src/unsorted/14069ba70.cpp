@@ -10,27 +10,29 @@
 
 int8_t class_1465ffb70::vf4(struct s_14004dc20_0 *a2)
 {
-    uint32_t v1, v4;
+    uint32_t v1, v5;
     void *v2;
-    uint64_t v3, v6;
-    struct s_14069ba70_32 *v5;
+    uint64_t v3, v7;
+    uint8_t v4;
+    struct s_14069ba70_32 *v6;
 
     v1 = this->f0x14_32;
     if (v1 != -1) {
         v2 = (void *)sub_144e6ea20(a2, v1);
         if (v2 != NULL) {
             v3 = sub_142c10450(v2);
+            v4 = 1;
             if ((uint8_t)v3 != 0) {
-                return 1;
+                return v4;
             }
         }
     }
-    v4 = this->f0x10_32;
-    if (v4 != -1) {
-        v5 = (struct s_14069ba70_32 *)sub_144e6ea20(a2, v4);
-        if (v5 != NULL) {
-            v6 = sub_14069baf0(v5->f0x9c_32);
-            if ((uint8_t)v6 != 0) {
+    v5 = this->f0x10_32;
+    if (v5 != -1) {
+        v6 = (struct s_14069ba70_32 *)sub_144e6ea20(a2, v5);
+        if (v6 != NULL) {
+            v7 = sub_14069baf0(v6->f0x9c_32);
+            if ((uint8_t)v7 != 0) {
                 return 1;
             }
         }

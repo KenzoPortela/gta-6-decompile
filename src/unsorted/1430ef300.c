@@ -111,26 +111,28 @@ int32_t sub_1430ef300(struct s_1430ef300_0 *a1, struct s_1430ef300_1 *a2)
                 v21 = *(ptr_u *)&g_14abb6918;
                 v22 = v20 & 0x1ffff;
                 v23 = *(uint32_u *)(v21->f0x28_64 + ((uint64_t)v22 << 2));
-                if ((~v23 & v21->f0x30_32) == 0 && (v23 & 0x7fe0000) == (v20 & 0xfffe0000)) {
-                    v24 = (void *)v21->f0x0_64;
-                    if (v24 != NULL) {
-                        v25 = (void *)v9 + 0x2874;
-                        v26 = v24 + v22 * v21->f0x8_32;
-                        v27 = v26->f0x9c_32;
-                        if ((uint8_t)sub_144dc4120(v25, v27, 8) != 0) {
-                            v3 = (void *)v9 + 7628;
-                            a2 = v26;
-                            v4 = 1000;
-                            sub_1452d4e30(v3, a2, v4);
-                            return ((uint64_t)a1 & 0xffffffffffffff00) | 1;
-                        }
-                        if ((uint8_t)sub_1452e9f30((void *)v9 + 0x29c4) == 0) {
-                            if ((uint8_t)sub_144dc4120(v25, v27, 4) != 0) {
+                if ((~v23 & v21->f0x30_32) == 0) {
+                    if ((v23 & 0x7fe0000) == (v20 & 0xfffe0000)) {
+                        v24 = (void *)v21->f0x0_64;
+                        if (v24 != NULL) {
+                            v25 = (void *)v9 + 0x2874;
+                            v26 = v24 + v22 * v21->f0x8_32;
+                            v27 = v26->f0x9c_32;
+                            if ((uint8_t)sub_144dc4120(v25, v27, 8) != 0) {
                                 v3 = (void *)v9 + 7628;
                                 a2 = v26;
                                 v4 = 1000;
                                 sub_1452d4e30(v3, a2, v4);
                                 return ((uint64_t)a1 & 0xffffffffffffff00) | 1;
+                            }
+                            if ((uint8_t)sub_1452e9f30((void *)v9 + 0x29c4) == 0) {
+                                if ((uint8_t)sub_144dc4120(v25, v27, 4) != 0) {
+                                    v3 = (void *)v9 + 7628;
+                                    a2 = v26;
+                                    v4 = 1000;
+                                    sub_1452d4e30(v3, a2, v4);
+                                    return ((uint64_t)a1 & 0xffffffffffffff00) | 1;
+                                }
                             }
                         }
                     }

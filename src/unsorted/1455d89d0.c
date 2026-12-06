@@ -6,11 +6,11 @@
 #include "unsorted/14052fa30.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1455d89d0(struct s_1455d89d0_0 *a1)
+struct s_1455d89d0_16 *sub_1455d89d0(struct s_1455d89d0_0 *a1)
 {
     uint8_t v1;
     uint64_t v2, v4, v5;
-    struct s_1455d89d0_35 *v3;
+    struct s_1455d89d0_16 *v3;
     uint16_t v6, v7;
     void *v8;
 
@@ -74,5 +74,5 @@ void sub_1455d89d0(struct s_1455d89d0_0 *a1)
         v3->f0x12368_32 = 255;
         v3->f0x12520_64 = ((uint32_t)(v3->f0x123e8_32 != 255) << 25) | (v3->f0x12520_64 & 0xfffffffffdffffff);
     }
-    return;
+    return v3;
 }

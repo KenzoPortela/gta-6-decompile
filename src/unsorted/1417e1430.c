@@ -39,7 +39,7 @@ void *sub_1417e1430(uint64_t a1, uint64_t a2, uint128_t a3)
         }
         v8 = v4->f0x156_8;
         if (v8 == 1) {
-            v9 = as_f32((uint32_t)VCALL(v4, 8)(v4, a1, 1, 0));
+            v9 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v4, 8))(v4, a1, 1, 0));
         } else {
             *(ptr_u *)local_60 = v7;
             *(uint64_u *)&local_60[8] = a2;
@@ -49,17 +49,17 @@ void *sub_1417e1430(uint64_t a1, uint64_t a2, uint128_t a3)
                     v9 = 0.0f;
                 } else {
                     v10 = (void *)v4->f0x0_64;
-                    if ((uint8_t)VTCALL(v10, 97)(v4, local_60, v10, v1)   == 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VTCALL(v10, 97))(v4, local_60, v10, v1)   == 0) {
                         v9 = 0.0f;
                     } else {
-                        v9 = as_f32((uint32_t)VCALL(v4, 8)(v4, a1, 1, 0));
+                        v9 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v4, 8))(v4, a1, 1, 0));
                     }
                 }
             } else {
                 v9 = 0.0f;
             }
         }
-        v11 = insert128(a3, as_u32(as_f32((uint32_t)a3) / (as_f32((uint32_t)VCALL(v7, 8)(v7, a2, 1, 0)) + v9)), 0, 32);
+        v11 = insert128(a3, as_u32(as_f32((uint32_t)a3) / (as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v7, 8))(v7, a2, 1, 0)) + v9)), 0, 32);
         v12 = VCALL(v4, 40)(v4, a1);
         v6 = (uint32_t)(v_fcmp_ole32x4(0, v12) & v_fcmp_olt32x4(v12, v11));
     }

@@ -6,6 +6,6 @@
 
 void class_14637e340::vf40()
 {
-    sub_14144ee00(((struct class_14637e0e0 *)(this)));
-    sub_141857b00(((struct class_14637e0e0 *)(this))); return;
+    sub_14144ee00(this);
+    sub_141857b00(this); return;
 }

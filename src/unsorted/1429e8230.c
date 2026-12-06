@@ -5,17 +5,23 @@
 #include "unsorted/140e76d90.h"
 #include "unsorted/1457d1ec0.h"
 
-void sub_1429e8230(struct s_1429e8230_0 *a1)
+uint64_t sub_1429e8230(struct s_1429e8230_0 *a1)
 {
     int32_t v1;
+    uint64_t v2;
+    uint32_t v3;
 
     if (a1->f0x60_64 == 0) {
-        sub_1457d1ec0(&g_146ddf668, 1, 615, 0x9457b0e6); return;
+        return sub_1457d1ec0(&g_146ddf668, 1, 615, 0x9457b0e6);
     }
     VCALL(a1, 12)(a1);
     v1 = a1->f0x68_32;
-    if (v1 >= 1) {
-        a1->f0x68_32 = v1 - 1;
+    if (v1 < 1) {
+        v2 = (uint32_t)v1;
+    } else {
+        v3 = v1 - 1;
+        a1->f0x68_32 = v3;
+        v2 = v3;
     }
-    return;
+    return v2;
 }

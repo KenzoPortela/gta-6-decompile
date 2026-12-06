@@ -3,14 +3,14 @@
 #include "unsorted/1404de260.h"
 #include "unsorted/140001000.h"
 #include "unsorted/1400525e0.h"
-#include "unsorted/1400b28f0.h"
+#include "unsorted/1401d85a0.h"
 #include "unsorted/1404de2e0.h"
 #include "unsorted/144ecb080.h"
 #include "unsorted/1451f1730.h"
 
-void sub_1404de260(struct s_144ecb080_0 *a1)
+int8_t sub_1404de260(struct s_144ecb080_0 *a1)
 {
-    sub_1404de270(a1); return;
+    return sub_1404de270(a1);
 }
 
 int8_t sub_1404de270(struct s_144ecb080_0 *a1)

@@ -7,15 +7,15 @@
 #include "unsorted/14415efb0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_14415f550(void)
+struct s_14415f590_0 *sub_14415f550(void)
 {
     struct s_14415f590_0 *v1;
 
-    v1 = (struct s_14415f590_0 *)sub_144d9c160(144);
+    v1 = (struct s_14415f590_0 *)sub_144d9c160(144, 4);
     if (v1 != NULL) {
         sub_14415f590(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_14415f580(uint64_t a1, struct s_14415f590_0 *a2)

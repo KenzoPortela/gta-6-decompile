@@ -55,7 +55,7 @@ struct s_1402a20c0_1;
 
 extern uint64_t g_14abbe958;
 
-int8_t sub_1402a20c0(struct s_1402a20c0_0 *a1, struct s_1402a20c0_1 *a2);
+void sub_1402a20c0(struct s_1402a20c0_0 *a1, struct s_1402a20c0_1 *a2);
 
 #ifdef __cplusplus
 }

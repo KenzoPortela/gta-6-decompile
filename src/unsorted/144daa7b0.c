@@ -6,28 +6,29 @@
 
 void sub_144daa7b0(uint64_t a1, uint32_t a2, void *a3, struct s_144daa7b0_3 *a4)
 {
-    uint64_t v1;
-    struct s_144daa7b0_32 *v2;
-    uint32_t v3;
-    void *v4;
+    uint64_t v1, v2;
+    struct s_144daa7b0_32 *v3;
+    uint32_t v4;
+    void *v5;
 
     if (a2 == 0) {
         return;
     }
-    v1 = 0;
+    v1 = (uint64_t)a2 << 3;
+    v2 = 0;
     do {
-        v2 = *(ptr_u *)(a3 + v1);
-        if (v2 == NULL) goto continue_b4;
-        if ((uint8_t)sub_144daa840(v2->f0xb4_32, v2->f0xb8_64, a1) == 0) goto continue_b4;
-        v3 = a4->f0x4_32;
-        if (v3 != a4->f0x0_32) {
-            v4 = (void *)a4->f0x8_64;
-            a4->f0x4_32 = v3 + 1;
-            *(ptr_u *)(v4 + ((uint64_t)v3 << 3)) = v2;
+        v3 = *(ptr_u *)(a3 + v2);
+        if (v3 == NULL) goto continue_b4;
+        if ((uint8_t)sub_144daa840(v3->f0xb4_32, v3->f0xb8_64, a1) == 0) goto continue_b4;
+        v4 = a4->f0x4_32;
+        if (v4 != a4->f0x0_32) {
+            v5 = (void *)a4->f0x8_64;
+            a4->f0x4_32 = v4 + 1;
+            *(ptr_u *)(v5 + ((uint64_t)v4 << 3)) = v3;
         }
     continue_b4:
-        v1 = v1 + 8;
-    } while ((uint64_t)a2 << 3 != v1);
+        v2 = v2 + 8;
+    } while (v1 != v2);
     return;
 }
 

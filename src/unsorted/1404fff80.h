@@ -28,8 +28,8 @@ _Static_assert(sizeof(struct s_140500040_0) == 12722, "");
 struct s_140500000_0;
 struct s_140500040_0;
 
-void sub_1404fff80(void);
-void sub_1404fff90(void);
+int32_t sub_1404fff80(void);
+int32_t sub_1404fff90(void);
 int32_t sub_1404fffa0(struct s_140500000_0 *a1);
 void sub_1404fffd0(void *a1);
 int32_t sub_140500000(struct s_140500000_0 *a1);

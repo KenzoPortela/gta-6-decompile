@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1452b8d10.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/140305b90.h"
 #include "unsorted/1404ae7e0.h"
 #include "unsorted/1418a55f0.h"
@@ -12,9 +12,9 @@ int32_t sub_1452b8d10(uint64_t a1, uint32_t a2)
 {
     struct s_1452b8d10_32 *v1;
     int32_t v2;
-    uint64_t v3;
-    uint32_t v4, v6;
-    bool v5;
+    uint64_t v3, v4;
+    uint32_t v5, v7;
+    bool v6;
 
     if (a2 == 0) {
         return 0;
@@ -30,21 +30,22 @@ int32_t sub_1452b8d10(uint64_t a1, uint32_t a2)
     if (v2 < 1) {
         return 0;
     }
-    v3 = 0;
+    v3 = (int64_t)v2 - 1;
+    v4 = 0;
     for (;;) {
-        v4 = (uint32_t)*(uint16_u *)((void *)v1 + (v3 << 2) + 290) << 16;
-        v5 = v4 == 0x690000;
-        v6 = ((uint64_t)v4 & 0xffffffffffffff00) | (uint8_t)v5;
-        if (v5) {
-            return v6;
+        v5 = (uint32_t)*(uint16_u *)((void *)v1 + (v4 << 2) + 290) << 16;
+        v6 = v5 == 0x690000;
+        v7 = ((uint64_t)v5 & 0xffffffffffffff00) | (uint8_t)v6;
+        if (v6) {
+            return v7;
         }
-        if ((uint64_t)((int64_t)v2 - 1) != v3) {
-            v3 = v3 + 1;
+        if (v3 != v4) {
+            v4 = v4 + 1;
         } else {
             break;
         }
     }
-    return v6;
+    return v7;
 }
 
 int32_t sub_1452b8d80(struct s_1452b8d80_0 *a1)

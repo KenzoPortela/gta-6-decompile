@@ -8,7 +8,7 @@ int8_t sub_1443c0ef0(void *a1, void *a2, void *a3, uint128_t a4)
     uint128_t v2, v3, v4, v5, v6, v7, v8;
     uint128_t local_48;
 
-    if ((uint8_t)VCALL(a3, 13)(a3, a1, &local_48)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 13))(a3, a1, &local_48)   == 0) {
         v1 = 0;
     } else {
         v2 = v_shuffle32x4(v_fsub32x4(local_48, *(uint128_u *)a1), 0, 0, 1, 6, 3);

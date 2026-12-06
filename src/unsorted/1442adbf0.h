@@ -13,7 +13,7 @@ extern "C" {
 #define s_1442add10_32 s_14002dec0_36
 #define s_1442aded0_1 s_14002dec0_36
 #define s_1442aded0_33 s_1442adb00_33
-#define s_1442aded0_34 s_1400bf940_32
+#define s_1442aded0_34 s_1400bf940_16
 
 #define FD_SLOTS_class_1465d9480 FD_SLOTS_class_1465d1140
 struct class_1465d9480_vtbl { FD_SLOTS_class_1465d9480 } __attribute__((packed));
@@ -24,7 +24,7 @@ _Static_assert(sizeof(struct class_1465d9480_vtbl) == 72, "");
     uint8_t _pad_0x1c[4];
 struct class_1465d9480 { union { struct class_1465d9480_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465d9480 
 #ifdef __cplusplus
-void vf1(struct s_14002dec0_36 *a2);
+uint64_t vf1(struct s_14002dec0_36 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465d9480) == 32, "");
@@ -74,7 +74,7 @@ extern uint64_t g_146cd82c8;
 struct class_14659e650 *class_1465d94d0__vf6(void);
 uint64_t class_1465d94d0__vf8(uint64_t a1, struct s_1442adc70_1 *a2, struct s_1442adc70_2 *a3);
 struct class_14659e650 *class_1465d1140__vf6(void);
-void sub_1442ade60(void);
+struct class_1465d9480 *sub_1442ade60(void);
 void sub_1442adea0(uint64_t a1, struct class_1465d9480 *a2);
 
 #ifdef __cplusplus

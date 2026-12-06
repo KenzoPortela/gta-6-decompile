@@ -16,16 +16,16 @@ struct class_146260250 *class_146260250::ctor_2(struct class_146398d60 *a2, floa
     uint128_t local_48;
 
     ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->ctor();
-    this->vt = ((struct class_146260250_vtbl *)((void *)&g_146260250));
+    this->vt = (void *)&g_146260250;
     this->f0x130_32 = 0x1ffff;
     this->f0x10_32 = 146;
-    local_48 = *(uint128_t *)(((char *)((void *)a2)) + 0x2ad0);
-    sub_140872830(((struct class_14625c0a0 *)(this)), &local_48, 0, 0);
-    v1 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14a02ceb8));
+    local_48 = *(uint128_t *)((void *)a2 + 0x2ad0);
+    sub_140872830(this, &local_48, 0, 0);
+    v1 = *(ptr_u *)&g_14a02ceb8;
     v2 = (uint32_t)(((uint64_t)a2 - v1->f0x0_64) / v1->f0x8_32) & 0x1ffff;
     this->f0x130_32 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     this->f0xf8_32 = as_u32(a3);
     this->f0x134_32 = as_u32(a4);
-    this->f0x138_8 = (uint8_t)a2->vt->vf56(a2, 0, 1);
+    this->f0x138_8 = ((uint8_t (*)(FD_ANYARGS))a2->vt->vf56)(a2, 0, 1);
     return this;
 }

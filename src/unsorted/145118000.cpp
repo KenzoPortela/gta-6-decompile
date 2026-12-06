@@ -19,14 +19,14 @@ uint64_t class_1465bc000::vf5(struct class_1466413e0 *a2)
     if ((uint8_t)v2 == 0) {
         return 0;
     }
-    return sub_1451180a0(((struct class_1465bbf80 *)(this)));
+    return sub_1451180a0(this);
 }
 
 uint64_t class_1466413e0__vf1(struct class_1466413e0 *self)
 {
     uint128_t local_18;
 
-    local_18 = *(uint128_t *)(((char *)((void *)self)) + 32);
+    local_18 = *(uint128_t *)((void *)self + 32);
     return sub_145118070(&local_18);
 }
 
@@ -41,11 +41,12 @@ uint64_t sub_145118070(void *a1)
 uint64_t sub_1451180a0(struct class_1465bbf80 *a1)
 {
     uint64_t rdx;
-    uint64_t v1;
+    uint64_t v1, v3;
     bool v2;
 
     v1 = (uint64_t)a1->vt->vf14;
     v2 = v1 == (uint64_t)sub_140004870;
+    v3 = ((uint64_t)sub_140004870 & 0xffffffffffffff00) | (uint8_t)v2;
     if (v1 != (uint64_t)sub_140004870) {
         return ((fn_t)v1)(a1, rdx, v2);
     }

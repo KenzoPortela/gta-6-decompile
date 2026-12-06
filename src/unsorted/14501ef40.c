@@ -30,9 +30,8 @@ void sub_14501ef40(void)
         v3 = *(ptr_u *)&g_1499ab010;
         v4 = v2;
         do {
-            v5 = *(uint32_u *)&g_1492ab2a8;
+            v5 = atomic_add32((uint64_t)&g_1492ab2a8, 16);
             v6 = v5 + 16;
-            *(uint32_u *)&g_1492ab2a8 = v6;
             v7 = v6 >= v4 ? v4 : v6;
             if (v5 >= v7) continue;
             v8 = v5;

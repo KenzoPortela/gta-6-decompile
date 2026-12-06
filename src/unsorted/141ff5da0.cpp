@@ -6,8 +6,8 @@
 #include "unsorted/1408ff700.h"
 #include "unsorted/14161b270.h"
 
-void class_1463c6360::vf30()
+uint64_t class_1463c6360::vf30()
 {
-    sub_14062a2b0(((struct s_140003c80_0 *)(((char *)((void *)this)) + 2144)));
-    ((struct class_1463c2af0 *)((struct class_1463c2af0 *)this))->vf30(); return;
+    sub_14062a2b0((void *)this + 2144);
+    return ((struct class_1463c2af0 *)((struct class_1463c2af0 *)this))->vf30();
 }

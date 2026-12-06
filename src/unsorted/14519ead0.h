@@ -34,7 +34,7 @@ int32_t sub_14519ead0(struct s_14519ead0_0 *a1);
 int32_t sub_14519ebc0(struct s_14519ebc0_0 *a1);
 uint64_t sub_14519ee70(struct s_14519ee70_0 *a1);
 int8_t sub_14519ee90(struct s_14519ee90_0 *a1);
-uint64_t sub_14519eed0(struct s_14519eed0_0 *a1, uint64_t a2);
+void sub_14519eed0(struct s_14519eed0_0 *a1, uint64_t a2);
 uint64_t sub_14519ef10(struct s_14519ef10_0 *a1);
 
 #ifdef __cplusplus

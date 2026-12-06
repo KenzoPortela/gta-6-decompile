@@ -21,7 +21,7 @@ void *sub_1420c0160(void *a1)
     if (v1 == 0) {
         v2 = NULL;
     } else {
-        v2 = (void *)((uint8_t)VCALL(v1, 3)(v1, 0xcdcd1788)   != 0 ? v1 : 0);
+        v2 = (void *)(((uint8_t (*)(FD_ANYARGS))VCALL(v1, 3))(v1, 0xcdcd1788)   != 0 ? v1 : 0);
     }
     return v2;
 }

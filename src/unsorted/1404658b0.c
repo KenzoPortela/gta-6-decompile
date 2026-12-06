@@ -31,30 +31,32 @@ void sub_1404658b0(void)
             v8 = *(ptr_u *)&g_14abbe2e8;
             v9 = v7 & 0x1ffff;
             v10 = *(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2));
-            if ((~v10 & v8->f0x30_32) == 0 && (v10 & 0x7fe0000) == (v7 & 0xfffe0000)) {
-                v11 = v9 * v8->f0x8_32;
-                v12 = (void *)v8->f0x0_64;
-                v13 = v4 + 1;
-                *(uint32_u *)&g_147c1efbc = v13;
-                if (v12 == NULL) {
+            if ((~v10 & v8->f0x30_32) == 0) {
+                if ((v10 & 0x7fe0000) == (v7 & 0xfffe0000)) {
+                    v11 = v9 * v8->f0x8_32;
+                    v12 = (void *)v8->f0x0_64;
+                    v13 = v4 + 1;
+                    *(uint32_u *)&g_147c1efbc = v13;
+                    if (v12 == NULL) {
+                        v4 = v13;
+                        continue;
+                    }
+                    v14 = v12 + v11;
+                    if (*(uint16_u *)(v14 + 192) != *(uint16_u *)(v14 + 194)) {
+                        if ((*(uint8_t *)(v14 + 176) & 1) == 0) {
+                            if ((uint8_t)sub_14066f120(v3, v14) == 0) {
+                                *(uint32_u *)v6 = 0x1ffff;
+                            }
+                            if ((uint32_t)sub_14528fa10(v3, __noarg, v8) == 0) break;
+                            v4 = v13;
+                            v5 = *(uint32_u *)&g_147c1dfac;
+                            continue;
+                        }
+                    }
+                    *(uint32_u *)v6 = 0x1ffff;
                     v4 = v13;
                     continue;
                 }
-                v14 = v12 + v11;
-                if (*(uint16_u *)(v14 + 192) != *(uint16_u *)(v14 + 194)) {
-                    if ((*(uint8_t *)(v14 + 176) & 1) == 0) {
-                        if ((uint8_t)sub_14066f120(v3, v14) == 0) {
-                            *(uint32_u *)v6 = 0x1ffff;
-                        }
-                        if ((uint32_t)sub_14528fa10(v3, __noarg, v8) == 0) break;
-                        v4 = v13;
-                        v5 = *(uint32_u *)&g_147c1dfac;
-                        continue;
-                    }
-                }
-                *(uint32_u *)v6 = 0x1ffff;
-                v4 = v13;
-                continue;
             }
         }
         v15 = v4 + 1;

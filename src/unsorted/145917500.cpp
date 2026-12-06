@@ -18,12 +18,12 @@ struct class_146645c00 *class_146645c00::ctor()
 {
     this->f0x8_64 = 0;
     this->f0x10_32 = 0;
-    this->vt = ((struct class_146645c00_vtbl *)((void *)&g_146645c00));
-    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 36) = 0;
-    sub_145917570(((char *)((void *)this)) + 56);
-    sub_145917570(((char *)((void *)this)) + 88);
-    sub_145917570(((char *)((void *)this)) + 120);
-    sub_145917590(((struct s_1420ab780_32 *)(((char *)((void *)this)) + 152)));
+    this->vt = (void *)&g_146645c00;
+    *(uint128_u *)((void *)this + 24) = 0;
+    *(uint128_u *)((void *)this + 36) = 0;
+    sub_145917570((void *)this + 56);
+    sub_145917570((void *)this + 88);
+    sub_145917570((void *)this + 120);
+    sub_145917590((void *)this + 152);
     return this;
 }

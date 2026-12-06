@@ -12,5 +12,5 @@ int32_t sub_140a1b750(void *a1)
 
 void *sub_140a1b770(void *a1)
 {
-    return (uint8_t)VCALL(a1, 0)(a1, 0x14e41d6d)   != 0 ? a1 : NULL;
+    return ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0x14e41d6d)   != 0 ? a1 : NULL;
 }

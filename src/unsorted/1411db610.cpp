@@ -37,15 +37,15 @@ void class_146739d90::vf13(uint8_t a2)
         if (v1 == NULL) {
             return;
         }
-        v2 = ((char *)((void *)v1)) + ((uint64_t)v1->f0x6d_8 << 2);
-        v3 = ((struct s_1408febf0_0 *)(*(ptr_u *)(((char *)(v2)) + 16)));
+        v2 = (void *)v1 + ((uint64_t)v1->f0x6d_8 << 2);
+        v3 = *(ptr_u *)(v2 + 16);
         if (v3 == NULL) {
-            v3 = ((struct s_1408febf0_0 *)(*(ptr_u *)(((char *)(v2)) + 8)));
+            v3 = *(ptr_u *)(v2 + 8);
         }
         v4 = (struct s_1408febf0_0 *)(((uint8_t)(uint64_t)v3 & 1) == 0 ? (uint64_t)v3 : (uint64_t)v3 - 1);
         if (v4 != NULL) {
             if (sub_1408febf0(v4) != 0) {
-                v5 = (void *)(((char *)(sub_1408febf0(v4))) + 144);
+                v5 = (void *)(sub_1408febf0(v4) + 144);
                 if (*(uint64_u *)v5 != (uint64_t)this) {
                     this->f0x8_32 = (this->f0x8_32 + 1) & 0x8fffffff;
                     sub_141a49260(v5);
@@ -56,18 +56,18 @@ void class_146739d90::vf13(uint8_t a2)
     } else {
         v6 = (struct s_1411db610_32 *)this->f0x40_64;
         v7 = (struct s_141126d90_0 *)v6->f0x1c8_64;
-        *(ptr_u *)local_20 = ((ptr_u)("flash.display.LoaderInfo"));
+        *(ptr_u *)local_20 = "flash.display.LoaderInfo";
         *(uint64_u *)&local_20[8] = 24;
-        v8 = (struct s_1411db610_33 *)sub_1411db8b0(v6, ((struct s_140045f20_0 *)(local_20)), v7);
+        v8 = (struct s_1411db610_33 *)sub_1411db8b0(v6, local_20, v7);
         local_28 = (uint64_t)v8;
         if (v8 == NULL) {
             local_38 = 0;
-            v9 = ((char *)((void *)this)) + 160;
+            v9 = (void *)this + 160;
             v8 = NULL;
         } else {
             v8->f0x8_32 = (v8->f0x8_32 + 1) & 0x8fffffff;
             local_38 = 0;
-            v9 = ((char *)((void *)this)) + 160;
+            v9 = (void *)this + 160;
         }
         sub_140d04910(v6, v9, v8, 0, local_38);
         v10 = (void *)(this->f0xa0_64 + 144);
@@ -94,10 +94,10 @@ uint64_t class_146739d90::vf27()
     if (v1 != 0) {
         return v1;
     }
-    v2 = ((struct s_1411db760_33 *)(*(ptr_u *)(this->f0x40_64 + 768)));
+    v2 = *(ptr_u *)(this->f0x40_64 + 768);
     v3 = *(ptr_u *)(v2->f0x10_64 + 72);
     v4 = (struct s_1411db760_35 *)VCALL(v3, 10)(v3, 352, 0);
-    ((struct class_14663d2d0 *)((struct class_14663d2d0 *)v4))->ctor(v2, ((struct class_146568df0 *)(*(uint64_u *)(v2->f0x10_64 + 80))), 0x40000);
+    ((struct class_14663d2d0 *)((struct class_14663d2d0 *)v4))->ctor(v2, *(uint64_u *)(v2->f0x10_64 + 80), 0x40000);
     v4->f0x8_32 = v4->f0x8_32 + 1;
     v5 = (struct s_1411db760_35 *)this->f0x88_64;
     if (v5 != NULL) {
@@ -109,11 +109,11 @@ uint64_t class_146739d90::vf27()
     if (v6 == NULL) {
         v7 = NULL;
     } else {
-        v7 = ((struct s_14002eb40_36 *)(((char *)((void *)v6)) + ((uint64_t)v6->f0x6d_8 << 2)));
+        v7 = (void *)v6 + ((uint64_t)v6->f0x6d_8 << 2);
     }
-    sub_140d071e0(((struct s_140d071e0_0 *)(v7)), ((struct class_14672a790 *)(this)));
-    v7->f0x28_64 = ((uint64_t)(sub_140d07210(((struct class_14663e220 *)(this->f0x28_64)))));
-    sub_140d05be0(((struct class_14663d2d0 *)(this->f0x88_64)));
+    sub_140d071e0(v7, this);
+    v7->f0x28_64 = sub_140d07210(this->f0x28_64);
+    sub_140d05be0(this->f0x88_64);
     return this->f0x88_64;
 }
 
@@ -121,10 +121,10 @@ struct class_14663d2d0 *class_14663d2d0::ctor(void *a2, struct class_146568df0 *
 {
     void *v1;
 
-    ((struct class_146635100 *)((struct class_146635100 *)this))->ctor(a3, ((uint64_t)(a2)), 0, a4);
-    v1 = ((char *)((void *)this)) + 272;
-    ((struct class_14663d150 *)((struct class_14663d150 *)v1))->ctor(((struct class_146636050 *)(this)));
-    this->vt = ((struct class_14663d2d0_vtbl *)((void *)&g_14663d2d0));
+    ((struct class_146635100 *)((struct class_146635100 *)this))->ctor(a3, a2, 0, a4);
+    v1 = (void *)this + 272;
+    ((struct class_14663d150 *)((struct class_14663d150 *)v1))->ctor(this);
+    this->vt = (void *)&g_14663d2d0;
     this->f0x18_64 = (uint64_t)&g_14663d6c0;
     *(ptr_u *)v1 = (void *)&g_14663d6d0;
     this->f0x148_64 = (uint64_t)&g_14663d7c0;

@@ -18,11 +18,11 @@
 #include "unsorted/142a72aa0.h"
 #include "unsorted/144e35ec0.h"
 
-float sub_141914980(struct s_141914980_0 *a1, struct s_141914980_1 *a2)
+void sub_141914980(struct s_141914980_0 *a1, struct s_141914980_1 *a2)
 {
     struct s_141914b70_0 *v1;
     struct s_141914980_34 *v2;
-    uint64_t v3, v9, v11, v20;
+    uint64_t v3, v9, v11, v15, v20;
     uint8_t v4, v12, v14;
     uint32_t v5;
     struct s_141914980_32 *v6;
@@ -30,8 +30,8 @@ float sub_141914980(struct s_141914980_0 *a1, struct s_141914980_1 *a2)
     struct s_141914980_33 *v8;
     uint16_t v10;
     void *v13;
-    uint128_t v15;
-    float v16, v17, v18, v19;
+    uint128_t v16;
+    float v17, v18, v19;
     uint64_t local_80;
     uint128_t local_78;
     uint128_t local_68;
@@ -66,14 +66,14 @@ float sub_141914980(struct s_141914980_0 *a1, struct s_141914980_1 *a2)
     v13 = (void *)v8->f0x50_64;
     v14 = v8->f0x12d_8;
     local_78 = *(uint128_t *)((void *)a1 + 208);
-    v15 = sub_140622f10(v13, v14, &local_78);
-    v16 = f32_round_floor(as_f32((uint32_t)v15)) / *(float_u *)&g_14999aaa0;
-    v17 = (float)(int32_t)(uint32_t)*(uint16_u *)&g_14999aaa4;
-    v18 = (float)(int32_t)(uint32_t)*(uint16_u *)&g_14999aaa6;
-    v19 = v17 - as_f32((uint32_t)~(int32_t)-(int32_t)(v16 < 0.0f) & as_u32(f32_min_x86(v18, v16))) * v17 / v18;
-    v20 = (((uint16_t)f32_to_i32_trunc(v19) + (((v12 == 4) + (((((((uint32_t)v10 >> 6) & 1) + ((uint64_t)(((uint32_t)v10 >> 3) & 1) << 1)) << (*(uint8_t *)&g_14999ab4c & 0x3f)) + v11) << 1)) << (*(uint8_t *)&g_14999ab4d & 0x3f))) << 12) + v9;
+    v15 = v12 == 4;
+    v16 = sub_140622f10(v13, v14, &local_78);
+    v17 = f32_round_floor(as_f32((uint32_t)v16)) / *(float_u *)&g_14999aaa0;
+    v18 = (float)(int32_t)(uint32_t)*(uint16_u *)&g_14999aaa4;
+    v19 = (float)(int32_t)(uint32_t)*(uint16_u *)&g_14999aaa6;
+    v20 = (((uint16_t)f32_to_i32_trunc(v18 - as_f32((uint32_t)~(int32_t)-(int32_t)(v17 < 0.0f) & as_u32(f32_min_x86(v19, v17))) * v18 / v19) + ((v15 + (((((((uint32_t)v10 >> 6) & 1) + ((uint64_t)(((uint32_t)v10 >> 3) & 1) << 1)) << (*(uint8_t *)&g_14999ab4c & 0x3f)) + v11) << 1)) << (*(uint8_t *)&g_14999ab4d & 0x3f))) << 12) + v9;
     sub_140622f00(v6, v20);
-    return v19;
+    return;
 }
 
 void sub_141914b60(void *a1)

@@ -5,7 +5,7 @@
 #include "unsorted/14086fec0.h"
 #include "unsorted/141627620.h"
 
-void class_146213c70::vf140()
+struct class_146213c70 *class_146213c70::vf140()
 {
     struct class_146213c70 *v1;
     uint32_t v2, v4;
@@ -17,10 +17,10 @@ void class_146213c70::vf140()
         v2 = this->f0xd4_32;
         v3 = this->f0xd8_8;
         v4 = this->f0xd0_32;
-        local_28 = *(uint128_t *)(((char *)((void *)this)) + 192);
+        local_28 = *(uint128_t *)((void *)this + 192);
         ((struct class_146213c70 *)(v1))->ctor(&local_28, v4, v2, v3);
     }
-    return;
+    return v1;
 }
 
 struct class_146213c70 *class_146213c70::ctor(void *a2, uint32_t a3, float a4, uint8_t a5)
@@ -29,8 +29,8 @@ struct class_146213c70 *class_146213c70::ctor(void *a2, uint32_t a3, float a4, u
 
     v1 = a5;
     ((struct class_14620ae90 *)((struct class_14620ae90 *)this))->ctor();
-    this->vt = ((struct class_146213c70_vtbl *)((void *)&g_146213c70));
-    *(uint128_t *)(((char *)((void *)this)) + 192) = *(uint128_t *)a2;
+    this->vt = (void *)&g_146213c70;
+    *(uint128_t *)((void *)this + 192) = *(uint128_t *)a2;
     this->f0xd0_32 = a3;
     this->f0xd4_32 = as_u32(a4);
     this->f0xd8_8 = v1;

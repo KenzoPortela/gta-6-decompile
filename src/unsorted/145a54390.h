@@ -15,7 +15,7 @@ extern "C" {
 struct class_1465bf530;
 
 void sub_145a543d0(struct class_1465bf530 *a1);
-int8_t sub_145a544c0(struct class_1465bf530 *a1, uint8_t a2);
+void sub_145a544c0(struct class_1465bf530 *a1, uint8_t a2);
 
 #ifdef __cplusplus
 }

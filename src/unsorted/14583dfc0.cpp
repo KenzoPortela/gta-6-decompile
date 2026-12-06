@@ -22,7 +22,7 @@ int8_t class_1465b2120::vf12()
     if (v2 || v3 != 0) {
         v5 = 0;
     } else {
-        v5 = (uint8_t)v4 | ((uint8_t)VCALL(v1, 16)(v1)   ^ 1);
+        v5 = (uint8_t)v4 | (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 16))(v1)   ^ 1);
     }
     return v5;
 }

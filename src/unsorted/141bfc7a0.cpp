@@ -7,7 +7,7 @@
 #include "unsorted/141bfc800.h"
 #include "unsorted/144dd7160.h"
 
-void class_1465a60d0::vf31()
+uint64_t class_1465a60d0::vf31()
 {
     uint64_t v1;
     bool v2;
@@ -26,5 +26,5 @@ void class_1465a60d0::vf31()
     } else {
         this->f0x2d0_8 = 0;
     }
-    ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31(); return;
+    return ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31();
 }

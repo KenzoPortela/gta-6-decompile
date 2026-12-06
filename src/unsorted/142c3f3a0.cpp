@@ -12,11 +12,14 @@ int8_t class_146345ef0::vf148()
     uint64_t v2;
 
     v1 = (int32_t)(this->f0xd0_32 << 7) >> 25;
-    if (v1 > 4 || !(((uint32_t)19 >> (v1 & 0x1f)) & 1)) {
-        if ((uint32_t)sub_142da4bd0(((struct s_1400016d0_33 *)(this->f0x10_64))) - 2 >= 4) {
-            v2 = this->vf134(__noarg, __noarg, r9);
-            return (uint32_t)v2 != 6;
+    if (v1 <= 4) {
+        if (((uint32_t)19 >> (v1 & 0x1f)) & 1) {
+            return 0;
         }
     }
-    return 0;
+    if ((uint32_t)sub_142da4bd0(this->f0x10_64) - 2 < 4) {
+        return 0;
+    }
+    v2 = this->vf134(__noarg, __noarg, r9);
+    return (uint32_t)v2 != 6;
 }

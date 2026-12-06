@@ -16,10 +16,10 @@ extern v128_t g_1497df2e0;
 extern uint8_t g_1497df841;
 
 void sub_140a744f0(struct s_140a74760_0 *a1);
-uint128_t sub_140a74530(void *a1);
+void sub_140a74530(void *a1);
 void sub_140a74540(void *a1, void *a2, void *a3, uint128_t a4);
 uint64_t sub_140a74560(uint8_t a1, uint64_t a2, uint64_t a3, uint128_t a4);
-int16_t sub_140a74760(struct s_140a74760_0 *a1, void *a2);
+void sub_140a74760(struct s_140a74760_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

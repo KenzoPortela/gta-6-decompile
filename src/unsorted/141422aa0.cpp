@@ -14,8 +14,8 @@ void class_1464ec220::vf4(struct s_141422a30_0 *a2)
 
     v1 = this->f0x20_8;
     *(uint64_u *)&local_18[16] = this->f0x18_64;
-    *(uint128_t *)local_18 = *(uint128_u *)(((char *)((void *)this)) + 8);
-    sub_141422b10(a2, ((struct s_14013b5a0_40 *)(local_18)), v1);
+    *(uint128_t *)local_18 = *(uint128_u *)((void *)this + 8);
+    sub_141422b10(a2, local_18, v1);
     return;
 }
 

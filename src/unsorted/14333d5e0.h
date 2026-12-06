@@ -49,9 +49,11 @@ int32_t sub_14333ded0(struct s_140003fc0_0 *a2, struct s_140001440_32 *a3); int3
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463f9120) == 48, "");
 
+struct class_1463f9120;
+
 extern const uint8_t g_1463f9120[];
 
-void sub_14333d5e0(void);
+struct class_1463f9120 *sub_14333d5e0(void);
 
 #ifdef __cplusplus
 }

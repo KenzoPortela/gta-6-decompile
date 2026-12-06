@@ -8,8 +8,8 @@
 
 uint64_t sub_145f3bb50(struct s_145f3bb50_0 *a1, struct s_145f3bb50_1 *a2)
 {
-    uint64_t v1, v2, v5, v6, v7;
-    void *v3;
+    uint64_t v1, v2, v5, v7, v8;
+    void *v3, *v6;
     struct s_145f3bb50_32 *v4;
 
     if (a1 == NULL) {
@@ -23,16 +23,17 @@ uint64_t sub_145f3bb50(struct s_145f3bb50_0 *a1, struct s_145f3bb50_1 *a2)
         return 0xffffffffffffffff;
     }
     v5 = a2->f0x0_64;
-    v6 = v2;
+    v6 = (void *)a1 + 16;
     v7 = v2;
+    v8 = v2;
     for (;;) {
-        if (v6 == v2 && v4->f0x10_64 == v5) {
-            return v7;
+        if (v7 == v2 && v4->f0x10_64 == v5) {
+            return v8;
         }
-        v7 = v4->f0x0_64;
-        if (v7 == -1) break;
-        v4 = (void *)a1 + 16 + v7 * 56;
-        v6 = *(uint64_u *)((void *)v4 + 8);
+        v8 = v4->f0x0_64;
+        if (v8 == -1) break;
+        v4 = v6 + v8 * 56;
+        v7 = *(uint64_u *)((void *)v4 + 8);
     }
     return 0xffffffffffffffff;
 }

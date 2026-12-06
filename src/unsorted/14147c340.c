@@ -73,9 +73,8 @@ int32_t sub_14147c350(uint32_t a1, void *a2)
         }
         v2 = (void *)v1 + 0x642f0;
     }
-    v3 = v2->f0xcd_8;
+    v3 = atomic_cas8((uint64_t)&v2->f0xcd_8, 5, 6);
     v4 = v3 == 5;
-    v2->f0xcd_8 = v4 ? 6 : v3;
     if ((uint8_t)((uint8_t)(v4 ? 5 : (uint64_t)v3) - 5) > 1) {
         return 21;
     }

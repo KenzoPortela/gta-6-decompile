@@ -25,7 +25,7 @@ int8_t sub_145073ad0(uint8_t a1, uint8_t a2, uint8_t a3)
             if (v2 == NULL) {
                 v1 = 0;
             } else {
-                v1 = (uint8_t)VCALL(v2, 1)(v2, 0xa2e92989);
+                v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2, 0xa2e92989);
             }
         }
     } else {
@@ -48,7 +48,7 @@ int8_t sub_145073ad0(uint8_t a1, uint8_t a2, uint8_t a3)
 
 int8_t sub_145073b60(uint8_t a1, uint8_t a2)
 {
-    uint8_t v1, v4, v6, v7;
+    uint8_t v1, v4, v6, v7, v9;
     struct s_145073b60_32 *v2;
     uint32_t v3;
     struct s_145073b60_33 *v5;
@@ -76,8 +76,11 @@ int8_t sub_145073b60(uint8_t a1, uint8_t a2)
         if (((v6 | v4 | (v1 & a2) | v7) & a1) != 0) {
             return 1 & 1;
         }
-    } else if (a1 != 0) {
-        return 1 & 1;
+    } else {
+        v9 = 1;
+        if (a1 != 0) {
+            return v9 & 1;
+        }
     }
     return (uint8_t)v3 & 1;
 }

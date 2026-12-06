@@ -3,20 +3,20 @@
 #include "unsorted/14119fdb0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_14119fdb0(void)
+struct class_146484990 *sub_14119fdb0(void)
 {
     struct class_146484990 *v1;
 
-    v1 = (struct class_146484990 *)sub_144d9c160(16);
+    v1 = (struct class_146484990 *)sub_144d9c160(16, 8);
     if (v1 != NULL) {
         ((struct class_146484990 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_146484990 *class_146484990::ctor()
 {
-    this->vt = ((struct class_146484990_vtbl *)((void *)&g_146484990));
+    this->vt = (void *)&g_146484990;
     this->f0x8_64 = 0;
     return this;
 }

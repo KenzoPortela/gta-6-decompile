@@ -18,6 +18,7 @@
 #include "unsorted/140066af0.h"
 #include "unsorted/1400856c0.h"
 #include "unsorted/1400c8190.h"
+#include "unsorted/1400f5270.h"
 #include "unsorted/14010ae60.h"
 #include "unsorted/14013f410.h"
 #include "unsorted/14013f450.h"
@@ -32,7 +33,6 @@
 #include "unsorted/140260530.h"
 #include "unsorted/14026db50.h"
 #include "unsorted/14026e160.h"
-#include "unsorted/1402f0b40.h"
 #include "unsorted/14038d530.h"
 #include "unsorted/140692440.h"
 #include "unsorted/1408d04c0.h"
@@ -557,7 +557,7 @@ int32_t sub_145000910(struct s_145000910_0 *a1)
                                             v99 = 0;
                                             do {
                                                 if ((*(uint8_t *)((void *)v1 + (v99 << 2) + 446) & 1) != 0) {
-                                                    sub_144e74b90(*(uint64_u *)((void *)v1 + (v99 << 3) + 160), (__clobbered_rdx & 0xffffffffffffff00) | 16, (__clobbered_r8 & 0xffffffffffffff00) | 255, local_1f8);
+                                                    sub_144e74b90(*(uint64_u *)((void *)v1 + (v99 << 3) + 160), (__clobbered_rdx & 0xffffffffffffff00) | 16, (__clobbered_r8 & 0xffffffffffffff00) | 255);
                                                 }
                                                 v99 = v99 + 1;
                                             } while (v98 != v99);
@@ -764,7 +764,7 @@ int8_t sub_145001a10(struct s_145001a10_0 *a1, struct s_145001a10_1 *a2)
     return v7 == *(uint32_u *)&g_14abbef44;
 }
 
-int8_t sub_145001ad0(struct s_145001ad0_0 *a1, uint8_t a2, void *a3, void *a4, uint32_t a5, uint8_t a6, uint32_t a7)
+void sub_145001ad0(struct s_145001ad0_0 *a1, uint8_t a2, void *a3, void *a4, uint32_t a5, uint8_t a6, uint32_t a7)
 {
     uint8_t v1;
     uint32_t v2, v3;
@@ -784,7 +784,7 @@ int8_t sub_145001ad0(struct s_145001ad0_0 *a1, uint8_t a2, void *a3, void *a4, u
     a1->f0x140_32 = v2;
     a1->f0x144_8 = v1;
     a1->f0x148_32 = v3;
-    return v1;
+    return;
 }
 
 int32_t sub_145001b40(struct s_145001b40_0 *a1, float a2, void *a3)
@@ -795,8 +795,14 @@ int32_t sub_145001b40(struct s_145001b40_0 *a1, float a2, void *a3)
     uint32_t v2, v5, v8;
     bool v3, v4;
     uint64_t v6, v9;
-    uint8_t local_68[9];
-    uint8_t local_58[41];
+    uint32_t local_68;
+    uint8_t local_60;
+    uint32_t local_58;
+    uint8_t local_50;
+    uint64_t local_48;
+    uint8_t local_40;
+    uint64_t local_38;
+    uint8_t local_30;
 
     v1 = *(uint8_t *)((void *)a1 + (uint64_t)*(uint8_t *)&g_149e40e88 * 6 + 28);
     if (v1 == 30) {
@@ -809,14 +815,14 @@ int32_t sub_145001b40(struct s_145001b40_0 *a1, float a2, void *a3)
     if ((uint8_t)v2 == 0 || (v3 | v4) == 0) {
         return v2;
     }
-    *(float_u *)local_68 = a2;
-    *(uint8_t *)&local_58[8] = 7;
-    *(float_u *)local_58 = a2;
-    *(uint8_t *)&local_58[24] = 2;
-    *(uint64_u *)&local_58[16] = 0;
-    *(uint8_t *)&local_58[40] = 8;
-    *(ptr_u *)&local_58[32] = a3;
-    *(uint8_t *)&local_68[8] = 7;
+    local_68 = as_u32(a2);
+    local_50 = 7;
+    local_58 = as_u32(a2);
+    local_40 = 2;
+    local_48 = 0;
+    local_30 = 8;
+    local_38 = (uint64_t)a3;
+    local_60 = 7;
     v5 = a1->f0x190_32;
     if (v5 == 0) {
         a1->f0x40c_32 = *(uint32_u *)&g_14abbef44;
@@ -827,7 +833,7 @@ int32_t sub_145001b40(struct s_145001b40_0 *a1, float a2, void *a3)
         if ((*(uint8_t *)((void *)a1 + (v6 << 2) + 444) & 4) == 0) goto continue_b7;
         v7 = *(uint8_t *)((void *)a1 + v6 + 408);
         if (v7 == 255 || v7 == 3) {
-            sub_144e74b90(*(uint64_u *)((void *)a1 + (v6 << 3) + 160), (rdx & 0xffffffffffffff00) | 2, ((uint64_t)a3 & 0xffffffffffffff00) | 3, local_68);
+            sub_144e74b90(*(uint64_u *)((void *)a1 + (v6 << 3) + 160), (rdx & 0xffffffffffffff00) | 2, ((uint64_t)a3 & 0xffffffffffffff00) | 3);
             rdx = __clobbered_rdx;
             a3 = (void *)__clobbered_r8;
         }
@@ -844,7 +850,7 @@ int32_t sub_145001b40(struct s_145001b40_0 *a1, float a2, void *a3)
         if ((*(uint8_t *)((void *)a1 + (v9 << 2) + 444) & 0x10) == 0) goto continue_b14;
         v10 = *(uint8_t *)((void *)a1 + v9 + 408);
         if (v10 == 3 || v10 == 255) {
-            sub_144e74b90(*(uint64_u *)((void *)a1 + (v9 << 3) + 160), (rdx & 0xffffffffffffff00) | 4, ((uint64_t)a3 & 0xffffffffffffff00) | 3, local_58);
+            sub_144e74b90(*(uint64_u *)((void *)a1 + (v9 << 3) + 160), (rdx & 0xffffffffffffff00) | 4, ((uint64_t)a3 & 0xffffffffffffff00) | 3);
             rdx = __clobbered_rdx;
             a3 = (void *)__clobbered_r8;
         }

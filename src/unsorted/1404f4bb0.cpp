@@ -2,8 +2,9 @@
 #include "imports.h"
 #include "unsorted/1404f4bb0.h"
 #include "unsorted/140260530.h"
+#include "unsorted/14044f2b0.h"
 
-void class_1465b60b0::vf7()
+int32_t class_1465b60b0::vf7()
 {
-    return;
+    return *(uint32_u *)((*(uint8_t *)(this->f0x2c0_64 + 44) != 0 ? (uint64_t)&g_14a958358 : (uint64_t)&g_14a958380) + 4) - this->f0x1c_32;
 }

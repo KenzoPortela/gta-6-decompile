@@ -51,7 +51,7 @@ struct s_145099f10_0;
 #define s_145099f50_0 class_14646e7e0
 struct class_14646e7e0;
 
-uint64_t sub_145099c80(struct class_1463de920 *a1);
+void sub_145099c80(struct class_1463de920 *a1);
 int32_t sub_145099ec0(struct s_145099ec0_0 *a1, uint32_t a2);
 int8_t sub_145099f10(struct s_145099f10_0 *a1, uint32_t a2);
 int32_t sub_145099f50(struct s_145099f50_0 *a1, int64_t a2);

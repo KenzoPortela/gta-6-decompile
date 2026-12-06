@@ -31,7 +31,7 @@ struct class_14659e650;
 extern const uint8_t g_146486210[];
 extern const uint8_t g_146487670[];
 
-void sub_1436716c0(void);
+struct class_146487670 *sub_1436716c0(void);
 void sub_1436716f0(uint64_t a1, struct class_146487670 *a2);
 uint64_t sub_143671700(void);
 struct class_14659e650 *class_146486210__vf8(void);

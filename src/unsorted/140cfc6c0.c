@@ -72,10 +72,10 @@ void sub_140cfc720(struct s_140cfc720_0 *a1)
 void sub_140cfc850(struct s_140cfc850_0 *a1, struct s_140cfc850_0 *a2)
 {
     uint32_t v1, v2, v3, v4, v7, v8;
-    uint64_t v5, v6, v11, v12, v13, v14, v16, v23;
+    uint64_t v5, v6, v11, v12, v13, v14, v15, v17, v24;
     struct s_140cfc850_0 *v9, *v10;
-    void *v15, *v18, *v19, *v21;
-    v256_t v17, v20, v22;
+    void *v16, *v19, *v20, *v22;
+    v256_t v18, v21, v23;
     uint8_t local_68[48];
 
     if (a2 == a1) {
@@ -134,27 +134,28 @@ void sub_140cfc850(struct s_140cfc850_0 *a1, struct s_140cfc850_0 *a2)
 L_b13:
     if ((uint32_t)v6 != 0) {
         v13 = (uint32_t)v6;
-        v14 = 0;
+        v14 = (v13 << 4) + (v13 << 5);
+        v15 = 0;
         do {
-            v15 = (void *)a2->f0x8_64;
-            v16 = a1->f0x8_64 + v14;
-            v17 = *(v256_u *)v16;
-            v18 = (void *)(v16 + 16);
-            *(v256_u *)&local_68[16] = *(v256_u *)v18;
-            *(v256_u *)local_68 = v17;
-            v19 = v15 + v14;
-            v20 = *(v256_u *)v19;
-            v21 = v19 + 16;
-            *(v256_u *)v18 = *(v256_u *)v21;
-            *(v256_u *)v16 = v20;
-            v22 = *(v256_u *)local_68;
-            *(v256_u *)v21 = *(v256_u *)&local_68[16];
-            *(v256_u *)v19 = v22;
-            v14 = v14 + 48;
-        } while ((v13 << 4) + (v13 << 5) != v14);
+            v16 = (void *)a2->f0x8_64;
+            v17 = a1->f0x8_64 + v15;
+            v18 = *(v256_u *)v17;
+            v19 = (void *)(v17 + 16);
+            *(v256_u *)&local_68[16] = *(v256_u *)v19;
+            *(v256_u *)local_68 = v18;
+            v20 = v16 + v15;
+            v21 = *(v256_u *)v20;
+            v22 = v20 + 16;
+            *(v256_u *)v19 = *(v256_u *)v22;
+            *(v256_u *)v17 = v21;
+            v23 = *(v256_u *)local_68;
+            *(v256_u *)v22 = *(v256_u *)&local_68[16];
+            *(v256_u *)v20 = v23;
+            v15 = v15 + 48;
+        } while (v14 != v15);
     }
-    v23 = a1->f0x0_64;
+    v24 = a1->f0x0_64;
     a1->f0x0_64 = a2->f0x0_64;
-    a2->f0x0_64 = v23;
+    a2->f0x0_64 = v24;
     return;
 }

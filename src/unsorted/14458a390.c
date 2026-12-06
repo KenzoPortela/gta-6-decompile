@@ -14,7 +14,7 @@ void sub_14458a390(struct s_14515ba70_0 *a1, void *a2, void *a3, void *a4, uint3
     uint32_t v1;
     uint64_t v2;
     struct s_14458a390_32 *v3;
-    void *v4;
+    struct class_14663bde0 *v4;
     struct class_146634410 *v5;
     uint32_t local_4c;
 
@@ -24,7 +24,7 @@ void sub_14458a390(struct s_14515ba70_0 *a1, void *a2, void *a3, void *a4, uint3
     if (v3 == NULL) {
         v4 = *(ptr_u *)&g_14abcc310;
         local_4c = 2;
-        v5 = (struct class_146634410 *)VCALL(v4, 14)(v4, a1, 64, &local_4c);
+        v5 = (struct class_146634410 *)v4->vt->vf14__purecall(v4, a1, 64, &local_4c);
         v5->f0x8_32 = 1;
         v5->vt = (void *)&g_146634410;
         v5->f0x10_32 = 0;

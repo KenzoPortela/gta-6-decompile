@@ -23,7 +23,7 @@ extern uint64_t g_147bc4f70;
 extern uint8_t g_1492c7428;
 extern uint8_t g_1492d7510[];
 
-void sub_1429df490(uint32_t a1);
+uint64_t sub_1429df490(uint32_t a1);
 void sub_1429df680(void);
 void sub_1429df6f0(void);
 void sub_1429df820(uint32_t a1);

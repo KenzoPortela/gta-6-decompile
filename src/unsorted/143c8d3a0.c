@@ -28,7 +28,7 @@ int32_t sub_143c8d3a0(uint64_t a1, struct s_1435fee80_0 *a2, void *a3, void *a4)
     if (a2 == NULL) {
         v5 = 0;
     } else {
-        v5 = ((int32_t (*)(FD_ANYARGS))sub_1435fee80)(a2, a3);
+        v5 = sub_1435fee80(a2, a3);
     }
     return v5;
 }

@@ -3,6 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_144961190_16 s_1402d7080_32
 #define s_144961190_32 s_1402d7080_32
 #define s_1449611c0_0 s_140095400_0
 
@@ -16,7 +17,7 @@ struct s_144961190_0;
 struct s_140095400_0;
 
 void sub_144961190(struct s_144961190_0 *a1);
-void sub_1449611c0(struct s_1449611c0_0 *a1);
+void *sub_1449611c0(struct s_1449611c0_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -7,15 +7,15 @@
 #include "unsorted/1416f7080.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1416f6fd0(void)
+struct class_1461bb740 *sub_1416f6fd0(void)
 {
     struct class_1461bb740 *v1;
 
-    v1 = (struct class_1461bb740 *)sub_144d9c160(96);
+    v1 = (struct class_1461bb740 *)sub_144d9c160(96, 8);
     if (v1 != NULL) {
         ((struct class_1461bb740 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_1461bb740 *class_1461bb740::ctor()
@@ -24,7 +24,7 @@ struct class_1461bb740 *class_1461bb740::ctor()
     this->f0x50_32 = 0;
     this->f0x58_64 = 0;
     this->f0x48_64 = (uint64_t)&g_146317120;
-    this->vt = ((struct class_1461bb740_vtbl *)((void *)&g_1461bb740));
+    this->vt = (void *)&g_1461bb740;
     this->f0x8_64 = (uint64_t)&g_1461bb6f0;
     this->f0x10_64 = (uint64_t)&g_1461bb700;
     this->f0x18_64 = (uint64_t)&g_1461bb710;

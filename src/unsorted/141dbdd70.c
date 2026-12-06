@@ -12,14 +12,14 @@
 #include "unsorted/144db6ef0.h"
 #include "unsorted/14501f4a0.h"
 
-void sub_141dbdd70(struct s_141dbdd70_0 *a1, struct s_141dbdd70_1 *a2)
+int32_t sub_141dbdd70(struct s_141dbdd70_0 *a1, struct s_141dbdd70_1 *a2)
 {
     struct s_141dbdd70_33 *v1;
-    uint64_t v2, v3, v9, v22, v23, v24, v25, v26, v33;
-    uint8_t v4, v10, v11, v14, v16, v18, v20, v31;
+    uint64_t v2, v3, v10, v22, v23, v24, v25, v26, v33;
+    uint8_t v4, v9, v11, v14, v16, v18, v20, v31;
     uint16_t v5, v6, v7, v8;
     void *v12, *v13, *v15, *v17, *v19, *v21, *v29, *v32, *v34;
-    uint32_t v27, v28;
+    uint32_t v27, v28, v35;
     struct s_141ce8b90_0 *v30;
     uint8_t local_ab;
     uint8_t local_aa[18];
@@ -56,21 +56,21 @@ void sub_141dbdd70(struct s_141dbdd70_0 *a1, struct s_141dbdd70_1 *a2)
         a1->f0x688_32 = 11;
         a1->f0x690_32 = 4;
     }
+    v9 = 1;
     sub_14501f4a0(local_aa, a1->f0xd0_8, 2048, 2048, 1, 0, 255, 1, 1);
     *(uint8_t *)&local_aa[13] = *(uint8_t *)&local_aa[13] | 3;
     sub_14501f4a0(local_76, a1->f0xe1_8, 2048, 2048, 1, 0, 255, 1, 1);
     *(uint8_t *)&local_76[13] = *(uint8_t *)&local_76[13] | 2;
     *(uint8_t *)&local_76[11] = *(uint8_t *)&local_76[11] | 1;
     *(uint8_t *)&local_76[12] = *(uint8_t *)&local_76[12] | 1;
-    v9 = 0;
-    v10 = 1;
+    v10 = 0;
     for (;;) {
         v11 = a1->f0xd0_8;
         *(uint128_t *)local_98 = 0;
         *(uint8_t *)&local_aa[7] = v11;
         *(uint32_u *)local_aa = 0x8000800;
         *(uint8_t *)&local_aa[10] = 12;
-        v12 = (void *)a1 + (v9 << 3);
+        v12 = (void *)a1 + (v10 << 3);
         v13 = v12 + 232;
         *(uint64_u *)v13 = sub_140cbe6a0(0x20001, 0, *(uint64_u *)v13, local_aa, local_98, 416);
         v14 = a1->f0xd1_8;
@@ -100,9 +100,9 @@ void sub_141dbdd70(struct s_141dbdd70_0 *a1, struct s_141dbdd70_1 *a2)
         *(uint8_t *)&local_aa[10] = 12;
         v21 = v12 + 264;
         *(uint64_u *)v21 = sub_140cbe6a0(0x20001, 0, *(uint64_u *)v21, local_aa, local_98, 416);
-        if ((v10 & 1) != 0) {
-            v9 = 5;
-            v10 = 0;
+        if ((v9 & 1) != 0) {
+            v10 = 5;
+            v9 = 0;
         } else {
             break;
         }
@@ -135,11 +135,12 @@ void sub_141dbdd70(struct s_141dbdd70_0 *a1, struct s_141dbdd70_1 *a2)
         *(uint64_u *)v32 = v33;
         sub_1429880e0(v28, v28, 0, (uint32_t)v22, 1, 2, v34 + 1136, v34 + 1144, v34 + 1152, (void *)a1 + v25);
         sub_1429880e0(v28, v28, 1, (uint32_t)v22, 1, 2, v34 + 1256, v34 + 1264, v34 + 1272, (void *)a1 + v26);
-        v22 = *(uint32_u *)&local_aa[14];
+        v35 = *(uint32_u *)&local_aa[14];
+        v22 = v35;
         v23 = v23 + 4;
         v24 = v24 + 24;
         v25 = v25 + 16;
         v26 = v26 + 16;
     } while (v24 != 120);
-    return;
+    return v35;
 }

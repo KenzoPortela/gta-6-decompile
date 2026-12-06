@@ -29,7 +29,7 @@ int8_t class_146621490::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
+    v3 = sub_144e6ea00(a2, this->f0x14_32);
     v4 = (struct s_140327dc0_0 *)v2->f0x10_64;
     if (v3 == 0) {
         v5 = (struct s_1420dcd30_34 *)sub_140327dc0(v4);

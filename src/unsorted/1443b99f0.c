@@ -20,7 +20,7 @@ void *sub_1443b99f0(struct class_146417fb0 *a1)
         if (v2 != NULL) {
             v3 = (void *)sub_145418be0(v2, (void *)a1 + 312);
             if (v3 != NULL) {
-                if ((uint8_t)VCALL(v3, 1)(v3, 0x8162240f)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0x8162240f)   != 0) {
                     return v3;
                 }
             }

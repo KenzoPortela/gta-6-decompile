@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14175ad60.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140051d40.h"
 #include "unsorted/1402769a0.h"
 #include "unsorted/1402f0750.h"
@@ -31,7 +31,7 @@ void class_1463ce850__vf81(uint64_t a1, void *a2)
 void sub_14175adb0(struct s_14175adb0_0 *a1, uint32_t a2)
 {
     if (a2 != 0 && a1 != NULL) {
-        if ((uint8_t)VCALL(a1, 162)(a1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 162))(a1)   != 0) {
             sub_14175adf0(a1->f0x510_64); return;
         }
     }

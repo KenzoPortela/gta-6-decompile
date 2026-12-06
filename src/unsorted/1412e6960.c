@@ -15,7 +15,8 @@
 uint64_t sub_1412e6960(uint32_t a1, uint64_t a2, uint64_t a3)
 {
     struct s_1412e6960_32 *v1;
-    uint64_t v2, v3, v5;
+    uint64_t v2, v5;
+    void *v3;
     uint32_t v4;
     struct s_1412e6960_33 *v6;
 
@@ -23,13 +24,13 @@ uint64_t sub_1412e6960(uint32_t a1, uint64_t a2, uint64_t a3)
     if (v1->f0x20_64 == 0) {
         v2 = 0xffffffff;
     } else {
-        v3 = sub_1401377e0(v1, 328);
-        v4 = (v3 - v1->f0x10_64) / v1->f0x28_64;
+        v3 = (void *)sub_1401377e0(v1, 328);
+        v4 = ((uint64_t)v3 - v1->f0x10_64) / v1->f0x28_64;
         v5 = v1->f0x40_64 + ((uint64_t)(v4 >> 5) << 2);
         *(uint32_u *)v5 = *(uint32_u *)v5 | ((uint32_t)1 << ((uint8_t)v4 & 0x1f));
         sub_1412e6a00(v3, a1, sub_144ddb100(7), a2, a3);
         v6 = *(ptr_u *)&g_149f148e0;
-        v2 = (v3 - v6->f0x10_64) / v6->f0x28_64;
+        v2 = ((uint64_t)v3 - v6->f0x10_64) / v6->f0x28_64;
     }
     return v2;
 }

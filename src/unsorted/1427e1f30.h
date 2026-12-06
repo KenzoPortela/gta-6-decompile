@@ -27,7 +27,7 @@ struct class_1462f2660;
 
 extern uint32_t g_1469186c0;
 
-void class_1462ef540__vf2(uint64_t a1, void *a2);
+void *class_1462ef540__vf2(uint64_t a1, void *a2);
 void sub_1427e22d0(struct class_1462f2660 *a1, uint32_t a2, void *a3);
 void sub_1427e2340(void *a1);
 

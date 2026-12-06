@@ -4,7 +4,7 @@
 
 struct class_14653f780 *class_14653f780::ctor()
 {
-    this->vt = ((struct class_14653f780_vtbl *)((void *)&g_14653f780));
-    *(v256_u *)(((char *)((void *)this)) + 8) = v256(0, 0, 0, 0);
+    this->vt = (void *)&g_14653f780;
+    *(v256_u *)((void *)this + 8) = v256(0, 0, 0, 0);
     return this;
 }

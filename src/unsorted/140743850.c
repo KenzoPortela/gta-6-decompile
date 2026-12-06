@@ -5,7 +5,9 @@
 
 void sub_140743850(struct s_140743850_0 *a1)
 {
-    a1->f0x14_32 = a1->f0x14_32 & 0xfffffffe;
-    a1->f0x14_32 = a1->f0x14_32 & 0xffffffef;
+    uint32_t v1, v2;
+
+    v1 = atomic_and32((uint64_t)&a1->f0x14_32, 0xfffffffe);
+    v2 = atomic_and32((uint64_t)&a1->f0x14_32, 0xffffffef);
     return;
 }

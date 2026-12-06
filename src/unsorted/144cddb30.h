@@ -22,7 +22,7 @@ extern "C" {
 #define s_144cdddb0_0 s_14002d460_32
 #define s_144cdddb0_32 s_14003ef50_32
 #define s_144cdddd0_0 s_14002d460_32
-#define s_144cdddd0_32 s_140194570_32
+#define s_144cdddd0_32 s_140194570_16
 #define s_144cdddf0_1 s_140fa4270_1
 #define s_144cdde30_0 s_14002d460_32
 #define s_144cdde30_32 s_140fa4280_0
@@ -199,8 +199,8 @@ __regs_t sub_144cddfd0(struct s_144e62380_0 *a1, struct s_144cddfd0_1 *a2, uint3
 void sub_144cde010(struct s_144cde010_0 *a1, struct s_144cde010_1 *a2, uint32_t a3);
 void sub_144cde050(struct s_144cde050_0 *a1, struct s_144cde050_1 *a2, uint32_t a3);
 void sub_144cde070(struct s_144cde070_0 *a1, struct s_144cde070_1 *a2, uint32_t a3);
-uint128_t sub_144cde090(void *a1, void *a2);
-uint128_t sub_144cde0a0(void *a1, void *a2);
+void sub_144cde090(void *a1, void *a2);
+void sub_144cde0a0(void *a1, void *a2);
 
 #ifdef __cplusplus
 }

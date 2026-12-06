@@ -5,7 +5,7 @@
 #include "unsorted/140006000.h"
 #include "unsorted/1401175d0.h"
 
-void sub_144e326d0(struct s_144e326d0_0 *a1)
+void *sub_144e326d0(struct s_144e326d0_0 *a1)
 {
     struct s_144e326d0_32 *v1;
     uint64_t v2, v4, v6, v7;
@@ -14,6 +14,7 @@ void sub_144e326d0(struct s_144e326d0_0 *a1)
     struct s_144e326d0_34 *v8;
     struct s_144e326d0_35 *v9;
     uint128_t v10;
+    void *v11;
     uint64_t local_10;
 
     v1 = (struct s_144e326d0_32 *)a1->f0x0_64;
@@ -37,10 +38,11 @@ void sub_144e326d0(struct s_144e326d0_0 *a1)
     }
     v8 = (struct s_144e326d0_34 *)v3->f0x50_64;
     v9 = (struct s_144e326d0_35 *)v8->f0x8_64;
-    ((void (*)(FD_ANYARGS))sub_144e32770)(v8->f0x0_64, v9->f0x0_64, v9->f0x30_32, v1->f0x8_64,   &v10);
+    sub_144e32770(v8->f0x0_64, v9->f0x0_64, v9->f0x30_32, v1->f0x8_64,   &v10);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v10;
-    return;
+    v11 = (void *)a1->f0x8_64;
+    *(uint32_u *)v11 = v10;
+    return v11;
 }
 
 void sub_144e32770(void *a1, void *a2, uint32_t a3, uint64_t a4)

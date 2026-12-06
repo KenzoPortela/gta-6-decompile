@@ -5,20 +5,24 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/145874cc0.h"
 
-void class_146319b90__vf6(uint64_t a1, uint64_t a2, void *a3)
+uint64_t class_146319b90__vf6(uint64_t a1, uint64_t a2, void *a3)
 {
-    struct class_146319c40 *v1, *v2;
+    struct class_146319c40 *v1, *v3;
+    uint64_t v2;
 
     v1 = (struct class_146319c40 *)sub_144f97130(16);
-    if (v1 != NULL) {
+    if (v1 == NULL) {
+        v2 = (uint64_t)v1;
+    } else {
         *(uint128_t *)v1 = 0;
         ((struct class_14630eb10 *)((struct class_14630eb10 *)v1))->ctor();
-        v1->vt = ((struct class_146319c40_vtbl *)((void *)&g_146319c40));
+        v1->vt = (void *)&g_146319c40;
+        v2 = (uint64_t)&g_146319c40;
     }
-    v2 = ((struct class_146319c40 *)(*(ptr_u *)a3));
-    if (v2 != NULL) {
-        v2->vt->vf4(v2, 1);
+    v3 = *(ptr_u *)a3;
+    if (v3 != NULL) {
+        v2 = v3->vt->vf4(v3, 1);
     }
     *(ptr_u *)a3 = v1;
-    return;
+    return v2;
 }

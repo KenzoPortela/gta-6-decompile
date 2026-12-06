@@ -32,7 +32,7 @@ void sub_145cd13d0(void *a1)
         if (v4 != 0) {
             ((fn_t)v4)(((uint64_t)v3 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v3);
+        sub_144d9c130(v3, 104);
     }
     v5 = (struct s_145cd13d0_34 *)sub_144f97130(104);
     if (v5 != NULL) {

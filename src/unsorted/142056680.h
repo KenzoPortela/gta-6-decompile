@@ -8,10 +8,9 @@ extern "C" {
 #define s_142056680_33 s_140003a10_33
 #define s_142056680_34 s_14004a9e0_33
 #define s_142056680_35 s_140005d90_32
-#define s_141427680_33 s_1400f3720_47
 
 
-struct s_1400f3720_47;
+struct s_141427680_33;
 
 extern uint32_t g_148fe0bcc;
 

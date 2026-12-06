@@ -14,7 +14,8 @@ void sub_144f65410(struct s_144f65410_0 *a1, struct s_144f65410_1 *a2)
     uint64_t v2, v5;
     int64_t v3;
     uint16_t v4;
-    struct s_144f65410_33 *v6, *v7;
+    struct s_144f65410_33 *v6, *v8;
+    void *v7;
 
     a1->f0x618_64 = (uint64_t)a2;
     if (a2 == NULL) {
@@ -33,14 +34,15 @@ void sub_144f65410(struct s_144f65410_0 *a1, struct s_144f65410_1 *a2)
             v5 = (uint32_t)v4 << 6;
             v6 = (struct s_144f65410_33 *)sub_144f97130(v5);
             if (v4 != 0 && v6 != NULL) {
-                v7 = v6;
+                v7 = (void *)v6 + v5;
+                v8 = v6;
                 do {
-                    *(v256_u *)((void *)v7 + 16) = v256(0, 0, 0, 0);
-                    *(v256_u *)v7 = v256(0, 0, 0, 0);
-                    v7->f0x20_64 = 0xffffffff00000000;
-                    v7->f0x28_16 = 0xffff;
-                    v7 = (void *)v7 + 64;
-                } while ((uint64_t)v7 != (uint64_t)v6 + v5);
+                    *(v256_u *)((void *)v8 + 16) = v256(0, 0, 0, 0);
+                    *(v256_u *)v8 = v256(0, 0, 0, 0);
+                    v8->f0x20_64 = 0xffffffff00000000;
+                    v8->f0x28_16 = 0xffff;
+                    v8 = (void *)v8 + 64;
+                } while (v8 != v7);
             }
             a2->f0x0_64 = (uint64_t)v6;
             sub_144ec6670();

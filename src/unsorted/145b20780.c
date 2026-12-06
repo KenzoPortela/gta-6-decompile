@@ -7,11 +7,12 @@
 #include "unsorted/14506f090.h"
 #include "unsorted/145b20850.h"
 
-void sub_145b20780(struct s_145b20780_0 *a1)
+void *sub_145b20780(struct s_145b20780_0 *a1)
 {
     uint64_t v1, v3, v4;
     struct s_145b20780_32 *v2;
     uint128_t v5;
+    void *v6;
     uint64_t local_20;
     uint128_t local_18;
 
@@ -27,10 +28,11 @@ void sub_145b20780(struct s_145b20780_0 *a1)
         }
     }
     local_18 = *(uint128_t *)(v2->f0xa0_64 + 112);
-    ((void (*)(FD_ANYARGS))sub_145b20820)(&local_18,   &v5);
+    sub_145b20820(&local_18,   &v5);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v5;
-    return;
+    v6 = (void *)a1->f0x8_64;
+    *(uint32_u *)v6 = v5;
+    return v6;
 }
 
 void sub_145b20820(void *a1)

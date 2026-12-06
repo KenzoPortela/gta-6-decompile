@@ -31,7 +31,7 @@ int8_t class_1467236a0::sub_1408f6170(uint32_t a2, struct s_140015390_0 *a3, flo
     v1 = (struct s_1408f6170_32 *)a5;
     v2 = a6;
     v3 = sub_145028490(((struct s_14016dc20_32 *)(this->f0x430_64)));
-    if (__builtin_expect(!!(a4 > 0.0f), 0)) {
+    if (a4 > 0.0f) {
         if ((uint8_t)v3 == 0) {
             this->sub_140acbc80(((char *)((void *)this)) + 1072, 0);
         } else if (v2 == 0) {
@@ -44,7 +44,7 @@ int8_t class_1467236a0::sub_1408f6170(uint32_t a2, struct s_140015390_0 *a3, flo
         sub_1450283f0(((char *)((void *)this)) + 1072, a3, a2);
         return a4 > 0.0f;
     }
-    if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
+    if ((uint8_t)v3 != 0) {
         this->sub_1408f6520();
     }
     return a4 > 0.0f;
@@ -76,13 +76,13 @@ void sub_1408f6290(struct s_1440ab850_0 *a1)
     sub_1408f62e0(a1, local_14); return;
 }
 
-int32_t sub_1408f62c0(void *a1, uint32_t a2)
+void sub_1408f62c0(void *a1, uint32_t a2)
 {
     *(uint32_u *)a1 = a2 != 0 ? (a2 != 1 ? (uint32_t)0 : 0xdc75d8d3) : 0x34a62356;
-    return 0;
+    return;
 }
 
-void sub_1408f62e0(struct s_1440ab850_0 *a1, uint32_t a2)
+uint64_t sub_1408f62e0(struct s_1440ab850_0 *a1, uint32_t a2)
 {
     uint32_t local_34;
     uint8_t local_30[12];
@@ -95,8 +95,7 @@ void sub_1408f62e0(struct s_1440ab850_0 *a1, uint32_t a2)
     *(uint32_u *)&local_30[8] = a2;
     local_34 = a2;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    sub_14016cf50(a1, 0xbd0f712e, ((uint64_t)(&local_34)), ((uint64_t)(sub_144348e90)), ((uint64_t)(local_20)), 0xff06455f, 0xff06455f);
-    return;
+    return sub_14016cf50(a1, 0xbd0f712e, ((uint64_t)(&local_34)), ((uint64_t)(sub_144348e90)), ((uint64_t)(local_20)), 0xff06455f, 0xff06455f);
 }
 
 void sub_1408f6350(void *a1, uint64_t a2)
@@ -158,7 +157,7 @@ void sub_1408f6480(void *a1, void *a2, uint32_t a3)
     uint64_t v2, v5;
     struct s_1408f6480_32 *v3;
 
-    if (__builtin_expect(!!(a3 - 1 >= (uint32_t)sub_1408f6500()), 0)) {
+    if (a3 - 1 >= (uint32_t)sub_1408f6500()) {
         *(uint32_u *)a1 = 0x4ba50c4a;
         v1 = 0xb2dc7bd0;
     } else {

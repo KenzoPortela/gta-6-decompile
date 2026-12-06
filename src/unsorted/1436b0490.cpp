@@ -12,11 +12,11 @@ int32_t class_1464b9910::vf165(void *a2, struct s_1406d2d80_0 *a3)
     void *v1;
     uint32_t v2;
 
-    v1 = (void *)sub_1419d4c90(((struct s_1406d3150_0 *)(a3->f0x0_64)));
-    if ((uint8_t)sub_1437b57c0(((struct s_1400016d0_33 *)(*(uint64_u *)a2)), ((struct s_1400028d0_0 *)(((char *)((void *)this)) + 2432)), 10, v1, 309, 0, 1) != 0) {
+    v1 = (void *)sub_1419d4c90(a3->f0x0_64);
+    if ((uint8_t)sub_1437b57c0(*(uint64_u *)a2, (void *)this + 2432, 10, v1, 309, 0, 1) != 0) {
         v2 = 1;
     } else {
-        v2 = (uint8_t)sub_1436a6900(a3, ((void *)(&g_1465058e8)), ((struct s_140a0ac80_0 *)(((char *)((void *)this)) + 2736))) != 0 ? (uint32_t)1 : 284;
+        v2 = (uint8_t)sub_1436a6900(a3, &g_1465058e8, (void *)this + 2736) != 0 ? (uint32_t)1 : 284;
     }
     return v2;
 }

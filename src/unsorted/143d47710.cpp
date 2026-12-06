@@ -27,7 +27,7 @@ void sub_143d47710(struct s_143d47710_0 *a1, uint64_t a2, struct class_1462e6510
     if (v1 == 0x1ffff) {
         v2 = NULL;
     } else {
-        v3 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe8c8));
+        v3 = *(ptr_u *)&g_14abbe8c8;
         v4 = v1 & 0x1ffff;
         v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
         if ((~v5 & v3->f0x30_32) != 0) {
@@ -39,12 +39,12 @@ void sub_143d47710(struct s_143d47710_0 *a1, uint64_t a2, struct class_1462e6510
         }
     }
     v6 = (struct s_143d47710_34 *)a1->f0x0_64;
-    sub_140ae0b10(((struct s_1400016d0_33 *)(a3)), 0);
+    sub_140ae0b10(a3, 0);
     v7 = a1->f0xc_32;
     if (a1->f0x10_8 != 1) {
-        sub_143d47840(v6->f0x4c_32, ((void *)(v6->f0x50_64)), v7, a3);
+        sub_143d47840(v6->f0x4c_32, v6->f0x50_64, v7, a3);
     } else {
-        sub_143d47840(v6->f0x5c_32, ((void *)(v6->f0x60_64)), v7, a3);
+        sub_143d47840(v6->f0x5c_32, v6->f0x60_64, v7, a3);
         v6->f0x158_8 = 1;
     }
     v8 = (struct s_143d47710_35 *)sub_144eb3750(v2->f0x9c_32);
@@ -64,19 +64,21 @@ void sub_143d47710(struct s_143d47710_0 *a1, uint64_t a2, struct class_1462e6510
 
 void sub_143d47840(uint32_t a1, void *a2, uint32_t a3, struct class_1462e6510 *a4)
 {
-    uint32_t v1, v3;
-    struct s_143d47840_32 *v2;
+    void *v1;
+    uint32_t v2, v4;
+    struct s_143d47840_32 *v3;
 
     if (a1 <= a3) {
         return;
     }
+    v1 = a2 + (uint64_t)a3 * 288;
     if (a4 == NULL) {
-        v1 = 0x1ffff;
+        v2 = 0x1ffff;
     } else {
-        v2 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abbe2e8));
-        v3 = (uint32_t)(((uint64_t)a4 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
-        v1 = (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3;
+        v3 = *(ptr_u *)&g_14abbe2e8;
+        v4 = (uint32_t)(((uint64_t)a4 - v3->f0x0_64) / v3->f0x8_32) & 0x1ffff;
+        v2 = (*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000) | v4;
     }
-    *(uint32_u *)(((char *)(a2)) + (uint64_t)a3 * 288) = v1;
+    *(uint32_u *)v1 = v2;
     return;
 }

@@ -51,7 +51,7 @@ int32_t sub_14527ef80(struct s_14527ef80_0 *a1, struct s_14527ef80_1 *a2)
 int32_t sub_14527f070(struct s_14527f070_0 *a1, struct s_14527f070_1 *a2)
 {
     uint64_t rbx;
-    uint32_t v1, v2, v6, v8;
+    uint32_t v1, v2, v6, v8, v9;
     uint64_t v3, v5, v7;
     bool v4;
 
@@ -89,11 +89,12 @@ int32_t sub_14527f070(struct s_14527f070_0 *a1, struct s_14527f070_1 *a2)
         }
         if (v4) {
             v8 = *(uint32_u *)&g_1498f70b0;
+            v9 = v2 - v1;
             if (((v2 == v1) | (v1 == v8)) != 0) {
                 rbx = 0;
                 return rbx;
             }
-            rbx = (rbx & 0xffffffffffffff00) | ((v2 - v1 < 0x7fffffff) | (v2 == v8));
+            rbx = (rbx & 0xffffffffffffff00) | ((v9 < 0x7fffffff) | (v2 == v8));
             return rbx;
         }
     L_b6:
@@ -107,10 +108,11 @@ int32_t sub_14527f070(struct s_14527f070_0 *a1, struct s_14527f070_1 *a2)
         }
     }
     v8 = *(uint32_u *)&g_1498f70b0;
+    v9 = v2 - v1;
     if (((v2 == v1) | (v1 == v8)) != 0) {
         rbx = 0;
         return rbx;
     }
-    rbx = (rbx & 0xffffffffffffff00) | ((v2 - v1 < 0x7fffffff) | (v2 == v8));
+    rbx = (rbx & 0xffffffffffffff00) | ((v9 < 0x7fffffff) | (v2 == v8));
     return rbx;
 }

@@ -51,7 +51,7 @@ void sub_14106fd20(void);
 void sub_14106fde0(struct s_14106fde0_0 *a1);
 void sub_14106fe20(struct s_14106fe20_0 *a1, uint64_t a2);
 int32_t sub_14106ffb0(struct s_14106ffb0_0 *a1);
-uint64_t sub_141070000(void *a1);
+void sub_141070000(void *a1);
 int32_t sub_141070080(struct s_141070080_0 *a1);
 
 #ifdef __cplusplus

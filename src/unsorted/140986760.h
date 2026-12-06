@@ -39,7 +39,7 @@ extern uint32_t g_147c73a9c;
 extern uint8_t g_147c73aa0;
 extern uint32_t g_147c73aa4;
 
-int32_t sub_140986760(struct s_140986760_0 *a1, struct s_140986760_1 *a2);
+void sub_140986760(struct s_140986760_0 *a1, struct s_140986760_1 *a2);
 void sub_140986800(uint32_t a1, void *a2);
 void sub_140986880(struct s_140986880_0 *a1, void *a2);
 

@@ -26,18 +26,19 @@ _Static_assert(sizeof(struct class_1463ac1e0_vtbl) == 32, "");
     };
 struct class_1463a8170 { union { struct class_1463a8170_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463a8170 
 #ifdef __cplusplus
-void vf14(); void vf15(uint32_t a2, uint8_t a3); void vf19(uint32_t a2, uint8_t a3);
+int32_t vf14(); uint64_t vf15(uint32_t a2, uint8_t a3); uint64_t vf19(uint32_t a2, uint8_t a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463a8170) == 48, "");
 #define FD_FIELDS_class_1463ac1e0 FD_FIELDS_class_1463a0120
 struct class_1463ac1e0 { union { struct class_1463ac1e0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463ac1e0 
 #ifdef __cplusplus
-struct class_1463ac1e0 * ctor(); void vf2(uint32_t a2);
+struct class_1463a8170 * vf2(uint32_t a2); struct class_1463ac1e0 * ctor();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463ac1e0) == 140, "");
 
+struct class_1463a8170;
 struct class_1463ac1e0;
 
 extern const uint8_t g_1463a8170[];

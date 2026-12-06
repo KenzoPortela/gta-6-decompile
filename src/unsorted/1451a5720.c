@@ -8,7 +8,7 @@
 #include "unsorted/144ead3c0.h"
 #include "unsorted/1451a5790.h"
 
-float sub_1451a5720(struct s_1451a5720_0 *a1, struct s_1451a5720_1 *a2)
+void sub_1451a5720(struct s_1451a5720_0 *a1, struct s_1451a5720_1 *a2)
 {
     uint32_t v1;
     struct s_1451a5720_33 *v2;
@@ -29,5 +29,5 @@ float sub_1451a5720(struct s_1451a5720_0 *a1, struct s_1451a5720_1 *a2)
     }
     a1->f0x0_32 = v1;
     a1->f0x4_32 = 0;
-    return as_f32(v1);
+    return;
 }

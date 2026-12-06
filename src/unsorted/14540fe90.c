@@ -12,11 +12,11 @@
 
 void sub_14540fe90(void)
 {
-    uint32_t v1, v7, v9, v10, v13, v14, v15;
-    uint64_t v2, v3, v16;
-    int32_t v4, v6, v11, v17;
+    uint32_t v1, v7, v9, v11, v14, v15, v16;
+    uint64_t v2, v3, v17;
+    int32_t v4, v6, v10, v12, v18;
     struct s_14540fe90_32 *v5;
-    void *v8, *v12;
+    void *v8, *v13;
 
     v1 = 1 - *(uint32_u *)&g_147c34258;
     v2 = v1 << 7;
@@ -35,32 +35,33 @@ void sub_14540fe90(void)
     } else {
         v8 = *(ptr_u *)&g_14875b6c8;
         v9 = ((uint64_t)((int64_t)(v6 + 59) * -2004318071) >> 32) + (uint32_t)v6 + 59;
-        v10 = v4;
-        v11 = 1;
+        v10 = ((int32_t)v9 >> 5) + (v9 >> 31);
+        v11 = v4;
+        v12 = 1;
         for (;;) {
-            if (*(uint8_t *)(v8 + v10) == 0) {
-                v12 = (void *)v5->f0x0_64;
-                v13 = v10 & 0x1ffff;
-                if (((v12 == NULL) | ((~*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v13 << 2)) & v5->f0x30_32) != 0)) == 0) {
-                    v14 = *(uint32_u *)(v12 + v13 * v5->f0x8_32 + 208);
-                    v15 = (int32_t)(v14 << 21) >> 21;
-                    if (v15 <= 1023) {
-                        v16 = v3 + ((uint64_t)(v15 >> 6) << 3);
-                        *(uint64_u *)v16 = *(uint64_u *)v16 | ((uint64_t)1 << ((uint8_t)v14 & 0x3f));
+            if (*(uint8_t *)(v8 + v11) == 0) {
+                v13 = (void *)v5->f0x0_64;
+                v14 = v11 & 0x1ffff;
+                if (((v13 == NULL) | ((~*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v14 << 2)) & v5->f0x30_32) != 0)) == 0) {
+                    v15 = *(uint32_u *)(v13 + v14 * v5->f0x8_32 + 208);
+                    v16 = (int32_t)(v15 << 21) >> 21;
+                    if (v16 <= 1023) {
+                        v17 = v3 + ((uint64_t)(v16 >> 6) << 3);
+                        *(uint64_u *)v17 = *(uint64_u *)v17 | ((uint64_t)1 << ((uint8_t)v15 & 0x3f));
                     }
                 }
             }
-            v17 = v10 + 1;
-            if (v11 >= (int32_t)(((int32_t)v9 >> 5) + (v9 >> 31))) {
-                v7 = v17;
+            v18 = v11 + 1;
+            if (v12 >= v10) {
+                v7 = v18;
                 break;
             }
-            if (v17 >= v6) {
-                v7 = v17;
+            if (v18 >= v6) {
+                v7 = v18;
                 break;
             }
-            v10 = v17;
-            v11 = v11 + 1;
+            v11 = v18;
+            v12 = v12 + 1;
         }
     }
     if (v7 == (uint32_t)v6) {

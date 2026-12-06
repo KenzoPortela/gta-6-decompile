@@ -26,7 +26,7 @@ int8_t class_1464feb70::vf11(uint64_t a2, struct s_14067bf30_34 *a3)
     uint64_t local_68;
     uint8_t local_60[32];
 
-    sub_1451acce0(((struct s_14012ea30_0 *)(local_60)));
+    sub_1451acce0(local_60);
     sub_140e4fdb0(local_60);
     if (a3->f0x2b58_32 != 1) {
         return 0;
@@ -38,7 +38,7 @@ int8_t class_1464feb70::vf11(uint64_t a2, struct s_14067bf30_34 *a3)
     if (v2 < 1) {
         v3 = 0;
     } else {
-        v4 = sub_145351dc0(((struct s_14012ea30_0 *)(local_60)), 1970);
+        v4 = sub_145351dc0(local_60, 1970);
         v5 = (struct s_14370c220_32 *)local_68;
         v6 = v5->f0x28_32;
         v7 = v5->f0x2c_32;
@@ -50,13 +50,13 @@ int8_t class_1464feb70::vf11(uint64_t a2, struct s_14067bf30_34 *a3)
         v3 = 0;
         v11 = (int64_t)v2 + 1;
         do {
-            v12 = (int32_t)((uint32_t)v4 - (uint32_t)sub_145351dc0(((struct s_14012ea30_0 *)(((char *)(v10)) - 33)), 1970)) / 60;
+            v12 = (int32_t)((uint32_t)v4 - (uint32_t)sub_145351dc0(v10 - 33, 1970)) / 60;
             if (v7 != 0 && v12 > v7) break;
-            if (v12 >= v6 && ((v8 & 1) == 0 || *(uint32_u *)(((char *)(v10)) - 37) == local_6c)) {
-                v3 = v3 + (uint8_t)sub_142f519c0(((struct s_142f519c0_0 *)(a3)), *(uint8_t *)(((char *)(v10)) - 1), *(uint8_t *)v10, local_6e, local_6d);
+            if (v12 >= v6 && ((v8 & 1) == 0 || *(uint32_u *)(v10 - 37) == local_6c)) {
+                v3 = v3 + (uint8_t)sub_142f519c0(a3, *(uint8_t *)(v10 - 1), *(uint8_t *)v10, local_6e, local_6d);
             }
             v11 = v11 - 1;
-            v10 = ((char *)(v10)) - 40;
+            v10 = v10 - 40;
         } while (v11 > 1);
     }
     v13 = (struct s_14370c220_33 *)local_68;

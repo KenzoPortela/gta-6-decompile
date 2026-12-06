@@ -15,10 +15,10 @@ uint64_t sub_1419f39b0(struct s_1419f39b0_0 *a1, uint32_t a2)
 uint64_t sub_1419f39e0(struct s_1419f39e0_0 *a1, uint16_t a2, uint64_t a3)
 {
     struct s_1419f39e0_0 *rax;
-    uint64_t v1, v2, v3;
+    uint64_t v1, v2, v3, v6;
     void *v4;
     uint32_t v5;
-    struct s_1419f39e0_32 *v6;
+    struct s_1419f39e0_32 *v7;
 
     if (a2 == 0) {
         return ((uint64_t)rax & 0xffffffffffffff00) | 1;
@@ -33,10 +33,11 @@ uint64_t sub_1419f39e0(struct s_1419f39e0_0 *a1, uint16_t a2, uint64_t a3)
         v2 = v5 >= (uint32_t)a3 ? v3 : ~v3 + v2;
         rax = (struct s_1419f39e0_0 *)(v5 < (uint32_t)a3 ? (uint64_t)v4 + 40 : (uint64_t)rax);
     } while ((int64_t)v2 > 0);
+    v6 = v1 * 5;
     if ((uint64_t)rax != (uint64_t)a1 + v1 * 40 && rax->f0x0_32 == (uint32_t)a3) {
-        v6 = (struct s_1419f39e0_32 *)rax->f0x10_64;
-        if (v6 != NULL && v6->f0x8_8 == 1) {
-            return VCALL(v6, 6)(v6, v1 * 5, a3, v2);
+        v7 = (struct s_1419f39e0_32 *)rax->f0x10_64;
+        if (v7 != NULL && v7->f0x8_8 == 1) {
+            return VCALL(v7, 6)(v7, v6, a3, v2);
         }
     }
     return ((uint64_t)rax & 0xffffffffffffff00) | 1;

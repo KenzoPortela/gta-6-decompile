@@ -30,8 +30,8 @@ void sub_14282df60(struct s_14282df60_0 *a1)
     struct s_14282df60_33 *v3;
     struct s_14282df60_34 *v4;
     struct s_14282df60_35 *v6;
-    bool v7, v17, v20;
-    uint8_t v8, v11;
+    bool v7, v17, v21;
+    uint8_t v8, v11, v20;
     struct s_14282df60_36 *v10, *v16;
     uint128_t v12, v13, v14;
     uint64_t v15, v18, v19;
@@ -128,9 +128,10 @@ void sub_14282df60(struct s_14282df60_0 *a1)
         v11 = 0;
     }
 L_b25:
-    v20 = v6 == NULL;
-    if (!v20) {
-        if (((v20 | (v9 == v5)) & v11) == 0) {
+    v20 = v9 == v5;
+    v21 = v6 == NULL;
+    if (!v21) {
+        if (((v21 | v20) & v11) == 0) {
             sub_14199eac0(v6->f0x60_32);
             if (v9 == v5) {
                 sub_14199e930(v8); return;

@@ -9,7 +9,7 @@ struct class_146727710 *class_146727710::sub_145cd84a0(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 152);
     }
     return this;
 }

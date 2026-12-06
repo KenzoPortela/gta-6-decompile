@@ -48,7 +48,7 @@ void sub_144991e10(struct s_144991e10_0 *a1, struct s_144991e10_1 *a2, struct s_
         } while ((int64_t)v4 > 0);
         if ((uint64_t)v5 != (uint64_t)v3 + ((uint32_t)v2 << 4) && v5->f0x0_32 == 0x7182547d) {
             v9 = (void *)v5->f0x8_64;
-            if ((uint8_t)VCALL(v9, 5)(v9, 0x860340e3, v4, v6)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 5))(v9, 0x860340e3, v4, v6)   != 0) {
                 *(uint16_u *)local_138 = 0;
                 *(uint8_t *)&local_138[2] = 1;
                 *(v256_u *)&local_138[8] = v256(0, 0, 0, 0);

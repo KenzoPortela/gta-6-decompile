@@ -9,8 +9,8 @@
 
 int32_t sub_145246580(struct s_145246580_0 *a1, struct s_145246580_1 *a2)
 {
-    uint32_t v1, v7, v10, v12, v14;
-    uint64_t v2, v8, v9, v11, v13, v15;
+    uint32_t v1, v7, v10, v12, v15;
+    uint64_t v2, v8, v9, v11, v13, v14, v16;
     uint8_t v3, v5;
     uint16_t v4, v6;
     uint8_t local_168[32];
@@ -68,23 +68,24 @@ int32_t sub_145246580(struct s_145246580_0 *a1, struct s_145246580_1 *a2)
         return 1;
     }
     v12 = *(uint32_u *)&local_148[8];
-    v13 = 0;
+    v13 = v8 - 4;
+    v14 = 0;
     do {
-        v14 = *(uint32_u *)(local_168 + (v13 << 2) + 176);
-        if ((uint8_t)sub_1452dd6c0(v14) == 0 || v14 == v12) goto continue_b16;
-        v15 = 0;
+        v15 = *(uint32_u *)(local_168 + (v14 << 2) + 176);
+        if ((uint8_t)sub_1452dd6c0(v15) == 0 || v15 == v12) goto continue_b16;
+        v16 = 0;
         for (;;) {
-            if (v8 - 4 == v15) {
+            if (v13 == v16) {
                 return 0;
             }
-            if (v14 != *(uint32_u *)(local_168 + v15 + 44)) {
-                v15 = v15 + 4;
+            if (v15 != *(uint32_u *)(local_168 + v16 + 44)) {
+                v16 = v16 + 4;
             } else {
                 break;
             }
         }
     continue_b16:
-        v13 = v13 + 1;
-    } while (v13 != v7);
+        v14 = v14 + 1;
+    } while (v14 != v7);
     return 1;
 }

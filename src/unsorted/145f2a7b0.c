@@ -25,7 +25,7 @@ uint128_t class_14667da50__vf13(struct class_14667da50 *self, uint64_t a2, struc
     }
     v8 = *(uint64_u *)(v2 + 16);
     if (v8 != (uint64_t)sub_144f73280) {
-        v9 = (uint32_t)((fn_t)v8)(self, v7);
+        v9 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v8))(self, v7);
     } else {
         v9 = *(uint32_u *)(self->f0x68_64 + 20);
     }

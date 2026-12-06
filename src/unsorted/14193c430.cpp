@@ -6,9 +6,9 @@
 #include "unsorted/1411e2780.h"
 #include "unsorted/14154db60.h"
 
-void class_146501820::vf1(struct s_140003fc0_0 *a2)
+int8_t class_146501820::vf1(struct s_140003fc0_0 *a2)
 {
-    ((struct class_1467165d0 *)((struct class_1467165d0 *)((uint64_t)this + 8)))->vf1(a2); return;
+    return ((struct class_1467165d0 *)((struct class_1467165d0 *)((uint64_t)this + 8)))->vf1(a2);
 }
 
 int8_t class_1467165d0::vf1(struct s_140003fc0_0 *a2)

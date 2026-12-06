@@ -26,9 +26,9 @@ int8_t class_1464f1050::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = (struct s_145d8b5f0_33 *)sub_144fc0920(v1->f0x9c_32);
         if (v2 != NULL) {
-            v3 = ((uint64_t)(sub_140113b30(v2->f0x14_32, ((void *)(v2->f0x18_64)))));
+            v3 = sub_140113b30(v2->f0x14_32, v2->f0x18_64);
             if (v3 != 0) {
-                local_48 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+                local_48 = *(uint128_t *)((void *)v1 + 112);
                 sub_144dc3790(&local_48, &local_28);
                 local_58 = *(uint128_t *)(v3 + 112);
                 sub_144dc3790(&local_58, &local_38);

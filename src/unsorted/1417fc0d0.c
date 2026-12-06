@@ -8,11 +8,11 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1457c64c0.h"
 
-void sub_1417fc0d0(uint64_t a1, uint64_t a2)
+struct s_1417fc0d0_16 *sub_1417fc0d0(uint64_t a1, uint64_t a2)
 {
     uint32_t v1, v3;
     uint64_t v2, v4, v5, v6;
-    struct s_1417fc0d0_32 *v7;
+    struct s_1417fc0d0_16 *v7;
 
     v1 = *(uint32_u *)&g_148002898;
     if (v1 == 0) {
@@ -30,14 +30,14 @@ void sub_1417fc0d0(uint64_t a1, uint64_t a2)
     }
     v5 = *(uint64_u *)&g_148002890 + ((a1 % (uint32_t)v2) << 3);
     v6 = *(uint64_u *)v5;
-    v7 = (struct s_1417fc0d0_32 *)sub_144f97130(24);
+    v7 = (struct s_1417fc0d0_16 *)sub_144f97130(24);
     if (v7 != NULL) {
         v7->f0x0_64 = a1;
         v7->f0x8_64 = a2;
         v7->f0x10_64 = v6;
     }
     *(ptr_u *)v5 = v7;
-    return;
+    return v7;
 }
 
 void sub_1417fc170(int32_t a1)

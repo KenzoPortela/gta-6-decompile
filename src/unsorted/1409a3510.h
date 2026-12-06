@@ -19,7 +19,7 @@ struct class_146259810 { union { struct class_146259810_vtbl *vt; uint64_t f0x0_
 struct class_146259810 * ctor(struct s_1400016d0_33 *a2, uint64_t a3, uint8_t a4); struct class_146259810 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146259810) == 1040, "");
+_Static_assert(sizeof(struct class_146259810) == 1640, "");
 struct s_1409a3590_0 {
     uint64_t f0x0_64;
     uint64_t f0x8_64;
@@ -56,7 +56,7 @@ void sub_1409a3510(void);
 void sub_1409a3530(void);
 int32_t sub_1409a3590(struct s_1409a3590_0 *a1, struct s_1409a3590_1 *a2);
 void sub_1409a3810(uint64_t a1);
-int32_t sub_1409a3990(uint32_t a1);
+void sub_1409a3990(uint32_t a1);
 void sub_1409a3b40(uint32_t a1);
 
 #ifdef __cplusplus

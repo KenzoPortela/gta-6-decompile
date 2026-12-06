@@ -175,10 +175,10 @@ uint64_t sub_14193a530(void *a1, void *a2)
                 }
             }
             v76 = v76 + 1;
+            v75 = v75 + 96;
             if (v76 >= v36->f0x20_16) {
                 return 0;
             }
-            v75 = v75 + 96;
         }
     }
     return 0;

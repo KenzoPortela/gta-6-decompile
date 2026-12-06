@@ -4,19 +4,21 @@
 #include "unsorted/14001cc30.h"
 #include "unsorted/1403db270.h"
 #include "unsorted/1404a4970.h"
+#include "unsorted/140adf130.h"
 #include "unsorted/140b57090.h"
 #include "unsorted/140d078b0.h"
 #include "unsorted/141a1b690.h"
 #include "unsorted/145282af0.h"
 
-void sub_144d04c20(uint64_t a1, struct s_144d04c20_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6)
+uint64_t sub_144d04c20(uint64_t a1, struct s_144d04c20_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6)
 {
     struct s_144d04c20_32 *v1;
     struct s_144d04c20_33 *v2;
     void *v3, *v4;
-    uint32_t v5, v8;
-    struct s_144d04c20_36 *v6;
-    uint8_t v7;
+    uint32_t v5, v9, v10;
+    struct s_144d04c20_35 *v6;
+    struct s_144d04c20_36 *v7;
+    uint8_t v8;
     uint64_t local_30;
     uint64_t local_28;
     uint8_t local_20[16];
@@ -44,20 +46,22 @@ void sub_144d04c20(uint64_t a1, struct s_144d04c20_1 *a2, uint64_t a3, uint64_t 
     if (v5 == 1) {
         sub_140d0a190(v2, a2);
     }
-    if (*(uint8_t *)(local_30 + 184) != 0) {
-        return;
+    v6 = (struct s_144d04c20_35 *)local_30;
+    if (v6->f0xb8_8 != 0) {
+        return (uint64_t)v6;
     }
-    v6 = (struct s_144d04c20_36 *)local_28;
-    v7 = *(uint8_t *)local_20;
-    v8 = v6->f0x0_32;
-    if ((v8 & 0x1e) >= 10) {
-        if ((v8 >> 9) & 1) {
-            sub_141a1bbd0(v6);
+    v7 = (struct s_144d04c20_36 *)local_28;
+    v8 = *(uint8_t *)local_20;
+    v9 = v7->f0x0_32;
+    if ((v9 & 0x1e) >= 10) {
+        if ((v9 >> 9) & 1) {
+            sub_141a1bbd0(v7);
         } else {
-            sub_145282af0(v6);
+            sub_145282af0(v7);
         }
     }
-    v6->f0x0_32 = (v6->f0x0_32 & 0xffffffe0) + 1;
-    v6->f0x10_8 = v7;
-    return;
+    v10 = (v7->f0x0_32 & 0xffffffe0) + 1;
+    v7->f0x0_32 = v10;
+    v7->f0x10_8 = v8;
+    return v10;
 }

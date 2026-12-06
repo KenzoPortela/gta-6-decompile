@@ -40,9 +40,9 @@ uint64_t sub_140040610(void)
 {
     uint64_t v1;
     struct s_140040610_33 *v2;
-    int32_t v3, v4, v6, v7, v8, v10;
+    int32_t v3, v4, v6, v7, v8, v9, v11;
     struct s_140040610_34 *v5;
-    float v9;
+    float v10;
 
     v1 = sub_144e59360();
     v2 = *(ptr_u *)(*(uint64_u *)&g_14abbeef0 + 32);
@@ -56,7 +56,8 @@ uint64_t sub_140040610(void)
         v6 = v4 <= v7 ? v7 : v4;
     }
     v8 = *(uint32_u *)(*(uint64_u *)&g_14abb6918 + 12);
-    v9 = (float)(int32_t)((v8 < v6 ? v8 : v6) - (uint32_t)sub_144e59350());
-    v10 = f32_to_i32_trunc(as_f32((uint32_t)sub_140040580()) * v9);
-    return (uint32_t)(~(v10 >> 31) & v10);
+    v9 = v8 < v6 ? v8 : v6;
+    v10 = (float)(int32_t)(v9 - (uint32_t)sub_144e59350());
+    v11 = f32_to_i32_trunc(as_f32((uint32_t)sub_140040580()) * v10);
+    return (uint32_t)(~(v11 >> 31) & v11);
 }

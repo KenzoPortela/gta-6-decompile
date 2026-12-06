@@ -40,10 +40,10 @@ struct s_1400f2190_33;
 extern uint32_t g_149276d00;
 
 int32_t sub_143b6fc10(struct s_143b6fc10_0 *a1);
-uint128_t sub_143b6fcf0(void *a1);
+void sub_143b6fcf0(void *a1);
 int8_t sub_143b6fd00(struct s_143b6fc10_0 *a1);
 void sub_143b6fd10(struct s_143b6fd10_0 *a1);
-void sub_143b6fe00(struct s_144079490_0 *a1, void *a2, uint64_t a3);
+int32_t sub_143b6fe00(struct s_144079490_0 *a1, void *a2, uint64_t a3);
 void sub_143b6fe40(void);
 void sub_143b6fef0(void);
 

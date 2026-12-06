@@ -35,15 +35,14 @@ int32_t class_14660bc90::vf4(struct s_14004dc20_0 *a2)
     if (v4 == NULL) {
         return v1;
     }
-    v5 = sub_14041e590(v4, v3);
+    v5 = sub_14041e590(v4, v3, 0);
     v6 = v5 ^ u128(0x8000000080000000, 0x8000000080000000);
-    if (this->f0x22_8 != 0) {
-        v7 = v6;
-    } else {
-        v7 = v5;
+    v7 = insert128(v5, (uint32_t)-(int32_t)(as_f32((uint32_t)v5) < as_f32((uint32_t)v6)), 0, 32);
+    if (this->f0x22_8 == 0) {
+        v6 = v5;
     }
     v8 = this->f0x21_8;
-    v9 = v_select32x4(insert128(v5, (uint32_t)-(int32_t)(as_f32((uint32_t)v5) < as_f32((uint32_t)v6)), 0, 32), v7, v5);
+    v9 = v_select32x4(v7, v6, v5);
     if (this->f0x20_8 != 1) {
         if (v8 == 0) {
             return v1;

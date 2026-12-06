@@ -4,7 +4,7 @@
 
 void *sub_1432eb930(void *a1)
 {
-    return (uint8_t)VCALL(a1, 0)(a1, 0x624e7052)   != 0 ? a1 : NULL;
+    return ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0x624e7052)   != 0 ? a1 : NULL;
 }
 
 int32_t sub_1432eb960(void *a1, void *a2)

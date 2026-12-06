@@ -12,10 +12,10 @@ void *class_14668c330::vf2(void *a2, uint32_t a3, void *a4)
     uint32_t local_5c;
     uint8_t local_58[48];
 
-    if ((uint8_t)sub_14006feb0(((struct class_146699e40 *)(this->f0x28_64)), a3, &local_5c) == 0) {
+    if ((uint8_t)sub_14006feb0(this->f0x28_64, a3, &local_5c) == 0) {
         v1 = 0;
     } else {
-        sub_14525b7d0(((struct s_1405668f0_0 *)(((char *)((void *)this)) + 32)), local_5c, local_58, xmm3);
+        sub_14525b7d0((void *)this + 32, local_5c, local_58, xmm3);
         v2 = *(uint128_t *)local_58;
         v3 = v_fmul32x4(*(uint128_t *)&local_58[32], *(uint128_u *)a4);
         v4 = v_shuffle32x4(v2, v2, 1, 2, 4, 7);

@@ -8,25 +8,26 @@
 
 void sub_143210a60(void)
 {
-    void *v1, *v4, *v5;
+    void *v1, *v5, *v6;
     uint32_t v2;
-    uint64_t v3;
-    struct s_1452e2b10_0 *v6;
+    uint64_t v3, v4;
+    struct s_1452e2b10_0 *v7;
 
     v1 = *(ptr_u *)&g_149e38448;
     v2 = *(uint32_u *)&g_149e38444;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 5);
+        v4 = 0;
         do {
-            v4 = v1 + v3;
-            v5 = v4 + 16;
-            v6 = *(ptr_u *)v5;
-            if (v6 != NULL) {
-                sub_1452e2b10(v6, *(uint16_u *)(v4 + 8));
+            v5 = v1 + v4;
+            v6 = v5 + 16;
+            v7 = *(ptr_u *)v6;
+            if (v7 != NULL) {
+                sub_1452e2b10(v7, *(uint16_u *)(v5 + 8));
             }
-            *(uint64_u *)v5 = 0;
-            v3 = v3 + 40;
-        } while (((uint64_t)v2 << 3) + ((uint64_t)v2 << 5) != v3);
+            *(uint64_u *)v6 = 0;
+            v4 = v4 + 40;
+        } while (v3 != v4);
         v1 = *(ptr_u *)&g_149e38448;
     }
     *(uint32_u *)&g_149e38444 = 0;

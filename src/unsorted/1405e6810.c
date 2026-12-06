@@ -61,21 +61,27 @@ int8_t sub_1405e6810(struct s_1405e6810_0 *a1, void *a2, float a3, uint8_t a4, u
     return 1;
 }
 
-void class_1463a2410__vf4(struct class_1463a2410 *self, struct s_1405e6910_1 *a2)
+uint64_t class_1463a2410__vf4(struct class_1463a2410 *self, struct s_1405e6910_1 *a2)
 {
     struct s_1405e6910_33 *v1;
-    uint32_t v2;
+    uint64_t v2, v4;
+    uint32_t v3;
 
     v1 = (struct s_1405e6910_33 *)sub_1405e6970(self, a2->f0x0_64);
     if (v1 != NULL) {
-        if ((uint8_t)sub_14532b7c0(a2->f0x10_32, v1) == 0) {
-            v2 = v1->f0x10_32;
-            if ((uint8_t)sub_14532b7d0(*(uint32_u *)(a2->f0x0_64 + 560), v1->f0xc_32, v2) == 0) {
-                VCALL(v1, 4)(v1, a2, v2); return;
+        v2 = sub_14532b7c0(a2->f0x10_32, v1);
+        if ((uint8_t)v2 == 0) {
+            v3 = v1->f0x10_32;
+            v4 = sub_14532b7d0(*(uint32_u *)(a2->f0x0_64 + 560), v1->f0xc_32, v3);
+            if ((uint8_t)v4 == 0) {
+                return VCALL(v1, 4)(v1, a2, v3);
             }
+            v1 = (struct s_1405e6910_33 *)v4;
+        } else {
+            v1 = (struct s_1405e6910_33 *)v2;
         }
     }
-    return;
+    return (uint64_t)v1;
 }
 
 void *sub_1405e6970(struct class_1463a2410 *a1, struct s_1405e6ae0_0 *a2)

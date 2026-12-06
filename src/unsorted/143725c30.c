@@ -1,10 +1,10 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143725c30.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140057650.h"
 #include "unsorted/140164010.h"
-#include "unsorted/14080e220.h"
+#include "unsorted/140a4db30.h"
 #include "unsorted/1410d6ba0.h"
 #include "unsorted/142049160.h"
 #include "unsorted/144d9a260.h"
@@ -37,7 +37,7 @@ void sub_143725c40(struct s_143725c40_0 *a1)
         v4 = *(ptr_u *)(v2->f0x8_64 + ((uint64_t)v3 << 4) + 8);
         if (v4 != NULL) {
             sub_143725cd0(v4);
-            sub_144d9c130(v4);
+            sub_144d9c130(v4, 72);
         }
         v5 = v3 + 1;
         if (v5 < v2->f0x10_16) {
@@ -71,7 +71,7 @@ void sub_143725cd0(struct s_143725cd0_0 *a1)
             v4 = *(ptr_u *)(a1->f0x10_64 + (v2 << 3));
             if (v4 != NULL) {
                 sub_140164010(v4->f0x8_64);
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 16);
                 v3 = a1->f0x18_16;
             }
             v2 = v2 + 1;
@@ -85,7 +85,7 @@ void sub_143725cd0(struct s_143725cd0_0 *a1)
             v8 = *(ptr_u *)(a1->f0x20_64 + (v6 << 3));
             if (v8 != NULL) {
                 sub_140164010(v8->f0x8_64);
-                sub_144d9c130(v8);
+                sub_144d9c130(v8, 16);
                 v7 = a1->f0x28_16;
             }
             v6 = v6 + 1;

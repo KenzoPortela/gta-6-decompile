@@ -4,7 +4,6 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_1408fcdf0_0 s_1400016d0_33
-#define s_1408fcdf0_34 s_14019bd30_0
 #define s_1408fcdf0_33 s_140082570_33
 #define s_1408fd070_32 s_1403e6e60_35
 #define s_1408fd270_0 s_1408fd100_0
@@ -51,6 +50,7 @@ _Static_assert(sizeof(struct s_1408fd100_0) == 140, "");
 #define s_1408fcdf0_32 class_1463fc300
 #define s_1408fd070_0 class_146519000
 #define s_1408fd3d0_0 class_146519000
+#define s_1408fcdf0_34 class_146628a10
 
 struct s_1400016d0_33;
 #define s_1408fd070_0 class_146519000
@@ -67,7 +67,7 @@ int8_t sub_1408fcff0(uint32_t a1);
 int16_t sub_1408fd000(struct s_1408fd460_0 *a1, void *a2, void *a3);
 void *sub_1408fd070(struct s_1408fd070_0 *a1);
 uint64_t sub_1408fd100(struct s_1408fd100_0 *a1, void *a2);
-__regs_t sub_1408fd270(struct s_1408fd270_0 *a1);
+float sub_1408fd270(struct s_1408fd270_0 *a1);
 void *sub_1408fd3d0(struct s_1408fd3d0_0 *a1);
 
 #ifdef __cplusplus

@@ -13,7 +13,7 @@ struct s_144e57ff0_34 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_144e57ff0_34) == 4784, "");
 
-uint64_t sub_144e57ff0(uint32_t a1, uint8_t a2);
+void sub_144e57ff0(uint32_t a1, uint8_t a2);
 
 #ifdef __cplusplus
 }

@@ -129,7 +129,7 @@ int32_t sub_142d3f650(struct s_142d3f650_0 *a1)
             if ((uint32_t)v16 != 0 && v22 != NULL) {
                 if (a1->f0x5c_f32 > 0.0f) {
                     v23 = (uint32_t)v16;
-                    ((void (*)(FD_ANYARGS))sub_14067cee0)(v22, 0, 0,   &v24);
+                    sub_14067cee0(v22, 0, 0,   &v24);
                     v2 = (v23 & 0xffffffffffffff00) | (uint8_t)(a1->f0x5c_f32 > (float)(int32_t)v16 / as_f32((uint32_t)v24));
                     if (as_f32((uint32_t)v24) > 0.0f) {
                         return v2;

@@ -11,17 +11,19 @@ uint64_t sub_145834b80(void *a1, uint64_t a2, uint32_t a3, struct class_14637849
 {
     struct s_145834b80_32 *v1;
 
-    if ((a3 & 0x3e0000) == 0x60000 && *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 74) << 1)) != 0xffff) {
-        if (*(uint64_u *)(*(uint64_u *)&g_14abbeee8 + 1184) != 0) {
-            a4 = NULL;
-            return (uint64_t)a4;
+    if ((a3 & 0x3e0000) == 0x60000) {
+        if (*(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 74) << 1)) != 0xffff) {
+            if (*(uint64_u *)(*(uint64_u *)&g_14abbeee8 + 1184) != 0) {
+                a4 = NULL;
+                return (uint64_t)a4;
+            }
         }
     }
     if (a4 == NULL) {
         a4 = (struct class_146378490 *)sub_141aef6f0();
         ((struct class_146378490 *)(a4))->ctor();
     }
-    v1 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499ab248));
+    v1 = *(ptr_u *)&g_1499ab248;
     *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 74) << 1)) = ((uint64_t)a4 - v1->f0x0_64) / v1->f0x8_32;
     VCALL(a1, 4)(a1, a2, a4);
     return (uint64_t)a4;

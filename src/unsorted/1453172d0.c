@@ -118,7 +118,7 @@ uint64_t sub_1453172d0(struct s_1453172d0_0 *a1, struct s_1453172d0_1 *a2, void 
                                 sub_1455db994();
                                 v25 = v8->f0x12ea_16;
                                 v26 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-                                v8->f0x12ea_16 = v25 + 1;
+                                v8->f0x12ea_16 = (uint32_t)v25 + 1;
                                 if (v26 != 0) {
                                     v27 = v25;
                                 } else {

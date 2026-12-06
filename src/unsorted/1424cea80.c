@@ -12,52 +12,54 @@
 void sub_1424cea80(void *a1)
 {
     struct s_1424cea80_32 *v1;
-    uint16_t v2, v6;
-    uint64_t v3, v5, v8, v11, v12, v13;
-    struct s_1424cea80_33 *v4;
-    uint32_t v7;
-    struct s_1424cc2d0_1 *v9;
-    void *v10;
+    uint16_t v2, v8;
+    void *v3, *v4, *v12;
+    uint64_t v5, v7, v10, v13, v14, v15;
+    struct s_1424cea80_33 *v6;
+    uint32_t v9;
+    struct s_1424cc2d0_1 *v11;
 
     v1 = *(ptr_u *)a1;
     v2 = v1->f0x34_16;
     if (v2 != 0) {
-        v3 = 32;
-        v4 = *(ptr_u *)&g_14abbf348;
-        v5 = 0;
-        v6 = v2;
+        v3 = a1 + 48;
+        v4 = a1 + 8;
+        v5 = 32;
+        v6 = *(ptr_u *)&g_14abbf348;
+        v7 = 0;
+        v8 = v2;
         do {
-            v7 = *(uint32_u *)(v1->f0x18_64 + v3);
-            v8 = v4->f0x28_64 + ((uint32_t)(uint16_t)v7 << 4);
-            if (*(uint16_u *)(v8 + 8) != (uint16_t)(v7 >> 16)) goto continue_b5;
-            v9 = *(ptr_u *)v8;
-            if (v9 != NULL) {
-                sub_1424cd890(*(uint64_u *)*(uint64_u *)&g_1492defb8, v9, a1 + 8, a1 + 48);
-                v6 = v1->f0x34_16;
-                v4 = *(ptr_u *)&g_14abbf348;
+            v9 = *(uint32_u *)(v1->f0x18_64 + v5);
+            v10 = v6->f0x28_64 + ((uint32_t)(uint16_t)v9 << 4);
+            if (*(uint16_u *)(v10 + 8) != (uint16_t)(v9 >> 16)) goto continue_b5;
+            v11 = *(ptr_u *)v10;
+            if (v11 != NULL) {
+                sub_1424cd890(*(uint64_u *)*(uint64_u *)&g_1492defb8, v11, v4, v3);
+                v8 = v1->f0x34_16;
+                v6 = *(ptr_u *)&g_14abbf348;
             }
         continue_b5:
-            v5 = v5 + 1;
-            v3 = v3 + 64;
-        } while (v5 < v6);
+            v7 = v7 + 1;
+            v5 = v5 + 64;
+        } while (v7 < v8);
     }
     sub_144e71130(v1->f0x30_32);
     v1->f0x36_16 = 0;
     v1->f0x38_32 = 0;
-    v10 = (void *)v1->f0x18_64;
-    if (v10 != NULL) {
-        memset(v10, 0, (uint32_t)v1->f0x34_16 << 6);
+    v12 = (void *)v1->f0x18_64;
+    if (v12 != NULL) {
+        memset(v12, 0, (uint32_t)v1->f0x34_16 << 6);
         if (v1->f0x34_16 != 0) {
-            v11 = 0;
-            v12 = 42;
+            v13 = 0;
+            v14 = 42;
             do {
-                v11 = v11 + 1;
-                v13 = v1->f0x18_64 + v12;
-                *(uint64_u *)(v13 - 10) = 0xffffffff00000000;
-                *(uint8_t *)v13 = 0;
-                *(uint16_u *)(v13 - 2) = 0xffff;
-                v12 = v12 + 64;
-            } while (v11 < v1->f0x34_16);
+                v13 = v13 + 1;
+                v15 = v1->f0x18_64 + v14;
+                *(uint64_u *)(v15 - 10) = 0xffffffff00000000;
+                *(uint8_t *)v15 = 0;
+                *(uint16_u *)(v15 - 2) = 0xffff;
+                v14 = v14 + 64;
+            } while (v13 < v1->f0x34_16);
         }
     }
     return;

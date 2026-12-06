@@ -5,7 +5,9 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_14455b220_0 s_140718f60_37
 #define s_14455b220_2 s_140719bd0_2
+#define s_14455b220_33 s_14071a810_1
 #define s_14455b480_0 s_14071be30_34
+#define s_14455b220_32 s_14071be30_36
 #define s_14455c090_0 s_140723e30_0
 #define s_14455c320_0 s_140723e30_0
 #define s_14455c510_0 s_140723e30_0
@@ -32,23 +34,12 @@ extern "C" {
 #define s_14455c090_34 s_1407241c0_33
 #define s_14455c320_33 s_1407241c0_33
 #define s_14455bef0_0 s_140724e30_0
-#define s_14455b220_33 s_140193c00_37
 #define s_14455bb00_0 s_14010ff10_33
 #define s_14455bb80_32 s_1404bfe40_0
 #define s_14455bb80_33 s_1401160a0_1
 #define s_14455c030_0 s_14012f060_32
 #define s_14455d110_32 s_1410e79b0_0
 
-struct s_14455b220_32 {
-    uint8_t _pad_0x0[32];
-    uint64_t f0x20_64;
-    uint8_t _pad_0x28[16];
-    uint64_t f0x38_64;
-    uint16_t f0x40_16;
-    uint16_t f0x42_16;
-    uint32_t f0x44_32;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_14455b220_32) == 72, "");
 struct s_14455b5c0_0 {
     uint8_t _pad_0x0[4544];
     uint32_t f0x11c0_32;
@@ -208,10 +199,10 @@ void sub_14455c510(struct s_14455c510_0 *a1, struct s_14455c510_1 *a2, void *a3,
 void sub_14455c610(struct s_14455c610_0 *a1, struct s_14455c610_1 *a2, uint32_t a3);
 void sub_14455c6a0(struct s_14455c6a0_0 *a1, struct s_14455c6a0_1 *a2, uint8_t a3, uint32_t a4);
 void sub_14455c850(struct s_14455c850_0 *a1, uint128_t a2, uint128_t a3);
-void sub_14455ca00(struct s_14455ca00_0 *a1, float a2, float a3);
+uint64_t sub_14455ca00(struct s_14455ca00_0 *a1, float a2, float a3);
 void sub_14455cb80(struct s_14455cb80_0 *a1, int32_t a2, uint32_t a3, uint32_t a4);
 void sub_14455cc50(struct s_14455cc50_0 *a1);
-uint64_t sub_14455ccf0(struct s_14455ccf0_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4);
+void sub_14455ccf0(struct s_14455ccf0_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4);
 void sub_14455cea0(struct s_14455cea0_0 *a1);
 void sub_14455d110(struct s_14455d110_0 *a1, int32_t a2, uint32_t a3, int32_t a4, uint32_t a5);
 int32_t sub_14455db20(void *a1, uint64_t a2);

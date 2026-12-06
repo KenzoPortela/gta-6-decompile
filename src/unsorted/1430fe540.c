@@ -53,7 +53,7 @@ void sub_1430fe540(uint32_t a1)
             sub_141865b80((void *)v1 + 64);
             sub_141865b80((void *)v1 + 32);
             sub_141865b80(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 8);
             *(uint64_u *)&g_14a02ce80 = 0;
         }
     }

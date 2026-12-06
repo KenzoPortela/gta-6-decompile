@@ -20,8 +20,8 @@ struct class_14646e7e0;
 struct s_1400016d0_33;
 struct s_1435b5810_35;
 
-uint64_t sub_145047980(struct class_14646e7e0 *a1, struct s_145047980_1 *a2, struct s_145047b40_0 *a3);
-int8_t sub_145047b40(struct s_145047b40_0 *a1, uint8_t a2);
+void sub_145047980(struct class_14646e7e0 *a1, struct s_145047980_1 *a2, struct s_145047b40_0 *a3);
+void sub_145047b40(struct s_145047b40_0 *a1, uint8_t a2);
 int32_t sub_145047b80(uint32_t a1, uint8_t a2);
 
 #ifdef __cplusplus

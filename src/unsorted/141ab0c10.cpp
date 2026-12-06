@@ -3,18 +3,18 @@
 #include "unsorted/141ab0c10.h"
 #include "unsorted/1405e6810.h"
 
-void class_1463a2410::vf14()
+uint64_t class_1463a2410::vf14()
 {
     uint64_t rdx;
     void *v1, *v2;
 
     v1 = (void *)this->f0x28_64;
     if (v1 != NULL) {
-        VCALL(v1, 14)(v1, rdx);
+        v1 = (void *)VCALL(v1, 14)(v1, rdx);
     }
     v2 = (void *)this->f0x30_64;
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    VCALL(v2, 14)(v2); return;
+    return VCALL(v2, 14)(v2);
 }

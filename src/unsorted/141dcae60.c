@@ -617,7 +617,7 @@ void sub_141dcae60(void)
     *(uint64_u *)&g_14aa48198 = 0;
     *(uint64_u *)&g_14aa481a0 = 0xffffffff00000000;
     *(uint32_u *)&g_14aa481a8 = 0;
-    sub_145e73c10();
+    sub_145e73c10(184);
     *(uint32_u *)&g_14aa48890 = 0;
     *(uint16_u *)&g_14aa48894 = *(uint16_u *)&g_14aa48894 | 0x7ff;
     *(uint8_t *)&g_14aa48896 = (*(uint8_t *)&g_14aa48896 & 0xe0) | 0xf;

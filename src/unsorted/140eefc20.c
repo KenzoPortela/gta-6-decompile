@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/140eefc20.h"
 
-void sub_140eefc20(void *a1, uint64_t a2, uint32_t a3, uint32_t a4)
+uint64_t sub_140eefc20(void *a1, uint64_t a2, uint32_t a3, uint32_t a4)
 {
     VCALL(a1, 4)(a1);
-    VCALL(a1, 2)(a1, a2, a3, a4); return;
+    return VCALL(a1, 2)(a1, a2, a3, a4);
 }

@@ -46,11 +46,14 @@ void sub_140e44240(struct s_140e44240_0 *a1)
         v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
         if (v3 != NULL) {
             v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
-            if (((v4 >> 17) & 0x3ff) == v1 >> 22 && (v5 = v3->f0x30_32, (v4 & v5) == v5)) {
-                v6 = (void *)v3->f0x0_64;
-                if (v6 != NULL) {
-                    v7 = (uint32_t)v2 * v3->f0x8_32;
-                    sub_140e44300(v6 + v7, (v7 & 0xffffffffffffff00) | a1->f0x48_8); return;
+            if (((v4 >> 17) & 0x3ff) == v1 >> 22) {
+                v5 = v3->f0x30_32;
+                if ((v4 & v5) == v5) {
+                    v6 = (void *)v3->f0x0_64;
+                    if (v6 != NULL) {
+                        v7 = (uint32_t)v2 * v3->f0x8_32;
+                        sub_140e44300(v6 + v7, (v7 & 0xffffffffffffff00) | a1->f0x48_8); return;
+                    }
                 }
             }
         }

@@ -29,8 +29,8 @@ struct s_140040480_32;
 
 void sub_14167dfa0(struct s_14167dfa0_0 *a1, void *a2, struct s_14167e2e0_1 *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint32_t a8, uint64_t a9, uint32_t a10, uint32_t a11);
 float sub_14167e250(struct s_14167e250_0 *a1);
-float sub_14167e270(struct s_14167e270_0 *a1, void *a2, float a3);
-float sub_14167e2e0(struct s_14167e2e0_0 *a1, struct s_14167e2e0_1 *a2, struct s_14167e650_0 *a3);
+void sub_14167e270(struct s_14167e270_0 *a1, void *a2, float a3);
+void sub_14167e2e0(struct s_14167e2e0_0 *a1, struct s_14167e2e0_1 *a2, struct s_14167e650_0 *a3);
 float sub_14167e650(struct s_14167e650_0 *a1);
 
 #ifdef __cplusplus

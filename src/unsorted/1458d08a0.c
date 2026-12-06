@@ -29,7 +29,7 @@ int32_t sub_1458d08a0(struct s_1458d08a0_0 *a1)
         if (v2 == NULL) {
             return 0xffffffff;
         }
-        if ((uint8_t)VCALL(v2, 81)(v2)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 81))(v2)   == 0) {
             return 0xffffffff;
         }
         v3 = (struct s_1458d08a0_33 *)sub_144f3f020(v2->f0x9c_32);
@@ -45,7 +45,7 @@ int32_t sub_1458d08a0(struct s_1458d08a0_0 *a1)
         if (v5 == 0) {
             return 0xffffffff;
         }
-        if ((uint8_t)VCALL(v2, 81)(v2, &local_24)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 81))(v2, &local_24)   == 0) {
             v1 = 0xffffffff;
         } else {
             sub_14006e840(VCALL(v2, 21)(v2), local_20, v5);

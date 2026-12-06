@@ -19,7 +19,7 @@ struct class_1465061c0 *class_1465061c0::ctor_2()
 {
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->ctor();
     this->f0x10_32 = 0;
-    this->vt = ((struct class_1465061c0_vtbl *)((void *)&g_1465061c0));
+    this->vt = (void *)&g_1465061c0;
     this->f0x18_32 = 0;
     this->f0x20_64 = 0;
     this->f0x28_32 = 0;
@@ -36,7 +36,7 @@ void class_1465061c0::sub_145a6ed20()
     if (v1 != 0) {
         v2 = 0;
         for (;;) {
-            sub_1437a1900(((struct s_1437a1900_0 *)(*(uint64_u *)(this->f0x20_64 + (v2 << 3)))));
+            sub_1437a1900(*(uint64_u *)(this->f0x20_64 + (v2 << 3)));
             v2 = v2 + 1;
             if (v1 == v2) break;
         }

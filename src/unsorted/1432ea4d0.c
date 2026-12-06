@@ -9,7 +9,7 @@ void *sub_1432ea4d0(void *a1)
 
 uint64_t sub_1432ea4f0(void *a1)
 {
-    return (uint8_t)VCALL(a1, 0)(a1, 0xa1691c10)   != 0 ? (uint64_t)a1 : 0;
+    return ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0xa1691c10)   != 0 ? (uint64_t)a1 : 0;
 }
 
 void *sub_1432ea520(void *a1)

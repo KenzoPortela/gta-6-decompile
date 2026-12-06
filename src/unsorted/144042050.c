@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/144042050.h"
-#include "unsorted/140590c90.h"
+#include "unsorted/140151c40.h"
 #include "unsorted/14072fac0.h"
 #include "unsorted/144da2350.h"
 
@@ -24,8 +24,7 @@ uint64_t sub_144042050(struct s_144042050_0 *a1, struct s_144042050_1 *a2)
         }
     }
     v3 = VCALL(a2, 23)(a2, 1);
-    v1 = (struct s_144042050_32 *)a1->f0xe8_64;
-    a1->f0xe8_64 = v3;
+    v1 = (struct s_144042050_32 *)atomic_xchg64((uint64_t)&a1->f0xe8_64, v3);
     v4 = (struct s_144042050_32 *)a1->f0xf0_64;
     if (v4->f0x20_64 == 0) {
         return (uint64_t)v1;

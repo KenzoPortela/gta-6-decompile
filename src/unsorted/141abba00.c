@@ -3,6 +3,7 @@
 #include "unsorted/141abba00.h"
 #include "unsorted/14010ab40.h"
 #include "unsorted/14039dc10.h"
+#include "unsorted/1404320e0.h"
 #include "unsorted/141371a30.h"
 #include "unsorted/1414897c0.h"
 #include "unsorted/1415f5b40.h"
@@ -11,12 +12,13 @@
 
 void sub_141abba00(struct s_141abba00_0 *a1, struct class_1466998a0 *a2, uint8_t a3)
 {
-    void *v1, *v19;
+    void *v1;
     struct s_141abba00_32 *v2;
     uint128_t v3, v5, v6, v7, v8, v9, v10, v11, v12, v13, v15, v16, v20, v21, v22, v23;
     struct s_141abba00_35 *v4;
     float v14;
     uint64_t v17, v18;
+    struct class_1465e3520 *v19;
     uint128_t local_a8;
     uint8_t local_98[60];
 
@@ -56,7 +58,7 @@ void sub_141abba00(struct s_141abba00_0 *a1, struct class_1466998a0 *a2, uint8_t
     }
     a1->f0xf78_64 = (a1->f0xf78_64 & 0xfffffffffffeffff) | v17;
     v18 = v17 != 0 ? (uint64_t)v2 + 544 : (uint64_t)v2 + 468;
-    v19 = (void *)sub_14148c4c0(a1, 19, v1);
+    v19 = (struct class_1465e3520 *)sub_14148c4c0(a1, 19, v1);
     v20 = *(uint64_u *)v18;
     v21 = *(uint32_u *)(v18 + 20);
     v22 = v_shuffle32x4(v_shuffle32x4(v20, (uint128_t)*(uint32_u *)(v18 + 8), 1, 0, 4, 7), v20, 0, 1, 2, 5);

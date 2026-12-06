@@ -152,7 +152,7 @@ void *sub_144fa85f0(void);
 uint64_t sub_144fa8620(struct s_144fa8620_0 *a1, uint8_t a2, struct s_144fa8620_2 *a3);
 void sub_144fa8650(uint32_t a1);
 void sub_144fa86e0(uint32_t a1, uint32_t a2);
-int32_t sub_144fa8720(uint32_t a1, uint32_t a2, uint8_t a3, int32_t a4);
+void sub_144fa8720(uint32_t a1, uint32_t a2, uint8_t a3, int32_t a4);
 void sub_144fa87d0(uint32_t a1);
 uint64_t sub_144fa8840(struct s_144fa9380_0 *a1);
 

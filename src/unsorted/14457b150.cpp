@@ -4,7 +4,7 @@
 #include "unsorted/14007a980.h"
 #include "unsorted/14457aff0.h"
 
-void class_146633430::vf7(void *a2, uint64_t a3)
+uint64_t class_146633430::vf7(void *a2, uint64_t a3)
 {
     void *v1, *v2, *v3, *v4, *v12, *v15;
     uint32_t v5, v13, v16, v17, v19;
@@ -30,7 +30,7 @@ void class_146633430::vf7(void *a2, uint64_t a3)
     if (v5 == 0) {
         v6 = (struct s_14457b150_32 *)this->f0x20_64;
         if (v6 == NULL) {
-            return;
+            return (uint64_t)v6;
         }
     } else {
         v7 = *(uint32_u *)local_84;
@@ -68,16 +68,16 @@ void class_146633430::vf7(void *a2, uint64_t a3)
         } while (v13 < *(uint32_u *)&local_84[4]);
         v6 = (struct s_14457b150_32 *)this->f0x20_64;
         if (v6 == NULL) {
-            return;
+            return (uint64_t)v6;
         }
         if ((*(uint8_t *)&local_7c[4] & 1) != 0) {
             v6->f0x0_32 = v7;
             v6->f0x4_32 = v9;
             v6->f0x8_32 = v10;
             v6->f0xc_32 = v11;
-            return;
+            return (uint64_t)v6;
         }
     }
     *(uint128_u *)v6 = 0;
-    return;
+    return (uint64_t)v6;
 }

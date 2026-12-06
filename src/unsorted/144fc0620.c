@@ -5,9 +5,9 @@
 #include "unsorted/140003340.h"
 #include "unsorted/14000ae60.h"
 #include "unsorted/140031d50.h"
+#include "unsorted/140035fd0.h"
 #include "unsorted/14003c8e0.h"
 #include "unsorted/140051d40.h"
-#include "unsorted/14006bd80.h"
 #include "unsorted/1400738c0.h"
 #include "unsorted/140114060.h"
 #include "unsorted/1401140d0.h"
@@ -233,8 +233,9 @@ void *sub_144fc0a20(uint32_t a1, void *a2, uint8_t a3, uint8_t a4, uint64_t a5)
         v3 = a1;
         if (a4 == 0) {
             v4 = 0;
-            for (; (*(uint8_t *)(a2 + 24) & a3) == 0; a2 = (uint64_t)a2 + 32) {
+            while ((*(uint8_t *)(a2 + 24) & a3) == 0) {
                 v4 = v4 + 1;
+                a2 = a2 + 32;
                 if (v3 == v4) {
                     return NULL;
                 }
@@ -288,6 +289,7 @@ int8_t sub_144fc0b20(struct s_144fc0b20_0 *a1, struct s_140d15620_1 *a2, struct 
 {
     uint64_t v1, v3;
     struct s_1440b5360_0 *v2;
+    uint8_t v4;
     uint32_t local_1c;
 
     if ((uint8_t)sub_144fc0b90(a1, a2) == 0) {
@@ -303,8 +305,9 @@ int8_t sub_144fc0b20(struct s_144fc0b20_0 *a1, struct s_140d15620_1 *a2, struct 
     if (v2 != NULL) {
         local_1c = 1;
         v3 = sub_1440b5360(v2, &local_1c, a2, a3);
+        v4 = 1;
         if ((uint8_t)v3 != 0) {
-            return 1;
+            return v4;
         }
     }
     return 0;
@@ -367,6 +370,7 @@ int8_t sub_144fc0c70(struct s_144fc0c70_0 *a1, struct s_140d15620_1 *a2, uint32_
     uint32_t v1;
     struct s_1440b54a0_0 *v2;
     uint64_t v3;
+    uint8_t v4;
     uint32_t local_34;
     uint32_t local_30;
     uint32_t local_2c;
@@ -389,8 +393,9 @@ int8_t sub_144fc0c70(struct s_144fc0c70_0 *a1, struct s_140d15620_1 *a2, uint32_
     if (v2 != NULL) {
         local_34 = 1;
         v3 = sub_1440b54a0(v2, &local_34, a2, a3);
+        v4 = 1;
         if ((uint8_t)v3 != 0) {
-            return 1;
+            return v4;
         }
     }
     return 0;

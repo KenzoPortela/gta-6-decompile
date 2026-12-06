@@ -3,10 +3,12 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_145ceb020_32 s_140003340_34
+#define s_145ceb020_16 s_140003340_34
 
 
-void sub_145ceb020(void);
+struct s_140003340_34;
+
+struct s_145ceb020_16 *sub_145ceb020(void);
 
 #ifdef __cplusplus
 }

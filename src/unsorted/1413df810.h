@@ -49,7 +49,7 @@ struct s_14012d550_32;
 
 void sub_1413df810(struct s_1413df810_0 *a1);
 void *sub_1413df910(uint32_t a1);
-void sub_1413df960(struct s_1413df960_0 *a1);
+uint64_t sub_1413df960(struct s_1413df960_0 *a1);
 void sub_1413df990(void *a1);
 void sub_1413df9d0(struct s_1413df9d0_0 *a1, void *a2);
 uint64_t sub_1413dfaf0(struct s_1413dfaf0_0 *a1, uint32_t a2);

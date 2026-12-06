@@ -31,7 +31,7 @@ void class_1463cf6a0::sub_1405219f0(uint32_t a2)
     void *v7;
 
     v1 = this->f0x10_32;
-    if (__builtin_expect(!!(v1 == 0), 1)) {
+    if (v1 == 0) {
         return;
     }
     v2 = a2 & 0x3fffff;

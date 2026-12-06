@@ -7,7 +7,7 @@
 uint128_t sub_143ef6b80(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4)
 {
     uint128_t v1, v4;
-    float v2, v3, v5;
+    float v2, v3, v5, v6;
 
     v1 = insert128(a1, (uint32_t)-(int32_t)f32_lessgreater(as_f32((uint32_t)a1), 0.0f), 0, 32) & insert128(a4, as_u32(as_f32((uint32_t)a4) / as_f32((uint32_t)a1 & 0x7fffffff)), 0, 32);
     if (!(0.0f > as_f32((uint32_t)a1))) {
@@ -36,13 +36,14 @@ uint128_t sub_143ef6b80(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4)
             return insert128(v4, as_u32((as_f32((uint32_t)v4) - as_f32((uint32_t)a2)) / v5), 0, 32);
         }
     }
+    v6 = (as_f32((uint32_t)v_select32x4(insert128(a2, (uint32_t)-(int32_t)!(as_f32((uint32_t)a2) <= as_f32((uint32_t)a3)), 0, 32), a2, insert128(a2, as_u32(as_f32((uint32_t)a2) + 1.0f), 0, 32))) + as_f32((uint32_t)a3)) * 0.5f;
     if (as_f32((uint32_t)a3) >= as_f32((uint32_t)a2)) {
         v1 = v_select32x4(insert128(v1, (uint32_t)-(int32_t)!(as_f32((uint32_t)v1) < as_f32((uint32_t)a2)), 0, 32), v1, insert128(v1, as_u32(as_f32((uint32_t)v1) + 1.0f), 0, 32));
     }
-    return insert128(v1, (uint32_t)-(int32_t)(as_f32((uint32_t)v1) < (as_f32((uint32_t)v_select32x4(insert128(a2, (uint32_t)-(int32_t)!(as_f32((uint32_t)a2) <= as_f32((uint32_t)a3)), 0, 32), a2, insert128(a2, as_u32(as_f32((uint32_t)a2) + 1.0f), 0, 32))) + as_f32((uint32_t)a3)) * 0.5f), 0, 32) & 0x3f800000;
+    return insert128(v1, (uint32_t)-(int32_t)(as_f32((uint32_t)v1) < v6), 0, 32) & 0x3f800000;
 }
 
-void sub_143ef6c80(struct s_143ef6c80_0 *a1)
+void *sub_143ef6c80(struct s_143ef6c80_0 *a1)
 {
     struct s_143ef6c80_32 *v1;
     uint64_t v2, v4, v5;
@@ -50,6 +51,7 @@ void sub_143ef6c80(struct s_143ef6c80_0 *a1)
     struct s_143ef6c80_34 *v6;
     struct s_143ef6c80_35 *v7;
     uint128_t v8;
+    void *v9;
     uint64_t local_10;
 
     v1 = (struct s_143ef6c80_32 *)a1->f0x0_64;
@@ -69,6 +71,7 @@ void sub_143ef6c80(struct s_143ef6c80_0 *a1)
     v7 = (struct s_143ef6c80_35 *)v6->f0x18_64;
     v8 = sub_143ef6b80(v6->f0xc_32, v7->f0x48_32, v7->f0x4c_32, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v8;
-    return;
+    v9 = (void *)a1->f0x8_64;
+    *(uint32_u *)v9 = v8;
+    return v9;
 }

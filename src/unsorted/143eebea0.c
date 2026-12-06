@@ -16,7 +16,7 @@ uint64_t sub_143eebea0(struct s_143eebea0_0 *a1, void *a2, uint32_t a3)
     uint16_t local_38;
     uint8_t local_28[16];
 
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a2,   &v1);
+    sub_144fc2180(0, a2,   &v1);
     v2 = *(uint64_u *)&g_1498fa7d0;
     v3 = *(uint64_u *)&g_1498fa7d8;
     if (v2 == 0) {
@@ -29,12 +29,10 @@ uint64_t sub_143eebea0(struct s_143eebea0_0 *a1, void *a2, uint32_t a3)
     }
     v6 = (struct s_143eebea0_32 *)a1->f0x10_64;
     if (v6 != NULL) {
-        v7 = v6->f0x8_32;
-        v6->f0x8_32 = v7 - 1;
+        v7 = atomic_add32((uint64_t)&v6->f0x8_32, 0xffffffff);
         if (v7 == 1) {
             VCALL(v6, 1)(v6);
-            v8 = v6->f0xc_32;
-            v6->f0xc_32 = v8 - 1;
+            v8 = atomic_add32((uint64_t)&v6->f0xc_32, 0xffffffff);
             if (v8 == 1) {
                 VCALL(v6, 2)(v6);
             }
@@ -50,7 +48,7 @@ uint64_t sub_143eebea0(struct s_143eebea0_0 *a1, void *a2, uint32_t a3)
     return v10;
 }
 
-void sub_143eebf40(struct s_143eebf40_0 *a1)
+int8_t sub_143eebf40(struct s_143eebf40_0 *a1)
 {
     struct s_143eebf40_32 *v1;
     uint64_t v2, v3, v4, v5, v6, v9;
@@ -82,5 +80,5 @@ void sub_143eebf40(struct s_143eebf40_0 *a1)
     }
     v9 = sub_143eebea0(v3 + 8, v8, v6);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v9;
-    return;
+    return v9;
 }

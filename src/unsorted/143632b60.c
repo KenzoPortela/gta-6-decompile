@@ -98,15 +98,15 @@ struct class_14659e650 *sub_143632cb0(void)
     return *(ptr_u *)&g_146b72090;
 }
 
-void sub_143632cc0(void)
+void *sub_143632cc0(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(88);
+    v1 = (void *)sub_144d9c160(88, 8);
     if (v1 != NULL) {
         sub_143632d10(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_143632cf0(uint64_t a1, void *a2)

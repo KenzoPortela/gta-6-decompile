@@ -58,7 +58,7 @@ extern uint32_t g_1478af2a8;
 
 uint64_t sub_1427e4700(uint64_t a1, uint64_t a2);
 void sub_1427e47c0(void);
-void sub_1427e4800(void);
+struct class_1462ee5d0 *sub_1427e4800(void);
 void sub_1427e4830(uint64_t a1, struct class_1462ee5d0 *a2);
 uint64_t sub_1427e4840(uint64_t a1, uint64_t a2);
 void sub_1427e4900(void);

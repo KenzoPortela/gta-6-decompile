@@ -68,7 +68,11 @@ void sub_141fb0ec0(struct s_141fb0ec0_0 *a1)
             return;
         }
         v13 = *(uint32_u *)(v12->f0x28_64 + (v11 << 2));
-        if (((v13 >> 17) & 0x3ff) != v10 >> 22 || (v14 = v12->f0x30_32, (v13 & v14) != v14)) {
+        if (((v13 >> 17) & 0x3ff) != v10 >> 22) {
+            return;
+        }
+        v14 = v12->f0x30_32;
+        if ((v13 & v14) != v14) {
             return;
         }
         v15 = (void *)v12->f0x0_64;

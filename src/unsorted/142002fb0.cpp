@@ -6,10 +6,10 @@
 #include "unsorted/144e2c5b0.h"
 #include "unsorted/144ecf830.h"
 
-void class_1463d63f0::vf1()
+uint64_t class_1463d63f0::vf1()
 {
     void *v1;
 
     v1 = (void *)sub_144d9f7c0(*(uint32_u *)(this->f0x10_64 + 156));
-    sub_144e2c700(v1, ((struct s_144e2c710_1 *)(sub_144ecfea0(v1)))); return;
+    return sub_144e2c700(v1, sub_144ecfea0(v1));
 }

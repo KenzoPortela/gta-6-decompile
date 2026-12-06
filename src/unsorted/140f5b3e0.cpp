@@ -5,7 +5,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f97130.h"
 
-void class_1463ff450::vf6()
+struct class_1463ff450 *class_1463ff450::vf6()
 {
     struct class_1463ff450 *v1;
 
@@ -13,7 +13,7 @@ void class_1463ff450::vf6()
     if (v1 != NULL) {
         ((struct class_1463ff450 *)(v1))->ctor(this);
     }
-    return;
+    return v1;
 }
 
 struct class_1463ff450 *class_1463ff450::ctor(struct class_1463ff450 *a2)
@@ -23,7 +23,7 @@ struct class_1463ff450 *class_1463ff450::ctor(struct class_1463ff450 *a2)
     void *v2, *v6, *v7, *v8, *v10, *v12;
     uint64_t v3, v4, v5, v11;
 
-    self->vt = ((struct class_1463ff450_vtbl *)((void *)&g_1463ff450));
+    self->vt = (void *)&g_1463ff450;
     *(uint128_u *)&self->f0x8_32 = 0;
     if ((void *)a2 == self) {
         return self;
@@ -47,16 +47,16 @@ struct class_1463ff450 *class_1463ff450::ctor(struct class_1463ff450 *a2)
     do {
         v6 = (void *)(v4 + v5);
         if (v6 == NULL) goto continue_b10;
-        v7 = ((char *)(v2)) + v5;
+        v7 = v2 + v5;
         *(uint32_u *)v6 = *(uint32_u *)v7;
-        v8 = ((char *)(v6)) + 8;
+        v8 = v6 + 8;
         *(uint128_u *)v8 = 0;
-        v9 = *(uint32_u *)(((char *)(v7)) + 12);
+        v9 = *(uint32_u *)(v7 + 12);
         if (v9 == 0) goto continue_b10;
-        v10 = *(ptr_u *)(((char *)(v7)) + 16);
+        v10 = *(ptr_u *)(v7 + 16);
         v11 = (uint64_t)v9 << 3;
         v12 = (void *)sub_144d9c140(4, v11);
-        *(ptr_u *)(((char *)(v6)) + 16) = v12;
+        *(ptr_u *)(v6 + 16) = v12;
         if (v12 == NULL) {
             __trap("bp");
         }
@@ -70,7 +70,7 @@ struct class_1463ff450 *class_1463ff450::ctor(struct class_1463ff450 *a2)
         } else {
             *(uint64_u *)v12 = *(uint64_u *)v10;
         }
-        *(uint32_u *)(((char *)(v6)) + 12) = v9;
+        *(uint32_u *)(v6 + 12) = v9;
     continue_b10:
         v5 = v5 + 24;
     } while (v3 != v5);

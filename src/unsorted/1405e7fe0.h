@@ -98,7 +98,7 @@ struct s_14003b570_1;
 
 int32_t sub_1405e81e0(struct s_1405e81e0_0 *a1, struct s_1405e6ae0_0 *a2);
 void sub_1405e8200(struct s_1405e8200_0 *a1, uint128_t a2, uint8_t a3, uint8_t a4);
-void sub_1405e8300(struct s_1405e8300_0 *a1, void *a2);
+uint64_t sub_1405e8300(struct s_1405e8300_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

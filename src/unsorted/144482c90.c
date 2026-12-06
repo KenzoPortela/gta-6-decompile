@@ -15,11 +15,11 @@ int8_t sub_144482c90(struct s_144482c90_0 *a1, uint32_t a2)
     uint16_t v2;
     struct s_144feb630_0 *v3;
     uint32_t v4, v5;
-    uint64_t v6, v10;
+    uint64_t v6, v10, v11;
     struct s_144482c90_33 *v7;
     int32_t v8;
     struct s_144482c90_34 *v9;
-    void *v11;
+    void *v12;
 
     if (a1 == NULL) {
         return 0;
@@ -50,16 +50,17 @@ int8_t sub_144482c90(struct s_144482c90_0 *a1, uint32_t a2)
     if (v4 == v9->f0xc_16) {
         return 1;
     }
-    v10 = 0;
-    v11 = (void *)v9 + 36;
+    v10 = (int64_t)v8 - 1;
+    v11 = 0;
+    v12 = (void *)v9 + 36;
     for (;;) {
-        if ((uint64_t)((int64_t)v8 - 1) == v10) {
-            v10 = v8;
+        if (v10 == v11) {
+            v11 = v8;
             break;
         }
-        v10 = v10 + 1;
-        if (v4 == *(uint16_u *)v11) break;
-        v11 = v11 + 24;
+        v11 = v11 + 1;
+        if (v4 == *(uint16_u *)v12) break;
+        v12 = v12 + 24;
     }
-    return v10 < (uint64_t)v8;
+    return v11 < (uint64_t)v8;
 }

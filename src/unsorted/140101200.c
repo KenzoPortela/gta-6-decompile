@@ -27,9 +27,8 @@ int32_t sub_140101200(uint32_t a1, void *a2)
     }
     v3 = *(ptr_u *)&g_14a922f90;
     v4 = v3->f0x48_8 & 2;
-    if ((uint8_t)sub_1415003e0(v3, 0x1bad7d5, v4 >> 1) == 0) {
-        v5 = v4;
-    } else {
+    v5 = v4;
+    if ((uint8_t)sub_1415003e0(v3, 0x1bad7d5, v4 >> 1) != 0) {
         if ((uint8_t)sub_14093e920(v3, 0x1bad7d5, 2) != 0) goto L_b10;
         v5 = v3->f0x48_8 & 2;
     }

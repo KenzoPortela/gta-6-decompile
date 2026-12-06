@@ -6,13 +6,13 @@
 
 void class_14654dae0::vf12()
 {
+    struct class_14654dae0 *self = this;
     uint32_t v1;
 
-    if (this->f0x120_32 != 2) {
-        this->f0x128_32 = 0xffffffff;
-        v1 = this->f0x124_32;
-        this->f0x124_32 = v1 == 1 ? 4 : v1;
+    if (self->f0x120_32 != 2) {
+        self->f0x128_32 = 0xffffffff;
+        v1 = atomic_cas32((uint64_t)&self->f0x124_32, 1, 4);
         return;
     }
-    sub_143da14e0(((char *)((void *)this)) + 292); return;
+    sub_143da14e0((void *)self + 292); return;
 }

@@ -17,8 +17,8 @@ void sub_14500ff60(struct s_14500ff60_0 *a1, void *a2)
 
 void sub_14500ff90(uint32_t a1, void *a2, struct s_14500ff90_2 *a3)
 {
-    uint64_t v1, v6, v7, v8;
-    uint32_t v2, v3, v4, v5, v9, v10;
+    uint64_t v1, v7, v8, v9;
+    uint32_t v2, v3, v4, v5, v6, v10, v11;
 
     if (a1 == 0) {
         return;
@@ -28,22 +28,23 @@ void sub_14500ff90(uint32_t a1, void *a2, struct s_14500ff90_2 *a3)
         v2 = *(uint32_u *)(a2 + (v1 << 2));
         v3 = ctz32(v2);
         if (v3 > 31) goto continue_b7;
-        v4 = v3;
-        v5 = v2;
+        v4 = (uint32_t)v1 << 5;
+        v5 = v3;
+        v6 = v2;
         do {
-            v6 = a3->f0x0_64;
-            v7 = a3->f0x8_64;
-            v8 = v4 | ((uint32_t)v1 << 5);
-            if (v6 == 0) {
-                ((fn_t)v7)(v8);
+            v7 = a3->f0x0_64;
+            v8 = a3->f0x8_64;
+            v9 = v5 | v4;
+            if (v7 == 0) {
+                ((fn_t)v8)(v9);
             } else {
-                ((fn_t)v7)(v6, v8);
+                ((fn_t)v8)(v7, v9);
             }
-            v9 = v5 & ~((uint32_t)1 << (v4 & 0x1f));
-            v10 = ctz32(v9);
-            v4 = v10;
-            v5 = v9;
-        } while (v4 < 32);
+            v10 = v6 & ~((uint32_t)1 << (v5 & 0x1f));
+            v11 = ctz32(v10);
+            v5 = v11;
+            v6 = v10;
+        } while (v5 < 32);
     continue_b7:
         v1 = v1 + 1;
     } while (v1 != a1);

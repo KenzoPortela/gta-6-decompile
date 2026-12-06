@@ -108,8 +108,8 @@ void sub_144d9ea30(void)
         }
         v18 = (v22 & 0xf) << 4;
         v23 = v18 + ((uint64_t)(v22 >> 4) * 272 + (uint64_t)v14);
-        if (v23 == (uint64_t)(*(uint32_u *)&g_1477ae3e8 & 0xfffffff) * 272 + *(uint64_u *)&g_1477ae3f0) break;
         v19 = (void *)(v23 + 16);
+        if (v23 == (uint64_t)(*(uint32_u *)&g_1477ae3e8 & 0xfffffff) * 272 + *(uint64_u *)&g_1477ae3f0) break;
         v16 = v22;
     }
     return;

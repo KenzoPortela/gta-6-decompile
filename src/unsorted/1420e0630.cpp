@@ -34,21 +34,21 @@ int32_t class_14661b730::vf4(struct s_14004dc20_0 *a2)
             v4 = (struct s_1420e0630_32 *)sub_1413394a0(v1, v3);
             return (__clobbered_rcx & 0xffffffffffffff00) | ((v1 != NULL) & (uint8_t)(uint64_t)v4);
         }
-        v6 = ((char *)((void *)v2)) + 424;
+        v6 = (void *)v2 + 424;
         v7 = v6;
         v8 = v5;
         for (;;) {
-            v9 = *(uint32_u *)(((char *)(v7)) + 4);
+            v9 = *(uint32_u *)(v7 + 4);
             if (((uint32_t)v9 & 0x7fffffff) != 0x6f175677) goto continue_1420e068e;
             if (v9 < 0) {
                 v10 = v5;
             } else {
-                v11 = *(uint32_u *)(((char *)(v7)) + 8);
+                v11 = *(uint32_u *)(v7 + 8);
                 v12 = (uint64_t)v11 & 0x1ffff;
                 if (v12 == 0x1ffff) {
                     v10 = v5;
                 } else {
-                    v13 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v11 >> 17) & 0x1f) << 3))));
+                    v13 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v11 >> 17) & 0x1f) << 3));
                     if (v13 == NULL) {
                         v10 = v5;
                     } else {
@@ -58,7 +58,7 @@ int32_t class_14661b730::vf4(struct s_14004dc20_0 *a2)
                         } else {
                             v16 = (void *)v13->f0x0_64;
                             if (v16 != NULL) {
-                                v3 = ((struct s_1400016d0_33 *)(((char *)(v16)) + (uint32_t)v12 * v13->f0x8_32));
+                                v3 = v16 + (uint32_t)v12 * v13->f0x8_32;
                                 break;
                             }
                             v10 = v5;
@@ -68,14 +68,14 @@ int32_t class_14661b730::vf4(struct s_14004dc20_0 *a2)
             }
             for (;;) {
             L_b6:
-                v17 = *(uint32_u *)(((char *)(v6)) + 4);
+                v17 = *(uint32_u *)(v6 + 4);
                 if (((uint32_t)v17 & 0x7fffffff) == 0x4210d548) break;
                 if (v10 == 1) {
                     v3 = NULL;
                     v4 = (struct s_1420e0630_32 *)sub_1413394a0(v1, v3);
                     return (__clobbered_rcx & 0xffffffffffffff00) | ((v1 != NULL) & (uint8_t)(uint64_t)v4);
                 }
-                v6 = ((char *)(v6)) + 16;
+                v6 = v6 + 16;
                 v10 = v10 - 1;
             }
             if (v17 < 0) {
@@ -83,14 +83,14 @@ int32_t class_14661b730::vf4(struct s_14004dc20_0 *a2)
                 v4 = (struct s_1420e0630_32 *)sub_1413394a0(v1, v3);
                 return (__clobbered_rcx & 0xffffffffffffff00) | ((v1 != NULL) & (uint8_t)(uint64_t)v4);
             }
-            v18 = *(uint32_u *)(((char *)(v6)) + 8);
+            v18 = *(uint32_u *)(v6 + 8);
             v19 = (uint64_t)v18 & 0x1ffff;
             if (v19 == 0x1ffff) {
                 v3 = NULL;
                 v4 = (struct s_1420e0630_32 *)sub_1413394a0(v1, v3);
                 return (__clobbered_rcx & 0xffffffffffffff00) | ((v1 != NULL) & (uint8_t)(uint64_t)v4);
             }
-            v20 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v18 >> 17) & 0x1f) << 3))));
+            v20 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v18 >> 17) & 0x1f) << 3));
             if (v20 == NULL) {
                 v3 = NULL;
                 v4 = (struct s_1420e0630_32 *)sub_1413394a0(v1, v3);
@@ -114,14 +114,14 @@ int32_t class_14661b730::vf4(struct s_14004dc20_0 *a2)
                 v4 = (struct s_1420e0630_32 *)sub_1413394a0(v1, v3);
                 return (__clobbered_rcx & 0xffffffffffffff00) | ((v1 != NULL) & (uint8_t)(uint64_t)v4);
             }
-            v3 = ((struct s_1400016d0_33 *)(((char *)(v23)) + (uint32_t)v19 * v20->f0x8_32));
+            v3 = v23 + (uint32_t)v19 * v20->f0x8_32;
             break;
         continue_1420e068e:
             if (v8 == 1) {
                 v10 = v5;
                 goto L_b6;
             }
-            v7 = ((char *)(v7)) + 16;
+            v7 = v7 + 16;
             v8 = v8 - 1;
         }
         if (v3->f0x30_8 != 3) {

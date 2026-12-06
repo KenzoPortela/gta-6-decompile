@@ -11,9 +11,9 @@ int32_t class_146357ca0__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
 {
     struct s_14373cb50_32 *v1;
     struct s_14373cb50_33 *v2;
-    uint64_t v3, v5;
+    uint64_t v3, v5, v6;
     int32_t v4;
-    uint32_t v6;
+    uint32_t v7;
 
     v1 = (struct s_14373cb50_32 *)sub_144e6ea00(a2, 0);
     if (v1 == NULL) {
@@ -30,16 +30,17 @@ int32_t class_146357ca0__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
         if (v4 < 1) {
             return 1;
         }
-        v5 = 0;
+        v5 = (int64_t)v4 - 1;
+        v6 = 0;
         v3 = 1;
         for (;;) {
-            v6 = (uint32_t)*(uint16_u *)((void *)v2 + (v5 << 2) + 850) << 16;
-            v3 = (v3 & 0xffffffffffffff00) | (uint8_t)(v6 != 0x1690000);
-            if (v6 == 0x1690000) {
+            v7 = (uint32_t)*(uint16_u *)((void *)v2 + (v6 << 2) + 850) << 16;
+            v3 = (v3 & 0xffffffffffffff00) | (uint8_t)(v7 != 0x1690000);
+            if (v7 == 0x1690000) {
                 return v3;
             }
-            if ((uint64_t)((int64_t)v4 - 1) != v5) {
-                v5 = v5 + 1;
+            if (v5 != v6) {
+                v6 = v6 + 1;
             } else {
                 break;
             }

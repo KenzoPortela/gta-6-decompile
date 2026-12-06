@@ -28,7 +28,7 @@ void sub_1453fea70(struct s_1453fea70_0 *a1)
             *(uint8_t *)&local_48[12] = *(uint8_t *)&local_48[12] & 0xfe;
             *(uint64_u *)local_48 = v4->f0x18_64;
             *(uint32_u *)&local_48[8] = 1;
-            if ((uint8_t)VCALL(v5, 2)(v5, local_48)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 2))(v5, local_48)   == 0) {
                 if (*(uint32_u *)&g_14abbef40 - v5->f0x88_32 < 301) {
                     return;
                 }
@@ -58,16 +58,16 @@ void sub_1453fea70(struct s_1453fea70_0 *a1)
         a1->f0x4_32 = v11;
         v9 = v11;
     L_b9:
+        v2 = (uint64_t)v2 == (uint64_t)v1 + ((uint64_t)v9 << 3) ? v1 : v2;
         if (*(uint8_t *)&g_14763a938 == 0) {
             return;
         }
-        v2 = (uint64_t)v2 == (uint64_t)v1 + ((uint64_t)v9 << 3) ? v1 : v2;
     } while (v3 < 30);
     return;
 }
 
-void sub_1453feba0(struct s_1453feba0_0 *a1)
+uint64_t sub_1453feba0(struct s_1453feba0_0 *a1)
 {
     a1->f0x88_64 = 0xffffffff00000000;
-    return;
+    return 0xffffffff00000000;
 }

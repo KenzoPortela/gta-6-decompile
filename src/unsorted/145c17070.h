@@ -92,14 +92,14 @@ extern uint32_t g_14a01afb8;
 void sub_145c17070(void);
 void sub_145c17080(void);
 void sub_145c17090(void);
-uint128_t sub_145c170c0(void);
-uint128_t sub_145c17190(void);
+void sub_145c170c0(void);
+void sub_145c17190(void);
 struct s_145c171c0_0 *sub_145c171c0(struct s_145c171c0_0 *a1);
 struct s_145c17250_0 *sub_145c17250(struct s_145c17250_0 *a1);
 struct s_145c17270_0 *sub_145c17270(struct s_145c17270_0 *a1);
 struct s_145c172f0_0 *sub_145c172f0(struct s_145c172f0_0 *a1);
 void *sub_145c17310(void *a1);
-uint64_t sub_145c17380(void);
+void sub_145c17380(void);
 struct s_145c17740_0 *sub_145c17740(struct s_145c17740_0 *a1);
 
 #ifdef __cplusplus

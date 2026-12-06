@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145478fe0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1400189b0.h"
 #include "unsorted/1402e4850.h"
 
@@ -48,7 +48,7 @@ void sub_145478fe0(struct s_145478fe0_0 *a1)
     v9 = v3;
     do {
         v10 = (void *)v8->f0x8_64;
-        if ((uint8_t)VCALL(v10, 5)(v10, v6)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 5))(v10, v6)   == 0) {
             if (v4 != v9) {
                 for (;;) {
                     if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 272 + (v4 & 0xf)))) break;
@@ -100,8 +100,7 @@ void sub_145478fe0(struct s_145478fe0_0 *a1)
                     *(uint128_u *)(v33 + 16) = *(uint128_u *)v22;
                     *(uint64_u *)(v22 + 8) = 0;
                     if (v34 != NULL) {
-                        v35 = v34->f0x10_32;
-                        v34->f0x10_32 = v35 - 1;
+                        v35 = atomic_add32((uint64_t)&v34->f0x10_32, 0xffffffff);
                         if (v35 == 1) {
                             VCALL(v34, 0)(v34, 1, v31, v22);
                         }
@@ -128,8 +127,7 @@ void sub_145478fe0(struct s_145478fe0_0 *a1)
                         v13 = v15;
                         v14 = v38;
                     } else {
-                        v44 = v43->f0x10_32;
-                        v43->f0x10_32 = v44 - 1;
+                        v44 = atomic_add32((uint64_t)&v43->f0x10_32, 0xffffffff);
                         if (v44 != 1) {
                             v13 = v15;
                             v14 = v38;
@@ -155,8 +153,7 @@ void sub_145478fe0(struct s_145478fe0_0 *a1)
             *(uint8_t *)(v45 + v46) = 128;
             v47 = *(ptr_u *)((v45 << 4) + v46 + 24);
             if (v47 != NULL) {
-                v48 = v47->f0x10_32;
-                v47->f0x10_32 = v48 - 1;
+                v48 = atomic_add32((uint64_t)&v47->f0x10_32, 0xffffffff);
                 if (v48 == 1) {
                     VCALL(v47, 0)(v47, 1, v16);
                 }

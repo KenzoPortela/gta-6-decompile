@@ -13,7 +13,7 @@ extern uint32_t g_1499f75dc;
 extern uint32_t g_1499f75e0;
 extern uint32_t g_1499f75e4;
 
-float sub_1440b6fc0(struct s_1440b6fc0_0 *a1);
+void sub_1440b6fc0(struct s_1440b6fc0_0 *a1);
 
 #ifdef __cplusplus
 }

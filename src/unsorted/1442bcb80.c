@@ -9,7 +9,7 @@ int32_t sub_1442bcb80(struct s_1442bcb80_0 *a1, struct s_1442bcb80_1 *a2)
     struct s_1442bcb80_32 *v1, *v2;
     uint64_t v3;
 
-    if ((uint8_t)VCALL(a2, 3)(a2, 0x22a68fad)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 3))(a2, 0x22a68fad)   != 0) {
         v1 = (struct s_1442bcb80_32 *)a2->f0x8_64;
         if (v1 != NULL) {
             sub_14042fa70(*(uint64_u *)(a1->f0x0_64 + 80), *(uint32_u *)a1->f0x8_64, v1->f0x8_32);

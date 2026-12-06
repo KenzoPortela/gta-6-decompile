@@ -12,16 +12,16 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_14027ed50(struct s_14027ed50_0 *a1, int32_t a2, int32_t a3)
+uint64_t sub_14027ed50(struct s_14027ed50_0 *a1, int32_t a2, int32_t a3)
 {
     uint64_t r14;
     uint64_t rdi;
     int32_t v1, v2, v4, v8;
     uint32_t v3, v6, v7;
     struct s_14027ed50_33 *v5, *v16;
-    uint64_t v9, v17, v22, v23, v25;
+    uint64_t v9, v17, v21, v23;
     struct s_14027ed50_34 *v10;
-    uint16_t v11, v14, v15, v18, v21, v24;
+    uint16_t v11, v14, v15, v18, v22, v24;
     void *v12, *v20;
     struct s_14027ed50_40 *v13;
     struct s_14027ed50_39 *v19;
@@ -32,13 +32,12 @@ void sub_14027ed50(struct s_14027ed50_0 *a1, int32_t a2, int32_t a3)
     v3 = v1 % a2 > a3;
     v4 = v3 + v2;
     if ((v4 == 0) | ((v4 < 0) ^ add_overflow_s32(v3, (uint32_t)v2))) {
-        return;
+        return (uint32_t)v2;
     }
     v5 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
     v6 = v4;
     do {
-        v7 = a1->f0x1a04_32;
-        a1->f0x1a04_32 = v7 + 1;
+        v7 = atomic_add32((uint64_t)&a1->f0x1a04_32, 1);
         v8 = v7 + (uint64_t)a1->f0x19f4_32 + 1;
         v9 = (int64_t)v8 * 458129845;
         v10 = *(ptr_u *)*(uint64_u *)((void *)a1 + ((int64_t)(int32_t)(v8 - ((uint32_t)((int64_t)v9 >> 37) + (uint32_t)(v9 >> 63)) * 300) << 3) + 4240);
@@ -66,7 +65,7 @@ void sub_14027ed50(struct s_14027ed50_0 *a1, int32_t a2, int32_t a3)
     L_b10:
         v12 = (void *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5024);
         v15 = *(uint16_u *)v12;
-        *(uint16_u *)v12 = v15 + 1;
+        *(uint16_u *)v12 = (uint32_t)v15 + 1;
         if (v15 == 0) {
             sub_1400716e0(&g_14aad4568);
             v16 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
@@ -93,7 +92,7 @@ void sub_14027ed50(struct s_14027ed50_0 *a1, int32_t a2, int32_t a3)
         if (v14 == 0) {
             v17 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4712;
             v18 = *(uint16_u *)v17;
-            *(uint16_u *)v17 = v18 + 1;
+            *(uint16_u *)v17 = (uint32_t)v18 + 1;
             if (v18 == 0) {
                 sub_1400716e0(&g_14a95de00);
                 r14 = 0;
@@ -113,21 +112,21 @@ void sub_14027ed50(struct s_14027ed50_0 *a1, int32_t a2, int32_t a3)
         if (v10->f0xc_32 != 3) {
             VCALL(v10, 1)(v10);
         }
-        sub_144d9dab0(v20);
+        v21 = sub_144d9dab0(v20);
         if ((uint8_t)r14 == 0) {
-            v21 = *(uint16_u *)v17;
-            *(uint16_u *)v17 = v21 - 1;
-            if (v21 == 1) {
-                v22 = v19->f0x18_64;
+            v22 = *(uint16_u *)v17;
+            *(uint16_u *)v17 = v22 - 1;
+            if (v22 == 1) {
+                v23 = v19->f0x18_64;
                 if (*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5184) != 1) {
                     *(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5184) = 1;
-                    v23 = sub_1400063f0();
-                    v5->f0x1438_64 = v23;
+                    v21 = sub_1400063f0();
+                    v5->f0x1438_64 = v21;
                 } else {
-                    v23 = v5->f0x1438_64;
+                    v21 = v5->f0x1438_64;
                 }
-                if (v23 != v22) {
-                    sub_1402c59f0(v19);
+                if (v21 != v23) {
+                    v21 = sub_1402c59f0(v19);
                 }
             }
         }
@@ -138,16 +137,16 @@ void sub_14027ed50(struct s_14027ed50_0 *a1, int32_t a2, int32_t a3)
         rdi = v13->f0x18_64;
         if (*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5184) != 1) {
             *(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5184) = 1;
-            v25 = sub_1400063f0();
-            v5->f0x1438_64 = v25;
+            v21 = sub_1400063f0();
+            v5->f0x1438_64 = v21;
         } else {
-            v25 = v5->f0x1438_64;
+            v21 = v5->f0x1438_64;
         }
-        if (v25 != rdi) {
-            sub_1402c59f0(v13);
+        if (v21 != rdi) {
+            v21 = sub_1402c59f0(v13);
         }
     continue_b36:
         v6 = v6 - 1;
     } while (v6 != 0);
-    return;
+    return v21;
 }

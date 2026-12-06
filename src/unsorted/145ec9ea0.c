@@ -9,7 +9,7 @@ void sub_145ec9ea0(struct s_145ec9ea0_0 *a1)
 {
     uint16_t v1;
     struct s_142cb98c0_0 *v2, *v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     v1 = a1->f0xa_16;
     v2 = (struct s_142cb98c0_0 *)a1->f0x0_64;
@@ -18,9 +18,10 @@ void sub_145ec9ea0(struct s_145ec9ea0_0 *a1)
         v4 = (uint32_t)v1 << 7;
         for (;;) {
             sub_142cb98c0(v3);
-            if (v4 == 128) break;
             v3 = (void *)v3 + 128;
-            v4 = v4 - 128;
+            v5 = v4 - 128;
+            if (v4 == 128) break;
+            v4 = v5;
         }
     }
     if (v2 != NULL) {

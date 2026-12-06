@@ -101,13 +101,13 @@ void sub_140116a30(void *a1, struct s_140116a30_1 *a2, uint64_t a3, uint64_t a4)
         }
         sub_140056cb0(v8, __noarg, __noarg); return;
     }
-    if ((uint32_t)VCALL(v7, 1)(v7)   == 0) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v7, 1))(v7)   == 0) {
         return;
     }
     v10 = 0;
     for (;;) {
         v11 = v10;
-        if ((uint8_t)VCALL(v7, 8)(v7, a1, v11)   == 0) goto continue_b26;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 8))(v7, a1, v11)   == 0) goto continue_b26;
         VCALL(v7, 2)(v7, v11);
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
@@ -130,7 +130,7 @@ void sub_140116a30(void *a1, struct s_140116a30_1 *a2, uint64_t a3, uint64_t a4)
         VCALL(v7, 3)(v7, v11);
     continue_b26:
         v14 = v10 + 1;
-        if (v14 < (uint32_t)VCALL(v7, 1)(v7)) {
+        if (v14 < ((uint32_t (*)(FD_ANYARGS))VCALL(v7, 1))(v7)) {
             v10 = v14;
         } else {
             break;

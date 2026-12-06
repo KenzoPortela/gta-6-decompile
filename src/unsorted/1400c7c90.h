@@ -39,6 +39,11 @@ struct s_1400c7c90_32 {
             uint64_t f0x148_64;
             uint64_t f0x150_64;
             uint8_t f0x158_8;
+            uint8_t _pad_0x159[59];
+            uint32_t f0x194_32;
+            uint32_t f0x198_32;
+            uint8_t _pad_0x19c[424];
+            uint64_t f0x344_64;
         };
         struct __attribute__((packed)) {
             uint8_t _pad1_0x0[152];
@@ -47,7 +52,7 @@ struct s_1400c7c90_32 {
         };
     };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1400c7c90_32) == 345, "");
+_Static_assert(sizeof(struct s_1400c7c90_32) == 844, "");
 #define s_1400c7c90_0 class_146401e50
 
 #define s_1400c7c90_0 class_146401e50
@@ -56,7 +61,7 @@ struct s_1400c7c90_1;
 
 extern const v256_t g_146170780;
 
-uint128_t sub_1400c7c90(struct s_1400c7c90_0 *a1, struct s_1400c7c90_1 *a2, uint32_t a3);
+void sub_1400c7c90(struct s_1400c7c90_0 *a1, struct s_1400c7c90_1 *a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

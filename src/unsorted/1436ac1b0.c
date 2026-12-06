@@ -5,7 +5,7 @@
 #include "unsorted/140f7f0f0.h"
 #include "unsorted/14198c8a0.h"
 
-void class_1464c0ad0__vf62(void)
+uint64_t class_1464c0ad0__vf62(void)
 {
     uint8_t v1, v2;
     uint8_t local_18[4];
@@ -20,6 +20,5 @@ void class_1464c0ad0__vf62(void)
     *(uint16_u *)local_14 = *(uint16_u *)&g_14ab7a33c;
     *(uint8_t *)&local_14[2] = v2;
     *(uint8_t *)&local_14[3] = 0;
-    sub_14198c8a0(&g_14ab77b90, local_14, 0);
-    return;
+    return sub_14198c8a0(&g_14ab77b90, local_14, 0);
 }

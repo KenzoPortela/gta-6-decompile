@@ -113,21 +113,22 @@ struct s_14157c700_0 *sub_14157c700(struct s_14157c700_0 *a1, void *a2, void *a3
 {
     uint128_t v1, v2;
     int32_t v3;
-    uint64_t v4, v5;
-    void *v6;
+    uint64_t v4, v5, v6;
+    void *v7;
 
     v1 = *(uint128_t *)a2;
     v2 = *(uint128_t *)(a2 + 16);
     v3 = ((int64_t)((uint64_t)a3 - (uint64_t)a2) >> 4) * -6148914691236517205;
     if (v3 >= 2) {
         v4 = (uint32_t)v3 & 0x7fffffff;
-        v5 = 48;
+        v5 = (v4 << 4) + (v4 << 5);
+        v6 = 48;
         do {
-            v6 = a2 + v5;
-            v5 = v5 + 48;
-            v1 = v_fmin_x86_32x4(*(uint128_t *)v6, v1);
-            v2 = v_fmax_x86_32x4(*(uint128_t *)(v6 + 16), v2);
-        } while ((v4 << 4) + (v4 << 5) != v5);
+            v7 = a2 + v6;
+            v6 = v6 + 48;
+            v1 = v_fmin_x86_32x4(*(uint128_t *)v7, v1);
+            v2 = v_fmax_x86_32x4(*(uint128_t *)(v7 + 16), v2);
+        } while (v5 != v6);
     }
     *(uint128_t *)a1 = v1;
     *(uint128_t *)((void *)a1 + 16) = v2;

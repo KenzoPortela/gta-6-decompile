@@ -6,7 +6,7 @@
 #include "unsorted/141479bf0.h"
 #include "unsorted/1441ccec0.h"
 
-void class_1466fe170::vf5(struct s_140086830_43 *a2)
+uint64_t class_1466fe170::vf5(struct s_140086830_43 *a2)
 {
     void *v1;
     uint64_t v2, v3, v4, v5;
@@ -22,8 +22,8 @@ void class_1466fe170::vf5(struct s_140086830_43 *a2)
     v1 = (void *)a2->f0x0_64;
     local_40 = 0;
     local_30 = 0;
-    VTCALL(v1, 25)(a2, ((char *)((void *)this)) + 16, 32, 0, 0xffffffff);
-    VCALL(a2, 15)(a2, ((char *)((void *)this)) + 32, 0, 0);
+    VTCALL(v1, 25)(a2, (void *)this + 16, 32, 0, 0xffffffff);
+    VCALL(a2, 15)(a2, (void *)this + 32, 0, 0);
     local_25 = this->f0x18_64 != -1;
     VCALL(a2, 15)(a2, &local_25, 0, 0,   &v2);
     if (local_25 == 0) {
@@ -47,10 +47,10 @@ void class_1466fe170::vf5(struct s_140086830_43 *a2)
         v4 = 64;
         v5 = 0xffffffffffffffff;
     }
-    sub_1441ccf70(a2, ((char *)((void *)this)) + 24, v4, v5);
+    v2 = sub_1441ccf70(a2, (void *)this + 24, v4, v5);
 L_b9:
     if (a2->f0x8_8 == 1) {
-        this->sub_141479bf0();
+        v2 = this->sub_141479bf0();
     }
-    return;
+    return v2;
 }

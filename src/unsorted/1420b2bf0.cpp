@@ -12,7 +12,7 @@ int8_t class_1465ab680::vf7()
 
     v1 = (void *)this->f0x28_64;
     if (v1 != NULL) {
-        v2 = sub_144da31b0(((struct s_140837590_37 *)(((char *)(v1)) + ((int64_t)(int32_t)this->f0x30_32 << 3) + 692)));
+        v2 = sub_144da31b0(v1 + ((int64_t)(int32_t)this->f0x30_32 << 3) + 692);
         if (v2 != 0) {
             if ((*(uint8_t *)(v2 + 247) & 4) == 0) {
                 v3 = (*(uint8_t *)(v2 + 254) & 3) == 2;

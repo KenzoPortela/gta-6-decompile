@@ -10,20 +10,20 @@ struct class_1463548c0 *class_1463548c0::deleting_dtor(uint32_t a2)
     void *v2;
     uint64_t v3;
 
-    this->vt = ((struct class_1463548c0_vtbl *)((void *)&g_1463548c0));
+    this->vt = (void *)&g_1463548c0;
     v1 = this->f0x34_32;
     if (v1 != 0) {
-        v2 = ((char *)((void *)this)) + 64;
+        v2 = (void *)this + 64;
         v3 = (uint64_t)v1 * 208;
         do {
             VCALL(v2, 0)(v2, 0);
-            v2 = ((char *)(v2)) + 208;
+            v2 = v2 + 208;
             v3 = v3 - 208;
         } while (v3 != 0);
     }
     this->f0x30_64 = 8;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 224);
     }
     return this;
 }

@@ -6,10 +6,10 @@ extern "C" {
 #define s_140ba3960_35 s_14000eac0_32
 #define s_140ba3c10_0 s_14067b160_32
 #define s_140ba3dc0_0 s_14067b160_32
-#define s_140ba3960_1 s_14067b160_1
-#define s_140ba3960_33 s_14067b160_1
-#define s_140ba3960_34 s_14067b160_1
-#define s_140ba3960_36 s_14067b160_1
+#define s_140ba3960_1 s_1407645f0_33
+#define s_140ba3960_33 s_1407645f0_33
+#define s_140ba3960_34 s_1407645f0_33
+#define s_140ba3960_36 s_1407645f0_33
 #define s_140ba3960_38 s_140ba3960_37
 #define s_140ba3c10_1 s_1400155c0_1
 #define s_14067b160_32 s_140003fc0_0
@@ -37,12 +37,12 @@ struct s_140ba3960_37 {
 _Static_assert(sizeof(struct s_140ba3960_37) == 40, "");
 
 struct class_1465603d8;
-struct s_14067b160_1;
+struct s_1407645f0_33;
 struct s_140003fc0_0;
 struct s_1400155c0_1;
 struct s_140003fc0_0;
 
-void sub_140ba3c10(struct s_140ba3c10_0 *a1, struct s_140ba3c10_1 *a2, void *a3);
+int32_t sub_140ba3c10(struct s_140ba3c10_0 *a1, struct s_140ba3c10_1 *a2, void *a3);
 void sub_140ba3dc0(struct s_140ba3dc0_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

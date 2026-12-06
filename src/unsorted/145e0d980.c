@@ -12,7 +12,7 @@ void sub_145e0d980(struct s_145e0d980_0 *a1, struct s_145e0d980_1 *a2, uint64_t 
 {
     void *v1;
     struct s_145e0d980_32 *v2;
-    uint32_t v3;
+    uint32_t v3, v4;
 
     v1 = (void *)a1 + 32;
     a2->f0x0_32 = 4;
@@ -25,7 +25,8 @@ void sub_145e0d980(struct s_145e0d980_0 *a1, struct s_145e0d980_1 *a2, uint64_t 
         sub_144d9dab0(v1); return;
     }
     v3 = v2->f0x8_32;
-    v2->f0x8_32 = (v3 & 8) ^ ((v3 & 0xffffffb9) | 6);
-    sub_144d9dab0(v1);
+    v4 = (v3 & 0xffffffb9) | 6;
+    v2->f0x8_32 = (v3 & 8) ^ v4;
+    sub_144d9dab0(v1, (uint8_t)v4);
     VCALL(a1, 6)(a1, a2, a3); return;
 }

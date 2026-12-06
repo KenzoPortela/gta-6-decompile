@@ -6,6 +6,8 @@
 
 void sub_142fcdf40(uint64_t a1, struct s_142fcdf40_1 *a2)
 {
+    void *v1;
+
     if (a2 == NULL) {
         return;
     }
@@ -18,5 +20,6 @@ void sub_142fcdf40(uint64_t a1, struct s_142fcdf40_1 *a2)
     a2->f0x38_64 = 0;
     a2->f0x40_32 = 0;
     a2->f0x30_8 = 1;
-    sub_141db7a70((void *)a2 + 72); return;
+    v1 = (void *)a2 + 72;
+    sub_141db7a70(v1); return;
 }

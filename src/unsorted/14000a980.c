@@ -9,6 +9,7 @@ int32_t sub_14000a980(struct s_14000a980_0 *a1)
     void *v2;
     uint64_t v3;
     float v4;
+    bool v5;
 
     v1 = a1->f0x15f0_32;
     if (v1 < 1) {
@@ -18,7 +19,8 @@ int32_t sub_14000a980(struct s_14000a980_0 *a1)
     v3 = 0;
     for (;;) {
         v4 = *(float_u *)v2;
-        if (v4 != 0.0f) break;
+        v5 = f32_unordered(v4, 0.0f);
+        if (f32_lessgreater(v4, 0.0f) || v5) break;
         v3 = v3 + 1;
         if ((uint64_t)v1 == v3) {
             return 0xffffffff;

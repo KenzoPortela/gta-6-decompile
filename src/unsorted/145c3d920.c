@@ -13,7 +13,7 @@
 #include "unsorted/145e13020.h"
 #include "unsorted/145e13080.h"
 
-void sub_145c3d920(void)
+uint64_t sub_145c3d920(void)
 {
     v256_t v1, v2, v3, v4, v5, v6, v7;
     uint64_t v8;
@@ -89,5 +89,5 @@ void sub_145c3d920(void)
     *(ptr_u *)&g_149ab3958 = (void *)&g_149ab3940;
     *(ptr_u *)&g_149ab3968 = (void *)&g_149ab3950;
     *(ptr_u *)&g_14abce390 = (void *)&g_149ab3960;
-    return;
+    return (uint64_t)&g_149ab3950;
 }

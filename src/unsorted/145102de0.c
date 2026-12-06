@@ -31,7 +31,7 @@ int32_t sub_145102de0(struct class_14671a240 *a1, struct s_145102de0_1 *a2)
 
     if (a2->f0x32_8 == 1) {
         local_11 = 0;
-        v1 = (rbx & 0xffffffffffffff00) | (uint8_t)(as_f32((uint32_t)a1->vt->vf4(a1, a2, &local_11)) >= 1.0f);
+        v1 = (rbx & 0xffffffffffffff00) | (uint8_t)(as_f32(((uint32_t (*)(FD_ANYARGS))a1->vt->vf4)(a1, a2, &local_11)) >= 1.0f);
     } else {
         v2 = (uint64_t)a1->vt->vf2;
         if (v2 != (uint64_t)class_14671a4c0__vf2) {

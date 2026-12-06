@@ -26,7 +26,7 @@ int32_t class_1466e2430::vf18(struct s_140086830_45 *a2)
         return v1;
     }
     v2 = (struct s_145980020_32 *)this->f0x68_64;
-    if ((uint8_t)sub_140283a60(v2->f0x4_32, ((void *)(v2->f0x8_64))) != 0) {
+    if ((uint8_t)sub_140283a60(v2->f0x4_32, v2->f0x8_64) != 0) {
         return v1;
     }
     v3 = (struct s_145980020_33 *)sub_1406efeb0(a2->f0x8_64);

@@ -5,12 +5,12 @@
 #include "unsorted/142471420.h"
 #include "unsorted/142475aa0.h"
 
-void sub_1456a2a60(uint64_t a1, uint64_t a2, struct s_1456a2a60_2 *a3, struct s_1456a2a60_3 *a4)
+uint64_t sub_1456a2a60(uint64_t a1, uint64_t a2, struct s_1456a2a60_2 *a3, struct s_1456a2a60_3 *a4)
 {
     uint64_t v1, v2, v3;
 
     if (((uint32_t)a2 & 0xc000) != 0x8000) {
-        ((fn_t)a4->f0x0_64)(a1, a2, a4->f0x8_64, a4->f0x18_64); return;
+        return ((fn_t)a4->f0x0_64)(a1, a2, a4->f0x8_64, a4->f0x18_64);
     }
     v1 = *(uint64_u *)&g_1475e6ff0;
     *(uint64_u *)&g_1475e7a08 = a2;
@@ -27,5 +27,5 @@ void sub_1456a2a60(uint64_t a1, uint64_t a2, struct s_1456a2a60_2 *a3, struct s_
         __trap("bp");
     }
     a3->f0x0_64 = v3;
-    return;
+    return v2;
 }

@@ -13,10 +13,10 @@ uint64_t class_146319d20::vf9(void *a2, void *a3)
     sub_1411e13f0(this->f0xc_8, &local_21, a3);
     v2 = local_21;
     if ((v2 & 8) != 0) {
-        *(uint8_t *)(((char *)(a2)) + 60) = v1;
+        *(uint8_t *)(a2 + 60) = v1;
     }
     if ((v2 & 0x10) != 0) {
-        *(uint8_t *)(((char *)(a2)) + 61) = v1;
+        *(uint8_t *)(a2 + 61) = v1;
     }
     return (uint32_t)(*(uint8_t *)a3 == 0) << 1;
 }

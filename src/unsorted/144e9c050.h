@@ -69,7 +69,7 @@ void sub_144e9c050(struct s_144e9c050_0 *a1, struct s_144e9c050_1 *a2, struct s_
 float sub_144e9caa0(float a1, float a2, float a3, float a4, uint32_t a5, uint32_t a6);
 float sub_144e9cad0(void *a1, void *a2, void *a3);
 float sub_144e9cb10(void *a1, void *a2);
-uint128_t sub_144e9cb50(void *a1, void *a2, void *a3);
+void sub_144e9cb50(void *a1, void *a2, void *a3);
 int8_t sub_144e9cbc0(struct s_144e9cbc0_0 *a1, struct s_144e9cbc0_1 *a2);
 void sub_144e9cc40(struct s_144e9cc40_0 *a1, struct s_144e9cc40_1 *a2, struct s_144e9cc40_2 *a3, struct s_144e9cc40_3 *a4);
 

@@ -36,11 +36,11 @@ void sub_141545b30(struct s_141545b30_0 *a1, struct s_141545b30_1 *a2)
             }
         }
         if (v6 != (uint64_t)a2) goto continue_141545bd0;
-        v10 = (struct s_144f4a270_0 *)sub_144f4a2a0(a2->f0x30_8, a2->f0x9c_32);
+        v10 = (struct s_144f4a270_0 *)sub_144f4a2a0(a2->f0x30_8, a2->f0x9c_32, 17, 192);
         if (v10 == NULL) {
             v11 = v1;
         } else {
-            v12 = (struct s_14080b790_0 *)sub_144f4a270(v10, a1->f0xbe0_32);
+            v12 = (struct s_14080b790_0 *)sub_144f4a270(v10, a1->f0xbe0_32, 17, 192);
             if (v12 == NULL) {
                 v11 = v1;
             } else {

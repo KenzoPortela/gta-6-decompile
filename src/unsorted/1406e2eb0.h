@@ -17,7 +17,7 @@ struct s_1406e2ed0_0;
 extern uint32_t g_14999e6cc;
 extern uint8_t g_14999f01c;
 
-void sub_1406e2eb0(void *a1);
+int32_t sub_1406e2eb0(void *a1);
 int32_t sub_1406e2ed0(struct s_1406e2ed0_0 *a1);
 
 #ifdef __cplusplus

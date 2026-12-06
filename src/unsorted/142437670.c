@@ -136,7 +136,7 @@ void sub_142437860(uint8_t a1, uint8_t a2, int32_t a3)
     if (v1 != NULL) {
         if ((((uint8_t)sub_1408a62e0(v1->f0xb4_32) ^ 1) | a2) == 1) {
             local_19 = 0;
-            sub_1401272f0(v1, &local_19);
+            sub_1401272f0(v1);
         }
     }
     sub_142437670(0, 0, a2);

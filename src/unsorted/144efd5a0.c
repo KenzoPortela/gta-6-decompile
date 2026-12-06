@@ -5,7 +5,7 @@
 #include "unsorted/1400f9df0.h"
 #include "unsorted/1401175d0.h"
 
-void sub_144efd5a0(void *a1)
+int8_t sub_144efd5a0(void *a1)
 {
     struct s_144efd5a0_32 *v1;
     uint64_t v2, v4, v6, v7;
@@ -36,12 +36,10 @@ void sub_144efd5a0(void *a1)
     }
     v8 = (struct s_144efd5a0_34 *)v3->f0x50_64;
     v9 = (struct s_144efd5a0_35 *)v8->f0x8_64;
-    sub_144efd640(v8->f0x0_64, v9->f0x0_64, v9->f0x30_32, v1->f0x8_64, v1->f0x10_32);
-    return;
+    return sub_144efd640(v8->f0x0_64, v9->f0x0_64, v9->f0x30_32, v1->f0x8_64, v1->f0x10_32);
 }
 
-void sub_144efd640(void *a1, void *a2, uint32_t a3, uint64_t a4, uint32_t a5)
+int8_t sub_144efd640(void *a1, void *a2, uint32_t a3, uint64_t a4, uint32_t a5)
 {
-    sub_1400f9df0(a1, a2, a3, (uint32_t)(a4 >> 32), (uint32_t)a4, a5);
-    return;
+    return sub_1400f9df0(a1, a2, a3, (uint32_t)(a4 >> 32), (uint32_t)a4, a5);
 }

@@ -40,13 +40,13 @@ void sub_144f65ff0(struct s_144f65ff0_0 *a1, struct s_144f65ff0_1 *a2)
                 v4 = *(uint8_t *)local_33;
             } else {
                 v6 = v5->f0xb7_8;
+                v3 = v6;
                 *(uint8_t *)&local_33[1] = v6;
                 if (v6 == 0) {
                     sub_144f66130(v2, sub_142671ef0, local_33);
                     v3 = *(uint8_t *)&local_33[1];
                     v4 = *(uint8_t *)local_33;
                 } else {
-                    v3 = v6;
                     v4 = 0;
                 }
             }
@@ -101,7 +101,7 @@ int32_t sub_144f66130(struct s_144f66130_0 *a1, uint64_t a2, uint64_t a3)
     struct s_144f66130_33 *v3;
 
     for (;;) {
-        if ((uint8_t)((fn_t)a2)(a1, a3)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))((fn_t)a2))(a1, a3)   == 0) {
             rbp = 0;
             return rbp;
         }

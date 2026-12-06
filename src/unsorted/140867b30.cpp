@@ -32,7 +32,7 @@ int32_t class_1464cb930::vf74(void *a2)
     if (v3 == NULL) {
         return 1;
     }
-    v4 = (struct s_140867b30_34 *)sub_1452f0240(((struct s_14019bd30_0 *)(v3->f0x650_64)));
+    v4 = (struct s_140867b30_34 *)sub_1452f0240(((struct class_146628a10 *)(v3->f0x650_64)));
     if (v4 == NULL) {
         return 1;
     }

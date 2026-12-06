@@ -52,13 +52,12 @@ void sub_143645940(struct s_143645940_0 *a1, uint64_t a2)
     }
     v5 = *(ptr_u *)v4;
     if (v5 != NULL) {
-        v6 = v5->f0x10_32;
-        v5->f0x10_32 = v6 - 1;
+        v6 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
         if (v6 == 1) {
             VCALL(v5, 0)(v5, 1);
         }
     }
-    sub_144d9c130(v4); return;
+    sub_144d9c130(v4, 8); return;
 }
 
 uint64_t sub_1436459b0(struct s_1436459b0_0 *a1)

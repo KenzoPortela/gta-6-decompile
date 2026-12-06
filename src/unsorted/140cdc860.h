@@ -8,7 +8,7 @@ extern "C" {
 #define s_140cdc860_33 s_14089e920_33
 #define s_140cdc860_34 s_140003340_34
 #define s_140cdc860_36 s_140450eb0_36
-#define s_140cdc860_37 s_140194570_32
+#define s_140cdc860_37 s_140194570_16
 
 #define FD_SLOTS_class_1464bec10 FD_SLOTS_class_1464bf130
 struct class_1464bec10_vtbl { FD_SLOTS_class_1464bec10 } __attribute__((packed));

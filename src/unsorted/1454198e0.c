@@ -9,11 +9,12 @@
 
 int32_t sub_1454198e0(struct s_1454198e0_0 *a1, struct s_1454198e0_1 *a2)
 {
-    uint32_t v1, v2, v15, v21;
-    float v3, v7, v8, v9, v10, v11, v12, v14, v16, v18, v19, v20, v22, v23;
+    uint32_t v1, v2, v16, v21;
+    float v3, v7, v8, v9, v10, v11, v12, v15, v17, v19, v20, v22, v23, v24;
     struct s_1454198e0_32 *v4;
-    uint128_t v5, v13, v17;
+    uint128_t v5, v14, v18;
     uint8_t v6;
+    bool v13;
     uint32_t local_2c;
 
     v1 = a1->f0xc_32;
@@ -70,50 +71,51 @@ int32_t sub_1454198e0(struct s_1454198e0_0 *a1, struct s_1454198e0_1 *a2)
                 }
                 if (0.0f > v11 || v6 == 0) {
                     v12 = f32_max_x86(as_f32(as_u32(v11) ^ 0x80000000), v11);
+                    v13 = v9 > v12;
                     if (v6 == 0) {
-                        v13 = (uint128_t)as_u32(v10);
+                        v14 = (uint128_t)as_u32(v10);
                     } else {
-                        v13 = v4->f0x142c_32;
+                        v14 = v4->f0x142c_32;
                     }
-                    v14 = f32_min_x86(v12, v9);
-                    v15 = (uint32_t)(v9 > v12) + 1;
+                    v15 = f32_min_x86(v12, v9);
+                    v16 = (uint32_t)v13 + 1;
                 } else {
-                    v13 = v4->f0x142c_32;
-                    v14 = f32_min_x86(v11, v9);
-                    v15 = (uint32_t)(v9 > v11) + 1;
+                    v14 = v4->f0x142c_32;
+                    v15 = f32_min_x86(v11, v9);
+                    v16 = (uint32_t)(v9 > v11) + 1;
                 }
-                v16 = v4->f0x1440_f32;
-                if (as_f32((uint32_t)v13) > as_f32((uint32_t)v5)) {
-                    v17 = insert128(v13, as_u32(as_f32((uint32_t)v13) - as_f32((uint32_t)v5)), 0, 32);
-                } else if (as_f32((uint32_t)v5) > v16) {
-                    v17 = insert128(v5, as_u32(as_f32((uint32_t)v5) - v16), 0, 32);
+                v17 = v4->f0x1440_f32;
+                if (as_f32((uint32_t)v14) > as_f32((uint32_t)v5)) {
+                    v18 = insert128(v14, as_u32(as_f32((uint32_t)v14) - as_f32((uint32_t)v5)), 0, 32);
+                } else if (as_f32((uint32_t)v5) > v17) {
+                    v18 = insert128(v5, as_u32(as_f32((uint32_t)v5) - v17), 0, 32);
                 } else {
-                    v17 = 0;
+                    v18 = 0;
                 }
-                if (0.0f > as_f32((uint32_t)v17) || v6 == 0) {
-                    v18 = as_f32((uint32_t)(v17 ^ u128(0x8000000080000000, 0x8000000080000000)));
-                    v19 = f32_max_x86(v18, as_f32((uint32_t)v17));
+                if (0.0f > as_f32((uint32_t)v18) || v6 == 0) {
+                    v19 = as_f32((uint32_t)(v18 ^ u128(0x8000000080000000, 0x8000000080000000)));
+                    v20 = f32_max_x86(v19, as_f32((uint32_t)v18));
+                    v21 = v15 > v20 ? 3 : v16;
                     if (v6 != 0) {
-                        v16 = v4->f0x1430_f32;
+                        v17 = v4->f0x1430_f32;
                     }
-                    v20 = f32_min_x86(v19, v14);
-                    v21 = v14 > v19 ? 3 : v15;
+                    v22 = f32_min_x86(v20, v15);
                 } else {
-                    v16 = v4->f0x1430_f32;
-                    v20 = f32_min_x86(as_f32((uint32_t)v17), v14);
-                    v21 = v14 > as_f32((uint32_t)v17) ? 3 : v15;
+                    v17 = v4->f0x1430_f32;
+                    v22 = f32_min_x86(as_f32((uint32_t)v18), v15);
+                    v21 = v15 > as_f32((uint32_t)v18) ? 3 : v16;
                 }
-                if (!(v16 > as_f32((uint32_t)v5))) {
-                    v22 = v4->f0x1444_f32;
-                    if (!(as_f32((uint32_t)v5) > v22)) {
-                        v23 = 0.0f;
+                if (!(v17 > as_f32((uint32_t)v5))) {
+                    v23 = v4->f0x1444_f32;
+                    if (!(as_f32((uint32_t)v5) > v23)) {
+                        v24 = 0.0f;
                     } else {
-                        v23 = as_f32((uint32_t)v5) - v22;
+                        v24 = as_f32((uint32_t)v5) - v23;
                     }
                 } else {
-                    v23 = v16 - as_f32((uint32_t)v5);
+                    v24 = v17 - as_f32((uint32_t)v5);
                 }
-                v2 = !(v20 > f32_max_x86(as_f32(as_u32(v23) ^ 0x80000000), v23)) ? v21 : 4;
+                v2 = !(v22 > f32_max_x86(as_f32(as_u32(v24) ^ 0x80000000), v24)) ? v21 : 4;
             }
         }
     }

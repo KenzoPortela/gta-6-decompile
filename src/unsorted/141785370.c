@@ -49,9 +49,9 @@ void sub_141785370(struct s_141785370_0 *a1, struct s_141785370_1 *a2, struct s_
     return;
 }
 
-int32_t sub_141785450(uint64_t a1, void *a2)
+void sub_141785450(uint64_t a1, void *a2)
 {
-    uint32_t v1;
+    uint8_t v1;
 
     if ((uint8_t)a1 == 1) {
         v1 = a1;
@@ -63,7 +63,7 @@ int32_t sub_141785450(uint64_t a1, void *a2)
     }
     *(uint8_t *)a2 = v1;
     *(uint8_t *)(a2 + 1) = a1;
-    return v1;
+    return;
 }
 
 void sub_141785470(struct s_141785470_0 *a1, uint8_t a2, uint8_t a3)

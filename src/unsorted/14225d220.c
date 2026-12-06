@@ -3,7 +3,7 @@
 #include "unsorted/14225d220.h"
 #include "unsorted/14173cac0.h"
 
-void sub_14225d220(void *a1)
+int8_t sub_14225d220(void *a1)
 {
-    sub_14173cb00(a1 + 88); return;
+    return sub_14173cb00(a1 + 88);
 }

@@ -34,7 +34,7 @@ void sub_1440a37a0(void *a1, struct s_1440a37a0_1 *a2)
         }
         v2 = (void *)v2 + ((uint64_t)(v3 >> 13) << 2) + 8;
     }
-    v4 = sub_14405c500(v2, 0x8fac194d, 0);
+    v4 = sub_14405c500(v2, 0x8fac194d, 0, 5);
     v5 = v2->f0x4_32;
     sub_144096c20(&local_20, (v5 >> 11) & 1 ? (uint64_t)v2 + ((uint64_t)(v5 & 0x1f) << 2) + ((uint64_t)((v5 >> 5) & 0x3f) << 2) + 12 : 0, (uint16_t)v4);
     v6 = *(uint64_u *)a1;

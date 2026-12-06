@@ -11,7 +11,7 @@ void *sub_143a21960(void *a1, void *a2, void *a3)
     local_28 = *(uint128_t *)a3;
     v1 = *(ptr_u *)(*(uint64_u *)a2 + 24);
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 13)(v1, &local_28, &local_18)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 13))(v1, &local_28, &local_18)   != 0) {
             *(uint128_t *)a1 = local_18;
             return a1;
         }

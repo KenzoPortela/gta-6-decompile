@@ -5,8 +5,9 @@
 void *sub_145ecf6d0(uint32_t a1, void *a2, uint64_t a3)
 {
     uint32_t v1;
-    uint64_t v2, v3, v5, v6;
+    uint64_t v2, v3, v6, v7;
     uint8_t v4;
+    void *v5;
 
     if (a3 == 0) {
         return NULL;
@@ -20,12 +21,13 @@ void *sub_145ecf6d0(uint32_t a1, void *a2, uint64_t a3)
     if (((v3 == a3) | (v3 == 0)) != 0) {
         v4 = v3 != 0;
     } else {
+        v5 = a2 + 16;
         do {
-            v2 = (uint32_t)(((v2 << 4) + ((uint64_t)a2 + 16) - (uint64_t)a2) >> 4) & v1;
-            v5 = v2 << 4;
-            v6 = *(uint64_u *)(a2 + v5);
-            v4 = v6 != 0;
-        } while (v6 != 0 && v6 != a3);
+            v2 = (uint32_t)(((v2 << 4) + (uint64_t)v5 - (uint64_t)a2) >> 4) & v1;
+            v6 = v2 << 4;
+            v7 = *(uint64_u *)(a2 + v6);
+            v4 = v7 != 0;
+        } while (v7 != 0 && v7 != a3);
     }
     if (v4 != 0) {
         return *(ptr_u *)(a2 + (v2 << 4) + 8);

@@ -42,10 +42,13 @@ void sub_140408cf0(struct class_146404bd0 *a1)
         v4 = *(ptr_u *)&g_1499fcb70;
         v5 = v3 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
-        if ((v3 ^ v6) <= 0x1ffff && (v7 = v4->f0x30_32, (v6 & v7) == v7)) {
-            v8 = (void *)v4->f0x0_64;
-            if (v8 != NULL) {
-                sub_145dedb20(v8 + v5 * v4->f0x8_32, 0);
+        if ((v3 ^ v6) <= 0x1ffff) {
+            v7 = v4->f0x30_32;
+            if ((v6 & v7) == v7) {
+                v8 = (void *)v4->f0x0_64;
+                if (v8 != NULL) {
+                    sub_145dedb20(v8 + v5 * v4->f0x8_32, 0);
+                }
             }
         }
     }

@@ -10,7 +10,7 @@
 #include "unsorted/141b6d2c0.h"
 #include "unsorted/144fb0750.h"
 
-void sub_14234d070(uint64_t a1, struct s_14234d070_1 *a2)
+uint64_t sub_14234d070(uint64_t a1, struct s_14234d070_1 *a2)
 {
     struct s_14234d070_32 *v1, *v3;
     void *v2;
@@ -23,18 +23,17 @@ void sub_14234d070(uint64_t a1, struct s_14234d070_1 *a2)
 
     a2->f0xa8_64 = (uint64_t)&g_146316cb0;
     a2->f0x198_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(((void *)(a2->f0x1a8_64)));
+    sub_144fb0750(a2->f0x1a8_64);
     v1 = (struct s_14234d070_32 *)a2->f0xa0_64;
     if (v1 == NULL) {
-        ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)a2))->dtor(); return;
+        return ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)a2))->dtor();
     }
-    v2 = ((char *)((void *)a2)) + 128;
+    v2 = (void *)a2 + 128;
     local_20 = (uint64_t)v2;
-    v3 = (struct s_14234d070_32 *)a2->f0xa0_64;
+    v3 = (struct s_14234d070_32 *)atomic_cas64((uint64_t)&a2->f0xa0_64, (uint64_t)v1, 0);
     v4 = v1 == v3;
-    a2->f0xa0_64 = v4 ? 0 : (uint64_t)v3;
     if ((uint64_t)v1 != (v4 ? (uint64_t)v1 : (uint64_t)v3)) {
-        ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)a2))->dtor(); return;
+        return ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)a2))->dtor();
     }
     v5 = (struct s_1456c99f0_0 *)v1->f0x18_64;
     if (v5 != NULL) {
@@ -67,5 +66,5 @@ void sub_14234d070(uint64_t a1, struct s_14234d070_1 *a2)
         }
     }
     v1->f0x10_64 = v1->f0x10_64 - 1;
-    ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)a2))->dtor(); return;
+    return ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)a2))->dtor();
 }

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/143ceac10.h"
 #include "unsorted/1401175d0.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/1407c5f70.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/140e5eee0.h"
@@ -35,7 +35,7 @@ uint64_t sub_143ceac90(uint32_t a1, struct s_143ceac90_1 *a2)
 {
     uint64_t v1, v3, v7;
     struct s_143ceac90_33 *v2;
-    struct s_140e5eee0_0 *v4;
+    struct s_140aeb590_16 *v4;
     bool v5;
     uint32_t v6, v8, v9;
 
@@ -45,7 +45,7 @@ uint64_t sub_143ceac90(uint32_t a1, struct s_143ceac90_1 *a2)
     }
     v2 = (struct s_143ceac90_33 *)sub_143cdba00(*(uint64_u *)(a2->f0x0_64 + 16), a2->f0x8_64);
     v3 = *(uint64_u *)(a2->f0x0_64 + 16);
-    v4 = (struct s_140e5eee0_0 *)sub_140aeb590(0, (uint32_t)v1, ((uint32_t)v3 & 3) != 1 ? v3 & 0xfffffffffffffff8 : (uint64_t)&g_14abc4750);
+    v4 = (struct s_140aeb590_16 *)sub_140aeb590(0, (uint32_t)v1, ((uint32_t)v3 & 3) != 1 ? v3 & 0xfffffffffffffff8 : (uint64_t)&g_14abc4750);
     v5 = v4 == NULL;
     if (v5) {
         v6 = 0xffffffff;

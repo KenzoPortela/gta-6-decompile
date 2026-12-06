@@ -200,7 +200,7 @@
 #include "unsorted/145ca2cc0.h"
 #include "unsorted/145ca2d10.h"
 
-void sub_142320160(void)
+uint64_t sub_142320160(void)
 {
     uint64_t v1, v4, v5;
     uint32_t v2, v3;
@@ -242,7 +242,7 @@ void sub_142320160(void)
     if ((*(uint64_u *)&g_1474fa6d0 | *(uint64_u *)&g_1474fa6c0) == 0) {
         v3 = *(uint32_u *)&g_1474fa6b8;
     } else {
-        v3 = (uint32_t)((fn_t)*(uint64_u *)&g_1474fa6d8)(&g_1474fa6c0);
+        v3 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_1474fa6d8))(&g_1474fa6c0);
     }
     *(uint8_t *)&g_1474fa6e0 = (uint8_t)sub_1409d3e70(v3 + v2, 0);
     atexit(sub_1423222b0);
@@ -414,7 +414,7 @@ void sub_142320160(void)
     *(ptr_u *)&g_1474fac48 = (void *)&g_1474fac30;
     *(ptr_u *)&g_1474fac38 = (void *)&g_1474fac20;
     *(ptr_u *)&g_14abce390 = (void *)&g_1474fac40;
-    sub_1451d17a0(((struct s_140031a00_35 *)(&g_1474fac50)));
+    sub_1451d17a0(&g_1474fac50);
     v5 = *(uint64_u *)&g_14abce390;
     *(uint64_u *)&g_1474fb800 = 0;
     *(uint64_u *)&g_1474fb8a0 = 0;
@@ -841,5 +841,5 @@ void sub_142320160(void)
     *(ptr_u *)&g_1474fc200 = (void *)&g_1474fc1e8;
     *(ptr_u *)&g_14abce390 = (void *)&g_1474fc228;
     *(ptr_u *)&g_1474fc220 = (void *)&g_1474fc208;
-    return;
+    return (uint64_t)&g_1474fc218;
 }

@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_144de9760_0 s_1418e92d0_0
-#define s_144de98b0_0 s_14022ee00_32
+#define s_144de98b0_0 s_14022ee00_16
 #define s_144de9f00_0 s_1400847e0_1
 #define s_144dea0f0_0 s_140064f50_34
 #define s_144dea7a0_0 s_140040ec0_34
@@ -24,7 +24,7 @@ struct s_144dea280_0 {
 _Static_assert(sizeof(struct s_144dea280_0) == 157968, "");
 
 struct s_14008e140_35;
-struct s_14022ee00_32;
+struct s_14022ee00_16;
 struct s_1400847e0_1;
 struct s_140064f50_34;
 struct s_144dea280_0;
@@ -43,7 +43,7 @@ extern const uint8_t g_14676d934[];
 extern const uint8_t g_14676d94c[];
 extern const uint8_t g_14676d964[];
 
-int32_t sub_144de9760(struct s_144de9760_0 *a1, void *a2, void *a3, int32_t a4, uint32_t a5, uint8_t a6);
+void sub_144de9760(struct s_144de9760_0 *a1, void *a2, void *a3, int32_t a4, uint32_t a5, uint8_t a6);
 int32_t sub_144de98b0(struct s_144de98b0_0 *a1, void *a2, void *a3, void *a4, uint64_t a5, uint32_t a6, uint32_t a7);
 int8_t sub_144de9f00(struct s_144de9f00_0 *a1);
 void sub_144dea0f0(struct s_144dea0f0_0 *a1, void *a2, void *a3, int32_t a4);

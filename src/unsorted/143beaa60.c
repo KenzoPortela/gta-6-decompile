@@ -6,9 +6,10 @@
 
 void sub_143beaa60(struct s_143beaa60_0 *a1)
 {
-    uint32_t v1, v11;
-    void *v2, *v9, *v10;
-    uint64_t v3, v4, v5, v6, v7, v8, v12;
+    uint32_t v1, v12;
+    void *v2, *v10, *v11;
+    uint64_t v3, v4, v5, v7, v8, v9, v13;
+    float v6;
 
     a1->f0x24_32 = 0;
     v1 = a1->f0xc_32;
@@ -32,19 +33,20 @@ void sub_143beaa60(struct s_143beaa60_0 *a1)
         a1->f0x20_32 = v1;
     }
     memcpy(a1->f0x28_64, v2, v3);
+    v6 = (float)(int32_t)v1 * 3.0517578e-5f;
     a1->f0x24_32 = v1;
-    v6 = 0;
+    v7 = 0;
     do {
-        v7 = *(uint64_u *)&g_146df5b88;
-        v8 = (uint64_t)(uint32_t)v7 * 0x5cdcfaa7 + (v7 >> 32);
-        *(uint64_u *)&g_146df5b88 = v8;
-        v9 = (void *)a1->f0x28_64;
-        v10 = v9 + (v6 << 2);
-        v11 = *(uint32_u *)v10;
-        v12 = (uint64_t)f32_to_i32_trunc((float)(int32_t)v1 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v8 & 0x7fff)) << 2;
-        *(uint32_u *)v10 = *(uint32_u *)(v9 + v12);
-        v6 = v6 + 1;
-        *(uint32_u *)(a1->f0x28_64 + v12) = v11;
-    } while (v1 != v6);
+        v8 = *(uint64_u *)&g_146df5b88;
+        v9 = (uint64_t)(uint32_t)v8 * 0x5cdcfaa7 + (v8 >> 32);
+        *(uint64_u *)&g_146df5b88 = v9;
+        v10 = (void *)a1->f0x28_64;
+        v11 = v10 + (v7 << 2);
+        v12 = *(uint32_u *)v11;
+        v13 = (uint64_t)f32_to_i32_trunc(v6 * (float)(int32_t)((uint32_t)v9 & 0x7fff)) << 2;
+        *(uint32_u *)v11 = *(uint32_u *)(v10 + v13);
+        v7 = v7 + 1;
+        *(uint32_u *)(a1->f0x28_64 + v13) = v12;
+    } while (v1 != v7);
     return;
 }

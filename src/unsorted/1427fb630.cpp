@@ -3,10 +3,13 @@
 #include "unsorted/1427fb630.h"
 #include "unsorted/14000aa70.h"
 
-void class_1462f94e0::vf11()
+uint64_t class_1462f94e0::vf11()
 {
-    if ((uint8_t)this->vt->vf10(this)   == 0) {
-        return;
+    uint64_t v1;
+
+    v1 = this->vt->vf10(this);
+    if ((uint8_t)v1 == 0) {
+        return v1;
     }
-    this->vt->vf15(this); return;
+    return this->vt->vf15(this);
 }

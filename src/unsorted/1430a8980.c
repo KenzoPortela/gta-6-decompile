@@ -2,11 +2,11 @@
 #include "imports.h"
 #include "unsorted/1430a8980.h"
 
-uint128_t sub_1430a8980(struct s_1430a8980_0 *a1, void *a2)
+void sub_1430a8980(struct s_1430a8980_0 *a1, void *a2)
 {
     uint32_t v1, v8, v14;
     float v2, v3, v5, v9, v10, v12, v15, v16, v18;
-    uint128_t v4, v6, v7, v11, v13, v17, v19, v20, v21;
+    uint128_t v4, v6, v7, v11, v13, v17, v19, v20;
 
     v1 = a1->f0x868_32;
     v2 = a1->f0x7a8_f32 - a1->f0x798_f32;
@@ -49,7 +49,6 @@ uint128_t sub_1430a8980(struct s_1430a8980_0 *a1, void *a2)
         v20 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v19)), u128(0xc0c90fdbc0c90fdb, 0xc0c90fdbc0c90fdb), u128(0x40c90fdb40c90fdb, 0x40c90fdb40c90fdb));
         v19 = insert128(v20, as_u32(as_f32((uint32_t)v20) + as_f32((uint32_t)v19)), 0, 32);
     }
-    v21 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v19, v13, 0, 4, 2, 3), v6, 0, 1, 4, 3), v19, 0, 1, 2, 4);
-    *(uint128_t *)a2 = v21;
-    return v21;
+    *(uint128_t *)a2 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v19, v13, 0, 4, 2, 3), v6, 0, 1, 4, 3), v19, 0, 1, 2, 4);
+    return;
 }

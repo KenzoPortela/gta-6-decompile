@@ -22,7 +22,7 @@ int8_t class_1464f7f10::vf4(struct s_14004dc20_0 *a2)
         v3 = (struct s_140638e20_33 *)sub_144da10f0(v2);
         if (v3 != NULL) {
             v4 = sub_140638e80(v2);
-            v5 = sub_144f3ea40(((struct s_14019bd30_0 *)(v3->f0x650_64)), 161);
+            v5 = sub_144f3ea40(((struct class_146628a10 *)(v3->f0x650_64)), 161);
             return (v5 != 0) | (uint8_t)v4;
         }
     }

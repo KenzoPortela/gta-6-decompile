@@ -44,22 +44,22 @@ void sub_144f3d510(struct s_144f3d510_0 *a1, struct s_1400b2080_3 *a2, struct s_
                     if (v5 >= 2) {
                         v8 = (void *)v6 + 314;
                         v9 = 1;
-                        do {
+                        for (;;) {
                             v10 = *(uint16_u *)v8;
-                            if (((uint8_t)v10 & 0x10) == 0) {
-                                v11 = (uint64_t)v6 + v9 * 176 - 37;
-                                *(uint8_t *)v11 = *(uint8_t *)v11 & 0xbf;
-                                break;
-                            }
+                            if (((uint8_t)v10 & 0x10) == 0) break;
                             v9 = v9 + 1;
-                            *(uint16_u *)v8 = v10 | 0x4000;
+                            *(uint16_u *)v8 = (uint32_t)v10 | 0x4000;
+                            if (v5 == v9) goto L_b3;
                             v8 = v8 + 176;
-                        } while (v5 != v9);
+                        }
+                        v11 = (uint64_t)v6 + v9 * 176 - 37;
+                        *(uint8_t *)v11 = *(uint8_t *)v11 & 0xbf;
                     }
                 }
             }
         }
     }
+L_b3:
     sub_144f3d810(local_78, v1);
     v12 = *(uint32_u *)&local_78[8];
     if (v12 < 1) {

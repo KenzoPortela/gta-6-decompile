@@ -52,7 +52,7 @@ int32_t sub_143c37760(uint32_t a1, uint32_t a2, uint32_t a3, void *a4)
         sub_141b8fd10(local_188, a2, &local_24c);
         v3 = VCALL(v1, 1)(v1, 0x27acc35b);
         v4 = VCALL(v1, 1)(v1, 0x9fde1ac6);
-        if ((uint8_t)VCALL(v1, 1)(v1, 0xe63a0d71)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0xe63a0d71)   == 0) {
             if ((uint8_t)v3 == 0) {
                 *(uint32_u *)local_188 = 2;
                 sub_144ea79f0(v1, local_1c8);

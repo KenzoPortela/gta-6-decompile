@@ -43,10 +43,10 @@ int32_t sub_1406699b0(struct s_1406699b0_0 *a1, void *a2, uint64_t a3)
     }
     v8 = v6 + v3;
     *(uint16_u *)v6 = v4;
-    if (__builtin_expect(!!((uint16_t)a3 == 16), 1)) {
+    if ((uint16_t)a3 == 16) {
         *(uint128_u *)v8 = *(uint128_u *)a2;
     } else if ((uint16_t)a3 != 8) {
-        if (__builtin_expect(!!((uint16_t)a3 == 32), 0)) {
+        if ((uint16_t)a3 == 32) {
             *(v256_u *)v8 = *(v256_u *)a2;
         } else {
             memcpy(v8, a2, a3);
@@ -78,7 +78,7 @@ void sub_140669b00(struct s_140669b00_0 *a1, void *a2, int64_t a3, void *a4, uin
     *(uint64_u *)a2 = v3;
     v4 = v2 >> 32;
     v5 = v3 >> 32;
-    if (__builtin_expect(!!((((uint32_t)v3 == (uint32_t)v2) | (v5 != (uint64_t)v4)) == 0), 0)) {
+    if ((((uint32_t)v3 == (uint32_t)v2) | (v5 != (uint64_t)v4)) == 0) {
         *(uint64_u *)a4 = 0;
         *(uint8_t *)v1 = 0;
     } else {

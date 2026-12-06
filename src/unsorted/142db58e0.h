@@ -32,7 +32,6 @@ _Static_assert(sizeof(struct s_142db5b40_33) == 1593, "");
 struct class_146377e70;
 struct s_142db5b40_0;
 
-int32_t class_146377e70__vf5(struct class_146377e70 *self, uint8_t a2);
 void sub_142db5b40(struct s_142db5b40_0 *a1);
 void sub_142db5b90(uint64_t a1);
 int8_t sub_142db5bc0(struct class_146377e70 *a1, uint8_t a2);

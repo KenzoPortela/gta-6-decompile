@@ -7,9 +7,9 @@
 #include "unsorted/145098920.h"
 #include "unsorted/145098940.h"
 
-void sub_1405399f0(void)
+uint64_t sub_1405399f0(void)
 {
-    ((struct class_1463cddf0 *)(*(uint64_u *)&g_1493f3648))->sub_140539a00(); return;
+    return ((struct class_1463cddf0 *)(*(uint64_u *)&g_1493f3648))->sub_140539a00();
 }
 
 uint64_t class_1463cddf0::sub_140539a00()

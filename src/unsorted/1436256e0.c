@@ -13,7 +13,7 @@
 
 uint64_t sub_1436256e0(struct s_1436256e0_0 *a1)
 {
-    uint32_t v1;
+    uint32_t v1, v5;
     struct s_1436256e0_32 *v2;
     struct s_1436256e0_33 *v3;
     struct s_14142cd10_0 *v4;
@@ -34,8 +34,9 @@ uint64_t sub_1436256e0(struct s_1436256e0_0 *a1)
     }
     v4 = (struct s_14142cd10_0 *)sub_144d9f7c0(v1);
     if (v4 != NULL) {
+        v5 = ((uint64_t)v1 & 0xffffffffffffff00) | 1;
         if ((uint8_t)sub_144eea720(v4, 1, 0) != 0) {
-            return (uint32_t)(((uint64_t)v1 & 0xffffffffffffff00) | 1);
+            return v5;
         }
         return sub_144e63790(v4, 1);
     }

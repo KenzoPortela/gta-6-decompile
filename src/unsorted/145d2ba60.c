@@ -14,7 +14,7 @@ void sub_145d2ba60(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
     struct s_145d2ba60_33 *v6;
 
     v1 = (struct s_145d2ba60_34 *)a5;
-    v2 = (uint32_t)VCALL(v1, 66)(v1);
+    v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 66))(v1);
     v3 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);
     if (v1->f0x30_8 != 3) {
         v4 = 0x3dcccccd;

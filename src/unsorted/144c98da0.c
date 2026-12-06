@@ -25,9 +25,9 @@ void sub_144c98da0(struct s_144c98da0_0 *a1)
         return;
     }
     v4 = (void *)v2->f0x8_64;
-    v5 = v4;
+    v5 = v4 + ((uint64_t)v3 << 3);
     do {
-        v6 = *(ptr_u *)v5;
+        v6 = *(ptr_u *)v4;
         v7 = VCALL(v6, 4)(v6);
         v8 = sub_144f93d60(v1->f0x24_32, v1->f0x28_64, (uint32_t)v7);
         v9 = (void *)v1->f0x28_64;
@@ -64,7 +64,7 @@ void sub_144c98da0(struct s_144c98da0_0 *a1)
             v1->f0x24_32 = v1->f0x24_32 - (uint32_t)(((uint64_t)v17 - (uint64_t)v11) >> 3);
         }
     continue_b17:
-        v5 = v5 + 8;
-    } while ((uint64_t)v5 != (uint64_t)v4 + ((uint64_t)v3 << 3));
+        v4 = v4 + 8;
+    } while (v4 != v5);
     sub_140f139d0(v1); return;
 }

@@ -12,11 +12,11 @@
 void sub_1456bd9f0(struct s_1456bd9f0_0 *a1, struct s_1456bd9f0_1 *a2)
 {
     struct s_1456bd9f0_32 *v1;
-    uint32_t v2, v3, v8, v9;
-    void *v4, *v10;
-    uint64_t v5;
-    struct class_1462b03e0 *v6;
-    uint128_t v7;
+    uint32_t v2, v3, v9, v10;
+    void *v4, *v11;
+    uint64_t v5, v6;
+    struct class_1462b03e0 *v7;
+    uint128_t v8;
     uint8_t local_f0[184];
 
     a1->f0x121_8 = 1;
@@ -33,31 +33,32 @@ void sub_1456bd9f0(struct s_1456bd9f0_0 *a1, struct s_1456bd9f0_1 *a2)
     v3 = v1->f0x14_32;
     if (v3 != 0) {
         v4 = (void *)v1->f0x18_64;
-        v5 = 0;
+        v5 = (uint64_t)v3 << 2;
+        v6 = 0;
         do {
-            sub_140410be0(*(uint32_u *)(((char *)(v4)) + v5), 1, 3, 1, 1);
-            v5 = v5 + 4;
-        } while ((uint64_t)v3 << 2 != v5);
+            sub_140410be0(*(uint32_u *)(v4 + v6), 1, 3, 1, 1);
+            v6 = v6 + 4;
+        } while (v5 != v6);
         v1 = (struct s_1456bd9f0_32 *)a2->f0x10_64;
     }
-    v6 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
-    if (v6 != NULL) {
-        v7 = *(uint128_u *)(((char *)((void *)v1)) + 80);
-        v8 = v1->f0xc_32;
-        v9 = *(uint32_u *)(a2->f0x8_64 + 20);
+    v7 = *(ptr_u *)&g_14ab7f658;
+    if (v7 != NULL) {
+        v8 = *(uint128_u *)((void *)v1 + 80);
+        v9 = v1->f0xc_32;
+        v10 = *(uint32_u *)(a2->f0x8_64 + 20);
         ((struct class_146209880 *)((struct class_146209880 *)local_f0))->ctor();
         *(ptr_u *)local_f0 = (void *)&g_14632cc40;
-        *(uint32_u *)&local_f0[160] = v9;
-        *(uint32_u *)&local_f0[164] = v8;
-        *(uint128_u *)&local_f0[168] = v7;
+        *(uint32_u *)&local_f0[160] = v10;
+        *(uint32_u *)&local_f0[164] = v9;
+        *(uint128_u *)&local_f0[168] = v8;
         *(uint32_u *)&local_f0[16] = 519;
-        v6->vt->vf1(v6, local_f0, 0);
-        class_146209880__dtor((struct class_146209880 *)local_f0);
+        v7->vt->vf1(v7, local_f0, 0);
+        ((struct class_146209880 *)((struct class_146209880 *)local_f0))->dtor();
         v1 = (struct s_1456bd9f0_32 *)a2->f0x10_64;
     }
-    v10 = (void *)v1->f0x48_64;
-    if (v10 != NULL) {
-        sub_143c40c50(*(uint32_u *)(a2->f0x8_64 + 20), v10);
+    v11 = (void *)v1->f0x48_64;
+    if (v11 != NULL) {
+        sub_143c40c50(*(uint32_u *)(a2->f0x8_64 + 20), v11);
     }
     return;
 }

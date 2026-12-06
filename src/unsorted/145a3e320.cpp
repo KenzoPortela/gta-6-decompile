@@ -19,13 +19,13 @@ struct class_146559880 *class_146559880::ctor()
     v256_t v1;
 
     v1 = *(v256_t *)&g_146179060;
-    this->vt = ((struct class_146559880_vtbl *)((void *)&g_146559880));
-    *(v256_u *)(((char *)((void *)this)) + 8) = v1;
-    *(uint64_u *)(((char *)((void *)this)) + 40) = 0x3f800000;
-    *(uint64_u *)(((char *)((void *)this)) + 48) = 0x3f4ccccd3f800000;
+    this->vt = (void *)&g_146559880;
+    *(v256_u *)((void *)this + 8) = v1;
+    *(uint64_u *)((void *)this + 40) = 0x3f800000;
+    *(uint64_u *)((void *)this + 48) = 0x3f4ccccd3f800000;
     this->f0x38_64 = 0x3f4ccccd3f800000;
     this->f0x40_32 = 0x3f800000;
-    sub_141667420(((char *)((void *)this)) + 68);
-    sub_145a3e390(((char *)((void *)this)) + 84);
+    sub_141667420((void *)this + 68);
+    sub_145a3e390((void *)this + 84);
     return this;
 }

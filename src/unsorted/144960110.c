@@ -1,15 +1,19 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/144960110.h"
+#include "unsorted/140035fd0.h"
 #include "unsorted/1401175d0.h"
 
-void sub_144960110(struct s_144960110_0 *a1, float a2)
+struct s_144960110_16 *sub_144960110(struct s_144960110_0 *a1, float a2)
 {
-    *(float_u *)(a1->f0x40_64 + 60) = a2;
-    return;
+    struct s_144960110_16 *v1;
+
+    v1 = (struct s_144960110_16 *)a1->f0x40_64;
+    v1->f0x3c_32 = as_u32(a2);
+    return v1;
 }
 
-void sub_144960120(void *a1)
+struct s_144960110_16 *sub_144960120(void *a1)
 {
     struct s_144960120_32 *v1;
     uint64_t v2, v4, v5;
@@ -29,6 +33,5 @@ void sub_144960120(void *a1)
             v3 = (struct s_144960120_33 *)local_8;
         }
     }
-    sub_144960110(v3->f0x10_64, v1->f0x8_32);
-    return;
+    return (struct s_144960110_16 *)sub_144960110(v3->f0x10_64, v1->f0x8_32);
 }

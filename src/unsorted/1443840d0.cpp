@@ -13,6 +13,6 @@ int8_t class_1465e6a80::vf23()
     v1 = (void *)this->f0x30_64;
     v2 = VCALL(v1, 23)(v1);
     v3 = (struct class_1465e6a80 *)this->f0x38_64;
-    v4 = (uint8_t)v3->vt->vf23(v3)   | (uint8_t)v2;
+    v4 = ((uint8_t (*)(FD_ANYARGS))v3->vt->vf23)(v3)   | (uint8_t)v2;
     return v4;
 }

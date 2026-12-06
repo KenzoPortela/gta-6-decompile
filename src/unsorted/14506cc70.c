@@ -29,10 +29,12 @@ int32_t sub_14506cc70(uint8_t a1, uint32_t a2)
     }
     v3 = *(ptr_u *)&g_149c60e30;
     v4 = a1;
-    if ((int32_t)v3->f0x18_32 > v4 && (*(uint32_u *)v3->f0x40_64 >> ((uint32_t)v4 & 0x1f)) & 1) {
-        v5 = (void *)v3->f0x10_64;
-        if (v5 != NULL) {
-            v2 = *(uint16_u *)(*(uint64_u *)(v5 + a1 * v3->f0x28_64 + 16) + ((int64_t)(int32_t)a2 << 1));
+    if ((int32_t)v3->f0x18_32 > v4) {
+        if ((*(uint32_u *)v3->f0x40_64 >> ((uint32_t)v4 & 0x1f)) & 1) {
+            v5 = (void *)v3->f0x10_64;
+            if (v5 != NULL) {
+                v2 = *(uint16_u *)(*(uint64_u *)(v5 + a1 * v3->f0x28_64 + 16) + ((int64_t)(int32_t)a2 << 1));
+            }
         }
     }
     sub_144d9dab0(&g_14aa283a0);

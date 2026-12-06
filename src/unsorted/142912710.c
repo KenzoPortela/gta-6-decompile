@@ -5,7 +5,7 @@
 #include "unsorted/1400fb430.h"
 #include "unsorted/1428df390.h"
 
-uint64_t sub_142912710(uint32_t a1)
+void sub_142912710(uint32_t a1)
 {
     uint32_t v1, v3;
     int64_t v2, v4, v6, v7, v8, v13, v14;
@@ -24,11 +24,10 @@ uint64_t sub_142912710(uint32_t a1)
             pause();
             v2 = *(uint64_u *)&g_14ab76158;
         } else {
-            v4 = *(uint64_u *)&g_14ab76158;
+            v4 = atomic_cas64((uint64_t)&g_14ab76158, (uint64_t)v2, (uint64_t)(v2 + -4294967296));
             v5 = v2 == v4;
-            *(uint64_u *)&g_14ab76158 = v5 ? v2 + -4294967296 : v4;
             v6 = v5 ? v2 : v4;
-            if (v2 == v6) goto L_1429127e4;
+            if (v2 == v6) goto L_b14;
             v2 = v6;
         }
         v3 = v3 - 1;
@@ -37,9 +36,8 @@ uint64_t sub_142912710(uint32_t a1)
     local_40 = v7;
     for (;;) {
         if (v7 > 4294967295) {
-            v8 = *(uint64_u *)&g_14ab76158;
+            v8 = atomic_cas64((uint64_t)&g_14ab76158, (uint64_t)v7, (uint64_t)(v7 + -4294967296));
             v9 = v7 == v8;
-            *(uint64_u *)&g_14ab76158 = v9 ? v7 + -4294967296 : v8;
             v7 = v9 ? v7 : v8;
             if (local_40 == (uint64_t)v7) break;
             local_40 = v7;
@@ -48,7 +46,7 @@ uint64_t sub_142912710(uint32_t a1)
             v7 = local_40;
         }
     }
-L_1429127e4:
+L_b14:
     v10 = *(uint16_u *)&g_14ab76150;
     if (v10 != 0) {
         v11 = (void *)(((uint32_t)((uint64_t)v10 * 5) << 4) + *(uint64_u *)&g_14ab76148 - 80);
@@ -64,17 +62,15 @@ L_b21:
     local_40 = v13;
     for (;;) {
         if (v13 < 0) {
-            v13 = sub_1400062d0(&g_14ab76158, 1, &local_40);
-            if ((uint8_t)v13 != 0) break;
+            if ((uint8_t)sub_1400062d0(&g_14ab76158, 1, &local_40) != 0) break;
             v13 = local_40;
         } else {
-            v14 = *(uint64_u *)&g_14ab76158;
+            v14 = atomic_cas64((uint64_t)&g_14ab76158, (uint64_t)v13, (uint64_t)(v13 + 4294967296));
             v15 = v13 == v14;
-            *(uint64_u *)&g_14ab76158 = v15 ? v13 + 4294967296 : v14;
             v13 = v15 ? v13 : v14;
             if (local_40 == (uint64_t)v13) break;
             local_40 = v13;
         }
     }
-    return v13;
+    return;
 }

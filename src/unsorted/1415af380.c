@@ -62,7 +62,7 @@ void sub_1415af420(struct s_1415af420_0 *a1)
 {
     void *v1, *v3, *v8, *v11, *v13;
     int32_t v2, v9, v12;
-    uint64_t v4, v7, v10, v15;
+    uint64_t v4, v7, v10, v15, v16;
     struct s_1415af420_32 *v5;
     uint32_t v6;
     int64_t v14;
@@ -128,11 +128,12 @@ void sub_1415af420(struct s_1415af420_0 *a1)
     } while (v5 != NULL);
     sub_144d9dab0(v1);
     if (v6 != 0) {
-        v15 = 0;
+        v15 = (uint64_t)v6 << 2;
+        v16 = 0;
         do {
-            sub_1415af5c0(a1, *(uint32_u *)(v8 + v15));
-            v15 = v15 + 4;
-        } while ((uint64_t)v6 << 2 != v15);
+            sub_1415af5c0(a1, *(uint32_u *)(v8 + v16));
+            v16 = v16 + 4;
+        } while (v15 != v16);
     }
     if (v8 == NULL) {
         return;

@@ -5,7 +5,7 @@
 #include "unsorted/14031f560.h"
 #include "unsorted/1413fe380.h"
 
-void sub_1413fe290(struct s_1413fe290_0 *a1)
+uint64_t sub_1413fe290(struct s_1413fe290_0 *a1)
 {
     struct s_1413fe290_32 *v1;
     uint64_t v2, v3, v4, v5, v6, v7, v8, v9;
@@ -33,10 +33,9 @@ void sub_1413fe290(struct s_1413fe290_0 *a1)
         v8 = (uint64_t)&local_10 - v7;
         if (((v8 > 0xffffff) | ((uint64_t)&local_10 < v7)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v8 >> 9)) = 1;
-            v6 = local_10;
         }
     }
-    v9 = sub_1413fe380(v3 + 8, v6);
+    v9 = sub_1413fe380(v3 + 8);
     *(uint64_u *)a1->f0x8_64 = v9;
-    return;
+    return v9;
 }

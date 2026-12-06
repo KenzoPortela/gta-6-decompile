@@ -101,7 +101,7 @@ struct s_1403b1680_0;
 #define s_1403b1680_1 class_1462e68f0
 struct class_1462e68f0;
 
-uint64_t sub_1403b1680(struct s_1403b1680_0 *a1, struct s_1403b1680_1 *a2, uint8_t a3, uint32_t a4, uint8_t a5, uint8_t a6, uint64_t a7);
+void sub_1403b1680(struct s_1403b1680_0 *a1, struct s_1403b1680_1 *a2, uint8_t a3, uint32_t a4, uint8_t a5, uint8_t a6, uint64_t a7);
 
 #ifdef __cplusplus
 }

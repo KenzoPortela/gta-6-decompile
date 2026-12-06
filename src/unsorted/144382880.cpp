@@ -19,7 +19,7 @@ int8_t class_1465e6290::vf17()
     v6 = (v4 & 0xffffffffffffff00) | v5;
     if (this->f0x48_8 == 2) {
         v7 = (struct class_1465e96e0 *)this->f0x40_64;
-        v6 = ((uint64_t)v6 & 0xffffffffffffff00) | (v5 | (uint8_t)v7->vt->vf25(v7));
+        v6 = ((uint64_t)v6 & 0xffffffffffffff00) | (v5 | ((uint8_t (*)(FD_ANYARGS))v7->vt->vf25)(v7));
     }
     return v6;
 }

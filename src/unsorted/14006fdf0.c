@@ -19,7 +19,7 @@ void sub_14006fdf0(struct s_14006fdf0_0 *a1)
     if ((uint8_t)v2 != 0 && (*(uint8_t *)(v1 + 55) & 1) == 0) {
         v3 = *(uint8_t *)(v1 + 232) & 1;
     }
-    if ((uint8_t)VCALL(a1, 5)(a1)   == 0 || v3 != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1)   == 0 || v3 != 0) {
         sub_144ecd1f0(a1); return;
     }
     return;

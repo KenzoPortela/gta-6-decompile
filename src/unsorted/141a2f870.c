@@ -146,9 +146,9 @@ void sub_141a2fbc0(struct s_140993770_0 *a1)
     return;
 }
 
-uint128_t sub_141a2fbd0(void *a1)
+void sub_141a2fbd0(void *a1)
 {
     *(uint64_u *)a1 = 0xbf800000bf800000;
     *(uint64_u *)(a1 + 8) = 0xbf800000bf800000;
-    return u128(0xbf800000bf800000, 0xbf800000bf800000);
+    return;
 }

@@ -35,10 +35,10 @@ void sub_145bb73a0(struct s_145bb73a0_0 *a1, void *a2, struct s_145bb73a0_2 *a3,
             v3 = (uint64_t)local_448;
             for (;;) {
                 if ((uint32_t)_stricmp(local_548, v3) == 0) goto continue_b8;
+                v3 = v3 + 256;
                 v4 = *(uint64_u *)&local_6a8[56];
                 *(uint64_u *)&local_6a8[56] = v4 - 1;
                 if (v4 == 1) break;
-                v3 = v3 + 256;
             }
         }
         v5 = (void *)sub_140968480(local_548, 1);
@@ -55,7 +55,7 @@ void sub_145bb73a0(struct s_145bb73a0_0 *a1, void *a2, struct s_145bb73a0_2 *a3,
                     } else {
                         ((fn_t)v8)(v7, local_660, *(uint64_u *)&local_6a8[64]);
                     }
-                } while ((uint8_t)VCALL(v5, 37)(v5, *(uint64_u *)&local_6a8[56], local_660)   != 0);
+                } while (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 37))(v5, *(uint64_u *)&local_6a8[56], local_660)   != 0);
                 VCALL(v5, 38)(v5, *(uint64_u *)&local_6a8[56]);
             }
         }

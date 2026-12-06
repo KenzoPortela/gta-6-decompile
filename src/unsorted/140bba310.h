@@ -27,7 +27,7 @@ struct s_140bba310_2;
 
 extern const uint8_t g_146562ec0[];
 
-void sub_140bba310(struct s_140bba310_0 *a1, uint32_t a2, struct s_140bba310_2 *a3);
+uint64_t sub_140bba310(struct s_140bba310_0 *a1, uint32_t a2, struct s_140bba310_2 *a3);
 
 #ifdef __cplusplus
 }

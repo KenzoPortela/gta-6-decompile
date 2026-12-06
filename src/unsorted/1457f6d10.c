@@ -4,9 +4,9 @@
 #include "unsorted/1411b29b0.h"
 #include "unsorted/141691570.h"
 
-void sub_1457f6d10(struct class_14662f2f0 *a1)
+uint64_t sub_1457f6d10(struct class_14662f2f0 *a1)
 {
-    sub_1411b37f0(class_14662f2f0__vf33(a1), a1); return;
+    return sub_1411b37f0(class_14662f2f0__vf33(a1), a1);
 }
 
 uint64_t class_14662f2f0__vf33(struct class_14662f2f0 *self)

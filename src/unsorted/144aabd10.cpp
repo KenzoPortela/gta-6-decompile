@@ -26,13 +26,13 @@ void sub_144aabd10(void *a1, struct s_144aabd10_1 *a2)
         *(uint32_u *)a1 = 0;
         return;
     }
-    v3 = (struct s_144aabd10_32 *)sub_140d35050(((struct s_1404372d0_0 *)(local_50)));
+    v3 = (struct s_144aabd10_32 *)sub_140d35050(local_50);
     if (v3 != NULL) {
         v4 = (struct s_144e68240_0 *)sub_144e68150(v3->f0x9c_32);
         if (v4 != NULL) {
             ((struct class_1463e2020 *)((struct class_1463e2020 *)local_50))->ctor_69();
-            if ((uint8_t)sub_144e68240(v4, ((struct s_144e68240_1 *)(local_50))) != 0) {
-                sub_1432ea830(((void *)(*(uint64_u *)&local_50[32])), a1);
+            if ((uint8_t)sub_144e68240(v4, local_50) != 0) {
+                sub_1432ea830(*(uint64_u *)&local_50[32], a1);
                 return;
             }
         }

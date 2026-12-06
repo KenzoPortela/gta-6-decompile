@@ -103,7 +103,7 @@ L_b10:
         if ((uint8_t)sub_144ea88c0(&local_78, &local_88, &local_98, &local_a8) == 0) {
             return 0;
         }
-        if ((uint8_t)VCALL(v17, 8)(v17, &local_d8, &local_98, &local_a8)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v17, 8))(v17, &local_d8, &local_98, &local_a8)   == 0) {
             return 0;
         }
     }

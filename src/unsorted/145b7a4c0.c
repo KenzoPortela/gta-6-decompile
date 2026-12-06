@@ -21,7 +21,7 @@ void sub_145b7a500(struct s_145b7a500_0 *a1)
 {
     uint16_t v1;
     void *v2, *v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     v1 = a1->f0xa_16;
     v2 = (void *)a1->f0x0_64;
@@ -30,9 +30,10 @@ void sub_145b7a500(struct s_145b7a500_0 *a1)
         v4 = (uint64_t)((uint32_t)v1 << 5) * 5;
         for (;;) {
             VCALL(v3, 0)(v3, 0);
-            if (v4 == 160) break;
             v3 = v3 + 160;
-            v4 = v4 - 160;
+            v5 = v4 - 160;
+            if (v4 == 160) break;
+            v4 = v5;
         }
     }
     if (v2 != NULL) {

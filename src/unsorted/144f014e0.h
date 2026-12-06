@@ -223,7 +223,7 @@ int32_t sub_144f015d0(uint32_t a1, void *a2);
 void sub_144f016e0(uint32_t a1, void *a2, struct s_144f016e0_2 *a3);
 uint64_t sub_144f018d0(struct s_144f018d0_0 *a1, uint8_t a2, struct s_144f018d0_2 *a3, uint8_t a4);
 void *sub_144f01ca0(void *a1);
-uint128_t sub_144f01cb0(void *a1, void *a2);
+void sub_144f01cb0(void *a1, void *a2);
 void sub_144f01cd0(void *a1, void *a2, uint64_t a3);
 
 #ifdef __cplusplus

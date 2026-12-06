@@ -29,11 +29,11 @@ int32_t class_146610790::vf4(struct s_14004dc20_0 *a2)
     if (v3 == NULL) {
         return 0;
     }
-    v4 = (struct s_14440b3f0_34 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v3->f0x668_64)), 61);
+    v4 = (struct s_14440b3f0_34 *)sub_144f3ea40(v3->f0x668_64, 61);
     v5 = (struct s_14440b3f0_35 *)sub_144fa1860(v2);
     if (v5 != NULL && v4 != NULL) {
         if (((uint32_t)v5->f0xe58_64 & 0x100) != 0) {
-            return sub_141ad1a90(v4->f0xd0_32, ((struct s_1408e6660_32 *)(v4->f0x498_64)));
+            return sub_141ad1a90(v4->f0xd0_32, v4->f0x498_64);
         }
     }
     return 0;

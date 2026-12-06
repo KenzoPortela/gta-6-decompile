@@ -11,12 +11,12 @@
 void *sub_14553a880(uint32_t a1, uint8_t a2)
 {
     struct s_14553a880_32 *v1;
-    uint32_t v2, v6, v8;
-    void *v3, *v7;
-    uint64_t v4, v10;
-    struct s_14553a880_34 *v5;
-    struct s_14553a880_35 *v9;
-    struct s_14553a880_33 *v11;
+    uint32_t v2, v7, v9;
+    void *v3, *v8;
+    uint64_t v4, v5, v11;
+    struct s_14553a880_34 *v6;
+    struct s_14553a880_35 *v10;
+    struct s_14553a880_33 *v12;
 
     v1 = (struct s_14553a880_32 *)sub_145162130(a1);
     if (v1 == NULL) {
@@ -28,39 +28,40 @@ void *sub_14553a880(uint32_t a1, uint8_t a2)
             return NULL;
         }
         v3 = (void *)v1->f0x40_64;
-        v4 = 0;
+        v4 = v2 + (v2 == 0);
+        v5 = 0;
         for (;;) {
-            v5 = *(ptr_u *)(v3 + (v4 << 3));
-            v6 = v5->f0xe4_32;
-            v7 = (void *)v5->f0xe8_64;
-            v8 = 0;
+            v6 = *(ptr_u *)(v3 + (v5 << 3));
+            v7 = v6->f0xe4_32;
+            v8 = (void *)v6->f0xe8_64;
+            v9 = 0;
             for (;;) {
-                v9 = (struct s_14553a880_35 *)sub_144fdebb0(v6, v7, v8);
-                if (v9 == NULL) break;
-                if (v9->f0x110_32 == 0x207a08bb) {
-                    if (v4 != 0) goto break_b14;
+                v10 = (struct s_14553a880_35 *)sub_144fdebb0(v7, v8, v9);
+                if (v10 == NULL) break;
+                if (v10->f0x110_32 == 0x207a08bb) {
+                    if (v5 != 0) goto break_b14;
                     break;
                 }
-                v8 = v8 + 1;
+                v9 = v9 + 1;
             }
-            v4 = v4 + 1;
-            if (v4 == v2 + (v2 == 0)) {
-                v4 = 0;
+            v5 = v5 + 1;
+            if (v5 == v4) {
+                v5 = 0;
                 break;
             }
         }
     break_b14:
-        v10 = (uint32_t)v4;
+        v11 = (uint32_t)v5;
     } else {
         v3 = (void *)v1->f0x40_64;
-        v10 = 0;
+        v11 = 0;
     }
-    v11 = *(ptr_u *)(v3 + (v10 << 3));
+    v12 = *(ptr_u *)(v3 + (v11 << 3));
     if (a2 == 0) {
-        return (void *)v11;
+        return (void *)v12;
     }
-    if (v11 != NULL && (v11->f0x10c_8 & 0x10) != 0) {
-        return sub_141986e60(v11->f0xf4_32, v11->f0xf8_64, 0);
+    if (v12 != NULL && (v12->f0x10c_8 & 0x10) != 0) {
+        return sub_141986e60(v12->f0xf4_32, v12->f0xf8_64, 0);
     }
     return NULL;
 }

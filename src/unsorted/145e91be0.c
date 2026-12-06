@@ -8,9 +8,9 @@
 #include "unsorted/1448ce780.h"
 #include "unsorted/144c81ba0.h"
 
-void sub_145e91be0(void)
+uint64_t sub_145e91be0(void)
 {
     sub_1417fbe50(*(uint32_u *)(*(uint64_u *)&g_146dd6b40 + 104), sub_144c81ba0);
     sub_1417fbf90(*(uint32_u *)(*(uint64_u *)&g_146dd6b40 + 104), sub_144c81bd0);
-    sub_1417fc0d0(*(uint32_u *)(*(uint64_u *)&g_146dd6b40 + 104), sub_1422fcab0); return;
+    return sub_1417fc0d0(*(uint32_u *)(*(uint64_u *)&g_146dd6b40 + 104), sub_1422fcab0);
 }

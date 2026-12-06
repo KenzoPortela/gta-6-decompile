@@ -4,6 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 
+extern uint32_t g_14a184010;
 extern v128_t g_14a184020;
 extern uint32_t g_14a184034;
 

@@ -2,21 +2,21 @@
 #include "imports.h"
 #include "unsorted/144d921e0.h"
 
-void sub_144d921e0(struct s_144d921e0_0 *a1, void *a2, uint64_t a3, void *a4, uint32_t a5)
+int32_t sub_144d921e0(struct s_144d921e0_0 *a1, void *a2, uint64_t a3, void *a4, uint32_t a5)
 {
     int32_t v1, v2;
     uint32_t v3;
-    uint64_t v4, v5, v7, v9;
+    uint64_t v4, v5, v7, v9, v10;
     void *v6, *v8;
 
     v1 = a5;
     if (v1 < 1) {
-        return;
+        return (uint64_t)(uint32_t)v1;
     }
     v2 = a1->f0x38_32;
     v3 = a1->f0x74_32;
     if (((v3 == 0) | (v2 < 1)) != 0) {
-        return;
+        return (uint64_t)(uint32_t)v1;
     }
     v4 = (uint32_t)v1;
     for (;;) {
@@ -33,13 +33,14 @@ void sub_144d921e0(struct s_144d921e0_0 *a1, void *a2, uint64_t a3, void *a4, ui
             } while (v3 != (uint32_t)v7);
             v5 = v5 + 1;
         } while (v5 != (uint64_t)v2);
+        v10 = (uint32_t)(v4 - 1);
         if ((int32_t)v4 > 1) {
             a3 = (uint32_t)a3 + 1;
             a4 = a4 + 8;
-            v4 = (uint32_t)(v4 - 1);
+            v4 = v10;
         } else {
             break;
         }
     }
-    return;
+    return v10;
 }

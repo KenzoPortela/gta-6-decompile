@@ -14,7 +14,7 @@ void sub_140c3b940(struct s_140c3b940_0 *a1)
     *(v256_u *)((void *)a1 + 80) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 128) = v256(0, 0, 0, 0);
     v1 = (struct class_1465b24e0 *)a1->f0x8_64;
-    if (__builtin_expect(!!(v1 != NULL), 0)) {
+    if (v1 != NULL) {
         v1->vt->vf0(v1, 1);
         a1->f0x8_64 = 0;
     }

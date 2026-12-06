@@ -11,14 +11,16 @@
 
 int32_t sub_1451c3a20(uint32_t a1, uint32_t a2, uint8_t a3, uint8_t a4)
 {
-    struct s_1451c3a20_32 *v1;
+    uint32_t v1;
+    struct s_1451c3a20_32 *v2;
 
+    v1 = a4 != 0 ? (a2 == 0 ? a1 : a2) : a1;
     sub_1451c3a70();
-    v1 = (struct s_1451c3a20_32 *)sub_1403004d0(a4 != 0 ? (a2 == 0 ? a1 : a2) : a1);
-    if (v1 == NULL) {
+    v2 = (struct s_1451c3a20_32 *)sub_1403004d0(v1);
+    if (v2 == NULL) {
         return 0;
     }
-    return sub_1451c3ae0(v1->f0x8_64, v1->f0x10_16, a3);
+    return sub_1451c3ae0(v2->f0x8_64, v2->f0x10_16, a3);
 }
 
 void sub_1451c3a70(void)

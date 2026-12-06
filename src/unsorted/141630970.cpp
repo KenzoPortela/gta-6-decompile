@@ -20,7 +20,7 @@ struct class_14620c0a0 *class_14620c0a0::ctor(struct s_140051d40_34 *a2, uint8_t
     uint128_t local_28;
 
     ((struct class_14620ae90 *)((struct class_14620ae90 *)this))->ctor();
-    this->vt = ((struct class_14620c0a0_vtbl *)((void *)&g_14620c0a0));
+    this->vt = (void *)&g_14620c0a0;
     this->f0xb8_32 = 0x1ffff;
     if (a2 == NULL) {
         this->f0xbc_32 = 0x1ffff;
@@ -28,7 +28,7 @@ struct class_14620c0a0 *class_14620c0a0::ctor(struct s_140051d40_34 *a2, uint8_t
         this->f0x10_32 = 115;
     } else {
         v1 = a2->f0x30_8;
-        v2 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3))));
+        v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3));
         v3 = (uint32_t)(((uint64_t)a2 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
         this->f0xb8_32 = (((uint32_t)v1 & 0x1f) << 17) | v3 | ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) << 5) & 0xffc00000);
         this->f0xbc_32 = 0x1ffff;

@@ -23,26 +23,29 @@ struct class_146677cb0 *class_146677cb0::vf0(uint32_t a2)
 
 void sub_1403c92a0(struct class_146677cb0 *a1)
 {
-    sub_144ea30b0(232, ((struct class_146675620 *)(a1))); return;
+    sub_144ea30b0(232, ((struct class_1466768c0 *)(a1))); return;
 }
 
 void class_14668bb60::ctor()
 {
+    void *v1;
+
     this->vt = ((struct class_14668bb60_vtbl *)((void *)&g_14668bb60));
     this->vf1();
+    v1 = ((char *)((void *)this)) + 160;
     sub_144e2aa90(((char *)((void *)this)) + 200);
     sub_144e2aa90(((char *)((void *)this)) + 192);
     sub_144e2aa90(((char *)((void *)this)) + 184);
     sub_144e2aa90(((char *)((void *)this)) + 176);
-    sub_144e29fd0(((struct s_1405283a0_0 *)(((char *)((void *)this)) + 160)));
+    sub_144e29fd0(((struct s_1405283a0_0 *)(v1)));
     sub_1403c9340(((struct s_140014650_0 *)(((char *)((void *)this)) + 64)));
     ((struct class_14668b4c0 *)((struct class_14668b4c0 *)this))->ctor(); return;
 }
 
-void class_14668bb60::vf1()
+uint64_t class_14668bb60::vf1()
 {
     ((struct class_14668b4c0 *)((struct class_14668b4c0 *)this))->vf1();
-    sub_14523fb80(((struct s_140014650_0 *)(((char *)((void *)this)) + 64))); return;
+    return sub_14523fb80(((struct s_140014650_0 *)(((char *)((void *)this)) + 64)));
 }
 
 void sub_1403c9340(struct s_1403c9340_0 *a1)
@@ -76,21 +79,19 @@ void sub_1403c9340(struct s_1403c9340_0 *a1)
         if (v4 != 0) {
             sub_144d9c130(v4);
         }
-        sub_144d9c130(((uint64_t)(v1)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 80);
     }
     v5 = (struct s_1403c9340_33 *)a1->f0x0_64;
     if (v5 == NULL) {
         return;
     }
     v6 = (struct s_1403c9340_34 *)v5->f0x18_64;
-    v7 = v5->f0x10_32;
-    v5->f0x10_32 = v7 - 1;
+    v7 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
     if (v7 == 1) {
         VCALL(v5, 0)(v5, 1);
     }
     if (v6 != NULL) {
-        v8 = v6->f0x10_32;
-        v6->f0x10_32 = v8 - 1;
+        v8 = atomic_add32((uint64_t)&v6->f0x10_32, 0xffffffff);
         if (v8 == 1) {
             VCALL(v6, 0)(v6, 1); return;
         }

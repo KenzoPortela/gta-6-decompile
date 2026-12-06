@@ -53,8 +53,8 @@ struct s_142960bd0_0;
 struct s_142960d90_0;
 struct s_142960d90_1;
 
-void sub_142960bd0(struct s_142960bd0_0 *a1);
-float sub_142960d90(struct s_142960d90_0 *a1, struct s_142960d90_1 *a2);
+uint64_t sub_142960bd0(struct s_142960bd0_0 *a1);
+void sub_142960d90(struct s_142960d90_0 *a1, struct s_142960d90_1 *a2);
 
 #ifdef __cplusplus
 }

@@ -5,8 +5,8 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_14320c670_1 s_140095710_0
 #define s_14320c670_2 s_1400cb5a0_34
-#define s_14320c670_33 s_1400d0610_32
-#define s_14320c670_34 s_1400d2070_32
+#define s_14320c670_16 s_1400d0610_32
+#define s_14320c670_33 s_1400d2070_32
 #define s_14320b4f0_0 s_1406f6d80_0
 #define s_14320b6e0_0 s_1406f6d80_0
 #define s_14320bce0_0 s_1406f6d80_0
@@ -28,6 +28,7 @@ extern "C" {
 #define s_14320c240_0 s_140040580_32
 #define s_14320c240_1 s_14029b340_32
 #define s_14320c240_2 s_140001550_33
+#define s_14320c670_34 s_1400dd220_37
 
 struct s_14320b4f0_33 {
     uint8_t _pad_0x0[4584];
@@ -63,7 +64,7 @@ extern const uint8_t g_1463d72e0[];
 
 void sub_14320b4f0(struct s_14320b4f0_0 *a1, uint128_t a2, void *a3, uint16_t a4, uint64_t a5);
 void sub_14320b6e0(struct s_14320b6e0_0 *a1);
-float sub_14320bce0(struct s_14320bce0_0 *a1);
+void sub_14320bce0(struct s_14320bce0_0 *a1);
 void sub_14320c120(struct s_14320c120_0 *a1, struct s_14320c120_1 *a2, uint16_t a3);
 void sub_14320c240(struct s_14320c240_0 *a1, struct s_14320c240_1 *a2, struct s_14320c240_2 *a3);
 void sub_14320c670(struct s_14320c670_0 *a1, struct s_14320c670_1 *a2, struct s_14320c670_2 *a3, void *a4);

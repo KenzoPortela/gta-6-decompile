@@ -7,7 +7,7 @@ extern "C" {
 #define s_1400715f0_0 s_14005c400_0
 #define s_1400715f0_32 s_14005c400_32
 
-struct s_1400715f0_33 {
+struct s_1400715f0_16 {
     union {
         struct __attribute__((packed)) {
             uint64_t f0x0_64;
@@ -33,17 +33,18 @@ struct s_1400715f0_33 {
         };
     };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1400715f0_33) == 96, "");
-struct s_1400715f0_34 {
+_Static_assert(sizeof(struct s_1400715f0_16) == 96, "");
+struct s_1400715f0_33 {
     uint8_t _pad_0x0[10];
     uint8_t f0xa_8;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1400715f0_34) == 11, "");
+_Static_assert(sizeof(struct s_1400715f0_33) == 11, "");
 
 struct s_14005c400_0;
 struct s_140034e90_1;
+struct s_1400715f0_16;
 
-void sub_1400715f0(struct s_1400715f0_0 *a1, struct s_1400715f0_1 *a2, void *a3, uint8_t a4, uint8_t a5);
+struct s_1400715f0_16 *sub_1400715f0(struct s_1400715f0_0 *a1, struct s_1400715f0_1 *a2, void *a3, uint8_t a4, uint8_t a5);
 
 #ifdef __cplusplus
 }

@@ -19,14 +19,14 @@ int8_t sub_1409ac740(struct s_1409ac740_0 *a1, uint32_t a2)
 {
     uint8_t v1;
 
-    if (__builtin_expect(!!(a1->f0xd6_8 == 1), 0)) {
+    if (a1->f0xd6_8 == 1) {
         v1 = (a1->f0x98_32 == a2) | (a1->f0xa8_32 == a2);
     } else {
         v1 = 1;
-        if (__builtin_expect(!!(a1->f0xa4_32 == a2 || a1->f0xa8_32 == a2), 0)) {
+        if (a1->f0xa4_32 == a2 || a1->f0xa8_32 == a2) {
             return v1;
         }
-        if (__builtin_expect(!!(a1->f0xeb_8 != 0 || a1->f0xec_8 != 0 || a1->f0xed_8 == 1), 0)) {
+        if (a1->f0xeb_8 != 0 || a1->f0xec_8 != 0 || a1->f0xed_8 == 1) {
             v1 = a1->f0x98_32 == a2;
         } else {
             v1 = 0;

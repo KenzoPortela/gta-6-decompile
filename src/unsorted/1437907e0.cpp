@@ -13,7 +13,7 @@ int8_t class_14650df30::vf5(struct s_140086830_43 *a2)
     uint8_t v2;
     uint32_t local_14;
 
-    sub_143790830(&local_14, ((struct s_140001440_32 *)(sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8))));
+    sub_143790830(&local_14, sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8));
     v1 = local_14;
     if (v1 == 0) {
         v2 = 2;

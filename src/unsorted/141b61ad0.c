@@ -37,11 +37,10 @@ void sub_141b61ad0(struct s_141b61ad0_0 *a1)
     a1->f0x84_32 = *(uint32_u *)&g_149e43dc0;
     v2 = (struct s_141b61ad0_32 *)a1->f0x88_64;
     if (v2 != NULL) {
-        v3 = v2->f0x30_32;
-        v2->f0x30_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v2->f0x30_32, 0xffffffff);
         if (v3 == 1) {
             sub_144e3f350(v2);
-            sub_144d9c130(v2);
+            sub_144d9c130(v2, 64);
         }
         a1->f0x88_64 = 0;
     }

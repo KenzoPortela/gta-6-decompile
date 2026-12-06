@@ -29,8 +29,8 @@ uint64_t sub_1404ed0e0(struct class_146343980 *a1)
     }
     v4 = sub_1404e94b0(a1, __noarg, __noarg, __noarg);
     if (v3 == 0 && (uint8_t)v4 != 0 && (a1->f0x28_8 != 0 || (!v2 && *(uint8_t *)(v1 + 6292) != 0) || a1->f0x2f_8 == 1)) {
+        v5 = 1;
         if ((uint8_t)sub_1450aa5d0(*(uint32_u *)(a1->f0x8_64 + 156), 1) == 0) {
-            v5 = 1;
             a1->f0x76_8 = v5;
             return ((uint64_t (*)(FD_ANYARGS))sub_142c7c1c0)(a1, v5);
         }

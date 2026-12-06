@@ -6,7 +6,7 @@ extern "C" {
 #define s_14281fec0_32 s_1400016d0_33
 #define s_14281fec0_0 s_140acfe80_0
 #define s_14281fec0_33 s_1428035e0_35
-#define s_14281fec0_35 s_140d0ce50_32
+#define s_14281fec0_35 s_140d0ce50_16
 
 struct s_14281fec0_34 {
     uint8_t _pad_0x0[8];

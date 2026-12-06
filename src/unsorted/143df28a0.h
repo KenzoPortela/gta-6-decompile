@@ -3,8 +3,8 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_143df2a50_32 s_1406b19e0_16
 #define s_143df2a50_0 s_14079a8e0_0
-#define s_143df2a50_32 s_14079a8e0_33
 #define s_143df2cc0_0 s_141626270_0
 #define s_143df2cc0_32 s_141626410_32
 #define s_143df29c0_32 s_140004ce0_1
@@ -122,8 +122,8 @@ struct s_140003340_34;
 struct s_1403dd300_1;
 
 void sub_143df28a0(void *a1);
-void sub_143df2930(struct s_143df2930_0 *a1);
-void sub_143df29c0(struct s_143df29c0_0 *a1);
+int8_t sub_143df2930(struct s_143df2930_0 *a1);
+int32_t sub_143df29c0(struct s_143df29c0_0 *a1);
 int32_t sub_143df2a50(struct s_143df2a50_0 *a1, int32_t a2);
 int32_t sub_143df2aa0(struct s_143df2aa0_0 *a1, struct s_14524f9f0_1 *a2, uint64_t a3);
 void sub_143df2b20(struct s_143df2b20_0 *a1, void *a2, uint32_t a3, void *a4);

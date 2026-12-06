@@ -14,12 +14,12 @@
 #include "unsorted/14503f4f0.h"
 #include "unsorted/145350ed0.h"
 
-void sub_1426753f0(void)
+uint64_t sub_1426753f0(void)
 {
-    sub_142675400(); return;
+    return sub_142675400();
 }
 
-void sub_142675400(void)
+uint64_t sub_142675400(void)
 {
     struct s_142675400_32 *v1;
     uint32_t v2, v4, v5, v6;
@@ -35,7 +35,7 @@ void sub_142675400(void)
     v1 = *(ptr_u *)local_58;
     v2 = *(uint32_u *)&local_58[8];
     if (((v2 != -1) | (v1 != NULL)) != 1) {
-        return;
+        return (uint64_t)v1;
     }
     v3 = v2;
     do {
@@ -56,5 +56,5 @@ void sub_142675400(void)
         v6 = *(uint32_u *)&local_58[8];
         v3 = v6;
     } while (((v6 != -1) | (v1 != NULL)) != 0);
-    return;
+    return (uint64_t)v1;
 }

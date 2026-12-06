@@ -38,6 +38,7 @@ int8_t sub_144f7a690(float a1, struct s_144f7a690_1 *a2, int32_t a3, void *a4, u
                 v17 = v11 - f32_sqrt(v16);
                 if (0.0f >= v17) {
                     v18 = a2->f0x4_32;
+                    v4 = v4 + 1;
                     if (v18 >= a2->f0x0_32) {
                         a2->f0x8_32 = a2->f0x8_32 + 1;
                     } else {
@@ -47,7 +48,6 @@ int8_t sub_144f7a690(float a1, struct s_144f7a690_1 *a2, int32_t a3, void *a4, u
                         a2->f0x4_32 = a2->f0x4_32 + 1;
                     }
                     v17 = 0.0f;
-                    v4 = v4 + 1;
                 }
                 *(float_u *)v10 = v17;
             continue_b7:

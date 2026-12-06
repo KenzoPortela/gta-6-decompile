@@ -37,7 +37,7 @@ void sub_143ddd4e0(void)
     *(uint64_u *)&g_1498c17e0 = 0;
     sub_144e523e0(&g_1498c1808, 1);
     *(uint128_u *)&g_1498c1818 = 0;
-    atexit(sub_143dddb20);
+    atexit(sub_143dddb20, 1);
     *(uint128_u *)&g_1498c1830 = 0;
     atexit(sub_143dddb50);
     *(uint64_u *)&g_14aad4520 = 0;

@@ -12,7 +12,7 @@ void class_1463d9e10::vf22()
     uint64_t v13;
 
     if ((this->f0xc4_8 & 4) != 0) {
-        v1 = ((char *)((void *)this)) + 80;
+        v1 = (void *)this + 80;
         v2 = *(uint128_t *)v1;
         v3 = this->f0x3bc_f32;
         v4 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v2, v2, 4, 12, 5, 13, 6, 14, 7, 15), 16));

@@ -42,7 +42,7 @@ void sub_141bebfc0(struct class_1463cd890 *a1, struct s_141bebfc0_1 *a2)
     sub_1402e5b80(4, local_50);
     sub_145227d00((void *)a1 + 80, local_50);
     v2 = *(ptr_u *)local_50;
-    if ((uint32_t)VCALL(v2, 6)(v2)   == 4) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   == 4) {
         if ((uint8_t)sub_145359720(v2->f0x8_64, v2->f0x48_64, 16) != 0) {
             sub_145218c30(a2);
         }

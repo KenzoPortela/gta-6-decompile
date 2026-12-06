@@ -4,9 +4,9 @@
 #include "unsorted/14003ef50.h"
 #include "unsorted/144db7770.h"
 
-void sub_1406260a0(void)
+int8_t sub_1406260a0(void)
 {
-    sub_1406260b0(); return;
+    return sub_1406260b0();
 }
 
 int8_t sub_1406260b0(void)

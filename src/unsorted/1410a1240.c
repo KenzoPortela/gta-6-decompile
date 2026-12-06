@@ -8,17 +8,17 @@
 #include "unsorted/1401d5fa0.h"
 #include "unsorted/140c44a50.h"
 
-uint64_t sub_1410a1240(struct s_1410a1240_0 *a1, struct s_1410a1240_1 *a2, struct s_1400b25e0_0 *a3)
+void sub_1410a1240(struct s_1410a1240_0 *a1, struct s_1410a1240_1 *a2, struct s_1400b25e0_0 *a3)
 {
     uint64_t rax;
     uint16_t v1;
-    uint64_t v2, v14, v15, v17, v18;
+    uint32_t v2, v12;
     struct s_1410a1240_33 *v3, *v5, *v6, *v7, *v8, *v9;
     void *v4, *v13;
     struct s_1410a1240_32 *v10;
     struct s_1410a1240_34 *v11;
-    uint32_t v12;
-    uint8_t v16, v19;
+    uint64_t v14, v15;
+    uint8_t v16, v17;
 
     v1 = a2->f0x6_16 & 0x7ff;
     if (v1 == 0) {
@@ -70,38 +70,36 @@ uint64_t sub_1410a1240(struct s_1410a1240_0 *a1, struct s_1410a1240_1 *a2, struc
             v4 = (void *)v10 + 176;
         }
     L_b14:
-        if ((uint32_t)v2 != 0) {
+        if (v2 != 0) {
             v12 = a2->f0x0_32;
             v13 = *(ptr_u *)v4;
-            v14 = (uint32_t)v2 << 4;
+            v14 = v2 << 4;
             while (*(uint32_u *)v13 != v12) {
-                v15 = v14 - 16;
                 if (v14 == 16) {
-                    return v15;
+                    return;
                 }
                 v13 = v13 + 16;
-                v14 = v15;
+                v14 = v14 - 16;
             }
             v15 = sub_1410a13c0(a3, v12, *(uint32_u *)(v13 + 4), *(uint32_u *)(v13 + 8));
             a2->f0x8_8 = (a2->f0x8_8 & 0xfe) | (uint8_t)v15;
-            return v15;
+            return;
         }
     }
     v16 = a2->f0x8_8;
     if ((v16 & 1) == 0) {
-        v17 = (v2 & 0xffffffffffffff00) | v16;
+        v17 = v16;
     } else {
-        v18 = sub_1410a13b0(a3, a2->f0x0_32);
-        v17 = (v18 & 0xffffffffffffff00) | a2->f0x8_8;
+        sub_1410a13b0(a3, a2->f0x0_32);
+        v17 = a2->f0x8_8;
     }
-    v19 = (uint8_t)v17 | 4;
-    a2->f0x8_8 = v19;
-    return (v17 & 0xffffffffffffff00) | v19;
+    a2->f0x8_8 = v17 | 4;
+    return;
 }
 
-uint64_t sub_1410a13b0(struct s_1400b25e0_0 *a1, uint32_t a2)
+void sub_1410a13b0(struct s_1400b25e0_0 *a1, uint32_t a2)
 {
-    return sub_1400b25e0(a1, (uint64_t)a2 | 0x100000000);
+    sub_1400b25e0(a1, (uint64_t)a2 | 0x100000000); return;
 }
 
 int32_t sub_1410a13c0(struct s_14017c310_0 *a1, uint32_t a2, float a3, uint32_t a4)

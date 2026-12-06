@@ -5,12 +5,12 @@
 #include "unsorted/140014c20.h"
 #include "unsorted/1451d2260.h"
 
-void sub_145b69950(struct s_145b69960_0 *a1, struct s_1451d2260_0 *a2)
+int32_t sub_145b69950(struct s_145b69960_0 *a1, struct s_1451d2260_0 *a2)
 {
-    sub_145b69960(a1, a2); return;
+    return sub_145b69960(a1, a2);
 }
 
-void sub_145b69960(struct s_145b69960_0 *a1, struct s_1451d2260_0 *a2)
+int32_t sub_145b69960(struct s_145b69960_0 *a1, struct s_1451d2260_0 *a2)
 {
     uint32_t v1, v3, v8;
     void *v2, *v4, *v6;
@@ -48,10 +48,10 @@ void sub_145b69960(struct s_145b69960_0 *a1, struct s_1451d2260_0 *a2)
     v8 = (v1 >> 8) & 3;
     if (v8 != 2) {
         if (v8 != 1) {
-            return;
+            return v8;
         }
         sub_1451d2260(a2, v2, 4);
         v2 = v2 + 4;
     }
-    sub_1451d2260(a2, v2, 4); return;
+    return sub_1451d2260(a2, v2, 4);
 }

@@ -3,7 +3,7 @@
 #include "unsorted/143af9a20.h"
 #include "unsorted/144e24ee0.h"
 
-void sub_143af9a20(void *a1)
+uint64_t sub_143af9a20(void *a1)
 {
     void *v1, *v3;
     uint128_t v2;
@@ -14,7 +14,7 @@ void sub_143af9a20(void *a1)
         v2 = *(uint128_t *)(a1 + 32);
         local_18 = v_fadd32x4(v_shuffle32x4(v2, v_shuffle32x4(v2, *(uint128_u *)(a1 + 48), 3, 0, 7, 4), 3, 3, 6, 4), u128(0x3f8000003f800000, 0x3f8000003f800000));
         v3 = *(ptr_u *)v1;
-        VTCALL(v3, 175)(v1, &local_18, v3);
+        v1 = (void *)VTCALL(v3, 175)(v1, &local_18, v3);
     }
-    return;
+    return (uint64_t)v1;
 }

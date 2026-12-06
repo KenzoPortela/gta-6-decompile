@@ -50,7 +50,7 @@ extern uint8_t g_14a951070[];
 extern uint8_t g_14a951090[];
 extern uint32_t g_14a9510b0;
 
-void sub_144b04f10(void);
+int32_t sub_144b04f10(void);
 
 #ifdef __cplusplus
 }

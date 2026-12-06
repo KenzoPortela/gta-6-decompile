@@ -92,7 +92,7 @@ void sub_1407596c0(void *a1);
 void sub_140759730(void *a1);
 __regs_t sub_1407597a0(struct s_1407597a0_0 *a1);
 void sub_140759860(struct s_140759860_0 *a1);
-int32_t sub_140759870(struct s_140759870_0 *a1, uint64_t a2);
+void sub_140759870(struct s_140759870_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus
 }

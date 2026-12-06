@@ -7,7 +7,7 @@
 int16_t sub_140c387b0(void)
 {
     struct s_140c387b0_32 *v1;
-    int16_t v2, v3, v4, v6, v9, v11, v13;
+    uint16_t v2, v3, v4, v6, v9, v11, v13;
     uint64_t v5, v7, v8, v10;
     bool v12;
 
@@ -28,9 +28,8 @@ int16_t sub_140c387b0(void)
         for (;;) {
             v10 = v9;
             v5 = (v10 + 1) % v8;
-            v11 = v1->f0x1e8_16;
+            v11 = atomic_cas16((uint64_t)&v1->f0x1e8_16, v9, (uint16_t)v5);
             v12 = v9 == v11;
-            v1->f0x1e8_16 = v12 ? (uint16_t)v5 : v11;
             v13 = v12 ? v10 : (uint64_t)v11;
             if (v9 != v13) {
                 v9 = v13;

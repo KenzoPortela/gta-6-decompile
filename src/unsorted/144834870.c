@@ -83,8 +83,7 @@ int8_t sub_144834870(struct s_144834870_0 *a1)
         } while (v12 != v8);
     }
     v25 = *(ptr_u *)(*(uint64_u *)&local_8ab8[56] + 120);
-    v26 = v25->f0x0_32;
-    v25->f0x0_32 = v26 - 1;
+    v26 = atomic_add32((uint64_t)v25, 0xffffffff);
     if (v26 == 0x80000001) {
         SetEvent(v25->f0x8_64);
     }

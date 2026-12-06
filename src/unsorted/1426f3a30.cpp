@@ -6,7 +6,7 @@
 #include "unsorted/140080df0.h"
 #include "unsorted/14086fec0.h"
 
-void class_146223e70::vf140()
+struct class_146223e70 *class_146223e70::vf140()
 {
     struct class_146223e70 *v1;
     uint32_t v2, v3, v7, v8;
@@ -16,7 +16,7 @@ void class_146223e70::vf140()
 
     v1 = (struct class_146223e70 *)sub_140871a00();
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v2 = this->f0xbc_32;
     v3 = this->f0xb8_32;
@@ -24,7 +24,7 @@ void class_146223e70::vf140()
     if (v4 == 0x1ffff) {
         v5 = NULL;
     } else {
-        v6 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
+        v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
         if (v6 == NULL) {
             v5 = NULL;
         } else {
@@ -34,6 +34,6 @@ void class_146223e70::vf140()
         }
     }
     ((struct class_146223e70 *)(v1))->ctor(v5, v3);
-    sub_140871aa0(((struct class_146215cb0 *)(this)), ((struct class_146216120 *)(v1)));
-    return;
+    sub_140871aa0(this, v1);
+    return v1;
 }

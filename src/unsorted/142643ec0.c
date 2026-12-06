@@ -12,16 +12,17 @@ void sub_142643ec0(uint64_t a1, struct s_142643ec0_1 *a2)
 
 void sub_142643ed0(uint64_t a1, uint16_t a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a2 == 0) {
         return;
     }
-    v1 = 8;
+    v1 = (uint64_t)a2 * 0xfffffffffffffe08;
+    v2 = 8;
     for (;;) {
-        sub_142643f30(a1 + v1);
-        if ((uint64_t)a2 * 0xfffffffffffffe08 + v1 != -496) {
-            v1 = v1 + 504;
+        sub_142643f30(a1 + v2);
+        if (v1 + v2 != -496) {
+            v2 = v2 + 504;
         } else {
             break;
         }

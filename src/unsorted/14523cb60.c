@@ -40,7 +40,7 @@ void sub_14523cb60(struct s_14523cb60_0 *a1, struct s_14523cb60_1 *a2)
         v7 = *(uint64_u *)(*(uint64_u *)v6 + 16);
         if (v7 != (uint64_t)class_146661740__vf2) {
             if (v7 != (uint64_t)class_146661690__vf2) {
-                if ((uint8_t)((fn_t)v7)(v6)   == 0) goto continue_b9;
+                if (((uint8_t (*)(FD_ANYARGS))((fn_t)v7))(v6)   == 0) goto continue_b9;
             } else if ((*(uint8_t *)(v6 + 84) & 1) == 0) goto continue_b9;
         } else {
             sub_144eae690(v6 + 208);

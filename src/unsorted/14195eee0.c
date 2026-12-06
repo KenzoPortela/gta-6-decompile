@@ -73,7 +73,7 @@ void *sub_14195eee0(struct s_14195eee0_0 *a1, uint64_t a2, uint32_t a3, uint32_t
     } else {
         v16 = v15->f0x60_64;
     }
-    ((void (*)(FD_ANYARGS))sub_140974300)(*(uint64_u *)v6, v16,   &v17);
+    sub_140974300(*(uint64_u *)v6, v16,   &v17);
     if (as_f32((uint32_t)v17) > 0.0f) {
         v18 = (uint32_t)v17;
         v19 = v_shuffle32x4(v18, v18, 0, 0, 0, 0);

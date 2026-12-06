@@ -13,5 +13,5 @@ uint128_t class_1465f49e0::vf9(int32_t a2, uint128_t a3)
         this->f0x60_32 = v1;
         return v1;
     }
-    return (__tailcall_value(uint128_t, (((struct class_1465f4c40 *)((struct class_1465f4c40 *)this))->vf9((uint32_t)a2, a3))));
+    return ((struct class_1465f4c40 *)((struct class_1465f4c40 *)this))->vf9((uint32_t)a2, a3);
 }

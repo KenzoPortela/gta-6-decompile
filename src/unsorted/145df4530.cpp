@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145df4530.h"
-#include "unsorted/1407fb6a0.h"
+#include "unsorted/14030ad90.h"
 #include "unsorted/141484fb0.h"
 #include "unsorted/144265200.h"
 
@@ -15,15 +15,15 @@ void class_1465baaa0::vf13()
     if (v1 == NULL) {
         return;
     }
-    sub_141484fb0(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), &local_20, 5);
+    sub_141484fb0(v1->f0x1dc_32, v1->f0x1e0_64, &local_20, 5);
     v2 = (void *)local_20;
     if (v2 != NULL) {
-        VCALL(v2, 4)(v2, ((char *)((void *)this)) + 208);
+        VCALL(v2, 4)(v2, (void *)this + 208);
     }
-    sub_141484fb0(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), &local_20, 5);
+    sub_141484fb0(v1->f0x1dc_32, v1->f0x1e0_64, &local_20, 5);
     v3 = (void *)local_20;
     if (v3 != NULL) {
-        VCALL(v3, 4)(v3, ((char *)((void *)this)) + 96);
+        VCALL(v3, 4)(v3, (void *)this + 96);
     }
     return;
 }

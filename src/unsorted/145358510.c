@@ -79,7 +79,12 @@ int8_t sub_145358510(struct s_145358510_0 *a1, struct s_145358510_1 *a2)
         return 1;
     }
     v16 = *(uint32_u *)(v15->f0x28_64 + (v14 << 2));
-    if (((v16 >> 17) & 0x3ff) == v13 >> 22 && (v17 = v15->f0x30_32, (v16 & v17) == v17)) {
+    if (((v16 >> 17) & 0x3ff) != v13 >> 22) {
+        sub_140657470(a2, a1);
+        return 1;
+    }
+    v17 = v15->f0x30_32;
+    if ((v16 & v17) == v17) {
         v18 = (void *)v15->f0x0_64;
         if (v18 != NULL) {
             if (*(uint8_t *)(v18 + (uint32_t)v14 * v15->f0x8_32 + 48) == 2) {
@@ -136,7 +141,7 @@ int32_t sub_1453586c0(struct s_1453586c0_0 *a1)
             if (v7 != (uint64_t)class_1462e68f0__vf66) {
                 v8 = ((fn_t)v7)(a1, 0.0);
             } else {
-                ((struct s_144f2b490_16 * (*)(FD_ANYARGS))class_1462e68f0__vf66)((struct class_1462e68f0 *)a1,   &v8);
+                class_1462e68f0__vf66((struct class_1462e68f0 *)a1,   &v8);
             }
             if (!(0.5f >= as_f32((uint32_t)v8))) {
                 return 0;

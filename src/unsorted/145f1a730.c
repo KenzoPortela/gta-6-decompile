@@ -8,9 +8,10 @@
 
 void sub_145f1a730(struct s_145f1a730_0 *a1, uint64_t a2)
 {
-    void *v1, *v5, *v9;
+    void *v1, *v9;
     uint64_t v2, v4, v6, v7;
     struct s_145189ef0_0 *v3;
+    struct class_14663bde0 *v5;
     struct s_145189ef0_0 *v8;
 
     v1 = (void *)a1->f0x0_64;
@@ -24,7 +25,7 @@ void sub_145f1a730(struct s_145f1a730_0 *a1, uint64_t a2)
             v4 = a1->f0x0_64;
             if (v4 != 0) {
                 v5 = *(ptr_u *)&g_14abcc310;
-                VCALL(v5, 12)(v5, v4);
+                v5->vt->vf12__purecall(v5, v4);
                 a1->f0x0_64 = 0;
             }
             a1->f0x10_64 = 0;

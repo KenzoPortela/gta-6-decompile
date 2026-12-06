@@ -4,11 +4,11 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_14161e1f0_32 s_1400016d0_33
-#define s_14161e1f0_33 s_1400016d0_33
 #define s_14161e320_0 s_1400016d0_33
 #define s_14161e320_32 s_140080b90_33
 #define s_14161e320_33 s_140cd9e50_33
 
+#define s_14161e1f0_33 class_1462e6510
 #define s_14161e1f0_0 class_1463b81e0
 
 #define s_14161e1f0_0 class_1463b81e0

@@ -3,13 +3,14 @@
 #include "unsorted/140623c20.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/14012d480.h"
+#include "unsorted/140180fe0.h"
 #include "unsorted/140623dc0.h"
 #include "unsorted/145159190.h"
 #include "unsorted/145159860.h"
 #include "unsorted/14515ba70.h"
 #include "unsorted/1453896f0.h"
 
-void class_1466357b0::vf4(struct s_14012ea30_0 *a2)
+struct class_14663fbb0 *class_1466357b0::vf4(struct s_14012ea30_0 *a2)
 {
     struct s_140623c20_32 *v1, *v2, *v9;
     uint64_t v3, v4;
@@ -43,13 +44,12 @@ void class_1466357b0::vf4(struct s_14012ea30_0 *a2)
         v12 = (float)v9->f0x0_f64;
         *(float_u *)&local_58[12] = f32_fma(v11, *(float_u *)&local_58[4], f32_fma(v12, *(float_u *)local_58, *(float_u *)&local_58[12]));
         *(float_u *)&local_58[28] = f32_fma(v11, *(float_u *)&local_58[20], f32_fma(v12, v10, *(float_u *)&local_58[28]));
-        sub_145159860(((struct s_14025e3c0_34 *)(*(uint64_u *)(v9->f0x20_64 + 32))), ((struct s_14012ea30_0 *)(local_58)));
-        return;
+        return (struct s_145159920_0 *)sub_145159860(((struct s_14025e3c0_34 *)(*(uint64_u *)(v9->f0x20_64 + 32))), ((struct s_14012ea30_0 *)(local_58)));
     }
-    ((struct class_146635500 *)((struct class_146635500 *)this))->vf4(a2); return;
+    return ((struct class_14663fbb0 *)(((struct class_146635500 *)((struct class_146635500 *)this))->vf4(a2)));
 }
 
-void class_146635500::vf4(struct s_14012ea30_0 *a2)
+uint64_t class_146635500::vf4(struct s_14012ea30_0 *a2)
 {
     void *v1;
 
@@ -62,5 +62,5 @@ void class_146635500::vf4(struct s_14012ea30_0 *a2)
     } else {
         sub_145159860(((struct s_14025e3c0_34 *)(sub_145159650(((struct class_14663d2d0 *)(this))))), a2);
     }
-    this->vf13(__noarg, __noarg, __noarg); return;
+    return this->vf13(__noarg, __noarg, __noarg);
 }

@@ -24,7 +24,7 @@ uint64_t sub_144991c90(void *a1)
     if (v1 == 0) {
         v2 = 0;
     } else {
-        v2 = (uint8_t)VCALL(v1, 3)(v1, 0x5e44c7dc)   != 0 ? v1 : 0;
+        v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(v1, 3))(v1, 0x5e44c7dc)   != 0 ? v1 : 0;
     }
     return v2;
 }
@@ -71,7 +71,7 @@ int8_t sub_144991d50(struct s_143662340_1 *a1, void *a2)
         return 0;
     }
     v11 = (void *)v5->f0x8_64;
-    if ((uint8_t)VCALL(v11, 5)(v11, 0x5ac23156, v9, v10)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 5))(v11, 0x5ac23156, v9, v10)   != 0) {
         v12 = (void *)sub_143662340(v11, a1);
         if (v12 != NULL) {
             v13 = sub_144991c90(v12);

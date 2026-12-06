@@ -7,25 +7,25 @@
 #include "unsorted/14526f780.h"
 #include "unsorted/145451dc0.h"
 
-void sub_142cc93e0(struct s_142cc93e0_0 *a1)
+uint64_t sub_142cc93e0(struct s_142cc93e0_0 *a1)
 {
     uint32_t v1, v4;
-    uint64_t v2, v5;
+    void *v2;
     struct s_140876f40_0 *v3;
 
     v1 = *(uint32_u *)(a1->f0x8_64 + 156);
-    v2 = sub_14526f780(v1);
-    if (v2 == 0) {
-        return;
+    v2 = (void *)sub_14526f780(v1);
+    if (v2 == NULL) {
+        return (uint64_t)v2;
     }
     v3 = (struct s_140876f40_0 *)sub_145451dc0(v2);
     v4 = a1->f0x0_32;
     if (v4 != 0) {
-        sub_141023090(v3, v4); return;
+        return sub_141023090(v3, v4);
     }
-    v5 = sub_144f013e0(v1);
-    if (v5 != 0) {
-        sub_140876f40(v3, v5 + 896, 0); return;
+    v2 = (void *)sub_144f013e0(v1);
+    if (v2 != NULL) {
+        return sub_140876f40(v3, v2 + 896, 0, 0);
     }
-    return;
+    return (uint64_t)v2;
 }

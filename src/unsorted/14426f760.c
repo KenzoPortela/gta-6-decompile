@@ -37,7 +37,7 @@ int8_t sub_14426f760(uint64_t a1, uint64_t a2, void *a3)
             v7 = *(uint32_u *)(v6->f0x28_64 + (v5 << 2));
             if (((v7 >> 17) & 0x3ff) == v4 >> 22 && (v8 = v6->f0x30_32, (v7 & v8) == v8) && v6->f0x0_64 != 0) {
                 local_18 = *(uint128_t *)((void *)v3 + 368);
-                ((void (*)(FD_ANYARGS))sub_141b40fc0)(v4, v3->f0x330_64, &local_28, &local_18,   &v3);
+                sub_141b40fc0(v4, v3->f0x330_64, &local_28, &local_18,   &v3);
                 *(uint128_t *)a3 = local_28;
                 return 1;
             }

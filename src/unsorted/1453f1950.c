@@ -23,8 +23,7 @@ void sub_1453f1950(struct s_1453f1950_0 *a1, struct s_1453f1950_1 *a2)
             v3 = v1;
         } else {
             v4 = (uint32_t)sub_144f244b0((uint8_t)a1->f0x54_32, (uint32_t)(v1 + 1) & 0xf);
-            v5 = a1->f0x50_32;
-            a1->f0x50_32 = (uint32_t)v1 == v5 ? v4 : v5;
+            v5 = atomic_cas32((uint64_t)&a1->f0x50_32, (uint32_t)v1, v4);
             v3 = v4;
         }
     } else {

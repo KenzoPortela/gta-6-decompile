@@ -7,5 +7,5 @@
 
 void class_1465d1ea0::vf9(struct s_1402018a0_1 *a2)
 {
-    sub_140210930(((struct s_1400199d0_0 *)(a2->f0x50_64)), 0xb8eddfe1, this->f0x58_8); return;
+    sub_140210930(a2->f0x50_64, 0xb8eddfe1, this->f0x58_8); return;
 }

@@ -18,7 +18,7 @@ void sub_14575f670(struct class_14666eb90 *a1, uint32_t a2)
     if (v2 != NULL) {
         v3 = (struct s_14575f670_34 *)sub_144fce000(v2->f0x14_32);
         if (v3 != NULL) {
-            if ((uint8_t)VCALL(v3, 3)(v3)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 3))(v3)   != 0) {
                 sub_1414661b0(a1, v1, v3, a2);
             }
         }

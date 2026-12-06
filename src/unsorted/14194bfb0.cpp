@@ -9,7 +9,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_14194bfb0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
+struct class_146500770 *sub_14194bfb0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
     struct class_146500770 *v1;
 
@@ -17,7 +17,7 @@ void sub_14194bfb0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
     if (v1 != NULL) {
         ((struct class_146500770 *)(v1))->ctor(a4);
     }
-    return;
+    return v1;
 }
 
 struct class_146500770 *class_146500770::ctor(uint64_t a2)
@@ -25,8 +25,8 @@ struct class_146500770 *class_146500770::ctor(uint64_t a2)
     void *v1;
 
     ((struct class_1465004b0 *)((struct class_1465004b0 *)this))->ctor(15, a2, 0);
-    this->vt = ((struct class_146500770_vtbl *)((void *)&g_146500770));
-    *(uint128_u *)(((char *)((void *)this)) + 32) = 0;
+    this->vt = (void *)&g_146500770;
+    *(uint128_u *)((void *)this + 32) = 0;
     this->f0x30_32 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();

@@ -4,29 +4,31 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/1411b26d0.h"
 
-float sub_144962810(struct s_144962810_0 *a1, float a2)
+void sub_144962810(struct s_144962810_0 *a1, float a2)
 {
     float v1, v2;
+    bool v3;
 
     v1 = f32_min_x86(f32_max_x86(a2, 0.0f), 1.0f);
     a1->f0x34_f32 = v1;
     v2 = a1->f0x20_f32;
-    if (v2 == 0.0f) {
+    v3 = f32_unordered(v2, 0.0f);
+    if (!f32_lessgreater(v2, 0.0f) && !v3) {
         a1->f0x30_f32 = v1;
     }
-    return v1;
+    return;
 }
 
-void sub_144962840(void *a1)
+struct s_144962840_16 *sub_144962840(void *a1)
 {
     struct s_144962840_32 *v1;
     uint64_t v2, v4, v5;
-    struct s_144962840_33 *v3;
+    struct s_144962840_16 *v3;
     uint64_t local_8;
 
     v1 = *(ptr_u *)a1;
     v2 = *(uint64_u *)&g_14abce178;
-    v3 = (struct s_144962840_33 *)v1->f0x0_64;
+    v3 = (struct s_144962840_16 *)v1->f0x0_64;
     local_8 = (uint64_t)v3;
     if (((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1) {
         v4 = *(uint64_u *)&g_14abce1e8;
@@ -34,9 +36,9 @@ void sub_144962840(void *a1)
         if (((v5 > 0xffffff) | ((uint64_t)&local_8 < v4)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
             v1 = *(ptr_u *)a1;
-            v3 = (struct s_144962840_33 *)local_8;
+            v3 = (struct s_144962840_16 *)local_8;
         }
     }
     sub_144962810(v3->f0x10_64, v1->f0x8_32);
-    return;
+    return v3;
 }

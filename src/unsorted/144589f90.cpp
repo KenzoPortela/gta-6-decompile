@@ -12,21 +12,22 @@ uint64_t class_146634390::vf14()
 {
     struct class_146631ed0 *v1, *v5;
     struct s_144589f90_32 *v2;
-    void *v3, *v4;
+    struct class_14663bde0 *v3;
+    void *v4;
     uint32_t local_48;
 
     v1 = (struct class_146631ed0 *)this->f0xc0_64;
     if (v1 == NULL) {
-        v2 = (struct s_144589f90_32 *)sub_14503e0d0(((void *)(this->f0x28_64)));
+        v2 = (struct s_144589f90_32 *)sub_14503e0d0(this->f0x28_64);
         v3 = *(ptr_u *)&g_14abcc310;
         v4 = (void *)v2->f0x90_64;
         local_48 = 68;
-        v1 = (struct class_146631ed0 *)VCALL(v3, 14)(v3, this, 224, &local_48);
-        sub_14538eaf0(((struct s_140185980_3 *)(&local_48)));
-        ((struct class_146631ed0 *)(v1))->ctor(v4, ((struct s_14012ea30_0 *)(&local_48)), 0.0, 0, 0);
+        v1 = (struct class_146631ed0 *)v3->vt->vf14__purecall(v3, this, 224, &local_48);
+        sub_14538eaf0(&local_48);
+        ((struct class_146631ed0 *)(v1))->ctor(v4, &local_48, 0.0, 0, 0);
         v5 = (struct class_146631ed0 *)this->f0xc0_64;
         if (v5 != NULL) {
-            sub_14503e5c0(((struct class_146568df0 *)(v5)));
+            sub_14503e5c0(v5);
         }
         this->f0xc0_64 = (uint64_t)v1;
     }

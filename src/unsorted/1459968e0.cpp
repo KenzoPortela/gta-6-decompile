@@ -6,30 +6,30 @@
 #include "unsorted/14174ab10.h"
 #include "unsorted/141a86a60.h"
 
-void class_14621c380::vf140()
+struct class_14621c380 *class_14621c380::vf140()
 {
-    struct s_1459968e0_32 *v1;
+    struct s_1459968e0_16 *v1;
     uint8_t v2;
     uint32_t v3, v4, v5;
     uint128_t local_48;
     uint128_t local_38;
     uint8_t local_28[24];
 
-    v1 = (struct s_1459968e0_32 *)sub_140871a00();
+    v1 = (struct s_1459968e0_16 *)sub_140871a00();
     if (v1 != NULL) {
         v2 = this->f0x109_8;
-        local_38 = *(uint128_t *)(((char *)((void *)this)) + 240);
-        local_48 = *(uint128_t *)(((char *)((void *)this)) + 224);
+        local_38 = *(uint128_t *)((void *)this + 240);
+        local_48 = *(uint128_t *)((void *)this + 224);
         v3 = this->f0xd8_32;
         v4 = this->f0x100_32;
-        *(uint128_t *)local_28 = *(uint128_u *)(((char *)((void *)this)) + 192);
+        *(uint128_t *)local_28 = *(uint128_u *)((void *)this + 192);
         *(uint64_u *)&local_28[16] = this->f0xd0_64;
-        ((struct class_14621c380 *)((struct class_14621c380 *)v1))->ctor_2(this->f0xb8_32, this->f0xbc_32, ((struct s_140001830_35 *)(local_28)), v3, v4, ((uint64_t)(&local_48)), ((uint64_t)(&local_38)), v2);
+        ((struct class_14621c380 *)((struct class_14621c380 *)v1))->ctor_2(this->f0xb8_32, this->f0xbc_32, local_28, v3, v4, &local_48, &local_38, v2);
         v5 = this->f0x104_32;
         v1->f0x108_8 = this->f0x108_8;
         v1->f0x104_32 = v5;
     }
-    return;
+    return v1;
 }
 
 struct class_14621c380 *class_14621c380::ctor_2(uint32_t a2, uint32_t a3, struct s_140001830_35 *a4, uint32_t a5, uint32_t a6, uint64_t a7, uint64_t a8, uint8_t a9)
@@ -53,8 +53,8 @@ struct class_14621c380 *class_14621c380::ctor_2(uint32_t a2, uint32_t a3, struct
     v5 = a4->f0x10_64;
     local_6c = a2;
     *(uint64_u *)&local_48[16] = v5;
-    ((struct class_14621ad00 *)((struct class_14621ad00 *)this))->ctor(&local_6c, a3, ((struct s_140001830_35 *)(local_48)), v2, ((uint64_t)(&local_68)), ((uint64_t)(&local_58)));
-    this->vt = ((struct class_14621c380_vtbl *)((void *)&g_14621c380));
+    ((struct class_14621ad00 *)((struct class_14621ad00 *)this))->ctor(&local_6c, a3, local_48, v2, &local_68, &local_58);
+    this->vt = (void *)&g_14621c380;
     this->f0x100_32 = v3;
     this->f0x104_32 = 0;
     this->f0x108_8 = 0;

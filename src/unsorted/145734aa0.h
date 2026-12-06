@@ -107,7 +107,7 @@ _Static_assert(sizeof(struct class_1463f12a0) == 20, "");
     uint32_t f0x24_32;
 struct class_1463f12e0 { union { struct class_1463f12e0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463f12e0 
 #ifdef __cplusplus
-struct class_1463f12e0 * ctor(struct s_1410d5e10_1 *a2); void vf7();
+struct class_1463f12e0 * ctor(struct s_1410d5e10_1 *a2); uint64_t vf7();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463f12e0) == 40, "");
@@ -130,7 +130,7 @@ _Static_assert(sizeof(struct class_1463f1460) == 64, "");
     uint8_t _pad_0x3c[4];
 struct class_1463f14a0 { union { struct class_1463f14a0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463f14a0 
 #ifdef __cplusplus
-struct class_1463f14a0 * ctor(struct s_1410d5e10_1 *a2); void vf4(); void vf7();
+struct class_1463f14a0 * ctor(struct s_1410d5e10_1 *a2); uint64_t vf7(); void vf4();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463f14a0) == 64, "");

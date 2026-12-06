@@ -4,13 +4,15 @@
 #include "unsorted/140064010.h"
 #include "unsorted/140cdd5b0.h"
 
-void sub_1438a9170(void *a1)
+uint64_t sub_1438a9170(void *a1)
 {
     struct s_1438a9170_32 *v1;
+    uint32_t v2;
 
-    v1 = ((struct class_1462f7170 *)(*(ptr_u *)a1));
-    if ((v1->f0xe8_32 & 0x3c0000) != 0x140000) {
-        return;
+    v1 = *(ptr_u *)a1;
+    v2 = v1->f0xe8_32 & 0x3c0000;
+    if (v2 != 0x140000) {
+        return v2;
     }
-    ((struct class_1462f7170 *)((struct class_1462f7170 *)v1))->vf98(3); return;
+    return ((struct class_1462f7170 *)((struct class_1462f7170 *)v1))->vf98(3);
 }

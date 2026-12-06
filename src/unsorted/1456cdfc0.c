@@ -3,7 +3,7 @@
 #include "unsorted/1456cdfc0.h"
 #include "unsorted/14088add0.h"
 
-int32_t sub_1456cdfc0(void)
+void sub_1456cdfc0(void)
 {
     *(uint32_u *)&g_1474466a0 = 0;
     *(uint32_u *)&g_147446770 = 0;
@@ -195,5 +195,5 @@ int32_t sub_1456cdfc0(void)
     *(uint128_t *)&g_147447c30 = 0;
     *(uint128_u *)&g_147447cad = 0;
     *(uint128_t *)&g_147447ca0 = 0;
-    return 0;
+    return;
 }

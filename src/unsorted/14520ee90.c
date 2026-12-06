@@ -21,10 +21,10 @@ void sub_14520ee90(struct s_14520ee90_0 *a1)
 
 void sub_14520eee0(struct s_14520eee0_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v4, v10, v11, v13, v14, v16, v17, v18, v20, v23, v24, v25, v28, v32;
-    void *v3, *v6, *v22, *v30, *v31, *v35, *v36, *v37;
+    uint32_t v1, v2, v4, v10, v11, v13, v14, v16, v17, v18, v20, v23, v24, v25, v28, v33;
+    void *v3, *v6, *v22, *v31, *v32, *v36, *v37, *v38;
     struct s_14520eee0_32 *v5;
-    uint64_t v7, v8, v9, v12, v15, v19, v21, v26, v27, v29, v33, v34;
+    uint64_t v7, v8, v9, v12, v15, v19, v21, v26, v27, v29, v30, v34, v35;
 
     v1 = a1->f0x1c_32;
     v2 = a2 & 0x1ffff;
@@ -121,25 +121,26 @@ void sub_14520eee0(struct s_14520eee0_0 *a1, uint32_t a2)
     if (v28 == 0) {
         return;
     }
-    v29 = 0;
+    v29 = ((uint64_t)v28 << 3) + ((uint64_t)v28 << 5);
+    v30 = 0;
     do {
-        v30 = (void *)v5 + v29;
-        v31 = v30 + 4;
-        v32 = *(uint32_u *)(v30 + 20);
-        v33 = v32 * (uint64_t)v4;
-        v34 = (*(uint32_u *)v31 - 1) * (uint64_t)v32;
-        if (v33 == v34) goto continue_b13;
-        v35 = *(ptr_u *)(v30 + 8);
-        v36 = v35 + v34;
-        v37 = v35 + v33;
-        if (v32 != 4) {
-            memcpy(v37, v36, v32);
+        v31 = (void *)v5 + v30;
+        v32 = v31 + 4;
+        v33 = *(uint32_u *)(v31 + 20);
+        v34 = v33 * (uint64_t)v4;
+        v35 = (*(uint32_u *)v32 - 1) * (uint64_t)v33;
+        if (v34 == v35) goto continue_b13;
+        v36 = *(ptr_u *)(v31 + 8);
+        v37 = v36 + v35;
+        v38 = v36 + v34;
+        if (v33 != 4) {
+            memcpy(v38, v37, v33);
         } else {
-            *(uint32_u *)v37 = *(uint32_u *)v36;
+            *(uint32_u *)v38 = *(uint32_u *)v37;
         }
     continue_b13:
-        *(uint32_u *)v31 = *(uint32_u *)v31 - 1;
-        v29 = v29 + 40;
-    } while (((uint64_t)v28 << 3) + ((uint64_t)v28 << 5) != v29);
+        *(uint32_u *)v32 = *(uint32_u *)v32 - 1;
+        v30 = v30 + 40;
+    } while (v29 != v30);
     return;
 }

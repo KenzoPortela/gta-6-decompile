@@ -5,7 +5,7 @@
 #include "unsorted/141bfef50.h"
 #include "unsorted/144dc06e0.h"
 
-float sub_141bff220(void *a1, struct s_141bff220_1 *a2, uint8_t a3, uint32_t a4, uint8_t a5, uint64_t a6)
+void sub_141bff220(void *a1, struct s_141bff220_1 *a2, uint8_t a3, uint32_t a4, uint8_t a5, uint64_t a6)
 {
     uint32_t v1;
     uint64_t v2;
@@ -22,7 +22,7 @@ float sub_141bff220(void *a1, struct s_141bff220_1 *a2, uint8_t a3, uint32_t a4,
     if (a3 == 0) {
         v1 = 0;
     } else {
-        ((int32_t (*)(FD_ANYARGS))sub_141bff0c0)(a2,   &v2);
+        sub_141bff0c0(a2,   &v2);
         v1 = v2;
     }
     v3 = a5;
@@ -45,5 +45,5 @@ float sub_141bff220(void *a1, struct s_141bff220_1 *a2, uint8_t a3, uint32_t a4,
     if (v4 != NULL) {
         *(float_u *)v4 = v6;
     }
-    return v6;
+    return;
 }

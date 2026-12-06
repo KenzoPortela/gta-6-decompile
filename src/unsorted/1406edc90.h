@@ -30,7 +30,7 @@ extern uint64_t g_149e48c08;
 extern uint64_t g_149e48c10;
 extern uint64_t g_149e48c18;
 
-void sub_1406edc90(struct s_1406edc90_0 *a1, struct s_1406edc90_1 *a2);
+uint64_t sub_1406edc90(struct s_1406edc90_0 *a1, struct s_1406edc90_1 *a2);
 
 #ifdef __cplusplus
 }

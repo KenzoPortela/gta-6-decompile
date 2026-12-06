@@ -16,19 +16,14 @@ void sub_145a67180(uint32_t a1, uint32_t a2)
     sub_145a671b0(); return;
 }
 
-uint64_t sub_145a671b0(void)
+void sub_145a671b0(void)
 {
-    uint64_t v1;
-
     *(uint32_u *)&g_1476599dc = 0;
-    if (*(uint8_t *)&g_1476599cc == 0) {
-        v1 = 0;
-    } else {
+    if (*(uint8_t *)&g_1476599cc != 0) {
         *(uint32_u *)&g_1476599dc = 1;
         *(uint32_u *)&g_1476599e0 = 0;
         *(uint64_u *)&g_147659a08 = 0;
         *(ptr_u *)&g_1476599e8 = (void *)sub_1425f2900;
-        v1 = (uint64_t)sub_1425f2900;
     }
-    return v1;
+    return;
 }

@@ -32,12 +32,12 @@ void sub_14309e990(struct s_144e2d5a0_1 *a1, struct s_14309e990_1 *a2)
     return;
 }
 
-float sub_14309e9f0(struct s_14309e9f0_0 *a1, struct s_14309e9f0_1 *a2)
+void sub_14309e9f0(struct s_14309e9f0_0 *a1, struct s_14309e9f0_1 *a2)
 {
     uint128_t xmm4;
     uint32_t v1, v3, v13;
     struct s_14309e9f0_32 *v2;
-    float v4, v11, v12, v14, v15;
+    float v4, v11, v12, v14, v15, v16;
     struct s_14309e9f0_33 *v5;
     uint128_t v6, v8, v9;
     struct s_14309e9f0_34 *v7;
@@ -103,9 +103,10 @@ L_b8:
             __unreachable();
         }
     }
-    v15 = f32_fma(-v14, v11 * v4, as_f32((uint32_t)sub_144e2d5a0(a2, a1, local_4c, 2, 0)));
+    v15 = v11 * v4;
+    v16 = f32_fma(-v14, v15, as_f32((uint32_t)sub_144e2d5a0(a2, a1, local_4c, 2, 0)));
     a2->f0x8_32 = 2;
-    a2->f0x0_f32 = v15;
+    a2->f0x0_f32 = v16;
     a2->f0xc_32 = v13;
-    return v15;
+    return;
 }

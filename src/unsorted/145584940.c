@@ -17,12 +17,12 @@ void sub_145584940(struct s_145584940_0 *a1, float a2)
     uint64_t v1, v8;
     uint128_t v2, v3, v4;
     void *v5;
-    uint32_t v6, v10, v11, v12, v13, v14, v15, v16, v18, v19, v20, v21;
+    uint32_t v6, v10, v11, v12, v13, v14, v15, v16, v18, v19, v20, v21, v23;
     struct s_145584940_32 *v7;
     uint16_t v9;
     uint8_t v17;
     bool v22;
-    struct s_14128acf0_0 *v23;
+    struct s_14128acf0_0 *v24;
     uint128_t local_78;
     uint128_t local_68;
     uint128_t local_58;
@@ -92,11 +92,12 @@ L_b10:
     if (v22) {
         v13 = v12;
     }
-    if (v13 >= 251 && (v17 != 0 ? v19 : v18) >= 251) {
+    v23 = v17 != 0 ? v19 : v18;
+    if (v13 >= 251 && v23 >= 251) {
         a1->f0x38_32 = v21;
-        v23 = (struct s_14128acf0_0 *)sub_144e29d40(*(uint32_u *)v5);
-        if (v23 != NULL) {
-            sub_14128acf0(v23, 1); return;
+        v24 = (struct s_14128acf0_0 *)sub_144e29d40(*(uint32_u *)v5);
+        if (v24 != NULL) {
+            sub_14128acf0(v24, 1); return;
         }
     }
     return;

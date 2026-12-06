@@ -22,7 +22,7 @@ int32_t class_1464a8b10::vf50(void *a2)
         v2 = 33;
     } else {
         if ((int32_t)v1->f0x1f0_32 >= 0) {
-            v3 = (struct s_1436ec6a0_33 *)sub_144fa45a0(((struct class_1464de9c0 *)(this)));
+            v3 = (struct s_1436ec6a0_33 *)sub_144fa45a0(this);
             if (v3 == NULL || v3->f0x30_8 != 4) {
                 return 703;
             }

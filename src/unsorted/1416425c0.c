@@ -53,7 +53,7 @@ float sub_141642600(struct s_141642600_0 *a1, uint64_t a2, void *a3, void *a4)
             *(uint64_u *)&local_d8[8] = 0xffffffff00000000;
             *(uint16_u *)&local_d8[16] = 1;
             if ((a1->f0x18_8 & 0x20) == 0) {
-                if ((uint8_t)VCALL(a1, 97)(a1, local_d8)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 97))(a1, local_d8)   != 0) {
                     v3 = (void *)a1->f0x8_64;
                     VCALL(v3, 10)(v3, &local_88);
                     v4 = *(v256_u *)((void *)a1 + 80);

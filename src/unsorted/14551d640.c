@@ -2,9 +2,9 @@
 #include "imports.h"
 #include "unsorted/14551d640.h"
 
-uint128_t sub_14551d640(void *a1, void *a2)
+void sub_14551d640(void *a1, void *a2)
 {
-    uint128_t v1, v10;
+    uint128_t v1;
     void *v2, *v3, *v4, *v5, *v6, *v7, *v8, *v9;
 
     v1 = *(uint128_t *)a2;
@@ -24,7 +24,6 @@ uint128_t sub_14551d640(void *a1, void *a2)
     v8 = a1 + 112;
     *(uint128_t *)v8 = v_fmul32x4(v1, *(uint128_u *)v8);
     v9 = a1 + 128;
-    v10 = v_fmul32x4(v1, *(uint128_u *)v9);
-    *(uint128_t *)v9 = v10;
-    return v10;
+    *(uint128_t *)v9 = v_fmul32x4(v1, *(uint128_u *)v9);
+    return;
 }

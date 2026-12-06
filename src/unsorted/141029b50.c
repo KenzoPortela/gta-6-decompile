@@ -18,10 +18,10 @@ int32_t sub_141029b50(struct class_14652df90 *a1, void *a2)
     uint128_t local_38;
     uint128_t local_28;
 
-    if ((uint8_t)VCALL(a2, 20)(a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 20))(a2)   == 0) {
         v1 = 0;
     } else {
-        v2 = (uint8_t)VCALL(a2, 1)(a2, 0xece9b297)   == 0 ? NULL : a2;
+        v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0xece9b297)   == 0 ? NULL : a2;
         v3 = VCALL(v2, 22)(v2);
         if (v3 == 0) {
             v1 = 0;

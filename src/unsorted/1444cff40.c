@@ -142,7 +142,7 @@ void sub_1444d01a0(void *a1, uint32_t a2, uint32_t a3, uint32_t a4)
             v3 = (struct s_142272920_2 *)sub_1409e4c30(a3);
             if (v3 != NULL) {
                 *(uint32_u *)(v2 + 12) = a3;
-                sub_142272920(sub_140388070(), (uint8_t)a2, v3); return;
+                sub_142272920(sub_140388070(v2 + 8), (uint8_t)a2, v3); return;
             }
         }
     }

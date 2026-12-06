@@ -27,6 +27,6 @@ int16_t sub_1412952e0(void *a1, uint64_t a2, struct s_1412953a0_1 *a3, uint64_t 
     local_538 = v3;
     sub_1451ae4b0(v2, &local_538, &local_548);
     sub_144f65500(v2, a2, 1, 0);
-    sub_141295390(local_528, a3);
+    sub_141295390(local_528, a3, 1, 0);
     return sub_14141abe0(local_528, a4, 0xffffffffffffffff, v1);
 }

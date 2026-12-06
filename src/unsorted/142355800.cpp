@@ -34,21 +34,19 @@ void sub_142355800(struct s_142355800_0 *a1)
     sub_142354a70(a1);
     v1 = (struct s_142355800_32 *)a1->f0x110_64;
     if (v1 != NULL) {
-        v2 = v1->f0x18_32;
-        v1->f0x18_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x18_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
         }
     }
     v3 = (struct s_142355800_33 *)a1->f0x480_64;
     if (v3 != NULL) {
-        v4 = (struct s_142355800_33 *)a1->f0x480_64;
+        v4 = (struct s_142355800_33 *)atomic_cas64((uint64_t)&a1->f0x480_64, (uint64_t)v3, 0);
         v5 = v3 == v4;
-        a1->f0x480_64 = v5 ? 0 : (uint64_t)v4;
         if ((uint64_t)v3 == (v5 ? (uint64_t)v3 : (uint64_t)v4)) {
-            v6 = ((char *)((void *)a1)) + 1120;
+            v6 = (void *)a1 + 1120;
             v7 = (struct s_142355800_34 *)v3->f0x18_64;
-            for (; v7 != NULL; v7 = ((struct s_142355800_34 *)(v7->f0x0_64))) {
+            for (; v7 != NULL; v7 = v7->f0x0_64) {
                 v8 = (struct s_142355800_35 *)v7->f0x8_64;
                 if (v8 == v6 && (uint64_t)v8 != v7->f0x18_64) {
                     v7->f0x8_64 = v8->f0x10_64;
@@ -86,7 +84,7 @@ void sub_142355800(struct s_142355800_0 *a1)
     }
     ((struct class_1463158c0 *)((struct class_1463158c0 *)((uint64_t)a1 + 800)))->dtor();
     ((struct class_1463158c0 *)((struct class_1463158c0 *)((uint64_t)a1 + 496)))->dtor();
-    sub_142263350(((struct s_142263350_0 *)(((char *)((void *)a1)) + 152)));
+    sub_142263350((void *)a1 + 152);
     a1->f0x8c_32 = 0;
     v14 = a1->f0x90_64;
     sub_144fc9930(&local_20, 0);

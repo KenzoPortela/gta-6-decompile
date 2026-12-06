@@ -7,10 +7,10 @@
 struct class_146505540 *class_146505540::ctor_4()
 {
     this->f0x8_64 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
+    *(uint128_u *)((void *)this + 24) = 0;
     this->f0x28_64 = 0;
     this->f0x30_32 = 0x9f38e706;
-    this->vt = ((struct class_146505540_vtbl *)((void *)&g_146505540));
+    this->vt = (void *)&g_146505540;
     this->f0x10_32 = 1;
     return this;
 }

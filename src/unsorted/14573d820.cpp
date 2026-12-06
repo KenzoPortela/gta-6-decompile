@@ -10,7 +10,7 @@ uint64_t class_1462fc810::vf26(void *a2)
     uint64_t v2;
     uint8_t local_118[264];
 
-    if (((uint64_t)(sub_140643c10(this, local_118, a2))) == (uint64_t)local_118) {
+    if (sub_140643c10(this, local_118, a2) == (uint64_t)local_118) {
         v1 = (void *)this->f0x8_64;
         v2 = VCALL(v1, 26)(v1, local_118);
     } else {

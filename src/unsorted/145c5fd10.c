@@ -18,7 +18,7 @@ struct s_145c5fd10_0 *sub_145c5fd10(struct s_145c5fd10_0 *a1)
     return a1;
 }
 
-int32_t sub_145c5fd20(void)
+void sub_145c5fd20(void)
 {
     *(uint8_t *)&g_14a951b20 = 0;
     *(uint64_u *)&g_14a951b24 = 0;
@@ -37,5 +37,5 @@ int32_t sub_145c5fd20(void)
     *(uint8_t *)&g_14a951bbf = 0;
     *(uint128_u *)&g_14a951ba8 = 0;
     *(uint32_u *)&g_14a951bb8 = 0;
-    return 0;
+    return;
 }

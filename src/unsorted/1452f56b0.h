@@ -26,7 +26,7 @@ void sub_1452f5780(struct s_1452f5780_0 *a1);
 void sub_1452f5790(struct s_1452f5790_0 *a1);
 void *sub_1452f57a0(uint64_t a1);
 void *sub_1452f5830(uint32_t a1);
-uint64_t sub_1452f5860(void *a1, struct s_1452f5860_1 *a2, struct s_1452f5860_2 *a3);
+void sub_1452f5860(void *a1, struct s_1452f5860_1 *a2, struct s_1452f5860_2 *a3);
 
 #ifdef __cplusplus
 }

@@ -48,7 +48,7 @@ extern uint8_t g_1492e157c;
 extern uint8_t g_1492e1580;
 extern uint8_t g_1492e1584;
 
-void sub_140295980(struct s_140295980_0 *a1, uint64_t a2, uint128_t a3, void *a4, uint64_t a5, uint64_t a6, uint32_t a7);
+uint64_t sub_140295980(struct s_140295980_0 *a1, uint64_t a2, uint128_t a3, void *a4, uint64_t a5, uint64_t a6, uint32_t a7);
 uint64_t sub_140295de0(void *a1);
 int8_t sub_140295ea0(struct s_140295ea0_0 *a1, int16_t a2, float a3);
 

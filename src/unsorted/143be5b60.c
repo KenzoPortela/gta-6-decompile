@@ -43,7 +43,7 @@ void sub_143be5b60(struct s_143be5b60_0 *a1, float a2)
     a1->f0x15c_32 = 0x3f4ccccd;
     a1->f0x58_32 = 0;
     sub_143be5b50(a1, 0);
-    if ((uint8_t)VCALL(v1, 114)(v1, 0)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 114))(v1, 0)   != 0) {
         sub_143be5b50(a1, 1);
     }
     return;

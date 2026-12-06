@@ -21,7 +21,7 @@ void sub_1407c5a40(struct s_1407c5a40_0 *a1, void *a2, uint8_t a3)
         return;
     }
     v2 = *(float_u *)&g_14a15dfa0;
-    v3 = sub_1407c5ba0();
+    v3 = ((float (*)(FD_ANYARGS))sub_1407c5ba0)(0);
     if (!(as_f32((uint32_t)v3) > 1.35f)) {
         if (!(v2 > 50.0f)) {
             *(uint128_t *)a1 = *(uint128_t *)a2;
@@ -69,9 +69,11 @@ float sub_1407c5ba0(void)
 
 float sub_1407c5bd0(uint128_t a1, float a2)
 {
-    float v1, v2;
+    float v1, v3;
+    uint128_t v2;
 
     v1 = f32_fma(a2, 0.0028571428f, -0.14285713f);
-    v2 = as_f32((uint32_t)sub_140e90eb0(a1)) * as_f32((uint32_t)v_select32x4(insert128(0x3b3b3ee7, (uint32_t)-(int32_t)(v1 < 0.0f), 0, 32), u128(0x4448000044480000, 0x4448000044480000), insert128(0x45160000, as_u32(f32_fma(f32_min_x86(1.0f, v1), 2400.0f, 800.0f)), 0, 32)));
-    return v2;
+    v2 = insert128(0x45160000, as_u32(f32_fma(f32_min_x86(1.0f, v1), 2400.0f, 800.0f)), 0, 32);
+    v3 = as_f32((uint32_t)sub_140e90eb0(a1)) * as_f32((uint32_t)v_select32x4(insert128(0x3b3b3ee7, (uint32_t)-(int32_t)(v1 < 0.0f), 0, 32), u128(0x4448000044480000, 0x4448000044480000), v2));
+    return v3;
 }

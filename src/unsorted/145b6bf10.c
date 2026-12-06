@@ -13,13 +13,13 @@
 #include "unsorted/144fb0e90.h"
 #include "unsorted/14516b7d0.h"
 
-void sub_145b6bf10(void *a1)
+int8_t sub_145b6bf10(void *a1)
 {
     sub_144fab4b0(128);
-    sub_145b6bf30(a1); return;
+    return sub_145b6bf30(a1);
 }
 
-void sub_145b6bf30(void *a1)
+int8_t sub_145b6bf30(void *a1)
 {
     struct s_140344660_0 *v1;
     uint8_t v2;
@@ -41,7 +41,7 @@ void sub_145b6bf30(void *a1)
             sub_144fb0e90();
         }
     L_145b6bf83:
-        ((void (*)(FD_ANYARGS))sub_141f8a1b0)(  &v4);
+        sub_141f8a1b0(  &v4);
         if (*(uint8_t *)&g_149247f68 != 1) goto continue_b12;
         for (;;) {
             v4 = sub_142578760(v1);
@@ -52,5 +52,5 @@ void sub_145b6bf30(void *a1)
     continue_b12:
         v2 = *(uint8_t *)a1;
     }
-    return;
+    return v2;
 }

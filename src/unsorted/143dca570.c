@@ -16,7 +16,7 @@ int32_t sub_143dca570(uint32_t a1)
         return 0;
     }
     if (a1 > 3) {
-        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31b38, 1, __noarg, 678, 0xe9c0d73e, 2, a1);
+        sub_1402675a0(&g_146c31b38, 1, __noarg, 678, 0xe9c0d73e, 2, a1);
         v1 = 0;
     } else {
         v2 = (uint64_t)a1 * 336;

@@ -17,7 +17,7 @@ int32_t class_146289450::vf8()
     struct s_141f98900_33 *v2;
     void *v3;
 
-    v1 = (struct s_141f98900_32 *)sub_145245780(((struct class_14626b050 *)(this)));
+    v1 = (struct s_141f98900_32 *)sub_145245780(this);
     if (v1 != NULL) {
         if ((uint8_t)sub_144e52850(v1->f0x9c_32) != 0) {
             return ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf8();
@@ -27,7 +27,7 @@ int32_t class_146289450::vf8()
             return ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf8();
         }
         v3 = (void *)v2->f0x10_64;
-        if ((*(uint8_t *)(((char *)(v3)) + 840) & 0x10) != 0 || (*(uint8_t *)(((char *)(v3)) + 844) & 0x20) != 0) {
+        if ((*(uint8_t *)(v3 + 840) & 0x10) != 0 || (*(uint8_t *)(v3 + 844) & 0x20) != 0) {
             if ((uint8_t)sub_145268800(v1) != 0) {
                 return 0;
             }

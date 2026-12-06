@@ -112,7 +112,7 @@ L_b5:
     v34 = a7;
     v35 = a6;
     if (as_f32((uint32_t)v_shuffle32x4(v33, v33, 3, 3, 7, 7)) > (float)(int32_t)(int16_t)(uint16_t)(v31 >> 48)) {
-        *(uint16_u *)((uint64_t)v15 + 0x1e4446) = (uint16_t)(v31 >> 48) + 1;
+        *(uint16_u *)((uint64_t)v15 + 0x1e4446) = (uint32_t)(uint16_t)(v31 >> 48) + 1;
     }
     *(uint64_u *)((uint64_t)v15 + 0x1e43a8) = v35;
     *(uint32_u *)((uint64_t)v15 + 0x1e43b0) = v34;

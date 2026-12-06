@@ -71,7 +71,7 @@ struct s_140c3fa10_1 {
     uint64_t f0x8_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140c3fa10_1) == 16, "");
-#define s_140c3fa70_0 class_146501920
+#define s_140c3fa70_0 class_1465018d0
 #define s_140c3f3e0_33 class_146628a10
 #define s_140c3fa80_33 class_146628a10
 
@@ -85,8 +85,8 @@ struct s_140196350_32;
 struct s_140c3f380_0;
 struct s_140c3f7d0_33;
 struct s_140c3fa10_1;
-#define s_140c3fa70_0 class_146501920
-struct class_146501920;
+#define s_140c3fa70_0 class_1465018d0
+struct class_1465018d0;
 struct s_140c3f380_0;
 struct s_140196350_32;
 
@@ -98,7 +98,7 @@ uint64_t sub_140c3f3e0(struct s_140c3f3e0_0 *a1, void *a2);
 void *sub_140c3f5d0(struct s_1437580d0_0 *a1, uint32_t a2, struct s_1409b30d0_0 *a3);
 struct s_140c3f620_0 *sub_140c3f620(struct s_140c3f620_0 *a1);
 void *sub_140c3f6a0(void *a1);
-uint64_t sub_140c3f6b0(void *a1, void *a2);
+void sub_140c3f6b0(void *a1, void *a2);
 int32_t sub_140c3f740(struct s_140c3f740_0 *a1);
 int32_t sub_140c3f770(uint64_t a1);
 void *sub_140c3f7b0(void *a1, void *a2);

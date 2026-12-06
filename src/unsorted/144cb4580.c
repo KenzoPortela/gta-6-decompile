@@ -127,20 +127,14 @@ void sub_144cb4730(struct s_144cb4730_0 *a1, struct s_144cb4730_1 *a2, uint32_t 
     sub_14076f850(a1->f0x10_64, a3, v1->f0xda0_32); return;
 }
 
-uint128_t sub_144cb4750(void *a1, void *a2)
+void sub_144cb4750(void *a1, void *a2)
 {
-    uint128_t v1;
-
-    v1 = *(uint128_t *)(a1 + 3456);
-    *(uint128_t *)a2 = v1;
-    return v1;
+    *(uint128_t *)a2 = *(uint128_t *)(a1 + 3456);
+    return;
 }
 
-uint128_t sub_144cb4760(void *a1, void *a2)
+void sub_144cb4760(void *a1, void *a2)
 {
-    uint128_t v1;
-
-    v1 = *(uint128_t *)(a1 + 3440);
-    *(uint128_t *)a2 = v1;
-    return v1;
+    *(uint128_t *)a2 = *(uint128_t *)(a1 + 3440);
+    return;
 }

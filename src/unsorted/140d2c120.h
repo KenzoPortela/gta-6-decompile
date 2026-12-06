@@ -55,7 +55,7 @@ extern uint64_t g_1491f9070;
 
 void sub_140d2c120(void *a1);
 void sub_140d2c130(void *a1);
-uint64_t sub_140d2c140(struct s_140d2c140_0 *a1);
+void sub_140d2c140(struct s_140d2c140_0 *a1);
 int8_t sub_140d2c290(struct s_140d2c290_0 *a1, void *a2, struct s_140d2c320_1 *a3);
 int32_t sub_140d2c310(uint32_t a1, struct s_140d2c320_1 *a2);
 int32_t sub_140d2c320(uint32_t a1, struct s_140d2c320_1 *a2);

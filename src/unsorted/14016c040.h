@@ -396,7 +396,7 @@ extern uint64_t g_14abbe948;
 extern uint64_t g_14abbe950;
 extern uint64_t g_14abc3ad0;
 
-uint64_t sub_14016c040(struct s_14016c040_0 *a1, uint128_t a2, void *a3, uint64_t a4, uint8_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
+void sub_14016c040(struct s_14016c040_0 *a1, uint128_t a2, void *a3, uint64_t a4, uint8_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
 
 #ifdef __cplusplus
 }

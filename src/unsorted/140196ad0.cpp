@@ -14,7 +14,7 @@
 int32_t class_146650250::sub_140196ad0()
 {
     uint32_t v1, v2, v3, v4, v9;
-    uint64_t v5, v6, v10;
+    uint64_t v5, v6, v10, v11;
     uint16_t v7;
     void *v8;
     uint8_t local_20[9];
@@ -32,7 +32,7 @@ int32_t class_146650250::sub_140196ad0()
                 if ((*(uint64_u *)&g_14764b548 | *(uint64_u *)&g_14764b538) == 0) {
                     v3 = *(uint32_u *)&g_14764b530;
                 } else {
-                    v3 = (uint32_t)((fn_t)*(uint64_u *)&g_14764b550)(&g_14764b538);
+                    v3 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_14764b550))(&g_14764b538);
                 }
                 *(uint8_t *)&g_14764b558 = (uint8_t)sub_1409d3e70(v3 + v2, (__clobbered_rdx & 0xffffffffffffff00) | 1);
                 atexit(sub_1425a2380);
@@ -48,15 +48,16 @@ int32_t class_146650250::sub_140196ad0()
             v6 = (uint64_t)&g_149e675f8;
             for (;;) {
                 v7 = *(uint16_u *)(v6 + 16);
-                if (v7 == 0) goto continue_140196b70;
+                if (v7 == 0) goto continue_b8;
                 v8 = *(ptr_u *)(v6 + 8);
                 v9 = this->f0xa8_32;
-                v10 = 0;
+                v10 = (uint32_t)v7 << 2;
+                v11 = 0;
                 do {
-                    if (*(uint32_u *)(((char *)(v8)) + v10) == v9) goto break_b12;
-                    v10 = v10 + 4;
-                } while ((uint32_t)v7 << 2 != v10);
-            continue_140196b70:
+                    if (*(uint32_u *)(((char *)(v8)) + v11) == v9) goto break_b12;
+                    v11 = v11 + 4;
+                } while (v10 != v11);
+            continue_b8:
                 v6 = v6 + 32;
                 if (v6 == v5) {
                     v6 = v5;

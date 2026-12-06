@@ -10,8 +10,9 @@ void sub_141900df0(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5)
     void *v1;
     struct s_144e40a00_0 *v2;
     uint128_t v3, v4, v5, v6, v7, v8, v9;
-    float v10, v12, v13;
+    float v10, v13, v14;
     uint8_t v11;
+    bool v12;
     uint8_t local_38[16];
 
     v1 = (void *)a5;
@@ -34,15 +35,16 @@ void sub_141900df0(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5)
     *(uint8_t *)v1 = as_f32((uint32_t)v9) > *(float_u *)&g_149aa3558 + 0.1f;
     v10 = *(float_u *)&g_149aa3554;
     v11 = *(uint8_t *)a4;
+    v12 = v11 == 0;
     if (v11 != 0) {
-        v12 = v10;
+        v13 = v10;
     } else {
-        v12 = *(float_u *)&g_149aa3550;
+        v13 = *(float_u *)&g_149aa3550;
     }
-    if (v11 != 0) {
+    if (!v12) {
         v10 = *(float_u *)&g_149aa3558;
     }
-    v13 = (as_f32((uint32_t)v9) - v12) / (v10 - v12);
-    *(uint32_u *)a3 = ~insert128(v9, (uint32_t)-(int32_t)(v13 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v13)), 0, 32);
+    v14 = (as_f32((uint32_t)v9) - v13) / (v10 - v13);
+    *(uint32_u *)a3 = ~insert128(v9, (uint32_t)-(int32_t)(v14 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v14)), 0, 32);
     return;
 }

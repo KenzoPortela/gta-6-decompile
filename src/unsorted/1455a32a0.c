@@ -16,7 +16,7 @@ void sub_1455a32a0(struct s_1455a32a0_0 *a1, struct s_145097b00_0 *a2, struct s_
 
     v1 = a1->f0x8_64;
     if (!((v1 >> 34) & 1)) {
-        sub_145097b00(a2, a1);
+        sub_145097b00(a2);
         v1 = a1->f0x8_64 | 0x400000000;
         a1->f0x8_64 = v1;
     }

@@ -89,7 +89,6 @@ extern uint32_t g_14a945150;
 extern uint8_t g_14a94518c[];
 
 int8_t sub_140b69ce0(struct s_140b69ce0_0 *a1, void *a2);
-void sub_140b69e10(struct class_1465c0c10 *self);
 void sub_140b6a2b0(struct s_140b6a2b0_0 *a1, float a2, float a3, float a4, uint8_t a5);
 __regs_t sub_140b6a4f0(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5, uint64_t a6, uint64_t a7);
 

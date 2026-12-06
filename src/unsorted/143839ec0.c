@@ -55,7 +55,7 @@ void sub_143839ec0(struct s_143839ec0_0 *a1, void *a2, void *a3)
     } while ((int64_t)v4 > 0);
     if ((uint64_t)v5 != (uint64_t)v3 + ((uint32_t)v2 << 4) && v5->f0x0_32 == 0x1a10b2a1) {
         v9 = (struct s_143839ec0_34 *)v5->f0x8_64;
-        if ((uint8_t)VCALL(v9, 5)(v9, 0xb80c9200, v4, v6)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 5))(v9, 0xb80c9200, v4, v6)   != 0) {
             sub_143685bb0(v9->f0xe8_64, v9->f0xf0_16, a1, local_120, &local_124);
         }
     }

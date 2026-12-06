@@ -6,9 +6,9 @@
 
 void sub_143064f90(struct s_143064f90_0 *a1, struct s_143064f90_1 *a2)
 {
-    uint64_t v1, v2, v4;
+    uint64_t v1, v2, v4, v5;
     int32_t v3;
-    void *v5;
+    void *v6;
 
     v1 = a2->f0x0_64;
     v2 = a2->f0x8_64;
@@ -20,14 +20,15 @@ void sub_143064f90(struct s_143064f90_0 *a1, struct s_143064f90_1 *a2)
         return;
     }
     if (v3 >= 1) {
-        v4 = 0;
+        v4 = (uint64_t)(uint32_t)v3 << 4;
+        v5 = 0;
         do {
-            v5 = (void *)a1 + v4;
-            if (*(uint64_u *)(v5 + 16) == v2 && *(uint64_u *)(v5 + 8) == v1) {
+            v6 = (void *)a1 + v5;
+            if (*(uint64_u *)(v6 + 16) == v2 && *(uint64_u *)(v6 + 8) == v1) {
                 return;
             }
-            v4 = v4 + 16;
-        } while ((uint64_t)(uint32_t)v3 << 4 != v4);
+            v5 = v5 + 16;
+        } while (v4 != v5);
     }
     a1->f0x4_32 = v3 + 1;
     *(uint128_u *)((void *)a1 + ((uint64_t)(uint32_t)v3 << 4) + 8) = *(uint128_u *)a2;

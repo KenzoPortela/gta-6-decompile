@@ -7,10 +7,10 @@
 #include "unsorted/144613260.h"
 #include "unsorted/144f68150.h"
 
-void class_146649c30::vf4()
+uint64_t class_146649c30::vf4()
 {
     struct s_144223250_0 *v1;
 
     v1 = (struct s_144223250_0 *)sub_144f68150();
-    sub_1400ea440(v1, this->f0x10_32); return;
+    return sub_1400ea440(v1, this->f0x10_32);
 }

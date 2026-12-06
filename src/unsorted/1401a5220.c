@@ -10,11 +10,11 @@
 #include "unsorted/144feae70.h"
 #include "unsorted/1450cc300.h"
 
-void sub_1401a5220(struct s_1401a5220_0 *a1, uint32_t a2, struct s_1401a5220_2 *a3, uint64_t a4)
+uint64_t sub_1401a5220(struct s_1401a5220_0 *a1, uint32_t a2, struct s_1401a5220_2 *a3, uint64_t a4)
 {
     uint64_t v1, v2, v3, v5, v6, v7, v8, v9, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22,
         v24, v25, v27, v28, v29, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41, v42, v43, v44,
-        v45, v46, v47, v48, v49, v50, v52, v53, v54, v56, v57, v58;
+        v45, v46, v47, v48, v49, v50, v52, v53, v54, v56, v57, v58, v59;
     struct s_1401a5220_32 *v4;
     struct s_1401a5220_33 *v10;
     void *v23;
@@ -243,11 +243,11 @@ void sub_1401a5220(struct s_1401a5220_0 *a1, uint32_t a2, struct s_1401a5220_2 *
     if (v57 == 0) {
         *(uint16_u *)&local_18[4] = v55->f0x16_16;
         *(uint32_u *)local_18 = v55->f0x12_32;
-        ((fn_t)v58)(v56, local_18, 1, 1);
+        v59 = ((fn_t)v58)(v56, local_18, 1, 1);
     } else {
         *(uint16_u *)&local_18[4] = v55->f0x16_16;
         *(uint32_u *)local_18 = v55->f0x12_32;
-        ((fn_t)v58)(v57, v56, local_18, 1, 1);
+        v59 = ((fn_t)v58)(v57, v56, local_18, 1, 1);
     }
-    return;
+    return v59;
 }

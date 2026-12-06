@@ -4,10 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 
-extern uint64_t g_14691a160;
 extern uint64_t g_14691a1a7;
-extern uint64_t g_14691a1e0;
-extern uint64_t g_14691a200;
 
 uint64_t sub_145a868e0(void);
 uint64_t sub_145a86940(void);

@@ -3,9 +3,9 @@
 #include "unsorted/1458d00c0.h"
 #include "unsorted/140014c20.h"
 
-void sub_1458d00c0(struct s_1458d00c0_0 *a1)
+uint64_t sub_1458d00c0(struct s_1458d00c0_0 *a1)
 {
-    sub_1458d00d0((uint8_t)a1->f0x8_32); return;
+    return sub_1458d00d0((uint8_t)a1->f0x8_32);
 }
 
 uint64_t sub_1458d00d0(uint8_t a1)

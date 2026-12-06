@@ -49,9 +49,9 @@ extern "C" {
 #define s_141127fb0_77 s_1400065c0_32
 #define s_141127fb0_79 s_141127fb0_75
 #define s_141127fb0_80 s_1400065c0_32
-#define s_141127fb0_83 s_140003ab0_36
+#define s_141127fb0_83 s_140001140_32
 #define s_141127fb0_86 s_141127fb0_84
-#define s_141127fb0_87 s_140003ab0_36
+#define s_141127fb0_87 s_140001140_32
 
 struct s_141127fb0_32 {
     union {

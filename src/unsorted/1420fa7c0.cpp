@@ -6,20 +6,22 @@
 #include "unsorted/144da31b0.h"
 #include "unsorted/14513cab0.h"
 
-void class_14662c150::vf31()
+uint64_t class_14662c150::vf31()
 {
     void *v1, *v2;
+    uint64_t v3;
 
-    v1 = ((char *)((void *)this)) + 432;
-    if (sub_144da31b0(((struct s_140837590_37 *)(v1))) != 0 && this->f0xad9_8 == 1) {
-        sub_1405f2360(((struct s_140318010_0 *)(sub_144da31b0(((struct s_140837590_37 *)(v1))))));
-        sub_14513ccb0(((struct s_1409d8bb0_32 *)(v1)), 0);
+    v1 = (void *)this + 432;
+    if (sub_144da31b0(v1) != 0 && this->f0xad9_8 == 1) {
+        sub_1405f2360(sub_144da31b0(v1));
+        sub_14513ccb0(v1, 0);
     }
-    v2 = ((char *)((void *)this)) + 440;
-    if (sub_144da31b0(((struct s_140837590_37 *)(v2))) != 0 && this->f0xad9_8 == 1) {
-        sub_1405f2360(((struct s_140318010_0 *)(sub_144da31b0(((struct s_140837590_37 *)(v2))))));
-        sub_14513ccb0(((struct s_1409d8bb0_32 *)(v2)), 0);
+    v2 = (void *)this + 440;
+    v3 = sub_144da31b0(v2);
+    if (v3 != 0 && this->f0xad9_8 == 1) {
+        sub_1405f2360(sub_144da31b0(v2));
+        v3 = sub_14513ccb0(v2, 0);
     }
     this->f0xad9_8 = 0;
-    return;
+    return v3;
 }

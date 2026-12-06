@@ -20,7 +20,8 @@ void sub_145c07980(void)
 {
     uint32_t v1, v3, v4, v5, v8;
     void *v2, *v7;
-    uint64_t v6, v9;
+    uint64_t v6, v10;
+    bool v9;
 
     v1 = *(uint32_u *)&g_1492dff90;
     v2 = *(ptr_u *)&g_1492dff98;
@@ -49,8 +50,9 @@ void sub_145c07980(void)
         if (v4 != v3) {
             v8 = v4 + 1;
             for (;;) {
+                v9 = v8 == v3;
                 if (v8 >= v3) {
-                    if (v8 == v3) break;
+                    if (v9) break;
                 } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v8 >> 4) * 1296 + (v8 & 0xf)))) goto L_b9;
                 v8 = v8 + 1;
             }
@@ -59,9 +61,9 @@ void sub_145c07980(void)
             v8 = v3;
         }
     L_b9:
-        v9 = (v8 & 0xf) * 80 + ((uint64_t)(v8 >> 4) * 1296 + (uint64_t)v2);
-        if (v9 == (uint64_t)(*(uint32_u *)&g_1492dff90 & 0xfffffff) * 1296 + *(uint64_u *)&g_1492dff98) break;
-        v7 = (void *)(v9 + 16);
+        v10 = (v8 & 0xf) * 80 + ((uint64_t)(v8 >> 4) * 1296 + (uint64_t)v2);
+        v7 = (void *)(v10 + 16);
+        if (v10 == (uint64_t)(*(uint32_u *)&g_1492dff90 & 0xfffffff) * 1296 + *(uint64_u *)&g_1492dff98) break;
         v4 = v8;
     }
     sub_141dfa1b0(); return;

@@ -2,11 +2,11 @@
 #include "imports.h"
 #include "unsorted/1456a0e7d.h"
 
-void sub_1456a0e7d(void *a1, void *a2, uint32_t a3)
+uint64_t sub_1456a0e7d(void *a1, void *a2, uint32_t a3)
 {
     uint128_t v1, v2, v4, v5, v6, v7, v8, v9, v11;
     void *v3;
-    uint64_t v10;
+    uint64_t v10, v12;
 
     v1 = a3;
     v2 = u128(0x100000001, 0x100000001);
@@ -18,7 +18,7 @@ void sub_1456a0e7d(void *a1, void *a2, uint32_t a3)
     v8 = 0;
     v9 = 0;
     v10 = 63;
-    do {
+    for (;;) {
         v11 = v_eq32x4(v2, v_shuffle32x4(v1, v1, 0, 0, 0, 0));
         v4 = v4 | (*(uint128_u *)v3 & v11);
         v5 = v5 | (*(uint128_u *)(v3 + 16) & v11);
@@ -26,15 +26,20 @@ void sub_1456a0e7d(void *a1, void *a2, uint32_t a3)
         v7 = v7 | (*(uint128_u *)(v3 + 48) & v11);
         v8 = v8 | (*(uint128_u *)(v3 + 64) & v11);
         v9 = v9 | (*(uint128_u *)(v3 + 80) & v11);
-        v2 = v_add32x4(v2, u128(0x100000001, 0x100000001));
-        v3 = v3 + 96;
-        v10 = v10 - 1;
-    } while (v10 != 0);
+        v12 = v10 - 1;
+        if (v10 != 1) {
+            v2 = v_add32x4(v2, u128(0x100000001, 0x100000001));
+            v3 = v3 + 96;
+            v10 = v12;
+        } else {
+            break;
+        }
+    }
     *(uint128_u *)a1 = v4;
     *(uint128_u *)(a1 + 16) = v5;
     *(uint128_u *)(a1 + 32) = v6;
     *(uint128_u *)(a1 + 96) = v7;
     *(uint128_u *)(a1 + 112) = v8;
     *(uint128_u *)(a1 + 128) = v9;
-    return;
+    return v12;
 }

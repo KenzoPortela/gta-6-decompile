@@ -26,7 +26,7 @@ void sub_1451cdf80(struct s_1451cdf80_0 *a1)
         if (class_1462e6510__vf36((struct class_1462e6510 *)v1) != 0) {
             v4 = (struct s_1451cdf80_34 *)sub_144fa1050(v2);
             if (v4 != NULL) {
-                ((void (*)(FD_ANYARGS))sub_1451ce040)(v4->f0x8_64,   &v5);
+                sub_1451ce040(v4->f0x8_64,   &v5);
                 local_2c = v5;
             }
         }

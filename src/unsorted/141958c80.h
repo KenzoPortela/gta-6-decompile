@@ -28,8 +28,8 @@ struct s_1400262f0_0;
 
 void sub_141958c80(struct class_1461fd4e0 *a1, uint32_t a2, uint32_t a3);
 void sub_141958f90(void *a1, uint32_t a2);
-uint64_t sub_141958fa0(uint32_t a1, void *a2, void *a3, uint32_t a4);
-int32_t sub_141959040(struct s_141959040_0 *a1, void *a2);
+void sub_141958fa0(uint32_t a1, void *a2, void *a3, uint32_t a4);
+void sub_141959040(struct s_141959040_0 *a1, void *a2);
 void *sub_141959160(uint32_t a1, void *a2, uint32_t a3);
 void sub_1419591f0(struct s_1419591f0_0 *a1, uint32_t a2);
 

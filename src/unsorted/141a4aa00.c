@@ -10,11 +10,11 @@
 uint64_t sub_141a4aa00(struct s_141a4aa00_0 *a1, void *a2, uint32_t a3, uint32_t a4)
 {
     void *v1, *v4, *v8, *v9;
-    uint32_t v2, v11;
+    uint32_t v2, v12;
     struct s_140b1ed80_0 *v3;
     struct s_141a4aa00_32 *v5;
     uint16_t v6, v7;
-    uint64_t v10;
+    uint64_t v10, v11;
 
     v1 = (void *)sub_1452d3cd0(a1);
     if ((uint8_t)(uint64_t)v1 == 0) {
@@ -60,16 +60,17 @@ uint64_t sub_141a4aa00(struct s_141a4aa00_0 *a1, void *a2, uint32_t a3, uint32_t
     if (v7 != 0) {
         v8 = (void *)v5->f0x28_64;
         v9 = *(ptr_u *)(v1 + 24);
-        v10 = 0;
+        v10 = (uint32_t)v7 << 2;
+        v11 = 0;
         do {
-            v11 = *(uint32_u *)(v8 + v10);
-            v1 = (void *)sub_14333a330(v9, v6, v11);
+            v12 = *(uint32_u *)(v8 + v11);
+            v1 = (void *)sub_14333a330(v9, v6, v12);
             if ((uint8_t)(uint64_t)v1 != 0) {
-                v2 = v11;
+                v2 = v12;
                 goto L_b11;
             }
-            v10 = v10 + 4;
-        } while ((uint32_t)v7 << 2 != v10);
+            v11 = v11 + 4;
+        } while (v10 != v11);
     }
     v2 = 0xa1212100;
     *(uint32_u *)a2 = v2;

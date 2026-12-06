@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/14048a0a0.h"
 #include "unsorted/1400b4580.h"
+#include "unsorted/140165f30.h"
 
 int8_t sub_14048a0a0(void)
 {
@@ -16,7 +17,7 @@ void sub_14048a0b0(void)
 
 void sub_14048a0c0(void)
 {
-    struct s_14048a0c0_32 *v1;
+    struct class_146208c60 *v1;
     uint32_t v2, v3;
     uint128_t local_18;
 
@@ -28,21 +29,19 @@ void sub_14048a0c0(void)
     return;
 }
 
-uint128_t sub_14048a100(void *a1, uint32_t a2, uint128_t a3)
+void sub_14048a100(void *a1, uint32_t a2, uint128_t a3)
 {
     uint128_t local_18;
 
     local_18 = *(uint128_t *)a1;
-    return sub_14048a120(&local_18, a2, a3);
+    sub_14048a120(&local_18, a2, a3);
+    return;
 }
 
-uint128_t sub_14048a120(void *a1, uint32_t a2, float a3)
+void sub_14048a120(void *a1, uint32_t a2, float a3)
 {
-    uint128_t v1;
-
-    v1 = *(uint128_t *)a1;
-    *(uint128_t *)&g_14a958410 = v1;
+    *(uint128_t *)&g_14a958410 = *(uint128_t *)a1;
     *(uint32_u *)&g_14a958420 = a2;
     *(float_u *)&g_14a958424 = a3;
-    return v1;
+    return;
 }

@@ -22,13 +22,16 @@ int8_t class_146609b30::vf4(struct s_14004dc20_0 *a2)
     struct s_14441acf0_34 *v8;
 
     v1 = (struct s_14441acf0_32 *)sub_144e6ea20(a2, this->f0x10_32);
-    if (v1 == NULL || !(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
+    if (v1 == NULL) {
+        return 0;
+    }
+    if (!(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
         return 0;
     }
     v2 = this->f0x18_8;
     if (v2 != 0 || this->f0x19_8 != 0) {
         v3 = v1->f0x9c_32;
-        v4 = (struct s_14441acf0_33 *)sub_144de6230(v3);
+        v4 = (struct s_14441acf0_33 *)sub_144de6230(v3, 28);
         if (v4 != NULL) {
             v5 = (struct s_140d234d0_0 *)sub_140d23460(v4->f0x9c_32);
             if (v5 != NULL) {

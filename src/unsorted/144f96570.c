@@ -9,8 +9,8 @@
 void sub_144f96570(struct s_144f96570_0 *a1, struct s_144f96570_1 *a2)
 {
     void *v1, *v3, *v4, *v8, *v12, *v17;
-    uint64_t v2, v6, v7, v9, v10, v11, v14;
-    uint8_t v5, v13, v15, v18;
+    uint64_t v2, v6, v7, v9, v10, v11, v15;
+    uint8_t v5, v13, v14, v18;
     int64_t v16;
 
     v1 = (void *)a1->f0x0_64;
@@ -39,20 +39,20 @@ void sub_144f96570(struct s_144f96570_0 *a1, struct s_144f96570_1 *a2)
         a2->f0x10_64 = v11;
         v12 = v3 + 1;
         v13 = *(uint8_t *)v12;
+        v14 = v13;
         if (v13 != 0) {
-            v14 = 0;
-            v15 = v13;
+            v15 = 0;
             do {
-                v16 = *(uint64_u *)(a2->f0x10_64 + (v14 << 3));
+                v16 = *(uint64_u *)(a2->f0x10_64 + (v15 << 3));
                 if (v16 > -1) goto continue_b9;
                 v17 = (void *)((uint64_t)v16 & 0x7fffffffffffffff);
                 if (v17 != NULL) {
                     sub_1400e9be0(v17, 32);
-                    v15 = *(uint8_t *)v12;
+                    v14 = *(uint8_t *)v12;
                 }
             continue_b9:
-                v14 = v14 + 1;
-            } while (v14 < v15);
+                v15 = v15 + 1;
+            } while (v15 < v14);
             v2 = a1->f0x3a_16;
         }
     }

@@ -8,16 +8,18 @@
 
 uint64_t sub_1403155a0(struct s_1403155a0_0 *a1, uint64_t a2, uint64_t a3)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3, v4;
 
+    v1 = a2 + a3 - 1;
+    v2 = -a3;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    v1 = (a2 + a3 - 1) & -a3;
+    v3 = v1 & v2;
     if ((*(uint8_t *)(a1->f0x8_64 + 34) & 1) != 0) {
-        v2 = ((fn_t)*(uint64_u *)&g_146ca8428)(v1, a3);
+        v4 = ((fn_t)*(uint64_u *)&g_146ca8428)(v3, a3);
     } else {
-        v2 = sub_144d9c140(a3, v1);
+        v4 = sub_144d9c140(a3, v3);
     }
-    return memset(v2, 0, v1);
+    return memset(v4, 0, v3);
 }

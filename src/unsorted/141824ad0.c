@@ -13,7 +13,7 @@ void sub_141824ad0(void *a1, void *a2)
     uint128_t local_28;
 
     v1 = *(ptr_u *)(*(uint64_u *)a1 + 24);
-    if ((uint32_t)VCALL(v1, 26)(v1)   == 3) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v1, 26))(v1)   == 3) {
         local_48 = *(uint128_t *)(sub_1400e0260(*(uint64_u *)a1) + 16);
         sub_144e46d90(&local_48, &local_28);
         v2 = local_28;

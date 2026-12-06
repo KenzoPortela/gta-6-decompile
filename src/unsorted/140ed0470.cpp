@@ -7,9 +7,9 @@
 struct class_1463b08d0 *class_1463b08d0::ctor()
 {
     ((struct class_1463b0810 *)((struct class_1463b0810 *)this))->ctor();
-    this->vt = ((struct class_1463b08d0_vtbl *)((void *)&g_1463b08d0));
+    this->vt = (void *)&g_1463b08d0;
     this->f0x18_32 = 0xbf800000;
-    *(uint128_u *)(((char *)((void *)this)) + 28) = 0;
+    *(uint128_u *)((void *)this + 28) = 0;
     this->f0x2c_32 = 0;
     return this;
 }

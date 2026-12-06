@@ -56,7 +56,7 @@ struct class_1463a3d70;
 extern const uint8_t g_1463a3d10[];
 extern const uint8_t g_1463a3d70[];
 
-void sub_1412a5c30(void);
+struct class_1463a3d70 *sub_1412a5c30(void);
 
 #ifdef __cplusplus
 }

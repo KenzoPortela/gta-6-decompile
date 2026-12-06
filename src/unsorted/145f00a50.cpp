@@ -3,7 +3,6 @@
 #include "unsorted/145f00a50.h"
 #include "unsorted/1400042c0.h"
 #include "unsorted/140141810.h"
-#include "unsorted/140148d10.h"
 #include "unsorted/141903010.h"
 
 void class_146567010::sub_145f00a50()
@@ -22,10 +21,10 @@ void class_146567010::sub_145f00a50()
     v4 = *(uint64_u *)(this->f0x40_64 + ((uint64_t)v1 << 3));
     v5 = v3;
     for (;;) {
-        v6 = ((struct s_140148d10_119 *)(*(ptr_u *)(this->f0x40_64 + ((uint64_t)v5 << 3))));
+        v6 = *(ptr_u *)(this->f0x40_64 + ((uint64_t)v5 << 3));
         if (v6->f0xe0_8 != 3) {
-            if ((uint8_t)sub_140145400(v6, ((void *)(v4))) == 0) {
-                sub_141903010(v6, ((void *)(v4)), 1);
+            if ((uint8_t)sub_140145400(v6, v4) == 0) {
+                sub_141903010(v6, v4, 1);
             }
         }
         v7 = v5 + 1;

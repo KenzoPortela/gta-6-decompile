@@ -12,8 +12,8 @@ struct s_14054fd30_0 *sub_14054fd30(struct s_14054fd30_0 *a1)
     void *v1;
     struct s_14054fd30_33 *v2;
     uint64_t v3;
-    uint8_t v4, v6, v7, v8;
-    uint128_t v5;
+    uint8_t v4, v5, v7, v8, v9;
+    uint128_t v6;
 
     sub_140550380(a1);
     v1 = (void *)*(uint64_t __seg_gs *)0x58;
@@ -104,10 +104,11 @@ struct s_14054fd30_0 *sub_14054fd30(struct s_14054fd30_0 *a1)
     a1->f0x3bc_16 = 0x3c00;
     a1->f0x3ce_8 = 100;
     a1->f0x3ba_16 = 0x3c00;
-    __unknown("unlifted vcvtps2ph",   -100.0f,   &v5);
-    a1->f0x3b8_16 = v5;
+    v5 = (v4 & 0x80) | 0x7e;
+    __unknown("unlifted vcvtps2ph",   -100.0f,   &v6);
+    a1->f0x3b8_16 = v6;
     a1->f0x3d8_8 = a1->f0x3d8_8 & 0xfe;
-    a1->f0x3d1_8 = (v4 & 0x80) | 0x7e;
+    a1->f0x3d1_8 = v5;
     a1->f0x3dc_8 = a1->f0x3dc_8 & 0xfe;
     a1->f0x3c2_16 = 0;
     a1->f0x388_32 = 0;
@@ -119,7 +120,7 @@ struct s_14054fd30_0 *sub_14054fd30(struct s_14054fd30_0 *a1)
     a1->f0x448_16 = 0;
     a1->f0x47a_16 = a1->f0x47a_16 & 0xfe00;
     a1->f0x472_16 = a1->f0x472_16 | 0x3fe;
-    v6 = a1->f0x471_8;
+    v7 = a1->f0x471_8;
     a1->f0x450_16 = 0x3c00;
     a1->f0x3f0_64 = 0x3c003c003c003c00;
     a1->f0x464_64 = 0x47000000474e20;
@@ -128,9 +129,9 @@ struct s_14054fd30_0 *sub_14054fd30(struct s_14054fd30_0 *a1)
     a1->f0x45c_16 = 0x3c00;
     a1->f0x46e_8 = 100;
     a1->f0x45a_16 = 0x3c00;
-    a1->f0x458_16 = v5;
+    a1->f0x458_16 = v6;
     a1->f0x478_8 = a1->f0x478_8 & 0xfe;
-    a1->f0x471_8 = (v6 & 0x80) | 0x7e;
+    a1->f0x471_8 = (v7 & 0x80) | 0x7e;
     a1->f0x47c_8 = a1->f0x47c_8 & 0xfe;
     a1->f0x462_16 = 0;
     a1->f0x428_32 = 0;
@@ -142,7 +143,7 @@ struct s_14054fd30_0 *sub_14054fd30(struct s_14054fd30_0 *a1)
     a1->f0x4e8_16 = 0;
     a1->f0x51a_16 = a1->f0x51a_16 & 0xfe00;
     a1->f0x512_16 = a1->f0x512_16 | 0x3fe;
-    v7 = a1->f0x511_8;
+    v8 = a1->f0x511_8;
     a1->f0x4f0_16 = 0x3c00;
     a1->f0x490_64 = 0x3c003c003c003c00;
     a1->f0x504_64 = 0x47000000474e20;
@@ -151,9 +152,9 @@ struct s_14054fd30_0 *sub_14054fd30(struct s_14054fd30_0 *a1)
     a1->f0x4fc_16 = 0x3c00;
     a1->f0x50e_8 = 100;
     a1->f0x4fa_16 = 0x3c00;
-    a1->f0x4f8_16 = v5;
+    a1->f0x4f8_16 = v6;
     a1->f0x518_8 = a1->f0x518_8 & 0xfe;
-    a1->f0x511_8 = (v7 & 0x80) | 0x7e;
+    a1->f0x511_8 = (v8 & 0x80) | 0x7e;
     a1->f0x51c_8 = a1->f0x51c_8 & 0xfe;
     a1->f0x502_16 = 0;
     a1->f0x4c8_32 = 0;
@@ -165,7 +166,7 @@ struct s_14054fd30_0 *sub_14054fd30(struct s_14054fd30_0 *a1)
     a1->f0x588_16 = 0;
     a1->f0x5ba_16 = a1->f0x5ba_16 & 0xfe00;
     a1->f0x5b2_16 = a1->f0x5b2_16 | 0x3fe;
-    v8 = a1->f0x5b1_8;
+    v9 = a1->f0x5b1_8;
     a1->f0x590_16 = 0x3c00;
     a1->f0x530_64 = 0x3c003c003c003c00;
     a1->f0x5a4_64 = 0x47000000474e20;
@@ -174,9 +175,9 @@ struct s_14054fd30_0 *sub_14054fd30(struct s_14054fd30_0 *a1)
     a1->f0x59c_16 = 0x3c00;
     a1->f0x5ae_8 = 100;
     a1->f0x59a_16 = 0x3c00;
-    a1->f0x598_16 = v5;
+    a1->f0x598_16 = v6;
     a1->f0x5b8_8 = a1->f0x5b8_8 & 0xfe;
-    a1->f0x5b1_8 = (v8 & 0x80) | 0x7e;
+    a1->f0x5b1_8 = (v9 & 0x80) | 0x7e;
     a1->f0x5bc_8 = a1->f0x5bc_8 & 0xfe;
     a1->f0x5a2_16 = 0;
     a1->f0x568_32 = 0;

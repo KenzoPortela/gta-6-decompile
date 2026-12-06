@@ -4,14 +4,14 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_145c397e0_0 s_1400016d0_33
-#define s_145c397e0_2 s_1400016d0_33
+#define s_145c397e0_2 s_141b10a10_2
 #define s_145c397e0_1 s_140001440_32
 #define s_145c39a40_32 s_1405f8a70_36
 
 
 struct s_1400016d0_33;
 struct s_140001440_32;
-struct s_1400016d0_33;
+struct s_141b10a10_2;
 
 extern const uint8_t g_146530508[];
 extern const uint8_t g_14653050c[];

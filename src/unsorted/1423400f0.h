@@ -8,7 +8,6 @@ extern "C" {
 #define s_142340160_32 s_14012ac20_32
 #define s_1423401a0_32 s_14019bd50_35
 #define s_142340260_16 s_14019bd50_35
-#define s_142340260_32 s_14019bd50_35
 #define s_142340290_1 s_14010e990_2
 #define s_142340470_32 s_140001550_32
 #define s_142340470_35 s_1400ba990_41
@@ -118,7 +117,7 @@ extern uint8_t g_1474fb480;
 int8_t class_1461b6090__vf3(uint64_t a1, void *a2);
 void *class_1461b6090__vf4(uint64_t a1, void *a2);
 struct s_142340260_16 *sub_142340260(struct s_14080b2c0_0 *a1);
-float sub_142340290(struct class_1461b4740 *a1, struct s_142340290_1 *a2);
+void sub_142340290(struct class_1461b4740 *a1, struct s_142340290_1 *a2);
 void sub_1423402d0(struct s_14080b2c0_0 *a1, void *a2);
 int8_t class_1462f3930__vf0(uint64_t a1, void *a2);
 void *class_1462f3930__vf1(uint64_t a1, void *a2);

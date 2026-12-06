@@ -6,7 +6,7 @@
 #include "unsorted/14150bae0.h"
 #include "unsorted/141927470.h"
 
-int32_t sub_1419273f0(struct s_1419273f0_0 *a1)
+void sub_1419273f0(struct s_1419273f0_0 *a1)
 {
     struct s_141927470_0 *v1;
 
@@ -25,5 +25,5 @@ int32_t sub_1419273f0(struct s_1419273f0_0 *a1)
     *(uint128_u *)((void *)a1 + 116) = 0;
     a1->f0x84_8 = 0;
     a1->f0x88_32 = 0x1ffff;
-    return 0;
+    return;
 }

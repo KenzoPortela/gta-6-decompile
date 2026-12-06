@@ -77,7 +77,7 @@ void sub_1453798b0(struct s_1453798b0_0 *a1, struct s_145379900_1 *a2, void *a3,
 int8_t sub_1453798e0(struct s_1453798e0_0 *a1, uint64_t a2);
 int8_t sub_145379900(struct s_145379900_0 *a1, struct s_145379900_1 *a2);
 void sub_145379940(struct s_145379940_0 *a1);
-void class_1461d2350__vf19(struct class_1461d2350 *self, struct s_14537a620_1 *a2, uint32_t a3);
+uint64_t class_1461d2350__vf19(struct class_1461d2350 *self, struct s_14537a620_1 *a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

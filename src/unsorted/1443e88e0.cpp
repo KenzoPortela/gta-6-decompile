@@ -4,6 +4,7 @@
 #include "unsorted/14004ca20.h"
 #include "unsorted/140051d40.h"
 #include "unsorted/1400b28f0.h"
+#include "unsorted/1401d85a0.h"
 #include "unsorted/1406bc060.h"
 #include "unsorted/14182d400.h"
 #include "unsorted/1443e8880.h"
@@ -50,7 +51,7 @@ int32_t class_14661f8d0::vf4(struct s_14004dc20_0 *a2)
     } else if (v5 >= v4->f0x118_16) {
         v6 = *(uint32_u *)(v4->f0x10_64 + 40);
     } else {
-        v7 = ((struct s_1443e88e0_36 *)(*(ptr_u *)(v4->f0x110_64 + ((uint64_t)v5 << 3))));
+        v7 = *(ptr_u *)(v4->f0x110_64 + ((uint64_t)v5 << 3));
         if (v7 == NULL) {
             v6 = *(uint32_u *)(v4->f0x10_64 + 40);
         } else {
@@ -91,7 +92,7 @@ int32_t class_14661f8d0::vf4(struct s_14004dc20_0 *a2)
         v15 = (void *)this->f0x48_64;
         v16 = 0;
         for (;;) {
-            v17 = *(uint32_u *)(((char *)(v15)) + (v16 << 2));
+            v17 = *(uint32_u *)(v15 + (v16 << 2));
             if (v17 != 0 && v4->f0x20_32 == v17) {
                 v14 = v17;
                 break;
@@ -109,7 +110,7 @@ int32_t class_14661f8d0::vf4(struct s_14004dc20_0 *a2)
     v19 = (void *)this->f0x58_64;
     v20 = 0;
     do {
-        v21 = *(uint32_u *)(((char *)(v19)) + (v20 << 2));
+        v21 = *(uint32_u *)(v19 + (v20 << 2));
         if (v21 != 0 && v9->f0x20_32 == v21) {
             v14 = v21;
             return (v14 & 0xffffffffffffff00) | 1;

@@ -24,6 +24,7 @@ void sub_140b034b0(uint32_t a1, void *a2)
     struct s_140b034b0_32 *v5;
     struct s_140a3ffd0_0 *v6;
     struct s_144fa06b0_0 *v7;
+    void *v8;
     uint128_t local_78;
     uint8_t local_68[32];
 
@@ -58,12 +59,13 @@ void sub_140b034b0(uint32_t a1, void *a2)
             }
         }
     }
+    v8 = a2 + 5728;
     if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v4, u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7) == 0) {
         sub_140b03620(local_68, &local_78);
     } else {
         sub_1407bb1c0(local_68);
     }
-    *(v256_u *)(a2 + 5728) = *(v256_u *)local_68;
+    *(v256_u *)v8 = *(v256_u *)local_68;
     return;
 }
 

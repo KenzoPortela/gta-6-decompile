@@ -113,7 +113,7 @@ float sub_1442d9560(uint128_t a1, uint128_t a2, float a3, uint128_t a4, uint32_t
 void sub_1442d9620(struct class_1465cc600 *a1, struct s_1442d9620_1 *a2, struct s_1442d9620_2 *a3);
 void sub_1442d9960(void *a1, struct class_1462e6510 *a2, struct s_14190bc80_2 *a3, struct s_1442d9960_3 *a4, uint32_t a5);
 void sub_1442d9b50(struct class_1465cc600 *a1, void *a2);
-void sub_1442d9d80(struct class_1465cc600 *a1);
+uint64_t sub_1442d9d80(struct class_1465cc600 *a1);
 float sub_1442d9ed0(void *a1, struct class_1462e6510 *a2, void *a3);
 float sub_1442d9f90(uint8_t a1, struct class_1462e6510 *a2);
 uint128_t sub_1442da250(uint8_t a1, void *a2, struct class_1462e6510 *a3, void *a4, uint64_t a5);

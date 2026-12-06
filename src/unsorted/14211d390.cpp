@@ -8,7 +8,7 @@
 
 void class_146681da0::dtor()
 {
-    this->vt = ((struct class_146681da0_vtbl *)((void *)&g_146681da0));
+    this->vt = (void *)&g_146681da0;
     sub_1401395d0(this);
     ((struct class_146681970 *)((struct class_146681970 *)this))->ctor_2(); return;
 }

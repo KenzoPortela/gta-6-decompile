@@ -35,9 +35,9 @@ int8_t sub_14548eb50(void *a1)
         if (v7 == NULL || v7 == a1) goto continue_b8;
         v8 = *(uint64_u *)(v7->f0x0_64 + 528);
         if (v8 != (uint64_t)class_1462e68f0__vf66) {
-            v9 = as_f32((uint32_t)((fn_t)v8)(v7));
+            v9 = as_f32(((uint32_t (*)(FD_ANYARGS))((fn_t)v8))(v7));
         } else {
-            ((struct s_144f2b490_16 * (*)(FD_ANYARGS))class_1462e68f0__vf66)((struct class_1462e68f0 *)v7,   &v10);
+            class_1462e68f0__vf66((struct class_1462e68f0 *)v7,   &v10);
             v9 = as_f32((uint32_t)v10);
         }
         local_f8 = *(uint128_t *)((void *)v7 + 112);

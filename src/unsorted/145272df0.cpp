@@ -9,7 +9,7 @@
 #include "unsorted/144dd0bd0.h"
 #include "unsorted/1450ed6c0.h"
 
-void class_14633c140::vf37(void *a2)
+void *class_14633c140::vf37(void *a2)
 {
     struct s_145272df0_32 *v1;
     struct s_145272df0_33 *v2;
@@ -19,29 +19,29 @@ void class_14633c140::vf37(void *a2)
     v1 = (struct s_145272df0_32 *)sub_144dd0bd0(this->f0x28_32);
     if (v1 == NULL) {
         *(uint64_u *)a2 = 0x3f800000;
-        *(uint64_u *)(((char *)(a2)) + 8) = 0;
-        *(uint64_u *)(((char *)(a2)) + 16) = 0x3f80000000000000;
-        *(uint64_u *)(((char *)(a2)) + 24) = 0;
-        *(uint64_u *)(((char *)(a2)) + 32) = 0;
-        *(uint64_u *)(((char *)(a2)) + 40) = 0x3f800000;
-        *(uint128_t *)(((char *)(a2)) + 48) = 0;
+        *(uint64_u *)(a2 + 8) = 0;
+        *(uint64_u *)(a2 + 16) = 0x3f80000000000000;
+        *(uint64_u *)(a2 + 24) = 0;
+        *(uint64_u *)(a2 + 32) = 0;
+        *(uint64_u *)(a2 + 40) = 0x3f800000;
+        *(uint128_t *)(a2 + 48) = 0;
     } else {
         v2 = (struct s_145272df0_33 *)sub_1450ed6c0(v1->f0x9c_32);
         if (v2 == NULL || v2->f0x14c_8 == 0) {
-            v3 = *(v256_u *)(((char *)((void *)v1)) + 64);
-            *(v256_u *)(((char *)(a2)) + 32) = *(v256_u *)(((char *)((void *)v1)) + 96);
+            v3 = *(v256_u *)((void *)v1 + 64);
+            *(v256_u *)(a2 + 32) = *(v256_u *)((void *)v1 + 96);
             *(v256_u *)a2 = v3;
         } else {
-            v4 = ((struct class_1463d1380 *)(*(ptr_u *)&g_14ab7ef10));
+            v4 = *(ptr_u *)&g_14ab7ef10;
             *(uint64_u *)a2 = 0x3f800000;
-            *(uint64_u *)(((char *)(a2)) + 8) = 0;
-            *(uint64_u *)(((char *)(a2)) + 16) = 0x3f80000000000000;
-            *(uint64_u *)(((char *)(a2)) + 24) = 0;
-            *(uint64_u *)(((char *)(a2)) + 32) = 0;
-            *(uint64_u *)(((char *)(a2)) + 40) = 0x3f800000;
-            *(uint128_t *)(((char *)(a2)) + 48) = 0;
+            *(uint64_u *)(a2 + 8) = 0;
+            *(uint64_u *)(a2 + 16) = 0x3f80000000000000;
+            *(uint64_u *)(a2 + 24) = 0;
+            *(uint64_u *)(a2 + 32) = 0;
+            *(uint64_u *)(a2 + 40) = 0x3f800000;
+            *(uint128_t *)(a2 + 48) = 0;
             v4->vt->vf18(v4, a2, v1, 0);
         }
     }
-    return;
+    return a2;
 }

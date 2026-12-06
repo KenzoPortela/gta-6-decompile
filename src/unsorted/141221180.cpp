@@ -20,7 +20,7 @@ void class_146476b40::vf6()
     struct s_141221180_34 *v4;
     uint8_t local_12[2];
 
-    v1 = (struct s_141221180_32 *)sub_144ecff10(((struct s_140051d40_34 *)(self->f0x8_64)));
+    v1 = (struct s_141221180_32 *)sub_144ecff10(self->f0x8_64);
     if (v1 == NULL) {
         return;
     }
@@ -43,7 +43,7 @@ void class_146476b40::vf6()
         if ((v4->f0xf94_32 | v4->f0xf90_32) != 0) {
             self->f0x28_64 = v4->f0xf90_64;
         }
-        sub_141221240(((struct s_1402112f0_0 *)(v4)));
+        sub_141221240(v4);
         sub_140133500(*(uint8_t *)local_12, *(uint8_t *)&local_12[1]);
     }
     return;
@@ -55,7 +55,7 @@ void sub_141221240(struct s_141221240_0 *a1)
 
     v1 = a1->f0xf98_32;
     if (v1 != 0) {
-        memset(((char *)((void *)a1)) + 3976, 0, (int64_t)v1 << 3);
+        memset((void *)a1 + 3976, 0, (int64_t)v1 << 3);
     }
     a1->f0x12db_8 = a1->f0x12db_8 & 0xf7;
     return;

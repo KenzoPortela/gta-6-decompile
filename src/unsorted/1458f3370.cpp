@@ -20,7 +20,7 @@ void sub_1458f3370(struct s_1458f33b0_0 *a1, struct s_1458f3370_1 *a2, void *a3)
     return;
 }
 
-struct s_1458f33b0_1 *sub_1458f33b0(struct s_1458f33b0_0 *a1, struct s_1458f33b0_1 *a2, void *a3)
+void sub_1458f33b0(struct s_1458f33b0_0 *a1, struct s_1458f33b0_1 *a2, void *a3)
 {
     uint32_t v1, v2, v3, v4, v5, v9, v10, v11, v13, v14, v15, v16, v17;
     uint64_t v6, v7;
@@ -104,5 +104,5 @@ break_b8:
     a2->f0x8_32 = v14;
     a2->f0xc_32 = v7;
     a2->f0x10_8 = v12;
-    return a2;
+    return;
 }

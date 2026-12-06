@@ -25,11 +25,11 @@ int32_t class_1464eceb0::vf1(struct s_14004dc20_0 *a2, void *a3)
     if (v2 != NULL) {
         v3 = (struct s_14014da20_0 *)v2->f0x10e8_64;
         if (v3 != NULL) {
-            v4 = ((uint64_t)(sub_14014da20(v3, 0, 0, 0)));
+            v4 = sub_14014da20(v3, 0, 0, 0);
             if (v4 == 0) {
                 return 0;
             }
-            sub_144ed0120(a3, this->f0xc_32, ((void *)(v4)));
+            sub_144ed0120(a3, this->f0xc_32, v4);
             return 1;
         }
     }

@@ -6,10 +6,10 @@
 
 struct class_1463aa230 *class_1463aa230::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_1463aa230_vtbl *)((void *)&g_1463aa230));
-    sub_1416a7590(((struct s_1416a7590_0 *)(((char *)((void *)this)) + 16)));
+    this->vt = (void *)&g_1463aa230;
+    sub_1416a7590((void *)this + 16);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 64);
     }
     return this;
 }

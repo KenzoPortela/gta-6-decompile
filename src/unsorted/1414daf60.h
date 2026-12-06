@@ -29,7 +29,7 @@ struct s_1401b13b0_0;
 struct class_14626b050;
 struct s_1414db100_0;
 
-uint128_t sub_1414daf60(struct s_1414daf60_0 *a1, struct s_1414daf60_1 *a2);
+void sub_1414daf60(struct s_1414daf60_0 *a1, struct s_1414daf60_1 *a2);
 int8_t sub_1414db0f0(uint32_t a1, uint8_t a2);
 void sub_1414db100(struct s_1414db100_0 *a1);
 

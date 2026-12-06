@@ -25,10 +25,10 @@ int32_t class_1466899e0::vf64(void *a2, void *a3)
         if (v4 == NULL) {
             v5 = v1;
         } else {
-            v6 = *(v256_u *)(((char *)(a2)) + 64);
-            *(v256_u *)&local_78[16] = *(v256_u *)(((char *)(a2)) + 80);
+            v6 = *(v256_u *)(a2 + 64);
+            *(v256_u *)&local_78[16] = *(v256_u *)(a2 + 80);
             *(v256_u *)local_78 = v6;
-            v7 = *(uint128_t *)(((char *)(a2)) + 112);
+            v7 = *(uint128_t *)(a2 + 112);
             v8 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v7, v7, 4, 12, 5, 13, 6, 14, 7, 15), 16));
             *(uint128_t *)&local_78[48] = v_fmuladd32x4(v_shuffle64x2(v8, v8, 1, 3), 0x4200000042000000, v7);
             VCALL(a2, 70)(a2, local_98);

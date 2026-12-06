@@ -6,9 +6,9 @@
 #include "unsorted/145073c10.h"
 #include "unsorted/14520b510.h"
 
-void class_14664d890__vf4(void)
+uint64_t class_14664d890__vf4(void)
 {
-    sub_140c0ddc0(); return;
+    return sub_140c0ddc0();
 }
 
 uint64_t sub_140c0ddc0(void)

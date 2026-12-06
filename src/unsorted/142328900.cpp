@@ -32,11 +32,11 @@ void *class_1461bef50__vf1(uint64_t a1, void *a2)
 
 int32_t class_1461bef50::vf8(uint64_t a2, struct s_14050c330_0 *a3, uint64_t a4, uint32_t a5)
 {
-    this->sub_142328970(a3, a5);
+    this->sub_142328970(a3, (uint64_t)(a5));
     return 0;
 }
 
-void class_1461bef50::sub_142328970(struct s_14050c330_0 *a2, uint64_t a3)
+void class_1461bef50::sub_142328970(struct s_14050c330_0 *a2, uint64_t x1)
 {
     struct s_140591110_0 *v1;
     uint32_t v2;
@@ -58,7 +58,7 @@ void class_1461bef50::sub_142328970(struct s_14050c330_0 *a2, uint64_t a3)
         *(ptr_u *)local_28 = (void *)&g_146316f10;
         *(uint8_t *)&local_28[8] = 1;
     }
-    sub_140591110(v1, ((uint64_t)(local_28)));
+    sub_140591110(v1, local_28);
     return;
 }
 

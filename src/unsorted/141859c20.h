@@ -17,10 +17,8 @@ struct class_1465aac30;
 struct class_1465aac30;
 struct s_1400016d0_33;
 
-extern const uint8_t g_146764f34[];
-
-uint64_t sub_141859d00(struct class_1465aac30 *a1, uint32_t a2);
-int32_t sub_141859e20(struct s_141859e20_0 *a1, struct s_141859e20_1 *a2, uint32_t a3);
+void sub_141859d00(struct class_1465aac30 *a1, uint32_t a2);
+void sub_141859e20(struct s_141859e20_0 *a1, struct s_141859e20_1 *a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

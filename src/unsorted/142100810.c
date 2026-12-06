@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/142100810.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/140057970.h"
 #include "unsorted/140096e60.h"
@@ -16,12 +16,13 @@
 
 void sub_142100810(struct s_142100810_0 *a1, struct s_142100810_1 *a2, uint32_t a3)
 {
-    void *v1, *v10, *v15;
+    void *v1, *v10;
     struct s_142100810_32 *v2;
     uint32_t v3, v4, v9, v12, v13, v17, v18, v19;
     uint64_t v5, v7, v11, v14, v16;
     struct s_142100810_33 *v6;
     struct s_142100810_35 *v8;
+    struct class_14663bde0 *v15;
     uint8_t local_178[16];
     uint64_t local_168;
     uint32_t local_160;
@@ -85,7 +86,7 @@ L_b2:
     v14 = *(uint64_u *)&local_158[256];
     if (v13 == 0) {
         v15 = *(ptr_u *)&g_14abcc310;
-        VCALL(v15, 12)(v15, v14);
+        v15->vt->vf12__purecall(v15, v14);
         return;
     }
     v16 = v13 < 9 ? (uint64_t)local_158 : v14;
@@ -100,15 +101,15 @@ L_b2:
             }
         }
         *(uint8_t *)v16 = *(uint8_t *)v16 & 0xe0;
+        v16 = v16 + 32;
         v19 = v17 + 1;
         if (v19 >= local_160) {
             v14 = *(uint64_u *)&local_158[256];
             break;
         }
-        v16 = v16 + 32;
         v17 = v19;
     }
     v15 = *(ptr_u *)&g_14abcc310;
-    VCALL(v15, 12)(v15, v14);
+    v15->vt->vf12__purecall(v15, v14);
     return;
 }

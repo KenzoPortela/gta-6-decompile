@@ -14,7 +14,7 @@ void *sub_14201e670(void *a1)
         v2 = v1->vt->vf0(v1, 0xd54ef52c);
         v3 = *(ptr_u *)a1;
         if ((uint8_t)v2 != 0) {
-            v4 = (uint8_t)v3->vt->vf0(v3, 0xd54ef52c)   != 0 ? v3 : NULL;
+            v4 = ((uint8_t (*)(FD_ANYARGS))v3->vt->vf0)(v3, 0xd54ef52c)   != 0 ? v3 : NULL;
             return (void *)v4;
         }
         if (v3 != NULL) {

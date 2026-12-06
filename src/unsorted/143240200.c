@@ -29,8 +29,7 @@ int32_t sub_143240200(struct s_143240200_0 *a1)
         if ((uint32_t)v3 == -1) {
             sub_1457d1ec0(&g_146c31940, 4, 126, 0xfda37fa3);
             a1->f0x3c_32 = 0xffffffff;
-            v4 = a1->f0x38_32;
-            a1->f0x38_32 = 2;
+            v4 = atomic_xchg32((uint64_t)&a1->f0x38_32, 2);
             v3 = v4;
         }
     }

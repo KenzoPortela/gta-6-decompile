@@ -20,9 +20,8 @@ uint64_t sub_145a3f020(struct s_145a3f020_0 *a1)
             v3 = v1;
             break;
         }
-        v4 = *(uint32_u *)&g_1492a7ffc;
+        v4 = atomic_cas32((uint64_t)&g_1492a7ffc, (uint32_t)v2, (uint32_t)(v2 + 1));
         v5 = (uint32_t)v2 == v4;
-        *(uint32_u *)&g_1492a7ffc = v5 ? (uint32_t)(v2 + 1) : v4;
         v6 = v5 ? v2 : (uint64_t)v4;
         if ((uint32_t)v2 == v4) {
             v3 = (uint32_t)v6;

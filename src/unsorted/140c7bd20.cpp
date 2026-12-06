@@ -10,6 +10,6 @@ float class_1466dfd90::vf17()
 
     v1 = this->vt->vf34__purecall(this, 1.0f);
     v2 = this->vt->vf11__purecall(this);
-    v3 = as_f32((uint32_t)v1) - as_f32((uint32_t)this->vt->vf34__purecall(this, v2));
+    v3 = as_f32((uint32_t)v1) - as_f32(((uint32_t (*)(FD_ANYARGS))this->vt->vf34__purecall)(this, v2));
     return v3;
 }

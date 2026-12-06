@@ -12,7 +12,7 @@ void *sub_141742050(struct s_141742050_0 *a1, struct s_141742050_1 *a2)
     uint32_t local_11c;
     uint8_t local_118[258];
 
-    if ((uint8_t)VCALL(a1, 1)(a1, 0xa2b562e8)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, 0xa2b562e8)   == 0) {
         v1 = NULL;
     } else {
         *(uint16_u *)local_118 = 0;

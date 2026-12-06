@@ -6,9 +6,9 @@
 
 void class_1467302b0::vf0(uint64_t a2, uint64_t a3)
 {
-    sub_1404875a0(((struct s_1400b2080_37 *)(this)), a2, a3);
+    sub_1404875a0(this, a2, a3);
     if (this->f0xd8_64 == 0) {
         return;
     }
-    ((fn_t)a3)(a2, ((char *)((void *)this)) + 216); return;
+    ((fn_t)a3)(a2, (void *)this + 216); return;
 }

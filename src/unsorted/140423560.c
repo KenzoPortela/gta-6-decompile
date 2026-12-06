@@ -156,14 +156,16 @@ int8_t sub_140423560(struct s_140423560_0 *a1, uint32_t a2, void *a3)
                                         v18 = *(ptr_u *)&g_14abb6918;
                                         v19 = v17 & 0x1ffff;
                                         v20 = *(uint32_u *)(v18->f0x28_64 + ((uint64_t)v19 << 2));
-                                        if ((~v20 & v18->f0x30_32) == 0 && (v20 & 0x7fe0000) == (v17 & 0xfffe0000)) {
-                                            v21 = (void *)v18->f0x0_64;
-                                            if (v21 != NULL) {
-                                                v3 = (struct s_140423560_32 *)(uint64_t)(v19 * v18->f0x8_32);
-                                                if ((uint64_t)v21 + (uint64_t)v3 != (uint64_t)a1) {
-                                                    v4 = 24;
-                                                    *(uint32_u *)a3 = v4;
-                                                    return 1;
+                                        if ((~v20 & v18->f0x30_32) == 0) {
+                                            if ((v20 & 0x7fe0000) == (v17 & 0xfffe0000)) {
+                                                v21 = (void *)v18->f0x0_64;
+                                                if (v21 != NULL) {
+                                                    v3 = (struct s_140423560_32 *)(uint64_t)(v19 * v18->f0x8_32);
+                                                    if ((uint64_t)v21 + (uint64_t)v3 != (uint64_t)a1) {
+                                                        v4 = 24;
+                                                        *(uint32_u *)a3 = v4;
+                                                        return 1;
+                                                    }
                                                 }
                                             }
                                         }

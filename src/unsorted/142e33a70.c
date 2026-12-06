@@ -17,11 +17,11 @@ void *sub_142e33a70(void *a1)
         v3 = (void *)&g_147c36704;
         v4 = 0;
         do {
-            if ((*(uint8_t *)(v3 - 20) & 0x20) != 0) goto continue_142e33a9c;
+            if ((*(uint8_t *)(v3 - 20) & 0x20) != 0) goto continue_b3;
             if (sub_145ec0e50(*(uint32_u *)v3) == (uint64_t)a1) {
                 return v3 - 84;
             }
-        continue_142e33a9c:
+        continue_b3:
             v4 = v4 + 1;
             v3 = v3 + 0x7a70;
         } while (v4 < v1);

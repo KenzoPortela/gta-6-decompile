@@ -2,13 +2,13 @@
 #include "imports.h"
 #include "unsorted/1453c7f30.h"
 #include "unsorted/1401175d0.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/1408f6da0.h"
 #include "unsorted/1453c7fe0.h"
 
 uint64_t sub_1453c7f30(struct s_1453c7f30_0 *a1, uint32_t a2, void *a3)
 {
-    uint64_t v1, v2, v3, v4, v5, v8;
+    uint64_t v1, v2, v3, v4, v5, v8, v9;
     struct s_1453c7f30_32 *v6;
     void *v7;
 
@@ -34,7 +34,8 @@ uint64_t sub_1453c7f30(struct s_1453c7f30_0 *a1, uint32_t a2, void *a3)
             return memcpy(v7, a3, v2);
         }
         v8 = *(uint64_u *)&g_14abce1e8;
-        if ((uint64_t)v7 >= v8 && (uint64_t)v7 - v8 <= 0xffffff) {
+        v9 = (uint64_t)v7 - v8;
+        if ((uint64_t)v7 >= v8 && v9 <= 0xffffff) {
             return sub_1453c7fe0(v7, a3, v2);
         }
         if (v7 != a3) {

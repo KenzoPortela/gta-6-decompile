@@ -12,9 +12,9 @@ int32_t sub_145371150(uint8_t a1, uint16_t a2, uint64_t a3, uint64_t a4, uint64_
     uint64_t rsi;
     struct s_145371150_33 *v1;
     uint32_t v2, v7, v13, v18, v19;
-    void *v3, *v4, *v6, *v11, *v12, *v14, *v16;
+    void *v3, *v4, *v6, *v11, *v12, *v14, *v17;
     struct s_145371150_32 *v5;
-    uint64_t v8, v15, v17;
+    uint64_t v8, v15, v16;
     uint128_t v9;
     uint16_t v10;
 
@@ -44,7 +44,7 @@ int32_t sub_145371150(uint8_t a1, uint16_t a2, uint64_t a3, uint64_t a4, uint64_
                 if (v8 == 0) {
                     a3 = v7;
                 } else {
-                    ((void (*)(FD_ANYARGS))sub_1406ac0a0)(v5->f0x18_64, v5->f0xfc_16, (uint32_t)a3,   &v9);
+                    sub_1406ac0a0(v5->f0x18_64, v5->f0xfc_16, (uint32_t)a3,   &v9);
                     if (f32_lessgreater(as_f32((uint32_t)v9), 0.0f) || f32_unordered(as_f32((uint32_t)v9), 0.0f)) {
                         return (uint32_t)(as_f32((uint32_t)v9) != *(float_u *)v8);
                     }
@@ -70,18 +70,18 @@ int32_t sub_145371150(uint8_t a1, uint16_t a2, uint64_t a3, uint64_t a4, uint64_
             v13 = v1->f0x4_32;
             v14 = (void *)v1 + 8;
             v15 = (uint64_t)v13 << 3;
+            v16 = (uint64_t)v1 + v15 + 8;
             if (v13 == 0) {
-                v16 = v14;
+                v17 = v14;
             } else {
-                v16 = v14;
-                v17 = v15;
-                while (*(uint32_u *)v16 != (uint32_t)a3) {
-                    v16 = v16 + 8;
-                    if (v17 == 8) break;
-                    v17 = v17 - 8;
+                v17 = v14;
+                while (*(uint32_u *)v17 != (uint32_t)a3) {
+                    v17 = v17 + 8;
+                    if (v15 == 8) break;
+                    v15 = v15 - 8;
                 }
             }
-            return (rsi & 0xffffffffffffff00) | (!((((uint64_t)v16 - (uint64_t)v14) >> 34) & 1) & ((uint64_t)v16 != (uint64_t)v1 + v15 + 8));
+            return (rsi & 0xffffffffffffff00) | (!((((uint64_t)v17 - (uint64_t)v14) >> 34) & 1) & ((uint64_t)v17 != v16));
         }
         if ((uint32_t)a4 != 8) {
             return 0;

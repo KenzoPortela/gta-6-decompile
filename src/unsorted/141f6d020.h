@@ -10,7 +10,7 @@ extern "C" {
 
 extern uint32_t g_14ab46408;
 
-float sub_141f6d020(void);
+void sub_141f6d020(void);
 
 #ifdef __cplusplus
 }

@@ -30,7 +30,7 @@ int32_t class_146609590::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    v4 = (struct s_142c43380_0 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v3->f0x650_64)), 445);
+    v4 = (struct s_142c43380_0 *)sub_144f3ea40(v3->f0x650_64, 445);
     if (v4 != NULL) {
         v5 = sub_142c43380(v4, 1.0f, 0, 0);
         v6 = this->f0x14_f32;

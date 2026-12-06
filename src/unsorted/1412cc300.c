@@ -5,9 +5,5 @@
 
 int8_t sub_1412cc300(struct s_1412cc300_0 *a1)
 {
-    uint8_t v1;
-
-    v1 = a1->f0x2ae_8;
-    a1->f0x2ae_8 = 1;
-    return v1;
+    return atomic_xchg8((uint64_t)&a1->f0x2ae_8, 1);
 }

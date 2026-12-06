@@ -19,7 +19,7 @@ void sub_14339cba0(void *a1)
     uint8_t local_58[72];
 
     local_68 = *(uint128_t *)a1;
-    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_68, 0,   &v1);
+    sub_144e75ec0(&local_68, 0,   &v1);
     if (!(as_f32((uint32_t)v1) > 6400.0f)) {
         v2 = (struct s_140b6c9d0_0 *)sub_14108d5b0(0x6be8f49d, 0);
         if (v2 != NULL) {

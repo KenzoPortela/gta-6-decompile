@@ -6,15 +6,16 @@
 #include "unsorted/144db7a60.h"
 #include "unsorted/144dd7160.h"
 
-void class_1465c89f0::vf6()
+uint64_t class_1465c89f0::vf6()
 {
-    uint32_t v1, v3, v4, v5;
+    uint32_t v1, v3, v5;
     struct s_145e08eb0_33 *v2;
+    uint64_t v4, v6;
 
-    v1 = *(uint32_u *)(((char *)(sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64))))) + 156);
+    v1 = *(uint32_u *)(sub_144db7a60(this->f0x10_64) + 156);
     v2 = (struct s_145e08eb0_33 *)sub_144dd7540(v1);
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
     v3 = v2->f0x14_32;
     if (((uint8_t)v3 & 2) == 0) {
@@ -25,15 +26,19 @@ void class_1465c89f0::vf6()
         if ((v2->f0x28_64 | v2->f0x18_64) == 0) {
             v4 = v5;
         } else {
-            ((fn_t)v2->f0x30_64)(((char *)((void *)v2)) + 24, 33);
+            ((fn_t)v2->f0x30_64)((void *)v2 + 24, 33);
             v4 = v2->f0x14_32;
         }
     }
     if (((uint8_t)v4 & 4) != 0) {
-        v2->f0x14_32 = v4 & 0xfffffffb;
-        if ((v2->f0x28_64 | v2->f0x18_64) != 0) {
-            ((fn_t)v2->f0x30_64)(((char *)((void *)v2)) + 24, 34); return;
+        v2->f0x14_32 = (uint32_t)v4 & 0xfffffffb;
+        v6 = v2->f0x28_64 | v2->f0x18_64;
+        if (v6 != 0) {
+            return ((fn_t)v2->f0x30_64)((void *)v2 + 24, 34);
         }
+        v2 = (struct s_145e08eb0_33 *)v6;
+    } else {
+        v2 = (struct s_145e08eb0_33 *)v4;
     }
-    return;
+    return (uint64_t)v2;
 }

@@ -18,7 +18,7 @@ void sub_145821620(void);
 void sub_145821700(void);
 void sub_145821710(void);
 void sub_145821730(void);
-int8_t sub_145821790(void);
+void sub_145821790(void);
 void sub_145821820(void);
 
 #ifdef __cplusplus

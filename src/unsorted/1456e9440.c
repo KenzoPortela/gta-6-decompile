@@ -407,7 +407,9 @@ L_b19:
                         v90 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v84 >> 17) & 0x1f) << 3));
                         if (v90 == NULL) goto L_b92;
                         v91 = *(uint32_u *)(v90->f0x28_64 + (v85 << 2));
-                        if (((v91 >> 17) & 0x3ff) != v84 >> 22 || (v92 = v90->f0x30_32, (v91 & v92) != v92)) goto L_b92;
+                        if (((v91 >> 17) & 0x3ff) != v84 >> 22) goto L_b92;
+                        v92 = v90->f0x30_32;
+                        if ((v91 & v92) != v92) goto L_b92;
                         break;
                     }
                     v39 = v39 + 4;

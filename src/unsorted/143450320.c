@@ -10,8 +10,8 @@
 int8_t sub_143450320(struct class_146409f00 *a1)
 {
     uint64_t rax;
-    uint32_t v1, v3, v6;
-    void *v2, *v7;
+    uint32_t v1, v3, v7;
+    void *v2, *v6, *v8;
     uint8_t v4;
     struct s_1400f9050_1 *v5;
     uint8_t local_58[16];
@@ -37,15 +37,16 @@ int8_t sub_143450320(struct class_146409f00 *a1)
         return 1;
     }
     v5 = (struct s_1400f9050_1 *)a1->f0x10_64;
-    v6 = (uint32_t)sub_141392460(a1->f0x450_32);
+    v6 = (void *)a1 + 928;
+    v7 = (uint32_t)sub_141392460(a1->f0x450_32);
     local_38 = *(uint128_t *)((void *)a1 + 1136);
-    sub_14179a3f0(a1, local_58, v5, &local_38, v6);
+    sub_14179a3f0(a1, local_58, v5, &local_38, v7);
     sub_141797fc0(a1->f0x10_64, a1->f0x1ef_8, &local_48, local_58, a1->f0x4c0_32);
-    v7 = (void *)a1 + 1152;
-    *(uint128_t *)v7 = local_48;
-    sub_141799720((void *)a1 + 928, 1);
+    v8 = (void *)a1 + 1152;
+    *(uint128_t *)v8 = local_48;
+    sub_141799720(v6, 1);
     if (a1->f0x51c_8 == 1) {
-        *(uint128_t *)v2 = *(uint128_t *)v7;
+        *(uint128_t *)v2 = *(uint128_t *)v8;
     }
     a1->f0x51c_8 = 0;
     return 0;

@@ -44,7 +44,7 @@ void sub_145abcd00(void)
 struct class_146209120 *class_146209120::ctor(uint64_t a2)
 {
     ((struct class_146187c20 *)((struct class_146187c20 *)this))->ctor();
-    this->vt = ((struct class_146209120_vtbl *)((void *)&g_146209120));
+    this->vt = (void *)&g_146209120;
     this->f0x20_64 = 0;
     sub_145abcdd0(this, a2);
     return this;
@@ -59,13 +59,13 @@ uint64_t sub_145abcdd0(struct class_146209120 *a1, uint64_t a2)
     local_20 = a2;
     v1 = (struct class_1462fc060 *)a1->f0x20_64;
     if (v1 != NULL) {
-        if ((uint8_t)sub_1451e1790(((struct s_142219970_0 *)(v1))) != 0) {
-            sub_142219970(((struct s_142219970_0 *)(v1)));
+        if ((uint8_t)sub_1451e1790(v1) != 0) {
+            sub_142219970(v1);
         }
         v1->vt->vf8(v1, 1);
     }
     local_14 = 0x1800000;
     v2 = (struct class_1462fc060 *)sub_141d28420(&local_20, &local_14);
     a1->f0x20_64 = (uint64_t)v2;
-    return (__tailcall_value(uint64_t, (((struct class_146187c20 *)(v2))->sub_145abce40())));
+    return ((struct class_146187c20 *)(v2))->sub_145abce40();
 }

@@ -17,11 +17,12 @@ void sub_143158710(void *a1, struct s_143158710_1 *a2)
     struct s_143158710_32 *v1;
     uint32_t v2, v4, v5, v6, v10;
     void *v3;
-    uint64_t v7, v12;
+    uint64_t v7, v13;
     struct s_143158710_34 *v8;
     struct s_143158710_33 *v9;
-    struct s_143158710_35 *v11;
-    struct s_1402c59f0_0 *v13;
+    bool v11;
+    struct s_143158710_35 *v12;
+    struct s_1402c59f0_0 *v14;
     uint64_t local_60;
     uint128_t local_58;
 
@@ -56,8 +57,9 @@ void sub_143158710(void *a1, struct s_143158710_1 *a2)
                 } else {
                     v10 = v5 + 1;
                     for (;;) {
+                        v11 = v10 == v4;
                         if (v10 >= v4) {
-                            if (v10 == v4) break;
+                            if (v11) break;
                         } else if (!sub_overflow_s8(0, *(uint8_t *)(v3 + (uint64_t)(v10 >> 4) * 272 + (v10 & 0xf)))) goto L_b20;
                         v10 = v10 + 1;
                     }
@@ -67,19 +69,19 @@ void sub_143158710(void *a1, struct s_143158710_1 *a2)
                 v8 = (struct s_143158710_34 *)v9->f0x8_64;
                 sub_1431461c0(v8, &local_58);
                 if (*(uint128_u *)a2 == local_58 && (v8->f0x49_8 & 0x18) == 0) break;
-                v11 = *(ptr_u *)&g_14a9ecac8;
-                v12 = ((v10 & 0xf) << 4) + ((uint64_t)(v10 >> 4) * 272 + (uint64_t)v3);
-                if (v12 == (uint64_t)(v11->f0x8_32 & 0xfffffff) * 272 + v11->f0x10_64) {
+                v12 = *(ptr_u *)&g_14a9ecac8;
+                v13 = ((v10 & 0xf) << 4) + ((uint64_t)(v10 >> 4) * 272 + (uint64_t)v3);
+                if (v13 == (uint64_t)(v12->f0x8_32 & 0xfffffff) * 272 + v12->f0x10_64) {
                     v8 = NULL;
                     break;
                 }
                 v5 = v10;
-                v9 = (struct s_143158710_33 *)(v12 + 16);
+                v9 = (struct s_143158710_33 *)(v13 + 16);
             }
         }
-        v13 = (struct s_1402c59f0_0 *)local_60;
+        v14 = (struct s_1402c59f0_0 *)local_60;
         *(ptr_u *)a1 = v8;
-        sub_1402c59f0(v13);
+        sub_1402c59f0(v14);
     } else {
         *(uint64_u *)a1 = 0;
     }

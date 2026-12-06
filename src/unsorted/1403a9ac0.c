@@ -6,7 +6,7 @@
 void sub_1403a9ac0(void)
 {
     int32_t v1, v2, v3, v8;
-    uint64_t v4, v6, v11, v13;
+    uint64_t v4, v6, v11, v13, v15;
     uint32_t v5, v10, v12;
     v256_t v7, v14;
     struct s_1403a9ac0_32 *v9;
@@ -36,7 +36,7 @@ void sub_1403a9ac0(void)
         } while (v2 < v3);
     }
     v8 = *(uint32_u *)&g_14a938ae0;
-    if (__builtin_expect(!!(v8 <= 0), 1)) {
+    if (v8 <= 0) {
         return;
     }
     v9 = (struct s_1403a9ac0_32 *)(uint64_t)(5546150736 - ((int64_t)v8 << 7));
@@ -57,9 +57,10 @@ void sub_1403a9ac0(void)
             *(uint32_u *)&g_14a938ae0 = v12;
             v10 = v12;
         }
-        if ((uint32_t)v11 == 128) break;
         v9 = (void *)v9 + 128;
-        v11 = v11 + 1;
+        v15 = v11 + 1;
+        if ((uint32_t)v11 == 128) break;
+        v11 = v15;
     }
     return;
 }

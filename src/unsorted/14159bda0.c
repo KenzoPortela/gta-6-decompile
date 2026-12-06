@@ -57,8 +57,10 @@ void sub_14159bda0(struct s_14159bda0_0 *a1, uint32_t a2, uint8_t a3)
                 if (v10 != 0x1ffff) {
                     v11 = *(ptr_u *)&g_14abbe2e8;
                     v12 = *(uint32_u *)(v11->f0x28_64 + ((uint64_t)(v10 & 0x1ffff) << 2));
-                    if ((~v12 & v11->f0x30_32) == 0 && (v12 & 0x7fe0000) == (v10 & 0xfffe0000) && v11->f0x0_64 != 0) {
-                        if ((*(uint8_t *)(v8->f0x10_64 + 20) & 4) != 0) goto continue_b9;
+                    if ((~v12 & v11->f0x30_32) == 0) {
+                        if ((v12 & 0x7fe0000) == (v10 & 0xfffe0000) && v11->f0x0_64 != 0) {
+                            if ((*(uint8_t *)(v8->f0x10_64 + 20) & 4) != 0) goto continue_b9;
+                        }
                     }
                 }
             }

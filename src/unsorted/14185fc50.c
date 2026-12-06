@@ -70,9 +70,9 @@ int32_t sub_14185fc50(struct s_14185fc50_0 *a1, struct s_14185fc50_1 *a2, uint8_
 
 int8_t sub_14185fdd0(void *a1, uint16_t a2, uint32_t a3, void *a4)
 {
-    uint64_t v1, v3;
+    uint64_t v1, v3, v4;
     uint8_t v2;
-    void *v4;
+    void *v5;
 
     if (a2 == 0) {
         return 0;
@@ -84,15 +84,16 @@ int8_t sub_14185fdd0(void *a1, uint16_t a2, uint32_t a3, void *a4)
         return v2;
     }
     v3 = a2;
+    v4 = v3 - 1;
     v1 = 0;
-    v4 = a1 + 64;
+    v5 = a1 + 64;
     for (;;) {
-        if (v3 - 1 == v1) {
+        if (v4 == v1) {
             return 0;
         }
         v1 = v1 + 1;
-        if (*(uint32_u *)v4 != a3) {
-            v4 = v4 + 64;
+        if (*(uint32_u *)v5 != a3) {
+            v5 = v5 + 64;
         } else {
             break;
         }

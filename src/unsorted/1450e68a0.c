@@ -37,10 +37,10 @@ void sub_1450e68a0(struct s_1450e68a0_0 *a1)
 int8_t sub_1450e68f0(struct s_1450e68f0_0 *a1)
 {
     struct s_1450e68f0_32 *v1;
-    uint8_t v2, v6;
+    uint8_t v2, v7;
     int32_t v3;
     void *v4;
-    uint64_t v5;
+    uint64_t v5, v6;
 
     v1 = (struct s_1450e68f0_32 *)sub_144da0df0(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));
     v2 = 1;
@@ -53,16 +53,17 @@ int8_t sub_1450e68f0(struct s_1450e68f0_0 *a1)
     v3 = a1->f0x24_32;
     if (v3 >= 1) {
         v4 = (void *)a1->f0x30_64;
-        v5 = 0;
+        v5 = (int64_t)v3 * 192 - 192;
+        v6 = 0;
         for (;;) {
-            v6 = (*(uint8_t *)(v4 + v5 + 88) & 0x40) >> 6;
-            if (v6 != 0) {
-                return v6;
+            v7 = (*(uint8_t *)(v4 + v6 + 88) & 0x40) >> 6;
+            if (v7 != 0) {
+                return v7;
             }
-            if ((uint64_t)((int64_t)v3 * 192 - 192) == v5) {
-                return v6;
+            if (v5 == v6) {
+                return v7;
             }
-            v5 = v5 + 192;
+            v6 = v6 + 192;
         }
     }
     return 0;

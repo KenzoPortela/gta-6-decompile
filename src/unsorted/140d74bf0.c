@@ -6,7 +6,7 @@
 #include "unsorted/140396330.h"
 #include "unsorted/14506f090.h"
 
-float sub_140d74bf0(void)
+void sub_140d74bf0(void)
 {
     float v1, v2, v3, v4, v5, v6, v9, v10, v11;
     uint128_t v7, v8;
@@ -39,32 +39,30 @@ float sub_140d74bf0(void)
         }
     }
     *(float_u *)&g_14ab46224 = v1;
-    return sub_140d74d60();
+    sub_140d74d60(); return;
 }
 
-float sub_140d74d60(void)
+void sub_140d74d60(void)
 {
-    float v1, v3, v4, v5, v7, v8;
-    uint128_t v2, v6;
+    float v1, v2, v3, v4, v6, v7;
+    uint128_t v5;
 
     v1 = *(float_u *)&g_14ab46414;
     if (v1 >= 0.0f) {
         *(float_u *)&g_14ab4622c = v1;
-        v2 = (uint128_t)as_u32(v1);
     } else {
-        v3 = *(float_u *)&g_14ab46220;
-        v4 = *(float_u *)&g_14ab4622c;
-        v5 = *(float_u *)&g_14abbef4c;
-        if (v3 > v4) {
-            v6 = (uint128_t)as_u32(f32_min_x86(f32_fma(v5, *(float_u *)&g_14ab46250, v4), v3));
+        v2 = *(float_u *)&g_14ab46220;
+        v3 = *(float_u *)&g_14ab4622c;
+        v4 = *(float_u *)&g_14abbef4c;
+        if (v2 > v3) {
+            v5 = (uint128_t)as_u32(f32_min_x86(f32_fma(v4, *(float_u *)&g_14ab46250, v3), v2));
         } else {
-            v6 = (uint128_t)as_u32(f32_max_x86(f32_fma(-as_f32((uint32_t)sub_14506f6f0()), v5, v4), v3));
+            v5 = (uint128_t)as_u32(f32_max_x86(f32_fma(-as_f32((uint32_t)sub_14506f6f0()), v4, v3), v2));
         }
-        v7 = *(float_u *)&g_14ab49f88;
-        v8 = *(float_u *)&g_14ab49f84;
-        *(uint32_u *)&g_14ab4622c = v6;
-        v2 = v_select32x4(insert128(v6, (uint32_t)-(int32_t)(as_f32((uint32_t)v6) < v8), 0, 32), (uint128_t)as_u32(v8), (uint128_t)as_u32(f32_min_x86(v7, as_f32((uint32_t)v6))));
-        *(uint32_u *)&g_14ab46230 = v2;
+        v6 = *(float_u *)&g_14ab49f88;
+        v7 = *(float_u *)&g_14ab49f84;
+        *(uint32_u *)&g_14ab4622c = v5;
+        *(uint32_u *)&g_14ab46230 = v_select32x4(insert128(v5, (uint32_t)-(int32_t)(as_f32((uint32_t)v5) < v7), 0, 32), (uint128_t)as_u32(v7), (uint128_t)as_u32(f32_min_x86(v6, as_f32((uint32_t)v5))));
     }
-    return as_f32((uint32_t)v2);
+    return;
 }

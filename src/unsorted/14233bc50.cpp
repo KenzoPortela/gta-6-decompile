@@ -11,7 +11,7 @@
 #include "unsorted/14186abd0.h"
 #include "unsorted/141b6d2c0.h"
 
-void class_1461b6ee0::dtor()
+uint64_t class_1461b6ee0::dtor()
 {
     struct class_1461b6ee0 *self = this;
     struct s_14233bc50_32 *v1, *v2;
@@ -23,7 +23,7 @@ void class_1461b6ee0::dtor()
     struct s_14233bc50_36 *v9, *v10;
     struct s_14233bc50_37 *v11;
 
-    self->vt = ((struct class_1461b6ee0_vtbl *)((void *)&g_1461b6ee0));
+    self->vt = (void *)&g_1461b6ee0;
     self->f0x8_64 = (uint64_t)&g_1461a2320;
     self->f0x10_64 = (uint64_t)&g_1461aa310;
     self->f0x18_64 = (uint64_t)&g_1461aa320;
@@ -31,17 +31,16 @@ void class_1461b6ee0::dtor()
     self->f0x28_64 = (uint64_t)&g_1461aa340;
     v1 = (struct s_14233bc50_32 *)self->f0x60_64;
     if (v1 == NULL) {
-        ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)self))->dtor(); return;
+        return ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)self))->dtor();
     }
-    v2 = (struct s_14233bc50_32 *)self->f0x60_64;
+    v2 = (struct s_14233bc50_32 *)atomic_cas64((uint64_t)&self->f0x60_64, (uint64_t)v1, 0);
     v3 = v1 == v2;
-    self->f0x60_64 = v3 ? 0 : (uint64_t)v2;
     if ((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
-        ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)self))->dtor(); return;
+        return ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)self))->dtor();
     }
-    v4 = ((char *)((void *)self)) + 64;
+    v4 = (void *)self + 64;
     v5 = (struct s_14233bc50_33 *)v1->f0x18_64;
-    for (; v5 != NULL; v5 = ((struct s_14233bc50_33 *)(v5->f0x0_64))) {
+    for (; v5 != NULL; v5 = v5->f0x0_64) {
         v6 = (struct s_14233bc50_34 *)v5->f0x8_64;
         if (v6 == v4 && (uint64_t)v6 != v5->f0x18_64) {
             v5->f0x8_64 = v6->f0x10_64;
@@ -75,5 +74,5 @@ void class_1461b6ee0::dtor()
         }
     }
     v1->f0x10_64 = v1->f0x10_64 - 1;
-    ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)self))->dtor(); return;
+    return ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)self))->dtor();
 }

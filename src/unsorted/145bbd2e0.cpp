@@ -13,7 +13,7 @@ void sub_145bbd2e0(void)
     struct s_145bbd320_0 *v1;
 
     if (*(uint64_u *)&g_14ab7f650 == 0) {
-        v1 = (struct s_145bbd320_0 *)sub_144d9c160(1248);
+        v1 = (struct s_145bbd320_0 *)sub_144d9c160(1248, 8);
         if (v1 != NULL) {
             sub_145bbd320(v1);
         }
@@ -40,7 +40,7 @@ struct s_145bbd320_0 *sub_145bbd320(struct s_145bbd320_0 *a1)
     a1->f0x3a0_64 = 0;
     a1->f0x3a8_32 = 0;
     a1->f0x398_8 = 1;
-    sub_141db7a70(((struct s_141db7a70_0 *)(((char *)((void *)a1)) + 944)));
+    sub_141db7a70((void *)a1 + 944);
     a1->f0x4d0_64 = 0;
     a1->f0x4d8_32 = 0;
     return a1;

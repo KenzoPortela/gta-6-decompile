@@ -16,7 +16,7 @@ int32_t class_146620cb0__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = (struct s_1443e6850_33 *)sub_144f3a1d0(v1->f0x9c_32);
         if (v2 != NULL) {
-            return sub_141623890(__noarg, (__clobbered_rdx & 0xffffffffffffff00) | v2->f0x1561_8);
+            return sub_141623890(v2->f0x1420_64, (__clobbered_rdx & 0xffffffffffffff00) | v2->f0x1561_8);
         }
     }
     return 0;

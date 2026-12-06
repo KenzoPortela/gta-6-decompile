@@ -28,7 +28,7 @@ int32_t sub_14461b420(void)
                         if (v9 == NULL) goto continue_b8;
                         do {
                             v10 = (struct s_14461b420_33 *)v9->f0x8_64;
-                            sub_144d9c130(v9);
+                            sub_144d9c130(v9, 16);
                             v9 = v10;
                         } while (v9 != NULL);
                         v8 = v4->f0x10_32;
@@ -40,7 +40,7 @@ int32_t sub_14461b420(void)
                 if (v11 != 0) {
                     sub_144d9c130(v11);
                 }
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 40);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = *(uint32_u *)&g_149e38ec8;

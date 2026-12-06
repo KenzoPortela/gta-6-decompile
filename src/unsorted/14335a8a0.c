@@ -4,10 +4,10 @@
 
 void sub_14335a8a0(uint32_t a1, float a2, float a3, float a4)
 {
-    uint64_t v1, v2, v4, v7, v9, v12, v14, v17, v20;
-    float v3, v5, v8, v10, v13, v19, v21;
-    bool v6, v11, v16, v22;
-    uint32_t v15, v18, v23;
+    uint64_t v1, v2, v4, v8, v10, v13, v15, v18, v21;
+    float v3, v5, v9, v11, v14, v20, v22;
+    bool v6, v7, v12, v17, v23;
+    uint32_t v16, v19, v24;
 
     v1 = (uint64_t)a1 * 24;
     v2 = v1 + (uint64_t)g_1492c7348;
@@ -15,65 +15,62 @@ void sub_14335a8a0(uint32_t a1, float a2, float a3, float a4)
     v4 = (uint64_t)as_u32(v3);
     for (;;) {
         if (v3 >= a2) break;
-        v5 = *(float_u *)v2;
+        v5 = as_f32(atomic_cas32(v2, (uint32_t)v4, as_u32(a2)));
         v6 = (uint32_t)v4 == as_u32(v5);
-        *(float_u *)v2 = v6 ? a2 : v5;
         v4 = v6 ? v4 : (uint64_t)as_u32(v5);
-        if (f32_lessgreater(v3, as_f32((uint32_t)v4)) || f32_unordered(v3, as_f32((uint32_t)v4))) {
+        v7 = f32_unordered(v3, as_f32((uint32_t)v4));
+        if (f32_lessgreater(v3, as_f32((uint32_t)v4)) || v7) {
             v3 = as_f32((uint32_t)v4);
         } else {
             break;
         }
     }
-    v7 = v1 + (uint64_t)g_1492c734c;
-    v8 = *(float_u *)v7;
-    v9 = (uint64_t)as_u32(v8);
+    v8 = v1 + (uint64_t)g_1492c734c;
+    v9 = *(float_u *)v8;
+    v10 = (uint64_t)as_u32(v9);
     for (;;) {
-        if (v8 >= a3) break;
-        v10 = *(float_u *)v7;
-        v11 = (uint32_t)v9 == as_u32(v10);
-        *(float_u *)v7 = v11 ? a3 : v10;
-        v9 = v11 ? v9 : (uint64_t)as_u32(v10);
-        if (f32_lessgreater(v8, as_f32((uint32_t)v9))) {
-            v8 = as_f32((uint32_t)v9);
+        if (v9 >= a3) break;
+        v11 = as_f32(atomic_cas32(v8, (uint32_t)v10, as_u32(a3)));
+        v12 = (uint32_t)v10 == as_u32(v11);
+        v10 = v12 ? v10 : (uint64_t)as_u32(v11);
+        if (f32_lessgreater(v9, as_f32((uint32_t)v10))) {
+            v9 = as_f32((uint32_t)v10);
             continue;
         }
-        if (!f32_unordered(v8, as_f32((uint32_t)v9))) break;
-        v8 = as_f32((uint32_t)v9);
+        if (!f32_unordered(v9, as_f32((uint32_t)v10))) break;
+        v9 = as_f32((uint32_t)v10);
     }
-    v12 = v1 + (uint64_t)g_1492c7350;
-    v13 = *(float_u *)v12;
-    v14 = (uint64_t)as_u32(v13);
+    v13 = v1 + (uint64_t)g_1492c7350;
+    v14 = *(float_u *)v13;
+    v15 = (uint64_t)as_u32(v14);
     for (;;) {
-        if (v13 >= 0.0f) break;
-        v15 = *(uint32_u *)v12;
-        v16 = (uint32_t)v14 == v15;
-        *(uint32_u *)v12 = v16 ? 0 : v15;
-        v14 = v16 ? v14 : (uint64_t)v15;
-        if (f32_lessgreater(v13, as_f32((uint32_t)v14))) {
-            v13 = as_f32((uint32_t)v14);
+        if (v14 >= 0.0f) break;
+        v16 = atomic_cas32(v13, (uint32_t)v15, 0);
+        v17 = (uint32_t)v15 == v16;
+        v15 = v17 ? v15 : (uint64_t)v16;
+        if (f32_lessgreater(v14, as_f32((uint32_t)v15))) {
+            v14 = as_f32((uint32_t)v15);
             continue;
         }
-        if (!f32_unordered(v13, as_f32((uint32_t)v14))) break;
-        v13 = as_f32((uint32_t)v14);
+        if (!f32_unordered(v14, as_f32((uint32_t)v15))) break;
+        v14 = as_f32((uint32_t)v15);
     }
-    v17 = v1 + (uint64_t)g_1492c7354;
-    v18 = *(uint32_u *)v17;
-    v19 = as_f32(v18);
-    v20 = v18;
+    v18 = v1 + (uint64_t)g_1492c7354;
+    v19 = *(uint32_u *)v18;
+    v20 = as_f32(v19);
+    v21 = v19;
     for (;;) {
-        if (v19 >= a4) break;
-        v21 = *(float_u *)v17;
-        v22 = (uint32_t)v20 == as_u32(v21);
-        *(float_u *)v17 = v22 ? a4 : v21;
-        v20 = v22 ? v20 : (uint64_t)as_u32(v21);
-        v23 = v20;
-        if (f32_lessgreater(v19, as_f32((uint32_t)v20))) {
-            v19 = as_f32(v23);
+        if (v20 >= a4) break;
+        v22 = as_f32(atomic_cas32(v18, (uint32_t)v21, as_u32(a4)));
+        v23 = (uint32_t)v21 == as_u32(v22);
+        v21 = v23 ? v21 : (uint64_t)as_u32(v22);
+        v24 = v21;
+        if (f32_lessgreater(v20, as_f32((uint32_t)v21))) {
+            v20 = as_f32(v24);
             continue;
         }
-        if (!f32_unordered(v19, as_f32((uint32_t)v20))) break;
-        v19 = as_f32(v23);
+        if (!f32_unordered(v20, as_f32((uint32_t)v21))) break;
+        v20 = as_f32(v24);
     }
     return;
 }

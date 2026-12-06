@@ -8,7 +8,7 @@ struct class_1461ecda0 *class_1461ecda0__deleting_dtor(struct class_1461ecda0 *s
 {
     self->vt = (void *)&g_1461ecda0;
     if (a2 != 0) {
-        sub_144d9c130(self);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(self, 32);
     }
     return self;
 }

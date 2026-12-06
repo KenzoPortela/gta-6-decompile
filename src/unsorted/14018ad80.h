@@ -21,11 +21,11 @@ extern uint8_t g_14aa31c52;
 
 void sub_14018adb0(void *a1, void *a2, uint64_t a3, struct s_14018adb0_3 *a4);
 uint64_t sub_14018ce40(struct s_14018ce40_0 *a1);
-void sub_14018cf00(struct class_1465fb670 *a1, uint64_t a2);
+void sub_14018cf00(struct class_1465fb670 *a1);
 void sub_14018cf50(struct class_1465fb670 *a1);
 void sub_14018cf90(struct class_1465fb670 *a1);
 void sub_14018d010(struct class_1465fb670 *a1);
-void sub_14018d370(struct class_1461d7680 *a1);
+uint64_t sub_14018d370(struct class_1461d7680 *a1);
 void sub_14018d460(struct class_1461d7680 *a1);
 
 #ifdef __cplusplus

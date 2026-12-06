@@ -51,7 +51,7 @@ int32_t sub_143e9f9d0(void *a1, uint32_t a2, uint128_t a3, uint8_t a4)
         for (;;) {
             v5 = *(ptr_u *)(*(uint64_u *)(v1->f0x110_64 + (v4 << 3)) + 48);
             if (v5 == NULL) goto continue_b20;
-            if ((uint8_t)VCALL(v5, 1)(v5, 0xe58db361)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5, 0xe58db361)   != 0) {
                 v6 = v5->f0x20_32;
                 rbp = (rbp & 0xffffffffffffff00) | 1;
                 local_58 = *(uint128_t *)a1;
@@ -71,7 +71,7 @@ int32_t sub_143e9f9d0(void *a1, uint32_t a2, uint128_t a3, uint8_t a4)
     do {
         v8 = *(ptr_u *)(*(uint64_u *)(v1->f0x110_64 + (v7 << 3)) + 48);
         if (v8 == NULL) goto continue_b14;
-        if ((uint8_t)VCALL(v8, 1)(v8, 0xe58db361)   == 0) goto continue_b14;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 1))(v8, 0xe58db361)   == 0) goto continue_b14;
         v9 = v8->f0x20_32;
         local_68 = *(uint128_t *)a1;
         v10 = (struct s_143e9f9d0_38 *)sub_1454c6c90(&local_68, v9, a3, 1);

@@ -13,7 +13,7 @@ void sub_145c4ce50(uint32_t a1)
 
     v1 = *(ptr_u *)&g_148765820;
     if (v1 == NULL) {
-        v1 = (struct s_141e6bd80_0 *)sub_144d9c160(24);
+        v1 = (struct s_141e6bd80_0 *)sub_144d9c160(24, 8);
         if (v1 != NULL) {
             sub_145795680(v1);
         }

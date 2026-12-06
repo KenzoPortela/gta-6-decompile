@@ -10,14 +10,14 @@
 #include "unsorted/1452cbb00.h"
 #include "unsorted/145b2a770.h"
 
-void sub_1445564f0(struct s_1445564f0_0 *a1)
+struct s_1445564f0_16 *sub_1445564f0(struct s_1445564f0_0 *a1)
 {
     uint32_t v1, v6, v7;
     uint64_t v2, v3, v10;
     void *v4;
     struct s_1445564f0_32 *v5;
-    struct s_1445564f0_33 *v8;
-    struct s_1445564f0_35 *v9;
+    struct s_1445564f0_16 *v8;
+    struct s_1445564f0_34 *v9;
     struct s_1452cda60_0 *v11;
     struct s_1452cda60_1 *v12;
 
@@ -36,9 +36,9 @@ void sub_1445564f0(struct s_1445564f0_0 *a1)
             v4 = NULL;
         }
     }
-    v8 = (struct s_1445564f0_33 *)sub_145b2a770(v4, v2);
+    v8 = (struct s_1445564f0_16 *)sub_145b2a770(v4, v2);
     if (v8 == NULL) {
-        return;
+        return v8;
     }
     v8->f0x8c_32 = a1->f0x0_32;
     v9 = *(ptr_u *)&g_14ab760a0;
@@ -46,5 +46,5 @@ void sub_1445564f0(struct s_1445564f0_0 *a1)
     sub_1418405e0(*(uint64_u *)(v9->f0x440_64 + 2040), v10);
     v11 = (struct s_1452cda60_0 *)v8->f0x48_64;
     v12 = (struct s_1452cda60_1 *)sub_1452cda10(v8->f0x40_64);
-    sub_1452cda60(v11, v12, 1, 1); return;
+    return sub_1452cda60(v11, v12, 1, 1);
 }

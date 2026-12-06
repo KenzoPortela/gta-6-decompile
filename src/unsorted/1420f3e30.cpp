@@ -9,42 +9,49 @@
 #include "unsorted/144f36b00.h"
 #include "unsorted/1450952b0.h"
 
-void class_1466236a0::vf4(uint64_t a2, uint64_t a3, uint32_t a4, uint32_t a5)
+uint64_t class_1466236a0::vf4(uint64_t a2, uint64_t a3, uint32_t a4, uint32_t a5)
 {
     int32_t v1;
-    uint32_t v2;
+    uint32_t v2, v7;
     struct s_1420f3e30_33 *v3;
-    uint64_t v4, v6;
-    uint16_t v5;
-    struct s_1420f3e30_35 *v7;
+    uint64_t v4, v5, v8;
+    uint16_t v6;
+    struct s_1420f3e30_35 *v9;
+    uint8_t v10;
 
     v1 = a5;
-    v2 = (uint32_t)sub_144e65310(((char *)((void *)this)) + 32, (uint32_t)v1) & a4;
+    v2 = (uint32_t)sub_144e65310((void *)this + 32, (uint32_t)v1) & a4;
     if (v2 < 256) {
-        return;
+        return v2;
     }
     if ((uint8_t)v2 == 0) {
-        return;
+        return (uint8_t)v2;
     }
-    v3 = ((struct s_140040120_33 *)(*(ptr_u *)(((char *)((void *)this)) + ((int64_t)v1 << 3) + 80)));
+    v3 = *(ptr_u *)((void *)this + ((int64_t)v1 << 3) + 80);
     v4 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4568;
     *(ptr_u *)v4 = this;
-    if ((this->f0x9e_8 & 1) != 0 && *(uint64_u *)&g_149e1d9f0 != 0) {
-        sub_145095de0((uint32_t)v1);
+    if ((this->f0x9e_8 & 1) == 0 || *(uint64_u *)&g_149e1d9f0 == 0) {
+        v5 = v1;
+    } else {
+        v5 = sub_145095de0((uint32_t)v1);
     }
-    v5 = v3->f0x8_16;
-    if (v5 == 0) {
+    v6 = v3->f0x8_16;
+    if (v6 == 0) {
         *(uint64_u *)v4 = 0;
-        return;
+        return v5;
     }
-    v6 = (uint64_t)v5 + 1;
+    v7 = a4 >> 8;
+    v8 = (uint64_t)v6 + 1;
     do {
-        v7 = ((struct s_1401d77d0_1 *)(*(ptr_u *)(v3->f0x0_64 + (v6 << 3) - 16)));
-        if (((a4 >> 8) & v7->f0x34_8) != 0) {
-            sub_144f36c40(this, v7, 0, v7->f0x36_16, a2, a3, a4);
+        v9 = *(ptr_u *)(v3->f0x0_64 + (v8 << 3) - 16);
+        v10 = v9->f0x34_8;
+        if ((v7 & v10) == 0) {
+            v5 = v10;
+        } else {
+            v5 = sub_144f36c40(this, v9, 0, v9->f0x36_16, a2, a3, a4);
         }
-        v6 = v6 - 1;
-    } while (v6 > 1);
+        v8 = v8 - 1;
+    } while (v8 > 1);
     *(uint64_u *)v4 = 0;
-    return;
+    return v5;
 }

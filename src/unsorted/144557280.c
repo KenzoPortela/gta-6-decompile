@@ -124,10 +124,11 @@ void sub_144557600(struct s_1402b8970_0 *a1, void *a2, void *a3)
 
 void sub_144557630(void *a1, void *a2)
 {
-    void *v1, *v6;
+    void *v1, *v7;
     struct s_144557630_32 *v2;
     uint8_t v3, v4;
-    v256_t v5;
+    uint32_t v5;
+    v256_t v6;
 
     v1 = *(ptr_u *)a1;
     v2 = *(ptr_u *)v1;
@@ -138,14 +139,15 @@ void sub_144557630(void *a1, void *a2)
         if (eq1_256(or256(xor256(*(v256_u *)a2, *(v256_u *)&g_149e30590), xor256(zext256_128(*(uint128_t *)(a2 + 32)), zext256_128(*(uint128_t *)&g_149e305b0))), v256(0, 0, 0, 0))) {
             return;
         }
-        sub_1402b84e0(v1, (uint32_t)v3 | 0x10);
+        v5 = (uint32_t)v3 | 0x10;
+        sub_1402b84e0(v1, v5);
         v2 = *(ptr_u *)*(uint64_u *)a1;
         v4 = v2->f0xf_8;
     }
-    v5 = *(v256_u *)a2;
-    v6 = (void *)v2 + ((uint32_t)*(uint8_t *)(g_146631d34 + (uint64_t)(v4 & 0xf) * 5) << 4);
-    *(v256_u *)(v6 + 32) = *(v256_u *)(a2 + 16);
-    *(v256_u *)(v6 + 16) = v5;
+    v6 = *(v256_u *)a2;
+    v7 = (void *)v2 + ((uint32_t)*(uint8_t *)(g_146631d34 + (uint64_t)(v4 & 0xf) * 5) << 4);
+    *(v256_u *)(v7 + 32) = *(v256_u *)(a2 + 16);
+    *(v256_u *)(v7 + 16) = v6;
     return;
 }
 

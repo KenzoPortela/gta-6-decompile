@@ -196,6 +196,7 @@ uint64_t sub_14339c060(struct s_14339c060_0 *a1)
             goto L_b16;
         }
         v18 = *(uint32_u *)&g_1499a63ac;
+        v17 = v18 != 0 ? v18 : v14;
         class_1462e6510__vf70((struct class_1462e6510 *)v1, local_108);
         v19 = *(uint32_u *)&local_108[16];
         v16 = *(uint128_t *)((void *)v1 + 112);
@@ -209,7 +210,6 @@ uint64_t sub_14339c060(struct s_14339c060_0 *a1)
         v27 = v_shuffle32x4(v_shuffle32x4(v23, v_fmuladd32x4(v_fneg32x4(v25), u128(0x4200000042000000, 0x4200000042000000), v24), 4, 5, 2, 3), v_add16x8(v16, v_shuffle32x4(v26, v26, 0, 0, 0, 0)), 0, 1, 2, 7);
         v28 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v27, v27, 4, 12, 5, 13, 6, 14, 7, 15), 16));
         v13 = v_fmuladd32x4(v_shuffle64x2(v28, v28, 1, 3), 0x4200000042000000, v27);
-        v17 = v18 != 0 ? v18 : v14;
     } else {
         v29 = (void *)v1 + 112;
         v16 = *(uint128_t *)v29;

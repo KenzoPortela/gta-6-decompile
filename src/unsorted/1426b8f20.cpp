@@ -9,7 +9,7 @@
 struct class_14625cbb0 *class_14625cbb0::ctor()
 {
     ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->ctor();
-    this->vt = ((struct class_14625cbb0_vtbl *)((void *)&g_14625cbb0));
+    this->vt = (void *)&g_14625cbb0;
     this->f0x130_64 = 0xbf800000;
     this->f0x138_32 = 0xffffffff;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

@@ -3,7 +3,6 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_145718c50_0 s_1401774e0_36
 #define s_145718ea0_0 s_1406ca770_0
 #define s_145719030_0 s_1406ca770_0
 #define s_1457191d0_0 s_1406ca770_0
@@ -11,15 +10,16 @@ extern "C" {
 #define s_145719070_0 s_140e00300_0
 #define s_145718ff0_0 s_140e04ea0_34
 #define s_145718ff0_32 s_142d084f0_0
+#define s_145718c50_16 s_140004ce0_1
 #define s_145718c50_32 s_140004ce0_1
 #define s_145718cb0_34 s_1401b6250_0
-#define s_145718cf0_0 s_1400bf940_32
+#define s_145718cf0_0 s_1400bf940_16
 #define s_145718db0_32 s_140245e50_0
 #define s_145719070_32 s_140004ce0_1
 #define s_145719070_35 s_14004cb50_0
 #define s_145719070_36 s_140050480_35
 #define s_145719070_37 s_140245e50_32
-#define s_1457191d0_32 s_140003ab0_36
+#define s_1457191d0_32 s_140001140_32
 #define s_1418b9e80_0 s_1406ca770_0
 
 struct s_145718cb0_32 {
@@ -47,10 +47,11 @@ struct s_1457191d0_33 {
     uint64_t f0x8_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1457191d0_33) == 16, "");
+#define s_145718c50_0 class_1463ca1c0
 
 struct class_14651a0e0;
 struct s_1406ca770_0;
-struct s_1400bf940_32;
+struct s_1400bf940_16;
 struct s_1406ca770_0;
 struct s_140e04ea0_34;
 struct s_1406ca770_0;

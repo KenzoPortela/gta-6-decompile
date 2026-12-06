@@ -60,7 +60,7 @@ void *sub_141bf9ed0(struct s_141bf9ed0_0 *a1)
             return NULL;
         }
         v5 = a1->f0x68_f32;
-        if (v5 > as_f32((uint32_t)VCALL(v2, 66)(v2))) {
+        if (v5 > as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v2, 66))(v2))) {
             return NULL;
         }
     } else {

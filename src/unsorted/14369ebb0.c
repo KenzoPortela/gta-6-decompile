@@ -10,13 +10,14 @@
 #include "unsorted/144f39a00.h"
 #include "unsorted/1450e1520.h"
 
-void class_1464e8930__vf64(uint64_t a1, struct s_14369ebb0_1 *a2)
+uint64_t class_1464e8930__vf64(uint64_t a1, struct s_14369ebb0_1 *a2)
 {
     uint32_t v1, v3;
     struct s_14369ebb0_32 *v2;
     struct s_14369ebb0_33 *v4;
     struct s_14369ebb0_34 *v5;
-    uint64_t v6, v7, v8;
+    uint64_t v6, v7, v9;
+    uint8_t v8;
     uint8_t local_40[48];
 
     v1 = a2->f0x9c_32;
@@ -39,9 +40,12 @@ void class_1464e8930__vf64(uint64_t a1, struct s_14369ebb0_1 *a2)
     }
     v6 = sub_144f3a1d0(v3);
     v7 = sub_1450e1520(v3);
-    if (((v7 == 0) | (v6 == 0)) == 0) {
-        v8 = sub_142563980(v6 + 5136);
-        if (v8 != 0) {
+    v8 = v6 == 0;
+    if (((v7 == 0) | v8) != 0) {
+        v9 = (v7 & 0xffffffffffffff00) | v8;
+    } else {
+        v9 = sub_142563980(v6 + 5136);
+        if (v9 != 0) {
             *(uint64_u *)local_40 = 0x300000002;
             *(uint8_t *)&local_40[12] = 0;
             *(uint32_u *)&local_40[8] = 0;
@@ -50,8 +54,8 @@ void class_1464e8930__vf64(uint64_t a1, struct s_14369ebb0_1 *a2)
             *(uint16_u *)&local_40[19] = 0;
             *(uint128_u *)&local_40[24] = 0;
             *(uint64_u *)&local_40[40] = 0;
-            sub_140a4ab00(v7 + 16, v8 + 32, 0, local_40);
+            v9 = sub_140a4ab00(v7 + 16, v9 + 32, 0, local_40);
         }
     }
-    return;
+    return v9;
 }

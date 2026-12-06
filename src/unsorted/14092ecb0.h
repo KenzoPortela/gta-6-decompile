@@ -192,8 +192,8 @@ int8_t sub_14092ed90(struct s_14092ed90_0 *a1, struct s_14092ed90_1 *a2, void *a
 void sub_14092f100(struct s_14092f100_0 *a1, struct s_14092f100_1 *a2);
 void sub_14092f2c0(struct s_14092f2c0_0 *a1);
 void sub_14092f6d0(struct s_14092f6d0_0 *a1, struct s_14092f6d0_1 *a2, uint32_t a3);
-uint64_t sub_14092fb40(struct s_14092fb40_0 *a1, struct s_14092fb40_1 *a2, struct s_14092fc90_3 *a3);
-void *sub_14092fc90(void *a1, struct s_14092fc90_1 *a2, uint32_t a3, struct s_14092fc90_3 *a4);
+void sub_14092fb40(struct s_14092fb40_0 *a1, struct s_14092fb40_1 *a2, struct s_14092fc90_3 *a3);
+void sub_14092fc90(void *a1, struct s_14092fc90_1 *a2, uint32_t a3, struct s_14092fc90_3 *a4);
 int32_t sub_14092fde0(uint32_t a1, void *a2);
 void sub_14092fe30(struct s_14092fe30_0 *a1, struct s_14092fe30_1 *a2);
 

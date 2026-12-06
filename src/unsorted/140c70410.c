@@ -110,11 +110,11 @@ void sub_140c705a0(struct s_140c705a0_0 *a1, uint32_t a2, void *a3)
         sub_145272ec0(v1, local_a0, local_90);
         v3 = *(ptr_u *)local_a0;
         sub_142a24ad0(local_90);
-        if ((uint8_t)VCALL(v3, 0)(v3, local_90)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 0))(v3, local_90)   == 0) {
             sub_142a25280(local_90);
-            if ((uint8_t)VCALL(v3, 0)(v3, local_90)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 0))(v3, local_90)   == 0) {
                 sub_142a265b0(local_90);
-                if ((uint8_t)VCALL(v3, 0)(v3, local_90)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 0))(v3, local_90)   != 0) {
                     if (a1->f0x10_16 != 0) {
                         v4 = (struct s_140c705a0_34 *)sub_142a535e0(v3);
                         v5 = a1->f0x10_16;

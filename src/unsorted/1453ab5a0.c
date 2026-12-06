@@ -141,7 +141,8 @@ void sub_1453ab5a0(struct s_140735990_0 *a1, void *a2, void *a3, struct s_1453ab
                 sub_1407357e0(a1, a3, v48, v43); return;
             }
         }
-        sub_1407357e0(a1, a3, 0, v43); return;
+        v48 = NULL;
+        sub_1407357e0(a1, a3, v48, v43); return;
     case 6:
         v49 = a4->f0x4_32;
         v50 = (uint64_t)v49 & 0x1ffff;
@@ -154,7 +155,8 @@ void sub_1453ab5a0(struct s_140735990_0 *a1, void *a2, void *a3, struct s_1453ab
                 sub_1439d2cb0(a1, a3, v54); return;
             }
         }
-        sub_1439d2cb0(a1, a3, 0); return;
+        v54 = NULL;
+        sub_1439d2cb0(a1, a3, v54); return;
     default:
         __unreachable();
     }

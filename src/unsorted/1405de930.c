@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1405de930.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14014ede0.h"
 #include "unsorted/1404cf920.h"
 #include "unsorted/1404cfc50.h"
@@ -23,11 +23,11 @@ void sub_1405de930(void)
     uint64_t rdi;
     uint64_t rbx;
     uint128_t xmm6;
-    uint32_t v1, v3, v4, v5, v7, v11;
-    uint64_t v2, v6, v10;
-    void *v8;
-    uint128_t v9;
-    struct s_1405de930_32 *v12;
+    uint32_t v1, v5, v6, v7, v9, v13;
+    uint64_t v2, v3, v4, v8, v12;
+    void *v10;
+    uint128_t v11;
+    struct s_1405de930_32 *v14;
     uint8_t local_308[584];
     uint8_t local_b8[96];
     uint128_t local_58;
@@ -50,48 +50,48 @@ void sub_1405de930(void)
     local_40 = rbx;
     local_58 = xmm6;
     v1 = *(uint32_u *)&g_14abb32e0;
+    v2 = (((uint64_t)v1 << 3) + 15) & 0xfffffffffffffff0;
     __chkstk();
-    v2 = (uint64_t)local_308 - ((((uint64_t)v1 << 3) + 15) & 0xfffffffffffffff0);
+    v3 = (uint64_t)local_308 - v2;
+    v4 = v3 - 32;
     sub_145321940(local_308);
     if (*(uint64_u *)&local_308[184] == 0) {
-        *(uint64_u *)&local_308[184] = v2;
+        *(uint64_u *)&local_308[184] = v3;
     }
     *(uint32_u *)&local_308[176] = v1;
-    v3 = *(uint32_u *)&g_14ab91274;
-    v4 = *(uint32_u *)&g_14ab90208;
-    *(uint32_u *)&g_14ab90208 = v4 + 1;
-    if (v4 < v3) {
-        v5 = v4;
+    v5 = *(uint32_u *)&g_14ab91274;
+    v6 = atomic_add32((uint64_t)&g_14ab90208, 1);
+    if (v6 < v5) {
+        v7 = v6;
         for (;;) {
-            v6 = (uint64_t)v5 << 6;
-            v7 = *(uint32_u *)(g_14ab912b4 + v6);
-            if (v7 == 0) break;
-            v8 = (void *)g_14ab91280 + v6;
-            v9 = *(uint128_t *)(g_14ab91290 + v6);
-            *(uint128_t *)local_b8 = *(uint128_t *)v8;
-            *(uint128_t *)&local_b8[16] = v9;
+            v8 = (uint64_t)v7 << 6;
+            v9 = *(uint32_u *)(g_14ab912b4 + v8);
+            if (v9 == 0) break;
+            v10 = (void *)g_14ab91280 + v8;
+            v11 = *(uint128_t *)(g_14ab91290 + v8);
+            *(uint128_t *)local_b8 = *(uint128_t *)v10;
+            *(uint128_t *)&local_b8[16] = v11;
             *(uint128_t *)&local_b8[32] = 0;
             *(uint64_u *)&local_b8[80] = 0;
             *(uint64_u *)&local_b8[88] = 0x600000000;
-            v10 = *(uint64_u *)&g_149e52030;
-            *(uint32_u *)(v2 - 8) = 2;
-            *(uint32_u *)(v2 - 16) = 2;
-            *(uint32_u *)(v2 - 32) = 1;
-            *(ptr_u *)(v2 - 48) = (void *)&g_14aad4060;
-            *(uint32_u *)(v2 - 24) = 8;
-            *(uint32_u *)(v2 - 40) = 3;
-            sub_1404cfaa0(local_308, v10, local_b8, v7, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40), __unset(stack_48), __unset(stack_50));
-            sub_1405deb00(local_308, v8);
-            v11 = *(uint32_u *)&g_14ab90208;
-            *(uint32_u *)&g_14ab90208 = v11 + 1;
-            if (v11 >= v3) break;
-            v5 = v11;
+            v12 = *(uint64_u *)&g_149e52030;
+            *(uint32_u *)(v3 - 8) = 2;
+            *(uint32_u *)(v3 - 16) = 2;
+            *(uint32_u *)v4 = 1;
+            *(ptr_u *)(v3 - 48) = (void *)&g_14aad4060;
+            *(uint32_u *)(v3 - 24) = 8;
+            *(uint32_u *)(v3 - 40) = 3;
+            sub_1404cfaa0(local_308, v12, local_b8, v9, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40), __unset(stack_48), __unset(stack_50));
+            sub_1405deb00(local_308, v10);
+            v13 = atomic_add32((uint64_t)&g_14ab90208, 1);
+            if (v13 >= v5) break;
+            v7 = v13;
         }
     }
-    v12 = *(ptr_u *)&local_308[576];
-    if (v12 != NULL) {
-        CloseHandle(v12->f0x8_64);
-        sub_144d9c130(v12);
+    v14 = *(ptr_u *)&local_308[576];
+    if (v14 != NULL) {
+        CloseHandle(v14->f0x8_64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v14, 16);
     }
     return;
 }

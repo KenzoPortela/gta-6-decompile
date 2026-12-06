@@ -3,13 +3,13 @@
 #include "unsorted/1448a50c0.h"
 #include "unsorted/1448a4d60.h"
 
-void sub_1448a50c0(void)
+uint64_t sub_1448a50c0(void)
 {
     uint64_t v1;
 
     v1 = *(uint64_u *)&g_149fe6050;
     if (v1 == 0) {
-        return;
+        return v1;
     }
-    ((fn_t)v1)(0x149fe5ff0); return;
+    return ((fn_t)v1)(0x149fe5ff0);
 }

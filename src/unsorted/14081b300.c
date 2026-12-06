@@ -8,7 +8,7 @@
 #include "unsorted/144fde390.h"
 #include "unsorted/144fde660.h"
 
-int32_t sub_14081b300(struct class_14655f2f0 *a1, struct s_144fde660_0 *a2, uint32_t a3, uint64_t a4, uint64_t a5)
+int32_t sub_14081b300(struct class_14655f2f0 *a1, struct s_144fde660_0 *a2, uint32_t a3, void *a4, uint64_t a5)
 {
     void *v1;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,

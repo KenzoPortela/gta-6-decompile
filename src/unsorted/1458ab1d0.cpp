@@ -3,25 +3,26 @@
 #include "unsorted/1458ab1d0.h"
 #include "unsorted/14066ecb0.h"
 
-void class_1465bc570::vf1()
+uint64_t class_1465bc570::vf1()
 {
-    uint32_t v1;
-    void *v2, *v4;
-    uint64_t v3;
+    uint64_t v1, v4, v5;
+    uint32_t v2;
+    void *v3, *v6;
 
-    this->sub_1458ab210();
-    v1 = this->f0x14_32;
-    if (v1 != 0) {
-        v2 = (void *)this->f0x18_64;
-        v3 = 0;
+    v1 = this->sub_1458ab210();
+    v2 = this->f0x14_32;
+    if (v2 != 0) {
+        v3 = (void *)this->f0x18_64;
+        v4 = (uint64_t)v2 << 3;
+        v5 = 0;
         for (;;) {
-            v4 = *(ptr_u *)(((char *)(v2)) + v3);
-            VCALL(v4, 3)(v4);
-            v3 = v3 + 8;
-            if ((uint64_t)v1 << 3 == v3) break;
+            v6 = *(ptr_u *)(v3 + v5);
+            v1 = VCALL(v6, 3)(v6);
+            v5 = v5 + 8;
+            if (v4 == v5) break;
         }
     }
-    return;
+    return v1;
 }
 
 int32_t class_1465bc570::sub_1458ab210()

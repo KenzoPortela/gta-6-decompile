@@ -33,8 +33,8 @@ struct s_1400535c0_34;
 struct s_140c8f660_0;
 struct s_1400955c0_34;
 
-void sub_140c8f640(struct s_140c8f640_0 *a1);
-void sub_140c8f660(struct s_140c8f660_0 *a1, struct s_140c8f660_1 *a2);
+uint64_t sub_140c8f640(struct s_140c8f640_0 *a1);
+uint64_t sub_140c8f660(struct s_140c8f660_0 *a1, struct s_140c8f660_1 *a2);
 
 #ifdef __cplusplus
 }

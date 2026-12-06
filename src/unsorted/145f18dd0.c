@@ -6,7 +6,7 @@
 #include "unsorted/144da31b0.h"
 #include "unsorted/14513cab0.h"
 
-void sub_145f18dd0(void *a1)
+struct s_1409519a0_0 *sub_145f18dd0(void *a1)
 {
     void *v1;
     struct s_1409519a0_0 *v2;
@@ -16,7 +16,7 @@ void sub_145f18dd0(void *a1)
     v2 = (struct s_1409519a0_0 *)sub_144da31b0(v1);
     if (v2 != NULL) {
         sub_1409519a0(v2, 1, 0x7585d45d);
-        sub_14513ccb0(v1, 0); return;
+        return sub_14513ccb0(v1, 0);
     }
-    return;
+    return v2;
 }

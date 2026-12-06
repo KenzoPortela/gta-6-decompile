@@ -18,14 +18,19 @@ int32_t sub_14540b980(struct s_14540b980_0 *a1)
     if (v1 != 0x1ffff) {
         v2 = *(ptr_u *)&g_149eddc80;
         v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
-        if ((v1 ^ v3) > 0x1ffff || (v4 = v2->f0x30_32, (v3 & v4) != v4)) {
-            v5 = 0;
+        if ((v1 ^ v3) > 0x1ffff) {
+            v4 = 0;
         } else {
-            v5 = v2->f0x0_64 != 0;
+            v5 = v2->f0x30_32;
+            if ((v3 & v5) != v5) {
+                v4 = 0;
+            } else {
+                v4 = v2->f0x0_64 != 0;
+            }
         }
     } else {
-        v5 = 0;
+        v4 = 0;
     }
     sub_144d9dab0(&g_147bc1488);
-    return v5;
+    return v4;
 }

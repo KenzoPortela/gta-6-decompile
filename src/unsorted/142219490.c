@@ -25,7 +25,7 @@ void sub_142219490(struct s_142219490_0 *a1)
         *(uint8_t *)&g_1471b9550 = 0;
         return;
     }
-    sub_144d9c130(a1);
+    sub_144d9c130(a1, 56);
     *(uint8_t *)&g_1471b9550 = 0;
     return;
 }

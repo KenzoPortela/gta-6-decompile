@@ -25,7 +25,7 @@ struct s_144ffea50_1;
 struct s_14013e810_0;
 struct s_144ffea50_1;
 
-void sub_1452825b0(struct class_1466d24d0 *a1, struct s_1452825b0_1 *a2, struct s_144ffeae0_2 *a3);
+int32_t sub_1452825b0(struct class_1466d24d0 *a1, struct s_1452825b0_1 *a2, struct s_144ffeae0_2 *a3);
 
 #ifdef __cplusplus
 }

@@ -54,10 +54,12 @@ int32_t sub_1420249d0(struct class_146404bd0 *a1, void *a2)
         v4 = *(ptr_u *)&g_14abbe8c8;
         v5 = v3 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
-        if ((~v6 & v4->f0x30_32) == 0 && (v6 & 0x7fe0000) == (v3 & 0xfffe0000)) {
-            v7 = (void *)v4->f0x0_64;
-            if (v7 != NULL && (uint64_t)v7 + v5 * v4->f0x8_32 == (uint64_t)a2) {
-                return v2;
+        if ((~v6 & v4->f0x30_32) == 0) {
+            if ((v6 & 0x7fe0000) == (v3 & 0xfffe0000)) {
+                v7 = (void *)v4->f0x0_64;
+                if (v7 != NULL && (uint64_t)v7 + v5 * v4->f0x8_32 == (uint64_t)a2) {
+                    return v2;
+                }
             }
         }
     }
@@ -99,7 +101,7 @@ int32_t sub_1420249d0(struct class_146404bd0 *a1, void *a2)
         if (v15->f0x14b4_8 != 1) {
             return v2;
         }
-        ((void (*)(FD_ANYARGS))sub_141453960)(v15,   &v16);
+        sub_141453960(v15,   &v16);
         if (!(as_f32((uint32_t)v16) > 3.0f)) {
             return v2;
         }

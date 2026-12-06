@@ -53,7 +53,7 @@ void sub_140af49a0(struct s_140af49a0_0 *a1)
     if ((uint8_t)v3 == 0 && (uint8_t)v4 == 0) {
         sub_140af4bf0(a1); return;
     }
-    v5 = sub_1407bf380(v1);
+    v5 = sub_1407bf380(v1, 246);
     v6 = v1->f0x9c_32;
     v7 = sub_144e6ea40(v6);
     if (v7 == 0) {

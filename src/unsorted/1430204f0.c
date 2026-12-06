@@ -188,7 +188,7 @@ int8_t sub_143020720(struct s_143020720_0 *a1, void *a2, uint32_t a3, float a4)
                 v18 = (void *)v2->f0x0_64;
                 if (v18 != NULL) {
                     local_78 = *(uint128_t *)(v18 + (uint32_t)v4 * v2->f0x8_32 + 112);
-                    ((void (*)(FD_ANYARGS))sub_140e14390)(&local_88, &local_78,   &v2);
+                    sub_140e14390(&local_88, &local_78,   &v2);
                     v5 = v_fsub32x4(local_88, v1);
                     v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
                     v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));

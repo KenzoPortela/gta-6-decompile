@@ -14,6 +14,8 @@
 
 void sub_14599fb30(struct s_14599fb30_0 *a1)
 {
+    void *v1;
+
     sub_141843e90(a1);
     sub_141843e90((void *)a1 + 24);
     sub_141843e90((void *)a1 + 48);
@@ -25,8 +27,9 @@ void sub_14599fb30(struct s_14599fb30_0 *a1)
     sub_141c9cb00((void *)a1 + 192);
     sub_141843e90((void *)a1 + 216);
     a1->f0x240_8 = 0;
+    v1 = (void *)a1 + 240;
     sub_141c9cb70((void *)a1 + 288);
-    sub_140f23000((void *)a1 + 240);
+    sub_140f23000(v1);
     sub_140f23000((void *)a1 + 264);
     sub_140f23000((void *)a1 + 384);
     sub_140f23000((void *)a1 + 360);

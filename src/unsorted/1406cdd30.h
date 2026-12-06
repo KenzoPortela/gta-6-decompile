@@ -24,9 +24,9 @@ extern uint64_t g_14856260c;
 extern uint32_t g_14a02cf98;
 
 float sub_1406cdfc0(void);
-uint128_t sub_1406cdfd0(void *a1);
+void sub_1406cdfd0(void *a1);
 uint64_t sub_1406cdfe0(void);
-void sub_1406ce020(struct class_1463ddef0 *a1);
+uint64_t sub_1406ce020(struct class_1463ddef0 *a1);
 void sub_1406ce280(void *a1, uint32_t a2, void *a3);
 
 #ifdef __cplusplus

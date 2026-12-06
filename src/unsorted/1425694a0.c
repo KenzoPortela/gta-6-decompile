@@ -98,7 +98,7 @@
 #include "unsorted/145eb5260.h"
 #include "unsorted/145eb55b0.h"
 
-void sub_1425694a0(void)
+int32_t sub_1425694a0(void)
 {
     void *v1;
     uint64_t v2, v3, v4, v5, v6, v7, v8, v9, v11, v15, v19;
@@ -934,7 +934,7 @@ void sub_1425694a0(void)
     *(uint128_u *)&g_14764a760 = 0;
     atexit(sub_14256bed0);
     *(uint128_u *)&g_14764a770 = 0;
-    ((int32_t (*)(FD_ANYARGS))atexit)(sub_14256bfc0,   &v10);
+    atexit(sub_14256bfc0,   &v10);
     v11 = *(uint64_u *)&g_14abce390;
     *(uint64_u *)&g_14764a7e0 = 0;
     *(uint64_u *)&g_14764a7f8 = 0;
@@ -996,7 +996,7 @@ void sub_1425694a0(void)
     *(uint64_u *)&g_14764a9d0 = 0;
     *(uint16_u *)&g_14764a9d8 = 0;
     *(uint8_t *)&g_14764a9e0 = 0;
-    atexit(sub_14256c000);
+    atexit(sub_14256c000, 168, 0);
     *(uint32_u *)&g_14764a9e8 = 0;
     *(uint64_u *)&g_14764a9f0 = sub_1419ecd00();
     atexit(sub_14256c020);
@@ -1050,5 +1050,5 @@ void sub_1425694a0(void)
     *(ptr_u *)&g_14764b300 = (void *)sub_145aa3ed0;
     *(ptr_u *)&g_14764b318 = (void *)&g_14764b300;
     *(uint64_u *)&g_14764b308 = v19;
-    atexit(sub_14256c200); return;
+    return atexit(sub_14256c200);
 }

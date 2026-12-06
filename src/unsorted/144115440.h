@@ -33,8 +33,8 @@ struct s_140058f30_0;
 
 extern const uint8_t g_1465a8b30[];
 
-void sub_144115960(struct class_1465a8b10 *a1, uint32_t a2, uint32_t a3, uint32_t a4);
-int32_t sub_144115a40(struct s_144115a40_0 *a1, struct s_144115a40_1 *a2);
+void *sub_144115960(struct class_1465a8b10 *a1, uint32_t a2, uint32_t a3, uint32_t a4);
+void sub_144115a40(struct s_144115a40_0 *a1, struct s_144115a40_1 *a2);
 
 #ifdef __cplusplus
 }

@@ -22,7 +22,7 @@ int8_t sub_141ffd9b0(uint32_t a1)
         sub_144eda510(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40);
         v2 = v1->f0x48_32;
         v3 = v1->f0x43c_32;
-        ((struct s_144eda530_16 * (*)(FD_ANYARGS))sub_144eda530)(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40,   &rax);
+        sub_144eda530(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40,   &rax);
         if (!((v2 >> 12) & 1) && v3 >= 4 && v3 != 10) {
             return 1;
         }

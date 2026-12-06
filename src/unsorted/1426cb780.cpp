@@ -9,7 +9,7 @@
 #include "unsorted/14086fec0.h"
 #include "unsorted/140886360.h"
 
-void class_14625cbb0::vf56(struct class_1463b7370 *a2, struct s_14045dc30_0 *a3)
+uint64_t class_14625cbb0::vf56(struct class_1463b7370 *a2, struct s_14045dc30_0 *a3)
 {
     uint32_t v1, v2, v4, v8, v9, v10, v13;
     struct s_1426cb780_32 *v3;
@@ -31,12 +31,12 @@ void class_14625cbb0::vf56(struct class_1463b7370 *a2, struct s_14045dc30_0 *a3)
         a3->f0x4_64 = this->f0x13c_64;
         a3->f0xc_32 = this->f0x144_32;
     }
-    *(uint128_t *)(((char *)((void *)a2)) + 320) = *(uint128_t *)sub_140420340(this);
+    *(uint128_t *)((void *)a2 + 320) = *(uint128_t *)sub_140420340(this);
     v3 = (struct s_1426cb780_32 *)sub_1404e2c40(this->f0xf4_32);
     v4 = a2->f0x130_32;
     v5 = (uint64_t)v4 & 0x1ffff;
     if (v5 != 0x1ffff) {
-        v6 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3))));
+        v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
         if (v6 == NULL) {
             v7 = 0;
         } else {
@@ -49,17 +49,18 @@ void class_14625cbb0::vf56(struct class_1463b7370 *a2, struct s_14045dc30_0 *a3)
     }
     if (v7 == (uint64_t)v3) {
         a2->f0x16c_8 = a2->f0x16c_8 | 4;
-        return;
+        return (uint64_t)v3;
     }
     if (v3 == NULL) {
         v10 = 0x1ffff;
     } else {
         v11 = v3->f0x30_8;
-        v12 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v11 << 3))));
+        v12 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v11 << 3));
         v13 = (uint32_t)(((uint64_t)v3 - v12->f0x0_64) / v12->f0x8_32) & 0x1ffff;
         v10 = (((uint32_t)v11 & 0x1f) << 17) | v13 | ((*(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2)) << 5) & 0xffc00000);
+        v3 = (struct s_1426cb780_32 *)(uint64_t)v13;
     }
     a2->f0x130_32 = v10;
     a2->f0x16c_8 = a2->f0x16c_8 | 4;
-    return;
+    return (uint64_t)v3;
 }

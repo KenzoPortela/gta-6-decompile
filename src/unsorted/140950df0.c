@@ -92,18 +92,15 @@ void sub_140950df0(struct s_140950df0_0 *a1, struct s_140950df0_1 *a2, struct s_
     return;
 }
 
-int32_t sub_140950ff0(struct s_140950ff0_0 *a1, uint32_t a2, struct s_143810cb0_2 *a3, uint64_t a4)
+void sub_140950ff0(struct s_140950ff0_0 *a1, uint32_t a2, struct s_143810cb0_2 *a3, uint64_t a4)
 {
-    uint64_t v1;
-
     a1->f0x0_32 = *(uint32_u *)&g_14a04ec18;
     a1->f0x4_8 = 0;
     if (a2 != 0) {
-        return sub_143810bc0(a1, a2);
+        sub_143810bc0(a1, a2); return;
     }
-    v1 = sub_143810cb0(a1, a4, a3);
-    if ((uint8_t)v1 == 0) {
-        return sub_1454813e0(a1, a3);
+    if ((uint8_t)sub_143810cb0(a1, a4, a3) == 0) {
+        sub_1454813e0(a1, a3); return;
     }
-    return v1;
+    return;
 }

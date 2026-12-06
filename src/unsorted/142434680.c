@@ -59,8 +59,10 @@ void sub_1424346c0(uint32_t a1)
     v1 = (struct s_1424346c0_32 *)sub_144e7e0f0(sub_144ddb100(0), a1, 148);
     if (v1 != NULL) {
         v2 = v1->f0x8_8;
-        if (v2 != 0 && *(uint32_u *)(g_14759a17c + ((uint64_t)v2 << 2)) != 0) {
-            sub_142434720(v1); return;
+        if (v2 != 0) {
+            if (*(uint32_u *)(g_14759a17c + ((uint64_t)v2 << 2)) != 0) {
+                sub_142434720(v1, 124); return;
+            }
         }
     }
     return;

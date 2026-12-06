@@ -22,13 +22,13 @@ int32_t class_146483140::vf4(struct s_14002dec0_36 *a2)
         v3 = 0;
         return (v3 & 0xffffffffffffff00) | (uint8_t)((uint32_t)v3 == this->f0x10_32);
     }
-    if ((uint8_t)VCALL(v2, 0)(v2, 0x64156488)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0x64156488)   == 0) {
         v4 = (struct s_143651560_33 *)v1->f0x10_64;
         if (v4 == NULL) {
             v3 = 0;
             return (v3 & 0xffffffffffffff00) | (uint8_t)((uint32_t)v3 == this->f0x10_32);
         }
-        if ((uint8_t)VCALL(v4, 0)(v4, 0x299c2d7b)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 0))(v4, 0x299c2d7b)   == 0) {
             v3 = 0;
             return (v3 & 0xffffffffffffff00) | (uint8_t)((uint32_t)v3 == this->f0x10_32);
         }

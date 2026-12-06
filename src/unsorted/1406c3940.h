@@ -68,9 +68,9 @@ extern v256_t g_14ab45e20;
 extern uint64_t g_14ab45e38;
 extern uint64_t g_14ab45e40;
 
-void sub_1406c3940(void);
-uint64_t sub_1406c3960(struct class_1463cddf0 *a1);
-void sub_1406c3990(void);
+uint64_t sub_1406c3940(void);
+void sub_1406c3960(struct class_1463cddf0 *a1);
+uint64_t sub_1406c3990(void);
 struct s_1406c3bc0_0 *sub_1406c3bc0(struct s_1406c3bc0_0 *a1);
 struct s_1406c3bd0_0 *sub_1406c3bd0(struct s_1406c3bd0_0 *a1);
 void sub_1406c3c00(void *a1);

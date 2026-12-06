@@ -11,11 +11,11 @@ uint64_t sub_1454c3790(struct s_140dd4cc0_0 *a1, void *a2, void *a3, struct s_14
 {
     struct s_1454c3790_32 *v1;
     uint64_t v2, v9, v10;
-    uint32_t v3, v5, v7, v11, v13;
+    uint32_t v3, v5, v7, v11, v12, v14;
     uint8_t v4;
     void *v6;
     struct s_140dd4cc0_3 *v8;
-    uint16_t v12;
+    uint16_t v13;
     uint8_t local_78[16];
     uint128_t local_68;
     uint128_t local_58;
@@ -43,18 +43,18 @@ uint64_t sub_1454c3790(struct s_140dd4cc0_0 *a1, void *a2, void *a3, struct s_14
             v10 = sub_140dd4cc0(a1, &local_68, &local_58, v8, local_78, v9);
             if ((uint8_t)v10 == 0) {
                 v11 = ~shl32(1, (uint8_t)v5);
-                *(uint32_u *)v6 = *(uint32_u *)v6 & v11;
+                v12 = atomic_and32((uint64_t)v6, v11);
                 v10 = v11;
             }
             v4 = 1;
         }
-        v12 = a4->f0x1e_16;
-        v13 = v3 + 1;
-        if (v13 < v12) {
-            v3 = v13;
+        v13 = a4->f0x1e_16;
+        v14 = v3 + 1;
+        if (v14 < v13) {
+            v3 = v14;
             continue;
         }
-        if (((~v4 | (v12 == 0)) & 1) != 0) {
+        if (((~v4 | (v13 == 0)) & 1) != 0) {
             v1 = NULL;
             break;
         }

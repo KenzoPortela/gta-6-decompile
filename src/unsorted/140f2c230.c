@@ -11,7 +11,7 @@
 #include "unsorted/1423228d0.h"
 #include "unsorted/142a548f0.h"
 
-void sub_140f2c230(struct s_140f2c230_0 *a1, struct s_140f2c230_1 *a2)
+uint64_t sub_140f2c230(struct s_140f2c230_0 *a1, struct s_140f2c230_1 *a2)
 {
     uint32_t v1;
     uint32_t local_48;
@@ -45,16 +45,14 @@ void sub_140f2c230(struct s_140f2c230_0 *a1, struct s_140f2c230_1 *a2)
                         sub_1405916c0(&local_40);
                         if (v1 == local_40) {
                             sub_141a34480(a1);
-                            sub_140f2c330(a1, a2);
-                            return;
+                            return sub_140f2c330(a1, a2);
                         }
                     }
                     if (a1->f0x48_64 != 0) {
                         sub_142a548f0(&local_44);
                         if (v1 == local_44) {
                             sub_142322a20(a1);
-                            sub_140f2c330(a1, a2);
-                            return;
+                            return sub_140f2c330(a1, a2);
                         }
                     }
                     sub_140f2c320(&local_48);
@@ -65,6 +63,5 @@ void sub_140f2c230(struct s_140f2c230_0 *a1, struct s_140f2c230_1 *a2)
             }
         }
     }
-    sub_140f2c330(a1, a2);
-    return;
+    return sub_140f2c330(a1, a2);
 }

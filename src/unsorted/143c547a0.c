@@ -6,10 +6,10 @@
 
 int8_t sub_143c547a0(struct s_143c547a0_0 *a1, void *a2, void *a3)
 {
-    uint128_t v1, v7;
+    uint128_t v1, v8;
     int32_t v2;
-    uint64_t v3, v5;
-    void *v4, *v6;
+    uint64_t v3, v5, v6;
+    void *v4, *v7;
     uint64_t local_90;
     uint64_t local_88;
     uint8_t local_80[4];
@@ -28,17 +28,18 @@ int8_t sub_143c547a0(struct s_143c547a0_0 *a1, void *a2, void *a3)
         return 1;
     }
     v4 = (void *)a1->f0x0_64;
-    v5 = 0;
+    v5 = ((int64_t)v2 << 4) + ((int64_t)v2 << 5);
+    v6 = 0;
     for (;;) {
-        v6 = v4 + v5;
-        v7 = *(uint128_t *)(v6 + 16);
-        local_90 = *(uint64_u *)v6;
-        local_68 = v7;
+        v7 = v4 + v6;
+        v8 = *(uint128_t *)(v7 + 16);
+        local_90 = *(uint64_u *)v7;
+        local_68 = v8;
         local_78 = v1;
         v3 = sub_1453b8750(local_7c, local_80, &local_90, &local_68, &local_88, &local_78, 0);
         if ((uint8_t)v3 != 0) break;
-        v5 = v5 + 48;
-        if ((uint64_t)(((int64_t)v2 << 4) + ((int64_t)v2 << 5)) == v5) {
+        v6 = v6 + 48;
+        if (v5 == v6) {
             return 1;
         }
     }

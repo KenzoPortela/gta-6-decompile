@@ -20,7 +20,7 @@ extern uint64_t g_147b9a840;
 extern uint16_t g_147b9a848;
 extern uint16_t g_147b9a84a;
 
-void sub_141491040(void *a1, uint64_t a2, uint64_t a3, uint128_t a4);
+void sub_141491040(void *a1, uint8_t a2, uint64_t a3, uint128_t a4);
 void sub_141491050(uint64_t a1, uint64_t a2, uint64_t a3, uint128_t a4);
 
 #ifdef __cplusplus

@@ -34,7 +34,7 @@ void sub_143394be0(void *a1, struct s_143394be0_1 *a2)
     if (v2 != NULL) {
         local_48 = *(uint128_t *)(a1 + 112);
         sub_144dc3790(&local_48, local_38);
-        ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_38, 0,   &v3);
+        sub_144e75ec0(local_38, 0,   &v3);
         v4 = v2->f0xc_f32;
         if (!(as_f32((uint32_t)v3) > v4 * v4)) {
             v5 = v2->f0x8_32;

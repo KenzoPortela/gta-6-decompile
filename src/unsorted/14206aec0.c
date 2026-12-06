@@ -3,7 +3,7 @@
 #include "unsorted/14206aec0.h"
 #include "unsorted/140b6ab70.h"
 
-int32_t sub_14206aec0(void)
+void sub_14206aec0(void)
 {
     uint64_t v1;
     void *v2;
@@ -41,5 +41,5 @@ int32_t sub_14206aec0(void)
     *(v256_u *)&g_14ab83a34 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14ab83a54 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14ab83a90 = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }

@@ -14,7 +14,7 @@ extern "C" {
 #define s_140872830_3 s_1400016d0_33
 #define s_14123cd70_1 s_1400189b0_35
 
-#define s_1427127d0_32 class_1462a57a0
+#define s_1427127d0_16 class_1462a57a0
 
 struct class_1462a57a0;
 struct s_1400016d0_33;
@@ -22,6 +22,8 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
+#define s_1427127d0_16 class_1462a57a0
+struct class_1462a57a0;
 struct s_1400189b0_35;
 struct s_1400016d0_33;
 

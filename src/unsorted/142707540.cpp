@@ -3,6 +3,7 @@
 #include "unsorted/142707540.h"
 #include "unsorted/140001000.h"
 #include "unsorted/1401175d0.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/141dccde0.h"
 #include "unsorted/141e25070.h"
@@ -10,13 +11,14 @@
 int32_t class_146327d70::vf7(struct s_140001830_35 *a2, uint32_t a3)
 {
     struct class_146327d70 *self = this;
-    uint64_t v1, v2, v3, v4;
+    struct s_140aeb590_16 *v1;
+    uint64_t v2, v3, v4;
     uint32_t v5, v6;
 
-    v1 = ((uint64_t)(sub_140aeb590(self->f0xbc_32, 0, ((struct s_1408f6da0_32 *)(&g_14abc4420)))));
-    self->f0xb0_64 = v1;
+    v1 = (struct s_140aeb590_16 *)sub_140aeb590(self->f0xbc_32, 0, &g_14abc4420);
+    self->f0xb0_64 = (uint64_t)v1;
     v2 = *(uint64_u *)&g_14abce178;
-    if (((v2 + 0x1fffff >= v1) & (v2 <= v1)) == 1) {
+    if (((v2 + 0x1fffff >= (uint64_t)v1) & (v2 <= (uint64_t)v1)) == 1) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)&self->f0xb0_64 - v3;
         if (((v4 > 0xffffff) | ((uint64_t)&self->f0xb0_64 < v3)) == 0) {
@@ -25,7 +27,7 @@ int32_t class_146327d70::vf7(struct s_140001830_35 *a2, uint32_t a3)
     }
     v5 = self->f0xbc_32;
     if (v5 != 0) {
-        memcpy(((void *)(self->f0xb0_64 + 40)), ((void *)(self->f0xc0_64)), (uint64_t)v5 << 3);
+        memcpy(self->f0xb0_64 + 40, self->f0xc0_64, (uint64_t)v5 << 3);
     }
     if (a2 == NULL) {
         v6 = 1;
@@ -33,7 +35,7 @@ int32_t class_146327d70::vf7(struct s_140001830_35 *a2, uint32_t a3)
         v6 = 2;
     } else {
         a2->f0x10_64 = self->f0xb0_64;
-        *(uint128_u *)a2 = *(uint128_u *)(((char *)((void *)self)) + 160);
+        *(uint128_u *)a2 = *(uint128_u *)((void *)self + 160);
         v6 = 0;
     }
     return v6;

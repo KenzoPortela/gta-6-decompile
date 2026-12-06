@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/141b83490.h"
 
-void sub_141b83490(uint32_t a1)
+uint64_t sub_141b83490(uint32_t a1)
 {
     uint64_t v1;
 
@@ -13,5 +13,5 @@ void sub_141b83490(uint32_t a1)
     *(uint32_u *)(g_14a4a7ef0 + v1) = 0xffffffff;
     *(uint64_u *)(g_14a4a7ef4 + v1) = 0;
     *(uint64_u *)(g_14a4a7efa + v1) = 0;
-    return;
+    return v1;
 }

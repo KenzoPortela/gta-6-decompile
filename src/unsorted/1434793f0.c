@@ -25,12 +25,12 @@ __regs_t sub_1434793f0(struct class_14640ee90 *a1)
         v3 = (struct s_1434793f0_33 *)sub_144ecfea0(v1);
         v4 = v3->f0x10_32;
         local_58 = *(uint128_t *)v3;
-        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_58, v4, 1,   &v5);
+        sub_144edcc50(&local_58, v4, 1,   &v5);
         sub_14188b9f0(a1, &local_48);
         v6 = v_fsub32x4(local_48, *(uint128_u *)((void *)a1 + 1152));
         v7 = as_f32((uint32_t)as_u128(atan2f(v6 ^ u128(0x8000000080000000, 0x8000000080000000), v_shuffle32x4(v6, v6, 1, 1, 3, 3)))) - as_f32((uint32_t)v5);
         v8 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v7), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
-        fmodf(v8 + v7, 6.2831855f);
+        fmodf(v8 + v7, 6.2831855f,   &v9);
         v10 = as_f32((uint32_t)v9) - v8;
         v1 = __clobbered_rax;
         v2 = v_select32x4(insert128(v9, (uint32_t)-(int32_t)(v10 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v9, as_u32(v10), 0, 32));

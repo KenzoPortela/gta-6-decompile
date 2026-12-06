@@ -11,10 +11,10 @@ void *class_1465bbe10::vf3(void *a2)
     uint32_t local_40;
     uint32_t local_3c;
 
-    sub_14037fea0(((struct class_1465bbed0 *)(((char *)((void *)this)) + 24)), ((uint64_t)(&local_3c)));
-    sub_14037fea0(((struct class_1465bbed0 *)(((char *)((void *)this)) + 288)), ((uint64_t)(&local_40)));
+    sub_14037fea0((void *)this + 24);
+    sub_14037fea0((void *)this + 288);
     v1 = as_f32(local_3c) + as_f32(local_40);
-    sub_14037fea0(((struct class_1465bbed0 *)(((char *)((void *)this)) + 160)), ((uint64_t)(&local_44)));
+    sub_14037fea0((void *)this + 160);
     *(float_u *)a2 = v1 * as_f32(local_44);
     return a2;
 }

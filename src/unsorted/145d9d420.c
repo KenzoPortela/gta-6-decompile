@@ -24,7 +24,7 @@ void sub_145d9d420(struct class_146523ca0 *a1)
             v3 = (struct s_145d9d420_33 *)sub_145033e90(v2);
             v4 = v3->f0x10_32;
             local_18 = *(uint128_t *)v3;
-            ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_18, v4, 1,   &v5);
+            sub_144edcc50(&local_18, v4, 1,   &v5);
             a1->f0x504_32 = v5;
         }
     }

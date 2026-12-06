@@ -27,7 +27,7 @@ int8_t sub_144be7780(struct s_144be7780_0 *a1, uint8_t a2)
     if (a2 != 0) {
         sub_144f92f10(local_28, a1);
         v3 = sub_144f93220(local_28);
-        ((void (*)(FD_ANYARGS))sub_1450422a0)(local_28,   &v2);
+        sub_1450422a0(local_28,   &v2);
         if ((uint8_t)v3 != 0) {
             return 1;
         }

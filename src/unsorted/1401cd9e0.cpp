@@ -5,13 +5,16 @@
 #include "unsorted/144e332b0.h"
 #include "unsorted/145087a20.h"
 
-void class_1463de7c0::vf17()
+int32_t class_1463de7c0::vf17()
 {
+    uint64_t v1;
+
     memcpy(((char *)((void *)this)) + 1920, ((char *)((void *)this)) + 32, 1840);
-    if ((uint8_t)sub_1401cda20(this) == 0) {
+    v1 = sub_1401cda20(this);
+    if ((uint8_t)v1 == 0) {
         this->f0x751_8 = 1;
     }
-    return;
+    return v1;
 }
 
 int32_t sub_1401cda20(struct class_1463de7c0 *a1)

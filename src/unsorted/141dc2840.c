@@ -74,7 +74,7 @@ void sub_141dc2840(struct s_141dc2840_0 *a1, uint64_t a2, void *a3)
     for (;;) {
         v12 = *(ptr_u *)(local_10108 + (v9 << 3) + 0x8090);
         if (a1->f0x23_8 == 0) {
-            ((void (*)(FD_ANYARGS))sub_144f92060)(v12, local_100a8,   &v7);
+            sub_144f92060(v12, local_100a8,   &v7);
             v13 = v_fsub32x4(*(uint128_t *)a1, *(uint128_u *)local_100a8);
             v14 = v_shuffle32x4(v_fmul32x4(v13, v13), 0, 0, 1, 2, 7);
             v15 = v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7));

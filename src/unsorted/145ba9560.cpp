@@ -19,7 +19,7 @@ struct class_14650ade0 *class_14650ade0::ctor()
     uint64_t v1, v2;
     uint32_t v3;
 
-    this->vt = ((struct class_14650ade0_vtbl *)((void *)&g_14650a740));
+    this->vt = (void *)&g_14650a740;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
@@ -31,13 +31,13 @@ struct class_14650ade0 *class_14650ade0::ctor()
         v3 = 1;
     }
     this->f0x8_32 = v3;
-    this->vt = ((struct class_14650ade0_vtbl *)((void *)&g_14650ade0));
+    this->vt = (void *)&g_14650ade0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
         v2 = *(uint64_u *)v1;
     }
     if (v2 == 0) {
-        *(uint128_u *)(((char *)((void *)this)) + 16) = 0;
+        *(uint128_u *)((void *)this + 16) = 0;
         this->f0x20_64 = 0;
     }
     return this;

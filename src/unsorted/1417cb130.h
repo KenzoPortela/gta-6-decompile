@@ -17,7 +17,7 @@ struct s_140c016d0_0;
 
 void sub_1417cb130(struct s_1417cb130_0 *a1);
 void sub_1417cb190(struct s_1417cb280_0 *a1);
-uint128_t sub_1417cb1a0(struct s_1417cb2c0_0 *a1);
+void sub_1417cb1a0(struct s_1417cb2c0_0 *a1);
 void sub_1417cb1b0(struct s_1417cb360_0 *a1);
 void sub_1417cb1d0(struct s_1417cb2a0_0 *a1);
 

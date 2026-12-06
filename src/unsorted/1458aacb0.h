@@ -19,7 +19,7 @@ int8_t sub_1458aad30(void);
 int8_t sub_1458aad40(int32_t a1);
 int32_t sub_1458aad50(int32_t a1);
 int8_t sub_1458aad70(struct s_1458aad70_0 *a1, uint32_t a2);
-uint128_t sub_1458aadc0(void *a1, uint32_t a2);
+void sub_1458aadc0(void *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

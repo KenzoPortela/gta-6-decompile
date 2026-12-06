@@ -8,12 +8,15 @@
 #include "unsorted/145290580.h"
 #include "unsorted/1453c8090.h"
 
-void class_14659d3a0__vf5(uint64_t a1, void *a2)
+uint64_t class_14659d3a0__vf5(uint64_t a1, void *a2)
 {
-    if (sub_144e8f430(a2 + 16, *(uint32_u *)&g_14999b1cc) != 0) {
-        return;
+    uint64_t v1;
+
+    v1 = sub_144e8f430(a2 + 16, *(uint32_u *)&g_14999b1cc);
+    if (v1 != 0) {
+        return v1;
     }
-    sub_14583d5f0(a2); return;
+    return sub_14583d5f0(a2);
 }
 
 uint64_t sub_14583d5f0(void *a1)

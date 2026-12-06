@@ -16,7 +16,7 @@ uint64_t class_14628af80::vf120(struct s_14005feb0_0 *a2)
     uint64_t v2;
     uint32_t v3, v4, v5, v6, v7;
 
-    v1 = (struct s_1426c4ff0_32 *)sub_145245780(((struct class_14626b050 *)(this)));
+    v1 = (struct s_1426c4ff0_32 *)sub_145245780(this);
     v2 = sub_14523d110(a2, v1);
     if ((uint8_t)v2 != 0) {
         return v2;
@@ -47,5 +47,5 @@ uint64_t class_14628af80::vf120(struct s_14005feb0_0 *a2)
     } else if (v7 == 1 && this->f0x130_8 == 0) {
         return v7;
     }
-    return ((uint64_t)(sub_14060d320(((struct class_14626b050 *)(this)))));
+    return sub_14060d320(this);
 }

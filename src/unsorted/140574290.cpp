@@ -27,7 +27,7 @@ int32_t class_14651c380::vf114()
     if (v3 == NULL) {
         return v1;
     }
-    if ((uint8_t)VCALL(v3, 50)(v3, this)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 50))(v3, this)   != 0) {
         return v1;
     }
     return 0;

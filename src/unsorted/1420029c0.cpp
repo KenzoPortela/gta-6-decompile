@@ -3,18 +3,18 @@
 #include "unsorted/1420029c0.h"
 #include "unsorted/1417c51c0.h"
 
-void class_1463d7200::vf1(uint64_t a2)
+struct s_1420029c0_16 *class_1463d7200::vf1(uint64_t a2)
 {
-    struct s_1420029c0_32 *v1;
+    struct s_1420029c0_16 *v1;
     uint32_t v2;
 
-    v1 = (struct s_1420029c0_32 *)sub_1417c51c0(this->f0xc_32, ((void *)(a2)));
+    v1 = (struct s_1420029c0_16 *)sub_1417c51c0(this->f0xc_32, a2);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v2 = this->f0x8_32;
     if (v2 > 4) {
-        return;
+        return v1;
     }
     switch ((uint64_t)v2) {
     case 0:
@@ -35,5 +35,5 @@ void class_1463d7200::vf1(uint64_t a2)
     default:
         __unreachable();
     }
-    return;
+    return v1;
 }

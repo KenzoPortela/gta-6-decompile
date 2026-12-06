@@ -5,5 +5,6 @@
 
 uint64_t sub_14003bd50(void *a1, void *a2)
 {
-    return sub_144e4ccc0(a1, a2, strlen(a2));
+    strlen(a2);
+    return sub_144e4ccc0(a1);
 }

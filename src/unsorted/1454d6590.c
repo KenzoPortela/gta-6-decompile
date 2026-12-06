@@ -24,8 +24,7 @@ void sub_1454d6590(void)
         v4 = v2;
         for (;;) {
             if (v4 == 0) {
-                v5 = *(uint32_u *)&g_147bbcc98;
-                *(uint32_u *)&g_147bbcc98 = v5 == 0 ? v3 : v5;
+                v5 = atomic_cas32((uint64_t)&g_147bbcc98, 0, v3);
                 if (-v5 == 0) break;
             }
             pause();
@@ -36,7 +35,7 @@ void sub_1454d6590(void)
     *(uint8_t *)v6 = 1;
     *(uint32_u *)&g_147bbcc9c = 0;
     *(uint32_u *)&g_147bbcca4 = 0;
-    *(uint32_u *)&g_147bbccb4 = 0;
+    (void)(atomic_xchg32((uint64_t)&g_147bbccb4, 0));
     if (*(uint8_t *)&g_14abbe2e0 != 0) {
         *(uint8_t *)v6 = 0;
         return;
@@ -107,7 +106,7 @@ void sub_1454d6590(void)
     do {
         v21 = *(uint64_u *)(v15 + (v18 << 5) + 24);
         if (v19 == v20) {
-            sub_145ebf470((v20 > 1 ? v20 >> 1 : 1) + v20);
+            sub_145ebf470((v20 > 1 ? v20 >> 1 : 1) + v20, __noarg);
             v19 = *(uint32_u *)&g_147bbcca4;
             v20 = *(uint32_u *)&g_147bbcca0;
         }

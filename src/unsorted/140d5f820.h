@@ -32,7 +32,7 @@ struct s_140d5eb60_0;
 
 extern const v256_t g_14616b420;
 
-int32_t sub_140d5f820(struct s_140d5f820_0 *a1);
+void sub_140d5f820(struct s_140d5f820_0 *a1);
 
 #ifdef __cplusplus
 }

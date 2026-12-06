@@ -3,13 +3,13 @@
 #include "unsorted/1427714b0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1427714b0(void)
+void *sub_1427714b0(void)
 {
-    uint64_t v1;
+    void *v1;
 
-    v1 = sub_144d9c160(32);
-    if (v1 != 0) {
+    v1 = (void *)sub_144d9c160(32, 4);
+    if (v1 != NULL) {
         *(uint32_u *)v1 = 0;
     }
-    return;
+    return v1;
 }

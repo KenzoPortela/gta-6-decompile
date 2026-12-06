@@ -39,7 +39,7 @@ void sub_14209d2f0(void)
                 *(uint64_u *)(g_1498c73ac + v1) = 0xffffffff;
                 v1 = v1 + 32;
             } while (v1 != 1244);
-            sub_1455db934(&g_1498c7870);
+            sub_1455db934(&g_1498c7870, 0, 255);
         }
     }
     local_48 = 105;

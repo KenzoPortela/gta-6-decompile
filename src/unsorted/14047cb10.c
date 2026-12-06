@@ -18,7 +18,7 @@ void *sub_14047cb10(struct s_14047cb10_0 *a1, uint32_t a2)
     do {
         v4 = (void *)sub_14047cb80(a1, v2);
         if (v4 == NULL) goto continue_b5;
-        if ((uint32_t)VCALL(v4, 13)(v4)   == a2) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 13))(v4)   == a2) {
             return v4;
         }
         v3 = a1->f0x114_32;

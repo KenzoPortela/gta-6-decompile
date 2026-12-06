@@ -5,7 +5,7 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/140d95330.h"
 
-void sub_141806590(void *a1)
+int16_t sub_141806590(void *a1)
 {
     uint64_t v1, v2, v3, v4;
     uint64_t local_8;
@@ -21,8 +21,7 @@ void sub_141806590(void *a1)
             v1 = local_8;
         }
     }
-    sub_141806610(v1 + 8);
-    return;
+    return sub_141806610(v1 + 8);
 }
 
 int16_t sub_141806610(struct s_141806610_0 *a1)
@@ -41,9 +40,8 @@ int16_t sub_141806610(struct s_141806610_0 *a1)
             v5 = v4;
             break;
         }
-        v6 = *(uint16_u *)v3;
+        v6 = atomic_cas16((uint64_t)v3, v4, v4 | 0x8000);
         v7 = v4 == v6;
-        *(uint16_u *)v3 = v7 ? v4 | 0x8000 : v6;
         if (v4 == v6) {
             v5 = v7 ? (uint64_t)v4 : (uint64_t)v6;
             break;

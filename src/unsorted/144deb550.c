@@ -5,16 +5,17 @@
 #include "unsorted/140340570.h"
 #include "unsorted/144ff4b00.h"
 
-void sub_144deb550(struct s_144deb550_0 *a1, struct s_144ff4b00_0 *a2, uint16_t a3)
+int32_t sub_144deb550(struct s_144deb550_0 *a1, struct s_144ff4b00_0 *a2, uint16_t a3)
 {
-    uint32_t v1;
+    uint64_t v1;
+    uint32_t v2;
 
-    v1 = (uint32_t)sub_140019cc0(((uint32_t)a3 << 2) + a1->f0x8_64);
-    if ((v1 & 0x7fffffff) != 0) {
-        return;
+    v1 = sub_140019cc0(((uint32_t)a3 << 2) + a1->f0x8_64);
+    if (((uint32_t)v1 & 0x7fffffff) != 0) {
+        return v1;
     }
-    if (v1 > 0xffff) {
-        a1->f0x10_32 = a1->f0x10_32 - 1;
+    if ((uint32_t)v1 > 0xffff) {
+        v2 = atomic_add32((uint64_t)&a1->f0x10_32, 0xffffffff);
     }
-    sub_144ff4b00(a2, a1->f0x18_32); return;
+    return sub_144ff4b00(a2, a1->f0x18_32);
 }

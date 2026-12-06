@@ -14,7 +14,7 @@ struct class_1464de9c0;
 extern uint64_t g_146d31988;
 
 struct class_14659e650 *class_146625b40__vf5(void);
-void sub_1436cb770(struct s_1415be210_0 *a1, struct s_1403c9020_0 *a2);
+uint64_t sub_1436cb770(struct s_1415be210_0 *a1, struct s_1403c9020_0 *a2);
 
 #ifdef __cplusplus
 }

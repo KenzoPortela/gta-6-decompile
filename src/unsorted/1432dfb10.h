@@ -26,9 +26,11 @@ int32_t vf4(); struct class_1463e74d0 * deleting_dtor(uint32_t a2); void vf6();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463e74d0) == 32, "");
 
+struct class_1463e74d0;
+
 extern const uint8_t g_1463e74d0[];
 
-void sub_1432dfb10(void);
+struct class_1463e74d0 *sub_1432dfb10(void);
 
 #ifdef __cplusplus
 }

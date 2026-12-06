@@ -53,21 +53,21 @@ extern const uint8_t g_1461bf540[];
 extern uint64_t g_146869a10;
 extern uint32_t g_146869a40;
 
-void sub_142326c40(void);
+struct class_1461bf540 *sub_142326c40(void);
 void sub_142326c70(uint64_t a1, struct class_1461bf540 *a2);
-void sub_142326c80(uint64_t a1, struct class_1461baa60 *a2);
-void sub_142326d10(void *a1, uint32_t a2);
-void sub_142326d50(void *a1, uint32_t a2);
-void sub_142326d90(void *a1, uint32_t a2);
-void sub_142326dd0(void *a1, uint32_t a2);
-void sub_142326e10(void *a1, uint32_t a2);
+uint64_t sub_142326c80(uint64_t a1, struct class_1461baa60 *a2);
+struct class_1461baa60 *sub_142326d10(void *a1, uint32_t a2);
+struct class_1461baa60 *sub_142326d50(void *a1, uint32_t a2);
+struct class_1461baa60 *sub_142326d90(void *a1, uint32_t a2);
+struct class_1461baa60 *sub_142326dd0(void *a1, uint32_t a2);
+struct class_1461baa60 *sub_142326e10(void *a1, uint32_t a2);
 int8_t class_1461bf540__vf3(uint64_t a1, void *a2);
 void *class_1461bf540__vf4(uint64_t a1, void *a2);
 void sub_142326f30(void *a1);
-void sub_142326f40(void);
+struct class_1461bf4a0 *sub_142326f40(void);
 void sub_142326f70(uint64_t a1, struct class_1461bf4a0 *a2);
 struct class_14659e650 *class_1461bf4a0__vf2(void);
-void sub_142327000(void);
+struct class_1461bf3b0 *sub_142327000(void);
 void sub_142327080(uint64_t a1, struct class_1461bf3b0 *a2);
 
 #ifdef __cplusplus

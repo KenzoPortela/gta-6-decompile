@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/145a7dcb0.h"
 #include "unsorted/140001000.h"
+#include "unsorted/1400042c0.h"
 #include "unsorted/140004380.h"
 #include "unsorted/140053760.h"
 #include "unsorted/140141730.h"
-#include "unsorted/140148d10.h"
 #include "unsorted/141903010.h"
 #include "unsorted/141b7b630.h"
 #include "unsorted/141c86590.h"
@@ -22,7 +22,7 @@ void sub_145a7dcb0(struct s_145a7dcb0_0 *a1, struct s_145a7dcb0_1 *a2, struct s_
     struct s_141d07dd0_16 *v9;
     struct s_141d07dd0_16 *v11;
     void *v13, *v14;
-    uint64_t v16, v17, v18, v19, v20, v21, v22;
+    uint64_t v16, v17, v18, v19, v20, v21, v22, v23;
     uint32_t local_ac;
     uint64_t local_a8;
     uint64_t local_a0;
@@ -69,25 +69,26 @@ void sub_145a7dcb0(struct s_145a7dcb0_0 *a1, struct s_145a7dcb0_1 *a2, struct s_
     *(uint8_t *)v14 = *(uint8_t *)v14 | 2;
     v15 = a2->f0x4_32;
     if (v15 != 0) {
-        v16 = 0;
+        v16 = (uint64_t)v15 << 3;
+        v17 = 0;
         do {
-            v17 = *(uint64_u *)((void *)a2 + v16 + 8);
-            if (v17 != 0) {
-                sub_141903010(*(uint64_u *)(a1->f0x40_64 + ((uint64_t)(a1->f0x3c_32 - 1) << 3)), v17, 1);
+            v18 = *(uint64_u *)((void *)a2 + v17 + 8);
+            if (v18 != 0) {
+                sub_141903010(*(uint64_u *)(a1->f0x40_64 + ((uint64_t)(a1->f0x3c_32 - 1) << 3)), v18, 1);
             }
-            v16 = v16 + 8;
-        } while ((uint64_t)v15 << 3 != v16);
+            v17 = v17 + 8;
+        } while (v16 != v17);
     }
-    v18 = local_a0;
-    v19 = local_a8;
+    v19 = local_a0;
+    v20 = local_a8;
     a3->f0x0_64 = local_98;
-    a3->f0x8_64 = v18;
-    v20 = local_80;
-    a3->f0x10_64 = v19;
-    v21 = local_88;
-    a3->f0x18_64 = v20;
-    v22 = local_90;
-    a3->f0x20_64 = v21;
-    a3->f0x28_64 = v22;
+    a3->f0x8_64 = v19;
+    v21 = local_80;
+    a3->f0x10_64 = v20;
+    v22 = local_88;
+    a3->f0x18_64 = v21;
+    v23 = local_90;
+    a3->f0x20_64 = v22;
+    a3->f0x28_64 = v23;
     return;
 }

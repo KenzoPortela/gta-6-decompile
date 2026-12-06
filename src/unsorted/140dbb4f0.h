@@ -158,7 +158,7 @@ extern uint64_t g_149e48720;
 extern uint64_t g_149e48728;
 extern uint64_t g_149e48730;
 
-void class_146336740__vf5(uint64_t a1, struct s_140dbb4f0_1 *a2, uint64_t a3, struct s_140dbb4f0_3 *a4, uint64_t a5);
+uint64_t class_146336740__vf5(uint64_t a1, struct s_140dbb4f0_1 *a2, uint64_t a3, struct s_140dbb4f0_3 *a4, uint64_t a5);
 int32_t sub_140dbc1b0(uint32_t a1, uint64_t a2);
 int8_t sub_140dbc1d0(struct s_140dbc1d0_0 *a1);
 int8_t sub_140dbc220(uint32_t a1);

@@ -20,7 +20,7 @@
 #include "unsorted/1451d95b0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1453c0060(struct s_1453c0060_0 *a1)
+int32_t sub_1453c0060(struct s_1453c0060_0 *a1)
 {
     uint32_t v1, v2, v10;
     struct s_1453c0060_32 *v3;
@@ -28,10 +28,9 @@ void sub_1453c0060(struct s_1453c0060_0 *a1)
     uint128_t v6, v7;
     uint128_t local_38;
 
-    v1 = a1->f0x18_32;
-    a1->f0x18_32 = v1 + 1;
+    v1 = atomic_add32((uint64_t)&a1->f0x18_32, 1);
     if (v1 >= a1->f0x4_32) {
-        return;
+        return v1;
     }
     v2 = v1;
     do {
@@ -55,11 +54,10 @@ void sub_1453c0060(struct s_1453c0060_0 *a1)
             ((fn_t)v9)(v8, v3);
         }
     continue_b7:
-        v10 = a1->f0x18_32;
-        a1->f0x18_32 = v10 + 1;
+        v10 = atomic_add32((uint64_t)&a1->f0x18_32, 1);
         v2 = v10;
     } while (v2 < a1->f0x4_32);
-    return;
+    return v10;
 }
 
 void *sub_1453c0100(uint32_t a1)
@@ -226,7 +224,11 @@ int32_t class_14638d570__vf12(struct class_14638d570 *self)
             return v2;
         }
         v52 = *(uint32_u *)(v51->f0x28_64 + (v50 << 2));
-        if (((v52 >> 17) & 0x3ff) != v49 >> 22 || (v53 = v51->f0x30_32, (v52 & v53) != v53)) {
+        if (((v52 >> 17) & 0x3ff) != v49 >> 22) {
+            return v2;
+        }
+        v53 = v51->f0x30_32;
+        if ((v52 & v53) != v53) {
             return v2;
         }
         v54 = (void *)v51->f0x0_64;

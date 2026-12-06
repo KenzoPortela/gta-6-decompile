@@ -120,8 +120,8 @@ void sub_145c45c90(struct class_146205310 *a1)
     L_b33:
         v23 = v23 + 1;
         if (v23 >= (uint32_t)v22) break;
-        if ((int32_t)v24 >= (int32_t)v21) break;
         v3 = v3 + 16;
+        if ((int32_t)v24 >= (int32_t)v21) break;
     }
     sub_145309ff0(a1, 3); return;
 }

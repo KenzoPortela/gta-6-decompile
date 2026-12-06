@@ -32,7 +32,7 @@ int32_t class_1466084b0::vf4(struct s_14004dc20_0 *a2)
     v2 = v1->f0x9c_32;
     v3 = (struct s_14441e130_33 *)sub_144da10f0(v2);
     if (v3 != NULL) {
-        v4 = sub_144f3ea40(((struct s_14019bd30_0 *)(v3->f0x650_64)), 444);
+        v4 = sub_144f3ea40(v3->f0x650_64, 444);
         rsi = (rsi & 0xffffffffffffff00) | 1;
         if (v4 != 0) {
             return rsi;

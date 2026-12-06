@@ -56,7 +56,7 @@ struct s_1440f7b20_0;
 
 extern uint8_t g_1499aaa30;
 
-void sub_1440f7960(struct s_1440f7960_0 *a1, struct s_1440f7960_1 *a2, struct s_1440f7960_2 *a3);
+uint64_t sub_1440f7960(struct s_1440f7960_0 *a1, struct s_1440f7960_1 *a2, struct s_1440f7960_2 *a3);
 void sub_1440f7aa0(struct s_1440f7aa0_0 *a1, uint32_t a2);
 void sub_1440f7ae0(struct s_1440f7ae0_0 *a1, uint32_t a2);
 void sub_1440f7b20(struct s_1440f7b20_0 *a1, uint32_t a2);

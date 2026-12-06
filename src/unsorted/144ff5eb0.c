@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/144ff5eb0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140008b80.h"
 #include "unsorted/14000aa70.h"
 #include "unsorted/140019db0.h"
 #include "unsorted/1400461f0.h"
+#include "unsorted/14005feb0.h"
 #include "unsorted/1401f01a0.h"
 #include "unsorted/144d9d770.h"
 #include "unsorted/144d9d7a0.h"
@@ -88,23 +88,26 @@ L_b7:
 
 float sub_144ff60d0(void *a1, void *a2, float a3, float a4)
 {
-    uint128_t v1, v2, v3, v4, v5, v8;
-    float v6, v7, v9, v10;
+    uint128_t v1, v2, v5, v6, v7, v10;
+    bool v3, v4;
+    float v8, v9, v11, v12;
 
     v1 = *(uint128_t *)a2;
     v2 = *(uint128_t *)a1;
-    if (a3 == 0.0f) {
-        if (a4 == 0.0f) {
+    v3 = f32_unordered(a3, 0.0f);
+    if (!f32_lessgreater(a3, 0.0f) && !v3) {
+        v4 = f32_unordered(a4, 0.0f);
+        if (!f32_lessgreater(a4, 0.0f) && !v4) {
             return 1.0f;
         }
     }
-    v3 = v_fsub32x4(v2, v1);
-    v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
-    v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
-    v6 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7)));
-    v7 = as_f32(rsqrtss(as_u32(v6)));
-    v8 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v6), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v7 * v7 * v6, -0.5f, 0.5f), v7, v7) * v6), 0, 32);
-    v9 = (as_f32((uint32_t)v8) - a3) / (a4 - a3);
-    v10 = as_f32((uint32_t)(~insert128(v8, (uint32_t)-(int32_t)(v9 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v9)), 0, 32)));
-    return v10 * v10 * v10;
+    v5 = v_fsub32x4(v2, v1);
+    v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
+    v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
+    v8 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7)));
+    v9 = as_f32(rsqrtss(as_u32(v8)));
+    v10 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v8), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v9 * v9 * v8, -0.5f, 0.5f), v9, v9) * v8), 0, 32);
+    v11 = (as_f32((uint32_t)v10) - a3) / (a4 - a3);
+    v12 = as_f32((uint32_t)(~insert128(v10, (uint32_t)-(int32_t)(v11 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v11)), 0, 32)));
+    return v12 * v12 * v12;
 }

@@ -11,7 +11,6 @@
 #include "unsorted/1400f68b0.h"
 #include "unsorted/1400fbd40.h"
 #include "unsorted/140117a80.h"
-#include "unsorted/1401ea720.h"
 #include "unsorted/1401ef860.h"
 #include "unsorted/140283b70.h"
 #include "unsorted/1406128c0.h"
@@ -64,7 +63,7 @@ void sub_14038e8e0(struct s_14038e8e0_0 *a1, void *a2, uint32_t a3, struct s_140
     uint8_t local_bf8[2838];
 
     v1 = (struct s_14038e8e0_32 *)a1->f0x2cd0_64;
-    if ((uint8_t)VCALL(v1, 13)(v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 13))(v1)   == 0) {
         *(uint32_u *)&local_f5d[1] = a3;
         v2 = v1->f0x28_32;
         v3 = (struct s_14038e8e0_33 *)a5;
@@ -100,7 +99,7 @@ void sub_14038e8e0(struct s_14038e8e0_0 *a1, void *a2, uint32_t a3, struct s_140
             a1->f0x18_16 = 0;
         }
         *(ptr_u *)&local_f5d[13] = (void *)a1 + 9008;
-        v18 = (uint32_t)VCALL(v1, 26)(v1, 0, 0.040000003f, v12);
+        v18 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 26))(v1, 0, 0.040000003f, v12);
         if (v18 == 2) {
             v19 = (struct s_1401ef860_0 *)sub_140283b70(a1->f0x2cc8_64, a1->f0x2cd0_64);
             sub_143d19350(v4, v19, a6, (void *)a1 + 24, (void *)a1 + 25, local_f08, a4, v17, v16);

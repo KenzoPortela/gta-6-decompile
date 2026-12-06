@@ -16,9 +16,9 @@
 #include "unsorted/144e634f0.h"
 #include "unsorted/144e6d7e0.h"
 
-void class_1466503a0::sub_1405286a0()
+uint64_t class_1466503a0::sub_1405286a0()
 {
-    sub_1405286b0(((struct class_1462e6510 *)(this->f0x10_64))); return;
+    return sub_1405286b0(((struct class_1462e6510 *)(this->f0x10_64)));
 }
 
 float sub_1405286b0(struct s_1405286b0_0 *a1)

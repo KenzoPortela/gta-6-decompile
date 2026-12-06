@@ -18,7 +18,7 @@ struct class_146396510_vtbl { FD_SLOTS_class_146396510 } __attribute__((packed))
 _Static_assert(sizeof(struct class_146396510_vtbl) == 56, "");
 #define FD_FIELDS_class_146396510 FD_FIELDS_class_1466c7160
 struct class_146396510 { union { struct class_146396510_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146396510 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146396510) == 1040, "");
+_Static_assert(sizeof(struct class_146396510) == 1640, "");
 
 struct class_1463964c0;
 

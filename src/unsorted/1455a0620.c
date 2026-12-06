@@ -9,7 +9,7 @@ void sub_1455a0620(void *a1, uint16_t a2, struct s_1455a0620_2 *a3, void *a4)
     void *v1, *v3, *v5, *v9;
     struct s_1455a0620_33 *v2;
     uint32_t v4, v8;
-    uint64_t v6, v10, v11;
+    uint64_t v6, v10, v11, v12;
     struct s_1455a0620_34 *v7;
 
     if (a2 == 0) {
@@ -41,10 +41,11 @@ void sub_1455a0620(void *a1, uint16_t a2, struct s_1455a0620_2 *a3, void *a4)
             *(uint32_u *)(a4 + v11) = *(uint32_u *)(v9 + v11);
         }
     L_b7:
-        if (v6 == 1) break;
-        v5 = v5 + 16;
         a4 = a4 + 16;
-        v6 = v6 - 1;
+        v5 = v5 + 16;
+        v12 = v6 - 1;
+        if (v6 == 1) break;
+        v6 = v12;
     }
     return;
 }

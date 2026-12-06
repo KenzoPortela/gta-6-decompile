@@ -38,13 +38,13 @@ int32_t sub_141fbfd10(struct s_141fbfd10_0 *a1)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = (struct s_141fbfd10_34 *)sub_145213ad0(v2->f0x40_64);
+    v3 = (struct s_141fbfd10_34 *)sub_145213ad0(v2->f0x40_64, 224);
     if (v3 == NULL) {
         return 0;
     }
     v4 = a1->f0x2ac_8;
     if ((v4 & 0x40) != 0) {
-        v5 = (struct s_141fbfd10_37 *)sub_144dd7540(v3->f0x9c_32);
+        v5 = (struct s_141fbfd10_37 *)sub_144dd7540(v3->f0x9c_32, 224);
         if (v5 != NULL) {
             if ((uint8_t)sub_14145c4e0(v5->f0x8_64, 0) != 0) {
                 return v1;

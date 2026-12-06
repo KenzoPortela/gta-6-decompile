@@ -6,7 +6,7 @@ uint64_t sub_14082c480(uint8_t a1, uint32_t a2, uint8_t a3)
 {
     uint64_t v1;
 
-    if (__builtin_expect(!!(((a2 < 12) & (~a3 | a1)) == 1), 0)) {
+    if (((a2 < 12) & (~a3 | a1)) == 1) {
         v1 = (uint32_t)3074 >> ((uint8_t)a2 & 0x1f);
     } else {
         v1 = 0;

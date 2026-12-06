@@ -40,7 +40,7 @@ extern const uint8_t g_14638da20[];
 extern const uint8_t g_14638da40[];
 
 void sub_14027ce40(struct s_14027ce40_0 *a1, void *a2);
-int32_t sub_14027d780(struct s_14027d780_0 *a1, void *a2, uint64_t a3, uint32_t a4);
+void sub_14027d780(struct s_14027d780_0 *a1, void *a2, uint64_t a3, uint32_t a4);
 float sub_14027dfb0(void *a1, uint64_t a2, uint64_t a3, uint8_t a4);
 void sub_14027e5f0(struct s_14027e5f0_0 *a1, struct s_14027e5f0_1 *a2, uint64_t a3);
 

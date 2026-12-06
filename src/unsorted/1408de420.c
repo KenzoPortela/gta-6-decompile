@@ -20,15 +20,16 @@ int8_t sub_1408de420(void)
 
 void sub_1408de430(void)
 {
-    uint32_t v1, v2;
+    uint32_t v1, v2, v3;
 
     v1 = *(uint32_u *)&g_14abce284;
     v2 = *(uint32_u *)&g_1476aaacc;
     *(uint8_t *)&g_1476af262 = 1;
+    v3 = 1 - v2;
     *(uint32_u *)(g_1476af1f0 + ((uint64_t)v2 << 2)) = v1;
     sub_141fb4f70();
     sub_141fb4f10();
-    *(uint32_u *)&g_1476aaacc = 1 - v2;
+    *(uint32_u *)&g_1476aaacc = v3;
     sub_14043a760();
     sub_1405e2740();
     sub_141fb5cd0();

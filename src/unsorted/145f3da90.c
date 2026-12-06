@@ -3,7 +3,7 @@
 #include "unsorted/145f3da90.h"
 #include "__w/1/s/Source/Shared/global_state.h"
 
-void sub_145f3da90(uint64_t a1, void *a2)
+int32_t sub_145f3da90(uint64_t a1, void *a2)
 {
-    sub_1455f8120(a2 + 72); return;
+    return sub_1455f8120(a2 + 72);
 }

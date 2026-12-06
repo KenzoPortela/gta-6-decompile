@@ -83,7 +83,7 @@ void sub_1454d97e0(void)
                 goto continue_b2;
             }
         }
-        ((void (*)(FD_ANYARGS))sub_140f70380)(v3,   &rax);
+        sub_140f70380(v3,   &rax);
         v1 = *(ptr_u *)&g_1485702e0;
         r8 = __clobbered_r8;
         rdx = __clobbered_rdx;

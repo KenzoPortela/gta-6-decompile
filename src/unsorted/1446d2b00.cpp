@@ -13,7 +13,7 @@ void sub_1446d2b00(struct class_146663530 *a1)
 
     v1 = (struct s_1450cb0e0_0 *)a1->f0x118_64;
     if (v1 != NULL) {
-        sub_1450cb0e0(v1, ((char *)((void *)a1)) + 280);
+        sub_1450cb0e0(v1, (void *)a1 + 280);
     }
     a1->f0x118_64 = 0;
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)a1))->dtor(); return;

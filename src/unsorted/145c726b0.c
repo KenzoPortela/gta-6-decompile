@@ -27,7 +27,7 @@
 #include "unsorted/145e8e8c0.h"
 #include "unsorted/145e8e8e0.h"
 
-void sub_145c726b0(void)
+uint64_t sub_145c726b0(void)
 {
     uint64_t v1;
 
@@ -247,5 +247,5 @@ void sub_145c726b0(void)
     *(uint64_u *)&g_14a95dc30 = 20;
     *(uint64_u *)&g_14a95dcd8 = 20;
     atexit(sub_144b94c60);
-    sub_145c72e60(); return;
+    return sub_145c72e60();
 }

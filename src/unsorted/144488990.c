@@ -23,11 +23,11 @@ void sub_144488990(void)
             if (v6 == NULL) goto continue_b8;
             v7 = v6->f0x0_64;
             if (v7 != 0) {
-                sub_144d9c130(v7);
+                sub_144d9c130(v7, 1);
             }
             v8 = v6->f0x8_64;
             if (v8 != 0) {
-                sub_144d9c130(v8);
+                sub_144d9c130(v8, 2);
             }
             sub_144d9c130(v6);
             *(uint64_u *)(*(uint64_u *)&g_149df8f30 + v5) = 0;

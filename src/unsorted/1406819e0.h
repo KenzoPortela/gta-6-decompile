@@ -84,7 +84,7 @@ struct class_146409f00 {
         struct __attribute__((packed)) { uint8_t _at_class_1465304f0_base[896]; struct class_1465304f0 class_1465304f0_base; };
     };
 #ifdef __cplusplus
-float vf132(); int32_t vf27(uint32_t a2, uint32_t a3); int32_t vf28(); struct class_146409f00 * ctor(struct s_1404e9720_34 *a2, struct s_141392060_2 *a3); struct class_146409f00 * deleting_dtor(uint32_t a2); struct class_146409f00 * vf4(); void vf31(); void vf59(uint64_t a2, struct s_145edcfe0_2 *a3);
+float vf132(); int32_t vf27(uint32_t a2, uint32_t a3); int32_t vf28(); int32_t vf59(uint64_t a2, struct s_145edcfe0_2 *a3); struct class_146409f00 * ctor(struct s_1404e9720_34 *a2, struct s_141392060_2 *a3); struct class_146409f00 * deleting_dtor(uint32_t a2); struct class_146409f00 * vf4(); uint64_t vf31();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146409f00) == 3576, "");

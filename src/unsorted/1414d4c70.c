@@ -1,13 +1,13 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1414d4c70.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14004ca20.h"
 #include "unsorted/1400682f0.h"
 #include "unsorted/1414d4dd0.h"
 #include "unsorted/145765690.h"
 
-void sub_1414d4c70(void *a1, struct s_1414d4c90_0 *a2)
+int32_t sub_1414d4c70(void *a1, struct s_1414d4c90_0 *a2)
 {
     uint64_t v1;
     void *v2;
@@ -15,7 +15,7 @@ void sub_1414d4c70(void *a1, struct s_1414d4c90_0 *a2)
     v1 = sub_1414d4c90(a2);
     v2 = *(ptr_u *)a1;
     *(uint32_u *)v2 = *(uint32_u *)v2 + (uint32_t)v1;
-    return;
+    return v1;
 }
 
 int32_t sub_1414d4c90(struct s_1414d4c90_0 *a1)
@@ -51,7 +51,7 @@ void *sub_1414d4ce0(void *a1)
         v1 = NULL;
     } else {
         sub_1414d4d20(local_14);
-        v1 = (uint8_t)VCALL(a1, 1)(a1, local_14)   != 0 ? a1 : NULL;
+        v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, local_14)   != 0 ? a1 : NULL;
     }
     return v1;
 }
@@ -67,25 +67,26 @@ int32_t sub_1414d4d30(struct s_1414d4d30_0 *a1)
     uint16_t v1;
     uint32_t v2;
     void *v3;
-    uint64_t v4, v5, v6;
+    uint64_t v4, v5, v6, v7;
 
     v1 = a1->f0x10_16;
     if (v1 == 0) {
         v2 = 0;
     } else {
         v3 = (void *)a1->f0x8_64;
-        v4 = 0;
+        v4 = (uint64_t)v1 << 3;
+        v5 = 0;
         v2 = v1;
         do {
-            v5 = sub_1414d4d90(*(uint64_u *)(v3 + v4));
-            if (v5 != 0) {
-                v6 = sub_1414d4d30(v5);
+            v6 = sub_1414d4d90(*(uint64_u *)(v3 + v5));
+            if (v6 != 0) {
+                v7 = sub_1414d4d30(v6);
             } else {
-                v6 = 0;
+                v7 = 0;
             }
-            v2 = v2 + (uint32_t)v6;
-            v4 = v4 + 8;
-        } while ((uint64_t)v1 << 3 != v4);
+            v2 = v2 + (uint32_t)v7;
+            v5 = v5 + 8;
+        } while (v4 != v5);
     }
     return v2;
 }
@@ -99,7 +100,7 @@ void *sub_1414d4d90(void *a1)
         v1 = NULL;
     } else {
         sub_1414d4dd0(local_14);
-        v1 = (uint8_t)VCALL(a1, 1)(a1, local_14)   != 0 ? a1 : NULL;
+        v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, local_14)   != 0 ? a1 : NULL;
     }
     return v1;
 }

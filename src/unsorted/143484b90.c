@@ -7,13 +7,12 @@
 #include "unsorted/1405618f0.h"
 #include "unsorted/140aabe60.h"
 #include "unsorted/141081720.h"
-#include "unsorted/143465f00.h"
 #include "unsorted/143482600.h"
 #include "unsorted/144d9f7c0.h"
 
-uint64_t sub_143484b90(uint64_t a1)
+void sub_143484b90(uint64_t a1)
 {
-    return (uint64_t)&g_1487653c8;
+    return;
 }
 
 float sub_143484bb0(struct s_14038d8d0_0 *a1, uint32_t a2)

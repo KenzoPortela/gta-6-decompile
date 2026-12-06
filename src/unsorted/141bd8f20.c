@@ -41,7 +41,7 @@ uint64_t sub_141bd8f20(struct s_141bd8f20_0 *a1)
             *(uint8_t *)&local_48[29] = v7;
             *(uint8_t *)&local_48[30] = v8;
             *(uint8_t *)&local_48[31] = v1 & 0x7f;
-            v9 = sub_140b5a490(local_48);
+            v9 = sub_140b5a490(local_48, __noarg, __noarg, __noarg);
             v10 = (uint8_t)sub_144fd22c0() == 0 ? v9 : 0;
             sub_14140f340(local_48);
             *(uint128_t *)local_48 = *(uint128_u *)a1;
@@ -66,7 +66,7 @@ uint64_t sub_141bd8f20(struct s_141bd8f20_0 *a1)
             *(uint8_t *)&local_48[29] = v16;
             *(uint8_t *)&local_48[30] = v17;
             *(uint8_t *)&local_48[31] = v18 & 0x7f;
-            v19 = sub_140b5a490(local_48);
+            v19 = sub_140b5a490(local_48, v12, v13, v14);
             v20 = (uint8_t)sub_144fd22c0() == 0 ? v10 : v19;
             return v20;
         }
@@ -96,6 +96,6 @@ uint64_t sub_141bd8f20(struct s_141bd8f20_0 *a1)
     *(uint8_t *)&local_48[29] = v28;
     *(uint8_t *)&local_48[30] = v29;
     *(uint8_t *)&local_48[31] = v30 & 0x7f;
-    v20 = sub_140b5a490(local_48);
+    v20 = sub_140b5a490(local_48, v23, v24, v25);
     return v20;
 }

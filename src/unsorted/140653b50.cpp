@@ -26,7 +26,7 @@ int32_t class_1465ff260::vf4(struct s_14004dc20_0 *a2)
             v3 = ((char *)((void *)v2)) + ((int64_t)(int32_t)this->f0x10_32 << 2);
             sub_14501bda0(v2->f0x308_64, v2->f0x2a45_8, local_18, *(uint16_u *)(((char *)(v3)) + 0x2a50), *(uint8_t *)(((char *)(v3)) + 0x2a52));
             v4 = (void *)this->f0x18_64;
-            v5 = (uint32_t)VCALL(v4, 1)(v4, local_18);
+            v5 = ((uint32_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, local_18);
             return v5;
         }
     }

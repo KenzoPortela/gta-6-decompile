@@ -20,7 +20,10 @@ int32_t class_146611930::vf4(struct s_14004dc20_0 *a2)
     uint32_t local_14;
 
     v1 = (struct s_1420e4660_32 *)sub_144e6ea20(a2, this->f0x10_32);
-    if (v1 == NULL || !(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
+    if (v1 == NULL) {
+        return 0;
+    }
+    if (!(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
         return 0;
     }
     if ((v1->f0xed_8 & 1) == 0) {
@@ -30,7 +33,7 @@ int32_t class_146611930::vf4(struct s_14004dc20_0 *a2)
     if (this->f0x20_16 == 0) {
         return v2;
     }
-    v3 = (struct s_14120a580_1 *)sub_14546d520(v1);
+    v3 = (struct s_14120a580_1 *)sub_14546d520(v1, 28);
     if (v3 == NULL) {
         return 0;
     }
@@ -41,7 +44,7 @@ int32_t class_146611930::vf4(struct s_14004dc20_0 *a2)
         v6 = local_14;
         v7 = 0;
         do {
-            if (v6 == *(uint32_u *)(((char *)(v5)) + (v7 << 2))) {
+            if (v6 == *(uint32_u *)(v5 + (v7 << 2))) {
                 return v2;
             }
             v7 = v7 + 1;

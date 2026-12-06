@@ -6,11 +6,12 @@
 #include "unsorted/14002eb40.h"
 #include "unsorted/144f9c430.h"
 
-void sub_141a25420(struct s_141a25420_0 *a1)
+uint64_t sub_141a25420(struct s_141a25420_0 *a1)
 {
     struct s_141a25420_32 *v1;
     struct s_141a25420_33 *v2, *v5;
     void *v3, *v4;
+    uint64_t v6;
     uint8_t local_48[48];
 
     v1 = (struct s_141a25420_32 *)a1->f0x1e0_64;
@@ -29,9 +30,10 @@ void sub_141a25420(struct s_141a25420_0 *a1)
     v5 = (struct s_141a25420_33 *)a1->f0x28_64;
     v5->f0x0_64 = *(uint64_u *)local_48;
     v5->f0x8_64 = *(uint64_u *)&local_48[8];
-    v1->f0x28_64 = *(uint64_u *)&local_48[32];
+    v6 = *(uint64_u *)&local_48[32];
+    v1->f0x28_64 = v6;
     *(uint128_u *)v3 = *(uint128_u *)&local_48[16];
-    return;
+    return v6;
 }
 
 int8_t sub_141a254b0(struct s_141a254b0_0 *a1)

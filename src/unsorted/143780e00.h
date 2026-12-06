@@ -50,9 +50,11 @@ struct class_14667b090 * vf2(void *a2); uint128_t vf3();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14650efa0) == 96, "");
 
+struct class_14650efa0;
+
 extern const uint8_t g_14650efa0[];
 
-void sub_143780e00(void);
+struct class_14650efa0 *sub_143780e00(void);
 
 #ifdef __cplusplus
 }

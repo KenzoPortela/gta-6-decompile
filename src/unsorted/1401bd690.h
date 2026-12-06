@@ -44,7 +44,7 @@ struct class_14651ccc0;
 struct class_146528920;
 struct s_14002eb40_45;
 
-void class_146528920__vf24(struct class_146528920 *self, struct class_14651ccc0 *a2, struct s_1401bd690_2 *a3, uint64_t a4);
+uint64_t class_146528920__vf24(struct class_146528920 *self, struct class_14651ccc0 *a2, struct s_1401bd690_2 *a3);
 
 #ifdef __cplusplus
 }

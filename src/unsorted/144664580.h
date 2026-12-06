@@ -11,15 +11,8 @@ extern "C" {
 #define s_144665650_32 s_1400016d0_33
 #define s_144665730_33 s_1400016d0_33
 #define s_144665d50_33 s_1400016d0_33
-#define s_144666080_33 s_1401ea720_1
+#define s_144666080_33 s_1401ef860_0
 #define s_144666080_32 s_140385c50_32
-#define s_144665730_0 s_1408d5e80_76
-#define s_1446659a0_0 s_1408d5e80_76
-#define s_144665b50_0 s_1408d5e80_76
-#define s_144665d50_0 s_1408d5e80_76
-#define s_144665e20_0 s_1408d5e80_76
-#define s_144666080_0 s_1408d5e80_76
-#define s_1446662c0_0 s_1408d5e80_76
 #define s_144665d50_34 s_1413a8250_32
 #define s_144664580_0 s_1437afee0_1
 #define s_144664890_0 s_1437afee0_1
@@ -33,6 +26,7 @@ extern "C" {
 #define s_144665360_0 s_14465a6a0_0
 #define s_144665560_0 s_14465a6a0_0
 #define s_144665650_0 s_14465a6a0_0
+#define s_1446659a0_0 s_14465aa40_0
 #define s_144664580_32 s_140001550_32
 #define s_144664580_34 s_140003a10_33
 #define s_144664580_35 s_140315c00_34
@@ -141,6 +135,12 @@ struct s_144665d50_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_144665d50_32) == 1528, "");
 #define s_144665360_33 class_146628a10
+#define s_144666080_0 class_14665d4a0
+#define s_144665730_0 class_146660100
+#define s_144665b50_0 class_146660100
+#define s_144665d50_0 class_146660100
+#define s_144665e20_0 class_146660100
+#define s_1446662c0_0 class_146660100
 
 struct class_14665d4a0;
 struct s_141c09390_0;

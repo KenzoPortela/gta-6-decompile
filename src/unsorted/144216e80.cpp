@@ -4,13 +4,14 @@
 #include "unsorted/1403099a0.h"
 #include "unsorted/145210360.h"
 
-void class_146648280::sub_144216e80()
+uint64_t class_146648280::sub_144216e80()
 {
-    uint128_t v1;
+    uint128_t v1, v12;
     struct class_146641540 *v2;
     float v3, v4, v5, v6, v7, v8, v9, v10, v11;
+    uint64_t v13;
 
-    ((void (*)(FD_ANYARGS))sub_144216f90)(*(uint32_u *)(this->f0x8_64 + 8),   &v1);
+    sub_144216f90(*(uint32_u *)(this->f0x8_64 + 8),   &v1);
     v2 = (struct class_146641540 *)this->f0x8_64;
     v3 = v2->f0x20_f32;
     this->f0x28_f32 = v3;
@@ -30,8 +31,9 @@ void class_146648280::sub_144216e80()
     }
     this->f0x18_32 = v1;
     this->f0x1c_f32 = v4;
-    this->f0x10_32 = (uint32_t)sub_145210d50(v2->f0x1c_32, v1, v2->f0xc_32, v2->f0x10_32, v2->f0x14_32, v2->f0x18_32);
-    return;
+    v12 = sub_145210d50(v2->f0x1c_32, v1, v2->f0xc_32, v2->f0x10_32, v2->f0x14_32, v2->f0x18_32,   &v13);
+    this->f0x10_32 = v12;
+    return v13;
 }
 
 void sub_144216f90(int32_t a1)

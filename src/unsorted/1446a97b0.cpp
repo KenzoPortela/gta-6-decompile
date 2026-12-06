@@ -45,7 +45,7 @@
 #include "unsorted/145e6c400.h"
 #include "unsorted/145f28ae0.h"
 
-void sub_1446a97b0(void)
+int32_t sub_1446a97b0(void)
 {
     uint64_t v1, v2;
     uint32_t v3, v4;
@@ -113,7 +113,7 @@ void sub_1446a97b0(void)
     if ((*(uint64_u *)&g_149e41298 | *(uint64_u *)&g_149e41288) == 0) {
         v4 = *(uint32_u *)&g_149e41280;
     } else {
-        v4 = (uint32_t)((fn_t)*(uint64_u *)&g_149e412a0)(&g_149e41288);
+        v4 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_149e412a0))(&g_149e41288);
     }
     *(uint8_t *)&g_149e412a8 = (uint8_t)sub_1409d3e70(v4 + v3, (__clobbered_rdx & 0xffffffffffffff00) | 1);
     atexit(sub_1446a9e00);
@@ -141,18 +141,18 @@ void sub_1446a97b0(void)
     *(uint32_u *)&g_149e41638 = 0;
     *(uint8_t *)&g_149e4163c = 0;
     atexit(sub_1446a9e80);
-    sub_145f28ae0(((struct s_140003340_34 *)(&g_149e41640)));
-    sub_145f28ae0(((struct s_140003340_34 *)(&g_149e41654)));
-    sub_145f28ae0(((struct s_140003340_34 *)(&g_149e41668)));
-    sub_145f28ae0(((struct s_140003340_34 *)(&g_149e4167c)));
-    sub_145f28ae0(((struct s_140003340_34 *)(&g_149e41690)));
-    sub_145f28ae0(((struct s_140003340_34 *)(&g_149e416a4)));
-    sub_145f28ae0(((struct s_140003340_34 *)(&g_149e416b8)));
-    sub_145f28ae0(((struct s_140003340_34 *)(&g_149e416cc)));
-    sub_145f28ae0(((struct s_140003340_34 *)(&g_149e416e0)));
-    sub_145f28ae0(((struct s_140003340_34 *)(&g_149e416f4)));
-    sub_145f28ae0(((struct s_140003340_34 *)(&g_149e41708)));
-    sub_145f28ae0(((struct s_140003340_34 *)(&g_149e4171c)));
+    sub_145f28ae0(&g_149e41640);
+    sub_145f28ae0(&g_149e41654);
+    sub_145f28ae0(&g_149e41668);
+    sub_145f28ae0(&g_149e4167c);
+    sub_145f28ae0(&g_149e41690);
+    sub_145f28ae0(&g_149e416a4);
+    sub_145f28ae0(&g_149e416b8);
+    sub_145f28ae0(&g_149e416cc);
+    sub_145f28ae0(&g_149e416e0);
+    sub_145f28ae0(&g_149e416f4);
+    sub_145f28ae0(&g_149e41708);
+    sub_145f28ae0(&g_149e4171c);
     ((struct class_1466670b0 *)((struct class_1466670b0 *)&g_149e41738))->ctor();
     atexit(sub_1446a9e90);
     ((struct class_1466670d0 *)((struct class_1466670d0 *)&g_14a9502c0))->ctor();
@@ -178,5 +178,5 @@ void sub_1446a97b0(void)
     ((struct class_14666c800 *)((struct class_14666c800 *)&g_149e41ce8))->ctor();
     atexit(sub_1446a9ff0);
     ((struct class_14666cc40 *)((struct class_14666cc40 *)&g_149e41d40))->ctor();
-    atexit(sub_1446aa000); return;
+    return atexit(sub_1446aa000);
 }

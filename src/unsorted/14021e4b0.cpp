@@ -3,6 +3,7 @@
 #include "unsorted/14021e4b0.h"
 #include "unsorted/140006c10.h"
 #include "unsorted/14002d3d0.h"
+#include "unsorted/14002d460.h"
 #include "unsorted/140062fc0.h"
 #include "unsorted/140118560.h"
 #include "unsorted/1401379f0.h"
@@ -28,7 +29,7 @@ void sub_14021e4b0(struct class_1466784a0 *a1, struct s_14021e4b0_1 *a2)
     void *v9, *v10, *v11, *v19;
     uint16_t v12, v13;
     struct s_140743520_0 *v15;
-    struct s_145177300_2 *v16;
+    struct class_146677730 *v16;
     uint32_t local_74;
     uint64_t local_70;
     uint8_t local_68[8];
@@ -87,13 +88,13 @@ void sub_14021e4b0(struct class_1466784a0 *a1, struct s_14021e4b0_1 *a2)
             v4->f0xa_16 = v4->f0xa_16 + 1;
         }
         sub_145177280(v15, v4, 0);
-        v16 = (struct s_145177300_2 *)sub_14021e790(a1, ((struct s_1404b8350_1 *)(((char *)((void *)a2)) + 52)), ((struct s_140118cb0_49 *)(v4)), ((struct s_140006c10_32 *)(v2)), a2->f0x14_32, a2->f0x20_32, a2->f0x48_32, a2->f0x30_8, a2->f0x31_8, a2->f0x32_8, a2->f0x33_8, 1);
+        v16 = (struct class_146677730 *)sub_14021e790(a1, ((struct s_1404b8350_1 *)(((char *)((void *)a2)) + 52)), ((struct s_140118cb0_49 *)(v4)), ((struct s_140006c10_32 *)(v2)), a2->f0x14_32, a2->f0x20_32, a2->f0x48_32, a2->f0x30_8, a2->f0x31_8, a2->f0x32_8, a2->f0x33_8, 1);
         local_70 = (uint64_t)v16;
         v17 = a1->f0xd8_64 + v3;
         *(uint8_t *)(v17 + 64) = a2->f0x32_8;
         *(ptr_u *)v17 = v16;
         *(ptr_u *)(v17 + 24) = v16;
-        sub_145177300(((struct class_146676680 *)(v15)), 0, v16);
+        sub_145177300(((struct class_146676680 *)(v15)), 0, ((struct class_146676680 *)(v16)));
         *(ptr_u *)local_60 = &local_70;
         *(uint32_u *)&local_60[8] = 1;
         sub_140743520(v15, ((struct s_140004ce0_1 *)(local_60)));
@@ -115,18 +116,18 @@ void sub_14021e4b0(struct class_1466784a0 *a1, struct s_14021e4b0_1 *a2)
     return;
 }
 
-void *sub_14021e790(struct class_1466784a0 *a1, struct s_1404b8350_1 *a2, struct s_144ea3130_1 *a3, struct s_14021e790_3 *a4, uint32_t a5, uint32_t a6, uint32_t a7, uint8_t a8, uint8_t a9, uint8_t a10, uint8_t a11, uint32_t a12)
+struct class_146677730 *sub_14021e790(struct class_1466784a0 *a1, struct s_1404b8350_1 *a2, struct s_144ea3130_1 *a3, struct s_14021e790_3 *a4, uint32_t a5, uint32_t a6, uint32_t a7, uint8_t a8, uint8_t a9, uint8_t a10, uint8_t a11, uint32_t a12)
 {
     uint8_t v1, v2, v3, v4;
     uint32_t v5;
-    void *v6;
+    struct class_146677730 *v6;
 
     v1 = a11;
     v2 = a10;
     v3 = a9;
     v4 = a8;
     v5 = a6;
-    v6 = (void *)sub_144784810(a1, a2, a3, ((struct class_146678560 *)(a4)), a5, v5, a12, a7);
+    v6 = (struct class_146677730 *)sub_144784810(a1, a2, a3, ((struct class_146678560 *)(a4)), a5, v5, a12, a7);
     sub_14559d430(((struct class_146676680 *)(a3)), a4->f0xc_32, v5, v4, v3, v2, v1);
     return v6;
 }

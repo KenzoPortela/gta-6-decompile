@@ -9,7 +9,7 @@
 #include "unsorted/140d04d10.h"
 #include "unsorted/1445ede70.h"
 
-void class_146741da0__vf25(uint64_t a1, struct s_144d623c0_1 *a2, struct s_140d06560_0 *a3)
+uint64_t class_146741da0__vf25(uint64_t a1, struct s_144d623c0_1 *a2, struct s_140d06560_0 *a3)
 {
     void *v1, *v10, *v12, *v14, *v16, *v24, *v30;
     uint64_t v2, v13;
@@ -76,7 +76,7 @@ void class_146741da0__vf25(uint64_t a1, struct s_144d623c0_1 *a2, struct s_140d0
     }
     v11 = (struct s_144d623c0_37 *)a2->f0x38_64;
     if (v11 == NULL || (uint64_t)v11 == v2) {
-        return;
+        return (uint64_t)v11;
     }
     do {
         v12 = (void *)v11 + ((uint64_t)v11->f0x6d_8 << 2);
@@ -164,8 +164,8 @@ void class_146741da0__vf25(uint64_t a1, struct s_144d623c0_1 *a2, struct s_140d0
         }
         v11 = (struct s_144d623c0_37 *)v15->f0x38_64;
         if (v11 == NULL) {
-            return;
+            return (uint64_t)v11;
         }
     } while ((uint64_t)v11 != v2);
-    return;
+    return (uint64_t)v11;
 }

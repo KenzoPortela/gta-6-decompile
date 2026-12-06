@@ -14,6 +14,7 @@ int8_t sub_1420587e0(uint32_t a1, void *a2)
     struct s_1420587e0_34 *v3;
     struct s_1420587e0_35 *v4;
     uint64_t v5;
+    uint8_t v6;
     uint128_t local_18;
 
     v1 = (struct s_1420587e0_32 *)sub_144da6540(a1);
@@ -33,8 +34,9 @@ int8_t sub_1420587e0(uint32_t a1, void *a2)
         if (v4->f0xd8_8 == 1) {
             local_18 = *(uint128_t *)a2;
             v5 = sub_14576a520(v4, &local_18, 0.0);
+            v6 = 1;
             if ((uint8_t)v5 != 0) {
-                return 1;
+                return v6;
             }
         }
     }

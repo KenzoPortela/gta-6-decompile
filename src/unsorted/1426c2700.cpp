@@ -12,7 +12,7 @@ int32_t class_14628fba0::vf86(struct s_1400016d0_33 *a2)
 {
     struct s_1426c2700_32 *v1;
 
-    v1 = (struct s_1426c2700_32 *)sub_145245780(((struct class_14626b050 *)(this)));
+    v1 = (struct s_1426c2700_32 *)sub_145245780(this);
     if (v1 != NULL) {
         if ((uint8_t)sub_144e52850(v1->f0x9c_32) == 0) {
             return 325;

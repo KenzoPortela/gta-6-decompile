@@ -40,7 +40,7 @@ _Static_assert(sizeof(struct s_1413babd0_1) == 169, "");
 struct class_1463a9328;
 struct s_1413babd0_1;
 
-void sub_1413badc0(uint32_t a1, uint32_t a2, uint8_t a3);
+uint64_t sub_1413badc0(uint32_t a1, uint32_t a2, uint8_t a3);
 
 #ifdef __cplusplus
 }

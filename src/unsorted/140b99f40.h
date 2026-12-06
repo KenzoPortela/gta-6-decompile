@@ -59,7 +59,7 @@ struct s_140b99f80_0;
 extern uint16_t g_14aa3692e;
 extern uint16_t g_14aa36930;
 
-void sub_140b99f80(struct s_140b99f80_0 *a1, struct s_1404a7680_0 *a2, uint8_t a3, uint8_t a4);
+uint64_t sub_140b99f80(struct s_140b99f80_0 *a1, struct s_1404a7680_0 *a2, uint8_t a3, uint8_t a4);
 
 #ifdef __cplusplus
 }

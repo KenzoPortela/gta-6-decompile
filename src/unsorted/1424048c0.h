@@ -32,7 +32,7 @@ extern uint64_t g_14aab7e48;
 extern uint64_t g_14aab7e50;
 extern uint64_t g_14aab7e60;
 
-void sub_1424048c0(void);
+int32_t sub_1424048c0(void);
 void sub_142404cd0(struct s_14259f1a0_0 *a1);
 
 #ifdef __cplusplus

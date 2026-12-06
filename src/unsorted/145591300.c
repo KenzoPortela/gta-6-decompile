@@ -3,7 +3,7 @@
 #include "unsorted/145591300.h"
 #include "unsorted/144d9a260.h"
 
-void sub_145591300(struct s_145591300_0 *a1, void *a2, int32_t a3)
+uint64_t sub_145591300(struct s_145591300_0 *a1, void *a2, int32_t a3)
 {
     struct s_145591300_32 *v1, *v10, *v13, *v15;
     uint32_t v2, v3, v4, v6, v8, v11;
@@ -89,5 +89,5 @@ void sub_145591300(struct s_145591300_0 *a1, void *a2, int32_t a3)
     } else {
         v19 = v15->f0x50_64;
     }
-    memcpy(v19 + v2, a2, (int64_t)a3); return;
+    return memcpy(v19 + v2, a2, (int64_t)a3);
 }

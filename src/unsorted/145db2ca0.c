@@ -4,8 +4,11 @@
 #include "unsorted/14121e850.h"
 #include "unsorted/14184ce10.h"
 
-void sub_145db2ca0(void)
+uint64_t sub_145db2ca0(void)
 {
-    *(uint64_u *)&g_1498cb7d8 = sub_14121e850(60);
-    return;
+    uint64_t v1;
+
+    v1 = sub_14121e850(60);
+    *(uint64_u *)&g_1498cb7d8 = v1;
+    return v1;
 }

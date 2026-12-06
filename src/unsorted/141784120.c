@@ -29,7 +29,11 @@ void sub_141784120(struct s_141784120_0 *a1, struct s_141784120_1 *a2)
         return;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
-    if (((v4 >> 17) & 0x3ff) != v1 >> 22 || (v5 = v3->f0x30_32, (v4 & v5) != v5)) {
+    if (((v4 >> 17) & 0x3ff) != v1 >> 22) {
+        return;
+    }
+    v5 = v3->f0x30_32;
+    if ((v4 & v5) != v5) {
         return;
     }
     v6 = (void *)v3->f0x0_64;

@@ -3,7 +3,7 @@
 #include "unsorted/145ebe930.h"
 #include "unsorted/1451dcff0.h"
 
-void sub_145ebe930(struct s_145ebe930_0 *a1, uint64_t a2, uint8_t a3)
+uint64_t sub_145ebe930(struct s_145ebe930_0 *a1, uint64_t a2, uint8_t a3)
 {
     int32_t v1, v2, v3, v4, v5, v8, v9, v10;
     uint64_t v6;
@@ -24,5 +24,5 @@ void sub_145ebe930(struct s_145ebe930_0 *a1, uint64_t a2, uint8_t a3)
         v6 = (uint32_t)(((v10 >> 31) & v9) + v10);
         v7 = ((v8 >> 31) & v1) + v8;
     }
-    sub_1451de620(a1->f0x18_64, a1->f0x8_64, v7 | (v6 << 32)); return;
+    return sub_1451de620(a1->f0x18_64, a1->f0x8_64, v7 | (v6 << 32));
 }

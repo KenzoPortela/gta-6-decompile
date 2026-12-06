@@ -82,7 +82,7 @@ int32_t sub_14164fb50(struct s_14164fb50_0 *a1, struct s_14164fb50_1 *a2)
                             if (r13->f0x8_64 == (uint64_t)a2) {
                                 return v1;
                             }
-                            ((uint128_t (*)(FD_ANYARGS))sub_1452f0250)(__noarg, __noarg, 0,   &v13);
+                            sub_1452f0250(__noarg, __noarg, 0,   &v13);
                             v14 = *(uint128_t *)((void *)a1 + 112);
                             v15 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v14, v14, 4, 12, 5, 13, 6, 14, 7, 15), 16));
                             v16 = v_fmuladd32x4(v_shuffle64x2(v15, v15, 1, 3), 0x4200000042000000, v14);

@@ -8,12 +8,13 @@
 #include "unsorted/144fc9930.h"
 #include "unsorted/144fd8e70.h"
 
-uint64_t sub_140450a80(void *a1, uint64_t a2)
+struct s_1406b19e0_16 *sub_140450a80(void *a1, uint64_t a2)
 {
     uint32_t v1, v11, v14, v15;
-    uint64_t v2, v3, v4, v5, v6, v7, v12, v13, v17;
+    uint64_t v2, v3, v4, v5, v6, v7, v12, v13;
     struct s_140450a80_32 *v8;
     void *v9, *v10, *v16, *v18;
+    struct s_1406b19e0_16 *v17;
     uint64_t local_460;
     uint8_t local_458[24];
     uint8_t local_440[1024];
@@ -85,7 +86,7 @@ uint64_t sub_140450a80(void *a1, uint64_t a2)
         v1 = *(uint32_u *)&local_458[12];
         v2 = *(uint64_u *)&local_458[16];
     }
-    v17 = sub_1406b19e0(v2, v1, 0);
+    v17 = (struct s_1406b19e0_16 *)sub_1406b19e0(v2, v1, 0);
     *(uint32_u *)&local_458[12] = 0;
     v18 = *(ptr_u *)&local_458[16];
     if ((void *)local_440 != v18 && v18 != NULL) {

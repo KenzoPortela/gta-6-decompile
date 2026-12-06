@@ -26,7 +26,7 @@ struct s_140165c30_0;
 extern uint64_t g_149e38b30;
 
 void sub_145050010(void *a1, uint16_t a2, uint8_t a3, void *a4);
-void class_1465fb960__vf7(struct class_1465fb960 *self);
+uint64_t class_1465fb960__vf7(struct class_1465fb960 *self);
 int32_t sub_145050110(struct s_145050110_0 *a1, uint64_t a2);
 void *class_1465fb190__vf35(struct class_1465fb190 *self);
 int8_t sub_145050280(void *a1);

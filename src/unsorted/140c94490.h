@@ -12,7 +12,6 @@ extern "C" {
 #define s_140c94490_34 s_140082570_33
 #define s_140c94490_37 s_14048b700_56
 #define s_140c95020_38 s_140707720_35
-#define s_144f3ea40_0 s_14019bd30_0
 
 struct s_140c94490_32 {
     uint8_t _pad_0x0[7784];
@@ -54,7 +53,8 @@ _Static_assert(sizeof(struct s_140c95020_37) == 24, "");
 struct class_1461efe00;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
-struct s_14019bd30_0;
+#define s_144f3ea40_0 class_146628a10
+struct class_146628a10;
 
 extern uint32_t g_149fef1c4;
 extern uint32_t g_149fef1f8;

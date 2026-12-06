@@ -3,12 +3,12 @@
 #include "unsorted/145adfa00.h"
 #include "unsorted/14014ede0.h"
 
-void class_1465625c0__vf3(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
+struct s_145adfa00_16 *class_1465625c0__vf3(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
-    struct s_145adfa00_32 *v1;
+    struct s_145adfa00_16 *v1;
 
     v1 = *(ptr_u *)&g_14abbe040;
     v1->f0xf0_64 = a3;
     v1->f0xf8_64 = a4;
-    return;
+    return v1;
 }

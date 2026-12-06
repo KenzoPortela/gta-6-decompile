@@ -44,7 +44,7 @@ struct s_14006bfa0_0;
 
 void sub_144fcf400(struct s_144fcf400_0 *a1);
 uint64_t sub_144fcf720(struct s_144fcf720_0 *a1, void *a2);
-uint64_t sub_144fcf820(struct s_144fcf820_0 *a1, void *a2, uint8_t a3);
+void sub_144fcf820(struct s_144fcf820_0 *a1, void *a2, uint8_t a3);
 void sub_144fcf970(struct s_144ec2da0_0 *a1, struct s_144fcf970_1 *a2);
 int8_t sub_144fcf9d0(struct s_144ec2da0_0 *a1);
 float sub_144fcfa10(struct s_144fcfa10_0 *a1);

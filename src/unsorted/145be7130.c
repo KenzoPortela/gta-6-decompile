@@ -16,7 +16,7 @@ void sub_145be7130(void)
     v1 = *(ptr_u *)&g_148ef9b40;
     if (v1 != NULL) {
         sub_1436191e0(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 56);
     }
     v2 = (struct s_145be7130_32 *)sub_144f97130(56);
     if (v2 != NULL) {

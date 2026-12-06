@@ -66,7 +66,7 @@ void class_1465c7700::vf4()
         do {
             v15 = this->f0x38_16;
             this->f0x38_16 = (uint64_t)v15 + 1;
-            sub_1400f2130(((void *)(((uint32_t)v15 << 3) + this->f0x30_64)), ((void *)(v13)));
+            sub_1400f2130(((uint32_t)v15 << 3) + this->f0x30_64, v13);
             v13 = v13 + 16;
             v14 = v14 - 16;
         } while (v14 != 0);

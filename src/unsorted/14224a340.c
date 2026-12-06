@@ -10,7 +10,7 @@ int8_t class_14619b1c0__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    ((void (*)(FD_ANYARGS))sub_14224a3e0)(&local_14,   &v1);
+    sub_14224a3e0(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
@@ -27,14 +27,14 @@ void *class_14619b1c0__vf2(uint64_t a1, void *a2)
     return a2;
 }
 
-void sub_14224a3a0(void)
+int32_t sub_14224a3a0(void)
 {
-    return;
+    return 48;
 }
 
 void *sub_14224a3b0(void *a1)
 {
-    return (uint8_t)VCALL(a1, 1)(a1, 0xb1389614)   != 0 ? a1 : NULL;
+    return ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, 0xb1389614)   != 0 ? a1 : NULL;
 }
 
 void sub_14224a3e0(void *a1)

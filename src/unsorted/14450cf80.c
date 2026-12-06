@@ -13,15 +13,14 @@
 #include "unsorted/145338810.h"
 #include "unsorted/145e53950.h"
 
-uint64_t sub_14450cf80(uint8_t a1, void *a2, struct s_14450cf80_2 *a3, uint8_t a4, uint32_t a5, uint32_t a6, uint64_t a7)
+void sub_14450cf80(uint8_t a1, void *a2, struct s_14450cf80_2 *a3, uint8_t a4, uint32_t a5, uint32_t a6, uint64_t a7)
 {
     struct s_14450cf80_32 *v1;
-    uint64_t v2, v3, v6, v9;
+    uint64_t v2, v3, v6, v7, v10;
     struct s_14096b6e0_1 *v4;
     void *v5;
-    uint32_t v7, v10, v11;
-    uint8_t v8;
-    float v12;
+    uint32_t v8, v9;
+    float v11;
     uint8_t local_b8[16];
     uint128_t local_78;
     uint128_t local_68;
@@ -36,13 +35,13 @@ uint64_t sub_14450cf80(uint8_t a1, void *a2, struct s_14450cf80_2 *a3, uint8_t a
     *(uint64_u *)&local_b8[8] = v3;
     if (v2 == 0) {
         if (v1 == NULL) {
-            return (uint64_t)v1;
+            return;
         }
         sub_145071840(local_b8);
     } else {
         v4 = (struct s_14096b6e0_1 *)sub_140350170(local_b8);
         if (v1 == NULL) {
-            return (uint64_t)v4;
+            return;
         }
         sub_145071840(local_b8);
         if (v4 != NULL) {
@@ -64,25 +63,23 @@ uint64_t sub_14450cf80(uint8_t a1, void *a2, struct s_14450cf80_2 *a3, uint8_t a
             goto L_b12;
         }
     }
-    v7 = movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a2));
-    v8 = ~(uint8_t)v7;
-    if ((v8 & 7) == 0) {
-        return ((uint64_t)v7 & 0xffffffffffffff00) | v8;
+    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a2)) & 7) == 0) {
+        return;
     }
     local_68 = *(uint128_t *)a2;
-    v9 = (uint64_t)&local_68;
-    sub_145338810(local_b8, v9);
+    v7 = (uint64_t)&local_68;
+    sub_145338810(local_b8, v7);
 L_b12:
-    v10 = a5;
-    v11 = v10 != 0 ? v10 : 0xb013a;
-    v4 = (struct s_14096b6e0_1 *)sub_14361e970(v1->f0x0_64, v1->f0x8_16, v11);
-    if (v4 == NULL) {
-        return (uint64_t)v4;
+    v8 = a5;
+    v9 = v8 != 0 ? v8 : 0xb013a;
+    v10 = sub_14361e970(v1->f0x0_64, v1->f0x8_16, v9);
+    if (v10 == 0) {
+        return;
     }
-    v12 = as_f32(a6);
-    if (f32_max_x86(as_f32(as_u32(v12) ^ 0x80000000), v12) > 3.1415927f) {
-        v12 = *(float_u *)(*(uint64_u *)v4 + 192);
+    v11 = as_f32(a6);
+    if (f32_max_x86(as_f32(as_u32(v11) ^ 0x80000000), v11) > 3.1415927f) {
+        v11 = *(float_u *)(*(uint64_u *)v10 + 192);
     }
-    v4 = (struct s_14096b6e0_1 *)sub_143622b90(v1, local_b8, (void *)v4 + 16, v11, v12);
-    return (uint64_t)v4;
+    sub_143622b90(v1, local_b8, v10 + 16, v9, v11);
+    return;
 }

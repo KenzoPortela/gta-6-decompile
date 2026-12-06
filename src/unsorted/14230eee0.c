@@ -23,13 +23,13 @@ void sub_14230eee0(struct s_14230eee0_0 *a1, uint32_t a2)
         *(uint32_u *)&local_40[16] = 1;
         sub_141b19ec0((void *)a1 + 48, local_40);
     }
-    v3 = (uint32_t)VCALL(a1, 15)(a1);
+    v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 15))(a1);
     if (v3 == 0) {
         return;
     }
     v4 = 0;
     do {
-        if (v4 >= (uint32_t)VCALL(a1, 15)(a1)) goto continue_b7;
+        if (v4 >= ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 15))(a1)) goto continue_b7;
         v5 = *(ptr_u *)(a1->f0x20_64 + (v4 << 3));
         if (v5 != NULL) {
             v5->f0x28_8 = a2 == v4;

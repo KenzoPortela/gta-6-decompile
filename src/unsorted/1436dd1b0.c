@@ -35,7 +35,7 @@ int32_t sub_1436dd1b0(struct s_1436dd1b0_0 *a1)
         v12 = v7 * v6->f0x8_32;
         v13 = v11 + v12;
         if (*(uint8_t *)(v13 + 576) != 0) goto continue_b3;
-        if ((uint8_t)VCALL(v13, 25)(v13, v12, v6, v10)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 25))(v13, v12, v6, v10)   == 0) {
             return 0;
         }
         v4 = a1->f0xf34_32;

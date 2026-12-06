@@ -22,8 +22,8 @@ int32_t sub_1400be620(void *a1)
         }
     }
     if ((v1 & 4) != 0 && *(uint8_t *)(a1 + 557) == 1) {
+        rdi = (rdi & 0xffffffffffffff00) | 1;
         if ((uint8_t)sub_144f4eec0(a1 + 432, 1) != 0) {
-            rdi = (rdi & 0xffffffffffffff00) | 1;
             return rdi;
         }
     }

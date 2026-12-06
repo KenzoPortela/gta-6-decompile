@@ -71,7 +71,7 @@ _Static_assert(sizeof(struct class_1466d22f0_vtbl) == 160, "");
     };
 struct class_1466d22f0 { union { struct class_1466d22f0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1466d22f0 
 #ifdef __cplusplus
-float vf7(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5); struct class_1466d22f0 * ctor(void *a2); struct class_1466d22f0 * ctor_2(); struct class_1466d22f0 * deleting_dtor(uint32_t a2); void vf11(struct s_140d7a280_1 *a2, struct s_140d7a280_2 *a3); void vf13(struct s_1450a3c90_1 *a2, struct s_1450a3c20_2 *a3); void vf18(); void vf8();
+float vf7(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5); int16_t vf11(struct s_140d7a280_1 *a2, struct s_140d7a280_2 *a3); int32_t vf13(struct s_1450a3c90_1 *a2, struct s_1450a3c20_2 *a3); int32_t vf8(); struct class_1466d22f0 * ctor(void *a2); struct class_1466d22f0 * ctor_2(); struct class_1466d22f0 * deleting_dtor(uint32_t a2); void vf18();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466d22f0) == 288, "");
@@ -81,7 +81,7 @@ struct class_1466d22f0;
 extern const uint8_t g_1466d22f0[];
 
 void sub_1408a7710(struct class_1466d22f0 *a1, void *a2);
-void sub_1408a7720(struct class_1466d22f0 *a1, void *a2);
+uint64_t sub_1408a7720(struct class_1466d22f0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

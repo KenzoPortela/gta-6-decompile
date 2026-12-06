@@ -11,18 +11,18 @@ struct class_14671ce60 *class_14671ce60::deleting_dtor(uint32_t a2)
 {
     uint64_t v1;
 
-    this->vt = ((struct class_14671ce60_vtbl *)((void *)&g_14671ce60));
-    sub_1406ed890(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 328)));
+    this->vt = (void *)&g_14671ce60;
+    sub_1406ed890((void *)this + 328);
     v1 = this->f0x150_64;
     if (v1 != 0) {
         sub_144d9c130(v1);
     }
     this->f0x148_32 = 0;
     this->f0x150_64 = 0;
-    this->vt = ((struct class_14671ce60_vtbl *)((void *)&g_14671ce40));
-    class_14671ce10__dtor((struct class_14671ce10 *)((uint64_t)this + 56));
+    this->vt = (void *)&g_14671ce40;
+    ((struct class_14671ce10 *)((struct class_14671ce10 *)((uint64_t)this + 56)))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 88);
     }
     return this;
 }

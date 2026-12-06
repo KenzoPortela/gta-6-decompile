@@ -19,7 +19,7 @@ int32_t class_1466fdc30::vf1(uint64_t a2, uint64_t a3, void *a4, uint64_t a5, ui
     if (((v2 == 0) | (a4 == NULL)) == 0) {
         v3 = v2 < 16 ? v2 : 16;
         this->f0x30_64 = v3;
-        memcpy(((char *)((void *)this)) + 32, a4, v3);
+        memcpy((void *)this + 32, a4, v3);
     } else {
         this->f0x30_64 = 0;
     }
@@ -32,10 +32,10 @@ int32_t class_1466fdc30::vf1(uint64_t a2, uint64_t a3, void *a4, uint64_t a5, ui
     } else if (v4 == 3 && this->f0x30_64 != 16) {
         return 0;
     }
-    v5 = ((char *)((void *)this)) + 64;
-    if ((uint32_t)sub_141b43cb5(((struct s_141b43cb5_0 *)(v5)), 0) != 0) {
+    v5 = (void *)this + 64;
+    if ((uint32_t)sub_141b43cb5(v5, 0, 254)   != 0) {
         return 0;
     }
-    v6 = (uint32_t)sub_141b43cee(((struct s_141b43cb5_0 *)(v5)), ((struct s_140001830_35 *)(this->f0x10_64)), this->f0x18_32, ((char *)((void *)this)) + 32, (this->f0x8_8 != 3) & (this->f0x190_32 == 1)) == 0;
+    v6 = (uint32_t)sub_141b43cee(v5, this->f0x10_64, this->f0x18_32, (void *)this + 32, (this->f0x8_8 != 3) & (this->f0x190_32 == 1)) == 0;
     return v6;
 }

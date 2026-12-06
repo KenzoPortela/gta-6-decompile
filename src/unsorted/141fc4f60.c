@@ -16,9 +16,11 @@ int32_t sub_141fc4f60(uint32_t a1, struct s_141fc4f60_1 *a2, uint64_t a3)
 
     if (a2 != NULL) {
         v1 = a2->f0xfa_8;
-        if (v1 <= 6 && ((uint32_t)98 >> ((uint32_t)v1 & 0x1f)) & 1) {
-            v2 = (struct s_141fc4f60_32 *)(uint64_t)v1;
-            return ((uint64_t)v2 & 0xffffffffffffff00) | 1;
+        if (v1 <= 6) {
+            if (((uint32_t)98 >> ((uint32_t)v1 & 0x1f)) & 1) {
+                v2 = (struct s_141fc4f60_32 *)(uint64_t)v1;
+                return ((uint64_t)v2 & 0xffffffffffffff00) | 1;
+            }
         }
     }
     v2 = (struct s_141fc4f60_32 *)sub_144fa1860(a1);

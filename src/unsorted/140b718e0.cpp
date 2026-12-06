@@ -5,10 +5,13 @@
 #include "unsorted/14031ea70.h"
 #include "unsorted/144fe33d0.h"
 
-void class_1461f7650::vf85()
+uint64_t class_1461f7650::vf85()
 {
-    if ((uint8_t)sub_144fe33d0(this->f0x9c_32) == 0) {
-        return;
+    uint64_t v1;
+
+    v1 = sub_144fe33d0(this->f0x9c_32);
+    if ((uint8_t)v1 == 0) {
+        return v1;
     }
-    ((struct class_1462e6510 *)((struct class_1462e6510 *)this))->vf85(); return;
+    return ((struct class_1462e6510 *)((struct class_1462e6510 *)this))->vf85();
 }

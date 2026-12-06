@@ -7,7 +7,7 @@ __regs_t sub_140194480(void *a1)
     uint64_t rax;
     uint128_t v1;
 
-    ((float (*)(FD_ANYARGS))sub_1401944d0)(  &v1);
+    ((void (*)(FD_ANYARGS))sub_1401944d0)(  &v1);
     if ((*(uint8_t *)(a1 + 288) & 1) == 0) {
         if ((*(uint8_t *)(a1 + 1248) & 2) == 0) {
             rax = (uint64_t)g_1499fa9a0;
@@ -17,7 +17,7 @@ __regs_t sub_140194480(void *a1)
     return __regs(  rax,   v1);
 }
 
-float sub_1401944d0(void)
+void sub_1401944d0(void)
 {
-    return *(float_u *)&g_14aa4bb68;
+    return;
 }

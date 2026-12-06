@@ -14,7 +14,7 @@ struct class_1465e7ec0 *class_1465e7ec0::vf2()
     v1->f0x8_8 = this->f0x8_8;
     v1->f0x10_64 = this->f0x10_64;
     v1->f0x18_32 = this->f0x18_32;
-    *(uint128_t *)(((char *)((void *)v1)) + 32) = *(uint128_t *)(((char *)((void *)this)) + 32);
+    *(uint128_t *)((void *)v1 + 32) = *(uint128_t *)((void *)this + 32);
     v1->f0x30_32 = this->f0x30_32;
     return v1;
 }

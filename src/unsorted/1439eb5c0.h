@@ -50,7 +50,7 @@ struct s_1439eb5c0_0;
 struct s_1439eb720_0;
 struct s_1439eb720_1;
 
-void sub_1439eb5c0(struct s_1439eb5c0_0 *a1);
+uint64_t sub_1439eb5c0(struct s_1439eb5c0_0 *a1);
 void sub_1439eb670(void);
 void sub_1439eb720(struct s_1439eb720_0 *a1, struct s_1439eb720_1 *a2);
 

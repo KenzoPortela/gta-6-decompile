@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/141545e20.h"
 
-void sub_141545e20(void *a1, uint64_t a2)
+uint64_t sub_141545e20(void *a1)
 {
-    VCALL(a1, 3)(a1, a2); return;
+    return VCALL(a1, 3)(a1);
 }

@@ -5,9 +5,9 @@
 #include "unsorted/1400c2400.h"
 #include "unsorted/14012b6c0.h"
 
-void sub_14012b680(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
+int8_t sub_14012b680(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
-    sub_14012b690(a4); return;
+    return sub_14012b690(a4);
 }
 
 int8_t sub_14012b690(uint64_t a1)

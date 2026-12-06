@@ -18,7 +18,6 @@
 #include "unsorted/141dabaf0.h"
 #include "unsorted/141db2630.h"
 #include "unsorted/141e77260.h"
-#include "unsorted/142533f50.h"
 #include "unsorted/142c1d570.h"
 #include "unsorted/144083f30.h"
 #include "unsorted/144083f70.h"
@@ -213,7 +212,7 @@
 #include "unsorted/145cf6f10.h"
 #include "unsorted/145cf6f70.h"
 
-void sub_142c19620(void)
+uint64_t sub_142c19620(void)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7;
 
@@ -1576,5 +1575,5 @@ void sub_142c19620(void)
     *(ptr_u *)&g_147c26028 = (void *)&g_147c26010;
     *(ptr_u *)&g_147c26038 = (void *)&g_147c26020;
     *(ptr_u *)&g_14abce390 = (void *)&g_147c26030;
-    return;
+    return (uint64_t)&g_147c25ff0;
 }

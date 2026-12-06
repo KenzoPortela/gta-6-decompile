@@ -51,7 +51,7 @@ int8_t sub_143a05100(struct s_143a05100_0 *a1, int32_t a2)
     if (v5 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v5, 22)(v5)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 22))(v5)   == 0) {
         return 0;
     }
     v6 = (struct s_143a05100_34 *)v5->f0x170_64;

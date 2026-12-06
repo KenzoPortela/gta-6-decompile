@@ -20,25 +20,24 @@ int8_t class_1466228f0::sub_1451c3730(struct s_14002cd70_0 *a2)
 
 int32_t class_1466228f0::sub_1451c3780()
 {
+    struct class_1466228f0 *self = this;
     uint64_t rax;
-    uint16_t v1, v3;
+    uint16_t v1, v3, v8;
     uint32_t v2, v4, v7;
     int32_t v5;
     bool v6;
 
-    v1 = this->f0x14_16;
-    this->f0x14_16 = v1 + 1;
+    v1 = atomic_add16((uint64_t)&self->f0x14_16, 1);
     v2 = (uint16_t)((uint32_t)((rax & 0xffffffffffff0000) | v1) + 1);
-    if (this->f0x24_32 > v2) {
-        v3 = *(uint16_u *)(this->f0x28_64 + ((uint64_t)(v2 - 1) << 4) + 10);
-        v4 = this->f0x10_32;
+    if (self->f0x24_32 > v2) {
+        v3 = *(uint16_u *)(self->f0x28_64 + ((uint64_t)(v2 - 1) << 4) + 10);
+        v4 = self->f0x10_32;
         for (;;) {
             if ((int32_t)v4 >= v3) {
                 return (uint32_t)v3;
             }
-            v5 = this->f0x10_32;
+            v5 = atomic_cas32((uint64_t)&self->f0x10_32, v4, (uint32_t)v3);
             v6 = v4 == (uint32_t)v5;
-            this->f0x10_32 = v6 ? (uint32_t)v3 : (uint32_t)v5;
             v7 = v6 ? (uint64_t)v4 : (uint64_t)(uint32_t)v5;
             if (v4 == v7) {
                 return (uint32_t)v3;
@@ -46,6 +45,6 @@ int32_t class_1466228f0::sub_1451c3780()
             v4 = v7;
         }
     }
-    this->f0x14_16 = this->f0x14_16 - 1;
+    v8 = atomic_add16((uint64_t)&self->f0x14_16, 0xffff);
     return 0;
 }

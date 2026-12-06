@@ -18,7 +18,7 @@ int32_t sub_14136ba10(struct s_14136ba10_0 *a1, struct s_14136ba10_1 *a2, uint12
     uint64_t v2, v3, v6;
     void *v4, *v5;
     struct s_14136ba10_32 *v7;
-    uint128_t v8;
+    uint128_t v8, v9;
 
     v1 = (rbp & 0xffffffffffffff00) | a5;
     if ((uint8_t)sub_1454bfbe0(a1->f0xfc_8, a1->f0x588_8) == 0) {
@@ -44,8 +44,9 @@ int32_t sub_14136ba10(struct s_14136ba10_0 *a1, struct s_14136ba10_1 *a2, uint12
             return 0;
         }
     }
-    VCALL(a2, 4)(a2, v1,   &v8);
-    return sub_14206a710(v4, a2, insert128(0x3e000000, as_u32(f32_max_x86(0.125f - as_f32((uint32_t)a3), 0.0f)), 0, 32), insert128(a3, as_u32(as_f32((uint32_t)a3) / as_f32((uint32_t)v8)), 0, 32), a5);
+    v8 = insert128(0x3e000000, as_u32(f32_max_x86(0.125f - as_f32((uint32_t)a3), 0.0f)), 0, 32);
+    VCALL(a2, 4)(a2, v1,   &v9);
+    return sub_14206a710(v4, a2, v8, insert128(a3, as_u32(as_f32((uint32_t)a3) / as_f32((uint32_t)v9)), 0, 32), a5);
 }
 
 void sub_14136bb40(void *a1, uint128_t a2, uint32_t a3, uint32_t a4)

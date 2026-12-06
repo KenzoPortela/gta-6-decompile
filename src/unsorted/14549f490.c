@@ -7,11 +7,12 @@ struct s_14549f490_0 *sub_14549f490(struct s_14549f490_0 *a1)
 {
     struct s_14549f490_32 *v1;
     int32_t v2, v3, v6;
-    uint32_t v4, v5, v8, v10, v13, v16, v23;
+    uint32_t v4, v5, v8, v10, v13, v16, v24;
     uint64_t v7, v9, v14, v15, v17;
     int64_t v11, v12;
-    float v18, v20, v21, v22;
+    float v18, v20, v22, v23;
     void *v19;
+    bool v21;
 
     v1 = (struct s_14549f490_32 *)a1->f0x0_64;
     v2 = a1->f0x8_32;
@@ -49,27 +50,28 @@ struct s_14549f490_0 *sub_14549f490(struct s_14549f490_0 *a1)
                 if (v18 >= 0.0f) {
                     v19 = (void *)(v15 + v17);
                     v20 = a1->f0x20_f32;
-                    v21 = *(float_u *)(v19 + 72);
-                    v22 = *(float_u *)(v19 + 76);
-                    if (f32_lessgreater(v18, 1.0f) || f32_unordered(v18, 1.0f) || v20 != 0.0f) {
-                        if (!(v22 >= v21)) {
+                    v21 = f32_unordered(v18, 1.0f);
+                    v22 = *(float_u *)(v19 + 72);
+                    v23 = *(float_u *)(v19 + 76);
+                    if (f32_lessgreater(v18, 1.0f) || v21 || v20 != 0.0f) {
+                        if (!(v23 >= v22)) {
                             if (v18 >= v20) {
                                 if (v20 > 1.0f) goto L_b16;
-                                if (!(v21 > v18)) goto L_14549f590;
+                                if (!(v22 > v18)) goto L_14549f590;
                                 goto L_b16;
                             }
-                            if (!(v21 > v18) || ((uint8_t)((uint32_t)v_fcmp_olt32x4(0x3f800000, (uint128_t)as_u32(v20)) | (uint32_t)v_fcmp_olt32x4(0x3f800000, (uint128_t)as_u32(v21))) & 1) == 0 || !(v20 > v22)) goto L_14549f590;
+                            if (!(v22 > v18) || ((uint8_t)((uint32_t)v_fcmp_olt32x4(0x3f800000, (uint128_t)as_u32(v20)) | (uint32_t)v_fcmp_olt32x4(0x3f800000, (uint128_t)as_u32(v22))) & 1) == 0 || !(v20 > v23)) goto L_14549f590;
                         } else {
                             if (v18 >= v20) {
-                                if (v21 > v18) goto continue_b17;
+                                if (v22 > v18) goto continue_b17;
                                 goto L_b16;
                             }
-                            if (!(v21 > 1.0f) && !(v20 > v22)) goto L_14549f590;
-                            if (v21 > v18) goto continue_b17;
+                            if (!(v22 > 1.0f) && !(v20 > v23)) goto L_14549f590;
+                            if (v22 > v18) goto continue_b17;
                         }
                         v20 = 0.0f;
                     L_b16:
-                        if (v20 > v22) goto continue_b17;
+                        if (v20 > v23) goto continue_b17;
                     }
                 }
             L_14549f590:
@@ -81,9 +83,9 @@ struct s_14549f490_0 *sub_14549f490(struct s_14549f490_0 *a1)
                 goto L_b22;
             }
         continue_b17:
-            v23 = (uint32_t)v7 + 1;
-            v7 = v23;
-        } while ((uint32_t)v3 != v23);
+            v24 = (uint32_t)v7 + 1;
+            v7 = v24;
+        } while ((uint32_t)v3 != v24);
         v7 = (uint32_t)v3;
         v8 = v5;
     }

@@ -10,9 +10,8 @@ int16_t sub_14529c130(struct class_146197d60 *a1)
 {
     uint16_t v1, v2;
 
-    v1 = a1->f0x10_16;
+    v1 = atomic_add16((uint64_t)&a1->f0x10_16, 0xffff);
     v2 = v1 - 1;
-    a1->f0x10_16 = v2;
     if (v1 != 1) {
         return v2;
     }

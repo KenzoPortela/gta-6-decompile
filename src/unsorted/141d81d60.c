@@ -285,6 +285,7 @@ L_b42:
             v56 = sub_1427ae660(local_b0, v34, 0);
             v57 = *(uint32_u *)&local_115[1];
             if (v57 == 0) {
+                v52 = 1;
                 if ((uint8_t)v56 == 0) {
                     v58 = __clobbered_r8;
                     v29 = a2->f0x0_64;
@@ -292,7 +293,7 @@ L_b42:
                     sub_141faab00(v27, v29, v30);
                     return 0;
                 }
-                return 1;
+                return v52;
             }
             v54 = v57;
             v55 = v56;

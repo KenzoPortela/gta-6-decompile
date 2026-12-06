@@ -27,7 +27,7 @@ int32_t sub_1438ac720(struct s_1438ac2e0_0 *a1, struct s_14004dc20_0 *a2, void *
     if (v1 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v1, 1)(v1, 0xa8d9022d)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0xa8d9022d)   == 0) {
         return 0;
     }
     v2 = v1->f0x144_32;

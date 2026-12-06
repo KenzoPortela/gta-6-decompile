@@ -3,10 +3,10 @@
 #include "unsorted/1422ea170.h"
 #include "unsorted/14052fa30.h"
 
-void sub_1422ea170(struct s_1422ea170_0 *a1, void *a2)
+uint64_t sub_1422ea170(struct s_1422ea170_0 *a1, void *a2)
 {
-    void *v1, *v4;
-    uint64_t v2, v3;
+    void *v1;
+    uint64_t v2, v3, v4;
     uint64_t local_50;
     uint64_t local_48;
     uint64_t local_40;
@@ -19,11 +19,12 @@ void sub_1422ea170(struct s_1422ea170_0 *a1, void *a2)
     v3 = local_48;
     local_40 = local_50;
     local_38 = v3;
-    if ((uint32_t)VCALL(a2, 23)(a2, v1, 6, &local_40, &local_38, v2)   == 2) {
-        v4 = (void *)a1->f0x10_64;
+    v4 = VCALL(a2, 23)(a2, v1, 6, &local_40, &local_38, v2);
+    if ((uint32_t)v4 == 2) {
+        v4 = a1->f0x10_64;
         if (*(uint32_u *)v4 != 2) {
             *(uint32_u *)v4 = 2;
         }
     }
-    return;
+    return v4;
 }

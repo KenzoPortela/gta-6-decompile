@@ -12,7 +12,7 @@ uint64_t class_14662aab0::vf15(int32_t a2)
     uint64_t v2;
     uint8_t local_4[4];
 
-    v1 = ((struct s_140096f50_198 *)(*(ptr_u *)(this->f0x48_64 + 16)));
+    v1 = *(ptr_u *)(this->f0x48_64 + 16);
     if (v1 == NULL) {
         v2 = 0;
     } else {

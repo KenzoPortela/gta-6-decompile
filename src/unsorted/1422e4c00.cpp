@@ -18,7 +18,7 @@ uint64_t class_1461bd0c0::vf5(uint64_t a2, struct s_140063cc0_0 *a3)
         *(uint32_u *)local_18 = a3->f0x0_32;
         *(uint8_t *)&local_18[4] = a3->f0x4_8;
         *(uint8_t *)&local_18[5] = a3->f0x5_8;
-        v2 = sub_1410fbfb0(v1, (uint32_t)a2, ((struct s_140063cc0_0 *)(local_18)));
+        v2 = sub_1410fbfb0(v1, (uint32_t)a2, local_18);
     }
     return v2;
 }

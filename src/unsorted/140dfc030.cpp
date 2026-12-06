@@ -4,31 +4,30 @@
 #include "unsorted/14007a8f0.h"
 #include "unsorted/1404f8590.h"
 
-void class_1466d0cb0::vf1(void *a2)
+void *class_1466d0cb0::vf1(void *a2)
 {
-    uint64_t v1;
+    void *v1, *v5, *v11, *v13, *v16, *v42, *v43, *v45, *v55;
     uint128_t v2, v3, v4, v6, v7, v8, v9, v10, v12, v14, v15, v17, v18, v19, v20, v21, v22, v23, v24,
         v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41, v44, v46,
         v47, v48, v49, v50, v51, v52, v53, v54, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66,
         v67, v68, v69, v70, v71, v72, v73;
-    void *v5, *v11, *v13, *v16, *v42, *v43, *v45, *v55;
 
-    v1 = ((uint64_t)(sub_1404f8e70(this)));
-    v2 = *(uint128_t *)(((char *)(a2)) + 576);
-    v3 = *(uint128_t *)(((char *)(a2)) + 640);
-    v4 = *(uint128_t *)(((char *)(a2)) + 592);
-    v5 = ((char *)((void *)this)) + 32;
+    v1 = (void *)sub_1404f8e70(this);
+    v2 = *(uint128_t *)(a2 + 576);
+    v3 = *(uint128_t *)(a2 + 640);
+    v4 = *(uint128_t *)(a2 + 592);
+    v5 = (void *)this + 32;
     v6 = *(uint128_t *)v5;
-    v7 = *(uint128_t *)(((char *)(a2)) + 608);
-    v8 = *(uint128_t *)(((char *)(a2)) + 624);
-    v9 = *(uint128_t *)(((char *)(a2)) + 528);
-    v10 = *(uint128_t *)(((char *)(a2)) + 544);
-    v11 = ((char *)((void *)this)) + 48;
+    v7 = *(uint128_t *)(a2 + 608);
+    v8 = *(uint128_t *)(a2 + 624);
+    v9 = *(uint128_t *)(a2 + 528);
+    v10 = *(uint128_t *)(a2 + 544);
+    v11 = (void *)this + 48;
     v12 = *(uint128_t *)v11;
-    v13 = ((char *)((void *)this)) + 64;
+    v13 = (void *)this + 64;
     v14 = *(uint128_t *)v13;
-    v15 = *(uint128_t *)(((char *)(a2)) + 560);
-    v16 = ((char *)((void *)this)) + 80;
+    v15 = *(uint128_t *)(a2 + 560);
+    v16 = (void *)this + 80;
     v17 = v_fsub32x4(*(uint128_t *)v16, v3);
     v18 = v_shuffle32x4(v_fmul32x4(v4, v6), 0, 0, 1, 2, 7);
     v19 = v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7));
@@ -58,10 +57,10 @@ void class_1466d0cb0::vf1(void *a2)
     v41 = v_fadd32x4(v_shuffle32x4(v39, v39, 0, 2, 4, 6), v_shuffle32x4(v39, v39, 1, 3, 5, 7));
     *(uint128_t *)v13 = v_fmuladd32x4(v15, v_fadd32x4(v_shuffle32x4(v35, v35, 0, 2, 4, 6), v_shuffle32x4(v35, v35, 1, 3, 5, 7)), v_fmuladd32x4(v10, v_fadd32x4(v_shuffle32x4(v34, v34, 0, 2, 4, 6), v_shuffle32x4(v34, v34, 1, 3, 5, 7)), v_fmul32x4(v_fadd32x4(v_shuffle32x4(v31, v31, 0, 2, 4, 6), v_shuffle32x4(v31, v31, 1, 3, 5, 7)), v9)));
     *(uint128_t *)v16 = v_fmuladd32x4(v15, v_fadd32x4(v_shuffle32x4(v41, v41, 0, 2, 4, 6), v_shuffle32x4(v41, v41, 1, 3, 5, 7)), v_fmuladd32x4(v10, v_fadd32x4(v_shuffle32x4(v40, v40, 0, 2, 4, 6), v_shuffle32x4(v40, v40, 1, 3, 5, 7)), v_fmuladd32x4(v9, v_fadd32x4(v_shuffle32x4(v37, v37, 0, 2, 4, 6), v_shuffle32x4(v37, v37, 1, 3, 5, 7)), v2)));
-    v42 = ((char *)((void *)this)) + 560;
-    v43 = ((char *)((void *)this)) + 512;
+    v42 = (void *)this + 560;
+    v43 = (void *)this + 512;
     v44 = *(uint128_t *)v43;
-    v45 = ((char *)((void *)this)) + 528;
+    v45 = (void *)this + 528;
     v46 = *(uint128_t *)v45;
     v47 = v_fsub32x4(*(uint128_t *)v42, v3);
     v48 = v_shuffle32x4(v_fmul32x4(v4, v44), 0, 0, 1, 2, 7);
@@ -71,7 +70,7 @@ void class_1466d0cb0::vf1(void *a2)
     v52 = v_shuffle32x4(v_fmul32x4(v4, v46), 0, 0, 1, 2, 7);
     v53 = v_shuffle32x4(v_fmul32x4(v46, v7), 0, 0, 1, 2, 7);
     v54 = v_shuffle32x4(v_fmul32x4(v46, v8), 0, 0, 1, 2, 7);
-    v55 = ((char *)((void *)this)) + 544;
+    v55 = (void *)this + 544;
     v56 = *(uint128_t *)v55;
     v57 = v_shuffle32x4(v_fmul32x4(v4, v56), 0, 0, 1, 2, 7);
     v58 = v_shuffle32x4(v_fmul32x4(v56, v8), 0, 0, 1, 2, 7);
@@ -103,5 +102,5 @@ void class_1466d0cb0::vf1(void *a2)
     *(uint128_t *)(v1 + 96) = v10;
     *(uint128_t *)(v1 + 112) = v15;
     *(uint128_t *)(v1 + 128) = v2;
-    return;
+    return v1;
 }

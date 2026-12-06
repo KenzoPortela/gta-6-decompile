@@ -56,7 +56,7 @@ struct s_1402422a0_32;
 int32_t sub_144c480d0(struct s_144c480d0_0 *a1);
 void sub_144c48510(uint32_t a1, uint8_t a2);
 void sub_144c485f0(uint32_t a1);
-void sub_144c489e0(void *a1);
+uint64_t sub_144c489e0(void *a1);
 
 #ifdef __cplusplus
 }

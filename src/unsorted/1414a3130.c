@@ -39,9 +39,9 @@ void *sub_1414a3130(struct class_146629a40 *a1, struct s_1414a3130_1 *a2)
         return NULL;
     }
     v5 = *(ptr_u *)&local_60[16];
-    v6 = v5;
+    v6 = v5 + ((uint64_t)v4 << 2);
     do {
-        v7 = *(uint32_u *)v6;
+        v7 = *(uint32_u *)v5;
         v8 = (struct s_144dd3550_0 *)sub_144ddb100(0);
         sub_144dd3330(v7, &local_64);
         v9 = (struct s_1414a3130_33 *)sub_144dd3550(v8, local_64, 284);
@@ -56,7 +56,7 @@ void *sub_1414a3130(struct class_146629a40 *a1, struct s_1414a3130_1 *a2)
             v10 = v10 + 1;
         } while (v10 < v9->f0x5_8);
     continue_b8:
-        v6 = v6 + 4;
-    } while ((uint64_t)v6 != (uint64_t)v5 + ((uint64_t)v4 << 2));
+        v5 = v5 + 4;
+    } while (v5 != v6);
     return NULL;
 }

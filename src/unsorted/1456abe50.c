@@ -10,8 +10,8 @@ void sub_1456abe50(void)
     uint64_t v8, v9;
 
     v1 = *(uint8_t *)&g_1498c1104;
+    v2 = v1;
     if (v1 != 0) {
-        v2 = v1;
         v3 = *(uint8_t *)&g_1498c1105;
         v4 = *(uint8_t *)&g_1498c1106;
         v5 = *(uint8_t *)&g_1498c1107;

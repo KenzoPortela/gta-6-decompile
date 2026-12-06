@@ -24,8 +24,8 @@ struct s_14001b020_1 *class_1465d50a0::vf1(struct s_14001b020_1 *a2, struct s_14
         *(v256_u *)local_48 = v256(0, 0, 0, 0);
         *(v256_u *)local_68 = v256(0, 0, 0, 0);
         local_78 = 0;
-        sub_14075e940(((struct s_1405e81e0_0 *)(local_84)), *(uint32_u *)(v1->f0x20_64 + 92), v2);
-        sub_1407a0e80(a2, ((struct s_1401807d0_0 *)(local_84)), 0, &local_78, ((uint64_t)(local_68)), ((uint64_t)(local_48)));
+        sub_14075e940(local_84, *(uint32_u *)(v1->f0x20_64 + 92), v2);
+        sub_1407a0e80(a2, local_84, 0, &local_78, local_68, local_48);
     } else {
         v3 = *(uint64_u *)&g_14aaeb6ec;
         a2->f0x8_32 = *(uint32_u *)&g_14aaeb6f4;

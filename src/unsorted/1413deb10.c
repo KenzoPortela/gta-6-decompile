@@ -13,16 +13,20 @@ int32_t sub_1413deb10(void *a1)
         v1 = 0;
     } else {
         v2 = *(uint8_t *)a1;
-        v1 = 0;
         v3 = v2;
-        v4 = a1 + 1;
-        while (v3 != 0) {
-            v5 = v3 + (v1 << 4);
-            v6 = (v5 >> 24) & 0xfffffff0;
-            v1 = (v5 & 0xfffffff) ^ v6;
-            v7 = *(uint8_t *)v4;
-            v3 = v7;
-            v4 = v4 + 1;
+        if (v2 == 0) {
+            v1 = 0;
+        } else {
+            v1 = 0;
+            v4 = a1 + 1;
+            do {
+                v5 = v3 + (v1 << 4);
+                v6 = (v5 >> 24) & 0xfffffff0;
+                v1 = (v5 & 0xfffffff) ^ v6;
+                v7 = *(uint8_t *)v4;
+                v3 = v7;
+                v4 = v4 + 1;
+            } while (v3 != 0);
         }
     }
     return v1;

@@ -4,22 +4,22 @@
 #include "unsorted/141333de0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1419ec140(void)
+struct class_1465cb2a0 *sub_1419ec140(void)
 {
     struct class_1465cb2a0 *v1;
 
-    v1 = (struct class_1465cb2a0 *)sub_144d9c160(48);
+    v1 = (struct class_1465cb2a0 *)sub_144d9c160(48, 8);
     if (v1 != NULL) {
         ((struct class_1465cb2a0 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_1465cb2a0 *class_1465cb2a0::ctor()
 {
     this->f0x8_32 = 0xffff0000;
     this->f0xc_8 = 1;
-    this->vt = ((struct class_1465cb2a0_vtbl *)((void *)&g_1465cb2a0));
+    this->vt = (void *)&g_1465cb2a0;
     this->f0x10_8 = 0;
     this->f0x14_32 = 0xbf800000;
     this->f0x24_32 = 0;

@@ -5,9 +5,9 @@
 #include "unsorted/14013a8c0.h"
 #include "unsorted/1455db8cc.h"
 
-struct s_14355b630_16 *sub_14355b630(void)
+void sub_14355b630(void)
 {
-    struct s_14355b630_16 *v1;
+    struct s_14355b630_35 *v1;
     void *v2;
     uint16_t v3;
 
@@ -42,5 +42,5 @@ struct s_14355b630_16 *sub_14355b630(void)
         v1->f0x12368_32 = 255;
         v1->f0x12520_64 = ((uint32_t)(v1->f0x123e8_32 != 255) << 25) | (v1->f0x12520_64 & 0xfffffffffdffffff);
     }
-    return v1;
+    return;
 }

@@ -9,9 +9,7 @@ extern "C" {
 #define s_14500dc40_36 s_14014a8e0_1
 #define s_14500dc40_39 s_14014a8e0_1
 #define s_14500dc40_35 s_14014a8e0_2
-#define s_14500f500_35 s_14014a8e0_2
 #define s_14500dc40_34 s_144ec38c0_33
-#define s_14500f500_34 s_144ec38c0_33
 #define s_14500dc40_1 s_1400095e0_32
 #define s_14500dc40_32 s_140001550_32
 #define s_14500dc40_33 s_140003a10_33
@@ -33,8 +31,9 @@ extern "C" {
 #define s_14500e5b0_43 s_140070be0_0
 #define s_14500f500_32 s_140001550_32
 #define s_14500f500_33 s_140003a10_33
+#define s_14500f500_34 s_1400e7bc0_33
+#define s_14500f500_35 s_140003a10_33
 #define s_14500f500_36 s_140003a10_33
-#define s_14500f500_37 s_140003a10_33
 
 struct s_14500e5b0_36 {
     uint8_t _pad_0x0[16];
@@ -69,7 +68,7 @@ void sub_14500e5b0(struct s_14500e5b0_0 *a1, uint8_t a2);
 uint64_t sub_14500f3b0(void *a1);
 int32_t sub_14500f3c0(struct s_14500f3c0_0 *a1);
 uint64_t sub_14500f4d0(void *a1);
-int32_t sub_14500f500(struct s_14500f500_0 *a1);
+void sub_14500f500(struct s_14500f500_0 *a1);
 
 #ifdef __cplusplus
 }

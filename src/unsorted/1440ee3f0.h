@@ -182,7 +182,7 @@ __regs_t sub_1440efcb0(uint64_t a1, uint32_t a2);
 void sub_1440efd00(struct s_1440efd00_0 *a1, struct s_1440efd00_1 *a2, void *a3, float a4);
 void sub_1440effd0(struct s_1440effd0_0 *a1);
 int32_t sub_1440f02a0(struct s_1440f02a0_0 *a1);
-uint32_t sub_1440f0320(struct s_1440f0320_0 *a1);
+void sub_1440f0320(struct s_1440f0320_0 *a1);
 float sub_1440f0340(uint32_t a1, void *a2, uint32_t a3);
 float sub_1440f0460(uint32_t a1, void *a2, uint32_t a3);
 float sub_1440f0580(uint32_t a1, void *a2, uint32_t a3);

@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/1400febc0.h"
 #include "unsorted/140114490.h"
-#include "unsorted/14139f5f0.h"
+#include "unsorted/14139edb0.h"
 #include "unsorted/14151d600.h"
 #include "unsorted/144da10f0.h"
 
@@ -23,7 +23,10 @@ void sub_142dcb280(void *a1)
     v2 = *(ptr_u *)&g_14abb6918;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((~v4 & v2->f0x30_32) != 0 || (v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
+    if ((~v4 & v2->f0x30_32) != 0) {
+        return;
+    }
+    if ((v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
         return;
     }
     v5 = (void *)v2->f0x0_64;
@@ -38,7 +41,7 @@ void sub_142dcb280(void *a1)
     if (v7 != NULL) {
         v8 = (void *)sub_14151de00(v7);
         if (v8 != NULL) {
-            if ((uint8_t)VCALL(v8, 1)(v8, 0xa4a83924)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 1))(v8, 0xa4a83924)   != 0) {
                 v7->f0x9c8_32 = 4;
             }
         }

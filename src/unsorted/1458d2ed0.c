@@ -8,25 +8,26 @@
 
 void *sub_1458d2ed0(void)
 {
-    uint32_t v1;
+    uint32_t v1, v3;
     uint64_t v2;
-    void *v3, *v4;
+    void *v4, *v5;
 
     v1 = *(uint32_u *)&g_149165324;
     if (v1 != *(uint32_u *)&g_149165320) {
         v2 = v1;
     } else {
-        sub_1458d2f30((v1 > 1 ? v1 >> 1 : 1) + v1);
+        v3 = v1 >> 1;
+        sub_1458d2f30((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = *(uint32_u *)&g_149165324;
     }
-    v3 = *(ptr_u *)&g_149165328;
+    v4 = *(ptr_u *)&g_149165328;
     *(uint32_u *)&g_149165324 = v2 + 1;
-    v4 = v3 + (uint64_t)(uint32_t)v2 * 72;
-    if (v3 != NULL) {
-        *(uint64_u *)(v4 + 8) = 0;
-        *(uint64_u *)(v4 + 24) = 0;
+    v5 = v4 + (uint64_t)(uint32_t)v2 * 72;
+    if (v4 != NULL) {
+        *(uint64_u *)(v5 + 8) = 0;
+        *(uint64_u *)(v5 + 24) = 0;
     }
-    return v4;
+    return v5;
 }
 
 void sub_1458d2f30(uint32_t a1)

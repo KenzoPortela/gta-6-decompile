@@ -32,8 +32,7 @@ void sub_1406c4600(uint32_t a1)
         if (v3 == NULL) break;
         if (v2 != v3->f0x0_32) goto continue_1406c4652;
         if (v3->f0x8_32 == 0) break;
-        v4 = v3->f0x8_32;
-        v3->f0x8_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
         if (v4 != 1) break;
         sub_140004b40(&g_14abcd8d8);
         v5 = *(uint16_u *)&g_14abcd8d0;

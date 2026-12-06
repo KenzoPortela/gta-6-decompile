@@ -12,7 +12,7 @@ int8_t sub_140590b00(void *a1, void *a2, void *a3, struct s_140590b00_3 *a4, uin
     v1 = (void *)a5;
     v2 = *(uint128_t *)a2;
     v3 = v_fsub32x4(*(uint128_t *)a3, *(uint128_u *)((void *)a4 + 48));
-    if (__builtin_expect(!!((v_fcmp_une32x4(0, *(uint128_u *)a1) & u128(0x8000000080000000, 0x8000000080000000)) != 0 && (v4 = v_shuffle32x4(v_fmul32x4(v3, *(uint128_u *)((void *)a4 + 16)), 0, 0, 1, 2, 7), v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7)), 0.0f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7))))), 0)) {
+    if ((v_fcmp_une32x4(0, *(uint128_u *)a1) & u128(0x8000000080000000, 0x8000000080000000)) != 0 && (v4 = v_shuffle32x4(v_fmul32x4(v3, *(uint128_u *)((void *)a4 + 16)), 0, 0, 1, 2, 7), v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7)), 0.0f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7))))) {
         v6 = 0;
     } else {
         v7 = v2;

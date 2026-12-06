@@ -7,10 +7,10 @@ extern "C" {
 #define s_14426e190_32 s_1407fe150_1
 #define s_14426e6a0_33 s_14426e280_32
 #define s_14426e4e0_32 s_14426e370_32
-#define s_14426e500_32 s_14426e370_32
+#define s_14426e500_16 s_14426e370_32
 #define s_14426e6a0_32 s_14426e370_32
 #define s_14426e370_33 s_140150c90_32
-#define s_14426e500_1 s_1400044d0_32
+#define s_14426e500_1 s_1400044d0_16
 #define s_14426e6a0_34 s_14002eb40_36
 #define s_14426e9a0_32 s_1407fe150_1
 
@@ -23,7 +23,7 @@ struct class_1465baf90 { union { struct class_1465baf90_vtbl *vt; uint64_t f0x0_
 struct class_1465baf90 * ctor(struct class_146647cd0 *a2); struct class_1465baf90 * deleting_dtor(uint32_t a2); void dtor(); void vf13();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465baf90) == 1040, "");
+_Static_assert(sizeof(struct class_1465baf90) == 1640, "");
 struct s_14426e280_32 {
     uint8_t _pad_0x0[40];
     uint64_t f0x28_64;
@@ -67,7 +67,7 @@ _Static_assert(sizeof(struct s_14426e370_32) == 488, "");
 
 struct class_1465baf90;
 struct class_1465bfa70;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 
 extern const uint8_t g_1465baf90[];
 extern uint32_t g_1498c13b8;

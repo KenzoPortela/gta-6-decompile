@@ -24,7 +24,7 @@ int8_t sub_140f270f0(struct s_140f270f0_0 *a1)
     } else {
         if ((uint8_t)sub_140180970(a1->f0x6f0_32) != 0) {
             v3 = (void *)(v1 & 0xfffffffffffffff0);
-            if ((uint8_t)VCALL(v3, 107)(v3)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 107))(v3)   == 0) {
                 a1->f0x6f4_8 = a1->f0x6f4_8 & 0xf9;
                 if (a1->f0x5e0_32 == 0) {
                     return 0;

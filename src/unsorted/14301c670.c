@@ -10,12 +10,12 @@
 int8_t sub_14301c670(struct s_14301c670_0 *a1, void *a2, uint32_t a3)
 {
     struct s_14301c670_32 *v1;
-    uint32_t v2;
-    uint64_t v3, v9;
-    struct s_14301c670_33 *v4;
-    struct s_14301c670_34 *v5;
-    void *v6;
-    uint128_t v7, v8;
+    uint32_t v2, v4;
+    uint64_t v3, v5, v11;
+    struct s_14301c670_33 *v6;
+    struct s_14301c670_34 *v7;
+    void *v8;
+    uint128_t v9, v10;
     uint128_t local_98;
     uint128_t local_88;
     uint128_t local_78;
@@ -32,28 +32,30 @@ int8_t sub_14301c670(struct s_14301c670_0 *a1, void *a2, uint32_t a3)
     if (v2 == 0) {
         return 0;
     }
-    v3 = 0;
+    v3 = (uint64_t)v2 << 2;
+    v4 = (uint32_t)1 << ((uint8_t)a3 & 0x1f);
+    v5 = 0;
     do {
-        v4 = (struct s_14301c670_33 *)sub_144f1f810(*(uint32_u *)((void *)a1 + v3 + 8));
-        if (v4 == NULL) goto continue_b10;
-        v5 = (struct s_14301c670_34 *)sub_144f93d60(v4->f0x24_32, v4->f0x28_64, 49);
-        if (v5 == NULL || (v5->f0x1c_32 & ((uint32_t)1 << ((uint8_t)a3 & 0x1f))) == 0) goto continue_b10;
-        local_98 = *(uint128_t *)a2;
-        v6 = (void *)v4->f0x18_64;
+        v6 = (struct s_14301c670_33 *)sub_144f1f810(*(uint32_u *)((void *)a1 + v5 + 8));
         if (v6 == NULL) goto continue_b10;
-        v7 = *(uint128_t *)((void *)v4 + 144);
-        v8 = local_98;
-        local_68 = *(uint128_t *)((void *)v4 + 160);
-        local_58 = v7;
-        local_78 = v8;
-        local_88 = v8;
+        v7 = (struct s_14301c670_34 *)sub_144f93d60(v6->f0x24_32, v6->f0x28_64, 49);
+        if (v7 == NULL || (v7->f0x1c_32 & v4) == 0) goto continue_b10;
+        local_98 = *(uint128_t *)a2;
+        v8 = (void *)v6->f0x18_64;
+        if (v8 == NULL) goto continue_b10;
+        v9 = *(uint128_t *)((void *)v6 + 144);
+        v10 = local_98;
+        local_68 = *(uint128_t *)((void *)v6 + 160);
+        local_58 = v9;
+        local_78 = v10;
+        local_88 = v10;
         if ((uint8_t)sub_144ea88c0(&local_58, &local_68, &local_78, &local_88) == 0) goto continue_b10;
-        v9 = VCALL(v6, 8)(v6, &local_98, &local_78, &local_88);
-        if ((uint8_t)v9 != 0) {
+        v11 = VCALL(v8, 8)(v8, &local_98, &local_78, &local_88);
+        if ((uint8_t)v11 != 0) {
             return 1;
         }
     continue_b10:
-        v3 = v3 + 4;
-    } while ((uint64_t)v2 << 2 != v3);
+        v5 = v5 + 4;
+    } while (v3 != v5);
     return 0;
 }

@@ -26,7 +26,10 @@ int8_t sub_142e429c0(struct s_14163e3e0_1 *a1, struct s_142e429c0_1 *a2)
     }
     v2 = *(ptr_u *)&g_14abbe8c8;
     v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
-    if ((~v3 & v2->f0x30_32) != 0 || (v3 & 0x7fe0000) != (v1 & 0xfffe0000) || v2->f0x0_64 == 0) {
+    if ((~v3 & v2->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v3 & 0x7fe0000) != (v1 & 0xfffe0000) || v2->f0x0_64 == 0) {
         return 0;
     }
     if ((uint8_t)sub_140aef980(a2->f0x0_32) == 0) {

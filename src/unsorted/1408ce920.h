@@ -11,7 +11,7 @@ struct s_1408ce590_2;
 struct s_1408ce590_0;
 struct s_1408ce590_1;
 
-uint64_t sub_1408ce920(struct s_1408ce920_0 *a1, struct s_1408ce920_1 *a2, struct s_1408ce590_2 *a3);
+void sub_1408ce920(struct s_1408ce920_0 *a1, struct s_1408ce920_1 *a2, struct s_1408ce590_2 *a3);
 
 #ifdef __cplusplus
 }

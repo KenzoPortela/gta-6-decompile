@@ -13,7 +13,7 @@ extern "C" {
 
 struct s_14066be70_2;
 
-int8_t sub_144459fd0(void *a1, void *a2, struct s_144459fd0_2 *a3, void *a4);
+void sub_144459fd0(void *a1, void *a2, struct s_144459fd0_2 *a3, void *a4);
 
 #ifdef __cplusplus
 }

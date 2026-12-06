@@ -11,7 +11,7 @@ void sub_140f51b10(struct s_140f51b10_0 *a1)
     uint64_t v4, v7;
     bool v6;
 
-    if (__builtin_expect(!!((a1->f0x1c_8 & 0x40) != 0 || a1->f0x20_64 == 0), 1)) {
+    if ((a1->f0x1c_8 & 0x40) != 0 || a1->f0x20_64 == 0) {
         return;
     }
     v1 = *(ptr_u *)&g_14a95dee0;
@@ -20,9 +20,8 @@ void sub_140f51b10(struct s_140f51b10_0 *a1)
     v4 = v1->f0x20e5c_32;
     for (;;) {
         if ((uint32_t)v4 == v3) break;
-        v5 = v1->f0x20e5c_32;
+        v5 = atomic_cas32((uint64_t)&v1->f0x20e5c_32, (uint32_t)v4, (uint32_t)(v4 + 1));
         v6 = (uint32_t)v4 == v5;
-        v1->f0x20e5c_32 = v6 ? (uint32_t)(v4 + 1) : v5;
         v7 = v6 ? v4 : (uint64_t)v5;
         if ((uint32_t)v4 == v5) {
             *(uint32_u *)(v1->f0x20e60_64 + ((uint64_t)(uint32_t)v7 << 2)) = v2;

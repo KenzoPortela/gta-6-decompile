@@ -19,7 +19,7 @@ int32_t sub_1409c8b00(struct s_1409c8b00_0 *a1)
     v1 = sub_1409c8b40(a1->f0x9c_32, a1->f0xac_32);
     v2 = (void *)a1->f0xf8_64;
     if (v2 != NULL) {
-        v1 = (uint32_t)v1 + (uint32_t)VCALL(v2, 4)(v2);
+        v1 = (uint32_t)v1 + ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 4))(v2);
     }
     return v1;
 }

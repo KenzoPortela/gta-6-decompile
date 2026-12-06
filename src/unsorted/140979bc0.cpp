@@ -33,10 +33,10 @@ uint64_t sub_140979bc0(struct s_140979bc0_0 *a1)
 
 int8_t class_1461ecef0::sub_140979c40(struct s_1403441f0_0 *a2, uint32_t a3, int32_t a4, uint32_t a5)
 {
-    uint64_t v1, v4, v7;
+    uint64_t v1, v4, v8;
     void *v2;
     uint32_t v3;
-    uint8_t v5, v8;
+    uint8_t v5, v7, v9;
     int64_t v6;
     uint8_t local_1bc8[32];
     uint8_t local_1ba8[56];
@@ -58,11 +58,12 @@ int8_t class_1461ecef0::sub_140979c40(struct s_1403441f0_0 *a2, uint32_t a3, int
         this->f0x18_32 = a2->f0xa_8 * v3 + a4;
         v5 = a2->f0x7_8;
         v6 = ((uint64_t)v3 & 0xffffffffffffff00) | v5;
-        v7 = sub_1416f7250(a2->f0x0_16, v5, (uint8_t)a4);
-        v8 = (((uint8_t)(v6 - 121) < 4) | (((uint8_t)(v6 - 94) < 6) | ((uint8_t)(v6 - 70) < 15))) << 1;
-        this->f0x20_32 = shl32((uint32_t)v7, v8);
+        v7 = ((uint8_t)(v6 - 121) < 4) | (((uint8_t)(v6 - 94) < 6) | ((uint8_t)(v6 - 70) < 15));
+        v8 = sub_1416f7250(a2->f0x0_16, v5, (uint8_t)a4);
+        v9 = v7 << 1;
+        this->f0x20_32 = shl32((uint32_t)v8, v9);
         this->f0x24_32 = (uint32_t)sub_1416f7280(a2, (uint8_t)a4);
-        this->f0x28_32 = lshr32((uint32_t)sub_145151f10(a2->f0x2_16, v5, (uint8_t)a4), v8);
+        this->f0x28_32 = lshr32((uint32_t)sub_145151f10(a2->f0x2_16, v5, (uint8_t)a4), v9);
         this->f0x2c_32 = (uint32_t)sub_140979900(a2->f0x4_16, a2->f0x6_8, (uint8_t)a4);
         this->f0x30_32 = (uint32_t)sub_144d9f3c0(v5) >> 3;
     }

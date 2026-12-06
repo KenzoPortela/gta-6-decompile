@@ -15,7 +15,7 @@ extern uint32_t g_146867cb8;
 
 int8_t class_1461b90f0__vf3(uint64_t a1, void *a2);
 void *class_1461b90f0__vf4(uint64_t a1, void *a2);
-void sub_142334430(struct class_1461b90f0 *a1);
+uint64_t sub_142334430(struct class_1461b90f0 *a1);
 void sub_142334480(struct class_1461b90f0 *a1);
 void sub_1423344d0(void *a1);
 

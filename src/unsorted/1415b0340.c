@@ -50,17 +50,17 @@ void sub_1415b0340(struct s_1415b0340_0 *a1)
         *(ptr_u *)&local_90[8] = (void *)sub_142449b00;
         *(ptr_u *)&local_90[16] = (void *)sub_1413b41f0;
         *(ptr_u *)&local_90[24] = (void *)sub_140004380;
-        sub_143165bf0((void *)a1 + 12, 1, local_90);
+        sub_143165bf0((void *)a1 + 12, 1, local_90, 240);
         *(ptr_u *)local_b0 = &local_e8;
         *(ptr_u *)&local_b0[8] = (void *)sub_142449b50;
         *(ptr_u *)&local_b0[16] = (void *)sub_1413b41f0;
         *(ptr_u *)&local_b0[24] = (void *)sub_140004380;
-        sub_143165bf0((void *)a1 + 12, 2, local_b0);
+        sub_143165bf0((void *)a1 + 12, 2, local_b0, 240);
         *(ptr_u *)local_d0 = &local_ec;
         *(ptr_u *)&local_d0[8] = (void *)sub_142449ba0;
         *(ptr_u *)&local_d0[16] = (void *)sub_1413b41f0;
         *(ptr_u *)&local_d0[24] = (void *)sub_140004380;
-        sub_143165bf0((void *)a1 + 12, 23, local_d0);
+        sub_143165bf0((void *)a1 + 12, 23, local_d0, 240);
     } else {
         v4 = a1->f0xc_64;
         sub_140073530(local_e0, v4, v4 >> 32);
@@ -69,17 +69,17 @@ void sub_1415b0340(struct s_1415b0340_0 *a1)
         *(ptr_u *)&local_30[8] = (void *)sub_142449b00;
         *(ptr_u *)&local_30[16] = (void *)sub_1413b41f0;
         *(ptr_u *)&local_30[24] = (void *)sub_140004380;
-        sub_1414b51b0(local_e0, 1, local_30);
+        sub_1414b51b0(local_e0, 1, local_30, 240);
         *(ptr_u *)local_50 = &local_e8;
         *(ptr_u *)&local_50[8] = (void *)sub_142449b50;
         *(ptr_u *)&local_50[16] = (void *)sub_1413b41f0;
         *(ptr_u *)&local_50[24] = (void *)sub_140004380;
-        sub_1414b51b0(local_e0, 2, local_50);
+        sub_1414b51b0(local_e0, 2, local_50, 240);
         *(ptr_u *)local_70 = &local_ec;
         *(ptr_u *)&local_70[8] = (void *)sub_142449ba0;
         *(ptr_u *)&local_70[16] = (void *)sub_1413b41f0;
         *(ptr_u *)&local_70[24] = (void *)sub_140004380;
-        sub_1414b51b0(local_e0, 23, local_70);
+        sub_1414b51b0(local_e0, 23, local_70, 240);
     }
     v5 = (struct s_1415b0340_33 *)VCALL(a1, 1)(a1);
     if (v5 != NULL) {

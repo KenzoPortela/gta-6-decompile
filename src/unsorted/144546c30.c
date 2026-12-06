@@ -33,7 +33,7 @@ void sub_144546c30(struct class_14662c270 *a1)
             local_3c8 = *(uint128_t *)(v3 + 352);
             *(uint8_t *)&local_4e[22] = 0;
             *(uint8_t *)&local_4e[28] = *(uint8_t *)&local_4e[28] | 2;
-            ((uint64_t (*)(FD_ANYARGS))sub_1451e3ee0)(0xb29b60b6,   &v5);
+            sub_1451e3ee0(0xb29b60b6,   &v5);
             *(uint32_u *)&local_4e[18] = v5;
             sub_141515620(a1, v1->f0x1c_64, v4, &local_3c8, 0);
             sub_144de1380(local_4e);

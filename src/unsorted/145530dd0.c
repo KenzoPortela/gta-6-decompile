@@ -100,8 +100,7 @@ void sub_145530dd0(void)
                     *(uint64_u *)v31 = v34;
                     *(uint64_u *)v33 = 0;
                     if (v32 != NULL) {
-                        v35 = v32->f0x10_32;
-                        v32->f0x10_32 = v35 - 1;
+                        v35 = atomic_add32((uint64_t)&v32->f0x10_32, 0xffffffff);
                         if (v35 == 1) {
                             VCALL(v32, 0)(v32, 1, v34, v21);
                         }
@@ -135,8 +134,7 @@ void sub_145530dd0(void)
                         v12 = v14;
                         v13 = v38;
                     } else {
-                        v46 = v44->f0x10_32;
-                        v44->f0x10_32 = v46 - 1;
+                        v46 = atomic_add32((uint64_t)&v44->f0x10_32, 0xffffffff);
                         if (v46 != 1) {
                             v12 = v14;
                             v13 = v38;
@@ -160,8 +158,7 @@ void sub_145530dd0(void)
             *(uint8_t *)(v48 + v49) = 128;
             v50 = *(ptr_u *)((v48 << 4) + v49 + 24);
             if (v50 != NULL) {
-                v51 = v50->f0x10_32;
-                v50->f0x10_32 = v51 - 1;
+                v51 = atomic_add32((uint64_t)&v50->f0x10_32, 0xffffffff);
                 if (v51 == 1) {
                     VCALL(v50, 0)(v50, 1);
                     v2 = *(ptr_u *)&g_1492510c0;

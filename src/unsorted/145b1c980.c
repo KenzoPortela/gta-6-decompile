@@ -10,7 +10,7 @@ void sub_145b1c980(void)
     uint32_t local_c;
 
     if (*(uint8_t *)&g_1479f7820 == 0) {
-        sub_1455dd264(&local_c);
+        sub_1455dd264();
         sub_145b1c9c0(&g_1479f7830, __noarg, local_c);
         *(uint8_t *)&g_1479f7820 = 1;
     }

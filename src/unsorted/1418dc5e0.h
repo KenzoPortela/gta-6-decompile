@@ -16,8 +16,6 @@ extern "C" {
 #define s_1418ddb70_39 s_140034e90_1
 #define s_1418dd2f0_35 s_14008e810_0
 #define s_1418ddb70_32 s_14008e810_0
-#define s_1418dcf00_0 s_1401774e0_36
-#define s_1418dda50_0 s_1401774e0_36
 #define s_1418dd9f0_1 s_140463520_32
 #define s_1418ddb70_36 s_140463520_32
 #define s_1418ddb70_37 s_140463520_32
@@ -130,6 +128,8 @@ struct s_1418ddb70_35 {
     };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1418ddb70_35) == 88, "");
+#define s_1418dcf00_0 class_1463ca1c0
+#define s_1418dda50_0 class_1463ca1c0
 #define s_1418dc860_0 class_1466dcaa0
 #define s_1418dc910_0 class_1466dcaa0
 #define s_1418dc940_0 class_1466dcaa0

@@ -7,8 +7,9 @@
 
 void sub_141fc4180(struct s_141fc4180_0 *a1, uint8_t a2, float a3)
 {
-    uint32_t v1, v2, v3, v5, v9, v10, v11, v13;
-    float v4, v6, v7, v8, v12, v14, v15;
+    uint32_t v1, v2, v3, v5, v9, v10, v11, v14;
+    float v4, v6, v7, v8, v13, v15, v16;
+    bool v12;
 
     if (a2 != 0) {
         a1->f0xc_32 = 0;
@@ -53,19 +54,20 @@ void sub_141fc4180(struct s_141fc4180_0 *a1, uint8_t a2, float a3)
         a1->f0x18_32 = 0;
         return;
     }
-    if (a3 == 0.0f) {
+    v12 = f32_unordered(a3, 0.0f);
+    if (!f32_lessgreater(a3, 0.0f) && !v12) {
         a1->f0x18_32 = 0;
         return;
     }
-    v12 = a3 * 1000.0f;
-    v13 = (uint32_t)sub_144dc06c0(v10);
-    if (((v13 == 0) | (!f32_lessgreater(v12, 0.0f) & !f32_unordered(v12, 0.0f))) != 0) {
-        v14 = 0.0f;
+    v13 = a3 * 1000.0f;
+    v14 = (uint32_t)sub_144dc06c0(v10);
+    if (((v14 == 0) | (!f32_lessgreater(v13, 0.0f) & !f32_unordered(v13, 0.0f))) != 0) {
+        v15 = 0.0f;
     } else {
-        v15 = (float)(int64_t)(uint64_t)v13 / v12;
-        v14 = as_f32((uint32_t)~(int32_t)-(int32_t)(v15 < 0.0f) & as_u32(f32_min_x86(1.0f, v15)));
+        v16 = (float)(int64_t)(uint64_t)v14 / v13;
+        v15 = as_f32((uint32_t)~(int32_t)-(int32_t)(v16 < 0.0f) & as_u32(f32_min_x86(1.0f, v16)));
     }
-    v8 = f32_min_x86(a1->f0x18_f32, 1.0f - v14);
+    v8 = f32_min_x86(a1->f0x18_f32, 1.0f - v15);
     a1->f0x18_f32 = v8;
     return;
 }

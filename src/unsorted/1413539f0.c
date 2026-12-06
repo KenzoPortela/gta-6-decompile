@@ -3,10 +3,10 @@
 #include "unsorted/1413539f0.h"
 #include "unsorted/140aa0f90.h"
 
-float sub_1413539f0(struct s_1413539f0_0 *a1, float a2, float a3, float a4, uint32_t a5, uint32_t a6, uint64_t a7, uint64_t a8)
+void sub_1413539f0(struct s_1413539f0_0 *a1, float a2, float a3, float a4, uint32_t a5, uint32_t a6, uint64_t a7, uint64_t a8)
 {
     void *v1;
-    float v2, v4, v5, v7, v8, v9, v10, v11, v12, v13, v14;
+    float v2, v4, v5, v7, v8, v9, v10, v11;
     struct s_1413539f0_32 *v3;
     bool v6;
 
@@ -18,53 +18,50 @@ float sub_1413539f0(struct s_1413539f0_0 *a1, float a2, float a3, float a4, uint
     v6 = v3 != NULL;
     if (v6) {
         if (a4 > v5 * v3->f0x8_f32) {
-            return v4;
+            return;
         }
         if (v4 > v3->f0xc_f32 * a1->f0x24_f32) {
-            return v4;
+            return;
         }
-        v7 = a1->f0x10_f32;
-        if (v7 > a3) {
-            return v7;
+        if (a1->f0x10_f32 > a3) {
+            return;
         }
-        v8 = as_f32(v3->f0x0_32);
+        v7 = as_f32(v3->f0x0_32);
     } else {
         if (a4 > v5) {
-            return v4;
+            return;
         }
         if (v4 > a1->f0x24_f32) {
-            return v4;
+            return;
         }
-        v9 = a1->f0x10_f32;
-        if (v9 > a3) {
-            return v9;
+        if (a1->f0x10_f32 > a3) {
+            return;
         }
-        v8 = 1.0f;
+        v7 = 1.0f;
     }
-    v10 = v8 * a1->f0x14_f32;
-    if (a3 > v10) {
-        return v10;
+    if (a3 > v7 * a1->f0x14_f32) {
+        return;
     }
-    v11 = a1->f0x1c_f32;
+    v8 = a1->f0x1c_f32;
     if (!(a1->f0x18_f32 > a2)) {
         if (v6) {
-            v12 = v3->f0x4_f32;
+            v9 = v3->f0x4_f32;
         } else {
-            v12 = 1.0f;
+            v9 = 1.0f;
         }
-        if (!(a2 > v12 * v11)) {
-            return v11;
+        if (!(a2 > v9 * v8)) {
+            return;
         }
     }
+    v10 = v8 * v2;
     if (v6) {
-        v13 = v3->f0x4_f32;
+        v11 = v3->f0x4_f32;
     } else {
-        v13 = 1.0f;
+        v11 = 1.0f;
     }
-    v14 = v11 * v2 * v13;
-    if (!(v14 >= a2)) {
-        return v14;
+    if (!(v10 * v11 >= a2)) {
+        return;
     }
     *(uint8_t *)v1 = 1;
-    return v14;
+    return;
 }

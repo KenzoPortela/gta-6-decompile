@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1437f49d0.h"
 
-double sub_1437f49d0(struct s_1437f49d0_0 *a1, float a2, float a3, struct s_1437f49d0_3 *a4)
+void sub_1437f49d0(struct s_1437f49d0_0 *a1, float a2, float a3, struct s_1437f49d0_3 *a4)
 {
     uint64_t v1;
     float v2, v3;
@@ -26,5 +26,5 @@ double sub_1437f49d0(struct s_1437f49d0_0 *a1, float a2, float a3, struct s_1437
         v1 = a1->f0x48_64;
     }
     a4->f0x44_64 = v1;
-    return as_f64(v1);
+    return;
 }

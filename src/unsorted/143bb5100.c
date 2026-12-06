@@ -42,9 +42,9 @@ void sub_143bb5100(struct s_143bb5100_0 *a1, struct s_143bb5100_1 *a2, struct s_
     struct s_143bb5100_37 *v7;
     uint64_t v8, v14, v19, v20, v24, v29, v30, v32;
     struct s_143bb5100_38 *v9;
-    uint8_t v10, v11, v15, v17, v18, v21, v25, v26, v31;
+    uint8_t v10, v11, v15, v16, v18, v21, v25, v26, v31;
     struct s_143bb5100_39 *v13;
-    void *v16, *v23, *v27, *v28;
+    void *v17, *v23, *v27, *v28;
     struct s_144fdb1c0_1 *v22;
     struct s_143bb5100_41 *v34;
     struct s_143bb5100_42 *v36;
@@ -73,17 +73,17 @@ void sub_143bb5100(struct s_143bb5100_0 *a1, struct s_143bb5100_1 *a2, struct s_
                 v13 = (struct s_143bb5100_39 *)sub_144da10f0(v12);
                 v14 = sub_140560d50(v9->f0x8_64);
                 v15 = (a1->f0x175_8 & 0xf7) | ((uint8_t)v14 << 3);
+                v16 = v15;
                 a1->f0x175_8 = v15;
-                v16 = *(ptr_u *)(v13->f0x668_64 + 32);
-                if (v16 == NULL) {
-                    v17 = v15;
+                v17 = *(ptr_u *)(v13->f0x668_64 + 32);
+                if (v17 == NULL) {
                     v18 = 0;
                 } else {
-                    v19 = VCALL(v16, 161)(v16, v15);
-                    v17 = a1->f0x175_8;
+                    v19 = VCALL(v17, 161)(v17, v15);
+                    v16 = a1->f0x175_8;
                     v18 = (uint8_t)v19 << 7;
                 }
-                a1->f0x175_8 = (v17 & 0x7f) | v18;
+                a1->f0x175_8 = (v16 & 0x7f) | v18;
                 v11 = v10 & 0xfe;
             }
             if ((v11 & 4) != 0) {
@@ -125,9 +125,9 @@ void sub_143bb5100(struct s_143bb5100_0 *a1, struct s_143bb5100_1 *a2, struct s_
         a1->f0x175_8 = (a1->f0x175_8 & 0xfe) | (uint8_t)v29;
         v30 = sub_1454bf6c0(v2->f0x8_64, 0);
         v31 = (a1->f0x175_8 & 0xfd) | ((uint8_t)v30 << 1);
+        v25 = v31;
         a1->f0x175_8 = v31;
         v32 = sub_145538b80(v28);
-        v25 = v31;
         v26 = (uint8_t)v32 << 2;
         v27 = (void *)a1 + 373;
     }

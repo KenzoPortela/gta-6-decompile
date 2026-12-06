@@ -16,15 +16,15 @@ struct class_1464a4f80 *class_1464a4f80::deleting_dtor(uint32_t a2)
     struct s_1450cb0e0_0 *v1;
     struct s_145d72e40_32 *v2;
 
-    this->vt = ((struct class_1464a4f80_vtbl *)((void *)&g_1464a4a60));
+    this->vt = (void *)&g_1464a4a60;
     v1 = (struct s_1450cb0e0_0 *)this->f0x980_64;
     if (v1 != NULL) {
-        sub_1450cb0e0(v1, ((char *)((void *)this)) + 2432);
+        sub_1450cb0e0(v1, (void *)this + 2432);
     }
     this->f0x980_64 = 0;
     ((struct class_146488ca0 *)((struct class_146488ca0 *)this))->dtor();
     if (a2 != 0) {
-        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a9b3f48));
+        v2 = *(ptr_u *)&g_14a9b3f48;
         sub_1455060a0(v2, this);
         if (v2->f0x18_64 != 0) {
             sub_140189080(v2, this);

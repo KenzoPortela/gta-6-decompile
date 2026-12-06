@@ -40,7 +40,9 @@ uint64_t sub_140e0cbf0(struct s_140e0cbf0_0 *a1, void *a2, void *a3, float a4)
         v11 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v9 >> 17) & 0x1f) << 3));
         if (v11 == NULL) goto continue_b11;
         v12 = *(uint32_u *)(v11->f0x28_64 + (v10 << 2));
-        if (((v12 >> 17) & 0x3ff) != v9 >> 22 || (v13 = v11->f0x30_32, (v12 & v13) != v13)) goto continue_b11;
+        if (((v12 >> 17) & 0x3ff) != v9 >> 22) goto continue_b11;
+        v13 = v11->f0x30_32;
+        if ((v12 & v13) != v13) goto continue_b11;
         v14 = (void *)v11->f0x0_64;
         if (v14 == NULL) goto continue_b11;
         v15 = v14 + (uint32_t)v10 * v11->f0x8_32;

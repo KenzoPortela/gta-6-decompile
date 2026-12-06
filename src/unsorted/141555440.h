@@ -70,7 +70,7 @@ extern uint8_t g_149fed7b8[];
 
 uint64_t sub_141555510(struct class_146698710 *a1);
 void sub_141555670(struct s_141555670_0 *a1, uint64_t a2, void *a3, uint8_t a4);
-int8_t sub_141555680(struct s_141555680_0 *a1, uint64_t a2, void *a3, uint64_t a4, uint8_t a5);
+void sub_141555680(struct s_141555680_0 *a1, uint64_t a2, void *a3, uint64_t a4, uint8_t a5);
 void *sub_1415556a0(void);
 void *sub_141555700(void);
 

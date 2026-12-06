@@ -3,10 +3,10 @@
 #include "unsorted/1450c9750.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140003c30.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14000aa70.h"
 #include "unsorted/1400bdef0.h"
 #include "unsorted/14019bd10.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/140203f50.h"
 #include "unsorted/1402e5390.h"
 #include "unsorted/1404732d0.h"
@@ -40,7 +40,7 @@ uint64_t sub_1450c9750(uint64_t a1, uint64_t a2)
         if (v2 != (uint64_t)class_146511430__vf144) {
             v3 = ((fn_t)v2)(v1, 1);
         } else {
-            v3 = class_146511430__vf144((struct class_146511430 *)v1);
+            v3 = class_146511430__vf144((struct class_146511430 *)v1, 0);
         }
     } else {
         v3 = class_1461f7650__vf144((struct class_1461f7650 *)v1, 1);

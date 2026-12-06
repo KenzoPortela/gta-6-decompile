@@ -28,7 +28,7 @@ struct s_1456f5a70_0;
 void sub_1456f5860(struct class_14654ceb0 *a1);
 void sub_1456f5950(uint64_t a1, uint16_t a2);
 void sub_1456f59a0(struct class_14654ceb0 *a1);
-void class_14654d870__vf10(uint64_t a1, uint32_t a2, uint64_t a3, uint32_t a4, uint64_t a5);
+int32_t class_14654d870__vf10(uint64_t a1, uint32_t a2, uint64_t a3, uint32_t a4, uint64_t a5);
 uint64_t sub_1456f5a10(void);
 int32_t sub_1456f5a20(struct s_140bc5c60_1 *a1, uint32_t a2, uint64_t a3, uint32_t a4);
 void sub_1456f5a70(struct s_1456f5a70_0 *a1);

@@ -75,7 +75,7 @@ _Static_assert(sizeof(struct class_1462f5c60) == 408, "");
 #define FD_FIELDS_class_1462f5d30 FD_FIELDS_class_146209118
 struct class_1462f5d30 { union { struct class_1462f5d30_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1462f5d30 
 #ifdef __cplusplus
-void vf10();
+uint64_t vf10();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1462f5d30) == 408, "");
@@ -90,33 +90,35 @@ _Static_assert(sizeof(struct s_1427d9bf0_0) == 40, "");
 struct class_1462f5c60;
 struct class_1462f5d30;
 struct class_1462f5e00;
+struct class_14659e650;
 struct s_140026960_0;
 struct s_1427d9bf0_0;
 struct s_140026960_0;
 
 extern const uint8_t g_1462f5d30[];
 extern uint32_t g_146919cf8;
+extern uint64_t g_146919d68;
 extern uint32_t g_146919d98;
 extern uint8_t g_1478af7f0[];
 extern uint32_t g_1478af7f4;
 extern uint64_t g_1478af7f8;
 extern uint32_t g_1478af800;
 
-void sub_1427d9ad0(uint64_t a1, struct class_1462f5d30 *a2);
+uint64_t sub_1427d9ad0(uint64_t a1, struct class_1462f5d30 *a2);
 struct class_1462f5d30 *sub_1427d9b10(struct class_1462f5d30 *a1, uint32_t a2);
 int8_t sub_1427d9b60(uint64_t a1, void *a2);
-void sub_1427d9ba0(uint64_t a1, void *a2);
-void sub_1427d9bc0(struct s_1427d9bc0_0 *a1);
+void *sub_1427d9ba0(uint64_t a1, void *a2);
+uint64_t sub_1427d9bc0(struct s_1427d9bc0_0 *a1);
 __regs_t sub_1427d9bf0(struct s_1427d9bf0_0 *a1);
-void sub_1427d9c70(struct s_1427d9c70_0 *a1);
-void class_1462f5d30__vf24(void);
-void class_1462f5c60__vf19(void);
+uint64_t sub_1427d9c70(struct s_1427d9c70_0 *a1);
+struct class_14659e650 *class_1462f5d30__vf24(void);
+uint64_t class_1462f5c60__vf19(void);
 void sub_1427d9d90(void *a1);
 uint64_t class_1462f1720__vf33(uint64_t a1, uint64_t a2);
 void sub_1427d9e60(void);
-void class_1462f5e00__vf2(uint64_t a1, void *a2);
+void *class_1462f5e00__vf2(uint64_t a1, void *a2);
 void sub_1427d9f50(void *a1);
-void sub_1427d9f60(void);
+struct class_1462f5d30 *sub_1427d9f60(void);
 void sub_1427d9fb0(uint64_t a1, struct class_1462f5d30 *a2);
 
 #ifdef __cplusplus

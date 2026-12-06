@@ -9,16 +9,16 @@
 #include "unsorted/1417f52e0.h"
 #include "unsorted/1445f2b90.h"
 
-void class_14663e7d0::vf12(struct s_14041fc70_0 *a2, void *a3, void *a4, uint64_t a5, uint8_t a6)
+uint64_t class_14663e7d0::vf12(struct s_14041fc70_0 *a2, void *a3, void *a4, uint64_t a5, uint8_t a6)
 {
     struct s_140d04b00_32 *v1;
     void *v2;
     struct s_140d04b00_33 *v3;
     uint32_t v4, v8;
-    struct s_140d04b00_34 *v5, *v9;
-    uint64_t v6;
+    struct s_140d04b00_34 *v5, *v10;
+    uint64_t v6, v9;
     struct s_140d04b00_36 *v7;
-    uint8_t v10;
+    uint8_t v11;
     uint8_t local_48[16];
 
     v1 = (struct s_140d04b00_32 *)this->f0x28_64;
@@ -35,9 +35,9 @@ void class_14663e7d0::vf12(struct s_14041fc70_0 *a2, void *a3, void *a4, uint64_
         v5 = NULL;
     }
     if (v6 == (uint64_t)v5) {
-        sub_1417f52e0(((struct s_1400262f0_0 *)(local_48)), 1000, ((struct class_146634c98 *)(*(uint64_u *)(v3->f0x10_64 + 536))));
+        sub_1417f52e0(local_48, 1000, *(uint64_u *)(v3->f0x10_64 + 536));
         sub_1445fbc10(v3, local_48);
-        v7 = ((struct s_1402bd670_32 *)(*(ptr_u *)&local_48[8]));
+        v7 = *(ptr_u *)&local_48[8];
         v8 = v7->f0x18_32;
         v7->f0x18_32 = v8 - 1;
         if (v8 == 1) {
@@ -45,12 +45,12 @@ void class_14663e7d0::vf12(struct s_14041fc70_0 *a2, void *a3, void *a4, uint64_
         }
     }
 L_b2:
-    VCALL(v2, 14)(v2, local_48, a2);
+    v9 = VCALL(v2, 14)(v2, local_48, a2);
     if (*(uint8_t *)local_48 == 1) {
-        v9 = (struct s_140d04b00_34 *)a2->f0x10_64;
-        v10 = a6;
-        VCALL(v9, 13)(v9, 0);
-        VCALL(v2, 13)(v2, a2, a3, a4, v10);
+        v10 = (struct s_140d04b00_34 *)a2->f0x10_64;
+        v11 = a6;
+        VCALL(v10, 13)(v10, 0);
+        v9 = VCALL(v2, 13)(v2, a2, a3, a4, v11);
     }
-    return;
+    return v9;
 }

@@ -10,7 +10,7 @@ struct class_1465f5050 *class_1465f5050::deleting_dtor(uint32_t a2)
 {
     ((struct class_1465f4c40 *)((struct class_1465f4c40 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 232);
     }
     return this;
 }

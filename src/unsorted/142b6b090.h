@@ -95,7 +95,7 @@ uint64_t sub_142b6b0d0(struct s_142b6b0d0_0 *a1, uint8_t a2, void *a3);
 void sub_142b6b280(struct s_142b6b280_0 *a1, uint8_t a2);
 void sub_142b6bb50(void *a1);
 int32_t sub_142b6bba0(struct s_142b6bba0_0 *a1, struct s_142b6bba0_1 *a2, struct s_142b6bba0_2 *a3);
-uint64_t sub_142b6c0c0(struct s_142b6c0c0_0 *a1, struct s_142b6c0c0_1 *a2);
+void sub_142b6c0c0(struct s_142b6c0c0_0 *a1, struct s_142b6c0c0_1 *a2);
 void sub_142b6c1f0(void *a1, uint32_t a2, void *a3);
 
 #ifdef __cplusplus

@@ -4,7 +4,7 @@
 #include "unsorted/140494cd0.h"
 #include "unsorted/14076bde0.h"
 
-void sub_145c9ba40(struct s_145c9ba40_0 *a1, struct s_145c9ba40_1 *a2)
+uint64_t sub_145c9ba40(struct s_145c9ba40_0 *a1, struct s_145c9ba40_1 *a2)
 {
     uint64_t rax;
     uint32_t v1, v5;
@@ -25,11 +25,11 @@ void sub_145c9ba40(struct s_145c9ba40_0 *a1, struct s_145c9ba40_1 *a2)
                 v3 = v2;
                 v4 = v3 | 1;
                 a1->f0x35_8 = v4;
-                sub_14076c100((void *)a1 - 344, 512); return;
+                return sub_14076c100((void *)a1 - 344, 512);
             }
             v4 = v2 | 5;
             a1->f0x35_8 = v4;
-            sub_14076c100((void *)a1 - 344, 512); return;
+            return sub_14076c100((void *)a1 - 344, 512);
         }
         v5 = a2->f0x8_32;
         a1->f0x2c_32 = v5;
@@ -42,5 +42,5 @@ void sub_145c9ba40(struct s_145c9ba40_0 *a1, struct s_145c9ba40_1 *a2)
     v3 = a1->f0x35_8;
     v4 = v3 | 1;
     a1->f0x35_8 = v4;
-    sub_14076c100((void *)a1 - 344, 512); return;
+    return sub_14076c100((void *)a1 - 344, 512);
 }

@@ -12,7 +12,7 @@
 struct s_1403d5470_0 *sub_1403d5470(struct s_1403d5470_0 *a1, struct s_1403d5470_1 *a2)
 {
     int32_t v1;
-    uint64_t v2, v5, v7, v9, v10, v11;
+    uint64_t v2, v5, v7, v9, v10, v11, v12;
     void *v3;
     uint32_t v4, v6;
     struct s_1403d5590_0 *v8;
@@ -53,13 +53,14 @@ struct s_1403d5470_0 *sub_1403d5470(struct s_1403d5470_0 *a1, struct s_1403d5470
         }
         a1->f0x4_32 = v1;
         if (v1 >= 1) {
-            v10 = 0;
+            v10 = (uint64_t)(uint32_t)v1 << 4;
             v11 = 0;
+            v12 = 0;
             do {
-                sub_1403d55b0(a1->f0x8_64 + v11, a2->f0x10_64 + v10);
-                v10 = v10 + 16;
-                v11 = v11 + 12;
-            } while ((uint64_t)(uint32_t)v1 << 4 != v10);
+                sub_1403d55b0(a1->f0x8_64 + v12, a2->f0x10_64 + v11);
+                v11 = v11 + 16;
+                v12 = v12 + 12;
+            } while (v10 != v11);
         }
     }
     return a1;

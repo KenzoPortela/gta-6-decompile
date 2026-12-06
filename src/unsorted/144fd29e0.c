@@ -110,23 +110,21 @@ void sub_144fd2be0(struct s_144fd2c60_0 *a1, void *a2, void *a3)
     sub_144fd2c60(a1, a2, a3); return;
 }
 
-uint64_t sub_144fd2bf0(void *a1, uint32_t a2, void *a3)
+void sub_144fd2bf0(void *a1, uint32_t a2, void *a3)
 {
     void *v1, *v2;
     struct s_144fd2bf0_32 *v3;
-    uint64_t v4;
 
     v1 = *(ptr_u *)(a3 != NULL ? (uint64_t)a3 + 56 : (uint64_t)&g_1475e7598);
     v2 = a1 + ((a2 >> 16) & 0x3ff) * *(uint32_u *)&g_1475e7000;
     v3 = *(ptr_u *)&g_148759d00;
     if (v3->f0x18_8 != 0) {
-        v4 = VCALL(v3, 24)(v3, 1, v2, v1, 0);
+        VCALL(v3, 24)(v3, 1, v2, v1, 0);
     } else {
         *(uint128_u *)v2 = *(uint128_u *)v1;
         *(uint128_u *)(v2 + 16) = *(uint128_u *)(v1 + 16);
-        v4 = 2576;
     }
-    return v4;
+    return;
 }
 
 void sub_144fd2c60(struct s_144fd2c60_0 *a1, void *a2, void *a3)

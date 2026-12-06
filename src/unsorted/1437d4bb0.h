@@ -18,8 +18,8 @@ struct s_1437d4bb0_0;
 struct class_146529330;
 struct s_1400016d0_33;
 
-void sub_1437d4bb0(struct s_1437d4bb0_0 *a1);
-void sub_1437d4bd0(struct s_1437d4bd0_0 *a1, struct s_1437d4bd0_1 *a2, void *a3);
+uint64_t sub_1437d4bb0(struct s_1437d4bb0_0 *a1);
+uint64_t sub_1437d4bd0(struct s_1437d4bd0_0 *a1, struct s_1437d4bd0_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

@@ -27,7 +27,7 @@ int8_t class_1464efbb0::vf4(struct s_14004dc20_0 *a2)
     if ((uint8_t)sub_144e72530(v2) != 0) {
         v3 = (struct s_14372e510_33 *)sub_144fc0920(v2);
         if (v3 != NULL) {
-            v4 = (struct s_14372e510_34 *)sub_140113b30(v3->f0x14_32, ((void *)(v3->f0x18_64)));
+            v4 = (struct s_14372e510_34 *)sub_140113b30(v3->f0x14_32, v3->f0x18_64);
             if (v4 != NULL) {
                 v5 = (struct s_14372e510_35 *)sub_144e59150(v4->f0x9c_32);
                 return (v5->f0x2b_8 & 8) >> 3;

@@ -5,12 +5,12 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_140b73590_1 s_1400016d0_33
 #define s_140b73520_0 s_1400b2bd0_32
+#define s_140b73520_32 s_1401d85a0_36
 #define s_140b73590_0 s_1404c2bb0_0
 #define s_140b73b00_0 s_1404c2bb0_0
 #define s_140b73b90_0 s_1404c2bb0_0
 #define s_140b73590_37 s_1404c2bb0_32
 #define s_140b73590_35 s_1404c2bb0_34
-#define s_140b73520_32 s_140a48150_34
 #define s_140b73410_0 s_1401af390_1
 #define s_140b73410_32 s_1407494e0_37
 #define s_140b734e0_32 s_140115030_32
@@ -54,7 +54,7 @@ int8_t sub_140b733e0(uint32_t a1, struct s_140b73410_0 *a2);
 int8_t sub_140b73410(struct s_140b73410_0 *a1);
 int32_t sub_140b734e0(uint32_t a1, uint32_t a2);
 int32_t sub_140b73520(struct s_140b73520_0 *a1, uint32_t a2);
-uint64_t sub_140b73590(struct s_140b73590_0 *a1, struct s_140b73590_1 *a2);
+void sub_140b73590(struct s_140b73590_0 *a1, struct s_140b73590_1 *a2);
 void sub_140b73b00(struct s_140b73b00_0 *a1, struct s_1452c44c0_0 *a2);
 void sub_140b73b90(struct s_140b73b90_0 *a1, struct s_1452c44c0_0 *a2);
 

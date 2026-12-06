@@ -19,7 +19,7 @@ uint128_t class_14653e240::vf32(struct s_1403c84d0_38 *a2, struct s_14002cd70_0 
     sub_1401a67d0(this, 0.0);
     sub_141235fd0(this);
     if ((uint8_t)(*(uint8_t *)a4 - 2) < 3) {
-        *(v256_u *)(((char *)((void *)this)) + 2496) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)this + 2496) = v256(0, 0, 0, 0);
         return 0;
     }
     v1 = this->f0x688_64;
@@ -27,15 +27,15 @@ uint128_t class_14653e240::vf32(struct s_1403c84d0_38 *a2, struct s_14002cd70_0 
         local_20 = v1;
     } else {
         if (a3 != NULL) {
-            sub_144e43930(a3, ((struct s_14016a100_0 *)(&local_20)));
+            sub_144e43930(a3, &local_20);
             sub_1412364d0(this, local_20, 0, (__clobbered_r9 & 0xffffffffffffff00) | 1);
-            *(v256_u *)(((char *)((void *)this)) + 2496) = v256(0, 0, 0, 0);
+            *(v256_u *)((void *)this + 2496) = v256(0, 0, 0, 0);
             return 0;
         }
         v2 = 0xffffffff00000000;
         local_20 = v2;
     }
     sub_1412364d0(this, local_20, 0, (__clobbered_r9 & 0xffffffffffffff00) | 1);
-    *(v256_u *)(((char *)((void *)this)) + 2496) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 2496) = v256(0, 0, 0, 0);
     return 0;
 }

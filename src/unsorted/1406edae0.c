@@ -29,7 +29,7 @@ void sub_1406edae0(void)
     *(uint32_u *)&g_149f36124 = (uint32_t)sub_1406edb20();
     *(uint8_t *)&g_1493f3640 = 1;
     *(uint8_t *)&g_14999b0f8 = 1;
-    v1 = sub_14537b370();
+    v1 = ((uint64_t (*)(FD_ANYARGS))sub_14537b370)(1);
     v2 = *(ptr_u *)&g_1493f35d8;
     v2->f0x488_64 = v1;
     sub_1406edbe0(v2); return;

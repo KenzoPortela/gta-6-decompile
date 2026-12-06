@@ -12,7 +12,6 @@ extern "C" {
 #define s_141c99740_38 s_14041e7b0_33
 #define s_141c99740_39 s_1400095e0_32
 #define s_141c99740_40 s_140061300_0
-#define s_141c99740_41 s_141c99740_16
 
 struct s_141c99740_16 {
     uint16_t f0x0_16;

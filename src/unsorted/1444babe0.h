@@ -27,8 +27,8 @@ struct s_1444bacb0_0;
 
 extern const uint8_t g_146623740[];
 
-uint64_t sub_1444babe0(void *a1, uint64_t a2, uint64_t a3, uint32_t a4, uint64_t a5, uint32_t a6, uint32_t a7);
-uint64_t sub_1444bacb0(struct s_1444bacb0_0 *a1, void *a2, uint32_t a3, void *a4);
+void sub_1444babe0(void *a1, uint64_t a2, uint64_t a3, uint32_t a4, uint64_t a5, uint32_t a6, uint32_t a7);
+void sub_1444bacb0(struct s_1444bacb0_0 *a1, void *a2, uint32_t a3, void *a4);
 
 #ifdef __cplusplus
 }

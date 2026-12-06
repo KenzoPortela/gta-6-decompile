@@ -17,7 +17,7 @@ void sub_144fb4270(struct s_144fb4270_0 *a1, uint32_t a2)
     return;
 }
 
-int32_t sub_144fb42b0(void *a1, uint32_t a2)
+void sub_144fb42b0(void *a1, uint64_t a2)
 {
-    return a2;
+    return;
 }

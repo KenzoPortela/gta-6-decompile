@@ -18,7 +18,9 @@ int32_t vf5(struct s_140086830_43 *a2); struct class_14650ea70 * ctor();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14650ea70) == 24, "");
 
-void sub_14378d830(void);
+struct class_14650ea70;
+
+struct class_14650ea70 *sub_14378d830(void);
 
 #ifdef __cplusplus
 }

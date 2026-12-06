@@ -7,7 +7,7 @@
 #include "unsorted/1418324e0.h"
 #include "unsorted/144eda0b0.h"
 
-void class_146660a50::vf31()
+uint64_t class_146660a50::vf31()
 {
     struct s_14210b3e0_33 *v1;
     uint8_t v2;
@@ -19,5 +19,5 @@ void class_146660a50::vf31()
             v1->f0xf28_8 = (v2 & 0xfb) | ((this->f0x33c_8 << 2) & 4);
         }
     }
-    ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31(); return;
+    return ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31();
 }

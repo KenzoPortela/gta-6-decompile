@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14010afa0.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140032130.h"
 #include "unsorted/14003ef50.h"
 #include "unsorted/140052c00.h"
@@ -17,11 +17,12 @@ void sub_14010afa0(struct s_14010afa0_0 *a1, struct s_14010afa0_1 *a2, uint128_t
 {
     uint64_t v1, v7, v11, v12;
     int32_t v2;
-    uint8_t v3, v13;
+    uint8_t v3, v13, v14;
     void *v4, *v10;
     uint128_t v5;
     uint32_t v6, v9;
     struct s_14010afa0_32 *v8;
+    uint16_t v15;
 
     v1 = (uint64_t)((uint32_t)*(uint8_t *)&g_14abbe8d0 << 1) * 3 + 1;
     v2 = 0xff000000;
@@ -55,10 +56,10 @@ void sub_14010afa0(struct s_14010afa0_0 *a1, struct s_14010afa0_1 *a2, uint128_t
         a1->f0x68_64 = (uint64_t)a4;
         a1->f0x70_64 = (uint64_t)a1 + 168;
         if (a2 != NULL) {
-            v13 = a1->f0x32_8 + 1;
-            a1->f0x32_8 = v13;
-            *(ptr_u *)((void *)a1 + ((uint64_t)v13 << 3) + 48) = a2;
-            a2->f0x8_16 = a2->f0x8_16 + 1;
+            v13 = atomic_add8((uint64_t)&a1->f0x32_8, 1);
+            v14 = v13 + 1;
+            *(ptr_u *)((void *)a1 + ((uint64_t)v14 << 3) + 48) = a2;
+            v15 = atomic_add16((uint64_t)&a2->f0x8_16, 1);
         }
         sub_1450f6bb0((void *)a1 + 40); return;
     continue_14010b007:

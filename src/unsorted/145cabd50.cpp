@@ -13,7 +13,7 @@ void sub_145cabd50(void *a1)
     v1 = (struct class_1461ece20 *)sub_144f97130(112);
     if (v1 != NULL) {
         ((struct class_1461e0340 *)((struct class_1461e0340 *)v1))->ctor_2();
-        v1->vt = ((struct class_1461ece20_vtbl *)((void *)&g_1461ece20));
+        v1->vt = (void *)&g_1461ece20;
     }
     *(ptr_u *)a1 = v1;
     return;

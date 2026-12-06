@@ -15,7 +15,7 @@ int32_t class_1463b0020::vf1()
         if ((this->f0x70_8 & 0x10) != 0) {
             return 0;
         }
-        if ((uint8_t)sub_145311e80(((struct s_1401013c0_1 *)(((char *)((void *)this)) + 48))) != 0) {
+        if ((uint8_t)sub_145311e80((void *)this + 48) != 0) {
             return 0;
         }
         v1 = 6;

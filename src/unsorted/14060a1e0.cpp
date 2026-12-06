@@ -27,7 +27,7 @@ void class_14667b160::dtor()
     v1 = (struct s_14060a210_32 *)this->f0x130_64;
     if (v1 != NULL) {
         sub_1401086f0(((void *)(v1->f0x50_64)));
-        sub_144d9c130(((uint64_t)(v1)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 112);
         this->f0x130_64 = 0;
     }
     v2 = this->f0x138_64;
@@ -40,5 +40,5 @@ void class_14667b160::dtor()
         sub_144d9c130(v3);
     }
     this->f0x148_64 = 0;
-    class_14667b510__dtor((struct class_14667b510 *)this); return;
+    ((struct class_14667b510 *)((struct class_14667b510 *)this))->dtor(); return;
 }

@@ -49,7 +49,7 @@ extern uint64_t g_1468ee148;
 void sub_1426441d0(uint64_t a1, struct s_1426441d0_1 *a2);
 int32_t sub_142644290(struct s_142644290_0 *a1);
 struct class_14659e650 *sub_1426443b0(void);
-void sub_1426443c0(uint64_t a1, struct s_142644290_0 *a2);
+int32_t sub_1426443c0(uint64_t a1, struct s_142644290_0 *a2);
 
 #ifdef __cplusplus
 }

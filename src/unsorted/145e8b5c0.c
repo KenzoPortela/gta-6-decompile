@@ -27,7 +27,7 @@ __regs_t sub_145e8b5c0(struct s_145e8b5c0_0 *a1, uint32_t a2, uint32_t a3)
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   xmm0);
     }
-    v1 = (struct s_145e8b5c0_32 *)((uint64_t (*)(FD_ANYARGS))sub_140d35050)(local_30,   &xmm0);
+    v1 = (struct s_145e8b5c0_32 *)sub_140d35050(local_30,   &xmm0);
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   xmm0);
     }

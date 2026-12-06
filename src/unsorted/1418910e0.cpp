@@ -16,37 +16,42 @@
 #include "unsorted/144faa920.h"
 #include "unsorted/144fb8950.h"
 
-void class_1465379f0::vf31()
+uint64_t class_1465379f0::vf31()
 {
     struct s_1418910e0_32 *v1;
     struct class_146372020 *v2;
     struct s_144fb8950_0 *v3;
     struct s_1418910e0_33 *v4;
-    uint32_t v5, v7;
-    struct s_1418910e0_34 *v6;
+    uint64_t v5;
+    uint32_t v6, v8;
+    struct s_1418910e0_34 *v7;
 
     v1 = (struct s_1418910e0_32 *)this->f0x10_64;
     v2 = (struct class_146372020 *)sub_14148f230(v1, 1);
     if (v2 != NULL) {
         v3 = (struct s_144fb8950_0 *)sub_144fab120(v1->f0x9c_32);
-        if (v3 != NULL) {
+        if (v3 == NULL) {
+            v2 = (struct class_146372020 *)v3;
+        } else {
             v4 = (struct s_1418910e0_33 *)sub_144fb8950(v3);
-            ((struct class_146372020 *)(v2))->vf1(((uint64_t)(sub_14122b490(((void *)(v4->f0x8_64)), v4->f0x10_16, 2))));
+            v5 = sub_14122b490(v4->f0x8_64, v4->f0x10_16, 2);
+            ((struct class_146372020 *)(v2))->vf1(v5);
+            v2 = (struct class_146372020 *)v5;
         }
     }
     if (this->f0x1d0_8 != 1) {
-        return;
+        return (uint64_t)v2;
     }
-    v5 = v1->f0x9c_32;
-    v6 = (struct s_1418910e0_34 *)sub_144d9f7c0(v5);
-    if (v6 == NULL) {
-        sub_1439acd50(v1); return;
+    v6 = v1->f0x9c_32;
+    v7 = (struct s_1418910e0_34 *)sub_144d9f7c0(v6);
+    if (v7 == NULL) {
+        return sub_1439acd50(v1);
     }
-    if ((uint8_t)sub_144eada70(v6->f0x14_32, v6->f0x40_8, 4) != 0 || v6->f0x16f0_32 == 0xb283e4e4) {
-        v7 = *(uint32_u *)(sub_144e59150(v5) + 104);
-        if (v7 == 1 || v7 == 6) {
-            return;
+    if ((uint8_t)sub_144eada70(v7->f0x14_32, v7->f0x40_8, 4) != 0 || v7->f0x16f0_32 == 0xb283e4e4) {
+        v8 = *(uint32_u *)(sub_144e59150(v6) + 104);
+        if (v8 == 1 || v8 == 6) {
+            return v8;
         }
     }
-    sub_1439acd50(v1); return;
+    return sub_1439acd50(v1);
 }

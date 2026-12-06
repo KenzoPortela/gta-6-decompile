@@ -106,7 +106,7 @@ void sub_140a809d0(struct s_140a809d0_0 *a1, struct s_140a809d0_1 *a2);
 int8_t sub_140a80ce0(void);
 struct s_140a80cf0_0 *sub_140a80cf0(struct s_140a80cf0_0 *a1);
 struct s_140a80d10_0 *sub_140a80d10(struct s_140a80d10_0 *a1, struct s_140a80d10_1 *a2);
-int32_t sub_140a80d50(struct s_140a80d50_0 *a1);
+void sub_140a80d50(struct s_140a80d50_0 *a1);
 int32_t sub_140a80dc0(void *a1, struct s_140a80dc0_1 *a2, uint64_t a3, uint32_t a4, uint64_t a5);
 int8_t sub_140a80ec0(struct s_140a80ec0_0 *a1);
 void sub_140a80f00(struct s_140a80cf0_0 *a1, uint32_t a2);

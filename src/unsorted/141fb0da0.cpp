@@ -24,7 +24,7 @@ int32_t class_1465f6400::sub_141fb0da0()
     if (v3 == NULL) {
         v4 = 1;
     } else {
-        sub_14012f050(((struct s_1400554e0_0 *)(&local_28)), v3->f0x18_32);
+        sub_14012f050(&local_28, v3->f0x18_32);
         v5 = (struct s_141fb0da0_35 *)sub_14012f060(local_28);
         if (v5 == NULL) {
             v4 = 1;

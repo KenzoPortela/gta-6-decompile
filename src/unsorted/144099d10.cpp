@@ -10,9 +10,9 @@ int8_t class_1465a2ca0::vf4(struct s_140067900_33 *a2)
 {
     uint16_t v1;
     void *v2, *v3;
-    uint64_t v4, v5;
+    uint64_t v4, v5, v6;
 
-    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(((struct s_1402fe490_32 *)(a2))) == 0) {
+    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(a2) == 0) {
         return 0;
     }
     v1 = this->f0x20_16;
@@ -27,15 +27,16 @@ int8_t class_1465a2ca0::vf4(struct s_140067900_33 *a2)
     if (*(uint8_t *)v2 != *(uint8_t *)v3) {
         return 0;
     }
-    v4 = 0;
+    v4 = (uint64_t)v1 - 1;
+    v5 = 0;
     for (;;) {
-        if ((uint64_t)v1 - 1 == v4) {
-            v5 = v1;
+        if (v4 == v5) {
+            v6 = v1;
             break;
         }
-        v5 = v4 + 1;
-        if (*(uint8_t *)(((char *)(v2)) + v4 + 1) != *(uint8_t *)(((char *)(v3)) + v4 + 1)) break;
-        v4 = v5;
+        v6 = v5 + 1;
+        if (*(uint8_t *)(v2 + v5 + 1) != *(uint8_t *)(v3 + v5 + 1)) break;
+        v5 = v6;
     }
-    return v5 >= v1;
+    return v6 >= v1;
 }

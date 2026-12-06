@@ -85,7 +85,8 @@ float sub_145762f50(struct s_145762f50_0 *a1)
     uint32_t v1;
     struct s_145762f50_32 *v2;
     struct s_145100b00_0 *v3;
-    uint128_t v4, v5, v6, v7;
+    uint128_t v4, v5, v7, v8;
+    float v6;
 
     if (a1 == NULL) {
         v1 = 0;
@@ -99,10 +100,11 @@ float sub_145762f50(struct s_145762f50_0 *a1)
                 v1 = 0;
             } else {
                 v4 = sub_145100b40(v3);
-                ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(v3,   &v5);
-                ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(v3,   &v6);
-                ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(a1,   &v7);
-                v1 = as_u32((as_f32((uint32_t)v7) - as_f32((uint32_t)v6)) / (as_f32((uint32_t)v4) - as_f32((uint32_t)v5)));
+                sub_145100b00(v3,   &v5);
+                v6 = as_f32((uint32_t)v4) - as_f32((uint32_t)v5);
+                sub_145100b00(v3,   &v7);
+                sub_145100b00(a1,   &v8);
+                v1 = as_u32((as_f32((uint32_t)v8) - as_f32((uint32_t)v7)) / v6);
             }
         }
     }

@@ -32,7 +32,7 @@ void sub_143d390a0(struct s_143d390a0_0 *a1, int32_t a2)
     } else {
         v6 = v4;
         for (;;) {
-            if ((uint16_t)VCALL(a1, 129)(a1, (uint32_t)v6)   != 0xffff) break;
+            if (((uint16_t (*)(FD_ANYARGS))VCALL(a1, 129))(a1, (uint32_t)v6)   != 0xffff) break;
             v7 = (uint32_t)v6 + 1;
             if (v5 == (uint16_t)v7) {
                 return;

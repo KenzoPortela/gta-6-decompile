@@ -62,7 +62,7 @@ struct class_146650170;
 
 extern const uint8_t g_1465bb000[];
 
-void sub_141672710(struct class_1465bfbc0 *a1);
+uint64_t sub_141672710(struct class_1465bfbc0 *a1);
 void sub_141672870(struct class_1465bfbc0 *a1, uint32_t a2);
 __regs_t sub_141672a70(struct class_146647d40 *a1, uint64_t a2, int32_t a3, uint64_t a4);
 uint128_t sub_141672a90(struct class_146650170 *a1, uint128_t a2);

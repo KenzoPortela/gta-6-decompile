@@ -91,9 +91,9 @@ float sub_143531040(struct s_143531040_0 *a1, struct s_143531040_1 *a2, struct s
 void sub_1435311a0(struct s_14117c1a0_0 *a1, void *a2, uint32_t a3, uint8_t a4);
 void sub_1435311e0(void *a1, uint64_t a2, uint8_t a3);
 void sub_143531210(struct s_14117c1a0_0 *a1, uint32_t a2, void *a3);
-void sub_143531260(struct s_14117c1a0_0 *a1, struct s_143531260_1 *a2);
+uint64_t sub_143531260(struct s_14117c1a0_0 *a1, struct s_143531260_1 *a2);
 uint64_t sub_1435312c0(struct s_14117c1a0_0 *a1, void *a2);
-void sub_143531310(struct s_14117c1a0_0 *a1, void *a2, uint64_t a3);
+void sub_143531310(struct s_14117c1a0_0 *a1, void *a2);
 void *sub_143531340(uint32_t a1);
 void sub_143531390(struct s_143531390_0 *a1);
 uint64_t sub_1435314d0(uint32_t a1, uint32_t a2);

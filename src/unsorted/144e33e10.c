@@ -42,9 +42,8 @@ void sub_144e33e10(struct s_144e33e10_0 *a1, struct s_144e33e10_1 *a2, uint64_t 
             v7 = (void *)a1->f0x12198_64;
             v8 = *(uint32_u *)v7;
             for (;;) {
-                v9 = *(uint32_u *)v7;
+                v9 = atomic_cas32((uint64_t)v7, (uint32_t)v8, (uint32_t)(v8 + 0x4000000));
                 v10 = (uint32_t)v8 == v9;
-                *(uint32_u *)v7 = v10 ? (uint32_t)(v8 + 0x4000000) : v9;
                 v11 = v10 ? (uint64_t)(uint32_t)v8 : (uint64_t)v9;
                 if ((uint32_t)v8 != (uint32_t)v11) {
                     v8 = v11;
@@ -55,9 +54,8 @@ void sub_144e33e10(struct s_144e33e10_0 *a1, struct s_144e33e10_1 *a2, uint64_t 
             ((fn_t)a4)(v5, (uint64_t)v5, a1->f0x122c8_64);
             v12 = *(uint32_u *)v7;
             for (;;) {
-                v13 = *(uint32_u *)v7;
+                v13 = atomic_cas32((uint64_t)v7, (uint32_t)v12, (uint32_t)(v12 + 0xfffffffffc000000));
                 v14 = (uint32_t)v12 == v13;
-                *(uint32_u *)v7 = v14 ? (uint32_t)(v12 + 0xfffffffffc000000) : v13;
                 v15 = v14 ? (uint64_t)(uint32_t)v12 : (uint64_t)v13;
                 if ((uint32_t)v12 != (uint32_t)v15) {
                     v12 = v15;

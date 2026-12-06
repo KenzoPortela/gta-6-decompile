@@ -3,7 +3,7 @@
 #include "unsorted/145aace60.h"
 #include "unsorted/141d1f530.h"
 
-uint128_t sub_145aace60(struct s_145aace60_0 *a1)
+void sub_145aace60(struct s_145aace60_0 *a1)
 {
     void *v1, *v2;
     uint128_t v3, v4;
@@ -31,5 +31,5 @@ uint128_t sub_145aace60(struct s_145aace60_0 *a1)
     *(uint64_u *)((void *)a1 + 0x28c20) = 0;
     *(uint64_u *)((void *)a1 + 0x28c28) = 0x3f800000;
     a1->f0x2bce9_8 = 0;
-    return 0;
+    return;
 }

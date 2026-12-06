@@ -7,15 +7,16 @@
 
 void sub_145863760(struct s_145863760_0 *a1, struct s_1458637d0_1 *a2)
 {
-    uint32_t v1;
-    void *v2;
+    uint32_t v1, v2;
+    void *v3;
 
     v1 = a1->f0x34_32;
     if (v1 == a1->f0x30_32) {
         return;
     }
-    a1->f0x34_32 = v1 + 1;
-    v2 = (void *)a1 + ((uint64_t)v1 << 4);
-    *(uint64_u *)(v2 + 64) = 0;
-    sub_1458637d0(v2 + 56, a2); return;
+    v2 = v1 + 1;
+    a1->f0x34_32 = v2;
+    v3 = (void *)a1 + ((uint64_t)v1 << 4);
+    *(uint64_u *)(v3 + 64) = 0;
+    sub_1458637d0(v3 + 56, a2, (uint8_t)v2); return;
 }

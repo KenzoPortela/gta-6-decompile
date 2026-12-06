@@ -18,16 +18,13 @@ void *sub_14521e1f0(uint32_t a1)
     return (void *)(v1 != 0 ? v1 + 112 : v1);
 }
 
-uint128_t sub_14521e210(void *a1, void *a2)
+void sub_14521e210(void *a1, void *a2)
 {
-    uint128_t v1;
-
     *(uint128_t *)a2 = *(uint128_t *)(a1 + 16);
     *(uint128_t *)(a2 + 16) = *(uint128_t *)(a1 + 32);
     *(uint128_t *)(a2 + 32) = *(uint128_t *)(a1 + 48);
-    v1 = *(uint128_t *)(a1 + 64);
-    *(uint128_t *)(a2 + 48) = v1;
-    return v1;
+    *(uint128_t *)(a2 + 48) = *(uint128_t *)(a1 + 64);
+    return;
 }
 
 void sub_14521e240(struct s_14521e240_0 *a1, void *a2, uint64_t a3)

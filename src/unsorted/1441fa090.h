@@ -48,7 +48,7 @@ void sub_1441fa090(uint8_t a1, struct s_14546b690_1 *a2, struct s_14546b690_1 *a
 void *sub_1441fa160(void);
 void sub_1441fa1f0(struct s_1441fa1f0_0 *a1, uint8_t a2, struct s_14546b690_1 *a3, struct s_14546b690_1 *a4, uint64_t a5, uint64_t a6, uint32_t a7, uint32_t a8, uint8_t a9, uint8_t a10, uint8_t a11);
 void sub_1441fa410(void);
-int8_t sub_1441fa430(struct s_1441fa430_0 *a1);
+void sub_1441fa430(struct s_1441fa430_0 *a1);
 void sub_1441fa450(struct s_14546b690_1 *a1, struct s_14546b690_1 *a2, void *a3, void *a4, uint32_t a5, uint8_t a6, uint8_t a7, uint8_t a8);
 void sub_1441fa4f0(struct s_1441fa4f0_0 *a1, struct s_14546b690_1 *a2, struct s_14546b690_1 *a3, void *a4, uint64_t a5, uint32_t a6, uint8_t a7, uint8_t a8, uint8_t a9);
 

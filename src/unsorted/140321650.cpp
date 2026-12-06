@@ -8,7 +8,7 @@
 #include "unsorted/1451db0e0.h"
 #include "unsorted/1451db5b0.h"
 
-void class_1465c7250::vf5(struct s_140001440_32 *a2)
+uint64_t class_1465c7250::vf5(struct s_140001440_32 *a2)
 {
     uint128_t v1;
 
@@ -18,10 +18,10 @@ void class_1465c7250::vf5(struct s_140001440_32 *a2)
     sub_140321710(a2->f0x9c_32, 0xc2b8f20d, as_f32((uint32_t)v1) > 0.1f);
     sub_140321710(a2->f0x9c_32, 0x965993e1, this->f0x29_8);
     sub_140321710(a2->f0x9c_32, 0x28a7b42e, this->f0x2a_8);
-    sub_140321710(a2->f0x9c_32, 0xc7913050, this->f0x2b_8); return;
+    return sub_140321710(a2->f0x9c_32, 0xc7913050, this->f0x2b_8);
 }
 
-void sub_140321710(uint32_t a1, uint32_t a2, uint8_t a3)
+uint64_t sub_140321710(uint32_t a1, uint32_t a2, uint8_t a3)
 {
     uint64_t v1;
     uint8_t local_9;
@@ -29,7 +29,7 @@ void sub_140321710(uint32_t a1, uint32_t a2, uint8_t a3)
     local_9 = a3;
     v1 = sub_144e6ea40(a1);
     if (v1 != 0) {
-        sub_140264ac0(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v1))))), a2, &local_9, 2);
+        v1 = sub_140264ac0(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v1))))), a2, &local_9, 2);
     }
-    return;
+    return v1;
 }

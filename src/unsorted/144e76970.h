@@ -14,17 +14,20 @@ extern "C" {
 #define s_144e76a70_33 s_1400f0c20_2
 #define s_144e76a70_35 s_1400f0c20_2
 #define s_144e76ae0_0 s_1400f0c20_2
+#define s_144e76ae0_16 s_1400f0c20_2
 #define s_144e76ae0_32 s_1400f0c20_2
 #define s_144e76ae0_33 s_1400f0c20_2
 #define s_144e76b10_1 s_1400f0c20_2
+#define s_144e76b10_32 s_1400f0c20_2
+#define s_144e76b10_33 s_1400f0c20_2
 #define s_144e76b10_34 s_1400f0c20_2
 #define s_144e76ba0_1 s_1400f0c20_2
 #define s_144e76bd0_1 s_1400f0c20_2
+#define s_144e76bd0_16 s_1400f0c20_2
 #define s_144e76bd0_32 s_1400f0c20_2
-#define s_144e76bd0_33 s_1400f0c20_2
+#define s_144e76c80_32 s_1400f0c20_2
 #define s_144e76970_33 s_1400f0c60_2
 #define s_144e76ba0_0 s_1400f0c60_2
-#define s_144e76b10_33 s_14002eb40_36
 #define s_144e76d70_32 s_144e76c40_0
 #define s_144e76e00_0 s_144e76c40_0
 #define s_144e76e90_32 s_140014c20_0
@@ -56,26 +59,6 @@ struct s_144e76a70_37 {
     uint64_t f0x10_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_144e76a70_37) == 24, "");
-struct s_144e76b10_32 {
-    uint8_t _pad_0x0[8];
-    uint64_t f0x8_64;
-    uint8_t _pad_0x10[16];
-    uint64_t f0x20_64;
-    uint64_t f0x28_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_144e76b10_32) == 48, "");
-struct s_144e76bd0_16 {
-    uint64_t f0x0_64;
-    uint64_t f0x8_64;
-    uint64_t f0x10_64;
-    uint64_t f0x18_64;
-    uint8_t _pad_0x20[32];
-    uint64_t f0x40_64;
-    uint64_t f0x48_64;
-    uint64_t f0x50_64;
-    uint64_t f0x58_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_144e76bd0_16) == 96, "");
 struct s_144e76c40_0 {
     uint64_t f0x0_64;
     uint64_t f0x8_64;
@@ -85,11 +68,6 @@ struct s_144e76c40_0 {
     uint64_t f0x20_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_144e76c40_0) == 40, "");
-struct s_144e76c80_32 {
-    uint8_t _pad_0x0[8];
-    uint64_t f0x8_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_144e76c80_32) == 16, "");
 struct s_144e76e90_0 {
     uint64_t f0x0_64;
     uint32_t f0x8_32;
@@ -108,7 +86,7 @@ struct s_1400f0c20_2;
 struct s_1400f0c60_2;
 struct s_1400f0c20_2;
 struct s_1400f0c20_2;
-struct s_144e76bd0_16;
+struct s_1400f0c20_2;
 struct s_144e76c40_0;
 struct s_1400f0530_1;
 struct s_140053f70_0;

@@ -30,7 +30,7 @@ uint128_t sub_141090a90(void *a1, struct s_1452206a0_0 *a2)
     }
     if ((uint8_t)sub_141090b40(a2, *(uint8_t *)&local_28[16]) != 0) {
         v2 = (struct s_141090a90_32 *)sub_144eb0860();
-        if (sub_140d9b440(((struct class_1465b6020 *)(sub_145073c10()))) != 0 && (int8_t)v2->f0x154_8 <= -1) {
+        if (sub_140d9b440(sub_145073c10()) != 0 && (int8_t)v2->f0x154_8 <= -1) {
             local_2c = as_u32(f32_round_floor(v2->f0x104_f32 * 100.0f) * 0.01f);
         }
     }

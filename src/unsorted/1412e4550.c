@@ -45,7 +45,7 @@ void sub_1412e4590(struct s_1412e4590_0 *a1, void *a2)
     if (v5 == NULL) {
         return;
     }
-    if ((uint32_t)VCALL(v5, 6)(v5)   != 16) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v5, 6))(v5)   != 16) {
         return;
     }
     v4 = v5->f0x108_64;

@@ -65,8 +65,8 @@ uint64_t sub_141171fe0(void)
             v10 = v12;
         }
         v11 = v11 + 1;
-        if (v11 >= (uint32_t)v6) break;
         v9 = v9 + 24;
+        if (v11 >= (uint32_t)v6) break;
     }
     return (uint64_t)v1;
 }

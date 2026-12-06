@@ -4,7 +4,7 @@
 #include "unsorted/140006c10.h"
 #include "unsorted/14046a0c0.h"
 
-void sub_140d2d510(struct s_140d2d510_0 *a1, int32_t a2, uint64_t a3, void *a4, uint64_t a5, uint64_t a6)
+void *sub_140d2d510(struct s_140d2d510_0 *a1, int32_t a2, uint64_t a3, void *a4, uint64_t a5, uint64_t a6)
 {
     void *v1, *v3, *v7;
     struct s_140d2d510_32 *v2;
@@ -87,5 +87,5 @@ void sub_140d2d510(struct s_140d2d510_0 *a1, int32_t a2, uint64_t a3, void *a4, 
     v68 = v_select32x4(v_sub32x4(0, v65), v66, v64);
     *(uint128_t *)a4 = v_shuffle32x4(v_fmul32x4(v_fadd32x4(v_fmuladd32x4(v48, v_shuffle32x4(v50, v50, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v50, v50, 2, 0, 5, 7), v47)), v_fmuladd32x4(v52, v50, v42)), v_select32x4(v_eq32x4(v60 & u128(0x200000002, 0x200000002), 0), v67, v67 ^ u128(0x8000000080000000, 0x8000000080000000))), v_select32x4(v_eq32x4(v_sub32x4(v60, v_eq32x4(v59, v59)) & u128(0x200000002, 0x200000002), 0), v68, v68 ^ u128(0x8000000080000000, 0x8000000080000000)), 0, 1, 2, 7);
     *(uint128_t *)v3 = v_fmul32x4(v55, *(uint128_u *)v1);
-    return;
+    return v1;
 }

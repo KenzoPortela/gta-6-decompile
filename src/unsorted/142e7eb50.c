@@ -19,7 +19,10 @@ void sub_142e7eb50(uint32_t a1)
     v1 = *(ptr_u *)&g_14abbe2e8;
     v2 = a1 & 0x1ffff;
     v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));
-    if ((~v3 & v1->f0x30_32) == 0 && (v3 & 0x7fe0000) == (a1 & 0xfffe0000)) {
+    if ((~v3 & v1->f0x30_32) != 0) {
+        return;
+    }
+    if ((v3 & 0x7fe0000) == (a1 & 0xfffe0000)) {
         v4 = (void *)v1->f0x0_64;
         if (v4 != NULL) {
             v5 = sub_144e29d60(*(uint32_u *)(v4 + v2 * v1->f0x8_32 + 156));

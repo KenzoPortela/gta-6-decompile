@@ -56,7 +56,7 @@ struct s_141d5a950_0;
 struct s_140003340_34;
 struct s_140196e10_32;
 
-int32_t sub_141d5a950(struct s_141d5a950_0 *a1, struct s_141d5a950_1 *a2, uint16_t a3, uint16_t a4, uint8_t a5);
+void sub_141d5a950(struct s_141d5a950_0 *a1, struct s_141d5a950_1 *a2, uint16_t a3, uint16_t a4, uint8_t a5);
 void sub_141d5ab80(struct s_141d5ab80_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

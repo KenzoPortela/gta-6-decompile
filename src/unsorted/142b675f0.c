@@ -8,7 +8,7 @@ struct s_142b67610_0 *sub_142b675f0(struct s_142b67610_0 *a1)
     return a1;
 }
 
-float sub_142b67610(struct s_142b67610_0 *a1)
+void sub_142b67610(struct s_142b67610_0 *a1)
 {
     a1->f0x0_8 = 0;
     a1->f0x8_64 = 0;
@@ -33,5 +33,5 @@ float sub_142b67610(struct s_142b67610_0 *a1)
     *(uint64_u *)((void *)a1 + 184) = 0;
     a1->f0x94_32 = 0;
     a1->f0xc0_32 = 0x3e800000;
-    return 1.0f;
+    return;
 }

@@ -25,7 +25,7 @@ void sub_1426733e0(void *a1, void *a2, float a3)
     *(uint128_t *)&local_58[16] = *(uint128_t *)a2;
     *(float_u *)&local_58[52] = a3;
     *(uint32_u *)&local_58[48] = 1;
-    sub_141c2afe0(local_58, 1);
+    sub_141c2afe0(local_58, 1, __noarg);
     v1 = *(ptr_u *)&local_58[40];
     if (v1 != NULL) {
         sub_1450cb0e0(v1, &local_58[40]);

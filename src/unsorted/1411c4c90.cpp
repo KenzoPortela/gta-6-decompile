@@ -16,10 +16,10 @@ int8_t class_1465ff2c0::vf4(struct s_14004dc20_0 *a2)
     struct s_1411c4c90_32 *v2;
     struct s_1411c4c90_33 *v3;
     struct s_1411c4c90_34 *v4;
-    uint64_t v5, v8;
+    uint64_t v5, v8, v9;
     void *v7;
-    uint8_t v9;
-    bool v10;
+    uint8_t v10;
+    bool v11;
 
     v1 = this->f0x10_32;
     if (v1 == 0) {
@@ -46,19 +46,20 @@ int8_t class_1465ff2c0::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v7 = (void *)v2->f0x8_64;
-    v8 = 0;
-    v9 = v6;
+    v8 = ((uint64_t)v6 << 2) - 4;
+    v9 = 0;
+    v10 = v6;
     for (;;) {
-        v10 = *(uint32_u *)(((char *)(v7)) + v8) == (uint32_t)v5;
-        v9 = v10;
-        if (v10) {
-            return v9;
+        v11 = *(uint32_u *)(v7 + v9) == (uint32_t)v5;
+        v10 = v11;
+        if (v11) {
+            return v10;
         }
-        if (((uint64_t)v6 << 2) - 4 != v8) {
-            v8 = v8 + 4;
+        if (v8 != v9) {
+            v9 = v9 + 4;
         } else {
             break;
         }
     }
-    return v9;
+    return v10;
 }

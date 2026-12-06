@@ -27,7 +27,7 @@ int8_t sub_140575630(struct s_140575630_0 *a1)
         } while (v2 < v3);
     }
     v6 = a1->f0xa8_32;
-    if (__builtin_expect(!!(v6 < 1), 1)) {
+    if (v6 < 1) {
         return 0;
     }
     v7 = 0;

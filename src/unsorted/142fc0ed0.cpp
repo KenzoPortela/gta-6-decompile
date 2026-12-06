@@ -17,7 +17,7 @@ void class_1463b5390::vf41()
         v1 = (struct s_141167c60_0 *)sub_14134d000(this);
         if (v1 != NULL) {
             if ((uint32_t)sub_1415a17b0(v1) == 0) {
-                sub_1415a1570(v1, ((struct s_14003aff0_32 *)(sub_141167c60(v1))), 1, 0);
+                sub_1415a1570(v1, sub_141167c60(v1), 1, 0);
             }
         }
     }

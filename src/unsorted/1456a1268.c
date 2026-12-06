@@ -6,16 +6,16 @@ void sub_1456a1268(void *a1, void *a2, uint32_t a3)
 {
     uint128_t ymm9h;
     uint128_t ymm11h;
-    uint128_t v1, v2, v3, v4, v5, v6, v8, v9, v10, v11, v12, v13;
-    void *v7;
+    void *v1;
+    uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13;
     uint64_t v14;
     v256_t v15, v16, v17, v18, v19;
 
-    __unknown("unlifted vpermd",   a3,   0,   ymm9h,   0,   &v1,   &v2);
-    __unknown("unlifted vpermd",   0,   1,   0,   ymm11h,   &v3,   &v4);
-    v5 = v4;
-    v6 = v3;
-    v7 = a2 + 96;
+    v1 = a2 + 96;
+    __unknown("unlifted vpermd",   a3,   0,   ymm9h,   0,   &v2,   &v3);
+    __unknown("unlifted vpermd",   0,   1,   0,   ymm11h,   &v4,   &v5);
+    v6 = v5;
+    v7 = v4;
     v8 = 0;
     v9 = 0;
     v10 = 0;
@@ -24,16 +24,16 @@ void sub_1456a1268(void *a1, void *a2, uint32_t a3)
     v13 = 0;
     v14 = 65;
     do {
-        v15 = concat256_128(v6, v5);
-        v16 = v_eq32x8(v15, concat256_128(v1, v2));
-        v17 = v_add32x8(v15, concat256_128(v3, v4));
-        v18 = or256(concat256_128(v9, v8), and256(*(v256_u *)v7, v16));
-        v10 = v10 | (*(uint128_u *)(v7 + 32) & trunc128_256(v16));
-        v19 = or256(concat256_128(v12, v11), and256(*(v256_u *)(v7 + 48), v16));
-        v13 = v13 | (*(uint128_u *)(v7 + 80) & trunc128_256(v16));
-        v5 = trunc128_256(v17);
-        v6 = extract128_256(v17, 128);
-        v7 = v7 + 96;
+        v15 = concat256_128(v7, v6);
+        v16 = v_eq32x8(v15, concat256_128(v2, v3));
+        v17 = v_add32x8(v15, concat256_128(v4, v5));
+        v18 = or256(concat256_128(v9, v8), and256(*(v256_u *)v1, v16));
+        v10 = v10 | (*(uint128_u *)(v1 + 32) & trunc128_256(v16));
+        v19 = or256(concat256_128(v12, v11), and256(*(v256_u *)(v1 + 48), v16));
+        v13 = v13 | (*(uint128_u *)(v1 + 80) & trunc128_256(v16));
+        v6 = trunc128_256(v17);
+        v7 = extract128_256(v17, 128);
+        v1 = v1 + 96;
         v8 = trunc128_256(v18);
         v9 = extract128_256(v18, 128);
         v11 = trunc128_256(v19);

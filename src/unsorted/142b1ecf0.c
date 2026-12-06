@@ -23,7 +23,7 @@ void sub_142b1ecf0(uint32_t a1, uint128_t a2)
         if (!(1e-6f >= f32_max_x86(as_f32((uint32_t)(insert128(a2, as_u32(v2), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000))), v2))) {
             v3 = (void *)v1->f0xb0_64;
             sub_140f3d340(local_2c);
-            if ((uint8_t)VCALL(v3, 0)(v3, local_2c, 1e-6f)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 0))(v3, local_2c, 1e-6f)   == 0) {
                 VCALL(v3, 14)(v3, f32_to_i32_trunc(as_f32((uint32_t)a2)));
             }
         }

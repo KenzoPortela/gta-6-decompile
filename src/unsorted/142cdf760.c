@@ -7,9 +7,9 @@
 #include "unsorted/141259440.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_142cdf760(struct s_142cdf760_0 *a1)
+uint64_t sub_142cdf760(struct s_142cdf760_0 *a1)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
     uint8_t local_a4[4];
     uint8_t local_a0[114];
 
@@ -22,9 +22,9 @@ void sub_142cdf760(struct s_142cdf760_0 *a1)
     *(uint16_u *)&local_a0[19] = 0;
     *(uint128_u *)&local_a0[24] = 0;
     *(uint64_u *)&local_a0[40] = 0;
-    sub_140a4ab00(v1 + 16, (void *)a1 + 8, 0, local_a0);
+    v2 = sub_140a4ab00(v1 + 16, (void *)a1 + 8, 0, local_a0);
     if (a1->f0x18_64 == 0) {
-        return;
+        return v2;
     }
     *(uint32_u *)local_a0 = 0x2da8d93a;
     *(uint64_u *)&local_a0[96] = 0;
@@ -39,6 +39,6 @@ void sub_142cdf760(struct s_142cdf760_0 *a1)
     }
     *(uint8_t *)&local_a0[113] = 0;
     *(uint64_u *)&local_a0[8] = sub_1411111c0(0x2da8d93a);
-    sub_141261f90(a1->f0x18_64 + 1928, local_a4, local_a0);
-    return;
+    v2 = sub_141261f90(a1->f0x18_64 + 1928, local_a4, local_a0);
+    return v2;
 }

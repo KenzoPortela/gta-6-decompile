@@ -5,7 +5,7 @@
 #include "unsorted/141657570.h"
 #include "unsorted/144d9a260.h"
 
-int32_t sub_141a992b0(struct s_141a992b0_0 *a1)
+void sub_141a992b0(struct s_141a992b0_0 *a1)
 {
     int32_t v1, v6, v7;
     uint32_t v2, v10, v12;
@@ -14,7 +14,6 @@ int32_t sub_141a992b0(struct s_141a992b0_0 *a1)
     struct s_141a992b0_32 *v5;
     int64_t v9;
     struct s_141a992b0_33 *v15, *v16;
-    uint8_t v17;
     uint32_t local_2c;
 
     v1 = a1->f0x4b8_32;
@@ -65,7 +64,7 @@ break_b4:
     v10 = a1->f0x4c0_32;
     if (((v10 != 0) & (v2 != 0)) != 1) {
         a1->f0x4c0_32 = 0;
-        return v2;
+        return;
     }
     v11 = 0;
     v12 = v10;
@@ -76,21 +75,16 @@ break_b4:
         if (v15 != NULL) {
             do {
                 v16 = (struct s_141a992b0_33 *)v15->f0x10_64;
-                sub_144d9c130(v15);
+                sub_144d9c130(v15, 24);
                 v12 = v12 - 1;
                 v15 = v16;
             } while (v15 != NULL);
             v13 = (void *)a1->f0x4b0_64;
-            v15 = v16;
         }
         *(uint64_u *)(v13 + v14) = 0;
         v11 = v11 + 1;
-        v17 = v11 < v2;
-        if ((v17 & (v12 != 0)) == 0) {
-            v2 = ((uint64_t)v15 & 0xffffffffffffff00) | v17;
-            break;
-        }
+        if (((v11 < v2) & (v12 != 0)) == 0) break;
     }
     a1->f0x4c0_32 = 0;
-    return v2;
+    return;
 }

@@ -4,22 +4,19 @@
 #include "unsorted/1401ea900.h"
 #include "unsorted/1408e0b80.h"
 
-float sub_141832e90(struct s_141832e90_0 *a1, uint128_t a2)
+void sub_141832e90(struct s_141832e90_0 *a1, float a2)
 {
-    float v1;
-    uint32_t v2, v3, v4, v5;
+    uint32_t v1, v2, v3;
 
-    if (!(0.0f > as_f32((uint32_t)a2))) {
-        v1 = as_f32((uint32_t)a2) * 1000.0f;
-        v2 = as_u32(v1);
-        v3 = f32_to_i64_trunc(v1);
-        if (a1->f0x130_32 != v3) {
-            a1->f0x130_32 = v3;
+    if (!(0.0f > a2)) {
+        v1 = f32_to_i64_trunc(a2 * 1000.0f);
+        if (a1->f0x130_32 != v1) {
+            a1->f0x130_32 = v1;
         }
         if (a1->f0x278_32 != 0) {
-            v4 = v3 + *(uint32_u *)&g_14a955174;
-            if (a1->f0x118_32 != v4) {
-                a1->f0x118_32 = v4;
+            v2 = v1 + *(uint32_u *)&g_14a955174;
+            if (a1->f0x118_32 != v2) {
+                a1->f0x118_32 = v2;
             }
         }
     } else {
@@ -29,12 +26,11 @@ float sub_141832e90(struct s_141832e90_0 *a1, uint128_t a2)
         if (a1->f0x118_32 != 0) {
             a1->f0x118_32 = 0;
         }
-        v5 = a1->f0x1e0_32;
-        if ((int16_t)v5 >= 0) {
-            a1->f0x1e0_32 = v5 | 0x8000;
-            return 0.0f;
+        v3 = a1->f0x1e0_32;
+        if ((int16_t)v3 >= 0) {
+            a1->f0x1e0_32 = v3 | 0x8000;
+            return;
         }
-        v2 = 0;
     }
-    return as_f32(v2);
+    return;
 }

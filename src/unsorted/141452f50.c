@@ -67,7 +67,7 @@ void sub_141452f50(struct s_141452f50_0 *a1)
 void sub_141453080(struct s_141453080_0 *a1, struct s_141453080_1 *a2)
 {
     uint32_t v1;
-    void *v2, *v3, *v4;
+    void *v2, *v3, *v4, *v5;
 
     if (a2 == NULL) {
         if (a1->f0x12d_8 == 0) {
@@ -80,9 +80,10 @@ void sub_141453080(struct s_141453080_0 *a1, struct s_141453080_1 *a2)
             v2 = (void *)a1 + (uint64_t)v1 * 112;
             v3 = v2 + 348;
             if (*(uint8_t *)v3 == 0) {
+                v4 = v2 + 312;
                 *(uint8_t *)v3 = 1;
-                v4 = (void *)a1->f0x40_64;
-                sub_140cb1f20(v2 + 312, sub_144dd9c70(VCALL(v4, 44)(v4), 0x461e92af)); return;
+                v5 = (void *)a1->f0x40_64;
+                sub_140cb1f20(v4, sub_144dd9c70(VCALL(v5, 44)(v5), 0x461e92af)); return;
             }
         }
     }

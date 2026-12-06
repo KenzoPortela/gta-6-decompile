@@ -11,20 +11,20 @@
 
 int32_t class_1466857a0::vf47()
 {
-    uint64_t v1, v2, v5, v8;
+    uint64_t v1, v2, v5, v6, v9;
     uint32_t v3;
     void *v4;
-    struct s_14585fb10_32 *v6;
-    struct s_14585fb10_33 *v7;
-    struct s_14585fb10_34 *v9;
+    struct s_14585fb10_32 *v7;
+    struct s_14585fb10_33 *v8;
+    struct s_14585fb10_34 *v10;
     uint32_t local_2c;
 
-    if ((uint8_t)this->vt->vf66(this, 0)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf66)(this, 0)   != 0) {
         this->sub_144886160();
     }
     v1 = ((struct class_1466851e0 *)((struct class_1466851e0 *)this))->vf47();
     v2 = this->sub_141b4c060();
-    if ((uint8_t)this->vt->vf66(this, 0)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf66)(this, 0)   != 0) {
         if ((uint32_t)v2 == 0) {
             return v1;
         }
@@ -36,23 +36,24 @@ int32_t class_1466857a0::vf47()
         return v1;
     }
     v4 = (void *)this->f0x418_64;
-    v5 = 0;
+    v5 = (uint64_t)v3 << 3;
+    v6 = 0;
     for (;;) {
-        v6 = ((struct s_14585fb10_32 *)(*(ptr_u *)(((char *)(v4)) + v5)));
-        if (v6 == NULL) goto continue_14585fbdf;
-        v7 = (struct s_14585fb10_33 *)v6->f0x8_64;
-        v8 = v7->f0x10_64;
-        if (v8 == 0) goto continue_14585fbdf;
-        if (v7->f0x8_32 > 16) break;
+        v7 = *(ptr_u *)(v4 + v6);
+        if (v7 == NULL) goto continue_14585fbdf;
+        v8 = (struct s_14585fb10_33 *)v7->f0x8_64;
+        v9 = v8->f0x10_64;
+        if (v9 == 0) goto continue_14585fbdf;
+        if (v8->f0x8_32 > 16) break;
         local_2c = 0x3fffff;
-        v9 = (struct s_14585fb10_34 *)sub_1400bf810(v8, &local_2c, 0);
-        if (v9 == NULL) break;
-        if ((v9->f0x99_8 & 7) != 6) {
+        v10 = (struct s_14585fb10_34 *)sub_1400bf810(v9, &local_2c, 0);
+        if (v10 == NULL) break;
+        if ((v10->f0x99_8 & 7) != 6) {
             return 5;
         }
     continue_14585fbdf:
-        v5 = v5 + 8;
-        if ((uint64_t)v3 << 3 == v5) {
+        v6 = v6 + 8;
+        if (v5 == v6) {
             return v1;
         }
     }

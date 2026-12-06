@@ -78,19 +78,20 @@ int32_t sub_1414a04d0(struct s_1414a04d0_0 *a1, struct s_1414a04d0_1 *a2, uint32
                                     continue_b32:
                                         if (v11 == 0) goto L_b35;
                                     }
-                                    ((struct s_14151ff40_16 * (*)(FD_ANYARGS))sub_14151ff40)(v13,   &v17);
+                                    sub_14151ff40(v13, 255,   &v17);
                                     sub_143080140(a1, v17);
                                 }
                             }
                         L_b35:
                             rdi = a1;
                         }
+                        v18 = ((uint64_t)rdi & 0xffffffffffffff00) | 1;
                         sub_141ca3990(a1, v8, 1, 1);
                         a1->f0xca_8 = a1->f0xca_8 | 0x12;
                         a1->f0xc4_8 = a1->f0xc4_8 | 1;
                         sub_14546c910(a1, 2);
                         a1->f0x200_32 = a3;
-                        return ((uint64_t)rdi & 0xffffffffffffff00) | 1;
+                        return v18;
                     }
                 }
             }

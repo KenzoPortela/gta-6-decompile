@@ -6,8 +6,9 @@
 
 void sub_141f7ea60(uint32_t a1)
 {
-    uint64_t v1, v3;
+    uint64_t v1, v4;
     struct s_141f7ea60_32 *v2;
+    uint8_t v3;
 
     v1 = ((uint64_t)a1 << 3) + (uint64_t)g_14763a738;
     v2 = *(ptr_u *)v1;
@@ -15,7 +16,7 @@ void sub_141f7ea60(uint32_t a1)
         return;
     }
     if (v2->f0x4_32 != 0) {
-        *(uint8_t *)&g_14763a938 = *(uint8_t *)&g_14763a938 - 1;
+        v3 = atomic_add8((uint64_t)&g_14763a938, 255);
         v2 = *(ptr_u *)v1;
         if (v2 == NULL) {
             *(uint64_u *)v1 = 0;
@@ -26,11 +27,11 @@ void sub_141f7ea60(uint32_t a1)
         }
     }
     v2->f0x8_64 = 0;
-    v3 = v2->f0x10_64;
-    if (v3 != 0) {
-        sub_144d9c130(v3);
+    v4 = v2->f0x10_64;
+    if (v4 != 0) {
+        sub_144d9c130(v4);
     }
-    sub_144d9c130(v2);
+    sub_144d9c130(v2, 40);
     *(uint64_u *)v1 = 0;
     return;
 }

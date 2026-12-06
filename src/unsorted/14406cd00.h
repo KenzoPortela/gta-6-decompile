@@ -53,10 +53,10 @@ struct s_14027aab0_32;
 
 extern const uint8_t g_1465a1bd0[];
 
-void sub_14406cd90(void *a1);
+uint64_t sub_14406cd90(void *a1);
 void sub_14406cf50(struct class_1465a04e0 *a1, void *a2);
 void sub_14406d010(struct class_1465a04e0 *a1);
-void sub_14406d090(struct class_1465a04e0 *a1, void *a2);
+int32_t sub_14406d090(struct class_1465a04e0 *a1, void *a2);
 int32_t sub_14406d120(struct class_1465a04e0 *a1, void *a2);
 int32_t sub_14406d200(struct class_1465a04e0 *a1, struct s_14406d200_1 *a2, int32_t a3, uint32_t a4);
 void sub_14406dc10(struct class_1465a04e0 *a1, int32_t a2);

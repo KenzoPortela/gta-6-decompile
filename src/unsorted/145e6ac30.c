@@ -19,7 +19,7 @@ int32_t sub_145e6ac30(struct s_145e6ac30_0 *a1)
     if (a1->f0x30_8 == 4) {
         v2 = (void *)a1->f0x20_64;
         if (v2 != NULL) {
-            if ((uint8_t)VCALL(v2, 16)(v2, &g_149e404e0)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 16))(v2, &g_149e404e0)   != 0) {
                 return 0;
             }
         }

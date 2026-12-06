@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141561490.h"
+#include "unsorted/14072e590.h"
 #include "unsorted/140b21bb0.h"
 #include "unsorted/140b22f70.h"
 
@@ -11,8 +12,7 @@ void sub_141561490(struct s_141561490_0 *a1)
 
     v1 = (struct s_141561490_32 *)a1->f0x1f8_64;
     if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
         }

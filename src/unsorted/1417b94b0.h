@@ -203,8 +203,6 @@ extern uint32_t g_148761094;
 extern uint32_t g_148761098;
 extern uint8_t g_14876109c[];
 extern uint32_t g_1487610a8;
-extern uint8_t g_1487610ac[];
-extern uint8_t g_1487610b0[];
 extern uint8_t g_1487610cc[];
 extern uint8_t g_1487614c8[];
 extern uint64_t g_1487614d0;
@@ -216,7 +214,7 @@ extern uint64_t g_1487615d8;
 
 void sub_1417b9b90(struct class_146404350 *a1);
 void *sub_1417b9c00(uint32_t a1, uint32_t a2);
-void *sub_1417b9ca0(struct class_146404350 *a1);
+void sub_1417b9ca0(struct class_146404350 *a1);
 int8_t sub_1417b9d30(struct class_146404350 *a1);
 void *sub_1417b9e70(struct s_1417b9e70_0 *a1, uint32_t a2);
 float sub_1417ba020(struct class_146404350 *a1);

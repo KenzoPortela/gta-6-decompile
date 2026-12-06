@@ -8,7 +8,7 @@ int32_t class_146629350::vf56()
 {
     ((struct class_146629a40 *)((struct class_146629a40 *)this))->vf56();
     this->f0x6a0_32 = 0;
-    *(uint128_t *)(((char *)((void *)this)) + 1680) = 0;
+    *(uint128_t *)((void *)this + 1680) = 0;
     this->f0x6a4_64 = 0xffffffff;
     return 0xffffffff;
 }

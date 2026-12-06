@@ -201,7 +201,7 @@ void sub_140c48c00(struct s_140c48c00_0 *a1);
 int32_t sub_140c48c60(struct s_140c48c60_0 *a1, struct s_140c48c60_1 *a2, struct s_140c48c60_2 *a3);
 uint64_t sub_140c48d00(void *a1, uint8_t a2);
 int32_t sub_140c48d20(uint32_t a1, struct s_140c48d20_1 *a2, uint8_t a3, uint8_t a4);
-int32_t sub_140c48dd0(struct s_140c48dd0_0 *a1, struct s_140c48dd0_1 *a2, void *a3);
+void sub_140c48dd0(struct s_140c48dd0_0 *a1, struct s_140c48dd0_1 *a2, void *a3);
 void sub_140c4a230(struct s_140c4a230_0 *a1, void *a2);
 
 #ifdef __cplusplus

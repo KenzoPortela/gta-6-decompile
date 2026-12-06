@@ -16,10 +16,10 @@ extern "C" {
 #define s_14050e2b0_42 s_140052c00_37
 #define s_14050e2b0_43 s_1400668b0_32
 #define s_14050e2b0_44 s_140060340_1
-#define s_14050e2b0_45 s_14006bd80_33
+#define s_14050e2b0_45 s_140036d30_32
 #define s_14050e2b0_46 s_1400df830_33
 #define s_14050e2b0_47 s_140032520_53
-#define s_14050e2b0_48 s_1400bf940_32
+#define s_14050e2b0_48 s_1400bf940_16
 
 struct s_14050e2b0_0 {
     uint8_t f0x0_8;

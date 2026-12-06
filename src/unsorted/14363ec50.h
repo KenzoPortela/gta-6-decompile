@@ -34,7 +34,7 @@ struct s_1403b6c00_1;
 extern const uint8_t g_14647e850[];
 extern uint64_t g_146b6fc10;
 
-void sub_14363ec50(void);
+struct class_14647e850 *sub_14363ec50(void);
 void sub_14363ec80(uint64_t a1, struct class_14647e850 *a2);
 struct class_14659e650 *class_14647e850__vf6(void);
 

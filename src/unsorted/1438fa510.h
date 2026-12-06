@@ -81,7 +81,7 @@ struct s_1438fa510_1;
 extern const uint8_t g_14651c7e0[];
 extern const v256_t g_14651d514;
 
-int8_t sub_1438fa510(struct s_1438fa510_0 *a1, struct s_1438fa510_1 *a2);
+void sub_1438fa510(struct s_1438fa510_0 *a1, struct s_1438fa510_1 *a2);
 uint64_t class_14651c7e0__vf15(uint64_t a1, uint64_t a2);
 void sub_1438fcd90(struct class_14651c7e0 *a1);
 void sub_1438fd250(struct class_14651c7e0 *a1);

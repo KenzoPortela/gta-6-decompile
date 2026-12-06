@@ -50,7 +50,7 @@ void sub_145d5d090(void)
     *(uint8_t *)&local_88[26] = v5;
     *(uint32_u *)&local_88[27] = 0;
     *(uint8_t *)&local_88[31] = v6;
-    *(uint64_u *)&g_148767758 = sub_141ae32a0(local_88);
+    *(uint64_u *)&g_148767758 = sub_141ae32a0(local_88, (uint8_t)v9);
     sub_14140f340(local_60);
     v11 = *(ptr_u *)&g_148767750;
     v12 = *(uint8_t *)&g_146b4d718;

@@ -17,7 +17,7 @@ struct class_14666eb90 {
         struct __attribute__((packed)) { uint8_t _at_class_1465304f0_base[256]; struct class_1465304f0 class_1465304f0_base; };
     };
 #ifdef __cplusplus
-int32_t vf27(uint32_t a2, uint32_t a3, uint128_t a4); int32_t vf28(); int32_t vf32(uint32_t a2, uint64_t a3, void *a4); struct class_14666eb90 * ctor(); struct class_14666eb90 * deleting_dtor(uint32_t a2); void vf126(); void vf30(); void vf31(); void vf33();
+int32_t vf27(uint64_t a2, uint64_t a3, uint128_t a4); int32_t vf28(); int32_t vf32(uint32_t a2, uint64_t a3, void *a4); struct class_14666eb90 * ctor(); struct class_14666eb90 * deleting_dtor(uint32_t a2); uint64_t vf126(); uint64_t vf30(); uint64_t vf31(); uint64_t vf33();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14666eb90) == 2936, "");

@@ -33,11 +33,11 @@ void sub_14583c7a0(struct s_140864150_0 *a1)
     sub_140864150(a1, 0); return;
 }
 
-int32_t sub_14583c7b0(struct s_14583c7b0_0 *a1)
+void sub_14583c7b0(struct s_14583c7b0_0 *a1)
 {
     a1->f0x154_64 = 0;
     a1->f0x15c_32 = 0;
     a1->f0x20c_64 = 0;
     a1->f0x214_32 = 0;
-    return 0;
+    return;
 }

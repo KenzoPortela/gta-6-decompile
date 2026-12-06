@@ -16,10 +16,10 @@ int32_t class_1465f7790::vf11(uint64_t a2, struct s_140140740_2 *a3, struct s_14
     v2 = ((struct class_1465f9120 *)((struct class_1465f9120 *)this))->vf11(a2, a3, a4);
     if ((uint32_t)v2 == 0) {
         v3 = this->f0x18_64 + ((uint32_t)this->f0xfc_16 & 0x1ff);
-        v4 = sub_14528e070((uint8_t)*(uint32_u *)v3, ((struct class_1465f9120 *)(this)), a3, a4, v1);
-        sub_144ed3190(((struct class_1465f9850 *)(this)), 0, ((void *)(v4)));
+        v4 = sub_14528e070((uint8_t)*(uint32_u *)v3, this, a3, a4, v1);
+        sub_144ed3190(this, 0, v4);
         if (*(uint8_t *)(v3 + 4) == 0) {
-            sub_140fbe2a0(this, 0, ((char *)((void *)this)) + 256, ((char *)((void *)this)) + 260, ((uint64_t)(((char *)((void *)this)) + 264)), ((uint64_t)(((char *)((void *)this)) + 268)));
+            sub_140fbe2a0(this, 0, (void *)this + 256, (void *)this + 260, (void *)this + 264, (void *)this + 268);
         }
     }
     return v2;

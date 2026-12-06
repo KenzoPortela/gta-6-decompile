@@ -17,19 +17,17 @@ uint64_t sub_141b75e60(struct s_141b75e60_0 *a1, float a2)
     a1->f0xb04_32 = 0;
     v1 = (struct s_141b75e60_32 *)a1->f0xb10_64;
     if (v1 != NULL) {
-        v2 = v1->f0x30_32;
-        v1->f0x30_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
         if (v2 == 1) {
             sub_144e3f350(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 64);
         }
         a1->f0xb10_64 = 0;
     }
     a1->f0xb20_64 = 0;
     v3 = (struct s_141b75e60_33 *)a1->f0xb18_64;
     if (v3 != NULL) {
-        v4 = v3->f0x228_32;
-        v3->f0x228_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x228_32, 0xffffffff);
         if (v4 == 1) {
             v3 = (struct s_141b75e60_33 *)VCALL(v3, 0)(v3, 1);
         }

@@ -27,28 +27,25 @@ void sub_145750940(struct s_145750940_0 *a1, void *a2)
     return;
 }
 
-int8_t sub_145750990(void *a1)
+void sub_145750990(void *a1)
 {
-    uint8_t v1, v2, v4, v6, v7;
-    void *v3, *v5;
+    uint8_t v1, v3, v5;
+    void *v2, *v4;
 
     v1 = *(uint8_t *)(a1 + 4554);
-    v2 = v1;
     if ((v1 & 1) == 0 || *(int8_t *)(a1 + 4553) <= -1) {
-        return v2;
+        return;
     }
-    v3 = a1 + 4184;
-    v4 = *(uint8_t *)v3;
-    v5 = a1 + 4185;
-    v6 = v1 >> 1;
-    v2 = v6;
-    v7 = (v4 == 5) & v6;
-    if ((uint8_t)(v7 != 0 ? (uint32_t)*(uint8_t *)v5 : (uint32_t)v4) == 2) {
-        if (v7 != 0) {
-            *(uint8_t *)v5 = 1;
-            return v6;
+    v2 = a1 + 4184;
+    v3 = *(uint8_t *)v2;
+    v4 = a1 + 4185;
+    v5 = (v3 == 5) & (v1 >> 1);
+    if ((uint8_t)(v5 != 0 ? (uint32_t)*(uint8_t *)v4 : (uint32_t)v3) == 2) {
+        if (v5 != 0) {
+            *(uint8_t *)v4 = 1;
+            return;
         }
-        *(uint8_t *)v3 = 1;
+        *(uint8_t *)v2 = 1;
     }
-    return v2;
+    return;
 }

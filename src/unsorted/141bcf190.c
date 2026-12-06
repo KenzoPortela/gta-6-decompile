@@ -20,7 +20,7 @@ int8_t sub_141bcf190(struct s_141bcf190_0 *a1, uint32_t a2)
         if (((v2 < 0x14a944be1) & (v2 > (uint64_t)&g_14a943e17)) != 1) {
             return 0;
         }
-        sub_145835580(a1, a2);
+        sub_145835580(a1, a2, 224);
     }
     return 1;
 }

@@ -10,7 +10,7 @@
 void sub_140b47ee0(struct class_14651e490 *a1, uint128_t a2)
 {
     void *v1;
-    uint128_t v2, v3, v4, v5;
+    uint128_t v2, v3, v4, v5, v10;
     float v6, v7, v8, v9;
     uint128_t local_98;
     uint8_t local_88[16];
@@ -46,8 +46,9 @@ void sub_140b47ee0(struct class_14651e490 *a1, uint128_t a2)
         v8 = 0.0f;
     }
     v9 = as_f32((uint32_t)a2) * 0.1f * v8;
+    v10 = insert128(a2, as_u32(v9), 0, 32);
     if (v9 > 0.0f) {
-        sub_1406cf720(a1, insert128(a2, as_u32(v9), 0, 32), 0.0f, -1.0f, v8);
+        sub_1406cf720(a1, v10, 0.0f, -1.0f, v8);
     }
     return;
 }

@@ -20,8 +20,8 @@ int8_t class_146616b90::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = (struct s_140b162f0_0 *)sub_144fa1860(v1->f0x9c_32);
         if (v2 != NULL) {
-            v3 = sub_140baa2c0(((struct s_140baa2c0_0 *)(((char *)((void *)v2)) + 5912)));
-            ((void * (*)(FD_ANYARGS))sub_140b162f0)(v2, 52,   &v4);
+            v3 = sub_140baa2c0((void *)v2 + 5912);
+            sub_140b162f0(v2, 52,   &v4);
             return as_f32((uint32_t)v3) > as_f32((uint32_t)v4);
         }
     }

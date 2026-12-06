@@ -85,6 +85,7 @@ struct class_1466322c0;
 struct class_146632340;
 struct class_1466323c0;
 struct class_146632400;
+struct class_14663bde0;
 struct s_141d4ac70_1;
 struct s_140001830_35;
 struct s_1400df830_33;
@@ -113,13 +114,13 @@ extern const uint8_t g_146633d90[];
 extern uint8_t g_146d32350[];
 
 void sub_1457f73c0(struct class_1466315c0 *a1, struct s_1457f73c0_1 *a2);
-void *sub_1457f77b0(void *a1, uint64_t a2);
+void *sub_1457f77b0(void *a1, struct class_14663bde0 *a2);
 struct s_1457f7850_0 *sub_1457f7850(struct s_1457f7850_0 *a1);
 struct s_1457f7c10_0 *sub_1457f7c10(struct s_1457f7c10_0 *a1);
 struct s_1457f7c30_0 *sub_1457f7c30(struct s_1457f7c30_0 *a1, void *a2, struct class_1466315c0 *a3);
-struct s_1457f7ce0_0 *sub_1457f7ce0(struct s_1457f7ce0_0 *a1, uint64_t a2, struct class_146631d80 *a3);
-struct s_1457f7d10_0 *sub_1457f7d10(struct s_1457f7d10_0 *a1, uint64_t a2);
-struct s_1457f7db0_0 *sub_1457f7db0(struct s_1457f7db0_0 *a1, uint64_t a2);
+struct s_1457f7ce0_0 *sub_1457f7ce0(struct s_1457f7ce0_0 *a1, struct class_14663bde0 *a2, struct class_146631d80 *a3);
+struct s_1457f7d10_0 *sub_1457f7d10(struct s_1457f7d10_0 *a1, struct class_14663bde0 *a2);
+struct s_1457f7db0_0 *sub_1457f7db0(struct s_1457f7db0_0 *a1, struct class_14663bde0 *a2);
 
 #ifdef __cplusplus
 }

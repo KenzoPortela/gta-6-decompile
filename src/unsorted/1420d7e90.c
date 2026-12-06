@@ -15,10 +15,10 @@ int32_t sub_1420d7e90(struct class_1465f9580 *a1, uint128_t a2)
     uint64_t rbx;
     uint32_t v1, v2, v3, v4, v9, v11, v12;
     uint16_t v5;
-    void *v6, *v7, *v8, *v13;
-    int32_t v10, v15;
-    uint64_t v14;
-    struct s_1420d7e90_32 *v16;
+    void *v6, *v7, *v8, *v13, *v14;
+    int32_t v10, v17;
+    uint64_t v15, v16;
+    struct s_1420d7e90_32 *v18;
     uint8_t local_168[256];
     uint8_t local_68[16];
 
@@ -64,14 +64,16 @@ int32_t sub_1420d7e90(struct class_1465f9580 *a1, uint128_t a2)
         return 1;
     }
     v13 = *(ptr_u *)&local_68[8];
-    v14 = 0;
+    v14 = (void *)a1 + 296;
+    v15 = (uint64_t)v12 << 3;
+    v16 = 0;
     for (;;) {
-        v15 = a1->f0x168_32;
-        v16 = *(ptr_u *)(v13 + v14);
-        a1->f0x168_32 = v15 + 1;
-        sub_144fb9a80((void *)a1 + 296 + ((int64_t)v15 << 1), v16->f0x12e_16);
-        v14 = v14 + 8;
-        if ((uint64_t)v12 << 3 == v14) {
+        v17 = a1->f0x168_32;
+        v18 = *(ptr_u *)(v13 + v16);
+        a1->f0x168_32 = v17 + 1;
+        sub_144fb9a80(v14 + ((int64_t)v17 << 1), v18->f0x12e_16);
+        v16 = v16 + 8;
+        if (v15 == v16) {
             return 1;
         }
     }

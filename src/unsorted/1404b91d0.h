@@ -40,11 +40,10 @@ struct s_140007b80_0;
 struct s_1404b91d0_1;
 struct s_1400535c0_34;
 
-extern const uint8_t g_146754fac[];
 extern uint64_t g_147f0a420;
 extern uint64_t g_147f0a428;
 
-uint64_t sub_1404b91d0(struct s_1404b91d0_0 *a1, struct s_1404b91d0_1 *a2, struct s_1404b91d0_2 *a3);
+void sub_1404b91d0(struct s_1404b91d0_0 *a1, struct s_1404b91d0_1 *a2, struct s_1404b91d0_2 *a3);
 
 #ifdef __cplusplus
 }

@@ -11,7 +11,8 @@ int8_t class_1466140f0::vf4(struct s_14004dc20_0 *a2)
 {
     struct s_140fe08b0_0 *v1;
     float v2;
-    uint8_t v3;
+    bool v3;
+    uint8_t v4;
     uint32_t local_18;
     uint32_t local_14;
 
@@ -23,10 +24,11 @@ int8_t class_1466140f0::vf4(struct s_14004dc20_0 *a2)
     local_14 = 0;
     sub_140fe08b0(v1, &local_18, &local_14, this->f0x14_32);
     v2 = as_f32(local_14);
-    if (v2 != 0.0f) {
-        v3 = as_f32(local_18) / v2 >= this->f0x18_f32;
+    v3 = f32_unordered(v2, 0.0f);
+    if (f32_lessgreater(v2, 0.0f) || v3) {
+        v4 = as_f32(local_18) / v2 >= this->f0x18_f32;
     } else {
-        v3 = this->f0x1c_8;
+        v4 = this->f0x1c_8;
     }
-    return v3;
+    return v4;
 }

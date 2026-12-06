@@ -24,9 +24,9 @@ uint64_t class_146370990::vf23(struct s_142d1a310_1 *a2)
     if (*(uint32_u *)(v3 + 72) != 2 - (uint32_t)this->f0x40_8) {
         return 0;
     }
-    v4 = ((struct s_140014c60_34 *)(*(ptr_u *)(v3 + 8)));
+    v4 = *(ptr_u *)(v3 + 8);
     if (v4 == NULL) {
-        v4 = ((struct s_140014c60_34 *)(*(ptr_u *)(v3 + 16)));
+        v4 = *(ptr_u *)(v3 + 16);
         if (v4 == NULL || v4->f0x18_64 == 0) {
             return 0;
         }

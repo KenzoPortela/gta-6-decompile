@@ -19,7 +19,7 @@ void class_146268fb0::vf120(struct s_140001440_32 *a2)
                 return;
             }
         }
-        sub_14060d320(((struct class_14626b050 *)(this))); return;
+        sub_14060d320(this); return;
     }
     return;
 }

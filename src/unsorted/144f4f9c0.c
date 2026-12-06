@@ -49,6 +49,7 @@ void sub_144f4fae0(struct s_144f4fae0_0 *a1)
 {
     uint32_t v1;
     float v2, v3;
+    bool v4;
 
     v1 = *(uint32_u *)(*(uint64_u *)&g_14a924088 + 5448);
     if (v1 == a1->f0xbc_32) {
@@ -56,7 +57,8 @@ void sub_144f4fae0(struct s_144f4fae0_0 *a1)
     }
     v2 = a1->f0xb4_f32;
     v3 = a1->f0xb8_f32;
-    if (v2 != v3) {
+    v4 = f32_unordered(v2, v3);
+    if (f32_lessgreater(v2, v3) || v4) {
         a1->f0xb4_32 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v3 - v2), (uint128_t)as_u32(f32_min_x86(v3, v2 + a1->f0x9c_f32)), (uint128_t)as_u32(f32_max_x86(v3, v2 - a1->f0xa0_f32)));
     }
     a1->f0xbc_32 = v1;

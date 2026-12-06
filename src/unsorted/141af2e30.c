@@ -30,25 +30,27 @@ void sub_141af2e30(struct s_141af2e30_0 *a1, void *a2, uint64_t a3)
 
 int8_t sub_141af2ec0(void *a1, uint16_t a2, uint64_t a3, uint64_t a4)
 {
-    uint64_t v1, v3;
-    void *v2;
-    uint8_t v4;
+    uint64_t v1, v2, v4, v6;
+    void *v3;
+    uint8_t v5;
 
     if (a2 != 0) {
         v1 = a2;
-        v2 = a1 + 8;
-        v3 = 1;
+        v2 = a4 & 0xffffffffffff;
+        v3 = a1 + 8;
         v4 = 1;
+        v5 = 1;
         for (;;) {
-            if (*(uint64_u *)(v2 - 8) == a3 && (*(uint64_u *)v2 & 0xffffffffffff) == (a4 & 0xffffffffffff)) {
-                return v4 & 1;
+            if (*(uint64_u *)(v3 - 8) == a3 && (*(uint64_u *)v3 & 0xffffffffffff) == v2) {
+                return v5 & 1;
             }
-            v4 = v3 < v1;
-            if (v3 == v1) {
-                return v4 & 1;
+            v5 = v4 < v1;
+            v6 = v4 + 1;
+            v3 = v3 + 16;
+            if (v4 == v1) {
+                return v5 & 1;
             }
-            v2 = v2 + 16;
-            v3 = v3 + 1;
+            v4 = v6;
         }
     }
     return 0 & 1;

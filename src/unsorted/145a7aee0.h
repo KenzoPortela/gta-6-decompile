@@ -532,7 +532,7 @@ void sub_145a7aee0(void);
 struct s_141c9f880_0 *sub_145a7bc70(struct s_141c9f880_0 *a1);
 void sub_145a7bd00(void);
 void sub_145a7bd80(void);
-int32_t sub_145a7be90(void);
+void sub_145a7be90(void);
 
 #ifdef __cplusplus
 }

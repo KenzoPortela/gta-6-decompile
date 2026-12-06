@@ -626,7 +626,7 @@ uint32_t sub_140641960(uint128_t a1, uint32_t a2, uint32_t a3);
 int64_t sub_140641980(float a1, uint32_t a2);
 void sub_1406419b0(struct s_1406419b0_0 *a1, void *a2, uint64_t a3);
 int8_t sub_140641df0(struct s_140641df0_0 *a1, struct s_140641df0_1 *a2);
-int8_t sub_140641e10(struct s_140641e10_0 *a1, struct s_140641e10_1 *a2);
+void sub_140641e10(struct s_140641e10_0 *a1, struct s_140641e10_1 *a2);
 void sub_140641f50(struct s_140641f50_0 *a1, uint64_t a2);
 void sub_140641fc0(uint32_t a1);
 void sub_140642130(struct s_140642130_0 *a1, struct s_140642130_1 *a2, uint64_t a3);

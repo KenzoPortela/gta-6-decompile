@@ -29,7 +29,7 @@ void sub_145a64960(struct s_145a64a60_0 *a1, struct s_145a64960_1 *a2, void *a3,
     return;
 }
 
-int32_t sub_145a649c0(struct s_145a649c0_0 *a1, struct s_145a649c0_1 *a2)
+void sub_145a649c0(struct s_145a649c0_0 *a1, struct s_145a649c0_1 *a2)
 {
     uint64_t v1, v2, v3;
 
@@ -51,7 +51,7 @@ int32_t sub_145a649c0(struct s_145a649c0_0 *a1, struct s_145a649c0_1 *a2)
     a1->f0x8_64 = a2->f0x8_64;
     a2->f0x8_64 = 0;
     a2->f0x0_32 = 0;
-    return 0;
+    return;
 }
 
 void sub_145a64a60(struct s_145a64a60_0 *a1, struct s_145a64a60_1 *a2, void *a3)

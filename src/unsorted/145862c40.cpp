@@ -10,12 +10,12 @@
 int32_t class_1463b57f0::vf131()
 {
     if ((this->f0x2948_64 & 0x8c0000000) == 0x840000000) {
-        return ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf131();
+        return ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf131((uint64_t)(0));
     }
     return 0;
 }
 
-int8_t class_1463b4f30::vf131()
+int8_t class_1463b4f30::vf131(uint64_t x1)
 {
     int64_t v1;
     struct s_14109c820_0 *v2;

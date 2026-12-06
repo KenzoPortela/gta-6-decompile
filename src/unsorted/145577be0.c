@@ -10,7 +10,7 @@
 #include "unsorted/14335cfa0.h"
 #include "unsorted/145025b00.h"
 
-uint64_t sub_145577be0(struct s_145577be0_0 *a1)
+void sub_145577be0(struct s_145577be0_0 *a1)
 {
     uint32_t v1, v4, v5, v31, v33, v37, v38, v39, v42, v43, v48, v49;
     uint64_t v2, v34, v35, v40;
@@ -36,23 +36,23 @@ uint64_t sub_145577be0(struct s_145577be0_0 *a1)
     v1 = a1->f0x18_32;
     v2 = (uint64_t)v1 & 0x1ffff;
     if (v2 == 0x1ffff) {
-        return v2;
+        return;
     }
     v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
     if (v3 == NULL) {
-        return v2;
+        return;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
     if (((v4 >> 17) & 0x3ff) != v1 >> 22) {
-        return v2;
+        return;
     }
     v5 = v3->f0x30_32;
     if ((v4 & v5) != v5) {
-        return v2;
+        return;
     }
     v6 = (void *)v3->f0x0_64;
     if (v6 == NULL) {
-        return v2;
+        return;
     }
     v7 = *(v256_u *)&a1->f0x20_32;
     v8 = v6 + (uint32_t)v2 * v3->f0x8_32;
@@ -125,15 +125,18 @@ uint64_t sub_145577be0(struct s_145577be0_0 *a1)
                         v41 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v39 >> 17) & 0x1f) << 3));
                         if (v41 != NULL) {
                             v42 = *(uint32_u *)(v41->f0x28_64 + (v40 << 2));
-                            if (((v42 >> 17) & 0x3ff) == v39 >> 22 && (v43 = v41->f0x30_32, (v42 & v43) == v43)) {
-                                v44 = (void *)v41->f0x0_64;
-                                if (v44 != NULL) {
-                                    v45 = v44 + (uint32_t)v40 * v41->f0x8_32;
-                                    v46 = *(uint8_t *)(v45 + 48);
-                                    v47 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v46 << 3));
-                                    v48 = (uint32_t)(((uint64_t)v45 - v47->f0x0_64) / v47->f0x8_32) & 0x1ffff;
-                                    a1->f0x18_32 = (((uint32_t)v46 & 0x1f) << 17) | v48 | ((*(uint32_u *)(v47->f0x28_64 + ((uint64_t)v48 << 2)) << 5) & 0xffc00000);
-                                    break;
+                            if (((v42 >> 17) & 0x3ff) == v39 >> 22) {
+                                v43 = v41->f0x30_32;
+                                if ((v42 & v43) == v43) {
+                                    v44 = (void *)v41->f0x0_64;
+                                    if (v44 != NULL) {
+                                        v45 = v44 + (uint32_t)v40 * v41->f0x8_32;
+                                        v46 = *(uint8_t *)(v45 + 48);
+                                        v47 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v46 << 3));
+                                        v48 = (uint32_t)(((uint64_t)v45 - v47->f0x0_64) / v47->f0x8_32) & 0x1ffff;
+                                        a1->f0x18_32 = (((uint32_t)v46 & 0x1f) << 17) | v48 | ((*(uint32_u *)(v47->f0x28_64 + ((uint64_t)v48 << 2)) << 5) & 0xffc00000);
+                                        break;
+                                    }
                                 }
                             }
                         }
@@ -185,9 +188,7 @@ L_145577e2a:
     v72 = *(v256_u *)local_108;
     *(v256_u *)((void *)a1 + 128) = *(v256_u *)local_e8;
     *(v256_u *)((void *)a1 + 96) = v72;
-    if ((int32_t)a1->f0x158_32 < 0 || (int32_t)a1->f0x15c_32 < 0 || a1->f0x164_8 != 1) {
-        v2 = (uint64_t)a1;
-    } else {
+    if ((int32_t)a1->f0x158_32 >= 0 && (int32_t)a1->f0x15c_32 >= 0 && a1->f0x164_8 == 1) {
         v73 = (void *)a1 + 448;
         *(v256_u *)((void *)a1 + 496) = *(v256_u *)v73;
         v74 = (void *)a1 + 432;
@@ -240,7 +241,6 @@ L_145577e2a:
         v116 = zext256_64((uint64_t)v115);
         *(v256_u *)v75 = v_shuffle32x8(concat256_128(v_shuffle32x4(v114, v_shuffle64x2(v111, v114, 1, 3), 1, 1, 4, 6), v_shuffle32x4(insert128(v114, (uint64_t)v111, 64, 64), v111, 2, 0, 6, 5)), v_shuffle64x4(v116, v116, 0, 0, 0, 0), 0, 1, 10, 3, 4, 13, 6, 7);
         a1->f0x188_32 = (uint32_t)(v115 >> 64);
-        v2 = (uint64_t)a1;
     }
-    return v2;
+    return;
 }

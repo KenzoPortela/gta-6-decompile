@@ -7,7 +7,7 @@
 
 void sub_145743780(void *a1, uint32_t a2)
 {
-    uint64_t v1, v3, v5;
+    uint64_t v1, v3, v5, v6;
     struct s_14141d420_0 *v2;
     void *v4;
 
@@ -30,9 +30,10 @@ void sub_145743780(void *a1, uint32_t a2)
         }
         *(uint32_u *)((void *)v2 - 40) = 0;
         *(uint64_u *)v4 = 0;
-        if (v3 == 192) break;
         v2 = (void *)v2 + 192;
-        v3 = v3 - 192;
+        v6 = v3 - 192;
+        if (v3 == 192) break;
+        v3 = v6;
     }
     if (a1 != NULL) {
         sub_144d9c130(a1); return;

@@ -8,17 +8,19 @@ int8_t class_14662deb0::vf24()
 {
     uint8_t v1;
     float v2;
-    uint64_t v3;
+    bool v3;
+    uint64_t v4;
 
     if (this->f0x78_f32 > 0.0f) {
         v1 = 0;
     } else {
         v2 = this->f0x88_f32;
-        if (v2 != 0.0f) {
+        v3 = f32_unordered(v2, 0.0f);
+        if (f32_lessgreater(v2, 0.0f) || v3) {
             v1 = 0;
         } else {
-            v3 = sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 104)));
-            v1 = v3 == 0;
+            v4 = sub_144da31b0((void *)this + 104);
+            v1 = v4 == 0;
         }
     }
     return v1;

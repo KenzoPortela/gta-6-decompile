@@ -37,13 +37,13 @@ void sub_1412c9820(struct s_1412c9820_0 *a1, uint64_t a2, void *a3, void *a4, ui
         if (v10 == 0) {
             v11 = 0x1ffff;
         } else {
-            v12 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abb6918));
+            v12 = *(ptr_u *)&g_14abb6918;
             v13 = (uint32_t)((v10 - v12->f0x0_64) / v12->f0x8_32) & 0x1ffff;
             v11 = (*(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2)) & 0xfffe0000) | v13;
         }
         v14 = (void *)local_78;
         local_6c = v11;
-        ((struct class_146212a90 *)(v5))->ctor(*(uint32_u *)v14, &local_6c, &local_68, ((uint64_t)(&local_58)), v9, v8, v7);
+        ((struct class_146212a90 *)(v5))->ctor(*(uint32_u *)v14, &local_6c, &local_68, &local_58, v9, v8, v7);
         v6 = a1->f0x9c_32;
     }
     sub_140871790(v6, v5); return;

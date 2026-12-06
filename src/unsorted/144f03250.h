@@ -173,10 +173,10 @@ struct s_144f036f0_0;
 struct s_140088c80_2;
 struct s_144f041c0_0;
 
-void sub_144f03250(uint64_t a1, struct class_146675ab0 *a2, uint32_t a3);
+uint64_t sub_144f03250(uint64_t a1, struct class_146675ab0 *a2, uint32_t a3);
 void sub_144f033e0(struct class_146675ab0 *a1, void *a2, struct s_140088c80_2 *a3);
-void class_146675ad0__vf1(struct class_146675ad0 *self, struct s_140088c80_1 *a2, struct s_140088c80_2 *a3, void *a4);
-void class_146675af0__vf1(struct class_146675af0 *self, struct s_144f03610_2 *a2, struct s_144f036d0_1 *a3, uint64_t a4);
+struct s_140088c80_1 *class_146675ad0__vf1(struct class_146675ad0 *self, struct s_140088c80_1 *a2, struct s_140088c80_2 *a3, void *a4);
+struct s_144f03610_2 *class_146675af0__vf1(struct class_146675af0 *self, struct s_144f03610_2 *a2, struct s_144f036d0_1 *a3, uint64_t a4);
 uint64_t sub_144f034f0(struct s_144f034f0_0 *a1);
 void sub_144f03610(uint32_t a1, void *a2, struct s_144f03610_2 *a3, struct s_144f036d0_1 *a4, uint64_t a5);
 int8_t class_146677110__vf1(struct class_146677110 *self, struct s_144f03fb0_1 *a2, void *a3);
@@ -186,7 +186,7 @@ void sub_144f03900(struct s_144f03900_0 *a1);
 uint64_t sub_144f03b10(struct s_144f03b10_0 *a1, uint8_t a2, int32_t a3, uint8_t a4, uint32_t a5);
 void sub_144f03cd0(struct s_144f03cd0_0 *a1);
 void *sub_144f041a0(uint64_t a1, uint32_t a2);
-void sub_144f041c0(struct s_144f041c0_0 *a1);
+uint64_t sub_144f041c0(struct s_144f041c0_0 *a1);
 
 #ifdef __cplusplus
 }

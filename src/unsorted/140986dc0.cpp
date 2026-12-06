@@ -13,10 +13,10 @@ int8_t class_1465ead80::vf2(uint64_t a2, struct s_140007210_32 *a3, void *a4, ui
     v1 = (void *)a5;
     v2 = a3->f0x8_64;
     v3 = (uint64_t)1 << ((uint8_t)a2 & 0x3f);
-    if (__builtin_expect(!!(!((v2 >> (a2 & 0x3f)) & 1)), 1)) {
+    if (!((v2 >> (a2 & 0x3f)) & 1)) {
         return (v2 & v3) != 0;
     }
-    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)*(uint64_u *)(*(uint64_u *)a4 + 0x3b30) + 122) == 255), 0)) {
+    if (*(uint8_t *)(*(uint64_u *)*(uint64_u *)(*(uint64_u *)a4 + 0x3b30) + 122) == 255) {
         if (((uint32_t)v3 & 0x7fb6) == 0) {
             if (((uint32_t)v3 & 0x480000) != 0) {
                 v4 = this->f0x34_32;

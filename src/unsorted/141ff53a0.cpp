@@ -12,10 +12,10 @@ int8_t class_1463c3be0::vf166(struct s_140679050_1 *a2, uint64_t a3)
     uint32_t v3;
     struct s_141ff53a0_32 *v4;
 
-    if ((uint8_t)sub_140679520(((struct class_1463c2af0 *)(this)), a2) != 0) {
+    if ((uint8_t)sub_140679520(this, a2) != 0) {
         return 0;
     }
-    v1 = sub_140679260(((struct class_1463c2af0 *)(this)));
+    v1 = sub_140679260(this);
     v2 = 1;
     if ((uint8_t)v1 != 0) {
         return v2;

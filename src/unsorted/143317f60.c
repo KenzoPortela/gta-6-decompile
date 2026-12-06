@@ -22,7 +22,7 @@ void sub_143317f60(void *a1, struct s_143317f60_1 *a2)
 
     v1 = a2->f0x10_32;
     sub_1401807d0(local_5c, 0x85715126, v1, 0xd609028b);
-    if ((uint8_t)sub_140b18a70(local_5c) != 0) {
+    if ((uint8_t)sub_140b18a70(local_5c, 38)   != 0) {
         if ((int32_t)sub_145893420(local_5c) <= 0) {
             sub_1409620b0(a1 + 80, 1);
         }
@@ -31,11 +31,11 @@ void sub_143317f60(void *a1, struct s_143317f60_1 *a2)
     sub_1409620b0(a1 + 16, 1);
     v2 = a2->f0x18_f32;
     sub_1401807d0(local_50, 0xe5cfc0c8, v1, 0xd609028b);
-    if ((uint8_t)sub_140b18a70(local_50) != 0) {
+    if ((uint8_t)sub_140b18a70(local_50, 200)   != 0) {
         sub_141176ef0(local_50, v2);
     }
     v3 = a1 + 48;
-    ((void (*)(FD_ANYARGS))sub_140698dc0)(v3,   &v4);
+    sub_140698dc0(v3,   &v4);
     if (v2 > as_f32((uint32_t)v4)) {
         sub_141176e90(v3, v2);
         sub_14330f150(a1 + 64, v1);

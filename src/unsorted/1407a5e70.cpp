@@ -28,28 +28,22 @@ void sub_1407a5ea0(void)
     ((struct class_1463dc7f0 *)((struct class_1463dc7f0 *)&g_147131c38))->vf1(); return;
 }
 
-int8_t sub_1407a5eb0(void)
+void sub_1407a5eb0(void)
 {
     bool v1;
-    uint64_t v2;
-    uint8_t v3, v4, v5, v6, v7;
+    uint8_t v2, v3;
 
     v1 = (uint32_t)sub_1407a5f00() != 0;
-    ((void (*)(FD_ANYARGS))sub_14034c7a0)(v1, 1,   &v2);
-    v3 = *(uint8_t *)&g_147131ceb;
+    sub_14034c7a0(v1, 1);
+    v2 = *(uint8_t *)&g_147131ceb;
+    if ((v2 & 0xc) == 4) {
+        *(uint8_t *)&g_147131ceb = v2 | 8;
+    }
+    v3 = *(uint8_t *)&g_147131d47;
     if ((v3 & 0xc) == 4) {
-        v4 = v3 | 8;
-        *(uint8_t *)&g_147131ceb = v4;
+        *(uint8_t *)&g_147131d47 = v3 | 8;
     }
-    v5 = *(uint8_t *)&g_147131d47;
-    if ((v5 & 0xc) == 4) {
-        v6 = v5 | 8;
-        *(uint8_t *)&g_147131d47 = v6;
-        v7 = v6;
-    } else {
-        v7 = v5;
-    }
-    return v7;
+    return;
 }
 
 int32_t sub_1407a5f00(void)
@@ -138,6 +132,6 @@ void sub_1407a5fe0(struct class_1463dc7f0 *a1)
         v1 = v4;
     }
     a1->f0x24_32 = 0;
-    a1->f0x20_32 = 0;
+    (void)(atomic_xchg32((uint64_t)&a1->f0x20_8, 0));
     return;
 }

@@ -15,12 +15,12 @@ __regs_t sub_142d52260(struct s_141774370_0 *a1, struct s_142d52260_1 *a2, uint3
     uint64_t rsi;
     uint64_t rdi;
     uint64_t rbx;
-    uint64_t v1, v5, v8, v10, v11, v12, v14;
+    uint64_t v1, v5, v8, v9, v11, v12, v13, v15;
     uint8_t v2;
     struct s_142d52260_32 *v3;
     void *v4;
-    uint32_t v6, v7, v9;
-    uint128_t v13;
+    uint32_t v6, v7, v10;
+    uint128_t v14;
     uint8_t local_1f8[228];
     uint8_t local_d8[20];
     uint64_t local_20;
@@ -42,39 +42,40 @@ __regs_t sub_142d52260(struct s_141774370_0 *a1, struct s_142d52260_1 *a2, uint3
     v7 = (((uint32_t)v2 & 0x1f) << 17) | v6 | ((*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v6 << 2)) << 5) & 0xffc00000);
     v8 = *(int32_u *)(g_146753600 + (v1 << 2));
     *(uint32_u *)&local_1f8[56] = v7;
+    v9 = v8 + (uint64_t)g_146753600;
     switch (v1) {
     case 0:
         goto L_b7;
     case 1:
-        v9 = 0x9c023eca;
+        v10 = 0x9c023eca;
         break;
     case 2:
-        v9 = 0x3844c3a7;
+        v10 = 0x3844c3a7;
         break;
     case 3: case 4:
-        v9 = 0x7ac8b040;
+        v10 = 0x7ac8b040;
         break;
     case 5:
-        v9 = 0x9123729a;
+        v10 = 0x9123729a;
         break;
     case 6:
-        v10 = *(uint64_u *)&g_146df5b88;
-        v11 = (uint64_t)(uint32_t)v10 * 0x5cdcfaa7 + (v10 >> 32);
-        *(uint64_u *)&g_146df5b88 = v11;
-        v9 = ((uint32_t)v11 & 0x7fff) < 0x3fff ? (uint32_t)0x9ae2b3fc : 0x697b520f;
+        v11 = *(uint64_u *)&g_146df5b88;
+        v12 = (uint64_t)(uint32_t)v11 * 0x5cdcfaa7 + (v11 >> 32);
+        *(uint64_u *)&g_146df5b88 = v12;
+        v10 = ((uint32_t)v12 & 0x7fff) < 0x3fff ? (uint32_t)0x9ae2b3fc : 0x697b520f;
         break;
     default:
-        __indirect_jump(__undef64(),   g_146753600 + v8,   v7,   g_146753600,   local_1f8,   a1,   v1,   v3,   v5,   v4);
+        __indirect_jump(__undef64(),   v9,   v7,   g_146753600,   local_1f8,   a1,   v1,   v3,   v5,   v4);
     }
-    *(uint32_u *)&local_d8[16] = v9;
+    *(uint32_u *)&local_d8[16] = v10;
     sub_141774370(a1, local_1f8, 0);
 L_b7:
-    ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)(local_d8,   &v12,   &v13);
+    sub_1403c9020(local_d8,   &v13,   &v14);
     if (*(uint16_u *)&local_1f8[226] != 0) {
-        v14 = *(uint64_u *)&local_1f8[216];
-        if (v14 != 0) {
-            ((void (*)(FD_ANYARGS))sub_144d9c130)(v14,   &v13,   &v12);
+        v15 = *(uint64_u *)&local_1f8[216];
+        if (v15 != 0) {
+            sub_144d9c130(v15,   &v14,   &v13);
         }
     }
-    return __regs(  v12,   v13);
+    return __regs(  v13,   v14);
 }

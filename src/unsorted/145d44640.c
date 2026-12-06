@@ -6,7 +6,7 @@
 #include "unsorted/14522dd70.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1463dde30__vf19(void)
+uint64_t class_1463dde30__vf19(void)
 {
     uint64_t v1;
     uint8_t v2;
@@ -17,10 +17,10 @@ void class_1463dde30__vf19(void)
         if (v2 == 0) {
             sub_1455db994();
         }
-        sub_144fa7ab0(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776)); return;
+        return sub_144fa7ab0(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776));
     }
     if (v2 == 0) {
         sub_1455db994();
     }
-    sub_144fa7ac0(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4360)); return;
+    return sub_144fa7ac0(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4360));
 }

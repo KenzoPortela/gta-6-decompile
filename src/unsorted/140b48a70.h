@@ -78,6 +78,7 @@ struct s_140253c20_33;
 #define s_142eb7eb0_0 class_146393b60
 struct class_146393b60;
 
+extern const uint8_t g_146754b9c[];
 extern uint64_t g_147f03350;
 extern uint64_t g_147f03370;
 extern uint64_t g_147f03380;

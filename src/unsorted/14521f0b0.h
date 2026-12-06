@@ -36,7 +36,7 @@ struct s_14521f0b0_0;
 struct s_140005030_32;
 struct s_14003bdc0_0;
 
-void sub_14521f0b0(struct s_14521f0b0_0 *a1);
+int8_t sub_14521f0b0(struct s_14521f0b0_0 *a1);
 int8_t sub_14521f160(struct s_144dc9f90_0 *a1, struct s_14521f160_1 *a2, uint32_t a3, uint64_t a4);
 int8_t sub_14521f1a0(struct s_14521f1a0_0 *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint64_t a5);
 

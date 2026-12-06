@@ -30,7 +30,7 @@ int32_t class_146354460::vf4(struct s_140001440_32 *a2, uint32_t a3)
     if (sub_145238e40(a2->f0x9c_32) == 0) {
         return 0;
     }
-    if ((uint32_t)this->vt->vf2__purecall(this)   != a3) {
+    if (((uint32_t (*)(FD_ANYARGS))this->vt->vf2__purecall)(this)   != a3) {
         return 0;
     }
     v1 = (struct s_141430f80_32 *)sub_144fab120(a2->f0x9c_32);
@@ -48,9 +48,9 @@ int32_t class_146354460::vf4(struct s_140001440_32 *a2, uint32_t a3)
         if (v5 == NULL) {
             return v2;
         }
-        ((int32_t (*)(FD_ANYARGS))sub_1452dd900)(v5->f0x340_64, 25,   &v6);
+        sub_1452dd900(v5->f0x340_64, 25,   &v6);
         v7 = (uint128_t)as_u32(as_f32((uint32_t)v6) * as_f32((uint32_t)v6));
-        local_68 = *(uint128_t *)(((char *)((void *)a2)) + 112);
+        local_68 = *(uint128_t *)((void *)a2 + 112);
         sub_144dc3790(&local_68, &local_48);
         sub_1414310a0(this, &local_58);
         v8 = v_fsub32x4(local_58, local_48);

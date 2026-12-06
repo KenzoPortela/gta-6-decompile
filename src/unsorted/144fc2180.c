@@ -7,9 +7,9 @@
 
 __regs_t sub_144fc2180(uint32_t a1, void *a2)
 {
-    uint128_t xmm0;
     uint64_t r8;
     uint64_t r9;
+    uint128_t xmm0;
     uint64_t r10;
     uint64_t r11;
     uint64_t v1;

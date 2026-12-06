@@ -2,11 +2,11 @@
 #include "imports.h"
 #include "unsorted/143df7fe0.h"
 #include "unsorted/1401175d0.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/143df75f0.h"
 #include "unsorted/1453c7f30.h"
 
-void sub_143df7fe0(struct s_1453c7f30_0 *a1, uint32_t a2, uint64_t a3)
+uint64_t sub_143df7fe0(struct s_1453c7f30_0 *a1, uint32_t a2, uint64_t a3)
 {
     uint64_t v1, v2, v3;
     uint64_t local_8;
@@ -20,11 +20,10 @@ void sub_143df7fe0(struct s_1453c7f30_0 *a1, uint32_t a2, uint64_t a3)
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v3 >> 9)) = 1;
         }
     }
-    sub_1453c7f30(a1, a2, &local_8);
-    return;
+    return sub_1453c7f30(a1, a2, &local_8);
 }
 
-void sub_143df8050(void *a1)
+uint64_t sub_143df8050(void *a1)
 {
     struct s_143df8050_32 *v1;
     uint64_t v2, v4, v5;
@@ -44,6 +43,5 @@ void sub_143df8050(void *a1)
             v3 = (struct s_143df8050_33 *)local_8;
         }
     }
-    sub_143df7fe0(v3->f0x10_64, v1->f0x8_32, v1->f0x10_64);
-    return;
+    return sub_143df7fe0(v3->f0x10_64, v1->f0x8_32, v1->f0x10_64);
 }

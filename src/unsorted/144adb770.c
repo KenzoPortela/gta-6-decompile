@@ -28,9 +28,9 @@ void sub_144adb770(uint64_t a1, uint64_t a2)
         return;
     }
     v2 = *(ptr_u *)local_50;
-    v3 = v2;
+    v3 = v2 + ((uint64_t)v1 << 3);
     do {
-        v4 = *(ptr_u *)v3;
+        v4 = *(ptr_u *)v2;
         if (v4 == NULL) goto continue_b15;
         v5 = (struct s_144adb770_33 *)v4->f0x10_64;
         if (v5 == NULL) goto continue_b15;
@@ -64,7 +64,7 @@ void sub_144adb770(uint64_t a1, uint64_t a2)
             v7 = v7 + 1;
         } while (v7 < v8);
     continue_b15:
-        v3 = v3 + 8;
-    } while ((uint64_t)v3 != (uint64_t)v2 + ((uint64_t)v1 << 3));
+        v2 = v2 + 8;
+    } while (v2 != v3);
     return;
 }

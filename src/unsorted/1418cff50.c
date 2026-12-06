@@ -172,7 +172,7 @@ uint64_t sub_1418d02b0(void *a1, struct s_1418d02b0_1 *a2)
     if (a2 != NULL) {
         rax = (struct s_1418d02b0_32 *)sub_144fc04a0(a2->f0x9c_32);
         if (rax != NULL) {
-            return ((uint64_t (*)(FD_ANYARGS))sub_140019da0)(rax->f0x14_32, a1);
+            return sub_140019da0(rax->f0x14_32, a1);
         }
     }
     *(uint32_u *)a1 = 0;

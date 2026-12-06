@@ -12,7 +12,7 @@ int32_t class_1462a0610::vf8()
 {
     struct s_1426cd360_32 *v1;
 
-    v1 = (struct s_1426cd360_32 *)sub_145403e20(((struct class_14625ec90 *)(this)));
+    v1 = (struct s_1426cd360_32 *)sub_145403e20(this);
     if (v1 != NULL) {
         v1 = (struct s_1426cd360_32 *)sub_144de6230(v1->f0x9c_32);
         if (v1 == NULL) {

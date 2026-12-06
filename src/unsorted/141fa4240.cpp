@@ -13,11 +13,11 @@ struct class_1462524b0 *class_1462524b0::vf1()
     v1 = (struct class_1462524b0 *)sub_140871a00();
     if (v1 != NULL) {
         ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
-        v1->vt = ((struct class_1462524b0_vtbl *)((void *)&g_1462dab10));
-        *(uint128_u *)(((char *)((void *)v1)) + 160) = *(uint128_u *)(((char *)((void *)this)) + 160);
+        v1->vt = (void *)&g_1462dab10;
+        *(uint128_u *)((void *)v1 + 160) = *(uint128_u *)((void *)this + 160);
         v1->f0xb0_64 = this->f0xb0_64;
         v1->f0x10_32 = 599;
-        v1->vt = ((struct class_1462524b0_vtbl *)((void *)&g_1462524b0));
+        v1->vt = (void *)&g_1462524b0;
     }
     return v1;
 }

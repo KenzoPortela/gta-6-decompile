@@ -19,7 +19,7 @@ int32_t sub_141beb230(struct s_141beb230_0 *a1, uint64_t a2, struct s_1450bc1b0_
     v2 = a6;
     sub_1452b3070(local_3d8);
     v3 = a4 == 0 ? (uint64_t)local_3d8 : a4;
-    *(uint32_u *)(v3 + 676) = (uint32_t)VCALL(a1, 6)(a1);
+    *(uint32_u *)(v3 + 676) = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 6))(a1);
     v4 = sub_141327fb0(a1->f0x40_64, a2, a3, v3, v1, v2, 0, 0);
     sub_144de1380(local_5e);
     return v4;

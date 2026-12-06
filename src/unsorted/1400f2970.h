@@ -18,7 +18,7 @@ struct s_1400f2970_0;
 
 extern uint8_t g_149fee680[];
 
-void *sub_1400f2970(struct s_1400f2970_0 *a1, void *a2);
+void sub_1400f2970(struct s_1400f2970_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

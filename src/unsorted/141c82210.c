@@ -14,7 +14,7 @@ void sub_141c82210(void)
     }
     for (;;) {
         v1 = *(ptr_u *)*(uint64_u *)&g_14ab77b70;
-        if ((uint8_t)VCALL(v1, 1)(v1, &g_14ab77b90)   == 0) break;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, &g_14ab77b90)   == 0) break;
         *(uint16_u *)&g_14ab7b151 = 257;
         v2 = *(ptr_u *)&g_14ab77b70;
         v3 = *(ptr_u *)v2;

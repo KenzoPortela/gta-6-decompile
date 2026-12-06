@@ -34,7 +34,7 @@ struct s_1400016d0_33;
 struct s_140003c30_33;
 
 int8_t sub_1453f82d0(struct s_1453f82d0_0 *a1, uint32_t a2, uint8_t a3, uint32_t a4);
-void sub_1453f8460(struct s_1453f8460_0 *a1);
+uint64_t sub_1453f8460(struct s_1453f8460_0 *a1);
 int8_t sub_1453f84b0(struct s_1453f84b0_0 *a1, struct s_1453f84b0_1 *a2);
 
 #ifdef __cplusplus

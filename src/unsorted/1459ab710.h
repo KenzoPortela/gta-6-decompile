@@ -33,7 +33,7 @@ struct s_140107cf0_0;
 
 extern uint64_t g_146adad90;
 
-void sub_1459ab790(struct class_1463dbfd0 *a1, uint64_t a2);
+uint64_t sub_1459ab790(struct class_1463dbfd0 *a1, uint64_t a2);
 int8_t sub_1459aba50(void *a1, void *a2, uint64_t a3);
 void sub_1459abab0(struct s_1459abab0_0 *a1);
 

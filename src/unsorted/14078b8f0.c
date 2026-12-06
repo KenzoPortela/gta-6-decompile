@@ -8,9 +8,9 @@
 #include "unsorted/144dd7160.h"
 #include "unsorted/144eda0b0.h"
 
-void sub_14078b8f0(void)
+int8_t sub_14078b8f0(void)
 {
-    sub_14078b900(); return;
+    return sub_14078b900();
 }
 
 int8_t sub_14078b900(void)

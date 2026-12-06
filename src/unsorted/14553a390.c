@@ -8,7 +8,7 @@
 void sub_14553a390(uint64_t a1)
 {
     struct s_14553a390_32 *v1;
-    uint32_t v2, v5, v6, v8, v10, v11, v12;
+    uint32_t v2, v5, v6, v8, v10, v11, v12, v13;
     uint64_t v3;
     void *v4, *v7, *v9;
 
@@ -39,17 +39,18 @@ void sub_14553a390(uint64_t a1)
         if (*(uint64_u *)*(uint64_u *)(v9 + 64) == a1) break;
         v10 = v3 + 1;
         v11 = v2 > v10 ? v2 : v10;
+        v12 = v11 - 1;
         for (;;) {
-            if (v11 - 1 == (uint32_t)v3) {
+            if (v12 == (uint32_t)v3) {
                 v3 = v11;
                 break;
             }
-            v12 = (uint32_t)v3 + 1;
-            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v12 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
-                v3 = v12;
+            v13 = (uint32_t)v3 + 1;
+            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v13 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
+                v3 = v13;
                 break;
             }
-            v3 = v12;
+            v3 = v13;
         }
         if ((uint32_t)v3 == v2) {
             return;

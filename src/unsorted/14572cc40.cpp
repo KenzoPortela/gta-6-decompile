@@ -9,8 +9,8 @@
 void class_14647fc90::vf16(struct s_1400095e0_32 *a2)
 {
     uint32_t v1;
-    void *v2, *v4;
-    uint64_t v3;
+    void *v2, *v5;
+    uint64_t v3, v4;
 
     ((struct class_14647fac0 *)((struct class_14647fac0 *)this))->vf16(a2);
     v1 = this->f0xfc_32;
@@ -18,13 +18,14 @@ void class_14647fc90::vf16(struct s_1400095e0_32 *a2)
         return;
     }
     v2 = (void *)this->f0x100_64;
-    v3 = 0;
+    v3 = (uint64_t)v1 << 3;
+    v4 = 0;
     do {
-        v4 = *(ptr_u *)(((char *)(v2)) + v3);
-        if (v4 != NULL) {
-            VCALL(v4, 16)(v4, a2);
+        v5 = *(ptr_u *)(v2 + v4);
+        if (v5 != NULL) {
+            VCALL(v5, 16)(v5, a2);
         }
-        v3 = v3 + 8;
-    } while ((uint64_t)v1 << 3 != v3);
+        v4 = v4 + 8;
+    } while (v3 != v4);
     return;
 }

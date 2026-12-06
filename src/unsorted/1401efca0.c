@@ -23,7 +23,7 @@ void sub_1401efca0(void *a1, void *a2)
     do {
         v2 = (void *)v1->f0x0_64;
         v1 = (struct s_1401efca0_32 *)v1->f0x8_64;
-        if ((uint8_t)VCALL(v2, 5)(v2, *(uint16_u *)a2)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 5))(v2, *(uint16_u *)a2)   == 0) {
             sub_141013170(a1, v2);
         }
     } while (v1 != NULL);

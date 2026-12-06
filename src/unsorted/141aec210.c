@@ -58,20 +58,20 @@ void sub_141aec310(struct class_1463c9130 *a1, uint64_t a2)
         if (a1->f0x452_16 == 0 || (a1->f0x4f9_8 & 0x20) != 0) {
             return;
         }
+        v1 = (void *)a1 + 1272;
         sub_144fe1540(*(uint64_u *)&g_14a95dee0 + 0x20ba0, a1->f0x450_32);
-        v1 = (void *)a1 + 1104;
-        v2 = (void *)a1 + 1272;
+        v2 = (void *)a1 + 1104;
         v3 = 8192;
     } else {
         if (a1->f0x44a_16 == 0 || (a1->f0x4f9_8 & 0x10) != 0) {
             return;
         }
+        v1 = (void *)a1 + 1272;
         sub_144fe1540(*(uint64_u *)&g_14a95dee0 + 0x20ba0, a1->f0x448_32);
-        v1 = (void *)a1 + 1096;
-        v2 = (void *)a1 + 1272;
+        v2 = (void *)a1 + 1096;
         v3 = 4096;
     }
-    *(uint32_u *)v1 = 0;
-    *(uint64_u *)v2 = *(uint64_u *)v2 | v3;
+    *(uint32_u *)v2 = 0;
+    *(uint64_u *)v1 = *(uint64_u *)v1 | v3;
     return;
 }

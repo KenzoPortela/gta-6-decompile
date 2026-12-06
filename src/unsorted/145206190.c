@@ -23,10 +23,10 @@ void sub_145206190(struct s_145206190_0 *a1)
         if (v2 != (uint64_t)sub_14034c6c0) {
             ((fn_t)v2)(&local_8, g_146510018);
         } else {
-            sub_14034c6c0(&local_8);
+            sub_14034c6c0(&local_8, 24);
         }
     } else {
-        sub_1452061f0(&local_8);
+        sub_1452061f0(&local_8, 24);
     }
     return;
 }

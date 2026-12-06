@@ -69,7 +69,7 @@ struct s_14541a750_2;
 struct s_14541a750_3;
 struct s_14047f840_33;
 
-uint64_t sub_14541a750(struct s_14541a750_0 *a1, struct s_14541a750_1 *a2, struct s_14541a750_2 *a3, struct s_14541a750_3 *a4);
+void sub_14541a750(struct s_14541a750_0 *a1, struct s_14541a750_1 *a2, struct s_14541a750_2 *a3, struct s_14541a750_3 *a4);
 void sub_14541b320(void *a1, uint64_t a2, void *a3, int32_t a4, uint64_t a5);
 void sub_14541b390(struct s_14541b390_0 *a1, uint64_t a2, void *a3, uint64_t a4, uint64_t a5);
 

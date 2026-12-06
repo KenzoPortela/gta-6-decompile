@@ -4,7 +4,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/1456a2070.h"
 
-int32_t sub_1455e2658(uint64_t a1, uint64_t a2, uint64_t a3)
+int32_t sub_1455e2658(uint64_t a1, uint64_t a2)
 {
     int32_t v1;
     uint32_t v2;
@@ -13,7 +13,7 @@ int32_t sub_1455e2658(uint64_t a1, uint64_t a2, uint64_t a3)
 
     local_18 = 0xfffffffffffffffe;
     shadow_3 = 0;
-    v1 = (uint32_t)sub_1455de048();
+    v1 = (uint32_t)sub_1455de048(&g_145f41190, &g_145f411b0);
     if (v1 < 0) {
         v2 = v1;
     } else {
@@ -32,7 +32,7 @@ int32_t sub_1455e26e8(void)
 
     local_18 = 0xfffffffffffffffe;
     shadow_2 = 0;
-    v1 = (uint32_t)sub_1455de048();
+    v1 = (uint32_t)sub_1455de048(&g_145f41190, &g_145f411b0);
     if (v1 < 0) {
         v2 = v1;
     } else {

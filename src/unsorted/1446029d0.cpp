@@ -5,16 +5,16 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/145a4e390.h"
 
-void sub_1446029d0(void)
+struct class_14664ff70 *sub_1446029d0(void)
 {
     struct class_14664ff70 *v1;
 
-    v1 = (struct class_14664ff70 *)sub_144d9c160(144);
+    v1 = (struct class_14664ff70 *)sub_144d9c160(144, 8);
     if (v1 != NULL) {
         ((struct class_146646680 *)((struct class_146646680 *)v1))->ctor();
-        v1->vt = ((struct class_14664ff70_vtbl *)((void *)&g_14664ff70));
+        v1->vt = (void *)&g_14664ff70;
         v1->f0x80_64 = 0;
         v1->f0x88_32 = 0;
     }
-    return;
+    return v1;
 }

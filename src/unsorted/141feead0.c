@@ -10,9 +10,9 @@
 void sub_141feead0(void *a1, struct s_141feead0_1 *a2)
 {
     uint32_t v1, v2, v11, v16;
-    uint16_t v3, v12;
+    uint16_t v3;
     void *v4, *v6, *v14, *v17;
-    uint64_t v5, v7, v9, v10;
+    uint64_t v5, v7, v9, v10, v12;
     struct s_141feead0_32 *v8;
     struct s_141feead0_33 *v13;
     uint128_t v15;
@@ -59,7 +59,7 @@ void sub_141feead0(void *a1, struct s_141feead0_1 *a2)
             v15 = v13->f0x8_64;
             v16 = v13->f0x0_32;
             a2->f0x8_16 = v12 + 1;
-            v17 = v14 + (uint64_t)v12 * 12;
+            v17 = v14 + v12 * 12;
             *(uint32_u *)v17 = v16;
             *(uint64_u *)(v17 + 4) = v_shuffle32x4(v15, v15, 1, 0, 6, 7);
         } while (v2 != v10);

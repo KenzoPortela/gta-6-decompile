@@ -74,7 +74,8 @@ void sub_142510d30(void *a1, struct s_142510d30_1 *a2)
         v5 = *(ptr_u *)&g_14abbe2e8;
         v6 = v4 & 0x1ffff;
         v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
-        if ((~v7 & v5->f0x30_32) != 0 || (v7 & 0x7fe0000) != (v4 & 0xfffe0000)) goto continue_b8;
+        if ((~v7 & v5->f0x30_32) != 0) goto continue_b8;
+        if ((v7 & 0x7fe0000) != (v4 & 0xfffe0000)) goto continue_b8;
         v8 = (void *)v5->f0x0_64;
         if (v8 == NULL) goto continue_b8;
         v9 = v8 + v6 * v5->f0x8_32;

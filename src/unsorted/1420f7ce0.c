@@ -13,20 +13,20 @@
 #include "unsorted/1452d5180.h"
 #include "unsorted/1453d5610.h"
 
-void sub_1420f7ce0(struct s_1420f7ce0_0 *a1)
+uint64_t sub_1420f7ce0(struct s_1420f7ce0_0 *a1)
 {
     float v1, v4, v18;
     struct s_1420f7ce0_34 *v2;
     struct s_1420f7ce0_36 *v3;
     bool v5;
-    uint64_t v6, v7, v9, v11, v12, v13, v14, v21, v26, v31, v36, v41;
+    uint64_t v6, v7, v9, v11, v12, v13, v14, v21, v26, v31, v36, v41, v42, v44;
     uint32_t v8, v19, v24, v29, v34, v39;
     struct s_1420f7ce0_35 *v10;
     struct s_1420f7ce0_32 *v15;
     int32_t v16;
     uint128_t v17;
     struct s_144da31b0_0 *v20, *v25, *v30, *v35, *v40;
-    void *v22, *v23, *v27, *v28, *v32, *v33, *v37, *v38, *v42, *v43;
+    void *v22, *v23, *v27, *v28, *v32, *v33, *v37, *v38, *v43;
 
     v1 = a1->f0xabc_f32;
     v2 = *(ptr_u *)(*(uint64_u *)(a1->f0x8_64 + 72) + 16);
@@ -101,7 +101,7 @@ L_b6:
     sub_1451e3290(v15, 4, (void *)a1 + 656, ((uint8_t)v14 != 0 ? v13 : 0xffffffff) | v12, a1, 100, 0xffffffff, 100, v18);
     v19 = a1->f0x294_32;
     if (v19 == 0) {
-        return;
+        return v19;
     }
     v20 = (struct s_144da31b0_0 *)a1->f0x298_64;
     v21 = ((uint64_t)v19 << 3) + ((uint64_t)v19 << 4);
@@ -116,7 +116,7 @@ L_b6:
     } while (v21 != 0);
     v24 = a1->f0x294_32;
     if (v24 == 0) {
-        return;
+        return v24;
     }
     v25 = (struct s_144da31b0_0 *)a1->f0x298_64;
     v26 = ((uint64_t)v24 << 3) + ((uint64_t)v24 << 4);
@@ -131,7 +131,7 @@ L_b6:
     } while (v26 != 0);
     v29 = a1->f0x294_32;
     if (v29 == 0) {
-        return;
+        return v29;
     }
     v30 = (struct s_144da31b0_0 *)a1->f0x298_64;
     v31 = ((uint64_t)v29 << 3) + ((uint64_t)v29 << 4);
@@ -146,7 +146,7 @@ L_b6:
     } while (v31 != 0);
     v34 = a1->f0x294_32;
     if (v34 == 0) {
-        return;
+        return v34;
     }
     v35 = (struct s_144da31b0_0 *)a1->f0x298_64;
     v36 = ((uint64_t)v34 << 3) + ((uint64_t)v34 << 4);
@@ -161,19 +161,20 @@ L_b6:
     } while (v36 != 0);
     v39 = a1->f0x294_32;
     if (v39 == 0) {
-        return;
+        return v39;
     }
     v40 = (struct s_144da31b0_0 *)a1->f0x298_64;
     v41 = ((uint64_t)v39 << 3) + ((uint64_t)v39 << 4);
     for (;;) {
-        v42 = (void *)sub_144da31b0(v40);
-        if (v42 != NULL) {
+        v42 = sub_144da31b0(v40);
+        if (v42 != 0) {
             v43 = *(ptr_u *)v42;
-            VTCALL(v43, 3)(v42, 0x8020353e, v43);
+            v42 = VTCALL(v43, 3)(v42, 0x8020353e, v43);
         }
-        if (v41 == 24) break;
         v40 = (void *)v40 + 24;
-        v41 = v41 - 24;
+        v44 = v41 - 24;
+        if (v41 == 24) break;
+        v41 = v44;
     }
-    return;
+    return v42;
 }

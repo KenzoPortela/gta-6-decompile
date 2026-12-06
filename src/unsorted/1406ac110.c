@@ -46,7 +46,12 @@ void sub_1406ac160(struct s_1406ac160_0 *a1)
                 v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3));
                 if (v7 != NULL) {
                     v8 = *(uint32_u *)(v7->f0x28_64 + (v6 << 2));
-                    if (((v8 >> 17) & 0x3ff) == v5 >> 22 && (v9 = v7->f0x30_32, (v8 & v9) == v9) && v7->f0x0_64 != 0) goto L_b6;
+                    if (((v8 >> 17) & 0x3ff) == v5 >> 22) {
+                        v9 = v7->f0x30_32;
+                        if ((v8 & v9) == v9) {
+                            if (v7->f0x0_64 != 0) goto L_b6;
+                        }
+                    }
                 }
             }
             sub_142239eb0((void *)a1 + 176, v5);

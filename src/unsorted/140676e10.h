@@ -70,7 +70,7 @@ extern uint64_t g_147614300;
 void sub_140676ea0(struct s_140676ef0_0 *a1, struct s_140677430_1 *a2);
 void sub_140676eb0(struct s_140676ef0_0 *a1, struct s_140677430_1 *a2);
 void sub_140676ec0(struct s_140676ef0_0 *a1, struct s_140677430_1 *a2);
-void sub_140676ed0(struct s_140676ef0_0 *a1, struct s_140677430_1 *a2);
+uint64_t sub_140676ed0(struct s_140676ef0_0 *a1, struct s_140677430_1 *a2);
 uint64_t sub_140676ef0(struct s_140676ef0_0 *a1, uint32_t a2, uint32_t a3, struct s_140677430_1 *a4);
 int32_t sub_140676fb0(uint64_t a1, uint32_t a2);
 void sub_140676fc0(struct s_140676fc0_0 *a1);

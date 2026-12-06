@@ -76,27 +76,28 @@ int16_t sub_144f61ba0(int32_t a1, void *a2, uint64_t a3)
     uint64_t v1, v2, v3;
     void *v4;
     uint16_t v5;
-    uint8_t v6;
+    uint8_t v6, v7;
 
     if (a1 < 1) {
         return 0xffff;
     }
     v1 = (uint32_t)a1;
-    v2 = v1 << 2;
+    rax = v1 << 2;
+    v2 = rax + (v1 << 3);
     v3 = 0;
-    rax = v2;
     do {
         v4 = a2 + v3;
         v5 = *(uint16_u *)(v4 + 8);
         if (v5 == 0xffff) goto continue_b3;
         v6 = *(uint8_t *)(v4 + 1);
-        if ((uint8_t)sub_144f56670((uint32_t)a3, *(uint8_t *)v4, v6) != 0) {
+        v7 = *(uint8_t *)v4;
+        if ((uint8_t)sub_144f56670((uint32_t)a3, v7, v6) != 0) {
             return v5;
         }
         a3 = (uint32_t)a3;
         rax = v5;
     continue_b3:
         v3 = v3 + 12;
-    } while (v2 + (v1 << 3) != v3);
+    } while (v2 != v3);
     return 0xffff;
 }

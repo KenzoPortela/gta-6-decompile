@@ -6,13 +6,13 @@
 #include "unsorted/140ace090.h"
 #include "unsorted/144ffef50.h"
 
-void sub_142788400(struct s_142788400_0 *a1)
+struct s_142788400_16 *sub_142788400(struct s_142788400_0 *a1)
 {
-    struct s_142788400_33 *v1;
+    struct s_142788400_16 *v1;
 
-    v1 = (struct s_142788400_33 *)sub_144fff0e0(*(uint32_u *)(a1->f0x8_64 + 156));
+    v1 = (struct s_142788400_16 *)sub_144fff0e0(*(uint32_u *)(a1->f0x8_64 + 156));
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_140ace090(*(uint64_u *)&g_14a922bd0, v1->f0x8_64 & 0xfffffffffffffff0); return;
+    return sub_140ace090(*(uint64_u *)&g_14a922bd0, v1->f0x8_64 & 0xfffffffffffffff0);
 }

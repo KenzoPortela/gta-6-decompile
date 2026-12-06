@@ -10,15 +10,15 @@
 #include "unsorted/141e49230.h"
 #include "unsorted/144e6cf90.h"
 
-uint64_t sub_141fe3ac0(void *a1, void *a2)
+void sub_141fe3ac0(void *a1, void *a2)
 {
-    void *v1, *v12, *v13, *v17;
+    void *v1, *v12, *v13, *v19;
     uint64_t v2, v5, v6, v8, v10, v11, v14, v15;
-    uint32_t v3, v4;
+    uint32_t v3, v4, v17, v18;
     struct s_144e6cf90_0 *v7;
     struct s_144e6cf90_0 *v9;
     struct s_141fe3ac0_32 *v16;
-    uint8_t v18;
+    uint8_t v20;
     uint8_t local_70[8];
     uint64_t local_68;
     uint8_t local_58[32];
@@ -59,8 +59,11 @@ uint64_t sub_141fe3ac0(void *a1, void *a2)
     VCALL(a2, 18)(a2, *(uint16_u *)&g_147ec8826, *(uint64_u *)v12);
     VCALL(a2, 18)(a2, *(uint16_u *)&g_147ec8828, *(uint64_u *)v13);
     v16 = *(ptr_u *)((uint64_t)a1 + 0x4469a0);
-    v17 = (void *)v16->f0xc68_64;
-    v18 = *(uint8_t *)(v16->f0xc70_64 + (uint64_t)((*(uint32_u *)(v17 + ((uint64_t)*(uint8_t *)((uint64_t)a1 + 0x4469a8) << 2)) >> 15) & 0x1ff) * 24 + 317);
-    VCALL(a2, 12)(a2, *(uint64_u *)(v16->f0xc60_64 + ((uint64_t)v18 << 3)), v17, 2319);
-    return VCALL(a2, 44)(a2, v3 >> 4, v4 >> 4, 1);
+    v17 = v3 >> 4;
+    v18 = v4 >> 4;
+    v19 = (void *)v16->f0xc68_64;
+    v20 = *(uint8_t *)(v16->f0xc70_64 + (uint64_t)((*(uint32_u *)(v19 + ((uint64_t)*(uint8_t *)((uint64_t)a1 + 0x4469a8) << 2)) >> 15) & 0x1ff) * 24 + 317);
+    VCALL(a2, 12)(a2, *(uint64_u *)(v16->f0xc60_64 + ((uint64_t)v20 << 3)), v19, 2319);
+    VCALL(a2, 44)(a2, v17, v18, 1);
+    return;
 }

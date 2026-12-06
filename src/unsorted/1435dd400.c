@@ -24,7 +24,7 @@ void sub_1435dd400(void)
     v2 = (struct s_1435dd400_36 *)sub_145425710();
     if (v2 != NULL) {
         v3 = (struct s_1435dd400_37 *)v2->f0x8_64;
-        if ((uint16_t)(v3->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+        if ((uint16_t)((uint32_t)v3->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             *(uint16_u *)&local_10[4] = v2->f0x16_16;
             *(uint32_u *)local_10 = v2->f0x12_32;
             v1->f0x121a4_8 = 1;

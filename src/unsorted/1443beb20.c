@@ -3,7 +3,7 @@
 #include "unsorted/1443beb20.h"
 #include "unsorted/1443be9d0.h"
 
-uint128_t sub_1443beb20(struct s_1443beb20_0 *a1)
+void sub_1443beb20(struct s_1443beb20_0 *a1)
 {
     float v1, v2, v3, v4, v5, v6;
 
@@ -31,5 +31,5 @@ uint128_t sub_1443beb20(struct s_1443beb20_0 *a1)
     if (v6 > 0.0f) {
         a1->f0x24_f32 = v6;
     }
-    return 0;
+    return;
 }

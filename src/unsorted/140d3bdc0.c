@@ -46,7 +46,7 @@ int32_t sub_140d3bdc0(struct s_140d3bdc0_0 *a1)
         return 0;
     }
     if ((uint32_t)sub_144e92640(v3, 207) == -1) {
-        v6 = (struct s_140d3bdc0_33 *)sub_1452f0240(v2->f0x650_64);
+        v6 = (struct s_140d3bdc0_33 *)sub_1452f0240(v2->f0x650_64, 207);
         if (v6 != NULL) {
             v7 = (struct s_140d3bdc0_34 *)v6->f0x128_64;
             if (v7 != NULL) {

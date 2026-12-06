@@ -11,7 +11,7 @@
 void sub_141f7cb60(struct s_141f7cb60_0 *a1)
 {
     uint64_t v1;
-    uint32_t v2, v3, v5, v6, v7, v8, v9;
+    uint32_t v2, v3, v5, v6, v7, v8, v9, v10, v11;
     struct s_141f7cb60_33 *v4;
     uint8_t local_20[16];
 
@@ -44,15 +44,17 @@ void sub_141f7cb60(struct s_141f7cb60_0 *a1)
     if (v7 != 0) {
         v5 = (v5 & 0xfffffff3) | 8;
     }
-    v8 = v5 & 0x80;
-    if (v8 != 0) {
+    v8 = v6 | v7;
+    v9 = v5 & 0x80;
+    if (v9 != 0) {
         v5 = v5 & 0xffffff7f;
     }
-    v9 = v5 & 0x40;
-    if (v9 != 0) {
+    v10 = v8 | v9;
+    v11 = v5 & 0x40;
+    if (v11 != 0) {
         v5 = (v5 & 0xffffff3f) | 0x80;
     }
-    if ((v6 | v7 | v8 | v9) != 0) {
+    if ((v10 | v11) != 0) {
         a1->f0x8c_32 = v5;
     }
     return;

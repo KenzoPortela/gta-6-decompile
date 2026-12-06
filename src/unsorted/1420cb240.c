@@ -5,7 +5,7 @@
 #include "unsorted/144f1aa50.h"
 #include "unsorted/144f1b390.h"
 
-void class_1465eac40__vf1(struct class_1465eac40 *self, struct s_1420cb240_1 *a2)
+uint64_t class_1465eac40__vf1(struct class_1465eac40 *self, struct s_1420cb240_1 *a2)
 {
     struct s_144f1aa50_2 *v1;
     struct s_144f1aa50_0 *v2, *v5;
@@ -26,10 +26,10 @@ void class_1465eac40__vf1(struct class_1465eac40 *self, struct s_1420cb240_1 *a2
     v5 = (struct s_144f1aa50_0 *)a2->f0x0_64;
     v6 = a2->f0x8_64;
     if (v5 == NULL) {
-        ((fn_t)v6)(6, v4); return;
+        return ((fn_t)v6)(6, v4);
     }
     if (v6 != (uint64_t)sub_144f1b390) {
-        ((fn_t)v6)(v5, 6, v4); return;
+        return ((fn_t)v6)(v5, 6, v4);
     }
-    sub_144f1aa50(v5, 6, v4); return;
+    return sub_144f1aa50(v5, 6, v4);
 }

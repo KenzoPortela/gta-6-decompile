@@ -35,6 +35,7 @@ int8_t sub_1417a9a00(struct s_1417a9a00_0 *a1)
     v6 = 0;
     for (;;) {
         v7 = (v3 & 1) | v4->f0x38_8;
+        v3 = v7;
         if ((a1->f0x4d0_8 & 8) != 0) {
             *(uint64_u *)local_58 = 0;
             *(uint32_u *)&local_58[24] = 4;
@@ -56,7 +57,6 @@ int8_t sub_1417a9a00(struct s_1417a9a00_0 *a1)
         v2 = a1->f0x16a4_32;
         v9 = v6 + 1;
         if (((v9 < v2) & (v6 < 2) & v1) != 0) {
-            v3 = v7;
             v4 = (void *)v4 + 640;
             v5 = (void *)v5 + 128;
             v6 = v9;

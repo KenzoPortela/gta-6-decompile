@@ -73,7 +73,7 @@ int8_t sub_143450980(struct s_143450980_0 *a1, void *a2)
     return (uint8_t)v9 ^ 1;
 }
 
-void sub_143450a60(struct s_143450a60_0 *a1, uint128_t a2)
+struct s_14296fa50_0 *sub_143450a60(struct s_143450a60_0 *a1, uint128_t a2)
 {
     uint32_t v1;
     struct s_143450a60_32 *v2;
@@ -101,17 +101,17 @@ void sub_143450a60(struct s_143450a60_0 *a1, uint128_t a2)
         if (v5 != 0) {
             v6 = (void *)(v5 + 8144);
             sub_140a00d80(v6, 0);
-            sub_140a00ca0(v6);
-            sub_140bd3520(v6);
-            sub_140437dc0(v6);
-            sub_140fc8c50(v6);
+            sub_140a00ca0(v6, 0);
+            sub_140bd3520(v6, 0);
+            sub_140437dc0(v6, 0);
+            sub_140fc8c50(v6, 0);
         }
     }
     v7 = (struct s_14296fa50_0 *)sub_14100fa50(a1->f0x9c_32);
     if (v7 == NULL) {
-        return;
+        return v7;
     }
-    sub_14296fa50(v7, a2); return;
+    return sub_14296fa50(v7, a2);
 }
 
 void sub_143450b70(struct s_143450b70_0 *a1, uint128_t a2)

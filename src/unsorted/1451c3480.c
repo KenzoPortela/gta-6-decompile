@@ -12,18 +12,18 @@
 void sub_1451c3480(struct s_1451c3480_0 *a1, void *a2)
 {
     v256_t v1, v2;
-    uint64_t v3, v5, v15, v22, v27;
-    uint32_t v4, v16, v21;
-    void *v6, *v7, *v20;
+    uint64_t v3, v5, v15, v23, v28;
+    uint32_t v4, v16, v22;
+    void *v6, *v7, *v21;
     struct s_1451c3480_33 *v8, *v9, *v10;
     struct s_1451c3480_34 *v11;
     uint8_t v12, v13;
-    float v14, v25, v26, v28;
-    bool v17, v29;
-    uint16_t v18;
-    struct s_1451c3480_35 *v19;
-    struct s_1451c3480_36 *v23;
-    struct s_1451c3480_37 *v24;
+    float v14, v26, v27, v29;
+    bool v17, v18, v30;
+    uint16_t v19;
+    struct s_1451c3480_35 *v20;
+    struct s_1451c3480_36 *v24;
+    struct s_1451c3480_37 *v25;
     uint32_t local_9c;
     uint8_t local_98[64];
     uint8_t local_58[64];
@@ -64,31 +64,31 @@ void sub_1451c3480(struct s_1451c3480_0 *a1, void *a2)
                 v14 = v11->f0x268_f32;
                 v15 = (uint64_t)as_u32(v14);
                 while (!(0.0f >= v14)) {
-                    v16 = v11->f0x268_32;
+                    v16 = atomic_cas32((uint64_t)&v11->f0x268_32, (uint32_t)v15, 0);
                     v17 = (uint32_t)v15 == v16;
-                    v11->f0x268_32 = v17 ? 0 : v16;
                     v15 = v17 ? v15 : (uint64_t)v16;
-                    if (!f32_lessgreater(v14, as_f32((uint32_t)v15)) && !f32_unordered(v14, as_f32((uint32_t)v15))) break;
+                    v18 = f32_unordered(v14, as_f32((uint32_t)v15));
+                    if (!f32_lessgreater(v14, as_f32((uint32_t)v15)) && !v18) break;
                     v14 = as_f32((uint32_t)v15);
                 }
             }
-            v18 = a1->f0x5c_16;
-            if (v18 == 0xffff) {
+            v19 = a1->f0x5c_16;
+            if (v19 == 0xffff) {
                 return;
             }
-            v19 = (struct s_1451c3480_35 *)sub_1401bd7d0();
-            v20 = (void *)v19->f0x8_64;
-            if (v20 == NULL) {
+            v20 = (struct s_1451c3480_35 *)sub_1401bd7d0();
+            v21 = (void *)v20->f0x8_64;
+            if (v21 == NULL) {
                 return;
             }
-            v21 = *(uint32_u *)((void *)a1 + ((uint64_t)(~*(uint32_u *)(v20 + v18 * v19->f0x14_32 + 28) >> 31) << 2));
-            v22 = *(uint64_u *)v5 + ((uint32_t)(uint16_t)v21 << 4);
-            if (*(uint16_u *)(v22 + 8) == (uint16_t)(v21 >> 16)) {
-                v23 = *(ptr_u *)v22;
-                if (v23 != NULL) {
-                    v24 = (struct s_1451c3480_37 *)v23->f0x20_64;
-                    if (v24 != NULL) {
-                        v24->f0x26d_8 = 1;
+            v22 = *(uint32_u *)((void *)a1 + ((uint64_t)(~*(uint32_u *)(v21 + v19 * v20->f0x14_32 + 28) >> 31) << 2));
+            v23 = *(uint64_u *)v5 + ((uint32_t)(uint16_t)v22 << 4);
+            if (*(uint16_u *)(v23 + 8) == (uint16_t)(v22 >> 16)) {
+                v24 = *(ptr_u *)v23;
+                if (v24 != NULL) {
+                    v25 = (struct s_1451c3480_37 *)v24->f0x20_64;
+                    if (v25 != NULL) {
+                        v25->f0x26d_8 = 1;
                     }
                 }
             }
@@ -96,20 +96,19 @@ void sub_1451c3480(struct s_1451c3480_0 *a1, void *a2)
             if (v13 == 0) {
                 return;
             }
-            v25 = as_f32(local_9c);
-            v26 = v11->f0x268_f32;
-            v27 = (uint64_t)as_u32(v26);
-            while (!(v25 >= v26)) {
-                v28 = v11->f0x268_f32;
-                v29 = (uint32_t)v27 == as_u32(v28);
-                v11->f0x268_f32 = v29 ? v25 : v28;
-                v27 = v29 ? v27 : (uint64_t)as_u32(v28);
-                if (f32_lessgreater(v26, as_f32((uint32_t)v27))) {
-                    v26 = as_f32((uint32_t)v27);
+            v26 = as_f32(local_9c);
+            v27 = v11->f0x268_f32;
+            v28 = (uint64_t)as_u32(v27);
+            while (!(v26 >= v27)) {
+                v29 = as_f32(atomic_cas32((uint64_t)&v11->f0x268_32, (uint32_t)v28, as_u32(v26)));
+                v30 = (uint32_t)v28 == as_u32(v29);
+                v28 = v30 ? v28 : (uint64_t)as_u32(v29);
+                if (f32_lessgreater(v27, as_f32((uint32_t)v28))) {
+                    v27 = as_f32((uint32_t)v28);
                     continue;
                 }
-                if (!f32_unordered(v26, as_f32((uint32_t)v27))) break;
-                v26 = as_f32((uint32_t)v27);
+                if (!f32_unordered(v27, as_f32((uint32_t)v28))) break;
+                v27 = as_f32((uint32_t)v28);
             }
         }
     } else {

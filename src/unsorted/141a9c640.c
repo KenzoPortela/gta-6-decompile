@@ -21,16 +21,18 @@
 #include "unsorted/1450efd40.h"
 #include "unsorted/1452ec100.h"
 
-int32_t sub_141a9c640(struct s_141a9c640_0 *a1, struct s_141a9c640_1 *a2, uint8_t a3, float a4, uint32_t a5)
+void sub_141a9c640(struct s_141a9c640_0 *a1, struct s_141a9c640_1 *a2, uint8_t a3, float a4, uint32_t a5)
 {
     uint64_t rdi;
     float v1, v9, v10, v11, v14, v15, v17;
-    uint32_t v2, v4, v16;
+    uint32_t v2, v4;
     struct s_141a9c640_32 *v3;
     uint64_t v5, v8, v12;
     struct s_141a9c640_33 *v6;
     int32_t v7;
     uint128_t v13;
+    uint8_t v16;
+    bool v18;
 
     v1 = as_f32(a5);
     v2 = a2->f0x9c_32;
@@ -47,7 +49,8 @@ int32_t sub_141a9c640(struct s_141a9c640_0 *a1, struct s_141a9c640_1 *a2, uint8_
             v7 = v6->f0x3b8_32;
             if (v7 >= 1) {
                 v8 = 0;
-                while ((uint32_t)*(uint16_u *)((void *)v6 + (v8 << 2) + 850) << 16 != 0x220000) {
+                for (;;) {
+                    if ((uint32_t)*(uint16_u *)((void *)v6 + (v8 << 2) + 850) << 16 == 0x220000) break;
                     v8 = v8 + 1;
                     if ((uint64_t)v7 == v8) goto L_b5;
                 }
@@ -70,7 +73,7 @@ L_b5:
         a1->f0x8_f32 = v11;
     }
     a1->f0x20_8 = 1;
-    v12 = ((int8_t (*)(FD_ANYARGS))sub_1400c0370)(a2,   &v13);
+    sub_1400c0370(a2,   &v12,   &v13);
     v14 = a1->f0x18_f32;
     v15 = a4 - a1->f0x14_f32 * 0.5f / as_f32((uint32_t)v13);
     if (a4 > v14 && v14 >= v15) {
@@ -88,13 +91,14 @@ L_b5:
         v16 = v4;
     } else {
         v17 = a1->f0x4_f32;
+        v18 = !(v17 > 0.0f);
         if (!(v17 > 0.0f)) {
             v1 = -0.5f;
         }
         a1->f0x4_f32 = v17 - v1;
-        v16 = (v12 & 0xffffffffffffff00) | (!(v17 > 0.0f) & (uint8_t)v4);
+        v16 = v18 & (uint8_t)v4;
     }
-    return v16;
+    return;
 }
 
 int8_t sub_141a9c890(struct s_141a9c890_0 *a1, struct s_141a9c890_1 *a2)
@@ -133,7 +137,7 @@ int8_t sub_141a9c890(struct s_141a9c890_0 *a1, struct s_141a9c890_1 *a2)
         } else {
             sub_140703bd0(v7 + 7536, local_38, v5, 0);
         }
-        ((void (*)(FD_ANYARGS))sub_143ba9840)(a2,   &v8);
+        sub_143ba9840(a2,   &v8);
         v9 = as_f32((uint32_t)as_u128(cosf(as_f32((uint32_t)v8) * 0.017453292f)));
         v10 = as_f32(*(uint32_u *)&local_38[8] & 0x7fffffff);
         v11 = !(v9 > v10);

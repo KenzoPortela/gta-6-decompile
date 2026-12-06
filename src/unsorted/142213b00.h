@@ -20,7 +20,7 @@ struct s_142213a00_0;
 struct s_142213b40_0;
 struct s_142213a00_0;
 
-uint64_t sub_142213b00(struct s_142213b00_0 *a1);
+void sub_142213b00(struct s_142213b00_0 *a1);
 uint64_t sub_142213b10(struct s_142213b10_0 *a1, uint64_t a2);
 uint64_t sub_142213b40(struct s_142213b40_0 *a1);
 void sub_142213b60(struct s_142213b60_0 *a1);

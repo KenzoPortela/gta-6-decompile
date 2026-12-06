@@ -47,7 +47,7 @@ int8_t sub_140f20680(uint32_t a1);
 uint64_t sub_140f206e0(struct s_140f206e0_0 *a1, struct class_1461bf888 *a2, struct s_140f206e0_2 *a3);
 struct s_140f20b70_0 *sub_140f20b70(struct s_140f20b70_0 *a1, struct s_140f20b70_1 *a2);
 void sub_140f20f80(struct class_1466d3ea0 *a1);
-int32_t sub_140f21440(struct class_1466de970 *a1);
+void sub_140f21440(struct class_1466de970 *a1);
 
 #ifdef __cplusplus
 }

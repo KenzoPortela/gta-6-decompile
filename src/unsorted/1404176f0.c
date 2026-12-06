@@ -10,7 +10,8 @@ struct s_1404176f0_1 *class_1461d9dc0__vf46(struct class_1461d9dc0 *self, struct
     struct s_1404176f0_32 *v1;
     int32_t v2, v3, v6;
     uint64_t v4;
-    uint32_t v5, v7;
+    uint32_t v5, v8;
+    bool v7;
 
     if (self->f0x294_32 != 0) {
         v1 = (struct s_1404176f0_32 *)self->f0x298_64;
@@ -41,12 +42,13 @@ struct s_1404176f0_1 *class_1461d9dc0__vf46(struct class_1461d9dc0 *self, struct
     *(uint128_u *)a2 = *(uint128_u *)((void *)self + 1024);
 L_b4:
     v6 = self->f0x4d8_32;
+    v7 = (uint32_t)v6 == (uint32_t)v4;
     if (v6 <= (int32_t)v4) {
-        if ((uint32_t)v6 != (uint32_t)v4) {
+        if (!v7) {
             return a2;
         }
-        v7 = self->f0x4d0_32;
-        if (v7 == -1 || v7 <= a2->f0x8_32) {
+        v8 = self->f0x4d0_32;
+        if (v8 == -1 || v8 <= a2->f0x8_32) {
             return a2;
         }
     }

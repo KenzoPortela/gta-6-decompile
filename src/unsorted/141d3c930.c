@@ -200,7 +200,7 @@ void *sub_141d3ce20(void *a1, struct s_141d3ce20_1 *a2, struct s_141d3cea0_2 *a3
         v3 = v2 << 3;
         v4 = *(ptr_u *)(a2->f0x8_64 + v3);
         if (v4 == NULL) goto continue_b5;
-        if ((uint32_t)VCALL(v4, 1)(v4)   == 5) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4)   == 5) {
             *(uint32_u *)a1 = v2;
             return *(ptr_u *)(a2->f0x8_64 + v3);
         }

@@ -30,7 +30,7 @@ int8_t class_1464f9710::vf4(struct s_14004dc20_0 *a2)
         v1 = v5;
         return this->f0x14_8 == 0;
     }
-    v6 = (struct s_142046210_32 *)sub_144eb37f0(((char *)((void *)v5)) + 64);
+    v6 = (struct s_142046210_32 *)sub_144eb37f0((void *)v5 + 64);
     if (v6 != v1) {
         v1 = v6;
         return this->f0x14_8 == 0;

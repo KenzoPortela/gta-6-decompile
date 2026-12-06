@@ -33,7 +33,7 @@ struct s_14001b020_1;
 int8_t sub_1444d3300(struct s_1407cd3d0_1 *a1, struct s_1444d3300_1 *a2, struct s_1444d3300_2 *a3);
 int8_t sub_1444d34e0(struct s_1407cd3d0_1 *a1, struct s_1444d34e0_1 *a2, struct s_1444d34e0_2 *a3);
 int8_t sub_1444d3570(struct s_1407cd3d0_1 *a1, uint64_t a2, struct s_1444d3570_2 *a3);
-void sub_1444d35f0(struct s_1407cd3d0_1 *a1, struct s_1444d35f0_1 *a2, struct s_1444d35f0_2 *a3);
+int32_t sub_1444d35f0(struct s_1407cd3d0_1 *a1, struct s_1444d35f0_1 *a2, struct s_1444d35f0_2 *a3);
 void sub_1444d36b0(struct s_1444d36b0_0 *a1, uint16_t a2, void *a3);
 
 #ifdef __cplusplus

@@ -3,14 +3,14 @@
 #include "unsorted/14380e830.h"
 #include "unsorted/14000aa70.h"
 
-float sub_14380e830(struct s_14380e830_0 *a1, struct s_14380e830_1 *a2)
+void sub_14380e830(struct s_14380e830_0 *a1, struct s_14380e830_1 *a2)
 {
-    float v1, v9, v11, v20, v22;
-    uint128_t v2, v3, v4, v5, v6, v7, v8, v10, v12, v13, v14, v15, v16, v17, v18, v19, v21;
+    float v1, v9, v11, v20;
+    uint128_t v2, v3, v4, v5, v6, v7, v8, v10, v12, v13, v14, v15, v16, v17, v18, v19;
 
     if ((a1->f0x4a0_8 & 0x10) == 0) {
         *(uint128_t *)&a1->f0x3e0_64 = 0;
-        return 0.0f;
+        return;
     }
     if (!(1e-6f > a1->f0x3d8_f32)) {
         v1 = a2->f0x70_f32;
@@ -39,11 +39,9 @@ float sub_14380e830(struct s_14380e830_0 *a1, struct s_14380e830_1 *a2)
         if (a2->f0xa0_8 == 0) {
             v20 = 1.0f - v20;
         }
-        v21 = v_shuffle64x2(v15, v15, 1, 2);
-        v22 = f32_fma(v20, as_f32((uint32_t)v21), a1->f0x3b8_f32);
-        a1->f0x3e8_f32 = v22;
-        return v22;
+        a1->f0x3e8_f32 = f32_fma(v20, as_f32((uint32_t)v_shuffle64x2(v15, v15, 1, 2)), a1->f0x3b8_f32);
+        return;
     }
     *(uint128_t *)&a1->f0x3e0_64 = 0;
-    return 0.0f;
+    return;
 }

@@ -15,11 +15,11 @@
 
 int8_t sub_145899590(struct s_145899590_0 *a1)
 {
-    uint64_t v1, v13, v14, v17, v19, v21, v22;
+    uint64_t v1, v13, v14, v17, v20, v22, v23;
     struct s_145899590_32 *v2;
-    uint32_t v3, v5, v6, v11, v12, v15, v16, v18, v20, v23;
+    uint32_t v3, v5, v6, v11, v12, v15, v16, v19, v21, v24;
     struct s_145899590_34 *v4;
-    void *v7;
+    void *v7, *v18;
     struct s_140686650_0 *v8;
     struct s_145899590_33 *v9;
     struct s_145899590_35 *v10;
@@ -49,7 +49,10 @@ int8_t sub_145899590(struct s_145899590_0 *a1)
     v4 = *(ptr_u *)&g_14abbe2e8;
     v5 = v3 & 0x1ffff;
     v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
-    if ((~v6 & v4->f0x30_32) != 0 || (v6 & 0x7fe0000) != (v3 & 0xfffe0000)) {
+    if ((~v6 & v4->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v6 & 0x7fe0000) != (v3 & 0xfffe0000)) {
         return 0;
     }
     v7 = (void *)v4->f0x0_64;
@@ -94,33 +97,34 @@ int8_t sub_145899590(struct s_145899590_0 *a1)
     }
 L_b13:
     v17 = v10->f0x8_64;
-    v18 = 0;
+    v18 = (void *)v10 + 64;
+    v19 = 0;
     for (;;) {
-        if (v18 >= (uint32_t)sub_144db6280(v17)) break;
-        v19 = sub_144db6390((void *)v10 + 64, v18);
-        if (v19 != 0) {
+        if (v19 >= (uint32_t)sub_144db6280(v17)) break;
+        v20 = sub_144db6390(v18, v19);
+        if (v20 != 0) {
             if (v15 == v11) {
-                v20 = v11;
+                v21 = v11;
                 goto continue_b23;
             }
-            v21 = (uint64_t)v15 << 3;
+            v22 = (uint64_t)v15 << 3;
             if (v15 != 0) {
-                v22 = 0;
+                v23 = 0;
                 do {
-                    if (*(uint64_u *)(local_118 + v22 + 104) == v19) goto L_b22;
-                    v22 = v22 + 8;
-                } while (v21 != v22);
+                    if (*(uint64_u *)(local_118 + v23 + 104) == v20) goto L_b22;
+                    v23 = v23 + 8;
+                } while (v22 != v23);
             }
-            v23 = v15 + 1;
-            *(uint32_u *)&local_e8[52] = v23;
-            *(uint64_u *)(local_118 + v21 + 104) = v19;
-            v15 = v23;
+            v24 = v15 + 1;
+            *(uint32_u *)&local_e8[52] = v24;
+            *(uint64_u *)(local_118 + v22 + 104) = v20;
+            v15 = v24;
         }
     L_b22:
-        v20 = v15;
+        v21 = v15;
     continue_b23:
-        v18 = v18 + 1;
-        v15 = v20;
+        v19 = v19 + 1;
+        v15 = v21;
     }
     VCALL(v2, 1)(v2, &local_e9, local_e8);
     return local_e9;

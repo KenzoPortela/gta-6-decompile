@@ -4,7 +4,7 @@
 
 float sub_140076cb0(int32_t a1)
 {
-    if (__builtin_expect(!!(a1 > 6), 0)) {
+    if (a1 > 6) {
         return 1.0f;
     }
     return *(float_u *)(g_149274020 + ((uint64_t)(uint32_t)a1 << 2));

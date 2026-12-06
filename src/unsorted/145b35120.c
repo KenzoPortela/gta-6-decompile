@@ -7,21 +7,21 @@
 #include "unsorted/1406991c0.h"
 #include "unsorted/1433a3a90.h"
 
-uint128_t sub_145b35120(void)
+void sub_145b35120(void)
 {
     *(v256_u *)&g_148759d24 = v256(0, 0, 0, 0);
     *(v256_u *)&g_148759d08 = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }
 
-uint128_t sub_145b35140(void)
+void sub_145b35140(void)
 {
     *(uint32_u *)&g_148759da8 = 0;
     *(v256_u *)&g_148759d68 = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }
 
-int32_t sub_145b35160(void)
+void sub_145b35160(void)
 {
     sub_145b351d0();
     *(uint64_u *)&g_148759ef8 = 0xffffffffffffffff;
@@ -33,7 +33,7 @@ int32_t sub_145b35160(void)
     *(uint16_u *)&g_148759f24 = *(uint16_u *)&g_148759f24 | 0x7ff;
     *(uint8_t *)&g_148759f26 = (*(uint8_t *)&g_148759f26 & 0xe0) | 0xf;
     *(uint32_u *)&g_148759f28 = 0;
-    return 0;
+    return;
 }
 
 void sub_145b351d0(void)

@@ -12,6 +12,7 @@ uint64_t sub_1409f21f0(struct s_1409f21f0_0 *a1, struct s_1409f21f0_1 *a2, uint3
     uint64_t v2;
     uint8_t v3;
     uint16_t v4;
+    uint32_t v7, v8;
     uint8_t local_38[3];
     uint8_t local_34[4];
     uint8_t local_30[16];
@@ -34,14 +35,14 @@ uint64_t sub_1409f21f0(struct s_1409f21f0_0 *a1, struct s_1409f21f0_1 *a2, uint3
         *(uint128_u *)a1 = 0;
         return (uint64_t)v5;
     }
-    if ((uint8_t)VCALL(v6, 0)(v6, 0xf4e15b2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 0))(v6, 0xf4e15b2)   == 0) {
         *(uint128_u *)a1 = 0;
     } else {
         a1->f0x0_64 = (uint64_t)&a2->f0x2e8_32;
         a1->f0x8_64 = (uint64_t)v6;
-        a2->f0x2e8_32 = a2->f0x2e8_32 + 1;
+        v7 = atomic_add32((uint64_t)&a2->f0x2e8_32, 1);
     }
     v5 = *(ptr_u *)local_30;
-    *(uint32_u *)v5 = *(uint32_u *)v5 - 1;
+    v8 = atomic_add32((uint64_t)v5, 0xffffffff);
     return (uint64_t)v5;
 }

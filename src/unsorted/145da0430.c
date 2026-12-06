@@ -3,87 +3,87 @@
 #include "unsorted/145da0430.h"
 #include "unsorted/1406d14d0.h"
 
-void sub_145da0430(void)
+uint64_t sub_145da0430(void)
 {
-    sub_1406d14d0(&g_146c0a028); return;
+    return sub_1406d14d0(&g_146c0a028);
 }
 
-void sub_145da0440(void)
+uint64_t sub_145da0440(void)
 {
-    sub_1406d14d0(&g_146c0a048); return;
+    return sub_1406d14d0(&g_146c0a048);
 }
 
-void sub_145da0450(void)
+uint64_t sub_145da0450(void)
 {
-    sub_1406d14d0(&g_146c0a068); return;
+    return sub_1406d14d0(&g_146c0a068);
 }
 
-void sub_145da0460(void)
+uint64_t sub_145da0460(void)
 {
-    sub_1406d14d0(&g_146c0a088); return;
+    return sub_1406d14d0(&g_146c0a088);
 }
 
-void sub_145da0470(void)
+uint64_t sub_145da0470(void)
 {
-    sub_1406d14d0(&g_146c0a0a8); return;
+    return sub_1406d14d0(&g_146c0a0a8);
 }
 
-void sub_145da0480(void)
+uint64_t sub_145da0480(void)
 {
-    sub_1406d14d0(&g_146c0a0c8); return;
+    return sub_1406d14d0(&g_146c0a0c8);
 }
 
-void sub_145da0490(void)
+uint64_t sub_145da0490(void)
 {
-    sub_1406d14d0(&g_146c0a0e8); return;
+    return sub_1406d14d0(&g_146c0a0e8);
 }
 
-void sub_145da04a0(void)
+uint64_t sub_145da04a0(void)
 {
-    sub_1406d14d0(&g_146c0a108); return;
+    return sub_1406d14d0(&g_146c0a108);
 }
 
-void sub_145da04b0(void)
+uint64_t sub_145da04b0(void)
 {
-    sub_1406d14d0(&g_146c0a128); return;
+    return sub_1406d14d0(&g_146c0a128);
 }
 
-void sub_145da04c0(void)
+uint64_t sub_145da04c0(void)
 {
-    sub_1406d14d0(&g_146c0a148); return;
+    return sub_1406d14d0(&g_146c0a148);
 }
 
-void sub_145da04d0(void)
+uint64_t sub_145da04d0(void)
 {
-    sub_1406d14d0(&g_146c0a168); return;
+    return sub_1406d14d0(&g_146c0a168);
 }
 
-void sub_145da04e0(void)
+uint64_t sub_145da04e0(void)
 {
-    sub_1406d14d0(&g_146c0a188); return;
+    return sub_1406d14d0(&g_146c0a188);
 }
 
-void sub_145da04f0(void)
+uint64_t sub_145da04f0(void)
 {
-    sub_1406d14d0(&g_146c0a1a8); return;
+    return sub_1406d14d0(&g_146c0a1a8);
 }
 
-void sub_145da0500(void)
+uint64_t sub_145da0500(void)
 {
-    sub_1406d14d0(&g_146c0a1c8); return;
+    return sub_1406d14d0(&g_146c0a1c8);
 }
 
-void sub_145da0510(void)
+uint64_t sub_145da0510(void)
 {
-    sub_1406d14d0(&g_146c0a1e8); return;
+    return sub_1406d14d0(&g_146c0a1e8);
 }
 
-void sub_145da0520(void)
+uint64_t sub_145da0520(void)
 {
-    sub_1406d14d0(&g_146c0a208); return;
+    return sub_1406d14d0(&g_146c0a208);
 }
 
-void sub_145da0530(void)
+uint64_t sub_145da0530(void)
 {
-    sub_1406d14d0(&g_146c0a228); return;
+    return sub_1406d14d0(&g_146c0a228);
 }

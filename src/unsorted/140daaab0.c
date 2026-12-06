@@ -4,7 +4,7 @@
 #include "unsorted/1401a19d0.h"
 #include "unsorted/144ed2680.h"
 
-void class_14664ccf0__vf4(void)
+uint64_t class_14664ccf0__vf4(void)
 {
     struct s_140daaab0_32 *v1;
     uint8_t v2;
@@ -13,8 +13,7 @@ void class_14664ccf0__vf4(void)
     v1 = (struct s_140daaab0_32 *)sub_144ed2680();
     v2 = v1->f0x297_8;
     local_18 = *(uint128_t *)((void *)v1 + 384);
-    sub_140daaae0(&local_18, v2);
-    return;
+    return sub_140daaae0(&local_18, v2);
 }
 
 uint64_t sub_140daaae0(void *a1, uint8_t a2)

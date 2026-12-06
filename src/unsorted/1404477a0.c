@@ -22,7 +22,7 @@ void *sub_1404477d0(struct s_1404477d0_0 *a1, uint32_t a2)
 {
     void *v1;
 
-    if (__builtin_expect(!!(a2 == 0 || a1 == NULL), 0)) {
+    if (a2 == 0 || a1 == NULL) {
         v1 = NULL;
     } else {
         v1 = (a1->f0xd0_32 & 0x7ff) == 119 ? (void *)a1 : NULL;
@@ -43,7 +43,10 @@ uint64_t sub_1404477f0(uint32_t a1)
     v1 = *(ptr_u *)&g_14abb6918;
     v2 = a1 & 0x1ffff;
     v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));
-    if ((~v3 & v1->f0x30_32) == 0 && (v3 & 0x7fe0000) == (a1 & 0xfffe0000)) {
+    if ((~v3 & v1->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v3 & 0x7fe0000) == (a1 & 0xfffe0000)) {
         v4 = (void *)v1->f0x0_64;
         if (v4 != NULL) {
             v5 = (struct s_1404477f0_33 *)sub_144da10f0(*(uint32_u *)(v4 + v2 * v1->f0x8_32 + 156));

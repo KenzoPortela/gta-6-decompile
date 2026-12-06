@@ -9,8 +9,8 @@
 
 void sub_14300d9f0(void)
 {
-    uint64_t v1, v4, v7, v8;
-    void *v2, *v5, *v6;
+    uint64_t v1, v4, v5, v8, v9;
+    void *v2, *v6, *v7;
     uint32_t v3;
 
     *(uint32_u *)&g_147f02884 = 0;
@@ -23,19 +23,20 @@ void sub_14300d9f0(void)
     *(uint64_u *)&g_147f02888 = 0;
     *(uint32_u *)&g_147f02880 = 0;
     if (v3 != 0) {
-        v4 = 0;
+        v4 = (uint64_t)v3 << 4;
+        v5 = 0;
         do {
-            v5 = v2 + v4;
-            *(uint32_u *)(v5 + 4) = 0;
-            v6 = v5 + 8;
-            v7 = *(uint64_u *)v6;
-            if (v7 != 0) {
-                sub_144d9c130(v7);
+            v6 = v2 + v5;
+            *(uint32_u *)(v6 + 4) = 0;
+            v7 = v6 + 8;
+            v8 = *(uint64_u *)v7;
+            if (v8 != 0) {
+                sub_144d9c130(v8);
             }
-            *(uint32_u *)v5 = 0;
-            *(uint64_u *)v6 = 0;
-            v4 = v4 + 16;
-        } while ((uint64_t)v3 << 4 != v4);
+            *(uint32_u *)v6 = 0;
+            *(uint64_u *)v7 = 0;
+            v5 = v5 + 16;
+        } while (v4 != v5);
         v2 = *(ptr_u *)&g_147f02878;
     }
     *(uint32_u *)&g_147f02874 = 0;
@@ -45,9 +46,9 @@ void sub_14300d9f0(void)
     *(uint64_u *)&g_147f02878 = 0;
     *(uint32_u *)&g_147f02894 = 0;
     *(uint32_u *)&g_147f02870 = 0;
-    v8 = *(uint64_u *)&g_147f02898;
-    if (v8 != 0) {
-        sub_144d9c130(v8);
+    v9 = *(uint64_u *)&g_147f02898;
+    if (v9 != 0) {
+        sub_144d9c130(v9);
     }
     *(uint64_u *)&g_147f02898 = 0;
     *(uint32_u *)&g_147f02890 = 0;

@@ -16,5 +16,5 @@ uint64_t sub_145e57560(struct s_145e57560_0 *a1, struct s_14503e5b0_0 *a2)
     v3 = (void *)a1->f0x8_64;
     a1->f0x18_32 = v2 + 1;
     *(ptr_u *)(v3 + ((uint64_t)v2 << 3)) = a2;
-    return ((uint64_t (*)(FD_ANYARGS))sub_14503e5b0)(a2);
+    return sub_14503e5b0(a2);
 }

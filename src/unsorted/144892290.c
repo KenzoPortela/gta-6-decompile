@@ -24,7 +24,7 @@ __regs_t sub_144892290(struct s_144892290_0 *a1)
     v4 = v3 + 156;
     v5 = (struct s_145ecb5a0_0 *)sub_1451cada0(*(uint32_u *)v4);
     if (v5 == NULL) {
-        ((void (*)(FD_ANYARGS))sub_14052a0c0)(*(uint64_u *)&g_14ab56e30, v3, *(uint16_u *)(v3 + 192), 0x2004b, 1, 1, 1, 1, 5,   &v6);
+        sub_14052a0c0(*(uint64_u *)&g_14ab56e30, v3, *(uint16_u *)(v3 + 192), 0x2004b, 1, 1, 1, 1, 5,   &v6);
         v5 = (struct s_145ecb5a0_0 *)sub_1451cada0(*(uint32_u *)v4);
         if (v5 == NULL) {
             v2->f0x438_8 = v2->f0x438_8 & 0xbf;

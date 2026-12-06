@@ -7,13 +7,13 @@
 #include "unsorted/140073030.h"
 #include "unsorted/1400bf270.h"
 #include "unsorted/1400f9050.h"
+#include "unsorted/1403568b0.h"
 #include "unsorted/14056e730.h"
 #include "unsorted/140643cd0.h"
 #include "unsorted/140fb4030.h"
 #include "unsorted/141cf0e80.h"
 #include "unsorted/141d49650.h"
 #include "unsorted/141dd86d0.h"
-#include "unsorted/142252320.h"
 #include "unsorted/144fc1290.h"
 #include "unsorted/14554dca0.h"
 #include "unsorted/1458907d0.h"
@@ -264,15 +264,15 @@ void sub_142cbab50(struct s_142cbab50_0 *a1, struct s_142cbab50_1 *a2)
 
 void sub_142cbad20(struct s_142cbad20_0 *a1, int32_t a2, uint64_t a3)
 {
-    uint64_t v1, v12, v14;
+    uint64_t v1, v13, v15;
     struct s_14056eb30_0 *v2;
-    void *v3, *v10, *v15, *v16;
+    void *v3, *v10, *v11, *v16, *v17;
     struct s_14056eb30_0 *v4;
     struct s_14056eb30_0 *v5;
     struct s_14056eb30_0 *v6;
     struct s_14056eb30_0 *v7;
     struct s_14056eb30_0 *v8;
-    uint16_t v9, v11, v13;
+    uint16_t v9, v12, v14;
     uint8_t local_178[52];
     uint8_t local_138[264];
 
@@ -326,24 +326,25 @@ void sub_142cbad20(struct s_142cbad20_0 *a1, int32_t a2, uint64_t a3)
     }
     v9 = *(uint16_u *)&local_178[24];
     v10 = (void *)a1 + (int64_t)a2 * 56;
-    v11 = *(uint16_u *)(v10 + 40);
-    v12 = sub_144fc1290(1, a3);
-    v13 = a1->f0x8_16;
-    if (v13 != a1->f0xa_16) {
-        v14 = v13;
+    v11 = v10 + 16;
+    v12 = *(uint16_u *)(v10 + 40);
+    v13 = sub_144fc1290(1, a3);
+    v14 = a1->f0x8_16;
+    if (v14 != a1->f0xa_16) {
+        v15 = v14;
     } else {
-        sub_145d074e0(a1, (uint64_t)v13 + 16, v13);
-        v14 = a1->f0x8_16;
+        sub_145d074e0(a1, (uint64_t)v14 + 16, v14);
+        v15 = a1->f0x8_16;
     }
-    v15 = (void *)a1->f0x0_64;
-    a1->f0x8_16 = v14 + 1;
-    v16 = v15 + (uint64_t)(uint16_t)v14 * 20;
-    *(uint32_u *)v16 = v11;
-    *(uint32_u *)(v16 + 4) = v9;
-    *(uint32_u *)(v16 + 8) = v12;
-    *(uint8_t *)(v16 + 12) = 1;
-    *(uint32_u *)(v16 + 16) = a2;
-    sub_14554dca0(v10 + 16, local_178);
+    v16 = (void *)a1->f0x0_64;
+    a1->f0x8_16 = v15 + 1;
+    v17 = v16 + (uint64_t)(uint16_t)v15 * 20;
+    *(uint32_u *)v17 = v12;
+    *(uint32_u *)(v17 + 4) = v9;
+    *(uint32_u *)(v17 + 8) = v13;
+    *(uint8_t *)(v17 + 12) = 1;
+    *(uint32_u *)(v17 + 16) = a2;
+    sub_14554dca0(v11, local_178);
     sub_145b321f0(local_178);
     return;
 }

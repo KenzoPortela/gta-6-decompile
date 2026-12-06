@@ -82,14 +82,14 @@ int8_t sub_142a4ff90(uint32_t a1)
 
 struct class_14659e650 *sub_142a4ffc0(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_1469699b0));
+    return *(ptr_u *)&g_1469699b0;
 }
 
 void sub_142a4ffd0(uint64_t a1, struct class_146318610 *a2)
 {
     if (a2 != NULL) {
         a2->f0x8_32 = 0;
-        a2->vt = ((struct class_146318610_vtbl *)((void *)&g_146318610));
+        a2->vt = (void *)&g_146318610;
     }
     return;
 }

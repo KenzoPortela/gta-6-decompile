@@ -10,8 +10,9 @@
 int32_t sub_14525fd40(struct s_14525fd40_0 *a1)
 {
     uint32_t v1;
-    uint64_t v2;
-    struct s_14525fd40_32 *v3, *v4, *v5;
+    int64_t v2;
+    struct s_14525fd40_32 *v3, *v5;
+    uint64_t v4;
 
     a1->f0x10_32 = 0;
     v1 = a1->f0x4_32;
@@ -19,13 +20,13 @@ int32_t sub_14525fd40(struct s_14525fd40_0 *a1)
         v2 = v1;
     } else {
         v3 = (struct s_14525fd40_32 *)a1->f0x8_64;
-        v4 = v3;
+        v4 = (uint64_t)v1 * 52 + (uint64_t)v3;
         do {
-            v2 = sub_14525fd90(v4);
-            v5 = (void *)v4 + 52;
-            a1->f0x10_f32 = a1->f0x10_f32 + v4->f0x30_f32;
-            v4 = v5;
-        } while ((uint64_t)v4 != (uint64_t)v1 * 52 + (uint64_t)v3);
+            v2 = sub_14525fd90(v3);
+            v5 = (void *)v3 + 52;
+            a1->f0x10_f32 = a1->f0x10_f32 + v3->f0x30_f32;
+            v3 = v5;
+        } while ((uint64_t)v3 != v4);
     }
     return v2;
 }

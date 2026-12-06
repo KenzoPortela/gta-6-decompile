@@ -68,7 +68,7 @@ int32_t sub_142adbb00(struct s_144079490_0 *a1, void *a2, void *a3);
 struct class_14659e650 *sub_142adbb40(void);
 int32_t sub_142adbc40(struct s_144079490_0 *a1, void *a2, void *a3);
 struct class_14659e650 *sub_142adbc80(void);
-void sub_142adbc90(struct class_1463245b0 *a1);
+uint64_t sub_142adbc90(struct class_1463245b0 *a1);
 
 #ifdef __cplusplus
 }

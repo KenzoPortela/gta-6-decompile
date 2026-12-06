@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145a2ce50.h"
+#include "unsorted/14001cc30.h"
 #include "unsorted/140057650.h"
 #include "unsorted/1400f2190.h"
 #include "unsorted/141795170.h"
@@ -32,7 +33,7 @@ void sub_145a2cea0(void)
     struct s_144079490_0 *v1;
     uint64_t v2, v3, v6;
     void *v4;
-    struct s_142943750_0 *v5;
+    struct s_142942040_0 *v5;
     uint16_t v7;
     uint8_t local_28[12];
 
@@ -45,15 +46,15 @@ void sub_145a2cea0(void)
         v3 = 0;
         for (;;) {
             v4 = (void *)(*(uint64_u *)local_28 + v2);
-            v5 = (struct s_142943750_0 *)sub_1429437c0(v4, *(uint8_t *)(v4 + 16), *(uint32_u *)(v4 + 20), *(uint64_u *)(v4 + 24), *(uint8_t *)(v4 + 36), *(uint8_t *)(v4 + 37));
+            v5 = (struct s_142942040_0 *)sub_1429437c0(v4, *(uint8_t *)(v4 + 16), *(uint32_u *)(v4 + 20), *(uint64_u *)(v4 + 24), *(uint8_t *)(v4 + 36), *(uint8_t *)(v4 + 37));
             if (*(uint8_t *)(v4 + 38) == 1) {
                 v6 = sub_142943750(v5);
                 *(uint8_t *)(v6 + 30) = *(uint8_t *)(v4 + 40);
                 *(uint8_t *)(v6 + 29) = *(uint8_t *)(v4 + 39);
             }
             v3 = v3 + 1;
-            if (v3 >= *(uint16_u *)&local_28[8]) break;
             v2 = v2 + 48;
+            if (v3 >= *(uint16_u *)&local_28[8]) break;
         }
     }
     v7 = *(uint16_u *)&local_28[10];

@@ -2,17 +2,17 @@
 #include "imports.h"
 #include "unsorted/14497dd30.h"
 
-void sub_14497dd30(struct s_14497dd30_0 *a1, void *a2, void *a3, uint64_t a4, uint32_t a5)
+int32_t sub_14497dd30(struct s_14497dd30_0 *a1, void *a2, void *a3, uint64_t a4, uint32_t a5)
 {
     int32_t v1;
     uint32_t v2;
     void *v3, *v5, *v6;
-    uint64_t v4, v7;
+    uint64_t v4, v7, v8;
 
     v1 = a5;
     v2 = a1->f0x30_32;
     if (((v2 == 0) | (v1 < 1)) != 0) {
-        return;
+        return (uint64_t)(uint32_t)v1;
     }
     v3 = *(ptr_u *)(a1->f0x1c8_64 + 16);
     v4 = (uint32_t)v1;
@@ -25,13 +25,14 @@ void sub_14497dd30(struct s_14497dd30_0 *a1, void *a2, void *a3, uint64_t a4, ui
             v7 = v7 + 1;
             v6 = v6 + 3;
         } while (v2 != v7);
+        v8 = (uint32_t)(v4 - 1);
         if ((int32_t)v4 > 1) {
             a4 = (uint32_t)a4 + 1;
             a2 = a2 + 8;
-            v4 = (uint32_t)(v4 - 1);
+            v4 = v8;
         } else {
             break;
         }
     }
-    return;
+    return v8;
 }

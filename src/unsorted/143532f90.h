@@ -7,7 +7,7 @@ extern "C" {
 #define s_143532f90_33 s_140001440_32
 
 
-float sub_143532f90(void *a1, void *a2, uint8_t a3, float a4, uint64_t a5);
+void sub_143532f90(void *a1, void *a2, uint8_t a3, float a4, uint64_t a5);
 
 #ifdef __cplusplus
 }

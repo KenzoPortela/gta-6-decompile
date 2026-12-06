@@ -5,26 +5,27 @@
 
 void sub_14265e460(uint32_t a1, void *a2, struct s_14265e460_2 *a3, uint32_t a4)
 {
-    uint64_t v1;
-    struct s_14265e460_32 *v2;
-    uint32_t v3;
+    uint64_t v1, v2;
+    struct s_14265e460_32 *v3;
+    uint32_t v4;
 
     if (a1 == 0) {
         *(uint128_u *)a3 = 0;
         return;
     }
-    v1 = 0;
+    v1 = (uint64_t)a1 << 3;
+    v2 = 0;
     for (;;) {
-        v2 = *(ptr_u *)(a2 + v1);
-        if (v2->f0x0_32 == a4) break;
-        v1 = v1 + 8;
-        if ((uint64_t)a1 << 3 == v1) {
+        v3 = *(ptr_u *)(a2 + v2);
+        if (v3->f0x0_32 == a4) break;
+        v2 = v2 + 8;
+        if (v1 == v2) {
             *(uint128_u *)a3 = 0;
             return;
         }
     }
-    v3 = v2->f0x1c_32;
-    a3->f0x0_64 = v2->f0x20_64;
-    a3->f0x8_32 = v3;
+    v4 = v3->f0x1c_32;
+    a3->f0x0_64 = v3->f0x20_64;
+    a3->f0x8_32 = v4;
     return;
 }

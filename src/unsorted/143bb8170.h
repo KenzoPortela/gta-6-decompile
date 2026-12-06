@@ -124,14 +124,14 @@ void sub_143bb8490(struct class_146535210 *a1, struct s_143bb8490_1 *a2);
 void sub_143bb8910(void);
 void sub_143bb8930(struct s_143bb8930_0 *a1);
 void sub_143bb8950(struct s_143bb8950_0 *a1);
-void sub_143bb89a0(void);
+uint64_t sub_143bb89a0(void);
 void sub_143bb8a90(void *a1, uint64_t a2);
 void sub_143bb8b10(struct s_143bb8e70_0 *a1);
 void sub_143bb8bf0(struct s_143bb8bf0_0 *a1);
 void sub_143bb8c50(struct s_143bb8c50_0 *a1);
 void sub_143bb8d60(struct s_143bb8d60_0 *a1);
 void sub_143bb8e30(struct s_143bb8e30_0 *a1);
-int32_t sub_143bb8e70(struct s_143bb8e70_0 *a1);
+void sub_143bb8e70(struct s_143bb8e70_0 *a1);
 
 #ifdef __cplusplus
 }

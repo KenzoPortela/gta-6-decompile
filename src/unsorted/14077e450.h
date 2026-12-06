@@ -69,9 +69,9 @@ struct s_1407800a0_0;
 struct s_140095710_0;
 struct s_140055dd0_32;
 
-uint64_t sub_14077e450(struct s_1453c0990_0 *a1, struct s_1407800a0_0 *a2, uint64_t a3, struct s_14077e560_2 *a4, uint64_t a5);
-int32_t sub_14077e560(struct s_1453c0990_0 *a1, struct s_1407800a0_0 *a2, struct s_14077e560_2 *a3, struct s_1453c0990_3 *a4);
-int32_t sub_14077e570(void *a1, struct s_1411a7720_0 *a2, struct s_14077e570_2 *a3, void *a4);
+void sub_14077e450(struct s_1453c0990_0 *a1, struct s_1407800a0_0 *a2, uint64_t a3, struct s_14077e560_2 *a4, uint64_t a5);
+void sub_14077e560(struct s_1453c0990_0 *a1, struct s_1407800a0_0 *a2, struct s_14077e560_2 *a3, struct s_1453c0990_3 *a4);
+__regs_t sub_14077e570(void *a1, struct s_1411a7720_0 *a2, struct s_14077e570_2 *a3, void *a4);
 
 #ifdef __cplusplus
 }

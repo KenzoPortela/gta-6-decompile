@@ -33,7 +33,7 @@ void sub_143c29520(struct s_143c29520_0 *a1, struct s_141743130_1 *a2, struct s_
     if (v3 == 0) {
         v6 = NULL;
     } else {
-        v6 = (struct s_141743130_3 *)sub_14526e340(((struct s_1404372d0_0 *)(local_48)));
+        v6 = (struct s_141743130_3 *)sub_14526e340(local_48);
     }
     v7 = (struct s_143c29520_32 *)sub_140871a00();
     if (v7 == NULL) {

@@ -13,7 +13,7 @@ void sub_141d0ab60(struct s_141d0ab60_0 *a1, struct s_140b844a0_0 *a2, void *a3,
 
     if (a3 != NULL) {
         sub_1440330f0(local_2c);
-        if ((uint8_t)VCALL(a3, 1)(a3, local_2c)   != 0) goto L_b3;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 1))(a3, local_2c)   != 0) goto L_b3;
     }
     if (a1->f0x125_8 != 1) {
         sub_140b844a0(a2, 1);

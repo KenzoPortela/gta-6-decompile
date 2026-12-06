@@ -9,9 +9,9 @@
 
 void sub_145402ba0(struct s_145402ba0_0 *a1)
 {
-    void *v1, *v4, *v5, *v9, *v12;
+    void *v1, *v4, *v5, *v9, *v11, *v13;
     int64_t v2;
-    uint64_t v3, v6, v7, v8, v10, v11;
+    uint64_t v3, v6, v7, v8, v10, v12;
 
     sub_14087f790(a1);
     a1->f0x170_32 = 0;
@@ -55,11 +55,12 @@ void sub_145402ba0(struct s_145402ba0_0 *a1)
         v9 = v1 - 8;
         v10 = *(uint64_u *)v9;
         if (v10 != 0) {
-            v11 = (v10 << 3) + (v10 << 5);
+            v11 = v1 - 40;
+            v12 = (v10 << 3) + (v10 << 5);
             do {
-                sub_144e510e0(v1 - 40 + v11);
-                v11 = v11 - 40;
-            } while (v11 != 0);
+                sub_144e510e0(v11 + v12);
+                v12 = v12 - 40;
+            } while (v12 != 0);
         }
         sub_140108890(v9);
     } else {
@@ -67,9 +68,9 @@ void sub_145402ba0(struct s_145402ba0_0 *a1)
     }
 L_b2:
     a1->f0x178_64 = 0;
-    v12 = (void *)a1->f0x180_64;
-    if (v12 != NULL) {
-        VCALL(v12, 0)(v12, 1);
+    v13 = (void *)a1->f0x180_64;
+    if (v13 != NULL) {
+        VCALL(v13, 0)(v13, 1);
     }
     a1->f0x180_64 = 0;
     a1->f0x18c_8 = 0;

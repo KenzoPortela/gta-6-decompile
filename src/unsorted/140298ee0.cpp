@@ -14,8 +14,8 @@ int32_t class_1465f1cc0::vf13()
     struct s_140298ee0_32 *v1;
     uint32_t v2, v4, v8, v9, v10;
     struct s_142212730_0 *v3;
-    uint64_t v5, v11;
-    void *v6, *v12;
+    uint64_t v5, v11, v12;
+    void *v6, *v13;
     struct s_140298ee0_33 *v7;
     uint64_t local_90;
     uint8_t local_88[16];
@@ -40,8 +40,8 @@ int32_t class_1465f1cc0::vf13()
                 v7 = (struct s_140298ee0_33 *)VCALL(v6, 3)(v6);
                 if (v7 != NULL) {
                     v8 = v7->f0x60_32;
-                    VCALL(v6, 2)(v6);
                     v9 = v8 != 1 ? (uint32_t)(v8 == 2) ^ 5 : 3;
+                    VCALL(v6, 2)(v6);
                     break;
                 }
                 VCALL(v6, 2)(v6);
@@ -56,14 +56,15 @@ int32_t class_1465f1cc0::vf13()
             v3 = ((struct s_1406aef40_0 *)(*(ptr_u *)&local_88[8]));
             v10 = *(uint32_u *)&local_88[4];
             if (v10 != 0) {
-                v11 = 0;
+                v11 = ((uint64_t)v10 << 3) + ((uint64_t)v10 << 6);
+                v12 = 0;
                 do {
-                    v12 = *(ptr_u *)(((char *)((void *)v3)) + v11 + 32);
-                    if (v12 != NULL) {
-                        VCALL(v12, 2)(v12);
+                    v13 = *(ptr_u *)(((char *)((void *)v3)) + v12 + 32);
+                    if (v13 != NULL) {
+                        VCALL(v13, 2)(v13);
                     }
-                    v11 = v11 + 72;
-                } while (((uint64_t)v10 << 3) + ((uint64_t)v10 << 6) != v11);
+                    v12 = v12 + 72;
+                } while (v11 != v12);
                 v3 = ((struct s_1406aef40_0 *)(*(ptr_u *)&local_88[8]));
             }
             v2 = v9;

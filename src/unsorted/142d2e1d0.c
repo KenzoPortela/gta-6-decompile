@@ -13,7 +13,7 @@
 #include "unsorted/145049640.h"
 #include "unsorted/145767bd0.h"
 
-void sub_142d2e1d0(void *a1, struct s_142d2e1d0_1 *a2, struct s_142d2e1d0_2 *a3, uint64_t a4)
+uint64_t sub_142d2e1d0(void *a1, struct s_142d2e1d0_1 *a2, struct s_142d2e1d0_2 *a3, uint64_t a4)
 {
     uint128_t v1;
     struct s_142d2e1d0_32 *v2;
@@ -36,7 +36,7 @@ void sub_142d2e1d0(void *a1, struct s_142d2e1d0_1 *a2, struct s_142d2e1d0_2 *a3,
     sub_1402e5b80(4, local_68);
     v2 = (struct s_142d2e1d0_32 *)sub_145049640(a2->f0x9c_32);
     if (v2 != NULL) {
-        sub_145767bd0(v2->f0x8_64, (__clobbered_rdx & 0xffffffffffffff00) | 1);
+        v2 = (struct s_142d2e1d0_32 *)sub_145767bd0(v2->f0x8_64, (__clobbered_rdx & 0xffffffffffffff00) | 1);
     }
-    return;
+    return (uint64_t)v2;
 }

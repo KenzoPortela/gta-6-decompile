@@ -86,7 +86,7 @@ uint64_t sub_14026c9d0(struct s_14026c9d0_0 *a1, struct s_14026c9d0_1 *a2)
 int32_t sub_14026ca40(uint8_t a1, uint32_t a2)
 {
     struct s_14026ca40_32 *v1;
-    uint32_t v2, v4;
+    uint32_t v2, v4, v5;
     uint64_t v3;
 
     if ((a1 & 0xf0) == 0) {
@@ -106,8 +106,9 @@ int32_t sub_14026ca40(uint8_t a1, uint32_t a2)
         }
         v3 = v4;
     }
+    v5 = (v3 & 0xffffffffffffff00) | 1;
     if ((v1->f0x420_8 & 1) != 0) {
-        return (v3 & 0xffffffffffffff00) | 1;
+        return v5;
     }
     return 0;
 }

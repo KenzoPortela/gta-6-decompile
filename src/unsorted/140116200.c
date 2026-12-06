@@ -9,8 +9,8 @@ int32_t class_146514a70__vf26(struct class_146514a70 *self)
 {
     struct s_140116200_32 *v1;
     uint32_t v2;
-    uint64_t v3;
-    struct class_146514a70 *v4;
+    uint64_t v3, v4;
+    struct class_146514a70 *v5;
 
     if (*(uint64_u *)((void *)self + 24) == 0 || *(uint8_t *)((void *)self + 60) == 2) {
         return 0;
@@ -20,14 +20,15 @@ int32_t class_146514a70__vf26(struct class_146514a70 *self)
     if (v2 == 0) {
         v3 = 0;
     } else {
-        v4 = (struct class_146514a70 *)8;
+        v4 = (uint64_t)v2 << 3;
+        v5 = (struct class_146514a70 *)8;
         for (;;) {
-            v3 = sub_144f48c60(*(uint8_t *)(*(uint64_u *)((void *)v1 + (uint64_t)v4) + 140));
+            v3 = sub_144f48c60(*(uint8_t *)(*(uint64_u *)((void *)v1 + (uint64_t)v5) + 140));
             if ((uint8_t)v3 != 0) {
                 return v3;
             }
-            if ((uint64_t)v2 << 3 != (uint64_t)v4) {
-                v4 = (void *)v4 + 8;
+            if (v4 != (uint64_t)v5) {
+                v5 = (void *)v5 + 8;
             } else {
                 break;
             }

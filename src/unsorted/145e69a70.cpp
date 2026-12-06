@@ -6,8 +6,8 @@
 #include "unsorted/1417f42a0.h"
 #include "unsorted/144de8000.h"
 
-void class_146651b80::vf30()
+uint64_t class_146651b80::vf30()
 {
-    sub_144de8220(((struct s_140018d40_0 *)(((char *)((void *)this)) + 1712)));
-    ((struct class_146651560 *)((struct class_146651560 *)this))->vf30(); return;
+    sub_144de8220((void *)this + 1712);
+    return ((struct class_146651560 *)((struct class_146651560 *)this))->vf30();
 }

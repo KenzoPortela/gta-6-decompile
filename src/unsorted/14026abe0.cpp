@@ -1,10 +1,10 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14026abe0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14512ae40.h"
 
-uint128_t class_14667f380::vf6(struct s_140003ab0_36 *a2, struct s_140003ab0_36 *a3)
+uint128_t class_14667f380::vf6(struct s_140001140_32 *a2, struct s_140001140_32 *a3)
 {
     uint16_t v1;
     void *v2, *v3, *v11;

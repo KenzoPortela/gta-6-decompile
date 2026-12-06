@@ -18,9 +18,9 @@ void sub_144ad1160(void)
     sub_145f34bd0(); return;
 }
 
-void sub_144ad1170(void)
+int32_t sub_144ad1170(void)
 {
-    sub_144ad4d10(); return;
+    return sub_144ad4d10();
 }
 
 void sub_144ad1180(void)

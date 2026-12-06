@@ -104,7 +104,7 @@ void *sub_140217870(struct s_140217870_0 *a1, struct s_140217870_1 *a2, uint32_t
                 v13 = (uint32_t)v13;
             } else {
                 v17 = sub_1450e1760(v15, 0, 0xffffffff);
-                v13 = sub_1451ede30(v6, (uint32_t)v17);
+                v13 = ((int32_t (*)(FD_ANYARGS))sub_1451ede30)(v6, (uint32_t)v17, 255);
             }
         }
         if (v10 < 1) {

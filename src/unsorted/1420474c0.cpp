@@ -32,7 +32,7 @@ int32_t class_1464f7d90::vf4(struct s_14004dc20_0 *a2)
     if (v1->f0x30_8 != 2) {
         return 0;
     }
-    v3 = sub_144e68450(((struct class_1463e5de0 *)(v1->f0x20_64)));
+    v3 = sub_144e68450(v1->f0x20_64);
     v4 = ((uint64_t)a2 & 0xffffffffffffff00) | 1;
     if ((uint8_t)v3 != 0) {
         return v4;

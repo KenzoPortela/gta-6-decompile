@@ -69,7 +69,7 @@ void sub_1456cf620(void *a1, void *a2, uint64_t a3);
 void sub_1456cf640(struct s_1456cf640_0 *a1, void *a2);
 int32_t sub_1456cf690(struct s_1456cf690_0 *a1);
 void sub_1456cf6f0(struct s_1456cf6f0_0 *a1, uint32_t a2);
-void sub_1456cf760(struct s_1456cf760_0 *a1, uint32_t a2);
+void *sub_1456cf760(struct s_1456cf760_0 *a1, uint32_t a2);
 void sub_1456cf920(struct s_1456cf920_0 *a1, struct s_1456cf920_1 *a2, void *a3);
 void sub_1456cfaf0(struct s_1456cfaf0_0 *a1, uint32_t a2);
 

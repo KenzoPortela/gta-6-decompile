@@ -7,8 +7,8 @@
 struct s_1416aaa20_0 *sub_1416aaa20(struct s_1416aaa20_0 *a1)
 {
     uint32_t v1;
-    void *v2, *v3, *v4, *v6, *v7;
-    uint64_t v5, v8;
+    void *v2, *v4, *v6, *v7;
+    uint64_t v3, v5, v8;
 
     v1 = a1->f0x0_32;
     if (v1 == 0) {
@@ -16,13 +16,13 @@ struct s_1416aaa20_0 *sub_1416aaa20(struct s_1416aaa20_0 *a1)
         return a1;
     }
     v2 = (void *)a1->f0x8_64;
-    v3 = v2 + 40;
-    v4 = v2;
+    v3 = (uint64_t)v1 * 528 + (uint64_t)v2;
+    v4 = v2 + 40;
     do {
         v5 = 0;
-        v6 = v3;
+        v6 = v4;
         do {
-            v7 = v4 + v5;
+            v7 = v2 + v5;
             if (sub_overflow_s8(0, *(uint8_t *)v7)) goto continue_b7;
             *(uint8_t *)v7 = 128;
             *(ptr_u *)(v6 - 16) = (void *)&g_14632c9e0;
@@ -37,9 +37,9 @@ struct s_1416aaa20_0 *sub_1416aaa20(struct s_1416aaa20_0 *a1)
             v5 = v5 + 1;
             v6 = v6 + 32;
         } while (v5 != 16);
+        v2 = v2 + 528;
         v4 = v4 + 528;
-        v3 = v3 + 528;
-    } while ((uint64_t)v4 != (uint64_t)v1 * 528 + (uint64_t)v2);
+    } while ((uint64_t)v2 != v3);
     a1->f0x4_32 = 0;
     return a1;
 }

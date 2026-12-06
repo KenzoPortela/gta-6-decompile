@@ -21,7 +21,7 @@ int32_t sub_14484bde0(struct s_14484bde0_0 *a1)
     v2 = *(uint32_u *)&g_149ed7c50;
     v3 = *(uint32_u *)&g_149ed7c54 * v2 - 1;
     v4 = v3 >= v1 ? v1 : v3;
-    return sub_1450b4690(v4 % v2, v4 / v2);
+    return sub_1450b4690(v4 % v2, v4 / v2, (uint8_t)v2);
 }
 
 uint64_t sub_14484be40(void *a1)

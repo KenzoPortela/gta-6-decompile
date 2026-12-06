@@ -5,13 +5,13 @@
 #include "unsorted/144a68fc0.h"
 #include "unsorted/144e53080.h"
 
-int32_t sub_1453b3a50(void *a1)
+void sub_1453b3a50(void *a1)
 {
     uint128_t v1;
-    uint32_t v2, v3, v4, v5, v6, v7, v11, v12;
-    uint64_t v8, v13, v15;
-    float v9, v10;
-    struct s_1453b3a50_32 *v14;
+    uint32_t v2, v3, v4, v5, v6, v7, v8, v9, v13, v14, v15;
+    uint64_t v10, v16;
+    float v11, v12;
+    struct s_1453b3a50_32 *v17;
     uint32_t local_70;
     uint32_t local_6c;
     uint128_t local_68;
@@ -27,39 +27,41 @@ int32_t sub_1453b3a50(void *a1)
     v4 = (v2 >> 1) & 0xffff;
     v5 = (v3 >> 1) & 0xffff;
     if (v4 > v5) {
-        return 4097;
+        return;
     }
     v6 = v2 >> 17;
     v7 = v3 >> 17;
     if (v6 > v7) {
-        return 4097;
+        return;
     }
-    v8 = v4;
-    v9 = 3.4028235e38f;
-    v10 = -3.4028235e38f;
+    v8 = v2 & 0xfffe0000;
+    v9 = v7 - v6 + 1;
+    v10 = v4;
+    v11 = 3.4028235e38f;
+    v12 = -3.4028235e38f;
     for (;;) {
-        v11 = v2 & 0xfffe0000;
-        v12 = v7 - v6 + 1;
+        v13 = v10 << 1;
+        v14 = v8;
+        v15 = v9;
         do {
-            v13 = sub_144e530b0((uint32_t)(v8 << 1) | v11 | 1);
-            if (v13 == 0) goto continue_b7;
-            v14 = *(ptr_u *)v13;
-            if (v14->f0x414_32 != 0) {
-                v9 = f32_min_x86(v14->f0x8f8_f32, v9);
-                *(float_u *)&g_14a152240 = v9;
-                v10 = f32_max_x86(v14->f0x8fc_f32, v10);
-                *(float_u *)&g_14a152244 = v10;
+            v16 = sub_144e530b0(v13 | v14 | 1);
+            if (v16 == 0) goto continue_b7;
+            v17 = *(ptr_u *)v16;
+            if (v17->f0x414_32 != 0) {
+                v11 = f32_min_x86(v17->f0x8f8_f32, v11);
+                *(float_u *)&g_14a152240 = v11;
+                v12 = f32_max_x86(v17->f0x8fc_f32, v12);
+                *(float_u *)&g_14a152244 = v12;
             }
         continue_b7:
-            v11 = v11 + 0x20000;
-            v12 = v12 - 1;
-        } while (v12 != 0);
-        v15 = (uint32_t)(v8 + 1);
-        if ((uint32_t)v8 != v5) {
-            v8 = v15;
+            v14 = v14 + 0x20000;
+            v15 = v15 - 1;
+        } while (v15 != 0);
+        if ((uint32_t)v10 != v5) {
+            v10 = (uint32_t)(v10 + 1);
         } else {
             break;
         }
     }
-    return v15;
+    return;
 }

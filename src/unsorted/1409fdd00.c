@@ -39,21 +39,23 @@ int32_t sub_1409fdd00(struct s_1409fdd00_0 *a1)
 
 int32_t sub_1409fddb0(uint64_t a1, uint8_t a2, uint32_t a3)
 {
-    uint64_t v1, v4;
-    int64_t v2;
-    void *v3;
+    uint64_t v1, v5;
+    int64_t v2, v4;
+    void *v3, *v6;
 
     v1 = a2;
     v2 = v1 + 1;
     v3 = (void *)(a1 + (((uint32_t)a2 << 6) + (v1 << 2)) - 68);
     do {
+        v4 = v2 - 1;
         if (v2 < 2) {
-            v4 = 6;
+            v5 = 6;
             break;
         }
-        v4 = sub_1409fde00(*(uint32_u *)v3);
-        v2 = v2 - 1;
-        v3 = v3 - 68;
-    } while ((uint32_t)v4 == a3);
-    return v4;
+        v6 = v3 - 68;
+        v5 = sub_1409fde00(*(uint32_u *)v3);
+        v2 = v4;
+        v3 = v6;
+    } while ((uint32_t)v5 == a3);
+    return v5;
 }

@@ -42,7 +42,7 @@ void sub_1446513f0(struct class_1466605f0 *a1, struct s_144fde660_0 *a2)
         return;
     }
     v1 = (struct class_1463cbb20 *)a1->f0x7d0_64;
-    if ((uint8_t)v1->vt->vf3(v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))v1->vt->vf3)(v1)   == 0) {
         return;
     }
     v2 = (struct s_1446513f0_32 *)sub_142108d00(a1);

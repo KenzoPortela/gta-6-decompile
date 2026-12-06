@@ -25,7 +25,7 @@ int32_t class_1464b08e0::vf50()
     if (v3 == NULL) {
         v4 = 77;
     } else {
-        v5 = (struct s_1436b4990_34 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v3->f0x650_64)), 102);
+        v5 = (struct s_1436b4990_34 *)sub_144f3ea40(v3->f0x650_64, 102);
         if (v5 == NULL) {
             v4 = 65;
         } else if ((uint32_t)(((int32_t)(v5->f0xd0_32 << 7) >> 25) - 1) > 1) {

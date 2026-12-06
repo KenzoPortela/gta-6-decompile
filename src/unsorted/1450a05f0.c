@@ -3,7 +3,6 @@
 #include "unsorted/1450a05f0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140003a10.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/1400063f0.h"
 #include "unsorted/140006c10.h"
 #include "unsorted/1400095e0.h"
@@ -20,13 +19,13 @@ void sub_1450a05f0(struct s_1451a2c10_0 *a1, struct s_1450a05f0_1 *a2, void *a3)
 {
     struct s_1450a05f0_33 *v1;
     v256_t v2;
-    uint64_t v3, v4, v10, v14, v17, v19, v21, v23, v25, v29, v31, v32, v33, v35, v37;
+    uint64_t v3, v4, v10, v15, v17, v19, v21, v23, v25, v29, v31, v32, v33, v35, v37;
     uint16_t v5, v11, v27, v34;
     uint32_t v6, v8;
     struct s_1450a05f0_35 *v7, *v24;
     void *v9, *v16, *v20, *v22, *v26;
     struct s_1450a05f0_37 *v12;
-    uint8_t v13, v15;
+    uint8_t v13, v14;
     struct s_1450a05f0_39 *v18;
     struct s_1450a05f0_38 *v28;
     struct s_1450a05f0_34 *v30, *v36;
@@ -59,28 +58,29 @@ void sub_1450a05f0(struct s_1451a2c10_0 *a1, struct s_1450a05f0_1 *a2, void *a3)
             v11 = *(uint16_u *)v10;
             v12 = *(ptr_u *)(v9 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
             v13 = v12->f0x8_8;
+            v14 = v13;
             if (v11 != 0) {
-                v14 = v7->f0xa8_64;
+                v15 = v7->f0xa8_64;
                 if (v13 == 0) {
-                    v15 = 0;
+                    v14 = 0;
                     v16 = (void *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4848);
                     v17 = 0;
                     for (;;) {
-                        if (v15 == 0) {
+                        if (v14 == 0) {
                             sub_1455db994();
                             v18 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-                            v15 = v18->f0x8_8;
+                            v14 = v18->f0x8_8;
                         }
-                        if (*(uint64_u *)v16 == v14) break;
+                        if (*(uint64_u *)v16 == v15) break;
                         v19 = *(uint16_u *)v10;
                         v17 = v17 + 1;
-                        if (v17 >= v19) goto L_b20;
                         v16 = v16 + 16;
+                        if (v17 >= v19) goto L_b20;
                     }
                 } else {
                     v20 = (void *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4848);
                     v17 = 0;
-                    while (*(uint64_u *)v20 != v14) {
+                    while (*(uint64_u *)v20 != v15) {
                         v17 = v17 + 1;
                         if (v11 == v17) {
                             *(uint16_u *)v10 = v11 + 1;
@@ -96,10 +96,9 @@ void sub_1450a05f0(struct s_1451a2c10_0 *a1, struct s_1450a05f0_1 *a2, void *a3)
                 goto L_b2;
             }
             v19 = 0;
-            v15 = v13;
         L_b20:
             *(uint16_u *)v10 = v19 + 1;
-            if (v15 == 0) {
+            if (v14 == 0) {
                 sub_1455db994();
             }
         L_b21:

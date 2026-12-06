@@ -22,10 +22,10 @@ void sub_14139f790(struct class_146414ec0 *a1)
     v2 = (struct s_14139f790_32 *)a1->f0x1e8_64;
     if (v2 != NULL) {
         VCALL(v2, 0)(v2, 1);
-        sub_1454d6430(((char *)((void *)a1)) + 488, 0);
+        sub_1454d6430((void *)a1 + 488, 0);
         v3 = (struct s_14139f790_32 *)a1->f0x1e8_64;
         if (v3 != NULL) {
-            sub_1450cb0e0(v3, ((char *)((void *)a1)) + 488);
+            sub_1450cb0e0(v3, (void *)a1 + 488);
         }
     }
     a1->f0x1e8_64 = 0;

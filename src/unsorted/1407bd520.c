@@ -25,7 +25,10 @@ int32_t sub_1407bd520(void *a1, struct s_1407bd520_1 *a2, void *a3, void *a4)
     v4 = v3 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
     v5 = as_f32((uint32_t)v4) > 1.7014117e38f;
     if (v5) {
-        if ((uint32_t)v2 == 0 || ((uint8_t)(v_fcmp_olt32x4(u128(0x7effffff7effffff, 0x7effffff7effffff), v4) >> 32) & 1) != 0) {
+        if ((uint32_t)v2 == 0) {
+            return v2;
+        }
+        if (((uint8_t)(v_fcmp_olt32x4(u128(0x7effffff7effffff, 0x7effffff7effffff), v4) >> 32) & 1) != 0) {
             return v2;
         }
     } else if ((uint32_t)v2 == 0) {
@@ -116,7 +119,7 @@ void *sub_1407bd780(void *a1)
         v1 = NULL;
     } else {
         sub_1407bd7c0(local_14);
-        v1 = (uint8_t)VCALL(a1, 3)(a1, local_14)   != 0 ? a1 : NULL;
+        v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 3))(a1, local_14)   != 0 ? a1 : NULL;
     }
     return v1;
 }

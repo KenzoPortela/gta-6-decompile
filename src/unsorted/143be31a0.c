@@ -40,7 +40,7 @@ void sub_143be31a0(struct s_143be31a0_0 *a1, int16_t a2)
         } else {
             v6 = v4;
             for (;;) {
-                if ((uint16_t)VCALL(a1, 129)(a1, (uint32_t)v6)   != 0xffff) break;
+                if (((uint16_t (*)(FD_ANYARGS))VCALL(a1, 129))(a1, (uint32_t)v6)   != 0xffff) break;
                 v7 = (uint32_t)v6 + 1;
                 if (v5 == (uint16_t)v7) goto L_b12;
                 v6 = v7;
@@ -51,7 +51,7 @@ void sub_143be31a0(struct s_143be31a0_0 *a1, int16_t a2)
                 v8 = VCALL(a1, 129)(a1, (uint32_t)v6);
                 sub_1455cea70(a1->f0x8_64, (uint16_t)v8, 8192);
                 v9 = (struct s_1454b6460_0 *)a1->f0x8_64;
-                if (sub_1455ceaa0(v9, (uint16_t)v8) != 0) {
+                if (sub_1455ceaa0(v9, (uint16_t)v8, 0)   != 0) {
                     sub_1454b6460(v9, (uint16_t)v8, 0x2007fb3fc4);
                 }
                 do {
@@ -87,18 +87,18 @@ void sub_143be31a0(struct s_143be31a0_0 *a1, int16_t a2)
     }
     do {
         v15 = (struct s_143be31a0_35 *)v13->f0x80_64;
-        if ((uint8_t)VCALL(v15, 22)(v15)   == 0) goto continue_b33;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v15, 22))(v15)   == 0) goto continue_b33;
         v16 = (struct s_143be31a0_35 *)v13->f0x80_64;
         *(uint64_u *)local_68 = 0;
         *(uint8_t *)&local_68[8] = 1;
-        if ((uint8_t)VCALL(v16, 17)(v16, local_68)   == 0) goto continue_b33;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v16, 17))(v16, local_68)   == 0) goto continue_b33;
         v17 = *(uint16_u *)(v16->f0x1a8_64 + 54);
         if (v17 == 0) {
             v18 = 0;
         } else {
             v18 = 0;
             for (;;) {
-                if ((uint16_t)VCALL(v16, 129)(v16, (uint32_t)v18)   != 0xffff) break;
+                if (((uint16_t (*)(FD_ANYARGS))VCALL(v16, 129))(v16, (uint32_t)v18)   != 0xffff) break;
                 v19 = (uint32_t)v18 + 1;
                 if (v17 == (uint16_t)v19) goto L_b32;
                 v18 = v19;
@@ -109,7 +109,7 @@ void sub_143be31a0(struct s_143be31a0_0 *a1, int16_t a2)
                 v20 = VCALL(v16, 129)(v16, (uint32_t)v18);
                 sub_1455cea70(v16->f0x8_64, (uint16_t)v20, 8192);
                 v21 = (struct s_1454b6460_0 *)v16->f0x8_64;
-                if (sub_1455ceaa0(v21, (uint16_t)v20) != 0) {
+                if (sub_1455ceaa0(v21, (uint16_t)v20, 0)   != 0) {
                     sub_1454b6460(v21, (uint16_t)v20, 0x2007fb3fc4);
                 }
                 do {

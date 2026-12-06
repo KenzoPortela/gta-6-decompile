@@ -11,14 +11,15 @@
 #include "unsorted/1455098f0.h"
 #include "unsorted/1455a2da0.h"
 
-void sub_142ba64c0(struct s_142ba64c0_0 *a1, struct s_142ba64c0_1 *a2)
+uint64_t sub_142ba64c0(struct s_142ba64c0_0 *a1, struct s_142ba64c0_1 *a2)
 {
     struct s_142ba64c0_32 *v1;
     uint8_t v2, v3, v4;
-    struct s_1400746e0_0 *v5, *v11;
-    uint64_t v6, v9, v10, v12;
+    struct s_1400746e0_0 *v5, *v12;
+    uint64_t v6, v9, v10;
     uint32_t v7;
     struct s_142ba64c0_34 *v8;
+    void *v11;
 
     v1 = (struct s_142ba64c0_32 *)a1->f0x0_64;
     sub_1452d6d70(a2, ((uint64_t)a2 & 0xffffffffffffff00) | ((v1->f0x1f0_8 & 0x10) >> 4));
@@ -55,13 +56,14 @@ void sub_142ba64c0(struct s_142ba64c0_0 *a1, struct s_142ba64c0_1 *a2)
     *(uint8_t *)v9 = (*(uint8_t *)v9 & 0xe7) | (v4 << 3);
     v10 = a2->f0x40_64 + 519;
     *(uint8_t *)v10 = *(uint8_t *)v10 | 0x10;
-    v11 = *(ptr_u *)a1->f0x20_64;
-    if (v11 != NULL && (v1->f0x1f2_8 & 2) != 0) {
-        sub_1442a9530(a2->f0x40_64, v11);
+    v11 = (void *)a1->f0x20_64;
+    v12 = *(ptr_u *)v11;
+    if (v12 != NULL && (v1->f0x1f2_8 & 2) != 0) {
+        v11 = (void *)sub_1442a9530(a2->f0x40_64, v12);
     }
     if ((int8_t)v1->f0x1f2_8 <= -1) {
-        v12 = a2->f0x40_64 + 519;
-        *(uint8_t *)v12 = *(uint8_t *)v12 | 1;
+        v11 = (void *)a2->f0x40_64;
+        *(uint8_t *)(v11 + 519) = *(uint8_t *)(v11 + 519) | 1;
     }
-    return;
+    return (uint64_t)v11;
 }

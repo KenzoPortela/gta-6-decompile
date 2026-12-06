@@ -45,7 +45,7 @@ struct class_1465feed0;
 
 extern const uint8_t g_1465feed0[];
 
-void sub_1443f07d0(void);
+struct class_1465feed0 *sub_1443f07d0(void);
 void sub_1443f0800(uint64_t a1, struct class_1465feed0 *a2);
 
 #ifdef __cplusplus

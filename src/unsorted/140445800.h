@@ -249,9 +249,9 @@ void sub_140445800(void);
 void sub_140445990(struct s_140445990_0 *a1);
 void sub_140445c00(void);
 void *sub_1404460f0(uint64_t a1, uint64_t a2, void *a3);
-void sub_140446110(struct s_140446110_0 *a1, struct s_140051bc0_1 *a2, struct s_140446110_2 *a3, void *a4);
+uint64_t sub_140446110(struct s_140446110_0 *a1, struct s_140051bc0_1 *a2, struct s_140446110_2 *a3, void *a4);
 void sub_1404462a0(struct s_1404462a0_0 *a1, void *a2, uint64_t a3);
-int32_t sub_140446940(void);
+void sub_140446940(void);
 void sub_140447330(struct s_140447330_0 *a1, struct s_140447330_1 *a2, void *a3);
 void sub_140447520(uint32_t a1);
 

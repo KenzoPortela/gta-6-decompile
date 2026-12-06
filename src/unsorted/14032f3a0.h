@@ -76,7 +76,7 @@ extern uint8_t g_14a1e85ac[];
 
 int8_t sub_14032f3a0(struct s_14032f3a0_0 *a1, struct s_14032f3a0_1 *a2, struct s_14032f3a0_2 *a3, struct s_14032f3a0_3 *a4, uint64_t a5);
 int16_t sub_14032f740(struct s_14032f740_0 *a1, struct s_14032f740_1 *a2);
-int8_t sub_14032f780(struct s_14032f780_0 *a1, struct s_14032f780_1 *a2);
+void sub_14032f780(struct s_14032f780_0 *a1, struct s_14032f780_1 *a2);
 int32_t sub_14032f7c0(uint32_t a1, void *a2, uint32_t a3, uint8_t a4);
 void sub_14032f800(struct s_14032f800_0 *a1, struct s_14032f800_1 *a2);
 int32_t sub_14032f850(struct s_14032f850_0 *a1, struct s_14032f850_1 *a2);

@@ -138,8 +138,8 @@ struct s_1442bcee0_1;
 struct s_14002dec0_36;
 struct s_1442bcee0_33;
 
-void sub_1442bcc00(struct s_1442bcc00_0 *a1, uint64_t a2);
-void sub_1442bcc50(void);
+uint64_t sub_1442bcc00(struct s_1442bcc00_0 *a1);
+struct class_1465ce940 *sub_1442bcc50(void);
 int32_t sub_1442bcea0(void *a1, struct s_1442bcea0_1 *a2);
 void sub_1442bcee0(struct s_14004dc20_0 *a1, struct s_1442bcee0_1 *a2);
 void sub_1442bcf50(struct s_1442bcf50_0 *a1, struct s_1442bcf50_1 *a2);

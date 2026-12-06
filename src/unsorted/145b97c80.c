@@ -19,21 +19,21 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1450cc300.h"
 
-void sub_145b97c80(uint32_t a1)
+int32_t sub_145b97c80(uint32_t a1)
 {
     struct s_145b97c80_32 *v1;
     uint32_t v2, v4;
     struct s_145b97c80_33 *v3;
-    uint64_t v5;
+    uint64_t v5, v6;
 
     if (a1 != 32) {
         if (a1 == 2) {
             v1 = *(ptr_u *)&g_14abbeef0;
             v2 = (uint32_t)(sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x39958261, 1) + 3) & 0xfffffffc;
-            sub_141dac810(&g_147c1cc20, v2);
+            sub_141dac810(&g_147c1cc20, v2, 97);
             v3 = *(ptr_u *)&g_14abbeef0;
             v4 = (uint32_t)(sub_1450cef40(v3->f0x8_64, v3->f0x10_32, 0xda140c85, 1) + 3) & 0xfffffffc;
-            sub_141dac810(&g_147c1cc48, v4);
+            sub_141dac810(&g_147c1cc48, v4, 133);
             *(uint32_u *)&g_14926a98c = 0;
             *(uint64_u *)&g_14926a998 = 0;
             sub_141dac950();
@@ -50,8 +50,9 @@ void sub_145b97c80(uint32_t a1)
         sub_141dac800();
     }
     sub_145b97d80(a1);
-    *(uint8_t *)&g_147c1efc0 = (uint8_t)sub_1409d3e70(0xe26f5aaf, (__clobbered_rdx & 0xffffffffffffff00) | 1);
-    return;
+    v6 = sub_1409d3e70(0xe26f5aaf, (__clobbered_rdx & 0xffffffffffffff00) | 1);
+    *(uint8_t *)&g_147c1efc0 = v6;
+    return v6;
 }
 
 void sub_145b97d80(uint32_t a1)

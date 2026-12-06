@@ -9,7 +9,7 @@ struct s_1402bc1e0_32;
 
 extern const uint8_t g_1467325a0[];
 
-void sub_1445fe310(struct s_145b86550_0 *a1, void *a2);
+uint64_t sub_1445fe310(struct s_145b86550_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

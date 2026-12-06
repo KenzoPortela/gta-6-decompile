@@ -5,18 +5,17 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/14025d4e0.h"
 
-void sub_1449758a0(void *a1, void *a2, uint32_t a3, uint32_t a4, uint32_t a5, uint64_t a6)
+int8_t sub_1449758a0(void *a1, void *a2, uint32_t a3, uint32_t a4, uint32_t a5, uint64_t a6)
 {
     uint32_t v1;
     uint128_t local_18;
 
     v1 = a5;
     local_18 = *(uint128_t *)a6;
-    sub_14025d4e0(a1, a2, a3, a4, v1, &local_18);
-    return;
+    return sub_14025d4e0(a1, a2, a3, a4, v1, &local_18);
 }
 
-void sub_1449758d0(void *a1)
+int8_t sub_1449758d0(void *a1)
 {
     struct s_1449758d0_32 *v1;
     uint64_t v2, v4, v5;
@@ -49,6 +48,5 @@ void sub_1449758d0(void *a1)
     v11 = (void *)v10->f0x0_64;
     v12 = v10->f0x30_32;
     local_18 = v1->f0x18_64;
-    sub_1449758a0(v9, v11, v12, v7, v8, &local_18);
-    return;
+    return sub_1449758a0(v9, v11, v12, v7, v8, &local_18);
 }

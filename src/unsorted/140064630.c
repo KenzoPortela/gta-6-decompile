@@ -173,7 +173,7 @@ L_b12:
                     v33 = v26->f0x12ea_16;
                     v18 = local_f1;
                     v34 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-                    v26->f0x12ea_16 = v33 + 1;
+                    v26->f0x12ea_16 = (uint32_t)v33 + 1;
                     if (v34->f0x8_8 != 0) {
                         v35 = v33;
                     } else {

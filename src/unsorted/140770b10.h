@@ -25,7 +25,7 @@ extern uint32_t g_147128840;
 void sub_140770b10(struct s_140770b10_0 *a1, void *a2);
 uint64_t sub_140770d60(void);
 float sub_140770d80(uint128_t a1, int32_t a2, int32_t a3);
-uint128_t sub_140770fb0(struct s_140770fb0_0 *a1, float a2);
+void sub_140770fb0(struct s_140770fb0_0 *a1, float a2);
 
 #ifdef __cplusplus
 }

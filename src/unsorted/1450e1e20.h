@@ -118,7 +118,7 @@ struct class_1466d0d20;
 
 void sub_1450e1e20(struct s_1450e1e20_0 *a1, void *a2, struct s_1450e1f00_2 *a3, void *a4);
 int32_t class_1466d17a0__vf19(struct class_1466d17a0 *self, uint64_t a2, struct s_1450e1f00_2 *a3, void *a4);
-int32_t sub_1450e1ff0(struct s_144f38960_0 *a1);
+__regs_t sub_1450e1ff0(struct s_144f38960_0 *a1);
 int32_t sub_1450e2050(struct s_1450e2050_0 *a1);
 uint64_t sub_1450e2130(struct s_1450e2130_0 *a1);
 int32_t class_1466d1840__vf19(struct class_1466d1840 *self, uint64_t a2, struct s_1450e2160_2 *a3, void *a4);

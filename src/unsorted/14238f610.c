@@ -22,7 +22,7 @@ int32_t sub_14238f610(struct s_14238f610_0 *a1, uint32_t a2)
     } else {
         v2 = *(ptr_u *)&g_149e24970;
         sub_14193d060(local_2c);
-        v3 = (uint8_t)VCALL(&v2->f0x18_64, 2)((void *)v2 + 24, local_2c);
+        v3 = ((uint8_t (*)(FD_ANYARGS))VCALL(&v2->f0x18_64, 2))((void *)v2 + 24, local_2c);
         local_30 = a2;
         sub_14230d070(v3 != 0 ? (uint64_t)v2 : 0, &local_34, a1->f0x0_64, a1->f0x8_64, &local_30);
         v1 = local_34;

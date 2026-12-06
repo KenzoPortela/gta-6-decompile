@@ -3,13 +3,13 @@
 #include "unsorted/144912ff0.h"
 #include "unsorted/1400c8190.h"
 
-void sub_144912ff0(void *a1, struct s_144912ff0_1 *a2)
+struct s_144912ff0_16 *sub_144912ff0(void *a1, struct s_144912ff0_1 *a2)
 {
-    struct s_144912ff0_32 *v1;
+    struct s_144912ff0_16 *v1;
 
-    v1 = (struct s_144912ff0_32 *)a2->f0x50_64;
+    v1 = (struct s_144912ff0_16 *)a2->f0x50_64;
     if (v1 != NULL) {
         v1->f0x170_32 = *(uint32_u *)a1;
     }
-    return;
+    return v1;
 }

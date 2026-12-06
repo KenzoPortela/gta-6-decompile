@@ -6,7 +6,7 @@
 #include "unsorted/141ad8510.h"
 #include "unsorted/1427717f0.h"
 
-void sub_143c43c20(struct s_143c43c20_0 *a1)
+uint64_t sub_143c43c20(struct s_143c43c20_0 *a1)
 {
     uint32_t v1, v3, v4;
     struct s_143c43c20_32 *v2;
@@ -17,7 +17,7 @@ void sub_143c43c20(struct s_143c43c20_0 *a1)
 
     v1 = a1->f0x0_32;
     if (v1 == 0x1ffff) {
-        sub_141ad8a70(a1->f0x4_32); return;
+        return sub_141ad8a70(a1->f0x4_32);
     }
     v2 = *(ptr_u *)&g_14abb6918;
     v3 = v1 & 0x1ffff;
@@ -33,5 +33,5 @@ void sub_143c43c20(struct s_143c43c20_0 *a1)
             }
         }
     }
-    sub_141ad8a70(a1->f0x4_32); return;
+    return sub_141ad8a70(a1->f0x4_32);
 }

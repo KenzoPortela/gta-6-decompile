@@ -12,21 +12,12 @@ struct s_145b56db0_16 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_145b56db0_16) == 12, "");
 struct s_145b56db0_32 {
-    uint64_t f0x0_64;
-    uint32_t f0x8_32;
-    uint8_t _pad_0xc[48];
-    uint32_t f0x3c_32;
-    uint8_t _pad_0x40[16];
-    uint8_t f0x50_8;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_145b56db0_32) == 81, "");
-struct s_145b56db0_33 {
     uint8_t _pad_0x0[60];
     uint32_t f0x3c_32;
     uint8_t _pad_0x40[16];
     uint8_t f0x50_8;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_145b56db0_33) == 81, "");
+_Static_assert(sizeof(struct s_145b56db0_32) == 81, "");
 
 struct s_140005030_32;
 struct s_1401467f0_0;

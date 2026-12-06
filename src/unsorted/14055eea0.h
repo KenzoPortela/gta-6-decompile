@@ -87,7 +87,7 @@ extern uint8_t g_1498f78a9;
 void sub_14055eea0(struct s_14055eea0_0 *a1, uint16_t a2, uint16_t a3, struct s_14055ef90_1 *a4, uint32_t a5, uint8_t a6, uint32_t a7, uint8_t a8, uint32_t a9, uint32_t a10);
 void sub_14055ef70(struct s_14055ef70_0 *a1, uint64_t a2, uint16_t a3);
 void sub_14055ef90(struct s_14055ef90_0 *a1, struct s_14055ef90_1 *a2, uint32_t a3, uint8_t a4, uint32_t a5, uint32_t a6);
-uint128_t sub_14055f260(void *a1, void *a2);
+void sub_14055f260(void *a1, void *a2);
 void sub_14055f380(struct s_14055f380_0 *a1, struct s_14055f380_1 *a2, uint128_t a3);
 
 #ifdef __cplusplus

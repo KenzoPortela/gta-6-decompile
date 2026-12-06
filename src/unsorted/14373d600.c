@@ -15,7 +15,8 @@ int8_t sub_14373d600(struct s_14373d600_0 *a1, struct s_14004dc20_0 *a2)
 {
     struct s_14373d600_32 *v1;
     uint64_t v2;
-    struct s_14373d600_33 *v3;
+    void *v3;
+    struct s_14373d600_33 *v4;
     uint8_t local_a[2];
 
     v1 = (struct s_14373d600_32 *)sub_144e6ea00(a2, a1->f0x10_32);
@@ -26,9 +27,10 @@ int8_t sub_14373d600(struct s_14373d600_0 *a1, struct s_14004dc20_0 *a2)
     if (v2 == 0) {
         return 0;
     }
+    v3 = (void *)(v2 + 16);
     sub_140133280(local_a, 1, 1);
-    v3 = (struct s_14373d600_33 *)sub_144f01450(v2 + 16);
-    if (v3 != NULL && (v3->f0x12da_8 & 8) != 0) {
+    v4 = (struct s_14373d600_33 *)sub_144f01450(v3);
+    if (v4 != NULL && (v4->f0x12da_8 & 8) != 0) {
         sub_140133500(*(uint8_t *)local_a, *(uint8_t *)&local_a[1]);
         return 1;
     }

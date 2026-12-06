@@ -124,7 +124,7 @@
 #include "unsorted/145d0fc90.h"
 #include "unsorted/145d0fca0.h"
 
-void sub_141ee3400(void)
+uint64_t sub_141ee3400(void)
 {
     uint64_t v1, v2;
 
@@ -143,7 +143,7 @@ void sub_141ee3400(void)
         v1 = v1 + 56;
     } while (v1 != 1832);
     *(uint32_u *)&g_147c349d0 = 1;
-    atexit(sub_142dcceb0);
+    atexit(sub_142dcceb0, 176, 0);
     *(v256_u *)&g_147c349e0 = v256(0, 0, 0, 0);
     *(uint64_u *)&g_147c34a00 = 0;
     *(ptr_u *)&g_147c349e8 = (void *)sub_140b4bcc0;
@@ -909,5 +909,5 @@ void sub_141ee3400(void)
     *(ptr_u *)&g_147c36210 = (void *)&g_147c361f8;
     *(ptr_u *)&g_147c36220 = (void *)&g_147c36208;
     *(ptr_u *)&g_14abce390 = (void *)&g_147c36218;
-    return;
+    return (uint64_t)&g_147c361d8;
 }

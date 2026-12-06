@@ -3,10 +3,11 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_140439b40_33 s_140439b40_32
 #define s_140439b40_34 s_140211a60_33
 #define s_14043a0a0_0 s_140439fc0_0
 #define s_14043a150_0 s_140439fc0_0
-#define s_14043a150_32 s_140003ab0_36
+#define s_14043a150_32 s_140001140_32
 
 struct s_140439b40_32 {
     uint64_t f0x0_64;
@@ -14,18 +15,17 @@ struct s_140439b40_32 {
     uint32_t f0xc_32;
     uint64_t f0x10_64;
     uint64_t f0x18_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_140439b40_32) == 32, "");
-struct s_140439b40_33 {
-    uint8_t _pad_0x0[16];
-    uint64_t f0x10_64;
-    uint64_t f0x18_64;
-    uint8_t _pad_0x20[6000];
+    uint8_t _pad_0x20[128];
+    uint32_t f0xa0_32;
+    uint8_t _pad_0xa4[4];
+    uint64_t f0xa8_64;
+    uint8_t f0xb0_8;
+    uint8_t _pad_0xb1[5855];
     uint32_t f0x1790_32;
     uint8_t _pad_0x1794[4];
     uint64_t f0x1798_64;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_140439b40_33) == 6048, "");
+_Static_assert(sizeof(struct s_140439b40_32) == 6048, "");
 struct s_140439fc0_0 {
     union {
         struct __attribute__((packed)) {
@@ -68,7 +68,6 @@ _Static_assert(sizeof(struct s_14043a010_0) == 68, "");
 #define s_14043a120_0 class_146400d50
 #define s_140439b40_0 class_146660100
 
-#define s_140439b40_0 class_146660100
 struct class_146660100;
 struct s_140439fc0_0;
 struct s_14043a010_0;
@@ -81,15 +80,15 @@ extern const uint8_t g_146187b70[];
 extern const uint8_t g_1466e4b68[];
 extern uint8_t g_147ed0960[];
 
-void sub_140439b40(struct s_140439b40_0 *a1);
+void sub_140439b40(struct class_146660100 *a1);
 void sub_140439fb0(struct s_14043a010_0 *a1);
 void sub_140439fc0(struct s_140439fc0_0 *a1);
 void sub_14043a000(struct s_14043a120_0 *a1);
 void sub_14043a010(struct s_14043a010_0 *a1);
 void sub_14043a0a0(struct s_14043a0a0_0 *a1);
-uint128_t sub_14043a120(struct s_14043a120_0 *a1);
+void sub_14043a120(struct s_14043a120_0 *a1);
 void sub_14043a150(struct s_14043a150_0 *a1);
-uint64_t sub_14043a190(void *a1);
+void sub_14043a190(void *a1);
 
 #ifdef __cplusplus
 }

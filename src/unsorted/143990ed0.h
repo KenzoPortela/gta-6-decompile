@@ -7,14 +7,18 @@ extern "C" {
 #define s_143990ed0_32 s_140001550_32
 #define s_143990ed0_33 s_140003a10_33
 #define s_143990ed0_34 s_14065fef0_34
-#define s_143990ed0_35 s_14067b160_1
-#define s_143990ed0_36 s_14067b160_1
+#define s_143990ed0_35 s_1407645f0_33
+#define s_143990ed0_36 s_1407645f0_33
 
 #define FD_SLOTS_class_14651fd90 FD_SLOTS_class_1461ae0e0
 struct class_14651fd90_vtbl { FD_SLOTS_class_14651fd90 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14651fd90_vtbl) == 24, "");
 #define FD_FIELDS_class_14651fd90 FD_FIELDS_class_1461ae0e0
-struct class_14651fd90 { union { struct class_14651fd90_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14651fd90 } __attribute__((packed));
+struct class_14651fd90 { union { struct class_14651fd90_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14651fd90 
+#ifdef __cplusplus
+uint64_t vf2(uint64_t a2);
+#endif
+} __attribute__((packed));
 _Static_assert(sizeof(struct class_14651fd90) == 212, "");
 struct s_143990ed0_0 {
     uint8_t _pad_0x0[2384];

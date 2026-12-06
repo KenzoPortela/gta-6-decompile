@@ -100,7 +100,7 @@ struct s_141665e00_0 *sub_141665e00(struct s_141665e00_0 *a1)
     a1->f0x0_32 = 0x1ffff;
     *(uint128_u *)((void *)a1 + 8) = 0;
     a1->f0x18_16 = 0;
-    ((struct s_144ff6bf0_0 * (*)(FD_ANYARGS))sub_144ff6bf0)((void *)a1 + 32,   &v1,   &v2);
+    sub_144ff6bf0((void *)a1 + 32,   &v1,   &v2);
     v3 = concat256_128(v1, v2);
     v4 = v_eq32x8(v3, v3);
     *(v256_u *)((void *)a1 + 104) = v4;

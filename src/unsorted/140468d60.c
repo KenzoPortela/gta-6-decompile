@@ -32,5 +32,5 @@ void sub_140468d60(struct s_140468d60_0 *a1, uint64_t a2)
     }
     a1->f0x3b4_32 = v2 + 1;
     *(uint32_u *)(v3 + ((uint64_t)(uint32_t)v2 << 2)) = a2;
-    sub_143d1e200(a1, a2, 0); return;
+    ((void (*)(FD_ANYARGS))sub_143d1e200)(a1, a2, 0, __noarg); return;
 }

@@ -7,9 +7,10 @@
 void *sub_14206a330(uint32_t a1, uint32_t a2)
 {
     struct s_14206a330_32 *v1;
-    uint64_t v2, v4, v8, v11;
-    uint32_t v3, v5, v6, v7, v9, v12;
-    uint8_t v10, v13;
+    uint64_t v2, v4, v8, v12;
+    uint32_t v3, v5, v6, v7, v9, v13;
+    uint8_t v10, v14;
+    void *v11;
 
     v1 = (struct s_14206a330_32 *)sub_144fa1860(a1);
     if (v1 != NULL) {
@@ -31,14 +32,15 @@ void *sub_14206a330(uint32_t a1, uint32_t a2)
         v9 = *(uint32_u *)v2;
         v10 = v9 != 0;
         if (v9 != 0 && v9 != a2) {
+            v11 = (void *)(v4 + 32);
             do {
-                v8 = (uint32_t)(((v8 << 5) + (v4 + 32) - v4) >> 5) & v5;
-                v11 = v8 << 5;
-                v2 = v4 + v11;
-                v12 = *(uint32_u *)v2;
-                v13 = v12 != 0;
-            } while ((v13 & (v12 != a2)) != 0);
-            v10 = v13;
+                v8 = (uint32_t)(((v8 << 5) + (uint64_t)v11 - v4) >> 5) & v5;
+                v12 = v8 << 5;
+                v2 = v4 + v12;
+                v13 = *(uint32_u *)v2;
+                v14 = v13 != 0;
+            } while ((v14 & (v13 != a2)) != 0);
+            v10 = v14;
         }
         if (v10 != 0) {
             return (void *)(v2 == 0 ? v2 : v2 + 8);

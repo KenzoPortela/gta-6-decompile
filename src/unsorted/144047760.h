@@ -9,7 +9,7 @@ extern "C" {
 
 extern uint64_t g_14999af80;
 
-void sub_144047760(void);
+uint64_t sub_144047760(void);
 
 #ifdef __cplusplus
 }

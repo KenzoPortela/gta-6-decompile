@@ -9,31 +9,26 @@
 #include "unsorted/140ba3fa0.h"
 #include "unsorted/1452f7180.h"
 
-uint64_t sub_14420f000(struct s_14420f000_0 *a1, struct s_14420f000_1 *a2)
+void sub_14420f000(struct s_14420f000_0 *a1, struct s_14420f000_1 *a2)
 {
-    struct s_14420f000_32 *v1, *v5;
+    struct s_14420f000_33 *v1;
     struct s_14420f000_34 *v2;
     uint32_t v3;
-    uint8_t v4;
+    struct s_14420f000_32 *v4;
 
-    v1 = (struct s_14420f000_32 *)a1->f0x270_64;
-    if (v1->f0xf4_32 == 0) {
-        return (uint64_t)v1;
+    if (*(uint32_u *)(a1->f0x270_64 + 244) == 0) {
+        return;
     }
-    v1 = (struct s_14420f000_32 *)sub_140ba41f0(a1);
-    if ((uint8_t)(uint64_t)v1 != 0) {
-        v1 = (struct s_14420f000_32 *)sub_1452f7180(a2->f0x4_32);
+    if ((uint8_t)sub_140ba41f0(a1) != 0) {
+        v1 = (struct s_14420f000_33 *)sub_1452f7180(a2->f0x4_32);
         if (v1 != NULL) {
-            v2 = *(ptr_u *)((void *)v1 + 16);
+            v2 = (struct s_14420f000_34 *)v1->f0x10_64;
             v3 = v2->f0x34c_32;
-            v4 = !((v3 >> 13) & 1) & (((v3 & 0x20) | (v2->f0x348_32 & 0x10)) != 0);
-            if (v4 != 1) {
-                v1 = (struct s_14420f000_32 *)(((uint64_t)v3 & 0xffffffffffffff00) | v4);
-            } else {
-                v5 = (struct s_14420f000_32 *)a1->f0x270_64;
-                v1 = (struct s_14420f000_32 *)sub_14030a660(a1->f0x910_64, v5->f0xf4_32, 1.0f, v5->f0xf8_32, 0);
+            if ((!((v3 >> 13) & 1) & (((v3 & 0x20) | (v2->f0x348_32 & 0x10)) != 0)) == 1) {
+                v4 = (struct s_14420f000_32 *)a1->f0x270_64;
+                sub_14030a660(a1->f0x910_64, v4->f0xf4_32, 1.0f, v4->f0xf8_32, 0);
             }
         }
     }
-    return (uint64_t)v1;
+    return;
 }

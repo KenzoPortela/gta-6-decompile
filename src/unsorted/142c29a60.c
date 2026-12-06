@@ -21,7 +21,7 @@ void sub_142c29a70(struct s_142c29a70_0 *a1)
         do {
             v4 = *(uint64_u *)(a1->f0x10_64 + (v2 << 3));
             if (v4 != 0) {
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 12);
                 v3 = a1->f0xc_32;
             }
             v2 = v2 + 1;

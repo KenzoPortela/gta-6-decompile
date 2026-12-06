@@ -23,7 +23,7 @@ void sub_14165d0b0(void *a1)
     v2 = 0;
     do {
         sub_14165d210(local_38, "nodes%d", (uint32_t)v1);
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_38,   &v3);
+        sub_144fc2180(0, local_38,   &v3);
         v4 = *(uint32_u *)(*(uint64_u *)&g_14abcc548 + ((uint64_t)((uint32_t)v3 % *(uint32_u *)&g_14abcc550) << 2));
         if (v4 == -1) {
             v5 = 0x3fffff;

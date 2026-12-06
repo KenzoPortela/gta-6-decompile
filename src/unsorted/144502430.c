@@ -7,7 +7,7 @@
 #include "unsorted/144515f80.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_144502430(struct s_144502430_0 *a1)
+uint64_t sub_144502430(struct s_144502430_0 *a1)
 {
     uint128_t v1;
 
@@ -15,8 +15,8 @@ void sub_144502430(struct s_144502430_0 *a1)
         *(uint64_u *)a1->f0x0_64 = 0x3d2cc1941db023f0;
     }
     sub_140004b40(&g_14aad44e0);
-    ((void (*)(FD_ANYARGS))sub_144515f80)(*(uint8_t *)a1->f0x0_64,   &v1);
+    sub_144515f80(*(uint8_t *)a1->f0x0_64,   &v1);
     *(uint64_u *)a1->f0x8_64 = 0;
     *(uint32_u *)a1->f0x8_64 = v1;
-    sub_144d9dab0(&g_14aad44e0); return;
+    return sub_144d9dab0(&g_14aad44e0);
 }

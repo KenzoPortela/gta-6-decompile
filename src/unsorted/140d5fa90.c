@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/140d5fa90.h"
 #include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14115c840.h"
 #include "unsorted/141a1b690.h"
 #include "unsorted/145282af0.h"
@@ -43,7 +43,7 @@ uint64_t sub_140d5fa90(struct s_140d5fa90_0 *a1, void *a2, void *a3)
             if (v2 == NULL || v2->f0x8_64 + 128 == (uint64_t)v2) {
                 *(uint32_u *)a3 = 0;
             } else {
-                v2 = (struct s_140d5fa90_32 *)((uint64_t (*)(FD_ANYARGS))sub_140d3f3e0)(a1, &local_39, local_38);
+                v2 = (struct s_140d5fa90_32 *)sub_140d3f3e0(a1, &local_39, local_38);
                 if (local_39 != 1) {
                     *(uint8_t *)a2 = 0;
                     return (uint64_t)v2;
@@ -80,7 +80,7 @@ L_b13:
     if ((v4 & 0x1e) < 10) {
         v2 = (struct s_140d5fa90_32 *)(uint64_t)v4;
     } else if ((v4 >> 9) & 1) {
-        ((uint128_t (*)(FD_ANYARGS))sub_141a1bbd0)(local_38,   &v2);
+        sub_141a1bbd0(local_38,   &v2);
     } else {
         v2 = (struct s_140d5fa90_32 *)sub_145282af0(local_38);
     }

@@ -74,7 +74,7 @@ extern uint8_t g_1474e0f58[];
 extern uint8_t g_1474e10f8[];
 extern v128_t g_1474e1298;
 
-uint128_t sub_1459f8940(void);
+void sub_1459f8940(void);
 
 #ifdef __cplusplus
 }

@@ -58,7 +58,7 @@ void sub_14598ab30(void)
         if (v2 != 0) {
             sub_144d9c130(v2);
         }
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 16);
         *(uint64_u *)&g_147612cc0 = 0;
     }
     return;

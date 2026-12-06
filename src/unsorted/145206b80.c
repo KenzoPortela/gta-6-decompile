@@ -90,7 +90,7 @@ uint64_t sub_145206b80(struct s_145206b80_0 *a1, void *a2)
             }
             v11 = *(uint64_u *)(a1->f0x0_64 + 136);
             if (v11 != (uint64_t)sub_145ee3480) {
-                v12 = (uint8_t)((fn_t)v11)(a1);
+                v12 = ((uint8_t (*)(FD_ANYARGS))((fn_t)v11))(a1);
             } else {
                 v12 = a1->f0xe4_8 & 4;
             }

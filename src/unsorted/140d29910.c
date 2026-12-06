@@ -10,13 +10,14 @@
 #include "unsorted/144e929d0.h"
 #include "unsorted/1452b43a0.h"
 
-void sub_140d29910(struct s_140d29910_0 *a1)
+void sub_140d29910(struct s_140d29910_0 *a1, uint64_t a2)
 {
     struct s_140d29910_32 *v1;
     struct s_141ab4eb0_0 *v2;
-    uint32_t v3;
-    struct s_140d29910_33 *v4;
-    struct s_140d29910_34 *v5;
+    uint32_t v3, v4, v5, v6;
+    struct s_140d29910_33 *v7;
+    struct s_140d29910_34 *v8;
+    uint16_t v9;
 
     if (a1->f0xc98_32 != 0) {
         a1->f0xc58_32 = (a1->f0xc58_32 & 0xfffe0000) | 0x7fff;
@@ -29,18 +30,18 @@ void sub_140d29910(struct s_140d29910_0 *a1)
             sub_141ab4eb0(v2);
         }
     }
-    *(uint32_u *)&g_14a151a50 = *(uint32_u *)&g_14a151a50 - 1;
+    v3 = atomic_add32((uint64_t)&g_14a151a50, 0xffffffff);
     a1->f0xc98_64 = 0x100000001;
     a1->f0xc7c_32 = 0;
-    a1->f0xca0_32 = a1->f0xca0_32 & 0xffffffef;
-    a1->f0xca0_32 = a1->f0xca0_32 & 0xffffffdf;
-    v3 = a1->f0xabc_32;
-    if ((~v3 & 0x3fffff) != 0) {
-        v4 = (struct s_140d29910_33 *)sub_144e929d0(v3);
-        if (v4 != NULL) {
-            v5 = (struct s_140d29910_34 *)v4->f0xf8_64;
-            if (v5 != NULL) {
-                v5->f0x8dc_16 = v5->f0x8dc_16 - 1;
+    v4 = atomic_and32((uint64_t)&a1->f0xca0_32, 0xffffffef);
+    v5 = atomic_and32((uint64_t)&a1->f0xca0_32, 0xffffffdf);
+    v6 = a1->f0xabc_32;
+    if ((~v6 & 0x3fffff) != 0) {
+        v7 = (struct s_140d29910_33 *)sub_144e929d0(v6);
+        if (v7 != NULL) {
+            v8 = (struct s_140d29910_34 *)v7->f0xf8_64;
+            if (v8 != NULL) {
+                v9 = atomic_add16((uint64_t)&v8->f0x8dc_16, 0xffff);
             }
         }
     }

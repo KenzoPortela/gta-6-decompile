@@ -30,15 +30,15 @@ int32_t class_1463445a0::vf151()
     }
     v2 = (struct s_141beb2f0_33 *)this->f0x2e0_64;
     if (v2 != NULL) {
-        if ((uint8_t)VCALL(v2, 0)(v2, 0x6f8e42f9)   != 0 && v2->f0x29_8 == 1) {
-            if ((uint8_t)sub_1401ea900(((struct s_1400016d0_33 *)(this->f0x10_64))) != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0x6f8e42f9)   != 0 && v2->f0x29_8 == 1) {
+            if ((uint8_t)sub_1401ea900(this->f0x10_64) != 0) {
                 return 0;
             }
         }
     }
     if ((this->f0x1e4_8 & 4) == 0 || this->f0x373_8 == 1) {
         v3 = (struct s_1450aa7d0_1 *)sub_1453e1070(this, 0);
-        if ((uint8_t)sub_1450aa7d0(((struct s_1400016d0_33 *)(this->f0x10_64)), v3) != 0) {
+        if ((uint8_t)sub_1450aa7d0(this->f0x10_64, v3) != 0) {
             return 0;
         }
         if ((uint8_t)sub_141241b20(v1, 2) == 0) {

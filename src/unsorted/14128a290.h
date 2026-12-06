@@ -118,7 +118,7 @@ void sub_14128a9b0(struct s_14128a9b0_0 *a1, struct s_14128a9b0_1 *a2);
 void sub_14128ab10(struct s_14128ab10_0 *a1, struct s_14128ab10_1 *a2, struct s_14128ab10_2 *a3);
 void sub_14128ac60(struct s_14128ac60_0 *a1, uint8_t a2, uint8_t a3);
 void sub_14128acf0(struct s_14128acf0_0 *a1, uint8_t a2);
-void sub_14128ad10(uint32_t a1);
+void *sub_14128ad10(uint32_t a1);
 void sub_14128aed0(struct s_14128aed0_0 *a1, struct s_14128aed0_1 *a2, int32_t a3, uint8_t a4, uint8_t a5);
 int8_t sub_14128b4a0(uint32_t a1, struct s_14128b4a0_1 *a2, void *a3);
 

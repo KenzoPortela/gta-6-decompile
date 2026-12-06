@@ -9,7 +9,7 @@
 #include "unsorted/144e634f0.h"
 #include "unsorted/1450bb4a0.h"
 
-struct s_1400044d0_32 *class_1466508f0::vf136(struct s_1400044d0_32 *a2, void *a3, uint128_t a4)
+struct s_1400044d0_16 *class_1466508f0::vf136(struct s_1400044d0_16 *a2, void *a3, uint128_t a4)
 {
     uint32_t v1, v2;
     uint64_t v3, v4;
@@ -25,13 +25,13 @@ struct s_1400044d0_32 *class_1466508f0::vf136(struct s_1400044d0_32 *a2, void *a
         *(uint128_t *)a2 = 0;
         if (v2 != 0) {
             v3 = this->f0x10_64 + 156;
-            sub_144e40a00(((struct class_14653e240 *)(sub_1450bb780(*(uint32_u *)v3))), &local_38);
+            sub_144e40a00(sub_1450bb780(*(uint32_u *)v3), &local_38);
             v4 = sub_144e63d10(*(uint32_u *)v3);
             v5 = (uint32_t)a4;
             *(uint128_t *)a2 = v_fmuladd32x4(v_shuffle32x4(v5, v5, 0, 0, 0, 0), *(uint128_t *)(v4 + 2128), local_38);
             return a2;
         }
     }
-    sub_14101ceb0(((struct class_1466503a0 *)(this)), a2, a3, a4);
+    sub_14101ceb0(this, a2, a3, a4);
     return a2;
 }

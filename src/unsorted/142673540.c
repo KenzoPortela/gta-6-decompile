@@ -50,7 +50,7 @@ void sub_142673540(uint8_t a1, uint8_t a2, uint8_t a3)
         if ((uint8_t)sub_144e23920(v7->f0x9c_32) == 0) goto continue_b26;
         v8 = (void *)v7->f0xe0_64;
         if (v8 != NULL) {
-            if ((uint8_t)VCALL(v8, 2)(v8, v5, v6)   == 0) goto continue_b26;
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 2))(v8, v5, v6)   == 0) goto continue_b26;
         }
         if ((v7->f0xe8_32 & 0x3c0000) == 0x40000) {
             if ((v7->f0xb4_32 & 0x3e) == 8 && (a2 != 0 || (v7->f0xed_8 & 1) == 0)) goto continue_b26;

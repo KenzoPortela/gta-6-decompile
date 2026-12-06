@@ -23,7 +23,7 @@ void *class_146519000::vf67(void *a2)
         }
     }
     v3 = this->f0x198_32;
-    if (__builtin_expect(!!(v3 != 0x1ffff), 0)) {
+    if (v3 != 0x1ffff) {
         v4 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14ab7f648));
         v5 = v3 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));

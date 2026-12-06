@@ -59,7 +59,7 @@ struct s_14229a7e0_16 *sub_14229a7e0(struct class_14619bac0 *a1, uint64_t a2)
         if (v10 != 0) {
             ((fn_t)v10)(((uint64_t)v9 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v9);
+        sub_144d9c130(v9, 104);
     }
     v11 = (struct s_14229a7e0_36 *)sub_144f97130(104);
     if (v11 != NULL) {

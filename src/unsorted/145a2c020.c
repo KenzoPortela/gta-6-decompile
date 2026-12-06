@@ -44,7 +44,7 @@
 #include "unsorted/145e71a40.h"
 #include "unsorted/145e71a90.h"
 
-void sub_145a2c020(void)
+int32_t sub_145a2c020(void)
 {
     uint64_t v1, v2;
 
@@ -99,5 +99,5 @@ void sub_145a2c020(void)
     *(uint64_u *)&g_149e4fa38 = v2;
     *(ptr_u *)&g_149e4fa58 = (void *)&g_149e4fa40;
     *(ptr_u *)&g_149e4fa78 = (void *)&g_149e4fa60;
-    atexit(sub_144808b50); return;
+    return atexit(sub_144808b50);
 }

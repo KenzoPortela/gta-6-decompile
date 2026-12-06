@@ -13,14 +13,14 @@
 #include "unsorted/142b6e320.h"
 #include "unsorted/142fb0350.h"
 
-void sub_1403c8350(struct s_1403c8350_0 *a1)
+uint64_t sub_1403c8350(struct s_1403c8350_0 *a1)
 {
     struct s_14159e370_1 *v1;
     struct s_142b6e320_0 *v2;
-    uint64_t v3;
+    uint64_t v3, v6;
     struct s_1403c8350_33 *v4;
-    uint32_t v5, v7;
-    struct s_1403c8350_32 *v6;
+    uint32_t v5, v8;
+    struct s_1403c8350_32 *v7;
     uint32_t local_34;
     uint8_t local_30[32];
 
@@ -42,21 +42,27 @@ void sub_1403c8350(struct s_1403c8350_0 *a1)
             sub_1402e5b80(4, local_30);
             v3 = a1->f0x2948_64;
         }
-        a1->f0x2948_64 = v3 & 0xffffffffffffdfff;
-    } else if ((uint8_t)VCALL(a1, 36)(a1, 0)   != 0) {
-        if ((uint8_t)sub_14159e370(a1, v1) != 0) {
-            if ((uint8_t)sub_14159e3e0(a1) != 0) {
-                a1->f0x294a_8 = a1->f0x294a_8 | 0x20;
-                v6 = *(ptr_u *)&g_1499a9fe0;
-                v7 = (uint32_t)(((uint64_t)a1 - v6->f0x0_64) / v6->f0x8_32) & 0x1ffff;
-                local_34 = (*(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2)) & 0xfffe0000) | v7;
-                *(ptr_u *)local_30 = &local_34;
-                *(ptr_u *)&local_30[8] = (void *)sub_142fbd820;
-                *(ptr_u *)&local_30[16] = (void *)sub_1413b41f0;
-                *(ptr_u *)&local_30[24] = (void *)sub_140004380;
-                sub_1402e5b80(4, local_30);
+        v6 = v3 & 0xffffffffffffdfff;
+        a1->f0x2948_64 = v6;
+    } else {
+        v6 = VCALL(a1, 36)(a1, 0);
+        if ((uint8_t)v6 != 0) {
+            v6 = sub_14159e370(a1, v1);
+            if ((uint8_t)v6 != 0) {
+                v6 = sub_14159e3e0(a1);
+                if ((uint8_t)v6 != 0) {
+                    a1->f0x294a_8 = a1->f0x294a_8 | 0x20;
+                    v7 = *(ptr_u *)&g_1499a9fe0;
+                    v8 = (uint32_t)(((uint64_t)a1 - v7->f0x0_64) / v7->f0x8_32) & 0x1ffff;
+                    local_34 = (*(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2)) & 0xfffe0000) | v8;
+                    *(ptr_u *)local_30 = &local_34;
+                    *(ptr_u *)&local_30[8] = (void *)sub_142fbd820;
+                    *(ptr_u *)&local_30[16] = (void *)sub_1413b41f0;
+                    *(ptr_u *)&local_30[24] = (void *)sub_140004380;
+                    v6 = sub_1402e5b80(4, local_30);
+                }
             }
         }
     }
-    return;
+    return v6;
 }

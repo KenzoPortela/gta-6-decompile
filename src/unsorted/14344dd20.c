@@ -6,10 +6,10 @@
 #include "unsorted/144dc06e0.h"
 #include "unsorted/14503f7e0.h"
 
-void sub_14344dd20(struct s_14344dd20_0 *a1)
+int8_t sub_14344dd20(struct s_14344dd20_0 *a1)
 {
     void *v1;
-    float v2, v7, v8;
+    float v2, v7, v8, v9;
     uint32_t v3, v4;
     uint128_t v5, v6;
     uint8_t local_64[9];
@@ -31,13 +31,13 @@ void sub_14344dd20(struct s_14344dd20_0 *a1)
         v6 = v_fmul32x4(v5, v5);
         v7 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7)));
         v8 = as_f32(rsqrtss(as_u32(v7)));
-        if (!(f32_fma(f32_min_x86(f32_max_x86(as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v7) & as_u32(f32_fma(f32_fma(v8 * v8 * v7, -0.5f, 0.5f), v8, v8) * v7)) * 0.06666667f, 0.0f), 1.0f), 0.79999995f, 0.1f) > as_f32((uint32_t)sub_14503ff50(0.0, 1.0f)))) {
+        v9 = f32_fma(f32_min_x86(f32_max_x86(as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v7) & as_u32(f32_fma(f32_fma(v8 * v8 * v7, -0.5f, 0.5f), v8, v8) * v7)) * 0.06666667f, 0.0f), 1.0f), 0.79999995f, 0.1f);
+        if (!(v9 > as_f32((uint32_t)sub_14503ff50(0.0, 1.0f)))) {
             v4 = v3;
         } else {
             v4 = ((uint64_t)v3 & 0xffffffffffffff00) | ((uint8_t)v3 | 0x40);
         }
     }
     *(uint64_u *)local_58 = sub_140379cb0(local_64, v4);
-    sub_1412129f0(a1->f0x28_64, local_58);
-    return;
+    return sub_1412129f0(a1->f0x28_64, local_58);
 }

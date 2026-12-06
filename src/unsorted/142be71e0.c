@@ -34,7 +34,7 @@
 #include "unsorted/1452d2330.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_142be71e0(void)
+uint64_t sub_142be71e0(void)
 {
     *(ptr_u *)&g_14aae38c0 = (void *)&g_146186898;
     if (*(int32_u *)&g_14999f018 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
@@ -45,7 +45,7 @@ void sub_142be71e0(void)
             sub_1455db934(&g_14999f018);
         }
     }
-    sub_1428d5060(&g_14999eff0, &g_14aae38c0); return;
+    return sub_1428d5060(&g_14999eff0, &g_14aae38c0);
 }
 
 void sub_142be7270(void)
@@ -125,8 +125,7 @@ int32_t sub_142be73b0(void)
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)&g_14957f1c4;
-    *(uint32_u *)&g_14957f1c4 = 0;
+    v1 = atomic_xchg32((uint64_t)&g_14957f1c4, 0);
     *(uint32_u *)&g_14957f1c0 = 2048;
     return v1;
 }
@@ -135,8 +134,7 @@ int32_t sub_142be73d0(void)
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)&g_147c18b8c;
-    *(uint32_u *)&g_147c18b8c = 0;
+    v1 = atomic_xchg32((uint64_t)&g_147c18b8c, 0);
     *(uint32_u *)&g_147c18b88 = 2048;
     return v1;
 }

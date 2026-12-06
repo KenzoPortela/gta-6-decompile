@@ -17,7 +17,7 @@ void sub_145560210(struct s_145560210_0 *a1, void *a2, void *a3)
     if (v3 != (uint64_t)class_1461f7650__vf29) {
         ((fn_t)v3)(v1, v2, a2, class_1461f7650__vf29);
     } else {
-        class_1461f7650__vf29((struct class_1461f7650 *)v1, v2, a2);
+        class_1461f7650__vf29((struct class_1461f7650 *)v1, v2, a2, class_1461f7650__vf29);
     }
     v4 = (uint128_t)as_u32(a1->f0x1298_f32 * 0.5f);
     v5 = *(uint32_u *)((void *)a1 + ((uint64_t)((uint32_t)(a1->f0x1190_64 >> 38) & 1) << 2) + 4752);

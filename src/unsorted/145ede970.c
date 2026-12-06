@@ -3,7 +3,7 @@
 #include "unsorted/145ede970.h"
 #include "unsorted/140863ea0.h"
 
-void sub_145ede970(struct s_145ede970_0 *a1)
+int16_t sub_145ede970(struct s_145ede970_0 *a1)
 {
     uint16_t v1;
     void *v2;
@@ -23,5 +23,5 @@ void sub_145ede970(struct s_145ede970_0 *a1)
         } while (v1 != v4);
         a1->f0x18_f32 = v5;
     }
-    return;
+    return v1;
 }

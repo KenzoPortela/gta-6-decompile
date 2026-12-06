@@ -4,22 +4,23 @@
 #include "unsorted/14001cc30.h"
 #include "unsorted/14080bae0.h"
 
-void class_1463a0030::vf28()
+uint64_t class_1463a0030::vf28()
 {
     uint16_t v1;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = this->f0x28_16;
     if (v1 != 0) {
         v2 = (void *)this->f0x20_64;
-        v3 = 0;
+        v3 = (uint32_t)v1 << 3;
+        v4 = 0;
         do {
-            sub_141488a00(((struct s_140026830_32 *)(*(uint64_u *)(((char *)(v2)) + v3))), this->f0x14_8 ^ 1);
-            v3 = v3 + 8;
-        } while ((uint32_t)v1 << 3 != v3);
+            sub_141488a00(*(uint64_u *)(v2 + v4), this->f0x14_8 ^ 1);
+            v4 = v4 + 8;
+        } while (v3 != v4);
     }
-    ((struct class_14639f400 *)((struct class_14639f400 *)this))->vf28(); return;
+    return ((struct class_14639f400 *)((struct class_14639f400 *)this))->vf28();
 }
 
 uint64_t sub_141488a00(struct s_141488a00_0 *a1, uint64_t a2)
@@ -38,15 +39,17 @@ uint64_t sub_141488a00(struct s_141488a00_0 *a1, uint64_t a2)
     return VCALL(v3, 7)(v3, a2, v1);
 }
 
-void class_14639f400::vf28()
+uint64_t class_14639f400::vf28()
 {
-    void *v1;
+    uint64_t v1;
+    void *v2;
 
-    if ((uint8_t)this->vt->vf12__purecall(this)   == 0) {
-        v1 = (void *)this->f0x18_64;
-        if (v1 != NULL && this->f0x14_8 == 0) {
-            VCALL(v1, 5)(v1); return;
+    v1 = this->vt->vf12__purecall(this);
+    if ((uint8_t)v1 == 0) {
+        v2 = (void *)this->f0x18_64;
+        if (v2 != NULL && this->f0x14_8 == 0) {
+            return VCALL(v2, 5)(v2);
         }
     }
-    return;
+    return v1;
 }

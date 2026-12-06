@@ -16,7 +16,7 @@ int32_t class_1465b6780__vf31(void)
 
 void sub_140a64c80(uint8_t a1, uint32_t a2, void *a3)
 {
-    if (__builtin_expect(!!(a1 != 255), 0)) {
+    if (a1 != 255) {
         *(uint32_u *)a3 = a2;
     }
     return;

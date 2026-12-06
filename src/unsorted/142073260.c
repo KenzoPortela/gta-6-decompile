@@ -28,9 +28,9 @@ int8_t sub_142073260(struct s_142073260_0 *a1, struct s_142073260_1 *a2)
                     return 1;
                 }
                 v4 = v4 + 1;
+                v3 = (void *)v3 + 16;
                 *(uint32_u *)v1 = v4;
                 if (v4 >= (int32_t)v2->f0x90_32) break;
-                v3 = (void *)v3 + 16;
             }
         }
     }

@@ -13,7 +13,7 @@ void class_1463247f0::vf26(struct s_14033a450_0 *a2)
     uint8_t local_58[64];
 
     v1 = self->f0x20_32;
-    v2 = *(uint128_t *)(((char *)((void *)self)) + 16);
+    v2 = *(uint128_t *)((void *)self + 16);
     v3 = self->f0x18_f32;
     v4 = self->f0x24_32;
     *(uint128_t *)local_58 = v_fadd32x4(v_shuffle32x4(*(uint128_t *)&self->f0x20_32, v1, 0, 1, 4, 4), v2);

@@ -28,6 +28,7 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 
+extern uint8_t g_14abbe048[];
 extern uint32_t g_14abbe1c0;
 extern uint8_t g_14abbe1d4[];
 extern uint8_t g_14abbe1dc[];

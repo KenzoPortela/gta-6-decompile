@@ -107,8 +107,8 @@ uint64_t sub_14097c1c0(struct s_14097c1c0_0 *a1);
 void sub_14097c500(void *a1, int32_t a2);
 uint64_t sub_14097c6b0(struct s_14097c6b0_0 *a1, uint8_t a2);
 uint64_t sub_14097c940(struct s_14097c940_0 *a1);
-uint128_t sub_14097ca30(struct s_14097ca30_0 *a1, struct s_14097ca30_1 *a2);
-uint128_t sub_14097cc60(void *a1);
+void sub_14097ca30(struct s_14097ca30_0 *a1, struct s_14097ca30_1 *a2);
+void sub_14097cc60(void *a1);
 void *sub_14097ce50(struct s_14097ce50_0 *a1, void *a2);
 
 #ifdef __cplusplus

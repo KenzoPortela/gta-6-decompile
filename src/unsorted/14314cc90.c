@@ -3,10 +3,10 @@
 #include "unsorted/14314cc90.h"
 #include "unsorted/140118050.h"
 
-uint128_t sub_14314cc90(void *a1, struct s_14314cc90_1 *a2)
+void sub_14314cc90(void *a1, struct s_14314cc90_1 *a2)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
-        v21, v22, v23, v24, v25, v26, v27, v29;
+        v21, v22, v23, v24, v25, v26, v27;
     uint64_t v28;
 
     v1 = *(uint128_t *)a2;
@@ -38,9 +38,8 @@ uint128_t sub_14314cc90(void *a1, struct s_14314cc90_1 *a2)
     v26 = rcpps(u128(0x4200000042000000, 0x4200000042000000));
     v27 = v_fround_rtz32x4(v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v26), u128(0x4200000042000000, 0x4200000042000000), u128(0x3f8000003f800000, 0x3f8000003f800000)), v26, v26), v4));
     v28 = v_truncsats32to16x4(v_ftosi_rtz32x4(v27));
-    v29 = v_shuffle32x4(v_shuffle32x4(v4, v_fmuladd32x4(v_fneg32x4(v27), u128(0x4200000042000000, 0x4200000042000000), v4), 4, 5, 2, 3), ((uint128_t)v28 << 64) | v28, 0, 1, 2, 4);
-    *(uint128_t *)(a1 + 2688) = v29;
+    *(uint128_t *)(a1 + 2688) = v_shuffle32x4(v_shuffle32x4(v4, v_fmuladd32x4(v_fneg32x4(v27), u128(0x4200000042000000, 0x4200000042000000), v4), 4, 5, 2, 3), ((uint128_t)v28 << 64) | v28, 0, 1, 2, 4);
     *(uint64_u *)(a1 + 2704) = 0x3f8000003f800000;
     *(uint64_u *)(a1 + 2712) = 0x3f8000003f800000;
-    return v29;
+    return;
 }

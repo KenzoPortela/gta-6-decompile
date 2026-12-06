@@ -97,9 +97,9 @@ void sub_1401ce460(struct s_1401ce460_0 *a1, uint32_t a2, int32_t a3, void *a4, 
         v26 = *(uint64_u *)(v4->f0x0_64 + 16);
         if (v26 != (uint64_t)sub_1406b05c0) {
             ((fn_t)v26)(v4, 0xffffffff00000001, v11, v13);
+            v11 = local_84;
             v13 = a6;
             v15 = local_80;
-            v11 = local_84;
             v14 = (void *)a5;
         }
         v27 = v4->f0x24_32;

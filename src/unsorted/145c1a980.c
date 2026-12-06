@@ -4,10 +4,10 @@
 #include "unsorted/14010feb0.h"
 #include "unsorted/141e09fb0.h"
 
-int8_t sub_145c1a980(struct s_145c1a980_0 *a1, uint8_t a2)
+void sub_145c1a980(struct s_145c1a980_0 *a1, uint8_t a2)
 {
     struct s_145c1a980_32 *v1;
-    uint8_t v2, v5, v7, v8;
+    uint8_t v2, v5, v7;
     uint32_t v3, v4, v6;
 
     v1 = (struct s_145c1a980_32 *)a1->f0x8_64;
@@ -34,8 +34,7 @@ int8_t sub_145c1a980(struct s_145c1a980_0 *a1, uint8_t a2)
     a1->f0x18_32 = v4;
     a1->f0xa8_32 = 0xffffffff;
     a1->f0x1c_32 = 0;
-    v8 = (v2 & 0xf9) | v5;
-    a1->f0xbc_8 = v8;
+    a1->f0xbc_8 = (v2 & 0xf9) | v5;
     a1->f0xbb_8 = 0;
-    return v8;
+    return;
 }

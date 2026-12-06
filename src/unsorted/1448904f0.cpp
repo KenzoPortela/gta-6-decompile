@@ -17,26 +17,26 @@ struct class_146684de0 *class_146684de0::ctor_2()
 
     this->f0x8_64 = 0;
     this->f0x10_8 = this->f0x10_8 & 0xfc;
-    this->vt = ((struct class_146684de0_vtbl *)((void *)&g_146687200));
-    *(v256_u *)(((char *)((void *)this)) + 24) = v256(0, 0, 0, 0);
+    this->vt = (void *)&g_146687200;
+    *(v256_u *)((void *)this + 24) = v256(0, 0, 0, 0);
     this->f0x38_64 = 0;
     this->f0x48_64 = 0;
     this->f0x50_64 = (uint64_t)&g_146300e48;
-    *(v256_u *)(((char *)((void *)this)) + 88) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 120) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 88) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 120) = v256(0, 0, 0, 0);
     this->f0x98_64 = 0;
     ((struct class_1463cda50 *)((struct class_1463cda50 *)((uint64_t)this + 160)))->ctor();
-    *(uint128_u *)(((char *)((void *)this)) + 240) = 0;
+    *(uint128_u *)((void *)this + 240) = 0;
     this->f0x100_8 = 0;
     this->f0x101_8 = this->f0x101_8 & 0xc0;
     this->f0x104_32 = 0;
-    sub_14042a950(((struct class_146687200 *)(this)));
-    v1 = ((char *)((void *)this)) + 288;
-    this->vt = ((struct class_146684de0_vtbl *)((void *)&g_146684de0));
-    *(uint128_u *)(((char *)((void *)this)) + 264) = 0;
+    sub_14042a950(this);
+    v1 = (void *)this + 288;
+    this->vt = (void *)&g_146684de0;
+    *(uint128_u *)((void *)this + 264) = 0;
     this->f0x118_8 = 0;
     sub_144e523e0(v1, 1);
     QueryPerformanceCounter(&local_30);
-    sub_144ea3f00(v1, ((void *)(local_30)));
+    sub_144ea3f00(v1, local_30);
     return this;
 }

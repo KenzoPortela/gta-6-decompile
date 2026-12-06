@@ -32,7 +32,7 @@ void *sub_142a534f0(void *a1)
         v1 = NULL;
     } else {
         sub_142a24ad0(local_14);
-        v1 = (uint8_t)VCALL(a1, 0)(a1, local_14)   != 0 ? a1 : NULL;
+        v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, local_14)   != 0 ? a1 : NULL;
     }
     return v1;
 }
@@ -46,7 +46,7 @@ void *sub_142a53530(void *a1)
         v1 = NULL;
     } else {
         sub_142a25280(local_14);
-        v1 = (uint8_t)VCALL(a1, 0)(a1, local_14)   != 0 ? a1 : NULL;
+        v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, local_14)   != 0 ? a1 : NULL;
     }
     return v1;
 }
@@ -74,7 +74,7 @@ void *sub_142a535e0(void *a1)
         v1 = NULL;
     } else {
         sub_142a265b0(local_14);
-        v1 = (uint8_t)VCALL(a1, 0)(a1, local_14)   != 0 ? a1 : NULL;
+        v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, local_14)   != 0 ? a1 : NULL;
     }
     return v1;
 }

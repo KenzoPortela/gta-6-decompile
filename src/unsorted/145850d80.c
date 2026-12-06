@@ -23,13 +23,13 @@ void sub_145850d80(struct s_1423bf550_0 *a1, struct s_145850d80_1 *a2)
     uint32_t local_2c;
 
     v1 = *(ptr_u *)((void *)a1 + ((int64_t)(int32_t)a2->f0x48_32 << 3) + 4264);
-    v2 = (uint32_t)VCALL(v1, 15)(v1);
+    v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 15))(v1);
     if (v2 == 0) {
         return;
     }
     v3 = 0;
     do {
-        if (v3 >= (uint32_t)VCALL(v1, 15)(v1)) goto continue_b10;
+        if (v3 >= ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 15))(v1)) goto continue_b10;
         v4 = *(ptr_u *)(v1->f0x20_64 + (v3 << 3));
         if (v4 == NULL) goto continue_b10;
         if (v4->f0x30_32 != a2->f0x30_32) goto continue_b10;

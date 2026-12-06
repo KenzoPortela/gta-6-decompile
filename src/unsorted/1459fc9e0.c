@@ -115,12 +115,14 @@ int32_t sub_1459fc9e0(struct class_14666e300 *a1)
 void sub_1459fcc70(void *a1)
 {
     float v1;
+    uint128_t v2;
     uint128_t local_38;
     uint8_t local_28[16];
 
     v1 = *(float_u *)&g_149e4406c;
+    v2 = (uint128_t)as_u32(v1 * v1);
     local_38 = *(uint128_t *)a1;
     sub_144dc3790(&local_38, local_28);
-    sub_1459fccc0(91, local_28, v1 * v1);
+    sub_1459fccc0(91, local_28, v2);
     return;
 }

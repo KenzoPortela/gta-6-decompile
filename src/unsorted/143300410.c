@@ -8,7 +8,7 @@
 #include "unsorted/1432fb330.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_143300410(void)
+uint64_t sub_143300410(void)
 {
     *(ptr_u *)&g_14856a9c8 = (void *)&g_1463f2838;
     if (*(int32_u *)&g_14856c6f8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
@@ -19,5 +19,5 @@ void sub_143300410(void)
             sub_1455db934(&g_14856c6f8);
         }
     }
-    sub_1428d5060(&g_14856c6d0, &g_14856a9c8); return;
+    return sub_1428d5060(&g_14856c6d0, &g_14856a9c8);
 }

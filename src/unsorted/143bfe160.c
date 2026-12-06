@@ -41,7 +41,7 @@ __regs_t sub_143bfe160(struct s_143bfe160_0 *a1)
     if (v7 == NULL) {
         v8 = v6;
     } else {
-        ((void (*)(FD_ANYARGS))sub_1407a9710)(v7, 0x4000, a1->f0x4_32 != 0,   &xmm0);
+        sub_1407a9710(v7, 0x4000, a1->f0x4_32 != 0,   &xmm0);
         v8 = *(uint32_u *)v5;
     }
     rax = (struct s_143bfe160_32 *)sub_141169b70(v8);

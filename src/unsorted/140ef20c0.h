@@ -165,8 +165,6 @@ struct s_1400016d0_33;
 
 float sub_140ef26f0(struct s_140ef26f0_0 *a1, struct s_140ef27c0_1 *a2, uint128_t a3, uint128_t a4);
 void sub_140ef27c0(struct s_140ef27c0_0 *a1, struct s_140ef27c0_1 *a2, float a3, void *a4, uint64_t a5, uint64_t a6);
-void sub_140ef29d0(struct class_1465f6400 *self, float a2);
-uint64_t sub_140ef2af0(struct class_1465f6400 *self);
 
 #ifdef __cplusplus
 }

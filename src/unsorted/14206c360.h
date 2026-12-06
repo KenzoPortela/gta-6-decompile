@@ -89,7 +89,7 @@ struct s_14206c360_1;
 
 extern uint32_t g_1499a3bd4;
 
-int8_t sub_14206c360(struct s_14206c360_0 *a1, struct s_14206c360_1 *a2);
+void sub_14206c360(struct s_14206c360_0 *a1, struct s_14206c360_1 *a2);
 
 #ifdef __cplusplus
 }

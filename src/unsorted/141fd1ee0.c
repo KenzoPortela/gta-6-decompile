@@ -7,29 +7,31 @@
 
 void *sub_141fd1ee0(uint32_t a1, void *a2)
 {
-    void *v1;
-    uint64_t v2;
-    struct s_141fd1ee0_32 *v3;
-    struct s_141fd1ee0_33 *v4, *v5;
+    void *v1, *v7;
+    uint64_t v2, v3;
+    struct s_141fd1ee0_32 *v4;
+    struct s_141fd1ee0_33 *v5, *v6;
 
     if (a1 == 0) {
         v1 = NULL;
     } else {
-        v2 = 0;
+        v2 = (uint64_t)a1 << 3;
+        v3 = 0;
         do {
-            v3 = *(ptr_u *)(a2 + v2);
-            if (v3 == NULL) goto continue_b6;
-            if ((uint8_t)sub_140d929e0(v3) == 0) goto continue_b6;
-            v4 = (struct s_141fd1ee0_33 *)v3->f0x10_64;
+            v4 = *(ptr_u *)(a2 + v3);
             if (v4 == NULL) goto continue_b6;
-            if ((uint8_t)VCALL(v4, 1)(v4, 0x1be5b279)   != 0) {
-                v5 = (struct s_141fd1ee0_33 *)v3->f0x10_64;
-                v1 = (void *)((uint8_t)sub_140006170(v5->f0x10_32) != 0 ? (uint64_t)v5 + 8 : 0);
+            if ((uint8_t)sub_140d929e0(v4) == 0) goto continue_b6;
+            v5 = (struct s_141fd1ee0_33 *)v4->f0x10_64;
+            if (v5 == NULL) goto continue_b6;
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5, 0x1be5b279)   != 0) {
+                v6 = (struct s_141fd1ee0_33 *)v4->f0x10_64;
+                v7 = (void *)v6 + 8;
+                v1 = (uint8_t)sub_140006170(v6->f0x10_32) != 0 ? v7 : NULL;
                 return v1;
             }
         continue_b6:
-            v2 = v2 + 8;
-        } while ((uint64_t)a1 << 3 != v2);
+            v3 = v3 + 8;
+        } while (v2 != v3);
         v1 = NULL;
     }
     return v1;

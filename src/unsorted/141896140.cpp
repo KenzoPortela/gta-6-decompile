@@ -12,23 +12,23 @@
 #include "unsorted/144ecf830.h"
 #include "unsorted/14519eaa0.h"
 
-void class_1465cec30::vf4(uint64_t a2, uint64_t a3)
+struct s_140628070_33 *class_1465cec30::vf4(uint64_t a2, uint64_t a3)
 {
     struct s_141896140_32 *v1;
-    struct s_141896140_33 *v2;
+    struct s_141896140_16 *v2;
     struct s_140ae9bb0_1 *v3;
 
-    ((struct class_14647b600 *)((struct class_14647b600 *)this))->vf4(((void *)(a2)), a3);
-    v1 = (struct s_141896140_32 *)sub_144ecff10(((struct s_140051d40_34 *)(this->f0x8_64)));
-    v2 = (struct s_141896140_33 *)sub_144d9f7c0(v1->f0x9c_32);
+    ((struct class_14647b600 *)((struct class_14647b600 *)this))->vf4(a2, a3);
+    v1 = (struct s_141896140_32 *)sub_144ecff10(this->f0x8_64);
+    v2 = (struct s_141896140_16 *)sub_144d9f7c0(v1->f0x9c_32);
     if (v2 != NULL) {
         v3 = (struct s_140ae9bb0_1 *)v2->f0x1eb0_64;
         if (v3 != NULL) {
             sub_1418961b0(this, v1, v3);
-            sub_140ae9bb0(this, v3, 0); return;
+            return sub_140ae9bb0(this, v3, 0);
         }
     }
-    return;
+    return v2;
 }
 
 void sub_1418961b0(struct class_1465cec30 *a1, struct s_140ae9890_1 *a2, struct s_1418961b0_2 *a3)
@@ -52,7 +52,7 @@ void sub_1418961b0(struct class_1465cec30 *a1, struct s_140ae9890_1 *a2, struct 
     *(v256_u *)&local_130[184] = v256(0, 0, 0, 0);
     *(v256_u *)&local_130[226] = v256(0, 0, 0, 0);
     sub_144ed0120(local_130, 0, a2);
-    v1 = ((struct s_1418961b0_32 *)(*(ptr_u *)&g_14a952388));
+    v1 = *(ptr_u *)&g_14a952388;
     v2 = v1->f0x88_16;
     if (v2 == 0) {
         v3 = 0;
@@ -62,7 +62,7 @@ void sub_1418961b0(struct class_1465cec30 *a1, struct s_140ae9890_1 *a2, struct 
         v6 = v4;
         do {
             v7 = v5 >> 1;
-            v8 = ((char *)((void *)v6)) + (v7 << 4);
+            v8 = (void *)v6 + (v7 << 4);
             v9 = *(uint32_u *)v8;
             v5 = v9 > 0x115c46f ? v7 : ~v7 + v5;
             v6 = (struct s_1418961b0_33 *)(v9 < 0x115c470 ? (uint64_t)v8 + 16 : (uint64_t)v6);
@@ -71,7 +71,7 @@ void sub_1418961b0(struct class_1465cec30 *a1, struct s_140ae9890_1 *a2, struct 
             v3 = 0;
         } else {
             v10 = (void *)v6->f0x8_64;
-            v3 = (uint8_t)VCALL(v10, 5)(v10, 0x5af7e6ca, v5, v7)   != 0 ? (uint64_t)v10 : 0;
+            v3 = ((uint8_t (*)(FD_ANYARGS))VCALL(v10, 5))(v10, 0x5af7e6ca, v5, v7)   != 0 ? (uint64_t)v10 : 0;
         }
     }
     a1->f0x58_64 = v3;

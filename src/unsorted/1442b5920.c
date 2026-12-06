@@ -19,7 +19,7 @@ int8_t class_1465d8d50__vf4(uint64_t a1, struct s_1442b5920_1 *a2)
     }
     v2 = (struct s_1442b5920_33 *)v1->f0x18_64;
     if (v2 != NULL) {
-        if ((uint8_t)VCALL(v2, 0)(v2, 0x20ce4c48)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0x20ce4c48)   != 0) {
             v3 = (struct s_1442b5920_34 *)sub_145f06840(v2->f0x2c_32, v2->f0x30_64);
             if (v3 != NULL) {
                 return v3->f0x72_8;

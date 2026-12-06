@@ -25,11 +25,11 @@ int32_t class_146356920::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = ((uint64_t)(sub_144f01400(v1->f0x9c_32)));
+    v2 = sub_144f01400(v1->f0x9c_32);
     if (v2 == 0) {
         return 0;
     }
-    v3 = (struct s_14204b410_33 *)sub_14060bdf0(((struct s_1402112f0_0 *)(v2 + 16)), 0);
+    v3 = (struct s_14204b410_33 *)sub_14060bdf0(v2 + 16, 0);
     if (v3 == NULL) {
         return 0;
     }
@@ -39,39 +39,39 @@ int32_t class_146356920::vf4(struct s_14004dc20_0 *a2)
     }
     v5 = this->f0x38_32;
     if (v5 != -1) {
-        v6 = ((char *)((void *)v4)) + 288;
+        v6 = (void *)v4 + 288;
         if (this->f0x3c_8 == 1) {
-            v7 = sub_144e92640(((struct s_1404e0980_0 *)(v6)), v5);
+            v7 = sub_144e92640(v6, v5);
         } else {
-            if (!((v4->f0x190_64 >> ((uint64_t)v5 & 0x3f)) & 1)) goto L_14204b4d3;
+            if (!((v4->f0x190_64 >> ((uint64_t)v5 & 0x3f)) & 1)) goto L_b14;
             v8 = v4->f0x188_32;
-            if (v8 < 1) goto L_14204b4d3;
+            if (v8 < 1) goto L_b14;
             v9 = 0;
             for (;;) {
-                v10 = *(uint32_u *)(((char *)(v6)) + (v9 << 2));
+                v10 = *(uint32_u *)(v6 + (v9 << 2));
                 if (v10 >> 16 == (uint16_t)v5) {
                     v7 = v10;
                     break;
                 }
                 v9 = v9 + 1;
-                if ((uint64_t)v8 == v9) goto L_14204b4d3;
+                if ((uint64_t)v8 == v9) goto L_b14;
             }
         }
         if ((uint32_t)v7 != -1) {
             return 1;
         }
     }
-L_14204b4d3:
+L_b14:
     v11 = this->f0x30_16;
     if (v11 == 0) {
         return 0;
     }
-    v12 = ((char *)((void *)v4)) + 288;
+    v12 = (void *)v4 + 288;
     if (this->f0x3c_8 == 1) {
         v13 = (void *)this->f0x28_64;
         v14 = 0;
         for (;;) {
-            if ((uint32_t)sub_144e92640(((struct s_1404e0980_0 *)(v12)), *(uint32_u *)(((char *)(v13)) + (v14 << 2))) != -1) {
+            if ((uint32_t)sub_144e92640(v12, *(uint32_u *)(v13 + (v14 << 2))) != -1) {
                 return 1;
             }
             v14 = v14 + 1;
@@ -84,13 +84,13 @@ L_14204b4d3:
     v16 = v4->f0x190_64;
     v17 = 0;
     for (;;) {
-        v18 = *(uint32_u *)(((char *)(v15)) + (v17 << 2));
+        v18 = *(uint32_u *)(v15 + (v17 << 2));
         if ((v16 >> ((uint64_t)v18 & 0x3f)) & 1) {
             v19 = v4->f0x188_32;
             if (v19 >= 1) {
                 v20 = 0;
                 do {
-                    v21 = *(uint32_u *)(((char *)(v12)) + (v20 << 2));
+                    v21 = *(uint32_u *)(v12 + (v20 << 2));
                     if (v21 >> 16 == (uint16_t)v18) {
                         if (v21 == -1) break;
                         return 1;

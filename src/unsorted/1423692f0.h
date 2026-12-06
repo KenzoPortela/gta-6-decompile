@@ -219,7 +219,7 @@ int32_t sub_1423696d0(struct s_1423696d0_0 *a1);
 int32_t sub_14236b690(struct s_1410a9b10_0 *a1, struct s_14037e810_1 *a2, uint32_t a3);
 int32_t sub_14236b8e0(void *a1, struct s_14236b8e0_1 *a2, struct s_14236b8e0_2 *a3, void *a4);
 int8_t sub_14236ba50(struct s_1402096b0_0 *a1, void *a2, uint64_t a3, uint32_t a4);
-uint64_t sub_14236ba70(void *a1, void *a2, void *a3, struct s_14236ba70_3 *a4);
+void sub_14236ba70(void *a1, void *a2, void *a3, struct s_14236ba70_3 *a4);
 int8_t sub_14236be30(uint32_t a1, void *a2);
 void sub_14236bec0(struct s_14236bec0_0 *a1);
 void sub_14236bed0(struct s_14236bed0_0 *a1, struct s_14236bed0_1 *a2);

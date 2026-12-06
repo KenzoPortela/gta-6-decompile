@@ -12,7 +12,7 @@ int8_t sub_14495d550(struct s_14495d550_0 *a1)
     return a1->f0x200_64 != 0;
 }
 
-void sub_14495d570(struct s_14495d570_0 *a1)
+int8_t sub_14495d570(struct s_14495d570_0 *a1)
 {
     struct s_14495d570_32 *v1;
     uint64_t v2, v3, v4, v5, v6;
@@ -32,5 +32,5 @@ void sub_14495d570(struct s_14495d570_0 *a1)
     }
     v6 = sub_14495d550(v1->f0x8_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
-    return;
+    return v6;
 }

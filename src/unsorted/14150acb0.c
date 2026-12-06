@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14150acb0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/1401d5fa0.h"
 #include "unsorted/1403e4590.h"
 #include "unsorted/14041dea0.h"
@@ -110,7 +110,11 @@ int32_t sub_14150ae70(struct s_1403ed6b0_0 *a1, uint32_t a2, void *a3, void *a4)
         return 0;
     }
     v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v1 << 2));
-    if (((v3 >> 17) & 0x3ff) != a2 >> 22 || (v4 = v2->f0x30_32, (v3 & v4) != v4)) {
+    if (((v3 >> 17) & 0x3ff) != a2 >> 22) {
+        return 0;
+    }
+    v4 = v2->f0x30_32;
+    if ((v3 & v4) != v4) {
         return 0;
     }
     v5 = (void *)v2->f0x0_64;

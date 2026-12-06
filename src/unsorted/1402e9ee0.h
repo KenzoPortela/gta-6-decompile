@@ -6,7 +6,7 @@ extern "C" {
 #define s_1402e9ee0_0 s_1402e9420_0
 #define s_1402e9fb0_0 s_1402e9420_0
 #define s_1402e9fb0_33 s_1402e9420_32
-#define s_1402e9fb0_32 s_1401f7500_130
+#define s_1402e9fb0_32 s_1401f7500_127
 
 struct s_1402e9ee0_32 {
     uint8_t _pad_0x0[4];
@@ -30,7 +30,7 @@ extern const uint8_t g_14651fc20[];
 extern const uint8_t g_14651fc50[];
 extern const uint8_t g_14651fc80[];
 
-void sub_1402e9ee0(struct s_1402e9ee0_0 *a1);
+uint64_t sub_1402e9ee0(struct s_1402e9ee0_0 *a1);
 void *sub_1402e9fb0(struct s_1402e9fb0_0 *a1);
 uint64_t sub_1402ea120(void *a1, uint8_t a2, uint32_t a3);
 

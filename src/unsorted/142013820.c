@@ -5,18 +5,19 @@
 
 uint64_t sub_142013820(void *a1, uint16_t a2)
 {
-    uint64_t v1, v2;
-    void *v3;
+    uint64_t v1, v2, v3;
+    void *v4;
 
     v1 = sub_1400c71b0();
     if ((uint8_t)v1 != 0) {
         if (a2 != 0) {
-            v2 = 0;
+            v2 = (uint32_t)a2 << 3;
+            v3 = 0;
             do {
-                v3 = *(ptr_u *)(a1 + v2);
-                v1 = VCALL(v3, 3)(v3);
-                v2 = v2 + 8;
-            } while ((uint32_t)a2 << 3 != v2);
+                v4 = *(ptr_u *)(a1 + v3);
+                v1 = VCALL(v4, 3)(v4);
+                v3 = v3 + 8;
+            } while (v2 != v3);
         }
     }
     return v1;

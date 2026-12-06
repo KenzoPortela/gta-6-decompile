@@ -50,7 +50,7 @@ struct s_14119fa90_32;
 struct s_14119fa90_32;
 
 int32_t sub_14488f3b0(struct s_14488f3b0_0 *a1, uint32_t a2);
-uint64_t sub_14488f470(struct s_14488f470_0 *a1);
+void sub_14488f470(struct s_14488f470_0 *a1);
 int32_t sub_14488f500(struct s_140cb5280_1 *a1, struct s_14488f500_1 *a2, void *a3, void *a4, uint8_t a5);
 int32_t sub_14488f800(struct s_14488f800_0 *a1, uint32_t a2, uint32_t a3);
 void sub_14488f950(struct s_14488f950_0 *a1);

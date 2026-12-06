@@ -13,7 +13,7 @@ int32_t sub_140216e60(struct s_140216e60_0 *a1, uint32_t a2)
     struct s_140216e60_32 *v1;
     struct s_140dbe3f0_0 *v2;
     struct s_145220c30_0 *v3;
-    uint64_t v4, v6, v7;
+    uint64_t v4, v6, v7, v8;
     uint32_t v5;
 
     v1 = (struct s_140216e60_32 *)a1->f0x8_64;
@@ -36,17 +36,18 @@ int32_t sub_140216e60(struct s_140216e60_0 *a1, uint32_t a2)
     if (v5 == 0) {
         return 0;
     }
-    v6 = 0;
+    v6 = ((uint64_t)v5 << 3) - 8;
+    v7 = 0;
     for (;;) {
-        v7 = sub_1432eede0(*(uint64_u *)((void *)a1 + v6 + 56), a2);
-        if ((uint8_t)v7 != 0) {
-            return v7;
+        v8 = sub_1432eede0(*(uint64_u *)((void *)a1 + v7 + 56), a2);
+        if ((uint8_t)v8 != 0) {
+            return v8;
         }
-        if (((uint64_t)v5 << 3) - 8 != v6) {
-            v6 = v6 + 8;
+        if (v6 != v7) {
+            v7 = v7 + 8;
         } else {
             break;
         }
     }
-    return v7;
+    return v8;
 }

@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/14457a2e0.h"
 #include "unsorted/1400535c0.h"
-#include "unsorted/14025e3c0.h"
 #include "unsorted/1405d88b0.h"
+#include "unsorted/141fee7a0.h"
 #include "unsorted/1445636a0.h"
 
 void sub_14457a2e0(struct s_14457a2e0_0 *a1)
@@ -14,7 +14,7 @@ void sub_14457a2e0(struct s_14457a2e0_0 *a1)
     VCALL(a1, 1)(a1);
     *(ptr_u *)&local_20[8] = a1;
     *(ptr_u *)local_20 = (void *)&g_146633340;
-    sub_14457a330(((struct class_146630ff0 *)(a1)), ((struct class_146633340 *)(local_20)));
+    sub_14457a330(a1, local_20);
     *(ptr_u *)local_20 = (void *)&g_146632fc0;
     v1 = *(ptr_u *)&local_20[8];
     if (v1 != NULL) {
@@ -43,9 +43,9 @@ void sub_14457a330(struct s_14457a330_0 *a1, struct class_146633340 *a2)
         return;
     }
     v3 = (struct s_1445658d0_0 *)a1->f0x58_64;
-    v4 = (struct class_146633340 *)sub_1445658d0(v3, 16, ((struct s_140004b40_0 *)(((char *)((void *)v3)) + 112)));
+    v4 = (struct class_146633340 *)sub_1445658d0(v3, 16, (void *)v3 + 112);
     if (v4 != NULL) {
-        v4->vt = ((struct class_146633340_vtbl *)((void *)&g_146632fc0));
+        v4->vt = (void *)&g_146632fc0;
         v5 = (void *)a2->f0x8_64;
         if (v5 == NULL) {
             v6 = 0;
@@ -54,10 +54,10 @@ void sub_14457a330(struct s_14457a330_0 *a1, struct class_146633340 *a2)
             v6 = a2->f0x8_64;
         }
         v4->f0x8_64 = v6;
-        v4->vt = ((struct class_146633340_vtbl *)((void *)&g_146633340));
+        v4->vt = (void *)&g_146633340;
     }
-    if (((uint8_t)a2->vt->vf3(a2)   & 0x10) != 0) {
-        sub_144565970(((struct class_1466310c8 *)(a1->f0x58_64))); return;
+    if ((((uint8_t (*)(FD_ANYARGS))a2->vt->vf3)(a2)   & 0x10) != 0) {
+        sub_144565970(a1->f0x58_64); return;
     }
     return;
 }

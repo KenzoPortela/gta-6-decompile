@@ -53,9 +53,9 @@ struct s_1400763f0_36;
 
 void sub_140793750(struct s_140793750_0 *a1, struct s_140793750_1 *a2);
 void sub_140793810(struct s_140793810_0 *a1, void *a2);
-void sub_140793840(struct s_140793840_0 *a1, uint8_t a2);
+void sub_140793840(struct s_140793840_0 *a1, uint64_t a2);
 void sub_140793860(struct s_140793860_0 *a1, struct s_140793860_1 *a2, uint8_t a3);
-int8_t sub_140793a30(struct s_140793a30_0 *a1, uint8_t a2);
+void sub_140793a30(struct s_140793a30_0 *a1, uint8_t a2);
 
 #ifdef __cplusplus
 }

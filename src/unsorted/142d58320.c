@@ -18,12 +18,12 @@
 int32_t sub_142d58320(struct s_142d58320_0 *a1, struct s_142d58320_1 *a2, struct s_142d58320_2 *a3)
 {
     struct s_142d58320_32 *v1;
-    uint32_t v2, v5, v6, v11, v13;
-    uint64_t v3, v7, v12, v14;
+    uint32_t v2, v5, v6, v9, v12, v14;
+    uint64_t v3, v7, v13, v15;
     struct s_142d58320_33 *v4;
     bool v8;
-    uint8_t v9;
-    struct s_142d58320_35 *v10;
+    uint8_t v10;
+    struct s_142d58320_35 *v11;
     uint8_t local_1f8[228];
     uint8_t local_d8[20];
 
@@ -51,27 +51,28 @@ int32_t sub_142d58320(struct s_142d58320_0 *a1, struct s_142d58320_1 *a2, struct
     }
     v7 = sub_14542a040(*(uint32_u *)(a3->f0x20_64 + 92));
     v8 = v3 == (uint64_t)a3;
-    sub_1407d1e30(local_1f8);
-    v9 = a2->f0x30_8;
-    v10 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v9 << 3));
-    v11 = (uint32_t)(((uint64_t)a2 - v10->f0x0_64) / v10->f0x8_32) & 0x1ffff;
-    *(uint32_u *)&local_1f8[56] = (((uint32_t)v9 & 0x1f) << 17) | v11 | ((*(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2)) << 5) & 0xffc00000);
-    *(uint32_u *)&local_d8[16] = (uint8_t)v7 != 0 ? (v8 ? (uint32_t)0xa0f3ae8c : 0x2510fa12) : (v8 ? (uint32_t)0x599c06ad : 0xd56bf79);
-    v12 = sub_141774370(a1, local_1f8, 0);
-    v13 = v12;
-    if ((uint8_t)v12 != 0) {
+    v9 = (uint8_t)v7 != 0 ? (v8 ? (uint32_t)0xa0f3ae8c : 0x2510fa12) : (v8 ? (uint32_t)0x599c06ad : 0xd56bf79);
+    sub_1407d1e30(local_1f8, __noarg);
+    v10 = a2->f0x30_8;
+    v11 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v10 << 3));
+    v12 = (uint32_t)(((uint64_t)a2 - v11->f0x0_64) / v11->f0x8_32) & 0x1ffff;
+    *(uint32_u *)&local_1f8[56] = (((uint32_t)v10 & 0x1f) << 17) | v12 | ((*(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2)) << 5) & 0xffc00000);
+    *(uint32_u *)&local_d8[16] = v9;
+    v13 = sub_141774370(a1, local_1f8, 0);
+    v14 = v13;
+    if ((uint8_t)v13 != 0) {
         sub_141774140(&g_147c3202c, *(uint32_u *)&g_14a94b360, *(uint32_u *)&g_14a94b050);
     }
     sub_1403c9020(local_d8);
     if (*(uint16_u *)&local_1f8[226] == 0) {
-        return v13;
+        return v14;
     }
-    v14 = *(uint64_u *)&local_1f8[216];
-    if (v14 == 0) {
-        return v13;
+    v15 = *(uint64_u *)&local_1f8[216];
+    if (v15 == 0) {
+        return v14;
     }
-    sub_144d9c130(v14);
-    return v13;
+    sub_144d9c130(v15);
+    return v14;
 }
 
 void sub_142d584a0(struct s_141774370_0 *a1)
@@ -96,12 +97,12 @@ void sub_142d584a0(struct s_141774370_0 *a1)
 void sub_142d58510(struct s_142d58510_0 *a1, struct s_142d58510_1 *a2, struct s_142d58510_2 *a3)
 {
     struct s_142d58510_32 *v1;
-    uint32_t v2, v5, v6, v11;
-    uint64_t v3, v7, v12;
+    uint32_t v2, v5, v6, v9, v12;
+    uint64_t v3, v7, v13;
     struct s_142d58510_33 *v4;
     bool v8;
-    uint8_t v9;
-    struct s_142d58510_35 *v10;
+    uint8_t v10;
+    struct s_142d58510_35 *v11;
     uint8_t local_208[228];
     uint8_t local_e8[20];
 
@@ -126,21 +127,22 @@ void sub_142d58510(struct s_142d58510_0 *a1, struct s_142d58510_1 *a2, struct s_
     }
     v7 = sub_14542a040(*(uint32_u *)(a3->f0x20_64 + 92));
     v8 = v3 == (uint64_t)a3;
-    sub_1407d1e30(local_208);
-    v9 = a2->f0x30_8;
-    v10 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v9 << 3));
-    v11 = (uint32_t)(((uint64_t)a2 - v10->f0x0_64) / v10->f0x8_32) & 0x1ffff;
-    *(uint32_u *)&local_208[56] = (((uint32_t)v9 & 0x1f) << 17) | v11 | ((*(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2)) << 5) & 0xffc00000);
-    *(uint32_u *)&local_e8[16] = (uint8_t)v7 != 0 ? (v8 ? (uint32_t)0x6be71082 : 0x9df2ea24) : (v8 ? (uint32_t)0x3fa8a762 : 0x5a07dc41);
+    v9 = (uint8_t)v7 != 0 ? (v8 ? (uint32_t)0x6be71082 : 0x9df2ea24) : (v8 ? (uint32_t)0x3fa8a762 : 0x5a07dc41);
+    sub_1407d1e30(local_208, __noarg);
+    v10 = a2->f0x30_8;
+    v11 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v10 << 3));
+    v12 = (uint32_t)(((uint64_t)a2 - v11->f0x0_64) / v11->f0x8_32) & 0x1ffff;
+    *(uint32_u *)&local_208[56] = (((uint32_t)v10 & 0x1f) << 17) | v12 | ((*(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2)) << 5) & 0xffc00000);
+    *(uint32_u *)&local_e8[16] = v9;
     if ((uint8_t)sub_141774370(a1, local_208, 0) != 0) {
         sub_141774140(&g_147c3202c, *(uint32_u *)&g_14a94b360, *(uint32_u *)&g_14a94b050);
         sub_1439a1250(v1, a3);
     }
     sub_1403c9020(local_e8);
     if (*(uint16_u *)&local_208[226] != 0) {
-        v12 = *(uint64_u *)&local_208[216];
-        if (v12 != 0) {
-            sub_144d9c130(v12);
+        v13 = *(uint64_u *)&local_208[216];
+        if (v13 != 0) {
+            sub_144d9c130(v13);
         }
     }
     return;

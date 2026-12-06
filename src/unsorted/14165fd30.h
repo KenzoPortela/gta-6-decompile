@@ -39,7 +39,7 @@ extern "C" {
 #define s_14165fd30_54 s_14014e8f0_33
 #define s_141660600_32 s_14000b5b0_33
 #define s_141660670_33 s_14004cb50_0
-#define s_141660670_35 s_1400bf940_32
+#define s_141660670_35 s_1400bf940_16
 #define s_141660670_37 s_141660670_36
 #define s_141660a90_0 s_141660670_36
 #define s_141660cb0_2 s_141660670_36
@@ -145,7 +145,7 @@ int8_t sub_1416611e0(struct s_1416611e0_0 *a1, void *a2);
 void *sub_141661460(struct s_141661460_0 *a1);
 int32_t sub_1416614d0(struct s_1416614d0_0 *a1, struct s_1416614d0_1 *a2, struct s_1416614d0_2 *a3, struct s_1416614d0_3 *a4, uint64_t a5);
 float sub_141661a40(void *a1);
-uint128_t sub_141661ab0(void *a1, void *a2);
+void sub_141661ab0(void *a1, void *a2);
 void *sub_141661b30(void);
 
 #ifdef __cplusplus

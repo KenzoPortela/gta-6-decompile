@@ -103,7 +103,7 @@ void sub_1438b3a60(void *a1);
 void sub_1438b3b70(void *a1);
 void *sub_1438b3c40(uint32_t a1);
 void sub_1438b3cc0(struct s_1438b3cc0_0 *a1);
-void sub_1438b3d70(struct s_1438b3d70_0 *a1);
+uint64_t sub_1438b3d70(struct s_1438b3d70_0 *a1);
 int32_t sub_1438b4060(struct class_146519000 *a1);
 int32_t sub_1438b40c0(struct class_146519000 *a1);
 uint64_t sub_1438b4130(struct s_1438b4130_0 *a1, uint128_t a2);

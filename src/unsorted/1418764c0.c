@@ -48,10 +48,10 @@ void sub_1418764c0(uint64_t a1, uint8_t a2, uint32_t a3, uint64_t a4, uint64_t a
 
 void sub_141876570(struct s_141876570_0 *a1)
 {
-    uint32_t v1, v5, v7;
-    void *v2;
-    uint64_t v3, v4, v8;
-    uint8_t v6;
+    uint32_t v1, v6, v8;
+    void *v2, *v4;
+    uint64_t v3, v5, v9;
+    uint8_t v7;
 
     sub_140004b40(&g_14760af90);
     v1 = *(uint32_u *)&g_148420aa0;
@@ -66,32 +66,33 @@ void sub_141876570(struct s_141876570_0 *a1)
         }
     }
     if ((uint32_t)v3 != v1) {
-        v4 = *(uint64_u *)&g_14ab83ec0;
+        v4 = (void *)(((uint64_t)a1 + 15) & 0xfffffffffffffff0);
+        v5 = *(uint64_u *)&g_14ab83ec0;
         for (;;) {
-            v5 = *(uint32_u *)(v2 + ((uint64_t)(uint32_t)v3 << 3) + 4);
-            v6 = (v4 == 0) | (v5 == 0);
-            if (v6 == 0) {
-                ((fn_t)a1->f0x50_64)(((uint64_t)a1 + 15) & 0xfffffffffffffff0, v4 + v5, v6);
-                v4 = *(uint64_u *)&g_14ab83ec0;
+            v6 = *(uint32_u *)(v2 + ((uint64_t)(uint32_t)v3 << 3) + 4);
+            v7 = (v5 == 0) | (v6 == 0);
+            if (v7 == 0) {
+                ((fn_t)a1->f0x50_64)(v4, v5 + v6, v7);
+                v5 = *(uint64_u *)&g_14ab83ec0;
             }
             for (;;) {
-                v7 = (uint32_t)v3 + 1;
-                if (v7 >= v1) {
-                    if (v7 == v1) goto L_b12;
-                    v3 = v7;
+                v8 = (uint32_t)v3 + 1;
+                if (v8 >= v1) {
+                    if (v8 == v1) goto L_b12;
+                    v3 = v8;
                 } else {
-                    if (*(uint32_u *)(v2 + ((uint64_t)v7 << 3)) != 0) break;
-                    v3 = v7;
+                    if (*(uint32_u *)(v2 + ((uint64_t)v8 << 3)) != 0) break;
+                    v3 = v8;
                 }
             }
-            v3 = v7;
+            v3 = v8;
         }
     }
 L_b12:
     sub_144d9dab0(&g_14760af90);
-    v8 = a1->f0x60_64;
-    if (v8 == 0) {
+    v9 = a1->f0x60_64;
+    if (v9 == 0) {
         return;
     }
-    ((fn_t)v8)(((uint64_t)a1 + 15) & 0xfffffffffffffff0); return;
+    ((fn_t)v9)(((uint64_t)a1 + 15) & 0xfffffffffffffff0); return;
 }

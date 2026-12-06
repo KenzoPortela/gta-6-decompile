@@ -22,7 +22,7 @@ void sub_143336ad0(uint64_t a1, void *a2);
 void sub_143336ae0(struct s_143336ae0_0 *a1);
 struct s_143336b40_0 *sub_143336b40(struct s_143336b40_0 *a1);
 struct class_14659e650 *sub_143336b60(void);
-void sub_143336b70(void);
+struct s_143336b40_0 *sub_143336b70(void);
 void sub_143336ba0(uint64_t a1, struct s_143336b40_0 *a2);
 void sub_143336bb0(uint64_t a1, void *a2);
 

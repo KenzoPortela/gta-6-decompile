@@ -3,8 +3,9 @@
 #include "unsorted/145b7e370.h"
 #include "unsorted/141d90bb0.h"
 
-void sub_145b7e370(void)
+uint64_t sub_145b7e370(void)
 {
+    void *v1;
     uint32_t local_24;
     uint8_t local_20[17];
 
@@ -44,9 +45,10 @@ void sub_145b7e370(void)
         *(uint8_t *)(*(uint64_u *)local_20 + ((uint64_t)*(uint32_u *)&local_20[12] << 3) + 4) = 3;
     }
     local_24 = 0xdf710cbd;
-    sub_141d90bb0(local_20, &local_24);
+    v1 = (void *)sub_141d90bb0(local_20, &local_24);
     if (*(uint8_t *)&local_20[16] == 1) {
-        *(uint8_t *)(*(uint64_u *)local_20 + ((uint64_t)*(uint32_u *)&local_20[12] << 3) + 4) = 3;
+        v1 = *(ptr_u *)local_20;
+        *(uint8_t *)(v1 + ((uint64_t)*(uint32_u *)&local_20[12] << 3) + 4) = 3;
     }
-    return;
+    return (uint64_t)v1;
 }

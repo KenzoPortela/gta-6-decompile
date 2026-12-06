@@ -39,13 +39,15 @@ int8_t sub_14570fba0(uint64_t a1)
 {
     struct s_14570fba0_32 *v1;
     struct s_14570fba0_33 *v2;
+    uint8_t v3;
 
     v1 = (struct s_14570fba0_32 *)sub_144edb7b0(*(uint32_u *)((a1 & 0xfffffffffffffff0) + 156));
     if (v1 != NULL) {
         v2 = (struct s_14570fba0_33 *)v1->f0x1be8_64;
         if (v2 != NULL) {
+            v3 = 1;
             if (v2->f0x28_32 == 4) {
-                return 1;
+                return v3;
             }
         }
     }

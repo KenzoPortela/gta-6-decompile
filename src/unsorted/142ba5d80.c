@@ -8,7 +8,7 @@
 #include "unsorted/1455098f0.h"
 #include "unsorted/1455a2da0.h"
 
-void sub_142ba5d80(struct s_142ba5d80_0 *a1, struct s_142ba5d80_1 *a2)
+int8_t sub_142ba5d80(struct s_142ba5d80_0 *a1, struct s_142ba5d80_1 *a2)
 {
     struct s_142ba5d80_33 *v1;
 
@@ -18,5 +18,5 @@ void sub_142ba5d80(struct s_142ba5d80_0 *a1, struct s_142ba5d80_1 *a2)
     sub_1452d6d70(a2, (__clobbered_rdx & 0xffffffffffffff00) | ((v1->f0x1f0_8 & 0x10) >> 4));
     sub_1455098f0(a2, (__clobbered_rdx & 0xffffffffffffff00) | ((v1->f0x1f0_8 & 0x20) >> 5));
     sub_1455a2da0(a2, (v1->f0x1f0_8 & 0x40) >> 6);
-    sub_1454cd4f0(a2, (__clobbered_rdx & 0xffffffffffffff00) | (uint8_t)((v1->f0x1f0_8 & (((*(uint8_t *)a1->f0x8_64 == 4) << 2) + 4)) != 0)); return;
+    return sub_1454cd4f0(a2, (__clobbered_rdx & 0xffffffffffffff00) | (uint8_t)((v1->f0x1f0_8 & (((*(uint8_t *)a1->f0x8_64 == 4) << 2) + 4)) != 0));
 }

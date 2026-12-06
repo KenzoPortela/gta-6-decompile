@@ -9,7 +9,7 @@ int8_t sub_1441f9250(void *a1, struct s_1441f9250_1 *a2)
     uint64_t v1;
 
     if (a2 != NULL) {
-        if ((uint8_t)VCALL(a2, 1)(a2, 0x542af26a)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x542af26a)   != 0) {
             v1 = a2->f0x60_64;
             if (v1 == *(uint64_u *)a1) {
                 sub_14080a690(a2);

@@ -16,11 +16,11 @@ void sub_1442b4450(void)
     }
     v2 = *(uint64_u *)&g_14aa55398;
     if (v2 != 0) {
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 64);
     }
     v3 = *(uint64_u *)&g_14aa553a0;
     if (v3 == 0) {
         return;
     }
-    sub_144d9c130(v3); return;
+    sub_144d9c130(v3, 72); return;
 }

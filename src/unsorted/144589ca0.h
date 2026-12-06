@@ -15,8 +15,7 @@ struct class_146634390;
 struct class_146634630;
 #define s_140183190_2 class_146632990
 struct class_146632990;
-#define s_140183190_3 class_146632810
-struct class_146632810;
+struct s_140183190_3;
 
 extern const uint8_t g_146634390[];
 

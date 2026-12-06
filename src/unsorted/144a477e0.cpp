@@ -16,7 +16,7 @@ void class_1466ca950::vf126()
         if (v1 != NULL) {
             v2 = (struct s_1406b8d70_0 *)sub_144fab120(v1->f0x9c_32);
             if (v2 != NULL) {
-                this->f0x6a0_64 = ((uint64_t)(sub_1406b8d70(v2)));
+                this->f0x6a0_64 = sub_1406b8d70(v2);
             }
         }
     }

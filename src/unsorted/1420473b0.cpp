@@ -32,14 +32,14 @@ int8_t class_1464f7eb0::vf4(struct s_14004dc20_0 *a2)
         return this->f0x18_8 == 0;
     }
     if (this->f0x14_32 == 1) {
-        v4 = sub_140bd27e0(v1, ((struct s_1400016d0_33 *)(v2)));
+        v4 = sub_140bd27e0(v1, v2);
     } else {
         v4 = sub_1450e1630(v3, v1);
     }
     if ((uint8_t)sub_14092e5c0(v3->f0x8_64, (uint32_t)v4) == 0) {
         return this->f0x18_8 == 0;
     }
-    v5 = (struct s_1420473b0_32 *)sub_14096f9f0(((struct s_1400016d0_33 *)(v2)), (uint32_t)v4);
+    v5 = (struct s_1420473b0_32 *)sub_14096f9f0(v2, (uint32_t)v4);
     if (v5 == NULL) {
         return this->f0x18_8 == 0;
     }

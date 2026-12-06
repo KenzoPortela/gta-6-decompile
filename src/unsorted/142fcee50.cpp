@@ -3,25 +3,25 @@
 #include "unsorted/142fcee50.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142fcee50(void)
+struct class_1463b4548 *sub_142fcee50(void)
 {
     struct class_1463b4548 *v1;
 
-    v1 = (struct class_1463b4548 *)sub_144d9c160(40);
+    v1 = (struct class_1463b4548 *)sub_144d9c160(40, 8);
     if (v1 != NULL) {
         v1->f0x8_64 = 0;
-        v1->vt = ((struct class_1463b4548_vtbl *)((void *)&g_1463b4548));
+        v1->vt = (void *)&g_1463b4548;
         v1->f0x18_64 = 0;
         v1->f0x20_32 = 0;
     }
-    return;
+    return v1;
 }
 
 void sub_142fcee90(uint64_t a1, struct class_1463b4548 *a2)
 {
     if (a2 != NULL) {
         a2->f0x8_64 = 0;
-        a2->vt = ((struct class_1463b4548_vtbl *)((void *)&g_1463b4548));
+        a2->vt = (void *)&g_1463b4548;
         a2->f0x18_64 = 0;
         a2->f0x20_32 = 0;
     }
@@ -32,7 +32,7 @@ struct class_1463b4548 *class_1463b4548::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 40);
     }
     return this;
 }
@@ -43,7 +43,7 @@ void class_1463b4548::dtor()
     uint64_t v2, v3;
     void *v5;
 
-    this->vt = ((struct class_1463b4548_vtbl *)((void *)&g_1463b4548));
+    this->vt = (void *)&g_1463b4548;
     v1 = this->f0x20_16;
     if (v1 == 0) {
         if (this->f0x22_16 != 0) {

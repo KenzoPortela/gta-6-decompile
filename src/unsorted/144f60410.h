@@ -28,7 +28,7 @@ struct s_1400c6830_1;
 struct s_144f60410_2;
 struct s_1400c6830_0;
 
-int8_t sub_144f60410(struct s_144f60410_0 *a1, struct s_144f60410_1 *a2, struct s_144f60410_2 *a3);
+void sub_144f60410(struct s_144f60410_0 *a1, struct s_144f60410_1 *a2, struct s_144f60410_2 *a3);
 int8_t sub_144f609b0(uint8_t a1);
 int8_t sub_144f609c0(float a1, float a2, float a3);
 uint64_t sub_144f609f0(struct s_144f609f0_0 *a1, float a2, uint8_t a3, uint8_t a4);

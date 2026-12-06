@@ -9,6 +9,7 @@ void sub_141f69bc0(void *a1, uint64_t a2)
     void *v1;
     struct s_14503e5c0_0 *v2;
     struct s_14503e5c0_0 *v3;
+    uint64_t v4;
 
     if (a2 == 0) {
         return;
@@ -23,9 +24,10 @@ void sub_141f69bc0(void *a1, uint64_t a2)
         if (v3 != NULL) {
             sub_14503e5c0(v3);
         }
-        if (a2 == 1) break;
         v1 = v1 - 40;
-        a2 = a2 - 1;
+        v4 = a2 - 1;
+        if (a2 == 1) break;
+        a2 = v4;
     }
     return;
 }

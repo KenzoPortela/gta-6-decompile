@@ -8,12 +8,12 @@
 #include "unsorted/140cf0be0.h"
 #include "unsorted/144f97130.h"
 
-void class_14635aea0__vf19(uint64_t a1, struct s_1415f5030_1 *a2)
+uint64_t class_14635aea0__vf19(uint64_t a1, struct s_1415f5030_1 *a2)
 {
-    sub_1415f5040(a2->f0x108_64); return;
+    return sub_1415f5040(a2->f0x108_64);
 }
 
-void sub_1415f5040(struct s_1415f5040_0 *a1)
+uint64_t sub_1415f5040(struct s_1415f5040_0 *a1)
 {
     uint32_t v1, v4, v5;
     uint64_t v2;
@@ -23,11 +23,11 @@ void sub_1415f5040(struct s_1415f5040_0 *a1)
     v1 = a1->f0x68_32;
     v2 = (uint64_t)v1 & 0x1ffff;
     if (v2 == 0x1ffff) {
-        return;
+        return v2;
     }
     v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
     if (v3 == NULL) {
-        return;
+        return v2;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
     if (((v4 >> 17) & 0x3ff) == v1 >> 22) {
@@ -35,14 +35,14 @@ void sub_1415f5040(struct s_1415f5040_0 *a1)
         if ((v4 & v5) == v5) {
             v6 = (void *)v3->f0x0_64;
             if (v6 != NULL) {
-                sub_1415f50b0(a1, v6 + (uint32_t)v2 * v3->f0x8_32); return;
+                return sub_1415f50b0(a1, v6 + (uint32_t)v2 * v3->f0x8_32);
             }
         }
     }
-    return;
+    return v2;
 }
 
-void sub_1415f50b0(struct s_1415f50b0_0 *a1, struct s_1415f50b0_1 *a2)
+int32_t sub_1415f50b0(struct s_1415f50b0_0 *a1, struct s_1415f50b0_1 *a2)
 {
     struct s_140cf22d0_0 *v1;
     uint8_t v2;
@@ -62,5 +62,5 @@ void sub_1415f50b0(struct s_1415f50b0_0 *a1, struct s_1415f50b0_1 *a2)
     v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v2 << 3));
     v4 = (uint32_t)(((uint64_t)a2 - v3->f0x0_64) / v3->f0x8_32) & 0x1ffff;
     a1->f0x11c0_32 = (((uint32_t)v2 & 0x1f) << 17) | v4 | ((*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) << 5) & 0xffc00000);
-    return;
+    return v4;
 }

@@ -39,7 +39,7 @@ void sub_141834b50(struct s_141834b50_0 *a1, struct s_14139b230_0 *a2)
         sub_14139b230(a2); return;
     }
     if (v1 == a1->f0x860_32) {
-        sub_14223fdb0((void *)a1 + 2144, (v1 > 1 ? v1 >> 1 : 1) + v1, v1);
+        sub_14223fdb0((void *)a1 + 2144, (v1 > 1 ? v1 >> 1 : 1) + v1);
         v2 = a1->f0x864_32;
     } else {
         v2 = v1;

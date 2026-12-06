@@ -14,8 +14,8 @@ void sub_141bde3d0(struct s_144da64b0_0 *a1, void *a2)
     uint64_t local_28;
 
     local_2c = 0;
-    sub_140092750(&local_28, sub_140092790(a1, 0x4d9c4d53, 0x8fd9cabf));
-    if ((uint8_t)sub_140092760(local_28, &local_2c) == 0) {
+    sub_140092750(&local_28, sub_140092790(a1, 0x4d9c4d53, 0x8fd9cabf), 191);
+    if ((uint8_t)sub_140092760(local_28, &local_2c, 191)   == 0) {
         v1 = 0;
     } else {
         v1 = local_2c;

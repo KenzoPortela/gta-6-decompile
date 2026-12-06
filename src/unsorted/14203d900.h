@@ -33,7 +33,7 @@ _Static_assert(sizeof(struct class_14647c110_vtbl) == 56, "");
     };
 struct class_14647c110 { union { struct class_14647c110_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14647c110 
 #ifdef __cplusplus
-struct class_14647c110 * ctor(); void vf1(struct s_14004dc20_0 *a2);
+struct class_14647c110 * ctor(); uint64_t vf1(struct s_14004dc20_0 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14647c110) == 32, "");

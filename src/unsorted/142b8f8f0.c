@@ -9,7 +9,7 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/14591efb0.h"
 
-void sub_142b8f8f0(void)
+uint64_t sub_142b8f8f0(void)
 {
     struct s_142b8f8f0_32 *v1;
     int32_t v2;
@@ -21,7 +21,7 @@ void sub_142b8f8f0(void)
     v1 = *(ptr_u *)&g_1492de7c0;
     if (v1 == NULL) {
         *(uint64_u *)&g_1492de7c0 = 0;
-        sub_144d9dab0(&g_147bdd3a8); return;
+        return sub_144d9dab0(&g_147bdd3a8);
     }
     v2 = v1->f0xc_32;
     if (v2 >= 1) {
@@ -38,11 +38,11 @@ void sub_142b8f8f0(void)
         v1 = *(ptr_u *)&g_1492de7c0;
         if (v1 == NULL) {
             *(uint64_u *)&g_1492de7c0 = 0;
-            sub_144d9dab0(&g_147bdd3a8); return;
+            return sub_144d9dab0(&g_147bdd3a8);
         }
     }
     sub_14591efb0(v1);
-    sub_144d9c130(v1);
+    sub_144d9c130(v1, 56);
     *(uint64_u *)&g_1492de7c0 = 0;
-    sub_144d9dab0(&g_147bdd3a8); return;
+    return sub_144d9dab0(&g_147bdd3a8);
 }

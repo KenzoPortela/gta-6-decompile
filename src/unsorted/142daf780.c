@@ -24,12 +24,12 @@ void sub_142daf780(struct s_142daf780_0 *a1)
         v3 = a1->f0x1520_32;
         v4 = sub_1407caee0(v3, (uint32_t)v1);
         v5 = *(uint32_u *)&g_149aa284c;
-        if (((v3 == v5) | (uint8_t)v4) != 1) goto L_142daf7cc;
+        if (((v3 == v5) | (uint8_t)v4) != 1) goto L_b5;
         v2 = v5;
     }
     a1->f0x1520_32 = v2;
     a1->f0x1524_32 = *(uint32_u *)&g_14abbef40;
-L_142daf7cc:
+L_b5:
     v6 = a1->f0x8_64 & 0xfffffffffffffff0;
     if (v6 != 0) {
         v7 = sub_144e6ea40(*(uint32_u *)(v6 + 156));

@@ -17,7 +17,7 @@ int32_t class_14634d550::vf28()
     void *v6;
     uint8_t local_24[4];
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = this->f0x10_64 + 156;
     v2 = *(uint32_u *)v1;
     if ((uint8_t)sub_144f474e0(v2, 0) != 0) {
@@ -38,7 +38,7 @@ int32_t class_14634d550::vf28()
                 sub_144ecf9b0();
                 return v5;
             }
-            if ((uint8_t)VCALL(v6, 6)(v6, 0, 0, local_24)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 6))(v6, 0, 0, local_24)   != 0) {
                 v5 = 1;
                 sub_144ecf9b0();
                 return v5;

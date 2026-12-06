@@ -8,8 +8,8 @@ int32_t sub_1459a0e30(struct s_1459a0e30_0 *a1, uint64_t a2)
 {
     struct s_1459a0e30_32 *v1;
     uint16_t v2;
-    void *v3;
-    uint64_t v4;
+    uint64_t v3, v5;
+    void *v4;
 
     if (a2 == 0) {
         return 0xffffffff;
@@ -22,13 +22,14 @@ int32_t sub_1459a0e30(struct s_1459a0e30_0 *a1, uint64_t a2)
     if (v2 == 0) {
         return 0xffffffff;
     }
-    v3 = (void *)a1->f0x1248_64;
-    v4 = 0;
+    v3 = (uint64_t)v2 * 720;
+    v4 = (void *)a1->f0x1248_64;
+    v5 = 0;
     for (;;) {
-        v1 = v3 + v4;
+        v1 = v4 + v5;
         if (*(uint64_u *)((void *)v1 + 8) == a2) break;
-        v4 = v4 + 720;
-        if ((uint64_t)v2 * 720 == v4) {
+        v5 = v5 + 720;
+        if (v3 == v5) {
             return 0xffffffff;
         }
     }

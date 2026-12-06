@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/144055bd0.h"
-#include "unsorted/14080e220.h"
+#include "unsorted/140a4db30.h"
 #include "unsorted/144d9a260.h"
 
 void sub_144055bd0(struct s_144055bd0_0 *a1)
@@ -27,7 +27,7 @@ void sub_144055bd0(struct s_144055bd0_0 *a1)
         v6 = *(ptr_u *)(a1->f0x8_64 + v3);
         if (v6 != NULL) {
             sub_144055c50(v6);
-            sub_144d9c130(v6);
+            sub_144d9c130(v6, 24);
             v5 = a1->f0x10_16;
         }
         v4 = v4 + 1;
@@ -63,7 +63,7 @@ void sub_144055c50(struct s_144055c50_0 *a1)
     do {
         v6 = *(uint64_u *)(a1->f0x8_64 + v3);
         if (v6 != 0) {
-            sub_144d9c130(v6);
+            sub_144d9c130(v6, 12);
             v5 = a1->f0x10_16;
         }
         v4 = v4 + 1;

@@ -5,7 +5,7 @@
 #include "unsorted/140060340.h"
 #include "unsorted/144d8a460.h"
 
-void sub_1400fded0(struct s_1400fded0_0 *a1)
+uint64_t sub_1400fded0(struct s_1400fded0_0 *a1)
 {
     uint64_t r8;
     struct s_1400fded0_32 *v1;
@@ -43,11 +43,11 @@ void sub_1400fded0(struct s_1400fded0_0 *a1)
             } while (v2 < (int32_t)a1->f0x134_32);
         }
     }
-    if (__builtin_expect(!!(a1->f0x10c_32 != v1->f0x38_32), 0)) {
+    if (a1->f0x10c_32 != v1->f0x38_32) {
         sub_144d8a460(a1);
         v1->f0x38_32 = a1->f0x10c_32;
     }
-    sub_1400fe1d0(a1); return;
+    return sub_1400fe1d0(a1);
 }
 
 void sub_1400fdf90(struct s_1400fdf90_0 *a1, uint64_t a2, uint8_t a3)
@@ -64,7 +64,7 @@ void sub_1400fdf90(struct s_1400fdf90_0 *a1, uint64_t a2, uint8_t a3)
     v3 = v2 ? (uint32_t)(a2 + 16) : (uint32_t)a2;
     v4 = (void *)(v2 ? (uint64_t)v1 + 160 : (uint64_t)v1 + 128);
     v5 = *(ptr_u *)v4;
-    if (__builtin_expect(!!(v5 == NULL), 0)) {
+    if (v5 == NULL) {
         v6 = (void *)a1->f0x0_64;
         *(uint32_u *)(v6 + 40) = 50;
         *(uint32_u *)(v6 + 44) = v3;
@@ -111,42 +111,43 @@ void sub_1400fdf90(struct s_1400fdf90_0 *a1, uint64_t a2, uint8_t a3)
     return;
 }
 
-void sub_1400fe120(struct s_1400fe120_0 *a1, uint64_t a2)
+uint64_t sub_1400fe120(struct s_1400fe120_0 *a1, uint64_t a2)
 {
-    void *v1, *v2, *v3, *v4, *v6;
-    uint64_t v5;
+    uint64_t v1, v5;
+    void *v2, *v3, *v4, *v6;
 
-    v1 = (void *)a1->f0x28_64;
+    v1 = a1->f0x28_64;
     v2 = *(ptr_u *)v1;
     v3 = v2 + 1;
     *(ptr_u *)v1 = v3;
     *(uint8_t *)v2 = a2;
-    v4 = v1 + 8;
+    v4 = (void *)(v1 + 8);
     v5 = *(uint64_u *)v4;
     *(uint64_u *)v4 = v5 - 1;
-    if (__builtin_expect(!!(v5 == 1), 0)) {
-        if ((uint8_t)VTCALL(v1, 3)(a1, a2, v2, v3)   == 0) {
+    if (v5 == 1) {
+        v1 = VTCALL(v1, 3)(a1, a2, v2, v3);
+        if ((uint8_t)v1 == 0) {
             v6 = (void *)a1->f0x0_64;
             *(uint32_u *)(v6 + 40) = 24;
-            VTCALL(v6, 0)(a1); return;
+            return VTCALL(v6, 0)(a1);
         }
     }
-    return;
+    return v1;
 }
 
-void sub_1400fe170(struct s_1400fe120_0 *a1, uint8_t a2)
+uint64_t sub_1400fe170(struct s_1400fe120_0 *a1, uint8_t a2)
 {
     sub_1400fe120(a1, 255);
-    sub_1400fe120(a1, a2); return;
+    return sub_1400fe120(a1, a2);
 }
 
-void sub_1400fe1a0(struct s_1400fe120_0 *a1, uint32_t a2)
+uint64_t sub_1400fe1a0(struct s_1400fe120_0 *a1, uint32_t a2)
 {
     sub_1400fe120(a1, (uint8_t)(a2 >> 8));
-    sub_1400fe120(a1, (uint8_t)a2); return;
+    return sub_1400fe120(a1, (uint8_t)a2);
 }
 
-void sub_1400fe1d0(struct s_1400fe1d0_0 *a1)
+uint64_t sub_1400fe1d0(struct s_1400fe1d0_0 *a1)
 {
     int64_t v1;
     struct s_1400fe1d0_32 *v2;
@@ -184,5 +185,5 @@ void sub_1400fe1d0(struct s_1400fe1d0_0 *a1)
     }
     sub_1400fe120(a1, (uint8_t)a1->f0x18c_32);
     sub_1400fe120(a1, (uint8_t)a1->f0x190_32);
-    sub_1400fe120(a1, (uint8_t)((a1->f0x194_32 << 4) + a1->f0x198_32)); return;
+    return sub_1400fe120(a1, (uint8_t)((a1->f0x194_32 << 4) + a1->f0x198_32));
 }

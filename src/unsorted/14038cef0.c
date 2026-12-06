@@ -6,7 +6,7 @@
 int8_t sub_14038cef0(struct s_14038cef0_0 *a1)
 {
     uint8_t v1;
-    uint32_t v2;
+    int32_t v2;
     uint128_t v3, v6;
     uint64_t v4;
     float v5;

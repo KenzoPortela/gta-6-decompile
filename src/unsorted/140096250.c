@@ -9,7 +9,7 @@
 #include "unsorted/144edc6b0.h"
 #include "unsorted/145301d60.h"
 
-int8_t sub_140096250(float a1, struct s_140096250_1 *a2, uint64_t a3, void *a4, uint64_t a5)
+void sub_140096250(float a1, struct s_140096250_1 *a2, void *a3, void *a4, uint64_t a5)
 {
     void *v1;
     uint32_t v2, v6, v8;
@@ -29,7 +29,7 @@ int8_t sub_140096250(float a1, struct s_140096250_1 *a2, uint64_t a3, void *a4, 
         if ((*(uint32_u *)(*(uint64_u *)(g_14ab75fb0 + ((uint32_t)v4 << 4)) + ((uint64_t)(v6 >> 5) << 2)) >> (v6 & 0x1f)) & 1) {
             *(uint8_t *)a4 = 1;
             *(uint8_t *)v1 = 1;
-            return 1;
+            return;
         }
         v7 = (struct s_140096250_33 *)sub_144edc640(v2);
         if (v7 == NULL) {
@@ -50,5 +50,5 @@ int8_t sub_140096250(float a1, struct s_140096250_1 *a2, uint64_t a3, void *a4, 
     }
     *(uint8_t *)a4 = 0;
     *(uint8_t *)v1 = v3;
-    return v3;
+    return;
 }

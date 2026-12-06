@@ -12,7 +12,9 @@ struct s_140450a80_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140450a80_32) == 48, "");
 
-uint64_t sub_140450a80(void *a1, uint64_t a2);
+struct s_1406b19e0_16;
+
+struct s_1406b19e0_16 *sub_140450a80(void *a1, uint64_t a2);
 
 #ifdef __cplusplus
 }

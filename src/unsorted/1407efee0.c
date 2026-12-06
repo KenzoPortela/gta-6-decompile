@@ -74,7 +74,7 @@ struct s_1407efee0_0 *sub_1407efee0(struct s_1407efee0_0 *a1, struct s_1407efee0
             v13 = 0;
             v14 = v12;
             do {
-                if (__builtin_expect(!!(*(uint16_u *)(local_1548 + (v13 << 1) + 3804) == 0 && a1->f0x100_32 != 64), 0)) {
+                if (*(uint16_u *)(local_1548 + (v13 << 1) + 3804) == 0 && a1->f0x100_32 != 64) {
                     v15 = (uint64_t)local_1548 + (v13 << 2);
                     v16 = sub_1407f0560(a1, *(uint16_u *)(v15 + 728), local_14fc, &local_1478);
                     v17 = sub_1407f0560(a1, *(uint16_u *)(v15 + 730), local_14fc, &local_1478);
@@ -141,20 +141,20 @@ void sub_1407f02b0(void *a1, struct s_1407f0420_1 *a2, uint64_t a3)
 
 void sub_1407f02c0(uint32_t a1, void *a2, void *a3)
 {
-    void *v1, *v4, *v7;
+    void *v1, *v4, *v5, *v7;
     int32_t v2;
-    uint64_t v3, v5, v6;
+    uint64_t v3, v6;
 
     v1 = a2 + 3072;
     v2 = *(uint32_u *)v1;
     if (v2 >= 1) {
         v3 = (int64_t)v2 << 2;
-        v4 = a2;
-        v5 = v3;
+        v4 = a2 + v3;
+        v5 = a2;
         for (;;) {
-            if (*(uint32_u *)v4 != a1) goto continue_1407f02e0;
-            if ((uint64_t)v4 != (uint64_t)a2 + v3) {
-                v6 = (uint64_t)v4 - (uint64_t)a2;
+            if (*(uint32_u *)v5 != a1) goto continue_1407f02e0;
+            if (v5 != v4) {
+                v6 = (uint64_t)v5 - (uint64_t)a2;
                 if (!((v6 >> 33) & 1)) {
                     v7 = a3 + ((uint32_t)(v6 >> 2) << 1);
                     *(uint16_u *)v7 = *(uint16_u *)v7 + 1;
@@ -165,9 +165,9 @@ void sub_1407f02c0(uint32_t a1, void *a2, void *a3)
             if (v2 == 768) break;
             goto L_1407f02f1;
         continue_1407f02e0:
-            if (v5 == 4) goto L_1407f02ea;
-            v4 = v4 + 4;
-            v5 = v5 - 4;
+            if (v3 == 4) goto L_1407f02ea;
+            v5 = v5 + 4;
+            v3 = v3 - 4;
         }
         return;
     }
@@ -184,7 +184,7 @@ void sub_1407f0320(struct s_1407f0320_0 *a1, uint64_t a2, struct s_1407f0320_2 *
     uint16_t v3;
     uint32_t v6;
 
-    if (__builtin_expect(!!(a1->f0x18_64 == 0), 0)) {
+    if (a1->f0x18_64 == 0) {
         v1 = a2 * 3;
         v2 = *(ptr_u *)(a1->f0x10_64 + 24);
         a3->f0x0_16 = *(uint16_u *)(v2 + ((uint64_t)(uint32_t)v1 << 1));
@@ -197,7 +197,7 @@ void sub_1407f0320(struct s_1407f0320_0 *a1, uint64_t a2, struct s_1407f0320_2 *
         v7 = v6 & 0x7f;
         v8 = a1->f0x1e8_64 + (v6 >> 21 << 4);
         v9 = *(uint16_u *)(v8 + 4) + ((uint64_t)(*(uint32_u *)v8 & 0x4000) << 2);
-        if (__builtin_expect(!!(*(int8_t *)(a1->f0x1e0_64 + 9) < 0), 0)) {
+        if (*(int8_t *)(a1->f0x1e0_64 + 9) < 0) {
             v10 = v4 + (v9 << 2);
             a3->f0x0_16 = *(uint16_u *)(v10 + (v7 << 2));
             a3->f0x2_16 = *(uint16_u *)(v10 + ((uint64_t)((*(uint32_u *)v5 >> 7) & 0x7f) << 2));
@@ -230,12 +230,12 @@ void sub_1407f0420(struct s_1407f0420_0 *a1, struct s_1407f0420_1 *a2, uint32_t 
     }
     v2 = VCALL(a1, 5)(a1, 0, a3, &local_38);
     v3 = local_38;
-    if (__builtin_expect(!!((uint32_t)sub_14516db00(v1->f0x104_8) != 5), 0)) {
+    if ((uint32_t)sub_14516db00(v1->f0x104_8) != 5) {
         v4 = a1->f0x10_8;
-        if (__builtin_expect(!!(v4 == 4), 0)) {
+        if (v4 == 4) {
             sub_1443a4b10(a2, *(uint32_u *)(v2 + v3)); return;
         }
-        if (__builtin_expect(!!(v4 == 8), 0)) {
+        if (v4 == 8) {
             v5 = v2 + v3;
             __unknown("unlifted vcvtph2ps",   *(uint32_u *)v5,   &v6);
             a2->f0x0_64 = v6;
@@ -259,28 +259,28 @@ void sub_1407f0420(struct s_1407f0420_0 *a1, struct s_1407f0420_1 *a2, uint32_t 
 
 uint64_t sub_1407f0560(struct s_1407f0560_0 *a1, uint16_t a2, struct s_1407f0560_2 *a3, void *a4)
 {
-    uint32_t v1, v7;
-    int64_t v2, v4, v5;
-    struct s_1407f0560_2 *v3;
+    int32_t v1, v7;
+    uint64_t v2, v5;
+    void *v3, *v8;
+    struct s_1407f0560_2 *v4;
     uint128_t v6;
-    void *v8;
     uint128_t local_28;
 
     v1 = a3->f0x80_32;
-    if (__builtin_expect(!!(v1 >= 1), 1)) {
+    if (v1 >= 1) {
         v2 = (int64_t)v1 << 1;
-        v3 = a3;
-        v4 = v2;
+        v3 = (void *)a3 + v2;
+        v4 = a3;
         do {
-            if (v3->f0x0_16 != a2) goto continue_1407f0586;
-            if ((uint64_t)v3 == (uint64_t)a3 + v2) break;
-            v5 = (uint64_t)v3 - (uint64_t)a3;
+            if (v4->f0x0_16 != a2) goto continue_1407f0586;
+            if (v4 == v3) break;
+            v5 = (uint64_t)v4 - (uint64_t)a3;
             if ((uint32_t)(v5 >> 1) == -1) break;
             return v5 >> 1;
         continue_1407f0586:
-            v3 = (void *)v3 + 2;
-            v4 = v4 - 2;
-        } while (v4 != 0);
+            v4 = (void *)v4 + 2;
+            v2 = v2 - 2;
+        } while (v2 != 0);
         if (v1 == 64) {
             return 0;
         }

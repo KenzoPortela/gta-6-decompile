@@ -18,17 +18,16 @@
 #include "unsorted/145458010.h"
 #include "unsorted/14583c070.h"
 
-void sub_143324680(struct s_143324680_0 *a1, struct s_143324680_1 *a2)
+uint64_t sub_143324680(struct s_143324680_0 *a1, struct s_143324680_1 *a2)
 {
     uint8_t local_10[12];
 
     *(uint32_u *)&local_10[8] = a2->f0x8_32;
     *(uint64_u *)local_10 = a2->f0x0_64;
-    sub_1433246c0(a1->f0x0_64, local_10, a1->f0x8_32, a1->f0x10_64);
-    return;
+    return sub_1433246c0(a1->f0x0_64, local_10, a1->f0x8_32, a1->f0x10_64);
 }
 
-void sub_1433246c0(struct s_141ab0690_0 *a1, struct s_1433246c0_1 *a2, float a3, uint64_t a4)
+uint64_t sub_1433246c0(struct s_141ab0690_0 *a1, struct s_1433246c0_1 *a2, float a3, uint64_t a4)
 {
     void *v1;
     uint32_t v2, v15;
@@ -69,7 +68,7 @@ void sub_1433246c0(struct s_141ab0690_0 *a1, struct s_1433246c0_1 *a2, float a3,
             *(float_u *)local_c8 = a3;
             *(uint64_u *)local_78 = a2->f0x0_64;
             *(uint32_u *)&local_78[8] = a2->f0x8_32;
-            ((void (*)(FD_ANYARGS))sub_140affa10)(v1, local_78,   &v6);
+            sub_140affa10(v1, local_78,   &v6);
             if (as_f32((uint32_t)v6) > a3) {
                 local_d8 = a4;
                 v7 = (uint64_t)local_c8;
@@ -147,6 +146,5 @@ void sub_1433246c0(struct s_141ab0690_0 *a1, struct s_1433246c0_1 *a2, float a3,
     v25 = *(ptr_u *)&g_1492e0470;
     *(uint32_u *)&local_c8[8] = a2->f0x8_32;
     *(uint64_u *)local_c8 = a2->f0x0_64;
-    sub_145458010(v25, local_c8, 5, (uint64_t)as_u32(a3) | 0x200000000);
-    return;
+    return sub_145458010(v25, local_c8, 5, (uint64_t)as_u32(a3) | 0x200000000);
 }

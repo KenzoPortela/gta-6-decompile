@@ -289,7 +289,7 @@ void sub_1453c8f20(void);
 void sub_1453cb940(void);
 void *sub_1453cb960(void);
 void sub_1453cb970(uint64_t a1);
-uint64_t sub_1453cb980(uint32_t a1);
+void sub_1453cb980(uint32_t a1);
 
 #ifdef __cplusplus
 }

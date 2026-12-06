@@ -8,7 +8,7 @@ int8_t class_1465e2430::vf2(uint32_t a2, struct s_14000c2f0_35 *a3, uint64_t a4,
     void *v1;
     uint64_t v2;
     uint128_t v3, v6;
-    int32_t v4, v5;
+    uint32_t v4, v5;
     uint128_t local_58;
     uint128_t local_48;
     uint128_t local_38;
@@ -48,12 +48,12 @@ void sub_140986cb0(void *a1, void *a2, void *a3, float a4, uint32_t a5, uint64_t
 uint64_t class_1465e2430::sub_140986d10(uint32_t a2)
 {
     uint16_t v1, v8;
-    void *v2, *v6, *v9;
-    uint64_t v3, v4, v5, v10;
+    void *v2, *v6, *v11;
+    uint64_t v3, v4, v5, v9, v10, v12;
     int32_t v7;
 
     v1 = this->f0x38_16;
-    if (__builtin_expect(!!(v1 != 0), 0)) {
+    if (v1 != 0) {
         v2 = (void *)this->f0x30_64;
         v3 = v1;
         v4 = (uint64_t)v2;
@@ -72,14 +72,16 @@ uint64_t class_1465e2430::sub_140986d10(uint32_t a2)
     if (v8 == 0) {
         return (uint64_t)this + 8;
     }
-    v9 = (void *)this->f0x40_64;
-    v10 = (uint64_t)((uint32_t)v8 << 3) * 5;
-    while ((*(uint64_u *)(((char *)(v9)) + ((uint64_t)(a2 >> 6) << 3)) & ((uint64_t)1 << ((uint8_t)a2 & 0x3f))) == 0) {
-        if (v10 == 40) {
+    v9 = a2 >> 6;
+    v10 = (uint64_t)1 << ((uint8_t)a2 & 0x3f);
+    v11 = (void *)this->f0x40_64;
+    v12 = (uint64_t)((uint32_t)v8 << 3) * 5;
+    while ((*(uint64_u *)(((char *)(v11)) + (v9 << 3)) & v10) == 0) {
+        if (v12 == 40) {
             return (uint64_t)this + 8;
         }
-        v9 = ((char *)(v9)) + 40;
-        v10 = v10 - 40;
+        v11 = ((char *)(v11)) + 40;
+        v12 = v12 - 40;
     }
-    return (uint64_t)v9 + 8;
+    return (uint64_t)v11 + 8;
 }

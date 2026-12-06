@@ -7,10 +7,12 @@
 
 uint64_t sub_142056cc0(struct s_142056cc0_0 *a1)
 {
-    uint64_t v1;
+    void *v1;
+    uint64_t v2;
     uint32_t local_14;
 
-    v1 = sub_144de7c70(a1->f0x6e0_32);
-    sub_1406d3790((void *)a1 + 1952, &local_14, a1->f0x890_64, v1);
+    v1 = (void *)a1 + 1952;
+    v2 = sub_144de7c70(a1->f0x6e0_32);
+    sub_1406d3790(v1, &local_14, a1->f0x890_64, v2);
     return sub_1404502a0(local_14);
 }

@@ -41,7 +41,7 @@ void sub_142aaa9e0(struct s_142aaa9e0_0 *a1, struct s_142aaa9e0_1 *a2)
             } else {
                 v5 = (void *)v4 + 40;
             }
-            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(18, v5,   &v6);
+            sub_144fc2180(18, v5,   &v6);
             a1->f0x130_32 = v6;
         }
     }

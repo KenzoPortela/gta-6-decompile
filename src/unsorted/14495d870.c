@@ -4,23 +4,21 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/141a21970.h"
 
-uint128_t sub_14495d870(void *a1, void *a2, int32_t a3)
+void sub_14495d870(void *a1, void *a2, int32_t a3)
 {
-    uint128_t v1;
-
     if (a2 == NULL) {
         *(uint128_t *)a1 = 0;
-        return 0;
+        return;
     }
-    v1 = *(uint128_t *)(a2 + ((int64_t)a3 << 4) + 304);
-    *(uint128_t *)a1 = v1;
-    return v1;
+    *(uint128_t *)a1 = *(uint128_t *)(a2 + ((int64_t)a3 << 4) + 304);
+    return;
 }
 
-void sub_14495d8a0(struct s_14495d8a0_0 *a1)
+void *sub_14495d8a0(struct s_14495d8a0_0 *a1)
 {
     struct s_14495d8a0_32 *v1;
     uint64_t v2, v3, v4, v5;
+    void *v6;
     uint64_t local_30;
     uint128_t local_28;
 
@@ -37,6 +35,7 @@ void sub_14495d8a0(struct s_14495d8a0_0 *a1)
         }
     }
     sub_14495d870(&local_28, v1->f0x8_64, v1->f0x10_32);
-    *(uint128_u *)a1->f0x8_64 = local_28;
-    return;
+    v6 = (void *)a1->f0x8_64;
+    *(uint128_u *)v6 = local_28;
+    return v6;
 }

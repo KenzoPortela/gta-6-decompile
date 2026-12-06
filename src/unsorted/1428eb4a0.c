@@ -15,12 +15,12 @@ void sub_1428eb4a0(uint32_t a1, void *a2, uint128_t a3)
     return;
 }
 
-uint128_t sub_1428eb4e0(void *a1, float a2)
+void sub_1428eb4e0(void *a1, float a2)
 {
     uint128_t v1;
 
     v1 = *(uint128_t *)a1;
     *(float_u *)&g_14693dbf0 = a2;
     *(uint128_t *)&g_14693dbe0 = v1;
-    return v1;
+    return;
 }

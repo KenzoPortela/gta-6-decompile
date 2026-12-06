@@ -10,7 +10,6 @@ extern "C" {
 #define s_1451fcb80_32 s_14000b5b0_33
 #define s_1451fcb80_33 s_141ff2270_2
 #define s_1451fcc30_16 s_1400580f0_0
-#define s_1451fcc30_32 s_1400580f0_0
 
 struct s_1451fc9c0_32 {
     uint8_t _pad_0x0[128];
@@ -32,8 +31,7 @@ struct class_146687200;
 struct s_140658030_1;
 struct s_1400580f0_0;
 
-void sub_1451fca80(struct class_1466854c0 *a1, struct s_1451fca80_1 *a2);
-int8_t class_146685d60__vf7(struct class_146685d60 *self);
+int32_t sub_1451fca80(struct class_1466854c0 *a1, struct s_1451fca80_1 *a2);
 
 #ifdef __cplusplus
 }

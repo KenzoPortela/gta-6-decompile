@@ -3,7 +3,7 @@
 #include "unsorted/145681d93.h"
 #include "unsorted/144d8f4b0.h"
 
-int32_t sub_145681d93(void *a1, struct s_145681d93_1 *a2, uint64_t a3)
+void sub_145681d93(void *a1, struct s_145681d93_1 *a2, uint64_t a3)
 {
     uint128_t v1, v3, v5, v7, v9, v11, v13, v15, v17, v19, v21, v23, v24, v25, v26, v28, v29, v31, v33,
         v35, v37, v39, v41, v43, v45, v47, v48, v49, v50, v52, v54, v55, v57, v59, v61, v63, v65, v67,
@@ -203,5 +203,5 @@ int32_t sub_145681d93(void *a1, struct s_145681d93_1 *a2, uint64_t a3)
     *(uint128_u *)(a1 + 144) = v171;
     *(uint128_u *)(a1 + 160) = v172;
     *(uint128_u *)(a1 + 176) = v173;
-    return 1;
+    return;
 }

@@ -30,7 +30,7 @@ void sub_140305b90(struct s_140305b90_0 *a1, struct s_140305b90_1 *a2)
         sub_140aa7ee0((void *)a1 + 556, a2); return;
     }
     if ((a1->f0x418_8 & 8) != 0) {
-        if ((uint8_t)sub_143bb3600(a2->f0x8_64) != 0) {
+        if ((uint8_t)((uint64_t (*)(FD_ANYARGS))sub_143bb3600)(a2->f0x8_64, 1)   != 0) {
             sub_140c81290(a2);
         }
     }

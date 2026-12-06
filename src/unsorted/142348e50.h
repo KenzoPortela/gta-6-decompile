@@ -56,6 +56,7 @@ extern "C" {
 #define s_142349d80_52 s_140003a10_33
 #define s_142349d80_53 s_141353d50_45
 #define s_142349d80_54 s_140003a10_33
+#define s_143a17e60_1 s_14003d350_38
 
 #define FD_SLOTS_class_1461bb460 \
     fn_t vf0; \
@@ -97,6 +98,7 @@ _Static_assert(sizeof(struct class_1461bb460) == 145, "");
 struct class_1461b42b0;
 struct class_1461bb460;
 struct class_1461bd3c0;
+struct s_14003d350_38;
 
 extern const uint8_t g_1461bb460[];
 extern const uint8_t g_1461bb4a0[];
@@ -111,7 +113,7 @@ extern uint8_t g_14686a754[];
 int8_t class_1461bd3c0__vf3(uint64_t a1, void *a2);
 void *class_1461bd3c0__vf4(uint64_t a1, void *a2);
 int8_t class_1461bd3c0__vf21(uint64_t a1, uint32_t a2);
-void class_1461bd3c0__vf22(uint64_t a1, uint32_t a2);
+struct s_143a17e60_1 *class_1461bd3c0__vf22(uint64_t a1, uint32_t a2);
 int8_t class_1461bb460__vf0(uint64_t a1, void *a2);
 void *class_1461bb460__vf1(uint64_t a1, void *a2);
 void sub_142349780(uint128_t a1, uint32_t a2);

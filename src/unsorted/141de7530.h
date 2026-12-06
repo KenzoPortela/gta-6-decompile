@@ -7,9 +7,9 @@ extern "C" {
 #define s_141de7530_34 s_140072420_39
 #define s_141de7530_35 s_140007b80_0
 #define s_141de7530_36 s_140085e10_32
-#define s_141de7530_39 s_14080e220_1
-#define s_141de7530_40 s_14080e220_1
-#define s_141de7530_41 s_14080e220_1
+#define s_141de7530_39 s_140a4e3c0_0
+#define s_141de7530_40 s_140a4e3c0_0
+#define s_141de7530_41 s_140a4e3c0_0
 #define s_141de7530_43 s_1401da720_35
 #define s_141de7530_44 s_140003a10_33
 
@@ -66,7 +66,7 @@ extern uint32_t g_149eddd08;
 extern uint32_t g_149eddd10;
 extern uint8_t g_149eddd17[];
 
-void sub_141de7530(void);
+uint64_t sub_141de7530(void);
 
 #ifdef __cplusplus
 }

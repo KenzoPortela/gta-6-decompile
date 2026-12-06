@@ -31,11 +31,12 @@ extern "C" {
 #define s_140a0a0c0_49 s_140001440_32
 #define s_140a0aa40_32 s_1400016d0_32
 #define s_140a0ad50_32 s_14000b5b0_33
+#define s_140a0afd0_16 s_1400b64e0_34
 #define s_140a0afd0_32 s_1400b64e0_34
 #define s_140a0b400_0 s_140a0b1b0_0
 #define s_140a0b460_0 s_140a0b1b0_0
 #define s_140a0b1b0_32 s_140001550_32
-#define s_140a0b1b0_33 s_1400044d0_32
+#define s_140a0b1b0_33 s_1400044d0_16
 #define s_140a0b1b0_34 s_140003a10_33
 #define s_140a0b1b0_35 s_140315c00_34
 #define s_140a0b1b0_36 s_140003a10_33

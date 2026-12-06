@@ -61,7 +61,7 @@ int32_t sub_1411c2a80(struct s_1411c2a80_0 *a1)
         v6 = v_fsub32x4(*(uint128_t *)local_78, v1);
         v7 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);
         v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
-        v4 = ((void * (*)(FD_ANYARGS))sub_1411c2c90)(a1,   &v9);
+        v4 = sub_1411c2c90(a1,   &v9);
         v10 = as_f32((uint32_t)v9) * a1->f0x40_f32;
         if (v10 * v10 >= as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7)))) {
             return (v4 & 0xffffffffffffff00) | 1;

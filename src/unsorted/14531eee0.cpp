@@ -13,7 +13,7 @@ void sub_14531eee0(struct s_14531eee0_0 *a1, struct s_14531eee0_1 *a2, uint32_t 
     uint8_t local_48[24];
 
     a1->f0x0_32 = a3;
-    a1->f0x4_32 = *(uint32_u *)(((char *)(sub_144f70230(((void *)(a2->f0x108_64)), ((void *)(*(uint64_u *)(a2->f0x2f8_64 + 8))), a3))) + 36);
+    a1->f0x4_32 = *(uint32_u *)(sub_144f70230(a2->f0x108_64, *(uint64_u *)(a2->f0x2f8_64 + 8), a3) + 36);
     ((struct class_1465a1bc0 *)((struct class_1465a1bc0 *)local_48))->ctor_8(a2, a3, 0x7fffffff);
     v1 = *(uint64_u *)&local_48[16];
     a1->f0x8_64 = v1;

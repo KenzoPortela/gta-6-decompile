@@ -33,7 +33,7 @@ struct s_142b44780_0;
 extern const v256_t g_146165d20;
 extern const v256_t g_146165d60;
 
-void sub_142b44730(void);
+struct s_142b44780_0 *sub_142b44730(void);
 void sub_142b44760(uint64_t a1, struct s_142b44780_0 *a2);
 void sub_142b44770(uint64_t a1, void *a2);
 struct s_142b44780_0 *sub_142b44780(struct s_142b44780_0 *a1);

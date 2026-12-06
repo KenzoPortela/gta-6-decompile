@@ -30,7 +30,7 @@ extern uint32_t g_14ab8ffd4;
 extern uint64_t g_14ab8ffd8;
 extern uint64_t g_14ab8ffe0;
 
-void sub_140f18e80(struct s_140f18e80_0 *a1);
+int32_t sub_140f18e80(struct s_140f18e80_0 *a1);
 void sub_140f19000(struct s_140f19000_0 *a1, uint8_t a2);
 void sub_140f19070(struct s_140f19070_0 *a1, struct s_140f19070_1 *a2);
 

@@ -5,9 +5,9 @@
 #include "unsorted/143b500e0.h"
 #include "unsorted/143b66fe0.h"
 
-void sub_145ab5840(void)
+uint64_t sub_145ab5840(void)
 {
-    sub_145ab5850(&g_149273f30); return;
+    return sub_145ab5850(&g_149273f30);
 }
 
 uint64_t sub_145ab5850(struct s_145ab5850_0 *a1)
@@ -16,9 +16,8 @@ uint64_t sub_145ab5850(struct s_145ab5850_0 *a1)
     bool v2;
     struct s_145ab5850_32 *v3;
 
-    v1 = a1->f0x20_64;
+    v1 = atomic_cas64((uint64_t)&a1->f0x20_64, 0, (uint64_t)&g_149271d50);
     v2 = v1 == 0;
-    a1->f0x20_64 = v2 ? (uint64_t)&g_149271d50 : v1;
     if (-v1 != 0) {
         return v2 ? 0 : v1;
     }

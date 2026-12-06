@@ -5,7 +5,7 @@
 
 int32_t sub_14036afc0(uint32_t a1, struct s_14036b000_0 *a2, uint64_t a3)
 {
-    int32_t v1;
+    uint32_t v1;
 
     v1 = ((int32_t)(a1 << 7) >> 25) - 8;
     if (v1 > 7) {

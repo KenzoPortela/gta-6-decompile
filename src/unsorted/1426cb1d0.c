@@ -18,7 +18,7 @@ int32_t class_1462612a0__vf21(uint64_t a1, struct s_1426cb1d0_1 *a2)
     if (v1 != 0) {
         v3 = sub_1450e52e0(v1 + 16, 24);
         if ((uint32_t)v3 != 0) {
-            v4 = sub_144dc06c0((uint32_t)v3);
+            v4 = sub_144dc06c0((uint32_t)v3, 24);
             if ((uint32_t)v4 < *(uint32_u *)&g_1477b432c) {
                 v2 = 0;
             }
@@ -27,15 +27,15 @@ int32_t class_1462612a0__vf21(uint64_t a1, struct s_1426cb1d0_1 *a2)
     return v2;
 }
 
-void sub_1426cb220(uint64_t a1, struct s_1426cb220_1 *a2)
+void *sub_1426cb220(uint64_t a1, struct s_1426cb220_1 *a2)
 {
-    uint64_t v1;
+    void *v1;
 
-    v1 = sub_144f3aef0(a2->f0x9c_32);
-    if (v1 == 0) {
-        return;
+    v1 = (void *)sub_144f3aef0(a2->f0x9c_32);
+    if (v1 == NULL) {
+        return v1;
     }
-    sub_145478af0(v1 + 16, 24, *(uint32_u *)&g_14abbef40); return;
+    return sub_145478af0(v1 + 16, 24, *(uint32_u *)&g_14abbef40);
 }
 
 int8_t class_1462612a0__vf115(uint64_t a1, uint64_t a2, void *a3, void *a4)

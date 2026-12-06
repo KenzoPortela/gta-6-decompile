@@ -4,12 +4,12 @@
 #include "unsorted/140369a80.h"
 #include "unsorted/1432bab40.h"
 
-void sub_140280000(struct s_1432bab40_0 *a1)
+int8_t sub_140280000(struct s_1432bab40_0 *a1)
 {
-    sub_140280010(a1); return;
+    return sub_140280010(a1);
 }
 
-void sub_140280010(struct s_1432bab40_0 *a1)
+int8_t sub_140280010(struct s_1432bab40_0 *a1)
 {
-    sub_1432bab40(a1); return;
+    return sub_1432bab40(a1);
 }

@@ -8,7 +8,7 @@
 #include "unsorted/14041ba60.h"
 #include "unsorted/1456bdcf0.h"
 
-void sub_142405a20(struct class_1461dd150 *a1, struct s_142405a20_1 *a2)
+uint64_t sub_142405a20(struct class_1461dd150 *a1, struct s_142405a20_1 *a2)
 {
     uint64_t v1, v3, v4, v9;
     struct s_142405a20_32 *v2;
@@ -19,7 +19,7 @@ void sub_142405a20(struct class_1461dd150 *a1, struct s_142405a20_1 *a2)
     v1 = VCALL(a2, 0)(a2);
     v2 = (struct s_142405a20_32 *)sub_1456bdcf0(0);
     if ((int32_t)v1 < 1) {
-        return;
+        return (uint64_t)v2;
     }
     if ((uint32_t)v1 > 49) {
         v3 = 2;
@@ -40,12 +40,13 @@ void sub_142405a20(struct class_1461dd150 *a1, struct s_142405a20_1 *a2)
             v9 = a1->f0x30_16;
         }
         v10 = (void *)a1->f0x28_64;
+        v2 = (struct s_142405a20_32 *)(uint64_t)((uint32_t)(uint16_t)v9 << 4);
         a1->f0x30_16 = v9 + 1;
-        v11 = v10 + ((uint32_t)(uint16_t)v9 << 4);
+        v11 = v10 + (uint64_t)v2;
         *(uint32_u *)v11 = v5;
         *(uint32_u *)(v11 + 4) = v6;
         *(uint32_u *)(v11 + 8) = v8;
         *(uint8_t *)(v11 + 12) = 1;
     }
-    return;
+    return (uint64_t)v2;
 }

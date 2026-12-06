@@ -3,65 +3,61 @@
 #include "unsorted/1455b30d0.h"
 #include "unsorted/1402dd990.h"
 
-float sub_1455b30d0(struct s_1455b30d0_0 *a1, float a2, float a3, float a4, uint64_t a5, uint32_t a6, uint64_t a7)
+void sub_1455b30d0(struct s_1455b30d0_0 *a1, float a2, float a3, float a4, uint64_t a5, uint32_t a6, uint64_t a7)
 {
     void *v1, *v3;
-    float v2, v4, v5, v6, v7, v8, v10, v11, v12, v13;
-    uint8_t v9;
+    float v2, v4, v6, v7, v8, v9;
+    uint8_t v5;
 
     v1 = (void *)a7;
     v2 = as_f32(a6);
     v3 = (void *)a5;
-    v4 = (float)(int32_t)(int16_t)a1->f0x0_16;
-    if (!(a2 >= v4)) {
-        return v4;
+    if (!(a2 >= (float)(int32_t)(int16_t)a1->f0x0_16)) {
+        return;
     }
-    v5 = (float)(int32_t)(int16_t)a1->f0x4_16;
-    if (!(v5 >= a2)) {
-        return v5;
+    if (!((float)(int32_t)(int16_t)a1->f0x4_16 >= a2)) {
+        return;
     }
-    v6 = (float)(int32_t)(int16_t)a1->f0x2_16;
-    if (!(a3 >= v6)) {
-        return v6;
+    if (!(a3 >= (float)(int32_t)(int16_t)a1->f0x2_16)) {
+        return;
     }
-    v7 = (float)(int32_t)(int16_t)a1->f0x6_16;
-    if (!(v7 >= a3)) {
-        return v7;
+    if (!((float)(int32_t)(int16_t)a1->f0x6_16 >= a3)) {
+        return;
     }
-    v8 = *(float_u *)&g_14a91d744 + a1->f0x18_f32;
-    *(float_u *)v3 = v8;
-    v9 = a1->f0x1c_8;
-    if (v9 != 0) {
-        v10 = a1->f0x10_f32;
-        if (v10 != 0.0f) {
-            v11 = a1->f0x14_f32;
-            v12 = v10 * a2;
-            if (v9 < 3) {
-                if (0.0f > v10) goto L_1455b319a;
-            } else if (!(0.0f > v10)) goto L_1455b319a;
-            if (!(v12 + v11 > a3)) goto L_1455b313f;
-            return v8;
+    v4 = *(float_u *)&g_14a91d744 + a1->f0x18_f32;
+    *(float_u *)v3 = v4;
+    v5 = a1->f0x1c_8;
+    if (v5 != 0) {
+        v6 = a1->f0x10_f32;
+        if (v6 != 0.0f) {
+            v7 = a1->f0x14_f32;
+            v8 = v6 * a2;
+            if (v5 < 3) {
+                if (0.0f > v6) goto L_1455b319a;
+            } else if (!(0.0f > v6)) goto L_1455b319a;
+            if (!(v8 + v7 > a3)) goto L_1455b313f;
+            return;
         L_1455b319a:
-            if (a3 > v11 + 0.001f + v12) {
-                return v8;
+            if (a3 > v7 + 0.001f + v8) {
+                return;
             }
         }
     }
 L_1455b313f:
-    v13 = v8 + 200.0f;
-    if (v8 - v2 > a4) {
-        if (a4 > v13) {
-            return v13;
+    v9 = v4 + 200.0f;
+    if (v4 - v2 > a4) {
+        if (a4 > v9) {
+            return;
         }
         if ((a1->f0x29_8 & 2) != 0) {
-            return v13;
+            return;
         }
-    } else if (a4 > v13) {
-        return v13;
+    } else if (a4 > v9) {
+        return;
     }
     if (v1 == NULL) {
-        return v13;
+        return;
     }
     *(uint8_t *)v1 = (a1->f0x29_8 >> 2) & 1;
-    return v13;
+    return;
 }

@@ -22,7 +22,7 @@ void sub_145796710(void *a1, struct s_145796830_2 *a2)
     uint32_t local_1c;
 
     sub_140af4f40(a1);
-    sub_145796830(((struct s_1401467f0_0 *)(*(uint64_u *)&g_149999bc8)), &local_1c, a2);
+    sub_145796830(*(uint64_u *)&g_149999bc8, &local_1c, a2);
     *(uint32_u *)a1 = local_1c;
     return;
 }
@@ -61,7 +61,7 @@ struct class_1465b46d8 *class_1465b46d8::vf0(uint32_t a2)
 
     ((struct class_146400d48 *)((struct class_146400d48 *)this))->ctor();
     if (a2 != 0) {
-        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ff448));
+        v1 = *(ptr_u *)&g_1499ff448;
         sub_14551cc70(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);
@@ -77,26 +77,26 @@ void sub_145796830(struct s_140babfe0_0 *a1, void *a2, struct s_145796830_2 *a3)
     struct s_145796830_33 *v3;
     uint8_t local_38[17];
 
-    v1 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_1499ff440));
+    v1 = *(ptr_u *)&g_1499ff440;
     v2 = ((uint64_t)a3 - v1->f0x0_64) / v1->f0x8_32;
     *(uint32_u *)a2 = ror32((*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0x7f000000) | v2, 24);
-    sub_140004b40(((struct s_140004b40_0 *)(&g_14875e900)));
-    ((__regs_t (*)(FD_ANYARGS))sub_140babfc0)(a1, a3,   &v3);
+    sub_140004b40(&g_14875e900);
+    sub_140babfc0(a1, a3,   &v3);
     if (v3 == NULL) {
         VCALL(a3, 0)(a3, 1);
-        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14875e900))); return;
+        sub_144d9dab0(&g_14875e900); return;
     }
-    sub_144d9dab0(((struct s_140004b40_0 *)(&g_14875e900)));
+    sub_144d9dab0(&g_14875e900);
     *(uint32_u *)local_38 = 0;
     *(uint8_t *)&local_38[16] = 1;
     *(ptr_u *)&local_38[8] = (void *)&g_14875e900;
-    sub_140babfe0(a1, v3, ((uint64_t)(local_38)));
-    sub_140004b40(((struct s_140004b40_0 *)(&g_14875e900)));
+    sub_140babfe0(a1, v3, local_38);
+    sub_140004b40(&g_14875e900);
     VCALL(v3, 0)(v3, 1);
-    sub_144d9dab0(((struct s_140004b40_0 *)(&g_14875e900)));
+    sub_144d9dab0(&g_14875e900);
     if (*(uint32_u *)local_38 != 0) {
         for (;;) {
-            sub_1453b77c0(((struct s_14075cca0_32 *)(local_38)));
+            sub_1453b77c0(local_38);
             if (*(uint32_u *)local_38 == 0) break;
         }
     }

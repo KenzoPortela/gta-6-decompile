@@ -37,9 +37,9 @@ extern uint8_t g_1499fc444[];
 extern uint8_t g_1499fc448[];
 extern uint8_t g_1499fc454[];
 
-void sub_140d3b020(struct s_140d3b020_0 *a1, uint64_t a2, uint64_t a3, uint128_t a4);
+void sub_140d3b020(struct s_140d3b020_0 *a1, void *a2, uint64_t a3, uint128_t a4);
 int8_t sub_140d3b170(struct s_1454128c0_0 *a1);
-void sub_140d3b1b0(void *a1);
+uint64_t sub_140d3b1b0(void *a1);
 uint64_t sub_140d3b230(void *a1, uint32_t a2, uint32_t a3);
 int8_t sub_140d3b300(struct s_140d3b300_0 *a1);
 uint64_t sub_140d3b440(struct s_140d3b440_0 *a1, void *a2, float a3);

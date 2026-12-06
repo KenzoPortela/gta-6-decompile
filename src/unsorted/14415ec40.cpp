@@ -7,9 +7,9 @@
 #include "unsorted/14415dc00.h"
 #include "unsorted/144d9a260.h"
 
-void sub_14415ec40(void)
+uint64_t sub_14415ec40(void)
 {
-    sub_1403c9020(((struct s_140008d40_0 *)(&g_1499fd468))); return;
+    return sub_1403c9020(&g_1499fd468);
 }
 
 void sub_14415ec50(void)
@@ -31,7 +31,7 @@ void sub_14415ec50(void)
     return;
 }
 
-void sub_14415eca0(void)
+uint64_t sub_14415eca0(void)
 {
-    ((struct class_14630bae0 *)((struct class_14630bae0 *)&g_1499fd7c0))->dtor(); return;
+    return ((struct class_14630bae0 *)((struct class_14630bae0 *)&g_1499fd7c0))->dtor();
 }

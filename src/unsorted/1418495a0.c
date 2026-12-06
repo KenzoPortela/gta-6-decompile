@@ -72,21 +72,24 @@ int8_t sub_141849660(struct s_141667d80_0 *a1)
 
 int8_t sub_141849680(struct class_1463c9130 *a1)
 {
-    uint8_t v1;
-    struct s_141849680_32 *v2;
+    struct s_141849680_32 *v1;
+    uint8_t v2;
 
-    if ((a1->f0x4f9_8 & 4) != 0 || (a1->f0xd0_32 & 0x1fc0000) == 0x140000) {
-        v1 = 0;
-    } else {
-        v2 = (struct s_141849680_32 *)sub_141667d80(a1->f0x10_64);
-        if (v2 != NULL) {
-            if ((~(uint32_t)v2->f0x3c_16 & 0x240) == 0) {
+    if ((a1->f0x4f9_8 & 4) != 0) {
+        return 0;
+    }
+    if ((a1->f0xd0_32 & 0x1fc0000) != 0x140000) {
+        v1 = (struct s_141849680_32 *)sub_141667d80(a1->f0x10_64);
+        if (v1 != NULL) {
+            if ((~(uint32_t)v1->f0x3c_16 & 0x240) == 0) {
                 return 1;
             }
         }
-        v1 = 0;
+        v2 = 0;
+    } else {
+        v2 = 0;
     }
-    return v1;
+    return v2;
 }
 
 int32_t sub_1418496d0(struct s_1418496d0_0 *a1)

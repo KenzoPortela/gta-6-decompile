@@ -58,7 +58,7 @@ void sub_14399da60(void *a1, uint32_t a2, void *a3)
         if (v4 != 0) {
             ((fn_t)v4)(((uint64_t)v3 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v3);
+        sub_144d9c130(v3, 104);
     }
     v5 = (struct s_14399da60_34 *)sub_144f97130(104);
     if (v5 != NULL) {

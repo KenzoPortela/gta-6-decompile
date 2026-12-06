@@ -32,7 +32,7 @@ float sub_14129d1a0(struct s_14129d1a0_0 *a1)
     struct s_14129d1a0_32 *v3;
     uint128_t v5;
 
-    if ((uint8_t)VCALL(a1, 4)(a1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 4))(a1)   != 0) {
         v1 = 0;
     } else {
         if (as_f32((uint32_t)sub_1407649c0(a1)) > 0.0f) {

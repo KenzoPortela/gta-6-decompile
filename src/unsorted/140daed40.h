@@ -35,8 +35,8 @@ extern const uint8_t g_1462fe720[];
 extern const uint8_t g_1462fe740[];
 extern const uint8_t g_1462fe760[];
 
-int32_t sub_140daed40(struct s_140daed80_0 *a1, struct s_140daed40_1 *a2);
-int32_t sub_140daed80(struct s_140daed80_0 *a1, struct s_140daed80_1 *a2);
+int32_t sub_140daed40(struct s_140daed80_0 *a1, struct s_140daed40_1 *a2, uint64_t a3);
+int32_t sub_140daed80(struct s_140daed80_0 *a1, struct s_140daed80_1 *a2, uint64_t a3);
 
 #ifdef __cplusplus
 }

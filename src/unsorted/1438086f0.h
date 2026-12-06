@@ -52,9 +52,9 @@ void sub_143808730(struct s_143808730_0 *a1, uint8_t a2);
 void sub_143808e60(struct s_143808e60_0 *a1);
 void sub_143808eb0(struct s_143808eb0_0 *a1, uint8_t a2);
 void sub_143808ee0(struct s_143808ee0_0 *a1);
-void sub_143809010(void *a1);
+uint64_t sub_143809010(void *a1);
 void sub_143809060(struct s_143809060_0 *a1);
-int8_t sub_1438090b0(void *a1, uint64_t a2);
+void sub_1438090b0(void *a1, uint64_t a2);
 int8_t sub_1438090d0(struct s_1438090d0_0 *a1);
 void sub_143809140(struct s_143809140_0 *a1, uint8_t a2);
 

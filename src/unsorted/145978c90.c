@@ -49,7 +49,7 @@ void sub_145978c90(struct s_145978c90_0 *a1, struct s_145978c90_1 *a2)
     if ((uint8_t)sub_1406618e0(v3->f0xc_32, 5) == 0) {
         v4 = 0;
     } else {
-        v5 = *(float_u *)(sub_1418eba60(v3) + 4);
+        v5 = *(float_u *)(sub_1418eba60(v3, 5)   + 4);
         if (!(v5 > 0.0f)) {
             v4 = 0;
         } else {
@@ -63,7 +63,7 @@ void sub_145978c90(struct s_145978c90_0 *a1, struct s_145978c90_1 *a2)
     local_7a = v2 == 2;
     local_79 = v4;
     local_7b = (uint8_t)((uint32_t)v1 >> 27) & 1;
-    local_74 = (uint32_t)VCALL(a2, 3)(a2, 5);
+    local_74 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 3))(a2, 5);
     local_58 = *(uint128_t *)((void *)a2 + 320);
     local_60 = sub_144de7c70(a2->f0x118_32);
     local_68 = sub_144f3a220(a2->f0x100_32);

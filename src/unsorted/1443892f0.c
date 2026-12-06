@@ -16,7 +16,7 @@ int8_t sub_1443892f0(struct s_1443892f0_0 *a1, uint64_t a2)
     sub_140019da0(a1->f0x40_32, &local_2c);
     sub_140092f40((void *)a1 + 48, local_2c, v1);
     if ((uint8_t)sub_14505bd10(a1->f0x30_32, a1->f0x38_64) != 0) {
-        if ((uint8_t)VCALL(a1, 38)(a1, a2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 38))(a1, a2)   != 0) {
             sub_1450b1cc0(a1, a2);
             return 1;
         }

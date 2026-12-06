@@ -29,6 +29,6 @@ struct class_14654cfa8 *class_14654cfa8::ctor(uint64_t a2)
 {
     ((struct class_146187b70 *)((struct class_146187b70 *)this))->ctor_16();
     this->f0x10_64 = a2;
-    this->vt = ((struct class_14654cfa8_vtbl *)((void *)&g_14654cfa8));
+    this->vt = (void *)&g_14654cfa8;
     return this;
 }

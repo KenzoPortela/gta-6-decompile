@@ -42,10 +42,10 @@ void sub_1452dd270(struct s_1452dd270_0 *a1, struct s_1404f3c10_2 *a2, struct s_
         do {
             v7 = (void *)a1->f0x398_64;
             v8 = v6 << 3;
-            if ((uint8_t)VCALL(v7, 5)(v7, 0x98e1750c, *(uint32_u *)(g_14abbea38 + v8), local_50, &local_7c)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 5))(v7, 0x98e1750c, *(uint32_u *)(g_14abbea38 + v8), local_50, &local_7c)   == 0) {
                 if ((uint8_t)sub_1404f3c00((uint32_t)v6) != 0) goto continue_b6;
                 v9 = (void *)a1->f0x398_64;
-                if ((uint8_t)VCALL(v9, 5)(v9, 0x98e1750c, *(uint32_u *)(g_14abbea3c + v8), local_50, &local_7c)   == 0) goto continue_b6;
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 5))(v9, 0x98e1750c, *(uint32_u *)(g_14abbea3c + v8), local_50, &local_7c)   == 0) goto continue_b6;
             }
             local_78 = *(uint128_t *)a4;
             sub_1404f3c10(a1, (uint32_t)v6, a2, a3, &local_78);

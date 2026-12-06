@@ -29,7 +29,7 @@ uint128_t sub_14267e260(void *a1, uint16_t a2, uint32_t a3)
         v7 = a1 + (uint64_t)v5 * 80;
         v8 = *(uint128_t *)v7;
         if ((v4->f0x2c_8 & 0x10) == 0) goto continue_b6;
-        ((void (*)(FD_ANYARGS))sub_14267dfe0)(v4,   &v9);
+        sub_14267dfe0(v4,   &v9);
         if (as_f32((uint32_t)v9) > 0.0f) {
             v10 = v_fsub32x4(v8, v6);
             v11 = v_shuffle32x4(v_fmul32x4(v10, v10), 0, 0, 1, 2, 7);

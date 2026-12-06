@@ -5,17 +5,17 @@
 #include "unsorted/1400f0e10.h"
 #include "unsorted/14011cb40.h"
 
-uint64_t sub_145eb1b50(struct s_145eb1b50_0 *a1, uint64_t a2)
+void sub_145eb1b50(struct s_145eb1b50_0 *a1, uint64_t a2)
 {
     uint32_t v1, v5, v9, v10, v11;
     struct s_145eb1b50_32 *v2, *v3;
-    uint64_t v4, v6, v8, v12;
+    uint64_t v4, v6, v8;
     struct s_145eb1b50_33 *v7;
-    void *v13;
+    void *v12;
 
     v1 = a1->f0xf34_32;
     if (v1 == 0) {
-        return v1;
+        return;
     }
     v2 = (struct s_145eb1b50_32 *)a1->f0xf38_64;
     v3 = v2;
@@ -37,24 +37,18 @@ uint64_t sub_145eb1b50(struct s_145eb1b50_0 *a1, uint64_t a2)
         }
         if (v8 == a2) {
             v11 = v1 - 1;
-            if (v11 == (uint32_t)v4) {
-                v12 = v11;
-            } else {
-                v13 = (void *)v2 + (uint64_t)v11 * 24;
-                v3->f0x10_64 = *(uint64_u *)(v13 + 16);
-                *(uint128_u *)v3 = *(uint128_u *)v13;
+            if (v11 != (uint32_t)v4) {
+                v12 = (void *)v2 + (uint64_t)v11 * 24;
+                v3->f0x10_64 = *(uint64_u *)(v12 + 16);
+                *(uint128_u *)v3 = *(uint128_u *)v12;
                 v4 = a1->f0xf34_32 - 1;
-                v12 = (uint64_t)v11 * 3;
             }
             a1->f0xf34_32 = v4;
-            return v12;
+            return;
         }
         v4 = v4 + 1;
-        if (v1 == v4) {
-            v12 = v1;
-            break;
-        }
         v3 = (void *)v3 + 24;
+        if (v1 == v4) break;
     }
-    return v12;
+    return;
 }

@@ -7,7 +7,7 @@
 #include "unsorted/144dc06e0.h"
 #include "unsorted/14546c910.h"
 
-void class_14640dfd0::vf149()
+uint64_t class_14640dfd0::vf149()
 {
     struct s_1434771f0_32 *v1;
     struct s_1434771f0_33 *v2;
@@ -28,17 +28,14 @@ void class_14640dfd0::vf149()
         v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
         if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7))) > 100.0f) {
             v6 = 0;
-            sub_14546c910(((struct s_1401774e0_36 *)(this)), v6);
-            return;
+            return sub_14546c910(this, v6);
         }
     }
     if ((v1->f0x4c0_8 & 1) == 0) {
         this->f0xca_8 = this->f0xca_8 | 2;
         v6 = 11;
-        sub_14546c910(((struct s_1401774e0_36 *)(this)), v6);
-        return;
+        return sub_14546c910(this, v6);
     }
     v6 = 0;
-    sub_14546c910(((struct s_1401774e0_36 *)(this)), v6);
-    return;
+    return sub_14546c910(this, v6);
 }

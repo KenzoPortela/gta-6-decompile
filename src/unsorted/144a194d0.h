@@ -6,14 +6,14 @@ extern "C" {
 #define s_144a19580_1 s_1400016d0_33
 #define s_144a19690_1 s_1400016d0_33
 #define s_144a198e0_32 s_1400016d0_33
-#define s_144a19690_0 s_1401774e0_36
-#define s_144a19690_32 s_1401774e0_36
-#define s_144a19690_34 s_1401774e0_36
-#define s_144a198b0_0 s_1401774e0_36
-#define s_144a198e0_0 s_1401774e0_36
 #define s_144a19580_32 s_1400019e0_34
 #define s_144a19690_33 s_140a7ba40_33
 
+#define s_144a19690_0 class_1463ca1c0
+#define s_144a19690_32 class_1463ca1c0
+#define s_144a19690_34 class_1463ca1c0
+#define s_144a198b0_0 class_1463ca1c0
+#define s_144a198e0_0 class_1463ca1c0
 #define s_144a19580_0 class_1466bfd60
 
 struct class_1466bfd60;

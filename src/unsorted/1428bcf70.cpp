@@ -35,9 +35,9 @@ int8_t class_146194e30::sub_1428bcfb0()
     uint8_t local_188[368];
 
     sub_142893d20(1);
-    sub_1428d0270(((struct s_140003340_34 *)(local_188)), this->f0x3c_32, ((char *)((void *)this)) + 322, ((char *)((void *)this)) + 64);
+    sub_1428d0270(local_188, this->f0x3c_32, (void *)this + 322, (void *)this + 64);
     v1 = this->f0x2c_32;
-    v2 = ((uint64_t)(sub_140c01760(this->f0x10_64, v1)));
+    v2 = sub_140c01760(this->f0x10_64, v1);
     v3 = sub_1428d4790(this->f0x38_32, local_188, v2, v1);
     if ((uint8_t)v3 == 0) {
         sub_1428d47d0(this->f0x38_32);

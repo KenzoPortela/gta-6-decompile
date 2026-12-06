@@ -6,8 +6,8 @@ void *sub_1455cfbf0(void *a1, uint16_t a2)
 {
     uint32_t v1, v2, v3, v4;
     uint64_t v5;
-    void *v6, *v9;
-    uint16_t v7, v10;
+    void *v6, *v9, *v10;
+    uint16_t v7, v11;
     bool v8;
 
     v1 = *(uint32_u *)a1;
@@ -26,12 +26,13 @@ void *sub_1455cfbf0(void *a1, uint16_t a2)
     v8 = v7 == 0;
     if (((v7 == a2) | v8) == 0) {
         v9 = a1 + 8;
+        v10 = a1 + 12;
         do {
-            v5 = (uint32_t)(((uint64_t)a1 + 12 + (v5 << 2) - (uint64_t)v9) >> 2) & v2;
+            v5 = (uint32_t)(((uint64_t)v10 + (v5 << 2) - (uint64_t)v9) >> 2) & v2;
             v6 = v9 + (v5 << 2);
-            v10 = *(uint16_u *)v6;
-        } while (((v10 != 0) & (v10 != a2)) != 0);
-        if (v10 != 0) {
+            v11 = *(uint16_u *)v6;
+        } while (((v11 != 0) & (v11 != a2)) != 0);
+        if (v11 != 0) {
             return v6;
         }
     } else if (!v8) {

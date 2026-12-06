@@ -5,6 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1412e4b90_32 s_1400016d0_33
 #define s_1412e4c10_32 s_1400016d0_33
+#define s_1412e4b90_16 s_140c07bd0_34
 #define s_1412e4b90_33 s_140c07bd0_34
 #define s_1412e4c10_33 s_140003c30_33
 #define s_1412e4c10_34 s_140001440_32

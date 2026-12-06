@@ -25,9 +25,9 @@ int32_t class_1465ee660::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = (struct s_143740870_34 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v2->f0x650_64)), 122);
+    v3 = (struct s_143740870_34 *)sub_144f3ea40(v2->f0x650_64, 122);
     if (v3 != NULL && (v3->f0xd0_32 & 0x1fc0000) == 0x80000) {
-        ((void (*)(FD_ANYARGS))sub_1433d0b20)(v3,   &v4);
+        sub_1433d0b20(v3,   &v4);
         if (0.0f > as_f32((uint32_t)v4) || as_f32((uint32_t)v4) >= this->f0x10_f32) {
             return 1;
         }

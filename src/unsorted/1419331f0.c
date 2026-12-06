@@ -5,21 +5,22 @@
 #include "unsorted/140b21980.h"
 #include "unsorted/1419331a0.h"
 
-void sub_1419331f0(struct s_1419331f0_0 *a1, uint8_t a2)
+int32_t sub_1419331f0(struct s_1419331f0_0 *a1, uint8_t a2)
 {
-    uint32_t v1;
-    uint64_t v2;
-    void *v3;
+    uint32_t v1, v5;
+    uint64_t v2, v3;
+    void *v4;
 
     v1 = a1->f0x14_32;
     if (v1 != 0) {
-        v2 = 0;
+        v2 = ((uint64_t)v1 << 6) + ((uint64_t)v1 << 2);
+        v3 = 0;
         for (;;) {
-            v3 = (void *)a1 + v2;
-            *(uint64_u *)(v3 + 60) = 6;
-            *(uint64_u *)(v3 + 28) = 6;
-            v2 = v2 + 68;
-            if (((uint64_t)v1 << 6) + ((uint64_t)v1 << 2) == v2) break;
+            v4 = (void *)a1 + v3;
+            *(uint64_u *)(v4 + 60) = 6;
+            *(uint64_u *)(v4 + 28) = 6;
+            v3 = v3 + 68;
+            if (v2 == v3) break;
         }
     }
     a1->f0x14_32 = 0;
@@ -29,8 +30,9 @@ void sub_1419331f0(struct s_1419331f0_0 *a1, uint8_t a2)
     *(uint64_u *)((void *)a1 + 328) = 0x4000003fffff;
     *(uint64_u *)((void *)a1 + 336) = 0xffffffffffffffff;
     a1->f0x158_32 = 0;
-    a1->f0x160_32 = *(uint32_u *)&g_14abbef40;
+    v5 = *(uint32_u *)&g_14abbef40;
+    a1->f0x160_32 = v5;
     a1->f0x164_64 = 0;
     a1->f0x16c_8 = a2;
-    return;
+    return v5;
 }

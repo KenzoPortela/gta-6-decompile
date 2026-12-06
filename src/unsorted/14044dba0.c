@@ -9,7 +9,7 @@ void sub_14044dba0(struct s_14044dba0_0 *a1)
     uint128_t v2;
 
     v1 = (void *)a1->f0x18_64;
-    if (__builtin_expect(!!(v1 == NULL), 0)) {
+    if (v1 == NULL) {
         v2 = 0;
     } else {
         v2 = VCALL(v1, 11)(v1);

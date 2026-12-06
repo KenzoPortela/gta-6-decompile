@@ -79,7 +79,7 @@ extern uint8_t g_14a94c2c4[];
 void sub_1408738e0(void *a1, void *a2);
 void sub_140873b10(struct s_140873b10_0 *a1, struct s_141fb3100_1 *a2);
 struct s_140873b80_0 *sub_140873b20(struct s_140873b80_0 *a1);
-int32_t sub_140873b80(struct s_140873b80_0 *a1);
+void sub_140873b80(struct s_140873b80_0 *a1);
 uint128_t sub_140873be0(void *a1);
 uint128_t sub_140873bf0(void *a1);
 void sub_140873c20(struct s_140873c20_0 *a1, struct s_141fb3100_1 *a2);

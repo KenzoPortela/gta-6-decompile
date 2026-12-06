@@ -30,7 +30,7 @@ void sub_1457ceda0(struct s_1457ceda0_0 *a1)
     if (v3 != NULL) {
         v4 = a1->f0x19c_32;
         v5 = a1->f0x1a0_32;
-        sub_142a824f0(sub_141a3f080(a1->f0x30_64), v3);
+        sub_142a824f0(sub_141a3f080(a1->f0x30_64));
         sub_14232e4f0(a1, v3->f0x134_32, local_34, local_38, v4, v5);
     }
     return;

@@ -107,7 +107,7 @@ void sub_142927aa0(void);
 void sub_142927b40(void);
 void sub_142927c30(void);
 void sub_142927d20(void);
-void sub_142927e10(void);
+uint64_t sub_142927e10(void);
 
 #ifdef __cplusplus
 }

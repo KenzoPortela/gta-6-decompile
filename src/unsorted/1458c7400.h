@@ -53,7 +53,7 @@ extern uint32_t g_14aaeb670;
 extern uint32_t g_14aaeb67c;
 
 void sub_1458c7400(void);
-int32_t sub_1458c7610(void);
+void sub_1458c7610(void);
 void sub_1458c7630(void);
 
 #ifdef __cplusplus

@@ -12,7 +12,7 @@ extern "C" {
 #define s_1406e46c0_1 s_1400016d0_33
 #define s_1406e4760_1 s_1400016d0_33
 #define s_1406e4800_0 s_1400016d0_33
-#define s_1406e49c0_32 s_1400016d0_33
+#define s_1406e49c0_16 s_1400016d0_33
 #define s_1406e4b60_1 s_1400016d0_33
 #define s_1406e4bd0_0 s_1400016d0_33
 #define s_1406e4eb0_0 s_1400016d0_33
@@ -29,7 +29,7 @@ extern "C" {
 #define s_1406e44e0_33 s_14000e2a0_36
 #define s_1406e42a0_32 s_1402f0ce0_36
 #define s_1406e4bb0_0 s_1402f1f00_0
-#define s_1406e3d60_35 s_14057eb70_65
+#define s_1406e3d60_35 s_14057eb70_62
 #define s_1406e3d60_36 s_140188910_0
 #define s_1406e3d60_38 s_140007de0_32
 #define s_1406e5090_0 s_1406e4350_32
@@ -57,7 +57,7 @@ _Static_assert(sizeof(struct class_1466cd140_vtbl) == 136, "");
     uint8_t _pad_0x2c[4];
 struct class_1466ccb10 { union { struct class_1466ccb10_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1466ccb10 
 #ifdef __cplusplus
-struct class_1466ccb10 * ctor(struct s_1400016d0_33 *a2); struct class_1466ccb10 * deleting_dtor(uint32_t a2); void vf5();
+struct class_1466ccb10 * ctor(struct s_1400016d0_33 *a2); struct class_1466ccb10 * deleting_dtor(uint32_t a2); uint64_t vf5();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466ccb10) == 48, "");
@@ -92,7 +92,7 @@ _Static_assert(sizeof(struct class_1466ccb10) == 48, "");
     };
 struct class_1466cd140 { union { struct class_1466cd140_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1466cd140 
 #ifdef __cplusplus
-struct class_1466cd140 * ctor(struct s_1400016d0_33 *a2); struct class_1466cd140 * deleting_dtor(uint32_t a2); void dtor(); void vf3(); void vf4(); void vf5(struct s_1402713e0_1 *a2);
+int32_t vf4(); struct class_1466cd140 * ctor(struct s_1400016d0_33 *a2); struct class_1466cd140 * deleting_dtor(uint32_t a2); struct s_1400016d0_33 * vf3(); void dtor(); void vf5(struct s_1402713e0_1 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466cd140) == 160, "");
@@ -195,6 +195,7 @@ struct s_1400016d0_33;
 struct s_1406e44e0_0;
 struct s_14000af30_32;
 struct s_14000af30_32;
+struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;

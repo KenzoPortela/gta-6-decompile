@@ -30,11 +30,10 @@ _Static_assert(sizeof(struct s_140169920_0) == 88, "");
 
 struct s_140169920_0;
 
-extern const uint8_t g_146752584[];
 extern uint8_t g_14ab5d228[];
 extern uint64_t g_14ab5d230;
 
-uint64_t sub_140169920(struct s_140169920_0 *a1, void *a2, uint64_t a3);
+void sub_140169920(struct s_140169920_0 *a1, void *a2, uint64_t a3);
 
 #ifdef __cplusplus
 }

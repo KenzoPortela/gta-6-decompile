@@ -87,28 +87,29 @@ void *sub_144feeef0(struct s_144feeef0_0 *a1, void *a2)
     return NULL;
 }
 
-float sub_144fef090(struct s_144fef090_0 *a1)
+void sub_144fef090(struct s_144fef090_0 *a1)
 {
     uint16_t v1;
     void *v2;
-    uint32_t v3;
-    uint64_t v4;
+    uint64_t v3, v5;
+    float v4;
 
     v1 = a1->f0x1a_16;
     if (v1 != 0) {
         v2 = (void *)a1->f0x0_64;
-        v3 = 0xff7fffff;
-        v4 = 0;
+        v3 = (uint32_t)v1 << 6;
+        v4 = -3.4028235e38f;
+        v5 = 0;
         for (;;) {
-            v3 = as_u32(f32_max_x86(as_f32(v3), *(float_u *)(v2 + v4 + 44)));
-            v4 = v4 + 64;
-            if ((uint32_t)v1 << 6 == v4) {
-                a1->f0x20_32 = v3;
-                return as_f32(v3);
+            v4 = f32_max_x86(v4, *(float_u *)(v2 + v5 + 44));
+            v5 = v5 + 64;
+            if (v3 == v5) {
+                a1->f0x20_32 = as_u32(v4);
+                return;
             }
         }
     }
-    v3 = 0xff7fffff;
-    a1->f0x20_32 = v3;
-    return as_f32(v3);
+    v4 = -3.4028235e38f;
+    a1->f0x20_32 = as_u32(v4);
+    return;
 }

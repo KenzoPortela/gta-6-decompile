@@ -13,7 +13,7 @@ uint64_t sub_141ffdd50(struct s_141ffdd50_0 *a1)
     if (a1 == NULL) {
         return 0;
     }
-    v1 = (uint32_t)VCALL(a1, 6)(a1);
+    v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 6))(a1);
     if (v1 == 2) {
         return sub_1450fb340(a1->f0x110_32);
     }

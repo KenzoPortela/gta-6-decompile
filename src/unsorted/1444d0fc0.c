@@ -13,7 +13,7 @@
 #include "unsorted/1444d1070.h"
 #include "unsorted/145171ef0.h"
 
-uint64_t sub_1444d0fc0(struct s_142318f90_1 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
+uint64_t sub_1444d0fc0(struct s_142318f90_1 *a1, uint64_t a2, uint64_t a3)
 {
     struct s_1422fe490_0 *v1;
     uint64_t v2;

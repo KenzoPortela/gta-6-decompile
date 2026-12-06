@@ -11,100 +11,102 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/145752910.h"
 
-void sub_14550f170(struct s_14550f170_0 *a1)
+uint64_t sub_14550f170(struct s_14550f170_0 *a1)
 {
-    struct s_14550f170_32 *v1, *v3, *v4;
+    struct s_14550f170_32 *v1, *v4, *v5;
     struct s_14550f170_33 *v2;
-    uint32_t v5, v9, v11;
-    void *v6, *v19;
-    uint64_t v7, v10, v14, v16, v17;
-    struct s_14550f170_35 *v8;
-    struct s_14550f170_36 *v12, *v13;
-    int32_t v15;
-    struct s_14550f170_37 *v18;
-    struct s_14550f170_38 *v20;
+    uint64_t v3, v8, v9, v12, v16, v18, v19;
+    uint32_t v6, v11, v13;
+    void *v7, *v21;
+    struct s_14550f170_35 *v10;
+    struct s_14550f170_36 *v14, *v15;
+    int32_t v17;
+    struct s_14550f170_37 *v20;
+    struct s_14550f170_38 *v22;
 
     v1 = (struct s_14550f170_32 *)a1->f0x10_64;
     v2 = (struct s_14550f170_33 *)sub_140de5e80(v1, a1->f0x38_32);
     if (v2 == NULL || v1 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
     a1->f0x30_64 = sub_1414f2dd0(v2->f0x30_64, v2->f0x504_32, *(uint32_u *)(v1->f0x8_64 + 16));
-    if ((uint8_t)VCALL(a1, 11)(a1)   != 0) {
-        return;
+    v3 = VCALL(a1, 11)(a1);
+    if ((uint8_t)v3 != 0) {
+        return v3;
     }
-    v3 = (struct s_14550f170_32 *)a1->f0x10_64;
-    v4 = (uint8_t)VCALL(v3, 0)(v3, 0x20ce4c48)   != 0 ? v3 : NULL;
-    v5 = v4->f0x2c_32;
-    if (v5 == 0) {
+    v4 = (struct s_14550f170_32 *)a1->f0x10_64;
+    v5 = ((uint8_t (*)(FD_ANYARGS))VCALL(v4, 0))(v4, 0x20ce4c48)   != 0 ? v4 : NULL;
+    v6 = v5->f0x2c_32;
+    if (v6 == 0) {
         sub_145752910(v2->f0x30_64, v2->f0x504_32, (void *)a1 + 24);
-        sub_1416fbcb0(v2, a1); return;
+        return sub_1416fbcb0(v2, a1);
     }
-    v6 = (void *)v4->f0x30_64;
-    v7 = 0;
+    v7 = (void *)v5->f0x30_64;
+    v8 = (uint64_t)v6 << 3;
+    v9 = 0;
     do {
-        v8 = *(ptr_u *)(v6 + v7);
-        if (v8 == NULL) goto continue_b26;
-        if ((uint8_t)VCALL(v8, 0)(v8, 0x5af436cc)   == 0) goto continue_b26;
-        if ((uint8_t)VCALL(v8, 0)(v8, 0x5af436cc)   == 0) break;
-        v9 = a1->f0x20_32;
-        if (v9 != 0) {
-            v10 = 0;
-            v11 = v9;
+        v10 = *(ptr_u *)(v7 + v9);
+        if (v10 == NULL) goto continue_b26;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 0))(v10, 0x5af436cc)   == 0) goto continue_b26;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 0))(v10, 0x5af436cc)   == 0) break;
+        v11 = a1->f0x20_32;
+        if (v11 != 0) {
+            v12 = 0;
+            v13 = v11;
             do {
-                v12 = *(ptr_u *)(a1->f0x18_64 + (v10 << 3));
-                if (v12 == NULL) goto continue_b13;
+                v14 = *(ptr_u *)(a1->f0x18_64 + (v12 << 3));
+                if (v14 == NULL) goto continue_b13;
                 do {
-                    v13 = (struct s_14550f170_36 *)v12->f0x10_64;
-                    sub_144d9c130(v12);
-                    v12 = v13;
-                } while (v12 != NULL);
-                v11 = a1->f0x20_32;
+                    v15 = (struct s_14550f170_36 *)v14->f0x10_64;
+                    sub_144d9c130(v14, 24);
+                    v14 = v15;
+                } while (v14 != NULL);
+                v13 = a1->f0x20_32;
             continue_b13:
-                v10 = v10 + 1;
-            } while (v10 < v11);
+                v12 = v12 + 1;
+            } while (v12 < v13);
         }
-        v14 = a1->f0x18_64;
-        if (v14 != 0) {
-            sub_144d9c130(v14);
+        v16 = a1->f0x18_64;
+        if (v16 != 0) {
+            sub_144d9c130(v16);
         }
         a1->f0x28_32 = 0;
         a1->f0x20_32 = 0;
-        v15 = v8->f0x38_32;
-        a1->f0x20_32 = v15;
-        a1->f0x28_32 = v8->f0x40_32;
+        v17 = v10->f0x38_32;
+        a1->f0x20_32 = v17;
+        a1->f0x28_32 = v10->f0x40_32;
         a1->f0x24_32 = 0;
-        a1->f0x18_64 = sub_144f97130(v15 > -1 ? (int64_t)v15 << 3 : -1);
-        if (v15 == 0) {
+        a1->f0x18_64 = sub_144f97130(v17 > -1 ? (int64_t)v17 << 3 : -1);
+        if (v17 == 0) {
             a1->f0x2f_8 = 0;
-            sub_1416fbcb0(v2, a1); return;
+            return sub_1416fbcb0(v2, a1);
         }
-        v16 = 0;
+        v18 = 0;
         do {
-            v17 = v16 << 3;
-            v18 = *(ptr_u *)(v8->f0x30_64 + v17);
-            *(uint64_u *)(a1->f0x18_64 + v17) = 0;
-            if (v18 == NULL) goto continue_b23;
-            v19 = (void *)(v17 + a1->f0x18_64);
+            v19 = v18 << 3;
+            v20 = *(ptr_u *)(v10->f0x30_64 + v19);
+            *(uint64_u *)(a1->f0x18_64 + v19) = 0;
+            if (v20 == NULL) goto continue_b23;
+            v21 = (void *)(v19 + a1->f0x18_64);
             do {
-                v20 = (struct s_14550f170_38 *)sub_144f97130(24);
-                if (v20 != NULL) {
-                    v20->f0x0_32 = v18->f0x0_32;
-                    v20->f0x8_64 = v18->f0x8_64;
-                    v20->f0x10_64 = 0;
+                v22 = (struct s_14550f170_38 *)sub_144f97130(24);
+                if (v22 != NULL) {
+                    v22->f0x0_32 = v20->f0x0_32;
+                    v22->f0x8_64 = v20->f0x8_64;
+                    v22->f0x10_64 = 0;
                 }
-                *(ptr_u *)v19 = v20;
-                v18 = (struct s_14550f170_37 *)v18->f0x10_64;
-                v19 = (void *)v20 + 16;
-            } while (v18 != NULL);
+                *(ptr_u *)v21 = v22;
+                v20 = (struct s_14550f170_37 *)v20->f0x10_64;
+                v21 = (void *)v22 + 16;
+            } while (v20 != NULL);
         continue_b23:
-            v16 = v16 + 1;
-        } while (v16 != (uint32_t)v15);
+            v18 = v18 + 1;
+        } while (v18 != (uint32_t)v17);
         a1->f0x2f_8 = 0;
-        sub_1416fbcb0(v2, a1); return;
+        return sub_1416fbcb0(v2, a1);
     continue_b26:
-        v7 = v7 + 8;
-    } while ((uint64_t)v5 << 3 != v7);
+        v9 = v9 + 8;
+    } while (v8 != v9);
     sub_145752910(v2->f0x30_64, v2->f0x504_32, (void *)a1 + 24);
-    sub_1416fbcb0(v2, a1); return;
+    return sub_1416fbcb0(v2, a1);
 }

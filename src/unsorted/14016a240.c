@@ -3,19 +3,17 @@
 #include "unsorted/14016a240.h"
 #include "unsorted/1452e4470.h"
 
-int32_t sub_14016a240(struct s_14016a240_0 *a1, struct s_14016a240_1 *a2, void *a3)
+void sub_14016a240(struct s_14016a240_0 *a1, struct s_14016a240_1 *a2, void *a3)
 {
-    uint64_t rax;
     uint8_t v1;
     int32_t v2;
     void *v3, *v14;
     uint128_t v4, v5, v6, v7, v8, v9, v11, v12, v13, v15, v16, v17;
     float v10;
-    uint32_t v18, v19;
 
     v1 = a2->f0x10_8;
     if ((v1 & 1) == 0) {
-        return (rax & 0xffffffffffffff00) | v1;
+        return;
     }
     if ((v1 & 2) == 0) {
         a1->f0x34_8 = 0;
@@ -24,7 +22,7 @@ int32_t sub_14016a240(struct s_14016a240_0 *a1, struct s_14016a240_1 *a2, void *
     v2 = a1->f0x30_32;
     if (v2 <= (int32_t)a1->f0x0_32) {
         if (a1->f0x34_8 != 0) {
-            return v2;
+            return;
         }
         v3 = (void *)a1 + 32;
         v4 = *(uint128_t *)v3;
@@ -48,12 +46,9 @@ int32_t sub_14016a240(struct s_14016a240_0 *a1, struct s_14016a240_1 *a2, void *
         if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v17, v17, 0, 2, 4, 6), v_shuffle32x4(v17, v17, 1, 3, 5, 7))) > v10) {
             *(uint128_t *)v14 = *(uint128_t *)a3;
         }
-        v18 = v2 + *(uint32_u *)&g_14abbef50;
-        a1->f0x30_32 = v18;
-        v19 = v18;
+        a1->f0x30_32 = v2 + *(uint32_u *)&g_14abbef50;
     } else {
         a1->f0x34_8 = 1;
-        v19 = v2;
     }
-    return v19;
+    return;
 }

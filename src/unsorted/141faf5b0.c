@@ -5,14 +5,16 @@
 #include "unsorted/140c3c430.h"
 #include "unsorted/1450c0880.h"
 
-void sub_141faf5b0(struct s_141faf5b0_0 *a1)
+uint64_t sub_141faf5b0(struct s_141faf5b0_0 *a1)
 {
     uint32_t v1;
+    uint64_t v2;
 
     v1 = a1->f0x10c_32;
-    if ((uint8_t)sub_1450c0880(v1) != 0) {
-        sub_140c3c590(v1);
+    v2 = sub_1450c0880(v1);
+    if ((uint8_t)v2 != 0) {
+        v2 = sub_140c3c590(v1);
         a1->f0x10c_32 = 0x1ffff;
     }
-    return;
+    return v2;
 }

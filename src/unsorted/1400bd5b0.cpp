@@ -7,7 +7,7 @@
 #include "unsorted/140076f40.h"
 #include "unsorted/140077680.h"
 
-void class_14652c320::vf29()
+uint64_t class_14652c320::vf29()
 {
     struct s_1400bd5b0_32 *v1;
     void *v2;
@@ -19,7 +19,7 @@ void class_14652c320::vf29()
             sub_1400bd5f0(((struct s_1400bd5f0_0 *)(((char *)(v2)) + 16)));
         }
     }
-    ((struct class_14652c220 *)((struct class_14652c220 *)this))->vf29(); return;
+    return ((struct class_14652c220 *)((struct class_14652c220 *)this))->vf29();
 }
 
 void sub_1400bd5f0(struct s_1400bd5f0_0 *a1)

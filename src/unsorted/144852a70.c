@@ -20,7 +20,7 @@ int32_t sub_144852a70(void)
             if (v4 == NULL) goto continue_b5;
             do {
                 v5 = (struct s_144852a70_32 *)v4->f0x210_64;
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 24);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = *(uint32_u *)&g_149e584c0;
@@ -44,7 +44,7 @@ int32_t sub_144852a70(void)
             if (v10 == NULL) goto continue_b13;
             do {
                 v11 = (struct s_144852a70_33 *)v10->f0x210_64;
-                sub_144d9c130(v10);
+                sub_144d9c130(v10, 24);
                 v10 = v11;
             } while (v10 != NULL);
             v9 = *(uint32_u *)&g_149e584a8;

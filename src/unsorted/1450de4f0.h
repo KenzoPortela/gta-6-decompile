@@ -53,7 +53,7 @@ struct s_1402cd330_0;
 int8_t sub_1450de4f0(struct s_1450de4f0_0 *a1, struct s_1450de4f0_1 *a2, struct s_1450de4f0_2 *a3, uint64_t a4, uint32_t a5);
 uint128_t sub_1450dead0(struct s_1450dead0_0 *a1, uint32_t a2);
 int32_t sub_1450deea0(struct s_1450deea0_0 *a1, uint32_t a2, struct s_1450deea0_2 *a3);
-int8_t sub_1450df000(struct s_1450df000_0 *a1, float a2, uint32_t a3, void *a4, uint32_t a5, uint8_t a6);
+void sub_1450df000(struct s_1450df000_0 *a1, float a2, uint32_t a3, void *a4, uint32_t a5, uint8_t a6);
 
 #ifdef __cplusplus
 }

@@ -35,7 +35,7 @@ int8_t sub_144c0cf30(struct s_144c0cf30_0 *a1, uint32_t a2)
     if ((uint8_t)sub_1424a6400(*(uint64_u *)&g_14aad3cd0, a2) == 0) {
         return 0;
     }
-    ((struct s_1454bfed0_16 * (*)(FD_ANYARGS))sub_1454bfed0)(local_20, a1->f0x10_32,   &v4);
+    sub_1454bfed0(local_20, a1->f0x10_32,   &v4);
     if (a1->f0x14_8 != 1) {
         return 1;
     }

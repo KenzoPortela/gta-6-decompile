@@ -15,9 +15,8 @@ int8_t sub_1455aa3b0(void *a1, uint8_t a2)
     for (;;) {
         v3 = v2;
         if ((int8_t)v2 < 0) break;
-        v4 = *(uint8_t *)v1;
+        v4 = atomic_cas8(v1, (uint8_t)v2, (uint8_t)(v2 + 1));
         v5 = (uint8_t)v2 == v4;
-        *(uint8_t *)v1 = v5 ? (uint8_t)(v2 + 1) : v4;
         v6 = v5 ? v3 : (v3 & 0xffffffffffffff00) | v4;
         if ((uint8_t)v2 != (uint8_t)v6) {
             v2 = v6;

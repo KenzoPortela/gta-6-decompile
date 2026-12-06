@@ -9,7 +9,7 @@ void sub_1457185d0(struct s_1457185d0_0 *a1)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
     uint8_t local_148[16];
     uint8_t local_138[256];
 
@@ -19,11 +19,12 @@ void sub_1457185d0(struct s_1457185d0_0 *a1)
     v1 = *(uint32_u *)&local_148[4];
     if (v1 != 0) {
         v2 = *(ptr_u *)&local_148[8];
-        v3 = 0;
+        v3 = (uint64_t)v1 << 2;
+        v4 = 0;
         do {
-            sub_141564c90(a1, *(uint32_u *)(v2 + v3), 0.0, 1.0f, 1, 0, 0);
-            v3 = v3 + 4;
-        } while ((uint64_t)v1 << 2 != v3);
+            sub_141564c90(a1, *(uint32_u *)(v2 + v4), 0.0, 1.0f, 1, 0, 0);
+            v4 = v4 + 4;
+        } while (v3 != v4);
     }
     return;
 }

@@ -3,11 +3,11 @@
 #include "unsorted/144faf320.h"
 #include "unsorted/1400f18a0.h"
 
-uint128_t sub_144faf320(struct s_144faf320_0 *a1, void *a2)
+void sub_144faf320(struct s_144faf320_0 *a1, void *a2)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
-        v21, v22, v23, v24;
-    v256_t v25;
+        v21, v22, v23;
+    v256_t v24;
 
     if (a1->f0xc9_8 == 1) {
         v1 = *(uint128_t *)((void *)a1 + 32);
@@ -35,13 +35,11 @@ uint128_t sub_144faf320(struct s_144faf320_0 *a1, void *a2)
         v22 = v_shuffle32x4(v21, v20, 0, 5, 2, 7);
         v23 = v_shuffle32x4(v21, v20, 4, 1, 2, 7);
         *(uint128_t *)a2 = v_fmuladd32x4(v_shuffle32x4(v15, v15, 0, 0, 0, 0), v_shuffle32x4(v23, v23, 1, 0, 7, 6), v_fmuladd32x4(v_shuffle32x4(v11, v11, 0, 0, 0, 0), v_shuffle64x2(v20, v21, 1, 2), v_fmuladd32x4(v_shuffle32x4(v14, v14, 0, 0, 0, 0), v_shuffle32x4(v22, v22, 3, 2, 5, 4), v_fmul32x4(v20, v13))));
-        v24 = v_fmul32x4(v2, *(uint128_u *)((void *)a1 + 48));
-        *(uint128_t *)(a2 + 32) = v24;
+        *(uint128_t *)(a2 + 32) = v_fmul32x4(v2, *(uint128_u *)((void *)a1 + 48));
     } else {
-        v25 = *(v256_u *)((void *)a1 + 16);
+        v24 = *(v256_u *)((void *)a1 + 16);
         *(v256_u *)(a2 + 16) = *(v256_u *)((void *)a1 + 32);
-        *(v256_u *)a2 = v25;
-        v24 = trunc128_256(v25);
+        *(v256_u *)a2 = v24;
     }
-    return v24;
+    return;
 }

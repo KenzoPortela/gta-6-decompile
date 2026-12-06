@@ -9,10 +9,10 @@ void class_146305770::dtor()
 {
     uint64_t v1;
 
-    this->vt = ((struct class_146305770_vtbl *)((void *)&g_146305770));
+    this->vt = (void *)&g_146305770;
     v1 = this->f0x8_64;
     if (v1 == 0) {
         return;
     }
-    sub_144d9c130(v1); return;
+    sub_144d9c130(v1, 80); return;
 }

@@ -4,9 +4,11 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 
+struct class_1466174f0;
+
 extern const uint8_t g_1466174f0[];
 
-void sub_1443fcf70(void);
+struct class_1466174f0 *sub_1443fcf70(void);
 
 #ifdef __cplusplus
 }

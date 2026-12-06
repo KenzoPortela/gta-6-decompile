@@ -43,7 +43,7 @@ int8_t sub_145a4ca80(void *a1)
             }
         }
         sub_141ced830(local_138, local_250);
-    } while ((uint8_t)VCALL(v1, 37)(v1, v2, local_250)   != 0);
+    } while (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 37))(v1, v2, local_250)   != 0);
     VCALL(v1, 38)(v1, v2);
     return 1;
 }

@@ -2,12 +2,12 @@
 #include "imports.h"
 #include "unsorted/1436b5d00.h"
 #include "unsorted/140080df0.h"
-#include "unsorted/1408d06b0.h"
 #include "unsorted/1409c7b80.h"
 #include "unsorted/140efbab0.h"
 #include "unsorted/1413c4300.h"
 #include "unsorted/1430c5850.h"
 #include "unsorted/143695660.h"
+#include "unsorted/1436b4d20.h"
 #include "unsorted/144695570.h"
 #include "unsorted/1446956c0.h"
 #include "unsorted/14469d1f0.h"
@@ -35,7 +35,7 @@ int32_t class_1464ae500::vf50(void *a2)
     if (v2 == NULL) {
         v3 = 77;
     } else {
-        v4 = (struct s_1436b5d00_34 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v2->f0x650_64)), 132);
+        v4 = (struct s_1436b5d00_34 *)sub_144f3ea40(v2->f0x650_64, 132);
         if (v4 == NULL) {
             v3 = 65;
         } else {
@@ -46,7 +46,7 @@ int32_t class_1464ae500::vf50(void *a2)
             if (v4->f0x91c_32 == 0) {
                 v3 = 460;
             } else {
-                v6 = ((uint64_t)(sub_144eda700(v1)));
+                v6 = sub_144eda700(v1);
                 if (v6 != 0) {
                     if ((*(uint8_t *)(v6 + 1555) & 0x20) != 0 || (*(uint8_t *)(v6 + 1563) & 0x20) != 0) {
                         return 582;
@@ -87,10 +87,10 @@ int32_t class_1464ae500::vf50(void *a2)
                         if (v9 == NULL) {
                             return 1;
                         }
-                        if ((*(uint8_t *)(((char *)(v9)) + 176) & 0x20) != 0) {
+                        if ((*(uint8_t *)(v9 + 176) & 0x20) != 0) {
                             return 655;
                         }
-                        if ((*(uint8_t *)(((char *)(v9)) + 123) & 0x40) == 0 && (*(uint8_t *)(((char *)(v9)) + 124) & 8) == 0) {
+                        if ((*(uint8_t *)(v9 + 123) & 0x40) == 0 && (*(uint8_t *)(v9 + 124) & 8) == 0) {
                             return 1;
                         }
                         v10 = (struct s_1436b5d00_36 *)sub_144eda700(*(uint32_u *)(*(uint64_u *)a2 + 156));
@@ -101,7 +101,7 @@ int32_t class_1464ae500::vf50(void *a2)
                         if ((uint8_t)sub_1409c7c50(v10, (uint32_t)v11) == 0) {
                             return 1;
                         }
-                        v8 = (uint8_t)sub_1430c5850(((char *)((void *)v10)) + (int64_t)v11 * 1744 + 0xfac0, this->f0x24_32);
+                        v8 = (uint8_t)sub_1430c5850((void *)v10 + (int64_t)v11 * 1744 + 0xfac0, this->f0x24_32);
                         v3 = 502;
                     }
                     if (v8 != 0) {

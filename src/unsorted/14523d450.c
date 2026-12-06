@@ -18,14 +18,15 @@
 
 int32_t sub_14523d450(struct s_14523d450_0 *a1, struct s_14523d450_1 *a2)
 {
-    uint32_t v1, v2, v5, v7, v15, v21, v25, v27, v31, v32, v33, v35;
+    uint32_t v1, v2, v5, v7, v15, v21, v25, v27, v31, v32, v33, v36;
     uint128_t v3;
     struct s_14523d450_32 *v4, *v10, *v16;
     int32_t v6;
     uint64_t v8, v12, v13, v18, v22, v26, v30;
     float v9, v14, v20, v24;
-    void *v11, *v17, *v19, *v23, *v34, *v36;
+    void *v11, *v17, *v19, *v23, *v34, *v37;
     struct s_14523d450_33 *v28, *v29;
+    bool v35;
 
     v1 = a2->f0x4_32;
     if (v1 == 0) {
@@ -148,7 +149,8 @@ int32_t sub_14523d450(struct s_14523d450_0 *a1, struct s_14523d450_1 *a2)
                         }
                     L_b16:
                         if ((uint32_t)v22 != v7) goto continue_b21;
-                        if (v9 != 100000000.0f) goto continue_b21;
+                        v35 = f32_unordered(v9, 100000000.0f);
+                        if (f32_lessgreater(v9, 100000000.0f) || v35) goto continue_b21;
                         goto L_b43;
                     }
                 }
@@ -161,15 +163,15 @@ int32_t sub_14523d450(struct s_14523d450_0 *a1, struct s_14523d450_1 *a2)
         if (v7 == 0) {
             return 0xffffffff;
         }
-        v35 = a2->f0x8_32;
+        v36 = a2->f0x8_32;
     } else {
         v7 = v1;
-        v35 = v2;
+        v36 = v2;
     }
-    v36 = (void *)a2 + 16;
-    memmove((void *)a2 + 8, v36, (void *)a2 + 8 + ((uint64_t)v7 << 3) - (uint64_t)v36);
+    v37 = (void *)a2 + 16;
+    memmove((void *)a2 + 8, v37, (void *)a2 + 8 + ((uint64_t)v7 << 3) - (uint64_t)v37);
     a2->f0x4_32 = v7 - 1;
-    return v35;
+    return v36;
 }
 
 uint64_t class_1463708a0__vf3(uint64_t a1, struct s_14523d750_1 *a2)
@@ -225,7 +227,7 @@ int8_t class_146370910__vf3(uint64_t a1, void *a2)
     }
     v2 = *(uint64_u *)(v1->f0x0_64 + 16);
     if (v2 != (uint64_t)class_146661740__vf2) {
-        if ((uint8_t)((fn_t)v2)(v1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))((fn_t)v2))(v1)   == 0) {
             return 0;
         }
         v3 = (struct s_14523d8a0_0 *)v1->f0x108_64;

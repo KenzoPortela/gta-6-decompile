@@ -27,7 +27,7 @@ int8_t class_146603470::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = (struct s_144428220_33 *)sub_144dd9c70(((struct class_146629d10 *)(VCALL(v2, 44)(v2))), 0xe5191663);
+    v3 = (struct s_144428220_33 *)sub_144dd9c70(VCALL(v2, 44)(v2), 0xe5191663);
     if (v3 != NULL) {
         v4 = (struct s_144428220_34 *)v3->f0x68_64;
         if (v4 != NULL) {

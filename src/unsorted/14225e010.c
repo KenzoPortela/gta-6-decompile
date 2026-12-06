@@ -9,21 +9,22 @@
 
 void sub_14225e010(struct s_14225e010_0 *a1)
 {
-    void *v1, *v4;
+    void *v1, *v5;
     uint32_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
     uint64_t local_28;
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 4);
+        v4 = 0;
         do {
-            v4 = v1 + v3;
-            sub_144fb0750(*(uint64_u *)(v4 + 8));
-            sub_144fb0750(*(uint64_u *)v4);
-            v3 = v3 + 24;
-        } while (((uint64_t)v2 << 3) + ((uint64_t)v2 << 4) != v3);
+            v5 = v1 + v4;
+            sub_144fb0750(*(uint64_u *)(v5 + 8));
+            sub_144fb0750(*(uint64_u *)v5);
+            v4 = v4 + 24;
+        } while (v3 != v4);
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;

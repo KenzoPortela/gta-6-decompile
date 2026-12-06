@@ -15,7 +15,7 @@ int32_t class_1461a9af0::vf5(struct s_140173500_0 *a2)
         v1 = a2->f0x18_32;
         *(uint32_u *)&local_28[16] = a2->f0x10_32;
         *(uint128_t *)local_28 = *(uint128_u *)a2;
-        if ((uint8_t)sub_1408e92a0(((struct s_140005030_32 *)(((char *)((void *)this)) + 112)), v1, ((struct s_140003340_34 *)(local_28))) == 0) {
+        if ((uint8_t)sub_1408e92a0((void *)this + 112, v1, local_28) == 0) {
             return 0;
         }
     }

@@ -8,7 +8,7 @@
 #include "unsorted/144e404f0.h"
 #include "unsorted/1450bb4a0.h"
 
-int32_t sub_14000a6e0(struct s_14000a6e0_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
+int32_t sub_14000a6e0(struct s_14000a6e0_0 *a1, void *a2, uint64_t a3, uint64_t a4)
 {
     uint32_t v1;
     struct s_14000a6e0_32 *v2;

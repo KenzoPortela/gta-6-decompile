@@ -3,6 +3,7 @@
 #include "unsorted/140c7dc70.h"
 #include "unsorted/140001000.h"
 #include "unsorted/14006b940.h"
+#include "unsorted/1401e8e10.h"
 #include "unsorted/1402d9de0.h"
 #include "unsorted/1404e32c0.h"
 #include "unsorted/140c7d2b0.h"
@@ -48,16 +49,15 @@ void sub_140c7dc70(struct class_146523ca0 *a1, struct s_140c7dc70_1 *a2)
     }
     v5 = (struct s_140c7dc70_36 *)a1->f0x488_64;
     v6 = v4 | ((uint32_t)(uint8_t)sub_1404e3730(((uint64_t)v1 & 0xffffffffffffff00) | v5->f0x482_8) << 30);
+    v4 = v6 | 0x80000;
     if (v3 || v2->f0x40_32 - 1 >= 2) {
         a2->f0x7_8 = a2->f0x7_8 | 8;
         v7 = v6 | 0x10080000;
         if ((uint8_t)sub_14527f5c0(a1->f0x10_64, 0, 0, 1) == 0) {
             v4 = v7;
         } else {
-            v4 = (uint32_t)sub_1415b8ee0(v2->f0x124_32, v2->f0x40_32 - 1 < 2) != 1 ? v7 : v6 | 0x10080020;
+            v4 = (uint32_t)sub_1415b8ee0(v2->f0x124_32, v2->f0x40_32 - 1 < 2, 0)   != 1 ? v7 : v6 | 0x10080020;
         }
-    } else {
-        v4 = v6 | 0x80000;
     }
 L_b13:
     v8 = a2->f0x4_32;

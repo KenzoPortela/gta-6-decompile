@@ -10,7 +10,7 @@ extern "C" {
 #define s_140dd1b50_0 s_140b73e00_0
 #define s_140dd2890_0 s_140b73e00_0
 #define s_140dd1620_33 s_14001b020_1
-#define s_140dd1620_34 s_1405ec300_33
+#define s_140dd1620_34 s_1405ec300_16
 #define s_140dd17f0_0 s_14004cb50_0
 #define s_140dd1870_33 s_14004cba0_33
 #define s_140dd1870_34 s_14001b020_1
@@ -138,7 +138,7 @@ struct s_140b73e00_0;
 extern const uint8_t g_14653e240[];
 
 uint64_t sub_140dd1620(void *a1, uint64_t a2, uint32_t a3, struct class_14653e240 *a4);
-void sub_140dd17f0(struct s_140dd17f0_0 *a1, uint64_t a2, struct s_140dd17f0_2 *a3);
+uint64_t sub_140dd17f0(struct s_140dd17f0_0 *a1, uint64_t a2, struct s_140dd17f0_2 *a3);
 void sub_140dd1870(struct s_140dd1870_0 *a1, uint64_t a2);
 void sub_140dd1b50(struct s_140dd1b50_0 *a1, void *a2);
 void sub_140dd1b70(struct class_14653e240 *a1, struct class_14651c380 *a2);
@@ -148,7 +148,7 @@ void sub_140dd1c90(struct s_140dd1c90_0 *a1);
 void *sub_140dd1d50(uint32_t a1);
 void sub_140dd2000(struct s_140dd2000_0 *a1, uint128_t a2, uint8_t a3);
 uint64_t class_1461ad0c0__deleting_dtor(uint64_t a1, uint32_t a2);
-float sub_140dd27a0(struct s_140dd27a0_0 *a1);
+void sub_140dd27a0(struct s_140dd27a0_0 *a1);
 void sub_140dd27f0(struct s_140dd27f0_0 *a1);
 struct s_140dd2890_0 *sub_140dd2890(struct s_140dd2890_0 *a1);
 

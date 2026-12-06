@@ -14,7 +14,7 @@
 #include "unsorted/144e634f0.h"
 #include "unsorted/144fe47a0.h"
 
-void class_1463b5390::vf46(uint64_t a2)
+uint64_t class_1463b5390::vf46(uint64_t a2)
 {
     struct s_142fc0f70_32 *v1;
     uint8_t v2, v3, v5;
@@ -22,14 +22,14 @@ void class_1463b5390::vf46(uint64_t a2)
     struct s_144fe47a0_0 *v6;
 
     if ((this->f0x10_8 & 1) == 0) {
-        ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf46(a2); return;
+        return ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf46(a2);
     }
     v1 = (struct s_142fc0f70_32 *)this->f0x28_64;
     if (v1 == NULL) {
-        ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf46(a2); return;
+        return ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf46(a2);
     }
     if (v1->f0x30_8 != 3) {
-        ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf46(a2); return;
+        return ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf46(a2);
     }
     v2 = this->f0x2970_8;
     v3 = v2;
@@ -44,7 +44,7 @@ void class_1463b5390::vf46(uint64_t a2)
         }
     }
     if ((v3 & 4) != 0) {
-        ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf46(a2); return;
+        return ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf46(a2);
     }
     v6 = (struct s_144fe47a0_0 *)sub_14134d000(this);
     if (v6 != NULL) {
@@ -54,5 +54,5 @@ void class_1463b5390::vf46(uint64_t a2)
     }
     this->f0x2970_8 = this->f0x2970_8 | 4;
     a2 = (uint32_t)a2;
-    ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf46(a2); return;
+    return ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf46(a2);
 }

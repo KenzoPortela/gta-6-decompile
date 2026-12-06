@@ -20,7 +20,7 @@ extern uint32_t g_146850500;
 
 int8_t sub_1422ce500(uint64_t a1, void *a2);
 void *sub_1422ce540(uint64_t a1, void *a2);
-void sub_1422ce5b0(struct s_1422ce5b0_0 *a1, struct s_1422ce5b0_1 *a2);
+uint64_t sub_1422ce5b0(struct s_1422ce5b0_0 *a1, struct s_1422ce5b0_1 *a2);
 void sub_1422ce670(void *a1);
 
 #ifdef __cplusplus

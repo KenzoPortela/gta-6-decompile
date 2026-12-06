@@ -74,10 +74,12 @@ void sub_141916e60(struct s_141916e60_0 *a1, struct s_141916e60_1 *a2)
     v11 = *(ptr_u *)&g_14abbe2e8;
     v12 = v10 & 0x1ffff;
     v13 = *(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2));
-    if ((~v13 & v11->f0x30_32) == 0 && (v13 & 0x7fe0000) == (v10 & 0xfffe0000)) {
-        v14 = (void *)v11->f0x0_64;
-        if (v14 != NULL) {
-            sub_1425f6a50(v14 + v12 * v11->f0x8_32);
+    if ((~v13 & v11->f0x30_32) == 0) {
+        if ((v13 & 0x7fe0000) == (v10 & 0xfffe0000)) {
+            v14 = (void *)v11->f0x0_64;
+            if (v14 != NULL) {
+                sub_1425f6a50(v14 + v12 * v11->f0x8_32);
+            }
         }
     }
     sub_141916fb0(a1, 1, v9, a2); return;

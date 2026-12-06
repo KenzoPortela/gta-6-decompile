@@ -230,7 +230,7 @@ int32_t sub_140cb3b40(struct s_140cb3bd0_0 *a1, void *a2, uint128_t a3, float a4
 void sub_140cb3bd0(struct s_140cb3bd0_0 *a1, struct s_144efb450_0 *a2);
 int32_t sub_140cb3c40(struct s_140cb3c40_0 *a1, void *a2, void *a3, uint128_t a4, uint32_t a5, uint16_t a6);
 void sub_140cb3d60(struct s_140cb3d60_0 *a1, uint8_t a2, void *a3, void *a4, uint64_t a5, uint64_t a6);
-uint128_t sub_140cb3e20(void *a1, void *a2);
+void sub_140cb3e20(void *a1, void *a2);
 int8_t sub_140cb3e40(float a1, float a2);
 int32_t sub_140cb3e50(uint32_t a1, struct s_140cb3e50_1 *a2, struct s_1452e3390_0 *a3);
 int32_t sub_140cb3ea0(struct s_140cb3f20_0 *a1, struct s_140cb3ea0_1 *a2);

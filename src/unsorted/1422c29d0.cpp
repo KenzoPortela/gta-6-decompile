@@ -22,13 +22,13 @@ int8_t class_1461a16d0__vf3(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    ((void (*)(FD_ANYARGS))sub_1422c2c10)(&local_14,   &v1);
+    sub_1422c2c10(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
     } else {
         local_18 = v2;
-        v3 = class_146310470__vf3(((uint64_t)((struct class_146310470 *)__noarg)), &local_18);
+        v3 = class_146310470__vf3((struct class_146310470 *)__noarg, &local_18);
     }
     return v3;
 }
@@ -50,8 +50,8 @@ void class_1461a16d0::vf51()
     struct class_146194cc0 *v2;
 
     if (this->f0x1c8_64 != 0) {
-        v1 = ((char *)((void *)this)) + 448;
-        v2 = ((struct class_146194cc0 *)(*(ptr_u *)(*(uint64_u *)&g_14aad3ce0 + 8)));
+        v1 = (void *)this + 448;
+        v2 = *(ptr_u *)(*(uint64_u *)&g_14aad3ce0 + 8);
         v2->vt->vf28(v2, v1);
         *(uint128_u *)v1 = 0;
     }
@@ -65,7 +65,7 @@ void sub_1422c2a90(uint64_t a1, struct s_140b46740_0 *a2, struct s_140b454a0_1 *
 
 void sub_1422c2aa0(uint64_t a1, struct s_1407bd2f0_0 *a2, void *a3)
 {
-    sub_1407bd2f0(a2, ((char *)(a3)) + 8); return;
+    sub_1407bd2f0(a2, a3 + 8); return;
 }
 
 void class_1461a16d0::sub_1422c2ab0()
@@ -81,14 +81,14 @@ void sub_1422c2af0(struct class_1461a16d0 *a1)
     struct class_146195790 *v1;
     uint128_t v2;
 
-    v1 = ((struct class_146195790 *)(*(ptr_u *)&g_14aad3ce0));
+    v1 = *(ptr_u *)&g_14aad3ce0;
     v2 = *(uint64_u *)(v1->vt->vf9(v1)   + 716);
-    sub_1422c2b40(((struct s_14050c330_0 *)(a1)), v2, v_shuffle32x4(v2, v2, 1, 1, 3, 3)); return;
+    sub_1422c2b40(a1, v2, v_shuffle32x4(v2, v2, 1, 1, 3, 3)); return;
 }
 
 void sub_1422c2b20(struct class_1461a16d0 *a1)
 {
-    sub_1422c2b40(((struct s_14050c330_0 *)(a1)), 1.0f, 0.95f); return;
+    sub_1422c2b40(a1, 1.0f, 0.95f); return;
 }
 
 void sub_1422c2b40(struct s_1422c2b50_0 *a1, uint128_t a2, uint128_t a3)
@@ -122,7 +122,7 @@ void sub_1422c2b50(struct s_1422c2b50_0 *a1, float a2, float a3)
     if (v3 != 0) {
         v4 = 0;
         do {
-            sub_14066a450(((struct s_14050c330_0 *)(sub_1405c63d0(a1->f0x16c_32, ((void *)(a1->f0x170_64)), v4))));
+            sub_14066a450(sub_1405c63d0(a1->f0x16c_32, a1->f0x170_64, v4));
             v4 = v4 + 1;
         } while (v3 != v4);
     }

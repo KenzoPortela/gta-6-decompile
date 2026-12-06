@@ -63,7 +63,7 @@ void sub_1456fbaa0(struct s_1456fbaa0_0 *a1)
     sub_140093420(*(uint64_u *)&g_1476bbe60, a1); return;
 }
 
-void sub_1456fbaf0(struct s_144de83e0_0 *a1)
+uint64_t sub_1456fbaf0(struct s_144de83e0_0 *a1)
 {
     uint64_t v1;
     uint8_t local_70[15];
@@ -75,9 +75,9 @@ void sub_1456fbaf0(struct s_144de83e0_0 *a1)
     sub_144de83e0(a1, local_70);
     v1 = *(uint64_u *)&local_61[81];
     if (v1 != 0) {
-        ((fn_t)v1)((uint64_t)local_61 & 0xfffffffffffffff0);
+        v1 = ((fn_t)v1)((uint64_t)local_61 & 0xfffffffffffffff0);
     }
-    return;
+    return v1;
 }
 
 void sub_1456fbb50(struct s_1456fbb50_0 *a1)

@@ -54,7 +54,7 @@ void sub_14193b8d0(void *a1, void *a2, struct s_140051860_0 *a3, void *a4, uint6
         if ((v4 >> 30) & 1) {
             local_48 = v5 + 8;
         }
-        ((uint64_t (*)(FD_ANYARGS))sub_140051860)(a3, local_68, 1, &local_48, local_70, 1,   &v16);
+        sub_140051860(a3, local_68, 1, &local_48, local_70, 1,   &v16);
         v15 = (v16 & 0xffffffffffffff00) | (uint8_t)(*(uint32_u *)local_70 != 0);
     }
     *(uint8_t *)a2 = (uint8_t)v15 & 1;

@@ -38,17 +38,16 @@ _Static_assert(sizeof(struct s_142faf1a0_2) == 1100, "");
 #define s_142faec20_0 class_1463b4f30
 #define s_142faec20_36 class_146628a10
 
+struct class_1463b0070;
 struct class_1463b4f30;
 struct s_1400016d0_33;
 struct s_142faf1a0_2;
-struct s_1404f4ef0_43;
-struct s_1412eb2d0_32;
 
 void *sub_142faf140(uint32_t a1);
-uint64_t sub_142faf1a0(int32_t a1, uint32_t a2, struct s_142faf1a0_2 *a3);
-void sub_142faf1e0(void *a1);
-void sub_142faf270(struct s_142faf270_0 *a1, void *a2);
-struct s_142faf360_16 *sub_142faf360(uint8_t a1, uint32_t a2, uint8_t a3);
+void sub_142faf1a0(int32_t a1, uint8_t a2, struct s_142faf1a0_2 *a3);
+uint64_t sub_142faf1e0(void *a1);
+void sub_142faf270(struct class_1463b0070 *a1, void *a2);
+void sub_142faf360(uint8_t a1, uint32_t a2, uint8_t a3);
 
 #ifdef __cplusplus
 }

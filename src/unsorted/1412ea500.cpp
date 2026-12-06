@@ -14,10 +14,10 @@ int32_t class_1463b57f0::vf140()
     uint64_t local_18;
     uint64_t local_10;
 
-    sub_1412ea550(((struct class_1463b5c60 *)(this)), &local_18, &local_10);
-    v1 = (struct s_141290530_0 *)sub_14134cfa0(((struct class_1463b5c60 *)(this)), 0);
+    sub_1412ea550(this, &local_18, &local_10);
+    v1 = (struct s_141290530_0 *)sub_14134cfa0(this, 0);
     if ((uint8_t)sub_141290530(v1) != 0) {
-        return sub_142fbc3c0(v1, ((struct s_140126df0_0 *)(local_18)), ((void *)(local_10)), __noarg);
+        return sub_142fbc3c0(v1, local_18, local_10, __noarg);
     }
     return 0;
 }

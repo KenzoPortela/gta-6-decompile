@@ -3,9 +3,9 @@
 #include "unsorted/142407870.h"
 #include "unsorted/140001000.h"
 
-int8_t sub_142407870(struct s_142407870_0 *a1, struct s_142407870_1 *a2)
+void sub_142407870(struct s_142407870_0 *a1, struct s_142407870_1 *a2)
 {
-    uint8_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10;
+    uint8_t v1, v2, v3, v4, v5, v6, v7, v8, v9;
 
     *(uint128_t *)a1 = *(uint128_t *)a2;
     *(uint128_t *)((void *)a1 + 16) = *(uint128_t *)((void *)a2 + 16);
@@ -40,7 +40,6 @@ int8_t sub_142407870(struct s_142407870_0 *a1, struct s_142407870_1 *a2)
     a1->f0x54_32 = a2->f0x54_32;
     v9 = (v3 & 0xfd) | (a2->f0x61_8 & 2);
     a1->f0x61_8 = v9;
-    v10 = a2->f0x61_8 & 4;
-    a1->f0x61_8 = (v9 & 0xfb) | v10;
-    return v10;
+    a1->f0x61_8 = (v9 & 0xfb) | (a2->f0x61_8 & 4);
+    return;
 }

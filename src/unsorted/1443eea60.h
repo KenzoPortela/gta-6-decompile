@@ -39,7 +39,7 @@ struct class_14661ca50;
 
 extern const uint8_t g_14661ca50[];
 
-void sub_1443eea60(void);
+struct class_14661ca50 *sub_1443eea60(void);
 void sub_1443eeaa0(uint64_t a1, struct class_14661ca50 *a2);
 
 #ifdef __cplusplus

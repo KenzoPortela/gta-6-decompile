@@ -5,18 +5,17 @@
 #include "unsorted/140fbe6f0.h"
 #include "unsorted/1425c2120.h"
 
-void sub_145862040(uint64_t a1, void *a2, void *a3)
+uint64_t sub_145862040(uint64_t a1, void *a2, void *a3)
 {
     uint8_t local_48[32];
     uint8_t local_28[32];
 
     *(v256_u *)local_28 = *(v256_u *)a3;
     *(v256_u *)local_48 = *(v256_u *)a2;
-    sub_145862070(local_48, local_28);
-    return;
+    return sub_145862070(local_48, local_28);
 }
 
-void sub_145862070(void *a1, void *a2)
+uint64_t sub_145862070(void *a1, void *a2)
 {
     struct s_145862070_32 *v1;
     uint64_t v2, v5, v6;
@@ -37,7 +36,7 @@ void sub_145862070(void *a1, void *a2)
     *(uint64_u *)local_98 = v2;
     if (v1 == NULL) {
         *(uint64_u *)&g_147665d30 = v2;
-        return;
+        return (uint64_t)v1;
     }
     do {
         *(v256_u *)local_48 = *(v256_u *)a2;
@@ -64,9 +63,10 @@ void sub_145862070(void *a1, void *a2)
             *(ptr_u *)&local_98[8] = v1;
         }
     } while ((uint64_t)v1 != *(uint64_u *)&local_98[24]);
-    v2 = *(uint64_u *)*(uint64_u *)&g_147665d30;
+    v1 = *(ptr_u *)&g_147665d30;
+    v2 = v1->f0x0_64;
     *(uint64_u *)&g_147665d30 = v2;
-    return;
+    return (uint64_t)v1;
 }
 
 void sub_145862170(uint64_t a1, fn_t a2, void *a3, void *a4)

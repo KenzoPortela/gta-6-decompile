@@ -5,9 +5,9 @@
 
 void *sub_144223250(struct s_144223250_0 *a1, uint32_t a2)
 {
-    void *v1, *v4, *v7, *v8;
+    void *v1, *v4, *v6, *v7, *v8;
     uint32_t v2;
-    uint64_t v3, v5, v6;
+    uint64_t v3, v5;
     uint32_t local_34;
 
     v1 = (void *)a1->f0x18_64;
@@ -17,21 +17,21 @@ void *sub_144223250(struct s_144223250_0 *a1, uint32_t a2)
         v4 = v1;
     } else {
         v5 = (uint64_t)v2 << 3;
-        v4 = v1;
-        v6 = v5;
+        v6 = v1 + v5;
         for (;;) {
-            v7 = *(ptr_u *)v4;
+            v7 = *(ptr_u *)v1;
             VCALL(v7, 4)(v7, &local_34);
             if (local_34 == a2) break;
-            if (v6 == 8) {
-                v4 = v1 + v5;
+            if (v5 == 8) {
+                v1 = v6;
                 break;
             }
-            v4 = v4 + 8;
-            v6 = v6 - 8;
+            v1 = v1 + 8;
+            v5 = v5 - 8;
         }
-        v1 = (void *)a1->f0x18_64;
         v3 = a1->f0x14_32;
+        v4 = v1;
+        v1 = (void *)a1->f0x18_64;
     }
     if ((uint64_t)v4 == (uint64_t)v1 + (v3 << 3)) {
         v8 = NULL;

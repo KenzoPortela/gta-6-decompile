@@ -13,7 +13,7 @@ extern "C" {
 struct class_14631ebf0;
 struct s_1400095e0_32;
 
-void sub_14173f740(struct s_14173f740_0 *a1);
+uint64_t sub_14173f740(struct s_14173f740_0 *a1);
 void sub_14173f7c0(struct s_14173f7c0_0 *a1);
 void sub_14173f820(void *a1);
 

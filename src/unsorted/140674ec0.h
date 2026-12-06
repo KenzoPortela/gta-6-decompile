@@ -10,7 +10,7 @@ extern "C" {
 
 struct s_140001440_32;
 
-void sub_140674ec0(struct s_140674ec0_0 *a1);
+int8_t sub_140674ec0(struct s_140674ec0_0 *a1);
 int8_t sub_140674ed0(uint32_t a1);
 int8_t sub_140674ef0(uint32_t a1);
 

@@ -27,8 +27,8 @@ void sub_140668ce0(struct s_140668ce0_0 *a1, struct s_1405e0540_0 *a2)
         sub_140668ce0(v3 + v1, a2);
         sub_140668ce0(a1->f0x0_64 + v1 + 16, a2);
         v2 = v2 + 1;
-        if (v2 >= a1->f0x8_16) break;
         v1 = v1 + 96;
+        if (v2 >= a1->f0x8_16) break;
     }
     return;
 }

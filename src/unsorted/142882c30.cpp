@@ -9,13 +9,13 @@
 #include "unsorted/142847390.h"
 #include "unsorted/1428828a0.h"
 
-void class_1462fafd0::vf2()
+struct s_1412da940_0 *class_1462fafd0::vf2()
 {
     struct s_141bd72c0_0 *v1;
 
     v1 = (struct s_141bd72c0_0 *)sub_14161fd90();
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     if (this->f0x18_8 != 1) {
         sub_142844d60(v1);
@@ -27,5 +27,5 @@ void class_1462fafd0::vf2()
         sub_142847340(v1, 4);
         sub_142847340(v1, 6);
     }
-    sub_142847390(v1, ((struct s_140040120_33 *)(((char *)((void *)this)) + 8))); return;
+    return sub_142847390(v1, (void *)this + 8);
 }

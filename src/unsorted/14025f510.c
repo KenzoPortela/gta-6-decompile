@@ -5,11 +5,11 @@
 
 int32_t sub_14025f510(uint8_t a1, void *a2)
 {
-    uint64_t v1, v2, v5, v13;
-    uint32_t v3, v4, v6, v8, v9, v15, v16;
-    float v7, v12, v14, v18;
-    uint32_t v10;
-    void *v11, *v17;
+    uint64_t v1, v2, v5, v14;
+    uint32_t v3, v4, v6, v7, v9, v10, v16, v17;
+    float v8, v13, v15, v19;
+    int32_t v11;
+    void *v12, *v18;
 
     v1 = *(uint64_u *)&g_146df5b88;
     v2 = (uint64_t)(uint32_t)v1 * 0x5cdcfaa7 + (v1 >> 32);
@@ -20,36 +20,37 @@ int32_t sub_14025f510(uint8_t a1, void *a2)
     if (a1 == 0) {
         return 0;
     }
-    if (__builtin_expect(!!(((uint8_t)v5 & 0x10) == 0), 0)) {
-        v6 = 0;
-        v7 = -3.4028235e38f;
-        v8 = 0;
-        v9 = a1;
+    if (((uint8_t)v5 & 0x10) == 0) {
+        v6 = v4 + v3;
+        v7 = 0;
+        v8 = -3.4028235e38f;
+        v9 = 0;
+        v10 = a1;
         for (;;) {
-            v10 = (int32_t)(v4 + v3 - v6) % (int32_t)v3;
-            v11 = a2 + (int64_t)v10 * 12;
-            v12 = (float)(int64_t)(uint64_t)*(uint32_u *)v11 / (float)(int64_t)(uint64_t)*(uint32_u *)(v11 + 4) - *(float_u *)(v11 + 8);
-            v8 = v12 > v7 ? (uint32_t)v10 : v8;
-            if (v9 == 1) {
-                return v8;
+            v11 = (int32_t)(v6 - v7) % (int32_t)v3;
+            v12 = a2 + (int64_t)v11 * 12;
+            v13 = (float)(int64_t)(uint64_t)*(uint32_u *)v12 / (float)(int64_t)(uint64_t)*(uint32_u *)(v12 + 4) - *(float_u *)(v12 + 8);
+            v9 = v13 > v8 ? (uint32_t)v11 : v9;
+            if (v10 == 1) {
+                return v9;
             }
-            v6 = v6 + 1;
-            v7 = f32_max_x86(v12, v7);
-            v9 = v9 - 1;
+            v7 = v7 + 1;
+            v8 = f32_max_x86(v13, v8);
+            v10 = v10 - 1;
         }
     }
-    v13 = 0;
-    v14 = -3.4028235e38f;
-    v8 = 0;
-    v15 = a1;
+    v14 = 0;
+    v15 = -3.4028235e38f;
+    v9 = 0;
+    v16 = a1;
     do {
-        v16 = (uint32_t)(v13 + v4) % v3;
-        v17 = a2 + ((uint64_t)(v16 * 3) << 2);
-        v18 = (float)(int64_t)(uint64_t)*(uint32_u *)v17 / (float)(int64_t)(uint64_t)*(uint32_u *)(v17 + 4) - *(float_u *)(v17 + 8);
-        v8 = v18 > v14 ? v16 : v8;
-        v13 = (uint32_t)v13 + 1;
-        v14 = f32_max_x86(v18, v14);
-        v15 = v15 - 1;
-    } while (v15 != 0);
-    return v8;
+        v17 = (uint32_t)(v14 + v4) % v3;
+        v18 = a2 + ((uint64_t)(v17 * 3) << 2);
+        v19 = (float)(int64_t)(uint64_t)*(uint32_u *)v18 / (float)(int64_t)(uint64_t)*(uint32_u *)(v18 + 4) - *(float_u *)(v18 + 8);
+        v9 = v19 > v15 ? v17 : v9;
+        v14 = (uint32_t)v14 + 1;
+        v15 = f32_max_x86(v19, v15);
+        v16 = v16 - 1;
+    } while (v16 != 0);
+    return v9;
 }

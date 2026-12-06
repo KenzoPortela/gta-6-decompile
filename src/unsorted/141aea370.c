@@ -8,15 +8,15 @@
 #include "unsorted/142f828a0.h"
 #include "unsorted/143041730.h"
 
-void sub_141aea370(struct s_141aea370_0 *a1, struct s_141aea370_1 *a2, uint8_t a3)
+struct s_141aea370_16 *sub_141aea370(struct s_141aea370_0 *a1, struct s_141aea370_1 *a2, uint8_t a3)
 {
     uint32_t v1, v4, v5, v9, v10;
     uint64_t v2;
-    struct s_141aea370_33 *v3;
+    struct s_141aea370_32 *v3;
     void *v6;
     uint8_t v7;
-    struct s_141aea370_34 *v8;
-    struct s_141aea370_32 *v11;
+    struct s_141aea370_33 *v8;
+    struct s_141aea370_16 *v11;
 
     v1 = a1->f0x2984_32;
     v2 = (uint64_t)v1 & 0x1ffff;
@@ -48,9 +48,9 @@ void sub_141aea370(struct s_141aea370_0 *a1, struct s_141aea370_1 *a2, uint8_t a
         v10 = 0x1ffff;
     }
     a1->f0x2984_32 = v10;
-    v11 = (struct s_141aea370_32 *)sub_141aea490(a1->f0x80_64);
+    v11 = (struct s_141aea370_16 *)sub_141aea490(a1->f0x80_64);
     if (v11 != NULL) {
         v11->f0x14_8 = v11->f0x14_8 | 0x80;
     }
-    return;
+    return v11;
 }

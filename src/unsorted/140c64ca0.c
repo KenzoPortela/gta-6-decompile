@@ -11,10 +11,10 @@ void sub_140c64ca0(struct s_140c64ca0_0 *a1, uint32_t a2, uint128_t a3, uint8_t 
 {
     float v1;
     uint8_t v2, v3, v4, v8, v9, v10;
-    uint32_t v5, v7, v12, v14;
+    uint32_t v5, v7, v12, v13;
     struct s_140c64ca0_32 *v6;
     struct s_140c64ca0_33 *v11;
-    uint64_t v13;
+    uint64_t v14;
     uint64_t local_60;
 
     v1 = as_f32(a5);
@@ -50,27 +50,28 @@ void sub_140c64ca0(struct s_140c64ca0_0 *a1, uint32_t a2, uint128_t a3, uint8_t 
         sub_140c7f440(a1, &local_60, v12, 0);
         v11 = (struct s_140c64ca0_33 *)local_60;
         if (v11 == NULL) {
-            sub_143136b80(a1, v12); return;
+            v13 = v12;
+            sub_143136b80(a1, v13); return;
         }
-        v13 = ((uint32_t)v4 << 6) | (v11->f0x68_64 & 0xffffffffffffffbf);
-        v11->f0x68_64 = v13;
-        v14 = v12;
+        v14 = ((uint32_t)v4 << 6) | (v11->f0x68_64 & 0xffffffffffffffbf);
+        v11->f0x68_64 = v14;
+        v13 = v12;
     } else {
-        v13 = v11->f0x68_64;
-        v14 = a2;
+        v14 = v11->f0x68_64;
+        v13 = a2;
     }
-    if (((uint32_t)v13 & (((uint32_t)(v2 ^ 1) << 19) + 0x80000)) == 0) {
+    if (((uint32_t)v14 & (((uint32_t)(v2 ^ 1) << 19) + 0x80000)) == 0) {
         sub_1403b6ea0(v11, a3, v2);
-        v13 = v11->f0x68_64;
+        v14 = v11->f0x68_64;
     } else if ((uint8_t)sub_1403c3490(v11, a3, v2) != 0) {
         sub_1403b6ea0(v11, a3, v2);
-        v13 = v11->f0x68_64;
+        v14 = v11->f0x68_64;
     }
     v11->f0x58_32 = ~(uint128_t)(uint32_t)-(int32_t)(v1 < 0.0f) & (uint128_t)as_u32(f32_min_x86(v11->f0x50_f32, v1));
-    v11->f0x68_64 = v13 | 0x10;
+    v11->f0x68_64 = v14 | 0x10;
     if (a4 == 0) {
-        sub_143136b80(a1, v14); return;
+        sub_143136b80(a1, v13); return;
     }
-    v11->f0x68_64 = v13 | 0x18;
-    sub_143136b80(a1, v14); return;
+    v11->f0x68_64 = v14 | 0x18;
+    sub_143136b80(a1, v13); return;
 }

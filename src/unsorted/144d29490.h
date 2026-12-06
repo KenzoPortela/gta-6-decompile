@@ -133,12 +133,12 @@ struct s_144d29620_2;
 struct s_144d296a0_2;
 struct s_144d296c0_2;
 
-void sub_144d29490(struct s_1445fb770_0 *a1, void *a2);
+uint64_t sub_144d29490(struct s_1445fb770_0 *a1, void *a2);
 void sub_144d294a0(struct s_1445fb830_0 *a1, void *a2);
 void sub_144d294b0(struct s_144d294b0_0 *a1);
 void sub_144d29520(struct s_144d29520_0 *a1);
-void sub_144d29590(uint64_t a1, struct s_144d29590_1 *a2, struct s_144d29590_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
-void sub_144d29620(uint64_t a1, struct s_144d29620_1 *a2, struct s_144d29620_2 *a3, uint64_t a4);
+uint64_t sub_144d29590(uint64_t a1, struct s_144d29590_1 *a2, struct s_144d29590_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
+uint64_t sub_144d29620(uint64_t a1, struct s_144d29620_1 *a2, struct s_144d29620_2 *a3, uint64_t a4);
 void sub_144d296a0(uint64_t a1, uint64_t a2, struct s_144d296a0_2 *a3);
 void sub_144d296c0(uint64_t a1, uint64_t a2, struct s_144d296c0_2 *a3);
 

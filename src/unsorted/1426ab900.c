@@ -4,31 +4,35 @@
 #include "unsorted/140be7770.h"
 #include "unsorted/141331fb0.h"
 
-void sub_1426ab900(struct s_1426ab900_0 *a1)
+int32_t sub_1426ab900(struct s_1426ab900_0 *a1)
 {
-    int32_t v1, v3;
-    int64_t v2;
-    void *v4;
-    v256_t v5, v6;
+    int32_t v1;
+    uint32_t v2;
+    void *v3, *v5;
+    int64_t v4;
+    v256_t v6, v7;
 
     v1 = a1->f0x28c_32;
-    if (v1 >= 1) {
-        v2 = 0;
-        v3 = v1;
+    if (v1 < 1) {
+        v2 = v1;
+    } else {
+        v3 = (void *)a1 + 8;
+        v4 = 0;
+        v2 = v1;
         do {
-            v4 = *(ptr_u *)((void *)a1 + 8 + ((uint32_t)*(uint16_u *)((void *)a1 + (v2 << 1) + 588) << 4) + 8);
-            if (v4 != NULL) {
-                VCALL(v4, 0)(v4, 1);
-                v3 = a1->f0x28c_32;
+            v5 = *(ptr_u *)(v3 + ((uint32_t)*(uint16_u *)((void *)a1 + (v4 << 1) + 588) << 4) + 8);
+            if (v5 != NULL) {
+                VCALL(v5, 0)(v5, 1);
+                v2 = a1->f0x28c_32;
             }
-            v2 = v2 + 1;
-        } while (v2 < v3);
+            v4 = v4 + 1;
+        } while (v4 < (int32_t)v2);
     }
-    v5 = *(v256_t *)&g_14615c000;
-    v6 = *(v256_t *)&g_146161720;
+    v6 = *(v256_t *)&g_14615c000;
+    v7 = *(v256_t *)&g_146161720;
     a1->f0x28c_32 = 0;
-    *(v256_u *)((void *)a1 + 520) = v5;
-    *(v256_u *)((void *)a1 + 552) = v6;
+    *(v256_u *)((void *)a1 + 520) = v6;
+    *(v256_u *)((void *)a1 + 552) = v7;
     a1->f0x248_16 = 32;
-    return;
+    return v2;
 }

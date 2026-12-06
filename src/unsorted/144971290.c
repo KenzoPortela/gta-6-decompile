@@ -14,11 +14,12 @@ int32_t sub_144971290(void *a1, uint8_t a2)
     return v1;
 }
 
-void sub_1449712b0(struct s_1449712b0_0 *a1)
+int32_t sub_1449712b0(struct s_1449712b0_0 *a1)
 {
-    uint64_t v1, v3, v4, v6;
+    uint64_t v1, v3, v4;
     struct s_1449712b0_32 *v2;
     struct s_1449712b0_34 *v5;
+    int64_t v6;
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce178;
@@ -35,5 +36,5 @@ void sub_1449712b0(struct s_1449712b0_0 *a1)
     v5 = *(ptr_u *)*(uint64_u *)(v2->f0x10_64 + 0x3b30);
     v6 = sub_144971290(v5->f0x68_64, v5->f0x7c_8);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v6;
-    return;
+    return v6;
 }

@@ -4,14 +4,14 @@
 #include "unsorted/14011f640.h"
 #include "unsorted/1443a45a0.h"
 
-void class_146195020::vf2()
+uint64_t class_146195020::vf2()
 {
-    ((struct class_1465f43a0 *)((struct class_1465f43a0 *)this))->vf2(); return;
+    return ((struct class_1465f43a0 *)((struct class_1465f43a0 *)this))->vf2();
 }
 
-void class_1465f43a0::vf2()
+uint64_t class_1465f43a0::vf2()
 {
-    uint64_t v1;
+    uint64_t v1, v5;
     uint128_t v2, v4;
     float v3;
     uint64_t local_20;
@@ -27,7 +27,8 @@ void class_1465f43a0::vf2()
     ((fn_t)v1)(&local_20);
     this->f0x8_64 = local_20;
     ((fn_t)v1)(&local_20);
-    this->f0x220_64 = local_20;
+    v5 = local_20;
+    this->f0x220_64 = v5;
     this->f0x230_32 = 0;
-    return;
+    return v5;
 }

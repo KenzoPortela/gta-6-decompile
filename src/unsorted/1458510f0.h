@@ -17,7 +17,7 @@ extern "C" {
 struct class_146698380;
 struct class_14669a4c0;
 
-float sub_1458510f0(struct class_146698380 *a1, struct class_14669a4c0 *a2, void *a3);
+void sub_1458510f0(struct class_146698380 *a1, struct class_14669a4c0 *a2, void *a3);
 
 #ifdef __cplusplus
 }

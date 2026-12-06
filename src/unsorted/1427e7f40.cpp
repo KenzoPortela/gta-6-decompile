@@ -49,7 +49,7 @@ void sub_1427e8010(void)
 
 struct class_14659e650 *sub_1427e8050(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146917348));
+    return *(ptr_u *)&g_146917348;
 }
 
 void sub_1427e8060(uint64_t a1, struct class_1462ed470 *a2)

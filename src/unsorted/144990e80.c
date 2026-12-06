@@ -48,7 +48,7 @@ void sub_144990e80(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t 
         } while ((int64_t)v5 > 0);
         if ((uint64_t)v6 != (uint64_t)v4 + ((uint32_t)v3 << 4) && v6->f0x0_32 == 0x62ed4771) {
             v10 = (struct s_144990e80_34 *)v6->f0x8_64;
-            if ((uint8_t)VCALL(v10, 5)(v10, 0xf95606c1, v5, v7)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 5))(v10, 0xf95606c1, v5, v7)   != 0) {
                 sub_143678080(v10, local_80, 7);
             }
         }
@@ -76,7 +76,7 @@ void sub_144990e80(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t 
         } while ((int64_t)v14 > 0);
         if ((uint64_t)v15 != (uint64_t)v13 + ((uint32_t)v12 << 4) && v15->f0x0_32 == 0x563e2095) {
             v19 = (struct s_144990e80_37 *)v15->f0x8_64;
-            if ((uint8_t)VCALL(v19, 5)(v19, 0xff84c429, v14, v16)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v19, 5))(v19, 0xff84c429, v14, v16)   != 0) {
                 sub_143674be0(v19, local_80, 7);
             }
         }
@@ -106,7 +106,7 @@ void sub_144990e80(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t 
     } while ((int64_t)v23 > 0);
     if ((uint64_t)v24 != (uint64_t)v22 + ((uint32_t)v21 << 4) && v24->f0x0_32 == 0x115c470) {
         v28 = (struct s_144990e80_40 *)v24->f0x8_64;
-        if ((uint8_t)VCALL(v28, 5)(v28, 0x5af7e6ca, v23, v25)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v28, 5))(v28, 0x5af7e6ca, v23, v25)   != 0) {
             sub_143676a80(v28, local_80, 7);
         }
     }

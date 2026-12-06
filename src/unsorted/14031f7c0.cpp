@@ -29,7 +29,7 @@ int8_t sub_14031f820(struct s_14031f820_0 *a1)
 {
     uint8_t v1;
 
-    if (__builtin_expect(!!(a1 != NULL), 0)) {
+    if (a1 != NULL) {
         v1 = a1->f0x10_32 == 2;
     } else {
         v1 = 1;

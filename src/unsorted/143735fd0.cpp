@@ -5,7 +5,7 @@
 #include "unsorted/143735f40.h"
 #include "unsorted/144dc06e0.h"
 
-void *class_1464ee100::vf14(void *a2, struct s_140096f50_48 *a3)
+void *class_1464ee100::vf14(void *a2, struct s_140096f50_44 *a3)
 {
     uint64_t v1;
     void *v2;

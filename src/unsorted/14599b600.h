@@ -28,7 +28,7 @@ uint64_t sub_14599b770(uint32_t a1, void *a2);
 int8_t sub_14599b790(struct s_14599b7b0_0 *a1, uint64_t a2);
 int32_t sub_14599b7b0(struct s_14599b7b0_0 *a1, uint64_t a2);
 int8_t sub_14599b800(struct s_14599b800_0 *a1, uint64_t a2);
-void sub_14599b830(struct s_14599b830_0 *a1, uint64_t a2);
+int16_t sub_14599b830(struct s_14599b830_0 *a1, uint64_t a2);
 int8_t sub_14599b890(uint32_t a1, void *a2);
 
 #ifdef __cplusplus

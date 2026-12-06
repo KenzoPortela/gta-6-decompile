@@ -37,7 +37,7 @@ void sub_141ff41a0(struct s_141ff41a0_0 *a1, uint128_t a2)
         v6 = (uint8_t)sub_140066b50(v4, 0x2672741b) | (uint8_t)v5;
         sub_14025cea0(a1->f0x280_64, 0x815f125c, v6);
         if (v6 == 1) {
-            v7 = ((int32_t (*)(FD_ANYARGS))sub_1402648b0)(v4, 0xc303d231,   &v8);
+            v7 = sub_1402648b0(v4, 0xc303d231,   &v8);
             sub_14042fa70(a1->f0x280_64, 0xbb0c5d24, insert128(v8, as_u32((float)(int32_t)v7), 0, 32));
             sub_14013fb30(v4, &local_3c, 0x739c90e9);
             sub_140210950(a1->f0x280_64, 0xf881325, local_3c); return;

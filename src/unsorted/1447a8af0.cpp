@@ -5,7 +5,7 @@
 #include "unsorted/1407e0090.h"
 #include "unsorted/144f97130.h"
 
-void sub_1447a8af0(void)
+struct class_14667a400 *sub_1447a8af0(void)
 {
     struct class_14667a400 *v1;
 
@@ -13,5 +13,5 @@ void sub_1447a8af0(void)
     if (v1 != NULL) {
         ((struct class_14667a400 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }

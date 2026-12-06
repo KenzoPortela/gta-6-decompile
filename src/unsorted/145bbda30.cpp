@@ -25,7 +25,7 @@ void sub_145bbda30(void)
     *(uint64_u *)&g_14ab444b8 = 0xffffffff00000000;
     *(uint32_u *)&g_14ab444c8 = 0;
     *(uint64_u *)&g_14ab444d4 = 1000;
-    *(uint64_u *)(((char *)((void *)&g_14ab444d4)) + 8) = 0xffffffff;
+    *(uint64_u *)((void *)&g_14ab444d4 + 8) = 0xffffffff;
     sub_1408490d0(&g_14ab444e0);
     *(uint32_u *)&g_14ab444f8 = 0;
     *(uint128_u *)&g_14ab444e8 = 0;
@@ -40,7 +40,7 @@ void sub_145bbda30(void)
 
 void sub_145bbdb00(void)
 {
-    ((struct class_1461cf6b0 *)((struct class_1461cf6b0 *)&g_14ab44380))->ctor(((void *)("TextMetaDataStore")), 111);
+    ((struct class_1461cf6b0 *)((struct class_1461cf6b0 *)&g_14ab44380))->ctor("TextMetaDataStore", 111);
     *(ptr_u *)&g_14ab44380 = (void *)&g_1461cf6b0;
     return;
 }

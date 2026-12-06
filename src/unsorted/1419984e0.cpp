@@ -13,27 +13,28 @@
 #include "unsorted/1422e4180.h"
 #include "unsorted/1457e5680.h"
 
-void sub_1419984e0(struct s_140593f40_0 *a1)
+uint64_t sub_1419984e0(struct s_140593f40_0 *a1)
 {
-    void *v1;
+    uint64_t v1;
     uint32_t v2;
     uint64_t local_48;
     uint8_t local_40[32];
     uint8_t local_20[16];
 
     sub_141998570(local_40);
-    v1 = (void *)sub_140593f40(a1, local_40);
-    if (v1 != NULL) {
+    v1 = sub_140593f40(a1, local_40);
+    if (v1 != 0) {
         v2 = *(uint32_u *)(sub_141833c10(v1) + 8);
-        if ((uint8_t)sub_140006170(v2) != 0) {
+        v1 = sub_140006170(v2);
+        if ((uint8_t)v1 != 0) {
             ((struct class_14630dbb0 *)((struct class_14630dbb0 *)local_20))->ctor(1);
             *(ptr_u *)local_40 = &local_48;
             *(ptr_u *)&local_40[8] = (void *)sub_1422e44a0;
             *(ptr_u *)&local_40[16] = (void *)sub_1401167b0;
             local_48 = (uint64_t)local_20;
             *(ptr_u *)&local_40[24] = (void *)sub_140004380;
-            sub_14195c340(a1, ((uint64_t)(local_40)));
+            v1 = sub_14195c340(a1, local_40);
         }
     }
-    return;
+    return v1;
 }

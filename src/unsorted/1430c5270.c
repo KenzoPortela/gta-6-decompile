@@ -8,11 +8,12 @@ struct s_1430c5270_0 *sub_1430c5270(struct s_1430c5270_0 *a1)
 {
     struct s_1430c5270_32 *v1;
     int32_t v2, v3, v6;
-    uint32_t v4, v5, v8, v10, v19, v20, v21;
+    uint32_t v4, v5, v8, v10, v20, v21, v22;
     uint64_t v7, v9, v14;
     int64_t v11, v12;
     float v13, v16, v17, v18;
     void *v15;
+    bool v19;
 
     v1 = (struct s_1430c5270_32 *)a1->f0x0_64;
     v2 = a1->f0x8_32;
@@ -43,7 +44,8 @@ struct s_1430c5270_0 *sub_1430c5270(struct s_1430c5270_0 *a1)
                     v16 = a1->f0x20_f32;
                     v17 = *(float_u *)(v15 + 72);
                     v18 = *(float_u *)(v15 + 76);
-                    if (f32_lessgreater(v13, 1.0f) || f32_unordered(v13, 1.0f) || v16 != 0.0f) {
+                    v19 = f32_unordered(v13, 1.0f);
+                    if (f32_lessgreater(v13, 1.0f) || v19 || v16 != 0.0f) {
                         if (!(v18 >= v17)) {
                             if (!(v13 >= v16)) {
                                 if (v17 > v13 && ((uint8_t)((uint32_t)v_fcmp_uge32x4(0x3f800000, (uint128_t)as_u32(v16)) & (uint32_t)v_fcmp_uge32x4(0x3f800000, (uint128_t)as_u32(v17))) & 1) == 0 && v16 > v18) {
@@ -62,11 +64,11 @@ struct s_1430c5270_0 *sub_1430c5270(struct s_1430c5270_0 *a1)
                     }
                 }
             L_b15:
-                v19 = a1->f0x28_32;
-                if (v19 != 0 && *(uint32_u *)(v15 + 64) != v19) goto continue_b19;
-                v20 = a1->f0x2c_32;
-                if (v20 != 0) {
-                    if (sub_144d9e2f0(v15, v20) == 0) goto continue_b19;
+                v20 = a1->f0x28_32;
+                if (v20 != 0 && *(uint32_u *)(v15 + 64) != v20) goto continue_b19;
+                v21 = a1->f0x2c_32;
+                if (v21 != 0) {
+                    if (sub_144d9e2f0(v15, v21) == 0) goto continue_b19;
                 }
                 v8 = v5 | v10;
                 goto L_b35;
@@ -76,9 +78,9 @@ struct s_1430c5270_0 *sub_1430c5270(struct s_1430c5270_0 *a1)
                 goto L_b35;
             }
         continue_b19:
-            v21 = (uint32_t)v7 + 1;
-            v7 = v21;
-        } while ((uint32_t)v3 != v21);
+            v22 = (uint32_t)v7 + 1;
+            v7 = v22;
+        } while ((uint32_t)v3 != v22);
         v7 = (uint32_t)v3;
         v8 = v5;
     }

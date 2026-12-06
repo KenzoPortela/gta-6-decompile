@@ -161,7 +161,7 @@ float sub_141885900(uint32_t a1, uint16_t a2)
             return 0.0f;
         }
     }
-    v5 = (uint32_t)VCALL(v3, 11)(v3);
+    v5 = ((uint32_t (*)(FD_ANYARGS))VCALL(v3, 11))(v3);
     if (v5 == 0) {
         v6 = 0;
         return as_f32((uint32_t)v6) / (float)(int64_t)(uint64_t)v5;

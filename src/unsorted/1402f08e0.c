@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/1402f08e0.h"
 
-uint64_t sub_1402f08e0(void *a1, uint32_t a2)
+void sub_1402f08e0(void *a1, uint32_t a2)
 {
     *(uint32_u *)a1 = a2 == 1 ? (uint32_t)0x92adc53f : 0xa0f05469;
-    return 0x92adc53f;
+    return;
 }

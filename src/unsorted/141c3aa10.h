@@ -65,8 +65,8 @@ struct s_141c3ab60_0;
 struct s_141c3ab60_2;
 
 int8_t sub_141c3aa10(uint32_t a1, struct s_141c3aa10_1 *a2);
-float sub_141c3aae0(struct s_141c3aae0_0 *a1, struct s_141c3aae0_1 *a2);
-float sub_141c3ab60(struct s_141c3ab60_0 *a1, void *a2, struct s_141c3ab60_2 *a3);
+void sub_141c3aae0(struct s_141c3aae0_0 *a1, struct s_141c3aae0_1 *a2);
+void sub_141c3ab60(struct s_141c3ab60_0 *a1, void *a2, struct s_141c3ab60_2 *a3);
 
 #ifdef __cplusplus
 }

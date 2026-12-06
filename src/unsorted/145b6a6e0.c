@@ -51,10 +51,10 @@ void sub_145b6a6e0(void *a1, uint32_t a2)
     sub_145b6a790(); return;
 }
 
-void sub_145b6a790(void)
+int32_t sub_145b6a790(void)
 {
     sub_144ec8b40();
-    sub_145b6a810(sub_140c1a840()); return;
+    return sub_145b6a810(sub_140c1a840());
 }
 
 int32_t sub_145b6a7b0(void *a1)
@@ -72,11 +72,11 @@ void sub_145b6a7e0(struct s_145b6a7e0_0 *a1)
     return;
 }
 
-void sub_145b6a810(struct s_145b6a810_0 *a1)
+int32_t sub_145b6a810(struct s_145b6a810_0 *a1)
 {
-    uint32_t v1;
-    void *v2, *v3, *v6;
-    uint64_t v4, v5;
+    uint32_t v1, v6;
+    void *v2, *v3, *v7;
+    uint64_t v4, v5, v8;
 
     v1 = a1->f0x484_32;
     if (v1 != 0) {
@@ -89,20 +89,22 @@ void sub_145b6a810(struct s_145b6a810_0 *a1)
             v4 = v4 - 8;
         }
         if ((uint32_t)(~((uint64_t)v3 - (uint64_t)v2) >> 3) != 0) {
-            return;
+            return (uint64_t)v1;
         }
     }
 L_b1:
     if (v1 != a1->f0x480_32) {
         v5 = v1;
     } else {
-        sub_145842440((void *)a1 + 1152, (v1 > 1 ? v1 >> 1 : 1) + v1);
+        v6 = v1 >> 1;
+        sub_145842440((void *)a1 + 1152, (v1 > 1 ? v6 : 1) + v1, (uint8_t)v6);
         v5 = a1->f0x484_32;
     }
-    v6 = (void *)a1->f0x488_64;
+    v7 = (void *)a1->f0x488_64;
+    v8 = (uint32_t)v5;
     a1->f0x484_32 = v5 + 1;
-    *(ptr_u *)(v6 + ((uint64_t)(uint32_t)v5 << 3)) = (void *)&g_146bc8ca8;
-    return;
+    *(ptr_u *)(v7 + (v8 << 3)) = (void *)&g_146bc8ca8;
+    return v8;
 }
 
 void sub_145b6a8b0(struct s_145b6a8b0_0 *a1, uint32_t a2)
@@ -159,7 +161,7 @@ void sub_145b6a9a0(void)
         *(uint8_t *)&g_147bc6816 = (uint8_t)sub_144f28cd0(v3, v2, 0xa79c2e3);
         *(uint8_t *)&g_147bc6817 = (uint8_t)sub_144f28cd0(v3, v2, 0x9f9482c1);
         *(uint8_t *)&g_147bc6818 = (uint8_t)sub_144f28cd0(v3, v2, 0x533efd04);
-        *(uint16_u *)&g_147bc6820 = (uint16_t)sub_1408e8930(0x3963dcf7, 3);
+        *(uint16_u *)&g_147bc6820 = (uint16_t)sub_1408e8930(0x3963dcf7, 3, 4);
         *(uint16_u *)&g_147bc681a = (uint16_t)sub_1408e8930(0x223af47f, 0);
         *(uint16_u *)&g_147bc681c = (uint16_t)sub_1408e8930(0x8d13681c, 0);
         *(uint16_u *)&g_147bc681e = (uint16_t)sub_1408e8930(0x2130362c, 0);

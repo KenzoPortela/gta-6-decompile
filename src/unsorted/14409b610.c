@@ -7,7 +7,7 @@
 #include "unsorted/14409b8e0.h"
 #include "unsorted/14409b920.h"
 
-void sub_14409b610(struct s_14409b610_0 *a1, struct s_14409b610_1 *a2)
+int32_t sub_14409b610(struct s_14409b610_0 *a1, struct s_14409b610_1 *a2)
 {
     uint32_t v1, v3, v5, v8;
     struct s_14409b610_32 *v2;
@@ -23,7 +23,7 @@ void sub_14409b610(struct s_14409b610_0 *a1, struct s_14409b610_1 *a2)
         v2 = (void *)v2 + ((uint64_t)(v3 >> 13) << 2) + 8;
     }
     if (!((v3 >> 12) & 1)) {
-        return;
+        return v3;
     }
     v4 = (void *)v2 + ((uint64_t)(v3 & 0x1f) << 2) + ((uint64_t)((v3 >> 5) & 0x3f) << 2) + 8;
     do {
@@ -41,5 +41,5 @@ void sub_14409b610(struct s_14409b610_0 *a1, struct s_14409b610_1 *a2)
         v8 = v4->f0x4_32;
         v4 = (void *)v4 + ((uint64_t)(v8 >> 13) << 2) + 8;
     } while (v8 > 8191);
-    return;
+    return v8;
 }

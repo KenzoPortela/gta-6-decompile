@@ -19,21 +19,21 @@ void sub_1418ab6e0(struct s_1418ab6e0_0 *a1, struct s_1418ab740_0 *a2, uint64_t 
     }
     switch ((uint64_t)v2) {
     case 0: case 1: case 6: case 7:
-        sub_1418ab740(a2, a3 + v1->f0x10_64, 4); return;
+        sub_1418ab740(a2, a3 + v1->f0x10_64, 4, 124); return;
     case 2: case 3: case 4:
         break;
     case 5:
-        sub_1418ab740(a2, a3 + v1->f0x10_64, 3); return;
+        sub_1418ab740(a2, a3 + v1->f0x10_64, 3, 124); return;
     default:
         __unreachable();
     }
     __trap("bp");
 }
 
-void sub_1418ab740(struct s_1418ab740_0 *a1, void *a2, uint32_t a3)
+uint64_t sub_1418ab740(struct s_1418ab740_0 *a1, void *a2, uint32_t a3)
 {
     uint32_t v1;
 
     v1 = a1->f0x4_32;
-    memcpy(a2, (v1 >> 11) & 1 ? (uint64_t)a1 + ((uint64_t)(v1 & 0x1f) << 2) + ((uint64_t)((v1 >> 5) & 0x3f) << 2) + 12 : 0, (uint64_t)a3 << 4); return;
+    return memcpy(a2, (v1 >> 11) & 1 ? (uint64_t)a1 + ((uint64_t)(v1 & 0x1f) << 2) + ((uint64_t)((v1 >> 5) & 0x3f) << 2) + 12 : 0, (uint64_t)a3 << 4);
 }

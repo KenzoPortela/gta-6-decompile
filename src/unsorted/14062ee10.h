@@ -44,9 +44,9 @@ extern const uint8_t g_146675460[];
 extern const uint8_t g_146675520[];
 extern const uint8_t g_146675580[];
 
-void sub_14062ee10(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4);
-void sub_14062ee60(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4);
-void sub_14062eef0(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4);
+struct class_146675460 *sub_14062ee10(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4);
+struct class_146675520 *sub_14062ee60(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4);
+struct class_146675580 *sub_14062eef0(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4);
 
 #ifdef __cplusplus
 }

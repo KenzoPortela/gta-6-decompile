@@ -21,8 +21,7 @@ void sub_14258db70(struct s_14258db70_0 *a1)
     v1 = (struct s_14006aed0_1 *)a1->f0x78_64;
     v2 = (struct s_14258db70_33 *)a1->f0x80_64;
     if (a1->f0x68_32 != 0) {
-        v3 = a1->f0x68_32;
-        a1->f0x68_32 = v3 + 0x80000000;
+        v3 = atomic_add32((uint64_t)&a1->f0x68_32, 0x80000000);
         if (v3 != 0) {
             sub_1401784d0(a1->f0x70_64);
         }

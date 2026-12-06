@@ -51,11 +51,11 @@ void sub_144963540(void *a1, struct s_144963540_1 *a2, uint32_t a3, void *a4, ui
     if (a3 == -1) {
         v8 = (void *)a2->f0x10_64;
         v9 = *(ptr_u *)VCALL(v8, 26)(v8);
-        if ((uint8_t)VCALL(v8, 8)(v8)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 8))(v8)   == 0) {
             return;
         }
         v10 = 0;
-        for (;;) {
+        do {
             v11 = (struct s_1443651b0_1 *)(uint64_t)(uint32_t)v10;
             VCALL(v8, 9)(v8, local_160, v11);
             v12 = *(ptr_u *)&local_160[8];
@@ -78,12 +78,8 @@ void sub_144963540(void *a1, struct s_144963540_1 *a2, uint32_t a3, void *a4, ui
             }
         continue_b11:
             v17 = (uint8_t)v10 + 1;
-            if (v17 < (uint8_t)VCALL(v8, 8)(v8, v11)) {
-                v10 = (v10 & 0xffffffffffffff00) | v17;
-            } else {
-                break;
-            }
-        }
+            v10 = (v10 & 0xffffffffffffff00) | v17;
+        } while (v17 < ((uint8_t (*)(FD_ANYARGS))VCALL(v8, 8))(v8, v11));
     } else {
         v18 = (void *)a2->f0x10_64;
         VCALL(v18, 9)(v18, local_160, a3);

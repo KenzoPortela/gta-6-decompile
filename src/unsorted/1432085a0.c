@@ -49,16 +49,18 @@ int32_t sub_1432085a0(struct s_1432085a0_0 *a1, struct s_1432085a0_1 *a2)
 int8_t sub_143208660(struct s_143208660_0 *a1, struct class_146412310 *a2)
 {
     struct s_143208660_32 *v1;
-    uint64_t v2, v4;
+    uint64_t v2, v5;
     uint32_t v3;
+    bool v4;
 
     v1 = (struct s_143208660_32 *)sub_144f3a1d0(a1->f0x9c_32);
     if (v1 != NULL) {
         v2 = sub_1432085a0(a1, a2);
         v3 = v1->f0x17e8_32;
-        if ((((uint32_t)v2 ^ 1) | ~v3) == 0 || ((v3 ^ 1) | (uint32_t)v2) == 0) {
-            v4 = sub_140e175c0(a1);
-            return (uint8_t)v4 ^ 1;
+        v4 = ((v3 ^ 1) | (uint32_t)v2) == 0;
+        if ((((uint32_t)v2 ^ 1) | ~v3) == 0 || v4) {
+            v5 = sub_140e175c0(a1);
+            return (uint8_t)v5 ^ 1;
         }
     }
     return 0;

@@ -4,7 +4,7 @@
 #include "unsorted/1400fb700.h"
 #include "unsorted/145122bd0.h"
 
-void class_14650f240::class_146543760__vf31_off1()
+int32_t class_14650f240::class_146543760__vf31_off1()
 {
-    sub_145123fd0(((void *)(this->f0x30_64))); return;
+    return sub_145123fd0(this->f0x30_64);
 }

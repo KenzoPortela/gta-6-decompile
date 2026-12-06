@@ -22,13 +22,16 @@ void *sub_145cee440(struct s_145cee440_0 *a1)
         v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
         if (v3 != NULL) {
             v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
-            if (((v4 >> 17) & 0x3ff) == v1 >> 22 && (v5 = v3->f0x30_32, (v4 & v5) == v5) && v3->f0x0_64 != 0) goto L_145cee4a4;
+            if (((v4 >> 17) & 0x3ff) == v1 >> 22) {
+                v5 = v3->f0x30_32;
+                if ((v4 & v5) == v5 && v3->f0x0_64 != 0) goto L_b5;
+            }
         }
     }
     if (a1->f0x60_32 == -1) {
         return NULL;
     }
-L_145cee4a4:
+L_b5:
     if ((a1->f0x64_32 != -1 || a1->f0x58_64 != -1) && a1->f0x130_16 != 0xffff) {
         sub_145316770(sub_144eae720((void *)a1 + 32), local_20);
         v6 = (void *)sub_140c4d430(local_20);

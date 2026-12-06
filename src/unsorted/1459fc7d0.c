@@ -20,7 +20,7 @@ int32_t sub_1459fc7d0(struct class_14666e300 *a1)
         if (v2 == NULL || (v2->f0x10_8 & 0x20) == 0 || v2->f0x898_64 == 0) {
             v3 = 10;
         } else {
-            v3 = ((uint64_t)((uint8_t)sub_14501bf10(v2) ^ 1) << 1) + 2;
+            v3 = ((uint64_t)((uint8_t)sub_14501bf10(v2, 10)   ^ 1) << 1) + 2;
         }
         sub_14546c910(a1, v3);
         v1 = 0;

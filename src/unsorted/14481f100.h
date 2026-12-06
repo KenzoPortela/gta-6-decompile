@@ -44,7 +44,7 @@ extern uint8_t g_149e4fc60[];
 
 void sub_14481f170(struct class_14667fee0 *a1);
 uint64_t class_14667fee0__vf1(void);
-void class_14667fee0__vf11(uint64_t a1, struct s_144818ee0_0 *a2);
+int32_t class_14667fee0__vf11(uint64_t a1, struct s_144818ee0_0 *a2);
 int32_t sub_144820690(struct s_144820690_0 *a1);
 int32_t sub_144820700(struct s_144820700_0 *a1);
 

@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/14044cb70.h"
 
-void class_1463bbf80::vf95()
+int32_t class_1463bbf80::vf95()
 {
     uint32_t v1;
 
@@ -16,5 +16,5 @@ void class_1463bbf80::vf95()
             this->f0x154_8 = 1;
         }
     }
-    return;
+    return v1;
 }

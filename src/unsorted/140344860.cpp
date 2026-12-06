@@ -20,25 +20,25 @@ void sub_140344890(struct class_1466759b0 *a1)
     ((struct class_146675860 *)((struct class_146675860 *)a1))->dtor(); return;
 }
 
-void class_1466759b0::vf1()
+uint64_t class_1466759b0::vf1()
 {
-    sub_1403448c0(((struct s_1403448c0_0 *)(this->f0x20_64)), this); return;
+    return sub_1403448c0(((struct s_1403448c0_0 *)(this->f0x20_64)), this);
 }
 
-void sub_1403448c0(struct s_1403448c0_0 *a1, struct class_1466759b0 *a2)
+uint64_t sub_1403448c0(struct s_1403448c0_0 *a1, struct class_1466759b0 *a2)
 {
-    struct s_1403448c0_32 *v1, *v2;
+    struct s_1403448c0_16 *v1, *v2;
     void *v3;
 
-    v1 = (struct s_1403448c0_32 *)a1->f0x6f8_64;
+    v1 = (struct s_1403448c0_16 *)a1->f0x6f8_64;
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    if (__builtin_expect(!!((void *)v1 != a2), 0)) {
+    if ((void *)v1 != a2) {
         for (;;) {
-            v2 = (struct s_1403448c0_32 *)v1->f0x28_64;
-            if (__builtin_expect(!!(v2 == NULL), 0)) {
-                return;
+            v2 = (struct s_1403448c0_16 *)v1->f0x28_64;
+            if (v2 == NULL) {
+                return (uint64_t)v2;
             }
             if ((void *)v2 != a2) {
                 v1 = v2;
@@ -53,5 +53,5 @@ void sub_1403448c0(struct s_1403448c0_0 *a1, struct class_1466759b0 *a2)
     }
     *(uint64_u *)v3 = v1->f0x28_64;
     v1->f0x28_64 = 0;
-    return;
+    return (uint64_t)v1;
 }

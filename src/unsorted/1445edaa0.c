@@ -8,6 +8,7 @@
 #include "unsorted/14052fa30.h"
 #include "unsorted/140b5c9d0.h"
 #include "unsorted/140bd38a0.h"
+#include "unsorted/140d04d10.h"
 #include "unsorted/140d078b0.h"
 #include "unsorted/140ea7550.h"
 #include "unsorted/141125d10.h"
@@ -30,7 +31,7 @@ void sub_1445edac0(void *a1, struct s_1445edac0_1 *a2, struct s_1445edac0_2 *a3)
 {
     uint32_t v1, v25, v27, v28, v39, v43;
     struct s_1445edac0_32 *v2, *v3, *v15, *v18, *v29, *v32, *v45;
-    void *v4, *v8, *v10, *v16, *v19, *v30, *v33, *v37, *v38, *v40, *v41, *v42, *v44;
+    void *v4, *v8, *v10, *v16, *v19, *v30, *v33, *v37, *v38, *v41, *v42;
     uint64_t v5, v7, v17, v20, v31, v34, v35;
     struct s_1445edac0_33 *v6, *v9, *v11, *v13, *v36;
     struct s_1445edac0_35 *v12;
@@ -39,6 +40,8 @@ void sub_1445edac0(void *a1, struct s_1445edac0_1 *a2, struct s_1445edac0_2 *a3)
     struct s_1445edac0_37 *v23;
     struct s_1445edac0_38 *v24;
     struct s_1445edac0_39 *v26;
+    struct class_14663bde0 *v40;
+    struct class_14663bde0 *v44;
     uint64_t local_30;
     uint64_t local_28;
     uint32_t local_1c;
@@ -160,21 +163,19 @@ void sub_1445edac0(void *a1, struct s_1445edac0_1 *a2, struct s_1445edac0_2 *a3)
         v36->f0x18_32 = v36->f0x18_32 + 1;
         v37 = (void *)(local_28 & 0xfffffffffffffffc);
         v38 = v37 + 8;
-        v39 = *(uint32_u *)v38;
-        *(uint32_u *)v38 = v39 - 1;
+        v39 = atomic_add32((uint64_t)v38, 0xffffffff);
         if (v39 == 1) {
             v40 = *(ptr_u *)&g_14abcc310;
-            VCALL(v40, 12)(v40, v37);
+            v40->vt->vf12__purecall(v40, v37);
         }
         v41 = (void *)(local_30 & 0xfffffffffffffffc);
         v42 = v41 + 8;
-        v43 = *(uint32_u *)v42;
-        *(uint32_u *)v42 = v43 - 1;
+        v43 = atomic_add32((uint64_t)v42, 0xffffffff);
         if (v43 != 1) {
             return;
         }
         v44 = *(ptr_u *)&g_14abcc310;
-        VCALL(v44, 12)(v44, v41);
+        v44->vt->vf12__purecall(v44, v41);
         return;
     }
 L_1445edb9b:

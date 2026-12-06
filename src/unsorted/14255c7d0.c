@@ -44,14 +44,16 @@ void sub_14255c7d0(struct s_14255c7d0_0 *a1)
 void sub_14255c870(struct s_14255c870_0 *a1)
 {
     struct s_14255c8d0_0 *v1;
-    uint32_t v2;
-    uint64_t v3;
+    void *v2;
+    uint32_t v3;
+    uint64_t v4;
 
     v1 = (struct s_14255c8d0_0 *)a1->f0xe8_64;
     if (v1 != NULL) {
-        v2 = *(uint32_u *)(sub_145310cd0(*(uint64_u *)(a1->f0x28_64 + 8)) + 156);
-        v3 = sub_144d9f7c0(v2);
-        sub_14255c8d0(v3 == 0 ? (uint64_t)v1 : v3 + 32, (void *)a1 + 200); return;
+        v2 = (void *)a1 + 200;
+        v3 = *(uint32_u *)(sub_145310cd0(*(uint64_u *)(a1->f0x28_64 + 8)) + 156);
+        v4 = sub_144d9f7c0(v3);
+        sub_14255c8d0(v4 == 0 ? (uint64_t)v1 : v4 + 32, v2); return;
     }
     return;
 }

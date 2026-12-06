@@ -24,13 +24,13 @@ void class_1461fb5e0::vf4()
         v1 = this->f0x20_64;
         if (v1 != 0) {
             ((struct class_146300e48 *)((struct class_146300e48 *)local_40))->ctor_5();
-            sub_14505b690(((struct class_1465eac40 *)(local_40)), ((void *)(*(uint64_u *)(this->f0x10_64 + 16))));
-            sub_1400b1370(this, &local_4c, ((void *)(v1)));
+            sub_14505b690(local_40, *(uint64_u *)(this->f0x10_64 + 16));
+            sub_1400b1370(this, &local_4c, v1);
             v2 = local_4c;
             sub_140198500(*(uint64_u *)(*(uint64_u *)&local_40[8] + 40), &local_48);
             v3 = (struct s_141917720_34 *)sub_1407bb7b0(local_48, v2);
             if (v3 != NULL) {
-                sub_1419177c0(v3->f0xc_32, v3->f0x10_64, ((char *)((void *)this)) + 40, __noarg);
+                sub_1419177c0(v3->f0xc_32, v3->f0x10_64, (void *)this + 40, __noarg);
             }
         }
     }

@@ -34,11 +34,8 @@ void class_146343980::vf8()
     ((struct class_1463438f0 *)((struct class_1463438f0 *)this))->vf8(); return;
 }
 
-int8_t sub_1457700f0(struct s_1457700f0_0 *a1, uint8_t a2)
+void sub_1457700f0(struct s_1457700f0_0 *a1, uint8_t a2)
 {
-    uint8_t v1;
-
-    v1 = (a1->f0xcb0_8 & 0xdf) | (a2 << 5);
-    a1->f0xcb0_8 = v1;
-    return v1;
+    a1->f0xcb0_8 = (a1->f0xcb0_8 & 0xdf) | (a2 << 5);
+    return;
 }

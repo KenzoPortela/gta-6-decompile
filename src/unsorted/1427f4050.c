@@ -14,7 +14,7 @@ void sub_1427f4050(void *a1, struct s_1427f4050_1 *a2)
     if (a2 == NULL) {
         return;
     }
-    if ((uint32_t)VCALL(a2, 8)(a2)   != 9) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a2, 8))(a2)   != 9) {
         VCALL(a2, 31)(a2, a1); return;
     }
     v1 = a2->f0x78_32;
@@ -28,7 +28,7 @@ void sub_1427f4050(void *a1, struct s_1427f4050_1 *a2)
         if (v2 >= a2->f0x78_32) goto continue_b8;
         v5 = *(ptr_u *)((void *)a2 + (v2 << 3) + 64);
         if (v5 == NULL) goto continue_b8;
-        if ((uint8_t)VCALL(v5, 31)(v5, a1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 31))(v5, a1)   != 0) {
             v3 = v_fadd32x4(v3, *(uint128_u *)a1);
             v4 = v4 + 1;
         }

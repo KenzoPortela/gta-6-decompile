@@ -26,7 +26,7 @@ uint64_t sub_140b44100(void)
     uint32_t local_10;
 
     v1 = (void *)sub_144e76200();
-    if ((uint8_t)VCALL(v1, 5)(v1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 5))(v1)   != 0) {
         sub_144840090(&local_10);
         v2 = local_10;
         v3 = sub_144dd3550(sub_144ddb100(0), v2, 189);

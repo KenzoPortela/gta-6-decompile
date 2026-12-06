@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/140b43710.h"
 #include "unsorted/140003fc0.h"
-#include "unsorted/1401ea720.h"
 #include "unsorted/1401ef860.h"
 #include "unsorted/142b98300.h"
 #include "unsorted/1455b4e30.h"
@@ -10,11 +9,11 @@
 void sub_140b43710(struct s_140b43710_0 *a1, uint32_t a2, struct s_1401ef860_0 *a3, struct s_1401ef860_0 *a4, uint64_t a5, uint32_t a6, uint64_t a7)
 {
     struct s_140b43710_32 *v1;
-    uint32_t v2, v3, v4, v5, v6, v7, v10, v11, v14, v15, v16, v17, v18;
-    void *v8, *v12;
-    uint128_t v9, v13;
-    uint64_t v19;
-    v256_t v20, v21;
+    uint32_t v2, v3, v4, v5, v6, v7, v8, v11, v12, v15, v17, v18, v19, v20;
+    void *v9, *v13, *v16;
+    uint128_t v10, v14;
+    uint64_t v21;
+    v256_t v22, v23;
     uint8_t local_98[80];
     uint8_t local_40[17];
 
@@ -35,31 +34,33 @@ void sub_140b43710(struct s_140b43710_0 *a1, uint32_t a2, struct s_1401ef860_0 *
     *(uint32_u *)&local_98[60] = v2;
     v4 = a1->f0x0_32;
     if (v4 != 0) {
-        v5 = ((v3 >> 16) ^ v3) * 0x85ebca6b;
-        v6 = ((v5 >> 13) ^ v5) * 0xc2b2ae35;
-        v7 = (v6 >> 16) ^ v6;
-        v8 = (void *)a1->f0x8_64;
-        v9 = (uint8_t)v7 & 0x7f;
-        v10 = v7 >> 7;
+        v5 = v4 - 1;
+        v6 = ((v3 >> 16) ^ v3) * 0x85ebca6b;
+        v7 = ((v6 >> 13) ^ v6) * 0xc2b2ae35;
+        v8 = (v7 >> 16) ^ v7;
+        v9 = (void *)a1->f0x8_64;
+        v10 = (uint8_t)v8 & 0x7f;
+        v11 = v8 >> 7;
         for (;;) {
-            v11 = v10 & (v4 - 1);
-            v12 = v8 + (uint64_t)v11 * 1552;
-            v13 = *(uint128_t *)v12;
-            v14 = movemask8x16(v_eq8x16(v13, v_shuffle8x16(v9, v9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v14 != 0) {
-                v15 = (uint16_t)v14;
+            v12 = v11 & v5;
+            v13 = v9 + (uint64_t)v12 * 1552;
+            v14 = *(uint128_t *)v13;
+            v15 = movemask8x16(v_eq8x16(v14, v_shuffle8x16(v10, v10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
+            if (v15 != 0) {
+                v16 = v13 + 16;
+                v17 = (uint16_t)v15;
                 do {
-                    v16 = ctz32(v15);
-                    if (*(uint32_u *)(v12 + 16 + v16 * 96) == v3) {
-                        if ((v16 | (v11 << 4)) == -1) goto break_b10;
+                    v18 = ctz32(v17);
+                    if (*(uint32_u *)(v16 + v18 * 96) == v3) {
+                        if ((v18 | (v12 << 4)) == -1) goto break_b10;
                         return;
                     }
-                    v17 = (v15 - 1) & v15;
-                    v15 = v17;
-                } while (v15 != 0);
+                    v19 = (v17 - 1) & v17;
+                    v17 = v19;
+                } while (v17 != 0);
             }
-            if (movemask8x16(v_select8x16(v13, v_neg8x16(v13), v13) & v_ne8x16(v13, 0)) != 0) break;
-            v10 = v11 + 1;
+            if (movemask8x16(v_select8x16(v14, v_neg8x16(v14), v14) & v_ne8x16(v14, 0)) != 0) break;
+            v11 = v12 + 1;
         }
     }
 break_b10:
@@ -67,14 +68,14 @@ break_b10:
         if (a1->f0x4_32 != a1->f0x0_32 * 1392 / 100) {
             sub_1455b4e30(a1, local_40, &local_98[52]);
             if (*(uint8_t *)&local_40[16] == 1) {
-                v18 = *(uint32_u *)&local_40[12];
-                v19 = (v18 & 0xf) * 96 + ((uint64_t)(v18 >> 4) * 1552 + *(uint64_u *)local_40);
-                *(uint32_u *)(v19 + 16) = *(uint32_u *)&local_98[52];
-                v20 = *(v256_u *)local_98;
-                v21 = *(v256_u *)&local_98[48];
-                *(v256_u *)(v19 + 64) = *(v256_u *)&local_98[32];
-                *(v256_u *)(v19 + 32) = v20;
-                *(v256_u *)(v19 + 80) = v21;
+                v20 = *(uint32_u *)&local_40[12];
+                v21 = (v20 & 0xf) * 96 + ((uint64_t)(v20 >> 4) * 1552 + *(uint64_u *)local_40);
+                *(uint32_u *)(v21 + 16) = *(uint32_u *)&local_98[52];
+                v22 = *(v256_u *)local_98;
+                v23 = *(v256_u *)&local_98[48];
+                *(v256_u *)(v21 + 64) = *(v256_u *)&local_98[32];
+                *(v256_u *)(v21 + 32) = v22;
+                *(v256_u *)(v21 + 80) = v23;
             }
         }
     }

@@ -21,22 +21,22 @@ struct class_14624bdc0 *class_14624bdc0::ctor(struct s_14003d350_38 *a2, void *a
     v5 = a7;
     v6 = a8;
     ((struct class_146209880 *)((struct class_146209880 *)this))->ctor();
-    v7 = ((char *)((void *)this)) + 160;
+    v7 = (void *)this + 160;
     *(uint128_t *)v7 = 0;
     this->f0x10_32 = 439;
-    this->vt = ((struct class_14624bdc0_vtbl *)((void *)&g_14624bdc0));
+    this->vt = (void *)&g_14624bdc0;
     this->f0xe0_32 = 0x1ffff;
     if (a2 == NULL) {
         v8 = 0x1ffff;
     } else {
         v9 = a2->f0x30_8;
-        v10 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v9 << 3))));
+        v10 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v9 << 3));
         v11 = (uint32_t)(((uint64_t)a2 - v10->f0x0_64) / v10->f0x8_32) & 0x1ffff;
         v8 = (((uint32_t)v9 & 0x1f) << 17) | v11 | ((*(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2)) << 5) & 0xffc00000);
     }
     this->f0xe0_32 = v8;
     *(uint128_t *)v7 = 0;
-    *(uint128_t *)(((char *)((void *)this)) + 176) = *(uint128_t *)a3;
+    *(uint128_t *)((void *)this + 176) = *(uint128_t *)a3;
     this->f0xc0_32 = a4;
     this->f0xc4_32 = v3;
     this->f0xc8_32 = v4;

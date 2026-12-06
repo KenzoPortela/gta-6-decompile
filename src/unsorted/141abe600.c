@@ -7,7 +7,7 @@ void sub_141abe600(struct s_141abe600_0 *a1)
 {
     uint8_t v1;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = a1->f0x1_8;
     if (v1 != 0) {
@@ -15,9 +15,10 @@ void sub_141abe600(struct s_141abe600_0 *a1)
         v3 = (uint64_t)((uint32_t)v1 << 7) * 3;
         for (;;) {
             VCALL(v2, 0)(v2, 0);
-            if (v3 == 384) break;
             v2 = v2 + 384;
-            v3 = v3 - 384;
+            v4 = v3 - 384;
+            if (v3 == 384) break;
+            v3 = v4;
         }
     }
     a1->f0x1_8 = 0;

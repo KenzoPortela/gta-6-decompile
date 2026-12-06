@@ -10,11 +10,11 @@
 #include "unsorted/1450e1b40.h"
 #include "unsorted/1450e1ce0.h"
 
-void sub_1411972c0(struct s_1411972c0_0 *a1, struct s_1411972c0_1 *a2, uint32_t a3)
+uint64_t sub_1411972c0(struct s_1411972c0_0 *a1, struct s_1411972c0_1 *a2, uint32_t a3)
 {
-    uint32_t v1, v2, v4;
+    uint32_t v1, v2, v5;
     struct s_1450e1b40_0 *v3;
-    struct s_1411972c0_32 *v5;
+    struct s_1411972c0_32 *v4;
 
     if (a3 == 0) {
         v1 = a1->f0x10_32;
@@ -29,16 +29,17 @@ void sub_1411972c0(struct s_1411972c0_0 *a1, struct s_1411972c0_1 *a2, uint32_t 
         v2 = a3;
     }
     v3 = (struct s_1450e1b40_0 *)a1->f0x398_64;
-    if ((uint32_t)sub_1450e1ce0(a2->f0x9c_32, v3, 0, 1, 0) == -1) {
-        v4 = 0;
+    v4 = (struct s_1411972c0_32 *)sub_1450e1ce0(a2->f0x9c_32, v3, 0, 1, 0);
+    if ((uint32_t)(uint64_t)v4 == -1) {
+        v5 = 0;
     } else {
-        v5 = (struct s_1411972c0_32 *)sub_1450e1b40(v3, a2, v2);
-        if (v5 == NULL) {
-            v4 = 0;
+        v4 = (struct s_1411972c0_32 *)sub_1450e1b40(v3, a2, v2);
+        if (v4 == NULL) {
+            v5 = 0;
         } else {
-            v4 = v5->f0x20_32;
+            v5 = v4->f0x20_32;
         }
     }
-    a1->f0x254_32 = v4;
-    return;
+    a1->f0x254_32 = v5;
+    return (uint64_t)v4;
 }

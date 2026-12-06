@@ -21,8 +21,8 @@ void *sub_144380ce0(void *a1, uint32_t a2, void *a3)
     } else {
         ((struct class_1465e7a20 *)((struct class_1465e7a20 *)v1))->ctor();
         local_38 = (uint64_t)&local_28;
-        v1->vt = ((struct class_1465e9220_vtbl *)((void *)&g_1465e9220));
+        v1->vt = (void *)&g_1465e9220;
     }
-    sub_144380a00(a1, ((struct s_1401a3360_32 *)(v1)), 6, a2, local_38);
+    sub_144380a00(a1, v1, 6, a2, local_38);
     return a1;
 }

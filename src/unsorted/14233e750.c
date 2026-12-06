@@ -11,7 +11,7 @@
 
 int32_t sub_14233e750(struct s_14233e750_0 *a1, void *a2, uint64_t a3, uint64_t a4, uint8_t a5, uint64_t a6, uint64_t a7)
 {
-    void *v1;
+    void *v1, *v10;
     struct s_14233e750_32 *v2;
     uint8_t v3, v5;
     uint32_t v4, v7;
@@ -60,8 +60,9 @@ int32_t sub_14233e750(struct s_14233e750_0 *a1, void *a2, uint64_t a3, uint64_t 
         }
         a1->f0x150_64 = 0;
         if (local_110 != 0) {
+            v10 = (void *)a1 - 24;
             a1->f0x150_64 = sub_144fb5bf0(&local_110, 0xffffffff);
-            sub_141a34450((void *)a1 - 24, (void *)a1 + 336);
+            sub_141a34450(v10, (void *)a1 + 336);
         }
         v6 = 2;
     }

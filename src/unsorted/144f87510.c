@@ -14,11 +14,11 @@ void sub_144f87510(int64_t a1)
 {
     struct s_144f87510_32 *v1;
     struct s_144f87510_33 *v2, *v7, *v12;
-    uint64_t v3, v4, v5, v10, v11, v13, v18;
+    uint64_t v3, v4, v5, v10, v11, v13, v18, v19;
     void *v6, *v9, *v15, *v16, *v17;
     uint32_t v8;
     struct s_144f87510_34 *v14;
-    uint8_t v19;
+    uint8_t v20;
 
     v1 = *(ptr_u *)&g_149e4e9f0;
     if (v1 == NULL) {
@@ -72,18 +72,19 @@ void sub_144f87510(int64_t a1)
                         v13 = v12->f0x0_64;
                     }
                 }
-                sub_144dd6480(&g_149e4e9d8, v12, v13 >> 16);
-                sub_144f87700(v9, (void *)v2 - (uint64_t)v7);
+                v19 = (uint64_t)v2 - (uint64_t)v7;
                 a1 = a1 - v10 - 16;
+                sub_144dd6480(&g_149e4e9d8, v12, v13 >> 16);
+                sub_144f87700(v9, v19);
                 v2 = v12;
                 v3 = *(uint64_u *)&g_149e4e9e0;
             }
             if ((uint64_t)v2 >= v3) {
-                v19 = 0;
+                v20 = 0;
             } else {
-                v19 = a1 > 0;
+                v20 = a1 > 0;
             }
-        } while (v19 != 0);
+        } while (v20 != 0);
     }
     *(ptr_u *)&g_149e4e9e8 = v2;
     return;

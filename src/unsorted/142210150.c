@@ -8,19 +8,19 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1458fb770.h"
 
-void sub_142210150(void)
+uint64_t sub_142210150(void)
 {
-    sub_1403c9020(&g_147134ed8); return;
+    return sub_1403c9020(&g_147134ed8);
 }
 
-void sub_142210160(void)
+uint64_t sub_142210160(void)
 {
-    sub_1403c9020(&g_147134ee8); return;
+    return sub_1403c9020(&g_147134ee8);
 }
 
-void sub_142210170(void)
+uint64_t sub_142210170(void)
 {
-    sub_1403c9020(&g_147134ef8); return;
+    return sub_1403c9020(&g_147134ef8);
 }
 
 void sub_142210180(void)

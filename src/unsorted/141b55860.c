@@ -59,7 +59,7 @@ void sub_141b55860(struct s_141b55860_0 *a1, uint128_t a2, struct s_140240750_0 
             if (v8 == NULL) {
                 return;
             }
-            if ((uint32_t)VCALL(v8, 6)(v8)   != 2) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v8, 6))(v8)   != 2) {
                 return;
             }
             v9 = (struct s_141b55860_36 *)sub_1450fb340(v8->f0x110_32);
@@ -94,7 +94,7 @@ void sub_141b55860(struct s_141b55860_0 *a1, uint128_t a2, struct s_140240750_0 
             if (v8 == NULL) {
                 return;
             }
-            if ((uint8_t)VCALL(v8, 17)(v8)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 17))(v8)   == 0) {
                 return;
             }
             v15 = (struct s_141b55860_35 *)sub_144dd0bd0(v8->f0x110_32);

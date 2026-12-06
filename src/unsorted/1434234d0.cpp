@@ -12,7 +12,7 @@ uint64_t class_1464025a0::vf8(struct s_143422550_1 *a2, void *a3)
     if ((a2->f0x394_8 & 2) != 0) {
         v1 = 0;
     } else {
-        local_18 = *(uint128_t *)(((char *)((void *)this)) + 64);
+        local_18 = *(uint128_t *)((void *)this + 64);
         v1 = VCALL(a3, 10)(a3, &local_18);
     }
     return v1;

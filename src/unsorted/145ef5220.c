@@ -7,8 +7,8 @@
 void sub_145ef5220(struct s_145ef5220_0 *a1, struct s_145ef5220_1 *a2)
 {
     uint32_t v1, v2, v3, v4;
-    uint64_t v5;
-    void *v6, *v7;
+    uint64_t v5, v6;
+    void *v7, *v8;
 
     v1 = a2->f0x0_32;
     v2 = a2->f0x4_32;
@@ -19,17 +19,18 @@ void sub_145ef5220(struct s_145ef5220_0 *a1, struct s_145ef5220_1 *a2)
         if (a1->f0x0_32 < v2) {
             a1->f0x0_32 = v2;
         }
-        v5 = 8;
+        v5 = (uint64_t)a2 + (uint64_t)v2 * 52 + 8;
+        v6 = 8;
         do {
-            v6 = (void *)a2 + v5;
-            v7 = (void *)a1 + v5;
-            *(uint32_u *)(v7 + 32) = *(uint32_u *)(v6 + 32);
-            *(v256_u *)v7 = *(v256_u *)v6;
-            *(uint32_u *)(v7 + 36) = *(uint32_u *)(v6 + 36);
-            *(uint32_u *)(v7 + 40) = *(uint32_u *)(v6 + 40);
-            *(uint64_u *)(v7 + 44) = *(uint64_u *)(v6 + 44);
-            v5 = v5 + 52;
-        } while ((uint64_t)v6 + 52 != (uint64_t)a2 + (uint64_t)v2 * 52 + 8);
+            v7 = (void *)a2 + v6;
+            v8 = (void *)a1 + v6;
+            *(uint32_u *)(v8 + 32) = *(uint32_u *)(v7 + 32);
+            *(v256_u *)v8 = *(v256_u *)v7;
+            *(uint32_u *)(v8 + 36) = *(uint32_u *)(v7 + 36);
+            *(uint32_u *)(v8 + 40) = *(uint32_u *)(v7 + 40);
+            *(uint64_u *)(v8 + 44) = *(uint64_u *)(v7 + 44);
+            v6 = v6 + 52;
+        } while ((uint64_t)v7 + 52 != v5);
         v3 = a2->f0x0_32;
         v4 = a2->f0x4_32;
     }

@@ -48,10 +48,10 @@ struct s_14029af50_34;
 struct s_140003fc0_0;
 struct s_140003fc0_0;
 
-void sub_1405d6920(struct s_1405d72b0_0 *a1, struct s_1405d72b0_1 *a2, struct s_1405d7810_0 *a3, uint32_t a4);
+uint64_t sub_1405d6920(struct s_1405d72b0_0 *a1, struct s_1405d72b0_1 *a2, struct s_1405d7810_0 *a3, uint32_t a4);
 int8_t sub_1405d6950(struct s_1405d6950_0 *a1, struct s_1405d6950_1 *a2, void *a3);
 uint64_t sub_1405d6a20(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6);
-void sub_1405d72b0(struct s_1405d72b0_0 *a1, struct s_1405d72b0_1 *a2, struct s_1405d7810_0 *a3, int32_t a4, uint64_t a5);
+uint64_t sub_1405d72b0(struct s_1405d72b0_0 *a1, struct s_1405d72b0_1 *a2, struct s_1405d7810_0 *a3, int32_t a4, uint64_t a5);
 
 #ifdef __cplusplus
 }

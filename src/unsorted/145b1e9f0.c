@@ -51,12 +51,12 @@ void sub_145b1e9f0(uint32_t a1)
     return;
 }
 
-void sub_145b1ead0(void)
+uint64_t sub_145b1ead0(void)
 {
     sub_144ec8b40();
     sub_141d567c0(sub_1417133c0(), &g_149e24ff0);
     sub_144ec8b40();
-    sub_145b1eb10(sub_1417133c0()); return;
+    return sub_145b1eb10(sub_1417133c0());
 }
 
 uint64_t sub_145b1eb10(struct s_145b1eb10_0 *a1)
@@ -65,9 +65,8 @@ uint64_t sub_145b1eb10(struct s_145b1eb10_0 *a1)
     bool v2;
     struct s_145b1eb10_32 *v3;
 
-    v1 = *(uint64_u *)&g_149e25038;
+    v1 = atomic_cas64((uint64_t)&g_149e25038, 0, (uint64_t)&a1->f0x158_64);
     v2 = v1 == 0;
-    *(uint64_u *)&g_149e25038 = v2 ? (uint64_t)&a1->f0x158_64 : v1;
     if (-v1 != 0) {
         return v2 ? 0 : v1;
     }

@@ -9,7 +9,7 @@ void class_1466e5870::vf3()
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3, v4, v5;
+    uint64_t v3, v4, v5, v6;
     uint64_t local_30;
 
     this->f0x40_16 = 0;
@@ -19,25 +19,26 @@ void class_1466e5870::vf3()
     v1 = this->f0x5c_32;
     if (v1 != 0) {
         v2 = (void *)this->f0x60_64;
-        v3 = 0;
+        v3 = (uint64_t)v1 << 3;
+        v4 = 0;
         for (;;) {
-            local_30 = *(uint64_u *)(((char *)(v2)) + v3);
+            local_30 = *(uint64_u *)(v2 + v4);
             sub_1408925f0(&local_30);
-            v3 = v3 + 8;
-            if ((uint64_t)v1 << 3 == v3) break;
+            v4 = v4 + 8;
+            if (v3 == v4) break;
         }
     }
     this->f0x4c_32 = 0;
-    v4 = this->f0x50_64;
-    if (v4 != 0) {
-        sub_144d9c130(v4);
+    v5 = this->f0x50_64;
+    if (v5 != 0) {
+        sub_144d9c130(v5);
     }
     this->f0x50_64 = 0;
     this->f0x48_32 = 0;
     this->f0x5c_32 = 0;
-    v5 = this->f0x60_64;
-    if (v5 != 0) {
-        sub_144d9c130(v5);
+    v6 = this->f0x60_64;
+    if (v6 != 0) {
+        sub_144d9c130(v6);
     }
     this->f0x60_64 = 0;
     this->f0x58_32 = 0;

@@ -8,12 +8,12 @@
 
 void sub_1420425c0(struct s_1420425c0_0 *a1)
 {
-    void *v1, *v7, *v13;
-    int32_t v2, v8;
-    int64_t v3, v9;
-    uint64_t v4, v5, v10, v11;
+    void *v1, *v7, *v14;
+    int32_t v2, v9;
+    int64_t v3, v8, v10, v15;
+    uint64_t v4, v5, v11, v12;
     struct s_1420425c0_32 *v6;
-    struct s_1420425c0_33 *v12;
+    struct s_1420425c0_33 *v13;
 
     v1 = (void *)a1 + 0x40188;
     sub_140004b40(v1);
@@ -34,33 +34,35 @@ void sub_1420425c0(struct s_1420425c0_0 *a1)
                     a1->f0x7bfc_32 = a1->f0x7bfc_32 - 1;
                 }
             }
-            if (v3 < 2) break;
-            v3 = v3 - 1;
             v4 = v4 + 8;
+            v8 = v3 - 1;
+            if (v3 < 2) break;
+            v3 = v8;
         }
     }
-    v8 = a1->f0x7c4c_32 - 1;
-    if (v8 <= -1) {
+    v9 = a1->f0x7c4c_32 - 1;
+    if (v9 <= -1) {
         sub_144d9dab0(v1); return;
     }
-    v9 = (uint64_t)(uint32_t)v8 + 1;
-    v10 = ~(uint64_t)(uint32_t)v8 << 3;
+    v10 = (uint64_t)(uint32_t)v9 + 1;
+    v11 = ~(uint64_t)(uint32_t)v9 << 3;
     for (;;) {
-        v11 = v9 << 3;
-        v12 = *(ptr_u *)(a1->f0x7c50_64 + v11 - 8);
-        if (v12 != NULL) {
-            if ((uint8_t)sub_1436d6470(v12) == 0) {
-                sub_1436d64f0(v12);
+        v12 = v10 << 3;
+        v13 = *(ptr_u *)(a1->f0x7c50_64 + v12 - 8);
+        if (v13 != NULL) {
+            if ((uint8_t)sub_1436d6470(v13) == 0) {
+                sub_1436d64f0(v13);
             } else {
-                VCALL(v12, 2)(v12, 1);
-                v13 = (void *)(a1->f0x7c50_64 + v11);
-                memmove(v13 - 8, v13, v10 + ((uint64_t)a1->f0x7c4c_32 << 3));
+                VCALL(v13, 2)(v13, 1);
+                v14 = (void *)(a1->f0x7c50_64 + v12);
+                memmove(v14 - 8, v14, v11 + ((uint64_t)a1->f0x7c4c_32 << 3));
                 a1->f0x7c4c_32 = a1->f0x7c4c_32 - 1;
             }
         }
-        if (v9 < 2) break;
-        v9 = v9 - 1;
-        v10 = v10 + 8;
+        v11 = v11 + 8;
+        v15 = v10 - 1;
+        if (v10 < 2) break;
+        v10 = v15;
     }
     sub_144d9dab0(v1); return;
 }

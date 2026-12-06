@@ -201,9 +201,9 @@ struct s_141fd7460_1;
 struct s_140001440_32;
 struct s_143644490_0;
 
-void sub_1436439f0(struct s_1436439f0_0 *a1, uint32_t a2, float a3);
+uint64_t sub_1436439f0(struct s_1436439f0_0 *a1, uint32_t a2, float a3);
 void sub_143643a30(struct class_14647def0 *a1);
-float sub_1436443d0(struct class_14647def0 *a1, struct s_1436443d0_1 *a2);
+void sub_1436443d0(struct class_14647def0 *a1, struct s_1436443d0_1 *a2);
 int32_t sub_143644490(struct s_143644490_0 *a1);
 
 #ifdef __cplusplus

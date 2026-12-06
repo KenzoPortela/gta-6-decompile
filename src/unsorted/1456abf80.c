@@ -45,7 +45,7 @@ struct class_1461ecda0 *sub_1456abfb0(uint64_t a1)
 
 void sub_1456ac000(struct class_1461ecda0 *a1, uint64_t a2)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
     uint8_t local_48[40];
 
     sub_14006de60(local_48);
@@ -55,15 +55,16 @@ void sub_1456ac000(struct class_1461ecda0 *a1, uint64_t a2)
     *(uint64_u *)&local_48[32] = 0;
     *(uint64_u *)&local_48[4] = 0x16880000000b;
     v2 = *(uint64_u *)&g_149e1dac0;
+    v3 = a2 - v2;
     if (a2 >= v2 && v2 + *(uint64_u *)&g_149e1dac8 > a2) {
-        a2 = a2 - v2 + *(uint64_u *)&g_149e1dad0;
+        a2 = v3 + *(uint64_u *)&g_149e1dad0;
     }
     *(uint64_u *)&local_48[16] = a2;
     sub_140164ee0(0, local_48, v1);
     return;
 }
 
-void *sub_1456ac090(struct s_1456ac090_0 *a1, uint32_t a2)
+void sub_1456ac090(struct s_1456ac090_0 *a1, uint32_t a2)
 {
     uint64_t v1, v4;
     void *v2;
@@ -81,7 +82,7 @@ void *sub_1456ac090(struct s_1456ac090_0 *a1, uint32_t a2)
     }
     a1->f0x8_64 = (uint64_t)v2;
     a1->f0x0_32 = a2;
-    return v2;
+    return;
 }
 
 void sub_1456ac100(struct s_1456ac100_0 *a1, void *a2, void *a3)

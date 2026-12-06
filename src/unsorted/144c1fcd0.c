@@ -3,6 +3,7 @@
 #include "unsorted/144c1fcd0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140003340.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14001a900.h"
 #include "unsorted/1401f16c0.h"
 #include "unsorted/140551300.h"
@@ -44,7 +45,7 @@ int32_t sub_144c1fcd0(struct s_144c1fcd0_0 *a1)
         }
         v6 = (struct s_144c1fcd0_35 *)sub_1405519b0(v2);
         if (v6 != NULL) {
-            if ((uint8_t)VCALL(v6, 1)(v6, 0xb0220d24)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 1))(v6, 0xb0220d24)   != 0) {
                 v7 = v6->f0x290_32;
                 if (v7 != -1) {
                     return v7;

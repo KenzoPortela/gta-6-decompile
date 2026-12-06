@@ -3,6 +3,7 @@
 #include "unsorted/141c063a0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140004b40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140018d40.h"
 #include "unsorted/14011f640.h"
 #include "unsorted/140163e40.h"
@@ -111,11 +112,11 @@ void *sub_141c06490(struct s_141c06490_0 *a1)
         v19 = -1.0f + as_f32((uint32_t)v18) + as_f32((uint32_t)v_shuffle32x4(v18, v18, 1, 1, 3, 3));
         v20 = insert128(0xbf800000, as_u32(v19), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000);
         v21 = (uint8_t)(v_fcmp_uge32x4(v17, v8) | v_fcmp_olt32x4(insert128(v20, as_u32(f32_max_x86(as_f32((uint32_t)v20), v19)), 0, 32), 0x3c23d70a)) & 1;
+        v9 = v21 == 0 ? v13 : v9;
         if (v21 == 0) {
             v8 = v17;
         }
         v7 = *(ptr_u *)&g_1499a9f78;
-        v9 = v21 == 0 ? v13 : v9;
     continue_b11:
         v6 = v6 + 1;
     } while (v5 != v6);

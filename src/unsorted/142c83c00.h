@@ -44,8 +44,8 @@ extern uint32_t g_149099a78;
 extern uint32_t g_149099a7c;
 extern uint32_t g_149099a84;
 
-uint64_t sub_142c83c00(struct s_142c83c00_0 *a1);
-uint64_t sub_142c84070(struct s_142c84070_0 *a1);
+void sub_142c83c00(struct s_142c83c00_0 *a1);
+void sub_142c84070(struct s_142c84070_0 *a1);
 void sub_142c84490(struct s_142c84490_0 *a1);
 void sub_142c84a10(struct s_142c84a10_0 *a1);
 

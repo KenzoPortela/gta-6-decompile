@@ -44,7 +44,7 @@ struct s_141643a30_0 *sub_141643a30(struct s_141643a30_0 *a1)
     return a1;
 }
 
-uint128_t sub_141643a50(struct s_141643a50_0 *a1)
+void sub_141643a50(struct s_141643a50_0 *a1)
 {
     *(v256_u *)((void *)a1 + 16) = v256(0, 0, 0, 0);
     *(v256_u *)a1 = v256(0, 0, 0, 0);
@@ -53,5 +53,5 @@ uint128_t sub_141643a50(struct s_141643a50_0 *a1)
     *(uint128_u *)((void *)a1 + 52) = 0;
     a1->f0x46_32 = 0;
     a1->f0x4a_8 = 0;
-    return 0;
+    return;
 }

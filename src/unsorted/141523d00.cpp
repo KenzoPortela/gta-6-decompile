@@ -6,17 +6,18 @@
 #include "unsorted/14517eba0.h"
 #include "unsorted/1455201a0.h"
 
-void class_14638d650::vf6()
+uint64_t class_14638d650::vf6()
 {
     struct s_141523d00_32 *v1;
     float v2;
     uint128_t v3, v4;
 
-    if ((uint8_t)sub_14517efa0(this->f0x68_32) == 0) {
-        return;
+    v1 = (struct s_141523d00_32 *)sub_14517efa0(this->f0x68_32);
+    if ((uint8_t)(uint64_t)v1 == 0) {
+        return (uint64_t)v1;
     }
     if (this->f0x6e_8 != 1) {
-        return;
+        return (uint64_t)v1;
     }
     v1 = (struct s_141523d00_32 *)sub_1455201a0(this, 0);
     if (v1 == NULL) {
@@ -28,5 +29,5 @@ void class_14638d650::vf6()
     }
     this->f0x50_32 = as_u32(v2);
     this->f0x6e_8 = 0;
-    return;
+    return (uint64_t)v1;
 }

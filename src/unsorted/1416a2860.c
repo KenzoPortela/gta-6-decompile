@@ -15,7 +15,7 @@ int8_t sub_1416a2860(struct s_144d9e2f0_0 *a1, float a2)
     if ((uint8_t)sub_1416a28c0(a1) != 0) {
         v1 = 0;
     } else {
-        ((void (*)(FD_ANYARGS))sub_144debd00)(a1,   &v2);
+        sub_144debd00(a1,   &v2);
         v3 = 1.0f - as_f32((uint32_t)v2);
         v1 = a2 >= as_f32((uint32_t)(~insert128(0x3f800000, (uint32_t)-(int32_t)(v3 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v3)), 0, 32)));
     }

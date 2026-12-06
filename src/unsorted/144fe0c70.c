@@ -6,9 +6,11 @@
 
 void sub_144fe0c70(struct s_144fe0c70_0 *a1, struct s_144fe0c70_1 *a2, struct s_144fe0c70_2 *a3)
 {
+    uint8_t v1;
+
     sub_144fe0cb0((void *)a1 + 288, a2);
     a1->f0x130_32 = a1->f0x130_32 + 1;
-    a1->f0x134_8 = a1->f0x134_8 | 1;
+    v1 = atomic_or8((uint64_t)&a1->f0x134_8, 1);
     a3->f0x0_64 = (uint64_t)a1;
     a3->f0x8_64 = (uint64_t)a2;
     a2->f0x48_64 = (uint64_t)a3;

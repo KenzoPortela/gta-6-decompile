@@ -10,7 +10,8 @@ double sub_1445c25c0(void *a1, uint32_t a2, uint32_t a3, void *a4)
     uint8_t v1, v9, v34, v35, v40;
     uint32_t v2, v6, v8, v11, v13, v14, v24, v27, v29, v30, v31, v41, v52, v55;
     uint64_t v3, v12, v16, v17, v18, v19, v25, v26;
-    void *v4, *v5, *v7, *v54;
+    void *v4, *v5, *v54;
+    struct class_14663bde0 *v7;
     double v10, v15, v20, v32, v58;
     int8_t v21, v28, v36, v44, v51, v56;
     int32_t v22, v33, v37, v38, v39, v42, v43, v45, v46, v47, v48, v49, v50, v53, v57;
@@ -33,11 +34,10 @@ double sub_1445c25c0(void *a1, uint32_t a2, uint32_t a3, void *a4)
     *(uint32_u *)a4 = (uint32_t)sub_140d41520((uint32_t)sub_140d41420(&local_40), a1, v3);
     v4 = (void *)(local_40 & 0xfffffffffffffffc);
     v5 = v4 + 8;
-    v6 = *(uint32_u *)v5;
-    *(uint32_u *)v5 = v6 - 1;
+    v6 = atomic_add32((uint64_t)v5, 0xffffffff);
     if (v6 == 1) {
         v7 = *(ptr_u *)&g_14abcc310;
-        VCALL(v7, 12)(v7, v4);
+        v7->vt->vf12__purecall(v7, v4);
     }
     v8 = *(uint32_u *)a4;
     if (v8 == a2) {

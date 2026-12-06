@@ -4,9 +4,9 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_142db2230_36 s_1400b2bd0_32
-#define s_142db2230_37 s_1400b2cf0_1
-#define s_142db2230_38 s_1400b2cf0_34
+#define s_142db2230_37 s_1400b2bd0_32
 #define s_142db2230_35 s_1400b3550_1
+#define s_142db2230_38 s_1401d85a0_36
 #define s_142db16a0_0 s_141417060_0
 #define s_142db1740_0 s_141417060_0
 #define s_142db1ae0_0 s_141417060_0
@@ -120,7 +120,7 @@ void sub_142db1ae0(struct s_142db1ae0_0 *a1, float a2);
 void sub_142db1b90(struct s_142db1b90_0 *a1, uint128_t a2);
 void sub_142db1c00(struct s_142db1c00_0 *a1, uint128_t a2, float a3);
 void sub_142db1ce0(uint64_t a1, int32_t a2);
-uint64_t sub_142db1e40(uint64_t a1);
+void sub_142db1e40(uint64_t a1);
 float sub_142db1fd0(struct s_142db1fd0_0 *a1, uint128_t a2, uint32_t a3);
 float sub_142db2230(uint64_t a1);
 

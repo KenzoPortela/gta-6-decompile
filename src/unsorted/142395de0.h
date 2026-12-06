@@ -48,8 +48,8 @@ extern const uint8_t g_1461c3170[];
 
 void sub_142395e50(struct class_1461c3170 *a1, uint32_t a2, struct s_141517f60_0 *a3);
 void sub_142395ea0(struct s_142395ea0_0 *a1);
-void sub_142395ec0(void *a1);
-void sub_142395fa0(struct s_142395fa0_0 *a1, uint32_t a2);
+uint64_t sub_142395ec0(void *a1);
+void *sub_142395fa0(struct s_142395fa0_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

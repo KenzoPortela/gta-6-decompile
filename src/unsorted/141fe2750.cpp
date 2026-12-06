@@ -6,14 +6,14 @@
 
 void class_14638d650::vf5()
 {
+    struct class_14638d650 *self = this;
     uint16_t v1;
 
-    v1 = this->f0x6c_16;
-    this->f0x6c_16 = v1 - 1;
+    v1 = atomic_add16((uint64_t)&self->f0x6c_16, 0xffff);
     if (v1 == 1) {
-        if ((this->f0x68_32 & 0x1fffffff) != 0) {
-            sub_144e3af50(((char *)((void *)this)) + 104);
-            this->f0x6e_8 = 0;
+        if ((self->f0x68_32 & 0x1fffffff) != 0) {
+            sub_144e3af50((void *)self + 104);
+            self->f0x6e_8 = 0;
         }
     }
     return;

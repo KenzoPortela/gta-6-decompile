@@ -9,11 +9,11 @@ void sub_140784ab0(struct s_1407b2540_0 *a1, void *a2, uint32_t a3)
 {
     uint32_t local_14;
 
-    if (__builtin_expect(!!(a3 == 2), 0)) {
+    if (a3 == 2) {
         *(uint32_u *)a2 = 0;
         return;
     }
-    if (__builtin_expect(!!(a3 == 1), 0)) {
+    if (a3 == 1) {
         sub_1407b2540(a1, &local_14);
         sub_140b7b470(a2, local_14); return;
     }

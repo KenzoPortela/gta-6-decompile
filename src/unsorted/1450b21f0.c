@@ -31,16 +31,16 @@ int32_t sub_1450b21f0(struct s_1450b21f0_0 *a1, uint64_t a2, uint128_t a3)
         v8 = v2;
         do {
             if (v5 != 0) {
-                v9 = a3;
+                v9 = insert128(a3, as_u32((float)(int32_t)v6 + 0.5f), 0, 32);
                 v10 = 0;
                 do {
-                    xmm8 = v_shuffle32x4(v_shuffle32x4(xmm8, insert128(v9, as_u32((float)(int32_t)v10 + 0.5f), 0, 32), 4, 5, 2, 3), insert128(a3, as_u32((float)(int32_t)v6 + 0.5f), 0, 32), 0, 4, 2, 3);
+                    xmm8 = v_shuffle32x4(v_shuffle32x4(xmm8, insert128(a3, as_u32((float)(int32_t)v10 + 0.5f), 0, 32), 4, 5, 2, 3), v9, 0, 4, 2, 3);
                     local_78 = v_fmuladd32x4(*(uint128_t *)((void *)a1 + 16), xmm8, v4);
                     v11 = sub_1401efa40(a1, &local_78, 0);
                     v12 = a1->f0x52_16;
                     v13 = v10 + 1;
                     v7 = (v7 & 0xffffffffffffff00) | ((uint8_t)v7 | ((uint8_t)v11 ^ 1));
-                    v9 = __clobbered_xmm2;
+                    a3 = __clobbered_xmm2;
                     v10 = v13;
                 } while (v10 < v12);
                 v8 = a1->f0x50_16;

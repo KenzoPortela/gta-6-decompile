@@ -44,8 +44,7 @@ void sub_145835640(struct s_145835640_0 *a1, struct s_145835640_1 *a2)
         v1 = (struct s_145835640_32 *)a2->f0x0_64;
         sub_1458356b0(a2, v1);
         if (v1 == NULL) continue;
-        v2 = (struct s_145835640_0 *)v1->f0x20_64;
-        v1->f0x20_64 = v2 == NULL ? (uint64_t)a1 : (uint64_t)v2;
+        v2 = (struct s_145835640_0 *)atomic_cas64((uint64_t)&v1->f0x20_64, 0, (uint64_t)a1);
         if (-(uint64_t)v2 != 0) continue;
         v3 = (struct s_145835640_32 *)a1->f0x8_64;
         if (v3 != NULL) {

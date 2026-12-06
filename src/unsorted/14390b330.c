@@ -38,7 +38,7 @@ struct s_14390b330_0 *sub_14390b330(struct s_14390b330_0 *a1, struct s_14390b330
         a1->f0x0_64 = 0xffffffff00000000;
         return a1;
     }
-    if ((uint8_t)VCALL(a2, 22)(a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 22))(a2)   == 0) {
         a1->f0x0_64 = 0xffffffff00000000;
         return a1;
     }

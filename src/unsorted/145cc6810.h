@@ -10,6 +10,7 @@ extern "C" {
 #define s_145cc6810_36 s_1400016d0_33
 #define s_145cc6810_2 s_140886cc0_0
 #define s_145cc6810_33 s_140001440_32
+#define s_140887c70_1 s_1408876e0_36
 
 struct s_145cc6810_1 {
     uint8_t _pad_0x0[216];
@@ -26,6 +27,7 @@ _Static_assert(sizeof(struct s_145cc6810_1) == 365, "");
 
 struct class_146209ce0;
 struct class_1463b7370;
+struct s_1408876e0_36;
 struct s_140886cc0_0;
 struct s_1400016d0_33;
 

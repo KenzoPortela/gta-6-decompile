@@ -43,7 +43,7 @@ uint64_t sub_14430ea50(uint64_t a1, struct s_14430ea50_1 *a2, uint64_t a3)
         return 0;
     }
     v10 = (struct s_14430ea50_34 *)v5->f0x8_64;
-    if ((uint8_t)VCALL(v10, 5)(v10, 0xb80c9200, a3, v9)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 5))(v10, 0xb80c9200, a3, v9)   == 0) {
         return 0;
     }
     *(uint64_u *)local_38 = 0x800000008;

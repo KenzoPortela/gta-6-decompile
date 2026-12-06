@@ -16,8 +16,8 @@ struct class_1463ece00 *class_1463ece00::ctor(uint32_t a2, uint32_t a3, uint32_t
 
     v1 = a5;
     this->f0x8_8 = 0;
-    this->vt = ((struct class_1463ece00_vtbl *)((void *)&g_1463ece00));
-    *(uint128_t *)(((char *)((void *)this)) + 16) = *(uint128_t *)&g_1485688b0;
+    this->vt = (void *)&g_1463ece00;
+    *(uint128_t *)((void *)this + 16) = *(uint128_t *)&g_1485688b0;
     this->f0x20_64 = 0;
     this->f0x28_32 = a2;
     this->f0x2c_32 = a3;
@@ -33,7 +33,7 @@ struct class_1463ece00 *class_1463ece00::ctor(uint32_t a2, uint32_t a3, uint32_t
     v6 = v4;
     do {
         v7 = v5 >> 1;
-        v8 = ((char *)((void *)v6)) + ((v7 + (v5 & 0xfffffffffffffffe)) << 2);
+        v8 = (void *)v6 + ((v7 + (v5 & 0xfffffffffffffffe)) << 2);
         v9 = *(uint32_u *)v8;
         v5 = v9 >= a2 ? v7 : ~v7 + v5;
         v6 = (struct s_14332d110_33 *)(v9 < a2 ? (uint64_t)v8 + 12 : (uint64_t)v6);
@@ -50,7 +50,7 @@ struct class_1463ece60 *class_1463ece60::ctor(uint64_t a2, uint64_t a3, uint64_t
 
     v1 = a6;
     ((struct class_1463ece00 *)((struct class_1463ece00 *)this))->ctor(a2, a3, a4, a5);
-    this->vt = ((struct class_1463ece60_vtbl *)((void *)&g_1463ece60));
+    this->vt = (void *)&g_1463ece60;
     this->f0x40_8 = v1 ^ 1;
     this->f0x8_8 = 1;
     return this;
@@ -68,7 +68,7 @@ struct class_1463ece00 *class_1463ece00::ctor_2(uint64_t a2)
     uint32_t local_14;
 
     this->f0x8_8 = 0;
-    this->vt = ((struct class_1463ece00_vtbl *)((void *)&g_1463ece00));
+    this->vt = (void *)&g_1463ece00;
     this->f0x14_64 = 0;
     this->f0x10_32 = a2;
     sub_143314e10(&local_14, a2, 0x8256b4b6);
@@ -83,7 +83,7 @@ struct class_1463ece00 *class_1463ece00::ctor_2(uint64_t a2)
 struct class_1463ecf20 *class_1463ecf20::ctor(uint64_t a2, uint32_t a3)
 {
     ((struct class_1463ece00 *)((struct class_1463ece00 *)this))->ctor_2(a2);
-    this->vt = ((struct class_1463ecf20_vtbl *)((void *)&g_1463ecf20));
+    this->vt = (void *)&g_1463ecf20;
     this->f0x20_32 = a3;
     this->f0x8_8 = this->f0x8_8 & (a3 != 5);
     return this;
@@ -103,7 +103,7 @@ struct class_1463ecf80 *class_1463ecf80::ctor(uint64_t a2, uint32_t a3, uint64_t
     v3 = a7;
     v4 = a8;
     ((struct class_1463ece00 *)((struct class_1463ece00 *)this))->ctor_2(a2);
-    this->vt = ((struct class_1463ecf80_vtbl *)((void *)&g_1463ecf80));
+    this->vt = (void *)&g_1463ecf80;
     this->f0x20_32 = a3;
     this->f0x24_32 = insert128(insert128(insert128((uint128_t)(uint32_t)a4, v1, 8, 8), v2, 16, 8), v3, 24, 8);
     this->f0x28_8 = v4;

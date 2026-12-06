@@ -29,12 +29,12 @@ void sub_14205aa10(struct s_14205aa10_0 *a1)
         *(v256_u *)&local_120[184] = v256(0, 0, 0, 0);
         *(v256_u *)&local_120[226] = v256(0, 0, 0, 0);
         ((struct class_146300e48 *)((struct class_146300e48 *)local_140))->ctor_31(0);
-        sub_144ed0130(((struct s_14002eb40_45 *)(local_120)), local_140);
-        sub_14079f760(a1->f0x8_64, ((struct s_140126df0_0 *)(local_120)));
-        v1 = ((struct s_14079f860_32 *)(*(ptr_u *)&g_14a952388));
-        v2 = (void *)sub_1400ff260(((struct s_1400ff260_0 *)(v1->f0x80_64)), v1->f0x88_16, 0x224a628d);
+        sub_144ed0130(local_120, local_140);
+        sub_14079f760(a1->f0x8_64, local_120);
+        v1 = *(ptr_u *)&g_14a952388;
+        v2 = (void *)sub_1400ff260(v1->f0x80_64, v1->f0x88_16, 0x224a628d);
         if (v2 != NULL) {
-            VCALL(v2, 13)(v2, local_120, ((char *)((void *)a1)) + 464, 0);
+            VCALL(v2, 13)(v2, local_120, (void *)a1 + 464, 0);
         }
     }
     return;

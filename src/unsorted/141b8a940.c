@@ -38,7 +38,7 @@ void sub_141b8a940(struct s_141b8a940_0 *a1, uint8_t a2, uint32_t a3, uint128_t 
     }
     v5 = (struct s_141b8a940_33 *)sub_144eb3750(v3);
     if (a2 == 0) {
-        sub_145883d30(v4);
+        sub_145883d30(v4, 1);
         v6 = v4->f0x10_32;
         if ((uint8_t)((int8_t)v6 < 0) != v1) {
             v4->f0x10_32 = (v6 & 0xffffff7f) | ((uint32_t)v1 << 7);

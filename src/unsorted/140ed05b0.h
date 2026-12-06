@@ -85,12 +85,10 @@ struct s_14095ce70_0;
 struct s_1403959e0_0;
 struct s_140ed05c0_1;
 
-extern const uint8_t g_1467540b8[];
-
-void sub_140ed05b0(struct s_140ed05b0_0 *a1, struct s_140ed05c0_1 *a2);
-void sub_140ed05c0(struct s_1406393e0_0 *a1, struct s_140ed05c0_1 *a2);
-uint64_t sub_140ed06e0(struct s_140ed06e0_0 *a1, struct s_140ed06e0_1 *a2);
-void sub_140ed0890(struct s_140ed0890_0 *a1, struct s_140ed0890_1 *a2);
+uint64_t sub_140ed05b0(struct s_140ed05b0_0 *a1, struct s_140ed05c0_1 *a2);
+uint64_t sub_140ed05c0(struct s_1406393e0_0 *a1, struct s_140ed05c0_1 *a2);
+void sub_140ed06e0(struct s_140ed06e0_0 *a1, struct s_140ed06e0_1 *a2);
+uint64_t sub_140ed0890(struct s_140ed0890_0 *a1, struct s_140ed0890_1 *a2);
 
 #ifdef __cplusplus
 }

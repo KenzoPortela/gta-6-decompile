@@ -11,7 +11,7 @@ int8_t sub_1420b9170(struct s_1406ffbb0_0 *a1, void *a2, void *a3, void *a4, uin
 
     v1 = (void *)a5;
     if (a2 != NULL) {
-        ((int32_t (*)(FD_ANYARGS))sub_1406ffbb0)(a1, 1, -1.0f, -1.0f, 1,   &v2);
+        sub_1406ffbb0(a1, 1, -1.0f, -1.0f, 1,   &v2);
         *(uint32_u *)a3 = v2;
         *(uint32_u *)a4 = v2;
         *(uint128_t *)v1 = *(uint128_t *)(a2 + 0x30560);

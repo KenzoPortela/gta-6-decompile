@@ -4,7 +4,6 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_142130700_35 s_14036ec40_0
-#define s_142130700_37 s_1407f4f10_0
 #define s_142130700_33 s_1411aca00_34
 
 struct s_142130700_1 {
@@ -29,6 +28,7 @@ struct s_142130700_36 {
     union { uint32_t f0x40_32; float f0x40_f32; };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_142130700_36) == 68, "");
+#define s_142130700_37 class_1465e3520
 #define s_142130700_34 class_146696f80
 
 struct class_1466a1e60;

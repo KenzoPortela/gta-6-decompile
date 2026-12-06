@@ -13,7 +13,7 @@ int32_t sub_1407a4c20(uint16_t a1)
     v2 = a1;
     v3 = v1->f0xc_32;
     if (v3 <= v2) {
-        if (__builtin_expect(!!(v1->f0x9c_32 + v3 > v2), 0)) {
+        if (v1->f0x9c_32 + v3 > v2) {
             return 0;
         }
     }
@@ -26,7 +26,7 @@ int8_t sub_1407a4c70(void *a1)
 
     if (a1 != NULL) {
         v1 = VCALL(a1, 1)(a1, 0x9b3abb7d);
-        if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
+        if ((uint8_t)v1 != 0) {
             return 1;
         }
     }

@@ -7,11 +7,10 @@
 #include "unsorted/142bae1a0.h"
 #include "unsorted/14503f4f0.h"
 
-uint64_t sub_144d967e0(struct s_144d967e0_0 *a1, void *a2)
+void sub_144d967e0(struct s_144d967e0_0 *a1, void *a2)
 {
-    uint32_t v1, v3, v5, v6, v8, v9, v11, v12, v13;
-    void *v2, *v4, *v10;
-    uint64_t v7;
+    uint32_t v1, v3, v5, v6, v8, v10, v11, v12;
+    void *v2, *v4, *v7, *v9;
     uint32_t local_2c;
 
     v1 = a1->f0x0_32;
@@ -22,42 +21,33 @@ uint64_t sub_144d967e0(struct s_144d967e0_0 *a1, void *a2)
     }
     v3 = (v1 >> 23) & 0x7f;
     if (v3 == 0) {
-        return v3;
+        return;
     }
-    v4 = v2;
+    v4 = v2 + ((uint64_t)v3 << 2);
     do {
-        sub_142bae1e0(&local_2c, *(uint32_u *)v4);
+        sub_142bae1e0(&local_2c, *(uint32_u *)v2);
         v5 = local_2c;
-        v6 = *(uint32_u *)&g_14ab3ce90;
-        v7 = v5 / v6;
-        v8 = *(uint32_u *)(*(uint64_u *)&g_14ab3ce88 + ((uint64_t)(v5 % v6) << 2));
-        if (v8 == -1) goto continue_b12;
-        v7 = *(uint64_u *)&g_14ab3ce78;
-        v9 = v8;
+        v6 = *(uint32_u *)(*(uint64_u *)&g_14ab3ce88 + ((uint64_t)(v5 % *(uint32_u *)&g_14ab3ce90) << 2));
+        if (v6 == -1) goto continue_b12;
+        v7 = *(ptr_u *)&g_14ab3ce78;
+        v8 = v6;
         for (;;) {
-            v10 = (void *)(v7 + (uint64_t)v9 * 12);
-            if (*(uint32_u *)v10 == v5) break;
-            v11 = *(uint32_u *)(v10 + 8);
-            if (v11 == -1) goto continue_b12;
-            v9 = v11;
+            v9 = v7 + (uint64_t)v8 * 12;
+            if (*(uint32_u *)v9 == v5) break;
+            v10 = *(uint32_u *)(v9 + 8);
+            if (v10 == -1) goto continue_b12;
+            v8 = v10;
         }
-        v12 = *(uint32_u *)(v10 + 4);
-        if (v12 == -1) {
-            v7 = v12;
-            goto continue_b12;
-        }
-        v13 = v12 & 0x3fffff;
-        if (v13 == 0x3fffff) {
-            v7 = v13;
-            goto continue_b12;
-        }
-        v7 = sub_14503f4f0(*(uint32_u *)&g_14ab3ce00, ((*(uint32_u *)&g_14ab3ce04 & 0x3f) << 22) | v13);
-        if ((int32_t)v7 > 1) {
+        v11 = *(uint32_u *)(v9 + 4);
+        if (v11 == -1) goto continue_b12;
+        v12 = v11 & 0x3fffff;
+        if (v12 == 0x3fffff) goto continue_b12;
+        if ((int32_t)sub_14503f4f0(*(uint32_u *)&g_14ab3ce00, ((*(uint32_u *)&g_14ab3ce04 & 0x3f) << 22) | v12) > 1) {
             *(uint8_t *)a2 = 1;
             break;
         }
     continue_b12:
-        v4 = v4 + 4;
-    } while ((uint64_t)v4 != (uint64_t)v2 + ((uint64_t)v3 << 2));
-    return v7;
+        v2 = v2 + 4;
+    } while (v2 != v4);
+    return;
 }

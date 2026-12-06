@@ -3,7 +3,7 @@
 #include "unsorted/14597f230.h"
 #include "unsorted/141081720.h"
 
-uint128_t sub_14597f230(void)
+void sub_14597f230(void)
 {
     *(v256_u *)&g_14a922b84 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14a922b64 = v256(0, 0, 0, 0);
@@ -13,7 +13,7 @@ uint128_t sub_14597f230(void)
     *(v256_u *)&g_14a922ae4 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14a922ac4 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14a922aa4 = v256(0, 0, 0, 0);
-    return sub_14597f280();
+    sub_14597f280(); return;
 }
 
 uint128_t sub_14597f280(void)

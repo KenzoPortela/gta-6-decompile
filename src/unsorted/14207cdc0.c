@@ -79,7 +79,7 @@ void sub_14207cdc0(struct class_14652e0f0 *a1, struct s_14207cdc0_1 *a2)
         if ((uint32_t)v9 == 0) {
             v8 = 98;
         } else {
-            v10 = sub_144dc06c0((uint32_t)v9);
+            v10 = sub_144dc06c0((uint32_t)v9, 98);
             if ((uint32_t)v10 <= (uint32_t)f32_to_i64_trunc(a1->f0xd4_f32 * 1000.0f)) {
                 v11 = a1->f0x820_64;
                 if ((v11 >> 19) & 1) {

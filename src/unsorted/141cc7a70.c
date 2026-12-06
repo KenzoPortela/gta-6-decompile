@@ -18,6 +18,7 @@ int8_t sub_141cc7a70(struct s_141cc7a70_0 *a1, uint32_t a2, uint8_t a3, uint8_t 
     void *v3;
     struct s_141c8a130_1 *v4;
     uint64_t v5, v6, v7;
+    uint8_t v8;
 
     v1 = *(uint32_u *)sub_140081740(a1, a2);
     v2 = (struct s_141cc7a70_32 *)sub_1452fb8a0(v1, 0);
@@ -42,8 +43,9 @@ int8_t sub_141cc7a70(struct s_141cc7a70_0 *a1, uint32_t a2, uint8_t a3, uint8_t 
     }
     if (a4 != 0) {
         v7 = sub_1459810d0(sub_1410a9d40(a1, a2));
+        v8 = 1;
         if ((uint8_t)v7 != 0) {
-            return 1;
+            return v8;
         }
     }
     return 0;

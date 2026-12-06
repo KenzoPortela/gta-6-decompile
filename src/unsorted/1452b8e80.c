@@ -6,12 +6,11 @@
 #include "unsorted/1404ae8c0.h"
 #include "unsorted/144deb740.h"
 
-float sub_1452b8e80(void *a1, uint32_t a2, uint64_t a3)
+void sub_1452b8e80(void *a1, uint32_t a2, uint64_t a3)
 {
     uint64_t v1, v2;
     uint32_t v3, v5, v6;
     struct s_1452b8e80_32 *v4;
-    float v7;
     uint64_t local_20;
 
     v1 = ((uint64_t)a2 << 7) + (uint64_t)a1;
@@ -32,7 +31,6 @@ float sub_1452b8e80(void *a1, uint32_t a2, uint64_t a3)
     }
     sub_144debac0(&local_20, v4);
     *(uint64_u *)(v1 + 8) = local_20;
-    v7 = 1.0f / (float)(int32_t)(uint32_t)v4->f0x3a_16;
-    *(float_u *)(v1 + 88) = v7;
-    return v7;
+    *(float_u *)(v1 + 88) = 1.0f / (float)(int32_t)(uint32_t)v4->f0x3a_16;
+    return;
 }

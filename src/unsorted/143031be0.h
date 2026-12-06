@@ -54,7 +54,7 @@ struct s_140005030_32;
 struct s_1400016d0_33;
 struct s_143031f40_32;
 
-int8_t sub_143031be0(void *a1, void *a2, void *a3, struct s_143031be0_3 *a4);
+void sub_143031be0(void *a1, void *a2, void *a3, struct s_143031be0_3 *a4);
 void sub_143031c20(struct s_143031c20_0 *a1);
 void sub_143031e50(struct s_143031e50_0 *a1);
 void sub_143031e80(struct s_143031e80_0 *a1);

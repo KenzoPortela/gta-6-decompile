@@ -5,7 +5,7 @@
 #include "unsorted/1412c9820.h"
 #include "unsorted/1412c9930.h"
 
-void class_146212a90::vf140()
+struct class_146212a90 *class_146212a90::vf140()
 {
     struct class_146212a90 *v1;
     uint8_t v2;
@@ -19,10 +19,10 @@ void class_146212a90::vf140()
         v2 = this->f0xe8_8;
         v3 = this->f0xe4_32;
         v4 = this->f0xe0_32;
-        local_18 = *(uint128_t *)(((char *)((void *)this)) + 208);
-        local_28 = *(uint128_t *)(((char *)((void *)this)) + 192);
+        local_18 = *(uint128_t *)((void *)this + 208);
+        local_28 = *(uint128_t *)((void *)this + 192);
         local_2c = this->f0xbc_32;
-        ((struct class_146212a90 *)(v1))->ctor(this->f0xb8_32, &local_2c, &local_28, ((uint64_t)(&local_18)), v4, v3, v2);
+        ((struct class_146212a90 *)(v1))->ctor(this->f0xb8_32, &local_2c, &local_28, &local_18, v4, v3, v2);
     }
-    return;
+    return v1;
 }

@@ -44,7 +44,7 @@ int8_t sub_140301640(void *a1, uint16_t a2, uint32_t a3)
     uint8_t v5;
 
     v1 = (struct s_140301640_32 *)sub_1403016a0(a1, a2, a3);
-    if (__builtin_expect(!!(v1 != NULL), 0)) {
+    if (v1 != NULL) {
         v2 = v1->f0x24_f32;
         v3 = (uint32_t)f32_to_i64_trunc(v2 * 1000.0f) + v1->f0x20_32;
         v4 = *(uint32_u *)&g_14abbef40;

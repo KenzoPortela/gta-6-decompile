@@ -7,7 +7,7 @@
 
 void sub_14548f1d0(struct class_14633bb20 *a1)
 {
-    uint32_t v1, v2;
+    uint32_t v1, v2, v3;
 
     v1 = a1->f0x24_32;
     if (((uint8_t)v1 & 8) != 0) {
@@ -18,7 +18,8 @@ void sub_14548f1d0(struct class_14633bb20 *a1)
         }
         v2 = 0xffffffef;
     }
-    sub_140bd19d0(sub_1452051f0(a1->f0x8_64), (v1 & 8) >> 3);
+    v3 = (v1 & 8) >> 3;
+    sub_140bd19d0(sub_1452051f0(a1->f0x8_64), v3);
     a1->f0x24_32 = a1->f0x24_32 & v2;
     return;
 }

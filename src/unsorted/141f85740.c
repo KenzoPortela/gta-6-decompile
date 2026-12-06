@@ -10,25 +10,26 @@
 
 void sub_141f85740(void *a1)
 {
-    uint64_t v1;
-    void *v2;
-    struct s_141f85740_32 *v3;
-    struct s_1452dfd90_0 *v4;
+    void *v1, *v3;
+    uint64_t v2;
+    struct s_141f85740_32 *v4;
+    struct s_1452dfd90_0 *v5;
 
-    v1 = 0;
+    v1 = a1 + 6200;
+    v2 = 0;
     do {
-        v2 = a1 + 6200 + v1;
-        v3 = *(ptr_u *)v2;
-        if (v3 == NULL || v3->f0x30_8 != 2) goto continue_b2;
+        v3 = v1 + v2;
+        v4 = *(ptr_u *)v3;
+        if (v4 == NULL || v4->f0x30_8 != 2) goto continue_b2;
         sub_140004b40(&g_14abbf350);
-        v4 = *(ptr_u *)v2;
-        if (v4 != NULL) {
-            sub_1452dfd90(v4, v2);
+        v5 = *(ptr_u *)v3;
+        if (v5 != NULL) {
+            sub_1452dfd90(v5, v3);
         }
-        *(uint64_u *)v2 = 0;
+        *(uint64_u *)v3 = 0;
         sub_144d9dab0(&g_14abbf350);
     continue_b2:
-        v1 = v1 + 8;
-    } while (v1 != 256);
+        v2 = v2 + 8;
+    } while (v2 != 256);
     return;
 }

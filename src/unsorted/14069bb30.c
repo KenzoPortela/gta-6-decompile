@@ -5,9 +5,9 @@
 #include "unsorted/14049b9a0.h"
 #include "unsorted/144edd480.h"
 
-void sub_14069bb30(void)
+int8_t sub_14069bb30(void)
 {
-    sub_14069bb40(*(uint64_u *)&g_14a922f98); return;
+    return sub_14069bb40(*(uint64_u *)&g_14a922f98);
 }
 
 int8_t sub_14069bb40(struct class_1463f1b30 *a1)

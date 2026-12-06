@@ -6,11 +6,10 @@
 #include "unsorted/144cde4d0.h"
 #include "unsorted/1451d2260.h"
 
-void sub_145e9cd50(struct s_1451d2260_0 *a1, uint64_t a2, void *a3)
+int8_t sub_145e9cd50(struct s_1451d2260_0 *a1, uint64_t a2, void *a3)
 {
     uint64_t local_8;
 
     local_8 = a2;
-    sub_1415225e0(&g_14abbe9a8, a1, &local_8, a3, 0);
-    return;
+    return sub_1415225e0(&g_14abbe9a8, a1, &local_8, a3, 0);
 }

@@ -10,7 +10,7 @@
 #include "unsorted/1413c9c50.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_14173f740(struct s_14173f740_0 *a1)
+uint64_t sub_14173f740(struct s_14173f740_0 *a1)
 {
     uint32_t v1, v3, v4, v5;
     struct s_14173f740_32 *v2;
@@ -19,18 +19,21 @@ void sub_14173f740(struct s_14173f740_0 *a1)
     sub_140004b40(&g_147bc1488);
     v1 = a1->f0x8_32;
     if (v1 == 0x1ffff) {
-        sub_144d9dab0(&g_147bc1488); return;
+        return sub_144d9dab0(&g_147bc1488);
     }
     v2 = *(ptr_u *)&g_149eddc80;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((v1 ^ v4) <= 0x1ffff && (v5 = v2->f0x30_32, (v4 & v5) == v5)) {
-        v6 = (void *)v2->f0x0_64;
-        if (v6 != NULL) {
-            sub_14173f7c0(v6 + v3 * v2->f0x8_32);
+    if ((v1 ^ v4) <= 0x1ffff) {
+        v5 = v2->f0x30_32;
+        if ((v4 & v5) == v5) {
+            v6 = (void *)v2->f0x0_64;
+            if (v6 != NULL) {
+                sub_14173f7c0(v6 + v3 * v2->f0x8_32);
+            }
         }
     }
-    sub_144d9dab0(&g_147bc1488); return;
+    return sub_144d9dab0(&g_147bc1488);
 }
 
 void sub_14173f7c0(struct s_14173f7c0_0 *a1)

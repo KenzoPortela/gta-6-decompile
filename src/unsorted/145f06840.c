@@ -4,23 +4,24 @@
 
 void *sub_145f06840(uint32_t a1, void *a2)
 {
-    void *v1, *v3;
-    uint64_t v2;
+    void *v1, *v4;
+    uint64_t v2, v3;
 
     if (a1 == 0) {
         v1 = NULL;
     } else {
-        v2 = 0;
+        v2 = (uint64_t)a1 << 3;
+        v3 = 0;
         do {
-            v3 = *(ptr_u *)(a2 + v2);
-            if (v3 == NULL) goto continue_b6;
-            if ((uint8_t)VCALL(v3, 0)(v3, 0x5af436cc)   != 0) {
-                v1 = (uint8_t)VCALL(v3, 0)(v3, 0x5af436cc)   != 0 ? v3 : NULL;
+            v4 = *(ptr_u *)(a2 + v3);
+            if (v4 == NULL) goto continue_b6;
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 0))(v4, 0x5af436cc)   != 0) {
+                v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(v4, 0))(v4, 0x5af436cc)   != 0 ? v4 : NULL;
                 return v1;
             }
         continue_b6:
-            v2 = v2 + 8;
-        } while ((uint64_t)a1 << 3 != v2);
+            v3 = v3 + 8;
+        } while (v2 != v3);
         v1 = NULL;
     }
     return v1;

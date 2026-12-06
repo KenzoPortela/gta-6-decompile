@@ -44,7 +44,7 @@ extern v128_t g_14a951adc;
 extern v128_t g_14a951ae0;
 
 struct s_1443be9f0_0 *sub_1443be9d0(struct s_1443be9f0_0 *a1);
-double sub_1443be9f0(struct s_1443be9f0_0 *a1);
+void sub_1443be9f0(struct s_1443be9f0_0 *a1);
 
 #ifdef __cplusplus
 }

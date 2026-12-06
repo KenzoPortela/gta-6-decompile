@@ -14,10 +14,10 @@
 
 int32_t sub_145896460(struct s_145896460_0 *a1, struct s_145896460_1 *a2, void *a3)
 {
-    uint32_t v1, v2, v5, v6, v9;
+    uint32_t v1, v2, v5, v6, v9, v10;
     void *v3;
     bool v4, v8;
-    uint64_t v7, v10;
+    uint64_t v7, v11;
     uint32_t local_a40;
     uint32_t local_a3c;
     uint32_t local_a38;
@@ -50,13 +50,14 @@ int32_t sub_145896460(struct s_145896460_0 *a1, struct s_145896460_1 *a2, void *
         }
         v9 = local_a40;
         if (v9 != 0) {
+            v10 = ((uint64_t)v2 & 0xffffffffffffff00) | 1;
             *(uint32_u *)&local_a34[32] = 0;
             *(uint8_t *)local_a34 = 1;
-            v10 = a2->f0x48_64;
+            v11 = a2->f0x48_64;
             *(uint16_u *)local_a10 = 0;
             *(uint8_t *)&local_a10[2] = 1;
             *(uint16_u *)&local_a10[72] = 0;
-            *(uint64_u *)&local_a34[4] = v10;
+            *(uint64_u *)&local_a34[4] = v11;
             *(uint32_u *)&local_a34[20] = 0x3f800000;
             *(v256_u *)&local_a10[8] = v256(0, 0, 0, 0);
             *(v256_u *)&local_a10[40] = v256(0, 0, 0, 0);
@@ -72,7 +73,7 @@ int32_t sub_145896460(struct s_145896460_0 *a1, struct s_145896460_1 *a2, void *
             *(ptr_u *)&local_a10[120] = local_908;
             sub_143989e10(v9, local_a10, local_a34);
             *(uint32_u *)a3 = *(uint32_u *)&local_a34[20];
-            return ((uint64_t)v2 & 0xffffffffffffff00) | 1;
+            return v10;
         }
         *(uint32_u *)a3 = 0x3f800000;
         return ((uint64_t)v2 & 0xffffffffffffff00) | 1;

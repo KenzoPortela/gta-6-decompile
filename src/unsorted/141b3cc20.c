@@ -3,7 +3,7 @@
 #include "unsorted/141b3cc20.h"
 #include "unsorted/140005a50.h"
 
-uint128_t sub_141b3cc20(void *a1, struct s_141b3cc20_1 *a2, void *a3, uint32_t a4)
+void sub_141b3cc20(void *a1, struct s_141b3cc20_1 *a2, void *a3, uint32_t a4)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13;
 
@@ -24,5 +24,5 @@ uint128_t sub_141b3cc20(void *a1, struct s_141b3cc20_1 *a2, void *a3, uint32_t a
         v13 = v13 ^ u128(0x8000000080000000, 0x8000000080000000);
     }
     *(uint128_t *)a3 = v13;
-    return v13;
+    return;
 }

@@ -65,29 +65,22 @@ void sub_1459086e0(struct class_146522430 *a1, void *a2, struct s_1459086e0_2 *a
     v12 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7)));
     v13 = as_f32(rsqrtss(as_u32(v12)));
     v14 = f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(f32_min_x86(*(float_u *)&g_149aa3234, 0.5f * a1->f0x234_f32)) ^ u128(0x8000000080000000, 0x8000000080000000))), f32_min_x86(0.0f, as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v12) & as_u32(f32_fma(f32_fma(v13 * v13 * v12, -0.5f, 0.5f), v13, v13) * v12)) - *(float_u *)&g_149aa3230));
-    if (v9 == 0x1ffff) {
-        local_88 = *(uint128_t *)((void *)a1 + 384);
-    } else {
+    if (v9 != 0x1ffff) {
         v15 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v8 >> 17) & 0x1f) << 3));
         if (v15 != NULL) {
             v16 = *(uint32_u *)(v15->f0x28_64 + (v9 << 2));
-            if (((v16 >> 17) & 0x3ff) != v8 >> 22) {
-                local_88 = *(uint128_t *)((void *)a1 + 384);
-            } else {
+            if (((v16 >> 17) & 0x3ff) == v8 >> 22) {
                 v17 = v15->f0x30_32;
-                if ((v16 & v17) != v17) {
-                    local_88 = *(uint128_t *)((void *)a1 + 384);
-                } else if (v15->f0x0_64 == 0) {
-                    local_88 = *(uint128_t *)((void *)a1 + 384);
-                } else {
+                if ((v16 & v17) == v17 && v15->f0x0_64 != 0) {
                     local_78 = *(uint128_t *)((void *)a1 + 384);
                     sub_141b40fc0(v8, a1->f0x340_64, &local_88, &local_78);
+                    goto L_b11;
                 }
             }
-        } else {
-            local_88 = *(uint128_t *)((void *)a1 + 384);
         }
     }
+    local_88 = *(uint128_t *)((void *)a1 + 384);
+L_b11:
     v18 = v_shuffle32x4((uint128_t)as_u32(v14), (uint128_t)as_u32(v14), 0, 0, 0, 0);
     *(uint128_t *)((void *)a4 + 48) = v_shuffle32x4(v_shuffle32x4(v7, v7, 0, 0, 0, 0), v_fmuladd32x4(v_fneg32x4(v18), local_88, v6), 4, 5, 2, 3);
     a4->f0x204_f32 = a4->f0x204_f32 - f32_max_x86(as_f32((uint32_t)v18 ^ 0x80000000), v14);

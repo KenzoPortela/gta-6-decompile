@@ -10,10 +10,10 @@
 #include "unsorted/144f9fd70.h"
 #include "unsorted/145efa190.h"
 
-float sub_14551e760(struct s_14551e760_0 *a1, void *a2, void *a3)
+void sub_14551e760(struct s_14551e760_0 *a1, void *a2, void *a3)
 {
-    uint32_t v1, v72, v76;
-    uint64_t v2, v12, v21, v52, v78;
+    uint32_t v1, v74;
+    uint64_t v2, v12, v21, v52, v76;
     struct s_14551e760_33 *v3;
     struct s_14551e760_35 *v4;
     uint8_t v5;
@@ -22,12 +22,12 @@ float sub_14551e760(struct s_14551e760_0 *a1, void *a2, void *a3)
         v48, v49, v50, v51, v53, v54, v55, v56, v57, v58, v59, v60, v61;
     uint16_t v10, v11;
     struct s_14551e760_36 *v62;
-    float v63, v64, v69, v70, v71, v73, v74, v77, v79, v80;
+    float v63, v64, v69, v70, v71, v72, v75, v77;
     void *v65;
     struct s_14551e760_37 *v66;
     struct s_14551e760_38 *v67;
     struct s_14551e760_39 *v68;
-    struct s_14551e760_40 *v75;
+    struct s_14551e760_40 *v73;
 
     *(uint32_u *)a2 = 0xc9742400;
     v1 = a1->f0x688_32;
@@ -168,40 +168,35 @@ L_b10:
         }
     }
     if (v62->f0xc_8 == 4) {
-        v70 = f32_max_x86(a1->f0x648_f32 - a1->f0x6e8_f32, 0.0f);
-        v71 = v64 - v70;
-        *(float_u *)a3 = v71;
-        v64 = v71;
-        v72 = as_u32(v70);
+        v70 = v64 - f32_max_x86(a1->f0x648_f32 - a1->f0x6e8_f32, 0.0f);
+        *(float_u *)a3 = v70;
+        v64 = v70;
         v13 = 0;
-    } else {
-        v72 = 0xba83126f;
     }
-    v73 = v64 - a1->f0x6cc_f32;
-    v74 = v73;
-    *(float_u *)a3 = v73;
-    v75 = (struct s_14551e760_40 *)sub_144fa1860(*(uint32_u *)v65);
-    v76 = a1->f0x234_32;
-    if (v75 != NULL) {
-        if (((a1->f0x220_32 & 0x1000) | (v76 & 0x10000000)) != 0 && (v75->f0xe59_8 & 0x40) != 0) {
-            v77 = v73 + -0.04f;
-            *(float_u *)a3 = v77;
-            v74 = v77;
+    v71 = v64 - a1->f0x6cc_f32;
+    v72 = v71;
+    *(float_u *)a3 = v71;
+    v73 = (struct s_14551e760_40 *)sub_144fa1860(*(uint32_u *)v65);
+    v74 = a1->f0x234_32;
+    if (v73 != NULL) {
+        if (((a1->f0x220_32 & 0x1000) | (v74 & 0x10000000)) != 0 && (v73->f0xe59_8 & 0x40) != 0) {
+            v75 = v71 + -0.04f;
+            *(float_u *)a3 = v75;
+            v72 = v75;
         }
     }
-    if (!((v76 >> 26) & 1)) {
+    if (!((v74 >> 26) & 1)) {
         if ((a1->f0x223_8 & 8) == 0 || (int8_t)a1->f0x224_8 < 0) {
-            return as_f32(v72);
+            return;
         }
     }
-    v78 = *(uint64_u *)(v62->f0x0_64 + 56);
-    if (v78 != (uint64_t)sub_145efa190) {
-        v79 = as_f32((uint32_t)((fn_t)v78)(v62, v13));
-        v74 = *(float_u *)a3;
+    v76 = *(uint64_u *)(v62->f0x0_64 + 56);
+    if (v76 != (uint64_t)sub_145efa190) {
+        v77 = as_f32(((uint32_t (*)(FD_ANYARGS))((fn_t)v76))(v62, v13));
+        v72 = *(float_u *)a3;
     } else {
-        v79 = as_f32(as_u32(v62->f0xe0_f32 + v62->f0x28_f32) ^ 0x80000000);
+        v77 = as_f32(as_u32(v62->f0xe0_f32 + v62->f0x28_f32) ^ 0x80000000);
     }
-    v80 = f32_min_x86(v74, v79);
-    *(float_u *)a3 = v80;
-    return v80;
+    *(float_u *)a3 = f32_min_x86(v72, v77);
+    return;
 }

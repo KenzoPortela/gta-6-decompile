@@ -10,7 +10,7 @@ void sub_14405b310(void *a1)
     if (a1 != NULL) {
         v1 = *(uint64_u *)a1;
         if (v1 != 0) {
-            sub_144d9c130(v1); return;
+            sub_144d9c130(v1, 72); return;
         }
     }
     return;

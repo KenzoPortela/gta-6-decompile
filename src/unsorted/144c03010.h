@@ -54,11 +54,11 @@ extern uint32_t g_14a9ec9e0;
 
 void sub_144c03010(struct s_144c03030_0 *a1, void *a2, int32_t a3);
 void sub_144c03030(struct s_144c03030_0 *a1, struct s_144c03030_1 *a2, int32_t a3, uint8_t a4);
-void sub_144c03250(void);
+uint64_t sub_144c03250(void);
 void sub_144c03260(struct s_144c03260_0 *a1);
 void sub_144c03280(struct s_144c03280_0 *a1, struct s_144c03280_1 *a2, uint8_t a3, uint32_t a4);
 void sub_144c033a0(struct s_141b61240_0 *a1, int32_t a2);
-void sub_144c034b0(void);
+uint64_t sub_144c034b0(void);
 
 #ifdef __cplusplus
 }

@@ -16,7 +16,7 @@ int32_t sub_143720ef0(struct s_143720ef0_0 *a1, struct s_143720ef0_1 *a2)
 
     if (a1->f0x0_32 != 0) {
         rsi = (struct s_143720ef0_32 *)a2->f0x18_64;
-        if ((uint8_t)VCALL(rsi, 1)(rsi, 3)   != 0 && (v1 = rsi->f0xc8_32, (*(uint32_u *)((void *)a1 + ((uint64_t)(v1 >> 5) << 2)) >> (v1 & 0x1f)) & 1)) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(rsi, 1))(rsi, 3)   != 0 && (v1 = rsi->f0xc8_32, (*(uint32_u *)((void *)a1 + ((uint64_t)(v1 >> 5) << 2)) >> (v1 & 0x1f)) & 1)) {
             return 0;
         }
     }

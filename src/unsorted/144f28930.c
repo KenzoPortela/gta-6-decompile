@@ -37,8 +37,8 @@ void sub_144f28930(struct s_144f28930_0 *a1, struct s_144f28930_1 *a2, float a3)
         for (;;) {
             sub_1400955c0(a2->f0x0_32, a2->f0x8_32, a1->f0x40_64 + v6);
             v7 = v7 + 1;
-            if (v7 >= a1->f0x8_32) break;
             v6 = v6 + 96;
+            if (v7 >= a1->f0x8_32) break;
         }
     }
     return;

@@ -19,7 +19,7 @@ void class_1461a9ca0::sub_141874700(void *a2, struct s_14050c330_0 *a3, uint64_t
     *(uint16_u *)&local_38[4] = 0xff02;
     *(uint32_u *)local_40 = 9;
     *(uint16_u *)&local_40[4] = 1;
-    VCALL(&self->f0x40_64, 3)(((char *)((void *)self)) + 64, &local_44, 4, 11, local_40, a2, 8, 12, local_38);
+    VCALL(&self->f0x40_64, 3)((void *)self + 64, &local_44, 4, 11, local_40, a2, 8, 12, local_38);
     v1 = local_44;
     if (v1 != 0) {
         sub_1418747a0(a3, v1);

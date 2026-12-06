@@ -15,13 +15,13 @@ int8_t class_146642c60::vf4()
     uint8_t local_28[12];
 
     v1 = (struct s_142104970_32 *)((fn_t)*(uint64_u *)(g_149e33a20 + ((int64_t)(int32_t)this->f0x10_32 << 3)))(g_149e33a20);
-    sub_14034fbf0(((struct s_140004ce0_1 *)(local_28)));
+    sub_14034fbf0(local_28);
     v2 = *(uint32_u *)&local_28[8];
     if (v2 != 0) {
-        sub_14034fbf0(((struct s_140004ce0_1 *)(local_28)));
+        sub_14034fbf0(local_28);
         v3 = (uint64_t)(v2 - 1) << 4;
         if (*(uint64_u *)(*(uint64_u *)local_28 + v3) != 0) {
-            sub_14034fbf0(((struct s_140004ce0_1 *)(local_28)));
+            sub_14034fbf0(local_28);
             v4 = *(ptr_u *)(*(uint64_u *)local_28 + v3);
             if (v1 == NULL) {
                 v5 = 0;

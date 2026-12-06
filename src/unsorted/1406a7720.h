@@ -44,7 +44,7 @@ struct s_1406a7720_0;
 struct s_1406a7720_1;
 
 void sub_1406a7720(struct s_1406a7720_0 *a1, struct s_1406a7720_1 *a2);
-float sub_1406a7800(void *a1, uint128_t a2, uint128_t a3);
+void sub_1406a7800(void *a1, uint128_t a2, uint128_t a3);
 
 #ifdef __cplusplus
 }

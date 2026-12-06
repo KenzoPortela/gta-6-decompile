@@ -40,7 +40,7 @@ struct s_1419011e0_16 *sub_1419011e0(uint8_t a1)
     return v3;
 }
 
-int32_t sub_141901250(uint32_t a1, uint8_t a2)
+void sub_141901250(uint32_t a1, uint8_t a2)
 {
     uint64_t v1;
 
@@ -50,5 +50,5 @@ int32_t sub_141901250(uint32_t a1, uint8_t a2)
         *(uint8_t *)(g_1497df83b + v1) = 1;
         *(uint8_t *)(g_1497df83e + v1) = 0;
     }
-    return a1;
+    return;
 }

@@ -7,9 +7,9 @@
 #include "unsorted/144e58ce0.h"
 #include "unsorted/145226dc0.h"
 
-void sub_140b1af20(struct s_140b1af20_0 *a1)
+int32_t sub_140b1af20(struct s_140b1af20_0 *a1)
 {
-    sub_140b1af30(a1->f0x9c_32); return;
+    return sub_140b1af30(a1->f0x9c_32);
 }
 
 int32_t sub_140b1af30(uint32_t a1)

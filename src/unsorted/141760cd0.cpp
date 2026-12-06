@@ -4,9 +4,9 @@
 #include "unsorted/1402669c0.h"
 #include "unsorted/140502de0.h"
 
-void class_1463a01e0::vf32()
+uint64_t class_1463a01e0::vf32()
 {
-    sub_141760cf0(((void *)(this->f0x8_64)), this->f0x10_32, 0); return;
+    return sub_141760cf0(this->f0x8_64, this->f0x10_32, 0);
 }
 
 uint64_t sub_141760cf0(void *a1, uint32_t a2, uint64_t a3)

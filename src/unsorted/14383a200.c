@@ -7,7 +7,7 @@
 #include "unsorted/144f9fd70.h"
 #include "unsorted/14531ddb0.h"
 
-uint128_t sub_14383a200(struct s_14383a200_0 *a1, float a2, float a3)
+void sub_14383a200(struct s_14383a200_0 *a1, float a2, float a3)
 {
     uint64_t v1;
     struct s_14383a200_33 *v2;
@@ -20,5 +20,5 @@ uint128_t sub_14383a200(struct s_14383a200_0 *a1, float a2, float a3)
             v2->f0x5a8_8 = v2->f0x5a8_8 | 4;
         }
     }
-    return 0;
+    return;
 }

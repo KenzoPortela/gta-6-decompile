@@ -18,7 +18,7 @@
 #include "unsorted/144f3e760.h"
 #include "unsorted/145456240.h"
 
-void sub_14296fa50(struct s_14296fa50_0 *a1, float a2)
+uint64_t sub_14296fa50(struct s_14296fa50_0 *a1, float a2)
 {
     uint64_t v1, v5, v8;
     uint32_t v2, v9;
@@ -41,18 +41,21 @@ void sub_14296fa50(struct s_14296fa50_0 *a1, float a2)
         v4 = v3->f0x3b8_32;
         if (v4 >= 1) {
             v5 = 0;
-            do {
-                if ((uint32_t)*(uint16_u *)((void *)v3 + (v5 << 2) + 850) << 16 == 0x720000) {
-                    if (sub_144f3ea40(v3->f0x650_64, 114) == 0) break;
-                    return;
-                }
+            for (;;) {
+                if ((uint32_t)*(uint16_u *)((void *)v3 + (v5 << 2) + 850) << 16 == 0x720000) break;
                 v5 = v5 + 1;
-            } while ((uint64_t)v4 != v5);
+                if ((uint64_t)v4 == v5) goto L_b2;
+            }
+            v6 = (struct s_14296fa50_33 *)sub_144f3ea40(v3->f0x650_64, 114);
+            if (v6 != NULL) {
+                return (uint64_t)v6;
+            }
         }
     }
+L_b2:
     v6 = (struct s_14296fa50_33 *)sub_14099e5d0(a1->f0x20_32);
     if (v6 == NULL) {
-        return;
+        return (uint64_t)v6;
     }
     v7 = (struct s_144f01450_0 *)sub_144f013e0(v2);
     if (v7 != NULL) {
@@ -73,6 +76,6 @@ L_b6:
     *(float_u *)&local_70[16] = a2;
     *(ptr_u *)&local_58[16] = (void *)sub_141b7b630;
     *(ptr_u *)&local_58[24] = (void *)sub_140004380;
-    sub_1402e5b80(4, local_58);
-    return;
+    v6 = (struct s_14296fa50_33 *)sub_1402e5b80(4, local_58);
+    return (uint64_t)v6;
 }

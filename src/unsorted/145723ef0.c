@@ -35,9 +35,9 @@ int8_t sub_145723ef0(struct class_146399310 *a1)
         if ((uint8_t)sub_142f482d0(a1) == 0) {
             return 0;
         }
-        ((void (*)(FD_ANYARGS))sub_140f513b0)(a1,   &v4);
+        sub_140f513b0(a1,   &v4);
         if ((a1->f0xb247_8 & 8) == 0) {
-            ((void (*)(FD_ANYARGS))sub_142f483a0)(a1,   &v4);
+            sub_142f483a0(a1,   &v4);
         }
     }
     return 1;

@@ -17,7 +17,7 @@ struct class_14641c310 *class_14641c310::deleting_dtor(uint32_t a2)
     }
     this->f0x18_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 16);
     }
     return this;
 }

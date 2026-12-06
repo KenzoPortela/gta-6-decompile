@@ -23,9 +23,9 @@ struct s_1400016d0_33 *class_146206830::vf4()
 
     v1 = (struct s_140872980_1 *)sub_141d6ea20(this->f0xe0_32);
     if (v1 == NULL) {
-        sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_1468fdcb8)), 1, 380, 0x297faea2);
+        sub_1457d1ec0(&g_1468fdcb8, 1, 380, 0x297faea2);
     } else {
-        sub_145b541f0(this, ((struct class_1466d3c90 *)(v1)));
+        sub_145b541f0(this, v1);
         sub_145b54120(this->f0xc8_32, v1);
     }
     return v1;
@@ -55,22 +55,23 @@ void sub_145b54190(void *a1)
     void *v2;
     uint64_t v3, v4;
 
-    sub_140004b40(((struct s_140004b40_0 *)(&g_1476d5b90)));
+    sub_140004b40(&g_1476d5b90);
     v1 = *(uint16_u *)&g_149096d00;
     if (v1 == 0) {
-        sub_144d9dab0(((struct s_140004b40_0 *)(&g_1476d5b90))); return;
+        sub_144d9dab0(&g_1476d5b90); return;
     }
     v2 = *(ptr_u *)&g_149096cf8;
     v3 = 8;
     v4 = 0;
-    for (; *(uint64_u *)(((char *)(v2)) + v3) != (uint64_t)a1; v3 = v3 + 64) {
+    while (*(uint64_u *)(v2 + v3) != (uint64_t)a1) {
         v4 = v4 + 1;
+        v3 = v3 + 64;
         if (v1 == v4) {
-            sub_144d9dab0(((struct s_140004b40_0 *)(&g_1476d5b90))); return;
+            sub_144d9dab0(&g_1476d5b90); return;
         }
     }
     sub_145eb8330(v4);
-    sub_144d9dab0(((struct s_140004b40_0 *)(&g_1476d5b90))); return;
+    sub_144d9dab0(&g_1476d5b90); return;
 }
 
 void sub_145b541f0(struct class_146206830 *a1, struct s_145b541f0_1 *a2)
@@ -81,10 +82,10 @@ void sub_145b541f0(struct class_146206830 *a1, struct s_145b541f0_1 *a2)
     uint8_t local_48[48];
 
     a1->vt->vf10(a1, local_58);
-    v1 = *(uint128_t *)(((char *)((void *)a1)) + 96);
-    *(v256_u *)local_48 = *(v256_u *)(((char *)((void *)a1)) + 64);
+    v1 = *(uint128_t *)((void *)a1 + 96);
+    *(v256_u *)local_48 = *(v256_u *)((void *)a1 + 64);
     *(uint128_t *)&local_48[32] = v1;
-    local_68 = *(uint128_t *)(((char *)((void *)a1)) + 112);
+    local_68 = *(uint128_t *)((void *)a1 + 112);
     sub_144ea6fe0(a2, &local_68, local_48, local_58);
     a2->f0x20_8 = a1->f0x128_8;
     sub_141416e80();

@@ -47,7 +47,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145c654e0.h"
 
-void sub_145c64eb0(void)
+int32_t sub_145c64eb0(void)
 {
     float v1, v2;
 
@@ -56,21 +56,21 @@ void sub_145c64eb0(void)
     *(uint64_u *)&g_1492db3d0 = 127;
     *(uint64_u *)&g_1492db3e0 = 8;
     *(uint64_u *)&g_1492db3f0 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_1492db3f0)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_1492db3f0 + 8) = 0x8080808080808080;
     *(uint64_u *)&g_1492db480 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_1492db480)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_1492db480 + 8) = 0x8080808080808080;
     *(uint64_u *)&g_1492db510 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_1492db510)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_1492db510 + 8) = 0x8080808080808080;
     *(uint64_u *)&g_1492db5a0 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_1492db5a0)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_1492db5a0 + 8) = 0x8080808080808080;
     *(uint64_u *)&g_1492db630 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_1492db630)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_1492db630 + 8) = 0x8080808080808080;
     *(uint64_u *)&g_1492db6c0 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_1492db6c0)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_1492db6c0 + 8) = 0x8080808080808080;
     *(uint64_u *)&g_1492db750 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_1492db750)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_1492db750 + 8) = 0x8080808080808080;
     *(uint64_u *)&g_1492db7e0 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_1492db7e0)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_1492db7e0 + 8) = 0x8080808080808080;
     *(uint16_u *)&g_1492db870 = 64;
     *(uint16_u *)&g_1492dc080 = 255;
     atexit(sub_143c64290);
@@ -78,7 +78,7 @@ void sub_145c64eb0(void)
     *(uint64_u *)&g_1492dc098 = 127;
     *(uint64_u *)&g_1492dc0a0 = 127;
     *(uint64_u *)&g_1492dc0b0 = 0x3f8000003f800000;
-    *(uint64_u *)(((char *)((void *)&g_1492dc0b0)) + 8) = 0x3f8000003f800000;
+    *(uint64_u *)((void *)&g_1492dc0b0 + 8) = 0x3f8000003f800000;
     v1 = as_f32(rsqrtss(0x40000000));
     *(float_u *)&g_1492dc0c0 = f32_fma(f32_fma(-0.5f, v1 * v1 * 2.0f, 0.5f), v1, v1) * 2.0f;
     v2 = as_f32(rsqrtss(0x478d0400));
@@ -220,5 +220,5 @@ void sub_145c64eb0(void)
     ((struct class_14653cb30 *)((struct class_14653cb30 *)&g_1492dcd98))->ctor();
     atexit(sub_143c64490);
     ((struct class_14653cf70 *)((struct class_14653cf70 *)&g_149e3f1a8))->ctor();
-    atexit(sub_143c644a0); return;
+    return atexit(sub_143c644a0);
 }

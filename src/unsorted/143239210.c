@@ -4,7 +4,7 @@
 #include "unsorted/140312660.h"
 #include "unsorted/14042ae30.h"
 
-void sub_143239210(void)
+uint64_t sub_143239210(void)
 {
     uint64_t v1;
     void *v2;
@@ -17,5 +17,5 @@ void sub_143239210(void)
             v1 = v1 + 1;
         } while (v1 < *(uint16_u *)&g_14a94d9d8);
     }
-    sub_14042ae30(); return;
+    return sub_14042ae30();
 }

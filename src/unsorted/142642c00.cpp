@@ -9,11 +9,10 @@ int32_t class_146204bd0::vf4()
     uint64_t rbx;
     uint32_t v1;
 
+    v1 = (rbx & 0xffffffffffffff00) | 2;
     if ((uint8_t)sub_145cb8790() != 0) {
         sub_1456aa750(this);
         v1 = (rbx & 0xffffffffffffff00) | 1;
-    } else {
-        v1 = (rbx & 0xffffffffffffff00) | 2;
     }
     return v1;
 }

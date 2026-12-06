@@ -5,8 +5,10 @@
 
 int8_t sub_14405de90(uint64_t a1, uint32_t a2, int32_t a3)
 {
-    bool v1;
+    uint64_t v1;
+    bool v2;
 
-    v1 = sub_overflow_s8(0, *(uint8_t *)(sub_1411a2920(a1, a2, (uint32_t)(a3 >> 4)) + ((uint32_t)a3 & 0xf)));
-    return v1;
+    v1 = (uint32_t)a3 & 0xf;
+    v2 = sub_overflow_s8(0, *(uint8_t *)(sub_1411a2920(a1, a2, (uint32_t)(a3 >> 4)) + v1));
+    return v2;
 }

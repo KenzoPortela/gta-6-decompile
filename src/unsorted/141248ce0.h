@@ -12,7 +12,7 @@ extern "C" {
 struct s_140095400_0;
 struct s_1400016d0_33;
 
-void sub_141248ce0(struct s_141248ce0_0 *a1);
+int32_t sub_141248ce0(struct s_141248ce0_0 *a1);
 int32_t sub_141248d70(struct s_141248d70_0 *a1);
 
 #ifdef __cplusplus

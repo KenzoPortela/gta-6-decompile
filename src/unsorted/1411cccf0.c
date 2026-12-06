@@ -30,10 +30,14 @@ void sub_1411cccf0(struct s_1411cccf0_0 *a1)
                 v5 = *(ptr_u *)&g_14abbe2e8;
                 v6 = v4 & 0x1ffff;
                 v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
-                if ((~v7 & v5->f0x30_32) == 0 && (v7 & 0x7fe0000) == (v4 & 0xfffe0000)) {
-                    v8 = (void *)v5->f0x0_64;
-                    if (v8 != NULL && (*(uint8_t *)(v8 + v6 * v5->f0x8_32 + 256) & 0x10) == 0) {
-                        return;
+                if ((~v7 & v5->f0x30_32) == 0) {
+                    if ((v7 & 0x7fe0000) == (v4 & 0xfffe0000)) {
+                        v8 = (void *)v5->f0x0_64;
+                        if (v8 != NULL) {
+                            if ((*(uint8_t *)(v8 + v6 * v5->f0x8_32 + 256) & 0x10) == 0) {
+                                return;
+                            }
+                        }
                     }
                 }
             }

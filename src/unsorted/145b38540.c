@@ -16,7 +16,7 @@ void sub_145b38540(uint32_t a1, void *a2)
     return;
 }
 
-int8_t sub_145b385a0(struct s_145b385a0_0 *a1, void *a2)
+void sub_145b385a0(struct s_145b385a0_0 *a1, void *a2)
 {
     uint32_t v1;
     void *v2;
@@ -29,5 +29,5 @@ int8_t sub_145b385a0(struct s_145b385a0_0 *a1, void *a2)
     }
     a1->f0x35_8 = 1;
     a1->f0x37_8 = 1;
-    return 1;
+    return;
 }

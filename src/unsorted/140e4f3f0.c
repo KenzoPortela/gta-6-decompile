@@ -10,10 +10,11 @@
 #include "unsorted/1451ad2b0.h"
 #include "unsorted/14595d3a0.h"
 
-void sub_140e4f3f0(struct s_140e4f3f0_0 *a1, int32_t a2)
+int32_t sub_140e4f3f0(struct s_140e4f3f0_0 *a1, int32_t a2)
 {
     struct s_140e4f3f0_32 *v1;
     struct s_140e4f3f0_33 *v2;
+    uint64_t v3;
 
     if ((int32_t)a1->f0xb268_32 < a2) {
         a1->f0xb268_32 = a2;
@@ -28,7 +29,8 @@ void sub_140e4f3f0(struct s_140e4f3f0_0 *a1, int32_t a2)
             sub_140e4f470(v2, (uint32_t)a2, 0, 1);
         }
     }
-    a1->f0xb1dc_32 = (uint32_t)sub_144fd53c0();
+    v3 = sub_144fd53c0();
+    a1->f0xb1dc_32 = v3;
     a1->f0xb242_8 = a1->f0xb242_8 & 0xfb;
-    return;
+    return v3;
 }

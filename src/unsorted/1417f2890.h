@@ -48,7 +48,7 @@ extern const uint8_t g_1461af3b0[];
 
 void sub_1417f2890(struct s_1417f2890_0 *a1, void *a2, void *a3);
 void sub_1417f2920(struct s_1417f2920_0 *a1, void *a2, void *a3, uint8_t a4, uint32_t a5);
-int32_t sub_1417f2c70(struct s_1417f2c70_0 *a1, void *a2, struct s_1417f2c70_2 *a3, void *a4, uint8_t a5, uint8_t a6, uint64_t a7);
+void sub_1417f2c70(struct s_1417f2c70_0 *a1, void *a2, struct s_1417f2c70_2 *a3, void *a4, uint8_t a5, uint8_t a6, uint64_t a7);
 int32_t sub_1417f2cf0(struct s_1422f4100_1 *a1, void *a2, struct s_1422f4100_1 *a3, void *a4, uint8_t a5, uint8_t a6);
 int8_t sub_1417f2d90(struct s_1422f4100_1 *a1, void *a2, void *a3, uint8_t a4, uint8_t a5);
 int8_t sub_1417f2e80(struct s_1422f4100_1 *a1, void *a2, void *a3, uint8_t a4);

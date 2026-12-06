@@ -4,9 +4,9 @@
 
 void sub_1452ff2d0(void *a1, void *a2, void *a3, uint32_t a4)
 {
-    uint64_t v1, v3, v4, v6, v7;
-    float v2, v5, v9;
-    void *v8;
+    uint64_t v1, v3, v4, v7, v8;
+    float v2, v5, v6, v10;
+    void *v9;
 
     if (a4 != 0) {
         v1 = a4;
@@ -20,16 +20,17 @@ void sub_1452ff2d0(void *a1, void *a2, void *a3, uint32_t a4)
             v3 = v3 + 1;
         } while (v1 != v3);
         if (v2 >= 0.001f) {
+            v6 = 1.0f / v2;
             *(uint32_u *)a3 = 0;
-            v6 = 0;
+            v7 = 0;
             for (;;) {
-                v7 = v6 << 2;
-                v8 = a2 + v7;
-                v9 = 1.0f / v2 * *(float_u *)v8;
-                *(float_u *)v8 = v9;
-                v6 = v6 + 1;
-                *(float_u *)a3 = f32_fma(v9, *(float_u *)(a1 + v7), *(float_u *)a3);
-                if (v1 == v6) {
+                v8 = v7 << 2;
+                v9 = a2 + v8;
+                v10 = v6 * *(float_u *)v9;
+                *(float_u *)v9 = v10;
+                v7 = v7 + 1;
+                *(float_u *)a3 = f32_fma(v10, *(float_u *)(a1 + v8), *(float_u *)a3);
+                if (v1 == v7) {
                     return;
                 }
             }

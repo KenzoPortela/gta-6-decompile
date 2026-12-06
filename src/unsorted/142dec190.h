@@ -58,7 +58,7 @@ struct class_14637d600 { union { struct class_14637d600_vtbl *vt; uint64_t f0x0_
 int32_t vf12(); int32_t vf8(); int32_t vf9(); struct class_14637d600 * ctor(struct class_14637e0e0 *a2, float a3); uint64_t vf10();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14637d600) == 1040, "");
+_Static_assert(sizeof(struct class_14637d600) == 1640, "");
 struct s_142dec300_32 {
     uint32_t f0x0_32;
     uint8_t _pad_0x4[4];
@@ -155,7 +155,7 @@ extern uint8_t g_147c342b0[];
 struct class_1466c7160 *sub_142dec2a0(struct class_1466c7160 *a1, uint32_t a2);
 int8_t class_14637d600__vf1(uint64_t a1, uint32_t a2);
 void *class_14637d600__vf2(uint64_t a1, void *a2);
-void sub_142ded040(void);
+uint64_t sub_142ded040(void);
 void sub_142ded050(void *a1);
 void sub_142ded0d0(struct s_142ded0d0_0 *a1);
 int32_t sub_142ded480(struct class_14637d670 *a1, uint64_t a2, void *a3);

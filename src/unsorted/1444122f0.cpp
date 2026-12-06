@@ -18,7 +18,7 @@ uint64_t class_14660d9d0::sub_1444122f0(void *a2, void *a3, void *a4, uint64_t a
     if (((uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a2)) & 7) == 7) {
         return 0;
     }
-    if ((uint8_t)VCALL(a3, 42)(a3)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 42))(a3)   != 0) {
         v1 = VCALL(a3, 29)(a3, a2);
         v2 = this->f0x20_32;
         if (v2 == 1) {

@@ -127,9 +127,9 @@ void sub_142217620(void *a1);
 int8_t sub_142217630(uint64_t a1);
 uint64_t sub_142217670(uint32_t a1);
 uint64_t sub_1422176a0(void *a1, uint32_t a2, uint32_t a3);
-void sub_1422176e0(struct s_1422176e0_0 *a1);
+uint64_t sub_1422176e0(struct s_1422176e0_0 *a1);
 void sub_1422177f0(void);
-void sub_1422179f0(void *a1);
+uint64_t sub_1422179f0(void *a1);
 void sub_142217a50(void);
 void sub_142217c70(uint8_t a1, struct s_142217de0_0 *a2);
 void sub_142217c90(uint8_t a1, struct s_142217c90_1 *a2);
@@ -151,8 +151,8 @@ void sub_1422186f0(void);
 void sub_142218710(void);
 void sub_142218720(void);
 void sub_142218730(void);
-void sub_142218770(uint64_t a1, void *a2);
-void sub_142218790(uint64_t a1, void *a2);
+int32_t sub_142218770(uint64_t a1, void *a2);
+int32_t sub_142218790(uint64_t a1, void *a2);
 void sub_142218870(void);
 void sub_142218880(void);
 void sub_142218890(void);
@@ -163,8 +163,8 @@ void sub_142218900(void);
 void sub_142218910(void);
 void sub_142218920(void);
 void sub_142218930(void);
-void sub_142218950(void);
-void sub_142218960(void);
+int32_t sub_142218950(void);
+int32_t sub_142218960(void);
 
 #ifdef __cplusplus
 }

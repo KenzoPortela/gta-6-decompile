@@ -132,7 +132,7 @@ void sub_1452f7930(struct s_1452f7930_0 *a1)
     return;
 }
 
-uint128_t sub_1452f7d10(void *a1)
+void sub_1452f7d10(void *a1)
 {
     uint64_t v1;
 
@@ -144,15 +144,15 @@ uint128_t sub_1452f7d10(void *a1)
     } while (v1 != 6464);
     *(v256_u *)(a1 + 16) = v256(0, 0, 0, 0);
     *(v256_u *)a1 = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }
 
-uint128_t sub_1452f7d60(struct s_1452f7d60_0 *a1)
+void sub_1452f7d60(struct s_1452f7d60_0 *a1)
 {
     *(v256_u *)a1 = v256(0, 0, 0, 0);
     a1->f0x20_32 = 0xffffffff;
     a1->f0x24_8 = 0;
-    return 0;
+    return;
 }
 
 void sub_1452f7d80(struct s_1452f7d80_0 *a1)

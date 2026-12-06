@@ -44,8 +44,7 @@ void *sub_145378ae0(struct s_145378ae0_0 *a1, struct s_145378ae0_1 *a2, void *a3
         ((fn_t)a4)(a3, local_70);
     }
     a2->f0x121a4_8 = 1;
-    v2 = a1->f0x20_64;
-    a1->f0x20_64 = 1;
+    v2 = atomic_xchg64((uint64_t)&a1->f0x20_64, 1);
     if (v2 == 2) {
         a1->f0x20_64 = 0;
     }

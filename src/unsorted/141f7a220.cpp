@@ -37,10 +37,10 @@ void class_146202d60::sub_141f7a220(struct s_140317be0_1 *a2)
         if (v5 > 30 || !(((uint32_t)0x7800003f >> (v5 & 0x1f)) & 1)) {
             v6 = (uint32_t)sub_1416f7250(*(uint16_u *)local_38, (uint8_t)v4, 0);
             this->f0x8_32 = v6;
-            v7 = (uint32_t)sub_1416f7280(((struct s_1403441f0_0 *)(local_38)), 0);
+            v7 = (uint32_t)sub_1416f7280(local_38, 0, 0);
             this->f0xc_32 = v7;
             this->f0x10_32 = (uint32_t)sub_144d9f3c0((uint8_t)v4) >> 3;
-            this->f0x14_32 = (uint32_t)sub_140bccab0(((struct s_1403441f0_0 *)(local_38)), 0, 0);
+            this->f0x14_32 = (uint32_t)sub_140bccab0(local_38, 0, 0);
             this->f0x20_32 = (uint32_t)sub_145151ee0(*(uint16_u *)&local_38[2], 0);
             v8 = sub_145151ef0(*(uint16_u *)&local_38[4], *(uint8_t *)&local_38[6], 0);
             v9 = v6;
@@ -50,10 +50,10 @@ void class_146202d60::sub_141f7a220(struct s_140317be0_1 *a2)
     }
     v11 = (uint32_t)sub_1416f7250(*(uint16_u *)local_38, (uint8_t)v4, 0) << 2;
     this->f0x8_32 = v11;
-    v12 = (uint32_t)sub_1416f7280(((struct s_1403441f0_0 *)(local_38)), 0);
+    v12 = (uint32_t)sub_1416f7280(local_38, 0, 0);
     this->f0xc_32 = v12;
     this->f0x10_32 = (uint32_t)sub_144d9f3c0((uint8_t)v4) << 1;
-    this->f0x14_32 = (uint32_t)sub_140bccab0(((struct s_1403441f0_0 *)(local_38)), 0, 0);
+    this->f0x14_32 = (uint32_t)sub_140bccab0(local_38, 0, 0);
     this->f0x20_32 = (uint32_t)sub_145151f10(*(uint16_u *)&local_38[2], (uint8_t)v4, 0) >> 2;
     v8 = sub_140979900(*(uint16_u *)&local_38[4], *(uint8_t *)&local_38[6], 0);
     v9 = v11;

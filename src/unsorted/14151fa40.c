@@ -46,7 +46,7 @@ void *sub_14151fa40(struct s_14151fa40_0 *a1, int32_t a2)
             if (v2 == NULL) {
                 v7 = v3;
             } else {
-                if ((uint8_t)VCALL(v2, 22)(v2)   != 0) goto L_b2;
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 22))(v2)   != 0) goto L_b2;
                 v7 = v1->f0x9c_32;
             }
             v2 = *(ptr_u *)(sub_144e25990(v7) + 24);
@@ -54,7 +54,7 @@ void *sub_14151fa40(struct s_14151fa40_0 *a1, int32_t a2)
         }
     L_b2:
         if (a2 >= 0 && v2 != NULL) {
-            if ((uint8_t)VCALL(v2, 22)(v2)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 22))(v2)   != 0) {
                 *(ptr_u *)local_58 = &local_5c;
                 *(ptr_u *)local_48 = local_58;
                 *(ptr_u *)&local_48[8] = (void *)sub_143a05050;

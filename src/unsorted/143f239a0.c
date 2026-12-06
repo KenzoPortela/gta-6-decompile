@@ -9,21 +9,21 @@
 uint64_t sub_143f239a0(struct s_143f239a0_0 *a1, uint32_t a2, void *a3)
 {
     uint32_t v1;
-    void *v2, *v3, *v4;
-    uint64_t v5;
+    void *v2, *v4;
+    uint64_t v3, v5;
     uint8_t v6;
 
     v1 = a1->f0x12c_32;
     if (v1 != 0) {
         v2 = (void *)a1->f0x130_64;
-        v3 = v2;
+        v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         do {
-            v4 = (void *)((fn_t)*(uint64_u *)(v3 + 8))(*(uint64_u *)v3, a2);
+            v4 = (void *)((fn_t)*(uint64_u *)(v2 + 8))(*(uint64_u *)v2, a2);
             if ((uint8_t)(uint64_t)v4 != 0) {
                 return (uint64_t)v4;
             }
-            v3 = v3 + 16;
-        } while ((uint64_t)v3 != ((uint64_t)v1 << 4) + (uint64_t)v2);
+            v2 = v2 + 16;
+        } while ((uint64_t)v2 != v3);
     }
     VCALL(a1, 5)(a1, a3);
     v5 = (uint64_t)((a2 >> 17) & 0x1f) * 568;

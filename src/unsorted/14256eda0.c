@@ -5,17 +5,17 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_14256eda0(void)
+void *sub_14256eda0(void)
 {
-    uint64_t v1;
+    void *v1;
 
-    v1 = sub_144d9c160(48);
-    if (v1 != 0) {
+    v1 = (void *)sub_144d9c160(48, 16);
+    if (v1 != NULL) {
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
         *(v256_u *)(v1 + 12) = v256(0, 0, 0, 0);
         *(v256_u *)v1 = v256(0, 0, 0, 0);
     }
-    return;
+    return v1;
 }

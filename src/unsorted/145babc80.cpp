@@ -6,7 +6,7 @@
 double class_1461fd3e0::vf1()
 {
     this->f0x8_32 = 0;
-    *(uint64_u *)(((char *)((void *)this)) + 780) = 0xffffffff00000000;
-    *(uint64_u *)(((char *)((void *)this)) + 788) = 0;
+    *(uint64_u *)((void *)this + 780) = 0xffffffff00000000;
+    *(uint64_u *)((void *)this + 788) = 0;
     return as_f64(0xffffffff00000000);
 }

@@ -16,7 +16,7 @@ void class_146195668::sub_145a3f200(uint64_t a2, uint64_t a3)
 
     v1 = (struct s_145c601d0_0 *)this->f0x2b0_64;
     if (v1 != NULL) {
-        sub_14293ee00(((struct class_146301540 *)(this->f0x2a8_64)), v1);
+        sub_14293ee00(this->f0x2a8_64, v1);
         v2 = (struct class_146301540 *)this->f0x2a8_64;
         if (v2 != NULL) {
             v2->vt->vf2(v2);
@@ -29,7 +29,7 @@ void class_146195668::sub_145a3f200(uint64_t a2, uint64_t a3)
         a3 = (uint32_t)a3;
         if (v4 != NULL && this->f0x2b8_8 == 1) {
             sub_145c601d0(v4);
-            sub_144d9c130(((uint64_t)(v4)));
+            sub_144d9c130(v4, 112);
         }
     }
     this->f0x2b0_64 = a2;

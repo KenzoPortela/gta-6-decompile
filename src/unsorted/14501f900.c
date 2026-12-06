@@ -10,22 +10,22 @@
 #include "unsorted/144e98af0.h"
 #include "unsorted/14501f9c0.h"
 
-void sub_14501f900(struct s_14501f900_0 *a1)
+uint64_t sub_14501f900(struct s_14501f900_0 *a1)
 {
     struct s_14501f900_32 *v1;
     struct s_14501f900_33 *v2;
-    uint32_t v3, v4, v7;
+    uint64_t v3, v6;
+    uint32_t v4, v7;
     uint8_t v5;
-    uint64_t v6;
 
     v1 = (struct s_14501f900_32 *)sub_144e98af0(a1->f0x8_64);
     v2 = (struct s_14501f900_33 *)sub_144e98ae0(v1->f0x170_64);
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
-    v3 = (uint32_t)sub_140fb0050(v2->f0x78_64);
-    if (v3 == 0) {
-        return;
+    v3 = sub_140fb0050(v2->f0x78_64);
+    if ((uint32_t)v3 == 0) {
+        return v3;
     }
     v4 = 0;
     v5 = 0;
@@ -36,9 +36,9 @@ void sub_14501f900(struct s_14501f900_0 *a1)
         }
         v7 = v4 + 1;
         v4 = v7;
-    } while (v3 != v4);
+    } while ((uint32_t)v3 != v4);
     if ((v5 & 1) != 0) {
         v1->f0x1bc_8 = v1->f0x1bc_8 | 0x20;
     }
-    return;
+    return (uint64_t)v2;
 }

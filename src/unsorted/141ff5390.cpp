@@ -5,7 +5,7 @@
 #include "unsorted/1405005f0.h"
 #include "unsorted/1408ff700.h"
 
-void class_1463c3be0::vf30()
+uint64_t class_1463c3be0::vf30()
 {
-    ((struct class_1463c2af0 *)((struct class_1463c2af0 *)this))->vf30(); return;
+    return ((struct class_1463c2af0 *)((struct class_1463c2af0 *)this))->vf30();
 }

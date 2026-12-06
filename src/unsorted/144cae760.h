@@ -53,7 +53,7 @@ struct class_1467207e0;
 
 extern const uint8_t g_1467207e0[];
 
-void sub_144cae760(void);
+struct class_1467207e0 *sub_144cae760(void);
 void sub_144cae7b0(uint64_t a1, struct class_1467207e0 *a2);
 uint64_t class_14671fa50__vf1(void);
 

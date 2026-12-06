@@ -17,11 +17,11 @@ void class_146306520::vf7(uint32_t a2)
     uint8_t local_c0[24];
     uint8_t local_a0[112];
 
-    v1 = (struct s_1429816f0_32 *)sub_144da24a0(((struct class_1461ced80 *)(this)), a2);
+    v1 = (struct s_1429816f0_32 *)sub_144da24a0(this, a2);
     v2 = (struct s_1418c7e00_0 *)v1->f0x0_64;
     this->vt->vf14(this, local_a0, a2);
-    sub_1450f7620(((struct s_1401cbc20_1 *)(local_c0)), local_a0, 0, 0);
-    sub_1417f9980(this, ((struct s_140040120_33 *)(v1->f0x8_64)), v2);
+    sub_1450f7620(local_c0, local_a0, 0, 0);
+    sub_1417f9980(this, v1->f0x8_64, v2);
     sub_1450f7570(*(uint64_u *)&local_c0[16]);
     if ((uint32_t)sub_1418c7e00(v2) != 0) {
         sub_14528d8a0(this->f0x8_32, a2, 2);

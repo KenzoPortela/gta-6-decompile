@@ -3,32 +3,32 @@
 #include "unsorted/145d8d170.h"
 #include "unsorted/1406d14d0.h"
 
-void sub_145d8d170(void)
+uint64_t sub_145d8d170(void)
 {
-    sub_1406d14d0(&g_146bb7940); return;
+    return sub_1406d14d0(&g_146bb7940);
 }
 
-void sub_145d8d180(void)
+uint64_t sub_145d8d180(void)
 {
-    sub_1406d14d0(&g_146bb7960); return;
+    return sub_1406d14d0(&g_146bb7960);
 }
 
-void sub_145d8d190(void)
+uint64_t sub_145d8d190(void)
 {
-    sub_1406d14d0(&g_146bb7980); return;
+    return sub_1406d14d0(&g_146bb7980);
 }
 
-void sub_145d8d1a0(void)
+uint64_t sub_145d8d1a0(void)
 {
-    sub_1406d14d0(&g_146bb79a0); return;
+    return sub_1406d14d0(&g_146bb79a0);
 }
 
-void sub_145d8d1b0(void)
+uint64_t sub_145d8d1b0(void)
 {
-    sub_1406d14d0(&g_146bb79c0); return;
+    return sub_1406d14d0(&g_146bb79c0);
 }
 
-void sub_145d8d1c0(void)
+uint64_t sub_145d8d1c0(void)
 {
-    sub_1406d14d0(&g_146bb79e0); return;
+    return sub_1406d14d0(&g_146bb79e0);
 }

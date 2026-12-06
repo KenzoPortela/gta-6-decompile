@@ -7,7 +7,7 @@
 
 struct class_1465f72c0 *class_1465f72c0::ctor()
 {
-    this->vt = ((struct class_1465f72c0_vtbl *)((void *)&g_1465fa390));
+    this->vt = (void *)&g_1465fa390;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
@@ -18,6 +18,6 @@ struct class_1465f72c0 *class_1465f72c0::ctor()
     this->f0x12_8 = 0;
     this->f0x14_64 = 1;
     this->f0x1c_32 = 7;
-    this->vt = ((struct class_1465f72c0_vtbl *)((void *)&g_1465f72c0));
+    this->vt = (void *)&g_1465f72c0;
     return this;
 }

@@ -9,7 +9,7 @@ void class_1466295a0::vf41()
 {
     if (this->f0xa2_16 == 0xffff) {
         ((struct class_146629a40 *)((struct class_146629a40 *)this))->vf41();
-        sub_140209cf0(((struct class_1465fb190 *)(this)), 0x33e9310); return;
+        sub_140209cf0(this, 0x33e9310); return;
     }
     return;
 }

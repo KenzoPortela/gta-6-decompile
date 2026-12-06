@@ -12,7 +12,7 @@ void sub_1430c3ec0(uint32_t a1)
     if (v1 != NULL) {
         v2 = (void *)v1->f0x928_64;
         v1->f0xb79_8 = v1->f0xb79_8 | 0x10;
-        v1->f0x904_f32 = as_f32((uint32_t)VCALL(v2, 8)(v2)) * 0.65f;
+        v1->f0x904_f32 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v2, 8))(v2)) * 0.65f;
         v1->f0xad0_32 = 0x447a0000;
         v1->f0x227_8 = v1->f0x227_8 | 0x80;
     }

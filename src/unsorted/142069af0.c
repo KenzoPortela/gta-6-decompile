@@ -4,7 +4,7 @@
 #include "unsorted/140133a50.h"
 #include "unsorted/14044d8f0.h"
 
-void sub_142069af0(struct s_142069af0_0 *a1)
+int32_t sub_142069af0(struct s_142069af0_0 *a1)
 {
     uint64_t v1;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15;
@@ -30,5 +30,5 @@ void sub_142069af0(struct s_142069af0_0 *a1)
     v18 = v17 * v17;
     v19 = f32_fma(v18 * v18 * v16, f32_fma(v17, f32_fma(v17, f32_fma(v17, f32_fma(v17, 0.0028662258f, -0.016165737f), 0.042909615f), -0.07528964f), 0.10656264f), f32_fma(v17 * v16, f32_fma(v17, f32_fma(v17, -0.142089f, 0.19993551f), -0.33333147f), as_f32((uint32_t)v15 & (((uint32_t)v13 & 0x80000000) | 0x3fc90fdb)) + v16));
     a1->f0x4c_32 = v_select32x4(insert128(v7, (uint32_t)-(int32_t)(as_f32((uint32_t)v7) == 0.0f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)v11)), u128(0x3fc90fdb3fc90fdb, 0x3fc90fdb3fc90fdb), u128(0xbfc90fdbbfc90fdb, 0xbfc90fdbbfc90fdb)), v_select32x4(insert128(v9, (uint32_t)-(int32_t)(as_f32((uint32_t)v9) < 0.0f), 0, 32), insert128(0x3b3bd74a, as_u32(v19 + as_f32((uint32_t)v_select32x4(insert128(v11, (uint32_t)-(int32_t)(as_f32((uint32_t)v11) < 0.0f), 0, 32), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb)))), 0, 32), insert128(0x3b3bd74a, as_u32(v19), 0, 32)));
-    sub_14044d8f0(*(uint32_u *)(v1 + 156)); return;
+    return sub_14044d8f0(*(uint32_u *)(v1 + 156));
 }

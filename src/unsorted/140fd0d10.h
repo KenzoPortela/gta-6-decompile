@@ -8,7 +8,6 @@ extern "C" {
 
 #define s_140fd0d20_33 class_146393b60
 #define s_140fd0d20_16 class_146396a60
-#define s_140fd0d20_34 class_146396a60
 #define s_140fd0d20_0 class_146396d00
 
 struct class_146393b60;

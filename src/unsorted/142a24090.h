@@ -45,6 +45,8 @@ int32_t vf21(struct s_142a25d10_1 *a2); void sub_142a25e40(); void vf22(); void 
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146317400) == 176, "");
 
+struct class_146317400;
+
 extern const uint8_t g_1463150b8[];
 extern const uint8_t g_1463150c8[];
 extern const uint8_t g_1463150d8[];
@@ -52,7 +54,7 @@ extern const uint8_t g_1463150e8[];
 extern const uint8_t g_1463150f8[];
 extern const uint8_t g_146317400[];
 
-void sub_142a24090(void);
+struct class_146317400 *sub_142a24090(void);
 
 #ifdef __cplusplus
 }

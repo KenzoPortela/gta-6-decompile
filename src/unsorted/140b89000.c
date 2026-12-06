@@ -32,14 +32,14 @@ void sub_140b89000(uint32_t a1, struct s_140b89000_1 *a2, void *a3)
 void sub_140b89030(struct s_140b89030_0 *a1, uint32_t a2)
 {
     struct s_140b89030_32 *v1, *v17;
-    uint32_t v2, v3, v7, v15, v18, v19, v24, v28, v30, v31, v32;
-    uint64_t v4, v6, v16, v21, v25;
-    void *v5, *v23, *v26;
+    uint32_t v2, v3, v7, v15, v18, v19, v24, v25, v29, v31, v32, v33;
+    uint64_t v4, v6, v16, v21, v26;
+    void *v5, *v23, *v27;
     struct s_1450c75c0_1 *v8;
-    uint128_t v9, v12, v13, v14, v22, v27;
+    uint128_t v9, v12, v13, v14, v22, v28;
     struct s_140b89030_34 *v10;
     uint16_t v11;
-    uint8_t v20, v29;
+    uint8_t v20, v30;
     uint8_t local_112;
     uint8_t local_111[5];
     uint32_t local_10c;
@@ -123,32 +123,33 @@ void sub_140b89030(struct s_140b89030_0 *a1, uint32_t a2)
             v21 = v21 + 1;
         } while (v21 < v17->f0x24_32);
     }
-    v24 = a1->f0xfa_16;
-    v25 = 0;
+    v24 = v2 - 1;
+    v25 = a1->f0xfa_16;
+    v26 = 0;
     for (;;) {
-        v26 = (void *)((uint64_t)(uint32_t)(int16_t)v24 * 360 + *(uint64_u *)(a1->f0x8_64 + 24));
-        if ((uint8_t)sub_1450e9780(v26) == 0) {
-            v27 = local_108;
-            v28 = *(uint32_u *)&local_111[1];
-            v29 = local_112;
+        v27 = (void *)((uint64_t)(uint32_t)(int16_t)v25 * 360 + *(uint64_u *)(a1->f0x8_64 + 24));
+        if ((uint8_t)sub_1450e9780(v27) == 0) {
+            v28 = local_108;
+            v29 = *(uint32_u *)&local_111[1];
+            v30 = local_112;
             local_d8 = v14;
-            local_e8 = v27;
-            sub_144e659e0(v26, v28, v11, v29, &local_e8, &local_d8, v19, &local_10c);
-            v24 = a1->f0xfa_16;
+            local_e8 = v28;
+            sub_144e659e0(v27, v29, v11, v30, &local_e8, &local_d8, v19, &local_10c);
+            v25 = a1->f0xfa_16;
         }
         if ((a1->f0x104_8 & 4) != 0) {
-            v30 = v24 + 1;
-            v24 = v2 <= (uint32_t)(int16_t)v30 ? 0 : v30;
+            v31 = v25 + 1;
+            v25 = v2 <= (uint32_t)(int16_t)v31 ? 0 : v31;
         } else {
-            v31 = v24 - 1;
-            v24 = (int16_t)v31 < 0 ? v2 - 1 : v31;
+            v32 = v25 - 1;
+            v25 = (int16_t)v32 < 0 ? v24 : v32;
         }
-        v32 = v25 + 1;
-        a1->f0xfa_16 = v24;
-        if (v32 >= v2 || (uint32_t)v25 >= 24) {
+        v33 = v26 + 1;
+        a1->f0xfa_16 = v25;
+        if (v33 >= v2 || (uint32_t)v26 >= 24) {
             break;
         } else {
-            v25 = v32;
+            v26 = v33;
         }
     }
     return;

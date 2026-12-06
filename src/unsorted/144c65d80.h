@@ -7,16 +7,16 @@ extern "C" {
 #define s_144c660b0_32 s_142436030_33
 #define s_144c65f00_33 s_14000b5b0_32
 #define s_144c65f00_34 s_140188910_0
-#define s_144c66130_33 s_140003ab0_36
+#define s_144c66130_33 s_140001140_32
 #define s_144c66130_34 s_140001830_35
-#define s_144c66450_33 s_140003ab0_36
+#define s_144c66450_33 s_140001140_32
 #define s_144c66450_34 s_1401279b0_32
 #define s_144c66580_32 s_140064f50_34
 #define s_144c666b0_32 s_140001550_32
 #define s_144c666b0_33 s_1407d0e40_0
 #define s_144c666b0_34 s_140003a10_33
 #define s_144c666b0_35 s_140003a10_33
-#define s_144c666b0_36 s_140003ab0_36
+#define s_144c666b0_36 s_140001140_32
 #define s_144c66910_32 s_14023f840_35
 #define s_144c66910_33 s_14000a690_32
 #define s_144c66910_34 s_1401438b0_32
@@ -50,7 +50,7 @@ _Static_assert(sizeof(struct class_146706420_vtbl) == 392, "");
     };
 struct class_146706420 { union { struct class_146706420_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146706420 
 #ifdef __cplusplus
-int32_t vf14(); int32_t vf15(); struct class_146706420 * ctor(uint64_t a2); struct class_146706420 * deleting_dtor(uint32_t a2); void dtor(); void sub_144c66650(); void vf40(uint64_t a2, uint32_t a3); void vf41(uint64_t a2, uint32_t a3); void vf42(uint64_t a2, uint32_t a3); void vf44(); void vf45(); void vf5();
+int32_t vf14(); int32_t vf15(); struct class_146706420 * ctor(uint64_t a2); struct class_146706420 * deleting_dtor(uint32_t a2); uint64_t sub_144c66650(); uint64_t vf44(); uint64_t vf45(); void dtor(); void vf40(uint64_t a2, uint32_t a3); void vf41(uint64_t a2, uint32_t a3); void vf42(uint64_t a2, uint32_t a3); void vf5();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146706420) == 232, "");
@@ -87,7 +87,7 @@ struct class_146706420;
 extern const uint8_t g_146706420[];
 extern uint64_t g_14ab433d8;
 
-void sub_144c65d80(uint64_t a1);
+uint64_t sub_144c65d80(uint64_t a1);
 struct class_146706420 *sub_144c65db0(uint64_t a1, void *a2);
 void sub_144c666b0(struct class_146706420 *a1, void *a2);
 void *sub_144c66910(struct class_146706420 *a1, void *a2, void *a3);

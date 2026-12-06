@@ -29,7 +29,7 @@ void *class_14630e940__vf1(uint64_t a1, void *a2)
     return a2;
 }
 
-void class_14630e940__vf8(uint64_t a1, struct s_142a4b500_1 *a2)
+uint64_t class_14630e940__vf8(uint64_t a1, struct s_142a4b500_1 *a2)
 {
     uint32_t v1;
     struct s_141a4d0e0_0 *v2;
@@ -46,7 +46,7 @@ void class_14630e940__vf8(uint64_t a1, struct s_142a4b500_1 *a2)
     }
     sub_141a4d0e0(v2, v3);
     v4 = (void *)a2->f0xb0_64;
-    VCALL(v4, 31)(v4, 0); return;
+    return VCALL(v4, 31)(v4, 0);
 }
 
 struct class_14659e650 *class_14630e940__vf16(void)

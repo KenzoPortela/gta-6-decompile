@@ -61,7 +61,7 @@ extern "C" {
 #define s_14096b050_33 s_140003a10_33
 #define s_14096b050_34 s_140050480_35
 #define s_14096b170_2 s_1402e0870_1
-#define s_14096b170_32 s_140003ab0_36
+#define s_14096b170_32 s_140001140_32
 #define s_14096b310_1 s_140005030_32
 #define s_14096b6e0_32 s_1400019e0_34
 #define s_14096b6e0_33 s_140001440_34
@@ -90,7 +90,7 @@ extern "C" {
 #define s_14096d100_47 s_1400df830_33
 #define s_14096d100_49 s_14005bce0_47
 #define s_14096d100_50 s_140217690_32
-#define s_14096d100_51 s_1400044d0_32
+#define s_14096d100_51 s_1400044d0_16
 #define s_14096d100_53 s_14056ca90_37
 #define s_14096d100_55 s_14000b830_32
 #define s_14096d100_56 s_14001c6c0_32
@@ -112,7 +112,7 @@ extern "C" {
 #define s_140970570_2 s_140005a50_0
 #define s_140970570_3 s_140006c10_32
 #define s_140970780_32 s_140005a50_0
-#define s_140970780_34 s_1400bf940_32
+#define s_140970780_34 s_1400bf940_16
 #define s_140970780_35 s_1402d18b0_33
 #define s_140970780_37 s_14000cce0_38
 #define s_1409714f0_32 s_1402da0c0_54
@@ -721,8 +721,8 @@ int32_t sub_14096b640(void *a1, void *a2, void *a3, void *a4, uint64_t a5);
 uint64_t sub_14096b6e0(struct s_14096b6e0_0 *a1, struct s_14096b6e0_1 *a2, void *a3, uint8_t a4);
 int32_t sub_14096b8d0(struct s_14096b8d0_0 *a1, struct s_14096b8d0_1 *a2, uint8_t a3);
 float sub_14096bda0(struct s_14096bda0_0 *a1, void *a2);
-double sub_14096be20(void *a1, struct s_14000b830_0 *a2, struct s_144dc7690_0 *a3, uint8_t a4);
-uint64_t sub_14096c010(uint64_t a1, struct s_14096c010_1 *a2, struct s_14096c010_2 *a3);
+void sub_14096be20(void *a1, struct s_14000b830_0 *a2, struct s_144dc7690_0 *a3, uint8_t a4);
+void sub_14096c010(uint64_t a1, struct s_14096c010_1 *a2, struct s_14096c010_2 *a3);
 int32_t sub_14096c700(struct s_14096c700_0 *a1);
 int8_t sub_14096c740(struct s_145305070_0 *a1, uint32_t a2);
 uint64_t sub_14096c770(void *a1, struct s_14096c770_1 *a2, uint64_t a3, void *a4, uint32_t a5);
@@ -747,10 +747,10 @@ uint64_t sub_14096fca0(uint128_t a1);
 void sub_14096fcd0(struct s_140970080_1 *a1, void *a2, void *a3, uint32_t a4, uint32_t a5);
 uint64_t sub_14096fdb0(struct s_140970080_1 *a1, void *a2, void *a3, uint32_t a4);
 int8_t sub_140970080(void *a1, struct s_140970080_1 *a2, void *a3, uint32_t a4);
-uint64_t sub_1409702e0(void *a1, struct s_1451edd10_0 *a2, void *a3, uint32_t a4, uint64_t a5);
+void sub_1409702e0(void *a1, struct s_1451edd10_0 *a2, void *a3, uint32_t a4, uint64_t a5);
 uint64_t sub_140970500(void *a1, void *a2, uint32_t a3);
 int32_t sub_140970550(void *a1, int32_t a2);
-uint128_t sub_140970570(void *a1, void *a2, struct s_140970570_2 *a3, struct s_140970570_3 *a4);
+void sub_140970570(void *a1, void *a2, struct s_140970570_2 *a3, struct s_140970570_3 *a4);
 int8_t sub_140970780(struct s_140970780_0 *a1, struct s_140970780_1 *a2, uint32_t a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9);
 int8_t sub_1409713a0(struct s_1409713a0_0 *a1, uint32_t a2);
 int8_t sub_1409713f0(void *a1, uint32_t a2);

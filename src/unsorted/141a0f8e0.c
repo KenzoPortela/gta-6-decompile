@@ -22,7 +22,7 @@ void sub_141a0f8e0(struct s_1414727a0_0 *a1, uint128_t a2, uint128_t a3, float a
     if ((uint8_t)sub_1414727a0(a1) == 0) {
         return;
     }
-    ((void (*)(FD_ANYARGS))sub_141a0fa50)(a1,   &v3);
+    sub_141a0fa50(a1,   &v3);
     if (!f32_lessgreater(as_f32((uint32_t)v3), as_f32((uint32_t)a3)) && !f32_unordered(as_f32((uint32_t)v3), as_f32((uint32_t)a3))) {
         return;
     }

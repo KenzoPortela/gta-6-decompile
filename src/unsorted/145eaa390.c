@@ -5,11 +5,11 @@
 #include "unsorted/14031f700.h"
 #include "unsorted/141969910.h"
 
-void sub_145eaa390(void *a1, struct s_145eaa390_1 *a2)
+int16_t sub_145eaa390(void *a1, struct s_145eaa390_1 *a2)
 {
-    uint16_t v1;
+    uint16_t v1, v9;
     void *v2;
-    uint64_t v3, v5;
+    uint64_t v3, v5, v8;
     uint8_t v4;
     struct s_145eaa390_32 *v6;
     uint32_t v7;
@@ -42,8 +42,9 @@ void sub_145eaa390(void *a1, struct s_145eaa390_1 *a2)
                 }
             }
             v3 = v3 + 1;
+            v8 = v5 - 8;
             if (v5 == 8) break;
-            v5 = v5 - 8;
+            v5 = v8;
         }
     } else {
         v4 = 0;
@@ -51,8 +52,9 @@ void sub_145eaa390(void *a1, struct s_145eaa390_1 *a2)
     }
     *(uint8_t *)a1 = v4;
 L_b3:
-    if (v3 != a2->f0x8_16) {
+    v9 = a2->f0x8_16;
+    if (v3 != v9) {
         *(uint8_t *)a1 = v4 | 1;
     }
-    return;
+    return v9;
 }

@@ -17,13 +17,13 @@ int8_t class_146615d10::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = ((uint64_t)(sub_1407d4540(v1->f0x9c_32)));
+        v3 = sub_1407d4540(v1->f0x9c_32);
         v4 = v3 != 0;
         if (v4) {
             if (this->f0x18_8 != 0) {
                 v5 = 1;
             } else {
-                v6 = ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
+                v6 = sub_144e6ea00(a2, this->f0x14_32);
                 v5 = v3 == v6;
             }
         } else {

@@ -38,11 +38,11 @@ void sub_141a4ef70(struct s_141a4ef70_0 *a1)
     v1 = (void *)a1->f0x10_64;
     if (v1 != NULL) {
         sub_1433d6090(v1 + 24);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 40);
     }
     v2 = a1->f0x58_64;
     if (v2 != 0) {
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 12);
     }
     v3 = (void *)a1->f0x60_64;
     if (v3 != NULL) {

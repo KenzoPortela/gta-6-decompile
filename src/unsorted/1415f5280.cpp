@@ -5,7 +5,7 @@
 
 struct class_146529820 *class_146529820::ctor()
 {
-    this->vt = ((struct class_146529820_vtbl *)((void *)&g_146529820));
-    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    this->vt = (void *)&g_146529820;
+    *(uint128_u *)((void *)this + 8) = 0;
     return this;
 }

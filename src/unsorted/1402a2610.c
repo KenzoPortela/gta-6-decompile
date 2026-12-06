@@ -5,7 +5,7 @@
 #include "unsorted/140007d30.h"
 #include "unsorted/14000aa70.h"
 #include "unsorted/140019b90.h"
-#include "unsorted/140034db0.h"
+#include "unsorted/140019db0.h"
 #include "unsorted/1400746e0.h"
 #include "unsorted/1402a2b00.h"
 #include "unsorted/144e24ee0.h"
@@ -95,7 +95,7 @@ void sub_1402a2610(struct s_1402a2610_0 *a1, struct s_1402a2610_1 *a2)
     v22 = 0;
     do {
         v23 = *(uint32_u *)(local_3cb8 + v22 + 32);
-        if (v23 == -1) goto continue_1402a29ac;
+        if (v23 == -1) goto continue_b10;
         v24 = *(float_u *)(*(uint64_u *)(local_3cb8 + (v22 << 1) + 96) + 32);
         if (0.0f > v24) {
             v24 = *(float_u *)(a1->f0xd8_64 + 856);
@@ -111,7 +111,7 @@ void sub_1402a2610(struct s_1402a2610_0 *a1, struct s_1402a2610_1 *a2)
             *(float_u *)v30 = f32_max_x86(as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v28) & as_u32(f32_fma(f32_fma(-0.5f, v29 * v29 * v28, 0.5f), v29, v29) * v28)), v24 * a2->f0x4e0_f32) + *(float_u *)v30;
         }
         *(uint128_t *)((void *)a1 + (v22 << 2)) = local_3c68;
-    continue_1402a29ac:
+    continue_b10:
         v22 = v22 + 4;
     } while (v22 != 36);
     v31 = *(uint128_t *)&local_3c08[48];

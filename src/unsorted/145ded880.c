@@ -8,7 +8,7 @@
 #include "unsorted/140c1de80.h"
 #include "unsorted/1452cbb00.h"
 
-void sub_145ded880(struct s_145ded880_0 *a1)
+int8_t sub_145ded880(struct s_145ded880_0 *a1)
 {
     struct s_1452cda60_0 *v1;
     struct s_1452cda60_1 *v2;
@@ -17,5 +17,5 @@ void sub_145ded880(struct s_145ded880_0 *a1)
     sub_140c1deb0(a1);
     v1 = (struct s_1452cda60_0 *)a1->f0x48_64;
     v2 = (struct s_1452cda60_1 *)sub_1452cda10(a1->f0x40_64);
-    sub_1452cda60(v1, v2, 1, 1); return;
+    return sub_1452cda60(v1, v2, 1, 1);
 }

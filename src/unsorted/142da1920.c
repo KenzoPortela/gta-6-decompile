@@ -65,7 +65,7 @@ int32_t sub_142da19a0(struct s_142da19a0_0 *a1, uint32_t a2)
     }
     *(uint64_u *)v2 = v3->f0x30_64;
     sub_142da1a30((void *)v3 + 8);
-    sub_144d9c130(v3);
+    sub_144d9c130(v3, 56);
     a1->f0x20_32 = a1->f0x20_32 - 1;
     return (__clobbered_r9 & 0xffffffffffffff00) | 1;
 }

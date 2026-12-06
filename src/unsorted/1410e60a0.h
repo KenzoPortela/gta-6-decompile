@@ -13,8 +13,8 @@ extern "C" {
 
 struct class_146535930;
 
-void sub_1410e60f0(struct class_146535930 *a1, uint16_t a2);
-float sub_1410e6100(struct class_146535930 *a1, uint16_t a2);
+uint64_t sub_1410e60f0(struct class_146535930 *a1, uint16_t a2);
+void sub_1410e6100(struct class_146535930 *a1, uint16_t a2);
 
 #ifdef __cplusplus
 }

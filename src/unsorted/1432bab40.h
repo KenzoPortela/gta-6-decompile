@@ -32,7 +32,7 @@ extern "C" {
 #define s_1432bab40_58 s_140003a10_33
 #define s_1432bab40_59 s_140003a10_33
 #define s_1432bab40_60 s_140003a10_33
-#define s_1432bab40_61 s_1400715f0_34
+#define s_1432bab40_61 s_1400715f0_33
 #define s_1432bab40_62 s_140003a10_33
 #define s_1432bab40_63 s_140003a10_33
 #define s_1432bab40_64 s_140003a10_33
@@ -148,7 +148,7 @@ extern v128_t g_1497df6f8;
 extern uint8_t g_1497df700[];
 extern uint32_t g_1497df704;
 
-void sub_1432bab40(struct s_1432bab40_0 *a1);
+int8_t sub_1432bab40(struct s_1432bab40_0 *a1);
 
 #ifdef __cplusplus
 }

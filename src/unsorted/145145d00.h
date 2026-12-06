@@ -28,22 +28,22 @@ extern "C" {
 #define s_145146410_33 s_1400076c0_35
 #define s_145146410_35 s_1400f1480_32
 #define s_145146820_32 s_140001440_32
-#define s_145146920_32 s_140003ab0_36
+#define s_145146920_32 s_140001140_32
 #define s_145146920_33 s_1400525e0_33
 #define s_145146ab0_32 s_140003340_34
-#define s_145146b20_34 s_140096f50_48
+#define s_145146b20_34 s_140096f50_44
 #define s_145146e60_32 s_144ff7870_34
 #define s_145146ef0_32 s_1400525e0_33
 #define s_145147090_32 s_14002eb40_36
 #define s_1451470c0_0 s_140003730_35
 #define s_1451470c0_32 s_14002eb40_36
 #define s_145147110_32 s_140014c60_34
-#define s_145147150_33 s_140003ab0_36
+#define s_145147150_33 s_140001140_32
 #define s_145147150_34 s_14002eb40_36
 #define s_145147680_33 s_1400c82f0_32
 #define s_145147680_34 s_14003d350_38
 #define s_145147940_34 s_140f57230_33
-#define s_145147a20_32 s_140003ab0_36
+#define s_145147a20_32 s_140001140_32
 #define s_145147a20_33 s_1400525e0_33
 #define s_145147b60_32 s_140001550_32
 #define s_145147b60_33 s_140054df0_33
@@ -176,15 +176,15 @@ struct s_1400716e0_0;
 extern const uint8_t g_146752c03[];
 
 int32_t class_1463d1380__vf27(uint64_t a1, struct s_145145f20_1 *a2);
-void sub_1451460d0(struct s_145146170_0 *a1);
+int8_t sub_1451460d0(struct s_145146170_0 *a1);
 void class_146401200__vf4(struct class_146401200 *self, uint32_t a2);
-void sub_145146170(struct s_145146170_0 *a1);
+int8_t sub_145146170(struct s_145146170_0 *a1);
 int8_t sub_1451461e0(struct s_1451461e0_0 *a1);
 int8_t sub_145146220(struct s_145146220_0 *a1, uint8_t a2);
 int8_t sub_145146320(void);
 int8_t sub_145146330(uint32_t a1);
 int32_t sub_145146360(struct s_145146360_0 *a1);
-void class_146401200__vf7(struct class_146401200 *self, uint32_t a2);
+uint64_t class_146401200__vf7(struct class_146401200 *self, uint32_t a2);
 void class_1464019a0__vf8(struct class_1464019a0 *self, int8_t a2);
 int8_t sub_145146ab0(struct s_144e28fc0_0 *a1, uint32_t a2, void *a3);
 uint64_t class_146401690__vf8(struct class_146401690 *self, int8_t a2);

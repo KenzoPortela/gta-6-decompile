@@ -23,7 +23,7 @@ int32_t class_1462811d0::vf8()
     if ((this->f0x112_8 & 4) != 0) {
         v2 = 0;
     } else {
-        v3 = (struct s_1426cd060_32 *)sub_145245810(((struct class_14626b050 *)(this)));
+        v3 = (struct s_1426cd060_32 *)sub_145245810(this);
         if (v3 != NULL && v3->f0x30_8 == 2) {
             return sub_141aa0fd0(v3);
         }

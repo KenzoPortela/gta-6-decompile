@@ -89,6 +89,7 @@ _Static_assert(sizeof(struct s_1440308f0_33) == 16, "");
 
 struct class_146598330;
 struct class_146598400;
+struct class_14659e650;
 #define s_140864100_0 class_1462f1ef0
 struct class_1462f1ef0;
 #define s_144030640_0 class_14658ead0
@@ -99,32 +100,34 @@ struct s_14230cfd0_0;
 
 extern const uint8_t g_146598330[];
 extern const uint8_t g_146598400[];
+extern uint64_t g_146c70c78;
 extern uint32_t g_146c70c88;
+extern uint64_t g_146c70c98;
 extern uint32_t g_146c70ca8;
 extern uint32_t g_146c70cf0;
 
-void class_1465984d0__vf1(uint64_t a1, void *a2);
-void class_1465984d0__vf2(uint64_t a1, void *a2);
+int8_t class_1465984d0__vf1(uint64_t a1, void *a2);
+void *class_1465984d0__vf2(uint64_t a1, void *a2);
 uint64_t sub_1440308b0(struct s_1440308b0_0 *a1);
-void sub_1440308e0(struct s_144030640_0 *a1);
-void sub_1440308f0(struct s_144030640_0 *a1);
+uint64_t sub_1440308e0(struct s_144030640_0 *a1);
+uint64_t sub_1440308f0(struct s_144030640_0 *a1);
 void sub_1440309f0(struct s_1440309f0_0 *a1, void *a2, uint64_t a3);
 void sub_144030a40(struct s_144030640_0 *a1, uint32_t a2);
 uint64_t sub_144030e40(struct s_144030640_0 *a1);
-void sub_144030e50(struct s_144030e50_0 *a1, uint64_t a2);
+uint64_t sub_144030e50(struct s_144030e50_0 *a1, uint64_t a2);
 void sub_144030f70(void *a1);
-void class_146598400__vf24(void);
-void sub_144030f90(void);
+struct class_14659e650 *class_146598400__vf24(void);
+struct class_146598400 *sub_144030f90(void);
 void sub_144030fc0(uint64_t a1, struct class_146598400 *a2);
-void class_146598400__vf1(uint64_t a1, void *a2);
-void class_146598400__vf2(uint64_t a1, void *a2);
+int8_t class_146598400__vf1(uint64_t a1, void *a2);
+void *class_146598400__vf2(uint64_t a1, void *a2);
 uint64_t sub_144031080(struct s_140864100_0 *a1);
 void sub_1440310a0(void *a1);
-void class_146598330__vf24(void);
-void sub_1440310c0(void);
+struct class_14659e650 *class_146598330__vf24(void);
+struct class_146598330 *sub_1440310c0(void);
 void sub_1440310f0(uint64_t a1, struct class_146598330 *a2);
-void class_146598330__vf1(uint64_t a1, void *a2);
-void class_146598330__vf2(uint64_t a1, void *a2);
+int8_t class_146598330__vf1(uint64_t a1, void *a2);
+void *class_146598330__vf2(uint64_t a1, void *a2);
 void sub_1440311c0(void *a1);
 
 #ifdef __cplusplus

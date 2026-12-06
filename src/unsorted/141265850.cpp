@@ -11,16 +11,16 @@ struct class_14670bb00 *class_14670bb00::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 168);
     }
     return this;
 }
 
 void class_14670bb00::dtor()
 {
-    this->vt = ((struct class_14670bb00_vtbl *)((void *)&g_14670bb00));
+    this->vt = (void *)&g_14670bb00;
     if (this->f0xa0_32 != 0x1ffff) {
-        sub_141307ff0(((char *)((void *)this)) + 160);
+        sub_141307ff0((void *)this + 160);
     }
     ((struct class_1463cd890 *)((struct class_1463cd890 *)this))->dtor(); return;
 }

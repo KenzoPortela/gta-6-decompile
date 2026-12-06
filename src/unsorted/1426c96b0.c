@@ -11,7 +11,7 @@
 #include "unsorted/14512aa90.h"
 #include "unsorted/145403e20.h"
 
-int32_t sub_1426c96b0(struct class_1462638b0 *a1, struct s_1426c96b0_1 *a2, uint64_t a3, uint32_t a4)
+int32_t sub_1426c96b0(struct class_1462638b0 *a1, struct s_1426c96b0_1 *a2, uint8_t a3, uint32_t a4)
 {
     uint64_t rdi;
     uint64_t v1, v3, v4;
@@ -23,7 +23,7 @@ int32_t sub_1426c96b0(struct class_1462638b0 *a1, struct s_1426c96b0_1 *a2, uint
     if (a2 == NULL) {
         return 0;
     }
-    v1 = sub_14512aa90(a2, __noarg, __noarg, a4);
+    v1 = sub_14512aa90(a2, a2, a3, a4);
     v2 = a1->f0x130_32;
     v3 = (uint64_t)v2 & 0x1ffff;
     if (v3 == 0x1ffff) {

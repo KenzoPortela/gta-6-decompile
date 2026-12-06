@@ -142,7 +142,7 @@ void sub_1452aff60(uint8_t a1, struct s_1452aff60_1 *a2);
 void sub_1452b02c0(uint64_t a1, uint64_t a2, struct s_1452b02c0_2 *a3);
 int8_t sub_1452b0740(struct s_1452b0770_0 *a1, void *a2, void *a3);
 int8_t sub_1452b0770(struct s_1452b0770_0 *a1, void *a2);
-uint64_t sub_1452b0820(struct s_1452b0820_0 *a1, uint32_t a2, struct s_1452b0820_2 *a3);
+void sub_1452b0820(struct s_1452b0820_0 *a1, uint32_t a2, struct s_1452b0820_2 *a3);
 
 #ifdef __cplusplus
 }

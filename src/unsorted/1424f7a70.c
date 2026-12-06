@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1424f7a70(void *a1, void *a2, void *a3)
+void *sub_1424f7a70(void *a1, void *a2, void *a3)
 {
     v256_t v1, v3;
     void *v2, *v8, *v10;
@@ -63,5 +63,5 @@ void sub_1424f7a70(void *a1, void *a2, void *a3)
     v30 = (uint32_t)v26;
     *(uint128_t *)(a1 + 176) = v_fmuladd32x4(v13, v_shuffle32x4(v24, v24, 2, 2, 6, 6), v_fmuladd32x4(v11, v_shuffle32x4(v29, v29, 0, 0, 0, 0), v_fmuladd32x4(v14, v_shuffle32x4(v24, v24, 3, 3, 7, 7), v_fmul32x4(v12, v_shuffle32x4(v24, v24, 1, 1, 5, 5)))));
     *(uint128_t *)(a1 + 192) = v_fmuladd32x4(v13, v_shuffle32x4(v26, v26, 2, 2, 6, 6), v_fmuladd32x4(v11, v_shuffle32x4(v30, v30, 0, 0, 0, 0), v_fmuladd32x4(v14, v_shuffle32x4(v26, v26, 3, 3, 7, 7), v_fmul32x4(v12, v_shuffle32x4(v26, v26, 1, 1, 5, 5)))));
-    return;
+    return v10;
 }

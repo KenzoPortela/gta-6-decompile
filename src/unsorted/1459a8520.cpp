@@ -14,8 +14,8 @@ void sub_1459a8520(uint64_t a1, struct class_14671a240 *a2)
 
 struct class_14671a240 *class_14671a240::ctor()
 {
-    this->vt = ((struct class_14671a240_vtbl *)((void *)&g_14671a240));
-    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    this->vt = (void *)&g_14671a240;
+    *(uint128_u *)((void *)this + 8) = 0;
     this->f0x18_32 = 0;
     return this;
 }

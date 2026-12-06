@@ -21,7 +21,7 @@
 #include "unsorted/1451d3090.h"
 #include "unsorted/14531ddb0.h"
 
-void sub_1443be5a0(struct s_1443be5a0_0 *a1, struct s_1443be5a0_1 *a2)
+uint64_t sub_1443be5a0(struct s_1443be5a0_0 *a1, struct s_1443be5a0_1 *a2)
 {
     struct s_140315fb0_0 *v1;
     void *v2;
@@ -36,11 +36,11 @@ void sub_1443be5a0(struct s_1443be5a0_0 *a1, struct s_1443be5a0_1 *a2)
 
     v1 = (struct s_140315fb0_0 *)sub_14531ddb0(a2->f0x9c_32);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = (void *)sub_1406becf0();
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
     sub_1443be780(a1, a2);
     sub_1451d3090(v1, a1);
@@ -71,8 +71,8 @@ L_b5:
     v5 = (uint32_t)(a1->f0x108_32 - 1 < 2) + 2;
     local_108 = v_fadd32x4(v4, *(uint128_u *)&local_b8[16]);
     sub_1434018c0(local_78, &local_108, v5);
-    sub_1451d3090(v1, local_78);
-    return;
+    v1 = (struct s_140315fb0_0 *)sub_1451d3090(v1, local_78);
+    return (uint64_t)v1;
 }
 
 struct s_1443be730_0 *sub_1443be730(struct s_1443be730_0 *a1, uint32_t a2)
@@ -117,7 +117,7 @@ void sub_1443be780(struct s_1443be780_0 *a1, struct s_1443be780_1 *a2)
         v4 = 0;
         v5 = 0;
     } else {
-        v6 = sub_144f3a1d0(a2->f0x9c_32);
+        v6 = sub_144f3a1d0(a2->f0x9c_32, 120);
         if (v6 == 0) {
             v4 = 0x3f666666;
             v5 = 0x3f666666;

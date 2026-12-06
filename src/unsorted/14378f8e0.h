@@ -22,9 +22,11 @@ int32_t vf5(struct s_140086830_43 *a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14650e340) == 24, "");
 
+struct class_14650e340;
+
 extern const uint8_t g_14650e340[];
 
-void sub_14378f8e0(void);
+struct class_14650e340 *sub_14378f8e0(void);
 
 #ifdef __cplusplus
 }

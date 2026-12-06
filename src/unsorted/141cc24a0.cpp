@@ -1,14 +1,16 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141cc24a0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140344ca0.h"
 #include "unsorted/144e71130.h"
 #include "unsorted/1459fe720.h"
 
-void class_1466899e0::vf49()
+struct s_1400010f0_32 *class_1466899e0::vf49()
 {
     void *v1;
     uint64_t v2, v3, v4;
+    struct s_141cc24a0_16 *v5;
 
     sub_144e71130(this->f0x180_32);
     this->f0x186_16 = 0;
@@ -29,8 +31,9 @@ void class_1466899e0::vf49()
             } while (v2 < this->f0x184_16);
         }
     }
-    if (*(uint32_u *)(this->f0x8_64 + 304) == 0) {
-        sub_1459fe720(this); return;
+    v5 = (struct s_141cc24a0_16 *)this->f0x8_64;
+    if (v5->f0x130_32 == 0) {
+        return sub_1459fe720(this);
     }
-    return;
+    return v5;
 }

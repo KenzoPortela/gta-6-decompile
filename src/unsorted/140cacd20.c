@@ -45,7 +45,7 @@ void sub_140cacd20(struct s_140cacd20_0 *a1)
     }
     sub_141945de0(v2);
     v3 = (struct s_140cacd20_33 *)a1->f0x7d0_64;
-    if ((uint8_t)VCALL(v3, 3)(v3)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 3))(v3)   == 0) {
         return;
     }
     v4 = (struct class_1462f7170 *)sub_1413a8320(a1->f0x220_32, a1->f0x270_8);

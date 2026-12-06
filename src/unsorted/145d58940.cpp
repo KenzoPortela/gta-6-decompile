@@ -3,42 +3,43 @@
 #include "unsorted/145d58940.h"
 #include "unsorted/1456b8b70.h"
 
-void class_14640aea0::vf9()
+uint64_t class_14640aea0::vf9()
 {
-    uint32_t v1, v4, v7;
-    void *v2, *v5, *v8;
-    uint64_t v3, v6;
+    uint32_t v1, v5, v8;
+    void *v2, *v6, *v9;
+    uint64_t v3, v4, v7;
 
     v1 = this->f0x24_32;
     if (v1 != 0) {
-        v2 = ((char *)((void *)this)) + 48;
+        v2 = (void *)this + 48;
         v3 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 5);
         for (;;) {
             VCALL(v2, 0)(v2, 0);
+            v2 = v2 + 48;
+            v4 = v3 - 48;
             if (v3 == 48) break;
-            v2 = ((char *)(v2)) + 48;
-            v3 = v3 - 48;
+            v3 = v4;
         }
     }
     this->f0x24_32 = 0;
     this->f0x128_32 = 0;
-    v4 = this->f0x270_32;
-    if (v4 != 0) {
-        v5 = ((char *)((void *)this)) + 352;
-        v6 = 0;
-        v7 = v4;
+    v5 = this->f0x270_32;
+    if (v5 != 0) {
+        v6 = (void *)this + 352;
+        v7 = 0;
+        v8 = v5;
         do {
-            *(uint64_u *)v5 = 0;
-            v8 = *(ptr_u *)(((char *)(v5)) - 8);
-            if (v8 != NULL) {
-                VCALL(v8, 3)(v8);
-                v7 = this->f0x270_32;
+            *(uint64_u *)v6 = 0;
+            v9 = *(ptr_u *)(v6 - 8);
+            if (v9 != NULL) {
+                VCALL(v9, 3)(v9);
+                v8 = this->f0x270_32;
             }
-            v6 = v6 + 1;
-            v5 = ((char *)(v5)) + 64;
-        } while (v6 < v7);
+            v7 = v7 + 1;
+            v6 = v6 + 64;
+        } while (v7 < v8);
     }
     this->f0x27c_64 = 0xff7fffff00000000;
     this->f0x284_16 = 0;
-    return;
+    return 0xff7fffff00000000;
 }

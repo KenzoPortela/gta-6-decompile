@@ -5,15 +5,21 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1435d5290_0 s_1400016d0_33
 #define s_1435d6320_35 s_140004430_0
+#define s_1435d6320_46 s_140004430_0
 #define s_1435d6940_35 s_140004430_0
 #define s_1435d6cb0_35 s_140004430_0
 #define s_1435d7510_36 s_140004430_0
 #define s_1435d7dc0_35 s_140004430_0
+#define s_1435d7dc0_39 s_140004430_0
 #define s_1435d80a0_36 s_140004430_0
+#define s_1435d80a0_45 s_140004430_0
 #define s_1435d8710_36 s_140004430_0
+#define s_1435d8710_39 s_140004430_0
 #define s_1435d89f0_55 s_140004430_0
 #define s_1435d93d0_35 s_140004430_0
+#define s_1435d93d0_52 s_140004430_0
 #define s_1435d9a60_35 s_140004430_0
+#define s_1435d9a60_39 s_140004430_0
 #define s_1435d6320_37 s_140032520_39
 #define s_1435d6320_38 s_140032520_39
 #define s_1435d6320_39 s_140032520_39
@@ -21,7 +27,6 @@ extern "C" {
 #define s_1435d6320_41 s_140032520_39
 #define s_1435d6320_42 s_140032520_39
 #define s_1435d6320_44 s_140032520_39
-#define s_1435d6320_46 s_140032520_39
 #define s_1435d6940_39 s_140032520_39
 #define s_1435d6940_40 s_140032520_39
 #define s_1435d6940_41 s_140032520_39
@@ -50,14 +55,11 @@ extern "C" {
 #define s_1435d7510_57 s_140032520_39
 #define s_1435d7510_59 s_140032520_39
 #define s_1435d7510_61 s_140032520_39
-#define s_1435d7dc0_39 s_140032520_39
 #define s_1435d80a0_38 s_140032520_39
 #define s_1435d80a0_39 s_140032520_39
 #define s_1435d80a0_41 s_140032520_39
 #define s_1435d80a0_43 s_140032520_39
-#define s_1435d80a0_45 s_140032520_39
 #define s_1435d8710_37 s_140032520_39
-#define s_1435d8710_39 s_140032520_39
 #define s_1435d93d0_38 s_140032520_39
 #define s_1435d93d0_40 s_140032520_39
 #define s_1435d93d0_42 s_140032520_39
@@ -65,10 +67,8 @@ extern "C" {
 #define s_1435d93d0_46 s_140032520_39
 #define s_1435d93d0_48 s_140032520_39
 #define s_1435d93d0_50 s_140032520_39
-#define s_1435d93d0_52 s_140032520_39
 #define s_1435d93d0_56 s_140032520_39
 #define s_1435d9a60_37 s_140032520_39
-#define s_1435d9a60_39 s_140032520_39
 #define s_1435d9a60_43 s_140032520_39
 #define s_1435d9a60_45 s_140032520_39
 #define s_1435d9a60_47 s_140032520_39
@@ -468,16 +468,16 @@ extern uint16_t g_148d42ab8;
 extern uint32_t g_148d42abc;
 extern uint32_t g_14ab4a550;
 
-float sub_1435d5230(void);
+void sub_1435d5230(void);
 void sub_1435d5290(struct s_1435d5290_0 *a1, uint32_t a2);
-uint128_t sub_1435d52d0(void *a1);
-uint128_t sub_1435d52e0(uint128_t a1);
+void sub_1435d52d0(void *a1);
+void sub_1435d52e0(uint128_t a1);
 void sub_1435d5310(uint32_t a1);
 int8_t sub_1435d53c0(void);
-float sub_1435d53e0(float a1);
+void sub_1435d53e0(float a1);
 void sub_1435d53f0(uint32_t a1);
 void sub_1435d5470(struct s_1435d5470_0 *a1, uint32_t a2);
-int32_t sub_1435d54c0(void);
+void sub_1435d54c0(void);
 void sub_1435d6120(void);
 void sub_1435d6320(uint8_t a1);
 void sub_1435d6940(void);

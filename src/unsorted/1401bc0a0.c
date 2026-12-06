@@ -6,10 +6,11 @@
 
 void *sub_1401bc0a0(void *a1, void *a2, uint64_t a3, uint64_t a4)
 {
-    void *v1, *v2;
+    struct class_14663bde0 *v1;
+    void *v2;
 
     v1 = *(ptr_u *)&g_14abcc310;
-    v2 = (void *)VCALL(v1, 14)(v1, a1, ((a3 + a4) << 4) | 4, 0);
+    v2 = (void *)v1->vt->vf14__purecall(v1, a1, ((a3 + a4) << 4) | 4, 0);
     if (v2 != NULL) {
         *(uint32_u *)v2 = 1;
         sub_14507ad00(v2 + 4, a2, a3);

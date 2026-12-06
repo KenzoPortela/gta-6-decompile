@@ -11,17 +11,17 @@ struct class_1465f4fc0 *class_1465f4fc0__deleting_dtor(struct class_1465f4fc0 *s
 {
     void *v1;
 
-    self->vt = ((struct class_1465f4fc0_vtbl *)((void *)&g_1465f4fc0));
+    self->vt = (void *)&g_1465f4fc0;
     self->f0x44_32 = 0;
     v1 = (void *)self->f0x48_64;
     if ((uint64_t)self + 80 != (uint64_t)v1 && v1 != NULL) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1);
     }
     self->f0x40_32 = 1;
     self->f0x48_64 = 0;
     ((struct class_1465f45d0 *)((struct class_1465f45d0 *)self))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(self)));
+        sub_144d9c130(self, 40);
     }
     return self;
 }

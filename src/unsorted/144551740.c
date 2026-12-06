@@ -9,13 +9,13 @@
 #include "unsorted/1452cbb00.h"
 #include "unsorted/145bebba0.h"
 
-void sub_144551740(struct s_144551740_0 *a1)
+struct s_144551740_16 *sub_144551740(struct s_144551740_0 *a1)
 {
     uint32_t v1, v6, v7;
     uint64_t v2, v3;
     void *v4;
     struct s_144551740_32 *v5;
-    struct s_144551740_33 *v8;
+    struct s_144551740_16 *v8;
     struct s_1452cda60_0 *v9;
     struct s_1452cda60_1 *v10;
 
@@ -34,12 +34,12 @@ void sub_144551740(struct s_144551740_0 *a1)
             v4 = (void *)((((v1 >> 22) ^ ((v7 >> 17) & 0x3ff)) | ((v7 & v6) ^ v6)) == 0 ? v5->f0x8_32 * (uint32_t)v3 + v5->f0x0_64 : 0);
         }
     }
-    v8 = (struct s_144551740_33 *)sub_145bebd60(v4, v2);
+    v8 = (struct s_144551740_16 *)sub_145bebd60(v4, v2);
     if (v8 == NULL) {
-        return;
+        return v8;
     }
     v8->f0x200_32 = *(uint32_u *)&g_14abbef40;
     v9 = (struct s_1452cda60_0 *)v8->f0x48_64;
     v10 = (struct s_1452cda60_1 *)sub_1452cda10(v8->f0x40_64);
-    sub_1452cda60(v9, v10, 1, 1); return;
+    return sub_1452cda60(v9, v10, 1, 1);
 }

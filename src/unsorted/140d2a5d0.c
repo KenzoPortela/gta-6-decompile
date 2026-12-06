@@ -13,7 +13,7 @@ double sub_140d2a5d0(struct s_140d2a5d0_0 *a1, uint32_t a2)
     uint128_t v6, v8, v12, v15;
     struct s_140d2a5d0_32 *v7;
     uint32_t v9, v10, v11;
-    double v13;
+    double v13, v17;
     uint64_t local_68;
     uint8_t local_60[36];
 
@@ -64,7 +64,8 @@ double sub_140d2a5d0(struct s_140d2a5d0_0 *a1, uint32_t a2)
             v1 = 0;
         } else {
             v16 = (void *)a1->f0x10_64;
-            v1 = as_u64((double)v2 * 60.0 / as_f64((uint64_t)VCALL(v16, 43)(v16, v15)));
+            v17 = (double)v2;
+            v1 = as_u64(v17 * 60.0 / as_f64((uint64_t)VCALL(v16, 43)(v16, v15)));
         }
     }
     return as_f64(v1);

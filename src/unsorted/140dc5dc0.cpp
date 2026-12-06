@@ -11,7 +11,7 @@
 #include "unsorted/144f3fde0.h"
 #include "unsorted/144f97130.h"
 
-void sub_140dc5dc0(struct s_140dc5e10_1 *a1, struct s_140dc5e10_3 *a2, uint64_t a3, uint64_t a4)
+struct class_146500530 *sub_140dc5dc0(struct s_140dc5e10_1 *a1, struct s_140dc5e10_3 *a2, uint64_t a3, uint64_t a4)
 {
     struct class_146500530 *v1;
 
@@ -19,7 +19,7 @@ void sub_140dc5dc0(struct s_140dc5e10_1 *a1, struct s_140dc5e10_3 *a2, uint64_t 
     if (v1 != NULL) {
         ((struct class_146500530 *)(v1))->ctor(a1, a4, a2);
     }
-    return;
+    return v1;
 }
 
 struct class_146500530 *class_146500530::ctor(struct s_1400016d0_33 *a2, uint64_t a3, struct s_140dc5e10_3 *a4)
@@ -40,10 +40,10 @@ struct class_146500530 *class_146500530::ctor(struct s_1400016d0_33 *a2, uint64_
     ((struct class_1465004b0 *)((struct class_1465004b0 *)this))->ctor(7, a3, 0);
     v1 = *(v256_t *)&g_1461730c0;
     v2 = *(v256_t *)&g_1461730e0;
-    this->vt = ((struct class_146500530_vtbl *)((void *)&g_146500530));
-    v3 = ((char *)((void *)this)) + 32;
+    this->vt = (void *)&g_146500530;
+    v3 = (void *)this + 32;
     *(v256_u *)v3 = v1;
-    *(v256_u *)(((char *)((void *)this)) + 64) = v2;
+    *(v256_u *)((void *)this + 64) = v2;
     *(uint64_u *)local_88 = 0x7f7fffff7f7fffff;
     *(uint64_u *)&local_88[8] = 0x7f7fffff7f7fffff;
     *(uint64_u *)&local_88[16] = 0xff7fffffff7fffff;
@@ -57,16 +57,16 @@ struct class_146500530 *class_146500530::ctor(struct s_1400016d0_33 *a2, uint64_
             goto L_b3;
         }
         v7 = (struct s_140dc5e10_32 *)a2->f0x110_64;
-        v8 = *(uint128_t *)(((char *)((void *)v7)) + 160);
-        v9 = ((char *)((void *)v7)) + 176;
+        v8 = *(uint128_t *)((void *)v7 + 160);
+        v9 = (void *)v7 + 176;
         v5 = 0;
         v6 = u128(0x3f80000000000000, 0x3f8000003f800000);
     } else {
         v10 = (struct s_140dc5e10_32 *)a2->f0x110_64;
-        v8 = *(uint128_t *)(((char *)((void *)v10)) + 128);
-        v9 = ((char *)((void *)v10)) + 144;
+        v8 = *(uint128_t *)((void *)v10 + 128);
+        v9 = (void *)v10 + 144;
         v5 = v10->f0xc0_32;
-        v6 = *(uint128_t *)(((char *)((void *)v10)) + 160);
+        v6 = *(uint128_t *)((void *)v10 + 160);
     }
     *(uint128_t *)local_88 = v8;
     *(uint128_t *)&local_88[16] = *(uint128_t *)v9;
@@ -77,7 +77,7 @@ L_b3:
         v13 = 0;
         v14 = 0;
         do {
-            v15 = ((struct s_140dc5e10_34 *)(*(ptr_u *)(v11->f0x10_64 + (v12 << 3))));
+            v15 = *(ptr_u *)(v11->f0x10_64 + (v12 << 3));
             if (v13 == 0) {
                 v16 = (struct s_140dc5e10_35 *)v15->f0x0_64;
                 v17 = (struct s_140dc5e10_36 *)v16->f0x0_64;
@@ -87,7 +87,7 @@ L_b3:
                 } else {
                     v19 = (void *)v16->f0xc88_64;
                     v20 = v17->f0x50_64 + ((uint32_t)(uint8_t)v18 << 4);
-                    this->f0x48_64 = *(uint64_u *)(*(uint64_u *)(v15->f0x8_64 + ((uint64_t)*(uint16_u *)(v20 - 8) << 3)) + *(uint16_u *)(((char *)(v19)) + (uint64_t)*(uint16_u *)v19 * 24 + (uint64_t)*(uint16_u *)(v20 - 6) * 24 + 12));
+                    this->f0x48_64 = *(uint64_u *)(*(uint64_u *)(v15->f0x8_64 + ((uint64_t)*(uint16_u *)(v20 - 8) << 3)) + *(uint16_u *)(v19 + (uint64_t)*(uint16_u *)v19 * 24 + (uint64_t)*(uint16_u *)(v20 - 6) * 24 + 12));
                     v13 = v18;
                 }
             }
@@ -101,7 +101,7 @@ L_b3:
                 }
                 v24 = (void *)v21->f0xc88_64;
                 v25 = v22->f0x50_64 + ((uint32_t)(uint8_t)v23 << 4);
-                *(uint128_u *)(((char *)((void *)this)) + 80) = *(uint128_u *)(*(uint64_u *)(v15->f0x8_64 + ((uint64_t)*(uint16_u *)(v25 - 8) << 3)) + *(uint16_u *)(((char *)(v24)) + (uint64_t)*(uint16_u *)v24 * 24 + (uint64_t)*(uint16_u *)(v25 - 6) * 24 + 12));
+                *(uint128_u *)((void *)this + 80) = *(uint128_u *)(*(uint64_u *)(v15->f0x8_64 + ((uint64_t)*(uint16_u *)(v25 - 8) << 3)) + *(uint16_u *)(v24 + (uint64_t)*(uint16_u *)v24 * 24 + (uint64_t)*(uint16_u *)(v25 - 6) * 24 + 12));
                 v14 = v23;
             }
             if (v13 != 0) break;

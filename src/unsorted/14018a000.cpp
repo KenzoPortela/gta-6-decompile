@@ -91,7 +91,7 @@ int32_t class_14652ba50::vf9(struct s_14018a000_1 *a2)
     if ((uint8_t)sub_1453b7d90(v11, 2048) != 0) {
         return 0;
     }
-    if (sub_14075a460(((struct s_1400b0140_32 *)(v11))) != 0) {
+    if (((void * (*)(FD_ANYARGS))sub_14075a460)(v11, 0)   != 0) {
         if (((uint64_t)(sub_14075a460(((struct s_1400b0140_32 *)(v11))))) != v2) {
             return 0;
         }

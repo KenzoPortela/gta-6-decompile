@@ -80,11 +80,11 @@ extern uint32_t g_1478b2450;
 
 struct s_145b36260_0 *sub_145b36210(struct s_145b36260_0 *a1);
 struct s_145b36260_0 *sub_145b36260(struct s_145b36260_0 *a1, uint8_t a2);
-void sub_145b362b0(struct s_145b36300_0 *a1);
-int32_t sub_145b36300(struct s_145b36300_0 *a1);
+uint64_t sub_145b362b0(struct s_145b36300_0 *a1);
+void sub_145b36300(struct s_145b36300_0 *a1);
 struct s_145b36390_0 *sub_145b36390(struct s_145b36390_0 *a1);
-int32_t sub_145b36420(struct s_145b36420_0 *a1);
-void sub_145b36570(struct s_145b36570_0 *a1, struct s_145b36570_1 *a2, struct s_145b36570_2 *a3, uint32_t a4, uint8_t a5);
+void sub_145b36420(struct s_145b36420_0 *a1);
+uint64_t sub_145b36570(struct s_145b36570_0 *a1, struct s_145b36570_1 *a2, struct s_145b36570_2 *a3, uint32_t a4, uint8_t a5);
 
 #ifdef __cplusplus
 }

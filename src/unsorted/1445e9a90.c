@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1445e9a90.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140180fe0.h"
 #include "unsorted/1401a0620.h"
 #include "unsorted/1402bc1e0.h"
@@ -22,10 +22,12 @@ void sub_1445e9a90(void *a1, struct s_1453f0c50_0 *a2, struct s_1445e9a90_2 *a3,
     uint64_t v2, v3, v4, v10;
     struct s_1445e9a90_33 *v5, *v8;
     struct s_1445e9a90_34 *v6;
-    void *v7, *v9, *v14, *v15;
+    void *v7, *v9;
     struct s_1445e9a90_36 *v11;
     struct s_1445e9a90_35 *v12;
     uint32_t v13;
+    struct class_14663bde0 *v14;
+    struct class_14663bde0 *v15;
     uint64_t local_58;
     uint64_t local_50;
     uint64_t local_48;
@@ -86,9 +88,9 @@ void sub_1445e9a90(void *a1, struct s_1453f0c50_0 *a2, struct s_1445e9a90_2 *a3,
                         v9 = (void *)v11->f0x8_64;
                     }
                     v14 = *(ptr_u *)&g_14abcc310;
-                    VCALL(v14, 12)(v14, v9);
+                    v14->vt->vf12__purecall(v14, v9);
                     v15 = *(ptr_u *)&g_14abcc310;
-                    VCALL(v15, 12)(v15, v11);
+                    v15->vt->vf12__purecall(v15, v11);
                     v3 = local_58;
                     v4 = a6;
                 }

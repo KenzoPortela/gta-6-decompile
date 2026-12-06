@@ -14,9 +14,9 @@ extern "C" {
 #define s_144bb7b40_39 s_140001550_33
 
 
+struct class_1466e2430;
 struct s_140013e80_0;
 
-void class_1466e2430__vf9(uint64_t a1, struct s_144bb7b40_1 *a2);
 
 #ifdef __cplusplus
 }

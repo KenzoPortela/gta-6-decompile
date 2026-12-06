@@ -28,6 +28,7 @@ extern "C" {
 #define s_1443cdd10_35 s_140003a10_33
 #define s_1443cdd10_36 s_140003a10_33
 #define s_144fb99d0_0 s_14045f6e0_48
+#define s_144fb99d0_1 s_140c3ccd0_3
 
 struct s_1443cba10_1 {
     uint8_t _pad_0x0[8];
@@ -165,6 +166,7 @@ struct s_14007bb30_1;
 struct s_1443cda40_2;
 struct s_140c3ccd0_3;
 struct s_14045f6e0_48;
+struct s_140c3ccd0_3;
 
 extern const uint8_t g_1465f74c0[];
 
@@ -172,11 +174,11 @@ void sub_1443cb980(uint8_t a1, uint16_t a2, void *a3);
 int32_t sub_1443ccd60(struct class_1465f74c0 *a1);
 int8_t sub_1443cce50(struct class_1465f74c0 *a1, void *a2);
 int8_t sub_1443cceb0(struct class_1465f74c0 *a1, void *a2);
-float sub_1443ccf10(struct class_1465f74c0 *a1, uint32_t a2, struct s_1443cda40_2 *a3, uint128_t a4);
+void sub_1443ccf10(struct class_1465f74c0 *a1, uint32_t a2, struct s_1443cda40_2 *a3, uint128_t a4);
 void sub_1443cd440(struct class_1465f74c0 *a1, uint64_t a2, uint8_t a3, uint128_t a4);
 void sub_1443cd4b0(struct class_1465f74c0 *a1, uint64_t a2, uint8_t a3, uint128_t a4);
-float sub_1443cd4f0(struct class_1465f74c0 *a1, uint64_t a2, uint8_t a3, uint128_t a4);
-float sub_1443cd550(struct class_1465f74c0 *a1, uint64_t a2, uint8_t a3, uint128_t a4);
+void sub_1443cd4f0(struct class_1465f74c0 *a1, uint64_t a2, uint8_t a3, uint128_t a4);
+void sub_1443cd550(struct class_1465f74c0 *a1, uint64_t a2, uint8_t a3, uint128_t a4);
 void sub_1443cd590(struct class_1465f74c0 *a1, uint64_t a2, uint8_t a3, uint128_t a4);
 int8_t sub_1443cd5f0(struct class_1465f74c0 *a1, struct s_1443cd5f0_1 *a2);
 int32_t sub_1443cd740(struct class_1465f74c0 *a1, void *a2);
@@ -193,8 +195,8 @@ uint64_t sub_1443ce5d0(float a1, uint32_t a2);
 void sub_1443ce600(uint32_t a1, void *a2);
 void sub_1443ce610(struct class_1465f74c0 *a1, void *a2);
 void sub_1443ce6e0(void *a1, uint32_t a2, uint32_t a3, void *a4, uint64_t a5, uint64_t a6);
-void sub_1443ce790(struct class_1465f74c0 *a1, uint128_t a2);
-uint128_t sub_1443ce7a0(struct class_1465f74c0 *a1, uint128_t a2);
+uint64_t sub_1443ce790(struct class_1465f74c0 *a1, uint128_t a2);
+void sub_1443ce7a0(struct class_1465f74c0 *a1);
 int32_t sub_1443ce890(struct class_1465f74c0 *a1);
 
 #ifdef __cplusplus

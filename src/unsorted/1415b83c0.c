@@ -54,21 +54,21 @@ int8_t sub_1415b83c0(uint32_t a1, void *a2)
     v15 = *(uint32_u *)&g_149e4318c;
     *(uint32_u *)&g_149e4318c = v15 + 1;
     *(ptr_u *)(g_149e43190 + ((uint64_t)v15 << 3)) = a2;
-    if ((uint32_t)VCALL(a2, 8)(a2, v14, v13, v12)   == 0x88cb5c82) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a2, 8))(a2, v14, v13, v12)   == 0x88cb5c82) {
         v16 = *(uint32_u *)&g_149e43124;
         if (v16 == *(uint32_u *)&g_149e43120) {
             v17 = v16;
             v18 = (struct s_140ec1490_0 *)&g_149e43120;
             v19 = (void *)&g_149e43124;
             v20 = 3784;
-            sub_140ec1490(v18, (v17 > 1 ? v17 >> 1 : 1) + v17);
+            sub_140ec1490(v18, (v17 > 1 ? v17 >> 1 : 1) + v17, __noarg);
             v21 = *(uint32_u *)v19;
         } else {
             v20 = 3784;
             v21 = v16;
             v19 = (void *)&g_149e43124;
         }
-    } else if ((uint32_t)VCALL(a2, 8)(a2)   == 0xf1a6e840) {
+    } else if (((uint32_t (*)(FD_ANYARGS))VCALL(a2, 8))(a2)   == 0xf1a6e840) {
         v22 = *(uint32_u *)&g_149e43104;
         if (v22 != *(uint32_u *)&g_149e43100) {
             v20 = 3752;
@@ -79,11 +79,11 @@ int8_t sub_1415b83c0(uint32_t a1, void *a2)
             v24 = (struct s_140ec1490_0 *)&g_149e43100;
             v19 = (void *)&g_149e43104;
             v20 = 3752;
-            sub_140ec1490(v24, (v23 > 1 ? v23 >> 1 : 1) + v23);
+            sub_140ec1490(v24, (v23 > 1 ? v23 >> 1 : 1) + v23, __noarg);
             v21 = *(uint32_u *)v19;
         }
     } else {
-        if ((uint32_t)VCALL(a2, 8)(a2)   != 0x22e19116) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(a2, 8))(a2)   != 0x22e19116) {
             return v1 != 0;
         }
         v25 = *(uint32_u *)&g_149e43114;
@@ -96,7 +96,7 @@ int8_t sub_1415b83c0(uint32_t a1, void *a2)
             v27 = (struct s_140ec1490_0 *)&g_149e43110;
             v19 = (void *)&g_149e43114;
             v20 = 3768;
-            sub_140ec1490(v27, (v26 > 1 ? v26 >> 1 : 1) + v26);
+            sub_140ec1490(v27, (v26 > 1 ? v26 >> 1 : 1) + v26, __noarg);
             v21 = *(uint32_u *)v19;
         }
     }

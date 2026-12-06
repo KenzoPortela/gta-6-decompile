@@ -15,7 +15,7 @@ void class_14647da00::ctor_2()
     this->f0x24_32 = 0;
     v1 = this->f0x28_64;
     if (v1 != 0) {
-        sub_144d9c130(v1);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 40);
     }
     this->f0x20_32 = 0;
     this->f0x28_64 = 0;

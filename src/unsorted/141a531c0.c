@@ -12,9 +12,9 @@ int32_t sub_141a531c0(uint32_t a1)
     struct s_1400f0100_0 *v1;
     uint32_t v2, v4;
     void *v3;
-    uint64_t v5, v7;
-    struct s_141a531c0_32 *v6;
-    float v8;
+    uint64_t v5, v6, v8;
+    struct s_141a531c0_32 *v7;
+    float v9;
     uint8_t local_220[16];
     uint8_t local_210[512];
 
@@ -30,18 +30,19 @@ int32_t sub_141a531c0(uint32_t a1)
         if (v4 == 0) {
             v2 = 0;
         } else {
-            v5 = 0;
+            v5 = (uint64_t)v4 << 3;
+            v6 = 0;
             v2 = 0;
             do {
-                v6 = *(ptr_u *)(v3 + v5);
-                v7 = v6->f0x8_64;
-                if (v7 == 0) {
-                    v7 = *(uint64_u *)(v6->f0x0_64 + 16) + 8;
+                v7 = *(ptr_u *)(v3 + v6);
+                v8 = v7->f0x8_64;
+                if (v8 == 0) {
+                    v8 = *(uint64_u *)(v7->f0x0_64 + 16) + 8;
                 }
-                v5 = v5 + 8;
-                v8 = v6->f0x10_f32 / *(float_u *)v7;
-                v2 = v2 - (uint32_t)(v_fcmp_uge32x4((uint128_t)as_u32(v8), 0) & v_fcmp_olt32x4(0, insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v8)), 0, 32)));
-            } while ((uint64_t)v4 << 3 != v5);
+                v6 = v6 + 8;
+                v9 = v7->f0x10_f32 / *(float_u *)v8;
+                v2 = v2 - (uint32_t)(v_fcmp_uge32x4((uint128_t)as_u32(v9), 0) & v_fcmp_olt32x4(0, insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v9)), 0, 32)));
+            } while (v5 != v6);
         }
         *(uint32_u *)&local_220[4] = 0;
         if ((void *)local_210 != v3 && v3 != NULL) {

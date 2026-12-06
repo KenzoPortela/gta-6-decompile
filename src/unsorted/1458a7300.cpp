@@ -14,7 +14,7 @@
 #include "unsorted/144fc1290.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1461ca020::vf3()
+uint64_t class_1461ca020::vf3()
 {
     void *v1;
     uint64_t v2, v4;
@@ -22,7 +22,7 @@ void class_1461ca020::vf3()
     uint8_t local_68[52];
 
     v1 = (void *)this->f0x18_64;
-    v2 = sub_140299090(((void *)(this->f0x28_64)));
+    v2 = sub_140299090(this->f0x28_64);
     if ((uint8_t)v2 == 0) {
         if (v1 != NULL) {
             v3 = (uint32_t)(uint8_t)sub_1458a73b0() | 6;
@@ -34,11 +34,11 @@ void class_1461ca020::vf3()
             *(uint64_u *)&local_68[40] = 0x100000000;
             *(uint32_u *)&local_68[48] = 1;
             *(uint32_u *)&local_68[36] = v3;
-            sub_1458a7400(((struct s_140c2e1d0_0 *)(((char *)((void *)this)) + 40)), ((struct s_14000c2f0_35 *)(local_68)));
-            v2 = sub_140299090(((void *)(this->f0x28_64)));
+            sub_1458a7400((void *)this + 40, local_68);
+            v2 = sub_140299090(this->f0x28_64);
         }
     }
-    sub_1419699b0(((struct class_1461ade80 *)(this)), ((uint64_t)((uint8_t)v2 ^ 1) << 1) + 1); return;
+    return sub_1419699b0(this, ((uint64_t)((uint8_t)v2 ^ 1) << 1) + 1);
 }
 
 int8_t sub_1458a73b0(void)
@@ -62,15 +62,13 @@ void sub_1458a7400(struct s_1458a7400_0 *a1, struct s_14059dd40_2 *a2)
     if (a1->f0x0_64 != 0) {
         return;
     }
-    sub_14059dd40(((struct s_14059dd40_0 *)(*(uint64_u *)&g_14999aba8)), ((struct s_14059dd40_1 *)(&local_28)), a2);
+    sub_14059dd40(*(uint64_u *)&g_14999aba8, &local_28, a2);
     v1 = (struct s_1458a7400_32 *)a1->f0x8_64;
     if (v1 != NULL) {
-        v2 = v1->f0x8_32;
-        v1->f0x8_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 1)(v1);
-            v3 = v1->f0xc_32;
-            v1->f0xc_32 = v3 - 1;
+            v3 = atomic_add32((uint64_t)&v1->f0xc_32, 0xffffffff);
             if (v3 == 1) {
                 VCALL(v1, 2)(v1);
             }

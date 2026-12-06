@@ -39,7 +39,7 @@ struct s_144dac530_0;
 
 uint64_t sub_144dac520(void *a1, uint64_t a2);
 uint64_t sub_144dac530(struct s_144dac530_0 *a1);
-int32_t sub_144dac630(void *a1, uint32_t a2, void *a3);
+void sub_144dac630(void *a1, uint32_t a2, void *a3);
 void sub_144dac640(struct s_144dac640_0 *a1, uint32_t a2);
 void sub_144dac690(struct s_144dac690_0 *a1, uint8_t a2);
 void *sub_144dac720(struct s_144dac720_0 *a1);

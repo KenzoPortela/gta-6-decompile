@@ -52,8 +52,8 @@ int32_t sub_140450980(struct s_140450980_0 *a1, uint32_t a2)
 {
     void *v1, *v3;
     uint32_t v2;
-    uint64_t v4;
-    bool v5;
+    uint64_t v4, v5;
+    bool v6;
 
     if (a2 > 0xfffffffd) {
         a1 = NULL;
@@ -63,19 +63,20 @@ int32_t sub_140450980(struct s_140450980_0 *a1, uint32_t a2)
         v2 = a1->f0x2c_32;
         if (v2 != 0) {
             v3 = (void *)a1->f0x30_64;
-            v4 = 0;
+            v4 = (uint64_t)v2 * 12 - 12;
+            v5 = 0;
             for (;;) {
-                v5 = *(uint32_u *)(v3 + v4) == a2;
-                a1 = (struct s_140450980_0 *)(((uint64_t)a1 & 0xffffffffffffff00) | (uint8_t)v5);
-                if (v5) {
+                v6 = *(uint32_u *)(v3 + v5) == a2;
+                a1 = (struct s_140450980_0 *)(((uint64_t)a1 & 0xffffffffffffff00) | (uint8_t)v6);
+                if (v6) {
                     sub_144d9dab0(v1);
                     return (uint64_t)a1;
                 }
-                if ((uint64_t)v2 * 12 - 12 == v4) {
+                if (v4 == v5) {
                     sub_144d9dab0(v1);
                     return (uint64_t)a1;
                 }
-                v4 = v4 + 12;
+                v5 = v5 + 12;
             }
         }
         a1 = NULL;

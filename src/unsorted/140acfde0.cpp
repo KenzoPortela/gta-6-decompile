@@ -36,7 +36,7 @@ uint128_t sub_140acfe40(struct s_140acfe40_0 *a1, uint8_t a2)
     if (a1 != NULL) {
         v1 = sub_144e63d10(a1->f0x9c_32);
         if (v1 != 0) {
-            return sub_140f0b500(((struct s_140b73e00_0 *)(v1 + 576)), a2);
+            return sub_140f0b500(v1 + 576, a2);
         }
     }
     return 0;

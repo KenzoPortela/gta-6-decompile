@@ -19,7 +19,7 @@ extern uint8_t g_147131c80;
 void sub_145a3dba0(struct class_146187d60 *a1);
 void sub_145a3dc00(void);
 void sub_145a3dc40(struct class_146187d60 *a1);
-int32_t sub_145a3dc90(struct class_146187d60 *a1);
+void sub_145a3dc90(struct class_146187d60 *a1);
 
 #ifdef __cplusplus
 }

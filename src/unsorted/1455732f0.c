@@ -26,7 +26,7 @@ int32_t class_1463d1380__vf13(uint64_t a1, struct s_1455732f0_1 *a2)
     v2 = *(ptr_u *)&g_14ab7ef10;
     v3 = (uint64_t)v2->vt->vf35;
     if (v3 != (uint64_t)class_1463d1380__vf35) {
-        v4 = (uint8_t)((fn_t)v3)(v2, v3, class_1463d1380__vf35);
+        v4 = ((uint8_t (*)(FD_ANYARGS))((fn_t)v3))(v2, v3, class_1463d1380__vf35);
     } else {
         v4 = v2->f0x720_8;
     }

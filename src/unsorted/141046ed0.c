@@ -8,10 +8,10 @@
 int8_t sub_141046ed0(struct class_146395130 *a1, uint32_t a2)
 {
     struct s_141046ed0_32 *v1;
-    uint32_t v2, v5;
+    uint32_t v2, v6;
     void *v3;
-    uint64_t v4;
-    uint8_t v6, v7;
+    uint64_t v4, v5;
+    uint8_t v7, v8;
 
     if (a2 == 0xa1212100) {
         return 0;
@@ -28,19 +28,20 @@ int8_t sub_141046ed0(struct class_146395130 *a1, uint32_t a2)
         return 0;
     }
     v3 = (void *)v1->f0x10_64;
-    v4 = 0;
+    v4 = ((uint64_t)v2 << 4) - 16;
+    v5 = 0;
     for (;;) {
-        v5 = *(uint32_u *)(v3 + v4 + 8);
-        v6 = (v5 == a2) & (v5 != 0xa1212100);
-        v7 = v6;
-        if (v6 != 0) {
-            return v7;
+        v6 = *(uint32_u *)(v3 + v5 + 8);
+        v7 = (v6 == a2) & (v6 != 0xa1212100);
+        v8 = v7;
+        if (v7 != 0) {
+            return v8;
         }
-        if (((uint64_t)v2 << 4) - 16 != v4) {
-            v4 = v4 + 16;
+        if (v4 != v5) {
+            v5 = v5 + 16;
         } else {
             break;
         }
     }
-    return v7;
+    return v8;
 }

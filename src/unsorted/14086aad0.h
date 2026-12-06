@@ -66,7 +66,7 @@ void sub_14086ab10(struct s_14086ab10_0 *a1);
 int32_t sub_14086b320(struct class_1461f5e20 *a1, struct s_14086b320_1 *a2);
 int32_t sub_14086b6c0(struct class_1461f5e20 *a1, struct s_14086b6c0_1 *a2);
 struct s_14086ba80_0 *sub_14086ba80(struct s_14086ba80_0 *a1);
-int8_t sub_14086bb70(void *a1, void *a2, void *a3, void *a4);
+void sub_14086bb70(void *a1, void *a2, void *a3, void *a4);
 void sub_14086be20(void *a1, void *a2, uint64_t a3);
 
 #ifdef __cplusplus

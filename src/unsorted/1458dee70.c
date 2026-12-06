@@ -17,7 +17,7 @@
 #include "unsorted/1450e52e0.h"
 #include "unsorted/1452e9040.h"
 
-void sub_1458dee70(struct s_1458dee70_0 *a1, struct s_1458dee70_1 *a2, uint64_t a3, uint64_t a4)
+void sub_1458dee70(struct s_1458dee70_0 *a1, struct s_1458dee70_1 *a2, uint8_t a3, uint64_t a4)
 {
     uint64_t v1, v3, v4, v9, v10, v19;
     uint8_t v2, v6, v12, v16;
@@ -38,7 +38,7 @@ void sub_1458dee70(struct s_1458dee70_0 *a1, struct s_1458dee70_1 *a2, uint64_t 
         v2 = 1;
     } else {
         v3 = sub_1450e52e0(v1 + 16, 28);
-        v4 = sub_144dc06c0((uint32_t)v3);
+        v4 = sub_144dc06c0((uint32_t)v3, 28);
         v2 = (uint32_t)v4 > *(uint32_u *)&g_14a94b104;
     }
     v5 = a2 == NULL;
@@ -66,7 +66,7 @@ void sub_1458dee70(struct s_1458dee70_0 *a1, struct s_1458dee70_1 *a2, uint64_t 
     if ((v2 | v6) != 0) {
         return;
     }
-    v11 = (struct s_1458dee70_33 *)sub_140a60b10(a1, 0, __noarg, a4);
+    v11 = (struct s_1458dee70_33 *)sub_140a60b10(a1, 0, a3, a4);
     if (v11 == NULL) {
         return;
     }

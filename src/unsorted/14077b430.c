@@ -154,7 +154,7 @@ struct s_14077b430_0 *sub_14077b430(struct s_14077b430_0 *a1)
     *(uint64_u *)((void *)a1 + 0x35950) = 0x7f8000007f800000;
     *(uint64_u *)((void *)a1 + 0x35958) = 0x7f8000007f800000;
     a1->f0x35978_64 = 0xffffffff00000000;
-    ((uint64_t (*)(FD_ANYARGS))sub_1405f3db0)((void *)a1 + 0x35960,   &v2);
+    ((void (*)(FD_ANYARGS))sub_1405f3db0)((void *)a1 + 0x35960,   &v2);
     *(uint64_u *)((void *)a1 + 0x35980) = 0x7f8000007f800000;
     *(uint64_u *)((void *)a1 + 0x35988) = 0x7f8000007f800000;
     a1->f0x359a0_64 = 0xffffffffffffffff;

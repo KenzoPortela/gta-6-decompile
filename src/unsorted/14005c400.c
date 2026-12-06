@@ -5,19 +5,19 @@
 #include "unsorted/1400f2070.h"
 #include "unsorted/1448aa100.h"
 
-void sub_14005c400(struct s_14005c400_0 *a1, struct s_14005c400_1 *a2, void *a3)
+struct s_14005c400_16 *sub_14005c400(struct s_14005c400_0 *a1, struct s_14005c400_1 *a2, void *a3)
 {
     uint128_t xmm1;
     uint32_t v1;
     uint64_t v2, v3, v5;
-    struct s_14005c400_33 *v4;
+    struct s_14005c400_16 *v4;
     uint128_t v6;
 
     v1 = a1->f0x8_32;
     v2 = a2->f0x28_64;
     v3 = *(uint64_u *)(a1->f0x30_64 + 40);
     a1->f0x8_32 = v1 + 1;
-    v4 = (struct s_14005c400_33 *)sub_1400f2070(a1, 1);
+    v4 = (struct s_14005c400_16 *)sub_1400f2070(a1, 1);
     v4->f0x0_64 = (uint64_t)sub_1448adb00;
     v4->f0x8_32 = 0;
     v4->f0xc_16 = 1280;
@@ -34,5 +34,5 @@ void sub_14005c400(struct s_14005c400_0 *a1, struct s_14005c400_1 *a2, void *a3)
     *(uint32_u *)((void *)a1 + ((uint64_t)(uint32_t)(v6 >> 32) << 2) + 0x156c8) = v1;
     a1->f0x10_64 = v6;
     *(ptr_u *)((void *)a1 + ((uint64_t)(uint32_t)v6 << 3) + 0x13148) = v4;
-    return;
+    return v4;
 }

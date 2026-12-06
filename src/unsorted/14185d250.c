@@ -66,9 +66,7 @@ int8_t sub_14185d250(struct s_14185d250_0 *a1)
     v10 = v1;
 L_b14:
     v11 = sub_144ed25d0(v10);
-    if ((uint8_t)v11 == 0) {
-        v3 = 1;
-        goto L_b3;
-    }
+    v3 = 1;
+    if ((uint8_t)v11 == 0) goto L_b3;
     return 0;
 }

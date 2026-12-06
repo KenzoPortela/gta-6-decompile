@@ -25,7 +25,7 @@
 #include "unsorted/1451d17a0.h"
 #include "unsorted/1457780a0.h"
 
-int8_t sub_145af7ed0(void)
+void sub_145af7ed0(void)
 {
     void *v1, *v2;
     uint128_t v3, v4;
@@ -45,7 +45,7 @@ int8_t sub_145af7ed0(void)
         sub_1407cc710(v1 + 8);
     }
     *(ptr_u *)&g_149dd8f20 = v1;
-    v2 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(16,   &v3,   &v4);
+    v2 = (void *)sub_144f97130(16,   &v3,   &v4);
     if (v2 != NULL) {
         sub_1407cc710(v2);
         sub_1407cc710(v2 + 8);
@@ -392,10 +392,10 @@ int8_t sub_145af7ed0(void)
     *(uint64_u *)((void *)&g_149df7310 + 8) = 0;
     *(uint8_t *)&g_149dd8f66 = 1;
     *(uint8_t *)&g_149dd8f67 = 1;
-    return 1;
+    return;
 }
 
-int32_t sub_145af89d0(void)
+void sub_145af89d0(void)
 {
     *(v256_u *)&g_149dd7e80 = v256(0, 0, 0, 0);
     *(uint32_u *)&g_149dd7ea0 = 0;
@@ -408,5 +408,5 @@ int32_t sub_145af89d0(void)
     *(v256_u *)&g_149dd7f88 = v256(0, 0, 0, 0);
     *(v256_u *)&g_149dd7fa8 = v256(0, 0, 0, 0);
     *(uint64_u *)&g_149dd7fc8 = 0;
-    return 0;
+    return;
 }

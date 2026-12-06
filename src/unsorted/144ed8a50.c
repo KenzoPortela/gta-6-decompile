@@ -24,17 +24,18 @@ void sub_144ed8a80(struct s_144ed8a90_0 *a1, uint32_t a2)
 void sub_144ed8a90(struct s_144ed8a90_0 *a1, uint32_t a2)
 {
     uint32_t v1;
-    uint64_t v2;
+    uint64_t v2, v3;
 
     a1->f0x18_32 = 0;
     v1 = *(uint32_u *)&g_149dd6ea4;
     if (v1 != 0) {
-        v2 = 0;
+        v2 = v1 < 2 ? v1 : 2;
+        v3 = 0;
         do {
-            *(uint32_u *)((void *)a1 + (v2 << 2) + 8) = *(uint32_u *)(g_149dd6e90 + ((uint64_t)(uint32_t)(a2 + v2) << 2));
+            *(uint32_u *)((void *)a1 + (v3 << 2) + 8) = *(uint32_u *)(g_149dd6e90 + ((uint64_t)(uint32_t)(a2 + v3) << 2));
             a1->f0x18_32 = a1->f0x18_32 + 1;
-            v2 = v2 + 1;
-        } while ((v1 < 2 ? v1 : 2) != v2);
+            v3 = v3 + 1;
+        } while (v2 != v3);
     }
     return;
 }

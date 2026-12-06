@@ -24,7 +24,7 @@ int8_t class_1464f4250::vf4(struct s_14004dc20_0 *a2)
         v2 = (struct s_142dfee10_0 *)sub_144efb210(v1->f0x9c_32);
         if (v2 != NULL) {
             v3 = this->f0x18_32;
-            local_48 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+            local_48 = *(uint128_t *)((void *)v1 + 112);
             sub_144dc3790(&local_48, local_38);
             v4 = sub_142dfee10(v2, this->f0x14_32, local_38, v3);
             return v4 != 0;

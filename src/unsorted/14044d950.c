@@ -18,5 +18,5 @@ void sub_14044d950(struct class_14655ce30 *a1, uint32_t a2)
 
 uint64_t sub_14044d990(uint64_t a1)
 {
-    return sub_144d9c160(a1 << 3);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(a1 << 3, 16);
 }

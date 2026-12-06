@@ -5,16 +5,16 @@
 #include "unsorted/144da7570.h"
 #include "unsorted/144ecb0f0.h"
 
-void sub_144ecb0c0(void *a1, void *a2, struct s_144da75c0_2 *a3)
+uint64_t sub_144ecb0c0(void *a1, void *a2, struct s_144da75c0_2 *a3)
 {
     uint64_t v1;
 
     v1 = *(uint64_u *)(*(uint64_u *)a1 + 24);
     if (v1 == (uint64_t)sub_144da75c0) {
-        sub_144da75c0(a1, a2, a3); return;
+        return sub_144da75c0(a1, a2, a3, 192);
     }
     if (v1 == (uint64_t)sub_144ecb0f0) {
-        sub_144ecb0f0(a1); return;
+        return sub_144ecb0f0(a1);
     }
-    ((fn_t)v1)(a1, a2, a3, sub_144ecb0f0); return;
+    return ((fn_t)v1)(a1, a2, a3, sub_144ecb0f0);
 }

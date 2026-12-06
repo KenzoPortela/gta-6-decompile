@@ -50,7 +50,7 @@ uint64_t sub_142129400(void)
         v1->f0x1b0_64 = 0xbf800000bf800000;
         v1->f0x1b8_8 = 0;
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-            sub_1455db994();
+            sub_1455db994(0);
         }
         if (*(uint64_u *)v2 == 0) {
             v1->f0x1d0_32 = 0;

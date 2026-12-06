@@ -43,7 +43,7 @@ struct class_146335800;
 
 extern const uint8_t g_146335800[];
 
-void sub_1410ff150(void);
+struct class_146335800 *sub_1410ff150(void);
 
 #ifdef __cplusplus
 }

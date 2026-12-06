@@ -12,6 +12,7 @@ int8_t sub_1414a70b0(void *a1, struct s_1414a70b0_1 *a2)
     uint64_t v2, v5;
     int8_t v4;
     int32_t v6;
+    uint8_t v7;
 
     v1 = (struct s_1414a70b0_32 *)sub_1414a7140(a1, a2->f0xc0_32);
     if (v1 == NULL) {
@@ -30,8 +31,9 @@ int8_t sub_1414a70b0(void *a1, struct s_1414a70b0_1 *a2)
         v5 = VCALL(a2, 3)(a2);
         v6 = v1->f0x18_32;
         v1 = (struct s_1414a70b0_32 *)((v5 & 0xffffffffffffff00) | 1);
+        v7 = 1;
         if (((v6 == -1) | ((int32_t)v5 <= v6)) != 0) {
-            return (uint8_t)(uint64_t)v1 & 1;
+            return (uint8_t)(uint64_t)v1 & v7;
         }
     }
     return (uint8_t)(uint64_t)v1 & 0;

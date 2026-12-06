@@ -7,34 +7,36 @@
 #include "unsorted/14282ff10.h"
 #include "unsorted/14402ae80.h"
 
-void sub_142da0d20(uint64_t a1, void *a2, struct s_142da0d20_2 *a3, uint64_t a4)
+uint64_t sub_142da0d20(uint64_t a1, void *a2, struct s_142da0d20_2 *a3, uint64_t a4)
 {
     struct s_142da0d20_32 *v1;
-    uint32_t v2;
+    uint64_t v2;
 
     if ((a3->f0xa9_8 & 2) != 0) {
         v1 = (struct s_142da0d20_32 *)a3->f0x60_64;
         if (v1 != NULL && (v1->f0xda_8 & 8) != 0) {
-            VCALL(a3, 19)(a3, a2, a3, a4); return;
+            return VCALL(a3, 19)(a3, a2, a3, a4);
         }
-        if ((uint8_t)VCALL(a3, 59)(a3)   == 0) {
-            return;
+        v2 = VCALL(a3, 59)(a3);
+        if ((uint8_t)v2 == 0) {
+            return v2;
         }
     } else {
-        v2 = (uint32_t)VCALL(a3, 58)(a3);
-        if (v2 != 0) {
-            if (v2 != 1 || (a3->f0xac_8 & 2) == 0) {
-                return;
+        v2 = VCALL(a3, 58)(a3);
+        if ((uint32_t)v2 != 0) {
+            if ((uint32_t)v2 != 1 || (a3->f0xac_8 & 2) == 0) {
+                return v2;
             }
-            VCALL(a3, 60)(a3); return;
+            return VCALL(a3, 60)(a3);
         }
     }
-    if ((uint8_t)sub_14282ff60(a3, __noarg)   != 0) {
-        sub_14402ae80(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1544), a1);
+    v2 = sub_14282ff60(a3, __noarg);
+    if ((uint8_t)v2 != 0) {
+        v2 = sub_14402ae80(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1544), a1);
     }
     if ((uint8_t)a4 != 0) {
-        return;
+        return v2;
     }
     a3->f0xac_8 = a3->f0xac_8 | 2;
-    return;
+    return v2;
 }

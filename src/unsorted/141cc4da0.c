@@ -50,9 +50,8 @@ void sub_141cc4da0(struct s_1453752a0_0 *a1, struct s_141cc4da0_1 *a2)
     v5 = *(uint32_u *)&g_14a996634;
     for (;;) {
         if ((uint32_t)v5 == v4) break;
-        v6 = *(uint32_u *)&g_14a996634;
+        v6 = atomic_cas32((uint64_t)&g_14a996634, (uint32_t)v5, (uint32_t)(v5 + 1));
         v7 = (uint32_t)v5 == v6;
-        *(uint32_u *)&g_14a996634 = v7 ? (uint32_t)(v5 + 1) : v6;
         v8 = v7 ? (uint64_t)(uint32_t)v5 : (uint64_t)v6;
         if ((uint32_t)v5 == v6) {
             v9 = v8 * 720;

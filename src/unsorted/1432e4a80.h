@@ -8,7 +8,7 @@ extern "C" {
 #define s_1432e4a80_35 s_140003fc0_33
 #define s_1432e4a80_36 s_140003a10_33
 #define s_1432e4e20_32 s_140049890_33
-#define s_1432e4e20_34 s_140003ab0_36
+#define s_1432e4e20_34 s_140001140_32
 #define s_1432e4e20_35 s_140004850_16
 #define s_1432e4e20_36 s_140ed14d0_32
 #define s_1432e4fc0_32 s_140a79160_32
@@ -34,8 +34,8 @@ extern const uint8_t g_1463e5de0[];
 extern uint64_t g_146ae1690;
 
 struct class_14659e650 *class_1463df640__vf8(void);
-void *sub_1432e4fa0(void *a1, void *a2);
-int8_t sub_1432e4fc0(void *a1);
+void sub_1432e4fa0(void *a1, void *a2);
+void sub_1432e4fc0(void *a1);
 
 #ifdef __cplusplus
 }

@@ -9,8 +9,8 @@
 void sub_141f7b580(struct s_141f7b580_0 *a1, void *a2)
 {
     uint64_t v1, v6, v7, v8, v9, v10, v12, v13;
-    uint32_t v2, v4, v11, v14, v16, v17;
-    void *v3, *v15;
+    uint32_t v2, v4, v11, v14, v17, v18;
+    void *v3, *v15, *v16;
     int32_t v5;
 
     v1 = a1->f0x8_64;
@@ -40,18 +40,19 @@ void sub_141f7b580(struct s_141f7b580_0 *a1, void *a2)
             } else {
                 *(uint32_u *)a2 = v5;
                 v15 = a2 + 8;
+                v16 = v3 + 8;
                 sub_140d957a0(v15);
-                sub_14192d780(v15, v3 + 8);
-                v16 = a1->f0x0_32;
+                sub_14192d780(v15, v16);
+                v17 = a1->f0x0_32;
                 v1 = a1->f0x8_64;
-                v14 = v16 - 1;
-                v6 = v16;
+                v14 = v17 - 1;
+                v6 = v17;
                 a2 = v3;
             }
             v3 = (void *)(v1 + (uint64_t)(v14 & ((uint32_t)(((uint64_t)v3 - v1 + 40) >> 3) * 0xcccccccd)) * 40);
-            v17 = *(uint32_u *)v3;
-            if (v17 == -1) break;
-            v5 = v17;
+            v18 = *(uint32_u *)v3;
+            if (v18 == -1) break;
+            v5 = v18;
         }
     }
     *(uint32_u *)a2 = 0xffffffff;

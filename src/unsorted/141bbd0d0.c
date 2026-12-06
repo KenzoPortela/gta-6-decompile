@@ -49,7 +49,7 @@ int8_t sub_141bbd0d0(struct s_141bbd0d0_0 *a1)
     v4 = a1->f0x62f0_32;
     rax = sub_140006170(v4);
     if ((uint8_t)rax != 0) {
-        v5 = ((float (*)(FD_ANYARGS))sub_140a66a10)(v4,   &rax);
+        v5 = sub_140a66a10(v4,   &rax);
         if (5.0f > as_f32((uint32_t)v5)) {
             return 0;
         }

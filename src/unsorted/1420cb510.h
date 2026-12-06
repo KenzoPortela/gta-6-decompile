@@ -19,7 +19,7 @@ struct s_1420cb510_0;
 #define s_1420cb510_1 class_146696f80
 struct class_146696f80;
 
-void sub_1420cb510(struct s_1420cb510_0 *a1, struct s_1420cb510_1 *a2);
+uint64_t sub_1420cb510(struct s_1420cb510_0 *a1, struct s_1420cb510_1 *a2);
 
 #ifdef __cplusplus
 }

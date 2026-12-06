@@ -17,6 +17,7 @@ int8_t sub_141946220(void *a1, struct s_141946220_1 *a2)
     uint32_t v2, v13;
     void *v10, *v16;
     struct s_140004b40_0 *v15;
+    bool v18;
 
     sub_144ec6720();
     v1 = *(uint64_u *)&g_149dc63f0;
@@ -93,20 +94,18 @@ int8_t sub_141946220(void *a1, struct s_141946220_1 *a2)
     }
 L_b7:
     *(uint64_u *)a1 = v11;
+    v18 = v11 != 0;
     sub_144ec6670();
-    return v11 != 0;
+    return v18;
 }
 
 int8_t sub_1419463d0(void *a1, uint8_t a2)
 {
     void *v1;
-    uint8_t v2;
 
     *(uint8_t *)(a1 + 576) = a2;
     v1 = a1 + 452;
-    v2 = *(uint8_t *)v1;
-    *(uint8_t *)v1 = 11;
-    return v2;
+    return atomic_xchg8((uint64_t)v1, 11);
 }
 
 uint64_t sub_1419463e0(uint32_t a1)

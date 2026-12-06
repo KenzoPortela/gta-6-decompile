@@ -3,21 +3,21 @@
 #include "unsorted/1419d4940.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1419d4940(void)
+struct class_1462ea410 *sub_1419d4940(void)
 {
     struct class_1462ea410 *v1;
 
-    v1 = (struct class_1462ea410 *)sub_144d9c160(32);
+    v1 = (struct class_1462ea410 *)sub_144d9c160(32, 8);
     if (v1 != NULL) {
         ((struct class_1462ea410 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_1462ea410 *class_1462ea410::ctor()
 {
-    this->vt = ((struct class_1462ea410_vtbl *)((void *)&g_1462ea410));
-    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    this->vt = (void *)&g_1462ea410;
+    *(uint128_u *)((void *)this + 8) = 0;
     this->f0x18_32 = 0;
     return this;
 }

@@ -5,7 +5,7 @@
 #include "unsorted/144859640.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1418efec0(void)
+int32_t sub_1418efec0(void)
 {
     uint64_t v1;
     void *v2, *v3, *v4;
@@ -34,5 +34,5 @@ void sub_1418efec0(void)
         *(uint64_u *)v4 = 0;
         v1 = v1 + 160;
     } while (v1 != 0x3e80);
-    atexit(sub_14485ccd0); return;
+    return atexit(sub_14485ccd0);
 }

@@ -19,7 +19,7 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/1452f0250.h"
 
-void sub_143c5a1e0(uint32_t a1, uint8_t a2, uint8_t a3)
+uint64_t sub_143c5a1e0(uint32_t a1, uint8_t a2, uint8_t a3)
 {
     uint64_t v1;
     struct s_140264ac0_0 *v2;
@@ -28,15 +28,16 @@ void sub_143c5a1e0(uint32_t a1, uint8_t a2, uint8_t a3)
 
     local_9 = a3;
     local_a = a2;
-    if (sub_144d9f7c0(a1) != 0) {
+    v1 = sub_144d9f7c0(a1);
+    if (v1 != 0) {
         v1 = sub_144e6ea40(a1);
         if (v1 != 0) {
             v2 = (struct s_140264ac0_0 *)sub_144e6e9f0(v1);
             sub_140264ac0(v2, 0xb01a324d, &local_a, 0x8000);
-            sub_140264ac0(v2, 0xadd2f9f7, &local_9, 0x8000);
+            v1 = sub_140264ac0(v2, 0xadd2f9f7, &local_9, 0x8000);
         }
     }
-    return;
+    return v1;
 }
 
 int8_t sub_143c5a250(struct s_140b75e70_0 *a1)
@@ -54,20 +55,20 @@ int8_t sub_143c5a250(struct s_140b75e70_0 *a1)
     return v2;
 }
 
-void sub_143c5a280(struct s_143c5a280_0 *a1)
+struct s_140424b10_0 *sub_143c5a280(struct s_143c5a280_0 *a1)
 {
     struct s_140424b10_0 *v1;
 
     v1 = (struct s_140424b10_0 *)sub_14074f4f0(*(uint32_u *)(a1->f0x0_64 + 156));
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_140424b10(v1, a1->f0x8_8, a1->f0x9_8, a1->f0xc_32); return;
+    return sub_140424b10(v1, a1->f0x8_8, a1->f0x9_8, a1->f0xc_32);
 }
 
-int8_t sub_143c5a2c0(void *a1, uint8_t a2)
+void sub_143c5a2c0(void *a1, uint64_t a2)
 {
-    return a2;
+    return;
 }
 
 float sub_143c5a2d0(struct s_143c5a2d0_0 *a1)
@@ -104,11 +105,13 @@ int8_t sub_143c5a310(uint32_t a1)
 
 float sub_143c5a340(struct s_143c5a340_0 *a1)
 {
-    uint128_t v1, v2;
+    uint128_t v1, v3;
+    float v2;
 
-    ((void (*)(FD_ANYARGS))sub_140529240)(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156),   &v1);
-    ((uint128_t (*)(FD_ANYARGS))sub_1452f0250)(__noarg, __noarg, 0,   &v2);
-    return (as_f32((uint32_t)v1) + 0.45f) * as_f32((uint32_t)v2);
+    sub_140529240(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156),   &v1);
+    v2 = as_f32((uint32_t)v1) + 0.45f;
+    sub_1452f0250(__noarg, __noarg, 0,   &v3);
+    return v2 * as_f32((uint32_t)v3);
 }
 
 int32_t sub_143c5a3a0(struct s_143c5a3a0_0 *a1)

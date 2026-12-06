@@ -64,12 +64,12 @@ uint64_t sub_145b58050(struct s_145b58050_0 *a1, struct s_145b58050_1 *a2, struc
         v7 = v8;
     }
     v9 = (struct s_145b58050_33 *)a1->f0x40_64;
-    if (v7 != (uint32_t)VCALL(v1, 109)(v1)) {
+    if (v7 != ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 109))(v1)) {
         sub_140b572d0(*(uint64_u *)(v9->f0x300_64 + 272), a1->f0x88_64);
         VCALL(v1, 112)(v1, *(uint32_u *)local_34);
     }
     VCALL(v1, 116)(v1, 0);
-    ((void (*)(FD_ANYARGS))sub_140b57250)(*(uint64_u *)(*(uint64_u *)(v9->f0x300_64 + 408) + 280),   &v10);
+    sub_140b57250(*(uint64_u *)(*(uint64_u *)(v9->f0x300_64 + 408) + 280),   &v10);
     v11 = (struct s_145b58050_34 *)v9->f0x300_64;
     v12 = v11->f0x920_8;
     if ((v12 & 1) != 0) {

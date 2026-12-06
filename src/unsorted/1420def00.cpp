@@ -25,7 +25,7 @@ int32_t class_14661d230::vf4(struct s_14004dc20_0 *a2)
     }
     v3 = sub_144eb3780(v2->f0x9c_32);
     if (v3 != 0) {
-        v4 = sub_1450e1d80(((struct s_1404e0980_0 *)(v3 + 64)), v1);
+        v4 = sub_1450e1d80(v3 + 64, v1);
         if ((uint8_t)sub_145305050(v2, (uint32_t)v4) != 0) {
             return ((uint64_t)v2 & 0xffffffffffffff00) | 1;
         }

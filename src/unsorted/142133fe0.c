@@ -33,7 +33,7 @@ void sub_142133fe0(uint32_t a1, struct s_1400d0320_0 *a2)
     if (v3 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(v3, 3)(v3)   == 0 || v3->f0x100_32 != 19) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 3))(v3)   == 0 || v3->f0x100_32 != 19) {
         return;
     }
     v4 = 0;

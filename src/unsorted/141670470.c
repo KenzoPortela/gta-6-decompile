@@ -5,7 +5,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1450517b0.h"
 
-void sub_141670470(struct s_141670470_0 *a1, void *a2, void *a3)
+int32_t sub_141670470(struct s_141670470_0 *a1, void *a2, void *a3)
 {
     uint32_t v1, v2, v3, v4, v5, v8, v9;
     uint64_t v6, v10;
@@ -29,7 +29,7 @@ void sub_141670470(struct s_141670470_0 *a1, void *a2, void *a3)
         v7 = (void *)a1->f0x118_64;
     } else {
         v8 = (v5 > 1 ? v5 >> 1 : 1) + v5;
-        v7 = (void *)sub_144d9c140(4, (uint64_t)v8 << 3);
+        v7 = (void *)sub_144d9c140(4, (uint64_t)v8 << 3, 0);
         v9 = a1->f0x114_32;
         if (v9 != 0) {
             memcpy(v7, a1->f0x118_64, (uint64_t)v9 << 3);
@@ -45,5 +45,5 @@ void sub_141670470(struct s_141670470_0 *a1, void *a2, void *a3)
     a1->f0x114_32 = v6 + 1;
     *(uint32_u *)(v7 + ((uint64_t)(uint32_t)v6 << 3)) = v3;
     *(uint32_u *)(v7 + ((uint64_t)(uint32_t)v6 << 3) + 4) = v4;
-    return;
+    return v6;
 }

@@ -5,13 +5,13 @@
 #include "unsorted/14059f4a0.h"
 #include "unsorted/14074f3f0.h"
 
-void class_14641bf50::vf5()
+uint64_t class_14641bf50::vf5()
 {
     uint64_t v1;
 
-    v1 = ((uint64_t)(sub_14074f4f0(*(uint32_u *)(this->f0x18_64 + 156))));
+    v1 = sub_14074f4f0(*(uint32_u *)(this->f0x18_64 + 156));
     if (v1 == 0) {
-        return;
+        return v1;
     }
-    sub_140424c20(((void *)(v1))); return;
+    return sub_140424c20(v1);
 }

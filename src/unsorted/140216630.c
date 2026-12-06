@@ -7,7 +7,7 @@
 #include "unsorted/14203cc10.h"
 #include "unsorted/144f96a30.h"
 
-void class_14647a620__vf5(uint64_t a1, struct s_140216630_1 *a2)
+uint64_t class_14647a620__vf5(uint64_t a1, struct s_140216630_1 *a2)
 {
     struct s_140216630_33 *v1;
     void *v2;
@@ -23,8 +23,8 @@ void class_14647a620__vf5(uint64_t a1, struct s_140216630_1 *a2)
             *(ptr_u *)&local_28[16] = (void *)sub_1401167b0;
             local_30 = (uint64_t)a2;
             *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-            VCALL(v2, 15)(v2, local_28, sub_140004380, sub_1401167b0);
+            v1 = (struct s_140216630_33 *)VCALL(v2, 15)(v2, local_28, sub_140004380, sub_1401167b0);
         }
     }
-    return;
+    return (uint64_t)v1;
 }

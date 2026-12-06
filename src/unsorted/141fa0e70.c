@@ -15,7 +15,7 @@ int32_t class_14621b5e0__vf97(uint64_t a1, struct s_141fa0e70_1 *a2)
     if (v1 != NULL) {
         v2 = (void *)sub_144fce000(v1->f0x14_32);
         if (v2 != NULL) {
-            if ((uint8_t)VCALL(v2, 3)(v2)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 3))(v2)   != 0) {
                 return 284;
             }
         }

@@ -9,11 +9,11 @@ int8_t sub_1400c68a0(float a1, float a2, struct s_1400c68a0_2 *a3)
     float v1, v2, v4, v5;
     bool v3;
 
-    if (__builtin_expect(!!(a3->f0x14_8 == 1), 0)) {
+    if (a3->f0x14_8 == 1) {
         v1 = a3->f0x4_f32;
         v2 = a3->f0xc_f32;
-        if (__builtin_expect(!!(a3->f0x1a_8 == 1), 0)) {
-            if (__builtin_expect(!!(v2 >= a1 && a1 >= v1), 0)) {
+        if (a3->f0x1a_8 == 1) {
+            if (v2 >= a1 && a1 >= v1) {
                 rax = (rax & 0xffffffffffffff00) | 1;
                 return rax;
             }

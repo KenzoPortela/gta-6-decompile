@@ -23,7 +23,7 @@ int32_t sub_144562d60(struct s_144562d60_0 *a1)
         v5 = (void *)a1->f0x10_64;
         v6 = *(ptr_u *)(v5 + (v3 << 3));
         if (v6 == NULL) goto continue_b6;
-        if ((uint8_t)VCALL(v6, 2)(v6, v5)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 2))(v6, v5)   != 0) {
             return v1;
         }
         v2 = a1->f0x18_64;

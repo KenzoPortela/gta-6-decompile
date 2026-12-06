@@ -7,10 +7,10 @@
 
 void sub_145009350(struct s_145009350_0 *a1)
 {
-    uint32_t v1, v5;
+    uint32_t v1, v6;
     int32_t v2;
-    uint64_t v3;
-    void *v4;
+    uint64_t v3, v4;
+    void *v5;
 
     sub_1401424c0(a1);
     if (a1->f0x168_32 == 0) {
@@ -25,20 +25,21 @@ void sub_145009350(struct s_145009350_0 *a1)
         if (v2 < 1) {
             sub_145003600(a1, (uint16_t)v1);
         } else {
-            v3 = 0;
+            v3 = (uint64_t)(uint32_t)v2 << 4;
+            v4 = 0;
             for (;;) {
-                v4 = (void *)a1 + v3;
-                if ((uint8_t)((fn_t)*(uint64_u *)(v4 + 72))(*(uint64_u *)(v4 + 80), v1)   == 0) break;
-                v3 = v3 + 16;
-                if ((uint64_t)(uint32_t)v2 << 4 == v3) {
+                v5 = (void *)a1 + v4;
+                if (((uint8_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)(v5 + 72)))(*(uint64_u *)(v5 + 80), v1)   == 0) break;
+                v4 = v4 + 16;
+                if (v3 == v4) {
                     sub_145003600(a1, (uint16_t)v1);
                     break;
                 }
             }
         }
     continue_b4:
-        v5 = v1 + 1;
-        v1 = v5;
+        v6 = v1 + 1;
+        v1 = v6;
     } while (v1 < a1->f0x168_32);
     return;
 }

@@ -39,7 +39,7 @@ int8_t class_146600ad0::vf4(struct s_14004dc20_0 *a2)
             *(ptr_u *)&local_28[8] = (void *)sub_14442cd30;
             *(ptr_u *)&local_28[16] = (void *)sub_141b7b630;
             *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-            sub_14399c030(v3, ((struct s_140007b80_0 *)(local_28)));
+            sub_14399c030(v3, local_28);
             return local_4d;
         }
     }

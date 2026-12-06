@@ -123,12 +123,11 @@ L_b3:
         return 0;
     }
     v18 = a1->f0x234_8 >> 7;
+    v19 = ((uint64_t)v9 & 0xffffffffffffff00) | v18;
     if ((~v13 & v18) != 0) {
         return 0;
     }
-    if (v12 != 0) {
-        v19 = ((uint64_t)v9 & 0xffffffffffffff00) | v18;
-    } else {
+    if (v12 == 0) {
         v20 = a4;
         v21 = (struct s_140c41920_36 *)sub_144f515e0(v14);
         if (v21->f0x30_8 != 2) {
@@ -153,7 +152,7 @@ L_b3:
                 v27 = VCALL(v21, 125)(v21, (uint32_t)v26);
                 if ((uint8_t)v27 != 0) {
                     if (!v24) {
-                        ((void (*)(FD_ANYARGS))sub_1437f4410)(v23,   &v27);
+                        sub_1437f4410(v23,   &v27);
                     }
                     return 1;
                 }

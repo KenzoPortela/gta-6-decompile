@@ -26,9 +26,11 @@ int32_t vf4();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146533820) == 16, "");
 
+struct class_146533820;
+
 extern const uint8_t g_146533820[];
 
-void sub_14207e720(void);
+struct class_146533820 *sub_14207e720(void);
 
 #ifdef __cplusplus
 }

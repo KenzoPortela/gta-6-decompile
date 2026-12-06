@@ -21,7 +21,7 @@ void sub_144a25870(struct s_144a25870_0 *a1, void *a2, uint8_t a3, uint32_t a4, 
     v2 = (void *)a9;
     v3 = (void *)a8;
     v4 = a4;
-    ((void (*)(FD_ANYARGS))sub_144a25c20)(*(uint32_u *)(a1->f0x10_64 + 16), v4, a5, a2,   &v5);
+    sub_144a25c20(*(uint32_u *)(a1->f0x10_64 + 16), v4, a5, a2,   &v5);
     v6 = *(uint128_t *)v3;
     v7 = *(uint128_t *)v2;
     local_a8 = v_sub16x8(v7, v6);

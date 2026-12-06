@@ -12,7 +12,7 @@
 
 void sub_140591190(struct s_140591190_0 *a1, struct s_140591190_1 *a2)
 {
-    uint32_t v1;
+    uint32_t v1, v2;
     uint32_t local_30;
     uint32_t local_2c;
     uint32_t local_28;
@@ -32,7 +32,7 @@ void sub_140591190(struct s_140591190_0 *a1, struct s_140591190_1 *a2)
         sub_140591240(&local_2c);
         if (v1 == local_2c) {
             if (a2->f0x8_8 == 1) {
-                a1->f0x148_32 = a1->f0x148_32 | 0x2000;
+                v2 = atomic_or32((uint64_t)&a1->f0x148_32, 8192);
             }
         } else {
             sub_140591250(&local_30);

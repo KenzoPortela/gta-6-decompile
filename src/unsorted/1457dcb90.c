@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1457dcb90.h"
 
-void sub_1457dcb90(uint64_t a1, void *a2)
+uint64_t sub_1457dcb90(uint64_t a1, void *a2)
 {
-    VCALL(a2, 4)(a2, a2); return;
+    return VCALL(a2, 4)(a2, a2);
 }

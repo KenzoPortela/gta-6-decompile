@@ -20,14 +20,14 @@ void *sub_145ea46e0(void *a1, struct s_145ea46e0_1 *a2)
     v1 = (void *)a2->f0x48_64;
     v2 = (struct class_1467288e0 *)VCALL(v1, 10)(v1, 216, 0);
     if (v2 != NULL) {
-        ((struct class_1467288e0 *)(v2))->ctor_120(((struct class_14663eae8 *)(a2)), ((struct s_140df03f0_2 *)(&g_1467345b8)));
+        ((struct class_1467288e0 *)(v2))->ctor_120(a2, &g_1467345b8);
     }
     *(ptr_u *)a1 = v2;
     v3 = (struct class_1467282b0 *)VCALL(v1, 10)(v1, 248, 0);
     if (v3 != NULL) {
-        ((struct class_1467282b0 *)(v3))->ctor(((struct class_14663eae8 *)(a2)), ((struct s_140df08c0_2 *)(&g_1467345b8)));
+        ((struct class_1467282b0 *)(v3))->ctor(a2, &g_1467345b8);
     }
-    sub_140bd81c0(((struct class_146728ed0 *)(v2)), ((struct class_146728ed0 *)(v3)));
+    sub_140bd81c0(v2, v3);
     v4 = (struct class_14663e7d0 *)VCALL(v1, 10)(v1, 80, 0);
     if (v4 != NULL) {
         ((struct class_14663e7d0 *)(v4))->ctor_58(v2);

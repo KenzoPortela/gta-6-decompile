@@ -8,33 +8,32 @@
 void sub_14523fa50(struct s_14523fa50_0 *a1)
 {
     void *v1;
-    uint32_t v2, v6, v7;
-    uint64_t v3;
-    struct s_14523fa50_32 *v4;
-    struct s_14523fa50_33 *v5;
+    uint32_t v2, v7, v8;
+    uint64_t v3, v4;
+    struct s_14523fa50_32 *v5;
+    struct s_14523fa50_33 *v6;
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 3;
+        v4 = 0;
         do {
-            v4 = *(ptr_u *)(v1 + v3);
-            if (v4 == NULL) goto continue_b6;
-            v5 = (struct s_14523fa50_33 *)v4->f0x18_64;
-            v6 = v4->f0x10_32;
-            v4->f0x10_32 = v6 - 1;
-            if (v6 == 1) {
-                VCALL(v4, 0)(v4, 1);
-            }
+            v5 = *(ptr_u *)(v1 + v4);
             if (v5 == NULL) goto continue_b6;
-            v7 = v5->f0x10_32;
-            v5->f0x10_32 = v7 - 1;
+            v6 = (struct s_14523fa50_33 *)v5->f0x18_64;
+            v7 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
             if (v7 == 1) {
                 VCALL(v5, 0)(v5, 1);
             }
+            if (v6 == NULL) goto continue_b6;
+            v8 = atomic_add32((uint64_t)&v6->f0x10_32, 0xffffffff);
+            if (v8 == 1) {
+                VCALL(v6, 0)(v6, 1);
+            }
         continue_b6:
-            v3 = v3 + 8;
-        } while ((uint64_t)v2 << 3 != v3);
+            v4 = v4 + 8;
+        } while (v3 != v4);
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;

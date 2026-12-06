@@ -19,7 +19,7 @@ uint64_t sub_14448cd00(uint16_t a1, uint32_t a2)
             }
             ((struct class_146623170 *)((struct class_146623170 *)v2))->ctor(a1);
             *(ptr_u *)v2 = (void *)&g_146623170;
-            *(ptr_u *)(((char *)(v2)) + 8) = (void *)&g_1466231a0;
+            *(ptr_u *)(v2 + 8) = (void *)&g_1466231a0;
             return (uint64_t)v2;
         }
         if (v2 == NULL) {

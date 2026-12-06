@@ -13,9 +13,9 @@ extern "C" {
 
 extern uint64_t g_14855f5a8;
 
-void sub_1407e8bf0(void);
-void sub_1407e8c40(void);
-void sub_1407e8c50(void);
+uint64_t sub_1407e8bf0(void);
+uint64_t sub_1407e8c40(void);
+uint64_t sub_1407e8c50(void);
 
 #ifdef __cplusplus
 }

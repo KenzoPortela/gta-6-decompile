@@ -3,15 +3,15 @@
 #include "unsorted/144961b40.h"
 #include "unsorted/1401175d0.h"
 
-void sub_144961b40(struct s_144961b40_0 *a1, float a2, float a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7)
+struct s_144961b40_16 *sub_144961b40(struct s_144961b40_0 *a1, float a2, float a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7)
 {
     uint32_t v1, v2, v3;
-    struct s_144961b40_32 *v4;
+    struct s_144961b40_16 *v4;
 
     v1 = a5;
     v2 = a6;
     v3 = a7;
-    v4 = (struct s_144961b40_32 *)a1->f0x18_64;
+    v4 = (struct s_144961b40_16 *)a1->f0x18_64;
     v4->f0x60_32 = as_u32(a2);
     v4->f0x64_32 = as_u32(a3);
     v4->f0x68_32 = as_u32(a4);
@@ -19,10 +19,10 @@ void sub_144961b40(struct s_144961b40_0 *a1, float a2, float a3, float a4, uint3
     v4->f0x70_32 = v2;
     v4->f0x74_32 = v3;
     v4->f0x78_8 = 1;
-    return;
+    return v4;
 }
 
-void sub_144961b80(void *a1)
+struct s_144961b40_16 *sub_144961b80(void *a1)
 {
     struct s_144961b80_32 *v1;
     uint64_t v2, v4, v5;
@@ -42,6 +42,5 @@ void sub_144961b80(void *a1)
             v3 = (struct s_144961b80_33 *)local_8;
         }
     }
-    sub_144961b40(v3->f0x10_64, v1->f0x8_32, v1->f0x10_32, v1->f0x18_32, v1->f0x20_32, v1->f0x28_32, v1->f0x30_32);
-    return;
+    return (struct s_144961b40_16 *)sub_144961b40(v3->f0x10_64, v1->f0x8_32, v1->f0x10_32, v1->f0x18_32, v1->f0x20_32, v1->f0x28_32, v1->f0x30_32);
 }

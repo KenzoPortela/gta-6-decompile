@@ -8,7 +8,7 @@ struct class_146514a70 *class_146514a70::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_140a0f700(((struct s_1400065c0_32 *)(this)), 288);
+        sub_140a0f700(this, 288);
     }
     return this;
 }

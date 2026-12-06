@@ -6,7 +6,7 @@
 #include "unsorted/141498e30.h"
 #include "unsorted/142d15f10.h"
 
-int32_t sub_142d5c8a0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
+void sub_142d5c8a0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
     int32_t v1, v7;
     uint32_t v2;
@@ -35,5 +35,5 @@ int32_t sub_142d5c8a0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
     }
     *(uint32_u *)&g_147c3195c = 0;
     *(uint32_u *)&g_147c31938 = 0;
-    return 0;
+    return;
 }

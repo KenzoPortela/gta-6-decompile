@@ -13,11 +13,11 @@ int8_t sub_1404d5640(uint32_t a1, uint128_t a2)
     struct s_1404d5640_32 *v1;
     struct s_1404d5640_33 *v2;
     uint64_t v3;
-    uint32_t v4, v5;
+    int32_t v4, v5;
 
     v1 = (struct s_1404d5640_32 *)sub_144f855e0(a1);
     if ((v1->f0x14_8 & 2) == 0) {
-        if (__builtin_expect(!!((uint8_t)sub_1404d56e0(v1->f0x38_32, v1->f0x3c_32, a2) == 0), 0)) {
+        if ((uint8_t)sub_1404d56e0(v1->f0x38_32, v1->f0x3c_32, a2) == 0) {
             return 0;
         }
     }
@@ -28,7 +28,7 @@ int8_t sub_1404d5640(uint32_t a1, uint128_t a2)
     v3 = sub_144edc6b0(v2->f0x1c_32, v2->f0x20_32);
     v4 = f32_to_i32_trunc(as_f32((uint32_t)a2) * 7000.0f);
     v5 = (v4 > 133 ? v4 : 133) - (uint32_t)v3 - 133;
-    if (__builtin_expect(!!(v5 > 0), 0)) {
+    if (v5 > 0) {
         ((void (*)(FD_ANYARGS))sub_1404d5710)(v1, (uint32_t)v5,   &v3);
     }
     return v5 < 1;

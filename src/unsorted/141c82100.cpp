@@ -10,26 +10,27 @@ void class_1467305e0::dtor()
 {
     struct s_141c82100_32 *v1;
     uint64_t v2, v3, v5;
-    void *v4, *v6;
+    void *v4;
+    struct class_14663bde0 *v6;
 
-    this->vt = ((struct class_1467305e0_vtbl *)((void *)&g_1467305e0));
+    this->vt = (void *)&g_1467305e0;
     v1 = (struct s_141c82100_32 *)this->f0x10_64;
     if (v1 == NULL) {
         ((struct class_146639ac0 *)((struct class_146639ac0 *)this))->dtor(); return;
     }
     v2 = v1->f0x8_64;
     v3 = v2 + 1;
-    v4 = ((char *)((void *)v1)) + 16;
+    v4 = (void *)v1 + 16;
     v5 = v3 + (v2 == -1);
     do {
         if (*(uint64_u *)v4 != -2) {
             *(uint64_u *)v4 = 0xfffffffffffffffe;
         }
-        v4 = ((char *)(v4)) + 16;
+        v4 = v4 + 16;
         v5 = v5 - 1;
     } while (v5 != 0);
     v6 = *(ptr_u *)&g_14abcc310;
-    VCALL(v6, 12)(v6, v1, v3);
+    v6->vt->vf12__purecall(v6, v1, v3);
     this->f0x10_64 = 0;
     ((struct class_146639ac0 *)((struct class_146639ac0 *)this))->dtor(); return;
 }

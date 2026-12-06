@@ -7,7 +7,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/145026720.h"
 
-void *sub_1443aaa60(struct s_1443aaa60_0 *a1, void *a2)
+void sub_1443aaa60(struct s_1443aaa60_0 *a1, void *a2)
 {
     void *v1, *v5, *v8, *v9, *v12, *v14, *v15;
     uint64_t v2, v4, v16;
@@ -75,5 +75,5 @@ void *sub_1443aaa60(struct s_1443aaa60_0 *a1, void *a2)
     *(uint64_u *)v15 = 0;
     *(uint32_u *)(v14 + 32) = 0;
     *(v256_u *)v14 = v256(0, 0, 0, 0);
-    return a2;
+    return;
 }

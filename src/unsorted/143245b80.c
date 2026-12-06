@@ -73,7 +73,7 @@ void sub_143245b80(struct s_143245b80_0 *a1, uint32_t a2)
     }
     *(uint64_u *)v7 = v9->f0x18_64;
     sub_145ed6d80((void *)v9 + 8);
-    sub_144d9c130(v9);
+    sub_144d9c130(v9, 32);
     a1->f0x50_32 = a1->f0x50_32 - 1;
     return;
 }

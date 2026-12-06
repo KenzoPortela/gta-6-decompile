@@ -7,30 +7,27 @@
 #include "unsorted/14172ef40.h"
 #include "unsorted/145854860.h"
 
-int32_t sub_145db0790(struct s_145db0790_0 *a1, struct class_1466e1680 *a2, uint8_t a3, uint8_t a4)
+void sub_145db0790(struct s_145db0790_0 *a1, struct class_1466e1680 *a2, uint8_t a3, uint8_t a4)
 {
-    uint64_t v1, v4, v11;
-    struct s_145db0790_32 *v2;
-    void *v3, *v7;
+    struct s_145db0790_32 *v1;
+    void *v2, *v7;
+    uint32_t v3, v6;
+    uint64_t v4, v11;
     uint128_t v5, v8, v9, v10, v12, v13, v14, v15, v16, v17, v18, v19;
-    uint32_t v6;
 
-    v1 = sub_1406ca240(a1->f0x240_32, (uint8_t)a1->f0x29c_32);
-    if ((uint8_t)v1 != 0) {
-        v2 = (struct s_145db0790_32 *)a1->f0x228_64;
-        v3 = (void *)v2->f0x30_64;
-        v1 = sub_145854860(v2->f0x20_32, v3, a3);
-        v4 = (uint32_t)v1 != -1 ? ((uint32_t)v1 & 0xf) * 384 + ((uint64_t)((uint32_t)v1 >> 4) * 6160 + (uint64_t)v3) + 16 : 0;
-        if ((uint32_t)v1 == -1) {
+    if ((uint8_t)sub_1406ca240(a1->f0x240_32, (uint8_t)a1->f0x29c_32) != 0) {
+        v1 = (struct s_145db0790_32 *)a1->f0x228_64;
+        v2 = (void *)v1->f0x30_64;
+        v3 = (uint32_t)sub_145854860(v1->f0x20_32, v2, a3);
+        v4 = v3 != -1 ? (v3 & 0xf) * 384 + ((uint64_t)(v3 >> 4) * 6160 + (uint64_t)v2) + 16 : 0;
+        if (v3 == -1) {
             v5 = 0;
         } else {
             v6 = a4;
             if (*(uint32_u *)(v4 + 164) <= v6) {
                 v5 = 0;
-                v1 = a4;
             } else {
-                v1 = v6 << 5;
-                v7 = (void *)(v4 + v1);
+                v7 = (void *)(v4 + (v6 << 5));
                 v8 = *(uint32_u *)(v7 + 176);
                 v9 = *(uint32_u *)(v7 + 180);
                 v10 = *(uint32_u *)(v7 + 184);
@@ -50,5 +47,5 @@ int32_t sub_145db0790(struct s_145db0790_0 *a1, struct class_1466e1680 *a2, uint
         v5 = 0;
     }
     *(uint128_t *)a2 = v5;
-    return v1;
+    return;
 }

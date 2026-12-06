@@ -28,7 +28,7 @@ extern "C" {
 struct class_1465e1ef0_vtbl { FD_SLOTS_class_1465e1ef0 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465e1ef0_vtbl) == 160, "");
 #define FD_FIELDS_class_1465e1ef0 \
-    uint64_t f0x8_64; \
+    uint64_t f0x8_64;  \
     uint32_t f0x10_32; \
     uint32_t f0x14_32; \
     uint32_t f0x18_32;

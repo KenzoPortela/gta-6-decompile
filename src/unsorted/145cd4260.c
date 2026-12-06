@@ -12,5 +12,5 @@ uint64_t sub_145cd4260(void)
     *(uint8_t *)&g_147b97a68 = 255;
     *(uint64_u *)&g_147b97a6a = 0;
     *(uint64_u *)&g_147b97a70 = 0;
-    return ((uint64_t (*)(FD_ANYARGS))sub_1408490d0)(&g_147b97a78);
+    return sub_1408490d0(&g_147b97a78);
 }

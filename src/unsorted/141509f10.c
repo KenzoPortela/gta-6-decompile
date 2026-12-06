@@ -6,7 +6,7 @@
 #include "unsorted/141509f20.h"
 #include "unsorted/144e24ee0.h"
 
-void sub_141509f10(uint64_t a1, struct s_144e25680_0 *a2, struct s_141509f20_2 *a3)
+uint64_t sub_141509f10(uint64_t a1, struct s_144e25680_0 *a2, struct s_141509f20_2 *a3)
 {
-    sub_141509f20(a1, a2, a3); return;
+    return sub_141509f20(a1, a2, a3);
 }

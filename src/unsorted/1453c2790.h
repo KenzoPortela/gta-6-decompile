@@ -54,7 +54,7 @@ int32_t sub_1453c3690(struct s_1453c3690_0 *a1, int32_t a2);
 void sub_1453c3720(struct s_1453c3720_0 *a1, struct s_1453c3720_1 *a2);
 int8_t sub_1453c37c0(uint32_t a1);
 void *sub_1453c37e0(uint32_t a1);
-float sub_1453c3820(struct s_1453c3820_0 *a1, float a2, uint128_t a3);
+void sub_1453c3820(struct s_1453c3820_0 *a1, float a2, uint128_t a3);
 
 #ifdef __cplusplus
 }

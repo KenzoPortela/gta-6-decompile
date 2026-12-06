@@ -1,9 +1,10 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145cef300.h"
+#include "unsorted/142112d40.h"
 #include "unsorted/144f97130.h"
 
-void sub_145cef300(void)
+struct class_1463362e0 *sub_145cef300(void)
 {
     struct class_1463362e0 *v1;
 
@@ -13,5 +14,5 @@ void sub_145cef300(void)
         v1->f0x10_64 = 0;
         v1->vt = (void *)&g_1463362e0;
     }
-    return;
+    return v1;
 }

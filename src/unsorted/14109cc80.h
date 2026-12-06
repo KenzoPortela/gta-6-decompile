@@ -12,7 +12,7 @@ extern uint32_t g_1488cd84c;
 extern uint32_t g_148958dd0;
 extern uint32_t g_14ab48df4;
 
-float sub_14109cc80(void);
+void sub_14109cc80(void);
 
 #ifdef __cplusplus
 }

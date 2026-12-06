@@ -75,7 +75,7 @@ void sub_1420302c0(void)
     v6 = *(ptr_u *)(g_14876c7d0 + (v4 << 3));
     if (v6 != NULL) {
         v7 = (struct s_1420302c0_39 *)v6->f0x8_64;
-        if ((uint16_t)(v7->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+        if ((uint16_t)((uint32_t)v7->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             *(uint16_u *)&local_18[4] = v6->f0x1c_16;
             *(uint32_u *)local_18 = v6->f0x18_32;
             v2->f0x121a4_8 = 1;

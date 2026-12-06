@@ -18,8 +18,8 @@ extern "C" {
 #define s_1407b4e10_0 class_14655b9b0
 struct class_14655b9b0;
 
-void sub_145c74140(void);
-void sub_145c74380(struct s_1407b4e10_0 *a1);
+uint64_t sub_145c74140(void);
+uint64_t sub_145c74380(struct s_1407b4e10_0 *a1);
 
 #ifdef __cplusplus
 }

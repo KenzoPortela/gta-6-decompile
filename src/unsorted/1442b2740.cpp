@@ -7,21 +7,21 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/145453850.h"
 
-void class_1465d0280::vf1(struct s_14004dc20_0 *a2)
+uint64_t class_1465d0280::vf1(struct s_14004dc20_0 *a2)
 {
-    uint64_t v1;
-    struct s_1442b2740_32 *v2;
-    uint32_t v3;
+    struct s_1442b2740_32 *v1;
+    uint32_t v2;
 
-    v1 = ((uint64_t)(sub_144e6ea00(a2, 0)));
-    if (v1 != 0) {
-        v2 = (struct s_1442b2740_32 *)sub_145453850(((void *)(v1)));
-        if (v2 != NULL) {
-            v3 = this->f0x14_32;
-            if (v3 < v2->f0x1e8_16) {
-                *(uint32_u *)(v2->f0x1e0_64 + (uint64_t)v3 * 656 + 632) = this->f0x10_32;
+    v1 = (struct s_1442b2740_32 *)sub_144e6ea00(a2, 0);
+    if (v1 != NULL) {
+        v1 = (struct s_1442b2740_32 *)sub_145453850(v1);
+        if (v1 != NULL) {
+            v2 = this->f0x14_32;
+            if (v2 < v1->f0x1e8_16) {
+                v1 = (struct s_1442b2740_32 *)v1->f0x1e0_64;
+                *(uint32_u *)((void *)v1 + (uint64_t)v2 * 656 + 632) = this->f0x10_32;
             }
         }
     }
-    return;
+    return (uint64_t)v1;
 }

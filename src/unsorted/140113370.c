@@ -72,7 +72,7 @@ void sub_140113370(struct s_140113370_0 *a1, void *a2, uint16_t a3, uint32_t a4)
                 v2 = *(uint16_u *)&g_149dd8f14;
                 break;
             case 7:
-                v2 = sub_14010a0b0();
+                v2 = ((int16_t (*)(FD_ANYARGS))sub_14010a0b0)(184);
                 break;
             case 8:
                 v2 = sub_1455af510();

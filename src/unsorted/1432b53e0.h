@@ -20,7 +20,7 @@ extern uint64_t g_14855a350;
 extern uint64_t g_14855a358;
 
 void sub_1432b53e0(void);
-void sub_1432b55c0(struct class_1463de4f0 *a1);
+uint64_t sub_1432b55c0(struct class_1463de4f0 *a1);
 
 #ifdef __cplusplus
 }

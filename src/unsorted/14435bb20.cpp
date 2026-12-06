@@ -7,23 +7,23 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1465ead20::vf3()
+struct class_1465ead20 *class_1465ead20::vf3()
 {
     struct class_1465ead20 *v1;
     uint16_t v2;
-    uint64_t v3, v4, v5, v6, v9;
-    void *v7, *v8, *v10, *v11;
+    uint64_t v3, v4, v5, v6, v10;
+    void *v7, *v8, *v9, *v11, *v12;
 
     v1 = (struct class_1465ead20 *)sub_144f97130(24);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    v1->vt = ((struct class_1465ead20_vtbl *)((void *)&g_1465ead20));
+    v1->vt = (void *)&g_1465ead20;
     v1->f0x8_64 = 0;
     v1->f0x10_32 = 0;
     v2 = this->f0x10_16;
     if (v2 == 0) {
-        return;
+        return v1;
     }
     v1->f0x10_16 = v2;
     v1->f0x12_16 = v2;
@@ -45,13 +45,14 @@ void class_1465ead20::vf3()
     } while (v3 != v6);
     v1->f0x8_64 = v4;
     v8 = (void *)this->f0x8_64;
-    v9 = 0;
+    v9 = v8 + (uint64_t)v2 * 24;
+    v10 = 0;
     do {
-        v10 = ((char *)(v8)) + v9;
-        v11 = (void *)(v4 + v9);
-        *(uint64_u *)v11 = *(uint64_u *)v10;
-        *(uint128_u *)(((char *)(v11)) + 8) = *(uint128_u *)(((char *)(v10)) + 8);
-        v9 = v9 + 24;
-    } while ((uint64_t)v10 + 24 != (uint64_t)v8 + (uint64_t)v2 * 24);
-    return;
+        v11 = v8 + v10;
+        v12 = (void *)(v4 + v10);
+        *(uint64_u *)v12 = *(uint64_u *)v11;
+        *(uint128_u *)(v12 + 8) = *(uint128_u *)(v11 + 8);
+        v10 = v10 + 24;
+    } while ((uint64_t)v11 + 24 != (uint64_t)v9);
+    return v1;
 }

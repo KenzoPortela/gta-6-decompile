@@ -10,7 +10,7 @@ struct s_140107cf0_0;
 
 extern uint64_t g_146c13388;
 
-void sub_14586a4c0(void *a1, uint64_t a2);
+void sub_14586a4c0(void *a1, void *a2);
 void sub_14586a520(struct s_14586a520_0 *a1);
 
 #ifdef __cplusplus

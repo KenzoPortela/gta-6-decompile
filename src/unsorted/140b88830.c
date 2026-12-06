@@ -8,7 +8,7 @@ int8_t sub_140b88830(struct s_140b88830_0 *a1, void *a2)
     bool v2;
     uint8_t v3;
 
-    if (__builtin_expect(!!(a1 != NULL), 0)) {
+    if (a1 != NULL) {
         for (;;) {
             v1 = a1->f0x0_64;
             v2 = v1 == (uint64_t)a2;

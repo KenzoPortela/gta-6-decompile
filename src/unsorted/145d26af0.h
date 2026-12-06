@@ -14,10 +14,10 @@ struct class_1462e6510;
 extern uint8_t g_146a93210[];
 extern uint8_t g_146a93250[];
 
-void sub_145d26af0(void);
+uint64_t sub_145d26af0(void);
 void sub_145d26b00(void);
 void sub_145d26b30(struct s_145d26b30_0 *a1);
-void sub_145d26bc0(void);
+uint64_t sub_145d26bc0(void);
 
 #ifdef __cplusplus
 }

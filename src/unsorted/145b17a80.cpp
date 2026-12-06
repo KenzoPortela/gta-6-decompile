@@ -9,15 +9,15 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1465eb040::vf2()
+struct class_1465eb040 *class_1465eb040::vf2()
 {
     struct class_1465eb040 *v1;
     uint64_t v2;
 
     v1 = (struct class_1465eb040 *)sub_144f97130(40);
     if (v1 != NULL) {
-        v1->vt = ((struct class_1465eb040_vtbl *)((void *)&g_1465eb040));
-        sub_145b17b00(((struct s_140003fc0_0 *)(((char *)((void *)v1)) + 8)), ((struct s_1400095e0_32 *)(((char *)((void *)this)) + 8)));
+        v1->vt = (void *)&g_1465eb040;
+        sub_145b17b00((void *)v1 + 8, (void *)this + 8);
         v2 = this->f0x18_64;
         v1->f0x1d_64 = this->f0x1d_64;
         v1->f0x18_64 = v2;
@@ -26,14 +26,14 @@ void class_1465eb040::vf2()
         }
         v1->f0x25_8 = this->f0x25_8;
     }
-    return;
+    return v1;
 }
 
 struct s_145b17b00_0 *sub_145b17b00(struct s_145b17b00_0 *a1, struct s_145b17b00_1 *a2)
 {
     uint32_t v1;
-    void *v2, *v3, *v6, *v7;
-    uint64_t v4, v5;
+    void *v2, *v3, *v7, *v8;
+    uint64_t v4, v5, v6;
 
     *(uint128_u *)a1 = 0;
     v1 = a2->f0x4_32;
@@ -43,24 +43,25 @@ struct s_145b17b00_0 *sub_145b17b00(struct s_145b17b00_0 *a1, struct s_145b17b00
     v2 = (void *)a2->f0x8_64;
     sub_145b17be0(a1, v1);
     v3 = (void *)a1->f0x8_64;
-    v4 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
-    v5 = 0;
+    v4 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 1);
+    v5 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
+    v6 = 0;
     do {
-        v6 = ((char *)(v3)) + v5;
-        if (v6 == NULL) goto continue_b7;
-        v7 = ((char *)(v2)) + v5;
-        *(uint8_t *)(((char *)(v6)) + 32) = *(uint8_t *)(((char *)(v7)) + 32);
-        *(v256_u *)v6 = *(v256_u *)v7;
+        v7 = v3 + v6;
+        if (v7 == NULL) goto continue_b7;
+        v8 = v2 + v6;
+        *(uint8_t *)(v7 + 32) = *(uint8_t *)(v8 + 32);
+        *(v256_u *)v7 = *(v256_u *)v8;
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
-        if (*(uint64_u *)v4 == 0) {
-            *(uint8_t *)(((char *)(v6)) + 33) = 0;
+        if (*(uint64_u *)v5 == 0) {
+            *(uint8_t *)(v7 + 33) = 0;
         }
-        *(uint8_t *)(((char *)(v6)) + 33) = *(uint8_t *)(((char *)(v7)) + 33);
+        *(uint8_t *)(v7 + 33) = *(uint8_t *)(v8 + 33);
     continue_b7:
-        v5 = v5 + 34;
-    } while (((uint64_t)v1 << 5) + ((uint64_t)v1 << 1) != v5);
+        v6 = v6 + 34;
+    } while (v4 != v6);
     a1->f0x4_32 = v1;
     return a1;
 }

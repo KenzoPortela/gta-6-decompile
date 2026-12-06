@@ -18,6 +18,7 @@ int8_t class_146512660::vf124()
     struct s_1405757b0_35 *v6;
     struct s_1405757b0_36 *v7;
     float v8;
+    bool v9;
 
     v1 = this->f0x9c_32;
     v2 = (struct s_1405757b0_32 *)sub_1454c0f00(v1);
@@ -41,7 +42,8 @@ int8_t class_146512660::vf124()
         v7 = (struct s_1405757b0_36 *)sub_1454c0f00(v5);
         if (v7 == NULL || v7->f0x10_32 != 0) goto continue_b11;
         v8 = v6->f0x1a4_f32;
-        if (v8 != 0.0f) {
+        v9 = f32_unordered(v8, 0.0f);
+        if (f32_lessgreater(v8, 0.0f) || v9) {
             return 1;
         }
     continue_b11:

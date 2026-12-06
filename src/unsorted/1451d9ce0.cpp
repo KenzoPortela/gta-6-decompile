@@ -35,7 +35,7 @@ int32_t class_1461d94a0::vf9()
             class_1461d9250__vf8((struct class_1461d9250 *)this, &local_28);
         }
         local_18 = local_28;
-        ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(&local_18,   &v4);
+        sub_144ea5f40(&local_18,   &v4);
         if (as_f32((uint32_t)v4) >= 400.0f) {
             return 1;
         }
@@ -56,9 +56,9 @@ void *class_1461d9250__vf8(struct class_1461d9250 *self, void *a2)
 
     v1 = (void *)self->f0x3e8_64;
     if (v1 == NULL) {
-        *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)self)) + 1008);
+        *(uint128_t *)a2 = *(uint128_t *)((void *)self + 1008);
     } else {
-        local_18 = *(uint128_t *)(((char *)(v1)) + 112);
+        local_18 = *(uint128_t *)(v1 + 112);
         sub_144dc3790(&local_18, a2);
     }
     return a2;

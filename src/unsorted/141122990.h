@@ -100,7 +100,7 @@ extern uint8_t g_14aaf6320[];
 void sub_141122990(struct s_141122990_0 *a1, struct s_141122990_1 *a2, uint8_t a3);
 int8_t sub_141122e60(struct s_141122e60_0 *a1);
 struct s_141122ea0_0 *sub_141122ea0(struct s_141122ea0_0 *a1);
-int8_t sub_141122f00(struct s_141122f00_0 *a1, struct s_141122f00_1 *a2);
+void sub_141122f00(struct s_141122f00_0 *a1, struct s_141122f00_1 *a2);
 void sub_1411230c0(struct s_1411230c0_0 *a1, void *a2, struct s_14016a100_1 *a3, struct s_141123210_1 *a4, uint8_t a5);
 
 #ifdef __cplusplus

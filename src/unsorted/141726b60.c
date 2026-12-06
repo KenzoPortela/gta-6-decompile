@@ -161,6 +161,7 @@ void sub_141726ea0(struct s_141726ea0_0 *a1, uint128_t a2, float a3, struct s_14
     uint128_t v12, v21, v22, v23, v31;
     uint32_t v16, v17;
     uint64_t v24;
+    bool v33;
 
     v1 = *(ptr_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 40);
     if (v1 == NULL) {
@@ -242,7 +243,8 @@ void sub_141726ea0(struct s_141726ea0_0 *a1, uint128_t a2, float a3, struct s_14
         if (v25 > v32) {
             v31 = insert128(a2, as_u32(f32_max_x86(f32_fma(-v8, a4->f0x20_f32, v25), v32)), 0, 32);
         } else {
-            if (v27 == v29) {
+            v33 = f32_unordered(v27, v29);
+            if (!f32_lessgreater(v27, v29) && !v33) {
                 return;
             }
             v31 = (uint128_t)as_u32(v25);

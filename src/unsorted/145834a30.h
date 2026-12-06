@@ -41,7 +41,7 @@ struct s_145834a90_0;
 struct s_145834a90_1;
 
 void sub_145834a30(struct s_145834a30_0 *a1, struct s_145834a30_1 *a2);
-void sub_145834a90(struct s_145834a90_0 *a1, struct s_145834a90_1 *a2);
+uint64_t sub_145834a90(struct s_145834a90_0 *a1, struct s_145834a90_1 *a2);
 
 #ifdef __cplusplus
 }

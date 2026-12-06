@@ -21,8 +21,8 @@ int8_t class_1464f80f0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        sub_14037d980(((struct s_14037d980_0 *)(local_78)));
-        sub_14037e810(((struct s_14037d980_0 *)(local_78)), v1);
+        sub_14037d980(local_78);
+        sub_14037e810(local_78, v1);
         v3 = *(uint32_u *)&local_78[24];
         v4 = (struct s_1437192a0_33 *)sub_14506c3d0(v1->f0x9c_32);
         v5 = 1;

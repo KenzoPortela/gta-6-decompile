@@ -32,7 +32,7 @@ extern uint8_t g_149e52280;
 extern uint8_t g_14aabc4f4[];
 extern uint8_t g_14aabed30[];
 
-int32_t sub_1455a09e0(void);
+void sub_1455a09e0(void);
 
 #ifdef __cplusplus
 }

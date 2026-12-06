@@ -60,7 +60,7 @@ void *sub_1450bb7f0(struct s_1450bb7f0_0 *a1);
 void sub_1450bb870(void *a1, struct s_1450bb870_1 *a2, uint32_t a3);
 int8_t sub_1450bb8b0(struct s_1450bb8b0_0 *a1, struct s_1450bb8b0_1 *a2, struct s_1450bb8b0_2 *a3, uint32_t a4);
 void class_146535930__vf70(struct class_146535930 *self);
-void sub_1450bba00(struct s_1450bba00_0 *a1);
+int32_t sub_1450bba00(struct s_1450bba00_0 *a1);
 __regs_t class_146535930__vf71(struct class_146535930 *self, struct s_1401f6e60_1 *a2);
 
 #ifdef __cplusplus

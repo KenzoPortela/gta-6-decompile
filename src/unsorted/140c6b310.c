@@ -10,11 +10,12 @@
 #include "unsorted/143194680.h"
 #include "unsorted/1450563d0.h"
 
-void sub_140c6b310(struct s_140c6b310_0 *a1)
+void *sub_140c6b310(struct s_140c6b310_0 *a1)
 {
     uint64_t v1, v3, v4;
     struct s_140c6b310_32 *v2;
     uint128_t v5;
+    void *v6;
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce178;
@@ -30,8 +31,9 @@ void sub_140c6b310(struct s_140c6b310_0 *a1)
     }
     v5 = sub_140c6b3a0(v2->f0x10_32);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v5;
-    return;
+    v6 = (void *)a1->f0x8_64;
+    *(uint32_u *)v6 = v5;
+    return v6;
 }
 
 float sub_140c6b3a0(uint32_t a1)
@@ -48,19 +50,21 @@ float sub_140c6b3a0(uint32_t a1)
         v1 = *(ptr_u *)&g_14abbe8c8;
         v2 = a1 & 0x1ffff;
         v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));
-        if ((~v3 & v1->f0x30_32) == 0 && (v3 & 0x7fe0000) == (a1 & 0xfffe0000)) {
-            v4 = (void *)v1->f0x0_64;
-            if (v4 != NULL) {
-                v5 = (struct s_140c6b3a0_33 *)sub_1450572a0(*(uint32_u *)(v4 + v2 * v1->f0x8_32 + 156));
-                if (v5 != NULL) {
-                    v6 = (struct s_140c6b3a0_34 *)v5->f0xf0_64;
-                    if ((v5->f0x10_8 & 8) != 0) {
-                        v7 = v6->f0x74_f32;
-                        v8 = f32_fma(v6->f0x70_f32 - v7, v5->f0x78_f32, v7);
-                    } else {
-                        v8 = as_f32(v6->f0x34_32);
+        if ((~v3 & v1->f0x30_32) == 0) {
+            if ((v3 & 0x7fe0000) == (a1 & 0xfffe0000)) {
+                v4 = (void *)v1->f0x0_64;
+                if (v4 != NULL) {
+                    v5 = (struct s_140c6b3a0_33 *)sub_1450572a0(*(uint32_u *)(v4 + v2 * v1->f0x8_32 + 156));
+                    if (v5 != NULL) {
+                        v6 = (struct s_140c6b3a0_34 *)v5->f0xf0_64;
+                        if ((v5->f0x10_8 & 8) != 0) {
+                            v7 = v6->f0x74_f32;
+                            v8 = f32_fma(v6->f0x70_f32 - v7, v5->f0x78_f32, v7);
+                        } else {
+                            v8 = as_f32(v6->f0x34_32);
+                        }
+                        return v8 * 9.549296f;
                     }
-                    return v8 * 9.549296f;
                 }
             }
         }

@@ -99,15 +99,15 @@ void sub_14139b800(struct s_14139b800_0 *a1)
                 do {
                     v17 = *(uint32_u *)v10;
                     v18 = (uint64_t)v17 & 0x1ffff;
-                    if (v18 == 0x1ffff) goto continue_14139bc46;
+                    if (v18 == 0x1ffff) goto continue_b45;
                     v19 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v17 >> 17) & 0x1f) << 3));
-                    if (v19 == NULL) goto continue_14139bc46;
+                    if (v19 == NULL) goto continue_b45;
                     v20 = *(uint32_u *)(v19->f0x28_64 + (v18 << 2));
-                    if (((v20 >> 17) & 0x3ff) != v17 >> 22) goto continue_14139bc46;
+                    if (((v20 >> 17) & 0x3ff) != v17 >> 22) goto continue_b45;
                     v21 = v19->f0x30_32;
-                    if ((v20 & v21) != v21) goto continue_14139bc46;
+                    if ((v20 & v21) != v21) goto continue_b45;
                     v22 = (void *)v19->f0x0_64;
-                    if (v22 == NULL) goto continue_14139bc46;
+                    if (v22 == NULL) goto continue_b45;
                     *(ptr_u *)local_d0 = v10;
                     v23 = local_108;
                     v24 = v22 + (uint32_t)v18 * v19->f0x8_32;
@@ -164,7 +164,9 @@ void sub_14139b800(struct s_14139b800_0 *a1)
                                 v43 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v37 >> 17) & 0x1f) << 3));
                                 if (v43 == NULL) goto L_b34;
                                 v44 = *(uint32_u *)(v43->f0x28_64 + (v38 << 2));
-                                if (((v44 >> 17) & 0x3ff) != v37 >> 22 || (v45 = v43->f0x30_32, (v44 & v45) != v45)) goto L_b34;
+                                if (((v44 >> 17) & 0x3ff) != v37 >> 22) goto L_b34;
+                                v45 = v43->f0x30_32;
+                                if ((v44 & v45) != v45) goto L_b34;
                                 break;
                             }
                             v10 = v10 + 4;
@@ -173,7 +175,7 @@ void sub_14139b800(struct s_14139b800_0 *a1)
                         if (v46 == NULL) goto L_b34;
                         v24 = v46 + v43->f0x8_32 * (uint32_t)v38;
                     }
-                continue_14139bc46:
+                continue_b45:
                     v10 = v10 + 4;
                 } while (v10 != v11);
             }

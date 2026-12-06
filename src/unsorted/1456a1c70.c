@@ -7,9 +7,9 @@
 #include "unsorted/1456a1d54.h"
 #include "unsorted/1456a2018.h"
 
-void sub_1456a1c70(void)
+int32_t sub_1456a1c70(void)
 {
-    uint64_t v1, v3, v4;
+    uint64_t v1, v3, v4, v5;
     uint32_t v2;
 
     _set_app_type(2);
@@ -18,14 +18,14 @@ void sub_1456a1c70(void)
     v2 = (uint32_t)sub_1455e9bb0();
     *(uint32_u *)__p__commode()   = v2;
     if ((uint8_t)sub_1455dd708(1) == 0) {
-        sub_1455e9bcc();
+        sub_1455e9bcc(7);
         __trap("bp");
     }
     sub_1456a1fdc();
     atexit(sub_1456a2018);
     v3 = sub_1455e9f18();
     if ((uint32_t)_configure_narrow_argv((uint32_t)v3) != 0) {
-        sub_1455e9bcc();
+        sub_1455e9bcc(7);
         __trap("bp");
     }
     sub_1456a1f90();
@@ -40,10 +40,11 @@ void sub_1456a1c70(void)
         _initialize_narrow_environment();
     }
     sub_1455e9bb0();
-    if ((uint32_t)sub_1455e9bb4() == 0) {
-        return;
+    v5 = sub_1455e9bb4();
+    if ((uint32_t)v5 == 0) {
+        return v5;
     }
-    sub_1455e9bcc();
+    sub_1455e9bcc(7);
     __trap("bp");
 }
 
@@ -53,8 +54,8 @@ int32_t sub_1456a1d28(void)
     return 0;
 }
 
-void sub_1456a1d38(void)
+uint64_t sub_1456a1d38(void)
 {
     sub_1455e9bbc();
-    _set_new_mode((uint32_t)sub_1455e9bb0()); return;
+    return _set_new_mode((uint32_t)sub_1455e9bb0());
 }

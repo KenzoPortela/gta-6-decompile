@@ -10,7 +10,7 @@ void sub_140093630(uint64_t a1)
     uint64_t v2;
 
     v1 = *(uint32_u *)&g_149c3a8f0;
-    if (__builtin_expect(!!(v1 != (uint32_t)a1), 0)) {
+    if (v1 != (uint32_t)a1) {
         v2 = *(uint64_u *)&g_149c3a8c8;
         if (v2 != 0) {
             ((fn_t)v2)(a1, v1);

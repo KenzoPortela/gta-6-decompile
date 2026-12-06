@@ -145,7 +145,7 @@ void sub_1419d2a70(struct class_1463c6360 *a1);
 int32_t sub_1419d2c40(struct s_1413ddff0_0 *a1);
 void sub_1419d2c60(struct class_1463c6360 *a1);
 void sub_1419d2e10(struct class_1463c6360 *a1);
-int8_t sub_1419d3390(struct s_1419d3390_0 *a1, uint32_t a2, void *a3, uint32_t a4);
+void sub_1419d3390(struct s_1419d3390_0 *a1, uint32_t a2, void *a3, uint32_t a4);
 void sub_1419d3520(struct class_1463c6360 *a1);
 void sub_1419d3be0(struct class_1463c6360 *a1);
 

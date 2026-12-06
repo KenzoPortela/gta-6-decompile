@@ -24,13 +24,13 @@ uint64_t class_1464ee180::vf13(struct s_14004dc20_0 *a2)
     }
     v2 = v1->f0x9c_32;
     if ((uint8_t)sub_144da28f0(v2) != 0) {
-        if (*(uint64_u *)(((char *)(sub_145073c10())) + 2320) != 0) {
+        if (*(uint64_u *)(sub_145073c10() + 2320) != 0) {
             return (uint64_t)v1;
         }
     }
     v3 = (struct s_143735d60_34 *)sub_144f3e9a0(v2, 0, 0xffffffff);
     if (v3 != NULL) {
-        v4 = ((uint64_t)(sub_140a09cc0(((void *)(v3->f0x138_64)), v3->f0x140_16)));
+        v4 = sub_140a09cc0(v3->f0x138_64, v3->f0x140_16);
         if (v4 != 0) {
             return v4;
         }

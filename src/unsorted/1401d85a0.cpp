@@ -19,7 +19,7 @@
 #include "unsorted/1452f7180.h"
 #include "unsorted/14553bf20.h"
 
-uint64_t class_1466202f0::vf4(struct s_140096f50_48 *a2)
+uint64_t class_1466202f0::vf4(struct s_140096f50_44 *a2)
 {
     struct s_1401d85a0_32 *v1;
     uint32_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v15, v22, v23, v24, v26, v27, v31, v36, v39, v41, v43;

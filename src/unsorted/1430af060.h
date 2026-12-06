@@ -23,7 +23,7 @@ struct class_1463c9130;
 struct s_141667fe0_0;
 struct s_141667fe0_0;
 
-int32_t sub_1430af4e0(struct s_1430af4e0_0 *a1, uint8_t a2, uint64_t a3, uint32_t a4);
+int32_t sub_1430af4e0(struct s_1430af4e0_0 *a1, uint8_t a2, uint8_t a3, uint32_t a4);
 int32_t sub_1430af4f0(struct s_1430af4f0_0 *a1, uint8_t a2, uint64_t a3, uint64_t a4);
 void sub_1430af620(uint32_t a1, void *a2);
 

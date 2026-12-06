@@ -30,7 +30,10 @@ __regs_t class_146362b80__vf19(uint128_t a1, struct s_142ccd080_1 *a2)
     v1 = *(ptr_u *)&g_14abb6918;
     v3 = v2 & 0x1ffff;
     v4 = *(uint32_u *)(*(uint64_u *)(v1 + 40) + ((uint64_t)v3 << 2));
-    if ((~v4 & *(uint32_u *)(v1 + 48)) != 0 || (v4 & 0x7fe0000) != (v2 & 0xfffe0000)) {
+    if ((~v4 & *(uint32_u *)(v1 + 48)) != 0) {
+        return __regs(  (uint64_t)v1,   a1);
+    }
+    if ((v4 & 0x7fe0000) != (v2 & 0xfffe0000)) {
         return __regs(  (uint64_t)v1,   a1);
     }
     v5 = *(ptr_u *)v1;

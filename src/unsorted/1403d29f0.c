@@ -90,11 +90,10 @@ struct s_1403d2b00_16 *sub_1403d2b00(struct s_1403d2b00_0 *a1)
             do {
                 v13 = *(ptr_u *)(v7 + v12);
                 if (v13 == NULL) goto continue_b21;
-                v14 = v13->f0x30_32;
-                v13->f0x30_32 = v14 - 1;
+                v14 = atomic_add32((uint64_t)&v13->f0x30_32, 0xffffffff);
                 if (v14 == 1) {
                     sub_144e3f350(v13);
-                    sub_144d9c130(v13);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v13, 64);
                 }
             continue_b21:
                 v12 = v12 + 8;
@@ -114,11 +113,10 @@ struct s_1403d2b00_16 *sub_1403d2b00(struct s_1403d2b00_0 *a1)
     a1->f0x24_32 = v16 + 1;
     if (v5 == 0) {
         if (!v2) {
-            v17 = v1->f0x30_32;
-            v1->f0x30_32 = v17 - 1;
+            v17 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
             if (v17 == 1) {
                 sub_144e3f350(v1);
-                sub_144d9c130(v1);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 64);
             }
         }
     } else {

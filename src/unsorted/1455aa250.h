@@ -10,13 +10,11 @@ extern "C" {
 #define s_1455aa2d0_33 s_140605a10_51
 
 
-struct s_140605a10_51;
-
 extern uint8_t g_146844a20[];
 extern uint64_t g_1471bfef0;
 
 void *sub_1455aa250(void);
-struct s_1455aa2d0_16 *sub_1455aa2d0(void *a1);
+void sub_1455aa2d0(void *a1);
 
 #ifdef __cplusplus
 }

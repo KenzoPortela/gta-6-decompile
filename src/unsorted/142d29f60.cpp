@@ -6,7 +6,7 @@
 #include "unsorted/142d29f10.h"
 #include "unsorted/144f97130.h"
 
-void class_146375f50::vf1()
+struct class_14636b960 *class_146375f50::vf1()
 {
     struct class_14636b960 *v1;
 
@@ -14,7 +14,7 @@ void class_146375f50::vf1()
     if (v1 != NULL) {
         ((struct class_14636b960 *)(v1))->ctor(this);
     }
-    return;
+    return v1;
 }
 
 int8_t class_146375f50__vf2(uint64_t a1, uint32_t a2)
@@ -37,7 +37,7 @@ void *class_146375f50__vf3(uint64_t a1, void *a2)
 struct class_14636b960 *class_14636b960::ctor(struct class_146375f50 *a2)
 {
     ((struct class_14636b720 *)((struct class_14636b720 *)this))->ctor(a2);
-    this->vt = ((struct class_14636b960_vtbl *)((void *)&g_14636b960));
+    this->vt = (void *)&g_14636b960;
     this->f0x10_32 = 0;
     return this;
 }

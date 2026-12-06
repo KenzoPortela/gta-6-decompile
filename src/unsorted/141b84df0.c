@@ -1,7 +1,6 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141b84df0.h"
-#include "unsorted/1400bc230.h"
 #include "unsorted/1401dc4a0.h"
 #include "unsorted/1406492d0.h"
 #include "unsorted/140794c30.h"
@@ -9,7 +8,7 @@
 #include "unsorted/14152de20.h"
 #include "unsorted/14587db70.h"
 
-int32_t sub_141b84df0(void)
+void sub_141b84df0(void)
 {
     uint64_t v1, v2;
     void *v3;
@@ -55,7 +54,7 @@ int32_t sub_141b84df0(void)
     *(uint8_t *)&g_14a184030 = 1;
     *(uint32_u *)&g_14a184034 = 0;
     *(uint8_t *)&g_14a184038 = 0;
-    return 0;
+    return;
 }
 
 struct s_141b84f50_0 *sub_141b84f50(struct s_141b84f50_0 *a1)

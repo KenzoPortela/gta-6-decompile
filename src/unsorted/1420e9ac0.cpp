@@ -39,11 +39,11 @@ int32_t class_146607c10::vf4(struct s_14004dc20_0 *a2)
     v4 = (struct s_1420e9ac0_34 *)sub_145033e90(v3);
     v5 = v4->f0x10_32;
     local_88 = *(uint128_t *)v4;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_88, v5, 1,   &v6);
+    sub_144edcc50(&local_88, v5, 1,   &v6);
     v7 = (struct s_1420e9ac0_35 *)sub_144ecfea0(v3);
     v8 = v7->f0x10_32;
     local_98 = *(uint128_t *)v7;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_98, v8, 1,   &v9);
+    sub_144edcc50(&local_98, v8, 1,   &v9);
     v10 = as_f32((uint32_t)sub_1451b8f90((uint8_t)v3->f0x174_32, v3->f0x1560_32)) + as_f32((uint32_t)v9);
     v11 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v10), 0x40490fdb, 0xc0490fdb));
     v12 = fmodf(v11 + v10, 6.2831855f);

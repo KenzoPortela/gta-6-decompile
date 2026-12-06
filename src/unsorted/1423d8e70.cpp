@@ -3,7 +3,7 @@
 #include "unsorted/1423d8e70.h"
 #include "unsorted/1403d2c50.h"
 
-void class_1461cf360::vf3(uint32_t a2, void *a3)
+uint64_t class_1461cf360::vf3(uint32_t a2, void *a3)
 {
     int32_t v1;
     uint64_t v2;
@@ -25,9 +25,9 @@ void class_1461cf360::vf3(uint32_t a2, void *a3)
     } else {
         *(ptr_u *)v5 = v4;
         if (v6 == NULL) {
-            return;
+            return (uint64_t)v4;
         }
     }
-    VCALL(v6, 0)(v6, 1);
-    return;
+    v4 = (void *)VCALL(v6, 0)(v6, 1);
+    return (uint64_t)v4;
 }

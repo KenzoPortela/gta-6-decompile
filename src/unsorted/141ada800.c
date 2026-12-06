@@ -7,15 +7,16 @@
 #include "unsorted/1403d2730.h"
 #include "unsorted/1451d2260.h"
 
-void sub_141ada800(struct s_141ada810_0 *a1, struct s_1451d2260_0 *a2)
+int32_t sub_141ada800(struct s_141ada810_0 *a1, struct s_1451d2260_0 *a2)
 {
-    sub_141ada810(a1, a2); return;
+    return sub_141ada810(a1, a2);
 }
 
-void sub_141ada810(struct s_141ada810_0 *a1, struct s_1451d2260_0 *a2)
+int32_t sub_141ada810(struct s_141ada810_0 *a1, struct s_1451d2260_0 *a2)
 {
     uint32_t v1;
     void *v2;
+    uint64_t v3;
 
     sub_1451d2260(a2, (void *)a1 + 8, 4);
     sub_1451d2260(a2, (void *)a1 + 12, 4);
@@ -25,8 +26,9 @@ void sub_141ada810(struct s_141ada810_0 *a1, struct s_1451d2260_0 *a2)
         sub_1451d2260(a2, v2, 4);
         v2 = (void *)a1 + 20;
     }
-    if ((uint32_t)sub_1403d28b0(v1) == 0) {
-        return;
+    v3 = sub_1403d28b0(v1);
+    if ((uint32_t)v3 == 0) {
+        return v3;
     }
-    sub_1451d2260(a2, v2, 4); return;
+    return sub_1451d2260(a2, v2, 4);
 }

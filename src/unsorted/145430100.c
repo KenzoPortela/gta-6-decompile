@@ -29,7 +29,11 @@ uint64_t sub_145430100(struct s_145430100_0 *a1)
     v2 = *(ptr_u *)&g_14ab7f648;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((v1 ^ v4) > 0x1ffff || (v5 = v2->f0x30_32, (v4 & v5) != v5)) {
+    if ((v1 ^ v4) > 0x1ffff) {
+        return 0;
+    }
+    v5 = v2->f0x30_32;
+    if ((v4 & v5) != v5) {
         return 0;
     }
     v6 = (void *)v2->f0x0_64;
@@ -38,7 +42,7 @@ uint64_t sub_145430100(struct s_145430100_0 *a1)
     }
     v7 = v6 + v3 * v2->f0x8_32;
     v8 = sub_144f1fce0(*(uint16_u *)(v7 + 76), 0);
-    v9 = (struct s_145430100_33 *)sub_144f1b9b0((uint16_t)v8);
+    v9 = (struct s_145430100_33 *)sub_144f1b9b0((uint16_t)v8, 0);
     if (v9 == NULL) {
         return 0;
     }

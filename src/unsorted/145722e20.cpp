@@ -15,7 +15,7 @@ int32_t class_1461d8660::vf5(struct s_140001550_33 *a2)
     uint64_t v2;
     uint32_t v3;
 
-    v1 = (struct s_140e12630_0 *)sub_1451dc190(((struct s_1403222f0_0 *)(this->f0x1f0_64)));
+    v1 = (struct s_140e12630_0 *)sub_1451dc190(this->f0x1f0_64);
     if (v1 == NULL) {
         return 2;
     }

@@ -20,5 +20,5 @@ void class_14647d370::vf1(uint64_t a2, struct s_1402018a0_1 *a3, struct s_140070
     } else {
         v2 = (uint32_t)sub_14519fae0(v1, a4);
     }
-    sub_140210930(((struct s_1400199d0_0 *)(a3->f0x50_64)), this->f0x8_32, v2); return;
+    sub_140210930(a3->f0x50_64, this->f0x8_32, v2); return;
 }

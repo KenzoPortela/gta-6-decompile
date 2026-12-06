@@ -30,30 +30,30 @@ int8_t sub_1414bd850(uint32_t a1)
 int32_t sub_1414bd860(struct s_1414bd860_0 *a1)
 {
     void *v1;
-    uint32_t v2, v3, v4, v5;
+    uint32_t v2, v3, v4, v5, v6, v7;
 
     v1 = (void *)a1 + 64;
     sub_140004b40(v1);
-    v2 = a1->f0x38_32 + 1;
-    a1->f0x38_32 = v2;
-    v3 = v2;
-    v4 = 0xfffffffe;
+    v2 = atomic_add32((uint64_t)&a1->f0x38_32, 1);
+    v3 = v2 + 1;
+    v4 = v3;
+    v5 = 0xfffffffe;
     for (;;) {
-        if (v3 != 0) {
-            if ((uint8_t)sub_1414bd8d0(a1, v3) == 0) break;
+        if (v4 != 0) {
+            if ((uint8_t)sub_1414bd8d0(a1, v4) == 0) break;
         }
-        v5 = a1->f0x38_32 + 1;
-        a1->f0x38_32 = v5;
-        if (v4 == 1) {
-            v3 = v5;
+        v6 = atomic_add32((uint64_t)&a1->f0x38_32, 1);
+        v7 = v6 + 1;
+        if (v5 == 1) {
+            v4 = v7;
             break;
         }
-        v3 = v5;
-        v4 = v4 - 1;
+        v4 = v7;
+        v5 = v5 - 1;
     }
-    sub_1414bd8e0(a1, v3);
+    sub_1414bd8e0(a1, v4);
     sub_144d9dab0(v1);
-    return v3;
+    return v4;
 }
 
 int32_t sub_1414bd8d0(struct s_140450980_0 *a1, uint32_t a2)
@@ -68,20 +68,21 @@ int32_t sub_1414bd8d0(struct s_140450980_0 *a1, uint32_t a2)
 
 void sub_1414bd8e0(struct s_1414bd8e0_0 *a1, uint64_t a2)
 {
-    uint32_t v1;
-    uint64_t v2;
-    void *v3;
+    uint32_t v1, v2;
+    uint64_t v3;
+    void *v4;
 
     v1 = a1->f0x1c_32;
     if (v1 == a1->f0x18_32) {
-        sub_1457647d0((void *)a1 + 24, (v1 > 1 ? v1 >> 1 : 1) + v1);
-        v2 = a1->f0x1c_32;
+        v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
+        sub_1457647d0((void *)a1 + 24, v2);
+        v3 = a1->f0x1c_32;
         a2 = (uint32_t)a2;
     } else {
-        v2 = v1;
+        v3 = v1;
     }
-    v3 = (void *)a1->f0x20_64;
-    a1->f0x1c_32 = v2 + 1;
-    *(uint32_u *)(v3 + ((uint64_t)(uint32_t)v2 << 2)) = a2;
+    v4 = (void *)a1->f0x20_64;
+    a1->f0x1c_32 = v3 + 1;
+    *(uint32_u *)(v4 + ((uint64_t)(uint32_t)v3 << 2)) = a2;
     return;
 }

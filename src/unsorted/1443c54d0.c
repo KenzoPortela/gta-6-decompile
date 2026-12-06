@@ -6,9 +6,9 @@
 
 void sub_1443c54d0(struct s_1443c54d0_0 *a1)
 {
-    uint64_t v1, v2, v4, v6;
+    uint64_t v1, v2, v4, v6, v7;
     uint16_t v3;
-    void *v5, *v7;
+    void *v5, *v8;
 
     if (a1->f0x3a_16 != 0) {
         v1 = a1->f0x30_64;
@@ -33,14 +33,15 @@ void sub_1443c54d0(struct s_1443c54d0_0 *a1)
         return;
     }
     v5 = (void *)a1->f0x10_64;
-    v6 = 0;
+    v6 = (uint32_t)v3 << 5;
+    v7 = 0;
     do {
-        v7 = *(ptr_u *)(v5 + v6);
-        if (v7 != NULL) {
-            VCALL(v7, 0)(v7, 1);
+        v8 = *(ptr_u *)(v5 + v7);
+        if (v8 != NULL) {
+            VCALL(v8, 0)(v8, 1);
         }
-        v6 = v6 + 32;
-    } while ((uint32_t)v3 << 5 != v6);
+        v7 = v7 + 32;
+    } while (v6 != v7);
     if (v5 != NULL) {
         sub_144d9c130(v5);
     }

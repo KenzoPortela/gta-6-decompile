@@ -17,9 +17,11 @@ struct s_143b9b100_16 * vf5(struct s_1404d4da0_38 *a2, struct s_143b9b100_2 *a3)
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465349b0) == 40, "");
 
+struct class_1465349b0;
+
 extern const uint8_t g_1465349b0[];
 
-void sub_14207e210(void);
+struct class_1465349b0 *sub_14207e210(void);
 
 #ifdef __cplusplus
 }

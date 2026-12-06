@@ -19,7 +19,7 @@ void sub_141241e30(void)
     uint64_t v1;
     int32_t v2;
     struct s_141241e30_32 *v3;
-    int64_t v4;
+    int64_t v4, v5;
 
     v1 = *(uint64_u *)&g_14ab56e38;
     *(uint32_u *)&g_1492dd0f0 = *(uint32_u *)&g_14abbef40;
@@ -37,9 +37,10 @@ void sub_141241e30(void)
         if ((uint8_t)sub_1437bdd30(v3->f0x0_32, v3->f0x18_8) != 0) {
             sub_1437bdca0(v3);
         }
-        if (v4 < 2) break;
         v3 = (void *)v3 - 32;
-        v4 = v4 - 1;
+        v5 = v4 - 1;
+        if (v4 < 2) break;
+        v4 = v5;
     }
     sub_144d9dab0(&g_1492dd0d0); return;
 }

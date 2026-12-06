@@ -136,8 +136,8 @@ uint64_t sub_1436ff6d0(uint32_t a1, struct s_1436ff6d0_1 *a2, struct s_1436ff6d0
 int32_t sub_1436ff7f0(struct s_1436ff7f0_0 *a1, struct s_1436ff7f0_1 *a2);
 int8_t sub_1436ffb60(struct s_1436ffb60_0 *a1, struct s_1436ffb60_1 *a2);
 void sub_1436ffca0(struct class_1464d62b0 *a1);
-void sub_1436ffcc0(void *a1);
-void sub_1436ffcd0(void);
+uint64_t sub_1436ffcc0(void *a1);
+uint64_t sub_1436ffcd0(void);
 
 #ifdef __cplusplus
 }

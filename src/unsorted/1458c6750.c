@@ -10,7 +10,7 @@
 #include "unsorted/141bdfa40.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1458c6750(uint32_t a1, uint8_t a2)
+uint64_t sub_1458c6750(uint32_t a1, uint8_t a2)
 {
     struct s_140daac10_0 *v1;
     uint8_t local_55;
@@ -19,7 +19,7 @@ void sub_1458c6750(uint32_t a1, uint8_t a2)
 
     v1 = (struct s_140daac10_0 *)sub_140b44d50(*(uint64_u *)&g_14a922bd8, a1);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     *(uint64_u *)&local_50[8] = 0;
     *(uint32_u *)&local_50[16] = 0x3195adda;
@@ -34,6 +34,6 @@ void sub_1458c6750(uint32_t a1, uint8_t a2)
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
         local_55 = 0;
     }
-    sub_141bdfa40(v1, local_54, local_50, &local_55);
-    return;
+    v1 = (struct s_140daac10_0 *)sub_141bdfa40(v1, local_54, local_50, &local_55);
+    return (uint64_t)v1;
 }

@@ -3,7 +3,7 @@
 #include "unsorted/14495db50.h"
 #include "unsorted/1401175d0.h"
 
-uint128_t sub_14495db50(void *a1, struct s_14495db50_1 *a2)
+void sub_14495db50(void *a1, struct s_14495db50_1 *a2)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26;
@@ -41,13 +41,14 @@ uint128_t sub_14495db50(void *a1, struct s_14495db50_1 *a2)
     }
     *(uint128_t *)a1 = v1;
     *(uint128_t *)(a1 + 16) = v2;
-    return v2;
+    return;
 }
 
-void sub_14495dce0(struct s_14495dce0_0 *a1)
+void *sub_14495dce0(struct s_14495dce0_0 *a1)
 {
     struct s_14495dce0_32 *v1;
     uint64_t v2, v3, v4, v5;
+    void *v6;
     uint64_t local_40;
     uint8_t local_38[32];
 
@@ -65,6 +66,7 @@ void sub_14495dce0(struct s_14495dce0_0 *a1)
     }
     sub_14495db50(local_38, v1->f0x8_64);
     *(uint128_u *)a1->f0x8_64 = *(uint128_t *)local_38;
-    *(uint128_u *)(a1->f0x8_64 + 16) = *(uint128_t *)&local_38[16];
-    return;
+    v6 = (void *)a1->f0x8_64;
+    *(uint128_u *)(v6 + 16) = *(uint128_t *)&local_38[16];
+    return v6;
 }

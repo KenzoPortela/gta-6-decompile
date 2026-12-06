@@ -9,10 +9,8 @@
 #include "unsorted/140cb5b20.h"
 #include "unsorted/141642a80.h"
 
-int32_t sub_145ecc140(void)
+void sub_145ecc140(void)
 {
-    uint32_t v1;
-
     *(uint64_u *)&g_14a4a82d0 = 500;
     *(uint64_u *)&g_14a4a8aa8 = 500;
     *(uint64_u *)&g_14a4a9280 = 500;
@@ -94,7 +92,6 @@ int32_t sub_145ecc140(void)
     *(uint32_u *)&g_14a4aca4c = 0;
     *(uint32_u *)&g_14a4aca50 = 0;
     *(uint32_u *)&g_14a4aca54 = 0;
-    v1 = *(uint32_u *)&g_14a4aca58;
-    *(uint32_u *)&g_14a4aca58 = 0;
-    return v1;
+    (void)(atomic_xchg32((uint64_t)&g_14a4aca58, 0));
+    return;
 }

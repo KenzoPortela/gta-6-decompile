@@ -11,8 +11,8 @@ int32_t sub_14548a480(struct s_14548a480_0 *a1, struct s_14548a480_1 *a2, void *
 {
     uint64_t rsi;
     uint32_t v1, v6;
-    uint64_t v2, v3, v4, v5, v8;
-    void *v7, *v9;
+    uint64_t v2, v3, v4, v5, v8, v9;
+    void *v7, *v10;
 
     v1 = a1->f0x38_32;
     if (v1 == *(uint32_u *)&g_1498f78f0 && a1->f0x18_64 == *(uint64_u *)&g_1498f78d0 && a1->f0x10_64 == *(uint64_u *)&g_1498f78c8) {
@@ -47,14 +47,15 @@ int32_t sub_14548a480(struct s_14548a480_0 *a1, struct s_14548a480_1 *a2, void *
                         v6 = a4->f0x4_32;
                         if (v6 != 0) {
                             v7 = (void *)a4->f0x8_64;
-                            v8 = 0;
+                            v8 = (uint64_t)v6 << 5;
+                            v9 = 0;
                             for (;;) {
-                                v9 = v7 + v8;
-                                if (*(uint64_u *)(v9 + 8) == v5 && *(uint64_u *)v9 == v4) {
+                                v10 = v7 + v9;
+                                if (*(uint64_u *)(v10 + 8) == v5 && *(uint64_u *)v10 == v4) {
                                     return rsi;
                                 }
-                                v8 = v8 + 32;
-                                if ((uint64_t)v6 << 5 == v8) break;
+                                v9 = v9 + 32;
+                                if (v8 == v9) break;
                             }
                         }
                     }

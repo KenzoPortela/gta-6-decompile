@@ -39,7 +39,7 @@ struct s_1404e3040_0;
 struct s_1420988a0_0;
 struct s_1420988a0_2;
 
-int32_t sub_1420988a0(struct s_1420988a0_0 *a1, struct s_1404e33d0_0 *a2, struct s_1420988a0_2 *a3, uint8_t a4);
+int32_t sub_1420988a0(struct s_1420988a0_0 *a1, struct s_1404e33d0_0 *a2, struct s_1420988a0_2 *a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

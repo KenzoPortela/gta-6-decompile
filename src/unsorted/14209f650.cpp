@@ -8,11 +8,11 @@
 
 struct class_146558a20 *class_146558a20::ctor(struct s_140003340_34 *a2)
 {
-    this->vt = ((struct class_146558a20_vtbl *)((void *)&g_146558a20));
+    this->vt = (void *)&g_146558a20;
     this->f0x188_32 = a2->f0x10_32;
-    sub_144dac8f0(((char *)((void *)this)) + 8, a2, 256);
-    sub_144dac8f0(((char *)((void *)this)) + 264, ((char *)((void *)a2)) + 8, 128);
-    sub_144dac8f0(((char *)((void *)this)) + 396, ((char *)((void *)a2)) + 24, 128);
-    sub_144dac8f0(((char *)((void *)this)) + 524, ((char *)((void *)a2)) + 32, 128);
+    sub_144dac8f0((void *)this + 8, a2, 256);
+    sub_144dac8f0((void *)this + 264, (void *)a2 + 8, 128);
+    sub_144dac8f0((void *)this + 396, (void *)a2 + 24, 128);
+    sub_144dac8f0((void *)this + 524, (void *)a2 + 32, 128);
     return this;
 }

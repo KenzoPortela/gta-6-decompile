@@ -21,10 +21,10 @@
 
 void sub_1456f2240(struct s_1456f2240_0 *a1, void *a2)
 {
-    uint64_t v1, v6, v8;
+    uint64_t v1, v7, v8;
     void *v2;
-    uint128_t v3, v4, v5, v9, v10, v11;
-    struct s_1456f2420_3 *v7;
+    uint128_t v3, v4, v6, v9, v10, v11;
+    struct s_1456f2420_3 *v5;
     uint128_t local_108;
     uint128_t local_f8;
     uint128_t local_e8;
@@ -48,13 +48,13 @@ void sub_1456f2240(struct s_1456f2240_0 *a1, void *a2)
         sub_144f7ac60(&local_108);
         local_78 = v_fmuladd32x4(u128(0x3ecccccd3ecccccd, 0x3ecccccd3ecccccd), local_108, v3);
         sub_1456f2420(a1, &local_78, &local_68, v2);
+        v5 = (void *)a1 + 480;
         sub_144f7ac60(&local_f8);
-        v5 = *(uint128_t *)a2;
-        local_88 = v_fadd32x4(v_fmuladd32x4(u128(0xbecccccdbecccccd, 0xbecccccdbecccccd), local_f8, v4), v5);
+        v6 = *(uint128_t *)a2;
+        local_88 = v_fadd32x4(v_fmuladd32x4(u128(0xbecccccdbecccccd, 0xbecccccdbecccccd), local_f8, v4), v6);
         sub_144f7ac60(&local_108);
-        local_98 = v_fmuladd32x4(u128(0xbecccccdbecccccd, 0xbecccccdbecccccd), local_108, v5);
-        v6 = (uint64_t)&local_88;
-        v7 = (void *)a1 + 480;
+        local_98 = v_fmuladd32x4(u128(0xbecccccdbecccccd, 0xbecccccdbecccccd), local_108, v6);
+        v7 = (uint64_t)&local_88;
         v8 = (uint64_t)&local_98;
     } else {
         v9 = local_e8;
@@ -62,16 +62,16 @@ void sub_1456f2240(struct s_1456f2240_0 *a1, void *a2)
         local_a8 = v_fadd32x4(v10, *(uint128_u *)a2);
         local_b8 = *(uint128_t *)a2;
         sub_1456f2420(a1, &local_b8, &local_a8, v2);
+        v5 = (void *)a1 + 480;
         sub_144f7ac60(&local_f8);
         v11 = *(uint128_t *)a2;
         local_c8 = v_fadd32x4(v_fmuladd32x4(u128(0xbf400000bf400000, 0xbf400000bf400000), local_f8, v10), v11);
         sub_144f7ac60(&local_108);
         local_d8 = v_fmuladd32x4(u128(0xbf400000bf400000, 0xbf400000bf400000), local_108, v11);
-        v6 = (uint64_t)&local_c8;
-        v7 = (void *)a1 + 480;
+        v7 = (uint64_t)&local_c8;
         v8 = (uint64_t)&local_d8;
     }
-    sub_1456f2420(a1, v8, v6, v7);
+    sub_1456f2420(a1, v8, v7, v5);
     return;
 }
 

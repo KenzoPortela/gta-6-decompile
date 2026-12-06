@@ -9,11 +9,11 @@ int32_t sub_142987e60(void *a1, void *a2, uint64_t a3, struct s_142987e60_3 *a4,
 {
     void *v1, *v7, *v8, *v9, *v16;
     struct s_142987e60_32 *v2;
-    uint32_t v3, v4, v5, v47;
+    uint32_t v3, v4, v5, v48;
     v256_t v6, v10, v11, v12, v13, v14, v15, v17, v18, v21, v23, v24, v25, v26, v27, v28, v29, v30, v31,
-        v32, v37, v38, v39, v40, v41, v42, v43, v44, v45, v46, v48, v49, v50, v51;
-    uint128_t v19, v20, v22, v34, v35, v52, v53, v54, v55;
-    uint64_t v33, v36, v56;
+        v32, v37, v38, v39, v40, v41, v42, v43, v44, v46, v47, v49, v50, v51, v52;
+    uint128_t v19, v20, v22, v34, v35, v54, v55, v56, v57;
+    uint64_t v33, v36, v45, v53, v58;
 
     v1 = (void *)a8;
     v2 = (struct s_142987e60_32 *)a7;
@@ -53,7 +53,7 @@ int32_t sub_142987e60(void *a1, void *a2, uint64_t a3, struct s_142987e60_3 *a4,
         v34 = trunc128_256(v18);
         v35 = extract128_256(v18, 128);
         v36 = v4 - (uint64_t)v3;
-        do {
+        for (;;) {
             v37 = *(v256_t *)(v16 + v33);
             v38 = *(v256_t *)(v7 + v33);
             v39 = *(v256_t *)(v8 + v33);
@@ -62,25 +62,31 @@ int32_t sub_142987e60(void *a1, void *a2, uint64_t a3, struct s_142987e60_3 *a4,
             v42 = v_fadd32x8(v39, v_fmuladd32x8(v_fneg32x8(v28), v40, v_fneg32x8(v15)));
             v43 = v_fadd32x8(v38, v_fmuladd32x8(v_fneg32x8(v30), v40, v_fneg32x8(v13)));
             v44 = v_fmuladd32x8(v42, v42, v_fmuladd32x8(v41, v41, v_fmul32x8(v43, v43)));
-            v45 = concat256_128(v35, v34);
-            v46 = and256(v_sgt32x8(v_shuffle32x8(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0), v45), v_fcmp_ole32x8(v44, *(v256_u *)(v9 + v33)));
-            v47 = movemask32x8(v46);
-            v48 = and256(v46, v45);
-            v49 = and256(v44, v46);
-            v50 = v_add32x8(v45, v256(0x800000008, 0x800000008, 0x800000008, 0x800000008));
-            v51 = *(v256_t *)(g_1465f23a0 + (v47 << 5));
-            v5 = popcnt32(v47) + (uint32_t)a3;
-            __unknown("unlifted vpermps",   trunc128_256(v51),   trunc128_256(v48),   extract128_256(v51, 128),   extract128_256(v48, 128),   &v52,   &v53);
-            __unknown("unlifted vpermps",   trunc128_256(v49),   trunc128_256(v51),   extract128_256(v49, 128),   extract128_256(v51, 128),   &v54,   &v55);
-            v56 = (uint64_t)(uint32_t)a3 << 2;
-            *(v256_u *)(a1 + v56) = concat256_128(v52, v53);
-            *(v256_u *)(a2 + v56) = concat256_128(v54, v55);
-            v33 = v33 + 32;
-            v34 = trunc128_256(v50);
-            v35 = extract128_256(v50, 128);
-            a3 = v5;
-            v36 = v36 - 1;
-        } while (v36 != 0);
+            v45 = v33 + 32;
+            v46 = concat256_128(v35, v34);
+            v47 = and256(v_sgt32x8(v_shuffle32x8(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0), v46), v_fcmp_ole32x8(v44, *(v256_u *)(v9 + v33)));
+            v48 = movemask32x8(v47);
+            v49 = and256(v47, v46);
+            v50 = and256(v44, v47);
+            v51 = v_add32x8(v46, v256(0x800000008, 0x800000008, 0x800000008, 0x800000008));
+            v52 = *(v256_t *)(g_1465f23a0 + (v48 << 5));
+            v5 = popcnt32(v48) + (uint32_t)a3;
+            v53 = v36 - 1;
+            __unknown("unlifted vpermps",   trunc128_256(v52),   trunc128_256(v49),   extract128_256(v52, 128),   extract128_256(v49, 128),   &v54,   &v55);
+            __unknown("unlifted vpermps",   trunc128_256(v50),   trunc128_256(v52),   extract128_256(v50, 128),   extract128_256(v52, 128),   &v56,   &v57);
+            v58 = (uint64_t)(uint32_t)a3 << 2;
+            *(v256_u *)(a1 + v58) = concat256_128(v54, v55);
+            *(v256_u *)(a2 + v58) = concat256_128(v56, v57);
+            if (v36 != 1) {
+                v33 = v45;
+                v34 = trunc128_256(v51);
+                v35 = extract128_256(v51, 128);
+                a3 = v5;
+                v36 = v53;
+            } else {
+                break;
+            }
+        }
     }
     return v5;
 }

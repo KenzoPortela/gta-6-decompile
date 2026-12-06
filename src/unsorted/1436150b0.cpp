@@ -18,7 +18,7 @@ int32_t class_146475fa0::vf4(struct s_14004dc20_0 *a2)
     if (v1->f0x30_8 != 3) {
         return 0;
     }
-    v2 = ((uint64_t)(sub_1450bd950(v1->f0x9c_32)));
+    v2 = sub_1450bd950(v1->f0x9c_32);
     if (v2 == 0) {
         return 0;
     }

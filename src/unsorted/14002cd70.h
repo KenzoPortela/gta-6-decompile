@@ -44,7 +44,7 @@ struct s_14002cd70_0 {
             uint32_t f0x5c_32;
             uint32_t f0x60_32;
             uint32_t f0x64_32;
-            uint32_t f0x68_32;
+            union { uint32_t f0x68_32; float f0x68_f32; };
             union { uint32_t f0x6c_32; float f0x6c_f32; };
             uint64_t f0x70_64;
             uint64_t f0x78_64;
@@ -146,7 +146,9 @@ struct s_14002cd70_0 {
             union { uint32_t f0x2cc_32; float f0x2cc_f32; };
             uint8_t _pad_0x2d0[16];
             uint32_t f0x2e0_32;
-            uint8_t _pad_0x2e4[108];
+            uint8_t _pad_0x2e4[12];
+            uint32_t f0x2f0_32;
+            uint8_t _pad_0x2f4[92];
             uint64_t f0x350_64;
             uint8_t _pad_0x358[40];
             union { uint32_t f0x380_32; float f0x380_f32; };

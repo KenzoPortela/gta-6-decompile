@@ -56,7 +56,7 @@ struct s_14068e500_1;
 #define s_14068e500_2 class_1462e6510
 struct class_1462e6510;
 
-void sub_14068e240(struct s_14068e250_0 *a1);
+int8_t sub_14068e240(struct s_14068e250_0 *a1);
 int8_t sub_14068e250(struct s_14068e250_0 *a1);
 void *sub_14068e2f0(uint32_t a1);
 int32_t sub_14068e310(struct s_14068e310_0 *a1, struct s_14068e500_1 *a2);

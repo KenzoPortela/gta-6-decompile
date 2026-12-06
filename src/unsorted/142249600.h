@@ -7,12 +7,12 @@ extern "C" {
 #define s_142249680_34 s_140004ce0_1
 #define s_142249710_32 s_1400fabc0_1
 #define s_142249740_32 s_1401da720_32
-#define s_142249810_33 s_140096f50_53
+#define s_142249810_33 s_140096f50_49
 #define s_142249810_34 s_14003d350_38
 #define s_142249930_32 s_140003a10_33
-#define s_142249ad0_33 s_140096f50_53
+#define s_142249ad0_33 s_140096f50_49
 #define s_142249ad0_34 s_140051d40_34
-#define s_142249bb0_33 s_140096f50_53
+#define s_142249bb0_33 s_140096f50_49
 #define s_142249c90_32 s_140001550_32
 #define s_142249c90_33 s_140003a10_33
 #define s_142249c90_34 s_140003fc0_33
@@ -215,7 +215,7 @@ void *class_146197160__vf2(uint64_t a1, void *a2);
 int8_t class_146197160__vf7(void);
 void sub_142249940(void *a1);
 struct class_14659e650 *class_146197110__vf8(void);
-void sub_142249960(void);
+struct class_146197110 *sub_142249960(void);
 void sub_142249990(uint64_t a1, struct class_146197110 *a2);
 int8_t class_146197110__vf1(uint64_t a1, void *a2);
 void *class_146197110__vf2(uint64_t a1, void *a2);

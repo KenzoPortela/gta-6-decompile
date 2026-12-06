@@ -6,7 +6,7 @@
 #include "unsorted/1405583d0.h"
 #include "unsorted/1444106c0.h"
 
-int8_t class_14660e2d0::vf4(struct s_140096f50_41 *a2)
+int8_t class_14660e2d0::vf4(struct s_140096f50_37 *a2)
 {
     void *v1;
     struct s_144410750_32 *v2;
@@ -14,9 +14,9 @@ int8_t class_14660e2d0::vf4(struct s_140096f50_41 *a2)
 
     v1 = (void *)a2->f0x98_64;
     if (v1 != NULL) {
-        v2 = (struct s_144410750_32 *)sub_14055a9a0(((struct s_14055a920_0 *)(((char *)(v1)) + 8)));
+        v2 = (struct s_144410750_32 *)sub_14055a9a0(v1 + 8);
         if (v2 != NULL) {
-            if ((uint8_t)VCALL(v2, 0)(v2, 7)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 7)   != 0) {
                 v3 = v2->f0xd0_32;
                 return v3 == this->f0x10_32;
             }

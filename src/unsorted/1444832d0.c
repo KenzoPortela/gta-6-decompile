@@ -5,7 +5,7 @@
 #include "unsorted/140096e60.h"
 #include "unsorted/1401175d0.h"
 #include "unsorted/1405780c0.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/140e5eee0.h"
 #include "unsorted/141074e60.h"
@@ -18,9 +18,9 @@ int32_t sub_1444832d0(void *a1, float a2, void *a3)
 {
     uint128_t v1, v3;
     struct s_14057c6d0_0 *v2;
-    uint64_t v4, v6, v7, v8, v9, v10, v13;
+    uint64_t v4, v7, v8, v9, v10, v13;
     uint32_t v5, v12, v15;
-    struct s_1444832d0_33 *v11;
+    struct s_1444832d0_32 *v6, *v11;
     float v14;
     uint8_t local_80a8[64];
     uint128_t local_8068;
@@ -40,10 +40,10 @@ int32_t sub_1444832d0(void *a1, float a2, void *a3)
     } else {
         if (*(uint64_u *)a3 == 0) {
             v4 = (uint32_t)v4;
-            v6 = sub_140aeb590(0, 32, &g_14abc47d8);
-            *(uint64_u *)a3 = v6;
+            v6 = (struct s_1444832d0_32 *)sub_140aeb590(0, 32, &g_14abc47d8);
+            *(ptr_u *)a3 = v6;
             v7 = *(uint64_u *)&g_14abce178;
-            if (((v7 + 0x1fffff >= v6) & (v7 <= v6)) == 1) {
+            if (((v7 + 0x1fffff >= (uint64_t)v6) & (v7 <= (uint64_t)v6)) == 1) {
                 v8 = *(uint64_u *)&g_14abce1e8;
                 v9 = (uint64_t)a3 - v8;
                 if (((v9 > 0xffffff) | ((uint64_t)a3 < v8)) == 0) {
@@ -66,7 +66,7 @@ int32_t sub_1444832d0(void *a1, float a2, void *a3)
                     v15 = f32_to_i64_trunc(v14 + v14);
                     v13 = (v12 == v15) + v15;
                 }
-                v11 = (struct s_1444832d0_33 *)sub_140aeb590(v12, v13, v11->f0x20_64);
+                v11 = (struct s_1444832d0_32 *)sub_140aeb590(v12, v13, v11->f0x20_64);
                 sub_1410752f0(v11, *(uint64_u *)a3);
             }
             sub_140e5eee0(v11, &local_8068);

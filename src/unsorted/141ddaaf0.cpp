@@ -13,25 +13,25 @@
 struct class_1464caef0 *class_1464caef0::ctor(struct s_1400beae0_2 *a2, struct s_1404e9720_34 *a3)
 {
     ((struct class_146488ca0 *)((struct class_146488ca0 *)this))->ctor(0x7f7b4b54, a2, a3);
-    this->vt = ((struct class_1464caef0_vtbl *)((void *)&g_1464caef0));
+    this->vt = (void *)&g_1464caef0;
     this->f0x980_64 = 0x1ffff0001ffff;
     this->f0x9a0_32 = 0x3f800000;
-    *(v256_u *)(((char *)((void *)this)) + 2480) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 2480) = v256(0, 0, 0, 0);
     this->f0x9ce_64 = 0;
     this->f0x9d8_32 = 0xffffffff;
     this->f0x9f8_64 = 0;
-    *(uint128_t *)(((char *)((void *)this)) + 2528) = 0;
+    *(uint128_t *)((void *)this + 2528) = 0;
     this->f0x9ee_64 = 0;
     this->f0xa00_8 = 1;
-    *(uint128_t *)(((char *)((void *)this)) + 2592) = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 2568) = 0;
-    *(uint128_t *)(((char *)((void *)this)) + 2624) = 0;
+    *(uint128_t *)((void *)this + 2592) = 0;
+    *(uint128_u *)((void *)this + 2568) = 0;
+    *(uint128_t *)((void *)this + 2624) = 0;
     this->f0xa50_64 = 0;
     this->f0xa58_64 = 0x20ffffffff;
     this->f0xa60_32 = 0;
     this->f0xa64_8 = 0;
-    sub_140cf22d0(((struct s_1403fb050_0 *)(((char *)((void *)this)) + 2664)));
-    *(uint128_t *)(((char *)((void *)this)) + 2704) = 0;
+    sub_140cf22d0((void *)this + 2664);
+    *(uint128_t *)((void *)this + 2704) = 0;
     this->f0xaa0_64 = 0;
     this->f0xaa8_64 = 0x20ffffffff;
     this->f0xab0_32 = 0;

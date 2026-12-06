@@ -127,7 +127,7 @@ void sub_1413120f0(void)
                     v22 = (uint32_t)(((uint64_t)v6 - v21->f0x0_64) / v21->f0x8_32) & 0x1ffff;
                     *(uint32_u *)&local_418[56] = (((uint32_t)v20 & 0x1f) << 17) | v22 | ((*(uint32_u *)(v21->f0x28_64 + ((uint64_t)v22 << 2)) << 5) & 0xffc00000);
                     *(uint32_u *)&local_2f8[16] = v17;
-                    sub_1459d6cd0(local_228);
+                    sub_1459d6cd0(local_228, 0);
                     *(ptr_u *)&local_108[176] = v6;
                     *(uint8_t *)&local_108[192] = 0;
                     v23 = v7->f0x30_8;

@@ -68,10 +68,13 @@ void sub_1440c8860(struct s_1440c8860_0 *a1)
         sub_140c3c670((void *)a1 + 8); return;
     }
     v12 = *(uint32_u *)(v11->f0x28_64 + (v10 << 2));
-    if (((v12 >> 17) & 0x3ff) == v9 >> 22 && (v13 = v11->f0x30_32, (v12 & v13) == v13)) {
-        v14 = (void *)v11->f0x0_64;
-        if (v14 != NULL) {
-            sub_1440c8a10(v14 + (uint32_t)v10 * v11->f0x8_32);
+    if (((v12 >> 17) & 0x3ff) == v9 >> 22) {
+        v13 = v11->f0x30_32;
+        if ((v12 & v13) == v13) {
+            v14 = (void *)v11->f0x0_64;
+            if (v14 != NULL) {
+                sub_1440c8a10(v14 + (uint32_t)v10 * v11->f0x8_32);
+            }
         }
     }
     sub_140c3c670((void *)a1 + 8); return;

@@ -86,7 +86,6 @@ struct class_1463cf6f0;
 struct s_1400fb5b0_0;
 struct s_1403d3c60_32;
 struct s_1400fb5b0_0;
-struct s_1400f25f0_32;
 struct s_1431a5650_0;
 #define s_1431a5920_0 class_1463cf6f0
 struct class_1463cf6f0;
@@ -106,15 +105,15 @@ extern uint64_t g_1480048a0;
 extern uint32_t g_1480048a8;
 extern uint64_t g_148007f70;
 
-void class_1463cf6a0__vf5(uint64_t a1, uint32_t a2);
-void class_1463cf6a0__vf6(uint64_t a1, uint32_t a2);
+int32_t class_1463cf6a0__vf5(uint64_t a1, uint32_t a2);
+int32_t class_1463cf6a0__vf6(uint64_t a1, uint32_t a2);
 void sub_1431a5200(struct s_1431a5200_0 *a1, uint32_t a2);
 void *sub_1431a52f0(void);
-struct s_1431a54c0_16 *sub_1431a54c0(struct s_1431a54c0_0 *a1, void *a2, void *a3);
+void sub_1431a54c0(struct s_1431a54c0_0 *a1, void *a2, void *a3);
 struct s_1431a5650_0 *sub_1431a5650(struct s_1431a5650_0 *a1);
 int8_t sub_1431a5690(void *a1, uint32_t a2);
 int8_t sub_1431a56a0(uint64_t a1, void *a2);
-uint64_t sub_1431a5920(struct s_1431a5920_0 *a1, uint8_t a2);
+void sub_1431a5920(struct s_1431a5920_0 *a1, uint8_t a2);
 void sub_1431a5d00(void *a1, uint32_t a2, uint8_t a3);
 int32_t sub_1431a5d90(void *a1, uint32_t a2);
 int32_t sub_1431a5da0(uint32_t a1);

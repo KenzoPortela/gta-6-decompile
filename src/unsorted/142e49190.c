@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/142e49190.h"
 
-uint128_t sub_142e49190(void *a1, void *a2, void *a3, int32_t a4, uint64_t a5)
+void sub_142e49190(void *a1, void *a2, void *a3, int32_t a4, uint64_t a5)
 {
     void *v1, *v3;
-    uint128_t v2, v7, v8, v9, v12;
+    uint128_t v2, v7, v8, v9;
     float v4, v10;
     uint32_t v5;
     uint64_t v6;
@@ -14,7 +14,7 @@ uint128_t sub_142e49190(void *a1, void *a2, void *a3, int32_t a4, uint64_t a5)
     v1 = (void *)a5;
     if (a4 < 1) {
         *(uint128_t *)a1 = 0;
-        return 0;
+        return;
     }
     v2 = *(uint128_t *)a2;
     v3 = a3;
@@ -36,10 +36,9 @@ uint128_t sub_142e49190(void *a1, void *a2, void *a3, int32_t a4, uint64_t a5)
         if (v1 != NULL) {
             *(uint32_u *)v1 = v11;
         }
-        v12 = *(uint128_t *)(a3 + ((int64_t)v11 << 4));
-        *(uint128_t *)a1 = v12;
-        return v12;
+        *(uint128_t *)a1 = *(uint128_t *)(a3 + ((int64_t)v11 << 4));
+        return;
     }
     *(uint128_t *)a1 = 0;
-    return 0;
+    return;
 }

@@ -5,18 +5,21 @@
 #include "unsorted/144db7780.h"
 #include "unsorted/1452da5b0.h"
 
-void class_1461fc470__vf27(uint64_t a1, struct s_1404ecec0_1 *a2)
+uint64_t class_1461fc470__vf27(uint64_t a1, struct s_1404ecec0_1 *a2)
 {
-    uint32_t v1, v2;
+    uint64_t v1;
+    uint32_t v2, v3;
 
-    if ((uint8_t)VCALL(a2, 0)(a2, 0x4cfe483)   != 0) {
-        v1 = a2->f0x24_32;
-        v2 = *(uint32_u *)&g_14abbef40;
-        if (v1 != v2) {
-            if ((uint8_t)sub_144db7780(v1, v2) == 0) {
-                sub_1452da5b0(v1, v2); return;
+    v1 = VCALL(a2, 0)(a2, 0x4cfe483);
+    if ((uint8_t)v1 != 0) {
+        v2 = a2->f0x24_32;
+        v3 = *(uint32_u *)&g_14abbef40;
+        if (v2 != v3) {
+            v1 = sub_144db7780(v2, v3);
+            if ((uint8_t)v1 == 0) {
+                return sub_1452da5b0(v2, v3);
             }
         }
     }
-    return;
+    return v1;
 }

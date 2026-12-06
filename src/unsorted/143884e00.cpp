@@ -7,7 +7,7 @@ int32_t class_1465163d0::vf5(void *a2, int32_t a3)
 {
     uint32_t v1;
 
-    if ((uint8_t)this->vt->vf1__purecall(this)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf1__purecall)(this)   == 0) {
         v1 = 0;
     } else if (((a3 < 1) | (a2 == NULL)) != 0) {
         v1 = 1;

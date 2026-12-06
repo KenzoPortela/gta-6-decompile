@@ -11,10 +11,10 @@
 
 void sub_141d27140(struct s_141d27140_0 *a1)
 {
-    uint32_t v1, v3;
+    uint32_t v1, v3, v4;
     uint64_t v2;
-    uint128_t v4;
-    struct s_145ab6930_0 *v5;
+    uint128_t v5;
+    struct s_145ab6930_0 *v6;
     uint32_t local_54;
     uint8_t local_50[64];
 
@@ -26,14 +26,14 @@ void sub_141d27140(struct s_141d27140_0 *a1)
             *(uint128_u *)&local_50[24] = 0;
             *(uint32_u *)&local_50[32] = 2;
             *(uint64_u *)&local_50[56] = 0x3f80000000000002;
-            v3 = *(uint32_u *)&g_149e6ef80 + 1;
-            *(uint32_u *)&g_149e6ef80 = v3;
-            *(uint32_u *)local_50 = v3;
+            v3 = atomic_add32((uint64_t)&g_149e6ef80, 1);
+            v4 = v3 + 1;
+            *(uint32_u *)local_50 = v4;
             *(uint64_u *)&local_50[8] = v2;
-            v4 = sub_14199c560(a1);
-            v5 = *(ptr_u *)&g_14ab73228;
-            *(double_u *)&local_50[16] = as_f64((uint64_t)v4) + a1->f0x468_f64;
-            if ((uint8_t)sub_145ab6930(v5, local_50) != 0) {
+            v5 = sub_14199c560(a1, (uint8_t)v4);
+            v6 = *(ptr_u *)&g_14ab73228;
+            *(double_u *)&local_50[16] = as_f64((uint64_t)v5) + a1->f0x468_f64;
+            if ((uint8_t)sub_145ab6930(v6, local_50) != 0) {
                 a1->f0x4b0_32 = *(uint32_u *)local_50;
             }
         }

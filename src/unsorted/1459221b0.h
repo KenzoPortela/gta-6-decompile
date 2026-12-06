@@ -74,7 +74,7 @@ extern uint8_t g_14924f438[];
 extern uint64_t g_14924f440;
 
 void *sub_1459221b0(void *a1);
-float sub_145922260(void);
+void sub_145922260(void);
 float sub_1459223c0(float a1);
 void sub_1459223f0(void);
 

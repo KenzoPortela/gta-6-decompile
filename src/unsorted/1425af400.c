@@ -18,9 +18,9 @@
 void sub_1425af400(void)
 {
     struct class_14618dfd0 *v1;
-    uint64_t v2, v3, v5, v6, v8;
-    void *v4;
-    uint32_t v7;
+    uint64_t v2, v3, v5, v6, v9;
+    void *v4, *v7;
+    uint32_t v8;
 
     v1 = *(ptr_u *)&g_14764fb90;
     if (v1 == NULL) {
@@ -36,10 +36,11 @@ void sub_1425af400(void)
             if (v4 != NULL) {
                 v5 = v1->f0x28_64;
                 v6 = v5 * v3;
-                v7 = v6 / v5;
-                sub_144ea5b80(v1, v4 + v6);
-                v8 = v1->f0x40_64 + ((uint64_t)(v7 >> 5) << 2);
-                *(uint32_u *)v8 = *(uint32_u *)v8 & rol32(0xfffffffe, (uint8_t)v7 & 0x1f);
+                v7 = v4 + v6;
+                v8 = v6 / v5;
+                sub_144ea5b80(v1, v7);
+                v9 = v1->f0x40_64 + ((uint64_t)(v8 >> 5) << 2);
+                *(uint32_u *)v9 = *(uint32_u *)v9 & rol32(0xfffffffe, (uint8_t)v8 & 0x1f);
                 v1 = *(ptr_u *)&g_14764fb90;
             }
         continue_b7:

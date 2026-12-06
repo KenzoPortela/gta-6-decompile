@@ -6,8 +6,8 @@
 
 void sub_141b79c90(struct class_146637e40 *a1, struct s_141b79c90_1 *a2)
 {
-    void *v1, *v6;
-    uint64_t v2, v3, v4, v5;
+    void *v1, *v7;
+    uint64_t v2, v3, v4, v5, v6;
 
     v1 = (void *)a1->f0x18_64;
     v2 = a1->f0x20_64;
@@ -32,9 +32,10 @@ void sub_141b79c90(struct class_146637e40 *a1, struct s_141b79c90_1 *a2)
             *(uint32_u *)(v1 + (v2 << 4) + 4) = 0xffffffff;
         }
     }
+    v6 = v2 - v3;
     if (v2 > v3) {
-        v6 = v1 + (v3 << 4);
-        memmove(v6 + 16, v6, (v2 - v3) << 4);
+        v7 = v1 + (v3 << 4);
+        memmove(v7 + 16, v7, v6 << 4);
         v1 = (void *)a1->f0x18_64;
     }
     if (v1 != NULL) {

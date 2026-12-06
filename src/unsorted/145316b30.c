@@ -11,11 +11,11 @@
 #include "unsorted/145491cc0.h"
 #include "unsorted/145a40090.h"
 
-int8_t sub_145316b30(struct s_145316b30_0 *a1, struct s_145316b30_1 *a2)
+void sub_145316b30(struct s_145316b30_0 *a1, struct s_145316b30_1 *a2)
 {
     void *v1;
     uint64_t v2;
-    uint8_t v3, v4, v5, v6;
+    uint8_t v3, v4, v5;
 
     v1 = (void *)a2 + 672;
     v2 = a2->f0x8_64;
@@ -39,9 +39,8 @@ L_b3:
     a1->f0xe9_8 = v4;
     v5 = (v4 & 0xfb) | ((uint8_t)(a2->f0x10_32 >> 7) & 4);
     a1->f0xe9_8 = v5;
-    v6 = (v5 & 0xf7) | ((uint8_t)(a2->f0x10_32 >> 7) & 8);
-    a1->f0xe9_8 = v6;
-    return v6;
+    a1->f0xe9_8 = (v5 & 0xf7) | ((uint8_t)(a2->f0x10_32 >> 7) & 8);
+    return;
 }
 
 void sub_145316c30(struct s_145316c30_0 *a1, uint8_t a2, struct s_145316c30_2 *a3)

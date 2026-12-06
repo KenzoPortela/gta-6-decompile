@@ -21,7 +21,7 @@ struct s_140f0d190_2;
 uint64_t sub_1456fba00(uint8_t a1);
 void sub_1456fba80(void);
 void sub_1456fbaa0(struct s_1456fbaa0_0 *a1);
-void sub_1456fbaf0(struct s_144de83e0_0 *a1);
+uint64_t sub_1456fbaf0(struct s_144de83e0_0 *a1);
 void sub_1456fbb50(struct s_1456fbb50_0 *a1);
 
 #ifdef __cplusplus

@@ -75,16 +75,12 @@ int8_t sub_1458aad70(struct s_1458aad70_0 *a1, uint32_t a2)
     return v1;
 }
 
-uint128_t sub_1458aadc0(void *a1, uint32_t a2)
+void sub_1458aadc0(void *a1, uint32_t a2)
 {
-    v256_t v1, v2;
-
     if ((a2 & 0xfffffffe) == 4) {
-        v1 = *(v256_u *)&g_1461e0398;
-        *(v256_u *)a1 = v1;
-        return trunc128_256(v1);
+        *(v256_u *)a1 = *(v256_u *)&g_1461e0398;
+        return;
     }
-    v2 = *(v256_u *)&g_1461e03b8;
-    *(v256_u *)a1 = v2;
-    return trunc128_256(v2);
+    *(v256_u *)a1 = *(v256_u *)&g_1461e03b8;
+    return;
 }

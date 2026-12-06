@@ -3,10 +3,10 @@
 #include "unsorted/14535e3b0.h"
 #include "unsorted/140118050.h"
 
-uint128_t sub_14535e3b0(struct s_14535e3b0_0 *a1, void *a2)
+void sub_14535e3b0(struct s_14535e3b0_0 *a1, void *a2)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
-        v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36;
+        v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35;
 
     v1 = *(uint128_t *)a1;
     v2 = *(uint128_t *)((void *)a1 + 16);
@@ -43,7 +43,6 @@ uint128_t sub_14535e3b0(struct s_14535e3b0_0 *a1, void *a2)
     v33 = v_fadd32x4(v_shuffle32x4(v32, v32, 0, 2, 4, 6), v_shuffle32x4(v32, v32, 1, 3, 5, 7));
     v34 = v_fadd32x4(v_shuffle32x4(v33, v33, 0, 2, 4, 6), v_shuffle32x4(v33, v33, 1, 3, 5, 7));
     v35 = rsqrtps(v34);
-    v36 = v_fmul32x4(v31, v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v35, v35), v34), u128(0x3f0000003f000000, 0x3f0000003f000000)), v35, v35));
-    *(uint128_t *)a2 = v36;
-    return v36;
+    *(uint128_t *)a2 = v_fmul32x4(v31, v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v35, v35), v34), u128(0x3f0000003f000000, 0x3f0000003f000000)), v35, v35));
+    return;
 }

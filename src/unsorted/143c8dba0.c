@@ -30,7 +30,10 @@ int32_t sub_143c8dba0(struct s_143c8dba0_0 *a1)
         return (v1 & 0xffffffffffffff00) | 1;
     }
     v5 = (struct s_143c8dba0_32 *)a1->f0x928_64;
-    if (v5 == NULL || (uint8_t)(v5->f0xc_8 - 3) < 254) {
+    if (v5 == NULL) {
+        return 0;
+    }
+    if ((uint8_t)(v5->f0xc_8 - 3) < 254) {
         return 0;
     }
     return sub_141521190(a1, v5->f0xc4_32, v5->f0xc0_32);

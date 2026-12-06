@@ -109,7 +109,8 @@ void sub_1402bfe90(void *a1)
 {
     struct s_1402bfe90_32 *v1;
     uint64_t v2, v3, v4;
-    void *v5, *v6, *v7;
+    void *v5, *v6;
+    struct class_14663bde0 *v7;
 
     v1 = *(ptr_u *)a1;
     if (v1 == NULL) {
@@ -129,7 +130,7 @@ void sub_1402bfe90(void *a1)
         v3 = v3 + 40;
     } while (v4 <= v2);
     v7 = *(ptr_u *)&g_14abcc310;
-    VCALL(v7, 12)(v7, *(uint64_u *)a1);
+    v7->vt->vf12__purecall(v7, *(uint64_u *)a1);
     *(uint64_u *)a1 = 0;
     return;
 }
@@ -138,7 +139,8 @@ void sub_1402bff00(void *a1)
 {
     struct s_1402bff00_32 *v1;
     uint64_t v2, v3, v4;
-    void *v5, *v6, *v7;
+    void *v5, *v6;
+    struct class_14663bde0 *v7;
 
     v1 = *(ptr_u *)a1;
     if (v1 == NULL) {
@@ -158,7 +160,7 @@ void sub_1402bff00(void *a1)
         v3 = v3 + 24;
     } while (v4 <= v2);
     v7 = *(ptr_u *)&g_14abcc310;
-    VCALL(v7, 12)(v7, *(uint64_u *)a1);
+    v7->vt->vf12__purecall(v7, *(uint64_u *)a1);
     *(uint64_u *)a1 = 0;
     return;
 }
@@ -167,7 +169,8 @@ void sub_1402bff70(void *a1)
 {
     struct s_1402bff70_32 *v1;
     uint64_t v2, v3, v4;
-    void *v5, *v6, *v7;
+    void *v5, *v6;
+    struct class_14663bde0 *v7;
 
     v1 = *(ptr_u *)a1;
     if (v1 == NULL) {
@@ -187,7 +190,7 @@ void sub_1402bff70(void *a1)
         v3 = v3 + 24;
     } while (v4 <= v2);
     v7 = *(ptr_u *)&g_14abcc310;
-    VCALL(v7, 12)(v7, *(uint64_u *)a1);
+    v7->vt->vf12__purecall(v7, *(uint64_u *)a1);
     *(uint64_u *)a1 = 0;
     return;
 }
@@ -199,7 +202,7 @@ void sub_1402bffe0(void *a1)
     uint64_t v2, v3, v4, v5;
     struct s_1402bffe0_33 *v6;
     uint32_t v7;
-    void *v8;
+    struct class_14663bde0 *v8;
 
     v1 = *(ptr_u *)a1;
     if (v1 == NULL) {
@@ -226,7 +229,7 @@ void sub_1402bffe0(void *a1)
         v3 = v3 + 16;
     } while (v4 <= v2);
     v8 = *(ptr_u *)&g_14abcc310;
-    VCALL(v8, 12)(v8, *(uint64_u *)a1);
+    v8->vt->vf12__purecall(v8, *(uint64_u *)a1);
     *(uint64_u *)a1 = 0;
     return;
 }
@@ -234,7 +237,10 @@ void sub_1402bffe0(void *a1)
 void sub_1402c0060(struct s_1402c0060_0 *a1, uint64_t a2, uint64_t a3)
 {
     uint64_t v1, v3, v4, v5, v6, v8, v9, v10, v11, v13, v15;
-    void *v2, *v7, *v12, *v14;
+    void *v2;
+    struct class_14663bde0 *v7;
+    struct class_14663bde0 *v12;
+    struct class_14663bde0 *v14;
     uint32_t local_2c;
 
     v1 = a1->f0x8_64;
@@ -268,7 +274,7 @@ void sub_1402c0060(struct s_1402c0060_0 *a1, uint64_t a2, uint64_t a3)
                 return;
             }
             v7 = *(ptr_u *)&g_14abcc310;
-            VCALL(v7, 12)(v7, v5);
+            v7->vt->vf12__purecall(v7, v5);
             v8 = 0;
             v9 = 0;
             a1->f0x0_64 = v8;
@@ -278,12 +284,12 @@ void sub_1402c0060(struct s_1402c0060_0 *a1, uint64_t a2, uint64_t a3)
             v11 = v9 << 3;
             if (v10 != 0) {
                 v12 = *(ptr_u *)&g_14abcc310;
-                v13 = VCALL(v12, 11)(v12, v10, v11);
+                v13 = v12->vt->vf11__purecall(v12, v10, v11);
                 a1->f0x0_64 = v13;
             } else {
                 v14 = *(ptr_u *)&g_14abcc310;
                 local_2c = 341;
-                v15 = VCALL(v14, 14)(v14, a2, v11, &local_2c);
+                v15 = v14->vt->vf14__purecall(v14, a2, v11, &local_2c);
                 a1->f0x0_64 = v15;
             }
         }

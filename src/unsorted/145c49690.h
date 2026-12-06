@@ -34,7 +34,7 @@ extern "C" {
 
 extern uint16_t g_1499faea4;
 
-int32_t sub_145c49690(void);
+void sub_145c49690(void);
 void sub_145c49730(void);
 void sub_145c499e0(void);
 

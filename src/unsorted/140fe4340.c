@@ -153,12 +153,12 @@ int32_t sub_140fe44c0(struct s_140fe44c0_0 *a1, struct s_140fe44c0_1 *a2)
         v1 = sub_1401e76d0(a1->f0x9c_32, a2);
         return v1;
     }
-    if ((uint8_t)VCALL(v12, 8)(v12, local_58, 0.0, v9)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v12, 8))(v12, local_58, 0.0, v9)   != 0) {
         local_48 = *(uint128_t *)((void *)a2 + 112);
         sub_144dc3790(&local_48, local_68);
         v13 = (void *)v11->f0x18_64;
         if (v13 != NULL) {
-            if ((uint8_t)VCALL(v13, 8)(v13, local_68)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 8))(v13, local_68)   != 0) {
                 v1 = 4;
                 goto L_b2;
             }

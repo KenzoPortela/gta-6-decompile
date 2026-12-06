@@ -65,7 +65,7 @@ struct s_140063cc0_0;
 
 extern const uint8_t g_1461ab4b0[];
 
-void sub_1422e4d60(uint64_t a1, void *a2, void *a3);
+int32_t sub_1422e4d60(uint64_t a1, void *a2, void *a3);
 int8_t class_1461b1c70__vf5(uint64_t a1, uint8_t a2);
 int32_t sub_1422e4d80(void *a1, void *a2);
 void *sub_1422e4e70(void *a1);

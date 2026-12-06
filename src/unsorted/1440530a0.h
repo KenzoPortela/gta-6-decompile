@@ -5,12 +5,12 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1440530a0_0 s_142513f40_0
 #define s_1440530a0_32 s_140145b90_0
-#define s_1440531e0_0 s_14080e220_1
+#define s_1440531e0_0 s_140a4e3c0_0
 
 
 struct class_14659e650;
 struct s_142513f40_0;
-struct s_14080e220_1;
+struct s_140a4e3c0_0;
 
 extern uint64_t g_146c826d0;
 

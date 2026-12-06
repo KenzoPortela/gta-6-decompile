@@ -81,7 +81,7 @@ struct s_14027aab0_32;
 extern const uint8_t g_146203488[];
 
 void sub_14156b790(void *a1, struct s_14156b790_1 *a2, struct s_14156b790_2 *a3, uint64_t a4);
-uint128_t sub_14156bae0(void *a1, struct s_14156bae0_1 *a2, struct s_14156bae0_2 *a3, void *a4);
+void sub_14156bae0(void *a1, struct s_14156bae0_1 *a2, struct s_14156bae0_2 *a3, void *a4);
 
 #ifdef __cplusplus
 }

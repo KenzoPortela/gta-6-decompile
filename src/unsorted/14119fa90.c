@@ -18,7 +18,7 @@ void *sub_14119fa90(struct class_14670b330 *a1)
     if (v1 == NULL) {
         return NULL;
     }
-    if ((uint32_t)VCALL(v1, 6)(v1)   == 2) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v1, 6))(v1)   == 2) {
         local_20 = 0;
         sub_14119fb10(v1, &local_20);
         v2 = (void *)local_20;

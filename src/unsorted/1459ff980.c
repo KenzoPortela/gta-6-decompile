@@ -22,7 +22,7 @@ void *sub_1459ff980(void *a1)
     if (((fn_t)v1)(0x1479f7630)   == 0) {
         return a1;
     }
-    if ((uint8_t)((fn_t)*(uint64_u *)&g_1479f76e0)(&g_1479f7690)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_1479f76e0))(&g_1479f7690)   != 0) {
         v2 = ((fn_t)*(uint64_u *)&g_1479f7678)(0x1479f7630);
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();

@@ -14,10 +14,9 @@ int8_t class_1464fdfd0::vf11(uint64_t a2, struct s_14370d990_2 *a3)
     v1 = a3->f0xacc0_f32;
     if (v1 >= this->f0x20_f32) {
         v2 = this->f0x24_f32;
+        v3 = 1;
         if (v2 != 0.0f) {
             v3 = v2 >= v1;
-        } else {
-            v3 = 1;
         }
         return v3;
     }

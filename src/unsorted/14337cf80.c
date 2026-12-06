@@ -79,9 +79,9 @@ void sub_14337cf80(struct s_14337cf80_0 *a1)
     *(uint32_u *)&local_d8[24] = (uint32_t)(v10 >> 64);
     v17 = *(uint128_t *)(g_149aacad0 + (v16 << 4));
     *(uint32_u *)&local_d8[72] = v15;
-    v18 = sub_145339350();
+    v18 = sub_145339350(96);
     *(float_u *)&local_d8[76] = as_f32((uint32_t)v18) * *(float_u *)&g_14ab4ba50;
-    v19 = sub_145339350();
+    v19 = sub_145339350(96);
     v20 = *(float_u *)&g_14ab4a470;
     *(uint32_u *)&local_d8[80] = v19;
     v21 = *(uint64_u *)&g_148617efc;

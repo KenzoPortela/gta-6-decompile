@@ -10,9 +10,9 @@ void sub_14360fd90(struct s_14360fd90_0 *a1)
     struct class_1462b03e0 *v1;
     uint8_t local_d8[208];
 
-    ((struct class_146233f80 *)((struct class_146233f80 *)local_d8))->ctor(((struct s_1400016d0_33 *)(a1->f0x0_64)), a1->f0x8_32, a1->f0xc_32, a1->f0x10_32, a1->f0x14_32, a1->f0x18_32, a1->f0x1c_32);
-    v1 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
+    ((struct class_146233f80 *)((struct class_146233f80 *)local_d8))->ctor(a1->f0x0_64, a1->f0x8_32, a1->f0xc_32, a1->f0x10_32, a1->f0x14_32, a1->f0x18_32, a1->f0x1c_32);
+    v1 = *(ptr_u *)&g_14ab7f658;
     v1->vt->vf1(v1, local_d8, 0);
-    class_146209880__dtor((struct class_146209880 *)local_d8);
+    ((struct class_146209880 *)((struct class_146209880 *)local_d8))->dtor();
     return;
 }

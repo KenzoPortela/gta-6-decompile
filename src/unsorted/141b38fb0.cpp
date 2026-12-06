@@ -7,7 +7,7 @@
 #include "unsorted/1450f85a0.h"
 #include "unsorted/14544ed30.h"
 
-void class_14670b970::vf44(struct s_14023cbc0_0 *a2)
+uint64_t class_14670b970::vf44(struct s_14023cbc0_0 *a2)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v13;
     struct s_141b38fb0_32 *v11, *v14;
@@ -32,7 +32,7 @@ void class_14670b970::vf44(struct s_14023cbc0_0 *a2)
         v11 = (struct s_141b38fb0_32 *)this->f0x8_64;
         v12 = v11->f0x5f_8;
     } else {
-        v13 = sub_1450fe3e0(a2);
+        v13 = sub_1450fe3e0(a2, 0);
         if ((uint8_t)v13 != 0) {
             v12 = 1;
         } else {
@@ -42,7 +42,7 @@ void class_14670b970::vf44(struct s_14023cbc0_0 *a2)
     }
     this->f0xb4_8 = v12;
     this->f0xb5_16 = 0;
-    sub_140c92be0(((struct class_146707380 *)(this)), 0); return;
+    return sub_140c92be0(this, 0);
 }
 
 int32_t sub_141b390a0(void)

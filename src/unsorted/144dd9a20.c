@@ -4,12 +4,13 @@
 #include "unsorted/140015a90.h"
 #include "unsorted/140016490.h"
 
-int32_t sub_144dd9a20(struct s_144dd9a20_0 *a1, void *a2, uint32_t a3)
+void sub_144dd9a20(struct s_144dd9a20_0 *a1, void *a2, uint32_t a3)
 {
-    uint32_t v1, v3, v5, v7, v8, v10, v12;
-    void *v2, *v4, *v6, *v9, *v14;
-    uint64_t v11;
-    uint8_t v13;
+    uint32_t v1, v3, v5, v8, v11;
+    void *v2, *v4, *v6, *v9, *v13;
+    uint16_t v7;
+    uint64_t v10;
+    uint8_t v12;
 
     sub_140016880(a1);
     a1->f0x170c_32 = 8;
@@ -30,19 +31,16 @@ int32_t sub_144dd9a20(struct s_144dd9a20_0 *a1, void *a2, uint32_t a3)
     v9 = (void *)a1->f0x10_64;
     a1->f0x28_32 = v8 + 1;
     *(uint8_t *)(v9 + v8) = (uint8_t)(v7 >> 8);
-    if (a3 == 0) {
-        v10 = v7;
-    } else {
-        v11 = 0;
+    if (a3 != 0) {
+        v10 = 0;
         do {
-            v12 = a1->f0x28_32;
-            v13 = *(uint8_t *)(a2 + v11);
-            v14 = (void *)a1->f0x10_64;
-            v11 = v11 + 1;
-            a1->f0x28_32 = v12 + 1;
-            *(uint8_t *)(v14 + v12) = v13;
-        } while (a3 != (uint32_t)v11);
-        v10 = a3;
+            v11 = a1->f0x28_32;
+            v12 = *(uint8_t *)(a2 + v10);
+            v13 = (void *)a1->f0x10_64;
+            v10 = v10 + 1;
+            a1->f0x28_32 = v11 + 1;
+            *(uint8_t *)(v13 + v11) = v12;
+        } while (a3 != (uint32_t)v10);
     }
-    return v10;
+    return;
 }

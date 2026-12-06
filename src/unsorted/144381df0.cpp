@@ -24,9 +24,9 @@ void *sub_144381df0(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
         ((struct class_1465e7fc0 *)(v1))->ctor();
         local_40 = 0;
     }
-    sub_141de8c20(a1, ((struct class_1465e7f20 *)(v1)), 7, 0x275822c4, ((uint64_t)(&local_38)), local_40);
+    sub_141de8c20(a1, v1, 7, 0x275822c4, &local_38, local_40);
     v2 = *(ptr_u *)a2;
-    v3 = ((struct s_141c7ec80_32 *)(*(ptr_u *)a1));
+    v3 = *(ptr_u *)a1;
     v3->f0x30_64 = VCALL(v2, 1)(v2, __noarg, __noarg, 0x275822c4);
     v4 = *(ptr_u *)a3;
     v3->f0x38_64 = VCALL(v4, 1)(v4);

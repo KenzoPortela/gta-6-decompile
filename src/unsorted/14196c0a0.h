@@ -35,7 +35,7 @@ struct s_140014c20_0;
 extern uint64_t g_149e39044;
 extern uint32_t g_149e3904c;
 
-double sub_14196c5a0(void *a1);
+void sub_14196c5a0(void *a1);
 void *sub_14196c5b0(struct s_14196c5b0_0 *a1, void *a2, int32_t a3, uint128_t a4);
 uint64_t sub_14196c690(struct s_14196c690_0 *a1, struct s_14196c690_1 *a2, struct s_14196c690_2 *a3, uint128_t a4);
 

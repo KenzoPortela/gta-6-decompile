@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1407f4f10.h"
+#include "unsorted/1404320e0.h"
 
 float sub_1407f4f10(struct s_1407f4f10_0 *a1)
 {
@@ -10,7 +11,7 @@ float sub_1407f4f10(struct s_1407f4f10_0 *a1)
     v2 = a1->f0x28_f32;
     if (!(v2 > v1)) {
         v3 = a1->f0x24_f32;
-        if (__builtin_expect(!!(!(v1 >= v3)), 1)) {
+        if (!(v1 >= v3)) {
             v4 = a1->f0x2c_f32;
             if (v1 > v3 - v4) {
                 if (!(v4 > 0.0f)) {

@@ -11,10 +11,10 @@
 #include "unsorted/145109ec0.h"
 #include "unsorted/145489280.h"
 
-float sub_1454bd150(void)
+void sub_1454bd150(void)
 {
     uint32_t v1, v2, v9;
-    float v3, v4, v10, v11, v18, v20, v21;
+    float v3, v4, v10, v11, v18, v20;
     uint128_t v5, v8, v12, v15;
     int32_t v6, v7, v13, v14;
     void *v16;
@@ -44,7 +44,7 @@ float sub_1454bd150(void)
         v7 = local_a0;
         if (v7 >= 0) {
             *(float_u *)(local_c8 + ((int64_t)v7 << 2) + 48) = v3;
-            ((int8_t (*)(FD_ANYARGS))sub_1450de3c0)(&g_14aac05a8, v3 * as_f32(-(int32_t)(0.0f <= v4 + 99.0f) & (uint32_t)v5), v1,   &v8);
+            sub_1450de3c0(&g_14aac05a8, v3 * as_f32(-(int32_t)(0.0f <= v4 + 99.0f) & (uint32_t)v5), v1,   &v8);
             *(uint32_u *)&g_14aac05b8 = v8;
             *(uint32_u *)&g_14aac05bc = v7;
         }
@@ -65,7 +65,7 @@ float sub_1454bd150(void)
         v14 = local_a0;
         if (v14 >= 0) {
             *(float_u *)(local_c8 + ((int64_t)v14 << 2) + 48) = v10;
-            ((int8_t (*)(FD_ANYARGS))sub_1450de3c0)(&g_14aac05c0, v10 * as_f32(-(int32_t)(0.0f <= v11 + 99.0f) & (uint32_t)v12), v1,   &v15);
+            sub_1450de3c0(&g_14aac05c0, v10 * as_f32(-(int32_t)(0.0f <= v11 + 99.0f) & (uint32_t)v12), v1,   &v15);
             *(uint32_u *)&g_14aac05d0 = v15;
             *(uint32_u *)&g_14aac05d4 = v14;
         }
@@ -85,10 +85,9 @@ float sub_1454bd150(void)
             v18 = 1.0f;
         }
     continue_b5:
-        v21 = v18 * *(float_u *)(local_c8 + (v17 << 2) + 48);
-        *(float_u *)(v16 - 8) = v21;
+        *(float_u *)(v16 - 8) = v18 * *(float_u *)(local_c8 + (v17 << 2) + 48);
         v16 = v16 + 128;
         v17 = v17 + 1;
     } while (v17 != 12);
-    return v21;
+    return;
 }

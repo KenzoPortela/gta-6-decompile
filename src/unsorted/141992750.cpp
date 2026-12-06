@@ -21,11 +21,11 @@ uint64_t class_146267f60::vf94()
 {
     struct s_141992790_0 *v1;
 
-    v1 = (struct s_141992790_0 *)sub_145245780(((struct class_14626b050 *)(this)));
+    v1 = (struct s_141992790_0 *)sub_145245780(this);
     if (v1 == NULL) {
         return 0;
     }
-    return sub_141992790(v1, ((struct s_140051d40_34 *)(this->vt->vf61(this))));
+    return sub_141992790(v1, this->vt->vf61(this));
 }
 
 uint64_t sub_141992790(struct s_141992790_0 *a1, struct s_141992790_1 *a2)
@@ -36,15 +36,15 @@ uint64_t sub_141992790(struct s_141992790_0 *a1, struct s_141992790_1 *a2)
     uint64_t v4;
 
     if (a2 == NULL) {
-        if ((a1->f0xed_8 & 1) == 0) goto L_1419927cd;
-        a2 = (struct s_141992790_1 *)sub_143018e90(((struct s_1400016d0_33 *)(a1)));
-        if (a2 == NULL) goto L_1419927cd;
+        if ((a1->f0xed_8 & 1) == 0) goto L_b6;
+        a2 = (struct s_141992790_1 *)sub_143018e90(a1);
+        if (a2 == NULL) goto L_b6;
         rax = a2;
     }
     v1 = a2->f0x30_8;
     if (v1 == 2) {
-    L_1419927cd:
-        a2 = (struct s_141992790_1 *)sub_141992810(((struct s_1400016d0_33 *)(a1)));
+    L_b6:
+        a2 = (struct s_141992790_1 *)sub_141992810(a1);
         if (a2 == NULL) {
             return (uint64_t)a2;
         }
@@ -58,7 +58,7 @@ uint64_t sub_141992790(struct s_141992790_0 *a1, struct s_141992790_1 *a2)
     }
     v3 = a2->f0x9c_32;
     if ((uint8_t)sub_144ed25e0(v3) != 0) {
-        v4 = ((uint64_t)(sub_144fc0fb0(3, v3)));
+        v4 = sub_144fc0fb0(3, v3);
         a2 = (struct s_141992790_1 *)(v4 != 0 ? v4 : (uint64_t)a2);
     }
     return (uint64_t)a2;
@@ -75,7 +75,7 @@ void *sub_141992810(struct s_141992810_0 *a1)
     uint32_t local_20;
     uint32_t local_1c;
 
-    v1 = *(uint32_u *)(((char *)(sub_141035530(a1->f0x9c_32))) + 4);
+    v1 = *(uint32_u *)(sub_141035530(a1->f0x9c_32) + 4);
     sub_140019da0(v1, &local_1c);
     if (local_1c != 0x2335d2e1) {
         sub_140019da0(v1, &local_20);
@@ -108,5 +108,5 @@ void *sub_141992810(struct s_141992810_0 *a1)
     if (v5 == 0) {
         return NULL;
     }
-    return sub_14503f360(((struct s_1404e0980_0 *)(v5 + 64)));
+    return sub_14503f360(v5 + 64);
 }

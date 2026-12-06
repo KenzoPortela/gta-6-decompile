@@ -7,9 +7,9 @@ void sub_144acef30(void *a1, struct s_144acef30_1 *a2, float a3)
 {
     uint32_t v1, v3;
     float v2;
-    void *v4, *v5, *v6, *v20;
-    uint128_t v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18;
-    uint64_t v19;
+    void *v4, *v5, *v6, *v22;
+    uint128_t v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20;
+    uint64_t v21;
 
     v1 = a2->f0x80_32;
     v2 = a3 - f32_round_floor(a3);
@@ -30,18 +30,20 @@ void sub_144acef30(void *a1, struct s_144acef30_1 *a2, float a3)
         v16 = v_fmuladd32x4(v13, v_fmuladd32x4(v13, v_fmuladd32x4(v13, u128(0xbab24993bab24993, 0xbab24993bab24993), u128(0x3d2aa0363d2aa036, 0x3d2aa0363d2aa036)), u128(0xbeffffdfbeffffdf, 0xbeffffdfbeffffdf)), u128(0x3f8000003f800000, 0x3f8000003f800000));
         v17 = v_select32x4(v_eq32x4(v15, 0), v14, v16);
         v18 = v_select32x4(v_sub32x4(0, v15), v14, v16);
-        v19 = 0;
+        v19 = v_select32x4(v_eq32x4(v10 & u128(0x200000002, 0x200000002), 0), v17, v17 ^ u128(0x8000000080000000, 0x8000000080000000));
+        v20 = v_select32x4(v_eq32x4(v_sub32x4(v10, v_eq32x4(v9, v9)) & u128(0x200000002, 0x200000002), 0), v18, v18 ^ u128(0x8000000080000000, 0x8000000080000000));
+        v21 = 0;
         for (;;) {
-            *(uint128_t *)(a1 + v19) = v_fmuladd32x4(v_select32x4(v_eq32x4(v10 & u128(0x200000002, 0x200000002), 0), v17, v17 ^ u128(0x8000000080000000, 0x8000000080000000)), *(uint128_u *)(v6 + v19), v_fmul32x4(v_select32x4(v_eq32x4(v_sub32x4(v10, v_eq32x4(v9, v9)) & u128(0x200000002, 0x200000002), 0), v18, v18 ^ u128(0x8000000080000000, 0x8000000080000000)), *(uint128_u *)(v5 + v19)));
-            v19 = v19 + 16;
-            if ((uint32_t)v19 == 1024) {
+            *(uint128_t *)(a1 + v21) = v_fmuladd32x4(v19, *(uint128_u *)(v6 + v21), v_fmul32x4(v20, *(uint128_u *)(v5 + v21)));
+            v21 = v21 + 16;
+            if ((uint32_t)v21 == 1024) {
                 return;
             }
         }
     }
-    v20 = *(ptr_u *)((void *)a2 + ((uint64_t)v3 << 3));
-    if (v20 != a1) {
-        memcpy(a1, v20, 1024); return;
+    v22 = *(ptr_u *)((void *)a2 + ((uint64_t)v3 << 3));
+    if (v22 != a1) {
+        memcpy(a1, v22, 1024); return;
     }
     return;
 }

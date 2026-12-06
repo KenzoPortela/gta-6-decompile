@@ -28,7 +28,7 @@ void sub_143b0f130(void)
     if (v3 != 0) {
         sub_144d9c130(v3);
     }
-    sub_144d9c130(v1);
+    sub_144d9c130(v1, 32);
     *(uint64_u *)&g_1492516a8 = 0;
     return;
 }

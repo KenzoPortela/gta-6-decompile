@@ -47,9 +47,9 @@ struct class_1465adba8;
 #define s_1406bcb10_0 class_1465adba8
 struct class_1465adba8;
 
-int32_t sub_1406bc960(struct s_1406bc960_0 *a1, uint32_t a2, uint32_t a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7);
+void sub_1406bc960(struct s_1406bc960_0 *a1, uint32_t a2, uint32_t a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7);
 int32_t sub_1406bc990(struct s_1406bc9b0_0 *a1);
-uint128_t sub_1406bc9b0(struct s_1406bc9b0_0 *a1);
+void sub_1406bc9b0(struct s_1406bc9b0_0 *a1);
 uint128_t class_146719470__vf12(struct class_146719470 *self, void *a2, void *a3);
 int32_t sub_1406bcb10(struct s_1406bcb10_0 *a1);
 

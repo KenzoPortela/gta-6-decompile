@@ -17,7 +17,7 @@ struct s_1443bb840_0 {
     uint64_t f0x40_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1443bb840_0) == 72, "");
-struct s_1443bb840_33 {
+struct s_1443bb840_16 {
     uint8_t _pad_0x0[5552];
     uint32_t f0x15b0_32;
     uint8_t _pad_0x15b4[16];
@@ -27,11 +27,12 @@ struct s_1443bb840_33 {
     uint64_t f0x15e0_64;
     uint32_t f0x15e8_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1443bb840_33) == 5612, "");
+_Static_assert(sizeof(struct s_1443bb840_16) == 5612, "");
 
 struct s_1443bb840_0;
+struct s_1443bb840_16;
 
-void sub_1443bb840(struct s_1443bb840_0 *a1);
+struct s_1443bb840_16 *sub_1443bb840(struct s_1443bb840_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -7,7 +7,7 @@
 #include "unsorted/1412c7770.h"
 #include "unsorted/141a611a0.h"
 
-void sub_144d04210(uint64_t a1, struct s_141a611a0_1 *a2, struct s_141a611a0_2 *a3, struct s_1412c7770_0 *a4, uint64_t a5, uint64_t a6)
+uint64_t sub_144d04210(uint64_t a1, struct s_141a611a0_1 *a2, struct s_141a611a0_2 *a3, struct s_1412c7770_0 *a4, uint64_t a5, uint64_t a6)
 {
-    sub_141a611a0(__noarg, a2, a3, a4, a5, a6); return;
+    return sub_141a611a0(__noarg, a2, a3, a4, a5, a6);
 }

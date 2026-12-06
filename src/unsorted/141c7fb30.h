@@ -20,6 +20,7 @@ extern "C" {
 #define s_141c7fc70_0 class_14662c150
 
 struct class_14662c150;
+struct s_1408925f0_16;
 
 void sub_141c7fc70(struct class_14662c150 *a1, uint16_t a2);
 

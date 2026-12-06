@@ -5,10 +5,10 @@
 #include "unsorted/14006fa80.h"
 #include "unsorted/1455db8cc.h"
 
-void class_14646cee0__vf16(void)
+struct s_1455bf0c0_16 *class_14646cee0__vf16(void)
 {
     struct s_1455bf0c0_34 *v1;
-    struct s_1455bf0c0_35 *v2;
+    struct s_1455bf0c0_16 *v2;
     uint8_t v3;
     uint64_t v4, v5;
 
@@ -16,10 +16,10 @@ void class_14646cee0__vf16(void)
         sub_1455db994();
     }
     v1 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
-    v2 = (struct s_1455bf0c0_35 *)v1->f0x12a8_64;
+    v2 = (struct s_1455bf0c0_16 *)v1->f0x12a8_64;
     v3 = v1->f0x9ac_8;
     if (v2->f0x1236c_8 == v3) {
-        return;
+        return v2;
     }
     v2->f0x1236c_8 = v3;
     v4 = v2->f0x12520_64;
@@ -29,5 +29,5 @@ void class_14646cee0__vf16(void)
         v5 = v4 | 0x80000;
     }
     v2->f0x12520_64 = v5;
-    return;
+    return v2;
 }

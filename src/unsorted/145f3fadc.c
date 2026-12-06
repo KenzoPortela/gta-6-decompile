@@ -19,7 +19,7 @@ void sub_145f3fadc(void)
         if (v3 != NULL) {
             VCALL(v3, 0)(v3, 1);
         }
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 16);
     }
     return;
 }

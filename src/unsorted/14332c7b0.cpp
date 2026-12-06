@@ -5,7 +5,7 @@
 struct class_1463ebde0 *class_1463ebde0::ctor(uint32_t a2)
 {
     this->f0x8_8 = 0;
-    this->vt = ((struct class_1463ebde0_vtbl *)((void *)&g_1463ebde0));
+    this->vt = (void *)&g_1463ebde0;
     this->f0x10_32 = 0;
     if (a2 != 0) {
         this->f0x10_32 = a2;

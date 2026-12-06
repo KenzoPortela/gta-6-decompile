@@ -9,7 +9,7 @@
 #include "unsorted/145996700.h"
 #include "unsorted/145dc3a60.h"
 
-void sub_143eb5010(void *a1)
+uint64_t sub_143eb5010(void *a1)
 {
     uint64_t v1, v2, v3, v6;
     void *v4, *v5, *v7;
@@ -30,7 +30,7 @@ void sub_143eb5010(void *a1)
             if (v5 != NULL) {
                 sub_145996700(v5);
             }
-            sub_144d9dab0(&g_1498f77a8); return;
+            return sub_144d9dab0(&g_1498f77a8);
         }
         sub_141e81850(local_50, a1);
         v6 = *(uint32_u *)&local_50[12];

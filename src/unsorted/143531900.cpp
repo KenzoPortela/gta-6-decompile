@@ -23,8 +23,8 @@ int32_t class_146419750::vf7(struct s_140639fa0_0 *a2)
     v3 = sub_144e3f250(this->f0x50_32, v1);
     v4 = ((struct class_1462ea920 *)((struct class_1462ea920 *)this))->vf7(a2);
     if ((uint8_t)v3 != 0) {
-        v4 = sub_14063a130(((struct s_14063a130_0 *)(this)));
-        sub_14063a110(((struct class_1464196e0 *)(this)));
+        v4 = sub_14063a130(this);
+        sub_14063a110(this);
         if (*(uint8_t *)&g_148766380 == 1) {
             this->f0x11d_8 = 1;
             this->f0x110_32 = v1;

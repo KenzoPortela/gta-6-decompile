@@ -27,7 +27,7 @@ int32_t sub_1444f6750(struct s_1444f6750_0 *a1)
         v5 = sub_140558120(v4, 0);
         v6 = sub_140558120(v4, 1);
         if (v5 != 0 && v6 != 0) {
-            return sub_1436b2350(v3);
+            return sub_1436b2350(v3, 1);
         }
     }
     return 0;

@@ -37,9 +37,9 @@ struct class_14667cb90;
 struct s_1447f0790_0;
 struct s_14019fcc0_41;
 
-float sub_1447ef190(int32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9);
-uint128_t sub_1447f02f0(int32_t a1, void *a2, void *a3);
-uint128_t sub_1447f0790(struct s_1447f0790_0 *a1, void *a2, void *a3, struct s_1447f0790_3 *a4);
+void sub_1447ef190(int32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9);
+void sub_1447f02f0(int32_t a1, void *a2, void *a3);
+void sub_1447f0790(struct s_1447f0790_0 *a1, void *a2, void *a3, struct s_1447f0790_3 *a4);
 
 #ifdef __cplusplus
 }

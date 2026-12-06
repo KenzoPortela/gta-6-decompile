@@ -41,13 +41,13 @@ void *sub_1456de110(struct s_1456de110_0 *a1)
 
 void sub_1456de140(struct s_1456de140_0 *a1, uint128_t a2, uint128_t a3, uint32_t a4)
 {
-    uint32_t v1, v5, v10;
+    uint32_t v1, v5, v11;
     uint64_t v2;
     struct s_1456de140_32 *v3;
-    struct s_1456de140_33 *v4, *v11;
+    struct s_1456de140_33 *v4, *v12;
     struct s_14123a7a0_0 *v6;
-    float v7, v8, v9;
-    void *v12;
+    float v7, v8, v9, v10;
+    void *v13;
 
     if (a4 == 2) {
         if (*(uint32_u *)&g_1492de8e0 >= *(uint32_u *)&g_1492de8c8) {
@@ -73,25 +73,26 @@ void sub_1456de140(struct s_1456de140_0 *a1, uint128_t a2, uint128_t a3, uint32_
                 v7 = v4->f0x0_f32;
                 v8 = v4->f0x4_f32;
                 v9 = v4->f0x8_f32;
-                sub_14123a7a0(v6, 10, f32_fma(f32_min_x86(v8 / as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v7 < 1.1920929e-7f), (uint128_t)as_u32(v8), (uint128_t)as_u32(v7))), 1.0f), v9, as_f32((uint32_t)sub_145158630(v6, 10, 0))), 0);
+                v10 = f32_min_x86(v8 / as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v7 < 1.1920929e-7f), (uint128_t)as_u32(v8), (uint128_t)as_u32(v7))), 1.0f);
+                sub_14123a7a0(v6, 10, f32_fma(v10, v9, as_f32((uint32_t)sub_145158630(v6, 10, 0))), 0);
                 v5 = a1->f0x6c_32;
                 v4 = (struct s_1456de140_33 *)a1->f0x70_64;
             }
         }
         memmove(v4, (void *)v4 + 20, (uint64_t)v5 * 20 - 20);
-        v10 = a1->f0x6c_32 - 1;
-        a1->f0x6c_32 = v10;
-        v2 = v10;
+        v11 = a1->f0x6c_32 - 1;
+        a1->f0x6c_32 = v11;
+        v2 = v11;
     }
     if ((uint32_t)v2 == a1->f0x68_32) {
         sub_145795050((void *)a1 + 104, ((uint32_t)v2 > 1 ? (uint32_t)v2 >> 1 : 1) + (uint32_t)v2);
         v2 = a1->f0x6c_32;
     }
-    v11 = (struct s_1456de140_33 *)a1->f0x70_64;
+    v12 = (struct s_1456de140_33 *)a1->f0x70_64;
     a1->f0x6c_32 = v2 + 1;
-    v12 = (void *)v11 + (uint64_t)(uint32_t)v2 * 20;
-    *(uint128_u *)v12 = v_shuffle32x4(a3, a2, 0, 0, 4, 4);
-    *(uint32_u *)(v12 + 16) = a4;
+    v13 = (void *)v12 + (uint64_t)(uint32_t)v2 * 20;
+    *(uint128_u *)v13 = v_shuffle32x4(a3, a2, 0, 0, 4, 4);
+    *(uint32_u *)(v13 + 16) = a4;
     return;
 }
 

@@ -3,7 +3,7 @@
 #include "unsorted/141fef900.h"
 #include "unsorted/140447980.h"
 
-uint128_t sub_141fef900(struct class_1465007f0 *a1)
+void sub_141fef900(struct class_1465007f0 *a1)
 {
     void *v1;
 
@@ -15,5 +15,5 @@ uint128_t sub_141fef900(struct class_1465007f0 *a1)
     a1->f0x20_32 = 0;
     *(v256_u *)((void *)a1 + 48) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 72) = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }

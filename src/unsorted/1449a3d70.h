@@ -3,13 +3,12 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1449a3e00_0 s_1401774e0_36
 #define s_1449a4620_0 s_1449a3e00_1
 #define s_1449a3e00_33 s_1400f3720_51
 #define s_1449a3e00_34 s_1400f3720_51
 #define s_1449a47b0_32 s_14000bb80_34
 #define s_1449a47b0_33 s_140001830_35
-#define s_1449a47b0_34 s_1400044d0_32
+#define s_1449a47b0_34 s_1400044d0_16
 #define s_1449a47b0_35 s_1400dd220_37
 
 struct s_1449a3e00_1 {
@@ -37,6 +36,7 @@ struct s_1449a3e00_32 {
     union { uint32_t f0x264_32; float f0x264_f32; };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1449a3e00_32) == 616, "");
+#define s_1449a3e00_0 class_1463ca1c0
 
 struct class_1466c4bc0;
 struct s_1449a3e00_1;

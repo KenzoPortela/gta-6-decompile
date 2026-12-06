@@ -95,7 +95,7 @@ extern uint32_t g_149aa2898;
 extern uint32_t g_149aa289c;
 extern uint32_t g_149aa28b0;
 
-void sub_1443268f0(void);
+struct class_1465c5310 *sub_1443268f0(void);
 struct class_14659e650 *class_1465c5310__vf2(void);
 void sub_144326a90(struct s_144326a90_0 *a1, float a2);
 

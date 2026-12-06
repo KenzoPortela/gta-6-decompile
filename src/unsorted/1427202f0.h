@@ -3,6 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_142720c90_16 s_14271a3f0_39
 #define s_142720300_32 s_140001550_32
 #define s_142720300_33 s_140001550_33
 #define s_142720390_32 s_140001550_32
@@ -15,8 +16,6 @@ extern "C" {
 #define s_142720840_33 s_140001550_33
 #define s_142720b80_32 s_140001550_32
 #define s_142720b80_33 s_140001550_33
-#define s_142720c90_16 s_1401da720_35
-#define s_142720c90_33 s_1401da720_35
 #define s_142720e50_34 s_140014c60_34
 #define s_142720e50_36 s_140014c60_34
 #define s_142720e50_37 s_140001830_35
@@ -34,6 +33,7 @@ extern "C" {
 #define s_142721c00_33 s_140001550_33
 #define s_142721cc0_32 s_140001550_32
 #define s_142721cc0_33 s_140001550_33
+#define s_14271a3f0_39 s_1401da720_35
 
 struct s_142720c10_32 {
     uint8_t _pad_0x0[16];
@@ -134,12 +134,12 @@ extern uint8_t g_14ab76040[];
 extern uint8_t g_14ab76060[];
 extern uint8_t g_14ab76090[];
 
-void sub_1427202f0(void);
-void sub_142720300(void);
-void sub_142720390(void);
-void sub_142720420(void);
+int32_t sub_1427202f0(void);
+uint64_t sub_142720300(void);
+uint64_t sub_142720390(void);
+uint64_t sub_142720420(void);
 uint128_t sub_1427204b0(void);
-void sub_142720660(void);
+uint64_t sub_142720660(void);
 void sub_1427206f0(void);
 uint128_t sub_142720730(void);
 void sub_142720760(void);
@@ -147,7 +147,7 @@ void sub_1427207b0(void);
 int32_t sub_1427207f0(void);
 void sub_142720810(void);
 void sub_142720820(void);
-void sub_142720840(void);
+uint64_t sub_142720840(void);
 void sub_1427208d0(void);
 void sub_142720940(void);
 void sub_142720950(void);
@@ -157,7 +157,7 @@ void sub_142720a40(void);
 void sub_142720a90(void);
 void sub_142720ae0(void);
 void sub_142720b30(void);
-void sub_142720b80(void);
+uint64_t sub_142720b80(void);
 int32_t sub_142720c10(void);
 struct s_142720c90_16 *sub_142720c90(void *a1);
 void sub_142720e50(void);
@@ -173,21 +173,21 @@ void sub_1427210c0(void);
 void sub_142721100(void);
 void sub_142721140(void);
 void sub_142721160(void);
-void sub_142721540(void);
-void sub_142721570(void);
-void sub_142721600(void);
-void sub_142721690(void);
-void sub_1427217a0(void);
-void sub_1427218b0(void);
-void sub_1427219c0(void);
-void sub_142721a50(void);
-void sub_142721ae0(void);
+int32_t sub_142721540(void);
+uint64_t sub_142721570(void);
+uint64_t sub_142721600(void);
+uint64_t sub_142721690(void);
+uint64_t sub_1427217a0(void);
+uint64_t sub_1427218b0(void);
+uint64_t sub_1427219c0(void);
+uint64_t sub_142721a50(void);
+uint64_t sub_142721ae0(void);
 void sub_142721b70(void);
 void sub_142721b80(void);
-void sub_142721c00(void);
+uint64_t sub_142721c00(void);
 void sub_142721c90(void);
 void sub_142721cb0(void);
-void sub_142721cc0(void);
+uint64_t sub_142721cc0(void);
 
 #ifdef __cplusplus
 }

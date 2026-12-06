@@ -50,7 +50,7 @@ _Static_assert(sizeof(struct s_1439d0440_0) == 188, "");
 struct s_1439d0440_0;
 struct s_145b407c0_0;
 
-void sub_1439d03f0(void);
+struct s_1439d0440_0 *sub_1439d03f0(void);
 void sub_1439d0420(uint64_t a1, struct s_1439d0440_0 *a2);
 void sub_1439d0430(uint64_t a1, struct s_145b407c0_0 *a2);
 struct s_1439d0440_0 *sub_1439d0440(struct s_1439d0440_0 *a1);

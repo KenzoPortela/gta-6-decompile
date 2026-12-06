@@ -9,7 +9,7 @@ void *sub_14407c7c0(struct s_14407c7c0_0 *a1)
 
     while (a1 != NULL) {
         v1 = a1->f0x0_64;
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, v1 == 0 ? (uint64_t)"Item" : v1,   &v2);
+        sub_144fc2180(0, v1 == 0 ? (uint64_t)"Item" : v1,   &v2);
         if ((uint32_t)v2 == 0x45b9c415) {
             return (void *)a1;
         }

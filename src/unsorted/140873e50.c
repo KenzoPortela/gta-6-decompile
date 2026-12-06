@@ -31,13 +31,13 @@ void sub_140873e50(struct s_140873e50_0 *a1, struct s_140873e50_1 *a2)
     struct s_140873e50_33 *v4;
     struct s_140873e50_34 *v5;
     struct s_140873e50_35 *v6;
-    uint64_t v7, v18;
+    uint64_t v7, v19;
     float v8, v9, v12;
     uint128_t v10, v11, v13, v14;
     bool v15;
-    void *v16;
+    void *v16, *v18;
     int32_t v17;
-    struct s_140873e50_36 *v19;
+    struct s_140873e50_36 *v20;
     uint64_t local_5a0;
     uint8_t local_598[32];
     uint64_t local_570;
@@ -108,17 +108,18 @@ void sub_140873e50(struct s_140873e50_0 *a1, struct s_140873e50_1 *a2)
                             if (v17 < 1) {
                                 sub_144d9dab0(v16);
                             } else {
-                                v18 = 0;
+                                v18 = (void *)v5 + 440;
+                                v19 = 0;
                                 for (;;) {
-                                    v19 = *(ptr_u *)((void *)v5 + 440 + ((uint32_t)*(uint16_u *)((void *)v5 + (v18 << 1) + 732) << 4) + 8);
-                                    if (v19 != NULL && v19->f0x10_32 == 57) break;
-                                    v18 = v18 + 1;
-                                    if ((uint64_t)v17 == v18) {
+                                    v20 = *(ptr_u *)(v18 + ((uint32_t)*(uint16_u *)((void *)v5 + (v19 << 1) + 732) << 4) + 8);
+                                    if (v20 != NULL && v20->f0x10_32 == 57) break;
+                                    v19 = v19 + 1;
+                                    if ((uint64_t)v17 == v19) {
                                         sub_144d9dab0(v16);
                                         goto L_b36;
                                     }
                                 }
-                                if (v19->f0xa0_f32 > 1.0f) {
+                                if (v20->f0xa0_f32 > 1.0f) {
                                     sub_144d9dab0(v16);
                                     v4->f0x234_8 = v4->f0x234_8 & 0xdf;
                                     a1->f0x14_16 = 0;

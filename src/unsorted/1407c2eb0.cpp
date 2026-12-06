@@ -17,10 +17,10 @@ struct s_1407c2eb0_1 *class_1466803a0::sub_1407c2eb0(struct s_1407c2eb0_1 *a2, f
         v2 = this->f0x60_32;
         v3 = ((char *)((void *)this)) + 112;
         v4 = this->f0xa0_f32 - a3;
-        if (__builtin_expect(!!(!(0.004166667f >= f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v4) ^ u128(0x8000000080000000, 0x8000000080000000))), v4))), 0)) {
+        if (!(0.004166667f >= f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v4) ^ u128(0x8000000080000000, 0x8000000080000000))), v4))) {
             this->f0xa0_f32 = a3;
             this->f0xb0_32 = v2;
-            if ((uint8_t)VCALL(v1, 3)(v1, this, v3, 0.004166667f)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 3))(v1, this, v3, 0.004166667f)   == 0) {
                 a2->f0x0_8 = 0;
                 a2->f0x8_8 = 0;
             } else {

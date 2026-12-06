@@ -49,6 +49,6 @@ void sub_14010e5f0(struct class_1465a04e0 *a1, void *a2, uint8_t a3)
     v6 = (void *)a1->f0x498_64;
     a1->f0x4a0_16 = v5 + 1;
     *(uint8_t *)(v6 + (uint16_t)v5) = ((a3 ^ 1) << 5) | 0x5d;
-    sub_144ed3810(local_48);
+    ((void (*)(FD_ANYARGS))sub_144ed3810)(local_48, __noarg);
     return;
 }

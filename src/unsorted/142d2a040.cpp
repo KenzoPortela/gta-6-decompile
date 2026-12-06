@@ -16,7 +16,7 @@ void class_14636b960::vf53(struct s_142d1ffc0_1 *a2)
     struct s_145302dc0_1 *v2;
     uint64_t local_18;
 
-    v1 = (struct s_144fc0710_0 *)sub_143c99890(((struct s_1415059c0_0 *)(a2->f0x30_64)));
+    v1 = (struct s_144fc0710_0 *)sub_143c99890(a2->f0x30_64);
     if (v1 == NULL) {
         return;
     }

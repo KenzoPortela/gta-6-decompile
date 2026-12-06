@@ -8,7 +8,7 @@ extern uint64_t g_14aa4d638;
 extern uint32_t g_14aa4d640;
 extern uint32_t g_14aa4d64c;
 
-void sub_145eb2ef0(void);
+uint64_t sub_145eb2ef0(void);
 
 #ifdef __cplusplus
 }

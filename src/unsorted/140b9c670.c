@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/140b9c670.h"
 #include "unsorted/140001000.h"
-#include "unsorted/14036afc0.h"
 #include "unsorted/1404f7c50.h"
+#include "unsorted/140521ee0.h"
 #include "unsorted/1408fcdf0.h"
 #include "unsorted/1408fd640.h"
 #include "unsorted/140b9c7f0.h"
@@ -15,7 +15,7 @@
 #include "unsorted/145416880.h"
 #include "unsorted/1456f42e0.h"
 
-void sub_140b9c670(struct s_140b9c700_0 *a1, struct s_1408fda20_1 *a2, struct s_140b9c700_3 *a3, uint8_t a4, uint8_t a5)
+uint64_t sub_140b9c670(struct s_140b9c700_0 *a1, struct s_1408fda20_1 *a2, struct s_140b9c700_3 *a3, uint8_t a4, uint8_t a5)
 {
     uint8_t v1;
     uint8_t local_c8[152];
@@ -25,8 +25,7 @@ void sub_140b9c670(struct s_140b9c700_0 *a1, struct s_1408fda20_1 *a2, struct s_
     if ((uint8_t)sub_140b9c700(a1, local_c8, a2, a3, 1) == 0) {
         sub_140b9c7f0(a1, local_c8, a2, 1);
     }
-    sub_140b9df80(a1, a2, local_c8, a3, a4, v1);
-    return;
+    return sub_140b9df80(a1, a2, local_c8, a3, a4, v1);
 }
 
 int32_t sub_140b9c700(struct s_140b9c700_0 *a1, struct s_140b9c700_1 *a2, struct s_1408fda20_1 *a3, struct s_140b9c700_3 *a4, uint8_t a5)

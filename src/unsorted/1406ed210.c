@@ -67,11 +67,12 @@ void sub_1406ed210(struct s_1406ed210_0 *a1)
 void sub_1406ed3b0(struct s_1406ed3b0_0 *a1, struct s_1406ed3b0_1 *a2, struct s_1406ed3b0_2 *a3, uint32_t a4)
 {
     int16_t v1;
-    uint32_t v2, v5, v6, v7, v8, v12;
-    uint64_t v3, v11, v13, v15;
-    uint16_t v4, v9, v16, v17;
-    int32_t v10;
-    void *v14;
+    uint32_t v2, v5, v6, v8, v9, v13;
+    uint64_t v3, v12, v14, v16;
+    uint16_t v4, v10, v17, v18;
+    uint8_t v7;
+    int32_t v11;
+    void *v15;
     uint32_t local_4c;
     uint64_t local_48;
 
@@ -98,52 +99,53 @@ void sub_1406ed3b0(struct s_1406ed3b0_0 *a1, struct s_1406ed3b0_1 *a2, struct s_
         v5 = ((uint32_t)(a3->f0x58_64 != 0) << 8) | a4 | 8;
     }
     v6 = (a3->f0x2c_8 & 0x1c) == 0 ? v5 : v5 | 0x200;
-    v7 = v4;
-    v8 = 0;
+    v7 = !((v6 >> 9) & 1) ^ 5;
+    v8 = v4;
+    v9 = 0;
     for (;;) {
-        v9 = a1->f0x30_16;
-        v10 = v7 < 320 ? v7 : 320;
-        a1->f0x30_16 = v9 + 1;
+        v10 = a1->f0x30_16;
+        v11 = v8 < 320 ? v8 : 320;
+        a1->f0x30_16 = v10 + 1;
         if (a2->f0x30_8 != 1) {
-            v11 = 0;
             v12 = 0;
+            v13 = 0;
         } else {
-            v11 = ((uint64_t)v8 << 2) + *(uint64_u *)((void *)a2 + ((uint32_t)(a2->f0x80_64 != (uint64_t)a3) << 6) + 104);
-            v12 = (int16_t)a2->f0xf0_16;
+            v12 = ((uint64_t)v9 << 2) + *(uint64_u *)((void *)a2 + ((uint32_t)(a2->f0x80_64 != (uint64_t)a3) << 6) + 104);
+            v13 = (int16_t)a2->f0xf0_16;
         }
-        v13 = (uint64_t)v9 * 112;
-        v14 = (void *)g_14753ece0 + v13;
-        v15 = *(uint64_u *)&g_14765b170;
-        *(ptr_u *)v14 = (void *)sub_1423e00f0;
-        *(uint32_u *)(g_14753ece8 + v13) = 0;
-        *(uint8_t *)(g_14753ecec + v13) = !((v6 >> 9) & 1) ^ 5;
-        *(uint8_t *)(g_14753eced + v13) = 16;
-        *(uint8_t *)(g_14753eceb + v13) = 1;
-        *(uint64_u *)(g_14753ed00 + v13) = v11;
-        *(uint32_u *)(g_14753ed08 + v13) = v12;
-        *(uint64_u *)(g_14753ed10 + v13) = a1->f0x0_64;
-        *(uint64_u *)(g_14753ed18 + v13) = a1->f0x8_64;
-        *(ptr_u *)(g_14753ed20 + v13) = a3;
-        *(uint64_u *)(g_14753ed28 + v13) = v3;
-        *(uint32_u *)(g_14753ed30 + v13) = v6;
-        *(uint32_u *)(g_14753ed38 + v13) = v2;
-        *(uint32_u *)(g_14753ed40 + v13) = v10;
-        *(uint32_u *)(g_14753ed48 + v13) = v8;
-        if (v15 != 0) {
-            sub_1455af960(v14, v6);
+        v14 = (uint64_t)v10 * 112;
+        v15 = (void *)g_14753ece0 + v14;
+        v16 = *(uint64_u *)&g_14765b170;
+        *(ptr_u *)v15 = (void *)sub_1423e00f0;
+        *(uint32_u *)(g_14753ece8 + v14) = 0;
+        *(uint8_t *)(g_14753ecec + v14) = v7;
+        *(uint8_t *)(g_14753eced + v14) = 16;
+        *(uint8_t *)(g_14753eceb + v14) = 1;
+        *(uint64_u *)(g_14753ed00 + v14) = v12;
+        *(uint32_u *)(g_14753ed08 + v14) = v13;
+        *(uint64_u *)(g_14753ed10 + v14) = a1->f0x0_64;
+        *(uint64_u *)(g_14753ed18 + v14) = a1->f0x8_64;
+        *(ptr_u *)(g_14753ed20 + v14) = a3;
+        *(uint64_u *)(g_14753ed28 + v14) = v3;
+        *(uint32_u *)(g_14753ed30 + v14) = v6;
+        *(uint32_u *)(g_14753ed38 + v14) = v2;
+        *(uint32_u *)(g_14753ed40 + v14) = v11;
+        *(uint32_u *)(g_14753ed48 + v14) = v9;
+        if (v16 != 0) {
+            sub_1455af960(v15, v6);
         }
-        if ((int32_t)v7 > v10) {
-            v7 = v7 - v10;
-            v8 = v8 + v10;
+        if ((int32_t)v8 > v11) {
+            v8 = v8 - v11;
+            v9 = v9 + v11;
         } else {
             break;
         }
     }
-    v16 = a1->f0x32_16;
-    v17 = a1->f0x30_32 - v16;
-    if (((a1->f0x34_8 & 1) == 0 ? (uint32_t)200 : 50) <= v17) {
-        sub_1452718b0(g_14753ece0 + (uint64_t)v16 * 112, v17, 112);
-        a1->f0x32_16 = a1->f0x32_16 + v17;
+    v17 = a1->f0x32_16;
+    v18 = a1->f0x30_32 - v17;
+    if (((a1->f0x34_8 & 1) == 0 ? (uint32_t)200 : 50) <= v18) {
+        sub_1452718b0(g_14753ece0 + (uint64_t)v17 * 112, v18, 112);
+        a1->f0x32_16 = a1->f0x32_16 + v18;
         a1->f0x34_8 = a1->f0x34_8 & 0xfe;
     }
     return;

@@ -43,7 +43,7 @@ struct s_142a752d0_1;
 
 extern uint32_t g_14999a944;
 
-void sub_142a752d0(struct s_142a752d0_0 *a1, struct s_142a752d0_1 *a2);
+uint64_t sub_142a752d0(struct s_142a752d0_0 *a1, struct s_142a752d0_1 *a2);
 
 #ifdef __cplusplus
 }

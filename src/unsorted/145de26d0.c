@@ -6,7 +6,7 @@
 #include "unsorted/14409e900.h"
 #include "unsorted/1440a3f10.h"
 
-void sub_145de26d0(void)
+uint64_t sub_145de26d0(void)
 {
-    sub_14180f4c0(&g_1499a75f0, 31, sub_1440a3f10, sub_140004380); return;
+    return sub_14180f4c0(&g_1499a75f0, 31, sub_1440a3f10, sub_140004380);
 }

@@ -68,7 +68,7 @@ struct s_141139ef0_0;
 struct s_141139ef0_0;
 
 void sub_141139ef0(struct s_141139ef0_0 *a1);
-int32_t sub_14113a3d0(struct s_14113a3d0_0 *a1);
+void sub_14113a3d0(struct s_14113a3d0_0 *a1);
 int8_t sub_14113a3e0(struct s_14113a3e0_0 *a1);
 int8_t sub_14113a4b0(struct s_14113a4b0_0 *a1);
 void sub_14113a610(struct s_14113a610_0 *a1, void *a2);

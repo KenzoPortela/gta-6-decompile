@@ -3,7 +3,7 @@
 #include "unsorted/1455acd00.h"
 #include "unsorted/14014ede0.h"
 
-int32_t sub_1455acd00(struct s_1455acd00_0 *a1)
+void sub_1455acd00(struct s_1455acd00_0 *a1)
 {
     uint64_t v1;
     void *v2;
@@ -20,5 +20,5 @@ int32_t sub_1455acd00(struct s_1455acd00_0 *a1)
         v1 = v1 + 1;
         v2 = v2 + 32;
     } while (v1 != 63);
-    return 0;
+    return;
 }

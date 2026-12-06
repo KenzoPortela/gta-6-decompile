@@ -14,12 +14,12 @@ struct s_1458136e0_0 *sub_1458136e0(struct s_1458136e0_0 *a1)
     a1->f0xa0_32 = 0;
     a1->f0xa4_8 = 0;
     *(v256_u *)a1 = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)a1)) + 32) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)a1)) + 64) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)a1)) + 96) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)a1 + 32) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)a1 + 64) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)a1 + 96) = v256(0, 0, 0, 0);
     a1->f0x80_32 = 0;
-    sub_141c88fe0(((struct class_14639fcd0 *)(((char *)((void *)a1)) + 168)));
-    *(uint128_u *)(((char *)((void *)a1)) + 192) = 0;
+    sub_141c88fe0((void *)a1 + 168);
+    *(uint128_u *)((void *)a1 + 192) = 0;
     ((struct class_146187a80 *)((struct class_146187a80 *)((uint64_t)a1 + 208)))->ctor();
     ((struct class_146187a80 *)((struct class_146187a80 *)((uint64_t)a1 + 256)))->ctor();
     ((struct class_146187a80 *)((struct class_146187a80 *)((uint64_t)a1 + 304)))->ctor();
@@ -29,9 +29,9 @@ struct s_1458136e0_0 *sub_1458136e0(struct s_1458136e0_0 *a1)
     ((struct class_146187a80 *)((struct class_146187a80 *)((uint64_t)a1 + 496)))->ctor();
     ((struct class_146187a80 *)((struct class_146187a80 *)((uint64_t)a1 + 544)))->ctor();
     ((struct class_146187a80 *)((struct class_146187a80 *)((uint64_t)a1 + 592)))->ctor();
-    *(v256_u *)(((char *)((void *)a1)) + 640) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)a1)) + 653) = v256(0, 0, 0, 0);
-    sub_141a5e1c0(((struct s_140003340_34 *)(((char *)((void *)a1)) + 688)));
-    memset(((char *)((void *)a1)) + 1056, 0, 972);
+    *(v256_u *)((void *)a1 + 640) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)a1 + 653) = v256(0, 0, 0, 0);
+    sub_141a5e1c0((void *)a1 + 688);
+    memset((void *)a1 + 1056, 0, 972);
     return a1;
 }

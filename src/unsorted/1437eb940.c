@@ -12,7 +12,7 @@ void sub_1437eb940(struct s_1437eb940_0 *a1, uint64_t a2)
 {
     void *v1, *v3, *v8, *v13, *v16;
     int32_t v2, v14, v15;
-    uint64_t v4, v9, v12, v18;
+    uint64_t v4, v9, v12, v18, v19;
     struct s_1437eb940_32 *v5;
     uint8_t v6;
     uint32_t v7, v10, v11;
@@ -91,11 +91,12 @@ void sub_1437eb940(struct s_1437eb940_0 *a1, uint64_t a2)
     } while (v5 != NULL);
     sub_144d9dab0(v1);
     if (v7 != 0) {
-        v18 = 0;
+        v18 = (uint64_t)v7 << 2;
+        v19 = 0;
         do {
-            sub_14178ee90(a1, *(uint32_u *)(v8 + v18), 1);
-            v18 = v18 + 4;
-        } while ((uint64_t)v7 << 2 != v18);
+            sub_14178ee90(a1, *(uint32_u *)(v8 + v19), 1);
+            v19 = v19 + 4;
+        } while (v18 != v19);
     }
     if (v8 == NULL) {
         return;

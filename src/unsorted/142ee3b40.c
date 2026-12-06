@@ -24,21 +24,22 @@ int8_t sub_142ee3b40(struct s_142ebe5c0_0 *a1)
 
 int32_t sub_142ee3b50(void *a1, uint16_t a2, uint32_t a3)
 {
-    uint64_t v1, v3;
-    uint32_t v2, v4;
+    uint64_t v1, v2, v4;
+    uint32_t v3, v5;
 
     if (a2 == 0) {
         return 0;
     }
-    v1 = 0;
+    v1 = (uint32_t)a2 << 3;
     v2 = 0;
+    v3 = 0;
     do {
-        v3 = v1 + 8;
-        v4 = v2 + (*(uint32_u *)(*(uint64_u *)(a1 + v1) + 64) == a3);
-        v1 = v3;
+        v4 = v2 + 8;
+        v5 = v3 + (*(uint32_u *)(*(uint64_u *)(a1 + v2) + 64) == a3);
         v2 = v4;
-    } while ((uint32_t)a2 << 3 != v1);
-    return v4;
+        v3 = v5;
+    } while (v1 != v2);
+    return v5;
 }
 
 int32_t sub_142ee3b80(struct s_1408f7ec0_3 *a1, uint32_t a2)
@@ -48,22 +49,23 @@ int32_t sub_142ee3b80(struct s_1408f7ec0_3 *a1, uint32_t a2)
 
 uint64_t sub_142ee3bb0(void *a1, uint16_t a2, uint32_t a3)
 {
-    uint64_t v1, v2;
-    struct s_142ee3bb0_32 *v3;
+    uint64_t v1, v2, v3;
+    struct s_142ee3bb0_32 *v4;
 
     if (a2 == 0) {
         return 0;
     }
-    v1 = 0;
+    v1 = (uint32_t)a2 << 3;
     v2 = 0;
+    v3 = 0;
     do {
-        v3 = *(ptr_u *)(a1 + v1);
-        if (v3->f0x40_32 == a3) {
-            v2 = v2 + v3->f0x18_64;
+        v4 = *(ptr_u *)(a1 + v2);
+        if (v4->f0x40_32 == a3) {
+            v3 = v3 + v4->f0x18_64;
         }
-        v1 = v1 + 8;
-    } while ((uint32_t)a2 << 3 != v1);
-    return v2;
+        v2 = v2 + 8;
+    } while (v1 != v2);
+    return v3;
 }
 
 int32_t sub_142ee3be0(void *a1, uint32_t a2)
@@ -139,20 +141,21 @@ int8_t sub_142ee3d00(struct s_142ee3d00_0 *a1, uint32_t a2)
 
 void *sub_142ee3d40(void *a1, uint16_t a2, uint32_t a3)
 {
-    uint64_t v1;
-    struct s_142ee3d40_32 *v2;
-    void *v3;
+    uint64_t v1, v2;
+    struct s_142ee3d40_32 *v3;
+    void *v4;
 
     if (a2 != 0) {
-        v1 = 0;
+        v1 = (uint32_t)a2 << 3;
+        v2 = 0;
         do {
-            v2 = *(ptr_u *)(a1 + v1);
-            v3 = (void *)v2->f0x38_64;
-            if (*(uint32_u *)(v3 == NULL ? (uint64_t)&g_14671a1d0 : (uint64_t)v3 + 8) == a3) {
-                return (void *)v2;
+            v3 = *(ptr_u *)(a1 + v2);
+            v4 = (void *)v3->f0x38_64;
+            if (*(uint32_u *)(v4 == NULL ? (uint64_t)&g_14671a1d0 : (uint64_t)v4 + 8) == a3) {
+                return (void *)v3;
             }
-            v1 = v1 + 8;
-        } while ((uint32_t)a2 << 3 != v1);
+            v2 = v2 + 8;
+        } while (v1 != v2);
     }
     return NULL;
 }

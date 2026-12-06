@@ -2,9 +2,9 @@
 #include "imports.h"
 #include "unsorted/140b44c90.h"
 
-void sub_140b44c90(void *a1, void *a2)
+int32_t sub_140b44c90(void *a1, void *a2)
 {
-    sub_140b44cb0(*(uint64_u *)(*(uint64_u *)a1 + 48), *(uint64_u *)(*(uint64_u *)a2 + 48)); return;
+    return sub_140b44cb0(*(uint64_u *)(*(uint64_u *)a1 + 48), *(uint64_u *)(*(uint64_u *)a2 + 48));
 }
 
 int32_t sub_140b44cb0(uint64_t a1, uint64_t a2)

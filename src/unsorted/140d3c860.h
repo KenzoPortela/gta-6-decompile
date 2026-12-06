@@ -78,9 +78,9 @@ struct s_140d3ca00_0;
 extern const uint8_t g_146545c90[];
 
 uint64_t sub_140d3c860(void *a1, uint64_t a2, uint32_t a3, struct class_146545c90 *a4);
-void sub_140d3c990(struct s_140d3c990_0 *a1, uint64_t a2, struct s_140d3c990_2 *a3);
+uint64_t sub_140d3c990(struct s_140d3c990_0 *a1, uint64_t a2, struct s_140d3c990_2 *a3);
 void sub_140d3ca00(struct s_140d3ca00_0 *a1, uint64_t a2);
-uint128_t sub_140d3cc40(void *a1);
+void sub_140d3cc40(void *a1);
 
 #ifdef __cplusplus
 }

@@ -10,10 +10,10 @@
 #include "unsorted/144d0abc0.h"
 #include "unsorted/145282af0.h"
 
-void sub_144d177d0(struct s_144d177d0_0 *a1, uint32_t a2, void *a3)
+uint64_t sub_144d177d0(struct s_144d177d0_0 *a1, uint32_t a2, void *a3)
 {
     struct s_144d177d0_32 *v1;
-    uint64_t v2, v3;
+    uint64_t v2, v3, v5;
     uint32_t v4;
     uint8_t local_61;
     uint64_t local_60;
@@ -30,12 +30,12 @@ void sub_144d177d0(struct s_144d177d0_0 *a1, uint32_t a2, void *a3)
         *(uint32_u *)(v3 - 8) = a2;
     }
     v4 = local_58;
-    if ((v4 & 0x1e) >= 10) {
-        if ((v4 >> 9) & 1) {
-            sub_141a1bbd0(&local_58);
-        } else {
-            sub_145282af0(&local_58);
-        }
+    if ((v4 & 0x1e) < 10) {
+        v5 = v4;
+    } else if ((v4 >> 9) & 1) {
+        sub_141a1bbd0(&local_58,   &v5);
+    } else {
+        v5 = sub_145282af0(&local_58);
     }
-    return;
+    return v5;
 }

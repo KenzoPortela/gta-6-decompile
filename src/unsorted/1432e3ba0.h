@@ -15,6 +15,7 @@ struct s_1432e3ba0_32 {
 _Static_assert(sizeof(struct s_1432e3ba0_32) == 64, "");
 
 struct class_1463df7f0;
+struct class_1463df840;
 
 extern uint64_t g_148fe1168;
 

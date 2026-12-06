@@ -12,16 +12,13 @@ uint64_t sub_14515da50(struct s_14515dac0_0 *a1, struct s_14515da80_0 *a2)
     return sub_14515da80(a2, (void *)a1 + 64);
 }
 
-float sub_14515da80(struct s_14515da80_0 *a1, struct s_14515da80_1 *a2)
+void sub_14515da80(struct s_14515da80_0 *a1, struct s_14515da80_1 *a2)
 {
-    float v1;
-
     *(uint128_u *)a1 = v_fadd32x4(*(uint128_u *)a1, *(uint128_u *)a2);
     a1->f0x10_64 = v_fadd32x4((uint128_t)a1->f0x10_64, (uint128_t)a2->f0x10_64);
-    v1 = a1->f0x18_f32 + a2->f0x18_f32;
-    a1->f0x18_f32 = v1;
+    a1->f0x18_f32 = a1->f0x18_f32 + a2->f0x18_f32;
     a1->f0x1c_8 = a1->f0x1c_8 | a2->f0x1c_8;
-    return v1;
+    return;
 }
 
 int32_t sub_14515dac0(struct s_14515dac0_0 *a1, struct s_14515dac0_1 *a2)

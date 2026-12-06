@@ -33,12 +33,12 @@ void sub_1442d6d60(struct s_1442d6d60_0 *a1)
     struct s_1442d6d60_32 *v1;
     struct s_1442d6d60_33 *v2;
     struct s_1442d6d60_34 *v3;
-    uint32_t v4, v8;
+    uint32_t v4, v9;
     void *v5;
-    uint64_t v6, v11;
-    struct s_1442d6d60_35 *v7;
-    struct s_1442d6d60_36 *v9;
-    struct s_1442d6d60_37 *v10;
+    uint64_t v6, v7, v12;
+    struct s_1442d6d60_35 *v8;
+    struct s_1442d6d60_36 *v10;
+    struct s_1442d6d60_37 *v11;
     uint8_t local_b8[16];
     uint128_t local_a8;
     uint8_t local_98[104];
@@ -54,29 +54,30 @@ void sub_1442d6d60(struct s_1442d6d60_0 *a1)
         v4 = v3->f0xc_32;
         if (v4 == 0) goto continue_b7;
         v5 = (void *)v3->f0x10_64;
-        v6 = 0;
+        v6 = (uint64_t)v4 << 3;
+        v7 = 0;
         do {
-            v7 = *(ptr_u *)(v5 + v6);
-            if (v7 == NULL) goto continue_b6;
-            if ((uint8_t)VCALL(v7, 0)(v7, 0x8d3c5cab)   == 0) goto continue_b6;
-            if (v2 == NULL || v7->f0x34_32 == 0x8451f94f) {
+            v8 = *(ptr_u *)(v5 + v7);
+            if (v8 == NULL) goto continue_b6;
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0x8d3c5cab)   == 0) goto continue_b6;
+            if (v2 == NULL || v8->f0x34_32 == 0x8451f94f) {
                 return;
             }
-            v8 = v2->f0x9c_32;
-            v9 = (struct s_1442d6d60_36 *)sub_1450ed6c0(v8);
-            v10 = (struct s_1442d6d60_37 *)sub_144e63d10(v8);
-            if (((v9 == NULL) | (v10 == NULL)) != 0 || v9->f0x14c_8 == 0) {
+            v9 = v2->f0x9c_32;
+            v10 = (struct s_1442d6d60_36 *)sub_1450ed6c0(v9);
+            v11 = (struct s_1442d6d60_37 *)sub_144e63d10(v9);
+            if (((v10 == NULL) | (v11 == NULL)) != 0 || v10->f0x14c_8 == 0) {
                 return;
             }
-            v11 = v10->f0x680_64;
+            v12 = v11->f0x680_64;
             local_a8 = u128(0x3f800000, 0x0);
             sub_140d61370(local_b8, v2);
-            sub_1452790b0(local_98, v10, v10->f0x688_64, local_b8, &local_a8, v11, 0, 0);
-            sub_1412367c0(v10, 0, local_98);
+            sub_1452790b0(local_98, v11, v11->f0x688_64, local_b8, &local_a8, v12, 0, 0);
+            sub_1412367c0(v11, 0, local_98);
             return;
         continue_b6:
-            v6 = v6 + 8;
-        } while ((uint64_t)v4 << 3 != v6);
+            v7 = v7 + 8;
+        } while (v6 != v7);
     continue_b7:
         v3 = (struct s_1442d6d60_34 *)v3->f0x28_64;
     } while (v3 != NULL);

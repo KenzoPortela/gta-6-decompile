@@ -29,8 +29,8 @@ struct s_143df92e0_0;
 struct s_143df93d0_0;
 
 int8_t sub_143df92b0(struct s_143df92b0_0 *a1, struct s_143df92b0_1 *a2);
-void sub_143df92e0(struct s_143df92e0_0 *a1);
-void sub_143df93d0(struct s_143df93d0_0 *a1);
+int8_t sub_143df92e0(struct s_143df92e0_0 *a1);
+int8_t sub_143df93d0(struct s_143df93d0_0 *a1);
 
 #ifdef __cplusplus
 }

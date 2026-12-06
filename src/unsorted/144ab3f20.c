@@ -9,7 +9,7 @@
 #include "unsorted/141fbbac0.h"
 #include "unsorted/144ef36c0.h"
 
-uint64_t sub_144ab3f20(struct s_144ab3f20_0 *a1, struct s_144ab3f20_1 *a2, uint32_t a3)
+void sub_144ab3f20(struct s_144ab3f20_0 *a1, struct s_144ab3f20_1 *a2, uint32_t a3)
 {
     uint64_t v1, v2, v3, v4;
     struct s_144ab3f20_32 *v5;
@@ -46,5 +46,5 @@ uint64_t sub_144ab3f20(struct s_144ab3f20_0 *a1, struct s_144ab3f20_1 *a2, uint3
     a1->f0x4_32 = (uint32_t)(v3 >> 32);
     a1->f0x8_32 = v4;
     a1->f0xc_32 = (uint32_t)(v4 >> 32);
-    return v3 >> 32;
+    return;
 }

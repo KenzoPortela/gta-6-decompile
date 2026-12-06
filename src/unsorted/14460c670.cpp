@@ -6,10 +6,10 @@
 #include "unsorted/14460c610.h"
 #include "unsorted/144ed2680.h"
 
-void class_146643bb0::vf4()
+int8_t class_146643bb0::vf4()
 {
     struct s_14421cd90_0 *v1;
 
     v1 = (struct s_14421cd90_0 *)sub_144ed2680();
-    sub_14421cd90(v1, this->f0x10_32); return;
+    return sub_14421cd90(v1, this->f0x10_32);
 }

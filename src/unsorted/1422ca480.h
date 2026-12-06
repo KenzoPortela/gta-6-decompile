@@ -15,6 +15,7 @@ struct class_14619e088;
 struct class_14619e098;
 struct class_14619e0a8;
 struct class_14619e0b8;
+struct class_14630f060;
 struct s_1404f4210_37;
 struct s_1404f4210_37;
 

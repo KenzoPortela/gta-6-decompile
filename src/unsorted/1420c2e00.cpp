@@ -10,7 +10,7 @@
 #include "unsorted/144db7a60.h"
 #include "unsorted/144dd7160.h"
 
-void class_1465c8750::vf4()
+uint64_t class_1465c8750::vf4()
 {
     struct s_144db7a60_0 *v1;
     struct s_1420c2e00_32 *v2;
@@ -20,11 +20,12 @@ void class_1465c8750::vf4()
     v1 = (struct s_144db7a60_0 *)this->f0x10_64;
     v2 = (struct s_1420c2e00_32 *)sub_144db7a60(v1);
     if (v2 != NULL) {
-        if (sub_144dd7540(v2->f0x9c_32) != 0) {
+        v2 = (struct s_1420c2e00_32 *)sub_144dd7540(v2->f0x9c_32);
+        if (v2 != NULL) {
             local_20 = 0;
-            local_28 = ((uint64_t)(sub_140bdcb00(this, ((uint64_t)(sub_1412b5c90)), 0, &local_20)));
-            sub_140bdcb10(v1, &local_28);
+            local_28 = sub_140bdcb00(this, sub_1412b5c90, 0, &local_20);
+            v2 = (struct s_1420c2e00_32 *)sub_140bdcb10(v1, &local_28);
         }
     }
-    return;
+    return (uint64_t)v2;
 }

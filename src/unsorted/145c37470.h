@@ -111,12 +111,12 @@ extern uint32_t g_149188b0c;
 
 void sub_145c37470(void);
 int32_t sub_145c374c0(void);
-int32_t sub_145c37540(void);
+void sub_145c37540(void);
 struct s_145c375c0_0 *sub_145c375c0(struct s_145c375c0_0 *a1);
 void sub_145c37660(void);
 void sub_145c37770(void);
-int32_t sub_145c37820(void);
-int32_t sub_145c37980(void);
+void sub_145c37820(void);
+void sub_145c37980(void);
 
 #ifdef __cplusplus
 }

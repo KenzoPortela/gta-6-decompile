@@ -12,7 +12,7 @@ float class_146372060::vf1(void *a2)
     uint16_t v6;
     uint128_t local_48;
 
-    if (__builtin_expect(!!(this->f0x10_16 == 0), 0)) {
+    if (this->f0x10_16 == 0) {
         v1 = 0;
     } else {
         v2 = 0;

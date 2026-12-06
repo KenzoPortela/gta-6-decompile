@@ -9,7 +9,7 @@
 void *sub_141182b20(struct s_141182b20_0 *a1)
 {
     void *v1, *v3;
-    uint32_t v2, v4;
+    uint32_t v2, v4, v12;
     uint64_t v5, v6, v7, v8, v9, v10, v11;
 
     v1 = *(ptr_u *)&g_14ab83ed0;
@@ -28,8 +28,7 @@ void *sub_141182b20(struct s_141182b20_0 *a1)
             v6 = *(uint32_u *)(v1 + (uint64_t)v4 * 592);
         }
         v7 = (v5 << 32) | v2;
-        v8 = *(uint64_u *)&g_14ab83ef8;
-        *(uint64_u *)&g_14ab83ef8 = v7 == v8 ? (v6 << 32) | v5 : v8;
+        v8 = atomic_cas64((uint64_t)&g_14ab83ef8, v7, (v6 << 32) | v5);
         if (v7 == v8) {
             if (v1 == NULL) {
                 v3 = NULL;
@@ -66,7 +65,7 @@ void *sub_141182b20(struct s_141182b20_0 *a1)
                 }
             }
             v11 = *(uint64_u *)&g_14ab83ed8 + ((uint64_t)(v2 >> 5) << 2);
-            *(uint32_u *)v11 = *(uint32_u *)v11 | ((uint32_t)1 << ((uint8_t)v2 & 0x1f));
+            v12 = atomic_or32(v11, (uint32_t)1 << ((uint8_t)v2 & 0x1f));
             return v3;
         }
     }

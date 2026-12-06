@@ -8,24 +8,25 @@
 #include "unsorted/1453cf7f0.h"
 #include "unsorted/145647140.h"
 
-void class_1465e29a0::vf14(struct s_1407b2970_1 *a2, uint32_t a3, void *a4)
+uint64_t class_1465e29a0::vf14(struct s_1407b2970_1 *a2, uint32_t a3, void *a4)
 {
-    int16_t v1;
-    uint32_t v2, v3;
+    uint64_t v1;
+    uint32_t v2, v3, v4;
 
-    v1 = (uint16_t)sub_14536c1f0(((void *)(*(uint64_u *)(a2->f0x3b30_64 + 16))));
-    if (v1 != 1) {
-        v2 = 0;
+    v1 = sub_14536c1f0(((void *)(*(uint64_u *)(a2->f0x3b30_64 + 16))));
+    v2 = (int32_t)(int16_t)v1 - 1;
+    if ((uint16_t)v1 != 1) {
+        v3 = 0;
         do {
-            sub_1407b29c0(this, v2, a3, a4);
-            v3 = v2 + 1;
-            v2 = v3;
-        } while ((uint32_t)((int32_t)v1 - 1) != v2);
+            v1 = sub_1407b29c0(this, v3, a3, a4);
+            v4 = v3 + 1;
+            v3 = v4;
+        } while (v2 != v3);
     }
-    return;
+    return v1;
 }
 
-void sub_1407b29c0(struct class_1465e29a0 *a1, uint32_t a2, uint32_t a3, void *a4)
+uint64_t sub_1407b29c0(struct class_1465e29a0 *a1, uint32_t a2, uint32_t a3, void *a4)
 {
     uint64_t rbp;
     uint64_t r15;
@@ -84,6 +85,5 @@ void sub_1407b29c0(struct class_1465e29a0 *a1, uint32_t a2, uint32_t a3, void *a
         *(uint64_u *)(v4 - 8) = v3;
         *(uint32_u *)(v4 - 16) = v9;
     }
-    sub_1453cf7f0(v6, a2, v1, a4, __unset(stack_28), __unset(stack_30));
-    return;
+    return sub_1453cf7f0(v6, a2, v1, a4, __unset(stack_28), __unset(stack_30));
 }

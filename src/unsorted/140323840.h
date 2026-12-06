@@ -6,7 +6,7 @@ extern "C" {
 
 extern uint8_t g_147b95940[];
 
-float sub_140323840(void *a1, uint32_t a2);
+void sub_140323840(void *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

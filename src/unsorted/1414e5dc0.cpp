@@ -9,13 +9,13 @@ int8_t class_1463e3180::vf4()
     return 1;
 }
 
-float sub_1414e5dd0(struct class_1463e3180 *a1)
+void sub_1414e5dd0(struct class_1463e3180 *a1)
 {
     uint128_t xmm3;
-    uint32_t v1, v18;
-    float v2, v3, v4, v5, v6, v7, v8, v9, v11;
+    uint32_t v1, v17;
+    float v2, v3, v4, v5, v6, v7, v8, v9;
     uint128_t v10;
-    int32_t v12, v13, v14, v15, v16, v17;
+    int32_t v11, v12, v13, v14, v15, v16;
     uint32_t local_3c;
 
     sub_140019da0(*(uint32_u *)(a1->f0x10_64 + 12), &local_3c);
@@ -55,15 +55,14 @@ float sub_1414e5dd0(struct class_1463e3180 *a1)
     } else {
         v10 = powf(f32_fma(v8, 0.003717127f, 0.052132703f), 2.4f);
     }
-    v11 = f32_fma(255.0f, as_f32((uint32_t)v10), 0.5f);
-    v12 = f32_to_i32_trunc(f32_fma(255.0f, v4, 0.5f));
-    v13 = f32_to_i32_trunc(f32_fma(255.0f, v7, 0.5f));
-    v14 = f32_to_i32_trunc(v11);
+    v11 = f32_to_i32_trunc(f32_fma(255.0f, v4, 0.5f));
+    v12 = f32_to_i32_trunc(f32_fma(255.0f, v7, 0.5f));
+    v13 = f32_to_i32_trunc(f32_fma(255.0f, as_f32((uint32_t)v10), 0.5f));
+    v14 = v11 > 254 ? 255 : v11;
     v15 = v12 > 254 ? 255 : v12;
-    v16 = v13 > 254 ? 255 : v13;
-    v17 = v14 < 255 ? v14 : 255;
-    v18 = ((~(v15 >> 31) & v15) << 16) | ((~(v16 >> 31) & v16) << 8) | (~(v17 >> 31) & v17);
-    a1->f0x28_32 = v18;
-    a1->f0x2c_32 = v18;
-    return v11;
+    v16 = v13 < 255 ? v13 : 255;
+    v17 = ((~(v14 >> 31) & v14) << 16) | ((~(v15 >> 31) & v15) << 8) | (~(v16 >> 31) & v16);
+    a1->f0x28_32 = v17;
+    a1->f0x2c_32 = v17;
+    return;
 }

@@ -6,34 +6,36 @@
 #include "unsorted/141043990.h"
 #include "unsorted/141c0a730.h"
 
-void sub_14262c1c0(uint64_t a1, struct s_14262c1c0_1 *a2)
+uint64_t sub_14262c1c0(uint64_t a1, struct s_14262c1c0_1 *a2)
 {
     uint32_t v1;
-    int64_t v2;
-    void *v3;
-    struct s_14262c1c0_32 *v4;
-    uint64_t v5;
+    uint64_t v2, v6;
+    int64_t v3;
+    void *v4;
+    struct s_14262c1c0_32 *v5;
     uint8_t local_18[4];
     uint8_t local_14[4];
 
     v1 = a2->f0x18_32;
-    if ((uint8_t)sub_141c0ada0(v1) != 0) {
-        if ((uint8_t)sub_140b7cb40(v1) != 0) {
-            return;
+    v2 = sub_141c0ada0(v1);
+    if ((uint8_t)v2 != 0) {
+        v2 = sub_140b7cb40(v1);
+        if ((uint8_t)v2 != 0) {
+            return v2;
         }
     }
-    v2 = a2->f0x10_64;
-    if (v2 == 0) {
-        return;
+    v3 = a2->f0x10_64;
+    if (v3 == 0) {
+        return v2;
     }
-    v3 = (void *)a2->f0x8_64;
-    if (v2 < 1) {
-        v4 = *(ptr_u *)v3;
-        v5 = (uint64_t)local_18;
+    v4 = (void *)a2->f0x8_64;
+    if (v3 < 1) {
+        v5 = *(ptr_u *)v4;
+        v6 = (uint64_t)local_18;
     } else {
-        v4 = *(ptr_u *)v3;
-        v5 = (uint64_t)local_14;
+        v5 = *(ptr_u *)v4;
+        v6 = (uint64_t)local_14;
     }
-    ((fn_t)v4->f0x8_64)(v3, v5);
-    return;
+    v2 = ((fn_t)v5->f0x8_64)(v4, v6);
+    return v2;
 }

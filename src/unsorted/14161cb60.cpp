@@ -10,14 +10,14 @@ struct class_1465f70e0 *class_1465f70e0::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 64);
     }
     return this;
 }
 
 void class_1465f70e0::dtor()
 {
-    this->vt = ((struct class_1465f70e0_vtbl *)((void *)&g_1465f70e0));
+    this->vt = (void *)&g_1465f70e0;
     sub_14161cba0(this); return;
 }
 

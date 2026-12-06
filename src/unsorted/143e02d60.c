@@ -15,7 +15,7 @@ int8_t sub_143e02d60(uint64_t a1)
     return (*(uint8_t *)((((uint8_t)a1 & 1) == 0 ? a1 & 0xfffffffffffffff8 : (uint64_t)&g_14abc4750) + 109) & 2) >> 1;
 }
 
-void sub_143e02d90(struct s_143e02d90_0 *a1)
+int8_t sub_143e02d90(struct s_143e02d90_0 *a1)
 {
     uint64_t v1, v3, v4, v5;
     struct s_143e02d90_32 *v2;
@@ -34,7 +34,7 @@ void sub_143e02d90(struct s_143e02d90_0 *a1)
     }
     v5 = sub_143e02d60(v2->f0x10_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v5;
-    return;
+    return v5;
 }
 
 int8_t sub_143e02e10(uint64_t a1)
@@ -53,7 +53,7 @@ int8_t sub_143e02e10(uint64_t a1)
     return v1;
 }
 
-void sub_143e02e40(struct s_143e02e40_0 *a1)
+int8_t sub_143e02e40(struct s_143e02e40_0 *a1)
 {
     uint64_t v1, v3, v4, v5;
     struct s_143e02e40_32 *v2;
@@ -72,5 +72,5 @@ void sub_143e02e40(struct s_143e02e40_0 *a1)
     }
     v5 = sub_143e02e10(v2->f0x10_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v5;
-    return;
+    return v5;
 }

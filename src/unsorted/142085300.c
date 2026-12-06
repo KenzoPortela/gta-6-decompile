@@ -7,7 +7,7 @@
 #include "unsorted/1452f06f0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_142085300(uint64_t a1, void *a2)
+struct class_146537040 *sub_142085300(uint64_t a1, void *a2)
 {
     struct class_146537040 *v1;
 
@@ -33,5 +33,5 @@ void sub_142085300(uint64_t a1, void *a2)
     v1->vt = (void *)&g_146537040;
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 80;
-    return;
+    return v1;
 }

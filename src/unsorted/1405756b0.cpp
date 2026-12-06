@@ -17,20 +17,20 @@ int8_t class_1461f7f70::vf9()
 
 int8_t class_1461f8110::vf9()
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v10;
     uint8_t v4;
     float v5, v6, v7, v8, v9;
 
     v1 = this->f0x18_16;
-    if (__builtin_expect(!!(v1 > 0), 0)) {
+    if (v1 > 0) {
         v2 = (void *)(this->f0x20_64 + 68);
         v3 = 1;
         v4 = 1;
         for (;;) {
             if (*(int32_u *)(((char *)(v2)) - 64) >= 0) {
-                if (__builtin_expect(!!(*(uint8_t *)(((char *)(v2)) - 28) != 1), 0)) {
+                if (*(uint8_t *)(((char *)(v2)) - 28) != 1) {
                     if (*(uint8_t *)v2 != 0) {
                         v5 = 0.0f;
                     } else {
@@ -51,11 +51,12 @@ int8_t class_1461f8110::vf9()
                 }
             }
             v4 = v3 < (uint16_t)v1;
+            v10 = v3 + 1;
+            v2 = ((char *)(v2)) + 72;
             if (v3 == (uint16_t)v1) {
                 return v4 & 1;
             }
-            v2 = ((char *)(v2)) + 72;
-            v3 = v3 + 1;
+            v3 = v10;
         }
     }
     return 0 & 1;

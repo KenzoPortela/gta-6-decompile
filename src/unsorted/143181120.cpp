@@ -4,7 +4,7 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/14019a000.h"
 
-void sub_143181120(struct class_14668c330 *a1)
+uint64_t sub_143181120(struct class_14668c330 *a1)
 {
     uint64_t v1, v2, v3;
     uint64_t local_8;
@@ -19,6 +19,5 @@ void sub_143181120(struct class_14668c330 *a1)
             a1 = (struct class_14668c330 *)local_8;
         }
     }
-    ((struct class_14668c330 *)((struct class_14668c330 *)(a1 == NULL ? (uint64_t)a1 : (uint64_t)a1 + 8)))->dtor();
-    return;
+    return ((struct class_14668c330 *)((struct class_14668c330 *)(a1 == NULL ? (uint64_t)a1 : (uint64_t)a1 + 8)))->dtor();
 }

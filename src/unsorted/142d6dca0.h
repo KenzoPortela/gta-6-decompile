@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_142d6dca0_32 s_14007cb10_32
+#define s_142d6dca0_32 s_14007cb10_16
 
 #define FD_SLOTS_class_14641acb0 \
     fn_t vf0; \

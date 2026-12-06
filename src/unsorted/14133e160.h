@@ -19,7 +19,7 @@ struct s_14133e160_0;
 struct s_140025f40_2;
 
 uint128_t sub_14133e160(struct s_14133e160_0 *a1, uint128_t a2, uint128_t a3, uint8_t a4);
-uint64_t sub_14133e200(uint64_t a1, struct s_14133e200_1 *a2, float a3, uint128_t a4);
+void sub_14133e200(uint64_t a1, struct s_14133e200_1 *a2, float a3, uint128_t a4);
 
 #ifdef __cplusplus
 }

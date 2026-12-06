@@ -27,7 +27,7 @@ int8_t class_146358120__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
         if ((uint8_t)sub_14506d5a0(v2) != 0) {
             v3 = (struct s_14373d030_33 *)sub_144fdf400(v2);
             sub_1439c0970(v3->f0x3b0_64, v3->f0x3d0_64, &local_28);
-            ((void (*)(FD_ANYARGS))sub_1439c09d0)(v3->f0x3b0_64, v3->f0x3d0_64,   &v4);
+            sub_1439c09d0(v3->f0x3b0_64, v3->f0x3d0_64,   &v4);
             v5 = v_fsub32x4(local_28, local_38);
             v6 = (uint128_t)as_u32(as_f32((uint32_t)v4) * as_f32((uint32_t)v4));
             v7 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);

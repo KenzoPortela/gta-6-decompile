@@ -4,7 +4,7 @@
 #include "unsorted/142afc390.h"
 #include "unsorted/1443fb720.h"
 
-void class_146617d30::vf4()
+int8_t class_146617d30::vf4()
 {
-    sub_142afc390(this->f0x10_32); return;
+    return sub_142afc390(this->f0x10_32);
 }

@@ -26,15 +26,15 @@ uint64_t class_1465f9120::sub_1450c1380(struct s_140140740_2 *a2, struct s_14020
     if ((uint16_t)v3 != 0xffff) {
         v4 = *(ptr_u *)&g_14ab73aa0;
         v5 = (uint64_t)v1 * 0x8ad0;
-        v6 = *(ptr_u *)(((char *)(v4)) + v5 + 0x8ab8);
+        v6 = *(ptr_u *)(v4 + v5 + 0x8ab8);
         if (v6 == NULL) {
             v7 = NULL;
         } else {
-            v7 = ((struct class_1465f7e20 *)(((char *)(v6)) + (uint16_t)v3 * *(uint32_u *)&g_14ab73a88));
+            v7 = v6 + (uint16_t)v3 * *(uint32_u *)&g_14ab73a88;
             ((struct class_1465f7e20 *)(v7))->ctor();
             v4 = *(ptr_u *)&g_14ab73aa0;
         }
-        sub_1450c1500(((struct s_1450c1500_0 *)(((char *)(v4)) + v5)), (uint16_t)v3, 0);
+        sub_1450c1500(v4 + v5, (uint16_t)v3, 0);
         sub_144dde7b0(local_44);
         if (v7 == NULL) {
             *(uint32_u *)v2 = 14;

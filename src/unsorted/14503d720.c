@@ -3,7 +3,7 @@
 #include "unsorted/14503d720.h"
 #include "unsorted/140180fe0.h"
 
-void sub_14503d720(struct s_14503d720_0 *a1, struct s_14503d720_1 *a2, uint64_t a3)
+int32_t sub_14503d720(struct s_14503d720_0 *a1, struct s_14503d720_1 *a2, uint64_t a3)
 {
     int32_t v1;
 
@@ -14,5 +14,5 @@ void sub_14503d720(struct s_14503d720_0 *a1, struct s_14503d720_1 *a2, uint64_t 
         a3 = (uint32_t)a3 | 0x80000000;
     }
     a2->f0x4c_32 = (uint32_t)a3 | v1;
-    return;
+    return v1;
 }

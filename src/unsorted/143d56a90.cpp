@@ -16,7 +16,7 @@ void sub_143d56a90(struct s_143d56a90_0 *a1)
         v3 = (uint64_t)v1 * 1344;
         do {
             VCALL(v2, 0)(v2, 0);
-            v2 = ((char *)(v2)) + 1344;
+            v2 = v2 + 1344;
             v3 = v3 - 1344;
         } while (v3 != 0);
     }

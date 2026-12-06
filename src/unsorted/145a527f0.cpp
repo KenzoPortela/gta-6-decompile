@@ -11,7 +11,7 @@ float class_14669abf0::vf4(uint64_t a2)
     uint8_t local_28[24];
 
     this->f0x8_64 = a2;
-    this->f0x28_8 = (uint8_t)this->vt->vf27__purecall(this);
+    this->f0x28_8 = ((uint8_t (*)(FD_ANYARGS))this->vt->vf27__purecall)(this);
     v1 = this->f0x30_32;
     if (v1 != 2) {
         if (v1 == 0) {

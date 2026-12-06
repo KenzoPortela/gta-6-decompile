@@ -15,9 +15,9 @@ int8_t class_146262dd0::vf164(struct s_140f5e040_32 *a2, void *a3)
     float v5, v7;
 
     this->f0x110_16 = this->f0x110_16 + 1;
-    sub_14123cd20(((struct class_1467149b0 *)(this)), *(uint32_u *)&g_1477b33b8);
-    v1 = ((uint64_t)(sub_140420340(a2)));
-    v2 = ((char *)((void *)this)) + 192;
+    sub_14123cd20(this, *(uint32_u *)&g_1477b33b8);
+    v1 = sub_140420340(a2);
+    v2 = (void *)this + 192;
     v3 = v_fmul32x4(v_fadd32x4(*(uint128_t *)v2, *(uint128_u *)v1), u128(0x3f0000003f000000, 0x3f0000003f000000));
     *(uint128_t *)v2 = v3;
     v4 = v_fsub32x4(v3, *(uint128_u *)v1);
@@ -28,8 +28,8 @@ int8_t class_146262dd0::vf164(struct s_140f5e040_32 *a2, void *a3)
         this->f0xf8_f32 = f32_sqrt(v7);
     }
     this->f0x112_8 = this->f0x112_8 | 8;
-    *(uint128_t *)(((char *)((void *)this)) + 208) = *(uint128_t *)v1;
-    sub_140833d90(((struct class_1467149b0 *)(this)));
+    *(uint128_t *)((void *)this + 208) = *(uint128_t *)v1;
+    sub_140833d90(this);
     sub_141dc6140(a2);
     *(uint8_t *)a3 = 1;
     return 1;

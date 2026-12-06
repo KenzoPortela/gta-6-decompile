@@ -52,8 +52,8 @@ void sub_14283fbd0(struct s_14283fbd0_0 *a1, uint8_t a2)
         sub_140264ac0(v4, 0x6cfa7647, &local_22, 0x8000);
         v7 = (void *)(v3 + 8144);
         sub_140a00d80(v7, 0);
-        sub_140a00ca0(v7);
-        sub_140fc8c50(v7);
+        sub_140a00ca0(v7, 0);
+        sub_140fc8c50(v7, 0);
         a1->f0x3d8_32 = *(uint32_u *)&g_14abbef40;
     } else if ((((uint8_t)v5 ^ 1) | v6) == 0) {
         local_23 = 0;

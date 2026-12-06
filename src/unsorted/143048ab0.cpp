@@ -13,13 +13,13 @@ void sub_143048ab0(void)
     uint64_t v1, v2;
 
     *(ptr_u *)&g_148efeb90 = (void *)&g_1463bf6f0;
-    sub_1459662f0(((struct s_140003fc0_0 *)(&g_148efec78)));
+    sub_1459662f0(&g_148efec78);
     v1 = *(uint64_u *)&g_148efec80;
     if (v1 != 0) {
         sub_144d9c130(v1);
     }
     *(uint64_u *)&g_148efec80 = 0;
-    sub_1459662f0(((struct s_140003fc0_0 *)(&g_148efec68)));
+    sub_1459662f0(&g_148efec68);
     v2 = *(uint64_u *)&g_148efec70;
     if (v2 != 0) {
         sub_144d9c130(v2);

@@ -29,13 +29,16 @@ uint64_t sub_140013a90(struct s_140013a90_0 *a1, struct s_140013a90_1 *a2, uint3
         v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
         if (v4 != NULL) {
             v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-            if (((v5 >> 17) & 0x3ff) == v2 >> 22 && (v6 = v4->f0x30_32, (v5 & v6) == v6)) {
-                v7 = (void *)v4->f0x0_64;
-                if (v7 != NULL) {
-                    v8 = v7 + (uint32_t)v3 * v4->f0x8_32;
-                    local_38 = *(uint128_u *)a2;
-                    if ((uint8_t)sub_144e59440(v8, &local_38) != 0) {
-                        return (uint64_t)v8;
+            if (((v5 >> 17) & 0x3ff) == v2 >> 22) {
+                v6 = v4->f0x30_32;
+                if ((v5 & v6) == v6) {
+                    v7 = (void *)v4->f0x0_64;
+                    if (v7 != NULL) {
+                        v8 = v7 + (uint32_t)v3 * v4->f0x8_32;
+                        local_38 = *(uint128_u *)a2;
+                        if ((uint8_t)sub_144e59440(v8, &local_38) != 0) {
+                            return (uint64_t)v8;
+                        }
                     }
                 }
             }

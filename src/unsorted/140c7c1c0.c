@@ -21,7 +21,7 @@ void sub_140c7c1d0(struct s_140c7c1d0_0 *a1, uint32_t a2, struct s_140c7c360_2 *
     uint64_t rdi;
     uint64_t rbx;
     uint64_t rax;
-    uint64_t v1, v3, v4;
+    uint64_t v1, v3, v4, v6;
     uint16_t v2;
     int64_t v5;
     uint64_t local_38;
@@ -46,8 +46,9 @@ void sub_140c7c1d0(struct s_140c7c1d0_0 *a1, uint32_t a2, struct s_140c7c360_2 *
         v4 = 0;
         v5 = 0;
     } else {
+        v6 = (uint32_t)v2 << 4;
         __chkstk();
-        v3 = (uint64_t)&local_38 - ((uint32_t)v2 << 4);
+        v3 = (uint64_t)&local_38 - v6;
         v4 = v3;
         v5 = v2;
     }

@@ -83,14 +83,14 @@ _Static_assert(sizeof(struct class_1466ff2f0) == 40, "");
     };
 struct class_1466ff390 { union { struct class_1466ff390_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1466ff390 
 #ifdef __cplusplus
-float vf50(); int32_t vf14(); int32_t vf15(); int8_t sub_1418ff910(); int8_t sub_144c8d700(struct class_1466854c0 *a2, struct class_1466cb1e0 *a3); int8_t sub_144c8d7c0(struct class_1466854c0 *a2, struct s_144c8d7c0_2 *a3); struct class_1466ff390 * ctor(uint64_t a2); struct class_1466ff390 * deleting_dtor(uint32_t a2); uint64_t vf51(uint64_t a2, struct s_140001440_32 *a3); void * vf49(struct s_144c8caa0_1 *a2, struct s_140001440_32 *a3); void dtor(); void sub_1415594b0(uint8_t a2, uint64_t a3); void sub_144c8d490(struct s_141a0e180_1 *a2, uint32_t a3); void vf13(struct s_1402422a0_32 *a2); void vf16(); void vf3(uint64_t a2, uint8_t a3); void vf40(struct s_141a0e180_1 *a2, uint32_t a3); void vf41(struct s_141a0e180_1 *a2, uint32_t a3); void vf42(); void vf44(); void vf5(); void vf7();
+__regs_t vf55(); __regs_t vf55(uint64_t x1); float vf50(); int32_t vf14(); int32_t vf15(); int8_t sub_1418ff910(); int8_t sub_1418ff910(uint64_t x1); int8_t sub_144c8d700(struct class_1466854c0 *a2, struct class_1466cb1e0 *a3); int8_t sub_144c8d7c0(struct class_1466854c0 *a2, struct s_144c8d7c0_2 *a3); struct class_1466ff390 * ctor(uint64_t a2); struct class_1466ff390 * deleting_dtor(uint32_t a2); struct s_14062a410_0 * vf16(); uint64_t vf51(uint64_t a2, struct s_140001440_32 *a3); void * vf49(struct s_144c8caa0_1 *a2, struct s_140001440_32 *a3); void dtor(); void sub_1415594b0(uint8_t a2, uint64_t a3); void sub_144c8d490(struct s_141a0e180_1 *a2, uint32_t a3); void vf13(struct s_1402422a0_32 *a2); void vf3(uint64_t a2, uint8_t a3); void vf40(struct s_141a0e180_1 *a2, uint32_t a3); void vf41(struct s_141a0e180_1 *a2, uint32_t a3); void vf42(); void vf44(); void vf5(); void vf7();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466ff390) == 176, "");
 #define FD_FIELDS_class_14670d8b0 FD_FIELDS_class_1466ff2f0
 struct class_14670d8b0 { union { struct class_14670d8b0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14670d8b0 
 #ifdef __cplusplus
-int32_t vf2(uint64_t a2, struct s_14148cf00_2 *a3); uint64_t vf18(); void vf4(); void vf5(struct s_14023cbc0_0 *a2, void *a3, uint32_t a4);
+int32_t vf2(uint64_t a2, struct s_14148cf00_2 *a3); struct class_14668da10 * vf4(); uint64_t vf18(); void vf5(struct s_14023cbc0_0 *a2, void *a3, uint32_t a4);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14670d8b0) == 40, "");

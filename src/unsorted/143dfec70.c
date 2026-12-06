@@ -15,11 +15,13 @@ double sub_143dfec70(struct s_143dfec70_0 *a1)
     return atof((void *)a1 + 40);
 }
 
-void sub_143dfeca0(struct s_143dfeca0_0 *a1)
+void *sub_143dfeca0(struct s_143dfeca0_0 *a1)
 {
     uint128_t v1;
+    void *v2;
 
     v1 = sub_143dfec70(*(uint64_u *)a1->f0x0_64);
-    *(uint64_u *)a1->f0x8_64 = v1;
-    return;
+    v2 = (void *)a1->f0x8_64;
+    *(uint64_u *)v2 = v1;
+    return v2;
 }

@@ -26,7 +26,7 @@ __regs_t sub_140ceeca0(void)
     uint64_t v1;
     uint128_t v2;
 
-    v1 = ((int8_t (*)(FD_ANYARGS))sub_140ceecc0)(  &v2);
+    v1 = sub_140ceecc0(  &v2);
     if ((uint8_t)v1 == 0) {
         return __tailcall(sub_14570de20());
     }
@@ -84,7 +84,7 @@ int8_t sub_140ceecc0(void)
     v11 = sub_144f3aef0(v6);
     if (v11 != 0) {
         v12 = sub_1450e52e0(v11 + 16, 45);
-        v10 = (uint32_t)sub_144dc06c0((uint32_t)v12);
+        v10 = (uint32_t)sub_144dc06c0((uint32_t)v12, 45);
         if (5.0f > (float)v10 * 0.001f) goto L_b15;
     }
     if ((uint8_t)sub_1450a0e20(v1, 0) != 0) {

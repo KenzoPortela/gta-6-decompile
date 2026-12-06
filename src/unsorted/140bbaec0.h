@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_140bbb140_32 s_1400016d0_33
 #define s_140bbb140_34 s_1400b2bd0_32
-#define s_140bbb140_36 s_1400b2cf0_1
+#define s_140bbb140_36 s_1400b2bd0_32
 #define s_140bbb140_0 s_140b1c260_0
 #define s_140bbaf00_0 s_14004d3c0_1
 #define s_140bbaf50_0 s_1403da910_40
@@ -13,8 +13,8 @@ extern "C" {
 #define s_140bbaf50_33 s_140003a10_33
 #define s_140bbaf50_34 s_14001a000_35
 #define s_140bbaf50_35 s_140003a10_33
-#define s_140bbb140_35 s_1400b3550_77
-#define s_140bbb140_37 s_140003ab0_36
+#define s_140bbb140_35 s_1401d85a0_34
+#define s_140bbb140_37 s_140001140_32
 #define s_140bbb140_38 s_14098b110_33
 #define s_140bbb140_40 s_140001440_32
 
@@ -49,7 +49,7 @@ _Static_assert(sizeof(struct class_14630f5b0_vtbl) == 32, "");
     };
 struct class_14630f5b0 { union { struct class_14630f5b0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14630f5b0 
 #ifdef __cplusplus
-struct class_14630f5b0 * deleting_dtor(uint32_t a2); void dtor(); void sub_1422ac960(); void sub_1422aca40(); void vf1(); void vf3();
+struct class_14630f5b0 * deleting_dtor(uint32_t a2); uint64_t vf1(); uint64_t vf3(); void dtor(); void sub_1422ac960(); void sub_1422aca40();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14630f5b0) == 8152, "");
@@ -91,13 +91,13 @@ struct s_140b1c260_0;
 
 extern uint64_t g_14999abb0;
 
-void sub_140bbaec0(void *a1);
+uint64_t sub_140bbaec0(void *a1);
 void sub_140bbaf00(struct s_140bbaf00_0 *a1);
 int8_t sub_140bbaf40(uint32_t a1, uint32_t a2);
 uint64_t sub_140bbaf50(struct s_140bbaf50_0 *a1);
-void sub_140bbb080(struct s_140bbb080_0 *a1);
+uint64_t sub_140bbb080(struct s_140bbb080_0 *a1);
 int8_t sub_140bbb130(struct s_140bbb130_0 *a1);
-uint128_t sub_140bbb140(struct s_140bbb140_0 *a1);
+void sub_140bbb140(struct s_140bbb140_0 *a1);
 
 #ifdef __cplusplus
 }

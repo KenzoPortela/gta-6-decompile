@@ -9,15 +9,17 @@
 
 struct class_14666aab0 *class_14666aab0::ctor(uint64_t a2)
 {
+    uint64_t v1, v2;
+
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = ((struct class_14666aab0_vtbl *)((void *)&g_14666aab0));
+    this->vt = (void *)&g_14666aab0;
     this->f0x100_64 = a2;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0xbd;
     if ((*(uint8_t *)&g_14a955027 & 0x20) == 0) {
-        *(uint64_u *)&g_14a955020 = *(uint64_u *)&g_14a955020 | 0x2000000000000000;
+        v1 = atomic_or64((uint64_t)&g_14a955020, 0x2000000000000000);
     }
     if ((*(uint64_u *)&g_14a9550a0 & 0x2000000000000000) == 0) {
-        *(uint64_u *)&g_14a9550a0 = *(uint64_u *)&g_14a9550a0 | 0x2000000000000000;
+        v2 = atomic_or64((uint64_t)&g_14a9550a0, 0x2000000000000000);
     }
     return this;
 }

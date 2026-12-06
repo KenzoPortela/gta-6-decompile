@@ -16,7 +16,7 @@ struct class_146637910 *class_146637910::ctor(void *a2, uint32_t a3, uint64_t a4
     v2 = a5;
     this->vt = ((struct class_146637910_vtbl *)((void *)&g_146637910));
     this->f0x20_64 = 0;
-    sub_14087f0a0(((struct s_140095400_0 *)(((char *)((void *)this)) + 48)), a4);
+    sub_14087f0a0(((struct s_140045f20_0 *)(((char *)((void *)this)) + 48)), a4);
     this->f0x60_64 = (uint64_t)a2;
     this->f0x68_32 = a3;
     sub_14087f0c0(((struct s_140341270_0 *)(this)), 0, v2, v1);

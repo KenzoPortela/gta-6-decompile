@@ -3,7 +3,7 @@
 #include "unsorted/1402e3dd0.h"
 #include "unsorted/1402e3e10.h"
 
-void sub_1402e3dd0(struct s_1402e3e10_0 *a1, uint32_t a2)
+void sub_1402e3dd0(struct s_1402e3e10_0 *a1, uint32_t a2, uint64_t a3)
 {
     void *v1;
 

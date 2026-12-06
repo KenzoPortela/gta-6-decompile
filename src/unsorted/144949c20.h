@@ -28,7 +28,7 @@ struct class_1466981c0;
 extern const uint8_t g_1466981c0[];
 extern uint64_t g_146db5b40;
 
-void class_1466a1ff0__vf2(void);
+struct class_1466981c0 *class_1466a1ff0__vf2(void);
 struct class_14659e650 *class_1466a1ff0__vf3(void);
 
 #ifdef __cplusplus

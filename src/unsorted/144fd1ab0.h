@@ -31,7 +31,7 @@ extern "C" {
 extern uint8_t g_147453f50[];
 extern uint32_t g_147454680;
 
-void sub_144fd1ab0(void *a1);
+uint64_t sub_144fd1ab0(void *a1);
 uint64_t sub_144fd1ad0(void);
 void sub_144fd1af0(uint8_t a1);
 void sub_144fd1b00(uint8_t a1);

@@ -67,9 +67,8 @@ int8_t sub_1409e8540(struct s_1409e8540_0 *a1, float a2, float a3, struct s_1409
     return sub_140aca4f0(local_40, (void *)a1 + 1840);
 }
 
-uint128_t sub_1409e8620(struct s_1409e8620_0 *a1, struct s_1409e8620_1 *a2)
+void sub_1409e8620(struct s_1409e8620_0 *a1, struct s_1409e8620_1 *a2)
 {
-    uint128_t xmm0;
     uint128_t v1, v2, v3, v6, v7, v11, v12, v13, v14, v15, v16, v17;
     float v4, v5;
     v256_t v8, v18;
@@ -113,7 +112,6 @@ uint128_t sub_1409e8620(struct s_1409e8620_0 *a1, struct s_1409e8620_1 *a2)
         v18 = *(v256_u *)local_68;
         *(v256_u *)((void *)a1 + 128) = *(v256_u *)&local_68[32];
         *(v256_u *)((void *)a1 + 96) = v18;
-        xmm0 = trunc128_256(v18);
     }
-    return xmm0;
+    return;
 }

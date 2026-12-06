@@ -8,6 +8,6 @@ uint64_t class_14639f230::vf4()
 {
     uint64_t v1;
 
-    v1 = sub_1412d05b0(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 8)));
+    v1 = sub_1412d05b0((void *)this + 8);
     return sub_1412d0590((uint8_t)v1);
 }

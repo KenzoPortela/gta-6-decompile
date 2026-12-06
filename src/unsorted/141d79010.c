@@ -21,7 +21,7 @@ uint64_t sub_141d79010(void)
     if (*(uint32_u *)&g_1478ccd68 != 0) {
         v1 = *(uint32_u *)&g_1478ccd64;
         v2 = *(ptr_u *)(g_1478ccca0 + ((int64_t)(int32_t)(v1 == 23 ? 0 : v1 + 1) << 3));
-        if ((uint8_t)VCALL(v2, 1)(v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2)   != 0) {
             *(uint32_u *)&g_1478ccd68 = *(uint32_u *)&g_1478ccd68 - 1;
             v3 = *(uint32_u *)&g_1478ccd64;
             *(uint32_u *)&g_1478ccd64 = v3 == 23 ? 0 : v3 + 1;

@@ -45,8 +45,8 @@ void sub_141d5c400(void)
         for (;;) {
             sub_14290c370(*(uint64_u *)&g_147b98768 + v7);
             v8 = v8 + 1;
-            if (v8 >= *(uint16_u *)&g_147b98770) break;
             v7 = v7 + 2848;
+            if (v8 >= *(uint16_u *)&g_147b98770) break;
         }
     }
     return;

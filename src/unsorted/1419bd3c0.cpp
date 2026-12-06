@@ -10,16 +10,16 @@ struct class_14656b7a0 *class_14656b7a0::ctor(struct class_146568df0 *a2)
 
     this->f0x64_32 = 0;
     this->f0x60_8 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 64) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 8) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 30) = v256(0, 0, 0, 0);
-    this->vt = ((struct class_14656b7a0_vtbl *)((void *)&g_14656b7a0));
+    *(v256_u *)((void *)this + 64) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 8) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 30) = v256(0, 0, 0, 0);
+    this->vt = (void *)&g_14656b7a0;
     this->f0x1318_64 = (uint64_t)a2;
-    sub_1457b8010(((char *)((void *)this)) + 4896);
+    sub_1457b8010((void *)this + 4896);
     this->f0x1340_64 = 0;
     v1 = 4936;
     do {
-        sub_1419bd440(((struct s_1419bd440_0 *)(((char *)((void *)this)) + v1)));
+        sub_1419bd440((void *)this + v1);
         v1 = v1 + 32;
     } while (v1 != 0x8908);
     return this;

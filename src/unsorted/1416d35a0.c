@@ -7,6 +7,7 @@
 #include "unsorted/1403365c0.h"
 #include "unsorted/140358c00.h"
 #include "unsorted/1406f0740.h"
+#include "unsorted/14108e940.h"
 #include "unsorted/1410cabd0.h"
 #include "unsorted/1415ad1e0.h"
 #include "unsorted/1416d4220.h"
@@ -70,7 +71,7 @@ uint64_t sub_1416d35a0(struct s_1416d35a0_0 *a1, void *a2, struct s_1416d35a0_2 
         v5 = v2->f0xc4_32;
         if (v5 - 6 > 4) {
             v6 = v2->f0xd0_f32;
-            ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v5, v2->f0xd4_32,   &v7);
+            sub_1410ced30(v5, v2->f0xd4_32,   &v7);
             v4 = as_f32((uint32_t)v7) * v6;
         } else {
             v4 = v2->f0xd8_f32;
@@ -331,6 +332,7 @@ uint64_t sub_1416d35a0(struct s_1416d35a0_0 *a1, void *a2, struct s_1416d35a0_2 
                         v151 = (struct s_1416d35a0_36 *)a3->f0x8_64;
                         v152 = a1->f0x80_64;
                         v153 = (uint8_t)v150 | 4;
+                        v126 = (struct s_1416d35a0_35 *)((v150 & 0xffffffffffffff00) | v153);
                         v154 = v151->f0x44_f32;
                         v155 = v151->f0x48_f32;
                         v156 = (struct s_1416d35a0_37 *)a1->f0xc0_64;
@@ -343,7 +345,6 @@ uint64_t sub_1416d35a0(struct s_1416d35a0_0 *a1, void *a2, struct s_1416d35a0_2 
                         }
                         a1->f0x100_8 = a1->f0x100_8 | 0xe;
                         v131 = a1->f0xb4_8 & 4;
-                        v126 = (struct s_1416d35a0_35 *)((v150 & 0xffffffffffffff00) | v153);
                     } else if (v129 >= a1->f0xa4_f32) {
                         v158 = (struct s_1416d35a0_33 *)a3->f0x10_64;
                         v159 = v158->f0x0_f32;

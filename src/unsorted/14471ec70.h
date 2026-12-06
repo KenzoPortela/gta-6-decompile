@@ -15,15 +15,12 @@ extern "C" {
 #define s_144720050_35 s_1400016d0_33
 #define s_144720280_33 s_1400016d0_33
 #define s_144720480_32 s_1400016d0_33
-#define s_14471edd0_0 s_1401774e0_36
-#define s_14471f3b0_0 s_1401774e0_36
-#define s_1447201b0_0 s_1401774e0_36
 #define s_144720050_34 s_1402ee3f0_37
 #define s_14471ec70_34 s_140013a90_34
 #define s_14471edd0_32 s_140069d60_32
+#define s_14471ef50_16 s_1401f7500_153
 #define s_14471ef50_33 s_141c39590_0
 #define s_14471f6a0_34 s_14471ef50_33
-#define s_14471ef50_35 s_1401f7500_156
 #define s_14471ef50_37 s_140013a90_34
 #define s_14471f3b0_32 s_140069d60_32
 #define s_14471f6a0_32 s_140001550_32
@@ -44,10 +41,31 @@ extern "C" {
 #define s_144720050_38 s_140082570_33
 #define s_144720050_39 s_140084350_37
 #define s_1447201b0_32 s_140069d60_32
-#define s_144720280_34 s_1401f7500_156
+#define s_144720280_16 s_1401f7500_153
+#define s_144720280_34 s_1401f7500_153
 #define s_1447203a0_32 s_140069d60_32
 #define s_144720480_33 s_140080cb0_32
 
+struct s_14471ef50_35 {
+    uint8_t _pad_0x0[104];
+    uint32_t f0x68_32;
+    uint8_t _pad_0x6c[100];
+    uint32_t f0xd0_32;
+    uint8_t _pad_0xd4[3479];
+    uint8_t f0xe6b_8;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14471ef50_35) == 3692, "");
+struct s_14471ef50_36 {
+    uint8_t _pad_0x0[16];
+    uint8_t f0x10_8;
+    uint8_t _pad_0x11[87];
+    uint32_t f0x68_32;
+    uint8_t _pad_0x6c[100];
+    uint32_t f0xd0_32;
+    uint8_t _pad_0xd4[1988];
+    uint64_t f0x898_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14471ef50_36) == 2208, "");
 struct s_14471fad0_35 {
     uint8_t _pad_0x0[2200];
     uint64_t f0x898_64;
@@ -60,13 +78,15 @@ struct s_14471ff20_33 {
     uint64_t f0x898_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14471ff20_33) == 2208, "");
-#define s_14471ef50_36 class_146342a00
 #define s_14471ec70_32 class_1463998b0
 #define s_14471ef50_32 class_1463998b0
 #define s_14471f6a0_33 class_1463998b0
 #define s_14471ff20_34 class_1463998b0
 #define s_144720050_33 class_1463998b0
 #define s_144720280_32 class_1463998b0
+#define s_14471edd0_0 class_1463ca1c0
+#define s_14471f3b0_0 class_1463ca1c0
+#define s_1447201b0_0 class_1463ca1c0
 #define s_14471f3b0_34 class_146628a10
 #define s_14471ec70_0 class_14666e300
 #define s_14471ef50_0 class_14666e300

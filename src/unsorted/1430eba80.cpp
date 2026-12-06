@@ -6,9 +6,12 @@
 
 void sub_1430eba80(uint64_t a1, void *a2)
 {
+    void *v1;
+
     if (a2 != NULL) {
         *(uint64_u *)a2 = 0;
-        ((struct class_1463ff400 *)((struct class_1463ff400 *)((uint64_t)a2 + 16)))->ctor_2(); return;
+        v1 = a2 + 16;
+        ((struct class_1463ff400 *)((struct class_1463ff400 *)v1))->ctor_2(); return;
     }
     return;
 }

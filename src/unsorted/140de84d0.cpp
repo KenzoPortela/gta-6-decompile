@@ -12,10 +12,10 @@ struct class_146209118 *sub_140de84d0(struct class_146209118 *a1, uint32_t a2)
 {
     ((struct class_146209118 *)(a1))->ctor_9();
     if (a2 != 0) {
-        if ((uint8_t)sub_144eca830(((struct s_140435860_1 *)(&g_149aafad0)), ((uint64_t)(a1))) == 0) {
-            sub_140093420(sub_144fc99c0(0, 0), ((uint64_t)(a1)));
+        if ((uint8_t)sub_144eca830(&g_149aafad0, a1) == 0) {
+            sub_140093420(sub_144fc99c0(0, 0), a1);
         } else {
-            sub_144eca860(((struct s_14033ded0_1 *)(&g_149aafad0)), a1);
+            sub_144eca860(&g_149aafad0, a1);
         }
     }
     return a1;

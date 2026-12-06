@@ -57,9 +57,11 @@ int32_t sub_14321ca10(void)
         v3 = (struct s_14321ca10_34 *)sub_144dd7540(v2->f0x9c_32);
         if (v3 != NULL) {
             v4 = (struct s_14321ca10_35 *)v3->f0x898_64;
-            if (v4 != NULL && (uint8_t)(v4->f0xfa_8 - 13) <= 1) {
-                if (sub_144eb3750(v4->f0x9c_32) == (uint64_t)v2) {
-                    return v1;
+            if (v4 != NULL) {
+                if ((uint8_t)(v4->f0xfa_8 - 13) <= 1) {
+                    if (sub_144eb3750(v4->f0x9c_32) == (uint64_t)v2) {
+                        return v1;
+                    }
                 }
             }
         }

@@ -16,7 +16,7 @@ struct class_146696f80;
 struct s_1402956d0_34;
 
 uint64_t sub_1450490c0(struct s_1450490c0_0 *a1, void *a2);
-int8_t class_1463ce850__vf55(uint64_t a1, struct s_1450491f0_1 *a2, uint32_t a3);
+int8_t class_1463ce850__vf55(uint64_t a1, struct s_1450491f0_1 *a2, uint64_t a3);
 int8_t sub_145049240(uint64_t a1, uint32_t a2);
 
 #ifdef __cplusplus

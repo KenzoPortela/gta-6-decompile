@@ -33,7 +33,7 @@ uint128_t sub_1420b23f0(struct s_1420b23f0_0 *a1)
     v2 = v_fsub32x4(local_68, local_58);
     v3 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v1, v1, 4, 12, 5, 13, 6, 14, 7, 15), 16));
     local_78 = v_fmuladd32x4(v_shuffle64x2(v3, v3, 1, 3), 0x4200000042000000, v1);
-    ((void (*)(FD_ANYARGS))sub_145044e70)(&local_78, -1.0f, -1.0f,   &v4);
+    sub_145044e70(&local_78, -1.0f, -1.0f,   &v4);
     v5 = a1->f0x9c_32;
     v6 = insert128(v4, as_u32(as_f32((uint32_t)v4) * *(float_u *)(g_1499fc388 + ((uint64_t)*(uint8_t *)&g_1499fc394 << 2))), 0, 32);
     v7 = (struct s_140079270_0 *)sub_144d9f7c0(v5);

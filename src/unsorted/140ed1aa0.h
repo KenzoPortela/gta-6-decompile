@@ -3,7 +3,6 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_140ed1ff0_0 s_1400199d0_0
 #define s_140ed1aa0_36 s_140215660_0
 #define s_140ed1ec0_0 s_140215660_0
 #define s_140ed1aa0_35 s_140ca9500_1
@@ -47,6 +46,7 @@ struct s_140ed1df0_32 {
     uint64_t f0x10_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140ed1df0_32) == 24, "");
+#define s_140ed1ff0_0 class_14633aab0
 #define s_140ed1d80_0 class_1465c4800
 
 struct class_1465c4800;
@@ -58,11 +58,12 @@ struct s_140215660_0;
 struct s_140ed1d50_0;
 struct s_140ca96f0_32;
 struct s_140ca9500_1;
-struct s_1400199d0_0;
+#define s_140ed1ff0_0 class_14633aab0
+struct class_14633aab0;
 struct s_142bc96e0_0;
 struct s_142bc96e0_1;
 
-uint128_t sub_140ed1d30(struct s_142bc96e0_0 *a1, struct s_142bc96e0_1 *a2);
+void sub_140ed1d30(struct s_142bc96e0_0 *a1, struct s_142bc96e0_1 *a2);
 uint64_t sub_140ed1d50(struct s_140ed1d50_0 *a1);
 void sub_140ed1d80(struct class_1465c4800 *a1, void *a2);
 void sub_140ed1df0(void *a1, uint8_t a2, struct s_140ed1df0_2 *a3);

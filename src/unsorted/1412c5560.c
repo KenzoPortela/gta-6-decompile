@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/1412c5560.h"
 #include "unsorted/140035d60.h"
+#include "unsorted/140035fd0.h"
 #include "unsorted/140060340.h"
-#include "unsorted/14006bd80.h"
 #include "unsorted/140633ab0.h"
 #include "unsorted/140fbe6f0.h"
 
@@ -20,11 +20,11 @@ int32_t sub_1412c5560(void)
     v2 = *(ptr_u *)&g_147665d80;
     v3 = 0;
     do {
-        if (v2->f0x3c_32 != 0) goto continue_1412c5595;
+        if (v2->f0x3c_32 != 0) goto continue_b4;
         if ((uint8_t)sub_1412c55c0(v2) != 0) {
             return v3;
         }
-    continue_1412c5595:
+    continue_b4:
         v3 = v3 + 1;
         v2 = (void *)v2 + 656;
     } while (v1 != v3);

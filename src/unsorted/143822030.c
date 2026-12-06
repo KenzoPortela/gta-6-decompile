@@ -13,8 +13,13 @@ void sub_143822030(struct s_143822030_0 *a1)
 
 void sub_143822050(struct s_143822050_0 *a1)
 {
-    while (a1->f0xc_32 != 0) {
-        sub_143822080(a1, (void *)a1 + 16);
+    void *v1;
+
+    if (a1->f0xc_32 != 0) {
+        v1 = (void *)a1 + 16;
+        do {
+            sub_143822080(a1, v1);
+        } while (a1->f0xc_32 != 0);
     }
     return;
 }

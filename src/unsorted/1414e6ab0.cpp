@@ -12,15 +12,15 @@ struct class_1466dffe0 *class_1466dffe0::ctor(struct s_140003340_34 *a2, uint32_
     v256_t v1;
 
     ((struct class_14641c470 *)((struct class_14641c470 *)this))->ctor();
-    this->vt = ((struct class_1466dffe0_vtbl *)((void *)&g_1466dffe0));
+    this->vt = (void *)&g_1466dffe0;
     this->f0x30_16 = 256;
     this->f0x38_32 = 0x3f800000;
     this->f0x40_64 = (uint64_t)&g_1466e16e8;
     this->f0x50_32 = a2->f0x10_32;
-    sub_1411e4d50(((struct class_1464029b0 *)(((char *)((void *)this)) + 96)), ((struct s_1411e4d50_1 *)(((char *)((void *)a2)) + 32)));
-    v1 = *(v256_u *)(((char *)((void *)a2)) + 164);
-    *(v256_u *)(((char *)((void *)this)) + 208) = *(v256_u *)(((char *)((void *)a2)) + 144);
-    *(v256_u *)(((char *)((void *)this)) + 228) = v1;
+    sub_1411e4d50((void *)this + 96, (void *)a2 + 32);
+    v1 = *(v256_u *)((void *)a2 + 164);
+    *(v256_u *)((void *)this + 208) = *(v256_u *)((void *)a2 + 144);
+    *(v256_u *)((void *)this + 228) = v1;
     this->f0x40_64 = (uint64_t)&g_1466e16e8;
     this->f0x110_32 = a3;
     sub_1414e6b50(this);

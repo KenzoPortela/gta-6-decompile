@@ -5,7 +5,7 @@
 #include "unsorted/1402e3800.h"
 #include "unsorted/144e332b0.h"
 
-uint128_t sub_142018760(void)
+void sub_142018760(void)
 {
     uint32_t v1, v3, v4, v5, v7;
     uint64_t v2, v6;
@@ -14,7 +14,7 @@ uint128_t sub_142018760(void)
     v1 = *(uint32_u *)&g_14909cb5c;
     *(uint128_u *)&g_14909a3d8 = 0;
     if (v1 == 0) {
-        return 0;
+        return;
     }
     v2 = sub_144e333d0(v1 << 2, 4, 1, 1);
     if (*(uint64_u *)&g_14909a3e0 == 0) {
@@ -35,5 +35,5 @@ uint128_t sub_142018760(void)
         *(uint32_u *)(v8 + ((uint64_t)v7 << 2)) = v5;
         v3 = v3 - 1;
     } while (v3 != 0);
-    return 0;
+    return;
 }

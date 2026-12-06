@@ -3,7 +3,7 @@
 #include "unsorted/141960aa0.h"
 #include "unsorted/1414c57d0.h"
 
-float sub_141960aa0(struct s_141960aa0_0 *a1, void *a2, uint128_t a3, uint128_t a4, uint32_t a5, uint32_t a6)
+void sub_141960aa0(struct s_141960aa0_0 *a1, void *a2, uint128_t a3, uint128_t a4, uint32_t a5, uint32_t a6)
 {
     uint32_t v1;
     float v2, v3;
@@ -17,5 +17,5 @@ float sub_141960aa0(struct s_141960aa0_0 *a1, void *a2, uint128_t a3, uint128_t 
     a1->f0x40_8 = 1;
     a1->f0x34_f32 = v3;
     a1->f0x38_f32 = v3;
-    return v3;
+    return;
 }

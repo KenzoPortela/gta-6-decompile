@@ -36,7 +36,7 @@ _Static_assert(sizeof(struct class_146509f00_vtbl) == 144, "");
 #define FD_FIELDS_class_146509f00 FD_FIELDS_class_1465f6400
 struct class_146509f00 { union { struct class_146509f00_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146509f00 
 #ifdef __cplusplus
-int32_t vf1(); int32_t vf11(struct s_140506590_37 *a2); int8_t sub_140f8ff80(struct s_1400016d0_33 *a2, float a3, uint32_t a4); struct class_146509f00 * ctor_2(uint64_t a2); void ctor(); void vf16(); void vf5(); void vf6(uint8_t a2);
+int32_t vf1(); int32_t vf11(struct s_140506590_37 *a2); int8_t sub_140f8ff80(struct s_1400016d0_33 *a2, float a3, uint32_t a4); struct class_146509f00 * ctor_2(uint64_t a2); uint64_t vf16(); uint64_t vf6(uint8_t a2); void ctor(); void vf5();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146509f00) == 3888, "");
@@ -99,13 +99,13 @@ extern const uint8_t g_14650f0d8[];
 extern uint64_t g_148fe3c70;
 extern uint32_t g_14a4a0188;
 
-void sub_1404500a0(void);
+int32_t sub_1404500a0(void);
 void sub_1404500b0(void *a1, void *a2, void *a3, void *a4, uint64_t a5);
 void *sub_140450100(struct s_1404501d0_1 *a1, uint32_t a2);
 struct s_140450170_0 *sub_140450170(struct s_140450170_0 *a1);
 void sub_1404501b0(void *a1, uint32_t a2);
 struct s_1404501d0_0 *sub_1404501d0(struct s_1404501d0_0 *a1, struct s_1404501d0_1 *a2);
-int32_t sub_140450240(struct s_140450240_0 *a1, uint32_t a2, uint32_t a3);
+void sub_140450240(struct s_140450240_0 *a1, uint32_t a2, uint32_t a3);
 void *sub_1404502a0(uint32_t a1);
 int8_t sub_140450310(uint64_t a1, struct s_140450310_1 *a2);
 int8_t sub_1404503c0(uint64_t a1, struct s_1404503c0_1 *a2);

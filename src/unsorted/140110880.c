@@ -66,7 +66,7 @@ int32_t sub_140110880(struct class_1465f8b60 *a1, uint64_t a2)
                 if ((v6 & 0xc000000000) != 0x4000000000 && v7 != 0x10000000000) {
                     if ((v6 & 0xc0000000000) != 0x40000000000) {
                         v9 = (int32_t)v4 > (int8_t)sub_144fbfad0(a1);
-                        ((float (*)(FD_ANYARGS))sub_144fbf930)(a1, v1, v4, v5, v9,   &v10);
+                        ((void (*)(FD_ANYARGS))sub_144fbf930)(a1, v1, v4, v5, v9,   &v10);
                         a1->f0x198_8 = v10;
                     } else {
                         v11 = a1->f0x198_8;
@@ -89,7 +89,7 @@ int32_t sub_140110880(struct class_1465f8b60 *a1, uint64_t a2)
                     v5 = (void *)local_9f0;
                 } else {
                     *(uint32_u *)local_9d0 = 0;
-                    v15 = (uint8_t)sub_144fbfad0(a1);
+                    v15 = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_144fbfad0)(a1, 0);
                     *(uint8_t *)local_9f4 = v15;
                     if (v15 < 1) {
                         v16 = 0;
@@ -126,7 +126,7 @@ int32_t sub_140110880(struct class_1465f8b60 *a1, uint64_t a2)
                     }
                 }
             } else {
-                v26 = (struct s_140110880_33 *)sub_145046be0(a1);
+                v26 = (struct s_140110880_33 *)((void * (*)(FD_ANYARGS))sub_145046be0)(a1, 0);
                 if (v26 != NULL) {
                     v27 = v26->f0xd6_16;
                     if (v27 != 0xffff) {
@@ -146,7 +146,7 @@ int32_t sub_140110880(struct class_1465f8b60 *a1, uint64_t a2)
                                         if (v33 != -1) {
                                             v34 = v33;
                                         } else {
-                                            ((float (*)(FD_ANYARGS))sub_144fbf930)(a1, v1, v4, local_9f0, 0,   &v35);
+                                            ((void (*)(FD_ANYARGS))sub_144fbf930)(a1, v1, v4, local_9f0, 0,   &v35);
                                             v34 = (uint8_t)v35;
                                         }
                                         v36 = (uint32_t)(v34 + 1) % v4;

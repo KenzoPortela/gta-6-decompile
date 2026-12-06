@@ -13,7 +13,7 @@
 #include "unsorted/1452247f0.h"
 #include "unsorted/145311e80.h"
 
-void sub_141426a70(struct s_141426a70_0 *a1, uint32_t a2, struct s_1451ab4c0_1 *a3)
+uint64_t sub_141426a70(struct s_141426a70_0 *a1, uint32_t a2, struct s_1451ab4c0_1 *a3)
 {
     void *v1;
     struct s_145224ba0_1 *v2;
@@ -26,13 +26,13 @@ void sub_141426a70(struct s_141426a70_0 *a1, uint32_t a2, struct s_1451ab4c0_1 *
     if ((uint8_t)sub_145311e80(a3) == 0) {
         v2 = *(ptr_u *)&g_14ab56e38;
         if (v2 == NULL) {
-            sub_144d9dab0(v1); return;
+            return sub_144d9dab0(v1);
         }
         sub_145224ba0(a3, v2, 0);
     }
     v3 = a1->f0xac_32 - 1;
     if (v3 < 0) {
-        sub_144d9dab0(v1); return;
+        return sub_144d9dab0(v1);
     }
     v4 = (uint64_t)(uint32_t)v3 + 22;
     for (;;) {
@@ -43,7 +43,7 @@ void sub_141426a70(struct s_141426a70_0 *a1, uint32_t a2, struct s_1451ab4c0_1 *
         }
     continue_b9:
         if ((int64_t)(v4 - 22) <= 0) {
-            sub_144d9dab0(v1); return;
+            return sub_144d9dab0(v1);
         }
         v4 = v4 - 1;
     }

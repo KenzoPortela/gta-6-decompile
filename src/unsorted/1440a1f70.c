@@ -5,15 +5,15 @@
 #include "unsorted/140cf2a00.h"
 #include "unsorted/14409ba30.h"
 
-void sub_1440a1f70(void *a1, void *a2)
+uint64_t sub_1440a1f70(void *a1, void *a2)
 {
     struct s_1440a1f70_32 *v1;
     uint128_t local_20;
 
     v1 = (struct s_1440a1f70_32 *)sub_14044fe00(a2, "Guid", 0);
     if (v1 != NULL) {
-        sub_14409ba30(&local_20, v1->f0x50_64, v1->f0x58_32);
+        v1 = (struct s_1440a1f70_32 *)sub_14409ba30(&local_20, v1->f0x50_64, v1->f0x58_32);
         *(uint128_u *)(a1 + 24) = local_20;
     }
-    return;
+    return (uint64_t)v1;
 }

@@ -10,8 +10,8 @@
 void sub_142762c10(struct s_142762c10_0 *a1, uint8_t a2)
 {
     uint16_t v1, v5;
-    void *v2, *v4, *v8, *v9;
-    uint64_t v3, v7, v10;
+    void *v2, *v4, *v8, *v9, *v10;
+    uint64_t v3, v7, v11;
     uint128_t v6;
 
     if ((a2 & 0x18) == 0) {
@@ -42,15 +42,16 @@ void sub_142762c10(struct s_142762c10_0 *a1, uint8_t a2)
     v8 = (void *)a1->f0x0_64;
     a1->f0x8_16 = v7 + 1;
     v9 = v8 + ((uint32_t)((uint64_t)(uint16_t)v7 * 3) << 5);
+    v10 = v9 + 64;
     *(uint128_t *)v9 = v_fadd32x4(v6, u128(0xbdcccccdbdcccccd, 0xbdcccccdbdcccccd));
     *(uint128_t *)(v9 + 16) = v_fadd32x4(v6, u128(0x3dcccccd3dcccccd, 0x3dcccccd3dcccccd));
     *(uint32_u *)(v9 + 68) = 0;
-    v10 = *(uint64_u *)(v9 + 72);
-    if (v10 != 0) {
-        sub_144d9c130(v10);
+    v11 = *(uint64_u *)(v9 + 72);
+    if (v11 != 0) {
+        sub_144d9c130(v11);
     }
     *(uint32_u *)(v9 + 80) = 0;
-    *(uint128_u *)(v9 + 64) = 0;
+    *(uint128_u *)v10 = 0;
     *(uint64_u *)(v9 + 84) = 0x1800000003;
     *(uint8_t *)(v9 + 92) = 1;
     return;

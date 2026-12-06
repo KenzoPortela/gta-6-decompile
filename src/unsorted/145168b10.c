@@ -5,8 +5,8 @@
 
 uint64_t sub_145168b10(void)
 {
-    void *v1, *v5;
-    uint32_t v2, v3, v4, v6, v7, v8, v9;
+    void *v1, *v5, *v7;
+    uint32_t v2, v3, v4, v6, v8, v9, v10;
 
     v1 = *(ptr_u *)&g_14ab83cc0;
     v2 = *(uint32_u *)&g_14ab83cb8 - 1;
@@ -16,15 +16,16 @@ uint64_t sub_145168b10(void)
         v5 = v1 + (uint64_t)v4 * 272;
         v6 = movemask8x16(v_eq8x16(*(uint128_u *)v5, u128(0x1010101010101010, 0x1010101010101010)));
         if (v6 == 0) goto continue_145168b6d;
-        v7 = (uint16_t)v6;
+        v7 = v5 + 16;
+        v8 = (uint16_t)v6;
         do {
-            v8 = ctz32(v7);
-            if (*(uint32_u *)(v5 + 16 + (v8 << 4)) == 0xe4623690) {
-                return *(uint64_u *)(v1 + (uint64_t)(((v4 << 4) | v8) >> 4) * 272 + ((v8 & 0xf) << 4) + 24);
+            v9 = ctz32(v8);
+            if (*(uint32_u *)(v7 + (v9 << 4)) == 0xe4623690) {
+                return *(uint64_u *)(v1 + (uint64_t)(((v4 << 4) | v9) >> 4) * 272 + ((v9 & 0xf) << 4) + 24);
             }
-            v9 = (v7 - 1) & v7;
-            v7 = v9;
-        } while (v7 != 0);
+            v10 = (v8 - 1) & v8;
+            v8 = v10;
+        } while (v8 != 0);
     continue_145168b6d:
         v3 = v4 + 1;
     }

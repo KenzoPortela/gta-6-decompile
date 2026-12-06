@@ -55,7 +55,7 @@ struct s_14175bdf0_33;
 struct s_140004550_1;
 struct s_140004550_1;
 
-void sub_14175bdf0(struct s_14175bdf0_0 *a1);
+uint64_t sub_14175bdf0(struct s_14175bdf0_0 *a1);
 struct s_14175c6c0_0 *sub_14175c6c0(struct s_14175c6c0_0 *a1, struct s_14175c6c0_1 *a2, uint8_t a3, uint32_t a4);
 int8_t sub_14175c750(uint64_t a1);
 void sub_14175c760(struct s_14175c760_0 *a1, struct s_14175c760_1 *a2, struct s_14175c760_2 *a3);

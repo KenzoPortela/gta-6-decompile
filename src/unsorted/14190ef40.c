@@ -7,21 +7,21 @@
 
 void sub_14190ef40(struct s_14190ef40_0 *a1)
 {
-    void *v1, *v3, *v4, *v6, *v7, *v9, *v11;
+    void *v1, *v4, *v6, *v7, *v9, *v11;
     uint32_t v2;
-    uint64_t v5, v8, v10;
+    uint64_t v3, v5, v8, v10;
     uint64_t local_48;
 
     v1 = (void *)a1->f0x10_64;
     v2 = a1->f0x0_32;
     if (v2 != 0) {
-        v3 = v1 + 360;
-        v4 = v1;
+        v3 = (uint64_t)v2 * 6160 + (uint64_t)v1;
+        v4 = v1 + 360;
         do {
             v5 = 0;
-            v6 = v3;
+            v6 = v4;
             do {
-                v7 = v4 + v5;
+                v7 = v1 + v5;
                 if (sub_overflow_s8(0, *(uint8_t *)v7)) goto continue_b4;
                 *(uint8_t *)v7 = 128;
                 *(uint32_u *)(v6 - 4) = 0;
@@ -47,9 +47,9 @@ void sub_14190ef40(struct s_14190ef40_0 *a1)
                 v5 = v5 + 1;
                 v6 = v6 + 384;
             } while (v5 != 16);
+            v1 = v1 + 6160;
             v4 = v4 + 6160;
-            v3 = v3 + 6160;
-        } while ((uint64_t)v4 != (uint64_t)v2 * 6160 + (uint64_t)v1);
+        } while ((uint64_t)v1 != v3);
         v1 = (void *)a1->f0x10_64;
     }
     v11 = (void *)a1 + 32;

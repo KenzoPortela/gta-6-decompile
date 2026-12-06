@@ -37,9 +37,9 @@ int32_t class_1464f19b0::vf4(struct s_14004dc20_0 *a2)
     if (v3 == NULL) {
         return 0;
     }
-    v4 = ((uint64_t)(sub_144f3a220(v3->f0xe80_32)));
+    v4 = sub_144f3a220(v3->f0xe80_32);
     if (v4 != 0) {
-        v5 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
+        v5 = sub_144e6ea00(a2, this->f0x10_32);
         if (v5 != 0) {
             local_48 = *(uint128_t *)(v4 + 112);
             sub_144dc3790(&local_48, &local_28);

@@ -4,6 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_1420929d0_32 s_140003340_34
+#define s_1420929d0_33 s_1420929d0_16
 
 struct s_1420929d0_0 {
     union {
@@ -27,12 +28,12 @@ struct s_1420929d0_0 {
     };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1420929d0_0) == 48, "");
-struct s_1420929d0_33 {
+struct s_1420929d0_16 {
     uint8_t _pad_0x0[420];
     union { uint32_t f0x1a4_32; float f0x1a4_f32; };
     union { uint32_t f0x1a8_32; float f0x1a8_f32; };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1420929d0_33) == 428, "");
+_Static_assert(sizeof(struct s_1420929d0_16) == 428, "");
 
 struct s_1420929d0_0;
 

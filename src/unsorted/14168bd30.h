@@ -11,6 +11,7 @@ extern "C" {
 #define s_14168c2b0_1 s_14168bd30_35
 #define s_14168bd30_36 s_140003a10_33
 #define s_14168c2b0_0 s_14111fcd0_0
+#define s_144fd9d80_16 s_1401ebae0_34
 
 #define FD_SLOTS_class_146315c80 FD_SLOTS_class_146315c50
 struct class_146315c80_vtbl { FD_SLOTS_class_146315c80 } __attribute__((packed));
@@ -90,6 +91,7 @@ struct s_14168bd30_1;
 struct s_14168bd30_1;
 struct s_14111fcd0_0;
 struct s_140032130_34;
+struct s_1401ebae0_34;
 
 extern const uint8_t g_146315c20[];
 extern const uint8_t g_146315c80[];
@@ -99,7 +101,7 @@ void sub_14168bd30(struct s_14168bd30_0 *a1, struct s_14168bd30_1 *a2);
 void sub_14168c1c0(struct s_14168c1d0_0 *a1, void *a2, uint64_t a3, uint16_t a4, uint64_t a5);
 void sub_14168c1d0(struct s_14168c1d0_0 *a1, void *a2, uint64_t a3, uint16_t a4, uint16_t a5);
 uint64_t sub_14168c2b0(struct s_14168c2b0_0 *a1, struct s_14168c2b0_1 *a2);
-uint64_t sub_14168c440(void *a1, uint32_t a2);
+struct s_144fd9d80_16 *sub_14168c440(void *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

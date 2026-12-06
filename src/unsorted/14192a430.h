@@ -30,8 +30,8 @@ struct s_140008a30_3;
 struct s_140303700_1;
 
 uint64_t sub_14192a430(struct s_14192a430_0 *a1, struct s_14192a430_1 *a2, uint32_t a3, struct s_140114e20_0 *a4, uint64_t a5);
-float sub_14192a7e0(struct s_145452630_0 *a1, struct s_140a597a0_1 *a2, struct s_14192a8d0_0 *a3, struct s_145452630_1 *a4, uint16_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9);
-uint128_t sub_14192a8d0(struct s_14192a8d0_0 *a1, void *a2);
+void sub_14192a7e0(struct s_145452630_0 *a1, struct s_140a597a0_1 *a2, struct s_14192a8d0_0 *a3, struct s_145452630_1 *a4, uint16_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9);
+void sub_14192a8d0(struct s_14192a8d0_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

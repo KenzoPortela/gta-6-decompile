@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/14457e370.h"
 #include "unsorted/1400535c0.h"
-#include "unsorted/14025e3c0.h"
 #include "unsorted/1405d88b0.h"
+#include "unsorted/141fee7a0.h"
 #include "unsorted/1445636a0.h"
 #include "unsorted/144566140.h"
 
@@ -32,7 +32,7 @@ uint64_t sub_14457e370(struct s_14457e370_0 *a1, uint32_t a2, uint32_t a3)
     *(ptr_u *)local_68 = (void *)&g_146633790;
     *(uint32_u *)&local_68[48] = a2;
     *(uint32_u *)&local_68[52] = a3;
-    sub_14457e450(((struct class_146630ff0 *)(a1)), ((struct class_146633790 *)(local_68)));
+    sub_14457e450(a1, local_68);
     *(ptr_u *)local_68 = (void *)&g_1466330e0;
     v3 = *(ptr_u *)&local_68[16];
     if (v3 != NULL) {
@@ -68,9 +68,9 @@ void sub_14457e450(struct s_14457e450_0 *a1, struct class_146633790 *a2)
         return;
     }
     v3 = (struct s_1445658d0_0 *)a1->f0x58_64;
-    v4 = (struct class_146633790 *)sub_1445658d0(v3, 56, ((struct s_140004b40_0 *)(((char *)((void *)v3)) + 112)));
+    v4 = (struct class_146633790 *)sub_1445658d0(v3, 56, (void *)v3 + 112);
     if (v4 != NULL) {
-        v4->vt = ((struct class_146633790_vtbl *)((void *)&g_146632fc0));
+        v4->vt = (void *)&g_146632fc0;
         v5 = (void *)a2->f0x8_64;
         if (v5 == NULL) {
             v6 = 0;
@@ -79,7 +79,7 @@ void sub_14457e450(struct s_14457e450_0 *a1, struct class_146633790 *a2)
             v6 = a2->f0x8_64;
         }
         v4->f0x8_64 = v6;
-        v4->vt = ((struct class_146633790_vtbl *)((void *)&g_1466330e0));
+        v4->vt = (void *)&g_1466330e0;
         v7 = (void *)a2->f0x10_64;
         if (v7 == NULL) {
             v8 = 0;
@@ -88,13 +88,13 @@ void sub_14457e450(struct s_14457e450_0 *a1, struct class_146633790 *a2)
             v8 = a2->f0x10_64;
         }
         v4->f0x10_64 = v8;
-        *(uint128_u *)(((char *)((void *)v4)) + 24) = *(uint128_u *)(((char *)((void *)a2)) + 24);
+        *(uint128_u *)((void *)v4 + 24) = *(uint128_u *)((void *)a2 + 24);
         v4->f0x28_64 = a2->f0x28_64;
-        v4->vt = ((struct class_146633790_vtbl *)((void *)&g_146633790));
+        v4->vt = (void *)&g_146633790;
         v4->f0x30_64 = a2->f0x30_64;
     }
-    if (((uint8_t)a2->vt->vf3(a2)   & 0x10) != 0) {
-        sub_144565970(((struct class_1466310c8 *)(a1->f0x58_64))); return;
+    if ((((uint8_t (*)(FD_ANYARGS))a2->vt->vf3)(a2)   & 0x10) != 0) {
+        sub_144565970(a1->f0x58_64); return;
     }
     return;
 }

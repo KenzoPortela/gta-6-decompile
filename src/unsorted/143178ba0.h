@@ -49,9 +49,9 @@ extern const uint8_t g_1463cf520[];
 extern const uint8_t g_1463d1870[];
 extern uint64_t g_146abac20;
 
-void sub_143178ba0(void);
+struct class_1463d1870 *sub_143178ba0(void);
 void sub_143178be0(uint64_t a1, struct class_1463d1870 *a2);
-void class_1463d1870__vf1(uint64_t a1, uint64_t a2, uint32_t a3);
+struct class_1463cf520 *class_1463d1870__vf1(uint64_t a1, uint64_t a2, uint32_t a3);
 struct class_14659e650 *class_1463d1870__vf3(void);
 
 #ifdef __cplusplus

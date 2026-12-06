@@ -97,7 +97,7 @@ extern uint64_t g_14875b648;
 
 void sub_140c2e6a0(struct s_140c2e720_0 *a1);
 void sub_140c2e6b0(struct s_140c2e6b0_0 *a1, struct class_1463cbb20 *a2);
-void sub_140c2e720(struct s_140c2e720_0 *a1, uint8_t a2);
+uint64_t sub_140c2e720(struct s_140c2e720_0 *a1, uint8_t a2);
 void sub_140c2e890(struct s_140c2e890_0 *a1);
 void sub_140c2e9d0(struct s_140c2e9d0_0 *a1);
 void sub_140c2ea10(struct s_140c2ea10_0 *a1);

@@ -31,10 +31,10 @@ int32_t class_1462f76c0::vf4()
         return v1;
     }
     if (this->f0xa8_8 != 0) {
-        v4 = (struct s_14129d310_33 *)sub_14504fd40(((struct s_1400016d0_33 *)(this->f0x108_64)));
+        v4 = (struct s_14129d310_33 *)sub_14504fd40(this->f0x108_64);
         if (v4 != NULL) {
             v5 = (void *)v4->f0x70_64;
-            if (v5 != NULL && (v6 = rol8(*(uint8_t *)(((char *)(v5)) + 171), 3), (rol8(rol8(*(uint8_t *)(((char *)(v5)) + 170) ^ v6, 4), (v6 | 4) & 0x1f) & 1) == 0)) {
+            if (v5 != NULL && (v6 = rol8(*(uint8_t *)(v5 + 171), 3), (rol8(rol8(*(uint8_t *)(v5 + 170) ^ v6, 4), (v6 | 4) & 0x1f) & 1) == 0)) {
                 return v1;
             }
         }

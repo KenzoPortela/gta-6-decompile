@@ -13,9 +13,9 @@ int8_t sub_140a16350(void)
     return 1;
 }
 
-float sub_140a16370(uint8_t a1)
+void sub_140a16370(uint8_t a1)
 {
-    uint32_t v1, v2, v3, v7;
+    uint32_t v1, v2, v3;
     uint64_t v4, v5, v6;
 
     v1 = *(uint32_u *)&g_14909077c;
@@ -41,7 +41,6 @@ float sub_140a16370(uint8_t a1)
             v6 = v6 + 1;
         } while (v6 < *(uint32_u *)&g_14909077c);
     }
-    v7 = *(uint32_u *)&g_14abbef4c;
-    *(uint32_u *)&g_146bd1664 = v7;
-    return as_f32(v7);
+    *(uint32_u *)&g_146bd1664 = *(uint32_u *)&g_14abbef4c;
+    return;
 }

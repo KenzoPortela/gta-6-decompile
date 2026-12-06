@@ -58,7 +58,7 @@ struct s_140d7a280_2;
 struct s_1450a3c90_1;
 struct s_140d7a280_2;
 
-void sub_140d7b0b0(struct class_1466d22f0 *a1, struct s_1450a3c90_1 *a2, struct s_1450a3e60_2 *a3);
+int16_t sub_140d7b0b0(struct class_1466d22f0 *a1, struct s_1450a3c90_1 *a2, struct s_1450a3e60_2 *a3);
 
 #ifdef __cplusplus
 }

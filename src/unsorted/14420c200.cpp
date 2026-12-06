@@ -6,5 +6,5 @@
 
 void class_1465b5f10::vf14()
 {
-    sub_14092c610(((struct s_1405cb100_0 *)(((char *)((void *)this)) + 408))); return;
+    sub_14092c610((void *)this + 408); return;
 }

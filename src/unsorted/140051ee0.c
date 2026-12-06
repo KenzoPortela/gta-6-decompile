@@ -5,11 +5,13 @@
 uint64_t sub_140051ee0(struct s_140051ee0_0 *a1, uint64_t a2)
 {
     uint8_t v1;
+    uint64_t v2;
 
-    if (__builtin_expect(!!(((uint8_t)a2 & 0x40) != 0 && a1 != NULL), 0)) {
+    if (((uint8_t)a2 & 0x40) != 0 && a1 != NULL) {
         v1 = a1->f0x34_8;
+        v2 = (a2 & 0xffffffffffffff00) | v1;
         if ((v1 & 1) != 0) {
-            return sub_140051f00(a1->f0x18_64, (a2 & 0xffffffffffffff00) | v1);
+            return sub_140051f00(a1->f0x18_64, v2);
         }
     }
     return 0;

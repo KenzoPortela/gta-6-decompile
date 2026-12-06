@@ -6,10 +6,10 @@
 
 void sub_140577f60(struct class_14652c990 *a1)
 {
-    if (__builtin_expect(!!(a1->f0x30_8 != 0), 0)) {
+    if (a1->f0x30_8 != 0) {
         sub_145309ff0(a1, 5); return;
     }
-    if (__builtin_expect(!!((int32_t)a1->f0xd4_32 < 1), 1)) {
+    if ((int32_t)a1->f0xd4_32 < 1) {
         sub_145309ff0(a1, 10); return;
     }
     return;

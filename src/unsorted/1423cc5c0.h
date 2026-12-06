@@ -8,8 +8,9 @@ extern "C" {
 
 #define s_1423cc5c0_0 class_1461ced80
 struct class_1461ced80;
+struct s_1452fcc00_16;
 
-void sub_1423cc5c0(struct s_1423cc5c0_0 *a1, uint32_t a2, uint64_t a3);
+struct s_1452fcc00_16 *sub_1423cc5c0(struct s_1423cc5c0_0 *a1, uint32_t a2, uint64_t a3);
 
 #ifdef __cplusplus
 }

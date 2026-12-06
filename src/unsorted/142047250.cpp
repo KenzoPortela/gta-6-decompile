@@ -13,7 +13,7 @@ int32_t class_1464f8270::vf4(struct s_14004dc20_0 *a2)
 
     v1 = (struct s_142047250_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 != NULL) {
-        v2 = ((uint64_t)(sub_144dc05e0(v1->f0x9c_32, 0, 0)));
+        v2 = sub_144dc05e0(v1->f0x9c_32, 0, 0);
         if (v2 == 0) {
             return 0;
         }

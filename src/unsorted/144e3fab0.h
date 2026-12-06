@@ -15,7 +15,7 @@ struct s_144e3fab0_0;
 
 extern const uint8_t g_1462eb420[];
 
-uint64_t sub_144e3fab0(struct s_144e3fab0_0 *a1, uint64_t a2, uint32_t a3, uint64_t a4);
+void sub_144e3fab0(struct s_144e3fab0_0 *a1, uint64_t a2, uint32_t a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

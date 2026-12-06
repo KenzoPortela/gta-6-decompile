@@ -6,10 +6,13 @@
 
 struct s_140603d80_0 *sub_140603d80(struct s_140603d80_0 *a1)
 {
+    void *v1;
+
     sub_140603f20(a1);
     sub_140603f20((void *)a1 + 192);
     sub_140603f20((void *)a1 + 384);
     sub_140603f20((void *)a1 + 576);
+    v1 = (void *)a1 + 768;
     a1->f0x310_64 = 0xffffffff00000000;
     sub_14506f020((void *)a1 + 784);
     a1->f0x3f0_64 = 0xffffffff00000000;
@@ -24,7 +27,7 @@ struct s_140603d80_0 *sub_140603d80(struct s_140603d80_0 *a1)
     a1->f0x774_8 = a1->f0x774_8 & 0xfc;
     a1->f0x780_64 = 0xffffffff00000000;
     sub_14506f020((void *)a1 + 1920);
-    sub_140603f00((void *)a1 + 768);
+    sub_140603f00(v1);
     a1->f0x8a0_64 = 0;
     *(uint128_t *)((void *)a1 + 2224) = 0;
     *(v256_u *)((void *)a1 + 2160) = v256(0, 0, 0, 0);

@@ -8,25 +8,28 @@
 #include "unsorted/1427d6bd0.h"
 #include "unsorted/14402cc00.h"
 
-void class_1462f6780::vf1(void *a2)
+int8_t class_1462f6780::vf1(void *a2)
 {
-    uint32_t v1;
+    uint64_t v1, v3;
+    uint32_t v2;
     uint32_t local_20;
     uint32_t local_1c;
 
-    sub_1427d6d50(&local_1c);
-    v1 = *(uint32_u *)a2;
-    if (local_1c != v1) {
-        local_20 = v1;
-        class_1462f2660__vf1(((uint64_t)((struct class_1462f2660 *)__noarg)), &local_20);
+    sub_1427d6d50(&local_1c,   &v1);
+    v2 = *(uint32_u *)a2;
+    if (local_1c == v2) {
+        v3 = (v1 & 0xffffffffffffff00) | 1;
+    } else {
+        local_20 = v2;
+        v3 = class_1462f2660__vf1((struct class_1462f2660 *)__noarg, &local_20);
     }
-    return;
+    return v3;
 }
 
-void class_1462f6780__vf2(uint64_t a1, void *a2)
+void *class_1462f6780__vf2(uint64_t a1, void *a2)
 {
     sub_1427d6d50(a2);
-    return;
+    return a2;
 }
 
 void class_1462f6780::vf8()
@@ -35,7 +38,7 @@ void class_1462f6780::vf8()
 
     ((struct class_1462f2660 *)((struct class_1462f2660 *)this))->vf8();
     v1 = this->f0x7c_32;
-    sub_1427d2200(((struct class_1462f2660 *)(this)), this->f0x78_32, v1);
+    sub_1427d2200(this, this->f0x78_32, v1);
     sub_14220f1e0(0x925e7c84, v1); return;
 }
 
@@ -50,7 +53,7 @@ __regs_t class_1462f6780::vf14(float a2)
         v2 = this->f0x80_f32 - a2;
         this->f0x80_f32 = v2;
         if (0.0f >= v2) {
-            return __tailcall(sub_140864100(((struct class_1462f1ef0 *)(this)), 0x4bcd2941));
+            return __tailcall(sub_140864100(this, 0x4bcd2941));
         }
         xmm0 = (uint128_t)as_u32(v2);
     }

@@ -4,7 +4,7 @@
 #include "unsorted/140006410.h"
 #include "unsorted/144da7570.h"
 
-void sub_141a1a230(struct s_141a1a230_0 *a1)
+uint64_t sub_141a1a230(struct s_141a1a230_0 *a1)
 {
     struct s_141a1a230_32 *v1;
     uint64_t v2;
@@ -21,5 +21,5 @@ void sub_141a1a230(struct s_141a1a230_0 *a1)
             VTCALL(v4, 0)(a1);
         }
     }
-    sub_140006410(v1->f0x28_64); return;
+    return sub_140006410(v1->f0x28_64);
 }

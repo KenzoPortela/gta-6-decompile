@@ -8,7 +8,7 @@
 #include "unsorted/1412c7770.h"
 #include "unsorted/144d18ce0.h"
 
-void sub_144d09970(uint64_t a1, struct s_144d09970_1 *a2, struct s_144d09970_2 *a3, struct s_1412c7770_0 *a4, uint64_t a5, uint64_t a6)
+uint64_t sub_144d09970(uint64_t a1, struct s_144d09970_1 *a2, struct s_144d09970_2 *a3, struct s_1412c7770_0 *a4, uint64_t a5, uint64_t a6)
 {
     struct s_144d09970_32 *v1;
     struct s_144d09970_33 *v2;
@@ -36,18 +36,18 @@ void sub_144d09970(uint64_t a1, struct s_144d09970_1 *a2, struct s_144d09970_2 *
     if (v7 != 0) {
         v8 = v7;
     } else {
-        sub_144d18ce0(*(uint64_u *)(v2->f0x28_64 + 152));
+        v2 = (struct s_144d09970_33 *)sub_144d18ce0(*(uint64_u *)(v2->f0x28_64 + 152));
         v8 = a2->f0xb8_8;
         v3 = (struct s_144d09970_34 *)__clobbered_rdx;
     }
     if ((v8 & 1) == 0) {
-        sub_1412c7770(a4, local_30);
+        v2 = (struct s_144d09970_33 *)sub_1412c7770(a4, local_30);
         v3 = (struct s_144d09970_34 *)__clobbered_rdx;
     }
     v9 = v4->f0x60_32;
     v4->f0x60_32 = v9 - 1;
     if (v9 == 1) {
-        sub_140d0a190(v5, v3); return;
+        return sub_140d0a190(v5, v3);
     }
-    return;
+    return (uint64_t)v2;
 }

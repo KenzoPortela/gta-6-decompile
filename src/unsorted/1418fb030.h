@@ -45,7 +45,7 @@ struct s_1403c49a0_0;
 struct s_1418fb030_1;
 struct s_1418fb160_0;
 
-int8_t sub_1418fb030(struct s_1418fb030_0 *a1, struct s_1418fb030_1 *a2);
+void sub_1418fb030(struct s_1418fb030_0 *a1, struct s_1418fb030_1 *a2);
 float sub_1418fb150(float a1, float a2);
 void sub_1418fb160(struct s_1418fb160_0 *a1, uint32_t a2);
 float sub_1418fb170(float a1, float a2);

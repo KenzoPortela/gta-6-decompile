@@ -31,14 +31,15 @@ void sub_1408260b0(struct s_1408260b0_0 *a1)
                     v6 = *(ptr_u *)&g_149e4ff08;
                     v7 = v6;
                     v8 = ((uint64_t)(uint32_t)v5 << 3) + ((uint64_t)(uint32_t)v5 << 4);
-                    do {
+                    for (;;) {
                         if (v7->f0x0_64 == v3) {
                             v7->f0x10_8 = 0;
                             break;
                         }
+                        if (v8 == 24) break;
                         v7 = (void *)v7 + 24;
                         v8 = v8 - 24;
-                    } while (v8 != 0);
+                    }
                     if (v5 >= 1) {
                         v9 = v5 - 1;
                         v10 = (void *)v6 + (uint64_t)v9 * 24;

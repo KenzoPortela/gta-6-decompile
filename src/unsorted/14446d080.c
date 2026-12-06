@@ -50,7 +50,7 @@ int8_t sub_14446d080(struct s_14446d080_0 *a1, void *a2)
                 v9 = 1;
                 return v9 & (uint8_t)0;
             }
-            ((void (*)(FD_ANYARGS))sub_1457dccf0)(v5, v6,   &v8);
+            sub_1457dccf0(v5, v6,   &v8);
             v5 = (struct s_14446d080_32 *)__clobbered_rcx;
         } else if (v7 == -1684211616) {
             v8 = VCALL(v5, 0)(v5, 11);
@@ -58,7 +58,7 @@ int8_t sub_14446d080(struct s_14446d080_0 *a1, void *a2)
                 v9 = 1;
                 return v9 & (uint8_t)0;
             }
-            ((void (*)(FD_ANYARGS))sub_142de2500)(v5->f0x11c_32, v5->f0x120_64, v6,   &v8);
+            sub_142de2500(v5->f0x11c_32, v5->f0x120_64, v6,   &v8);
             v5 = (struct s_14446d080_32 *)__clobbered_rcx;
         } else {
             if (v7 != 728112203) {
@@ -70,7 +70,7 @@ int8_t sub_14446d080(struct s_14446d080_0 *a1, void *a2)
                 v9 = 1;
                 return v9 & (uint8_t)0;
             }
-            ((int8_t (*)(FD_ANYARGS))sub_142e04cf0)(v5, v6,   &v8);
+            sub_142e04cf0(v5, v6,   &v8);
         }
     } else if (v7 > 1302376842) {
         if (v7 == 1450758447) {
@@ -79,7 +79,7 @@ int8_t sub_14446d080(struct s_14446d080_0 *a1, void *a2)
                 v9 = 1;
                 return v9 & (uint8_t)0;
             }
-            ((void (*)(FD_ANYARGS))sub_141910010)(v5, v6,   &v8);
+            sub_141910010(v5, v6,   &v8);
             v5 = (struct s_14446d080_32 *)__clobbered_rcx;
         } else {
             if (v7 != 1302376843) {
@@ -91,7 +91,7 @@ int8_t sub_14446d080(struct s_14446d080_0 *a1, void *a2)
                 v9 = 1;
                 return v9 & (uint8_t)0;
             }
-            ((int8_t (*)(FD_ANYARGS))sub_142e054b0)(v5, v6,   &v8);
+            sub_142e054b0(v5, v6,   &v8);
             v5 = (struct s_14446d080_32 *)__clobbered_rcx;
         }
     } else if (v7 == 1081223056) {
@@ -113,7 +113,7 @@ int8_t sub_14446d080(struct s_14446d080_0 *a1, void *a2)
             v9 = 1;
             return v9 & (uint8_t)0;
         }
-        ((void (*)(FD_ANYARGS))sub_1457dccf0)(v5, v6,   &v8);
+        sub_1457dccf0(v5, v6,   &v8);
         v5 = (struct s_14446d080_32 *)__clobbered_rcx;
     }
     v9 = 1;

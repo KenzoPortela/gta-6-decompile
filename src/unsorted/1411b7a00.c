@@ -3,7 +3,6 @@
 #include "unsorted/1411b7a00.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140004430.h"
-#include "unsorted/140006660.h"
 #include "unsorted/140032520.h"
 #include "unsorted/140037a50.h"
 #include "unsorted/140056cb0.h"
@@ -878,7 +877,7 @@ void sub_1411b8950(void)
     v55 = (struct s_1411b8950_44 *)sub_145098300();
     v56 = (struct s_1411b8950_45 *)v55->f0x8_64;
     v57 = *(uint16_u *)&g_14a943ab8;
-    if ((uint16_t)(v56->f0x12_16 - 1) >= v57) {
+    if ((uint16_t)((uint32_t)v56->f0x12_16 - 1) >= v57) {
         v58 = v57;
     } else {
         *(uint16_u *)&local_78[4] = v55->f0x1c_16;
@@ -889,7 +888,7 @@ void sub_1411b8950(void)
     }
     v59 = (struct s_1411b8950_46 *)sub_145098310();
     v60 = (struct s_1411b8950_47 *)v59->f0x8_64;
-    if ((uint16_t)(v60->f0x12_16 - 1) < v58) {
+    if ((uint16_t)((uint32_t)v60->f0x12_16 - 1) < v58) {
         *(uint16_u *)&local_78[4] = v59->f0x1c_16;
         *(uint32_u *)local_78 = v59->f0x18_32;
         v2->f0x121a4_8 = 1;

@@ -21,11 +21,11 @@ struct class_1463e5af0 { union { struct class_1463e5af0_vtbl *vt; uint64_t f0x0_
 struct class_1463e5af0 * ctor(struct s_140014c20_0 *a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1463e5af0) == 1040, "");
+_Static_assert(sizeof(struct class_1463e5af0) == 1640, "");
 
 struct s_140014c20_0;
 
-int8_t sub_141ba9640(struct s_145d4bf70_1 *a1);
+void sub_141ba9640(struct s_145d4bf70_1 *a1);
 
 #ifdef __cplusplus
 }

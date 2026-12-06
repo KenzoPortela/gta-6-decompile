@@ -60,7 +60,7 @@ void sub_14042aa20(struct class_146687200 *a1, void *a2)
 
     v1 = (struct s_14042aa20_32 *)a1->f0x8_64;
     v2 = v1->f0x2c_16;
-    if (__builtin_expect(!!(v2 > 0), 0)) {
+    if (v2 > 0) {
         sub_14042ab80(((struct class_1463cda20 *)(((char *)((void *)a1)) + 160)), (uint16_t)v2, a2);
         v1 = (struct s_14042aa20_32 *)a1->f0x8_64;
     }

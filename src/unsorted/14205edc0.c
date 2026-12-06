@@ -9,9 +9,9 @@ void sub_14205edc0(uint32_t a1)
 {
     struct s_14205edc0_32 *v1;
     struct s_14205edc0_33 *v2;
-    void *v3, *v7;
-    uint32_t v4, v5, v6, v8, v9, v10, v12;
-    struct s_14205edc0_34 *v11;
+    void *v3, *v7, *v9;
+    uint32_t v4, v5, v6, v8, v10, v11, v13;
+    struct s_14205edc0_34 *v12;
 
     v1 = (struct s_14205edc0_32 *)sub_144d9f7c0(a1);
     if (v1 == NULL) {
@@ -29,23 +29,24 @@ void sub_14205edc0(uint32_t a1)
         v7 = v3 + (uint64_t)v6 * 400;
         v8 = movemask8x16(v_eq8x16(*(uint128_u *)v7, u128(0x1818181818181818, 0x1818181818181818)));
         if (v8 == 0) goto continue_14205eeba;
-        v9 = (uint16_t)v8;
+        v9 = v7 + 16;
+        v10 = (uint16_t)v8;
         do {
-            v10 = ctz32(v9);
-            if (*(uint32_u *)(v7 + 16 + (uint64_t)v10 * 24) != 0x12110fe4) goto continue_14205eeaf;
-            v11 = *(ptr_u *)(v3 + (uint64_t)(((v6 << 4) | v10) >> 4) * 400 + (uint64_t)(v10 & 0xf) * 24 + 24);
-            if (v11 == NULL || v11->f0xc_32 == 0 || v11->f0xf8_32 != 2) {
+            v11 = ctz32(v10);
+            if (*(uint32_u *)(v9 + (uint64_t)v11 * 24) != 0x12110fe4) goto continue_14205eeaf;
+            v12 = *(ptr_u *)(v3 + (uint64_t)(((v6 << 4) | v11) >> 4) * 400 + (uint64_t)(v11 & 0xf) * 24 + 24);
+            if (v12 == NULL || v12->f0xc_32 == 0 || v12->f0xf8_32 != 2) {
                 return;
             }
-            *(uint128_u *)((void *)v11 + 696) = 0;
-            v11->f0x288_64 = 0xbf800000bf800000;
-            v11->f0x290_16 = 0;
-            v11->f0x295_32 = 0;
-            sub_142dc68a0(v11); return;
+            *(uint128_u *)((void *)v12 + 696) = 0;
+            v12->f0x288_64 = 0xbf800000bf800000;
+            v12->f0x290_16 = 0;
+            v12->f0x295_32 = 0;
+            sub_142dc68a0(v12); return;
         continue_14205eeaf:
-            v12 = (v9 - 1) & v9;
-            v9 = v12;
-        } while (v9 != 0);
+            v13 = (v10 - 1) & v10;
+            v10 = v13;
+        } while (v10 != 0);
     continue_14205eeba:
         v5 = v6 + 1;
     }

@@ -20,7 +20,7 @@ struct s_141987520_0;
 extern uint32_t g_149e38ff4;
 extern uint32_t g_149e38ff8;
 
-float sub_141987520(struct s_141987520_0 *a1);
+void sub_141987520(struct s_141987520_0 *a1);
 
 #ifdef __cplusplus
 }

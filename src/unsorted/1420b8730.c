@@ -20,7 +20,10 @@ int8_t sub_1420b8730(void)
     struct s_1420b8730_34 *v5;
 
     v1 = sub_140512ae0();
-    if (v1 == 0 || v1 == (uint64_t)&g_14ab7b190) {
+    if (v1 == 0) {
+        return 0;
+    }
+    if (v1 == (uint64_t)&g_14ab7b190) {
         return 0;
     }
     if ((uint8_t)sub_144f7b6a0() != 0) {

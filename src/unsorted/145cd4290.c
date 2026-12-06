@@ -10,7 +10,7 @@
 #include "unsorted/1428da7a0.h"
 #include "unsorted/1428ff1b0.h"
 
-uint128_t sub_145cd4290(void)
+void sub_145cd4290(void)
 {
     v256_t v1;
 
@@ -89,5 +89,5 @@ uint128_t sub_145cd4290(void)
     *(uint64_u *)&g_149588ab0 = 0;
     *(uint8_t *)&g_149588ab8 = 0;
     *(uint128_u *)&g_149588abc = 0;
-    return sub_140435d90(&g_149588660);
+    sub_140435d90(&g_149588660); return;
 }

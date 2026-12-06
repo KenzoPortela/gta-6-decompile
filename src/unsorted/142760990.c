@@ -65,8 +65,7 @@ void sub_142760990(struct s_142760990_0 *a1, struct s_142760990_1 *a2)
     v5 = a2->f0x50_32;
     if (v5 < 0 && (((*(uint32_u *)&g_14a9437ac << 4) ^ v5) & 0x7ffffff0) != 0) {
         v6 = (uint32_t)sub_144f244b0((uint8_t)a2->f0x54_32, (uint32_t)(v5 + 1) & 0xf);
-        v7 = a2->f0x50_32;
-        a2->f0x50_32 = (uint32_t)v5 == v7 ? v6 : v7;
+        v7 = atomic_cas32((uint64_t)&a2->f0x50_32, (uint32_t)v5, v6);
         v8 = v6;
     } else {
         v8 = v5;

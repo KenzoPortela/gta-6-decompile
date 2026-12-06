@@ -37,36 +37,36 @@ void sub_140b39da0(struct s_1440ab850_0 *a1, int32_t a2)
     sub_140b39e10(a1, local_14); return;
 }
 
-uint64_t sub_140b39dd0(void *a1, int32_t a2)
+void sub_140b39dd0(void *a1, int32_t a2)
 {
-    uint64_t v1;
+    uint32_t v1;
 
-    if (__builtin_expect(!!(a2 > 29), 0)) {
+    if (a2 > 29) {
         if (a2 == 31) {
             v1 = 0x2fd1deea;
             *(uint32_u *)a1 = v1;
-            return v1;
+            return;
         }
         if (a2 == 30) {
             v1 = 0x110935eb;
             *(uint32_u *)a1 = v1;
-            return v1;
+            return;
         }
     } else {
         if (a2 == -1) {
             v1 = 0x8451f94f;
             *(uint32_u *)a1 = v1;
-            return v1;
+            return;
         }
-        if (__builtin_expect(!!(a2 == 29), 0)) {
+        if (a2 == 29) {
             v1 = 0xc090afad;
             *(uint32_u *)a1 = v1;
-            return v1;
+            return;
         }
     }
     v1 = 0;
     *(uint32_u *)a1 = v1;
-    return v1;
+    return;
 }
 
 void sub_140b39e10(struct s_1440ab850_0 *a1, uint32_t a2)

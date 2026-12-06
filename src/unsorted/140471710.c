@@ -13,7 +13,7 @@ uint128_t sub_140471710(struct s_140471710_0 *a1, uint128_t a2, float a3)
         return sub_145298ea0(a1, a2);
     }
     v2 = a1->f0x28_f32;
-    if (__builtin_expect(!!(v2 > a3), 0)) {
+    if (v2 > a3) {
         v3 = sub_145298ea0((void *)a1 + 12, a2);
         v4 = as_f32((uint32_t)sub_145298ea0(a1, a2));
         v5 = insert128(v3, as_u32(as_f32((uint32_t)v3) - v4), 0, 32);
@@ -21,13 +21,13 @@ uint128_t sub_140471710(struct s_140471710_0 *a1, uint128_t a2, float a3)
         v7 = v2 - v1;
     } else {
         v8 = a1->f0x2c_f32;
-        if (__builtin_expect(!!(v8 >= a3), 0)) {
+        if (v8 >= a3) {
             a1 = (void *)a1 + 12;
             return sub_145298ea0(a1, a2);
         }
         v9 = a1->f0x30_f32;
         v10 = sub_145298ea0((void *)a1 + 24, a2);
-        if (__builtin_expect(!!(!(v9 > a3)), 1)) {
+        if (!(v9 > a3)) {
             return v10;
         }
         v4 = as_f32((uint32_t)sub_145298ea0((void *)a1 + 12, a2));

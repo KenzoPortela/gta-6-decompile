@@ -32,7 +32,7 @@ extern const uint8_t g_1465314b0[];
 
 int8_t class_146530a00__vf1(uint64_t a1, uint32_t a2);
 void *class_146530a00__vf2(uint64_t a1, void *a2);
-void sub_143b9ba90(struct s_143b9ba90_0 *a1);
+uint64_t sub_143b9ba90(struct s_143b9ba90_0 *a1);
 int8_t class_1465314b0__vf1(uint64_t a1, uint32_t a2);
 struct class_14659e650 *class_1465314b0__vf6(void);
 

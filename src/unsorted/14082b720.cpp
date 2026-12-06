@@ -13,7 +13,7 @@ void sub_14082b720(struct s_14082b720_0 *a1, struct s_14082b720_1 *a2, void *a3,
     void *v1, *v2;
     uint128_t local_48;
 
-    class_1463cd390__vf15((struct class_1463cd390 *)a1, 5, 1);
+    ((struct class_1463cd390 *)((struct class_1463cd390 *)a1))->vf15(5, 1, (uint64_t)(0));
     v1 = ((char *)((void *)a1)) + 16;
     sub_1453b9a60(((struct s_1412c9640_32 *)(v1)));
     VCALL(a2, 138)(a2, &local_48, 0);
@@ -30,7 +30,7 @@ void sub_14082b720(struct s_14082b720_0 *a1, struct s_14082b720_1 *a2, void *a3,
     return;
 }
 
-int32_t class_1463cd390__vf15(struct class_1463cd390 *self, uint32_t a2, uint8_t a3)
+int32_t class_1463cd390::vf15(uint32_t a2, uint8_t a3, uint64_t x1)
 {
-    return ((struct class_1463cd210 *)((struct class_1463cd210 *)self))->vf15(a2, a3, 0);
+    return ((struct class_1463cd210 *)((struct class_1463cd210 *)this))->vf15(a2, a3, 0);
 }

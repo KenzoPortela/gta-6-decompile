@@ -13,7 +13,7 @@
 #include "unsorted/1457780a0.h"
 #include "unsorted/1457838d0.h"
 
-int32_t sub_145af78a0(void)
+void sub_145af78a0(void)
 {
     uint128_t v1;
 
@@ -35,7 +35,7 @@ int32_t sub_145af78a0(void)
     *(uint128_t *)&g_149aacab0 = v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v1, v1), u128(0x3f7fb0823f7fb082, 0x3f7fb0823f7fb082)), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v1, v1), u128(0x3f13b6463f13b646, 0x3f13b6463f13b646));
     *(uint64_u *)&g_149aacac4 = 0;
     *(v256_u *)&g_149aacad0 = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }
 
 void sub_145af7980(void)

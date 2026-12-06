@@ -40,7 +40,7 @@ void sub_145821ae0(void *a1, void *a2)
     return;
 }
 
-int8_t sub_145821ba0(uint32_t a1, void *a2)
+void sub_145821ba0(uint32_t a1, void *a2)
 {
     struct s_144e7e0f0_0 *v1;
     uint32_t v2;
@@ -52,5 +52,5 @@ int8_t sub_145821ba0(uint32_t a1, void *a2)
     if (v3 != NULL) {
         *(uint32_u *)a2 = v3->f0x8_32;
     }
-    return v3 != NULL;
+    return;
 }

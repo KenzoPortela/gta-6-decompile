@@ -8,8 +8,8 @@
 
 void class_14665a4f0::vf95()
 {
-    if ((uint8_t)sub_141096800(((struct class_1464029b0 *)(sub_145311de0(((struct s_1401774e0_36 *)(this))))), ((struct s_14005d3e0_40 *)(((char *)((void *)this)) + 720))) == 0) {
-        sub_140a45360(((struct s_140439100_0 *)(this))); return;
+    if ((uint8_t)sub_141096800(sub_145311de0(this), (void *)this + 720) == 0) {
+        sub_140a45360(this); return;
     }
     return;
 }

@@ -6,26 +6,26 @@
 #include "unsorted/141401460.h"
 #include "unsorted/1450e0d10.h"
 
-void class_146274e10::vf140()
+struct class_146274e10 *class_146274e10::vf140()
 {
-    struct s_1458b8570_32 *v1;
+    struct s_1458b8570_16 *v1;
 
-    v1 = (struct s_1458b8570_32 *)sub_140871a00();
+    v1 = (struct s_1458b8570_16 *)sub_140871a00();
     if (v1 != NULL) {
         ((struct class_146274e10 *)((struct class_146274e10 *)v1))->ctor();
-        sub_140872380(((struct class_14625cbb0 *)(this)), ((struct class_14625c0a0 *)(v1)), 1);
+        sub_140872380(this, v1, 1);
         v1->f0x140_64 = this->f0x140_64;
-        *(uint128_t *)(((char *)((void *)v1)) + 304) = *(uint128_t *)(((char *)((void *)this)) + 304);
+        *(uint128_t *)((void *)v1 + 304) = *(uint128_t *)((void *)this + 304);
     }
-    return;
+    return v1;
 }
 
 struct class_146274e10 *class_146274e10::ctor()
 {
     ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->ctor();
-    this->vt = ((struct class_146274e10_vtbl *)((void *)&g_146274e10));
+    this->vt = (void *)&g_146274e10;
     this->f0x130_64 = 0;
-    sub_1450e1440(((struct s_1408f7fa0_0 *)(((char *)((void *)this)) + 312)), 0);
+    sub_1450e1440((void *)this + 312, 0);
     this->f0x10_32 = 504;
     return this;
 }

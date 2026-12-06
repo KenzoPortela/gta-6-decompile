@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/140d2f620.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/144dc06e0.h"
 
 int32_t sub_140d2f620(struct s_140d2f620_0 *a1)
@@ -19,16 +18,16 @@ int32_t sub_140d2f620(struct s_140d2f620_0 *a1)
 int8_t sub_140d2f630(void *a1)
 {
     uint32_t v1, v3, v5, v6, v7;
-    uint64_t v2, v9;
+    uint64_t v2, v9, v10, v17;
     struct s_140d2f630_32 *v4;
-    uint128_t v8, v12, v13, v14;
-    uint8_t v10, v15;
-    float v11;
+    uint128_t v8, v13, v14, v15;
+    uint8_t v11, v16;
+    float v12;
     uint128_t local_68;
     uint128_t local_58;
 
     v1 = *(uint32_u *)&g_149e70c3c;
-    if (__builtin_expect(!!(v1 != 0), 0)) {
+    if (v1 != 0) {
         v2 = 0;
         for (;;) {
             v3 = *(uint32_u *)(g_149e70c40 + (v2 << 2));
@@ -45,24 +44,26 @@ int8_t sub_140d2f630(void *a1)
         }
     }
     v7 = *(uint32_u *)&g_149e70ce4;
-    if (__builtin_expect(!!(v7 == 0), 1)) {
+    if (v7 == 0) {
         return 0;
     }
     v8 = *(uint128_t *)(a1 + 112);
-    v9 = 32;
-    v10 = v1;
+    v9 = (uint64_t)v7 << 5;
+    v10 = 32;
+    v11 = v1;
     for (;;) {
         local_68 = v8;
         sub_144dc3790(&local_68, &local_58);
-        v11 = *(float_u *)(g_149e70cd0 + v9);
-        v12 = v_fsub32x4(*(uint128_t *)(g_149e70ce0 + v9), local_58);
-        v13 = v_shuffle32x4(v_fmul32x4(v12, v12), 0, 0, 1, 2, 7);
-        v14 = v_fadd32x4(v_shuffle32x4(v13, v13, 0, 2, 4, 6), v_shuffle32x4(v13, v13, 1, 3, 5, 7));
-        v15 = v11 * v11 >= as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7)));
-        v10 = v15;
-        if ((((uint64_t)v7 << 5 == v9) | v15) == 1) {
-            return v10;
+        v12 = *(float_u *)(g_149e70cd0 + v10);
+        v13 = v_fsub32x4(*(uint128_t *)(g_149e70ce0 + v10), local_58);
+        v14 = v_shuffle32x4(v_fmul32x4(v13, v13), 0, 0, 1, 2, 7);
+        v15 = v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7));
+        v16 = v12 * v12 >= as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v15, v15, 0, 2, 4, 6), v_shuffle32x4(v15, v15, 1, 3, 5, 7)));
+        v11 = v16;
+        v17 = v10 + 32;
+        if (((v9 == v10) | v16) == 1) {
+            return v11;
         }
-        v9 = v9 + 32;
+        v10 = v17;
     }
 }

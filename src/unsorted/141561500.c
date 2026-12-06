@@ -9,7 +9,7 @@
 
 int8_t sub_141561500(struct s_141561500_0 *a1, uint32_t a2, uint64_t a3, uint32_t a4, uint32_t a5)
 {
-    uint32_t v1;
+    uint32_t v1, v6;
     struct s_1457d1ec0_0 *v2;
     int64_t v3;
     uint64_t v4, v5;
@@ -30,7 +30,7 @@ int8_t sub_141561500(struct s_141561500_0 *a1, uint32_t a2, uint64_t a3, uint32_
             a1->f0x48_32 = v1 * 1000;
             a1->f0x0_8 = 3;
             a1->f0x50_32 = 0;
-            a1->f0x4c_32 = 1;
+            v6 = atomic_xchg32((uint64_t)&a1->f0x4c_32, 1);
             return 1;
         }
         v2 = (struct s_1457d1ec0_0 *)&g_146cb48e8;

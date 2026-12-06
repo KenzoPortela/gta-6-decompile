@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/1419243c0.h"
 #include "unsorted/140180fe0.h"
+#include "unsorted/14041fc70.h"
 #include "unsorted/140699030.h"
 
 struct s_1419243c0_0 *sub_1419243c0(struct s_1419243c0_0 *a1, uint32_t a2)
@@ -16,13 +17,13 @@ struct s_1419243c0_0 *sub_1419243c0(struct s_1419243c0_0 *a1, uint32_t a2)
 
 void sub_141924400(struct s_141924400_0 *a1, uint64_t a2)
 {
-    uint64_t v1;
+    struct s_141924430_16 *v1;
 
-    v1 = sub_141924430(a1, (a2 & 0xffffffffffff0000) | 256);
-    a1->f0x10_64 = v1;
-    *(uint128_u *)(v1 + 8) = 0;
-    a1->f0x8_64 = v1 + 32;
-    a1->f0x0_64 = v1;
+    v1 = (struct s_141924430_16 *)sub_141924430(a1, (a2 & 0xffffffffffff0000) | 256);
+    a1->f0x10_64 = (uint64_t)v1;
+    *(uint128_u *)((void *)v1 + 8) = 0;
+    a1->f0x8_64 = (uint64_t)v1 + 32;
+    a1->f0x0_64 = (uint64_t)v1;
     return;
 }
 
@@ -63,13 +64,13 @@ struct s_141924430_16 *sub_141924430(struct s_141924430_0 *a1, uint32_t a2)
 struct s_1419244a0_16 *sub_1419244a0(void *a1, uint32_t a2)
 {
     uint16_t v1;
-    void *v2;
+    struct class_14663bde0 *v2;
     uint64_t v3;
     struct s_1419244a0_16 *v4;
 
     v1 = (uint16_t)a2 > 256 ? a2 : 256;
     v2 = *(ptr_u *)&g_14abcc310;
-    v3 = VCALL(v2, 14)(v2, a1, (uint64_t)((uint32_t)v1 << 5) + 63, 0);
+    v3 = v2->vt->vf14__purecall(v2, a1, (uint64_t)((uint32_t)v1 << 5) + 63, 0);
     v4 = (struct s_1419244a0_16 *)((v3 + 31) & 0xffffffffffffffe0);
     v4->f0x2_16 = v1;
     v4->f0x0_16 = 0;

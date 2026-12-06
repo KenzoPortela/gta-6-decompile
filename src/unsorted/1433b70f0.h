@@ -20,7 +20,7 @@ extern uint8_t g_14875ba1d[];
 extern uint8_t g_14875ba1e[];
 extern uint8_t g_14875ba1f[];
 
-void sub_1433b70f0(void);
+uint64_t sub_1433b70f0(void);
 
 #ifdef __cplusplus
 }

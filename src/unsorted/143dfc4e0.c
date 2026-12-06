@@ -14,11 +14,11 @@ int8_t sub_143dfc4e0(struct s_143dfc4e0_0 *a1, struct s_1453d3ce0_1 *a2, uint8_t
     uint64_t v1, v4, v5, v11, v12, v16, v17, v18, v20, v21, v22;
     struct s_143dfc4e0_32 *v2;
     struct s_143dfc4e0_33 *v3;
-    void *v6, *v13, *v23, *v24;
+    void *v6, *v13, *v23, *v24, *v25;
     struct s_143dfc4e0_35 *v7, *v10;
     uint32_t v8, v9, v14, v19;
     struct s_1453d3ce0_0 *v15;
-    struct s_143dfc4e0_34 *v25;
+    struct s_143dfc4e0_34 *v26;
     uint8_t local_4d;
     uint8_t local_4c[12];
 
@@ -72,10 +72,11 @@ int8_t sub_143dfc4e0(struct s_143dfc4e0_0 *a1, struct s_1453d3ce0_1 *a2, uint8_t
                         v22 = ((uint32_t)(v20 >> 33) ^ (uint32_t)v20) & v19;
                         v23 = *(ptr_u *)(v21 + (v22 << 4));
                         if (v23 != NULL && v23 != v15) {
+                            v24 = (void *)(v21 + 16);
                             do {
-                                v22 = (uint32_t)(((v22 << 4) + (v21 + 16) - v21) >> 4) & v19;
-                                v24 = *(ptr_u *)(v21 + (v22 << 4));
-                            } while (v24 != NULL && v24 != v15);
+                                v22 = (uint32_t)(((v22 << 4) + (uint64_t)v24 - v21) >> 4) & v19;
+                                v25 = *(ptr_u *)(v21 + (v22 << 4));
+                            } while (v25 != NULL && v25 != v15);
                         }
                         v16 = v22 << 4;
                         v15 = *(ptr_u *)(v21 + v16 + 8);
@@ -93,10 +94,10 @@ int8_t sub_143dfc4e0(struct s_143dfc4e0_0 *a1, struct s_1453d3ce0_1 *a2, uint8_t
             } while (v5 < *(uint32_u *)local_4c);
         }
         if (local_4d == 0) break;
-        v25 = (struct s_143dfc4e0_34 *)a1->f0x18_64;
-        if ((v25->f0x10_8 & 0x10) == 0) break;
+        v26 = (struct s_143dfc4e0_34 *)a1->f0x18_64;
+        if ((v26->f0x10_8 & 0x10) == 0) break;
         v2 = (struct s_143dfc4e0_32 *)v2->f0x20_64;
-        *(uint64_u *)&local_4c[4] = ((uint64_t)v25 & 0xffffffffffffff00) | 1;
+        *(uint64_u *)&local_4c[4] = ((uint64_t)v26 & 0xffffffffffffff00) | 1;
     } while (v2 != NULL);
     return 0;
 }

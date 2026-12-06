@@ -6,7 +6,7 @@
 #include "unsorted/1405949b0.h"
 #include "unsorted/14105b8c0.h"
 
-void sub_142a80560(struct s_142a80560_0 *a1, struct s_14105bca0_1 *a2)
+uint64_t sub_142a80560(struct s_142a80560_0 *a1, struct s_14105bca0_1 *a2)
 {
     void *v1;
     int32_t v2;
@@ -38,6 +38,5 @@ void sub_142a80560(struct s_142a80560_0 *a1, struct s_14105bca0_1 *a2)
         *(uint64_u *)&local_1d8[8] = v3;
     }
     sub_14105ba10(a1, 0, a2);
-    VCALL(a1, 14)(a1, local_1d8, a2);
-    return;
+    return VCALL(a1, 14)(a1, local_1d8, a2);
 }

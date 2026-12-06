@@ -11,10 +11,10 @@ extern "C" {
 #define s_143d3c3a0_34 s_1405dc200_32
 #define s_143d3c3a0_35 s_140183fc0_32
 #define s_143d3c3a0_36 s_140502f70_0
-#define s_143d3c3a0_40 s_140003ab0_36
+#define s_143d3c3a0_40 s_140001140_32
 #define s_143d3c3a0_41 s_14096d100_52
 #define s_143d3c3a0_43 s_140004550_0
-#define s_143d3c3a0_44 s_140003ab0_36
+#define s_143d3c3a0_44 s_140001140_32
 #define s_143d3c3a0_46 s_1400e7bc0_33
 #define s_143d3c3a0_48 s_140001550_33
 #define s_143d3c3a0_49 s_141fe9870_0

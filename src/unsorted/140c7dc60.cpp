@@ -4,8 +4,8 @@
 #include "unsorted/140462760.h"
 #include "unsorted/140c7d420.h"
 
-void class_1463cc000::vf12(uint128_t a2)
+uint64_t class_1463cc000::vf12(uint128_t a2)
 {
     this->f0x398_32 = a2;
-    sub_140c7d6b0(((struct s_140463520_32 *)(this)), a2); return;
+    return sub_140c7d6b0(this, a2);
 }

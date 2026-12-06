@@ -26,7 +26,7 @@ int8_t sub_14210e3f0(struct class_146663950 *a1)
     if (v1 == NULL || (uint8_t)(v1->f0xfa_8 - 5) >= 2) {
         return 0;
     }
-    if ((uint8_t)VCALL(v1, 144)(v1, 1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 144))(v1, 1)   == 0) {
         return 0;
     }
     v2 = (struct s_14210e3f0_33 *)a1->f0x10_64;

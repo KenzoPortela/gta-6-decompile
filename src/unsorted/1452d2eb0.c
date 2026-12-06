@@ -12,7 +12,7 @@
 void sub_1452d2eb0(void)
 {
     struct s_1452d2eb0_32 *v1;
-    uint32_t v2, v5, v6, v9, v17, v18, v24, v26, v27, v28;
+    uint32_t v2, v5, v6, v9, v17, v18, v24, v26, v27, v28, v29;
     uint64_t v3, v8, v10;
     void *v4, *v7, *v11, *v22, *v25;
     uint128_t v12, v13, v14, v15, v16, v19, v20;
@@ -79,17 +79,18 @@ void sub_1452d2eb0(void)
         }
         v26 = v3 + 1;
         v27 = v9 > v26 ? v9 : v26;
+        v28 = v27 - 1;
         for (;;) {
-            if (v27 - 1 == (uint32_t)v3) {
+            if (v28 == (uint32_t)v3) {
                 v3 = v27;
                 break;
             }
-            v28 = (uint32_t)v3 + 1;
-            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v28 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
-                v3 = v28;
+            v29 = (uint32_t)v3 + 1;
+            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v29 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
+                v3 = v29;
                 break;
             }
-            v3 = v28;
+            v3 = v29;
         }
     } while ((uint32_t)v3 != v2);
     return;

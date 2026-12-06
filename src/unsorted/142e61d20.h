@@ -74,7 +74,7 @@ int8_t sub_142e61f60(struct s_142e61f60_0 *a1);
 uint64_t sub_142e61fe0(struct s_142e61fe0_0 *a1);
 int32_t sub_142e62030(uint32_t a1, uint32_t a2);
 uint64_t sub_142e62140(uint32_t a1);
-void sub_142e62190(uint32_t a1);
+uint64_t sub_142e62190(uint32_t a1);
 
 #ifdef __cplusplus
 }

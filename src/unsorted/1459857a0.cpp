@@ -18,14 +18,16 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/144fefc30.h"
 
-void sub_1459857a0(struct s_1459857a0_0 *a1)
+uint64_t sub_1459857a0(struct s_1459857a0_0 *a1)
 {
-    sub_1459857c0();
+    uint64_t v1;
+
+    v1 = sub_1459857c0();
     a1->f0x1b4_8 = 0;
-    return;
+    return v1;
 }
 
-void sub_1459857c0(void)
+uint64_t sub_1459857c0(void)
 {
     struct class_146186550 *v1;
     struct class_146186550 *v2;
@@ -37,16 +39,16 @@ void sub_1459857c0(void)
     v2 = (struct class_146186550 *)sub_144f97130(1152);
     ((struct class_146186550 *)(v2))->ctor_2();
     *(ptr_u *)&g_147bd2508 = v2;
-    sub_145985820(v2, 0); return;
+    return sub_145985820(v2, 0);
 }
 
-void sub_145985820(struct class_146186550 *a1, uint8_t a2)
+uint64_t sub_145985820(struct class_146186550 *a1, uint8_t a2)
 {
     sub_1401416f0(a1);
-    sub_140141730(((struct s_140141730_0 *)(a1)));
+    sub_140141730(a1);
     sub_145985860(a2);
-    sub_140141810(((struct s_140141730_0 *)(a1)));
-    sub_140141710(); return;
+    sub_140141810(a1);
+    return sub_140141710();
 }
 
 void sub_145985860(uint8_t a1)
@@ -78,9 +80,9 @@ struct class_146186550 *class_146186550::ctor_2()
 
     v1 = *(uint64_u *)&g_149975388;
     local_14 = 0xfffffff;
-    class_146186550__ctor(this, 0xba261fab, &local_14, v1, 0);
+    this->ctor(0xba261fab, &local_14, v1, 0);
     sub_144fefc30(&local_14);
-    this->vt = ((struct class_146186550_vtbl *)((void *)&g_146186550));
+    this->vt = (void *)&g_146186550;
     return this;
 }
 

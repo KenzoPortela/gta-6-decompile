@@ -28,7 +28,7 @@ struct s_1400016d0_33;
 
 extern v128_t g_149d17610;
 
-uint64_t sub_1409a4960(struct s_1409a4960_0 *a1, struct s_1409a4960_1 *a2, struct s_1409a4960_2 *a3);
+void sub_1409a4960(struct s_1409a4960_0 *a1, struct s_1409a4960_1 *a2, struct s_1409a4960_2 *a3);
 
 #ifdef __cplusplus
 }

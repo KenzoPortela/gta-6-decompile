@@ -11,19 +11,7 @@ _Static_assert(sizeof(struct class_1461d82e0_vtbl) == 288, "");
 #define FD_FIELDS_class_1461d82e0 FD_FIELDS_class_1461d2110 \
     union { \
         struct __attribute__((packed)) { \
-            uint8_t _pad_0x410[104]; \
-            uint32_t f0x478_32; \
-            uint32_t f0x47c_32; \
-            uint64_t f0x480_64;  \
-            uint8_t _pad_0x488[176]; \
-            uint32_t f0x538_32; \
-            uint32_t f0x53c_32; \
-            uint64_t f0x540_64;  \
-            uint8_t _pad_0x548[176]; \
-            uint32_t f0x5f8_32; \
-            uint32_t f0x5fc_32; \
-            uint64_t f0x600_64;  \
-            uint8_t _pad_0x608[176]; \
+            uint8_t _pad_0x668[80]; \
             uint32_t f0x6b8_32; \
             uint32_t f0x6bc_32; \
             uint64_t f0x6c0_64;  \
@@ -87,7 +75,7 @@ _Static_assert(sizeof(struct class_1461d82e0_vtbl) == 288, "");
             uint8_t f0xd40_8; \
         }; \
         struct __attribute__((packed)) { \
-            uint8_t _pad1_0x410[2232]; \
+            uint8_t _pad1_0x668[1632]; \
             uint64_t f0xcc8_64; \
             uint8_t _pad1_0xcd0[72]; \
             uint64_t f0xd18_64; \
@@ -97,7 +85,7 @@ _Static_assert(sizeof(struct class_1461d82e0_vtbl) == 288, "");
     };
 struct class_1461d82e0 { union { struct class_1461d82e0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461d82e0 
 #ifdef __cplusplus
-struct class_1461d82e0 * ctor(uint64_t a2); struct class_1461d82e0 * deleting_dtor(uint32_t a2); uint64_t vf15(int32_t a2); void vf2(); void vf29(); void vf31(); void vf33(); void vf34(struct s_1401279b0_32 *a2, struct s_14501fd90_1 *a3);
+int32_t vf34(struct s_1401279b0_32 *a2, struct s_14501fd90_1 *a3); struct class_1461d82e0 * ctor(uint64_t a2); struct class_1461d82e0 * deleting_dtor(uint32_t a2); struct s_142453260_16 * vf29(); uint64_t vf15(int32_t a2); uint64_t vf2(); uint64_t vf31(); void vf33();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461d82e0) == 3393, "");
@@ -121,7 +109,7 @@ extern const uint8_t g_1461d82e0[];
 
 uint64_t class_1461df120__vf1(uint64_t a1, uint64_t a2);
 uint64_t sub_142452920(void);
-void class_1461df120__vf5(uint64_t a1, uint8_t a2);
+uint64_t class_1461df120__vf5(uint64_t a1, uint8_t a2);
 
 #ifdef __cplusplus
 }

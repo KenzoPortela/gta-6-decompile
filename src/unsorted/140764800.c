@@ -28,7 +28,7 @@ void sub_140764840(void)
 
 void sub_140764850(void)
 {
-    if (__builtin_expect(!!(*(uint8_t *)&g_148d59c29 == 1), 0)) {
+    if (*(uint8_t *)&g_148d59c29 == 1) {
         *(uint32_u *)&g_148d42238 = 1 - *(uint32_u *)&g_148d42238;
     }
     return;

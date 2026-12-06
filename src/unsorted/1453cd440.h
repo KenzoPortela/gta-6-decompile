@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_1453cd440_0 s_1412316f0_0
-#define s_1453cd440_1 s_14119cf60_0
+#define s_1453cd440_1 s_140420370_53
 
 struct s_1453cd440_2 {
     union {
@@ -24,10 +24,10 @@ struct s_1453cd440_2 {
 _Static_assert(sizeof(struct s_1453cd440_2) == 12, "");
 
 struct s_1412316f0_0;
-struct s_14119cf60_0;
+struct s_140420370_53;
 struct s_1453cd440_2;
 
-int32_t sub_1453cd440(struct s_1453cd440_0 *a1, struct s_1453cd440_1 *a2, struct s_1453cd440_2 *a3);
+void sub_1453cd440(struct s_1453cd440_0 *a1, struct s_1453cd440_1 *a2, struct s_1453cd440_2 *a3);
 
 #ifdef __cplusplus
 }

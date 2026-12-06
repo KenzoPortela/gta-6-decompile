@@ -17,10 +17,13 @@ uint64_t class_14634cf60::vf1()
     return sub_144fdddd0(v1->f0x14_32, v1->f0x18_32);
 }
 
-void class_14634cf60::vf3(void *a2)
+uint64_t class_14634cf60::vf3(void *a2)
 {
-    this->f0x38_64 = *(uint64_u *)a2;
-    return;
+    uint64_t v1;
+
+    v1 = *(uint64_u *)a2;
+    this->f0x38_64 = v1;
+    return v1;
 }
 
 int8_t class_14634cf60__vf4(uint64_t a1, uint32_t a2)

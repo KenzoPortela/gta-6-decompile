@@ -10,7 +10,7 @@
 #include "unsorted/144ead270.h"
 #include "unsorted/144fd37b0.h"
 
-void sub_144ebd500(struct s_144ebd560_0 *a1, struct s_140673090_2 *a2, uint128_t a3, uint8_t a4)
+uint64_t sub_144ebd500(struct s_144ebd560_0 *a1, struct s_140673090_2 *a2, uint128_t a3, uint8_t a4)
 {
     uint64_t v1;
 
@@ -19,15 +19,17 @@ void sub_144ebd500(struct s_144ebd560_0 *a1, struct s_140673090_2 *a2, uint128_t
     } else {
         v1 = (uint32_t)sub_144ebd560(a1, a2, a3);
     }
-    sub_144ebd530((void *)a1 + 912, v1); return;
+    return sub_144ebd530((void *)a1 + 912, v1);
 }
 
 uint64_t sub_144ebd530(struct s_144ebd530_0 *a1, uint32_t a2)
 {
-    uint64_t v1;
+    uint32_t v1, v3;
+    uint64_t v2;
 
-    v1 = ((int64_t)*(int32_u *)&g_146dcc3a4 << 2) + (uint64_t)g_146dcc3a8;
-    *(uint32_u *)v1 = *(uint32_u *)v1 + *(uint32_u *)((void *)a1 + ((int64_t)*(int32_u *)&g_146dcc3a0 << 2) + 8);
+    v1 = *(uint32_u *)((void *)a1 + ((int64_t)*(int32_u *)&g_146dcc3a0 << 2) + 8);
+    v2 = ((int64_t)*(int32_u *)&g_146dcc3a4 << 2) + (uint64_t)g_146dcc3a8;
+    v3 = atomic_add32(v2, v1);
     a1->f0x18_32 = a2;
     return (uint64_t)&g_146dcc388;
 }

@@ -21,7 +21,7 @@ int8_t sub_14038d090(struct s_14038d090_0 *a1)
 
     if (a1->f0x0_64 != 0) {
         v1 = movemask32x4(v_fcmp_oeq32x4(u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff), *(uint128_u *)((void *)a1 + 16)));
-        if (__builtin_expect(!!((~(uint8_t)v1 & 7) != 0), 1)) {
+        if ((~(uint8_t)v1 & 7) != 0) {
             return a1->f0x8_f32 > 0.0f;
         }
     }

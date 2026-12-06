@@ -9,7 +9,7 @@
 void sub_140f23890(struct class_14650a3d0 *a1)
 {
     struct s_144e510e0_0 *v1;
-    uint64_t v2, v6, v7, v8, v10;
+    uint64_t v2, v6, v7, v8, v10, v11;
     void *v3, *v4, *v5;
     uint32_t v9;
 
@@ -44,9 +44,10 @@ void sub_140f23890(struct class_14650a3d0 *a1)
             v10 = ((uint64_t)v9 << 3) + ((uint64_t)v9 << 5);
             for (;;) {
                 sub_144e510e0(v1);
-                if (v10 == 40) break;
                 v1 = (void *)v1 + 40;
-                v10 = v10 - 40;
+                v11 = v10 - 40;
+                if (v10 == 40) break;
+                v10 = v11;
             }
         }
     }

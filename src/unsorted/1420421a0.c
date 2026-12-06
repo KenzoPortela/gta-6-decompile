@@ -11,7 +11,7 @@ void sub_1420421a0(struct s_1420421a0_0 *a1)
         v41, v42;
     void *v3, *v33, *v43, *v44, *v47, *v48;
     struct s_1420421a0_32 *v4;
-    uint64_t v5, v31, v32, v36, v45, v46, v49;
+    uint64_t v5, v31, v32, v36, v45, v46, v49, v50;
     uint8_t v6;
     struct s_1420421a0_33 *v8;
     struct s_1420421a0_36 *v10;
@@ -213,9 +213,10 @@ break_b16:
                 break;
             }
         }
+        v50 = v36 + 1;
         if (v36 == 12) break;
         v35 = a1->f0x28_32;
-        v36 = v36 + 1;
+        v36 = v50;
     }
     return;
 }

@@ -72,7 +72,7 @@ int32_t sub_144763840(void *a1, struct s_144763840_1 *a2, struct s_144763840_2 *
         }
     }
     *(uint32_u *)local_88 = 0;
-    ((void (*)(FD_ANYARGS))sub_142379230)(a2, local_88,   &v7);
+    sub_142379230(a2, local_88,   &v7);
     local_78 = *(uint128_t *)((void *)a2 + 112);
     sub_144dc3790(&local_78, local_88);
     v8 = v_fsub32x4(*(uint128_t *)local_88, *(uint128_u *)a1);

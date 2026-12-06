@@ -54,14 +54,15 @@ void sub_145177080(struct s_145177080_0 *a1, uint32_t a2)
                 v13 = *(ptr_u *)&g_149e4ff08;
                 v14 = v13;
                 v15 = ((uint64_t)(uint32_t)v12 << 3) + ((uint64_t)(uint32_t)v12 << 4);
-                do {
+                for (;;) {
                     if (v14->f0x0_64 == v10) {
                         v14->f0x10_8 = 0;
                         break;
                     }
+                    if (v15 == 24) break;
                     v14 = (void *)v14 + 24;
                     v15 = v15 - 24;
-                } while (v15 != 0);
+                }
                 if (v12 >= 1) {
                     v16 = v12 - 1;
                     v17 = (void *)v13 + (uint64_t)v16 * 24;

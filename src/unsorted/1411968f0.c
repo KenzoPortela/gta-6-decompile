@@ -12,19 +12,20 @@
 
 int32_t sub_1411968f0(void *a1, uint16_t a2, uint8_t a3)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     if (a2 != 0) {
-        v1 = 0;
+        v1 = ((uint64_t)a2 << 3) - 8;
+        v2 = 0;
         for (;;) {
-            v2 = sub_141196940(*(uint32_u *)(*(uint64_u *)(a1 + v1) + 16), a3);
-            if ((uint8_t)v2 != 0) {
-                return v2;
+            v3 = sub_141196940(*(uint32_u *)(*(uint64_u *)(a1 + v2) + 16), a3);
+            if ((uint8_t)v3 != 0) {
+                return v3;
             }
-            if (((uint64_t)a2 << 3) - 8 == v1) {
-                return v2;
+            if (v1 == v2) {
+                return v3;
             }
-            v1 = v1 + 8;
+            v2 = v2 + 8;
         }
     }
     return 0;

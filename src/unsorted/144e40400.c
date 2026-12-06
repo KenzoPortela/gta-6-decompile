@@ -9,10 +9,10 @@
 
 void *sub_144e40400(uint64_t a1)
 {
-    uint8_t v1, v7;
+    uint8_t v1, v8;
     uint16_t v2, v4;
-    void *v3, *v5;
-    bool v6;
+    void *v3, *v6;
+    bool v5, v7;
     uint16_t local_c;
     uint16_t local_a;
 
@@ -33,14 +33,15 @@ void *sub_144e40400(uint64_t a1)
     if (*(uint16_u *)(v3 + ((uint64_t)v4 << 1)) != v2) {
         return NULL;
     }
-    v5 = v3 + ((uint64_t)((uint32_t)v4 >> 6) << 3);
-    v6 = (((uint64_t)1 << ((uint8_t)v4 & 0x3f)) & *(uint64_u *)(v5 + 1152)) == 0;
-    if ((*(uint64_u *)(v5 + 1088) >> ((uint64_t)v4 & 0x3f)) & 1) {
-        v7 = ((v1 & 6) != 0) | v6;
+    v5 = (v1 & 6) != 0;
+    v6 = v3 + ((uint64_t)((uint32_t)v4 >> 6) << 3);
+    v7 = (((uint64_t)1 << ((uint8_t)v4 & 0x3f)) & *(uint64_u *)(v6 + 1152)) == 0;
+    if ((*(uint64_u *)(v6 + 1088) >> ((uint64_t)v4 & 0x3f)) & 1) {
+        v8 = v5 | v7;
     } else {
-        v7 = 0;
+        v8 = 0;
     }
-    if (v7 != 0) {
+    if (v8 != 0) {
         return (void *)((uint64_t)v4 * 4256 + *(uint64_u *)&g_14a92ea38);
     }
     return NULL;

@@ -7,19 +7,18 @@
 #include "unsorted/142b67550.h"
 #include "unsorted/1450bc930.h"
 
-float sub_141fc6850(struct s_141fc6850_0 *a1, struct s_141fc6850_1 *a2, uint32_t a3)
+void sub_141fc6850(struct s_141fc6850_0 *a1, struct s_141fc6850_1 *a2, uint32_t a3)
 {
     uint64_t v1, v4, v5, v6, v7;
     struct s_141fc6850_32 *v2;
-    uint32_t v3;
-    float v8, v9, v10;
+    float v3, v8, v9, v10;
 
     v1 = sub_1450bd950(a2->f0x9c_32);
     if (v1 == 0) {
         v2 = (struct s_141fc6850_32 *)sub_142b67550(a3);
         a1->f0x0_64 = v2->f0x0_64;
         a1->f0x8_32 = v2->f0x8_32;
-        v3 = v2->f0xc_32;
+        v3 = as_f32(v2->f0xc_32);
     } else {
         if (a3 != 1) {
             if (a3 != 2) {
@@ -42,11 +41,11 @@ float sub_141fc6850(struct s_141fc6850_0 *a1, struct s_141fc6850_1 *a2, uint32_t
         v8 = a2->f0x5c_f32 + 1.0f;
         v9 = v8 * *(float_u *)(v1 + v5);
         v10 = v8 * *(float_u *)(v1 + v6);
-        v3 = as_u32(v8 * *(float_u *)(v1 + v7));
+        v3 = v8 * *(float_u *)(v1 + v7);
         a1->f0x0_f32 = v8 * *(float_u *)(v1 + v4);
         a1->f0x4_f32 = v9;
         a1->f0x8_f32 = v10;
     }
-    a1->f0xc_32 = v3;
-    return as_f32(v3);
+    a1->f0xc_32 = as_u32(v3);
+    return;
 }

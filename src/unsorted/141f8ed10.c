@@ -23,8 +23,7 @@ void sub_141f8ed10(void *a1)
     v3 = v2->f0x50_32;
     if (v3 < 0 && (((*(uint32_u *)&g_14a9437ac << 4) ^ v3) & 0x7ffffff0) != 0) {
         v4 = (uint32_t)sub_144f244b0((uint8_t)v2->f0x54_32, (uint32_t)(v3 + 1) & 0xf);
-        v5 = v2->f0x50_32;
-        v2->f0x50_32 = (uint32_t)v3 == v5 ? v4 : v5;
+        v5 = atomic_cas32((uint64_t)&v2->f0x50_32, (uint32_t)v3, v4);
         v6 = v4;
     } else {
         v6 = v3;

@@ -7,11 +7,11 @@
 
 int8_t sub_141aa7860(struct s_141aa7860_0 *a1, uint32_t a2)
 {
-    uint64_t v1, v5, v8;
-    uint8_t v2, v10;
+    uint64_t v1, v5, v8, v9;
+    uint8_t v2, v11;
     void *v3, *v7;
     uint32_t v4, v6;
-    struct s_141aa7860_32 *v9;
+    struct s_141aa7860_32 *v10;
 
     v1 = sub_145821dc0(a1->f0x60_32, a1->f0x68_64, a2);
     if ((uint32_t)v1 != -1) {
@@ -26,18 +26,19 @@ int8_t sub_141aa7860(struct s_141aa7860_0 *a1, uint32_t a2)
         v6 = *(uint32_u *)(v5 + 28);
         if (v6 != 0) {
             v7 = *(ptr_u *)(v5 + 32);
-            v8 = 0;
+            v8 = ((uint64_t)v6 << 3) - 8;
+            v9 = 0;
             for (;;) {
-                v9 = *(ptr_u *)(v7 + v8);
-                v10 = v9->f0xc7_8;
-                v2 = v10;
-                if ((v10 & 1) != 0) {
+                v10 = *(ptr_u *)(v7 + v9);
+                v11 = v10->f0xc7_8;
+                v2 = v11;
+                if ((v11 & 1) != 0) {
                     return v2 & 1;
                 }
-                if (((uint64_t)v6 << 3) - 8 == v8) {
+                if (v8 == v9) {
                     return v2 & 1;
                 }
-                v8 = v8 + 8;
+                v9 = v9 + 8;
             }
         }
         v2 = 0;

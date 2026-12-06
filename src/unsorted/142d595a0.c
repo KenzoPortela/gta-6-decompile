@@ -43,7 +43,7 @@ void sub_142d595a0(struct s_142d595a0_0 *a1, struct s_142d595a0_1 *a2)
             v4 = (uint32_t)(((uint64_t)a2 - v3->f0x0_64) / v3->f0x8_32) & 0x1ffff;
             *(uint32_u *)&local_418[56] = (((uint32_t)v2 & 0x1f) << 17) | v4 | ((*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) << 5) & 0xffc00000);
             *(uint32_u *)&local_2f8[16] = 0xa0646872;
-            sub_1459d6cd0(local_228);
+            sub_1459d6cd0(local_228, 0);
             *(ptr_u *)&local_108[176] = a2;
             *(uint8_t *)&local_108[192] = 0;
             v5 = a1->f0x30_8;

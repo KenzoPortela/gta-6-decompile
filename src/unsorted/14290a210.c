@@ -12,7 +12,7 @@ void sub_14290a210(uint128_t a1)
     sub_14290a250(); return;
 }
 
-uint128_t sub_14290a230(uint128_t a1)
+void sub_14290a230(uint128_t a1)
 {
     uint128_t v1;
 
@@ -20,7 +20,7 @@ uint128_t sub_14290a230(uint128_t a1)
     *(uint128_u *)&g_149164e24 = v1;
     *(uint128_u *)&g_149164e18 = v1;
     *(uint64_u *)&g_149164e34 = 0;
-    return v1;
+    return;
 }
 
 void sub_14290a250(void)

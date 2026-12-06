@@ -69,7 +69,11 @@ void sub_142015c80(void *a1, void *a2)
         sub_140a294e0(v3); return;
     }
     v18 = *(uint32_u *)(v17->f0x28_64 + (v16 << 2));
-    if (((v18 >> 17) & 0x3ff) == v15 >> 22 && (v19 = v17->f0x30_32, (v18 & v19) == v19)) {
+    if (((v18 >> 17) & 0x3ff) != v15 >> 22) {
+        sub_140a294e0(v3); return;
+    }
+    v19 = v17->f0x30_32;
+    if ((v18 & v19) == v19) {
         v20 = (void *)v17->f0x0_64;
         if (v20 != NULL) {
             v21 = v3->f0xc8_16;

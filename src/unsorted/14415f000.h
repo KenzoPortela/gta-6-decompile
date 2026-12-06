@@ -59,7 +59,7 @@ struct s_14415f1c0_0;
 
 extern const uint8_t g_1465b2388[];
 
-void sub_14415f000(void);
+struct class_1465b2388 *sub_14415f000(void);
 void sub_14415f030(uint64_t a1, struct class_1465b2388 *a2);
 struct s_14415f1c0_0 *sub_14415f1c0(struct s_14415f1c0_0 *a1);
 

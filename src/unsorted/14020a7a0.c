@@ -12,9 +12,9 @@
 void sub_14020a7a0(struct s_14020a7a0_0 *a1, void *a2)
 {
     uint64_t r15;
-    uint8_t v1, v6, v9, v15;
-    uint64_t v2, v3, v4, v8, v10, v11, v14;
-    void *v5, *v7;
+    uint8_t v1, v6, v7, v15;
+    uint64_t v2, v3, v4, v9, v10, v11, v14;
+    void *v5, *v8;
     float v12, v13, v17, v19;
     uint32_t v16;
     uint128_t v18, v20;
@@ -32,7 +32,7 @@ void sub_14020a7a0(struct s_14020a7a0_0 *a1, void *a2)
             *(uint64_u *)&g_14ab7ef38 = v3;
             v4 = (uint32_t)v3 & 0x7fffffff;
         } else {
-            v4 = sub_1443dfd60(a1);
+            v4 = ((int32_t (*)(FD_ANYARGS))sub_1443dfd60)(a1, 1);
         }
     } else {
         v4 = VCALL(a1, 14)(a1, 1);
@@ -40,24 +40,24 @@ void sub_14020a7a0(struct s_14020a7a0_0 *a1, void *a2)
     sub_144e52400(&local_70, (uint32_t)v4);
     v5 = a2 + 6;
     v6 = *(uint8_t *)v5;
+    v7 = v6;
     if (v6 == 0) {
         return;
     }
-    v7 = a2 + 20;
-    v8 = 0;
-    v9 = v6;
+    v8 = a2 + 20;
+    v9 = 0;
     do {
         v10 = local_70;
         v11 = (uint64_t)(uint32_t)v10 * 0x5cdcfaa7 + (v10 >> 32);
         local_70 = v11;
-        if (!(*(float_u *)v7 > (float)(int32_t)((uint32_t)v11 & 0x7fffff) * 1.1920929e-7f)) goto continue_b8;
-        v12 = *(float_u *)(v7 - 8);
-        v13 = *(float_u *)(v7 - 4);
+        if (!(*(float_u *)v8 > (float)(int32_t)((uint32_t)v11 & 0x7fffff) * 1.1920929e-7f)) goto continue_b8;
+        v12 = *(float_u *)(v8 - 8);
+        v13 = *(float_u *)(v8 - 4);
         v14 = (uint64_t)(uint32_t)v11 * 0x5cdcfaa7 + (v11 >> 32);
         local_70 = v14;
         v15 = *(uint8_t *)(a2 + 5);
         r15 = (r15 & 0xffffffffffffff00) | v15;
-        v16 = *(uint32_u *)(v7 - 12);
+        v16 = *(uint32_u *)(v8 - 12);
         v17 = f32_fma((float)(int32_t)((uint32_t)v14 & 0x7fffff) * 1.1920929e-7f, v13 - v12, v12);
         if ((uint8_t)(r15 - 1) < 2) {
             ((void (*)(FD_ANYARGS))sub_14506cc20)(a1->f0xa2_16, v16,   &v18);
@@ -71,10 +71,10 @@ void sub_14020a7a0(struct s_14020a7a0_0 *a1, void *a2)
             v20 = (uint128_t)as_u32(v17);
         }
         sub_144ebeeb0(a1, v16, v20);
-        v9 = *(uint8_t *)v5;
+        v7 = *(uint8_t *)v5;
     continue_b8:
-        v8 = v8 + 1;
-        v7 = v7 + 16;
-    } while (v8 < v9);
+        v9 = v9 + 1;
+        v8 = v8 + 16;
+    } while (v9 < v7);
     return;
 }

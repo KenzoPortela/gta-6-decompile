@@ -86,17 +86,17 @@ int32_t sub_142c81560(uint8_t a1);
 int8_t class_146343f70__vf0(uint64_t a1, uint32_t a2);
 void *class_146343f70__vf1(uint64_t a1, void *a2);
 void sub_142c82100(void *a1);
-void sub_142c82130(void *a1, uint64_t a2, uint64_t a3);
+uint64_t sub_142c82130(void *a1, uint64_t a2, uint64_t a3);
 int8_t class_146344030__vf0(uint64_t a1, uint32_t a2);
 void *class_146344030__vf1(uint64_t a1, void *a2);
-void class_14634b3c0__vf1(uint64_t a1, uint64_t a2);
-void class_14634b3b0__vf1(uint64_t a1, uint64_t a2);
-void class_14634b3a0__vf1(uint64_t a1, uint64_t a2);
-void class_14634b390__vf1(uint64_t a1, uint64_t a2);
-void class_14634b380__vf1(uint64_t a1, uint64_t a2);
-void class_14634b370__vf1(uint64_t a1, uint64_t a2);
-void class_14634b360__vf1(uint64_t a1, uint64_t a2);
-void class_14634b350__vf1(uint64_t a1, uint64_t a2);
+struct class_146344030 *class_14634b3c0__vf1(uint64_t a1, uint64_t a2);
+struct class_146343f70 *class_14634b3b0__vf1(uint64_t a1, uint64_t a2);
+struct class_146343eb0 *class_14634b3a0__vf1(uint64_t a1, uint64_t a2);
+struct class_146343df0 *class_14634b390__vf1(uint64_t a1, uint64_t a2);
+struct class_146343d30 *class_14634b380__vf1(uint64_t a1, uint64_t a2);
+struct class_146343c50 *class_14634b370__vf1(uint64_t a1, uint64_t a2);
+struct class_146343b70 *class_14634b360__vf1(uint64_t a1, uint64_t a2);
+struct class_146343ac0 *class_14634b350__vf1(uint64_t a1, uint64_t a2);
 
 #ifdef __cplusplus
 }

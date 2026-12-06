@@ -30,7 +30,7 @@ struct s_1400016d0_33;
 extern uint8_t g_14a4a0122;
 extern uint8_t g_14a4a0123;
 
-int8_t sub_1419352e0(struct s_1419352e0_0 *a1, struct s_1419352e0_1 *a2, uint32_t a3, uint32_t a4);
+int8_t sub_1419352e0(struct s_1419352e0_0 *a1, struct s_1419352e0_1 *a2, uint64_t a3, uint32_t a4);
 
 #ifdef __cplusplus
 }

@@ -13,7 +13,7 @@ extern uint32_t g_148fe6778;
 extern uint64_t g_148fe6780;
 
 void sub_1458133f0(uint32_t a1);
-void sub_145813410(void);
+int16_t sub_145813410(void);
 void sub_145813470(uint32_t a1, uint32_t a2);
 void *sub_1458134d0(void);
 

@@ -20,14 +20,14 @@ int32_t class_146385fe0::vf4()
     if (v1 != NULL) {
         ((struct class_146384140 *)(v1))->ctor(this);
     }
-    v2 = ((struct s_140a79160_32 *)(*(ptr_u *)&g_147c809f8));
+    v2 = *(ptr_u *)&g_147c809f8;
     if (v2 == NULL) {
         v2 = (struct s_142e0ecd0_32 *)sub_145d11d50();
     }
     v3 = v2->f0x14_32;
     v4 = v1 != NULL ? (uint32_t)(uint64_t)v1 - *(uint32_u *)&g_14ab83ec0 : 0;
     if (v3 == v2->f0x10_32) {
-        sub_1416421f0(((struct s_140003fc0_0 *)(((char *)((void *)v2)) + 16)), (v3 > 1 ? v3 >> 1 : 1) + v3);
+        sub_1416421f0((void *)v2 + 16, (v3 > 1 ? v3 >> 1 : 1) + v3);
         v5 = v2->f0x14_32;
     } else {
         v5 = v3;
@@ -35,7 +35,7 @@ int32_t class_146385fe0::vf4()
     v6 = (void *)v2->f0x18_64;
     v2->f0x14_32 = v5 + 1;
     if (v6 != NULL) {
-        *(uint32_u *)(((char *)(v6)) + ((uint64_t)(uint32_t)v5 << 2)) = v4;
+        *(uint32_u *)(v6 + ((uint64_t)(uint32_t)v5 << 2)) = v4;
     }
     v2->f0x22_8 = 1;
     v2->f0x21_8 = v2->f0x20_8;

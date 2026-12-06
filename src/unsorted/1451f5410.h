@@ -87,8 +87,8 @@ struct class_1461bf888;
 struct s_1451f5ac0_0;
 
 void sub_1451f5410(struct s_1451f5ac0_0 *a1);
-uint128_t sub_1451f5440(struct s_1451f5450_0 *a1);
-uint128_t sub_1451f5450(struct s_1451f5450_0 *a1);
+void sub_1451f5440(struct s_1451f5450_0 *a1);
+void sub_1451f5450(struct s_1451f5450_0 *a1);
 struct s_1451f54f0_0 *sub_1451f54f0(struct s_1451f54f0_0 *a1, struct s_1451f5590_1 *a2, uint32_t a3);
 struct s_1451f5530_0 *sub_1451f5530(struct s_1451f5530_0 *a1);
 struct s_1451f5590_0 *sub_1451f5590(struct s_1451f5590_0 *a1, struct s_1451f5590_1 *a2);

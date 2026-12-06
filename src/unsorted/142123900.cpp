@@ -16,7 +16,7 @@ int32_t class_146685d60::vf59()
     v1 = this->f0x110_32;
     v2 = (uint64_t)v1 & 0x1ffff;
     if (v2 != 0x1ffff) {
-        v3 = ((struct s_14000b5b0_33 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
+        v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
         if (v3 != NULL) {
             v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
             if (((v4 >> 17) & 0x3ff) == v1 >> 22) {
@@ -29,7 +29,7 @@ int32_t class_146685d60::vf59()
             }
         }
     }
-    if ((uint8_t)this->vt->vf11(this)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf11)(this)   != 0) {
         v6 = this->vt->vf34(this);
         rsi = (rsi & 0xffffffffffffff00) | 1;
         if ((uint8_t)v6 != 0) {
@@ -40,7 +40,7 @@ int32_t class_146685d60::vf59()
         rsi = (rsi & 0xffffffffffffff00) | 1;
         return rsi;
     }
-    sub_140ce9900(((struct s_14023cbc0_0 *)(this->f0x48_64)), ((struct s_14023dde0_0 *)(this)), 0, 1, 0, 1, 0);
+    sub_140ce9900(this->f0x48_64, this, 0, 1, 0, 1, 0);
     rsi = 0;
     return rsi;
 }

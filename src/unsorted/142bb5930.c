@@ -97,7 +97,7 @@ uint64_t sub_142bb5a20(void *a1, uint32_t a2)
     }
     do {
         v1 = *(ptr_u *)(*(uint64_u *)&local_58[8] + 40);
-        if (v1 == NULL) goto continue_142bb5aab;
+        if (v1 == NULL) goto continue_b5;
         sub_140092750(&local_60, sub_144d9e2f0(v1, 0xadcaccd6));
         v2 = (struct s_140014c20_0 *)local_60;
         if ((uint8_t)sub_1401b5d90(v2) != 0) {
@@ -106,7 +106,7 @@ uint64_t sub_142bb5a20(void *a1, uint32_t a2)
                 return (uint64_t)v1;
             }
         }
-    continue_142bb5aab:
+    continue_b5:
         sub_144db7670(local_58);
     } while (*(uint8_t *)&local_58[33] != 1);
     return 0;

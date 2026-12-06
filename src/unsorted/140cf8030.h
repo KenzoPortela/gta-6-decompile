@@ -22,7 +22,7 @@ struct s_140cf8030_1;
 struct s_140118050_0;
 struct s_140005a50_0;
 
-uint128_t sub_140cf8030(void *a1, struct s_140cf8030_1 *a2, struct s_140cf8030_2 *a3, struct s_140cf8030_3 *a4, uint32_t a5);
+void sub_140cf8030(void *a1, struct s_140cf8030_1 *a2, struct s_140cf8030_2 *a3, struct s_140cf8030_3 *a4, uint32_t a5);
 
 #ifdef __cplusplus
 }

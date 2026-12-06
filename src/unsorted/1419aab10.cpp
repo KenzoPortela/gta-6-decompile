@@ -9,51 +9,54 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/144eda0b0.h"
 
-void class_1465d0a20::vf4()
+uint64_t class_1465d0a20::vf4()
 {
     struct s_1419aab10_32 *v1;
-    void *v2, *v5, *v9, *v11;
+    void *v2, *v5, *v11, *v12;
     struct s_1419aab10_33 *v3;
     uint32_t v4;
-    uint64_t v6, v12;
-    struct s_1419aab10_34 *v7;
-    struct s_1419aab10_35 *v8;
+    uint64_t v6, v7, v13, v14;
+    struct s_1419aab10_34 *v8;
+    struct s_1419aab10_35 *v9;
     uint16_t v10;
 
     v1 = (struct s_1419aab10_32 *)this->f0x8_64;
     v2 = (void *)(this->f0x10_64 + 32);
     for (;;) {
-        v3 = ((struct s_14004cb50_0 *)(*(ptr_u *)v2));
+        v3 = *(ptr_u *)v2;
         v4 = v3->f0xc_32;
         if (v4 == 0) goto continue_b6;
         v5 = (void *)v3->f0x10_64;
-        v6 = 0;
+        v6 = (uint64_t)v4 << 3;
+        v7 = 0;
         do {
-            v7 = ((struct s_14020e2e0_33 *)(*(ptr_u *)(((char *)(v5)) + v6)));
-            if (v7 == NULL) goto continue_b5;
-            if ((uint8_t)VCALL(v7, 0)(v7, 0xc9b753b4)   == 0) goto continue_b5;
-            v8 = (struct s_1419aab10_35 *)sub_144e6ea00(((struct s_14004dc20_0 *)(v7->f0x20_64)), v1->f0x10_32);
-            if (v8 == NULL) {
-                return;
+            v8 = *(ptr_u *)(v5 + v7);
+            if (v8 == NULL) goto continue_b5;
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0xc9b753b4)   == 0) goto continue_b5;
+            v9 = (struct s_1419aab10_35 *)sub_144e6ea00(v8->f0x20_64, v1->f0x10_32);
+            if (v9 == NULL) {
+                return (uint64_t)v9;
             }
-            v9 = (void *)sub_144eda700(v8->f0x9c_32);
+            v9 = (struct s_1419aab10_35 *)sub_144eda700(v9->f0x9c_32);
             if (v9 != NULL) {
                 v10 = v1->f0x20_16;
                 if (v10 != 0) {
-                    v11 = (void *)v1->f0x18_64;
-                    v12 = (uint32_t)v10 << 2;
+                    v11 = (void *)v1 + 20;
+                    v12 = (void *)v1->f0x18_64;
+                    v13 = (uint32_t)v10 << 2;
                     do {
-                        sub_1419aabd0(v9, v11, ((char *)((void *)v1)) + 20);
-                        v11 = ((char *)(v11)) + 4;
-                        v12 = v12 - 4;
-                    } while (v12 != 0);
+                        v14 = sub_1419aabd0(v9, v12, v11);
+                        v12 = v12 + 4;
+                        v13 = v13 - 4;
+                    } while (v13 != 0);
+                    v9 = (struct s_1419aab10_35 *)v14;
                 }
             }
-            return;
+            return (uint64_t)v9;
         continue_b5:
-            v6 = v6 + 8;
-        } while ((uint64_t)v4 << 3 != v6);
+            v7 = v7 + 8;
+        } while (v6 != v7);
     continue_b6:
-        v2 = ((char *)((void *)v3)) + 40;
+        v2 = (void *)v3 + 40;
     }
 }

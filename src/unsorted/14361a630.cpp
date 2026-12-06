@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14361a630.h"
-#include "unsorted/1407b2b00.h"
+#include "unsorted/140521ee0.h"
 #include "unsorted/140a11e10.h"
 #include "unsorted/142d70550.h"
 
@@ -23,7 +23,7 @@ void *class_14647a910::vf15(void *a2, void *a3)
         return a2;
     }
     if ((uint8_t)sub_142d74fc0(v1, &local_28) != 0) {
-        v8 = v_shuffle32x4(v_fsub32x4(local_28, *(uint128_u *)(((char *)(a3)) + 48)), 0, 0, 1, 6, 3);
+        v8 = v_shuffle32x4(v_fsub32x4(local_28, *(uint128_u *)(a3 + 48)), 0, 0, 1, 6, 3);
         v9 = v_shuffle32x4(v_fmul32x4(v8, v8), 0, 0, 1, 2, 7);
         v10 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
         v11 = v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7));

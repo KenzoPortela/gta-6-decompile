@@ -17,7 +17,7 @@ extern "C" {
 #define s_1408ffec0_34 s_1400095e0_32
 #define s_1408ffec0_35 s_14004cb50_0
 #define s_1408ffec0_36 s_1400095e0_32
-#define s_1408ffec0_37 s_140003ab0_36
+#define s_1408ffec0_37 s_140001140_32
 #define s_1408ffec0_38 s_140014c20_0
 #define s_1408ffec0_39 s_1400095e0_32
 #define s_1408ffec0_40 s_140001550_33
@@ -116,7 +116,7 @@ struct class_1463df760 { union { struct class_1463df760_vtbl *vt; uint64_t f0x0_
 struct class_1463df760 * ctor(struct class_1463df710 *a2); struct class_1463df760 * ctor_2(struct class_1463df7a0 *a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1463df760) == 1040, "");
+_Static_assert(sizeof(struct class_1463df760) == 1640, "");
 #define FD_FIELDS_class_1463e1100 \
     uint32_t f0x8_32; \
     uint8_t _pad_0xc[12]; \
@@ -199,7 +199,7 @@ extern uint64_t g_148fe0c98;
 extern uint8_t g_148fe0ca0[];
 extern uint64_t g_148fe0d00;
 
-int32_t sub_1408ffe40(struct s_1408ffe40_0 *a1, struct s_1408ffe40_1 *a2, struct s_1408ffe40_2 *a3, uint64_t a4, uint8_t a5, uint8_t a6);
+void sub_1408ffe40(struct s_1408ffe40_0 *a1, struct s_1408ffe40_1 *a2, struct s_1408ffe40_2 *a3, uint64_t a4, uint8_t a5, uint8_t a6);
 int32_t sub_1408ffec0(struct s_1408ffec0_0 *a1, uint64_t a2);
 void sub_140900750(void *a1, struct class_146505740 *a2);
 int8_t sub_140900770(void *a1);

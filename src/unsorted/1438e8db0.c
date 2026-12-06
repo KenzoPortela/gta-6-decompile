@@ -5,14 +5,16 @@
 float sub_1438e8db0(void)
 {
     float v1;
-    uint32_t v2;
+    bool v2;
+    uint32_t v3;
 
     v1 = *(float_u *)&g_146bd00f4;
-    if (v1 != 3.4028235e38f) {
-        v2 = as_u32(v1);
+    v2 = f32_unordered(v1, 3.4028235e38f);
+    if (f32_lessgreater(v1, 3.4028235e38f) || v2) {
+        v3 = as_u32(v1);
     } else {
         *(uint32_u *)&g_146bd00f4 = 0x3eae40f1;
-        v2 = 0x3eae40f1;
+        v3 = 0x3eae40f1;
     }
-    return as_f32(v2);
+    return as_f32(v3);
 }

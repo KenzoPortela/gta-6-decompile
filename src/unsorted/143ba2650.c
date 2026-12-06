@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/143ba2650.h"
 
-uint128_t sub_143ba2650(void *a1, void *a2, void *a3, void *a4)
+void sub_143ba2650(void *a1, void *a2, void *a3, void *a4)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
-        v21, v22;
+        v21;
 
     v1 = *(uint128_t *)a2;
     v2 = *(uint128_t *)a1;
@@ -32,7 +32,6 @@ uint128_t sub_143ba2650(void *a1, void *a2, void *a3, void *a4)
     v19 = v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7));
     v20 = v_fadd32x4(v_shuffle32x4(v19, v19, 0, 2, 4, 6), v_shuffle32x4(v19, v19, 1, 3, 5, 7));
     v21 = rsqrtps(v20);
-    v22 = v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v20) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v21, v21), v20), u128(0x3f0000003f000000, 0x3f0000003f000000)), v21, v21), v20);
-    *(uint128_t *)a4 = v22;
-    return v22;
+    *(uint128_t *)a4 = v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v20) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v21, v21), v20), u128(0x3f0000003f000000, 0x3f0000003f000000)), v21, v21), v20);
+    return;
 }

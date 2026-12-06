@@ -15,8 +15,8 @@ void *sub_143d6a920(struct s_143d6a920_0 *a1)
     do {
         v2 = *(ptr_u *)((void *)a1 + (v1 << 3) + 88);
         if (v2 == NULL) goto continue_b5;
-        if ((uint32_t)VCALL(v2, 8)(v2)   == 9) {
-            if ((uint32_t)VCALL(v2, 28)(v2)   == 1) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 8))(v2)   == 9) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 28))(v2)   == 1) {
                 return v2;
             }
         }

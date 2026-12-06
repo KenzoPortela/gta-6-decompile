@@ -17,7 +17,7 @@ void class_14619d8f0::vf26()
     if (this->f0x220_64 == 0) {
         v1 = (void *)this->f0x160_64;
         if (v1 != NULL && *(uint8_t *)v1 != 0) {
-            ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(1, v1,   &v2);
+            sub_144f66800(1, v1,   &v2);
             this->f0x220_64 = v2;
         }
     }

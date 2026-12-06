@@ -18,7 +18,7 @@ void sub_145cd9ba0(void)
     struct s_1401bd1f0_0 *v2;
     int64_t v3;
 
-    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_149dd7bc8))->ctor(((void *)("ScriptStore")), 89, 1, 0, 49);
+    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_149dd7bc8))->ctor("ScriptStore", 89, 1, 0, 49);
     *(ptr_u *)&g_149dd7bc8 = (void *)&g_14630aae0;
     *(uint64_u *)&g_149dd7c20 = 0;
     sub_141a625a0();
@@ -32,7 +32,7 @@ void sub_145cd9ba0(void)
         v2 = (struct s_1401bd1f0_0 *)&g_149dd7c38;
     }
     sub_1401bd1f0(v2, v1, v3);
-    sub_1417c8b30(((struct s_1417c8b30_0 *)(&g_149dd7c48)));
+    sub_1417c8b30(&g_149dd7c48);
     *(uint8_t *)&g_149dd7c70 = 0;
     return;
 }

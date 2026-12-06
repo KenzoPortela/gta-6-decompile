@@ -60,7 +60,7 @@ int32_t sub_14075f780(uint64_t a1)
         return v1;
     }
     v4 = (void *)sub_144e76200();
-    if ((uint8_t)VCALL(v4, 16)(v4, 1, 1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 16))(v4, 1, 1)   == 0) {
         return (rbx & 0xffffffffffffff00) | (uint8_t)((int16_t)v3->f0x580_16 < 1);
     }
     v5 = (struct s_14075f780_33 *)sub_14520d610();

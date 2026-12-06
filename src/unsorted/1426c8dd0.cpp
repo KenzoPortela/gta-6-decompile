@@ -14,7 +14,7 @@ int8_t class_146264900::vf55(struct s_1400016d0_33 *a2)
     uint64_t v2;
     uint8_t v3;
 
-    v1 = *(uint32_u *)(((char *)(sub_145245780(((struct class_14626b050 *)(this))))) + 156);
+    v1 = *(uint32_u *)(sub_145245780(this) + 156);
     v2 = sub_144e72530(v1);
     v3 = 60;
     if ((uint8_t)v2 != 0) {

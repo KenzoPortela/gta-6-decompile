@@ -32,7 +32,7 @@ struct class_1465f48b0;
 struct s_140b16eb0_0;
 
 void sub_140b16ea0(struct class_1465f48b0 *a1, void *a2, void *a3);
-float sub_140b16eb0(struct s_140b16eb0_0 *a1, void *a2, void *a3);
+void sub_140b16eb0(struct s_140b16eb0_0 *a1, void *a2, void *a3);
 
 #ifdef __cplusplus
 }

@@ -8,12 +8,13 @@
 #include "unsorted/145aeb710.h"
 #include "unsorted/145ec3620.h"
 
-int32_t sub_142bd0120(uint64_t a1)
+int32_t sub_142bd0120(void)
 {
+    uint64_t rcx;
     uint64_t v1;
     struct s_145a99c60_0 *v2;
 
-    v1 = sub_145aeb710(a1);
+    v1 = sub_145aeb710(rcx);
     v2 = *(ptr_u *)&g_147bdfaa8;
     sub_145ec43f0();
     *(ptr_u *)&g_14ab73ae8 = v2;

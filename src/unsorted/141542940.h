@@ -37,15 +37,13 @@ struct s_1400016d0_33;
 struct class_1462a9160;
 struct s_1400016d0_33;
 
-extern uint8_t g_1477bbe78[];
-
-uint128_t sub_141542e40(void *a1, void *a2, void *a3, void *a4);
+void sub_141542e40(void *a1, void *a2, void *a3, void *a4);
 int32_t sub_141542f10(struct s_141542f10_0 *a1, struct s_141542fb0_0 *a2);
 void sub_141542fb0(struct s_141542fb0_0 *a1, uint8_t a2);
 int32_t sub_1415430e0(struct s_1415430e0_0 *a1, struct s_1415430e0_1 *a2, uint128_t a3);
 uint64_t sub_1415432a0(void *a1, float a2, struct class_1466d3c90 *a3);
-uint128_t sub_141543390(void *a1, void *a2, void *a3);
-uint64_t sub_141543500(uint64_t a1);
+void sub_141543390(void *a1, void *a2, void *a3);
+void sub_141543500(uint64_t a1);
 
 #ifdef __cplusplus
 }

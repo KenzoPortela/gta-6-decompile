@@ -320,7 +320,7 @@
 #include "unsorted/145e95d30.h"
 #include "unsorted/145e95d80.h"
 
-void sub_145b6fdc0(void)
+int32_t sub_145b6fdc0(void)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29;
@@ -1126,5 +1126,5 @@ void sub_145b6fdc0(void)
     *(ptr_u *)&g_14ab7f5f0 = (void *)sub_145e95d80;
     *(ptr_u *)&g_14abba398 = (void *)&g_14ab7f5f0;
     *(uint64_u *)&g_14ab7f5f8 = v29;
-    atexit(sub_144c23de0); return;
+    return atexit(sub_144c23de0);
 }

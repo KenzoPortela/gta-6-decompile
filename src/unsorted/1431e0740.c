@@ -4,7 +4,7 @@
 #include "unsorted/1400f5540.h"
 #include "unsorted/14067a900.h"
 
-float sub_1431e0740(struct class_1463d6d70 *a1, struct s_1431e0740_1 *a2, float a3)
+void sub_1431e0740(struct class_1463d6d70 *a1, struct s_1431e0740_1 *a2, float a3)
 {
     uint128_t v1, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v20, v22, v23;
     uint32_t v2;
@@ -43,5 +43,5 @@ float sub_1431e0740(struct class_1463d6d70 *a1, struct s_1431e0740_1 *a2, float 
     }
     a1->f0xa4_32 = v22;
     a1->f0xac_32 = 0;
-    return as_f32((uint32_t)v22);
+    return;
 }

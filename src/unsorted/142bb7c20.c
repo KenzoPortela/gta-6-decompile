@@ -5,16 +5,15 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/144f64ca0.h"
 
-void sub_142bb7c20(void *a1, uint64_t a2, void *a3)
+uint64_t sub_142bb7c20(void *a1, uint64_t a2, void *a3)
 {
     uint128_t local_18;
 
     local_18 = *(uint128_t *)a3;
-    sub_144f64ca0(a1 + 168, a2, &local_18, 1);
-    return;
+    return sub_144f64ca0(a1 + 168, a2, &local_18, 1);
 }
 
-void sub_142bb7c50(void *a1)
+uint64_t sub_142bb7c50(void *a1)
 {
     struct s_142bb7c50_32 *v1;
     uint64_t v2, v4, v5, v6;
@@ -39,6 +38,5 @@ void sub_142bb7c50(void *a1)
     v6 = v1->f0x8_64;
     v7 = (void *)v3->f0x10_64;
     local_18 = *(uint128_u *)((void *)v1 + 16);
-    sub_142bb7c20(v7, v6, &local_18);
-    return;
+    return sub_142bb7c20(v7, v6, &local_18);
 }

@@ -31,7 +31,7 @@ void sub_141398e90(struct class_146703e10 *a1, void *a2, uint32_t a3)
     do {
         v1 = *(ptr_u *)(v2->f0x20_64 + (v3 << 3));
         if (v1 == NULL) goto continue_b7;
-        if ((uint32_t)VCALL(v1, 6)(v1)   == 146) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v1, 6))(v1)   == 146) {
             sub_1403805c0(v1 + 80, &local_34);
             if (local_34 == a3) {
                 *(ptr_u *)a2 = v1;

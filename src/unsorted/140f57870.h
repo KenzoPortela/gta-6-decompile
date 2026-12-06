@@ -20,7 +20,7 @@ struct s_140003730_35;
 
 extern const uint8_t g_1461a8d78[];
 
-void class_14619caa0__vf7(uint64_t a1, struct s_1422f29d0_0 *a2);
+int32_t class_14619caa0__vf7(uint64_t a1, struct s_1422f29d0_0 *a2);
 int32_t sub_140f57880(struct s_1422f29d0_0 *a1);
 int32_t sub_140f57aa0(uint32_t a1);
 

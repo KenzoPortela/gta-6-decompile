@@ -37,7 +37,7 @@ void *class_1463189b0__vf1(uint64_t a1, void *a2);
 struct class_14659e650 *class_1463189b0__vf8(void);
 void sub_142a4f860(void *a1);
 struct class_14659e650 *class_146318960__vf8(void);
-void sub_142a4f880(void);
+struct class_146318960 *sub_142a4f880(void);
 void sub_142a4f8b0(uint64_t a1, struct class_146318960 *a2);
 int8_t class_146318960__vf0(uint64_t a1, void *a2);
 void *class_146318960__vf1(uint64_t a1, void *a2);

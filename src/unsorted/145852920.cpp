@@ -9,7 +9,7 @@
 void class_146398d60::sub_145852920()
 {
     sub_145852960(*(uint32_u *)(this->f0x2b70_64 + 164));
-    sub_145852970(((struct s_140055dd0_32 *)(this->f0x2b70_64)));
+    sub_145852970(this->f0x2b70_64);
     this->sub_14572ed30(0); return;
 }
 

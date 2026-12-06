@@ -16,7 +16,7 @@ struct class_1463d6510;
 uint64_t sub_1431bb020(uint32_t a1);
 int32_t sub_1431bb280(void *a1, uint32_t a2);
 int8_t sub_1431bb400(uint32_t a1, uint32_t a2);
-float sub_1431bb440(struct class_1463d6510 *a1);
+void sub_1431bb440(struct class_1463d6510 *a1);
 int8_t sub_1431bb460(float a1);
 
 #ifdef __cplusplus

@@ -6,6 +6,6 @@ int8_t class_146354200__vf3(uint64_t a1, void *a2)
 {
     bool v1;
 
-    v1 = (uint32_t)VCALL(a2, 1)(a2)   == 0xe3adb32e;
+    v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2)   == 0xe3adb32e;
     return v1;
 }

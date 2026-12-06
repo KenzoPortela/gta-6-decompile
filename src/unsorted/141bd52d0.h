@@ -5,6 +5,15 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_141bd52d0_33 s_140117510_16
 
+struct s_141bd52d0_16 {
+    uint16_t f0x0_16;
+    uint32_t f0x2_32;
+    uint16_t f0x6_16;
+    uint16_t f0x8_16;
+    uint8_t _pad_0xa[6];
+    uint64_t f0x10_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_141bd52d0_16) == 24, "");
 struct s_141bd52d0_32 {
     union {
         struct __attribute__((packed)) {
@@ -37,19 +46,11 @@ struct s_141bd52d0_34 {
     };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141bd52d0_34) == 64, "");
-struct s_141bd52d0_35 {
-    uint16_t f0x0_16;
-    uint32_t f0x2_32;
-    uint16_t f0x6_16;
-    uint16_t f0x8_16;
-    uint8_t _pad_0xa[6];
-    uint64_t f0x10_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_141bd52d0_35) == 24, "");
 
 struct s_140117550_0;
+struct s_141bd52d0_16;
 
-void sub_141bd52d0(void *a1, struct s_140117550_0 *a2, void *a3, uint16_t a4, uint16_t a5, uint16_t a6, uint64_t a7, uint16_t a8);
+struct s_141bd52d0_16 *sub_141bd52d0(void *a1, struct s_140117550_0 *a2, void *a3, uint16_t a4, uint16_t a5, uint16_t a6, uint64_t a7, uint16_t a8);
 
 #ifdef __cplusplus
 }

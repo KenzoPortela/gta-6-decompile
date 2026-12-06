@@ -28,7 +28,7 @@ void sub_1410347d0(struct s_1410347d0_0 *a1, struct s_1410347d0_1 *a2)
     }
     a2->f0x10_32 = (v1 & 3) + ((uint64_t)v2 << 2);
     v3 = a2->f0x20_32;
-    if (__builtin_expect(!!(v3 != 0), 0)) {
+    if (v3 != 0) {
         v4 = 0;
         for (;;) {
             v5 = *(uint64_u *)(a2->f0x38_64 + (v4 << 3));
@@ -68,7 +68,7 @@ int32_t sub_141034870(struct s_141034870_0 *a1)
 
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4648;
     v2 = *(uint32_u *)v1;
-    if (__builtin_expect(!!(v2 == 0x3fffffff), 0)) {
+    if (v2 == 0x3fffffff) {
         local_18 = 0;
         local_10 = (uint64_t)&local_18;
         v3 = a1->f0x10_32;

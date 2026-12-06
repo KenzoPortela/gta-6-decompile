@@ -163,7 +163,7 @@ extern uint8_t g_149e7278c;
 extern v128_t g_149e72790;
 extern uint8_t g_149e727a0;
 
-int32_t sub_145a7a4d0(void);
+void sub_145a7a4d0(void);
 
 #ifdef __cplusplus
 }

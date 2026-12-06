@@ -9,7 +9,7 @@ void sub_142b322f0(struct s_142b322f0_0 *a1, struct s_142b322f0_1 *a2, int32_t a
 {
     uint16_t v1;
     struct s_142b322f0_32 *v2, *v4;
-    uint64_t v3, v5, v9, v10, v14, v15, v16;
+    uint64_t v3, v5, v9, v10, v14, v15, v16, v17;
     void *v6;
     int32_t v7;
     uint32_t v8;
@@ -55,10 +55,11 @@ void sub_142b322f0(struct s_142b322f0_0 *a1, struct s_142b322f0_1 *a2, int32_t a
             sub_144d9c130(v11);
             v13->f0x4_32 = v12->f0x40_32;
             if (v8 != 2) {
+                v14 = (uint64_t)v8 << 6;
                 v10 = 2;
                 v9 = 2;
-                v14 = 8;
-                v15 = 128;
+                v15 = 8;
+                v16 = 128;
                 do {
                     if (v9 != (uint32_t)v10) {
                         v11 = v13;
@@ -67,7 +68,7 @@ void sub_142b322f0(struct s_142b322f0_0 *a1, struct s_142b322f0_1 *a2, int32_t a
                         v11 = (struct s_142b322f0_34 *)sub_144d9c140(4, v10 << 2);
                         if ((uint32_t)v9 != 0) {
                             if ((uint32_t)v9 != 1) {
-                                memcpy(v11, v13, v14);
+                                memcpy(v11, v13, v15);
                             } else {
                                 v11->f0x0_32 = v13->f0x0_32;
                             }
@@ -76,11 +77,11 @@ void sub_142b322f0(struct s_142b322f0_0 *a1, struct s_142b322f0_1 *a2, int32_t a
                         v13 = v11;
                     }
                     v9 = v9 + 1;
-                    v16 = v15 + 64;
-                    *(uint32_u *)((void *)v11 + v14) = *(uint32_u *)((void *)v12 + v15);
-                    v14 = v14 + 4;
-                    v15 = v16;
-                } while ((uint64_t)v8 << 6 != v15);
+                    v17 = v16 + 64;
+                    *(uint32_u *)((void *)v11 + v15) = *(uint32_u *)((void *)v12 + v16);
+                    v15 = v15 + 4;
+                    v16 = v17;
+                } while (v14 != v16);
             } else {
                 v9 = 2;
                 v10 = 2;

@@ -9,7 +9,7 @@
 #include "unsorted/140066af0.h"
 #include "unsorted/140080b90.h"
 #include "unsorted/140080df0.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/140646a90.h"
 #include "unsorted/14164bd00.h"
 #include "unsorted/14167eb70.h"
@@ -48,13 +48,13 @@ int32_t class_1466059f0::vf4(struct s_14002dec0_36 *a2)
     uint128_t local_58;
     uint128_t local_48;
 
-    v1 = ((uint64_t)(sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x14_32)));
+    v1 = sub_144e6ea00(a2, this->f0x14_32);
     if (v1 == 0) {
         v2 = 0;
     L_b17:
         return v2;
     }
-    v3 = (struct s_144423270_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
+    v3 = (struct s_144423270_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v3 == NULL) {
         return 0;
     }
@@ -73,7 +73,7 @@ int32_t class_1466059f0::vf4(struct s_14002dec0_36 *a2)
     if (v9 == NULL) {
         return 0;
     }
-    v10 = (struct s_140646a90_0 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v9->f0x650_64)), 114);
+    v10 = (struct s_140646a90_0 *)sub_144f3ea40(v9->f0x650_64, 114);
     if (v10 == NULL) {
         return 0;
     }
@@ -95,14 +95,14 @@ int32_t class_1466059f0::vf4(struct s_14002dec0_36 *a2)
         v2 = 0;
     } else {
         sub_142cc3ee0(a2->f0x80_64);
-        v14 = (struct s_144423270_36 *)sub_1416f6a70(v7, ((void *)(v1)));
+        v14 = (struct s_144423270_36 *)sub_1416f6a70(v7, v1);
         if (v14 != NULL) {
             v15 = (struct s_144423270_37 *)sub_144f1f810(v14->f0x24_32);
             if (v15 != NULL) {
-                v16 = (void *)sub_144f93d60(v15->f0x24_32, ((void *)(v15->f0x28_64)), 46);
+                v16 = (void *)sub_144f93d60(v15->f0x24_32, v15->f0x28_64, 46);
                 if (v16 != NULL) {
                     v17 = sub_14164f0d0(v6);
-                    sub_144f92060(v13, ((struct s_1401a1ca0_37 *)(&local_48)));
+                    sub_144f92060(v13, &local_48);
                     sub_1424d3470(&local_58, this->f0x18_32, v16, (uint8_t)v17);
                     v18 = local_48;
                     v19 = local_58;

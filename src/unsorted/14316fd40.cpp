@@ -5,7 +5,7 @@
 #include "unsorted/143169a00.h"
 #include "unsorted/1447ac110.h"
 
-int32_t class_1463d0fb0::vf5(uint64_t a2, uint32_t a3, uint64_t a4, uint64_t a5)
+int32_t class_1463d0fb0::vf5(uint64_t a2, uint32_t a3, uint8_t a4, uint64_t a5)
 {
     uint64_t v1;
     uint32_t v2;
@@ -47,7 +47,7 @@ int32_t class_1463d0fb0::vf5(uint64_t a2, uint32_t a3, uint64_t a4, uint64_t a5)
             }
             v2 = a2;
         } else {
-            if ((uint8_t)((struct class_14667a400 *)((struct class_14667a400 *)this))->vf5((uint32_t)a2, a3, __noarg, v1) == 0) {
+            if ((uint8_t)((struct class_14667a400 *)((struct class_14667a400 *)this))->vf5((uint32_t)a2, a3, a4, v1) == 0) {
                 return 0;
             }
             v2 = a2;

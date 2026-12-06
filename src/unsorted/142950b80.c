@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/142950b80.h"
 
-float sub_142950b80(struct s_142950b80_0 *a1)
+void sub_142950b80(struct s_142950b80_0 *a1)
 {
     uint32_t v1;
 
@@ -15,5 +15,5 @@ float sub_142950b80(struct s_142950b80_0 *a1)
     }
     a1->f0x90_32 = v1;
     a1->f0x64_32 = 3;
-    return as_f32(v1);
+    return;
 }

@@ -4,23 +4,23 @@
 #include "unsorted/140057650.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1448cf6e0(void)
+struct class_14668e550 *sub_1448cf6e0(void)
 {
     struct class_14668e550 *v1;
 
-    v1 = (struct class_14668e550 *)sub_144d9c160(24);
+    v1 = (struct class_14668e550 *)sub_144d9c160(24, 8);
     if (v1 != NULL) {
-        v1->vt = ((struct class_14668e550_vtbl *)((void *)&g_14668e550));
-        *(uint128_u *)(((char *)((void *)v1)) + 8) = 0;
+        v1->vt = (void *)&g_14668e550;
+        *(uint128_u *)((void *)v1 + 8) = 0;
     }
-    return;
+    return v1;
 }
 
 void sub_1448cf710(uint64_t a1, struct class_14668e550 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = ((struct class_14668e550_vtbl *)((void *)&g_14668e550));
-        *(uint128_u *)(((char *)((void *)a2)) + 8) = 0;
+        a2->vt = (void *)&g_14668e550;
+        *(uint128_u *)((void *)a2 + 8) = 0;
     }
     return;
 }
@@ -29,14 +29,14 @@ struct class_14668e550 *class_14668e550::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 24);
     }
     return this;
 }
 
 struct class_14659e650 *class_14668e550__vf2(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146dd6908));
+    return *(ptr_u *)&g_146dd6908;
 }
 
 void class_14668e550::dtor()
@@ -45,7 +45,7 @@ void class_14668e550::dtor()
     uint64_t v2, v5;
     void *v4;
 
-    this->vt = ((struct class_14668e550_vtbl *)((void *)&g_14668e550));
+    this->vt = (void *)&g_14668e550;
     v1 = this->f0xc_32;
     if (v1 != 0) {
         v2 = 0;

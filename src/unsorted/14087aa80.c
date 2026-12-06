@@ -39,7 +39,7 @@ uint64_t sub_14087aa80(uint64_t a1)
 uint64_t sub_14087ab00(uint8_t a1, void *a2)
 {
     struct s_14087ab00_32 *v1;
-    int32_t v2, v4, v9;
+    uint32_t v2, v4, v9;
     uint64_t v3, v6, v8;
     bool v5;
     void *v7, *v10, *v11;
@@ -49,9 +49,8 @@ uint64_t sub_14087ab00(uint8_t a1, void *a2)
     v3 = v1->f0x4_32;
     for (;;) {
         if ((uint32_t)v3 == v2) break;
-        v4 = v1->f0x4_32;
+        v4 = atomic_cas32((uint64_t)&v1->f0x4_32, (uint32_t)v3, (uint32_t)(v3 + 1));
         v5 = (uint32_t)v3 == v4;
-        v1->f0x4_32 = v5 ? (uint32_t)(v3 + 1) : v4;
         v6 = v5 ? v3 : (uint64_t)v4;
         if ((uint32_t)v3 == v4) {
             v7 = (void *)v1->f0x8_64;

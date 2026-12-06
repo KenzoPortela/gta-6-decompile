@@ -17,7 +17,7 @@ int32_t sub_14044aae0(struct s_14044aae0_0 *a1)
 
 int8_t sub_14044ab10(struct s_14044ab10_0 *a1)
 {
-    if (__builtin_expect(!!(a1->f0x10_8 != 0), 0)) {
+    if (a1->f0x10_8 != 0) {
         return 0;
     }
     return (a1->f0x14_16 | a1->f0x12_16) == 0;

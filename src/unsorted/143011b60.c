@@ -7,7 +7,7 @@
 #include "unsorted/144ec8b40.h"
 #include "unsorted/145a79f60.h"
 
-void sub_143011b60(uint32_t a1, int32_t a2)
+uint64_t sub_143011b60(uint32_t a1, int32_t a2)
 {
     uint64_t v1;
     void *v2;
@@ -21,6 +21,5 @@ void sub_143011b60(uint32_t a1, int32_t a2)
     }
     v2 = (void *)sub_143d9ad30(local_48);
     sub_144ec8b40();
-    sub_145a79f60(sub_1401268f0(), v2);
-    return;
+    return sub_145a79f60(sub_1401268f0(), v2);
 }

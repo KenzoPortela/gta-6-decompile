@@ -39,30 +39,31 @@ void sub_141399810(struct s_141399810_0 *a1)
     return;
 }
 
-int32_t sub_1413998a0(struct s_1413998a0_0 *a1)
+void sub_1413998a0(struct s_1413998a0_0 *a1)
 {
     uint32_t v1;
-    void *v2, *v4;
-    uint64_t v3;
+    void *v2, *v5;
+    uint64_t v3, v4;
 
     v1 = a1->f0x4_32;
     if (v1 != 0) {
         v2 = (void *)a1->f0x8_64;
-        v3 = 0;
+        v3 = (uint64_t)v1 << 3;
+        v4 = 0;
         for (;;) {
-            v4 = *(ptr_u *)(v2 + v3);
-            if (v4 != NULL) {
-                VCALL(v4, 3)(v4, 1);
+            v5 = *(ptr_u *)(v2 + v4);
+            if (v5 != NULL) {
+                VCALL(v5, 3)(v5, 1);
             }
-            v3 = v3 + 8;
-            if ((uint64_t)v1 << 3 == v3) break;
+            v4 = v4 + 8;
+            if (v3 == v4) break;
         }
     }
     a1->f0x4_32 = 0;
     a1->f0x14c_32 = 0;
     a1->f0x1c_32 = 0;
     a1->f0x158_8 = a1->f0x158_8 & 0xf9;
-    return 0;
+    return;
 }
 
 void sub_141399900(struct s_141399900_0 *a1)

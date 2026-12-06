@@ -5,11 +5,11 @@
 #include "unsorted/144946210.h"
 #include "unsorted/144d9a260.h"
 
-void sub_144946bc0(void)
+struct class_1466a2310 *sub_144946bc0(void)
 {
     struct class_1466a2310 *v1;
 
-    v1 = (struct class_1466a2310 *)sub_144d9c160(64);
+    v1 = (struct class_1466a2310 *)sub_144d9c160(64, 8);
     if (v1 != NULL) {
         v1->vt = (void *)&g_1466a22f0;
         v1->f0x8_32 = 0;
@@ -17,7 +17,7 @@ void sub_144946bc0(void)
         sub_1401bd1f0((void *)v1 + 32, 0, 0);
         v1->vt = (void *)&g_1466a2310;
     }
-    return;
+    return v1;
 }
 
 void sub_144946c20(uint64_t a1, struct class_1466a2310 *a2)

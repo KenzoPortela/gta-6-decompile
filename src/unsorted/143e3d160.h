@@ -35,7 +35,7 @@ extern uint8_t g_146c57f04[];
 extern uint8_t g_1498d5420[];
 
 uint64_t sub_143e3d160(uint64_t a1, uint32_t a2);
-void sub_143e3d1e0(void);
+struct class_14655b970 *sub_143e3d1e0(void);
 void sub_143e3d210(uint64_t a1, struct class_14655b970 *a2);
 uint64_t sub_143e3d220(uint64_t a1, uint32_t a2);
 uint64_t sub_143e3d250(uint64_t a1, uint32_t a2);

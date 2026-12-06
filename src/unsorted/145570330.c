@@ -23,7 +23,7 @@ void sub_145570330(struct s_145570330_0 *a1, float a2)
     do {
         v5 = *(uint64_u *)(v3->f0x0_64 + 16);
         if (v5 != (uint64_t)class_146661740__vf2) {
-            if ((uint8_t)((fn_t)v5)(v3)   == 0) goto continue_b5;
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v5))(v3)   == 0) goto continue_b5;
         } else {
             sub_144eae690((void *)v3 + 208);
             if ((v3->f0x108_64 | v3->f0x110_64) == 0) goto continue_b5;

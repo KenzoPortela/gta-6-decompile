@@ -13,8 +13,8 @@ void *sub_144380e80(void *a1, uint32_t a2)
     v1 = (struct class_1465e9260 *)sub_144f97130(16);
     if (v1 != NULL) {
         ((struct class_1465e7ae0 *)((struct class_1465e7ae0 *)v1))->ctor();
-        v1->vt = ((struct class_1465e9260_vtbl *)((void *)&g_1465e9260));
+        v1->vt = (void *)&g_1465e9260;
     }
-    sub_144380de0(a1, ((struct s_1401a3360_32 *)(v1)), 1, a2);
+    sub_144380de0(a1, v1, 1, a2);
     return a1;
 }

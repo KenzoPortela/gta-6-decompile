@@ -13,7 +13,7 @@ extern uint64_t g_147c18b58;
 extern uint32_t g_147c1ccb4;
 extern uint64_t g_147c1ccb8;
 
-void sub_142be71e0(void);
+uint64_t sub_142be71e0(void);
 void sub_142be7270(void);
 void sub_142be72b0(void);
 void sub_142be7320(void);

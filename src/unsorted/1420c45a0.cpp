@@ -10,7 +10,7 @@ void class_1465c7af0::vf6()
 
     v1 = this->f0x38_32;
     if (v1 != 0) {
-        sub_140bc6a40(((struct s_140214df0_32 *)(this->f0x10_64)), v1, 0); return;
+        sub_140bc6a40(this->f0x10_64, v1, 0); return;
     }
     return;
 }

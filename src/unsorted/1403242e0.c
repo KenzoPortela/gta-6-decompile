@@ -4,14 +4,14 @@
 #include "unsorted/14000a040.h"
 #include "unsorted/144f7b6a0.h"
 
-void sub_1403242e0(void)
+int8_t sub_1403242e0(void)
 {
-    sub_1403242f0(); return;
+    return sub_1403242f0();
 }
 
-void sub_1403242f0(void)
+int8_t sub_1403242f0(void)
 {
-    sub_140324300(); return;
+    return sub_140324300();
 }
 
 int8_t sub_140324300(void)

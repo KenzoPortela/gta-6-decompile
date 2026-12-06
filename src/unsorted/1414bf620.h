@@ -3,17 +3,19 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_1414bf620_35 s_140eaf320_0
 #define s_1414bf620_37 s_140eaf320_0
-#define s_1414bf620_34 s_14001a900_38
-#define s_1414bf620_35 s_14000c2f0_34
+#define s_1414bf620_34 s_14018ce40_0
 #define s_1414bf620_36 s_140007210_32
 #define s_1414bf620_38 s_1400095e0_35
 
 struct s_1414bf620_33 {
     uint8_t _pad_0x0[24];
     uint64_t f0x18_64;
+    uint8_t _pad_0x20[24];
+    uint64_t f0x38_64;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1414bf620_33) == 32, "");
+_Static_assert(sizeof(struct s_1414bf620_33) == 64, "");
 #define s_1414bf620_0 class_146632c30
 #define s_1414bf620_32 class_146632c50
 

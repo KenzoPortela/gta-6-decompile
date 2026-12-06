@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/14487d850.h"
 #include "unsorted/140001000.h"
+#include "unsorted/14036b000.h"
 #include "unsorted/1441ad820.h"
 
 uint64_t sub_14487d850(struct s_14487d850_0 *a1)
@@ -9,10 +10,11 @@ uint64_t sub_14487d850(struct s_14487d850_0 *a1)
     struct s_14487d850_32 *v1;
     uint32_t v2, v4, v5, v7, v8;
     struct s_14487d850_33 *v3;
-    void *v6, *v15, *v16;
-    uint64_t v9, v10, v12, v14;
+    void *v6, *v14;
+    uint64_t v9, v10, v12, v15;
     struct s_14487d850_34 *v11;
     uint8_t v13;
+    struct s_14487d850_36 *v16, *v17;
 
     v1 = (struct s_14487d850_32 *)a1->f0x0_64;
     v2 = v1->f0x140_32;
@@ -44,35 +46,36 @@ uint64_t sub_14487d850(struct s_14487d850_0 *a1)
     v12 = *(uint64_u *)v11;
     v13 = v12 != 0;
     if (((v12 == (uint64_t)a1) | (v12 == 0)) == 0) {
+        v14 = (void *)(v9 + 48);
         for (;;) {
-            v10 = ((uint32_t)((v10 * 48 + (v9 + 48) - v9) >> 4) * 0xaaaaaaab) & v8;
+            v10 = ((uint32_t)((v10 * 48 + (uint64_t)v14 - v9) >> 4) * 0xaaaaaaab) & v8;
             v11 = (struct s_14487d850_34 *)(v9 + v10 * 48);
-            v14 = *(uint64_u *)v11;
-            v13 = v14 != 0;
-            if (v14 == 0) break;
-            if (v14 == (uint64_t)a1) break;
+            v15 = *(uint64_u *)v11;
+            v13 = v15 != 0;
+            if (v15 == 0) break;
+            if (v15 == (uint64_t)a1) break;
         }
     }
     if (v13 == 0) {
         return (uint64_t)a1;
     }
-    v15 = (void *)sub_1441ad820(v6 + v4 * v3->f0x8_32, (void *)v1 + 32, *(uint32_u *)(v1->f0x8_64 + 24), v11->f0xc_32, 1, 1, 0);
-    v16 = (void *)v11->f0x20_64;
-    if (v16 == v15) {
-        a1 = (struct s_14487d850_0 *)v15;
+    v16 = (struct s_14487d850_36 *)sub_1441ad820(v6 + v4 * v3->f0x8_32, (void *)v1 + 32, *(uint32_u *)(v1->f0x8_64 + 24), v11->f0xc_32, 1, 1, 0);
+    v17 = (struct s_14487d850_36 *)v11->f0x20_64;
+    if (v17 == v16) {
+        a1 = (struct s_14487d850_0 *)v16;
     } else {
-        if (v15 == NULL) {
-            a1 = (struct s_14487d850_0 *)v15;
+        if (v16 == NULL) {
+            a1 = (struct s_14487d850_0 *)v16;
         } else {
-            a1 = (struct s_14487d850_0 *)VCALL(v15, 1)(v15);
-            v16 = (void *)v11->f0x20_64;
+            a1 = (struct s_14487d850_0 *)VCALL(v16, 1)(v16);
+            v17 = (struct s_14487d850_36 *)v11->f0x20_64;
         }
-        if (v16 != NULL) {
-            a1 = (struct s_14487d850_0 *)VCALL(v16, 2)(v16);
+        if (v17 != NULL) {
+            a1 = (struct s_14487d850_0 *)VCALL(v17, 2)(v17);
         }
-        v11->f0x20_64 = (uint64_t)v15;
+        v11->f0x20_64 = (uint64_t)v16;
     }
-    if (v15 == NULL) {
+    if (v16 == NULL) {
         v11->f0x8_32 = 7;
         v1->f0x138_32 = 5;
     }

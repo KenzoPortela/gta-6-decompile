@@ -17,9 +17,8 @@ uint64_t sub_1400c1070(struct s_1400c1070_0 *a1, uint32_t a2)
     v1 = a1->f0x30_32;
     for (;;) {
         if ((v1 & 0x10000ff) == 0) {
-            v2 = a1->f0x30_32;
+            v2 = atomic_cas32((uint64_t)&a1->f0x30_32, v1, v1 | 0x1000000);
             v3 = v1 == v2;
-            a1->f0x30_32 = v3 ? v1 | 0x1000000 : v2;
             if (v1 != v2) {
                 v1 = v3 ? (uint64_t)v1 : (uint64_t)v2;
                 continue;
@@ -41,29 +40,30 @@ uint64_t sub_1400c1070(struct s_1400c1070_0 *a1, uint32_t a2)
             return sub_140465670((void *)a1 + 48);
         }
         v7 = v1;
-        v8 = a1->f0x30_32;
+        v8 = atomic_cas32((uint64_t)&a1->f0x30_32, v1, v1 + 0x10000);
         v9 = v1 == v8;
-        a1->f0x30_32 = v9 ? v1 + 0x10000 : v8;
         if (v1 != v8) {
             v1 = v9 ? v7 : (uint64_t)v8;
             continue;
         }
         v10 = ((uint32_t)a1->f0x40_64 >> 7) & 0xffffff;
-        v11 = a1->f0x40_64;
-        v12 = v10;
-        while (v12 != 0) {
-            if (v11 < 4294967296) {
-                pause();
-                v11 = a1->f0x40_64;
-            } else {
-                v13 = a1->f0x40_64;
-                v14 = v11 == v13;
-                a1->f0x40_64 = v14 ? v11 + -4294967296 : v13;
-                v15 = v14 ? v11 : v13;
-                if (v11 == v15) goto L_b17;
-                v11 = v15;
+        if (v10 != 0) {
+            v11 = a1->f0x40_64;
+            v12 = v10;
+            for (;;) {
+                if (v11 < 4294967296) {
+                    pause();
+                    v11 = a1->f0x40_64;
+                } else {
+                    v13 = atomic_cas64((uint64_t)&a1->f0x40_64, (uint64_t)v11, (uint64_t)(v11 + -4294967296));
+                    v14 = v11 == v13;
+                    v15 = v14 ? v11 : v13;
+                    if (v11 == v15) goto L_b17;
+                    v11 = v15;
+                }
+                if (v12 == 1) break;
+                v12 = v12 - 1;
             }
-            v12 = v12 - 1;
         }
         v16 = a1->f0x40_64;
         do {
@@ -71,9 +71,8 @@ uint64_t sub_1400c1070(struct s_1400c1070_0 *a1, uint32_t a2)
             for (; v16 <= 4294967295; v16 = local_48) {
                 if ((uint8_t)sub_140006180((void *)a1 + 64, 1, &local_48) != 0) goto L_b17;
             }
-            v17 = a1->f0x40_64;
+            v17 = atomic_cas64((uint64_t)&a1->f0x40_64, (uint64_t)v16, (uint64_t)(v16 + -4294967296));
             v18 = v16 == v17;
-            a1->f0x40_64 = v18 ? v16 + -4294967296 : v17;
             v16 = v18 ? v16 : v17;
         } while (local_48 != (uint64_t)v16);
     L_b17:

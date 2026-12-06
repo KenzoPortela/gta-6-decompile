@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/1443be590.h"
 
-int32_t sub_1443be590(void *a1, uint32_t a2)
+void sub_1443be590(void *a1, uint32_t a2)
 {
     *(uint32_u *)(a1 + ((uint64_t)a2 << 2) + 44) = 0x3f800000;
-    return a2;
+    return;
 }

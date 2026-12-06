@@ -5,7 +5,7 @@
 #include "unsorted/14026bca0.h"
 #include "unsorted/1443fca30.h"
 
-int8_t class_146617670::vf4(struct s_140096f50_165 *a2)
+int8_t class_146617670::vf4(struct s_140096f50_160 *a2)
 {
     void *v1;
     struct s_1443fcac0_32 *v2;
@@ -13,7 +13,7 @@ int8_t class_146617670::vf4(struct s_140096f50_165 *a2)
 
     v1 = (void *)a2->f0xa8_64;
     if (v1 != NULL) {
-        v2 = ((struct s_14026c2d0_33 *)(*(ptr_u *)v1));
+        v2 = *(ptr_u *)v1;
         if (v2 != NULL) {
             v3 = v2->f0xe8_32;
             if ((int32_t)this->f0x10_32 <= v3) {

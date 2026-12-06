@@ -129,7 +129,7 @@ extern uint8_t g_149d1733c;
 extern uint64_t g_149dbbd78;
 
 void sub_140d617b0(uint8_t a1);
-int32_t sub_140d617f0(struct class_1465fc0b0 *a1);
+void sub_140d617f0(struct class_1465fc0b0 *a1);
 void sub_140d61870(struct class_1465fc0b0 *a1);
 int32_t sub_140d61b80(struct s_140d61b80_0 *a1, void *a2);
 float sub_140d61c00(struct s_140d61c00_0 *a1);

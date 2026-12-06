@@ -11,15 +11,15 @@
 #include "unsorted/14193b8d0.h"
 #include "unsorted/143df8300.h"
 
-void sub_145b61570(struct s_145b61570_0 *a1)
+int32_t sub_145b61570(struct s_145b61570_0 *a1)
 {
     struct s_145b61570_32 *v1;
-    uint64_t v2;
+    int64_t v2;
 
     v1 = (struct s_145b61570_32 *)a1->f0x0_64;
     v2 = sub_145b615a0(v1->f0x8_64, v1->f0x10_64);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v2;
-    return;
+    return v2;
 }
 
 uint64_t sub_145b615a0(struct s_145b615b0_0 *a1, struct s_145b615b0_1 *a2)

@@ -7,7 +7,7 @@ void sub_140880e90(struct s_140880ea0_0 *a1)
     sub_140880ea0(a1); return;
 }
 
-int32_t sub_140880ea0(struct s_140880ea0_0 *a1)
+void sub_140880ea0(struct s_140880ea0_0 *a1)
 {
     *(uint64_u *)((void *)a1 + 16) = 0x7f8000007f800000;
     *(uint64_u *)((void *)a1 + 24) = 0x7f8000007f800000;
@@ -27,5 +27,5 @@ int32_t sub_140880ea0(struct s_140880ea0_0 *a1)
     a1->f0x6c_64 = 0x42c80000;
     a1->f0x78_64 = 0xffffffffffffffff;
     a1->f0x84_32 = 0;
-    return 0;
+    return;
 }

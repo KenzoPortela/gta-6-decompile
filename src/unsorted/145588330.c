@@ -8,10 +8,10 @@
 int32_t sub_145588330(struct s_145588330_0 *a1)
 {
     uint64_t rsi;
-    uint32_t v1, v4;
+    uint32_t v1, v4, v11;
     struct s_145588330_32 *v2;
-    uint8_t v3, v12;
-    uint128_t v5, v6, v7, v11;
+    uint8_t v3, v13;
+    uint128_t v5, v6, v7, v12;
     float v8;
     struct s_145588330_33 *v9;
     struct s_145588330_34 *v10;
@@ -37,13 +37,14 @@ int32_t sub_145588330(struct s_145588330_0 *a1)
     if (v10 == NULL || v10->f0x10_32 == 0) {
         v1 = 0;
     } else {
+        v11 = v4 & 0x280000;
         if (v10->f0x156_8 == 1) {
-            ((__regs_t (*)(FD_ANYARGS))sub_144ee9db0)(v10->f0x20_64,   &v11);
-            v12 = as_f32((uint32_t)v11) != 1.0f;
+            sub_144ee9db0(v10->f0x20_64,   &v12);
+            v13 = as_f32((uint32_t)v12) != 1.0f;
         } else {
-            v12 = 0;
+            v13 = 0;
         }
-        if ((((v4 & 0x280000) != 0x80000) & (v3 != 0)) == 0 && v12 == 0) {
+        if (((v11 != 0x80000) & (v3 != 0)) == 0 && v13 == 0) {
             v1 = (rsi & 0xffffffffffffff00) | ((v9->f0x31_8 & 0x40) >> 6);
         }
     }

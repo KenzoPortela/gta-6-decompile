@@ -15,7 +15,7 @@ uint64_t sub_141fbf6a0(struct s_141fbf6a0_0 *a1)
     if (v1 != NULL) {
         v2 = (void *)a1->f0x30_64;
         if (v2 != NULL) {
-            if ((uint8_t)VCALL(v2, 40)(v2)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 40))(v2)   != 0) {
                 return sub_144f3d320(a1->f0x30_64);
             }
             v1 = (void *)a1->f0x40_64;

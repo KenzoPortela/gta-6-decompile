@@ -99,13 +99,13 @@ uint64_t sub_142de4800(struct s_142de4800_0 *a1, void *a2, void *a3);
 int8_t sub_142de4af0(void *a1, uint16_t a2, void *a3);
 void sub_142de4b30(float a1, uint32_t a2);
 void sub_142de4b60(struct s_142de4b60_0 *a1, struct s_142de4b60_1 *a2, uint8_t a3);
-void sub_142de4c50(struct s_142de4c50_0 *a1);
+uint64_t sub_142de4c50(struct s_142de4c50_0 *a1);
 void sub_142de4c90(struct s_142de4c90_0 *a1, struct s_1402eb370_0 *a2);
 int8_t sub_142de5150(struct s_142de5150_0 *a1, void *a2);
 void sub_142de51f0(struct s_142de51f0_0 *a1);
 int32_t sub_142de53a0(void *a1, uint16_t a2, uint64_t a3);
 void *class_14652c220__vf18(uint64_t a1, void *a2);
-void sub_142de53e0(void *a1);
+uint64_t sub_142de53e0(void *a1);
 void *class_14637c770__vf23(uint64_t a1, void *a2);
 
 #ifdef __cplusplus

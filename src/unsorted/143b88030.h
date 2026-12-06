@@ -13,7 +13,7 @@ extern "C" {
 #define s_143b882a0_0 s_1400feec0_32
 #define s_143b883c0_32 s_14085fbc0_34
 #define s_143b88410_32 s_140164480_33
-#define s_143b88430_32 s_14057eb70_54
+#define s_143b88430_32 s_14057eb70_53
 #define s_143b88430_33 s_1400065c0_32
 #define s_143b88490_1 s_140050480_35
 #define s_143b88490_2 s_140050480_35
@@ -113,7 +113,7 @@ extern "C" {
 #define s_143b8c570_32 s_140003340_34
 #define s_143b8c570_33 s_140001440_34
 #define s_143b8c690_32 s_14117adb0_32
-#define s_143b8c720_32 s_140065f80_32
+#define s_143b8c720_32 s_140065f80_16
 #define s_143b8c750_32 s_1400cacd0_33
 #define s_143b8c790_33 s_140001440_34
 #define s_143b8c870_0 s_1405cc120_34
@@ -525,17 +525,17 @@ int32_t sub_143b88ee0(uint32_t a1, void *a2);
 int8_t sub_143b88f80(uint8_t a1, uint32_t a2);
 void sub_143b88f90(struct s_143b88f90_0 *a1, void *a2, void *a3);
 void sub_143b89020(void *a1, void *a2, uint64_t a3, void *a4);
-int32_t sub_143b89d80(void *a1, uint32_t a2);
+void sub_143b89d80(void *a1, uint32_t a2);
 uint128_t sub_143b89dc0(struct s_143b89dc0_0 *a1, uint32_t a2, void *a3);
-uint64_t sub_143b89ec0(void *a1, void *a2, void *a3, void *a4);
+void sub_143b89ec0(void *a1, void *a2, void *a3, void *a4);
 void sub_143b8a010(struct s_143b8a010_0 *a1, void *a2);
 uint128_t sub_143b8a040(struct s_143b8a040_0 *a1, uint32_t a2, void *a3);
 void sub_143b8a1a0(void *a1, void *a2, int64_t a3, struct s_143b8a1a0_3 *a4);
 void sub_143b8a970(void *a1, void *a2, void *a3, struct s_143b8a970_3 *a4);
 void sub_143b8aa50(void *a1, int32_t a2);
-int32_t sub_143b8aa80(void *a1, uint32_t a2, float a3);
+void sub_143b8aa80(void *a1, uint32_t a2, float a3);
 void sub_143b8aac0(struct s_143b8aac0_0 *a1);
-uint128_t sub_143b8abb0(void *a1);
+void sub_143b8abb0(void *a1);
 uint64_t sub_143b8abd0(struct class_14652dd80 *a1, uint32_t a2);
 void *sub_143b8abe0(void *a1, uint32_t a2);
 int32_t sub_143b8ac30(void);
@@ -546,17 +546,17 @@ uint64_t sub_143b8afd0(void *a1, uint32_t a2);
 void sub_143b8afe0(struct class_14652dd80 *a1, uint64_t a2, uint32_t a3);
 void sub_143b8b020(struct class_14652dd80 *a1, uint32_t a2, uint32_t a3);
 void sub_143b8b1b0(struct class_14652dd80 *a1, uint32_t a2, uint32_t a3);
-uint64_t sub_143b8b2a0(struct class_14652dd80 *a1, uint32_t a2, uint32_t a3, uint32_t a4);
+void sub_143b8b2a0(struct class_14652dd80 *a1, uint32_t a2, uint32_t a3, uint32_t a4);
 void sub_143b8b3b0(struct s_143b8b3b0_0 *a1);
 void sub_143b8b480(struct class_14652dd80 *a1, uint32_t a2);
 void sub_143b8b520(struct class_14652dd80 *a1, uint32_t a2);
 uint64_t sub_143b8b670(struct s_143b8c1e0_1 *a1);
-int8_t sub_143b8b6e0(struct class_14652dd80 *a1, uint32_t a2, uint32_t a3);
-uint128_t sub_143b8b8b0(struct class_14652dd80 *a1, uint32_t a2, uint32_t a3);
+void sub_143b8b6e0(struct class_14652dd80 *a1, uint32_t a2, uint32_t a3);
+void sub_143b8b8b0(struct class_14652dd80 *a1, uint32_t a2, uint32_t a3);
 void sub_143b8bb40(struct class_14652dd80 *a1, uint32_t a2, void *a3, void *a4);
 void *sub_143b8bc30(struct class_14652dd80 *a1, uint32_t a2);
-uint128_t sub_143b8bc60(struct class_14652dd80 *a1, void *a2);
-uint128_t sub_143b8bc70(struct class_14652dd80 *a1, void *a2);
+void sub_143b8bc60(struct class_14652dd80 *a1, void *a2);
+void sub_143b8bc70(struct class_14652dd80 *a1, void *a2);
 void *sub_143b8bc80(struct class_14652dd80 *a1, uint32_t a2);
 uint64_t sub_143b8bd60(struct class_14652dd80 *a1, uint32_t a2);
 uint64_t sub_143b8c1d0(void *a1);
@@ -572,7 +572,7 @@ void sub_143b8c790(void *a1, uint32_t a2, uint32_t a3);
 void sub_143b8c870(struct s_143b8c870_0 *a1);
 int32_t sub_143b8c890(uint32_t a1);
 void sub_143b8c910(struct class_14652dd80 *a1, struct s_143b8c910_1 *a2, uint32_t a3);
-uint64_t sub_143b8ca70(struct class_14652dd80 *a1, uint32_t a2, void *a3, uint64_t a4);
+void sub_143b8ca70(struct class_14652dd80 *a1, uint32_t a2, void *a3, uint64_t a4);
 void sub_143b8cc00(struct class_14652dd80 *a1, uint32_t a2, uint32_t a3, uint8_t a4);
 void sub_143b8cd90(struct class_14652dd80 *a1, uint32_t a2, void *a3, uint32_t a4);
 int32_t sub_143b8cde0(void *a1, uint32_t a2, uint32_t a3);

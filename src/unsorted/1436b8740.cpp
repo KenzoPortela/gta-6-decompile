@@ -19,7 +19,7 @@ uint128_t class_1464a6000::vf96(struct s_1400016d0_33 *a2)
     uint128_t v5;
     uint128_t local_28;
 
-    v1 = ((struct s_144fa46c0_0 *)(*(ptr_u *)&g_14ab7f650));
+    v1 = *(ptr_u *)&g_14ab7f650;
     v2 = (struct s_1400ff2c0_3 *)sub_144fa4640(this->f0x58_32);
     v3 = (struct s_144fa46c0_1 *)this->f0x980_64;
     local_28 = 0;

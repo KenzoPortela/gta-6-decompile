@@ -12,10 +12,9 @@
 #include "unsorted/144f9fd70.h"
 #include "unsorted/1455db8cc.h"
 
-uint64_t sub_143ddc830(void *a1, struct s_14415d6a0_0 *a2, struct s_143ddc830_2 *a3, uint128_t a4, uint64_t a5)
+void *sub_143ddc830(void *a1, struct s_14415d6a0_0 *a2, struct s_143ddc830_2 *a3, uint128_t a4, uint64_t a5)
 {
-    void *v1;
-    uint64_t v2;
+    void *v1, *v2;
     uint128_t v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17;
     uint128_t local_88;
     uint128_t local_78;
@@ -24,7 +23,7 @@ uint64_t sub_143ddc830(void *a1, struct s_14415d6a0_0 *a2, struct s_143ddc830_2 
 
     v1 = (void *)a5;
     sub_144fa0510(a2, 0.0, 0.0);
-    v2 = sub_14415d6a0(a2, (float)*(int32_u *)&g_1499fecf8 * a3->f0x0_f32, (float)*(int32_u *)&g_1499fecfc * a3->f0x4_f32, &local_58, &local_68);
+    v2 = (void *)sub_14415d6a0(a2, (float)*(int32_u *)&g_1499fecf8 * a3->f0x0_f32, (float)*(int32_u *)&g_1499fecfc * a3->f0x4_f32, &local_58, &local_68);
     v3 = local_58;
     v4 = local_68;
     local_78 = v_sub16x8(v4, v3);
@@ -107,7 +106,7 @@ void sub_143ddc9c0(void *a1, void *a2, void *a3, uint128_t a4)
     return;
 }
 
-uint64_t sub_143ddcbb0(void *a1, void *a2, void *a3, uint128_t a4)
+void *sub_143ddcbb0(void *a1, void *a2, void *a3, uint128_t a4)
 {
     uint64_t v1, v2, v4, v7;
     uint32_t v3;
@@ -154,5 +153,5 @@ uint64_t sub_143ddcbb0(void *a1, void *a2, void *a3, uint128_t a4)
     sub_144fa32f0(local_768, local_7a8, 0);
     local_7b8 = *(uint128_t *)v8;
     local_7c8 = *(uint128_t *)a3;
-    return sub_143ddc830(a1, local_768, &local_7c8, a4, &local_7b8);
+    return (void *)sub_143ddc830(a1, local_768, &local_7c8, a4, &local_7b8);
 }

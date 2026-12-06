@@ -10,7 +10,7 @@
 #include "unsorted/144dc06e0.h"
 #include "unsorted/14501fbc0.h"
 
-void class_14662a820::vf34(uint64_t a2, struct s_1404a7dc0_0 *a3)
+int8_t class_14662a820::vf34(uint64_t a2, struct s_1404a7dc0_0 *a3)
 {
     uint32_t v1, v2;
     struct s_14051b850_0 *v3;
@@ -20,7 +20,7 @@ void class_14662a820::vf34(uint64_t a2, struct s_1404a7dc0_0 *a3)
     uint8_t local_38[16];
     uint8_t local_28[16];
 
-    if (*(uint8_t *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))) + 250) == 8) {
+    if (*(uint8_t *)(sub_144da3240(this->f0x40_64) + 250) == 8) {
         v1 = a3->f0x5e8_32;
         if (v1 == 0) {
             v2 = 30;
@@ -28,7 +28,7 @@ void class_14662a820::vf34(uint64_t a2, struct s_1404a7dc0_0 *a3)
             if (v1 != 1) goto L_b1;
             v2 = 32;
         }
-        v3 = (struct s_14051b850_0 *)sub_1417a78c0(((struct s_140001440_32 *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))))), v2);
+        v3 = (struct s_14051b850_0 *)sub_1417a78c0(sub_144da3240(this->f0x40_64), v2);
         if (v3 != NULL) {
             sub_14051b850(v3, local_28);
             v4 = (uint64_t)local_28;
@@ -36,11 +36,10 @@ void class_14662a820::vf34(uint64_t a2, struct s_1404a7dc0_0 *a3)
         }
     }
 L_b1:
-    local_48 = *(uint128_t *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))) + 112);
+    local_48 = *(uint128_t *)(sub_144da3240(this->f0x40_64) + 112);
     sub_144dc3790(&local_48, local_38);
     v4 = (uint64_t)local_38;
 L_b2:
     local_58 = *(uint128_t *)v4;
-    sub_145020110(((struct s_14501fd90_1 *)(a3)), &local_58, 1);
-    return;
+    return sub_145020110(a3, &local_58, 1);
 }

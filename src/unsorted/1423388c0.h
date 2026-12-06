@@ -30,7 +30,7 @@ int8_t class_1461b8030__vf3(uint64_t a1, void *a2);
 void *class_1461b8030__vf4(uint64_t a1, void *a2);
 void sub_142338920(void *a1);
 struct class_14659e650 *class_1461be110__vf2(void);
-void sub_142338940(void);
+struct class_1461be110 *sub_142338940(void);
 void sub_142338970(uint64_t a1, struct class_1461be110 *a2);
 int8_t class_1461be110__vf3(uint64_t a1, void *a2);
 void *class_1461be110__vf4(uint64_t a1, void *a2);

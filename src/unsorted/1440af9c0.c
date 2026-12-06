@@ -97,7 +97,7 @@ float sub_1440afad0(uint64_t a1)
     return as_f32(v2);
 }
 
-float sub_1440afb10(uint64_t a1)
+void sub_1440afb10(uint64_t a1)
 {
     void *v1;
     struct s_1420ad3a0_0 *v2;
@@ -106,8 +106,8 @@ float sub_1440afb10(uint64_t a1)
     if (v1 != NULL) {
         v2 = (struct s_1420ad3a0_0 *)sub_140548d40(v1);
         if (v2 != NULL) {
-            return sub_1420ad3a0(v2);
+            sub_1420ad3a0(v2); return;
         }
     }
-    return -1.0f;
+    return;
 }

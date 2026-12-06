@@ -30,6 +30,7 @@ _Static_assert(sizeof(struct s_14317dd80_36) == 27, "");
 #define s_14317dd80_35 class_146628a10
 
 struct class_1463cf280;
+struct class_146693140;
 struct s_14317dd80_1;
 struct s_140001440_32;
 struct s_1407cb700_1;
@@ -42,7 +43,7 @@ int8_t class_1463cf280__vf8(uint64_t a1, struct s_14317dee0_1 *a2);
 int8_t sub_14317def0(uint32_t a1);
 void sub_14317df10(void *a1, uint32_t a2);
 int32_t sub_14317e040(void *a1, uint64_t a2, struct s_14317e040_2 *a3);
-void sub_14317e0a0(void);
+struct class_146693140 *sub_14317e0a0(void);
 uint64_t class_1463cf3a0__vf1(void);
 
 #ifdef __cplusplus

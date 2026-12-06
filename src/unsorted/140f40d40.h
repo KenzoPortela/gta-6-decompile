@@ -31,7 +31,7 @@ struct s_140118050_0;
 struct s_140118050_0;
 struct s_1401a1530_0;
 
-uint64_t sub_140f40d40(struct s_140f40d40_0 *a1, uint8_t a2, struct s_140f40d40_2 *a3, struct s_140f40d40_3 *a4, uint32_t a5, uint32_t a6, uint32_t a7);
+void sub_140f40d40(struct s_140f40d40_0 *a1, uint8_t a2, struct s_140f40d40_2 *a3, struct s_140f40d40_3 *a4, uint32_t a5, uint32_t a6, uint32_t a7);
 void sub_140f417e0(struct s_144e161e0_0 *a1, void *a2);
 
 #ifdef __cplusplus

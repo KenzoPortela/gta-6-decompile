@@ -7,22 +7,23 @@
 #include "unsorted/14503d800.h"
 #include "unsorted/1453896f0.h"
 
-void class_146634050::vf0(uint32_t a2)
+struct class_146639ac0 *class_146634050::vf0(uint32_t a2)
 {
-    void *v1, *v3;
+    struct class_146639ac0 *v1;
     struct s_14503e5c0_0 *v2;
+    struct class_14663bde0 *v3;
 
-    v1 = ((char *)((void *)this)) - 16;
-    *(ptr_u *)v1 = (void *)&g_146634040;
-    this->vt = ((struct class_146634050_vtbl *)((void *)&g_146634050));
+    v1 = (void *)this - 16;
+    v1->vt = (void *)&g_146634040;
+    this->vt = (void *)&g_146634050;
     v2 = (struct s_14503e5c0_0 *)this->f0x8_64;
     if (v2 != NULL) {
-        sub_14503e5c0(v2);
+        sub_14503e5c0(v2, 80);
     }
-    ((struct class_146639ac0 *)((struct class_146639ac0 *)v1))->dtor();
+    ((struct class_146639ac0 *)(v1))->dtor();
     if (a2 != 0) {
         v3 = *(ptr_u *)&g_14abcc310;
-        VCALL(v3, 12)(v3, v1);
+        v3->vt->vf12__purecall(v3, v1);
     }
-    return;
+    return v1;
 }

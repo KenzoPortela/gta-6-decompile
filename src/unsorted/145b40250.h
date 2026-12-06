@@ -13,7 +13,7 @@ extern "C" {
 #define s_145b403b0_32 class_146628a10
 #define s_145b40430_32 class_146628a10
 
-void sub_145b40250(void);
+uint64_t sub_145b40250(void);
 void sub_145b40280(void);
 void sub_145b402b0(void);
 void sub_145b40330(void);

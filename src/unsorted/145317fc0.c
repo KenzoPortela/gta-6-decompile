@@ -24,11 +24,11 @@ uint64_t sub_145317fc0(struct s_145317fc0_0 *a1, uint8_t a2)
     uint32_t v4, v9;
     struct s_145317fc0_35 *v5;
     struct s_1405d56d0_0 *v6;
-    uint64_t v7, v8, v10, v12;
-    float v11;
-    uint128_t v13;
-    struct s_145318210_0 *v14;
-    struct s_145317fc0_34 *v15, *v16;
+    uint64_t v7, v8, v10, v11, v13;
+    float v12;
+    uint128_t v14;
+    struct s_145318210_0 *v15;
+    struct s_145317fc0_34 *v16, *v17;
     uint8_t local_68[32];
     uint8_t local_48[8];
 
@@ -48,18 +48,19 @@ uint64_t sub_145317fc0(struct s_145317fc0_0 *a1, uint8_t a2)
         if (v9 == 0) {
             return (v8 & 0xffffffffffffff00) | 1;
         }
-        v10 = 0;
-        v11 = 0.0f;
+        v10 = (uint64_t)v9 << 2;
+        v11 = 0;
+        v12 = 0.0f;
         do {
-            v12 = ((uint64_t (*)(FD_ANYARGS))sub_1405d5510)(v5, (uint32_t)v7, *(uint32_u *)(local_68 + v10 + 40),   &v13);
-            v11 = as_f32((uint32_t)v13) + v11;
-            v10 = v10 + 4;
-        } while ((uint64_t)v9 << 2 != v10);
-        return (v12 & 0xffffffffffffff00) | (uint8_t)(0.0f >= v11);
+            v13 = sub_1405d5510(v5, (uint32_t)v7, *(uint32_u *)(local_68 + v11 + 40),   &v14);
+            v12 = as_f32((uint32_t)v14) + v12;
+            v11 = v11 + 4;
+        } while (v10 != v11);
+        return (v13 & 0xffffffffffffff00) | (uint8_t)(0.0f >= v12);
     }
-    v14 = (struct s_145318210_0 *)sub_144db7a10(v1->f0x9c_32);
-    if (v14 != NULL) {
-        if ((uint8_t)sub_145318210(v14, v4) != 0) {
+    v15 = (struct s_145318210_0 *)sub_144db7a10(v1->f0x9c_32);
+    if (v15 != NULL) {
+        if ((uint8_t)sub_145318210(v15, v4) != 0) {
             if (a2 == 0) {
                 return sub_1405d5480(a1->f0x10_64, *(uint32_u *)(a1->f0x8_64 + 48));
             }
@@ -67,10 +68,10 @@ uint64_t sub_145317fc0(struct s_145317fc0_0 *a1, uint8_t a2)
         }
     }
     if (a2 == 0) {
-        v15 = (struct s_145317fc0_34 *)a1->f0x8_64;
-        if ((uint8_t)VCALL(v15, 16)(v15)   != 0) {
-            v16 = (struct s_145317fc0_34 *)a1->f0x8_64;
-            return VCALL(v16, 17)(v16);
+        v16 = (struct s_145317fc0_34 *)a1->f0x8_64;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v16, 16))(v16)   != 0) {
+            v17 = (struct s_145317fc0_34 *)a1->f0x8_64;
+            return VCALL(v17, 17)(v17);
         }
     }
     return 0;

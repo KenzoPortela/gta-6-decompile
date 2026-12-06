@@ -11,18 +11,16 @@
 #include "unsorted/144fe1540.h"
 #include "unsorted/14518c6d0.h"
 
-float sub_1438d7c10(struct s_1438d7c10_0 *a1, struct class_1462e6510 *a2)
+void sub_1438d7c10(struct s_1438d7c10_0 *a1, struct class_1462e6510 *a2)
 {
-    float v1;
     uint128_t local_48;
     uint8_t local_38[28];
 
     local_48 = *(uint128_t *)((void *)a2 + 112);
     sub_144dc3790(&local_48, a1);
     class_1462e6510__vf70(a2, local_38);
-    v1 = *(float_u *)&local_38[24] - *(float_u *)&local_38[8];
-    a1->f0x8_f32 = f32_fma(v1, -0.5f, a1->f0x8_f32 + 0.5f);
-    return v1;
+    a1->f0x8_f32 = f32_fma(*(float_u *)&local_38[24] - *(float_u *)&local_38[8], -0.5f, a1->f0x8_f32 + 0.5f);
+    return;
 }
 
 void sub_1438d7c70(struct s_1438d7c70_0 *a1, struct class_1462e6510 *a2, float a3)
@@ -217,11 +215,8 @@ void sub_1438d7e50(struct s_1438d7e50_0 *a1, struct s_1438d7e50_1 *a2)
     return;
 }
 
-int8_t sub_1438d80f0(struct s_1438d80f0_0 *a1)
+void sub_1438d80f0(struct s_1438d80f0_0 *a1)
 {
-    uint8_t v1;
-
-    v1 = (a1->f0x1c_8 & 0xfc) + 1;
-    a1->f0x1c_8 = v1;
-    return v1;
+    a1->f0x1c_8 = (a1->f0x1c_8 & 0xfc) + 1;
+    return;
 }

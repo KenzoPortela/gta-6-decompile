@@ -78,7 +78,7 @@ struct s_141bbb5a0_0;
 
 void sub_141bbb5a0(struct s_141bbb5a0_0 *a1, uint32_t a2, uint32_t a3, struct s_141bbb5a0_3 *a4);
 void sub_141bbbbc0(struct s_141bbbbc0_0 *a1, struct s_141bbbbc0_1 *a2);
-int8_t sub_141bbc260(struct s_141bbc260_0 *a1, uint32_t a2);
+void sub_141bbc260(struct s_141bbc260_0 *a1, uint32_t a2);
 void *sub_141bbc980(uint32_t a1);
 
 #ifdef __cplusplus

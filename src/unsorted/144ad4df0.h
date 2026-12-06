@@ -39,7 +39,7 @@ void sub_144ad4df0(uint64_t a1, struct s_144ad4e00_0 *a2);
 void sub_144ad4e00(struct s_144ad4e00_0 *a1);
 void sub_144ad4ef0(uint64_t a1, uint16_t a2);
 struct class_14659e650 *sub_144ad4f40(void);
-void sub_144ad4f50(void);
+struct s_144ad4fa0_0 *sub_144ad4f50(void);
 void sub_144ad4f80(uint64_t a1, struct s_144ad4fa0_0 *a2);
 void sub_144ad4f90(uint64_t a1, struct s_144ad4f90_1 *a2);
 struct s_144ad4fa0_0 *sub_144ad4fa0(struct s_144ad4fa0_0 *a1);

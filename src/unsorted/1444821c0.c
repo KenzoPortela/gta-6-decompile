@@ -9,5 +9,5 @@ uint64_t sub_1444821c0(void)
     uint32_t local_c;
 
     sub_144f61e80(&local_c);
-    return ((uint64_t (*)(FD_ANYARGS))sub_142761320)(local_c);
+    return sub_142761320(local_c);
 }

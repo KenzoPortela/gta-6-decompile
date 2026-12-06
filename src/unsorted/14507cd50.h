@@ -54,7 +54,7 @@ extern const uint8_t g_146675274[];
 
 void sub_14507cd50(struct s_14507cd50_0 *a1, void *a2, struct s_14507d9c0_1 *a3);
 void sub_14507d240(struct s_14507d240_0 *a1, void *a2, uint64_t a3, void *a4, uint64_t a5);
-uint64_t sub_14507d5e0(void *a1, uint32_t a2, void *a3);
+void sub_14507d5e0(void *a1, uint32_t a2, void *a3);
 void sub_14507d600(struct s_14507d600_0 *a1, void *a2, uint64_t a3, void *a4, uint64_t a5);
 void sub_14507d9c0(struct s_14507d9c0_0 *a1, struct s_14507d9c0_1 *a2, uint8_t a3);
 void *sub_14507deb0(uint32_t a1);

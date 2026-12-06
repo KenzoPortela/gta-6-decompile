@@ -6,13 +6,13 @@
 #include "unsorted/1406b19e0.h"
 #include "unsorted/145373ee0.h"
 
-void sub_1413a77a0(struct s_1413a77a0_0 *a1)
+uint64_t sub_1413a77a0(struct s_1413a77a0_0 *a1)
 {
     uint64_t v1;
 
     v1 = sub_1413a77c0(*(uint64_u *)a1->f0x0_64);
     *(uint64_u *)a1->f0x8_64 = v1;
-    return;
+    return v1;
 }
 
 uint64_t sub_1413a77c0(void *a1)

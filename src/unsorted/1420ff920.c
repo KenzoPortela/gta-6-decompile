@@ -8,7 +8,7 @@ void sub_1420ff920(struct class_146636050 *a1, uint64_t a2)
 {
     uint32_t v1;
 
-    v1 = (uint32_t)a1->vt->vf105(a1, (a1->f0xb8_32 & 0x600000) == 0x200000);
+    v1 = ((uint32_t (*)(FD_ANYARGS))a1->vt->vf105)(a1, (a1->f0xb8_32 & 0x600000) == 0x200000);
     if (v1 == 1) {
         sub_14518ab40(a1); return;
     }

@@ -5,9 +5,12 @@
 #include "unsorted/14014ede0.h"
 #include "unsorted/14583d5c0.h"
 
-void class_14659d8c0::vf3(struct s_1400095e0_35 *a2, struct s_1401506a0_32 *a3)
+uint64_t class_14659d8c0::vf3(struct s_1400095e0_35 *a2, struct s_1401506a0_32 *a3)
 {
-    this->f0x8_64 = a2->f0x20_64;
+    uint64_t v1;
+
+    v1 = a2->f0x20_64;
+    this->f0x8_64 = v1;
     a3->f0x99_8 = a3->f0x99_8 | 0x10;
-    return;
+    return v1;
 }

@@ -8,7 +8,7 @@ int8_t sub_14237cd20(void *a1, uint8_t a2, struct s_14237cd20_2 *a3)
     uint32_t v1;
     uint8_t local_20[6];
 
-    if ((uint8_t)VCALL(a1, 6)(a1)   == a2) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 6))(a1)   == a2) {
         VCALL(a1, 7)(a1, local_20);
         if (a3->f0x4_8 == *(uint8_t *)&local_20[4]) {
             v1 = a3->f0x0_32;

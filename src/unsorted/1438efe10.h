@@ -579,7 +579,7 @@ int8_t sub_1438efe10(struct s_1438efe10_0 *a1, struct s_1438efe10_1 *a2, uint64_
 int8_t sub_1438f3aa0(uint64_t a1, struct s_1438f3aa0_1 *a2);
 int32_t sub_1438f41a0(uint128_t a1, uint128_t a2, uint128_t a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint32_t a8, uint32_t a9, uint64_t a10);
 void sub_1438f45a0(struct s_1438f45a0_0 *a1, struct s_1438f45a0_1 *a2, struct s_1438f45a0_2 *a3, void *a4, uint64_t a5, uint64_t a6, uint32_t a7);
-void sub_1438f4f60(struct s_1438f4f60_0 *a1);
+uint64_t sub_1438f4f60(struct s_1438f4f60_0 *a1);
 void sub_1438f7540(struct s_1438f7540_0 *a1, void *a2, void *a3, uint64_t a4);
 void sub_1438f79f0(uint64_t a1, void *a2, void *a3, uint32_t a4);
 void sub_1438f7d70(struct s_1438f7d70_0 *a1, void *a2, void *a3, uint64_t a4);

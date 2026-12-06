@@ -125,5 +125,6 @@ void sub_141a8e5e0(struct s_141a8e5e0_0 *a1, uint32_t a2)
         sub_144d9c130(v2);
         sub_1404832e0(a1, v7); return;
     }
-    sub_1404832e0(a1, 0); return;
+    v7 = NULL;
+    sub_1404832e0(a1, v7); return;
 }

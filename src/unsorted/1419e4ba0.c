@@ -85,7 +85,11 @@ void sub_1419e4ba0(struct s_1419e4ba0_0 *a1, struct s_1419e4ba0_1 *a2, uint8_t a
         return;
     }
     v10 = *(uint32_u *)(v9->f0x28_64 + (v8 << 2));
-    if (((v10 >> 17) & 0x3ff) == v7 >> 22 && (v11 = v9->f0x30_32, (v10 & v11) == v11)) {
+    if (((v10 >> 17) & 0x3ff) != v7 >> 22) {
+        return;
+    }
+    v11 = v9->f0x30_32;
+    if ((v10 & v11) == v11) {
         v12 = (void *)v9->f0x0_64;
         if (v12 != NULL) {
             v13 = (struct s_1419e4f00_0 *)sub_141564050(v12 + (uint32_t)v8 * v9->f0x8_32);

@@ -3,7 +3,6 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_14207ccb0_0 s_14139f5f0_0
 
 struct s_14207ccb0_32 {
     union {
@@ -20,6 +19,7 @@ struct s_14207ccb0_32 {
     };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14207ccb0_32) == 20, "");
+#define s_14207ccb0_0 class_14652e0f0
 
 struct class_14652e0f0;
 

@@ -6,19 +6,19 @@
 #include "unsorted/1418cdd00.h"
 #include "unsorted/144e52400.h"
 
-void class_1466988f0::vf1()
+int32_t class_1466988f0::vf1()
 {
-    uint64_t v1, v2, v3;
+    uint64_t v1, v2, v3, v4;
     uint8_t local_44[12];
     uint8_t local_38[29];
 
-    *(v256_u *)(((char *)((void *)this)) + 432) = v256(0, 0, 0, 0);
-    *(uint64_u *)(((char *)((void *)this)) + 512) = 0;
-    *(uint64_u *)(((char *)((void *)this)) + 520) = 0x3f800000;
+    *(v256_u *)((void *)this + 432) = v256(0, 0, 0, 0);
+    *(uint64_u *)((void *)this + 512) = 0;
+    *(uint64_u *)((void *)this + 520) = 0x3f800000;
     this->f0x210_64 = 0;
     this->f0x218_32 = 0xffffffff;
     v1 = rand();
-    sub_144e52400(((char *)((void *)this)) + 136, (uint32_t)v1);
+    sub_144e52400((void *)this + 136, (uint32_t)v1);
     v2 = this->f0x88_64;
     v3 = (uint64_t)(uint32_t)v2 * 0x5cdcfaa7 + (v2 >> 32);
     this->f0x88_64 = v3;
@@ -31,7 +31,7 @@ void class_1466988f0::vf1()
     *(uint32_u *)local_44 = 3;
     *(uint8_t *)&local_38[28] = 0;
     *(uint64_u *)&local_44[4] = 0x3f40000000000000;
-    sub_1418cdd00(((struct s_14036ec40_0 *)(this)), ((struct s_140214c90_1 *)(local_44)), ((struct s_140077fc0_33 *)(local_38)), 0);
-    sub_140864100(((struct class_1462f1ef0 *)(this)), 0x31c85202);
-    return;
+    v4 = sub_1418cdd00(this, local_44, local_38, 0);
+    sub_140864100(this, 0x31c85202);
+    return v4;
 }

@@ -26,11 +26,11 @@ int8_t sub_142e8b780(void *a1, struct s_142e8b780_1 *a2)
     do {
         v3 = *(ptr_u *)(v1->f0x30_64 + (v2 << 3));
         if (v3 == NULL) goto continue_b6;
-        ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(a2->f0xc4_32, a2->f0xd4_32,   &v4);
+        sub_1410ced30(a2->f0xc4_32, a2->f0xd4_32,   &v4);
         v5 = (void *)a2 + 32;
         local_48 = *(uint128_t *)v5;
         if ((uint8_t)sub_1408d39b0(v3, &local_48, v4) != 0) {
-            ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(a2->f0xc4_32, a2->f0xd4_32,   &v6);
+            sub_1410ced30(a2->f0xc4_32, a2->f0xd4_32,   &v6);
             local_58 = *(uint128_t *)v5;
             sub_1408d0d40(v3, &local_58, v6, 128);
         }

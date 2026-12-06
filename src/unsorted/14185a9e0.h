@@ -21,7 +21,7 @@ struct s_1400b2cf0_35;
 struct s_140001830_35;
 
 void sub_14185a9e0(struct s_14185a9e0_0 *a1, struct s_14185a9e0_1 *a2, void *a3);
-float sub_14185aac0(struct s_14185aac0_0 *a1, uint64_t a2, struct s_14185aac0_2 *a3);
+void sub_14185aac0(struct s_14185aac0_0 *a1, uint64_t a2, struct s_14185aac0_2 *a3);
 
 #ifdef __cplusplus
 }

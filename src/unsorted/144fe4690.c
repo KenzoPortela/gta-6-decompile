@@ -7,7 +7,7 @@
 #include "unsorted/144da2d90.h"
 #include "unsorted/144da2e30.h"
 
-void sub_144fe4690(struct s_144fe46c0_0 *a1, uint32_t a2, void *a3)
+uint64_t sub_144fe4690(struct s_144fe46c0_0 *a1, uint32_t a2, void *a3)
 {
     uint128_t v1;
     uint64_t local_20;
@@ -16,11 +16,10 @@ void sub_144fe4690(struct s_144fe46c0_0 *a1, uint32_t a2, void *a3)
     v1 = *(uint128_t *)a3;
     local_20 = 0;
     local_18 = v1;
-    sub_144fe46c0(a1, a2, &local_20, &local_18);
-    return;
+    return sub_144fe46c0(a1, a2, &local_20, &local_18);
 }
 
-void sub_144fe46c0(struct s_144fe46c0_0 *a1, uint32_t a2, struct s_144fe46c0_2 *a3, void *a4)
+uint64_t sub_144fe46c0(struct s_144fe46c0_0 *a1, uint32_t a2, struct s_144fe46c0_2 *a3, void *a4)
 {
     struct s_144fe46c0_32 *v1;
     uint32_t v2, v3;
@@ -45,7 +44,8 @@ void sub_144fe46c0(struct s_144fe46c0_0 *a1, uint32_t a2, struct s_144fe46c0_2 *
     if (v5 != 0) {
         v6 = ((a1->f0x10_64 + 0x651e95c4d06fbfb1) ^ v5) * 0x9ddfea08eb382d69;
         v7 = ((v6 >> 47) ^ (v5 ^ v6)) * 0x9ddfea08eb382d69;
-        a1->f0x10_64 = ((v7 >> 47) ^ v7) * 0x9ddfea08eb382d69;
+        v5 = ((v7 >> 47) ^ v7) * 0x9ddfea08eb382d69;
+        a1->f0x10_64 = v5;
     }
-    return;
+    return v5;
 }

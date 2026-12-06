@@ -50,7 +50,7 @@ void sub_1447828b0(struct s_1447828b0_0 *a1, uint32_t a2, struct s_144f9eff0_1 *
 void sub_144782940(struct s_144782940_0 *a1, uint32_t a2, struct s_144f9eff0_1 *a3);
 void sub_1447829d0(struct s_14526d4f0_0 *a1, struct s_144782a20_1 *a2);
 struct s_144782a20_0 *sub_144782a20(struct s_144782a20_0 *a1, struct s_144782a20_1 *a2);
-void sub_144782a40(struct s_14526d4f0_0 *a1, struct s_144ff22e0_0 *a2);
+uint64_t sub_144782a40(struct s_14526d4f0_0 *a1, struct s_144ff22e0_0 *a2);
 struct s_144782a90_0 *sub_144782a90(struct s_144782a90_0 *a1, struct s_144ff22e0_0 *a2);
 
 #ifdef __cplusplus

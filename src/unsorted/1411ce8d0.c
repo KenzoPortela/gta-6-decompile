@@ -59,7 +59,7 @@ uint64_t sub_1411ce940(void *a1, struct s_1411ce940_1 *a2)
         }
         v1 = v2;
     }
-    if ((uint8_t)VCALL(a2, 74)(a2, a1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 74))(a2, a1)   != 0) {
         return (uint64_t)a2;
     }
     return 0;

@@ -96,7 +96,7 @@ _Static_assert(sizeof(struct s_140dc2e80_33) == 17832, "");
 struct s_140dc2d50_0;
 struct s_140dc2e80_1;
 
-uint64_t sub_140dc2d50(struct s_140dc2d50_0 *a1);
+void sub_140dc2d50(struct s_140dc2d50_0 *a1);
 int32_t sub_140dc2e70(uint32_t a1, struct s_140dc2e80_1 *a2);
 int32_t sub_140dc2e80(uint32_t a1, struct s_140dc2e80_1 *a2);
 

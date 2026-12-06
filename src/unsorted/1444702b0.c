@@ -7,12 +7,12 @@
 #include "unsorted/143cd9810.h"
 #include "unsorted/14546c500.h"
 
-void sub_1444702b0(void *a1, uint32_t a2, uint32_t a3, uint64_t a4, uint32_t a5)
+int32_t sub_1444702b0(void *a1, uint32_t a2, uint32_t a3, uint64_t a4, uint32_t a5)
 {
     struct s_1444702b0_32 *v1;
     uint32_t v2, v5;
     void *v3;
-    uint64_t v4, v6, v8;
+    uint64_t v4, v6, v8, v9;
     uint128_t v7;
     uint128_t local_58;
     uint128_t local_48;
@@ -25,7 +25,7 @@ void sub_1444702b0(void *a1, uint32_t a2, uint32_t a3, uint64_t a4, uint32_t a5)
         v4 = 0;
         do {
             if (*(uint32_u *)(v3 + (v4 << 2)) == a3) {
-                return;
+                return (uint64_t)v2;
             }
             v4 = v4 + 1;
         } while (v2 != v4);
@@ -47,6 +47,6 @@ void sub_1444702b0(void *a1, uint32_t a2, uint32_t a3, uint64_t a4, uint32_t a5)
     local_38 = v7;
     sub_143cdae20(&local_38, 0xb0d1eca3, 0);
     local_48 = v7;
-    sub_143cdae20(&local_48, 0x4ae1a221, 0);
-    return;
+    v9 = sub_143cdae20(&local_48, 0x4ae1a221, 0);
+    return v9;
 }

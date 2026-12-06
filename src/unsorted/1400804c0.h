@@ -41,8 +41,8 @@ extern uint32_t g_14a943dbc;
 extern uint32_t g_14a943dcc;
 extern uint32_t g_14a943dd0;
 
-float sub_1400804c0(struct s_1400804c0_0 *a1, uint128_t a2, uint128_t a3, uint128_t a4);
-uint64_t sub_140080650(struct s_140080650_0 *a1, struct s_140080650_1 *a2, struct s_140080650_2 *a3);
+void sub_1400804c0(struct s_1400804c0_0 *a1, uint128_t a2, uint128_t a3, uint128_t a4);
+void sub_140080650(struct s_140080650_0 *a1, struct s_140080650_1 *a2, struct s_140080650_2 *a3);
 
 #ifdef __cplusplus
 }

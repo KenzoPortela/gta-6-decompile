@@ -25,7 +25,7 @@ int8_t sub_1400f9d80(void)
     uint32_t local_18;
 
     if ((uint8_t)sub_144f942e0() == 0) {
-        v1 = sub_1455e0e30(&local_18);
+        v1 = sub_1455e0e30();
         v2 = local_18 - 3;
         v3 = (v2 < 2) & ((int32_t)v1 > -1);
     } else {

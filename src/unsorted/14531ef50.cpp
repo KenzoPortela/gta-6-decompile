@@ -28,7 +28,7 @@ void sub_14531ef50(struct s_14531ef50_0 *a1, struct s_14508ab30_1 *a2, void *a3,
         v4 = 0;
         do {
             v4 = v4 + 1;
-            *(uint128_t *)(((char *)(a3)) + v3) = v_fmuladd32x4(v_shuffle32x4(v2, v2, 0, 0, 0, 0), *(uint128_t *)(((char *)(v1)) + ((uint32_t)v3 & 0xfffffff0)), *(uint128_u *)(a1->f0x8_64 + v3));
+            *(uint128_t *)(a3 + v3) = v_fmuladd32x4(v_shuffle32x4(v2, v2, 0, 0, 0, 0), *(uint128_t *)(v1 + ((uint32_t)v3 & 0xfffffff0)), *(uint128_u *)(a1->f0x8_64 + v3));
             v3 = v3 + 16;
         } while (v4 < (int32_t)a1->f0x4_32);
     }

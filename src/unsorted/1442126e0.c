@@ -32,9 +32,9 @@ float sub_144212720(struct s_144212720_0 *a1)
     for (;;) {
         v2 = *(ptr_u *)(a1->f0x38_64 + (v1 << 3));
         v3 = *(ptr_u *)(*(uint64_u *)(v2->f0x10_64 + ((uint64_t)(v2->f0xc_32 - 1) << 3)) + 8);
-        if ((uint8_t)VCALL(v3, 11)(v3)   != 0) break;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 11))(v3)   != 0) break;
         v4 = *(ptr_u *)(*(uint64_u *)(v2->f0x10_64 + ((uint64_t)(v2->f0xc_32 - 1) << 3)) + 8);
-        if (as_f32((uint32_t)VCALL(v4, 7)(v4)) > 1e-6f) break;
+        if (as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v4, 7))(v4)) > 1e-6f) break;
         v1 = v1 + 1;
         if (v1 >= a1->f0x64_32) {
             return 0.0f;

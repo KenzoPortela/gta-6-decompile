@@ -26,9 +26,9 @@ int32_t sub_14052f920(void *a1, struct s_14052f920_1 *a2, struct s_14052f920_2 *
             local_60 = (uint64_t)&g_14658ff50;
             sub_140b1fe60(((struct s_14052fd40_0 *)(((char *)(a1)) + 2032)), ((struct s_14052fd40_0 *)(&local_60)), ((uint64_t)(&local_50)), 2);
             sub_1405305f0(a2, 2, ((struct s_140007210_32 *)(&local_60)), 2, 0, 0);
-            class_1461ac380__dtor((struct class_1461ac380 *)&local_60);
+            ((struct class_1461ac380 *)((struct class_1461ac380 *)&local_60))->dtor();
         }
-        class_1461ac380__dtor((struct class_1461ac380 *)local_70);
+        ((struct class_1461ac380 *)((struct class_1461ac380 *)local_70))->dtor();
     } else {
         sub_14052faa0(a2, ((uint64_t)a2 & 0xffffffffffff0000) | 2);
     }

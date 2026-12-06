@@ -105,6 +105,6 @@ int32_t sub_1444f7e60(struct s_1444f7e60_0 *a1, struct s_1444f7e60_1 *a2)
     *(uint8_t *)&local_f8[54] = a2->f0x41_8;
     *(uint32_u *)&local_f8[32] = a2->f0x34_32;
     *(uint8_t *)&local_f8[51] = 1;
-    ((void (*)(FD_ANYARGS))sub_1424af720)(&local_fc, local_f8,   &v20);
+    sub_1424af720(&local_fc, local_f8, __noarg,   &v20);
     return (v20 & 0xffffffffffffff00) | (uint8_t)(local_fc != 0);
 }

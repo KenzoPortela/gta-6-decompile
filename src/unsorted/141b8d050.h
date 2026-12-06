@@ -64,7 +64,7 @@ struct class_146705510;
 extern uint64_t g_146dd5bb0;
 extern uint64_t g_146dd5bd0;
 
-void sub_141b8d090(struct class_146705510 *a1);
+uint64_t sub_141b8d090(struct class_146705510 *a1);
 
 #ifdef __cplusplus
 }

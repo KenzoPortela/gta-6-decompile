@@ -5,16 +5,16 @@
 
 void sub_143e5a0c0(struct s_143e5a0c0_0 *a1, struct s_143e5a0c0_1 *a2, uint64_t a3)
 {
-    uint64_t v1, v4, v5, v9, v15, v28, v33, v38, v46, v55, v56, v67, v76, v114;
+    uint64_t v1, v4, v5, v9, v15, v28, v33, v38, v46, v55, v56, v67, v76, v115;
     struct s_143e5a0c0_1 *v2, *v23, *v45, *v51, *v95, *v99, *v103, *v107;
     int64_t v3, v6, v13, v14, v18, v27, v29, v30, v31, v32, v39;
     void *v7, *v8, *v10, *v16, *v17, *v19, *v20, *v21, *v22, *v25, *v34, *v35, *v36, *v37, *v40, *v41,
         *v42, *v43, *v44, *v50, *v53, *v57, *v58, *v61, *v62, *v64, *v68, *v69, *v71, *v72, *v74, *v77,
-        *v78, *v80, *v81, *v83, *v85, *v91, *v101, *v119;
+        *v78, *v80, *v81, *v83, *v85, *v91, *v101, *v112, *v120;
     uint32_t v11, v24, v49, v52, v54, v60, v63, v65, v70, v73, v75, v82, v84, v86, v89, v90, v92, v98,
-        v104, v105, v106, v108, v109, v111, v115;
-    float v12, v26, v47, v48, v59, v66, v79, v87, v88, v96, v97, v100, v102, v116;
-    struct s_143e5a0c0_0 *v93, *v94, *v110, *v112, *v113, *v117, *v118;
+        v104, v105, v106, v108, v109, v111, v116;
+    float v12, v26, v47, v48, v59, v66, v79, v87, v88, v96, v97, v100, v102, v117;
+    struct s_143e5a0c0_0 *v93, *v94, *v110, *v113, *v114, *v118, *v119;
     uint8_t local_68[16];
 
     v1 = (uint64_t)a2 - (uint64_t)a1;
@@ -459,46 +459,47 @@ void sub_143e5a0c0(struct s_143e5a0c0_0 *a1, struct s_143e5a0c0_1 *a2, uint64_t 
     if ((void *)&a1->f0x14_32 == a2) {
         return;
     }
-    v112 = a1;
-    v113 = (void *)a1 + 20;
-    v114 = 0;
+    v112 = (void *)a1 + 4;
+    v113 = a1;
+    v114 = (void *)a1 + 20;
+    v115 = 0;
     for (;;) {
-        v115 = v112->f0x14_32;
-        *(uint32_u *)&local_68[8] = v112->f0x20_32;
-        *(uint64_u *)local_68 = v112->f0x18_64;
-        v116 = v112->f0x24_f32;
-        if (!(v116 > a1->f0x10_f32)) {
-            if (!(v116 > *(float_u *)((void *)v113 - 4))) {
-                v117 = v113;
+        v116 = v113->f0x14_32;
+        *(uint32_u *)&local_68[8] = v113->f0x20_32;
+        *(uint64_u *)local_68 = v113->f0x18_64;
+        v117 = v113->f0x24_f32;
+        if (!(v117 > a1->f0x10_f32)) {
+            if (!(v117 > *(float_u *)((void *)v114 - 4))) {
+                v118 = v114;
             } else {
-                v118 = v113;
+                v119 = v114;
                 for (;;) {
-                    v118->f0x10_32 = *(uint32_u *)((void *)v118 - 4);
-                    v117 = (void *)v118 - 20;
-                    *(uint128_u *)v118 = *(uint128_u *)v117;
-                    if (v116 > *(float_u *)((void *)v118 - 24)) {
-                        v118 = v117;
+                    v119->f0x10_32 = *(uint32_u *)((void *)v119 - 4);
+                    v118 = (void *)v119 - 20;
+                    *(uint128_u *)v119 = *(uint128_u *)v118;
+                    if (v117 > *(float_u *)((void *)v119 - 24)) {
+                        v119 = v118;
                     } else {
                         break;
                     }
                 }
             }
-            v117->f0x0_32 = v115;
-            v117->f0x4_64 = *(uint64_u *)local_68;
-            v117->f0xc_32 = *(uint32_u *)&local_68[8];
-            v119 = (void *)v117 + 16;
+            v118->f0x0_32 = v116;
+            v118->f0x4_64 = *(uint64_u *)local_68;
+            v118->f0xc_32 = *(uint32_u *)&local_68[8];
+            v120 = (void *)v118 + 16;
         } else {
-            memmove((void *)a1 + 20, a1, v114 * 20 + 20);
-            a1->f0x0_32 = v115;
-            a1->f0x4_64 = *(uint64_u *)local_68;
+            memmove((void *)a1 + 20, a1, v115 * 20 + 20);
+            a1->f0x0_32 = v116;
+            *(uint64_u *)v112 = *(uint64_u *)local_68;
             a1->f0xc_32 = *(uint32_u *)&local_68[8];
-            v119 = (void *)a1 + 16;
+            v120 = (void *)a1 + 16;
         }
-        *(float_u *)v119 = v116;
-        if ((void *)&v113->f0x14_32 != a2) {
-            v112 = v113;
-            v113 = (void *)v113 + 20;
-            v114 = v114 + 1;
+        *(float_u *)v120 = v117;
+        if ((void *)&v114->f0x14_32 != a2) {
+            v113 = v114;
+            v114 = (void *)v114 + 20;
+            v115 = v115 + 1;
         } else {
             break;
         }

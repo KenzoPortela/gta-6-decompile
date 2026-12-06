@@ -24,11 +24,11 @@ struct s_140049600_0;
 struct s_140049600_0;
 
 void sub_145036060(struct s_145036060_0 *a1, uint128_t a2);
-uint128_t sub_1450360f0(struct s_1450360f0_0 *a1, float a2);
-uint128_t sub_145036120(struct s_145036120_0 *a1, uint128_t a2);
+void sub_1450360f0(struct s_1450360f0_0 *a1, float a2);
+void sub_145036120(struct s_145036120_0 *a1, float a2);
 int32_t sub_145036150(uint64_t a1);
 void sub_1450361c0(struct s_1450361c0_0 *a1);
-uint64_t sub_145036250(struct s_145036250_0 *a1);
+void sub_145036250(struct s_145036250_0 *a1);
 uint64_t sub_1450362e0(uint64_t a1, uint8_t a2);
 
 #ifdef __cplusplus

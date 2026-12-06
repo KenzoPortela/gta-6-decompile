@@ -56,14 +56,14 @@ int32_t sub_1409f4460(uint64_t a1, uint8_t a2)
     if ((a2 & 2) != 0) {
         return 0;
     }
-    if ((uint8_t)sub_1409f4530(a1) == 0) {
+    if ((uint8_t)((uint64_t (*)(FD_ANYARGS))sub_1409f4530)(a1, 2)   == 0) {
         return v3;
     }
     v7 = sub_144def740(v5, 16);
     if ((v6 & 0x10) != 0 || (uint8_t)v7 != 0) {
         return v3;
     }
-    v8 = (struct s_1409f4460_34 *)sub_144fdf400(v1);
+    v8 = (struct s_1409f4460_34 *)((void * (*)(FD_ANYARGS))sub_144fdf400)(v1, 16);
     if (v8 == NULL) {
         return v3;
     }

@@ -68,7 +68,7 @@ extern uint64_t g_148d59c38;
 extern uint64_t g_148d59c40;
 extern uint64_t g_148d7a9a0;
 
-void sub_141edb000(uint64_t a1);
+uint64_t sub_141edb000(uint64_t a1);
 
 #ifdef __cplusplus
 }

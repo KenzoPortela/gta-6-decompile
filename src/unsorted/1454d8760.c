@@ -30,7 +30,7 @@ uint64_t sub_1454d8760(struct s_1454d8760_0 *a1)
         if (v8 == NULL) goto continue_b6;
         do {
             v9 = (struct s_1454d8760_32 *)v8->f0x18_64;
-            sub_144d9c130(v8);
+            sub_144d9c130(v8, 32);
             v5 = v5 - 1;
             v8 = v9;
         } while (v8 != NULL);

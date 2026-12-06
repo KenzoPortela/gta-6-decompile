@@ -94,7 +94,7 @@ int32_t sub_14102dad0(struct class_1462f70a0 *a1, struct s_14102dad0_1 *a2, stru
     *(uint64_u *)&local_98[24] = 0xff7fffffff7fffff;
     sub_144f412b0(a1->f0xb0_64, local_98);
     v1 = *(float_u *)&local_78[24] - *(float_u *)&local_98[8];
-    ((uint128_t (*)(FD_ANYARGS))sub_1452f0250)(__noarg, local_98, 0,   &v2);
+    sub_1452f0250(__noarg, local_98, 0,   &v2);
     if (0.0f >= as_f32((uint32_t)v2) || 0.0f >= v1) {
         return 0;
     }
@@ -108,7 +108,7 @@ int32_t sub_14102dad0(struct class_1462f70a0 *a1, struct s_14102dad0_1 *a2, stru
     if (v3 != NULL) {
         v4 = (struct s_144e40a00_0 *)sub_144e63d10(*(uint32_u *)(a1->f0xb0_64 + 156));
         if (v4 != NULL) {
-            if ((uint8_t)VCALL(v3, 22)(v3, local_98, 0)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 22))(v3, local_98, 0)   != 0) {
                 sub_144e40a00(v4, &local_118);
                 v5 = *(uint128_t *)((void *)a2 + 112);
                 local_138 = v5;

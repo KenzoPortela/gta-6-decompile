@@ -5,7 +5,7 @@
 
 void sub_145da0010(uint32_t a1, struct s_145da0010_1 *a2, struct s_145da0010_2 *a3)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     if (a3 == NULL) {
         return;
@@ -17,11 +17,12 @@ void sub_145da0010(uint32_t a1, struct s_145da0010_1 *a2, struct s_145da0010_2 *
     v2 = a1;
     for (;;) {
         if (v1 == a2->f0x30_64) break;
+        a2 = (void *)a2 + 80;
+        v3 = v2 - 1;
         if (v2 == 1) {
             return;
         }
-        a2 = (void *)a2 + 80;
-        v2 = v2 - 1;
+        v2 = v3;
     }
     a3->f0x58_64 = a2->f0x48_64;
     a3->f0x40_64 = v1;

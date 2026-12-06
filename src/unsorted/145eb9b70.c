@@ -3,7 +3,7 @@
 #include "unsorted/145eb9b70.h"
 #include "unsorted/141785540.h"
 
-int8_t sub_145eb9b70(struct class_146221f30 *a1, uint8_t a2, uint32_t a3, uint8_t a4, uint8_t a5)
+void sub_145eb9b70(struct class_146221f30 *a1, uint8_t a2, uint32_t a3, uint8_t a4, uint8_t a5)
 {
     uint8_t v1;
 
@@ -12,5 +12,5 @@ int8_t sub_145eb9b70(struct class_146221f30 *a1, uint8_t a2, uint32_t a3, uint8_
     a1->f0xd8_32 = a3;
     a1->f0xdd_8 = a4;
     a1->f0xde_8 = v1;
-    return v1;
+    return;
 }

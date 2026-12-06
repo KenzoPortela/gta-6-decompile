@@ -20,7 +20,7 @@ int32_t sub_14002c970(void)
     do {
         v6 = *(ptr_u *)(v3 + (v4 << 3));
         if (v6 != NULL) {
-            v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & (uint8_t)VCALL(v6, 16)(v6, 0));
+            v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & ((uint8_t (*)(FD_ANYARGS))VCALL(v6, 16))(v6, 0));
             v5 = *(uint16_u *)&g_1491ac9f0;
             v3 = *(ptr_u *)&g_1491ac9e8;
         }

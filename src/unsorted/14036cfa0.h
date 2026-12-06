@@ -41,7 +41,7 @@ void sub_14036cfa0(struct s_14036cfa0_0 *a1, struct s_14036cfa0_1 *a2);
 void sub_14036d050(struct s_14036d050_0 *a1, struct s_14036d120_1 *a2);
 void sub_14036d0c0(uint32_t a1, void *a2, struct s_14036d0c0_2 *a3);
 void sub_14036d120(struct s_14036d120_0 *a1, struct s_14036d120_1 *a2);
-void sub_14036d190(struct s_14036d190_0 *a1, uint32_t a2, uint64_t a3);
+void sub_14036d190(struct s_14036d190_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

@@ -14,10 +14,10 @@ int32_t class_146705380::vf15()
     uint32_t v3, v4;
     uint64_t local_20;
 
-    v1 = ((char *)((void *)this)) + 80;
-    sub_14503fa60(((struct s_1403805c0_0 *)(v1)), 2);
-    sub_145100600(((struct s_1403805c0_0 *)(v1)), &local_20);
-    v2 = sub_14023f610(((struct class_1466857a0 *)(local_20)), ((struct s_140069d60_32 *)(this)), 0);
+    v1 = (void *)this + 80;
+    sub_14503fa60(v1, 2);
+    sub_145100600(v1, &local_20);
+    v2 = sub_14023f610(local_20, this, 0);
     if ((uint32_t)v2 != 0) {
         return v2;
     }

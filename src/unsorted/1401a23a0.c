@@ -9,7 +9,7 @@ void *sub_1401a23a0(void *a1, uint32_t a2)
     uint32_t v1, v3, v4;
     struct s_1401a23a0_32 *v2;
 
-    if ((uint32_t)VCALL(a1, 3)(a1)   <= a2 || *(uint32_u *)&g_14aa56000 <= a2) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a1, 3))(a1)   <= a2 || *(uint32_u *)&g_14aa56000 <= a2) {
         return NULL;
     }
     v1 = *(uint32_u *)(g_14aa56004 + ((uint64_t)a2 << 2));

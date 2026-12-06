@@ -98,17 +98,17 @@ _Static_assert(sizeof(struct class_146377de0_vtbl) == 40, "");
 #define FD_FIELDS_class_14620ae90 FD_FIELDS_class_146209880
 struct class_14620ae90 { union { struct class_14620ae90_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14620ae90 
 #ifdef __cplusplus
-struct class_14620ae90 * ctor();
+struct class_14620ae90 * ctor(); struct class_14620ae90 * ctor(uint64_t x1);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14620ae90) == 1040, "");
+_Static_assert(sizeof(struct class_14620ae90) == 1640, "");
 #define FD_FIELDS_class_146223e70 FD_FIELDS_class_14620ae90
 struct class_146223e70 { union { struct class_146223e70_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146223e70 
 #ifdef __cplusplus
-int32_t vf3(); struct class_146223e70 * ctor(struct s_14003d350_38 *a2, uint32_t a3); void vf140();
+int32_t vf3(); struct class_146223e70 * ctor(struct s_14003d350_38 *a2, uint32_t a3); struct class_146223e70 * vf140();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146223e70) == 1040, "");
+_Static_assert(sizeof(struct class_146223e70) == 1640, "");
 #define FD_FIELDS_class_146377600 \
     union { \
         struct __attribute__((packed)) { \
@@ -243,7 +243,7 @@ _Static_assert(sizeof(struct class_146377600) == 393, "");
     };
 struct class_146377de0 { union { struct class_146377de0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146377de0 
 #ifdef __cplusplus
-float vf1(); struct class_146377de0 * ctor(); struct class_146377de0 * vf0(uint32_t a2); void sub_14099e870(); void vf4();
+float vf1(); float vf1(uint64_t x1); struct class_146377de0 * ctor(); struct class_146377de0 * vf0(uint32_t a2); uint64_t vf4(); void sub_14099e870();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146377de0) == 2993, "");
@@ -639,7 +639,7 @@ int8_t sub_1400824e0(uint32_t a1, uint32_t a2);
 int8_t sub_140082520(struct s_140082520_0 *a1, void *a2);
 int32_t sub_140082570(struct s_140082570_0 *a1);
 int32_t sub_1400825f0(struct s_1400825f0_0 *a1);
-double sub_140082ad0(void *a1, void *a2);
+void sub_140082ad0(void *a1, void *a2);
 int8_t sub_140082b10(struct s_140082b10_0 *a1);
 int8_t sub_140082b80(struct s_140082b80_0 *a1, struct s_140082b80_1 *a2);
 int8_t sub_140082c10(uint32_t a1, void *a2, uint8_t a3);

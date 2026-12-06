@@ -29,7 +29,7 @@ void sub_142af8300(void *a1, void *a2, struct s_142af8300_2 *a3)
         *(v256_u *)&local_138[32] = v256(0, 0, 0, 0);
         *(v256_u *)local_138 = v256(0, 0, 0, 0);
         v2 = VCALL(a2, 100)(a2, a3->f0x8_32, a3);
-        v3 = (uint32_t)VCALL(a2, 93)(a2, a3->f0x8_32);
+        v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 93))(a2, a3->f0x8_32);
         v4 = (struct s_1409df920_2 *)sub_144f97130((int64_t)v3);
         VCALL(a2, 10)(a2, v2, v4, (uint32_t)v3);
         sub_145cecf70(local_150);

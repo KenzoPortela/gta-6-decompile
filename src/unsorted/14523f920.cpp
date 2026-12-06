@@ -11,11 +11,11 @@ void *class_14668c330::vf4(void *a2, uint32_t a3, void *a4)
     uint32_t local_3c;
     uint8_t local_38[16];
 
-    if ((uint8_t)sub_14006feb0(((struct class_146699e40 *)(this->f0x28_64)), a3, &local_3c) == 0) {
+    if ((uint8_t)sub_14006feb0(this->f0x28_64, a3, &local_3c) == 0) {
         v1 = u128(0x3f80000000000000, 0x0);
     } else {
         v2 = *(uint128_t *)a4;
-        sub_144eaac60(((struct s_1405668f0_0 *)(((char *)((void *)this)) + 32)), local_38, local_3c);
+        sub_144eaac60((void *)this + 32, local_38, local_3c);
         v3 = *(uint32_u *)&local_38[12];
         v4 = *(uint32_u *)local_38;
         v5 = *(uint32_u *)&local_38[4];

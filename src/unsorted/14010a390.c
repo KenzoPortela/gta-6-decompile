@@ -6,6 +6,7 @@
 
 int32_t sub_14010a390(uint64_t a1)
 {
+    uint64_t rdx;
     uint64_t r8;
 
     if ((uint8_t)a1 == 255) {
@@ -14,5 +15,5 @@ int32_t sub_14010a390(uint64_t a1)
     if ((uint8_t)a1 > 3) {
         return 0;
     }
-    return sub_144fb0ea0((uint8_t)a1, __noarg, r8);
+    return sub_144fb0ea0((uint8_t)a1, rdx, r8);
 }

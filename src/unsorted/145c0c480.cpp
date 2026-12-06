@@ -7,11 +7,11 @@
 
 struct class_1466228f0 *class_1466228f0::ctor()
 {
-    this->vt = ((struct class_1466228f0_vtbl *)((void *)&g_1466228f0));
+    this->vt = (void *)&g_1466228f0;
     this->f0x8_64 = 0;
     this->f0x10_32 = 0xffffffff;
-    *(v256_u *)(((char *)((void *)this)) + 32) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 48) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 32) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 48) = v256(0, 0, 0, 0);
     this->f0x58_64 = 127;
     this->f0x50_64 = 0xffffffff00000000;
     this->f0x60_32 = 0;
@@ -43,8 +43,8 @@ struct class_1466228f0 *class_1466228f0::ctor()
     this->f0x140_32 = 0;
     this->f0x148_64 = 127;
     this->f0x150_64 = 127;
-    sub_141dfd050(((struct s_141dfd050_0 *)(((char *)((void *)this)) + 344)));
-    *(uint128_u *)(((char *)((void *)this)) + 0x14188) = 0;
+    sub_141dfd050((void *)this + 344);
+    *(uint128_u *)((void *)this + 0x14188) = 0;
     this->f0x14180_32 = 0;
     this->f0x14184_16 = 0xffff;
     this->f0x14186_16 = 0;

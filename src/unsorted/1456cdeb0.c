@@ -41,12 +41,12 @@ void *sub_1456cdf20(struct s_1456cdf20_0 *a1, uint32_t a2)
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x1_8;
+    v3 = v2;
     if (v2 == a1->f0x0_8) {
         sub_145f32fc0(a1, (uint8_t)((uint8_t)(v2 > 1 ? (uint32_t)(v2 >> 1) : 1) + v2));
         v3 = a1->f0x1_8;
         v4 = (void *)a1->f0x8_64;
     } else {
-        v3 = v2;
         v4 = v1;
     }
     v5 = v4 + ((uint64_t)v3 << 3);

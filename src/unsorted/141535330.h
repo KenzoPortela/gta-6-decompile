@@ -5,25 +5,25 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_141535330_33 s_1400b2bd0_32
 #define s_141535bf0_32 s_1400b2bd0_32
+#define s_141535bf0_33 s_1400b2bd0_32
 #define s_141535da0_32 s_1400b2bd0_32
+#define s_141535da0_33 s_1400b2bd0_32
 #define s_141535e30_32 s_1400b2bd0_32
+#define s_141535e30_33 s_1400b2bd0_32
 #define s_141535330_34 s_1400b2cf0_1
-#define s_141535bf0_33 s_1400b2cf0_1
-#define s_141535da0_33 s_1400b2cf0_1
-#define s_141535e30_33 s_1400b2cf0_1
 #define s_141535330_35 s_1400b2cf0_34
-#define s_141535c80_0 s_1400b2cf0_34
 #define s_141535330_0 s_1400b3550_1
 #define s_141535bf0_0 s_1400b3550_1
 #define s_141535da0_0 s_1400b3550_1
 #define s_141535e30_0 s_1400b3550_1
+#define s_141535c80_0 s_1401d85a0_36
 #define s_141535330_1 s_140694d10_1
 #define s_141535930_0 s_1406bc060_32
-#define s_141535da0_34 s_140b1d370_34
-#define s_141535e30_34 s_140b1d370_34
 #define s_141535330_2 s_140ef1cb0_0
 #define s_141535960_0 s_140ef1cb0_0
 #define s_141535960_34 s_1412ca540_44
+#define s_141535da0_34 s_141418de0_34
+#define s_141535e30_34 s_141418de0_34
 #define s_141535930_33 s_14000b5b0_32
 #define s_141535c80_33 s_1400eb5c0_0
 
@@ -64,7 +64,7 @@ struct s_140ef1cb0_0;
 #define s_141535b90_2 class_1462e6510
 struct class_1462e6510;
 struct s_1400b3550_1;
-struct s_1400b2cf0_34;
+struct s_1401d85a0_36;
 #define s_141535c80_2 class_1462e6510
 struct class_1462e6510;
 struct s_1400b3550_1;
@@ -75,7 +75,7 @@ int32_t sub_141535930(struct s_141535930_0 *a1, uint8_t a2);
 void sub_141535960(struct s_141535960_0 *a1, void *a2, void *a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7, uint8_t a8, uint8_t a9, uint8_t a10, uint64_t a11);
 float sub_141535b90(struct s_141535bf0_0 *a1, float a2, struct s_141535b90_2 *a3, uint8_t a4);
 void sub_141535bf0(struct s_141535bf0_0 *a1, struct s_141535c80_2 *a2);
-float sub_141535c80(struct s_141535c80_0 *a1, uint32_t a2, struct s_141535c80_2 *a3);
+void sub_141535c80(struct s_141535c80_0 *a1, uint32_t a2, struct s_141535c80_2 *a3);
 float sub_141535d00(void *a1, uint32_t a2, uint32_t a3);
 float sub_141535d40(void *a1, void *a2);
 void sub_141535da0(struct s_141535da0_0 *a1);

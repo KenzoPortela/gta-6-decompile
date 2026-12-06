@@ -42,7 +42,7 @@ struct s_144c1eed0_1;
 struct s_144c1f0b0_1;
 
 int32_t sub_144c1edc0(uint32_t a1, struct s_144c1eed0_0 *a2);
-int8_t sub_144c1eed0(struct s_144c1eed0_0 *a1, struct s_144c1eed0_1 *a2);
+void sub_144c1eed0(struct s_144c1eed0_0 *a1, struct s_144c1eed0_1 *a2);
 uint64_t sub_144c1f020(void *a1, void *a2);
 uint64_t sub_144c1f0b0(void *a1, struct s_144c1f0b0_1 *a2);
 

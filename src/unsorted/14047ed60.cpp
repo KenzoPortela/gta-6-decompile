@@ -10,6 +10,7 @@ void class_1465f5b60::vf5()
 {
     struct s_14047ed60_33 *v1;
     uint64_t v2;
+    uint8_t v3;
 
     this->f0xc9_8 = this->f0xc9_8 | 1;
     v1 = (struct s_14047ed60_33 *)this->f0x8_64;
@@ -21,7 +22,7 @@ void class_1465f5b60::vf5()
     }
     if ((*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4824) & 1) != 0) {
         v2 = sub_144fa1860(v1->f0x9c_32) + 4076;
-        *(uint8_t *)v2 = *(uint8_t *)v2 | 1;
+        v3 = atomic_or8(v2, 1);
     }
     return;
 }

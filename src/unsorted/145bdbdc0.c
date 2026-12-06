@@ -45,14 +45,14 @@ void sub_145bdbdc0(uint64_t a1, struct s_145bdbdc0_1 *a2, uint16_t a3)
             *(uint32_u *)&local_88[16] = 0;
             *(ptr_u *)&local_70[16] = local_88;
             *(ptr_u *)&local_38[24] = (void *)sub_140004380;
-            sub_141dd7020(0x3bcf3e4c, local_38);
+            sub_141dd7020(0x3bcf3e4c, local_38, 128);
             *(uint64_u *)local_70 = a1;
             *(ptr_u *)&local_70[8] = local_88;
             *(ptr_u *)local_58 = local_70;
             *(ptr_u *)&local_58[8] = (void *)sub_14331fb60;
             *(ptr_u *)&local_58[16] = (void *)sub_1408d04c0;
             *(ptr_u *)&local_58[24] = (void *)sub_140004380;
-            sub_141dd7020(0x3bcf3e4c, local_58);
+            sub_141dd7020(0x3bcf3e4c, local_58, 128);
             sub_1412da940(local_88);
         }
     }

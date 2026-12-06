@@ -118,15 +118,15 @@ int8_t sub_144f22240(uint128_t a1, uint128_t a2, struct s_144f22240_2 *a3, uint3
     return v34;
 }
 
-float sub_144f225e0(float a1, float a2, void *a3, void *a4, uint8_t a5)
+void sub_144f225e0(float a1, float a2, void *a3, void *a4, uint8_t a5)
 {
     float v1;
 
     v1 = a2 * a1;
     if (a5 != 0) {
-        return sub_140093520(v1, a3, a4);
+        sub_140093520(v1, a3, a4); return;
     }
-    return sub_144f226a0(v1, a3, a4);
+    sub_144f226a0(v1, a3, a4); return;
 }
 
 void sub_144f22600(uint128_t a1, struct s_144f22600_1 *a2, uint128_t a3, uint128_t a4, uint64_t a5, uint64_t a6, uint8_t a7)
@@ -151,40 +151,42 @@ void sub_144f22600(uint128_t a1, struct s_144f22600_1 *a2, uint128_t a3, uint128
 
 float sub_144f22640(float a1, uint8_t a2, uint8_t a3)
 {
-    float v1, v2, v3;
+    float v1, v2, v3, v4;
 
     if (a2 != 0) {
         v1 = 1.0f;
     } else {
         v1 = 2.0f;
     }
+    v2 = v1 * a1;
     if (a3 != 0) {
-        v2 = *(float_u *)&g_1469c4e70;
+        v3 = *(float_u *)&g_1469c4e70;
     } else {
-        v2 = *(float_u *)&g_1469c4e6c;
+        v3 = *(float_u *)&g_1469c4e6c;
     }
-    v3 = v1 * a1 * v2;
-    if (!(v3 > 1e-6f)) {
-        v3 = 1e-6f;
+    v4 = v2 * v3;
+    if (!(v4 > 1e-6f)) {
+        v4 = 1e-6f;
     }
-    return f32_min_x86(1.0f, 1.0f / v3);
+    return f32_min_x86(1.0f, 1.0f / v4);
 }
 
-float sub_144f226a0(float a1, void *a2, void *a3)
+void sub_144f226a0(float a1, void *a2, void *a3)
 {
-    float v1, v2, v3, v4;
+    float v1, v2, v3;
+    uint128_t v4;
 
     v1 = f32_fma(a1, *(float_u *)&g_1469c4e30, -*(float_u *)&g_1469c4e38);
     v2 = f32_fma(a1, *(float_u *)&g_1469c4e34, -*(float_u *)&g_1469c4e3c);
     v3 = 1.0f / (v1 + 1.0f);
+    v4 = insert128(0x3f800000, as_u32(v3), 0, 32);
     if (!(v1 > 0.0f) || !(v2 > 0.0f)) {
         v2 = f32_max_x86(v2, 0.0f);
-        v3 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < v1), insert128(0x3f800000, as_u32(v3), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000)));
+        v3 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < v1), v4, u128(0x3f8000003f800000, 0x3f8000003f800000)));
     }
     *(float_u *)a2 = v3;
-    v4 = 1.0f / (v2 + 1.0f);
-    *(float_u *)a3 = v4;
-    return v4;
+    *(float_u *)a3 = 1.0f / (v2 + 1.0f);
+    return;
 }
 
 void sub_144f22710(float a1, struct s_144f22710_1 *a2, float a3, void *a4, uint64_t a5, uint8_t a6)

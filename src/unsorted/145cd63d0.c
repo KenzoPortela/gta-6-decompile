@@ -27,8 +27,8 @@ void sub_145cd63d0(void)
                 *(uint32_u *)&g_147b984a4 = v4;
                 v3 = v4;
             }
-            if (v3 == 0) break;
             v2 = v2 + 8;
+            if (v3 == 0) break;
         }
     }
     if (*(uint64_u *)&g_147b984b8 != 0) {

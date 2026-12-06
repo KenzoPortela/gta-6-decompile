@@ -14,7 +14,7 @@ extern "C" {
 #define s_143cf7a80_33 s_140031d50_32
 #define s_143cf7a80_35 s_140086830_45
 #define s_143cf7a80_38 s_1400ca9a0_35
-#define s_143cf7a80_39 s_140096f50_165
+#define s_143cf7a80_39 s_140096f50_160
 #define s_143cf7a80_43 s_140104090_38
 #define s_143cf7a80_44 s_140003340_34
 #define s_143cf7a80_45 s_1400095a0_32
@@ -22,7 +22,7 @@ extern "C" {
 #define s_143cf7a80_50 s_1400955c0_34
 #define s_143cf7a80_51 s_140086830_45
 #define s_143cf7a80_52 s_140086830_45
-#define s_143cf7a80_53 s_140096f50_45
+#define s_143cf7a80_53 s_140096f50_41
 #define s_143cf7a80_54 s_140026970_2
 #define s_143cf7a80_55 s_140003340_34
 #define s_143cf7a80_56 s_1400095a0_32
@@ -32,7 +32,7 @@ extern "C" {
 #define s_143cf7a80_63 s_140086830_45
 #define s_143cf7a80_64 s_140086830_45
 #define s_143cf7a80_65 s_140003340_34
-#define s_143cf7a80_66 s_140096f50_165
+#define s_143cf7a80_66 s_140096f50_160
 #define s_143cf7a80_68 s_140086830_45
 #define s_143cf7a80_69 s_140086830_45
 #define s_143cf7a80_70 s_140086830_45

@@ -24,8 +24,8 @@ struct class_1465b0c20 *class_1465b0c20::ctor(struct class_146640820 *a2)
     void *v1;
     struct class_146640820 *v2;
 
-    ((struct class_1465b0700 *)((struct class_1465b0700 *)this))->ctor_2(((struct s_140f31930_1 *)(a2)));
-    this->vt = ((struct class_1465b0c20_vtbl *)((void *)&g_1465b0c20));
+    ((struct class_1465b0700 *)((struct class_1465b0700 *)this))->ctor_2(a2);
+    this->vt = (void *)&g_1465b0c20;
     this->f0x38_64 = (uint64_t)a2;
     this->f0x48_64 = (uint64_t)this + 80;
     this->f0x40_64 = 16;
@@ -39,8 +39,8 @@ struct class_1465b0c20 *class_1465b0c20::ctor(struct class_146640820 *a2)
         this->f0x160_64 = VCALL(v1, 1)(v1);
         a2 = (struct class_146640820 *)this->f0x38_64;
     }
-    sub_1417507f0(((void *)(a2->f0x40_64)), a2->f0x48_16, ((struct s_140003fc0_0 *)(((char *)((void *)this)) + 64)));
+    sub_1417507f0(a2->f0x40_64, a2->f0x48_16, (void *)this + 64);
     v2 = (struct class_146640820 *)this->f0x38_64;
-    sub_1417507f0(((void *)(v2->f0x50_64)), v2->f0x58_16, ((struct s_140003fc0_0 *)(((char *)((void *)this)) + 208)));
+    sub_1417507f0(v2->f0x50_64, v2->f0x58_16, (void *)this + 208);
     return this;
 }

@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1457211b0.h"
+#include "unsorted/140005a50.h"
 #include "unsorted/14014ede0.h"
 #include "unsorted/14037fea0.h"
 #include "unsorted/1404a8d90.h"
@@ -18,7 +19,9 @@ struct s_1457211b0_16 *sub_1457211b0(struct s_1457211b0_0 *a1)
     uint128_t local_c8;
     uint128_t local_b8;
     uint128_t local_a8;
-    uint8_t local_98[48];
+    uint128_t local_98;
+    uint128_t local_88;
+    uint128_t local_78;
 
     v1 = (struct s_1457211b0_16 *)a1->f0x20_64;
     v2 = *(v256_u *)((void *)v1 + 32);
@@ -66,11 +69,11 @@ struct s_1457211b0_16 *sub_1457211b0(struct s_1457211b0_0 *a1)
     *(v256_u *)v3 = v32;
     a1->f0x1b8_64 = v33;
     *(uint128_t *)v5 = *(uint128_t *)((void *)v1 + 160);
-    sub_14037fea0((void *)a1 + 48, local_98);
-    v34 = v_shuffle32x4(0, *(uint128_u *)&local_98[16], 4, 5, 6, 3);
-    v35 = *(uint128_t *)local_98;
-    v36 = v_shuffle32x4(0, *(uint128_u *)&local_98[32], 4, 5, 6, 3);
-    sub_14037fea0((void *)a1 + 240, &local_a8);
+    sub_14037fea0((void *)a1 + 48);
+    v34 = v_shuffle32x4(0, local_88, 4, 5, 6, 3);
+    v35 = local_98;
+    v36 = v_shuffle32x4(0, local_78, 4, 5, 6, 3);
+    sub_14037fea0((void *)a1 + 240);
     v37 = (struct s_1457211b0_32 *)a1->f0x210_64;
     v38 = local_a8;
     v39 = v37->f0x0_32;
@@ -82,7 +85,7 @@ struct s_1457211b0_16 *sub_1457211b0(struct s_1457211b0_0 *a1)
     v45 = (uint32_t)v_truncsats32to16x4(v_ftosi_rtz32x4(v44));
     v46 = (void *)a1 + 704;
     *(uint128_t *)v46 = v_shuffle32x4(v_shuffle32x4(v42, v_fmuladd32x4(v_fneg32x4(v44), u128(0x4200000042000000, 0x4200000042000000), v43), 4, 5, 2, 3), v_add16x8(v_shuffle32x4(v45, v45, 0, 0, 0, 0), v38), 0, 1, 2, 7);
-    ((void (*)(FD_ANYARGS))sub_1404a8d90)((void *)a1 + 568,   &v47);
+    sub_1404a8d90((void *)a1 + 568,   &v47);
     v48 = (uint32_t)v47;
     v49 = *(uint128_t *)v46;
     local_d8 = v_shuffle32x4(v48, v48, 0, 0, 0, 0);

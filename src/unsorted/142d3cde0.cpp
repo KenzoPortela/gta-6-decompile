@@ -3,13 +3,13 @@
 #include "unsorted/142d3cde0.h"
 #include "unsorted/140c9e9a0.h"
 
-void class_146369b40::vf3()
+uint64_t class_146369b40::vf3()
 {
     sub_142d3ce10(this);
     this->f0x1c_64 = 0x33f800000;
     this->f0x24_32 = 2;
     this->f0x2c_8 = 0;
-    return;
+    return 0x33f800000;
 }
 
 void sub_142d3ce10(struct class_146369b40 *a1)

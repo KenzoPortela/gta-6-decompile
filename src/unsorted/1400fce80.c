@@ -4,9 +4,10 @@
 
 int8_t sub_1400fce80(uint32_t a1)
 {
-    uint32_t v1, v2, v5, v7;
+    uint32_t v1, v2, v5, v8;
     uint64_t v3, v4;
     uint8_t v6;
+    void *v7;
 
     if (a1 == 0) {
         return 0;
@@ -22,11 +23,12 @@ int8_t sub_1400fce80(uint32_t a1)
     if (((v5 == a1) | (v5 == 0)) != 0) {
         v6 = v5 != 0;
     } else {
+        v7 = (void *)(v3 + 12);
         do {
-            v4 = ((uint32_t)((v3 + 12 + v4 * 12 - v3) >> 2) * 0xaaaaaaab) & v2;
-            v7 = *(uint32_u *)(v3 + v4 * 12);
-            v6 = v7 != 0;
-        } while (v7 != 0 && v7 != a1);
+            v4 = ((uint32_t)(((uint64_t)v7 + v4 * 12 - v3) >> 2) * 0xaaaaaaab) & v2;
+            v8 = *(uint32_u *)(v3 + v4 * 12);
+            v6 = v8 != 0;
+        } while (v8 != 0 && v8 != a1);
     }
     if (v6 != 0) {
         return 1;

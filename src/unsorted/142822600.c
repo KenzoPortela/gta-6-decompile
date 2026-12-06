@@ -27,7 +27,7 @@ int8_t sub_142822600(struct s_142822600_0 *a1)
     do {
         v3 = *(ptr_u *)((void *)v1 + (v2 << 3) + 8);
         if (v3 == NULL) goto continue_b6;
-        if ((uint8_t)VCALL(v3, 5)(v3)   == 0) goto continue_b6;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 5))(v3)   == 0) goto continue_b6;
         v4 = VCALL(v3, 1)(v3, a1->f0x110_64);
         if ((uint8_t)v4 != 0) {
             return 1;

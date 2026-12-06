@@ -17,7 +17,7 @@ void class_146715ae0::vf42(uint64_t a2, uint32_t a3)
     if (a3 != 0) {
         return;
     }
-    v1 = (struct s_140d91ee0_0 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
+    v1 = (struct s_140d91ee0_0 *)sub_14503fa30((void *)this + 80);
     if (v1 == NULL) {
         return;
     }

@@ -39,12 +39,12 @@ struct class_146544240;
 struct s_143d2e3f0_0;
 struct s_143f30e60_0;
 
-void sub_143d2dfd0(struct s_143d2dfd0_0 *a1);
+uint64_t sub_143d2dfd0(struct s_143d2dfd0_0 *a1);
 void *sub_143d2e150(uint32_t a1, uint8_t a2, uint8_t a3);
 void sub_143d2e1b0(struct s_143f30e60_0 *a1, uint32_t a2, struct s_143d2e2a0_0 *a3, struct s_143d2e1b0_3 *a4);
 void sub_143d2e290(void *a1);
 void sub_143d2e2a0(struct s_143d2e2a0_0 *a1);
-void sub_143d2e3f0(struct s_143d2e3f0_0 *a1);
+int8_t sub_143d2e3f0(struct s_143d2e3f0_0 *a1);
 
 #ifdef __cplusplus
 }

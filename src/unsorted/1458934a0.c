@@ -53,7 +53,7 @@ void sub_145893590(struct s_145893590_0 *a1)
     return;
 }
 
-int32_t sub_1458935d0(struct s_1458935d0_0 *a1)
+void sub_1458935d0(struct s_1458935d0_0 *a1)
 {
     if (a1->f0x48_32 == 1) {
         sub_1441d4360((void *)a1 + 72);
@@ -67,5 +67,5 @@ int32_t sub_1458935d0(struct s_1458935d0_0 *a1)
     a1->f0x50_32 = 0;
     a1->f0x30_8 = 0;
     *(uint128_u *)((void *)a1 + 56) = 0;
-    return 0;
+    return;
 }

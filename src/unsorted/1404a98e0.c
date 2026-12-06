@@ -13,9 +13,9 @@
 #include "unsorted/144ecb080.h"
 #include "unsorted/145647140.h"
 
-void sub_1404a98e0(struct s_1404a98f0_0 *a1)
+int32_t sub_1404a98e0(struct s_1404a98f0_0 *a1)
 {
-    sub_1404a98f0(a1); return;
+    return sub_1404a98f0(a1);
 }
 
 int32_t sub_1404a98f0(struct s_1404a98f0_0 *a1)

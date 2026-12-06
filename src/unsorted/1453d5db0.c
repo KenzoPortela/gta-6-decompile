@@ -39,8 +39,7 @@ uint64_t sub_1453d5db0(struct s_1453d5db0_0 *a1, struct s_1453d5db0_1 *a2, void 
         sub_144e39ed0(*(uint64_u *)a3, local_70);
     }
     a2->f0x121a4_8 = 1;
-    v1 = a1->f0x20_64;
-    a1->f0x20_64 = 1;
+    v1 = atomic_xchg64((uint64_t)&a1->f0x20_64, 1);
     if (v1 == 2) {
         a1->f0x20_64 = 0;
     }

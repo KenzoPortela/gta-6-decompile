@@ -10,6 +10,7 @@
 #include "unsorted/140ac6470.h"
 #include "unsorted/140fceba0.h"
 #include "unsorted/141586880.h"
+#include "unsorted/141e28e90.h"
 #include "unsorted/141f71410.h"
 #include "unsorted/1420b23f0.h"
 #include "unsorted/144123500.h"
@@ -64,8 +65,15 @@
 
 void sub_141e7e330(void)
 {
-    uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v16, v20, v22, v26, v28, v32,
-        v34, v38, v40, v44, v46, v50, v52, v56, v58, v62, v64, v68, v70, v74, v76, v80, v82, v86;
+    struct class_14662f9a0 *v1;
+    uint64_t v2, v4, v6, v8, v10, v12, v14, v16, v20, v22, v26, v28, v32, v34, v38, v40, v44, v46, v50,
+        v52, v56, v58, v62, v64, v68, v70, v74, v76, v80, v82, v86;
+    struct class_1465ab6f0 *v3;
+    struct class_1465ab720 *v5;
+    struct class_1465ab750 *v7;
+    struct class_1465ab780 *v9;
+    struct class_1465ab7b0 *v11;
+    struct class_1465ab870 *v13;
     uint32_t v15, v18, v19, v21, v24, v25, v27, v30, v31, v33, v36, v37, v39, v42, v43, v45, v48, v49,
         v51, v54, v55, v57, v60, v61, v63, v66, v67, v69, v72, v73, v75, v78, v79, v81, v84, v85;
     void *v17, *v23, *v29, *v35, *v41, *v47, *v53, *v59, *v65, *v71, *v77, *v83;
@@ -92,28 +100,28 @@ void sub_141e7e330(void)
     sub_145c51030();
     sub_145a107f0();
     sub_145a80680(&g_1499f9a70);
-    v1 = sub_145a80570(&g_1499f9a70, 0x461e92af, 0);
+    v1 = (struct class_14662f9a0 *)sub_145a80570(&g_1499f9a70, 0x461e92af, 0);
     v2 = sub_1450dd6d0(0xfffffffd);
     sub_145a80570(&g_1499f9a70, (uint32_t)v2, v1);
-    v3 = sub_145b98690(0x6a7c1695, 0);
+    v3 = (struct class_1465ab6f0 *)sub_145b98690(0x6a7c1695, 0);
     v4 = sub_1450dd6d0(213);
     sub_145b98690((uint32_t)v4, v3);
-    v5 = sub_145b98830(0x3b8f078a, 0);
+    v5 = (struct class_1465ab720 *)sub_145b98830(0x3b8f078a, 0);
     v6 = sub_1450dd6d0(217);
     sub_145b98830((uint32_t)v6, v5);
-    v7 = sub_145b9af40(0xcadd9676, 0);
+    v7 = (struct class_1465ab750 *)sub_145b9af40(0xcadd9676, 0);
     v8 = sub_1450dd6d0(216);
     sub_145b9af40((uint32_t)v8, v7);
-    v9 = sub_145b989d0(0xf26c838c, 0);
+    v9 = (struct class_1465ab780 *)sub_145b989d0(0xf26c838c, 0);
     v10 = sub_1450dd6d0(241);
     sub_145b989d0((uint32_t)v10, v9);
-    v11 = sub_145b3a440(&g_1499f9a70, 0x2a88135b, 0);
+    v11 = (struct class_1465ab7b0 *)sub_145b3a440(&g_1499f9a70, 0x2a88135b, 0);
     v12 = sub_1450dd6d0(303);
     sub_145b3a440(&g_1499f9a70, (uint32_t)v12, v11);
     sub_145b9b0f0((uint32_t)v2, sub_145b9b0f0(0xd244e9cb, 0));
     sub_145b98b70((uint32_t)v2, sub_145b98b70(0x86618e11, 0));
     sub_145b9b2a0((uint32_t)v2, sub_145b9b2a0(0x31ffe8bb, 0));
-    v13 = sub_145b9b450(0xf48be66a, 0);
+    v13 = (struct class_1465ab870 *)sub_145b9b450(0xf48be66a, 0);
     v14 = sub_1450dd6d0(211);
     sub_145b9b450((uint32_t)v14, v13);
     sub_145b9b600((uint32_t)v2, sub_145b9b600(0xc8a63dfc, 0));

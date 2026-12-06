@@ -5,12 +5,9 @@
 
 void *sub_1456138c0(void *a1, void *a2)
 {
-    uint64_t v1;
-
     *(uint64_u *)a1 = 0;
-    v1 = *(uint64_u *)a2;
-    if (v1 != 0) {
-        sub_1455dd938(v1, a1);
+    if (*(uint64_u *)a2 != 0) {
+        sub_1455dd938();
     }
     return a1;
 }

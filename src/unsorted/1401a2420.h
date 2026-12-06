@@ -314,9 +314,9 @@ extern uint8_t g_14aa488f4[];
 extern uint32_t g_14aa48908;
 
 void sub_1401a2420(void *a1, struct s_1401a2420_1 *a2);
-void sub_1401a2630(struct class_1461dd960 *a1, struct s_145044cc0_1 *a2, uint32_t a3, uint128_t a4, uint64_t a5);
+uint64_t sub_1401a2630(struct class_1461dd960 *a1, struct s_145044cc0_1 *a2, uint32_t a3, uint128_t a4, uint64_t a5);
 float sub_1401a2690(uint32_t a1);
-void sub_1401a26c0(void *a1, struct s_1401a26c0_1 *a2);
+uint64_t sub_1401a26c0(void *a1, struct s_1401a26c0_1 *a2);
 int8_t sub_1401a2a90(void *a1, uint32_t a2);
 void *sub_1401a2ae0(void *a1);
 void sub_1401a2b20(struct s_1401a2b20_0 *a1);

@@ -14,12 +14,14 @@
 #include "unsorted/1452a2ef0.h"
 #include "unsorted/1452a2f40.h"
 
-void sub_141fe1c30(uint32_t a1, struct s_145224ba0_1 *a2, void *a3)
+uint64_t sub_141fe1c30(uint32_t a1, struct s_145224ba0_1 *a2, void *a3)
 {
     struct s_141fe1c30_32 *v1;
-    uint32_t v2;
-    struct s_141fe1c30_33 *v3;
-    struct s_1452a2f40_0 *v4;
+    void *v2;
+    uint32_t v3;
+    uint64_t v4;
+    struct s_141fe1c30_33 *v5;
+    struct s_1452a2f40_0 *v6;
     uint64_t local_4a0;
     uint64_t local_498;
     uint64_t local_490;
@@ -32,30 +34,35 @@ void sub_141fe1c30(uint32_t a1, struct s_145224ba0_1 *a2, void *a3)
     local_490 = (uint64_t)a3;
     v1 = (struct s_141fe1c30_32 *)sub_144eb3780(a1);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
+    v2 = (void *)v1 + 64;
     local_498 = (uint64_t)local_120;
     local_4a0 = (uint64_t)local_2c0;
-    v2 = 0;
+    v3 = 0;
     for (;;) {
-        if (v2 >= (uint32_t)sub_144db6280(v1->f0x8_64)) break;
-        v3 = (struct s_141fe1c30_33 *)sub_144db6390((void *)v1 + 64, v2);
-        if ((((void *)v3 == a2) | (v3 == NULL)) != 0) goto continue_b4;
-        v4 = (struct s_1452a2f40_0 *)sub_144f99170(v3->f0x9c_32);
-        if (v4 != NULL) {
+        v4 = sub_144db6280(v1->f0x8_64);
+        if (v3 >= (uint32_t)v4) {
+            v1 = (struct s_141fe1c30_32 *)v4;
+            break;
+        }
+        v5 = (struct s_141fe1c30_33 *)sub_144db6390(v2, v3);
+        if ((((void *)v5 == a2) | (v5 == NULL)) != 0) goto continue_b4;
+        v6 = (struct s_1452a2f40_0 *)sub_144f99170(v5->f0x9c_32);
+        if (v6 != NULL) {
             sub_1452a2590(local_448);
-            *(uint32_u *)&local_448[144] = (uint64_t)v3 == local_490 ? (uint32_t)0xfaa074e1 : 0x63d82ede;
+            *(uint32_u *)&local_448[144] = (uint64_t)v5 == local_490 ? (uint32_t)0xfaa074e1 : 0x63d82ede;
             sub_145224ba0(local_448, a2, 0);
             sub_1452a2ef0(local_488);
             *(uint32_u *)&local_488[8] = 2000;
             *(uint32_u *)&local_488[20] = 0x3f9c61a6;
             sub_140ba5e90(local_2a8, 0, 140, local_488, local_448, 1, 0);
-            sub_1452a2f40(v4, (void *)v4 + 6332, local_2a8);
+            sub_1452a2f40(v6, (void *)v6 + 6332, local_2a8);
             sub_1452a2430(local_498);
             sub_1452a2430(local_4a0);
         }
     continue_b4:
-        v2 = v2 + 1;
+        v3 = v3 + 1;
     }
-    return;
+    return (uint64_t)v1;
 }

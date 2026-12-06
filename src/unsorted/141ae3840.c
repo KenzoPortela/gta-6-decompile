@@ -42,7 +42,7 @@ void sub_141ae3840(struct s_140c50080_0 *a1, uint8_t a2)
     }
     v3 = (void *)&g_149254a68 + v2;
     *(uint32_u *)&g_149254a64 = v1 + 1;
-    sub_145830630(v3);
+    sub_145830630(v3, 96);
 L_b9:
     v3->f0xb06_8 = a2;
     sub_1412ba0c0(a1, v3);

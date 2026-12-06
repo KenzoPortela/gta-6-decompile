@@ -49,8 +49,8 @@ int8_t class_14625e170::vf163(struct s_1400189b0_35 *a2)
             }
         }
     }
-    v8 = ((uint64_t)(sub_140420340(this)));
-    v9 = ((uint64_t)(sub_140420340(a2)));
+    v8 = sub_140420340(this);
+    v9 = sub_140420340(a2);
     v10 = v_fsub32x4(*(uint128_t *)v8, *(uint128_u *)v9);
     v11 = v_fmul32x4(v10, v10);
     v12 = this->vt->vf175(this);

@@ -7,9 +7,9 @@
 
 void sub_1458a4c50(struct s_140a92b80_0 *a1)
 {
-    struct s_140a92c40_0 *v1;
+    struct s_140a92bd0_0 *v1;
 
-    v1 = (struct s_140a92c40_0 *)sub_140a92b80(a1);
+    v1 = (struct s_140a92bd0_0 *)sub_140a92b80(a1);
     if (v1 == NULL) {
         return;
     }

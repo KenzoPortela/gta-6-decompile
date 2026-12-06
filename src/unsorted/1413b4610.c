@@ -43,10 +43,12 @@ void sub_1413b4610(struct s_1413b4610_0 *a1)
         v6 = *(ptr_u *)&g_14abbe2e8;
         v7 = v5 & 0x1ffff;
         v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
-        if ((~v8 & v6->f0x30_32) == 0 && (v8 & 0x7fe0000) == (v5 & 0xfffe0000)) {
-            v9 = v7 * v6->f0x8_32 + v6->f0x0_64;
-            sub_1433ec420(v4, v9, v3);
-            sub_140caa260(a1, v2->f0x9c_32); return;
+        if ((~v8 & v6->f0x30_32) == 0) {
+            if ((v8 & 0x7fe0000) == (v5 & 0xfffe0000)) {
+                v9 = v7 * v6->f0x8_32 + v6->f0x0_64;
+                sub_1433ec420(v4, v9, v3);
+                sub_140caa260(a1, v2->f0x9c_32); return;
+            }
         }
     }
     v9 = 0;

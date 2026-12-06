@@ -18,7 +18,7 @@ extern uint32_t g_146850b98;
 
 int8_t class_14619cd20__vf1(uint64_t a1, void *a2);
 void *class_14619cd20__vf2(uint64_t a1, void *a2);
-void class_14619cd20__vf7(void);
+uint64_t class_14619cd20__vf7(void);
 void sub_1422cdc90(void *a1);
 struct class_14659e650 *class_14619ccd0__vf8(void);
 void sub_1422cdcb0(uint64_t a1, struct class_14619ccd0 *a2);

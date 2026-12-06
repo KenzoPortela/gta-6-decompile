@@ -60,13 +60,13 @@ int8_t sub_140cdad60(struct s_140cdad60_0 *a1);
 void sub_140cdadd0(struct s_140cdadd0_0 *a1);
 uint64_t sub_140cdaf00(struct s_140cdaf00_0 *a1);
 int8_t sub_140cdb1e0(uint32_t a1);
-void sub_140cdb1f0(struct s_140cdb1f0_0 *a1);
+int32_t sub_140cdb1f0(struct s_140cdb1f0_0 *a1);
 int8_t sub_140cdb220(struct s_140cdb220_0 *a1);
 int32_t sub_140cdb290(uint32_t a1, int32_t a2);
 int8_t sub_140cdb380(uint32_t a1);
 int32_t sub_140cdb390(struct s_140cdb390_0 *a1);
 void sub_140cdb460(struct s_140cdb460_0 *a1);
-uint128_t sub_140cdbb10(struct s_140cdbb10_0 *a1);
+void sub_140cdbb10(struct s_140cdbb10_0 *a1);
 
 #ifdef __cplusplus
 }

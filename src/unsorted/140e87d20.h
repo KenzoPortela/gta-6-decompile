@@ -308,7 +308,7 @@ extern uint8_t g_149e2f040[];
 extern uint8_t g_149e2f04c;
 extern uint8_t g_149e2f050[];
 
-void sub_140e883b0(void);
+uint64_t sub_140e883b0(void);
 void sub_140e883c0(struct class_14662d250 *a1);
 void sub_140e88420(struct class_14662d250 *a1);
 void sub_140e88480(struct class_14662d250 *a1);

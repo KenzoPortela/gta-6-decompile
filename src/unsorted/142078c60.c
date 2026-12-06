@@ -11,10 +11,11 @@
 
 void sub_142078c60(struct s_142078c60_0 *a1)
 {
-    int32_t v1, v2, v3, v4, v6, v9;
-    int8_t v5;
-    uint32_t v7, v8, v11;
-    struct s_145560970_0 *v10;
+    int32_t v1, v2, v3, v4, v7, v10;
+    uint8_t v5;
+    int8_t v6;
+    uint32_t v8, v9, v12;
+    struct s_145560970_0 *v11;
     uint8_t local_a0[16];
     uint8_t local_8c[4];
     uint8_t local_88[32];
@@ -24,39 +25,39 @@ void sub_142078c60(struct s_142078c60_0 *a1)
     v2 = a1->f0x8c_32;
     v3 = v1 / (int32_t)a1->f0x88_32;
     v4 = v3 < v2 ? v3 : v2;
-    v5 = v4 > 1 ? v4 : 1;
-    a1->f0xa8_8 = a1->f0xa8_8 + v5;
+    v5 = atomic_add8((uint64_t)&a1->f0xa8_8, (uint8_t)v6);
+    v6 = v4 > 1 ? v4 : 1;
     *(uint128_t *)local_68 = 0;
     *(uint64_u *)&local_68[16] = 0x400000005;
     *(uint32_u *)&local_68[24] = 4;
     *(uint64_u *)&local_68[32] = 0;
     *(uint32_u *)&local_68[8] = 4;
-    if (v5 >= 2) {
-        v6 = v1;
-        v7 = 0;
-        v8 = (int32_t)v5 - 1;
+    if (v6 >= 2) {
+        v7 = v1;
+        v8 = 0;
+        v9 = (int32_t)v6 - 1;
         for (;;) {
-            v9 = v6 / v5;
-            v10 = *(ptr_u *)&g_14a210cb0;
+            v10 = v7 / v6;
+            v11 = *(ptr_u *)&g_14a210cb0;
             *(ptr_u *)local_a0 = a1;
-            *(uint32_u *)&local_a0[8] = v7;
+            *(uint32_u *)&local_a0[8] = v8;
             *(ptr_u *)local_88 = local_a0;
             *(ptr_u *)&local_88[8] = (void *)sub_140c63780;
-            *(uint32_u *)&local_a0[12] = v9 - v7;
+            *(uint32_u *)&local_a0[12] = v10 - v8;
             *(ptr_u *)&local_88[16] = (void *)sub_1408d04c0;
             *(ptr_u *)&local_88[24] = (void *)sub_140004380;
-            sub_1400548c0(v10, local_8c, local_88, local_68);
-            if (v8 == 1) {
-                v11 = v9;
-                sub_140c637a0(a1, v11, v1 - v11);
+            sub_1400548c0(v11, local_8c, local_88, local_68);
+            if (v9 == 1) {
+                v12 = v10;
+                sub_140c637a0(a1, v12, v1 - v12);
                 return;
             }
-            v6 = v6 + v1;
-            v7 = v9;
-            v8 = v8 - 1;
+            v7 = v7 + v1;
+            v8 = v10;
+            v9 = v9 - 1;
         }
     }
-    v11 = 0;
-    sub_140c637a0(a1, v11, v1 - v11);
+    v12 = 0;
+    sub_140c637a0(a1, v12, v1 - v12);
     return;
 }

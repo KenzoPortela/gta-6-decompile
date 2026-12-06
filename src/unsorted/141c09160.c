@@ -21,7 +21,7 @@ int8_t sub_141c09160(struct s_141c09160_0 *a1)
         local_48 = *(uint128_t *)((void *)v1 + 112);
         sub_144dc3790(&local_48, local_38);
         v3 = v2 - *(float_u *)&local_38[8];
-        ((void (*)(FD_ANYARGS))sub_1415c5b80)(v1,   &v4);
+        sub_1415c5b80(v1,   &v4);
         if (v3 >= as_f32((uint32_t)v4)) {
             v5 = a1->f0x40_32 - 3;
             return v5 < 0xfffffffe;

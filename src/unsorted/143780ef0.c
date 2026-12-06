@@ -1,15 +1,16 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143780ef0.h"
+#include "unsorted/14002eb40.h"
 #include "unsorted/1400535c0.h"
 #include "unsorted/145034300.h"
 
-void *class_146509bb0__vf2(uint64_t a1, struct s_143780ef0_1 *a2)
+struct s_143780ef0_16 *class_146509bb0__vf2(uint64_t a1, struct s_143780ef0_1 *a2)
 {
-    void *v1;
+    struct s_143780ef0_16 *v1;
     uint64_t v2;
 
-    v1 = (void *)sub_145034810(a2);
+    v1 = (struct s_143780ef0_16 *)sub_145034810(a2);
     v2 = VCALL(a2, 10)(a2, 0);
     VCALL(v1, 12)(v1, v2, 0xffffffff);
     return v1;

@@ -64,7 +64,7 @@ int32_t class_146497840::vf50(struct s_14014d5f0_0 *a2)
             return 375;
         }
         local_b9 = 0;
-        sub_140d814c0(((struct s_1400016d0_33 *)(a2->f0x0_64)), &local_b9, local_ba);
+        sub_140d814c0(a2->f0x0_64, &local_b9, local_ba);
         if (local_b9 != 1) {
             return 313;
         }
@@ -73,8 +73,8 @@ int32_t class_146497840::vf50(struct s_14014d5f0_0 *a2)
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                 sub_1455db994();
             }
-            if ((*(uint8_t *)(((char *)(sub_144ef6450(v3->f0x15c_16))) + 153) & 8) == 0) {
-                sub_140c182c0(((struct s_140081f60_0 *)(local_b8)));
+            if ((*(uint8_t *)(sub_144ef6450(v3->f0x15c_16) + 153) & 8) == 0) {
+                sub_140c182c0(local_b8);
                 v4 = *(uint32_u *)&local_b8[36];
                 if (v4 != *(uint32_u *)&local_b8[32]) {
                     v5 = v4;
@@ -84,7 +84,7 @@ int32_t class_146497840::vf50(struct s_14014d5f0_0 *a2)
                     v6 = (void *)sub_144d9c140(4, (uint64_t)v7 << 2);
                     v8 = *(uint32_u *)&local_b8[36];
                     if (v8 != 0) {
-                        memcpy(v6, ((void *)(*(uint64_u *)&local_b8[40])), (uint64_t)v8 << 2);
+                        memcpy(v6, *(uint64_u *)&local_b8[40], (uint64_t)v8 << 2);
                     }
                     v9 = *(uint64_u *)&local_b8[40];
                     if (v9 != 0) {
@@ -95,9 +95,9 @@ int32_t class_146497840::vf50(struct s_14014d5f0_0 *a2)
                     v5 = *(uint32_u *)&local_b8[36];
                 }
                 *(uint32_u *)&local_b8[36] = v5 + 1;
-                *(uint32_u *)(((char *)(v6)) + ((uint64_t)(uint32_t)v5 << 2)) = 0x720f12df;
-                sub_144ef63d0(((struct s_144ef63d0_0 *)(local_48)), v3);
-                v10 = sub_140081f60(((struct s_140081f60_0 *)(local_b8)), ((struct s_140081f60_1 *)(local_48)));
+                *(uint32_u *)(v6 + ((uint64_t)(uint32_t)v5 << 2)) = 0x720f12df;
+                sub_144ef63d0(local_48, v3);
+                v10 = sub_140081f60(local_b8, local_48);
                 *(uint32_u *)&local_b8[52] = 0;
                 v11 = *(uint64_u *)&local_b8[56];
                 if (v11 != 0) {
@@ -132,7 +132,7 @@ int32_t class_146497840::vf50(struct s_14014d5f0_0 *a2)
         }
         local_68 = *(uint128_t *)(a2->f0x0_64 + 112);
         sub_144dc3790(&local_68, local_b8);
-        local_78 = *(uint128_t *)(((char *)((void *)v14)) + 112);
+        local_78 = *(uint128_t *)((void *)v14 + 112);
         sub_144dc3790(&local_78, &local_58);
         v17 = v_fsub32x4(*(uint128_t *)local_b8, local_58);
         v18 = v_shuffle32x4(v_fmul32x4(v17, v17), 0, 0, 1, 2, 7);
@@ -147,7 +147,7 @@ int32_t class_146497840::vf50(struct s_14014d5f0_0 *a2)
             if (v21 == NULL) {
                 sub_140133500(*(uint8_t *)local_b8, *(uint8_t *)&local_b8[1]);
             } else {
-                v22 = ((uint64_t)(sub_144f200a0(v21->f0x68_32)));
+                v22 = sub_144f200a0(v21->f0x68_32);
                 if (v22 == a2->f0x0_64) {
                     v23 = v21->f0x12d8_32;
                     sub_140133500(*(uint8_t *)local_b8, *(uint8_t *)&local_b8[1]);
@@ -159,7 +159,7 @@ int32_t class_146497840::vf50(struct s_14014d5f0_0 *a2)
                 }
             }
         }
-        v24 = sub_140082c90(((struct s_1400016d0_33 *)(a2->f0x38_64)), 142, ((struct s_1400016d0_33 *)(a2->f0x0_64)));
+        v24 = sub_140082c90(a2->f0x38_64, 142, a2->f0x0_64);
         if ((uint32_t)v24 != 0) {
             if ((uint32_t)sub_144dc06c0((uint32_t)v24) < 0x15f90) {
                 return 401;
@@ -169,7 +169,7 @@ int32_t class_146497840::vf50(struct s_14014d5f0_0 *a2)
         if (v25 == NULL || (v25->f0x10_32 & 5) != 1) {
             v1 = 401;
         } else {
-            v26 = ((uint64_t)(sub_144feb630(v25, 0)));
+            v26 = sub_144feb630(v25, 0);
             v27 = (struct s_1436c7bf0_41 *)sub_144f1b9b0((uint16_t)v26);
             if (v27 == NULL) {
                 v1 = 401;

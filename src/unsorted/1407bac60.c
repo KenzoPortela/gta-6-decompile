@@ -20,7 +20,7 @@ void sub_1407bac60(struct class_1465a8b10 *a1, struct s_144ef4040_0 *a2, uint16_
     v1 = (uint64_t)(uint32_t)(int16_t)a4 * 336;
     v2 = (uint64_t)(a4 >> 16) * 72;
     v3 = *(uint64_u *)(a1->f0x40_64 + v2 + 16) + v1;
-    if ((uint8_t)((fn_t)*(uint64_u *)(v3 + 88))(a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)(v3 + 88)))(a2)   == 0) {
         return;
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -45,7 +45,7 @@ void sub_1407bac60(struct class_1465a8b10 *a1, struct s_144ef4040_0 *a2, uint16_
     }
     v6 = *(uint64_u *)(v3 + 16);
     if (v6 != 0) {
-        if ((uint8_t)((fn_t)v6)(a2, local_24e)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))((fn_t)v6))(a2, local_24e)   == 0) {
             return;
         }
     }

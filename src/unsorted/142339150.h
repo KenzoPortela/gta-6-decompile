@@ -31,13 +31,13 @@ extern uint8_t g_14686a828[];
 extern uint8_t g_14686a82c[];
 
 uint64_t sub_142339150(uint64_t a1, uint32_t a2);
-void sub_142339170(void);
+struct class_1461b7e30 *sub_142339170(void);
 void sub_1423391a0(uint64_t a1, struct class_1461b7e30 *a2);
 uint64_t sub_1423391b0(uint64_t a1, uint32_t a2);
 uint64_t sub_1423391d0(uint64_t a1, uint32_t a2);
 uint64_t sub_1423391f0(uint64_t a1, uint32_t a2);
 uint64_t sub_142339210(uint64_t a1, uint32_t a2);
-void sub_1423392c0(void *a1, uint32_t a2);
+uint64_t sub_1423392c0(void *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

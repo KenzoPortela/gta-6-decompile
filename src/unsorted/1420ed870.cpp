@@ -27,7 +27,7 @@ int32_t class_146601970::vf4(struct s_14004dc20_0 *a2)
             if (v5 == 0) {
                 v4 = NULL;
             } else {
-                v4 = (struct s_1420ed870_33 *)sub_1401e8110(v3->f0x20_32, ((void *)(v3->f0x30_64)), v5);
+                v4 = (struct s_1420ed870_33 *)sub_1401e8110(v3->f0x20_32, v3->f0x30_64, v5);
             }
         }
         v2 = (__clobbered_rcx & 0xffffffffffffff00) | ((v3 != NULL) & (uint8_t)(uint64_t)v4);

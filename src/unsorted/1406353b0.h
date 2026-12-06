@@ -18,7 +18,7 @@ extern "C" {
 #define s_1406353b0_37 s_140001440_32
 #define s_1406353b0_38 s_140001440_32
 #define s_1406353b0_39 s_140001440_32
-#define s_1406353b0_40 s_1401f7500_130
+#define s_1406353b0_40 s_1401f7500_127
 #define s_1406353b0_41 s_140001440_32
 #define s_140635820_32 s_14003eee0_32
 #define s_140635860_32 s_140001440_32
@@ -62,7 +62,7 @@ extern "C" {
 #define s_140637720_32 s_140001550_32
 #define s_140637720_33 s_140003a10_33
 #define s_140637720_34 s_140046740_34
-#define s_140637720_35 s_140003ab0_36
+#define s_140637720_35 s_140001140_32
 #define s_140637900_32 s_1400019e0_34
 #define s_140637900_33 s_1400019e0_34
 
@@ -155,7 +155,6 @@ extern const uint8_t g_1465abcec[];
 extern const uint8_t g_1465abd94[];
 extern uint32_t g_14758fa74;
 extern uint64_t g_14758fa78;
-extern uint64_t g_1499faa50;
 extern uint8_t g_1499faa68[];
 extern uint8_t g_1499faa74;
 extern uint8_t g_1499faa78[];
@@ -177,21 +176,21 @@ extern uint8_t g_149e2fe74[];
 extern uint8_t g_149e2fe80;
 extern uint32_t g_14aa48900;
 
-int8_t sub_1406357e0(struct class_1465a9c60 *a1);
+void sub_1406357e0(struct class_1465a9c60 *a1);
 int8_t sub_140635820(uint64_t a1, uint64_t a2);
 uint64_t sub_140635860(struct class_1465a9c60 *a1);
 void sub_1406358d0(struct class_1465a9c60 *a1);
 void sub_1406358e0(struct class_1465a9c60 *a1, int32_t a2);
 void sub_140635950(struct class_1465a9c60 *a1);
 void sub_140635a30(struct class_1465a9c60 *a1);
-float sub_140635c50(struct class_1465a9c60 *a1);
+void sub_140635c50(struct class_1465a9c60 *a1);
 void sub_140635e90(struct class_1465a9c60 *a1);
 void sub_140636100(struct s_140636100_0 *a1, struct s_140636100_1 *a2, uint32_t a3);
 void sub_1406362f0(struct s_1406362f0_0 *a1, void *a2, struct s_1406362f0_2 *a3);
 void sub_1406363a0(struct class_1465a9c60 *a1);
 int32_t sub_140636650(struct class_1465a9c60 *a1, uint32_t a2);
 void *sub_1406366b0(void *a1, uint8_t a2);
-uint64_t sub_1406366c0(struct class_1465a9c60 *a1);
+void sub_1406366c0(struct class_1465a9c60 *a1);
 float sub_140636ba0(void);
 int32_t sub_140636bb0(uint8_t a1);
 int8_t sub_140636bc0(uint32_t a1);

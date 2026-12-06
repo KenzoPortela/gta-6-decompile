@@ -8,9 +8,9 @@
 #include "unsorted/144dda430.h"
 #include "unsorted/145213ee0.h"
 
-void sub_145f2c760(struct s_145f2c760_0 *a1, uint64_t a2)
+uint64_t sub_145f2c760(struct s_145f2c760_0 *a1, uint64_t a2)
 {
-    uint32_t v1;
+    uint32_t v1, v3;
     uint64_t v2;
     uint32_t local_20;
     uint64_t local_18;
@@ -23,7 +23,9 @@ void sub_145f2c760(struct s_145f2c760_0 *a1, uint64_t a2)
     a1->f0x0_64 = 0;
     if (v2 != 0) {
         a1->f0x0_64 = v2;
-        a1->f0x10_32 = *(uint32_u *)(g_14ab7f610 + ((int64_t)*(int32_u *)(sub_144ddb100(2) + 172) << 2));
+        v3 = *(uint32_u *)(g_14ab7f610 + ((int64_t)*(int32_u *)(sub_144ddb100(2) + 172) << 2));
+        a1->f0x10_32 = v3;
+        v2 = v3;
     }
-    return;
+    return v2;
 }

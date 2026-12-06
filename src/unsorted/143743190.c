@@ -11,7 +11,7 @@ void sub_143743190(struct s_143743190_0 *a1, uint8_t a2)
     v1 = a1->f0x2c_32;
     if ((uint8_t)(v1 >> 8) != a2) {
         a1->f0x2c_32 = ((uint32_t)a2 << 8) | (v1 & 0xffff00ff);
-        sub_1450b6bd0(a1); return;
+        sub_1450b6bd0(a1, (uint8_t)v1); return;
     }
     return;
 }

@@ -161,7 +161,7 @@ extern uint8_t g_14aac062c[];
 extern uint8_t g_14aac0630[];
 
 uint64_t sub_140799530(void);
-int32_t sub_140799930(int32_t a1, void *a2, void *a3);
+void sub_140799930(int32_t a1, void *a2, void *a3);
 void sub_140799ab0(struct s_145213fe0_2 *a1, uint32_t a2, uint32_t a3, uint128_t a4, uint32_t a5, uint32_t a6, uint64_t a7);
 int8_t sub_140799b70(uint32_t a1, uint32_t a2);
 void sub_140799d90(void);
@@ -171,7 +171,7 @@ int32_t sub_140799f90(uint32_t a1, struct s_140799f90_1 *a2, void *a3, struct s_
 int8_t sub_14079a280(uint32_t a1, uint32_t a2, uint32_t a3, struct s_1451158d0_1 *a4);
 int8_t sub_14079a650(uint64_t a1, int32_t a2);
 void *sub_14079a670(uint64_t a1, int32_t a2);
-uint128_t sub_14079a680(struct s_14079a680_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5);
+void sub_14079a680(struct s_14079a680_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5);
 void sub_14079a770(struct s_145213fe0_2 *a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5, uint8_t a6, uint64_t a7);
 
 #ifdef __cplusplus

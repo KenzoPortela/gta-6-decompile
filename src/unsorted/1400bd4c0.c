@@ -44,8 +44,8 @@ uint64_t sub_1400bd4c0(struct s_1400bd4c0_0 *a1, struct s_1400bd4c0_1 *a2)
                 }
             }
         }
-        if (v3 == v2) break;
         v4 = v4 - 8;
+        if (v3 == v2) break;
     }
     return v5;
 }

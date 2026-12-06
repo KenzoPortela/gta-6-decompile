@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1431b8e00.h"
 
-void sub_1431b8e00(void)
+int32_t sub_1431b8e00(void)
 {
-    CloseHandle(*(uint64_u *)&g_14800a330); return;
+    return CloseHandle(*(uint64_u *)&g_14800a330);
 }

@@ -42,8 +42,8 @@ void sub_141c54b00(struct s_141c54b00_0 *a1)
                 }
             }
             v3 = v3 + 1;
-            if (v3 >= v4) break;
             v2 = v2 + 12;
+            if (v3 >= v4) break;
         }
     }
     v11 = a1->f0x12c_32;
@@ -68,8 +68,8 @@ void sub_141c54b00(struct s_141c54b00_0 *a1)
                 }
             }
             v13 = v13 + 1;
-            if (v13 >= v14) break;
             v12 = v12 + 12;
+            if (v13 >= v14) break;
         }
     }
     a1->f0x0_64 = 24;

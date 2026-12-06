@@ -150,9 +150,13 @@ void *sub_141defed0(uint32_t a1, uint32_t a2, void *a3, struct s_141defed0_3 *a4
         if ((v11 & 0x40) != 0) {
             v22 = a4->f0x7_8;
             v23 = 1;
-            if ((v22 > 55 || !(((uint64_t)0x80010000100000 >> ((uint64_t)v22 & 0x3f)) & 1)) && v22 != 118) {
+            if (v22 <= 55) {
+                if (((uint64_t)0x80010000100000 >> ((uint64_t)v22 & 0x3f)) & 1) goto L_b19;
+            }
+            if (v22 != 118) {
                 v23 = 2;
             }
+        L_b19:
             *(uint8_t *)&local_88[24] = v23;
         }
         v24 = *(ptr_u *)&g_1475eaea0;

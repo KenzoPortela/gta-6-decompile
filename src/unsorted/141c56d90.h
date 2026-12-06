@@ -19,11 +19,11 @@ extern "C" {
 #define s_141c57150_36 s_1400076c0_35
 #define s_141c573a0_32 s_140004ce0_1
 #define s_141c573a0_33 s_140003fc0_36
-#define s_141c57720_1 s_1400044d0_32
+#define s_141c57720_1 s_1400044d0_16
 #define s_141c57720_32 s_14000bb80_34
 #define s_141c57720_33 s_1400dd220_37
 #define s_141c57720_34 s_140001830_35
-#define s_141c57720_35 s_1400044d0_32
+#define s_141c57720_35 s_1400044d0_16
 
 struct s_141c56d90_0 {
     uint8_t _pad_0x0[25];
@@ -43,7 +43,7 @@ struct s_141c56d90_0;
 struct s_1400016d0_33;
 struct s_141c56d90_0;
 struct s_1400016d0_33;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 
 extern uint64_t g_149fd6750;
 

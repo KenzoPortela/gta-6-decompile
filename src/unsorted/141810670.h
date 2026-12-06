@@ -58,7 +58,7 @@ struct s_141810a60_1;
 
 void sub_141810670(struct s_1418106a0_0 *a1);
 int32_t sub_1418106a0(struct s_1418106a0_0 *a1);
-float sub_1418106e0(void *a1, struct s_1418106e0_1 *a2);
+void sub_1418106e0(void *a1, struct s_1418106e0_1 *a2);
 void sub_141810a60(void *a1, struct s_141810a60_1 *a2);
 
 #ifdef __cplusplus

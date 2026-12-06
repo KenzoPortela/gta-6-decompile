@@ -31,8 +31,11 @@ int32_t class_1464b8eb0__vf48(uint64_t a1, void *a2, uint32_t a3)
         v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
         if (v5 != NULL) {
             v6 = *(uint32_u *)(v5->f0x28_64 + (v4 << 2));
-            if (((v6 >> 17) & 0x3ff) == v3 >> 22 && (v7 = v5->f0x30_32, (v6 & v7) == v7) && v5->f0x0_64 != 0) {
-                return 1;
+            if (((v6 >> 17) & 0x3ff) == v3 >> 22) {
+                v7 = v5->f0x30_32;
+                if ((v6 & v7) == v7 && v5->f0x0_64 != 0) {
+                    return 1;
+                }
             }
         }
     }

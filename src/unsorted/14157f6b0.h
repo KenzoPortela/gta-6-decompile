@@ -100,10 +100,10 @@ void sub_14157f6b0(struct s_14157f6b0_0 *a1, struct s_14157f6b0_1 *a2);
 void sub_14157f800(void *a1, uint32_t a2, struct s_14157f800_2 *a3);
 struct s_14157f920_0 *sub_14157f920(struct s_14157f920_0 *a1, struct s_14157f920_1 *a2);
 void sub_14157f970(struct s_14157f970_0 *a1, void *a2);
-void sub_14157f9b0(struct s_14157f9b0_0 *a1);
-void sub_14157f9c0(struct s_14157f9f0_0 *a1, struct s_14157f9f0_1 *a2);
-void sub_14157f9d0(struct s_14157f9d0_0 *a1);
-void sub_14157f9e0(void *a1, void *a2);
+uint64_t sub_14157f9b0(struct s_14157f9b0_0 *a1);
+uint64_t sub_14157f9c0(struct s_14157f9f0_0 *a1, struct s_14157f9f0_1 *a2);
+uint64_t sub_14157f9d0(struct s_14157f9d0_0 *a1);
+uint64_t sub_14157f9e0(void *a1, void *a2);
 struct s_14157f9f0_0 *sub_14157f9f0(struct s_14157f9f0_0 *a1, struct s_14157f9f0_1 *a2);
 void sub_14157fa50(struct s_14157fa50_0 *a1, void *a2);
 

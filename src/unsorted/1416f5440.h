@@ -26,7 +26,7 @@ struct s_1416f56e0_0;
 struct s_140211310_2;
 struct s_140001550_33;
 
-void sub_1416f5440(struct s_1416f5440_0 *a1, struct s_1416f54e0_1 *a2);
+uint32_t sub_1416f5440(struct s_1416f5440_0 *a1, struct s_1416f54e0_1 *a2);
 void *sub_1416f54e0(uint32_t a1, struct s_1416f54e0_1 *a2);
 uint64_t sub_1416f5650(struct s_1451e3ff0_1 *a1, uint32_t a2);
 void sub_1416f56e0(struct s_1416f56e0_0 *a1, struct s_1416f56e0_1 *a2);

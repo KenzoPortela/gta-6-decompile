@@ -139,7 +139,7 @@ void sub_1417844a0(struct s_1417844a0_0 *a1, struct s_1417844a0_1 *a2, uint64_t 
                     v18 = v11->f0x12ea_16;
                     v6 = local_c0;
                     v19 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-                    v11->f0x12ea_16 = v18 + 1;
+                    v11->f0x12ea_16 = (uint32_t)v18 + 1;
                     if (v19->f0x8_8 != 0) {
                         v20 = v18;
                     } else {

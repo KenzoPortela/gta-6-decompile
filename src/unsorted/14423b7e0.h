@@ -33,7 +33,7 @@ struct class_1465b96e0 { union { struct class_1465b96e0_vtbl *vt; uint64_t f0x0_
 struct class_1465b96e0 * ctor(struct class_146646b60 *a2); struct class_1465b96e0 * deleting_dtor(uint32_t a2); void vf6(uint64_t a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465b96e0) == 1040, "");
+_Static_assert(sizeof(struct class_1465b96e0) == 1640, "");
 struct s_14423ba40_32 {
     uint64_t f0x0_64;
     uint8_t _pad_0x8[468];
@@ -95,17 +95,17 @@ extern const uint8_t g_1465ba7c0[];
 
 void sub_14423ba40(struct class_1465be3b0 *a1);
 void sub_14423baf0(struct class_1465be3b0 *a1);
-uint128_t sub_14423bf70(struct class_146646b60 *a1, void *a2, void *a3);
-int32_t sub_14423c000(struct class_1465be3b0 *a1, void *a2, uint64_t a3);
+void sub_14423bf70(struct class_146646b60 *a1, void *a2, void *a3);
+int32_t sub_14423c000(struct class_1465be3b0 *a1, void *a2);
 int8_t sub_14423c400(struct class_146646b60 *a1, void *a2, void *a3);
 uint64_t sub_14423c470(int32_t a1, uint64_t a2);
-void sub_14423c490(struct s_14423c490_0 *a1);
-void sub_14423c550(struct s_14423c550_0 *a1);
-void sub_14423c620(struct s_14423c620_0 *a1);
-void sub_14423c7e0(struct s_14423c7e0_0 *a1);
+uint64_t sub_14423c490(struct s_14423c490_0 *a1);
+uint64_t sub_14423c550(struct s_14423c550_0 *a1);
+uint64_t sub_14423c620(struct s_14423c620_0 *a1);
+int32_t sub_14423c7e0(struct s_14423c7e0_0 *a1);
 void *sub_14423c880(void);
 int8_t sub_14423c8d0(void *a1, uint64_t a2);
-void sub_14423c8f0(struct class_1465be3b0 *a1);
+uint64_t sub_14423c8f0(struct class_1465be3b0 *a1);
 
 #ifdef __cplusplus
 }

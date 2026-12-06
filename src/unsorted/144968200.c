@@ -8,7 +8,7 @@
 #include "unsorted/144966c30.h"
 #include "unsorted/145a8b920.h"
 
-void sub_144968200(struct s_145a8b920_0 *a1, uint64_t a2, uint64_t a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint32_t a8, uint32_t a9, uint32_t a10, uint32_t a11)
+uint64_t sub_144968200(struct s_145a8b920_0 *a1, uint64_t a2, uint64_t a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint32_t a8, uint32_t a9, uint32_t a10, uint32_t a11)
 {
     struct s_144968200_32 *v1;
     struct s_144968200_33 *v2;
@@ -16,6 +16,7 @@ void sub_144968200(struct s_145a8b920_0 *a1, uint64_t a2, uint64_t a3, void *a4,
     uint32_t v4, v5, v6, v7;
     uint128_t v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25,
         v26, v27, v28, v29, v30;
+    uint64_t v31;
     uint128_t local_f8;
     uint128_t local_e8;
     uint8_t local_d8[48];
@@ -59,11 +60,11 @@ void sub_144968200(struct s_145a8b920_0 *a1, uint64_t a2, uint64_t a3, void *a4,
     v30 = *(uint128_t *)a4;
     local_f8 = *(uint128_t *)v3;
     local_e8 = v30;
-    sub_144365f40(a1, a2, a3, &local_e8, &local_f8, local_a8, local_d8, v4, v5, v6, v7);
-    return;
+    sub_144365f40(a1, a2, a3, &local_e8, &local_f8, local_a8, local_d8, v4, v5, v6, v7,   &v31);
+    return v31;
 }
 
-void sub_144968420(void *a1)
+uint64_t sub_144968420(void *a1)
 {
     struct s_144968420_32 *v1;
     uint64_t v2, v4, v5, v12, v14;
@@ -103,6 +104,5 @@ void sub_144968420(void *a1)
     v14 = v1->f0x10_64;
     local_58 = v11;
     local_48 = v10;
-    sub_144968200(v13, v12, v14, &local_38, &local_28, &local_48, &local_58, v9, v8, v7, v6);
-    return;
+    return sub_144968200(v13, v12, v14, &local_38, &local_28, &local_48, &local_58, v9, v8, v7, v6);
 }

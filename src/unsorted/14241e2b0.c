@@ -16,7 +16,7 @@ void sub_14241e2b0(void)
     v1 = *(ptr_u *)&g_14758fc30;
     if (v1 != NULL) {
         sub_14591efb0(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 56);
     }
     *(uint64_u *)&g_14758fc30 = 0;
     sub_14241e2f0(); return;
@@ -25,10 +25,10 @@ void sub_14241e2b0(void)
 void sub_14241e2f0(void)
 {
     struct s_14241e2f0_32 *v1;
-    uint32_t v2, v3, v5, v7, v8, v11, v12, v13, v15;
+    uint32_t v2, v3, v5, v7, v8, v11, v12, v13, v15, v16, v18;
     void *v4, *v9;
-    uint64_t v6, v10, v14, v16, v17;
-    bool v18;
+    uint64_t v6, v10, v14, v17, v19;
+    bool v20;
 
     v1 = *(ptr_u *)&g_149e2ff58;
     if (v1 == NULL) {
@@ -59,15 +59,15 @@ void sub_14241e2f0(void)
             v13 = (*(uint32_u *)(v4 + ((uint64_t)v12 << 2)) & 0xfffe0000) | v12;
             v14 = v1->f0x20_64;
             v15 = v13 < 0xfffe0000 ? v13 + 0x20000 : (v12 & 0x1ffff) | 0x20000;
-            v1->f0x10_32 = v1->f0x10_32 - 1;
-            v16 = v15 & 0x1ffff;
+            v16 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
+            v17 = v15 & 0x1ffff;
+            v18 = v15 & 0xfffe0000;
             for (;;) {
-                *(uint32_u *)(v1->f0x28_64 + (v16 << 2)) = ((uint32_t)v14 & 0x1ffff) | (v15 & 0xfffe0000);
-                v17 = v1->f0x20_64;
-                v18 = v14 == v17;
-                v1->f0x20_64 = v18 ? ((v14 & 0xffffffff00000000) | v16) + 0x100000000 : v17;
-                if (v14 != v17) {
-                    v14 = v18 ? v14 : v17;
+                *(uint32_u *)(v1->f0x28_64 + (v17 << 2)) = ((uint32_t)v14 & 0x1ffff) | v18;
+                v19 = atomic_cas64((uint64_t)&v1->f0x20_64, v14, ((v14 & 0xffffffff00000000) | v17) + 0x100000000);
+                v20 = v14 == v19;
+                if (v14 != v19) {
+                    v14 = v20 ? v14 : v19;
                 } else {
                     break;
                 }
@@ -89,7 +89,7 @@ void sub_14241e2f0(void)
         }
     }
     sub_1421b9400(v1);
-    sub_144d9c130(v1);
+    sub_144d9c130(v1, 56);
     *(uint64_u *)&g_149e2ff58 = 0;
     return;
 }

@@ -10,7 +10,7 @@ int32_t sub_143b65c40(struct s_143b65c40_0 *a1, struct s_143b65c40_1 *a2)
     void *v1;
     uint32_t v2;
 
-    if ((uint8_t)VCALL(a2, 16)(a2)   == 0 || a2->f0x2c_32 != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 16))(a2)   == 0 || a2->f0x2c_32 != 0) {
         return 0;
     }
     v1 = (void *)a1->f0x8_64;

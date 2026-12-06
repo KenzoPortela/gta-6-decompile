@@ -32,7 +32,9 @@ struct s_1400519f0_0 {
             uint8_t f0x30_8;
             uint8_t _pad_0x31[3];
             uint8_t f0x34_8;
-            uint8_t _pad_0x35[59];
+            uint8_t _pad_0x35[19];
+            uint64_t f0x48_64;
+            uint8_t _pad_0x50[32];
             uint64_t f0x70_64;
             uint64_t f0x78_64;
             uint8_t _pad_0x80[26];
@@ -44,7 +46,9 @@ struct s_1400519f0_0 {
             uint8_t f0xfa_8;
             uint8_t _pad_0xfb[5];
             uint8_t f0x100_8;
-            uint8_t _pad_0x101[135];
+            uint8_t _pad_0x101[83];
+            uint8_t f0x154_8;
+            uint8_t _pad_0x155[51];
             uint32_t f0x188_32;
             uint8_t _pad_0x18c[9];
             uint8_t f0x195_8;

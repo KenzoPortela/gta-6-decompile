@@ -28,13 +28,13 @@ void class_1465c86d0::vf4()
         return;
     }
     v3 = (void *)this->f0x8_64;
-    if (*(uint8_t *)(((char *)(v3)) + 17) == 1) {
+    if (*(uint8_t *)(v3 + 17) == 1) {
         local_20 = 0;
-        local_28 = ((uint64_t)(sub_140bdcb00(this, ((uint64_t)(sub_14127ae20)), 0, &local_20)));
+        local_28 = sub_140bdcb00(this, sub_14127ae20, 0, &local_20);
         sub_140bdcb10(v1, &local_28);
         v3 = (void *)this->f0x8_64;
     }
-    if (*(uint8_t *)(((char *)(v3)) + 16) == 1) {
+    if (*(uint8_t *)(v3 + 16) == 1) {
         sub_1458a7f60(this); return;
     }
     return;

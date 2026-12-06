@@ -9,7 +9,7 @@
 #include "unsorted/140844220.h"
 #include "unsorted/144eb14c0.h"
 
-void class_14652e780::vf14(struct s_14168b940_1 *a2)
+uint64_t class_14652e780::vf14(struct s_14168b940_1 *a2)
 {
     struct s_14168b940_32 *v1;
 
@@ -17,16 +17,18 @@ void class_14652e780::vf14(struct s_14168b940_1 *a2)
     if (a2 != NULL) {
         v1 = (struct s_14168b940_32 *)a2->f0x6120_64;
         if (v1 != NULL && (v1->f0x60_8 & 4) != 0) {
-            return;
+            return (uint64_t)v1;
         }
     }
-    if ((uint8_t)this->vt->vf21(this)   == 0) {
-        return;
+    v1 = (struct s_14168b940_32 *)this->vt->vf21(this);
+    if ((uint8_t)(uint64_t)v1 == 0) {
+        return (uint64_t)v1;
     }
-    if ((*(uint8_t *)sub_14168ba10(this->f0xd0_32) & 1) == 0) {
-        this->vt->vf25(this, a2); return;
+    v1 = (struct s_14168b940_32 *)sub_14168ba10(this->f0xd0_32);
+    if ((*(uint8_t *)v1 & 1) == 0) {
+        return this->vt->vf25(this, a2);
     }
-    return;
+    return (uint64_t)v1;
 }
 
 int8_t class_14652e5e0::vf21()
@@ -37,15 +39,19 @@ int8_t class_14652e5e0::vf21()
     return v1;
 }
 
-void class_14652e5e0::vf14()
+uint64_t class_14652e5e0::vf14()
 {
-    if ((uint8_t)this->vt->vf20(this)   != 0) {
-        if ((*(uint8_t *)sub_14168ba10(this->f0xd0_32) & 1) != 0) {
-            return;
+    uint64_t v1;
+
+    v1 = this->vt->vf20(this);
+    if ((uint8_t)v1 != 0) {
+        v1 = sub_14168ba10(this->f0xd0_32);
+        if ((*(uint8_t *)v1 & 1) != 0) {
+            return v1;
         }
     }
     this->f0xe4_8 = this->f0xe4_8 | 2;
-    return;
+    return v1;
 }
 
 void *sub_14168ba10(uint32_t a1)
@@ -54,7 +60,7 @@ void *sub_14168ba10(uint32_t a1)
     uint16_t v2;
     void *v3, *v4;
 
-    v1 = ((struct s_140073030_34 *)(*(ptr_u *)&g_149298170));
+    v1 = *(ptr_u *)&g_149298170;
     v2 = v1->f0x18_16;
     v3 = (void *)v1->f0x10_64;
     if (a1 != 0) {
@@ -81,15 +87,15 @@ void *sub_14168ba60(void *a1, uint16_t a2, uint32_t a3)
     v4 = v1;
     do {
         v2 = v2 >> 1;
-        v5 = ((char *)(v3)) + v2 * 88;
+        v5 = v3 + v2 * 88;
         if (*(uint32_u *)v5 < a3) {
             v2 = ~v2 + v4;
-            v3 = ((char *)(v5)) + 88;
+            v3 = v5 + 88;
         }
         v4 = v2;
     } while (v4 > 0);
     if ((uint64_t)v3 != (uint64_t)a1 + v1 * 88 && *(uint32_u *)v3 == a3) {
-        return ((char *)(v3)) + 8;
+        return v3 + 8;
     }
     return NULL;
 }

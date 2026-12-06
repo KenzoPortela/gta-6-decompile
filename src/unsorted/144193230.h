@@ -9,8 +9,8 @@ extern "C" {
 #define s_144193dc0_32 s_141c80690_1
 #define s_144193f50_32 s_141c80690_1
 #define s_1441939f0_32 s_140051bc0_1
-#define s_144193a30_1 s_1400044d0_32
-#define s_144193a30_3 s_1400044d0_32
+#define s_144193a30_1 s_1400044d0_16
+#define s_144193a30_3 s_1400044d0_16
 #define s_144193f50_33 s_14000bb80_34
 
 struct s_144193230_34 {
@@ -35,8 +35,8 @@ _Static_assert(sizeof(struct s_144193230_34) == 144, "");
 #define s_144193f50_0 class_1465af7b0
 
 struct class_1465af7b0;
-struct s_1400044d0_32;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
+struct s_1400044d0_16;
 
 int8_t sub_144193a30(struct class_1465af7b0 *a1, struct s_144193a30_1 *a2, void *a3, struct s_144193a30_3 *a4);
 int32_t sub_144193dc0(struct class_1465af7b0 *a1, void *a2, void *a3);

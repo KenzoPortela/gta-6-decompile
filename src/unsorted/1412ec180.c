@@ -4,7 +4,7 @@
 #include "unsorted/140057af0.h"
 #include "unsorted/144f2aa50.h"
 
-void sub_1412ec180(uint16_t a1, uint8_t a2, uint8_t a3)
+void *sub_1412ec180(uint16_t a1, uint8_t a2, uint8_t a3)
 {
     struct s_1412ec180_32 *v1;
     uint32_t v2;
@@ -15,8 +15,7 @@ void sub_1412ec180(uint16_t a1, uint8_t a2, uint8_t a3)
     v2 = v1->f0x88_32;
     v3 = *(ptr_u *)(v1->f0x80_64 + 32);
     v4 = *(uint64_u *)(sub_144f2e340(v3, v2) + 3872);
-    sub_1412ec230(sub_144f2e340(v3, v2), a1, a2, a3, v4);
-    return;
+    return (void *)sub_1412ec230(sub_144f2e340(v3, v2), a1, a2, a3, v4);
 }
 
 void *sub_1412ec1f0(void)

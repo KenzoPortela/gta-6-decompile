@@ -3,13 +3,13 @@
 #include "unsorted/14132dc20.h"
 #include "unsorted/1400535c0.h"
 
-void sub_14132dc20(struct s_14132dc20_0 *a1)
+uint64_t sub_14132dc20(struct s_14132dc20_0 *a1)
 {
     sub_14132dc40(a1);
-    VCALL(a1, 24)(a1); return;
+    return VCALL(a1, 24)(a1);
 }
 
-int32_t sub_14132dc40(struct s_14132dc40_0 *a1)
+void sub_14132dc40(struct s_14132dc40_0 *a1)
 {
     uint8_t v1;
 
@@ -31,5 +31,5 @@ int32_t sub_14132dc40(struct s_14132dc40_0 *a1)
     a1->f0xd8_8 = a1->f0xd8_8 & 0xf8;
     a1->f0xcc_64 = 0x3e4ccccd3e4ccccd;
     a1->f0xd4_32 = 0x3d75c28f;
-    return 0;
+    return;
 }

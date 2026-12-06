@@ -16,8 +16,8 @@ void sub_1429e5760(struct s_1429e5760_0 *a1, uint64_t a2)
 {
     struct s_1429e5760_35 *v1;
     uint32_t v2, v4, v9, v15, v21, v23;
-    void *v3, *v6, *v7, *v8, *v12, *v17, *v20, *v22, *v24, *v26, *v28, *v29;
-    uint64_t v5, v10, v11, v13, v18, v19, v25, v27;
+    void *v3, *v6, *v7, *v8, *v12, *v20, *v22, *v24, *v26, *v28, *v29;
+    uint64_t v5, v10, v11, v13, v17, v18, v19, v25, v27;
     uint8_t v14;
     struct s_1429e5760_38 *v16;
     uint32_t local_44;
@@ -60,10 +60,13 @@ void sub_1429e5760(struct s_1429e5760_0 *a1, uint64_t a2)
                     v16 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
                     v14 = v16->f0x8_8;
                 }
-                if ((int32_t)v15 <= -1 && (v17 = *(uint64_u *)v10 + ((v15 & 0xf) << 6), (*(uint64_u *)(*(uint64_u *)(v17 + 5520) + ((v15 >> 4) & 0xffff) * *(uint32_u *)(v17 + 5532)) & 0xffffffffffffff) == a2)) {
+                if ((int32_t)v15 > -1) goto continue_b18;
+                v17 = *(uint64_u *)v10 + ((v15 & 0xf) << 6);
+                if ((*(uint64_u *)(*(uint64_u *)(v17 + 5520) + ((v15 >> 4) & 0xffff) * *(uint32_u *)(v17 + 5532)) & 0xffffffffffffff) == a2) {
                     v12 = v7;
                     break;
                 }
+            continue_b18:
                 if (v13 == 4) break;
                 v7 = v7 + 4;
                 v13 = v13 - 4;

@@ -8,22 +8,26 @@
 #include "unsorted/144e59680.h"
 #include "unsorted/144fab520.h"
 
-void class_146682400::vf3(uint32_t a2, uint64_t a3, uint32_t a4)
+int32_t class_146682400::vf3(uint32_t a2, uint64_t a3, uint32_t a4)
 {
     uint32_t v1;
+    uint64_t v2;
 
     v1 = this->f0x20_32;
-    if (v1 == 0 || v1 == 5) {
+    if (v1 != 0 && v1 != 5) {
+        v2 = v1;
+    } else {
         this->f0x10_32 = a2;
         this->f0x14_32 = a3;
         this->f0x18_32 = a4;
         this->f0x1c_32 = 0;
         this->f0x5c_32 = ((uint32_t)((a3 << 2) + 4092) & 0xfffff000) * a4;
-        if ((uint8_t)this->sub_1412cc7b0() != 0) {
+        v2 = this->sub_1412cc7b0();
+        if ((uint8_t)v2 != 0) {
             this->f0x20_32 = 1;
         }
     }
-    return;
+    return v2;
 }
 
 int8_t class_146682400::sub_1412cc7b0()
@@ -60,8 +64,8 @@ void *sub_1412cc840(uint64_t a1)
 {
     void *v1;
 
-    sub_140004b40(((struct s_140004b40_0 *)(&g_149aea4e0)));
-    v1 = (void *)sub_144fac3c0(((struct class_1461ecb50 *)(*(uint64_u *)&g_149aea4d8)), a1, 16);
-    sub_144d9dab0(((struct s_140004b40_0 *)(&g_149aea4e0)));
+    sub_140004b40(&g_149aea4e0);
+    v1 = (void *)sub_144fac3c0(*(uint64_u *)&g_149aea4d8, a1, 16);
+    sub_144d9dab0(&g_149aea4e0);
     return v1;
 }

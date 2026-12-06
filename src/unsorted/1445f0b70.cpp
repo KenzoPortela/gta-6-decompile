@@ -11,5 +11,5 @@ struct class_14663da30 *class_14663da30::vf70()
     if (v1 == NULL) {
         return this;
     }
-    return ((struct class_14663da30 *)(VCALL(v1, 70)(v1)));
+    return VCALL(v1, 70)(v1);
 }

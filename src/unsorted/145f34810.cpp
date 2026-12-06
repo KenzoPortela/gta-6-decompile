@@ -14,7 +14,7 @@ int32_t class_1466cfc30::vf27(int32_t a2, uint64_t a3)
 
     v1 = (struct s_145f34810_32 *)this->f0x10_64;
     if (((a2 == 10) | ((uint32_t)a3 != 1)) == 0) {
-        if ((uint8_t)sub_140f1b230(((struct class_1466e16d8 *)(((char *)((void *)this)) + 352))) != 0) {
+        if ((uint8_t)sub_140f1b230((void *)this + 352) != 0) {
             sub_144ac9910(this, 8);
             return 0;
         }
@@ -137,7 +137,7 @@ int32_t class_1466cfc30::vf27(int32_t a2, uint64_t a3)
             if ((uint32_t)a3 != 2) {
                 return 0;
             }
-            sub_144702dc0(((struct s_1400199d0_0 *)(this->f0x160_64)), this->f0x170_32);
+            sub_144702dc0(this->f0x160_64, this->f0x170_32);
             return 0;
         case 8:
             if ((uint32_t)a3 == 0) {

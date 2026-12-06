@@ -29,7 +29,7 @@ void sub_140783410(void)
     struct s_140783410_33 *v8;
 
     v1 = *(uint32_u *)&g_147645680;
-    if (__builtin_expect(!!(v1 <= 0), 1)) {
+    if (v1 <= 0) {
         return;
     }
     v2 = *(ptr_u *)(*(uint64_u *)&g_14abbf348 + 40);

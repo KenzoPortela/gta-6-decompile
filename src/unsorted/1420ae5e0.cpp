@@ -20,8 +20,8 @@ void class_1465a42f0::sub_1420ae5e0()
     if (*(uint8_t *)(v1 + 332) == 0) {
         return;
     }
-    v2 = *(uint128_t *)(((char *)((void *)this)) + 352);
-    v3 = *(uint128_t *)(((char *)((void *)this)) + 368);
+    v2 = *(uint128_t *)((void *)this + 352);
+    v3 = *(uint128_t *)((void *)this + 368);
     v4 = (void *)(v1 + 80);
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v2, *(uint128_u *)v4)) & 7) != 0) {
         *(uint128_t *)v4 = v2;

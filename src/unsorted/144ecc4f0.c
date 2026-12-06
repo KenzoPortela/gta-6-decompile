@@ -12,16 +12,16 @@ void sub_144ecc4f0(uint16_t a1, uint32_t a2)
     sub_144ecc510(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_149c3e108 + ((uint32_t)a1 << 4)) + 40), a2, 2); return;
 }
 
-uint64_t sub_144ecc510(struct s_144ecc510_0 *a1, uint64_t a2, uint32_t a3)
+void sub_144ecc510(struct s_144ecc510_0 *a1, uint64_t a2, uint32_t a3)
 {
     uint64_t r9;
     struct s_144ecc510_32 *v1;
     uint8_t v2, v5, v7, v10;
-    uint32_t v3, v6, v11, v16;
+    uint32_t v3, v6, v11, v15;
     uint16_t v4;
     void *v8;
     bool v9;
-    uint64_t v12, v13, v14, v15;
+    uint64_t v12, v13, v14;
     uint8_t local_d0[40];
     uint8_t local_a8[64];
     uint8_t local_60[32];
@@ -76,8 +76,8 @@ uint64_t sub_144ecc510(struct s_144ecc510_0 *a1, uint64_t a2, uint32_t a3)
                     v12 = (uint64_t)local_60;
                     v13 = (uint64_t)local_a8;
                     v14 = a1->f0x18_64;
-                    v15 = sub_144ecc800(v12, v13, v14);
-                    return v15;
+                    sub_144ecc800(v12, v13, v14);
+                    return;
                 }
                 if (v5 != 3) {
                     v6 = 0;
@@ -107,23 +107,23 @@ uint64_t sub_144ecc510(struct s_144ecc510_0 *a1, uint64_t a2, uint32_t a3)
     *(uint32_u *)&local_d0[36] = 0;
 L_b13:
     if ((uint16_t)(v1->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
-        v15 = sub_140164ee0(v1->f0x20_64, local_d0, a1->f0x18_64);
-        return v15;
+        sub_140164ee0(v1->f0x20_64, local_d0, a1->f0x18_64);
+        return;
     }
     *(v256_u *)&local_a8[32] = v256(0, 0, 0, 0);
     *(v256_u *)local_a8 = v256(0, 0, 0, 0);
     sub_144ecc890(local_a8, local_d0);
     *(uint64_u *)&local_a8[40] = sub_144ecc8f0(v1);
     if ((v1->f0x45_8 & 0x40) != 0) {
-        v16 = 0xfffffffc;
+        v15 = 0xfffffffc;
     } else {
-        v16 = 3;
+        v15 = 3;
     }
-    *(uint32_u *)&local_a8[60] = v16;
+    *(uint32_u *)&local_a8[60] = v15;
     sub_144ecc7f0(local_60, v8, v1->f0xe_16, 1);
     v12 = (uint64_t)local_60;
     v13 = (uint64_t)local_a8;
     v14 = a1->f0x18_64;
-    v15 = sub_144ecc800(v12, v13, v14);
-    return v15;
+    sub_144ecc800(v12, v13, v14);
+    return;
 }

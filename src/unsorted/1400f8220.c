@@ -35,15 +35,15 @@ void sub_1400f8220(struct s_1400f8220_0 *a1, uint32_t a2)
         if (v4 == NULL) {
             sub_1433d6e30(*(uint64_u *)&g_149df7ad8, a1, (uint8_t)a2 | ((int16_t)a1->f0x54_32 > -1));
         } else {
-            if ((uint8_t)VCALL(v4, 1)(v4, 0xa8d9022d, v2)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0xa8d9022d, v2)   != 0) {
                 sub_1452c6e80(a1);
             }
             sub_1433d6e30(*(uint64_u *)&g_149df7ad8, a1, ((int16_t)a1->f0x54_32 > -1) | (uint8_t)a2);
-            if ((uint8_t)VCALL(v4, 1)(v4, 0xbf99a174)   == 0) {
-                if ((uint8_t)VCALL(v4, 1)(v4, 0xfb9ad9d7)   == 0) {
-                    if ((uint8_t)VCALL(v4, 1)(v4, 0xaf4cfc98)   == 0) {
-                        if ((uint8_t)VCALL(v4, 1)(v4, 0xb89c3d03)   == 0) {
-                            if ((uint8_t)VCALL(v4, 1)(v4, 0x1e6d5291)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0xbf99a174)   == 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0xfb9ad9d7)   == 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0xaf4cfc98)   == 0) {
+                        if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0xb89c3d03)   == 0) {
+                            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0x1e6d5291)   != 0) {
                                 sub_1433d7170(a1);
                             }
                         } else {

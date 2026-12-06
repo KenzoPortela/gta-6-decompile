@@ -30,8 +30,8 @@ void sub_141310470(struct s_141310470_0 *a1)
     if (v2 != NULL) {
         v3 = v2->f0x1cc_32;
         if (v3 != -1) {
-            if ((uint8_t)sub_142857ee0(((struct s_14002cd70_36 *)(*(uint64_u *)&g_14aad3cd0)), v3, 0, 0) == 0) {
-                sub_1405876f0(((void *)(a1->f0x38_64)));
+            if ((uint8_t)sub_142857ee0(*(uint64_u *)&g_14aad3cd0, v3, 0, 0) == 0) {
+                sub_1405876f0(a1->f0x38_64);
             }
         }
     }
@@ -44,8 +44,8 @@ void sub_141310470(struct s_141310470_0 *a1)
     *(uint32_u *)&local_100[8] = v5;
     *(uint32_u *)&local_100[12] = (uint32_t)(v5 >> 32);
     ((struct class_146255580 *)((struct class_146255580 *)local_f0))->ctor(local_100, v6, 0, 255);
-    v7 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
+    v7 = *(ptr_u *)&g_14ab7f658;
     v7->vt->vf1(v7, local_f0, 0, 0);
-    class_146209880__dtor((struct class_146209880 *)local_f0);
+    ((struct class_146209880 *)((struct class_146209880 *)local_f0))->dtor();
     return;
 }

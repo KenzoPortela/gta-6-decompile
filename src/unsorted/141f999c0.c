@@ -11,7 +11,7 @@ int8_t sub_141f999c0(struct s_141f999c0_0 *a1, uint64_t a2, struct s_141f999c0_2
     if (a3->f0x10_32 != 10) {
         return 0;
     }
-    if ((uint8_t)VCALL(a3, 23)(a3)   != 0 && a4->f0x14_8 != 1) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 23))(a3)   != 0 && a4->f0x14_8 != 1) {
         return 0;
     }
     if (a4->f0x16_8 != 0 || a4->f0x0_64 == 0) {

@@ -13,8 +13,8 @@ void sub_1428c4ae0(uint64_t a1, struct s_1428c4af0_0 *a2)
 void sub_1428c4af0(struct s_1428c4af0_0 *a1)
 {
     uint32_t v1, v3, v5, v7, v11;
-    uint64_t v2, v6, v9, v12, v15, v16;
-    void *v4, *v8, *v10, *v13, *v14;
+    uint64_t v2, v6, v9, v12, v13, v16, v17;
+    void *v4, *v8, *v10, *v14, *v15;
 
     v1 = a1->f0x4_32;
     if (v1 != 0) {
@@ -52,22 +52,23 @@ void sub_1428c4af0(struct s_1428c4af0_0 *a1)
     v10 = (void *)a1->f0x18_64;
     v11 = a1->f0x14_32;
     if (v11 != 0) {
-        v12 = 0;
+        v12 = ((uint64_t)v11 << 4) + ((uint64_t)v11 << 5);
+        v13 = 0;
         do {
-            v13 = v10 + v12;
-            *(uint32_u *)(v13 + 36) = 0;
-            v14 = v13 + 40;
-            v15 = *(uint64_u *)v14;
-            if (v15 != 0) {
-                sub_144d9c130(v15);
+            v14 = v10 + v13;
+            *(uint32_u *)(v14 + 36) = 0;
+            v15 = v14 + 40;
+            v16 = *(uint64_u *)v15;
+            if (v16 != 0) {
+                sub_144d9c130(v16);
             }
-            *(uint32_u *)(v13 + 32) = 0;
-            *(uint64_u *)v14 = 0;
-            sub_144fb0750(*(uint64_u *)(v13 + 24));
-            sub_144fb0750(*(uint64_u *)(v13 + 8));
-            sub_144fb0750(*(uint64_u *)v13);
-            v12 = v12 + 48;
-        } while (((uint64_t)v11 << 4) + ((uint64_t)v11 << 5) != v12);
+            *(uint32_u *)(v14 + 32) = 0;
+            *(uint64_u *)v15 = 0;
+            sub_144fb0750(*(uint64_u *)(v14 + 24));
+            sub_144fb0750(*(uint64_u *)(v14 + 8));
+            sub_144fb0750(*(uint64_u *)v14);
+            v13 = v13 + 48;
+        } while (v12 != v13);
         v10 = (void *)a1->f0x18_64;
     }
     a1->f0x14_32 = 0;
@@ -77,9 +78,9 @@ void sub_1428c4af0(struct s_1428c4af0_0 *a1)
     a1->f0x10_32 = 0;
     a1->f0x18_64 = 0;
     a1->f0x4_32 = 0;
-    v16 = a1->f0x8_64;
-    if (v16 != 0) {
-        sub_144d9c130(v16);
+    v17 = a1->f0x8_64;
+    if (v17 != 0) {
+        sub_144d9c130(v17);
     }
     a1->f0x0_32 = 0;
     a1->f0x8_64 = 0;

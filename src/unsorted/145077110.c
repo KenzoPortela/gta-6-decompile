@@ -17,7 +17,7 @@ int8_t sub_145077110(struct s_145077110_0 *a1, uint64_t a2, struct s_145077110_2
         a3->f0x0_f32 = v1;
         v2 = *(uint64_u *)(a1->f0x0_64 + 40);
         if (v2 != (uint64_t)sub_144e59bb0) {
-            v3 = (uint32_t)((fn_t)v2)(a1, (uint32_t)a2);
+            v3 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v2))(a1, (uint32_t)a2);
         } else {
             v3 = 0;
         }

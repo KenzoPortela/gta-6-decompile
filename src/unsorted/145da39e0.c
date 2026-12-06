@@ -64,7 +64,7 @@ int8_t sub_145da39e0(struct class_14652e0f0 *a1)
             return 0;
         }
     }
-    v10 = ((float (*)(FD_ANYARGS))sub_1451e9e50)(v2->f0xf8_16, 1.5f, 3.0f, 0x8d50b603,   &v5);
+    v10 = sub_1451e9e50(v2->f0xf8_16, 1.5f, 3.0f, 0x8d50b603,   &v5);
     if (!(as_f32((uint32_t)v10) > f32_min_x86(v4->f0x1630_f32, a1->f0xd4_f32))) {
         return 1;
     }

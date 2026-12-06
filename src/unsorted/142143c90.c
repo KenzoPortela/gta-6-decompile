@@ -68,7 +68,7 @@ struct s_142143c90_0 *sub_142143c90(struct s_142143c90_0 *a1, struct s_142143c90
         v7 = ((fn_t)v5)(v6 ^ u128(0x8000000080000000, 0x8000000080000000), v_shuffle32x4(v6, v6, 1, 1, 3, 3), u128(0x8000000080000000, 0x8000000080000000));
         a1->f0x60_32 = v7;
         v8 = (struct s_142143c90_32 *)a2->f0x228_64;
-        v9 = as_f32((uint32_t)v7) - as_f32((uint32_t)((fn_t)v5)(v8->f0x44_32, v8->f0x54_32));
+        v9 = as_f32((uint32_t)v7) - as_f32(((uint32_t (*)(FD_ANYARGS))((fn_t)v5))(v8->f0x44_32, v8->f0x54_32));
         a1->f0x60_32 = v_select32x4(insert128(v7, (uint32_t)-(int32_t)(v9 <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v9 + 3.1415927f), insert128(v7, as_u32(v9), 0, 32), insert128(v7, as_u32(v9 + 6.2831855f), 0, 32)), insert128(v7, as_u32(v9 + -6.2831855f), 0, 32));
         v3 = (struct s_142143c90_1 *)a1->f0x0_64;
     }

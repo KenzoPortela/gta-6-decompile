@@ -24,7 +24,7 @@ int8_t class_146626060::vf8()
     }
     local_28 = 0;
     v2 = (struct s_144dd3390_0 *)sub_144ddb100(2);
-    if ((uint8_t)sub_144ffdf80(v2, v1->f0x14_32, ((struct s_1412df150_1 *)(&local_28))) == 0) {
+    if ((uint8_t)sub_144ffdf80(v2, v1->f0x14_32, &local_28) == 0) {
         return 1;
     }
     if ((uint8_t)sub_140652660(&local_28, __noarg, __noarg) != 0) {

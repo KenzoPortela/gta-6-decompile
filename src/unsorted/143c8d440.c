@@ -10,6 +10,6 @@ int8_t sub_143c8d440(void *a1, uint32_t a2)
     bool v2;
 
     v1 = sub_1450e52e0(a1 + 16, 64);
-    v2 = (uint32_t)sub_144dc06c0((uint32_t)v1) <= a2;
+    v2 = (uint32_t)sub_144dc06c0((uint32_t)v1, 64)   <= a2;
     return v2;
 }

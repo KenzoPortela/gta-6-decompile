@@ -54,8 +54,7 @@ int32_t class_1465eafb0__vf12(uint64_t a1, struct s_1458e4ad0_1 *a2)
     }
     v6 = *(ptr_u *)&local_108[16];
     if (v6 != NULL) {
-        v7 = v6->f0x10_32;
-        v6->f0x10_32 = v7 - 1;
+        v7 = atomic_add32((uint64_t)&v6->f0x10_32, 0xffffffff);
         if (v7 == 1) {
             VCALL(v6, 0)(v6, 1);
         }

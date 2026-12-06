@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/145ec4ab0.h"
 
-uint128_t sub_145ec4ab0(void *a1, void *a2, void *a3)
+void sub_145ec4ab0(void *a1, void *a2, void *a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29;
@@ -40,5 +40,5 @@ uint128_t sub_145ec4ab0(void *a1, void *a2, void *a3)
     *(uint128_t *)(a3 + 16) = v_shuffle32x4(v27, v_shuffle32x4(v28, v29, 0, 5, 2, 3), 4, 5, 2, 3);
     *(uint128_t *)(a3 + 32) = v_shuffle32x4(v29, v_shuffle32x4(v27, v28, 0, 5, 2, 3), 4, 5, 2, 3);
     *(uint128_t *)(a3 + 48) = v2;
-    return v2;
+    return;
 }

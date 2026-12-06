@@ -3,11 +3,11 @@
 #include "unsorted/1420ab3d0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1420ab3d0(void)
+struct s_1420ab3d0_16 *sub_1420ab3d0(void)
 {
-    struct s_1420ab3d0_32 *v1;
+    struct s_1420ab3d0_16 *v1;
 
-    v1 = (struct s_1420ab3d0_32 *)sub_144d9c160(232);
+    v1 = (struct s_1420ab3d0_16 *)sub_144d9c160(232, 4);
     if (v1 != NULL) {
         v1->f0x4_32 = 0;
         v1->f0x28_32 = 0;
@@ -18,5 +18,5 @@ void sub_1420ab3d0(void)
         v1->f0xbc_32 = 0;
         v1->f0xd4_32 = 0;
     }
-    return;
+    return v1;
 }

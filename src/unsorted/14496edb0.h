@@ -9,8 +9,8 @@ extern "C" {
 #define s_14540eb20_0 class_146696f80
 struct class_146696f80;
 
-void sub_14496edb0(struct s_14540eb20_0 *a1);
-void sub_14496edc0(void *a1);
+uint64_t sub_14496edb0(struct s_14540eb20_0 *a1);
+uint64_t sub_14496edc0(void *a1);
 
 #ifdef __cplusplus
 }

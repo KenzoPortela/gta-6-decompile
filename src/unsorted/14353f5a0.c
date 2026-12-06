@@ -9,9 +9,9 @@
 
 int8_t sub_14353f5a0(struct s_14353f5a0_0 *a1, struct s_14353f5a0_1 *a2, void *a3, uint32_t a4, uint32_t a5)
 {
-    uint128_t v1, v2, v4, v5, v6, v7, v8, v9, v10, v13;
-    float v3, v11;
-    uint8_t v12;
+    uint128_t v1, v2, v4, v5, v6, v7, v8, v9, v10, v11, v14;
+    float v3, v12;
+    uint8_t v13;
     uint128_t local_b8;
     uint128_t local_a8;
     uint128_t local_98;
@@ -38,18 +38,19 @@ int8_t sub_14353f5a0(struct s_14353f5a0_0 *a1, struct s_14353f5a0_1 *a2, void *a
     v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
     v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
     v8 = rsqrtps(v7);
+    v9 = v_fcmp_olt32x4(u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac), v7) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v8, v8), v7), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v8, v8), v4);
     sub_1406d8a30(&local_98, a2->f0x9c_32);
-    v9 = v_shuffle32x4(v_fmul32x4(v_fcmp_olt32x4(u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac), v7) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v8, v8), v7), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v8, v8), v4), local_98), 0, 0, 1, 2, 7);
-    v10 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
-    v11 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7)));
-    v12 = !(0.0f > v11);
-    if (0.0f > v11) {
-        return v12;
+    v10 = v_shuffle32x4(v_fmul32x4(v9, local_98), 0, 0, 1, 2, 7);
+    v11 = v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7));
+    v12 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7)));
+    v13 = !(0.0f > v12);
+    if (0.0f > v12) {
+        return v13;
     }
-    v13 = v_fmul32x4(v2, v2);
-    if (v3 * v3 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v13, v13, 0, 2, 4, 6), v_shuffle32x4(v13, v13, 1, 3, 5, 7)))) {
+    v14 = v_fmul32x4(v2, v2);
+    if (v3 * v3 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7)))) {
         if (f32_fma((float)(int32_t)((uint32_t)a2->f0xf8_16 & 3), 0.5f, 1.5f) > as_f32(a5)) {
-            return v12;
+            return v13;
         }
     }
     return 0;

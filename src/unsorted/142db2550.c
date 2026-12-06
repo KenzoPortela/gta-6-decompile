@@ -203,7 +203,11 @@ void *sub_142db2700(uint64_t a1)
                 return (void *)v15;
             }
             v39 = *(uint32_u *)(v38->f0x28_64 + (v33 << 2));
-            if (((v39 >> 17) & 0x3ff) != v32 >> 22 || (v40 = v38->f0x30_32, (v39 & v40) != v40)) {
+            if (((v39 >> 17) & 0x3ff) != v32 >> 22) {
+                return (void *)v15;
+            }
+            v40 = v38->f0x30_32;
+            if ((v39 & v40) != v40) {
                 return (void *)v15;
             }
             v41 = (void *)v38->f0x0_64;

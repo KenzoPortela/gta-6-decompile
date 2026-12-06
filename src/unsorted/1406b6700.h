@@ -66,8 +66,8 @@ extern uint64_t g_148769d38;
 extern uint64_t g_148d7a998;
 extern uint8_t g_149dd8f30;
 
-void sub_1406b6700(struct s_1406b6710_0 *a1);
-void sub_1406b6710(struct s_1406b6710_0 *a1);
+int8_t sub_1406b6700(struct s_1406b6710_0 *a1);
+int8_t sub_1406b6710(struct s_1406b6710_0 *a1);
 void sub_1406b6c70(void);
 void sub_1406b6cd0(void);
 

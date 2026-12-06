@@ -8,18 +8,19 @@
 void sub_143177770(uint64_t a1, struct s_143177770_1 *a2)
 {
     uint16_t v1;
-    uint64_t v2, v3;
+    uint64_t v2, v3, v4;
 
     v1 = a2->f0x1a_16;
     if (v1 == 0) {
         return;
     }
     v2 = a2->f0x10_64;
-    v3 = 8;
+    v3 = (uint64_t)v1 * 0xffffffffffffffe8;
+    v4 = 8;
     for (;;) {
-        sub_14148e130(v2 + v3);
-        if ((uint64_t)v1 * 0xffffffffffffffe8 + v3 != -16) {
-            v3 = v3 + 24;
+        sub_14148e130(v2 + v4);
+        if (v3 + v4 != -16) {
+            v4 = v4 + 24;
         } else {
             break;
         }

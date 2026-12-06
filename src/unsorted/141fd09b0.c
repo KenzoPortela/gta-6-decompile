@@ -18,7 +18,7 @@ void sub_141fd09b0(void *a1, void *a2)
 
     v1 = *(ptr_u *)a1;
     v2 = (void *)sub_144d9fa40(v1->f0x9c_32);
-    if ((uint8_t)VCALL(v1, 81)(v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 81))(v1)   == 0) {
         v3 = 0xffffffff;
     } else {
         sub_14006e840(VCALL(v1, 21)(v1), local_48, 0x34c53e77);

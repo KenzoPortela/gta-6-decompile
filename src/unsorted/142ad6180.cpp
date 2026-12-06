@@ -11,7 +11,7 @@ uint64_t class_14632dcd0::vf4(struct s_140095400_0 *a2, uint32_t a3)
     void *v4;
     uint32_t v5;
 
-    if ((uint8_t)VCALL(a2, 5)(a2, 1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 5))(a2, 1)   == 0) {
         v1 = 0;
     } else {
         v2 = this->f0x8_64;

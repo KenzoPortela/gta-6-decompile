@@ -3,7 +3,7 @@
 #include "unsorted/141af19e0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140004330.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/1407c5f70.h"
 #include "unsorted/1407c62b0.h"
 #include "unsorted/141af1ae0.h"
@@ -34,7 +34,8 @@ int32_t sub_141af19e0(struct s_141af1ae0_1 *a1, struct s_141af1ae0_0 *a2, struct
         } else {
             v7 = v6->f0x10_64;
             v8 = *(uint8_t *)(v4 + 12);
-            if (((((uint8_t)v7 >> 1) ^ v8) & 1) != 0 || (uint8_t)(((uint32_t)v7 & 3) == 1) != (v8 & 2) >> 1) break;
+            if (((((uint8_t)v7 >> 1) ^ v8) & 1) != 0) break;
+            if ((uint8_t)(((uint32_t)v7 & 3) == 1) != (v8 & 2) >> 1) break;
             if ((uint8_t)sub_1407c62b0(v5, v7 & 0xfffffffffffffff8) == 0) break;
         }
         v3 = v3 + 1;

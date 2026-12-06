@@ -103,5 +103,5 @@ uint64_t sub_145b343d0(struct class_1466605f0 *a1, struct s_145b343d0_1 *a2, str
     }
     a1->f0x5ec_32 = a2->f0x70_32;
     a1->f0x5e4_64 = a2->f0x68_64;
-    return ((uint64_t (*)(FD_ANYARGS))sub_141d61ce0)(a1, a2->f0x80_64);
+    return sub_141d61ce0(a1, a2->f0x80_64);
 }

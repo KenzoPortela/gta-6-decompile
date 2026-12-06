@@ -110,7 +110,7 @@ extern uint8_t g_14a954e1c[];
 extern uint8_t g_14a954e20;
 
 void sub_144b82400(struct s_144b82400_0 *a1, struct s_144b82400_1 *a2);
-void *sub_144b828c0(struct class_1466e1570 *a1, void *a2, struct class_1462e6510 *a3);
+void sub_144b828c0(struct class_1466e1570 *a1, void *a2, struct class_1462e6510 *a3);
 uint64_t sub_144b82960(struct s_144b829a0_0 *a1, uint64_t a2);
 void *sub_144b82970(struct s_1401503e0_0 *a1, uint64_t a2);
 uint64_t sub_144b829a0(struct s_144b829a0_0 *a1, uint32_t a2);

@@ -43,7 +43,7 @@
 #include "unsorted/145da0650.h"
 #include "unsorted/145da06c0.h"
 
-void sub_143b196d0(void)
+uint64_t sub_143b196d0(void)
 {
     uint64_t v1, v4, v5, v6, v7;
     void *v2;
@@ -622,5 +622,5 @@ void sub_143b196d0(void)
     *(ptr_u *)&g_14926a940 = (void *)&g_14926a928;
     *(ptr_u *)&g_14926a960 = (void *)&g_14926a948;
     *(ptr_u *)&g_14926a980 = (void *)&g_14926a968;
-    return;
+    return (uint64_t)&g_14926a958;
 }

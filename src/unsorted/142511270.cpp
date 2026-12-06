@@ -6,8 +6,8 @@
 struct class_1461f8b90 *class_1461f8b90::ctor()
 {
     this->f0x8_8 = this->f0x8_8 | 3;
-    *(uint128_u *)(((char *)((void *)this)) + 16) = 0;
-    this->vt = ((struct class_1461f8b90_vtbl *)((void *)&g_1461f8b90));
+    *(uint128_u *)((void *)this + 16) = 0;
+    this->vt = (void *)&g_1461f8b90;
     this->f0x20_32 = 0;
     this->f0x24_8 = 1;
     return this;

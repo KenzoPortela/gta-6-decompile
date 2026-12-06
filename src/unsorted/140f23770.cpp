@@ -11,7 +11,7 @@
 
 void class_14650a3d0::vf4()
 {
-    uint64_t v1, v2, v7, v8;
+    uint64_t v1, v2, v7, v8, v9;
     void *v3;
     uint32_t v4, v5;
     struct s_140f23770_32 *v6;
@@ -25,9 +25,9 @@ void class_14650a3d0::vf4()
     v2 = 0;
     do {
         v3 = (void *)(this->f0x310_64 + v1);
-        sub_144e710b0(((struct s_1400cb5a0_34 *)(((char *)(v3)) - 40)));
-        sub_144e710b0(((struct s_1400cb5a0_34 *)(v3)));
-        v4 = *(uint32_u *)(((char *)(v3)) + 40);
+        sub_144e710b0(v3 - 40);
+        sub_144e710b0(v3);
+        v4 = *(uint32_u *)(v3 + 40);
         if (v4 != -1) {
             sub_14094bf40(v4);
         }
@@ -49,11 +49,12 @@ void class_14650a3d0::vf4()
                 sub_144d9c130(v8);
             }
         }
-        sub_144e510e0(((struct class_1463708a0 *)(v6)));
-        sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)v6)) - 40)));
+        sub_144e510e0(v6);
+        sub_144e510e0((void *)v6 - 40);
+        v6 = (void *)v6 + 208;
+        v9 = v7 - 208;
         if (v7 == 208) break;
-        v6 = ((struct s_140f23770_32 *)(((char *)((void *)v6)) + 208));
-        v7 = v7 - 208;
+        v7 = v9;
     }
     this->f0x30c_32 = 0;
     sub_140f23890(this); return;

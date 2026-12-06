@@ -26,7 +26,7 @@ int32_t sub_1444d4270(uint32_t a1)
         if ((uint8_t)sub_1419cd340(local_58) == 0) {
             v1 = 0;
         } else {
-            v2 = ((uint64_t)(sub_140a54d90()));
+            v2 = sub_140a54d90();
             v1 = ((uint64_t)&local_58 & 0xffffffffffffff00) | 1;
             if (v2 != 0) {
                 v3 = (void *)sub_140a54d90();
@@ -35,6 +35,6 @@ int32_t sub_1444d4270(uint32_t a1)
         }
     }
     local_50 = (uint64_t)&g_146624760;
-    sub_1409b31b0(((struct s_140196350_32 *)(local_18)));
+    sub_1409b31b0(local_18);
     return v1;
 }

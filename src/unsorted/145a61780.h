@@ -57,7 +57,7 @@ extern uint32_t g_149e494f0;
 
 void sub_145a61780(void *a1);
 void sub_145a617b0(uint64_t a1);
-uint64_t sub_145a617f0(void *a1);
+void sub_145a617f0(void *a1);
 int32_t sub_145a61890(void);
 void sub_145a618e0(struct s_145a618e0_0 *a1);
 void sub_145a61ce0(struct s_145a61ce0_0 *a1);

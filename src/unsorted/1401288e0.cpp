@@ -14,32 +14,31 @@
 #include "unsorted/14534bdb0.h"
 #include "unsorted/1453ff9c0.h"
 
-void class_1462ea990__vf10(struct class_1462ea990 *self, struct s_1401288e0_1 *a2, void *a3, uint32_t a4, uint8_t a5, uint8_t a6, uint8_t a7, uint64_t a8)
+int32_t class_1462ea990__vf10(struct class_1462ea990 *self, struct s_1401288e0_1 *a2, void *a3, uint32_t a4, uint8_t a5, uint8_t a6, uint8_t a7, uint64_t a8)
 {
     uint64_t rax;
-    uint8_t v1, v2, v4, v5, v8, v12;
+    uint8_t v1, v2, v4, v6, v8, v12;
     struct s_142786e40_1 *v3;
-    uint64_t v6, v13, v16, v17, v19, v20;
+    uint64_t v5, v13, v16, v17, v19, v20;
     void *v7;
-    uint32_t v9, v10, v11, v14, v21, v22, v23;
-    uint16_t v15, v24;
+    uint32_t v9, v10, v11, v14, v21, v22, v23, v24, v25;
+    uint16_t v15;
     uint128_t v18;
 
     v1 = a5;
     v2 = a6;
     v3 = (struct s_142786e40_1 *)a8;
     v4 = a7;
-    v5 = self->f0x214_8;
-    if ((v5 & 0x20) == 0) {
+    v5 = (rax & 0xffffffffffffff00) | v4;
+    v6 = self->f0x214_8;
+    if ((v6 & 0x20) == 0) {
         self->f0x215_8 = self->f0x215_8 & 0xcf;
     }
-    self->f0x214_8 = v5 | 0x20;
-    if (((uint8_t)a4 | v4) != 0) {
-        v6 = (rax & 0xffffffffffffff00) | v4;
-    } else {
-        v6 = sub_142786e40(self, v3);
+    self->f0x214_8 = v6 | 0x20;
+    if (((uint8_t)a4 | v4) == 0) {
+        v5 = sub_142786e40(self, v3);
     }
-    ((struct class_1462ea920 *)((struct class_1462ea920 *)self))->vf10(a2, a3, (uint8_t)a4, v1, v2, (uint8_t)v6, ((uint64_t)(v3)));
+    ((struct class_1462ea920 *)((struct class_1462ea920 *)self))->vf10(a2, a3, (uint8_t)a4, v1, v2, (uint8_t)v5, ((uint64_t)(v3)));
     v7 = ((char *)((void *)self)) + 400;
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)v7)) & 7) == 0) {
         *(uint128_t *)v7 = *(uint128_t *)(((char *)((void *)self)) + 16);
@@ -117,7 +116,9 @@ void class_1462ea990__vf10(struct class_1462ea990 *self, struct s_1401288e0_1 *a
         v24 = v23;
     }
     if ((v24 >> 12) & 1) {
-        self->f0x20c_32 = (((uint32_t)self->f0x5c_8 & 8) << 9) | (self->f0x20c_32 & 0xffffefff);
+        v25 = (((uint32_t)self->f0x5c_8 & 8) << 9) | (self->f0x20c_32 & 0xffffefff);
+        self->f0x20c_32 = v25;
+        v24 = v25;
     }
-    return;
+    return v24;
 }

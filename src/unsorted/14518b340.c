@@ -9,13 +9,14 @@
 uint64_t sub_14518b340(struct s_14518b340_0 *a1, uint64_t a2)
 {
     uint8_t v1, v2, v23, v24;
-    uint64_t v3, v6, v8, v10, v11, v12, v13, v14, v17, v18, v20, v22, v26, v28, v30;
+    uint64_t v3, v6, v8, v10, v11, v12, v13, v14, v17, v18, v20, v21, v26, v28, v30;
     struct s_14518b340_32 *v4, *v9, *v25;
-    void *v5, *v21, *v27, *v29;
+    struct class_14663bde0 *v5;
     struct s_14518b340_40 *v7;
     int32_t v15;
     struct s_14518b340_35 *v16;
     struct s_14518b340_37 *v19;
+    void *v22, *v27, *v29;
     uint64_t local_58;
     uint64_t local_50;
     uint32_t local_44;
@@ -32,7 +33,7 @@ uint64_t sub_14518b340(struct s_14518b340_0 *a1, uint64_t a2)
                 v5 = *(ptr_u *)&g_14abcc310;
                 v6 = local_58;
                 local_44 = 322;
-                v4 = (struct s_14518b340_32 *)VCALL(v5, 14)(v5, v6, 24, &local_44);
+                v4 = (struct s_14518b340_32 *)v5->vt->vf14__purecall(v5, v6, 24, &local_44);
                 if (v4 != NULL) {
                     v4->f0x10_64 = 0;
                     *(uint128_u *)v4 = 0;
@@ -73,24 +74,24 @@ uint64_t sub_14518b340(struct s_14518b340_0 *a1, uint64_t a2)
             v19 = *(ptr_u *)(local_58 + 24);
             v20 = v19->f0x8_64;
             sub_14459a030(v19, v19, v13);
+            v21 = v13 - v20;
             if (v13 > v20) {
-                v21 = (void *)((v20 << 3) + v19->f0x0_64);
-                v22 = v13 - v20;
+                v22 = (void *)((v20 << 3) + v19->f0x0_64);
                 do {
-                    if (v21 != NULL) {
-                        *(uint64_u *)v21 = 0xffffffffffffffff;
+                    if (v22 != NULL) {
+                        *(uint64_u *)v22 = 0xffffffffffffffff;
                     }
-                    v21 = v21 + 8;
-                    v22 = v22 - 1;
-                } while (v22 != 0);
+                    v22 = v22 + 8;
+                    v21 = v21 - 1;
+                } while (v21 != 0);
             }
             a1 = (struct s_14518b340_0 *)local_58;
             v23 = a1->f0x2a_8 & 0xfe;
+            v2 = v23;
             a1->f0x2a_8 = v23;
             if (v10 != -1) {
                 return v10;
             }
-            v2 = v23;
             goto L_b1;
         }
         if (v4 != NULL) {

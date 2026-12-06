@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1417b90d0.h"
 #include "unsorted/1400095e0.h"
-#include "unsorted/14014bac0.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/14079a840.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/141c02f00.h"
@@ -11,7 +11,7 @@
 void sub_1417b90d0(struct s_1417b90d0_0 *a1, struct s_1417b90d0_1 *a2)
 {
     uint32_t v1;
-    struct s_141c03350_0 *v2;
+    struct s_140aeb590_16 *v2;
 
     v1 = a2->f0x4_32;
     if (v1 == 0) {
@@ -19,7 +19,7 @@ void sub_1417b90d0(struct s_1417b90d0_0 *a1, struct s_1417b90d0_1 *a2)
         a1->f0x8_32 = 0xffffffff;
         return;
     }
-    v2 = (struct s_141c03350_0 *)sub_140aeb590(v1, 0, &g_14abc4288);
+    v2 = (struct s_140aeb590_16 *)sub_140aeb590(v1, 0, &g_14abc4288);
     a1->f0x0_64 = (uint64_t)v2;
     a1->f0x8_32 = 0xffffffff;
     if (v2 != NULL) {

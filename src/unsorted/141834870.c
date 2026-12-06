@@ -45,7 +45,7 @@ void *sub_1418348f0(uint32_t a1, uint32_t a2, int32_t a3, uint32_t a4)
         sub_14506cdc0(v1, a2, (uint32_t)a3, &local_20);
         v2 = (void *)local_20;
         if (v2 != NULL) {
-            if ((uint8_t)VCALL(v2, 0)(v2, 0xf6787c97)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0xf6787c97)   != 0) {
                 v3 = *(uint32_u *)(local_20 + (a4 != 0 ? ((uint64_t)(a4 != 1) << 2) + 132 : 128));
                 if (v3 != 0) {
                     v4 = v3;

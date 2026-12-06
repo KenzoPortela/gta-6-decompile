@@ -9,8 +9,8 @@ void sub_141ac0190(struct s_141ac0190_0 *a1)
 {
     uint32_t v1, v2, v4, v15;
     struct s_14290fdd0_0 *v3, *v5, *v7, *v8, *v17;
-    uint64_t v6, v9, v10, v13, v14, v16, v18, v21;
-    void *v11, *v12, *v19, *v20;
+    uint64_t v6, v9, v10, v13, v14, v16, v18, v19, v22;
+    void *v11, *v12, *v20, *v21;
 
     v1 = a1->f0x4_32;
     if (v1 <= 3) {
@@ -79,19 +79,20 @@ void sub_141ac0190(struct s_141ac0190_0 *a1)
         return;
     }
     v17 = (struct s_14290fdd0_0 *)a1->f0x8_64;
-    v18 = 0;
+    v18 = ((uint64_t)v1 << 4) - 64;
+    v19 = 0;
     do {
-        v19 = (void *)v17 + v18;
-        *(uint32_u *)(v19 + 68) = 0;
-        v20 = v19 + 72;
-        v21 = *(uint64_u *)v20;
-        if (v21 != 0) {
-            sub_144d9c130(v21);
+        v20 = (void *)v17 + v19;
+        *(uint32_u *)(v20 + 68) = 0;
+        v21 = v20 + 72;
+        v22 = *(uint64_u *)v21;
+        if (v22 != 0) {
+            sub_144d9c130(v22);
         }
-        *(uint32_u *)(v19 + 64) = 0;
-        *(uint64_u *)v20 = 0;
-        v18 = v18 + 16;
-    } while (((uint64_t)v1 << 4) - 64 != v18);
+        *(uint32_u *)(v20 + 64) = 0;
+        *(uint64_u *)v21 = 0;
+        v19 = v19 + 16;
+    } while (v18 != v19);
     a1->f0x4_32 = 4;
     return;
 }

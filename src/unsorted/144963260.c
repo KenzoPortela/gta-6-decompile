@@ -23,7 +23,7 @@ void sub_144963260(struct s_144963260_0 *a1, struct s_144963260_1 *a2, uint32_t 
     } else if ((int16_t)sub_1451e8ce0(local_30) < 0) {
         v2 = 26;
     } else {
-        v2 = (uint32_t)VCALL(v1, 52)(v1, a3);
+        v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 52))(v1, a3);
     }
     a1->f0x38_32 = v2;
     return;

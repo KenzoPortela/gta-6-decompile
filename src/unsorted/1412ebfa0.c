@@ -27,13 +27,13 @@ void sub_1412ebfa0(struct s_1412ebfa0_0 *a1, struct s_1412ebfa0_1 *a2)
         a2->f0x80_16 = v6;
         v7 = a1->f0xc_8;
     } else {
+        v7 = 2;
         a2->f0x80_32 = a1->f0x8_32;
         a2->f0x84_32 = a1->f0xc_32;
         __unknown("unlifted vcvtps2ph",   a1->f0x10_32,   &v8);
         a2->f0x88_16 = v8;
         __unknown("unlifted vcvtps2ph",   a1->f0x14_32,   &v9);
         a2->f0x8a_16 = v9;
-        v7 = 2;
     }
     a2->f0x8e_8 = v7;
     return;

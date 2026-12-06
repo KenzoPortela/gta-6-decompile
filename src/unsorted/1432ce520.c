@@ -11,9 +11,9 @@ uint64_t sub_1432ce520(void *a1, uint32_t a2, uint8_t a3)
 
 uint64_t sub_1432ce530(void *a1, uint32_t a2, uint8_t a3)
 {
-    void *v1;
-    uint64_t v2, v4, v6, v7, v11;
-    uint32_t v3, v5, v8, v12;
+    void *v1, *v11;
+    uint64_t v2, v4, v6, v7, v12;
+    uint32_t v3, v5, v8, v13;
     uint8_t v9, v10;
 
     v1 = a1 + 120;
@@ -33,12 +33,13 @@ uint64_t sub_1432ce530(void *a1, uint32_t a2, uint8_t a3)
     if (((v8 != a2) & v9) != 1) {
         v10 = v9;
     } else {
+        v11 = (void *)(v6 + 16);
         do {
-            v7 = (uint32_t)(((v7 << 4) + (v6 + 16) - v6) >> 4) & v5;
-            v11 = v7 << 4;
-            v12 = *(uint32_u *)(v6 + v11);
-            v10 = v12 != 0;
-        } while (v12 != 0 && v12 != a2);
+            v7 = (uint32_t)(((v7 << 4) + (uint64_t)v11 - v6) >> 4) & v5;
+            v12 = v7 << 4;
+            v13 = *(uint32_u *)(v6 + v12);
+            v10 = v13 != 0;
+        } while (v13 != 0 && v13 != a2);
     }
     if (v10 != 0) {
         v4 = *(uint64_u *)(v6 + (v7 << 4) + 8);

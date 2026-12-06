@@ -4,9 +4,9 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_144dda230_0 s_141f6a650_0
-#define s_144dda0f0_0 s_1422553a0_1
+#define s_144dda0f0_0 s_140358480_38
 #define s_144dda200_0 s_1400535c0_34
-#define s_144dda230_32 s_140003ab0_36
+#define s_144dda230_32 s_140001140_32
 #define s_1422f29d0_0 s_140003730_35
 #define s_141f6a650_0 s_1401a3360_32
 
@@ -21,7 +21,7 @@ struct class_14619c3d0;
 struct class_1461b0cb0;
 struct class_1461b0e60;
 struct s_140003730_35;
-struct s_1422553a0_1;
+struct s_140358480_38;
 struct s_1400535c0_34;
 struct s_1401a3360_32;
 

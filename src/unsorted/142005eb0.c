@@ -9,9 +9,9 @@
 void sub_142005eb0(uint64_t a1, struct s_142005eb0_1 *a2, struct s_140f5dd90_0 *a3, uint8_t a4)
 {
     struct s_140437e10_0 *v1;
-    uint8_t v2, v5;
-    void *v3, *v6, *v9, *v11;
-    uint64_t v4, v7, v8, v10;
+    uint8_t v2, v6;
+    void *v3, *v7, *v11, *v14;
+    uint64_t v4, v5, v8, v9, v10, v12, v13;
 
     v1 = (struct s_140437e10_0 *)sub_144e6e9f0(a3);
     if (a1 == 0 || a2 == NULL) {
@@ -20,40 +20,43 @@ void sub_142005eb0(uint64_t a1, struct s_142005eb0_1 *a2, struct s_140f5dd90_0 *
     v2 = a2->f0x14f_8;
     if (v2 != 0) {
         v3 = (void *)a2->f0xd0_64;
-        v4 = 0;
+        v4 = (uint32_t)v2 << 2;
+        v5 = 0;
         for (;;) {
-            sub_140437e10(v1, (uint64_t)*(uint32_u *)(v3 + v4) | 0x100000000, 0);
-            v4 = v4 + 4;
-            if ((uint32_t)v2 << 2 == v4) break;
+            sub_140437e10(v1, (uint64_t)*(uint32_u *)(v3 + v5) | 0x100000000, 0);
+            v5 = v5 + 4;
+            if (v4 == v5) break;
         }
     }
-    v5 = a2->f0x158_8;
-    if (v5 == 0) {
+    v6 = a2->f0x158_8;
+    if (v6 == 0) {
         return;
     }
-    v6 = (void *)a2->f0x118_64;
-    v7 = (uint32_t)v5 << 2;
+    v7 = (void *)a2->f0x118_64;
+    v8 = (uint32_t)v6 << 2;
     if (a4 == 0) {
-        v8 = 0;
+        v9 = v8 * 3;
+        v10 = 0;
         for (;;) {
-            v9 = v6 + v8;
-            if (*(uint8_t *)(v9 + 8) == 1) {
-                sub_140f5dd90(a3, 1, *(uint32_u *)v9);
+            v11 = v7 + v10;
+            if (*(uint8_t *)(v11 + 8) == 1) {
+                sub_140f5dd90(a3, 1, *(uint32_u *)v11);
             }
-            v8 = v8 + 12;
-            if (v7 * 3 == v8) {
+            v10 = v10 + 12;
+            if (v9 == v10) {
                 return;
             }
         }
     }
-    v10 = 0;
+    v12 = v8 * 3;
+    v13 = 0;
     for (;;) {
-        v11 = v6 + v10;
-        if (*(uint8_t *)(v11 + 8) == 1 && *(uint8_t *)(v11 + 9) == 1) {
-            sub_140f5dd90(a3, 1, *(uint32_u *)v11);
+        v14 = v7 + v13;
+        if (*(uint8_t *)(v14 + 8) == 1 && *(uint8_t *)(v14 + 9) == 1) {
+            sub_140f5dd90(a3, 1, *(uint32_u *)v14);
         }
-        v10 = v10 + 12;
-        if (v7 * 3 == v10) break;
+        v13 = v13 + 12;
+        if (v12 == v13) break;
     }
     return;
 }

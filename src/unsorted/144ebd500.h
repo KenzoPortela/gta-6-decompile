@@ -26,7 +26,7 @@ struct s_14017f9f0_0;
 #define s_144ebd560_0 class_1466d0d20
 struct class_1466d0d20;
 
-void sub_144ebd500(struct s_144ebd560_0 *a1, struct s_140673090_2 *a2, uint128_t a3, uint8_t a4);
+uint64_t sub_144ebd500(struct s_144ebd560_0 *a1, struct s_140673090_2 *a2, uint128_t a3, uint8_t a4);
 uint64_t sub_144ebd530(struct s_144ebd530_0 *a1, uint32_t a2);
 int32_t sub_144ebd560(struct s_144ebd560_0 *a1, struct s_140673090_2 *a2, uint128_t a3);
 

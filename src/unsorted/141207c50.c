@@ -24,6 +24,6 @@ void *sub_141207c50(uint32_t a1, struct s_141207c50_1 *a2)
     if (v2 == NULL) {
         return NULL;
     }
-    v3 = (uint8_t)VCALL(v2, 0)(v2, 5)   != 0 ? v2 : NULL;
+    v3 = ((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 5)   != 0 ? v2 : NULL;
     return v3;
 }

@@ -5,14 +5,14 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_142dc6990_1 s_1400b2bd0_32
 #define s_142dc7910_1 s_1400b2bd0_32
-#define s_142dc6990_32 s_140a48150_34
-#define s_142dc7910_32 s_140a48150_34
+#define s_142dc6990_32 s_1401d85a0_36
+#define s_142dc7910_32 s_1401d85a0_36
 #define s_142dc7010_0 s_142dc6990_0
 #define s_142dc71f0_0 s_142dc6990_0
 #define s_142dc73d0_0 s_142dc6990_0
 #define s_142dc75b0_0 s_142dc6990_0
 #define s_142dc7910_0 s_142dc6990_0
-#define s_142dc6990_34 s_140003ab0_36
+#define s_142dc6990_34 s_140001140_32
 #define s_142dc6990_38 s_1400095e0_32
 #define s_142dc6990_42 s_1400095e0_32
 #define s_142dc6990_46 s_1400095e0_32
@@ -24,7 +24,7 @@ extern "C" {
 #define s_142dc73d0_32 s_142dc7010_32
 #define s_142dc75b0_1 s_1405a6a00_1
 #define s_142dc75b0_32 s_142dc7010_32
-#define s_142dc7910_34 s_140003ab0_36
+#define s_142dc7910_34 s_140001140_32
 #define s_142dc7910_38 s_1400095e0_32
 #define s_142dc7910_42 s_1400095e0_32
 #define s_142dc7910_46 s_1400095e0_32

@@ -14,13 +14,21 @@ extern "C" {
 #define s_1409b26c0_2 s_140303700_1
 
 struct s_1409b24e0_0 {
-    uint64_t f0x0_64;
-    uint8_t _pad_0x8[8];
-    uint32_t f0x10_32;
-    uint32_t f0x14_32;
-    uint64_t f0x18_64;
-    uint64_t f0x20_64;
-    uint32_t f0x28_32;
+    union {
+        struct __attribute__((packed)) {
+            uint64_t f0x0_64;
+            uint8_t _pad_0x8[8];
+            uint32_t f0x10_32;
+            uint32_t f0x14_32;
+            uint64_t f0x18_64;
+            uint64_t f0x20_64;
+            uint32_t f0x28_32;
+        };
+        struct __attribute__((packed)) {
+            uint8_t _pad1_0x0[16];
+            uint64_t f0x10_64;
+        };
+    };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1409b24e0_0) == 44, "");
 

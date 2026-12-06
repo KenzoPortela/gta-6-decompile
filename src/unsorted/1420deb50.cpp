@@ -9,12 +9,14 @@ int8_t class_14661df50::vf4(struct s_14004dc20_0 *a2)
 {
     void *v1;
     uint64_t v2;
+    uint8_t v3;
 
-    v1 = (void *)sub_140c24aa0(((struct s_1400016d0_33 *)(sub_144e6ea00(a2, this->f0x10_32))));
+    v1 = (void *)sub_140c24aa0(sub_144e6ea00(a2, this->f0x10_32));
     if (v1 != NULL) {
         v2 = VCALL(v1, 57)(v1);
+        v3 = 1;
         if ((uint8_t)v2 != 0) {
-            return 1;
+            return v3;
         }
     }
     return 0;

@@ -37,7 +37,7 @@ void sub_143c28b90(struct s_143c28b90_0 *a1)
     if (v4 != 2) {
         v5 = (struct s_143c28b90_33 *)sub_140fe30c0(v3->f0x9c_32);
         if (v5 != NULL) {
-            ((uint64_t (*)(FD_ANYARGS))sub_1402ba570)(v3,   &v6);
+            sub_1402ba570(v3,   &v6);
             sub_1440b5c80(v5->f0x10_64, v6); return;
         }
     }

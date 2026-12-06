@@ -15,14 +15,14 @@
 int8_t sub_1454f6500(struct s_1454f6500_0 *a1, uint64_t a2, int32_t a3)
 {
     uint32_t v1, v2, v3, v4, v5, v6, v9, v10, v13, v14, v15, v16, v18, v19, v20, v21, v22, v24, v25, v28,
-        v29, v30, v31, v33, v35, v36, v37, v39, v42, v44, v45, v48, v49, v50, v51, v55, v56, v58;
-    void *v7, *v11, *v26, *v34, *v40, *v46;
+        v29, v30, v31, v33, v35, v36, v37, v39, v42, v44, v45, v48, v50, v51, v52, v57, v58, v60;
+    void *v7, *v11, *v26, *v34, *v40, *v46, *v49, *v54;
     uint128_t v8, v12, v23, v27, v43, v47;
     struct s_1454f6500_33 *v17;
     struct s_1454f6500_35 *v32;
-    uint64_t v38, v52, v53, v57;
+    uint64_t v38, v53, v55, v59;
     struct s_1454f6500_36 *v41;
-    struct s_140047dc0_0 *v54;
+    struct s_140047dc0_0 *v56;
     uint32_t local_5c;
     uint64_t local_58;
     uint64_t local_50;
@@ -137,30 +137,32 @@ break_b11:
                             v47 = *(uint128_t *)v46;
                             v48 = movemask8x16(v_eq8x16(v47, v_shuffle8x16(v43, v43, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
                             if (v48 != 0) {
-                                v49 = (uint16_t)v48;
+                                v49 = v46 + 16;
+                                v50 = (uint16_t)v48;
                                 do {
-                                    v50 = ctz32(v49);
-                                    if (*(uint32_u *)(v46 + 16 + v50 * 80) != v42) goto continue_1454f67be;
-                                    v51 = (v45 << 4) | v50;
-                                    if (v51 == -1) goto break_b33;
-                                    v52 = (v51 != -1 ? (v50 & 0xf) * 80 + ((uint64_t)(v51 >> 4) * 1296 + (uint64_t)v40) + 16 : 0) + 16;
-                                    if (*(uint32_u *)v52 == 0) goto break_b33;
-                                    v53 = 0;
+                                    v51 = ctz32(v50);
+                                    if (*(uint32_u *)(v49 + v51 * 80) != v42) goto continue_1454f67be;
+                                    v52 = (v45 << 4) | v51;
+                                    v53 = v52 != -1 ? (v51 & 0xf) * 80 + ((uint64_t)(v52 >> 4) * 1296 + (uint64_t)v40) + 16 : 0;
+                                    if (v52 == -1) goto break_b33;
+                                    v54 = (void *)(v53 + 16);
+                                    if (*(uint32_u *)v54 == 0) goto break_b33;
+                                    v55 = 0;
                                     do {
-                                        v54 = *(ptr_u *)(local_50 + (v53 << 3));
-                                        if (v54 == NULL) goto continue_1454f68b5;
-                                        sub_14002cac0(v54, &local_48, *(uint32_u *)v52);
+                                        v56 = *(ptr_u *)(local_50 + (v55 << 3));
+                                        if (v56 == NULL) goto continue_b45;
+                                        sub_14002cac0(v56, &local_48, *(uint32_u *)v54);
                                         if (local_48 != 0) {
                                             return 1;
                                         }
-                                    continue_1454f68b5:
-                                        v53 = v53 + 1;
-                                    } while (local_58 != v53);
+                                    continue_b45:
+                                        v55 = v55 + 1;
+                                    } while (local_58 != v55);
                                     goto break_b33;
                                 continue_1454f67be:
-                                    v55 = (v49 - 1) & v49;
-                                    v49 = v55;
-                                } while (v49 != 0);
+                                    v57 = (v50 - 1) & v50;
+                                    v50 = v57;
+                                } while (v50 != 0);
                             }
                             if (movemask8x16(v_select8x16(v47, v_neg8x16(v47), v47) & v_ne8x16(v47, 0)) != 0) break;
                             v44 = v45 + 1;
@@ -168,28 +170,28 @@ break_b11:
                     }
                 break_b33:
                     if (v36 == v35) {
-                        v56 = v35;
+                        v58 = v35;
                         goto continue_b38;
                     }
-                    v56 = v36 + 1;
+                    v58 = v36 + 1;
                     for (;;) {
-                        if (v56 >= v35) {
-                            if (v56 == v35) {
-                                v56 = v35;
+                        if (v58 >= v35) {
+                            if (v58 == v35) {
+                                v58 = v35;
                                 break;
                             }
-                        } else if (!sub_overflow_s8(0, *(uint8_t *)(v34 + (uint64_t)(v56 >> 4) * 592 + (v56 & 0xf)))) break;
-                        v56 = v56 + 1;
+                        } else if (!sub_overflow_s8(0, *(uint8_t *)(v34 + (uint64_t)(v58 >> 4) * 592 + (v58 & 0xf)))) break;
+                        v58 = v58 + 1;
                     }
                 continue_b38:
-                    v57 = (uint64_t)(v56 >> 4) * 592 + (uint64_t)v34 + (uint64_t)(v56 & 0xf) * 36;
-                    v41 = (struct s_1454f6500_36 *)(v57 + 16);
-                    v36 = v56;
-                } while (v57 != (uint64_t)(v17->f0x8_32 & 0xfffffff) * 592 + v17->f0x10_64);
+                    v59 = (uint64_t)(v58 >> 4) * 592 + (uint64_t)v34 + (uint64_t)(v58 & 0xf) * 36;
+                    v41 = (struct s_1454f6500_36 *)(v59 + 16);
+                    v36 = v58;
+                } while (v59 != (uint64_t)(v17->f0x8_32 & 0xfffffff) * 592 + v17->f0x10_64);
                 return 0;
             continue_1454f666f:
-                v58 = (v29 - 1) & v29;
-                v29 = v58;
+                v60 = (v29 - 1) & v29;
+                v29 = v60;
             } while (v29 != 0);
         }
         if (movemask8x16(v_select8x16(v27, v_neg8x16(v27), v27) & v_ne8x16(v27, 0)) != 0) break;

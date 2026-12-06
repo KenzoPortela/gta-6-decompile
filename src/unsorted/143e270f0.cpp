@@ -5,7 +5,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f97130.h"
 
-void class_146559a30::vf3()
+struct class_146559a30 *class_146559a30::vf3()
 {
     struct class_146559a30 *v1;
     uint16_t v2, v7;
@@ -14,9 +14,9 @@ void class_146559a30::vf3()
 
     v1 = (struct class_146559a30 *)sub_144f97130(56);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    v1->vt = ((struct class_146559a30_vtbl *)((void *)&g_146559a30));
+    v1->vt = (void *)&g_146559a30;
     v1->f0x8_32 = this->f0x8_32;
     v1->f0x10_64 = 0;
     v1->f0x18_32 = 0;
@@ -30,7 +30,7 @@ void class_146559a30::vf3()
         v5 = (void *)this->f0x10_64;
         v6 = 0;
         do {
-            *(uint32_u *)(v4 + v6) = *(uint32_u *)(((char *)(v5)) + v6);
+            *(uint32_u *)(v4 + v6) = *(uint32_u *)(v5 + v6);
             v6 = v6 + 4;
         } while (v3 != v6);
     }
@@ -47,9 +47,9 @@ void class_146559a30::vf3()
         v10 = (void *)this->f0x28_64;
         v11 = 0;
         do {
-            *(uint32_u *)(v9 + v11) = *(uint32_u *)(((char *)(v10)) + v11);
+            *(uint32_u *)(v9 + v11) = *(uint32_u *)(v10 + v11);
             v11 = v11 + 4;
         } while (v8 != v11);
     }
-    return;
+    return v1;
 }

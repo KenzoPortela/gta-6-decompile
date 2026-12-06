@@ -45,7 +45,7 @@ int32_t sub_142084190(struct s_142084190_0 *a1)
     v4 = v3->f0x30_8;
     if (v4 != 3) {
         if (v4 == 2) {
-            if ((uint8_t)VCALL(v3, 144)(v3, 1)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 144))(v3, 1)   == 0) {
                 rdi = 0;
                 return rdi;
             }

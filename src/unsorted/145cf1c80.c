@@ -9,11 +9,11 @@
 
 void sub_145cf1c80(struct s_145cf1c80_0 *a1, uint32_t a2)
 {
-    uint64_t v1, v4, v5, v10;
-    uint32_t v2;
+    uint64_t v1, v4, v5, v12;
+    uint32_t v2, v9, v11;
     void *v3, *v6, *v7;
     struct s_145cf1c80_32 *v8;
-    struct s_145cf1c80_33 *v9;
+    struct s_145cf1c80_33 *v10;
 
     v1 = sub_144d9c140(8, (uint64_t)a2 << 4);
     v2 = a1->f0x4_32;
@@ -28,10 +28,10 @@ void sub_145cf1c80(struct s_145cf1c80_0 *a1, uint32_t a2)
             v8 = *(ptr_u *)v7;
             *(ptr_u *)v6 = v8;
             if (v8 != NULL) {
-                v8->f0x10_32 = v8->f0x10_32 + 1;
-                v9 = (struct s_145cf1c80_33 *)v8->f0x18_64;
-                if (v9 != NULL) {
-                    v9->f0x10_32 = v9->f0x10_32 + 1;
+                v9 = atomic_add32((uint64_t)&v8->f0x10_32, 1);
+                v10 = (struct s_145cf1c80_33 *)v8->f0x18_64;
+                if (v10 != NULL) {
+                    v11 = atomic_add32((uint64_t)&v10->f0x10_32, 1);
                 }
             }
             *(uint64_u *)(v6 + 8) = *(uint64_u *)(v7 + 8);
@@ -44,9 +44,9 @@ void sub_145cf1c80(struct s_145cf1c80_0 *a1, uint32_t a2)
             v4 = v4 - 16;
         } while (v4 != 0);
     }
-    v10 = a1->f0x8_64;
-    if (v10 != 0) {
-        sub_144d9c130(v10);
+    v12 = a1->f0x8_64;
+    if (v12 != 0) {
+        sub_144d9c130(v12);
     }
     a1->f0x8_64 = v1;
     a1->f0x0_32 = a2;

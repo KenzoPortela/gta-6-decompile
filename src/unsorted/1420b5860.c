@@ -4,12 +4,11 @@
 #include "unsorted/14111ba00.h"
 #include "unsorted/144d9a260.h"
 
-int8_t sub_1420b5860(struct s_1420b5860_0 *a1, struct s_1420b5860_1 *a2)
+void sub_1420b5860(struct s_1420b5860_0 *a1, struct s_1420b5860_1 *a2)
 {
     uint32_t v1;
     void *v2;
     uint64_t v3, v4, v5;
-    uint8_t v6;
 
     a1->f0x0_64 = a2->f0x0_64;
     if ((void *)a2 != a1) {
@@ -39,7 +38,6 @@ int8_t sub_1420b5860(struct s_1420b5860_0 *a1, struct s_1420b5860_1 *a2)
     *(uint128_t *)((void *)a1 + 32) = *(uint128_t *)((void *)a2 + 32);
     a1->f0x30_64 = a2->f0x30_64;
     a1->f0x38_8 = a2->f0x38_8;
-    v6 = a2->f0x39_8;
-    a1->f0x39_8 = v6;
-    return v6;
+    a1->f0x39_8 = a2->f0x39_8;
+    return;
 }

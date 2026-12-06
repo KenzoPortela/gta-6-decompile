@@ -20,7 +20,7 @@ void class_146683090::vf4()
         v1->f0xe8_32 = 0;
         sub_145bb6960(*(uint32_u *)(this->f0x10_64 + 244), 1, *(uint32_u *)(this->f0x8_64 + 16));
     } else {
-        sub_141acefe0(((struct class_146683730 *)(&g_14a9ecd60)), v1);
+        sub_141acefe0(&g_14a9ecd60, v1);
     }
     this->f0x10_64 = 0;
     return;

@@ -4,10 +4,13 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140cfeed0.h"
 
-void sub_1446a7920(struct s_140d00420_0 *a1, uint64_t a2, struct s_1446a7920_2 *a3)
+uint64_t sub_1446a7920(struct s_140d00420_0 *a1, uint8_t a2, struct s_1446a7920_2 *a3)
 {
-    if ((a3->f0xe8_32 & 0x380000) != 0x180000) {
-        sub_140d00420(a1, __noarg, a3); return;
+    uint32_t v1;
+
+    v1 = a3->f0xe8_32 & 0x380000;
+    if (v1 != 0x180000) {
+        return sub_140d00420(a1, a2, a3);
     }
-    return;
+    return v1;
 }

@@ -7,7 +7,7 @@
 void *sub_1451fa680(struct s_1451fa680_0 *a1)
 {
     uint32_t v1;
-    void *v2;
+    struct class_14663bde0 *v2;
 
     v1 = a1->f0x0_32 & 3;
     if (v1 == 0) {
@@ -20,5 +20,5 @@ void *sub_1451fa680(struct s_1451fa680_0 *a1)
         return NULL;
     }
     v2 = *(ptr_u *)&g_14abcc310;
-    return VCALL(v2, 15)(v2, a1);
+    return v2->vt->vf15__purecall(v2, a1);
 }

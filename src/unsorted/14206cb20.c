@@ -44,6 +44,6 @@ void sub_14206cb20(void *a1)
     v8 = *(ptr_u *)&g_14ab54e48;
     *(uint16_u *)&g_14ab54e50 = v7 + 1;
     *(uint16_u *)(v8 + ((uint64_t)(uint16_t)v7 << 1)) = v2;
-    sub_140522430(&g_14ab54e20);
+    sub_140522430(&g_14ab54e20, __noarg);
     return;
 }

@@ -6,7 +6,7 @@
 #include "unsorted/144df2420.h"
 #include "unsorted/144e46aa0.h"
 
-void class_1465ea650__vf17(struct class_1465ea650 *self, void *a2)
+void *class_1465ea650__vf17(struct class_1465ea650 *self, void *a2)
 {
     struct s_144e46a40_32 *v1;
     uint64_t v2;
@@ -22,5 +22,5 @@ void class_1465ea650__vf17(struct class_1465ea650 *self, void *a2)
     }
     local_28 = local_38;
     sub_144df3830(self->f0x20_64, a2, &local_28);
-    return;
+    return a2;
 }

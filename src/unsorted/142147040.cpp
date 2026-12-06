@@ -4,19 +4,21 @@
 #include "unsorted/1417b83b0.h"
 #include "unsorted/14193f2e0.h"
 
-void class_146718720::vf45()
+int32_t class_146718720::vf45()
 {
     uint32_t v1;
     void *v2;
+    uint64_t v3;
 
     v1 = this->f0xac_32;
     if (v1 != 0) {
         sub_14193f370(v1);
         this->f0xac_32 = 0;
     }
-    v2 = ((char *)((void *)this)) + 152;
-    if ((uint8_t)sub_1417b8410(v2) != 0) {
-        sub_14193f330(v2); return;
+    v2 = (void *)this + 152;
+    v3 = sub_1417b8410(v2);
+    if ((uint8_t)v3 != 0) {
+        return sub_14193f330(v2);
     }
-    return;
+    return v3;
 }

@@ -61,7 +61,7 @@ struct s_141ac8f10_0;
 extern const uint8_t g_1461d7230[];
 extern uint64_t g_149ce1080;
 
-void sub_141ac8f10(struct s_141ac8f10_0 *a1);
+uint64_t sub_141ac8f10(struct s_141ac8f10_0 *a1);
 
 #ifdef __cplusplus
 }

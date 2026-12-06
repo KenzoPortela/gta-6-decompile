@@ -6,10 +6,10 @@
 
 void *sub_141f81e50(struct s_141f81e50_0 *a1, uint32_t a2)
 {
-    void *v1, *v3, *v4, *v7, *v11, *v12, *v13, *v20;
-    int64_t v2, v10, v18;
-    uint64_t v5, v8, v14, v15, v19, v21;
-    uint32_t v6, v22;
+    void *v1, *v3, *v4, *v7, *v11, *v12, *v13, *v18, *v21;
+    int64_t v2, v10, v19;
+    uint64_t v5, v8, v14, v15, v20, v22;
+    uint32_t v6, v23;
     int32_t v9, v17;
     struct s_141f81e50_32 *v16;
     uint64_t local_50;
@@ -24,7 +24,7 @@ void *sub_141f81e50(struct s_141f81e50_0 *a1, uint32_t a2)
         v3 = v1 + (v2 << 3);
         v4 = *(ptr_u *)v3;
         if (v4 == NULL) goto continue_b4;
-        if ((uint32_t)VCALL(v4, 8)(v4)   != 8) goto continue_b4;
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 8))(v4)   != 8) goto continue_b4;
         v5 = a1->f0x90_64 + (v2 << 4);
         v6 = *(uint32_u *)(v5 + 4);
         if (v6 == 0) goto continue_b4;
@@ -46,7 +46,7 @@ void *sub_141f81e50(struct s_141f81e50_0 *a1, uint32_t a2)
                 v11 = v1 + (v10 << 3);
                 v12 = *(ptr_u *)v11;
                 if (v12 == NULL) goto continue_b9;
-                if ((uint32_t)VCALL(v12, 8)(v12)   != 9) goto continue_b9;
+                if (((uint32_t (*)(FD_ANYARGS))VCALL(v12, 8))(v12)   != 9) goto continue_b9;
                 v13 = (void *)a1->f0x90_64;
                 v14 = v10 << 4;
                 local_48 = v14;
@@ -59,25 +59,26 @@ void *sub_141f81e50(struct s_141f81e50_0 *a1, uint32_t a2)
                     if (v16 == NULL) goto continue_b26;
                     v17 = v16->f0x78_32;
                     if (v17 < 1) goto continue_b26;
-                    v18 = 0;
-                    v19 = (uint32_t)v17;
+                    v18 = (void *)v16 + 64;
+                    v19 = 0;
+                    v20 = (uint32_t)v17;
                     do {
-                        v3 = (void *)v16 + 64 + (v18 << 3);
-                        v20 = *(ptr_u *)v3;
-                        if (v20 == NULL) goto continue_b24;
-                        v21 = VCALL(v20, 8)(v20, v19);
-                        v22 = v16->f0x78_32;
-                        if ((uint32_t)v21 != 8) {
-                            v19 = v22;
+                        v3 = v18 + (v19 << 3);
+                        v21 = *(ptr_u *)v3;
+                        if (v21 == NULL) goto continue_b24;
+                        v22 = VCALL(v21, 8)(v21, v20);
+                        v23 = v16->f0x78_32;
+                        if ((uint32_t)v22 != 8) {
+                            v20 = v23;
                             goto continue_b24;
                         }
-                        if (v22 <= (uint32_t)v18) {
+                        if (v23 <= (uint32_t)v19) {
                             return NULL;
                         }
                         return *(ptr_u *)v3;
                     continue_b24:
-                        v18 = v18 + 1;
-                    } while (v18 < (int32_t)v19);
+                        v19 = v19 + 1;
+                    } while (v19 < (int32_t)v20);
                     v13 = (void *)a1->f0x90_64;
                 continue_b26:
                     v15 = v15 + 1;

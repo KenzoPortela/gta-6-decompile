@@ -121,9 +121,9 @@ extern const uint8_t g_14636fe80[];
 
 void sub_1416577f0(struct class_1465cfb50 *a1);
 void sub_141657880(struct class_1465cfb50 *a1);
-void sub_141657920(uint64_t a1, struct s_141657920_1 *a2);
-void sub_141657930(uint32_t a1);
-void sub_141657970(uint64_t a1, struct s_141657970_1 *a2);
+uint64_t sub_141657920(uint64_t a1, struct s_141657920_1 *a2);
+uint64_t sub_141657930(uint32_t a1);
+uint64_t sub_141657970(uint64_t a1, struct s_141657970_1 *a2);
 void sub_1416579a0(struct class_1465cf8b0 *a1);
 void sub_141657aa0(struct class_1465cfb50 *a1);
 void sub_141657be0(uint64_t a1, struct s_141657be0_1 *a2);

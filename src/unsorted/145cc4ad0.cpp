@@ -17,7 +17,7 @@ int32_t class_1462a72d0::vf86(struct s_145cc4ad0_1 *a2)
     uint32_t v3;
     struct s_145cc4ad0_33 *v4;
 
-    v1 = (struct s_145cc4ad0_32 *)sub_145245780(((struct class_14626b050 *)(this)));
+    v1 = (struct s_145cc4ad0_32 *)sub_145245780(this);
     if (v1 != NULL) {
         v2 = sub_144ef6280(v1->f0x9c_32);
         if (v2 != 0) {
@@ -35,7 +35,7 @@ int32_t class_1462a72d0::vf86(struct s_145cc4ad0_1 *a2)
         if ((uint8_t)sub_144ead9e0(*(uint32_u *)(a2->f0x20_64 + 612)) == 0) {
             return 332;
         }
-        return sub_145245880(((struct class_14620b310 *)(this)));
+        return sub_145245880(this);
     }
     return 531;
 }

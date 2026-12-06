@@ -2,12 +2,12 @@
 #include "imports.h"
 #include "unsorted/14405dbc0.h"
 
-void sub_14405dbc0(void *a1, struct s_14405dbc0_1 *a2, uint64_t a3)
+uint64_t sub_14405dbc0(void *a1, struct s_14405dbc0_1 *a2, uint64_t a3)
 {
     int8_t v1;
     struct s_14405dbc0_1 *v2;
 
     v1 = a2->f0xf_8;
     v2 = (struct s_14405dbc0_1 *)a2->f0x0_64;
-    VCALL(a1, 37)(a1, a2, v1 != -128 ? (v2 == NULL ? (uint64_t)v2 : (v1 < 0 ? (uint64_t)a2 : (uint64_t)v2)) : 0, a3); return;
+    return VCALL(a1, 37)(a1, a2, v1 != -128 ? (v2 == NULL ? (uint64_t)v2 : (v1 < 0 ? (uint64_t)a2 : (uint64_t)v2)) : 0, a3);
 }

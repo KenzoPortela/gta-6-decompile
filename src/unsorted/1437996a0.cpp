@@ -16,7 +16,7 @@ int32_t class_14650bdb0::vf5(struct s_140086830_43 *a2)
 
     v1 = (void *)a2->f0x0_64;
     v2 = a2->f0x8_8;
-    v3 = ((uint64_t)(sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)v1)), v2)));
+    v3 = sub_140a22d30(*(uint64_u *)v1, v2);
     v4 = (rsi & 0xffffffffffffff00) | 1;
     if (v3 == 0) {
         return v4;

@@ -13,46 +13,47 @@
 #include "unsorted/1452dfd90.h"
 #include "unsorted/145a8d770.h"
 
-void class_1465faed0::vf2()
+int8_t class_1465faed0::vf2()
 {
-    uint64_t v1;
-    void *v2;
-    struct s_1452dfd90_0 *v3;
+    void *v1, *v3;
+    uint64_t v2, v5;
+    struct s_1452dfd90_0 *v4;
     uint64_t local_40;
 
     ((struct class_1465fb480 *)((struct class_1465fb480 *)this))->vf2();
-    sub_14132ad80(((struct s_14132ad80_0 *)(((char *)((void *)this)) + 0x29a0)), 0x4fb27367);
-    sub_1451fcd00(((struct s_1407e85d0_32 *)(this->f0x29a0_64)), this->f0x29ac_32, ((struct s_140196350_32 *)(&local_40)), 0x725fe7b1);
+    sub_14132ad80((void *)this + 0x29a0, 0x4fb27367);
+    sub_1451fcd00(this->f0x29a0_64, this->f0x29ac_32, &local_40, 0x725fe7b1);
     this->f0x29b8_64 = local_40;
-    sub_1451fcd00(((struct s_1407e85d0_32 *)(this->f0x29a0_64)), this->f0x29ac_32, ((struct s_140196350_32 *)(&local_40)), 0xe6b654d6);
+    sub_1451fcd00(this->f0x29a0_64, this->f0x29ac_32, &local_40, 0xe6b654d6);
+    v1 = (void *)this + 9728;
     this->f0x29c0_64 = local_40;
-    v1 = 0;
+    v2 = 0;
     do {
-        v2 = ((char *)((void *)this)) + 9728 + v1;
-        *(uint128_t *)(((char *)(v2)) - 8896) = 0;
-        *(uint16_u *)(((char *)(v2)) - 8880) = 0xffff;
-        *(uint128_t *)(((char *)(v2)) - 16) = 0;
-        if (*(uint64_u *)v2 == 0) goto continue_b2;
-        sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));
-        v3 = ((struct s_1400016d0_33 *)(*(ptr_u *)v2));
-        if (v3 != NULL) {
-            sub_1452dfd90(v3, v2);
+        v3 = v1 + v2;
+        *(uint128_t *)(v3 - 8896) = 0;
+        *(uint16_u *)(v3 - 8880) = 0xffff;
+        *(uint128_t *)(v3 - 16) = 0;
+        if (*(uint64_u *)v3 == 0) goto continue_b2;
+        sub_140004b40(&g_14abbf350);
+        v4 = *(ptr_u *)v3;
+        if (v4 != NULL) {
+            sub_1452dfd90(v4, v3);
         }
-        *(uint64_u *)v2 = 0;
-        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14abbf350)));
+        *(uint64_u *)v3 = 0;
+        sub_144d9dab0(&g_14abbf350);
     continue_b2:
-        v1 = v1 + 48;
-    } while (v1 != 960);
-    sub_145a8d770(((struct s_145a8d770_0 *)(((char *)((void *)this)) + 1776)));
-    sub_145a8d770(((struct s_145a8d770_0 *)(((char *)((void *)this)) + 2464)));
-    sub_145a8d770(((struct s_145a8d770_0 *)(((char *)((void *)this)) + 3152)));
-    sub_145a8d770(((struct s_145a8d770_0 *)(((char *)((void *)this)) + 3840)));
-    sub_145a8d770(((struct s_145a8d770_0 *)(((char *)((void *)this)) + 4528)));
-    sub_145a8d770(((struct s_145a8d770_0 *)(((char *)((void *)this)) + 5216)));
-    sub_145a8d770(((struct s_145a8d770_0 *)(((char *)((void *)this)) + 5904)));
-    sub_145a8d770(((struct s_145a8d770_0 *)(((char *)((void *)this)) + 6592)));
-    sub_145a8d770(((struct s_145a8d770_0 *)(((char *)((void *)this)) + 7280)));
-    sub_145a8d770(((struct s_145a8d770_0 *)(((char *)((void *)this)) + 7968)));
+        v2 = v2 + 48;
+    } while (v2 != 960);
+    sub_145a8d770((void *)this + 1776);
+    sub_145a8d770((void *)this + 2464);
+    sub_145a8d770((void *)this + 3152);
+    sub_145a8d770((void *)this + 3840);
+    sub_145a8d770((void *)this + 4528);
+    sub_145a8d770((void *)this + 5216);
+    sub_145a8d770((void *)this + 5904);
+    sub_145a8d770((void *)this + 6592);
+    sub_145a8d770((void *)this + 7280);
+    sub_145a8d770((void *)this + 7968);
     this->f0xe8_64 = 0;
     this->f0xf0_32 = 0;
     this->f0xf8_32 = 0;
@@ -95,10 +96,10 @@ void class_1465faed0::vf2()
     this->f0x1d4_16 = 0;
     this->f0x29ec_64 = 0;
     this->f0x29f4_32 = 0;
-    sub_145271bd0(((struct s_140004c80_0 *)(((char *)((void *)this)) + 0x29f8)), 0x9835db9b);
-    sub_145271bd0(((struct s_140004c80_0 *)(((char *)((void *)this)) + 0x2a30)), 0x19dae2fc);
-    sub_145271bd0(((struct s_140004c80_0 *)(((char *)((void *)this)) + 0x2a68)), 0x8c537a94);
+    sub_145271bd0((void *)this + 0x29f8, 0x9835db9b);
+    sub_145271bd0((void *)this + 0x2a30, 0x19dae2fc);
+    v5 = sub_145271bd0((void *)this + 0x2a68, 0x8c537a94);
     this->f0x320_32 = 0;
     this->f0x25d0_32 = 0;
-    return;
+    return v5;
 }

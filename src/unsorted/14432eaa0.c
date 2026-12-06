@@ -41,7 +41,7 @@ void sub_14432eaa0(uint32_t a1, struct s_14432eaa0_1 *a2, struct s_144e6e530_1 *
             return;
         }
     }
-    v4 = (uint32_t)VCALL(v2, 2)(v2, __noarg, a1);
+    v4 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 2))(v2, __noarg, a1);
     if (v4 != 0xa287799e) {
         if (v4 == 0xe3199c86) {
             v5 = v2->f0x10_16;

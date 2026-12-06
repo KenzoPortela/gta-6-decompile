@@ -8,8 +8,9 @@
 void *sub_14458c5b0(void *a1, int64_t a2)
 {
     struct s_14458c5b0_33 *v1;
-    void *v2, *v4;
+    void *v2;
     uint32_t v3;
+    struct class_14663bde0 *v4;
     uint8_t local_58[72];
 
     sub_140eaf300(a1, local_58, a2);
@@ -27,7 +28,7 @@ void *sub_14458c5b0(void *a1, int64_t a2)
         if (v3 == 1) {
             sub_140eaf320(v1);
             v4 = *(ptr_u *)&g_14abcc310;
-            VCALL(v4, 12)(v4, v1);
+            v4->vt->vf12__purecall(v4, v1);
         }
     }
     return v2;

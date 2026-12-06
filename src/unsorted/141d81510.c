@@ -40,7 +40,7 @@ void sub_141d81510(void)
         v3 = *(ptr_u *)&g_1480028e8;
         if (v3 != NULL) {
             sub_145376d50(v3);
-            sub_144d9c130(v3);
+            sub_144d9c130(v3, 8);
         }
         *(uint64_u *)&g_1480028e8 = 0;
         *(uint8_t *)&g_1480028f0 = 1;

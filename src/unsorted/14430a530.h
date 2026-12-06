@@ -11,7 +11,7 @@ extern "C" {
 
 struct s_14001b020_1;
 
-void sub_14430a530(void);
+struct s_14430a570_0 *sub_14430a530(void);
 void sub_14430a560(uint64_t a1, struct s_14430a570_0 *a2);
 struct s_14430a570_0 *sub_14430a570(struct s_14430a570_0 *a1);
 

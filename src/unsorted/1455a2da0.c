@@ -8,7 +8,7 @@
 void sub_1455a2da0(struct s_1455a2da0_0 *a1, uint64_t a2)
 {
     uint8_t v1, v2;
-    struct s_1455a2da0_32 *v3;
+    struct s_1455a2da0_32 *v3, *v6;
     struct s_1404e1970_0 *v4;
     uint32_t v5;
 
@@ -28,7 +28,8 @@ void sub_1455a2da0(struct s_1455a2da0_0 *a1, uint64_t a2)
             a1->f0x54_8 = (a1->f0x54_8 & 0xfb) | ((uint8_t)a2 << 2);
             return;
         }
-        sub_1404e19d0(a1->f0x40_64, a1->f0x38_64);
+        v6 = (struct s_1455a2da0_32 *)a1->f0x40_64;
+        sub_1404e19d0(v6, a1->f0x38_64);
         v5 = a2;
     }
     a2 = v5;

@@ -82,9 +82,11 @@ int32_t sub_142d36e30(struct s_1400016d0_33 *a2, struct s_140004ce0_1 *a3); int3
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146369e50) == 88, "");
 
+struct class_146369e50;
+
 extern const uint8_t g_146369e50[];
 
-void sub_142d36840(void);
+struct class_146369e50 *sub_142d36840(void);
 
 #ifdef __cplusplus
 }

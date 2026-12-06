@@ -17,12 +17,12 @@ struct class_1463eeba0 *class_1463eeba0::ctor(void *a2)
     uint32_t local_24;
 
     this->f0x8_8 = 0;
-    this->vt = ((struct class_1463eeba0_vtbl *)((void *)&g_1463eeba0));
+    this->vt = (void *)&g_1463eeba0;
     this->f0x10_8 = 0;
     if (a2 == NULL) {
         return this;
     }
-    v1 = ((struct class_1463a0480 *)(*(ptr_u *)&g_149dc62b8));
+    v1 = *(ptr_u *)&g_149dc62b8;
     VCALL(a2, 2)(a2, &local_28, &g_1463eeba0);
     v2 = local_28;
     v3 = (void *)sub_141228130(v1, 0xe6f09714);
@@ -32,7 +32,7 @@ struct class_1463eeba0 *class_1463eeba0::ctor(void *a2)
         }
     }
     this->f0x8_8 = 1;
-    v4 = ((struct class_1463a0480 *)(*(ptr_u *)&g_149dc62b8));
+    v4 = *(ptr_u *)&g_149dc62b8;
     VCALL(a2, 2)(a2, &local_24);
     v5 = local_24;
     v6 = (void *)sub_141228130(v4, 0x3bc8bcb8);

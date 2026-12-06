@@ -30,7 +30,7 @@ int32_t sub_140135de0(struct s_140c96470_0 *a1, uint32_t a2)
     v3 = (struct s_140135de0_34 *)v2->f0x48_64;
     if (v3 != NULL) {
         if (((uint32_t)28 >> (v3->f0x30_32 & 0x1f)) & 1) {
-            sub_1451986d0(v2, &local_30);
+            ((uint64_t (*)(FD_ANYARGS))sub_1451986d0)(v2, &local_30, 28);
             if ((uint8_t)sub_140c96470(a1, v3, v2, local_30, *(uint64_u *)(*(uint64_u *)&g_14a9b33c0 + 40), 0) == 0) {
                 return 0;
             }

@@ -18,7 +18,7 @@ struct s_14512af20_1 *sub_14512aea0(struct s_14512aea0_0 *a1, struct s_14512af20
     v1 = 1;
     if (a3 != 2) {
         if (a3 == 1) {
-            if ((uint8_t)VCALL(a1, 1)(a1, 0xb1389614)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, 0xb1389614)   != 0) {
                 v2 = sub_144ef4040(a1);
                 v1 = (uint8_t)v2 ^ 1;
             }

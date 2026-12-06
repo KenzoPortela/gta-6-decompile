@@ -75,7 +75,7 @@ struct s_141569ba0_0;
 
 int32_t sub_141569070(struct class_1463fc300 *a1, int32_t a2);
 int8_t sub_1415696e0(uint32_t a1);
-uint64_t sub_141569700(struct class_1463fc300 *a1);
+void sub_141569700(struct class_1463fc300 *a1);
 int8_t sub_141569750(struct class_1463fc300 *a1);
 int8_t sub_1415697b0(uint32_t a1);
 int8_t sub_1415697e0(uint32_t a1);

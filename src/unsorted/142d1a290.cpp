@@ -8,10 +8,10 @@ int32_t class_146370990::vf20(struct s_142d1a290_1 *a2)
 {
     struct s_142d1a290_32 *v1;
     uint8_t v2;
-    uint32_t v3;
+    uint32_t v3, v6;
     uint16_t v4;
     void *v5;
-    uint64_t v6, v7;
+    uint64_t v7, v8, v9;
 
     v1 = (struct s_142d1a290_32 *)a2->f0x8_64;
     if (v1 == NULL) {
@@ -26,13 +26,15 @@ int32_t class_146370990::vf20(struct s_142d1a290_1 *a2)
             v3 = 0;
         } else {
             v5 = (void *)v1->f0x18_64;
-            v6 = 0;
+            v6 = 2 - (uint32_t)v2;
+            v7 = (uint64_t)((uint32_t)v4 << 4) * 5;
+            v8 = 0;
             v3 = 0;
             do {
-                v7 = v6 + 80;
-                v3 = v3 + (*(uint32_u *)(((char *)(v5)) + v6 + 72) == 2 - (uint32_t)v2);
-                v6 = v7;
-            } while ((uint64_t)((uint32_t)v4 << 4) * 5 != v6);
+                v9 = v8 + 80;
+                v3 = v3 + (*(uint32_u *)(v5 + v8 + 72) == v6);
+                v8 = v9;
+            } while (v7 != v8);
         }
     }
     return v3;

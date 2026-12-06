@@ -2,20 +2,18 @@
 #include "imports.h"
 #include "unsorted/1433a2280.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140004430.h"
-#include "unsorted/140006660.h"
 #include "unsorted/140032520.h"
 #include "unsorted/140037a50.h"
 #include "unsorted/140056cb0.h"
-#include "unsorted/14005a470.h"
 #include "unsorted/140113370.h"
-#include "unsorted/140118560.h"
 #include "unsorted/14011f640.h"
 #include "unsorted/1401d94c0.h"
 #include "unsorted/140204cb0.h"
-#include "unsorted/1402aa5c0.h"
+#include "unsorted/14088cec0.h"
 #include "unsorted/140cf03f0.h"
+#include "unsorted/140f66a80.h"
 #include "unsorted/1411a8b30.h"
+#include "unsorted/141467660.h"
 #include "unsorted/1415dd550.h"
 #include "unsorted/141d43540.h"
 #include "unsorted/142475aa0.h"
@@ -61,7 +59,7 @@ void sub_1433a2280(void)
     v3 = *(ptr_u *)v2;
     if (v1 != NULL) {
         v4 = (struct s_1433a2280_38 *)v1->f0x8_64;
-        if ((uint16_t)(v4->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+        if ((uint16_t)((uint32_t)v4->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             *(uint16_u *)&local_30[4] = v1->f0x16_16;
             *(uint32_u *)local_30 = v1->f0x12_32;
             v3->f0x121a4_8 = 1;
@@ -83,7 +81,7 @@ void sub_1433a2280(void)
     v8 = *(ptr_u *)(*(uint64_u *)&g_149e6f0b8 + 40);
     if (v8 != NULL) {
         v9 = (struct s_1433a2280_42 *)v8->f0x8_64;
-        if ((uint16_t)(v9->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+        if ((uint16_t)((uint32_t)v9->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             *(uint16_u *)&local_30[4] = v8->f0x16_16;
             *(uint32_u *)local_30 = v8->f0x12_32;
             v3->f0x121a4_8 = 1;

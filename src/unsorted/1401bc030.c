@@ -25,8 +25,10 @@ void sub_1401bc030(struct s_144ede720_0 *a1, struct s_1401bc030_1 *a2, uint32_t 
 
 uint64_t sub_1401bc070(void *a1, uint32_t a2)
 {
-    uint8_t v1;
+    void *v1;
+    uint8_t v2;
 
-    v1 = (uint8_t)sub_14507a120(a2);
-    return ((uint64_t (*)(FD_ANYARGS))sub_14507a110)(a1 + 96, v1);
+    v1 = a1 + 96;
+    v2 = (uint8_t)sub_14507a120(a2);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14507a110)(v1, v2);
 }

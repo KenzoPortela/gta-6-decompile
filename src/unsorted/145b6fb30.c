@@ -39,7 +39,7 @@ uint64_t sub_145b6fb90(void *a1)
         v1 = 0;
     } else {
         sub_14066a3d0(local_14);
-        v1 = (uint8_t)VCALL(a1, 3)(a1, local_14)   != 0 ? (uint64_t)a1 : 0;
+        v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 3))(a1, local_14)   != 0 ? (uint64_t)a1 : 0;
     }
     return v1;
 }

@@ -5,6 +5,8 @@
 
 void sub_145ebecd0(struct s_145ebecd0_0 *a1)
 {
-    a1->f0x44_32 = a1->f0x44_32 - 1;
+    uint32_t v1;
+
+    v1 = atomic_add32((uint64_t)&a1->f0x44_32, 0xffffffff);
     return;
 }

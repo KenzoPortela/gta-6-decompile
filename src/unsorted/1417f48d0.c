@@ -25,12 +25,12 @@ struct s_1417f48d0_0 *sub_1417f48d0(struct s_1417f48d0_0 *a1, uint8_t a2)
     return a1;
 }
 
-uint128_t sub_1417f4940(struct s_1417f4940_0 *a1)
+void sub_1417f4940(struct s_1417f4940_0 *a1)
 {
     a1->f0x120_64 = 0;
     *(v256_u *)((void *)a1 + 208) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 240) = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }
 
 void sub_1417f4970(struct s_1417f4970_0 *a1)

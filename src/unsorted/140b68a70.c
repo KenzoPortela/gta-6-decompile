@@ -26,9 +26,12 @@ void *sub_140b68a70(struct s_140b68a70_0 *a1, void *a2, int32_t a3, float a4)
             v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
             if (v3 != NULL) {
                 v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
-                if (((v4 >> 17) & 0x3ff) == v1 >> 22 && (v5 = v3->f0x30_32, (v4 & v5) == v5) && (uint32_t)v2 * v3->f0x8_32 + v3->f0x0_64 == (uint64_t)a2) {
-                    v6 = (void *)a1 + 260;
-                    goto L_b5;
+                if (((v4 >> 17) & 0x3ff) == v1 >> 22) {
+                    v5 = v3->f0x30_32;
+                    if ((v4 & v5) == v5 && (uint32_t)v2 * v3->f0x8_32 + v3->f0x0_64 == (uint64_t)a2) {
+                        v6 = (void *)a1 + 260;
+                        goto L_b5;
+                    }
                 }
             }
         }
@@ -38,9 +41,12 @@ void *sub_140b68a70(struct s_140b68a70_0 *a1, void *a2, int32_t a3, float a4)
             v9 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v7 >> 17) & 0x1f) << 3));
             if (v9 != NULL) {
                 v10 = *(uint32_u *)(v9->f0x28_64 + (v8 << 2));
-                if (((v10 >> 17) & 0x3ff) == v7 >> 22 && (v11 = v9->f0x30_32, (v10 & v11) == v11) && (uint32_t)v8 * v9->f0x8_32 + v9->f0x0_64 == (uint64_t)a2) {
-                    v6 = (void *)a1 + 280;
-                    goto L_b5;
+                if (((v10 >> 17) & 0x3ff) == v7 >> 22) {
+                    v11 = v9->f0x30_32;
+                    if ((v10 & v11) == v11 && (uint32_t)v8 * v9->f0x8_32 + v9->f0x0_64 == (uint64_t)a2) {
+                        v6 = (void *)a1 + 280;
+                        goto L_b5;
+                    }
                 }
             }
         }
@@ -50,9 +56,12 @@ void *sub_140b68a70(struct s_140b68a70_0 *a1, void *a2, int32_t a3, float a4)
             v14 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v12 >> 17) & 0x1f) << 3));
             if (v14 != NULL) {
                 v15 = *(uint32_u *)(v14->f0x28_64 + (v13 << 2));
-                if (((v15 >> 17) & 0x3ff) == v12 >> 22 && (v16 = v14->f0x30_32, (v15 & v16) == v16) && (uint32_t)v13 * v14->f0x8_32 + v14->f0x0_64 == (uint64_t)a2) {
-                    v6 = (void *)a1 + 300;
-                    goto L_b5;
+                if (((v15 >> 17) & 0x3ff) == v12 >> 22) {
+                    v16 = v14->f0x30_32;
+                    if ((v15 & v16) == v16 && (uint32_t)v13 * v14->f0x8_32 + v14->f0x0_64 == (uint64_t)a2) {
+                        v6 = (void *)a1 + 300;
+                        goto L_b5;
+                    }
                 }
             }
         }
@@ -70,7 +79,13 @@ void *sub_140b68a70(struct s_140b68a70_0 *a1, void *a2, int32_t a3, float a4)
             return (void *)v6;
         }
         v20 = *(uint32_u *)(v19->f0x28_64 + (v18 << 2));
-        if (((v20 >> 17) & 0x3ff) != v17 >> 22 || (v21 = v19->f0x30_32, (v20 & v21) != v21) || (uint32_t)v18 * v19->f0x8_32 + v19->f0x0_64 != (uint64_t)a2) {
+        if (((v20 >> 17) & 0x3ff) != v17 >> 22) {
+            v6 = NULL;
+            sub_144d9dab0(&g_148ef8320);
+            return (void *)v6;
+        }
+        v21 = v19->f0x30_32;
+        if ((v20 & v21) != v21 || (uint32_t)v18 * v19->f0x8_32 + v19->f0x0_64 != (uint64_t)a2) {
             v6 = NULL;
             sub_144d9dab0(&g_148ef8320);
             return (void *)v6;

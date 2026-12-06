@@ -76,7 +76,7 @@ int8_t class_1462717b0__vf115(uint64_t a1, uint64_t a2, void *a3, void *a4);
 uint128_t class_1462717b0__vf116(void);
 uint64_t class_1462717b0__vf147(void);
 int8_t sub_1426c7740(struct class_1462717b0 *a1);
-int8_t sub_1426c77e0(struct class_1462717b0 *a1, void *a2);
+void sub_1426c77e0(struct class_1462717b0 *a1, void *a2);
 void sub_1426c7870(void *a1);
 uint64_t sub_1426c79d0(struct class_1462717b0 *a1, void *a2, void *a3);
 

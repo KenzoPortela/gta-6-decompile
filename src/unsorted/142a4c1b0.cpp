@@ -34,7 +34,7 @@ int32_t class_146318f90__vf4(void)
 
 struct class_14659e650 *class_146318f90__vf16(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_14696f840));
+    return *(ptr_u *)&g_14696f840;
 }
 
 int8_t sub_142a4c220(void)
@@ -67,10 +67,13 @@ void *sub_142a4c280(uint64_t a1, void *a2)
     return a2;
 }
 
-void class_146315ec0::vf8(struct s_1408f1970_43 *a2)
+int32_t class_146315ec0::vf8(struct s_1408f1970_43 *a2)
 {
-    a2->f0x2ac_32 = this->f0x8_32;
-    return;
+    uint32_t v1;
+
+    v1 = this->f0x8_32;
+    a2->f0x2ac_32 = v1;
+    return v1;
 }
 
 void sub_142a4c2b0(void *a1)
@@ -118,7 +121,7 @@ int32_t sub_142a4c310(uint32_t a1)
         if (v1 == v3) {
             return 0xffffffff;
         }
-        v2 = ((char *)(v2)) + 176;
+        v2 = v2 + 176;
     }
     return v3;
 }

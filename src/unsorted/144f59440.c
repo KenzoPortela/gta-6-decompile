@@ -15,7 +15,7 @@ void *sub_144f59440(void *a1, void *a2, uint32_t a3)
         if (v3 == (uint64_t)sub_140e0ee80) {
             return v2;
         }
-        if ((uint32_t)((fn_t)v3)(v2, v3, v1)   == 9) {
+        if (((uint32_t (*)(FD_ANYARGS))((fn_t)v3))(v2, v3, v1)   == 9) {
             return v2;
         }
     }

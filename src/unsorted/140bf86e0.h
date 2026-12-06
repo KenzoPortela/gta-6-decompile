@@ -64,7 +64,7 @@ int8_t sub_140bf87f0(struct s_140bf87f0_0 *a1);
 void sub_140bf8810(struct class_146683b30 *a1);
 int8_t sub_140bf88a0(struct s_140bf88a0_0 *a1);
 void sub_140bf8940(void *a1, struct class_1466839d0 *a2);
-int32_t sub_140bf8d20(struct s_140bf8d20_0 *a1);
+void sub_140bf8d20(struct s_140bf8d20_0 *a1);
 void sub_140bf8d50(void *a1);
 void sub_140bf8db0(struct class_146683b30 *a1);
 

@@ -126,10 +126,10 @@ uint64_t class_14639b670__vf60(struct class_14639b670 *self)
         v3 = *(uint64_u *)(v1->f0x0_64 + 480);
         if (v3 != (uint64_t)class_14639cab0__vf60) {
             if (v3 == (uint64_t)class_14639c3d0__vf60) {
-                return class_14639c3d0__vf60((struct class_14639c3d0 *)v1);
+                return class_14639c3d0__vf60((struct class_14639c3d0 *)v1, 192);
             }
             if (v3 == (uint64_t)class_14639b880__vf60) {
-                return class_14639b880__vf60((struct class_14639b880 *)v1);
+                return class_14639b880__vf60((struct class_14639b880 *)v1, class_14639b880__vf60);
             }
             return ((fn_t)v3)(v1, class_14639b880__vf60);
         }

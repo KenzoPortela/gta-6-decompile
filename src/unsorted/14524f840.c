@@ -5,6 +5,7 @@
 #include "unsorted/1403dd170.h"
 #include "unsorted/1403dd2e0.h"
 #include "unsorted/1403dd300.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/14079a840.h"
 #include "unsorted/1407c5f70.h"
 #include "unsorted/14082fec0.h"
@@ -125,7 +126,7 @@ struct s_14524f9f0_0 *sub_14524f9f0(struct s_14524f9f0_0 *a1, struct s_14524f9f0
     if (v2 != (uint64_t)sub_1403dd2e0) {
         v3 = (struct s_14524f9f0_35 *)((fn_t)v2)(v1, sub_1403dd2e0);
     } else {
-        v3 = (struct s_14524f9f0_35 *)sub_1403dd2e0(v1);
+        v3 = (struct s_14524f9f0_35 *)sub_1403dd2e0(v1, 224);
     }
     if ((int32_t)a3 < 0) {
         if ((a3 >> 30) & 1) {

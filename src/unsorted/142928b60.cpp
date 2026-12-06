@@ -6,10 +6,10 @@
 
 void class_1463015b0::dtor()
 {
-    this->vt = ((struct class_1463015b0_vtbl *)((void *)&g_1463015b0));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 72)));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 56)));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 40)));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 24)));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 8))); return;
+    this->vt = (void *)&g_1463015b0;
+    sub_1403c9020((void *)this + 72);
+    sub_1403c9020((void *)this + 56);
+    sub_1403c9020((void *)this + 40);
+    sub_1403c9020((void *)this + 24);
+    sub_1403c9020((void *)this + 8); return;
 }

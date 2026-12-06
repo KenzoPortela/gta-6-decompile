@@ -7,12 +7,12 @@
 #include "unsorted/1447820c0.h"
 #include "unsorted/144ff1140.h"
 
-void sub_140690ae0(struct s_140690af0_0 *a1, struct s_140690af0_1 *a2)
+uint64_t sub_140690ae0(struct s_140690af0_0 *a1, struct s_140690af0_1 *a2)
 {
-    sub_140690af0(a1, a2); return;
+    return ((uint64_t)(sub_140690af0(a1, a2)));
 }
 
-void sub_140690af0(struct s_140690af0_0 *a1, struct s_140690af0_1 *a2)
+struct class_146678560 *sub_140690af0(struct s_140690af0_0 *a1, struct s_140690af0_1 *a2)
 {
     struct s_140690af0_32 *v1;
     struct class_146678560 *v2;
@@ -40,5 +40,5 @@ void sub_140690af0(struct s_140690af0_0 *a1, struct s_140690af0_1 *a2)
     v7 = ((char *)(v6)) + ((int64_t)(int32_t)v5 << 4);
     *(ptr_u *)v7 = v2;
     *(uint32_u *)(((char *)(v7)) + 8) = v3;
-    return;
+    return v2;
 }

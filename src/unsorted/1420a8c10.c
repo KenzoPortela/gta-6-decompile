@@ -7,21 +7,22 @@
 
 void sub_1420a8c10(struct s_1420a8c10_0 *a1)
 {
-    void *v1, *v4;
+    void *v1, *v5;
     uint32_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 4);
+        v4 = 0;
         do {
-            v4 = v1 + v3;
-            if (*(uint16_u *)(v4 + 18) != 0) {
-                sub_145507240(*(uint64_u *)(v4 + 8));
+            v5 = v1 + v4;
+            if (*(uint16_u *)(v5 + 18) != 0) {
+                sub_145507240(*(uint64_u *)(v5 + 8));
             }
-            v3 = v3 + 24;
-        } while (((uint64_t)v2 << 3) + ((uint64_t)v2 << 4) != v3);
+            v4 = v4 + 24;
+        } while (v3 != v4);
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;

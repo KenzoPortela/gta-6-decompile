@@ -43,7 +43,7 @@ int32_t class_1464f88d0::vf4(struct s_14004dc20_0 *a2)
         if (v6 == NULL) {
             return 0;
         }
-        v3 = (struct s_142046e40_33 *)sub_145234b10(((struct s_1402ee3f0_37 *)(v6)));
+        v3 = (struct s_142046e40_33 *)sub_145234b10(v6);
         if (v3 == NULL) {
             v3 = (struct s_142046e40_33 *)sub_1403a7840(v2, 0);
             if (v3 == NULL) {

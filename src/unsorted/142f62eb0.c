@@ -1,12 +1,12 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/142f62eb0.h"
-#include "unsorted/140008d70.h"
 #include "unsorted/1401268b0.h"
+#include "unsorted/14080bae0.h"
 #include "unsorted/141390620.h"
 #include "unsorted/144ec8b40.h"
 
-int8_t sub_142f62eb0(struct class_146209118 *a1)
+int8_t sub_142f62eb0(struct s_142f62eb0_0 *a1)
 {
     void *v1;
     bool v2;

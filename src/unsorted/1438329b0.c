@@ -13,13 +13,13 @@
 #include "unsorted/143cfed30.h"
 #include "unsorted/143d12610.h"
 
-void sub_1438329b0(struct s_1438329b0_0 *a1, uint32_t a2)
+uint64_t sub_1438329b0(struct s_1438329b0_0 *a1, uint32_t a2)
 {
     struct s_1438329b0_32 *v1;
     struct s_1438329b0_33 *v2;
     bool v3;
     uint32_t v4, v6, v8;
-    uint64_t v5, v9;
+    uint64_t v5, v9, v13;
     struct s_140792b40_1 *v7, *v11, *v12;
     struct s_1438329b0_34 *v10;
 
@@ -59,9 +59,9 @@ void sub_1438329b0(struct s_1438329b0_0 *a1, uint32_t a2)
         }
     }
     sub_143832ab0(*(uint16_u *)(*(uint64_u *)*(uint64_u *)(a1->f0x20_64 + 248) + 1232), v6, 0);
-    sub_141602330(a1);
+    v13 = sub_141602330(a1);
     if (v3) {
-        return;
+        return v13;
     }
-    sub_141602330(v2); return;
+    return sub_141602330(v2);
 }

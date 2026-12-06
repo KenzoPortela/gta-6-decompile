@@ -102,7 +102,7 @@ extern uint64_t g_14ab47cf0;
 extern v128_t g_14ab47d20;
 extern v128_t g_14ab47d30;
 
-int32_t sub_145c0eaf0(void);
+void sub_145c0eaf0(void);
 void sub_145c0eb30(void);
 void sub_145c0ef10(void);
 

@@ -31,7 +31,9 @@ int8_t vf4(); struct class_1466426c0 * ctor();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466426c0) == 24, "");
 
-void sub_144611e20(void);
+struct class_1466426c0;
+
+struct class_1466426c0 *sub_144611e20(void);
 
 #ifdef __cplusplus
 }

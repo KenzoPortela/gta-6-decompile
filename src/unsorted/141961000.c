@@ -51,10 +51,10 @@ uint64_t sub_141961060(void *a1)
             v8 = v6 * v1->f0x8_32;
             v9 = *(ptr_u *)(v1->f0x0_64 + v8 + 8);
             if (v9 != NULL) {
-                v10 = as_f32((uint32_t)VCALL(v9, 26)(v9, v8, v7));
+                v10 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v9, 26))(v9, v8, v7));
                 if (v5 > v10) {
                     local_68 = *(uint128_t *)a1;
-                    if ((uint8_t)VCALL(v9, 22)(v9, &local_68)   == 0) goto continue_b3;
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 22))(v9, &local_68)   == 0) goto continue_b3;
                     v4 = (uint64_t)v9;
                     v5 = v10;
                     goto continue_b3;

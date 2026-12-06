@@ -5,8 +5,6 @@ extern "C" {
 #include "fd_prelude.h"
 #include "unsorted/144e71270.h"
 #define s_14124a7b0_1 s_14041f4b0_38
-#define s_14124a340_1 s_14042cb00_32
-#define s_14124a760_1 s_140590c90_32
 #define s_14124a450_1 s_140ea8c90_1
 #define s_14124a200_32 s_140080e00_33
 #define s_14124a200_33 s_140003340_34
@@ -62,15 +60,21 @@ _Static_assert(sizeof(struct class_146597d30_vtbl) == 72, "");
             uint8_t _pad_0x9d[3]; \
             uint64_t f0xa0_64; \
             uint32_t f0xa8_32; \
-            uint8_t _pad_0xac[20]; \
+            uint8_t _pad_0xac[4]; \
+            uint64_t f0xb0_64;  \
+            uint64_t f0xb8_64;  \
             uint64_t f0xc0_64;  \
             uint32_t f0xc8_32; \
-            uint32_t f0xcc_32; \
+            uint8_t f0xcc_8; \
+            uint8_t _pad_0xcd[3]; \
             uint32_t f0xd0_32; \
             uint64_t f0xd4_64; \
             union { uint32_t f0xdc_32; float f0xdc_f32; }; \
             uint32_t f0xe0_32; \
-            uint8_t _pad_0xe4[104]; \
+            uint8_t _pad_0xe4[4]; \
+            uint64_t f0xe8_64; \
+            union { uint64_t f0xf0_64; struct class_14658fce8 *f0xf0_p; }; \
+            uint8_t _pad_0xf8[84]; \
             uint32_t f0x14c_32; \
             uint8_t _pad_0x150[52]; \
             uint32_t f0x184_32; \
@@ -239,7 +243,8 @@ _Static_assert(sizeof(struct class_146597d30_vtbl) == 72, "");
             uint16_t f0xa2_16; \
             uint8_t _pad1_0xa4[4]; \
             uint64_t f0xa8_64; \
-            uint8_t _pad1_0xb0[32]; \
+            uint8_t _pad1_0xb0[28]; \
+            uint32_t f0xcc_32; \
             uint64_t f0xd0_64; \
             union { uint32_t f0xd8_32; float f0xd8_f32; }; \
             uint8_t _pad1_0xdc[520]; \
@@ -291,7 +296,9 @@ struct s_14124a6d0_0 {
 _Static_assert(sizeof(struct s_14124a6d0_0) == 56, "");
 #define s_14124a570_0 class_1461ac310
 #define s_14124a850_0 class_1461ac310
-#define s_14124a350_1 class_14639cab0
+#define s_14124a350_1 class_1461ac360
+#define s_14124a340_1 class_146568900
+#define s_14124a760_1 class_146568df0
 #define s_14124a200_0 class_146597d30
 #define s_14124a350_0 class_146597d30
 
@@ -302,7 +309,8 @@ struct class_14639cab0;
 struct class_14663e450;
 #define s_14124a200_0 class_146597d30
 struct class_146597d30;
-struct s_14042cb00_32;
+#define s_14124a340_1 class_146568900
+struct class_146568900;
 #define s_14124a350_0 class_146597d30
 struct class_146597d30;
 struct s_14124a3d0_1;
@@ -311,7 +319,8 @@ struct s_140ea8c90_1;
 struct class_1461ac310;
 struct s_14124a6d0_0;
 struct s_14014ede0_33;
-struct s_140590c90_32;
+#define s_14124a760_1 class_146568df0
+struct class_146568df0;
 struct s_14041f4b0_38;
 #define s_14124a850_0 class_1461ac310
 struct class_1461ac310;
@@ -322,7 +331,7 @@ extern const uint8_t g_1461b1ce0[];
 
 void sub_14124a200(struct s_14124a200_0 *a1, struct s_14124a340_1 *a2);
 void sub_14124a340(struct s_14124a6d0_0 *a1, struct s_14124a340_1 *a2);
-int8_t sub_14124a350(struct s_14124a350_0 *a1, struct class_14639cab0 *a2);
+int8_t sub_14124a350(struct s_14124a350_0 *a1, struct class_1461ac360 *a2);
 struct class_1461ac360 *sub_14124a370(void *a1);
 int8_t sub_14124a450(struct class_14639cab0 *a1, struct s_14124a450_1 *a2);
 uint64_t sub_14124a4b0(uint32_t a1);
@@ -334,9 +343,9 @@ int8_t sub_14124a5d0(uint32_t a1, void *a2, uint32_t a3);
 int8_t sub_14124a5e0(uint32_t a1, void *a2, uint32_t a3);
 uint64_t sub_14124a600(uint32_t a1, void *a2, uint32_t a3);
 int8_t sub_14124a6d0(struct s_14124a6d0_0 *a1, struct s_14124a760_1 *a2);
-uint128_t sub_14124a760(struct s_14124a760_0 *a1, struct s_14124a760_1 *a2);
-uint64_t sub_14124a7a0(void *a1, uint64_t a2, uint64_t a3);
-int8_t sub_14124a850(struct s_14124a850_0 *a1, struct class_14639cab0 *a2, uint32_t a3);
+void sub_14124a760(struct s_14124a760_0 *a1, struct s_14124a760_1 *a2);
+uint64_t sub_14124a7a0(void *a1);
+int8_t sub_14124a850(struct s_14124a850_0 *a1, struct class_1461ac360 *a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

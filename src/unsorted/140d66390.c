@@ -31,7 +31,7 @@ int8_t sub_140d66390(void *a1, uint32_t a2, struct s_140d66390_2 *a3)
     *(uint32_u *)v1 = *(uint32_u *)v1 | ((uint32_t)1 << ((uint8_t)a2 & 0x1f));
     local_278 = *(uint128_t *)(a1 + 112);
     sub_144dc3790(&local_278, local_228);
-    v2 = as_f32((uint32_t)VCALL(a1, 66)(a1, local_228)) * 0.25f;
+    v2 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(a1, 66))(a1, local_228)) * 0.25f;
     v3 = sub_144efb370(a3->f0x9c_32);
     *(v256_u *)local_248 = v256(0, 0, 0, 0);
     *(float_u *)&local_228[16] = v2;

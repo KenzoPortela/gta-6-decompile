@@ -108,7 +108,7 @@ int32_t sub_145238ac0(struct s_145238ac0_0 *a1)
         if (v9 != 0) {
             v17 = 0;
         } else {
-            v17 = sub_14047f840(v11);
+            v17 = sub_14047f840(v11, 4);
         }
         v3->f0x72_16 = ((uint32_t)v3->f0x72_16 & 0xffffefff) | ((uint32_t)((uint8_t)v16 & (uint8_t)v17) << 12);
     } else {

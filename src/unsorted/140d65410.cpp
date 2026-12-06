@@ -11,10 +11,10 @@
 #include "unsorted/145712c20.h"
 #include "unsorted/145712c60.h"
 
-void class_1461dd360::vf6()
+uint64_t class_1461dd360::vf6()
 {
     ((struct class_1461dd1f0 *)((struct class_1461dd1f0 *)this))->vf6();
-    ((struct class_1461dccc0 *)((struct class_1461dccc0 *)((uint64_t)this + 120)))->vf3(); return;
+    return ((struct class_1461dccc0 *)((struct class_1461dccc0 *)((uint64_t)this + 120)))->vf3();
 }
 
 void class_1461dd1f0::vf6()
@@ -30,11 +30,11 @@ void class_1461dd290::vf2()
     uint128_t v3;
 
     v1 = (struct s_140d65450_32 *)this->f0x38_64;
-    if (__builtin_expect(!!(v1 == NULL), 0)) {
+    if (v1 == NULL) {
         this->sub_145712c20(); return;
     }
     v2 = v1->f0x10_16;
-    if (__builtin_expect(!!(v2 != 3), 0)) {
+    if (v2 != 3) {
         if (v2 != 2) {
             if (v2 != 1) {
                 this->sub_145712c20();
@@ -67,28 +67,29 @@ void class_1461dd290::sub_140d654e0()
     if (this->f0x18_64 == 0) {
         return;
     }
-    ((int8_t (*)(FD_ANYARGS))sub_1450de3c0)(((char *)((void *)this)) + 32, this->f0x30_32, *(uint32_u *)&g_149f13f40,   &v1);
-    sub_140d65520(((struct s_1404cd4d0_32 *)(this->f0x18_64)), v1); return;
+    sub_1450de3c0((void *)this + 32, this->f0x30_32, *(uint32_u *)&g_149f13f40,   &v1);
+    sub_140d65520(this->f0x18_64, v1); return;
 }
 
-void sub_140d65520(struct s_140d65520_0 *a1, float a2)
+uint64_t sub_140d65520(struct s_140d65520_0 *a1, float a2)
 {
     int32_t v1;
-    uint64_t v2;
-    struct s_140d65520_32 *v3;
+    uint64_t v2, v3;
+    struct s_140d65520_32 *v4;
 
     v1 = a1->f0x358_32;
-    if (__builtin_expect(!!(v1 == 0), 1)) {
-        return;
+    if (v1 == 0) {
+        return v1;
     }
-    v2 = 0;
+    v2 = (int64_t)v1 << 3;
+    v3 = 0;
     for (;;) {
-        v3 = ((struct s_140006c10_32 *)(*(ptr_u *)(((char *)((void *)a1)) + v2 + 728)));
-        if (v3 != NULL) {
-            v3->f0xc_32 = as_u32(a2);
+        v4 = *(ptr_u *)((void *)a1 + v3 + 728);
+        if (v4 != NULL) {
+            v4->f0xc_32 = as_u32(a2);
         }
-        v2 = v2 + 8;
-        if ((uint64_t)((int64_t)v1 << 3) == v2) break;
+        v3 = v3 + 8;
+        if (v2 == v3) break;
     }
-    return;
+    return v2;
 }

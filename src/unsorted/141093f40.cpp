@@ -8,7 +8,7 @@ uint64_t class_14639c3d0::vf33()
     uint64_t v1, v3;
     void *v2;
 
-    if (__builtin_expect(!!(this->f0x28_16 != 0), 1)) {
+    if (this->f0x28_16 != 0) {
         v1 = 0;
         for (;;) {
             v2 = *(ptr_u *)(this->f0x20_64 + (v1 << 3));

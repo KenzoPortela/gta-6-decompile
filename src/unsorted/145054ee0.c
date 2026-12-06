@@ -19,7 +19,7 @@ void *sub_145054f10(void)
 void sub_145054f20(void *a1, void *a2, void *a3)
 {
     uint64_t v1, v3, v5, v6;
-    void *v2, *v7, *v8;
+    void *v2, *v7, *v8, *v9;
     uint32_t v4;
 
     if ((*(uint32_u *)(*(uint64_u *)a2 + 8) & 7) == 1) {
@@ -36,10 +36,11 @@ void sub_145054f20(void *a1, void *a2, void *a3)
     v6 = ((uint32_t)(v5 >> 33) ^ (uint32_t)v5) & v4;
     v7 = *(ptr_u *)(v3 + (v6 << 4));
     if (v7 != NULL && v7 != a2) {
+        v8 = (void *)(v3 + 16);
         do {
-            v6 = (uint32_t)(((v6 << 4) + (v3 + 16) - v3) >> 4) & v4;
-            v8 = *(ptr_u *)(v3 + (v6 << 4));
-        } while (((v8 != NULL) & (v8 != a2)) != 0);
+            v6 = (uint32_t)(((v6 << 4) + (uint64_t)v8 - v3) >> 4) & v4;
+            v9 = *(ptr_u *)(v3 + (v6 << 4));
+        } while (((v9 != NULL) & (v9 != a2)) != 0);
     }
     sub_145055050(*(uint64_u *)(v3 + (v6 << 4) + 8), a3); return;
 }

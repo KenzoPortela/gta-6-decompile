@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/144f7b0b0.h"
 
-uint128_t sub_144f7b0b0(uint32_t a1, void *a2)
+void sub_144f7b0b0(uint32_t a1, void *a2)
 {
     uint32_t v1;
     uint128_t v2, v3, v4;
@@ -10,7 +10,7 @@ uint128_t sub_144f7b0b0(uint32_t a1, void *a2)
     if (a1 != 1) {
         v1 = a1 - 2;
         if (v1 > 4) {
-            return 0x3f80000000000000;
+            return;
         }
         switch ((uint64_t)v1) {
         case 0:
@@ -49,5 +49,5 @@ uint128_t sub_144f7b0b0(uint32_t a1, void *a2)
     *(uint128_t *)a2 = v2;
     *(uint128_t *)(a2 + 16) = v3;
     *(uint128_t *)(a2 + 32) = v4;
-    return v3;
+    return;
 }

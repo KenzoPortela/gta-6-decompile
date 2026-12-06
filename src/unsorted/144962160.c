@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/144962160.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140095400.h"
 #include "unsorted/1401175d0.h"
 
@@ -10,7 +10,7 @@ int32_t sub_144962160(struct s_144962160_0 *a1)
     return *(uint32_u *)a1->f0x8_64;
 }
 
-void sub_144962170(struct s_144962170_0 *a1)
+int32_t sub_144962170(struct s_144962170_0 *a1)
 {
     uint64_t v1, v3, v4, v5;
     struct s_144962170_32 *v2;
@@ -29,5 +29,5 @@ void sub_144962170(struct s_144962170_0 *a1)
     }
     v5 = sub_144962160(v2->f0x10_64);
     *(uint64_u *)a1->f0x8_64 = (uint32_t)v5;
-    return;
+    return v5;
 }

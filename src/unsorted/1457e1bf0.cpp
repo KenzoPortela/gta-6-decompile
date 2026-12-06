@@ -4,28 +4,30 @@
 #include "unsorted/140de50d0.h"
 #include "unsorted/1419cdf00.h"
 
-void class_1463b5390::vf137()
+uint64_t class_1463b5390::vf137()
 {
     struct s_1457e1bf0_32 *v1;
     uint16_t v2;
     void *v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     v1 = (struct s_1457e1bf0_32 *)this->f0x2298_64;
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = v1->f0x1e8_16;
     if (v2 == 0) {
-        return;
+        return (uint64_t)v1;
     }
     v3 = (void *)v1->f0x1e0_64;
-    v4 = 0;
+    v4 = (uint32_t)v2 << 3;
+    v5 = 0;
     do {
-        if ((*(uint8_t *)(*(uint64_u *)(((char *)(v3)) + v4) + 316) & 4) != 0) {
-            this->vt->vf32(this, 0);
+        v1 = *(ptr_u *)(v3 + v5);
+        if ((*(uint8_t *)((void *)v1 + 316) & 4) != 0) {
+            v1 = (struct s_1457e1bf0_32 *)this->vt->vf32(this, 0);
         }
-        v4 = v4 + 8;
-    } while ((uint32_t)v2 << 3 != v4);
-    return;
+        v5 = v5 + 8;
+    } while (v4 != v5);
+    return (uint64_t)v1;
 }

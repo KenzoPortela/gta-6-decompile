@@ -107,7 +107,7 @@ void sub_14208d200(struct s_14208d200_0 *a1, struct s_14208d200_1 *a2)
         a1->f0x118_32 = 0;
     }
     if (a1->f0x121_8 == 0) {
-        if ((uint8_t)VCALL(a2, 24)(a2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 24))(a2)   != 0) {
             a1->f0x121_8 = 1;
         }
     }

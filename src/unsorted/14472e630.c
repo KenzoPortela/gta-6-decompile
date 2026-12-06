@@ -27,7 +27,7 @@ int8_t sub_14472e630(uint32_t a1)
     if (v2 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v2, 3)(v2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 3))(v2)   == 0) {
         return 0;
     }
     v3 = sub_142f56520(v2->f0x58_32, v2->f0xe0_32);
@@ -39,7 +39,9 @@ int8_t sub_14472e630(uint32_t a1)
         v5 = *(ptr_u *)&g_14abb6918;
         v6 = v4 & 0x1ffff;
         v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
-        if ((~v7 & v5->f0x30_32) != 0 || (v7 & 0x7fe0000) != (v4 & 0xfffe0000)) {
+        if ((~v7 & v5->f0x30_32) != 0) {
+            v3 = v6;
+        } else if ((v7 & 0x7fe0000) != (v4 & 0xfffe0000)) {
             v3 = v6;
         } else {
             v8 = (void *)v5->f0x0_64;

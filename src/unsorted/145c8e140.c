@@ -5,10 +5,10 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145ad76b0.h"
 
-void sub_145c8e140(void)
+int32_t sub_145c8e140(void)
 {
     *(v256_u *)&g_14abbdfe8 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14abbdfd0 = v256(0, 0, 0, 0);
     *(ptr_u *)&g_14abbdfc8 = (void *)&g_146723b18;
-    atexit(sub_1421bdff0); return;
+    return atexit(sub_1421bdff0);
 }

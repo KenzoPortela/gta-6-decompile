@@ -3,16 +3,15 @@
 #include "unsorted/1404e1ec0.h"
 #include "unsorted/1404e1f50.h"
 
-float sub_1404e1ec0(struct s_1404e1ec0_0 *a1, float a2)
+void sub_1404e1ec0(struct s_1404e1ec0_0 *a1, float a2)
 {
     uint128_t v1;
-    float v2, v3;
+    float v2;
 
     v1 = sub_1404e1f10();
     v2 = a1->f0xd8_f32;
-    v3 = f32_fma(a2 * *(float_u *)&g_147bb9524, as_f32((uint32_t)v1) - v2, v2);
-    a1->f0xd8_f32 = v3;
-    return v3;
+    a1->f0xd8_f32 = f32_fma(a2 * *(float_u *)&g_147bb9524, as_f32((uint32_t)v1) - v2, v2);
+    return;
 }
 
 uint128_t sub_1404e1f10(void)

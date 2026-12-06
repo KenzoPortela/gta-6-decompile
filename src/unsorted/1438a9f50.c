@@ -39,12 +39,15 @@ void sub_1438a9f50(struct class_146519000 *a1)
         v4 = *(ptr_u *)&g_14ab7f648;
         v5 = v3 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
-        if ((v3 ^ v6) <= 0x1ffff && (v7 = v4->f0x30_32, (v6 & v7) == v7)) {
-            v8 = v4->f0x0_64;
-            if (v8 != 0) {
-                sub_1408fc920(a1, v8 + v5 * v4->f0x8_32, a1->f0x450_16);
-                sub_14145f0e0(a1);
-                sub_144ecf9b0(); return;
+        if ((v3 ^ v6) <= 0x1ffff) {
+            v7 = v4->f0x30_32;
+            if ((v6 & v7) == v7) {
+                v8 = v4->f0x0_64;
+                if (v8 != 0) {
+                    sub_1408fc920(a1, v8 + v5 * v4->f0x8_32, a1->f0x450_16);
+                    sub_14145f0e0(a1);
+                    sub_144ecf9b0(); return;
+                }
             }
         }
     }

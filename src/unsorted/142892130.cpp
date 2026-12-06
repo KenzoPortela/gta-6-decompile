@@ -3,7 +3,7 @@
 #include "unsorted/142892130.h"
 #include "unsorted/142892060.h"
 
-void class_1463a7b90::vf7(uint32_t a2, void *a3, void *a4, uint64_t a5, uint64_t a6)
+void *class_1463a7b90::vf7(uint32_t a2, void *a3, void *a4, uint64_t a5, uint64_t a6)
 {
     void *v1, *v2;
     uint64_t v3, v4;
@@ -16,5 +16,5 @@ void class_1463a7b90::vf7(uint32_t a2, void *a3, void *a4, uint64_t a5, uint64_t
     *(uint64_u *)a4 = *(uint64_u *)(v4 + 8);
     *(uint64_u *)v2 = *(uint64_u *)(v4 + 16);
     *(uint8_t *)v1 = *(uint8_t *)(v4 + 24);
-    return;
+    return v1;
 }

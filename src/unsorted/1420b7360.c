@@ -7,9 +7,9 @@
 
 void sub_1420b7360(struct s_1420b7360_0 *a1, void *a2)
 {
-    void *v1, *v3, *v5, *v7;
+    void *v1, *v3, *v5, *v6;
     uint32_t v2;
-    uint64_t v4, v6;
+    uint64_t v4;
 
     v1 = (void *)a1 + 48;
     sub_1400fd6e0(v1);
@@ -19,18 +19,17 @@ void sub_1420b7360(struct s_1420b7360_0 *a1, void *a2)
     }
     v3 = (void *)a1->f0x8_64;
     v4 = (uint64_t)v2 << 3;
-    v5 = v3;
-    v6 = v4;
+    v5 = v3 + v4;
     for (;;) {
-        v7 = v5 + 8;
-        if (*(uint64_u *)v5 == (uint64_t)a2) break;
-        if (v6 == 8) {
+        v6 = v3 + 8;
+        if (*(uint64_u *)v3 == (uint64_t)a2) break;
+        if (v4 == 8) {
             sub_140522430(v1); return;
         }
-        v5 = v7;
-        v6 = v6 - 8;
+        v3 = v6;
+        v4 = v4 - 8;
     }
-    memmove(v5, v7, v3 + v4 - (uint64_t)v7);
+    memmove(v3, v6, v5 - (uint64_t)v6);
     a1->f0x4_32 = a1->f0x4_32 - 1;
     sub_140522430(v1); return;
 }

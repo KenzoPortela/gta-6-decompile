@@ -10,50 +10,54 @@
 #include "unsorted/1428ad490.h"
 #include "unsorted/14402c550.h"
 
-void class_1462f0580__vf1(uint64_t a1, void *a2)
+int8_t class_1462f0580__vf1(uint64_t a1, void *a2)
 {
-    uint32_t v1;
+    uint64_t v1, v3;
+    uint32_t v2;
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1427ded50(&local_14);
-    v1 = *(uint32_u *)a2;
-    if (local_14 != v1) {
-        local_18 = v1;
-        sub_14402c660(((uint64_t)((struct class_146209118 *)__noarg)), &local_18);
+    sub_1427ded50(&local_14,   &v1);
+    v2 = *(uint32_u *)a2;
+    if (local_14 == v2) {
+        v3 = (v1 & 0xffffffffffffff00) | 1;
+    } else {
+        local_18 = v2;
+        v3 = sub_14402c660((struct class_146209118 *)__noarg, &local_18);
     }
-    return;
+    return v3;
 }
 
-void class_1462f0580__vf2(uint64_t a1, void *a2)
+void *class_1462f0580__vf2(uint64_t a1, void *a2)
 {
     sub_1427ded50(a2);
-    return;
+    return a2;
 }
 
-void class_1462f0580__vf8(void)
+uint64_t class_1462f0580__vf8(void)
 {
     uint8_t local_18[16];
 
     ((struct class_1461ca660 *)((struct class_1461ca660 *)local_18))->ctor();
-    sub_14224cd60(((struct s_14224cd60_0 *)(*(uint64_u *)&g_147f00518)), ((struct s_140004ce0_1 *)(local_18)));
-    return;
+    return sub_14224cd60(*(uint64_u *)&g_147f00518, local_18);
 }
 
-void class_1462f0580::vf9()
+int8_t class_1462f0580::vf9()
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
-    if ((uint8_t)sub_1428bc150(this->f0x20_32) == 0) {
-        v1 = 0x728e4b44;
+    v1 = sub_1428bc150(this->f0x20_32);
+    if ((uint8_t)v1 == 0) {
+        v2 = 0x728e4b44;
     } else {
-        if ((uint8_t)sub_1428bc170(this->f0x20_32) == 0) {
-            return;
+        v1 = sub_1428bc170(this->f0x20_32, 68);
+        if ((uint8_t)v1 == 0) {
+            return 0;
         }
-        v1 = 0x4bcd2941;
+        v2 = 0x4bcd2941;
     }
-    sub_140864100(((struct class_1462f1ef0 *)(this)), v1);
-    return;
+    sub_140864100(this, v2);
+    return 1;
 }
 
 void sub_1427ded50(void *a1)

@@ -71,18 +71,18 @@ struct s_1400016d0_33;
 
 void sub_1428375c0(struct s_1428375c0_0 *a1, struct s_145302dc0_1 *a2);
 void sub_142837650(struct s_142837650_0 *a1, uint32_t a2, uint32_t a3);
-void sub_142837740(struct s_142837740_0 *a1, uint64_t a2);
+int32_t sub_142837740(struct s_142837740_0 *a1, uint64_t a2);
 int8_t sub_1428377c0(void *a1);
 void sub_1428377f0(struct s_1428377f0_0 *a1, struct s_145302dc0_1 *a2);
 void sub_142837830(struct s_142837830_0 *a1);
 uint64_t sub_142837850(struct s_142837850_0 *a1);
 uint64_t sub_1428378d0(struct s_1428378d0_0 *a1);
 int8_t class_14670dcd0__vf0(uint64_t a1, uint32_t a2);
-void sub_142837920(uint64_t a1, void *a2);
+void *sub_142837920(uint64_t a1, void *a2);
 void sub_142837930(struct s_142837a10_0 *a1, uint8_t a2);
 void *sub_142837a10(struct s_142837a10_0 *a1);
 int32_t sub_142837ac0(struct s_142837ac0_0 *a1);
-void sub_142837b40(uint64_t a1);
+uint64_t sub_142837b40(uint64_t a1);
 
 #ifdef __cplusplus
 }

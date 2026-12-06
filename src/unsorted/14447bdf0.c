@@ -21,5 +21,6 @@ void sub_14447bdf0(void *a1)
             sub_143330dd0(v2); return;
         }
     }
-    sub_143330dd0(0); return;
+    v2 = NULL;
+    sub_143330dd0(v2); return;
 }

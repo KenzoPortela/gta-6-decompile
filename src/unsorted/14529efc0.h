@@ -83,7 +83,7 @@ struct s_140003340_34;
 struct s_14529f160_16;
 struct s_14529f190_0;
 
-void sub_14529f000(struct s_14529f010_1 *a1);
+uint64_t sub_14529f000(struct s_14529f010_1 *a1);
 uint64_t sub_14529f010(struct s_14529f010_0 *a1, struct s_14529f010_1 *a2);
 struct s_14529f160_16 *sub_14529f160(struct s_14529f160_0 *a1);
 void *sub_14529f190(struct s_14529f190_0 *a1);

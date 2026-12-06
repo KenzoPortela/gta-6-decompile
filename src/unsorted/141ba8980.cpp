@@ -35,32 +35,30 @@ uint64_t sub_141ba8980(struct s_141ba8980_0 *a1, uint128_t a2, struct s_14211c65
     *(uint32_u *)&local_80[16] = 1;
     *(v256_u *)&local_80[24] = v256(0, 0, 0, 0);
     *(ptr_u *)local_80 = (void *)&g_14668c160;
-    ((struct class_14668c160 *)((struct class_14668c160 *)local_80))->vf2(((struct s_140f369f0_1 *)(v5)), 1, 1);
+    ((struct class_14668c160 *)((struct class_14668c160 *)local_80))->vf2(v5, 1, 1);
     *(ptr_u *)local_80 = (void *)&g_14668c160;
     v6 = (void *)a1->f0x20_64;
     local_90 = v2 + 1;
     VCALL(v6, 5)(v6, &local_90, local_80);
-    sub_14211c650(a3, ((void *)(*(uint64_u *)&local_80[32])), v4);
+    sub_14211c650(a3, *(uint64_u *)&local_80[32], v4);
     *(ptr_u *)local_80 = (void *)&g_14668c160;
     ((struct class_14668c160 *)((struct class_14668c160 *)local_80))->vf3();
     *(ptr_u *)local_80 = (void *)&g_14669e9b0;
-    v7 = ((struct s_141ba8980_32 *)(*(ptr_u *)&local_80[40]));
+    v7 = *(ptr_u *)&local_80[40];
     if (v7 != NULL) {
         v8 = (struct s_141ba8980_33 *)v7->f0x18_64;
-        v9 = v7->f0x10_32;
-        v7->f0x10_32 = v9 - 1;
+        v9 = atomic_add32((uint64_t)&v7->f0x10_32, 0xffffffff);
         if (v9 == 1) {
             VCALL(v7, 0)(v7, 1);
         }
         if (v8 != NULL) {
-            v10 = v8->f0x10_32;
-            v8->f0x10_32 = v10 - 1;
+            v10 = atomic_add32((uint64_t)&v8->f0x10_32, 0xffffffff);
             if (v10 == 1) {
                 VCALL(v8, 0)(v8, 1);
             }
         }
     }
     *(ptr_u *)local_80 = (void *)&g_146209118;
-    sub_144faf870(((struct class_146209118 *)(local_80)));
+    sub_144faf870(local_80);
     return (uint32_t)v3;
 }

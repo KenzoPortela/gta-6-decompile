@@ -8,9 +8,9 @@ extern "C" {
 #define s_14453c7f0_35 s_14453c580_33
 #define s_14453c940_35 s_14453c580_33
 #define s_14453c5f0_32 s_140001830_35
+#define s_14453c620_16 s_1404f25f0_34
 #define s_14453c620_32 s_1400dbe70_16
 #define s_14453c620_33 s_140001440_32
-#define s_14453c620_34 s_1404f25f0_34
 #define s_14453c7f0_32 s_140001440_32
 #define s_14453c940_32 s_140001440_32
 #define s_145020110_0 s_14501fd90_1
@@ -53,12 +53,13 @@ _Static_assert(sizeof(struct s_14453c940_33) == 2328, "");
 #define s_14453c940_0 class_14662db50
 
 struct class_14662db50;
+struct s_1404f25f0_34;
 struct s_14501fd90_1;
 
 void *class_14662db50__vf7(uint64_t a1, void *a2);
 uint64_t class_14662db50__vf8(void);
 void sub_14453c7f0(struct class_14662db50 *a1);
-void sub_14453c940(struct class_14662db50 *a1);
+uint64_t sub_14453c940(struct class_14662db50 *a1);
 
 #ifdef __cplusplus
 }

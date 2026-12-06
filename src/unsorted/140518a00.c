@@ -70,7 +70,10 @@ void sub_140518a00(struct s_140518a00_0 *a1)
     v5 = *(ptr_u *)&g_14abb6918;
     v6 = v4 & 0x1ffff;
     v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
-    if ((~v7 & v5->f0x30_32) != 0 || (v7 & 0x7fe0000) != (v4 & 0xfffe0000)) {
+    if ((~v7 & v5->f0x30_32) != 0) {
+        return;
+    }
+    if ((v7 & 0x7fe0000) != (v4 & 0xfffe0000)) {
         return;
     }
     v8 = (void *)v5->f0x0_64;

@@ -2,13 +2,15 @@
 #include "imports.h"
 #include "unsorted/141621d40.h"
 
-void sub_141621d40(struct s_141621d40_0 *a1)
+int32_t sub_141621d40(struct s_141621d40_0 *a1)
 {
+    uint32_t v1;
     uint32_t local_14;
 
     sub_141621d70(&local_14);
-    a1->f0xf88c_32 = local_14;
-    return;
+    v1 = local_14;
+    a1->f0xf88c_32 = v1;
+    return v1;
 }
 
 void sub_141621d70(void *a1)

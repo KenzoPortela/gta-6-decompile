@@ -4,7 +4,6 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140004ce0.h"
 #include "unsorted/14000cce0.h"
-#include "unsorted/14001ae10.h"
 #include "unsorted/1405f3a40.h"
 #include "unsorted/140880ac0.h"
 #include "unsorted/1424a67a0.h"
@@ -155,9 +154,9 @@ void sub_1453333f0(uint64_t a1, struct s_1453333f0_1 *a2, struct s_1453333f0_2 *
                 }
             }
             if (v31 >= v30) break;
-            if (*(uint32_u *)local_140 == v1) break;
-            v29 = v29 + 16;
             v31 = v31 + 1;
+            v29 = v29 + 16;
+            if (*(uint32_u *)local_140 == v1) break;
         }
     }
     v55 = (struct s_1453333f0_33 *)local_138;

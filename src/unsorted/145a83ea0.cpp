@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/14004ca20.h"
 #include "unsorted/140080df0.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/1401d5fa0.h"
 #include "unsorted/1401f7500.h"
 #include "unsorted/1403e4590.h"
@@ -42,18 +42,18 @@ int32_t class_146354fa0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = ((uint64_t)(sub_144f01400(v1->f0x9c_32)));
+    v2 = sub_144f01400(v1->f0x9c_32);
     if (v2 == 0) {
         v3 = NULL;
     } else {
-        v3 = (struct s_145a84040_1 *)sub_145456240(((struct s_1402112f0_0 *)(v2 + 16)));
+        v3 = (struct s_145a84040_1 *)sub_145456240(v2 + 16);
     }
     if ((uint8_t)sub_145a84040(v1, v3) == 0) {
         return 0;
     }
     v4 = (struct s_145a83ea0_33 *)sub_144da10f0(v1->f0x9c_32);
     if (v4 != NULL) {
-        v5 = (struct s_1403e9870_0 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v4->f0x650_64)), 207);
+        v5 = (struct s_1403e9870_0 *)sub_144f3ea40(v4->f0x650_64, 207);
         if (v5 != NULL) {
             if ((uint8_t)sub_1403e9870(v5, v1, __noarg) == 0) {
                 return 0;
@@ -76,9 +76,9 @@ int8_t sub_145a83f40(struct s_145a83f40_0 *a1)
     }
     v3 = sub_144f3aef0(v1);
     if (v3 != 0) {
-        v4 = sub_1450e52e0(((void *)(v3 + 16)), 59);
+        v4 = sub_1450e52e0(v3 + 16, 59);
         if ((uint32_t)v4 != 0) {
-            if ((uint32_t)sub_144dc06c0((uint32_t)v4) <= 0x752f) {
+            if ((uint32_t)sub_144dc06c0((uint32_t)v4, 59)   <= 0x752f) {
                 return 0;
             }
         }
@@ -112,7 +112,7 @@ int32_t sub_145a83fc0(struct s_145a83fc0_0 *a1)
     }
     v3 = (struct s_145a83fc0_33 *)sub_140558120(a1->f0x9c_32, 0);
     if (v3 != NULL) {
-        if ((uint8_t)sub_1452fec40(v3->f0xd0_32, ((struct class_1463c0040 *)(v3->f0x1e0_64)), 0) != 0) {
+        if ((uint8_t)sub_1452fec40(v3->f0xd0_32, v3->f0x1e0_64, 0) != 0) {
             return 0;
         }
         v2 = 0;

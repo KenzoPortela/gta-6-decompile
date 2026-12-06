@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/144534530.h"
 #include "unsorted/14018d860.h"
-uint64_t sub_14240aab0(FD_ANYARGS);
 
 uint64_t class_146629100::vf70()
 {

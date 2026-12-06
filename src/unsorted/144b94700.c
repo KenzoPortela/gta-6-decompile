@@ -7,22 +7,23 @@
 
 void sub_144b94700(void *a1, uint32_t a2)
 {
-    uint64_t v1, v2;
-    void *v3, *v4;
-    struct s_1452e2b10_0 *v5;
+    uint64_t v1, v2, v3;
+    void *v4, *v5;
+    struct s_1452e2b10_0 *v6;
 
     v1 = a2;
-    v2 = 0;
+    v2 = (v1 << 3) + (v1 << 4);
+    v3 = 0;
     do {
-        v3 = a1 + v2;
-        v4 = v3 + 8;
-        v5 = *(ptr_u *)v4;
-        if (v5 != NULL) {
-            sub_1452e2b10(v5, *(uint16_u *)v3);
+        v4 = a1 + v3;
+        v5 = v4 + 8;
+        v6 = *(ptr_u *)v5;
+        if (v6 != NULL) {
+            sub_1452e2b10(v6, *(uint16_u *)v4);
         }
-        *(uint64_u *)v4 = 0;
-        v2 = v2 + 24;
-    } while ((v1 << 3) + (v1 << 4) != v2);
+        *(uint64_u *)v5 = 0;
+        v3 = v3 + 24;
+    } while (v2 != v3);
     if (a1 == NULL) {
         return;
     }

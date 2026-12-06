@@ -49,7 +49,7 @@ struct s_14183f6f0_1;
 extern const v256_t g_146170d00;
 
 struct s_14183f490_0 *sub_14183f490(struct s_14183f490_0 *a1, struct s_14183f6f0_1 *a2);
-int8_t sub_14183f550(struct s_14183f550_0 *a1, uint32_t a2);
+void sub_14183f550(struct s_14183f550_0 *a1, uint32_t a2);
 struct s_14183f650_0 *sub_14183f650(struct s_14183f650_0 *a1);
 int8_t sub_14183f680(void *a1, uint16_t a2, int32_t a3, void *a4);
 void sub_14183f6f0(struct s_14183f6f0_0 *a1, struct s_14183f6f0_1 *a2);

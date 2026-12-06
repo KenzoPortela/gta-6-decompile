@@ -62,8 +62,8 @@ int8_t sub_1459474a0(void *a1);
 float sub_1459474f0(void *a1, float a2, float a3, float a4);
 void sub_145947630(struct class_146722510 *a1, struct s_145947630_1 *a2);
 int32_t sub_145948b40(uint32_t a1);
-uint128_t sub_145948b50(void *a1, void *a2);
-uint128_t sub_145948b60(void *a1, void *a2);
+void sub_145948b50(void *a1, void *a2);
+void sub_145948b60(void *a1, void *a2);
 uint128_t sub_145948b70(uint32_t a1, uint128_t a2, uint128_t a3);
 float sub_145948ba0(struct class_146722510 *a1, struct s_145948ba0_1 *a2);
 

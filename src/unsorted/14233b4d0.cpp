@@ -5,15 +5,15 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/145870e60.h"
 
-void sub_14233b4d0(void)
+struct class_1461bde90 *sub_14233b4d0(void)
 {
     struct class_1461bde90 *v1;
 
-    v1 = (struct class_1461bde90 *)sub_144d9c160(120);
+    v1 = (struct class_1461bde90 *)sub_144d9c160(120, 8);
     if (v1 != NULL) {
         ((struct class_1461bde90 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_14233b500(uint64_t a1, struct class_1461bde90 *a2)
@@ -26,13 +26,13 @@ void sub_14233b500(uint64_t a1, struct class_1461bde90 *a2)
 
 struct class_1461bde90 *class_1461bde90::ctor()
 {
-    *(v256_u *)(((char *)((void *)this)) + 72) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 48) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 72) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 48) = v256(0, 0, 0, 0);
     ((struct class_1461b6a70 *)((struct class_1461b6a70 *)this))->ctor();
     this->f0x60_32 = 0;
     this->f0x68_64 = 0;
     this->f0x58_64 = (uint64_t)&g_146317120;
-    this->vt = ((struct class_1461bde90_vtbl *)((void *)&g_1461bde90));
+    this->vt = (void *)&g_1461bde90;
     this->f0x8_64 = (uint64_t)&g_1461bdf30;
     this->f0x10_64 = (uint64_t)&g_1461bdf40;
     this->f0x18_64 = (uint64_t)&g_1461bdf50;

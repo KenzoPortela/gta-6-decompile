@@ -20,7 +20,7 @@ int32_t class_1464e8e50::vf74(void *a2)
     if (v1 == NULL) {
         return 180;
     }
-    if ((uint8_t)VCALL(v1, 4)(v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 4))(v1)   == 0) {
         return 180;
     }
     v2 = (struct s_142db01b0_0 *)sub_14520f7a0(*(uint32_u *)(*(uint64_u *)a2 + 156));

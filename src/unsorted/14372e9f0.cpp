@@ -34,7 +34,8 @@ int8_t class_1464ef970::vf4(struct s_14004dc20_0 *a2)
             return v4 & v3;
         }
         v6 = 0;
-        while ((uint32_t)*(uint16_u *)(((char *)((void *)v2)) + (v6 << 2) + 850) << 16 != 0x1940000) {
+        for (;;) {
+            if ((uint32_t)*(uint16_u *)((void *)v2 + (v6 << 2) + 850) << 16 == 0x1940000) break;
             v6 = v6 + 1;
             if ((uint64_t)v5 == v6) {
                 v3 = v5;
@@ -42,9 +43,9 @@ int8_t class_1464ef970::vf4(struct s_14004dc20_0 *a2)
                 return v4 & v3;
             }
         }
-        v7 = (struct s_14372e9f0_34 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v2->f0x650_64)), 404);
+        v7 = (struct s_14372e9f0_34 *)sub_144f3ea40(v2->f0x650_64, 404);
         if (v7 != NULL) {
-            v8 = sub_144a2e1e0(((struct s_140001440_32 *)(v7->f0x10_64)), v7->f0xd0_32);
+            v8 = sub_144a2e1e0(v7->f0x10_64, v7->f0xd0_32);
             v4 = 1;
             v3 = v8;
             return v4 & v3;

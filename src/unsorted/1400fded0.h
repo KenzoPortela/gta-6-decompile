@@ -62,12 +62,12 @@ struct s_1400fded0_0;
 struct s_1400fded0_0;
 struct s_1400fded0_0;
 
-void sub_1400fded0(struct s_1400fded0_0 *a1);
+uint64_t sub_1400fded0(struct s_1400fded0_0 *a1);
 void sub_1400fdf90(struct s_1400fdf90_0 *a1, uint64_t a2, uint8_t a3);
-void sub_1400fe120(struct s_1400fe120_0 *a1, uint64_t a2);
-void sub_1400fe170(struct s_1400fe120_0 *a1, uint8_t a2);
-void sub_1400fe1a0(struct s_1400fe120_0 *a1, uint32_t a2);
-void sub_1400fe1d0(struct s_1400fe1d0_0 *a1);
+uint64_t sub_1400fe120(struct s_1400fe120_0 *a1, uint64_t a2);
+uint64_t sub_1400fe170(struct s_1400fe120_0 *a1, uint8_t a2);
+uint64_t sub_1400fe1a0(struct s_1400fe120_0 *a1, uint32_t a2);
+uint64_t sub_1400fe1d0(struct s_1400fe1d0_0 *a1);
 
 #ifdef __cplusplus
 }

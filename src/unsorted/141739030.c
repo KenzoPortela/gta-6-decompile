@@ -12,11 +12,12 @@
 
 void sub_141739030(struct s_141739030_0 *a1, struct s_141739030_1 *a2)
 {
-    uint64_t v1, v3, v4, v5, v9, v10, v11, v13, v14, v17, v19, v20, v22, v23, v24;
+    uint64_t v1, v3, v4, v5, v9, v10, v11, v13, v14, v17, v19, v20, v21, v23, v24;
     struct s_141739030_32 *v2;
-    void *v6, *v7, *v12, *v15, *v16, *v18;
+    void *v6, *v12, *v15, *v16, *v18;
+    struct class_14663bde0 *v7;
     struct s_141739030_33 *v8;
-    struct s_141739030_34 *v21;
+    struct s_141739030_34 *v22;
 
     if ((void *)a1 == a2) {
         return;
@@ -38,7 +39,7 @@ void sub_141739030(struct s_141739030_0 *a1, struct s_141739030_1 *a2)
             v4 = v4 + 56;
         } while (v5 <= v3);
         v7 = *(ptr_u *)&g_14abcc310;
-        VCALL(v7, 12)(v7, a1->f0x58_64);
+        v7->vt->vf12__purecall(v7, a1->f0x58_64);
         a1->f0x58_64 = 0;
     }
     v8 = (struct s_141739030_33 *)a2->f0x58_64;
@@ -85,17 +86,17 @@ L_b3:
     v19 = a2->f0x40_64;
     v20 = a1->f0x40_64;
     sub_141496eb0((void *)a1 + 56, a1->f0x50_64, v19);
+    v21 = v19 - v20;
     if (v19 > v20) {
-        v21 = (struct s_141739030_34 *)((v20 << 5) + a1->f0x38_64);
-        v22 = v19 - v20;
+        v22 = (struct s_141739030_34 *)((v20 << 5) + a1->f0x38_64);
         do {
-            if (v21 != NULL) {
-                v21->f0x0_32 = 0;
-                v21->f0x8_64 = 0;
+            if (v22 != NULL) {
+                v22->f0x0_32 = 0;
+                v22->f0x8_64 = 0;
             }
-            v21 = (void *)v21 + 32;
-            v22 = v22 - 1;
-        } while (v22 != 0);
+            v22 = (void *)v22 + 32;
+            v21 = v21 - 1;
+        } while (v21 != 0);
     }
     if (a1->f0x40_64 != 0) {
         v23 = 0;

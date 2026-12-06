@@ -113,11 +113,11 @@ void sub_1427c2860(struct s_1427c2860_0 *a1, struct s_1427c2860_1 *a2, int64_t a
 int32_t sub_1427c2f60(uint32_t a1);
 void sub_1427c2fb0(struct s_1427c2fb0_0 *a1);
 void sub_1427c3000(void *a1);
-uint64_t sub_1427c30e0(void *a1, uint32_t a2, uint32_t a3, uint32_t a4);
+void sub_1427c30e0(void *a1, uint32_t a2, uint32_t a3, uint32_t a4);
 uint64_t sub_1427c3340(uint32_t a1);
 void sub_1427c33f0(void *a1, int64_t a2, uint64_t a3, struct s_1427c33f0_3 *a4);
 void sub_1427c3550(struct s_1427c3550_0 *a1, struct s_1427c3550_1 *a2, struct s_1427c3550_2 *a3);
-uint64_t sub_1427c3690(struct s_1427c3690_0 *a1, void *a2);
+void sub_1427c3690(struct s_1427c3690_0 *a1, void *a2);
 void sub_1427c3990(void *a1, void *a2);
 void sub_1427c4240(void *a1, void *a2);
 void sub_1427c4560(struct s_1427c4560_0 *a1, void *a2);

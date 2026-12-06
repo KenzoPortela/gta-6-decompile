@@ -6,15 +6,15 @@
 #include "unsorted/144352b40.h"
 #include "unsorted/144d9a260.h"
 
-void sub_144352c50(void)
+struct s_144352d10_0 *sub_144352c50(void)
 {
     struct s_144352d10_0 *v1;
 
-    v1 = (struct s_144352d10_0 *)sub_144d9c160(32);
+    v1 = (struct s_144352d10_0 *)sub_144d9c160(32, 8);
     if (v1 != NULL) {
         sub_144352d10(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_144352c80(uint64_t a1, struct s_144352d10_0 *a2)
@@ -33,8 +33,8 @@ void sub_144352c90(uint64_t a1, struct s_144352ca0_0 *a2)
 void sub_144352ca0(struct s_144352ca0_0 *a1)
 {
     uint16_t v1;
-    uint64_t v2, v3;
-    struct s_144352b40_0 *v4;
+    uint64_t v2, v3, v4;
+    struct s_144352b40_0 *v5;
 
     v1 = a1->f0x18_16;
     if (v1 == 0) {
@@ -46,15 +46,16 @@ void sub_144352ca0(struct s_144352ca0_0 *a1)
         }
         return;
     }
-    v3 = 0;
+    v3 = (uint32_t)v1 << 4;
+    v4 = 0;
     do {
-        v4 = *(ptr_u *)(a1->f0x10_64 + v3 + 8);
-        if (v4 != NULL) {
-            sub_144352b40(v4);
-            sub_144d9c130(v4);
+        v5 = *(ptr_u *)(a1->f0x10_64 + v4 + 8);
+        if (v5 != NULL) {
+            sub_144352b40(v5);
+            sub_144d9c130(v5, 56);
         }
-        v3 = v3 + 16;
-    } while ((uint32_t)v1 << 4 != v3);
+        v4 = v4 + 16;
+    } while (v3 != v4);
     if (a1->f0x1a_16 != 0) {
         v2 = a1->f0x10_64;
         if (v2 != 0) {

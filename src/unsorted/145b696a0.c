@@ -10,15 +10,17 @@
 #include "unsorted/14504c1b0.h"
 #include "unsorted/14529c130.h"
 
-void sub_145b696a0(void)
+uint64_t sub_145b696a0(void)
 {
+    uint64_t v1;
+
     sub_145b696d0();
-    sub_141eed8f0(sub_14504c1b0());
+    v1 = sub_141eed8f0(sub_14504c1b0());
     *(uint8_t *)&g_146add847 = 1;
-    return;
+    return v1;
 }
 
-int32_t sub_145b696d0(void)
+void sub_145b696d0(void)
 {
     struct s_141b78860_0 *v1;
     struct class_146197d60 *v2;
@@ -45,5 +47,5 @@ int32_t sub_145b696d0(void)
     }
     *(uint64_u *)&g_14849b768 = 0;
     *(uint64_u *)&g_14849b778 = 0;
-    return 0;
+    return;
 }

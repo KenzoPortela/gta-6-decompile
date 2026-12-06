@@ -5,11 +5,10 @@
 #include "unsorted/1419bf8a0.h"
 #include "unsorted/1419bf920.h"
 
-int8_t sub_1457f8840(struct s_1457f8840_0 *a1, void *a2)
+void sub_1457f8840(struct s_1457f8840_0 *a1, void *a2)
 {
-    uint8_t v1;
-    uint32_t v2;
-    void *v3, *v4;
+    uint32_t v1;
+    void *v2, *v3;
 
     for (;;) {
         sub_1419bf8a0(a1);
@@ -32,24 +31,23 @@ int8_t sub_1457f8840(struct s_1457f8840_0 *a1, void *a2)
         *(uint8_t *)(a2 + 16) = a1->f0x13_8;
         *(uint8_t *)(a2 + 17) = a1->f0x12_8;
         *(uint8_t *)(a2 + 18) = a1->f0x11_8;
-        v1 = a1->f0x10_8;
-        *(uint8_t *)(a2 + 19) = v1;
+        *(uint8_t *)(a2 + 19) = a1->f0x10_8;
         *(v256_u *)((void *)a1 + 64) = v256(0, 0, 0, 0);
         *(v256_u *)((void *)a1 + 32) = v256(0, 0, 0, 0);
         *(v256_u *)a1 = v256(0, 0, 0, 0);
-        v2 = a1->f0xe0_32;
-        if (v2 == 0) break;
-        v3 = (void *)a1 + 96;
-        v4 = (void *)a1 + 128;
-        *(v256_u *)v4 = v256(0, 0, 0, 0);
+        v1 = a1->f0xe0_32;
+        if (v1 == 0) break;
+        v2 = (void *)a1 + 96;
+        v3 = (void *)a1 + 128;
         *(v256_u *)v3 = v256(0, 0, 0, 0);
-        memcpy(v3, (void *)a1 + 160, v2);
+        *(v256_u *)v2 = v256(0, 0, 0, 0);
+        memcpy(v2, (void *)a1 + 160, v1);
+        *(v256_u *)v2 = xor256(*(v256_u *)v2, v256(0x5c5c5c5c5c5c5c5c, 0x5c5c5c5c5c5c5c5c, 0x5c5c5c5c5c5c5c5c, 0x5c5c5c5c5c5c5c5c));
         *(v256_u *)v3 = xor256(*(v256_u *)v3, v256(0x5c5c5c5c5c5c5c5c, 0x5c5c5c5c5c5c5c5c, 0x5c5c5c5c5c5c5c5c, 0x5c5c5c5c5c5c5c5c));
-        *(v256_u *)v4 = xor256(*(v256_u *)v4, v256(0x5c5c5c5c5c5c5c5c, 0x5c5c5c5c5c5c5c5c, 0x5c5c5c5c5c5c5c5c, 0x5c5c5c5c5c5c5c5c));
         sub_1414995b0(a1);
-        sub_1419bf920(a1, v3, 64);
+        sub_1419bf920(a1, v2, 64);
         sub_1419bf920(a1, a2, 20);
         a1->f0xe0_32 = 0;
     }
-    return v1;
+    return;
 }

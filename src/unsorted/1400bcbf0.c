@@ -7,7 +7,7 @@
 
 void class_14652b870__vf19(struct class_14652b870 *self)
 {
-    if ((uint8_t)self->vt->vf5(self)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))self->vt->vf5)(self)   == 0) {
         sub_144ed5810(self); return;
     }
     if (self->f0x18_64 == 0) {

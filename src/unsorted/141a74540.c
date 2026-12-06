@@ -44,7 +44,7 @@ void sub_141a74620(void *a1, void *a2, uint32_t a3)
     return;
 }
 
-int32_t sub_141a74640(void *a1, void *a2, uint32_t a3)
+void sub_141a74640(void *a1, void *a2, uint32_t a3)
 {
     uint64_t v1;
 
@@ -54,5 +54,5 @@ int32_t sub_141a74640(void *a1, void *a2, uint32_t a3)
         v1 = 96;
     }
     *(uint128_t *)a2 = *(uint128_t *)(a1 + v1);
-    return v1;
+    return;
 }

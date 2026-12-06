@@ -8,7 +8,7 @@
 #include "unsorted/144dc06c0.h"
 #include "unsorted/144eea5f0.h"
 
-void class_1464c1510::vf46(void *a2)
+uint64_t class_1464c1510::vf46(void *a2)
 {
     struct s_140079270_0 *v1;
     uint32_t v2, v3;
@@ -18,11 +18,12 @@ void class_1464c1510::vf46(void *a2)
     v1 = (struct s_140079270_0 *)sub_144d9f7c0(*(uint32_u *)(*(uint64_u *)a2 + 156));
     if (v1 == NULL) {
         this->f0x980_32 = 0;
-        return;
+        return (uint64_t)v1;
     }
-    if ((uint8_t)sub_144eea730(v1, 1, 0) == 0) {
+    v1 = (struct s_140079270_0 *)sub_144eea730(v1, 1, 0);
+    if ((uint8_t)(uint64_t)v1 == 0) {
         this->f0x980_32 = 0;
-        return;
+        return (uint64_t)v1;
     }
     v2 = this->f0x980_32;
     if (v2 == 0) {
@@ -32,9 +33,10 @@ void class_1464c1510::vf46(void *a2)
     } else {
         v4 = v2;
     }
-    if ((uint32_t)sub_144dc06c0(v4) < 2501) {
-        return;
+    v1 = (struct s_140079270_0 *)sub_144dc06c0(v4);
+    if ((uint32_t)(uint64_t)v1 < 2501) {
+        return (uint64_t)v1;
     }
     this->f0x984_8 = 1;
-    return;
+    return (uint64_t)v1;
 }

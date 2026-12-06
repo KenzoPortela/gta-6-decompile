@@ -23,8 +23,8 @@ struct s_140003fc0_0;
 struct s_1453b5050_1;
 struct s_140007b80_0;
 
-void sub_1453b5070(struct s_1453b5070_0 *a1, struct s_1453b5070_1 *a2, uint64_t a3);
-void sub_1453b5140(uint32_t a1, void *a2, struct s_1453b5140_2 *a3);
+uint64_t sub_1453b5070(struct s_1453b5070_0 *a1, struct s_1453b5070_1 *a2, uint64_t a3);
+uint64_t sub_1453b5140(uint32_t a1, void *a2, struct s_1453b5140_2 *a3);
 
 #ifdef __cplusplus
 }

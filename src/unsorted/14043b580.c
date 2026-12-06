@@ -8,12 +8,12 @@ float sub_14043b580(uint32_t a1)
 {
     int32_t v1;
     struct s_14043b580_32 *v2;
-    uint32_t v3, v4, v6, v14;
-    uint64_t v5, v9, v12, v15, v16, v17;
+    uint32_t v3, v4, v6, v15;
+    uint64_t v5, v9, v11, v13, v16, v17, v18;
     int64_t v7;
     uint16_t v8, v10;
-    void *v11;
-    struct s_14043b580_33 *v13;
+    void *v12;
+    struct s_14043b580_33 *v14;
     uint8_t local_98[60];
     uint8_t local_5c[28];
 
@@ -38,23 +38,24 @@ float sub_14043b580(uint32_t a1)
         v9 = v8 * *(uint32_u *)&local_98[52];
         v10 = *(uint16_u *)(*(uint64_u *)&local_98[40] + v9 + 32);
         if (v10 == 0) goto continue_14043b67f;
-        v11 = *(ptr_u *)(*(uint64_u *)&local_98[40] + v9 + 24);
-        v12 = 0;
+        v11 = (uint32_t)v10 << 3;
+        v12 = *(ptr_u *)(*(uint64_u *)&local_98[40] + v9 + 24);
+        v13 = 0;
         do {
-            v13 = *(ptr_u *)(v11 + v12);
-            sub_14555bd40(v13->f0x0_32, v13->f0x8_32, local_5c);
-            v14 = *(uint32_u *)local_5c & 0xfffffff;
-            if ((uint8_t)(v3 != 0xfffffff ? (uint32_t)((v14 == v3) & (v14 != 0xfffffff)) : (uint32_t)(v14 == 0xfffffff)) == 1) {
-                v15 = *(uint64_u *)&local_98[40] + v9;
-                v16 = *(uint64_u *)(v15 + 8);
-                v17 = *(uint64_u *)v15;
-                *(uint32_u *)local_5c = (uint32_t)clz64(v16) >> 4;
-                *(uint32_u *)&local_5c[4] = ((uint32_t)clz64(v17) >> 4) + 4;
+            v14 = *(ptr_u *)(v12 + v13);
+            sub_14555bd40(v14->f0x0_32, v14->f0x8_32, local_5c);
+            v15 = *(uint32_u *)local_5c & 0xfffffff;
+            if ((uint8_t)(v3 != 0xfffffff ? (uint32_t)((v15 == v3) & (v15 != 0xfffffff)) : (uint32_t)(v15 == 0xfffffff)) == 1) {
+                v16 = *(uint64_u *)&local_98[40] + v9;
+                v17 = *(uint64_u *)(v16 + 8);
+                v18 = *(uint64_u *)v16;
+                *(uint32_u *)local_5c = (uint32_t)clz64(v17) >> 4;
+                *(uint32_u *)&local_5c[4] = ((uint32_t)clz64(v18) >> 4) + 4;
                 *(uint32_u *)&local_5c[8] = 4;
-                return (float)(int32_t)(7 - *(uint32_u *)(local_98 + ((((v17 | v16) == 0) + (uint32_t)(v16 == 0)) << 2) + 60));
+                return (float)(int32_t)(7 - *(uint32_u *)(local_98 + ((((v18 | v17) == 0) + (uint32_t)(v17 == 0)) << 2) + 60));
             }
-            v12 = v12 + 8;
-        } while ((uint32_t)v10 << 3 != v12);
+            v13 = v13 + 8;
+        } while (v11 != v13);
     continue_14043b67f:
         if (v7 > 1) {
             v7 = v7 - 1;

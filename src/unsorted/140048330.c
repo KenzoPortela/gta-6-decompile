@@ -3,7 +3,7 @@
 #include "unsorted/140048330.h"
 #include "unsorted/1452dca40.h"
 
-void sub_140048330(struct s_140048330_0 *a1, struct s_140048330_1 *a2)
+uint64_t sub_140048330(struct s_140048330_0 *a1, struct s_140048330_1 *a2)
 {
     int32_t v1;
     uint64_t v2;
@@ -19,5 +19,5 @@ void sub_140048330(struct s_140048330_0 *a1, struct s_140048330_1 *a2)
     a2->f0x4c_32 = v1;
     a2->f0x28_32 = a2->f0x30_32;
     a2->f0x40_32 = a1->f0xd8_32;
-    VCALL(a1, 17)(a1); return;
+    return VCALL(a1, 17)(a1);
 }

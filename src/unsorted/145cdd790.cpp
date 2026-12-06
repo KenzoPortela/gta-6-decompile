@@ -19,10 +19,10 @@ void class_146311fe0::vf59(struct class_146209ce0 *a2)
         if (this->f0x4d0_8 != 0) {
             v1 = (struct s_140b1fe60_0 *)((struct class_146209ce0 *)(a2))->vf113();
             local_120 = 0;
-            sub_141d08000(&local_120, ((void *)("%p_mask")), this);
-            v2 = ((char *)((void *)this)) + 664;
-            sub_140b1fe60(v1, ((struct s_14052fd40_0 *)(v2)), ((uint64_t)(&local_120)), 2);
-            sub_141a328a0(((struct s_14052fd40_0 *)(((struct class_146209ce0 *)((struct class_146209ce0 *)this))->vf113())), ((struct s_14052fd40_0 *)(v2)), 0);
+            sub_141d08000(&local_120, "%p_mask", this);
+            v2 = (void *)this + 664;
+            sub_140b1fe60(v1, v2, &local_120, 2);
+            sub_141a328a0(((struct class_146209ce0 *)((struct class_146209ce0 *)this))->vf113(), v2, 0);
         }
     }
     return;

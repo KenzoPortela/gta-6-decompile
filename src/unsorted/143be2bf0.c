@@ -48,9 +48,8 @@ void sub_143be2bf0(uint8_t a1, uint32_t a2, struct s_143be2bf0_2 *a3)
         if ((uint32_t)v7 == v6) {
             return;
         }
-        v8 = a3->f0x14_32;
+        v8 = atomic_cas32((uint64_t)&a3->f0x14_32, (uint32_t)v7, (uint32_t)(v7 + 1));
         v9 = (uint32_t)v7 == v8;
-        a3->f0x14_32 = v9 ? (uint32_t)(v7 + 1) : v8;
         v10 = v9 ? v7 : (uint64_t)v8;
         if ((uint32_t)v7 != v8) {
             v7 = v10;

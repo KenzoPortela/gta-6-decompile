@@ -8,18 +8,19 @@
 void sub_142acfc50(uint64_t a1, struct s_142acfc50_1 *a2)
 {
     uint16_t v1;
-    uint64_t v2, v3;
+    uint64_t v2, v3, v4;
 
     v1 = a2->f0x12_16;
     if (v1 == 0) {
         return;
     }
     v2 = a2->f0x8_64;
-    v3 = 8;
+    v3 = (uint64_t)v1 * 0xffffffffffffff70;
+    v4 = 8;
     for (;;) {
-        sub_142acfcb0(v2 + v3);
-        if ((uint64_t)v1 * 0xffffffffffffff70 + v3 != -136) {
-            v3 = v3 + 144;
+        sub_142acfcb0(v2 + v4);
+        if (v3 + v4 != -136) {
+            v4 = v4 + 144;
         } else {
             break;
         }

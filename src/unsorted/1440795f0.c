@@ -55,11 +55,11 @@ int32_t sub_1440795f0(struct s_140115900_0 *a1, struct s_140115720_0 *a2, struct
     if ((*(uint8_t *)((v6 != NULL ? (uint64_t)v6 : *(uint64_u *)&g_14abcd240 + 104) + 18) & 0x10) != 0) {
         sub_144ec6720();
         sub_140115780(v5);
-        sub_144d9c130(v5);
+        sub_144d9c130(v5, 40);
         sub_144ec6670();
         return v3;
     }
     sub_140115780(v5);
-    sub_144d9c130(v5);
+    sub_144d9c130(v5, 40);
     return v3;
 }

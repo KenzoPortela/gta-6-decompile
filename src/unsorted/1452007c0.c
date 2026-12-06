@@ -145,7 +145,7 @@ void sub_145200830(struct s_145200830_0 *a1, struct s_145200830_1 *a2, struct s_
     do {
         v25 = a1->f0x1d8_64 + v23;
         v26 = (void *)(v25 + 173);
-        if (*(uint8_t *)v26 != 1) goto continue_145200a50;
+        if (*(uint8_t *)v26 != 1) goto continue_b19;
         v27 = *(float_u *)&g_1492e1a98;
         v28 = (uint128_t)*(uint32_u *)(v25 + 24) ^ u128(0x8000000080000000, 0x8000000080000000);
         v29 = (*(float_u *)(v25 + 8) - v7) * (1.0f / (v10 - v7));
@@ -181,7 +181,7 @@ void sub_145200830(struct s_145200830_0 *a1, struct s_145200830_1 *a2, struct s_
         if (v32 > v34) {
             *(uint8_t *)v26 = 0;
         }
-    continue_145200a50:
+    continue_b19:
         v24 = v24 + 1;
         v23 = v23 + 192;
     } while (v24 < a1->f0x1d4_32);
@@ -207,10 +207,10 @@ int8_t sub_145200c60(uint32_t a1, uint32_t a2)
     return (a1 - 1 < 2) & (a2 == 0);
 }
 
-uint128_t sub_145200c70(void *a1, void *a2, struct s_145200c70_2 *a3)
+void sub_145200c70(void *a1, void *a2, struct s_145200c70_2 *a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
-        v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38;
+        v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37;
     void *v9;
     float v22, v23;
 
@@ -257,10 +257,9 @@ uint128_t sub_145200c70(void *a1, void *a2, struct s_145200c70_2 *a3)
     v35 = v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v24), v_shuffle32x4(v33, v33, 2, 0, 5, 7), v_fmul32x4(v_shuffle32x4(v33, v33, 1, 2, 4, 7), v25)), v_shuffle32x4(v26, v26, 0, 0, 0, 0));
     v36 = v_fadd32x4(v35, v16);
     v37 = v_fsub32x4(v16, v35);
-    v38 = v_fadd32x4(v37, v34);
     *(uint128_t *)(a1 + 48) = v_fadd32x4(v36, v34);
     *(uint128_t *)(a1 + 64) = v_fsub32x4(v36, v34);
     *(uint128_t *)(a1 + 80) = v_fsub32x4(v37, v34);
-    *(uint128_t *)(a1 + 96) = v38;
-    return v38;
+    *(uint128_t *)(a1 + 96) = v_fadd32x4(v37, v34);
+    return;
 }

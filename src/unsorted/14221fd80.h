@@ -52,7 +52,7 @@ int32_t sub_1422203a0(void *a1, struct s_1422203a0_1 *a2, void *a3, uint32_t a4,
 void sub_1422208d0(void *a1, void *a2, uint32_t a3, void *a4);
 int32_t sub_142220910(uint32_t a1, uint32_t a2);
 void *sub_142220920(uint32_t a1, void *a2, uint32_t a3, void *a4);
-int32_t sub_142220940(uint64_t a1, uint32_t a2, void *a3, uint32_t a4, uint64_t a5);
+void sub_142220940(uint64_t a1, uint32_t a2, void *a3, uint32_t a4, uint64_t a5);
 int32_t sub_142220960(void *a1, void *a2, uint64_t a3);
 uint64_t sub_1422209f0(uint32_t a1, void *a2, uint32_t a3, void *a4);
 int32_t sub_142220a20(uint64_t a1);

@@ -17,7 +17,7 @@ int32_t sub_14203cc50(struct s_14203cc50_0 *a1, struct s_14203cc50_1 *a2)
     uint32_t local_28;
     uint32_t local_24;
 
-    if ((uint8_t)VCALL(a2, 3)(a2, 0x9b1f0758)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 3))(a2, 0x9b1f0758)   != 0) {
         sub_140019da0(a2->f0x8_32, &local_2c);
         v1 = a2->f0xc_32;
         sub_140019da0(v1, &local_24);
@@ -37,19 +37,19 @@ int32_t sub_14203cc50(struct s_14203cc50_0 *a1, struct s_14203cc50_1 *a2)
         *(uint32_u *)(v7 + 156) = v4;
         *(uint8_t *)(v7 + 160) = 0;
     } else {
-        if ((uint8_t)VCALL(a2, 3)(a2, 0xf11195d7)   == 0) {
-            if ((uint8_t)VCALL(a2, 3)(a2, 0x919ed64a)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 3))(a2, 0xf11195d7)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 3))(a2, 0x919ed64a)   == 0) {
                 v8 = 0;
             } else {
                 v9 = (struct s_14203cc50_33 *)a2->f0x10_64;
                 if (v9 == NULL) {
                     v8 = 0;
-                } else if ((uint8_t)VCALL(v9, 3)(v9, 0xf11195d7)   == 0) {
+                } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 3))(v9, 0xf11195d7)   == 0) {
                     v8 = 0;
                 } else {
                     v10 = (void *)a2->f0x8_64;
                     if (v10 != NULL) {
-                        if ((uint8_t)VCALL(v10, 4)(v10, *(uint64_u *)(a1->f0x10_64 + 32))   == 0) {
+                        if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 4))(v10, *(uint64_u *)(a1->f0x10_64 + 32))   == 0) {
                             v8 = 0;
                             goto L_b5;
                         }

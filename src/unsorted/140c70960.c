@@ -14,7 +14,7 @@ void *sub_140c70960(uint32_t a1)
     struct s_140c70960_34 *v3;
     uint32_t v4;
     void *v5;
-    uint64_t v6, v7;
+    uint64_t v6, v7, v8;
 
     v1 = (struct s_140c70960_32 *)sub_144fa1860(a1);
     if (v1 == NULL || (v1->f0xe40_8 & 0x20) == 0) {
@@ -33,14 +33,15 @@ void *sub_140c70960(uint32_t a1)
         return NULL;
     }
     v5 = (void *)v3->f0x18_64;
-    v6 = 0;
+    v6 = (uint64_t)v4 << 3;
+    v7 = 0;
     for (;;) {
-        v7 = sub_14422bb60(*(uint64_u *)(v5 + v6));
-        if (v7 != 0) break;
-        v6 = v6 + 8;
-        if ((uint64_t)v4 << 3 == v6) {
+        v8 = sub_14422bb60(*(uint64_u *)(v5 + v7));
+        if (v8 != 0) break;
+        v7 = v7 + 8;
+        if (v6 == v7) {
             return NULL;
         }
     }
-    return (void *)(v7 + 32);
+    return (void *)(v8 + 32);
 }

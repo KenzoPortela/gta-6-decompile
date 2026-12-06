@@ -5,11 +5,13 @@
 #include "unsorted/141b5cb70.h"
 #include "unsorted/1421129a0.h"
 
-void sub_145e6ee30(struct s_141b5cb70_0 *a1)
+uint64_t sub_145e6ee30(struct s_141b5cb70_0 *a1)
 {
+    uint64_t v1;
     uint64_t local_10;
 
     sub_141b5cb70(a1, &local_10, 0x168b499d, 1, 0, 0x3f800000);
-    *(uint64_u *)&g_149e48468 = local_10;
-    return;
+    v1 = local_10;
+    *(uint64_u *)&g_149e48468 = v1;
+    return v1;
 }

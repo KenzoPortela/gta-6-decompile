@@ -149,7 +149,7 @@ int32_t sub_140d1d7e0(struct s_140d1d7e0_0 *a1, uint32_t a2);
 void sub_140d1d9c0(struct s_140d1d9c0_0 *a1, uint64_t a2, uint64_t a3);
 int32_t sub_140d1dad0(struct s_140054d50_0 *a1, void *a2);
 void sub_140d1daf0(uint64_t a1, uint8_t a2);
-int32_t sub_140d1dc10(struct s_140d1dc10_0 *a1, void *a2, uint64_t a3);
+int32_t sub_140d1dc10(struct s_140d1dc10_0 *a1, uint64_t a2, uint64_t a3);
 
 #ifdef __cplusplus
 }

@@ -9,7 +9,7 @@
 #include "unsorted/1450e1520.h"
 #include "unsorted/145cb0300.h"
 
-void sub_1433c67d0(struct s_1433c67d0_0 *a1)
+uint64_t sub_1433c67d0(struct s_1433c67d0_0 *a1)
 {
     struct s_1433c67d0_32 *v1;
     struct s_1433c67d0_33 *v2;
@@ -39,9 +39,10 @@ void sub_1433c67d0(struct s_1433c67d0_0 *a1)
         *(uint32_u *)local_50 = 0;
     }
     if (((v4 == 0) | (v3 == 0)) == 0) {
-        if ((uint8_t)sub_140532b80(v3 + 16, v4 + 32, a1->f0x50_32, local_50) != 0) {
+        v4 = sub_140532b80(v3 + 16, v4 + 32, a1->f0x50_32, local_50);
+        if ((uint8_t)v4 != 0) {
             v1->f0xb70_8 = v1->f0xb70_8 | 2;
         }
     }
-    return;
+    return v4;
 }

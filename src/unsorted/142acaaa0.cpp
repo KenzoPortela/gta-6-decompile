@@ -13,13 +13,13 @@
 #include "unsorted/145168730.h"
 #include "unsorted/145896df0.h"
 
-void class_1463271a0::vf6()
+int8_t class_1463271a0::vf6()
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     v1 = sub_142acaad0(this->f0x10_32);
-    sub_142acab10((uint32_t)v1, this->f0x14_8, this->f0x15_8);
-    return;
+    v2 = sub_142acab10((uint32_t)v1, this->f0x14_8, this->f0x15_8);
+    return v2;
 }
 
 int32_t sub_142acaad0(uint32_t a1)
@@ -29,7 +29,7 @@ int32_t sub_142acaad0(uint32_t a1)
 
     v1 = (struct s_142acaad0_32 *)sub_145168730(a1);
     if (v1 != NULL) {
-        v2 = (struct s_142acaad0_33 *)sub_144fdec90(((struct s_14012eab0_0 *)(v1->f0x38_64)));
+        v2 = (struct s_142acaad0_33 *)sub_144fdec90(v1->f0x38_64);
         if (v2 != NULL) {
             return sub_144e23940(v2->f0x9c_32);
         }
@@ -62,7 +62,7 @@ int8_t sub_142acab10(int32_t a1, int32_t a2, uint8_t a3)
 
 struct class_14659e650 *class_146326cf0__vf5(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_14699a7d8));
+    return *(ptr_u *)&g_14699a7d8;
 }
 
 void sub_142acab70(uint64_t a1, struct class_146327160 *a2)
@@ -73,13 +73,13 @@ void sub_142acab70(uint64_t a1, struct class_146327160 *a2)
     return;
 }
 
-void class_146327160::vf6()
+int8_t class_146327160::vf6()
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     v1 = sub_142acabb0(this->f0x10_32, this->f0x14_32);
-    sub_142acab10((uint32_t)v1, this->f0x18_8, this->f0x19_8);
-    return;
+    v2 = sub_142acab10((uint32_t)v1, this->f0x18_8, this->f0x19_8);
+    return v2;
 }
 
 uint64_t sub_142acabb0(uint32_t a1, uint32_t a2)
@@ -88,9 +88,9 @@ uint64_t sub_142acabb0(uint32_t a1, uint32_t a2)
     uint8_t local_20[12];
     uint8_t local_14[12];
 
-    sub_1401807d0(((struct s_1401807d0_0 *)(local_14)), 0x29bf0dee, a2, a1);
+    sub_1401807d0(local_14, 0x29bf0dee, a2, a1);
     v1 = *(ptr_u *)&g_14a922f98;
     *(uint32_u *)&local_20[8] = *(uint32_u *)&local_14[8];
     *(uint64_u *)local_20 = *(uint64_u *)local_14;
-    return sub_14196f680(((struct s_14019bbb0_0 *)(((char *)(v1)) + 8)), ((struct s_14001b020_1 *)(local_20)));
+    return sub_14196f680(v1 + 8, local_20);
 }

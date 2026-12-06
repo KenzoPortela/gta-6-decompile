@@ -58,21 +58,20 @@ void sub_1450a4da0(struct s_1450a4da0_0 *a1, int32_t a2, struct s_1450a4da0_2 *a
     return;
 }
 
-uint128_t sub_1450a4f10(struct s_1450a4f10_0 *a1, void *a2, float a3)
+void sub_1450a4f10(struct s_1450a4f10_0 *a1, void *a2, float a3)
 {
-    uint128_t v1, v2;
-    void *v3;
+    uint128_t v1;
+    void *v2;
 
-    v1 = *(uint128_t *)a2;
-    v2 = (uint128_t)as_u32(a3 / a1->f0xd8_f32);
-    v3 = (void *)a1 + 80;
-    *(uint128_t *)v3 = v_fmuladd32x4(v1, v_shuffle32x4(v2, v2, 0, 0, 0, 0), *(uint128_u *)v3);
-    return v1;
+    v1 = (uint128_t)as_u32(a3 / a1->f0xd8_f32);
+    v2 = (void *)a1 + 80;
+    *(uint128_t *)v2 = v_fmuladd32x4(*(uint128_t *)a2, v_shuffle32x4(v1, v1, 0, 0, 0, 0), *(uint128_u *)v2);
+    return;
 }
 
-float sub_1450a4f30(struct s_1450a4f30_0 *a1, void *a2, void *a3, float a4, uint32_t a5)
+void sub_1450a4f30(struct s_1450a4f30_0 *a1, void *a2, void *a3, float a4, uint32_t a5)
 {
-    float v1, v2, v3, v4;
+    float v1, v2, v3;
 
     v1 = f32_fma(-a4, as_f32(a5), a1->f0x4_f32);
     *(float_u *)a2 = f32_max_x86(as_f32(as_u32(v1) ^ 0x80000000), v1);
@@ -80,9 +79,8 @@ float sub_1450a4f30(struct s_1450a4f30_0 *a1, void *a2, void *a3, float a4, uint
     *(float_u *)a3 = f32_sqrt(f32_fma(v2, v2, v1 * v1));
     v3 = 1.0f / a4;
     *(float_u *)a2 = v3 * *(float_u *)a2;
-    v4 = v3 * *(float_u *)a3;
-    *(float_u *)a3 = v4;
-    return v4;
+    *(float_u *)a3 = v3 * *(float_u *)a3;
+    return;
 }
 
 void sub_1450a4f90(void *a1, struct s_1450a4f90_1 *a2, int32_t a3)
@@ -107,9 +105,9 @@ void sub_1450a4f90(void *a1, struct s_1450a4f90_1 *a2, int32_t a3)
     return;
 }
 
-uint128_t sub_1450a5020(void *a1, void *a2)
+void sub_1450a5020(void *a1, void *a2)
 {
-    uint128_t v1, v3, v4, v5, v6, v7, v8, v12;
+    uint128_t v1, v3, v4, v5, v6, v7, v8;
     void *v2;
     float v9, v10, v11;
 
@@ -124,12 +122,10 @@ uint128_t sub_1450a5020(void *a1, void *a2)
     v9 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7)));
     v10 = as_f32(rsqrtss(as_u32(v9)));
     v11 = as_f32(rsqrtss((uint32_t)v8));
-    v12 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= as_f32((uint32_t)v8)), 0, 32) & insert128(v8, as_u32(f32_fma(f32_fma(-0.5f, v11 * v11 * as_f32((uint32_t)v8), 0.5f), v11, v11) * as_f32((uint32_t)v8)), 0, 32);
-    if (as_f32((uint32_t)v12) > as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v9) & as_u32(f32_fma(f32_fma(-0.5f, v10 * v10 * v9, 0.5f), v10, v10) * v9))) {
-        v12 = *(uint128_t *)a2;
-        *(uint128_t *)v2 = v12;
+    if (as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= as_f32((uint32_t)v8)), 0, 32) & insert128(v8, as_u32(f32_fma(f32_fma(-0.5f, v11 * v11 * as_f32((uint32_t)v8), 0.5f), v11, v11) * as_f32((uint32_t)v8)), 0, 32))) > as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v9) & as_u32(f32_fma(f32_fma(-0.5f, v10 * v10 * v9, 0.5f), v10, v10) * v9))) {
+        *(uint128_t *)v2 = *(uint128_t *)a2;
     }
-    return v12;
+    return;
 }
 
 void sub_1450a50e0(struct s_1450a50e0_0 *a1, struct s_1401e9d80_0 *a2, int32_t a3, void *a4, uint32_t a5)

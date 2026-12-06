@@ -11,7 +11,7 @@ __regs_t sub_142110f80(struct s_144ea40f0_0 *a1, void *a2, uint32_t a3, uint64_t
     uint128_t v2;
     uint64_t local_10;
 
-    v1 = ((int8_t (*)(FD_ANYARGS))sub_144ea3ee0)(a1, a3, a5, &local_10,   &v2);
+    v1 = sub_144ea3ee0(a1, a3, a5, &local_10,   &v2);
     if ((uint8_t)v1 == 0) {
         return __regs(  v1,   v2);
     }

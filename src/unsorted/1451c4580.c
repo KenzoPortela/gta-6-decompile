@@ -3,7 +3,7 @@
 #include "unsorted/1451c4580.h"
 #include "unsorted/140301860.h"
 
-void *sub_1451c4580(void *a1)
+void sub_1451c4580(void *a1)
 {
     void *v1, *v3, *v4, *v7, *v8;
     uint64_t v2;
@@ -50,5 +50,5 @@ void *sub_1451c4580(void *a1)
         v2 = v2 + 56;
         v3 = v3 + 56;
     } while (v2 != 1792);
-    return v7;
+    return;
 }

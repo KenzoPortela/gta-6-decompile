@@ -9,9 +9,9 @@
 #include "unsorted/1417fc0d0.h"
 #include "unsorted/144c71b20.h"
 
-void sub_145e92e00(void)
+uint64_t sub_145e92e00(void)
 {
     sub_1417fbe50(*(uint32_u *)(*(uint64_u *)&g_146dd7610 + 104), sub_144c71b20);
     sub_1417fbf90(*(uint32_u *)(*(uint64_u *)&g_146dd7610 + 104), sub_140bc5f70);
-    sub_1417fc0d0(*(uint32_u *)(*(uint64_u *)&g_146dd7610 + 104), sub_14092e930); return;
+    return sub_1417fc0d0(*(uint32_u *)(*(uint64_u *)&g_146dd7610 + 104), sub_14092e930);
 }

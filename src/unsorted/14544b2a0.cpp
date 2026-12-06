@@ -65,7 +65,7 @@ int32_t class_1466078b0::vf4(struct s_14004dc20_0 *a2)
             default:
                 __unreachable();
             }
-            v6 = ((struct s_140014c20_0 *)(*(ptr_u *)(((char *)((void *)v2)) + v5)));
+            v6 = *(ptr_u *)((void *)v2 + v5);
             if (v6 == NULL) {
                 v3 = 0;
             } else {

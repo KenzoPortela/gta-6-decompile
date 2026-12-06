@@ -10,7 +10,7 @@
 #include "unsorted/145171ec0.h"
 #include "unsorted/145171ef0.h"
 
-void sub_140dc0da0(struct s_140dc0da0_0 *a1)
+struct s_140dc0e30_16 *sub_140dc0da0(struct s_140dc0da0_0 *a1)
 {
     uint64_t v1, v3, v4;
     struct s_140dc0da0_32 *v2;
@@ -30,7 +30,7 @@ void sub_140dc0da0(struct s_140dc0da0_0 *a1)
     }
     v5 = (struct s_140dc0e30_16 *)sub_140dc0e30(v2->f0xa0_64);
     *(ptr_u *)a1->f0x8_64 = v5;
-    return;
+    return v5;
 }
 
 struct s_140dc0e30_16 *sub_140dc0e30(uint64_t a1)

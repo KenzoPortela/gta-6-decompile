@@ -15,18 +15,18 @@ void sub_143b1c7f0(uint64_t a1, struct s_143b1c7f0_1 *a2)
     v1 = (void *)a2->f0x28_64;
     v2 = a2->f0x24_32;
     if (v2 != 0) {
-        v3 = ((struct class_14652a450 *)(((char *)(v1)) + 16));
+        v3 = v1 + 16;
         v4 = (uint64_t)v2 * 240;
         do {
             ((struct class_14652a450 *)(v3))->dtor();
-            v3 = ((struct class_14652a450 *)(((char *)((void *)v3)) + 240));
+            v3 = (void *)v3 + 240;
             v4 = v4 - 240;
         } while (v4 != 0);
         v1 = (void *)a2->f0x28_64;
     }
     a2->f0x24_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1);
     }
     a2->f0x20_32 = 0;
     a2->f0x28_64 = 0;

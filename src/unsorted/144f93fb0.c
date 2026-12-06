@@ -56,7 +56,7 @@ int32_t sub_144f93fb0(void *a1, struct s_144f93fb0_1 *a2, void *a3)
         if (v9 == NULL) goto continue_b17;
         if ((uint8_t)sub_145246850(v8, a2) == 0) goto continue_b17;
         local_78 = *(uint128_t *)a1;
-        if ((uint8_t)VCALL(v9, 22)(v9, &local_78)   == 0) goto continue_b17;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 22))(v9, &local_78)   == 0) goto continue_b17;
         if (a3 == NULL) {
             return v3;
         }
