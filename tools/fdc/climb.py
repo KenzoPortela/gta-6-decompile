@@ -202,9 +202,11 @@ def tu_job(args):
         flags = flags + ["-include-pch", pch]
         prefix = ""
     st = {}
+    skipped = []
     for addr in todo:
         name, size = meta[addr]
         if name not in spans:
+            skipped.append((addr, "no definition"))
             continue
         s, e = spans[name]
         body = lines[s:e]
@@ -217,6 +219,7 @@ def tu_job(args):
         sc, r = base[a]
         if sc is None:
             del st[a]
+            skipped.append((a, "does not compile alone"))
             continue
         st[a].update(best=sc, start=sc, full=r)
     while True:
@@ -258,7 +261,7 @@ def tu_job(args):
                 v["moves"].append(mv[0])
                 v["dirty"] |= set(touched(mv))
                 v["gained"] = True
-    out = []
+    out = [{"addr": a, "ok": False, "score": 0.0, "start": 0.0, "tu": path, "converged": True, "skip": why} for a, why in skipped]
     changed = False
     for addr in sorted(st, key=lambda a: spans[meta[a][0]][0], reverse=True):
         v = st[addr]
@@ -353,39 +356,48 @@ def main():
             elif r["addr"] in best:
                 del best[r["addr"]]
     out = os.path.join(RESULTS, args.name + ".jsonl")
-    done = set()
-    if os.path.exists(out):
-        with open(out) as f:
-            for line in f:
-                try:
-                    done.add(json.loads(line)["addr"])
-                except (ValueError, KeyError):
-                    pass
-    by_tu = collections.defaultdict(dict)
-    for a, r in best.items():
-        if a not in done:
-            by_tu[r["tu"]][a] = r["score"]
     rank = call_order(meta)
-    jobs = [(p, dict(sorted(t.items())), args.flags.split()) for p, t in by_tu.items()]
-    jobs.sort(key=lambda j: (min(rank.get(a, 1 << 30) for a in j[1]), j[0]))
-    if args.limit:
-        jobs = jobs[: args.limit]
     import multiprocessing as mp
     pipeline.load_shared()
     t0 = time.time()
-    n = 0
     gain = 0.0
-    with open(out, "a") as fo, mp.get_context("fork").Pool(pipeline.jobs(args.jobs), initializer=init, initargs=(meta,)) as p:
-        for res in p.imap_unordered(tu_job, jobs, chunksize=2):
-            for r in res:
-                fo.write(json.dumps(r) + "\n")
-                gain += r["score"] - r["start"]
-            n += 1
-            if n % 500 == 0:
-                fo.flush()
-                el = time.time() - t0
-                print(f"{n}/{len(jobs)} files {el:.0f}s eta {el / n * (len(jobs) - n):.0f}s gain {gain:.1f}", file=sys.stderr, flush=True)
-    print(f"done {n} files in {time.time() - t0:.0f}s, total gain {gain:.1f}", file=sys.stderr)
+    rnd = 0
+    while True:
+        done = set()
+        if os.path.exists(out):
+            with open(out) as f:
+                for line in f:
+                    try:
+                        r = json.loads(line)
+                    except ValueError:
+                        continue
+                    if r.get("converged") or r.get("exact"):
+                        done.add(r["addr"])
+                    else:
+                        done.discard(r["addr"])
+        by_tu = collections.defaultdict(dict)
+        for a, r in best.items():
+            if a not in done:
+                by_tu[r["tu"]][a] = r["score"]
+        jobs = [(p, dict(sorted(t.items())), args.flags.split()) for p, t in by_tu.items()]
+        jobs.sort(key=lambda j: (min(rank.get(a, 1 << 30) for a in j[1]), j[0]))
+        if args.limit:
+            jobs = jobs[: args.limit]
+        if not jobs or (rnd and args.limit):
+            break
+        rnd += 1
+        n = 0
+        with open(out, "a") as fo, mp.get_context("fork").Pool(pipeline.jobs(args.jobs), initializer=init, initargs=(meta,)) as p:
+            for res in p.imap_unordered(tu_job, jobs, chunksize=2):
+                for r in res:
+                    fo.write(json.dumps(r) + "\n")
+                    gain += r["score"] - r["start"]
+                n += 1
+                if n % 500 == 0:
+                    fo.flush()
+                    el = time.time() - t0
+                    print(f"round {rnd} {n}/{len(jobs)} files {el:.0f}s gain {gain:.1f}", file=sys.stderr, flush=True)
+        print(f"round {rnd} done {n} files in {time.time() - t0:.0f}s, total gain {gain:.1f}", file=sys.stderr, flush=True)
 
 
 if __name__ == "__main__":

@@ -22,7 +22,8 @@ def run_paths():
 
 def tuning():
     p = os.path.join(ROOT, "build", "results", "climb.jsonl")
-    tuned = gain = converged = 0
+    last = {}
+    gain = 0.0
     moves = collections.Counter()
     residual = collections.Counter()
     if os.path.exists(p):
@@ -32,14 +33,20 @@ def tuning():
                     r = json.loads(line)
                 except ValueError:
                     continue
-                tuned += 1
-                converged += bool(r.get("converged"))
-                gain += r.get("score", 0) - r.get("start", 0)
-                moves.update(r.get("moves", []))
-                for part in (r.get("residual") or "").split():
-                    k = part.rsplit(":", 1)[0]
-                    residual[k] += 1
-    return tuned, gain, moves, residual, converged
+                last[r["addr"]] = r
+                if not r.get("skip"):
+                    gain += r.get("score", 0) - r.get("start", 0)
+                    moves.update(r.get("moves", []))
+    tuned = converged = skipped = 0
+    for r in last.values():
+        if r.get("skip"):
+            skipped += 1
+            continue
+        tuned += 1
+        converged += bool(r.get("converged"))
+        for part in (r.get("residual") or "").split():
+            residual[part.rsplit(":", 1)[0]] += 1
+    return tuned, gain, moves, residual, converged, skipped
 
 
 def report():
@@ -122,7 +129,7 @@ def main(since, decompiler, blocked, nxt):
     errs = table(errors().most_common(20), ["compile error (normalized)", "functions"])
     log = "\n".join(f"- {line}" for line in changelog()) or "- none"
     cov = o["coverage_pct"]
-    tuned, gain, moves, residual, converged = tuning()
+    tuned, gain, moves, residual, converged, skipped = tuning()
     below = o["functions"] - o["exact"]
     mv = ", ".join(f"{k} {v}" for k, v in moves.most_common()) or "none yet"
     res = table([(k, v) for k, v in residual.most_common(15)], ["instruction difference left after tuning (- original, + ours)", "functions"]) if residual else "Not measured yet."
@@ -151,7 +158,7 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 | Original names and naming conventions | partial: RTTI, import and library names used; placeholder names do not follow the original conventions yet |
 | C vs C++, classes, templates, header layout | partial: {cpp_files} C++ files; methods of recovered classes are member functions declared inside their class (`tools/cpp.py`), C++ casts repaired from clang diagnostics (`tools/cppfix.py`); templates not recovered yet |
 | Every function compiles | {cov:.2f}% |
-| Every function below 100% tuned, leftovers logged as toolchain-caused | in progress: {tuned} of {below} tuned ({converged} until no move improves), total gain {gain:.0f} points; accepted edits: {mv} |
+| Every function below 100% tuned, leftovers logged as toolchain-caused | in progress: {tuned} of {below} tuned ({converged} until no move improves, {skipped} could not be tuned alone), total gain {gain:.0f} points; accepted edits: {mv} |
 | Work order: leaves, then library code, then outward through the call graph | the tuner orders files by call-graph layer: leaves, then library matches, then outward |
 | Recurring decompiler errors fixed with regression tests in separate commits | ongoing, see changelog |
 
