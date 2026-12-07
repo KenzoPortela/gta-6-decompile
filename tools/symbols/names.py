@@ -18,6 +18,10 @@ VPTR_RE = re.compile(r"\*\(ptr_u \*\)&(g_[0-9a-f]+) = \(void \*\)&g_([0-9a-f]+);
 CALL_RE = re.compile(r"\b(sub_[0-9a-f]+|class_[0-9a-f]+__\w+)\(")
 STR_CALL_RE = re.compile(r"&(g_[0-9a-f]+)\)*(?:->\w+)?\(\"([A-Za-z][A-Za-z0-9 _]{2,48})\"")
 ASYNC_RE = re.compile(r"^X[A-Za-z]+Async$")
+PLACEHOLDER_RE = re.compile(r"^(?:sub_[0-9a-f]+|class_[0-9a-f]+__vf\d+)$")
+QUAL_RE = re.compile(r"^(?:virtual )?((?:[A-Za-z_]\w*::)+~?[A-Za-z_]\w*)$")
+METHOD_RE = re.compile(r"^The method (instance::)?((?:\w+::)*\w+)::(\w+)\(\)")
+HAL_RE = re.compile(r"^(?:virtual Scaleform::Render::)?HAL::(\w+)$")
 
 
 def read_tsv(path):
@@ -146,8 +150,59 @@ def main():
             m = re.match(r"^class_([0-9a-f]+)__vf\d+$", users[0])
             if m:
                 cls_names[int(m.group(1), 16)].add(text[:-5] + "Task")
-    taken = set()
-    named = 0
+    current = set(b.addr)
+    fixed_cls = {}
+    fn_names = {}
+    for r in read_tsv(os.path.join(EXPORT, "strings.tsv")):
+        if r["referenced"] != "yes":
+            continue
+        text = r["text"].lstrip("u").strip('"')
+        users = [u for u in r["functions"].split(",") if u]
+        if len(users) != 1 or not PLACEHOLDER_RE.match(users[0]):
+            continue
+        u = users[0]
+        m = HAL_RE.match(text)
+        cm = re.match(r"^class_([0-9a-f]+)__vf\d+$", u)
+        if m and cm:
+            v = int(cm.group(1), 16)
+            fn_names.setdefault(u, ((v, m.group(1)), f"its profiler marker is \"{text}\""))
+            if text.startswith("virtual Scaleform::Render::HAL::"):
+                fixed_cls[v] = ("Scaleform::Render::HAL", f"its virtual method's marker is \"{text}\"")
+            continue
+        m = QUAL_RE.match(text)
+        if m and "lambda" not in text:
+            fn_names.setdefault(u, (m.group(1), f"its log string spells \"{text[:80]}\""))
+            continue
+        m = METHOD_RE.match(text)
+        if m:
+            cls, meth = m.group(2), m.group(3)
+            cls = re.sub(r"^class_::", "Classes::", cls)
+            if m.group(1):
+                cls = "Instances::" + cls
+            fn_names.setdefault(u, (f"Scaleform::GFx::AS3::{cls}::{meth}", f"its message names it: \"{text[:80].strip()}\""))
+            continue
+    hal = [v for v in {k[0] for k, _ in fn_names.values() if isinstance(k, tuple)} if v not in fixed_cls]
+    for v in hal:
+        fixed_cls[v] = ("Scaleform::Render::D3D12::HAL", "derives from Scaleform::Render::HAL and its methods carry HAL:: profiler markers")
+    cls_label = {v: n for v, (n, _) in fixed_cls.items()}
+    seen_fn = set()
+    for u, (name, why) in sorted(fn_names.items()):
+        if isinstance(name, tuple):
+            v, meth = name
+            name = f"{cls_label.get(v, 'class_%x' % v)}::{meth}"
+        base = name
+        k = 2
+        while name in seen_fn:
+            name = f"{base}_{k}"
+            k += 1
+        seen_fn.add(name)
+        records.append({"func": hex(b.addr[u]), "name": name, "by": BY, "note": f"inferred: {why}"})
+    for v, (name, why) in fixed_cls.items():
+        if v in tables and tables[v]["name_source"] == "address":
+            records.append({"class": hex(v), "name": name, "by": BY, "note": f"inferred: {why}"})
+            cls_names.pop(v, None)
+    taken = set(cls_label.values())
+    named = len(fixed_cls)
     for v, ps in sorted(cls_names.items()):
         if v not in tables or tables[v]["name_source"] != "address":
             continue
@@ -189,7 +244,7 @@ def main():
             f.write(line + "\n")
         for r in records:
             f.write(json.dumps(r, separators=(",", ":")) + "\n")
-    print(f"globals {len(gnames)} classes {named} records {len(records)}", file=sys.stderr)
+    print(f"globals {len(gnames)} classes {named} functions {len(fn_names)} records {len(records)}", file=sys.stderr)
 
 
 if __name__ == "__main__":

@@ -55,6 +55,208 @@
 {"func":"0x143755060","name":"dynamic_initializer_for_g_TextMetaDataStore","by":"names.py","note":"inferred: .CRT$XCU initializer that constructs g_TextMetaDataStore"}
 {"global":"0x14abcc4b8","name":"g_MetaDataStore","by":"names.py","note":"inferred: its initializer sub_145c0af10 constructs it with the name \"MetaDataStore\""}
 {"func":"0x145c0af10","name":"dynamic_initializer_for_g_MetaDataStore","by":"names.py","note":"inferred: .CRT$XCU initializer that constructs g_MetaDataStore"}
+{"func":"0x14403b400","name":"Scaleform::Render::D3D12::HAL::ClearSolidRectangle","by":"names.py","note":"inferred: its profiler marker is \"HAL::ClearSolidRectangle\""}
+{"func":"0x1453905c0","name":"Scaleform::Render::D3D12::HAL::DrawProcessedPrimitive","by":"names.py","note":"inferred: its profiler marker is \"HAL::DrawProcessedPrimitive\""}
+{"func":"0x14403b6f0","name":"Scaleform::Render::D3D12::HAL::DrawProcessedComplexMeshes","by":"names.py","note":"inferred: its profiler marker is \"HAL::DrawProcessedComplexMeshes\""}
+{"func":"0x14403c590","name":"Scaleform::Render::D3D12::HAL::PushBlendMode","by":"names.py","note":"inferred: its profiler marker is \"HAL::PushBlendMode\""}
+{"func":"0x14403d2c0","name":"Scaleform::Render::D3D12::HAL::DrawableCxform","by":"names.py","note":"inferred: its profiler marker is \"HAL::DrawableCxform\""}
+{"func":"0x14403d4b0","name":"Scaleform::Render::D3D12::HAL::DrawableCompare","by":"names.py","note":"inferred: its profiler marker is \"HAL::DrawableCompare\""}
+{"func":"0x14403d690","name":"Scaleform::Render::D3D12::HAL::DrawableMerge","by":"names.py","note":"inferred: its profiler marker is \"HAL::DrawableMerge\""}
+{"func":"0x14403d8d0","name":"Scaleform::Render::D3D12::HAL::DrawableCopyPixels","by":"names.py","note":"inferred: its profiler marker is \"HAL::DrawableCopyPixels\""}
+{"func":"0x14403da90","name":"Scaleform::Render::D3D12::HAL::DrawablePaletteMap","by":"names.py","note":"inferred: its profiler marker is \"HAL::DrawablePaletteMap\""}
+{"func":"0x14403dec0","name":"Scaleform::Render::D3D12::HAL::DrawableCopyback","by":"names.py","note":"inferred: its profiler marker is \"HAL::DrawableCopyback\""}
+{"func":"0x140abba70","name":"Scaleform::Render::D3D12::HAL::drawMaskClearRectangles","by":"names.py","note":"inferred: its profiler marker is \"HAL::drawMaskClearRectangles\""}
+{"func":"0x14403e2d0","name":"Scaleform::Render::D3D12::HAL::drawGradientMaskCopyRectangles","by":"names.py","note":"inferred: its profiler marker is \"HAL::drawGradientMaskCopyRectangles\""}
+{"func":"0x14041e9e0","name":"Scaleform::Render::HAL::BeginFrame","by":"names.py","note":"inferred: its profiler marker is \"HAL::BeginFrame\""}
+{"func":"0x14538c190","name":"Scaleform::Render::HAL::BeginScene","by":"names.py","note":"inferred: its profiler marker is \"HAL::BeginScene\""}
+{"func":"0x14538f570","name":"Scaleform::Render::HAL::PushRenderTarget","by":"names.py","note":"inferred: its profiler marker is \"HAL::PushRenderTarget\""}
+{"func":"0x1410337e0","name":"Scaleform::Render::HAL::PushMask_BeginSubmit","by":"names.py","note":"inferred: its profiler marker is \"HAL::PushMask_BeginSubmit\""}
+{"func":"0x140c2f6e0","name":"Scaleform::Render::HAL::PopMask","by":"names.py","note":"inferred: its profiler marker is \"virtual Scaleform::Render::HAL::PopMask\""}
+{"func":"0x1445823e0","name":"Scaleform::Render::HAL::PushFilters","by":"names.py","note":"inferred: its profiler marker is \"HAL::PushFilters\""}
+{"func":"0x14538ba80","name":"Scaleform::Render::HAL::beginDisplay","by":"names.py","note":"inferred: its profiler marker is \"HAL::beginDisplay\""}
+{"func":"0x144563e30","name":"Scaleform::Render::DrawableImage","by":"names.py","note":"inferred: its log string spells \"Scaleform::Render::DrawableImage\""}
+{"func":"0x144d07b30","name":"Scaleform::GFx::AS3::XMLList::AS3hasOwnProperty","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3hasOwnProperty() is not implemented\\n\""}
+{"func":"0x144d18d30","name":"Scaleform::GFx::AS3::Instances::Proxy::flash_proxyisAttribute","by":"names.py","note":"inferred: its message names it: \"The method instance::Proxy::flash_proxyisAttribute() is not implemented\\n\""}
+{"func":"0x144d18ef0","name":"Scaleform::GFx::AS3::Classes::Capabilities::serverStringGet","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::serverStringGet() is not implemented\\n\""}
+{"func":"0x144d18f10","name":"Scaleform::GFx::AS3::Classes::Capabilities::screenResolutionYGet","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::screenResolutionYGet() is not implemented\\n\""}
+{"func":"0x144d18f30","name":"Scaleform::GFx::AS3::Classes::Capabilities::screenResolutionXGet","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::screenResolutionXGet() is not implemented\\n\""}
+{"func":"0x144d18f50","name":"Scaleform::GFx::AS3::Classes::Capabilities::screenDPIGet","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::screenDPIGet() is not implemented\\n\""}
+{"func":"0x144d18f70","name":"Scaleform::GFx::AS3::Classes::Capabilities::screenColorGet","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::screenColorGet() is not implemented\\n\""}
+{"func":"0x144d18fe0","name":"Scaleform::GFx::AS3::Classes::Capabilities::pixelAspectRatioGet","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::pixelAspectRatioGet() is not implemented\\n\""}
+{"func":"0x144d19080","name":"Scaleform::GFx::AS3::Classes::Capabilities::languageGet","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::languageGet() is not implemented\\n\""}
+{"func":"0x144d190a0","name":"Scaleform::GFx::AS3::Classes::Capabilities::hasVideoEncoderGet","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::hasVideoEncoderGet() is not implemented\\n\""}
+{"func":"0x144d190c0","name":"Scaleform::GFx::AS3::Classes::Capabilities::hasTLSGet","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::hasTLSGet() is not implemented\\n\""}
+{"func":"0x144d190e0","name":"Scaleform::GFx::AS3::Classes::Capabilities::hasStreamingVideoGet","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::hasStreamingVideoGet() is not implemented\\n\""}
+{"func":"0x144d19100","name":"Scaleform::GFx::AS3::Classes::Capabilities::hasStreamingAudioGet","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::hasStreamingAudioGet() is not implemented\\n\""}
+{"func":"0x144d19120","name":"Scaleform::GFx::AS3::Classes::Capabilities::hasMP3Get","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::hasMP3Get() is not implemented\\n\""}
+{"func":"0x144d19140","name":"Scaleform::GFx::AS3::Classes::Capabilities::hasEmbeddedVideoGet","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::hasEmbeddedVideoGet() is not implemented\\n\""}
+{"func":"0x144d19160","name":"Scaleform::GFx::AS3::Classes::Capabilities::hasAudioEncoderGet","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::hasAudioEncoderGet() is not implemented\\n\""}
+{"func":"0x144d19180","name":"Scaleform::GFx::AS3::Classes::Capabilities::hasAudioGet","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::hasAudioGet() is not implemented\\n\""}
+{"func":"0x144d191a0","name":"Scaleform::GFx::AS3::Classes::Capabilities::avHardwareDisableGet","by":"names.py","note":"inferred: its message names it: \"The method class_::Capabilities::avHardwareDisableGet() is not implemented\\n\""}
+{"func":"0x144d191c0","name":"Scaleform::GFx::AS3::XMLList::AS3setNamespace","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3setNamespace() is not implemented\\n\""}
+{"func":"0x144d191e0","name":"Scaleform::GFx::AS3::XMLList::AS3setName","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3setName() is not implemented\\n\""}
+{"func":"0x144d19200","name":"Scaleform::GFx::AS3::XMLList::AS3setLocalName","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3setLocalName() is not implemented\\n\""}
+{"func":"0x144d19220","name":"Scaleform::GFx::AS3::XMLList::AS3setChildren","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3setChildren() is not implemented\\n\""}
+{"func":"0x144d19240","name":"Scaleform::GFx::AS3::XMLList::AS3replace","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3replace() is not implemented\\n\""}
+{"func":"0x144d19260","name":"Scaleform::GFx::AS3::XMLList::AS3removeNamespace","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3removeNamespace() is not implemented\\n\""}
+{"func":"0x144d19280","name":"Scaleform::GFx::AS3::XMLList::AS3prependChild","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3prependChild() is not implemented\\n\""}
+{"func":"0x144d192a0","name":"Scaleform::GFx::AS3::XMLList::AS3namespaceDeclarations","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3namespaceDeclarations() is not implemented\\n\""}
+{"func":"0x144d192c0","name":"Scaleform::GFx::AS3::XMLList::AS3localName","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3localName() is not implemented\\n\""}
+{"func":"0x144d192e0","name":"Scaleform::GFx::AS3::XMLList::AS3namespace_","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3namespace_() is not implemented\\n\""}
+{"func":"0x144d19300","name":"Scaleform::GFx::AS3::XMLList::AS3nodeKind","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3nodeKind() is not implemented\\n\""}
+{"func":"0x144d19320","name":"Scaleform::GFx::AS3::XMLList::AS3insertChildBefore","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3insertChildBefore() is not implemented\\n\""}
+{"func":"0x144d19340","name":"Scaleform::GFx::AS3::XMLList::AS3insertChildAfter","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3insertChildAfter() is not implemented\\n\""}
+{"func":"0x144d19360","name":"Scaleform::GFx::AS3::XMLList::AS3inScopeNamespaces","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3inScopeNamespaces() is not implemented\\n\""}
+{"func":"0x144d19380","name":"Scaleform::GFx::AS3::XMLList::AS3childIndex","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3childIndex() is not implemented\\n\""}
+{"func":"0x144d193a0","name":"Scaleform::GFx::AS3::XMLList::AS3appendChild","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3appendChild() is not implemented\\n\""}
+{"func":"0x144d193c0","name":"Scaleform::GFx::AS3::XMLList::AS3addNamespace","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3addNamespace() is not implemented\\n\""}
+{"func":"0x144d193e0","name":"Scaleform::GFx::AS3::XMLList::AS3toXMLString","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3toXMLString() is not implemented\\n\""}
+{"func":"0x144d19400","name":"Scaleform::GFx::AS3::XMLList::AS3text","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3text() is not implemented\\n\""}
+{"func":"0x144d19420","name":"Scaleform::GFx::AS3::XMLList::AS3processingInstructions","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3processingInstructions() is not implemented\\n\""}
+{"func":"0x144d19440","name":"Scaleform::GFx::AS3::XMLList::AS3parent","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3parent() is not implemented\\n\""}
+{"func":"0x144d19460","name":"Scaleform::GFx::AS3::XMLList::AS3normalize","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3normalize() is not implemented\\n\""}
+{"func":"0x144d194c0","name":"Scaleform::GFx::AS3::XMLList::AS3name","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3name() is not implemented\\n\""}
+{"func":"0x144d194e0","name":"Scaleform::GFx::AS3::XMLList::AS3hasSimpleContent","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3hasSimpleContent() is not implemented\\n\""}
+{"func":"0x144d19500","name":"Scaleform::GFx::AS3::XMLList::AS3hasComplexContent","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3hasComplexContent() is not implemented\\n\""}
+{"func":"0x144d19520","name":"Scaleform::GFx::AS3::XMLList::AS3elements","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3elements() is not implemented\\n\""}
+{"func":"0x144d19540","name":"Scaleform::GFx::AS3::XMLList::AS3descendants","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3descendants() is not implemented\\n\""}
+{"func":"0x144d19560","name":"Scaleform::GFx::AS3::XMLList::AS3copy","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3copy() is not implemented\\n\""}
+{"func":"0x144d19580","name":"Scaleform::GFx::AS3::XMLList::AS3contains","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3contains() is not implemented\\n\""}
+{"func":"0x144d195a0","name":"Scaleform::GFx::AS3::XMLList::AS3comments","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3comments() is not implemented\\n\""}
+{"func":"0x144d195c0","name":"Scaleform::GFx::AS3::XMLList::AS3children","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3children() is not implemented\\n\""}
+{"func":"0x144d195e0","name":"Scaleform::GFx::AS3::XMLList::AS3child","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3child() is not implemented\\n\""}
+{"func":"0x144d19600","name":"Scaleform::GFx::AS3::XMLList::AS3attributes","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3attributes() is not implemented\\n\""}
+{"func":"0x144d19620","name":"Scaleform::GFx::AS3::XMLList::AS3attribute","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3attribute() is not implemented\\n\""}
+{"func":"0x144d19640","name":"Scaleform::GFx::AS3::XMLList::AS3propertyIsEnumerable","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3propertyIsEnumerable() is not implemented\\n\""}
+{"func":"0x144d196c0","name":"Scaleform::GFx::AS3::XMLList::AS3toString","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3toString() is not implemented\\n\""}
+{"func":"0x144d196e0","name":"Scaleform::GFx::AS3::XMLList::AS3length","by":"names.py","note":"inferred: its message names it: \"The method XMLList::AS3length() is not implemented\\n\""}
+{"func":"0x144d19700","name":"Scaleform::GFx::AS3::XMLList::prototypeGet","by":"names.py","note":"inferred: its message names it: \"The method XMLList::prototypeGet() is not implemented\\n\""}
+{"func":"0x144d19720","name":"Scaleform::GFx::AS3::XML::defaultSettings","by":"names.py","note":"inferred: its message names it: \"The method XML::defaultSettings() is not implemented\\n\""}
+{"func":"0x144d19740","name":"Scaleform::GFx::AS3::XML::AS3defaultSettings","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3defaultSettings() is not implemented\\n\""}
+{"func":"0x144d19760","name":"Scaleform::GFx::AS3::XML::setSettings","by":"names.py","note":"inferred: its message names it: \"The method XML::setSettings() is not implemented\\n\""}
+{"func":"0x144d19780","name":"Scaleform::GFx::AS3::XML::AS3setSettings","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3setSettings() is not implemented\\n\""}
+{"func":"0x144d197a0","name":"Scaleform::GFx::AS3::XML::settings","by":"names.py","note":"inferred: its message names it: \"The method XML::settings() is not implemented\\n\""}
+{"func":"0x144d197c0","name":"Scaleform::GFx::AS3::XML::AS3settings","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3settings() is not implemented\\n\""}
+{"func":"0x144d197e0","name":"Scaleform::GFx::AS3::XML::AS3toXMLString","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3toXMLString() is not implemented\\n\""}
+{"func":"0x144d19800","name":"Scaleform::GFx::AS3::XML::AS3text","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3text() is not implemented\\n\""}
+{"func":"0x144d19820","name":"Scaleform::GFx::AS3::XML::AS3setNamespace","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3setNamespace() is not implemented\\n\""}
+{"func":"0x144d19840","name":"Scaleform::GFx::AS3::XML::AS3setName","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3setName() is not implemented\\n\""}
+{"func":"0x144d19860","name":"Scaleform::GFx::AS3::XML::AS3setLocalName","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3setLocalName() is not implemented\\n\""}
+{"func":"0x144d19880","name":"Scaleform::GFx::AS3::XML::AS3setChildren","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3setChildren() is not implemented\\n\""}
+{"func":"0x144d198e0","name":"Scaleform::GFx::AS3::XML::AS3replace","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3replace() is not implemented\\n\""}
+{"func":"0x144d19940","name":"Scaleform::GFx::AS3::XML::AS3removeNamespace","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3removeNamespace() is not implemented\\n\""}
+{"func":"0x144d19960","name":"Scaleform::GFx::AS3::XML::AS3prependChild","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3prependChild() is not implemented\\n\""}
+{"func":"0x144d19980","name":"Scaleform::GFx::AS3::XML::AS3processingInstructions","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3processingInstructions() is not implemented\\n\""}
+{"func":"0x144d199a0","name":"Scaleform::GFx::AS3::XML::AS3parent","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3parent() is not implemented\\n\""}
+{"func":"0x144d199c0","name":"Scaleform::GFx::AS3::XML::AS3normalize","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3normalize() is not implemented\\n\""}
+{"func":"0x144d19a20","name":"Scaleform::GFx::AS3::XML::AS3nodeKind","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3nodeKind() is not implemented\\n\""}
+{"func":"0x144d19a40","name":"Scaleform::GFx::AS3::XML::AS3namespaceDeclarations","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3namespaceDeclarations() is not implemented\\n\""}
+{"func":"0x144d19a60","name":"Scaleform::GFx::AS3::XML::AS3namespace_","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3namespace_() is not implemented\\n\""}
+{"func":"0x144d19a80","name":"Scaleform::GFx::AS3::XML::AS3name","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3name() is not implemented\\n\""}
+{"func":"0x144d19aa0","name":"Scaleform::GFx::AS3::XML::AS3localName","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3localName() is not implemented\\n\""}
+{"func":"0x144d19ac0","name":"Scaleform::GFx::AS3::XML::AS3insertChildBefore","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3insertChildBefore() is not implemented\\n\""}
+{"func":"0x144d19ae0","name":"Scaleform::GFx::AS3::XML::AS3insertChildAfter","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3insertChildAfter() is not implemented\\n\""}
+{"func":"0x144d19b00","name":"Scaleform::GFx::AS3::XML::AS3inScopeNamespaces","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3inScopeNamespaces() is not implemented\\n\""}
+{"func":"0x144d19b20","name":"Scaleform::GFx::AS3::XML::AS3hasSimpleContent","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3hasSimpleContent() is not implemented\\n\""}
+{"func":"0x144d19b40","name":"Scaleform::GFx::AS3::XML::AS3hasComplexContent","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3hasComplexContent() is not implemented\\n\""}
+{"func":"0x144d19b60","name":"Scaleform::GFx::AS3::XML::AS3elements","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3elements() is not implemented\\n\""}
+{"func":"0x144d19b80","name":"Scaleform::GFx::AS3::XML::AS3descendants","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3descendants() is not implemented\\n\""}
+{"func":"0x144d19ba0","name":"Scaleform::GFx::AS3::XML::AS3copy","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3copy() is not implemented\\n\""}
+{"func":"0x144d19bc0","name":"Scaleform::GFx::AS3::XML::AS3contains","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3contains() is not implemented\\n\""}
+{"func":"0x144d19be0","name":"Scaleform::GFx::AS3::XML::AS3comments","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3comments() is not implemented\\n\""}
+{"func":"0x144d19c00","name":"Scaleform::GFx::AS3::XML::AS3children","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3children() is not implemented\\n\""}
+{"func":"0x144d19c20","name":"Scaleform::GFx::AS3::XML::AS3childIndex","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3childIndex() is not implemented\\n\""}
+{"func":"0x144d19c40","name":"Scaleform::GFx::AS3::XML::AS3child","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3child() is not implemented\\n\""}
+{"func":"0x144d19c60","name":"Scaleform::GFx::AS3::XML::AS3attributes","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3attributes() is not implemented\\n\""}
+{"func":"0x144d19c80","name":"Scaleform::GFx::AS3::XML::AS3attribute","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3attribute() is not implemented\\n\""}
+{"func":"0x144d19ca0","name":"Scaleform::GFx::AS3::XML::AS3appendChild","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3appendChild() is not implemented\\n\""}
+{"func":"0x144d19cc0","name":"Scaleform::GFx::AS3::XML::AS3addNamespace","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3addNamespace() is not implemented\\n\""}
+{"func":"0x144d19d20","name":"Scaleform::GFx::AS3::XML::AS3propertyIsEnumerable","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3propertyIsEnumerable() is not implemented\\n\""}
+{"func":"0x144d19d70","name":"Scaleform::GFx::AS3::XML::AS3hasOwnProperty","by":"names.py","note":"inferred: its message names it: \"The method XML::AS3hasOwnProperty() is not implemented\\n\""}
+{"func":"0x144d1d5a0","name":"Scaleform::GFx::AS3::URLRequest::authenticateGet","by":"names.py","note":"inferred: its message names it: \"The method URLRequest::authenticateGet() is not implemented\\n\""}
+{"func":"0x144d1d5c0","name":"Scaleform::GFx::AS3::URLRequest::authenticateSet","by":"names.py","note":"inferred: its message names it: \"The method URLRequest::authenticateSet() is not implemented\\n\""}
+{"func":"0x144d1d5e0","name":"Scaleform::GFx::AS3::URLRequest::cacheResponseGet","by":"names.py","note":"inferred: its message names it: \"The method URLRequest::cacheResponseGet() is not implemented\\n\""}
+{"func":"0x144d1d600","name":"Scaleform::GFx::AS3::URLRequest::cacheResponseSet","by":"names.py","note":"inferred: its message names it: \"The method URLRequest::cacheResponseSet() is not implemented\\n\""}
+{"func":"0x144d1d670","name":"Scaleform::GFx::AS3::URLRequest::digestGet","by":"names.py","note":"inferred: its message names it: \"The method URLRequest::digestGet() is not implemented\\n\""}
+{"func":"0x144d1d690","name":"Scaleform::GFx::AS3::URLRequest::digestSet","by":"names.py","note":"inferred: its message names it: \"The method URLRequest::digestSet() is not implemented\\n\""}
+{"func":"0x144d1d6b0","name":"Scaleform::GFx::AS3::URLRequest::followRedirectsGet","by":"names.py","note":"inferred: its message names it: \"The method URLRequest::followRedirectsGet() is not implemented\\n\""}
+{"func":"0x144d1d6d0","name":"Scaleform::GFx::AS3::URLRequest::followRedirectsSet","by":"names.py","note":"inferred: its message names it: \"The method URLRequest::followRedirectsSet() is not implemented\\n\""}
+{"func":"0x144d1d6f0","name":"Scaleform::GFx::AS3::URLRequest::manageCookiesGet","by":"names.py","note":"inferred: its message names it: \"The method URLRequest::manageCookiesGet() is not implemented\\n\""}
+{"func":"0x144d1d710","name":"Scaleform::GFx::AS3::URLRequest::manageCookiesSet","by":"names.py","note":"inferred: its message names it: \"The method URLRequest::manageCookiesSet() is not implemented\\n\""}
+{"func":"0x144d1d880","name":"Scaleform::GFx::AS3::URLRequest::useCacheGet","by":"names.py","note":"inferred: its message names it: \"The method URLRequest::useCacheGet() is not implemented\\n\""}
+{"func":"0x144d1d8a0","name":"Scaleform::GFx::AS3::URLRequest::useCacheSet","by":"names.py","note":"inferred: its message names it: \"The method URLRequest::useCacheSet() is not implemented\\n\""}
+{"func":"0x144d1d8c0","name":"Scaleform::GFx::AS3::URLRequest::userAgentGet","by":"names.py","note":"inferred: its message names it: \"The method URLRequest::userAgentGet() is not implemented\\n\""}
+{"func":"0x144d1d8e0","name":"Scaleform::GFx::AS3::URLRequest::userAgentSet","by":"names.py","note":"inferred: its message names it: \"The method URLRequest::userAgentSet() is not implemented\\n\""}
+{"func":"0x144d1f200","name":"Scaleform::GFx::AS3::Classes::System::imeGet","by":"names.py","note":"inferred: its message names it: \"The method class_::System::imeGet() is not implemented\\n\""}
+{"func":"0x144d1f260","name":"Scaleform::GFx::AS3::Classes::System::pause","by":"names.py","note":"inferred: its message names it: \"The method class_::System::pause() is not implemented\\n\""}
+{"func":"0x144d1f280","name":"Scaleform::GFx::AS3::Classes::System::resume","by":"names.py","note":"inferred: its message names it: \"The method class_::System::resume() is not implemented\\n\""}
+{"func":"0x144d1f2a0","name":"Scaleform::GFx::AS3::Classes::System::setClipboard","by":"names.py","note":"inferred: its message names it: \"The method class_::System::setClipboard() is not implemented\\n\""}
+{"func":"0x144d20e90","name":"Scaleform::GFx::AS3::StyleSheet::styleNamesGet","by":"names.py","note":"inferred: its message names it: \"The method StyleSheet::styleNamesGet() is not supported because core dependencie\""}
+{"func":"0x144d20eb0","name":"Scaleform::GFx::AS3::StyleSheet::clear","by":"names.py","note":"inferred: its message names it: \"The method StyleSheet::clear() is not supported because core dependencies have b\""}
+{"func":"0x144d20ed0","name":"Scaleform::GFx::AS3::StyleSheet::getStyle","by":"names.py","note":"inferred: its message names it: \"The method StyleSheet::getStyle() is not supported because core dependencies hav\""}
+{"func":"0x144d20ef0","name":"Scaleform::GFx::AS3::StyleSheet::parseCSS","by":"names.py","note":"inferred: its message names it: \"The method StyleSheet::parseCSS() is not supported because core dependencies hav\""}
+{"func":"0x144d20f10","name":"Scaleform::GFx::AS3::StyleSheet::setStyle","by":"names.py","note":"inferred: its message names it: \"The method StyleSheet::setStyle() is not supported because core dependencies hav\""}
+{"func":"0x144d20f30","name":"Scaleform::GFx::AS3::StyleSheet::transform","by":"names.py","note":"inferred: its message names it: \"The method StyleSheet::transform() is not supported because core dependencies ha\""}
+{"func":"0x144d22610","name":"Scaleform::GFx::AS3::TextField::gridFitTypeGet","by":"names.py","note":"inferred: its message names it: \"The method TextField::gridFitTypeGet() is not implemented\\n\""}
+{"func":"0x144d22630","name":"Scaleform::GFx::AS3::TextField::gridFitTypeSet","by":"names.py","note":"inferred: its message names it: \"The method TextField::gridFitTypeSet() is not implemented\\n\""}
+{"func":"0x144d229a0","name":"Scaleform::GFx::AS3::TextField::sharpnessGet","by":"names.py","note":"inferred: its message names it: \"The method TextField::sharpnessGet() is not implemented\\n\""}
+{"func":"0x144d229c0","name":"Scaleform::GFx::AS3::TextField::sharpnessSet","by":"names.py","note":"inferred: its message names it: \"The method TextField::sharpnessSet() is not implemented\\n\""}
+{"func":"0x144d229e0","name":"Scaleform::GFx::AS3::TextField::styleSheetGet","by":"names.py","note":"inferred: its message names it: \"The method TextField::styleSheetGet() is not supported because core dependencies\""}
+{"func":"0x144d22a00","name":"Scaleform::GFx::AS3::TextField::styleSheetSet","by":"names.py","note":"inferred: its message names it: \"The method TextField::styleSheetSet() is not supported because core dependencies\""}
+{"func":"0x144d22ad0","name":"Scaleform::GFx::AS3::TextField::thicknessGet","by":"names.py","note":"inferred: its message names it: \"The method TextField::thicknessGet() is not implemented\\n\""}
+{"func":"0x144d22af0","name":"Scaleform::GFx::AS3::TextField::thicknessSet","by":"names.py","note":"inferred: its message names it: \"The method TextField::thicknessSet() is not implemented\\n\""}
+{"func":"0x144d22f20","name":"Scaleform::GFx::AS3::TextField::getImageReference","by":"names.py","note":"inferred: its message names it: \"The method TextField::getImageReference() is not implemented\\n\""}
+{"func":"0x144d25cd0","name":"Scaleform::GFx::AS3::Classes::TextField::isFontCompatible","by":"names.py","note":"inferred: its message names it: \"The method class_::TextField::isFontCompatible() is not implemented\\n\""}
+{"func":"0x144d2c3d0","name":"Scaleform::GFx::AS3::Classes::ByteArray::readFile","by":"names.py","note":"inferred: its message names it: \"The method class_::ByteArray::readFile() is not implemented\\n\""}
+{"func":"0x144d60b40","name":"Scaleform::GFx::AS3::Instances::BitmapFilter::clone","by":"names.py","note":"inferred: its message names it: \"The method instance::BitmapFilter::clone() is not implemented\\n\""}
+{"func":"0x144d6d1e0","name":"Scaleform::GFx::AS3::MouseEvent::clickCountGet","by":"names.py","note":"inferred: its message names it: \"The method MouseEvent::clickCountGet() is not implemented\\n\""}
+{"func":"0x144d6f990","name":"Scaleform::GFx::AS3::FocusEvent::directionSet","by":"names.py","note":"inferred: its message names it: \"The method FocusEvent::directionSet() is not implemented\\n\""}
+{"func":"0x144d6f9b0","name":"Scaleform::GFx::AS3::FocusEvent::directionGet","by":"names.py","note":"inferred: its message names it: \"The method FocusEvent::directionGet() is not implemented\\n\""}
+{"func":"0x144d73860","name":"Scaleform::GFx::AS3::Stage::stageHeightSet","by":"names.py","note":"inferred: its message names it: \"The method Stage::stageHeightSet() is not implemented\\n\""}
+{"func":"0x144d744b0","name":"Scaleform::GFx::AS3::Stage::isFocusInaccessible","by":"names.py","note":"inferred: its message names it: \"The method Stage::isFocusInaccessible() is not implemented\\n\""}
+{"func":"0x144d74500","name":"Scaleform::GFx::AS3::Stage::assignFocus","by":"names.py","note":"inferred: its message names it: \"The method Stage::assignFocus() is not implemented\\n\""}
+{"func":"0x144d74700","name":"Scaleform::GFx::AS3::Stage::widthSet","by":"names.py","note":"inferred: its message names it: \"The method Stage::widthSet() is not implemented\\n\""}
+{"func":"0x144d74770","name":"Scaleform::GFx::AS3::Stage::textSnapshotGet","by":"names.py","note":"inferred: its message names it: \"The method Stage::textSnapshotGet() is not implemented\\n\""}
+{"func":"0x144d74790","name":"Scaleform::GFx::AS3::Stage::tabChildrenSet","by":"names.py","note":"inferred: its message names it: \"The method Stage::tabChildrenSet() is not implemented\\n\""}
+{"func":"0x144d747b0","name":"Scaleform::GFx::AS3::Stage::tabChildrenGet","by":"names.py","note":"inferred: its message names it: \"The method Stage::tabChildrenGet() is not implemented\\n\""}
+{"func":"0x144d747d0","name":"Scaleform::GFx::AS3::Stage::stageWidthSet","by":"names.py","note":"inferred: its message names it: \"The method Stage::stageWidthSet() is not implemented\\n\""}
+{"func":"0x144d748d0","name":"Scaleform::GFx::AS3::Stage::showDefaultContextMenuSet","by":"names.py","note":"inferred: its message names it: \"The method Stage::showDefaultContextMenuSet() is not implemented\\n\""}
+{"func":"0x144d748f0","name":"Scaleform::GFx::AS3::Stage::showDefaultContextMenuGet","by":"names.py","note":"inferred: its message names it: \"The method Stage::showDefaultContextMenuGet() is not implemented\\n\""}
+{"func":"0x144d74a40","name":"Scaleform::GFx::AS3::Stage::qualitySet","by":"names.py","note":"inferred: its message names it: \"The method Stage::qualitySet() is not implemented\\n\""}
+{"func":"0x144d74a60","name":"Scaleform::GFx::AS3::Stage::qualityGet","by":"names.py","note":"inferred: its message names it: \"The method Stage::qualityGet() is not implemented\\n\""}
+{"func":"0x144d74ad0","name":"Scaleform::GFx::AS3::Stage::heightSet","by":"names.py","note":"inferred: its message names it: \"The method Stage::heightSet() is not implemented\\n\""}
+{"func":"0x144d74b40","name":"Scaleform::GFx::AS3::Stage::fullScreenWidthGet","by":"names.py","note":"inferred: its message names it: \"The method Stage::fullScreenWidthGet() is not implemented\\n\""}
+{"func":"0x144d74b60","name":"Scaleform::GFx::AS3::Stage::fullScreenSourceRectSet","by":"names.py","note":"inferred: its message names it: \"The method Stage::fullScreenSourceRectSet() is not implemented\\n\""}
+{"func":"0x144d74b80","name":"Scaleform::GFx::AS3::Stage::fullScreenSourceRectGet","by":"names.py","note":"inferred: its message names it: \"The method Stage::fullScreenSourceRectGet() is not implemented\\n\""}
+{"func":"0x144d74ba0","name":"Scaleform::GFx::AS3::Stage::fullScreenHeightGet","by":"names.py","note":"inferred: its message names it: \"The method Stage::fullScreenHeightGet() is not implemented\\n\""}
+{"func":"0x144d74db0","name":"Scaleform::GFx::AS3::Stage::displayStateSet","by":"names.py","note":"inferred: its message names it: \"The method Stage::displayStateSet() is not implemented\\n\""}
+{"func":"0x144d74dd0","name":"Scaleform::GFx::AS3::Stage::displayStateGet","by":"names.py","note":"inferred: its message names it: \"The method Stage::displayStateGet() is not implemented\\n\""}
+{"func":"0x144d74e80","name":"Scaleform::GFx::AS3::Instances::Stage::colorSet","by":"names.py","note":"inferred: its message names it: \"The method instance::Stage::colorSet() is not implemented\\n\""}
+{"func":"0x144d74ea0","name":"Scaleform::GFx::AS3::Instances::Stage::colorGet","by":"names.py","note":"inferred: its message names it: \"The method instance::Stage::colorGet() is not implemented\\n\""}
+{"func":"0x144d757f0","name":"Scaleform::GFx::AS3::Sprite::stopTouchDrag","by":"names.py","note":"inferred: its message names it: \"The method Sprite::stopTouchDrag() - multitouch support is OFF is not implemente\""}
+{"func":"0x144d75810","name":"Scaleform::GFx::AS3::Sprite::startTouchDrag","by":"names.py","note":"inferred: its message names it: \"The method Sprite::startTouchDrag() - multitouch support is OFF is not implement\""}
+{"func":"0x144d75a30","name":"Scaleform::GFx::AS3::Sprite::soundTransformSet","by":"names.py","note":"inferred: its message names it: \"The method Sprite::soundTransformSet() is not implemented\\n\""}
+{"func":"0x144d75a50","name":"Scaleform::GFx::AS3::Sprite::soundTransformGet","by":"names.py","note":"inferred: its message names it: \"The method Sprite::soundTransformGet() is not implemented\\n\""}
+{"func":"0x144d76380","name":"Scaleform::GFx::AS3::SimpleButton::soundTransformSet","by":"names.py","note":"inferred: its message names it: \"The method SimpleButton::soundTransformSet() is not implemented\\n\""}
+{"func":"0x144d763a0","name":"Scaleform::GFx::AS3::SimpleButton::soundTransformGet","by":"names.py","note":"inferred: its message names it: \"The method SimpleButton::soundTransformGet() is not implemented\\n\""}
+{"func":"0x144d78e70","name":"Scaleform::GFx::AS3::LoaderInfo::sharedEventsGet","by":"names.py","note":"inferred: its message names it: \"The method LoaderInfo::sharedEventsGet() is not implemented\\n\""}
+{"func":"0x144d78e90","name":"Scaleform::GFx::AS3::LoaderInfo::sameDomainGet","by":"names.py","note":"inferred: its message names it: \"The method LoaderInfo::sameDomainGet() is not implemented\\n\""}
+{"func":"0x144d78eb0","name":"Scaleform::GFx::AS3::LoaderInfo::parentSandboxBridgeSet","by":"names.py","note":"inferred: its message names it: \"The method LoaderInfo::parentSandboxBridgeSet() is not implemented\\n\""}
+{"func":"0x144d78ed0","name":"Scaleform::GFx::AS3::LoaderInfo::parentSandboxBridgeGet","by":"names.py","note":"inferred: its message names it: \"The method LoaderInfo::parentSandboxBridgeGet() is not implemented\\n\""}
+{"func":"0x144d78ef0","name":"Scaleform::GFx::AS3::LoaderInfo::parentAllowsChildGet","by":"names.py","note":"inferred: its message names it: \"The method LoaderInfo::parentAllowsChildGet() is not implemented\\n\""}
+{"func":"0x144d78f10","name":"Scaleform::GFx::AS3::LoaderInfo::parametersGet","by":"names.py","note":"inferred: its message names it: \"The method LoaderInfo::parametersGet() is not implemented\\n\""}
+{"func":"0x144d79100","name":"Scaleform::GFx::AS3::LoaderInfo::childSandboxBridgeSet","by":"names.py","note":"inferred: its message names it: \"The method LoaderInfo::childSandboxBridgeSet() is not implemented\\n\""}
+{"func":"0x144d79120","name":"Scaleform::GFx::AS3::LoaderInfo::childSandboxBridgeGet","by":"names.py","note":"inferred: its message names it: \"The method LoaderInfo::childSandboxBridgeGet() is not implemented\\n\""}
+{"func":"0x144d79140","name":"Scaleform::GFx::AS3::LoaderInfo::childAllowsParentGet","by":"names.py","note":"inferred: its message names it: \"The method LoaderInfo::childAllowsParentGet() is not implemented\\n\""}
+{"func":"0x144d791f0","name":"Scaleform::GFx::AS3::LoaderInfo::bytesGet","by":"names.py","note":"inferred: its message names it: \"The method LoaderInfo::bytesGet() is not implemented\\n\""}
+{"func":"0x144d792b0","name":"Scaleform::GFx::AS3::Classes::LoaderInfo::getLoaderInfoByDefinition","by":"names.py","note":"inferred: its message names it: \"The method class_::LoaderInfo::getLoaderInfoByDefinition() is not implemented\\n\""}
+{"func":"0x144d7f130","name":"Scaleform::GFx::AS3::DisplayObjectContainer::areInaccessibleObjectsUnderPoint","by":"names.py","note":"inferred: its message names it: \"The method DisplayObjectContainer::areInaccessibleObjectsUnderPoint() is not imp\""}
+{"func":"0x144d82010","name":"Scaleform::GFx::AS3::DisplayObject::opaqueBackgroundSet","by":"names.py","note":"inferred: its message names it: \"The method DisplayObject::opaqueBackgroundSet() is not implemented\\n\""}
+{"func":"0x144d82050","name":"Scaleform::GFx::AS3::DisplayObject::opaqueBackgroundGet","by":"names.py","note":"inferred: its message names it: \"The method DisplayObject::opaqueBackgroundGet() is not implemented\\n\""}
+{"func":"0x144d82740","name":"Scaleform::GFx::AS3::Instances::DisplayObject::accessibilityPropertiesSet","by":"names.py","note":"inferred: its message names it: \"The method instance::DisplayObject::accessibilityPropertiesSet() is not implemen\""}
+{"func":"0x144d82760","name":"Scaleform::GFx::AS3::Instances::DisplayObject::accessibilityPropertiesGet","by":"names.py","note":"inferred: its message names it: \"The method instance::DisplayObject::accessibilityPropertiesGet() is not implemen\""}
+{"class":"0x1466315c0","name":"Scaleform::Render::HAL","by":"names.py","note":"inferred: its virtual method's marker is \"virtual Scaleform::Render::HAL::PopMask\""}
+{"class":"0x146590010","name":"Scaleform::Render::D3D12::HAL","by":"names.py","note":"inferred: derives from Scaleform::Render::HAL and its methods carry HAL:: profiler markers"}
 {"class":"0x1461cf6b0","name":"CTextMetaDataStore","by":"names.py","note":"inferred: objects of it are named \"TextMetaDataStore\""}
 {"class":"0x1461cfe30","name":"CClipStore","by":"names.py","note":"inferred: objects of it are named \"ClipStore\""}
 {"class":"0x1461cff40","name":"CAnimStore","by":"names.py","note":"inferred: objects of it are named \"AnimStore\""}
