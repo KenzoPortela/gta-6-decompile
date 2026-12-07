@@ -175,7 +175,7 @@ void sub_140f99b50(struct s_140f99b50_0 *a1, uint128_t a2)
         return;
     }
     v1 = *(uint32_u *)&g_1499f72d8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     if (v1 == 5) {
@@ -242,7 +242,7 @@ void sub_140f99dd0(struct s_140f99dd0_0 *a1, float a2, uint32_t a3)
     uint8_t v1;
     void *v2;
 
-    if ((int32_t)a1->f0x29d0_32 < 64) {
+    if (__builtin_expect(!!((int32_t)a1->f0x29d0_32 < 64), 0)) {
         a1->f0x29d0_32 = 64;
     }
     v1 = a1->f0x29d4_8;
@@ -265,7 +265,7 @@ uint128_t sub_140f99e20(struct s_140f99e20_0 *a1, uint32_t a2, uint32_t a3)
     uint128_t v6, v11;
     void *v8;
 
-    if (a1->f0x29dc_32 == a3) {
+    if (__builtin_expect(!!(a1->f0x29dc_32 == a3), 0)) {
         return a1->f0x29d8_32;
     }
     a1->f0x29dc_32 = a3;
@@ -308,11 +308,11 @@ __regs_t sub_140f99ee0(struct s_144e2d5a0_1 *a1, uint128_t a2)
     uint128_t v3, v5;
     uint8_t local_3c[4];
 
-    if (1e-6f >= as_f32((uint32_t)a2) || *(uint64_u *)&g_14ab56e38 != (uint64_t)a1 || *(uint8_t *)&g_1499f72e8 != 1) {
+    if (__builtin_expect(!!(1e-6f >= as_f32((uint32_t)a2) || *(uint64_u *)&g_14ab56e38 != (uint64_t)a1 || *(uint8_t *)&g_1499f72e8 != 1), 1)) {
         return __regs(  rax,   0x3f800000);
     }
     v1 = *(uint32_u *)&g_1499f72d8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         rax = v1;
         return __regs(  rax,   0x3f800000);
     }
@@ -324,13 +324,13 @@ __regs_t sub_140f99ee0(struct s_144e2d5a0_1 *a1, uint128_t a2)
         }
     }
     v3 = ((uint128_t (*)(FD_ANYARGS))sub_144e2d5a0)(&g_1499f72cc, a1, local_3c, 2, 0,   &rax);
-    if (0.0f >= as_f32((uint32_t)v3)) {
+    if (__builtin_expect(!!(0.0f >= as_f32((uint32_t)v3)), 0)) {
         return __regs(  rax,   0x3f800000);
     }
     v4 = as_f32((uint32_t)a2) / (as_f32((uint32_t)v3) * as_f32((uint32_t)v3));
     rax = ((uint64_t (*)(FD_ANYARGS))sub_14526a080)(*(uint32_u *)&g_1499f72dc, ~insert128(a2, (uint32_t)-(int32_t)(v4 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v4)), 0, 32),   &v5);
     v6 = *(float_u *)&g_1499f72ec;
-    if (!(as_f32((uint32_t)v5) > 0.0f)) {
+    if (__builtin_expect(!!(!(as_f32((uint32_t)v5) > 0.0f)), 0)) {
         return __regs(  rax,   (uint128_t)as_u32(v6));
     }
     v7 = *(float_u *)&g_1499f72f0;

@@ -9,7 +9,7 @@ float sub_1455b0d40(void *a1, uint16_t a2, uint32_t a3)
     uint128_t v3, v6, v7, v8, v9, v10;
     float v4, v11, v12;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 1)) {
         v1 = a2;
         v2 = a3 < v1 ? a3 : v1;
         v3 = *(uint128_t *)a1;
@@ -25,7 +25,7 @@ float sub_1455b0d40(void *a1, uint16_t a2, uint32_t a3)
             v12 = as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= as_f32((uint32_t)v10)), 0, 32) & insert128(v10, as_u32(f32_fma(f32_fma(-0.5f, v11 * v11 * as_f32((uint32_t)v10), 0.5f), v11, v11) * as_f32((uint32_t)v10)), 0, 32)));
             v4 = v12 + v4;
             v13 = as_u32(v4);
-            if ((int32_t)a3 < 0 || v5 >= v2) {
+            if (__builtin_expect(!!((int32_t)a3 < 0 || v5 >= v2), 1)) {
                 return as_f32(v13);
             }
             v5 = v5 + 1;

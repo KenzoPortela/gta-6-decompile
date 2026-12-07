@@ -189,7 +189,7 @@ int32_t sub_1424b6c40(uint32_t a1, void *a2)
     struct s_1424b6c40_33 *v8;
 
     v1 = *(uint16_u *)&g_147612d68;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return 0xffffffff;
     }
     v2 = *(ptr_u *)&g_147612d60;
@@ -199,11 +199,11 @@ int32_t sub_1424b6c40(uint32_t a1, void *a2)
         if (v4->f0x0_32 != a1) goto continue_1424b6ce7;
         v5 = v4->f0x4_32;
         v6 = (uint64_t)v5 & 0x1ffff;
-        if (v6 == 0x1ffff) {
+        if (__builtin_expect(!!(v6 == 0x1ffff), 0)) {
             v7 = 0;
         } else {
             v8 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3));
-            if (v8 == NULL) {
+            if (__builtin_expect(!!(v8 == NULL), 0)) {
                 v7 = 0;
             } else {
                 v9 = *(uint32_u *)(v8->f0x28_64 + (v6 << 2));

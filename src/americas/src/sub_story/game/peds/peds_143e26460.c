@@ -18,7 +18,7 @@ void sub_143e26460(uint64_t a1, struct s_143e26460_1 *a2)
             v5 = v1 + v4;
             if (*(uint16_u *)(v5 + 26) == 0) goto continue_b3;
             v6 = *(uint64_u *)(v5 + 16);
-            if (v6 != 0) {
+            if (__builtin_expect(!!(v6 != 0), 0)) {
                 sub_144d9c130(v6);
             }
         continue_b3:

@@ -11,7 +11,7 @@ int8_t sub_1403d1eb0(uint32_t a1, void *a2, struct s_1403d1eb0_2 *a3)
     uint64_t v5, v6, v9;
     bool v8;
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 1)) {
         return 0;
     }
     if (a1 == 0) {

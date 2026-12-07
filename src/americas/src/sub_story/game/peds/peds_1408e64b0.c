@@ -10,7 +10,7 @@ void *sub_1408e64b0(struct s_1408e64b0_0 *a1, struct s_1408e64b0_1 *a2)
     uint64_t v4, v5, v10, v11;
     struct s_1408e64b0_33 *v7;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v1 = (struct s_1408e64b0_32 *)a2->f0x20_64;
         do {
             v2 = v1->f0xc_32;
@@ -20,7 +20,7 @@ void *sub_1408e64b0(struct s_1408e64b0_0 *a1, struct s_1408e64b0_1 *a2)
             v5 = 0;
             do {
                 v6 = *(ptr_u *)(v3 + v5);
-                if (v6 != NULL) {
+                if (__builtin_expect(!!(v6 != NULL), 0)) {
                     if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 0))(v6, 0xc5a55dbb)   != 0) {
                         return v6;
                     }

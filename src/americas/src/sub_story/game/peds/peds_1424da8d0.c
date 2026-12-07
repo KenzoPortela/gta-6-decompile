@@ -18,11 +18,11 @@ int32_t sub_1424da8d0(struct s_1424da8d0_0 *a1)
     if (v2 == NULL) {
         return 0;
     }
-    if (a1->f0x41_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x41_8 == 1), 0)) {
         return a1->f0x44_32;
     }
     v3 = a1->f0x10_32;
-    if (v3 < 1) {
+    if (__builtin_expect(!!(v3 < 1), 0)) {
         v4 = v2->f0x74_32;
     } else {
         v4 = v3;

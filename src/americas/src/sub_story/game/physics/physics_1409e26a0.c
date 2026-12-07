@@ -11,7 +11,7 @@ void sub_1409e26a0(struct s_1409e26a0_0 *a1)
         VCALL(v1, 13)(v1);
     }
     v2 = (void *)a1->f0xc8_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         VCALL(v2, 13)(v2); return;
     }
     return;

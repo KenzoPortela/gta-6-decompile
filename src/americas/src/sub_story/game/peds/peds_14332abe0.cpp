@@ -194,7 +194,7 @@ void *class_1463eb3e0::sub_14332adf0(struct s_1400016d0_33 *a2, void *a3, struct
         return (void *)local_30;
     }
     v1 = a2->f0x30_8;
-    if (v1 != 2) {
+    if (__builtin_expect(!!(v1 != 2), 1)) {
         if (v1 == 3) {
             local_30 = (uint64_t)a2;
             return (void *)local_30;
@@ -344,7 +344,7 @@ void class_1463eb3e0::sub_14332afa0(struct s_141b93300_0 *a2, struct s_140001440
     }
     local_1e0 = (uint64_t)&self->f0x10_64;
     v12 = (struct s_14332afa0_36 *)self->f0x10_64;
-    if (v12 == NULL || *(int8_t *)(v12->f0x10_64 + 849) > -1) {
+    if (__builtin_expect(!!(v12 == NULL || *(int8_t *)(v12->f0x10_64 + 849) > -1), 0)) {
         v13 = __clobbered_r9;
     } else {
         v14 = (struct s_14332afa0_38 *)sub_1450e1520(v11->f0x9c_32);
@@ -668,7 +668,7 @@ struct class_1463eb440 *class_1463eb440::ctor(void *a2, uint64_t a3)
             }
         }
     }
-    if (v18 == NULL || (v19 & 8) != 0) {
+    if (__builtin_expect(!!(v18 == NULL || (v19 & 8) != 0), 1)) {
         this->f0x8_8 = 1;
         return this;
     }
@@ -763,7 +763,7 @@ void sub_14332b840(void *a1, struct s_14332b840_1 *a2)
 
 void sub_14332b970(struct s_14332b970_0 *a1, void *a2, uint64_t a3)
 {
-    uint16_t v1, v10;
+    int16_t v1, v10;
     void *v2, *v4, *v8, *v15;
     uint64_t v3, v5, v6, v7, v12, v14;
     uint32_t v9, v16;
@@ -846,8 +846,8 @@ void class_1463eb3e0::sub_14332ba40(struct class_1462e6510 *a2, struct s_1400016
         v3 = v1;
     } else {
         this->f0x34_32 = v2->f0x490_32;
-        v4 = this->f0x48_8 & 0x7f;
         v5 = ((this->f0x49_8 & 0xfe) | v2->f0x494_8) ^ 1;
+        v4 = this->f0x48_8 & 0x7f;
         this->f0x49_8 = v5;
         v6 = (v5 & 0xfd) | (v2->f0x495_8 << 1);
         this->f0x49_8 = v6;
@@ -911,7 +911,7 @@ void class_1463eb3e0::sub_14332bc10(struct class_1462e6510 *a2)
     struct s_14332bc10_42 *v26;
 
     v1 = a2->f0x9c_32;
-    if ((uint8_t)sub_144e52860(v1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e52860(v1) == 0), 0)) {
         v2 = this->f0x48_8;
     } else if (this->f0x31_8 > 63) {
         v2 = this->f0x48_8;
@@ -1030,7 +1030,7 @@ struct class_1463eb7a0 *class_1463eb7a0::ctor(struct s_140001440_32 *a2, struct 
     if (a3 == NULL) {
         return this;
     }
-    if (((v4 == 0) | (v2 == 0) | ((v3 == 0) | ((uint8_t)sub_144da28f0(a3->f0x9c_32) ^ 1))) != 0) {
+    if (__builtin_expect(!!(((v4 == 0) | (v2 == 0) | ((v3 == 0) | ((uint8_t)sub_144da28f0(a3->f0x9c_32) ^ 1))) != 0), 0)) {
         return this;
     }
     this->f0x8_8 = 1;

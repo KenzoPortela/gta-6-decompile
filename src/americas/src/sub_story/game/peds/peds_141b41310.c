@@ -44,7 +44,7 @@ void sub_141b41310(struct s_141b41310_0 *a1, void *a2, struct s_141b41310_2 *a3)
 
 int8_t sub_141b413f0(struct s_141b413f0_0 *a1, uint32_t a2, void *a3)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v4;
     uint8_t v3;
     void *v5;

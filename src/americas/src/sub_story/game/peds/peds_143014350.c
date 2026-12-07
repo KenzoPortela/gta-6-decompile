@@ -26,7 +26,7 @@ float sub_143014350(struct s_143014350_0 *a1, struct s_143014350_1 *a2)
     v4 = a1->f0x24_32;
     v5 = v3 != 0;
     v6 = v4 != 0;
-    if ((v3 | v4) == 0) {
+    if (__builtin_expect(!!((v3 | v4) == 0), 0)) {
         if (a2->f0x20_32 != 0) {
             return as_f32(v2);
         }
@@ -46,10 +46,10 @@ float sub_143014350(struct s_143014350_0 *a1, struct s_143014350_1 *a2)
             }
             return as_f32(v2) + 0.1f;
         }
-        if (v3 != a2->f0x20_32) {
+        if (__builtin_expect(!!(v3 != a2->f0x20_32), 0)) {
             return as_f32(v2);
         }
-        if (a2->f0x24_32 != 0) {
+        if (__builtin_expect(!!(a2->f0x24_32 != 0), 0)) {
             return as_f32(v2) + 0.5f;
         }
     }

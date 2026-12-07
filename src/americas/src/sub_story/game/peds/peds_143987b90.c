@@ -52,7 +52,7 @@ int8_t sub_143987c10(struct s_143987c10_0 *a1, uint32_t a2, struct s_143987c10_2
         v4 = *(ptr_u *)(v2 + (v3 << 3));
         if (v4 != NULL) break;
         v3 = v3 + 1;
-        if (v1 == v3) {
+        if (__builtin_expect(!!(v1 == v3), 0)) {
             return 0;
         }
     }

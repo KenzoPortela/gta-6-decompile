@@ -167,7 +167,7 @@ int32_t class_1462a87e0::vf8()
 
     if ((this->f0x20_8 & 1) == 0 && (this->f0x28_8 & 0x40) != 0) {
         v1 = this->vt->vf146(this);
-        if ((uint8_t)v1 != 0) {
+        if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
             return (v1 & 0xffffffffffffff00) | 1;
         }
     }
@@ -233,7 +233,7 @@ void sub_140394d70(void)
             v12 = *(uint64_u *)&g_1477b15b0;
             v13 = v11;
             for (;;) {
-                if (v12 < 4294967296) {
+                if (__builtin_expect(!!(v12 < 4294967296), 0)) {
                     pause();
                     v12 = *(uint64_u *)&g_1477b15b0;
                 } else {

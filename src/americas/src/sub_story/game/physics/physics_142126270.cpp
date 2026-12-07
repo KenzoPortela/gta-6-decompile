@@ -6,7 +6,7 @@
 
 uint64_t class_14668c1b0::vf3(void *a2)
 {
-    if (this->f0x20_8 == 1) {
+    if (__builtin_expect(!!(this->f0x20_8 == 1), 0)) {
         sub_144ea3380(((struct s_1400535c0_34 *)(*(uint64_u *)a2)), 0x10003);
     }
     return sub_144ea3380(((struct s_1400535c0_34 *)(*(uint64_u *)a2)), 0x10007);

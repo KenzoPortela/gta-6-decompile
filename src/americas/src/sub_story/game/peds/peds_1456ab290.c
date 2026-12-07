@@ -4,13 +4,13 @@
 
 void sub_1456ab290(void *a1, uint32_t a2)
 {
-    uint32_t v1, v2;
+    int32_t v1, v2;
 
-    if ((uint8_t)sub_1456ab2d0(a2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1456ab2d0(a2) != 0), 0)) {
         v1 = (a2 & 0xfffffff8) | *(uint32_u *)a1;
     } else {
         v2 = *(uint32_u *)a1;
-        if ((uint8_t)sub_1456ab2e0(v2) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1456ab2e0(v2) == 0), 0)) {
             v1 = a2 & v2;
         } else {
             v1 = a2;

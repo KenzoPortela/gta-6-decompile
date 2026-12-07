@@ -8,7 +8,7 @@ void *sub_1430a5360(uint32_t a1, uint8_t a2)
     uint32_t v1, v3, v4;
     struct s_1430a5360_32 *v2;
 
-    if ((a2 & 1) != 0) {
+    if (__builtin_expect(!!((a2 & 1) != 0), 0)) {
         v1 = a1 & 0x1ffff;
         if (v1 != 0x1ffff) {
             v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((a1 >> 17) & 0x1f) << 3));

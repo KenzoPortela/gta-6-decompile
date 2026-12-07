@@ -7,8 +7,8 @@ void sub_143ccc260(void *a1, int32_t a2)
     uint64_t v1, v2, v3, v4, v5, v6;
 
     if (a2 > 1340825808) {
-        if (a2 > 1968125551) {
-            if (a2 == 1968125552) {
+        if (__builtin_expect(!!(a2 > 1968125551), 0)) {
+            if (__builtin_expect(!!(a2 == 1968125552), 1)) {
                 *(uint32_u *)(*(uint64_u *)a1 + 12) = 2;
                 return;
             }

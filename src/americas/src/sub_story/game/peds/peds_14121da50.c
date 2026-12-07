@@ -4,7 +4,7 @@
 
 int8_t sub_14121da50(void *a1, uint32_t a2)
 {
-    if (a2 > 7) {
+    if (__builtin_expect(!!(a2 > 7), 0)) {
         return 0;
     }
     return *(uint32_u *)(a1 + (uint64_t)a2 * 112 + 128) != 0;

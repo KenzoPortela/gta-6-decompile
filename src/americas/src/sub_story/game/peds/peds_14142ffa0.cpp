@@ -10,7 +10,7 @@ uint64_t class_14633ed70::vf1(struct s_14142ff50_1 *a2)
     void *v3;
 
     v1 = a2->f0x1c_32 - 3;
-    if (v1 > 3) {
+    if (__builtin_expect(!!(v1 > 3), 1)) {
         return v1;
     }
     v2 = *(int32_u *)(g_14675a0c8 + ((uint64_t)v1 << 2)) + (uint64_t)g_14675a0c8;

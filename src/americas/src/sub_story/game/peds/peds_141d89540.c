@@ -32,7 +32,12 @@ struct s_141d89540_0 *sub_141d89540(struct s_141d89540_0 *a1, void *a2)
     }
     v4 = 0;
     for (;;) {
-        if (v3 == 0 || v3 == 46) {
+        if (!(v3 == 0 || v3 == 46)) {
+            v8 = ((uint32_t)v4 + v3) * 1025;
+            a2 = a2 + 1;
+            v4 = (v8 >> 6) ^ v8;
+            v3 = *(uint8_t *)a2;
+        } else {
             if ((uint32_t)v4 != 0) {
                 v5 = v4 * 9;
                 v6 = a1->f0xd0_32;
@@ -45,11 +50,6 @@ struct s_141d89540_0 *sub_141d89540(struct s_141d89540_0 *a1, void *a2)
             if (v7 == 0) break;
             v3 = v7;
             v4 = 0;
-        } else {
-            v8 = ((uint32_t)v4 + v3) * 1025;
-            a2 = a2 + 1;
-            v3 = *(uint8_t *)a2;
-            v4 = (v8 >> 6) ^ v8;
         }
     }
     v9 = (int32_t)a1->f0xd0_32;

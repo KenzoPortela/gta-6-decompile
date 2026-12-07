@@ -466,7 +466,7 @@ void *sub_143323eb0(struct s_143323eb0_0 *a1)
 {
     uint32_t v1, v3, v5, v7, v9;
     uint64_t v2, v4;
-    int32_t v6;
+    uint32_t v6;
     bool v8;
     void *v10;
 
@@ -496,13 +496,13 @@ void *sub_143323eb0(struct s_143323eb0_0 *a1)
 void sub_143323ef0(struct class_1463f1b30 *a1, struct s_143323ef0_1 *a2)
 {
     uint64_t v1, v3, v4;
-    uint32_t v2, v6, v7, v8;
+    int32_t v2, v6, v7, v8;
     struct s_143323ef0_33 *v5;
 
     v1 = VCALL(a2, 0)(a2);
     if ((int32_t)v1 <= 63) {
         v2 = (uint32_t)v1 - 1;
-        if (v2 > 38) {
+        if (__builtin_expect(!!(v2 > 38), 1)) {
             return;
         }
         switch ((uint64_t)v2) {
@@ -566,15 +566,7 @@ void sub_143323ef0(struct class_1463f1b30 *a1, struct s_143323ef0_1 *a2)
         }
         ((fn_t)v3)(a1, v4); return;
     }
-    if ((int32_t)v1 > 167) {
-        if ((uint32_t)(v1 - 192) < 2) {
-            *(uint8_t *)&g_1485688f6 = 0;
-        } else if ((uint32_t)v1 == 168) {
-            *(uint32_u *)&g_148568a30 = a2->f0x10_32;
-        } else if ((uint32_t)v1 == 190) {
-            *(uint8_t *)&g_1485688f6 = 1;
-        }
-    } else {
+    if (!((int32_t)v1 > 167)) {
         v6 = (uint32_t)v1 - 64;
         if (v6 > 11) {
             return;
@@ -592,11 +584,11 @@ void sub_143323ef0(struct class_1463f1b30 *a1, struct s_143323ef0_1 *a2)
             sub_140f0d8f0(((struct s_140f0c9f0_0 *)(&g_1485687d0)), *(uint8_t *)&g_1485688f8);
             break;
         case 11:
-            if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1410d5ce0)(188)   == 0) {
+            if (__builtin_expect(!!((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1410d5ce0)(188)   == 0), 0)) {
                 v7 = 0;
             } else {
                 v8 = a1->f0x70_32;
-                if (v8 == 0x25350e5c) {
+                if (__builtin_expect(!!(v8 == 0x25350e5c), 0)) {
                     v7 = 0xb3634b85;
                 } else {
                     v7 = v8 != 0xb3634b85 ? (uint32_t)0 : 0x25350e5c;
@@ -608,6 +600,14 @@ void sub_143323ef0(struct class_1463f1b30 *a1, struct s_143323ef0_1 *a2)
             __unreachable();
         }
         *(uint32_u *)&g_148568a30 = 0;
+    } else {
+        if ((uint32_t)(v1 - 192) < 2) {
+            *(uint8_t *)&g_1485688f6 = 0;
+        } else if ((uint32_t)v1 == 168) {
+            *(uint32_u *)&g_148568a30 = a2->f0x10_32;
+        } else if ((uint32_t)v1 == 190) {
+            *(uint8_t *)&g_1485688f6 = 1;
+        }
     }
     return;
 }

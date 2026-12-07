@@ -30,8 +30,8 @@ int32_t sub_1413b9050(struct s_1413b9050_0 *a1, int32_t a2)
     } else {
         a1->f0x28_64 = (uint64_t)v2;
         v4 = a2 > -1;
-        v5 = a2 < 0 ? (uint32_t)-a2 : (uint32_t)a2 & 0xf;
         v2->f0x8_32 = v4;
+        v5 = a2 < 0 ? (uint32_t)-a2 : (uint32_t)a2 & 0xf;
         if (v5 >= 8) {
             v2->f0x28_32 = v5;
             v2->f0x38_64 = 0;

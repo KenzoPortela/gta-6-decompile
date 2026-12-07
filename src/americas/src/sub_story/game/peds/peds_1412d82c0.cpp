@@ -22,15 +22,15 @@ uint64_t class_1466cb1e0::vf30()
 
     sub_1412d8350(((struct class_1463fa7c0 *)(this)));
     v1 = (struct s_1443bd060_0 *)this->f0xa20_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1443bd060(v1, 0, 0);
     }
     v2 = (struct s_1443bd060_0 *)this->f0xa28_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_1443bd060(v2, 0, 0);
     }
     v3 = (struct s_140482540_0 *)this->f0xa50_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_1454d6430(((char *)((void *)this)) + 2640, 0);
         sub_140482540(v3);
     }
@@ -50,7 +50,7 @@ uint64_t sub_1412d8350(struct s_1412d8350_0 *a1)
     struct class_1466cc9a8 *v17;
 
     v1 = (struct s_1412d8350_32 *)a1->f0xa00_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1->f0x0_64 = 0;
         v2 = (struct s_1412d8350_34 *)v1->f0x10_64;
         if (v2 != NULL) {
@@ -79,7 +79,7 @@ uint64_t sub_1412d8350(struct s_1412d8350_0 *a1)
     }
     v8 = (struct s_1412d8350_33 *)a1->f0xa18_64;
     v9 = ((char *)((void *)a1)) + 2576;
-    if (v8 != NULL) {
+    if (__builtin_expect(!!(v8 != NULL), 0)) {
         v10 = atomic_add32((uint64_t)&v8->f0x8_32, 0xffffffff);
         if (v10 == 1) {
             VCALL(v8, 1)(v8);
@@ -92,7 +92,7 @@ uint64_t sub_1412d8350(struct s_1412d8350_0 *a1)
     v12 = ((char *)((void *)a1)) + 504;
     *(uint128_t *)v9 = 0;
     v13 = (struct class_14633d7c0 *)a1->f0x200_64;
-    if (v13 != NULL) {
+    if (__builtin_expect(!!(v13 != NULL), 0)) {
         v14 = atomic_add32((uint64_t)&v13->f0x8_32, 0xffffffff);
         if (v14 == 1) {
             v13->vt->vf1(v13);
@@ -109,7 +109,7 @@ uint64_t sub_1412d8350(struct s_1412d8350_0 *a1)
     }
     a1->f0xb40_64 = 0;
     v17 = (struct class_1466cc9a8 *)a1->f0xb38_64;
-    if (v17 != NULL) {
+    if (__builtin_expect(!!(v17 != NULL), 1)) {
         v17 = (struct class_1466cc9a8 *)v17->vt->vf0_deleting_dtor(v17, 1);
     }
     a1->f0xb38_64 = 0;

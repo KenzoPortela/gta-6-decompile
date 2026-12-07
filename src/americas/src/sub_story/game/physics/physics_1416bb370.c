@@ -31,7 +31,7 @@ int8_t sub_1416bb3c0(void *a1, uint16_t a2)
     uint64_t v2, v3;
     uint128_t v4;
 
-    if (*(uint16_u *)&g_14a924d80 != a2) {
+    if (__builtin_expect(!!(*(uint16_u *)&g_14a924d80 != a2), 1)) {
         rax = 0;
     } else {
         if (a2 != 0) {

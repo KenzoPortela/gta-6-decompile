@@ -71,7 +71,7 @@ uint64_t class_146484ec0::vf19(struct s_143678b90_1 *a2)
             v2 = NULL;
         } else {
             v4 = ((struct s_143678f60_32 *)(*(ptr_u *)(a2->f0x10_64 + ((uint64_t)(v1 % v3) << 3))));
-            if (v4 == NULL) {
+            if (__builtin_expect(!!(v4 == NULL), 1)) {
                 v2 = NULL;
             } else {
                 while (v1 != v4->f0x0_32) {
@@ -87,7 +87,7 @@ uint64_t class_146484ec0::vf19(struct s_143678b90_1 *a2)
     }
 L_b8:
     v5 = this->f0x20_16;
-    if (v5 != 1) {
+    if (__builtin_expect(!!(v5 != 1), 0)) {
         v6 = v5 != 0;
         if (!v6) {
             if (v2 != NULL) {
@@ -97,7 +97,7 @@ L_b8:
         }
         v7 = ((struct s_1400682f0_33 *)(((char *)((void *)this)) + 16));
         v8 = v2 == NULL;
-        if (!v8) {
+        if (__builtin_expect(!!(!v8), 1)) {
             if (a2->f0x0_8 != 0) {
                 v9 = *(uint32_u *)v2;
                 v10 = v7;

@@ -31,7 +31,7 @@ int32_t class_146600110__vf3(struct class_146600110 *self, void *a2, struct s_14
     uint64_t v1, v2, v3;
 
     v1 = *(uint64_u *)(a3->f0x0_64 + 32);
-    if (v1 != (uint64_t)class_14659e6c0__vf4) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_14659e6c0__vf4), 0)) {
         v2 = ((fn_t)v1)(a3);
     } else {
         v2 = class_14659e6c0__vf4((struct class_14659e6c0 *)a3);

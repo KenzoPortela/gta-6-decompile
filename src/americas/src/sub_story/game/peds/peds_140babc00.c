@@ -7,7 +7,7 @@ void sub_140babc00(struct s_140babc00_0 *a1)
 {
     uint32_t v1;
 
-    if (a1->f0x1c18_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x1c18_32 != 0), 0)) {
         v1 = atomic_add32((uint64_t)&a1->f0x1c18_32, 0x80000000);
         if (v1 != 0) {
             sub_1401784d0(a1->f0x1c20_64);

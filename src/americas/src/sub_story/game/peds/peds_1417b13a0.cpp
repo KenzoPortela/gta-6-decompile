@@ -30,7 +30,7 @@ uint64_t sub_1417b13e0(struct s_1417b13e0_0 *a1, void *a2)
 
     v1 = a1->f0x68_64;
     *(uint64_u *)a2 = v1;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         return *(uint64_u *)a2;
     }
     v2 = (struct s_1417b13e0_32 *)sub_1404f17e0(((struct s_14002dec0_36 *)(a1)));
@@ -77,7 +77,7 @@ uint64_t sub_1417b1460(struct s_1417b1460_0 *a1, uint128_t a2)
 
     v1 = a1->f0x328_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 != 0x1ffff) {
+    if (__builtin_expect(!!(v2 != 0x1ffff), 0)) {
         v3 = ((struct s_14000b5b0_33 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
         if (v3 == NULL) {
             local_f8 = *(uint128_t *)(((char *)((void *)a1)) + 48);
@@ -112,7 +112,7 @@ uint64_t sub_1417b1460(struct s_1417b1460_0 *a1, uint128_t a2)
     sub_1417b1710(a1->f0x328_32, a1->f0x330_64, ((struct s_140005a50_0 *)(&local_e8)), &local_118);
     v7 = a1->f0x328_32;
     v8 = (uint64_t)v7 & 0x1ffff;
-    if (v8 != 0x1ffff) {
+    if (__builtin_expect(!!(v8 != 0x1ffff), 0)) {
         v9 = ((struct s_14000b5b0_33 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v7 >> 17) & 0x1f) << 3))));
         if (v9 != NULL) {
             v10 = *(uint32_u *)(v9->f0x28_64 + (v8 << 2));
@@ -150,8 +150,8 @@ void sub_1417b1710(uint32_t a1, uint64_t a2, struct s_1417b1710_2 *a3, void *a4)
     uint128_t v5, v6, v7;
     uint8_t local_58[64];
 
-    v1 = a1 & 0x1ffff;
     *(uint128_t *)a3 = *(uint128_t *)a4;
+    v1 = a1 & 0x1ffff;
     if (v1 == 0x1ffff) {
         return;
     }
@@ -225,9 +225,9 @@ void sub_1417b18b0(struct s_1417b18b0_0 *a1, struct s_1417b18b0_1 *a2, uint64_t 
     v3 = *(uint128_t *)(((char *)((void *)a2)) + 112);
     v4 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v3, v3, 4, 12, 5, 13, 6, 14, 7, 15), 16));
     v5 = *(v256_u *)(((char *)((void *)a2)) + 64);
+    *(v256_u *)a1 = v5;
     a1->f0x20_64 = a2->f0x60_64;
     a1->f0x28_64 = a2->f0x68_64;
-    *(v256_u *)a1 = v5;
     *(uint128_t *)(((char *)((void *)a1)) + 48) = v_fmuladd32x4(v_shuffle64x2(v4, v4, 1, 3), 0x4200000042000000, v3);
     return;
 }

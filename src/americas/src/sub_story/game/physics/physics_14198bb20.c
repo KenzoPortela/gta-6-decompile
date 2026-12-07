@@ -27,7 +27,7 @@ void sub_14198bb60(uint32_t a1, uint128_t a2)
     v2 = (struct s_14198bbc0_0 *)v1->f0x8_64;
     v3 = v1->f0x4f8_32;
     if (v2 != NULL) {
-        if ((v3 & 4) == 0) {
+        if (__builtin_expect(!!((v3 & 4) == 0), 0)) {
             sub_14198bbc0(v2, a2); return;
         }
     }
@@ -38,7 +38,7 @@ __regs_t sub_14198bbc0(struct s_14198bbc0_0 *a1, uint128_t a2)
 {
     struct s_14198bbc0_32 *v1;
     uint128_t v2;
-    uint64_t v3;
+    int64_t v3;
     uint32_t v4, v5, v7, v8;
     float v6;
 
@@ -47,12 +47,12 @@ __regs_t sub_14198bbc0(struct s_14198bbc0_0 *a1, uint128_t a2)
     if ((!f32_lessgreater(as_f32((uint32_t)v2), 0.0f) & !f32_unordered(as_f32((uint32_t)v2), 0.0f) & (v1 != NULL)) == 0) {
         v3 = a1->f0x208_32;
     } else {
-        v4 = a1->f0x1d0_32;
         v5 = a1->f0x208_32;
+        v4 = a1->f0x1d0_32;
         if (v4 != v5) {
             v3 = v5;
         } else {
-            if (v1->f0xc_32 == 1) {
+            if (__builtin_expect(!!(v1->f0xc_32 == 1), 0)) {
                 return __regs(  v4,   v2);
             }
             v3 = v4;

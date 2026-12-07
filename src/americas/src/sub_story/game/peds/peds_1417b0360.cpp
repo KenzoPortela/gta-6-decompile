@@ -10,7 +10,7 @@ void class_146704030::vf42(struct s_14023cbc0_0 *a2, uint64_t a3)
 {
     void *v1;
 
-    if ((uint32_t)a3 == 0) {
+    if (__builtin_expect(!!((uint32_t)a3 == 0), 0)) {
         v1 = ((char *)((void *)this)) + 472;
         this->f0x214_32 = 0;
         this->f0x218_8 = 0;

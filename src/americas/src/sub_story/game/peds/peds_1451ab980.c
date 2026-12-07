@@ -61,7 +61,7 @@ uint64_t sub_1451ab980(struct s_1451ab980_0 *a1, void *a2, struct s_1451ab980_2 
     do {
         v24 = v_fsub32x4(v7, v6);
         v25 = v20 + 2;
-        if (v25 >= a3->f0x24_32) {
+        if (__builtin_expect(!!(v25 >= a3->f0x24_32), 0)) {
             v26 = v_fadd32x4(v24, v7);
         } else {
             v26 = *(uint128_t *)(a3->f0x28_64 + ((uint64_t)v25 << 5));
@@ -101,7 +101,7 @@ uint64_t sub_1451ab980(struct s_1451ab980_0 *a1, void *a2, struct s_1451ab980_2 
         v1 = (void *)a3->f0x28_64;
         v46 = v1 + v22;
         v47 = *(uint128_t *)(v46 + 16);
-        if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v47, 0)) & 7) == 0) {
+        if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v47, 0)) & 7) == 0), 0)) {
             v47 = v23;
         }
         v48 = v_fmul32x4(0x3f80000000000000, *(uint128_u *)(v43 + 32));

@@ -253,10 +253,10 @@ void sub_142bc2f80(void)
 
 void sub_142bc2ff0(uint32_t a1)
 {
-    if (a1 == 32) {
+    if (__builtin_expect(!!(a1 == 32), 0)) {
         sub_140930040(); return;
     }
-    if (a1 != 2) {
+    if (__builtin_expect(!!(a1 != 2), 0)) {
         return;
     }
     sub_142bc2f80();

@@ -9,7 +9,7 @@ void sub_141c67ec0(struct s_141c67ec0_0 *a1, uint64_t a2, struct s_141c67ec0_2 *
     struct s_141c67ec0_2 *v1;
     uint32_t v2, v3, v4;
 
-    if (a1->f0x0_64 == a2) {
+    if (__builtin_expect(!!(a1->f0x0_64 == a2), 1)) {
         return;
     }
     v1 = (struct s_141c67ec0_2 *)a1->f0x8_64;

@@ -253,8 +253,8 @@ uint64_t sub_142625ee0(struct s_142625ee0_0 *a1, void *a2, uint32_t a3)
         *(uint64_u *)&local_108[16] = v2->f0x210_64;
         *(uint64_u *)&local_108[24] = v41;
         v2->f0x1e0_8 = 1;
-        v42 = v2->f0x38_32;
         v43 = v2->f0x30_64;
+        v42 = v2->f0x38_32;
         v44 = *(uint64_u *)((void *)v2 + ((int64_t)(int32_t)sub_1453f67b0() << 3) + 112);
         v45 = *(uint64_u *)(v2->f0xc0_64 + 8);
         v46 = *(uint64_u *)(v2->f0xd0_64 + 8);

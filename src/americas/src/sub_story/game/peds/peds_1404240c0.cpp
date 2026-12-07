@@ -10,7 +10,7 @@ uint64_t class_146535930::vf140()
 
     if ((this->f0x154_8 & 1) != 0) {
         v1 = this->f0x48_64;
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             return ((uint64_t)(sub_1404240e0(((void *)(v1)))));
         }
     }

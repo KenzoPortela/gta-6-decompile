@@ -24,7 +24,7 @@ uint64_t sub_1424d3400(uint32_t a1)
         v3 = v7 >= a1 ? v5 : ~v5 + v3;
         v4 = v7 < a1 ? (uint64_t)v6 + 36 : v4;
     } while ((int64_t)v3 > 0);
-    if (v4 != (uint64_t)v2 + (uint64_t)v1 * 36 && *(uint32_u *)v4 == a1) {
+    if (__builtin_expect(!!(v4 != (uint64_t)v2 + (uint64_t)v1 * 36 && *(uint32_u *)v4 == a1), 0)) {
         return v4 + 4;
     }
     return 0;

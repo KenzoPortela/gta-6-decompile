@@ -17,7 +17,7 @@ void sub_145049390(void)
     uint32_t v2, v5, v6, v8, v14, v16, v17, v18, v19, v20;
     uint64_t v3, v9, v12, v13, v15;
     void *v4, *v7;
-    int32_t v10;
+    uint32_t v10;
     struct s_145049390_35 *v11;
     uint8_t local_50[16];
 
@@ -44,7 +44,7 @@ void sub_145049390(void)
     *(uint64_u *)&local_50[8] = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776;
     do {
         v7 = (void *)(v1->f0x0_64 + v1->f0x8_32 * (uint32_t)v3);
-        if (*(uint8_t *)(v7 + 77) != 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(v7 + 77) != 0), 1)) {
             v8 = 0;
         } else {
             v9 = sub_145049590(v7);

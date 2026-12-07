@@ -81,7 +81,7 @@ void sub_1424dbd30(void)
     v4 = 0;
     do {
         v5 = *(ptr_u *)(v2 + v4);
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 0)) {
             sub_145cae330(v5);
             ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 224);
         }

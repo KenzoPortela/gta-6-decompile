@@ -143,7 +143,7 @@ uint64_t class_1463d8ae0::vf5(uint32_t a2)
         *(ptr_u *)&local_88[8] = local_78;
         this->vt->vf12(this, this->f0x8_64, local_88);
         v1 = *(uint32_u *)&local_88[4];
-        if (this->f0x10_32 < v1) {
+        if (__builtin_expect(!!(this->f0x10_32 < v1), 0)) {
             sub_145d3fad0(((struct s_145d3fad0_0 *)(((char *)((void *)this)) + 16)), v1);
             v2 = *(uint32_u *)&local_88[4];
         } else {

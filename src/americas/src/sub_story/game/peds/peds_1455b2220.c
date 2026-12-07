@@ -6,7 +6,7 @@
 
 int32_t sub_1455b2220(uint32_t a1)
 {
-    uint32_t v1, v2, v3, v4, v5, v8, v9, v12, v13, v14, v15, v16;
+    int32_t v1, v2, v3, v4, v5, v8, v9, v12, v13, v14, v15, v16;
     void *v6, *v10;
     uint128_t v7, v11;
 

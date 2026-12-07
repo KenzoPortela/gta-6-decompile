@@ -11,7 +11,7 @@ uint64_t sub_14380b980(struct s_14380b980_0 *a1, uint32_t a2)
     struct s_14380b980_32 *v2;
     uint32_t v3, v6;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = a1->f0xfa_8;
         v2 = (struct s_14380b980_32 *)a1->f0x20_64;
         v3 = ((r9 & 0xffffffffffffff00) | v1) - 7;

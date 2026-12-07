@@ -16,7 +16,7 @@ void class_1466845e0::vf43(struct s_14487c880_1 *a2)
     if ((uint8_t)sub_1414ab240(this) != 0) {
         sub_14488a3c0(a2, ((struct class_146687200 *)(this)));
     }
-    if (this->f0x118_32 == 0) {
+    if (__builtin_expect(!!(this->f0x118_32 == 0), 0)) {
         v1 = ((char *)((void *)this)) + 276;
         v2 = (uint8_t)sub_1414ab290(this, v1);
         v3 = v2 ^ 1;
@@ -34,7 +34,7 @@ int8_t sub_1414ab240(struct class_1466845e0 *a1)
     struct s_1414ab240_32 *v3;
 
     v1 = ((struct s_140004ce0_1 *)(*(ptr_u *)(a1->f0x8_64 + 64)));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = VCALL(v1, 1)(v1);
         if (v2 == *(uint64_u *)&g_146dea750) {
             v3 = (struct s_1414ab240_32 *)a1->f0x8_64;
@@ -55,7 +55,7 @@ int8_t sub_1414ab290(struct class_1466845e0 *a1, void *a2)
     uint8_t local_11[1];
 
     v1 = ((struct s_140004ce0_1 *)(*(ptr_u *)(a1->f0x8_64 + 64)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = VCALL(v1, 1)(v1);

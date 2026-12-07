@@ -26,7 +26,7 @@ void *class_14647c600__vf22(struct class_14647c600 *self, struct s_1450e0480_1 *
             v6 = *(ptr_u *)(v3 + v5);
             v7 = a2->f0x0_64;
             v8 = a2->f0x8_64;
-            if (v7 == 0) {
+            if (__builtin_expect(!!(v7 == 0), 0)) {
                 v9 = ((fn_t)v8)(v6);
             } else if (v8 == (uint64_t)sub_14020c880) {
                 if (v6 == NULL) goto L_b11;
@@ -55,7 +55,7 @@ void *class_14647c600__vf22(struct class_14647c600 *self, struct s_1450e0480_1 *
         }
     }
     v16 = self->f0x3c_32;
-    if (v16 == 0) {
+    if (__builtin_expect(!!(v16 == 0), 1)) {
         return NULL;
     }
     v17 = (void *)self->f0x40_64;
@@ -65,7 +65,7 @@ void *class_14647c600__vf22(struct class_14647c600 *self, struct s_1450e0480_1 *
         v6 = *(ptr_u *)(v17 + v19);
         v20 = a2->f0x0_64;
         v21 = a2->f0x8_64;
-        if (v20 == 0) {
+        if (__builtin_expect(!!(v20 == 0), 0)) {
             v22 = ((fn_t)v21)(v6);
         } else {
             v22 = ((fn_t)v21)(v20, v6);
@@ -74,7 +74,7 @@ void *class_14647c600__vf22(struct class_14647c600 *self, struct s_1450e0480_1 *
             return v6;
         }
         v19 = v19 + 8;
-        if (v18 == v19) {
+        if (__builtin_expect(!!(v18 == v19), 1)) {
             return NULL;
         }
     }

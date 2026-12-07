@@ -78,9 +78,9 @@ void sub_141b733d0(struct s_141b733d0_0 *a1)
             v8 = v6 - 16;
             v9 = (uint8_t)movemask32x4(v_fcmp_olt32x4(*(uint128_u *)v8 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7;
             v10 = (uint8_t)movemask32x4(v_fcmp_olt32x4(*(uint128_u *)v6 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7;
-            if (v9 == 7 || v10 == 7) {
+            if (__builtin_expect(!!(v9 == 7 || v10 == 7), 1)) {
                 v11 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)v7 << 4);
-                if (*(uint16_u *)(v11 + 8) == (uint16_t)(v7 >> 16)) {
+                if (__builtin_expect(!!(*(uint16_u *)(v11 + 8) == (uint16_t)(v7 >> 16)), 1)) {
                     v12 = ((struct s_141150770_36 *)(*(ptr_u *)v11));
                     if (v12 != NULL) {
                         v13 = v12->f0x20_64;
@@ -115,7 +115,7 @@ void sub_141b733d0(struct s_141b733d0_0 *a1)
                 sub_14536cad0(((struct s_14536cad0_0 *)(local_4218)), v19);
                 v20 = ((struct s_141b733d0_34 *)(*(ptr_u *)local_4218));
                 v21 = (struct s_141b733d0_35 *)v20->f0x20_64;
-                if (v21 != NULL && (v21->f0x26e_8 & 2) != 0) {
+                if (__builtin_expect(!!(v21 != NULL && (v21->f0x26e_8 & 2) != 0), 0)) {
                     v22 = sub_1401c0010(v20, *(uint16_u *)(*(uint64_u *)(v20->f0x30_64 + 24) + (uint64_t)*(uint8_t *)&local_4218[8] * 432 + 386));
                     v23 = ((struct s_140003340_34 *)(*(ptr_u *)local_4218));
                     if (v23 == NULL) {
@@ -150,7 +150,7 @@ void sub_141b733d0(struct s_141b733d0_0 *a1)
         } while ((uint16_t)v3 != v5);
     }
     v31 = ((struct s_140086830_34 *)(*(ptr_u *)(sub_144f62370(((struct class_146696f80 *)(*(uint64_u *)(*(uint64_u *)(local_4228 + 480) + 40)))) + 144)));
-    if (v31 != NULL) {
+    if (__builtin_expect(!!(v31 != NULL), 0)) {
         if (v31->f0x900_32 != 3) {
             v32 = v1->f0x30_64;
             v33 = ((struct class_1463ce850 *)(*(ptr_u *)&g_14a9b1b48));

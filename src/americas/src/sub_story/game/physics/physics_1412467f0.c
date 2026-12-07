@@ -10,7 +10,7 @@ uint64_t sub_1412467f0(void *a1, uint32_t a2)
     uint8_t local_18[16];
 
     v1 = sub_141246820(a2);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         *(ptr_u *)local_18 = a1;
         *(uint64_u *)&local_18[8] = v1;
         v1 = sub_143391ac0(local_18);
@@ -25,7 +25,7 @@ uint64_t sub_141246820(uint32_t a1)
 
 uint64_t sub_141246830(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_141246830_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

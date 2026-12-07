@@ -12,7 +12,7 @@ float class_1463246b0::vf11()
     uint128_t v7;
 
     v1 = this->f0x10_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (void *)this->f0x8_64;
         v3 = (uint32_t)v1 << 3;
         v4 = 0;

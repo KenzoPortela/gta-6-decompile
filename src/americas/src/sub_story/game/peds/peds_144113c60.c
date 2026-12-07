@@ -19,7 +19,7 @@ uint64_t sub_144113c80(struct s_144113c80_0 *a1)
 {
     uint32_t v1, v3;
     uint64_t v2, v4;
-    uint8_t v5;
+    int8_t v5;
     void *v6;
 
     v1 = a1->f0x9c_32;

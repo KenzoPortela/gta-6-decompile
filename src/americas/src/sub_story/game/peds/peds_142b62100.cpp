@@ -180,20 +180,9 @@ int32_t class_146330570::vf27(int32_t a2, uint32_t a3)
 {
     uint32_t v1;
 
-    if (a2 >= 0) {
+    if (__builtin_expect(!!(a2 >= 0), 1)) {
         if (a2 != 3) {
-            if (a2 == 1) {
-                if (a3 == 2) {
-                    sub_142b62820(this);
-                } else if (a3 == 1) {
-                    sub_141802e90(((struct class_1463fa7c0 *)(this)));
-                } else {
-                    if (a3 != 0) {
-                        return 0;
-                    }
-                    sub_141802e90(((struct class_1463fa7c0 *)(this)));
-                }
-            } else {
+            if (!(a2 == 1)) {
                 if (a2 != 0) {
                     return 1;
                 }
@@ -205,10 +194,21 @@ int32_t class_146330570::vf27(int32_t a2, uint32_t a3)
                 if (a3 == 1) {
                     sub_142b627b0(this, ((struct s_140051d40_34 *)(this->f0x10_64)));
                 } else {
-                    if (a3 != 0) {
+                if (__builtin_expect(!!(a2 != 0), 0)) {
                         return 0;
                     }
                     sub_142b62720(this);
+                }
+            } else {
+                if (a3 == 2) {
+                    sub_142b62820(this);
+                } else if (a3 == 1) {
+                    sub_141802e90(((struct class_1463fa7c0 *)(this)));
+                } else {
+                    if (a3 != 0) {
+                        return 0;
+                    }
+                    sub_141802e90(((struct class_1463fa7c0 *)(this)));
                 }
             }
             return 0;
@@ -280,7 +280,7 @@ uint64_t class_146330570::vf31()
     v2 = v1->f0x9c_32;
     v3 = (struct s_142b625f0_33 *)sub_1450f21c0(v2);
     if (v3 != NULL) {
-        if ((uint8_t)sub_144ead4e0(v3->f0x8_64, ((void *)(v3->f0x28_64))) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144ead4e0(v3->f0x8_64, ((void *)(v3->f0x28_64))) != 0), 0)) {
             sub_1452ae3f0(v1->f0x9c_32);
             return sub_140c30d20(((struct class_14632f570 *)(this)));
         }

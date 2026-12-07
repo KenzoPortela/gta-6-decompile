@@ -6,7 +6,7 @@ void sub_142789830(void *a1, uint32_t a2)
 {
     uint32_t v1;
 
-    if (a2 > 4) {
+    if (__builtin_expect(!!(a2 > 4), 0)) {
         v1 = 0;
     } else {
         switch ((uint64_t)a2) {

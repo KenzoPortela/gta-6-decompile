@@ -62,7 +62,7 @@ void sub_1409630a0(struct s_1409630a0_0 *a1, struct s_1409630a0_1 *a2)
     if (a2 == NULL) {
         return;
     }
-    if (((uint32_t)a2->f0x50_16 & 0x201) != 0) {
+    if (__builtin_expect(!!(((uint32_t)a2->f0x50_16 & 0x201) != 0), 0)) {
         v1 = a1->f0x18_32;
         if (((uint8_t)v1 & 0x40) == 0) {
             a1->f0x18_32 = v1 | 0x40;
@@ -81,7 +81,7 @@ void sub_1409630e0(struct s_1409630e0_0 *a1, struct s_1409630e0_1 *a2)
     if (a2 == NULL) {
         return;
     }
-    if ((a2->f0x50_8 & 1) != 0) {
+    if (__builtin_expect(!!((a2->f0x50_8 & 1) != 0), 0)) {
         v1 = a1->f0x18_32;
         if (((uint8_t)v1 & 0x40) == 0) {
             a1->f0x18_32 = v1 | 0x40;

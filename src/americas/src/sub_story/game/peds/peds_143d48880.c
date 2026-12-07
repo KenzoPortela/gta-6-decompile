@@ -66,14 +66,14 @@ int8_t sub_143d488f0(struct s_143d488f0_0 *a1)
     uint8_t v5, v7;
 
     v1 = a1->f0xfc_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = v1 - 1;
         v3 = 0;
         for (;;) {
             v4 = sub_1406ca1b0(a1, (uint32_t)v3);
             v5 = v4 != 0;
             v6 = (uint32_t)(v3 + 1);
-            if (((v2 == (uint32_t)v3) | v5) == 1) {
+            if (__builtin_expect(!!(((v2 == (uint32_t)v3) | v5) == 1), 1)) {
                 v7 = v5;
                 break;
             }
@@ -92,7 +92,7 @@ int8_t sub_143d48940(struct s_143d48940_0 *a1)
     void *v6;
 
     v1 = a1->f0xfc_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = sub_1403e33e0(a1->f0x10c_32);
         v3 = (v2 & 0xffffffffffffff00) | 1;
         if ((uint8_t)v2 != 0) {
@@ -102,7 +102,7 @@ int8_t sub_143d48940(struct s_143d48940_0 *a1)
         v5 = 0;
         v6 = (void *)a1 + 284;
         for (;;) {
-            if (v4 == v5) {
+            if (__builtin_expect(!!(v4 == v5), 1)) {
                 v5 = v1;
                 break;
             }

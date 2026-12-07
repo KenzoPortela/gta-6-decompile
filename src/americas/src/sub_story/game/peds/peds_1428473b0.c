@@ -23,12 +23,12 @@ void sub_1428473e0(struct s_1428473e0_0 *a1, struct s_1428473e0_1 *a2)
     uint64_t v3, v6, v7;
     uint32_t v5;
 
-    v1 = a1->f0x8_16;
     v2 = (struct s_142845f40_0 *)a1->f0x0_64;
+    v1 = a1->f0x8_16;
     if ((uint8_t)sub_142845f40(v2, v1, a2->f0x0_64, a2->f0x8_32, 1) != 0) {
         return;
     }
-    if (v1 != a1->f0xa_16) {
+    if (__builtin_expect(!!(v1 != a1->f0xa_16), 0)) {
         v3 = v1;
         v4 = v2;
     } else {

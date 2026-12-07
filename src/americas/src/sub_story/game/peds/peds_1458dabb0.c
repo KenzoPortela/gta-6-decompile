@@ -12,7 +12,7 @@ uint64_t sub_1458dabb0(uint32_t a1)
     if ((a1 >> 8) & 1) {
         return 0x84533f51;
     }
-    if ((int8_t)a1 < 0) {
+    if (__builtin_expect(!!((int8_t)a1 < 0), 0)) {
         return 0x3b6765c5;
     }
     if (((uint8_t)a1 & 1) != 0) {

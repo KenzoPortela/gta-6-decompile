@@ -7,8 +7,8 @@ void sub_145ef43d0(void)
 {
     uint32_t v1;
 
-    v1 = ~*(uint32_u *)&g_148fe638c & 5;
     *(uint32_u *)&g_148fe6388 = ~*(uint32_u *)&g_148fe6388 & 2;
+    v1 = ~*(uint32_u *)&g_148fe638c & 5;
     *(uint32_u *)&g_148fe638c = v1;
     return;
 }

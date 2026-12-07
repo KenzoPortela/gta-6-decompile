@@ -12,7 +12,7 @@ int8_t sub_1450712f0(uint32_t a1, void *a2, void *a3)
     uint32_t v5, v6, v7, v8;
     void *v9, *v10;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = *(ptr_u *)&g_14a9b3f48;

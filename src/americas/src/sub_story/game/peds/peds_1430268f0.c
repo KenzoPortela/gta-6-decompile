@@ -6,7 +6,7 @@ int8_t sub_1430268f0(struct s_1430268f0_0 *a1, uint32_t a2, uint32_t a3)
 {
     uint32_t v1;
 
-    if (a1->f0x1c_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x1c_8 != 0), 0)) {
         return 1;
     }
     if (a1->f0x8_32 <= a3) {

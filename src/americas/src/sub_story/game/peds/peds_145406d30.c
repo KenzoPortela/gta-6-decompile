@@ -13,12 +13,12 @@ uint64_t sub_145406d30(struct s_145406d30_0 *a1)
     } else {
         v1 = (struct s_145406d30_16 *)(uint64_t)a1->f0x258_32;
     }
-    if ((uint32_t)(uint64_t)v1 == 1) {
+    if (__builtin_expect(!!((uint32_t)(uint64_t)v1 == 1), 0)) {
         return (uint64_t)v1;
     }
     if ((uint32_t)(uint64_t)v1 == 2) {
         v1 = (struct s_145406d30_16 *)a1->f0x250_64;
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             return (uint64_t)v1;
         }
     } else if ((uint32_t)(uint64_t)v1 == 0) {

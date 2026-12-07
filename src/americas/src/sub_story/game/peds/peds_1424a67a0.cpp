@@ -66,7 +66,7 @@ void sub_1424a67c0(void)
                     v9 = sub_1403e31a0(((struct s_1403e31a0_0 *)(*(uint64_u *)&g_14760e898)), ((uint64_t)(v7)));
                     sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)v7)) + 184)));
                     sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)v7)) + 144)));
-                    if ((uint8_t)v9 == 0) {
+                    if (__builtin_expect(!!((uint8_t)v9 == 0), 0)) {
                         ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 64);
                     } else {
                         sub_1403e31f0(((struct s_1403e31f0_0 *)(*(uint64_u *)&g_14760e898)), v7);

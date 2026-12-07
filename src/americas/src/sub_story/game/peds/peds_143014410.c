@@ -42,8 +42,8 @@ void sub_143014460(struct s_143014460_0 *a1, struct s_143014460_1 *a2)
     v1 = a2->f0xe0_64;
     a1->f0x91_8 = (uint8_t)(v1 >> 14) & 1;
     v2 = a2->f0x6e_8 == 0 ? (uint32_t)(a2->f0xb0_8 & 1) : 1;
-    a1->f0x8f_8 = v2;
     a1->f0x90_8 = a2->f0xb0_8 & 1;
+    a1->f0x8f_8 = v2;
     a1->f0x92_8 = ((uint8_t)v1 >> 6) & 1;
     a1->f0x80_32 = (int8_t)a2->f0x15c_8;
     a1->f0x84_32 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 3))(a2, v2);

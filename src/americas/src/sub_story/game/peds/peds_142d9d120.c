@@ -9,7 +9,7 @@ int8_t sub_142d9d120(uint32_t a1, void *a2)
     uint64_t v2, v3;
     struct s_142d9d120_32 *v4;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         v1 = 0;
     } else {
         v2 = (uint64_t)a1 << 3;

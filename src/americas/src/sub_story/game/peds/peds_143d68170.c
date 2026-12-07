@@ -9,7 +9,7 @@ void sub_143d68170(struct s_143d68170_0 *a1)
     uint32_t v1;
     void *v2;
     uint128_t v3, v7, v9, v11, v12, v13, v18;
-    uint64_t v4, v10, v14, v15, v20, v21, v22;
+    int64_t v4, v10, v14, v15, v20, v21, v22;
     v256_t v5, v6, v8, v16, v17, v19, v23, v24, v25, v26;
 
     if (a1 == NULL) {
@@ -37,7 +37,7 @@ void sub_143d68170(struct s_143d68170_0 *a1)
         if (((uint8_t)v15 & 1) != 0) {
             *(uint32_u *)(v2 + v10 + 332) = 0x3f800000;
         }
-        if (((uint8_t)(v15 >> 16) & 1) != 0) {
+        if (__builtin_expect(!!(((uint8_t)(v15 >> 16) & 1) != 0), 0)) {
             *(uint32_u *)(v2 + v10 + 988) = 0x3f800000;
         }
         v16 = concat256_128(v11, v9);

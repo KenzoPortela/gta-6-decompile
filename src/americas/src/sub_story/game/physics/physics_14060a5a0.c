@@ -13,7 +13,7 @@
 int8_t sub_14060a5a0(struct s_14060a5a0_0 *a1, void *a2, int32_t a3, struct s_14060a5a0_3 *a4)
 {
     uint32_t v1, v4, v13, v15, v17;
-    int32_t v2, v3, v9;
+    uint32_t v2, v3, v9;
     void *v5, *v11, *v12, *v20, *v21, *v22, *v23, *v26;
     uint64_t v6, v7, v8, v16, v18, v19, v24, v25;
     struct s_14060a5a0_32 *v10;
@@ -84,7 +84,7 @@ int8_t sub_14060a5a0(struct s_14060a5a0_0 *a1, void *a2, int32_t a3, struct s_14
         *(uint128_t *)v16 = v_shuffle32x4(*(uint128_t *)v16, *(uint128_u *)((void *)a1 + 8224), 0, 1, 2, 7);
     }
     v17 = a1->f0x14_32;
-    if (v17 >= v4) {
+    if (__builtin_expect(!!(v17 >= v4), 0)) {
         if (v17 > v4) {
             v18 = (uint64_t)v17 << 6;
             v19 = (uint64_t)v4 << 6;
@@ -94,7 +94,7 @@ int8_t sub_14060a5a0(struct s_14060a5a0_0 *a1, void *a2, int32_t a3, struct s_14
                 *(uint8_t *)v21 = *(uint8_t *)v21 & 0xed;
                 v22 = v20 + 48;
                 v23 = *(ptr_u *)v22;
-                if (v23 != NULL) {
+                if (__builtin_expect(!!(v23 != NULL), 0)) {
                     VCALL(v23, 0)(v23, 1);
                     *(uint64_u *)v22 = 0;
                 }

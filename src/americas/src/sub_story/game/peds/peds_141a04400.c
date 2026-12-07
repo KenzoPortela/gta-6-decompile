@@ -9,7 +9,7 @@ int8_t sub_141a04400(uint128_t a1, uint128_t a2, float a3, void *a4)
 
     v1 = (uint128_t)as_u32(1.0f / a3);
     v2 = v_fmax_x86_32x4(v_fmul32x4(v_shuffle32x4(a1, a2, 0, 4, 2, 3), v_shuffle32x4(v1, v1, 0, 0, 0, 0)), 0);
-    if (!(0.001f >= as_f32((uint32_t)v_shuffle32x4(v2, v2, 1, 1, 3, 3))) || 0.001f >= as_f32((uint32_t)v2)) {
+    if (__builtin_expect(!!(!(0.001f >= as_f32((uint32_t)v_shuffle32x4(v2, v2, 1, 1, 3, 3))) || 0.001f >= as_f32((uint32_t)v2)), 1)) {
         v3 = v_ftosi_rtz32x4(v_fmul32x4(v2, u128(0x40a0000040a00000, 0x40a0000040a00000)));
         if ((uint8_t)(v3 >> 32) == (uint8_t)v3) {
             return 0;

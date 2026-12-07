@@ -14,8 +14,8 @@ void sub_1455ce460(void *a1, void *a2, struct s_1455ce460_2 *a3)
 
     v1 = *(uint128_t *)a1;
     v2 = *(uint128_t *)a3;
-    v3 = *(uint128_t *)&a3->f0x10_32;
     v4 = *(uint128_t *)&a3->f0x20_32;
+    v3 = *(uint128_t *)&a3->f0x10_32;
     v5 = *(uint128_t *)(a1 + 16);
     v6 = *(uint128_t *)(a1 + 32);
     v7 = v_fsub32x4(*(uint128_t *)(a1 + 48), *(uint128_u *)&a3->f0x30_32);

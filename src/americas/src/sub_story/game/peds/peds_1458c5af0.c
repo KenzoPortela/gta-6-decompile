@@ -50,7 +50,7 @@ void sub_1458c5af0(struct s_1458c5af0_0 *a1, int32_t a2)
     uint64_t v25, v26, v34;
     struct s_1458c5af0_41 *v30;
     struct s_1458c5af0_42 *v35;
-    int8_t v39;
+    uint8_t v39;
     uint8_t local_1088[4104];
     uint8_t local_80[48];
     uint8_t local_50[12];
@@ -203,7 +203,7 @@ void sub_1458c5f00(struct s_1458c5f00_0 *a1)
     v1 = (struct s_1451dc190_0 *)a1->f0x18_64;
     v2 = (struct s_1458c5f00_32 *)sub_1451dc190(v1);
     if (v2 != NULL) {
-        if ((uint8_t)sub_144ddb170(v2->f0x198_16) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144ddb170(v2->f0x198_16) == 0), 1)) {
             v3 = sub_1458c5f90(a1->f0x38_32, a1->f0x3c_32);
             sub_140ad8db0(sub_1451dc190(v1), 3, v3);
             v4 = (struct s_141bdf310_0 *)((void * (*)(FD_ANYARGS))sub_1451dc190)(a1->f0x18_64, 3);

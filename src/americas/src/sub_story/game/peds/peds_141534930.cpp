@@ -11,7 +11,7 @@ uint64_t class_1463b6628::vf1()
     uint64_t v1;
 
     v1 = sub_141534960(((struct s_1403c5660_0 *)(this->f0x20_64)));
-    if (this->f0x28_8 == 1) {
+    if (__builtin_expect(!!(this->f0x28_8 == 1), 0)) {
         return sub_142f80fd0(((struct s_1403c5660_0 *)(this->f0x20_64)));
     }
     return v1;

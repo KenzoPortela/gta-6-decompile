@@ -29,7 +29,7 @@ void sub_142d3ce30(struct s_142d3ce30_0 *a1, int32_t a2, uint32_t a3)
     *(uint32_u *)(v3 + v6) = v11;
     *(uint32_u *)(v4 + v6) = v13;
     *(uint16_u *)(((uint64_t)v13 << 32) + v11) = v6;
-    *(uint32_u *)v12 = 0;
     *(uint32_u *)v10 = 0;
+    *(uint32_u *)v12 = 0;
     return;
 }

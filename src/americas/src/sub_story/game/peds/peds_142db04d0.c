@@ -32,8 +32,8 @@ void sub_142db04d0(struct s_142db04d0_0 *a1, void *a2, void *a3, uint64_t a4)
         sub_142da41e0(a1); return;
     }
     v3 = *(uint32_u *)a3;
-    if ((int32_t)(v3 & 0x7fffffff) > 2139095039) {
-        if (v1 == 0) {
+    if (__builtin_expect(!!((int32_t)(v3 & 0x7fffffff) > 2139095039), 0)) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             return;
         }
         sub_142da41e0(a1); return;

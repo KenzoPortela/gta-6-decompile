@@ -22,7 +22,7 @@ uint64_t sub_1456a9850(struct s_1456a9850_0 *a1, uint64_t a2, uint64_t a3)
     uint64_t v3, v4;
 
     v1 = a1->f0x12c_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return sub_1456a98c0(a1, a2, a3);
     }
     v2 = (void *)a1->f0x130_64;
@@ -86,7 +86,7 @@ void sub_1456a9990(int32_t a1, struct s_1456a9990_1 *a2, uint64_t a3)
 
     if (a1 >= 36) {
         v1 = (struct s_1456a9990_32 *)a2->f0x118_64;
-        if (v1 != NULL && v1->f0x10_64 != 0) {
+        if (__builtin_expect(!!(v1 != NULL && v1->f0x10_64 != 0), 0)) {
             v2 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499aaef8));
             v3 = (a3 - v2->f0x0_64) / v2->f0x8_32;
             sub_143cb2580(v1, v3); return;

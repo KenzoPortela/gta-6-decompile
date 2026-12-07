@@ -23,7 +23,7 @@ int32_t sub_14415a600(struct s_14415a600_0 *a1, int32_t a2, uint32_t a3)
             v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)(v2 & 0x1ffff) << 2));
             if ((~v4 & v3->f0x30_32) == 0 && (v4 & 0x7fe0000) == (v2 & 0xfffe0000) && v3->f0x0_64 != 0) {
                 v5 = a1->f0xf74_32;
-                if (v5 == 19) {
+                if (__builtin_expect(!!(v5 == 19), 0)) {
                     return (uint64_t)v5;
                 }
                 v6 = v5;
@@ -35,15 +35,15 @@ int32_t sub_14415a600(struct s_14415a600_0 *a1, int32_t a2, uint32_t a3)
         v1 = (void *)a1 + 3472;
     }
     v9 = v1->f0x64_32;
-    if (v9 == 19) {
+    if (__builtin_expect(!!(v9 == 19), 0)) {
         return (uint64_t)v9;
     }
     v6 = v9;
     v7 = (void *)v1 + 100;
     v8 = (void *)v1 + 24;
 L_b11:
-    v10 = (int32_t)v6;
     *(uint32_u *)v7 = v6 + 1;
+    v10 = (int32_t)v6;
     *(uint32_u *)(v8 + (v10 << 2)) = a3;
     return v10;
 }

@@ -11,7 +11,7 @@ void sub_140866c90(struct s_140866c90_0 *a1)
     uint64_t local_18;
 
     sub_140866cd0(a1);
-    if (a1->f0xdc_32 != -1) {
+    if (__builtin_expect(!!(a1->f0xdc_32 != -1), 0)) {
         sub_1427bfeb0(&local_18);
         sub_142bc5100(a1->f0xdc_32);
         sub_1402a8f50(local_18);
@@ -40,8 +40,8 @@ void sub_140866d00(uint16_t a1)
     bool v13;
 
     v1 = *(uint64_u *)&g_147bdf010 + ((uint32_t)a1 << 4);
-    v2 = *(uint16_u *)v1;
     *(uint16_u *)v1 = 0;
+    v2 = *(uint16_u *)v1;
     v3 = (void *)(v1 + 8);
     v4 = *(ptr_u *)v3;
     if (v4 != NULL) {

@@ -14,7 +14,7 @@ int8_t class_14641ac30__vf1(uint64_t a1, struct s_1455b7870_1 *a2)
     v1 = (void *)a2->f0x410_64;
     v2 = *(ptr_u *)v1;
     v3 = *(uint64_u *)(v2 + 8);
-    if (v3 != (uint64_t)sub_140426320) {
+    if (__builtin_expect(!!(v3 != (uint64_t)sub_140426320), 0)) {
         if (v3 != (uint64_t)sub_1452ff150) {
             v4 = ((fn_t)v3)(v1, v3, sub_140426320);
             v5 = (uint32_t)v4 == 1;

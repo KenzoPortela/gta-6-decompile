@@ -29,7 +29,7 @@ uint64_t sub_143aa52c0(void *a1, uint16_t a2, void *a3, uint32_t a4)
         v3 = v7 >= v1 ? v5 : ~v5 + v3;
         v4 = v7 < v1 ? (uint64_t)v6 + 24 : v4;
     } while ((int64_t)v3 > 0);
-    if (v4 != (uint64_t)a1 + v2 * 24 && *(uint64_u *)v4 == v1) {
+    if (__builtin_expect(!!(v4 != (uint64_t)a1 + v2 * 24 && *(uint64_u *)v4 == v1), 0)) {
         return v4 + 8;
     }
     return 0;
@@ -73,7 +73,7 @@ uint64_t sub_143aa5440(struct s_143aa5440_0 *a1, struct s_143aa5440_1 *a2)
     uint32_t v3;
     uint64_t v7, v8, v15, v17, v18, v19;
     float v9, v10, v12, v14;
-    int64_t v11, v13, v16;
+    uint64_t v11, v13, v16;
 
     v1 = a2->f0x4_32;
     v2 = a2->f0x14_32;

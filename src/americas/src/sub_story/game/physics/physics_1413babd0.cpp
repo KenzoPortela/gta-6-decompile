@@ -17,7 +17,7 @@ void class_1463a9328::vf0(struct s_1413babd0_1 *a2)
     struct s_1413babd0_34 *v26;
     struct s_1413babd0_35 *v29;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return;
     }
     v1 = a2->f0x10_32;

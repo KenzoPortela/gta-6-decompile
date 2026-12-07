@@ -11,7 +11,7 @@ void sub_1439a9280(void *a1)
 {
     struct s_1439a9280_32 *v1;
     struct s_1439a9280_33 *v2;
-    uint32_t v3, v5, v7, v8;
+    int32_t v3, v5, v7, v8;
     uint64_t v4;
     int32_t v6;
 

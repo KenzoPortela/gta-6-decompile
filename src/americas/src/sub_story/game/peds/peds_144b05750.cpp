@@ -67,7 +67,7 @@ struct class_1466d3ea0 *class_1466d3ea0::vf4()
     v2 = v1->f0x20_64;
     if (this->f0x130_8 == 0) {
         for (;;) {
-            if ((uint32_t)v2 == 0x1fffe) {
+            if (__builtin_expect(!!((uint32_t)v2 == 0x1fffe), 1)) {
                 __trap("bp");
             }
             v3 = (uint64_t)(uint32_t)v2 << 2;
@@ -94,7 +94,7 @@ struct class_1466d3ea0 *class_1466d3ea0::vf4()
         v11 = this->f0x148_32;
         v12 = this->f0x280_32;
         v13 = (uint64_t)v11 & 0x1ffff;
-        if (v13 != 0x1ffff) {
+        if (__builtin_expect(!!(v13 != 0x1ffff), 1)) {
             v14 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v11 >> 17) & 0x1f) << 3))));
             if (v14 != NULL) {
                 v15 = v14->f0x30_32;
@@ -108,7 +108,7 @@ struct class_1466d3ea0 *class_1466d3ea0::vf4()
         ((struct class_1466d3ea0 *)(v10))->ctor(v17, v12);
     } else {
         for (;;) {
-            if ((uint32_t)v2 == 0x1fffe) {
+            if (__builtin_expect(!!((uint32_t)v2 == 0x1fffe), 1)) {
                 __trap("bp");
             }
             v18 = (uint64_t)(uint32_t)v2 << 2;

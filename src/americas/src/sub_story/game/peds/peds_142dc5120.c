@@ -19,8 +19,8 @@ void sub_142dc5120(struct s_142dc5120_0 *a1, struct s_142dc5120_1 *a2)
     *(v256_u *)v5 = v1;
     *(uint64_u *)&local_28[29] = a2->f0x50_64;
     *(v256_u *)local_28 = *(v256_u *)((void *)a2 + 51);
-    v6 = *(uint128_u *)v2;
     v7 = *(v256_u *)a2;
+    v6 = *(uint128_u *)v2;
     a1->f0xb0_8 = a2->f0x30_8;
     *(v256_u *)v5 = v7;
     *(uint128_u *)v4 = v6;

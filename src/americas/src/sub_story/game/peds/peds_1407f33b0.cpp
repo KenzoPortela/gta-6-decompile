@@ -34,7 +34,7 @@ uint64_t class_1465c2c70::vf6()
     uint64_t v6;
 
     v1 = this->f0x54_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = ((struct s_14004cb50_0 *)(*(ptr_u *)(this->f0x58_64 + ((uint64_t)(v1 - 1) << 3))));
         v3 = (struct s_1407f3400_32 *)(*(uint64_u *)(v2->f0x10_64 + ((uint64_t)(v2->f0xc_32 - 1) << 3)) + 80);
     } else {
@@ -58,7 +58,7 @@ void sub_1407f3450(struct s_1407f3450_0 *a1)
     void *v6;
 
     v1 = a1->f0x54_32 - 1;
-    if (v1 <= -1) {
+    if (__builtin_expect(!!(v1 <= -1), 1)) {
         return;
     }
     v2 = (uint64_t)(uint32_t)v1 + 1;

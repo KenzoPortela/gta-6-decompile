@@ -39,7 +39,7 @@ int32_t sub_1409ddfe0(struct s_1409ddfe0_0 *a1, uint64_t a2, uint64_t a3, uint12
         v17 = as_f32((uint32_t)v10) + f32_max_x86(v1 * v12, 1e-6f);
         v18 = v_shlv32x4(v_smax32x4(v_smin32x4(v_ftosi_rtz32x4(v_fmuladd32x4(v8, v_shuffle32x4((uint128_t)local_f8, (uint128_t)as_u32(v12), 0, 4, 2, 3), u128(0x3f0000003f000000, 0x3f0000003f000000))), u128(0xff000000ff, 0xff000000ff)), 0), 0x1800000010);
         *(uint32_u *)((void *)a1 + (v9 << 2) + 340) = (uint32_t)(v18 >> 32) | (uint32_t)v18 | (((~(v14 >> 31) & v14) << 8) | (~(v16 >> 31) & v16));
-        if (v9 != 15) {
+        if (__builtin_expect(!!(v9 != 15), 1)) {
             a4 = __clobbered_xmm3;
             v9 = v9 + 1;
             v10 = insert128(v10, as_u32(v17), 0, 32);
@@ -60,7 +60,7 @@ uint64_t sub_1409de270(struct s_1409de270_0 *a1, uint128_t a2, void *a3, void *a
     uint32_t v3, v5, v6;
     uint64_t v4, v8, v9;
     uint128_t v10, v11, v12, v15;
-    uint8_t v14;
+    int8_t v14;
     uint8_t local_120[8];
     uint128_t local_118;
     uint128_t local_108;
@@ -107,7 +107,7 @@ uint64_t sub_1409de270(struct s_1409de270_0 *a1, uint128_t a2, void *a3, void *a
             v16 = *(float_u *)local_120;
             v3 = *(uint32_u *)&local_120[4];
             v17 = v16 - as_f32((uint32_t)a2);
-            if (!(v17 * v17 > 1.0000001e-6f)) {
+            if (__builtin_expect(!!(!(v17 * v17 > 1.0000001e-6f)), 1)) {
                 *(uint32_u *)a3 = v3;
                 return (uint64_t)v2;
             }

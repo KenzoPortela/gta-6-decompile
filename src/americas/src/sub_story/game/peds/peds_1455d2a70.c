@@ -7,7 +7,7 @@ float sub_1455d2a70(uint32_t a1, void *a2, void *a3, void *a4)
     uint64_t v1, v3;
     uint32_t v2;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 1)) {
         v1 = 0;
         v2 = 0;
         for (;;) {

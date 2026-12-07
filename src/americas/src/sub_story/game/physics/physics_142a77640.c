@@ -27,11 +27,11 @@ void sub_142a77640(struct s_142a77640_0 *a1)
         }
         v3 = (struct s_142a77640_32 *)v3->f0x0_64;
     }
-    if (a1->f0x158_64 == (uint64_t)&g_149e25018) {
+    if (__builtin_expect(!!(a1->f0x158_64 == (uint64_t)&g_149e25018), 0)) {
         v5 = *(ptr_u *)&g_149e25028;
         a1->f0x158_64 = (uint64_t)v5;
         *(uint64_u *)&g_149e25028 = 0;
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 0)) {
             v5->f0x18_64 = 0;
         } else {
             a1->f0x160_64 = 0;

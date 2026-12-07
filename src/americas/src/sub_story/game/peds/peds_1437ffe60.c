@@ -10,7 +10,7 @@ void sub_1437ffe60(struct s_1437ffe60_0 *a1, void *a2)
     uint32_t v1, v3;
     struct s_1437ffe60_32 *v2;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = *(ptr_u *)&g_14a02ceb8;

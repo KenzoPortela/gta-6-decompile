@@ -18,7 +18,7 @@ void sub_145eaa040(struct s_145eaa040_0 *a1, void *a2)
         sub_14574b1c0(v2, v1); return;
     }
     v3 = (void *)a1 + 608;
-    if ((uint64_t)v3 > (uint64_t)v1 || (uint64_t)a1 + 2912 <= (uint64_t)v1) {
+    if (__builtin_expect(!!((uint64_t)v3 > (uint64_t)v1 || (uint64_t)a1 + 2912 <= (uint64_t)v1), 0)) {
         sub_140093420(a1->f0x18_64, a2); return;
     }
     sub_14574b260(v3, v1); return;

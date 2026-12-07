@@ -25,8 +25,8 @@ struct class_1465a7530 *class_1465a7530::ctor()
     this->f0x718_64 = 0;
     *(uint64_u *)(((char *)((void *)this)) + 1824) = 0x40000000bf800000;
     *(uint64_u *)(((char *)((void *)this)) + 1832) = 0x4170000040f00000;
-    this->f0x730_64 = 0x41a00000;
     this->f0x738_8 = 0;
+    this->f0x730_64 = 0x41a00000;
     this->f0x768_32 = 0;
     *(v256_u *)(((char *)((void *)this)) + 1864) = v256(0, 0, 0, 0);
     this->f0x740_64 = (uint64_t)&g_1466e4b68;
@@ -342,7 +342,7 @@ void *sub_145b2f540(int32_t a1)
         }
         v5 = v3;
     } while (v5 > 0);
-    if ((uint64_t)v4 != (uint64_t)v2 + (((uint32_t)v1 << 6) + ((uint64_t)v1 << 2)) && *(uint32_u *)v4 == (uint32_t)a1) {
+    if (__builtin_expect(!!((uint64_t)v4 != (uint64_t)v2 + (((uint32_t)v1 << 6) + ((uint64_t)v1 << 2)) && *(uint32_u *)v4 == (uint32_t)a1), 0)) {
         return ((char *)(v4)) + 4;
     }
     return NULL;

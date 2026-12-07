@@ -12,7 +12,7 @@ void sub_1456ac4d0(struct s_1456ac4d0_0 *a1, void *a2)
     if ((a1->f0x8_8 & 4) == 0) {
         v1 = (struct class_1463cde88 *)sub_144f97130(56);
         ((struct class_1463cde88 *)(v1))->ctor(((uint64_t)(a2)));
-        if (((uint32_t (*)(FD_ANYARGS))v1->vt->vf1)(v1)   != 2) {
+        if (__builtin_expect(!!(((uint32_t (*)(FD_ANYARGS))v1->vt->vf1)(v1)   != 2), 0)) {
             v1->vt->vf0(v1, 1); return;
         }
         v1->f0x8_64 = a1->f0x0_64;

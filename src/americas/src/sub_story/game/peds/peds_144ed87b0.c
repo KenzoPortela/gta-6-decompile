@@ -9,7 +9,7 @@ int8_t sub_144ed87b0(struct s_144ed87b0_0 *a1, struct s_144ed87b0_1 *a2)
     v256_t v2, v5, v6, v7;
     uint32_t v3;
 
-    if (a1->f0x60_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x60_8 == 1), 0)) {
         v1 = *(uint128_u *)((void *)a1 + 16);
         v2 = zext256_32(a1->f0x20_32);
         v3 = a2->f0x9c_32;

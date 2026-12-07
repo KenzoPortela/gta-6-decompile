@@ -86,7 +86,7 @@ void sub_1450b2410(struct s_1450b2410_0 *a1, uint16_t a2)
     v3->f0xa4_32 = v3->f0xa4_32 | 0x7ffe;
     if ((((v4 >> 15) & 1) | ((~v4 & 0x7ffe) != 0)) != 0) {
         v5 = *(uint64_u *)(v3->f0x0_64 + 392);
-        if (v5 != (uint64_t)sub_144e89130) {
+        if (__builtin_expect(!!(v5 != (uint64_t)sub_144e89130), 0)) {
             ((fn_t)v5)(v3);
         }
     }
@@ -102,8 +102,8 @@ void sub_1450b2410(struct s_1450b2410_0 *a1, uint16_t a2)
         v13 = (void *)a1->f0xa0_64;
         v14 = (void *)a1->f0xa8_64;
         v15 = (void *)a1->f0xb0_64;
-        v16 = (void *)a1->f0xb8_64;
         v17 = (void *)a1->f0xc0_64;
+        v16 = (void *)a1->f0xb8_64;
         *(uint64_u *)&local_5a[2] = a1->f0xc8_64;
         v18 = (uint64_t)v6 << 3;
         v19 = *(uint64_u *)(v8 + v18);
@@ -148,7 +148,7 @@ void sub_1450b2410(struct s_1450b2410_0 *a1, uint16_t a2)
         v32 = v31->f0xa4_32;
         v33 = (v32 & 0x7fff) | (v7 << 16);
         v31->f0xa4_32 = v33;
-        if ((int16_t)v32 < 0) {
+        if (__builtin_expect(!!((int16_t)v32 < 0), 0)) {
             VCALL(v31, 49)(v31, v33, v30, v29);
         }
     }

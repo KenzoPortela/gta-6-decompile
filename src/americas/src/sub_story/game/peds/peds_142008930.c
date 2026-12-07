@@ -15,8 +15,8 @@ void *sub_142008930(struct s_142008930_0 *a1, void *a2)
     } else {
         v1 = (void *)a1->f0x10_64;
     }
-    v2 = *(uint128_t *)v1;
     v3 = ((uint64_t)a1->f0x34_32 << 3) + a1->f0x38_64;
+    v2 = *(uint128_t *)v1;
     for (;;) {
         if (v3 == a1->f0x38_64) {
             *(uint128_t *)a2 = v2;

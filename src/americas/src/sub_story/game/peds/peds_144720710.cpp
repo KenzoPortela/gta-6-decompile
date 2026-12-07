@@ -14,7 +14,7 @@ uint64_t class_14666e750::vf68(uint64_t a2, uint64_t a3)
     v1 = (struct s_144720710_32 *)this->f0x20_64;
     v2 = this->f0x68_32 == 0;
     v3 = (v1 == NULL) | v2;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = (a2 & 0xffffffffffffff00) | v2;
     } else {
         v5 = v1->f0xd0_32 & 0x7ff;

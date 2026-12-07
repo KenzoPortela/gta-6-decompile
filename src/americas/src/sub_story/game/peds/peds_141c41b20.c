@@ -9,7 +9,7 @@ int32_t sub_141c41b20(struct s_141c41b20_0 *a1)
     struct s_141c41b20_32 *v2;
     uint64_t v6, v7, v16, v17, v19;
     uint32_t v8, v9, v10, v11, v12, v13, v18, v26, v27, v28;
-    int64_t v14, v15;
+    uint64_t v14, v15;
     float v20, v22, v24, v25;
     void *v21;
     bool v23;
@@ -21,7 +21,7 @@ int32_t sub_141c41b20(struct s_141c41b20_0 *a1)
     v2 = (struct s_141c41b20_32 *)a1->f0x0_64;
     v3 = a1->f0x10_32;
     v4 = v2->f0x1c_32 & 0x7fffffff;
-    if (v3 < v4) {
+    if (__builtin_expect(!!(v3 < v4), 0)) {
         v5 = v3 + 1;
         a1->f0x14_32 = 1;
         if (v5 >= v4) {
@@ -35,7 +35,7 @@ int32_t sub_141c41b20(struct s_141c41b20_0 *a1)
         do {
             v11 = v8;
             v12 = (int32_t)(v7 - 1) > 30 ? 0 : (uint32_t)1 << ((uint8_t)v7 & 0x1f);
-            if ((v9 & v12) == 0) {
+            if (__builtin_expect(!!((v9 & v12) == 0), 0)) {
                 v13 = v9 | v12;
                 a1->f0x18_32 = v13;
                 v14 = (int32_t)(v6 + v7);
@@ -50,7 +50,7 @@ int32_t sub_141c41b20(struct s_141c41b20_0 *a1)
                     goto continue_b9;
                 }
                 v20 = a1->f0x24_f32;
-                if (v20 >= 0.0f) {
+                if (__builtin_expect(!!(v20 >= 0.0f), 0)) {
                     v21 = (void *)(v17 + v19);
                     v22 = a1->f0x20_f32;
                     v23 = f32_unordered(v20, 1.0f);
@@ -58,7 +58,7 @@ int32_t sub_141c41b20(struct s_141c41b20_0 *a1)
                     v25 = *(float_u *)(v21 + 76);
                     if (f32_lessgreater(v20, 1.0f) || v23 || v22 != 0.0f) {
                         if (!(v25 >= v24)) {
-                            if (!(v20 >= v22)) {
+                            if (__builtin_expect(!!(!(v20 >= v22)), 0)) {
                                 if (!(v24 > v20) || ((uint8_t)((uint32_t)v_fcmp_uge32x4(0x3f800000, (uint128_t)as_u32(v22)) & (uint32_t)v_fcmp_uge32x4(0x3f800000, (uint128_t)as_u32(v24))) & 1) != 0 || !(v22 > v25)) goto L_141c41c07;
                                 v22 = 0.0f;
                             } else if (((uint8_t)((uint32_t)v_fcmp_uge32x4(0x3f800000, (uint128_t)as_u32(v22)) & (uint32_t)v_fcmp_uge32x4((uint128_t)as_u32(v20), (uint128_t)as_u32(v24))) & 1) != 0) goto L_141c41c07;

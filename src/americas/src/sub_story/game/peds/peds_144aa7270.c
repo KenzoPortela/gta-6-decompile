@@ -8,7 +8,7 @@
 int8_t sub_144aa7270(uint64_t a1, uint32_t a2)
 {
     struct s_144aa7270_32 *v1;
-    int32_t v2;
+    uint32_t v2;
     void *v3, *v4, *v12, *v13;
     uint64_t v5, v6, v14;
     uint32_t v7, v8, v10, v11, v15;
@@ -23,8 +23,8 @@ int8_t sub_144aa7270(uint64_t a1, uint32_t a2)
         if (v2 < 0) {
             return 0;
         }
-        v3 = (void *)v1->f0x18_64;
         v4 = *(ptr_u *)&g_14ab83ec0;
+        v3 = (void *)v1->f0x18_64;
         v5 = 0;
         v6 = (uint32_t)v2;
         for (;;) {
@@ -32,7 +32,7 @@ int8_t sub_144aa7270(uint64_t a1, uint32_t a2)
             v8 = *(uint32_u *)(v3 + ((uint64_t)v7 << 2));
             v9 = v4 + v8;
             v10 = *(uint32_u *)((v8 != 0 ? (uint64_t)v9 : (uint64_t)v8) + 32);
-            if (v10 == a2) {
+            if (__builtin_expect(!!(v10 == a2), 1)) {
                 if (v9 == NULL || v9->f0x19_8 != 1) {
                     return 0;
                 }

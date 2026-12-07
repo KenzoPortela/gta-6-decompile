@@ -28,7 +28,7 @@ uint64_t sub_1414aa7c0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
     v2 = (struct s_1414aa7c0_33 *)local_28;
     v3 = local_20;
     v4 = v2->f0x0_32;
-    if ((v4 & 0x1e) > 9) {
+    if (__builtin_expect(!!((v4 & 0x1e) > 9), 0)) {
         if ((v4 >> 9) & 1) {
             sub_141a1bbd0(v2);
         } else {

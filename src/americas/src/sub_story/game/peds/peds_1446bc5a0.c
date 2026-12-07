@@ -208,7 +208,7 @@ int32_t sub_1446bca60(void *a1, struct s_1446bca60_1 *a2)
 
     v1 = *(ptr_u *)a1;
     v2 = a2 != NULL;
-    if (((v1 != a2) & v2) != 1) {
+    if (__builtin_expect(!!(((v1 != a2) & v2) != 1), 0)) {
         v3 = ((uint64_t)a2 & 0xffffffffffffff00) | v2;
     } else {
         do {
@@ -346,7 +346,7 @@ L_1446bcc1e:
     a1->f0x598_8 = 0;
     v39 = a1->f0x5a8_16;
     v40 = (struct s_1446bcaa0_33 *)a1->f0x5a0_64;
-    if (v39 != a1->f0x5aa_16) {
+    if (__builtin_expect(!!(v39 != a1->f0x5aa_16), 0)) {
         v41 = v39;
         v42 = v40;
     } else {

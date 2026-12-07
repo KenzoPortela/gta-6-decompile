@@ -16,8 +16,8 @@ void sub_142dc68a0(struct s_142dc68a0_0 *a1)
     a1->f0x8_64 = 4;
     a1->f0x140_64 = 0;
     a1->f0xf0_64 = 0;
-    a1->f0xf8_64 = 0xffffffff;
     a1->f0x100_32 = 0xbf800000;
+    a1->f0xf8_64 = 0xffffffff;
     a1->f0x104_16 = 0;
     *(uint128_u *)((void *)a1 + 584) = 0;
     *(uint128_u *)((void *)a1 + 596) = 0;
@@ -27,8 +27,8 @@ void sub_142dc68a0(struct s_142dc68a0_0 *a1)
     a1->f0x14c_32 = 0;
     a1->f0x148_32 = 4;
     a1->f0x280_64 = 0;
-    a1->f0x230_64 = 0;
     a1->f0x238_64 = 0xffffffff;
+    a1->f0x230_64 = 0;
     a1->f0x240_32 = 0xbf800000;
     a1->f0x244_16 = 0;
     a1->f0x292_16 = 0;

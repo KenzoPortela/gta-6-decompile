@@ -15,10 +15,10 @@ uint64_t sub_141196c30(struct s_141196c30_0 *a1)
     v1 = a1->f0xb8_f32;
     v2 = a1->f0xc4_8;
     v3 = (rax & 0xffffffffffffff00) | v2;
-    if (!(a1->f0xbc_f32 >= v1)) {
+    if (__builtin_expect(!!(!(a1->f0xbc_f32 >= v1)), 0)) {
         v4 = a1->f0xb4_f32;
         v5 = f32_unordered(v4, v1);
-        if (!f32_lessgreater(v4, v1) && !v5) {
+        if (__builtin_expect(!!(!f32_lessgreater(v4, v1) && !v5), 1)) {
             v6 = a1->f0xc0_f32;
             rdx = (rdx & 0xffffffffffffff00) | 1;
             if (v6 == 0.0f) goto L_b2;

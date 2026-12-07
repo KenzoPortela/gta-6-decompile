@@ -5,7 +5,7 @@
 
 int32_t sub_1455b1d70(struct s_1455b1d70_0 *a1, struct s_1455b1d70_1 *a2, uint64_t a3)
 {
-    uint16_t v1;
+    int16_t v1;
     uint64_t v2;
     void *v3;
 

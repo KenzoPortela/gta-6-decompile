@@ -15,7 +15,7 @@ int8_t class_146534f10::vf2(struct s_140567160_44 *a2)
     v2 = a2->f0x1c_32 + a2->f0x18_32;
     v3 = (uint64_t)v1 - 1;
     v4 = v2 < 0 ? 0 : (v2 < v3 ? v2 : v3);
-    if (v4 < 0 || v4 >= v1) {
+    if (__builtin_expect(!!(v4 < 0 || v4 >= v1), 0)) {
         v5 = 0;
     } else {
         v6 = (void *)this->f0x10_64;

@@ -12,14 +12,14 @@ void sub_1456eb3f0(struct s_1456eb3f0_0 *a1, struct class_1462e6510 *a2, uint64_
     bool v13;
 
     v1 = a1->f0x4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (void *)a1 + 8;
         v3 = 0xffffffff;
         v4 = 0;
         v5 = (void *)a1 + 16;
         v6 = 0xffffffff;
         do {
-            if (v3 == -1) {
+            if (__builtin_expect(!!(v3 == -1), 1)) {
                 v7 = *(uint32_u *)(v2 + ((v4 << 7) + (v4 << 3)) + 4);
                 if (v7 == 0) {
                     v3 = 0xffffffff;
@@ -27,7 +27,7 @@ void sub_1456eb3f0(struct s_1456eb3f0_0 *a1, struct class_1462e6510 *a2, uint64_
                     v8 = (uint64_t)v7 << 3;
                     v9 = 0;
                     for (;;) {
-                        if (*(uint64_u *)(v5 + v9) == (uint64_t)a2) {
+                        if (__builtin_expect(!!(*(uint64_u *)(v5 + v9) == (uint64_t)a2), 0)) {
                             v3 = v4;
                             break;
                         }
@@ -41,14 +41,14 @@ void sub_1456eb3f0(struct s_1456eb3f0_0 *a1, struct class_1462e6510 *a2, uint64_
             }
             if (v6 != -1) goto continue_b12;
             v10 = *(uint32_u *)(v2 + ((v4 << 7) + (v4 << 3)) + 4);
-            if (v10 == 0) {
+            if (__builtin_expect(!!(v10 == 0), 0)) {
                 v6 = 0xffffffff;
                 goto continue_b12;
             }
             v11 = (uint64_t)v10 << 3;
             v12 = 0;
             for (;;) {
-                if (*(uint64_u *)(v5 + v12) == a3) {
+                if (__builtin_expect(!!(*(uint64_u *)(v5 + v12) == a3), 0)) {
                     v6 = v4;
                     break;
                 }
@@ -63,7 +63,7 @@ void sub_1456eb3f0(struct s_1456eb3f0_0 *a1, struct class_1462e6510 *a2, uint64_
             v5 = v5 + 136;
         } while (v4 != v1);
         v13 = v3 != -1;
-        if (v13 || v6 != -1) {
+        if (__builtin_expect(!!(v13 || v6 != -1), 0)) {
             if ((v13 & (v6 == -1)) == 1) {
                 v14 = v3;
                 v15 = v2 + ((v14 << 7) + (v14 << 3));

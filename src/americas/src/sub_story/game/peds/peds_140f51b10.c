@@ -11,7 +11,7 @@ void sub_140f51b10(struct s_140f51b10_0 *a1)
     uint64_t v4, v7;
     bool v6;
 
-    if ((a1->f0x1c_8 & 0x40) != 0 || a1->f0x20_64 == 0) {
+    if (__builtin_expect(!!((a1->f0x1c_8 & 0x40) != 0 || a1->f0x20_64 == 0), 1)) {
         return;
     }
     v1 = *(ptr_u *)&g_14a95dee0;

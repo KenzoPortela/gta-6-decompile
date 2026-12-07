@@ -12,13 +12,13 @@ void sub_140bfcab0(void)
     void *v3, *v6, *v7, *v8, *v9, *v10, *v11, *v12, *v13, *v14, *v15, *v16, *v17, *v18, *v19, *v20, *v21;
     uint64_t v4, v5;
 
-    v1 = *(uint32_u *)&g_147f56204;
     *(uint32_u *)&g_147f56174 = 0;
+    v1 = *(uint32_u *)&g_147f56204;
     *(uint32_u *)&g_146ab4ca8 = 0;
     *(uint32_u *)&g_147f56178 = 0;
     *(uint32_u *)&g_147f56208 = v1;
     v2 = *(uint32_u *)&g_147f4aca8;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = *(ptr_u *)&g_147f4acb0;
         v4 = ((uint64_t)v2 << 4) + ((uint64_t)v2 << 6);
         v5 = 0;
@@ -92,7 +92,7 @@ void sub_140bfcab0(void)
         }
     }
     *(uint32_u *)&g_147f4acac = 0;
-    if ((uint8_t)sub_140bfcc00() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140bfcc00() != 0), 0)) {
         sub_143110920(); return;
     }
     return;

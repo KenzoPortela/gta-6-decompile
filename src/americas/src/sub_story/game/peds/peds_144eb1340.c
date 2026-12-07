@@ -30,7 +30,7 @@ void sub_144eb1340(struct s_144eb1340_0 *a1, uint32_t a2, uint32_t a3)
         v11 = *(uint16_u *)(v7 - 4);
         v12 = a1->f0x184_32;
         v13 = *(uint64_u *)(v8->f0x0_64 + 408);
-        if (v13 == (uint64_t)class_14646d6d0__vf51) {
+        if (__builtin_expect(!!(v13 == (uint64_t)class_14646d6d0__vf51), 0)) {
             ((void (*)(FD_ANYARGS))class_14646d6d0__vf51)((struct class_14646d6d0 *)v8, a1, v6, v5, v12, v11, v4, v10, v9);
         } else if (v13 != (uint64_t)class_14646dd30__vf51) {
             ((fn_t)v13)(v8, a1, v6, v5, v12, v11, v4, v10, v9);

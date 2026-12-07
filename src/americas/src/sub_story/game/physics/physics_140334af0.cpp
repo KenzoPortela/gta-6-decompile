@@ -49,8 +49,8 @@ void *class_14667cfd0::vf1(void *a2, void *a3, void *a4, uint64_t a5)
     v37 = *(uint128_t *)v36;
     v38 = this->f0x374_32;
     v39 = v_fmuladd32x4(v22, v_shuffle32x4(v28, v28, 0, 0, 0, 0), v_fmuladd32x4(v17, v_shuffle32x4(v34, v34, 0, 0, 0, 0), v_fmul32x4(v13, v_shuffle32x4(v32, v32, 0, 0, 0, 0))));
-    v40 = this->f0x378_32;
     *(uint128_t *)a3 = v30;
+    v40 = this->f0x378_32;
     *(uint128_t *)(((char *)(a3)) + 16) = v33;
     *(uint128_t *)(((char *)(a3)) + 32) = v39;
     v41 = v_fmuladd32x4(v39, v_shuffle32x4(v40, v40, 0, 0, 0, 0), v_fmuladd32x4(v33, v_shuffle32x4(v38, v38, 0, 0, 0, 0), v_fmuladd32x4(v30, v_shuffle32x4(v35, v35, 0, 0, 0, 0), v_fadd32x4(v37, v26))));

@@ -50,11 +50,11 @@ void class_146384d90::vf9(struct s_1400016d0_33 *a2, uint32_t a3)
     for (;;) {
         if (v2 == NULL) break;
         if (v2->f0x0_32 != a3) goto continue_141ac2582;
-        if (this->f0xa4_32 == 4) {
+        if (__builtin_expect(!!(this->f0xa4_32 == 4), 0)) {
             v3 = (struct s_141ac2400_37 *)this->f0x10_64;
             v4 = sub_144f56660(v3->f0x8_32, v3->f0xc_32);
             rbp = (rbp & 0xffffffffffffff00) | 1;
-            if ((uint8_t)v4 == 0) {
+            if (__builtin_expect(!!((uint8_t)v4 == 0), 1)) {
                 v5 = rbp;
                 goto L_b11;
             }
@@ -82,7 +82,7 @@ void class_146384d90::vf9(struct s_1400016d0_33 *a2, uint32_t a3)
         if (v5 != 0) {
             VCALL(a2, 138)(a2, &local_48, 0);
             local_58 = local_48;
-            if ((uint8_t)sub_145254e00(((struct s_1403030f0_0 *)(&g_14aad3e50)), &local_58, (__clobbered_r8 & 0xffffffffffff0000) | 1, 0) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_145254e00(((struct s_1403030f0_0 *)(&g_14aad3e50)), &local_58, (__clobbered_r8 & 0xffffffffffff0000) | 1, 0) != 0), 0)) {
                 sub_141cc8570(a2);
             }
         }
@@ -105,7 +105,7 @@ void class_146384d90::vf9(struct s_1400016d0_33 *a2, uint32_t a3)
         if (v12->f0x0_32 != a3) {
             for (;;) {
                 v13 = (struct s_141ac2400_38 *)v12->f0x70_64;
-                if (v13 == NULL) {
+                if (__builtin_expect(!!(v13 == NULL), 1)) {
                     sub_140d5a1a0(((struct s_1404d49a0_0 *)(this)));
                     return;
                 }
@@ -137,11 +137,11 @@ int8_t sub_141ac25e0(struct s_141ac25e0_0 *a1)
     uint64_t v4, v5, v6;
 
     v1 = *(uint32_u *)&g_14a01f2f4;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 0)) {
         v2 = 0;
     } else {
         v3 = a1->f0x9c_32;
-        if (*(uint32_u *)&g_14a01f1f4 == v3) {
+        if (__builtin_expect(!!(*(uint32_u *)&g_14a01f1f4 == v3), 0)) {
             v2 = 1;
         } else {
             v4 = (int64_t)v1 - 1;

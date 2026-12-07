@@ -33,7 +33,7 @@ int8_t class_1465c52f0::vf1(struct s_14002dec0_36 *a2, struct s_144326ad0_2 *a3)
     uint64_t v8, v9, v12, v13, v25;
     struct s_144326ad0_34 *v10;
     struct s_144326ad0_39 *v14;
-    uint8_t v15, v17, v19, v27;
+    int8_t v15, v17, v19, v27;
     struct s_144326ad0_40 *v16;
     uint128_t v18;
     void *v20;
@@ -110,7 +110,7 @@ L_b21:
     } else {
         v16 = (struct s_144326ad0_40 *)sub_14520f7a0(v14->f0x9c_32);
         if (v16 != NULL) {
-            if ((v16->f0x10_8 & 0x40) != 0) {
+            if (__builtin_expect(!!((v16->f0x10_8 & 0x40) != 0), 0)) {
                 v17 = this->f0x9_8;
                 if (this->f0x8_8 != 1) {
                     v18 = *(uint32_u *)(g_149aa28a0 + ((uint64_t)v17 << 2));
@@ -145,7 +145,7 @@ L_b21:
     v18 = *(uint32_u *)v20;
     if (v2 != NULL) {
         v21 = v2->f0x10_f32;
-        if (v21 >= 0.0f) {
+        if (__builtin_expect(!!(v21 >= 0.0f), 0)) {
             v18 = (uint128_t)as_u32(v21);
         }
     }

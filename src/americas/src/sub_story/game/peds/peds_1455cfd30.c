@@ -9,7 +9,7 @@ int32_t sub_1455cfd30(struct s_1455cfd30_0 *a1, void *a2, void *a3)
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11;
 
     v1 = a1->f0x3c_8;
-    if (v1 > 9) {
+    if (__builtin_expect(!!(v1 > 9), 1)) {
         return 0;
     }
     v2 = *(uint128_t *)((void *)a1 + 32);

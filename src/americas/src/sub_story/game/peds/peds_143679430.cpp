@@ -42,7 +42,7 @@ void class_146484ce0::vf16(struct s_140007b80_0 *a2)
     }
     v2 = a2->f0x0_64;
     v3 = a2->f0x8_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         ((fn_t)v3)(0xd7aaa7ad, v1); return;
     }
     ((fn_t)v3)(v2, 0xd7aaa7ad, v1); return;

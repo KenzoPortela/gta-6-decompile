@@ -108,9 +108,9 @@ void sub_1413042c0(uint32_t a1, float a2, uint32_t a3)
             v26 = v_fmul32x4(v6, *(uint128_u *)(v24 + 64));
             local_fc8 = v26;
             local_fb8 = v25;
-            if ((uint32_t)sub_144f87e50(&local_fb8, &local_fc8, local_948) != 0) {
-                v27 = *(uint16_u *)v2;
+            if (__builtin_expect(!!((uint32_t)sub_144f87e50(&local_fb8, &local_fc8, local_948) != 0), 0)) {
                 v28 = *(ptr_u *)v13;
+                v27 = *(uint16_u *)v2;
                 *(uint16_u *)v2 = v27 + 1;
                 *(uint32_u *)(v28 + (v27 << 2)) = v23;
                 v29 = *(uint128_t *)&local_f48[1440];

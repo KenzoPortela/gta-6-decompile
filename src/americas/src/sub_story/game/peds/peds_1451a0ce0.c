@@ -6,12 +6,12 @@
 
 void *sub_1451a0ce0(struct s_1451a0ce0_0 *a1, void *a2, uint64_t a3, uint8_t a4)
 {
-    int32_t v1, v2, v3, v4, v5, v8, v9, v10;
+    uint32_t v1, v2, v3, v4, v5, v8, v9, v10;
     uint64_t v6;
     uint32_t v7;
 
     v1 = a1->f0x10_32;
-    if (a4 == 0) {
+    if (__builtin_expect(!!(a4 == 0), 0)) {
         v2 = v1 - 1;
         v3 = (int32_t)a3 < v2 ? (uint32_t)a3 : (uint32_t)v2;
         v4 = a1->f0x14_32 - 1;
@@ -47,7 +47,7 @@ void sub_1451a0d80(void *a1, struct s_1451a0d80_1 *a2, uint64_t a3, uint64_t a4)
 
     v1 = a4 >> 32;
     v2 = *(uint64_u *)(a2->f0x0_64 + 16);
-    if (v2 != (uint64_t)class_1461ecef0__vf2) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_1461ecef0__vf2), 0)) {
         v3 = ((fn_t)v2)(a2, (uint32_t)a4, v1, 0, 0);
     } else {
         v4 = (void *)a2->f0x8_64;

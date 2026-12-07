@@ -31,7 +31,7 @@ void *sub_14502fe10(struct s_14502fe10_0 *a1, struct s_14502fe10_1 *a2, void *a3
         v8 = 0;
     } else {
         v9 = a1->f0x24_32;
-        if (a1->f0xc_32 == 1) {
+        if (__builtin_expect(!!(a1->f0xc_32 == 1), 1)) {
             v3 = v9;
             goto L_b46;
         }
@@ -43,13 +43,13 @@ void *sub_14502fe10(struct s_14502fe10_0 *a1, struct s_14502fe10_1 *a2, void *a3
         v7 = v9;
         v8 = *(uint32_u *)a3;
     }
-    if ((((*(uint32_u *)v4 >> (v5 & 0x1f)) & 1) | v6) == 0) {
+    if (__builtin_expect(!!((((*(uint32_u *)v4 >> (v5 & 0x1f)) & 1) | v6) == 0), 1)) {
         return v1;
     }
     v12 = v7;
     v13 = a2->f0x58_32;
     v14 = v13 == 0;
-    if (v14) {
+    if (__builtin_expect(!!(v14), 0)) {
         v15 = (void *)a2->f0x60_64;
         v16 = v13 << 4;
     } else {
@@ -71,7 +71,7 @@ void *sub_14502fe10(struct s_14502fe10_0 *a1, struct s_14502fe10_1 *a2, void *a3
                 v29 = (uint16_t)v27;
                 for (;;) {
                     v30 = ctz32(v29);
-                    if (*(uint64_u *)(v28 + (uint64_t)v30 * 24) == v18) {
+                    if (__builtin_expect(!!(*(uint64_u *)(v28 + (uint64_t)v30 * 24) == v18), 0)) {
                         v31 = v30 | (v24 << 4);
                         if (v31 == -1) {
                             v16 = v13 << 4;
@@ -118,7 +118,7 @@ L_b18:
             v43 = v15 + (uint64_t)v42 * 400;
             v44 = *(uint128_t *)v43;
             v45 = movemask8x16(v_eq8x16(v44, v_shuffle8x16(v40, v40, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v45 != 0) {
+            if (__builtin_expect(!!(v45 != 0), 0)) {
                 v46 = v43 + 16;
                 v47 = (uint16_t)v45;
                 for (;;) {
@@ -163,7 +163,7 @@ L_b35:
     v57 = (v16 & 0xf) * 24 + v55;
     v58 = 1;
     v59 = v15 + v57;
-    if (v57 != v54 && ((uint8_t)(a1->f0x18_32 ^ *(uint32_u *)(v59 + 28)) & 0xf) == 0) {
+    if (__builtin_expect(!!(v57 != v54 && ((uint8_t)(a1->f0x18_32 ^ *(uint32_u *)(v59 + 28)) & 0xf) == 0), 0)) {
         v58 = *(uint8_t *)(v59 + 32);
     }
     v60 = (uint64_t)(v35 >> 4) * 400 + (v35 & 0xf) * 24;

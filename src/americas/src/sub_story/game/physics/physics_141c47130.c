@@ -15,17 +15,17 @@
 
 void sub_141c47130(struct s_141c47130_0 *a1, uint8_t a2, uint8_t a3, void *a4)
 {
-    uint32_t v1, v5, v10;
+    int32_t v1, v5, v10;
     uint8_t v2;
     bool v3;
     struct s_141c47130_0 *v4;
     void *v6, *v9, *v11, *v14;
     uint64_t v7, v8, v12, v13;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         sub_141c47290(a1); return;
     }
     v1 = (uint32_t)a2 - 1;

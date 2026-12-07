@@ -18,12 +18,12 @@ void sub_1402d6680(struct s_1402d6680_0 *a1)
 {
     uint64_t v1, v3, v4;
     struct s_1402d6680_32 *v2;
-    uint8_t v5, v6;
+    int8_t v5, v6;
     uint8_t local_7750[64];
     uint8_t local_7710[30448];
 
     __chkstk();
-    if (a1->f0x48_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x48_64 != 0), 1)) {
         a1->f0x3c_8 = 1;
         sub_144ecf9a0(a1->f0x14_32, ((void *)(a1->f0x18_64)));
         sub_144ecfad0(((struct s_144ecfa30_0 *)(local_7710)), ((struct s_14020ed90_0 *)(((char *)((void *)a1)) + 16)));
@@ -49,7 +49,7 @@ int32_t sub_1402d6760(struct s_1402d6760_0 *a1, struct class_14647d7b0 *a2)
     void *v1, *v2;
 
     v1 = (void *)a1->f0x48_64;
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 34))(v1)   != 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v1, 34))(v1)   != 0), 0)) {
         v2 = (void *)a1->f0x48_64;
         VCALL(v2, 33)(v2);
     }
@@ -86,7 +86,7 @@ int32_t sub_1402d6820(struct class_14647d7b0 *a1)
     void *v3, *v4;
 
     v1 = a1->f0x24_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         a1->f0x30_8 = 1;
         v2 = (uint64_t)v1 * 112;
         v3 = (void *)a1->f0x28_64;
@@ -111,7 +111,7 @@ void sub_1402d6890(struct s_1402d6890_0 *a1, struct class_14647d7b0 *a2)
     void *v4;
 
     v1 = a1->f0xc_32;
-    if (v1 == a1->f0x8_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x8_32), 0)) {
         v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         sub_14166a740(((struct s_140058f30_0 *)(((char *)((void *)a1)) + 8)), v2);
         v3 = a1->f0xc_32;
@@ -134,7 +134,7 @@ void class_14647d7b0::ctor_2(uint64_t x1)
     this->vt = ((struct class_14647d7b0_vtbl *)((void *)&g_14647d7b0));
     v1 = (void *)this->f0x28_64;
     v2 = this->f0x24_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 * 112;
         v4 = ((char *)(v1)) + 23;
         v5 = 0;
@@ -148,7 +148,7 @@ void class_14647d7b0::ctor_2(uint64_t x1)
         v1 = (void *)this->f0x28_64;
     }
     this->f0x24_32 = 0;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x20_32 = 0;

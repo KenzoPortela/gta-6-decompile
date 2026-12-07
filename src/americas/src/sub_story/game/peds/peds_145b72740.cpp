@@ -17,7 +17,7 @@ uint64_t sub_145b72750(struct s_145b72750_0 *a1)
     int64_t v10;
 
     v1 = a1->f0x38_32;
-    if (v1 <= 0) {
+    if (__builtin_expect(!!(v1 <= 0), 1)) {
         return (uint32_t)v1;
     }
     v2 = (void *)a1->f0x30_64;

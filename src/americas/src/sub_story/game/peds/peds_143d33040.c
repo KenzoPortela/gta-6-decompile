@@ -15,7 +15,7 @@ void sub_143d33040(struct s_143d33040_0 *a1, uint64_t a2)
 {
     uint32_t v1;
 
-    if ((uint8_t)(*(uint8_t *)((a1->f0x8_64 & 0xfffffffffffffff0) + 250) - 5) > 1) {
+    if (__builtin_expect(!!((uint8_t)(*(uint8_t *)((a1->f0x8_64 & 0xfffffffffffffff0) + 250) - 5) > 1), 1)) {
         a1->f0x278_64 = 0;
     } else {
         v1 = a1->f0x278_32;

@@ -30,7 +30,7 @@ uint64_t class_1465c7a80::vf4()
     v2 = (struct s_140217560_1 *)sub_144db7a60(v1);
     v3 = v2 == NULL;
     v4 = ((uint64_t)v2 & 0xffffffffffffff00) | v3;
-    if (((v1 == NULL) | v3) != 0) {
+    if (__builtin_expect(!!(((v1 == NULL) | v3) != 0), 1)) {
         return v4;
     }
     v5 = (struct s_144309f80_33 *)v1->f0x20_64;
@@ -102,7 +102,7 @@ uint64_t sub_14430a0e0(struct s_14430a0e0_0 *a1, struct s_144db7a60_0 *a2, uint8
     uint32_t v7;
 
     v1 = (struct s_14430a0e0_32 *)sub_144db7a60(a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v1 = (struct s_14430a0e0_32 *)sub_144d9fa60(v1->f0x9c_32);

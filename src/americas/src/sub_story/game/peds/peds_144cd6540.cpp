@@ -211,10 +211,10 @@ void sub_144cd6b00(struct s_144cd6b00_0 *a1, struct s_144cd6b00_1 *a2)
     v5 = (void *)v1 == v2;
     v6 = f32_fma(v1->f0x4c_f32 - v4, *(float_u *)((v3 == 1 ? (uint64_t)&a2->f0x3a8_64 : (v5 ? (uint64_t)&a2->f0x3a8_64 : (uint64_t)&a2->f0x3c0_64)) + 12), v4);
     a2->f0x4dc_f32 = v6;
-    if (((v3 > 1) & v5) == 1) {
+    if (__builtin_expect(!!(((v3 > 1) & v5) == 1), 1)) {
         v7 = (struct s_144cd6b00_34 *)a2->f0x3c0_64;
-        v8 = v2->f0x4c_f32;
         v9 = v7->f0x48_f32;
+        v8 = v2->f0x4c_f32;
         if (v8 > v9 && v7->f0x4c_f32 >= v8) {
             v10 = (v6 - v9) / (v8 - v9);
             sub_144cd77f0(a1, v1, a2->f0x3b4_32);
@@ -397,7 +397,7 @@ void sub_144cd75c0(struct s_144cd75c0_0 *a1, struct s_144cd75c0_1 *a2, uint8_t a
             v9 = v7->f0x48_f32;
             v10 = v7->f0x4c_f32;
             if (0.0f > v5->f0x1c_f32 || !(v10 >= v9)) {
-                if (v9 > v10) {
+                if (__builtin_expect(!!(v9 > v10), 0)) {
                     v11 = v10 + 1.0f;
                     if (!(v10 > v8)) {
                         v12 = v8;
@@ -416,7 +416,7 @@ void sub_144cd75c0(struct s_144cd75c0_0 *a1, struct s_144cd75c0_1 *a2, uint8_t a
                     }
                 }
                 v14 = 0.5f * (as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)!(v9 <= v10), (uint128_t)as_u32(v9), (uint128_t)as_u32(v9 + 1.0f))) + v10);
-                if (!(v10 >= v9)) {
+                if (__builtin_expect(!!(!(v10 >= v9)), 1)) {
                     v15 = (uint128_t)as_u32(v8);
                 } else {
                     v15 = (uint128_t)as_u32(v8 + 1.0f);

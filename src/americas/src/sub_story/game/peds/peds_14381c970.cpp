@@ -55,7 +55,7 @@ struct class_146511ef0 *class_146511ef0::ctor(uint64_t a2)
     self->vt = ((struct class_146511ef0_vtbl *)((void *)&g_146511ef0));
     ((struct class_14638be50 *)((struct class_14638be50 *)&self->f0x10_64))->ctor();
     self->f0x21_8 = 0;
-    if (*(int32_u *)&g_148fe6a60 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_148fe6a60 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_148fe6a60);
         if (*(uint32_u *)&g_148fe6a60 == -1) {
             ((struct class_14638be50 *)((struct class_14638be50 *)&g_148fe6a50))->ctor();

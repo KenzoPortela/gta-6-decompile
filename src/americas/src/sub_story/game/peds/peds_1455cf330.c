@@ -37,11 +37,11 @@ __regs_t sub_1455cf330(struct s_1455cf330_0 *a1, float a2)
     if (!(a2 > 0.0f)) {
         return __regs(  rax,   0);
     }
-    if (a1->f0x50_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x50_8 != 1), 0)) {
         v1 = a1->f0x1c_f32;
-        if (!(a2 > v1)) {
+        if (__builtin_expect(!!(!(a2 > v1)), 1)) {
             v2 = a1->f0x18_f32;
-            if (!(a2 > v2)) {
+            if (__builtin_expect(!!(!(a2 > v2)), 1)) {
                 v3 = a1->f0x14_f32;
                 if (!(a2 > v3)) {
                     if (v3 == 0.0f) {
@@ -70,7 +70,7 @@ __regs_t sub_1455cf330(struct s_1455cf330_0 *a1, float a2)
                     return __regs(  rax,   0x3f8020c5);
                 }
                 v12 = v11 / v10;
-                if (0.0f > v12) {
+                if (__builtin_expect(!!(0.0f > v12), 1)) {
                     return __regs(  rax,   0x3f8020c5);
                 }
                 v13 = f32_min_x86(1.0f, v12);
@@ -142,7 +142,7 @@ __regs_t sub_1455cf330(struct s_1455cf330_0 *a1, float a2)
     v38 = as_f32((uint32_t)v34) > v35;
     v39 = v_fcmp_olt32x4(v37, 0);
     v40 = movemask64x2(v_shuffle32x4(v39, v39, 0, 0, 5, 5));
-    if ((v40 & 1) != 0) {
+    if (__builtin_expect(!!((v40 & 1) != 0), 0)) {
         v41 = as_f32((uint32_t)v37 ^ 0x80000000);
     } else {
         v41 = as_f32((uint32_t)v37);
@@ -150,7 +150,7 @@ __regs_t sub_1455cf330(struct s_1455cf330_0 *a1, float a2)
     v42 = f32_min_x86(v41, v36);
     v43 = v36 > v41 ? 2 : (uint32_t)v38;
     v44 = as_f32((uint32_t)v_shuffle32x4(v37, v37, 1, 1, 3, 3));
-    if ((v40 & 2) != 0) {
+    if (__builtin_expect(!!((v40 & 2) != 0), 0)) {
         v44 = as_f32(as_u32(v44) ^ 0x80000000);
     }
     v45 = v42 > v44 ? 3 : v43;
@@ -211,7 +211,7 @@ __regs_t sub_1455cf330(struct s_1455cf330_0 *a1, float a2)
         break;
     case 2:
         v58 = as_f32((uint32_t)v31) - as_f32((uint32_t)v32);
-        if (v58 == 0.0f) {
+        if (__builtin_expect(!!(v58 == 0.0f), 1)) {
             return __regs(  rax,   0x3fc020c5);
         }
         v59 = a2 - as_f32((uint32_t)v32);

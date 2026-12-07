@@ -7,7 +7,7 @@
 uint64_t sub_14540b590(struct s_14540b590_0 *a1, float a2, uint128_t a3, float a4, uint32_t a5)
 {
     float v1, v2, v3, v9, v18;
-    int32_t v4, v5, v6, v7, v8, v10, v11, v12, v13, v14, v15, v16, v20, v21, v29, v30, v31, v34;
+    uint32_t v4, v5, v6, v7, v8, v10, v11, v12, v13, v14, v15, v16, v20, v21, v29, v30, v31, v34;
     uint64_t v17, v26, v35, v36, v41, v45, v51;
     uint128_t v19, v25, v39, v40, v43, v44, v46, v47, v48, v49;
     void *v22, *v23, *v27, *v33;
@@ -63,7 +63,7 @@ uint64_t sub_14540b590(struct s_14540b590_0 *a1, float a2, uint128_t a3, float a
             v34 = v30;
         } else {
             v35 = (uint64_t)v32 + 1;
-            if (v32 < 31) {
+            if (__builtin_expect(!!(v32 < 31), 0)) {
                 v36 = 0;
             } else {
                 v36 = v35 & 0x1ffffffe0;
@@ -82,7 +82,7 @@ uint64_t sub_14540b590(struct s_14540b590_0 *a1, float a2, uint128_t a3, float a
                 __unknown("unlifted vphminposuw",   v_umin8x16(v43, v_lshr16x8(v43, 8)),   &v44);
                 v17 = ((uint64_t)(uint32_t)v44 & 0xffffffffffffff00) | (uint8_t)~(uint8_t)v44;
                 if (v35 == v36) goto continue_b15;
-                if (((uint8_t)v35 & 0x10) == 0) {
+                if (__builtin_expect(!!(((uint8_t)v35 & 0x10) == 0), 0)) {
                     v34 = v30 + (uint32_t)v36;
                     v33 = v33 + v36;
                     goto L_b13;

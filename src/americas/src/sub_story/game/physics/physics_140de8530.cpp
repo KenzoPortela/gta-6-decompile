@@ -16,7 +16,7 @@ void class_146209118::ctor_9()
 
     this->vt = ((struct class_146209118_vtbl *)((void *)&g_1465e6d20));
     v1 = (struct s_140de8530_32 *)this->f0x40_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);

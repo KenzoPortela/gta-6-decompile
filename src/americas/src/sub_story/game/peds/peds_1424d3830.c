@@ -10,7 +10,7 @@ void sub_1424d3830(struct s_1424d3830_0 *a1)
     uint64_t v3;
 
     v1 = (struct s_1424d3830_32 *)a1->f0x40_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add16((uint64_t)&v1->f0x120_16, 0xffff);
         if (a1->f0x30_32 == 2) {
             v3 = a1->f0x40_64 + 290;

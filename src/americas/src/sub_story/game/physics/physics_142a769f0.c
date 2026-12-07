@@ -12,7 +12,7 @@ uint64_t sub_142a769f0(void *a1, uint32_t a2, uint64_t a3)
     uint16_t v23;
     uint64_t v24, v25, v28;
     uint8_t v26;
-    int32_t v29;
+    uint32_t v29;
 
     if (a2 == 0) {
         return 0;
@@ -29,12 +29,12 @@ uint64_t sub_142a769f0(void *a1, uint32_t a2, uint64_t a3)
     }
     v2 = (struct s_142a769f0_33 *)v1->f0x8_64;
     v3 = v2->f0x88_32;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = v3 << 4;
     } else {
-        v5 = v3 - 1;
         v6 = (((uint32_t)a3 >> 16) ^ (uint32_t)a3) * 0x85ebca6b;
         v7 = ((v6 >> 13) ^ v6) * 0xc2b2ae35;
+        v5 = v3 - 1;
         v8 = (v7 >> 16) ^ v7;
         v9 = (void *)v2->f0x90_64;
         v10 = (uint8_t)v8 & 0x7f;
@@ -93,7 +93,7 @@ L_b20:
     v28 = (uint64_t)v23 * 56;
     while (v2->f0x0_32 != (uint32_t)a3) {
         v2 = (void *)v2 + 56;
-        if (v28 == 56) {
+        if (__builtin_expect(!!(v28 == 56), 1)) {
             v26 = 0;
             return ((uint64_t)v2 & 0xffffffffffffff00) | ((v25 != v24) | v26);
         }

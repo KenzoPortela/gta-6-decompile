@@ -22,8 +22,8 @@ void sub_140fd18b0(struct s_140fd18b0_0 *a1, uint32_t a2, void *a3, void *a4, ui
 
     local_38 = *(uint128_t *)a5;
     sub_140fd1d90(((struct s_140fd1d90_0 *)(a1)), &local_38);
-    v1 = a2;
     local_48 = *(uint128_t *)a3;
+    v1 = a2;
     VCALL(a1, 15)(a1, &local_48, v1);
     local_58 = *(uint128_t *)a4;
     VCALL(a1, 16)(a1, &local_58, v1);

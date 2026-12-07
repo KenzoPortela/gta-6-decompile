@@ -373,8 +373,8 @@ struct s_14586b2a0_0 *sub_14586b2a0(struct s_14586b2a0_0 *a1)
     sub_145071840((void *)a1 + 16);
     *(uint64_u *)((void *)a1 + 80) = 0;
     *(uint64_u *)((void *)a1 + 88) = 0xbf80000000000000;
-    a1->f0x60_32 = 0x3fffff;
     a1->f0x64_8 = 1;
+    a1->f0x60_32 = 0x3fffff;
     a1->f0x78_64 = 0;
     a1->f0x65_32 = 0;
     a1->f0x69_16 = 0;

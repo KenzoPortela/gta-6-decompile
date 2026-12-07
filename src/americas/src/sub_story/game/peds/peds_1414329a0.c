@@ -32,7 +32,7 @@ void sub_1414329a0(struct s_1414329a0_0 *a1, void *a2, uint128_t a3)
     sub_144e40a00(sub_1450bb780(*(uint32_u *)v2), &local_d8);
     if (*(uint8_t *)(v1 + 48) == 2) {
         v3 = (struct s_1414329a0_32 *)sub_144e2a320(*(uint32_u *)v2);
-        if (v3 != NULL && (v3->f0x15_8 & 2) != 0) {
+        if (__builtin_expect(!!(v3 != NULL && (v3->f0x15_8 & 2) != 0), 0)) {
             v4 = (void *)a1 + 192;
             *(uint128_t *)v4 = *(uint128_t *)(v1 + 80);
             v5 = v_shuffle32x4(v_fmul32x4(local_d8, *(uint128_u *)v4), 0, 0, 1, 2, 7);
@@ -58,8 +58,8 @@ void sub_1414329a0(struct s_1414329a0_0 *a1, void *a2, uint128_t a3)
     sub_141432ca0(a1, &local_a8, (void *)a1 + 100, a2);
     sub_141432ca0(a1, &local_b8, (void *)a1 + 128, a2);
     sub_141432ca0(a1, &local_c8, (void *)a1 + 156, a2);
-    v12 = local_a8;
     v13 = local_98;
+    v12 = local_a8;
     v14 = local_b8;
     v15 = local_c8;
     v16 = v_fadd32x4(v13, v12);
@@ -112,7 +112,7 @@ void sub_141432d60(struct s_141432d60_0 *a1, struct s_141432d60_1 *a2, float a3)
     void *v1;
     uint128_t v2, v4, v5, v6, v9, v10, v12, v13, v18, v19, v26;
     float v3, v7, v8, v11, v14, v15, v16, v17, v23, v24, v27, v28;
-    int32_t v20, v21, v22;
+    uint32_t v20, v21, v22;
     uint32_t v25;
     uint8_t local_90[4];
     uint8_t local_8c[4];
@@ -129,7 +129,7 @@ void sub_141432d60(struct s_141432d60_0 *a1, struct s_141432d60_1 *a2, float a3)
     v6 = v_fmuladd32x4(v_shuffle64x2(v5, v5, 1, 3), 0x4200000042000000, v4);
     v7 = *(float_u *)&local_78[8] - as_f32((uint32_t)v_shuffle64x2(v6, v6, 1, 2));
     v8 = f32_max_x86(as_f32(as_u32(v7) ^ 0x80000000), v7);
-    if (1e-6f > v8) {
+    if (__builtin_expect(!!(1e-6f > v8), 0)) {
         a2->f0x0_64 = 0;
         a2->f0x8_32 = 0;
     } else {
@@ -166,8 +166,8 @@ void sub_141432d60(struct s_141432d60_0 *a1, struct s_141432d60_1 *a2, float a3)
         v20 = f32_to_i32_trunc(f32_fma(a3, 15.0f, 0.5f));
         v21 = v20 < 8 ? v20 : 8;
         v22 = v21 > 1 ? v21 : 1;
-        v23 = a3 / (float)v22;
         v24 = v17 + a2->f0x4_f32;
+        v23 = a3 / (float)v22;
         v25 = v22;
         v26 = a2->f0x0_32;
         do {

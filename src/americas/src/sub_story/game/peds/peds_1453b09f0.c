@@ -5,7 +5,7 @@
 
 void sub_1453b09f0(struct s_1453b09f0_0 *a1, struct s_1453b09f0_1 *a2)
 {
-    uint32_t v1, v9, v10, v19;
+    int32_t v1, v9, v10, v19;
     uint128_t v2, v3, v4, v5, v6, v11, v12, v13, v14, v15, v16, v17;
     uint64_t v7, v8, v18;
     uint8_t local_18[16];
@@ -18,7 +18,7 @@ void sub_1453b09f0(struct s_1453b09f0_0 *a1, struct s_1453b09f0_1 *a2)
     v6 = (v_shl32x4(v4, 14) & u128(0x7000000070000, 0x7000000070000)) | v_shl32x4(v4, 19);
     v7 = v_shl32x4(v5, 3) | v_lshr32x4(v5, 2);
     *(uint64_u *)local_18 = v7 | (uint64_t)v6 | ((uint64_t)v3 | 0xff000000ff000000);
-    if ((uint16_t)v1 <= (uint16_t)(v1 >> 16)) {
+    if (__builtin_expect(!!((uint16_t)v1 <= (uint16_t)(v1 >> 16)), 0)) {
         v8 = v_add32x4(v_shlv32x4(v_add32x4(v_lshrv32x4(v_shuffle32x4(v6, v3, 0, 4, 1, 5), u128(0x800000010, 0x800000010)), v_lshrv32x4(v_shuffle32x4(v_shuffle32x4(v6, v6, 1, 1, 1, 1), v3, 0, 5, 2, 3), u128(0x800000010, 0x800000010))), 0x70000000f), 0x8000008000) & 0xff0000ff0000;
         v9 = (uint32_t)(v8 >> 32) | ((uint32_t)v8 | (((uint32_t)((uint8_t)(v7 >> 32) + (uint64_t)(uint8_t)v7 + 1) >> 1) & 0xff));
         v10 = 0;

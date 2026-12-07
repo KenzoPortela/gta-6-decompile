@@ -9,7 +9,7 @@ void sub_140dde920(struct s_140dde920_0 *a1)
     uint16_t v1, v3;
     uint32_t v2, v4;
     struct s_140dde920_32 *v5;
-    int32_t v6, v9;
+    uint32_t v6, v9;
     uint64_t v7, v8;
 
     v1 = a1->f0x10_16;
@@ -21,7 +21,7 @@ void sub_140dde920(struct s_140dde920_0 *a1)
     v4 = v1;
     do {
         v5 = *(ptr_u *)(a1->f0x8_64 + ((uint64_t)v2 << 3));
-        if (v5 == NULL) {
+        if (__builtin_expect(!!(v5 == NULL), 0)) {
             v6 = v4 - 1;
             if (v6 > (uint16_t)v2) {
                 v7 = (uint16_t)v2;
@@ -31,8 +31,8 @@ void sub_140dde920(struct s_140dde920_0 *a1)
                     v7 = v7 + 1;
                 } while (v7 < (uint32_t)v6);
             }
-            a1->f0x10_16 = v6;
             v2 = v2 - 1;
+            a1->f0x10_16 = v6;
             v3 = v6;
         } else if (v5->f0x1e2_8 == 0) {
             sub_140dde9a0(v5);

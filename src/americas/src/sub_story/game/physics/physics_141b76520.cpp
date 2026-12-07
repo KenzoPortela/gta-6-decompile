@@ -71,10 +71,10 @@ break_b4:
 L_b6:
     sub_14110b420(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 8)), ((struct s_1400155c0_1 *)(local_40)), &local_44);
     v18 = *(uint32_u *)&local_40[12];
-    if (*(uint8_t *)&local_40[16] != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&local_40[16] != 0), 0)) {
         v19 = *(ptr_u *)local_40;
-        v20 = v18 & 0xf;
         v21 = v18 >> 4;
+        v20 = v18 & 0xf;
         v22 = v21 * 400 + (uint64_t)v19;
         v23 = (void *)(v22 + v20 * 24);
         *(uint16_u *)(((char *)(v23)) + 16) = a2;
@@ -101,7 +101,7 @@ L_b6:
             v35 = ((char *)(v31)) + (uint64_t)v34 * 272;
             v36 = *(uint128_t *)v35;
             v37 = movemask8x16(v_eq8x16(v36, v_shuffle8x16(v32, v32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v37 != 0) {
+            if (__builtin_expect(!!(v37 != 0), 0)) {
                 v22 = (uint64_t)v35 + 16;
                 v38 = (uint16_t)v37;
                 do {
@@ -141,7 +141,7 @@ break_b14:
 
 uint64_t sub_141b767e0(uint32_t a1, uint16_t a2, uint32_t a3)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = a1 - 3;
     if (v1 > 23) {

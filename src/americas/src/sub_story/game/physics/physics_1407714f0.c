@@ -13,7 +13,7 @@ uint64_t sub_1407714f0(struct s_1407714f0_0 *a1)
     bool v21;
 
     v1 = a1->f0x0_64;
-    if ((*(uint8_t *)(v1 + 132) & 0x20) != 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(v1 + 132) & 0x20) != 0), 0)) {
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
@@ -22,14 +22,14 @@ uint64_t sub_1407714f0(struct s_1407714f0_0 *a1)
         v1 = (v1 & 0xffffffffffffff00) | 1;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
-    if (v2->f0x4_32 == 0 || (*(uint8_t *)(v1 + 130) & 8) == 0) {
+    if (__builtin_expect(!!(v2->f0x4_32 == 0 || (*(uint8_t *)(v1 + 130) & 8) == 0), 1)) {
         v1 = (v1 & 0xffffffffffffff00) | 1;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
     v3 = v2->f0x0_32;
-    v4 = (void *)v2 + 16;
     v5 = v3 << 4;
-    if (v5 == 0) {
+    v4 = (void *)v2 + 16;
+    if (__builtin_expect(!!(v5 == 0), 0)) {
         v6 = 0;
     } else {
         v6 = 0;
@@ -45,7 +45,7 @@ uint64_t sub_1407714f0(struct s_1407714f0_0 *a1)
     }
     v8 = (uint64_t)(v3 & 0xfffffff) * 1808;
     v9 = (uint64_t)(v6 >> 4) * 1808 + (v6 & 0xf) * 112;
-    if (v9 == v8) {
+    if (__builtin_expect(!!(v9 == v8), 0)) {
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
@@ -63,7 +63,7 @@ uint64_t sub_1407714f0(struct s_1407714f0_0 *a1)
         v19 = v_shuffle32x4(v15, 0, 0, 4, 1, 5);
         v20 = v_fmuladd32x4(v_shuffle32x4(v10, v10, 2, 2, 6, 6), v_shuffle32x4(v_shuffle32x4(v16, v17, 2, 6, 3, 7), v_shuffle32x4(v15, 0, 2, 6, 3, 7), 0, 4, 1, 5), v_fmuladd32x4(v_shuffle32x4(v10, v10, 1, 1, 5, 5), v_shuffle32x4(v18, v19, 2, 6, 3, 7), v_fmul32x4(v_shuffle32x4(v18, v19, 0, 4, 1, 5), v_shuffle32x4(v12, v12, 0, 0, 0, 0))));
         v21 = (~(uint8_t)movemask32x4(v_fcmp_ole32x4(*(uint128_t *)(v14 + 16), v20) & v_fcmp_ole32x4(v20, *(uint128_u *)(v14 + 32))) & 7) == 0;
-        if (v21) {
+        if (__builtin_expect(!!(v21), 0)) {
             v1 = (v1 & 0xffffffffffffff00) | 1;
             return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
         }
@@ -74,7 +74,7 @@ uint64_t sub_1407714f0(struct s_1407714f0_0 *a1)
         v22 = v6 + 1;
         for (;;) {
             if (v22 >= v5) {
-                if (v22 == v5) {
+                if (__builtin_expect(!!(v22 == v5), 1)) {
                     v22 = v5;
                     break;
                 }

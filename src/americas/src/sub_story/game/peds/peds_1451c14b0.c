@@ -26,7 +26,7 @@ uint128_t sub_1451c14b0(struct s_1451c14b0_0 *a1, uint128_t a2, uint128_t a3)
     v4 = as_f32((uint32_t)a2) - f32_round_trunc(as_f32((uint32_t)a2));
     v5 = a3 ^ u128(0x8000000080000000, 0x8000000080000000);
     v6 = as_f32((uint32_t)a3) > as_f32((uint32_t)v5);
-    if (!v6) {
+    if (__builtin_expect(!!(!v6), 0)) {
         v4 = 1.0f - v4;
     }
     v7 = v6 ? v3 : 0;
@@ -35,7 +35,7 @@ uint128_t sub_1451c14b0(struct s_1451c14b0_0 *a1, uint128_t a2, uint128_t a3)
     v10 = insert128(v5, as_u32(v9), 0, 32);
     if (!(v9 > v8)) {
         v11 = v2;
-        if (!(as_f32((uint32_t)a3) > 0.0f) || v11 != v7) {
+        if (__builtin_expect(!!(!(as_f32((uint32_t)a3) > 0.0f) || v11 != v7), 1)) {
             v12 = as_f32((uint32_t)v10) / v8;
             v13 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)a3)), insert128(v10, as_u32(v12), 0, 32), insert128(0x3f800000, as_u32(1.0f - v12), 0, 32));
             a2 = insert128(v13, as_u32(as_f32((uint32_t)v13) + (float)v11), 0, 32);

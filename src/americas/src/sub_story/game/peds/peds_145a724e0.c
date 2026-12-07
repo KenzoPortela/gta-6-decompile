@@ -27,7 +27,7 @@ uint64_t sub_145a724f0(struct s_145a724f0_0 *a1, struct s_145a724f0_1 *a2)
     v4 = v1->f0x48_f32;
     v5 = v1->f0x4c_f32;
     v6 = f32_unordered(v4, v5);
-    if (f32_lessgreater(v4, v5) || v6) {
+    if (__builtin_expect(!!(f32_lessgreater(v4, v5) || v6), 0)) {
         v7 = as_f32((uint32_t)sub_145305650(a2->f0x1c_32, v4, v5, a2->f0x18_32));
         a1->f0x9bc_f32 = v7;
         a1->f0x9b8_32 = v3;

@@ -5,7 +5,7 @@
 
 void sub_1429d1600(uint64_t a1, uint64_t a2, uint64_t a3)
 {
-    if (a2 == 0 || a3 == 0) {
+    if (__builtin_expect(!!(a2 == 0 || a3 == 0), 0)) {
         return;
     }
     sub_141fbae60(a2); return;

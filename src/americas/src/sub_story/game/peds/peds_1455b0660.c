@@ -12,12 +12,12 @@ int8_t sub_1455b0660(struct s_1455b0660_0 *a1, void *a2)
     float v4;
     uint16_t v5;
 
-    if (a1->f0x8_32 != 0x3afe93e) {
+    if (__builtin_expect(!!(a1->f0x8_32 != 0x3afe93e), 0)) {
         v1 = 0;
     } else {
         v2 = *(uint128_t *)((void *)a1 + 144);
         v3 = (struct s_1455b0660_32 *)a1->f0xc8_64;
-        if (v3 == NULL) {
+        if (__builtin_expect(!!(v3 == NULL), 0)) {
             v4 = 0.0f;
         } else {
             v5 = v3->f0x88_16;

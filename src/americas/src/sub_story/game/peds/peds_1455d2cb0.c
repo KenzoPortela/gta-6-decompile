@@ -12,7 +12,7 @@ struct s_1455d2cb0_0 *sub_1455d2cb0(struct s_1455d2cb0_0 *a1)
     uint64_t v3, v9, v14, v15, v17, v26, v32, v33;
     bool v6, v21, v38;
     uint32_t v7, v8, v10, v11, v16, v24, v25, v27, v28, v31, v34, v41, v42;
-    int64_t v12, v13, v29, v30;
+    uint64_t v12, v13, v29, v30;
     float v18, v20, v22, v23, v36, v37, v39, v40;
     void *v19, *v35;
 
@@ -22,8 +22,8 @@ struct s_1455d2cb0_0 *sub_1455d2cb0(struct s_1455d2cb0_0 *a1)
     v4 = v2 + 1;
     v5 = v1->f0x1c_32 & 0x7fffffff;
     v6 = v2 >= v5;
-    if (v6 || v4 >= v5) {
-        if (v6) {
+    if (__builtin_expect(!!(v6 || v4 >= v5), 0)) {
+        if (__builtin_expect(!!(v6), 1)) {
             return a1;
         }
         v7 = a1->f0x18_32;
@@ -35,7 +35,7 @@ struct s_1455d2cb0_0 *sub_1455d2cb0(struct s_1455d2cb0_0 *a1)
             v9 = (uint32_t)v4;
             do {
                 v11 = (int32_t)(v9 - 1) > 30 ? 0 : (uint32_t)1 << ((uint8_t)v9 & 0x1f);
-                if ((v11 & v7) == 0) {
+                if (__builtin_expect(!!((v11 & v7) == 0), 1)) {
                     v7 = v7 | v11;
                     v12 = (int32_t)(v3 + v9);
                     v13 = v12 / (uint32_t)v5;
@@ -52,8 +52,8 @@ struct s_1455d2cb0_0 *sub_1455d2cb0(struct s_1455d2cb0_0 *a1)
                         v21 = f32_unordered(v18, 1.0f);
                         v22 = *(float_u *)(v19 + 72);
                         v23 = *(float_u *)(v19 + 76);
-                        if (f32_lessgreater(v18, 1.0f) || v21 || v20 != 0.0f) {
-                            if (!(v23 >= v22)) {
+                        if (__builtin_expect(!!(f32_lessgreater(v18, 1.0f) || v21 || v20 != 0.0f), 0)) {
+                            if (__builtin_expect(!!(!(v23 >= v22)), 0)) {
                                 if (!(v18 >= v20)) {
                                     if (v20 == 1.0f) {
                                         if (!(v22 > v18)) goto L_1455d2f4c;
@@ -77,7 +77,7 @@ struct s_1455d2cb0_0 *sub_1455d2cb0(struct s_1455d2cb0_0 *a1)
                                     v20 = 0.0f;
                                     goto L_b59;
                                 }
-                                if (v20 == v18) {
+                                if (__builtin_expect(!!(v20 == v18), 0)) {
                                     if (v22 > v18) goto continue_b56;
                                     goto L_b59;
                                 }
@@ -105,8 +105,8 @@ struct s_1455d2cb0_0 *sub_1455d2cb0(struct s_1455d2cb0_0 *a1)
             v10 = v8;
         }
     L_b61:
-        a1->f0x8_32 = v9;
         a1->f0x18_32 = v7;
+        a1->f0x8_32 = v9;
         a1->f0x1c_32 = v10;
     } else {
         v25 = a1->f0x1c_32;
@@ -128,7 +128,7 @@ struct s_1455d2cb0_0 *sub_1455d2cb0(struct s_1455d2cb0_0 *a1)
                 v34 = a1->f0x28_32;
                 v35 = (void *)(v33 + (uint64_t)v31 * 80);
                 r12 = (r12 & 0xffffffffffffff00) | (uint8_t)(*(uint32_u *)(v35 + 64) == v34);
-                if (v34 != 0) {
+                if (__builtin_expect(!!(v34 != 0), 1)) {
                     r15 = (uint32_t)r12;
                 } else {
                     r15 = (r15 & 0xffffffffffffff00) | 1;
@@ -136,13 +136,13 @@ struct s_1455d2cb0_0 *sub_1455d2cb0(struct s_1455d2cb0_0 *a1)
                 v27 = v27 | v28;
                 if ((uint8_t)r15 == 0) goto continue_b19;
                 v36 = a1->f0x24_f32;
-                if (v36 >= 0.0f) {
+                if (__builtin_expect(!!(v36 >= 0.0f), 0)) {
                     v37 = a1->f0x20_f32;
                     v38 = f32_unordered(v36, 1.0f);
                     v39 = *(float_u *)(v35 + 72);
                     v40 = *(float_u *)(v35 + 76);
                     if (f32_lessgreater(v36, 1.0f) || v38 || v37 != 0.0f) {
-                        if (!(v40 >= v39)) {
+                        if (__builtin_expect(!!(!(v40 >= v39)), 0)) {
                             if (!(v36 >= v37)) {
                                 if (v37 == 1.0f) {
                                     if (!(v39 > v36)) goto L_1455d2dcf;
@@ -166,7 +166,7 @@ struct s_1455d2cb0_0 *sub_1455d2cb0(struct s_1455d2cb0_0 *a1)
                                 v37 = 0.0f;
                                 goto L_b22;
                             }
-                            if (v37 == v36) {
+                            if (__builtin_expect(!!(v37 == v36), 0)) {
                                 if (v39 > v36) goto continue_b19;
                                 goto L_b22;
                             }

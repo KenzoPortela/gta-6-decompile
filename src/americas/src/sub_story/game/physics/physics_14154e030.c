@@ -26,7 +26,7 @@ int32_t sub_14154e040(struct s_14154e040_0 *a1, struct s_1451d2260_0 *a2)
         v4 = sub_1451d2260(a2, v2, 4);
         v2 = (void *)a1 + 16;
     }
-    if (((uint8_t)v1 & 0x30) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 0x30) != 0), 0)) {
         return sub_1451d2260(a2, v2, 4);
     }
     return v4;

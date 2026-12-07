@@ -7,7 +7,7 @@ void sub_1455d3c60(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
 {
     void *v1;
     uint128_t v2, v3, v4, v5, v6;
-    uint8_t v7;
+    int8_t v7;
 
     v1 = (void *)a5;
     v2 = *(uint128_t *)a3;

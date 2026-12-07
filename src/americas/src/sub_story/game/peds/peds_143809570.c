@@ -21,7 +21,7 @@ void sub_143809570(uint32_t a1)
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0));
         v10 = v9 == 0 ? 16 : ctz32(v9);
-        if (v1 != v3) {
+        if (__builtin_expect(!!(v1 != v3), 1)) {
             if (v10 == 0) break;
             v11 = *(uint32_u *)&g_14a1e8700;
             v12 = v11 - 1;

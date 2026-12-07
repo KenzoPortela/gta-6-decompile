@@ -17,7 +17,7 @@
 void sub_145b5ab80(struct s_145b5ab80_0 *a1, float a2)
 {
     struct s_145b5ab80_32 *v1;
-    uint32_t v2, v5;
+    int32_t v2, v5;
     float v3;
     uint128_t v4;
 
@@ -71,7 +71,7 @@ void sub_145b5ac30(uint32_t a1, uint32_t a2, uint128_t a3, uint128_t a4, uint32_
 
 void sub_145b5ace0(uint128_t a1, uint128_t a2, uint128_t a3)
 {
-    uint8_t v1;
+    int8_t v1;
     uint8_t local_39;
     uint64_t local_38;
     uint64_t local_30;

@@ -16,7 +16,7 @@ void sub_145465fb0(struct s_145465fb0_0 *a1)
     uint64_t rdi;
     uint64_t rbx;
     uint16_t v1;
-    uint64_t v2, v3, v5, v6, v7, v11, v13, v14;
+    int64_t v2, v3, v5, v6, v7, v11, v13, v14;
     void *v4, *v12;
     uint128_t v8, v9, v10;
     int64_t v15;
@@ -51,8 +51,8 @@ void sub_145465fb0(struct s_145465fb0_0 *a1)
     v4 = (void *)a1->f0x0_64;
     v5 = (uint32_t)((uint64_t)v1 - 2);
     v6 = v3 + 16;
-    *(uint64_u *)&local_58[16] = v5 + 1;
     v7 = (v5 << 4) - 16;
+    *(uint64_u *)&local_58[16] = v5 + 1;
     v8 = *(uint128_t *)v4;
     v9 = *(uint128_t *)(v4 + 16);
     v10 = *(uint128_t *)(v4 + 32);
@@ -77,7 +77,7 @@ void sub_145465fb0(struct s_145465fb0_0 *a1)
     v13 = (uint64_t)*(uint32_u *)&local_58[16] << 4;
     *(uint128_t *)(v3 + v13) = *(uint128_t *)(v4 + v13);
     a1->f0x8_16 = 0;
-    if (v1 > a1->f0xa_16) {
+    if (__builtin_expect(!!(v1 > a1->f0xa_16), 0)) {
         sub_141c3c0c0(a1, v1, 0);
     }
     a1->f0x8_16 = v1;

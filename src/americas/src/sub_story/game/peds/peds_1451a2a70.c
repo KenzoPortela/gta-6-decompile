@@ -6,7 +6,7 @@
 
 void sub_1451a2a70(uint32_t a1)
 {
-    uint32_t v1, v4, v10;
+    int32_t v1, v4, v10;
     uint64_t v2, v3, v5, v6, v8, v9, v12;
     bool v7, v14;
     uint16_t v11, v13;
@@ -32,7 +32,7 @@ void sub_1451a2a70(uint32_t a1)
     v9 = *(uint64_u *)&g_1498cc670;
     v10 = *(uint32_u *)&g_1498cc67c;
     v11 = ((uint32_t)v2 + v4 - (uint32_t)v9) / v10;
-    if (v11 == 0xffff) {
+    if (__builtin_expect(!!(v11 == 0xffff), 0)) {
         __trap("bp");
     }
     if (v9 != 0) {

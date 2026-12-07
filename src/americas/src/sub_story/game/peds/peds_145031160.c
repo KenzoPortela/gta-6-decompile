@@ -10,14 +10,14 @@ float sub_145031160(void *a1)
     uint128_t v1, v10, v12, v14, v15;
     float v2, v4, v5, v6, v7, v16, v17, v18;
     uint32_t v3, v11, v13;
-    int32_t v8, v9;
+    uint32_t v8, v9;
     uint128_t local_a8;
     uint128_t local_98;
 
     local_a8 = *(uint128_t *)a1;
     sub_1450312c0(&local_98, &local_a8);
     v1 = local_98;
-    if (0.0f > as_f32((uint32_t)v1)) {
+    if (__builtin_expect(!!(0.0f > as_f32((uint32_t)v1)), 1)) {
         return 0.0f;
     }
     if (!(as_f32((uint32_t)v1) >= 1.0f)) {

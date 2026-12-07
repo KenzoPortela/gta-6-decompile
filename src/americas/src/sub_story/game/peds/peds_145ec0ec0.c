@@ -12,16 +12,16 @@ int32_t sub_145ec0ec0(struct s_145ec0ec0_0 *a1, struct s_145ec0ec0_1 *a2)
 
     v1 = a1->f0x2c_32;
     v2 = *(uint32_u *)&g_149e71520;
-    v3 = a2->f0x2c_32;
     v4 = v1 > v2;
-    if (((v3 <= v2) | v4) == 0) {
+    v3 = a2->f0x2c_32;
+    if (__builtin_expect(!!(((v3 <= v2) | v4) == 0), 0)) {
         return 0xffffffff;
     }
     v5 = v3 > v2;
     if (((v1 <= v2) | v5) != 1) {
         return 1;
     }
-    if (v4 || v5) {
+    if (__builtin_expect(!!(v4 || v5), 0)) {
         v6 = *(uint32_u *)&g_149e71524;
         v7 = v1 <= v6;
         v8 = v3 > v6;

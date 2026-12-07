@@ -16,10 +16,10 @@ void sub_1400c6350(struct s_1400c6350_0 *a1, struct s_1400c6350_1 *a2, uint16_t 
     if (v1 == a2) {
         return;
     }
-    if (((a2 == NULL) | (v1 == NULL)) == 0) {
+    if (__builtin_expect(!!(((a2 == NULL) | (v1 == NULL)) == 0), 1)) {
         v2 = (struct s_1400c6350_32 *)a2->f0x30_64;
         v3 = v2->f0x8_16;
-        if (v3 < 0x5dc1) {
+        if (__builtin_expect(!!(v3 < 0x5dc1), 1)) {
             v4 = 0x5dc0;
         } else if (v3 > 0x7d00) {
             v4 = v3 > 0xac44 ? (uint32_t)0xbb80 : 0xac44;
@@ -28,7 +28,7 @@ void sub_1400c6350(struct s_1400c6350_0 *a1, struct s_1400c6350_1 *a2, uint16_t 
         }
         v5 = (struct s_1400c6350_32 *)v1->f0x30_64;
         v6 = v5->f0x8_16;
-        if (v6 < 0x5dc1) {
+        if (__builtin_expect(!!(v6 < 0x5dc1), 1)) {
             v7 = 0x5dc0;
         } else if (v6 > 0x7d00) {
             v7 = v6 > 0xac44 ? (uint32_t)0xbb80 : 0xac44;

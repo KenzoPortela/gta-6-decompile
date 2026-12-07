@@ -11,7 +11,7 @@ void sub_1455d2280(void *a1, struct s_1455d2280_1 *a2)
         v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36;
 
     v1 = *(uint16_u *)a1;
-    if (((uint32_t)v1 & 0x1f8) == 0) {
+    if (__builtin_expect(!!(((uint32_t)v1 & 0x1f8) == 0), 1)) {
         return;
     }
     if (((uint8_t)v1 & 0x38) == 0) {
@@ -34,8 +34,8 @@ void sub_1455d2280(void *a1, struct s_1455d2280_1 *a2)
     if ((v2 & 0x1c0) == 0) {
         v3 = u128(0x3f80000000000000, 0x0);
     } else {
-        v4 = *(uint128_t *)a2;
         v5 = a2->f0xc_32;
+        v4 = *(uint128_t *)a2;
         v6 = v_shuffle32x4(v5, v5, 0, 0, 0, 0);
         v7 = v_fadd32x4(v4, v4);
         v8 = v_shuffle32x4(v4, v4, 1, 2, 4, 7);

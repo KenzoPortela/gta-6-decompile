@@ -39,7 +39,7 @@ uint64_t sub_14598a9a0(void)
 
 void sub_14598a9c0(struct s_14598a9c0_0 *a1, uint64_t a2)
 {
-    if (a1->f0xa8_64 == 0) {
+    if (__builtin_expect(!!(a1->f0xa8_64 == 0), 1)) {
         a1->f0xa8_64 = a2;
     }
     return;

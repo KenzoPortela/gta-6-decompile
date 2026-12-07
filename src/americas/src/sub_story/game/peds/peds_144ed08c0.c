@@ -8,7 +8,7 @@
 
 void sub_144ed08c0(struct s_144ed08c0_0 *a1, uint32_t a2, uint32_t a3)
 {
-    uint8_t v1, v3, v6, v11, v12, v17, v21, v22, v23, v24;
+    int8_t v1, v3, v6, v11, v12, v17, v21, v22, v23, v24;
     void *v2;
     uint64_t v4, v13, v14, v18, v19, v20;
     uint32_t v5, v7, v8, v10, v15, v16;
@@ -23,15 +23,15 @@ void sub_144ed08c0(struct s_144ed08c0_0 *a1, uint32_t a2, uint32_t a3)
     }
     v3 = v1 & (uint8_t)a2;
     ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(*(uint32_u *)(a1->f0x18_64 + 88),   &v4);
-    if (v3 == 1) {
-        if ((a1->f0xb8_8 & 0x10) != 0) {
+    if (__builtin_expect(!!(v3 == 1), 0)) {
+        if (__builtin_expect(!!((a1->f0xb8_8 & 0x10) != 0), 0)) {
             a1->f0xa4_32 = v4;
             v5 = v4;
             v6 = 0;
             v7 = a1->f0xa0_32;
         } else {
             a1->f0xa0_32 = v4;
-            if ((uint8_t)a3 != 0) {
+            if (__builtin_expect(!!((uint8_t)a3 != 0), 0)) {
                 v8 = (uint32_t)v4 - *(uint32_u *)&g_14abbef50;
                 a1->f0xa4_32 = v8;
                 v5 = v8;
@@ -55,14 +55,14 @@ void sub_144ed08c0(struct s_144ed08c0_0 *a1, uint32_t a2, uint32_t a3)
     v14 = sub_144ed0a90(a1->f0x48_64, a1->f0x50_64, v9->f0x40_32);
     v15 = v9->f0x50_32;
     v16 = (uint32_t)sub_144ed0a90(a1->f0x58_64, a1->f0x60_64, v15);
-    if (v16 != 0) {
+    if (__builtin_expect(!!(v16 != 0), 0)) {
         v17 = (v10 > v16) & v3;
     } else {
         v17 = 0;
     }
     v18 = a1->f0x0_64;
     v19 = *(uint64_u *)(v18 + 64);
-    if (v19 != (uint64_t)sub_1456e7ce0) {
+    if (__builtin_expect(!!(v19 != (uint64_t)sub_1456e7ce0), 0)) {
         v20 = ((fn_t)v19)(a1, v19, v15);
     } else {
         v20 = (v18 & 0xffffffffffffff00) | 1;
@@ -89,7 +89,7 @@ int32_t sub_144ed0a90(uint64_t a1, void *a2, uint32_t a3)
 {
     uint32_t v1;
 
-    if (((a2 != NULL) & (a1 != 0)) == 1 && *(uint8_t *)a2 != 1) {
+    if (__builtin_expect(!!(((a2 != NULL) & (a1 != 0)) == 1 && *(uint8_t *)a2 != 1), 0)) {
         v1 = 0;
     } else {
         v1 = a3;

@@ -10,7 +10,7 @@ uint64_t sub_1456acd60(struct s_1456acd60_0 *a1, struct s_1456acd60_1 *a2)
     uint32_t v2;
 
     v1 = VCALL(a2, 1)(a2);
-    if ((uint32_t)v1 != 2) {
+    if (__builtin_expect(!!((uint32_t)v1 != 2), 1)) {
         return v1;
     }
     v2 = *(uint32_u *)(a2->f0x8_64 + 256);

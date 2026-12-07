@@ -15,7 +15,7 @@ void class_1465c7080::vf6(struct s_144306dd0_1 *a2)
     v1 = (struct s_144306dd0_32 *)a2->f0x8_64;
     v2 = v1->f0x48_f32;
     v3 = v1->f0x4c_f32;
-    if (!f32_lessgreater(v2, v3)) {
+    if (__builtin_expect(!!(!f32_lessgreater(v2, v3)), 1)) {
         if (!f32_unordered(v2, v3)) {
             v4 = 1e-6f;
             this->f0x54_32 = v_select32x4(insert128(0x358637bd, (uint32_t)-(int32_t)(1e-6f < v4), 0, 32), insert128(0x3f800000, as_u32(1.0f / v4), 0, 32), u128(0x3dcccccd3dcccccd, 0x3dcccccd3dcccccd));

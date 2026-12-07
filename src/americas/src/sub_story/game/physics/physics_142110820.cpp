@@ -22,7 +22,7 @@ uint64_t class_146679400::vf3(void *a2)
         return ((uint64_t)v1 & 0xffffffffffffff00) | v2;
     }
     v3 = this->f0x30_64;
-    if (((v3 == (uint64_t)sub_1451cf5c0) | (v3 == (uint64_t)sub_144f9e650)) != 0) {
+    if (__builtin_expect(!!(((v3 == (uint64_t)sub_1451cf5c0) | (v3 == (uint64_t)sub_144f9e650)) != 0), 0)) {
         v4 = 0xc001a;
         return sub_144ea3380(((struct s_1400535c0_34 *)(*(uint64_u *)a2)), v4);
     }
@@ -39,7 +39,7 @@ uint64_t class_146679400::vf3(void *a2)
         v6 = this->f0x60_64;
         v7 = v6 == (uint64_t)sub_144f9e650;
         v8 = ((uint64_t)sub_144f9e650 & 0xffffffffffffff00) | v7;
-        if (((v6 == (uint64_t)sub_1451cf5c0) | v7) != 0) {
+        if (__builtin_expect(!!(((v6 == (uint64_t)sub_1451cf5c0) | v7) != 0), 0)) {
             v4 = 0xc001a;
             return sub_144ea3380(((struct s_1400535c0_34 *)(*(uint64_u *)a2)), v4);
         }

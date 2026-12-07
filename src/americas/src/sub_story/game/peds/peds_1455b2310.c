@@ -6,7 +6,7 @@ uint64_t sub_1455b2310(uint64_t a1, uint16_t a2, uint16_t a3)
 {
     int32_t v1, v3;
     bool v2;
-    uint16_t v4;
+    int16_t v4;
 
     v1 = a3;
     v2 = a3 >= a2;

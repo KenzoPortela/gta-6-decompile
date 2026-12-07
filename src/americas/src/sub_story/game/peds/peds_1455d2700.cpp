@@ -11,7 +11,7 @@ uint64_t class_14667da50::vf7(void *a2)
     void *v8, *v9, *v10, *v12, *v17, *v20;
 
     v1 = (uint64_t)this->vt->vf2;
-    if (v1 != (uint64_t)sub_144f73280) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_144f73280), 0)) {
         v2 = ((fn_t)v1)(this);
     } else {
         v2 = *(uint32_u *)(this->f0x68_64 + 20);

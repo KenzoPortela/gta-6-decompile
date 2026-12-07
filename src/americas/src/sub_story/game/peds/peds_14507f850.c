@@ -67,10 +67,10 @@ uint64_t sub_14507f850(struct s_14507f850_0 *a1, struct s_14507f850_1 *a2)
         } while (v9 < v10);
     }
     v18 = a1->f0x34_32;
-    if (v18 != 0) {
+    if (__builtin_expect(!!(v18 != 0), 0)) {
         v19 = (void *)a1->f0x38_64;
-        v20 = a2->f0x10_32;
         v21 = ((uint64_t)v18 << 3) + ((uint64_t)v18 << 5);
+        v20 = a2->f0x10_32;
         v22 = 0;
         for (;;) {
             v23 = (uint64_t)v19 + v22 + 36;

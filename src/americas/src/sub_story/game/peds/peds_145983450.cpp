@@ -26,7 +26,7 @@ struct class_146506400 *class_146506400::ctor()
 
 void sub_1459834a0(void *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         VCALL(a1, 7)(a1); return;
     }
     return;

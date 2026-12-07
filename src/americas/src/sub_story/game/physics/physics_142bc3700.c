@@ -22,7 +22,7 @@ void *sub_142bc3700(uint32_t a1)
     do {
         v4 = v4 >> 1;
         v7 = v4 * 488;
-        if (*(uint32_u *)(v5 + v7) < a1) {
+        if (__builtin_expect(!!(*(uint32_u *)(v5 + v7) < a1), 0)) {
             v4 = ~v4 + v6;
             v5 = v5 + 488 + v7;
         }

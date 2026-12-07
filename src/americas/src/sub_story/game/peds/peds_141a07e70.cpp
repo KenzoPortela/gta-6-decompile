@@ -30,7 +30,7 @@ int8_t class_14652df90::vf8(struct s_14003d350_38 *a2)
         v3 = this->vt->vf7(this, a2);
         return (uint8_t)v3 ^ 1;
     }
-    if ((uint8_t)sub_141a08000(((void *)(this->f0x6140_64)), v2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141a08000(((void *)(this->f0x6140_64)), v2) == 0), 1)) {
         v3 = this->vt->vf7(this, a2);
         return (uint8_t)v3 ^ 1;
     }
@@ -41,13 +41,13 @@ int8_t class_14652df90::vf8(struct s_14003d350_38 *a2)
     if (v2->f0xd8_32 < v4) {
         return 0;
     }
-    if ((uint8_t)sub_141a080b0(this, a2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141a080b0(this, a2) != 0), 0)) {
         if (v2->f0x1b8_32 >= v4) {
             v3 = this->vt->vf7(this, a2);
             return (uint8_t)v3 ^ 1;
         }
     } else {
-        if ((uint8_t)sub_1416e9df0(((struct s_14113da50_34 *)(this->f0x6120_64))) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1416e9df0(((struct s_14113da50_34 *)(this->f0x6120_64))) != 0), 0)) {
             if (v4 == 0) {
                 v3 = this->vt->vf7(this, a2);
                 return (uint8_t)v3 ^ 1;
@@ -118,7 +118,7 @@ int32_t sub_141a08000(void *a1, void *a2)
     uint32_t v1;
     struct s_141a08000_32 *v2;
 
-    if ((~*(uint8_t *)(((char *)(a2)) + 392) & 0x30) != 0) {
+    if (__builtin_expect(!!((~*(uint8_t *)(((char *)(a2)) + 392) & 0x30) != 0), 1)) {
         v1 = 0;
     } else {
         v1 = (rsi & 0xffffffffffffff00) | 1;

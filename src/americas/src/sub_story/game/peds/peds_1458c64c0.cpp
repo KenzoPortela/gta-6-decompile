@@ -17,7 +17,7 @@ uint64_t sub_1458c64c0(void *a1, uint64_t a2, uint32_t a3, struct class_14654351
 {
     struct s_1458c64c0_32 *v1;
 
-    if ((a3 & 0x3e0000) == 0x40000) {
+    if (__builtin_expect(!!((a3 & 0x3e0000) == 0x40000), 0)) {
         if (*(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 4) << 1)) != 0xffff) {
             if (*(uint64_u *)(*(uint64_u *)&g_14abbe000 + 64) != 0) {
                 a4 = NULL;
@@ -94,7 +94,7 @@ struct class_146543510 *class_146543510::ctor()
 {
     this->f0x8_64 = 0;
     this->vt = ((struct class_146543510_vtbl *)((void *)&g_146543510));
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {

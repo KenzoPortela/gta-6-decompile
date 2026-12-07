@@ -33,12 +33,12 @@ int8_t sub_144f65600(struct s_144f65600_0 *a1)
     if (v2 != NULL && a1->f0x5f2_8 == 1) {
         v5 = a1->f0x8ae_8;
         v4 = v3 | v5;
-        if (!v3 && v5 != 0) {
+        if (__builtin_expect(!!(!v3 && v5 != 0), 0)) {
             if (v2->f0x1c4_8 == 6) goto L_b6;
             return 0;
         }
     }
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 1)) {
         return 0;
     }
 L_b6:
@@ -58,7 +58,7 @@ int8_t sub_144f656a0(struct s_144f656a0_0 *a1)
 {
     uint8_t v1;
 
-    if (a1->f0x1e8_32 > 1) {
+    if (__builtin_expect(!!(a1->f0x1e8_32 > 1), 0)) {
         v1 = 1;
         if (a1->f0x1ec_8 == 0 && a1->f0x1d0_32 != 1) {
             v1 = a1->f0x1b4_8 ^ 1;

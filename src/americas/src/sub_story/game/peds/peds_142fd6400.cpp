@@ -177,8 +177,8 @@ L_b17:
         v10 = insert128(v17, as_u32(f32_max_x86(as_f32((uint32_t)v17), 1e-6f)), 0, 32);
     }
     ((void (*)(FD_ANYARGS))sub_142822850)(((char *)(v8)) + 3288, v2, v10,   &v18);
-    *(uint32_u *)local_60 = v18;
     *(uint64_u *)&local_60[8] = 0x500000000;
+    *(uint32_u *)local_60 = v18;
     sub_1409c7a60(((struct s_140341340_1 *)(local_60)), v18);
     a1->f0x0_32 = *(uint32_u *)local_60;
     a1->f0x4_32 = 0x3f000000;
@@ -188,7 +188,7 @@ L_b17:
 
 uint64_t sub_142fd6740(uint32_t a1, uint8_t a2, uint8_t a3)
 {
-    uint32_t v1, v3;
+    int32_t v1, v3;
     bool v2;
 
     v1 = a1 - 1;
@@ -324,8 +324,8 @@ void sub_142fd6800(struct s_142fd6800_0 *a1, uint32_t a2, uint128_t a3, uint8_t 
         v16 = as_f32(a6);
         if (v16 >= 0.0f) {
             v17 = a2 - 1;
-            *(float_u *)local_e8 = v16;
             *(uint32_u *)&local_e8[12] = v17 < 5 ? v17 : 5;
+            *(float_u *)local_e8 = v16;
             v15 = v1;
         } else {
             sub_142fd64b0(((struct s_140194bd0_0 *)(local_e8)), a1, a2);

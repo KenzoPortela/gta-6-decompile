@@ -14,7 +14,7 @@ int8_t sub_144e72d10(struct s_144e72d10_0 *a1)
     uint128_t v7, v11;
     uint8_t v13;
 
-    if (*(uint32_u *)&g_148fef11c == 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_148fef11c == 0), 0)) {
         return sub_14205df30(a1->f0x3c8_16);
     }
     v1 = *(uint32_u *)&g_148fef118;
@@ -37,7 +37,7 @@ int8_t sub_144e72d10(struct s_144e72d10_0 *a1)
         v10 = v5 + (uint64_t)v9 * 80;
         v11 = *(uint128_t *)v10;
         v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 0)) {
             v13 = v2 != 0x3fffff;
             v14 = (uint16_t)v12;
             for (;;) {

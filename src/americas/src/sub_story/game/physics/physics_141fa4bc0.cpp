@@ -12,7 +12,7 @@ int8_t class_1462a9160::vf22(struct s_140001440_32 *a2)
     uint64_t v5;
 
     v1 = this->f0x110_32;
-    if (v1 != 0x1ffff) {
+    if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
         v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));

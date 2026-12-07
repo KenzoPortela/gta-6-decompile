@@ -24,7 +24,7 @@ int8_t sub_1456b10c0(uint8_t a1, uint32_t a2, float a3)
     }
     if (*(uint8_t *)(v1 + 4688) == 1) {
         v2 = sub_144eb35a0(a1, a2);
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 1)) {
             v2 = (uint32_t)sub_1413a28a0(*(uint32_u *)(v2 + (uint64_t)*(uint8_t *)(v1 + 4689) * 208 + 196));
             if ((float)(int64_t)v2 > a3) {
                 return 0;

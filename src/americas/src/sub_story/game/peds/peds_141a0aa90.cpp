@@ -48,13 +48,13 @@ struct class_1466dc680 *class_1466dc680::ctor(struct s_141a0aa90_1 *a2)
     *(uint128_u *)(((char *)((void *)this)) + 360) = *(uint128_u *)(((char *)((void *)a2)) + 72);
     v2 = (struct s_1450caf90_0 *)a2->f0x58_64;
     this->f0x178_64 = (uint64_t)v2;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_1450caf90(v2, ((char *)((void *)this)) + 376);
     }
     this->f0x180_64 = 0;
     this->f0x188_32 = 0;
     v3 = a2->f0x68_16;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         this->f0x188_16 = v3;
         this->f0x18a_16 = v3;
         v4 = (uint32_t)v3 << 3;
@@ -86,7 +86,7 @@ struct class_1466dc680 *class_1466dc680::ctor(struct s_141a0aa90_1 *a2)
     }
     v12 = (struct s_1450caf90_0 *)a2->f0x70_64;
     this->f0x190_64 = (uint64_t)v12;
-    if (v12 != NULL) {
+    if (__builtin_expect(!!(v12 != NULL), 0)) {
         sub_1450caf90(v12, ((char *)((void *)this)) + 400);
     }
     this->f0x1b0_64 = a2->f0x90_64;
@@ -124,10 +124,10 @@ struct class_1466dc680 *class_1466dc680::ctor(struct s_141a0aa90_1 *a2)
     *(uint128_t *)(((char *)((void *)this)) + 512) = *(uint128_t *)a2;
     *(uint128_t *)(((char *)((void *)this)) + 480) = v_fadd32x4(v_fmul32x4(v_fmul32x4(v_shuffle32x4(v27, v26, 1, 1, 5, 5), v_shuffle32x4(v28, v28, 0, 0, 0, 0)), v_shuffle32x4(v30, v30, 0, 2, 5, 7)) ^ 0x80000000, v_fmul32x4(v_fmul32x4(v_shuffle32x4(v29, v29, 0, 0, 0, 0), v_shuffle32x4(v26, v27, 1, 1, 5, 5)), v_shuffle32x4(v31, v31, 0, 2, 5, 7)) ^ u128(0x80000000, 0x0));
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0xe8;
-    if ((*(uint8_t *)&g_14a95502d & 1) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)&g_14a95502d & 1) == 0), 0)) {
         v32 = atomic_or64((uint64_t)&g_14a955028, 0x10000000000);
     }
-    if ((*(uint64_u *)&g_14a9550a8 & 0x10000000000) == 0) {
+    if (__builtin_expect(!!((*(uint64_u *)&g_14a9550a8 & 0x10000000000) == 0), 1)) {
         v33 = atomic_or64((uint64_t)&g_14a9550a8, 0x10000000000);
     }
     this->f0x248_8 = (a2->f0x40_8 & 0x10) == 0;

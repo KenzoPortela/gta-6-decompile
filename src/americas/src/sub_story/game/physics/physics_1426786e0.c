@@ -12,10 +12,10 @@ void sub_1426786e0(void *a1, uint64_t a2)
     uint64_t v3, v4;
     void *v5, *v6;
 
-    v1 = *(uint32_u *)&g_1477ae490;
     *(ptr_u *)&g_1477ae168 = (void *)&g_14940bff0;
-    v2 = *(uint8_t *)&g_1477ae170;
+    v1 = *(uint32_u *)&g_1477ae490;
     *(uint32_u *)&g_1477ae490 = ~v1 & 1;
+    v2 = *(uint8_t *)&g_1477ae170;
     if (v2 != 1) {
         return;
     }

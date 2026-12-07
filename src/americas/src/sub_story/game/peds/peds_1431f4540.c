@@ -13,7 +13,7 @@ void sub_1431f4540(struct s_1431f4540_0 *a1, void *a2, void *a3, float a4, uint6
     uint128_t local_48;
 
     v1 = (void *)a5;
-    if (!(a1->f0x20_f32 > 0.0f)) {
+    if (__builtin_expect(!!(!(a1->f0x20_f32 > 0.0f)), 0)) {
         *(uint128_t *)a3 = *(uint128_t *)a2;
         v2 = a4;
     } else {

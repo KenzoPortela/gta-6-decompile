@@ -36,7 +36,7 @@ void sub_140b9c840(uint64_t a1, uint32_t a2)
     struct s_14522cf70_0 *v1;
 
     v1 = (struct s_14522cf70_0 *)sub_144e726b0(a2);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14522cf70(v1); return;
     }
     return;
@@ -89,13 +89,13 @@ void sub_140b9c8e0(uint32_t a1, uint128_t a2, struct s_140b9c8e0_2 *a3, struct s
     sub_145416810(local_188);
     sub_14525fbb0(&local_1b0);
     sub_140b9cc10(local_188, 0, a4, local_1b0, v3);
-    if (*(uint16_u *)&local_188[132] == 0) {
+    if (__builtin_expect(!!(*(uint16_u *)&local_188[132] == 0), 0)) {
         memcpy(a3, local_188, 144);
         v5 = a5;
     } else {
         v6 = *(uint32_u *)&local_188[128];
         v7 = (uint64_t)v6 & 0x1ffff;
-        if (v7 != 0x1ffff) {
+        if (__builtin_expect(!!(v7 != 0x1ffff), 0)) {
             v8 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3));
             if (v8 == NULL) {
                 v9 = NULL;
@@ -114,7 +114,7 @@ void sub_140b9c8e0(uint32_t a1, uint128_t a2, struct s_140b9c8e0_2 *a3, struct s
         v13 = a3->f0x86_8 | 4;
         a3->f0x86_8 = v13;
         a3->f0x86_8 = (v13 & 0xfd) | ((uint8_t)sub_140b9cf20(a4->f0x10_32) << 1);
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             v14 = 0x3f800000;
         } else {
             v14 = v4->f0x28_32;

@@ -28,7 +28,7 @@ uint64_t sub_14121cab0(struct class_1466731a0 *a1)
         return v2;
     }
     v3 = (void *)a1->f0x8_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v2 = sub_14121cb40(v3);
     } else {
         v4 = (struct s_14121cab0_32 *)a1->f0x10_64;

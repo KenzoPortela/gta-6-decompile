@@ -36,7 +36,7 @@ uint64_t sub_1459d4110(struct s_1459d4110_0 *a1, struct s_1459d4110_1 *a2)
         v1 = atomic_add32((uint64_t)&a2->f0x10_32, 1);
     }
     v2 = (struct s_1459d4110_1 *)a1->f0x208_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
         if (v3 == 1) {
             v2 = (struct s_1459d4110_1 *)VCALL(v2, 0)(v2, 1);

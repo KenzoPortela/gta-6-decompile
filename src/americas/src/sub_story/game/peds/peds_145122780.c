@@ -28,7 +28,7 @@ void sub_145122780(void)
     struct s_145122780_38 *v18;
     void *v20, *v25, *v28, *v29, *v30, *v35, *v42, *v43;
     uint8_t v21, v23, v47;
-    int16_t v33, v39;
+    uint16_t v33, v39;
     struct s_145122780_39 *v37, *v40;
     uint128_t v41;
     uint16_t v44;
@@ -51,7 +51,7 @@ void sub_145122780(void)
     local_30 = rsi;
     local_38 = rdi;
     local_40 = rbx;
-    if ((uint8_t)sub_140669740() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140669740() != 0), 0)) {
         v1 = *(uint32_u *)(sub_145171180() + 88);
         v2 = *(uint32_u *)(sub_145171180() + 96);
         v3 = v2 * v1;
@@ -85,8 +85,8 @@ void sub_145122780(void)
                     v19 = (uint16_t)v16;
                     do {
                         if (v18->f0x0_32 == v17) {
-                            v20 = *(ptr_u *)&local_64[28];
                             v21 = *(uint8_t *)&local_64[4] & 1;
+                            v20 = *(ptr_u *)&local_64[28];
                             v18->f0x4_8 = v18->f0x4_8 | v21;
                             v22 = (int16_t)v18->f0xe_16;
                             v18->f0xe_16 = v14;
@@ -163,13 +163,13 @@ void sub_145122780(void)
     } else {
         v34 = 0;
     }
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v45 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4824;
     v46 = *(uint32_u *)v45;
     if (((uint8_t)v46 & 6) == 0) {
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
             v47 = *(uint32_u *)v45;
         } else {
@@ -193,7 +193,7 @@ int8_t sub_145122b00(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_
     uint32_t v3, v4, v6, v7, v11, v12, v18, v20;
     uint8_t v5, v13, v21;
     uint64_t v8, v9, v10, v14, v15, v16;
-    int16_t v17, v19;
+    uint16_t v17, v19;
 
     v1 = (struct s_145122b00_32 *)a5;
     v2 = *(ptr_u *)&g_14ab56258;

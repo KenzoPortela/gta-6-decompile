@@ -22,7 +22,7 @@ int8_t sub_142789b70(void *a1)
     uint8_t v1;
 
     v1 = 1;
-    if (*(uint8_t *)(a1 + 88) == 0 && *(uint8_t *)(a1 + 89) == 0 && *(uint8_t *)(a1 + 90) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(a1 + 88) == 0 && *(uint8_t *)(a1 + 89) == 0 && *(uint8_t *)(a1 + 90) == 0), 1)) {
         v1 = *(uint8_t *)(a1 + 91);
     }
     return v1;

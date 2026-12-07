@@ -9,7 +9,7 @@ int32_t class_1461f7650::vf79()
     uint32_t v1;
 
     v1 = this->f0xe8_32 & 0x380000;
-    if (v1 == 0x180000) {
+    if (__builtin_expect(!!(v1 == 0x180000), 0)) {
         return v1;
     }
     return sub_1409ea7e0(((struct s_1400016d0_33 *)(this)), 0);

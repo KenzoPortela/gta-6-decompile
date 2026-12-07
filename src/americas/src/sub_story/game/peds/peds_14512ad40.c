@@ -12,8 +12,8 @@ void sub_14512ad40(struct s_14512ad40_0 *a1)
     uint64_t v1, v2, v3, v5, v6;
     struct class_14655b820 *v4;
 
-    if (a1->f0x30_16 == 0) {
-        if (a1->f0x32_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x30_16 == 0), 1)) {
+        if (__builtin_expect(!!(a1->f0x32_16 != 0), 0)) {
             v1 = a1->f0x28_64;
             if (v1 != 0) {
                 sub_144d9c130(v1); return;
@@ -48,7 +48,7 @@ void sub_14512ad40(struct s_14512ad40_0 *a1)
         v2 = v2 + 16;
         if (v3 >= a1->f0x30_16) break;
     }
-    if (a1->f0x32_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x32_16 != 0), 0)) {
         v1 = a1->f0x28_64;
         if (v1 != 0) {
             sub_144d9c130(v1); return;

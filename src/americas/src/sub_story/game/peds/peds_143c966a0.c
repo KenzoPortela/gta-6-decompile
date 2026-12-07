@@ -4,7 +4,7 @@
 
 uint64_t sub_143c966a0(uint128_t a1, uint128_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = v_fcmp_ole32x4(a2, a1) & v_fcmp_ole32x4(a1, 0x40400000);
     return ((uint64_t)v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);

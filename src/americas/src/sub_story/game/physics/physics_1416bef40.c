@@ -18,7 +18,7 @@ int32_t sub_1416bef70(struct s_1416bef70_0 *a1)
     uint32_t v1;
 
     v1 = (rbx & 0xffffffffffffff00) | 1;
-    if (a1->f0x888_32 != 0 || a1->f0x8a0_32 != 0 || a1->f0x8b8_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x888_32 != 0 || a1->f0x8a0_32 != 0 || a1->f0x8b8_32 != 0), 1)) {
         return v1;
     }
     if (a1->f0xb40_8 != 0 || a1->f0xb58_32 != 0x39094f0 || a1->f0xb60_32 != 0) {

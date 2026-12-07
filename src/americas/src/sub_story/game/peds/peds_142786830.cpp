@@ -10,7 +10,7 @@ uint64_t class_1462ea920::vf5(uint32_t a2, uint8_t a3, uint8_t a4, uint8_t a5, u
     uint8_t local_44[4];
 
     v1 = this->vt->vf2(this);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = a6;
         v3 = a5;
         this->vt->vf3(this, local_44);

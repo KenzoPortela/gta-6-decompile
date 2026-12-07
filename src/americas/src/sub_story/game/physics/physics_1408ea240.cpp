@@ -16,7 +16,7 @@ uint64_t class_1465bc470::vf2()
     v2 = ((~v1 << 1) & 2) | v1;
     v3 = v2;
     this->f0x50_8 = v2;
-    if ((v2 & 2) == 0) {
+    if (__builtin_expect(!!((v2 & 2) == 0), 0)) {
         v4 = 0;
     } else {
         v5 = this->vt->vf7(this);

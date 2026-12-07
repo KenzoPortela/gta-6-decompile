@@ -10,13 +10,13 @@ int32_t class_146412c90::vf29()
 
     v1 = this->f0x708_16;
     v2 = v1 & 0x200;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint32_t)v1 & 0xfdff;
     } else {
         v3 = v1;
     }
     v4 = (uint16_t)v3 & 8;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         v3 = v3 & 0xfff7;
     }
     if ((v2 | v4) != 0) {

@@ -12,7 +12,7 @@ void sub_142bb5bc0(void *a1, void *a2)
     v1 = (uint64_t)((uint32_t)*(uint8_t *)&g_14abbe8d0 << 1) * 3;
     v2 = a1 + v1;
     v3 = *(uint8_t *)(v2 + 24);
-    if (v3 == 30) {
+    if (__builtin_expect(!!(v3 == 30), 0)) {
         v4 = *(uint8_t *)(v2 + 25);
         if (v4 != 30) {
             v5 = v4;
@@ -30,7 +30,7 @@ void sub_142bb5bc0(void *a1, void *a2)
                         v5 = v8;
                     } else {
                         v9 = *(uint8_t *)(v2 + 29);
-                        if (v9 == 30) {
+                        if (__builtin_expect(!!(v9 == 30), 0)) {
                             v10 = 4;
                             *(uint8_t *)a2 = v10;
                             return;
@@ -44,7 +44,7 @@ void sub_142bb5bc0(void *a1, void *a2)
         v5 = v3;
     }
     v1 = *(uint64_u *)(a1 + ((uint64_t)v5 << 3) + 160);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v10 = 4;
         *(uint8_t *)a2 = v10;
         return;

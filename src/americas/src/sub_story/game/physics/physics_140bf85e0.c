@@ -32,7 +32,7 @@ void sub_140bf85e0(uint32_t a1, void *a2)
             v8 = (uint32_t)v7;
             VCALL(v6, 21)(v6, v8);
             v9 = v2->f0xac_32;
-            if (v9 != 0) {
+            if (__builtin_expect(!!(v9 != 0), 0)) {
                 v10 = (void *)v2->f0xb0_64;
                 v11 = v10 + ((uint64_t)v9 << 3);
                 local_48 = (uint64_t)v11;

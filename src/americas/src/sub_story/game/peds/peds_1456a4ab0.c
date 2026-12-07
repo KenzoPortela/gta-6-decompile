@@ -10,17 +10,17 @@ void sub_1456a4ab0(void *a1, void *a2, void *a3)
     void *v5, *v10, *v16, *v18, *v20, *v25;
 
     v1 = (int64_t)((uint64_t)a3 - (uint64_t)a1) >> 3;
-    if (v1 > 40) {
-        v2 = v1 + 1;
+    if (__builtin_expect(!!(v1 > 40), 0)) {
         v3 = *(uint64_u *)a1;
+        v2 = v1 + 1;
         v4 = v2 & 0xfffffffffffffff8;
         v5 = a1 + v4;
         v6 = *(uint64_u *)v5;
         v7 = v2 >> 3;
         v8 = v7 << 1;
         if (v6 < v3) {
-            *(uint64_u *)v5 = v3;
             *(uint64_u *)a1 = v6;
+            *(uint64_u *)v5 = v3;
             v6 = *(uint64_u *)v5;
         }
         v9 = v7 << 4;
@@ -45,7 +45,7 @@ void sub_1456a4ab0(void *a1, void *a2, void *a3)
         }
         v16 = a2 + v4;
         v17 = *(uint64_u *)v16;
-        if (v17 < v13) {
+        if (__builtin_expect(!!(v17 < v13), 0)) {
             *(uint64_u *)v16 = v13;
             *(uint64_u *)a2 = v17;
             v18 = a2 + (v14 << 3);

@@ -11,7 +11,7 @@ int32_t class_1466d1380::vf6(void *a2, uint64_t a3)
     void *v3;
 
     v1 = this->f0x188_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if (v1 != 1) {
             return 0xd810;
         }

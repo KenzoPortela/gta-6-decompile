@@ -43,12 +43,12 @@ void *sub_140997760(void *a1, void *a2, uint32_t a3)
                 }
             }
         }
-        if (v6 == (uint64_t)a2) {
+        if (__builtin_expect(!!(v6 == (uint64_t)a2), 0)) {
             return VCALL(a1, 1)(a1, v3, 1, a3);
         }
     continue_140997815:
-        v2 = v2 + 192;
         v3 = v3 + 1;
+        v2 = v2 + 192;
     } while (v3 != 20);
     return a2;
 }

@@ -7,10 +7,10 @@
 
 void *sub_14162c030(uint32_t a1, struct s_14162c030_1 *a2)
 {
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         return sub_14162c060(*(uint64_u *)(*(uint64_u *)&g_14abb6490 + 144), a1);
     }
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         return NULL;
     }
     return (void *)a2->f0x40_64;

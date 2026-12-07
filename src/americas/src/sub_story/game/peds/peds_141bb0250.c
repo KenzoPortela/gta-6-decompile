@@ -54,7 +54,7 @@ void sub_141bb0250(uint64_t a1, uint32_t a2)
     }
     v2 = (struct s_141bb0790_0 *)sub_14523f870(*(uint32_u *)(v1 + 156));
     v3 = (struct s_141bb0250_32 *)sub_14041e240(a2);
-    if (((v3 == NULL) | (v2 != NULL)) == 0) {
+    if (__builtin_expect(!!(((v3 == NULL) | (v2 != NULL)) == 0), 0)) {
         v4 = sub_1451cada0(v3->f0x9c_32);
         if (v4 == 0) {
             return;
@@ -113,8 +113,8 @@ void sub_141bb02f0(struct s_141bb02f0_0 *a1, void *a2, void *a3)
         v5 = *(uint32_u *)&g_149254900;
         v6 = *(ptr_u *)&g_14abbe2e8;
         v7 = v_fsub32x4(*(uint128_t *)local_68, local_48);
-        v8 = (int64_t)v5 * 88;
         *(uint32_u *)&g_149254900 = v5 + 1;
+        v8 = (int64_t)v5 * 88;
         v9 = v8 + (uint64_t)g_149251d08;
         *(uint64_u *)v9 = 0x1ffff0001ffff;
         v10 = local_70;
@@ -324,7 +324,7 @@ void sub_141bb0790(struct s_141bb0790_0 *a1, struct s_141bb0790_1 *a2, float a3)
     }
     v5 = (struct s_141bb0790_36 *)v4->f0x18_64;
     v6 = (struct s_141bb0790_37 *)sub_1407b2900(v4->f0x2c_32);
-    if (v3 != NULL && v6 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL && v6 != NULL), 0)) {
         if ((v3->f0x4_32 & 3) == 1) {
             local_78 = *(uint128_t *)((void *)v6 + 112);
             sub_144dc3790(&local_78, local_e8);
@@ -365,7 +365,7 @@ void sub_141bb0790(struct s_141bb0790_0 *a1, struct s_141bb0790_1 *a2, float a3)
         *(uint32_u *)&local_c8[20] = (((uint32_t)v12 & 0x1f) << 17) | v14 | ((*(uint32_u *)(v13->f0x28_64 + ((uint64_t)v14 << 2)) << 5) & 0xffc00000);
     }
     v15 = *(ptr_u *)&local_e8[16];
-    if (a1->f0x490_32 != 1) {
+    if (__builtin_expect(!!(a1->f0x490_32 != 1), 0)) {
         v16 = sub_1410ac090(v3);
     } else {
         v16 = sub_1410aa9f0((void *)a1 + 848);
@@ -388,7 +388,7 @@ void sub_141bb0a50(struct s_141bb0a50_0 *a1, void *a2)
 {
     v256_t v1;
 
-    if (a1->f0xac_8 == 0) {
+    if (__builtin_expect(!!(a1->f0xac_8 == 0), 1)) {
         v1 = *(v256_u *)a2;
         *(v256_u *)((void *)a1 + 144) = *(v256_u *)(a2 + 32);
         *(v256_u *)((void *)a1 + 112) = v1;

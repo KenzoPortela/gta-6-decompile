@@ -24,10 +24,10 @@ int32_t sub_144ea2c20(void *a1, void *a2, float a3, float a4, uint32_t a5, uint3
         v12 = (uint128_t)as_u32(f32_fma(v11, v4, v5 * v10));
         v13 = (uint128_t)as_u32(f32_fma(v10, v6, -(v3 * v11)));
         v14 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v7 <= 0.0f), v12, v12 ^ u128(0x8000000080000000, 0x8000000080000000));
-        if (!(0.0f >= v7)) {
+        if (__builtin_expect(!!(!(0.0f >= v7)), 0)) {
             v13 = v13 ^ u128(0x8000000080000000, 0x8000000080000000);
         }
-        if (!(as_f32((uint32_t)v14) >= 0.0f)) {
+        if (__builtin_expect(!!(!(as_f32((uint32_t)v14) >= 0.0f)), 1)) {
             return 0;
         }
         if (!(v8 >= as_f32((uint32_t)v13)) || !(v8 >= as_f32((uint32_t)v14)) || !(as_f32((uint32_t)v13) >= 0.0f)) {

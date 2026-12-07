@@ -34,7 +34,7 @@ int32_t sub_143807190(struct s_143807190_0 *a1)
                 v15 = ctz32(v14);
                 if (*(uint32_u *)(v11 + ((uint64_t)v15 << 3) + 16) != v3) goto continue_14380721a;
                 v16 = (v10 << 4) | v15;
-                if (v16 == -1) {
+                if (__builtin_expect(!!(v16 == -1), 1)) {
                     return 0;
                 }
                 v17 = *(ptr_u *)(a1->f0x18_64 + ((uint64_t)*(uint32_u *)(v7 + (uint64_t)(v16 >> 4) * 144 + ((uint64_t)(v15 & 0xf) << 3) + 20) << 3));

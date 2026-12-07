@@ -13,7 +13,7 @@ uint64_t sub_140826380(void *a1, uint32_t a2, uint64_t a3)
     uint8_t v14;
 
     v1 = a2;
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = *(ptr_u *)&g_14abb6918;
@@ -37,9 +37,9 @@ uint64_t sub_140826380(void *a1, uint32_t a2, uint64_t a3)
         v12 = *(uint32_u *)v11;
         v13 = v12 == 0x1ffff;
         v14 = v13;
-        if (v13 || v12 == v7) {
-            v2 = v14 == 0 ? v11 : 0;
+        if (__builtin_expect(!!(v13 || v12 == v7), 0)) {
             v5 = a1 + (v1 << 2);
+            v2 = v14 == 0 ? v11 : 0;
             return ((uint64_t)v5 & 0xffffffffffffff00) | ((v2 != (uint64_t)v5) & (v2 != 0));
         }
         v15 = a1 + (v1 << 2);

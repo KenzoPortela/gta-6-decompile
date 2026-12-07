@@ -6,7 +6,7 @@
 uint64_t sub_145f36400(struct s_145f36400_0 *a1, uint8_t a2)
 {
     uint64_t rax;
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2;
 
     if ((a2 & 1) == 0) {

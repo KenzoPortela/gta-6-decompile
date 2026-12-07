@@ -25,7 +25,7 @@ void sub_14281f4a0(struct s_14281f4a0_0 *a1)
         if (v1 == NULL) continue;
         v2 = (struct s_14281f4a0_0 *)atomic_cas64((uint64_t)&v1->f0x20_64, (uint64_t)a1, 0);
         v3 = a1 == v2;
-        if ((v3 ? (uint64_t)a1 : (uint64_t)v2) != (uint64_t)a1) {
+        if (__builtin_expect(!!((v3 ? (uint64_t)a1 : (uint64_t)v2) != (uint64_t)a1), 0)) {
             v4 = a1->f0x10_64;
         } else {
             v5 = (struct s_14281f4a0_33 *)a1->f0x18_64;
@@ -37,7 +37,7 @@ void sub_14281f4a0(struct s_14281f4a0_0 *a1)
                 }
             }
             v7 = (struct s_14281f4a0_32 *)a1->f0x0_64;
-            if (v7 != v1) {
+            if (__builtin_expect(!!(v7 != v1), 0)) {
                 v8 = (struct s_14281f4a0_35 *)a1->f0x8_64;
                 if ((void *)v8 == v1) {
                     a1->f0x8_64 = v8->f0x18_64;
@@ -56,7 +56,7 @@ void sub_14281f4a0(struct s_14281f4a0_0 *a1)
                 a1->f0x0_64 = v7->f0x10_64;
                 v1->f0x10_64 = 0;
                 v11 = (struct s_14281f4a0_32 *)a1->f0x0_64;
-                if (v11 != NULL) {
+                if (__builtin_expect(!!(v11 != NULL), 0)) {
                     v11->f0x18_64 = 0;
                 } else {
                     a1->f0x8_64 = 0;

@@ -12,7 +12,7 @@ float sub_14211b880(struct s_14211b880_0 *a1, uint128_t a2)
 
     v1 = a1->f0x8_16;
     v2 = (struct s_14211b880_32 *)a1->f0x0_64;
-    if (!(0.0f >= a1->f0x1c_f32)) {
+    if (__builtin_expect(!!(!(0.0f >= a1->f0x1c_f32)), 0)) {
         if (v1 == 0) {
             return as_f32(v2->f0x4_32);
         }

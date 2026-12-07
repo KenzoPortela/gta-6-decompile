@@ -28,7 +28,7 @@ int32_t sub_14380f180(uint32_t a1)
                 v11 = ctz32(v10);
                 if (*(uint32_u *)(v7 + ((uint64_t)v11 << 3) + 16) != a1) goto continue_14380f1e6;
                 v12 = (v6 << 4) | v11;
-                if (v12 == -1) {
+                if (__builtin_expect(!!(v12 == -1), 0)) {
                     return 0;
                 }
                 return *(uint32_u *)(v2 + (uint64_t)(v12 >> 4) * 144 + ((uint64_t)(v11 & 0xf) << 3) + 20);

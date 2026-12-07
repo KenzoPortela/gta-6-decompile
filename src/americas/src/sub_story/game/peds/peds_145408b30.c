@@ -8,7 +8,7 @@ uint64_t sub_145408b30(struct s_145408b30_0 *a1, void *a2, void *a3, uint128_t a
     uint64_t v1;
     uint128_t v2, v3, v4, v5, v6, v7;
 
-    if (a1->f0x50_32 > 2) {
+    if (__builtin_expect(!!(a1->f0x50_32 > 2), 0)) {
         v1 = 0;
     } else {
         v2 = v_fsub32x4(*(uint128_t *)a2, *(uint128_u *)((void *)a1 + 48));

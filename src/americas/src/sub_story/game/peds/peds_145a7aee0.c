@@ -496,9 +496,9 @@ void sub_145a7bd00(void)
     *(v256_u *)&g_14a9f3578 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14a9f3558 = v256(0, 0, 0, 0);
     *(uint64_u *)&g_14a9f35a0 = 127;
-    *(uint64_u *)&g_14a9f3598 = 0xffffffff00000000;
     *(uint32_u *)&g_14a9f35a8 = 0;
     *(uint32_u *)&g_14a9f35b4 = 1000;
+    *(uint64_u *)&g_14a9f3598 = 0xffffffff00000000;
     *(uint64_u *)&g_14a9f35c0 = 127;
     *(uint64_u *)&g_14a9f35b8 = 0xffffffff00000000;
     *(uint32_u *)&g_14a9f35c8 = 0;

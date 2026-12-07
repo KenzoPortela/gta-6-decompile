@@ -26,9 +26,9 @@ void sub_143013500(uint8_t a1)
     uint32_t local_34;
     uint8_t local_30[32];
 
-    *(uint128_t *)&g_147f028c0 = *(uint128_u *)&g_147f028c1;
     *(uint16_u *)&g_147f028d0 = *(uint16_u *)&g_147f028d1;
     *(uint8_t *)&g_147f028d2 = a1;
+    *(uint128_t *)&g_147f028c0 = *(uint128_u *)&g_147f028c1;
     *(uint8_t *)&g_147f028d3 = 0;
     v1 = (uint32_t)strlen(&g_147f028c0);
     if (v1 < 6) {
@@ -49,9 +49,9 @@ void sub_143013500(uint8_t a1)
     sub_145a79f60(sub_1401268f0(), v4);
     *(uint8_t *)&g_147f028b3 = 1;
     *(ptr_u *)local_30 = &local_34;
+    local_34 = 0;
     *(ptr_u *)&local_30[8] = (void *)sub_1430135f0;
     *(ptr_u *)&local_30[16] = (void *)sub_1413b41f0;
-    local_34 = 0;
     *(ptr_u *)&local_30[24] = (void *)sub_140004380;
     sub_1402e5b80(4, local_30);
     *(uint8_t *)&g_147f028c0 = 0;
@@ -66,10 +66,10 @@ __regs_t sub_1430135f0(void *a1)
     uint64_t r9;
     uint64_t r10;
     uint64_t r11;
-    uint64_t v1, v2;
+    int64_t v1, v2;
 
     v1 = *(uint32_u *)a1;
-    if (v1 - 16 > 2) {
+    if (__builtin_expect(!!(v1 - 16 > 2), 1)) {
         __indirect_jump(*(uint64_u *)(g_1463b6d10 + (v1 << 3)),   v1,   g_1463b6d10,   rdx,   r8,   r9,   r10,   r11);
     }
     v2 = v1 + (uint64_t)g_147f028a0;

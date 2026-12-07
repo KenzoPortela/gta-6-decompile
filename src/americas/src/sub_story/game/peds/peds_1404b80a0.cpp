@@ -15,11 +15,11 @@ int8_t sub_1404b80a0(struct s_1404b80a0_0 *a1)
     uint32_t local_20;
     uint32_t local_1c;
 
-    if (a1->f0x4_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x4_8 != 0), 0)) {
         v1 = (rax & 0xffffffffffffff00) | 1;
     } else {
         v2 = sub_144e7ac10(a1);
-        if ((uint8_t)v2 != 0) {
+        if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
             sub_144f16940(a1, &local_20);
             sub_144da2470(*(uint32_u *)&g_14a955180, *(uint32_u *)&g_14a955184, &local_1c, local_20);
             v1 = ((struct class_1461d0fe0 *)((struct class_1461d0fe0 *)&g_14a955178))->vf38(local_1c);

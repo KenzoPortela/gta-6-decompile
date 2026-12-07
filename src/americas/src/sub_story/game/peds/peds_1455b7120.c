@@ -4,7 +4,7 @@
 
 int32_t sub_1455b7120(uint32_t a1, void *a2, uint32_t a3)
 {
-    uint32_t v1, v2, v3, v4, v6, v7, v10, v12, v13, v14, v15;
+    int32_t v1, v2, v3, v4, v6, v7, v10, v12, v13, v14, v15;
     uint128_t v5, v9;
     void *v8, *v11;
 
@@ -29,7 +29,7 @@ int32_t sub_1455b7120(uint32_t a1, void *a2, uint32_t a3)
                 v13 = ctz32(v12);
                 if (*(uint32_u *)(v11 + (uint64_t)v13 * 24) != a3) goto continue_1455b719f;
                 v14 = (v7 << 4) | v13;
-                if (v14 == -1) {
+                if (__builtin_expect(!!(v14 == -1), 1)) {
                     return 0;
                 }
                 return (uint32_t)(*(uint32_u *)(a2 + (uint64_t)(v14 >> 4) * 400 + (uint64_t)(v13 & 0xf) * 24 + 28) != 0);

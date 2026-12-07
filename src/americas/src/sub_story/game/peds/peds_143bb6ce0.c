@@ -12,7 +12,7 @@ void sub_143bb6ce0(int32_t a1, void *a2, void *a3)
     if (v1 == NULL) {
         return;
     }
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         sub_14041e6b0(v1, xmm1); return;
     }
     VCALL(a2, 2)(a2, v1); return;

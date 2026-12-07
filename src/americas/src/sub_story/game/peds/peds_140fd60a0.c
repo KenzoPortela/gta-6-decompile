@@ -9,7 +9,7 @@ void sub_140fd60a0(struct s_140fd60a0_0 *a1, void *a2)
     uint32_t v1;
 
     v1 = a1->f0x50_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         sub_140fd60c0(a1, a2); return;
     }
     if (v1 == 2) {

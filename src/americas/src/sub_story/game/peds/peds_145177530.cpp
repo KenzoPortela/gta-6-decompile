@@ -11,7 +11,7 @@ int32_t class_14639c3d0::vf52()
     uint32_t v2;
     struct class_14639b670 *v3;
 
-    if (this->f0x28_16 != 0) {
+    if (__builtin_expect(!!(this->f0x28_16 != 0), 1)) {
         v1 = 0;
         v2 = 0;
         for (;;) {

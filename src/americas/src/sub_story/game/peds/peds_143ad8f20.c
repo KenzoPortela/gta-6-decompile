@@ -107,8 +107,8 @@ void sub_143ad8f50(struct s_143ad8f50_0 *a1, void *a2)
     if (v1 == 0) {
         v6 = NULL;
     } else {
-        v7 = (uint64_t)v1 * 792;
         v8 = *(ptr_u *)&g_149a62a50;
+        v7 = (uint64_t)v1 * 792;
         v9 = 0;
         v6 = NULL;
         do {
@@ -143,8 +143,8 @@ void sub_143ad8f50(struct s_143ad8f50_0 *a1, void *a2)
     *(v256_u *)v24 = v22;
     v25 = (void *)a1 + 144;
     v26 = *(uint128_t *)v25;
-    v27 = *(uint128_t *)v23;
     v28 = *(uint128_t *)v24;
+    v27 = *(uint128_t *)v23;
     v29 = v_shuffle32x4(v27, v28, 0, 4, 1, 5);
     v30 = v_shuffle32x4(v26, 0, 0, 4, 1, 5);
     v31 = v_shuffle32x4(v_shuffle32x4(v27, v28, 2, 6, 3, 7), v_shuffle32x4(v26, 0, 2, 6, 3, 7), 0, 4, 1, 5);

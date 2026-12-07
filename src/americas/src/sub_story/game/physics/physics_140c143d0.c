@@ -9,12 +9,12 @@ void *sub_140c143d0(struct s_140c143d0_0 *a1, void *a2, void *a3)
     uint64_t v2;
     void *v3, *v4, *v5;
 
-    if (a2 == a3) {
+    if (__builtin_expect(!!(a2 == a3), 1)) {
         return a2;
     }
     v1 = a1->f0x8_16;
     v2 = (v1 << 3) + a1->f0x0_64;
-    if (v2 != (uint64_t)a3) {
+    if (__builtin_expect(!!(v2 != (uint64_t)a3), 0)) {
         v3 = a3;
         v4 = a2;
         for (;;) {

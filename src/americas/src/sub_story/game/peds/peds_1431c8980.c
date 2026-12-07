@@ -100,7 +100,7 @@ void *sub_1431c8a40(struct s_1431c8a40_0 *a1, uint32_t a2, uint32_t a3, uint32_t
         }
         v6 = v4;
     } while (v6 > 0);
-    if ((uint64_t)v5 != (uint64_t)v3 + ((uint32_t)v2 << 5) && v5->f0x0_32 == a2 && v5->f0x4_32 == a3 && v5->f0x8_32 == a4 && v5->f0xc_32 == v1) {
+    if (__builtin_expect(!!((uint64_t)v5 != (uint64_t)v3 + ((uint32_t)v2 << 5) && v5->f0x0_32 == a2 && v5->f0x4_32 == a3 && v5->f0x8_32 == a4 && v5->f0xc_32 == v1), 0)) {
         return (void *)v5 + 16;
     }
     return NULL;

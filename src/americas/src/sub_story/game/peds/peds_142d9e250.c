@@ -10,7 +10,7 @@ void sub_142d9e250(struct s_142d9e250_0 *a1, uint32_t a2)
     uint64_t v4, v5;
 
     v1 = a1->f0x20_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)a1 + 36;

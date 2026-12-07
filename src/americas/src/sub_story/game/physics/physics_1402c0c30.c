@@ -10,7 +10,7 @@ int32_t sub_1402c0c30(struct s_1402c0c30_0 *a1, uint32_t a2)
     uint64_t v14, v16, v21, v27, v28, v43, v48;
 
     if (a1->f0x40_32 != 0) {
-        if (a1->f0x44_32 != a1->f0x48_32) {
+        if (__builtin_expect(!!(a1->f0x44_32 != a1->f0x48_32), 1)) {
             v1 = a1->f0x48_32;
             v2 = a1->f0x44_32;
             if (a1->f0x44_32 != a1->f0x48_32) {
@@ -43,7 +43,7 @@ int32_t sub_1402c0c30(struct s_1402c0c30_0 *a1, uint32_t a2)
                             }
                         }
                         v18 = a1->f0x40_32;
-                        if (a1->f0x48_32 - a1->f0x44_32 >= v18) {
+                        if (__builtin_expect(!!(a1->f0x48_32 - a1->f0x44_32 >= v18), 0)) {
                             v4 = v13;
                             break;
                         }
@@ -89,7 +89,7 @@ int32_t sub_1402c0c30(struct s_1402c0c30_0 *a1, uint32_t a2)
     break_1402c0d55:
         v30 = a1->f0x38_32;
         v31 = v30 - a2;
-        if (v30 < a2) {
+        if (__builtin_expect(!!(v30 < a2), 0)) {
             a1->f0x3c_8 = 1;
             return 0xffffffff;
         }
@@ -112,8 +112,8 @@ int32_t sub_1402c0c30(struct s_1402c0c30_0 *a1, uint32_t a2)
             v43 = (uint64_t)(v42 & v36) << 2;
             v44 = *(uint32_u *)(a1->f0x28_64 + v43);
             *(uint32_u *)(a1->f0x20_64 + v43) = v37 + v35;
-            v45 = v44 & 0xffffff;
             v46 = (v44 >> 24) + 1;
+            v45 = v44 & 0xffffff;
             v47 = ((uint8_t)v46 != 0 ? v46 << 24 : 0x1000000) | v45;
             if (v47 == 0) goto break_1402c0e5f;
             v48 = a1->f0x8_64 + (uint64_t)v45 * 20;

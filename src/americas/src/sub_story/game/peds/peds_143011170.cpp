@@ -13,7 +13,7 @@ int8_t class_1463b8d10::vf1(struct s_1416e7d00_34 *a2)
     v2 = ((uint64_t)((int64_t)(int32_t)(v1 + 6) * -1840700269) >> 32) + v1 + 6;
     v3 = ((int32_t)v2 >> 2) + (v2 >> 31);
     v4 = v1 + (uint64_t)(v3 - (v3 << 3)) + 6;
-    if (v4 > 6) {
+    if (__builtin_expect(!!(v4 > 6), 1)) {
         return 0;
     }
     switch ((uint64_t)v4) {

@@ -13,7 +13,7 @@ void *sub_1453a8290(void *a1, int32_t a2)
     bool v10, v11;
     int32_t v12;
 
-    if (a2 >= 1) {
+    if (__builtin_expect(!!(a2 >= 1), 1)) {
         v1 = *(uint32_u *)&g_14abbef40;
         v2 = (uint32_t)a2;
         v3 = 0;

@@ -36,7 +36,7 @@ uint64_t class_1463f5330::vf2(struct s_140040120_33 *a2, struct s_1400262f0_0 *a
             } while (v7 != v8);
         }
         v10 = a3->f0x0_32;
-        if (((v4 == 0) | (v10 == 0)) != 0) {
+        if (__builtin_expect(!!(((v4 == 0) | (v10 == 0)) != 0), 0)) {
             v9 = v4;
             goto continue_b14;
         }

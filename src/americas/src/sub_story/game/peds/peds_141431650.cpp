@@ -12,7 +12,7 @@ uint64_t class_1465bbb40::sub_141431650(uint64_t a2)
     struct s_141431650_32 *v2;
 
     v1 = sub_1414316a0(this->f0xc_32, ((void *)(this->f0x10_64)), a2);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return (v1 & 0xffffffffffffff00) | 1;
     }
     v2 = (struct s_141431650_32 *)this->f0x38_64;

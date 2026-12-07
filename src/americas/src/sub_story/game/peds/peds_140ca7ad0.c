@@ -8,8 +8,8 @@ void sub_140ca7ad0(void *a1, uint32_t a2)
     uint64_t v1, v2, v4;
     void *v3;
 
-    if (a2 == 0) {
-        if (a1 != NULL) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
+        if (__builtin_expect(!!(a1 != NULL), 0)) {
             sub_144d9c130(a1); return;
         }
         return;
@@ -20,7 +20,7 @@ void sub_140ca7ad0(void *a1, uint32_t a2)
         v3 = a1 + v2;
         if (*(uint16_u *)(v3 + 26) == 0) goto continue_b3;
         v4 = *(uint64_u *)(v3 + 16);
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             sub_144d9c130(v4);
         }
     continue_b3:

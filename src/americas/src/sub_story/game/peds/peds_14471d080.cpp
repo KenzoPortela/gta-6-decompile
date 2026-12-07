@@ -179,12 +179,12 @@ int32_t class_14666dac0::vf27(uint32_t a2, uint64_t a3)
             sub_14471d520(this);
             return 0;
         case 2:
-            if ((uint32_t)a3 == 2) {
+            if (__builtin_expect(!!((uint32_t)a3 == 2), 0)) {
                 v3 = 0;
                 this->f0xc4_8 = this->f0xc4_8 | 0x20;
                 return v3;
             }
-            if ((uint32_t)a3 == 1) {
+            if (__builtin_expect(!!((uint32_t)a3 == 1), 0)) {
                 sub_14471d8a0(this, v2, a3, 0x4676c298);
                 return 0;
             }
@@ -262,7 +262,7 @@ void class_14666dac0::vf33()
 
     this->f0xc4_8 = this->f0xc4_8 | 0x80;
     v1 = (struct class_146519000 *)this->f0x100_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v1->vt->vf0_deleting_dtor(v1, 1);
@@ -343,7 +343,7 @@ void sub_14471d520(struct class_14666dac0 *a1)
         }
     }
     v2 = (struct class_146519000 *)a1->f0x100_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
         v4 = v3->f0x20_64;
         for (;;) {
@@ -432,7 +432,7 @@ void sub_14471d680(struct class_14666dac0 *a1)
     *(uint32_u *)&local_188[240] = 0x1ffff;
     local_48 = 0;
     local_38 = 0;
-    if ((uint8_t)sub_144fdb1a0(&local_38, &local_48) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144fdb1a0(&local_38, &local_48) == 0), 0)) {
         *(uint32_u *)&local_188[244] = 0;
     }
     *(uint128_t *)&local_188[272] = 0;
@@ -448,7 +448,7 @@ void sub_14471d680(struct class_14666dac0 *a1)
         v5 = (*(uint32_u *)(v2->f0x28_64 + v4) & 0x1ffff) | (v3 & 0xffffffff00000000);
         v6 = atomic_cas64((uint64_t)&v2->f0x20_64, v3, v5);
         v7 = v3 == v6;
-        if (v3 == v6) {
+        if (__builtin_expect(!!(v3 == v6), 0)) {
             v8 = atomic_add32((uint64_t)&v2->f0x10_32, 1);
             v9 = v2->f0x28_64 + v4;
             *(uint32_u *)v9 = *(uint32_u *)v9 | v2->f0x30_32;
@@ -576,7 +576,7 @@ void *sub_14471dad0(uint32_t a1)
         v2 = NULL;
     } else {
         v3 = (struct s_14471dad0_33 *)sub_144fce000(v1->f0x14_32);
-        if (v3 == NULL) {
+        if (__builtin_expect(!!(v3 == NULL), 1)) {
             v2 = NULL;
         } else {
             v4 = (struct s_14471dad0_34 *)sub_144fcdfb0(v3->f0x88_32);

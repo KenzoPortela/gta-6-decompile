@@ -6,7 +6,7 @@
 uint128_t sub_145473780(struct s_145473780_0 *a1, void *a2, void *a3)
 {
     struct s_145473780_32 *v1;
-    int32_t v2, v6;
+    uint32_t v2, v6;
     uint8_t v3;
     void *v4, *v7;
     uint64_t v5;
@@ -31,7 +31,7 @@ uint128_t sub_145473780(struct s_145473780_0 *a1, void *a2, void *a3)
     v5 = 0;
     v6 = v2;
     do {
-        if ((*(uint8_t *)v4 & v3) != 0) {
+        if (__builtin_expect(!!((*(uint8_t *)v4 & v3) != 0), 0)) {
             v7 = a3 + (v5 >> 5 << 2);
             *(uint32_u *)v7 = *(uint32_u *)v7 | ((uint32_t)1 << ((uint8_t)v5 & 0x1f));
             v6 = v1->f0x1c4_32;

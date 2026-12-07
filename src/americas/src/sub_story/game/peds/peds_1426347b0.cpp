@@ -13,7 +13,7 @@ int8_t class_146203d60::vf10(int32_t a2, void *a3)
                 if (a2 == -1453170785) {
                     v1 = this->f0x38_32;
                 } else {
-                    if (a2 != -1080149408) {
+                    if (__builtin_expect(!!(a2 != -1080149408), 0)) {
                         return 0;
                     }
                     v1 = this->f0xa8_32;
@@ -68,7 +68,7 @@ int8_t class_146203d60::vf10(int32_t a2, void *a3)
             v1 = this->f0x30_32;
         }
     } else if (a2 > 1636314759) {
-        if (a2 == 1636314760) {
+        if (__builtin_expect(!!(a2 == 1636314760), 0)) {
             v1 = this->f0xa4_32;
         } else if (a2 == 1707128409) {
             v1 = (int32_t)this->f0xf0_32;

@@ -33,7 +33,7 @@ void sub_1456a9f20(int32_t a1, struct s_1456a9f20_1 *a2, uint64_t a3)
 
     if (a1 >= 108) {
         v1 = (struct s_1456a9f20_32 *)a2->f0x358_64;
-        if (v1 != NULL && v1->f0x10_64 != 0) {
+        if (__builtin_expect(!!(v1 != NULL && v1->f0x10_64 != 0), 0)) {
             v2 = *(ptr_u *)&g_1499ab088;
             v3 = (a3 - v2->f0x0_64) / v2->f0x8_32;
             sub_143cb2580(v1, v3); return;

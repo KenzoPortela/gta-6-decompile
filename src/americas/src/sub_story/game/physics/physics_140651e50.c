@@ -12,7 +12,7 @@ struct s_140651e50_16 *sub_140651e50(struct s_140651e50_0 *a1)
     void *v3;
 
     v1 = a1->f0x9c_32;
-    if (*(uint16_u *)(*(uint64_u *)&g_14abbe030 + ((uint64_t)((v1 & 0x1ffff) * *(uint32_u *)&g_14abbe024 + 10) << 1)) != 0xffff) {
+    if (__builtin_expect(!!(*(uint16_u *)(*(uint64_u *)&g_14abbe030 + ((uint64_t)((v1 & 0x1ffff) * *(uint32_u *)&g_14abbe024 + 10) << 1)) != 0xffff), 0)) {
         v2 = *(ptr_u *)&g_14abbe040;
         if (v2->f0xa0_64 != 0) {
             return v2;

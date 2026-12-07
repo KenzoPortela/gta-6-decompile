@@ -49,7 +49,7 @@ void sub_144faf530(struct s_144faf530_0 *a1)
     if (v2 == 0) {
         return;
     }
-    if (v2 != (uint64_t)sub_144faf580) {
+    if (__builtin_expect(!!(v2 != (uint64_t)sub_144faf580), 0)) {
         ((fn_t)v2)(v1, sub_144faf580);
     } else {
         ((void (*)(FD_ANYARGS))sub_144faf580)(v1, 128);

@@ -23,8 +23,8 @@ int8_t sub_1427c8790(uint32_t a1)
         v3 = v3 >> 1;
         v6 = v3 * 2376;
         if (*(uint32_u *)((void *)v4 + v6) < a1) {
-            v3 = ~v3 + v5;
             v4 = (void *)v4 + 2376 + v6;
+            v3 = ~v3 + v5;
         }
         v5 = v3;
     } while (v5 > 0);

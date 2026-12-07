@@ -19,7 +19,7 @@ int8_t class_14668ae50::vf17(uint64_t a2, uint128_t a3)
     struct class_14668a620 *v1;
 
     v1 = (struct class_14668a620 *)this->f0x178_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14668a620 *)(v1))->vf17((uint8_t)a2, a3);
         a2 = (uint32_t)a2;
     }

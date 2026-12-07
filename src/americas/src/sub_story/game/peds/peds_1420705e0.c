@@ -33,13 +33,13 @@ void sub_1420705e0(struct s_1420705e0_0 *a1, struct s_1420705e0_1 *a2, void *a3)
         v11 = v7 + (uint64_t)v10 * 272;
         v12 = *(uint128_t *)v11;
         v13 = movemask8x16(v_eq8x16(v12, v_shuffle8x16(v8, v8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v13 != 0) {
+        if (__builtin_expect(!!(v13 != 0), 0)) {
             v14 = (uint16_t)v13;
             for (;;) {
                 v15 = ctz32(v14);
                 if (*(uint32_u *)(v11 + (v15 << 4) + 16) == v2) {
                     v16 = (v10 << 4) | v15;
-                    if (v16 == -1) {
+                    if (__builtin_expect(!!(v16 == -1), 1)) {
                         return;
                     }
                     v17 = *(ptr_u *)(v7 + (uint64_t)(v16 >> 4) * 272 + ((v15 & 0xf) << 4) + 24);

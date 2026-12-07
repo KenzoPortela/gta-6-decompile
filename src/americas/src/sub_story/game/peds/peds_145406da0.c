@@ -25,7 +25,7 @@ uint64_t sub_145406da0(struct s_145406da0_0 *a1, uint32_t a2)
             v7 = *(ptr_u *)v1;
             v8 = *(uint64_u *)v7->f0x0_64;
             v9 = v8 == (uint64_t)sub_1450141d0;
-            if (v9) {
+            if (__builtin_expect(!!(v9), 0)) {
                 v10 = sub_1450141d0(v7);
             } else if (v9) {
                 v10 = sub_1450141d0(v7);
@@ -46,7 +46,7 @@ uint64_t sub_145406da0(struct s_145406da0_0 *a1, uint32_t a2)
         v4 = v1;
         v1 = (void *)a1->f0x8_64;
     }
-    if ((uint64_t)v4 == (uint64_t)v1 + (v3 << 3)) {
+    if (__builtin_expect(!!((uint64_t)v4 == (uint64_t)v1 + (v3 << 3)), 0)) {
         return 0;
     }
     v11 = *(ptr_u *)v4;

@@ -49,8 +49,8 @@ struct s_145b92fb0_0 *sub_145b92fb0(struct s_145b92fb0_0 *a1)
     a1->f0x8_32 = 0;
     *(uint128_u *)(((char *)((void *)a1)) + 24) = 0;
     a1->f0x10_32 = 0;
-    a1->f0x14_16 = 0xffff;
     a1->f0x16_16 = 0;
+    a1->f0x14_16 = 0xffff;
     a1->f0x28_32 = 0;
     return a1;
 }

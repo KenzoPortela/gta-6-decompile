@@ -10,7 +10,7 @@ void sub_1450b26f0(struct s_1450b26f0_0 *a1, uint32_t a2)
 
     v1 = (uint64_t)a1 + ((uint64_t)a2 << 1) + 46;
     v2 = atomic_add16(v1, 0xffff);
-    if (v2 == 1) {
+    if (__builtin_expect(!!(v2 == 1), 0)) {
         v3 = atomic_and16((uint64_t)&a1->f0x2c_16, (uint16_t)rol32(0xfffffffe, (uint8_t)a2 & 0x1f));
     }
     return;

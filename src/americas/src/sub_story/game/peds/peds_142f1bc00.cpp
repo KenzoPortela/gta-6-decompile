@@ -89,7 +89,7 @@ int8_t class_14639ace0::vf1()
         sub_144ed0120(local_120, 0, ((void *)(v2)));
         v3 = sub_14519fae0(((struct class_146600350 *)(this->f0x18_64)), ((struct s_1400704c0_1 *)(local_120)));
         v1 = (void *)this->f0x20_64;
-        if (((uint8_t)v3 & (v1 != NULL)) != 0) {
+        if (__builtin_expect(!!(((uint8_t)v3 & (v1 != NULL)) != 0), 0)) {
             VCALL(v1, 1)(v1);
             return 1;
         }

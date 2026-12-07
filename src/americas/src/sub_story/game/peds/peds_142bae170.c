@@ -7,7 +7,7 @@ uint64_t sub_142bae170(void *a1, uint32_t a2, uint32_t a3)
 {
     struct s_142bae170_32 *v1;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return 0;
     }
     v1 = *(ptr_u *)(a1 + ((uint64_t)(a3 % a2) << 3));

@@ -7,7 +7,7 @@ void sub_1424d3470(void *a1, uint32_t a2, void *a3, uint8_t a4)
     uint128_t v1;
 
     if (a4 == 0) {
-        if (a2 > 4) {
+        if (__builtin_expect(!!(a2 > 4), 0)) {
             *(uint128_t *)a1 = 0;
             return;
         }

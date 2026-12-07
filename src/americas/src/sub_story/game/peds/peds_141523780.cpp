@@ -172,7 +172,7 @@ void sub_141523a90(struct class_1465290c0 *a1)
         v2->f0xd4_8 = 1;
     }
     v3 = (struct class_1465293f0 *)sub_144f97130(216);
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = 255;
     } else {
         ((struct class_1461fcc80 *)((struct class_1461fcc80 *)v3))->ctor(v1, 1);

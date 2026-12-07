@@ -24,7 +24,7 @@ int8_t class_1463b8d30::vf1(struct s_1416e7d00_34 *a2)
         v6 = this->f0x14_f32;
         v7 = as_f32(this->f0x10_32);
     }
-    if (v6 == v7) {
+    if (__builtin_expect(!!(v6 == v7), 0)) {
         return 0;
     }
     v8 = f32_fma((float)(int32_t)a2->f0x18_32, 0.00027777778f, f32_fma((float)(int32_t)a2->f0x14_32, 0.01666667f, (float)(int32_t)a2->f0x10_32));

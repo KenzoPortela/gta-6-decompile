@@ -27,7 +27,7 @@ void class_1463c04f0::vf31()
         }
     }
     sub_141303c80(((struct s_140a60400_0 *)(this)), 0);
-    if ((uint8_t)sub_141303b00(this, 0) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141303b00(this, 0) != 0), 0)) {
         v3 = (struct s_141303e40_0 *)this->f0x18_64;
         if (v3 != NULL) {
             sub_141303e40(v3, 0, 0);
@@ -62,7 +62,7 @@ int32_t sub_141303b50(uint32_t a1, uint32_t a2, uint8_t a3)
     uint32_t v2;
 
     v1 = (struct s_14004f730_0 *)sub_144d9f7c0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = (uint32_t)sub_14004f730(v1, a2);

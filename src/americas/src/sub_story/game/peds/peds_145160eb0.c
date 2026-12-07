@@ -19,8 +19,8 @@ uint32_t sub_145160eb0(void *a1, struct s_145160eb0_1 *a2, uint8_t a3)
 
     v1 = *(uint128_t *)a1;
     v2 = a2->f0xc_32;
-    local_28 = *(uint128_t *)a2;
     local_18 = v1;
+    local_28 = *(uint128_t *)a2;
     local_38 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);
     v3 = sub_145160f90(&local_18, &local_28, &local_38);
     if (*(uint8_t *)&g_146ade790 != 1) {
@@ -39,7 +39,7 @@ uint32_t sub_145160eb0(void *a1, struct s_145160eb0_1 *a2, uint8_t a3)
         v5 = *(uint32_u *)&g_1485283d0;
         return v4 > v5 ? v4 : v5;
     }
-    if (v7 * *(float_u *)&g_146ade798 / v6 > as_f32((uint32_t)v3)) {
+    if (__builtin_expect(!!(v7 * *(float_u *)&g_146ade798 / v6 > as_f32((uint32_t)v3)), 0)) {
         v4 = 1;
     } else if (v7 * *(float_u *)&g_146ade79c / v6 > as_f32((uint32_t)v3)) {
         v4 = 2;

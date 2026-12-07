@@ -34,7 +34,7 @@ void sub_143997e50(uint32_t a1, void *a2, struct s_143997e50_2 *a3)
     }
     v5 = 0;
     do {
-        if (*(uint8_t *)(a2 + v5) > 2) {
+        if (__builtin_expect(!!(*(uint8_t *)(a2 + v5) > 2), 1)) {
             v1 = 1;
             break;
         }

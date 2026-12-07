@@ -90,7 +90,7 @@ int8_t class_146522510::sub_143a3b9c0(struct s_14000a5e0_32 *a2, struct s_14000a
             v3 = rax;
         }
     }
-    if ((this->f0xa4c_8 & 4) == 0) {
+    if (__builtin_expect(!!((this->f0xa4c_8 & 4) == 0), 1)) {
         return 0;
     }
     v5 = 1;

@@ -7,7 +7,7 @@ void *sub_1455cfbf0(void *a1, uint16_t a2)
     uint32_t v1, v2, v3, v4;
     uint64_t v5;
     void *v6, *v9, *v10;
-    uint16_t v7, v11;
+    int16_t v7, v11;
     bool v8;
 
     v1 = *(uint32_u *)a1;

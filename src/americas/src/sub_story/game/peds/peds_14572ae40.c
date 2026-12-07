@@ -34,13 +34,13 @@ void sub_14572ae40(struct class_1466a7c90 *a1, struct s_14572ae40_1 *a2)
     v3 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v2, v2, 0, 2, 4, 6), v_shuffle32x4(v2, v2, 1, 3, 5, 7)));
     v4 = as_f32(rsqrtss(as_u32(v3)));
     v5 = as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v3) & as_u32(f32_fma(f32_fma(v4 * v4 * v3, -0.5f, 0.5f), v4, v4) * v3));
-    if (v5 > 20.0f) {
+    if (__builtin_expect(!!(v5 > 20.0f), 0)) {
         v6 = *(uint64_u *)&g_146df5b88;
         v7 = f32_fma(v5, 0.05f, -1.0f);
         v8 = v6 >> 32;
         v9 = (uint64_t)(uint32_t)v6 * 0x5cdcfaa7 + v8;
         *(uint64_u *)&g_146df5b88 = v9;
-        if (!(as_f32((uint32_t)v_select32x4(insert128(0x3d4ccccd, (uint32_t)-(int32_t)(v7 < 0.0f), 0, 32), u128(0x3ea8f5c33ea8f5c3, 0x3ea8f5c33ea8f5c3), insert128(0x3ed70a3d, as_u32(f32_fma(f32_min_x86(1.0f, v7), 0.42f, 0.33f)), 0, 32))) > (float)(int32_t)((uint32_t)v9 & 0x7fff) * 3.051851e-5f)) {
+        if (__builtin_expect(!!(!(as_f32((uint32_t)v_select32x4(insert128(0x3d4ccccd, (uint32_t)-(int32_t)(v7 < 0.0f), 0, 32), u128(0x3ea8f5c33ea8f5c3, 0x3ea8f5c33ea8f5c3), insert128(0x3ed70a3d, as_u32(f32_fma(f32_min_x86(1.0f, v7), 0.42f, 0.33f)), 0, 32))) > (float)(int32_t)((uint32_t)v9 & 0x7fff) * 3.051851e-5f)), 0)) {
             v10 = 0;
         } else {
             *(uint16_u *)&local_78[1] = 256;
@@ -57,7 +57,7 @@ void sub_14572ae40(struct class_1466a7c90 *a1, struct s_14572ae40_1 *a2)
         v8 = __clobbered_rdx;
         v10 = 0;
     }
-    if ((uint8_t)sub_14572b110() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14572b110() != 0), 0)) {
         v12 = 36;
     } else {
         VCALL(a2, 143)(a2, local_78, 0);
@@ -80,7 +80,7 @@ void sub_14572ae40(struct class_1466a7c90 *a1, struct s_14572ae40_1 *a2)
     v18->f0x2ac_f32 = f32_fma(v16, 0.25f, 0.1f);
     v19 = (struct s_141157e30_0 *)sub_144fe39f0(a2->f0x9c_32);
     if (v19 != NULL) {
-        if ((uint8_t)sub_141157e30(v19, v18) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_141157e30(v19, v18) == 0), 0)) {
             sub_14499d8e0(local_68);
         }
     }

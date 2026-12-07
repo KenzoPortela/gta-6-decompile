@@ -65,7 +65,7 @@ int32_t sub_144ed7ea0(struct s_144ed7ea0_0 *a1, uint32_t a2)
     } else {
         v12 = (void *)sub_144d9c140(4, (uint64_t)v10 << 2);
         v13 = v2->f0x8c_32;
-        if (v13 != 0) {
+        if (__builtin_expect(!!(v13 != 0), 0)) {
             memcpy(v12, v2->f0x90_64, (uint64_t)v13 << 2);
         }
         v14 = v2->f0x90_64;
@@ -83,15 +83,15 @@ int32_t sub_144ed7ea0(struct s_144ed7ea0_0 *a1, uint32_t a2)
         do {
             sub_144ed80b0(&local_dc, *(uint64_u *)(v15 + v17), a2);
             v18 = v2->f0x8c_32;
-            v19 = local_dc;
             v20 = (void *)v2->f0x90_64;
+            v19 = local_dc;
             v17 = v17 + 8;
             v2->f0x8c_32 = v18 + 1;
             *(uint32_u *)(v20 + ((uint64_t)v18 << 2)) = v19;
         } while (v16 != v17);
     }
     v21 = v1->f0xc_32;
-    if (((uint8_t)v21 & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v21 & 1) != 0), 0)) {
         v22 = v21 | 0x20;
         v1->f0xc_32 = v22;
         v23 = v22;
@@ -115,7 +115,7 @@ void sub_144ed80b0(void *a1, struct s_144ed80b0_1 *a2, uint32_t a3)
     local_44 = 0x3fffff;
     sub_1400bf810(v1, &local_44, 1);
     v2 = local_44;
-    if ((~v2 & 0x3fffff) == 0) {
+    if (__builtin_expect(!!((~v2 & 0x3fffff) == 0), 0)) {
         v3 = v1 % *(uint32_u *)&g_1476d5cd4 * 88;
         do {
             v4 = v3 + (uint64_t)g_1476d5d14;
@@ -126,7 +126,7 @@ void sub_144ed80b0(void *a1, struct s_144ed80b0_1 *a2, uint32_t a3)
         v8 = (struct s_144ed80b0_32 *)sub_144ed8260(v7);
         v9 = v3 + (uint64_t)g_1476d5d10;
         v10 = *(uint32_u *)v9;
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             v11 = (uint64_t)v10 << 4;
             for (;;) {
                 if (*(uint64_u *)(v8->f0x0_64 + 8) == v6) {
@@ -150,8 +150,8 @@ void sub_144ed80b0(void *a1, struct s_144ed80b0_1 *a2, uint32_t a3)
         v16 = (void *)(v14 + 14);
         *(uint8_t *)v16 = 0;
         *(ptr_u *)v14 = a2;
-        *(uint8_t *)v16 = (v13->f0xc_32 & 0x21) == 1;
         *(uint32_u *)v15 = a3;
+        *(uint8_t *)v16 = (v13->f0xc_32 & 0x21) == 1;
         *(uint32_u *)v9 = *(uint32_u *)v9 + 1;
     L_144ed81c7:
         v17 = *(uint64_u *)&g_1477accd8 + (v7 >> 5 << 2);

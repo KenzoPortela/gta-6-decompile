@@ -16,7 +16,7 @@ void sub_1455cc030(struct s_1455cc030_0 *a1, struct s_1455cc030_1 *a2, uint32_t 
     a1->f0x28_32 = 0;
     a1->f0x2c_32 = a3;
     a1->f0x24_32 = v1;
-    if (a4 < 5) {
+    if (__builtin_expect(!!(a4 < 5), 0)) {
         v2 = *(uint32_u *)(g_149c3d7f0 + ((uint64_t)a4 << 2));
     } else {
         v2 = 0;
@@ -28,8 +28,8 @@ void sub_1455cc030(struct s_1455cc030_0 *a1, struct s_1455cc030_1 *a2, uint32_t 
     }
     v4 = v2 + *(uint32_u *)&g_149c3d7d4;
     v5 = v4 < v3 ? v4 : v3;
-    a1->f0x28_32 = (a1->f0x28_32 & 0xffffff00) | v5;
     *(uint32_u *)&g_149c3d7d4 = v4 - v5;
+    a1->f0x28_32 = (a1->f0x28_32 & 0xffffff00) | v5;
     *(uint32_u *)&g_149c3d7e0 = *(uint32_u *)&g_149c3d7e0 + 1;
     return;
 }

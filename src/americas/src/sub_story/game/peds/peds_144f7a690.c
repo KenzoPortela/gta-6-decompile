@@ -71,7 +71,7 @@ int8_t sub_144f7a690(float a1, struct s_144f7a690_1 *a2, int32_t a3, void *a4, u
             v26 = *(float_u *)(v24 + 16);
             v27 = v_fmul32x4(v25, v25);
             v28 = (as_f32((uint32_t)v_shuffle32x4(v27, v27, 1, 1, 3, 3)) + f32_fma(v26, v26, as_f32((uint32_t)v27))) * v7;
-            if (v28 >= v21 || 0.0001f > as_f32(as_u32(f32_fma(-v23, v23, v28)) & 0x7fffffff)) {
+            if (__builtin_expect(!!(v28 >= v21 || 0.0001f > as_f32(as_u32(f32_fma(-v23, v23, v28)) & 0x7fffffff)), 0)) {
                 v29 = v23 - f32_sqrt(v28);
                 *(float_u *)v22 = f32_max_x86(0.0f, v29);
                 v4 = v4 + 1 - !(0.0f >= v29);

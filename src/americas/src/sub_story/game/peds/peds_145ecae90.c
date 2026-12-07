@@ -5,7 +5,7 @@
 
 void sub_145ecae90(struct s_145ecae90_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v3, v9, v10, v11, v12, v15, v16, v17, v24, v25;
+    int32_t v1, v2, v3, v9, v10, v11, v12, v15, v16, v17, v24, v25;
     uint64_t v4, v6, v14, v18, v19, v22, v26;
     void *v5, *v7, *v13, *v20, *v27, *v29;
     uint128_t v8, v23;
@@ -22,7 +22,7 @@ void sub_145ecae90(struct s_145ecae90_0 *a1, uint32_t a2)
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0));
         v10 = v9 == 0 ? 16 : ctz32(v9);
-        if (v1 != v2) {
+        if (__builtin_expect(!!(v1 != v2), 0)) {
             if (v10 == 0) break;
             v11 = a1->f0x0_32;
             v12 = v11 - 1;

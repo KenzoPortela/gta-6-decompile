@@ -141,7 +141,7 @@ L_b15:
             v23 = ((char *)(v22)) + 843;
             *(uint8_t *)v23 = *(uint8_t *)v23 | 8;
             v24 = (struct class_146216120 *)sub_140871a00();
-            if (v24 != NULL) {
+            if (__builtin_expect(!!(v24 != NULL), 0)) {
                 sub_145ca3af0(((struct s_1403315c0_1 *)(local_60)));
                 ((struct class_146216120 *)(v24))->ctor(2, ((struct s_1400016d0_33 *)(v22)), 0, 405, ((uint64_t)(local_60)), 0, 0, 0);
                 sub_140871790(v1->f0x9c_32, v24);
@@ -167,7 +167,7 @@ void sub_144b04000(struct s_144b04000_0 *a1, struct s_144b04000_1 *a2)
     uint8_t local_21;
 
     v1 = a2->f0xfa_8;
-    if (v1 > 14) {
+    if (__builtin_expect(!!(v1 > 14), 0)) {
         return;
     }
     if (!(((uint32_t)0x718d >> ((uint32_t)v1 & 0x1f)) & 1) || v1 > 11) {
@@ -306,7 +306,7 @@ int32_t sub_144b042f0(struct s_144b042f0_0 *a1, struct s_142d58320_1 *a2, struct
         return 0;
     }
     v5 = ((uint128_t (*)(FD_ANYARGS))sub_144e68600)(v4, v3->f0xc8_64,   &v6);
-    if ((f32_lessgreater(as_f32((uint32_t)a4), -1.0f) || f32_unordered(as_f32((uint32_t)a4), -1.0f)) && as_f32((uint32_t)v5) > as_f32((uint32_t)a4)) {
+    if (__builtin_expect(!!((f32_lessgreater(as_f32((uint32_t)a4), -1.0f) || f32_unordered(as_f32((uint32_t)a4), -1.0f)) && as_f32((uint32_t)v5) > as_f32((uint32_t)a4)), 0)) {
         *(uint8_t *)v1 = 1;
     } else {
         v7 = sub_144da28f0(a1->f0x9c_32);
@@ -335,7 +335,7 @@ uint64_t sub_144b04420(uint128_t a1, float a2)
     uint64_t v1;
 
     if (f32_lessgreater(as_f32((uint32_t)a1), 0.0f) || f32_unordered(as_f32((uint32_t)a1), 0.0f)) {
-        if (!(a2 > 0.0f) || !(0.05f > a2 - as_f32((uint32_t)a1))) {
+        if (__builtin_expect(!!(!(a2 > 0.0f) || !(0.05f > a2 - as_f32((uint32_t)a1))), 1)) {
             v1 = (uint32_t)(v_fcmp_ole32x4(a1, 0x3dcac083) & v_fcmp_ole32x4(0x3c23d70a, a1));
             return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
         }

@@ -66,7 +66,7 @@ int32_t sub_1408d8580(struct s_1408d8580_0 *a1)
         return 0;
     }
     v5 = (struct s_14526ac10_0 *)a1->f0x18_64;
-    if ((uint8_t)sub_144d9db40(v5) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144d9db40(v5) == 0), 0)) {
         v6 = sub_1441aa5b0(v4);
     } else {
         v6 = sub_14526ac00(v5);

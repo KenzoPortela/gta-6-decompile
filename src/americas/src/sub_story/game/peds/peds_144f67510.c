@@ -7,7 +7,7 @@
 void *sub_144f67510(struct s_144f67510_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4, uint32_t a5)
 {
     uint32_t v1;
-    uint64_t v2, v4, v5, v6, v7, v8, v9;
+    int64_t v2, v4, v5, v6, v7, v8, v9;
     struct s_144f67510_32 *v3;
 
     v1 = a5;
@@ -52,7 +52,7 @@ void sub_144f675f0(void *a1, uint32_t a2)
     v1 = 0;
     for (;;) {
         v2 = a1 + (v1 << 3);
-        if (*(uint32_u *)v2 != 0) {
+        if (__builtin_expect(!!(*(uint32_u *)v2 != 0), 0)) {
             if (*(uint32_u *)v2 == a2) break;
             goto continue_144f67607;
         }
@@ -92,7 +92,7 @@ uint64_t sub_144f67640(struct s_144f67640_0 *a1, struct s_144f67640_1 *a2, uint6
     v2 = a2->f0x10_64;
     v3 = (-a4 & (a4 + (v2 + v1) - 1)) - v1;
     v4 = ((a3 + 7) & 0xfffffffffffffff8) + v3;
-    if (v4 > a2->f0x18_64) {
+    if (__builtin_expect(!!(v4 > a2->f0x18_64), 1)) {
         v5 = 1;
     } else {
         v5 = v4 > a1->f0x10_64;

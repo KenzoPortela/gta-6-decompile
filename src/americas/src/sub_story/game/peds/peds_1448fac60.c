@@ -13,7 +13,7 @@ void sub_1448fac60(struct s_1448fac60_0 *a1, struct s_1448fac60_1 *a2, struct s_
     a1->f0x4_64 = v_fmuladd32x4(v_fsub32x4((uint128_t)a3->f0x4_64, v1), v_shuffle32x4(v2, v2, 0, 0, 0, 0), v1);
     v3 = a2->f0x0_f32;
     v4 = a3->f0x0_f32 - v3;
-    if (as_f32(as_u32(v4) & 0x7fffffff) > 3.1415927f) {
+    if (__builtin_expect(!!(as_f32(as_u32(v4) & 0x7fffffff) > 3.1415927f), 0)) {
         if (!(v4 > 0.0f)) {
             v4 = v4 + 6.2831855f;
         } else {

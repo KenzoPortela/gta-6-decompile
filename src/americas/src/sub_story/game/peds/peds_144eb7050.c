@@ -21,10 +21,10 @@ uint64_t sub_144eb7050(void *a1, int32_t a2)
     if (v3 == NULL) {
         return 0;
     }
-    v4 = v1 >> 16;
     v5 = v3->f0x8_16;
+    v4 = v1 >> 16;
     v6 = v3->f0x48_16 != 0;
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         v6 = 1;
     }
     if (v4 >= v5 || v6 == 0) {

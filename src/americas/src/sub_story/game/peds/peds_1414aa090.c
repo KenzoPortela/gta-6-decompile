@@ -13,7 +13,7 @@ uint64_t sub_1414aa090(struct s_1414aa090_0 *a1, uint32_t a2)
     uint32_t v8, v9, v10, v11;
     bool v12;
     uint8_t v13;
-    int32_t v14, v15, v16;
+    uint32_t v14, v15, v16;
 
     v1 = *(uint16_u *)&g_148fdfb90;
     if (v1 == 0) {

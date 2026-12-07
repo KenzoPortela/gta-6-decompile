@@ -15,7 +15,7 @@ void sub_14415a580(struct s_14415a580_0 *a1, uint32_t a2)
         v1 = (void *)a1 + (uint64_t)a2 * 192 + 16;
     } else {
         v2 = a1->f0xf20_32;
-        if (v2 == 0x1ffff) {
+        if (__builtin_expect(!!(v2 == 0x1ffff), 0)) {
             v1 = (void *)a1 + 3472;
             v3 = v1 + 100;
             *(uint32_u *)v3 = 0;

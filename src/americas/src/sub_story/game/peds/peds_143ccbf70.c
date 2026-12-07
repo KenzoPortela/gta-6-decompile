@@ -12,7 +12,7 @@ int32_t sub_143ccbf70(struct s_143ccbf70_0 *a1)
     v1 = atomic_cas8((uint64_t)&a1->f0x28c_8, 0, 1);
     v2 = v1 == 0;
     v3 = v2 ? 0 : (uint64_t)v1;
-    if (((uint8_t)v3 & 1) == 0) {
+    if (__builtin_expect(!!(((uint8_t)v3 & 1) == 0), 0)) {
         return sub_144dd1b90(a1->f0x210_64 + 24);
     }
     return v3;

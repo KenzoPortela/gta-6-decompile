@@ -64,7 +64,7 @@ void sub_14302cbd0(void *a1, struct s_14302cbd0_1 *a2)
             v5 = NULL;
         } else {
             v6 = (struct s_14302cbd0_36 *)v4->f0x20_64;
-            if (v6 == NULL) {
+            if (__builtin_expect(!!(v6 == NULL), 0)) {
                 v5 = NULL;
             } else {
                 v5 = (struct s_141a31c30_0 *)v6->f0x28_64;

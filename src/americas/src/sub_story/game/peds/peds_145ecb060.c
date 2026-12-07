@@ -9,7 +9,7 @@ int8_t sub_145ecb060(uint8_t a1)
     float v4;
     uint8_t v5;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = *(uint64_u *)&g_146df5b88;
         v2 = v1 >> 32;
         v3 = (uint64_t)(uint32_t)v1 * 0x5cdcfaa7 + v2;

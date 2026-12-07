@@ -26,7 +26,7 @@ int32_t sub_1451a2a20(uint64_t a1, uint8_t a2, struct s_1451a2a20_2 *a3)
     if (v1 > 4) {
         return sub_144dd1900(a3, v1, 0);
     }
-    if (v1 == 4) {
+    if (__builtin_expect(!!(v1 == 4), 1)) {
         return a3->f0x0_32;
     }
     if (v1 != 1) {

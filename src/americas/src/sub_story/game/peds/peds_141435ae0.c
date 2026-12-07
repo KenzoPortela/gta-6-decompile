@@ -23,10 +23,10 @@ int8_t sub_141435b20(struct s_141435b20_0 *a1)
     uint32_t v5;
     uint8_t v6;
 
-    if (a1->f0x30_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x30_8 != 0), 0)) {
         return 1;
     }
-    if (a1->f0x20_16 == 0xffff) {
+    if (__builtin_expect(!!(a1->f0x20_16 == 0xffff), 0)) {
         if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff), *(uint128_u *)a1)) & 7) == 0) {
             return 0;
         }
@@ -93,7 +93,7 @@ int8_t sub_141435c50(struct s_141435c50_0 *a1, struct s_141435c50_1 *a2, struct 
     if (a2->f0x30_8 != 0) {
         v3 = sub_141841660(a2);
         v4 = 1;
-        if ((uint8_t)v3 != 0) {
+        if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
             sub_1435e8490(a2, a3);
             return a3->f0x8_8;
         }

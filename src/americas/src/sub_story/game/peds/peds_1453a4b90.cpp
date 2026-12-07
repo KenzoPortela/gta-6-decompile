@@ -28,7 +28,7 @@ uint64_t class_146632400::vf7(struct s_144580910_1 *a2)
         *(float_u *)v4 = v7;
         v8 = f32_fma(as_f32((uint32_t)(v5 >> 32)), a2->f0x14_f32, f32_fma(as_f32((uint32_t)v5), a2->f0x10_f32, a2->f0x1c_f32));
         *(float_u *)(v4 + 4) = v8;
-        if (self->f0x214_f32 > v7) {
+        if (__builtin_expect(!!(self->f0x214_f32 > v7), 0)) {
             self->f0x214_f32 = v7;
         }
         if (self->f0x218_f32 > v8) {

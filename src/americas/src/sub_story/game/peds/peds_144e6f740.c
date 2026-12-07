@@ -11,7 +11,7 @@ uint64_t sub_144e6f740(struct s_144e6f740_0 *a1, uint16_t a2)
 
     v1 = (void *)a1->f0x10_64;
     v2 = (uint32_t)sub_144e6f780(v1, *(uint16_u *)(a1->f0x8_64 + 26), a2);
-    if (v2 != 0xffff) {
+    if (__builtin_expect(!!(v2 != 0xffff), 0)) {
         v3 = *(uint32_u *)(v1 + ((uint64_t)v2 << 3) + 4) + a1->f0x18_64;
     } else {
         v3 = 0;

@@ -34,10 +34,10 @@ void sub_145a78d60(void)
     uint8_t local_40[32];
     uint8_t local_20[32];
 
-    v1 = ~*(uint32_u *)&g_147bb7e38 & 0x4067;
     v2 = ~*(uint32_u *)&g_147bb7e3c & 0x1ffbf;
-    v3 = ~*(uint32_u *)&g_147bb7e40 & 0x1fffe;
+    v1 = ~*(uint32_u *)&g_147bb7e38 & 0x4067;
     *(uint32_u *)&g_147bb7e34 = ~*(uint32_u *)&g_147bb7e34 & 0x1bfd9;
+    v3 = ~*(uint32_u *)&g_147bb7e40 & 0x1fffe;
     *(uint32_u *)&g_147bb7e38 = v1;
     *(uint32_u *)&g_147bb7e3c = v2;
     *(uint32_u *)&g_147bb7e40 = v3;

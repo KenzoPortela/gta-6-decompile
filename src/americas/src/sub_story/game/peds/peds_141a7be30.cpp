@@ -25,10 +25,10 @@ uint64_t sub_141a7be30(void *a1)
     v2 = (struct s_141a7be30_33 *)v1->f0x0_64;
     v3 = v2->f0x18_32;
     v4 = v2->f0x70_16;
-    if (v3 != -1096960261) {
+    if (__builtin_expect(!!(v3 != -1096960261), 1)) {
         if (v3 < 1216665751) {
-            if (v3 > -413964444) {
-                if (v3 > 151421902) {
+            if (__builtin_expect(!!(v3 > -413964444), 0)) {
+                if (__builtin_expect(!!(v3 > 151421902), 0)) {
                     if (v3 > 269749040) {
                         if (v3 == 269749041) {
                             if (v4 != 176) {
@@ -42,7 +42,7 @@ uint64_t sub_141a7be30(void *a1)
                             }
                             return ((uint64_t)(sub_142d40240(((struct s_141a7c240_0 *)(((char *)((void *)v1)) + 8)))));
                         }
-                        if (v3 == 1101329632) {
+                        if (__builtin_expect(!!(v3 == 1101329632), 0)) {
                             if (v4 != 16) {
                                 return 0;
                             }
@@ -75,7 +75,7 @@ uint64_t sub_141a7be30(void *a1)
                         }
                         return ((uint64_t)(sub_142d40830(v1->f0x8_32, v1->f0xc_8)));
                     }
-                    if (v3 == 96003962) {
+                    if (__builtin_expect(!!(v3 == 96003962), 0)) {
                         if (v4 != 16) {
                             return 0;
                         }
@@ -109,13 +109,13 @@ uint64_t sub_141a7be30(void *a1)
                 }
             } else if (v3 > -1011088256) {
                 if (v3 > -693639592) {
-                    if (v3 == -693639591) {
+                    if (__builtin_expect(!!(v3 == -693639591), 1)) {
                         if (v4 != 16) {
                             return 0;
                         }
                         return ((uint64_t)(sub_145819950(((char *)((void *)v1)) + 8)));
                     }
-                    if (v3 == -597312579) {
+                    if (__builtin_expect(!!(v3 == -597312579), 0)) {
                         if (v4 != 16) {
                             return 0;
                         }
@@ -148,7 +148,7 @@ uint64_t sub_141a7be30(void *a1)
                     }
                 }
             } else if (v3 > -1871211841) {
-                if (v3 == -1871211840) {
+                if (__builtin_expect(!!(v3 == -1871211840), 1)) {
                     if (v4 != 16) {
                         return 0;
                     }
@@ -181,7 +181,7 @@ uint64_t sub_141a7be30(void *a1)
                 }
             }
         } else if (v3 > 1226568340) {
-            if (v3 > 1584422573) {
+            if (__builtin_expect(!!(v3 > 1584422573), 1)) {
                 if (v3 == 1584422574) {
                     if (v4 != 16) {
                         return 0;
@@ -207,7 +207,7 @@ uint64_t sub_141a7be30(void *a1)
                     }
                     return ((uint64_t)(sub_142d403a0(((struct s_141a7c240_0 *)(((char *)((void *)v1)) + 8)))));
                 }
-                if (v3 == 1241651061) {
+                if (__builtin_expect(!!(v3 == 1241651061), 0)) {
                     if (v4 != 8) {
                         return 0;
                     }
@@ -221,12 +221,12 @@ uint64_t sub_141a7be30(void *a1)
                 }
             }
         } else if (v3 == 1216665751) {
-            if (v4 != 16) {
+            if (__builtin_expect(!!(v4 != 16), 0)) {
                 return 0;
             }
             return ((uint64_t)(sub_145819950(((char *)((void *)v1)) + 8)));
         }
-        if (((v4 != 16) | (v3 != -1315917509)) == 0) {
+        if (__builtin_expect(!!(((v4 != 16) | (v3 != -1315917509)) == 0), 0)) {
             return ((uint64_t)(sub_142d40890(v1->f0x8_32, v1->f0x10_64)));
         }
     } else if (v4 == 176) {
@@ -268,7 +268,7 @@ struct class_14636bde0 *sub_141a7c240(struct s_141a7c240_0 *a1)
     *(ptr_u *)local_c8 = (void *)&g_1466e5550;
     *(uint32_u *)&local_b8[12] = 0;
     v6 = *(uint64_u *)&local_b8[16];
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         sub_144d9c130(v6);
     }
     return v5;

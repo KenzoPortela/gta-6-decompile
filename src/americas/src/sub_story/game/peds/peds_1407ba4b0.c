@@ -11,7 +11,7 @@ int32_t sub_1407ba4b0(void)
     struct s_1407ba4b0_32 *v4;
 
     v1 = *(uint32_u *)&g_14ab76970;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = ((int64_t)v1 << 3) - 8;
         v3 = 0;
         for (;;) {
@@ -35,7 +35,7 @@ int8_t sub_1407ba510(void *a1, uint16_t a2)
     struct s_1407ba510_32 *v3;
     uint8_t v4;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = (uint32_t)a2 << 3;
         v2 = 0;
         for (;;) {
@@ -47,7 +47,7 @@ int8_t sub_1407ba510(void *a1, uint16_t a2)
                 }
             }
             v2 = v2 + 8;
-            if (v1 == v2) {
+            if (__builtin_expect(!!(v1 == v2), 1)) {
                 v4 = 0;
                 break;
             }

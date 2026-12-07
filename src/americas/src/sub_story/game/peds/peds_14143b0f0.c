@@ -13,8 +13,8 @@ int32_t sub_14143b0f0(struct s_14143b0f0_0 *a1, uint32_t a2, uint8_t a3, uint8_t
     v3 = v2 + 1452;
     v4 = v2 + 1460;
     v5 = ~((uint32_t)1 << (a2 & 0x1f));
-    v6 = *(uint32_u *)v4 & v5;
     v7 = (-(uint32_t)a3 & v1) | (*(uint32_u *)v3 & v5);
+    v6 = *(uint32_u *)v4 & v5;
     *(uint32_u *)v3 = v7;
     *(uint32_u *)v4 = (-(uint32_t)a4 & v1) | v6;
     if (a2 == 6) {

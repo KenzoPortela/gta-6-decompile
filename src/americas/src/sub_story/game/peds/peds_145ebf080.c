@@ -8,8 +8,8 @@ void sub_145ebf080(void)
 {
     uint32_t v1;
 
-    v1 = ~*(uint32_u *)&g_147bb9734 & 0xd;
     *(uint32_u *)&g_147bb9730 = ~*(uint32_u *)&g_147bb9730 & 0x12;
+    v1 = ~*(uint32_u *)&g_147bb9734 & 0xd;
     *(uint32_u *)&g_147bb9734 = v1;
     return;
 }

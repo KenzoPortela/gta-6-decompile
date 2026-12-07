@@ -9,8 +9,8 @@ uint128_t sub_1427fac80(uint128_t a1)
     uint64_t v1;
 
     if (*(uint32_u *)&g_1478b2288 != 0) {
-        v1 = *(uint64_u *)&g_1478b2280;
         *(uint128_u *)&g_1478b2280 = 0;
+        v1 = *(uint64_u *)&g_1478b2280;
         if (v1 != 0) {
             return ((uint64_t (*)(FD_ANYARGS))sub_144d9c130)(v1);
         }

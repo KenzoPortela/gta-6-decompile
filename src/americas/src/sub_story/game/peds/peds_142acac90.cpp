@@ -43,9 +43,9 @@ int8_t sub_142acace0(uint32_t a1)
     uint8_t v12;
 
     v1 = *(uint32_u *)&g_14a922d08;
-    v2 = *(ptr_u *)&g_14a922d10;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    v2 = *(ptr_u *)&g_14a922d10;
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -61,7 +61,7 @@ int8_t sub_142acace0(uint32_t a1)
     }
     v6 = (uint64_t)(v1 & 0xfffffff) * 272;
     v7 = (uint64_t)(v4 >> 4) * 272 + (uint8_t)(v4 << 4);
-    if (v7 != v6) {
+    if (__builtin_expect(!!(v7 != v6), 0)) {
         v8 = v6 + 16;
         v9 = v7 + 16;
         for (;;) {

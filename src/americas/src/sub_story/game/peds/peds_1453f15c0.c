@@ -13,8 +13,8 @@ float sub_1453f15c0(struct s_1453f15c0_0 *a1, float a2)
     v4 = a1->f0x8_f32;
     v5 = v1 - v2;
     v6 = (a2 - v2) / v5;
-    if (!(a2 >= v1) || v6 > 1.0f) {
-        if (!(v5 >= 1e-6f)) {
+    if (__builtin_expect(!!(!(a2 >= v1) || v6 > 1.0f), 0)) {
+        if (__builtin_expect(!!(!(v5 >= 1e-6f)), 0)) {
             return as_f64(v_select32x4((uint128_t)(uint32_t)-(int32_t)(v1 <= a2), (uint128_t)as_u32(v3), (uint128_t)as_u32(v4)));
         }
         v7 = as_f32((uint32_t)~(int32_t)-(int32_t)(v6 < 0.0f) & as_u32(f32_min_x86(1.0f, v6)));

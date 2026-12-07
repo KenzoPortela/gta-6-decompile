@@ -16,7 +16,7 @@ void sub_145985f80(struct s_145985f80_0 *a1, struct s_141c90d30_2 *a2)
 
 void sub_145985fa0(struct s_141c90d30_3 *a1, struct s_145985fa0_1 *a2, struct s_141c90d30_2 *a3)
 {
-    if (a1 == NULL || a2 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL || a2 == NULL), 0)) {
         return;
     }
     sub_141c90d30(a2->f0x10_64, a2->f0x18_16, a3, a1); return;

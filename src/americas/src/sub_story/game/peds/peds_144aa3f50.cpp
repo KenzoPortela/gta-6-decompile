@@ -153,7 +153,7 @@ int32_t sub_144aa3f60(struct s_144aa3f60_0 *a1, struct s_1410ff7b0_0 *a2, int32_
     struct s_144aa3f60_35 *v20;
     uint8_t local_40[16];
 
-    if (((a2 == NULL) | (a1 == NULL)) != 0) {
+    if (__builtin_expect(!!(((a2 == NULL) | (a1 == NULL)) != 0), 1)) {
         v1 = 0;
     L_b2:
         return v1;

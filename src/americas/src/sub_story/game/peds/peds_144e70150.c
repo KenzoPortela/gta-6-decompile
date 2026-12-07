@@ -18,7 +18,7 @@ int8_t sub_144e70150(uint32_t a1)
         v3 = v2;
     }
     v4 = v1->f0x8_32;
-    if (v3 < v4) {
+    if (__builtin_expect(!!(v3 < v4), 0)) {
         v5 = 0;
     } else {
         v5 = v3 - v4 < v1->f0x10_32;

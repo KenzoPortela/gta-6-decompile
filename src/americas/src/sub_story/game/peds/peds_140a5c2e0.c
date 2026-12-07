@@ -14,13 +14,13 @@ void sub_140a5c2e0(struct s_140a5c2e0_0 *a1, struct s_140a5c2e0_1 *a2)
 
     v1 = a2->f0x10_32;
     v2 = a1->f0x0_32;
-    if (v1 >> 5 == v2) {
+    if (__builtin_expect(!!(v1 >> 5 == v2), 0)) {
         return;
     }
     v3 = (void *)a2 + 64;
     a2->f0x10_32 = (v1 & 0x1f) | (v2 << 5);
     v4 = a2->f0xec_32;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         v5 = 0;
         for (;;) {
             v6 = *(uint64_u *)(a2->f0x108_64 + (v5 << 3));
@@ -53,7 +53,7 @@ void sub_140a5c3b0(void *a1, struct s_140a5c3b0_1 *a2)
     uint64_t v9;
 
     v1 = a2->f0x10_32 & 0x1f;
-    if (v1 == 23) {
+    if (__builtin_expect(!!(v1 == 23), 0)) {
         v2 = (struct s_140a5c3b0_32 *)a2->f0x30_64;
         if (v2 == NULL) {
             return;
@@ -106,7 +106,7 @@ void sub_140a5c3b0(void *a1, struct s_140a5c3b0_1 *a2)
         __unreachable();
     }
     v2 = (struct s_140a5c3b0_32 *)a2->f0x30_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return;
     }
     v3 = *(ptr_u *)a1;

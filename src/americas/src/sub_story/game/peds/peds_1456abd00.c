@@ -52,7 +52,7 @@ void sub_1456abd00(uint64_t a1, struct s_1456abd00_1 *a2, uint64_t a3, uint64_t 
             }
         }
         v9 = atomic_add32((uint64_t)&v4->f0x8_32, 0xffffffff);
-        if (v9 == 1) {
+        if (__builtin_expect(!!(v9 == 1), 0)) {
             VCALL(v4, 1)(v4);
             v10 = atomic_add32((uint64_t)&v4->f0xc_32, 0xffffffff);
             if (v10 == 1) {
@@ -61,7 +61,7 @@ void sub_1456abd00(uint64_t a1, struct s_1456abd00_1 *a2, uint64_t a3, uint64_t 
         }
     }
     v11 = atomic_add32((uint64_t)&v4->f0xc_32, 0xffffffff);
-    if (v11 == 1) {
+    if (__builtin_expect(!!(v11 == 1), 0)) {
         VCALL(v4, 2)(v4);
     }
     return;

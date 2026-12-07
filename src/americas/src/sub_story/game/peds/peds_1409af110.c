@@ -22,8 +22,8 @@ void sub_1409af110(struct class_1463d2470 *a1, struct s_1409af110_1 *a2)
     sub_1409af1a0(a1->f0x6a0_64);
     v1 = sub_1406af0b0(a1);
     *(ptr_u *)local_30 = &local_40;
-    local_40 = (uint64_t)&local_38;
     *(ptr_u *)&local_30[8] = (void *)sub_1448e6a90;
+    local_40 = (uint64_t)&local_38;
     local_38 = v1;
     *(ptr_u *)&local_30[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_30[24] = (void *)sub_140004380;

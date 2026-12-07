@@ -35,7 +35,7 @@ uint64_t sub_1459e05c0(struct s_1459e05c0_0 *a1)
 
     v1 = (struct s_1459e05c0_32 *)a1->f0x18_64;
     v2 = v1->f0x8_32;
-    if (v2 <= 0) {
+    if (__builtin_expect(!!(v2 <= 0), 1)) {
         v3 = 0;
         a1->f0x8_32 = v3;
         return v3;

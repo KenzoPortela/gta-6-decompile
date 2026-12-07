@@ -67,11 +67,11 @@ int32_t class_146669e00::vf118(uint32_t a2, uint32_t a3)
                 }
                 break;
             case 1:
-                if (a3 == 0) {
+                if (__builtin_expect(!!(a3 == 0), 0)) {
                     ((void (*)(FD_ANYARGS))sub_1446cf350)(v1, 144);
                     return 0;
                 }
-                if (a3 == 1) {
+                if (__builtin_expect(!!(a3 == 1), 1)) {
                     sub_14178fd70(this, v1);
                     return 0;
                 }
@@ -81,7 +81,7 @@ int32_t class_146669e00::vf118(uint32_t a2, uint32_t a3)
                 ((void (*)(FD_ANYARGS))sub_1446cf360)(v1->f0x9c_32, 144);
                 return 0;
             case 2:
-                if (a3 == 2) {
+                if (__builtin_expect(!!(a3 == 2), 1)) {
                     v4 = 0;
                     this->f0xc4_8 = this->f0xc4_8 | 0x20;
                     return v4;
@@ -92,7 +92,7 @@ int32_t class_146669e00::vf118(uint32_t a2, uint32_t a3)
                 ((void (*)(FD_ANYARGS))sub_1457c1940)(v1, 144);
                 return 0;
             case 3:
-                if (a3 == 0) {
+                if (__builtin_expect(!!(a3 == 0), 1)) {
                     ((void (*)(FD_ANYARGS))sub_1446cf370)(v1->f0x9c_32, 144);
                     return 0;
                 }
@@ -106,11 +106,11 @@ int32_t class_146669e00::vf118(uint32_t a2, uint32_t a3)
                 sub_1446cf3e0(this, v1);
                 return 0;
             case 4:
-                if (a3 == 0) {
+                if (__builtin_expect(!!(a3 == 0), 1)) {
                     sub_1446cf410(this, v1->f0x9c_32);
                     return 0;
                 }
-                if (a3 == 1) {
+                if (__builtin_expect(!!(a3 == 1), 0)) {
                     return sub_1446cf460(((struct s_14036c0e0_0 *)(this->f0x20_64)), this->f0x68_32, v1);
                 }
                 if (a3 == 2) {
@@ -160,7 +160,7 @@ void sub_1446cf380(struct class_146669e00 *a1, struct s_1446cf380_1 *a2)
     struct s_1446cf750_1 *v2;
 
     v1 = (struct s_1446cf380_32 *)sub_144dd7540(a2->f0x9c_32);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_1446cf750_1 *)v1->f0x898_64;
         if (((v2 == NULL) | ((v1->f0x10_8 & 0x20) == 0)) == 0) {
             sub_1451ba480(((struct class_1463ca1c0 *)(a1)), 4);

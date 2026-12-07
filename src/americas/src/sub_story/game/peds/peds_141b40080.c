@@ -45,7 +45,7 @@ void sub_141b40080(void)
             v6 = sub_141b40570(v3 + 32);
             v7 = sub_141b40570(v3 + 60);
             v8 = sub_141b40570(v3 + 88);
-            if ((v_fcmp_ugt32x4(0, v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v5, v6, 0, 4, 2, 3), v7, 0, 1, 4, 3), v8, 0, 1, 2, 4)) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
+            if (__builtin_expect(!!((v_fcmp_ugt32x4(0, v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v5, v6, 0, 4, 2, 3), v7, 0, 1, 4, 3), v8, 0, 1, 2, 4)) & u128(0x8000000080000000, 0x8000000080000000)) != 0), 1)) {
                 v9 = 0xbf800000;
                 goto continue_b3;
             }
@@ -79,12 +79,12 @@ void sub_141b40080(void)
     *(ptr_u *)&local_e8[16] = (void *)sub_140004380;
     *(ptr_u *)&local_e8[24] = (void *)sub_140004380;
     sub_141b40680(local_e8);
-    *(ptr_u *)local_f8 = (void *)&g_14999a930;
     *(ptr_u *)&local_f8[8] = local_108;
+    *(ptr_u *)local_f8 = (void *)&g_14999a930;
     *(ptr_u *)local_e8 = local_f8;
     *(uint128_t *)local_108 = 0;
-    *(ptr_u *)&local_e8[8] = (void *)sub_142a72270;
     *(ptr_u *)&local_e8[16] = (void *)sub_1408d04c0;
+    *(ptr_u *)&local_e8[8] = (void *)sub_142a72270;
     *(ptr_u *)&local_e8[24] = (void *)sub_140004380;
     sub_141b40680(local_e8);
     if (*(uint16_u *)&g_14999a9f0 != 0) {
@@ -208,7 +208,7 @@ uint128_t sub_141b40570(struct s_141b40570_0 *a1)
     v8 = ~(uint128_t)(uint32_t)-(int32_t)(v5 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v5)), 0, 32);
     a1->f0x10_32 = v8;
     v9 = f32_max_x86(as_f32(as_u32(v6) ^ 0x80000000), v6);
-    if (f32_max_x86(f32_max_x86(1.0f, f32_max_x86(as_f32((uint32_t)v4 ^ 0x80000000), as_f32((uint32_t)v4))), v9) * 1e-6f >= f32_max_x86(as_f32(as_u32(v7) ^ 0x80000000), v7)) {
+    if (__builtin_expect(!!(f32_max_x86(f32_max_x86(1.0f, f32_max_x86(as_f32((uint32_t)v4 ^ 0x80000000), as_f32((uint32_t)v4))), v9) * 1e-6f >= f32_max_x86(as_f32(as_u32(v7) ^ 0x80000000), v7)), 0)) {
         v10 = as_f32((uint32_t)v8) - v6;
         v11 = insert128(v8, as_u32(v10), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000);
         v12 = v_select32x4(insert128(v11, (uint32_t)-(int32_t)(f32_max_x86(as_f32((uint32_t)v11), v10) <= f32_max_x86(f32_max_x86(1.0f, f32_max_x86(as_f32((uint32_t)v8 ^ 0x80000000), as_f32((uint32_t)v8))), v9) * 1e-6f), 0, 32), v4, u128(0xbf800000bf800000, 0xbf800000bf800000));

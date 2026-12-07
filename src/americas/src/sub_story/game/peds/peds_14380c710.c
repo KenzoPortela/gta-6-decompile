@@ -20,7 +20,7 @@ float sub_14380c710(struct s_14380c710_0 *a1, uint8_t a2, uint128_t a3, uint128_
         v6 = v_select32x4(v_fcmp_olt32x4(v5, 0), u128(0xbf800000bf800000, 0xbf800000bf800000), v_fcmp_une32x4(v5, 0) & u128(0x3f8000003f800000, 0x3f8000003f800000));
         v7 = as_f32((uint32_t)v_shuffle32x4(v6, v6, 1, 1, 3, 3));
         v8 = f32_unordered(as_f32((uint32_t)v6), v7);
-        if (!f32_lessgreater(as_f32((uint32_t)v6), v7)) {
+        if (__builtin_expect(!!(!f32_lessgreater(as_f32((uint32_t)v6), v7)), 0)) {
             if (!v8) {
                 v9 = as_f32((uint32_t)a3);
                 if (v1 != 1) {

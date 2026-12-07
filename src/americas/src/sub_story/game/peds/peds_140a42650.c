@@ -18,7 +18,7 @@ uint64_t sub_140a42650(struct s_140a42650_0 *a1, void *a2)
         v3 = 0;
         do {
             v4 = *(uint32_u *)((void *)a1 + (v3 << 2) + 132);
-            if (v4 != 0x1ffff) {
+            if (__builtin_expect(!!(v4 != 0x1ffff), 0)) {
                 v5 = *(ptr_u *)&g_14abb6918;
                 v6 = v4 & 0x1ffff;
                 v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
@@ -39,11 +39,11 @@ uint64_t sub_140a42650(struct s_140a42650_0 *a1, void *a2)
         } while (v2 != v3);
     }
     v9 = a1->f0xc4_32;
-    if (v9 != 0x1ffff) {
+    if (__builtin_expect(!!(v9 != 0x1ffff), 0)) {
         v10 = *(ptr_u *)&g_14abb6918;
         v11 = v9 & 0x1ffff;
         v12 = *(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2));
-        if ((~v12 & v10->f0x30_32) == 0 && (v12 & 0x7fe0000) == (v9 & 0xfffe0000)) {
+        if (__builtin_expect(!!((~v12 & v10->f0x30_32) == 0 && (v12 & 0x7fe0000) == (v9 & 0xfffe0000)), 0)) {
             v13 = v11 * v10->f0x8_32 + v10->f0x0_64;
             if (v13 == (uint64_t)a2) {
                 v3 = (uint32_t)(int8_t)a1->f0x0_8;

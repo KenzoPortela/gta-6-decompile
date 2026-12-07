@@ -5,13 +5,13 @@
 
 void *sub_144ebca30(struct s_144ebca30_0 *a1, void *a2, void *a3, uint8_t a4)
 {
-    int32_t v1, v4, v7, v8, v10;
+    uint32_t v1, v4, v7, v8, v10;
     uint32_t v2;
     uint64_t v3, v6, v9;
     void *v5;
 
     v1 = a1->f0x208_32;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 1)) {
         return NULL;
     }
     v2 = a1->f0x204_32;

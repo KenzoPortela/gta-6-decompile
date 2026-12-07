@@ -5,7 +5,7 @@
 
 int8_t class_146714550::vf2(struct s_1426f29e0_1 *a2)
 {
-    if (a2->f0x10_32 == 344) {
+    if (__builtin_expect(!!(a2->f0x10_32 == 344), 0)) {
         return a2->f0xa8_64 == this->f0xa8_64;
     }
     return 0;

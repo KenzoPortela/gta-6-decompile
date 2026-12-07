@@ -70,7 +70,7 @@ void sub_140bb4aa0(struct s_140bb4aa0_0 *a1)
                 v16 = ctz32(v15);
                 if (*(uint32_u *)(((char *)(v12)) + ((uint64_t)v16 << 3) + 16) != v4) goto continue_140bb4b46;
                 v17 = (v11 << 4) | v16;
-                if (v17 == -1) {
+                if (__builtin_expect(!!(v17 == -1), 1)) {
                     return;
                 }
                 v18 = ((struct s_140014c20_0 *)(*(ptr_u *)(v1->f0x28_64 + ((uint64_t)*(uint32_u *)(((char *)(v8)) + (uint64_t)(v17 >> 4) * 144 + ((uint64_t)(v16 & 0xf) << 3) + 20) << 3))));
@@ -86,15 +86,15 @@ void sub_140bb4aa0(struct s_140bb4aa0_0 *a1)
                     VCALL(v19, 1)(v19, &local_3c, &local_40);
                     v21 = as_f32(local_3c);
                     v22 = f32_unordered(v20, v21);
-                    if (f32_lessgreater(v20, v21) || v22) {
+                    if (__builtin_expect(!!(f32_lessgreater(v20, v21) || v22), 0)) {
                         VCALL(v19, 11)(v19, local_40, v21);
                     }
                 }
                 v23 = a1->f0x9c_32;
-                if (sub_144e72cf0(v23) == 0) {
+                if (__builtin_expect(!!(sub_144e72cf0(v23) == 0), 0)) {
                     v24 = sub_14528e7f0(v23);
                     v25 = v18->f0x8_32;
-                    if ((uint8_t)v24 != 0) {
+                    if (__builtin_expect(!!((uint8_t)v24 != 0), 0)) {
                         v26 = v19->f0x8_f32;
                         v27 = (void *)v19->f0x0_64;
                         v28 = ~(uint128_t)(uint32_t)-(int32_t)(v26 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v26)), 0, 32);
@@ -157,11 +157,11 @@ void sub_140bb4d00(struct s_144e25680_0 *a1, uint32_t a2, struct s_140bb4d00_2 *
     v1 = (void *)a5;
     *(uint32_u *)a4 = a3->f0x30_32;
     *(uint32_u *)v1 = a3->f0x34_32;
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)(((char *)((void *)a3)) + 16))) & 7) != 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)(((char *)((void *)a3)) + 16))) & 7) != 0), 0)) {
         *(float_u *)a4 = 0.017453292f * *(float_u *)a4;
         *(float_u *)v1 = 0.017453292f * *(float_u *)v1;
     }
-    if ((uint8_t)sub_145318280(a1, a2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145318280(a1, a2) != 0), 0)) {
         sub_1405d4340(a1, a2, v1, a4);
         v2 = *(float_u *)v1;
         v3 = *(float_u *)a4;

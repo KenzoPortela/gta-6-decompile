@@ -21,12 +21,12 @@ int32_t class_14665a330::vf4()
     struct s_1418f1170_32 *v2;
 
     v1 = this->f0xd8_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 0)) {
         return v1;
     }
     v2 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abbe8c8));
     v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
-    if ((~v3 & v2->f0x30_32) != 0) {
+    if (__builtin_expect(!!((~v3 & v2->f0x30_32) != 0), 0)) {
         v4 = v1;
     } else {
         v5 = v1 & 0xfffe0000;

@@ -8,7 +8,7 @@ void *sub_1452e1d30(uint32_t a1, void *a2)
 {
     struct s_1452e1d30_32 *v1;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         return a2;
     }
     v1 = *(ptr_u *)&g_14a9b3e18;

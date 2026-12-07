@@ -24,8 +24,8 @@ uint64_t class_146342fe0::vf4()
     if (v1 == 0) {
         v2 = 0;
     } else {
-        v3 = (void *)this->f0x10_64;
         v4 = ((uint64_t)v1 << 3) - 8;
+        v3 = (void *)this->f0x10_64;
         v5 = 0;
         for (;;) {
             v6 = *(ptr_u *)(((char *)(v3)) + v5);

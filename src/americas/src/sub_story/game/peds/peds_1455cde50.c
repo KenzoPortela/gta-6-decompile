@@ -14,7 +14,7 @@ int32_t sub_1455cde50(struct s_1455cde50_0 *a1)
     float v8, v14, v20, v26, v32, v41, v47, v53, v59, v65, v71, v77;
 
     v1 = a1->f0xd0_32;
-    if (v1 != 12) {
+    if (__builtin_expect(!!(v1 != 12), 0)) {
         if (v1 > 11) {
             v2 = 0;
             return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
@@ -276,7 +276,7 @@ int32_t sub_1455cde50(struct s_1455cde50_0 *a1)
             v2 = 0;
             do {
                 v70 = v68 + v69;
-                if ((*(uint8_t *)(v70 + 31) & 3) != 1) {
+                if (__builtin_expect(!!((*(uint8_t *)(v70 + 31) & 3) != 1), 1)) {
                     v71 = *(float_u *)(v70 + 36);
                 } else {
                     v71 = *(float_u *)(v70 + 32);

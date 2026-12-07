@@ -6,7 +6,7 @@ void sub_144e91b90(void *a1, float a2, float a3, float a4)
 {
     float v1;
     uint64_t v2, v3, v4, v5, v6, v7, v8, v9, v12, v14, v15, v16, v17;
-    uint32_t v10, v11;
+    int32_t v10, v11;
     void *v13;
     uint8_t local_a0[8];
 
@@ -28,14 +28,14 @@ void sub_144e91b90(void *a1, float a2, float a3, float a4)
     v9 = (uint32_t)v4;
     v10 = (uint32_t)v3 + 1;
     v11 = (uint64_t)(uint32_t)v5 + 1;
-    *(uint64_u *)local_a0 = *(uint32_u *)local_a0;
     v12 = (uint32_t)v2;
+    *(uint64_u *)local_a0 = *(uint32_u *)local_a0;
     v13 = (void *)((uint32_t)v2 * 80 + (uint64_t)a1 + 0x130068);
     do {
         if (((v12 > (uint32_t)v6) | (v12 < *(uint64_u *)local_a0)) == 0) {
             v14 = v9;
             do {
-                if (v14 >= (uint32_t)v7) {
+                if (__builtin_expect(!!(v14 >= (uint32_t)v7), 0)) {
                     if (v14 <= (uint32_t)v8) {
                         v15 = 2;
                         sub_144e91db0(a1, (uint32_t)v12, (uint32_t)v14, v15);
@@ -89,7 +89,7 @@ void sub_144e91db0(void *a1, int32_t a2, int32_t a3, uint32_t a4)
     void *v5;
 
     *(uint8_t *)(a3 + ((int64_t)a2 * 80 + (uint64_t)a1) + 0x130068) = a4;
-    if (*(uint8_t *)((uint64_t)a1 + 0x131f18) != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)((uint64_t)a1 + 0x131f18) != 1), 1)) {
         return;
     }
     v1 = *(uint32_u *)((uint64_t)a1 + 0x12b538);

@@ -248,7 +248,7 @@ void sub_14301b400(struct s_14301b400_0 *a1, struct s_1402096b0_0 *a2)
             }
         }
         v13 = v9 == 0;
-        if ((uint8_t)sub_14301b810(a2, ((struct s_14301b810_1 *)(v5)), v6) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_14301b810(a2, ((struct s_14301b810_1 *)(v5)), v6) == 0), 0)) {
             if (v9 != 0) {
                 r12 = v13;
                 goto continue_b16;
@@ -263,7 +263,7 @@ void sub_14301b400(struct s_14301b400_0 *a1, struct s_1402096b0_0 *a2)
             sub_140128b90(((struct s_140128cb0_0 *)(local_b8)), a2, v6);
             v14 = *(uint8_t *)(((char *)(v5)) + 138);
             v15 = (__clobbered_r9 & 0xffffffffffffff00) | v14;
-            if ((uint8_t)sub_14164e310(*(uint32_u *)&local_b8[88], (__clobbered_rdx & 0xffffffffffffff00) | *(uint8_t *)&local_b8[94], *(uint32_u *)(((char *)(v5)) + 132), v14) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_14164e310(*(uint32_u *)&local_b8[88], (__clobbered_rdx & 0xffffffffffffff00) | *(uint8_t *)&local_b8[94], *(uint32_u *)(((char *)(v5)) + 132), v14) != 0), 1)) {
                 sub_141feea40(((struct s_140128cb0_0 *)(((char *)(v5)) + 44)), ((struct s_14113f060_1 *)(local_b8)));
                 v15 = __clobbered_r9;
                 v13 = 1;
@@ -278,7 +278,7 @@ void sub_14301b400(struct s_14301b400_0 *a1, struct s_1402096b0_0 *a2)
             *(uint8_t *)&local_e0[32] = *(uint8_t *)&local_e0[32] & 0xf8;
             sub_141feeeb0(((struct s_140086070_2 *)(local_100)), a2, v6, v15);
             v16 = ((char *)(v5)) + 144;
-            if ((uint8_t)sub_14113ef70(((struct s_140086070_2 *)(local_100)), ((struct s_140086070_2 *)(v16))) == 0) {
+            if (__builtin_expect(!!((uint8_t)sub_14113ef70(((struct s_140086070_2 *)(local_100)), ((struct s_140086070_2 *)(v16))) == 0), 0)) {
                 if (v13 == 0) {
                     r12 = v13;
                     goto continue_b16;
@@ -321,8 +321,8 @@ void *sub_14301b6a0(struct s_14301b6a0_0 *a1, uint32_t a2)
     int32_t v2, v3, v6;
     uint64_t v4, v5;
 
-    v1 = a1->f0x3c04_32;
     v2 = a1->f0x3c08_32;
+    v1 = a1->f0x3c04_32;
     if (a2 == 0) {
         if (v2 < 1) {
             return NULL;

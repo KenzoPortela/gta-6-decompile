@@ -14,8 +14,8 @@ struct s_1453b2d70_0 *sub_1453b2d70(struct s_1453b2d70_0 *a1)
     bool v18;
 
     v1 = (struct s_1453b2d70_32 *)a1->f0x0_64;
-    v2 = a1->f0x8_32;
     v3 = v1->f0x1c_32 & 0x7fffffff;
+    v2 = a1->f0x8_32;
     if (v2 >= v3) {
         return a1;
     }
@@ -46,7 +46,7 @@ struct s_1453b2d70_0 *sub_1453b2d70(struct s_1453b2d70_0 *a1)
                     v20 = *(float_u *)(v17 + 72);
                     v21 = *(float_u *)(v17 + 76);
                     if (f32_lessgreater(v15, 1.0f) || v18 || v19 != 0.0f) {
-                        if (!(v21 >= v20)) {
+                        if (__builtin_expect(!!(!(v21 >= v20)), 0)) {
                             if (!(v15 >= v19)) {
                                 if (!(v20 > v15) || ((uint8_t)((uint32_t)v_fcmp_uge32x4(0x3f800000, (uint128_t)as_u32(v19)) & (uint32_t)v_fcmp_uge32x4(0x3f800000, (uint128_t)as_u32(v20))) & 1) != 0 || !(v19 > v21)) goto L_1453b2e0e;
                                 v19 = 0.0f;
@@ -76,7 +76,7 @@ struct s_1453b2d70_0 *sub_1453b2d70(struct s_1453b2d70_0 *a1)
                 v8 = v5 | v12;
                 goto L_b11;
             }
-            if ((v12 & v5) != 0) {
+            if (__builtin_expect(!!((v12 & v5) != 0), 1)) {
                 v8 = v5;
                 goto L_b11;
             }

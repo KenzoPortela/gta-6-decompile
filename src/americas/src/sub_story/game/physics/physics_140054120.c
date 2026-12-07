@@ -19,7 +19,7 @@ int8_t sub_140054120(uint32_t a1)
     v5 = *(uint32_u *)(v2 + (v4 << 3));
     v6 = v5 != 0;
     v7 = v6;
-    if (((v5 != a1) & v6) == 1) {
+    if (__builtin_expect(!!(((v5 != a1) & v6) == 1), 1)) {
         v8 = (void *)(v2 + 8);
         do {
             v4 = (uint32_t)(((uint64_t)v8 + (v4 << 3) - v2) >> 3) & v3;

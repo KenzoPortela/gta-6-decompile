@@ -31,7 +31,7 @@ struct s_1413bc930_16 *class_14662f420::vf29()
     v2 = (struct s_1413bc930_33 *)sub_14515d910(v1);
     if (v2 != NULL) {
         v3 = v2->f0x94_32;
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             sub_1413bcba0(((struct s_1404edde0_0 *)(((char *)((void *)this)) + 0x2e10)), this, 0xffffffff, 0xffffffff);
         } else {
             v4 = ((char *)((void *)this)) + 528;
@@ -46,7 +46,7 @@ struct s_1413bc930_16 *class_14662f420::vf29()
                 v9 = ((char *)((void *)this)) + 480;
                 *(uint128_t *)v9 = v_fmax_x86_32x4(v7, *(uint128_u *)v9);
                 v10 = (int32_t)(int16_t)v6->f0x11a0_16 - 30;
-                if (v10 <= 3) {
+                if (__builtin_expect(!!(v10 <= 3), 0)) {
                     sub_1413bcba0(((struct s_1404edde0_0 *)(((char *)(v4)) + (uint64_t)v10 * 2816)), this, v10, (uint32_t)v5);
                 }
             continue_b6:

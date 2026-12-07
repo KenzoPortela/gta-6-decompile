@@ -67,7 +67,7 @@ void class_1462eadb0::dtor()
 void class_1462eadb0__vf0(uint64_t a1, struct s_1427716c0_1 *a2)
 {
     uint32_t v1, v4, v11;
-    uint16_t v2, v9;
+    int16_t v2, v9;
     struct s_1427716c0_32 *v3, *v6;
     uint64_t v5, v8, v12, v15;
     int64_t v7, v14;
@@ -77,29 +77,7 @@ void class_1462eadb0__vf0(uint64_t a1, struct s_1427716c0_1 *a2)
         return;
     }
     v1 = a2->f0x10_32;
-    if (v1 == 515) {
-        v2 = *(uint16_u *)&g_1478aba18;
-        if (v2 == 0) {
-            return;
-        }
-        v3 = ((struct s_1427716c0_32 *)(*(ptr_u *)&g_1478aba10));
-        v4 = a2->f0xb0_32;
-        v5 = v2;
-        v6 = v3;
-        v7 = v2;
-        do {
-            v5 = v5 >> 1;
-            v8 = v5 * 2376;
-            if (*(uint32_u *)(((char *)((void *)v6)) + v8) < v4) {
-                v5 = ~v5 + v7;
-                v6 = ((struct s_1427716c0_32 *)(((char *)((void *)v6)) + 2376 + v8));
-            }
-            v7 = v5;
-        } while (v7 > 0);
-        if ((uint64_t)v6 != (uint64_t)v3 + (uint64_t)v2 * 2376 && v6->f0x0_32 == v4) {
-            v6->f0x928_8 = a2->f0xb8_8 == 0;
-        }
-    } else {
+    if (!(v1 == 515)) {
         if (v1 != 89) {
             return;
         }
@@ -123,6 +101,28 @@ void class_1462eadb0__vf0(uint64_t a1, struct s_1427716c0_1 *a2)
         } while (v14 > 0);
         if ((uint64_t)v13 != (uint64_t)v10 + (uint64_t)v9 * 2376 && *(uint32_u *)v13 == v11) {
             sub_141aaa6d0(v11); return;
+        }
+    } else {
+        v2 = *(uint16_u *)&g_1478aba18;
+        if (v2 == 0) {
+            return;
+        }
+        v3 = ((struct s_1427716c0_32 *)(*(ptr_u *)&g_1478aba10));
+        v4 = a2->f0xb0_32;
+        v5 = v2;
+        v6 = v3;
+        v7 = v2;
+        do {
+            v5 = v5 >> 1;
+            v8 = v5 * 2376;
+            if (*(uint32_u *)(((char *)((void *)v6)) + v8) < v4) {
+                v5 = ~v5 + v7;
+                v6 = ((struct s_1427716c0_32 *)(((char *)((void *)v6)) + 2376 + v8));
+            }
+            v7 = v5;
+        } while (v7 > 0);
+        if ((uint64_t)v6 != (uint64_t)v3 + (uint64_t)v2 * 2376 && v6->f0x0_32 == v4) {
+            v6->f0x928_8 = a2->f0xb8_8 == 0;
         }
     }
     return;

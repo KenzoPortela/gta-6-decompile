@@ -24,11 +24,11 @@ void sub_140f3fd50(struct s_140f3fd50_0 *a1, float a2, float a3, float a4, uint3
     *(uint64_u *)a1 = 0x3f8000003f800000;
     *(uint64_u *)((void *)a1 + 8) = 0x3f8000003f800000;
     v3 = a3 - a4;
-    if (0.0f >= v3) {
+    if (__builtin_expect(!!(0.0f >= v3), 1)) {
         return;
     }
     v4 = f32_unordered(v2, 3.4028235e38f);
-    if (f32_lessgreater(v2, 3.4028235e38f)) {
+    if (__builtin_expect(!!(f32_lessgreater(v2, 3.4028235e38f)), 0)) {
         v5 = f32_max_x86(0.0f, f32_min_x86(3.0f, a3 + -0.5f - v2));
     } else if (v4) {
         v5 = f32_max_x86(0.0f, f32_min_x86(3.0f, a3 + -0.5f - v2));

@@ -42,7 +42,7 @@ float sub_143ad6390(float a1, void *a2, uint128_t a3, uint8_t a4)
     float v4, v5, v6, v8, v9, v10, v11, v12, v13, v14, v15, v16;
     bool v7;
 
-    if (1.1920929e-7f > as_f32((uint32_t)a3)) {
+    if (__builtin_expect(!!(1.1920929e-7f > as_f32((uint32_t)a3)), 0)) {
         return 0.0f;
     }
     v1 = *(uint128_t *)a2;

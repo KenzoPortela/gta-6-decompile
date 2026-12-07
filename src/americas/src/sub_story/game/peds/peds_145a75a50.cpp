@@ -36,12 +36,12 @@ int8_t sub_145a75ab0(struct s_145a75ab0_0 *a1, void *a2)
     }
     v7 = v_smin32x4(v5, v2);
     v8 = v_smax32x4(v1, 0);
-    if ((a1->f0x28_8 & 4) != 0) {
+    if (__builtin_expect(!!((a1->f0x28_8 & 4) != 0), 0)) {
         v9 = a1->f0x18_64;
         v10 = v_add32x4((uint128_t)a1->f0x20_64, v9);
         v11 = v_shuffle32x4(v9, v8, 0, 4, 1, 5);
         v12 = v_shuffle32x4(v7, v10, 0, 4, 1, 5);
-        if ((v_sgt32x4(v_shuffle32x4(v11, v11, 2, 3, 1, 0), v_shuffle32x4(v12, v12, 2, 3, 1, 0)) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
+        if (__builtin_expect(!!((v_sgt32x4(v_shuffle32x4(v11, v11, 2, 3, 1, 0), v_shuffle32x4(v12, v12, 2, 3, 1, 0)) & u128(0x8000000080000000, 0x8000000080000000)) != 0), 0)) {
             return 0;
         }
         v8 = v_smax32x4(v8, v9);

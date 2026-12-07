@@ -25,7 +25,7 @@ void sub_1413b3f10(struct s_1413b3f10_0 *a1, struct s_1413b3f10_1 *a2, uint32_t 
 
     *(uint32_u *)local_5c = a4;
     local_60 = a3;
-    if ((uint8_t)sub_140bfe200(a1->f0xec_32, a1->f0xf0_32, 0) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140bfe200(a1->f0xec_32, a1->f0xf0_32, 0) != 0), 1)) {
         v1 = a2->f0x100_64;
         if (v1 == 0) {
             return;
@@ -46,16 +46,16 @@ void sub_1413b3f10(struct s_1413b3f10_0 *a1, struct s_1413b3f10_1 *a2, uint32_t 
         v8 = a1->f0xfc_32;
         if (v8 != 0) {
             v9 = (void *)a1->f0x100_64;
+            *(uint64_u *)&local_5c[12] = v4 + 15;
             v10 = ((uint64_t)v8 << 8) + ((uint64_t)v8 << 3);
             *(ptr_u *)&local_5c[4] = v9 + 15;
-            *(uint64_u *)&local_5c[12] = v4 + 15;
             v11 = 0;
             do {
                 v12 = (void *)(v4 + v11);
                 if (v12 == NULL) goto continue_b8;
                 v13 = v9 + v11;
                 v14 = *(uint64_u *)(v13 + 248);
-                if (v14 != 0) {
+                if (__builtin_expect(!!(v14 != 0), 1)) {
                     ((fn_t)v14)((*(uint64_u *)&local_5c[12] + v11) & 0xfffffffffffffff0, (*(uint64_u *)&local_5c[4] + v11) & 0xfffffffffffffff0);
                 }
                 *(uint64_u *)(v12 + 240) = *(uint64_u *)(v13 + 240);
@@ -95,7 +95,7 @@ void sub_1413b3f10(struct s_1413b3f10_0 *a1, struct s_1413b3f10_1 *a2, uint32_t 
         *(uint64_u *)(v20 + 248) = v19;
         *(uint64_u *)(v20 + 256) = a2->f0x100_64;
     }
-    if (((v6 == 0) | (v5 == 0)) == 0) {
+    if (__builtin_expect(!!(((v6 == 0) | (v5 == 0)) == 0), 0)) {
         local_44 = a1->f0x8_32;
         v21 = (void *)a1->f0x50_64;
         local_48 = ((uint32_t (*)(FD_ANYARGS))VCALL(v21, 1))(v21);
@@ -113,7 +113,7 @@ uint64_t sub_1413b4170(struct s_1413b4170_0 *a1)
     uint64_t v1;
 
     v1 = a1->f0x30_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         return ((fn_t)v1)(((uint64_t)a1 + 15) & 0xfffffffffffffff0);
     }
     return v1;
@@ -126,7 +126,7 @@ void sub_1413b4190(struct s_1413b4190_0 *a1, struct s_1413b4190_1 *a2)
 
     if (a1 != NULL) {
         v1 = a2->f0x28_64;
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             v2 = (void *)(((uint64_t)a1 + 15) & 0xfffffffffffffff0);
             ((fn_t)v1)(v2, ((uint64_t)a2 + 15) & 0xfffffffffffffff0);
         }

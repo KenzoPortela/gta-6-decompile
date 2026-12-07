@@ -12,7 +12,7 @@ int16_t sub_140735660(struct s_140735660_0 *a1, uint32_t a2)
     uint64_t v15;
 
     v1 = 0xffff;
-    if (((a2 != 0) & (a1 != NULL)) != 1) {
+    if (__builtin_expect(!!(((a2 != 0) & (a1 != NULL)) != 1), 0)) {
         return v1;
     }
     v2 = a1->f0x0_32;
@@ -28,7 +28,7 @@ int16_t sub_140735660(struct s_140735660_0 *a1, uint32_t a2)
             v8 = v3 + (uint64_t)v7 * 144;
             v9 = *(uint128_t *)v8;
             v10 = movemask8x16(v_eq8x16(v9, v_shuffle8x16(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v10 != 0) {
+            if (__builtin_expect(!!(v10 != 0), 0)) {
                 v11 = (uint16_t)v10;
                 do {
                     v12 = ctz32(v11);

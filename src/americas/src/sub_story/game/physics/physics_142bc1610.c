@@ -7,7 +7,7 @@
 
 void sub_142bc1610(uint32_t a1, struct s_142bc1610_1 *a2)
 {
-    uint32_t v1, v2, v6, v10, v11, v15, v16, v18, v19, v20, v22;
+    int32_t v1, v2, v6, v10, v11, v15, v16, v18, v19, v20, v22;
     uint64_t v3, v4;
     void *v5, *v9, *v13, *v14, *v17, *v21;
     uint8_t v7, v8;
@@ -54,8 +54,8 @@ void sub_142bc1610(uint32_t a1, struct s_142bc1610_1 *a2)
         for (;;) {
             v19 = *(uint32_u *)(v13 + 4) + v16;
             if ((*(uint8_t *)(v17 + ((uint64_t)v19 << 4) + 13) & 2) != 0) {
-                v20 = a2->f0x4_32;
                 v21 = (void *)a2->f0x8_64;
+                v20 = a2->f0x4_32;
                 a2->f0x4_32 = v20 + 1;
                 *(uint32_u *)(v21 + ((uint64_t)v20 << 2)) = v19;
                 v18 = *(uint32_u *)v14;

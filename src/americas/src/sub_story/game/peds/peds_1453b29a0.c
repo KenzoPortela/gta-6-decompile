@@ -10,7 +10,7 @@ void sub_1453b29a0(struct s_1453b29a0_0 *a1)
 
     v1 = (struct s_1453b29a0_32 *)a1->f0x28_64;
     v2 = (void *)a1 + 24;
-    if (v1 != v2) {
+    if (__builtin_expect(!!(v1 != v2), 0)) {
         do {
             v1->f0x48_32 = 3;
             v1 = (struct s_1453b29a0_32 *)v1->f0x10_64;
@@ -70,7 +70,7 @@ void sub_1453b29a0(struct s_1453b29a0_0 *a1)
     } else {
         v12 = 0;
     }
-    a1->f0x60_64 = v12 + a1->f0x48_64;
     a1->f0x48_64 = 0;
+    a1->f0x60_64 = v12 + a1->f0x48_64;
     return;
 }

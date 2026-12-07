@@ -68,7 +68,7 @@ void sub_140801c00(struct s_140801c00_0 *a1, void *a2, void *a3, void *a4, uint6
     v38 = v_fadd32x4(v_shuffle32x4(v36, v35, 0, 2, 4, 6), v_shuffle32x4(v36, v35, 1, 3, 5, 7));
     v39 = v_fmul32x4(v_fadd32x4(v_shuffle32x4(v32, v31, 0, 2, 4, 6), v_shuffle32x4(v32, v31, 1, 3, 5, 7)), v_fadd32x4(v_shuffle32x4(v38, v37, 0, 2, 4, 6), v_shuffle32x4(v38, v37, 1, 3, 5, 7)));
     *(uint128_t *)v2 = *(uint128_t *)a2;
-    if (as_f32((uint32_t)v39) >= 0.0f) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v39) >= 0.0f), 1)) {
         v40 = 0;
         v41 = u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
     } else {

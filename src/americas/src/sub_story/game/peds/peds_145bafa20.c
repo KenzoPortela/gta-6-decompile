@@ -32,7 +32,7 @@ struct s_145bafa20_0 *sub_145bafa20(struct s_145bafa20_0 *a1, uint32_t a2, struc
     if ((~a2 & 0x3fffff) == 0) {
         return a1;
     }
-    if (a1->f0x8_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x8_32 == 0), 0)) {
         sub_14075f0e0(local_48, a2, 0);
         a1->f0x10_32 = *(uint32_u *)&local_48[8];
         a1->f0x8_64 = *(uint64_u *)local_48;
@@ -48,8 +48,8 @@ struct s_145bafa20_0 *sub_145bafa20(struct s_145bafa20_0 *a1, uint32_t a2, struc
     }
     sub_145bafb50(a1, local_48);
     a3->f0x8_32 = *(uint32_u *)&local_48[8];
-    a3->f0x0_64 = *(uint64_u *)local_48;
     a1->f0x10_32 = *(uint32_u *)&local_48[8];
+    a3->f0x0_64 = *(uint64_u *)local_48;
     a1->f0x8_64 = *(uint64_u *)local_48;
     *(uint64_u *)local_38 = a1->f0x8_64;
     *(uint32_u *)&local_38[8] = a1->f0x10_32;
@@ -62,8 +62,8 @@ void sub_145bafb50(void *a1, struct s_145bafb50_1 *a2)
     uint64_t v1;
 
     if (((uint32_t)*(uint16_u *)a1 & 0x3fff) == 0) {
-        v1 = *(uint64_u *)&g_14aaeb6ec;
         a2->f0x8_32 = *(uint32_u *)&g_14aaeb6f4;
+        v1 = *(uint64_u *)&g_14aaeb6ec;
         a2->f0x0_64 = v1;
         return;
     }

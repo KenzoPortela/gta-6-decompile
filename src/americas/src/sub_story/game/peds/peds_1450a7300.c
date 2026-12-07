@@ -10,7 +10,7 @@ void sub_1450a7300(struct s_1450a7300_0 *a1, struct s_1450a7300_1 *a2)
 {
     uint32_t v1, v5, v7;
     uint64_t v2, v3, v6, v9;
-    uint16_t v4;
+    int16_t v4;
     bool v8;
 
     v1 = a2->f0x10_32;

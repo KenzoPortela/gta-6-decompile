@@ -16,7 +16,7 @@ int8_t class_1463eacc0::vf5()
 
     v1 = this->f0x18_32;
     v2 = v1 == 0;
-    if (v1 > -1) {
+    if (__builtin_expect(!!(v1 > -1), 0)) {
         if (v2 || v1 == 466163071 || v1 == 2035612051) {
             return 1;
         }

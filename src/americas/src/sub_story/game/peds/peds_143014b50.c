@@ -30,8 +30,8 @@ int8_t sub_143014b50(struct s_143014b50_0 *a1, struct s_143014b50_1 *a2)
     if (v3 == 0) {
         return 0;
     }
-    v4 = (void *)v2->f0x8_64;
     v5 = ((uint64_t)v3 << 2) + ((uint64_t)v3 << 3);
+    v4 = (void *)v2->f0x8_64;
     v6 = 0;
     do {
         v7 = v4 + v6;
@@ -58,7 +58,7 @@ int8_t sub_143014b50(struct s_143014b50_0 *a1, struct s_143014b50_1 *a2)
         }
         if ((a1->f0x6e_8 != 0 || (a1->f0xb0_8 & 1) != 0) && a2->f0x6e_8 == 0 && (a2->f0xb0_8 & 1) == 0) goto continue_b19;
         v12 = 1;
-        if ((a1->f0xe0_8 & 0x40) == 0) {
+        if (__builtin_expect(!!((a1->f0xe0_8 & 0x40) == 0), 1)) {
             return v12;
         }
         if ((a2->f0xe0_8 & 0x40) != 0) {
@@ -91,8 +91,8 @@ void *sub_143014cb0(struct s_143014cb0_0 *a1, uint16_t a2, void *a3)
         v3 = v3 >> 1;
         v6 = v3 * 2856;
         if (*(uint32_u *)((void *)v4 + v6) < v1) {
-            v3 = ~v3 + v5;
             v4 = (void *)v4 + 2856 + v6;
+            v3 = ~v3 + v5;
         }
         v5 = v3;
     } while (v5 > 0);
@@ -110,7 +110,7 @@ void *sub_143014cb0(struct s_143014cb0_0 *a1, uint16_t a2, void *a3)
     v9 = 0;
     v10 = (void *)v4 + 296;
     do {
-        if ((*(uint32_u *)(a3 + ((uint64_t)((uint32_t)v9 >> 5) << 2) + 232) >> ((uint32_t)v9 & 0x1f)) & 1) {
+        if (__builtin_expect(!!((*(uint32_u *)(a3 + ((uint64_t)((uint32_t)v9 >> 5) << 2) + 232) >> ((uint32_t)v9 & 0x1f)) & 1), 0)) {
             v7 = *(uint32_u *)(v10 + 4) != 0 ? v10 : v7;
         }
         v9 = v9 + 1;

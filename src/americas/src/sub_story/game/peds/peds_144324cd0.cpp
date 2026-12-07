@@ -237,7 +237,7 @@ struct class_1465c5450 *sub_1443250f0(void)
     struct class_1465c5450 *v1;
 
     v1 = (struct class_1465c5450 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(24, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_1465c5450 *)(v1))->ctor();
     }
     return v1;
@@ -279,7 +279,7 @@ int32_t class_1465c5450::vf4(struct s_14002dec0_36 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    if ((uint8_t)sub_142daf880(v2->f0x14_32, v2->f0x58_32) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_142daf880(v2->f0x14_32, v2->f0x58_32) != 0), 0)) {
         return 0;
     }
     v3 = (struct s_144325150_34 *)sub_144f96a30(a2->f0x80_64);
@@ -344,7 +344,7 @@ break_b23:
     }
     v18 = this->f0x10_32;
     v19 = *(uint32_u *)v17;
-    if (v18 == 0) {
+    if (__builtin_expect(!!(v18 == 0), 0)) {
         v20 = v19;
     } else {
         if (v18 != v19) {

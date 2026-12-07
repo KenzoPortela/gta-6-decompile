@@ -9,7 +9,7 @@ int8_t sub_145478b60(uint32_t a1, uint32_t a2, uint8_t a3, uint8_t a4, uint8_t a
 
     v1 = a5;
     v2 = ((uint8_t)a1 >> 5) & a3;
-    if (((uint8_t)a1 & 0x10) != 0 || v2 != 0) {
+    if (__builtin_expect(!!(((uint8_t)a1 & 0x10) != 0 || v2 != 0), 0)) {
         v3 = 1;
         if (((uint8_t)((a1 & 0x10) >> 4) | v2) != 0) {
             return v3;
@@ -19,7 +19,7 @@ int8_t sub_145478b60(uint32_t a1, uint32_t a2, uint8_t a3, uint8_t a4, uint8_t a
         }
     } else {
         v4 = (a2 >> 13) & 1;
-        if ((v1 & (uint8_t)v4) != 0) {
+        if (__builtin_expect(!!((v1 & (uint8_t)v4) != 0), 0)) {
             return 1;
         }
         v3 = v4;

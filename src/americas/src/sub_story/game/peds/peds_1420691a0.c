@@ -11,7 +11,7 @@ void *sub_1420691a0(struct s_1420691a0_0 *a1, void *a2)
     struct s_1420691a0_32 *v2;
 
     *(uint8_t *)a2 = 0;
-    if (a1->f0x30_8 == 3) {
+    if (__builtin_expect(!!(a1->f0x30_8 == 3), 1)) {
         v1 = (void *)sub_144fc0590(a1->f0x9c_32);
         if (v1 != NULL) {
             return v1;

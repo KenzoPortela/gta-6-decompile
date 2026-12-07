@@ -16,7 +16,7 @@ void sub_1452e3040(struct s_1452e3040_0 *a1)
     struct s_145454950_0 *v2;
     float v3, v6, v21, v24;
     void *v4, *v5, *v12, *v22, *v35;
-    uint32_t v7, v10, v11, v25, v28, v29, v32, v33, v34;
+    int32_t v7, v10, v11, v25, v28, v29, v32, v33, v34;
     uint64_t v8, v14, v16, v23, v26, v30;
     struct s_1452e3040_33 *v9;
     uint128_t v13, v18, v19, v20;
@@ -72,7 +72,7 @@ void sub_1452e3040(struct s_1452e3040_0 *a1)
             v19 = v_shuffle32x4(v_fmul32x4(v18, v18), 0, 0, 1, 2, 7);
             v20 = v_fadd32x4(v_shuffle32x4(v19, v19, 0, 2, 4, 6), v_shuffle32x4(v19, v19, 1, 3, 5, 7));
             v21 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v20, v20, 0, 2, 4, 6), v_shuffle32x4(v20, v20, 1, 3, 5, 7)));
-            if (!(v6 >= v21)) {
+            if (__builtin_expect(!!(!(v6 >= v21)), 0)) {
                 if ((uint32_t)v16 < 3) {
                     v22 = *(ptr_u *)&g_14a9ad7c0;
                     v23 = (uint32_t)v16;
@@ -85,7 +85,7 @@ void sub_1452e3040(struct s_1452e3040_0 *a1)
                     }
                 }
             }
-            if (!(v6 >= v21)) {
+            if (__builtin_expect(!!(!(v6 >= v21)), 1)) {
                 return;
             }
             if ((uint8_t)sub_1452e3390(v17, v1, v14) != 0) {

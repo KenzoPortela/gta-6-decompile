@@ -21,8 +21,8 @@ int32_t sub_145264da0(void *a1, void *a2)
     for (;;) {
         v4 = *(uint32_u *)v2;
         if (v4 != 0x1ffff) {
-            v5 = v4 & 0xfffe0000;
             v6 = v4 & 0x1ffff;
+            v5 = v4 & 0xfffe0000;
             v7 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v6 << 2));
             v8 = ~v7 & v1->f0x30_32;
             v9 = v7 & 0x7fe0000;
@@ -38,8 +38,8 @@ int32_t sub_145264da0(void *a1, void *a2)
         if (v3 == 19) {
             return 0xffffffff;
         }
-        v2 = v2 + 192;
         v3 = v3 + 1;
+        v2 = v2 + 192;
     }
     return v3;
 }

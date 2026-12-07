@@ -14,14 +14,14 @@
 
 int32_t class_146666c90::vf27(int32_t a2, uint32_t a3)
 {
-    if (a2 >= 0) {
+    if (__builtin_expect(!!(a2 >= 0), 1)) {
         if (a2 == 2) {
             if (a3 == 1) {
                 return 1;
             }
         } else {
             if (a2 == 1) {
-                if (a3 == 2) {
+                if (__builtin_expect(!!(a3 == 2), 0)) {
                     sub_1446fb6b0(*(uint32_u *)(this->f0x10_64 + 156));
                 } else {
                     if (a3 == 1) {
@@ -37,7 +37,7 @@ int32_t class_146666c90::vf27(int32_t a2, uint32_t a3)
             if (a2 != 0) {
                 return 1;
             }
-            if (a3 == 1) {
+            if (__builtin_expect(!!(a3 == 1), 0)) {
                 return sub_1446fb610(this);
             }
         }
@@ -68,7 +68,7 @@ int32_t class_146666c90::vf28()
 
 int8_t class_146666c90::vf32(uint32_t a2, struct s_1446fb4e0_2 *a3, void *a4)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2;
     struct s_1446fb5e0_0 *v3;
     uint32_t v4;
@@ -88,7 +88,7 @@ int8_t class_146666c90::vf32(uint32_t a2, struct s_1446fb4e0_2 *a3, void *a4)
             }
             return 0;
         }
-        if (v1 == 32) {
+        if (__builtin_expect(!!(v1 == 32), 0)) {
             if ((a3->f0xe8_8 & 4) == 0 || (a3->f0xb3_8 & 1) == 0) {
                 return 0;
             }

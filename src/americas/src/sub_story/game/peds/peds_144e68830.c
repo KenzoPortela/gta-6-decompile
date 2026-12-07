@@ -11,7 +11,7 @@ int32_t sub_144e68830(uint32_t a1)
     uint32_t v2;
 
     v1 = (struct s_144e68830_32 *)sub_144e68850(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x10_8;
@@ -23,7 +23,7 @@ void *sub_144e68850(uint32_t a1)
 {
     uint64_t v1, v5;
     uint32_t v2;
-    uint8_t v3;
+    int8_t v3;
     uint16_t v4;
 
     v1 = (uint64_t)((a1 >> 17) & 0x1f) * 568;

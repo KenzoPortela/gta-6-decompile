@@ -10,9 +10,9 @@ uint128_t sub_14546cb20(uint32_t a1, uint128_t a2, float a3)
     v1 = as_f32((uint32_t)a2) + as_f32((uint32_t)a2);
     v2 = f32_max_x86(as_f32((uint32_t)a2), a3);
     v3 = v2 + v2;
-    if (0.0f > v1 || 0.0f > v3) {
-        if (a1 != 2) {
-            if (a1 != 32) {
+    if (__builtin_expect(!!(0.0f > v1 || 0.0f > v3), 0)) {
+        if (__builtin_expect(!!(a1 != 2), 0)) {
+            if (__builtin_expect(!!(a1 != 32), 1)) {
                 return 0;
             }
             v4 = insert128(a2, (uint32_t)-(int32_t)(v3 < 0.0f), 0, 32);

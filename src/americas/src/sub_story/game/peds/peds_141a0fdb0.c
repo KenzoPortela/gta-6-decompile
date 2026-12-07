@@ -28,13 +28,13 @@ int32_t sub_141a0fe80(float a1, uint8_t a2)
     if (30.0f > a1) {
         return 5;
     }
-    if (60.0f > a1) {
+    if (__builtin_expect(!!(60.0f > a1), 0)) {
         return (uint32_t)a2 | 6;
     }
-    if (120.0f > a1) {
+    if (__builtin_expect(!!(120.0f > a1), 0)) {
         return (uint32_t)a2 + 3;
     }
-    if (150.0f > a1) {
+    if (__builtin_expect(!!(150.0f > a1), 0)) {
         v1 = (uint32_t)a2 + 1;
     } else {
         v1 = 0;

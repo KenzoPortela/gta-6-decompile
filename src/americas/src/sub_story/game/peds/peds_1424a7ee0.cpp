@@ -133,7 +133,7 @@ void sub_1424a81e0(uint32_t a1)
 void class_14641c458::sub_1424a81f0(struct s_1400016d0_33 *a2)
 {
     uint32_t v1;
-    uint16_t v2;
+    int16_t v2;
     void *v3;
     uint64_t v4;
     uint32_t local_1c;
@@ -185,11 +185,11 @@ void sub_1424a8280(struct s_1424a8280_0 *a1, struct s_1424a8280_1 *a2)
                     sub_1424a8100(v3, ((struct s_14045dc30_0 *)(a1)), a2->f0xf8_16, (uint32_t)v5); return;
                 }
                 v7 = (struct s_1424a8280_33 *)v6->f0x20_64;
-                if ((uint8_t)sub_140512e20(v7->f0x5c_32) != 0) {
+                if (__builtin_expect(!!((uint8_t)sub_140512e20(v7->f0x5c_32) != 0), 0)) {
                     sub_145751440(v3, ((struct s_14045dc30_0 *)(a1)), a2, (uint32_t)v5); return;
                 }
                 v8 = v6->f0xfa_8;
-                if (v8 == 8) {
+                if (__builtin_expect(!!(v8 == 8), 0)) {
                     sub_141322540(v3, ((struct s_14045dc30_0 *)(a1)), a2, (uint32_t)v5); return;
                 }
                 if (v8 == 2) {
@@ -274,7 +274,7 @@ void sub_1424a8480(struct s_1424a8480_0 *a1, struct s_1424a8480_1 *a2)
 void sub_1424a8500(struct s_1424a8500_0 *a1, struct s_1424a8500_1 *a2)
 {
     uint32_t v1;
-    uint16_t v2;
+    int16_t v2;
     void *v3;
     uint64_t v4;
     uint32_t local_1c;
@@ -303,7 +303,7 @@ void sub_1424a8500(struct s_1424a8500_0 *a1, struct s_1424a8500_1 *a2)
 void sub_1424a8590(struct s_1424a8590_0 *a1, struct s_1424a8590_1 *a2)
 {
     uint32_t v1;
-    uint16_t v2;
+    int16_t v2;
     void *v3;
     uint64_t v4;
     uint32_t local_1c;
@@ -332,7 +332,7 @@ void sub_1424a8590(struct s_1424a8590_0 *a1, struct s_1424a8590_1 *a2)
 void sub_1424a8620(struct s_1424a8620_0 *a1, struct s_1424a8620_1 *a2)
 {
     uint32_t v1;
-    uint16_t v2;
+    int16_t v2;
     void *v3;
     uint64_t v4;
     uint32_t local_1c;
@@ -361,7 +361,7 @@ void sub_1424a8620(struct s_1424a8620_0 *a1, struct s_1424a8620_1 *a2)
 void sub_1424a86b0(struct s_1424a86b0_0 *a1, struct s_1424a86b0_1 *a2)
 {
     uint32_t v1;
-    uint16_t v2;
+    int16_t v2;
     void *v3;
     uint64_t v4;
     uint32_t local_1c;
@@ -390,7 +390,7 @@ void sub_1424a86b0(struct s_1424a86b0_0 *a1, struct s_1424a86b0_1 *a2)
 void sub_1424a8740(struct s_1424a8740_0 *a1, struct s_1424a8740_1 *a2)
 {
     uint32_t v1;
-    uint16_t v2;
+    int16_t v2;
     void *v3;
     uint64_t v4;
     uint32_t local_1c;
@@ -419,7 +419,7 @@ void sub_1424a8740(struct s_1424a8740_0 *a1, struct s_1424a8740_1 *a2)
 void sub_1424a87d0(struct s_1424a87d0_0 *a1, struct s_1424a87d0_1 *a2)
 {
     uint32_t v1;
-    uint16_t v2;
+    int16_t v2;
     void *v3;
     uint64_t v4;
     uint32_t local_1c;
@@ -448,7 +448,7 @@ void sub_1424a87d0(struct s_1424a87d0_0 *a1, struct s_1424a87d0_1 *a2)
 void sub_1424a8860(struct s_1424a8860_0 *a1, struct s_1424a8860_1 *a2)
 {
     uint32_t v1;
-    uint16_t v2;
+    int16_t v2;
     void *v3;
     uint64_t v4;
     uint32_t local_1c;

@@ -8,7 +8,7 @@ int32_t sub_144e701f0(void *a1, uint32_t a2)
     uint32_t v1, v2, v3;
 
     v1 = a2 & 0xfffffff;
-    if (v1 == 0xfffffff) {
+    if (__builtin_expect(!!(v1 == 0xfffffff), 1)) {
         v2 = 0xffffffff;
     } else {
         v2 = v1;

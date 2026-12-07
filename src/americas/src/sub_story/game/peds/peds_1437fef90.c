@@ -9,34 +9,34 @@ uint64_t sub_1437fef90(uint32_t a1)
     if (a1 == 0) {
         return 0;
     }
-    if ((a1 >> 8) & 1) {
+    if (__builtin_expect(!!((a1 >> 8) & 1), 0)) {
         return 256;
     }
-    if ((int8_t)a1 < 0) {
+    if (__builtin_expect(!!((int8_t)a1 < 0), 0)) {
         return 128;
     }
-    if (((uint8_t)a1 & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)a1 & 1) != 0), 0)) {
         return 1;
     }
-    if (((uint8_t)a1 & 2) != 0) {
+    if (__builtin_expect(!!(((uint8_t)a1 & 2) != 0), 0)) {
         return 2;
     }
-    if ((a1 >> 10) & 1) {
+    if (__builtin_expect(!!((a1 >> 10) & 1), 0)) {
         return 1024;
     }
-    if ((a1 >> 11) & 1) {
+    if (__builtin_expect(!!((a1 >> 11) & 1), 0)) {
         return 2048;
     }
-    if ((a1 >> 12) & 1) {
+    if (__builtin_expect(!!((a1 >> 12) & 1), 0)) {
         return 4096;
     }
-    if ((a1 >> 13) & 1) {
+    if (__builtin_expect(!!((a1 >> 13) & 1), 0)) {
         return 8192;
     }
-    if (((uint8_t)a1 & 0x20) != 0) {
+    if (__builtin_expect(!!(((uint8_t)a1 & 0x20) != 0), 0)) {
         return 32;
     }
-    if (((uint8_t)a1 & 0x40) != 0) {
+    if (__builtin_expect(!!(((uint8_t)a1 & 0x40) != 0), 0)) {
         return 64;
     }
     if ((a1 >> 14) & 1) {
@@ -51,7 +51,7 @@ uint64_t sub_1437fef90(uint32_t a1)
     if ((a1 >> 17) & 1) {
         return 0x20000;
     }
-    if (((uint8_t)a1 & 8) != 0) {
+    if (__builtin_expect(!!(((uint8_t)a1 & 8) != 0), 1)) {
         return 8;
     }
     if (((uint8_t)a1 & 0x10) != 0) {

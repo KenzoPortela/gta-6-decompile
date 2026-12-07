@@ -23,7 +23,7 @@ void sub_144770860(void)
 
 int32_t sub_144770870(void)
 {
-    uint64_t v1;
+    int64_t v1;
 
     v1 = sub_144770890();
     *(uint64_u *)&g_149e47720 = 0;

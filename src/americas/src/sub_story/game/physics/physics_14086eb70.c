@@ -6,7 +6,7 @@
 
 void sub_14086eb70(struct s_14086eb70_0 *a1, struct class_1461da120 *a2)
 {
-    int32_t v1, v5, v6;
+    uint32_t v1, v5, v6;
     void *v2, *v7;
     uint64_t v3;
     struct s_14086eb70_32 *v4;
@@ -54,7 +54,7 @@ void sub_14086ec10(struct s_14086ec10_0 *a1, double a2, struct s_14086ec10_2 *a3
     uint64_t v1;
     double v2;
 
-    if (a3 == NULL || a3->f0x8_32 != a1->f0x38_32) {
+    if (__builtin_expect(!!(a3 == NULL || a3->f0x8_32 != a1->f0x38_32), 1)) {
         if (a1->f0x40_f64 > a1->f0x48_f64) {
             a1->f0x48_f64 = a2;
         }
@@ -62,7 +62,7 @@ void sub_14086ec10(struct s_14086ec10_0 *a1, double a2, struct s_14086ec10_2 *a3
         v1 = 88;
     } else {
         v2 = a1->f0x40_f64;
-        if (0.0 > v2 || a1->f0x48_f64 > v2) {
+        if (__builtin_expect(!!(0.0 > v2 || a1->f0x48_f64 > v2), 0)) {
             a1->f0x40_f64 = a2;
         }
         a1->f0x60_32 = a1->f0x60_32 + 1;

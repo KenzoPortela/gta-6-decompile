@@ -30,7 +30,7 @@ void *sub_140341430(struct s_140341430_0 *a1, uint8_t a2)
             v6 = (void *)v3->f0x0_64;
             if (v6 != NULL) {
                 v7 = v6 + (uint32_t)v2 * v3->f0x8_32;
-                if (((uint32_t)28 >> (*(uint32_u *)(v7 + 48) & 0x1f)) & 1) {
+                if (__builtin_expect(!!(((uint32_t)28 >> (*(uint32_u *)(v7 + 48) & 0x1f)) & 1), 1)) {
                     return v7;
                 }
             }

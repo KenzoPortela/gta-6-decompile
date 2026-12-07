@@ -25,7 +25,7 @@ uint64_t sub_141a7baf0(uint64_t a1, struct s_141a7baf0_1 *a2)
     v1 = a2->f0x20_32;
     v2 = a2->f0x10_64;
     v3 = sub_141a7bcc0(v1, v2 >> 63);
-    if ((uint8_t)v3 == 0) {
+    if (__builtin_expect(!!((uint8_t)v3 == 0), 1)) {
         return v3;
     }
     v4 = a2->f0x18_32;
@@ -35,7 +35,7 @@ uint64_t sub_141a7baf0(uint64_t a1, struct s_141a7baf0_1 *a2)
     v5 = *(ptr_u *)(a2->f0x8_64 + 56);
     v6 = v5 == NULL;
     v7 = *(uint32_u *)(v6 ? (uint64_t)&g_14671a1d0 : (uint64_t)v5 + 8);
-    if (v7 == 0xd29e0e2b) {
+    if (__builtin_expect(!!(v7 == 0xd29e0e2b), 0)) {
         sub_143328500(v2);
     } else if (v7 == 0x44ad684a && (int64_t)v2 >= 1) {
         sub_1433284e0(v2);
@@ -75,7 +75,7 @@ uint64_t sub_141a7baf0(uint64_t a1, struct s_141a7baf0_1 *a2)
 
 int32_t sub_141a7bcc0(int32_t a1, uint64_t a2)
 {
-    if (a1 > 393356871) {
+    if (__builtin_expect(!!(a1 > 393356871), 0)) {
         if (a1 == 393356872 || a1 == 1499046785 || a1 == 2015263281) {
             return 0;
         }

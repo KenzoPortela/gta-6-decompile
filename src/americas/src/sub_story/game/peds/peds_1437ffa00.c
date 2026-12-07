@@ -8,7 +8,7 @@ void sub_1437ffa00(struct s_1437ffa00_0 *a1, struct s_1437ffa00_1 *a2)
 {
     uint32_t v1;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v1 = a2->f0x10_32;
     } else {
         v1 = 0;

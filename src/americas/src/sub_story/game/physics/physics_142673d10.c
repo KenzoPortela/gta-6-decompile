@@ -11,10 +11,10 @@ void sub_142673d10(struct s_142673d10_0 *a1, uint128_t a2, uint128_t a3, uint128
     uint128_t v4, v5, v8, v9, v10, v11, v12, v13, v14, v26, v27, v28, v29, v38, v40, v41, v42, v43, v44,
         v45, v47, v50, v54, v55, v56, v57, v58, v59, v60, v61, v64;
     int32_t v6, v16, v17, v18, v20, v21, v22, v23, v35, v36, v37, v46, v51;
-    uint32_t v7, v25, v48, v52, v62;
+    int32_t v7, v25, v48, v52, v62;
     uint8_t v15, v32, v49, v63;
     uint64_t v30, v31, v53;
-    uint16_t v34;
+    int16_t v34;
 
     v1 = as_f32(a6);
     v2 = (void *)a7;
@@ -59,7 +59,7 @@ void sub_142673d10(struct s_142673d10_0 *a1, uint128_t a2, uint128_t a3, uint128
         v39 = v19 + *(int32_u *)(v33 + 4) + (uint32_t)v36;
         v40 = rcpps(v28);
         v41 = v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v28, v40, u128(0xbf800000bf800000, 0xbf800000bf800000))), v40, v40);
-        if (v7 <= (uint32_t)v30) {
+        if (__builtin_expect(!!(v7 <= (uint32_t)v30), 0)) {
             v42 = v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7));
             v43 = v_fmuladd32x4(v12, v29 & v_fmin_x86_32x4(v_fmax_x86_32x4(v_fmul32x4(v41, v_fadd32x4(v_shuffle32x4(v42, v42, 0, 2, 4, 6), v_shuffle32x4(v42, v42, 1, 3, 5, 7))), 0), u128(0x3f8000003f800000, 0x3f8000003f800000)), v9);
             v44 = v_shuffle32x4(v_fmul32x4(v43, v43), 0, 0, 1, 2, 7);
@@ -73,12 +73,12 @@ void sub_142673d10(struct s_142673d10_0 *a1, uint128_t a2, uint128_t a3, uint128
                 v31 = (v31 & 0xffffffffffffff00) | v49;
                 v50 = sub_144e78af0(v47, v48, v49);
                 if (as_f32((uint32_t)v50) > as_f32((uint32_t)sub_144e78af0(v47, v48, v32))) {
-                    *(uint32_u *)v2 = 0;
                     *(uint32_u *)v3 = 0;
+                    *(uint32_u *)v2 = 0;
                     v32 = v31;
                 }
-                v51 = v46 + 1;
                 v39 = v39 + 1;
+                v51 = v46 + 1;
                 v46 = v51;
             } while (v46 < v37);
         } else {
@@ -109,7 +109,7 @@ void sub_142673d10(struct s_142673d10_0 *a1, uint128_t a2, uint128_t a3, uint128
                     v32 = v31;
                 }
             continue_b9:
-                if ((int32_t)v53 < v37) {
+                if (__builtin_expect(!!((int32_t)v53 < v37), 1)) {
                     v53 = (uint32_t)(v53 + 1);
                     v39 = v39 + 1;
                 } else {

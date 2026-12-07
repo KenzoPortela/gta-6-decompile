@@ -151,7 +151,7 @@ int32_t sub_1455c30e0(struct s_1455c30e0_0 *a1, uint32_t a2)
         v2 = 63;
     }
     v5 = *(uint8_t *)((void *)a1 + v2);
-    if (v5 == 255) {
+    if (__builtin_expect(!!(v5 == 255), 0)) {
         v3 = 0;
         v4 = 127;
         return ((v3 | v4) << ((uint8_t)ctz32(v1) & 0x1f)) & v1;

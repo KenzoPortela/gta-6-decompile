@@ -9,19 +9,19 @@ void sub_145ef4040(struct s_145ef4040_0 *a1, struct s_145ef4040_1 *a2)
     uint128_t v3, v4, v5, v6, v7;
 
     v1 = a1->f0x50_32;
-    if ((v1 >> 20) & 1) {
+    if (__builtin_expect(!!((v1 >> 20) & 1), 0)) {
         *(uint128_t *)a2 = *(uint128_u *)a2 ^ u128(0x8000000080000000, 0x8000000080000000);
         v2 = a1->f0x50_32;
     } else {
         v2 = v1;
     }
-    if ((v2 >> 21) & 1) {
+    if (__builtin_expect(!!((v2 >> 21) & 1), 0)) {
         a2->f0x0_32 = a1->f0x60_32;
     }
-    if ((v2 >> 22) & 1) {
+    if (__builtin_expect(!!((v2 >> 22) & 1), 0)) {
         a2->f0x4_32 = a1->f0x64_32;
     }
-    if ((v2 >> 23) & 1) {
+    if (__builtin_expect(!!((v2 >> 23) & 1), 0)) {
         a2->f0x8_32 = a1->f0x68_32;
     }
     v3 = *(uint128_t *)a2;

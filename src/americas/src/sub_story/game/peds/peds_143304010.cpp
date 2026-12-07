@@ -47,7 +47,7 @@ int8_t class_1463f52f0::vf3(uint32_t a2)
     uint64_t v4;
 
     v1 = this->f0x28_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     v2 = (void *)this->f0x20_64;
@@ -220,7 +220,7 @@ uint64_t sub_143304480(struct s_143304480_0 *a1, uint32_t a2, uint32_t a3, uint6
         }
     }
     v8 = (struct s_143304480_32 *)sub_144f97130(40);
-    if (v8 == NULL) {
+    if (__builtin_expect(!!(v8 == NULL), 0)) {
         return (uint64_t)v8;
     }
     v16 = v_eq32x4(xmm7, xmm7);
@@ -236,13 +236,13 @@ uint64_t sub_143304480(struct s_143304480_0 *a1, uint32_t a2, uint32_t a3, uint6
     for (;;) {
         v18 = (struct s_143304480_32 *)a1->f0x8_64;
         v19 = (uint32_t)v17 == 0;
-        if (!v19) {
+        if (__builtin_expect(!!(!v19), 1)) {
             v20 = v17 - 1;
             v21 = v20 & a2;
             v22 = v21 << 4;
             v23 = ((char *)((void *)v18)) + v22;
             v24 = *(uint32_u *)v23;
-            if (v24 != a2) {
+            if (__builtin_expect(!!(v24 != a2), 0)) {
                 v25 = v24;
                 while (v25 != 0) {
                     v21 = (uint32_t)(((uint64_t)v23 - (uint64_t)v18 + 16) >> 4) & v20;

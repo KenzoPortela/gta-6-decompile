@@ -20,7 +20,7 @@ int8_t sub_143ccac60(void *a1, uint64_t a2)
         do {
             v4 = *(uint32_u *)(a1 + (v3 << 2) + 16);
             v5 = (uint64_t)v4 & 0x1ffff;
-            if (v5 == 0x1ffff) {
+            if (__builtin_expect(!!(v5 == 0x1ffff), 0)) {
                 v6 = 0;
             } else {
                 v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));

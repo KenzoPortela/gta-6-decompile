@@ -17,7 +17,7 @@ void sub_1453f8e30(struct class_146659830 *a1)
     *(uint64_u *)((void *)a1 + 24) = 0xffffffff;
     a1->f0x20_8 = 0;
     v2 = (uint64_t)a1->vt->vf4;
-    if (v2 != (uint64_t)class_146659830__vf4) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_146659830__vf4), 0)) {
         ((fn_t)v2)(a1, u128(0xffffffff, 0xffffffff00000000), class_146659830__vf4); return;
     }
     ((int32_t (*)(FD_ANYARGS))class_146659830__vf4)(a1, 160); return;
@@ -41,7 +41,7 @@ int32_t class_146659830__vf4(struct class_146659830 *self)
     self->f0xe0_32 = 0xffffff;
     v1 = self->f0xf8_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 != 0x1ffff) {
+    if (__builtin_expect(!!(v2 != 0x1ffff), 0)) {
         v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
         if (v3 == NULL) {
             v4 = v1;

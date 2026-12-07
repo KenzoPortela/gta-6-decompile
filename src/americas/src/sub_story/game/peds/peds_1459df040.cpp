@@ -225,7 +225,7 @@ void sub_1459df390(int32_t a1, void *a2, uint64_t a3, int32_t a4)
 
     if (a1 > a4) {
         v1 = ((struct s_14004cba0_33 *)(*(ptr_u *)(((char *)(a2)) + ((uint64_t)(uint32_t)a4 << 3))));
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             v2 = (struct s_144e98dd0_0 *)v1->f0x10_64;
             if (v2 != NULL) {
                 v3 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499aaa68));
@@ -679,7 +679,7 @@ uint64_t class_1465a7c60::vf1()
 
     sub_141a41fb0(((struct class_1461fd800 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 2000))), this);
     v1 = ((uint64_t)(sub_144f3a1d0(*(uint32_u *)(this->f0x8_64 + 156))));
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         return sub_14082f130(((struct class_1461fd800 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1840))), ((void *)(v1)));
     }
     return v1;
@@ -725,7 +725,7 @@ void sub_1459dfc80(struct s_1459dfc80_0 *a1)
     struct s_1456a2190_0 *v3;
 
     v1 = (struct s_1459dfc80_32 *)a1->f0x18_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         sub_1459dfcd0(((struct s_1459dfcd0_0 *)(a1))); return;
     }
     v2 = (void *)v1->f0x8_64;
@@ -753,11 +753,11 @@ void sub_1459dfcd0(struct s_1459dfcd0_0 *a1)
         v2 = ((uint64_t)(sub_144d9f7c0(v1->f0x9c_32)));
     }
     v3 = (void *)a1->f0x0_64;
-    if (a1->f0x8_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x8_16 != 0), 0)) {
         v4 = (void *)(v2 + 8144);
         for (;;) {
             v5 = ((struct s_140001e10_34 *)(*(ptr_u *)(((char *)(v3)) + 8)));
-            if (v5 != NULL) {
+            if (__builtin_expect(!!(v5 != NULL), 0)) {
                 sub_14583e820(v5);
                 ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 64);
             }
@@ -964,7 +964,7 @@ uint64_t class_1465a74d0::sub_1459e00a0()
             *(v256_u *)v4 = v256(0, 0, 0, 0);
         }
         this->f0x1688_64 = 32;
-        if (v3 != 0 && v1 != 0) {
+        if (__builtin_expect(!!(v3 != 0 && v1 != 0), 0)) {
             v5 = ((char *)(v2)) + ((uint64_t)v1 << 2);
             v6 = v2;
             do {
@@ -984,7 +984,7 @@ uint64_t class_1465a74d0::sub_1459e00a0()
                 v6 = ((char *)(v6)) + 4;
             } while (v6 != v5);
         }
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             sub_144d9c130(((uint64_t)(v2)));
         }
     }

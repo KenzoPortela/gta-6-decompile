@@ -18,7 +18,7 @@ void sub_14399f860(struct s_14399f860_0 *a1, float a2)
     struct s_14399f860_32 *v3;
     struct s_14399f860_33 *v4;
     struct s_14399f860_34 *v5;
-    uint32_t v8, v10;
+    int32_t v8, v10;
     float v9, v13;
     uint128_t v11, v12;
     uint8_t local_a0[12];
@@ -65,8 +65,8 @@ __regs_t sub_14399f9b0(uint64_t a1, struct s_14399f9b0_1 *a2)
     v2 = *(int32_u *)(g_1467597a0 + (v1 << 2)) + (uint64_t)g_1467597a0;
     switch (v1) {
     case 0:
-        a2->f0x8_32 = *(uint32_u *)&g_1490986b0;
         v3 = *(uint64_u *)&g_1490986a8;
+        a2->f0x8_32 = *(uint32_u *)&g_1490986b0;
         break;
     case 1: case 2:
         a2->f0x8_32 = *(uint32_u *)&g_1490986a4;
@@ -132,7 +132,7 @@ __regs_t sub_14399fa10(uint64_t a1, void *a2)
 
 float sub_14399fa90(uint32_t a1)
 {
-    if (a1 > 4) {
+    if (__builtin_expect(!!(a1 > 4), 0)) {
         return 0.0f;
     }
     switch ((uint64_t)a1) {
@@ -208,8 +208,8 @@ void sub_14399fad0(struct s_14399fad0_0 *a1, float a2)
                 a1->f0x50_f32 = f32_fma(v22, a2, f32_fma(v16, v24, v25 * v15)) * v26;
                 a1->f0x54_f32 = f32_fma(v23, v15 - v16, v22) * v26;
             } else {
-                a1->f0x50_f32 = v15;
                 a1->f0x54_32 = 0;
+                a1->f0x50_f32 = v15;
             }
         } else {
             a1->f0x50_f32 = v15;

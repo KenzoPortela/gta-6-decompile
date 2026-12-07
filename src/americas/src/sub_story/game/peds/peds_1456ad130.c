@@ -5,7 +5,7 @@
 
 void sub_1456ad130(struct s_1441d2560_0 *a1, uint32_t a2, void *a3)
 {
-    uint32_t v1;
+    int32_t v1;
     uint32_t local_24;
 
     local_24 = 0;
@@ -47,7 +47,7 @@ uint64_t sub_1456ad1e0(uint32_t a1, void *a2)
     uint32_t v1, v2;
 
     v1 = *(uint32_u *)a2;
-    if (v1 > 7) {
+    if (__builtin_expect(!!(v1 > 7), 0)) {
         return 0;
     }
     v2 = a1 >> ((uint8_t)(v1 << 2) & 0x1f);

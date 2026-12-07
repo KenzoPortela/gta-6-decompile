@@ -15,7 +15,7 @@ void sub_140c16c60(struct s_140c16c60_0 *a1)
     uint16_t v6, v21, v30;
     void *v7, *v10, *v11, *v13, *v15, *v17, *v19, *v22, *v25, *v31, *v34;
 
-    if ((a1->f0x2_8 & 1) == 0) {
+    if (__builtin_expect(!!((a1->f0x2_8 & 1) == 0), 0)) {
         v1 = (struct s_1447f74e0_0 *)a1->f0x100_64;
         if (v1 != NULL) {
             sub_1447f74e0(v1);
@@ -225,7 +225,7 @@ void sub_140c16c60(struct s_140c16c60_0 *a1)
 
 void sub_140c17080(uint64_t a1, uint32_t a2)
 {
-    if (a2 == 0 || a1 == 0) {
+    if (__builtin_expect(!!(a2 == 0 || a1 == 0), 0)) {
         return;
     }
     sub_144d9c130(a1); return;

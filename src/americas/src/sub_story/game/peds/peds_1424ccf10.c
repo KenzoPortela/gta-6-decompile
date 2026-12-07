@@ -21,8 +21,8 @@ void sub_1424ccf10(struct s_1424ccf10_0 *a1)
     bool v14;
 
     v1 = a1->f0x0_32;
-    v2 = (void *)a1->f0x8_64;
     v3 = v1 << 4;
+    v2 = (void *)a1->f0x8_64;
     if (v3 != 0) {
         v4 = 0;
         for (;;) {
@@ -46,11 +46,11 @@ void sub_1424ccf10(struct s_1424ccf10_0 *a1)
         v8 = v7->f0x0_32;
         v9 = sub_144dc06c0(v7->f0x4_32);
         v10 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)v8 << 4);
-        if (*(uint16_u *)(v10 + 8) == (uint16_t)(v8 >> 16) && *(uint64_u *)v10 != 0 && v7->f0x2a_16 != 0 && (uint32_t)v9 <= v7->f0x8_32) {
+        if (__builtin_expect(!!(*(uint16_u *)(v10 + 8) == (uint16_t)(v8 >> 16) && *(uint64_u *)v10 != 0 && v7->f0x2a_16 != 0 && (uint32_t)v9 <= v7->f0x8_32), 0)) {
             if ((uint8_t)sub_1424cd0f0(v8) == 0) goto L_b14;
         }
         sub_144fe1540(*(uint64_u *)&g_14a95dee0 + 0x20ba0, v7->f0x28_32);
-        if (v4 != v3) {
+        if (__builtin_expect(!!(v4 != v3), 0)) {
             v11 = v4;
             for (;;) {
                 if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)((uint32_t)v11 >> 4) * 720 + ((uint32_t)v11 & 0xf)))) break;
@@ -66,7 +66,7 @@ void sub_1424ccf10(struct s_1424ccf10_0 *a1)
         }
         sub_1424cd170(a1, v11);
     L_b14:
-        if (v4 != v3) {
+        if (__builtin_expect(!!(v4 != v3), 0)) {
             v13 = v4 + 1;
             for (;;) {
                 v14 = v13 == v3;
@@ -132,7 +132,7 @@ void sub_1424cd170(struct s_1424cd170_0 *a1, uint32_t a2)
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0));
         v10 = v9 == 0 ? 16 : ctz32(v9);
-        if (v1 != v2) {
+        if (__builtin_expect(!!(v1 != v2), 1)) {
             if (v10 == 0) break;
             v11 = a1->f0x0_32;
             v12 = v11 + 0x1ffffff;
@@ -177,7 +177,7 @@ void sub_1424cd170(struct s_1424cd170_0 *a1, uint32_t a2)
             v3 = v14;
         }
     L_b12:
-        if ((uint32_t)v16 != 16) {
+        if (__builtin_expect(!!((uint32_t)v16 != 16), 1)) {
             v5 = (void *)a1->f0x8_64;
             break;
         }

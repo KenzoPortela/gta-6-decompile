@@ -92,7 +92,7 @@ void sub_141923ac0(struct s_141923ac0_0 *a1)
     sub_141923e80(local_60);
     v13 = *(ptr_u *)&local_60[24];
     v14 = *(uint32_u *)&local_60[16];
-    if (v14 != 0) {
+    if (__builtin_expect(!!(v14 != 0), 0)) {
         v15 = (uint64_t)v14 * 272;
         v16 = 0;
         do {
@@ -165,12 +165,12 @@ void sub_141923ac0(struct s_141923ac0_0 *a1)
         v13 = *(ptr_u *)&local_60[24];
     }
     *(uint32_u *)&local_60[20] = 0;
-    if (v13 != NULL) {
+    if (__builtin_expect(!!(v13 != NULL), 0)) {
         sub_144d9c130(v13);
     }
     *(uint32_u *)&local_60[16] = 0;
     *(uint64_u *)&local_60[24] = 0;
-    if (*(uint16_u *)&local_60[10] != 0) {
+    if (__builtin_expect(!!(*(uint16_u *)&local_60[10] != 0), 0)) {
         v33 = *(uint64_u *)local_60;
         if (v33 != 0) {
             sub_144d9c130(v33);

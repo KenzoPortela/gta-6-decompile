@@ -35,7 +35,7 @@ int8_t class_14662c5d0::vf29()
     ((void (*)(FD_ANYARGS))sub_144fb4270)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))), 4,   &v4);
     v5 = sub_144ec3460(((struct s_1400016d0_33 *)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))))), 5);
     v6 = f32_unordered(as_f32((uint32_t)v4), 0.0f);
-    if (f32_lessgreater(as_f32((uint32_t)v4), 0.0f) || v6) {
+    if (__builtin_expect(!!(f32_lessgreater(as_f32((uint32_t)v4), 0.0f) || v6), 0)) {
         v7 = as_f32((uint32_t)v4);
     } else {
         v8 = *(uint32_u *)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
@@ -91,7 +91,7 @@ int32_t sub_145988c70(void *a1)
     uint32_t v1;
     struct s_145988c70_32 *v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = (struct s_145988c70_32 *)VCALL(a1, 20)(a1, 0);

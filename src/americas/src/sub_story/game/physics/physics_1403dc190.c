@@ -9,7 +9,7 @@ int32_t sub_1403dc190(uint32_t a1, void *a2, uint32_t a3)
     uint64_t v2;
     int32_t v3;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return 0xffffffff;
     }
     v1 = a2;

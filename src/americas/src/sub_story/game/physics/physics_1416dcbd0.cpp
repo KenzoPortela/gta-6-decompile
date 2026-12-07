@@ -40,17 +40,17 @@ int8_t sub_1416dcbd0(struct class_14669d2f0 *a1, struct s_1416dcbd0_1 *a2, uint3
     if (!((a1->f0x1d0_32 >> (a3 & 0x1f)) & 1)) {
         return 0;
     }
-    if ((uint8_t)sub_1416dcda0(((struct class_146696f80 *)(*(uint64_u *)(a2->f0x3b30_64 + 8)))) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1416dcda0(((struct class_146696f80 *)(*(uint64_u *)(a2->f0x3b30_64 + 8)))) != 0), 0)) {
         return 0;
     }
-    if (v1->f0x161_8 == 1) {
+    if (__builtin_expect(!!(v1->f0x161_8 == 1), 0)) {
         if ((*(uint32_u *)(((char *)((void *)a1)) + 192 + ((~a3 & 1) << 7) + 88) & 0xfffffffe) == 2) {
             return 0;
         }
     }
     v6 = sub_1416dcdc0(a1);
     v7 = a1->f0x48_f32;
-    if (as_f32((uint32_t)v6) >= 0.0f) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v6) >= 0.0f), 0)) {
         if (as_f32((uint32_t)v6) + v1->f0x128_f32 >= v7) {
             return 0;
         }
@@ -60,7 +60,7 @@ int8_t sub_1416dcbd0(struct class_14669d2f0 *a1, struct s_1416dcbd0_1 *a2, uint3
         return 0;
     }
     v9 = a3 + 6;
-    if (v1->f0x157_8 == 1) {
+    if (__builtin_expect(!!(v1->f0x157_8 == 1), 0)) {
         v10 = (struct s_1416dce00_1 *)sub_1415fd060(((struct s_14036ec40_0 *)(a1)), v9, 0);
     } else {
         v10 = (struct s_1416dce00_1 *)sub_1411ace20(((struct s_14036ec40_0 *)(a1)), v9);
@@ -103,7 +103,7 @@ int32_t sub_1416dce00(struct s_1416dce00_0 *a1, struct s_1416dce00_1 *a2, float 
 
     v1 = as_f32(a6);
     v2 = as_f32(a5);
-    if (a1->f0x58_32 != 3) {
+    if (__builtin_expect(!!(a1->f0x58_32 != 3), 1)) {
         return 0;
     }
     v3 = (rsi & 0xffffffffffffff00) | 1;
@@ -134,10 +134,10 @@ int8_t sub_1416dce90(struct s_1416dce90_0 *a1, struct s_1416dce90_1 *a2, float a
     uint8_t local_d8[48];
     uint8_t local_98[64];
 
-    if (a1->f0x58_32 != 1) {
+    if (__builtin_expect(!!(a1->f0x58_32 != 1), 1)) {
         return 0;
     }
-    if (a4 >= 0.0f && a3 - a1->f0x5c_f32 > a4) {
+    if (__builtin_expect(!!(a4 >= 0.0f && a3 - a1->f0x5c_f32 > a4), 0)) {
         return 1;
     }
     v1 = as_f32(a5);

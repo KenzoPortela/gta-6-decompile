@@ -8,7 +8,7 @@ void sub_142d3d700(uint32_t a1, void *a2, uint8_t a3)
     uint128_t v3, v4, v5, v6;
 
     if (a1 <= 14) {
-        if (((uint32_t)0x7718 >> (a1 & 0x1f)) & 1) {
+        if (__builtin_expect(!!(((uint32_t)0x7718 >> (a1 & 0x1f)) & 1), 0)) {
             if (a3 == 0) {
                 v1 = *(v256_u *)&g_14a94f7d0;
                 v2 = *(v256_u *)&g_14a94f7b0;
@@ -26,7 +26,7 @@ void sub_142d3d700(uint32_t a1, void *a2, uint8_t a3)
             v6 = extract128_256(v8, 128);
             goto L_b5;
         }
-        if (a1 == 2) {
+        if (__builtin_expect(!!(a1 == 2), 0)) {
             if (a3 == 0) {
                 v9 = *(v256_u *)&g_14a94f790;
                 v10 = *(v256_u *)&g_14a94f770;

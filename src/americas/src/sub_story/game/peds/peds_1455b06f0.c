@@ -20,7 +20,7 @@ uint64_t sub_1455b06f0(struct class_1462e68f0 *a1)
 
     v1 = a1->f0x30_8;
     v2 = (uint32_t)v1 & 0x1f;
-    if (!(lshr32(4118, (uint32_t)v2) & 1)) {
+    if (__builtin_expect(!!(!(lshr32(4118, (uint32_t)v2) & 1)), 0)) {
         return 4118;
     }
     v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3));
@@ -33,7 +33,7 @@ uint64_t sub_1455b06f0(struct class_1462e68f0 *a1)
             return (uint64_t)v4;
         }
     } else if (v2 != 4) {
-        if (v2 != 1) {
+        if (__builtin_expect(!!(v2 != 1), 0)) {
             if (v2 == 2) {
                 v8 = rol32(0xfffffffe, (uint8_t)(uint64_t)v4 & 0x1f);
                 v9 = (uint64_t)(v5 >> 5) << 2;

@@ -10,7 +10,7 @@ uint128_t class_146722bb0::vf23(void *a2)
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24;
 
-    if ((self->f0x1d2_8 & 1) != 0) {
+    if (__builtin_expect(!!((self->f0x1d2_8 & 1) != 0), 1)) {
         v1 = self->f0x50_32;
         v2 = self->f0x54_32;
         v3 = self->f0x58_32;

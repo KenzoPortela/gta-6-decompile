@@ -8,7 +8,7 @@ int32_t class_14651ca30::vf3(void *a2)
 {
     struct s_145ef5000_32 *v1;
     void *v2;
-    int16_t v3, v4;
+    uint16_t v3, v4;
     uint64_t v5, v7;
     uint32_t v6;
 

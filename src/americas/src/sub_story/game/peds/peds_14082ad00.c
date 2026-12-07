@@ -10,7 +10,7 @@ void sub_14082ad00(struct s_14082ad00_0 *a1, struct s_14082ad00_1 *a2)
     struct s_14082ad00_32 *v2;
 
     v1 = a1->f0x180_64;
-    if ((v1 >> 26) & 1) {
+    if (__builtin_expect(!!((v1 >> 26) & 1), 0)) {
         v2 = *(ptr_u *)(a1->f0x188_64 + ((uint64_t)popcnt32(v1 & 0x3ffffff) << 3));
         if (v2 != NULL && (v2->f0x4c_8 & 1) != 0) {
             v3 = v2->f0x20_16;

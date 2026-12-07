@@ -22,11 +22,11 @@ void sub_1430a53d0(struct s_1430a53d0_0 *a1, struct s_1430a53d0_1 *a2)
     uint64_t v3, v4, v6, v8;
     uint64_t local_48;
 
-    if (a2->f0x4_32 != 0) {
+    if (__builtin_expect(!!(a2->f0x4_32 != 0), 0)) {
         sub_140c30e50(a2);
     }
     v1 = a1->f0x8_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)a1->f0x0_64;
@@ -106,7 +106,7 @@ void sub_1430a5570(void *a1, void *a2, uint64_t a3, uint64_t a4)
     if (a1 == NULL) {
         return;
     }
-    if (*(uint64_u *)a2 != 0) {
+    if (__builtin_expect(!!(*(uint64_u *)a2 != 0), 0)) {
         sub_140c31030(a2);
     }
     sub_140004b40(((struct s_140004b40_0 *)(&g_1480122e8)));

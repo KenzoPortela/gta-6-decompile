@@ -21,7 +21,7 @@ int8_t class_146643e50::vf4()
 
 int32_t sub_145ab1bf0(struct s_145ab1bf0_0 *a1)
 {
-    if (a1 == NULL || (a1->f0x34_8 & 1) == 0) {
+    if (__builtin_expect(!!(a1 == NULL || (a1->f0x34_8 & 1) == 0), 0)) {
         return 0;
     }
     return sub_14014c9d0(((void *)(a1->f0x18_64)));

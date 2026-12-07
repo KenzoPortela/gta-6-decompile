@@ -18,7 +18,7 @@ uint64_t sub_144f656d0(struct s_144f656d0_0 *a1)
         return (uint64_t)v1;
     }
     v1 = (struct s_144f656d0_32 *)sub_144f65750(v1->f0x3a4_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return (uint64_t)v1;
     }
     v2 = *(uint32_u *)((void *)v1 + 4);
@@ -45,7 +45,7 @@ void *sub_144f65750(uint32_t a1)
     struct s_144f65750_32 *v2;
 
     v1 = *(uint32_u *)&g_14ab7f520;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return NULL;
     }
     v2 = *(ptr_u *)(*(uint64_u *)&g_14ab7f518 + ((uint64_t)(a1 % v1) << 3));

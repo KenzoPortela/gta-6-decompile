@@ -10,7 +10,7 @@ void sub_144f65500(struct s_144f65500_0 *a1, void *a2, int32_t a3, uint16_t a4)
 
     a1->f0x0_64 = (uint64_t)a2;
     v1 = a3 < 65534 ? a3 : 65534;
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = ~(v1 >> 31) & v1;

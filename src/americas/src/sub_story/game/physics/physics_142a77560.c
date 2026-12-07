@@ -17,7 +17,7 @@ void sub_142a77560(struct s_142a77560_0 *a1, struct s_142a77560_1 *a2)
 
     v1 = atomic_cas64((uint64_t)&a2->f0x20_64, (uint64_t)&a1->f0x138_64, 0);
     v2 = (uint64_t)&a1->f0x138_64 == v1;
-    if ((uint64_t)&a1->f0x138_64 != (v2 ? (uint64_t)&a1->f0x138_64 : v1)) {
+    if (__builtin_expect(!!((uint64_t)&a1->f0x138_64 != (v2 ? (uint64_t)&a1->f0x138_64 : v1)), 1)) {
         return;
     }
     v3 = (struct s_142a77560_32 *)a1->f0x150_64;

@@ -52,7 +52,7 @@ void sub_1450e9100(void *a1, float a2, uint32_t a3, float a4, uint32_t a5, uint6
     v19 = v16 + (uint64_t)g_149f3623c;
     *(uint64_u *)v19 = 0;
     v20 = v_shuffle32x4(v_shuffle32x4((uint128_t)as_u32(v8), (uint128_t)as_u32(v9), 0, 4, 2, 3), 0x42b40000, 0, 1, 4, 4);
-    if ((v_fcmp_olt32x4(v20, insert128(0, (uint64_t)v20, 64, 64)) & u128(0x8000000080000000, 0x8000000080000000)) != 0 || !(a2 > 0.01f)) {
+    if (__builtin_expect(!!((v_fcmp_olt32x4(v20, insert128(0, (uint64_t)v20, 64, 64)) & u128(0x8000000080000000, 0x8000000080000000)) != 0 || !(a2 > 0.01f)), 0)) {
         if ((uint32_t)v15 == v11) {
             return;
         }

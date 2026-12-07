@@ -35,7 +35,7 @@ void sub_141b23cb0(void)
     void *v3;
 
     v1 = *(uint32_u *)&g_14a02e374;
-    if (v1 <= 31) {
+    if (__builtin_expect(!!(v1 <= 31), 1)) {
         v2 = ((uint64_t)v1 << 6) + ((uint64_t)v1 << 8);
         for (;;) {
             ((struct class_1466ccae0 *)((struct class_1466ccae0 *)(v2 + (uint64_t)&g_14a02e380)))->ctor();
@@ -78,7 +78,7 @@ void sub_141b23da0(uint32_t a1)
     uint64_t v2, v3, v4, v5;
 
     v1 = *(uint32_u *)&g_14a183354;
-    if (v1 < a1) {
+    if (__builtin_expect(!!(v1 < a1), 1)) {
         v2 = (uint64_t)a1 << 6;
         v3 = (uint64_t)v1 << 6;
         for (;;) {

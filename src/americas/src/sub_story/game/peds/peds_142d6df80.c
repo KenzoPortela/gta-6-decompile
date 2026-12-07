@@ -33,28 +33,28 @@ int8_t sub_142d6e010(uint64_t a1, uint8_t a2, uint64_t a3)
     uint64_t rax;
     uint32_t v1, v2, v3, v4;
 
-    if ((a2 & 1) != 0) {
+    if (__builtin_expect(!!((a2 & 1) != 0), 0)) {
         v1 = (uint32_t)a1 ^ (uint32_t)a3;
         if (((uint8_t)v1 & 1) != 0) {
             return 0;
         }
         rax = v1;
     }
-    if ((a2 & 2) != 0) {
+    if (__builtin_expect(!!((a2 & 2) != 0), 0)) {
         v2 = (uint32_t)a1 ^ (uint32_t)a3;
         if (((uint8_t)v2 & 2) != 0) {
             return 0;
         }
         rax = v2;
     }
-    if ((a2 & 4) != 0) {
+    if (__builtin_expect(!!((a2 & 4) != 0), 0)) {
         v3 = (uint32_t)a1 ^ (uint32_t)a3;
         if (((uint8_t)v3 & 4) != 0) {
             return 0;
         }
         rax = v3;
     }
-    if ((a2 & 8) != 0) {
+    if (__builtin_expect(!!((a2 & 8) != 0), 0)) {
         v4 = (uint32_t)a1 ^ (uint32_t)a3;
         if (((uint8_t)v4 & 8) != 0) {
             return 0;

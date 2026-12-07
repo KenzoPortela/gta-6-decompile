@@ -26,7 +26,7 @@ void sub_1457bc870(struct s_1457bc870_0 *a1, uint128_t a2)
 
     __unknown("unlifted vcvtph2ps",   a1->f0xe0_32,   &v1);
     v2 = as_f32((uint32_t)a2) - as_f32((uint32_t)v1);
-    if (!(1e-6f >= f32_max_x86(as_f32((uint32_t)(insert128(a2, as_u32(v2), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000))), v2))) {
+    if (__builtin_expect(!!(!(1e-6f >= f32_max_x86(as_f32((uint32_t)(insert128(a2, as_u32(v2), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000))), v2))), 0)) {
         __unknown("unlifted vcvtph2ps",   a1->f0xe2_16,   &v3);
         if (as_f32((uint32_t)a2) > as_f32((uint32_t)v3)) {
             sub_1457bc810(a1, a2);

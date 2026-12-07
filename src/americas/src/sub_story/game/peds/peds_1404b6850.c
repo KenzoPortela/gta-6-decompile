@@ -4,7 +4,7 @@
 
 void sub_1404b6850(struct s_1404b6850_0 *a1)
 {
-    uint8_t v1;
+    int8_t v1;
     uint64_t local_8;
 
     v1 = a1->f0x15f0_8;

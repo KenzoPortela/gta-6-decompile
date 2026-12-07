@@ -12,12 +12,12 @@ int8_t sub_145408c10(uint32_t a1, void *a2, uint16_t a3, uint32_t a4, uint64_t a
     bool v12;
 
     v1 = (void *)a5;
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v2 = 0;
     } else {
-        v3 = (uint32_t)1 << ((uint8_t)a3 & 0x1f);
         v4 = (uint32_t)a3 >> 5;
-        if (a4 != 0) {
+        v3 = (uint32_t)1 << ((uint8_t)a3 & 0x1f);
+        if (__builtin_expect(!!(a4 != 0), 1)) {
             v5 = a2 + ((uint64_t)a1 << 1);
             v6 = a4;
             v7 = (v6 << 5) + (v6 << 7);

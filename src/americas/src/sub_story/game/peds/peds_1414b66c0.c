@@ -9,7 +9,7 @@ int8_t sub_1414b66c0(uint8_t a1, struct s_1414b66c0_1 *a2)
     uint8_t v1;
     uint32_t local_c;
 
-    if (((uint32_t)28 >> ((uint32_t)a1 & 0x1f)) & 1) {
+    if (__builtin_expect(!!(((uint32_t)28 >> ((uint32_t)a1 & 0x1f)) & 1), 1)) {
         local_c = 0;
         ((void (*)(FD_ANYARGS))sub_1414b6700)(*(uint64_u *)(a2->f0x8_64 + 32), &local_c, 28);
         v1 = local_c != 0;
@@ -26,7 +26,7 @@ void sub_1414b6700(struct s_1414b6700_0 *a1, void *a2)
     uint64_t v3, v4, v7;
     uint32_t v5, v8;
 
-    if (a1->f0x10_8 != 6) {
+    if (__builtin_expect(!!(a1->f0x10_8 != 6), 0)) {
         *(uint32_u *)a2 = *(uint32_u *)a2 + 1;
     } else {
         v1 = a1->f0x9a_16;

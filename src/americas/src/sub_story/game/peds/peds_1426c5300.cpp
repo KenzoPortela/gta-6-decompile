@@ -7,7 +7,7 @@ float class_14626f1a0::vf120()
 {
     uint32_t v1;
 
-    if (this->f0x135_8 != 0) {
+    if (__builtin_expect(!!(this->f0x135_8 != 0), 0)) {
         return 2.0f;
     }
     v1 = this->f0x130_32 - 2;

@@ -18,8 +18,8 @@ int32_t class_146476060::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v2 = (struct s_140ad0050_33 *)sub_1450bd950(v1->f0x9c_32);
-    if (v2 != NULL) {
-        if (this->f0x10_8 != 1) {
+    if (__builtin_expect(!!(v2 != NULL), 1)) {
+        if (__builtin_expect(!!(this->f0x10_8 != 1), 0)) {
             return sub_1439ab9a0(((void *)(v2->f0x2148_64)), this->f0x14_32);
         }
         return sub_140ad00b0(((struct s_1400ca9a0_35 *)(v2->f0x2148_64)));
@@ -29,7 +29,7 @@ int32_t class_146476060::vf4(struct s_14004dc20_0 *a2)
 
 int8_t sub_140ad00b0(struct s_140ad00b0_0 *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         return *(uint32_u *)&g_14abbef40 <= a1->f0x28_32;
     }
     return 0;

@@ -11,7 +11,7 @@ void *sub_14526cbc0(void *a1)
 
     v1 = *(uint64_u *)(*(uint64_u *)a1 + 8);
     v2 = (v1 == (uint64_t)sub_140493a20) | (v1 == (uint64_t)sub_145a54f10);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = ((fn_t)v1)(a1, v1, v2);
         if ((uint32_t)v3 > 9) {
             v4 = 0;

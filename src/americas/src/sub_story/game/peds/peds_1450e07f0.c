@@ -13,7 +13,7 @@ int32_t sub_1450e07f0(struct s_1450e07f0_0 *a1)
     uint64_t v4, v5;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
-    if (a1->f0x5c_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x5c_32 != 0), 0)) {
         return v1;
     }
     v2 = (struct s_1450e07f0_32 *)a1->f0xe0_64;
@@ -26,7 +26,7 @@ int32_t sub_1450e07f0(struct s_1450e07f0_0 *a1)
     }
     v4 = *(uint64_u *)(v2->f0x0_64 + 280);
     if (v4 != (uint64_t)class_1464801c0__vf35) {
-        if (v4 != (uint64_t)sub_1450e07f0) {
+        if (__builtin_expect(!!(v4 != (uint64_t)sub_1450e07f0), 0)) {
             v5 = ((fn_t)v4)(v2, sub_1450e07f0);
         } else {
             v5 = sub_1450e07f0(v2);

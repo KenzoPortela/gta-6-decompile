@@ -18,7 +18,7 @@ void sub_1439a9210(void *a1)
     v3 = (*(uint64_u *)a1 - v1->f0x0_64) / v1->f0x8_32;
     v4 = v2->f0x8a0_64 + ((uint64_t)((v3 >> 5) & 0x7ff) << 2);
     v5 = v3 & 0x1f;
-    if (lshr32(*(uint32_u *)v4, v5) & 1) {
+    if (__builtin_expect(!!(lshr32(*(uint32_u *)v4, v5) & 1), 0)) {
         v6 = *(uint32_u *)v4;
         *(uint32_u *)v4 = v6 & ~shl32(1, v5);
         if (lshr32(v6, v5) & 1) {

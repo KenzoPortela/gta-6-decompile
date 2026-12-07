@@ -6,7 +6,7 @@
 
 void sub_142069d50(struct s_142069d50_0 *a1)
 {
-    if (a1->f0x34_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x34_8 == 1), 0)) {
         a1->f0x34_8 = 0;
         return;
     }

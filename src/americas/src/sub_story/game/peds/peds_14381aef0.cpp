@@ -36,7 +36,7 @@ struct class_146511ec0 *class_146511ec0::ctor(struct s_14006d010_1 *a2)
     self->f0xd8_32 = (uint32_t)sub_144ec2d90(*(uint32_u *)local_28, *(uint32_u *)&local_28[4]);
     sub_144ec2da0(a2, ((struct s_140005030_32 *)(local_28)), 0xcf46bc1a00000000);
     self->f0xdc_32 = (uint32_t)sub_144ec2d90(*(uint32_u *)local_28, *(uint32_u *)&local_28[4]);
-    if (*(int32_u *)&g_148fe6a48 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_148fe6a48 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_148fe6a48);
         if (*(uint32_u *)&g_148fe6a48 == -1) {
             ((struct class_14638be60 *)((struct class_14638be60 *)&g_148fe69c0))->ctor();

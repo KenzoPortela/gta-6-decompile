@@ -19,25 +19,25 @@ int32_t sub_1455b6100(void *a1, void *a2, uint64_t a3, struct s_1455b6100_3 *a4,
     v2 = a5;
     v3 = a6;
     v4 = a4->f0x11_8;
-    if (v4 == 255) {
+    if (__builtin_expect(!!(v4 == 255), 0)) {
         v5 = NULL;
     } else {
         v5 = *(ptr_u *)(a4->f0x8_64 + (uint64_t)v4 * 40 + 8);
     }
     v6 = a4->f0x12_8;
-    if (v6 == 255) {
+    if (__builtin_expect(!!(v6 == 255), 0)) {
         v7 = NULL;
     } else {
         v7 = *(ptr_u *)(a4->f0x8_64 + (uint64_t)v6 * 40 + 8);
     }
     v8 = a4->f0x13_8;
-    if (v8 == 255) {
+    if (__builtin_expect(!!(v8 == 255), 0)) {
         v9 = NULL;
     } else {
         v9 = *(ptr_u *)(a4->f0x8_64 + (uint64_t)v8 * 40 + 8);
     }
     v10 = a4->f0x14_8;
-    if (v10 == 255) {
+    if (__builtin_expect(!!(v10 == 255), 0)) {
         v11 = NULL;
     } else {
         v11 = *(ptr_u *)(a4->f0x8_64 + (uint64_t)v10 * 40 + 8);

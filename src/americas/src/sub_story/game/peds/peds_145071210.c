@@ -34,9 +34,9 @@ int32_t sub_145071260(struct s_145071260_0 *a1)
     }
     v2 = a1->f0x9c_32;
     v1 = (struct s_145071260_32 *)sub_144fbbe70(v2);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1 = (struct s_145071260_32 *)v1->f0x40_64;
-        if ((v1->f0x24_8 & 0x10) != 0) {
+        if (__builtin_expect(!!((v1->f0x24_8 & 0x10) != 0), 0)) {
             return ((uint64_t)v1 & 0xffffffffffffff00) | 1;
         }
     }

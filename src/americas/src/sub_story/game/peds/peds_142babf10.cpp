@@ -105,7 +105,7 @@ uint64_t sub_142bac010(uint64_t a1, uint64_t a2)
 
 uint64_t sub_142bac020(uint64_t a1, void *a2, uint32_t a3, uint32_t a4)
 {
-    uint32_t v1, v3, v6, v8, v9, v12, v14, v15, v16, v19, v20, v21;
+    int32_t v1, v3, v6, v8, v9, v12, v14, v15, v16, v19, v20, v21;
     uint64_t v2, v4, v5, v17, v18;
     uint128_t v7, v11;
     void *v10, *v13;
@@ -143,7 +143,7 @@ uint64_t sub_142bac020(uint64_t a1, void *a2, uint32_t a3, uint32_t a4)
                         return v18;
                     }
                     v19 = (uint32_t)a1 << 4;
-                    if (v16 == v19) {
+                    if (__builtin_expect(!!(v16 == v19), 1)) {
                         v1 = v16;
                         v17 = (uint64_t)(v1 >> 4) * 272 + (uint8_t)(v1 << 4);
                         if (v17 != (uint64_t)((uint32_t)a1 & 0xfffffff) * 272) {
@@ -201,7 +201,7 @@ uint64_t sub_142bac170(uint32_t a1, uint32_t a2, uint32_t a3)
     uint64_t v1;
     uint8_t local_18[5];
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         return 0;
     }
     if (((a3 == 0) | (a2 == 0)) != 0) {
@@ -338,7 +338,7 @@ void *sub_142bac300(uint32_t a1)
         v7 = v6 & 0x3fffff;
         if (v7 != 0x3fffff) {
             v8 = ((*(uint32_u *)&g_1480046e4 & 0x3f) << 22) | v7;
-            if ((uint8_t)sub_145cf1740(v8) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_145cf1740(v8) != 0), 0)) {
                 v9 = *(ptr_u *)sub_145728270(((struct class_14655a830 *)(&g_1480046d8)), v8);
                 return v9;
             }
@@ -1140,7 +1140,7 @@ uint64_t sub_142bad2d0(uint32_t a1, uint32_t a2, uint32_t a3, void *a4, uint32_t
     uint8_t local_18[5];
 
     v1 = a2;
-    if (a1 == 2) {
+    if (__builtin_expect(!!(a1 == 2), 0)) {
         v2 = (struct s_142b8df70_0 *)sub_142274a20(a2);
     } else {
         if (a1 == 1) {
@@ -1187,7 +1187,7 @@ uint64_t sub_142bad3a0(void *a1, uint32_t a2, uint32_t a3)
 {
     struct s_142bad3a0_32 *v1;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return 0;
     }
     v1 = ((struct s_142bad3a0_32 *)(*(ptr_u *)(((char *)(a1)) + ((uint64_t)(a3 % a2) << 3))));

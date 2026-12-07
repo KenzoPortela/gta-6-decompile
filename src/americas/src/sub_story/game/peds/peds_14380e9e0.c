@@ -41,15 +41,15 @@ void sub_14380e9e0(struct s_14380e9e0_0 *a1, struct s_14380e9e0_1 *a2)
         v13 = (uint128_t)as_u32(v4);
     }
     v14 = a1->f0x464_f32;
-    v15 = (1.0f - a2->f0x50_f32) * a2->f0x7c_f32;
     v16 = 1.0f - v14;
+    v15 = (1.0f - a2->f0x50_f32) * a2->f0x7c_f32;
     if (!(v16 >= 1e-6f)) {
         v17 = ~insert128(0x3f800000, (uint32_t)-(int32_t)(1.0f <= v15), 0, 32) & 0x3f800000;
     } else {
         v18 = (v15 - v14) / v16;
         v17 = v_select32x4(insert128(0x3f800000, (uint32_t)-(int32_t)(v18 < 0.0f), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), ~insert128(0x3f800000, (uint32_t)-(int32_t)(1.0f < v18), 0, 32) & insert128(0x3f800000, as_u32(1.0f - v18), 0, 32));
     }
-    if (as_f32((uint32_t)v13) > 1e-6f) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v13) > 1e-6f), 0)) {
         if (a2->f0xa0_8 != 1) {
             v17 = insert128(0x3f800000, as_u32(1.0f - as_f32((uint32_t)v3)), 0, 32);
         } else {

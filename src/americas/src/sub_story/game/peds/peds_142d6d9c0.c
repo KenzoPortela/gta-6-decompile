@@ -31,7 +31,7 @@ float sub_142d6d9e0(void *a1, int32_t a2, uint32_t a3)
         v3 = *(ptr_u *)(a1 + (v2 << 3));
         if (v3 != NULL) break;
         v2 = v2 + 1;
-        if (v1 == v2) {
+        if (__builtin_expect(!!(v1 == v2), 1)) {
             return as_f32((uint32_t)0x7f7fffff);
         }
     }
@@ -42,7 +42,7 @@ float sub_142d6d9e0(void *a1, int32_t a2, uint32_t a3)
             v6 = (struct s_142d6d9e0_33 *)sub_1453486d0(v5, a3);
             if (v6 != NULL) {
                 v7 = v6->f0x44_32;
-                if (((uint8_t)((uint32_t)v_fcmp_olt32x4(0, v7) & (uint32_t)v_fcmp_olt32x4(v7, v4)) & 1) == 0) {
+                if (__builtin_expect(!!(((uint8_t)((uint32_t)v_fcmp_olt32x4(0, v7) & (uint32_t)v_fcmp_olt32x4(v7, v4)) & 1) == 0), 0)) {
                     v7 = v4;
                 }
                 v4 = v7;

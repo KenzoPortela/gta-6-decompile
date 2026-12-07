@@ -36,7 +36,7 @@ int32_t sub_144db6600(void *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t 
     uint16_t v6;
 
     v1 = a2 * a5 + a3;
-    if (a4 != 2) {
+    if (__builtin_expect(!!(a4 != 2), 0)) {
         if (a4 != 1) {
             if (a4 != 4) {
                 v2 = 0;

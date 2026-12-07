@@ -11,7 +11,7 @@ void *sub_144eb12a0(struct s_144eb12a0_0 *a1, uint32_t a2)
     void *v1;
     struct s_144eb12a0_32 *v2;
 
-    if (a1->f0x3c_32 <= a2) {
+    if (__builtin_expect(!!(a1->f0x3c_32 <= a2), 0)) {
         return (void *)&g_148fe3e90;
     }
     v1 = *(ptr_u *)(a1->f0x40_64 + ((uint64_t)a2 << 3));

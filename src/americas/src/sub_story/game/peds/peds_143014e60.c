@@ -115,12 +115,12 @@ void *sub_143014f90(struct s_143014f90_0 *a1, uint16_t a2, void *a3)
         v3 = v3 >> 1;
         v6 = v3 * 2856;
         if (*(uint32_u *)((void *)v4 + v6) < v1) {
-            v3 = ~v3 + v5;
             v4 = (void *)v4 + 2856 + v6;
+            v3 = ~v3 + v5;
         }
         v5 = v3;
     } while (v5 > 0);
-    if ((uint64_t)v4 == (uint64_t)a1 + v2 * 2856 || v4->f0x0_32 != v1) {
+    if (__builtin_expect(!!((uint64_t)v4 == (uint64_t)a1 + v2 * 2856 || v4->f0x0_32 != v1), 1)) {
         return NULL;
     }
     v7 = (void *)v4 + 64;
@@ -190,7 +190,7 @@ int32_t sub_143015040(struct s_143015040_0 *a1, struct s_143015040_1 *a2, struct
         v26 = (void *)a1 + v23;
         if (v9 != *(uint32_u *)(v26 + 208) || (uint16_t)v24 > *(uint16_u *)(v26 + 360)) goto continue_b4;
         if ((v4 & 0x40) != 0 && (*(uint8_t *)(v26 + 240) & 0x40) == 0) goto continue_b4;
-        if ((uint8_t)sub_14164e310(v5, ((uint64_t)v25 & 0xffffffffffffff00) | v6, *(uint32_u *)(v26 + 120), *(uint8_t *)(v26 + 126)) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_14164e310(v5, ((uint64_t)v25 & 0xffffffffffffff00) | v6, *(uint32_u *)(v26 + 120), *(uint8_t *)(v26 + 126)) != 0), 1)) {
             v25 = v22 + v23;
             v27 = as_f32((uint32_t)sub_14037daf0(v7, v25));
             v28 = f32_unordered(v27, 1.0f);
@@ -217,7 +217,7 @@ int32_t sub_143015040(struct s_143015040_0 *a1, struct s_143015040_1 *a2, struct
             v25 = (struct s_14037daf0_1 *)__clobbered_rdx;
         }
         if (v16 != 0 && v15 != *(uint32_u *)(v26 + 228)) goto continue_b4;
-        if ((v12 & 1) != 0) {
+        if (__builtin_expect(!!((v12 & 1) != 0), 0)) {
             v32 = *(uint32_u *)(v26 + 320);
             v33 = (uint64_t)v32 & 0x1ffff;
             if (v33 != 0x1ffff) {
@@ -251,7 +251,7 @@ int32_t sub_143015040(struct s_143015040_0 *a1, struct s_143015040_1 *a2, struct
                 }
             }
         }
-        if (v3 > 0.0f) {
+        if (__builtin_expect(!!(v3 > 0.0f), 1)) {
             if ((uint32_t)sub_144dc06c0(*(uint32_u *)(v26 + 388)) > v21) {
                 v25 = (struct s_14037daf0_1 *)__clobbered_rdx;
                 goto continue_b4;

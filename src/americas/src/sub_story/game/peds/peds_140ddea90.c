@@ -30,7 +30,7 @@ uint64_t sub_140ddea90(uint64_t a1, uint64_t a2, struct s_140ddea90_2 *a3, uint6
     v3 = (struct s_140ddea90_34 *)local_28;
     v4 = local_20;
     v5 = v3->f0x0_32;
-    if ((v5 & 0x1e) > 9) {
+    if (__builtin_expect(!!((v5 & 0x1e) > 9), 0)) {
         if ((v5 >> 9) & 1) {
             sub_141a1bbd0(v3);
         } else {

@@ -17,7 +17,7 @@ void class_14633edb0::vf1()
     v4 = 0;
     do {
         v5 = *(ptr_u *)(((char *)(v2)) + v4);
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 0)) {
             VCALL(v5, 1)(v5);
         }
         v4 = v4 + 8;

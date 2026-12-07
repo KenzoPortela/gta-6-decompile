@@ -16,7 +16,7 @@ void sub_1451ee7b0(struct s_1451ee7b0_0 *a1, struct s_1451ee7b0_1 *a2, uint8_t a
 
     v1 = (uint64_t)a2 + a3 + 24;
     v2 = *(uint8_t *)v1;
-    if (v2 <= -1) {
+    if (__builtin_expect(!!(v2 <= -1), 1)) {
         return;
     }
     v3 = (void *)a2->f0x40_64;

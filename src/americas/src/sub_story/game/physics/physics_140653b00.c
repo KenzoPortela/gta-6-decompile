@@ -17,7 +17,7 @@ void sub_140653b00(struct class_14633bd60 *a1, struct s_140653b00_1 *a2)
         if (v2 == 0) goto continue_b5;
         v3 = a2->f0x0_64;
         v4 = a2->f0x8_64;
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             ((fn_t)v4)(v2);
         } else {
             ((fn_t)v4)(v3, v2);

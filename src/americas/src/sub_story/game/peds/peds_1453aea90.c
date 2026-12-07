@@ -13,7 +13,7 @@ void *sub_1453aea90(struct class_146721410 *a1, uint32_t a2, struct s_1453aea90_
     v1 = (void *)a5;
     v2 = (void *)a6;
     v3 = (void *)a1 + ((uint64_t)a2 << 1);
-    if (*(uint8_t *)(v3 + 1128) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(v3 + 1128) == 0), 0)) {
         v4 = a4->f0x4_f32;
         v5 = as_f32((uint32_t)*(uint128_t *)a4);
         v6 = (uint32_t)(v5 >= 0.0f) << 4;

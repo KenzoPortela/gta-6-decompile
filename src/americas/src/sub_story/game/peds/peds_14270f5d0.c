@@ -10,7 +10,7 @@
 void sub_14270f5d0(struct s_14270f5d0_0 *a1)
 {
     uint32_t v1, v2, v6, v8, v10, v11, v12, v14, v15, v17, v19, v21;
-    uint8_t v3, v7;
+    int8_t v3, v7;
     uint64_t v4, v13, v16, v18;
     struct s_14270f5d0_32 *v5;
     void *v9;
@@ -97,7 +97,7 @@ int32_t sub_14270f760(void)
             v9 = 0;
         } else {
             v10 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v7 >> 17) & 0x1f) << 3));
-            if (v10 == NULL) {
+            if (__builtin_expect(!!(v10 == NULL), 1)) {
                 v9 = 0;
             } else {
                 v11 = v10->f0x30_32;

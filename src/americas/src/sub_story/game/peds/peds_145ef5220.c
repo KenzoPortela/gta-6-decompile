@@ -12,11 +12,11 @@ void sub_145ef5220(struct s_145ef5220_0 *a1, struct s_145ef5220_1 *a2)
 
     v1 = a2->f0x0_32;
     v2 = a2->f0x4_32;
-    if (v2 == 0 || v1 > 8) {
+    if (__builtin_expect(!!(v2 == 0 || v1 > 8), 0)) {
         v3 = v1;
         v4 = v2;
     } else {
-        if (a1->f0x0_32 < v2) {
+        if (__builtin_expect(!!(a1->f0x0_32 < v2), 0)) {
             a1->f0x0_32 = v2;
         }
         v5 = (uint64_t)a2 + (uint64_t)v2 * 52 + 8;
@@ -35,7 +35,7 @@ void sub_145ef5220(struct s_145ef5220_0 *a1, struct s_145ef5220_1 *a2)
         v4 = a2->f0x4_32;
     }
     a1->f0x0_32 = v3;
-    a1->f0x4_32 = v4;
     a2->f0x0_64 = 8;
+    a1->f0x4_32 = v4;
     return;
 }

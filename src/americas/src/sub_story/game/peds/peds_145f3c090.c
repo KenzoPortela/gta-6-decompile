@@ -10,10 +10,10 @@ uint64_t sub_145f3c090(void)
 
     v1 = *(uint64_u *)&g_14abce390;
     *(ptr_u *)&g_14abcc3c0 = (void *)sub_145ea4b00;
-    *(ptr_u *)&g_14abcc3d0 = (void *)sub_145ea4b10;
     *(ptr_u *)&g_14abcc3f0 = (void *)sub_145ea4b30;
-    *(ptr_u *)&g_14abcc3d8 = (void *)&g_14abcc3c0;
+    *(ptr_u *)&g_14abcc3d0 = (void *)sub_145ea4b10;
     *(ptr_u *)&g_14abcc3e0 = (void *)sub_145ea4b20;
+    *(ptr_u *)&g_14abcc3d8 = (void *)&g_14abcc3c0;
     *(ptr_u *)&g_14abcc400 = (void *)sub_145ea4b40;
     *(ptr_u *)&g_14abcc3f8 = (void *)&g_14abcc3e0;
     *(ptr_u *)&g_14abcc410 = (void *)sub_145ea4b50;

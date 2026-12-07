@@ -57,12 +57,12 @@ uint64_t class_14652bd80::sub_145070670()
     uint8_t local_14f8[56];
 
     __chkstk();
-    if (this->f0x4c_32 != 0) {
+    if (__builtin_expect(!!(this->f0x4c_32 != 0), 1)) {
         return 5304;
     }
     v1 = (struct class_14652d3e0 *)this->f0x10_64;
     v2 = (uint64_t)v1->vt->vf6;
-    if (v2 == (uint64_t)class_14652d320__vf6) {
+    if (__builtin_expect(!!(v2 == (uint64_t)class_14652d320__vf6), 1)) {
         return v2;
     }
     if (v2 != (uint64_t)class_14652d3e0__vf6) {
@@ -80,8 +80,8 @@ uint64_t class_14652bd80::sub_145070670()
     if ((int32_t)v2 < 0) {
         return v2;
     }
-    v3 = this->f0x2c_32;
     *(uint32_u *)&local_14f8[36] = (uint32_t)v2 + 1;
+    v3 = this->f0x2c_32;
     if (v3 == 0) {
         v4 = *(uint32_u *)&local_14f8[36];
         v5 = this->f0x50_32;
@@ -182,8 +182,8 @@ uint64_t class_14652bd80::sub_145070670()
             } while (v39 != v40);
         }
         v41 = (struct s_145070670_36 *)this->f0x8_64;
-        v42 = v41->f0x7c_32;
         v43 = (void *)v41->f0x80_64;
+        v42 = v41->f0x7c_32;
         v41->f0x7c_32 = v42 + 1;
         *(ptr_u *)(((char *)(v43)) + ((uint64_t)v42 << 3)) = v37;
     continue_b34:

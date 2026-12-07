@@ -10,7 +10,7 @@ int8_t sub_141e09fb0(void *a1, uint8_t a2)
     uint8_t v2, v6, v7;
     int8_t v4;
     uint64_t v5, v12, v17;
-    uint32_t v8, v9, v10, v11, v13, v14, v15, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v29;
+    int32_t v8, v9, v10, v11, v13, v14, v15, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v29;
     bool v16, v28;
 
     v1 = a1 + 188;
@@ -72,14 +72,14 @@ int8_t sub_141e09fb0(void *a1, uint8_t a2)
         v6 = 0;
     } else {
         v6 = 16;
-        if (v4 != -1) {
+        if (__builtin_expect(!!(v4 != -1), 0)) {
             v7 = (*(uint8_t *)v1 & 0xef) | v6;
             *(uint8_t *)v1 = v7;
             return v7;
         }
         for (;;) {
             v21 = *(uint32_u *)&g_149ab7e24;
-            if (v21 == *(uint32_u *)&g_149ab7e28) {
+            if (__builtin_expect(!!(v21 == *(uint32_u *)&g_149ab7e28), 1)) {
                 v5 = v21;
                 break;
             }

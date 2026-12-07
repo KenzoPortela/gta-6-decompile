@@ -38,8 +38,8 @@ void sub_14526a6c0(int32_t a1, struct s_14526a6c0_1 *a2, void *a3, float a4, uin
             v21 = rcpps(v20);
             *(uint128_t *)v14 = v_fmin_x86_32x4(v_fmax_x86_32x4(v_fadd32x4(v_fcmp_olt32x4(v6, v20) & v_fmul32x4(v_fmul32x4(v10, v19), v_fmuladd32x4(v6, v_fmuladd32x4(v_fmuladd32x4(v20, v21, u128(0xbf800000bf800000, 0xbf800000bf800000)), v21, v_fneg32x4(v21)), u128(0x3f8000003f800000, 0x3f8000003f800000))), v15), v13), v8);
             v4 = v4 + 32;
-            a2 = (void *)a2 + 36;
             a3 = a3 + 80;
+            a2 = (void *)a2 + 36;
         } while (v3 != v4);
     }
     return;

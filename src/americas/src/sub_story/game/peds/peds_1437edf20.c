@@ -10,7 +10,7 @@ int8_t sub_1437edf20(struct s_1437edf20_0 *a1)
     uint64_t v3, v7;
     uint32_t v5;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0;
     }
     v1 = a1->f0xc8_16;

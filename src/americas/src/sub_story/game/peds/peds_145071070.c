@@ -54,7 +54,7 @@ float sub_1450710f0(struct s_1450710f0_0 *a1, float a2)
     float v1;
     bool v2;
 
-    if (a1->f0x18_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x18_64 == 0), 0)) {
         return -1.0f;
     }
     v1 = a1->f0x10_f32;
@@ -76,10 +76,10 @@ float sub_145071130(struct s_145071130_0 *a1)
     uint128_t v4;
 
     v1 = (struct class_14655f2f0 *)a1->f0x18_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
-        if (a1->f0x10_f32 > 0.0f) {
+        if (__builtin_expect(!!(a1->f0x10_f32 > 0.0f), 0)) {
             v3 = (uint64_t)v1->vt->vf4__purecall;
             if (v3 != (uint64_t)class_14655f2f0__vf4) {
                 v4 = ((fn_t)v3)(v1);

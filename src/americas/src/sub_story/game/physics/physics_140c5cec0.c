@@ -66,7 +66,7 @@ void sub_140c5cf30(struct s_140c5cf30_0 *a1, void *a2)
     if (v3 == NULL) {
         return;
     }
-    if (a1->f0x14_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x14_32 == 0), 0)) {
         v4 = u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
         v5 = u128(0xff7fffffff7fffff, 0xff7fffffff7fffff);
     } else {
@@ -153,7 +153,7 @@ int32_t sub_140c5d270(struct s_140c5d270_0 *a1, struct s_140c5d270_1 *a2)
     void *v1;
     uint64_t v2;
 
-    if (a2 == NULL || a1 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL || a1 == NULL), 0)) {
         return 0;
     }
     v1 = (void *)a1->f0x18_64;
@@ -186,7 +186,7 @@ int8_t sub_140c5d2e0(struct s_140c5d2e0_0 *a1, uint32_t a2)
     uint8_t v1;
     uint32_t v2;
 
-    if ((((int32_t)a2 < 0) | (a1 == NULL)) != 0 || (int32_t)a1->f0x14_32 <= (int32_t)a2 || (~*(uint32_u *)(a1->f0x18_64 + (uint64_t)a2 * 112) & 0x3fffff) == 0) {
+    if (__builtin_expect(!!((((int32_t)a2 < 0) | (a1 == NULL)) != 0 || (int32_t)a1->f0x14_32 <= (int32_t)a2 || (~*(uint32_u *)(a1->f0x18_64 + (uint64_t)a2 * 112) & 0x3fffff) == 0), 0)) {
         v1 = 0;
     } else {
         v2 = *(uint32_u *)(a1->f0x30_64 + ((uint64_t)(a2 >> 5) << 2));
@@ -278,7 +278,7 @@ void sub_140c5d330(uint64_t a1, uint64_t a2, struct s_140c5d330_2 *a3)
             v14 = v13->f0x84_8;
             v15 = *(uint8_t *)(v10 + 22);
             v16 = (uint32_t)v14 & 7;
-            if (v16 != 1) {
+            if (__builtin_expect(!!(v16 != 1), 0)) {
                 if (v16 != 2) {
                     v9 = *(uint64_u *)&local_54[4];
                     v8 = *(uint64_u *)&local_54[12];
@@ -296,8 +296,8 @@ void sub_140c5d330(uint64_t a1, uint64_t a2, struct s_140c5d330_2 *a3)
                     v19 = v5->f0x1c_32;
                     *(ptr_u *)&local_90[16] = v17;
                     sub_140019da0(v19, local_54);
-                    v17 = *(ptr_u *)&local_90[16];
                     v18 = *(uint32_u *)local_54;
+                    v17 = *(ptr_u *)&local_90[16];
                 }
                 *(uint8_t *)(v3 - 16) = v15;
                 sub_140c5d6a0(local_f8, v17, v18, v12, __unset(stack_28));

@@ -10,7 +10,7 @@ int8_t sub_1451c15c0(struct s_1451c15c0_0 *a1)
     uint128_t v4;
 
     v1 = a1->f0x48_8;
-    if ((uint8_t)(v1 - 5) < 254) {
+    if (__builtin_expect(!!((uint8_t)(v1 - 5) < 254), 0)) {
         return 0;
     }
     v2 = (uint32_t)v1 << 4;

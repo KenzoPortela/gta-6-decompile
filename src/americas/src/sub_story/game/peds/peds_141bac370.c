@@ -34,7 +34,7 @@ void sub_141bac3e0(uint32_t a1, void *a2, struct s_141bac3e0_2 *a3)
     bool v18;
 
     v1 = a1 << 4;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         for (;;) {
             if (!sub_overflow_s8(0, *(uint8_t *)(a2 + (uint64_t)(v2 >> 4) * 528 + (v2 & 0xf)))) break;
@@ -50,7 +50,7 @@ void sub_141bac3e0(uint32_t a1, void *a2, struct s_141bac3e0_2 *a3)
     }
     v4 = (uint64_t)(a1 & 0xfffffff) * 528;
     v5 = (uint64_t)(v2 >> 4) * 528 + ((v2 & 0xf) << 5);
-    if (v5 == v4) {
+    if (__builtin_expect(!!(v5 == v4), 1)) {
         return;
     }
     v6 = v4 + 16;
@@ -58,7 +58,7 @@ void sub_141bac3e0(uint32_t a1, void *a2, struct s_141bac3e0_2 *a3)
     for (;;) {
         v8 = a2 + v7;
         v9 = *(uint32_u *)(v8 + 12);
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             v10 = *(ptr_u *)(v8 + 16);
             v11 = (uint64_t)v9 << 2;
             v12 = 0;
@@ -67,7 +67,7 @@ void sub_141bac3e0(uint32_t a1, void *a2, struct s_141bac3e0_2 *a3)
                 v14 = *(uint32_u *)v8;
                 v15 = a3->f0x0_64;
                 v16 = a3->f0x8_64;
-                if (v15 == 0) {
+                if (__builtin_expect(!!(v15 == 0), 0)) {
                     ((fn_t)v16)(v14, v13);
                 } else {
                     ((fn_t)v16)(v15, v14, v13);
@@ -75,7 +75,7 @@ void sub_141bac3e0(uint32_t a1, void *a2, struct s_141bac3e0_2 *a3)
                 v12 = v12 + 4;
             } while (v11 != v12);
         }
-        if (v2 != v1) {
+        if (__builtin_expect(!!(v2 != v1), 0)) {
             v17 = v2 + 1;
             for (;;) {
                 v18 = v17 == v1;

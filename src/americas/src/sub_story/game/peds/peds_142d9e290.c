@@ -24,7 +24,7 @@ void sub_142d9e290(struct s_142d9e290_0 *a1, uint32_t a2)
             v3 = v3 - 4;
         }
     }
-    if (v2 == v4 && v1 != a1->f0x1c_32) {
+    if (__builtin_expect(!!(v2 == v4 && v1 != a1->f0x1c_32), 1)) {
         a1->f0x20_32 = v1 + 1;
         *(uint32_u *)v4 = a2;
     }

@@ -29,7 +29,7 @@ void class_14652a450::dtor()
         v5 = v3;
         do {
             v6 = v5->f0x4a_16;
-            if (v6 != 0) {
+            if (__builtin_expect(!!(v6 != 0), 0)) {
                 v7 = (void *)v5->f0x40_64;
                 v8 = (uint32_t)v6 << 7;
                 v9 = 0;
@@ -99,7 +99,7 @@ void class_14652a450::dtor()
         }
     }
     v24 = this->f0xaa_16;
-    if (v24 != 0) {
+    if (__builtin_expect(!!(v24 != 0), 0)) {
         v25 = (void *)this->f0xa0_64;
         v26 = (uint32_t)v24 << 7;
         v27 = 0;

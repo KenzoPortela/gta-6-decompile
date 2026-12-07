@@ -6,7 +6,7 @@
 
 int32_t sub_14546e170(struct s_14546e170_0 *a1, uint8_t a2)
 {
-    uint32_t v1, v3, v4, v5;
+    int32_t v1, v3, v4, v5;
     uint64_t v2;
 
     v1 = a1->f0xc_32;
@@ -32,7 +32,7 @@ void sub_14546e1c0(struct s_14546e1c0_0 *a1, uint32_t a2)
 {
     void *v1, *v3, *v4, *v5, *v9, *v10, *v11, *v12, *v13, *v15;
     uint64_t v2, v6, v7, v8, v17;
-    uint32_t v14, v16;
+    int32_t v14, v16;
 
     v1 = (void *)a1 + 16;
     v2 = (uint64_t)a2 << 3;
@@ -56,7 +56,7 @@ void sub_14546e1c0(struct s_14546e1c0_0 *a1, uint32_t a2)
             if (v11 == v13) goto continue_b6;
             *(uint64_u *)v12 = 0;
             *(ptr_u *)v10 = v13;
-            if (v11 != NULL) {
+            if (__builtin_expect(!!(v11 != NULL), 0)) {
                 VCALL(v11, 0)(v11, 1);
             }
         continue_b6:
@@ -67,7 +67,7 @@ void sub_14546e1c0(struct s_14546e1c0_0 *a1, uint32_t a2)
     v14 = (uint32_t)v6 - 1;
     a1->f0xc_32 = v14;
     v15 = *(ptr_u *)((void *)a1 + ((uint64_t)v14 << 3) + 16);
-    if (v15 != NULL) {
+    if (__builtin_expect(!!(v15 != NULL), 0)) {
         VCALL(v15, 0)(v15, 1);
         v16 = a1->f0xc_32;
     } else {

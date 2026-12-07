@@ -10,7 +10,7 @@ void sub_1452e2fd0(struct s_1452e2fd0_0 *a1, struct s_1452e2fd0_1 *a2, uint32_t 
     uint8_t v2;
     void *v3;
 
-    if (a1->f0x40_32 <= a3) {
+    if (__builtin_expect(!!(a1->f0x40_32 <= a3), 0)) {
         v1 = 0;
         v2 = 0;
     } else {

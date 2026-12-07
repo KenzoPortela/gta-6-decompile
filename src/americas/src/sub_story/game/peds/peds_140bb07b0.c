@@ -9,13 +9,13 @@ void sub_140bb07b0(struct s_140bb07b0_0 *a1, struct s_140bb07b0_1 *a2, void *a3,
     uint128_t v1, v2, v3, v4, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15;
     float v5;
 
-    v1 = *(uint128_t *)a3;
     v2 = *(uint128_t *)a5;
+    v1 = *(uint128_t *)a3;
     *(uint128_t *)a1 = 0;
     v3 = v_shuffle32x4(v_fmul32x4(v1, v2), 0, 0, 1, 2, 7);
     v4 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));
     v5 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7)));
-    if (v5 != 0.0f) {
+    if (__builtin_expect(!!(v5 != 0.0f), 1)) {
         v6 = *(uint128_t *)a4;
         v7 = v_shuffle32x4(v_fmul32x4(v1, *(uint128_u *)a2), 0, 0, 1, 2, 7);
         v8 = v_shuffle32x4(v_fmul32x4(v6, v1), 0, 0, 1, 2, 7);

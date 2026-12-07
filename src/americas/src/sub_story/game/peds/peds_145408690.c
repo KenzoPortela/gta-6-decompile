@@ -15,7 +15,7 @@ void sub_145408690(void)
 
     v1 = *(ptr_u *)&g_147bc4f58;
     v2 = v1->f0xc_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return;
     }
     v3 = 0;

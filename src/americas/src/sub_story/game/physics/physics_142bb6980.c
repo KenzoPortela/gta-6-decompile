@@ -19,7 +19,7 @@ void sub_142bb6980(uint32_t a1)
     struct s_140b2ab70_0 *v4, *v5;
     struct s_14150de40_0 *v10, *v11;
 
-    if (a1 == 8) {
+    if (__builtin_expect(!!(a1 == 8), 1)) {
         sub_142bb6ad0(); return;
     }
     if (a1 != 4) {

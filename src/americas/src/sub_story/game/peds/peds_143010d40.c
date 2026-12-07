@@ -34,7 +34,7 @@ void sub_143010d40(struct s_143010d40_0 *a1)
                 v14 = ctz32(v13);
                 if (*(uint32_u *)(v12 + (v14 << 4)) != v3) goto continue_143010db0;
                 v15 = (v8 << 4) | v14;
-                if (v15 == -1) {
+                if (__builtin_expect(!!(v15 == -1), 1)) {
                     v2 = 0;
                     a1->f0x10_64 = v2;
                     return;

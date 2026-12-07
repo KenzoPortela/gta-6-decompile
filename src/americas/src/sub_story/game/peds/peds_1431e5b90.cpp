@@ -316,13 +316,13 @@ uint64_t class_1463d6ab0::vf0(uint128_t a2, struct s_1400016d0_33 *a3, struct s_
         }
     }
     v98 = a4->f0xa0_32;
-    if (v16) {
+    if (__builtin_expect(!!(v16), 1)) {
         v99 = 0.0f;
     } else {
         v99 = 0.0f;
         do {
             v100 = v8 / (as_f32((uint32_t)v35) - v99);
-            if (v100 > 1.0f) {
+            if (__builtin_expect(!!(v100 > 1.0f), 1)) {
                 v98 = v80;
                 goto continue_b93;
             }

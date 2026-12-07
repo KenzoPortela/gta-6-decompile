@@ -78,7 +78,7 @@ void sub_140054ff0(struct s_140054ff0_0 *a1, uint32_t a2)
         return;
     }
     v1 = (struct s_140054ff0_32 *)a1->f0x20_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0x84_8;
@@ -103,12 +103,12 @@ void sub_140054ff0(struct s_140054ff0_0 *a1, uint32_t a2)
     v6 = *(uint128_t *)&g_149f36130;
     v7 = *(uint32_u *)&g_149f36150;
     v8 = *(uint32_u *)&g_149f3612c;
-    v9 = *(uint32_u *)&g_149f36128;
     local_18 = *(uint128_t *)&g_149f36140;
     local_28 = v6;
+    v9 = *(uint32_u *)&g_149f36128;
     v10 = sub_144e7cd20(local_48, a1, local_58, 0, v9, v8, &local_28, &local_18, v7, a2, 0, 0);
-    v11 = *(uint32_u *)&g_149f160c0;
     v12 = *(uint32_u *)&g_149f160c4;
+    v11 = *(uint32_u *)&g_149f160c0;
     for (;;) {
         if ((uint32_t)v12 == v11) {
             return;
@@ -124,7 +124,7 @@ void sub_140054ff0(struct s_140054ff0_0 *a1, uint32_t a2)
     }
     v16 = *(ptr_u *)&g_149f160c8;
     v17 = (uint32_t)v15;
-    if (v16 == NULL) {
+    if (__builtin_expect(!!(v16 == NULL), 0)) {
         v18 = v11;
         v19 = NULL;
     } else {

@@ -21,9 +21,9 @@ int8_t sub_1432024a0(struct s_1432024a0_0 *a1, int32_t a2, void *a3, void *a4)
     v8 = (uint32_t)v7 << 1;
     v9 = v6 != 2;
     v10 = v9 ? v8 : 1;
-    if (v1 == 0) {
-        if (v10 == 0) {
-            if (((v4 != 0) & (v5 != 0)) != 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
+        if (__builtin_expect(!!(v10 == 0), 0)) {
+            if (__builtin_expect(!!(((v4 != 0) & (v5 != 0)) != 0), 1)) {
                 v11 = v4;
                 v12 = (void *)a1 + 4;
                 goto L_b67;
@@ -35,8 +35,8 @@ int8_t sub_1432024a0(struct s_1432024a0_0 *a1, int32_t a2, void *a3, void *a4)
         }
         v13 = v10 + 1;
         v14 = v6 == 2 ? v13 : (a2 < 4 ? v13 : 0);
-        if (v14 == 0) {
-            if (((v4 != 0) & (v5 != 0)) != 0) {
+        if (__builtin_expect(!!(v14 == 0), 0)) {
+            if (__builtin_expect(!!(((v4 != 0) & (v5 != 0)) != 0), 0)) {
                 v11 = v4;
                 v12 = (void *)a1 + 4;
                 goto L_b67;
@@ -47,7 +47,7 @@ int8_t sub_1432024a0(struct s_1432024a0_0 *a1, int32_t a2, void *a3, void *a4)
             goto L_b66;
         }
         v15 = v14 == 2 ? 0 : v14 + 1;
-        if (v15 == 0) {
+        if (__builtin_expect(!!(v15 == 0), 0)) {
             if (((v4 == 0) | (v5 == 0)) == 0) {
                 v11 = v4;
                 v12 = (void *)a1 + 4;
@@ -66,7 +66,7 @@ int8_t sub_1432024a0(struct s_1432024a0_0 *a1, int32_t a2, void *a3, void *a4)
     }
     v18 = a1->f0x14_32;
     if (v2 == 0) {
-        if (v10 == 0) {
+        if (__builtin_expect(!!(v10 == 0), 1)) {
             v19 = v5 != 0;
             if (((v4 != 0) & v19) != 0) {
                 v12 = (void *)a1 + 4;
@@ -112,11 +112,11 @@ int8_t sub_1432024a0(struct s_1432024a0_0 *a1, int32_t a2, void *a3, void *a4)
         }
     } else {
         if (v4 != 0) {
-            if (v18 == 0) {
+            if (__builtin_expect(!!(v18 == 0), 0)) {
                 if (v3 == 0) {
                     v23 = a2 < 4;
                     if ((v9 & (v5 != 0) & v23) == 0) {
-                        if (v5 == 0) {
+                        if (__builtin_expect(!!(v5 == 0), 1)) {
                             return 0;
                         }
                         if ((v9 & v23) == 0) {
@@ -132,7 +132,7 @@ int8_t sub_1432024a0(struct s_1432024a0_0 *a1, int32_t a2, void *a3, void *a4)
                         v11 = v2;
                         goto L_b66;
                     }
-                    if (v10 != 0) {
+                    if (__builtin_expect(!!(v10 != 0), 0)) {
                         if (v10 == 1) {
                             v12 = (void *)a1 + 12;
                             v11 = v2;
@@ -165,8 +165,8 @@ int8_t sub_1432024a0(struct s_1432024a0_0 *a1, int32_t a2, void *a3, void *a4)
                 v12 = (void *)a1 + 4;
                 goto L_b67;
             }
-            if (v3 == 0) {
-                if (v5 == 0) {
+            if (__builtin_expect(!!(v3 == 0), 1)) {
+                if (__builtin_expect(!!(v5 == 0), 0)) {
                     v11 = v1;
                     v12 = (void *)a1 + 20;
                     goto L_b67;
@@ -242,7 +242,7 @@ int8_t sub_1432024a0(struct s_1432024a0_0 *a1, int32_t a2, void *a3, void *a4)
         v30 = v6 == 2 ? v29 : (a2 < 4 ? v29 : 0);
         v31 = v30 == 2;
         if (!v31) {
-            if (v30 == 1 && v3 != 0) {
+            if (__builtin_expect(!!(v30 == 1 && v3 != 0), 0)) {
                 v12 = (void *)a1 + 12;
                 v11 = v2;
                 goto L_b66;

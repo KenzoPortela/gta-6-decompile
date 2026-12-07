@@ -33,7 +33,7 @@ void sub_140a584c0(struct s_140a584c0_0 *a1, void *a2, float a3, struct s_140a58
         return;
     }
     v5 = f32_to_i64_trunc(f32_round_ceil(f32_max_x86(v4 / v2, 0.0f)));
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 0)) {
         return;
     }
     *(uint32_u *)&local_58[16] = 0;

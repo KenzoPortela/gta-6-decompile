@@ -45,7 +45,7 @@ void sub_145168770(struct s_145168770_0 *a1)
                 for (;;) {
                     if ((uint8_t)sub_145168a80(v9, v7, (uint32_t)v11, v17) != 0) break;
                     v18 = *(uint16_u *)(v3 + (int64_t)(int16_t)v17 * 112 + 22);
-                    if (v18 < v2) {
+                    if (__builtin_expect(!!(v18 < v2), 1)) {
                         v17 = v18;
                         break;
                     }
@@ -56,7 +56,7 @@ void sub_145168770(struct s_145168770_0 *a1)
             v19 = (int16_t)v17;
             v20 = !(0.0f > as_f32((uint32_t)v10));
             __unknown("unlifted vcvtph2ps",   v14,   &v21);
-            if ((!(as_f32((uint32_t)v10) > as_f32((uint32_t)v21)) & v20) != 0 || v4 <= v19) {
+            if (__builtin_expect(!!((!(as_f32((uint32_t)v10) > as_f32((uint32_t)v21)) & v20) != 0 || v4 <= v19), 0)) {
                 v22 = v8;
             } else {
                 v22 = v8;
@@ -71,7 +71,7 @@ void sub_145168770(struct s_145168770_0 *a1)
                 }
             }
             v26 = (uint32_t)v_fcmp_olt32x4(v15, v22) | (uint32_t)v_fcmp_olt32x4(v22, 0);
-            if (((uint8_t)v26 & 1) == 0 || v11 <= v19) {
+            if (__builtin_expect(!!(((uint8_t)v26 & 1) == 0 || v11 <= v19), 0)) {
                 v27 = v26;
                 v28 = as_f32((uint32_t)v22);
             } else {

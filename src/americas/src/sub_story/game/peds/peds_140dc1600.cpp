@@ -47,7 +47,7 @@ int32_t class_1467071a0::vf14()
         return 5;
     }
     sub_140dc1770(((struct s_1400554e0_0 *)(((char *)((void *)this)) + 2440)), &local_2c);
-    if (this->f0x994_32 != 0) {
+    if (__builtin_expect(!!(this->f0x994_32 != 0), 0)) {
         v2 = 0;
         do {
             local_2d = 0;
@@ -71,7 +71,7 @@ int32_t class_1467071a0::vf14()
     sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_28);
     v4 = (struct s_140dc1650_33 *)local_28;
     if (v4 != NULL) {
-        if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 6))(v4)   == 4) {
+        if (__builtin_expect(!!(((uint32_t (*)(FD_ANYARGS))VCALL(v4, 6))(v4)   == 4), 0)) {
             sub_1402422a0(((struct class_1466fe7f0 *)(this)), ((struct s_140218d80_34 *)(v4)));
         }
     }
@@ -84,7 +84,7 @@ void sub_140dc1770(struct s_140dc1770_0 *a1, void *a2)
 
     v1 = *(uint32_u *)a2;
     v2 = a1->f0x0_32;
-    if (v1 == v2) {
+    if (__builtin_expect(!!(v1 == v2), 1)) {
         return;
     }
     if (v2 == 0) {

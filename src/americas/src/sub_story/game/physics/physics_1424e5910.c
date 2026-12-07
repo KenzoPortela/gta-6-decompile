@@ -9,7 +9,7 @@ void sub_1424e5910(struct s_1424e5910_0 *a1, float a2)
 
     v1 = a1->f0x7c_f32;
     v2 = f32_unordered(v1, a2);
-    if (!f32_lessgreater(v1, a2) && !v2) {
+    if (__builtin_expect(!!(!f32_lessgreater(v1, a2) && !v2), 1)) {
         return;
     }
     if (v1 > 1.0f) {

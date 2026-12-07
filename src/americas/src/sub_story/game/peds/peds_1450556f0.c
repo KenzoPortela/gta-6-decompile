@@ -39,13 +39,13 @@ void sub_1450556f0(void *a1, uint64_t a2)
 
     v1 = *(ptr_u *)&g_14aad3ce0;
     v2 = (uint64_t)v1->vt->vf9;
-    if (v2 != (uint64_t)class_146195790__vf9) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_146195790__vf9), 0)) {
         v3 = (uint64_t)class_146195790__vf9;
         v4 = ((fn_t)v2)(v1, v3);
     } else {
         v5 = (struct class_146194cc0 *)v1->f0x8_64;
         v6 = (uint64_t)v5->vt->vf9;
-        if (v6 != (uint64_t)class_146194cc0__vf9) {
+        if (__builtin_expect(!!(v6 != (uint64_t)class_146194cc0__vf9), 0)) {
             v7 = (uint64_t)class_146194cc0__vf9;
             v4 = ((fn_t)v6)(v5, v7);
         } else {
@@ -53,7 +53,7 @@ void sub_1450556f0(void *a1, uint64_t a2)
         }
     }
     v8 = *(uint64_u *)(*(uint64_u *)v4 + 8);
-    if (v8 != (uint64_t)class_14655b9a0__vf1) {
+    if (__builtin_expect(!!(v8 != (uint64_t)class_14655b9a0__vf1), 0)) {
         v9 = ((fn_t)v8)(v4);
     } else {
         v9 = *(uint64_u *)&g_146c38ee8;
@@ -89,11 +89,11 @@ void sub_1450557a0(struct s_1450557a0_0 *a1, struct s_1450557a0_1 *a2, uint64_t 
     uint8_t local_58[24];
 
     v1 = a2->f0x8_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return;
     }
     local_b0 = a3;
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 0)) {
         v2 = (struct s_1450557a0_33 *)local_b0;
         v3 = v2->f0x0_64;
         v4 = v2->f0x8_64;
@@ -140,10 +140,10 @@ void sub_1450557a0(struct s_1450557a0_0 *a1, struct s_1450557a0_1 *a2, uint64_t 
         sub_145055e20(v11, v12, local_68);
         v14 = sub_1450559f0(v11, v12);
         v15 = sub_145055a10(v11, v12);
-        v16 = *(uint16_u *)&local_68[4];
         v17 = *(uint64_u *)&local_a8[16];
-        *(uint32_u *)local_88 = *(uint32_u *)local_68;
+        v16 = *(uint16_u *)&local_68[4];
         *(uint16_u *)&local_88[4] = v16;
+        *(uint32_u *)local_88 = *(uint32_u *)local_68;
         *(uint32_u *)local_60 = 0;
         *(uint16_u *)&local_60[4] = 0xff00;
         v18 = sub_145055f40(v13, 1, 0, local_60, v17, v15, (uint8_t)v14, local_88);
@@ -159,8 +159,8 @@ void sub_1450559a0(struct s_145055a70_0 *a1, uint64_t a2)
 
     local_28 = a2;
     *(ptr_u *)local_20 = &local_28;
-    *(ptr_u *)&local_20[8] = (void *)sub_1422ac430;
     *(ptr_u *)&local_20[16] = (void *)sub_1401167b0;
+    *(ptr_u *)&local_20[8] = (void *)sub_1422ac430;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
     sub_145055a70(a1, local_20);
     return;
@@ -178,7 +178,7 @@ uint64_t sub_145055a10(struct s_145055a10_0 *a1, struct s_145055a10_1 *a2)
 {
     uint64_t v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         if (a2 == NULL) {
             return 0;
         }
@@ -196,7 +196,7 @@ int32_t class_14659e6c0__vf4(struct class_14659e6c0 *self)
     uint8_t v1;
 
     v1 = *(uint8_t *)(self->f0x8_64 + 28);
-    if (v1 > 40) {
+    if (__builtin_expect(!!(v1 > 40), 0)) {
         return 0;
     }
     return *(uint8_t *)(g_1466de9d0 + (uint64_t)v1 * 3);
@@ -215,7 +215,7 @@ void sub_145055a70(struct s_145055a70_0 *a1, uint64_t a2)
 
     local_78 = a2;
     v1 = (struct s_145055d30_0 *)a1->f0x8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         *(ptr_u *)local_60 = &local_78;
         *(ptr_u *)&local_60[8] = (void *)sub_14231f700;
         *(ptr_u *)&local_60[16] = (void *)sub_1401167b0;
@@ -267,7 +267,7 @@ void sub_145055b70(struct s_145055b70_0 *a1, struct s_145055b70_0 *a2, struct s_
         if (v2 == 16) {
             v6 = a6;
             v7 = a5;
-            if (v7 == 0) {
+            if (__builtin_expect(!!(v7 == 0), 0)) {
                 ((fn_t)v6)(a1, a2, a3, a4); return;
             }
             ((fn_t)v6)(v7, a1, a2, a4); return;
@@ -278,7 +278,7 @@ void sub_145055b70(struct s_145055b70_0 *a1, struct s_145055b70_0 *a2, struct s_
         v9 = (struct s_145055b70_0 *)local_38;
         v10 = (struct s_145055b70_0 *)a4->f0x0_64;
         v11 = a4->f0x8_64;
-        if (v10 == NULL) {
+        if (__builtin_expect(!!(v10 == NULL), 0)) {
             v10 = a1;
             a1 = a2;
             a2 = v9;

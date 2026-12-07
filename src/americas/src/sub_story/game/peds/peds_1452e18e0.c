@@ -22,18 +22,18 @@ int32_t sub_1452e18e0(struct s_1452e18e0_0 *a1, uint32_t a2)
     uint32_t local_28;
     uint32_t local_24;
 
-    if ((uint8_t)sub_1452e1ab0(a1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1452e1ab0(a1) == 0), 1)) {
         return 0;
     }
     v1 = (void *)a1->f0x0_64;
     v2 = *(uint64_u *)(v1 + 96);
-    if (v2 != (uint64_t)sub_1456b1090) {
+    if (__builtin_expect(!!(v2 != (uint64_t)sub_1456b1090), 0)) {
         v3 = ((fn_t)v2)(a1, sub_1456b1090);
         v1 = (void *)a1->f0x0_64;
         if ((uint8_t)v3 != 0) goto L_b6;
     }
     v4 = *(uint64_u *)(v1 + 88);
-    if (v4 != (uint64_t)sub_145ee3470) {
+    if (__builtin_expect(!!(v4 != (uint64_t)sub_145ee3470), 0)) {
         if (((uint8_t (*)(FD_ANYARGS))((fn_t)v4))(a1, sub_145ee3470)   != 0) {
             return 0;
         }
@@ -43,7 +43,7 @@ int32_t sub_1452e18e0(struct s_1452e18e0_0 *a1, uint32_t a2)
     }
 L_b6:
     v5 = *(uint64_u *)(v1 + 840);
-    if (v5 != (uint64_t)sub_14369b620) {
+    if (__builtin_expect(!!(v5 != (uint64_t)sub_14369b620), 0)) {
         if (((uint8_t (*)(FD_ANYARGS))((fn_t)v5))(a1)   != 0) {
             return 0;
         }
@@ -69,7 +69,7 @@ L_b6:
                     v8 = v12;
                 } else {
                     v8 = v9->f0x0_64;
-                    if (v8 != 0) {
+                    if (__builtin_expect(!!(v8 != 0), 1)) {
                         v8 = v8 + (uint32_t)v7 * v9->f0x8_32;
                         if (v8 == *(uint64_u *)&g_14ab56e38) {
                             return 0;
@@ -79,7 +79,7 @@ L_b6:
             }
         }
     }
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 149))(a1, v8)   == 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a1, 149))(a1, v8)   == 0), 1)) {
         return 0;
     }
     if ((uint8_t)sub_145073680(a1) == 0) {
@@ -117,11 +117,11 @@ int8_t sub_1452e1ab0(struct s_1452e1ab0_0 *a1)
         return v2;
     }
     v3 = a1->f0xd8_32;
-    if (((v1 == 16) & (uint8_t)((v3 >> 14) & 1)) != 0) {
+    if (__builtin_expect(!!(((v1 == 16) & (uint8_t)((v3 >> 14) & 1)) != 0), 1)) {
         return v2;
     }
     v4 = *(uint64_u *)(a1->f0x0_64 + 1112);
-    if (v4 != (uint64_t)sub_14369b7e0) {
+    if (__builtin_expect(!!(v4 != (uint64_t)sub_14369b7e0), 0)) {
         v4 = ((fn_t)v4)(a1, v1, v3, sub_14369b7e0);
         if ((uint8_t)v4 == 0) {
             return 0;

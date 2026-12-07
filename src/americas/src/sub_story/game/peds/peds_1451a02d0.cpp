@@ -22,7 +22,7 @@ void class_146484d80::vf15(struct s_140007b80_0 *a2)
         if (v3 != 0) {
             v4 = a2->f0x0_64;
             v5 = a2->f0x8_64;
-            if (v4 == 0) {
+            if (__builtin_expect(!!(v4 == 0), 0)) {
                 v6 = ((fn_t)v5)(v3);
             } else {
                 v6 = ((fn_t)v5)(v4, v3);

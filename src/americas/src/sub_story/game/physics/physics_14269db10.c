@@ -9,7 +9,7 @@ void sub_14269db10(uint64_t a1)
     uint64_t v1, v2;
 
     v1 = *(uint64_u *)&g_149e1dac0;
-    if (v1 <= a1) {
+    if (__builtin_expect(!!(v1 <= a1), 1)) {
         if (v1 + *(uint64_u *)&g_149e1dac8 > a1) {
             return;
         }

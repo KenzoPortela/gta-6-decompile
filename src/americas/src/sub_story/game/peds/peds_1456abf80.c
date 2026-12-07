@@ -56,7 +56,7 @@ void sub_1456ac000(struct class_1461ecda0 *a1, uint64_t a2)
     *(uint64_u *)&local_48[4] = 0x16880000000b;
     v2 = *(uint64_u *)&g_149e1dac0;
     v3 = a2 - v2;
-    if (a2 >= v2 && v2 + *(uint64_u *)&g_149e1dac8 > a2) {
+    if (__builtin_expect(!!(a2 >= v2 && v2 + *(uint64_u *)&g_149e1dac8 > a2), 0)) {
         a2 = v3 + *(uint64_u *)&g_149e1dad0;
     }
     *(uint64_u *)&local_48[16] = a2;
@@ -73,11 +73,11 @@ void sub_1456ac090(struct s_1456ac090_0 *a1, uint32_t a2)
     v1 = a2;
     v2 = (void *)sub_144d9c140(16, (v1 << 5) + (v1 << 6));
     v3 = a1->f0x4_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         memcpy(v2, a1->f0x8_64, ((uint64_t)v3 << 5) + ((uint64_t)v3 << 6));
     }
     v4 = a1->f0x8_64;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         sub_144d9c130(v4);
     }
     a1->f0x8_64 = (uint64_t)v2;
@@ -98,7 +98,7 @@ void sub_1456ac100(struct s_1456ac100_0 *a1, void *a2, void *a3)
     v1 = a1->f0x10_32;
     v2 = (v1 >> 26) & 3;
     *(uint32_u *)&local_58[8] = v1 & 0x3ffffff;
-    if (v2 != 1) {
+    if (__builtin_expect(!!(v2 != 1), 0)) {
         if (v2 != 2) {
             if (v2 == 0) {
                 v3 = 8;

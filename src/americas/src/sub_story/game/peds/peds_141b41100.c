@@ -9,7 +9,7 @@
 void sub_141b41100(struct s_141b41100_0 *a1, void *a2, float a3)
 {
     struct s_141b41100_32 *v1;
-    uint32_t v2, v5, v6, v7, v30, v31, v32, v33;
+    int32_t v2, v5, v6, v7, v30, v31, v32, v33;
     uint64_t v3, v13, v28, v29;
     void *v4, *v8, *v11;
     struct s_141b41100_33 *v9;
@@ -41,7 +41,7 @@ void sub_141b41100(struct s_141b41100_0 *a1, void *a2, float a3)
     do {
         v8 = (void *)(v1->f0x0_64 + v1->f0x8_32 * (uint32_t)v3);
         v9 = *(ptr_u *)(v8 + 104);
-        if (v9 != NULL) {
+        if (__builtin_expect(!!(v9 != NULL), 1)) {
             v10 = v9->f0x58_16;
             if (v10 != 0) {
                 v11 = (void *)v9->f0x50_64;
@@ -65,7 +65,7 @@ void sub_141b41100(struct s_141b41100_0 *a1, void *a2, float a3)
                     if (!(v12 > v27)) goto continue_b12;
                     v28 = a1->f0x0_64;
                     v29 = a1->f0x8_64;
-                    if (v28 == 0) {
+                    if (__builtin_expect(!!(v28 == 0), 1)) {
                         ((fn_t)v29)(v11, v8, v16, v23);
                         v12 = v27;
                     } else {

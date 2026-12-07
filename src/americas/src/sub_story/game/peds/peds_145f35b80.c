@@ -9,7 +9,7 @@ uint64_t sub_145f35b80(uint32_t a1, void *a2, uint64_t a3)
     void *v5, *v8;
     uint8_t v7, v11;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return 0;
     }
     if (a3 == 0) {
@@ -30,16 +30,16 @@ uint64_t sub_145f35b80(uint32_t a1, void *a2, uint64_t a3)
             v5 = a2 + v9;
             v10 = *(uint64_u *)v5;
             v11 = v10 != 0;
-            if ((v11 & (v10 != a3)) == 0) {
+            if (__builtin_expect(!!((v11 & (v10 != a3)) == 0), 1)) {
                 v7 = v11;
-                if (v7 != 0) {
+                if (__builtin_expect(!!(v7 != 0), 0)) {
                     return (uint64_t)v5;
                 }
                 return 0;
             }
         }
     }
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         return (uint64_t)v5;
     }
     return 0;

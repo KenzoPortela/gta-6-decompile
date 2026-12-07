@@ -23,7 +23,7 @@ void sub_1441ad040(uint32_t a1, void *a2, void *a3, uint32_t a4, uint64_t a5, ui
         v4 = (v3 << 3) + (v3 << 6);
         v5 = 0;
         do {
-            if (*(uint32_u *)(a2 + v5 + 8) == v2) {
+            if (__builtin_expect(!!(*(uint32_u *)(a2 + v5 + 8) == v2), 0)) {
                 v6 = v2;
                 *(uint32_u *)a3 = v6;
                 return;
@@ -31,7 +31,7 @@ void sub_1441ad040(uint32_t a1, void *a2, void *a3, uint32_t a4, uint64_t a5, ui
             v5 = v5 + 72;
         } while (v4 != v5);
     }
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         v6 = 0;
         *(uint32_u *)a3 = v6;
         return;

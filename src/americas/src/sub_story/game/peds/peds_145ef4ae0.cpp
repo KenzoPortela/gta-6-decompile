@@ -8,7 +8,7 @@ uint64_t class_146517f10::vf81()
     void *v1;
 
     v1 = (void *)this->f0x1b0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return VCALL(v1, 81)(v1);
     }
     return 0;

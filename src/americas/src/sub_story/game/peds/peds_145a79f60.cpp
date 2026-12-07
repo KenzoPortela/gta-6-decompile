@@ -32,7 +32,7 @@ int64_t sub_145a79fa0(void *a1)
 {
     uint64_t v1;
 
-    if ((uint8_t)sub_145a79fe0() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145a79fe0() != 0), 0)) {
         v1 = sub_14375e070(a1);
     } else {
         v1 = sub_141d02b80(a1);
@@ -92,7 +92,7 @@ uint64_t sub_145a7a070(struct s_141ca1cd0_0 *a1, float a2, void *a3)
     *(ptr_u *)local_a0 = (void *)&g_1466259a0;
     *(ptr_u *)&local_a0[16] = (void *)&g_1466259f8;
     v1 = *(ptr_u *)&local_a0[24];
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     *(ptr_u *)local_a0 = (void *)&g_146209118;

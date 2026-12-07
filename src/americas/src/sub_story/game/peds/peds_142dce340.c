@@ -8,7 +8,7 @@ uint64_t sub_142dce340(struct s_142dce340_0 *a1)
     uint64_t v2, v3;
 
     v1 = a1->f0x70_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         a1->f0x79_8 = 1;
         return v1;
     }

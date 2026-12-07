@@ -33,7 +33,7 @@ void sub_144faf030(struct s_144faf030_0 *a1, float a2, void *a3)
     uint32_t v1;
 
     v1 = a1->f0x20_32;
-    if (((v1 != 0) | (a1->f0x1a0_32 == 0)) == 0) {
+    if (__builtin_expect(!!(((v1 != 0) | (a1->f0x1a0_32 == 0)) == 0), 0)) {
         a1->f0x8d0_32 = 0;
         return;
     }

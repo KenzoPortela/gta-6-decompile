@@ -24,8 +24,8 @@ int8_t sub_1455d3e10(void *a1, void *a2, int32_t a3, void *a4)
         if (v_fcmp_olt32x4(*(uint128_t *)(a4 + (((uint32_t)(v4 >> 32) << 10) | v5)), v1) != 0 || v_fcmp_olt32x4(*(uint128_t *)(a4 + (((uint32_t)(v4 >> 96) << 10) | ((uint32_t)(v4 >> 64) << 4))), v1) != 0) {
             return v6;
         }
-        v7 = v3 + 2;
         v2 = v2 + 32;
+        v7 = v3 + 2;
         v3 = v7;
     } while (v3 < a3);
     return 0;

@@ -49,14 +49,14 @@ void sub_14053dce0(struct s_14053dce0_0 *a1, struct s_14053dce0_1 *a2, void *a3,
     a1->f0x1b8_64 = (uint64_t)v4;
     sub_14053e560(a1, v4->f0x54_32);
     v5 = a1->f0x213_8;
-    if ((int8_t)a2->f0x10_8 > -1) {
+    if (__builtin_expect(!!((int8_t)a2->f0x10_8 > -1), 0)) {
         v6 = v5 | 0x80;
     } else {
         v6 = v5 & 0x7f;
     }
     a1->f0x213_8 = v6;
     v7 = (struct s_14053dce0_35 *)sub_14053e4c0(a2->f0x4_32);
-    if (v7 == NULL) {
+    if (__builtin_expect(!!(v7 == NULL), 0)) {
         v7 = (struct s_14053dce0_35 *)&g_147bdff58;
     }
     sub_14053e3d0(a1, v7->f0x15_8);
@@ -64,7 +64,7 @@ void sub_14053dce0(struct s_14053dce0_0 *a1, struct s_14053dce0_1 *a2, void *a3,
     sub_14053e3e0(a1, v7->f0x19_8);
     sub_144f9b690(a1, 4096, v7->f0x1a_8);
     sub_144f9b690(a1, 2048, a2->f0x13_8 & 1);
-    if ((v1->f0x25_8 & 2) != 0) {
+    if (__builtin_expect(!!((v1->f0x25_8 & 2) != 0), 0)) {
         v8 = v1->f0x114_32;
         v9 = v1->f0x11c_32;
         v10 = v1->f0x110_32;
@@ -74,8 +74,8 @@ void sub_14053dce0(struct s_14053dce0_0 *a1, struct s_14053dce0_1 *a2, void *a3,
         v14 = v10 * 0x19660d + 0x3c6ef35f + (v13 + 0x3c6ef35f) * (v12 + 0x3c6ef35f);
         v15 = (v11 + 0x3c6ef35f) * v14 + (uint64_t)v12 + 0x3c6ef35f;
         v16 = v15 * v14 + (uint64_t)v11 + 0x3c6ef35f;
-        v17 = v16 * v15 + (uint64_t)v13 + 0x3c6ef35f;
         v18 = (v15 >> 16) ^ v15;
+        v17 = v16 * v15 + (uint64_t)v13 + 0x3c6ef35f;
         v19 = ((v17 >> 16) ^ v17) * v18 + ((v14 >> 16) ^ v14);
         v20 = v1->f0xf0_16;
         v21 = ((uint64_t)((v19 << 16) | v20) << 32) | (((v16 >> 16) ^ v16) * v19 + v18);
@@ -102,7 +102,7 @@ void sub_14053dce0(struct s_14053dce0_0 *a1, struct s_14053dce0_1 *a2, void *a3,
     a1->f0x208_16 = v32;
     a1->f0x1c0_64 = 0;
     v34 = a2->f0xc_32;
-    if (v34 != 0) {
+    if (__builtin_expect(!!(v34 != 0), 0)) {
         v35 = *(uint32_u *)&g_147c174d8;
         if (v35 != 0) {
             v36 = a2->f0x12_8;
@@ -221,7 +221,7 @@ void sub_14053dce0(struct s_14053dce0_0 *a1, struct s_14053dce0_1 *a2, void *a3,
     }
 break_b9:
     v90 = (void *)sub_14053e510(v1->f0xc8_32);
-    if (v90 == NULL) {
+    if (__builtin_expect(!!(v90 == NULL), 0)) {
         v90 = (void *)&g_147be0208;
     }
     a1->f0x212_8 = *(uint8_t *)(v90 + 35);

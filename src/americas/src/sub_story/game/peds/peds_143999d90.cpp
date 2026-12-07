@@ -57,15 +57,15 @@ struct class_14651eb00 *class_14651eb00::ctor(struct class_14651eb20 *a2, struct
     this->f0x50_32 = 0;
     this->f0x58_64 = 0;
     *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
-    this->f0x28_64 = 0;
     v1 = (struct s_143999e10_32 *)a3->f0x10_64;
     v2 = v1->f0x10_16;
-    this->f0x28_32 = (uint32_t)v2 - 1;
+    this->f0x28_64 = 0;
     v3 = (void *)v1->f0x8_64;
+    this->f0x28_32 = (uint32_t)v2 - 1;
     this->f0x30_32 = *(uint32_u *)v3;
     this->f0x34_32 = *(uint32_u *)(((char *)(v3)) + ((uint64_t)(v2 > 1) << 2));
     v4 = (struct s_143999d90_1 *)a3->f0x20_64;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         v5 = (struct s_143999d90_0 *)sub_144f97130(24);
         if (v5 != NULL) {
             sub_143999d90(v5, v4);

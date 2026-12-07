@@ -22,7 +22,7 @@ void sub_1455b1870(struct class_14618cd18 *a1)
     v5 = 0;
     v6 = v1;
     do {
-        if (v2 != 1) {
+        if (__builtin_expect(!!(v2 != 1), 1)) {
             v7 = v4 + v5;
             __unknown("unlifted vcvtph2ps",   *(uint16_u *)(v7 + 40),   &v8);
             if (!(as_f32((uint32_t)v8) >= 0.0f)) {
@@ -54,7 +54,7 @@ void sub_1455b1870(struct class_14618cd18 *a1)
         v16 = v4 + v5;
         v17 = *(uint64_u *)v16;
         __unknown("unlifted vcvtph2ps",   *(uint16_u *)(v16 + 50),   &v18);
-        if ((!f32_lessgreater(as_f32((uint32_t)v18), 0.0f) & !f32_unordered(as_f32((uint32_t)v18), 0.0f)) == 0) {
+        if (__builtin_expect(!!((!f32_lessgreater(as_f32((uint32_t)v18), 0.0f) & !f32_unordered(as_f32((uint32_t)v18), 0.0f)) == 0), 0)) {
             if (((uint32_t)v17 & 0x80001) != 0) {
                 v19 = v6 | 0x20000;
                 a1->f0xb8_32 = v19;

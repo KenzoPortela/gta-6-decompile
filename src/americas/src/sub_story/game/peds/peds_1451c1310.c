@@ -11,8 +11,8 @@ void sub_1451c1310(void *a1, void *a2, void *a3, void *a4)
     uint128_t local_18;
 
     v1 = *(uint128_t *)a4;
-    v2 = *(uint128_t *)a2;
     local_38 = *(uint128_t *)a3;
+    v2 = *(uint128_t *)a2;
     local_28 = v2;
     local_48 = v1;
     sub_1451c13a0(&local_18, &local_28, &local_38, &local_48);

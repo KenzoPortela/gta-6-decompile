@@ -19,7 +19,7 @@ __regs_t sub_14531ecf0(struct s_14531ecf0_0 *a1, uint128_t a2, uint64_t a3, uint
     uint64_t r10;
     uint64_t r11;
     uint64_t v1, v8, v9, v13, v14, v16;
-    uint32_t v2, v3, v4, v5, v6, v7, v12;
+    int32_t v2, v3, v4, v5, v6, v7, v12;
     uint16_t v10, v11;
     uint128_t v15;
     uint128_t local_58;

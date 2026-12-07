@@ -76,7 +76,7 @@ void class_14647f7a0::vf10()
 
     sub_140de7d80(((struct s_14020cfc0_34 *)(((char *)((void *)this)) + 208)));
     v1 = (void *)this->f0xf8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_140de7e20(v1);
     }
     ((struct class_14647f600 *)((struct class_14647f600 *)this))->vf10(); return;
@@ -159,8 +159,8 @@ void sub_140de7e80(uint32_t a1, struct s_140de7e80_1 *a2)
     if (v2 == NULL) {
         v3 = v1;
     } else {
-        v4 = (void *)v2->f0x4f8_64;
         v5 = ((a1 >> 16) ^ a1) * 0x85ebca6b;
+        v4 = (void *)v2->f0x4f8_64;
         v6 = v2->f0x4f0_32 - 1;
         v7 = ((v5 >> 13) ^ v5) * 0xc2b2ae35;
         v8 = (v7 >> 16) ^ v7;
@@ -177,7 +177,7 @@ void sub_140de7e80(uint32_t a1, struct s_140de7e80_1 *a2)
                 v16 = ctz32(v15);
                 if (*(uint32_u *)(((char *)(v14)) + (uint64_t)v16 * 24) != a1) goto continue_140de7fc1;
                 v17 = ((struct s_140c6fc10_34 *)(*(ptr_u *)(((char *)(v4)) + (uint64_t)(((v11 << 4) | v16) >> 4) * 400 + (uint64_t)(v16 & 0xf) * 24 + 24)));
-                if (v17 == NULL) {
+                if (__builtin_expect(!!(v17 == NULL), 1)) {
                     v3 = v1;
                     goto break_b13;
                 }
@@ -214,8 +214,8 @@ void sub_140de7e80(uint32_t a1, struct s_140de7e80_1 *a2)
                 v17->f0x8_64 = 4;
                 v17->f0x140_64 = 0;
                 v17->f0xf0_64 = 0;
-                v17->f0xf8_64 = 0xffffffff;
                 v17->f0x100_32 = 0xbf800000;
+                v17->f0xf8_64 = 0xffffffff;
                 v17->f0x104_16 = 0;
                 *(uint128_u *)(((char *)((void *)v17)) + 584) = 0;
                 *(uint128_u *)(((char *)((void *)v17)) + 596) = 0;
@@ -225,8 +225,8 @@ void sub_140de7e80(uint32_t a1, struct s_140de7e80_1 *a2)
                 v17->f0x14c_32 = 0;
                 v17->f0x148_32 = 4;
                 v17->f0x280_64 = 0;
-                v17->f0x230_64 = 0;
                 v17->f0x238_64 = 0xffffffff;
+                v17->f0x230_64 = 0;
                 v17->f0x240_32 = 0xbf800000;
                 v17->f0x244_16 = 0;
                 v17->f0x292_16 = 0;

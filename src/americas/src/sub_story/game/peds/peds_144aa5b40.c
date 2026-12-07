@@ -5,7 +5,7 @@
 
 void sub_144aa5b40(uint64_t a1, uint8_t a2)
 {
-    if ((uint32_t)(a1 + 1) > 13) {
+    if (__builtin_expect(!!((uint32_t)(a1 + 1) > 13), 0)) {
         return;
     }
     sub_142625cf0((uint32_t)a1, a2); return;

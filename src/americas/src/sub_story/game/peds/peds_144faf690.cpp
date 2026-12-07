@@ -23,7 +23,7 @@ void class_1461fffd0::dtor()
 
     this->vt = ((struct class_1461fffd0_vtbl *)((void *)&g_1461fffd0));
     v1 = (struct class_1462093e0 *)this->f0xd0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x18_32, 0xffffffff);
         if (v2 == 1) {
             v1->vt->vf0_deleting_dtor(v1, 1);

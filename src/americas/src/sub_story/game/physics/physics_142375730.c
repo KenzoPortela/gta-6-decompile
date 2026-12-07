@@ -216,7 +216,7 @@ void sub_142375e00(struct s_142375e00_0 *a1, struct s_142375e00_1 *a2, uint64_t 
 
 void sub_142375fa0(struct s_142375fa0_0 *a1, struct s_142375fa0_1 *a2, uint8_t a3, uint8_t a4, uint64_t a5)
 {
-    uint8_t v1;
+    int8_t v1;
     uint64_t v2, v6, v7, v9, v10, v11, v14, v15;
     void *v3, *v4, *v8, *v12, *v16;
     struct s_1423763b0_2 *v5;

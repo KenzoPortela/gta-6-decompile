@@ -18,8 +18,8 @@ void *sub_144fdec90(struct s_144fdec90_0 *a1)
         return NULL;
     }
     v2 = *(ptr_u *)&g_14abb6918;
-    v3 = v1 & 0xfffe0000;
     v4 = v1 & 0x1ffff;
+    v3 = v1 & 0xfffe0000;
     v5 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v4 << 2));
     v6 = ~v5 & v2->f0x30_32;
     v7 = v5 & 0x7fe0000;

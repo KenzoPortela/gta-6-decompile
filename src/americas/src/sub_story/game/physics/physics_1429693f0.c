@@ -14,7 +14,7 @@ void sub_1429693f0(struct s_1429693f0_0 *a1, uint128_t a2)
     a1->f0x9c_32 = v1;
     v2 = a1->f0x8_64;
     if (!(a1->f0x94_f32 >= 1.0f)) {
-        if (!(0.0f >= as_f32((uint32_t)v1))) {
+        if (__builtin_expect(!!(!(0.0f >= as_f32((uint32_t)v1))), 1)) {
             return;
         }
         v1 = 0;

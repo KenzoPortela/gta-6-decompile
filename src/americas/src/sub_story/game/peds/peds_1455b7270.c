@@ -9,7 +9,7 @@ int32_t sub_1455b7270(struct s_1455b7270_0 *a1, struct s_1455b7270_1 *a2, int32_
     uint32_t v1, v6;
     int32_t v2, v3, v4, v5;
 
-    if (a3 == -1 && a1->f0x21_8 != 0) {
+    if (__builtin_expect(!!(a3 == -1 && a1->f0x21_8 != 0), 0)) {
         return ((uint64_t)a2 & 0xffffffffffffff00) | 1;
     }
     if (a1->f0x20_8 != 1) {

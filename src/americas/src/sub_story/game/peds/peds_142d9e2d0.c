@@ -14,7 +14,7 @@ void sub_142d9e2d0(struct s_142d9e2d0_0 *a1, uint32_t a2)
 
     v1 = a1->f0x70_32;
     v2 = v1 * 1392 / 100;
-    if (a1->f0x74_32 == v2) {
+    if (__builtin_expect(!!(a1->f0x74_32 == v2), 0)) {
         return;
     }
     v3 = (void *)a1 + 128;

@@ -6,7 +6,7 @@
 
 int8_t sub_141a080b0(struct s_141a080b0_0 *a1, void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     struct s_141a080b0_32 *v2;
     void *v3;
     uint64_t v4;
@@ -25,7 +25,7 @@ int8_t sub_141a080b0(struct s_141a080b0_0 *a1, void *a2)
         v6 = v5 & 0x1ffff;
         v7 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v6 << 2));
         if ((~v7 & v2->f0x30_32) != 0 || (v7 & 0x7fe0000) != (v5 & 0xfffe0000) || v6 * v2->f0x8_32 + v2->f0x0_64 != (uint64_t)a2) goto continue_141a0810a;
-        if (*(uint32_u *)(v3 + 144) != -1) {
+        if (__builtin_expect(!!(*(uint32_u *)(v3 + 144) != -1), 0)) {
             return 1;
         }
         return *(uint32_u *)(v3 + 168) != -1;

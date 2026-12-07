@@ -6,7 +6,7 @@ int32_t sub_1456aac80(uint64_t a1)
 {
     uint32_t v1;
 
-    if ((uint32_t)(a1 - 24) > 1) {
+    if (__builtin_expect(!!((uint32_t)(a1 - 24) > 1), 0)) {
         if ((uint32_t)a1 == -1) {
             v1 = 0xffffffff;
         } else {

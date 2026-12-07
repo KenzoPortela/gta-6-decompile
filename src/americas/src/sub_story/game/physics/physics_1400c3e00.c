@@ -14,7 +14,7 @@ void sub_1400c3e00(struct s_1400c3e00_0 *a1, int32_t a2)
     v2 = VCALL(a1, 5)(a1);
     v3 = a2;
     v4 = (void *)(v2 + (v3 << 3));
-    if (v4 != v1) {
+    if (__builtin_expect(!!(v4 != v1), 0)) {
         v5 = (void *)a1->f0x38_64;
         v6 = a1->f0x34_32;
         v7 = v5 + (v6 << 3);
@@ -56,7 +56,7 @@ void sub_1400c3e00(struct s_1400c3e00_0 *a1, int32_t a2)
         }
         a1->f0x34_32 = (uint32_t)v6 - (uint32_t)(v12 >> 3);
     }
-    if (v3 != a1->f0x84_32) {
+    if (__builtin_expect(!!(v3 != a1->f0x84_32), 0)) {
         a1->f0x84_32 = a2;
     }
     return;

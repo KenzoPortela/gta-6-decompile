@@ -4,7 +4,7 @@
 
 void sub_142d75590(struct s_142d75590_0 *a1, uint32_t a2, int32_t a3, uint32_t a4, uint32_t a5)
 {
-    uint8_t v1, v4;
+    int8_t v1, v4;
     int32_t v2;
     uint64_t v3;
 

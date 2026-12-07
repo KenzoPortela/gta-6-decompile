@@ -9,7 +9,7 @@ void sub_144722e70(void *a1)
     struct s_14595d420_0 *v1;
 
     v1 = *(ptr_u *)a1;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14595d420(v1, 1); return;
     }
     return;

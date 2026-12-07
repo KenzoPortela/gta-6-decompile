@@ -79,7 +79,7 @@ void sub_144993d30(struct s_144993d30_0 *a1, struct s_144993d30_1 *a2, struct s_
         return;
     }
     v1 = a2->f0x14_32;
-    if (v1 == 0 || v1 != a3->f0x14_32) {
+    if (__builtin_expect(!!(v1 == 0 || v1 != a3->f0x14_32), 1)) {
         return;
     }
     v2 = a2->f0x18_32;

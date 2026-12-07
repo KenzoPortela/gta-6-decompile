@@ -28,7 +28,7 @@ int32_t sub_1456b66c0(struct s_1456b66c0_0 *a1)
     int32_t v1;
 
     v1 = *(uint32_u *)&g_14a943768 - a1->f0x6c_32;
-    if (v1 >= (int32_t)a1->f0x70_32) {
+    if (__builtin_expect(!!(v1 >= (int32_t)a1->f0x70_32), 0)) {
         a1->f0x6c_32 = 0;
     }
     return v1;

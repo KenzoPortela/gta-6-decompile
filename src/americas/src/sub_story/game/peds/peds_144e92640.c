@@ -9,7 +9,7 @@ int32_t sub_144e92640(struct s_144e92640_0 *a1, uint64_t a2)
     uint64_t v2;
     uint32_t v3;
 
-    if (!((a1->f0x70_64 >> (a2 & 0x3f)) & 1)) {
+    if (__builtin_expect(!!(!((a1->f0x70_64 >> (a2 & 0x3f)) & 1)), 1)) {
         return 0xffffffff;
     }
     v1 = a1->f0x68_32;

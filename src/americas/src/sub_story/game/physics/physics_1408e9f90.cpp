@@ -18,7 +18,7 @@ uint64_t class_1465bcd70::vf2()
     v2 = ((~v1 << 1) & 2) | v1;
     v3 = v2;
     this->f0x50_8 = v2;
-    if ((v2 & 2) == 0) {
+    if (__builtin_expect(!!((v2 & 2) == 0), 0)) {
         v4 = 0;
     } else {
         v5 = this->vt->vf7(this);
@@ -66,7 +66,7 @@ int64_t class_1465bcd70::sub_1408ea090(float a2, uint64_t x1)
     int64_t v4;
 
     v1 = (struct class_146641680 *)this->f0x8_64;
-    if ((this->f0x50_8 & 1) == 0) {
+    if (__builtin_expect(!!((this->f0x50_8 & 1) == 0), 0)) {
         v2 = 1.0f - a2;
         v3 = (float)(int64_t)(uint64_t)v1->f0x38_32;
     } else {
@@ -87,7 +87,7 @@ uint64_t class_1465bcd70::sub_1408ea0d0()
     ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(*(uint32_u *)(this->f0x8_64 + 48),   &v1);
     this->f0x5c_32 = v1;
     v2 = (struct class_146641680 *)this->f0x8_64;
-    if (v2->f0x80_8 == 1) {
+    if (__builtin_expect(!!(v2->f0x80_8 == 1), 0)) {
         ((void (*)(FD_ANYARGS))sub_1419e4b80)(v2->f0x30_32,   &v3);
         this->f0x5c_32 = this->f0x5c_32 - (uint32_t)v3;
     }

@@ -95,15 +95,15 @@ uint64_t sub_142b67690(struct s_142b67690_0 *a1, void *a2, void *a3, void *a4, u
     if (v31 != 0) {
         v32 = (void *)a9;
         local_170 = (uint64_t)a1;
-        *(ptr_u *)local_d8 = &local_170;
         *(ptr_u *)&local_d8[8] = (void *)sub_142b67a20;
+        *(ptr_u *)local_d8 = &local_170;
         *(ptr_u *)&local_d8[16] = (void *)sub_1401167b0;
         *(ptr_u *)&local_d8[24] = (void *)sub_140004380;
         sub_1430d8ba0(v32 + 320, local_d8);
         v33 = *(uint128_t *)a2;
         v34 = *(uint128_t *)v1;
-        v35 = *(uint128_t *)a4;
         local_f8 = *(uint128_t *)a3;
+        v35 = *(uint128_t *)a4;
         local_e8 = v33;
         local_108 = v35;
         local_118 = v34;
@@ -448,7 +448,7 @@ void sub_142b683e0(struct s_142b683e0_0 *a1, void *a2, struct s_142b683e0_2 *a3,
         v85 = *(uint128_t *)v84;
         v86 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v85, v85, 4, 12, 5, 13, 6, 14, 7, 15), 16));
         v87 = v_fmuladd32x4(0x4200000042000000, v_shuffle64x2(v86, v86, 1, 3), v85);
-        if (a1->f0x90_8 != 1) {
+        if (__builtin_expect(!!(a1->f0x90_8 != 1), 0)) {
             local_248 = v87;
         } else {
             v88 = local_2a8;
@@ -852,7 +852,7 @@ uint128_t sub_142b69d70(struct s_142b69d70_0 *a1, uint128_t a2, uint128_t a3, vo
             }
         }
     L_b14:
-        if (v1 == 0.0f) {
+        if (__builtin_expect(!!(v1 == 0.0f), 0)) {
             return 0;
         }
         v2 = !f32_lessgreater(as_f32((uint32_t)a2), 0.0f);
@@ -941,7 +941,7 @@ float sub_142b69ec0(struct s_142b69ec0_0 *a1, uint128_t a2, void *a3)
     v47 = a1->f0x94_32;
     v48 = v_select32x4(insert128(v45, (uint32_t)-(int32_t)(v46 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v45, as_u32(v46), 0, 32));
     v49 = v_select32x4(insert128(v43, (uint32_t)-(int32_t)(as_f32((uint32_t)v43) <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v43) + 3.1415927f), v43, v48), v48);
-    if (v47 == 1) {
+    if (__builtin_expect(!!(v47 == 1), 1)) {
         if (as_f32((uint32_t)v49) > 0.0f) {
             v50 = as_f32((uint32_t)v49) + -6.2831855f;
             goto L_b5;

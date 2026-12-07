@@ -107,7 +107,7 @@ void class_1463f1b30::vf2(int32_t a2)
     uint8_t local_28[16];
 
     v1 = ((struct s_140050480_35 *)(*(ptr_u *)&g_14a922bd8));
-    if (v1->f0x14_32 == 0) {
+    if (__builtin_expect(!!(v1->f0x14_32 == 0), 0)) {
         sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146ddf668)), 1, 454, 0x718a97b2);
     } else {
         sub_141c82a90(((struct class_146395130 *)(v1)), ((char *)((void *)this)) + 8224);
@@ -117,8 +117,8 @@ void class_1463f1b30::vf2(int32_t a2)
     ((struct class_1463f1ac0 *)((struct class_1463f1ac0 *)this))->vf2((uint32_t)a2);
     sub_14572f940(((struct s_1413e4060_35 *)(((char *)((void *)this)) + 8224)));
     this->f0x2034_8 = 1;
-    if (a2 != 496295564) {
-        if (a2 > 309180551) {
+    if (__builtin_expect(!!(a2 != 496295564), 0)) {
+        if (__builtin_expect(!!(a2 > 309180551), 0)) {
             if (a2 != 309180552 && a2 != 1466921748 && a2 != 353001570) {
                 return;
             }
@@ -206,11 +206,11 @@ void sub_14572f940(struct s_14572f940_0 *a1)
 
 void sub_14572f950(struct class_1463f1b30 *a1, void *a2)
 {
-    uint16_t v1;
+    int16_t v1;
     uint64_t v2, v3;
     void *v4;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v1 = a1->f0x4e8_16;
         if (v1 == a1->f0x4ea_16) {
             v2 = (uint64_t)v1 + 16;
@@ -780,8 +780,8 @@ struct class_1463f0740 *class_1463f0740::ctor(struct s_1410d5e10_1 *a2)
     sub_1410d75f0(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 32)), 0x17ae107f, 0x486453f9, 0xd609028b);
     sub_1410d75f0(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 48)), 0x3708456, 0, 0xd609028b);
     sub_1410d75f0(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 64)), 0x2b5d6907, 0xbcc9a791, 0xd609028b);
-    this->f0x50_8 = 0;
     local_28 = 0;
+    this->f0x50_8 = 0;
     ((void * (*)(FD_ANYARGS))sub_145738df0)(this, sub_1433170b0, &local_28, 139);
     local_30 = (uint64_t)this;
     sub_1410d73d0(this, ((struct s_1401f45a0_32 *)(a2->f0x0_64)), 155, ((uint64_t)(&local_30)));
@@ -847,7 +847,7 @@ struct class_1463f0880 *class_1463f0880::ctor(struct s_1410d5e10_1 *a2)
     ((struct class_1463efe40 *)(this))->sub_1410d76a0(v1);
     ((struct class_1463efe40 *)(this))->sub_1410d76a0(v2);
     v3 = (struct class_1463f0140 *)sub_144f97130(144);
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         ((struct class_1463efe40 *)(this))->sub_1410d6f50(0);
     } else {
         sub_1410d7620(((struct s_1410d7620_0 *)(local_40)), this, ((struct s_1401f45a0_32 *)(a2->f0x0_64)), a2->f0x10_8);

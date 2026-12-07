@@ -7,7 +7,7 @@ int8_t sub_145ef67f0(void *a1, uint64_t a2)
     uint64_t rax;
     struct s_145ef67f0_32 *v1;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = a1 + 560;
         do {
             v1 = (struct s_145ef67f0_32 *)v1->f0x0_64;

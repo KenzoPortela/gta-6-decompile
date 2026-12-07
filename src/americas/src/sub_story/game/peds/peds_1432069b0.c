@@ -6,7 +6,7 @@ float sub_1432069b0(struct s_1432069b0_0 *a1, uint128_t a2, float a3)
 {
     float v1, v2;
 
-    if (!(0.0f > as_f32((uint32_t)a2))) {
+    if (__builtin_expect(!!(!(0.0f > as_f32((uint32_t)a2))), 0)) {
         v1 = f32_fma(as_f32((uint32_t)a2), a1->f0x10_f32, a3);
         if (!(1.0f > v1)) {
             a2 = 0x3f800000;

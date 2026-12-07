@@ -14,15 +14,15 @@ uint128_t sub_1409c7a60(struct s_1409c7a60_0 *a1, uint128_t a2)
         a1->f0xc_32 = 4;
         return v1;
     }
-    if (2.001f > as_f32((uint32_t)a2) && as_f32((uint32_t)a2) >= 1.501f) {
+    if (__builtin_expect(!!(2.001f > as_f32((uint32_t)a2) && as_f32((uint32_t)a2) >= 1.501f), 0)) {
         a1->f0xc_32 = 3;
         return 0x40001062;
     }
-    if (1.501f > as_f32((uint32_t)a2) && as_f32((uint32_t)a2) >= 1.001f) {
+    if (__builtin_expect(!!(1.501f > as_f32((uint32_t)a2) && as_f32((uint32_t)a2) >= 1.001f), 0)) {
         a1->f0xc_32 = 2;
         return 0x3fc020c5;
     }
-    if (!(1.001f > as_f32((uint32_t)a2)) || !(as_f32((uint32_t)a2) >= 0.101f)) {
+    if (__builtin_expect(!!(!(1.001f > as_f32((uint32_t)a2)) || !(as_f32((uint32_t)a2) >= 0.101f)), 1)) {
         a1->f0xc_32 = 0;
         return 0x3f8020c5;
     }

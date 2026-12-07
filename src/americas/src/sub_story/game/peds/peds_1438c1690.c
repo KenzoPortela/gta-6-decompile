@@ -8,7 +8,7 @@ void sub_1438c1690(struct class_1465176b0 *a1)
     uint64_t v1;
     uint32_t v2;
 
-    if ((a1->f0x100_8 & 0x10) == 0) {
+    if (__builtin_expect(!!((a1->f0x100_8 & 0x10) == 0), 0)) {
         return;
     }
     do {
@@ -22,7 +22,7 @@ void sub_1438c1690(struct class_1465176b0 *a1)
         a1->f0x130_64 = v1 | 0x1000;
     }
     v2 = a1->f0x1c0_32;
-    if ((v2 >> 8) & 1) {
+    if (__builtin_expect(!!((v2 >> 8) & 1), 0)) {
         a1->f0x1c0_32 = v2 & 0xfffffeff;
     }
     return;

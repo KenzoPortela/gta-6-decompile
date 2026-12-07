@@ -24,7 +24,7 @@ void *sub_144ed9ac0(struct s_144ed9ac0_0 *a1, struct s_144ed9ac0_1 *a2)
         v2 = (struct s_144ed9ac0_33 *)a2->f0x20_64;
         v1 = (struct s_144ed9ac0_34 *)v2->f0x20_64;
         v3 = *(ptr_u *)((void *)v2 + ((uint64_t)(v2->f0x38_64 != (uint64_t)a2) << 3) + 48);
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             a1->f0x0_64 = (uint64_t)v3;
             v3->f0x20_64 = 0;
             v4 = (struct s_144ed9ac0_33 *)a1->f0x8_64;
@@ -50,7 +50,7 @@ void *sub_144ed9ac0(struct s_144ed9ac0_0 *a1, struct s_144ed9ac0_1 *a2)
             *(ptr_u *)((void *)v1 + ((uint64_t)(v1->f0x38_64 == (uint64_t)v2) << 3) + 48) = v3;
             v3->f0x20_64 = (uint64_t)v1;
             v10 = (struct s_144ed9ac0_33 *)a1->f0x8_64;
-            if (v10 != NULL) {
+            if (__builtin_expect(!!(v10 != NULL), 0)) {
                 v11 = *(ptr_u *)&g_149dd71b0;
                 v12 = (uint64_t)(uint16_t)(((uint32_t)(uint64_t)v10 - v11->f0x8_32) / v11->f0x14_32) << 32;
                 v13 = v11->f0x0_64;

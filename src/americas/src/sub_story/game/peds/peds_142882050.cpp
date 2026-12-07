@@ -277,8 +277,8 @@ void class_1462fb020::sub_142882480()
     }
     *(ptr_u *)local_48 = &local_50;
     *(ptr_u *)&local_48[8] = (void *)sub_142882780;
-    *(ptr_u *)&local_48[16] = (void *)sub_1401167b0;
     local_50 = (uint64_t)this;
+    *(ptr_u *)&local_48[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_48[24] = (void *)sub_140004380;
     sub_141d8e6d0(((struct s_140007b80_0 *)(local_48)));
     v3 = *(uint128_t *)v1;

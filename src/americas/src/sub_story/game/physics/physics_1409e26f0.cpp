@@ -15,7 +15,7 @@
 
 uint64_t class_1466a5a40::vf13(void *a2)
 {
-    if ((uint8_t)sub_1409e2730(this->f0x198_32) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1409e2730(this->f0x198_32) != 0), 0)) {
         return sub_1409e2810(this, a2);
     }
     return sub_1409e2750(this, a2);
@@ -41,14 +41,14 @@ int8_t sub_1409e2750(struct class_1466a5a40 *a1, void *a2)
     void *v5, *v8, *v9;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
-    if (*(uint8_t *)&g_149fef293 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_149fef293 == 0), 0)) {
         v2 = *(uint32_u *)(((char *)(sub_144db7a60(((struct s_140214df0_32 *)(a1->f0x10_64))))) + 156);
         rax = sub_144da28f0(v2);
         if ((uint8_t)rax != 0) {
             v3 = 1;
         } else {
             v4 = a1->f0x198_32;
-            if (v4 == 0x1640b015) {
+            if (__builtin_expect(!!(v4 == 0x1640b015), 1)) {
                 v1 = (rsi & 0xffffffffffffff00) | *(uint8_t *)&g_149fef295;
                 v3 = v1;
             } else {
@@ -101,9 +101,9 @@ uint64_t sub_1409e2810(struct class_1466a5a40 *a1, void *a2)
     v6 = ((char *)(a2)) + 99;
     v7 = *(uint8_t *)v6;
     v8 = ((uint64_t)v2 & 0xffffffffffffff00) | v7;
-    *(uint8_t *)v4 = v5 | 0x80;
     *(uint8_t *)v6 = v7 | 0x82;
-    if (v3 == NULL || v3->f0x1d_8 != 1) {
+    *(uint8_t *)v4 = v5 | 0x80;
+    if (__builtin_expect(!!(v3 == NULL || v3->f0x1d_8 != 1), 0)) {
         if ((v5 & 0x20) == 0) {
             return v8;
         }
@@ -114,12 +114,12 @@ uint64_t sub_1409e2810(struct class_1466a5a40 *a1, void *a2)
             v11 = *(uint32_u *)(((char *)(sub_144db7a60(v9))) + 156);
             v12 = (uint32_t)sub_140bcf100(v11, 0) != 0x6fa34840;
             v8 = sub_1452da600(((void *)(v8)), v12);
-            if ((uint8_t)v8 != 0) {
+            if (__builtin_expect(!!((uint8_t)v8 != 0), 0)) {
                 return v8;
             }
         }
         v13 = a1->f0x1a8_32;
-        if (v13 == 0x1ffff) {
+        if (__builtin_expect(!!(v13 == 0x1ffff), 0)) {
             return v8;
         }
         v14 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe940));

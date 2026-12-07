@@ -11,7 +11,7 @@ int8_t sub_1456b2540(void)
     uint8_t v2;
 
     v1 = *(ptr_u *)&g_147666a48;
-    if (v1 == NULL || v1->f0x80_32 != 0) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x80_32 != 0), 0)) {
         v2 = 0;
     } else {
         v2 = *(uint32_u *)&g_147666994 != 1;

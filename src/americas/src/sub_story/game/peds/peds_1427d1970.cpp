@@ -196,7 +196,7 @@ uint64_t sub_1427d1bd0(struct s_1427d1bd0_0 *a1, struct s_1427d1bd0_1 *a2)
 {
     uint64_t v1;
     struct s_1427d1bd0_32 *v2;
-    int32_t v3;
+    uint32_t v3;
     uint32_t v4;
     uint32_t local_1c;
 
@@ -326,7 +326,7 @@ uint64_t class_1462f2540__vf33(uint64_t a1, uint64_t a2)
 {
     uint64_t v1;
 
-    if (*(int32_u *)&g_1478afa28 <= *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1478afa28 <= *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 1)) {
         return *(uint32_u *)&g_14999ac10 == (uint32_t)a2 ? (uint64_t)&g_1478afa18 : 0;
     }
     sub_1455db8cc(&g_1478afa28);
@@ -364,7 +364,7 @@ void sub_1427d1ef0(void)
 
 void sub_1427d1f30(uint64_t a1, struct class_1462f2540 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1462f2540 *)(a2))->ctor(); return;
     }
     return;
@@ -432,7 +432,7 @@ __regs_t class_1462f2540::vf14()
 {
     uint128_t v1;
     uint64_t v2, v5, v8, v9;
-    int32_t v3, v4;
+    uint32_t v3, v4;
     struct s_1411e2830_0 *v6;
     uint32_t v7;
     uint8_t local_c0[16];
@@ -452,7 +452,7 @@ __regs_t class_1462f2540::vf14()
         return __regs(  (uint32_t)v3,   v1);
     }
     v4 = *(uint32_u *)&g_14ab73138 - this->f0x80_32;
-    if (v4 >= v3) {
+    if (__builtin_expect(!!(v4 >= v3), 0)) {
         sub_1427d1b10(((struct class_1462f1ef0 *)(this)));
         return __tailcall(sub_140864100(((struct class_1462f1ef0 *)(this)), 0xff420245));
     }
@@ -530,14 +530,14 @@ void class_1462f2660::sub_1427d2270(struct s_142357a50_3 *a2)
     a2->f0x4_32 = this->f0x24_32;
     v2 = (v1 & 0xfd) | (this->f0x39_8 << 1);
     a2->f0x14_8 = v2;
-    a2->f0x8_32 = this->f0x28_32;
     v3 = (v2 & 0xfb) | (this->f0x3a_8 << 2);
+    a2->f0x8_32 = this->f0x28_32;
     a2->f0x14_8 = v3;
     a2->f0xc_32 = this->f0x2c_32;
     v4 = (v3 & 0xf7) | (this->f0x3a_8 << 3);
     a2->f0x14_8 = v4;
-    a2->f0x10_32 = this->f0x30_32;
     v5 = this->f0x3c_8 << 4;
+    a2->f0x10_32 = this->f0x30_32;
     a2->f0x14_8 = (v4 & 0xef) | v5;
     this->vt->vf25(this, a2, v5); return;
 }

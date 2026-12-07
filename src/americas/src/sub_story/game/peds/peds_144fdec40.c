@@ -14,8 +14,8 @@ void *sub_144fdec40(void *a1, uint32_t a2)
     if (a2 == 0x1ffff) {
         return a1;
     }
-    v1 = *(ptr_u *)&g_14a9ec8f0;
     v2 = a2 & 0x1ffff;
+    v1 = *(ptr_u *)&g_14a9ec8f0;
     v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));
     if ((a2 ^ v3) <= 0x1ffff) {
         v4 = v1->f0x30_32;

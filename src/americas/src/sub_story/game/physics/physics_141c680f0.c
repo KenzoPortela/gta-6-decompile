@@ -16,7 +16,7 @@ int8_t sub_141c680f0(struct s_141c680f0_0 *a1)
         v2 = 0;
     } else {
         v3 = a1->f0xd0_32 & 0x3800;
-        if (v3 != 2048) {
+        if (__builtin_expect(!!(v3 != 2048), 1)) {
             return sub_141c68120(a1);
         }
         v2 = 1;

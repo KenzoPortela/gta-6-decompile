@@ -19,7 +19,7 @@ void sub_1408f4670(struct s_1408f4670_0 *a1, struct s_1408f4670_1 *a2, uint8_t a
     uint8_t local_c8[64];
 
     v1 = (void *)a1->f0x30_64;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v2 = *(v256_u *)(v1 + 160);
         *(v256_u *)&local_c8[32] = *(v256_u *)(v1 + 192);
         *(v256_u *)local_c8 = v2;

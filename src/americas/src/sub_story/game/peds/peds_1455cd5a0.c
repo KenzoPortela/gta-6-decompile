@@ -63,7 +63,7 @@ void sub_1455cd5a0(struct s_1455cd5a0_0 *a1, struct s_1455cd5a0_1 *a2, struct s_
     v44 = *(uint128_t *)a3;
     v45 = *(uint128_t *)v17;
     v46 = *(uint128_t *)v19;
-    if (a4->f0xc_32 != 0) {
+    if (__builtin_expect(!!(a4->f0xc_32 != 0), 0)) {
         v47 = *(uint128_t *)((void *)a4 + 96);
         v48 = a4->f0x6c_32;
         v49 = v_shuffle32x4(v48, v48, 0, 0, 0, 0);

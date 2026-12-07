@@ -8,14 +8,14 @@ int8_t sub_143c92b50(uint64_t a1, uint64_t a2, struct s_143c92b50_2 *a3, uint64_
     uint64_t v1, v2;
 
     v1 = a5;
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 1)) {
         return 0;
     }
     if (!((v1 >> 48) & 1) || a3->f0x30_8 != 2) {
         return 0;
     }
     v2 = a4 & 0xffffffffffff;
-    if ((a2 & 0xffffffffffff) == v2) {
+    if (__builtin_expect(!!((a2 & 0xffffffffffff) == v2), 0)) {
         if ((a1 & 0x1000000000000) != 0) {
             return 0;
         }

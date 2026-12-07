@@ -16,8 +16,8 @@ void sub_142d9cbb0(uint32_t a1, void *a2, void *a3, void *a4)
         *(uint32_u *)a3 = v1;
         return;
     }
-    v2 = *(ptr_u *)&g_14abbe2e8;
     v3 = (uint64_t)a1 << 3;
+    v2 = *(ptr_u *)&g_14abbe2e8;
     v4 = 0;
     do {
         v5 = *(ptr_u *)(a2 + v4);

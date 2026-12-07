@@ -9,7 +9,7 @@ void class_146659830::sub_142107150(void *a2, void *a3)
     uint8_t local_10[16];
 
     v1 = this->f0xd0_16;
-    if (v1 == 0xffff) {
+    if (__builtin_expect(!!(v1 == 0xffff), 0)) {
         *(uint64_u *)a2 = 0xffffffff00000000;
     } else {
         *(uint64_u *)local_10 = this->f0xc8_64;

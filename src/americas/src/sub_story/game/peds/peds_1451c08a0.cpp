@@ -16,7 +16,7 @@ int32_t class_1463cd210::sub_1451c08a0()
 
     v1 = this->f0x15f0_32;
     if (this->f0x1640_32 != 0) {
-        if ((int32_t)v1 < 1) {
+        if (__builtin_expect(!!((int32_t)v1 < 1), 1)) {
             v2 = 0;
         } else {
             v3 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 7);
@@ -34,7 +34,7 @@ int32_t class_1463cd210::sub_1451c08a0()
     } else if ((int32_t)v1 < 1) {
         v2 = 0;
     } else {
-        if (v1 < 16) {
+        if (__builtin_expect(!!(v1 < 16), 0)) {
             v8 = 0;
             v9 = 0;
             v10 = 0;

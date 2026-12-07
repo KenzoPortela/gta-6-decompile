@@ -9,7 +9,7 @@ void sub_14211ae50(struct s_14211ae50_0 *a1)
     void *v2;
     uint64_t v3, v4, v5, v6, v7, v8, v9;
 
-    if ((a1->f0x2_8 & 1) == 0) {
+    if (__builtin_expect(!!((a1->f0x2_8 & 1) == 0), 0)) {
         v1 = a1->f0x48_16;
         if (v1 != 0) {
             v2 = (void *)a1->f0x40_64;
@@ -27,7 +27,7 @@ void sub_14211ae50(struct s_14211ae50_0 *a1)
             } while ((uint64_t)v2 != v3);
         }
     }
-    if (a1->f0x4a_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x4a_16 != 0), 0)) {
         v6 = a1->f0x40_64;
         if (v6 != 0) {
             sub_144d9c130(v6);

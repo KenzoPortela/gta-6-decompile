@@ -62,7 +62,7 @@ void sub_142a7f640(struct s_142a7f640_0 *a1, uint32_t a2)
                                 v31 = *(uint128_t *)v30;
                                 v32 = movemask8x16(v_select8x16(v31, v_neg8x16(v31), v31) & v_ne8x16(v31, 0));
                                 v33 = v32 == 0 ? 16 : ctz32(v32);
-                                if (v24 != v25) {
+                                if (__builtin_expect(!!(v24 != v25), 1)) {
                                     if (v33 == 0) break;
                                     v34 = v27 - 1;
                                     v35 = 0;
@@ -118,7 +118,7 @@ void sub_142a7f640(struct s_142a7f640_0 *a1, uint32_t a2)
                             v21 = v49;
                         } while (v21 != 0);
                     }
-                    if (movemask8x16(v_select8x16(v19, v_neg8x16(v19), v19) & v_ne8x16(v19, 0)) != 0) {
+                    if (__builtin_expect(!!(movemask8x16(v_select8x16(v19, v_neg8x16(v19), v19) & v_ne8x16(v19, 0)) != 0), 0)) {
                         return;
                     }
                     v7 = v17 + 1;

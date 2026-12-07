@@ -13,11 +13,11 @@ int8_t sub_1451a3710(struct s_1451a3710_0 *a1)
     struct s_1451a3710_33 *v6;
 
     v1 = a1->f0xc7_8 & 0xfe;
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 0)) {
         v2 = 0;
     } else {
         v3 = *(uint64_u *)&g_14ab760c8;
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 1)) {
             v4 = (struct s_1451a3710_32 *)(uint64_t)v1;
             return (a1->f0x25c_8 & 0x10) == 0;
         }

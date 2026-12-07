@@ -6,7 +6,7 @@ struct s_1407c2e40_1 *class_1466803a0::sub_1407c2e40(struct s_1407c2e40_1 *a2, u
 {
     uint128_t v1;
 
-    if (*(uint64_u *)(this->f0x8_64 + 40) == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)(this->f0x8_64 + 40) == 0), 0)) {
         a2->f0x0_8 = 1;
         a2->f0x8_64 = 0;
     } else {

@@ -22,7 +22,7 @@ int8_t sub_1454bfc10(uint64_t a1)
         v7 = v2 + (uint64_t)v6 * 144;
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_eq8x16(v8, v_shuffle8x16(v4, v4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             v10 = (uint16_t)v9;
             for (;;) {
                 v11 = ctz32(v10);

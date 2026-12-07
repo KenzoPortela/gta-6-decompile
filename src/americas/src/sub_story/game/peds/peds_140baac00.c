@@ -14,7 +14,7 @@ void sub_140baac00(struct s_140baac00_0 *a1)
     uint64_t v1;
     struct s_140baac00_32 *v2;
 
-    if ((a1->f0xa8_8 & 1) == 0) {
+    if (__builtin_expect(!!((a1->f0xa8_8 & 1) == 0), 0)) {
         return;
     }
     v1 = a1->f0x8_64 & 0xfffffffffffffff0;

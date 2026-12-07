@@ -76,7 +76,7 @@ void sub_1431f4e40(void *a1, void *a2)
     for (;;) {
         v12 = v2 - 1;
         sub_144ea55d0(local_52, ((char *)(a1)) + (v2 << 1) - 2);
-        if (v2 > v4) {
+        if (__builtin_expect(!!(v2 > v4), 0)) {
             v13 = v12;
         } else {
             v14 = v12;
@@ -219,7 +219,7 @@ void class_1463d76d0::vf2()
     }
     v7 = ((char *)((void *)this)) + 24;
     this->f0xc_32 = 0;
-    if (v7 != v1 && v1 != NULL) {
+    if (__builtin_expect(!!(v7 != v1 && v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x10_64 = (uint64_t)v7;

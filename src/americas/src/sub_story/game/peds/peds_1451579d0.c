@@ -6,8 +6,8 @@ void sub_1451579d0(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
 
-    v1 = *(uint128_t *)a3;
     v2 = *(uint128_t *)a2;
+    v1 = *(uint128_t *)a3;
     v3 = v_fmul32x4(v1, v1);
     v4 = v_fmul32x4(v_fsub32x4(*(uint128_t *)a4, v2), v1);
     v5 = (uint32_t)v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));

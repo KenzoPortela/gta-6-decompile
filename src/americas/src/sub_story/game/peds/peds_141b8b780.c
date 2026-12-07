@@ -19,7 +19,7 @@ void sub_141b8b780(struct s_141b8b780_0 *a1, struct s_141b8b780_1 *a2)
         v2 = v3;
     }
     v4 = a2->f0x10_32 - 1;
-    if (v4 < 5) {
+    if (__builtin_expect(!!(v4 < 5), 0)) {
         switch ((uint64_t)v4) {
         case 0:
             v2 = v2 | 2;
@@ -47,7 +47,7 @@ void sub_141b8b780(struct s_141b8b780_0 *a1, struct s_141b8b780_1 *a2)
     }
 L_b3:
     v5 = a2->f0xc_32;
-    if (v5 != 2) {
+    if (__builtin_expect(!!(v5 != 2), 0)) {
         if (v5 == 1) {
             v6 = v2 | 0x1000;
             a1->f0x38_32 = v6;
@@ -64,7 +64,7 @@ L_b3:
         a1->f0x38_32 = v8;
         v2 = v8;
     }
-    if (a2->f0x18_32 == 1) {
+    if (__builtin_expect(!!(a2->f0x18_32 == 1), 0)) {
         a1->f0x38_32 = v2 | 0x10000;
         a1->f0x3d_8 = 1;
     }

@@ -21,7 +21,7 @@ uint64_t sub_1453a3990(void *a1, uint64_t a2, uint32_t a3, uint32_t a4)
             v5 = v1 + a2;
             v6 = *(uint64_u *)(a1 + (v5 >> 4 << 3)) + ((uint64_t)((uint32_t)v5 & 0xf) << 3);
             v7 = *(uint32_u *)v6 & 0xfffffff;
-            if (v7 == v2) {
+            if (__builtin_expect(!!(v7 == v2), 0)) {
                 v8 = (*(uint32_u *)(v6 + 4) & 0xfffffff) < v3;
             } else {
                 v8 = v7 < v2;

@@ -52,8 +52,8 @@ void sub_142674610(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint3
     v27 = (uint32_t)(v24 >> 32) < (uint32_t)(v18 >> 32) ? (uint32_t)(v24 >> 32) : (uint32_t)(v18 >> 32);
     v28 = movemask64x2(v_sext32to64x2((uint64_t)v_eq32x4(v25, v_umin32x4(v25, v24)) ^ (uint64_t)v17));
     v29 = v28 & 1;
-    v30 = v29 != 0 ? (uint32_t)v25 : v26;
     v31 = v29 == 0 ? (uint32_t)v25 : v26;
+    v30 = v29 != 0 ? (uint32_t)v25 : v26;
     v32 = v28 & 2;
     v33 = v32 != 0 ? (uint32_t)(v25 >> 32) : v27;
     v34 = v32 == 0 ? (uint32_t)(v25 >> 32) : v27;
@@ -79,7 +79,7 @@ void sub_142674610(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint3
                     v44 = 0x800000;
                 } else {
                     v45 = *(uint32_u *)(v41 + ((uint64_t)(uint32_t)(v38 + v42) << 2));
-                    if ((~v45 & 0x3fffff) == 0) {
+                    if (__builtin_expect(!!((~v45 & 0x3fffff) == 0), 0)) {
                         v43 = 0.0f;
                         v44 = 0x800000;
                     } else {
@@ -174,8 +174,8 @@ void sub_142674a20(struct s_142674a20_0 *a1, uint128_t a2, uint128_t a3, uint128
     v26 = (void *)a1->f0x48_64;
     v27 = rcpps(v19);
     v28 = v_shuffle32x4(v11, (uint128_t)a7, 0, 1, 4, 3);
-    v29 = v21 + v18 - v25 + 1;
     v30 = v25;
+    v29 = v21 + v18 - v25 + 1;
     v31 = v7;
     v32 = 0;
     do {
@@ -209,7 +209,7 @@ void sub_142674a20(struct s_142674a20_0 *a1, uint128_t a2, uint128_t a3, uint128
             v51 = as_f32(rsqrtss(as_u32(v50)));
             v52 = as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v50) & as_u32(f32_fma(f32_fma(v51 * v51 * v50, -0.5f, 0.5f), v51, v51) * v50));
             v53 = as_f32((uint32_t)-(int32_t)(0.0f < v52) & as_u32(as_f32((uint32_t)v_shuffle64x2(v48, v48, 1, 2)) / v52));
-            if (v53 > *(float_u *)v3) {
+            if (__builtin_expect(!!(v53 > *(float_u *)v3), 0)) {
                 *(float_u *)v3 = v53;
                 v32 = *(uint8_t *)v40;
                 *(uint32_u *)v2 = v41;

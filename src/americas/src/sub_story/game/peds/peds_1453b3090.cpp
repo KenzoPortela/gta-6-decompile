@@ -83,7 +83,7 @@ uint128_t class_14667b360::vf20(void *a2, void *a3)
     v2 = self->f0x9a_16;
     *(ptr_u *)&local_138[16] = a2;
     *(ptr_u *)&local_118[40] = self;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
         v4 = 0;
     } else {
@@ -132,12 +132,12 @@ uint128_t class_14667b360::vf20(void *a2, void *a3)
             v16 = v16 + 16;
         } while (v2 != v17);
         *(ptr_u *)&local_138[24] = a3;
-        if ((uint32_t)v3 >= 2) {
+        if (__builtin_expect(!!((uint32_t)v3 >= 2), 1)) {
             v34 = (uint64_t)(uint32_t)v3 - 1;
-            v35 = v34 >> 1;
             v36 = (v34 << 5) + v4;
-            v37 = (v35 << 5) + v4;
+            v35 = v34 >> 1;
             v38 = (uint32_t)v3 >> 1;
+            v37 = (v35 << 5) + v4;
             for (;;) {
                 v39 = v38 - 1;
                 v40 = v4 + (v39 << 5);
@@ -154,14 +154,14 @@ uint128_t class_14667b360::vf20(void *a2, void *a3)
                         v46 = v45 << 1;
                         v44 = v46 + 1;
                         v47 = v46 + 2;
-                        if (!(*(float_u *)(v4 + (v44 << 5) + 16) > *(float_u *)(v4 + (v47 << 5) + 16))) {
+                        if (__builtin_expect(!!(!(*(float_u *)(v4 + (v44 << 5) + 16) > *(float_u *)(v4 + (v47 << 5) + 16))), 1)) {
                             v44 = v47;
                         }
                         *(v256_u *)(v4 + (v45 << 5)) = *(v256_u *)(v4 + (v44 << 5));
                         v45 = v44;
                     } while (v45 < v35);
                 }
-                if (((uint8_t)v3 & 1) == 0 && v44 == v35) {
+                if (__builtin_expect(!!(((uint8_t)v3 & 1) == 0 && v44 == v35), 0)) {
                     *(v256_u *)v37 = *(v256_u *)v36;
                     v44 = v34;
                 }
@@ -184,7 +184,7 @@ uint128_t class_14667b360::vf20(void *a2, void *a3)
                 *(float_u *)(v52 + 16) = v42;
                 *(uint64_u *)(v52 + 20) = v50;
                 *(uint32_u *)(v52 + 28) = v51;
-                if (v38 > 1) {
+                if (__builtin_expect(!!(v38 > 1), 1)) {
                     v38 = v39;
                 } else {
                     break;
@@ -218,7 +218,7 @@ uint128_t class_14667b360::vf20(void *a2, void *a3)
                     v65 = v64 << 1;
                     v63 = v65 + 1;
                     v66 = v65 + 2;
-                    if (!(*(float_u *)(v4 + (v63 << 5) + 16) > *(float_u *)(v4 + (v66 << 5) + 16))) {
+                    if (__builtin_expect(!!(!(*(float_u *)(v4 + (v63 << 5) + 16) > *(float_u *)(v4 + (v66 << 5) + 16))), 0)) {
                         v63 = v66;
                     }
                     *(v256_u *)(v4 + (v64 << 5)) = *(v256_u *)(v4 + (v63 << 5));
@@ -241,7 +241,7 @@ uint128_t class_14667b360::vf20(void *a2, void *a3)
                     v69 = v4 + (v68 << 5);
                     if (!(v59 > *(float_u *)(v69 + 16))) break;
                     *(v256_u *)(v4 + (v63 << 5)) = *(v256_u *)v69;
-                    if (v67 <= 1) {
+                    if (__builtin_expect(!!(v67 <= 1), 1)) {
                         v63 = 0;
                         break;
                     }
@@ -263,7 +263,7 @@ uint128_t class_14667b360::vf20(void *a2, void *a3)
         v75 = ((struct class_14667baa0 *)(*(ptr_u *)(self->f0x70_64 + ((uint64_t)v74 << 3))));
         *(uint128_t *)local_138 = v73;
         v76 = (uint64_t)v75->vt->vf20__purecall;
-        if (v76 == (uint64_t)class_14667c1b0__vf20) {
+        if (__builtin_expect(!!(v76 == (uint64_t)class_14667c1b0__vf20), 1)) {
             v77 = v_fmul32x4(v73, v73);
             v78 = v75->f0x2c_32;
             v79 = *(uint128_t *)(((char *)((void *)v75)) + 64);

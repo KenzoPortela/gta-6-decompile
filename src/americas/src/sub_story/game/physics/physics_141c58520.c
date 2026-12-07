@@ -30,7 +30,7 @@ void sub_141c58520(struct s_141c58520_0 *a1, int32_t a2, struct s_141c58520_2 *a
         } else {
             v2 = (int16_t)a1->f0x0_16 <= (int16_t)a3->f0x36_16;
         }
-        if ((int16_t)a3->f0x32_16 > (int16_t)a1->f0x8_16) {
+        if (__builtin_expect(!!((int16_t)a3->f0x32_16 > (int16_t)a1->f0x8_16), 0)) {
             v3 = 0;
         } else {
             v4 = a1->f0x2_16;
@@ -58,7 +58,7 @@ void sub_141c58520(struct s_141c58520_0 *a1, int32_t a2, struct s_141c58520_2 *a
             do {
                 v10 = a1->f0xc_16;
                 v11 = v8 + ((v9 + v10) << 4);
-                if ((*(uint8_t *)(v11 + 3) & 7) == 0) {
+                if (__builtin_expect(!!((*(uint8_t *)(v11 + 3) & 7) == 0), 1)) {
                     v12 = *(uint128_t *)((void *)a3 + 16);
                     v13 = *(uint128_t *)((void *)v7 + 144);
                     v14 = *(uint128_t *)((void *)v7 + 160);

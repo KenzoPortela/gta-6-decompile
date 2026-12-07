@@ -17,7 +17,7 @@ void sub_144db6460(struct s_144db6460_0 *a1, struct s_144db6460_1 *a2)
         return;
     }
     a1->f0x280_32 = v1 + 1;
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v2 = 0x1ffff;
     } else {
         v3 = a2->f0x30_8;

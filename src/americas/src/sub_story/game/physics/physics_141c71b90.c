@@ -11,7 +11,7 @@ int32_t sub_141c71b90(struct s_141c71b90_0 *a1)
     uint32_t v1;
     uint64_t v2;
 
-    if (a1->f0x4_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x4_8 == 0), 0)) {
         v1 = a1->f0x0_32;
         if (v1 == 0) {
             v2 = 0;
@@ -31,7 +31,7 @@ int32_t sub_141c71bc0(uint32_t a1)
     struct s_141c71bc0_32 *v2;
 
     v1 = *(uint32_u *)&g_14abcd9f8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return 0;
     }
     v2 = *(ptr_u *)(*(uint64_u *)&g_14abcd9f0 + ((uint64_t)(a1 % v1) << 3));

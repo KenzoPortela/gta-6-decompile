@@ -17,7 +17,7 @@ void sub_144e70190(void *a1, uint32_t a2)
 
 void sub_144e701d0(void *a1, void *a2, uint32_t a3)
 {
-    if ((uint16_t)a3 == 0xffff) {
+    if (__builtin_expect(!!((uint16_t)a3 == 0xffff), 0)) {
         *(uint32_u *)a2 = 0x3fffff;
         return;
     }

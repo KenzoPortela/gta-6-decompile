@@ -10,7 +10,7 @@ void class_1465d8f10::vf8()
     uint64_t v3, v4;
 
     v1 = this->f0x2c_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)this->f0x30_64;

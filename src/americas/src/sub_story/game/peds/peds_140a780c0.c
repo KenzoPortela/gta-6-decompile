@@ -22,7 +22,7 @@ void sub_140a780e0(struct s_140a780e0_0 *a1, void *a2)
 
     v1 = a1->f0x4_32;
     v2 = v1 - 1;
-    if (v2 < 0) {
+    if (__builtin_expect(!!(v2 < 0), 1)) {
         sub_140a781a0(a1); return;
     }
     v3 = (uint64_t)(uint32_t)v2 + 1;

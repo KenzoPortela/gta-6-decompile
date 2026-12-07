@@ -25,7 +25,7 @@ void sub_1450ec560(void)
 
     sub_140004b40(&g_14999b448);
     v1 = *(uint32_u *)&g_14999b468;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = (void *)g_14999b470;
@@ -39,7 +39,7 @@ void sub_1450ec560(void)
             v3 = v3 + 24;
         }
     }
-    if ((uint32_t)v2 == v1) {
+    if (__builtin_expect(!!((uint32_t)v2 == v1), 0)) {
         sub_1450ec650();
         sub_144d9dab0(&g_14999b448); return;
     }
@@ -47,7 +47,7 @@ void sub_1450ec560(void)
         v4 = (uint64_t)(uint32_t)v2 * 24;
         v5 = *(ptr_u *)(g_14999b478 + v4);
         if (v5 != NULL) {
-            if ((uint8_t)sub_1450ec630(v5) != 0 && (*(uint8_t *)(g_14999b481 + v4) & 0xa) == 2) {
+            if (__builtin_expect(!!((uint8_t)sub_1450ec630(v5) != 0 && (*(uint8_t *)(g_14999b481 + v4) & 0xa) == 2), 1)) {
                 sub_14022a0d0(v5);
             }
         }
@@ -101,9 +101,7 @@ void sub_1450ec650(void)
     *(uint64_u *)&local_928[48] = 0;
     *(uint64_u *)&local_8b8[24] = 256;
     *(uint128_t *)&local_928[32] = 0;
-    if (v1 == 0) {
-        v2 = 0;
-    } else {
+    if (__builtin_expect(!!(!(v1 == 0)), 1)) {
         v3 = (void *)g_14999b470;
         v2 = 0;
         while (*(uint32_u *)v3 == 0) {
@@ -111,15 +109,17 @@ void sub_1450ec650(void)
             if (v1 == v2) goto L_1450ec6e1;
             v3 = v3 + 24;
         }
+    } else {
+        v2 = 0;
     }
-    if ((uint32_t)v2 != v1) {
+    if (__builtin_expect(!!((uint32_t)v2 != v1), 1)) {
         v4 = 0;
         v5 = u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
         for (;;) {
             v6 = (uint64_t)(uint32_t)v2 * 24;
             v7 = *(ptr_u *)(g_14999b478 + v6);
             if (v7 != NULL) {
-                if ((uint8_t)sub_1450ec630(v7) != 0 && (*(uint8_t *)(g_14999b481 + v6) & 0xa) == 2) {
+                if (__builtin_expect(!!((uint8_t)sub_1450ec630(v7) != 0 && (*(uint8_t *)(g_14999b481 + v6) & 0xa) == 2), 0)) {
                     if ((uint32_t)v4 != 256) {
                         v8 = v4 + 1;
                         *(uint32_u *)&local_8b8[28] = v8;

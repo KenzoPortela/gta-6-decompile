@@ -20,7 +20,7 @@ void sub_140655d60(uint32_t a1, void *a2, struct s_140655d60_2 *a3)
             if (v2->f0x3c_32 == 0) goto continue_b8;
             v3 = a3->f0x0_64;
             v4 = a3->f0x8_64;
-            if (v3 == 0) {
+            if (__builtin_expect(!!(v3 == 0), 0)) {
                 v5 = ((fn_t)v4)(v2);
             } else {
                 v5 = ((fn_t)v4)(v3, v2);

@@ -52,7 +52,7 @@ void sub_143aa1120(struct s_143aa1120_0 *a1, void *a2, void *a3, struct s_143aa1
     v17 = v_fadd32x4(v_shuffle32x4(v16, v16, 0, 2, 4, 6), v_shuffle32x4(v16, v16, 1, 3, 5, 7));
     v18 = v_fadd32x4(v_shuffle32x4(v17, v17, 0, 2, 4, 6), v_shuffle32x4(v17, v17, 1, 3, 5, 7));
     v19 = v_fadd32x4(v18, u128(0x358637bd358637bd, 0x358637bd358637bd));
-    if ((v_fcmp_ugt32x4(v19, u128(0x3f8000003f800000, 0x3f8000003f800000)) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+    if (__builtin_expect(!!((v_fcmp_ugt32x4(v19, u128(0x3f8000003f800000, 0x3f8000003f800000)) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 1)) {
         v20 = v18 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
         v21 = v_fsub32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v20);
         v22 = rsqrtps(v21);

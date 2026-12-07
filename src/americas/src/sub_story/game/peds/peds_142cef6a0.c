@@ -64,7 +64,7 @@ void sub_142cefa20(void)
         if (*(uint64_u *)v1 == 0) goto continue_b2;
         sub_140004b40(&g_14abbf350);
         v3 = *(ptr_u *)v1;
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             sub_1452dfd90(v3, v1);
         }
         *(uint64_u *)v1 = 0;
@@ -212,8 +212,8 @@ int32_t sub_142cefa90(void *a1, void *a2, void *a3)
     local_28 = *(uint128_t *)a2;
     local_38 = *(uint128_t *)a1;
     sub_142cef6a0(v1, &local_38, &local_28);
-    v3 = *(uint32_u *)&g_1469ece78;
     v1->f0x40_32 = *(uint32_u *)a3;
+    v3 = *(uint32_u *)&g_1469ece78;
     *(uint32_u *)&g_1469ece78 = v3 <= (int32_t)v2 ? v2 : (uint32_t)v3;
     ((void (*)(FD_ANYARGS))sub_140ddc770)(__noarg);
     return v2;

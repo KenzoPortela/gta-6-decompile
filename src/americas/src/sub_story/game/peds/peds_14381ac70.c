@@ -8,7 +8,7 @@ int32_t sub_14381ac70(struct s_14381ac70_0 *a1, uint32_t a2)
 {
     uint64_t v1;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v1 = a1->f0x8_64 & 0xfffffffffffffff0;
         if (*(uint8_t *)(v1 + 250) == 1) {
             return sub_1414dc350(*(uint32_u *)(v1 + 156));

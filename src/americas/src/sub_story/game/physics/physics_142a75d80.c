@@ -9,7 +9,7 @@
 
 void sub_142a75d80(struct s_142a75d80_0 *a1, struct s_142a75d80_1 *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     float v2, v31, v32, v33, v34, v35, v37, v38, v39, v40, v41, v42, v43, v50, v52, v53, v54, v55, v56,
         v57, v58, v59, v60, v61, v62, v63, v64, v65;
     uint32_t v3, v4, v6, v66, v68, v69, v71, v72, v73, v75, v80, v81, v82, v84, v87, v98, v102;
@@ -79,9 +79,7 @@ void sub_142a75d80(struct s_142a75d80_0 *a1, struct s_142a75d80_1 *a2)
         v5 = (void *)sub_144d9c140(2, (uint64_t)v4 << 1);
     }
     v6 = a2->f0x4_32;
-    if (v6 == 0) {
-        v7 = 0;
-    } else {
+    if (!(v6 == 0)) {
         v8 = (void *)a2->f0x8_64;
         v9 = (uint128_t)as_u32(v2 + v2);
         *(uint128_t *)&local_198[96] = v9;
@@ -185,8 +183,8 @@ void sub_142a75d80(struct s_142a75d80_0 *a1, struct s_142a75d80_1 *a2)
             v71 = *(uint32_u *)local_2a8;
             v72 = local_294;
             local_2ac = v70;
-            *(uint32_u *)local_1ec = v71;
             *(uint32_u *)&local_1ec[4] = v72;
+            *(uint32_u *)local_1ec = v71;
             v73 = v_shuffle64x2(v13, v13, 1, 2);
             *(uint32_u *)&local_1ec[8] = v73;
             *(uint64_u *)&local_1ec[12] = 0;
@@ -214,8 +212,8 @@ void sub_142a75d80(struct s_142a75d80_0 *a1, struct s_142a75d80_1 *a2)
             v80 = local_290;
             v81 = local_288;
             *(uint16_u *)local_2a8 = v79;
-            *(uint32_u *)local_23c = v80;
             *(uint32_u *)&local_23c[4] = v81;
+            *(uint32_u *)local_23c = v80;
             v82 = v_shuffle64x2(v14, v14, 1, 2);
             *(uint32_u *)&local_23c[8] = v82;
             *(uint64_u *)&local_23c[12] = 0;
@@ -263,6 +261,8 @@ void sub_142a75d80(struct s_142a75d80_0 *a1, struct s_142a75d80_1 *a2)
             *(uint16_u *)(v5 + ((uint64_t)(uint32_t)(v10 + 23) << 1)) = v89 ? (uint32_t)v85 : (uint32_t)v83;
             v10 = v7;
         } while (v94 + 48 != *(uint64_u *)&local_280[24]);
+    } else {
+        v7 = 0;
     }
     v95 = *(ptr_u *)&local_280[16];
     v95->f0x64_32 = v7;

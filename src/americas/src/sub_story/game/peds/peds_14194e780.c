@@ -17,7 +17,7 @@ uint64_t sub_14194e7a0(uint64_t a1, uint16_t a2, uint32_t a3)
     uint32_t v3, v5;
     void *v4;
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         return 0;
     }
     if (a2 == 0) {

@@ -70,7 +70,7 @@ void sub_140428410(struct s_140428410_0 *a1, struct s_140428410_1 *a2, int32_t a
     a2->f0x0_64 = 0;
     a2->f0x8_32 = a3;
     a2->f0xc_32 = a4;
-    if (a1->f0xd_8 == 1 && a1->f0x19_8 == 1) {
+    if (__builtin_expect(!!(a1->f0xd_8 == 1 && a1->f0x19_8 == 1), 0)) {
         v2 = a1->f0x10_f32;
         v3 = (float)a4;
         if (v1 == 0) {

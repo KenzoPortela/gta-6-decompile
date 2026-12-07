@@ -14,7 +14,7 @@ int8_t sub_1414c4c20(struct s_1414c4c20_0 *a1)
     uint8_t v1;
     void *v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = (void *)a1->f0x348_64;

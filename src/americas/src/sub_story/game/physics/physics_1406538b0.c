@@ -5,7 +5,7 @@
 
 int8_t class_14664bf10__vf4(void)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = *(uint32_u *)(sub_144ed2680() + 56);
     return sub_1406538d0(v1);

@@ -29,7 +29,7 @@ void class_14668bde0::vf5(uint64_t a2)
 
     v1 = (struct s_144e29f30_2 *)this->f0x38_64;
     v2 = (struct s_144e29e80_32 *)this->f0x40_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = 112;
     } else {
         v3 = (uint64_t)((uint32_t)v2->f0x44_8 << 4) + 112;
@@ -88,7 +88,7 @@ void sub_144e29fd0(struct s_144e29fd0_0 *a1)
     void *v1, *v2;
     uint64_t v3, v4;
 
-    if (a1->f0xc_8 != 1) {
+    if (__builtin_expect(!!(a1->f0xc_8 != 1), 1)) {
         a1->f0x0_64 = 0;
         return;
     }
@@ -119,11 +119,11 @@ void sub_144e2a030(void *a1, struct class_14668b450 *a2, void *a3)
     uint128_t local_18;
 
     v1 = ((struct s_140001550_33 *)(*(ptr_u *)a1));
-    if (v1 != NULL && v1->f0x4_32 != 0) {
+    if (__builtin_expect(!!(v1 != NULL && v1->f0x4_32 != 0), 0)) {
         v2 = ((char *)(a1)) + 8;
-        local_18 = *(uint128_u *)a3;
         v3 = (uint64_t)a2->vt->vf11;
-        if (v3 != (uint64_t)class_14668b450__vf11) {
+        local_18 = *(uint128_u *)a3;
+        if (__builtin_expect(!!(v3 != (uint64_t)class_14668b450__vf11), 0)) {
             ((fn_t)v3)(a2, v1, v2, 0, &local_18);
         } else {
             class_14668b450__vf11(a2, v1, ((struct s_14002dec0_2 *)(v2)), __noarg, ((uint64_t)(&local_18)));

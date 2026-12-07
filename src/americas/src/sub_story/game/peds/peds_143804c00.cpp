@@ -186,10 +186,10 @@ void sub_143804f20(struct s_1453ba9a0_1 *a1, struct s_1453ba9a0_1 *a2, void *a3,
     v1 = (struct s_143804f90_3 *)a6;
     v2 = a7;
     v3 = a5;
-    if (((a4 > v2) | (a4 > v3)) == 0) {
+    if (__builtin_expect(!!(((a4 > v2) | (a4 > v3)) == 0), 0)) {
         sub_143804f90(a1, a2, a3, v1); return;
     }
-    if (v3 <= v2) {
+    if (__builtin_expect(!!(v3 <= v2), 0)) {
         sub_143805100(a1, a2, a3, ((struct s_140768020_0 *)(v1))); return;
     }
     sub_143805320(a1, a2, ((uint64_t)(a3)), a4, v3, ((uint64_t)(v1)), v2);
@@ -407,10 +407,10 @@ void sub_143805320(void *a1, void *a2, uint64_t a3, int64_t a4, uint64_t a5, uin
     v2 = a6;
     v3 = a7;
     if (a4 <= v1) {
-        v4 = a4 >> 1;
         v5 = a3 - (uint64_t)a2;
+        v4 = a4 >> 1;
         v6 = v4 * 96 + (uint64_t)a1;
-        if ((int64_t)v5 < 1) {
+        if (__builtin_expect(!!((int64_t)v5 < 1), 1)) {
             v7 = a2;
         } else {
             v8 = (v5 >> 5) * 0xaaaaaaaaaaaaaaab;
@@ -420,7 +420,7 @@ void sub_143805320(void *a1, void *a2, uint64_t a3, int64_t a4, uint64_t a5, uin
             do {
                 v11 = v8 >> 1;
                 v12 = ((char *)(v7)) + ((v11 + (v8 & 0xfffffffffffffffe)) << 5);
-                if (!(v9 > *(float_u *)*(uint64_u *)(((char *)(v12)) + 8))) {
+                if (__builtin_expect(!!(!(v9 > *(float_u *)*(uint64_u *)(((char *)(v12)) + 8))), 1)) {
                     v8 = v11;
                 } else {
                     v8 = ~v11 + v10;
@@ -506,7 +506,7 @@ uint64_t sub_1438055a0(struct s_1453ba9a0_1 *a1, struct s_1453ba9a0_1 *a2, void 
     struct s_1453ba9a0_1 *v14, *v16, *v32;
     uint8_t local_98[96];
 
-    if (a4 == 0) {
+    if (__builtin_expect(!!(a4 == 0), 0)) {
         a1 = (struct s_1453ba9a0_1 *)a3;
         return (uint64_t)a1;
     }
@@ -869,7 +869,7 @@ void class_1465104f0::vf5()
     uint128_t xmm7;
     uint128_t xmm6;
     int32_t v1;
-    uint32_t v2, v3, v7, v11, v16, v20, v26;
+    int32_t v2, v3, v7, v11, v16, v20, v26;
     uint64_t v4, v5, v6, v10, v14, v18, v19, v24;
     void *v8, *v9, *v12, *v17, *v21;
     struct class_1465104b0 *v13;
@@ -928,8 +928,8 @@ void class_1465104f0::vf5()
     v10 = v5 - 16;
     *(ptr_u *)v10 = &local_80;
     sub_140767480(v7, v8, 0, local_8c, __unset(stack_28));
-    v11 = this->f0x44_32;
     v12 = (void *)this->f0x48_64;
+    v11 = this->f0x44_32;
     *(ptr_u *)v10 = &local_7c;
     sub_140767480(v11, v12, 0, local_8c, __unset(stack_28));
     sub_140768d20(((struct class_1465104b0 *)(v9)), 0, 0.0, local_80);

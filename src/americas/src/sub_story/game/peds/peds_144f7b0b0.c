@@ -4,10 +4,10 @@
 
 void sub_144f7b0b0(uint32_t a1, void *a2)
 {
-    uint32_t v1;
+    int32_t v1;
     uint128_t v2, v3, v4;
 
-    if (a1 != 1) {
+    if (__builtin_expect(!!(a1 != 1), 0)) {
         v1 = a1 - 2;
         if (v1 > 4) {
             return;

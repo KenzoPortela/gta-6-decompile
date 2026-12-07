@@ -105,11 +105,11 @@ void sub_14044b9a0(struct s_14044b9a0_0 *a1)
     uint16_t v1, v2;
 
     v1 = a1->f0x162_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_140155dd0(((void *)(a1->f0x158_64)), v1);
     }
     v2 = a1->f0x102_16;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_140155dd0(((void *)(a1->f0xf8_64)), v2); return;
     }
     return;

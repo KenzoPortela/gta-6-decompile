@@ -41,7 +41,7 @@ void sub_141745eb0(struct s_141745eb0_0 *a1, struct s_141745eb0_1 *a2, uint128_t
     v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3));
     v3 = (uint32_t)(((uint64_t)a2 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
     v4 = (((uint32_t)v1 & 0x1f) << 17) | v3 | ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) << 5) & 0xffc00000);
-    if (a1->f0x10_32 == v4) {
+    if (__builtin_expect(!!(a1->f0x10_32 == v4), 1)) {
         v5 = (void *)a1 + 16;
     } else if (a1->f0x24_32 == v4) {
         v5 = (void *)a1 + 36;

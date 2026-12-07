@@ -41,8 +41,8 @@ void class_1462fbce0::sub_142852bc0()
         if (v7 == 0) {
             v8 = NULL;
         } else {
-            v9 = (void *)v5->f0x0_64;
             v10 = (uint64_t)v7 << 2;
+            v9 = (void *)v5->f0x0_64;
             v8 = (void *)sub_144d9c140(4, v10);
             *(ptr_u *)&local_70[8] = v8;
             if (v8 == NULL) {

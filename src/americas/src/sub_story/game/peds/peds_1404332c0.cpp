@@ -10,7 +10,7 @@ uint64_t class_146631be0::vf12()
 
     v1 = this->vt->vf10(this);
     v2 = (void *)this->f0x58_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         return VCALL(v2, 1)(v2);
     }
     return v1;

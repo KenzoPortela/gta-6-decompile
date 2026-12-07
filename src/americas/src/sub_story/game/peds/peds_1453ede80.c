@@ -16,7 +16,7 @@ float sub_1453ede80(float a1, uint128_t a2, uint128_t a3)
             if (!(v3 > 3.1415927f)) break;
         }
     }
-    if (-3.1415927f > v2) {
+    if (__builtin_expect(!!(-3.1415927f > v2), 0)) {
         for (;;) {
             v4 = v2 + 6.2831855f;
             v2 = v4;

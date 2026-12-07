@@ -14,7 +14,7 @@ void *sub_1414f1d20(struct s_1414f1d20_0 *a1, uint64_t a2)
             v3 = v1->f0x8_32;
             if (v2 + v3 > (uint32_t)a2) {
                 v4 = v1->f0x4_32;
-                if (v4 <= (uint32_t)(a2 >> 32) && v4 + v3 > (uint32_t)(a2 >> 32)) {
+                if (__builtin_expect(!!(v4 <= (uint32_t)(a2 >> 32) && v4 + v3 > (uint32_t)(a2 >> 32)), 1)) {
                     if (v1->f0xc_32 != 0) {
                         if (v1->f0x14_8 != 8 && v1->f0x15_8 != 8) {
                             return (void *)v1;
@@ -35,7 +35,7 @@ void *sub_1414f1d20(struct s_1414f1d20_0 *a1, uint64_t a2)
             v6 = v1->f0x8_32;
             if (v5 + v6 > (uint32_t)a2) {
                 v7 = v1->f0x4_32;
-                if (v7 <= (uint32_t)(a2 >> 32) && v7 + v6 > (uint32_t)(a2 >> 32)) {
+                if (__builtin_expect(!!(v7 <= (uint32_t)(a2 >> 32) && v7 + v6 > (uint32_t)(a2 >> 32)), 1)) {
                     if (v1->f0xc_32 != 0) {
                         if (v1->f0x14_8 != 8 && v1->f0x15_8 != 8) {
                             return (void *)v1;
@@ -56,7 +56,7 @@ void *sub_1414f1d20(struct s_1414f1d20_0 *a1, uint64_t a2)
             v9 = v1->f0x8_32;
             if (v8 + v9 > (uint32_t)a2) {
                 v10 = v1->f0x4_32;
-                if (v10 <= (uint32_t)(a2 >> 32) && v10 + v9 > (uint32_t)(a2 >> 32)) {
+                if (__builtin_expect(!!(v10 <= (uint32_t)(a2 >> 32) && v10 + v9 > (uint32_t)(a2 >> 32)), 1)) {
                     if (v1->f0xc_32 != 0) {
                         if (v1->f0x14_8 != 8 && v1->f0x15_8 != 8) {
                             return (void *)v1;

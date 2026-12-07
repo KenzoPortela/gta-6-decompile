@@ -17,9 +17,9 @@ void sub_1431e0cd0(struct class_1463d6d70 *a1, float a2)
         v1 = a1->f0x48_f32;
         v4 = a1->f0x4c_f32;
         v5 = f32_max_x86(as_f32(as_u32(v3) ^ 0x80000000), v3);
-        if (1e-6f > v2) {
+        if (__builtin_expect(!!(1e-6f > v2), 0)) {
             v6 = v1 - v3;
-            if (!(f32_max_x86(f32_max_x86(1.0f, f32_max_x86(as_f32(as_u32(v1) ^ 0x80000000), v1)), v5) * 1e-6f >= f32_max_x86(as_f32(as_u32(v6) ^ 0x80000000), v6)) || !(1e-6f > f32_max_x86(as_f32(as_u32(v4) ^ 0x80000000), v4))) {
+            if (__builtin_expect(!!(!(f32_max_x86(f32_max_x86(1.0f, f32_max_x86(as_f32(as_u32(v1) ^ 0x80000000), v1)), v5) * 1e-6f >= f32_max_x86(as_f32(as_u32(v6) ^ 0x80000000), v6)) || !(1e-6f > f32_max_x86(as_f32(as_u32(v4) ^ 0x80000000), v4))), 0)) {
                 a1->f0x48_f32 = v3;
                 a1->f0x4c_32 = 0;
                 v4 = 0.0f;
@@ -32,7 +32,7 @@ void sub_1431e0cd0(struct class_1463d6d70 *a1, float a2)
                 v9 = v3 - v3;
                 v10 = f32_max_x86(as_f32(as_u32(v9) ^ 0x80000000), v9);
                 for (;;) {
-                    if (!(v8 >= v10) || !(1e-6f > f32_max_x86(as_f32(as_u32(v4) ^ 0x80000000), v4))) {
+                    if (__builtin_expect(!!(!(v8 >= v10) || !(1e-6f > f32_max_x86(as_f32(as_u32(v4) ^ 0x80000000), v4))), 0)) {
                         a1->f0x48_f32 = v3;
                         a1->f0x4c_32 = 0;
                         v4 = 0.0f;
@@ -52,7 +52,7 @@ void sub_1431e0cd0(struct class_1463d6d70 *a1, float a2)
             for (;;) {
                 v15 = v1 - v3;
                 v16 = f32_min_x86(v14, 0.05f);
-                if (!(f32_max_x86(f32_max_x86(1.0f, f32_max_x86(as_f32(as_u32(v1) ^ 0x80000000), v1)), v5) * 1e-6f >= f32_max_x86(as_f32(as_u32(v15) ^ 0x80000000), v15)) || !(1e-6f > f32_max_x86(as_f32(as_u32(v4) ^ 0x80000000), v4))) {
+                if (__builtin_expect(!!(!(f32_max_x86(f32_max_x86(1.0f, f32_max_x86(as_f32(as_u32(v1) ^ 0x80000000), v1)), v5) * 1e-6f >= f32_max_x86(as_f32(as_u32(v15) ^ 0x80000000), v15)) || !(1e-6f > f32_max_x86(as_f32(as_u32(v4) ^ 0x80000000), v4))), 0)) {
                     v17 = v13 * v16;
                     v18 = f32_fma(v16, v12, 1.0f);
                     v19 = v17 * v16;
@@ -71,7 +71,7 @@ void sub_1431e0cd0(struct class_1463d6d70 *a1, float a2)
             }
         }
     }
-    if (!(0.01f >= f32_max_x86(as_f32(as_u32(v1) ^ 0x80000000), v1))) {
+    if (__builtin_expect(!!(!(0.01f >= f32_max_x86(as_f32(as_u32(v1) ^ 0x80000000), v1))), 0)) {
         v22 = 1;
     } else {
         v23 = a1->f0x4c_f32;

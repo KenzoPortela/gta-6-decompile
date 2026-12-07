@@ -33,7 +33,7 @@ void sub_140a5c600(struct s_140a5c600_0 *a1, uint32_t a2, void *a3)
             v3 = v3 - 1;
         } while (v3 != 0);
     }
-    if (v1 != a1->f0x18_32) {
+    if (__builtin_expect(!!(v1 != a1->f0x18_32), 0)) {
         v4 = v1;
         v5 = a1->f0x20_64;
     } else {
@@ -82,7 +82,7 @@ void sub_140a5c600(struct s_140a5c600_0 *a1, uint32_t a2, void *a3)
         v4 = a1->f0x1c_32;
     }
     a1->f0x1c_32 = v4 + 1;
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 1)) {
         v17 = (void *)(v5 + (uint64_t)(uint32_t)v4 * 24);
         *(uint64_u *)v17 = 3;
         *(uint32_u *)(v17 + 20) = a2;
@@ -122,7 +122,7 @@ void sub_140a5c7e0(void *a1, struct s_140a5c7e0_1 *a2)
     do {
         v6 = *(float_u *)(a1 + (v3 << 2) + 8);
         if (0.0f > v6 || v6 > 1.0f) goto continue_b10;
-        if (v4 == 0) {
+        if (__builtin_expect(!!(v4 == 0), 0)) {
             v7 = 0;
         } else {
             v7 = v4;

@@ -27,7 +27,7 @@ void sub_140486500(struct s_140486500_0 *a1)
 
 void sub_140486530(void *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         VCALL(a1, 24)(a1); return;
     }
     return;

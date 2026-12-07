@@ -62,7 +62,7 @@ void sub_1416fdc30(struct s_1416fdc30_0 *a1, uint64_t a2)
 
     if ((int32_t)a1->f0x4_32 >= 213) {
         v1 = *(ptr_u *)(a1->f0x8_64 + 1696);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             v2 = (struct s_144e98dd0_0 *)v1->f0x10_64;
             if (v2 != NULL) {
                 v3 = *(ptr_u *)&g_1499aad60;
@@ -82,7 +82,7 @@ uint64_t sub_1416fdc80(struct s_1416fdc80_0 *a1, struct s_1416fdc80_1 *a2)
 
     sub_1416fdce0(a1);
     v1 = a2->f0x180_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0x1ffff;
     } else {
         v3 = *(ptr_u *)&g_14a9ec8f0;

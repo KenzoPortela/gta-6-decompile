@@ -6,7 +6,7 @@
 
 void sub_141c413e0(struct s_145930190_0 *a1, struct s_141c413e0_1 *a2)
 {
-    if (a2->f0xb8_32 == 1) {
+    if (__builtin_expect(!!(a2->f0xb8_32 == 1), 0)) {
         sub_145930190(a1, VCALL(a2, 58)(a2)); return;
     }
     return;

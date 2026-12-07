@@ -33,7 +33,7 @@ int32_t sub_1456ecf80(struct s_1408b19b0_0 *a1, int32_t a2)
     struct s_1456ecf80_34 *v6;
 
     v1 = (struct s_1456ecf80_32 *)sub_1408b19b0(a1, (uint32_t)a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = sub_1416cf7b0(v1->f0x30_64);

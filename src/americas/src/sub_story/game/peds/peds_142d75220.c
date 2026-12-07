@@ -7,7 +7,7 @@ int32_t sub_142d75220(int32_t a1)
     uint32_t v1;
 
     if (a1 < 736635485) {
-        if (a1 < 276950629) {
+        if (__builtin_expect(!!(a1 < 276950629), 0)) {
             if (a1 == -2015766293) {
                 return 5;
             }
@@ -16,13 +16,13 @@ int32_t sub_142d75220(int32_t a1)
             }
             v1 = 0;
         } else {
-            if (a1 == 276950629) {
+            if (__builtin_expect(!!(a1 == 276950629), 0)) {
                 return 2;
             }
             if (a1 == 443460962) {
                 return 1;
             }
-            if (a1 == 541692629) {
+            if (__builtin_expect(!!(a1 == 541692629), 1)) {
                 return 6;
             }
             v1 = 0;
@@ -40,7 +40,7 @@ int32_t sub_142d75220(int32_t a1)
             v1 = 0;
         }
     } else {
-        if (a1 == 736635485) {
+        if (__builtin_expect(!!(a1 == 736635485), 0)) {
             return 7;
         }
         if (a1 == 1071358210) {

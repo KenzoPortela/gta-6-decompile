@@ -10,7 +10,7 @@ int32_t class_146632400::vf14(struct s_14034c5a0_0 *a2, void *a3, uint32_t a4)
     uint64_t v3;
     void *v4;
 
-    if (a4 != 0) {
+    if (__builtin_expect(!!(a4 != 0), 1)) {
         v1 = a2->f0x14_32;
         v2 = 0;
         for (;;) {

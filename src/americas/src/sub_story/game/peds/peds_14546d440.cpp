@@ -14,7 +14,7 @@ int32_t class_14667b510::vf6(void *a2, uint128_t a3)
     v1 = this->f0x101_16;
     v2 = ((uint64_t)v1 & 0xffffffffffffff00) | 1;
     v3 = movemask64x2(v_sext8to64x2((uint16_t)v_eq8x16((uint128_t)v1, 0) ^ (uint16_t)v_eq32x4(a3, a3)));
-    if (((uint8_t)v3 & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v3 & 1) != 0), 0)) {
         v4 = v3;
         v5 = 1;
     } else {
@@ -26,7 +26,7 @@ int32_t class_14667b510::vf6(void *a2, uint128_t a3)
     if (v5 == 0) {
         v2 = v7;
     }
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
         __unknown("unlifted insertq",   insert128((uint128_t)v1, v6, 16, 8),   &v8);
         v9 = v_sitof32x4(v_sext8to32x4((uint32_t)v8));
         v10 = v_shuffle32x4(v_fmul32x4(v9, v9), 0, 0, 1, 2, 7);

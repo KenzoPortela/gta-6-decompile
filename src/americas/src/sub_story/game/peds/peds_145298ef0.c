@@ -4,7 +4,7 @@
 
 void *sub_145298ef0(void *a1, uint8_t a2)
 {
-    if (a2 > 4) {
+    if (__builtin_expect(!!(a2 > 4), 0)) {
         return NULL;
     }
     switch ((uint64_t)a2) {

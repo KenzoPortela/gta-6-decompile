@@ -8,7 +8,7 @@ int32_t sub_1455d4000(void *a1, void *a2)
 
     v1 = *(float_u *)a1;
     v2 = *(float_u *)a2;
-    if (v1 > v2) {
+    if (__builtin_expect(!!(v1 > v2), 1)) {
         return 1;
     }
     if (!(v2 > v1)) {

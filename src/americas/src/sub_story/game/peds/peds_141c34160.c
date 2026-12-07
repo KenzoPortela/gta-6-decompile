@@ -46,8 +46,8 @@ void sub_141c34160(void)
         *(uint128_u *)&local_c8[56] = 0;
         *(uint32_u *)&local_c8[103] = 0;
         *(uint128_u *)&local_c8[88] = 0;
-        *(uint32_u *)&local_c8[107] = 1;
         *(uint16_u *)&local_c8[24] = 0;
+        *(uint32_u *)&local_c8[107] = 1;
         *(uint8_t *)&local_c8[8] = 1;
         v2 = (void *)sub_144d9c140(4, 4);
         *(uint32_u *)v2 = 0xb2f35c25;
@@ -55,7 +55,7 @@ void sub_141c34160(void)
         local_e0 = v1;
         v3 = *(uint16_u *)&local_c8[24];
         v4 = *(ptr_u *)&local_c8[16];
-        if (v3 != *(uint16_u *)&local_c8[26]) {
+        if (__builtin_expect(!!(v3 != *(uint16_u *)&local_c8[26]), 0)) {
             v5 = v3;
             v6 = v4;
         } else {
@@ -83,7 +83,7 @@ void sub_141c34160(void)
                         v17 = (void *)sub_144d9c140(4, (uint64_t)v16 << 2);
                         v18 = v10 + 16;
                         *(ptr_u *)v18 = v17;
-                        if (v17 == NULL) {
+                        if (__builtin_expect(!!(v17 == NULL), 1)) {
                             __trap("bp");
                         }
                         *(uint32_u *)v12 = v16;
@@ -204,8 +204,8 @@ void sub_141c34160(void)
         *(uint32_u *)local_c8 = local_dc;
         v37 = *(uint32_u *)&g_1478a34d4;
         v38 = *(uint32_u *)&local_d8[8];
-        v39 = *(uint64_u *)local_d8;
         v40 = *(uint64_u *)local_c8;
+        v39 = *(uint64_u *)local_d8;
         v41 = (uint64_t)v37 << 7;
         *(uint32_u *)&g_1478a34d4 = v37 + 1;
         v42 = *(uint8_t *)&local_c8[8];
@@ -303,7 +303,7 @@ void sub_141c34160(void)
                     v70 = (uint64_t)v68 << 2;
                     if (v62->f0x8_32 < v68) {
                         v71 = v62->f0x10_64;
-                        if (v71 != 0) {
+                        if (__builtin_expect(!!(v71 != 0), 0)) {
                             sub_144d9c130(v71);
                         }
                         v62->f0x10_64 = 0;
@@ -405,7 +405,7 @@ void sub_141c34990(void *a1, uint32_t a2)
 {
     uint32_t v1;
 
-    if (a2 > 191) {
+    if (__builtin_expect(!!(a2 > 191), 0)) {
         v1 = 0;
     } else {
         v1 = *(uint32_u *)(g_14ab56a30 + ((uint64_t)a2 << 2));

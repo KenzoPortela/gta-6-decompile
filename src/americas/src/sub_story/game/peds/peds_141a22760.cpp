@@ -6,7 +6,7 @@ int32_t class_1466dac00::vf78(uint32_t a2)
 {
     uint64_t rsi;
     uint32_t v1;
-    int32_t v2;
+    uint32_t v2;
     uint64_t v3;
     void *v4;
 

@@ -4,7 +4,7 @@
 
 void sub_145ef4130(void *a1, uint64_t a2)
 {
-    if (*(uint64_u *)a1 != a2) {
+    if (__builtin_expect(!!(*(uint64_u *)a1 != a2), 0)) {
         *(uint64_u *)a1 = a2;
     }
     return;

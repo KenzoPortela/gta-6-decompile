@@ -6,7 +6,7 @@
 
 void sub_1454042e0(struct s_1454042e0_0 *a1, struct s_1454042e0_1 *a2)
 {
-    int32_t v1, v8, v9;
+    uint32_t v1, v8, v9;
     void *v2, *v10;
     uint64_t v3, v5, v6, v7;
     struct s_1454042e0_32 *v4;
@@ -30,7 +30,7 @@ void sub_1454042e0(struct s_1454042e0_0 *a1, struct s_1454042e0_1 *a2)
         v5 = v4->f0x8_64;
         v6 = a2->f0x0_64;
         v7 = a2->f0x8_64;
-        if (v6 == 0) {
+        if (__builtin_expect(!!(v6 == 0), 1)) {
             ((fn_t)v7)(v5);
         } else {
             ((fn_t)v7)(v6, v5);

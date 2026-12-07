@@ -21,7 +21,7 @@ void sub_142bab2b0(struct class_14633ba20 *a1, uint32_t a2)
     } else {
         v4 = (void *)v3->f0x40_64;
     }
-    if (v2 != v4 && v2 != NULL) {
+    if (__builtin_expect(!!(v2 != v4 && v2 != NULL), 0)) {
         sub_141fca460(a1, v2, a2); return;
     }
     return;

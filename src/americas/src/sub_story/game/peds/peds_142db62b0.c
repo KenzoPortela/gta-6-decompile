@@ -12,7 +12,7 @@ void sub_142db62b0(struct s_142db62b0_0 *a1, struct s_142db62b0_1 *a2, void *a3,
     v2 = (void *)a6;
     v3 = *(uint64_u *)(a1->f0x650_64 + 32);
     *(uint64_u *)a7 = v3;
-    if (a2 == NULL || a2->f0x10_32 != 125) {
+    if (__builtin_expect(!!(a2 == NULL || a2->f0x10_32 != 125), 0)) {
         v4 = a1->f0x650_64 + 40;
         v5 = 2;
     } else {
@@ -26,7 +26,7 @@ void sub_142db62b0(struct s_142db62b0_0 *a1, struct s_142db62b0_1 *a2, void *a3,
     v9 = *(uint64_u *)(a1->f0x658_64 + 32);
     v10 = v7 == 0 ? v8 : v7;
     *(uint64_u *)v2 = v9;
-    *(uint64_u *)v1 = v8;
     *(uint64_u *)a3 = v10 == 0 ? v9 : v10;
+    *(uint64_u *)v1 = v8;
     return;
 }

@@ -61,7 +61,7 @@ int32_t class_1463c6360::vf166(struct s_140679050_1 *a2)
             }
             if (v6 != 16 && v6 != 32 && v6 != 64) goto L_b53;
             v8 = this->f0x420_8;
-            if ((v8 & 4) != 0 || this->f0x802_8 != 0 || ((v8 & 8) != 0 && this->f0x801_8 != 0)) {
+            if (__builtin_expect(!!((v8 & 4) != 0 || this->f0x802_8 != 0 || ((v8 & 8) != 0 && this->f0x801_8 != 0)), 0)) {
                 return v2;
             }
         } else {

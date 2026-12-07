@@ -10,7 +10,7 @@ int32_t sub_1427c6230(struct s_1427c6230_0 *a1)
 {
     uint32_t v1;
 
-    if (*(int32_u *)&g_1478abab8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1478abab8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_1478abab8);
         if (*(uint32_u *)&g_1478abab8 == -1) {
             *(uint64_u *)&g_1478abab0 = 0x72c838305305781b;

@@ -39,7 +39,7 @@ void sub_140656110(struct s_140656110_0 *a1)
     if (a1->f0x40_32 < v10) {
         v11 = (void *)sub_144d9c140(8, (uint64_t)v10 << 3);
         v12 = a1->f0x44_32;
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 0)) {
             memcpy(v11, a1->f0x48_64, (uint64_t)v12 << 3);
         }
         v13 = a1->f0x48_64;
@@ -70,8 +70,8 @@ void sub_140656110(struct s_140656110_0 *a1)
             v21 = (struct s_140656110_32 *)a1->f0x0_64;
             v22 = VCALL(v21, 11)(v21, local_b8, a1, v20 == 2);
             if (v22 != 0) {
-                v23 = a1->f0x44_32;
                 v24 = (void *)a1->f0x48_64;
+                v23 = a1->f0x44_32;
                 a1->f0x44_32 = v23 + 1;
                 *(uint64_u *)(v24 + ((uint64_t)v23 << 3)) = v22;
             }

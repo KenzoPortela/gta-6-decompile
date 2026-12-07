@@ -12,7 +12,7 @@ uint64_t class_14666aed0::vf134(uint64_t a2)
     struct s_1446bdf70_32 *v7;
 
     v1 = this->f0x140_32;
-    if (v1 != 0x1ffff) {
+    if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
         v2 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14abb6918));
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
@@ -29,7 +29,7 @@ uint64_t class_14666aed0::vf134(uint64_t a2)
     if (v5 == a2) {
         return v5;
     }
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v6 = 0x1ffff;
     } else {
         v7 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abb6918));

@@ -10,7 +10,7 @@ void sub_141fa92f0(struct s_141fa92f0_0 *a1)
     uint32_t v1;
     struct s_14048ab40_0 *v2;
 
-    if (a1->f0x23c_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x23c_8 != 0), 1)) {
         v1 = 18;
     } else if (a1->f0x23b_8 != 0) {
         v1 = 17;

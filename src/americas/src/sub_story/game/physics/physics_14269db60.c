@@ -16,7 +16,7 @@ void sub_14269db60(int32_t a1, void *a2, struct s_14269db60_2 *a3)
     v2 = 0;
     v3 = 0.0f;
     do {
-        if (!((*(uint32_u *)(v1 + ((uint64_t)((uint32_t)v2 >> 5) << 2)) >> ((uint32_t)v2 & 0x1f)) & 1)) {
+        if (__builtin_expect(!!(!((*(uint32_u *)(v1 + ((uint64_t)((uint32_t)v2 >> 5) << 2)) >> ((uint32_t)v2 & 0x1f)) & 1)), 0)) {
             v4 = v3 + *(float_u *)(a2 + (v2 << 2));
             a3->f0x0_f32 = v4;
             v3 = v4;

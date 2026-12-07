@@ -16,32 +16,32 @@ void sub_14082f270(struct s_14082f270_0 *a1, struct s_14082f270_0 *a2)
     struct s_14082f270_0 *v7, *v10;
     void *v12, *v13, *v16, *v18;
 
-    if (a2 == a1) {
+    if (__builtin_expect(!!(a2 == a1), 1)) {
         return;
     }
     v1 = a1->f0x4_32;
     v2 = a1->f0x0_32;
     v3 = a2->f0x4_32;
-    if (((v1 != 0) & (v2 == 0)) == 0) {
+    if (__builtin_expect(!!(((v1 != 0) & (v2 == 0)) == 0), 0)) {
         v4 = a2->f0x0_32;
-        if (((v3 != 0) & (v4 == 0)) == 0) {
+        if (__builtin_expect(!!(((v3 != 0) & (v4 == 0)) == 0), 0)) {
             a1->f0x0_32 = v4;
             a2->f0x0_32 = v2;
             a1->f0x4_32 = v3;
             a2->f0x4_32 = v1;
             v5 = a1->f0x8_64;
-            a1->f0x8_64 = 0;
             a1->f0x8_64 = a2->f0x8_64;
+            a1->f0x8_64 = 0;
             a2->f0x8_64 = v5;
             return;
         }
     }
     if (v1 <= v3) {
-        if (v1 >= v3) {
+        if (__builtin_expect(!!(v1 >= v3), 1)) {
             v6 = v1;
             goto L_b13;
         }
-        if (v2 >= v3) {
+        if (__builtin_expect(!!(v2 >= v3), 1)) {
             v7 = a1;
             v8 = v1;
             v9 = v3;
@@ -70,8 +70,8 @@ void sub_14082f270(struct s_14082f270_0 *a1, struct s_14082f270_0 *a2)
     memcpy(v7->f0x8_64 + v11, v11 + v10->f0x8_64, (v9 - v6) << 2);
 L_b13:
     if ((uint32_t)v6 != 0) {
-        v12 = (void *)a2->f0x8_64;
         v13 = (void *)a1->f0x8_64;
+        v12 = (void *)a2->f0x8_64;
         v14 = 0;
         do {
             v15 = v14 << 2;

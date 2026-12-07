@@ -6,8 +6,8 @@ float sub_14226f500(float a1, float a2, float a3)
 {
     float v1, v2;
 
-    v1 = a3 * a3;
     v2 = 1.0f - a3;
+    v1 = a3 * a3;
     return f32_fma(v2, f32_fma(f32_fma(v1, a2, v2 * (a3 * a1)), 3.0f, v2 * v2 * 0.0f), v1 * a3);
 }
 

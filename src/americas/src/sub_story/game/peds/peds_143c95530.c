@@ -11,7 +11,7 @@ uint64_t sub_143c95530(struct s_143c95530_0 *a1)
     uint8_t v1;
     uint64_t v2;
 
-    if (a1->f0x8_64 < 16) {
+    if (__builtin_expect(!!(a1->f0x8_64 < 16), 0)) {
         return sub_1457d1ec0(&g_146ddf668, 1, 7773, 0x6f48500d);
     }
     v1 = a1->f0xe8_8;

@@ -23,10 +23,10 @@ void sub_14320a100(struct s_14320a100_0 *a1)
     uint32_t local_c;
 
     v1 = sub_144e6ea40(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (struct s_14027f120_0 *)sub_144e6e9f0(v1);
         local_c = 0;
-        if ((uint8_t)sub_14027f120(v2, 0x1f3210c75, &local_c) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_14027f120(v2, 0x1f3210c75, &local_c) != 0), 1)) {
             return;
         }
     }

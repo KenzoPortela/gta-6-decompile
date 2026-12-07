@@ -7,7 +7,7 @@ int8_t sub_141475310(void *a1, uint32_t a2, void *a3)
     uint8_t v1, v2;
     uint32_t v3;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return 1;
     }
     v1 = !((a2 >> 24) & 1);
@@ -16,7 +16,7 @@ int8_t sub_141475310(void *a1, uint32_t a2, void *a3)
     } else {
         v2 = ((*(uint8_t *)(a1 + 15) & 4) == 0) & v1;
     }
-    if (((uint8_t)a2 & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)a2 & 1) != 0), 0)) {
         v2 = v2 & ((*(uint8_t *)(a1 + 12) & 8) >> 3);
     }
     if ((a2 >> 20) & 1) {

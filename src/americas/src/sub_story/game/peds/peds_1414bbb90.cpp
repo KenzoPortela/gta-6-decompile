@@ -24,12 +24,12 @@ void *sub_1414bbbe0(uint32_t a1, struct s_1414bbbe0_1 *a2)
     struct s_1414bbbe0_32 *v1;
     void *v2;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return NULL;
     }
-    if (a1 != 2) {
-        if (a1 != 0) {
-            if (a1 != 1) {
+    if (__builtin_expect(!!(a1 != 2), 0)) {
+        if (__builtin_expect(!!(a1 != 0), 1)) {
+            if (__builtin_expect(!!(a1 != 1), 1)) {
                 return NULL;
             }
             a2 = (struct s_1414bbbe0_1 *)a2->f0x18_64;
@@ -43,11 +43,11 @@ void *sub_1414bbbe0(uint32_t a1, struct s_1414bbbe0_1 *a2)
         return ((void *)(VCALL(a2, 31)(a2)));
     }
     v1 = (struct s_1414bbbe0_32 *)VCALL(a2, 47)(a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = NULL;
         for (;;) {
         L_b4:
-            if (v2 != NULL) {
+            if (__builtin_expect(!!(v2 != NULL), 1)) {
                 return v2;
             }
             a2 = (struct s_1414bbbe0_1 *)a2->f0x18_64;

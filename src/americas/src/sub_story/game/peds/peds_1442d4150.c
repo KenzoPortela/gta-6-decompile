@@ -23,7 +23,7 @@ uint64_t sub_1442d4150(struct s_1442d41f0_0 *a1, struct s_1442d4150_1 *a2)
 
 int8_t sub_1442d4170(struct s_1442d4170_0 *a1)
 {
-    uint32_t v1, v4;
+    int32_t v1, v4;
     struct s_143cac6a0_0 *v2;
     uint128_t v3;
     uint128_t local_28;
@@ -75,7 +75,7 @@ uint64_t sub_1442d41f0(struct s_1442d41f0_0 *a1, uint128_t a2, uint128_t a3, flo
     *(uint128_t *)((void *)a1 + 144) = v9;
     v10 = *(uint32_u *)(sub_144db7a60(a1->f0x10_64) + 156);
     v11 = (struct s_1442d41f0_34 *)sub_144e63d10(v10);
-    if (v11 == NULL) {
+    if (__builtin_expect(!!(v11 == NULL), 0)) {
         return (uint64_t)v11;
     }
     v12 = sub_144dd11b0(v10);

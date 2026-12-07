@@ -39,7 +39,7 @@ int32_t sub_142acaad0(uint32_t a1)
 
 int8_t sub_142acab10(int32_t a1, int32_t a2, uint8_t a3)
 {
-    if (a3 > 5) {
+    if (__builtin_expect(!!(a3 > 5), 0)) {
         return 0;
     }
     switch ((uint64_t)a3) {
@@ -67,7 +67,7 @@ struct class_14659e650 *class_146326cf0__vf5(void)
 
 void sub_142acab70(uint64_t a1, struct class_146327160 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_146327160 *)(a2))->ctor(); return;
     }
     return;
@@ -90,7 +90,7 @@ uint64_t sub_142acabb0(uint32_t a1, uint32_t a2)
 
     sub_1401807d0(((struct s_1401807d0_0 *)(local_14)), 0x29bf0dee, a2, a1);
     v1 = *(ptr_u *)&g_14a922f98;
-    *(uint32_u *)&local_20[8] = *(uint32_u *)&local_14[8];
     *(uint64_u *)local_20 = *(uint64_u *)local_14;
+    *(uint32_u *)&local_20[8] = *(uint32_u *)&local_14[8];
     return sub_14196f680(((struct s_14019bbb0_0 *)(((char *)(v1)) + 8)), ((struct s_14001b020_1 *)(local_20)));
 }

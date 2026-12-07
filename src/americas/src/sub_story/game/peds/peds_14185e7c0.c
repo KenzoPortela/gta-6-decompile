@@ -20,7 +20,7 @@ int32_t sub_14185e7c0(struct s_14185e7c0_0 *a1)
     uint64_t v9, v10;
     uint32_t v11, v12, v13, v14, v16, v17, v18, v21;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0;
     }
     if (!(((uint32_t)28 >> (a1->f0x30_32 & 0x1f)) & 1)) {

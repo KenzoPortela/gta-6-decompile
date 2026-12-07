@@ -8,7 +8,7 @@ void sub_1459d64a0(struct s_1459d64a0_0 *a1)
 {
     uint64_t v1, v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     v1 = a1->f0x58_64;

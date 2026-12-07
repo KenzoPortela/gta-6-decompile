@@ -26,7 +26,7 @@ uint64_t sub_14546c920(struct s_14546c920_0 *a1, uint32_t a2)
     a1->f0xd4_32 = 0;
     a1->f0xd0_32 = ((a2 & 0x7f) << 18) | v4 | ((uint32_t)v2 & 0xfe000000);
     v5 = *(ptr_u *)(a1->f0x0_64 + 200);
-    if ((void *)v5 != sub_1456b1090) {
+    if (__builtin_expect(!!((void *)v5 != sub_1456b1090), 0)) {
         v5 = (struct s_14546c920_33 *)((fn_t)v5)(a1, sub_1456b1090, v4, v3);
         if (v5 != NULL) {
             *(uint64_u *)(VCALL(a1, 25)(a1)   + 16) = 0;

@@ -23,7 +23,7 @@ void sub_1424ca2c0(struct s_1424ca2c0_0 *a1, void *a2)
     }
 L_b6:
     if ((int32_t)v2 >= 0) {
-        if ((int32_t)v2 < a1->f0x98_16) {
+        if (__builtin_expect(!!((int32_t)v2 < a1->f0x98_16), 0)) {
             sub_140aac030(a1, a2, v2); return;
         }
     }

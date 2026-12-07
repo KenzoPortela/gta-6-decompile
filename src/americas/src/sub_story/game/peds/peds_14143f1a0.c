@@ -22,8 +22,8 @@ void sub_14143f1a0(struct s_14143f1a0_0 *a1)
         if (a1->f0x114_32 != 0) {
             v2 = 0;
             do {
-                local_40 = 0;
                 local_48 = 0;
+                local_40 = 0;
                 v3 = (struct s_14143f1a0_32 *)a1->f0x20_64;
                 v4 = sub_144ee6940(v3->f0xd8_64, v2);
                 sub_14143f270(v3->f0x60_64, (uint32_t)v4, &local_40, &local_48);
@@ -67,7 +67,7 @@ uint64_t sub_14143f270(uint64_t a1, uint32_t a2, void *a3, void *a4)
 
     *(uint64_u *)a3 = 0;
     *(uint64_u *)a4 = 0;
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         *(uint64_u *)a3 = 0;
         v1 = NULL;
     } else {

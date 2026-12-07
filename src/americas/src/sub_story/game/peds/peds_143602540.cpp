@@ -201,7 +201,7 @@ void *sub_143602880(struct class_1464788d0 *a1)
     v1 = (struct s_14598f6c0_0 *)a1->f0x30_64;
     if (v1 == NULL) {
         v1 = (struct s_14598f6c0_0 *)sub_144f97130(560);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_14598f6c0(v1);
         }
         a1->f0x30_64 = (uint64_t)v1;
@@ -249,7 +249,7 @@ int8_t sub_143602970(struct s_143602970_0 *a1)
     if (v2 == NULL) {
         return 1;
     }
-    if (sub_143064e30(v2->f0x1b0_32, ((struct s_1400016d0_33 *)(v2->f0x1b8_64))) != 0) {
+    if (__builtin_expect(!!(sub_143064e30(v2->f0x1b0_32, ((struct s_1400016d0_33 *)(v2->f0x1b8_64))) != 0), 0)) {
         return 1;
     }
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, 0x29122bf0)   == 0) {
@@ -272,7 +272,7 @@ void class_1464788d0::ctor_2()
     this->vt = ((struct class_1464788d0_vtbl *)((void *)&g_1464788d0));
     this->f0x18_64 = (uint64_t)&g_146477e28;
     v1 = (struct s_145a1c890_0 *)this->f0x30_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((void (*)(FD_ANYARGS))sub_145a1c890)(v1, 40);
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 48);
     }

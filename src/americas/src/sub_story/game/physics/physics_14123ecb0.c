@@ -10,7 +10,7 @@ void *sub_14123ecb0(struct s_14123ecb0_0 *a1, void *a2)
     v256_t v3;
 
     v1 = (void *)a1->f0x58_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1 + 64;
     } else {
         v2 = (void *)a1 + 16;

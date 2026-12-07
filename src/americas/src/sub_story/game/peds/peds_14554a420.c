@@ -10,19 +10,19 @@
 int8_t sub_14554a420(struct s_14554a420_0 *a1, void *a2)
 {
     int32_t v1;
-    uint64_t v2, v3, v7, v8, v11, v12, v14, v15;
-    uint32_t v4, v5, v6, v13;
+    int64_t v2, v3, v7, v8, v11, v12, v14, v15;
+    int32_t v4, v5, v6, v13;
     void *v9, *v10;
     uint128_t v16, v17, v18, v19;
 
     v1 = a1->f0x2ec0_32;
-    if (v1 == 16) {
+    if (__builtin_expect(!!(v1 == 16), 1)) {
         return 0;
     }
-    v2 = *(uint64_u *)&g_14ab83ed0;
     v3 = *(uint64_u *)&g_14ab83ef0;
+    v2 = *(uint64_u *)&g_14ab83ed0;
     v4 = ((int64_t)((uint64_t)a2 - v2) >> 4) * 1495681951922396077;
-    if (v4 >= v3 || v4 == -1) {
+    if (__builtin_expect(!!(v4 >= v3 || v4 == -1), 0)) {
         v5 = ((int64_t)((uint64_t)a2 - *(uint64_u *)&g_14ab83f00) >> 4) * -8737931403336103397;
         if (((v5 == -1) | (v5 >= *(uint64_u *)&g_14ab83f20)) != 0) {
             v6 = 0x3fff;

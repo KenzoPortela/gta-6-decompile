@@ -25,8 +25,8 @@ int8_t sub_1419350f0(struct s_1419350f0_0 *a1)
     a1->f0x1a_16 = v2 == 0 ? 0xffff : (uint32_t)(v1 + 2);
     v4 = a1->f0xfd_8;
     v5 = v4 + v3;
-    a1->f0x100_16 = v4 == 0 ? 0xffff : v3;
     v6 = a1->f0xfe_8;
+    a1->f0x100_16 = v4 == 0 ? 0xffff : v3;
     a1->f0x102_16 = v6 == 0 ? 0xffff : v5;
     a1->f0x1c_16 = a1->f0x14_8 == 0 ? 0xffff : v6 + v5;
     return v6;

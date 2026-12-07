@@ -8,18 +8,18 @@ uint128_t sub_143c95580(uint128_t a1, uint128_t a2)
     float v1, v2, v4;
     uint128_t v3, v5;
 
-    if (!(as_f32(as_u32(as_f32((uint32_t)a1) - as_f32((uint32_t)a2)) & 0x7fffffff) >= 0.05f)) {
+    if (__builtin_expect(!!(!(as_f32(as_u32(as_f32((uint32_t)a1) - as_f32((uint32_t)a2)) & 0x7fffffff) >= 0.05f)), 1)) {
         return a1;
     }
     v1 = *(float_u *)&g_14abbef4c;
-    if (!(as_f32((uint32_t)a1) > as_f32((uint32_t)a2))) {
+    if (__builtin_expect(!!(!(as_f32((uint32_t)a1) > as_f32((uint32_t)a2))), 0)) {
         if (!(as_f32((uint32_t)a2) > as_f32((uint32_t)a1))) {
             a1 = a2;
             return a1;
         }
         v2 = f32_fma(v1, -1.5f, as_f32((uint32_t)a2));
         v3 = insert128(a2, as_u32(v2), 0, 32);
-        if (!(as_f32((uint32_t)a1) > v2)) {
+        if (__builtin_expect(!!(!(as_f32((uint32_t)a1) > v2)), 1)) {
             a1 = v3;
             return a1;
         }

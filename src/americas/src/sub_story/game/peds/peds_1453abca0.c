@@ -26,7 +26,7 @@ void sub_1453abca0(struct s_1453abca0_0 *a1, struct s_1453abca0_1 *a2, int32_t a
     uint8_t local_b8[64];
 
     v1 = (struct s_1453abca0_32 *)sub_144e258f0(a2);
-    if (a2->f0x30_8 != 2) {
+    if (__builtin_expect(!!(a2->f0x30_8 != 2), 0)) {
         if (v1 != NULL) {
             v2 = (struct s_1453abca0_33 *)v1->f0x1a8_64;
             if (v2 != NULL && v2->f0x18_64 != 0) goto L_1453abd15;
@@ -45,15 +45,15 @@ void sub_1453abca0(struct s_1453abca0_0 *a1, struct s_1453abca0_1 *a2, int32_t a
 L_1453abd15:
     *(v256_u *)&a1->f0x20_32 = v256(0, 0, 0, 0);
     *(v256_u *)a1 = v256(0, 0, 0, 0);
-    if (a3 != -1) {
-        if (v1 != NULL) {
+    if (__builtin_expect(!!(a3 != -1), 1)) {
+        if (__builtin_expect(!!(v1 != NULL), 1)) {
             v8 = (struct s_1453abca0_33 *)v1->f0x1a8_64;
             if (v8 != NULL) {
                 v9 = (struct s_1453abca0_34 *)v8->f0x18_64;
                 if (v9 != NULL) {
                     if ((uint8_t)sub_144e9d260(v9) != 0) {
                         v10 = (struct s_1453abca0_35 *)v1->f0x1a0_64;
-                        if (v10 == NULL) {
+                        if (__builtin_expect(!!(v10 == NULL), 0)) {
                             v11 = (struct s_1453abca0_36 *)v9->f0x18_64;
                             if (v11 == NULL) {
                                 return;
@@ -134,7 +134,7 @@ void sub_1453abfc0(void *a1, void *a2, uint64_t a3, struct s_1453abfc0_3 *a4, ui
     } else {
         v3 = a4->f0x1d0_32;
         v4 = (uint32_t)a3 - v3;
-        if ((int32_t)a3 >= v3) {
+        if (__builtin_expect(!!((int32_t)a3 >= v3), 0)) {
             v2 = (void *)a4 + 416;
             a3 = v4;
         } else {

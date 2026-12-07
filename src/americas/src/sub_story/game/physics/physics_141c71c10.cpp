@@ -25,7 +25,7 @@ void sub_141c71c10(struct s_141c71c10_0 *a1, struct s_141c71c10_1 *a2, struct cl
         v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39;
     uint128_t v8;
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abbe2e8));
@@ -35,7 +35,7 @@ void sub_141c71c10(struct s_141c71c10_0 *a1, struct s_141c71c10_1 *a2, struct cl
     a1->f0xc_32 = v1;
     a1->f0x10_32 = 0xffffffff;
     v4 = a3->f0x34_32;
-    if ((a2->f0x36_8 & 2) == 0) {
+    if (__builtin_expect(!!((a2->f0x36_8 & 2) == 0), 0)) {
         v5 = v4 & 0xfffdffff;
     } else {
         v5 = v4 | 0x20000;

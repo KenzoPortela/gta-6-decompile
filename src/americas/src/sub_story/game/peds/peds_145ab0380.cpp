@@ -26,7 +26,7 @@ void sub_145ab03a0(uint32_t a1)
     v4 = 0;
     do {
         v5 = ((char *)(v2)) + v4;
-        if (*(uint32_u *)(((char *)(v5)) + 4) == a1) {
+        if (__builtin_expect(!!(*(uint32_u *)(((char *)(v5)) + 4) == a1), 0)) {
             *(uint8_t *)(((char *)(v5)) + 9) = 1;
         }
         v4 = v4 + 12;

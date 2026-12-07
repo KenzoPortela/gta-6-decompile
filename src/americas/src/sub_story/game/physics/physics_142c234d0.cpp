@@ -15,7 +15,7 @@ int8_t class_146348120::vf2(struct s_14057eb70_47 *a2, void *a3, void *a4)
 
     *(uint8_t *)a4 = 0;
     v1 = (struct s_142c234d0_32 *)this->vt->vf18(this);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 0;
     }
     v2 = this->sub_142c23590(((struct s_1420ad3a0_0 *)(a2)));
@@ -50,7 +50,7 @@ float class_146348120::sub_142c23590(struct s_1420ad3a0_0 *a2)
     uint128_t v6, v7, v8, v9;
 
     v1 = (struct s_142c23590_32 *)this->vt->vf18(this);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v2 = v1->f0xd4_f32;
         if (!(v2 >= 0.0f)) {
             return v1->f0xd0_f32;

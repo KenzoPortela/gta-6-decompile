@@ -7,12 +7,12 @@ int8_t sub_1455cd540(void *a1, uint64_t a2, uint32_t a3, uint32_t a4)
     bool v1;
     uint32_t v2, v3;
     uint64_t v4, v5, v6;
-    uint16_t v7;
+    int16_t v7;
 
     v1 = (uint16_t)a3 < (uint16_t)a4;
-    v2 = v1 ? a4 : a3;
     v3 = v1 ? a3 : a4;
-    if ((uint16_t)a2 == 0xffff) {
+    v2 = v1 ? a4 : a3;
+    if (__builtin_expect(!!((uint16_t)a2 == 0xffff), 0)) {
         return 0;
     }
     v4 = ((uint64_t)v2 << 32) | v3;

@@ -14,7 +14,7 @@ int8_t class_14661f390::vf4()
     struct s_1443e9dd0_34 *v5;
 
     v1 = this->f0x10_32;
-    if (v1 > 3) {
+    if (__builtin_expect(!!(v1 > 3), 0)) {
         return 0;
     }
     switch ((uint64_t)v1) {

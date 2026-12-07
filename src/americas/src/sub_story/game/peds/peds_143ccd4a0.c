@@ -13,7 +13,7 @@ uint32_t sub_143ccd4a0(uint64_t a1, struct s_143ccd4a0_1 *a2)
     uint32_t v1;
 
     v1 = a2->f0x90_32 - 535;
-    if (v1 > 3) {
+    if (__builtin_expect(!!(v1 > 3), 0)) {
         return v1;
     }
     switch ((uint64_t)v1) {

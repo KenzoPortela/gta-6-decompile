@@ -6,7 +6,7 @@
 void sub_1455b0e10(struct s_1455b0e10_0 *a1, void *a2, float a3, void *a4, uint64_t a5, uint32_t a6, uint64_t a7)
 {
     void *v1, *v3, *v7;
-    uint32_t v2, v5, v12;
+    int32_t v2, v5, v12;
     bool v4;
     uint128_t v6, v9, v11, v13, v14, v15, v16, v17, v18, v19, v21, v22, v23, v24, v25, v26, v27, v28,
         v29;
@@ -21,7 +21,7 @@ void sub_1455b0e10(struct s_1455b0e10_0 *a1, void *a2, float a3, void *a4, uint6
         *(uint128_t *)v3 = 0;
     }
     v5 = a1->f0x8_16;
-    if (v5 <= v2) {
+    if (__builtin_expect(!!(v5 <= v2), 0)) {
         *(uint128_t *)a2 = 0;
         return;
     }

@@ -13,7 +13,7 @@ void sub_1459e0600(void)
     void *v1;
 
     v1 = *(ptr_u *)&g_14765ed20;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     *(uint64_u *)&g_14765ed20 = 0;

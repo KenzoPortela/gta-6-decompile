@@ -25,7 +25,7 @@ int32_t sub_141d001f0(uint32_t a1, void *a2, uint32_t a3)
                 v9 = ctz32(v8);
                 if (*(uint32_u *)(v5 + ((uint64_t)v9 << 3) + 16) != a3) goto continue_141d00246;
                 v10 = (v4 << 4) | v9;
-                if (v10 == -1) {
+                if (__builtin_expect(!!(v10 == -1), 0)) {
                     return 0;
                 }
                 return *(uint32_u *)(a2 + (uint64_t)(v10 >> 4) * 144 + ((uint64_t)(v9 & 0xf) << 3) + 20);

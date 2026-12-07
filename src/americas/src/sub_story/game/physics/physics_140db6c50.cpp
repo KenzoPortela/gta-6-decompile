@@ -29,7 +29,7 @@ void sub_140db6c50(struct s_140db6c50_0 *a1, void *a2, int32_t a3, float a4, uin
     uint128_t local_d8;
 
     sub_144daa2b0(local_120);
-    if ((int32_t)a1->f0x41c_32 <= a3) {
+    if (__builtin_expect(!!((int32_t)a1->f0x41c_32 <= a3), 1)) {
         v1 = 0;
         *(uint128_t *)a2 = v1;
         return;

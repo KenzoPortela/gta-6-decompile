@@ -150,7 +150,7 @@ int32_t class_146194e60::sub_1428bd480(uint64_t x1)
 
 void sub_1428bd4f0(uint8_t a1)
 {
-    if ((a1 & 1) == 0) {
+    if (__builtin_expect(!!((a1 & 1) == 0), 0)) {
         return;
     }
     sub_1428bb350(1); return;

@@ -11,7 +11,7 @@ int8_t sub_145315c50(struct s_145315c50_0 *a1)
     struct s_145315c50_33 *v2;
     void *v3;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0;
     }
     v1 = (struct s_145315c50_32 *)a1->f0x20_64;

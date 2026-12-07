@@ -58,7 +58,7 @@ void sub_141c2f180(void *a1, uint32_t a2)
         *(uint8_t *)v12 = (uint8_t)(a2 >> 26) & 3;
     }
     v13 = a1 + 16;
-    if (*(uint8_t *)v13 == 2) {
+    if (__builtin_expect(!!(*(uint8_t *)v13 == 2), 0)) {
         *(uint8_t *)v13 = a2 >> 30;
     }
     v14 = a1 + 18;

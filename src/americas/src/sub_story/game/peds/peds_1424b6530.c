@@ -107,8 +107,8 @@ int32_t sub_1424b6670(uint32_t a1, struct s_1450caf90_0 *a2)
             if (v6 != NULL) {
                 sub_144d9c130(v6);
             }
-            v7 = *(uint16_u *)&g_147612d50;
             *(uint16_u *)&g_147612d58 = (uint16_t)v5 + 16;
+            v7 = *(uint16_u *)&g_147612d50;
             *(ptr_u *)&g_147612d48 = v8;
         }
         *(uint16_u *)&g_147612d50 = v7 + 1;

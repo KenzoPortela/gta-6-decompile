@@ -23,7 +23,7 @@ int8_t class_146477e40::vf5()
     if ((uint8_t)v1 != 0) {
         VCALL(&self->f0x18_64, 0)(((char *)((void *)self)) + 24, self, *(uint32_u *)&g_148ef8da0, 0);
     }
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 1)) {
         VCALL(&self->f0x18_64, 0)(((char *)((void *)self)) + 24, self, *(uint32_u *)&g_148ef8dd0, 0);
     }
     return 1;

@@ -24,7 +24,7 @@ int8_t class_1463ba0c0::vf81(uint32_t a2, struct s_14006a130_0 *a3)
         return v2;
     }
     v3 = (struct s_145b613f0_32 *)this->f0x20_64;
-    if (((v3 == NULL) | (this->f0x68_32 == 0)) != 0 || (v3->f0xd0_32 & 0x7ff) != 1 || (v3->f0xb2d_8 & 4) == 0 || v3->f0xa70_32 != a2) {
+    if (__builtin_expect(!!(((v3 == NULL) | (this->f0x68_32 == 0)) != 0 || (v3->f0xd0_32 & 0x7ff) != 1 || (v3->f0xb2d_8 & 4) == 0 || v3->f0xa70_32 != a2), 0)) {
         return v2;
     }
     return 0;

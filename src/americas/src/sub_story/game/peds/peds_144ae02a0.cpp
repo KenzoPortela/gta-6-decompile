@@ -197,7 +197,7 @@ uint64_t class_1466d2870::sub_144ae05e0(uint32_t a2)
         if ((~v7 & v2->f0x30_32) != 0 || (v7 & 0x7fe0000) != (v5 & 0xfffe0000)) goto continue_b8;
         v8 = v2->f0x0_64;
         if (v8 == 0) goto continue_b8;
-        if (v4 == a2) {
+        if (__builtin_expect(!!(v4 == a2), 1)) {
             return v8 + v6 * v2->f0x8_32;
         }
         v4 = v4 + 1;

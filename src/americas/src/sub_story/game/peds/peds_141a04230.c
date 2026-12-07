@@ -64,14 +64,14 @@ uint64_t sub_141a042e0(uint32_t a1, uint128_t a2, uint128_t a3, uint128_t a4)
 uint64_t sub_141a04380(uint128_t a1, uint128_t a2, uint128_t a3)
 {
     uint64_t v1;
-    uint8_t v2;
+    int8_t v2;
     uint8_t local_39;
     uint64_t local_38;
     uint64_t local_30;
 
     local_39 = 0;
     v1 = sub_141a04400(a1, a2, a3, &local_39);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         v2 = local_39;
         if (*(uint32_u *)&g_1468bece8 != v2) {
             sub_140004b40(&g_1476d19c8);

@@ -11,7 +11,7 @@ void class_14637ae30::vf1(uint64_t a2)
     uint64_t v3, v4, v6, v8;
 
     v1 = this->f0x34_32;
-    if (v1 < (uint32_t)a2) {
+    if (__builtin_expect(!!(v1 < (uint32_t)a2), 1)) {
         v2 = ((char *)((void *)this)) + 56;
         v3 = (uint64_t)(uint32_t)a2 * 168;
         v4 = (uint64_t)v1 * 168;

@@ -29,8 +29,8 @@ uint64_t sub_1420789f0(struct s_1420789f0_0 *a1)
         v10 = (v9 < v8 ? v9 : v8) - 1;
         if ((uint32_t)v6 > v10) goto continue_b11;
         v11 = a1->f0x8_64;
-        v12 = *(uint32_u *)&g_14926a99c;
         v13 = *(uint32_u *)&g_14926a988;
+        v12 = *(uint32_u *)&g_14926a99c;
         v14 = *(ptr_u *)&g_14926a990;
         do {
             v15 = *(uint32_u *)(v14 + ((uint64_t)((uint32_t)v12 - ((uint32_t)(v12 + v6) < v13 ? 0 : v13) + (uint32_t)v6) << 2));
@@ -43,8 +43,8 @@ uint64_t sub_1420789f0(struct s_1420789f0_0 *a1)
             if (v19 != 0) {
                 v20 = v17 * v16->f0x8_32;
                 ((fn_t)v11)(v19 + v20, v12, v14, v20);
-                v12 = *(uint32_u *)&g_14926a99c;
                 v13 = *(uint32_u *)&g_14926a988;
+                v12 = *(uint32_u *)&g_14926a99c;
                 v14 = *(ptr_u *)&g_14926a990;
             }
         continue_b9:

@@ -15,8 +15,8 @@ int8_t sub_142789900(struct s_144edd090_0 *a1, uint32_t a2)
 {
     uint64_t v1;
 
-    if (((a2 != 0) & (a1 != NULL)) == 1) {
-        if ((uint8_t)sub_14527f5c0(a1, 1, 0, 1) == 0) {
+    if (__builtin_expect(!!(((a2 != 0) & (a1 != NULL)) == 1), 0)) {
+        if (__builtin_expect(!!((uint8_t)sub_14527f5c0(a1, 1, 0, 1) == 0), 1)) {
             if ((uint8_t)sub_144edd090(a1, (__clobbered_rdx & 0xffffffffffffff00) | 1, 1) != 0) {
                 return 0;
             }
@@ -33,7 +33,7 @@ void sub_142789950(uint128_t a1, void *a2, uint128_t a3, uint8_t a4)
 
     v1 = *(float_u *)a2;
     v2 = as_f32((uint32_t)a1) - v1;
-    if (((as_f32((uint32_t)a3) > as_f32(as_u32(v2) & 0x7fffffff)) | a4) == 0) {
+    if (__builtin_expect(!!(((as_f32((uint32_t)a3) > as_f32(as_u32(v2) & 0x7fffffff)) | a4) == 0), 0)) {
         a1 = insert128(a3, as_u32(f32_fma(as_f32((uint32_t)v_select32x4(insert128(a1, (uint32_t)-(int32_t)(v2 < 0.0f), 0, 32), u128(0xbf800000bf800000, 0xbf800000bf800000), ~insert128(a1, (uint32_t)-(int32_t)(v2 == 0.0f), 0, 32) & 0x3f800000)), as_f32((uint32_t)a3), v1)), 0, 32);
     }
     *(uint32_u *)a2 = a1;

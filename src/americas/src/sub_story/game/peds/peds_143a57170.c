@@ -10,7 +10,7 @@ void *sub_143a57170(uint8_t a1)
     uint64_t v3, v4;
 
     v1 = *(uint16_u *)&g_1491ad548;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return NULL;
     }
     v2 = *(ptr_u *)&g_1491ad540;

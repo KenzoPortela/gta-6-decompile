@@ -66,7 +66,7 @@ uint64_t class_14647e850::vf4()
     void *v1, *v2;
 
     v1 = (void *)this->f0x18_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         rax = VCALL(v1, 4)(v1);
         if ((uint8_t)rax == 0) {
             return 0;

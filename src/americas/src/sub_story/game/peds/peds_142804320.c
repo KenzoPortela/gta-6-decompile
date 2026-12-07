@@ -52,7 +52,7 @@ void sub_142804320(struct s_142804320_0 *a1)
                         if (v7 != 0) {
                             memcpy(v10, v2, (uint64_t)v7 << 2);
                         }
-                        if (v2 != NULL) {
+                        if (__builtin_expect(!!(v2 != NULL), 0)) {
                             sub_144d9c130(v2);
                         }
                     }
@@ -118,8 +118,8 @@ void sub_142804320(struct s_142804320_0 *a1)
         }
     }
     v22 = a1->f0x18_32;
-    v23 = (void *)a1->f0x20_64;
     v24 = v22 << 4;
+    v23 = (void *)a1->f0x20_64;
     if (v24 == 0) {
         v25 = 0;
     } else {
@@ -266,7 +266,7 @@ L_b95:
 
 void sub_142804800(struct s_142804800_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v3, v9, v10, v11, v12, v15, v16, v17, v18, v24, v25;
+    int32_t v1, v2, v3, v9, v10, v11, v12, v15, v16, v17, v18, v24, v25;
     uint64_t v4, v6, v14, v19, v20, v26;
     void *v5, *v7, *v13, *v21, *v22, *v27, *v28;
     uint128_t v8, v23;
@@ -282,7 +282,7 @@ void sub_142804800(struct s_142804800_0 *a1, uint32_t a2)
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0));
         v10 = v9 == 0 ? 16 : ctz32(v9);
-        if (v1 != v2) {
+        if (__builtin_expect(!!(v1 != v2), 1)) {
             if (v10 == 0) break;
             v11 = a1->f0x0_32;
             v12 = v11 - 1;

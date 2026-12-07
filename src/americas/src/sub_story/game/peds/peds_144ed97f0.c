@@ -80,7 +80,7 @@ void sub_144ed98a0(struct s_144ed98a0_0 *a1, struct s_144ed98a0_1 *a2)
     *(uint128_t *)&local_68[16] = v4;
     v7 = (void *)(v6 + 8);
     v8 = *(ptr_u *)v7;
-    if ((void *)v2 != v8) {
+    if (__builtin_expect(!!((void *)v2 != v8), 0)) {
         sub_144ed9f20(v8, *(uint64_u *)v6);
         *(uint64_u *)v6 = sub_144ed9e90(v2, local_68, v5);
         *(ptr_u *)v7 = v2;
@@ -100,7 +100,7 @@ void sub_144ed99d0(struct s_144ed9a80_0 *a1, struct s_144ed9ac0_1 *a2, void *a3,
 {
     uint128_t local_18;
 
-    if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(*(uint128_t *)a2, *(uint128_u *)a3)) & 7) == 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_ole32x4(*(uint128_t *)a2, *(uint128_u *)a3)) & 7) == 0), 0)) {
         if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(*(uint128_t *)(a3 + 16), *(uint128_u *)((void *)a2 + 16))) & 7) == 0) {
             return;
         }

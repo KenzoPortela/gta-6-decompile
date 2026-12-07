@@ -37,7 +37,7 @@ void sub_1453a4510(struct s_1453a4510_0 *a1, uint64_t a2)
     uint64_t local_2d0;
     uint8_t local_2c8[648];
 
-    if (a2 < 2) {
+    if (__builtin_expect(!!(a2 < 2), 0)) {
         return;
     }
     local_2f8 = (uint64_t)a1;
@@ -45,7 +45,7 @@ void sub_1453a4510(struct s_1453a4510_0 *a1, uint64_t a2)
     v2 = (uint64_t)local_2c8;
     for (;;) {
         v3 = a2 - v1;
-        if ((int64_t)v3 > 9) {
+        if (__builtin_expect(!!((int64_t)v3 > 9), 1)) {
             v4 = (void *)a1->f0x20_64;
             v5 = v1 + 1;
             local_2e0 = v2;
@@ -99,7 +99,7 @@ void sub_1453a4510(struct s_1453a4510_0 *a1, uint64_t a2)
             v31 = *(ptr_u *)v30;
             v32 = v31->f0x0_64;
             v33 = v32 < v23;
-            if (v32 == v23) {
+            if (__builtin_expect(!!(v32 == v23), 1)) {
                 if (v31->f0x8_64 < v21->f0x8_64) goto L_1453a4955;
                 v32 = v23;
             } else if (v33) goto L_1453a4955;

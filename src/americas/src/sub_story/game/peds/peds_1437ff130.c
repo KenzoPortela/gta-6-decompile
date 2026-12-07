@@ -7,7 +7,7 @@ void *sub_1437ff130(struct s_1437ff130_0 *a1, uint32_t a2)
 {
     int32_t v1;
     int64_t v2, v4, v7, v11;
-    uint64_t v3, v5, v6, v9;
+    int64_t v3, v5, v6, v9;
     void *v8, *v12;
     float v10;
 

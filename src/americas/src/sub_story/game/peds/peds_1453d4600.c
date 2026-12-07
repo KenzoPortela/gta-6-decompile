@@ -6,7 +6,7 @@ int32_t sub_1453d4600(uint32_t a1, void *a2, uint32_t a3)
 {
     uint32_t v1, v2;
 
-    if (sub_overflow_s32(0, a3) || a1 == a3) {
+    if (__builtin_expect(!!(sub_overflow_s32(0, a3) || a1 == a3), 0)) {
         return 0;
     }
     v1 = *(uint32_u *)a2;

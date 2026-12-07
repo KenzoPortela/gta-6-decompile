@@ -18,8 +18,8 @@ void sub_1416f8140(void)
     uint32_t v1, v2;
     struct s_140c060a0_0 *v3;
 
-    v1 = *(uint32_u *)&g_14ab5d014;
     v2 = *(uint32_u *)&g_14abbef44;
+    v1 = *(uint32_u *)&g_14ab5d014;
     *(uint32_u *)&g_14ab5cde0 = 1;
     *(uint32_u *)&g_1492d7d78 = v1;
     v3 = *(ptr_u *)&g_148003108;

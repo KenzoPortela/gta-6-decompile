@@ -9,7 +9,7 @@ int32_t sub_1416b5b90(uint32_t a1, struct s_1416b5b90_1 *a2)
     struct s_1416b5b90_33 *v3;
     uint32_t v4, v6, v8;
 
-    if (a1 > 4) {
+    if (__builtin_expect(!!(a1 > 4), 1)) {
         return 0;
     }
     switch ((uint64_t)a1) {

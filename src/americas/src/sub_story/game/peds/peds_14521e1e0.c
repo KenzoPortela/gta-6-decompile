@@ -33,18 +33,11 @@ void sub_14521e240(struct s_14521e240_0 *a1, void *a2, uint64_t a3)
     v256_t v2, v3, v8, v9, v10;
     uint128_t v4, v5, v6, v7;
 
-    if ((uint32_t)a3 > 16) {
+    if (__builtin_expect(!!((uint32_t)a3 > 16), 0)) {
         return;
     }
     v1 = (void *)a1 + 32;
-    if ((uint32_t)a3 == 4) {
-        v2 = *(v256_u *)a2;
-        v3 = *(v256_u *)(a2 + 32);
-        v4 = trunc128_256(v3);
-        v5 = extract128_256(v3, 128);
-        v6 = trunc128_256(v2);
-        v7 = extract128_256(v2, 128);
-    } else {
+    if (!((uint32_t)a3 == 4)) {
         if ((uint32_t)a3 != 8) {
             memcpy(v1, a2, (uint32_t)a3 << 4);
             a3 = (uint32_t)a3;
@@ -60,6 +53,13 @@ void sub_14521e240(struct s_14521e240_0 *a1, void *a2, uint64_t a3)
         v5 = extract128_256(v10, 128);
         v6 = trunc128_256(v9);
         v7 = extract128_256(v9, 128);
+    } else {
+        v2 = *(v256_u *)a2;
+        v3 = *(v256_u *)(a2 + 32);
+        v4 = trunc128_256(v3);
+        v5 = extract128_256(v3, 128);
+        v6 = trunc128_256(v2);
+        v7 = extract128_256(v2, 128);
     }
     *(v256_u *)((void *)a1 + 64) = concat256_128(v5, v4);
     *(v256_u *)v1 = concat256_128(v7, v6);

@@ -5,14 +5,14 @@
 
 void *sub_1451a2e70(void *a1)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2, v4;
     uint32_t v3, v6, v7;
     struct s_1451a2e70_32 *v5;
     void *v8, *v9;
 
     v1 = *(uint32_u *)(a1 + 104);
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         v2 = 0;
         for (;;) {
             v3 = *(uint32_u *)(a1 + (v2 << 2) + 8);

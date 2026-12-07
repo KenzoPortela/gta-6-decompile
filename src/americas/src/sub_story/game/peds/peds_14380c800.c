@@ -11,12 +11,12 @@ int32_t sub_14380c800(struct s_14380c800_0 *a1, uint8_t a2, void *a3)
 
     v1 = ((uint32_t)a2 << 6) | (a1->f0x58_32 & 0xffffffbf);
     a1->f0x58_32 = v1;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v2 = v1 & 0xfeffffff;
         a1->f0x58_32 = v2;
         return v2;
     }
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         v3 = 0x1ffff;
     } else {
         v4 = *(ptr_u *)&g_14abb6918;

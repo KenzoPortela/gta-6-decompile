@@ -85,7 +85,7 @@ struct s_1456b7cc0_16 *sub_1456b7cc0(struct s_1456b7cc0_0 *a1)
     uint64_t v1;
     struct s_1456b7cc0_16 *v2;
 
-    if ((a1->f0x10_8 & 8) == 0) {
+    if (__builtin_expect(!!((a1->f0x10_8 & 8) == 0), 1)) {
         return ((struct s_14014ede0_38 *)(sub_1403c84d0(a1)));
     }
     v1 = a1->f0x2298_64;

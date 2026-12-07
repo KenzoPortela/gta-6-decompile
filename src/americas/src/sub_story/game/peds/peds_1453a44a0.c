@@ -21,7 +21,7 @@ uint64_t sub_1453a44a0(void *a1, uint64_t a2, struct s_1453a44a0_2 *a3)
             v4 = v1 + a2;
             v5 = *(ptr_u *)(*(uint64_u *)(a1 + (v4 >> 4 << 3)) + (((uint32_t)v4 & 0xf) << 4));
             v6 = v5->f0x0_64;
-            if (v6 == v2) {
+            if (__builtin_expect(!!(v6 == v2), 0)) {
                 v7 = v5->f0x8_64 < a3->f0x8_64;
             } else {
                 v7 = v6 < v2;

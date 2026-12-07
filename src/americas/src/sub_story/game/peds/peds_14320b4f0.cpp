@@ -170,7 +170,7 @@ void sub_14320b6e0(struct s_14320b6e0_0 *a1)
         v15 = ((char *)((void *)a1)) + v14 * 40;
         v16 = ((char *)(v15)) + 32;
         v17 = *(uint32_u *)v16;
-        if (v17 != 4) {
+        if (__builtin_expect(!!(v17 != 4), 0)) {
             v18 = v17;
         } else {
             if (*(uint16_u *)(((char *)(v15)) + 30) != 0) {
@@ -288,7 +288,7 @@ void sub_14320b6e0(struct s_14320b6e0_0 *a1)
         *(uint64_u *)&local_7d8[48] = 128;
         *(uint32_u *)&local_968[388] = 0;
         v55 = *(uint64_u *)&local_968[392];
-        if ((uint64_t)local_7d8 != v55 && v55 != 0) {
+        if (__builtin_expect(!!((uint64_t)local_7d8 != v55 && v55 != 0), 1)) {
             sub_144d9c130(v55);
         }
         *(uint32_u *)&local_968[384] = 6;
@@ -362,8 +362,8 @@ void sub_14320c120(struct s_14320c120_0 *a1, struct s_14320c120_1 *a2, uint16_t 
     uint64_t v3, v5, v6, v8, v9, v12, v13, v16, v17;
     uint16_t v7, v11, v15;
 
-    v1 = a2->f0x0_32;
     v2 = a2->f0x4_32;
+    v1 = a2->f0x0_32;
     if (v2 == v1) {
         v3 = v2;
     } else {
@@ -381,7 +381,7 @@ void sub_14320c120(struct s_14320c120_0 *a1, struct s_14320c120_1 *a2, uint16_t 
         if ((*(uint8_t *)(v6 + 3) & 7) == 0) {
             v7 = *(uint16_u *)(v6 + 10);
             if (v7 != 0xffff) {
-                if ((uint32_t)v3 <= 9) {
+                if (__builtin_expect(!!((uint32_t)v3 <= 9), 1)) {
                     v8 = (uint32_t)(v3 << 1);
                     v9 = 0;
                     while (*(uint16_u *)(((char *)((void *)a2)) + v9 + 8) != v7) {

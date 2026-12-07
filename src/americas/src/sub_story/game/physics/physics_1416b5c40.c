@@ -9,7 +9,7 @@ void sub_1416b5c40(struct s_1416b5c40_0 *a1, void *a2)
 {
     uint64_t v1;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = *(uint32_u *)&g_14abbef44;
     } else {
         v1 = VCALL(a2, 8)(a2);

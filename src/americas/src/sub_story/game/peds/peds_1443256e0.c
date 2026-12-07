@@ -67,7 +67,7 @@ void sub_144325780(struct s_144325780_0 *a1)
     }
     v2 = (struct s_144325780_33 *)sub_142da4c20(v1, 1);
     v3 = (struct s_144325780_34 *)v2->f0x0_64;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 1)) {
         return;
     }
     if ((v3->f0xd0_8 & 2) != 0) {
@@ -121,7 +121,7 @@ int32_t class_1465d3200__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
         if (v2 != 0) {
             v3 = (rsi & 0xffffffffffffff00) | 1;
             v4 = *(ptr_u *)sub_142da4c20(v2, 1);
-            if (v4 != NULL && (v4->f0xd0_8 & 4) != 0) {
+            if (__builtin_expect(!!(v4 != NULL && (v4->f0xd0_8 & 4) != 0), 0)) {
                 return v3;
             }
         }
@@ -176,7 +176,7 @@ int32_t class_1465d31a0__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
         return 0;
     }
     v3 = *(ptr_u *)sub_142da4c20(v2, 1);
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 1)) {
         return 0;
     }
     if ((v3->f0xd0_8 & 2) != 0) {

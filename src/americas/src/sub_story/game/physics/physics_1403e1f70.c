@@ -12,7 +12,7 @@ struct s_1403e1f70_0 *sub_1403e1f70(struct s_1403e1f70_0 *a1, struct s_1403e1f70
 
 void sub_1403e1f90(struct s_1403e1f90_0 *a1, void *a2)
 {
-    uint8_t v1;
+    int8_t v1;
     uint8_t local_10[16];
 
     v1 = a1->f0x30_8;

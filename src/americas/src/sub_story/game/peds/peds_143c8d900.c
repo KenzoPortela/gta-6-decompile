@@ -60,7 +60,7 @@ void sub_143c8d9f0(void *a1)
     v2 = a1 + 16;
     v3 = sub_1450e52e0(v2, 60);
     sub_145478af0(v2, 60, v1);
-    if ((uint32_t)sub_144dc06d0((uint32_t)v3, v1) <= 5000) {
+    if (__builtin_expect(!!((uint32_t)sub_144dc06d0((uint32_t)v3, v1) <= 5000), 0)) {
         v4 = sub_1450e52e0(v2, 34);
         if ((uint32_t)sub_144dc06d0((uint32_t)v4, v1) > 4999) {
             sub_145478af0(v2, 34, v1); return;

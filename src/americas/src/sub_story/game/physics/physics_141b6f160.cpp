@@ -34,7 +34,7 @@ void class_1462e68f0::vf61(uint8_t a2, uint32_t a3, struct s_140007340_32 *a4)
         break;
     case 2:
         v5 = this->f0x31_8;
-        if (a2 == 0) {
+        if (__builtin_expect(!!(a2 == 0), 0)) {
             v6 = v5 & 0xfe;
         } else {
             v6 = v5 | 1;
@@ -42,7 +42,7 @@ void class_1462e68f0::vf61(uint8_t a2, uint32_t a3, struct s_140007340_32 *a4)
         this->f0x31_8 = v6;
         return;
     case 3:
-        if (a4 != NULL) {
+        if (__builtin_expect(!!(a4 != NULL), 1)) {
             a4->f0x18_8 = (a4->f0x18_8 & 0xdf) | (a2 << 5);
             return;
         }

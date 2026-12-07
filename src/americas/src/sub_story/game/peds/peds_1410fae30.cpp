@@ -75,9 +75,9 @@ void sub_1410fae40(struct class_1463e25d0 *a1)
     v16 = f32_to_i32_trunc(f32_fma(255.0f, v8, 0.5f));
     v17 = f32_to_i32_trunc(f32_fma(255.0f, v11, 0.5f));
     v18 = f32_to_i32_trunc(f32_fma(255.0f, v14, 0.5f));
+    v21 = v17 > 254 ? 255 : v17;
     v19 = v15 > 254 ? 255 : v15;
     v20 = v16 > 254 ? 255 : v16;
-    v21 = v17 > 254 ? 255 : v17;
     v22 = v18 < 255 ? v18 : 255;
     v23 = ((~(v19 >> 31) & v19) << 24) | (~(v22 >> 31) & v22) | (((~(v20 >> 31) & v20) << 16) | ((~(v21 >> 31) & v21) << 8));
     a1->f0x2c_32 = v23;
@@ -143,7 +143,7 @@ void sub_1410fae40(struct class_1463e25d0 *a1)
             v44 = 255;
         }
         v45 = f32_to_i32_trunc(f32_fma(255.0f, v38, 0.5f));
-        if (v45 < 255) {
+        if (__builtin_expect(!!(v45 < 255), 1)) {
             v46 = v45;
         } else {
             v46 = 255;
@@ -207,7 +207,7 @@ void sub_1410fae40(struct class_1463e25d0 *a1)
             v66 = 255;
         }
         v67 = f32_to_i32_trunc(f32_fma(255.0f, as_f32((uint32_t)v60), 0.5f));
-        if (v67 < 255) {
+        if (__builtin_expect(!!(v67 < 255), 1)) {
             v68 = v67;
         } else {
             v68 = 255;
@@ -229,7 +229,7 @@ int32_t sub_1410fb530(struct s_1410fb530_0 *a1, uint8_t a2, uint8_t a3)
     void *v1;
 
     if (a2 != 0) {
-        if (a3 == 1) {
+        if (__builtin_expect(!!(a3 == 1), 1)) {
             if (a1->f0x34_32 != -1) {
                 return a1->f0x34_32;
             }
@@ -240,7 +240,7 @@ int32_t sub_1410fb530(struct s_1410fb530_0 *a1, uint8_t a2, uint8_t a3)
         }
         v1 = ((char *)((void *)a1)) + 48;
     } else {
-        if (a3 == 1) {
+        if (__builtin_expect(!!(a3 == 1), 1)) {
             if (a1->f0x24_32 != -1) {
                 return a1->f0x24_32;
             }
@@ -287,7 +287,7 @@ void sub_1410fb600(struct s_1410fb600_0 *a1, void *a2, uint8_t a3, uint8_t a4)
     uint64_t v1;
 
     if (a3 != 0) {
-        if (a4 == 1) {
+        if (__builtin_expect(!!(a4 == 1), 1)) {
             if (a1->f0x34_32 != -1) {
                 v1 = 80;
                 *(uint32_u *)a2 = *(uint32_u *)(((char *)((void *)a1)) + v1);

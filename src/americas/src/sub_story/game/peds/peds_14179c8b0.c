@@ -23,7 +23,7 @@ void sub_14179c8b0(struct s_14179c8b0_0 *a1)
     sub_14179cb90(a1);
     v1 = a1->f0x30_64;
     if (v1 != 0) {
-        if (a1->f0x40_64 - v1 > 4095) {
+        if (__builtin_expect(!!(a1->f0x40_64 - v1 > 4095), 0)) {
             v2 = (void *)(v1 - 8);
             v1 = *(uint64_u *)v2;
             if ((uint64_t)v2 - v1 > 31) {
@@ -58,8 +58,8 @@ uint64_t sub_14179c970(struct s_14179c970_0 *a1, uint8_t a2, uint8_t a3)
         return (uint64_t)v1;
     }
     v1 = (struct s_14179c970_32 *)sub_144da6540(v1->f0x9c_32);
-    if (a3 != 0) {
-        if (v1 == NULL) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
+        if (__builtin_expect(!!(v1 == NULL), 1)) {
             return (uint64_t)v1;
         }
         v2 = *(ptr_u *)((void *)v1 + 4280);
@@ -88,7 +88,7 @@ uint64_t sub_14179c970(struct s_14179c970_0 *a1, uint8_t a2, uint8_t a3)
             return (uint64_t)v1;
         }
         v5 = v4 + 64;
-        if (a2 == 0) {
+        if (__builtin_expect(!!(a2 == 0), 1)) {
             if (a1->f0x6_8 != 1) {
                 return (uint64_t)v1;
             }
@@ -128,7 +128,7 @@ uint64_t sub_14179ca40(struct s_14179ca40_0 *a1, uint8_t a2, uint16_t a3, uint8_
         if (v4->f0x28_16 != a3 || v4->f0x2a_8 != a4) goto continue_14179ca78;
         v5 = v2->f0x8_32;
         v2->f0x8_32 = v5 - 1;
-        if (v5 >= 2) {
+        if (__builtin_expect(!!(v5 >= 2), 1)) {
             return (uint32_t)v5;
         }
         v6 = *(ptr_u *)&g_1492d8520;
@@ -149,7 +149,7 @@ uint64_t sub_14179ca40(struct s_14179ca40_0 *a1, uint8_t a2, uint16_t a3, uint8_
                 break;
             }
         }
-        if (v6->f0x18_64 != 0) {
+        if (__builtin_expect(!!(v6->f0x18_64 != 0), 0)) {
             sub_140189080(v6, v4);
         }
         v16 = (void *)v2 + 16;
@@ -225,8 +225,8 @@ int32_t sub_14179cbe0(struct s_14179cbe0_0 *a1, uint8_t a2, uint16_t a3, uint8_t
                 v5 = v11;
             }
         }
-        v14 = v7 - a1->f0xb84_32;
         v15 = a1->f0xb80_32;
+        v14 = v7 - a1->f0xb84_32;
         v3 = v15;
     } while (v14 < v3);
     return (uint64_t)v14;

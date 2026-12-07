@@ -27,7 +27,7 @@ uint64_t sub_143985130(struct s_143985130_0 *a1, uint32_t a2)
     uint64_t v17, v18;
 
     v1 = (struct s_143985130_32 *)a1->f0xf0_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = v1->f0x0_32;

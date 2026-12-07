@@ -15,7 +15,7 @@ void sub_140de5010(struct s_140de5060_1 *a1, struct s_140de5010_1 *a2)
         v1 = (void *)&g_149e39190;
     } else {
         v2 = (struct s_140de5010_32 *)sub_140b4c180(a2);
-        if (v2 != NULL && v2->f0x4_8 == 1) {
+        if (__builtin_expect(!!(v2 != NULL && v2->f0x4_8 == 1), 0)) {
             v1 = (void *)v2 + 8;
         } else {
             v1 = (void *)&g_149e39190;
@@ -29,7 +29,7 @@ void sub_140de5060(void *a1, struct s_140de5060_1 *a2)
     uint8_t v1, v2;
     struct s_140de5060_32 *v3;
     uint64_t v4, v8;
-    int32_t v5;
+    uint32_t v5;
     bool v6;
     uint32_t v7;
 

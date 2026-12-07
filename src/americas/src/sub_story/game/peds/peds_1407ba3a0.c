@@ -13,11 +13,11 @@ int32_t sub_1407ba3a0(struct s_1407ba3a0_0 *a1)
     v1 = a1->f0x30_8;
     v2 = (rsi & 0xffffffffffffff00) | 1;
     v3 = v1 != 3;
-    if (!v3 && *(uint64_u *)&g_14ab56e38 == (uint64_t)a1) {
+    if (__builtin_expect(!!(!v3 && *(uint64_u *)&g_14ab56e38 == (uint64_t)a1), 1)) {
         return v2;
     }
-    if (v1 != 2) {
-        if (v3) {
+    if (__builtin_expect(!!(v1 != 2), 0)) {
+        if (__builtin_expect(!!(v3), 0)) {
             if (v1 != 4 || (a1->f0xb4_32 & 0x3e) != 10) {
                 return 0;
             }

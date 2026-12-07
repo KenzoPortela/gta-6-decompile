@@ -21,8 +21,8 @@ int8_t class_14667f230__vf5(struct class_14667f230 *self, struct s_14086d560_1 *
     v1 = self->f0x20_32;
     v2 = a2->f0x4_32;
     if (((v1 ^ 1) | v2) == 0 || v2 < v1) {
-        v3 = a3->f0x8_32;
         v4 = a3->f0x0_64;
+        v3 = a3->f0x8_32;
         if (v3 != 0) {
             v5 = concat256_128(ymm4h, xmm4);
             v6 = ((uint64_t)v3 + 7) & 0xfffffffffffffff8;

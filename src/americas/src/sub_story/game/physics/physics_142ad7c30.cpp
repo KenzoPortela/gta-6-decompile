@@ -12,7 +12,7 @@ void class_14632da70::vf1(void *a2)
 
 void sub_142ad7c40(struct s_142ad7c40_0 *a1, uint32_t a2)
 {
-    if (a1->f0xf8_32 != 0) {
+    if (__builtin_expect(!!(a1->f0xf8_32 != 0), 0)) {
         return;
     }
     a1->f0xf8_32 = a2;

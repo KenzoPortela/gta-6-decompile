@@ -10,7 +10,7 @@ void sub_142626790(struct s_142626790_0 *a1, struct s_142626790_1 *a2)
     a2->f0x0_64 = (uint64_t)a1;
     a2->f0x8_32 = 0;
     v1 = a1->f0x0_32;
-    if (((uint8_t)v1 & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 1) != 0), 1)) {
         return;
     }
     if (v1 != 0) {
@@ -45,7 +45,7 @@ void sub_142626790(struct s_142626790_0 *a1, struct s_142626790_1 *a2)
                             v9 = a1->f0x18_32;
                             if (v9 == 0) {
                                 v10 = a1->f0x1c_32;
-                                if (v10 == 0) {
+                                if (__builtin_expect(!!(v10 == 0), 1)) {
                                     v11 = 0xffffffff;
                                     a2->f0x8_32 = v11;
                                     return;

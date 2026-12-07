@@ -12,7 +12,7 @@ uint64_t class_146669180::vf67()
     uint64_t v7;
 
     v1 = this->f0x1cc_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         if (this->f0x68_32 != 0) {
             v2 = (void *)this->f0x20_64;
             if (v2 != NULL) {

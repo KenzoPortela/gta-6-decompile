@@ -94,7 +94,7 @@ struct class_146636420 *class_146636420::ctor(struct class_1466365e0 *a2, struct
         sub_14503e5b0(((struct class_146568df0 *)(v3)));
     }
     v4 = (struct s_14503e5c0_0 *)this->f0x38_64;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         sub_14503e5c0(v4);
     }
     this->f0x38_64 = a2->f0x40_64;
@@ -325,7 +325,7 @@ struct class_1461fb740 *class_1461fb740::deleting_dtor(uint32_t a2)
     if (a2 != 0) {
         v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_147647430));
         sub_1455060a0(v1, this);
-        if (v1->f0x18_64 != 0) {
+        if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
             sub_140189080(v1, this);
         }
     }
@@ -398,7 +398,7 @@ void class_146636420::dtor()
     this->vt = ((struct class_146636420_vtbl *)((void *)&g_146636420));
     this->f0x20_64 = (uint64_t)&g_146636438;
     v1 = (struct s_14503e5c0_0 *)this->f0x360_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((void (*)(FD_ANYARGS))sub_14503e5c0)(v1, 56);
     }
     this->f0x360_64 = 0;
@@ -443,11 +443,11 @@ void class_146636420::dtor()
         v13->vt->vf12__purecall(v13, v12);
     }
     v14 = (struct s_14503e5c0_0 *)this->f0x360_64;
-    if (v14 != NULL) {
+    if (__builtin_expect(!!(v14 != NULL), 0)) {
         sub_14503e5c0(v14);
     }
     v15 = this->f0x330_64;
-    if (v15 != 0) {
+    if (__builtin_expect(!!(v15 != 0), 0)) {
         v16 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v16->vt->vf12__purecall(v16, v15);
     }
@@ -461,17 +461,17 @@ void class_146636420::dtor()
     v21 = (void *)(this->f0x320_64 & 0xfffffffffffffffc);
     v22 = ((char *)(v21)) + 8;
     v23 = atomic_add32((uint64_t)v22, 0xffffffff);
-    if (v23 == 1) {
+    if (__builtin_expect(!!(v23 == 1), 0)) {
         v24 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v24->vt->vf12__purecall(v24, v21);
     }
     ((struct class_146637910 *)((struct class_146637910 *)v4))->dtor();
     v25 = (struct s_145832ad0_32 *)this->f0x38_64;
-    if (v25 != NULL) {
+    if (__builtin_expect(!!(v25 != NULL), 0)) {
         sub_14503e5c0(((struct class_146568df0 *)(v25)));
     }
     v26 = (struct s_14503e5c0_0 *)this->f0x30_64;
-    if (v26 != NULL) {
+    if (__builtin_expect(!!(v26 != NULL), 0)) {
         sub_14503e5c0(v26);
     }
     ((struct class_146636500 *)((struct class_146636500 *)this))->dtor(); return;

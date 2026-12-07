@@ -12,7 +12,7 @@ void class_146641560::dtor()
 
     this->vt = ((struct class_146641560_vtbl *)((void *)&g_146641560));
     v1 = this->f0x18_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         v3 = v1;
         for (;;) {
@@ -25,13 +25,13 @@ void class_146641560::dtor()
             if (v2 >= v3) break;
         }
     }
-    if (this->f0x2a_16 != 0) {
+    if (__builtin_expect(!!(this->f0x2a_16 != 0), 0)) {
         v5 = this->f0x20_64;
         if (v5 != 0) {
             sub_144d9c130(v5);
         }
     }
-    if (this->f0x1a_16 != 0) {
+    if (__builtin_expect(!!(this->f0x1a_16 != 0), 0)) {
         v6 = this->f0x10_64;
         if (v6 != 0) {
             sub_144d9c130(v6); return;

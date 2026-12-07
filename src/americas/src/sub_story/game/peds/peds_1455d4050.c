@@ -13,7 +13,7 @@ int32_t sub_1455d4050(struct s_1455d4050_0 *a1, struct s_1455d4050_1 *a2)
     if (v2 > v1) {
         v3 = 1;
     } else {
-        if (!(v1 > v2)) {
+        if (__builtin_expect(!!(!(v1 > v2)), 0)) {
             return 0;
         }
         v3 = 0xffffffff;

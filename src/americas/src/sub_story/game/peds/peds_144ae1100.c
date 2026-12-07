@@ -11,7 +11,7 @@ void sub_144ae1100(uint32_t a1, void *a2)
     uint32_t v2, v3, v4;
     void *v5;
 
-    if (a1 == 0x1ffff) {
+    if (__builtin_expect(!!(a1 == 0x1ffff), 1)) {
         *(uint32_u *)a2 = 0xfffcffff;
         return;
     }

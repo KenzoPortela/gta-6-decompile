@@ -16,8 +16,8 @@ int32_t sub_140c146b0(uint64_t a1)
     }
     v2 = v1 - 1;
     v3 = ((a1 >> 33) ^ a1) * 0xff51afd7ed558ccd;
-    v4 = *(ptr_u *)&g_148fc31c8;
     v5 = ((v3 >> 33) ^ v3) * 0xc4ceb9fe1a85ec53;
+    v4 = *(ptr_u *)&g_148fc31c8;
     v6 = (v5 >> 33) ^ v5;
     v7 = (uint8_t)v6 & 0x7f;
     v8 = v6 >> 7;

@@ -11,7 +11,7 @@ uint64_t class_146315d80::vf8(struct s_14003ac90_32 *a2)
     uint128_t v4, v5;
 
     v1 = a2->f0x280_32;
-    if (v1 == 16) {
+    if (__builtin_expect(!!(v1 == 16), 0)) {
         v2 = v1;
     } else {
         a2->f0x280_32 = v1 + 1;

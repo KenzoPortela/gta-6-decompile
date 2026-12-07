@@ -46,7 +46,7 @@ void sub_1459dcc50(struct s_1459dcc50_0 *a1, void *a2)
     v2 = a1->f0x18_64;
     *(uint64_u *)local_40 = v2;
     a1->f0x18_64 = (uint64_t)local_40;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         a1->f0x18_64 = v2;
         return;
     }
@@ -66,7 +66,7 @@ void sub_1459dcc50(struct s_1459dcc50_0 *a1, void *a2)
             v6 = ((struct s_1459dcc50_33 *)(*(ptr_u *)&local_40[8]));
             if (v6 == NULL) {
                 v7 = *(uint64_u *)&local_40[16];
-                if (((((uint8_t)v7 & 1) == 0) | (v7 < 2)) != 0) {
+                if (__builtin_expect(!!(((((uint8_t)v7 & 1) == 0) | (v7 < 2)) != 0), 0)) {
                     v1 = NULL;
                 } else {
                     v8 = v7 & 0xfffffffffffffffe;

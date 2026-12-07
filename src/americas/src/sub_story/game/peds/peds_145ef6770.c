@@ -10,7 +10,7 @@ void sub_145ef6770(struct s_145ef6770_0 *a1, uint64_t a2)
     uint32_t v1, v3;
     struct s_145ef6770_32 *v2;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = *(ptr_u *)&g_14abbe2e8;

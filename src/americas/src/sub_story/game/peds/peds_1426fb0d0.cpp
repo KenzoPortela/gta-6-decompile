@@ -47,8 +47,8 @@ struct class_146231320 *class_146231320::ctor(void *a2, struct s_1400016d0_33 *a
         v12 = (uint32_t)(((uint64_t)a3 - v11->f0x0_64) / v11->f0x8_32) & 0x1ffff;
         v9 = (((uint32_t)v10 & 0x1f) << 17) | v12 | ((*(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2)) << 5) & 0xffc00000);
     }
-    this->f0xec_32 = v9;
     this->f0xc0_32 = a4;
+    this->f0xec_32 = v9;
     this->f0xc4_32 = v5;
     this->f0xc8_32 = v4;
     this->f0xcc_32 = v7;
@@ -236,8 +236,8 @@ struct class_1462b12d0 *class_1462b12d0::vf1()
         v2 = *(v256_u *)(((char *)((void *)this)) + 192);
         *(v256_u *)(((char *)((void *)v1)) + 160) = *(v256_u *)(((char *)((void *)this)) + 160);
         *(v256_u *)(((char *)((void *)v1)) + 192) = v2;
-        v1->f0xe0_32 = this->f0xe0_32;
         v1->f0x10_32 = 296;
+        v1->f0xe0_32 = this->f0xe0_32;
     }
     return v1;
 }

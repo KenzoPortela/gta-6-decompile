@@ -7,7 +7,7 @@
 
 void sub_1412d6640(struct s_1412d6640_0 *a1, struct s_1412d6640_1 *a2, struct s_1412d6640_2 *a3, void *a4, uint64_t a5, uint32_t a6, uint32_t a7, uint8_t a8)
 {
-    uint32_t v1, v4;
+    int32_t v1, v4;
     uint128_t v2, v3, v9;
     float v5;
     void *v6;

@@ -25,7 +25,7 @@ void sub_142822420(struct s_142822420_0 *a1, uint8_t a2, uint8_t a3)
     if (v1 == NULL) {
         return;
     }
-    if (((a3 == 1) & a2) == 0) {
+    if (__builtin_expect(!!(((a3 == 1) & a2) == 0), 1)) {
         v2 = sub_142822580(a1, a3, v1, a2 ^ 1);
         v3 = v1->f0x4_32 - 1;
         if ((uint32_t)v2 >= v3) {

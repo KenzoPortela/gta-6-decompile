@@ -11,7 +11,7 @@ int8_t sub_1451f1810(struct s_1451f1810_0 *a1)
     void *v5;
 
     v1 = a1->f0x4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 1;
     }
     v2 = as_f32(a1->f0x8_32);

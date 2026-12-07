@@ -35,8 +35,8 @@ int32_t sub_1437e2760(struct s_1437e2760_0 *a1, uint32_t a2, int32_t a3)
 L_b9:
     v7 = sub_1437e2990();
     v8 = (void *)a1->f0x138_64;
-    v9 = a1->f0x130_32;
     v10 = a1->f0x134_32;
+    v9 = a1->f0x130_32;
     if (v10 != v2) {
         if (v10 != v9) {
             v11 = v10;

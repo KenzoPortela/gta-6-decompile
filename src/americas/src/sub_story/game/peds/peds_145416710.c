@@ -11,7 +11,7 @@ void *sub_145416710(void *a1)
     struct s_145416710_32 *v4;
 
     v1 = *(uint32_u *)(a1 + 72);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return NULL;
     }
     v2 = 0;

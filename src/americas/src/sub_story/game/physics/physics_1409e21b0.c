@@ -54,13 +54,13 @@ void sub_1409e21b0(void)
 
     v1 = *(float_u *)&g_14ab46204;
     v2 = sub_1409e25b0();
-    v3 = *(uint32_u *)&g_14a9f3c70;
     *(uint32_u *)&g_14a9f3c70 = 0xffffffff;
+    v3 = *(uint32_u *)&g_14a9f3c70;
     sub_144ec37c0(&local_478);
     v4 = !(v1 > as_f32((uint32_t)v2));
-    if (!v4) {
+    if (__builtin_expect(!!(!v4), 0)) {
         v5 = *(ptr_u *)&g_14a9f03d8;
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 1)) {
             local_468 = local_478;
             v6 = as_f32((uint32_t)sub_140b54780(0, &local_468, v5, local_458));
             if (!(100000000.0f > v6)) {
@@ -102,7 +102,7 @@ void sub_1409e21b0(void)
     } else {
         v14 = NULL;
     }
-    if (v13 != NULL) {
+    if (__builtin_expect(!!(v13 != NULL), 0)) {
         if ((v13->f0x10_8 & 1) != 0) {
             v15 = 1;
             goto L_b16;
@@ -113,9 +113,9 @@ void sub_1409e21b0(void)
     } else {
         v15 = 0;
     }
-    if ((v15 & 1) == 0 && !v4) {
+    if (__builtin_expect(!!((v15 & 1) == 0 && !v4), 0)) {
         v16 = *(uint32_u *)&g_14a9f3c70;
-        if (v16 != -1) {
+        if (__builtin_expect(!!(v16 != -1), 0)) {
             v17 = (struct s_1409e21b0_36 *)sub_144da31b0(&g_14a9f3688);
             if (v17 == NULL) {
                 v18 = v16;
@@ -133,7 +133,7 @@ void sub_1409e21b0(void)
 L_b16:
     sub_1409e2630();
     v19 = (struct s_1409e21b0_35 *)sub_144da31b0(&g_14a9f3688);
-    if (!v4 && !v12) {
+    if (__builtin_expect(!!(!v4 && !v12), 0)) {
         if ((v15 & 1) != 0) {
             if (v19 == NULL) {
                 sub_1452b3070(local_3f8);
@@ -182,7 +182,7 @@ void sub_1409e2630(void)
     struct s_1409e2630_32 *v1;
 
     v1 = (struct s_1409e2630_32 *)sub_144da31b0(&g_14a9f3688);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         *(uint16_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)v1->f0x7e_8 * 0x8ad0 + 0x8ac0) + v1->f0xd4_16 * *(uint32_u *)&g_14ab73a8c + 1574) = 300;
         sub_1409519a0(sub_144da31b0(&g_14a9f3688), 1, 0x7585d45d); return;
     }

@@ -41,7 +41,7 @@ void sub_1456f7360(struct s_1456f7360_0 *a1)
         a1->f0xd8_32 = 0;
         a1->f0xc8_8 = 1;
     }
-    if (a1->f0xaa_16 != 0) {
+    if (__builtin_expect(!!(a1->f0xaa_16 != 0), 0)) {
         v6 = a1->f0xa0_64;
         if (v6 != 0) {
             sub_144d9c130(v6); return;
