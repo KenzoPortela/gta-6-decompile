@@ -16,7 +16,7 @@ import pefile
 ROOT = pipeline.ROOT
 BIN = os.path.join(ROOT, "toolchain", "LLVM-19.1.7-macOS-ARM64", "bin")
 SRC_REL = "linker/import_thunks.c"
-TAIL_REL = "unsorted/import_tail_calls.c"
+TAIL_REL = "linker/import_tail_calls.c"
 
 
 def thunk_rows():

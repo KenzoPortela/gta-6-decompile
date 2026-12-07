@@ -115,6 +115,11 @@ def main():
     first = {}
     for i, a in enumerate(order):
         first.setdefault(tu[i], a)
+    placed = {}
+    ppath = os.path.join(OUT, "places.tsv")
+    if os.path.exists(ppath):
+        for r in read_tsv(ppath):
+            placed[r["first"]] = (r["path"], r["evidence"])
     with open(os.path.join(OUT, "tus.tsv"), "w") as f:
         f.write("tu\tfirst\tlast\tfunctions\tpath\tstatus\tevidence\n")
         start = 0
@@ -125,6 +130,9 @@ def main():
             if t in anchors:
                 path = anchors[t]
                 status, ev = evidence[t]
+            elif f"0x{order[start]:x}" in placed:
+                path, ev = placed[f"0x{order[start]:x}"]
+                status, ev = "inferred", "placed: " + ev
             else:
                 path, status, ev = f"unsorted/{order[start]:x}.c", "inferred", "text layout"
             f.write(f"{t}\t0x{order[start]:x}\t0x{order[i - 1]:x}\t{i - start}\t{path}\t{status}\t{ev}\n")
