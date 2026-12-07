@@ -58,6 +58,25 @@ def unquote(s):
     return s[1:-1] if len(s) >= 2 and s[0] == '"' and s[-1] == '"' else s
 
 
+ZLIB_FILES = {"inflate": "inflate", "inflate_fast": "inffast", "inflate_table": "inftrees"}
+
+
+def file_for(name):
+    if name in ZLIB_FILES:
+        return ZLIB_FILES[name], f"{THIRD}/zlib"
+    m = re.match(r"^dynamic_initializer_for_g_(\w+)$", name)
+    if m:
+        return m.group(1), None
+    parts = name.split("::")
+    if len(parts) >= 2 and re.fullmatch(r"[A-Za-z_]\w*", parts[-2]):
+        if parts[0] == "Scaleform":
+            return parts[-2], "/".join([f"{THIRD}/scaleform"] + [p for p in parts[1:-2] if p not in ("Instances", "Classes")])
+        if parts[0] == "xbox":
+            return None
+        return parts[-2], None
+    return None
+
+
 def movable(t):
     return t["path"].startswith("unsorted/") or t.get("evidence", "").startswith("placed")
 
@@ -187,6 +206,26 @@ def main():
     cur = [collections.Counter({label[i]: 1}) if label[i] else collections.Counter() for i in range(n)]
     own = [dict(s) if seed[i] else {} for i, s in enumerate(score)]
     print(f"seeds {sum(1 for x in seed if x)} {collections.Counter(x for x in seed if x).most_common()}", file=sys.stderr)
+    fnames = [collections.Counter() for _ in tus]
+    fwhy = [set() for _ in tus]
+    ann = os.path.join(OUT, "game.fdproj", "annotations.jsonl")
+    if os.path.exists(ann):
+        import json
+        with open(ann) as f:
+            for line in f:
+                try:
+                    r = json.loads(line)
+                except ValueError:
+                    continue
+                if "func" not in r or not r.get("name") or r.get("delete"):
+                    continue
+                u = tu_of(int(r["func"], 16))
+                if u is None:
+                    continue
+                key = file_for(r["name"])
+                if key:
+                    fnames[u][key] += 1
+                    fwhy[u].add(r["name"])
     used = set()
     for t in tus:
         if not movable(t):
@@ -207,7 +246,12 @@ def main():
             topic, folder, direct, ev = "core", f"{GAME}/core", False, "no signal; game code by default"
         stats[topic] += 1
         base = None
-        for s, _ in idents[i].most_common():
+        if fnames[i]:
+            (base, sub), _ = fnames[i].most_common(1)[0]
+            if sub is not None:
+                folder = sub
+                ev = "named functions: " + ", ".join(sorted(fwhy[i])[:3])
+        for s, _ in ([] if base else idents[i].most_common()):
             if re.match(r"^[A-Za-z][A-Za-z0-9]+$", s) and any(ch.isupper() for ch in s[1:]):
                 base = s
                 break

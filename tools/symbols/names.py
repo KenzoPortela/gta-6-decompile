@@ -21,6 +21,10 @@ ASYNC_RE = re.compile(r"^X[A-Za-z]+Async$")
 PLACEHOLDER_RE = re.compile(r"^(?:sub_[0-9a-f]+|class_[0-9a-f]+__vf\d+)$")
 QUAL_RE = re.compile(r"^(?:virtual )?((?:[A-Za-z_]\w*::)+~?[A-Za-z_]\w*)$")
 METHOD_RE = re.compile(r"^The method (instance::)?((?:\w+::)*\w+)::(\w+)\(\)")
+ZLIB_INFLATE = {"invalid block type", "invalid stored block lengths", "too many length or distance symbols", "invalid code lengths set",
+                "invalid bit length repeat", "invalid literal/lengths set", "invalid distances set", "invalid literal/length code",
+                "invalid distance code", "invalid distance too far back", "incorrect header check", "unknown compression method",
+                "invalid window size", "incorrect data check", "incorrect length check"}
 HAL_RE = re.compile(r"^(?:virtual Scaleform::Render::)?HAL::(\w+)$")
 
 
@@ -181,6 +185,27 @@ def main():
                 cls = "Instances::" + cls
             fn_names.setdefault(u, (f"Scaleform::GFx::AS3::{cls}::{meth}", f"its message names it: \"{text[:80].strip()}\""))
             continue
+    zstr = collections.defaultdict(set)
+    for r in read_tsv(os.path.join(EXPORT, "strings.tsv")):
+        text = r["text"].strip('"')
+        if text in ZLIB_INFLATE:
+            for u in r["functions"].split(","):
+                if u:
+                    zstr[u].add(text)
+    inflate = [u for u, t in zstr.items() if len(t) >= 8]
+    if len(inflate) == 1:
+        u = inflate[0]
+        fn_names[u] = ("inflate", "zlib inflate(): it reports " + ", ".join(sorted(zstr[u])[:3]))
+        callees = set()
+        for r in read_tsv(os.path.join(EXPORT, "xrefs.tsv")):
+            if r["name"] == u and ("call" in r["kind"] or "tail" in r["kind"]) and r["target"] in b.addr:
+                callees.add(r["target"])
+        fast = [c for c in callees if "invalid distance too far back" in zstr.get(c, ())]
+        if len(fast) == 1:
+            fn_names[fast[0]] = ("inflate_fast", "zlib inflate_fast(): called by inflate and reports \"invalid distance too far back\"")
+            after = sorted(a for a in b.name if a > b.addr[fast[0]])[:1]
+            if after and b.name[after[0]] in callees:
+                fn_names[b.name[after[0]]] = ("inflate_table", "zlib inflate_table(): called by inflate, linked right after inflate_fast as inftrees.c follows inffast.c")
     hal = [v for v in {k[0] for k, _ in fn_names.values() if isinstance(k, tuple)} if v not in fixed_cls]
     for v in hal:
         fixed_cls[v] = ("Scaleform::Render::D3D12::HAL", "derives from Scaleform::Render::HAL and its methods carry HAL:: profiler markers")

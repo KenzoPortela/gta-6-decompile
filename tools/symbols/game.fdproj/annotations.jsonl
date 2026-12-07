@@ -255,6 +255,9 @@
 {"func":"0x144d82050","name":"Scaleform::GFx::AS3::DisplayObject::opaqueBackgroundGet","by":"names.py","note":"inferred: its message names it: \"The method DisplayObject::opaqueBackgroundGet() is not implemented\\n\""}
 {"func":"0x144d82740","name":"Scaleform::GFx::AS3::Instances::DisplayObject::accessibilityPropertiesSet","by":"names.py","note":"inferred: its message names it: \"The method instance::DisplayObject::accessibilityPropertiesSet() is not implemen\""}
 {"func":"0x144d82760","name":"Scaleform::GFx::AS3::Instances::DisplayObject::accessibilityPropertiesGet","by":"names.py","note":"inferred: its message names it: \"The method instance::DisplayObject::accessibilityPropertiesGet() is not implemen\""}
+{"func":"0x145532220","name":"inflate","by":"names.py","note":"inferred: zlib inflate(): it reports incorrect data check, incorrect header check, incorrect length check"}
+{"func":"0x1455339f0","name":"inflate_fast","by":"names.py","note":"inferred: zlib inflate_fast(): called by inflate and reports \"invalid distance too far back\""}
+{"func":"0x145533f20","name":"inflate_table","by":"names.py","note":"inferred: zlib inflate_table(): called by inflate, linked right after inflate_fast as inftrees.c follows inffast.c"}
 {"class":"0x1466315c0","name":"Scaleform::Render::HAL","by":"names.py","note":"inferred: its virtual method's marker is \"virtual Scaleform::Render::HAL::PopMask\""}
 {"class":"0x146590010","name":"Scaleform::Render::D3D12::HAL","by":"names.py","note":"inferred: derives from Scaleform::Render::HAL and its methods carry HAL:: profiler markers"}
 {"class":"0x1461cf6b0","name":"CTextMetaDataStore","by":"names.py","note":"inferred: objects of it are named \"TextMetaDataStore\""}
