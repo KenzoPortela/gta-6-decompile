@@ -335,6 +335,7 @@ def main():
     ap.add_argument("--jobs", type=int, default=None)
     ap.add_argument("--flags", default=" ".join(pipeline.DEFAULT_OPT + ["-fno-inline-functions"]))
     ap.add_argument("--no-order", action="store_true")
+    ap.add_argument("--only", default=None)
     args = ap.parse_args()
     global ORDER
     ORDER = not args.no_order
@@ -379,6 +380,10 @@ def main():
         for a, r in best.items():
             if a not in done:
                 by_tu[r["tu"]][a] = r["score"]
+        if args.only:
+            with open(args.only) as f:
+                keep = {x.strip() for x in f if x.strip()}
+            by_tu = {p: t for p, t in by_tu.items() if p in keep}
         jobs = [(p, dict(sorted(t.items())), args.flags.split()) for p, t in by_tu.items()]
         jobs.sort(key=lambda j: (min(rank.get(a, 1 << 30) for a in j[1]), j[0]))
         if args.limit:
