@@ -112,23 +112,23 @@ void *sub_1416e7620(struct s_1416e7620_0 *a1, void *a2)
     }
     switch ((uint64_t)v5) {
     case 0:
-        return sub_143e01790(a1->f0x8_8, a2, 100);
+        return ((uint64_t (*)(FD_ANYARGS))sub_143e01790)(a1->f0x8_8, a2, 100);
     case 1:
-        return sub_143e01930(a1->f0x8_8, a2, 100);
+        return ((uint64_t (*)(FD_ANYARGS))sub_143e01930)(a1->f0x8_8, a2, 100);
     case 2:
-        return sub_143e01860(a1->f0x8_16, a2, 100);
+        return ((uint64_t (*)(FD_ANYARGS))sub_143e01860)(a1->f0x8_16, a2, 100);
     case 3:
-        return sub_143e01a00(a1->f0x8_16, a2, 100);
+        return ((uint64_t (*)(FD_ANYARGS))sub_143e01a00)(a1->f0x8_16, a2, 100);
     case 4:
-        return sub_1416e7800(a1->f0x8_32, a2, 100);
+        return ((uint64_t (*)(FD_ANYARGS))sub_1416e7800)(a1->f0x8_32, a2, 100);
     case 5:
-        return sub_1416e78d0(a1->f0x8_32, a2, 100);
+        return ((uint64_t (*)(FD_ANYARGS))sub_1416e78d0)(a1->f0x8_32, a2, 100);
     case 6:
-        return sub_143e01ad0(a1->f0x8_64, a2, 100);
+        return ((uint64_t (*)(FD_ANYARGS))sub_143e01ad0)(a1->f0x8_64, a2, 100);
     case 7:
-        return sub_143e01ba0(a1->f0x8_64, a2, 100);
+        return ((uint64_t (*)(FD_ANYARGS))sub_143e01ba0)(a1->f0x8_64, a2, 100);
     case 8:
-        return sub_1416e7750(a1->f0x8_32, a2, 100);
+        return ((struct s_1406b19e0_16 * (*)(FD_ANYARGS))sub_1416e7750)(a1->f0x8_32, a2, 100);
     default:
         __unreachable();
     }
@@ -143,11 +143,11 @@ struct s_1406b19e0_16 *sub_1416e7750(float a1, void *a2)
 
     v1 = (void *)strchr(a2, 46);
     if (v1 == NULL) {
-        strlen(a2,   &v2);
+        ((uint64_t (*)(FD_ANYARGS))strlen)(a2,   &v2);
         v3 = 0;
     } else {
         v2 = (uint64_t)v1 - (uint64_t)a2;
-        strlen(v1 + 1,   &v3);
+        ((uint64_t (*)(FD_ANYARGS))strlen)(v1 + 1,   &v3);
     }
     sub_145373ee0(local_148, "%%0%u.%uf", (uint32_t)(v3 + v2 + 1), (uint32_t)v3);
     sub_144e4cc20(local_128, local_148, (double)a1);
@@ -191,7 +191,7 @@ uint64_t sub_1416e7800(uint32_t a1, void *a2)
     if (*(uint8_t *)v3 == 0) {
         v4 = 1;
     } else {
-        atoi(v3,   &v5);
+        ((uint64_t (*)(FD_ANYARGS))atoi)(v3,   &v5);
         v4 = (int32_t)v5;
     }
     sub_1400b8000(local_138, "%%.*%c", v2);
@@ -237,7 +237,7 @@ uint64_t sub_1416e78d0(uint32_t a1, void *a2)
     if (*(uint8_t *)v3 == 0) {
         v4 = 1;
     } else {
-        atoi(v3,   &v5);
+        ((uint64_t (*)(FD_ANYARGS))atoi)(v3,   &v5);
         v4 = (int32_t)v5;
     }
     sub_1400b8000(local_138, "%%.*%c", v2);

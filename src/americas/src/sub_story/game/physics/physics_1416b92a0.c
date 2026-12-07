@@ -147,7 +147,7 @@ void sub_1416b9430(struct s_14178d820_0 *a1, struct s_1416b9430_1 *a2, struct s_
     if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(*(uint128_u *)((void *)a3 + 0x35bb0) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7) != 0 || (~v9 & (a3->f0x35bdc_8 != 2)) != 0) {
         sub_14178d820(a1, a2, a3, v2); return;
     }
-    sub_143ad8f50(a1, a3, 33); return;
+    ((void (*)(FD_ANYARGS))sub_143ad8f50)(a1, a3, 33); return;
 }
 
 void sub_1416b9530(void *a1, void *a2, struct s_1416b9530_2 *a3, void *a4, uint64_t a5)

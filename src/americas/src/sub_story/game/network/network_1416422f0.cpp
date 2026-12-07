@@ -28,7 +28,7 @@ struct class_146675550 *class_146675550::ctor_2(uint16_t a2, uint16_t a3, uint16
     this->f0xc_16 = a2;
     this->f0xe_16 = a4;
     this->f0x10_16 = v1;
-    this->vt = (void *)&g_146675550;
+    this->vt = ((struct class_146675550_vtbl *)((void *)&g_146675550));
     ((struct class_14667a930 *)((struct class_14667a930 *)((uint64_t)this + 24)))->ctor_2();
     return this;
 }

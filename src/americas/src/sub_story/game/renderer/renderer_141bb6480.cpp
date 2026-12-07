@@ -23,8 +23,8 @@ uint64_t class_146395130::vf2(struct s_140014c20_0 *a2)
     if (v1 != 332) {
         return v1;
     }
-    v2 = (void *)this + 0x7800;
-    sub_140004b40(v2);
+    v2 = ((char *)((void *)this)) + 0x7800;
+    sub_140004b40(((struct s_140004b40_0 *)(v2)));
     v3 = this->f0x77c8_32;
     v4 = (void *)this->f0x77d0_64;
     v5 = v3 << 4;
@@ -33,7 +33,7 @@ uint64_t class_146395130::vf2(struct s_140014c20_0 *a2)
     } else {
         v6 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(v4 + (uint64_t)(v6 >> 4) * 272 + (v6 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v4)) + (uint64_t)(v6 >> 4) * 272 + (v6 & 0xf)))) break;
             v7 = v6 + 1;
             if (v5 == v7) {
                 v6 = v5;
@@ -45,15 +45,15 @@ uint64_t class_146395130::vf2(struct s_140014c20_0 *a2)
     v8 = (uint64_t)(v3 & 0xfffffff) * 272;
     v9 = (uint64_t)(v6 >> 4) * 272 + (uint8_t)(v6 << 4);
     if (v9 == v8) {
-        return sub_144d9dab0(v2);
+        return ((uint64_t)(sub_144d9dab0(((struct s_140004b40_0 *)(v2)))));
     }
     v10 = v8 + 16;
     v11 = v9 + 16;
     do {
         v12 = (uint64_t)v4 + v11 + 8;
-        v13 = *(ptr_u *)(*(uint64_u *)v12 + 16);
-        sub_141bb6630(v13->f0x60_32, v13->f0x68_64);
-        sub_141bb65e0(*(uint64_u *)(*(uint64_u *)v12 + 16));
+        v13 = ((struct s_1400b1780_35 *)(*(ptr_u *)(*(uint64_u *)v12 + 16)));
+        sub_141bb6630(v13->f0x60_32, ((void *)(v13->f0x68_64)));
+        sub_141bb65e0(((struct s_1406b03a0_2 *)(*(uint64_u *)(*(uint64_u *)v12 + 16))));
         if (v6 == v5) {
             v14 = v5;
             goto continue_b12;
@@ -65,14 +65,14 @@ uint64_t class_146395130::vf2(struct s_140014c20_0 *a2)
                     v14 = v5;
                     break;
                 }
-            } else if (!sub_overflow_s8(0, *(uint8_t *)(v4 + (uint64_t)(v14 >> 4) * 272 + (v14 & 0xf)))) break;
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v4)) + (uint64_t)(v14 >> 4) * 272 + (v14 & 0xf)))) break;
             v14 = v14 + 1;
         }
     continue_b12:
         v11 = (uint64_t)(v14 >> 4) * 272 + (uint8_t)(v14 << 4) + 16;
         v6 = v14;
     } while (v11 != v10);
-    return sub_144d9dab0(v2);
+    return ((uint64_t)(sub_144d9dab0(((struct s_140004b40_0 *)(v2)))));
 }
 
 void sub_141bb65e0(struct s_141bb65e0_0 *a1)
@@ -87,8 +87,8 @@ void sub_141bb65e0(struct s_141bb65e0_0 *a1)
     v4 = a1->f0x8_32;
     v5 = v1;
     while (v5 != 0) {
-        v6 = *(ptr_u *)(v3 + ((uint64_t)(v4 - (v4 < v2 ? 0 : v2)) << 3));
-        sub_142ed77d0(v6->f0x14_32, v6->f0x18_64);
+        v6 = ((struct s_141bb65e0_32 *)(*(ptr_u *)(((char *)(v3)) + ((uint64_t)(v4 - (v4 < v2 ? 0 : v2)) << 3))));
+        sub_142ed77d0(v6->f0x14_32, ((struct s_140060340_1 *)(v6->f0x18_64)));
         v4 = v4 + 1;
         v5 = v5 - 1;
     }
@@ -107,7 +107,7 @@ void sub_141bb6630(uint32_t a1, void *a2)
     if (v1 != 0) {
         v2 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(a2 + (uint64_t)(v2 >> 4) * 400 + (v2 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(a2)) + (uint64_t)(v2 >> 4) * 400 + (v2 & 0xf)))) break;
             v3 = v2 + 1;
             if (v1 == v3) {
                 v2 = v1;
@@ -126,7 +126,7 @@ void sub_141bb6630(uint32_t a1, void *a2)
     v6 = v4 + 16;
     v7 = v5 + 16;
     for (;;) {
-        v8 = *(ptr_u *)(a2 + v7 + 16);
+        v8 = ((struct class_1463968e0 *)(*(ptr_u *)(((char *)(a2)) + v7 + 16)));
         if (v8 != NULL) {
             v9 = (void *)v8->f0x38_64;
             sub_142ebb500(v8, *(uint32_u *)(v9 == NULL ? (uint64_t)&g_14671a1d0 : (uint64_t)v9 + 8), 0);
@@ -137,7 +137,7 @@ void sub_141bb6630(uint32_t a1, void *a2)
                 v11 = v10 == v1;
                 if (v10 >= v1) {
                     if (v11) break;
-                } else if (!sub_overflow_s8(0, *(uint8_t *)(a2 + (uint64_t)(v10 >> 4) * 400 + (v10 & 0xf)))) goto L_b11;
+                } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(a2)) + (uint64_t)(v10 >> 4) * 400 + (v10 & 0xf)))) goto L_b11;
                 v10 = v10 + 1;
             }
             v10 = v1;

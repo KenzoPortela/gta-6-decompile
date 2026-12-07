@@ -18,17 +18,17 @@ void sub_14183c700(uint32_t a1, uint32_t a2)
     v3 = sub_144d9c140(8, v2);
     v4 = a2;
     if (a2 != 0) {
-        v5 = v1 + 16;
+        v5 = ((char *)(v1)) + 16;
         v6 = v4 << 5;
         v7 = 0;
         do {
             v8 = (void *)(v3 + v7);
             if (v8 != NULL) {
                 *(ptr_u *)v8 = (void *)&g_14631fba0;
-                v9 = v5 + v7;
-                *(uint32_u *)(v8 + 8) = *(uint32_u *)(v9 - 8);
-                *(uint64_u *)(v8 + 16) = *(uint64_u *)v9;
-                *(uint32_u *)(v8 + 24) = *(uint32_u *)(v9 + 8);
+                v9 = ((char *)(v5)) + v7;
+                *(uint32_u *)(((char *)(v8)) + 8) = *(uint32_u *)(((char *)(v9)) - 8);
+                *(uint64_u *)(((char *)(v8)) + 16) = *(uint64_u *)v9;
+                *(uint32_u *)(((char *)(v8)) + 24) = *(uint32_u *)(((char *)(v9)) + 8);
                 *(ptr_u *)v8 = (void *)&g_14631ea70;
             }
             v7 = v7 + 32;
@@ -42,7 +42,7 @@ void sub_14183c700(uint32_t a1, uint32_t a2)
             if (v11 != NULL) {
                 ((struct class_14631ea70 *)(v11))->ctor();
             }
-            v11 = (void *)v11 + 32;
+            v11 = ((struct class_14631ea70 *)(((char *)((void *)v11)) + 32));
             v12 = v12 - 32;
         } while (v12 != 0);
     }
@@ -52,12 +52,12 @@ void sub_14183c700(uint32_t a1, uint32_t a2)
         v15 = (uint32_t)v13 << 5;
         do {
             VCALL(v14, 0)(v14, 0);
-            v14 = v14 + 32;
+            v14 = ((char *)(v14)) + 32;
             v15 = v15 - 32;
         } while (v15 != 0);
     }
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     *(uint16_u *)&g_149e714da = a1;
     *(uint64_u *)&g_149e714d0 = v3;
@@ -67,7 +67,7 @@ void sub_14183c700(uint32_t a1, uint32_t a2)
 struct class_14631ea70 *class_14631ea70::ctor()
 {
     ((struct class_14631ea30 *)((struct class_14631ea30 *)this))->ctor();
-    this->vt = (void *)&g_14631ea70;
+    this->vt = ((struct class_14631ea70_vtbl *)((void *)&g_14631ea70));
     this->f0x18_32 = 2;
     return this;
 }

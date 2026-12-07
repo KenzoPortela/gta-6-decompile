@@ -25,7 +25,7 @@ void sub_141b3b870(uint32_t a1)
     if ((int32_t)a1 < 0) {
         return;
     }
-    v1 = *(ptr_u *)&g_1492d7d90;
+    v1 = ((struct s_1401338a0_32 *)(*(ptr_u *)&g_1492d7d90));
     if (v1->f0xc_32 <= a1) {
         return;
     }
@@ -37,9 +37,9 @@ void sub_141b3b870(uint32_t a1)
     if (v3 == NULL) {
         return;
     }
-    v4 = v3 + v2 * v1->f0x8_32;
-    sub_141013030(v4);
-    v5 = *(ptr_u *)&g_1492d7d90;
+    v4 = ((char *)(v3)) + v2 * v1->f0x8_32;
+    sub_141013030(((struct s_140196350_32 *)(v4)));
+    v5 = ((struct class_146628a10 *)(*(ptr_u *)&g_1492d7d90));
     v6 = ((uint64_t)v4 - v5->f0x0_64) / v5->f0x8_32;
     v7 = v5->f0x20_64;
     v8 = ((*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0x7f000000) | v6) + 0x1000000;

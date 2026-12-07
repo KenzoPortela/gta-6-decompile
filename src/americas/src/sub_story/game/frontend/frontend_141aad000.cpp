@@ -25,7 +25,7 @@ void *sub_141aad000(struct s_141aad000_0 *a1)
     if ((uint8_t)sub_1414db0f0(v2, a1->f0x48e_8) == 0) {
         return NULL;
     }
-    v3 = *(ptr_u *)&g_147f03260;
+    v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_147f03260));
     if (v3->f0xc_32 == v3->f0x10_32) {
         return NULL;
     }
@@ -42,7 +42,7 @@ void *sub_141aad000(struct s_141aad000_0 *a1)
             *(uint32_u *)v10 = *(uint32_u *)v10 | v3->f0x30_32;
             v11 = (void *)v3->f0x0_64;
             if (v11 == NULL) break;
-            v1 = v11 + v3->f0x8_32 * (uint32_t)v4;
+            v1 = ((char *)(v11)) + v3->f0x8_32 * (uint32_t)v4;
             if (v3->f0x18_64 != 0) {
                 sub_14004c030(v3, v1);
             }
@@ -58,8 +58,8 @@ void *sub_141aad000(struct s_141aad000_0 *a1)
 struct class_1463b8190 *class_1463b8190::ctor_2(uint32_t a2)
 {
     ((struct class_1463b8160 *)((struct class_1463b8160 *)this))->ctor();
-    this->vt = (void *)&g_1463b8190;
-    *(uint128_t *)((void *)this + 16) = 0;
+    this->vt = ((struct class_1463b8190_vtbl *)((void *)&g_1463b8190));
+    *(uint128_t *)(((char *)((void *)this)) + 16) = 0;
     this->f0x20_32 = a2;
     this->f0x40_8 = 255;
     this->f0x38_64 = (uint64_t)this + 80;

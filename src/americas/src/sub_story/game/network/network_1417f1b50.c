@@ -87,7 +87,7 @@ int8_t sub_1417f1c60(struct s_1417f1c60_0 *a1, float a2, void *a3)
     if (a1->f0x70c_8 == 0) {
         sub_141396aa0(a1, v1);
     }
-    sub_1452cb890(v2, __noarg,   &v3);
+    ((void (*)(FD_ANYARGS))sub_1452cb890)(v2, __noarg,   &v3);
     if (as_f32((uint32_t)v3) > 0.0f) {
         *(float_u *)a3 = a2 / as_f32((uint32_t)v3);
         return 1;

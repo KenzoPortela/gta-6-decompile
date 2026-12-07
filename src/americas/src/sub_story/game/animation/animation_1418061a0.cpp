@@ -9,7 +9,7 @@
 void *class_146306520::vf28(void *a2, uint32_t a3, uint64_t a4)
 {
     ((struct class_146307650 *)((struct class_146307650 *)this))->vf28(a2, a3);
-    *(uint64_u *)(sub_144da24a0(this, *(uint32_u *)a2) + 16) = a4;
+    *(uint64_u *)(((char *)(sub_144da24a0(((struct class_1461ced80 *)(this)), *(uint32_u *)a2))) + 16) = a4;
     return a2;
 }
 
@@ -34,15 +34,15 @@ void *class_146307650::vf28(void *a2, uint32_t a3)
             v7 = atomic_or8(v6, (uint8_t)((uint32_t)1 << ((uint8_t)v1 & 7)));
             v8 = (void *)self->f0x38_64;
             if (v8 == NULL) break;
-            v9 = v8 + self->f0x40_32 * (uint32_t)v1;
+            v9 = ((char *)(v8)) + self->f0x40_32 * (uint32_t)v1;
             if (self->f0x50_64 != 0) {
-                sub_14004c030((void *)self + 56, v9);
+                sub_14004c030(((struct class_146628a10 *)(((char *)((void *)self)) + 56)), v9);
             }
             *(v256_u *)v9 = v256(0, 0, 0, 0);
-            *(uint32_u *)(v9 + 24) = 0x3fffff;
+            *(uint32_u *)(((char *)(v9)) + 24) = 0x3fffff;
             v10 = (uint32_t)(((uint64_t)v9 - self->f0x38_64) / self->f0x40_32) & 0x3fffff;
             *(uint32_u *)a2 = ((self->f0xc_32 & 0x3f) << 22) | v10;
-            sub_1455aa720((void *)self + 128, a3, v10 != 0x3fffff ? v10 : 0xffffffff);
+            sub_1455aa720(((struct s_1417c8b30_0 *)(((char *)((void *)self)) + 128)), a3, v10 != 0x3fffff ? v10 : 0xffffffff);
             return a2;
         }
         v1 = v4 ? v1 : v3;

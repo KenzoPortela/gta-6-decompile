@@ -607,7 +607,7 @@ void sub_141a18020(void *a1, struct s_141a18020_1 *a2)
         v2 = v1;
     } else {
         v3 = v1 >> 1;
-        sub_141a170c0((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
+        ((void (*)(FD_ANYARGS))sub_141a170c0)((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = *(uint32_u *)&g_14ab77bd4;
     }
     v4 = *(ptr_u *)&g_14ab77bd8;

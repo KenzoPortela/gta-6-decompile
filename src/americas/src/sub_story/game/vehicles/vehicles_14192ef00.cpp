@@ -15,25 +15,25 @@ int32_t class_146536f90::vf2()
     struct s_14192ef00_33 *v5;
     uint8_t local_48[32];
 
-    sub_1450fcbe0(this->f0x8_64, local_48);
+    sub_1450fcbe0(((void *)(this->f0x8_64)), local_48);
     v1 = *(uint128_t *)&local_48[16];
     v2 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v1, v1, 4, 12, 5, 13, 6, 14, 7, 15), 16));
-    *(uint128_t *)((void *)this + 144) = v_fmuladd32x4(v_shuffle64x2(v2, v2, 1, 3), 0x4200000042000000, v1);
+    *(uint128_t *)(((char *)((void *)this)) + 144) = v_fmuladd32x4(v_shuffle64x2(v2, v2, 1, 3), 0x4200000042000000, v1);
     v3 = (struct s_14192ef00_32 *)this->f0x8_64;
     if (v3->f0x78_32 != 1) {
         return this->sub_14192efd0();
     }
-    v4 = (void *)v3 + 2848;
+    v4 = ((char *)((void *)v3)) + 2848;
     for (;;) {
-        v5 = *(ptr_u *)v4;
+        v5 = ((struct s_1400b64e0_34 *)(*(ptr_u *)v4));
         if (((uint32_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5)   != 0) {
-            v4 = (void *)v5 + 8;
+            v4 = ((char *)((void *)v5)) + 8;
         } else {
             break;
         }
     }
-    if (VCALL(&v5->f0x10_64, 7)((void *)v5 + 16)   != 0) {
-        v6 = (void *)VCALL(&v5->f0x10_64, 7)((void *)v5 + 16);
+    if (VCALL(&v5->f0x10_64, 7)(((char *)((void *)v5)) + 16)   != 0) {
+        v6 = (void *)VCALL(&v5->f0x10_64, 7)(((char *)((void *)v5)) + 16);
         v7 = (void *)VCALL(v6, 5)(v6);
         VCALL(v7, 3)(v7, local_48);
         this->f0x210_32 = *(uint32_u *)local_48;

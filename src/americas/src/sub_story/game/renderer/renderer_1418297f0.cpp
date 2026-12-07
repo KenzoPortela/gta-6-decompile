@@ -33,9 +33,9 @@ uint64_t class_146384be0::vf1(struct s_140d80780_35 *a2)
     uint128_t local_58;
     uint128_t local_48;
 
-    local_48 = *(uint128_t *)((void *)a2 + 112);
+    local_48 = *(uint128_t *)(((char *)((void *)a2)) + 112);
     sub_144dc3790(&local_48, &local_1f8);
-    v1 = *(uint128_t *)((void *)a2 + 80);
+    v1 = *(uint128_t *)(((char *)((void *)a2)) + 80);
     v2 = a2->f0xfa_8;
     v3 = v_shuffle32x4(v_fmul32x4(v1, v1), 0, 0, 1, 2, 7);
     v4 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));
@@ -47,7 +47,7 @@ uint64_t class_146384be0::vf1(struct s_140d80780_35 *a2)
         v9 = v_fmuladd32x4(v8, u128(0x459c4000459c4000, 0x459c4000459c4000), local_1f8);
         VCALL(a2, 138)(a2, local_1c8, 0, v7);
         local_1d8 = v_shuffle32x4(v9, *(uint128_u *)local_1c8, 0, 1, 6, 3);
-        sub_141829cd0(&local_1d8);
+        sub_141829cd0(((struct s_14005d3e0_0 *)(&local_1d8)));
         *(uint32_u *)&local_1c8[40] = 0;
         *(v256_u *)&local_1c8[8] = v256(0, 0, 0, 0);
         *(ptr_u *)local_1c8 = (void *)&g_146714218;
@@ -80,7 +80,7 @@ uint64_t class_146384be0::vf1(struct s_140d80780_35 *a2)
         *(uint128_t *)&local_1c8[272] = 0;
         *(uint128_t *)&local_1c8[128] = 0;
         sub_1452fe1a0(local_1c8, &local_1d8);
-        v10 = *(ptr_u *)&g_14ab56668;
+        v10 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
         *(uint32_u *)&local_1c8[92] = 0x43480000;
         v11 = v10->f0x20_64;
         for (;;) {
@@ -95,11 +95,11 @@ uint64_t class_146384be0::vf1(struct s_140d80780_35 *a2)
                 *(uint32_u *)v17 = *(uint32_u *)v17 | v10->f0x30_32;
                 v18 = (void *)v10->f0x0_64;
                 if (v18 == NULL) break;
-                v19 = v18 + v10->f0x8_32 * (uint32_t)v11;
+                v19 = ((char *)(v18)) + v10->f0x8_32 * (uint32_t)v11;
                 if (v10->f0x18_64 != 0) {
                     sub_14004c030(v10, v19);
                 }
-                ((struct class_1466ab240 *)((struct class_1466ab240 *)v19))->ctor(local_1c8, 16, 0.0);
+                ((struct class_1466ab240 *)((struct class_1466ab240 *)v19))->ctor(((struct s_140fdecc0_1 *)(local_1c8)), 16, 0.0);
                 return (uint64_t)v19;
             }
             v11 = v15 ? v11 : v14;
@@ -112,7 +112,7 @@ uint64_t class_146384be0::vf1(struct s_140d80780_35 *a2)
     v20 = v_fmuladd32x4(v8, u128(0x459c4000459c4000, 0x459c4000459c4000), local_1f8);
     *(uint128_t *)local_1e8 = v20;
     *(float_u *)&local_1e8[8] = as_f32((uint32_t)v_shuffle64x2(v20, v20, 1, 2)) + 500.0f;
-    sub_141829cd0(local_1e8);
+    sub_141829cd0(((struct s_14005d3e0_0 *)(local_1e8)));
     *(uint32_u *)&local_1c8[40] = 0;
     *(v256_u *)&local_1c8[8] = v256(0, 0, 0, 0);
     *(ptr_u *)local_1c8 = (void *)&g_146714218;
@@ -145,7 +145,7 @@ uint64_t class_146384be0::vf1(struct s_140d80780_35 *a2)
     *(uint32_u *)&local_1c8[92] = 0x42c80000;
     *(uint32_u *)&local_1c8[212] = 0x42700000;
     sub_1452fe1a0(local_1c8, local_1e8);
-    v21 = *(ptr_u *)&g_14ab56668;
+    v21 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v22 = v21->f0x20_64;
     for (;;) {
         if ((uint32_t)v22 == 0x1fffe) break;
@@ -159,12 +159,12 @@ uint64_t class_146384be0::vf1(struct s_140d80780_35 *a2)
             *(uint32_u *)v28 = *(uint32_u *)v28 | v21->f0x30_32;
             v29 = (void *)v21->f0x0_64;
             if (v29 == NULL) break;
-            v19 = v29 + v21->f0x8_32 * (uint32_t)v22;
+            v19 = ((char *)(v29)) + v21->f0x8_32 * (uint32_t)v22;
             if (v21->f0x18_64 != 0) {
                 sub_14004c030(v21, v19);
             }
-            ((struct class_1466aadb0 *)((struct class_1466aadb0 *)v19))->ctor(local_1c8, 0x60000, -1.0f, this->f0x10_32);
-            v30 = v19 + 320;
+            ((struct class_1466aadb0 *)((struct class_1466aadb0 *)v19))->ctor(((struct s_140fdecc0_1 *)(local_1c8)), 0x60000, -1.0f, this->f0x10_32);
+            v30 = ((char *)(v19)) + 320;
             v31 = *(uint32_u *)v30;
             v32 = v31 | 0x20000;
             if ((v31 >> 23) & 1) {

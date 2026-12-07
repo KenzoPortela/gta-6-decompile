@@ -301,7 +301,7 @@ uint64_t sub_141a602d0(struct s_141a602d0_0 *a1, uint8_t a2)
 L_b18:
     v70 = a1->f0x30_32;
     if (v70 == 0) {
-        sub_1407e2850(a1,   &v71);
+        ((void (*)(FD_ANYARGS))sub_1407e2850)(a1,   &v71);
         return v71;
     }
     if (v70 != a1->f0x34_32) {
@@ -325,6 +325,6 @@ L_b18:
             }
         }
     }
-    sub_1407e2850(a1,   &v71);
+    ((void (*)(FD_ANYARGS))sub_1407e2850)(a1,   &v71);
     return v71;
 }

@@ -30,7 +30,7 @@ uint128_t sub_141acb940(struct s_141acb940_0 *a1, uint128_t a2, uint128_t a3, ui
     v6 = (struct s_141acb940_32 *)a1->f0x0_64;
     v7 = a1->f0x8_16;
     if (!(v2 > 0.0f)) {
-        return sub_144811f70(v6, v7, a2, a3);
+        return ((uint64_t (*)(FD_ANYARGS))sub_144811f70)(v6, v7, a2, a3);
     }
     if (as_f32((uint32_t)a2) >= 0.0f) {
         if (v7 == 0) {

@@ -335,7 +335,7 @@ void sub_14173dac0(struct s_14173dac0_0 *a1)
         __unknown("unlifted vcvtps2ph",   v70,   &v73);
         a1->f0x8e_16 = v73;
         sub_14121aa40(a1);
-        sub_144fbd750(a1,   &v74);
+        ((void (*)(FD_ANYARGS))sub_144fbd750)(a1,   &v74);
         v75 = as_f32((uint32_t)v70) - as_f32((uint32_t)v74);
         v67 = (struct s_14173dac0_34 *)a1->f0x40_64;
         if (!(f32_max_x86(f32_max_x86(1.0f, f32_max_x86(as_f32((uint32_t)v70 ^ 0x80000000), as_f32((uint32_t)v70))), f32_max_x86(as_f32((uint32_t)(v74 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)v74))) * 1e-6f >= f32_max_x86(as_f32((uint32_t)(insert128(v70, as_u32(v75), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000))), v75))) {

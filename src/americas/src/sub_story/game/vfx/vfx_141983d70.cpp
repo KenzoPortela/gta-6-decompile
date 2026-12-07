@@ -20,7 +20,7 @@ uint64_t class_146475930::vf1(struct s_14002dec0_36 *a2)
     uint32_t v4;
     struct class_146475970 *v5;
 
-    v1 = (struct s_141983d70_32 *)sub_144e6ea20(a2, this->f0x10_32);
+    v1 = (struct s_141983d70_32 *)sub_144e6ea20(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
     if (v1 == NULL) {
         return (uint64_t)v1;
     }

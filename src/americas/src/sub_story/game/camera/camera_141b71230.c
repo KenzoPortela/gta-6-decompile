@@ -54,7 +54,7 @@ int8_t sub_141b71230(struct class_1465b5bc0 *a1, struct s_141b71230_1 *a2, struc
     } else {
         v10 = a1->f0x110_32;
         v11 = a1->vt->vf7(a1);
-        sub_1402675a0(a1->vt->vf8(a1), 4, __noarg, 1653, 0xb4896040, 51, (uint32_t)v11, v10);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(a1->vt->vf8(a1), 4, __noarg, 1653, 0xb4896040, 51, (uint32_t)v11, v10);
         sub_1457d1ec0(&g_146dd5b28, 1, 1653, 0x5bd70b18);
     }
     if (a2->f0x0_32 == 2) {
@@ -66,7 +66,7 @@ int8_t sub_141b71230(struct class_1465b5bc0 *a1, struct s_141b71230_1 *a2, struc
     v13 = v12 == 1;
     v14 = v13 ? 1 : (uint64_t)v12;
     if (v12 != 1) {
-        sub_1402675a0(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, v14);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, v14);
     }
     return 0;
 }

@@ -137,7 +137,7 @@ void sub_141bd5680(struct s_141bd5680_0 *a1, float a2, struct s_141bd5680_2 *a3,
     *(ptr_u *)(*(uint64_u *)local_8e8 + 16) = local_e50;
     *(uint64_u *)&local_8c0[1096] = 0x80040002084;
     *(uint64_u *)&local_8c0[1104] = 0x800000;
-    sub_144fac560(VCALL(a3, 31)(a3, __noarg, 1, 0), 0, (__clobbered_r8 & 0xffffffffffff0000) | 0xffff,   &v14);
+    ((uint64_t (*)(FD_ANYARGS))sub_144fac560)(VCALL(a3, 31)(a3, __noarg, 1, 0), 0, (__clobbered_r8 & 0xffffffffffff0000) | 0xffff,   &v14);
     *(uint32_u *)&local_8c0[1120] = v14;
     sub_144f64030(local_8e8, a3, 0);
     *(uint8_t *)&local_8c0[1124] = 14;

@@ -96,7 +96,7 @@ void sub_141a12860(struct s_141a12860_0 *a1)
             v24 = 0;
         } else {
             v25 = sub_1450e52e0(v23 + 16, 218);
-            v26 = sub_144dc06c0((uint32_t)v25, 218);
+            v26 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v25, 218);
             if ((uint32_t)v26 < v4) {
                 if ((v9 & 1) == 0) {
                     v9 = 0;

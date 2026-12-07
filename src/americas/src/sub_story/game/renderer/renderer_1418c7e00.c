@@ -16,7 +16,7 @@ int32_t sub_1418c7e00(struct s_1418c7e00_0 *a1)
     uint64_t v1, v3, v5, v6, v7, v8, v9, v10, v12, v13, v14;
     uint32_t v2, v4, v11, v15;
 
-    sub_144fc2180(0, a1->f0x10_64,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a1->f0x10_64,   &v1);
     v2 = 2048;
     for (;;) {
         v3 = *(uint64_u *)g_147bbbbe0;

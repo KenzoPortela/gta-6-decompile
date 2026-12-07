@@ -15,7 +15,7 @@
 
 uint64_t class_1463b6638::vf1()
 {
-    return sub_1417eaad0(this->f0x20_64);
+    return sub_1417eaad0(((struct s_1403c5660_0 *)(this->f0x20_64)));
 }
 
 uint64_t sub_1417eaad0(struct s_1417eaad0_0 *a1)
@@ -174,8 +174,8 @@ L_b11:
                 v9 = NULL;
             } else {
                 v12 = ((uint32_t (*)(FD_ANYARGS))VCALL(v11, 6))(v11);
-                sub_1417eafd0(a2->f0x50_64, local_40, v6 ? (uint32_t)0xa79e42f6 : 0x71c47fca);
-                v13 = *(ptr_u *)local_40;
+                sub_1417eafd0(((struct class_14633aab0 *)(a2->f0x50_64)), local_40, v6 ? (uint32_t)0xa79e42f6 : 0x71c47fca);
+                v13 = ((struct s_140463880_0 *)(*(ptr_u *)local_40));
                 if ((uint8_t)sub_140299090(v13) == 0) {
                     v14 = v12;
                 } else {
@@ -190,22 +190,22 @@ L_b11:
                 v10 = (struct s_1417eac60_35 *)VCALL(v11, 36)(v11);
                 if (v14 >= (uint32_t)(uint64_t)v10) {
                     v9 = NULL;
-                    v17 = *(ptr_u *)local_40;
+                    v17 = ((struct s_1400189b0_35 *)(*(ptr_u *)local_40));
                 } else {
                     v18 = v14;
                     v9 = (struct s_1417eac60_32 *)VCALL(v11, 37)(v11, v18);
                     if (v9 == NULL) {
                         v19 = NULL;
-                        v17 = *(ptr_u *)local_40;
+                        v17 = ((struct s_1400189b0_35 *)(*(ptr_u *)local_40));
                         v10 = (struct s_1417eac60_35 *)v9;
                         v9 = v19;
                     } else {
-                        v17 = *(ptr_u *)local_40;
+                        v17 = ((struct s_1400189b0_35 *)(*(ptr_u *)local_40));
                         v10 = (struct s_1417eac60_35 *)sub_140299090(v17);
                         if ((uint8_t)(uint64_t)v10 != 0) {
-                            v20 = sub_1404638c0(v17, v18, a1->f0x48_32,   &v10);
+                            v20 = ((uint128_t (*)(FD_ANYARGS))sub_1404638c0)(v17, v18, a1->f0x48_32,   &v10);
                             a1->f0x4c_32 = v20;
-                            v17 = *(ptr_u *)local_40;
+                            v17 = ((struct s_1400189b0_35 *)(*(ptr_u *)local_40));
                         }
                     }
                 }

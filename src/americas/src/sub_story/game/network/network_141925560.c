@@ -101,7 +101,7 @@ void sub_141925630(struct s_141925630_0 *a1, uint32_t a2)
             v7 = v8;
         }
         *(uint64_u *)v6 = v7->f0x8_64;
-        sub_144d9c130(v7, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 16);
         a1->f0x80_32 = a1->f0x80_32 - 1;
         break;
     continue_14192569c:

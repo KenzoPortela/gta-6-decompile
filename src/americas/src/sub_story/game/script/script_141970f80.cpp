@@ -35,8 +35,8 @@ __regs_t sub_141970f80(struct s_141970f80_0 *a1, uint8_t a2)
     } else {
         v4 = (struct s_141970f80_33 *)v1->f0x860_64;
         if (v4 == NULL) {
-            sub_144e40a00(v1, local_98,   &v3);
-            v2 = v_fsub32x4(*(uint128_t *)local_98, *(uint128_u *)((void *)v1 + 2096));
+            ((void (*)(FD_ANYARGS))sub_144e40a00)(v1, local_98,   &v3);
+            v2 = v_fsub32x4(*(uint128_t *)local_98, *(uint128_u *)(((char *)((void *)v1)) + 2096));
         } else if ((v4->f0x1d_8 & 2) != 0) {
             v5 = v1->f0x688_64;
             local_a0 = 0xffffffff00000000;
@@ -44,20 +44,20 @@ __regs_t sub_141970f80(struct s_141970f80_0 *a1, uint8_t a2)
             __unknown("unlifted vcvtps2ph",   -1.0f,   &v6);
             v7 = (uint32_t)(uint16_t)v6 | 0x10000;
             if ((uint8_t)((struct class_14653e240 *)((struct class_14653e240 *)v1))->vf47(local_98, &local_a0, v7) == 0) {
-                sub_144e40a00(v1, local_98,   &v3);
-                v2 = v_fsub32x4(*(uint128_t *)local_98, *(uint128_u *)((void *)v1 + 2096));
+                ((void (*)(FD_ANYARGS))sub_144e40a00)(v1, local_98,   &v3);
+                v2 = v_fsub32x4(*(uint128_t *)local_98, *(uint128_u *)(((char *)((void *)v1)) + 2096));
             } else {
                 sub_144e40a00(v1, local_98);
-                local_78 = *(uint128_t *)((void *)a1 + 112);
+                local_78 = *(uint128_t *)(((char *)((void *)a1)) + 112);
                 sub_144dc3790(&local_78, &local_68);
                 v8 = local_a0;
                 local_88 = local_68;
-                sub_14551dd20(v8, &local_58, &local_88, v7,   &v3);
+                ((void (*)(FD_ANYARGS))sub_14551dd20)(v8, &local_58, &local_88, v7,   &v3);
                 v2 = v_fsub32x4(*(uint128_t *)local_98, local_58);
             }
         } else {
-            sub_144e40a00(v1, local_98,   &v3);
-            v2 = v_fsub32x4(*(uint128_t *)local_98, *(uint128_u *)((void *)v1 + 2096));
+            ((void (*)(FD_ANYARGS))sub_144e40a00)(v1, local_98,   &v3);
+            v2 = v_fsub32x4(*(uint128_t *)local_98, *(uint128_u *)(((char *)((void *)v1)) + 2096));
         }
     }
     if (a2 == 0) {

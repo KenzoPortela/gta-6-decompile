@@ -70,7 +70,7 @@ int32_t sub_1417db1f0(struct s_1417db1f0_0 *a1, void *a2)
                 v13 = atomic_add32((uint64_t)&v12->f0x30_32, 0xffffffff);
                 if (v13 == 1) {
                     sub_144e3f350(v12);
-                    sub_144d9c130(v12, 64);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v12, 64);
                 }
             continue_b8:
                 v11 = v11 + 8;

@@ -10,7 +10,7 @@
 
 uint64_t class_146714550::vf95(struct class_1462e6510 *a2)
 {
-    return sub_1417880b0(this->f0xa8_64, a2);
+    return ((uint64_t)(sub_1417880b0(((struct class_1466597a0 *)(this->f0xa8_64)), a2)));
 }
 
 struct s_1417880b0_16 *sub_1417880b0(struct s_1417880e0_1 *a1, struct s_1417880b0_1 *a2)

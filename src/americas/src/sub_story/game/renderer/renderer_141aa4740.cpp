@@ -9,8 +9,8 @@
 struct class_1463dd810 *class_1463dd810::ctor(uint64_t a2, uint32_t a3)
 {
     ((struct class_1463dd760 *)((struct class_1463dd760 *)this))->ctor(a2, a3, 1);
-    this->vt = (void *)&g_1463dd810;
-    sub_141aa4770((void *)this + 1920);
+    this->vt = ((struct class_1463dd810_vtbl *)((void *)&g_1463dd810));
+    sub_141aa4770(((struct s_140072420_33 *)(((char *)((void *)this)) + 1920)));
     return this;
 }
 

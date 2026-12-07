@@ -33,7 +33,7 @@ void sub_141b7b3e0(struct s_141b7b3e0_0 *a1, uint128_t a2)
     v4 = v_select32x4(insert128(a2, (uint32_t)-(int32_t)(as_f32((uint32_t)a2) < as_f32((uint32_t)v3)), 0, 32), v3, (uint128_t)as_u32(f32_min_x86(v2, as_f32((uint32_t)a2))));
     do {
         v5 = (struct s_141b7b3e0_33 *)sub_1405ef460(v1->f0x9c_32);
-        sub_14006d3e0(v5->f0x8_64,   &v6);
+        ((void (*)(FD_ANYARGS))sub_14006d3e0)(v5->f0x8_64,   &v6);
         sub_140830990(v5, v4);
         v5->f0x44_32 = 0;
         v7 = v1->f0x9c_32;
@@ -52,7 +52,7 @@ void sub_141b7b3e0(struct s_141b7b3e0_0 *a1, uint128_t a2)
         }
         v11 = (struct s_141b7b3e0_34 *)sub_141b7b4f0(v8);
         if (v11 == NULL) goto continue_b5;
-        sub_14006d3e0(v5->f0x8_64,   &v12);
+        ((void (*)(FD_ANYARGS))sub_14006d3e0)(v5->f0x8_64,   &v12);
         if ((uint8_t)v6 != (uint8_t)v12) {
             v11->f0x1c_8 = v12;
         }

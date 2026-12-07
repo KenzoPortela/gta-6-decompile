@@ -270,7 +270,7 @@ break_b25:
                     v109 = (void *)(v104 + 8);
                     *(uint32_u *)(v107 + 16) = v106;
                     *(uint128_u *)v108 = 0;
-                    sub_145ebfd10(v108, v109, (uint8_t)v106);
+                    ((void (*)(FD_ANYARGS))sub_145ebfd10)(v108, v109, (uint8_t)v106);
                     *(uint8_t *)v92 = 128;
                     *(uint32_u *)(v104 + 12) = 0;
                     v110 = (void *)(v104 + 16);

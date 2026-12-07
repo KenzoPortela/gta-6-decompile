@@ -665,7 +665,7 @@ break_b10:
     v35 = (struct s_141aa2810_32 *)a1->f0x10_64;
     v36 = v24 & 6;
     *(uint128_t *)&local_338[48] = *(uint32_u *)&local_3a8[4];
-    sub_1442ce8b0(v35, a2,   &v37);
+    ((uint128_t (*)(FD_ANYARGS))sub_1442ce8b0)(v35, a2,   &v37);
     v38 = local_3a9;
     *(uint128_t *)&local_338[96] = v37;
     if (v38 == 0) {
@@ -682,8 +682,8 @@ break_b10:
     if (((uint8_t)v42 & 4) != 0) {
         *(ptr_u *)&local_378[48] = a2;
         v44 = v36 != 4;
-        sub_1442cea40(a1, v39, v25, local_268,   &v39);
-        sub_1442cea40(a1, v40, v25, local_268,   &v45);
+        ((void (*)(FD_ANYARGS))sub_1442cea40)(a1, v39, v25, local_268,   &v39);
+        ((void (*)(FD_ANYARGS))sub_1442cea40)(a1, v40, v25, local_268,   &v45);
         if (((local_3a9 ^ 1) | v44) != 0) {
             if (!v44) {
                 v46 = (struct s_141aa2810_38 *)v3->f0x28_64;

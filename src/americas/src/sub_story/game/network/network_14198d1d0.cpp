@@ -12,7 +12,7 @@ void *sub_14198d1d0(struct class_14658fd40 *a1, void *a2, uint32_t a3, uint64_t 
     struct s_14198d1d0_32 *v1;
 
     ((struct class_14658fd40 *)(a1))->vf28(a2, a3);
-    v1 = (struct s_14198d1d0_32 *)sub_14003b530(a1, *(uint32_u *)a2);
+    v1 = (struct s_14198d1d0_32 *)sub_14003b530(((struct class_146306520 *)(a1)), *(uint32_u *)a2);
     if (v1 != NULL) {
         v1->f0x118_64 = a4;
     }
@@ -40,21 +40,21 @@ void *class_14658fd40::vf28(void *a2, uint32_t a3)
             v7 = atomic_or8(v6, (uint8_t)((uint32_t)1 << ((uint8_t)v1 & 7)));
             v8 = (void *)self->f0x38_64;
             if (v8 == NULL) break;
-            v9 = v8 + self->f0x40_32 * (uint32_t)v1;
+            v9 = ((char *)(v8)) + self->f0x40_32 * (uint32_t)v1;
             if (self->f0x50_64 != 0) {
-                sub_14004c030((void *)self + 56, v9);
+                sub_14004c030(((struct class_146628a10 *)(((char *)((void *)self)) + 56)), v9);
             }
-            v10 = v9 + 8;
+            v10 = ((char *)(v9)) + 8;
             memset(v10, 0, 272);
             sub_1407cc710(v10);
             *(uint64_u *)v9 = 0;
             sub_1407cc710(v10);
-            *(uint32_u *)(v9 + 16) = 0x3fffff;
-            *(uint8_t *)(v9 + 20) = 0;
-            *(uint64_u *)(v9 + 280) = 0;
+            *(uint32_u *)(((char *)(v9)) + 16) = 0x3fffff;
+            *(uint8_t *)(((char *)(v9)) + 20) = 0;
+            *(uint64_u *)(((char *)(v9)) + 280) = 0;
             v11 = (uint32_t)(((uint64_t)v9 - self->f0x38_64) / self->f0x40_32) & 0x3fffff;
             *(uint32_u *)a2 = ((self->f0xc_32 & 0x3f) << 22) | v11;
-            sub_1455aa720((void *)self + 128, a3, v11 != 0x3fffff ? v11 : 0xffffffff);
+            sub_1455aa720(((struct s_1417c8b30_0 *)(((char *)((void *)self)) + 128)), a3, v11 != 0x3fffff ? v11 : 0xffffffff);
             return a2;
         }
         v1 = v4 ? v1 : v3;

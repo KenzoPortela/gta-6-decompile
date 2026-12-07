@@ -23,7 +23,7 @@ struct class_1465bb5d0 *class_146648100::vf1()
     void *v9;
     struct class_1465bb5d0 *v10;
 
-    v1 = *(ptr_u *)&g_149e38458;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e38458));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -37,7 +37,7 @@ struct class_1465bb5d0 *class_146648100::vf1()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_1465bb5d0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
@@ -58,13 +58,13 @@ struct class_1465bb5d0 *class_1465bb5d0::ctor(struct class_146648100 *a2)
     uint128_t local_28;
 
     ((struct class_1465c0250 *)((struct class_1465c0250 *)this))->ctor(a2);
-    this->vt = (void *)&g_1465bb5d0;
+    this->vt = ((struct class_1465bb5d0_vtbl *)((void *)&g_1465bb5d0));
     ((struct class_1466413e0 *)((struct class_1466413e0 *)((uint64_t)this + 96)))->ctor();
     local_28 = 0;
     local_38 = 0;
     local_48 = 0;
-    sub_1408e4e50((void *)this + 144, &local_48, &local_38, &local_28);
-    *(uint128_t *)((void *)this + 224) = 0;
+    sub_1408e4e50(((struct s_14000b810_32 *)(((char *)((void *)this)) + 144)), &local_48, &local_38, &local_28);
+    *(uint128_t *)(((char *)((void *)this)) + 224) = 0;
     this->f0xf0_8 = 0;
     v1 = (struct s_141b14290_32 *)this->f0x48_64;
     v2 = v1->f0x30_64;
@@ -77,8 +77,8 @@ struct class_1465bb5d0 *class_1465bb5d0::ctor(struct class_146648100 *a2)
 struct class_1465c0250 *class_1465c0250::ctor(struct class_146648100 *a2)
 {
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->ctor();
-    this->vt = (void *)&g_1465c0250;
-    *(v256_u *)((void *)this + 16) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_1465c0250_vtbl *)((void *)&g_1465c0250));
+    *(v256_u *)(((char *)((void *)this)) + 16) = v256(0, 0, 0, 0);
     this->f0x30_32 = 2;
     this->f0x38_64 = 0;
     this->f0x40_32 = 0;

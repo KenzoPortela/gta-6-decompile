@@ -504,7 +504,7 @@ void sub_141a058f0(struct s_14104de60_0 *a1)
             v11 = v10 + v9;
             sub_140950650(*(uint32_u *)v11, &local_e8);
             *(uint128_t *)&local_d8[32] = local_e8;
-            sub_14094fda0(*(uint32_u *)v11,   &v12);
+            ((struct s_14094fda0_16 * (*)(FD_ANYARGS))sub_14094fda0)(*(uint32_u *)v11,   &v12);
             v13 = *(uint64_u *)(v11 + 16);
             v14 = *(uint32_u *)(v11 + 12);
             v15 = (struct s_141a072d0_0 *)local_f8;

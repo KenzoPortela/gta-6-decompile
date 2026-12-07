@@ -21,12 +21,12 @@ uint64_t class_14640aa30::vf1(struct s_140196350_32 *a2)
             }
             v4 = v3 - 1;
             this->f0x68_32 = v4;
-            v5 = *(uint32_u *)((void *)this + ((uint64_t)v4 << 2) + 96);
-            *(uint64_u *)((void *)this + (v5 << 3) + 80) = a2->f0x0_64;
-            v6 = (void *)this + v5 * 36;
-            v7 = v6 + 8;
-            sub_140c47c80(v7);
-            *(uint32_u *)(v6 + 40) = 0;
+            v5 = *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)v4 << 2) + 96);
+            *(uint64_u *)(((char *)((void *)this)) + (v5 << 3) + 80) = a2->f0x0_64;
+            v6 = ((char *)((void *)this)) + v5 * 36;
+            v7 = ((char *)(v6)) + 8;
+            sub_140c47c80(((struct s_1403fb050_0 *)(v7)));
+            *(uint32_u *)(((char *)(v6)) + 40) = 0;
             return (uint64_t)v7;
         }
         v8 = 1;

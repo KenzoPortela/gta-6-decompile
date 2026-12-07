@@ -58,7 +58,7 @@ void sub_141bd8830(uint32_t a1, struct s_141bd8830_1 *a2, struct s_141bd8830_2 *
         v4 = a2->f0x30_8;
         v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v4 << 3));
         v6 = (uint32_t)(((uint64_t)a2 - v5->f0x0_64) / v5->f0x8_32) & 0x1ffff;
-        sub_1458c2850((((uint32_t)v4 & 0x1f) << 17) | v6 | ((*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) << 5) & 0xffc00000), 0); return;
+        ((void (*)(FD_ANYARGS))sub_1458c2850)((((uint32_t)v4 & 0x1f) << 17) | v6 | ((*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) << 5) & 0xffc00000), 0); return;
     }
     v7 = 0;
     for (;;) {
@@ -151,7 +151,7 @@ void sub_141bd8830(uint32_t a1, struct s_141bd8830_1 *a2, struct s_141bd8830_2 *
     v31 = a2->f0x30_8;
     v32 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v31 << 3));
     v33 = (uint32_t)(((uint64_t)a2 - v32->f0x0_64) / v32->f0x8_32) & 0x1ffff;
-    sub_141bd8b80((((uint32_t)v31 & 0x1f) << 17) | v33 | ((*(uint32_u *)(v32->f0x28_64 + ((uint64_t)v33 << 2)) << 5) & 0xffc00000), 0); return;
+    ((void (*)(FD_ANYARGS))sub_141bd8b80)((((uint32_t)v31 & 0x1f) << 17) | v33 | ((*(uint32_u *)(v32->f0x28_64 + ((uint64_t)v33 << 2)) << 5) & 0xffc00000), 0); return;
 }
 
 void sub_141bd8b80(uint32_t a1)

@@ -195,7 +195,7 @@ void sub_1417f3d80(struct s_1417f3d80_0 *a1)
                 *(ptr_u *)local_a0 = &local_90;
                 *(ptr_u *)&local_a0[8] = local_80;
             }
-            sub_144d35bd0((void *)a1 + 88, a1->f0x60_64, local_a0,   &v16);
+            ((void (*)(FD_ANYARGS))sub_144d35bd0)((void *)a1 + 88, a1->f0x60_64, local_a0,   &v16);
             *(uint32_u *)local_a4 = (v16 & 0xffffffffffffff00) | 1;
         continue_b22:
             v9 = v10;

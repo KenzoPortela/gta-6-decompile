@@ -86,7 +86,7 @@ int32_t sub_1418eb8d0(struct s_1418eb8d0_0 *a1, struct s_1418eb8d0_1 *a2)
     if ((uint32_t)v18 == 0) {
         return v17;
     }
-    if ((uint32_t)sub_144dc06c0((uint32_t)v18, 47)   < 0xea60) {
+    if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v18, 47)   < 0xea60) {
         return 0;
     }
     return v17;

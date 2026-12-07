@@ -76,7 +76,7 @@ uint64_t sub_1416f5ab0(struct s_1416f5ab0_0 *a1)
             v7 = sub_144dd9c70(VCALL(v7, 44)(v7, v16), 0xf48be66a);
         }
         if (v7 != 0 && (*(uint16_u *)(*(uint64_u *)(v7 + 72) + 30) & 0xc) == 8) {
-            v7 = sub_1410ef120(v7 + 104,   &v5);
+            v7 = ((uint64_t (*)(FD_ANYARGS))sub_1410ef120)(v7 + 104,   &v5);
         }
     continue_b4:
         v4 = v4 + 1;

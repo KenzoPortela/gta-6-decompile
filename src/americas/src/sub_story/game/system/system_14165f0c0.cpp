@@ -31,7 +31,7 @@ int8_t class_1463763a0::vf7(struct s_14165f0c0_1 *a2, void *a3, void *a4)
     uint128_t local_a8;
     uint128_t local_98;
 
-    v1 = *(ptr_u *)a4;
+    v1 = ((struct s_140067d10_34 *)(*(ptr_u *)a4));
     this->sub_1455278f0(&local_b8, v1);
     v2 = *(uint32_u *)a3;
     v3 = v2 | 8;
@@ -76,11 +76,11 @@ int8_t class_1463763a0::vf7(struct s_14165f0c0_1 *a2, void *a3, void *a4)
     v27 = v_fadd32x4(v25, v26);
     local_b8 = v_fmuladd32x4(v_shuffle32x4(v_shuffle32x4(v27, v27, 0, 0, 6, 5), v_fsub32x4(v26, v25), 5, 1, -1, 3), v_shuffle32x4((uint128_t)as_u32(v10), (uint128_t)as_u32(v10), 0, 0, 0, 0), local_b8);
     if (this->f0x56_8 == 1) {
-        if ((int32_t)sub_14072fa90(v1->f0x2a070_64) > 0) {
+        if ((int32_t)sub_14072fa90(((void *)(v1->f0x2a070_64))) > 0) {
             local_98 = local_b8;
             v28 = (struct s_14165f0c0_33 *)sub_1452115d0(v1->f0x2a070_64, &local_98);
             if (v28 != NULL) {
-                v29 = (struct s_14165f0c0_34 *)sub_144ef3e20(v28);
+                v29 = (struct s_14165f0c0_34 *)sub_144ef3e20(((struct class_1462ea990 *)(v28)));
                 if (v29 != NULL) {
                     v30 = (struct s_14165f0c0_35 *)sub_140edb990(v29->f0x9c_32);
                     if (v30 != NULL) {

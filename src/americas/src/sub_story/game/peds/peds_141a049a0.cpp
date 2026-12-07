@@ -28,7 +28,7 @@ int32_t class_1464f9c50::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = *(ptr_u *)&g_14a922f20;
+    v3 = ((struct s_140049890_33 *)(*(ptr_u *)&g_14a922f20));
     if (v3 == NULL) {
         return 0;
     }
@@ -44,13 +44,13 @@ int32_t class_1464f9c50::vf4(struct s_14004dc20_0 *a2)
             v8 = (uint64_t)v5 << 2;
             v9 = 0;
             do {
-                v10 = *(uint32_u *)(v6 + v9);
-                v11 = v7 + v10;
+                v10 = *(uint32_u *)(((char *)(v6)) + v9);
+                v11 = ((struct s_141a049a0_35 *)(((char *)(v7)) + v10));
                 if (*(uint32_u *)((v10 != 0 ? (uint64_t)v11 : (uint64_t)v10) + 32) != v4) goto continue_141a04a26;
                 if (v11 == NULL || v11->f0x19_8 != 1) {
                     return 0;
                 }
-                return sub_141a04ab0(v11->f0x10_64, this->f0x14_32);
+                return sub_141a04ab0(((void *)(v11->f0x10_64)), this->f0x14_32);
             continue_141a04a26:
                 v9 = v9 + 4;
             } while (v8 != v9);
@@ -66,14 +66,14 @@ int32_t class_1464f9c50::vf4(struct s_14004dc20_0 *a2)
         v16 = (uint32_t)v12;
         do {
             v17 = (uint32_t)(v15 + v16) >> 1;
-            v18 = *(uint32_u *)(v13 + ((uint64_t)v17 << 2));
-            v11 = v14 + v18;
+            v18 = *(uint32_u *)(((char *)(v13)) + ((uint64_t)v17 << 2));
+            v11 = ((struct s_141a049a0_35 *)(((char *)(v14)) + v18));
             v19 = *(uint32_u *)((v18 != 0 ? (uint64_t)v11 : (uint64_t)v18) + 32);
             if (v19 == v4) {
                 if (v11 == NULL || v11->f0x19_8 != 1) {
                     return 0;
                 }
-                return sub_141a04ab0(v11->f0x10_64, this->f0x14_32);
+                return sub_141a04ab0(((void *)(v11->f0x10_64)), this->f0x14_32);
             }
             if (v19 > v4) {
                 v16 = v17 - 1;
@@ -87,5 +87,5 @@ int32_t class_1464f9c50::vf4(struct s_14004dc20_0 *a2)
 
 int8_t sub_141a04ab0(void *a1, uint32_t a2)
 {
-    return ((uint32_t)*(uint8_t *)(a1 + (a2 >> 3) + 184) >> (a2 & 7)) & 1;
+    return ((uint32_t)*(uint8_t *)(((char *)(a1)) + (a2 >> 3) + 184) >> (a2 & 7)) & 1;
 }

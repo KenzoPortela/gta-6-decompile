@@ -128,7 +128,7 @@ void sub_141b23560(struct s_141b23560_0 *a1, void *a2, uint32_t a3, uint32_t a4,
         }
     } else {
         v23 = *(ptr_u *)&g_149ce23a8;
-        v24 = (uint32_t)sub_1451fcdb0(v23, 222);
+        v24 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1451fcdb0)(v23, 222);
         if (v24 != 0 && v23 != NULL) {
             v25 = 0;
             v26 = v24 - 1;

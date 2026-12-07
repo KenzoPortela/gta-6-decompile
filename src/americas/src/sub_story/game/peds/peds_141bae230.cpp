@@ -27,7 +27,7 @@ uint64_t class_1465bba50::vf4(void *a2)
             v4 = v2 == v3;
             if (v2 == v3) {
                 self->sub_1420b7d30(a2);
-                return sub_140465670((void *)self + 32);
+                return ((uint64_t)(sub_140465670(((struct s_14002cd70_36 *)(((char *)((void *)self)) + 32)))));
             }
             v2 = v4 ? (uint64_t)v2 : (uint64_t)v3;
         } else {
@@ -61,7 +61,7 @@ uint64_t class_1465bba50::vf4(void *a2)
             do {
                 local_48 = v14;
                 for (; v14 <= 4294967295; v14 = local_48) {
-                    if ((uint8_t)sub_140006180((void *)self + 48, 1, &local_48) != 0) goto L_b18;
+                    if ((uint8_t)sub_140006180(((char *)((void *)self)) + 48, 1, &local_48) != 0) goto L_b18;
                 }
                 v15 = atomic_cas64((uint64_t)&self->f0x30_64, (uint64_t)v14, (uint64_t)(v14 + -4294967296));
                 v16 = v14 == v15;

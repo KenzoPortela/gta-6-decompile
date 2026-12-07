@@ -51,7 +51,7 @@ uint64_t sub_1418748b0(uint32_t a1)
     void *v7;
     uint32_t v8;
 
-    v1 = *(ptr_u *)&g_1474fa5c0;
+    v1 = ((struct s_1418748b0_32 *)(*(ptr_u *)&g_1474fa5c0));
     if (v1 == NULL) {
         return 0;
     }
@@ -64,7 +64,7 @@ uint64_t sub_1418748b0(uint32_t a1)
     v5 = v3;
     do {
         v6 = v4 >> 1;
-        v7 = (void *)v5 + (v6 << 4);
+        v7 = ((char *)((void *)v5)) + (v6 << 4);
         v8 = *(uint32_u *)v7;
         v4 = v8 >= a1 ? v6 : ~v6 + v4;
         v5 = (struct s_1418748b0_33 *)(v8 < a1 ? (uint64_t)v7 + 16 : (uint64_t)v5);

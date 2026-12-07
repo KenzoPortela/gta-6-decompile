@@ -39,7 +39,7 @@ int8_t sub_14168cbb0(struct s_14168cbb0_0 *a1)
         v4 = v1 & 0xfffffffffffffff0;
         v5 = *(uint32_u *)(v4 + 160);
         local_68 = *(uint128_t *)(v4 + 112);
-        sub_14168cca0(&local_68, v5, v2,   &v3);
+        ((void (*)(FD_ANYARGS))sub_14168cca0)(&local_68, v5, v2,   &v3);
     }
     a1->f0x140_f32 = as_f32((uint32_t)v3) + as_f32((uint32_t)v2);
     v6 = (struct s_14168cbb0_32 *)sub_1403503d0(a1->f0x8_64);

@@ -21,7 +21,7 @@ int32_t class_14639f2f0::vf5(struct s_1400095e0_32 *a2)
         v4 = 0;
         do {
             v5 = v4 + 8;
-            v6 = *(uint64_u *)(v3 + v4) + 16;
+            v6 = *(uint64_u *)(((char *)(v3)) + v4) + 16;
             *(uint32_u *)v6 = *(uint32_u *)v6 | 0x200000;
             v4 = v5;
         } while (v2 != v4);

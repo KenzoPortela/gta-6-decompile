@@ -39,7 +39,7 @@ void sub_141950e10(void)
         sub_1419511d0(); return;
     }
     sub_144f8c5c0(&local_88);
-    sub_141951100(0, 1, 0,   &v1);
+    ((void (*)(FD_ANYARGS))sub_141951100)(0, 1, 0,   &v1);
     v2 = *(uint32_u *)&g_148001e6c;
     if (v2 < 1) {
         return;

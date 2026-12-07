@@ -45,7 +45,7 @@ int32_t sub_14199e040(uint32_t a1, uint32_t a2, uint32_t a3, uint8_t a4, uint8_t
         v3 = local_2c;
     }
     local_30 = 0;
-    if (sub_142dc4940(v1, v3, &local_30, a3, a4, v2) != 0) {
+    if (sub_142dc4940(((struct s_140007210_32 *)(v1)), v3, &local_30, a3, a4, v2) != 0) {
         if (as_f32(local_30) >= 0.5f) {
             return 3;
         }

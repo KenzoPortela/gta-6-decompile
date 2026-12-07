@@ -24,11 +24,11 @@ uint64_t sub_1418d6f40(struct s_1418d6f40_0 *a1, void *a2, struct s_1418d6f40_2 
 
     v1 = (void *)a3->f0x3b50_64;
     ((struct class_1462feb60 *)((struct class_1462feb60 *)local_88))->ctor(a3);
-    sub_14505efe0(local_88, local_98, 0);
-    v2 = *(ptr_u *)local_98;
-    v3 = *(uint128_t *)((void *)a1 + 208);
+    sub_14505efe0(((struct class_14669edf0 *)(local_88)), ((struct s_144dfbe50_1 *)(local_98)), 0);
+    v2 = ((struct s_14001bfc0_32 *)(*(ptr_u *)local_98));
+    v3 = *(uint128_t *)(((char *)((void *)a1)) + 208);
     v4 = *(uint32_u *)&local_98[8];
-    v5 = sub_144e05fa0(v2->f0x8_64);
+    v5 = sub_144e05fa0(((struct class_146699e40 *)(v2->f0x8_64)));
     if (v4 == (uint32_t)v5) {
         v6 = u128(0x3f80000000000000, 0x0);
     } else {
@@ -54,9 +54,9 @@ uint64_t sub_1418d6f40(struct s_1418d6f40_0 *a1, void *a2, struct s_1418d6f40_2 
         v17 = v_fmuladd32x4(v_shuffle32x4(v15, v15, 2, 2, 6, 6), *(uint128_u *)&local_88[32], v_fmuladd32x4(v_shuffle32x4(v15, v15, 1, 1, 5, 5), *(uint128_u *)&local_88[16], v_fmul32x4(v_shuffle32x4(v16, v16, 0, 0, 0, 0), *(uint128_u *)local_88)));
     } else {
         if ((v10 & 2) == 0) {
-            v18 = *(ptr_u *)local_98;
+            v18 = ((struct s_14001bfc0_32 *)(*(ptr_u *)local_98));
             v19 = *(uint32_u *)&local_98[8];
-            if (v19 == (uint32_t)sub_144e05fa0(v18->f0x8_64)) {
+            if (v19 == (uint32_t)sub_144e05fa0(((struct class_146699e40 *)(v18->f0x8_64)))) {
                 v20 = 0;
             } else {
                 v21 = VCALL(v18, 30)(v18, v19, v9, v14);
@@ -79,9 +79,9 @@ uint64_t sub_1418d6f40(struct s_1418d6f40_0 *a1, void *a2, struct s_1418d6f40_2 
             *(uint128_t *)a2 = v_fmuladd32x4(v_shuffle64x2(v33, v33, 1, 3), 0x4200000042000000, v32);
             return v11;
         }
-        v34 = *(ptr_u *)local_98;
+        v34 = ((struct s_14001bfc0_32 *)(*(ptr_u *)local_98));
         v35 = *(uint32_u *)&local_98[8];
-        v11 = sub_144e05fa0(v34->f0x8_64);
+        v11 = sub_144e05fa0(((struct class_146699e40 *)(v34->f0x8_64)));
         if (v35 == (uint32_t)v11) {
             v36 = 0;
         } else {

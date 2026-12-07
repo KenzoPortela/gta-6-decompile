@@ -23,7 +23,7 @@ void sub_1419fe440(struct s_1419fe440_0 *a1)
     if (a1->f0xaec_32 != 0) {
         v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
         if (v1 != NULL) {
-            sub_14194ede0(v1, 21, 0, 0,   &rax);
+            ((uint64_t (*)(FD_ANYARGS))sub_14194ede0)(v1, 21, 0, 0,   &rax);
         }
         a1->f0xaec_32 = 0;
     }
@@ -64,7 +64,7 @@ void sub_1419fe440(struct s_1419fe440_0 *a1)
                 *(uint128_t *)&local_48[48] = v17;
                 v8 = (uint64_t)local_48;
             }
-            sub_1419fe600(a1, v8,   &rax);
+            ((void (*)(FD_ANYARGS))sub_1419fe600)(a1, v8,   &rax);
         }
     }
     v20 = a1->f0x58_32;

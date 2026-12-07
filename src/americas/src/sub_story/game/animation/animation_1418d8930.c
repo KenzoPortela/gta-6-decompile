@@ -93,7 +93,7 @@ int8_t sub_1418d8a60(uint32_t a1)
     if (v3 >= 0) {
         v4 = *(ptr_u *)((void *)v2 + ((int64_t)v3 << 3) + 32);
         if (v4 != NULL && (v4->f0xd0_32 & 0x7ff) == 167) {
-            v5 = sub_14471a470(v4, 167);
+            v5 = ((int8_t (*)(FD_ANYARGS))sub_14471a470)(v4, 167);
             return (uint8_t)v5 ^ 1;
         }
     }

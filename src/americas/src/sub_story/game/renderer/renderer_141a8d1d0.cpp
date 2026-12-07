@@ -18,15 +18,15 @@ __regs_t class_14670b970::vf45()
     uint64_t local_28;
     uint64_t local_20;
 
-    sub_141a8d270(this, 1, 0);
+    sub_141a8d270(((struct class_146707380 *)(this)), 1, 0);
     if (this->f0x68_64 == 0) {
         v1 = NULL;
     } else {
-        sub_145227d00((void *)this + 80, &local_28);
+        sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_28);
         v1 = (void *)local_28;
     }
-    sub_1453588a0(this->f0x48_64, &local_30);
-    sub_140cb5060(&local_20, local_30, v1,   &v2,   &v3);
+    sub_1453588a0(((struct class_1463cda20 *)(this->f0x48_64)), &local_30);
+    ((void (*)(FD_ANYARGS))sub_140cb5060)(&local_20, local_30, v1,   &v2,   &v3);
     v4 = (struct s_141a8d250_0 *)local_20;
     if (v4 == NULL) {
         return __regs(  v3,   v2);

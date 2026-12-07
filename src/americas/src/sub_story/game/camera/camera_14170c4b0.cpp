@@ -62,10 +62,10 @@ uint64_t sub_14170c4b0(struct s_14170c4b0_0 *a1, struct s_14170c4b0_1 *a2)
                 if (v6 >= (int32_t)((uint32_t)sub_144eb6c10(v3) - 1)) {
                     return 0;
                 }
-                if (*(uint32_u *)local_2c == *(uint32_u *)((void *)v3 + (v6 << 3))) break;
+                if (*(uint32_u *)local_2c == *(uint32_u *)(((char *)((void *)v3)) + (v6 << 3))) break;
                 v6 = v6 + 1;
             }
-            if (*(uint32_u *)local_34 != *(uint32_u *)((void *)v3 + (((v6 << 32) + 4294967296) >> 29))) {
+            if (*(uint32_u *)local_34 != *(uint32_u *)(((char *)((void *)v3)) + (((v6 << 32) + 4294967296) >> 29))) {
                 return 0;
             }
         }
@@ -106,7 +106,7 @@ int8_t sub_14170c650(void *a1, void *a2, int32_t a3, int32_t a4, uint64_t a5)
     }
     v3 = *(uint32_u *)a2;
     v4 = a3;
-    while (v3 != *(uint32_u *)(a1 + (v4 << 3))) {
+    while (v3 != *(uint32_u *)(((char *)(a1)) + (v4 << 3))) {
         if (v2 == 1) {
             return 0;
         }
@@ -173,13 +173,13 @@ int8_t sub_14170c6f0(uint32_t a1)
         }
         v4 = 0;
         for (;;) {
-            if ((uint32_t)*(uint16_u *)((void *)v2 + (v4 << 2) + 850) << 16 == 0x20000) break;
+            if ((uint32_t)*(uint16_u *)(((char *)((void *)v2)) + (v4 << 2) + 850) << 16 == 0x20000) break;
             v4 = v4 + 1;
             if ((uint64_t)v3 == v4) {
                 return 1;
             }
         }
-        v2 = (struct s_14170c6f0_35 *)sub_144f3ea40(v2->f0x650_64, 2);
+        v2 = (struct s_14170c6f0_35 *)sub_144f3ea40(((struct class_146628a10 *)(v2->f0x650_64)), 2);
         if (v2 != NULL) {
             return 0;
         }
@@ -187,7 +187,7 @@ int8_t sub_14170c6f0(uint32_t a1)
     }
     v5 = (struct s_14170c6f0_33 *)sub_144dc1e80(a1);
     if (v5 != NULL) {
-        v6 = (struct s_14170c6f0_34 *)sub_144dc1f50(v5->f0xc4_32, v5->f0xc8_64);
+        v6 = (struct s_14170c6f0_34 *)sub_144dc1f50(v5->f0xc4_32, ((void *)(v5->f0xc8_64)));
         if (v6 != NULL) {
             return v6->f0x50_32 != 0;
         }

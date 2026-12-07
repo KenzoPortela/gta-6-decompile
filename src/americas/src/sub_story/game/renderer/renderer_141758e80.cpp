@@ -23,16 +23,16 @@ int32_t class_146326ee0::vf6(struct s_14000a5e0_0 *a2)
     v1 = (struct s_141758e80_32 *)a2->f0x8_64;
     if (v1 != NULL) {
         local_14 = this->f0x30_32;
-        if ((uint8_t)sub_141758f10(a2, v1, &local_14) == 0) {
+        if ((uint8_t)sub_141758f10(((struct s_1400016d0_33 *)(a2)), v1, &local_14) == 0) {
             return 0;
         }
-        v2 = (void *)(sub_144db6340(v1->f0x9c_32) + 1664);
-        if ((uint8_t)sub_140576f20(v2, this->f0x24_32, this->f0x28_64) != 0) {
+        v2 = (void *)(((char *)(sub_144db6340(v1->f0x9c_32))) + 1664);
+        if ((uint8_t)sub_140576f20(v2, this->f0x24_32, ((void *)(this->f0x28_64))) != 0) {
             return 0;
         }
         v3 = this->f0x14_32;
         if (v3 != 0) {
-            if ((uint8_t)sub_140576f20(v2, v3, this->f0x18_64) == 0) {
+            if ((uint8_t)sub_140576f20(v2, v3, ((void *)(this->f0x18_64))) == 0) {
                 return 0;
             }
         }

@@ -83,11 +83,11 @@ int8_t sub_1418d3290(struct class_1462f70a0 *a1, void *a2)
                     v8 = (struct s_1418d3290_33 *)sub_145033e90(v4);
                     v9 = v8->f0x10_32;
                     local_138 = *(uint128_t *)v8;
-                    sub_144edcc50(&local_138, v9, 1,   &v10);
+                    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_138, v9, 1,   &v10);
                     v11 = (struct s_1418d3290_34 *)sub_144ecfea0(v4);
                     v12 = v11->f0x10_32;
                     local_148 = *(uint128_t *)v11;
-                    sub_144edcc50(&local_148, v12, 1,   &v13);
+                    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_148, v12, 1,   &v13);
                     v14 = as_f32((uint32_t)v10) - as_f32((uint32_t)v13);
                     v15 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v14), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
                     v16 = fmodf(v15 + v14, 6.2831855f);
@@ -159,7 +159,7 @@ int8_t sub_1418d3550(struct s_1418d3550_0 *a1, void *a2)
         v6 = (struct s_1418d3550_36 *)sub_144d9f7c0(v4);
         if (v6 != NULL) {
             if ((v6->f0x175_8 & 0x40) != 0) goto L_b2;
-            v7 = sub_144e2d5a0((void *)v6 + 5264, a1, local_2c, 2, 0,   &v6);
+            v7 = ((uint128_t (*)(FD_ANYARGS))sub_144e2d5a0)((void *)v6 + 5264, a1, local_2c, 2, 0,   &v6);
             if (as_f32((uint32_t)v7) > 3.0f) goto L_b2;
         }
         return 1;

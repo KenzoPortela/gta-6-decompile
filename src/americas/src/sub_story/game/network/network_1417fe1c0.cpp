@@ -17,7 +17,7 @@ void class_14658fcc0::vf1(uint64_t a2, void *a3, struct s_1409ecc10_32 *a4, uint
             return;
         }
     } else {
-        v2 = strcmp(a3, "RAGE");
+        v2 = strcmp(a3, ((void *)("RAGE")));
         if (v1 == 0 || (uint32_t)v2 != 0) {
             return;
         }
@@ -47,7 +47,7 @@ void class_14658fcc0::vf1(uint64_t a2, void *a3, struct s_1409ecc10_32 *a4, uint
         return;
     }
     v7 = v1 - 1;
-    v8 = (void *)a4 + 48;
+    v8 = ((char *)((void *)a4)) + 48;
     for (;;) {
         v9 = v6->f0x0_64;
         v10 = v6->f0x8_64;

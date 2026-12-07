@@ -48,10 +48,10 @@ uint64_t sub_1416e5f20(struct s_14075e170_0 *a1, uint8_t a2, uint8_t a3)
     uint64_t rax;
 
     if (a1 != NULL) {
-        return sub_14075e020(1, a1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_14075e020)(1, a1);
     }
     if (a2 != 0) {
         return (rax & 0xffffffffffff0000) | 1;
     }
-    return sub_14075e020((uint32_t)a3 << 1, 0);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14075e020)((uint32_t)a3 << 1, 0);
 }

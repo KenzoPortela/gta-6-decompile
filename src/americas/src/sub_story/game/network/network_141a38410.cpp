@@ -30,18 +30,18 @@ int32_t class_146397170::vf1()
         v3 = (void *)*(uint64_t __seg_gs *)0x58;
         local_50 = (uint64_t)self;
         v4 = (uint64_t)v2 << 2;
-        v5 = *(ptr_u *)v3;
+        v5 = ((struct s_140aec460_34 *)(*(ptr_u *)v3));
         v6 = 0;
         do {
-            v7 = v1 + v6;
+            v7 = ((char *)(v1)) + v6;
             if (*(uint32_u *)v7 == 0) goto continue_b7;
-            sub_140644b10(local_48, 2);
+            sub_140644b10(((struct s_140005030_32 *)(local_48)), 2);
             v8 = *(uint32_u *)v7;
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                 sub_1455db994();
             }
             v9 = (void *)(*(uint64_u *)(g_14abc3c38 + ((int64_t)(int32_t)v5->f0x1458_32 << 3)) + 136);
-            sub_140004b40(v9);
+            sub_140004b40(((struct s_140004b40_0 *)(v9)));
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                 sub_1455db994();
                 v10 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
@@ -53,9 +53,9 @@ int32_t class_146397170::vf1()
             } else {
                 v11 = (void *)v5->f0x1470_64;
             }
-            sub_140c18c80(v11 + 5512, v8, *(uint8_t *)(*(uint64_u *)(g_14abc3c38 + ((int64_t)(int32_t)v5->f0x1458_32 << 3)) + 129) & 1);
-            sub_144d9dab0(v9);
-            sub_140644920(local_48);
+            sub_140c18c80(((struct s_140c18c80_0 *)(((char *)(v11)) + 5512)), v8, *(uint8_t *)(*(uint64_u *)(g_14abc3c38 + ((int64_t)(int32_t)v5->f0x1458_32 << 3)) + 129) & 1);
+            sub_144d9dab0(((struct s_140004b40_0 *)(v9)));
+            sub_140644920(((struct s_140005030_32 *)(local_48)));
         continue_b7:
             v6 = v6 + 4;
         } while (v4 != v6);
@@ -64,7 +64,7 @@ int32_t class_146397170::vf1()
     }
     self->f0x14_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     self->f0x18_64 = 0;
     self->f0x10_32 = 0;

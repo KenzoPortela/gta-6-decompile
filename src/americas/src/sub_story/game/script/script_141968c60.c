@@ -134,7 +134,7 @@ int32_t sub_141968f10(struct class_1466dc680 *a1, struct s_140904a20_0 *a2)
         return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
     }
     sub_141322380(local_48, v1);
-    sub_1457e5040(a1, v1, a2,   &v4);
+    ((void (*)(FD_ANYARGS))sub_1457e5040)(a1, v1, a2,   &v4);
     if (0.0f >= as_f32((uint32_t)v4)) {
         v3 = 0;
         return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);

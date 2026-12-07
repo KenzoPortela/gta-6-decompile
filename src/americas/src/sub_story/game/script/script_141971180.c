@@ -60,7 +60,7 @@ uint64_t sub_141971180(struct s_141971180_0 *a1, uint128_t a2, uint8_t a3)
         v8 = (v8 & 0xffffffffffffff00) | 1;
     } else {
         v10 = *(float_u *)v1;
-        v8 = sub_141971360(a1,   &v11);
+        v8 = ((uint64_t)(((__regs_t (*)(FD_ANYARGS))sub_141971360)(a1,   &v11)).reg[0]);
         if (!(v10 > as_f32((uint32_t)v11))) {
             return v8;
         }

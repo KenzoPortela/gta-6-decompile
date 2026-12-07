@@ -167,7 +167,7 @@ int32_t sub_141a454d0(struct s_141a454d0_0 *a1, void *a2, uint32_t a3, struct s_
             v46 = a1->f0x18d4_32;
             v47 = v39 - v44;
             if (v47 > v45 - v46) {
-                sub_1402675a0(&g_146cb4798, 4, __noarg, 5226, 0xc39ffc96, 0x233333, v39, v44, v47, v45, v46, a1->f0x1dc8_8);
+                ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4798, 4, __noarg, 5226, 0xc39ffc96, 0x233333, v39, v44, v47, v45, v46, a1->f0x1dc8_8);
                 sub_1457d1ec0(&g_146cb4798, 1, 5226, 0x192455dd);
                 v34 = (__clobbered_rdx & 0xffffffffffffff00) | 2;
                 v35 = (__clobbered_r8 & 0xffffffffffff0000) | 601;

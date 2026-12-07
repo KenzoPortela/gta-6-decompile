@@ -18,7 +18,7 @@ uint64_t class_14631a2b0::vf7(struct s_140231120_60 *a2)
     if ((v1 & 1) == 0) {
         v2 = (rax & 0xffffffffffffff00) | v1;
     } else {
-        v3 = sub_1419788d0(*(uint64_u *)&g_147bc7e58 + 536, a2->f0x140_32);
+        v3 = sub_1419788d0(((void *)(*(uint64_u *)&g_147bc7e58 + 536)), a2->f0x140_32);
         v2 = (v3 & 0xffffffffffffff00) | this->f0x8_8;
     }
     if (((uint8_t)v2 & 2) != 0) {

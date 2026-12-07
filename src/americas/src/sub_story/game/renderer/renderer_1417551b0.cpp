@@ -5,8 +5,8 @@
 
 struct class_146326ce0 *class_146326ce0::ctor()
 {
-    this->vt = (void *)&g_146326ce0;
-    *(v256_u *)((void *)this + 8) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_146326ce0_vtbl *)((void *)&g_146326ce0));
+    *(v256_u *)(((char *)((void *)this)) + 8) = v256(0, 0, 0, 0);
     this->f0x28_64 = 0;
     this->f0x30_32 = 0xfffcffff;
     return this;

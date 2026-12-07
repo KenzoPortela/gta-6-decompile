@@ -27,7 +27,7 @@ uint64_t class_1465b86b0::sub_141992fd0(uint64_t a2, uint64_t a3)
         v3 = v2 & 0x10;
         *(ptr_u *)&local_30[24] = (void *)sub_140004380;
         v4 = v3 == 0;
-        sub_144ecb320(v1, v4, v4, local_30,   &v5);
+        ((void (*)(FD_ANYARGS))sub_144ecb320)(v1, v4, v4, local_30,   &v5);
         v6 = ((this->f0x52_8 & 0xef) | v3) ^ 0x10;
         this->f0x52_8 = v6;
         v1 = (v5 & 0xffffffffffffff00) | v6;

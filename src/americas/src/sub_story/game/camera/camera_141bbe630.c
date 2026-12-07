@@ -17,7 +17,7 @@ void sub_141bbe630(struct s_141bbe630_0 *a1)
         v2 = v1;
     } else {
         v3 = v1 >> 1;
-        sub_14207adc0((v1 > 1 ? v3 : 1) + v1, v3);
+        ((void (*)(FD_ANYARGS))sub_14207adc0)((v1 > 1 ? v3 : 1) + v1, v3);
         v2 = *(uint32_u *)&g_14926acb4;
     }
     v4 = *(ptr_u *)&g_14926acc0;

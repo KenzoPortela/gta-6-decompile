@@ -41,7 +41,7 @@ uint64_t sub_141abc4a0(struct s_141abc4a0_0 *a1)
             v5 = (struct s_141abc4a0_32 *)a1->f0x0_64;
             if (v5 != NULL) {
                 sub_14131d9d0(v5);
-                sub_144d9c130(v5, 8);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 8);
             }
         }
     }

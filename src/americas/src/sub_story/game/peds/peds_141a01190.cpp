@@ -58,10 +58,10 @@ int8_t sub_141a01200(struct s_141a01200_0 *a1, void *a2, struct s_141a01200_2 *a
     }
     if (a2 != NULL) {
         rax = (rax & 0xffffffffffffff00) | 1;
-        if (*(uint8_t *)(a2 + 181) != 0) {
+        if (*(uint8_t *)(((char *)(a2)) + 181) != 0) {
             return rax;
         }
-        if (*(uint8_t *)(a2 + 188) != 0) {
+        if (*(uint8_t *)(((char *)(a2)) + 188) != 0) {
             return rax;
         }
     }

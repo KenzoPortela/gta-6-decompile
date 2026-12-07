@@ -29,7 +29,7 @@ void *sub_141abd990(void)
             if (v9 == NULL) break;
             v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
-                sub_14004c030(v1, v10, 1);
+                ((uint64_t (*)(FD_ANYARGS))sub_14004c030)(v1, v10, 1);
             }
             return v10;
         }

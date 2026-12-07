@@ -20,9 +20,9 @@ void sub_141b72060(struct s_141b72060_0 *a1, uint8_t a2)
         sub_140567d60(v1->f0x9c_32, a1->f0x40_64);
         if (a2 != 0) {
             sub_14112de00(local_50, a1->f0x38_64, 0x2fa32d29, 0xe2a49ad6, 4, 0, 2000);
-            sub_14055a1d0(v1->f0x9c_32, local_50, 41, 214);
+            ((void (*)(FD_ANYARGS))sub_14055a1d0)(v1->f0x9c_32, local_50, 41, 214);
             sub_14112de00(local_70, a1->f0x40_64, 0xa4b0ff16, 0x3d5278e9, 4, 0, 2000);
-            sub_14055a1d0(v1->f0x9c_32, local_70, 22, 233);
+            ((void (*)(FD_ANYARGS))sub_14055a1d0)(v1->f0x9c_32, local_70, 22, 233);
         }
     }
     return;

@@ -17,7 +17,7 @@ struct s_140001440_32 *class_146364970::vf19(struct s_14004dc20_0 *a2)
         return v1;
     }
     v2 = sub_144fa1860(v1->f0x9c_32);
-    return sub_1418d31d0(v2 + 3648, (void *)this + 16, this->f0x28_8);
+    return ((struct s_140001440_32 *)(sub_1418d31d0(((struct s_140064f50_2 *)(v2 + 3648)), ((struct s_140064f50_2 *)(((char *)((void *)this)) + 16)), this->f0x28_8)));
 }
 
 uint64_t sub_1418d31d0(struct s_1418d31d0_0 *a1, struct s_1418d31d0_1 *a2, uint8_t a3)

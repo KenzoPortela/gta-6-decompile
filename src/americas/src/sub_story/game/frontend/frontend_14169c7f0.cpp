@@ -34,7 +34,7 @@ void class_14634da50::vf19(struct s_14031f860_0 *a2)
     if ((uint8_t)sub_140c019b0(v1, a2, local_120) != 0) {
         v2 = (void *)this->f0x10_64;
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 5))(v2)   != 0) {
-            sub_145797f10(*(uint64_u *)&local_120[264], local_120);
+            sub_145797f10(((struct s_145797f10_0 *)(*(uint64_u *)&local_120[264])), local_120);
         }
         v3 = (void *)this->f0x10_64;
         VCALL(v3, 19)(v3, local_120);

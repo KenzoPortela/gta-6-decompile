@@ -49,7 +49,7 @@ struct s_1416d8100_16 *sub_1416d8100(struct s_1416d8100_0 *a1, void *a2)
     v1 = (struct s_1416d8100_32 *)a1->f0x8_64;
     v2 = (struct s_1416d8100_16 *)sub_140aa0b20(v1, 56, v1->f0x0_8);
     if (v2 != NULL) {
-        v3 = sub_1416d8170(a1->f0x10_64, a2,   &v4);
+        v3 = ((uint64_t (*)(FD_ANYARGS))sub_1416d8170)(a1->f0x10_64, a2,   &v4);
         *(uint128_u *)v2 = v_eq32x4(v4, v4);
         v2->f0x10_32 = 2;
         v2->f0x18_64 = (uint64_t)v2;

@@ -33,11 +33,11 @@ int8_t sub_1417db140(struct class_14665f830 *a1, struct s_1417db140_1 *a2, struc
             return 1;
         }
     }
-    v3 = sub_144fdf400(v1);
+    v3 = ((uint64_t)(sub_144fdf400(v1)));
     if (v3 == 0) {
         return 0;
     }
-    v4 = (struct s_1417db140_33 *)sub_140c60ea0(v3 + 880);
+    v4 = (struct s_1417db140_33 *)sub_140c60ea0(((struct s_140be7c60_0 *)(v3 + 880)));
     if (v4 != NULL) {
         v5 = (struct s_145224ba0_1 *)VCALL(v4, 57)(v4);
         if (v5 != NULL) {

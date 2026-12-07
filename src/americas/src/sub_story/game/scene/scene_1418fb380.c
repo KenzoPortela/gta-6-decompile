@@ -79,7 +79,7 @@ uint64_t sub_1418fb380(struct class_1465c7620 *a1)
         v17 = 4;
     } else {
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-            sub_1455db994(4);
+            ((void (*)(FD_ANYARGS))sub_1455db994)(4);
             v16 = *(ptr_u *)v15;
         }
         if (v16->f0x88_64 == 0) {

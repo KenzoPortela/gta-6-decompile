@@ -93,7 +93,7 @@ void sub_141986f10(struct class_146651b80 *a1)
         a1->f0x730_32 = v5;
         v4 = v5;
     }
-    sub_14112fcd0(a1->f0x378_64, 0x9739c7c4, v4);
+    sub_14112fcd0(((struct class_14633aab0 *)(a1->f0x378_64)), 0x9739c7c4, v4);
     a1->f0x734_8 = a1->f0x734_8 & 0xf3;
     return;
 }
@@ -134,7 +134,7 @@ int32_t sub_141986fb0(struct s_141986fb0_0 *a1)
                 goto L_b8;
             }
         }
-        sub_144e40a00(sub_144e63d10(v1), &local_28);
+        sub_144e40a00(((struct class_14653e240 *)(sub_144e63d10(v1))), &local_28);
         v6 = local_28;
         v7 = *(float_u *)&g_149e39058;
         v8 = v_fmul32x4(v6, v6);
@@ -214,9 +214,9 @@ void sub_141987170(struct class_146651b80 *a1)
         return;
     }
 L_1419871ba:
-    v2 = *(ptr_u *)&g_14a9b1b48;
+    v2 = ((struct class_1463ce850 *)(*(ptr_u *)&g_14a9b1b48));
     v3 = (struct s_1457ef9e0_1 *)v2->vt->vf9(v2, 0x28718c97, 0x223a0d57);
-    v4 = *(ptr_u *)&g_14a9b1b48;
+    v4 = ((struct class_1463ce850 *)(*(ptr_u *)&g_14a9b1b48));
     v5 = (struct s_141987170_32 *)v4->vt->vf9(v4, 0x28718c97, 0xd06778b2);
     if (v3 == NULL || v5 == NULL) {
         a1->f0x72c_32 = 0;
@@ -239,8 +239,8 @@ L_1419871ba:
         }
     }
     v10 = (struct s_141987170_34 *)a1->f0x6a8_64;
-    v11 = *(ptr_u *)v5->f0x18_64;
-    v12 = *(ptr_u *)v10->f0x18_64;
+    v11 = ((struct s_141987170_35 *)(*(ptr_u *)v5->f0x18_64));
+    v12 = ((struct s_141987170_35 *)(*(ptr_u *)v10->f0x18_64));
     v13 = v11->f0x30_f32;
     v14 = v12->f0x34_f32;
     v12->f0x30_f32 = f32_fma(as_f32((uint32_t)v6), v12->f0x30_f32 - v13, v13);
@@ -276,8 +276,8 @@ L_1419871ba:
     v12->f0x24_f32 = f32_fma(as_f32((uint32_t)v6), v12->f0x24_f32 - v29, v29);
     v30 = v11->f0x28_f32;
     v12->f0x28_f32 = f32_fma(as_f32((uint32_t)v6), v12->f0x28_f32 - v30, v30);
-    sub_1411b3710(a1->f0x510_64, 0xb4d87adf, v10);
-    sub_1402f0750(a1->f0x510_64, 0xb1cd7a8b);
+    sub_1411b3710(((struct class_14633aab0 *)(a1->f0x510_64)), 0xb4d87adf, v10);
+    sub_1402f0750(((struct class_14633aab0 *)(a1->f0x510_64)), 0xb1cd7a8b);
     a1->f0x72c_32 = 0;
     return;
 }

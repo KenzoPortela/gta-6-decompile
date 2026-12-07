@@ -10,10 +10,10 @@
 struct class_1463d6d70 *class_1463d6d70::ctor_2(uint64_t a2, struct s_14176b130_1 *a3)
 {
     ((struct class_1463d6590 *)((struct class_1463d6590 *)this))->ctor(0x83f01860, a2, a3);
-    this->vt = (void *)&g_1463d6d70;
-    sub_1408e4d10((void *)this + 72, 0.0f, 0.0f, 0.0f);
+    this->vt = ((struct class_1463d6d70_vtbl *)((void *)&g_1463d6d70));
+    sub_1408e4d10(((struct s_1408e4d10_0 *)(((char *)((void *)this)) + 72)), 0.0f, 0.0f, 0.0f);
     this->f0x70_64 = 0;
-    *(uint128_t *)((void *)this + 96) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 96) = 0;
     sub_14176b130(this, a3);
     return this;
 }
@@ -23,9 +23,9 @@ void sub_14176b130(struct class_1463d6d70 *a1, struct s_14176b130_1 *a2)
     float v1, v16;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15;
 
-    *(uint128_t *)((void *)a1 + 128) = 0;
+    *(uint128_t *)(((char *)((void *)a1)) + 128) = 0;
     a1->f0x94_32 = 0;
-    *(uint128_u *)((void *)a1 + 156) = 0;
+    *(uint128_u *)(((char *)((void *)a1)) + 156) = 0;
     a1->f0xac_64 = 0x3f800000bf800000;
     a1->f0xb4_32 = 0;
     a1->f0xb8_16 = 0;
@@ -33,7 +33,7 @@ void sub_14176b130(struct class_1463d6d70 *a1, struct s_14176b130_1 *a2)
     a1->f0x58_32 = 0;
     v1 = a2->f0x998_f32;
     a1->f0x98_32 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v1 < 0.0f), u128(0xbf800000bf800000, 0xbf800000bf800000), ~(uint128_t)(uint32_t)-(int32_t)(v1 == 0.0f) & 0x3f800000);
-    v2 = *(uint128_t *)((void *)a2 + 2400);
+    v2 = *(uint128_t *)(((char *)((void *)a2)) + 2400);
     v3 = v_fmul32x4(v2, v2);
     v4 = (uint64_t)v2;
     v5 = v_fmul32x4(v_shuffle64x2(v4, v4, 0, 0), u128(0x3f80000000000000, 0x3f80000000000000));

@@ -12,7 +12,7 @@ struct class_146556bf8 *class_146556bf8::ctor()
 {
     struct class_146556bf8 *self = this;
     self->f0x8_32 = 0;
-    self->vt = (void *)&g_146556bf8;
+    self->vt = ((struct class_146556bf8_vtbl *)((void *)&g_146556bf8));
     self->f0x10_64 = 0x3f8000003f800000;
     self->f0x18_32 = 0x3f800000;
     self->f0x1c_8 = 0;
@@ -21,8 +21,8 @@ struct class_146556bf8 *class_146556bf8::ctor()
     self->f0x28_64 = 0x100000002;
     self->f0x30_32 = 0;
     self->f0x34_16 = 0;
-    *(uint64_u *)((void *)self + 56) = 0x10101010000000a;
-    *(uint64_u *)((void *)self + 64) = 1;
+    *(uint64_u *)(((char *)((void *)self)) + 56) = 0x10101010000000a;
+    *(uint64_u *)(((char *)((void *)self)) + 64) = 1;
     self->f0x48_64 = 0;
     ((struct class_146556bb8 *)((struct class_146556bb8 *)((uint64_t)self + 80)))->ctor();
     ((struct class_146556ba8 *)((struct class_146556ba8 *)((uint64_t)self + 104)))->ctor();

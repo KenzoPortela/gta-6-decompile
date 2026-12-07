@@ -10,7 +10,7 @@ struct class_146353ba0 *class_146353ba0::ctor()
 {
     uint64_t v1, v2;
 
-    this->vt = (void *)&g_146353ba0;
+    this->vt = ((struct class_146353ba0_vtbl *)((void *)&g_146353ba0));
     this->f0x8_32 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -38,7 +38,7 @@ struct class_146353ba0 *class_146353ba0::ctor()
     if (v2 == 0) {
         this->f0x34_32 = 0;
     }
-    sub_1405d1570((void *)this + 56);
+    sub_1405d1570(((char *)((void *)this)) + 56);
     this->f0x10_32 = 0;
     return this;
 }

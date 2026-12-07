@@ -17,21 +17,21 @@ void sub_141761890(struct s_141761890_0 *a1)
 
     v1 = a1->f0x68_64;
     if (v1 != 0) {
-        sub_144d9c130(v1, 4);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 4);
         a1->f0x68_64 = 0;
         v2 = a1->f0x70_64;
         if (v2 != 0) {
-            sub_144d9c130(v2, 1);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 1);
         }
         a1->f0x70_64 = 0;
         v3 = a1->f0x78_64;
         if (v3 != 0) {
-            sub_144d9c130(v3, 12);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 12);
         }
         a1->f0x78_64 = 0;
         v4 = a1->f0x80_64;
         if (v4 != 0) {
-            sub_144d9c130(v4, 4);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 4);
         }
         a1->f0x80_64 = 0;
     }

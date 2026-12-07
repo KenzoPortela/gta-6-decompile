@@ -51,7 +51,7 @@ void sub_1416c22b0(uint64_t a1)
             v9 = *(ptr_u *)v8;
             if (v9->f0x5_8 == 0) {
                 sub_143cb7520(v9);
-                sub_144d9c130(v9, 8);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 8);
                 *(uint64_u *)v8 = 0;
                 *(uint8_t *)&g_1492dd658 = 0;
                 sub_143cb7550(v5);

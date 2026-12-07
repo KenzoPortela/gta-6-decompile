@@ -23,7 +23,7 @@ int8_t class_1463801c0::vf4()
     } else {
         v5 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(v3 + (uint64_t)(v5 >> 4) * 1808 + (v5 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v3)) + (uint64_t)(v5 >> 4) * 1808 + (v5 & 0xf)))) break;
             v6 = v5 + 1;
             if (v4 == v6) {
                 v5 = v4;
@@ -40,18 +40,18 @@ int8_t class_1463801c0::vf4()
     v9 = v7 + 16;
     v10 = v8 + 16;
     for (;;) {
-        v11 = v3 + v10;
-        v12 = *(ptr_u *)(v11 + 8);
+        v11 = ((char *)(v3)) + v10;
+        v12 = *(ptr_u *)(((char *)(v11)) + 8);
         if (v12 != NULL) {
             v1 = (struct s_1419e5780_32 *)VCALL(v12, 3)(v12, v8);
             if ((uint8_t)(uint64_t)v1 != 0) break;
         }
-        v13 = *(ptr_u *)(v11 + 16);
+        v13 = *(ptr_u *)(((char *)(v11)) + 16);
         if (v13 != NULL) {
             v1 = (struct s_1419e5780_32 *)VCALL(v13, 3)(v13);
             if ((uint8_t)(uint64_t)v1 != 0) break;
         }
-        v14 = *(ptr_u *)(v11 + 24);
+        v14 = *(ptr_u *)(((char *)(v11)) + 24);
         if (v14 != NULL) {
             v1 = (struct s_1419e5780_32 *)VCALL(v14, 3)(v14);
             if ((uint8_t)(uint64_t)v1 != 0) break;
@@ -67,7 +67,7 @@ int8_t class_1463801c0::vf4()
                     v15 = v4;
                     break;
                 }
-            } else if (!sub_overflow_s8(0, *(uint8_t *)(v3 + (uint64_t)(v15 >> 4) * 1808 + (v15 & 0xf)))) break;
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v3)) + (uint64_t)(v15 >> 4) * 1808 + (v15 & 0xf)))) break;
             v15 = v15 + 1;
         }
     continue_b17:

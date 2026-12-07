@@ -34,7 +34,7 @@ int8_t class_1464a6520::vf137()
     uint8_t local_20[4];
     uint32_t local_1c;
 
-    v1 = *(ptr_u *)&g_14ab56e38;
+    v1 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
     if (v1 == NULL) {
         return 0;
     }
@@ -46,7 +46,7 @@ int8_t class_1464a6520::vf137()
     if (v3 == 0x1ffff) {
         return 0;
     }
-    v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
+    v4 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
     if (v4 == NULL) {
         return 0;
     }
@@ -64,14 +64,14 @@ int8_t class_1464a6520::vf137()
     }
     v8 = (uint32_t)v3 * v4->f0x8_32;
     local_21 = 0;
-    sub_1401af930(v7 + v8, &local_21, 0, 0);
+    sub_1401af930(((struct s_1400016d0_33 *)(((char *)(v7)) + v8)), &local_21, 0, 0);
     if ((uint8_t)(local_21 - 3) >= 2) {
         return 0;
     }
     if (this->f0x24_32 != 0x35bf351f) {
         v9 = 0;
     } else {
-        v10 = (struct s_1418027d0_34 *)sub_144fa45a0(this);
+        v10 = (struct s_1418027d0_34 *)sub_144fa45a0(((struct class_1464de9c0 *)(this)));
         if (v10 == NULL) {
             v9 = 0;
         } else if (v10->f0x30_8 != 4) {
@@ -83,7 +83,7 @@ int8_t class_1464a6520::vf137()
             } else if (v11->f0x1f08_64 == 0) {
                 v9 = 0;
             } else {
-                v12 = *(ptr_u *)&g_14ab56e38;
+                v12 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
                 if (v12 == NULL) {
                     v9 = 0;
                 } else {
@@ -100,13 +100,13 @@ int8_t class_1464a6520::vf137()
     }
     v14 = (struct s_1418027d0_38 *)sub_140100030(this);
     if (v14 != NULL) {
-        v15 = sub_140101dc0(v1, this, local_20, 0, v14->f0x10_32);
+        v15 = sub_140101dc0(v1, ((struct class_1464de9c0 *)(this)), local_20, 0, v14->f0x10_32);
         if ((uint8_t)v15 != 0) {
             return 1;
         }
     }
     if (v9 == 0) {
-        v15 = sub_140102430(v1, this, 1.0f);
+        v15 = sub_140102430(v1, ((struct class_1464de9c0 *)(this)), 1.0f);
         if ((uint8_t)v15 != 0) {
             return 1;
         }

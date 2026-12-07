@@ -10,7 +10,7 @@ uint128_t class_1463536a0::vf36(uint8_t a2)
     uint128_t v1;
 
     v1 = this->sub_140216920();
-    sub_140433170((void *)this + 504);
+    sub_140433170(((char *)((void *)this)) + 504);
     this->f0x214_32 = 0xffffffff;
     this->f0x21e_8 = this->f0x21e_8 & 0xf0;
     this->f0xf8_16 = 0;

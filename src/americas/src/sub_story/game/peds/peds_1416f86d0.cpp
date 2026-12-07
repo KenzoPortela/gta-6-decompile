@@ -27,7 +27,7 @@ void class_146707380::vf40(struct s_1400580f0_0 *a2, uint32_t a3)
         return;
     }
     if ((uint8_t)sub_14095dd30(*(uint32_u *)(this->f0x8_64 + 224)) != 0) {
-        v1 = (struct s_1416f86d0_33 *)sub_145228e00((void *)this + 80);
+        v1 = (struct s_1416f86d0_33 *)sub_145228e00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
         if (v1 != NULL) {
             v2 = (struct s_1416f86d0_34 *)sub_1406663a0(v1->f0x9c_32);
             if (v2 != NULL) {

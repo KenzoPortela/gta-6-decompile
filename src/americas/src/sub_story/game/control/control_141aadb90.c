@@ -121,7 +121,7 @@ void sub_141aadbf0(struct s_141aadbf0_0 *a1, struct s_141aadbf0_1 *a2)
                 v19 = (uint64_t)local_60;
                 goto L_b33;
             }
-            sub_142e8e5f0(a1->f0x538_64,   &v16);
+            ((void (*)(FD_ANYARGS))sub_142e8e5f0)(a1->f0x538_64,   &v16);
             a1->f0x8f4_32 = v16;
             a1->f0x8f8_32 = v16;
             v17 = v16;

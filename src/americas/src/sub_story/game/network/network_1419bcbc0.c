@@ -28,7 +28,7 @@ uint64_t sub_1419bcbf0(struct s_1419bcbf0_0 *a1, uint8_t a2)
     if ((v2 & 4) >> 2 != a2) {
         v3 = (a2 << 2) | (v2 & 0xfb);
         *(uint8_t *)v1 = v3;
-        sub_144d218e0(a1, v3, __noarg);
+        ((void (*)(FD_ANYARGS))sub_144d218e0)(a1, v3, __noarg);
     }
     return sub_140eb5080(a1);
 }

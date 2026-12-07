@@ -16,12 +16,12 @@ uint64_t class_1465c8c90::vf6()
     struct s_141b45bb0_0 *v9;
     uint128_t local_48;
 
-    v1 = (struct s_141b45af0_32 *)sub_145402560((void *)this + 48);
+    v1 = (struct s_141b45af0_32 *)sub_145402560(((struct s_1401bd0b0_0 *)(((char *)((void *)this)) + 48)));
     if (this->f0x50_64 == 0) {
         return (uint64_t)v1;
     }
     v1 = (struct s_141b45af0_32 *)this->f0x10_64;
-    v2 = (void *)this + 72;
+    v2 = ((char *)((void *)this)) + 72;
     if (v1 == NULL) {
         *(uint128_u *)v2 = 0;
         return (uint64_t)v1;
@@ -34,7 +34,7 @@ uint64_t class_1465c8c90::vf6()
             v6 = (uint64_t)v4 << 3;
             v7 = 0;
             do {
-                v8 = *(ptr_u *)(v5 + v7);
+                v8 = ((struct s_141b45af0_34 *)(*(ptr_u *)(((char *)(v5)) + v7)));
                 if (v8 == NULL) goto continue_b7;
                 v1 = (struct s_141b45af0_32 *)VCALL(v8, 0)(v8, 0x5c496c1e);
                 if ((uint8_t)(uint64_t)v1 == 0) goto continue_b7;
@@ -43,7 +43,7 @@ uint64_t class_1465c8c90::vf6()
                     *(uint128_u *)v2 = 0;
                     return (uint64_t)v1;
                 }
-                v9 = *(ptr_u *)((void *)v1 + 1256);
+                v9 = ((struct s_140504830_0 *)(*(ptr_u *)(((char *)((void *)v1)) + 1256)));
                 if (v9 == NULL) {
                     *(uint128_u *)v2 = 0;
                     return (uint64_t)v1;
@@ -82,7 +82,7 @@ uint64_t sub_141b45bb0(struct s_141b45bb0_0 *a1, void *a2)
         if (v5 == 16) {
             return v1;
         }
-        v4 = v4 + 16;
+        v4 = ((char *)(v4)) + 16;
         v5 = v5 - 16;
     }
     v6 = (uint64_t)v4 - (uint64_t)v3;
@@ -93,7 +93,7 @@ uint64_t sub_141b45bb0(struct s_141b45bb0_0 *a1, void *a2)
         v9 = v1 - 1;
         if (v9 != (uint32_t)(v6 >> 4)) {
             v8 = (uint64_t)v9 << 4;
-            *(uint128_u *)(v3 + ((uint64_t)(uint32_t)(v6 >> 4) << 4)) = *(uint128_u *)(v3 + v8);
+            *(uint128_u *)(((char *)(v3)) + ((uint64_t)(uint32_t)(v6 >> 4) << 4)) = *(uint128_u *)(((char *)(v3)) + v8);
             v7 = a1->f0x154_32 - 1;
         } else {
             v8 = v9;

@@ -204,7 +204,7 @@ break_b13:
         v52 = v3->f0x9c_32;
         v53 = (struct s_1416cb780_39 *)sub_1450572a0(v52);
         if (v53 == NULL || (v53->f0x10_8 & 8) == 0) {
-            sub_1416cbd60(a1->f0x30_32, v52, v3->f0xf8_16, v2->f0x9c_32,   &v54);
+            ((__regs_t (*)(FD_ANYARGS))sub_1416cbd60)(a1->f0x30_32, v52, v3->f0xf8_16, v2->f0x9c_32,   &v54);
             v55 = *(uint128_t *)local_a8;
             v56 = v_shuffle32x4(v_fmul32x4(v55, v55), 0, 0, 1, 2, 7);
             v57 = v_fadd32x4(v_shuffle32x4(v56, v56, 0, 2, 4, 6), v_shuffle32x4(v56, v56, 1, 3, 5, 7));
@@ -259,7 +259,7 @@ __regs_t sub_1416cbd60(uint32_t a1, uint32_t a2, uint16_t a3, uint32_t a4)
         v2 = 0x3f000000;
     } else {
         v3 = *(float_u *)(g_146166210 + ((uint64_t)(a1 == 1) << 2));
-        v1 = sub_144e52850(a4, 6);
+        v1 = ((int8_t (*)(FD_ANYARGS))sub_144e52850)(a4, 6);
         if ((uint8_t)v1 != 0) {
             v2 = (uint128_t)as_u32(v3);
         } else {

@@ -5,7 +5,7 @@
 
 struct s_140003340_34 *class_1465d1c50::vf7()
 {
-    return (struct s_1419affe0_16 *)sub_1419b0000(this->f0x30_64);
+    return (struct s_1419affe0_16 *)sub_1419b0000(((void *)(this->f0x30_64)));
 }
 
 void *sub_1419b0000(void *a1)

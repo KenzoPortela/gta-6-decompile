@@ -23,5 +23,5 @@ uint64_t class_146324a90::vf22()
     *(uint64_u *)&local_58[32] = 0;
     *(uint64_u *)&local_58[40] = 0x3f800000;
     this->vt->vf4(this, local_98);
-    return sub_1416a2f10(local_98, local_58, &local_88);
+    return ((uint64_t)(sub_1416a2f10(local_98, local_58, &local_88)));
 }

@@ -15,7 +15,7 @@ void sub_141830f70(uint32_t a1)
     if (a1 == 0x1ffff) {
         return;
     }
-    v1 = *(ptr_u *)&g_14abbe2e8;
+    v1 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe2e8));
     v2 = a1 & 0x1ffff;
     v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));
     if ((~v3 & v1->f0x30_32) == 0) {

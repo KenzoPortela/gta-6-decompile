@@ -85,7 +85,7 @@ int8_t sub_1419e3e00(struct s_1419e3e00_0 *a1, struct s_1419e3e00_1 *a2, struct 
             local_118 = v28;
             local_108 = v_fmul32x4(v_fsub32x4(v27, v26), u128(0x3f0000003f000000, 0x3f0000003f000000));
             local_128 = v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fadd32x4(v27, v26), v25);
-            v29 = sub_14001b8c0(&local_128, &local_118, &local_108, local_1dc, &local_1e0,   &v30);
+            v29 = ((float (*)(FD_ANYARGS))sub_14001b8c0)(&local_128, &local_118, &local_108, local_1dc, &local_1e0,   &v30);
             if ((uint8_t)v30 != 0) {
                 v31 = v_shuffle32x4(v29, (uint128_t)as_u32(v16), -1, -1, 4, -1);
                 v32 = as_f32(local_1e0);

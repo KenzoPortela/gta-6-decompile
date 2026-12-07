@@ -15,11 +15,11 @@ void *sub_141767b70(struct s_141767b70_0 *a1, struct s_1414a67c0_0 *a2, uint32_t
     struct class_14658da80 *v2;
     uint32_t local_2c;
 
-    v1 = *(ptr_u *)&g_14abcc310;
+    v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
     local_2c = 72;
     v2 = (struct class_14658da80 *)v1->vt->vf14__purecall(v1, a1, 160, &local_2c);
     if (v2 != NULL) {
-        ((struct class_14658da80 *)(v2))->ctor_2(a1->f0x78_64, a2, a3, a4, a5);
+        ((struct class_14658da80 *)(v2))->ctor_2(((struct class_146568df0 *)(a1->f0x78_64)), a2, a3, a4, a5);
     }
     return (void *)sub_1401856d0(a1, v2, 0);
 }
@@ -35,20 +35,20 @@ struct class_14658da80 *class_14658da80::ctor_2(struct class_146568df0 *a2, stru
     v2 = a6;
     self->f0x8_32 = 1;
     self->f0x20_64 = 0;
-    *(uint128_u *)((void *)self + 16) = 0;
-    self->vt = (void *)&g_146597b40;
+    *(uint128_u *)(((char *)((void *)self)) + 16) = 0;
+    self->vt = ((struct class_14658da80_vtbl *)((void *)&g_146597b40));
     if (a2 != NULL) {
         sub_14503e5b0(a2);
     }
     self->f0x28_64 = (uint64_t)a2;
     self->f0x30_64 = 0;
-    v3 = (void *)self + 104;
+    v3 = ((struct s_141767c00_32 *)(((char *)((void *)self)) + 104));
     self->f0x38_64 = *(uint64_u *)v1;
     self->f0x40_32 = 0;
     self->f0x44_16 = 256;
     self->f0x46_16 = v2;
-    *(uint128_u *)((void *)self + 80) = 0;
-    self->vt = (void *)&g_14658da80;
+    *(uint128_u *)(((char *)((void *)self)) + 80) = 0;
+    self->vt = ((struct class_14658da80_vtbl *)((void *)&g_14658da80));
     *(v256_u *)v3 = v256(0, 0, 0, 0);
     *(v256_u *)&self->f0x78_32 = v256(0, 0, 0, 0);
     self->f0x74_32 = 0xfffffff;
@@ -60,9 +60,9 @@ struct class_14658da80 *class_14658da80::ctor_2(struct class_146568df0 *a2, stru
     v4->f0x0_64 = (uint64_t)a3;
     v4->f0x8_32 = 0;
     v5 = (struct s_141767c00_32 *)self->f0x60_64;
-    *(uint128_u *)((void *)v5 + 24) = 0;
+    *(uint128_u *)(((char *)((void *)v5)) + 24) = 0;
     v5->f0x28_64 = *(uint64_u *)v1;
-    sub_1406fefd0(self);
+    sub_1406fefd0(((struct s_1400bd5f0_0 *)(self)));
     if ((~a4 & 0x3fffff) != 0) {
         self->sub_1420a8e00(a4);
     }

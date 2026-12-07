@@ -58,7 +58,7 @@ int32_t sub_141bddde0(struct class_146663950 *a1)
             v4 = 0x853024c8;
         }
     } else if ((v1 >> 23) & 1) {
-        if ((uint8_t)sub_1446da380(a1, 180)   != 0) {
+        if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1446da380)(a1, 180)   != 0) {
             if (sub_14167d0d0(a1) != 0) {
                 if ((uint8_t)sub_14167d240(a1) == 0) goto L_b22;
             }

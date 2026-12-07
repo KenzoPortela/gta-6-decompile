@@ -41,7 +41,7 @@ void sub_141b22b90(void *a1, struct s_14242a170_0 *a2)
         if ((uint8_t)sub_144dd3360(v5, v6, v3) == 0) goto continue_b9;
         v7 = (uint32_t)sub_144dd3460(*(uint64_u *)local_98, *(uint64_u *)&local_98[8]);
         if (v7 == 210) {
-            sub_14242a170(a2, v6,   &v4,   &v3);
+            ((void (*)(FD_ANYARGS))sub_14242a170)(a2, v6,   &v4,   &v3);
         } else {
             if (v7 != 168) goto continue_b9;
             *(uint32_u *)&local_70[8] = 0;

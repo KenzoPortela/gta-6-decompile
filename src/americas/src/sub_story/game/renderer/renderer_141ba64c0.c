@@ -66,7 +66,7 @@ uint64_t sub_141ba64c0(void)
         v5 = v7;
         v6 = v10;
     }
-    sub_1403c9020(local_78,   &v11);
+    ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)(local_78,   &v11);
     if (v8->f0x94_32 == -1) {
         return (uint64_t)v11;
     }

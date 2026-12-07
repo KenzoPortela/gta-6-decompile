@@ -140,7 +140,7 @@ uint64_t sub_14192ce10(void *a1, struct s_14192da80_1 *a2, uint64_t a3, uint32_t
         v11 = *(uint32_u *)&g_14a4a0274;
         if (v11 == *(uint32_u *)&g_14a4a0270) {
             v12 = v11 >> 1;
-            sub_14192de80((v11 > 1 ? v12 : 1) + v11, (uint8_t)v12);
+            ((void (*)(FD_ANYARGS))sub_14192de80)((v11 > 1 ? v12 : 1) + v11, (uint8_t)v12);
             v13 = *(uint32_u *)&g_14a4a0274;
         } else {
             v13 = v11;

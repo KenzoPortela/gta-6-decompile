@@ -9,14 +9,14 @@ uint64_t sub_141a339b0(struct class_14639fcd0 *a1)
 {
     ((struct class_14639fcd0 *)(a1))->sub_141a339e0();
     a1->f0x8_64 = 0;
-    return ((struct class_14639fcd0 *)(a1))->vf2();
+    return (__tailcall_value(uint64_t, (((struct class_14639fcd0 *)(a1))->vf2())));
 }
 
 void class_14639fcd0::sub_141a339e0()
 {
     if ((uint64_t)this->vt != 0) {
         sub_1455dcbb0();
-        this->vt = (void *)0;
+        this->vt = ((struct class_14639fcd0_vtbl *)((void *)0));
     }
     return;
 }

@@ -21,7 +21,7 @@ struct class_146720e30 *class_146720e30::deleting_dtor(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_14abbce60;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14abbce60));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -47,7 +47,7 @@ struct class_146720e30 *class_146720e30::deleting_dtor(uint32_t a2)
 
 void class_146720e30::dtor()
 {
-    this->vt = (void *)&g_146720e30;
+    this->vt = ((struct class_146720e30_vtbl *)((void *)&g_146720e30));
     if (this->f0x628_64 != 0) {
         sub_14194f090();
         this->f0x628_64 = 0;
@@ -64,8 +64,8 @@ void sub_14194f090(void)
     struct class_1465a20c0 *v1;
     uint32_t v2;
 
-    sub_140004b40(&g_14abbcf08);
-    v1 = *(ptr_u *)&g_14abbcef0;
+    sub_140004b40(((struct s_140004b40_0 *)(&g_14abbcf08)));
+    v1 = ((struct class_1465a20c0 *)(*(ptr_u *)&g_14abbcef0));
     if (v1 != NULL) {
         v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
@@ -73,7 +73,7 @@ void sub_14194f090(void)
             *(uint64_u *)&g_14abbcef0 = 0;
         }
     }
-    sub_144d9dab0(&g_14abbcf08); return;
+    sub_144d9dab0(((struct s_140004b40_0 *)(&g_14abbcf08))); return;
 }
 
 void sub_14194f0e0(uint8_t a1)
@@ -82,9 +82,9 @@ void sub_14194f0e0(uint8_t a1)
     struct s_14194f0e0_32 *v2;
     uint32_t v3;
 
-    sub_140004b40(&g_14abbcf28);
+    sub_140004b40(((struct s_140004b40_0 *)(&g_14abbcf28)));
     v1 = a1 != 0 ? (uint64_t)&g_14abbcf00 : (uint64_t)&g_14abbcef8;
-    v2 = *(ptr_u *)v1;
+    v2 = ((struct s_1400189b0_35 *)(*(ptr_u *)v1));
     if (v2 != NULL) {
         v3 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
         if (v3 == 1) {
@@ -92,5 +92,5 @@ void sub_14194f0e0(uint8_t a1)
             *(uint64_u *)v1 = 0;
         }
     }
-    sub_144d9dab0(&g_14abbcf28); return;
+    sub_144d9dab0(((struct s_140004b40_0 *)(&g_14abbcf28))); return;
 }

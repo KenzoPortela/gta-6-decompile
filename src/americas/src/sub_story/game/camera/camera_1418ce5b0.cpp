@@ -21,7 +21,7 @@ int8_t class_1463b4f30::vf42()
     if (((uint8_t (*)(FD_ANYARGS))this->vt->vf39)(this)   == 0) {
         return 0;
     }
-    if ((uint8_t)sub_141b52740((void *)this + 192) == 0) {
+    if ((uint8_t)sub_141b52740(((struct s_140380920_0 *)(((char *)((void *)this)) + 192))) == 0) {
         return 0;
     }
     if ((uint8_t)this->sub_141fed270() != 0) {

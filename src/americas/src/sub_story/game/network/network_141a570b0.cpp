@@ -20,12 +20,12 @@ int8_t sub_141a570e0(uint32_t a1)
     uint32_t v2, v3;
 
     if (a1 != 0x1ffff) {
-        v1 = *(ptr_u *)&g_14abb6918;
+        v1 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
         v2 = a1 & 0x1ffff;
         v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));
         if ((~v3 & v1->f0x30_32) == 0) {
             if ((v3 & 0x7fe0000) == (a1 & 0xfffe0000)) {
-                return sub_141a57130(v2 * v1->f0x8_32 + v1->f0x0_64);
+                return sub_141a57130(((struct s_1400016d0_33 *)(v2 * v1->f0x8_32 + v1->f0x0_64)));
             }
         }
     }

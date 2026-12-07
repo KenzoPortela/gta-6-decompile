@@ -9,7 +9,7 @@ void *class_146484750::vf7(uint64_t a2, uint64_t a3)
 
     v1 = (void *)this->sub_141869e30();
     if (v1 != NULL) {
-        return VCALL(v1, 7)(v1, a2, a3);
+        return ((void *)(VCALL(v1, 7)(v1, a2, a3)));
     }
     return v1;
 }

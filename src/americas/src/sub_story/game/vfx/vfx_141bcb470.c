@@ -60,7 +60,7 @@ void sub_141bcb470(struct s_141bcb470_0 *a1)
         v10 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
         v7 = *(float_u *)(g_146177800 + ((uint64_t)v3 << 2)) > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7)));
     }
-    v11 = (v1 & 0x10) | (sub_14041e240(a1->f0x2c_32) ^ v4);
+    v11 = (v1 & 0x10) | (((uint64_t)(sub_14041e240(a1->f0x2c_32))) ^ v4);
     v12 = v3 ? (uint32_t)0xfe94374d : 0xf5be0ad9;
     if (v7 == 0 || v11 == 0) {
         v13 = (struct s_140f980c0_0 *)sub_1454dcdb0(v6);

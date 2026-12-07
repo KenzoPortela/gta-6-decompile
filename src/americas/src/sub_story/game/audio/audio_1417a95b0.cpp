@@ -23,7 +23,7 @@ void sub_1417a95b0(struct s_1417a95b0_0 *a1, uint32_t a2)
             v5 = ((uint64_t)v1 << 9) + ((uint64_t)v1 << 10) - v3;
             do {
                 sub_1443a6850(v4);
-                v4 = (void *)v4 + 1536;
+                v4 = ((struct s_1443a6850_0 *)(((char *)((void *)v4)) + 1536));
                 v5 = v5 - 1536;
             } while (v5 != 0);
         }
@@ -47,7 +47,7 @@ void sub_1417a95b0(struct s_1417a95b0_0 *a1, uint32_t a2)
             if (v10 != NULL) {
                 ((struct class_146682388 *)(v10))->ctor();
             }
-            v10 = (void *)v10 + 1536;
+            v10 = ((struct class_146682388 *)(((char *)((void *)v10)) + 1536));
             v11 = v11 - 1536;
         } while (v11 != 0);
     }
@@ -57,7 +57,7 @@ void sub_1417a95b0(struct s_1417a95b0_0 *a1, uint32_t a2)
 
 struct class_146682388 *class_146682388::ctor()
 {
-    this->vt = (void *)&g_146682388;
+    this->vt = ((struct class_146682388_vtbl *)((void *)&g_146682388));
     this->f0x18_64 = (uint64_t)&g_146682388;
     this->f0x30_64 = (uint64_t)&g_146682388;
     this->f0x48_64 = (uint64_t)&g_146682388;
@@ -94,20 +94,20 @@ struct class_146682388 *class_146682388::ctor()
     this->f0xa0_32 = 0;
     this->f0xa6_8 = 0;
     this->f0x148_64 = 0;
-    *(v256_u *)((void *)this + 296) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 264) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 232) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 200) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 168) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 296) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 264) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 232) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 200) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 168) = v256(0, 0, 0, 0);
     this->f0x240_64 = (uint64_t)this + 592;
     this->f0x230_64 = 6;
     this->f0x5b0_32 = 4;
     this->f0x5ec_64 = 0xffffffff00000000;
     this->f0x5f4_32 = 0xffff;
-    sub_144ddb0d0((void *)this + 1528);
+    sub_144ddb0d0(((char *)((void *)this)) + 1528);
     this->f0x5fa_16 = 0xffff;
-    *(v256_u *)((void *)this + 1460) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 1472) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 1460) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 1472) = v256(0, 0, 0, 0);
     this->f0x5fc_8 = this->f0x5fc_8 & 0xf0;
     this->f0x5e0_64 = sub_1417a9810(128, 4608);
     return this;

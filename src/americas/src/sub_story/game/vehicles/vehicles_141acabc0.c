@@ -46,7 +46,7 @@ void sub_141acac40(struct s_141acac40_0 *a1)
         *(uint8_t *)local_c = v1;
         *(uint8_t *)&local_c[1] = v3;
         *(uint16_u *)&local_c[2] = v2;
-        sub_1406ccf10(local_c, __noarg, (uint8_t)v2);
+        ((int32_t (*)(FD_ANYARGS))sub_1406ccf10)(local_c, __noarg, (uint8_t)v2);
     }
     sub_140addfd0(*(uint64_u *)&g_14a9b3e18, 6, 0x6fa39f95);
     a1->f0x10_32 = 0;

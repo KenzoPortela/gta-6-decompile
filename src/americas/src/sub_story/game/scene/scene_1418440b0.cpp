@@ -19,10 +19,10 @@ void sub_1418440b0(struct s_1418440b0_0 *a1)
     uint8_t local_3b58[15176];
 
     __chkstk();
-    v1 = (struct s_144f62a80_2 *)sub_14037bcb0(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152));
+    v1 = (struct s_144f62a80_2 *)sub_14037bcb0(((void *)(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152))));
     v2 = *(ptr_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152);
-    ((struct class_1466998a0 *)((struct class_1466998a0 *)&local_3b68))->ctor_2(*(uint64_u *)(v2 + ((uint64_t)*(uint8_t *)(v2 + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 32, v1);
-    sub_141844140(a1, &local_3b68);
+    ((struct class_1466998a0 *)((struct class_1466998a0 *)&local_3b68))->ctor_2(((struct class_146696f80 *)(*(uint64_u *)(((char *)(v2)) + ((uint64_t)*(uint8_t *)(((char *)(v2)) + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 32)), v1);
+    sub_141844140(((struct s_14036ec40_0 *)(a1)), ((struct class_1466998a0 *)(&local_3b68)));
     local_3b68 = (uint64_t)&g_146696f80;
     sub_144e2aa90(local_3b58);
     return;

@@ -26,7 +26,7 @@ void sub_14173d950(uint32_t a1)
     v3 = *(ptr_u *)&g_149df7970;
     *(uint32_u *)&g_149df796c = v2 + 1;
     *(uint32_u *)(v3 + ((uint64_t)(uint32_t)v2 << 2)) = a1;
-    sub_144d9dab0(&g_149df7948, __noarg); return;
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149df7948, __noarg); return;
 }
 
 int32_t sub_14173d9d0(uint32_t a1)

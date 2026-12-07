@@ -14,7 +14,7 @@ uint64_t class_14647cfd0::vf6()
     struct class_14647c7d0 *v4;
     uint64_t local_20;
 
-    v1 = *(ptr_u *)&g_14a952388;
+    v1 = ((struct s_1400682f0_33 *)(*(ptr_u *)&g_14a952388));
     if (v1 == NULL) {
         return 0;
     }
@@ -29,7 +29,7 @@ uint64_t class_14647cfd0::vf6()
     }
     v4 = (struct class_14647c7d0 *)sub_144f97130(24);
     if (v4 != NULL) {
-        ((struct class_14647c7d0 *)(v4))->ctor(v2, v3);
+        ((struct class_14647c7d0 *)(v4))->ctor(((void *)(v2)), v3);
         return (uint64_t)v4;
     }
     return 0;
@@ -46,9 +46,9 @@ uint64_t sub_141827a10(struct s_141827a10_0 *a1, uint64_t a2, void *a3)
     } else {
         v2 = 0;
         do {
-            v1 = *(ptr_u *)(a1->f0x8_64 + ((uint64_t)v2 << 4) + 8);
+            v1 = ((struct s_141827a10_32 *)(*(ptr_u *)(a1->f0x8_64 + ((uint64_t)v2 << 4) + 8)));
             if (v1 != NULL) {
-                if ((uint8_t)sub_141827a90(a2, v1->f0x30_64, a3) != 0) {
+                if ((uint8_t)sub_141827a90(a2, ((struct s_141827a90_1 *)(v1->f0x30_64)), a3) != 0) {
                     return (uint64_t)v1;
                 }
             }

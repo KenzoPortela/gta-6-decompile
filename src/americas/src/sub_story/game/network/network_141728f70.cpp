@@ -19,7 +19,7 @@ struct class_1465c8350 *class_1465c8350::vf3(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_14a945390;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a945390));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -45,7 +45,7 @@ struct class_1465c8350 *class_1465c8350::vf3(uint32_t a2)
 
 void class_1465c8350::ctor_2()
 {
-    this->vt = (void *)&g_1465c8350;
+    this->vt = ((struct class_1465c8350_vtbl *)((void *)&g_1465c8350));
     this->f0x18_64 = (uint64_t)&g_146477e28;
     this->f0x40_64 = 7;
     ((struct class_14647da00 *)((struct class_14647da00 *)this))->ctor_2(); return;

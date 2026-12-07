@@ -73,7 +73,7 @@ int8_t sub_1416ce740(struct s_1416ce740_0 *a1)
         v1 = sub_1416ce890(a1);
         if ((uint8_t)v1 != 0) {
             v2 = sub_1416ce810(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));
-            sub_1416ce830(a1->f0x12c_32, (uint32_t)v2,   &v1);
+            ((uint64_t (*)(FD_ANYARGS))sub_1416ce830)(a1->f0x12c_32, (uint32_t)v2,   &v1);
         }
         if (a1->f0x141_8 == 0 && a1->f0x142_8 == 0 && a1->f0x143_8 == 0) {
             a1->f0x144_8 = 0;

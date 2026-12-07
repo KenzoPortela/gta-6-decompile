@@ -88,7 +88,7 @@ void sub_14168bd30(struct s_14168bd30_0 *a1, struct s_14168bd30_1 *a2)
                                     v13->vt = (void *)&g_146315c80;
                                 }
                                 sub_14168c1c0(v10, local_d8, 128, (uint16_t)v7, (uint16_t)v9);
-                                sub_144f66800(2, local_d8,   &v14);
+                                ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(2, local_d8,   &v14);
                                 v15 = *(ptr_u *)&local_108[24];
                                 goto continue_b12;
                             }
@@ -125,7 +125,7 @@ void sub_14168bd30(struct s_14168bd30_0 *a1, struct s_14168bd30_1 *a2)
                             }
                         }
                         sub_144fcb2d0(local_d8, 128, "minimap_%s_%s", local_108, *(uint64_u *)(a1->f0x20_64 + 8));
-                        sub_144f66800(2, local_d8,   &v14);
+                        ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(2, local_d8,   &v14);
                     continue_b12:
                         VCALL(v15, 1)(v15, v14);
                         v16 = v9 + 1;
@@ -175,7 +175,7 @@ void sub_14168bd30(struct s_14168bd30_0 *a1, struct s_14168bd30_1 *a2)
         }
     }
     sub_140788ba0(v18);
-    sub_144d9c130(v18, 240);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 240);
     v23 = *(uint16_u *)&local_108[10];
     if (v23 != 0) {
         sub_14168c440(*(uint64_u *)local_108, v23);

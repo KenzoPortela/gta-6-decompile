@@ -768,7 +768,7 @@ void sub_1416d3180(struct s_1416d3180_0 *a1)
             v12 = 0;
         }
         if ((uint32_t)v12 == a1->f0x18_32) {
-            sub_1457b7230((void *)a1 + 24, ((uint32_t)v12 > 1 ? (uint32_t)v12 >> 1 : 1) + (uint32_t)v12, __noarg);
+            ((void (*)(FD_ANYARGS))sub_1457b7230)((void *)a1 + 24, ((uint32_t)v12 > 1 ? (uint32_t)v12 >> 1 : 1) + (uint32_t)v12, __noarg);
             v12 = a1->f0x1c_32;
         }
         v13 = (void *)a1->f0x20_64;

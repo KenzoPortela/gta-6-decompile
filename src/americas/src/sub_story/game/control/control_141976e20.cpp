@@ -24,7 +24,7 @@ int8_t class_1463b4f30::vf47()
     uint8_t local_19[1];
 
     v1 = (struct s_141976e50_32 *)this->f0x2298_64;
-    if ((uint8_t)sub_14182ccd0(this, this->f0x2238_64, v1, local_19, local_1a) != 0) {
+    if ((uint8_t)sub_14182ccd0(((struct class_1463b5c60 *)(this)), this->f0x2238_64, ((struct s_1415a2750_1 *)(v1)), local_19, ((uint64_t)(local_1a))) != 0) {
         v2 = 1;
         v3 = (uint8_t)this->sub_141fed270() & v2;
         return v3;

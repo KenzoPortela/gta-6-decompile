@@ -44,12 +44,12 @@ int32_t sub_1417cac30(struct s_1417cac30_0 *a1, float a2)
         return 0;
     }
     v2 = *(uint32_u *)&g_14abbef40;
-    v3 = (void *)a1 + 7328;
+    v3 = ((char *)((void *)a1)) + 7328;
     v4 = f32_to_i64_trunc(a2 * 1000.0f);
     v5 = a1->f0x1da4_32 + v1;
     v6 = 0;
     do {
-        if (*(uint32_u *)(v3 + ((int64_t)(int32_t)((uint32_t)v5 - (((int32_t)v5 > -1 ? (uint32_t)v5 : (uint32_t)(v5 + 7)) & 0xfffffff8)) << 5) + 16) + v4 < v2) {
+        if (*(uint32_u *)(((char *)(v3)) + ((int64_t)(int32_t)((uint32_t)v5 - (((int32_t)v5 > -1 ? (uint32_t)v5 : (uint32_t)(v5 + 7)) & 0xfffffff8)) << 5) + 16) + v4 < v2) {
             return v6;
         }
         v7 = v6 + 1;

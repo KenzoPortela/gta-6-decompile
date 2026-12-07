@@ -10,7 +10,7 @@ uint64_t class_146704030::vf66()
     void *v2;
     uint64_t local_10;
 
-    v1 = sub_145100c00(this->f0x48_64, &local_10);
+    v1 = sub_145100c00(((struct class_1463cda20 *)(this->f0x48_64)), &local_10);
     v2 = (void *)local_10;
     if (v2 == NULL) {
         return v1;

@@ -52,7 +52,7 @@ int8_t sub_141b6f800(void *a1, void *a2, float a3, uint64_t a4, uint8_t a5, uint
         a4 = (uint32_t)a4;
         if (*(uint32_u *)&g_148ef7c00 == -1) {
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-                sub_1455db994(  &v1,   &v2);
+                ((void (*)(FD_ANYARGS))sub_1455db994)(  &v1,   &v2);
             } else {
                 v2 = __clobbered_xmm0;
                 v1 = __clobbered_ymm0h;

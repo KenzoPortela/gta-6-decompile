@@ -50,7 +50,7 @@ void sub_1417fb9e0(struct class_1466cbc60 *a1)
         v6 = (uint8_t)sub_1400be6b0(v4, 0xe2d112fd);
     } else {
         v7 = sub_140380580(v4, 0xaf3804e1);
-        v6 = (sub_140380580(v4, 0xc6cbe046) | v7) != 0;
+        v6 = (((uint64_t)(sub_140380580(v4, 0xc6cbe046))) | v7) != 0;
     }
     v8 = a1->f0x2a0_32;
     if (v8 == 0) {

@@ -16,13 +16,13 @@ uint64_t class_1466d7820::vf135(uint128_t a2)
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    v1 = *(ptr_u *)(sub_144dd79f0(v1->f0x9c_32) + 5040);
+    v1 = ((struct s_140001440_32 *)(*(ptr_u *)(sub_144dd79f0(v1->f0x9c_32) + 5040)));
     if (v1 != NULL) {
-        v2 = *(uint32_u *)((void *)v1 + 20);
+        v2 = *(uint32_u *)(((char *)((void *)v1)) + 20);
         if (v2 >= 1) {
-            *(uint32_u *)((void *)v1 + ((int64_t)v2 << 6) - 20) = a2;
+            *(uint32_u *)(((char *)((void *)v1)) + ((int64_t)v2 << 6) - 20) = a2;
         }
-        *(uint32_u *)((void *)v1 + 8236) = a2;
+        *(uint32_u *)(((char *)((void *)v1)) + 8236) = a2;
     }
     return (uint64_t)v1;
 }

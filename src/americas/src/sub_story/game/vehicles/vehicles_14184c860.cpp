@@ -15,7 +15,7 @@ void class_146726e10::vf2(struct s_140014c20_0 *a2)
     if (v1 != NULL) {
         sub_14184c8a0(v1);
     }
-    sub_144ea36a0(this); return;
+    sub_144ea36a0(((struct class_146675d60 *)(this))); return;
 }
 
 void sub_14184c8a0(struct s_14184c8a0_0 *a1)

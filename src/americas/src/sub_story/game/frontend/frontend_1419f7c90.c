@@ -26,7 +26,7 @@ void *sub_1419f7c90(struct s_1419f7c90_0 *a1, uint32_t a2, uint32_t a3, uint8_t 
     if (a1 == NULL) {
         return NULL;
     }
-    v1 = (uint32_t)sub_140048a50(a1->f0x0_64, a1->f0x8_64);
+    v1 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_140048a50)(a1->f0x0_64, a1->f0x8_64);
     v2 = *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4176);
     v3 = v2 != 0 ? v2 : 0x40000;
     v4 = v3 + v1;
@@ -37,7 +37,7 @@ void *sub_1419f7c90(struct s_1419f7c90_0 *a1, uint32_t a2, uint32_t a3, uint8_t 
         sub_1451d2260(a1, v7, (uint32_t)v1);
         *(uint8_t *)((void *)v6 + v4) = 0;
         local_4c = 0;
-        if ((uint8_t)sub_1454ea1a0(v6, v7, a2, a3, &local_4c)   != 0) {
+        if ((uint8_t)((uint64_t)(sub_1454ea1a0(v6, v7, a2, a3, &local_4c)).reg[0])   != 0) {
             v8 = *(ptr_u *)&g_14abcd240;
             local_48 = (uint64_t)v6 + local_4c;
             v9 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4696);

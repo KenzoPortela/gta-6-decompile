@@ -20,9 +20,9 @@ uint64_t class_14650f040::vf5(struct s_14004dc20_0 *a2, void *a3)
         if (v2 == NULL) {
             v1 = v2;
         } else {
-            local_58 = *(uint128_t *)(v1 + 112);
+            local_58 = *(uint128_t *)(((char *)(v1)) + 112);
             sub_144dc3790(&local_58, &local_38);
-            local_68 = *(uint128_t *)(v2 + 112);
+            local_68 = *(uint128_t *)(((char *)(v2)) + 112);
             sub_144dc3790(&local_68, &local_48);
             v3 = v_fsub32x4(local_38, local_48);
             v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);

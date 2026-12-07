@@ -14,11 +14,11 @@ void sub_141ad0990(struct class_1463f0340 *a1, struct s_141ad0990_1 *a2)
     if (*(uint8_t *)&g_1485687c1 != 0) {
         return;
     }
-    if ((uint8_t)sub_141ad0a00(a1, a2->f0x10_64, a2->f0x18_64) == 0) {
+    if ((uint8_t)sub_141ad0a00(((struct s_1400c0340_33 *)(a1)), ((struct s_14179d4f0_32 *)(a2->f0x10_64)), ((struct s_141ad0a00_2 *)(a2->f0x18_64))) == 0) {
         return;
     }
     if ((a2->f0x38_8 & 1) != 0) {
-        v1 = *(ptr_u *)(a2->f0x10_64 + 16);
+        v1 = ((struct s_14179d4f0_33 *)(*(ptr_u *)(a2->f0x10_64 + 16)));
         v2 = v1->f0x348_32;
         if (((uint8_t)v2 & 0x10) != 0) {
             return;

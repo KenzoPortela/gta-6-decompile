@@ -20,8 +20,8 @@ void class_14632d9d0::vf1(void *a2)
         v3 = (uint32_t)v1 << 4;
         v4 = 0;
         for (;;) {
-            local_48 = *(uint128_u *)(v2 + v4);
-            sub_141736aa0(&local_48, 2, a2);
+            local_48 = *(uint128_u *)(((char *)(v2)) + v4);
+            sub_141736aa0(((struct s_140007210_32 *)(&local_48)), 2, a2);
             v4 = v4 + 16;
             if (v3 == v4) break;
         }
@@ -32,8 +32,8 @@ void class_14632d9d0::vf1(void *a2)
         v7 = (uint32_t)v5 << 4;
         v8 = 0;
         for (;;) {
-            local_58 = *(uint128_u *)(v6 + v8);
-            sub_141736aa0(&local_58, 1, a2);
+            local_58 = *(uint128_u *)(((char *)(v6)) + v8);
+            sub_141736aa0(((struct s_140007210_32 *)(&local_58)), 1, a2);
             v8 = v8 + 16;
             if (v7 == v8) break;
         }
@@ -44,8 +44,8 @@ void class_14632d9d0::vf1(void *a2)
         v11 = (uint32_t)v9 << 4;
         v12 = 0;
         do {
-            local_68 = *(uint128_u *)(v10 + v12);
-            sub_141736aa0(&local_68, 0, a2);
+            local_68 = *(uint128_u *)(((char *)(v10)) + v12);
+            sub_141736aa0(((struct s_140007210_32 *)(&local_68)), 0, a2);
             v12 = v12 + 16;
         } while (v11 != v12);
     }

@@ -20,7 +20,7 @@ struct class_1466e57b0 *class_1466e57b0::ctor()
     self->f0x10_32 = 0;
     self->f0x18_64 = 0;
     self->f0x20_32 = 0;
-    self->vt = (void *)&g_1466e57b0;
+    self->vt = ((struct class_1466e57b0_vtbl *)((void *)&g_1466e57b0));
     self->f0x28_64 = 0;
     self->f0x31_64 = 0;
     self->f0x3c_32 = 0xffffffff;
@@ -34,7 +34,7 @@ struct class_1466e57b0 *class_1466e57b0::ctor()
         do {
             v6 = (void *)(v1 + v5);
             if (v6 == NULL) goto continue_b11;
-            v7 = *(ptr_u *)(v3 + v5);
+            v7 = ((struct s_1400016d0_33 *)(*(ptr_u *)(((char *)(v3)) + v5)));
             *(ptr_u *)v6 = v7;
             if (v7 != NULL) {
                 sub_1450caf90(v7, v6);
@@ -43,18 +43,18 @@ struct class_1466e57b0 *class_1466e57b0::ctor()
             v5 = v5 + 8;
         } while (v4 != v5);
         do {
-            v8 = *(ptr_u *)v3;
+            v8 = ((struct s_1400016d0_33 *)(*(ptr_u *)v3));
             if (v8 != NULL) {
                 sub_1450cb0e0(v8, v3);
             }
             *(uint64_u *)v3 = 0;
-            v3 = v3 + 8;
+            v3 = ((char *)(v3)) + 8;
             v4 = v4 - 8;
         } while (v4 != 0);
         v3 = (void *)self->f0x48_64;
     }
     if (v3 != NULL) {
-        sub_144d9c130(v3);
+        sub_144d9c130(((uint64_t)(v3)));
     }
     self->f0x48_64 = v1;
     self->f0x40_32 = 40;
@@ -64,7 +64,7 @@ struct class_1466e57b0 *class_1466e57b0::ctor()
     v9 = (void *)sub_144d9c140(16, 80);
     v10 = self->f0x54_32;
     if (v10 != 0) {
-        memcpy(v9, self->f0x58_64, (uint64_t)v10 << 4);
+        memcpy(v9, ((void *)(self->f0x58_64)), (uint64_t)v10 << 4);
     }
     v11 = self->f0x58_64;
     if (v11 != 0) {

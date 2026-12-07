@@ -67,7 +67,7 @@ uint64_t sub_141a11ca0(struct class_14653b170 *a1, uint8_t a2)
                         return v8;
                     }
                     v20 = f32_to_i32_trunc((float)(int32_t)(v14 - v15) * 3.0517578e-5f * (float)(int32_t)((uint32_t)v16 & 0x7fff)) + v15;
-                    sub_140004b40(&g_1492dce20, (uint8_t)v16);
+                    ((void * (*)(FD_ANYARGS))sub_140004b40)(&g_1492dce20, (uint8_t)v16);
                     *(uint32_u *)(g_1492dc6bc + v19) = v20 + *(uint32_u *)&g_14abbef40;
                 }
             } else {

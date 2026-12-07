@@ -116,7 +116,7 @@ void sub_1419a7950(void)
             do {
                 v20 = v19 + 1;
                 sub_145373ee0(local_e8, "minmaxheight/Tile_%d_%d", v20, v17);
-                sub_144fc2180(0, local_e8,   &v21);
+                ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_e8,   &v21);
                 v22 = *(uint32_u *)(*(uint64_u *)&g_148002818 + ((uint64_t)((uint32_t)v21 % *(uint32_u *)&g_148002820) << 2));
                 if (v22 == -1) {
                     v23 = 0x3fffff;

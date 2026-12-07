@@ -162,7 +162,7 @@ void sub_141a68680(void *a1, struct s_141a68680_1 *a2, struct s_141a68680_2 *a3)
         *(uint128_u *)v11 = 0;
         *(uint64_u *)(v10 + 23) = 0;
         v12 = a3->f0x9c_32;
-        v13 = (struct s_141a68680_34 *)sub_144edc640(v12, (uint8_t)v9);
+        v13 = (struct s_141a68680_34 *)((void * (*)(FD_ANYARGS))sub_144edc640)(v12, (uint8_t)v9);
         v14 = (struct s_141a68680_35 *)sub_144eb34d0(v12);
         *(ptr_u *)v11 = a3;
         v15 = a3->f0x30_8;

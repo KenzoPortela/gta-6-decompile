@@ -17,7 +17,7 @@ int32_t class_146405970::vf21()
     void *v4;
     bool v5;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     if (this->f0x3a0_8 != 1) {
         v1 = 0;
         sub_144ecf9b0();
@@ -30,13 +30,13 @@ int32_t class_146405970::vf21()
         sub_144ecf9b0();
         return v1;
     }
-    v4 = (void *)v3 + 944;
+    v4 = ((char *)((void *)v3)) + 944;
     v5 = v3->f0x7e0_32 == 1;
     v1 = (rsi & 0xffffffffffffff00) | (uint8_t)v5;
     if (!v5) {
         this->f0x3a0_8 = 0;
     }
-    if ((uint8_t)sub_1403e6660(v4) == 0) {
+    if ((uint8_t)sub_1403e6660(((struct s_1403e6660_0 *)(v4))) == 0) {
         sub_144ecf9b0();
         return v1;
     }
@@ -50,7 +50,7 @@ void sub_141935fc0(uint32_t a1)
 {
     uint64_t v1;
 
-    v1 = sub_144e371c0(a1);
+    v1 = ((uint64_t)(sub_144e371c0(a1)));
     if ((*(uint8_t *)(v1 + 99) & 2) == 0) {
         *(uint8_t *)(v1 + 98) = 1;
     }

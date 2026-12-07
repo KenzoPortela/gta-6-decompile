@@ -21,12 +21,12 @@ int32_t class_1465ca700::vf5(uint64_t a2, struct s_140210fd0_1 *a3)
     if (this->f0x18_32 == 0) {
         this->f0x18_32 = *(uint32_u *)&g_14abbef40;
     }
-    v1 = (struct s_14190a0b0_32 *)sub_144ecff10(a3->f0x8_64);
+    v1 = (struct s_14190a0b0_32 *)sub_144ecff10(((struct s_140051d40_34 *)(a3->f0x8_64)));
     v2 = (rbx & 0xffffffffffffff00) | 1;
     if (v1 == NULL) {
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    v3 = sub_14074f4f0(v1->f0x9c_32);
+    v3 = ((uint64_t)(sub_14074f4f0(v1->f0x9c_32)));
     if (v3 != 0) {
         v4 = (struct s_14190a0b0_33 *)this->f0x8_64;
         local_11 = 0;

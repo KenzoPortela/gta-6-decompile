@@ -107,7 +107,7 @@ L_b16:
             v19 = *(uint32_u *)&g_148012a2c;
             v20 = *(uint32_u *)&g_148012a38 + v17;
             *(uint32_u *)&g_148012a38 = v20;
-            sub_14526a080(v19, insert128(a3, as_u32((float)v20 / (float)(int64_t)(uint64_t)v16), 0, 32),   &v21);
+            ((uint64_t (*)(FD_ANYARGS))sub_14526a080)(v19, insert128(a3, as_u32((float)v20 / (float)(int64_t)(uint64_t)v16), 0, 32),   &v21);
             v22 = *(float_u *)&g_148012a20;
             v12 = *(uint8_t *)&g_1498c16ca;
             v18 = f32_fma(as_f32((uint32_t)v21), v18 - v22, v22);
@@ -125,7 +125,7 @@ L_b16:
     v24 = sub_14073c0d0();
     v25 = sub_143ddc350(v24);
     v26 = ~(uint8_t)sub_143ddc4f0(v24);
-    sub_143238de0(  &v27);
+    ((uint64_t (*)(FD_ANYARGS))sub_143238de0)(  &v27);
     v28 = *(float_u *)&g_1498c16cc;
     *(uint8_t *)&g_1498c16d5 = ((as_f32((uint32_t)v27) > 0.0f) | v26) & (v28 > 0.0f);
     *(uint8_t *)&g_1498c16e1 = 1;

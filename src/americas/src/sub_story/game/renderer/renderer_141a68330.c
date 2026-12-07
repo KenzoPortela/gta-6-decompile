@@ -53,7 +53,7 @@ void sub_141a683d0(uint32_t a1, struct s_1401bd1f0_0 *a2)
     v3 = *(uint64_u *)&g_147bc80d0;
     v4 = (uint32_t)(uint8_t)v2 & 0x7f;
     v5 = v2 < 0;
-    sub_141a66930(a2, v5 ? (uint64_t)&g_147bc80d0 : (v3 != 0 ? v3 : (uint64_t)&g_14678d1bb), v5 ? v4 : (uint32_t)*(uint16_u *)&g_147bc80d8, v4);
+    ((uint64_t (*)(FD_ANYARGS))sub_141a66930)(a2, v5 ? (uint64_t)&g_147bc80d0 : (v3 != 0 ? v3 : (uint64_t)&g_14678d1bb), v5 ? v4 : (uint32_t)*(uint16_u *)&g_147bc80d8, v4);
     return;
 }
 

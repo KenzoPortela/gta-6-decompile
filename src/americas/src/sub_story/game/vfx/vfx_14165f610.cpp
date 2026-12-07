@@ -13,16 +13,16 @@ uint64_t class_1466838d0::vf7()
 {
     void *v1;
 
-    v1 = (void *)this + 2432;
-    sub_1452522e0(sub_144da31b0((void *)this + 2320), 0x7585d45d);
+    v1 = ((char *)((void *)this)) + 2432;
+    sub_1452522e0(((struct s_140318010_0 *)(sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 2320))))), 0x7585d45d);
     sub_1408925f0(v1);
-    sub_1452522e0(sub_144da31b0((void *)this + 2328), 0x7585d45d);
-    sub_1408925f0((void *)this + 2440);
-    sub_1452522e0(sub_144da31b0((void *)this + 2336), 0x7585d45d);
-    sub_1408925f0((void *)this + 2448);
-    sub_1452522e0(sub_144da31b0((void *)this + 2344), 0x7585d45d);
-    sub_1408925f0((void *)this + 2456);
-    return ((struct class_146683980 *)((struct class_146683980 *)this))->vf7();
+    sub_1452522e0(((struct s_140318010_0 *)(sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 2328))))), 0x7585d45d);
+    sub_1408925f0(((char *)((void *)this)) + 2440);
+    sub_1452522e0(((struct s_140318010_0 *)(sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 2336))))), 0x7585d45d);
+    sub_1408925f0(((char *)((void *)this)) + 2448);
+    sub_1452522e0(((struct s_140318010_0 *)(sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 2344))))), 0x7585d45d);
+    sub_1408925f0(((char *)((void *)this)) + 2456);
+    return ((uint64_t)(((struct class_146683980 *)((struct class_146683980 *)this))->vf7()));
 }
 
 struct class_1461d7230 *class_146683980::vf7()

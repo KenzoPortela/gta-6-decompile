@@ -73,7 +73,7 @@ void sub_141944a70(void)
             switch ((uint64_t)v9) {
             case 0: case 5: case 6:
                 sub_142dd4b10(v8);
-                sub_144d9c130(v8, 96);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 96);
                 v11 = *(uint32_u *)&g_14ab76bc4 - 1;
                 if (v11 != v2) {
                     v12 = *(ptr_u *)&g_14ab76bc8;

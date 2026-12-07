@@ -17,5 +17,5 @@ uint64_t sub_141b8d000(void *a1, uint32_t a2, uint32_t a3)
     } else if (a3 == 0 && v2->f0xc_32 == 1) {
         return   (uint64_t)v2;
     }
-    return sub_1407e5920(a1 + (uint64_t)a3 * 12 + 24, v1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1407e5920)(a1 + (uint64_t)a3 * 12 + 24, v1);
 }

@@ -11,13 +11,13 @@
 struct class_14669a4c0 *class_14669a4c0::ctor_2(struct class_146696f80 *a2, struct s_140034e90_1 *a3)
 {
     ((struct class_14669a2a0 *)((struct class_14669a2a0 *)this))->ctor_2(a2, a3);
-    this->vt = (void *)&g_14669a4c0;
+    this->vt = ((struct class_14669a4c0_vtbl *)((void *)&g_14669a4c0));
     return this;
 }
 
 struct class_14669a2a0 *class_14669a2a0::ctor_2(struct class_146696f80 *a2, struct s_140034e90_1 *a3)
 {
     ((struct class_14669a080 *)((struct class_14669a080 *)this))->ctor_2(a2, a3);
-    this->vt = (void *)&g_14669a2a0;
+    this->vt = ((struct class_14669a2a0_vtbl *)((void *)&g_14669a2a0));
     return this;
 }

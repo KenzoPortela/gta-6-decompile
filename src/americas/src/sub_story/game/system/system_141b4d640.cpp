@@ -24,5 +24,5 @@ uint64_t class_1465f8e30::vf17(uint32_t a2)
         this->f0xf7_8 = this->f0xf7_8 | 0x80;
         return this->vt->vf22(this);
     }
-    return sub_144de2770(this, a2, __noarg, __noarg);
+    return sub_144de2770(((struct class_1465f7e20 *)(this)), a2, __noarg, __noarg);
 }

@@ -14,15 +14,15 @@ struct class_146675ab0 *class_146679d70::vf1()
 
     v1 = (struct class_146675ab0 *)sub_144f97130(56);
     ((struct class_146675ab0 *)(v1))->ctor(this->f0x8_32);
-    sub_141a8b040(v1, (void *)this + 16);
+    sub_141a8b040(v1, ((struct s_1400095e0_32 *)(((char *)((void *)this)) + 16)));
     return v1;
 }
 
 struct class_146675ab0 *class_146675ab0::ctor(uint32_t a2)
 {
     ((struct class_146204a50 *)((struct class_146204a50 *)this))->ctor_2(1, a2, 0);
-    this->vt = (void *)&g_146675ab0;
-    *(uint128_u *)((void *)this + 40) = 0;
+    this->vt = ((struct class_146675ab0_vtbl *)((void *)&g_146675ab0));
+    *(uint128_u *)(((char *)((void *)this)) + 40) = 0;
     return this;
 }
 
@@ -56,7 +56,7 @@ void sub_141a8b040(struct class_146675ab0 *a1, struct s_141a8b040_1 *a2)
         }
         a1->f0x28_32 = v1;
     }
-    memcpy(a1->f0x30_64, v2, v3);
+    memcpy(((void *)(a1->f0x30_64)), v2, v3);
     a1->f0x2c_32 = v1;
     return;
 }

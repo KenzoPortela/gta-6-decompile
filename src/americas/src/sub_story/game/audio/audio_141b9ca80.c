@@ -399,7 +399,7 @@ break_b12:
                 v113 = v71 * 208 + (uint64_t)v67 + v72 * 12;
                 *(uint32_u *)(v113 + 23) = v112;
                 *(uint32_u *)(v113 + 20) = v111;
-                sub_142a19420(v64, a2, (uint8_t)v112);
+                ((void (*)(FD_ANYARGS))sub_142a19420)(v64, a2, (uint8_t)v112);
                 *(v256_u *)local_88 = *(v256_u *)v66;
                 sub_142a19690(v64, a2, v65, local_88);
                 v114 = v65->f0x5_8;

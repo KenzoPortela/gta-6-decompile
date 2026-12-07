@@ -61,7 +61,7 @@ int32_t class_1465210e0::vf12(struct s_140025f40_2 *a2, struct s_140123730_33 *a
         v24 = *(uint64_u *)&local_164[36];
         v25 = local_168;
         do {
-            self->sub_14528d540(&local_118, v24, (uint32_t)v22);
+            self->sub_14528d540(((struct s_1425e3500_1 *)(&local_118)), v24, (uint32_t)v22);
             v26 = local_118;
             if ((~v26 & 0x3fffff) == 0) goto continue_b7;
             sub_144d9edb0(*(uint32_u *)&g_14ab42e90, local_164, v26);
@@ -75,14 +75,14 @@ int32_t class_1465210e0::vf12(struct s_140025f40_2 *a2, struct s_140123730_33 *a
                 v31 = (void *)sub_144d9c140(16, v30 + 64);
                 *(uint64_u *)&local_164[20] = v27;
                 memcpy(v31, v29, v30);
-                v32 = v31 + v30;
+                v32 = ((char *)(v31)) + v30;
                 v33 = concat256_128(__clobbered_ymm6h, v19);
                 v34 = v_eq32x8(v33, v33);
-                *(ptr_u *)&local_164[4] = v32 + 16;
-                v35 = v32 + 28;
+                *(ptr_u *)&local_164[4] = ((char *)(v32)) + 16;
+                v35 = ((char *)(v32)) + 28;
                 v36 = *(uint64_u *)&local_164[4];
                 *(ptr_u *)&local_164[12] = v35;
-                v37 = v32 + 60;
+                v37 = ((char *)(v32)) + 60;
                 v38 = concat256_128(v_truncsats32to16x8(v_eq64x4(concat256_128(v_shuffle64x2((uint128_t)((uint64_t)v32 + 24), (uint128_t)(uint64_t)v35, 0, 2), v_shuffle64x2(v36, (uint128_t)((uint64_t)v32 + 20), 0, 2)), v256(0, 0, 0, 0))), v_truncsats32to16x8(v_eq64x4(concat256_128(v_shuffle64x2((uint128_t)((uint64_t)v32 + 8), (uint128_t)((uint64_t)v32 + 12), 0, 2), v_shuffle64x2((uint128_t)(uint64_t)v32, (uint128_t)((uint64_t)v32 + 4), 0, 2)), v256(0, 0, 0, 0))));
                 v39 = xor256(v_shuffle64x4(v38, v38, 0, 2, 1, 3), v34);
                 v40 = ((uint128_t)v_truncsats32to16x4(extract128_256(v39, 128)) << 64) | v_truncsats32to16x4(trunc128_256(v39));
@@ -95,9 +95,9 @@ int32_t class_1465210e0::vf12(struct s_140025f40_2 *a2, struct s_140123730_33 *a
                 v46 = v_shl32x8(v_zext16to32x8(v_shuffle32x4(v45, v45, 0, 2, 1, 3)), 31);
                 __unknown("unlifted vpmaskmovd mem=rw",   v37,   trunc128_256(v46),   trunc128_256(v42),   extract128_256(v46, 128),   extract128_256(v42, 128));
                 if (v29 != NULL) {
-                    sub_144d9c130(v29);
+                    sub_144d9c130(((uint64_t)(v29)));
                 }
-                self = *(ptr_u *)&local_164[28];
+                self = ((struct class_1465210e0 *)(*(ptr_u *)&local_164[28]));
                 a3->f0xa_16 = (uint32_t)*(uint64_u *)&local_164[20] + 16;
                 a3->f0x0_64 = (uint64_t)v31;
                 v47 = a3->f0x8_16;
@@ -108,7 +108,7 @@ int32_t class_1465210e0::vf12(struct s_140025f40_2 *a2, struct s_140123730_33 *a
                 v47 = v27;
             }
             a3->f0x8_16 = v47 + 1;
-            *(uint32_u *)(v29 + ((uint64_t)(uint16_t)v47 << 2)) = v28;
+            *(uint32_u *)(((char *)(v29)) + ((uint64_t)(uint16_t)v47 << 2)) = v28;
         continue_b7:
             v24 = v24 + 1;
             v25 = v25 - 1;

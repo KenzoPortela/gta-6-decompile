@@ -25,14 +25,14 @@ void *sub_14184ce30(uint64_t a1)
     uint64_t local_20;
     uint64_t local_18;
 
-    v1 = *(ptr_u *)&g_1498cb7d8;
+    v1 = ((struct s_1407cd470_1 *)(*(ptr_u *)&g_1498cb7d8));
     local_20 = a1;
     sub_1407cd470(&local_18, v1);
     v2 = (void *)local_18;
     if (v2 == NULL) {
         ((struct class_146550380 *)((struct class_146550380 *)8))->ctor_2(&local_20, 1);
     } else {
-        v3 = sub_145171ec0(v2);
+        v3 = sub_145171ec0(((uint64_t)(v2)));
         ((struct class_146550380 *)((struct class_146550380 *)((uint64_t)v2 + 8)))->ctor_2(&local_20, 1);
         sub_145171ef0((uint32_t)v3);
     }

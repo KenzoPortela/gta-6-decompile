@@ -27,10 +27,10 @@ struct s_1418fb300_16 *class_1465c7620::vf6()
         v3 = (uint8_t)sub_141293d70(v2->f0x9c_32);
         this->f0x30_8 = v3;
         if (v3 == 0) {
-            sub_140829890(*(uint64_u *)(*(uint64_u *)&g_149feefc8 + 184), v2->f0x9c_32, this, *(uint32_u *)&g_149a9e8c0);
+            sub_140829890(((void *)(*(uint64_u *)(*(uint64_u *)&g_149feefc8 + 184))), v2->f0x9c_32, ((struct class_14647da00 *)(this)), *(uint32_u *)&g_149a9e8c0);
             sub_1418fb380(this);
         }
-        return sub_145054ec0((void *)this + 96);
+        return ((struct s_1418fb300_16 *)(sub_145054ec0(((struct s_14019ab30_1 *)(((char *)((void *)this)) + 96)))));
     }
     return v1;
 }

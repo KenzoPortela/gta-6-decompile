@@ -27,7 +27,7 @@ uint64_t sub_1418d6e70(void *a1, struct s_1418d6e70_1 *a2)
         v3 = (v1->f0x150_8 & 0xfb) | (*(uint8_t *)a1 << 2);
         v1->f0x150_8 = v3;
         *(uint64_u *)&local_3b78[15184] = 0;
-        v4 = (struct s_144f62a80_2 *)sub_14037bcb0(*(uint64_u *)(*(uint64_u *)(v1->f0x28_64 + 56) + 152), v3);
+        v4 = (struct s_144f62a80_2 *)((uint64_t (*)(FD_ANYARGS))sub_14037bcb0)(*(uint64_u *)(*(uint64_u *)(v1->f0x28_64 + 56) + 152), v3);
         v5 = *(ptr_u *)(*(uint64_u *)(v1->f0x28_64 + 56) + 152);
         sub_144f626a0(local_3b78, *(uint64_u *)(v5 + ((uint64_t)*(uint8_t *)(v5 + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 32, v4, 0);
         v2 = sub_1418d6f40(v1, &local_3b88, local_3b78);

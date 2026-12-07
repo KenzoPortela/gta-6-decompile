@@ -31,13 +31,13 @@ void class_146706290::vf41(struct class_1463cd830 *a2, uint32_t a3)
     if (this->f0xa8_32 == 3) {
         return;
     }
-    sub_145227d00((void *)this + 80, &local_40);
-    sub_140cb5060(&local_48, a2, local_40);
-    v1 = sub_141746cf0(this->f0xa0_64, a2);
+    sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_40);
+    sub_140cb5060(&local_48, a2, ((void *)(local_40)));
+    v1 = sub_141746cf0(((struct s_140067d10_33 *)(this->f0xa0_64)), a2);
     v2 = sub_140cb50b0(a2);
     v3 = (uint8_t)v1 ^ 1;
     if ((uint8_t)v2 != 0 || (uint8_t)v1 != 1) {
-        this->sub_141a60b20(a2, local_48);
+        this->sub_141a60b20(a2, ((struct s_140cb4cb0_32 *)(local_48)));
         if ((uint8_t)v1 == 0) {
             v4 = 1;
             this->f0xa8_32 = v4;
@@ -54,7 +54,7 @@ void class_146706290::vf41(struct class_1463cd830 *a2, uint32_t a3)
                 this->f0xa8_32 = v4;
                 return;
             }
-            this->sub_145bb98c0(a2, local_48);
+            this->sub_145bb98c0(a2, ((struct s_140cb4cb0_32 *)(local_48)));
             this->f0xa8_32 = 0;
             v7 = 0;
         } else {
@@ -68,9 +68,9 @@ void class_146706290::vf41(struct class_1463cd830 *a2, uint32_t a3)
         if (v8 == NULL) {
             return;
         }
-        if ((uint8_t)sub_141746d20(this->f0x8_64, this->f0x48_64, a2) != 0) {
-            v9 = sub_145100b40(this);
-            sub_145100b00(this,   &v10);
+        if ((uint8_t)sub_141746d20(((struct s_140057960_0 *)(this->f0x8_64)), ((struct class_1463cda20 *)(this->f0x48_64)), a2) != 0) {
+            v9 = sub_145100b40(((struct class_146707380 *)(this)));
+            ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v10);
             v11 = (as_f32((uint32_t)v9) - as_f32((uint32_t)v10)) * 1000.0f;
             v7 = this->f0xa8_32;
         } else {
@@ -108,7 +108,7 @@ int8_t sub_141746d20(struct s_141746d20_0 *a1, struct s_145100c20_0 *a2, struct 
     v1 = sub_144f609b0(a3->f0x80_64);
     if ((uint8_t)v1 == 0) {
         v2 = a3->f0x4b8_64;
-        sub_145100c20(a2, &local_28,   &v1);
+        ((uint64_t (*)(FD_ANYARGS))sub_145100c20)(a2, &local_28,   &v1);
         if (v2 != local_28) {
             return 0;
         }

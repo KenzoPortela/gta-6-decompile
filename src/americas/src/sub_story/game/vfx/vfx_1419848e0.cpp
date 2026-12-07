@@ -20,6 +20,6 @@ void sub_1419848e0(uint64_t a1, uint64_t a2, uint32_t a3, uint32_t a4, uint32_t 
     } else if (a3 >= 7) {
         return;
     }
-    sub_143163040(local_38, a2, a3, a4, a5);
+    sub_143163040(((struct class_1463cdd30 *)(local_38)), a2, a3, a4, a5);
     return;
 }

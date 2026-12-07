@@ -81,7 +81,7 @@ int8_t class_14650bcc0__vf5(uint64_t a1, struct s_141ac2740_1 *a2)
                 v17 = sub_1450e52e0(v5, 14);
                 if ((uint32_t)v17 == 0) {
                     v18 = 0;
-                } else if ((uint32_t)sub_144dc06c0((uint32_t)v17, 14)   > 4999) {
+                } else if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v17, 14)   > 4999) {
                     v18 = 0;
                 } else {
                     v19 = v4->f0x9c_32;
@@ -124,7 +124,7 @@ int8_t class_14650bcc0__vf5(uint64_t a1, struct s_141ac2740_1 *a2)
             L_b29:
                 v29 = sub_1450e52e0(v5, 103);
                 if ((uint32_t)v29 != 0) {
-                    v18 = (uint32_t)sub_144dc06c0((uint32_t)v29, 103)   > 6999 ? (uint32_t)v18 : 1;
+                    v18 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v29, 103)   > 6999 ? (uint32_t)v18 : 1;
                 }
                 v30 = (uint32_t)sub_1450e52e0(v5, 70) != 0 ? 1 : (uint32_t)v18;
                 if ((uint8_t)v30 != 0) {

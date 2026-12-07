@@ -126,7 +126,7 @@ int8_t sub_141745270(struct s_141745270_0 *a1)
                 sub_144ed0120(local_148, 1, v1);
                 v19 = v16->f0x48_16;
                 if (v19 == 0) {
-                    sub_14015e250(a1, 1);
+                    ((void (*)(FD_ANYARGS))sub_14015e250)(a1, 1);
                     sub_1417458e0(a1);
                     return 0;
                 }
@@ -260,7 +260,7 @@ int8_t sub_141745270(struct s_141745270_0 *a1)
                                     if (v52 != NULL) {
                                         v53 = v52 + v48 * v47->f0x8_32;
                                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v53, 1))(v53, 0xed54a967, v51)   != 0) {
-                                            sub_140d23b80(v53, local_3c8,   &v54);
+                                            ((void (*)(FD_ANYARGS))sub_140d23b80)(v53, local_3c8,   &v54);
                                             return 1;
                                         }
                                         sub_14015e250(local_4a8);

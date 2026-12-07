@@ -16,12 +16,12 @@ int32_t class_146301060::vf1(struct s_140003340_34 *a2)
     if ((uint8_t)sub_141ab99e0(a2->f0x10_32) == 0) {
         v1 = 0;
     } else {
-        v2 = (void *)this + 128;
-        sub_140004b40(v2);
+        v2 = ((char *)((void *)this)) + 128;
+        sub_140004b40(((struct s_140004b40_0 *)(v2)));
         v3 = this->f0x1b0_32;
         v1 = (rdi & 0xffffffffffffff00) | 2;
         if (v3 == 0) {
-            sub_144d9dab0(v2);
+            sub_144d9dab0(((struct s_140004b40_0 *)(v2)));
             return v1;
         }
         v4 = a2->f0x10_32;
@@ -31,22 +31,22 @@ int32_t class_146301060::vf1(struct s_140003340_34 *a2)
         v8 = v4 >> 7;
         for (;;) {
             v9 = v8 & v6;
-            v10 = v5 + (uint64_t)v9 * 1296;
+            v10 = ((char *)(v5)) + (uint64_t)v9 * 1296;
             v11 = *(uint128_t *)v10;
             v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
             if (v12 != 0) {
-                v13 = v10 + 16;
+                v13 = ((char *)(v10)) + 16;
                 v14 = (uint16_t)v12;
                 do {
                     v15 = ctz32(v14);
-                    if (*(uint32_u *)(v13 + v15 * 80) != v4) goto continue_141ab9978;
+                    if (*(uint32_u *)(((char *)(v13)) + v15 * 80) != v4) goto continue_141ab9978;
                     v16 = (v9 << 4) | v15;
                     if (v16 == -1) {
-                        sub_144d9dab0(v2);
+                        sub_144d9dab0(((struct s_140004b40_0 *)(v2)));
                         return v1;
                     }
-                    v1 = (rdi & 0xffffffffffffff00) | (uint8_t)(2 - (*(uint8_t *)(v5 + (uint64_t)(v16 >> 4) * 1296 + (v15 & 0xf) * 80 + 93) == 1));
-                    sub_144d9dab0(v2);
+                    v1 = (rdi & 0xffffffffffffff00) | (uint8_t)(2 - (*(uint8_t *)(((char *)(v5)) + (uint64_t)(v16 >> 4) * 1296 + (v15 & 0xf) * 80 + 93) == 1));
+                    sub_144d9dab0(((struct s_140004b40_0 *)(v2)));
                     return v1;
                 continue_141ab9978:
                     v17 = (v14 - 1) & v14;
@@ -56,7 +56,7 @@ int32_t class_146301060::vf1(struct s_140003340_34 *a2)
             if (movemask8x16(v_select8x16(v11, v_neg8x16(v11), v11) & v_ne8x16(v11, 0)) != 0) break;
             v8 = v9 + 1;
         }
-        sub_144d9dab0(v2);
+        sub_144d9dab0(((struct s_140004b40_0 *)(v2)));
     }
     return v1;
 }

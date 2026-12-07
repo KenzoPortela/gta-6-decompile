@@ -4,7 +4,7 @@
 
 struct class_146348810 *class_146348810::ctor()
 {
-    this->vt = (void *)&g_146348810;
+    this->vt = ((struct class_146348810_vtbl *)((void *)&g_146348810));
     this->f0x8_64 = 0;
     return this;
 }

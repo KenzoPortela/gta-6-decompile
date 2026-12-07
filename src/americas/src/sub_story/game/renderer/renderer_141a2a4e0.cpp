@@ -18,7 +18,7 @@ uint64_t class_14632dd50::vf2(struct s_141a2a4e0_1 *a2, uint64_t a3, uint64_t a4
     if (a2->f0x30_64 != v1) {
         a2->f0x30_64 = v1;
         v2 = this->f0x8_64;
-        local_38 = *(uint128_t *)((void *)a2 + 16);
+        local_38 = *(uint128_t *)(((char *)((void *)a2)) + 16);
         v3 = (struct s_1416703d0_0 *)sub_1455293a0(v2, &local_38);
         a2->f0x38_64 = (uint64_t)v3;
         a3 = (uint32_t)a3;
@@ -37,5 +37,5 @@ uint64_t class_14632dd50::vf2(struct s_141a2a4e0_1 *a2, uint64_t a3, uint64_t a4
     } else {
         sub_1416703d0(v3, v5, 1);
     }
-    return sub_141670470(a2->f0x0_64, a2->f0x38_64, v4 + this->f0x10_64);
+    return sub_141670470(((struct s_141670470_0 *)(a2->f0x0_64)), ((void *)(a2->f0x38_64)), ((void *)(v4 + this->f0x10_64)));
 }

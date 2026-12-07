@@ -142,7 +142,7 @@ void *sub_1419f4a10(void *a1, void *a2)
             v2->vt->vf1_deleting_dtor(v2, 1);
             v2 = NULL;
         }
-        sub_140048a50(v1->f0x0_64, v1->f0x8_64);
+        ((uint64_t (*)(FD_ANYARGS))sub_140048a50)(v1->f0x0_64, v1->f0x8_64);
         v23 = local_ec;
         if (v23 != 0) {
             v24 = v2->f0x24_32;

@@ -26,13 +26,13 @@ void sub_141a1f610(struct s_141a1f610_0 *a1, struct s_141a1f610_1 *a2)
     struct class_14655f2f0 *v3;
     uint8_t local_40[17];
 
-    sub_140817870(a1);
-    sub_140817870((void *)a1 + 56);
+    sub_140817870(((struct s_140813400_34 *)(a1)));
+    sub_140817870(((struct s_140813400_34 *)(((char *)((void *)a1)) + 56)));
     a1->f0x70_64 = 0;
     a1->f0x78_32 = 0;
     a1->f0x80_32 = 0;
     a1->f0xc8_32 = 8;
-    sub_140817ef0((void *)a1 + 136);
+    sub_140817ef0(((struct s_1400df830_33 *)(((char *)((void *)a1)) + 136)));
     v1 = sub_1416da220(a2->f0x14_32);
     v2 = a2->f0x0_32;
     if (v2 == 0 || a2->f0x8_8 != 1) {
@@ -40,17 +40,17 @@ void sub_141a1f610(struct s_141a1f610_0 *a1, struct s_141a1f610_1 *a2)
             ((struct class_14671ca00 *)((struct class_14671ca00 *)local_40))->ctor();
             *(uint8_t *)&local_40[16] = a2->f0x8_8;
             *(uint64_u *)&local_40[8] = a2->f0x0_64;
-            v3 = (struct class_14655f2f0 *)sub_143c40570(local_40, __noarg, __noarg, __noarg);
+            v3 = (struct class_14655f2f0 *)sub_143c40570(((struct s_1411ae720_33 *)(local_40)), __noarg, __noarg, __noarg);
             ((struct class_1461ba660 *)((struct class_1461ba660 *)&a1->f0x70_64))->vf9((uint32_t)v1);
-            sub_1459e0880((void *)a1 + 112, v3);
+            sub_1459e0880(((struct s_140817c70_0 *)(((char *)((void *)a1)) + 112)), v3);
         }
     } else {
         v4 = a2->f0x4_32;
         ((struct class_1461ba660 *)((struct class_1461ba660 *)&a1->f0x70_64))->vf9((uint32_t)v1);
         if (v4 != 0) {
-            sub_1430c6790((void *)a1 + 112, v2, v4);
+            sub_1430c6790(((struct s_140817c70_0 *)(((char *)((void *)a1)) + 112)), v2, v4);
         } else {
-            sub_141a1f700((void *)a1 + 112, v2);
+            sub_141a1f700(((struct s_140817c70_0 *)(((char *)((void *)a1)) + 112)), v2);
         }
     }
     a1->f0x10_32 = 0x3dcccccd;
@@ -74,7 +74,7 @@ void sub_141a1f700(struct s_141a1f700_0 *a1, uint32_t a2)
     if (a2 == 0) {
         v1 = NULL;
     } else {
-        v2 = *(ptr_u *)&g_14ab73ae8;
+        v2 = ((struct s_140019090_34 *)(*(ptr_u *)&g_14ab73ae8));
         v3 = v2->f0x20_32;
         if (v3 == 0) {
             v4 = 0xffffffff;
@@ -86,15 +86,15 @@ void sub_141a1f700(struct s_141a1f700_0 *a1, uint32_t a2)
             v8 = a2 >> 7;
             for (;;) {
                 v9 = v8 & v6;
-                v10 = v5 + (uint64_t)v9 * 272;
+                v10 = ((char *)(v5)) + (uint64_t)v9 * 272;
                 v11 = *(uint128_t *)v10;
                 v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
                 if (v12 != 0) {
-                    v13 = v10 + 16;
+                    v13 = ((char *)(v10)) + 16;
                     v14 = (uint16_t)v12;
                     do {
                         v15 = ctz32(v14);
-                        if (*(uint32_u *)(v13 + (v15 << 4)) == a2) {
+                        if (*(uint32_u *)(((char *)(v13)) + (v15 << 4)) == a2) {
                             v4 = v15 | (v9 << 4);
                             goto break_b12;
                         }
@@ -119,7 +119,7 @@ void sub_141a1f700(struct s_141a1f700_0 *a1, uint32_t a2)
         v20 = (uint64_t)((uint32_t)v18 << 5) * 3;
         v21 = 0;
         do {
-            v22 = *(ptr_u *)(v19 + v21 + 88);
+            v22 = ((struct s_141a1f700_34 *)(*(ptr_u *)(((char *)(v19)) + v21 + 88)));
             if (v22 == NULL) goto continue_b21;
             v23 = (struct s_141a1f700_33 *)v22->f0x18_64;
             v24 = atomic_add32((uint64_t)&v22->f0x10_32, 0xffffffff);
@@ -136,12 +136,12 @@ void sub_141a1f700(struct s_141a1f700_0 *a1, uint32_t a2)
         } while (v20 != v21);
     }
     if (v19 != NULL) {
-        sub_144d9c130(v19);
+        sub_144d9c130(((uint64_t)(v19)));
     }
     a1->f0x0_64 = 0;
     a1->f0x8_32 = 0;
     if (v1 != NULL) {
-        sub_14024c4a0(v1, sub_1430daa40, a1, 0, 0, 0);
+        sub_14024c4a0(v1, ((uint64_t)(sub_1430daa40)), ((uint64_t)(a1)), 0, 0, 0);
     }
     return;
 }

@@ -41,7 +41,7 @@ void sub_141b653c0(struct s_141b653c0_0 *a1, uint32_t a2, void *a3, uint64_t a4,
         v9 = (struct s_141b653c0_32 *)VCALL(v3, 37)(v3, v8);
         if (v9 == NULL) goto continue_b10;
         *(v256_u *)local_88 = *(v256_u *)v2;
-        sub_143625ec0(v9->f0x40_64, v5, (uint8_t)v6, local_88,   &v10);
+        ((void (*)(FD_ANYARGS))sub_143625ec0)(v9->f0x40_64, v5, (uint8_t)v6, local_88,   &v10);
         if (1.1920929e-7f >= as_f32((uint32_t)v10)) goto continue_b10;
         v11 = (struct s_141b653c0_33 *)local_90;
         v12 = v11->f0x1a4_32;

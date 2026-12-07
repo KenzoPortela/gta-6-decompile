@@ -17,7 +17,7 @@ void class_146488b80::vf4(struct s_14002dec0_36 *a2)
     void *v5;
     uint128_t v6;
 
-    v1 = (struct s_1417c7ba0_32 *)sub_144e6ea00(a2, 0);
+    v1 = (struct s_1417c7ba0_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
     if (v1 == NULL) {
         v2 = NULL;
     } else {
@@ -28,11 +28,11 @@ void class_146488b80::vf4(struct s_14002dec0_36 *a2)
             v2 = (struct s_1417c7ba0_34 *)v3->f0x6e70_64;
         }
     }
-    v4 = sub_144f96a30(a2->f0x80_64);
+    v4 = ((uint64_t)(sub_144f96a30(a2->f0x80_64)));
     if (v2 != NULL && v4 != 0) {
         v5 = (void *)(v4 + 16);
         v6 = *(uint128_u *)v5;
-        sub_1417c7c40(v2->f0x48_64);
+        sub_1417c7c40(((void *)(v2->f0x48_64)));
         *(uint128_u *)v5 = v6;
     }
     return;

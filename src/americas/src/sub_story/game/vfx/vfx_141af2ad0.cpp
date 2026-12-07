@@ -41,7 +41,7 @@ int32_t class_1466afaa0::vf27(int32_t a2, uint64_t a3)
                 return 0;
             }
             if ((uint32_t)a3 == 1) {
-                sub_1456ec4e0(this);
+                sub_1456ec4e0(((struct class_1463fa7c0 *)(this)));
                 return 0;
             }
             if (((uint32_t)a3 & 0xfffffffd) != 0) {
@@ -73,7 +73,7 @@ int32_t sub_141af2bc0(struct class_1466afaa0 *a1, struct s_141af2bc0_1 *a2)
 {
     uint32_t v1;
 
-    sub_144ecf9d0(a1);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(a1)));
     if (a1->f0x68_32 != 0) {
         if (a1->f0x20_64 != 0) {
             v1 = 0;

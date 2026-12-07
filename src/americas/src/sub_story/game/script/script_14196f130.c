@@ -76,7 +76,7 @@ void sub_14196f1b0(void *a1, void *a2, void *a3)
     *(uint8_t *)&local_20[4] = local_40 != 0;
     if (v10 == *(uint32_u *)&g_147bc4e30) {
         v11 = v10 >> 1;
-        sub_14196f560((v10 > 1 ? v11 : 1) + v10, (uint8_t)v11);
+        ((void (*)(FD_ANYARGS))sub_14196f560)((v10 > 1 ? v11 : 1) + v10, (uint8_t)v11);
         v12 = *(uint32_u *)&g_147bc4e34;
     } else {
         v12 = v10;

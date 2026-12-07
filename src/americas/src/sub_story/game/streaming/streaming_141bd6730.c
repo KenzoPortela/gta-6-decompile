@@ -54,7 +54,7 @@ void sub_141bd6730(struct s_141bd6730_0 *a1, uint8_t a2)
         return;
     }
     if (!((v2 >> 16) & 1) || (v1->f0x3b5_8 & 0x10) == 0) {
-        v4 = (struct s_141bd68b0_2 *)sub_14177cf10(a1, v3->f0x44_8 & 1, 0);
+        v4 = (struct s_141bd68b0_2 *)((void * (*)(FD_ANYARGS))sub_14177cf10)(a1, v3->f0x44_8 & 1, 0);
         v5 = (struct s_141bd6730_34 *)sub_14134cfa0(a1, (a1->f0x2940_8 & 2) >> 1);
         if (v5 == NULL) {
             return;

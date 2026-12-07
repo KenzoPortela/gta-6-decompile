@@ -15,7 +15,7 @@ struct class_1463da560 *sub_141633d30(struct s_141010cd0_0 *a1, struct s_141633d
     struct class_1463da560 *v1;
 
     v1 = (struct class_1463da560 *)sub_144f97130(104);
-    ((struct class_1463da560 *)(v1))->ctor(a2, (void *)a1 + 48);
+    ((struct class_1463da560 *)(v1))->ctor(a2, ((char *)((void *)a1)) + 48);
     v1->f0x60_32 = v1->f0x60_32 + 1;
     sub_141010cd0(a1, v1);
     return v1;
@@ -24,10 +24,10 @@ struct class_1463da560 *sub_141633d30(struct s_141010cd0_0 *a1, struct s_141633d
 struct class_1463da560 *class_1463da560::ctor(struct s_14002b5a0_0 *a2, void *a3)
 {
     ((struct class_146187b70 *)((struct class_146187b70 *)this))->ctor_3();
-    this->vt = (void *)&g_1463da560;
+    this->vt = ((struct class_1463da560_vtbl *)((void *)&g_1463da560));
     this->f0x2f_8 = 0;
     this->f0x30_64 = 0;
-    *(uint128_u *)((void *)this + 24) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
     this->f0x28_32 = 0;
     this->f0x38_64 = (uint64_t)&g_1463da658;
     this->f0x40_64 = a2->f0x8_64;

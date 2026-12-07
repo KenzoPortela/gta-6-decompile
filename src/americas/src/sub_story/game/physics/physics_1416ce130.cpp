@@ -7,14 +7,14 @@
 
 int32_t class_14670f6c0::vf49()
 {
-    return sub_1416ce160(*(uint64_u *)(this->f0x8_64 + 64));
+    return sub_1416ce160(((void *)(*(uint64_u *)(this->f0x8_64 + 64))));
 }
 
 int8_t class_14670f6c0::vf28()
 {
     uint8_t v1;
 
-    v1 = (uint8_t)sub_1416ce160(*(uint64_u *)(this->f0x8_64 + 64)) ^ 1;
+    v1 = (uint8_t)sub_1416ce160(((void *)(*(uint64_u *)(this->f0x8_64 + 64)))) ^ 1;
     return v1;
 }
 
@@ -26,5 +26,5 @@ int32_t sub_1416ce160(void *a1)
         return 0;
     }
     v1 = (struct s_144d9f880_0 *)VCALL(a1, 1)(a1);
-    return sub_144d9f880(v1, *(uint64_u *)&g_146dd99f8);
+    return sub_144d9f880(v1, ((void *)(*(uint64_u *)&g_146dd99f8)));
 }

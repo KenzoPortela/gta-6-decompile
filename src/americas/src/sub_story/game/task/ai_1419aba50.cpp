@@ -19,7 +19,7 @@ struct class_146419750 *class_146419750::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_14a943c70;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a943c70));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -45,6 +45,6 @@ struct class_146419750 *class_146419750::vf0(uint32_t a2)
 
 void class_146419750::ctor_2()
 {
-    this->vt = (void *)&g_146419750;
-    sub_140c47c70((void *)this + 240); return;
+    this->vt = ((struct class_146419750_vtbl *)((void *)&g_146419750));
+    sub_140c47c70(((struct s_1403fb050_0 *)(((char *)((void *)this)) + 240))); return;
 }

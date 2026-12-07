@@ -19,7 +19,7 @@ struct class_1462e6510 *class_146721410::vf20()
     if ((v1->f0x14c_8 & 4) != 0) {
         sub_140ef8080(v1, &local_28);
         v2 = (struct class_1462e6510 *)this->f0x410_64;
-        local_48 = *(uint128_t *)((void *)v2 + 112);
+        local_48 = *(uint128_t *)(((char *)((void *)v2)) + 112);
         sub_144dc3790(&local_48, &local_38);
         v3 = v_fsub32x4(local_38, local_28);
         v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
@@ -29,5 +29,5 @@ struct class_1462e6510 *class_146721410::vf20()
             return v2;
         }
     }
-    return this->vt->vf14(this);
+    return ((struct class_1462e6510 *)(this->vt->vf14(this)));
 }

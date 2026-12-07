@@ -27,7 +27,7 @@ void sub_14194db30(struct s_14194db30_0 *a1)
                         sub_144d9c130(v6);
                     }
                 }
-                sub_144d9c130(v5, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 32);
             }
             v4 = v4 + 8;
             if (v3 == v4) break;
@@ -47,7 +47,7 @@ void sub_14194db30(struct s_14194db30_0 *a1)
                         sub_144d9c130(v12);
                     }
                 }
-                sub_144d9c130(v11, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 24);
             }
             v10 = v10 + 8;
             if (v9 == v10) break;
@@ -79,7 +79,7 @@ void sub_14194db30(struct s_14194db30_0 *a1)
                     sub_144d9c130(v20);
                 }
             }
-            sub_144d9c130(v17, 80);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v17, 80);
         continue_b13:
             v16 = v16 + 8;
         } while (v15 != v16);

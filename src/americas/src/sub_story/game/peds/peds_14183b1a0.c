@@ -28,7 +28,7 @@ void sub_14183b1a0(struct s_14183b1a0_0 *a1, struct s_145302dc0_1 *a2)
         *(uint16_u *)&g_149c3b628 = v2 + 1;
         *(ptr_u *)(v3 + ((uint64_t)(uint16_t)v2 << 3)) = a1;
         a1->f0x68_8 = 1;
-        sub_144d9dab0(&g_149c3b600, __noarg);
+        ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149c3b600, __noarg);
     }
     if (a1->f0x0_64 != (uint64_t)a2) {
         a1->f0x60_32 = 0;

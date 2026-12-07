@@ -94,7 +94,7 @@ void sub_1416d1f20(struct class_146519000 *a1)
         return;
     }
     v9 = sub_1450e52e0(v8 + 16, 230);
-    if ((uint32_t)sub_144dc06c0((uint32_t)v9, 230)   > 7999) {
+    if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v9, 230)   > 7999) {
         return;
     }
     v10 = (struct s_1416d1f20_34 *)sub_144f013e0(v1->f0x9c_32);

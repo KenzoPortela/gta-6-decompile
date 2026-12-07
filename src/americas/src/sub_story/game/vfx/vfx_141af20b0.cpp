@@ -14,7 +14,7 @@ void class_14647cdb0::dtor()
     uint32_t v3;
     uint64_t v4;
 
-    this->vt = (void *)&g_14647cdb0;
+    this->vt = ((struct class_14647cdb0_vtbl *)((void *)&g_14647cdb0));
     v1 = (void *)this->f0x8_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);
@@ -25,14 +25,14 @@ void class_14647cdb0::dtor()
         v4 = (uint64_t)v3 << 5;
         do {
             sub_14364c880(v2);
-            v2 = (void *)v2 + 32;
+            v2 = ((struct s_1422e9c00_0 *)(((char *)((void *)v2)) + 32));
             v4 = v4 - 32;
         } while (v4 != 0);
         v2 = (struct s_14364c880_0 *)this->f0x18_64;
     }
     this->f0x14_32 = 0;
     if (v2 != NULL) {
-        sub_144d9c130(v2);
+        sub_144d9c130(((uint64_t)(v2)));
     }
     this->f0x10_32 = 0;
     this->f0x18_64 = 0;

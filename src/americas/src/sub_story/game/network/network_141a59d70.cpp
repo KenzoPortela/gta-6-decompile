@@ -26,7 +26,7 @@ int32_t class_146192730::sub_141a59d70(uint32_t a2)
             v5 = 0xffffffff;
             break;
         }
-        v3 = v3 + 4;
+        v3 = ((char *)(v3)) + 4;
         v4 = v4 - 4;
     }
     return this->sub_141a59dc0(v5);
@@ -52,8 +52,8 @@ int32_t class_146192730::sub_141a59dc0(uint64_t a2)
         v3 = (void *)this->f0x98_64;
         for (;;) {
             v4 = (uint32_t)a2 + 1;
-            v5 = v3 + ((uint64_t)(uint16_t)a2 << 2);
-            *(uint32_u *)v5 = *(uint32_u *)(v5 + 4);
+            v5 = ((char *)(v3)) + ((uint64_t)(uint16_t)a2 << 2);
+            *(uint32_u *)v5 = *(uint32_u *)(((char *)(v5)) + 4);
             if (v2 <= (uint16_t)v4) break;
             a2 = v4;
         }

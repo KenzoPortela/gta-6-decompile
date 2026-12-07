@@ -90,7 +90,7 @@ uint64_t sub_14162a150(struct s_14162a150_0 *a1, uint8_t a2)
             v14 = insert128(v12, as_u32(v13 * 0.5f), 0, 32);
             local_78 = u128(0x3f8000003f800000, 0x3f8000003f800000);
             local_98 = v_shuffle32x4(v14, v14, -1, -1, 4, -1);
-            sub_14162a390(a1, v3, v2, &local_98, ((uint64_t)(&local_88)), ((uint64_t)(&local_78)), 0, local_68, 0);
+            sub_14162a390(a1, v3, v2, &local_98, ((uint64_t)(&local_88)), ((uint64_t)(&local_78)), 0, ((uint64_t)(local_68)), 0);
             v1 = (struct s_14162a150_33 *)sub_1402b3bd0(((struct s_14002cd70_0 *)(a1->f0x860_64)), 0);
         }
     }

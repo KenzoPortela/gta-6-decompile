@@ -86,14 +86,14 @@ void sub_141ab0c80(struct s_141ab0c80_0 *a1)
     v13 = a1->f0x30_8;
     if (v13 != 3) {
         if (v13 == 2) {
-            v14 = (struct s_143d457e0_0 *)sub_144e681d0(a1->f0x9c_32, 176);
+            v14 = (struct s_143d457e0_0 *)((void * (*)(FD_ANYARGS))sub_144e681d0)(a1->f0x9c_32, 176);
             if (v14 != NULL) {
                 sub_143d457e0(v14, 0, 0);
             }
         }
     } else {
         v15 = a1->f0x9c_32;
-        v16 = sub_144d9fa40(v15, 176);
+        v16 = ((uint64_t (*)(FD_ANYARGS))sub_144d9fa40)(v15, 176);
         if (v16 == 0) {
             v17 = v15;
         } else {

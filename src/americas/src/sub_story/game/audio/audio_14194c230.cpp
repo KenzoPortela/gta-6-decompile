@@ -28,12 +28,12 @@ uint64_t class_146196a10::vf7(uint64_t a2)
         v4 = ~(uint8_t)((uint32_t)1 << (v3 & 0x1f));
         v5 = 0;
         do {
-            v6 = *(ptr_u *)(local_68 + v5 + 48);
+            v6 = ((struct s_14194c230_32 *)(*(ptr_u *)(local_68 + v5 + 48)));
             v5 = v5 + 8;
-            v7 = (void *)v6 + ((uint64_t)v3 << 2);
-            *(uint32_u *)(v7 + 20) = 0;
-            *(uint32_u *)(v7 + 40) = 0;
-            *(uint32_u *)(v7 + 60) = 0;
+            v7 = ((char *)((void *)v6)) + ((uint64_t)v3 << 2);
+            *(uint32_u *)(((char *)(v7)) + 20) = 0;
+            *(uint32_u *)(((char *)(v7)) + 40) = 0;
+            *(uint32_u *)(((char *)(v7)) + 60) = 0;
             *(uint32_u *)v7 = 0;
             v6->f0x65_8 = v6->f0x65_8 & v4;
             v6->f0x60_32 = v6->f0x60_32 + 1;

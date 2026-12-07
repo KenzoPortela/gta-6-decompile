@@ -12,7 +12,7 @@ uint64_t class_146204a30::vf3()
     sub_14034c8c0(&local_18, 0);
     v1 = local_18;
     this->f0x28_64 = v1;
-    v2 = (void *)this + 16;
+    v2 = ((char *)((void *)this)) + 16;
     if (*(uint128_u *)v2 == 0) {
         *(uint128_u *)v2 = *(uint128_t *)&g_1476d1990;
     }

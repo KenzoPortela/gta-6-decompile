@@ -91,7 +91,7 @@ void sub_1419e3b40(struct s_1419e3b40_0 *a1)
                 sub_144d9c130(v18);
             }
         }
-        sub_144d9c130(v16, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 32);
         *(uint32_u *)&g_1476d5120 = *(uint32_u *)&g_1476d5120 - 1;
         break;
     continue_1419e3c55:

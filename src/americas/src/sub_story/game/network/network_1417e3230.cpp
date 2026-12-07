@@ -61,7 +61,7 @@ void sub_1417e32d0(struct class_1461fb980 *a1)
     }
     ((struct class_146300e48 *)((struct class_146300e48 *)local_38))->ctor_2();
     v2 = *(uint64_u *)(a1->f0x10_64 + 16);
-    sub_14505b690(local_38, v2);
+    sub_14505b690(((struct class_1465eac40 *)(local_38)), ((void *)(v2)));
     v3 = (void *)v1->f0x348_64;
     if (v3 != NULL) {
         v4 = (struct s_1401e85f0_0 *)VCALL(v3, 11)(v3, v2);

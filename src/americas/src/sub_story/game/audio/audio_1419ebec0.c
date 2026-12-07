@@ -15,6 +15,6 @@ int8_t sub_1419ebec0(struct s_1419ebec0_0 *a1, uint32_t a2, uint64_t a3)
         }
         a3 = (uint32_t)a3;
     }
-    sub_140423410(a2, (uint32_t)a3,   &v1);
+    ((void (*)(FD_ANYARGS))sub_140423410)(a2, (uint32_t)a3,   &v1);
     return as_f32((uint32_t)v1) > 0.0f;
 }

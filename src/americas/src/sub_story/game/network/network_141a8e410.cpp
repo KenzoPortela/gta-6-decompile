@@ -21,7 +21,7 @@ void class_1466c7160::sub_141a8e410()
         if (v2 != NULL) {
             VCALL(v1, 23)(v1, &local_20, 0);
             v3 = local_20;
-            sub_144215b80(v2->f0x208_32, v2->f0x210_64, &local_1c, v3);
+            sub_144215b80(v2->f0x208_32, ((void *)(v2->f0x210_64)), &local_1c, v3);
             VCALL(v1, 24)(v1, local_1c, &local_1c, v3);
         }
     }

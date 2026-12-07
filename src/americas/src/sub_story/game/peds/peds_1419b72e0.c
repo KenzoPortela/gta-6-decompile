@@ -287,7 +287,7 @@ L_b17:
         v33 = sub_1409f07c0(a2->f0x9c_32);
         v34 = ((uint8_t)v22 & 0x40) == 0 ? (v32 == 16 ? (uint32_t)7 : 1) : 3;
         *(uint32_u *)v33 = v34;
-        v35 = (struct s_140fc5030_0 *)sub_1400f7490(a2->f0x9c_32, __noarg);
+        v35 = (struct s_140fc5030_0 *)((void * (*)(FD_ANYARGS))sub_1400f7490)(a2->f0x9c_32, __noarg);
         if (v35 != NULL) {
             sub_140fc5030(v35, v34, 0, 0);
         }

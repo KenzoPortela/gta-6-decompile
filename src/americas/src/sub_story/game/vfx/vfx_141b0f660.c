@@ -56,7 +56,7 @@ struct s_141b0f7e0_0 *sub_141b0f660(struct s_141b0f660_0 *a1, uint64_t a2, uint6
             v13 = a1->f0x4_32;
             if (v13 == a1->f0x0_32) {
                 v14 = v13 >> 1;
-                sub_1452febe0(a1, (v13 > 1 ? v14 : 1) + v13, (uint8_t)v14);
+                ((void (*)(FD_ANYARGS))sub_1452febe0)(a1, (v13 > 1 ? v14 : 1) + v13, (uint8_t)v14);
                 v15 = a1->f0x4_32;
             } else {
                 v15 = v13;
@@ -67,7 +67,7 @@ struct s_141b0f7e0_0 *sub_141b0f660(struct s_141b0f660_0 *a1, uint64_t a2, uint6
             v17 = a1->f0x14_32;
             if (v17 == a1->f0x10_32) {
                 v18 = v17 >> 1;
-                sub_145761eb0((void *)a1 + 16, (v17 > 1 ? v18 : 1) + v17, (uint8_t)v18);
+                ((void (*)(FD_ANYARGS))sub_145761eb0)((void *)a1 + 16, (v17 > 1 ? v18 : 1) + v17, (uint8_t)v18);
                 v19 = a1->f0x14_32;
             } else {
                 v19 = v17;

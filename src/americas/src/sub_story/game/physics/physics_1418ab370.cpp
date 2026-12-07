@@ -20,7 +20,7 @@ void sub_1418ab370(struct class_146306870 *a1, void *a2)
 
 uint64_t sub_1418ab380(struct class_146306870 *a1, void *a2)
 {
-    return ((struct class_146306870 *)(a1))->ctor(a2);
+    return ((uint64_t)(((struct class_146306870 *)(a1))->ctor(a2)));
 }
 
 struct class_146306870 *class_146306870::ctor(void *a2)
@@ -30,20 +30,20 @@ struct class_146306870 *class_146306870::ctor(void *a2)
     uint64_t v3, v4;
 
     ((struct class_1466d1700 *)((struct class_1466d1700 *)this))->ctor();
-    this->vt = (void *)&g_146306870;
-    sub_140038160(*(uint64_u *)a2, (void *)this + 8);
-    sub_144da62a0(*(uint64_u *)a2, (void *)this + 24);
-    sub_140324ef0(*(uint64_u *)a2, (void *)this + 40);
-    sub_140038160(*(uint64_u *)a2, (void *)this + 56);
+    this->vt = ((struct class_146306870_vtbl *)((void *)&g_146306870));
+    sub_140038160(((void *)(*(uint64_u *)a2)), ((char *)((void *)this)) + 8);
+    sub_144da62a0(((void *)(*(uint64_u *)a2)), ((char *)((void *)this)) + 24);
+    sub_140324ef0(((void *)(*(uint64_u *)a2)), ((char *)((void *)this)) + 40);
+    sub_140038160(((void *)(*(uint64_u *)a2)), ((char *)((void *)this)) + 56);
     v1 = this->f0x40_16;
     if (v1 != 0) {
         v2 = (void *)this->f0x38_64;
         v3 = (uint32_t)v1 << 4;
         v4 = 0;
         do {
-            v5 = v2 + v4;
+            v5 = ((char *)(v2)) + v4;
             *(uint64_u *)v5 = 0;
-            *(uint16_u *)(v5 + 8) = 1;
+            *(uint16_u *)(((char *)(v5)) + 8) = 1;
             v4 = v4 + 16;
         } while (v3 != v4);
     }

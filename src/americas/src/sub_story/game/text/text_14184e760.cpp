@@ -16,7 +16,7 @@ struct class_1465b9540 *class_146648000::vf1()
     void *v9;
     struct class_1465b9540 *v10;
 
-    v1 = *(ptr_u *)&g_149e38458;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e38458));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -30,13 +30,13 @@ struct class_1465b9540 *class_146648000::vf1()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_1465b9540 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
-            ((struct class_1465b9540 *)(v10))->ctor(this);
-            v10->vt = (void *)&g_146648a20;
-            sub_1410c4470((void *)v10 + 120, 0.0f, 0.0f);
+            ((struct class_1465b9540 *)(v10))->ctor(((struct class_146647ba0 *)(this)));
+            v10->vt = ((struct class_1465b9540_vtbl *)((void *)&g_146648a20));
+            sub_1410c4470(((struct s_140ae5f50_33 *)(((char *)((void *)v10)) + 120)), 0.0f, 0.0f);
             return v10;
         }
         v2 = v6 ? v2 : v5;

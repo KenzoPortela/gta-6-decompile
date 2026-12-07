@@ -22,7 +22,7 @@ int32_t sub_141b45d00(struct s_141b45d00_0 *a1, uint128_t a2)
     uint8_t local_5c[4];
 
     v1 = sub_145100b40(a1);
-    sub_145100b00(a1,   &v2);
+    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(a1,   &v2);
     v3 = as_f32((uint32_t)v1) - as_f32((uint32_t)v2);
     v4 = insert128(v1, as_u32(v3), 0, 32);
     local_60 = as_u32(v3);
@@ -42,7 +42,7 @@ int32_t sub_141b45d00(struct s_141b45d00_0 *a1, uint128_t a2)
     } else {
         v9 = v5;
     }
-    sub_141b45e70(a1,   &v10);
+    ((uint64_t (*)(FD_ANYARGS))sub_141b45e70)(a1,   &v10);
     v11 = as_f32((uint32_t)v4) + as_f32((uint32_t)v10);
     v12 = insert128(a2, (uint32_t)-(int32_t)(as_f32((uint32_t)a2) < 0.0f), 0, 32);
     v13 = *(float_u *)(a1->f0x8_64 + 160);

@@ -14,16 +14,16 @@ struct class_1466fe130 *class_1466fe130::ctor_3()
     uint8_t v3;
     uint8_t local_60[40];
 
-    v1 = (void *)self + 48;
+    v1 = ((char *)((void *)self)) + 48;
     self->f0x8_64 = 0;
     self->f0x10_32 = 0;
     self->f0x18_64 = 0xffffffffffffffff;
     self->f0x20_8 = 0;
-    self->vt = (void *)&g_1466fe130;
-    sub_141700eb0(v1);
-    *(v256_u *)((void *)self + 96) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)self + 128) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)self + 160) = v256(0, 0, 0, 0);
+    self->vt = ((struct class_1466fe130_vtbl *)((void *)&g_1466fe130));
+    sub_141700eb0(((struct s_140e142f0_0 *)(v1)));
+    *(v256_u *)(((char *)((void *)self)) + 96) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 128) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 160) = v256(0, 0, 0, 0);
     self->f0xc9_8 = 255;
     self->f0xd8_16 = 0;
     self->f0xdc_32 = 0;
@@ -42,7 +42,7 @@ struct class_1466fe130 *class_1466fe130::ctor_3()
     v3 = *(uint8_t *)&local_60[32];
     *(uint128_u *)&self->f0x8_64 = v2;
     self->f0x20_8 = v3;
-    sub_141700ee0(v1);
+    sub_141700ee0(((struct s_140e142f0_0 *)(v1)));
     self->f0x74_64 = 0;
     self->f0xbc_32 = 0;
     self->f0xc0_64 = 0xbf80000000000000;

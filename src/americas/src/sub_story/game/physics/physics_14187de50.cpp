@@ -19,12 +19,12 @@ void class_1463d9c70::vf12()
     if (v1 < 1) {
         return;
     }
-    v2 = (void *)this + 32;
+    v2 = ((char *)((void *)this)) + 32;
     v3 = 0;
     for (;;) {
-        v4 = *(ptr_u *)(this->f0x290_64 + (v3 << 3));
+        v4 = ((struct s_14031ef90_34 *)(*(ptr_u *)(this->f0x290_64 + (v3 << 3))));
         if (v4 != NULL && (v4->f0x29c_8 & 1) != 0) {
-            sub_14187deb0(v4, v2);
+            sub_14187deb0(v4, ((struct class_1465ad8c0 *)(v2)));
         }
         v3 = v3 + 1;
         if ((uint64_t)v1 == v3) break;

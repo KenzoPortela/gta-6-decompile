@@ -88,7 +88,7 @@ void sub_1419e73f0(void *a1, uint64_t a2, uint64_t a3, uint128_t a4)
                 }
             }
             *(uint64_u *)v15 = v16->f0x10_64;
-            sub_144d9c130(v16, 24);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 24);
             *(uint32_u *)&g_149edd988 = *(uint32_u *)&g_149edd988 - 1;
             a4 = __clobbered_xmm3;
             ymm3h = __clobbered_ymm3h;

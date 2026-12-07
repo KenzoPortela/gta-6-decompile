@@ -83,7 +83,7 @@ int32_t sub_1416708e0(struct class_1466a92e0 *a1, struct s_1416708e0_1 *a2, uint
     v5 = *(float_u *)&local_ee8[8];
     v6 = *(float_u *)&local_ee8[24];
     v7 = *(float_u *)&local_ee8[20] - *(float_u *)&local_ee8[4];
-    sub_1451b1120(a2, 0.0, 1.0f, 0.0,   &v8);
+    ((uint64_t (*)(FD_ANYARGS))sub_1451b1120)(a2, 0.0, 1.0f, 0.0,   &v8);
     v9 = (uint128_t)as_u32(f32_max_x86(f32_fma(as_f32((uint32_t)v8), 1.1f, *(float_u *)(g_1461830e8 + ((uint64_t)(((uint8_t)a1->f0x310_16 & 0x40) == 0) << 2))), 0.5f));
     v10 = v_fmul32x4(v_shuffle32x4(v9, v9, 0, 0, 0, 0), *(uint128_u *)a4);
     v11 = (void *)a1 + 800;
@@ -108,7 +108,7 @@ int32_t sub_1416708e0(struct class_1466a92e0 *a1, struct s_1416708e0_1 *a2, uint
         }
     }
     v16 = *(float_u *)((void *)a1 + ((uint64_t)(a3 ^ 1) << 2) + 960);
-    sub_1416713e0(v11, a2, a3,   &v17);
+    ((void (*)(FD_ANYARGS))sub_1416713e0)(v11, a2, a3,   &v17);
     *(uint32_u *)&local_1008[8] = v17;
     *(uint32_u *)&local_1018[8] = v17;
     v18 = v_shuffle32x4(v10, v10, 1, 2, 4, 7);
@@ -298,7 +298,7 @@ int32_t sub_1416708e0(struct class_1466a92e0 *a1, struct s_1416708e0_1 *a2, uint
                 *(uint64_u *)local_f98 = v76;
                 *(uint32_u *)&local_f98[8] = v74;
                 *(uint8_t *)&local_f98[12] = (uint8_t)(v75 - 7) < 2;
-                sub_1413d9830(local_f98, &local_fa0, 10);
+                ((void * (*)(FD_ANYARGS))sub_1413d9830)(local_f98, &local_fa0, 10);
                 local_fa8 = (uint64_t)local_f98;
                 v73 = (uint64_t)&local_fa8;
                 v57 = local_1019;
@@ -735,7 +735,7 @@ int32_t sub_141671b70(struct class_1466a92e0 *a1, struct s_1413d9840_1 *a2, uint
         sub_144f65500(v17, local_8a8, 10, 0);
         *(uint64_u *)local_8b8 = 0;
         *(ptr_u *)&local_8b8[8] = (void *)sub_1417e13b0;
-        sub_1451ae490(local_628, local_8b8, 10);
+        ((void (*)(FD_ANYARGS))sub_1451ae490)(local_628, local_8b8, 10);
         sub_1404128b0(local_628);
         v18 = v17->f0x1a_16;
         if (v18 == 0) {

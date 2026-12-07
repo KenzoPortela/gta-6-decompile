@@ -31,18 +31,18 @@ void sub_141956af0(void)
         v5 = ((uint64_t)v1 << 2) + ((uint64_t)v1 << 3);
         v6 = 0;
         do {
-            v7 = v4 + v6;
-            v8 = *(uint8_t *)(v7 + 8);
+            v7 = ((char *)(v4)) + v6;
+            v8 = *(uint8_t *)(((char *)(v7)) + 8);
             if (v8 <= 6) {
                 *(uint8_t *)(v3 + v6 + 8) = v8;
             }
             v9 = v3 + v6;
             *(uint32_u *)v9 = *(uint32_u *)v7;
-            *(uint32_u *)(v9 + 4) = *(uint32_u *)(v7 + 4);
+            *(uint32_u *)(v9 + 4) = *(uint32_u *)(((char *)(v7)) + 4);
             v6 = v6 + 12;
         } while (v5 != v6);
     }
-    ((struct class_146727740 *)((struct class_146727740 *)local_50))->ctor_2(v1, v3, 1);
-    sub_144db8f30(local_50, &g_149e39bb8);
+    ((struct class_146727740 *)((struct class_146727740 *)local_50))->ctor_2(v1, ((void *)(v3)), 1);
+    sub_144db8f30(((struct class_14667a880 *)(local_50)), ((struct s_140075a70_38 *)(&g_149e39bb8)));
     return;
 }

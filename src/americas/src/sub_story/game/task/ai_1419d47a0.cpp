@@ -15,7 +15,7 @@ uint64_t class_1466e2430::vf24(struct s_140007210_32 *a2, void *a3, uint64_t a4,
     v1 = as_f32(a8);
     v2 = as_f32(a6);
     v3 = as_f32(a7);
-    v4 = sub_1406efeb0(a2->f0x8_64);
+    v4 = ((uint64_t)(sub_1406efeb0(a2->f0x8_64)));
     if (v4 != 0) {
         v5 = *(uint32_u *)&g_14abbef40;
         v6 = this->f0x5c_f32;

@@ -51,5 +51,5 @@ uint64_t sub_141ae3910(struct s_141ae3910_0 *a1)
     }
     a1->f0x554_32 = 0;
     sub_1409b31f0((void *)a1 + 1376);
-    return sub_140b21980((void *)a1 + 1384);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140b21980)((void *)a1 + 1384);
 }

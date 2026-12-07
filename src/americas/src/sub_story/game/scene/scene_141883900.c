@@ -56,7 +56,7 @@ uint64_t sub_141883900(struct s_141883900_0 *a1, void *a2, void *a3, float a4, u
         return v10;
     }
 L_b11:
-    sub_141883cb0(v9,   &v11);
+    ((void (*)(FD_ANYARGS))sub_141883cb0)(v9,   &v11);
     v12 = v_shuffle32x4(v_fmul32x4(*(uint128_t *)a3, *(uint128_u *)(a2 + 16)), 0, 0, 1, 2, 7);
     v13 = v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7));
     v14 = v_fadd32x4(v_shuffle32x4(v13, v13, 0, 2, 4, 6), v_shuffle32x4(v13, v13, 1, 3, 5, 7));
@@ -104,7 +104,7 @@ void sub_141883cb0(struct s_141883cb0_0 *a1)
 {
     uint128_t v1;
 
-    sub_1450c2a90((void *)a1 + 96, a1->f0x74_32, (float)(int64_t)(uint64_t)(*(uint32_u *)&g_14abbef40 - a1->f0x78_32) * 0.001f,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1450c2a90)((void *)a1 + 96, a1->f0x74_32, (float)(int64_t)(uint64_t)(*(uint32_u *)&g_14abbef40 - a1->f0x78_32) * 0.001f,   &v1);
     a1->f0x70_32 = v1;
     return;
 }

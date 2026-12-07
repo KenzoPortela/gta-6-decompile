@@ -34,7 +34,7 @@ uint64_t sub_1416543c0(struct s_1416543f0_0 *a1)
 {
     sub_1451a3260(a1);
     sub_1416543f0(a1);
-    return sub_1451a3220((void *)a1 + 24);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1451a3220)((void *)a1 + 24);
 }
 
 void sub_1416543f0(struct s_1416543f0_0 *a1)
@@ -60,7 +60,7 @@ uint64_t sub_141654430(struct s_141654430_0 *a1)
     a1->f0x24_64 = 0x3fa000003e800000;
     a1->f0x2c_32 = 0;
     sub_141654470(a1);
-    return sub_1451a3220(a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1451a3220)(a1);
 }
 
 void sub_141654470(struct s_141654470_0 *a1)

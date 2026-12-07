@@ -13,7 +13,7 @@ void sub_141a40f30(void *a1)
     uint8_t local_118[264];
 
     sub_141a41050(a1, local_118);
-    sub_144fc2180(30, local_118,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(30, local_118,   &v1);
     for (;;) {
         v2 = *(uint32_u *)&g_1499a6ad8;
         if (v2 == 0) goto continue_b13;

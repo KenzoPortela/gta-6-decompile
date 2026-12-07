@@ -19,7 +19,7 @@ uint64_t sub_141bb4e60(struct s_141bb4e60_0 *a1)
         do {
             v5 = *(uint64_u *)(v2 + v4);
             if (v5 != 0) {
-                sub_144d9c130(v5, 12);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 12);
             }
             v4 = v4 + 8;
         } while (v3 != v4);
@@ -32,7 +32,7 @@ uint64_t sub_141bb4e60(struct s_141bb4e60_0 *a1)
         do {
             v10 = *(uint64_u *)(v7 + v9);
             if (v10 != 0) {
-                sub_144d9c130(v10, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 32);
             }
             v9 = v9 + 8;
         } while (v8 != v9);

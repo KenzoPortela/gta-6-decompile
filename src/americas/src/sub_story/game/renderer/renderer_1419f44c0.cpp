@@ -44,7 +44,7 @@ struct class_146309ca0 *class_146309ca0::ctor(uint64_t a2, void *a3, uint32_t a4
     uint128_t local_38;
 
     ((struct class_146309480 *)((struct class_146309480 *)this))->ctor(61, 0xffffffff);
-    this->vt = (void *)&g_146309ca0;
+    this->vt = ((struct class_146309ca0_vtbl *)((void *)&g_146309ca0));
     local_38 = *(uint128_t *)a3;
     this->f0x10_32 = (uint32_t)sub_142762df0(a2, &local_38, a4);
     return this;

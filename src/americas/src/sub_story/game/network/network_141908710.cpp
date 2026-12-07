@@ -12,7 +12,7 @@ struct class_1466c22f0 *class_1466c22f0::ctor(struct s_1419087c0_1 *a2, uint32_t
     uint64_t v1, v2;
 
     ((struct class_1466c1e70 *)((struct class_1466c1e70 *)this))->ctor(a2);
-    this->vt = (void *)&g_1466c22f0;
+    this->vt = ((struct class_1466c22f0_vtbl *)((void *)&g_1466c22f0));
     this->f0x280_32 = a3;
     this->f0x284_8 = a4;
     this->f0x285_8 = 0;

@@ -16,20 +16,20 @@ struct class_146545c08 *class_146545c08::ctor()
         v35, v36, v37, v38, v40, v42, v43, v44, v45, v46, v48, v50, v51, v52, v53, v54, v56;
 
     this->f0x28_32 = 0;
-    *(v256_u *)((void *)this + 8) = v256(0, 0, 0, 0);
-    this->vt = (void *)&g_146545c08;
+    *(v256_u *)(((char *)((void *)this)) + 8) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_146545c08_vtbl *)((void *)&g_146545c08));
     this->f0x30_64 = 6;
     this->f0x3a0_64 = 6;
     this->f0x5f0_64 = 6;
     this->f0x660_64 = 6;
-    memset((void *)this + 1936, 0, 664);
+    memset(((char *)((void *)this)) + 1936, 0, 664);
     this->f0x7c8_32 = 6;
     this->f0xa20_16 = 0;
-    *(uint128_t *)((void *)this + 2576) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 2576) = 0;
     this->f0x798_64 = (uint64_t)&g_146546910;
     ((struct class_146559660 *)((struct class_146559660 *)((uint64_t)this + 2608)))->ctor();
-    *(uint64_u *)((void *)this + 3328) = 0x4974240000000000;
-    *(uint64_u *)((void *)this + 3336) = 6;
+    *(uint64_u *)(((char *)((void *)this)) + 3328) = 0x4974240000000000;
+    *(uint64_u *)(((char *)((void *)this)) + 3336) = 6;
     this->f0xda0_32 = 0;
     v1 = this->f0x5f4_32;
     if (v1 > 5) {
@@ -37,7 +37,7 @@ struct class_146545c08 *class_146545c08::ctor()
         v2 = 3344;
     } else {
         v3 = (uint64_t)v1 << 4;
-        memset((void *)this + v3 + 1528, 0, 1616 - (uint64_t)((uint32_t)v3 + 1520));
+        memset(((char *)((void *)this)) + v3 + 1528, 0, 1616 - (uint64_t)((uint32_t)v3 + 1520));
         v4 = this->f0xd0c_32;
         this->f0x5f4_32 = 6;
         if (v4 > 5) {
@@ -45,7 +45,7 @@ struct class_146545c08 *class_146545c08::ctor()
             v5 = (uint64_t)v4 * 24 - 144;
             v6 = 0;
             do {
-                *(uint64_u *)((void *)this + v6 + 3488) = 4;
+                *(uint64_u *)(((char *)((void *)this)) + v6 + 3488) = 4;
                 v6 = v6 + 24;
             } while (v5 != v6);
             goto L_b4;
@@ -53,7 +53,7 @@ struct class_146545c08 *class_146545c08::ctor()
         v2 = (uint64_t)v4 * 24 + 3344;
     }
     do {
-        *(uint64_u *)((void *)this + v2) = 4;
+        *(uint64_u *)(((char *)((void *)this)) + v2) = 4;
         v2 = v2 + 24;
     } while (v2 != 3488);
 L_b4:

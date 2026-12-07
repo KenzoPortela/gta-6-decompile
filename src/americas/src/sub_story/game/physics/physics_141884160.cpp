@@ -25,17 +25,17 @@ uint64_t class_1465d0960::vf4()
     v1 = (struct s_141884160_33 *)this->f0x8_64;
     v2 = (void *)(this->f0x10_64 + 32);
     for (;;) {
-        v3 = *(ptr_u *)v2;
+        v3 = ((struct s_14004cb50_0 *)(*(ptr_u *)v2));
         v4 = v3->f0xc_32;
         if (v4 == 0) goto continue_b6;
         v5 = (void *)v3->f0x10_64;
         v6 = (uint64_t)v4 << 3;
         v7 = 0;
         do {
-            v8 = *(ptr_u *)(v5 + v7);
+            v8 = ((struct s_14020e2e0_33 *)(*(ptr_u *)(((char *)(v5)) + v7)));
             if (v8 == NULL) goto continue_b5;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0xc9b753b4)   == 0) goto continue_b5;
-            v9 = (struct s_141884160_36 *)sub_144e6ea00(v8->f0x20_64, v1->f0x10_32);
+            v9 = (struct s_141884160_36 *)sub_144e6ea00(((struct s_14004dc20_0 *)(v8->f0x20_64)), v1->f0x10_32);
             if (v9 == NULL) {
                 return (uint64_t)v9;
             }
@@ -43,7 +43,7 @@ uint64_t class_1465d0960::vf4()
             if (v9 == NULL) {
                 return (uint64_t)v9;
             }
-            sub_141884260(v9, v1->f0x14_32, v1->f0x18_32);
+            sub_141884260(((struct class_14653d730 *)(v9)), v1->f0x14_32, v1->f0x18_32);
             v10 = (struct s_141884160_32 *)this->f0x10_64;
             if (v10 == NULL) {
                 return (uint64_t)v10;
@@ -56,11 +56,11 @@ uint64_t class_1465d0960::vf4()
                 v14 = (uint64_t)v12 << 3;
                 v15 = 0;
                 do {
-                    v16 = *(ptr_u *)(v13 + v15);
+                    v16 = ((struct s_141884160_38 *)(*(ptr_u *)(((char *)(v13)) + v15)));
                     if (v16 == NULL) goto continue_b17;
                     v10 = (struct s_141884160_32 *)VCALL(v16, 0)(v16, 0xb29ebe07);
                     if ((uint8_t)(uint64_t)v10 != 0) {
-                        v17 = *(uint32_u *)((void *)v9 + ((int64_t)(int32_t)v1->f0x18_32 << 2) + 0x10ca0);
+                        v17 = *(uint32_u *)(((char *)((void *)v9)) + ((int64_t)(int32_t)v1->f0x18_32 << 2) + 0x10ca0);
                         v16->f0x38_32 = v17;
                         return v17;
                     }
@@ -75,6 +75,6 @@ uint64_t class_1465d0960::vf4()
             v7 = v7 + 8;
         } while (v6 != v7);
     continue_b6:
-        v2 = (void *)v3 + 40;
+        v2 = ((char *)((void *)v3)) + 40;
     }
 }

@@ -60,7 +60,7 @@ uint64_t sub_1416bd1d0(uint64_t a1, struct s_1416bd1d0_1 *a2)
     if (v4 != NULL) {
         v5 = v4->f0x20_32;
         sub_144ec8b40();
-        sub_142a70cd0(sub_1422f11b0(), v5,   &v4);
+        ((void (*)(FD_ANYARGS))sub_142a70cd0)(sub_1422f11b0(), v5,   &v4);
     }
     v6 = a2->f0x149_8;
     if (v6 != 0) {

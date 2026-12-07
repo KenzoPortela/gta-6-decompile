@@ -15,7 +15,7 @@ int32_t class_14668a310::sub_141af3b40()
     v1 = this->f0x28_32;
     if (v1 != 0) {
         this->f0x28_32 = v1 - 1;
-        v2 = (uint32_t)*(int8_t *)((void *)this + v1 + 43);
+        v2 = (uint32_t)*(int8_t *)(((char *)((void *)this)) + v1 + 43);
     } else {
         v3 = (struct s_141af3b40_32 *)this->f0x18_64;
         v4 = v3->f0x20_32;
@@ -24,7 +24,7 @@ int32_t class_14668a310::sub_141af3b40()
         } else {
             v5 = (void *)v3->f0x10_64;
             v3->f0x20_32 = v4 + 1;
-            v2 = *(uint8_t *)(v5 + v4);
+            v2 = *(uint8_t *)(((char *)(v5)) + v4);
         }
     }
     if ((uint32_t)v2 == 10) {

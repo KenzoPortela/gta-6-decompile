@@ -29,7 +29,7 @@ void class_1464843c0::vf6()
     v4 = (uint64_t)v2 << 3;
     v5 = 0;
     do {
-        v6 = *(ptr_u *)(v3 + v5);
+        v6 = ((struct s_140005a50_0 *)(*(ptr_u *)(((char *)(v3)) + v5)));
         if (v6 == NULL) goto continue_b8;
         v7 = (void *)this->f0x20_64;
         v8 = (void *)VCALL(v7, 44)(v7);

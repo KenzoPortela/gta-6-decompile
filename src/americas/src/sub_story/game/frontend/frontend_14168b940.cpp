@@ -45,7 +45,7 @@ uint64_t class_14652e5e0::vf14()
 
     v1 = this->vt->vf20(this);
     if ((uint8_t)v1 != 0) {
-        v1 = sub_14168ba10(this->f0xd0_32);
+        v1 = ((uint64_t)(sub_14168ba10(this->f0xd0_32)));
         if ((*(uint8_t *)v1 & 1) != 0) {
             return v1;
         }
@@ -60,7 +60,7 @@ void *sub_14168ba10(uint32_t a1)
     uint16_t v2;
     void *v3, *v4;
 
-    v1 = *(ptr_u *)&g_149298170;
+    v1 = ((struct s_140073030_34 *)(*(ptr_u *)&g_149298170));
     v2 = v1->f0x18_16;
     v3 = (void *)v1->f0x10_64;
     if (a1 != 0) {
@@ -87,15 +87,15 @@ void *sub_14168ba60(void *a1, uint16_t a2, uint32_t a3)
     v4 = v1;
     do {
         v2 = v2 >> 1;
-        v5 = v3 + v2 * 88;
+        v5 = ((char *)(v3)) + v2 * 88;
         if (*(uint32_u *)v5 < a3) {
             v2 = ~v2 + v4;
-            v3 = v5 + 88;
+            v3 = ((char *)(v5)) + 88;
         }
         v4 = v2;
     } while (v4 > 0);
     if ((uint64_t)v3 != (uint64_t)a1 + v1 * 88 && *(uint32_u *)v3 == a3) {
-        return v3 + 8;
+        return ((char *)(v3)) + 8;
     }
     return NULL;
 }

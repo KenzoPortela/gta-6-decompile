@@ -111,7 +111,7 @@ int32_t sub_1418e0540(struct s_1418e0540_0 *a1)
                 v23 = (uint32_t)sub_1418e1050(&g_146dd09b8, v22, local_e8);
                 v24 = *(uint32_u *)local_e8 != 0;
                 v25 = v24 ? v17 : v23;
-                sub_144fc2180(0, v22,   &v26);
+                ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, v22,   &v26);
                 v27 = v15->f0x48_32;
                 if (v27 == 0) {
                     sub_141922710(*(uint64_u *)&local_104[20]);
@@ -263,7 +263,7 @@ int32_t sub_1418e0540(struct s_1418e0540_0 *a1)
                 v56 = v56 + 1;
             }
             *(uint32_u *)v58 = v61;
-            sub_144fc2180(0, *(uint64_u *)v59,   &v72);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, *(uint64_u *)v59,   &v72);
             v73 = *(ptr_u *)&local_138[32];
             v74 = v73->f0x60_32;
             if (v74 == 0) {

@@ -41,7 +41,7 @@ void sub_141a35ff0(struct s_141a35ff0_0 *a1, uint32_t a2, struct s_141a36190_2 *
         *(uint8_t *)&local_5e[28] = *(uint8_t *)&local_5e[28] | 2;
         v2 = sub_141a36130(*(uint32_u *)(a1->f0xb0_64 + 156), a2);
         *(uint32_u *)&local_3d8[768] = (uint32_t)sub_140638fe0((uint8_t)v2, 22, 0);
-        sub_1451e3e90(0x209433c7, (a1->f0x680_8 & 0x10) >> 4, 0,   &v3);
+        ((void (*)(FD_ANYARGS))sub_1451e3e90)(0x209433c7, (a1->f0x680_8 & 0x10) >> 4, 0,   &v3);
         *(uint32_u *)&local_5e[18] = v3;
         *(uint32_u *)&local_3d8[676] = 0x975ac445;
         *(uint8_t *)&local_5e[22] = 0;

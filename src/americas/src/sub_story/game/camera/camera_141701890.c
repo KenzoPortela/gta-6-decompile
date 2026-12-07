@@ -30,7 +30,7 @@ int8_t sub_141701890(struct s_141701890_0 *a1)
     }
     v3 = (struct s_141701970_0 *)a1->f0x68_64;
     if (v3 != NULL) {
-        sub_141701970(v3,   &v4);
+        ((void (*)(FD_ANYARGS))sub_141701970)(v3,   &v4);
         if (f32_lessgreater(as_f32((uint32_t)v4), -1.0f) || f32_unordered(as_f32((uint32_t)v4), -1.0f)) {
             v2->f0x3d8_32 = v4;
         }

@@ -13,7 +13,7 @@ int8_t class_1461e0690::sub_1417f6a30(uint32_t a2, uint32_t a3)
     uint128_t v3, v6, v8, v9, v12, v16;
     void *v10;
 
-    v1 = sub_1417f6ba0(a2, a3);
+    v1 = ((uint64_t)(sub_1417f6ba0(a2, a3)));
     if (v1 == 0) {
         return v1 != 0;
     }
@@ -32,15 +32,15 @@ int8_t class_1461e0690::sub_1417f6a30(uint32_t a2, uint32_t a3)
         v13 = concat256_128(v9, v8);
         v14 = v_sub64x4(v13, v_eq32x8(v2, v2));
         if (((uint8_t)~(uint32_t)v12 & 1) != 0) {
-            *(uint32_u *)(v10 - 48) = trunc32_256(v14);
+            *(uint32_u *)(((char *)(v10)) - 48) = trunc32_256(v14);
         }
         if (((uint8_t)((v_shuffle32x4(v12, v12, 2, 2, 2, 2) ^ v3) >> 32) & 1) != 0) {
-            *(uint32_u *)(v10 - 32) = extract32_256(v14, 64);
+            *(uint32_u *)(((char *)(v10)) - 32) = extract32_256(v14, 64);
         }
         v15 = v_sgt64x4(xor256(v13, v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), v7);
         v16 = extract64_256(v15, 128);
         if (((uint8_t)((v_shuffle64x2(v16, v16, 0, 0) ^ v3) >> 64) & 1) != 0) {
-            *(uint32_u *)(v10 - 16) = extract32_256(v14, 128);
+            *(uint32_u *)(((char *)(v10)) - 16) = extract32_256(v14, 128);
         }
         if (((uint8_t)((v_shuffle32x4(extract128_256(v15, 128), extract128_256(v15, 128), 2, 2, 2, 2) ^ v3) >> 96) & 1) != 0) {
             *(uint32_u *)v10 = extract32_256(v14, 192);
@@ -48,7 +48,7 @@ int8_t class_1461e0690::sub_1417f6a30(uint32_t a2, uint32_t a3)
         v17 = v_add64x4(v13, v256(0x4, 0x4, 0x4, 0x4));
         v8 = trunc128_256(v17);
         v9 = extract128_256(v17, 128);
-        v10 = v10 + 64;
+        v10 = ((char *)(v10)) + 64;
         v11 = v11 - 4;
     } while (v11 != 0);
     this->f0x8_64 = v1;
@@ -80,7 +80,7 @@ void *sub_1417f6ba0(uint32_t a1, uint32_t a2)
         v7 = v3;
         do {
             sub_1407cc710(v6);
-            v6 = v6 + 16;
+            v6 = ((char *)(v6)) + 16;
             v7 = v7 - 16;
         } while (v7 != 0);
         v3 = v3 + (uint64_t)v5;
@@ -89,7 +89,7 @@ void *sub_1417f6ba0(uint32_t a1, uint32_t a2)
             for (;;) {
                 if ((int32_t)sub_1417f6cf0(v1, a1, local_50, &local_48) < 0) break;
                 *(uint64_u *)v8 = local_48;
-                v8 = v8 + 16;
+                v8 = ((char *)(v8)) + 16;
                 if ((uint64_t)v8 >= v3) {
                     v9 = (void *)local_50;
                     VCALL(v9, 2)(v9);
@@ -100,11 +100,11 @@ void *sub_1417f6ba0(uint32_t a1, uint32_t a2)
             if (v10 != 0) {
                 v11 = v10 << 4;
                 do {
-                    sub_140108660(*(uint64_u *)(v4 + v11 - 8));
+                    sub_140108660(((void *)(*(uint64_u *)(v4 + v11 - 8))));
                     v11 = v11 - 16;
                 } while (v11 != 0);
             }
-            sub_140108890(v4);
+            sub_140108890(((void *)(v4)));
             v12 = (void *)local_50;
             VCALL(v12, 2)(v12);
             return NULL;

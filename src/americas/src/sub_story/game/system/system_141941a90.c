@@ -34,7 +34,7 @@ void sub_141941a90(struct class_146627e80 *a1, struct class_146627bd0 *a2)
 uint64_t sub_141941b00(struct class_146627820 *a1, uint64_t a2)
 {
     sub_141941b40((void *)a1 + 9744, a2);
-    return sub_141941b30((void *)a1 + 352);
+    return ((uint64_t (*)(FD_ANYARGS))sub_141941b30)((void *)a1 + 352);
 }
 
 void sub_141941b30(struct s_141941b30_0 *a1)
@@ -118,7 +118,7 @@ void sub_141941c50(struct class_146627d10 *a1)
             sub_141f74840(v1, local_2c);
         }
         sub_1401773e0(local_2c, 2, a1->f0x598_32, 8);
-        sub_140fce150(v1, local_2c, 0, 8);
+        ((void (*)(FD_ANYARGS))sub_140fce150)(v1, local_2c, 0, 8);
     }
     a1->f0x5c8_8 = 1;
     return;

@@ -11,7 +11,7 @@
 void class_146412c90::vf33(uint64_t a2, struct s_141928fc0_1 *a3)
 {
     if (a3 != NULL) {
-        if ((uint8_t)sub_141928fc0(this->f0x10_64, a3) != 0) {
+        if ((uint8_t)sub_141928fc0(((struct class_1462e6510 *)(this->f0x10_64)), a3) != 0) {
             sub_1434e5410(this);
         }
     }

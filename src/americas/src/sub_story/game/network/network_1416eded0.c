@@ -120,7 +120,7 @@ int8_t sub_1416eded0(struct s_1416eded0_0 *a1, void *a2)
     }
 L_b16:
     *(uint8_t *)local_78 = 0;
-    sub_1416ee420(v2, local_78,   &v11);
+    ((void (*)(FD_ANYARGS))sub_1416ee420)(v2, local_78,   &v11);
     if (*(uint8_t *)local_78 != 0) {
         v50 = 0.0f;
     } else {

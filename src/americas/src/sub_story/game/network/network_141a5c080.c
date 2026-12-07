@@ -104,9 +104,9 @@ void sub_141a5c080(struct s_141a5c080_0 *a1)
         } else {
             sub_145224aa0(&local_78, v6);
             if ((uint8_t)sub_144f3add0(a1, 23) != 0) {
-                sub_1408a04d0(v13, 1, 0);
-                sub_1408a04d0(v13, 2, 0);
-                sub_1408a04d0(v13, 9, 0);
+                ((uint64_t (*)(FD_ANYARGS))sub_1408a04d0)(v13, 1, 0);
+                ((uint64_t (*)(FD_ANYARGS))sub_1408a04d0)(v13, 2, 0);
+                ((uint64_t (*)(FD_ANYARGS))sub_1408a04d0)(v13, 9, 0);
             }
             if ((v8->f0x5a0_8 & 0x20) != 0) {
                 if ((uint8_t)sub_142cfcf50(v13, &local_78) != 0 && v8->f0x384_8 == 0) {

@@ -27,7 +27,7 @@ int32_t sub_14193cc40(struct class_1465be500 *a1)
     uint32_t v2;
 
     v1 = (struct s_14193cc40_32 *)a1->f0x58_64;
-    sub_140bbc950(v1->f0x1dc_32, v1->f0x1e0_64, 40, a1->f0x48_64 + 16);
+    sub_140bbc950(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), 40, ((void *)(a1->f0x48_64 + 16)));
     a1->f0x30_32 = 0;
     v2 = *(uint32_u *)&g_14a95835c;
     a1->f0x60_32 = v2;

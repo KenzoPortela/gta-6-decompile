@@ -21,7 +21,7 @@ uint64_t sub_1417fe8f0(struct s_140ea9560_0 *a1, void *a2, struct s_140ea9c60_1 
     v1 = *(uint32_u *)local_30;
     if ((v1 & 0x1e) > 9) {
         if ((v1 >> 9) & 1) {
-            sub_141a1bbd0(local_30,   &v2);
+            ((uint128_t (*)(FD_ANYARGS))sub_141a1bbd0)(local_30,   &v2);
         } else {
             v2 = sub_145282af0(local_30);
         }

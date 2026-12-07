@@ -29,7 +29,7 @@ struct class_1463fe730 *class_1463fe730::ctor(struct class_1463fe730 *a2)
     struct s_141793010_32 *v13;
     struct s_14282d550_1 *v14;
 
-    self->vt = (void *)&g_1463fe730;
+    self->vt = ((struct class_1463fe730_vtbl *)((void *)&g_1463fe730));
     *(v256_u *)&self->f0x10_32 = v256(0, 0, 0, 0);
     self->f0x8_32 = a2->f0x8_32;
     if ((void *)a2 == self) {
@@ -53,9 +53,9 @@ struct class_1463fe730 *class_1463fe730::ctor(struct class_1463fe730 *a2)
             v7 = (uint64_t)v5 << 5;
             v8 = 0;
             for (;;) {
-                v9 = v6 + v8;
-                if (*(uint16_u *)(v9 + 26) != 0) {
-                    v10 = *(uint64_u *)(v9 + 16);
+                v9 = ((char *)(v6)) + v8;
+                if (*(uint16_u *)(((char *)(v9)) + 26) != 0) {
+                    v10 = *(uint64_u *)(((char *)(v9)) + 16);
                     if (v10 != 0) {
                         sub_144d9c130(v10);
                     }
@@ -71,20 +71,20 @@ struct class_1463fe730 *class_1463fe730::ctor(struct class_1463fe730 *a2)
         return self;
     }
     v12 = (void *)a2->f0x28_64;
-    sub_14290f6d0((void *)self + 32, v11);
+    sub_14290f6d0(((struct s_1416d2660_33 *)(((char *)((void *)self)) + 32)), v11);
     v13 = (struct s_141793010_32 *)(self->f0x28_64 + 16);
-    v14 = v12 + 16;
+    v14 = ((struct s_140040120_33 *)(((char *)(v12)) + 16));
     v15 = (uint64_t)v11 << 5;
     do {
         if ((uint64_t)v13 != 16) {
-            *(uint32_u *)((void *)v13 - 16) = *(uint32_u *)((void *)v14 - 16);
-            *(uint8_t *)((void *)v13 - 8) = *(uint8_t *)((void *)v14 - 8);
+            *(uint32_u *)(((char *)((void *)v13)) - 16) = *(uint32_u *)(((char *)((void *)v14)) - 16);
+            *(uint8_t *)(((char *)((void *)v13)) - 8) = *(uint8_t *)(((char *)((void *)v14)) - 8);
             v13->f0x0_64 = 0;
             v13->f0x8_32 = 0;
             sub_14282d550(v13, v14);
         }
-        v13 = (void *)v13 + 32;
-        v14 = (void *)v14 + 32;
+        v13 = ((struct s_140a9d040_1 *)(((char *)((void *)v13)) + 32));
+        v14 = ((struct s_140040120_33 *)(((char *)((void *)v14)) + 32));
         v15 = v15 - 32;
     } while (v15 != 0);
     self->f0x24_32 = v11;

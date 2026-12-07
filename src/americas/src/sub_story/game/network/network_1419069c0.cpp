@@ -17,7 +17,7 @@ int8_t class_1463e9220::vf3(struct s_14154a160_1 *a2)
 
     v1 = this->f0x10_32;
     if (v1 != 0) {
-        v2 = (void *)sub_14154a1a0(a2->f0x10_64, v1);
+        v2 = (void *)sub_14154a1a0(((struct s_140019090_34 *)(a2->f0x10_64)), v1);
         if (v2 != NULL) {
             *(ptr_u *)local_38 = local_48;
             *(ptr_u *)&local_38[8] = (void *)sub_141906ad0;

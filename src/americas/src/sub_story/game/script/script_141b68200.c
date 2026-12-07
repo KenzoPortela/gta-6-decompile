@@ -19,7 +19,7 @@ uint64_t sub_141b68200(struct s_141b68200_0 *a1, uint64_t a2)
     v3 = (uint64_t)v1 * 9 + (uint64_t)v1 * 18 + v1;
     for (;;) {
         if (v2->f0x0_32 == (uint32_t)a2) {
-            sub_1430198c0(v2, a2);
+            ((void (*)(FD_ANYARGS))sub_1430198c0)(v2, a2);
         }
         v2 = (void *)v2 + 28;
         v4 = v3 - 28;

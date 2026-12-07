@@ -13,7 +13,7 @@ int32_t class_1463255a0::vf1(void *a2)
     uint8_t local_20[8];
 
     v1 = this->f0x8_32;
-    v2 = *(ptr_u *)a2;
+    v2 = ((struct s_140003340_34 *)(*(ptr_u *)a2));
     if (v1 == 0) {
         v3 = v2->f0x10_32;
         v4 = v3;
@@ -23,5 +23,5 @@ int32_t class_1463255a0::vf1(void *a2)
     }
     *(uint32_u *)&local_20[4] = v3;
     sub_140019da0(v4, local_20);
-    return sub_141905830(v2, local_20, this->f0xc_32, this->f0x10_32);
+    return sub_141905830(((struct s_140868c30_0 *)(v2)), local_20, this->f0xc_32, this->f0x10_32);
 }

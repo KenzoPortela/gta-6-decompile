@@ -29,7 +29,7 @@ void sub_141af1ec0(void *a1)
             v3 = local_8;
         }
     }
-    sub_141af1f50(v3 + 8, v1->f0x8_32, v1->f0x10_32, v1->f0x18_32);
+    ((void (*)(FD_ANYARGS))sub_141af1f50)(v3 + 8, v1->f0x8_32, v1->f0x10_32, v1->f0x18_32);
     return;
 }
 

@@ -34,7 +34,7 @@ uint64_t sub_1419cb800(struct class_146663950 *a1)
     v6 = (int32_t)(a1->f0xd0_32 << 7) >> 25;
     v7 = v4->f0x30_32;
     v8 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
-    sub_1419cb9f0(v1, (((v3 >> 22) ^ ((v8 >> 17) & 0x3ff)) | ((v8 & v7) ^ v7)) == 0 ? v5 * v4->f0x8_32 + v4->f0x0_64 : 0, a1->f0x310_32, 1,   &v9);
+    ((uint128_t (*)(FD_ANYARGS))sub_1419cb9f0)(v1, (((v3 >> 22) ^ ((v8 >> 17) & 0x3ff)) | ((v8 & v7) ^ v7)) == 0 ? v5 * v4->f0x8_32 + v4->f0x0_64 : 0, a1->f0x310_32, 1,   &v9);
     v10 = sub_141557480(v1, (__clobbered_rdx & 0xffffffffffffff00) | 1);
     if (v6 == 7 || v6 == 16) {
         v11 = sub_1450aa1a0(v1->f0x9c_32, 1);

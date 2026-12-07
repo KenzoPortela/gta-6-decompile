@@ -250,7 +250,7 @@ void sub_141b5e5d0(struct s_141b5e5d0_0 *a1, struct s_141b5e5d0_1 *a2)
     v39 = a2->f0xc4_32;
     if (v39 - 6 > 4) {
         v40 = a2->f0xd0_f32;
-        sub_1410ced30(v39, a2->f0xd4_32,   &v41);
+        ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v39, a2->f0xd4_32,   &v41);
         v42 = as_f32((uint32_t)v41) * v40;
     } else {
         v42 = a2->f0xd8_f32;

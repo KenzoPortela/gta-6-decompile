@@ -164,7 +164,7 @@ void sub_141b39de0(struct s_141b39de0_0 *a1, struct s_141b39de0_1 *a2, uint8_t a
             v35 = 4;
         } else {
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-                sub_1455db994(4);
+                ((void (*)(FD_ANYARGS))sub_1455db994)(4);
                 v34 = *(ptr_u *)*(uint64_u *)&local_12c[4];
             }
             if (v34->f0x88_64 == 0) {

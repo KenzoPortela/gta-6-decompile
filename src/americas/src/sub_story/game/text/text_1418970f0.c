@@ -192,7 +192,7 @@ void sub_141897250(struct s_141897250_0 *a1)
         v23 = v24;
     }
     *(uint64_u *)v22 = v23->f0x140_64;
-    sub_144d9c130(v23, 72);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v23, 72);
     v19->f0x56f8_32 = v19->f0x56f8_32 - 1;
     return;
 }

@@ -74,7 +74,7 @@ int32_t sub_1419cf770(struct s_140115800_0 *a1, void *a2, void *a3, void *a4, ui
     }
     if (!v10) {
         sub_140115780(v9);
-        sub_144d9c130(v9, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 40);
     }
     if (v14) {
         sub_144ec6670();

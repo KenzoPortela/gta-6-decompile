@@ -18,7 +18,7 @@ void sub_141885ba0(struct s_141885ba0_0 *a1, uint8_t a2)
     if (a1->f0xad_8 == a2) {
         return;
     }
-    v1 = (struct s_1404f0cc0_1 *)sub_140007d70(a1->f0x40_64);
+    v1 = (struct s_1404f0cc0_1 *)sub_140007d70(((struct class_1465fb480 *)(a1->f0x40_64)));
     if (a2 == 0) {
         sub_1404f0b00(55, v1);
     } else {

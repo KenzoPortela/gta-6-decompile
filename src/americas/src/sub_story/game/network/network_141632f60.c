@@ -24,11 +24,11 @@ void sub_141632f60(struct class_1466c03b0 *a1, struct s_141632f60_1 *a2, uint128
     }
     v2 = (struct s_141632f60_32 *)sub_141633150(v1);
     if (v2 == NULL) {
-        sub_145e87c50(a3); return;
+        ((uint128_t (*)(FD_ANYARGS))sub_145e87c50)(a3); return;
     }
     v3 = v2->f0x4_32;
     if (v3 <= a1->f0x59c_8) {
-        sub_145e87c50(a3); return;
+        ((uint128_t (*)(FD_ANYARGS))sub_145e87c50)(a3); return;
     }
     sub_141633030(a1, (uint32_t)v3, v2->f0x8_64, a3);
     v4 = a1->f0x59c_8;

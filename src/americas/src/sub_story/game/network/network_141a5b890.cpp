@@ -19,7 +19,7 @@ struct class_14655b9e0 *class_14655b9e0::ctor()
 {
     struct class_14655b9e0 *self = this;
     self->f0x8_32 = 0;
-    self->vt = (void *)&g_14655b9e0;
+    self->vt = ((struct class_14655b9e0_vtbl *)((void *)&g_14655b9e0));
     ((struct class_146555288 *)((struct class_146555288 *)((uint64_t)self + 16)))->ctor();
     self->f0x68_32 = 0;
     self->f0x60_64 = (uint64_t)&g_14655b970;

@@ -16,7 +16,7 @@ void *sub_14172c920(uint32_t a1, void *a2, uint8_t a3)
     v1 = (struct class_1466978a0 *)sub_1407f2880(48);
     if (v1 != NULL) {
         ((struct class_1466950a0 *)((struct class_1466950a0 *)v1))->ctor();
-        v1->vt = (void *)&g_1466978a0;
+        v1->vt = ((struct class_1466978a0_vtbl *)((void *)&g_1466978a0));
         v1->f0x18_32 = a1;
         v1->f0x20_64 = (uint64_t)a2;
         v1->f0x28_8 = a3;

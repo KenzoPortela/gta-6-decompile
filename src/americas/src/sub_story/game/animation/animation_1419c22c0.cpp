@@ -15,7 +15,7 @@ uint64_t class_1466c1590::vf138()
     struct s_1419c22c0_32 *v1;
     struct s_145415650_0 *v2;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = (struct s_1419c22c0_32 *)this->f0x10_64;
     if (v1 != NULL) {
         v2 = (struct s_145415650_0 *)sub_144ec2d10(v1->f0x9c_32);
@@ -26,5 +26,5 @@ uint64_t class_1466c1590::vf138()
             }
         }
     }
-    return sub_144ecf9b0();
+    return ((uint64_t)(sub_144ecf9b0()));
 }

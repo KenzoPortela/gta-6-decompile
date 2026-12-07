@@ -140,7 +140,7 @@ L_b15:
             if (v19 == NULL) break;
             v20 = v19 + v11->f0x8_32 * (uint32_t)v12;
             if (v11->f0x18_64 != 0) {
-                sub_14004c030(v11, v20, 1);
+                ((uint64_t (*)(FD_ANYARGS))sub_14004c030)(v11, v20, 1);
             }
             sub_1450cb0c0(v20, (void *)v9 + 6280, a1->f0x8_16);
             v21 = *(ptr_u *)&g_14abbf370;

@@ -18,8 +18,8 @@ void sub_141a75290(struct s_141a75290_0 *a1, struct s_141a75290_1 *a2)
         v2 = (void *)a1->f0xa0_64;
         v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         do {
-            ((fn_t)*(uint64_u *)(v2 + 8))(*(uint64_u *)v2);
-            v2 = v2 + 16;
+            ((fn_t)*(uint64_u *)(((char *)(v2)) + 8))(*(uint64_u *)v2);
+            v2 = ((char *)(v2)) + 16;
         } while ((uint64_t)v2 != v3);
     }
     ((struct class_1465449c0 *)((struct class_1465449c0 *)a2))->vf2();

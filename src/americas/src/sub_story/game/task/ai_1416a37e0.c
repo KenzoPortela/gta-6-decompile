@@ -36,7 +36,7 @@ uint64_t sub_1416a37e0(struct s_1416a37e0_0 *a1)
             return   (uint64_t)rax;
         }
     }
-    return sub_1416a3870(rax);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1416a3870)(rax);
 }
 
 void sub_1416a3870(struct s_1416a3870_0 *a1)

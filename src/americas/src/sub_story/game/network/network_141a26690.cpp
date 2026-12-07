@@ -24,9 +24,9 @@ void sub_141a26690(uint64_t a1, uint64_t a2, uint64_t a3)
         do {
             v5 = (void *)(v3 + v4);
             v6 = (a3 & 0xffffffffffffff00) | *(uint8_t *)v5;
-            v7 = *(uint8_t *)(v5 - 1);
-            local_38 = *(uint128_u *)(v5 - 17);
-            sub_141a26700(&local_38, v7, v6);
+            v7 = *(uint8_t *)(((char *)(v5)) - 1);
+            local_38 = *(uint128_u *)(((char *)(v5)) - 17);
+            sub_141a26700(((struct s_140007b80_0 *)(&local_38)), v7, v6);
             v4 = v4 + 20;
             a3 = __clobbered_r8;
         } while (v2 != v4);
@@ -48,7 +48,7 @@ int32_t sub_141a26700(struct s_141a26700_0 *a1, uint8_t a2, uint32_t a3)
     *(uint64_u *)local_28 = v1;
     *(uint64_u *)&local_28[8] = v2;
     if (v1 != 0) {
-        v3 = (struct s_141a26700_32 *)sub_14133bbd0(local_28);
+        v3 = (struct s_141a26700_32 *)sub_14133bbd0(((struct s_1404372d0_0 *)(local_28)));
         if (v3 != NULL) {
             v4 = ((uint64_t)a3 & 0xffffffffffffff00) | 1;
             if ((uint8_t)((struct class_1462e6510 *)((struct class_1462e6510 *)v3))->class_14633e180__vf124_off1(10.0f, 1, 0.0, 0, 0, 0, 0, a2, (uint8_t)a3) != 0) {

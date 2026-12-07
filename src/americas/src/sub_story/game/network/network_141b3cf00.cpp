@@ -20,7 +20,7 @@ uint64_t class_1463b4f30::vf94(uint8_t a2)
     v2 = (void *)this->f0x2538_64;
     v3 = 0;
     for (;;) {
-        v4 = *(ptr_u *)(v2 + (v3 << 3));
+        v4 = ((struct s_141b3cf00_32 *)(*(ptr_u *)(((char *)(v2)) + (v3 << 3))));
         if (v4 != NULL) break;
         v3 = v3 + 1;
         if (v1 == v3) {
@@ -48,7 +48,7 @@ uint64_t class_1463b4f30::vf94(uint8_t a2)
             if (v3 >= v1) {
                 return this->vt->vf33(this);
             }
-            v4 = *(ptr_u *)(v2 + (v8 << 3) + 8);
+            v4 = ((struct s_141b3cf00_32 *)(*(ptr_u *)(((char *)(v2)) + (v8 << 3) + 8)));
             v8 = v3;
         } while (v4 == NULL);
     }

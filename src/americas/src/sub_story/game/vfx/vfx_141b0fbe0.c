@@ -14,5 +14,5 @@ uint64_t sub_141b0fbe0(uint64_t a1, uint64_t a2, uint64_t a3)
         sub_1402675a0(&g_146cb4b08, 4, __noarg, 16, 0x8fbe6377, 0);
         return 0;
     }
-    return sub_140104070(v1, a1, 0);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140104070)(v1, a1, 0);
 }

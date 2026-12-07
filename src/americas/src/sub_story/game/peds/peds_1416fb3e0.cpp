@@ -9,8 +9,8 @@ int32_t class_1463339b0::vf29()
 {
     struct s_1416fb420_0 *v1;
 
-    sub_144ecf9d0(this);
-    v1 = (struct s_1416fb420_0 *)sub_14165dcf0(this->f0x10_64, this->f0x230_64);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
+    v1 = (struct s_1416fb420_0 *)sub_14165dcf0(((struct s_1400016d0_33 *)(this->f0x10_64)), ((struct class_146333980 *)(this->f0x230_64)));
     if (v1 != NULL) {
         sub_1416fb420(v1, this);
     }

@@ -9,7 +9,7 @@
 
 void sub_141788870(uint64_t a1, void *a2)
 {
-    sub_141788880(a1, a2); return;
+    sub_141788880(a1, ((uint64_t)(a2))); return;
 }
 
 void sub_141788880(uint64_t a1, uint64_t a2)

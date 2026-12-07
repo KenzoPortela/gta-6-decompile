@@ -87,7 +87,7 @@ uint64_t sub_141b86150(struct class_146627820 *a1, struct class_146627bd0 *a2, u
     if (v12 != 0) {
         v13 = 0;
         do {
-            sub_1401272f0(*(uint64_u *)(a1->f0x2768_64 + (v13 << 3)), 0);
+            ((uint64_t (*)(FD_ANYARGS))sub_1401272f0)(*(uint64_u *)(a1->f0x2768_64 + (v13 << 3)), 0);
             v13 = v13 + 1;
         } while (v13 < a1->f0x2764_32);
     }

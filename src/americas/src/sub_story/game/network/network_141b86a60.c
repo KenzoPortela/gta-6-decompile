@@ -143,7 +143,7 @@ void sub_141b86a60(struct class_14655d520 *a1)
     if (v23 == 0) {
         v25 = *(ptr_u *)&g_1498f8598;
         if (v25 != NULL) {
-            v26 = (struct class_14655d520 *)sub_140104070(v25, 312, 0);
+            v26 = (struct class_14655d520 *)((uint64_t (*)(FD_ANYARGS))sub_140104070)(v25, 312, 0);
             if (v26 != NULL) {
                 v27 = 1;
                 goto L_b51;
@@ -178,7 +178,7 @@ void sub_141b86a60(struct class_14655d520 *a1)
         v37 = v35 + 1;
         *(uint32_u *)&g_149a4352c = v35 + (uint64_t)-(v37 >= v36 ? v36 : 0) + 1;
         *(uint32_u *)&g_149a43524 = *(uint32_u *)&g_149a43524 + 1;
-        sub_144d9dab0(&g_149a434f0, (uint8_t)v37);
+        ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149a434f0, (uint8_t)v37);
     } else {
         v27 = v23;
     }
@@ -187,7 +187,7 @@ void sub_141b86a60(struct class_14655d520 *a1)
     }
     v38 = *(ptr_u *)&g_1498f8598;
     if (v38 != NULL) {
-        v39 = (struct class_14655d520 *)sub_140104070(v38, 312, 0);
+        v39 = (struct class_14655d520 *)((uint64_t (*)(FD_ANYARGS))sub_140104070)(v38, 312, 0);
         if (v39 != NULL) {
             v40 = 1;
             goto L_b55;
@@ -222,9 +222,9 @@ L_b55:
     v46 = v44 + 1;
     *(uint32_u *)&g_149a43544 = v44 + (uint64_t)-(v46 >= v45 ? v45 : 0) + 1;
     *(uint32_u *)&g_149a4353c = *(uint32_u *)&g_149a4353c + 1;
-    sub_144d9dab0(&g_149a434f0, (uint8_t)v46);
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149a434f0, (uint8_t)v46);
     return;
 L_b46:
-    sub_1402675a0(v29, v30, __noarg, v31, local_78, local_70, v28);
+    ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(v29, v30, __noarg, v31, local_78, local_70, v28);
     return;
 }

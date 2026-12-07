@@ -74,11 +74,11 @@ int32_t sub_141bb5040(struct s_141bb5040_0 *a1, struct s_141bb5040_1 *a2, uint12
                 sub_145016ec0(a2, &local_108);
                 v14 = local_108;
                 v15 = *(uint128_t *)local_138;
-                sub_140a92ee0(*(uint64_u *)v4,   &v16);
-                sub_140a92ee0(a2,   &v17);
+                ((void (*)(FD_ANYARGS))sub_140a92ee0)(*(uint64_u *)v4,   &v16);
+                ((void (*)(FD_ANYARGS))sub_140a92ee0)(a2,   &v17);
                 sub_145016ec0(*(uint64_u *)v4, local_138);
                 v18 = *(float_u *)&local_138[8];
-                sub_145016ec0(a2, local_118,   &v19);
+                ((void (*)(FD_ANYARGS))sub_145016ec0)(a2, local_118,   &v19);
                 v20 = v18 - *(float_u *)&local_118[8];
                 if (f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v20) ^ u128(0x8000000080000000, 0x8000000080000000))), v20) > 3.0f) {
                     return 0;

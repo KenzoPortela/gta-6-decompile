@@ -23,7 +23,7 @@ void class_14630f060::sub_1416a5250()
         v3 = (uint32_t)v1 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v2 + v4);
+            v5 = *(ptr_u *)(((char *)(v2)) + v4);
             if (v5 != NULL) {
                 VCALL(v5, 0)(v5, 1);
             }
@@ -33,18 +33,18 @@ void class_14630f060::sub_1416a5250()
     v6 = (struct s_14586f080_0 *)this->f0x78_64;
     if (v6 != NULL) {
         sub_14586f080(v6);
-        sub_144d9c130(v6, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 32);
     }
     v7 = (struct s_1422f82d0_0 *)this->f0x90_64;
     if (v7 != NULL) {
-        sub_1422f8230((void *)v7 + 16);
+        sub_1422f8230(((struct s_140003fc0_0 *)(((char *)((void *)v7)) + 16)));
         sub_1422f82d0(v7);
-        sub_144d9c130(v7, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 48);
     }
     v8 = (struct s_1416a5250_32 *)this->f0x140_64;
     if (v8 != NULL) {
-        sub_14402b650(v8->f0x8_64);
-        sub_144d9c130(v8, 16);
+        sub_14402b650(((struct s_140003fc0_0 *)(v8->f0x8_64)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 16);
     }
     v9 = (void *)this->f0xe8_64;
     if (v9 != NULL) {

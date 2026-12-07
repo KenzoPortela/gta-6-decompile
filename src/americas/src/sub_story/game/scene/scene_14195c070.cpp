@@ -10,7 +10,7 @@
 
 uint64_t class_1465ec240::vf10()
 {
-    return sub_14195c080((void *)this + 8);
+    return sub_14195c080(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 8)));
 }
 
 uint64_t sub_14195c080(struct s_14195c080_0 *a1)
@@ -27,7 +27,7 @@ uint64_t sub_14195c080(struct s_14195c080_0 *a1)
     if (v3 != 0) {
         v4 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf)))) break;
             v5 = v4 + 1;
             if (v3 == v5) {
                 v4 = v3;
@@ -43,7 +43,7 @@ uint64_t sub_14195c080(struct s_14195c080_0 *a1)
     if (v7 == (uint64_t)(v1 & 0xfffffff) * 400) {
         return v6;
     }
-    v8 = v2 + (v7 + 16);
+    v8 = ((struct s_14195c080_32 *)(((char *)(v2)) + (v7 + 16)));
     v9 = v3;
     v10 = v1;
     for (;;) {
@@ -60,7 +60,7 @@ uint64_t sub_14195c080(struct s_14195c080_0 *a1)
             }
             if (v4 != v9) {
                 for (;;) {
-                    if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf)))) break;
+                    if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf)))) break;
                     v14 = v4 + 1;
                     if (v9 == v14) {
                         v4 = v9;
@@ -75,7 +75,7 @@ uint64_t sub_14195c080(struct s_14195c080_0 *a1)
             v16 = v15 << 4;
             if (v4 != v16) {
                 for (;;) {
-                    if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf)))) {
+                    if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf)))) {
                         v10 = v15;
                         v9 = v16;
                         break;
@@ -100,7 +100,7 @@ uint64_t sub_14195c080(struct s_14195c080_0 *a1)
                     if (v18 == v9) break;
                     v4 = v18;
                 } else {
-                    if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v18 >> 4) * 400 + (v18 & 0xf)))) {
+                    if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v18 >> 4) * 400 + (v18 & 0xf)))) {
                         v4 = v18;
                         goto L_b11;
                     }
@@ -113,7 +113,7 @@ uint64_t sub_14195c080(struct s_14195c080_0 *a1)
         }
     L_b11:
         v19 = (v4 & 0xf) * 24 + (uint64_t)(v4 >> 4) * 400;
-        v8 = v2 + v19 + 16;
+        v8 = ((struct s_14195c080_32 *)(((char *)(v2)) + v19 + 16));
         v6 = (uint64_t)(v10 & 0xfffffff) * 400;
         if (v19 == v6) break;
     }

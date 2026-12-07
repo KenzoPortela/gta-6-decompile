@@ -339,7 +339,7 @@ void sub_141b81270(struct s_141b81270_0 *a1, struct s_141b81270_1 *a2, struct s_
     if ((v16 >> 12) & 1) {
         a1->f0x0_32 = v16 & 0xffffefff;
     }
-    sub_141b98a30(a2,   &v17);
+    ((void (*)(FD_ANYARGS))sub_141b98a30)(a2,   &v17);
     v18 = a1->f0x4_32;
     v19 = *(float_u *)(g_14616c700 + ((uint64_t)(((uint8_t)v18 & 0xf) == 0) << 2)) / as_f32((uint32_t)v17);
     if (a3 == NULL) {

@@ -11,7 +11,7 @@ struct class_14619f590 *class_14619f590::ctor()
     uint32_t v1;
 
     ((struct class_146310470 *)((struct class_146310470 *)self))->ctor();
-    self->vt = (void *)&g_14619f590;
+    self->vt = ((struct class_14619f590_vtbl *)((void *)&g_14619f590));
     self->f0x8_64 = (uint64_t)&g_14619f8e8;
     self->f0x10_64 = (uint64_t)&g_14619f8f8;
     self->f0x18_64 = (uint64_t)&g_14619f908;
@@ -22,6 +22,6 @@ struct class_14619f590 *class_14619f590::ctor()
     self->f0x1cc_16 = 0;
     self->f0x1ce_8 = 0;
     v1 = atomic_or32((uint64_t)&self->f0x148_32, 2);
-    sub_14066a740(self);
+    sub_14066a740(((struct class_146311690 *)(self)));
     return self;
 }

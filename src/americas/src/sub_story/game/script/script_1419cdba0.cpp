@@ -22,7 +22,7 @@ uint64_t class_1463b57f0::vf9(struct s_1401013c0_1 *a2, struct s_1401013c0_1 *a3
     if (v1 != NULL) {
         v1 = (struct s_1419cdba0_32 *)sub_140adfb80(v1->f0x9c_32);
         if (v1 != NULL) {
-            return sub_141b6fbe0(v1, 59, 0);
+            return sub_141b6fbe0(((struct s_140073c90_0 *)(v1)), 59, 0);
         }
     }
     return (uint64_t)v1;

@@ -75,7 +75,7 @@ break_b4:
         if (v15 != NULL) {
             do {
                 v16 = (struct s_141a992b0_33 *)v15->f0x10_64;
-                sub_144d9c130(v15, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v15, 24);
                 v12 = v12 - 1;
                 v15 = v16;
             } while (v15 != NULL);

@@ -113,7 +113,7 @@ void sub_1416f2c20(struct s_1416f2c20_0 *a1)
                 a1->f0x2018_64 = 0;
             }
             sub_1412a95f0(a1, 0);
-            sub_140465670(&g_149e581a8, 0); return;
+            ((void * (*)(FD_ANYARGS))sub_140465670)(&g_149e581a8, 0); return;
         }
         v12 = v8;
         v13 = atomic_cas32((uint64_t)&g_149e581a8, v8, v8 + 0x10000);

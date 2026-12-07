@@ -29,18 +29,18 @@ int32_t class_146319a00::vf14(struct s_14052fe70_1 *a2)
     }
     v2 = (struct s_141b46600_33 *)a2->f0x10_64;
     v3 = v1->f0x8_8;
-    sub_14052fbe0(v2->f0x0_32, v2->f0x8_64, local_50, 5);
-    sub_14052fbe0(v2->f0x0_32, v2->f0x8_64, local_60, 7);
-    if ((uint8_t)sub_14530d6f0(local_60) == 0) {
-        sub_141b467b0(v2, a2, this->f0x8_32, "onScreenPOILinkage", 7, 3, 0);
-        sub_14052fbe0(v2->f0x0_32, v2->f0x8_64, local_40, 7);
-        sub_14052fcd0(local_60, local_40);
+    sub_14052fbe0(v2->f0x0_32, ((void *)(v2->f0x8_64)), ((struct class_14658ff50 *)(local_50)), 5);
+    sub_14052fbe0(v2->f0x0_32, ((void *)(v2->f0x8_64)), ((struct class_14658ff50 *)(local_60)), 7);
+    if ((uint8_t)sub_14530d6f0(((struct s_14052fd40_0 *)(local_60))) == 0) {
+        sub_141b467b0(v2, a2, this->f0x8_32, ((uint64_t)("onScreenPOILinkage")), 7, 3, 0);
+        sub_14052fbe0(v2->f0x0_32, ((void *)(v2->f0x8_64)), ((struct class_14658ff50 *)(local_40)), 7);
+        sub_14052fcd0(((struct s_14052fd40_0 *)(local_60)), ((struct s_14052fd10_1 *)(local_40)));
         ((struct class_1461ac380 *)((struct class_1461ac380 *)local_40))->dtor();
         a2->f0x25_8 = 1;
         if (v3 != 4) {
             v4 = (uint64_t)local_60;
             v5 = 0;
-            sub_1405915e0(*(uint64_u *)(v4 + 8), v5);
+            sub_1405915e0(((struct s_14052fd70_32 *)(*(uint64_u *)(v4 + 8))), v5);
             goto L_b4;
         }
         v2->f0x44_16 = 7;
@@ -51,13 +51,13 @@ int32_t class_146319a00::vf14(struct s_14052fe70_1 *a2)
         v9 = v7 == 4;
         if (v7 == v3 || (v8 | v9) == 0) goto L_b4;
         v2->f0x44_16 = ((uint64_t)v8 << 1) + 5;
-        sub_141b46760(local_60,   &v10);
+        ((int8_t (*)(FD_ANYARGS))sub_141b46760)(local_60,   &v10);
         v6 = v10;
     }
-    v11 = sub_141b46760(local_50);
-    sub_1405915e0(*(uint64_u *)&local_60[8], (uint32_t)v11);
+    v11 = sub_141b46760(((struct s_14052fd40_0 *)(local_50)));
+    sub_1405915e0(((struct s_14052fd70_32 *)(*(uint64_u *)&local_60[8])), (uint32_t)v11);
     v12 = (uint64_t)local_50;
-    sub_1405915e0(*(uint64_u *)(v12 + 8), v6);
+    sub_1405915e0(((struct s_14052fd70_32 *)(*(uint64_u *)(v12 + 8))), v6);
 L_b4:
     ((struct class_1461ac380 *)((struct class_1461ac380 *)local_60))->dtor();
     ((struct class_1461ac380 *)((struct class_1461ac380 *)local_50))->dtor();

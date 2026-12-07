@@ -79,7 +79,7 @@ void sub_141960020(struct s_141960020_0 *a1)
                 v16 = local_1b8;
                 local_1a8 = 0;
                 local_198 = v16;
-                sub_1453b0680(7, (uint32_t)v12, &local_198, &local_1a8, v15,   &v17);
+                ((float (*)(FD_ANYARGS))sub_1453b0680)(7, (uint32_t)v12, &local_198, &local_1a8, v15,   &v17);
                 v18 = v14 + 7752;
                 if (!(*(float_u *)v18 >= 0.0f) || as_f32((uint32_t)v17) > *(float_u *)(v14 + 7756)) {
                     *(uint32_u *)v18 = v12;
@@ -107,7 +107,7 @@ void sub_141960020(struct s_141960020_0 *a1)
                 v24 = local_1b8;
                 local_188 = 0;
                 local_178 = v24;
-                sub_1453b0680(7, (uint32_t)v21, &local_178, &local_188, v23,   &v25);
+                ((float (*)(FD_ANYARGS))sub_1453b0680)(7, (uint32_t)v21, &local_178, &local_188, v23,   &v25);
                 v26 = v22 + 7752;
                 if (!(*(float_u *)v26 >= 0.0f) || as_f32((uint32_t)v25) > *(float_u *)(v22 + 7756)) {
                     *(uint32_u *)v26 = v21;

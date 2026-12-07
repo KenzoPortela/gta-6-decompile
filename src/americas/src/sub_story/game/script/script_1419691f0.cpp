@@ -40,9 +40,9 @@ void class_146515830::vf7(uint64_t a2, uint128_t a3)
     } else {
         this->f0x8_8 = 1;
     }
-    if ((uint8_t)sub_1409014c0(this, 0) == 0) {
+    if ((uint8_t)sub_1409014c0(((struct class_146514390 *)(this)), 0) == 0) {
         return;
     }
-    sub_140901480(this);
+    sub_140901480(((struct class_146514390 *)(this)));
     return;
 }

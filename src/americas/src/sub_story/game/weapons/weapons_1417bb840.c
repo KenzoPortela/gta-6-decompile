@@ -148,7 +148,7 @@ int32_t sub_1417bb970(void *a1, void *a2)
                 v18 = *(ptr_u *)(v13 + (v17 << 3));
                 while (v18 != NULL) {
                     v19 = (struct s_1417bb970_35 *)v18->f0x8_64;
-                    sub_144d9c130(v18, 16);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 16);
                     v18 = v19;
                 }
                 v17 = v17 + 1;

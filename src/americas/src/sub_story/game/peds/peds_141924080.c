@@ -91,7 +91,7 @@ uint64_t sub_141924080(struct s_141924080_0 *a1)
     case 2: case 15:
         return 3;
     case 3: case 6:
-        v10 = (struct s_140a0ae50_0 *)sub_1452c9e40(a1, 96);
+        v10 = (struct s_140a0ae50_0 *)((uint64_t (*)(FD_ANYARGS))sub_1452c9e40)(a1, 96);
         if (v10 == NULL) {
             return 3;
         }
@@ -118,7 +118,7 @@ uint64_t sub_141924080(struct s_141924080_0 *a1)
         if (v1) {
             return 6;
         }
-        v13 = (struct s_141924080_37 *)sub_144da10f0(a1->f0x9c_32, 96);
+        v13 = (struct s_141924080_37 *)((uint64_t (*)(FD_ANYARGS))sub_144da10f0)(a1->f0x9c_32, 96);
         if (v13 != NULL) {
             v14 = (struct s_141924080_38 *)sub_144f3ea40(v13->f0x668_64, 324);
             if (v14 != NULL) {

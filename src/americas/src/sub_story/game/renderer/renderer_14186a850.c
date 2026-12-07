@@ -45,7 +45,7 @@ uint64_t sub_14186a850(struct s_14186a850_0 *a1, uint128_t a2, uint8_t a3)
     if (v4 == -1) {
         v16 = 0;
     } else {
-        sub_1453e9f20(a1->f0x4_32, a1->f0x8_64, v4,   &v16);
+        ((void * (*)(FD_ANYARGS))sub_1453e9f20)(a1->f0x4_32, a1->f0x8_64, v4,   &v16);
     }
     return sub_1408dc4a0(a1, v2, v1, v16);
 }

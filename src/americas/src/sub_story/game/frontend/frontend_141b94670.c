@@ -533,7 +533,7 @@ int8_t sub_141b95010(struct s_141b95010_0 *a1, struct s_141b95010_1 *a2, struct 
                                 }
                             }
                         }
-                        sub_140133500(*(uint8_t *)local_46, *(uint8_t *)&local_46[1],   &v2);
+                        ((void (*)(FD_ANYARGS))sub_140133500)(*(uint8_t *)local_46, *(uint8_t *)&local_46[1],   &v2);
                     }
                 }
             }

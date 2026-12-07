@@ -34,7 +34,7 @@ int32_t sub_141b6f200(struct s_141b6f200_0 *a1, uint64_t a2, uint32_t a3, void *
         v3 = (void *)a1 + 320;
         local_34 = 0;
         if ((uint8_t)sub_140c016d0(v3, a2, a3, &local_34) == 0) {
-            sub_1402675a0(&g_146cb4b68, 4, __noarg, 1899, 0x4a08dffb, 3, a3);
+            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4b68, 4, __noarg, 1899, 0x4a08dffb, 3, a3);
             sub_1457d1ec0(&g_146cb4b68, 1, 1899, 0x3a2c7fd0);
             v4 = 0;
             sub_144d9dab0(v1);

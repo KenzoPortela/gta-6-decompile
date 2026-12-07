@@ -31,9 +31,9 @@ void sub_141a984e0(struct s_141a984e0_0 *a1, int32_t a2)
                     v6 = *(ptr_u *)(a1->f0x20_64 + ((uint64_t)v5 << 3));
                     a1->f0x1c_32 = v5;
                     *(uint32_u *)local_60 = 0xff2a12b0;
-                    v7 = (void *)VCALL(&a1->f0x10_64, 1)((void *)a1 + 16, local_60);
+                    v7 = (void *)VCALL(&a1->f0x10_64, 1)(((char *)((void *)a1)) + 16, local_60);
                     *(uint32_u *)local_60 = 0xbe179504;
-                    v8 = (void *)VCALL(&a1->f0x10_64, 1)((void *)a1 + 16, local_60);
+                    v8 = (void *)VCALL(&a1->f0x10_64, 1)(((char *)((void *)a1)) + 16, local_60);
                     if (((v8 == NULL) | (v7 == NULL)) == 0) {
                         VCALL(v7, 2)(v7, &local_68);
                         v9 = local_68;
@@ -65,7 +65,7 @@ void sub_141a984e0(struct s_141a984e0_0 *a1, int32_t a2)
                     sub_144fd9d80(*(uint64_u *)local_60);
                     v16 = a1->f0x1c_32;
                     if (v16 != 0) {
-                        memcpy(v15, a1->f0x20_64, (uint64_t)v16 << 3);
+                        memcpy(v15, ((void *)(a1->f0x20_64)), (uint64_t)v16 << 3);
                     }
                     v17 = a1->f0x20_64;
                     sub_144fc9930(local_60, 0);
@@ -81,11 +81,11 @@ void sub_141a984e0(struct s_141a984e0_0 *a1, int32_t a2)
                     v15 = (void *)a1->f0x20_64;
                 }
                 a1->f0x1c_32 = v18 + 1;
-                *(ptr_u *)(v15 + ((uint64_t)(uint32_t)v18 << 3)) = v11;
+                *(ptr_u *)(((char *)(v15)) + ((uint64_t)(uint32_t)v18 << 3)) = v11;
                 *(uint32_u *)local_60 = 0xff2a12b0;
-                v19 = (void *)VCALL(&a1->f0x10_64, 1)((void *)a1 + 16, local_60);
+                v19 = (void *)VCALL(&a1->f0x10_64, 1)(((char *)((void *)a1)) + 16, local_60);
                 *(uint32_u *)local_60 = 0xbe179504;
-                v20 = (void *)VCALL(&a1->f0x10_64, 1)((void *)a1 + 16, local_60);
+                v20 = (void *)VCALL(&a1->f0x10_64, 1)(((char *)((void *)a1)) + 16, local_60);
                 if (v19 != NULL && v20 != NULL) {
                     VCALL(v19, 2)(v19, &local_68);
                     v21 = local_68;
@@ -103,7 +103,7 @@ void sub_141a984e0(struct s_141a984e0_0 *a1, int32_t a2)
         VTCALL(v1, 18)(a1);
     }
     v23 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 15))(a1);
-    sub_145eaf260(a1, v23 > 1);
+    sub_145eaf260(((struct s_145eaf260_0 *)(a1)), v23 > 1);
     v24 = 0;
     while (v23 != v24) {
         sub_142396d90(a1, v24, 0);

@@ -31,7 +31,7 @@ void sub_141b713d0(void *a1, struct s_141b713d0_1 *a2, uint64_t a3, void *a4)
             v5 = local_24;
         } else {
             if ((v2 & 0xffffffffffff) != 0x5f524f4c4f43) goto L_b2;
-            sub_144fc2180(0, a2, 0x5f524f4c4f43,   &v6);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a2, 0x5f524f4c4f43,   &v6);
             v5 = (uint32_t)v6;
         }
         v4 = sub_1422fd830(v1, v5, a1);
@@ -43,7 +43,7 @@ void sub_141b713d0(void *a1, struct s_141b713d0_1 *a2, uint64_t a3, void *a4)
     }
 L_b2:
     if (a2->f0x0_8 != 0 && (a2->f0x1_8 == 0 || a2->f0x2_8 == 0)) {
-        sub_144fc2180(0, a2,   &v7);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a2,   &v7);
         *(uint8_t *)a4 = (uint8_t)sub_141b714b0(v1, (uint32_t)v7, a1);
     }
     return;

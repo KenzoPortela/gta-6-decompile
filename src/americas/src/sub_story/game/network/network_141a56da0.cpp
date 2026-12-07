@@ -15,7 +15,7 @@ struct class_146260250 *class_146260250::vf140()
         v1->f0x130_32 = this->f0x130_32;
         v1->f0x134_32 = this->f0x134_32;
         v1->f0x138_8 = this->f0x138_8;
-        sub_140872380(this, v1, 1);
+        sub_140872380(((struct class_14625cbb0 *)(this)), ((struct class_14625c0a0 *)(v1)), 1);
     }
     return v1;
 }
@@ -23,7 +23,7 @@ struct class_146260250 *class_146260250::vf140()
 struct class_146260250 *class_146260250::ctor()
 {
     ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->ctor();
-    this->vt = (void *)&g_146260250;
+    this->vt = ((struct class_146260250_vtbl *)((void *)&g_146260250));
     this->f0x10_32 = 146;
     this->f0x130_64 = 0xbf8000000001ffff;
     this->f0x138_8 = 0;

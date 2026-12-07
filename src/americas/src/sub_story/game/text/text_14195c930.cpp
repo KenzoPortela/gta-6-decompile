@@ -18,7 +18,7 @@ struct class_1463ed040 *class_1463ed040::vf1(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_148568a78;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_148568a78));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = v1->f0x20_64;
     v4 = ((*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0x7f000000) | v2) + 0x1000000;
@@ -47,9 +47,9 @@ void class_1463ed040::ctor()
     uint64_t v1;
     uint32_t v2;
 
-    this->vt = (void *)&g_1463ed040;
+    this->vt = ((struct class_1463ed040_vtbl *)((void *)&g_1463ed040));
     if (*(uint32_u *)&g_14856bc64 != 0) {
-        v1 = sub_1406151a0(&g_14856bc64);
+        v1 = ((uint64_t)(sub_1406151a0(&g_14856bc64)));
         v2 = atomic_add32(v1, 0xffffffff);
     }
     return;

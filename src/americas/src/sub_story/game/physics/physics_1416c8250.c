@@ -516,7 +516,7 @@ L_b10:
             *(uint8_t *)&local_218[43] = 0;
             *(uint32_u *)&local_218[36] = v92;
             *(uint8_t *)&local_218[44] = (uint8_t)(v93 >> 1);
-            v99 = sub_144eab5a0(v50, (uint8_t)v98);
+            v99 = ((uint64_t (*)(FD_ANYARGS))sub_144eab5a0)(v50, (uint8_t)v98);
             v100 = 1 - *(uint32_u *)&g_148769dc0;
             *(uint8_t *)&local_218[46] = v99;
             *(uint8_t *)&local_218[45] = *(uint8_t *)local_238;
@@ -1434,7 +1434,7 @@ L_b210:
     v339 = sub_140cca1f0(2);
     *(uint32_u *)&local_138[32] = (uint32_t)sub_140cca1f0(4);
     v340 = (uint32_t)sub_140cca1f0(32);
-    v341 = (struct s_1416c8260_96 *)sub_143560960(32);
+    v341 = (struct s_1416c8260_96 *)((void * (*)(FD_ANYARGS))sub_143560960)(32);
     v342 = v341->f0x4_32 << 4;
     if (v342 == 0) {
         v343 = v340;

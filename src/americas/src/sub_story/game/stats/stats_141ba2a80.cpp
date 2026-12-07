@@ -33,7 +33,7 @@ int32_t class_1465c6f60::vf4(struct s_14002dec0_36 *a2)
             v6 = (uint64_t)v4 << 3;
             v7 = 0;
             do {
-                v8 = *(ptr_u *)(v5 + v7);
+                v8 = ((struct s_14029af50_34 *)(*(ptr_u *)(((char *)(v5)) + v7)));
                 if (v8 != NULL) {
                     if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0x23416dd)   != 0) {
                         return sub_1406d3bd0(v8->f0x2c_32, this->f0x10_32);
@@ -52,7 +52,7 @@ int32_t class_1465c6f60::vf4(struct s_14002dec0_36 *a2)
     if (v9 == NULL) {
         return 0;
     }
-    v8 = (struct s_141ba2a80_35 *)sub_141ba2b30(v9->f0x20_64);
+    v8 = (struct s_141ba2a80_35 *)sub_141ba2b30(((struct s_141ba2b30_0 *)(v9->f0x20_64)));
     if (v8 == NULL) {
         return 0;
     }

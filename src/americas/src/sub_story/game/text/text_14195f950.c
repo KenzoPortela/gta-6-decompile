@@ -107,7 +107,7 @@ void sub_14195fb00(uint64_t a1, void *a2, int64_t a3, uint8_t a4)
     v2 = -a3;
     v3 = v2 < 0 ? a3 : v2;
     if (((v3 < 101) & ((~a4 & 3) == 0)) != 0) {
-        v4 = (void *)sub_14375cc70((uint32_t)a1);
+        v4 = (void *)((void * (*)(FD_ANYARGS))sub_14375cc70)((uint32_t)a1);
         if (a2 == NULL || v4 == NULL) {
             return;
         }

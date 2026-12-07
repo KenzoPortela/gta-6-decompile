@@ -68,7 +68,7 @@ void sub_141b15bd0(struct s_141b15bd0_0 *a1)
         v9 = (struct s_14079e350_0 *)a1->f0x40_64;
         v10 = *(ptr_u *)&g_148fdce30;
         sub_141f8b320(local_128, (int8_t)a1->f0x4f_8 < 0 ? (uint64_t)&a1->f0x40_64 : (v9 != NULL ? (uint64_t)v9 : (uint64_t)&g_14678d1bb));
-        sub_144f66800(13, local_128,   &v11);
+        ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(13, local_128,   &v11);
         sub_140d347e0(v10, &local_12c, v11);
         a1->f0x50_32 = local_12c;
     }

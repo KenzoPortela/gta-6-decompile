@@ -123,7 +123,7 @@ struct s_1406dbf50_0 *sub_141716090(struct s_141716090_0 *a1, struct s_141716090
                 v22 = *(ptr_u *)&g_14abb6918;
                 v23 = (uint32_t)(((uint64_t)a2 - v22->f0x0_64) / v22->f0x8_32) & 0x1ffff;
                 *(uint32_u *)v11 = (*(uint32_u *)(v22->f0x28_64 + ((uint64_t)v23 << 2)) & 0xfffe0000) | v23;
-                v24 = sub_144da28f0(a2->f0x9c_32, __noarg);
+                v24 = ((int32_t (*)(FD_ANYARGS))sub_144da28f0)(a2->f0x9c_32, __noarg);
                 v25 = ((uint32_t)(uint8_t)v24 << 13) | (*(uint32_u *)v13 & 0xffffdfff);
                 *(uint32_u *)v13 = v25;
                 v26 = (struct s_141716090_39 *)sub_144e63cf0(a2->f0x20_64, a2->f0x9c_32);
@@ -183,13 +183,13 @@ struct s_1406dbf50_0 *sub_141716090(struct s_141716090_0 *a1, struct s_141716090
     *(uint32_u *)(v4 + 232) = v40;
     *(uint32_u *)v13 = ((uint32_t)(uint8_t)a3 << 12) | v39 | (v35 & 0xffffe7ff);
     *(float_u *)(v4 + 292) = (float)(int64_t)(uint64_t)*(uint32_u *)&g_14abbef40 * 0.001f;
-    *(uint32_u *)(v4 + 288) = (uint32_t)sub_1417164d0(a2, (uint8_t)((v35 >> 18) & 1), v39);
+    *(uint32_u *)(v4 + 288) = (uint32_t)((float (*)(FD_ANYARGS))sub_1417164d0)(a2, (uint8_t)((v35 >> 18) & 1), v39);
     sub_141716700(a1, v5);
     sub_1417165d0(v5);
     sub_141716540(v5);
     *(uint8_t *)(v4 + 100) = 0;
     *(uint16_u *)(v4 + 98) = 0;
-    sub_1406dbf50(v5, -1000.0f,   &v41);
+    ((void (*)(FD_ANYARGS))sub_1406dbf50)(v5, -1000.0f,   &v41);
     sub_1406dbf50(v5, v41);
     return v5;
 }

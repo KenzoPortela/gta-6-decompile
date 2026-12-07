@@ -43,7 +43,7 @@ void sub_141758240(struct s_141758240_0 *a1, uint32_t a2, uint32_t a3)
         if (v3 != NULL) {
             v4 = *(uint64_u *)(v1 + 16);
             v5 = *(uint128_t *)v1;
-            sub_144e99350(a1, local_b8, 255);
+            ((void (*)(FD_ANYARGS))sub_144e99350)(a1, local_b8, 255);
             if (v3->f0x4_32 == 0) {
                 v6 = 0xffffffff;
             } else {

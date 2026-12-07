@@ -16,8 +16,8 @@ uint64_t class_1463295c0::vf1(void *a2)
     uint64_t local_30;
     uint8_t local_28[32];
 
-    v1 = *(ptr_u *)a2;
-    v2 = sub_141785aa0(this->f0x8_8, v1);
+    v1 = ((struct s_140003340_34 *)(*(ptr_u *)a2));
+    v2 = sub_141785aa0(this->f0x8_8, ((struct s_1400010f0_32 *)(v1)));
     if ((uint8_t)v2 == 0) {
         v2 = sub_1406ecc50(v1->f0x10_32);
         if (v2 != 0) {
@@ -26,7 +26,7 @@ uint64_t class_1463295c0::vf1(void *a2)
             *(ptr_u *)&local_28[8] = (void *)sub_142ad5330;
             *(ptr_u *)&local_28[16] = (void *)sub_1401167b0;
             *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-            v2 = sub_141b45050(local_28);
+            v2 = sub_141b45050(((struct s_140007b80_0 *)(local_28)));
         }
     }
     return v2;

@@ -37,7 +37,7 @@ void sub_141958c80(struct class_1461fd4e0 *a1, uint32_t a2, uint32_t a3)
         v10 = v9;
         while (v10 != 0x3fffff) {
             if (v2 == v10) {
-                sub_141959040((void *)a1 + 224, v8, 255);
+                ((void (*)(FD_ANYARGS))sub_141959040)((void *)a1 + 224, v8, 255);
                 goto L_b6;
             }
             v8 = (void *)(v7 + ((uint64_t)((uint32_t)(((uint64_t)v8 - v7 + 8) >> 3) & v4) << 3));

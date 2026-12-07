@@ -108,7 +108,7 @@ L_b7:
             return as_f32((uint32_t)insert128(v19, as_u32(f32_min_x86(as_f32((uint32_t)v19), as_f32((uint32_t)v3))), 0, 32));
         }
     }
-    if ((uint8_t)sub_141c22080(v3, 0, 0)   != 0) {
+    if ((uint8_t)((uint64_t (*)(FD_ANYARGS))sub_141c22080)(v3, 0, 0)   != 0) {
         v19 = *(uint32_u *)(a1->f0x1d30_64 + 812);
         return as_f32((uint32_t)insert128(v19, as_u32(f32_min_x86(as_f32((uint32_t)v19), as_f32((uint32_t)v3))), 0, 32));
     }

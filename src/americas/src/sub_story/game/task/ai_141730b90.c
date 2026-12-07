@@ -28,7 +28,7 @@ void sub_141730ba0(uint32_t a1, uint32_t a2, uint64_t a3)
     v3 = (void *)(v2->f0x0_64 + (uint64_t)a2 * 80);
     v4 = *(uint8_t *)(v3 + 74);
     if (v4 != 3) {
-        sub_1402675a0(&g_146c31f30, 4, __noarg, 1373, 0x5e02aa2f, 0x3333, v2->f0x28_32, a1, a2, v4);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31f30, 4, __noarg, 1373, 0x5e02aa2f, 0x3333, v2->f0x28_32, a1, a2, v4);
         sub_1457d1ec0(&g_146c31f30, 1, 1373, 0x18ca3612); return;
     }
     sub_143dda300(v1, v3, a3); return;

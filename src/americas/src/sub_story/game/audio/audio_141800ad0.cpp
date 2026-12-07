@@ -7,7 +7,7 @@
 
 void class_1465f52e0::vf2(void *a2)
 {
-    if ((uint8_t)sub_140018780(this->f0x1290_64, this->f0x1298_64, a2) != 0) {
+    if ((uint8_t)sub_140018780(this->f0x1290_64, ((void *)(this->f0x1298_64)), a2) != 0) {
         return;
     }
     ((struct class_146187fe0 *)((struct class_146187fe0 *)this))->vf2(a2); return;

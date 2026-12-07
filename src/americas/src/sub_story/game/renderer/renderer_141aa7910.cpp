@@ -16,7 +16,7 @@ int8_t class_1465f7200::vf1(uint32_t a2, void *a3)
         v1 = 0;
         v2 = 0;
         do {
-            if ((*(uint64_u *)((void *)this + ((uint64_t)((uint32_t)v1 >> 6) << 3) + 8) >> (v1 & 0x3f)) & 1) {
+            if ((*(uint64_u *)(((char *)((void *)this)) + ((uint64_t)((uint32_t)v1 >> 6) << 3) + 8) >> (v1 & 0x3f)) & 1) {
                 v3 = v2 + 1;
                 this->f0x11_8 = v3;
                 v2 = v3;
@@ -32,7 +32,7 @@ int8_t class_1465f7200::vf1(uint32_t a2, void *a3)
     sub_141aa79f0(this, 0.06f);
     this->f0xa04_32 = (uint32_t)as_u128(powf(this->f0x9fc_32, (uint128_t)this->f0x9f0_32 ^ u128(0x8000000080000000, 0x8000000080000000)));
     this->f0xa08_64 = 0x42c80000;
-    memset((void *)this + 1056, 0, 1024);
+    memset(((char *)((void *)this)) + 1056, 0, 1024);
     return 1;
 }
 

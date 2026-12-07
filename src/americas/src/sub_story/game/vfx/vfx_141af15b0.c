@@ -111,7 +111,7 @@ void sub_141af15b0(struct s_141af15b0_0 *a1, struct s_141af15b0_1 *a2)
                 v28 = a2->f0x4_32;
                 if (v28 == a2->f0x0_32) {
                     v29 = v28 >> 1;
-                    sub_140fdaec0(a2, (v28 > 1 ? v29 : 1) + v28, (uint8_t)v29);
+                    ((void (*)(FD_ANYARGS))sub_140fdaec0)(a2, (v28 > 1 ? v29 : 1) + v28, (uint8_t)v29);
                     v30 = a2->f0x4_32;
                 } else {
                     v30 = v28;

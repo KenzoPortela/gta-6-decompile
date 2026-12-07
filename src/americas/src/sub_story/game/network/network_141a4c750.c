@@ -234,9 +234,9 @@ L_b11:
                 *(uint128_t *)&local_168[48] = v36;
                 *(uint8_t *)&local_168[64] = 1;
                 *(uint8_t *)&local_168[145] = *(uint8_t *)&local_168[145] | 1;
-                sub_1415afc70(&local_68, 255, 4);
+                ((struct s_1415afc70_0 * (*)(FD_ANYARGS))sub_1415afc70)(&local_68, 255, 4);
                 local_68 = v12;
-                sub_14120d460(local_168, a3, 4);
+                ((void * (*)(FD_ANYARGS))sub_14120d460)(local_168, a3, 4);
                 v37 = *(ptr_u *)&g_14abb6918;
                 v38 = (uint32_t)(((uint64_t)a1 - v37->f0x0_64) / v37->f0x8_32) & 0x1ffff;
                 v39 = (*(uint32_u *)(v37->f0x28_64 + ((uint64_t)v38 << 2)) & 0xfffe0000) | v38;

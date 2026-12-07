@@ -11,7 +11,7 @@ uint64_t class_146319c70::vf7(struct s_1419307f0_0 *a2, uint64_t a3, uint8_t a4)
 
     v1 = (struct s_1419307d0_0 *)sub_1419307f0(a2);
     if (v1 != NULL) {
-        v2 = (a4 ^ 1) & ((uint8_t)*(uint16_u *)(sub_140420340(a2) + 84) >> 1);
+        v2 = (a4 ^ 1) & ((uint8_t)*(uint16_u *)(((char *)(sub_140420340(a2))) + 84) >> 1);
         v1 = (struct s_1419307d0_0 *)sub_1419307d0(v1, this->f0x8_64, this->f0x1c_16, this->f0x18_32, v2);
     }
     return (uint64_t)v1;

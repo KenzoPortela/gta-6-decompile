@@ -26,8 +26,8 @@ uint64_t class_1461d9dc0::vf30()
         v3 = (struct s_14174aa50_33 *)v2->f0xf0_64;
         if (v3 != NULL) {
             v4 = (struct s_144dd3550_0 *)sub_144ddb100(5);
-            sub_144dd3330(v3->f0x94_32, &local_14);
-            return sub_144dd3550(v4, local_14, 13);
+            sub_144dd3330(((void *)(v3->f0x94_32)), &local_14);
+            return ((uint64_t)(sub_144dd3550(v4, local_14, 13)));
         }
     }
     return 0;
@@ -44,6 +44,6 @@ uint64_t class_1461d8dd0::vf30()
         return 0;
     }
     v2 = (struct s_144dd3550_0 *)sub_144ddb100(5);
-    sub_144dd3330(v1->f0x14_32, &local_14);
-    return sub_144dd3550(v2, local_14, 13);
+    sub_144dd3330(((void *)(v1->f0x14_32)), &local_14);
+    return ((uint64_t)(sub_144dd3550(v2, local_14, 13)));
 }

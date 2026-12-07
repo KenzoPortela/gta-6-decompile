@@ -25,7 +25,7 @@ struct class_1463feaa0 *class_1463feaa0::ctor(struct class_1463feaa0 *a2, uint8_
     void *v2, *v7, *v8;
     uint64_t v3, v4, v5, v6;
 
-    self->vt = (void *)&g_1463feaa0;
+    self->vt = ((struct class_1463feaa0_vtbl *)((void *)&g_1463feaa0));
     *(uint128_u *)&self->f0x8_32 = 0;
     if ((void *)a2 == self) {
         return self;
@@ -52,15 +52,15 @@ struct class_1463feaa0 *class_1463feaa0::ctor(struct class_1463feaa0 *a2, uint8_
     do {
         v7 = (void *)(v4 + v6);
         if (v7 == NULL) goto continue_b10;
-        v8 = v2 + v6;
+        v8 = ((char *)(v2)) + v6;
         *(uint64_u *)v7 = *(uint64_u *)v8;
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
         if (*(uint64_u *)v5 == 0) {
-            *(uint32_u *)(v7 + 8) = 0;
+            *(uint32_u *)(((char *)(v7)) + 8) = 0;
         }
-        *(uint32_u *)(v7 + 8) = *(uint32_u *)(v8 + 8);
+        *(uint32_u *)(((char *)(v7)) + 8) = *(uint32_u *)(((char *)(v8)) + 8);
     continue_b10:
         v6 = v6 + 16;
     } while (v3 != v6);

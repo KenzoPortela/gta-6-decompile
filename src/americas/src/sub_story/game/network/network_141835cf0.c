@@ -62,7 +62,7 @@ void sub_141835cf0(struct s_141835cf0_0 *a1)
             v3 = (void *)(a1->f0x28_64 + v2 * 80);
             v4 = *(uint16_u *)(v3 + 70);
             v5 = *(uint16_u *)(v3 + 72);
-            sub_144fc2180(14, *(uint64_u *)(v3 + 48),   &v6);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(14, *(uint64_u *)(v3 + 48),   &v6);
             sub_1418363a0(v3, (uint32_t)v6);
             sub_140019da0(*(uint32_u *)(v3 + 44), local_b8);
             if (v4 < 0) {
@@ -307,7 +307,7 @@ void sub_141835cf0(struct s_141835cf0_0 *a1)
         *(uint128_u *)&v83->f0x20_64 = 0;
     }
     sub_1403c9020((void *)v83 + 8);
-    sub_144d9c130(v83, 56);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v83, 56);
     sub_144ec6670();
     sub_141836ac0(a1);
     a1->f0x76_16 = 0;
@@ -322,7 +322,7 @@ void sub_141835cf0(struct s_141835cf0_0 *a1)
             v97 = (v95 >> 17) & 1;
             a1->f0x6e_64 = v_add16x8((uint128_t)a1->f0x6e_64, insert128(insert128(insert128((uint128_t)((v95 >> 14) & 1), (uint16_t)((uint32_t)(uint16_t)v95 >> 15), 16, 16), v96, 32, 16), v97, 48, 16));
             a1->f0x76_16 = a1->f0x76_16 + ((v95 >> 18) & 1);
-            v93->f0xe_16 = (uint16_t)sub_1418363b0(a1, (uint32_t)v94, (uint8_t)v96, (uint8_t)v97);
+            v93->f0xe_16 = (uint16_t)((int16_t (*)(FD_ANYARGS))sub_1418363b0)(a1, (uint32_t)v94, (uint8_t)v96, (uint8_t)v97);
             v94 = v94 + 1;
             v93 = (void *)v93 + 80;
         } while (v92 != v94);
@@ -544,7 +544,7 @@ L_b16:
     v39 = v38 + v36;
     v40 = v36 > 0x1fffffffffffffff - v38 ? 0x1fffffffffffffff : (v39 <= v37 ? v37 : v39);
     if (v40 >> 61 != 0) {
-        sub_14220b8c0(255);
+        ((void (*)(FD_ANYARGS))sub_14220b8c0)(255);
     }
     v41 = v40 << 3;
     if (v40 > 511) {
@@ -983,7 +983,7 @@ void sub_141837030(struct s_141837030_0 *a1, struct s_141837030_1 *a2)
     memset(v6, 0, v4);
     v7 = (int64_t)(int32_t)v2 * 24;
     v8 = (v7 + 15) & 0xfffffffffffffff0;
-    __chkstk((int64_t)(int32_t)v2 * 3);
+    ((void (*)(FD_ANYARGS))__chkstk)((int64_t)(int32_t)v2 * 3);
     v9 = v6 - v8;
     if (v2 != 1) {
         if (v2 == 0) goto L_141837235;

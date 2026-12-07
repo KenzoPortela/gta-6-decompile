@@ -195,7 +195,7 @@ int8_t sub_1417b88b0(struct s_1453d3ce0_0 *a1)
         v12 = v11;
         v11 = NULL;
     } else {
-        sub_140c27880((void *)v1 + 584, local_38, &local_48,   &v12);
+        ((int32_t (*)(FD_ANYARGS))sub_140c27880)((void *)v1 + 584, local_38, &local_48,   &v12);
         if (*(uint8_t *)&local_38[16] == 1) {
             v12 = *(ptr_u *)local_38;
             *(ptr_u *)((void *)v12 + ((uint64_t)*(uint32_u *)&local_38[12] << 4) + 8) = v11;

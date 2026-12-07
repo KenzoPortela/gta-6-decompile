@@ -68,7 +68,7 @@ void sub_1417c8cc0(struct s_1417c8cc0_0 *a1, struct s_1417c8cc0_1 *a2)
                         }
                     }
                     *(uint64_u *)v7 = v8->f0x140_64;
-                    sub_144d9c130(v8, 72);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 72);
                     a1->f0x56f8_32 = a1->f0x56f8_32 - 1;
                     break;
                 }

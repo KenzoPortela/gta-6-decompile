@@ -17,9 +17,9 @@ struct class_146203b30 *class_146203b30::ctor(uint32_t a2, void *a3, uint32_t a4
     v5 = a7;
     v6 = a8;
     ((struct class_1463973c0 *)((struct class_1463973c0 *)this))->ctor();
-    this->vt = (void *)&g_146203b30;
+    this->vt = ((struct class_146203b30_vtbl *)((void *)&g_146203b30));
     this->f0x40_32 = a2;
-    *(uint128_u *)((void *)this + 68) = *(uint128_u *)a3;
+    *(uint128_u *)(((char *)((void *)this)) + 68) = *(uint128_u *)a3;
     this->f0x54_32 = a4;
     this->f0x58_32 = v3;
     this->f0x5c_32 = v4;

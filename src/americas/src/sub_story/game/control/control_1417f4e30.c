@@ -20,7 +20,7 @@ struct s_1417f4e90_0 *sub_1417f4e30(struct s_1417f4e30_0 *a1)
             a1->f0x184c_32 = 0;
         }
     }
-    return sub_1417f4e90(v2, 1, 0);
+    return ((int8_t (*)(FD_ANYARGS))sub_1417f4e90)(v2, 1, 0);
 }
 
 int8_t sub_1417f4e90(struct s_1417f4e90_0 *a1, uint64_t a2)

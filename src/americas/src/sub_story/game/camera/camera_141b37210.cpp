@@ -21,7 +21,7 @@ int32_t class_1461da3a0::vf10()
         if (v3 == NULL) {
             return 0;
         }
-        v2 = sub_140364940(v3 + 16);
+        v2 = sub_140364940(((struct class_146627d10 *)(((char *)(v3)) + 16)));
         if ((*(uint8_t *)(this->f0xa8_64 + 32) & 0x10) != 0 && this->f0xb8_32 == 279) {
             sub_1456b3bb0();
             v2 = (uint32_t)v2;

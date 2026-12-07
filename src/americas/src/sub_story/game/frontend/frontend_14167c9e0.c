@@ -64,7 +64,7 @@ int8_t sub_14167c9e0(struct class_146663950 *a1)
             v11 = *(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2));
             v12 = v11 >> 17;
             v13 = (v11 & v10) ^ v10;
-            v14 = (void *)sub_1450e1790((((v7 >> 22) ^ (v12 & 0x3ff)) | v13) == 0 ? v9 * v8->f0x8_32 + v8->f0x0_64 : 0, v2, (uint8_t)v13, (uint8_t)v12);
+            v14 = (void *)((uint64_t (*)(FD_ANYARGS))sub_1450e1790)((((v7 >> 22) ^ (v12 & 0x3ff)) | v13) == 0 ? v9 * v8->f0x8_32 + v8->f0x0_64 : 0, v2, (uint8_t)v13, (uint8_t)v12);
             if (v14 == NULL) {
                 v15 = 0xffffffff;
             } else {
@@ -90,7 +90,7 @@ int8_t sub_14167c9e0(struct class_146663950 *a1)
                 v23 = *(uint32_u *)(v20->f0x28_64 + ((uint64_t)v21 << 2));
                 v24 = v23 >> 17;
                 v25 = (v23 & v22) ^ v22;
-                if ((uint32_t)sub_144ed5a70((((v19 >> 22) ^ (v24 & 0x3ff)) | v25) == 0 ? v21 * v20->f0x8_32 + v20->f0x0_64 : 0, 2, (uint8_t)v25, (uint8_t)v24)   != -1) {
+                if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144ed5a70)((((v19 >> 22) ^ (v24 & 0x3ff)) | v25) == 0 ? v21 * v20->f0x8_32 + v20->f0x0_64 : 0, 2, (uint8_t)v25, (uint8_t)v24)   != -1) {
                     v26 = (void *)(v18 + 61);
                     *(uint8_t *)v26 = *(uint8_t *)v26 | 8;
                 }

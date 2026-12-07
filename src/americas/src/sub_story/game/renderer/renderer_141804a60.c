@@ -32,13 +32,13 @@ void sub_141804a60(uint32_t a1)
     if (v5 != NULL) {
         v6 = *(uint64_u *)v5;
         if (v6 == 0) {
-            sub_144d9c130(v5, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 16);
             *(uint64_u *)v3 = 0;
         } else {
             sub_144d9c130(v6);
             v7 = *(ptr_u *)v3;
             if (v7 != NULL) {
-                sub_144d9c130(v7, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 16);
             }
             *(uint64_u *)v3 = 0;
         }
@@ -48,13 +48,13 @@ void sub_141804a60(uint32_t a1)
     if (v9 != NULL) {
         v10 = *(uint64_u *)v9;
         if (v10 == 0) {
-            sub_144d9c130(v9, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 16);
             *(uint64_u *)v8 = 0;
         } else {
             sub_144d9c130(v10);
             v11 = *(ptr_u *)v8;
             if (v11 != NULL) {
-                sub_144d9c130(v11, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 16);
             }
             *(uint64_u *)v8 = 0;
         }

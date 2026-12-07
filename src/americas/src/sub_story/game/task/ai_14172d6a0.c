@@ -124,5 +124,5 @@ int32_t sub_14172d6b0(struct s_14172d6b0_0 *a1)
     *(uint128_t *)&local_358[672] = *(uint128_t *)((void *)a1 + 112);
     *(uint8_t *)&local_358[60] = v31;
     *(uint32_u *)&local_358[48] = a1->f0x6c_32;
-    return sub_1402b64e0(local_358, ((uint64_t)v4 & 0xffffffffffffff00) | v30, ((uint64_t)v4 & 0xffffffffffffff00) | v31);
+    return ((int32_t (*)(FD_ANYARGS))sub_1402b64e0)(local_358, ((uint64_t)v4 & 0xffffffffffffff00) | v30, ((uint64_t)v4 & 0xffffffffffffff00) | v31);
 }

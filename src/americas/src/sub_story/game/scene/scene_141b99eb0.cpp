@@ -19,7 +19,7 @@ struct class_1463cb410 *class_1463cb410::vf3(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_148012788;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_148012788));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -49,7 +49,7 @@ void class_1463cb410::ctor_2()
     uint64_t v2, v3;
     struct s_143091ed0_0 *v4;
 
-    this->vt = (void *)&g_1463cb410;
+    this->vt = ((struct class_1463cb410_vtbl *)((void *)&g_1463cb410));
     v1 = this->f0x24_32;
     if (v1 == 0) {
         this->f0x20_64 = 8;
@@ -58,7 +58,7 @@ void class_1463cb410::ctor_2()
     v2 = (uint64_t)v1 << 3;
     v3 = 0;
     for (;;) {
-        v4 = *(ptr_u *)((void *)this + v3 + 40);
+        v4 = ((struct s_140050480_35 *)(*(ptr_u *)(((char *)((void *)this)) + v3 + 40)));
         if (v4 != NULL) {
             sub_143091ed0(v4);
         }

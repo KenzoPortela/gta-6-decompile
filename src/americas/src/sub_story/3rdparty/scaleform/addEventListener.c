@@ -191,7 +191,7 @@ uint64_t sub_141b41e30(struct s_141b41e30_0 *a1, void *a2, struct s_141b41e30_2 
             return v11;
         }
         if ((v11 >> 9) & 1) {
-            sub_141a1bbd0(&local_108,   &v12);
+            ((uint128_t (*)(FD_ANYARGS))sub_141a1bbd0)(&local_108,   &v12);
             return v12;
         }
         v12 = sub_145282af0(&local_108);
@@ -526,7 +526,7 @@ L_b36:
         }
     }
     if ((v83 >> 9) & 1) {
-        sub_141a1bbd0(local_100,   &v12);
+        ((uint128_t (*)(FD_ANYARGS))sub_141a1bbd0)(local_100,   &v12);
         v78 = __clobbered_rdx;
     } else {
         v12 = sub_145282af0(local_100);

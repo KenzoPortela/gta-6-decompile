@@ -13,8 +13,8 @@ struct class_1466ff390 *class_1466ff390::ctor(uint64_t a2)
     struct class_1466ff390 *self = this;
     void *v1;
 
-    ((struct class_1463cd890 *)((struct class_1463cd890 *)self))->ctor(a2);
-    self->vt = (void *)&g_1466ff390;
+    ((struct class_1463cd890 *)((struct class_1463cd890 *)self))->ctor(((void *)(a2)));
+    self->vt = ((struct class_1466ff390_vtbl *)((void *)&g_1466ff390));
     *(uint128_u *)&self->f0x98_64 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();

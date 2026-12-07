@@ -24,7 +24,7 @@ uint64_t class_146316fb0::vf8(struct class_1463178b0 *a2)
         local_28 = 0;
         v3 = 0;
     } else {
-        v4 = (void *)sub_145827520(v2->f0x8_64);
+        v4 = (void *)sub_145827520(((void *)(v2->f0x8_64)));
         VCALL(v4, 107)(v4, &local_28);
         v3 = local_28;
     }

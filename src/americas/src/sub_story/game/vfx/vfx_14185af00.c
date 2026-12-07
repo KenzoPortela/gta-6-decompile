@@ -59,7 +59,7 @@ uint64_t sub_14185af30(struct s_14185af30_0 *a1)
             v6 = sub_144f3aef0(a1->f0x9c_32);
             if (v6 != 0) {
                 v7 = sub_1450e52e0(v6 + 16, 54);
-                v8 = sub_144dc06c0((uint32_t)v7, 54);
+                v8 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v7, 54);
                 if ((uint32_t)v8 < *(uint32_u *)&g_1498f801c) {
                     return (uint64_t)a1;
                 }

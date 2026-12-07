@@ -22,7 +22,7 @@ void sub_1417507f0(void *a1, uint16_t a2, struct s_1417507f0_2 *a3)
         v5 = a3->f0x4_32;
         if (v5 == a3->f0x0_32) {
             v6 = v5 >> 1;
-            sub_142224bb0(a3, (v5 > 1 ? v6 : 1) + v5, (uint8_t)v6);
+            ((void (*)(FD_ANYARGS))sub_142224bb0)(a3, (v5 > 1 ? v6 : 1) + v5, (uint8_t)v6);
             v7 = a3->f0x4_32;
         } else {
             v7 = v5;

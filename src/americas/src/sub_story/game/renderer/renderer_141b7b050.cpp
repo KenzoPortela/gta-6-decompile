@@ -12,7 +12,7 @@ struct class_14620aa30 *class_14620aa30::vf1()
 
     v1 = (struct s_141b7b050_16 *)sub_140871a00();
     if (v1 != NULL) {
-        ((struct class_14620aa30 *)((struct class_14620aa30 *)v1))->ctor((void *)this + 160);
+        ((struct class_14620aa30 *)((struct class_14620aa30 *)v1))->ctor(((struct s_14026d4b0_1 *)(((char *)((void *)this)) + 160)));
         v1->f0xe0_32 = this->f0xe0_32;
         v2 = (v1->f0xe4_8 & 0xfe) | (this->f0xe4_8 & 1);
         v1->f0xe4_8 = v2;

@@ -121,7 +121,7 @@ void sub_1417fc310(struct s_1417fc310_0 *a1)
     v36 = v_fadd32x4(v34, v_fsub32x4(v1, v33));
     v37 = v_fmul32x4(v_fadd32x4(v35, v36), u128(0x3f0000003f000000, 0x3f0000003f000000));
     local_138 = v37;
-    sub_144e75ec0(&local_138, 0,   &v38);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_138, 0,   &v38);
     v39 = *(float_u *)(v11 + 12);
     if (as_f32((uint32_t)v38) > v39 * v39) {
         return;

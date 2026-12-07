@@ -25,7 +25,7 @@ int32_t class_1466857a0::sub_141b4c060()
     v4 = 0;
     v5 = 0;
     for (;;) {
-        v6 = *(ptr_u *)(v2 + v4);
+        v6 = ((struct s_141b4c060_33 *)(*(ptr_u *)(((char *)(v2)) + v4)));
         if (v6 == NULL) {
             v7 = 0;
         } else {

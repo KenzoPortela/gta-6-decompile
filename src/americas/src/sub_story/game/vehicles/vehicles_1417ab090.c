@@ -28,7 +28,7 @@ void sub_1417ab090(struct s_1417ab090_0 *a1, void *a2, uint32_t a3)
                 sub_14013dc10((void *)a1 + 144, local_58, a2);
                 v4 = local_5c;
                 *(uint32_u *)(*(uint64_u *)local_58 + ((uint64_t)*(uint32_u *)&local_58[12] << 3) + 4) = v4;
-                sub_140465670((void *)a1 + 40, (uint8_t)v4); return;
+                ((void * (*)(FD_ANYARGS))sub_140465670)((void *)a1 + 40, (uint8_t)v4); return;
             }
             v1 = v3 ? (uint64_t)v1 : (uint64_t)v2;
         } else {

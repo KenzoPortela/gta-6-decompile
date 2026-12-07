@@ -5,7 +5,7 @@
 
 int32_t class_14662ae10::vf1()
 {
-    *(uint128_t *)((void *)this + 112) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 112) = 0;
     this->f0x9c_64 = 0;
     this->f0xa4_32 = 0;
     this->f0xb0_8 = 1;

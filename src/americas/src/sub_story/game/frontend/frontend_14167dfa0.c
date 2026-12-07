@@ -42,7 +42,7 @@ void sub_14167dfa0(struct s_14167dfa0_0 *a1, void *a2, struct s_14167e2e0_1 *a3,
     v13 = as_f32(rsqrtss(as_u32(v12)));
     v14 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v12), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v13 * v13 * v12, -0.5f, 0.5f), v13, v13) * v12), 0, 32) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
     v15 = as_f32((uint32_t)v14) * *(float_u *)&g_14abbef54;
-    sub_145350910(v5, insert128(v14, as_u32(v15 / as_f32((uint32_t)sub_14167e250(v4->f0x18_64))), 0, 32), v7,   &v16);
+    ((int8_t (*)(FD_ANYARGS))sub_145350910)(v5, insert128(v14, as_u32(v15 / as_f32((uint32_t)sub_14167e250(v4->f0x18_64))), 0, 32), v7,   &v16);
     a1->f0xc0_32 = v16;
     *(uint128_t *)v6 = *(uint128_t *)v8;
     *(uint128_t *)((void *)a1 + 48) = *(uint128_t *)a4;

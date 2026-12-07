@@ -23,7 +23,7 @@
 
 void sub_141aa3ed0(struct s_141aa3ef0_0 *a1, uint32_t a2, uint32_t a3, void *a4)
 {
-    sub_141aa3ef0(a1, a2, a3, 0, a4);
+    sub_141aa3ef0(a1, a2, a3, 0, ((uint64_t)(a4)));
     return;
 }
 
@@ -102,7 +102,7 @@ void sub_141aa3ef0(struct s_141aa3ef0_0 *a1, uint32_t a2, uint32_t a3, uint8_t a
     L_b22:
         if (v1 == NULL || v13) {
             if (a4 == 0) {
-                if ((uint8_t)sub_144f662d0(v3) == 0) {
+                if ((uint8_t)sub_144f662d0(((struct s_1400016d0_33 *)(v3))) == 0) {
                     ((struct class_1462e6510 *)((struct class_1462e6510 *)v3))->class_14633e180__vf79_off1();
                 }
             } else {
@@ -110,7 +110,7 @@ void sub_141aa3ef0(struct s_141aa3ef0_0 *a1, uint32_t a2, uint32_t a3, uint8_t a
                 sub_1415267d0(v9, 8, 0);
                 sub_141215fe0(v3, 2);
             }
-        } else if ((uint8_t)sub_140d15840(v12->f0x18_64) == 0) {
+        } else if ((uint8_t)sub_140d15840(((struct s_140073c90_33 *)(v12->f0x18_64))) == 0) {
             sub_143afb550(v12, v1, 0);
             sub_143afb710(v12, v1, (__clobbered_r8 & 0xffffffffffffff00) | 1);
         } else {
@@ -124,12 +124,12 @@ void sub_141aa3ef0(struct s_141aa3ef0_0 *a1, uint32_t a2, uint32_t a3, uint8_t a
                     memcpy(v16, v5, (uint64_t)v6 << 3);
                 }
                 if (v5 != NULL) {
-                    sub_144d9c130(v5);
+                    sub_144d9c130(((uint64_t)(v5)));
                 }
             }
             v18 = v7 + 1;
             local_4c = v18;
-            *(ptr_u *)(v16 + ((uint64_t)v7 << 3)) = v3;
+            *(ptr_u *)(((char *)(v16)) + ((uint64_t)v7 << 3)) = v3;
             local_50 = v17;
             v5 = v16;
             v6 = v17;
@@ -142,12 +142,12 @@ void sub_141aa3ef0(struct s_141aa3ef0_0 *a1, uint32_t a2, uint32_t a3, uint8_t a
         v19 = (uint64_t)v7 << 3;
         v20 = 0;
         do {
-            sub_14031ebd0(*(uint64_u *)(v5 + v20), 0);
+            sub_14031ebd0(((struct class_1462e6510 *)(*(uint64_u *)(((char *)(v5)) + v20))), 0);
             v20 = v20 + 8;
         } while (v19 != v20);
     }
     if (v5 != NULL) {
-        sub_144d9c130(v5); return;
+        sub_144d9c130(((uint64_t)(v5))); return;
     }
     return;
 }

@@ -312,7 +312,7 @@ void sub_1417c9a20(struct s_1417c9a20_0 *a1, void *a2, void *a3, struct s_1417c9
         for (;;) {
             v5 = (uint128_t)as_u32(0.0025f * (float)v4);
             v6 = v_fmuladd32x4(v_fsub32x4(v3, v2), v_shuffle32x4(v5, v5, 0, 0, 0, 0), v2);
-            sub_144f46f40(v6, v_shuffle32x4(v6, v6, 1, 1, 3, 3), __noarg, xmm3,   &v7);
+            ((void (*)(FD_ANYARGS))sub_144f46f40)(v6, v_shuffle32x4(v6, v6, 1, 1, 3, 3), __noarg, xmm3,   &v7);
             v8 = v_shuffle64x2(v6, v6, 1, 2);
             if (as_f32((uint32_t)v7) > as_f32((uint32_t)v8)) {
                 local_2b8 = v_shuffle32x4(v_shuffle32x4(v6, v7, 0, 1, 4, 3), v6, 0, 1, 2, 4);

@@ -19,7 +19,7 @@ int32_t class_1466beff0::vf21()
     struct s_14192ace0_32 *v2;
     struct s_14192ace0_33 *v3;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     if (this->f0x240_8 != 1) {
         v1 = 0;
         sub_144ecf9b0();
@@ -31,7 +31,7 @@ int32_t class_1466beff0::vf21()
         if (v3 != NULL) {
             if ((uint8_t)sub_14192ad70((uint16_t)v3->f0x3dec_32, v3->f0x3e04_32) != 0) {
                 this->f0x240_8 = 0;
-                sub_140271460(sub_144da0df0(*(uint32_u *)(this->f0x10_64 + 156)), 0);
+                sub_140271460(((struct class_1465435f0 *)(sub_144da0df0(*(uint32_u *)(this->f0x10_64 + 156)))), 0);
                 v1 = 0;
             } else {
                 v1 = (rdi & 0xffffffffffffff00) | 1;

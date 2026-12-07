@@ -34,7 +34,7 @@ struct class_14654cc80 *class_14654cc80::ctor(uint64_t a2, uint32_t a3, uint32_t
     this->f0x8_64 = 0;
     this->f0x10_32 = 0;
     this->f0x18_64 = 0;
-    this->vt = (void *)&g_14654cc80;
+    this->vt = ((struct class_14654cc80_vtbl *)((void *)&g_14654cc80));
     this->f0x120_32 = a3;
     this->f0x124_32 = a4;
     this->f0x128_32 = v6;
@@ -43,6 +43,6 @@ struct class_14654cc80 *class_14654cc80::ctor(uint64_t a2, uint32_t a3, uint32_t
     this->f0x134_32 = v3;
     this->f0x138_8 = v2;
     this->f0x13c_32 = v1;
-    sub_144dac8f0((void *)this + 32, &local_28, 256);
+    sub_144dac8f0(((char *)((void *)this)) + 32, &local_28, 256);
     return this;
 }

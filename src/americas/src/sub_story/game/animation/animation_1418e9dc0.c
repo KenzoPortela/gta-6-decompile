@@ -251,7 +251,7 @@ void sub_1418e9f60(struct s_1418e9f60_0 *a1, void *a2)
                     v56 = *(ptr_u *)v54;
                     if (v56 != NULL) {
                         sub_14300a400(v56);
-                        sub_144d9c130(v56, 56);
+                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v56, 56);
                     }
                 continue_b21:
                     v42 = v42 + 1;

@@ -40,13 +40,13 @@ void sub_1419b36e0(void *a1)
     sub_145316770(v1, &local_30);
     sub_145316770(v1, &local_30);
     if (local_30 != 0) {
-        sub_145316770(v1, &local_30,   &v3);
+        ((struct s_144ff6c20_0 * (*)(FD_ANYARGS))sub_145316770)(v1, &local_30,   &v3);
         *(uint128_u *)(local_30 + 32) = v_eq32x4(v3, v3);
     }
     sub_1453167c0(v1, &local_30);
     sub_1453167c0(v1, &local_30);
     if (local_30 != 0) {
-        sub_1453167c0(v1, &local_30,   &v4);
+        ((struct s_144ff6c20_0 * (*)(FD_ANYARGS))sub_1453167c0)(v1, &local_30,   &v4);
         *(uint128_u *)(local_30 + 16) = v_eq32x4(v4, v4);
     }
     sub_1419b3810(v2);

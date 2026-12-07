@@ -88,7 +88,7 @@ void sub_141af3230(struct s_141af3230_0 *a1)
     if (a1->f0x2cc_8 != 1) {
         return;
     }
-    sub_141af3260((void *)a1 + 688, a1->f0x8_64 & 0xfffffffffffffff0); return;
+    ((void (*)(FD_ANYARGS))sub_141af3260)((void *)a1 + 688, a1->f0x8_64 & 0xfffffffffffffff0); return;
 }
 
 void sub_141af3260(void *a1)

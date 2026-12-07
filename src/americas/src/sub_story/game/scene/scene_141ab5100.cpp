@@ -30,7 +30,7 @@ uint64_t class_146648900::vf14()
     v1 = (struct s_141ab5100_32 *)this->f0x48_64;
     v2 = v1->f0x14_f32;
     this->f0x60_f32 = v2;
-    sub_141ab5340(v1,   &v3);
+    ((__regs_t (*)(FD_ANYARGS))sub_141ab5340)(v1,   &v3);
     v4 = v2 * as_f32((uint32_t)v3);
     this->f0x60_f32 = v4;
     v5 = (struct s_141ab5100_33 *)sub_14520d610();
@@ -54,13 +54,13 @@ uint64_t class_146648900::vf14()
             this->f0x60_f32 = v13;
             v10 = v13;
         }
-        sub_141ab52f0(  &v14);
+        ((void (*)(FD_ANYARGS))sub_141ab52f0)(  &v14);
         v15 = v10 * (as_f32((uint32_t)v14) + 1.0f);
         v16 = v15;
         this->f0x60_f32 = v15;
         v17 = (struct s_141ab5100_36 *)sub_144eb0860();
         local_3c = 0x3f800000;
-        v5 = (struct s_141ab5100_33 *)sub_141ab53d0(v17->f0xb0_32, v17->f0xb8_64, v1->f0x40_32, &local_3c);
+        v5 = (struct s_141ab5100_33 *)sub_141ab53d0(v17->f0xb0_32, ((void *)(v17->f0xb8_64)), v1->f0x40_32, &local_3c);
         if ((uint8_t)(uint64_t)v5 != 0) {
             v18 = v1->f0x4c_f32;
             v19 = v1->f0x50_f32;
@@ -161,20 +161,20 @@ int8_t sub_141ab53d0(uint32_t a1, void *a2, uint32_t a3, void *a4)
     v6 = v4 >> 7;
     for (;;) {
         v7 = v6 & v1;
-        v8 = a2 + (uint64_t)v7 * 144;
+        v8 = ((char *)(a2)) + (uint64_t)v7 * 144;
         v9 = *(uint128_t *)v8;
         v10 = movemask8x16(v_eq8x16(v9, v_shuffle8x16(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v10 != 0) {
             v11 = (uint16_t)v10;
             for (;;) {
                 v12 = ctz32(v11);
-                if (*(uint32_u *)(v8 + ((uint64_t)v12 << 3) + 16) == a3) {
+                if (*(uint32_u *)(((char *)(v8)) + ((uint64_t)v12 << 3) + 16) == a3) {
                     v13 = (v7 << 4) | v12;
                     if (v13 == -1) {
                         return 0;
                     }
                     v14 = (uint64_t)(v13 >> 4) * 144;
-                    *(uint32_u *)a4 = *(uint32_u *)(a2 + v14 + ((uint64_t)(v12 & 0xf) << 3) + 20);
+                    *(uint32_u *)a4 = *(uint32_u *)(((char *)(a2)) + v14 + ((uint64_t)(v12 & 0xf) << 3) + 20);
                     return 1;
                 }
                 v15 = (v11 - 1) & v11;

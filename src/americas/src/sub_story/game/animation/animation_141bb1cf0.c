@@ -28,7 +28,7 @@ struct s_141bb1cf0_16 *sub_141bb1cf0(uint64_t a1, uint32_t a2, uint8_t a3)
         *(uint32_u *)&local_58[36] = a2;
         *(uint64_u *)&local_58[40] = 0;
         *(uint32_u *)&local_58[48] = 0;
-        sub_141d02380(local_58, (uint8_t)v3);
+        ((void (*)(FD_ANYARGS))sub_141d02380)(local_58, (uint8_t)v3);
         v1 = (struct s_141bb1cf0_16 *)sub_142225ec0(a2, &local_5c);
         v4 = *(uint32_u *)&g_147127464;
     } else {

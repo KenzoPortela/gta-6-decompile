@@ -40,7 +40,7 @@ uint64_t class_14647e3f0::vf4()
         v7 = (uint64_t)v5 << 3;
         v8 = 0;
         do {
-            v9 = *(ptr_u *)(v6 + v8);
+            v9 = *(ptr_u *)(((char *)(v6)) + v8);
             if (v9 == NULL) goto continue_b14;
             v4 = VCALL(v9, 0)(v9, 0x24e7293a);
             if ((uint8_t)v4 == 0) goto continue_b14;
@@ -58,19 +58,19 @@ uint64_t class_14647e3f0::vf4()
                 return v13;
             }
             v14 = v2->f0x30_8;
-            v15 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v14 << 3));
+            v15 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v14 << 3))));
             v16 = (uint32_t)(((uint64_t)v2 - v15->f0x0_64) / v15->f0x8_32) & 0x1ffff;
             this->f0x5c_32 = (((uint32_t)v14 & 0x1f) << 17) | v16 | ((*(uint32_u *)(v15->f0x28_64 + ((uint64_t)v16 << 2)) << 5) & 0xffc00000);
             v17 = v12->f0x30_8;
-            v18 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v17 << 3));
+            v18 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v17 << 3))));
             v19 = (uint32_t)(((uint64_t)v12 - v18->f0x0_64) / v18->f0x8_32) & 0x1ffff;
             this->f0x60_32 = (((uint32_t)v17 & 0x1f) << 17) | v19 | ((*(uint32_u *)(v18->f0x28_64 + ((uint64_t)v19 << 2)) << 5) & 0xffc00000);
-            if ((uint8_t)sub_140f57130(this->f0x30_64, v2, v12) != 0) {
-                if ((uint8_t)sub_140f57330(this, v2, v12, this->f0x30_64 + 16) != 0) {
-                    sub_140f57230(this->f0x30_64, v2, v12);
+            if ((uint8_t)sub_140f57130(((struct s_140003730_35 *)(this->f0x30_64)), v2, v12) != 0) {
+                if ((uint8_t)sub_140f57330(this, v2, v12, ((struct s_14003eee0_32 *)(this->f0x30_64 + 16))) != 0) {
+                    sub_140f57230(((struct s_140003730_35 *)(this->f0x30_64)), v2, v12);
                 }
             }
-            return sub_141151e70(*(uint64_u *)(*(uint64_u *)&g_149feefc8 + 328), this, *(uint32_u *)&g_148efbcf8);
+            return ((uint64_t)(sub_141151e70(((void *)(*(uint64_u *)(*(uint64_u *)&g_149feefc8 + 328))), ((struct class_14647da00 *)(this)), *(uint32_u *)&g_148efbcf8)));
         continue_b14:
             v8 = v8 + 8;
         } while (v7 != v8);

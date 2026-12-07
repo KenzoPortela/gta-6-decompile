@@ -23,17 +23,17 @@ void sub_141910b40(struct class_14647e040 *a1)
         v3 = (uint64_t)v2 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v1 + v4);
-            sub_143645780(*(uint64_u *)v5);
-            sub_143645790(*(uint64_u *)v5);
-            sub_144d9c130(v5, 24);
+            v5 = *(ptr_u *)(((char *)(v1)) + v4);
+            sub_143645780(((void *)(*(uint64_u *)v5)));
+            sub_143645790(((void *)(*(uint64_u *)v5)));
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 24);
             v4 = v4 + 8;
         } while (v3 != v4);
         v1 = (void *)a1->f0x40_64;
     }
     a1->f0x3c_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     a1->f0x40_64 = 0;
     a1->f0x38_32 = 0;

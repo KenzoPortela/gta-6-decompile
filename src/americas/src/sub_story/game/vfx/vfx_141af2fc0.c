@@ -8,7 +8,7 @@ void sub_141af2fc0(struct s_141af2fc0_0 *a1)
     uint128_t v1;
     uint8_t v2;
 
-    sub_141af3020((void *)a1 + 72,   &v1);
+    ((void (*)(FD_ANYARGS))sub_141af3020)((void *)a1 + 72,   &v1);
     v2 = a1->f0xc_8;
     a1->f0x0_64 = 0;
     a1->f0x8_32 = 0;

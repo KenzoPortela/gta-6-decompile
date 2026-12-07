@@ -40,7 +40,7 @@ void sub_141a35400(struct s_141a35400_0 *a1, struct s_141a35400_1 *a2, struct s_
         *(uint8_t *)&local_58[28] = v4;
         *(ptr_u *)&local_58[32] = (void *)a1 + 16;
         *(uint128_u *)&local_58[40] = *(uint128_u *)((void *)a2 + 16);
-        sub_141a354d0(local_58, a1->f0x43b8_64, v4,   &v2);
+        ((void (*)(FD_ANYARGS))sub_141a354d0)(local_58, a1->f0x43b8_64, v4,   &v2);
     }
     a3->f0x8_32 = v2;
     return;

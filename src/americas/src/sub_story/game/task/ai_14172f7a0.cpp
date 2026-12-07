@@ -21,10 +21,10 @@ uint128_t class_14667ed10::vf12(uint32_t a2)
         v4 = v2->f0x20_32;
         if (a2 < v4) goto continue_14172f7c8;
         if (v4 + v2->f0x24_32 > a2) {
-            return sub_14172f7f0(v2->f0x10_64);
+            return sub_14172f7f0(((void *)(v2->f0x10_64)));
         }
     continue_14172f7c8:
-        v2 = (void *)v2 + 56;
+        v2 = ((struct s_14006b090_0 *)(((char *)((void *)v2)) + 56));
         v3 = v3 - 1;
     } while (v3 != 0);
     return 0;

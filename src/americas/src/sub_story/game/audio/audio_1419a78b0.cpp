@@ -14,10 +14,10 @@ struct class_1465169f0 *class_1465169f0::ctor()
     uint64_t v1, v2;
 
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = (void *)&g_1465169f0;
-    *(uint128_t *)((void *)this + 256) = 0;
+    this->vt = ((struct class_1465169f0_vtbl *)((void *)&g_1465169f0));
+    *(uint128_t *)(((char *)((void *)this)) + 256) = 0;
     this->f0x110_8 = 0;
-    *(v256_u *)((void *)this + 288) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 288) = v256(0, 0, 0, 0);
     this->f0x140_8 = 1;
     ((struct class_1461bf888 *)((struct class_1461bf888 *)((uint64_t)this + 328)))->ctor_5();
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0xe4;

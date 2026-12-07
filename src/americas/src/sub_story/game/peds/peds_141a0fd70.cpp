@@ -15,8 +15,8 @@ uint64_t class_1466c3070::vf142()
     if (v1 != NULL) {
         v1 = (struct s_141a0fd70_32 *)sub_144da0df0(v1->f0x9c_32);
         if (v1 != NULL) {
-            sub_1403dd6f0(v1);
-            return sub_1402895d0(v1);
+            sub_1403dd6f0(((struct s_1402895d0_0 *)(v1)));
+            return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_1402895d0)(((struct s_1402895d0_0 *)(v1)))));
         }
     }
     return   (uint64_t)v1;

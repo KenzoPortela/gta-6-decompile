@@ -208,7 +208,7 @@ L_b16:
                     if (v66->f0x8_8 != 0) {
                         v67 = 0;
                     } else {
-                        sub_1455db994(0);
+                        ((void (*)(FD_ANYARGS))sub_1455db994)(0);
                         v67 = *(uint32_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 476);
                     }
                 } else {

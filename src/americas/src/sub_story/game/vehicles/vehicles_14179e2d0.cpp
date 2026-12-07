@@ -27,7 +27,7 @@ uint64_t class_1467212b0::vf11(struct class_146696f80 *a2, uint16_t a3, struct s
             return sub_144cbe680(this, a2, a4);
         }
         v2 = a3 != 1;
-        v3 = *(uint32_u *)((void *)this + ((uint64_t)v2 << 2) + 336);
+        v3 = *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)v2 << 2) + 336);
         local_18 = 1;
         local_10 = v3;
         v4 = (uint32_t)v2 | 6;
@@ -49,8 +49,8 @@ int32_t sub_14179e370(struct class_1467212b0 *a1, struct s_14179e370_1 *a2)
     v1 = a1->f0x1c4_f32;
     a2->f0x5c_32 = (uint32_t)~(int32_t)-(int32_t)(v1 < 0.0f) & as_u32(f32_min_x86(1.0f, v1));
     a2->f0x68_32 = 1;
-    v2 = *(uint128_t *)((void *)a1 + 384);
+    v2 = *(uint128_t *)(((char *)((void *)a1)) + 384);
     a2->f0x2c_32 = 1;
-    *(uint128_t *)((void *)a2 + 48) = v2;
+    *(uint128_t *)(((char *)((void *)a2)) + 48) = v2;
     return 1;
 }

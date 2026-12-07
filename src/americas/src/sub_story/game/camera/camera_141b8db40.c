@@ -12,7 +12,7 @@ void sub_141b8db40(struct s_141b8db40_0 *a1, uint8_t a2)
     if ((v1 & 2) >> 1 != a2) {
         v2 = a2 << 1;
         a1->f0x1bc_8 = (v1 & 0xfd) | v2;
-        sub_14517efb0(a1, v2);
+        ((void (*)(FD_ANYARGS))sub_14517efb0)(a1, v2);
         sub_1402b3f60(a1, 0); return;
     }
     return;

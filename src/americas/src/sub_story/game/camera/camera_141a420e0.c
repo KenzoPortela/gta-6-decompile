@@ -142,7 +142,7 @@ void sub_141a42270(struct s_141a42270_0 *a1, uint32_t a2)
             v7 = v8;
         }
         *(uint64_u *)v6 = v7->f0x8_64;
-        sub_144d9c130(v7, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 16);
         a1->f0x68_32 = a1->f0x68_32 - 1;
         break;
     continue_141a422d9:

@@ -41,7 +41,7 @@ void sub_141741b80(struct s_141741b80_0 *a1)
             v10 = (struct s_141741e60_0 *)v9->f0x8_64;
             if (v10 != NULL) {
                 sub_141741e60(v10);
-                sub_144d9c130(v10, 56);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 56);
             }
             if (v4 == v3) {
                 v11 = v3;

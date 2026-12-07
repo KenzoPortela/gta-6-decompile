@@ -20,7 +20,7 @@ struct class_1461aac90 *class_1461aac90::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_1474f91e8;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_1474f91e8));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -53,23 +53,23 @@ void class_146625370::ctor()
     v1 = (void *)this->f0x18_64;
     v2 = this->f0x14_32;
     if (v2 != 0) {
-        v3 = v1 + 4;
+        v3 = ((char *)(v1)) + 4;
         v4 = v2;
         for (;;) {
-            v5 = v3 - 4;
+            v5 = ((char *)(v3)) - 4;
             if (*(uint32_u *)v5 != 0 && *(uint32_u *)v3 != 0) {
                 v6 = v4 - 1;
                 *(uint64_u *)v5 = 0;
                 this->f0x14_32 = v6;
                 v4 = v6;
             }
-            v3 = v3 + 12;
+            v3 = ((char *)(v3)) + 12;
             if (v4 == 0) break;
         }
     }
     sub_144fc9930(&local_20, 0);
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     sub_144fd9d80(local_20);
     this->f0x18_64 = 0;
@@ -77,6 +77,6 @@ void class_146625370::ctor()
     sub_144fc9930(&local_20, 0);
     sub_144fd9d80(local_20);
     this->f0x18_64 = 0;
-    this->vt = (void *)&g_146625370;
+    this->vt = ((struct class_146625370_vtbl *)((void *)&g_146625370));
     return;
 }

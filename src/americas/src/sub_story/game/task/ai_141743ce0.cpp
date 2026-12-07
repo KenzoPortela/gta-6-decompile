@@ -34,7 +34,7 @@ void class_146361810::vf19(struct s_14004dc20_0 *a2)
     sub_1414029f0(v1, this->f0x10_32, v2);
     v4 = (struct s_141743ce0_34 *)sub_144f013e0(v1->f0x9c_32);
     if (v4 != NULL) {
-        sub_141743d70(v4->f0x58_64, this->f0x10_32); return;
+        sub_141743d70(((struct s_140001440_32 *)(v4->f0x58_64)), this->f0x10_32); return;
     }
     return;
 }

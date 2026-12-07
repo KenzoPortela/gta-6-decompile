@@ -18,7 +18,7 @@ void *sub_141a0d120(void *a1)
 
     v1 = (void *)sub_144e3bfa0(a1);
     if (sub_144e8f430(v1, *(uint32_u *)&g_14999b2ec) == 0) {
-        v2 = *(ptr_u *)&g_14999b2d8;
+        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14999b2d8));
         v3 = v2->f0x20_64;
         for (;;) {
             if ((uint32_t)v3 == 0x1fffe) break;
@@ -32,7 +32,7 @@ void *sub_141a0d120(void *a1)
                 *(uint32_u *)v9 = *(uint32_u *)v9 | v2->f0x30_32;
                 v10 = (void *)v2->f0x0_64;
                 if (v10 == NULL) break;
-                v11 = v10 + v2->f0x8_32 * (uint32_t)v3;
+                v11 = ((char *)(v10)) + v2->f0x8_32 * (uint32_t)v3;
                 if (v2->f0x18_64 != 0) {
                     sub_14004c030(v2, v11);
                 }
@@ -49,7 +49,7 @@ void *sub_141a0d120(void *a1)
 
 struct class_14659d420 *class_14659d420::ctor_2()
 {
-    this->vt = (void *)&g_14659d420;
+    this->vt = ((struct class_14659d420_vtbl *)((void *)&g_14659d420));
     this->f0x8_32 = 0;
     return this;
 }

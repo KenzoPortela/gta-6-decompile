@@ -10,7 +10,7 @@ struct class_1465e9260 *class_1465e9260::vf1()
 
     v1 = (struct class_1465e9260 *)sub_144f97130(16);
     ((struct class_1465e7ae0 *)((struct class_1465e7ae0 *)v1))->ctor();
-    v1->vt = (void *)&g_1465e9260;
+    v1->vt = ((struct class_1465e9260_vtbl *)((void *)&g_1465e9260));
     v1->f0x8_64 = this->f0x8_64;
     return v1;
 }

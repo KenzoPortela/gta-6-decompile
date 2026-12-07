@@ -11,6 +11,6 @@ uint64_t sub_141a45310(void *a1)
 
     ((struct class_14659fc90 *)((struct class_14659fc90 *)local_448))->ctor();
     *(uint64_u *)&local_448[40] = 0;
-    sub_1459e0eb0(local_448, a1);
+    sub_1459e0eb0(((struct class_14659fc90 *)(local_448)), a1);
     return *(uint64_u *)&local_448[48];
 }

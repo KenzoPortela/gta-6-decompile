@@ -20,9 +20,9 @@ void class_14637de80::vf41(uint64_t a2)
         *(ptr_u *)&local_28[8] = (void *)sub_142dfa6e0;
         *(ptr_u *)&local_28[16] = (void *)sub_1401167b0;
         *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-        sub_1402e5b80(4, local_28);
+        sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_28)));
     }
-    sub_141a90f20(this, 1, 0);
-    sub_14144ee00(this);
+    sub_141a90f20(((struct class_14637e0e0 *)(this)), 1, 0);
+    sub_14144ee00(((struct class_14637e0e0 *)(this)));
     return;
 }

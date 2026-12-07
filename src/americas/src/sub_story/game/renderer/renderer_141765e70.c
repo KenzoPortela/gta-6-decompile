@@ -186,7 +186,7 @@ L_b3:
             sub_144feda30(&local_f8, &local_e8, local_1228, local_1718, local_c8);
             if (v27 - 6 > 4) {
                 v32 = v7->f0xd0_f32;
-                sub_1410ced30(v27, v7->f0xd4_32,   &v33);
+                ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v27, v7->f0xd4_32,   &v33);
                 v34 = as_f32((uint32_t)v33) * v32;
             } else {
                 v34 = v7->f0xd8_f32;
@@ -246,7 +246,7 @@ L_b3:
                         v49 = v7->f0xd8_32;
                     } else {
                         v50 = v7->f0xd0_f32;
-                        sub_1410ced30(v48, v7->f0xd4_32,   &v51);
+                        ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v48, v7->f0xd4_32,   &v51);
                         v49 = as_u32(as_f32((uint32_t)v51) * v50);
                     }
                     v52 = *(uint128_t *)((void *)v7 + 32);
@@ -299,7 +299,7 @@ L_b3:
                 v65 = v7->f0xd8_f32;
             } else {
                 v66 = v7->f0xd0_f32;
-                sub_1410ced30(v64, v7->f0xd4_32,   &v67);
+                ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v64, v7->f0xd4_32,   &v67);
                 v65 = as_f32((uint32_t)v67) * v66;
             }
             v68 = v65 * a1->f0x6c_f32;
@@ -789,7 +789,7 @@ L_b3:
 L_b133:
     v190 = v7->f0xd0_f32;
     v191 = v_fsub32x4(*(uint128_t *)((void *)v7 + 32), v28);
-    sub_1410ced30(v27, v7->f0xd4_32,   &v192);
+    ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v27, v7->f0xd4_32,   &v192);
     v193 = (uint128_t)as_u32(v190 * as_f32((uint32_t)v192));
     local_128 = v191;
     local_138 = v_fsub32x4(v30, v28);

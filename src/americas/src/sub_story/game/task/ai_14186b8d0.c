@@ -13,7 +13,7 @@ void sub_14186b8d0(struct s_14186b8d0_0 *a1, uint32_t a2)
         a1->f0xa8_32 = v2;
         *(uint32_u *)((void *)a1 + ((uint64_t)v1 << 2) + 128) = 0;
         a1->f0x30_64 = 0xffffffffffffffff;
-        sub_140f154c0((void *)a1 + 8, (uint8_t)v2);
+        ((uint64_t (*)(FD_ANYARGS))sub_140f154c0)((void *)a1 + 8, (uint8_t)v2);
     }
     if (a1->f0x38_32 == a2) {
         v3 = a1->f0xa8_32;

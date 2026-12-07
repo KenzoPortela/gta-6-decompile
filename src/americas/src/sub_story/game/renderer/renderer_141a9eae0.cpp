@@ -16,7 +16,7 @@ struct class_146632c30 *class_146632c30::deleting_dtor(uint32_t a2)
 
     this->dtor();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_14abcc310;
+        v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v1->vt->vf12__purecall(v1, this);
     }
     return this;
@@ -36,7 +36,7 @@ void class_146632c30::dtor()
     struct s_14503e5c0_0 *v10;
     struct class_146634590 *v11;
 
-    self->vt = (void *)&g_146632c30;
+    self->vt = ((struct class_146632c30_vtbl *)((void *)&g_146632c30));
     sub_141a9ec80(self);
     v1 = (struct s_14503e5c0_0 *)self->f0x30_64;
     if (v1 != NULL) {
@@ -46,9 +46,9 @@ void class_146632c30::dtor()
     self->f0x153_8 = self->f0x153_8 | 2;
     v2 = (void *)self->f0x28_64;
     if (v2 != NULL) {
-        v3 = *(ptr_u *)&g_14abcc310;
+        v3 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v3->vt->vf12__purecall(v3, *(uint64_u *)v2);
-        v4 = *(ptr_u *)&g_14abcc310;
+        v4 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v4->vt->vf12__purecall(v4, v2);
     }
     v5 = (struct s_14503e5c0_0 *)self->f0x138_64;
@@ -63,16 +63,16 @@ void class_146632c30::dtor()
     ((struct class_146639ac0 *)((struct class_146639ac0 *)&self->f0xd8_64))->dtor();
     v7 = (struct class_146639240 *)self->f0xd0_64;
     if (v7 != NULL) {
-        sub_14503e5c0(v7);
+        sub_14503e5c0(((struct class_146568df0 *)(v7)));
     }
-    sub_141a9ec50((void *)self + 80);
+    sub_141a9ec50(((struct s_140288300_33 *)(((char *)((void *)self)) + 80)));
     v8 = (struct s_14503e5c0_0 *)self->f0x30_64;
     if (v8 != NULL) {
         sub_14503e5c0(v8);
     }
     v9 = (struct class_146637d70 *)self->f0x20_64;
     if (v9 != NULL) {
-        sub_14503e5c0(v9);
+        sub_14503e5c0(((struct class_146568df0 *)(v9)));
     }
     v10 = (struct s_14503e5c0_0 *)self->f0x18_64;
     if (v10 != NULL) {
@@ -80,7 +80,7 @@ void class_146632c30::dtor()
     }
     v11 = (struct class_146634590 *)self->f0x10_64;
     if (v11 != NULL) {
-        sub_14503e5c0(v11);
+        sub_14503e5c0(((struct class_146568df0 *)(v11)));
     }
     ((struct class_146639ac0 *)((struct class_146639ac0 *)self))->dtor(); return;
 }
@@ -91,7 +91,7 @@ void sub_141a9ec50(struct s_141a9ec50_0 *a1)
 
     a1->f0x44_8 = a1->f0x44_8 | 1;
     sub_140eb4bc0(a1, 0, a1->f0x8_32);
-    v1 = *(ptr_u *)&g_14abcc310;
+    v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
     v1->vt->vf12__purecall(v1, a1->f0x0_64); return;
 }
 
@@ -105,18 +105,18 @@ void sub_141a9ec80(struct class_146632c30 *a1)
     if (v1 == NULL) {
         return;
     }
-    sub_14503e5c0(v1);
+    sub_14503e5c0(((struct class_146568df0 *)(v1)));
     a1->f0x10_64 = 0;
     v2 = (struct class_146637d70 *)a1->f0x20_64;
     if (v2 != NULL) {
-        sub_14503e5c0(v2);
+        sub_14503e5c0(((struct class_146568df0 *)(v2)));
     }
     a1->f0x20_64 = 0;
     v3 = (struct class_146639240 *)a1->f0xd0_64;
     if (v3 != NULL) {
-        sub_14503e5c0(v3);
+        sub_14503e5c0(((struct class_146568df0 *)(v3)));
     }
     a1->f0xd0_64 = 0;
     a1->f0x94_8 = a1->f0x94_8 | 1;
-    sub_140eb4bc0((void *)a1 + 80, 0, a1->f0x58_32); return;
+    sub_140eb4bc0(((struct s_140288300_33 *)(((char *)((void *)a1)) + 80)), 0, a1->f0x58_32); return;
 }

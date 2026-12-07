@@ -70,7 +70,7 @@ void sub_1419031f0(struct s_1419031f0_0 *a1)
     if ((uint64_t)v1 + 64 != (uint64_t)v4 && v4 != NULL) {
         sub_144d9c130(v4);
     }
-    sub_144d9c130(v1, 96);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 96);
     a1->f0x6c_64 = 0;
     return;
 }

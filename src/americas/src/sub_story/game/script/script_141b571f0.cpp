@@ -29,11 +29,11 @@ void sub_141b571f0(struct s_141b571f0_0 *a1, uint64_t a2, void *a3)
     v4 = (uint32_t)v2 << 3;
     v5 = 0;
     do {
-        v6 = *(ptr_u *)(v3 + v5);
+        v6 = ((struct s_1400262f0_0 *)(*(ptr_u *)(((char *)(v3)) + v5)));
         if (v6->f0x0_32 == (uint32_t)a2) {
-            sub_14196bb80(local_148, a3);
+            sub_14196bb80(((struct s_14196bb80_0 *)(local_148)), a3);
             local_150 = (uint64_t)a1;
-            ((struct class_1465ba800 *)((struct class_1465ba800 *)local_148))->vf6(&local_150);
+            ((struct class_1465ba800 *)((struct class_1465ba800 *)local_148))->vf6(((uint64_t)(&local_150)));
             v7 = (void *)v6->f0x8_64;
             VCALL(v7, 1)(v7, local_148);
             a2 = (uint32_t)a2;

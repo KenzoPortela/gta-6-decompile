@@ -33,7 +33,7 @@ void sub_14165e180(struct s_14165e180_0 *a1)
             v8 = v7 + 64;
             v9 = *(uint64_u *)v8;
             if (v9 != 0) {
-                sub_144d9c130(v9, 200);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 200);
             }
             v10 = *(ptr_u *)(v7 + 72);
             if (v10 != NULL) {
@@ -91,7 +91,7 @@ void sub_14165e180(struct s_14165e180_0 *a1)
             v30 = v29 + 64;
             v31 = *(uint64_u *)v30;
             if (v31 != 0) {
-                sub_144d9c130(v31, 200);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v31, 200);
             }
             v32 = *(ptr_u *)(v29 + 72);
             if (v32 != NULL) {
@@ -151,7 +151,7 @@ void sub_14165e180(struct s_14165e180_0 *a1)
         v52 = v51 + 64;
         v53 = *(uint64_u *)v52;
         if (v53 != 0) {
-            sub_144d9c130(v53, 200);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v53, 200);
         }
         v54 = *(ptr_u *)(v51 + 72);
         if (v54 != NULL) {

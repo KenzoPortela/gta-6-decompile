@@ -73,7 +73,7 @@ L_b5:
         a1->f0x8_f32 = v11;
     }
     a1->f0x20_8 = 1;
-    sub_1400c0370(a2,   &v12,   &v13);
+    ((void (*)(FD_ANYARGS))sub_1400c0370)(a2,   &v12,   &v13);
     v14 = a1->f0x18_f32;
     v15 = a4 - a1->f0x14_f32 * 0.5f / as_f32((uint32_t)v13);
     if (a4 > v14 && v14 >= v15) {
@@ -137,7 +137,7 @@ int8_t sub_141a9c890(struct s_141a9c890_0 *a1, struct s_141a9c890_1 *a2)
         } else {
             sub_140703bd0(v7 + 7536, local_38, v5, 0);
         }
-        sub_143ba9840(a2,   &v8);
+        ((void (*)(FD_ANYARGS))sub_143ba9840)(a2,   &v8);
         v9 = as_f32((uint32_t)as_u128(cosf(as_f32((uint32_t)v8) * 0.017453292f)));
         v10 = as_f32(*(uint32_u *)&local_38[8] & 0x7fffffff);
         v11 = !(v9 > v10);

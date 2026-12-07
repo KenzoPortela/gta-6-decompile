@@ -313,7 +313,7 @@ L_b35:
     if (v25 != 0) {
         v26 = (void *)(v25 + 24);
         v27 = sub_14192c4f0(v26, a2);
-        v25 = sub_14534ea50(v26, a2, 2,   &v28);
+        v25 = ((void * (*)(FD_ANYARGS))sub_14534ea50)(v26, a2, 2,   &v28);
         v29 = f32_max_x86(as_f32((uint32_t)v28), as_f32((uint32_t)v27));
         local_68 = *(uint128_t *)((void *)a2 + 112);
         sub_144dc3790(&local_68, &local_48);
@@ -343,7 +343,7 @@ float sub_14192c4f0(struct s_142d72d70_0 *a1, struct s_14192c4f0_1 *a2)
     } else {
         v3 = v1->f0x144_f32;
         if (!(0.0f >= v3)) {
-            sub_142d72d70(a1, a2,   &v4);
+            ((void (*)(FD_ANYARGS))sub_142d72d70)(a1, a2,   &v4);
             v2 = as_u32(as_f32((uint32_t)v4) * v3);
         } else {
             v2 = 0;

@@ -28,20 +28,20 @@ struct class_146636410 *class_146636410::ctor(struct class_146636410 *a2, void *
     struct s_14503e5b0_0 *v26, *v28;
 
     self->f0x8_32 = 1;
-    self->vt = (void *)&g_146636410;
+    self->vt = ((struct class_146636410_vtbl *)((void *)&g_146636410));
     *(v256_u *)&self->f0x30_64 = v256(0, 0, 0, 0);
     *(v256_u *)&self->f0x10_64 = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)self + 72) = v256(0, 0, 0, 0);
-    sub_140ebb920((void *)self + 104);
+    *(v256_u *)(((char *)((void *)self)) + 72) = v256(0, 0, 0, 0);
+    sub_140ebb920(((char *)((void *)self)) + 104);
     self->f0x70_8 = 0;
     self->f0x88_64 = 0;
-    *(uint128_u *)((void *)self + 120) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 120) = 0;
     if (a2 != NULL) {
-        sub_14503e5b0(a2);
+        sub_14503e5b0(((struct class_146568df0 *)(a2)));
     }
     v1 = (struct s_1418a1860_1 *)self->f0x60_64;
     if (v1 != NULL) {
-        sub_14503e5c0(v1);
+        sub_14503e5c0(((struct class_146568df0 *)(v1)));
     }
     self->f0x60_64 = (uint64_t)a2;
     v2 = (struct s_14503e5b0_0 *)a2->f0x28_64;
@@ -53,7 +53,7 @@ struct class_146636410 *class_146636410::ctor(struct class_146636410 *a2, void *
         sub_14503e5c0(v3);
     }
     self->f0x58_64 = (uint64_t)v2;
-    v4 = *(ptr_u *)&g_14abcc310;
+    v4 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
     v5 = (void *)(a3 != NULL ? (uint64_t)a3 : (uint64_t)a2 + 16);
     v6 = (struct class_146638538 *)v4->vt->vf10__purecall(v4, 80, 0);
     if (a4 == NULL) {
@@ -63,7 +63,7 @@ struct class_146636410 *class_146636410::ctor(struct class_146636410 *a2, void *
     }
     v7 = (struct class_146638538 *)self->f0x10_64;
     if (v7 != NULL) {
-        sub_14503e5c0(v7);
+        sub_14503e5c0(((struct class_146568df0 *)(v7)));
     }
     self->f0x10_64 = (uint64_t)v6;
     v8 = (struct s_14503e5b0_0 *)VCALL(v5, 3)(v5, 16);

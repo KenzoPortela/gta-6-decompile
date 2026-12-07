@@ -111,12 +111,12 @@ uint64_t sub_141972e90(struct s_141972e90_0 *a1, void *a2)
     if (sub_141972f70(a1->f0x0_64, a1->f0x8_64)   > 0x7fffffff) {
         return (uint64_t)a1;
     }
-    v1 = (uint32_t)sub_140048a50(a1->f0x0_64, a1->f0x8_64);
+    v1 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_140048a50)(a1->f0x0_64, a1->f0x8_64);
     if (v1 == 0) {
         v2 = NULL;
         v3 = 0;
     } else {
-        v2 = (void *)sub_140104070(a2, v1, 16);
+        v2 = (void *)((uint64_t (*)(FD_ANYARGS))sub_140104070)(a2, v1, 16);
         if (v2 == NULL) {
             return (uint64_t)a1;
         }

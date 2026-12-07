@@ -23,7 +23,7 @@ void sub_141a0e5d0(struct s_141a0e5d0_0 *a1)
     v2 = sub_141a0e650(a1->f0x1c4_32, (__clobbered_rdx & 0xffffffffffffff00) | (a1->f0x51b_8 >> 7), v1, local_38);
     v3 = (a1->f0x51b_8 & 0x7f) | ((uint8_t)v2 << 7);
     a1->f0x51b_8 = v3;
-    sub_14532d4c0(v3); return;
+    ((uint64_t (*)(FD_ANYARGS))sub_14532d4c0)(v3); return;
 }
 
 int32_t sub_141a0e650(int32_t a1, uint32_t a2, struct s_141a0e650_2 *a3, void *a4)

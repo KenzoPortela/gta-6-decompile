@@ -18,14 +18,14 @@ void *class_146384d00::sub_141829f60()
     v2 = *(ptr_u *)&g_14a01e800;
     v3 = 0;
     do {
-        v4 = v2 + v3 * 56;
-        v5 = *(uint32_u *)(v4 + 36);
+        v4 = ((char *)(v2)) + v3 * 56;
+        v5 = *(uint32_u *)(((char *)(v4)) + 36);
         if (v5 == 0) goto continue_141829fa9;
-        v6 = *(ptr_u *)(v4 + 40);
+        v6 = *(ptr_u *)(((char *)(v4)) + 40);
         v7 = (uint64_t)v5 << 3;
         v8 = 0;
         do {
-            v9 = *(ptr_u *)(v6 + v8);
+            v9 = ((struct s_14007d080_36 *)(*(ptr_u *)(((char *)(v6)) + v8)));
             if (v9->f0x28_64 != 0 && v9->f0x10_64 == (uint64_t)this) {
                 return (void *)v9;
             }

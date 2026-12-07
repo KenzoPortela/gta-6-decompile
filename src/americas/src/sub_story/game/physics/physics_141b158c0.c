@@ -32,7 +32,7 @@ void sub_141b158c0(struct s_141b158c0_0 *a1)
     } else {
         v2 = (uint8_t)sub_1458ef1e0(v1, (void *)a1 + 120);
         sub_140788ba0(v1);
-        sub_144d9c130(v1, 240);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 240);
     }
     a1->f0xf0_8 = v2;
     return;

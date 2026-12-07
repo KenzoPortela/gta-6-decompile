@@ -49,7 +49,7 @@ int32_t sub_1417e1b90(struct s_1417e1b90_0 *a1)
                 v15 = atomic_xchg32(v14, v6 + v4);
                 v16 = (void *)a1 + (uint64_t)v13 * 1128;
                 *(uint16_u *)(v16 + 0x348e) = v13;
-                sub_14007cf80(v16 + 0x3030, v15);
+                ((void (*)(FD_ANYARGS))sub_14007cf80)(v16 + 0x3030, v15);
                 *(uint8_t *)(v16 + 0x3490) = 1;
                 v1 = v13;
                 break;

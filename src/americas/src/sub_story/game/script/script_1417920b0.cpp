@@ -20,7 +20,7 @@ uint64_t class_146411980::vf41()
     if (v2 != NULL) {
         v3 = v2->f0xe54_8;
         if ((v3 & 2) != 0) {
-            return sub_141792100((void *)v2 + 3288);
+            return sub_141792100(((struct s_14074f330_0 *)(((char *)((void *)v2)) + 3288)));
         }
         v4 = v3 | 2;
         v2->f0xe54_8 = v4;

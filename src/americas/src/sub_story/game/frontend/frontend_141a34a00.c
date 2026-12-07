@@ -42,7 +42,7 @@ void *sub_141a34a00(struct s_141a34a00_0 *a1, struct s_141a34a00_1 *a2)
             v7 = (void *)v2 + 16;
             goto L_b4;
         }
-        sub_1402675a0(&g_146dd5b58, 1, __noarg, 401, 0xfa7f0d6e, 3, 16);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146dd5b58, 1, __noarg, 401, 0xfa7f0d6e, 3, 16);
     }
     v7 = (struct s_141a34a00_33 *)sub_144fac3c0(a1->f0x20_64, 96, 16);
     if (v7 == NULL) {

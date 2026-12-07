@@ -19,9 +19,9 @@ uint64_t class_1463b4f30::vf9(struct s_1401013c0_1 *a2)
     struct s_1419cdc10_32 *v2;
     struct s_141500bb0_0 *v3;
 
-    v1 = sub_1412eaae0(this->f0x80_64);
+    v1 = ((uint64_t)(sub_1412eaae0(((struct s_14006a130_0 *)(this->f0x80_64)))));
     if (v1 != 0) {
-        v1 = sub_141bb25c0(this);
+        v1 = sub_141bb25c0(((struct class_1463b5c60 *)(this)));
     }
     if ((this->f0x10_8 & 1) == 0) {
         this->f0x1a_8 = this->f0x1a_8 & 0xdf;

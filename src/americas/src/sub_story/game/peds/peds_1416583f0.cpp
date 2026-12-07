@@ -16,7 +16,7 @@ struct class_1463fedc0 *class_1463fedc0::vf6(uint8_t a2)
 
 struct class_1463fedc0 *class_1463fedc0::ctor(uint32_t a2, uint8_t a3)
 {
-    this->vt = (void *)&g_1463fedc0;
+    this->vt = ((struct class_1463fedc0_vtbl *)((void *)&g_1463fedc0));
     if (a3 != 0) {
         this->f0x8_32 = a2;
     }

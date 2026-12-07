@@ -38,7 +38,7 @@ uint64_t class_14672c6f0__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_1
     uint32_t v3;
     uint32_t local_38;
 
-    v1 = (struct class_14672bf60 *)sub_140d04ce0(a3->f0x80_32, *(uint64_u *)(a3->f0x98_64 + 72));
+    v1 = (struct class_14672bf60 *)sub_140d04ce0(a3->f0x80_32, ((void *)(*(uint64_u *)(a3->f0x98_64 + 72))));
     if (v1 == NULL) {
         v2 = (uint64_t)&local_38;
         v1 = NULL;
@@ -48,15 +48,15 @@ uint64_t class_14672c6f0__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_1
     }
     *(uint32_u *)v2 = 0;
     *(uint64_u *)(v2 + 8) = 0;
-    sub_140d04cd0(v2, v1);
-    sub_145490090(a2, &local_38);
+    sub_140d04cd0(((struct s_1409d5650_0 *)(v2)), v1);
+    sub_145490090(a2, ((struct s_140d5fa90_0 *)(&local_38)));
     v3 = local_38;
     if ((v3 & 0x1e) < 10) {
         v4 = v3;
     } else if ((v3 >> 9) & 1) {
-        sub_141a1bbd0(&local_38,   &v4);
+        ((uint128_t (*)(FD_ANYARGS))sub_141a1bbd0)(&local_38,   &v4);
     } else {
-        v4 = sub_145282af0(&local_38);
+        v4 = sub_145282af0(((struct s_14041fc70_0 *)(&local_38)));
     }
     return v4;
 }
@@ -70,7 +70,7 @@ struct class_14672bf60 *class_14672bf60::ctor(struct class_14663e220 *a2)
     uint8_t local_48[24];
 
     ((struct class_14663e320 *)((struct class_14663e320 *)this))->ctor(a2);
-    this->vt = (void *)&g_14672bf60;
+    this->vt = ((struct class_14672bf60_vtbl *)((void *)&g_14672bf60));
     this->f0x40_32 = 0;
     this->f0x48_64 = 0;
     this->f0x60_32 = 0;
@@ -106,42 +106,42 @@ struct class_14672bf60 *class_14672bf60::ctor(struct class_14663e220 *a2)
     this->f0x230_64 = 0;
     this->f0x248_32 = 0;
     this->f0x250_64 = 0;
-    v1 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 152) + 16) + 536);
-    v2 = (void *)v1 + 128;
+    v1 = ((struct s_140183fc0_32 *)(*(ptr_u *)(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 152) + 16) + 536)));
+    v2 = ((char *)((void *)v1)) + 128;
     local_50 = (uint64_t)v2;
     v1->f0x98_32 = v1->f0x98_32 + 1;
     *(uint128_u *)&local_48[8] = 0;
     *(uint32_u *)local_48 = 12;
     sub_141857060(this, &local_50);
-    sub_1418570b0(this, local_48);
-    sub_1418570d0(this, local_48);
-    sub_1418570c0(this, local_48);
-    sub_141857100(this, local_48);
+    sub_1418570b0(this, ((struct s_140d5fa90_0 *)(local_48)));
+    sub_1418570d0(this, ((struct s_140d5fa90_0 *)(local_48)));
+    sub_1418570c0(this, ((struct s_140d5fa90_0 *)(local_48)));
+    sub_141857100(this, ((struct s_140d5fa90_0 *)(local_48)));
     sub_141857070(this, &local_50);
-    sub_141857110(this, local_48);
-    sub_1418570e0(this, local_48);
-    sub_141857120(this, local_48);
-    sub_141857080(this, local_48);
-    sub_141857130(this, local_48);
-    sub_141857090(this, local_48);
-    sub_141857140(this, local_48);
-    sub_1418570a0(this, local_48);
+    sub_141857110(this, ((struct s_140d5fa90_0 *)(local_48)));
+    sub_1418570e0(this, ((struct s_140d5fa90_0 *)(local_48)));
+    sub_141857120(this, ((struct s_140d5fa90_0 *)(local_48)));
+    sub_141857080(this, ((struct s_140d5fa90_0 *)(local_48)));
+    sub_141857130(this, ((struct s_140d5fa90_0 *)(local_48)));
+    sub_141857090(this, ((struct s_140d5fa90_0 *)(local_48)));
+    sub_141857140(this, ((struct s_140d5fa90_0 *)(local_48)));
+    sub_1418570a0(this, ((struct s_140d5fa90_0 *)(local_48)));
     sub_141857170(this, 0);
     sub_141857150(this, &local_50);
-    sub_1418570f0(this, local_48);
+    sub_1418570f0(this, ((struct s_140d5fa90_0 *)(local_48)));
     sub_141857160(this, &local_50);
     v3 = *(uint32_u *)local_48;
     if ((v3 & 0x1e) >= 10) {
         if ((v3 >> 9) & 1) {
-            sub_141a1bbd0(local_48);
+            sub_141a1bbd0(((struct s_14041fc70_0 *)(local_48)));
         } else {
-            sub_145282af0(local_48);
+            sub_145282af0(((struct s_14041fc70_0 *)(local_48)));
         }
     }
     v4 = v1->f0x98_32;
     v1->f0x98_32 = v4 - 1;
     if (v4 == 1) {
-        sub_140d0a190(v2, __noarg);
+        sub_140d0a190(((struct s_1402bd670_32 *)(v2)), __noarg);
     }
     return this;
 }

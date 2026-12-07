@@ -72,7 +72,7 @@ void sub_1417f39c0(struct s_1417f39c0_0 *a1, uint32_t a2)
             v27 = *(uint32_u *)v13;
             v28 = v20 + v26 * 88;
             *(uint32_u *)(v28 + 16) = v27;
-            sub_1417f3b60(v28 + 24, v13 + 8, (uint8_t)v27);
+            ((struct s_1417f3b60_0 * (*)(FD_ANYARGS))sub_1417f3b60)(v28 + 24, v13 + 8, (uint8_t)v27);
             *(uint8_t *)v11 = 128;
         continue_b10:
             v10 = v10 + 1;

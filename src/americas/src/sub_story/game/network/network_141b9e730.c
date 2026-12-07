@@ -32,7 +32,7 @@ uint64_t sub_141b9e730(uint32_t a1, uint64_t a2, uint64_t a3)
     v4 = v3 == 1;
     v5 = v4 ? 1 : (uint64_t)v3;
     if (v3 != 1) {
-        sub_1402675a0(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, v5);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, v5);
     }
     return 0;
 }

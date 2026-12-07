@@ -58,7 +58,7 @@ float sub_1418d37a0(uint8_t a1)
 {
     uint128_t v1;
 
-    sub_1418d37c0(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1418d37c0)(a1,   &v1);
     return as_f32((uint32_t)v1) * as_f32((uint32_t)v1);
 }
 
@@ -71,7 +71,7 @@ float sub_1418d37e0(uint8_t a1)
 {
     uint128_t v1;
 
-    sub_1418d3800(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1418d3800)(a1,   &v1);
     return as_f32((uint32_t)v1) * as_f32((uint32_t)v1);
 }
 

@@ -18,10 +18,10 @@ struct class_1465afa30 *class_1465afa30::ctor(struct s_141aaff20_1 *a2)
     int32_t v6, v9, v10, v11;
     void *v8, *v14;
 
-    ((struct class_1465adf70 *)((struct class_1465adf70 *)self))->ctor(a2);
-    self->vt = (void *)&g_1465afa30;
+    ((struct class_1465adf70 *)((struct class_1465adf70 *)self))->ctor(((struct s_140f31930_1 *)(a2)));
+    self->vt = ((struct class_1465afa30_vtbl *)((void *)&g_1465afa30));
     *(v256_u *)&self->f0x18_32 = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)self + 40) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 40) = v256(0, 0, 0, 0);
     self->f0x4c_64 = 0xffffffff;
     self->f0x58_8 = self->f0x58_8 & 0xfc;
     self->f0x60_64 = (uint64_t)a2;
@@ -44,7 +44,7 @@ struct class_1465afa30 *class_1465afa30::ctor(struct s_141aaff20_1 *a2)
                 v8 = (void *)sub_144d9c140(8, (int64_t)v10 << 3);
                 v11 = self->f0x1c_32;
                 if (v11 != 0) {
-                    memcpy(v8, self->f0x20_64, (int64_t)v11 << 3);
+                    memcpy(v8, ((void *)(self->f0x20_64)), (int64_t)v11 << 3);
                 }
                 v12 = self->f0x20_64;
                 if (v12 != 0) {
@@ -55,7 +55,7 @@ struct class_1465afa30 *class_1465afa30::ctor(struct s_141aaff20_1 *a2)
                 v7 = self->f0x1c_32;
             }
             self->f0x1c_32 = v7 + 1;
-            *(ptr_u *)(v8 + ((int64_t)(int32_t)v7 << 3)) = v5;
+            *(ptr_u *)(((char *)(v8)) + ((int64_t)(int32_t)v7 << 3)) = v5;
             v13 = *(uint64_u *)(self->f0x60_64 + 24) + v3;
             sub_141ab00a0(v5, self, *(uint32_u *)(v13 + 4), *(uint32_u *)(v13 + 8));
         continue_b11:
@@ -63,7 +63,7 @@ struct class_1465afa30 *class_1465afa30::ctor(struct s_141aaff20_1 *a2)
         } while (v2 != v3);
         a2 = (struct s_141aaff20_1 *)self->f0x60_64;
     }
-    v14 = (void *)sub_1411c5ea0(a2->f0x44_32, *(uint64_u *)&g_146dc8df0);
+    v14 = (void *)sub_1411c5ea0(a2->f0x44_32, ((struct class_14659e650 *)(*(uint64_u *)&g_146dc8df0)));
     if (v14 != NULL) {
         self->f0x38_64 = sub_1411c5f00(v14, 0xc93e3d5);
     }

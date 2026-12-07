@@ -108,7 +108,7 @@ void sub_14187deb0(struct s_14187deb0_0 *a1, struct s_1453af8b0_0 *a2)
             VCALL(a1, 26)(a1);
             VCALL(a1, 30)(a1);
             if (a1->f0x190_64 != 0) {
-                sub_144ed0ab0(((uint64_t)((uint32_t)*(uint8_t *)(a1->f0x248_64 + 44) ^ 1) << 1) + 1,   &v19);
+                ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(((uint64_t)((uint32_t)*(uint8_t *)(a1->f0x248_64 + 44) ^ 1) << 1) + 1,   &v19);
                 v20 = (struct s_14187deb0_33 *)a1->f0x190_64;
                 sub_1453af8b0(v5, VCALL(v20, 5)(v20, a1, (uint32_t)v19));
                 if ((*(uint8_t *)(a1->f0x190_64 + 456) & 2) == 0) {

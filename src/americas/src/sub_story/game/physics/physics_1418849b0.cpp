@@ -30,12 +30,12 @@ uint64_t sub_1418849d0(struct s_1418849d0_0 *a1, struct s_1418849d0_1 *a2)
     v1 = (struct s_1418849d0_32 *)a1->f0x108_64;
     if (a2 == NULL) {
         sub_141884c70(v1);
-        return sub_1450354d0(a1->f0x108_64);
+        return sub_1450354d0(((struct s_14002eb40_35 *)(a1->f0x108_64)));
     }
     if (v1->f0x9a_16 != 0) {
         v2 = *(uint128_t *)a2;
-        v3 = *(uint128_t *)((void *)a2 + 16);
-        v4 = *(uint128_t *)((void *)a2 + 32);
+        v3 = *(uint128_t *)(((char *)((void *)a2)) + 16);
+        v4 = *(uint128_t *)(((char *)((void *)a2)) + 32);
         v5 = a2->f0x38_32;
         v6 = v_shuffle32x4(v3, v3, 1, 2, 4, 7);
         v7 = v_shuffle32x4(v2, v2, 2, 0, 5, 7);
@@ -95,5 +95,5 @@ uint64_t sub_1418849d0(struct s_1418849d0_0 *a1, struct s_1418849d0_1 *a2)
         } while (v33 < v1->f0x9a_16);
     }
     sub_141884c70(v1);
-    return sub_1450354d0(a1->f0x108_64);
+    return sub_1450354d0(((struct s_14002eb40_35 *)(a1->f0x108_64)));
 }

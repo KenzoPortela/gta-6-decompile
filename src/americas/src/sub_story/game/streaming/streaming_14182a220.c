@@ -43,7 +43,7 @@ int8_t sub_14182a270(struct s_14182a450_0 *a1)
 
     v1 = *(uint128_u *)((void *)a1 + 8);
     local_98 = v1;
-    sub_145258940(&local_98, &local_88,   &v2);
+    ((uint64_t (*)(FD_ANYARGS))sub_145258940)(&local_98, &local_88,   &v2);
     v3 = *(uint32_u *)&g_14a922c08;
     if (v3 == 0) {
         return (v2 & 0xffffffffffffff00) | 1;
@@ -133,7 +133,7 @@ int8_t sub_14182a450(struct s_14182a450_0 *a1, struct s_141a35900_0 *a2, void *a
     uint128_t local_38;
 
     local_38 = *(uint128_u *)((void *)a1 + 8);
-    sub_145258940(&local_38, local_58,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_145258940)(&local_38, local_58,   &v1);
     v2 = *(uint32_u *)&g_14a922c08;
     if (v2 == 0) {
         return 1 & 1;

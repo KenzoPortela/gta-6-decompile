@@ -20,14 +20,14 @@ void *sub_141bce780(void *a1, struct s_141bce780_1 *a2)
     v1 = (void *)a2->f0x48_64;
     v2 = (struct class_146728580 *)VCALL(v1, 10)(v1, 216, 0);
     if (v2 != NULL) {
-        ((struct class_146728580 *)(v2))->ctor_8(a2, &g_1467335f8);
+        ((struct class_146728580 *)(v2))->ctor_8(((struct class_14663eae8 *)(a2)), ((struct s_140df03f0_2 *)(&g_1467335f8)));
     }
     *(ptr_u *)a1 = v2;
     v3 = (struct class_14673d6b0 *)VCALL(v1, 10)(v1, 248, 0);
     if (v3 != NULL) {
-        ((struct class_14673d6b0 *)(v3))->ctor(a2, &g_1467335f8);
+        ((struct class_14673d6b0 *)(v3))->ctor(((struct class_14663eae8 *)(a2)), ((struct s_140df08c0_2 *)(&g_1467335f8)));
     }
-    sub_140bd81c0(v2, v3);
+    sub_140bd81c0(((struct class_146728ed0 *)(v2)), ((struct class_146728ed0 *)(v3)));
     v4 = (struct class_146729cc0 *)VCALL(v1, 10)(v1, 384, 0);
     if (v4 != NULL) {
         ((struct class_146729cc0 *)(v4))->ctor_4(v2);
@@ -38,14 +38,14 @@ void *sub_141bce780(void *a1, struct s_141bce780_1 *a2)
 struct class_14673d6b0 *class_14673d6b0::ctor(struct class_14663eae8 *a2, struct s_140df08c0_2 *a3)
 {
     ((struct class_1467282b0 *)((struct class_1467282b0 *)this))->ctor(a2, a3);
-    this->vt = (void *)&g_14673d6b0;
+    this->vt = ((struct class_14673d6b0_vtbl *)((void *)&g_14673d6b0));
     return this;
 }
 
 struct class_146729cc0 *class_146729cc0::ctor_4(struct class_146728580 *a2)
 {
-    ((struct class_14663e7d0 *)((struct class_14663e7d0 *)this))->ctor(a2);
-    this->vt = (void *)&g_146729cc0;
+    ((struct class_14663e7d0 *)((struct class_14663e7d0 *)this))->ctor(((struct class_146727db0 *)(a2)));
+    this->vt = ((struct class_146729cc0_vtbl *)((void *)&g_146729cc0));
     this->f0x50_64 = (uint64_t)"activate";
     this->f0x58_64 = (uint64_t)"added";
     this->f0x60_64 = (uint64_t)"addedToStage";

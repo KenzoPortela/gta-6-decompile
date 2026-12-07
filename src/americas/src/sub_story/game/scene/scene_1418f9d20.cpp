@@ -17,9 +17,9 @@ int32_t class_146627b50::vf13()
     if ((uint8_t)sub_1451cca70(this->f0x90_16) == 0) {
         v1 = (struct s_1418f9d20_32 *)this->f0xa0_64;
         if (v1 != NULL) {
-            if ((uint8_t)sub_144528f80(v1->f0x4c8_64, v1->f0x4d0_32) == 0) {
+            if ((uint8_t)sub_144528f80(((void *)(v1->f0x4c8_64)), v1->f0x4d0_32) == 0) {
                 local_18 = 0;
-                sub_1401272f0(v1);
+                sub_1401272f0(((struct class_146627d10 *)(v1)));
             }
         }
     }
@@ -30,8 +30,8 @@ int32_t class_146627b50::vf13()
 int32_t class_146627a50::vf13()
 {
     this->f0x88_64 = 0;
-    *(uint128_u *)((void *)this + 104) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 104) = 0;
     this->f0x78_64 = 0;
-    sub_144ddab30((void *)this + 144);
-    return sub_14154ef30(this);
+    sub_144ddab30(((char *)((void *)this)) + 144);
+    return sub_14154ef30(((struct class_146627d10 *)(this)));
 }

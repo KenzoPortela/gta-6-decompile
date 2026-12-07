@@ -105,7 +105,7 @@ int32_t sub_1418fa9b0(struct s_1418fa9b0_0 *a1)
         v3 = v2 >> 4;
         v8 = v6 * 48 + (v3 * 784 + (uint64_t)v5);
         *(uint32_u *)(v8 + 16) = v7;
-        sub_14055c560(v8 + 24, (uint8_t)v7);
+        ((struct s_14055c560_0 * (*)(FD_ANYARGS))sub_14055c560)(v8 + 24, (uint8_t)v7);
         *(uint64_u *)(v8 + 56) = 0;
         v4 = v6;
     }

@@ -60,12 +60,12 @@ void sub_1416a4760(struct class_1463b0070 *a1)
             v7 = v6;
         } else {
             v8 = v5 + 600;
-            v9 = (struct s_142f7b110_1 *)sub_140072980(v2, a1->f0xb10_32,   &v10);
+            v9 = (struct s_142f7b110_1 *)((uint64_t (*)(FD_ANYARGS))sub_140072980)(v2, a1->f0xb10_32,   &v10);
             if (v9 != NULL) {
                 v11 = (float)(int64_t)(uint64_t)v8;
                 v12 = (float)(int64_t)(uint64_t)a1->f0xb28_32;
                 v13 = (float)(int64_t)(uint64_t)*(uint32_u *)&g_14abbef40;
-                sub_14526a080(3, v_select32x4(insert128(v10, (uint32_t)-(int32_t)(v11 <= v13), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), ~insert128(__clobbered_xmm2, (uint32_t)-(int32_t)(v13 <= v12), 0, 32) & insert128(__clobbered_xmm2, as_u32((v13 - v12) / (v11 - v12)), 0, 32)),   &v14);
+                ((uint64_t (*)(FD_ANYARGS))sub_14526a080)(3, v_select32x4(insert128(v10, (uint32_t)-(int32_t)(v11 <= v13), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), ~insert128(__clobbered_xmm2, (uint32_t)-(int32_t)(v13 <= v12), 0, 32) & insert128(__clobbered_xmm2, as_u32((v13 - v12) / (v11 - v12)), 0, 32)),   &v14);
                 sub_142f7b110(v1, v9, a1->f0xb24_8, a1->f0xb10_32, (uint32_t)v14, 0, v4);
             }
             if ((uint8_t)sub_144db7770(v8) != 0) {
@@ -82,7 +82,7 @@ void sub_1416a4760(struct class_1463b0070 *a1)
             v17 = (float)(int64_t)(uint64_t)v15;
             v18 = (float)(int64_t)(uint64_t)a1->f0xb30_32;
             v19 = (float)(int64_t)(uint64_t)*(uint32_u *)&g_14abbef40;
-            sub_14526a080(3, v_select32x4(insert128(__clobbered_xmm5, (uint32_t)-(int32_t)(v17 <= v19), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), ~insert128(__clobbered_xmm5, (uint32_t)-(int32_t)(v19 <= v18), 0, 32) & insert128(__clobbered_xmm5, as_u32((v19 - v18) / (v17 - v18)), 0, 32)),   &v20);
+            ((uint64_t (*)(FD_ANYARGS))sub_14526a080)(3, v_select32x4(insert128(__clobbered_xmm5, (uint32_t)-(int32_t)(v17 <= v19), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), ~insert128(__clobbered_xmm5, (uint32_t)-(int32_t)(v19 <= v18), 0, 32) & insert128(__clobbered_xmm5, as_u32((v19 - v18) / (v17 - v18)), 0, 32)),   &v20);
             sub_142f7b110(v1, v16, a1->f0xb2c_8, a1->f0xb10_32, (uint32_t)v20, 0, v4);
         }
         if ((uint8_t)sub_144db7770(v15) != 0) {

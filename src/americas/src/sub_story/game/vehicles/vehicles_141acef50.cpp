@@ -18,9 +18,9 @@ void class_1461d26f0::vf30()
         v2 = 0;
         do {
             v3 = v2 << 3;
-            v4 = *(ptr_u *)(this->f0x70_64 + v3);
+            v4 = ((struct s_14003ef50_0 *)(*(ptr_u *)(this->f0x70_64 + v3)));
             if (v4 != NULL) {
-                sub_141acefe0(&g_14a9ecd60, v4);
+                sub_141acefe0(((struct class_146683730 *)(&g_14a9ecd60)), v4);
                 *(uint64_u *)(this->f0x70_64 + v3) = 0;
                 v1 = (struct s_141acef50_32 *)this->f0x48_64;
             }

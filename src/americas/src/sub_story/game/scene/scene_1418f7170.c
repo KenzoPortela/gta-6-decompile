@@ -105,8 +105,8 @@ __regs_t sub_1418f7170(struct s_1418f7170_0 *a1, uint128_t a2)
         }
         v2 = (struct s_1418f7170_32 *)v25;
     } else {
-        sub_1450dbef0(v2->f0x20_64,   &v26);
-        sub_14534c990(v23, v24, v25->f0x0_32,   &v27,   &v28);
+        ((void (*)(FD_ANYARGS))sub_1450dbef0)(v2->f0x20_64,   &v26);
+        ((float (*)(FD_ANYARGS))sub_14534c990)(v23, v24, v25->f0x0_32,   &v27,   &v28);
         v29 = as_f32((uint32_t)v26) - as_f32((uint32_t)v27);
         v30 = rol8(v25->f0x3f_8, 1);
         v31 = rol8(v25->f0x3e_8 ^ v30, (uint8_t)((v30 & 3) + 1));

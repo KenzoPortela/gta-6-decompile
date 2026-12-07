@@ -18,7 +18,7 @@ uint64_t class_14667ca90::vf13(void *a2, uint64_t a3, struct s_1400b8f40_32 *a4,
     v5 = (void *)this->f0x40_64;
     v6 = *(ptr_u *)(this->f0x18_16 != 0 ? v3 : (v2 == 0 ? v3 : v2));
     v7 = this->vt->vf4(this);
-    sub_1416bf330((uint32_t)v7, v6, v5, a2, a3, a4->f0x0_32, a4->f0xc_32, v1, v4,   &v8);
+    ((void (*)(FD_ANYARGS))sub_1416bf330)((uint32_t)v7, v6, v5, a2, a3, a4->f0x0_32, a4->f0xc_32, v1, v4,   &v8);
     return v8;
 }
 
@@ -101,7 +101,7 @@ void sub_1416bf330(int32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint32
         v5 = 0;
         v6 = 0;
         do {
-            v7 = *(uint16_u *)(a2 + v6 + 2);
+            v7 = *(uint16_u *)(((char *)(a2)) + v6 + 2);
             v8 = v5 > v7 ? v5 : v7;
             v6 = v6 + 24;
             v5 = v8;
@@ -136,8 +136,8 @@ void sub_1416bf330(int32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint32
             v18 = 0.0f;
             do {
                 v19 = v17 * 24;
-                v20 = a2 + v19;
-                v21 = *(uint16_u *)(v20 + 2);
+                v20 = ((char *)(a2)) + v19;
+                v21 = *(uint16_u *)(((char *)(v20)) + 2);
                 *(ptr_u *)&local_148[64] = v20;
                 v22 = v21 == 0;
                 if (v22) {
@@ -149,10 +149,10 @@ void sub_1416bf330(int32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint32
                     do {
                         v27 = v26 << 2;
                         v28 = (void *)(v25 + v27);
-                        v29 = *(int32_u *)(v28 + 12);
+                        v29 = *(int32_u *)(((char *)(v28)) + 12);
                         v30 = v29 << 4;
-                        *(uint32_u *)(v10 + v26) = *(uint32_u *)(a4 + (v29 << 2));
-                        *(uint128_t *)(v11 + v27) = *(uint128_t *)(v2 + v30);
+                        *(uint32_u *)(v10 + v26) = *(uint32_u *)(((char *)(a4)) + (v29 << 2));
+                        *(uint128_t *)(v11 + v27) = *(uint128_t *)(((char *)(v2)) + v30);
                         *(uint128_t *)(v12 + v27) = *(uint128_t *)(v1 + v30);
                         *(uint128_t *)(v13 + v27) = *(uint128_t *)v28;
                         v26 = v26 + 4;
@@ -162,12 +162,12 @@ void sub_1416bf330(int32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint32
                 v31 = *(ptr_u *)&local_148[88];
                 *(uint64_u *)&local_148[48] = v17;
                 v32 = v17 * 160 + a9;
-                v33 = 1.0f / f32_max_x86(*(float_u *)(v31 + v19 + 4), 1.0f);
+                v33 = 1.0f / f32_max_x86(*(float_u *)(((char *)(v31)) + v19 + 4), 1.0f);
                 *(uint64_u *)(v14 - 32) = v10;
                 *(ptr_u *)(v14 - 16) = &local_168;
                 *(ptr_u *)(v14 - 24) = local_148;
                 *(ptr_u *)(v14 - 8) = &local_158;
-                sub_1454f7120(v23, v13, v12, v33, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40));
+                sub_1454f7120(v23, ((void *)(v13)), ((void *)(v12)), v33, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40));
                 v34 = *(uint128_t *)local_148;
                 v35 = *(uint128_t *)&local_148[16];
                 v36 = *(uint128_t *)&local_148[32];

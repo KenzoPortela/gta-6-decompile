@@ -188,7 +188,7 @@ int32_t sub_141717210(struct s_141717210_0 *a1)
     if ((uint8_t)sub_144f14c70(v2->f0x14_32, 2) != 0) {
         return 0;
     }
-    v19 = (struct s_141717210_37 *)sub_144dd79f0(v4, 2);
+    v19 = (struct s_141717210_37 *)((uint64_t (*)(FD_ANYARGS))sub_144dd79f0)(v4, 2);
     if (v19 != NULL && v19->f0x14b4_8 == 1) {
         if ((v8 >> 60) & 1) {
             v20 = v7->f0x3b8_32;

@@ -20,8 +20,8 @@ uint64_t class_1461df250__vf1(uint64_t a1, uint64_t a2)
     uint32_t v7;
     void *v9, *v10;
 
-    sub_140004b40(&g_149d27568);
-    v1 = *(ptr_u *)&g_1475a4640;
+    sub_140004b40(((struct s_140004b40_0 *)(&g_149d27568)));
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_1475a4640));
     if (v1->f0xc_32 != v1->f0x10_32) {
         v2 = v1->f0x20_64;
         for (;;) {
@@ -36,12 +36,12 @@ uint64_t class_1461df250__vf1(uint64_t a1, uint64_t a2)
                 *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
                 v9 = (void *)v1->f0x0_64;
                 if (v9 == NULL) break;
-                v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+                v10 = ((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2;
                 if (v1->f0x18_64 != 0) {
                     sub_14004c030(v1, v10);
                 }
                 ((struct class_1461dc670 *)((struct class_1461dc670 *)v10))->ctor(a2);
-                sub_144d9dab0(&g_149d27568);
+                sub_144d9dab0(((struct s_140004b40_0 *)(&g_149d27568)));
                 return (uint64_t)v10;
             }
             v2 = v6 ? v2 : v5;
@@ -49,20 +49,20 @@ uint64_t class_1461df250__vf1(uint64_t a1, uint64_t a2)
         __trap("bp");
     }
     v10 = NULL;
-    sub_144d9dab0(&g_149d27568);
+    sub_144d9dab0(((struct s_140004b40_0 *)(&g_149d27568)));
     return (uint64_t)v10;
 }
 
 struct class_1461dc670 *class_1461dc670::ctor(uint64_t a2)
 {
     ((struct class_1461d2110 *)((struct class_1461d2110 *)this))->ctor(a2);
-    sub_141279050((void *)this + 104, a2);
-    this->vt = (void *)&g_1461dc670;
+    sub_141279050(((struct s_1404ce510_0 *)(((char *)((void *)this)) + 104)), a2);
+    this->vt = ((struct class_1461dc670_vtbl *)((void *)&g_1461dc670));
     this->f0xf0_64 = 0;
     this->f0xf8_64 = 0xffffffff00000000;
     this->f0x100_32 = 0;
     this->f0x10e_8 = this->f0x10e_8 & 0xef;
-    sub_14513ccb0((void *)this + 264, 0);
+    sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)this)) + 264)), 0);
     this->f0x110_64 = 0;
     this->f0x118_8 = 0;
     return this;

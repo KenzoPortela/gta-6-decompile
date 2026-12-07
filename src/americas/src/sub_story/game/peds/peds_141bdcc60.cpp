@@ -19,7 +19,7 @@ uint64_t class_14651c7e0::vf3(void *a2)
     while (v3->f0x19_8 == 0) {
         v5 = v3->f0x1a_16;
         v4 = v5 >= (uint16_t)v1 ? v3 : v4;
-        v3 = *(ptr_u *)((void *)v3 + ((uint32_t)(v5 < (uint16_t)v1) << 4));
+        v3 = ((struct s_141bdcc60_32 *)(*(ptr_u *)(((char *)((void *)v3)) + ((uint32_t)(v5 < (uint16_t)v1) << 4))));
     }
     if (v4->f0x19_8 == 0 && (uint16_t)v1 >= v4->f0x1a_16 && v4 != v2) {
         v6 = v4->f0x1c_16;
@@ -38,11 +38,11 @@ void sub_141bdcd00(void *a1, void *a2)
     v1 = 0;
     for (;;) {
         if (strlen(a1) <= v1) break;
-        v2 = *(uint8_t *)(a1 + v1);
+        v2 = *(uint8_t *)(((char *)(a1)) + v1);
         if (v2 == 124) break;
-        *(uint8_t *)(a2 + v1) = v2;
+        *(uint8_t *)(((char *)(a2)) + v1) = v2;
         v1 = v1 + 1;
     }
-    *(uint8_t *)(a2 + v1) = 0;
+    *(uint8_t *)(((char *)(a2)) + v1) = 0;
     return;
 }

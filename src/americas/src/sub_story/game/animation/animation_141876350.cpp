@@ -35,7 +35,7 @@ uint64_t class_14630aa00::vf15(void *a2)
     } else {
         v6 = (void *)this->vt->vf11__purecall(this, a2);
         if (v6 != NULL) {
-            return this->sub_142224060(v6);
+            return ((uint64_t)(this->sub_142224060(((struct class_146309280 *)(v6)))));
         }
         v2 = (struct s_1457d1ec0_0 *)&g_146ddf668;
         v3 = 1;

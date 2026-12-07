@@ -22,7 +22,7 @@ void class_1466e5870::vf3()
         v3 = (uint64_t)v1 << 3;
         v4 = 0;
         for (;;) {
-            local_30 = *(uint64_u *)(v2 + v4);
+            local_30 = *(uint64_u *)(((char *)(v2)) + v4);
             sub_1408925f0(&local_30);
             v4 = v4 + 8;
             if (v3 == v4) break;

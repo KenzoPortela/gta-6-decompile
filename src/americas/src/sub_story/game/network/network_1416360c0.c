@@ -32,7 +32,7 @@ void sub_1416360c0(struct s_1416360c0_0 *a1)
         if (a1->f0x18_8 != 0) {
             return;
         }
-        sub_142cb4860(v3, v3 + ((uint32_t)((uint64_t)v1 * 3) << 4), v1, 1);
+        ((void (*)(FD_ANYARGS))sub_142cb4860)(v3, v3 + ((uint32_t)((uint64_t)v1 * 3) << 4), v1, 1);
         v2 = (void *)a1 + 24;
     }
     *(uint8_t *)v2 = 1;

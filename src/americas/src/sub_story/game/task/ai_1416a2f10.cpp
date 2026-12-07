@@ -22,8 +22,8 @@ void *sub_1416a2f10(void *a1, void *a2, void *a3)
     uint128_t local_48;
     uint128_t local_38;
 
-    sub_140004b40(&g_1476d5b70);
-    v1 = *(ptr_u *)&g_14a951bc0;
+    sub_140004b40(((struct s_140004b40_0 *)(&g_1476d5b70)));
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a951bc0));
     if (v1->f0xc_32 != v1->f0x10_32) {
         v2 = v1->f0x20_64;
         for (;;) {
@@ -38,20 +38,20 @@ void *sub_1416a2f10(void *a1, void *a2, void *a3)
                 *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
                 v9 = (void *)v1->f0x0_64;
                 if (v9 == NULL) break;
-                v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+                v10 = ((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2;
                 if (v1->f0x18_64 != 0) {
                     sub_14004c030(v1, v10);
                 }
                 ((struct class_1465283f0 *)((struct class_1465283f0 *)v10))->ctor_5();
-                *(uint32_u *)(v10 + 32) = 1;
-                *(uint64_u *)(v10 + 40) = 0;
-                *(uint32_u *)(v10 + 48) = 0;
-                *(uint8_t *)(v10 + 36) = 1;
+                *(uint32_u *)(((char *)(v10)) + 32) = 1;
+                *(uint64_u *)(((char *)(v10)) + 40) = 0;
+                *(uint32_u *)(((char *)(v10)) + 48) = 0;
+                *(uint8_t *)(((char *)(v10)) + 36) = 1;
                 *(ptr_u *)v10 = (void *)&g_1466dfc30;
                 local_38 = *(uint128_t *)a3;
                 local_48 = *(uint128_t *)a1;
-                sub_144ea6fe0(v10, &local_48, a2, &local_38);
-                sub_144d9dab0(&g_1476d5b70);
+                sub_144ea6fe0(((struct class_1466d3c90 *)(v10)), &local_48, a2, &local_38);
+                sub_144d9dab0(((struct s_140004b40_0 *)(&g_1476d5b70)));
                 return v10;
             }
             v2 = v6 ? v2 : v5;
@@ -59,6 +59,6 @@ void *sub_1416a2f10(void *a1, void *a2, void *a3)
         __trap("bp");
     }
     v10 = NULL;
-    sub_144d9dab0(&g_1476d5b70);
+    sub_144d9dab0(((struct s_140004b40_0 *)(&g_1476d5b70)));
     return v10;
 }

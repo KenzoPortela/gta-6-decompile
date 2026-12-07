@@ -117,7 +117,7 @@ void sub_141b3ed70(void *a1)
         }
         v25 = (struct s_140115780_0 *)local_a0;
         sub_140115780(v25);
-        sub_144d9c130(v25, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v25, 40);
     } else {
         v26 = (struct s_141b3ed70_32 *)sub_1419f79d0(a1, "xml", (__clobbered_r8 & 0xffffffffffffff00) | 1, 0);
         if (v26 == NULL) {

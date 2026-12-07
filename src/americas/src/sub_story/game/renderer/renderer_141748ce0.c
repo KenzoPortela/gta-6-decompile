@@ -76,7 +76,7 @@ void sub_141748ce0(uint64_t a1, void *a2, void *a3, uint64_t a4, uint64_t a5, ui
         v5 = a9;
         if (v5 < 0) {
             local_78 = *(uint128_t *)a2;
-            sub_144e75ec0(&local_78, 0,   &v6);
+            ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_78, 0,   &v6);
             if (2500.0f > as_f32((uint32_t)v6)) {
                 *(uint64_u *)local_138 = 0xffffffff00000050;
                 v7 = (struct s_141748ce0_36 *)sub_144f97130(48);
@@ -392,7 +392,7 @@ void sub_141749350(struct s_141749350_0 *a1)
         v26 = v14->f0x19_8;
         v27 = *(uint32_u *)((void *)v14 + v25);
         *(uint128_t *)local_328 = v8;
-        sub_144e75ec0(local_328, v26,   &v28);
+        ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_328, v26,   &v28);
         if ((uint8_t)sub_140057660(v27, (void *)v14 + 88, v28, 0) == 0) {
             return;
         }

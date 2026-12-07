@@ -713,7 +713,7 @@ void sub_1418fc9c0(void *a1, uint32_t a2)
     v43 = v14 * 6;
     v44 = v43 + (uint64_t)g_147b9a7f0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(240);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(240);
     }
     v45 = *(uint16_u *)(g_147b9a7f2 + v43);
     v46 = *(ptr_u *)v41;

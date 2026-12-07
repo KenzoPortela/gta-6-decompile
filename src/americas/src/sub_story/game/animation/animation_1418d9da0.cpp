@@ -11,7 +11,7 @@ uint64_t class_1465be260::vf9()
     v1 = sub_1418d9dd0(this);
     if (this->f0x58_64 == 0) {
         this->f0x30_32 = 2;
-        return sub_141484dd0(this);
+        return sub_141484dd0(((struct s_140007f80_0 *)(this)));
     }
     return v1;
 }

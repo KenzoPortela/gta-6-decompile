@@ -29,11 +29,11 @@ int8_t sub_141b7b8f0(struct s_141b7b8f0_0 *a1)
     uint128_t v1, v3;
     uint8_t v2;
 
-    sub_1452dd900(a1, 51,   &v1);
+    ((int32_t (*)(FD_ANYARGS))sub_1452dd900)(a1, 51,   &v1);
     if (!(0.0f >= as_f32((uint32_t)v1))) {
         v2 = 0;
     } else {
-        sub_1452dd900(a1, 52,   &v3);
+        ((int32_t (*)(FD_ANYARGS))sub_1452dd900)(a1, 52,   &v3);
         v2 = 0.0f >= as_f32((uint32_t)v3);
     }
     a1->f0x117_8 = v2;

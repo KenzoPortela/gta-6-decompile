@@ -30,7 +30,7 @@ void sub_141b12140(uint32_t a1, void *a2, struct s_141b12140_2 *a3, uint8_t a4)
         v4 = *(uint32_u *)&local_d0[4];
         if (v4 == *(uint32_u *)local_d0) {
             v5 = v4 >> 1;
-            sub_142224bb0(local_d0, (v4 > 1 ? v5 : 1) + v4, (uint8_t)v5);
+            ((void (*)(FD_ANYARGS))sub_142224bb0)(local_d0, (v4 > 1 ? v5 : 1) + v4, (uint8_t)v5);
             v6 = *(uint32_u *)&local_d0[4];
         } else {
             v6 = v4;

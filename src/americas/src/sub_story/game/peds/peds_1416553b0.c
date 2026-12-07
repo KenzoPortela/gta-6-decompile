@@ -73,7 +73,7 @@ int32_t sub_1416553b0(struct s_1416553b0_0 *a1, uint64_t a2, uint32_t a3)
     v12 = ((v11 >> 13) ^ v11) * 0xc2b2ae35;
     v13 = (v12 >> 16) ^ v12;
     local_e8 = v13;
-    sub_140004b40(&g_147663cc0, __noarg);
+    ((void * (*)(FD_ANYARGS))sub_140004b40)(&g_147663cc0, __noarg);
     v14 = (uint8_t)a3 == 0;
     if (v14) {
         v15 = *(uint32_u *)&g_147661238;
@@ -321,7 +321,7 @@ break_b7:
     v87 = ((uint64_t)v84 & 0xffffffffffffff00) | v86;
     if (((a2 == 0) | v86) == 0) {
         if ((v85->f0x6e_8 & 0x10) != 0) {
-            v87 = sub_142608730(v85, 112);
+            v87 = ((int32_t (*)(FD_ANYARGS))sub_142608730)(v85, 112);
             if ((uint8_t)v87 == 0) {
                 sub_144d9dab0(&g_147663cc0);
                 return v31;

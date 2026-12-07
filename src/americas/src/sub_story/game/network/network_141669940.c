@@ -53,7 +53,7 @@ void sub_141669940(struct s_141669940_0 *a1, struct s_141669940_1 *a2)
         if (v5 > 0.0f) {
             v6 = *(uint32_u *)(sub_144da3240(a1->f0x40_64) + 156);
             if (sub_144d9f7c0(v6) != 0) {
-                sub_1452f0250(__noarg, __noarg, 1,   &v7);
+                ((uint128_t (*)(FD_ANYARGS))sub_1452f0250)(__noarg, __noarg, 1,   &v7);
                 if (v5 > as_f32((uint32_t)v7)) {
                     return;
                 }

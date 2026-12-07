@@ -9,7 +9,7 @@ struct class_14671af50 *class_14670ece0__vf0_off1(struct class_14671af50 *a1, ui
 {
     sub_140487090(a1);
     if (a2 != 0) {
-        sub_144d9c130(a1, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 48);
     }
     return a1;
 }

@@ -22,7 +22,7 @@ int32_t class_146287e90::vf55()
     uint64_t v8;
     struct s_141914e40_35 *v9;
 
-    v1 = (struct s_141914e40_32 *)sub_145245780(this);
+    v1 = (struct s_141914e40_32 *)sub_145245780(((struct class_14626b050 *)(this)));
     if (v1 == NULL) {
         v2 = 4;
     } else {
@@ -78,7 +78,7 @@ int8_t sub_141914f50(struct s_141914f50_0 *a1)
     v2 = v1->f0x34c_32;
     if ((v2 & 0x20002000) == 0 && (v1->f0x352_8 & 0x20) == 0 && ((v2 & 0x18) | (v1->f0x360_32 & 0x200200)) == 0) {
         if (a1->f0x118_16 != 0) {
-            v3 = *(ptr_u *)a1->f0x110_64;
+            v3 = ((struct s_141914f50_33 *)(*(ptr_u *)a1->f0x110_64));
             if (v3 != NULL) {
                 v4 = *(uint32_u *)(v3->f0x10_64 + 224);
                 if (v4 != 0) {

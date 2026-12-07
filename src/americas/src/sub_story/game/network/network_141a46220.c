@@ -412,7 +412,7 @@ void sub_141a46e30(struct s_141a46e30_0 *a1, void *a2)
     if (v1 != NULL) {
         memcpy(v1, a2, 272); return;
     }
-    v1 = (struct s_141a46ac0_0 *)sub_144d9c160(272, 16);
+    v1 = (struct s_141a46ac0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(272, 16);
     if (v1 == NULL) {
         v2 = (struct s_141a46ac0_0 *)a1->f0x12d8_64;
         a1->f0x12d8_64 = 0;
@@ -428,7 +428,7 @@ void sub_141a46e30(struct s_141a46e30_0 *a1, void *a2)
             }
         }
     }
-    sub_144d9c130(v2, 16);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 16);
     v1 = (struct s_141a46ac0_0 *)a1->f0x12d8_64;
     memcpy(v1, a2, 272); return;
 }

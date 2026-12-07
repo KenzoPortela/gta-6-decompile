@@ -25,11 +25,11 @@ void class_1463f0500::vf10(uint32_t a2)
         this->f0x68_32 = a2;
         v5 = (uint8_t)sub_140638db0(v3, a2, 0);
         if (((v5 ^ 1) | (uint8_t)v1) == 0) {
-            sub_1409620b0((void *)this + 16, 1, 0); return;
+            ((void (*)(FD_ANYARGS))sub_1409620b0)(((char *)((void *)this)) + 16, 1, 0); return;
         }
         if ((v5 | ((uint8_t)v1 ^ 1)) == 0) {
             if ((uint8_t)v4 != 0) {
-                sub_1409620b0((void *)this + 32, 1, 0);
+                ((void (*)(FD_ANYARGS))sub_1409620b0)(((char *)((void *)this)) + 32, 1, 0);
             }
             this->f0x6c_32 = 0;
         }

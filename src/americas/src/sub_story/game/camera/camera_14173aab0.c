@@ -109,11 +109,11 @@ L_14173ab86:
     v20 = (struct s_14173aab0_36 *)sub_144ecfea0(v1);
     v21 = v20->f0x10_32;
     local_68 = *(uint128_t *)v20;
-    sub_144edcc50(&local_68, v21, 1,   &v22);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_68, v21, 1,   &v22);
     v23 = (struct s_14173aab0_37 *)sub_145033e90(v1);
     v24 = v23->f0x10_32;
     local_78 = *(uint128_t *)v23;
-    sub_144edcc50(&local_78, v24, 1,   &v25);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_78, v24, 1,   &v25);
     v26 = as_f32((uint32_t)v25) - as_f32((uint32_t)v22);
     v27 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v26), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
     v28 = fmodf(v27 + v26, 6.2831855f);

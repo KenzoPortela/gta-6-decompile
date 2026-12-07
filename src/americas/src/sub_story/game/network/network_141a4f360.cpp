@@ -46,7 +46,7 @@ uint64_t class_1465b8750::vf18(uint64_t a2, uint64_t a3)
             v10 = 0;
             while (*(uint64_u *)v2 == 0) {
                 v10 = v10 + 1;
-                v2 = v2 + 16;
+                v2 = ((char *)(v2)) + 16;
                 if (v8 == v10) {
                     return (uint64_t)v2;
                 }
@@ -56,7 +56,7 @@ uint64_t class_1465b8750::vf18(uint64_t a2, uint64_t a3)
             return (uint64_t)v2;
         }
         for (;;) {
-            v11 = *(ptr_u *)(v9 + ((uint64_t)(uint32_t)v10 << 4) + 8);
+            v11 = *(ptr_u *)(((char *)(v9)) + ((uint64_t)(uint32_t)v10 << 4) + 8);
             if ((v7 & 1) != 0) {
                 VCALL(v11, 7)(v11);
                 VCALL(v11, 5)(v11);
@@ -67,7 +67,7 @@ uint64_t class_1465b8750::vf18(uint64_t a2, uint64_t a3)
                 *(ptr_u *)&local_60[8] = (void *)sub_14422dc60;
                 *(ptr_u *)&local_60[16] = (void *)sub_141b7b630;
                 *(ptr_u *)&local_60[24] = (void *)sub_140004380;
-                sub_144ecb940(v11, 1, 1, local_60);
+                sub_144ecb940(v11, 1, 1, ((struct s_140007b80_0 *)(local_60)));
             }
             v2 = (void *)VCALL(v11, 9)(v11);
             v12 = this->f0x52_8;
@@ -83,7 +83,7 @@ uint64_t class_1465b8750::vf18(uint64_t a2, uint64_t a3)
                     v10 = v14;
                 } else {
                     v2 = (void *)((uint64_t)v14 << 4);
-                    if (*(uint64_u *)(v9 + (uint64_t)v2) != 0) break;
+                    if (*(uint64_u *)(((char *)(v9)) + (uint64_t)v2) != 0) break;
                     v10 = v14;
                 }
             }
@@ -113,7 +113,7 @@ uint64_t class_1465b8750::sub_141a4f4b0(uint64_t a2, uint64_t a3)
         v3 = v2 & 0x10;
         *(ptr_u *)&local_30[24] = (void *)sub_140004380;
         v4 = v3 == 0;
-        sub_144ecb940(v1, v4, v4, local_30,   &v5);
+        ((void (*)(FD_ANYARGS))sub_144ecb940)(v1, v4, v4, local_30,   &v5);
         v6 = ((this->f0x52_8 & 0xef) | v3) ^ 0x10;
         this->f0x52_8 = v6;
         v1 = (v5 & 0xffffffffffffff00) | v6;

@@ -75,7 +75,7 @@ void class_14659e650::sub_14181b280(uint32_t a2)
         } while (v9 != v12);
     }
     if (v2 != NULL) {
-        sub_144d9c130(v2);
+        sub_144d9c130(((uint64_t)(v2)));
     }
     this->f0x62_16 = a2;
     this->f0x58_64 = (uint64_t)v4;

@@ -463,7 +463,7 @@ struct s_141663730_0 *sub_141663730(struct s_141663730_0 *a1, void *a2, struct s
         a1->f0x0_32 = (*(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2)) & 0xfffe0000) | v11;
         a1->f0x4_8 = *(uint8_t *)local_54;
         v12 = v9->f0xf4_32;
-        v13 = (void *)sub_144e3bfa0(v9, __noarg);
+        v13 = (void *)((void * (*)(FD_ANYARGS))sub_144e3bfa0)(v9, __noarg);
         if (sub_144e8f430(v13, *(uint32_u *)&g_1492d7a14) == 0) {
             *(ptr_u *)local_40 = local_50;
             *(ptr_u *)&local_40[8] = (void *)sub_143b0fe30;

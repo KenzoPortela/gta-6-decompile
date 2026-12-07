@@ -379,7 +379,7 @@ int8_t sub_141a9e1b0(struct s_141a9e1b0_0 *a1, void *a2, float a3)
                                         *(uint64_u *)&local_148[40] = 0x3f800000;
                                         *(uint128_t *)&local_148[48] = 0;
                                         local_158 = v77;
-                                        sub_141478990(&local_158, v20, local_148, local_f8, local_108,   &v80);
+                                        ((void (*)(FD_ANYARGS))sub_141478990)(&local_158, v20, local_148, local_f8, local_108,   &v80);
                                         if (a3 >= as_f32((uint32_t)v80)) {
                                             return 1;
                                         }

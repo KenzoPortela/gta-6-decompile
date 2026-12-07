@@ -92,7 +92,7 @@ void sub_1419062c0(struct s_1419062c0_0 *a1)
     v32 = *(uint8_t *)(v30 + (uint32_t)v29);
     v27->f0x4c_32 = (uint32_t)v29 + 2;
     v33 = (v31 << 8) | v32;
-    sub_140ebb920(&local_60, v32);
+    ((void * (*)(FD_ANYARGS))sub_140ebb920)(&local_60, v32);
     sub_140ebb920(&local_68);
     sub_141906550(v3, &local_60);
     sub_141906550(v3, &local_68);

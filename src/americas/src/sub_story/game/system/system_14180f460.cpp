@@ -17,11 +17,11 @@ struct class_1463a01e0 *class_1463a0400__vf12(void)
 
 struct class_1463a01e0 *class_1463a01e0::ctor()
 {
-    this->vt = (void *)&g_1463a01e0;
+    this->vt = ((struct class_1463a01e0_vtbl *)((void *)&g_1463a01e0));
     this->f0x1f_8 = 0;
     this->f0x20_32 = 0;
     this->f0x24_8 = 0;
-    *(uint128_u *)((void *)this + 8) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
     this->f0x18_32 = 0;
     return this;
 }

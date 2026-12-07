@@ -54,12 +54,12 @@ __regs_t sub_141a37130(struct s_141a37130_0 *a1, uint128_t a2, uint128_t a3, uin
     }
     v10 = *(ptr_u *)(a1->f0x28_64 + 152);
     sub_1417f52e0(local_88, 1508, *(uint64_u *)(v10->f0x10_64 + 536));
-    sub_1445daf30(v10, local_88,   &v11,   &v12);
+    ((uint64_t (*)(FD_ANYARGS))sub_1445daf30)(v10, local_88,   &v11,   &v12);
     v13 = *(ptr_u *)&local_88[8];
     v14 = v13->f0x18_32;
     v13->f0x18_32 = v14 - 1;
     if (v14 == 1) {
-        sub_140d0a190(v13, __noarg,   &v12,   &v11);
+        ((struct s_140d0a190_0 * (*)(FD_ANYARGS))sub_140d0a190)(v13, __noarg,   &v12,   &v11);
     }
     return __regs(  v11,   v12);
 }

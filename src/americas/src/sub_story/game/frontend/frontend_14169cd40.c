@@ -209,7 +209,7 @@ L_b19:
                         v36 = v50 | (v44 << 4);
                         v52 = v36 != -1;
                         v53 = *(uint32_u *)(v52 ? (v52 ? (uint64_t)(v36 >> 4) * 208 + (uint64_t)v37 + (uint64_t)(v36 & 0xf) * 12 + 16 : 0) + 8 : (uint64_t)&g_147bc51c8);
-                        sub_144d9dab0(&g_149df78b0, __noarg);
+                        ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149df78b0, __noarg);
                         return sub_141fbcfc0(a1, v53);
                     }
                     v54 = (v49 - 1) & v49;
@@ -225,6 +225,6 @@ L_b19:
     }
     v52 = v36 != -1;
     v53 = *(uint32_u *)(v52 ? (v52 ? (uint64_t)(v36 >> 4) * 208 + (uint64_t)v37 + (uint64_t)(v36 & 0xf) * 12 + 16 : 0) + 8 : (uint64_t)&g_147bc51c8);
-    sub_144d9dab0(&g_149df78b0, __noarg);
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149df78b0, __noarg);
     return sub_141fbcfc0(a1, v53);
 }

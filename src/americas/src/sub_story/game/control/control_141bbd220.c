@@ -47,7 +47,7 @@ uint64_t sub_141bbd220(struct s_140f3aef0_0 *a1, struct s_141bbd220_1 *a2)
             v8 = *(uint128_t *)&v7->f0x20_32;
             VCALL(v7, 4)(v7, local_88);
             local_108 = v8;
-            sub_1458a8d30(local_78, local_88, &local_108,   &v2);
+            ((void (*)(FD_ANYARGS))sub_1458a8d30)(local_78, local_88, &local_108,   &v2);
             v9 = *(uint128_t *)&v7->f0x30_32;
             local_128 = v9;
             local_118 = v9 ^ u128(0x8000000080000000, 0x8000000080000000);

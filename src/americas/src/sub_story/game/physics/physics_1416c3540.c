@@ -77,7 +77,7 @@ void sub_1416c3540(struct s_1416c3540_0 *a1, uint32_t a2)
             v33 = v7 + v30 * 88;
             v34 = v33 + 24;
             *(uint32_u *)(v33 + 16) = *(uint32_u *)(v31 + 16);
-            sub_1416c3850(v34, __noarg);
+            ((void (*)(FD_ANYARGS))sub_1416c3850)(v34, __noarg);
             sub_1416c3bd0(v34, v32);
             sub_14052fcd0(v33 + 40, v31 + 40);
             v35 = *(v256_u *)(v31 + 70);

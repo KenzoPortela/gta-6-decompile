@@ -26,7 +26,7 @@ uint64_t class_1466beb80::vf138()
     uint8_t local_108[104];
     uint8_t local_a0[104];
 
-    sub_141740300((void *)this + 592);
+    sub_141740300(((struct s_1402f2cc0_37 *)(((char *)((void *)this)) + 592)));
     v1 = this->f0x10_64 + 156;
     v2 = *(uint32_u *)v1;
     v3 = (struct s_14179eda0_33 *)sub_144e24670(v2);
@@ -37,33 +37,33 @@ uint64_t class_1466beb80::vf138()
         if ((v5 >> 14) & 1) {
             v3->f0x10_32 = v5 & 0xffffbfff;
             if ((v3->f0x30_64 | v3->f0x20_64) != 0) {
-                ((fn_t)v3->f0x38_64)((void *)v3 + 32, 14);
+                ((fn_t)v3->f0x38_64)(((char *)((void *)v3)) + 32, 14);
             }
         }
-        v6 = (void *)v3 + 4896;
-        sub_1452fb440((void *)v3 + 7376);
+        v6 = ((char *)((void *)v3)) + 4896;
+        sub_1452fb440(((struct s_140406f40_0 *)(((char *)((void *)v3)) + 7376)));
         v3->f0x1738_32 = 0;
         v3->f0x1740_8 = 0;
-        sub_140c47c80((void *)v3 + 7384);
+        sub_140c47c80(((struct s_1403fb050_0 *)(((char *)((void *)v3)) + 7384)));
         v3->f0x173c_32 = 0;
-        sub_14179ef30(v6);
+        sub_14179ef30(((struct s_14057bf40_0 *)(v6)));
         v3->f0x1e58_32 = 0;
         v4 = *(uint32_u *)v1;
     }
     v7 = (struct s_14179eda0_34 *)sub_144eb34d0(v4);
     if (v7 != NULL) {
         v7->f0x118_32 = 0x1ffff;
-        sub_140c8c550(v7);
+        sub_140c8c550(((struct class_146545150 *)(v7)));
         v4 = *(uint32_u *)v1;
     }
     v8 = (struct s_14006c4f0_0 *)sub_144e9dbe0(v4);
     if (v8 != NULL && (this->f0x2d9_8 & 1) != 0) {
         *(uint128_u *)&local_a0[80] = 0;
         *(uint64_u *)&local_a0[96] = 0;
-        sub_14006be10(v8, &g_1466cea30, 5, 0, 0, 0, local_a0);
+        sub_14006be10(v8, ((void *)(&g_1466cea30)), 5, 0, 0, 0, ((uint64_t)(local_a0)));
         *(uint64_u *)&local_108[96] = 0;
         *(uint128_u *)&local_108[80] = 0;
-        v8 = (struct s_14006c4f0_0 *)sub_14006be10(v8, &g_146700b80, 5, 0, 0, 0, local_108);
+        v8 = (struct s_14006c4f0_0 *)sub_14006be10(v8, ((void *)(&g_146700b80)), 5, 0, 0, 0, ((uint64_t)(local_108)));
     }
     return (uint64_t)v8;
 }

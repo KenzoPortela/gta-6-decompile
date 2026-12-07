@@ -145,6 +145,6 @@ void sub_1419235f0(struct s_1419235f0_0 *a1, void *a2, void *a3)
     *(uint128_u *)(v35 + 1344) = v_shuffle32x4(*(uint128_t *)a2, v34, 0, 1, 2, 4);
     *(uint64_u *)(v35 + 1360) = v_shuffle32x4(v34, v34, 1, 2, 6, 7);
     *(uint8_t *)(v30 + 1732) = 0;
-    *(uint32_u *)(v30 + 1736) = (uint32_t)sub_144e98420(v25, (uint8_t)v33);
+    *(uint32_u *)(v30 + 1736) = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144e98420)(v25, (uint8_t)v33);
     sub_144d9dab0(&g_1495885c0); return;
 }

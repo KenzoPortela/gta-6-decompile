@@ -124,7 +124,7 @@ float sub_1418aa870(struct s_1418aa870_0 *a1)
             v60 = as_f32(rsqrtss(as_u32(v59)));
             v61 = f32_fma(f32_fma(v60 * v60 * v59, -0.5f, 0.5f), v60, v60) * v59;
             v62 = 1.1754944e-38f <= v59;
-            class_1462e68f0__vf66((struct class_1462e68f0 *)v18,   &v63);
+            ((struct s_144f2b490_16 * (*)(FD_ANYARGS))class_1462e68f0__vf66)((struct class_1462e68f0 *)v18,   &v63);
             a1->f0x138_f32 = f32_max_x86(v21, (float)(int32_t)(uint32_t)*(uint16_u *)(v18 + 136));
             v4 = as_u32(f32_max_x86(as_f32(v4), as_f32((uint32_t)-(int32_t)v62 & as_u32(v61)) + as_f32((uint32_t)v63)));
         continue_b10:

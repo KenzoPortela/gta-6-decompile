@@ -14,7 +14,7 @@ void *class_14659d550::vf3(struct s_141a5e510_1 *a2)
     uint32_t v7, v11, v14, v15;
     void *v9, *v10, *v13;
 
-    v1 = *(ptr_u *)&g_14999e888;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14999e888));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0xfffffe) break;
@@ -28,12 +28,12 @@ void *class_14659d550::vf3(struct s_141a5e510_1 *a2)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
-            sub_141a5e480(v10);
-            sub_141a5e510(v10, a2);
+            sub_141a5e480(((struct s_141a5e480_0 *)(v10)));
+            sub_141a5e510(((struct s_141a5e510_0 *)(v10)), a2);
             v11 = this->f0xc_32;
             if (v11 != this->f0x8_32) {
                 v12 = v11;
@@ -43,7 +43,7 @@ void *class_14659d550::vf3(struct s_141a5e510_1 *a2)
                 v13 = (void *)sub_144d9c140(8, (uint64_t)v14 << 3);
                 v15 = this->f0xc_32;
                 if (v15 != 0) {
-                    memcpy(v13, this->f0x10_64, (uint64_t)v15 << 3);
+                    memcpy(v13, ((void *)(this->f0x10_64)), (uint64_t)v15 << 3);
                 }
                 v16 = this->f0x10_64;
                 if (v16 != 0) {
@@ -54,7 +54,7 @@ void *class_14659d550::vf3(struct s_141a5e510_1 *a2)
                 v12 = this->f0xc_32;
             }
             this->f0xc_32 = v12 + 1;
-            *(ptr_u *)(v13 + ((uint64_t)(uint32_t)v12 << 3)) = v10;
+            *(ptr_u *)(((char *)(v13)) + ((uint64_t)(uint32_t)v12 << 3)) = v10;
             return v13;
         }
         v2 = v6 ? v2 : v5;
@@ -67,7 +67,7 @@ struct s_141a5e480_0 *sub_141a5e480(struct s_141a5e480_0 *a1)
     a1->f0x0_64 = 0;
     a1->f0x20_32 = 0xffffffff;
     a1->f0x50_32 = 0;
-    *(uint128_u *)((void *)a1 + 88) = 0;
+    *(uint128_u *)(((char *)((void *)a1)) + 88) = 0;
     sub_141a5e4c0(a1);
     return a1;
 }
@@ -75,12 +75,12 @@ struct s_141a5e480_0 *sub_141a5e480(struct s_141a5e480_0 *a1)
 void sub_141a5e4c0(struct s_141a5e4c0_0 *a1)
 {
     a1->f0x0_64 = 0;
-    *(uint64_u *)((void *)a1 + 16) = 0x3f8000003f800000;
-    *(uint64_u *)((void *)a1 + 24) = 0x3f8000003f800000;
+    *(uint64_u *)(((char *)((void *)a1)) + 16) = 0x3f8000003f800000;
+    *(uint64_u *)(((char *)((void *)a1)) + 24) = 0x3f8000003f800000;
     a1->f0x20_32 = 0xffffffff;
     a1->f0x2c_32 = 0x3f800000;
     a1->f0x24_64 = 0x3f800000;
-    *(v256_u *)((void *)a1 + 48) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)a1)) + 48) = v256(0, 0, 0, 0);
     a1->f0x54_8 = a1->f0x54_8 & 0xf0;
     a1->f0x50_32 = 0;
     return;
@@ -93,7 +93,7 @@ void sub_141a5e510(struct s_141a5e510_0 *a1, struct s_141a5e510_1 *a2)
 
     a1->f0x0_32 = a2->f0x20_32;
     a1->f0x4_32 = a2->f0x24_32;
-    *(uint128_t *)((void *)a1 + 16) = *(uint128_t *)((void *)a2 + 48);
+    *(uint128_t *)(((char *)((void *)a1)) + 16) = *(uint128_t *)(((char *)((void *)a2)) + 48);
     a1->f0x20_32 = a2->f0x40_32;
     a1->f0x24_32 = a2->f0x44_32;
     v1 = (a1->f0x54_8 & 0xfd) | (a2->f0x48_8 << 1);
@@ -101,12 +101,12 @@ void sub_141a5e510(struct s_141a5e510_0 *a1, struct s_141a5e510_1 *a2)
     v2 = (v1 & 0xfb) | (a2->f0x54_8 << 2);
     a1->f0x54_8 = v2;
     a1->f0x28_64 = a2->f0x4c_64;
-    *(uint128_t *)((void *)a1 + 48) = *(uint128_t *)((void *)a2 + 96);
+    *(uint128_t *)(((char *)((void *)a1)) + 48) = *(uint128_t *)(((char *)((void *)a2)) + 96);
     v3 = (v2 & 0xfe) | a2->f0x55_8;
     a1->f0x54_8 = v3;
     a1->f0x54_8 = (v3 & 0xf7) | (a2->f0x56_8 << 3);
     a1->f0x50_32 = a2->f0x90_32;
-    v4 = *(uint128_t *)((void *)a2 + 112);
+    v4 = *(uint128_t *)(((char *)((void *)a2)) + 112);
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v4, 0)) & 7) != 0) {
         v5 = v_fmul32x4(v4, u128(0x3bb60b603bb60b60, 0x3bb60b603bb60b60));
         v6 = (v5 & u128(0x8000000080000000, 0x8000000080000000)) | u128(0x3f0000003f000000, 0x3f0000003f000000);

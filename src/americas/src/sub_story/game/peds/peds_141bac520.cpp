@@ -21,7 +21,7 @@ void sub_141bac520(struct s_141bac520_0 *a1, struct s_140dcf790_0 *a2, struct s_
     void *v7;
     struct s_1403dbfb0_0 *v8;
 
-    sub_141a2fbc0(a1->f0x2c0_64);
+    sub_141a2fbc0(((struct class_1463b6720 *)(a1->f0x2c0_64)));
     v1 = a3->f0x0_64;
     if (v1 != 0) {
         if (a1->f0x2b0_64 != v1) {
@@ -74,7 +74,7 @@ void *sub_141bac630(struct s_141bac630_0 *a1)
         v1 = (struct class_1463cc520 *)sub_144f97130(40);
         if (v1 != NULL) {
             ((struct class_146187b70 *)((struct class_146187b70 *)v1))->ctor_14();
-            v1->vt = (void *)&g_1463cc520;
+            v1->vt = ((struct class_1463cc520_vtbl *)((void *)&g_1463cc520));
             v1->f0x20_64 = (uint64_t)a1;
         }
         a1->f0x2c0_64 = (uint64_t)v1;

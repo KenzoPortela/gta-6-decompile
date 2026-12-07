@@ -89,6 +89,6 @@ uint64_t sub_14166ac50(struct s_14166ac50_0 *a1)
     }
     sub_141501550(a1);
     sub_14141c660(a1, 7);
-    v14 = sub_14141c920(a1);
+    v14 = ((uint64_t (*)(FD_ANYARGS))sub_14141c920)(a1);
     return v14;
 }

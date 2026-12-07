@@ -896,7 +896,7 @@ L_b28:
     sub_144dc3790(&local_c8, &local_88);
     v26 = (void *)a2 + 192;
     *(ptr_u *)&local_ec[12] = v26;
-    sub_142377bd0(v25, v26,   &v27);
+    ((void (*)(FD_ANYARGS))sub_142377bd0)(v25, v26,   &v27);
     v28 = v_fsub32x4(local_d8, local_88);
     v29 = v_shuffle32x4(v_fmul32x4(v28, v28), 0, 0, 1, 2, 7);
     v30 = v_fadd32x4(v_shuffle32x4(v29, v29, 0, 2, 4, 6), v_shuffle32x4(v29, v29, 1, 3, 5, 7));

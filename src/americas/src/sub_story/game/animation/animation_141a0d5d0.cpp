@@ -17,14 +17,14 @@ struct class_1465e36a0 *sub_141a0d5d0(struct s_140b98260_0 *a1, uint32_t a2, str
     if (v1 != NULL) {
         *(ptr_u *)local_30 = a1;
         *(uint32_u *)&local_30[8] = a2;
-        ((struct class_1465e36a0 *)(v1))->ctor(local_30);
+        ((struct class_1465e36a0 *)(v1))->ctor(((struct s_140014c20_0 *)(local_30)));
     }
     if (a3 != NULL) {
         sub_140004b40(a3);
-        sub_140b98260(a1, v1);
+        sub_140b98260(a1, ((struct class_1465e2540 *)(v1)));
         sub_144d9dab0(a3);
     } else {
-        sub_140b98260(a1, v1);
+        sub_140b98260(a1, ((struct class_1465e2540 *)(v1)));
     }
     return v1;
 }

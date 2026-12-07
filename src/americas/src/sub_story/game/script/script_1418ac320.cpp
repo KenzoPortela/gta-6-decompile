@@ -13,7 +13,7 @@ uint64_t class_14662a160::vf33()
     uint64_t local_10;
 
     local_10 = this->f0xd8_64;
-    v1 = (struct s_1409519a0_0 *)sub_144da31b0(&local_10);
+    v1 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(&local_10)));
     if (v1 != NULL) {
         sub_1409519a0(v1, 1, 0x7585d45d);
     }

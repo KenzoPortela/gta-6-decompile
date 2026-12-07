@@ -18,8 +18,8 @@
 uint64_t class_1466dc680::vf30()
 {
     sub_1419d4d10(this);
-    sub_144d9c190((void *)this + 544);
-    return sub_1408ff6b0(this);
+    sub_144d9c190(((struct s_140003c80_0 *)(((char *)((void *)this)) + 544)));
+    return sub_1408ff6b0(((struct class_14632f570 *)(this)));
 }
 
 void sub_1419d4d10(struct class_1466dc680 *a1)
@@ -38,13 +38,13 @@ void sub_1419d4d10(struct class_1466dc680 *a1)
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);
         if (a1->f0x240_64 != 0) {
-            sub_140004b40(&g_14abbf350);
+            sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));
             v2 = (struct s_1419d4d10_32 *)a1->f0x240_64;
             if (v2 != NULL) {
-                sub_1452dfd90(v2, (void *)a1 + 576);
+                sub_1452dfd90(v2, ((char *)((void *)a1)) + 576);
             }
             a1->f0x240_64 = 0;
-            sub_144d9dab0(&g_14abbf350);
+            sub_144d9dab0(((struct s_140004b40_0 *)(&g_14abbf350)));
         }
     }
     v3 = (struct s_1450caf90_0 *)a1->f0x250_64;
@@ -62,8 +62,8 @@ void sub_1419d4d10(struct class_1466dc680 *a1)
     *(ptr_u *)&local_30[8] = (void *)sub_144b5db50;
     *(ptr_u *)&local_30[16] = (void *)sub_143b580a0;
     *(ptr_u *)&local_30[24] = (void *)sub_143b580d0;
-    sub_1402e5b80(4, local_30);
-    v5 = *(ptr_u *)local_48;
+    sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_30)));
+    v5 = ((struct s_1400016d0_33 *)(*(ptr_u *)local_48));
     if (v5 != NULL) {
         sub_1452e2b10(v5, local_50);
     }

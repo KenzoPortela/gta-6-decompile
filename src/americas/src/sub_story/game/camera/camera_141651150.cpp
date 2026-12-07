@@ -15,14 +15,14 @@ uint64_t class_146196cb0::vf6(uint64_t a2, void *a3)
 
     v1 = this->vt->vf22(this);
     v2 = (void *)(v1 + 8);
-    sub_1407e5920(v2, (uint32_t)(int16_t)this->f0x14_16);
+    sub_1407e5920(((struct s_1407e5600_0 *)(v2)), (uint32_t)(int16_t)this->f0x14_16);
     v3 = (struct s_141651150_32 *)this->f0x8_64;
     if (v3 != NULL) {
         v4 = v3->f0x8_64;
         if (v4 != 0) {
-            sub_1416511e0(v2, v4);
+            sub_1416511e0(((struct s_1400db110_32 *)(v2)), v4);
             v3 = (struct s_141651150_32 *)this->f0x8_64;
-            sub_1416511d0(v2, v3->f0x0_32);
+            sub_1416511d0(((struct class_146393b60 *)(v2)), v3->f0x0_32);
         }
     }
     v5 = *(ptr_u *)a3;

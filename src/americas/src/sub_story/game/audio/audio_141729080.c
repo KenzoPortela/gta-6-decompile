@@ -84,13 +84,13 @@ void sub_141729180(struct s_141729180_0 *a1, void *a2, struct s_141729180_2 *a3,
 
     if (a5 != 0) {
         if (a4 != 0) {
-            if ((uint8_t)sub_144ebbed0(a1, 0, 9)   == 0) {
+            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(a1, 0, 9)   == 0) {
                 v1 = 9;
             } else {
                 local_b8 = *(uint128_t *)((void *)a1 + 112);
-                sub_144dc3790(&local_b8, &local_98, 9);
+                ((uint128_t (*)(FD_ANYARGS))sub_144dc3790)(&local_b8, &local_98, 9);
                 local_c8 = *(uint128_t *)((void *)a3 + 112);
-                sub_144dc3790(&local_c8, &local_a8, 9);
+                ((uint128_t (*)(FD_ANYARGS))sub_144dc3790)(&local_c8, &local_a8, 9);
                 v2 = v_fsub32x4(local_98, local_a8);
                 v3 = v_fmul32x4(v2, v2);
                 v1 = 10 - (uint32_t)!(100.0f >= as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7))));

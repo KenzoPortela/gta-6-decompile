@@ -741,7 +741,7 @@ int8_t sub_1418c6080(struct s_1418c6080_0 *a1, void *a2, uint64_t a3, uint128_t 
                     v131 = v98->f0x90_8;
                     v132 = v98->f0x5c_32;
                     local_371 = v131;
-                    v133 = sub_1438e9700(v132, v131,   &v134);
+                    v133 = ((uint64_t)(((__regs_t (*)(FD_ANYARGS))sub_1438e9700)(v132, v131,   &v134)).reg[0]);
                     v135 = *(uint8_t *)v55;
                     v136 = ((uint64_t)r13 & 0xffffffffffffff00) | v135;
                     v137 = as_f32((uint32_t)v134) > 1e-6f;

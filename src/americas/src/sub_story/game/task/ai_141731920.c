@@ -140,8 +140,8 @@ void sub_141731920(struct s_141731920_0 *a1, struct s_141731920_1 *a2, void *a3,
     v29 = (void *)sub_144febb80(local_8d8);
     local_de8 = v_shuffle32x4(v_shuffle32x4(v27, a4, 0, 1, 4, 3), v27, 0, 1, 2, 4);
     local_dd8 = v28;
-    sub_1451ae4b0(v29, &local_dd8, &local_de8, 0);
-    sub_141731d30(local_8d8, a2, 0, 0);
+    ((void (*)(FD_ANYARGS))sub_1451ae4b0)(v29, &local_dd8, &local_de8, 0);
+    ((void (*)(FD_ANYARGS))sub_141731d30)(local_8d8, a2, 0, 0);
     *(uint64_u *)&local_8b0[1096] = v6;
     *(uint64_u *)&local_8b0[1112] = v15;
     v30 = sub_14142f180();

@@ -224,7 +224,7 @@ int32_t sub_14186ed90(struct s_14186ed90_0 *a1)
         v11 = (struct s_14186ed90_34 *)sub_144ecfea0(v5);
         v12 = v11->f0x10_32;
         local_88 = *(uint128_t *)v11;
-        sub_144edcc50(&local_88, v12, 1,   &v13);
+        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_88, v12, 1,   &v13);
         v14 = as_f32((uint32_t)v13) - v10;
         v15 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v14), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
         v16 = fmodf(v15 + v14, 6.2831855f);

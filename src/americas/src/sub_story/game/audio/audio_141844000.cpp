@@ -26,7 +26,7 @@ int8_t class_1464f9050::vf4(struct s_14004dc20_0 *a2)
         v3 = this->f0x14_32;
         v4 = (struct s_141844000_34 *)sub_1450e1b40(v1, v2, v3);
         if (v4 != NULL) {
-            sub_141844080(v4->f0x10_64, &local_14, v3);
+            sub_141844080(((struct s_1404ae1e0_32 *)(v4->f0x10_64)), &local_14, v3);
             return local_14 != 0;
         }
     }

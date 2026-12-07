@@ -69,7 +69,7 @@ int32_t sub_1418d7690(struct s_1418d7690_0 *a1)
     *(uint64_u *)local_1d8 = 8;
     local_1f8 = *(uint128_t *)((void *)v3 + 112);
     sub_144dc3790(&local_1f8, local_1e8);
-    sub_1418d7df0(0, v2, local_1e8, local_1d8, 1, 1,   &v4);
+    ((void (*)(FD_ANYARGS))sub_1418d7df0)(0, v2, local_1e8, local_1d8, 1, 1,   &v4);
     a1->f0x15e0_32 = 0;
     v5 = *(uint32_u *)&local_1d8[4];
     if (v5 == 0) {
@@ -87,7 +87,7 @@ int32_t sub_1418d7690(struct s_1418d7690_0 *a1)
         v12 = v6 + (int64_t)v8 * 96;
         *(v256_u *)(v12 + 16) = *(v256_u *)(v10 + 16);
         *(v256_u *)v12 = v11;
-        sub_144e71130(*(uint32_u *)(v12 + 72), (uint8_t)v9);
+        ((void (*)(FD_ANYARGS))sub_144e71130)(*(uint32_u *)(v12 + 72), (uint8_t)v9);
         *(uint16_u *)(v12 + 78) = 0;
         *(uint32_u *)(v12 + 80) = 0;
         v13 = v12 + 48;
@@ -108,7 +108,7 @@ int32_t sub_1418d7690(struct s_1418d7690_0 *a1)
                 } while (v16 < *(uint16_u *)v15);
             }
         }
-        sub_1418d7840(a1->f0x8_64, v12,   &v4);
+        ((void (*)(FD_ANYARGS))sub_1418d7840)(a1->f0x8_64, v12,   &v4);
     continue_b12:
         v7 = v7 + 1;
     } while (v7 < v5);
@@ -282,9 +282,9 @@ void sub_1418d7840(struct s_1418d7840_0 *a1, struct s_1418d7840_1 *a2)
     *(uint128_t *)local_e18 = v39;
     *(uint128_t *)&local_e18[16] = v_fadd32x4(v32, v1);
     local_e28 = u128(0x3d4ccccd3d4ccccd, 0x3d4ccccd3d4ccccd);
-    sub_1453159b0(v40, local_e18, &local_e28, 0);
+    ((void (*)(FD_ANYARGS))sub_1453159b0)(v40, local_e18, &local_e28, 0);
     *(uint64_u *)&local_908[1136] = 0x20020034c4;
-    sub_144f64030(local_908, a1, 0, 0);
+    ((void (*)(FD_ANYARGS))sub_144f64030)(local_908, a1, 0, 0);
     if (v8 != NULL) {
         sub_144f64030(local_908, v8, 0);
     }
@@ -330,7 +330,7 @@ void sub_1418d7df0(void *a1, struct s_1418d7df0_1 *a2, uint64_t a3, struct s_141
     local_c0 = 0;
     local_d1 = v2;
     local_d2 = v1;
-    v3 = (struct s_1418d7df0_32 *)sub_144db7b80(a2->f0x9c_32, v2);
+    v3 = (struct s_1418d7df0_32 *)((void * (*)(FD_ANYARGS))sub_144db7b80)(a2->f0x9c_32, v2);
     local_b0 = (uint64_t)v3;
     if (v3 != NULL) {
         local_c0 = (uint64_t)v3 + 328;

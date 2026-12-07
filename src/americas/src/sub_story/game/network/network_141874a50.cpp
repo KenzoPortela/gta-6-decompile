@@ -27,13 +27,13 @@ void class_1461a9ca0::sub_141874a50(void *a2, struct s_14050c330_0 *a3, struct s
         *(uint16_u *)&local_50[4] = 0xff02;
         *(uint32_u *)local_40 = 9;
         *(uint16_u *)&local_40[4] = 1;
-        VCALL(&self->f0x58_64, 3)((void *)self + 88, &local_54, 4, 11, local_40, a2, 8, 12, local_50);
+        VCALL(&self->f0x58_64, 3)(((char *)((void *)self)) + 88, &local_54, 4, 11, local_40, a2, 8, 12, local_50);
         if (local_54 != 0) {
             sub_141a346c0(a4);
-            v1 = (void *)a4 + 56;
-            v2 = (struct s_141601e80_0 *)sub_14530d470(sub_14076bf70(a3));
-            sub_141601e80(v2, local_50, local_54, v1, 0);
-            sub_141601c10(a4, local_50);
+            v1 = ((char *)((void *)a4)) + 56;
+            v2 = (struct s_141601e80_0 *)sub_14530d470(((void *)(sub_14076bf70(a3))));
+            sub_141601e80(v2, ((struct s_14148ff70_34 *)(local_50)), local_54, v1, 0);
+            sub_141601c10(a4, ((struct s_140057970_32 *)(local_50)));
         }
     }
     return;

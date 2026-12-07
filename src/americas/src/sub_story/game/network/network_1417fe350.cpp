@@ -7,5 +7,5 @@
 
 uint64_t class_14663e450::vf41(struct s_140ea9c60_1 *a2)
 {
-    return sub_140ea9c60(this->f0x3b8_64, a2, (void *)this + 152);
+    return sub_140ea9c60(((struct class_146634c98 *)(this->f0x3b8_64)), a2, ((struct s_140ea9c60_2 *)(((char *)((void *)this)) + 152)));
 }

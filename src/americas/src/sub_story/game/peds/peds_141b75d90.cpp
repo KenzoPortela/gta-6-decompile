@@ -34,7 +34,7 @@ struct s_141b75d90_16 *class_1463c6ea0::vf31()
         sub_14004f4b0(v3);
         v2 = (struct s_141b75d90_32 *)this->f0x10_64;
     }
-    local_38 = *(uint128_t *)((void *)v2 + 112);
+    local_38 = *(uint128_t *)(((char *)((void *)v2)) + 112);
     sub_144dc3790(&local_38, local_28);
     sub_1408d0610(v3, local_28);
     v4 = (struct s_141b75d90_16 *)sub_144e63d10(*(uint32_u *)(this->f0x10_64 + 156));

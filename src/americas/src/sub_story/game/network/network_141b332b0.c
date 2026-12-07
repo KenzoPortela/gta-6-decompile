@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "americas/src/sub_story/game/network/network_141b332b0.h"
+uint64_t std__basic_streambuf_char_struct_std_char_traits_char__sputc(FD_ANYARGS);
 
 void *sub_141b332b0(void *a1, void *a2)
 {

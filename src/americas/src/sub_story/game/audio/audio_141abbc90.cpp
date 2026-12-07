@@ -34,10 +34,10 @@ void sub_141abbc90(struct s_141abbc90_0 *a1, struct s_141abbc90_1 *a2, struct cl
     if (a3 == NULL) {
         return;
     }
-    sub_144ee9d60(&local_548, a2);
+    sub_144ee9d60(((struct s_144ee9d60_0 *)(&local_548)), a2);
     v1 = local_548;
     if (v1 != 0) {
-        sub_141abbd70(v1, local_678, ((struct class_1462f7170 *)(a3))->vf31());
+        sub_141abbd70(v1, ((struct s_1404610f0_1 *)(local_678)), ((uint64_t)(((struct class_1462f7170 *)(a3))->vf31())));
         v2 = *(uint32_u *)&local_678[276];
         if (((v2 != 0) & (*(uint32_u *)&local_678[272] != 0)) == 1) {
             v3 = (struct s_1411fdca0_0 *)sub_144e63d10(a2->f0x9c_32);
@@ -62,22 +62,22 @@ void sub_141abbd70(uint64_t a1, struct s_1451f5530_0 *a2, uint64_t a3)
     uint8_t local_bd8[16];
     uint8_t local_6b8[1688];
 
-    sub_144eea110(local_bd8, a1, 0);
-    sub_1451f54f0(local_6b8, local_bd8, 0);
+    sub_144eea110(((struct s_144ee9d60_0 *)(local_bd8)), ((void *)(a1)), 0);
+    sub_1451f54f0(((struct s_1451f54f0_0 *)(local_6b8)), ((struct class_1461bf888 *)(local_bd8)), 0);
     *(ptr_u *)local_bd8 = local_6b8;
     *(uint64_u *)&local_bd8[8] = 0;
-    sub_14033c5e0(local_bd8);
-    v1 = *(ptr_u *)local_bd8;
+    sub_14033c5e0(((struct s_14033c5e0_0 *)(local_bd8)));
+    v1 = ((struct s_140080650_33 *)(*(ptr_u *)local_bd8));
     while (v1 != NULL) {
-        if (sub_14507deb0(v1->f0x664_32) == a3) {
-            memcpy(a2, (void *)v1 + 1360, 304);
-            sub_1451f5410(local_6b8);
+        if (((uint64_t)(sub_14507deb0(v1->f0x664_32))) == a3) {
+            memcpy(a2, ((char *)((void *)v1)) + 1360, 304);
+            sub_1451f5410(((struct s_1451f5ac0_0 *)(local_6b8)));
             return;
         }
-        sub_14033c5e0(local_bd8);
-        v1 = *(ptr_u *)local_bd8;
+        sub_14033c5e0(((struct s_14033c5e0_0 *)(local_bd8)));
+        v1 = ((struct s_140080650_33 *)(*(ptr_u *)local_bd8));
     }
-    sub_1451f5410(local_6b8);
+    sub_1451f5410(((struct s_1451f5ac0_0 *)(local_6b8)));
     sub_1451f5530(a2);
     return;
 }

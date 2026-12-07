@@ -18,8 +18,8 @@ uint64_t class_1463295e0::vf1(void *a2)
     uint128_t local_38;
     uint128_t local_28;
 
-    v1 = *(ptr_u *)a2;
-    v2 = (struct s_141785a00_33 *)sub_141785aa0(this->f0x8_8, v1);
+    v1 = ((struct s_140003340_34 *)(*(ptr_u *)a2));
+    v2 = (struct s_141785a00_33 *)sub_141785aa0(this->f0x8_8, ((struct s_1400010f0_32 *)(v1)));
     if ((uint8_t)(uint64_t)v2 != 0) {
         return (uint64_t)v2;
     }

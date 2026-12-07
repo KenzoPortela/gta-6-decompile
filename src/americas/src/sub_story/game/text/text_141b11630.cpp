@@ -29,11 +29,11 @@ uint64_t sub_141b11640(struct class_14670d370 *a1)
     if (v1->f0x38_32 == 0) {
         return (uint64_t)v1;
     }
-    v1 = (struct s_141b11640_32 *)sub_14503fa30((void *)a1 + 80);
+    v1 = (struct s_141b11640_32 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)a1)) + 80)));
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    v1 = (struct s_141b11640_32 *)sub_144e6ea40(*(uint32_u *)((void *)v1 + 156));
+    v1 = (struct s_141b11640_32 *)sub_144e6ea40(*(uint32_u *)(((char *)((void *)v1)) + 156));
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
@@ -45,7 +45,7 @@ uint64_t sub_141b11640(struct class_14670d370 *a1)
             if (v2 == v3) {
                 v5 = (struct s_140437e10_0 *)sub_144e6e9f0(v1);
                 sub_140437e10(v5, (uint64_t)*(uint32_u *)(a1->f0x8_64 + 56) | 0x100000000, 0);
-                return sub_140465670(&g_14aaf3f28);
+                return ((uint64_t)(sub_140465670(((struct s_14002cd70_36 *)(&g_14aaf3f28)))));
             }
             v2 = v4 ? (uint64_t)v2 : (uint64_t)v3;
         } else {

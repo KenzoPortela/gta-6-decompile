@@ -77,7 +77,7 @@ void sub_1417fd890(struct s_1417fd890_0 *a1, struct s_1417fd890_1 *a2)
     *(uint32_u *)local_9c = (uint32_t)sub_1450487e0(v8);
     local_88 = (uint32_t)sub_145334d00(v8);
     local_8c = (uint32_t)sub_140603260(v8);
-    sub_1417fdc10(a1->f0x9c_32,   &v9);
+    ((void (*)(FD_ANYARGS))sub_1417fdc10)(a1->f0x9c_32,   &v9);
     local_90 = v9;
     sub_1417fdc50(a1, v5, local_9c, local_84, &local_88, &local_90, &local_8c);
     v10 = (struct s_1417fd890_34 *)sub_144fe37f0(a1->f0x9c_32);

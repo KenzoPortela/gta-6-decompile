@@ -59,7 +59,7 @@ uint64_t class_146196a10::vf24(void *a2, uint64_t a3, uint8_t a4, uint32_t a5)
     v5 = 0;
     v6 = __clobbered_r8;
     do {
-        v7 = *(ptr_u *)(local_b8 + v5 + 48);
+        v7 = ((struct s_1415590e0_32 *)(*(ptr_u *)(local_b8 + v5 + 48)));
         if (v3 == 0) {
             v6 = this->f0x1e_8 ^ 1;
         } else {
@@ -79,8 +79,8 @@ uint64_t class_146196a10::vf24(void *a2, uint64_t a3, uint8_t a4, uint32_t a5)
             v12 = v6 | v10;
             v6 = v12;
             if (v12 == 0) {
-                v13 = (void *)v7 + ((uint64_t)v11 << 2);
-                v14 = *(float_u *)(v13 + 60);
+                v13 = ((char *)((void *)v7)) + ((uint64_t)v11 << 2);
+                v14 = *(float_u *)(((char *)(v13)) + 60);
                 v15 = v7->f0x65_8;
                 v16 = (uint32_t)1 << (v11 & 0x1f);
                 if ((v15 & (uint8_t)v16) != 0) {
@@ -92,18 +92,18 @@ uint64_t class_146196a10::vf24(void *a2, uint64_t a3, uint8_t a4, uint32_t a5)
                 v19 = *(uint32_u *)&g_14ab73138;
                 *(uint32_u *)v13 = v19 + (v19 == 0);
                 v7->f0x65_8 = v15 | (uint8_t)v16;
-                *(uint16_u *)((void *)v7 + ((uint64_t)v11 << 1) + 80) = v18;
-                *(float_u *)(v13 + 20) = v14;
-                *(uint32_u *)(v13 + 40) = 0x3f800000;
+                *(uint16_u *)(((char *)((void *)v7)) + ((uint64_t)v11 << 1) + 80) = v18;
+                *(float_u *)(((char *)(v13)) + 20) = v14;
+                *(uint32_u *)(((char *)(v13)) + 40) = 0x3f800000;
                 v6 = v16;
                 v1 = v11;
                 v7->f0x60_32 = v7->f0x60_32 + 1;
                 goto continue_b11;
             }
-            v20 = (void *)v7 + ((uint64_t)v11 << 2);
-            *(uint32_u *)(v20 + 20) = 0x3f800000;
-            *(uint32_u *)(v20 + 40) = 0x3f800000;
-            *(uint32_u *)(v20 + 60) = 0x3f800000;
+            v20 = ((char *)((void *)v7)) + ((uint64_t)v11 << 2);
+            *(uint32_u *)(((char *)(v20)) + 20) = 0x3f800000;
+            *(uint32_u *)(((char *)(v20)) + 40) = 0x3f800000;
+            *(uint32_u *)(((char *)(v20)) + 60) = 0x3f800000;
             *(uint32_u *)v20 = 0;
             v21 = v11;
             v22 = (uint32_t)1 << (v21 & 0x1f);
@@ -118,8 +118,8 @@ uint64_t class_146196a10::vf24(void *a2, uint64_t a3, uint8_t a4, uint32_t a5)
             v27 = v6 | v25;
             v6 = v27;
             if (v27 == 0) {
-                v28 = (void *)v7 + ((uint64_t)v26 << 2);
-                v29 = *(float_u *)(v28 + 60);
+                v28 = ((char *)((void *)v7)) + ((uint64_t)v26 << 2);
+                v29 = *(float_u *)(((char *)(v28)) + 60);
                 v30 = v7->f0x65_8;
                 v31 = (uint32_t)1 << (v26 & 0x1f);
                 if ((v30 & (uint8_t)v31) != 0) {
@@ -131,18 +131,18 @@ uint64_t class_146196a10::vf24(void *a2, uint64_t a3, uint8_t a4, uint32_t a5)
                 v34 = *(uint32_u *)&g_14ab73138;
                 *(uint32_u *)v28 = v34 + (v34 == 0);
                 v7->f0x65_8 = v30 | (uint8_t)v31;
-                *(uint16_u *)((void *)v7 + ((uint64_t)v26 << 1) + 80) = v33;
-                *(float_u *)(v28 + 20) = v29;
-                *(uint32_u *)(v28 + 40) = 0;
+                *(uint16_u *)(((char *)((void *)v7)) + ((uint64_t)v26 << 1) + 80) = v33;
+                *(float_u *)(((char *)(v28)) + 20) = v29;
+                *(uint32_u *)(((char *)(v28)) + 40) = 0;
                 v6 = v31;
                 v1 = v26;
                 v7->f0x60_32 = v7->f0x60_32 + 1;
                 goto continue_b11;
             }
-            v35 = (void *)v7 + ((uint64_t)v26 << 2);
-            *(uint32_u *)(v35 + 20) = 0;
-            *(uint32_u *)(v35 + 40) = 0;
-            *(uint32_u *)(v35 + 60) = 0;
+            v35 = ((char *)((void *)v7)) + ((uint64_t)v26 << 2);
+            *(uint32_u *)(((char *)(v35)) + 20) = 0;
+            *(uint32_u *)(((char *)(v35)) + 40) = 0;
+            *(uint32_u *)(((char *)(v35)) + 60) = 0;
             *(uint32_u *)v35 = 0;
             v36 = v26;
             v37 = (uint32_t)1 << (v36 & 0x1f);

@@ -20,7 +20,7 @@ struct class_1465ba9c0 *class_146647800::vf1()
     void *v9;
     struct class_1465ba9c0 *v10;
 
-    v1 = *(ptr_u *)&g_149e38458;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e38458));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -34,7 +34,7 @@ struct class_1465ba9c0 *class_146647800::vf1()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_1465ba9c0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
@@ -49,7 +49,7 @@ struct class_1465ba9c0 *class_146647800::vf1()
 struct class_1465ba9c0 *class_1465ba9c0::ctor(struct class_146647800 *a2)
 {
     ((struct class_1465bf450 *)((struct class_1465bf450 *)this))->ctor(a2);
-    this->vt = (void *)&g_1465ba9c0;
+    this->vt = ((struct class_1465ba9c0_vtbl *)((void *)&g_1465ba9c0));
     ((struct class_1465b66a0 *)((struct class_1465b66a0 *)((uint64_t)this + 96)))->ctor(this->f0x48_64 + 16);
     return this;
 }
@@ -57,7 +57,7 @@ struct class_1465ba9c0 *class_1465ba9c0::ctor(struct class_146647800 *a2)
 struct class_1465b66a0 *class_1465b66a0::ctor(uint64_t a2)
 {
     ((struct class_146641260 *)((struct class_146641260 *)this))->ctor();
-    this->vt = (void *)&g_1465b66a0;
+    this->vt = ((struct class_1465b66a0_vtbl *)((void *)&g_1465b66a0));
     this->f0x10_64 = a2;
     this->f0x18_64 = 0x3f8000003f800000;
     this->f0x20_32 = 0;
@@ -75,8 +75,8 @@ void sub_1419aaaa0(struct s_1419aaaa0_0 *a1)
 struct class_1465bf450 *class_1465bf450::ctor(struct class_146647800 *a2)
 {
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->ctor();
-    this->vt = (void *)&g_1465bf450;
-    *(v256_u *)((void *)this + 16) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_1465bf450_vtbl *)((void *)&g_1465bf450));
+    *(v256_u *)(((char *)((void *)this)) + 16) = v256(0, 0, 0, 0);
     this->f0x30_32 = 2;
     this->f0x38_64 = 0;
     this->f0x40_32 = 0;

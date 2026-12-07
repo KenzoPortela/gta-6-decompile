@@ -9,7 +9,7 @@
 
 void class_1463a20b0::vf1(struct s_140163360_0 *a2)
 {
-    sub_14179b870(a2, (void *)this + 8, this->f0xc_8); return;
+    sub_14179b870(a2, ((char *)((void *)this)) + 8, this->f0xc_8); return;
 }
 
 void sub_14179b870(struct s_14179b870_0 *a1, void *a2, uint8_t a3)
@@ -32,10 +32,10 @@ void sub_14179b870(struct s_14179b870_0 *a1, void *a2, uint8_t a3)
             v2 = atomic_cas32((uint64_t)&a1->f0x28_32, v1, v1 | 0x1000000);
             v3 = v1 == v2;
             if (v1 == v2) {
-                sub_14055aab0((void *)a1 + 160, local_58, a2);
+                sub_14055aab0(((struct s_14055aab0_0 *)(((char *)((void *)a1)) + 160)), ((struct s_14055aab0_1 *)(local_58)), a2);
                 v4 = local_59;
                 *(uint8_t *)(*(uint64_u *)local_58 + ((uint64_t)*(uint32_u *)&local_58[12] << 3) + 4) = v4;
-                sub_140465670((void *)a1 + 40, v4); return;
+                ((void * (*)(FD_ANYARGS))sub_140465670)(((char *)((void *)a1)) + 40, v4); return;
             }
             v1 = v3 ? (uint64_t)v1 : (uint64_t)v2;
         } else {
@@ -66,7 +66,7 @@ void sub_14179b870(struct s_14179b870_0 *a1, void *a2, uint8_t a3)
             do {
                 *(uint64_u *)local_58 = v14;
                 for (; v14 <= 4294967295; v14 = *(uint64_u *)local_58) {
-                    if ((uint8_t)sub_140006180((void *)a1 + 56, 1, local_58) != 0) goto L_b17;
+                    if ((uint8_t)sub_140006180(((char *)((void *)a1)) + 56, 1, local_58) != 0) goto L_b17;
                 }
                 v15 = atomic_cas64((uint64_t)&a1->f0x38_64, (uint64_t)v14, (uint64_t)(v14 + -4294967296));
                 v16 = v14 == v15;

@@ -137,7 +137,7 @@ void *sub_141bbf470(struct s_141bbf470_0 *a1, uint64_t a2)
     *(uint64_u *)&local_4e58[19344] = 64;
     v12->f0x1388_8 = 1;
     if (v6 == 0) {
-        sub_1455db994(64);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(64);
     }
     v13 = *(ptr_u *)&local_a8[64];
     v14 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4984;

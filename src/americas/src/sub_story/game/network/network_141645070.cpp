@@ -15,12 +15,12 @@ struct class_146732690 *class_146732690::ctor_2(struct class_14663e220 *a2)
     uint64_t local_20;
 
     ((struct class_14663e320 *)((struct class_14663e320 *)this))->ctor(a2);
-    this->vt = (void *)&g_146732690;
+    this->vt = ((struct class_146732690_vtbl *)((void *)&g_146732690));
     this->f0x40_64 = 0;
-    sub_1416450e0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 152) + 520) + 208), &local_20);
+    sub_1416450e0(((struct class_14663e220 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 152) + 520) + 208))), &local_20);
     v1 = local_20;
     if (this->f0x40_64 != v1) {
-        sub_140d04a30((void *)this + 64);
+        sub_140d04a30(((char *)((void *)this)) + 64);
         this->f0x40_64 = v1;
     }
     return this;

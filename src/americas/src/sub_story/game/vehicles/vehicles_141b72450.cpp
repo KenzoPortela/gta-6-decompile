@@ -15,7 +15,7 @@ void class_1466feb10::vf45()
     if (v1 != NULL) {
         if ((uint8_t)sub_144c62b50(v1, 1) != 0) {
             if (this->f0x100_8 == 1) {
-                v2 = *(uint32_u *)(*(uint64_u *)(sub_144e74830() + 16) + 136);
+                v2 = *(uint32_u *)(*(uint64_u *)(((char *)(sub_144e74830())) + 16) + 136);
                 sub_1456d93e0(0, 0, v2, 0, 0);
                 this->f0x100_8 = 0;
             }

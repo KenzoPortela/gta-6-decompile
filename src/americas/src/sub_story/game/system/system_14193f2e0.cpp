@@ -24,7 +24,7 @@ int32_t class_146718720::vf16()
 
 int32_t class_14670a840::vf16()
 {
-    return sub_14193f330((void *)this + 152);
+    return sub_14193f330(((char *)((void *)this)) + 152);
 }
 
 int32_t sub_14193f330(void *a1)
@@ -34,7 +34,7 @@ int32_t sub_14193f330(void *a1)
     uint64_t v3;
     uint32_t local_1c;
 
-    v1 = a1 + 4;
+    v1 = ((char *)(a1)) + 4;
     sub_144f16940(v1, &local_1c);
     v2 = ~local_1c;
     if ((v2 & 0xfffffff) == 0) {
@@ -67,7 +67,7 @@ int8_t sub_14193f370(uint32_t a1)
     v4 = v2;
     v5 = 0;
     do {
-        v6 = *(ptr_u *)(v1->f0x38_64 + (v3 << 3));
+        v6 = ((struct s_14193f370_33 *)(*(ptr_u *)(v1->f0x38_64 + (v3 << 3))));
         if (v6->f0xc_32 != 0) goto continue_b6;
         v7 = (struct s_14194f900_0 *)v6->f0x58_64;
         if (v7 != NULL) {

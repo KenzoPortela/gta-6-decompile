@@ -32,11 +32,11 @@ void sub_141bdf590(struct s_141bdf590_0 *a1)
     if (v1 == 0) {
         return;
     }
-    v2 = (void *)a1 + 80;
-    sub_140004b40(v2);
+    v2 = ((char *)((void *)a1)) + 80;
+    sub_140004b40(((struct s_140004b40_0 *)(v2)));
     v3 = 0;
     do {
-        v4 = *(ptr_u *)(a1->f0x48_64 + (v3 << 3));
+        v4 = ((struct s_140c753c0_32 *)(*(ptr_u *)(a1->f0x48_64 + (v3 << 3))));
         v5 = v4->f0x8_32;
         v6 = (struct s_141bdf590_33 *)VCALL(a1, 12)(a1, v5);
         if (v6 == NULL) goto continue_b4;
@@ -44,9 +44,9 @@ void sub_141bdf590(struct s_141bdf590_0 *a1)
         v7 = local_54;
         if (v7 > 1319065595) {
             if (v7 == 1971151463) {
-                sub_14052fbe0(v6->f0x0_32, v6->f0x8_64, local_50, v4->f0x10_16);
-                if ((uint8_t)sub_14530d6f0(local_50) != 0) {
-                    sub_1405915e0(*(uint64_u *)&local_50[8], (__clobbered_rdx & 0xffffffffffffff00) | 1);
+                sub_14052fbe0(v6->f0x0_32, ((void *)(v6->f0x8_64)), ((struct class_14658ff50 *)(local_50)), v4->f0x10_16);
+                if ((uint8_t)sub_14530d6f0(((struct s_14052fd40_0 *)(local_50))) != 0) {
+                    sub_1405915e0(((struct s_14052fd70_32 *)(*(uint64_u *)&local_50[8])), (__clobbered_rdx & 0xffffffffffffff00) | 1);
                     if (v4->f0x13_8 == 1) {
                         v6->f0x46_8 = v6->f0x46_8 + 1;
                     }
@@ -61,9 +61,9 @@ void sub_141bdf590(struct s_141bdf590_0 *a1)
             v11 = (void *)v6->f0x8_64;
             local_56 = v9;
             if ((uint8_t)sub_145b5a620(v10, v11, v9, v8) == 0) goto continue_b4;
-            sub_142a481b0(v6->f0x0_32, v6->f0x8_64, local_56, v8);
+            sub_142a481b0(v6->f0x0_32, ((void *)(v6->f0x8_64)), local_56, v8);
             if (v4->f0x16_8 != 1) goto continue_b4;
-            if ((int32_t)sub_142a528e0(v6->f0x0_32, v6->f0x8_64, local_56) > 0) goto continue_b4;
+            if ((int32_t)sub_142a528e0(v6->f0x0_32, ((void *)(v6->f0x8_64)), local_56) > 0) goto continue_b4;
             v12 = local_56;
         } else {
             if (v7 == -1568192592) {
@@ -79,6 +79,6 @@ void sub_141bdf590(struct s_141bdf590_0 *a1)
         v3 = v3 + 1;
     } while (v1 != v3);
     a1->f0x44_32 = 0;
-    sub_144d9dab0(v2);
+    sub_144d9dab0(((struct s_140004b40_0 *)(v2)));
     return;
 }

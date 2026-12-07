@@ -94,7 +94,7 @@ break_b10:
             v30 = ((uint64_t)a2 << 32) | a1;
             if (v24 == *(uint32_u *)&g_14a210bd8) {
                 v31 = v24 >> 1;
-                sub_145d2d7a0((v24 > 1 ? v31 : 1) + v24, (uint8_t)v31);
+                ((void (*)(FD_ANYARGS))sub_145d2d7a0)((v24 > 1 ? v31 : 1) + v24, (uint8_t)v31);
                 v32 = *(uint32_u *)&g_14a210bdc;
                 v23 = *(ptr_u *)&g_14a210be0;
             } else {

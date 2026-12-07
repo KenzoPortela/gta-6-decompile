@@ -77,7 +77,7 @@ double sub_14199c360(struct s_14199c3a0_0 *a1)
 
     v1 = f64_min_x86(0.0, as_f64((uint64_t)sub_14199c400(a1)));
     v2 = f64_min_x86(v1, as_f64((uint64_t)sub_14199c560(a1)));
-    sub_14199c3a0(a1,   &v3);
+    ((void (*)(FD_ANYARGS))sub_14199c3a0)(a1,   &v3);
     return f64_min_x86(v2, as_f64((uint64_t)v3));
 }
 

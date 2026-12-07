@@ -166,7 +166,7 @@ void sub_141b703b0(struct s_141b703b0_0 *a1)
         }
     }
 L_b23:
-    sub_14546b690((void *)v2 + 504, local_200,   &v30);
+    ((void (*)(FD_ANYARGS))sub_14546b690)((void *)v2 + 504, local_200,   &v30);
     if (v2->f0x1c4_32 == 0) {
         v31 = (struct s_144ec2da0_0 *)sub_144ec2d10(*(uint32_u *)v4);
         if (v31 == NULL || v2->f0xb0_8 == 0) {

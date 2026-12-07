@@ -42,7 +42,7 @@ int8_t sub_141a02650(struct s_141a02650_0 *a1, float a2)
     if (v2 == 0x1ffff) {
         return 0;
     }
-    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+    v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
     if (v3 == NULL) {
         return 0;
     }
@@ -58,9 +58,9 @@ int8_t sub_141a02650(struct s_141a02650_0 *a1, float a2)
     if (v6 == NULL) {
         return 0;
     }
-    v7 = v6 + (uint32_t)v2 * v3->f0x8_32;
-    if (((uint32_t)28 >> (*(uint32_u *)(v7 + 48) & 0x1f)) & 1) {
-        v8 = (struct s_144e40a00_0 *)sub_1450bb780(*(uint32_u *)(v7 + 156), 28);
+    v7 = ((char *)(v6)) + (uint32_t)v2 * v3->f0x8_32;
+    if (((uint32_t)28 >> (*(uint32_u *)(((char *)(v7)) + 48) & 0x1f)) & 1) {
+        v8 = (struct s_144e40a00_0 *)((uint64_t (*)(FD_ANYARGS))sub_1450bb780)(*(uint32_u *)(((char *)(v7)) + 156), 28);
         if (v8 != NULL) {
             sub_144e40a00(v8, &local_58);
             v9 = local_58;
@@ -68,11 +68,11 @@ int8_t sub_141a02650(struct s_141a02650_0 *a1, float a2)
             v11 = v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7));
             v12 = v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7));
             if (!(*(float_u *)&g_149dc54c4 > as_f32((uint32_t)v12))) {
-                v13 = *(ptr_u *)&g_14abb6918;
+                v13 = ((struct s_140004ce0_1 *)(*(ptr_u *)&g_14abb6918));
                 local_88 = *(uint128_t *)(v13->f0x0_64 + (a1->f0x0_32 & 0x1ffff) * v13->f0x8_32 + 112);
                 sub_144dc3790(&local_88, &local_68);
-                v14 = (void *)a1 + 64;
-                sub_144fa06a0(v14, &local_78);
+                v14 = ((char *)((void *)a1)) + 64;
+                sub_144fa06a0(((struct s_1401013c0_1 *)(v14)), &local_78);
                 v15 = v_fsub32x4(local_78, local_68);
                 v16 = v_shuffle32x4(v_fmul32x4(v15, v15), 0, 0, 1, 2, 7);
                 v17 = v_fadd32x4(v_shuffle32x4(v16, v16, 0, 2, 4, 6), v_shuffle32x4(v16, v16, 1, 3, 5, 7));

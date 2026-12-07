@@ -20,16 +20,16 @@ uint64_t class_1461f7c90::vf22(struct s_1400016d0_33 *a2)
     if (this->f0x60_8 == 1) {
         v1 = this->f0x4c_32;
         v2 = this->f0x50_32;
-        v3 = *(uint32_u *)(sub_140682120(this->f0x20_64, 3) + 4);
-        sub_1405d49f0(this->f0x10_64, v3, v2, v1);
+        v3 = *(uint32_u *)(((char *)(sub_140682120(((void *)(this->f0x20_64)), 3))) + 4);
+        sub_1405d49f0(((struct s_1400016d0_33 *)(this->f0x10_64)), v3, v2, v1);
         v4 = this->f0x4c_32;
-        *(uint32_u *)(sub_140682120(this->f0x20_64, 3) + 60) = v4;
+        *(uint32_u *)(((char *)(sub_140682120(((void *)(this->f0x20_64)), 3))) + 60) = v4;
         v5 = this->f0x50_32;
-        v6 = (struct s_141976950_35 *)sub_140682120(this->f0x20_64, 3);
+        v6 = (struct s_141976950_35 *)sub_140682120(((void *)(this->f0x20_64)), 3);
         v6->f0x40_32 = v5;
     } else {
-        v7 = *(uint32_u *)(sub_140682120(this->f0x20_64, 3) + 4);
-        v6 = (struct s_141976950_35 *)sub_1405d4340(this->f0x10_64, v7, &local_3c, &local_40);
+        v7 = *(uint32_u *)(((char *)(sub_140682120(((void *)(this->f0x20_64)), 3))) + 4);
+        v6 = (struct s_141976950_35 *)sub_1405d4340(((struct s_1400016d0_33 *)(this->f0x10_64)), v7, &local_3c, &local_40);
         this->f0x50_32 = local_3c;
         this->f0x4c_32 = local_40;
     }

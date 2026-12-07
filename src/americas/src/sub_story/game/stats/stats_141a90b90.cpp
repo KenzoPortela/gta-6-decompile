@@ -29,24 +29,24 @@ int8_t sub_141a90bd0(struct class_14652df90 *a1, void *a2)
     if (v1 < 1) {
         return 0;
     }
-    v2 = *(ptr_u *)&g_14abb6918;
-    v3 = (void *)a1 + 128;
+    v2 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14abb6918));
+    v3 = ((char *)((void *)a1)) + 128;
     v4 = v1;
     do {
-        v5 = *(uint32_u *)(v3 + 96);
+        v5 = *(uint32_u *)(((char *)(v3)) + 96);
         if (v5 == 0x1ffff) goto continue_141a90c2c;
         v6 = v5 & 0x1ffff;
         v7 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v6 << 2));
         if ((~v7 & v2->f0x30_32) != 0 || (v7 & 0x7fe0000) != (v5 & 0xfffe0000) || v6 * v2->f0x8_32 + v2->f0x0_64 != (uint64_t)a2) goto continue_141a90c2c;
-        v8 = *(float_u *)(v3 + 340);
-        if (!(0.0f > v8) && !(v8 > *(float_u *)(v3 + 276))) break;
-        v9 = *(uint32_u *)(v3 + 168);
-        if (v9 == *(uint32_u *)(v3 + 144)) break;
+        v8 = *(float_u *)(((char *)(v3)) + 340);
+        if (!(0.0f > v8) && !(v8 > *(float_u *)(((char *)(v3)) + 276))) break;
+        v9 = *(uint32_u *)(((char *)(v3)) + 168);
+        if (v9 == *(uint32_u *)(((char *)(v3)) + 144)) break;
         v10 = 1;
-        if (!(*(float_u *)(v3 + 308) > *(float_u *)(v3 + 244))) break;
+        if (!(*(float_u *)(((char *)(v3)) + 308) > *(float_u *)(((char *)(v3)) + 244))) break;
         return v10;
     continue_141a90c2c:
-        v3 = v3 + 464;
+        v3 = ((char *)(v3)) + 464;
         v4 = v4 - 1;
     } while (v4 != 0);
     return 0;

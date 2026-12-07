@@ -12,7 +12,7 @@ void class_1461f8a28::dtor()
     uint64_t v15, v18, v19, v22, v25, v26, v29, v32, v33, v36, v39, v40, v43, v44;
     uint32_t v17, v24, v31, v38;
 
-    this->vt = (void *)&g_1461f8a28;
+    this->vt = ((struct class_1461f8a28_vtbl *)((void *)&g_1461f8a28));
     v1 = (void *)this->f0x8_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);
@@ -95,9 +95,9 @@ void class_1461f8a28::dtor()
         v18 = (uint64_t)v17 << 4;
         v19 = 0;
         do {
-            v20 = v16 + v19;
-            *(uint32_u *)(v20 + 4) = 0;
-            v21 = v20 + 8;
+            v20 = ((char *)(v16)) + v19;
+            *(uint32_u *)(((char *)(v20)) + 4) = 0;
+            v21 = ((char *)(v20)) + 8;
             v22 = *(uint64_u *)v21;
             if (v22 != 0) {
                 sub_144d9c130(v22);
@@ -110,7 +110,7 @@ void class_1461f8a28::dtor()
     }
     this->f0x9c_32 = 0;
     if (v16 != NULL) {
-        sub_144d9c130(v16);
+        sub_144d9c130(((uint64_t)(v16)));
     }
     this->f0xa0_64 = 0;
     this->f0x98_32 = 0;
@@ -120,9 +120,9 @@ void class_1461f8a28::dtor()
         v25 = (uint64_t)v24 << 4;
         v26 = 0;
         do {
-            v27 = v23 + v26;
-            *(uint32_u *)(v27 + 4) = 0;
-            v28 = v27 + 8;
+            v27 = ((char *)(v23)) + v26;
+            *(uint32_u *)(((char *)(v27)) + 4) = 0;
+            v28 = ((char *)(v27)) + 8;
             v29 = *(uint64_u *)v28;
             if (v29 != 0) {
                 sub_144d9c130(v29);
@@ -135,7 +135,7 @@ void class_1461f8a28::dtor()
     }
     this->f0x8c_32 = 0;
     if (v23 != NULL) {
-        sub_144d9c130(v23);
+        sub_144d9c130(((uint64_t)(v23)));
     }
     this->f0x90_64 = 0;
     this->f0x88_32 = 0;
@@ -145,9 +145,9 @@ void class_1461f8a28::dtor()
         v32 = (uint64_t)v31 << 4;
         v33 = 0;
         do {
-            v34 = v30 + v33;
-            *(uint32_u *)(v34 + 4) = 0;
-            v35 = v34 + 8;
+            v34 = ((char *)(v30)) + v33;
+            *(uint32_u *)(((char *)(v34)) + 4) = 0;
+            v35 = ((char *)(v34)) + 8;
             v36 = *(uint64_u *)v35;
             if (v36 != 0) {
                 sub_144d9c130(v36);
@@ -160,7 +160,7 @@ void class_1461f8a28::dtor()
     }
     this->f0x9c_32 = 0;
     if (v30 != NULL) {
-        sub_144d9c130(v30);
+        sub_144d9c130(((uint64_t)(v30)));
     }
     this->f0x98_32 = 0;
     this->f0xa0_64 = 0;
@@ -170,9 +170,9 @@ void class_1461f8a28::dtor()
         v39 = (uint64_t)v38 << 4;
         v40 = 0;
         do {
-            v41 = v37 + v40;
-            *(uint32_u *)(v41 + 4) = 0;
-            v42 = v41 + 8;
+            v41 = ((char *)(v37)) + v40;
+            *(uint32_u *)(((char *)(v41)) + 4) = 0;
+            v42 = ((char *)(v41)) + 8;
             v43 = *(uint64_u *)v42;
             if (v43 != 0) {
                 sub_144d9c130(v43);
@@ -185,7 +185,7 @@ void class_1461f8a28::dtor()
     }
     this->f0x8c_32 = 0;
     if (v37 != NULL) {
-        sub_144d9c130(v37);
+        sub_144d9c130(((uint64_t)(v37)));
     }
     this->f0x88_32 = 0;
     this->f0x90_64 = 0;

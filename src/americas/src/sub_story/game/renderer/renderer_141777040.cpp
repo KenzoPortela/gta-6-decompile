@@ -30,7 +30,7 @@ uint64_t class_14662e9f0::vf4()
     uint128_t local_48;
     uint8_t local_38[24];
 
-    v1 = (struct s_141777040_32 *)sub_140007d70(this->f0x40_64);
+    v1 = (struct s_141777040_32 *)sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64)));
     if ((*(uint32_u *)&g_14a94378c & 0x1f) != this->f0x1b8_8) {
         return (uint64_t)v1;
     }
@@ -45,7 +45,7 @@ uint64_t class_14662e9f0::vf4()
     local_7c = 0xffffffff;
     local_80 = 0xffffffff;
     v4 = v1->f0x9c_32;
-    local_68 = *(uint128_t *)((void *)v1 + 80);
+    local_68 = *(uint128_t *)(((char *)((void *)v1)) + 80);
     sub_140a06b20(&local_68, v4, local_38);
     local_48 = *(uint128_t *)local_78;
     v2 = (void *)sub_141777260(&local_48, local_38, &local_7c, &local_80, 0);
@@ -61,7 +61,7 @@ uint64_t class_14662e9f0::vf4()
         if ((uint32_t)v7 > 4799) {
             v2 = NULL;
         } else {
-            v8 = *(ptr_u *)(v6 + (v7 << 3) + 3120);
+            v8 = ((struct s_14000b0e0_35 *)(*(ptr_u *)(((char *)(v6)) + (v7 << 3) + 3120)));
             if (v8 == NULL) {
                 v2 = NULL;
             } else {
@@ -86,7 +86,7 @@ uint64_t class_14662e9f0::vf4()
         this->f0x1b9_8 = v3;
         return (uint64_t)v2;
     }
-    v15 = *(ptr_u *)(v6 + (v14 << 3) + 3120);
+    v15 = ((struct s_14000b0e0_35 *)(*(ptr_u *)(((char *)(v6)) + (v14 << 3) + 3120)));
     if (v15 == NULL) {
         v3 = 0;
         this->f0x1b9_8 = v3;
@@ -109,14 +109,14 @@ uint64_t class_14662e9f0::vf4()
     }
     v21 = (uint64_t)v17 * 52;
     v22 = *(uint128_u *)v2;
-    v23 = *(uint128_u *)(v20 + v21);
+    v23 = *(uint128_u *)(((char *)(v20)) + v21);
     v24 = v_fsub32x4(v23, v22);
     v25 = v_shuffle32x4(v_fmul32x4(v24, v24), 0, 0, 1, 2, 7);
     v26 = v_fadd32x4(v_shuffle32x4(v25, v25, 0, 2, 4, 6), v_shuffle32x4(v25, v25, 1, 3, 5, 7));
     v27 = v_fadd32x4(v_shuffle32x4(v26, v26, 0, 2, 4, 6), v_shuffle32x4(v26, v26, 1, 3, 5, 7));
     v28 = v_fcmp_olt32x4(0, v27) & v_fmul32x4(v_fmul32x4(v24, u128(0x41a0000041a00000, 0x41a0000041a00000)), rsqrtps(v27));
-    *(uint128_t *)((void *)this + 144) = v_fadd32x4(v28, v23);
-    *(uint128_t *)((void *)this + 128) = v_fsub32x4(v22, v28);
+    *(uint128_t *)(((char *)((void *)this)) + 144) = v_fadd32x4(v28, v23);
+    *(uint128_t *)(((char *)((void *)this)) + 128) = v_fsub32x4(v22, v28);
     v3 = 1;
     this->f0x1b9_8 = v3;
     return (uint64_t)v2;

@@ -54,7 +54,7 @@ void sub_1416a2690(struct s_1416a2690_0 *a1, struct s_1416a2690_1 *a2)
     local_50 = v11;
     v12 = (float)(int32_t)((uint32_t)v11 & 0x7fffff) * 1.1920929e-7f;
     v13 = v1->f0x4_f32;
-    sub_1408921e0((uint8_t)v11,   &v14);
+    ((void (*)(FD_ANYARGS))sub_1408921e0)((uint8_t)v11,   &v14);
     sub_144ec35f0(v2, 24, as_f32((uint32_t)v14) * v13 > v12);
     return;
 }

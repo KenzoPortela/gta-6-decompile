@@ -53,7 +53,7 @@ int8_t sub_14195ac80(struct s_14195ac80_0 *a1)
     if ((int8_t)a1->f0xec_8 < 0) {
         return 0;
     }
-    sub_141a9b770(local_20, &g_14ab4e8d0, 1,   &v7);
+    ((struct s_141a9b770_0 * (*)(FD_ANYARGS))sub_141a9b770)(local_20, &g_14ab4e8d0, 1,   &v7);
     v8 = *(ptr_u *)&g_14ab4e8f8;
     if (v8 != NULL) {
         v7 = NULL;
@@ -80,7 +80,7 @@ int8_t sub_14195ac80(struct s_14195ac80_0 *a1)
         v10 = NULL;
     }
     if (*(uint8_t *)&local_20[8] == 1) {
-        sub_1402c59f0(*(uint64_u *)local_20,   &v7);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402c59f0)(*(uint64_u *)local_20,   &v7);
     }
     if (v10 == NULL) {
         return 1;

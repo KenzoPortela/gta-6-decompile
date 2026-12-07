@@ -72,7 +72,7 @@ void sub_141986500(struct s_141986500_0 *a1, struct s_141986500_1 *a2, struct s_
             v3 = NULL;
             v4 = 0;
         } else {
-            v5 = (struct s_1450ab140_0 *)sub_1406c11e0(v2, 0);
+            v5 = (struct s_1450ab140_0 *)((uint64_t (*)(FD_ANYARGS))sub_1406c11e0)(v2, 0);
             local_80 = (uint64_t)v5;
             v6 = v5 != NULL;
             if (v6) {
@@ -347,7 +347,7 @@ int8_t sub_141986a10(uint32_t a1, struct s_141986a10_1 *a2, void *a3, void *a4)
             *(uint64_u *)a4 = 0;
             v2 = 0;
         } else {
-            v4 = (struct s_141986a10_32 *)sub_1406c11e0(v3, 0);
+            v4 = (struct s_141986a10_32 *)((uint64_t (*)(FD_ANYARGS))sub_1406c11e0)(v3, 0);
             *(ptr_u *)a4 = v4;
             if (v4 == NULL) {
                 v2 = 0;

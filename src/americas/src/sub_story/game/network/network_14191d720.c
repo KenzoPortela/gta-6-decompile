@@ -62,7 +62,7 @@ L_b7:
     if ((v7 & 0x1e) < 10) {
         v8 = v7;
     } else if ((v7 >> 9) & 1) {
-        sub_141a1bbd0(local_40,   &v8);
+        ((uint128_t (*)(FD_ANYARGS))sub_141a1bbd0)(local_40,   &v8);
     } else {
         v8 = sub_145282af0(local_40);
     }

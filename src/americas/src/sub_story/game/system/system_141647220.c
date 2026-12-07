@@ -286,10 +286,10 @@ uint64_t sub_141647630(struct s_141647630_0 *a1, struct s_141647630_1 *a2, struc
     }
     v3 = a3 != NULL;
     if (v3) {
-        sub_141b788d0(a3,   &v4);
+        ((void (*)(FD_ANYARGS))sub_141b788d0)(a3,   &v4);
         v5 = a3;
     } else {
-        sub_1406eb8b0(&local_50,   &v4);
+        ((void (*)(FD_ANYARGS))sub_1406eb8b0)(&local_50,   &v4);
         v5 = (struct s_141647630_2 *)local_50;
     }
     v6 = a2->f0x19_8;

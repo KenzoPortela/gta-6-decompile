@@ -90,7 +90,7 @@ void sub_14173cde0(struct s_14173cde0_0 *a1, uint32_t a2)
         v11 = *(uint32_u *)&g_14a922d4c;
         if (v11 == *(uint32_u *)&g_14a922d48) {
             v12 = v11 >> 1;
-            sub_145ced810((v11 > 1 ? v12 : 1) + v11, (uint8_t)v12);
+            ((void (*)(FD_ANYARGS))sub_145ced810)((v11 > 1 ? v12 : 1) + v11, (uint8_t)v12);
             v13 = *(uint32_u *)&g_14a922d4c;
         } else {
             v13 = v11;

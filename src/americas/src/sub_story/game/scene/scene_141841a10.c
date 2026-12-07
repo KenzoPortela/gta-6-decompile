@@ -496,7 +496,7 @@ L_b68:
                 v175 = v_fadd32x4((uint128_t)(((v173 >> 9) ^ (v173 >> 25)) | 0x3f800000), 0xbf800000);
                 v176 = -(uint32_t)a1->f0x38_8;
                 v177 = (uint128_t)as_u32(1.0f - as_f32((uint32_t)v175));
-                v178 = (struct s_144e4bce0_3 *)sub_144e36e50(*(uint64_u *)(local_288 + 152), (uint8_t)v172);
+                v178 = (struct s_144e4bce0_3 *)((void * (*)(FD_ANYARGS))sub_144e36e50)(*(uint64_u *)(local_288 + 152), (uint8_t)v172);
                 v179 = local_298;
                 local_168 = v46;
                 sub_144e4bce0(v174, local_258, &local_168, v178, v179, v169);

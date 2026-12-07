@@ -17,7 +17,7 @@ struct class_146632c50 *class_146632c50::deleting_dtor(uint32_t a2)
 
     this->dtor();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_14abcc310;
+        v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v1->vt->vf12__purecall(v1, this);
     }
     return this;
@@ -37,7 +37,7 @@ void class_146632c50::dtor()
     struct class_14663bde0 *v11;
     struct s_14503e5c0_0 *v12;
 
-    this->vt = (void *)&g_146632c50;
+    this->vt = ((struct class_146632c50_vtbl *)((void *)&g_146632c50));
     sub_140eb0e80(this);
     v1 = (struct s_141b2d8c0_32 *)this->f0x38_64;
     if (v1 != NULL) {
@@ -45,7 +45,7 @@ void class_146632c50::dtor()
         v1->f0x8_32 = v2 - 1;
         if (v2 == 1) {
             sub_140eaf320(v1);
-            v3 = *(ptr_u *)&g_14abcc310;
+            v3 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
             v3->vt->vf12__purecall(v3, v1);
         }
     }
@@ -54,8 +54,8 @@ void class_146632c50::dtor()
         v5 = v4->f0x8_32;
         v4->f0x8_32 = v5 - 1;
         if (v5 == 1) {
-            sub_140eb2cc0(v4);
-            v6 = *(ptr_u *)&g_14abcc310;
+            sub_140eb2cc0(((struct s_140eb2cc0_0 *)(v4)));
+            v6 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
             v6->vt->vf12__purecall(v6, v4);
         }
     }
@@ -63,17 +63,17 @@ void class_146632c50::dtor()
     v8 = this->f0x20_64;
     if (v8 != 0) {
         do {
-            v9 = *(ptr_u *)(v7 + (v8 << 3) - 8);
+            v9 = ((struct s_140eb2c20_0 *)(*(ptr_u *)(((char *)(v7)) + (v8 << 3) - 8)));
             if (v9 != NULL) {
                 sub_140eb2c20(v9);
-                v10 = *(ptr_u *)&g_14abcc310;
+                v10 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
                 v10->vt->vf12__purecall(v10, v9);
             }
             v8 = v8 - 1;
         } while (v8 != 0);
         v7 = (void *)this->f0x18_64;
     }
-    v11 = *(ptr_u *)&g_14abcc310;
+    v11 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
     v11->vt->vf12__purecall(v11, v7);
     v12 = (struct s_14503e5c0_0 *)this->f0x10_64;
     if (v12 != NULL) {

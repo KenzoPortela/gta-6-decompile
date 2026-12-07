@@ -13,8 +13,8 @@ struct class_1465cab40 *class_1465cab40::ctor_2(struct s_1400095e0_35 *a2)
     uint64_t v1;
 
     ((struct class_1465d2220 *)((struct class_1465d2220 *)this))->ctor(a2);
-    this->vt = (void *)&g_1465cab40;
-    *(uint128_u *)((void *)this + 104) = 0;
+    this->vt = ((struct class_1465cab40_vtbl *)((void *)&g_1465cab40));
+    *(uint128_u *)(((char *)((void *)this)) + 104) = 0;
     this->f0x78_64 = 0;
     v1 = sub_144f97130(48);
     if (v1 != 0) {

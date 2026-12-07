@@ -136,7 +136,7 @@ L_b15:
         v40 = v_shuffle32x4(v_fmul32x4(v39, v39), 0, 0, 1, 2, 7);
         v41 = v_fadd32x4(v_shuffle32x4(v40, v40, 0, 2, 4, 6), v_shuffle32x4(v40, v40, 1, 3, 5, 7));
         if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v41, v41, 0, 2, 4, 6), v_shuffle32x4(v41, v41, 1, 3, 5, 7))) > 1e-6f) {
-            sub_140be3690(  &v42);
+            ((void (*)(FD_ANYARGS))sub_140be3690)(  &v42);
             v43 = as_f32((uint32_t)v_select32x4(insert128(v42, (uint32_t)-(int32_t)(as_f32((uint32_t)v42) <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v42) + 3.1415927f), v42, insert128(v42, as_u32(as_f32((uint32_t)v42) + 6.2831855f), 0, 32)), insert128(v42, as_u32(as_f32((uint32_t)v42) + -6.2831855f), 0, 32)));
             v44 = (uint128_t)as_u32(v43 * 0.63661975f);
             v45 = v_shuffle32x4(v44, v44, 0, 0, 0, 0);

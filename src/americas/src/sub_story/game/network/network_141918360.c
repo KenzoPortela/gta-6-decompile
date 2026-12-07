@@ -279,14 +279,14 @@ void sub_141918990(struct s_141918990_0 *a1, struct s_141918990_1 *a2)
                 if (v10 != 0) {
                     local_48 = (uint64_t)a2;
                     local_50 = (uint64_t)v2;
-                    sub_144d9c130(v10, 200);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 200);
                     *(uint64_u *)v9 = 0;
                 }
                 v11 = *(uint64_u *)v7;
                 if (v11 != 0) {
                     local_48 = (uint64_t)a2;
                     local_50 = (uint64_t)v2;
-                    sub_144d9c130(v11, 72);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 72);
                     *(uint64_u *)v7 = 0;
                 }
             continue_b6:
@@ -315,7 +315,7 @@ void sub_141918990(struct s_141918990_0 *a1, struct s_141918990_1 *a2)
             if (v15 == NULL) goto continue_b19;
             do {
                 v16 = (struct s_141918990_32 *)v15->f0x8_64;
-                sub_144d9c130(v15, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v15, 16);
                 v15 = v16;
             } while (v15 != NULL);
             v14 = v1->f0xc8_32;
@@ -327,7 +327,7 @@ void sub_141918990(struct s_141918990_0 *a1, struct s_141918990_1 *a2)
     if (v17 != 0) {
         sub_144d9c130(v17);
     }
-    sub_144d9c130(v1, 144);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 144);
     a1->f0x40_64 = (uint64_t)a2;
     return;
 }

@@ -23,5 +23,5 @@ void sub_141bcd5a0(void *a1)
     v3 = *(ptr_u *)&g_14764e7f8;
     *(uint16_u *)&g_14764e800 = v2 + 1;
     *(ptr_u *)(v3 + ((uint64_t)(uint16_t)v2 << 3)) = a1;
-    sub_144d9dab0(&g_14764e808, __noarg); return;
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_14764e808, __noarg); return;
 }

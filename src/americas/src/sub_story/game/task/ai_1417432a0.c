@@ -19,6 +19,6 @@ int8_t sub_1417432f0(struct s_1407bc510_0 *a1, float a2)
 {
     uint128_t v1;
 
-    sub_1407bc500(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1407bc500)(a1,   &v1);
     return as_f32((uint32_t)v1) >= a2;
 }

@@ -1073,7 +1073,7 @@ int32_t sub_14171fe20(struct s_14171fe20_0 *a1, struct s_14171fe20_1 *a2, struct
                             v269 = v_shuffle32x4(v_fmul32x4(v267, v267), 0, 0, 1, 2, 7);
                             v270 = v_fadd32x4(v_shuffle32x4(v268, v268, 0, 2, 4, 6), v_shuffle32x4(v268, v268, 1, 3, 5, 7));
                             v271 = v_fadd32x4(v_shuffle32x4(v269, v269, 0, 2, 4, 6), v_shuffle32x4(v269, v269, 1, 3, 5, 7));
-                            sub_144e40a00(v262, &local_88,   &v272);
+                            ((void (*)(FD_ANYARGS))sub_144e40a00)(v262, &local_88,   &v272);
                             v273 = local_88;
                             v274 = v_shuffle32x4(v_fmul32x4(v273, v273), 0, 0, 1, 2, 7);
                             v275 = v_fadd32x4(v_shuffle32x4(v274, v274, 0, 2, 4, 6), v_shuffle32x4(v274, v274, 1, 3, 5, 7));

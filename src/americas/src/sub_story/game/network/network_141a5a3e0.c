@@ -99,7 +99,7 @@ void sub_141a5a3e0(struct s_141a5a3e0_0 *a1, void *a2, uint32_t a3)
     v22 = v21 / v20;
     if ((int32_t)v22 != v22) __trap("de");
     a1->f0x2c4_32 = (uint32_t)(v21 % v20) + v13;
-    v23 = sub_141a5a600(v4, __noarg, (uint8_t)v13, (uint8_t)v20);
+    v23 = ((int8_t (*)(FD_ANYARGS))sub_141a5a600)(v4, __noarg, (uint8_t)v13, (uint8_t)v20);
     v24 = (a1->f0x2ea_8 & 0xfb) | (((uint8_t)v23 ^ 1) << 2);
     a1->f0x2ea_8 = v24;
     if (v1) {
@@ -273,7 +273,7 @@ void sub_141a5a830(struct s_141a5a830_0 *a1)
     v6 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
     v7 = v6 >> 17;
     v8 = (v6 & v5) ^ v5;
-    v9 = sub_144f54fa0(*(uint32_u *)(*(uint64_u *)(((((v1 >> 22) ^ (v7 & 0x3ff)) | v8) == 0 ? v4 * v3->f0x8_32 + v3->f0x0_64 : 0) + 32) + 648), (uint8_t)v8, (uint8_t)v7, (uint8_t)v5);
+    v9 = ((uint64_t (*)(FD_ANYARGS))sub_144f54fa0)(*(uint32_u *)(*(uint64_u *)(((((v1 >> 22) ^ (v7 & 0x3ff)) | v8) == 0 ? v4 * v3->f0x8_32 + v3->f0x0_64 : 0) + 32) + 648), (uint8_t)v8, (uint8_t)v7, (uint8_t)v5);
     if (v9 != 0) {
         v10 = (struct s_141a5a830_35 *)sub_144f205d0(*(uint32_u *)v9);
         if (v10 != NULL) {

@@ -45,13 +45,13 @@ int32_t class_1465fa3f0::vf9()
             if (v6 != NULL) {
                 if ((uint8_t)sub_14003b650() != 0) {
                     v7 = v6->f0x20_32;
-                    sub_140465670(&g_149e581a8);
+                    sub_140465670(((struct s_14002cd70_36 *)(&g_149e581a8)));
                     if (v7 != 5) break;
                     this->vt->vf7__purecall(this);
                     return v1;
                 }
             }
-            sub_140465670(&g_149e581a8);
+            sub_140465670(((struct s_14002cd70_36 *)(&g_149e581a8)));
             this->vt->vf7__purecall(this);
             return v1;
         }

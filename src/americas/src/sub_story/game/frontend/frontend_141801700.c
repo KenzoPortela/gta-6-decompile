@@ -233,7 +233,7 @@ void sub_141801af0(void *a1, void *a2, uint32_t a3, void *a4)
     *(ptr_u *)&local_38[8] = a4;
     *(uint8_t *)&local_38[44] = 1;
     *(uint8_t *)&local_38[49] = 1;
-    sub_1424af720(a1, local_38, 1);
+    ((void (*)(FD_ANYARGS))sub_1424af720)(a1, local_38, 1);
     return;
 }
 

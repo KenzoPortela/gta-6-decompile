@@ -40,7 +40,7 @@ void sub_141aec590(struct class_1463c9130 *a1, uint8_t a2)
     if (a2 == 0) {
         v6 = a1->f0x4f8_64;
         if (!((v6 >> 38) & 1)) {
-            if ((uint8_t)sub_1457f9590(a1, (uint16_t)v2->f0x1e00_32, 65)   == 0) goto L_b5;
+            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1457f9590)(a1, (uint16_t)v2->f0x1e00_32, 65)   == 0) goto L_b5;
         }
         a1->f0x4f8_64 = v6 | 0x4000000000;
         if ((uint8_t)v4 == 0) {

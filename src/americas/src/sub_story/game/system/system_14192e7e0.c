@@ -34,7 +34,7 @@ int8_t sub_14192e7e0(struct s_14192e7e0_0 *a1)
             v2 = sub_14192e8c0(v1);
             a1->f0x143_8 = v2;
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-                sub_1455db994(  &v6);
+                ((void (*)(FD_ANYARGS))sub_1455db994)(  &v6);
                 v2 = (v6 & 0xffffffffffffff00) | a1->f0x143_8;
             }
             *(uint8_t *)v4 = v5;

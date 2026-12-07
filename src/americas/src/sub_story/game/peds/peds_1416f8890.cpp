@@ -15,7 +15,7 @@ uint64_t class_146707380::vf53()
 
     v1 = (void *)sub_14095d490(this->f0x9f8_32, this->f0x9fc_32, 0);
     local_28 = (uint64_t)v1;
-    sub_145227d00((void *)this + 80, &local_20, 0);
+    ((uint64_t (*)(FD_ANYARGS))sub_145227d00)(((char *)((void *)this)) + 80, &local_20, 0);
     v2 = (void *)local_20;
     if (v2 == NULL) {
         v3 = this->f0x9d4_32;

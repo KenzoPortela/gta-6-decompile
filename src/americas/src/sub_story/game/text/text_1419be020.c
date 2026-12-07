@@ -155,7 +155,7 @@ void sub_1419be1e0(struct s_1419be1e0_0 *a1)
     if (v10 == NULL) {
         return;
     }
-    sub_1419be2f0(v10, v6, a1->f0x84_32, a1->f0x40_32);
+    ((void (*)(FD_ANYARGS))sub_1419be2f0)(v10, v6, a1->f0x84_32, a1->f0x40_32);
     v11 = (struct s_1419be1e0_35 *)sub_141460980(*(uint32_u *)v7);
     if (v11 == NULL) {
         return;

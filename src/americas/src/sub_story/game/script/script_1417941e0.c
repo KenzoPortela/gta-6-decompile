@@ -61,7 +61,7 @@ int8_t sub_1417941e0(struct s_1417941e0_0 *a1)
             v1 = sub_1417942e0(v2, local_2c);
             a1->f0x142_8 = v1;
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-                sub_1455db994(  &v6);
+                ((void (*)(FD_ANYARGS))sub_1455db994)(  &v6);
                 v1 = (v6 & 0xffffffffffffff00) | a1->f0x142_8;
             }
             *(uint8_t *)v4 = v5;

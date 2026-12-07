@@ -221,7 +221,7 @@ L_b13:
                 v42 = (struct s_1403030f0_0 *)(uint64_t)v49;
             }
             if ((uint8_t)v4 == 0) {
-                sub_1423d6a90(v16,   &v51);
+                ((void (*)(FD_ANYARGS))sub_1423d6a90)(v16,   &v51);
                 local_84 = (v51 & 0xffffffffffffff00) | 1;
                 v17 = 0;
                 goto L_b49;
@@ -441,7 +441,7 @@ L_b75:
             v96 = v93 + v90;
             v97 = *(uint32_u *)v95;
             *(uint32_u *)v96 = v97;
-            sub_144fefc00(v96 + 4, v95 + 4, (uint8_t)v97);
+            ((void * (*)(FD_ANYARGS))sub_144fefc00)(v96 + 4, v95 + 4, (uint8_t)v97);
             v98 = *(uint32_u *)&g_149df793c - 1;
             v93 = *(ptr_u *)&g_149df7940;
             v89 = v98;

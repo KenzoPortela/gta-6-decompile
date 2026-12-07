@@ -19,11 +19,11 @@ void sub_1418ab6e0(struct s_1418ab6e0_0 *a1, struct s_1418ab740_0 *a2, uint64_t 
     }
     switch ((uint64_t)v2) {
     case 0: case 1: case 6: case 7:
-        sub_1418ab740(a2, a3 + v1->f0x10_64, 4, 124); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_1418ab740)(a2, a3 + v1->f0x10_64, 4, 124); return;
     case 2: case 3: case 4:
         break;
     case 5:
-        sub_1418ab740(a2, a3 + v1->f0x10_64, 3, 124); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_1418ab740)(a2, a3 + v1->f0x10_64, 3, 124); return;
     default:
         __unreachable();
     }

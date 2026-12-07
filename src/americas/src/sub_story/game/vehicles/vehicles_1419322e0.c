@@ -141,7 +141,7 @@ void sub_141932350(uint64_t a1)
                     sub_140c18c80(v20 + 5512, v18, *(uint8_t *)(*(uint64_u *)(g_14abc3c38 + ((int64_t)*(int32_u *)local_58 << 3)) + 129) & 1);
                     sub_144d9dab0(v19);
                     v21 = (struct s_141932350_33 *)v10->f0x8_64;
-                    sub_144d9c130(v10, 16);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 16);
                     if (local_60 != 0) {
                         *(ptr_u *)(local_60 + 8) = v21;
                     }

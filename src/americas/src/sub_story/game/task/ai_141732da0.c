@@ -52,6 +52,6 @@ uint64_t sub_141732e60(struct s_143dfbeb0_0 *a1, void *a2, uint32_t a3)
 {
     uint64_t v1;
 
-    sub_144fc2180(20, a2,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(20, a2,   &v1);
     return sub_141732e90(a1, (uint32_t)v1, a3, 0);
 }

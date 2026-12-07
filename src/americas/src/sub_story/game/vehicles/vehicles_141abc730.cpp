@@ -48,7 +48,7 @@ int32_t sub_141abc730(void)
 
     v1 = 0;
     do {
-        sub_141abcea0((void *)&g_149e1db60 + v1);
+        sub_141abcea0(((struct s_141abcea0_0 *)(((char *)((void *)&g_149e1db60)) + v1)));
         v1 = v1 + 216;
     } while (v1 != 0x6c00);
     atexit(sub_143048470);

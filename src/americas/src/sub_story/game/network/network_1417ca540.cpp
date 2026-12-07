@@ -37,7 +37,7 @@ void sub_1417ca540(uint64_t a1, uint8_t a2, uint32_t a3, uint32_t a4, uint32_t a
     *(uint32_u *)local_34 = a3;
     *(uint32_u *)&local_34[4] = a4;
     *(uint32_u *)&local_34[8] = v2;
-    sub_1417ca700(v1, local_34, (uint16_t)((uint32_t)a2 + 7));
+    sub_1417ca700(v1, ((struct s_140005a50_0 *)(local_34)), (uint16_t)((uint32_t)a2 + 7));
     return;
 }
 
@@ -73,8 +73,8 @@ struct class_14630a240 *class_14630a240::ctor(uint64_t a2)
 
     *(uint64_u *)local_20 = a2;
     *(uint64_u *)&local_20[8] = a2;
-    ((struct class_146309480 *)((struct class_146309480 *)this))->ctor_2(56, local_20);
-    this->vt = (void *)&g_14630a240;
+    ((struct class_146309480 *)((struct class_146309480 *)this))->ctor_2(56, ((struct s_1404372d0_0 *)(local_20)));
+    this->vt = ((struct class_14630a240_vtbl *)((void *)&g_14630a240));
     sub_1417ca6c0(a2);
     return this;
 }
@@ -119,6 +119,6 @@ void sub_1417ca700(struct s_1412191d0_1 *a1, struct s_1417ca700_1 *a2, uint16_t 
         *(uint32_u *)&local_2c[4] = a2->f0x4_32;
     }
     *(uint32_u *)&local_2c[8] = a2->f0x8_32;
-    sub_141360120(a1, a3, local_2c, 1);
+    sub_141360120(a1, a3, ((struct s_1401ba120_1 *)(local_2c)), 1);
     return;
 }

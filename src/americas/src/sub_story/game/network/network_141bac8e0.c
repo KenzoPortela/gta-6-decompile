@@ -308,7 +308,7 @@ void sub_141baca80(struct s_141baca80_0 *a1)
     v33 = local_188;
     *(uint32_u *)&local_1b0[12] = 0;
     local_f8 = v33;
-    sub_144e75ec0(&local_f8, 0,   &v34);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_f8, 0,   &v34);
     v35 = v17->f0x40_f32;
     if (as_f32((uint32_t)v34) > v35 * v35) {
         return;

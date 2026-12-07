@@ -16,7 +16,7 @@ uint64_t sub_1416e9aa0(struct s_1416e9aa0_0 *a1, void *a2, uint32_t a3, uint8_t 
     v1 = (struct s_1416e9aa0_32 *)a1->f0x0_64;
     if (a4 != 0) {
         if ((uint8_t)sub_1416e9b30(v1, v1->f0x1c_32 + a3) == 0) {
-            sub_1402675a0(&g_146cb4798, 1, __noarg, 217, 0x194bebd3, 3, a3);
+            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4798, 1, __noarg, 217, 0x194bebd3, 3, a3);
             v2 = 0xffffffff;
         } else {
             v2 = a3;

@@ -20,7 +20,7 @@ int32_t class_1461bc550::vf17(struct s_14131c370_1 *a2)
         if (a2->f0x8_32 != 0x1c46ad2) {
             v2 = ((uint64_t)v1 & 0xffffffffffffff00) | 1;
         } else {
-            sub_142353f20(this,   &v3);
+            ((void (*)(FD_ANYARGS))sub_142353f20)(this,   &v3);
             v2 = (v3 & 0xffffffffffffff00) | 1;
         }
     } else {

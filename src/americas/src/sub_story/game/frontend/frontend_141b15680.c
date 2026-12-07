@@ -8,5 +8,5 @@ uint64_t sub_141b15680(struct s_141b15680_0 *a1)
     a1->f0x20_64 = 0;
     a1->f0x0_64 = 0;
     a1->f0x2c_8 = 0;
-    return sub_1408490d0((void *)a1 + 48);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1408490d0)((void *)a1 + 48);
 }

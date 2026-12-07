@@ -22,7 +22,7 @@ struct class_1463feb90 *class_1463feb90::ctor(struct class_1463feb90 *a2)
     void *v2, *v4;
     uint64_t v3;
 
-    self->vt = (void *)&g_1463feb90;
+    self->vt = ((struct class_1463feb90_vtbl *)((void *)&g_1463feb90));
     *(uint128_u *)&self->f0x10_32 = 0;
     self->f0x8_32 = a2->f0x8_32;
     if ((void *)a2 == self) {

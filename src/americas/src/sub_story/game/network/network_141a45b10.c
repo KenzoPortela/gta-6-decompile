@@ -186,7 +186,7 @@ uint64_t sub_141a45e00(struct s_141a45e00_0 *a1, float a2)
         v4 = (uint64_t)v3 * 24;
         if (*(uint32_u *)(g_148f026d8 + v4) == v2) {
             v5 = f32_to_i64_trunc(a2 * 1000.0f);
-            sub_140004b40(&g_14abcdd58, 208);
+            ((void * (*)(FD_ANYARGS))sub_140004b40)(&g_14abcdd58, 208);
             *(uint32_u *)(g_148f026dc + v4) = v5 + *(uint32_u *)&g_14abbef40;
             return sub_144d9dab0(&g_14abcdd58);
         }

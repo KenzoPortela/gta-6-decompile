@@ -22,15 +22,15 @@ uint64_t class_146319530::vf7(struct s_1415590e0_0 *a2)
     if ((v1 & 1) == 0) {
         v2 = (struct s_141aaefe0_32 *)((rax & 0xffffffffffffff00) | v1);
     } else {
-        v3 = sub_14162b220(a2);
+        v3 = ((uint64_t)(sub_14162b220(a2)));
         v2 = (struct s_141aaefe0_32 *)((v3 & 0xffffffffffffff00) | this->f0xc_8);
     }
     if (((uint8_t)(uint64_t)v2 & 2) != 0) {
-        v4 = sub_14194c2f0(a2);
+        v4 = ((uint64_t)(sub_14194c2f0(a2)));
         v2 = (struct s_141aaefe0_32 *)((v4 & 0xffffffffffffff00) | this->f0xc_8);
     }
     if (((uint8_t)(uint64_t)v2 & 4) != 0) {
-        v5 = sub_1415590e0(a2);
+        v5 = ((uint64_t)(sub_1415590e0(a2)));
         v2 = (struct s_141aaefe0_32 *)((v5 & 0xffffffffffffff00) | this->f0xc_8);
     }
     if (((uint8_t)(uint64_t)v2 & 8) != 0) {
@@ -88,19 +88,19 @@ uint64_t class_146319530::vf7(struct s_1415590e0_0 *a2)
     if ((v11 & 1) == 0) {
         v2 = (struct s_141aaefe0_32 *)(((uint64_t)v2 & 0xffffffffffffff00) | v11);
     } else {
-        v12 = sub_141aaf130(this->f0xa_16, v6, a2->f0x58_64);
+        v12 = sub_141aaf130(this->f0xa_16, v6, ((struct s_1415590e0_32 *)(a2->f0x58_64)));
         v2 = (struct s_141aaefe0_32 *)((v12 & 0xffffffffffffff00) | this->f0xc_8);
     }
     if (((uint8_t)(uint64_t)v2 & 2) != 0) {
-        v13 = sub_141aaf130(this->f0xa_16, this->f0xd_8, a2->f0x60_64);
+        v13 = sub_141aaf130(this->f0xa_16, this->f0xd_8, ((struct s_1415590e0_32 *)(a2->f0x60_64)));
         v2 = (struct s_141aaefe0_32 *)((v13 & 0xffffffffffffff00) | this->f0xc_8);
     }
     if (((uint8_t)(uint64_t)v2 & 4) != 0) {
-        v14 = sub_141aaf130(this->f0xa_16, this->f0xd_8, a2->f0x68_64);
+        v14 = sub_141aaf130(this->f0xa_16, this->f0xd_8, ((struct s_1415590e0_32 *)(a2->f0x68_64)));
         v2 = (struct s_141aaefe0_32 *)((v14 & 0xffffffffffffff00) | this->f0xc_8);
     }
     if (((uint8_t)(uint64_t)v2 & 8) != 0) {
-        return sub_141aaf130(this->f0xa_16, this->f0xd_8, a2->f0x70_64);
+        return sub_141aaf130(this->f0xa_16, this->f0xd_8, ((struct s_1415590e0_32 *)(a2->f0x70_64)));
     }
     return (uint64_t)v2;
 }

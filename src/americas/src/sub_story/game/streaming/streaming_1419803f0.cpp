@@ -10,7 +10,7 @@ struct class_146704bb0 *sub_1419803f0(uint64_t a1, void *a2)
 {
     struct class_146704bb0 *v1;
 
-    v1 = *(ptr_u *)a2;
+    v1 = ((struct class_146704bb0 *)(*(ptr_u *)a2));
     ((struct class_146704bb0 *)(v1))->ctor(a1);
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 240;
@@ -19,14 +19,14 @@ struct class_146704bb0 *sub_1419803f0(uint64_t a1, void *a2)
 
 struct class_146704bb0 *class_146704bb0::ctor(uint64_t a2)
 {
-    ((struct class_1463cd890 *)((struct class_1463cd890 *)this))->ctor(a2);
-    this->vt = (void *)&g_146704bb0;
+    ((struct class_1463cd890 *)((struct class_1463cd890 *)this))->ctor(((void *)(a2)));
+    this->vt = ((struct class_146704bb0_vtbl *)((void *)&g_146704bb0));
     this->f0x98_32 = 0xffffffff;
     this->f0xa0_64 = 0;
     this->f0xa8_32 = 0xfffffff;
     this->f0xb0_64 = 0;
-    *(uint64_u *)((void *)this + 184) = 0x8000000000000000;
-    *(uint64_u *)((void *)this + 192) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 184) = 0x8000000000000000;
+    *(uint64_u *)(((char *)((void *)this)) + 192) = 0;
     this->f0xc8_8 = 192;
     this->f0xcc_64 = 0xffffffff00000000;
     this->f0xd4_16 = 0;

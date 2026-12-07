@@ -16,7 +16,7 @@ void sub_141b9a730(void)
     if (*(uint64_u *)&g_14a1e8948 != 0) {
         return;
     }
-    v1 = (struct s_141b9a730_32 *)sub_144d9c160(408, 8);
+    v1 = (struct s_141b9a730_32 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(408, 8);
     if (v1 != NULL) {
         sub_14588f710(v1);
     }

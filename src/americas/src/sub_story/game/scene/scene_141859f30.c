@@ -69,6 +69,6 @@ uint64_t sub_141859f30(struct s_141859f30_0 *a1, void *a2)
     }
 L_b16:
     sub_1457cd550(v6);
-    sub_144d9c130(v6, 80);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 80);
     return sub_144d9dab0(v1);
 }

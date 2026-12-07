@@ -347,10 +347,10 @@ L_b2:
             if ((v104 & 0x1e) < 10) {
                 v87 = 0xffffff;
             } else if ((v104 >> 9) & 1) {
-                sub_141a1bbd0(v103, 255);
+                ((uint128_t (*)(FD_ANYARGS))sub_141a1bbd0)(v103, 255);
                 v87 = __clobbered_rdx;
             } else {
-                sub_145282af0(v103, 0xffffff);
+                ((uint64_t (*)(FD_ANYARGS))sub_145282af0)(v103, 0xffffff);
                 v87 = __clobbered_rdx;
             }
             *(uint32_u *)v103 = a3->f0x0_32;

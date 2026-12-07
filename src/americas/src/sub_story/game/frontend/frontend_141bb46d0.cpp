@@ -32,7 +32,7 @@ int32_t class_1464022f0::vf8(struct s_1403e9ea0_1 *a2, void *a3)
     if (v6 == 1) {
         v7 = v5->f0x40_32;
         if (v7 != 0x1ffff) {
-            v8 = *(ptr_u *)&g_14abbe8c8;
+            v8 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14abbe8c8));
             v9 = v7 & 0x1ffff;
             v10 = *(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2));
             if ((~v10 & v8->f0x30_32) != 0) {

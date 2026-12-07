@@ -27,12 +27,12 @@ uint64_t class_1465d0cc0::vf4()
         v6 = (uint64_t)v4 << 3;
         v7 = 0;
         do {
-            v8 = *(ptr_u *)(v5 + v7);
+            v8 = ((struct s_140459560_33 *)(*(ptr_u *)(((char *)(v5)) + v7)));
             if (v8 == NULL) goto continue_b7;
             v1 = (struct s_1419e4aa0_32 *)VCALL(v8, 0)(v8, 0xb29ebe07);
             if ((uint8_t)(uint64_t)v1 != 0) {
                 v8->f0x20_8 = 0;
-                return sub_1419e4b30(v8, *(uint8_t *)(v2 + 16), *(uint8_t *)(v2 + 17));
+                return sub_1419e4b30(((struct s_14002fb50_34 *)(v8)), *(uint8_t *)(((char *)(v2)) + 16), *(uint8_t *)(((char *)(v2)) + 17));
             }
         continue_b7:
             v7 = v7 + 8;

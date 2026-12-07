@@ -110,7 +110,7 @@ int32_t sub_141905250(struct class_146627820 *a1, struct s_141905250_1 *a2, uint
                 if (v26 > 0.0) {
                     v25 = fmod(sub_140d2aa40(a2, v3), v26 * 0.001);
                 }
-                sub_1425aec20(a2, v25, (double)as_f32(v10->f0x8_32),   &v24);
+                ((void (*)(FD_ANYARGS))sub_1425aec20)(a2, v25, (double)as_f32(v10->f0x8_32),   &v24);
                 if (!(as_f64((uint64_t)v24) >= 0.0)) goto continue_b12;
             }
             sub_140d2a850(a2, v24, v3);

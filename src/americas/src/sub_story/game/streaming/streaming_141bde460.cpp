@@ -14,8 +14,8 @@ int32_t class_1463f8580::vf5(struct s_141bde460_1 *a2)
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
-    v2 = (void *)this + 48;
-    v3 = sub_1452d3d60(v2);
+    v2 = ((char *)((void *)this)) + 48;
+    v3 = sub_1452d3d60(((struct s_141bde460_1 *)(v2)));
     v1 = (rsi & 0xffffffffffffff00) | 1;
     if ((uint8_t)v3 == 0) {
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
@@ -27,7 +27,7 @@ int32_t class_1463f8580::vf5(struct s_141bde460_1 *a2)
     if (((uint8_t (*)(FD_ANYARGS))this->vt->vf1)(this)   == 0) {
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
-    if ((uint8_t)sub_143338ce0(v2, a2) != 0) {
+    if ((uint8_t)sub_143338ce0(((struct s_141bde460_1 *)(v2)), a2) != 0) {
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
     if (this->f0xc45_8 != 0 || (this->f0xc44_8 & 1) != 0) {

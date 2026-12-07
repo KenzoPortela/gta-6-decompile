@@ -12,13 +12,13 @@ void class_1463a20f0::vf1(struct s_140163360_0 *a2)
     int32_t v3;
     uint32_t v4;
 
-    v1 = (void *)this + 8;
+    v1 = ((char *)((void *)this)) + 8;
     v2 = sub_1406b9120(a2, v1, 0);
-    v3 = (uint32_t)sub_1406b9120(a2, (void *)this + 16, this->f0xc_32) + (uint32_t)v2;
+    v3 = (uint32_t)sub_1406b9120(a2, ((char *)((void *)this)) + 16, this->f0xc_32) + (uint32_t)v2;
     if (this->f0x14_32 == 0) {
         v4 = v3;
     } else {
-        v4 = v3 % (int32_t)sub_1406b9120(a2, (void *)this + 20, 0);
+        v4 = v3 % (int32_t)sub_1406b9120(a2, ((char *)((void *)this)) + 20, 0);
     }
     sub_1417ab090(a2, v1, v4); return;
 }

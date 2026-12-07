@@ -17,10 +17,10 @@ uint64_t class_14654ba70::vf11()
         return v1;
     }
     if (v1 != 3) {
-        sub_141921790(this, 0, this->f0x954_32);
+        sub_141921790(((struct class_14654bc50 *)(this)), 0, this->f0x954_32);
         v2 = 0;
     } else {
-        sub_141921780(this, (uint32_t)(sub_144da4370(this->f0x11c_16) + 1));
+        sub_141921780(((struct class_14654bc50 *)(this)), (uint32_t)(sub_144da4370(this->f0x11c_16) + 1));
         v3 = sub_144da4370(this->f0x11c_16);
         v2 = (uint8_t)v3 ^ 1;
     }

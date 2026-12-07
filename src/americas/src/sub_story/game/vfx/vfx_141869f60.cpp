@@ -37,5 +37,5 @@ struct s_144128bd0_0 *sub_141869fc0(struct class_1465ab260 *a1)
     if (v1 == NULL) {
         return v1;
     }
-    return sub_144128bd0(v1, a1);
+    return ((struct s_1402570f0_32 *)(sub_144128bd0(v1, a1)));
 }

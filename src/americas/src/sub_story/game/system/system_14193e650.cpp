@@ -6,5 +6,5 @@
 
 uint64_t class_1465b2120::vf17()
 {
-    return sub_145069c70(this->f0x44_32, this->f0x48_64, this->f0xd8_32);
+    return sub_145069c70(this->f0x44_32, ((void *)(this->f0x48_64)), this->f0xd8_32);
 }

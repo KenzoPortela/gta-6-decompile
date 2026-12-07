@@ -40,7 +40,7 @@ void sub_141aef5f0(uint8_t a1, uint32_t a2)
     if ((a1 & 1) == 0) {
         *(uint128_u *)&local_160[80] = 0;
         *(uint64_u *)&local_160[96] = 0;
-        sub_14006be10(v1, &g_146700b84, 5, 1, 0, 0, local_160);
+        sub_14006be10(v1, ((void *)(&g_146700b84)), 5, 1, 0, 0, ((uint64_t)(local_160)));
         local_1e0 = 0;
         local_1e8 = 0;
         v2 = (uint64_t)local_1c8;
@@ -50,7 +50,7 @@ void sub_141aef5f0(uint8_t a1, uint32_t a2)
     } else {
         *(uint128_u *)&local_90[80] = 0;
         *(uint64_u *)&local_90[96] = 0;
-        sub_14006be10(v1, &g_146700b84, 5, 0, 0, 0, local_90);
+        sub_14006be10(v1, ((void *)(&g_146700b84)), 5, 0, 0, 0, ((uint64_t)(local_90)));
         local_1e0 = 0;
         local_1e8 = 0;
         v2 = (uint64_t)local_f8;

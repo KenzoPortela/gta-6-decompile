@@ -75,7 +75,7 @@ void sub_141aba480(struct s_141aba480_0 *a1, uint128_t a2, uint32_t a3, void *a4
             v11 = 4;
         } else {
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-                sub_1455db994(4);
+                ((void (*)(FD_ANYARGS))sub_1455db994)(4);
                 v10 = *(ptr_u *)v9;
             }
             if (v10->f0x88_64 == 0) {

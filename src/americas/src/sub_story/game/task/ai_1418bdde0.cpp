@@ -26,21 +26,21 @@ uint128_t class_146393970::vf1(struct s_140341340_1 *a2, struct s_1418bdde0_2 *a
     }
     v5 = a3->f0x10_f32;
     v6 = (struct s_1418bdde0_33 *)this->f0x10_64;
-    v7 = (void *)v6 + (uint64_t)v4 * 20;
+    v7 = ((char *)((void *)v6)) + (uint64_t)v4 * 20;
     v8 = v4;
     while (!(as_f32((uint32_t)v3) + v6->f0x0_f32 > v5)) {
         if (v8 == 1) {
-            v9 = v7 - 16;
+            v9 = ((char *)(v7)) - 16;
             v3 = sub_1409c7a60(a2, insert128(v2, as_u32(as_f32((uint32_t)v2) + a2->f0x0_f32), 0, 32));
             if (v9 == a2) {
                 return v3;
             }
             v10 = *(uint64_u *)v9;
             a2->f0x0_64 = v10;
-            a2->f0x8_64 = *(uint64_u *)(v7 - 8);
+            a2->f0x8_64 = *(uint64_u *)(((char *)(v7)) - 8);
             return v10;
         }
-        v6 = (void *)v6 + 20;
+        v6 = ((struct s_1418bdde0_33 *)(((char *)((void *)v6)) + 20));
         v8 = v8 - 1;
     }
     if ((void *)&v6->f0x4_64 == a2) {

@@ -9,7 +9,7 @@
 int32_t class_1466503a0::class_1463ca1c0__vf29_off1()
 {
     sub_141832220(this);
-    this->sub_140d9a740((void *)this + 2484);
+    this->sub_140d9a740(((char *)((void *)this)) + 2484);
     return 0;
 }
 

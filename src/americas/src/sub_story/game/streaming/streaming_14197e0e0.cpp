@@ -21,10 +21,10 @@ void sub_14197e0e0(struct class_14627aff0 *a1)
     if (v1 == NULL || v1->f0x30_8 != 4) {
         return;
     }
-    if ((uint32_t)sub_141b07b10(a1, v1) != 0) {
+    if ((uint32_t)sub_141b07b10(a1, ((struct s_1400cb5a0_35 *)(v1))) != 0) {
         return;
     }
-    v2 = (struct s_14197e0e0_33 *)sub_140886620(a1);
+    v2 = (struct s_14197e0e0_33 *)sub_140886620(((struct class_1467149b0 *)(a1)));
     if (v2 != NULL) {
         if ((uint8_t)sub_144da28f0(v2->f0x9c_32) != 0) {
             sub_14270f5d0(v1);

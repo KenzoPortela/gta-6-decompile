@@ -31,7 +31,7 @@ void sub_1418437b0(uint32_t a1, uint32_t a2, void *a3)
         v3 = (void *)(v2->f0x0_64 + (uint64_t)a2 * 80);
         v4 = *(uint8_t *)(v3 + 74);
         if (v4 != 9) {
-            sub_1402675a0(&g_146c31f30, 4, __noarg, 1536, 0x5e02aa2f, 0x3333, v2->f0x28_32, a1, a2, v4);
+            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31f30, 4, __noarg, 1536, 0x5e02aa2f, 0x3333, v2->f0x28_32, a1, a2, v4);
             sub_1457d1ec0(&g_146c31f30, 1, 1536, 0xbf287a51); return;
         }
         local_28 = *(uint128_u *)a3;

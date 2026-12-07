@@ -7,6 +7,6 @@
 
 void sub_1416d2380(struct class_1463fa7c0 *a1)
 {
-    sub_144d9c180((void *)a1 + 368);
+    sub_144d9c180(((struct s_140003c80_0 *)(((char *)((void *)a1)) + 368)));
     ((struct class_1463fa7c0 *)(a1))->dtor(); return;
 }

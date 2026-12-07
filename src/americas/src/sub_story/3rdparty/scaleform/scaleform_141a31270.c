@@ -56,7 +56,7 @@ int32_t sub_141a31270(struct s_141a31270_0 *a1)
         v12 = 4;
     } else {
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-            sub_1455db994(4);
+            ((void (*)(FD_ANYARGS))sub_1455db994)(4);
             v11 = *(ptr_u *)v10;
         }
         if (v11->f0x88_64 == 0) {

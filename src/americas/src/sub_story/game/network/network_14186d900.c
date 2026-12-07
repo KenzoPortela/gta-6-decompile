@@ -31,7 +31,7 @@ int8_t sub_14186d900(struct s_14186d900_0 *a1)
     v3 = *(ptr_u *)v2;
     if (v3 != NULL) {
         if (*(uint64_u *)&g_147c174c0 != 0) {
-            sub_14186d980(a1, v3,   &v2);
+            ((int32_t (*)(FD_ANYARGS))sub_14186d980)(a1, v3,   &v2);
         }
         a1->f0x10_64 = (uint64_t)v3;
         return 1;

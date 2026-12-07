@@ -22,7 +22,7 @@ int8_t class_1461f7bf8::sub_141ade1d0()
             v8 = v7 ? (uint64_t)v2 : (uint64_t)v6;
             if (v2 == v6) {
                 v9 = v8 & v1;
-                sub_140d95900(v9 * 56 + *(uint64_u *)&g_14763b9b8, this);
+                sub_140d95900(((struct s_14002eb40_36 *)(v9 * 56 + *(uint64_u *)&g_14763b9b8)), this);
                 *(uint32_u *)(*(uint64_u *)&g_14763b9b0 + (v9 << 2)) = v5;
                 return v3 == v2;
             }

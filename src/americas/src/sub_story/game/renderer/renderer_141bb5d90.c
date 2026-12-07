@@ -312,7 +312,7 @@ int32_t sub_141bb6240(struct s_141bb6240_0 *a1, struct s_141bb6240_1 *a2, uint64
         if ((a1->f0x838_8 & 2) != 0) {
             return v4;
         }
-        sub_1453074b0(v10,   &v12);
+        ((uint128_t (*)(FD_ANYARGS))sub_1453074b0)(v10,   &v12);
         if (as_f32((uint32_t)v12) > 0.1f) {
             return v4;
         }

@@ -11,7 +11,7 @@ struct class_1461abe30 *class_1461abe30::ctor()
     *(uint128_u *)self = 0;
     self->f0x10_64 = 0;
     ((struct class_146209118 *)((struct class_146209118 *)self))->ctor_14();
-    self->vt = (void *)&g_1461abe30;
+    self->vt = ((struct class_1461abe30_vtbl *)((void *)&g_1461abe30));
     self->f0x10_64 = (uint64_t)&g_1461abe98;
     self->f0x18_64 = (uint64_t)&g_1461abea8;
     self->f0x20_64 = 0;

@@ -22,14 +22,14 @@ void class_1461886c0::sub_141b14950()
             v4 = (uint64_t)v3 << 4;
             do {
                 sub_1403c9020(v2);
-                v2 = (void *)v2 + 16;
+                v2 = ((struct s_140008d40_0 *)(((char *)((void *)v2)) + 16));
                 v4 = v4 - 16;
             } while (v4 != 0);
             v2 = (struct s_1403c9020_0 *)v1->f0x18_64;
         }
         v1->f0x14_32 = 0;
         if (v2 != NULL) {
-            sub_144d9c130(v2);
+            sub_144d9c130(((uint64_t)(v2)));
         }
         v1->f0x18_64 = 0;
         v1->f0x10_32 = 0;

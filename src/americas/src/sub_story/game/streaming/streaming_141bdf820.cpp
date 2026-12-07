@@ -27,15 +27,15 @@ uint64_t class_1461abc90::vf12(uint32_t a2)
             v10 = v8 >> 7;
             for (;;) {
                 v11 = v10 & v5;
-                v12 = v4 + (uint64_t)v11 * 1424;
+                v12 = ((char *)(v4)) + (uint64_t)v11 * 1424;
                 v13 = *(uint128_t *)v12;
                 v14 = movemask8x16(v_eq8x16(v13, v_shuffle8x16(v9, v9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
                 if (v14 != 0) {
-                    v15 = v12 + 16;
+                    v15 = ((char *)(v12)) + 16;
                     v16 = (uint16_t)v14;
                     for (;;) {
                         v17 = ctz32(v16);
-                        if (*(uint32_u *)(v15 + (uint64_t)v17 * 88) == a2) {
+                        if (*(uint32_u *)(((char *)(v15)) + (uint64_t)v17 * 88) == a2) {
                             v3 = v17 | (v11 << 4);
                             v18 = v3 == -1;
                             return v18 ? 0 : (v18 ? 0 : (uint64_t)(v3 & 0xf) * 88 + ((uint64_t)(v3 >> 4) * 1424 + (uint64_t)v4) + 16) + 8;

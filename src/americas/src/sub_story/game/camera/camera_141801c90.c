@@ -50,7 +50,7 @@ void sub_141801c90(void *a1, struct s_141801c90_1 *a2)
             if (v10 == NULL) break;
             v11 = v10 + v2->f0x8_32 * (uint32_t)v3;
             if (v2->f0x18_64 != 0) {
-                sub_14004c030(v2, v11, 1);
+                ((uint64_t (*)(FD_ANYARGS))sub_14004c030)(v2, v11, 1);
             }
             sub_1450cb0c0(v11, a1, a2->f0x8_16);
             v12 = *(ptr_u *)&g_14abbf370;

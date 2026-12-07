@@ -117,11 +117,11 @@ void sub_141744260(struct s_141744260_0 *a1, struct s_141744260_1 *a2, uint32_t 
     v41 = (struct s_1451afee0_0 *)sub_1451b12d0(sub_144fe37f0(a2->f0x9c_32));
     if (v41 != NULL) {
         v42 = sub_14515d8c0(a2);
-        sub_1451afee0(v41, a1->f0x0_32, 0.0, (uint8_t)v42,   &v43);
+        ((__regs_t (*)(FD_ANYARGS))sub_1451afee0)(v41, a1->f0x0_32, 0.0, (uint8_t)v42,   &v43);
         a1->f0x4_32 = v43;
-        sub_1451afee0(v41, a4, 0.0, (uint8_t)v42,   &v44);
+        ((__regs_t (*)(FD_ANYARGS))sub_1451afee0)(v41, a4, 0.0, (uint8_t)v42,   &v44);
         a1->f0x8_32 = v44;
-        sub_1451afee0(v41, 0.5f, 0.0, (uint8_t)v42,   &v45);
+        ((__regs_t (*)(FD_ANYARGS))sub_1451afee0)(v41, 0.5f, 0.0, (uint8_t)v42,   &v45);
         a1->f0xc_32 = v45;
     }
     return;

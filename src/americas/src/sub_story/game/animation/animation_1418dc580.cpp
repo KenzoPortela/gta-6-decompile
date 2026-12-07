@@ -22,7 +22,7 @@ int8_t class_146601670::vf4(struct s_14004dc20_0 *a2)
     if (v2 != NULL) {
         v3 = (struct s_1418dc580_33 *)VCALL(v2, 8)(v2);
         if (v3 != NULL) {
-            v4 = sub_1418dc5d0(v3->f0x20_64);
+            v4 = sub_1418dc5d0(((struct s_1403d9640_32 *)(v3->f0x20_64)));
             if ((uint8_t)v4 != 0) {
                 return 1;
             }

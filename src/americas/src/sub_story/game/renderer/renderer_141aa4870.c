@@ -21,7 +21,7 @@ int32_t sub_141aa4870(uint32_t a1, struct class_1463dd810 *a2)
     *(uint32_u *)v2 = v5;
     *(uint32_u *)&g_1497dfe58 = *(uint32_u *)&g_1497dfe58 + 1;
     v6 = (uint64_t)v4 * 24;
-    sub_141aa4970((void *)&g_1497e0060 + v6, a2, v5);
+    ((void (*)(FD_ANYARGS))sub_141aa4970)((void *)&g_1497e0060 + v6, a2, v5);
     sub_141aa4970((void *)&g_1497e05a8 + v6, a2);
     v7 = *(uint32_u *)&g_1497dfe8c;
     *(uint32_u *)&g_1497dfe8c = v7 + 1;

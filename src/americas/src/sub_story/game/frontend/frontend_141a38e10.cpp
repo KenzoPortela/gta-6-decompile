@@ -35,7 +35,7 @@ int8_t class_1465eb060::vf11(struct s_141a38e10_1 *a2)
     v10 = (uint128_t)as_u32(v4 * v4);
     v11 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
     v12 = movemask32x4(v_fcmp_uge32x4(v_shuffle32x4(v10, v10, 0, 0, 0, 0), v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7))));
-    local_108 = *(uint128_t *)((void *)v2 + 320);
+    local_108 = *(uint128_t *)(((char *)((void *)v2)) + 320);
     local_f8 = v5;
     sub_141a39180(&local_118, &local_f8, &local_108);
     v13 = v2->f0x60_64;

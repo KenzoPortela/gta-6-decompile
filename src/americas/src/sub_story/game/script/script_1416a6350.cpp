@@ -13,8 +13,8 @@ void class_146353160::dtor()
     uint64_t v1, v2, v3, v4, v5, v7, v8, v9, v10;
     struct s_1450cb0e0_0 *v6;
 
-    this->vt = (void *)&g_146353160;
-    sub_1416a6520((void *)this + 224);
+    this->vt = ((struct class_146353160_vtbl *)((void *)&g_146353160));
+    sub_1416a6520(((struct s_14143f0e0_0 *)(((char *)((void *)this)) + 224)));
     this->f0xcc_32 = 0;
     v1 = this->f0xd0_64;
     if (v1 != 0) {
@@ -52,7 +52,7 @@ void class_146353160::dtor()
     this->f0x88_64 = 0;
     v6 = (struct s_1450cb0e0_0 *)this->f0x68_64;
     if (v6 != NULL) {
-        sub_1450cb0e0(v6, (void *)this + 104);
+        sub_1450cb0e0(v6, ((char *)((void *)this)) + 104);
     }
     this->f0x68_64 = 0;
     this->f0x5c_32 = 0;

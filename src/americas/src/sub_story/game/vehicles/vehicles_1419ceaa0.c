@@ -14,7 +14,7 @@ void sub_1419ceaa0(struct s_1419ceaa0_0 *a1, struct s_1419ceba0_1 *a2, void *a3)
     float v5;
     uint128_t local_38;
 
-    sub_1419ceb70(a1->f0x294_32, a1->f0x2c4_32,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1419ceb70)(a1->f0x294_32, a1->f0x2c4_32,   &v1);
     if (as_f32((uint32_t)v1) > 0.0f) {
         if ((uint8_t)sub_141408820(a1->f0x1d8_64) != 0) {
             v2 = v_fsub32x4(*(uint128_t *)a3, local_38);

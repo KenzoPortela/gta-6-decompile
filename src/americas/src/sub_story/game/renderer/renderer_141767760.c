@@ -98,7 +98,7 @@ uint64_t sub_141767760(struct s_141767760_0 *a1)
     v36 = ((v33 >> 1) & 0x20) | v35 | (((v33 >> 2) & 0xf) | ((v29 & 0x80) | (v30 << 6)));
     *(uint8_t *)&local_228[385] = v36;
     *(uint32_u *)&local_228[316] = a1->f0xc8_32;
-    if ((uint8_t)sub_145d9b640(a1->f0x50_64, v35)   != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_145d9b640)(a1->f0x50_64, v35)   != 0) {
         v37 = *(float_u *)&g_1499a3c78;
         v38 = (v36 & 0xfd) | ((*(uint8_t *)&g_1499a3c88 << 1) & (v34 >> 7));
         *(uint8_t *)&local_228[385] = v38;

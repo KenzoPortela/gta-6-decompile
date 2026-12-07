@@ -13,15 +13,15 @@ struct class_14636b720 *class_14636b720::deleting_dtor(uint32_t a2)
 {
     struct s_1450cb0e0_0 *v1;
 
-    this->vt = (void *)&g_14636b720;
+    this->vt = ((struct class_14636b720_vtbl *)((void *)&g_14636b720));
     v1 = (struct s_1450cb0e0_0 *)this->f0x20_64;
     if (v1 != NULL) {
-        sub_1450cb0e0(v1, (void *)this + 32);
+        sub_1450cb0e0(v1, ((char *)((void *)this)) + 32);
     }
     this->f0x20_64 = 0;
     ((struct class_14636b4e0 *)((struct class_14636b4e0 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 40);
     }
     return this;
 }

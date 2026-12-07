@@ -11,7 +11,7 @@
 
 void class_1463cb6d8::vf1()
 {
-    sub_141a1af80(this->f0x20_64); return;
+    sub_141a1af80(((struct class_1466503a0 *)(this->f0x20_64))); return;
 }
 
 void sub_141a1af80(struct class_1466503a0 *a1)
@@ -37,7 +37,7 @@ void sub_141a1af80(struct class_1466503a0 *a1)
         return;
     }
     v2 = (struct s_141a1af80_33 *)a1->f0x930_64;
-    v3 = (struct s_141a1af80_34 *)sub_14197e4a0(v2);
+    v3 = (struct s_141a1af80_34 *)sub_14197e4a0(((struct s_141148be0_0 *)(v2)));
     if (v3 == NULL) {
         return;
     }

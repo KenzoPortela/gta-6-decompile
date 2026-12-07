@@ -13,7 +13,7 @@ int8_t class_1466899e0::vf44()
 
     this->f0x78_8 = this->f0x78_8 | 2;
     v1 = (struct s_14187ddf0_32 *)this->f0x8_64;
-    v2 = sub_14187de30(v1->f0x74_32, v1->f0x78_64);
+    v2 = sub_14187de30(v1->f0x74_32, ((void *)(v1->f0x78_64)));
     v3 = this->f0x78_32;
     this->f0x78_32 = ((uint8_t)v2 == 0 ? v3 : v3 | 0x8000) | 0x4040000;
     return v2;

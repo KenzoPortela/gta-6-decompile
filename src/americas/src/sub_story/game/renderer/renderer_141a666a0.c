@@ -95,7 +95,7 @@ void sub_141a666a0(void *a1, struct s_141a666a0_1 *a2, uint8_t a3)
         v23 = (struct s_141a666a0_32 *)(*(int8_t *)(v20 ? *(uint64_u *)&local_68[24] : (uint64_t)v19 + 15) < 0 ? (uint64_t)v21 : (v22 == NULL ? (uint64_t)&g_14678d1bb : (uint64_t)v22));
         sub_141a66930(local_68, v23, (uint32_t)strlen(v23));
         v24 = *(uint64_u *)local_68;
-        sub_144fc2180(0, *(int8_t *)&local_68[15] < 0 ? (uint64_t)local_68 : (v24 == 0 ? (uint64_t)&g_14678d1bb : v24),   &v25);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, *(int8_t *)&local_68[15] < 0 ? (uint64_t)local_68 : (v24 == 0 ? (uint64_t)&g_14678d1bb : v24),   &v25);
         v26 = a2->f0x44_32;
         if (v26 == a2->f0x40_32) {
             v27 = (v26 < 2 ? 1 : v26 >> 1) + v26;

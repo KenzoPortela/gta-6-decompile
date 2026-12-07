@@ -23,7 +23,7 @@ void *class_1463644a0::vf19(struct s_14004dc20_0 *a2)
         v5 = 0;
         do {
             v6 = v5 + 4;
-            *(uint32_u *)(v1 + ((uint64_t)*(uint32_u *)(v3 + v5) << 2) + 7432) = *(uint32_u *)&g_14abbef40;
+            *(uint32_u *)(((char *)(v1)) + ((uint64_t)*(uint32_u *)(((char *)(v3)) + v5) << 2) + 7432) = *(uint32_u *)&g_14abbef40;
             v5 = v6;
         } while (v4 != v5);
     }
@@ -34,7 +34,7 @@ void *class_1463644a0::vf19(struct s_14004dc20_0 *a2)
         v10 = 0;
         for (;;) {
             v11 = v10 + 4;
-            *(uint32_u *)(v1 + ((uint64_t)*(uint32_u *)(v8 + v10) << 2) + 7432) = 0;
+            *(uint32_u *)(((char *)(v1)) + ((uint64_t)*(uint32_u *)(((char *)(v8)) + v10) << 2) + 7432) = 0;
             if (v9 == v11) break;
             v10 = v11;
         }
@@ -50,5 +50,5 @@ uint64_t sub_141a67460(uint32_t a1, struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    return sub_1452da260(v1);
+    return ((uint64_t)(sub_1452da260(v1)));
 }

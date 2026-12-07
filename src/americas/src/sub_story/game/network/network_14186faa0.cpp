@@ -34,13 +34,13 @@ uint64_t class_146722680::vf17()
     if ((uint8_t)(uint64_t)v1 == 0) {
         return (uint64_t)v1;
     }
-    sub_144f97b70(sub_144d9fa40(*(uint32_u *)(this->f0x50_64 + 156)), &local_19);
+    sub_144f97b70(((void *)(sub_144d9fa40(*(uint32_u *)(this->f0x50_64 + 156)))), &local_19);
     this->f0x64_8 = local_19;
     if ((uint8_t)sub_14186fc10(this) != 0) {
         v2 = 0;
         this->f0x64_8 = v2;
     } else if (this->f0x64_8 != 0) {
-        v3 = sub_145146220(this->f0x50_64, 0);
+        v3 = sub_145146220(((struct s_1400c9040_32 *)(this->f0x50_64)), 0);
         if ((uint8_t)v3 == 0) {
             v4 = 255;
             this->f0x64_8 = v4;
@@ -61,11 +61,11 @@ uint64_t class_146722680::vf17()
             v8 = (v7->f0xe8_8 & 1) == 0;
             if ((~v6 & v8) != 0) {
                 v9 = v7->f0x9c_32;
-                v1 = (struct s_14186faa0_34 *)sub_144dd7540(v9, 12);
+                v1 = (struct s_14186faa0_34 *)((uint64_t (*)(FD_ANYARGS))sub_144dd7540)(v9, 12);
                 if (v1 != NULL && (v1->f0x10_8 & 0x20) != 0) {
                     return (uint64_t)v1;
                 }
-                v1 = (struct s_14186faa0_34 *)sub_144e63d10(v9, 12);
+                v1 = (struct s_14186faa0_34 *)((uint64_t (*)(FD_ANYARGS))sub_144e63d10)(v9, 12);
                 if (v1 == NULL) {
                     this->f0x64_8 = 255;
                     return (uint64_t)v1;
@@ -75,7 +75,7 @@ uint64_t class_146722680::vf17()
                 } else {
                     v10 = 0x501502f9;
                 }
-                return sub_14186fc50(v1, 0.25f, v10, 0.7853982f);
+                return ((uint64_t)(sub_14186fc50(((struct s_14186fc50_0 *)(v1)), 0.25f, v10, 0.7853982f)));
             }
             v1 = (struct s_14186faa0_34 *)(((uint64_t)v1 & 0xffffffffffffff00) | v8);
         }
@@ -92,7 +92,7 @@ int8_t sub_14186fc10(struct class_146722680 *a1)
     uint8_t v2;
     struct s_14186fc10_33 *v3;
 
-    v1 = sub_1451461e0(a1->f0x50_64);
+    v1 = sub_1451461e0(((struct s_1400c9040_32 *)(a1->f0x50_64)));
     if ((uint8_t)v1 != 0) {
         v2 = 1;
     } else {

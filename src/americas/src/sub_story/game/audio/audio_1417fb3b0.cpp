@@ -79,7 +79,7 @@ int8_t sub_1417fb3d0(struct class_146657060 *a1)
             *(uint32_u *)&local_120[192] = 0xffffffff;
             *(uint16_u *)&local_120[196] = 0;
             *(ptr_u *)local_120 = (void *)&g_14665a2a0;
-            v7 = sub_1412dd620(v1, v6, local_120);
+            v7 = sub_1412dd620(v1, v6, ((struct class_14665a2d0 *)(local_120)));
             if ((uint8_t)v7 != 0) {
                 v8 = *(uint32_u *)&local_120[20];
                 if (v8 != -1) {
@@ -112,7 +112,7 @@ int8_t sub_1417fb3d0(struct class_146657060 *a1)
         if ((((uint32_t)(v11 - 10) < 0xfffffffe) & v14) != 1) {
             v12 = (v13 & 0xffffffffffffff00) | v14;
         } else {
-            sub_1412dd3d0(v1, (uint32_t)v11, 0,   &v12);
+            ((uint64_t (*)(FD_ANYARGS))sub_1412dd3d0)(v1, (uint32_t)v11, 0,   &v12);
         }
     continue_b19:
         v9 = (v12 & 0xffffffffffffff00) | 1;

@@ -12,8 +12,8 @@ uint64_t class_1461b6df0::vf15()
 {
     void *v1;
 
-    v1 = (void *)this + 136;
-    sub_14066b310(v1, sub_14530dc70(this->f0x30_64));
+    v1 = ((char *)((void *)this)) + 136;
+    sub_14066b310(((struct class_1461a9290 *)(v1)), ((struct s_14050c330_0 *)(sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64))))));
     return ((struct class_1461b6ee0 *)((struct class_1461b6ee0 *)this))->vf15();
 }
 

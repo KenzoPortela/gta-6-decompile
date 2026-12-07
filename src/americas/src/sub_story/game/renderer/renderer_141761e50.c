@@ -1321,7 +1321,7 @@ L_b4:
     local_270 = v11;
     if (v14 - 6 > 4) {
         v15 = v4->f0xd0_f32;
-        sub_1410ced30(v14, v4->f0xd4_32,   &v16);
+        ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v14, v4->f0xd4_32,   &v16);
         v17 = as_f32((uint32_t)v16) * v15;
     } else {
         v17 = v4->f0xd8_f32;
@@ -1360,7 +1360,7 @@ L_b4:
                     do {
                         v35 = *(ptr_u *)(v31->f0x98_64 + (v34 << 3));
                         if (v35 == NULL) goto continue_b21;
-                        sub_14553f3e0(v35, local_218,   &v36);
+                        ((int8_t (*)(FD_ANYARGS))sub_14553f3e0)(v35, local_218,   &v36);
                         v37 = as_f32((uint32_t)v36) + v17;
                         v38 = v_fsub32x4(*(uint128_t *)local_218, v13);
                         v39 = v_shuffle32x4(v_fmul32x4(v38, v38), 0, 0, 1, 2, 7);

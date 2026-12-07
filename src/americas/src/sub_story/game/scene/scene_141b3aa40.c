@@ -46,7 +46,7 @@ int32_t sub_141b3aa40(struct s_141b3aa40_0 *a1, void *a2, void *a3)
         *(uint8_t *)&local_c8[146] = (a1->f0x0_8 << 3) | ((*(uint8_t *)&local_c8[146] & 0xf6) | a1->f0x3c_8);
         v4 = a1->f0x18_f32;
         if (-200.0f >= v4) {
-            v5 = sub_140fdba70(a1->f0x10_32, a1->f0x14_32, 5);
+            v5 = ((float (*)(FD_ANYARGS))sub_140fdba70)(a1->f0x10_32, a1->f0x14_32, 5);
         } else {
             v5 = (uint128_t)as_u32(v4);
         }

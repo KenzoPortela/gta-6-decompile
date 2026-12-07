@@ -315,7 +315,7 @@ int8_t sub_14170cf10(struct s_14170cf10_0 *a1, void *a2, void *a3, float a4)
 
     v1 = v_fsub32x4(*(uint128_t *)a3, *(uint128_u *)a2);
     if (!(as_f32((uint32_t)v_shuffle32x4(v1, v1, 1, 1, 3, 3)) > a1->f0x34_f32 + 0.75f) && !(as_f32((uint32_t)v1) > f32_fma(a1->f0x2c_f32, 0.5f, -a4) + a1->f0x30_f32)) {
-        sub_14094fe00((uint16_t)a1->f0x1c_32,   &v2);
+        ((void (*)(FD_ANYARGS))sub_14094fe00)((uint16_t)a1->f0x1c_32,   &v2);
         if (!(as_f32((uint32_t)v_shuffle64x2(v1, v1, 1, 2)) > as_f32((uint32_t)v2))) {
             return 1;
         }

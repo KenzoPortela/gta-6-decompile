@@ -39,7 +39,7 @@ int32_t sub_141bc18d0(struct s_141bc18d0_0 *a1, struct class_1465b59c0 *a2)
                 return (rbx & 0xffffffffffffff00) | 1;
             }
             local_828 = 0;
-            sub_144fc2180(0, a2->f0x8_64,   &v5);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a2->f0x8_64,   &v5);
             v6 = a1->f0x1e44_32;
             a1->f0x1e44_32 = v5;
             v7 = (uint32_t)v5;

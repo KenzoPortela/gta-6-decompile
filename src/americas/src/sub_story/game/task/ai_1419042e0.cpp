@@ -10,7 +10,7 @@ int8_t class_1463cd890::vf36(uint64_t a2, uint64_t a3)
 
     if (a2 != 0) {
         v1 = this->f0x88_64;
-        if ((uint8_t)sub_141904330(this->f0x48_64, v1, a2, a3) != 0) {
+        if ((uint8_t)sub_141904330(((struct class_1463cda20 *)(this->f0x48_64)), v1, ((void *)(a2)), ((void *)(a3))) != 0) {
             this->f0x88_64 = v1 | 0x2000000;
         }
     }

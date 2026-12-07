@@ -17,7 +17,7 @@ struct class_1465c70d0 *class_14638b0e0::vf1(uint64_t a2)
     void *v9;
     struct class_1465c70d0 *v10;
 
-    v1 = *(ptr_u *)&g_149a9e888;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149a9e888));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -31,7 +31,7 @@ struct class_1465c70d0 *class_14638b0e0::vf1(uint64_t a2)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_1465c70d0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
@@ -50,13 +50,13 @@ struct class_1465c70d0 *class_1465c70d0::ctor(struct class_14638b0e0 *a2, uint64
     uint32_t v3, v4, v5, v6, v10;
     uint64_t v9;
 
-    *(uint128_u *)((void *)self + 8) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 8) = 0;
     self->f0x18_64 = a3;
     self->f0x20_64 = (uint64_t)a2;
-    self->vt = (void *)&g_1465c70d0;
+    self->vt = ((struct class_1465c70d0_vtbl *)((void *)&g_1465c70d0));
     *(uint128_u *)&self->f0x28_32 = 0;
     self->f0x38_64 = 0;
-    sub_1410eb400(self, 0xf6712b81, a2);
+    sub_1410eb400(((struct class_1465c7110 *)(self)), 0xf6712b81, ((uint64_t)(a2)));
     if (self->f0x28_32 > 119) {
         return self;
     }
@@ -67,13 +67,13 @@ struct class_1465c70d0 *class_1465c70d0::ctor(struct class_14638b0e0 *a2, uint64
         v4 = self->f0x30_32;
         v5 = self->f0x28_32;
         v6 = v3 + v4;
-        v7 = v1 + ((uint64_t)v4 << 3);
+        v7 = ((char *)(v1)) + ((uint64_t)v4 << 3);
         if (v6 <= v5) {
             v8 = v2;
             v9 = (v6 - (uint64_t)v4) << 3;
         } else {
             memcpy(v2, v7, (v5 - (uint64_t)v4) << 3);
-            v8 = v2 + ((uint64_t)(self->f0x28_32 - self->f0x30_32) << 3);
+            v8 = ((char *)(v2)) + ((uint64_t)(self->f0x28_32 - self->f0x30_32) << 3);
             v7 = v1;
             v9 = (uint64_t)self->f0x34_32 << 3;
         }
@@ -83,7 +83,7 @@ struct class_1465c70d0 *class_1465c70d0::ctor(struct class_14638b0e0 *a2, uint64
         self->f0x34_32 = v10 < 120 ? v10 : v10 - 120;
     }
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     self->f0x38_64 = (uint64_t)v2;
     self->f0x28_32 = 120;

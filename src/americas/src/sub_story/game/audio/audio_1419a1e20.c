@@ -45,7 +45,7 @@ void sub_1419a1e20(void *a1, struct s_1419a1f00_1 *a2)
                     break;
                 }
             } else {
-                sub_14004c030(v1, v11, 255);
+                ((uint64_t (*)(FD_ANYARGS))sub_14004c030)(v1, v11, 255);
             }
             sub_1419a1f00(v11, a2);
             v13 = *(ptr_u *)&g_149df7ab0;

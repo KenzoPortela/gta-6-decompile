@@ -63,7 +63,7 @@ int32_t class_1465eeea0__vf4(uint64_t a1, struct s_141a2ed80_1 *a2)
                 if (v9 == NULL) {
                     v7 = 0x3f800000;
                 } else {
-                    sub_14522cf70(v9,   &v7);
+                    ((uint64_t (*)(FD_ANYARGS))sub_14522cf70)(v9,   &v7);
                 }
                 v5 = (struct s_141a2ed80_33 *)v8->f0x20_64;
             L_b6:

@@ -165,7 +165,7 @@ uint64_t sub_1417a9b20(struct s_1417a9b20_0 *a1, struct s_1417a9b20_1 *a2, struc
     }
     if (a1->f0x500_64 != (uint64_t)v11 || (a1->f0xfe5_8 & 0x20) == 0) {
         local_f8 = *(uint128_t *)&a2->f0x20_64;
-        sub_140082ad0(local_d8, &local_f8,   &v6);
+        ((void (*)(FD_ANYARGS))sub_140082ad0)(local_d8, &local_f8,   &v6);
         v28 = -0.5f + *(float_u *)local_d8;
         v29 = -0.5f + *(float_u *)&local_d8[4];
         v30 = f32_sqrt(f32_fma(v29, v29, v28 * v28));

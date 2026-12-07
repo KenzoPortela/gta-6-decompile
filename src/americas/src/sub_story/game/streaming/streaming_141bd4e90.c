@@ -48,7 +48,7 @@ uint64_t sub_141bd4e90(struct s_14117c1a0_0 *a1, struct s_141bd4e90_1 *a2, struc
     if (v9 == NULL) {
         v10 = 0.0f;
     } else {
-        v9 = (void *)sub_14534ea50(v9 + 24, a3, 0,   &v11);
+        v9 = (void *)((void * (*)(FD_ANYARGS))sub_14534ea50)(v9 + 24, a3, 0,   &v11);
         v10 = as_f32((uint32_t)v11);
     }
     v12 = (uint128_t)as_u32(v10 * v10);

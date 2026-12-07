@@ -11,7 +11,7 @@ uint64_t class_146364760::vf19(struct s_14194bf10_1 *a2)
     if (v1 == NULL) {
         return   (uint64_t)this;
     }
-    return sub_14194bf30(v1, this->f0x8_32, this->f0xc_8);
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_14194bf30)(v1, this->f0x8_32, this->f0xc_8)));
 }
 
 void sub_14194bf30(struct s_14194bf30_0 *a1, uint32_t a2, uint8_t a3)

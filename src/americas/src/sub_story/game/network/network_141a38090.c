@@ -123,7 +123,7 @@ uint64_t sub_141a38090(struct s_141a38090_0 *a1, struct s_141a38090_1 *a2, struc
     v28 = a1->f0x24_32;
     if (v28 == a1->f0x20_32) {
         v29 = v28 >> 1;
-        sub_14580cb20((void *)a1 + 32, (v28 > 1 ? v29 : 1) + v28, (uint8_t)v29);
+        ((void (*)(FD_ANYARGS))sub_14580cb20)((void *)a1 + 32, (v28 > 1 ? v29 : 1) + v28, (uint8_t)v29);
         v30 = a1->f0x24_32;
     } else {
         v30 = v28;

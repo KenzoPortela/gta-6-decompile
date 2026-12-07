@@ -10,17 +10,17 @@
 struct class_146627b50 *class_146627b50::ctor()
 {
     ((struct class_146627a50 *)((struct class_146627a50 *)this))->ctor();
-    this->vt = (void *)&g_146627b50;
-    *(uint128_u *)((void *)this + 152) = 0;
+    this->vt = ((struct class_146627b50_vtbl *)((void *)&g_146627b50));
+    *(uint128_u *)(((char *)((void *)this)) + 152) = 0;
     return this;
 }
 
 struct class_146627a50 *class_146627a50::ctor()
 {
     ((struct class_146307460 *)((struct class_146307460 *)this))->ctor();
-    this->vt = (void *)&g_146627a50;
-    *(v256_u *)((void *)this + 104) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_146627a50_vtbl *)((void *)&g_146627a50));
+    *(v256_u *)(((char *)((void *)this)) + 104) = v256(0, 0, 0, 0);
     this->f0x88_64 = 0;
-    sub_144ddb0d0((void *)this + 144);
+    sub_144ddb0d0(((char *)((void *)this)) + 144);
     return this;
 }

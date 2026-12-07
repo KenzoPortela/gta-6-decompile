@@ -92,7 +92,7 @@ int8_t sub_1417adcd0(void *a1, struct s_1417adcd0_1 *a2, void *a3, struct s_1417
         local_f8 = v_shuffle32x4((uint128_t)as_u32(v18), (uint128_t)as_u32(v18), 0, 0, 0, 0);
         local_128 = v27;
         local_118 = v26;
-        sub_1417adf70(local_d8, a3, &local_118, &local_128, &local_f8,   &v3);
+        ((void (*)(FD_ANYARGS))sub_1417adf70)(local_d8, a3, &local_118, &local_128, &local_f8,   &v3);
         v28 = v15 + *(float_u *)&local_d8[8];
         local_108 = v19;
         *(float_u *)&local_d8[8] = v28;

@@ -79,7 +79,7 @@ uint64_t sub_141a23760(struct s_141a23760_0 *a1)
         v15 = (void *)a1 + 64;
         v16 = (uint64_t)v14 << 4;
         for (;;) {
-            sub_1403c9020(v15,   &v12);
+            ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)(v15,   &v12);
             v15 = (void *)v15 + 16;
             v17 = v16 - 16;
             if (v16 == 16) break;
@@ -92,7 +92,7 @@ uint64_t sub_141a23760(struct s_141a23760_0 *a1)
         v19 = (void *)a1 + 8;
         v20 = (uint64_t)v18 << 4;
         for (;;) {
-            sub_1403c9020(v19,   &v12);
+            ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)(v19,   &v12);
             v19 = (void *)v19 + 16;
             v21 = v20 - 16;
             if (v20 == 16) break;

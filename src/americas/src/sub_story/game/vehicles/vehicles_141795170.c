@@ -76,11 +76,11 @@ int32_t sub_141795170(struct s_144079490_0 *a1, void *a2, void *a3, struct s_144
     if ((*(uint8_t *)((v14 != 0 ? v14 : *(uint64_u *)&g_14abcd240 + 104) + 18) & 0x10) != 0) {
         sub_144ec6720();
         sub_140115780(v11);
-        sub_144d9c130(v11, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 40);
         sub_144ec6670();
     } else {
         sub_140115780(v11);
-        sub_144d9c130(v11, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 40);
     }
     if ((uint8_t)v12 != 0) {
         sub_14128b850();

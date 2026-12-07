@@ -161,7 +161,7 @@ int32_t sub_141789990(struct s_141789990_0 *a1)
     v16 = v15->f0x38_32;
     if ((v16 >> 19) & 1) {
         if (v10->f0xd0_32 << 7 <= 0x5ffffff) {
-            sub_14151ff40(v10,   &v17);
+            ((struct s_14151ff40_16 * (*)(FD_ANYARGS))sub_14151ff40)(v10,   &v17);
             if (0.1f > as_f32((uint32_t)v17)) {
                 return 0;
             }

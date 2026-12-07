@@ -15,10 +15,10 @@ struct class_14666a670 *class_14666a670::ctor(struct s_1400016d0_33 *a2, uint32_
     uint64_t v1, v2;
 
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = (void *)&g_14666a670;
+    this->vt = ((struct class_14666a670_vtbl *)((void *)&g_14666a670));
     this->f0x100_64 = (uint64_t)a2;
     if (a2 != NULL) {
-        sub_1450caf90(a2, (void *)this + 256);
+        sub_1450caf90(a2, ((char *)((void *)this)) + 256);
     }
     this->f0x108_32 = a3;
     this->f0x110_64 = a4;
@@ -29,6 +29,6 @@ struct class_14666a670 *class_14666a670::ctor(struct s_1400016d0_33 *a2, uint32_
     if ((*(uint64_u *)&g_14a9550a0 & 0x1000000000000000) == 0) {
         v2 = atomic_or64((uint64_t)&g_14a9550a0, 0x1000000000000000);
     }
-    sub_141854670(this);
+    sub_141854670(((struct class_1463fa7c0 *)(this)));
     return this;
 }

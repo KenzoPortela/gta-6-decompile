@@ -118,7 +118,7 @@ void sub_141b36670(void *a1, struct s_142f8ca10_0 *a2)
         *(uint8_t *)&local_e20[36] = 0;
         sub_144f65500(v13, local_dd8, 1, 0);
         *(ptr_u *)(*(uint64_u *)local_8c8 + 16) = local_e20;
-        if ((uint8_t)sub_1400d0610(local_8c8, 0, 1)   != 0) {
+        if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1400d0610)(local_8c8, 0, 1)   != 0) {
             v14 = *(uint32_u *)(*(uint64_u *)local_e20 + 8);
             v15 = v_shuffle32x4(v14, v14, 0, 0, 0, 0);
             if ((v_fcmp_une32x4(v15, u128(0xc9742400c9742400, 0xc9742400c9742400)) & u128(0x8000000080000000, 0x8000000080000000)) != 0) goto L_b19;

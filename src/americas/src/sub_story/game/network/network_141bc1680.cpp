@@ -51,7 +51,7 @@ int32_t class_146535930::vf2(struct s_141bc1680_1 *a2)
         if (*(uint16_u *)(v6 + 8) != (uint16_t)(v5 >> 16)) {
             v7 = NULL;
         } else {
-            v7 = *(ptr_u *)v6;
+            v7 = ((struct class_146208640 *)(*(ptr_u *)v6));
             if (v7 != NULL) {
                 if ((v7->f0x154_8 & 1) != 0) {
                     v8 = (struct s_141bc1680_38 *)v7->f0x48_64;
@@ -76,7 +76,7 @@ int32_t class_146535930::vf2(struct s_141bc1680_1 *a2)
     if (*(uint16_u *)(v11 + 8) != (uint16_t)(v10 >> 16)) {
         return v2;
     }
-    v12 = *(ptr_u *)v11;
+    v12 = ((struct s_141bc1680_35 *)(*(ptr_u *)v11));
     if (v12 == NULL || (v12->f0x154_8 & 1) == 0) {
         return v2;
     }
@@ -100,7 +100,7 @@ int32_t class_146535930::vf2(struct s_141bc1680_1 *a2)
         return v2;
     }
     v17 = v13->f0x9c_32;
-    if ((uint8_t)sub_141bc1860(v17, 28)   == 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_141bc1860)(v17, 28)   == 0) {
         if ((uint8_t)sub_145405fa0(v3, v17) != 0) {
             if ((uint8_t)sub_1438849a0(v3) != 0) {
                 v2 = 0;

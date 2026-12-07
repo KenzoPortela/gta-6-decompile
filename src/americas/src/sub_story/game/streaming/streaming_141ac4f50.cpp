@@ -97,7 +97,7 @@ struct class_14650f240 *sub_141ac4f50(struct s_141ac4f50_0 *a1, struct s_141ac4f
     if (v17 == NULL) {
         return v17;
     }
-    return ((struct class_14650f240 *)(v17))->vf35(255);
+    return FD_ANY(((struct class_14650f240 *)(v17))->vf35(255));
 }
 
 void sub_141ac5150(uint32_t a1)
@@ -109,7 +109,7 @@ void sub_141ac5150(uint32_t a1)
     if (v1 != NULL && v1->f0x1e0_8 == 7) {
         v2 = sub_144eb3780(a1);
         if (v2 != 0) {
-            if (sub_144eb37f0(v2 + 64) != 0) {
+            if (sub_144eb37f0(((void *)(v2 + 64))) != 0) {
                 return;
             }
         }

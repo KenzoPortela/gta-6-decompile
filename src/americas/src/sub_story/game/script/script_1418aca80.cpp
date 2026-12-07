@@ -23,16 +23,16 @@ uint64_t class_1463a3d40::vf2(void *a2)
     } else {
         memcpy(local_130, a2, 264);
         if (this->f0x18_16 == 0) {
-            v2 = sub_14519fae0(v1, local_130);
+            v2 = sub_14519fae0(v1, ((struct s_1400704c0_1 *)(local_130)));
             return v2;
         }
-        v3 = (void *)this + 8;
+        v3 = ((struct s_1400682f0_33 *)(((char *)((void *)this)) + 8));
         v4 = 0;
         do {
             v5 = (uint64_t)v4 << 4;
             v6 = *(ptr_u *)(v3->f0x8_64 + v5 + 8);
             v7 = VCALL(v6, 2)(v6);
-            sub_144ed0120(local_130, *(uint32_u *)(v3->f0x8_64 + v5), v7);
+            sub_144ed0120(local_130, *(uint32_u *)(v3->f0x8_64 + v5), ((void *)(v7)));
             v8 = v4 + 1;
             if (v8 < v3->f0x10_16) {
                 v4 = v8;
@@ -42,7 +42,7 @@ uint64_t class_1463a3d40::vf2(void *a2)
             }
         } while (((v3 != NULL) | (v4 != 0)) != 0);
         v1 = (struct class_146600350 *)this->f0x28_64;
-        v2 = sub_14519fae0(v1, local_130);
+        v2 = sub_14519fae0(v1, ((struct s_1400704c0_1 *)(local_130)));
     }
     return v2;
 }

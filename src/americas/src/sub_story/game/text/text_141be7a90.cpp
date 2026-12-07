@@ -55,7 +55,7 @@ int32_t class_146519880::vf27(uint32_t a2, uint32_t a3)
             return 0;
         case 2:
             if (a3 == 2) {
-                sub_1408d0550(this);
+                sub_1408d0550(((struct class_1463ca1c0 *)(this)));
                 return 0;
             }
             if (a3 == 1) {
@@ -65,7 +65,7 @@ int32_t class_146519880::vf27(uint32_t a2, uint32_t a3)
             if (a3 != 0) {
                 return 0;
             }
-            sub_1408d0550(this);
+            sub_1408d0550(((struct class_1463ca1c0 *)(this)));
             return 0;
         case 3:
             if (a3 == 2) {
@@ -109,7 +109,7 @@ int32_t class_146519880::vf27(uint32_t a2, uint32_t a3)
             if (a3 != 0) {
                 return 0;
             }
-            sub_143467760(this);
+            sub_143467760(((struct class_1463fa7c0 *)(this)));
             return 0;
         case 6:
             if (a3 == 2) {
@@ -162,15 +162,15 @@ void sub_141be7c60(struct class_146519880 *a1)
     struct s_141be7c60_33 *v1;
     uint64_t v2;
 
-    sub_144ecf9d0(a1);
-    v1 = (struct s_141be7c60_33 *)sub_141be7cd0(*(uint64_u *)(a1->f0x118_64 + 64));
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(a1)));
+    v1 = (struct s_141be7c60_33 *)sub_141be7cd0(((struct s_1419118a0_1 *)(*(uint64_u *)(a1->f0x118_64 + 64))));
     if (v1 != NULL && (v1->f0x43_8 & 1) != 0) {
         v2 = sub_144fa1860(*(uint32_u *)(a1->f0x10_64 + 156)) + 3681;
         *(uint8_t *)v2 = *(uint8_t *)v2 | 8;
     }
     sub_1458ce940(a1);
-    if ((uint8_t)sub_140eccea0(a1, 0) != 0) {
-        sub_14546c910(a1, 8);
+    if ((uint8_t)sub_140eccea0(((struct class_1463ca1c0 *)(a1)), 0) != 0) {
+        sub_14546c910(((struct class_1463ca1c0 *)(a1)), 8);
     }
     sub_144ecf9b0(); return;
 }

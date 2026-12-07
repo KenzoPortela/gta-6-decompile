@@ -169,7 +169,7 @@ L_b8:
             v26 = sub_144f3aef0(a3->f0x9c_32);
             if (v26 != 0) {
                 v27 = sub_1450e52e0(v26 + 16, 45);
-                if ((uint32_t)sub_144dc06c0((uint32_t)v27, 45)   < 5000) {
+                if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v27, 45)   < 5000) {
                     return 34;
                 }
             }

@@ -61,9 +61,9 @@ void sub_141b1d850(struct class_1466b19f0 *a1, void *a2)
     void *v1;
     uint8_t local_28[16];
 
-    sub_144ecf9d0(a1);
-    if ((uint8_t)sub_140eccea0(a1, 0) != 0) {
-        sub_14546c910(a1, 2);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(a1)));
+    if ((uint8_t)sub_140eccea0(((struct class_1463ca1c0 *)(a1)), 0) != 0) {
+        sub_14546c910(((struct class_1463ca1c0 *)(a1)), 2);
     } else if ((a1->f0x260_8 & 1) == 0) {
         if ((uint8_t)sub_14180bd70(a1->f0x1f0_32) == 0) {
             v1 = (void *)a1->f0x20_64;

@@ -32,7 +32,7 @@ void sub_141a3c860(struct s_141a3c860_0 *a1, uint32_t a2, void *a3, float a4)
     v2 = (struct s_141a3c860_32 *)sub_144ecfea0(v1);
     v3 = v2->f0x10_32;
     local_88 = *(uint128_t *)v2;
-    sub_144edcc50(&local_88, v3, 1,   &v4);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_88, v3, 1,   &v4);
     v5 = a4 - as_f32((uint32_t)v4);
     v6 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v5), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
     v7 = fmodf(v6 + v5, 6.2831855f);

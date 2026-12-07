@@ -27,7 +27,7 @@ uint64_t sub_14198b800(void *a1, int32_t a2, void *a3, struct s_14198b800_3 *a4,
     v3 = (void *)a5;
     if (((uint8_t (*)(FD_ANYARGS))VCALL(a4, 0))(a4, 0x5b7e886d)   != 0) {
         *(uint64_u *)local_158 = 32;
-        sub_142b092c0(a4->f0x8_64, a4->f0x10_16, local_158,   &v4);
+        ((void (*)(FD_ANYARGS))sub_142b092c0)(a4->f0x8_64, a4->f0x10_16, local_158,   &v4);
         v5 = *(uint32_u *)&local_158[4];
         if (v5 == 0) {
             return (v4 & 0xffffffffffffff00) | 1;

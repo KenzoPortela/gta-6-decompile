@@ -18,7 +18,7 @@ struct class_146246d70 *class_146246d70::vf1()
         v1->f0x20_8 = v1->f0x20_8 & 0xf0;
         v1->f0x28_64 = this->f0x28_64;
         v1->f0x10_32 = 0xb9e43ec4;
-        v1->vt = (void *)&g_146246d70;
+        v1->vt = ((struct class_146246d70_vtbl *)((void *)&g_146246d70));
     }
     return v1;
 }

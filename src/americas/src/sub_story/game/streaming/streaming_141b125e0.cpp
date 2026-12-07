@@ -21,7 +21,7 @@ int32_t class_1465b2120::vf2(struct s_1400095e0_32 *a2)
         } else {
             v4 = (void *)a2->f0x8_64;
             v5 = 0;
-            while (*(uint64_u *)(v4 + (v5 << 3)) != v1) {
+            while (*(uint64_u *)(((char *)(v4)) + (v5 << 3)) != v1) {
                 v5 = v5 + 1;
                 if (v2 == v5) {
                     v3 = 0xffffffff;
@@ -45,15 +45,15 @@ int32_t class_1465b2120::vf2(struct s_1400095e0_32 *a2)
     }
     this->vt->vf1(this, v9, v6);
     this->sub_1459b48b0(a2);
-    v10 = (void *)this + 64;
+    v10 = ((char *)((void *)this)) + 64;
     if (v10 != a2) {
         this->f0x44_32 = 0;
         v11 = a2->f0x4_32;
         if (v11 != 0) {
             v12 = (void *)a2->f0x8_64;
             v13 = (uint64_t)v11 << 3;
-            sub_145f04370(v10, v11);
-            memcpy(this->f0x48_64, v12, v13);
+            sub_145f04370(((struct s_1400262f0_0 *)(v10)), v11);
+            memcpy(((void *)(this->f0x48_64)), v12, v13);
             this->f0x44_32 = v11;
         }
     }

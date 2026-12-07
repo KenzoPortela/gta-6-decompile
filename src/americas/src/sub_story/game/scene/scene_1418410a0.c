@@ -100,7 +100,7 @@ int32_t sub_141841110(struct s_141841110_0 *a1, struct s_141841110_1 *a2, struct
                         }
                     }
                 }
-                sub_1402675a0(&g_146cb4798, 1, __noarg, 1297, 0x566fd982, 8, a2);
+                ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4798, 1, __noarg, 1297, 0x566fd982, 8, a2);
                 v9 = 0;
                 sub_1411d04e0(a1->f0x1f98_64, a2, a3, a4);
                 return v9;

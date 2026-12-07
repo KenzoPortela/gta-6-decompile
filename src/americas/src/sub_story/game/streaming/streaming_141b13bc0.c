@@ -13,7 +13,7 @@ int8_t sub_141b13bc0(struct s_14112c880_0 *a1, uint32_t a2)
     uint8_t local_98[8];
 
     *(uint64_u *)local_98 = 32;
-    sub_14112c880(a1, local_98,   &v1);
+    ((void (*)(FD_ANYARGS))sub_14112c880)(a1, local_98,   &v1);
     v2 = *(uint32_u *)&local_98[4];
     if (v2 == 0) {
         v1 = 0;

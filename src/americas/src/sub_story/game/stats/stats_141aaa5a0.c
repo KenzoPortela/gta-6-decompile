@@ -113,7 +113,7 @@ void sub_141aaa5a0(struct s_141aaa5a0_0 *a1, uint8_t a2)
     if ((uint64_t)v7 == (uint64_t)v5 + (uint64_t)v4 * 2376 || v7->f0x0_32 != v3) {
         return;
     }
-    if ((uint8_t)sub_141aaa730(v3, 72)   != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_141aaa730)(v3, 72)   != 0) {
         sub_141aaa6d0(v3);
     }
     sub_141aaa7a0(&local_30, v3, 0);

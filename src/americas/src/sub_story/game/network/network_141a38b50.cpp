@@ -19,8 +19,8 @@ struct class_146216120 *class_146216120::vf1()
             VCALL(v1, 0)(v1, 1);
         }
     } else {
-        ((struct class_146216120 *)(v2))->ctor(this->f0xa8_32, v1, (__clobbered_r9 & 0xffffffffffffff00) | this->f0xf8_8, this->f0xac_32, (void *)this + 184, this->f0xf9_8, this->f0xfa_8, this->f0xfb_8);
-        sub_140871aa0(this, v2);
+        ((struct class_146216120 *)(v2))->ctor(this->f0xa8_32, v1, (__clobbered_r9 & 0xffffffffffffff00) | this->f0xf8_8, this->f0xac_32, ((uint64_t)(((char *)((void *)this)) + 184)), this->f0xf9_8, this->f0xfa_8, this->f0xfb_8);
+        sub_140871aa0(((struct class_146215cb0 *)(this)), ((struct class_1462239f0 *)(v2)));
         sub_141a38c00(this, v2);
     }
     return v2;

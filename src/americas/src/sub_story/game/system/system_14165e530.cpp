@@ -20,17 +20,17 @@ struct class_1467149b0 *sub_14165e530(struct class_1467149b0 *a1, uint32_t a2)
     uint8_t v5;
     bool v9;
 
-    a1->vt = (void *)&g_1467149b0;
+    a1->vt = ((struct class_1467149b0_vtbl *)((void *)&g_1467149b0));
     v1 = (struct s_1450cb0e0_0 *)a1->f0x100_64;
     if (v1 != NULL) {
-        sub_1450cb0e0(v1, (void *)a1 + 256);
+        sub_1450cb0e0(v1, ((char *)((void *)a1)) + 256);
     }
     a1->f0x100_64 = 0;
     ((struct class_146209880 *)((struct class_146209880 *)a1))->dtor();
     if (a2 == 0) {
         return a1;
     }
-    v2 = *(ptr_u *)&g_14ab5d008;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab5d008));
     v3 = ((uint64_t)a1 - v2->f0x0_64) / v2->f0x8_32;
     v4 = v2->f0x28_64 + (v3 >> 3);
     v5 = atomic_and8(v4, (uint8_t)~(uint8_t)((uint32_t)1 << ((uint8_t)v3 & 7)));

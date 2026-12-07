@@ -21,7 +21,7 @@ int32_t class_1466dac00::vf78(uint32_t a2)
     v3 = 0;
     do {
         if (v3 >= this->f0x68_32) goto continue_b7;
-        v4 = *(ptr_u *)((void *)this + (v3 << 3) + 32);
+        v4 = *(ptr_u *)(((char *)((void *)this)) + (v3 << 3) + 32);
         if (v4 != NULL) {
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 78))(v4, a2)   != 0) {
                 return v1;

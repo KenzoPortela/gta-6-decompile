@@ -23,22 +23,22 @@ uint64_t class_1466d3ea0::vf31()
 
     v1 = (struct s_1416d5380_32 *)this->f0x10_64;
     if (v1 == NULL) {
-        return sub_140c30d70(this);
+        return sub_140c30d70(((struct class_146417b70 *)(this)));
     }
     v2 = v1->f0x9c_32;
-    v3 = sub_1450f21c0(v2);
+    v3 = ((uint64_t)(sub_1450f21c0(v2)));
     if (v3 == 0) {
         v4 = v2;
     } else {
-        sub_1416d5420(v3, 0, 1, 0);
-        v5 = (struct s_1416d5490_0 *)sub_144f59270(v3);
+        sub_1416d5420(((void *)(v3)), 0, 1, 0);
+        v5 = (struct s_1416d5490_0 *)sub_144f59270(((void *)(v3)));
         sub_14154c5a0(&local_24);
         sub_1416d5490(v5, local_24);
         v4 = v1->f0x9c_32;
     }
     v6 = sub_144e6ea40(v4);
     if (v6 != 0) {
-        sub_1400b25e0(sub_144e6e9f0(v6), 0xf5b64096);
+        sub_1400b25e0(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v6))))), 0xf5b64096);
     }
-    return sub_140c30d70(this);
+    return sub_140c30d70(((struct class_146417b70 *)(this)));
 }

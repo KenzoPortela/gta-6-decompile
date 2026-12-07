@@ -312,8 +312,8 @@ void sub_1416a0350(struct s_1416a0350_0 *a1, struct s_1416a0350_1 *a2, struct s_
                             *(uint8_t *)local_1c8 = v17;
                             if ((v38 | (v35 & 0x10000)) != 0) {
                                 v39 = *(uint32_u *)(a1->f0xa8_64 + 156);
-                                if ((uint8_t)sub_144e52850(v39, 10)   != 0) {
-                                    v40 = (struct s_145454950_0 *)sub_144f20050(v39, 10);
+                                if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144e52850)(v39, 10)   != 0) {
+                                    v40 = (struct s_145454950_0 *)((void * (*)(FD_ANYARGS))sub_144f20050)(v39, 10);
                                     if (v40 != NULL) {
                                         sub_145454950(v40, local_118);
                                         v41 = *(ptr_u *)&local_118[16];

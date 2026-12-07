@@ -229,7 +229,7 @@ int32_t sub_14195b080(struct s_14195b080_0 *a1)
     if (v44 == 0) {
         v45 = NULL;
     } else {
-        sub_14195b660(local_48, v44 + 608, 0);
+        ((void (*)(FD_ANYARGS))sub_14195b660)(local_48, v44 + 608, 0);
         v45 = (struct s_14195b880_0 *)sub_1451dc190(*(uint64_u *)local_48);
         sub_14068ade0(local_48);
         if (v45 != NULL) {
@@ -450,7 +450,7 @@ int32_t sub_14195b880(struct s_14195b880_0 *a1, uint64_t a2, void *a3)
         *(uint128_u *)(v15 + 360) = 0;
         *(uint32_u *)(v15 + 376) = 0;
         if (v2 != NULL) {
-            sub_144d9c130(v2, 0);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 0);
         }
         a1->f0x42_16 = v1 + 16;
         a1->f0x38_64 = (uint64_t)v9;

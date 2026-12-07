@@ -19,7 +19,7 @@ struct class_1465e7f20 *class_1465e7f20::vf1()
         ((struct class_1465e7f20 *)(v1))->ctor();
     }
     v1->f0x8_64 = this->f0x8_64;
-    *(uint128_t *)((void *)v1 + 16) = *(uint128_t *)((void *)this + 16);
+    *(uint128_t *)(((char *)((void *)v1)) + 16) = *(uint128_t *)(((char *)((void *)this)) + 16);
     v1->f0x20_8 = this->f0x20_8;
     v2 = (struct s_1419f47c0_32 *)this->f0x28_64;
     if (v2 != NULL) {

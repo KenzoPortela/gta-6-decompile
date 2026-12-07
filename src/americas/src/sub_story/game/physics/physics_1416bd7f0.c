@@ -115,7 +115,7 @@ void sub_1416bd8a0(struct s_1416bd8a0_0 *a1)
                         *(uint8_t *)&local_134[56] = 1;
                         *(uint64_u *)&local_134[60] = 0;
                         *(uint64_u *)&local_134[68] = 0x3f80000000000000;
-                        sub_1403bee70(a1, local_134, (uint8_t)v16);
+                        ((uint64_t (*)(FD_ANYARGS))sub_1403bee70)(a1, local_134, (uint8_t)v16);
                     }
                 } else {
                     v17 = *(uint128_t *)local_228;

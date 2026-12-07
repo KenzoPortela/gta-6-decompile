@@ -180,7 +180,7 @@ void sub_141aed320(void *a1, uint32_t a2)
     uint8_t local_38[40];
 
     sub_145373ee0(local_38, "%u", a2);
-    sub_144f66800(9, local_38,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(9, local_38,   &v1);
     *(uint64_u *)a1 = v1;
     return;
 }

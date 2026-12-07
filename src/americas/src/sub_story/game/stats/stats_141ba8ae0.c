@@ -148,7 +148,7 @@ void sub_141ba8d70(void *a1, uint32_t a2, int32_t a3)
         if (*(uint32_u *)v2 == a2) {
             return;
         }
-        sub_144d9c130(v2, 168);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 168);
     }
     v3 = (struct s_141ba8d70_32 *)sub_144f97130(0x6da8);
     if (v3 != NULL) {

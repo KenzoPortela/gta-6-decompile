@@ -12,7 +12,7 @@ void sub_141b1b690(struct s_1425eed50_0 *a1, uint32_t a2, uint64_t a3, uint8_t a
     struct s_141b1b690_33 *v1;
     uint64_t v2;
 
-    if ((uint8_t)sub_1425eed50(a1, a2, a3, 2, a4, a5 | 2)   != 0) {
+    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1425eed50)(a1, a2, a3, 2, a4, a5 | 2)   != 0) {
         return;
     }
     if (*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5184) != 1) {

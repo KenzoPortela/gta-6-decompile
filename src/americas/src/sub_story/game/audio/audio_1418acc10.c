@@ -170,7 +170,7 @@ void sub_1418acec0(void *a1, void *a2, void *a3)
     *(uint32_u *)&local_98[100] = 0x40a00000;
     *(uint32_u *)&local_98[52] = v1;
     sub_1403fc0d0(local_98, 0);
-    if ((uint8_t)sub_14014cec0(local_98, 0)   == 0) {
+    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_14014cec0)(local_98, 0)   == 0) {
         v2 = 0xffffffff;
     } else {
         *(uint32_u *)a3 = *(uint32_u *)&local_98[96];

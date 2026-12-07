@@ -29,12 +29,12 @@ int32_t class_1466e57b0::vf3()
         v4 = (void *)this->f0x48_64;
         v5 = (uint64_t)v3 << 3;
         for (;;) {
-            v6 = *(ptr_u *)v4;
+            v6 = ((struct s_1400016d0_33 *)(*(ptr_u *)v4));
             if (v6 != NULL) {
                 sub_1450cb0e0(v6, v4);
             }
             *(uint64_u *)v4 = 0;
-            v4 = v4 + 8;
+            v4 = ((char *)(v4)) + 8;
             v7 = v5 - 8;
             if (v5 == 8) break;
             v5 = v7;

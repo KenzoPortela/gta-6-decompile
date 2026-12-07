@@ -24,7 +24,7 @@ void sub_14167c1b0(struct class_146663950 *a1)
         if ((uint8_t)sub_14167c2e0(*(uint32_u *)(a1->f0x10_64 + 156)) != 0) {
             return;
         }
-        sub_14167c320(a1,   &v2);
+        ((void (*)(FD_ANYARGS))sub_14167c320)(a1,   &v2);
         if (a1->f0xd0_32 <= 0x1ffffff) {
             sub_140ecd880(a1, 1); return;
         }

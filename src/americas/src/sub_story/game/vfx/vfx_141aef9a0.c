@@ -33,7 +33,7 @@ uint64_t sub_141aef9a0(uint64_t a1)
             if (sub_142367fd0(a1) != 0) {
                 return sub_140465670(&g_14751ad38);
             }
-            v4 = (struct s_141aef9a0_32 *)sub_144d9c160(3920, 8);
+            v4 = (struct s_141aef9a0_32 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(3920, 8);
             if (v4 != NULL) {
                 v4->f0x0_32 = 0x1ffff;
                 v5 = *(ptr_u *)&g_14abb6918;

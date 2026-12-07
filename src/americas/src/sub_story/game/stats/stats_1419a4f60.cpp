@@ -29,8 +29,8 @@ int8_t class_1463249b0::vf15(void *a2, void *a3, void *a4)
     uint128_t local_a8;
     uint128_t local_98;
 
-    v1 = *(uint128_t *)((void *)this + 16);
-    v2 = *(uint128_t *)((void *)this + 32);
+    v1 = *(uint128_t *)(((char *)((void *)this)) + 16);
+    v2 = *(uint128_t *)(((char *)((void *)this)) + 32);
     v3 = v_fsub32x4(v2, v1);
     v4 = v_fmul32x4(v_fadd32x4(v2, v1), u128(0x3f0000003f000000, 0x3f0000003f000000));
     v5 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
@@ -87,7 +87,7 @@ int8_t class_1463249b0::vf15(void *a2, void *a3, void *a4)
     local_98 = v47;
     local_128 = v32;
     local_118 = v28;
-    v48 = sub_1419a5410(&local_a8, &local_98, &local_118, &local_128, local_138, local_148, &local_158, local_168);
+    v48 = sub_1419a5410(((struct s_140014c20_0 *)(&local_a8)), ((struct s_140014c20_0 *)(&local_98)), &local_118, &local_128, ((uint64_t)(local_138)), ((uint64_t)(local_148)), ((uint64_t)(&local_158)), ((uint64_t)(local_168)));
     if ((uint32_t)v48 == 0) {
         v49 = 1.0f;
         v50 = 0;
@@ -119,7 +119,7 @@ int8_t class_1463249b0::vf15(void *a2, void *a3, void *a4)
     local_c8 = v47;
     v55 = v_shuffle32x4(v54, v54, -1, -1, 4, -1);
     local_d8 = v_fsub32x4(v39, v55);
-    if ((uint8_t)sub_1419a5390(&local_d8, &local_c8, &local_b8, &local_178) != 0) {
+    if ((uint8_t)sub_1419a5390(((struct s_140014c20_0 *)(&local_d8)), &local_c8, &local_b8, &local_178) != 0) {
         if (a4 == NULL) {
             v50 = (v50 & 0xffffffffffffff00) | 1;
             return (uint8_t)(uint64_t)(uint32_t)v50 & 1;
@@ -130,7 +130,7 @@ int8_t class_1463249b0::vf15(void *a2, void *a3, void *a4)
     local_e8 = v32;
     local_f8 = v47;
     local_108 = v_fadd32x4(v55, v39);
-    if ((uint8_t)sub_1419a5390(&local_108, &local_f8, &local_e8, &local_178) != 0) {
+    if ((uint8_t)sub_1419a5390(((struct s_140014c20_0 *)(&local_108)), &local_f8, &local_e8, &local_178) != 0) {
         if (a4 == NULL) {
             v50 = (v50 & 0xffffffffffffff00) | 1;
             return (uint8_t)(uint64_t)(uint32_t)v50 & 1;

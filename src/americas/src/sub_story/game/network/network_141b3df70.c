@@ -20,7 +20,7 @@ void sub_141b3df70(uint32_t a1)
         v2 = (struct s_141b3df70_33 *)v1->f0x10c8_64;
         if (v2 != NULL) {
             if (sub_144de7c70(v2->f0x14f0_32) == 0) {
-                sub_141b3dfc0(); return;
+                ((void (*)(FD_ANYARGS))sub_141b3dfc0)(); return;
             }
         }
     }

@@ -50,13 +50,13 @@ void sub_1417f3450(struct class_1463e2ad0 *a1, uint128_t a2)
     if (v8 == 0) {
         v9 = 0;
     } else {
-        sub_1417f3990(v1->f0x1e_16, local_98, 0);
+        ((void (*)(FD_ANYARGS))sub_1417f3990)(v1->f0x1e_16, local_98, 0);
         v10 = v1->f0x1c_16;
         __unknown("unlifted vcvtph2ps",   *(uint16_u *)local_98,   &v11);
-        sub_1417f3990(v10, local_94, 0);
+        ((void (*)(FD_ANYARGS))sub_1417f3990)(v10, local_94, 0);
         v12 = v1->f0x1a_16;
         __unknown("unlifted vcvtph2ps",   *(uint16_u *)local_94,   &v13);
-        sub_1417f3990(v12, &local_90, 0);
+        ((void (*)(FD_ANYARGS))sub_1417f3990)(v12, &local_90, 0);
         __unknown("unlifted vcvtph2ps",   local_90,   &v14);
         v15 = f32_to_i64_trunc(as_f32((uint32_t)v14) * 255.0f);
         v9 = ((uint32_t)(uint8_t)f32_to_i64_trunc(as_f32((uint32_t)v11) * 255.0f) << 16) | (uint16_t)((uint32_t)f32_to_i64_trunc(as_f32((uint32_t)v13) * 255.0f) << 8) | v15;

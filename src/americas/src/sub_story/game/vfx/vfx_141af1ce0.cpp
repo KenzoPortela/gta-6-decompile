@@ -62,8 +62,8 @@ int8_t sub_141af1d60(struct s_141af1d60_0 *a1, uint32_t a2, uint8_t a3)
     if (a3 == 0) {
         v3 = 0;
         for (;;) {
-            v4 = (void *)a1 + v3;
-            if ((*(uint8_t *)(v4 + 242) & 4) != 0 && *(uint32_u *)(v4 + 208) == a2) break;
+            v4 = ((char *)((void *)a1)) + v3;
+            if ((*(uint8_t *)(((char *)(v4)) + 242) & 4) != 0 && *(uint32_u *)(((char *)(v4)) + 208) == a2) break;
             v3 = v3 + 384;
             if (v2 == v3) {
                 return 0 & 1;
@@ -74,9 +74,9 @@ int8_t sub_141af1d60(struct s_141af1d60_0 *a1, uint32_t a2, uint8_t a3)
     v5 = 0;
     v6 = 0;
     do {
-        v7 = (void *)a1 + v5;
-        if ((*(uint8_t *)(v7 + 242) & 4) != 0) {
-            if (*(uint32_u *)(v7 + 208) != a2) {
+        v7 = ((char *)((void *)a1)) + v5;
+        if ((*(uint8_t *)(((char *)(v7)) + 242) & 4) != 0) {
+            if (*(uint32_u *)(((char *)(v7)) + 208) != a2) {
                 return 0 & 1;
             }
             v6 = 1;

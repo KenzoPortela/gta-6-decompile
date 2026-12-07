@@ -68,7 +68,7 @@ int8_t sub_141643640(struct class_1463fa7c0 *a1)
     if (v2->f0x30_8 == 3) {
         v3 = (struct s_141643640_34 *)sub_144fa1860(v2->f0x9c_32);
         if (v3 != NULL) {
-            sub_141944970(v3->f0x28_32, v3->f0x30_32,   &v4);
+            ((__regs_t (*)(FD_ANYARGS))sub_141944970)(v3->f0x28_32, v3->f0x30_32,   &v4);
             v5 = 1;
             if (as_f32((uint32_t)v4) > 0.95f) {
                 return v5;

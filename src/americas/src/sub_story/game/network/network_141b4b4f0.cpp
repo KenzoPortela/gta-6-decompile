@@ -27,7 +27,7 @@ uint64_t sub_141b4b510(struct class_14631fbe0 *a1)
     if (v1 != NULL) {
         v1 = (struct s_141b4b510_32 *)sub_144fb9860(v1->f0xb4_16);
         if ((uint32_t)(uint64_t)v1 == 0) {
-            return sub_1400491c0(a1->f0x10_64, a1->f0x24_32, 0);
+            return sub_1400491c0(((struct s_1400491c0_0 *)(a1->f0x10_64)), a1->f0x24_32, 0);
         }
     }
     return (uint64_t)v1;

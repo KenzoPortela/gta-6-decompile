@@ -31,7 +31,7 @@ void sub_1416d4ed0(struct s_1416d4ed0_0 *a1)
     v3 = (struct s_14068ac60_0 *)a1->f0x8_64;
     if (v3 != NULL) {
         sub_14068ac60(v3);
-        sub_144d9c130(v3, 160);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 160);
         a1->f0x8_64 = 0;
     }
     v4 = (struct s_1416d4ed0_32 *)a1->f0x0_64;
@@ -104,7 +104,7 @@ void sub_1416d4ed0(struct s_1416d4ed0_0 *a1)
         if (v14 != 0) {
             sub_144d9c130(v14);
         }
-        sub_144d9c130(v4, 168);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 168);
         a1->f0x0_64 = 0;
     }
     v15 = a1->f0xb8_64;

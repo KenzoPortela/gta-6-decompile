@@ -39,16 +39,16 @@ void class_146702620::vf40(struct s_141be4850_1 *a2, uint32_t a3)
     if (a3 != 0) {
         return;
     }
-    v1 = (void *)this + 80;
-    sub_145227d00(v1, &local_60);
+    v1 = ((char *)((void *)this)) + 80;
+    sub_145227d00(((struct s_1403805c0_0 *)(v1)), &local_60);
     if (local_60 == 0) {
         return;
     }
     if ((a2->f0x497_8 & 0x40) == 0) {
-        sub_145227d00(v1, &local_60);
+        sub_145227d00(((struct s_1403805c0_0 *)(v1)), &local_60);
         v2 = (void *)local_60;
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 17))(v2)   != 0) {
-            v3 = (struct s_141be4850_32 *)sub_145228e00(v1);
+            v3 = (struct s_141be4850_32 *)sub_145228e00(((struct s_1403805c0_0 *)(v1)));
             if (v3 == NULL) {
                 return;
             }
@@ -64,7 +64,7 @@ void class_146702620::vf40(struct s_141be4850_1 *a2, uint32_t a3)
             this->sub_1415a54b0();
             this->sub_1458ca1e0(v3, v5);
             if (v3->f0x30_8 == 2) {
-                sub_145227d00(v1, &local_60);
+                sub_145227d00(((struct s_1403805c0_0 *)(v1)), &local_60);
                 v6 = (struct s_141be4850_34 *)local_60;
                 v7 = (struct s_145359720_0 *)v6->f0x8_64;
                 v8 = (struct s_145359720_1 *)v6->f0x48_64;
@@ -73,10 +73,10 @@ void class_146702620::vf40(struct s_141be4850_1 *a2, uint32_t a3)
                     if ((uint8_t)sub_145359720(v7, v8, 13) == 0) goto L_b8;
                 }
                 v10 = v9 ^ 1;
-                v11 = sub_145359720(v7, v8, 15);
+                v11 = ((uint64_t)(sub_145359720(v7, v8, 15)));
                 local_48 = u128(0x3f80000000000000, 0x0);
                 local_58 = 0;
-                sub_1403837e0(v6->f0x110_32, v6->f0x430_32, &local_58, &local_48, 0, 0, v10, (uint8_t)v11);
+                sub_1403837e0(v6->f0x110_32, v6->f0x430_32, ((struct s_1400044d0_16 *)(&local_58)), &local_48, 0, 0, v10, (uint8_t)v11);
             }
         L_b8:
             v12 = v3->f0x9c_32;
@@ -95,11 +95,11 @@ void class_146702620::vf40(struct s_141be4850_1 *a2, uint32_t a3)
             return;
         }
     }
-    sub_145227d00(v1, &local_60);
+    sub_145227d00(((struct s_1403805c0_0 *)(v1)), &local_60);
     v16 = (void *)local_60;
     if (((uint32_t (*)(FD_ANYARGS))VCALL(v16, 6))(v16)   == 28) {
-        sub_145227d00(v1, &local_60);
-        sub_144895e00(local_60, __noarg, __noarg, __noarg);
+        sub_145227d00(((struct s_1403805c0_0 *)(v1)), &local_60);
+        sub_144895e00(((struct class_1466899e0 *)(local_60)), ((void *)(__noarg)), __noarg, __noarg);
         sub_1415a5c10(this); return;
     }
     return;

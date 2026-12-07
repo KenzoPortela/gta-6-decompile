@@ -104,7 +104,7 @@ void sub_141acaed0(struct s_141acaed0_0 *a1, struct s_14305a220_1 *a2, void *a3,
                 v12 = (struct s_141acaed0_37 *)sub_144de6230(a1->f0x9c_32);
                 if (v12 != NULL) {
                     if (((uint32_t)28 >> (v12->f0x30_32 & 0x1f)) & 1) {
-                        v13 = (struct s_144e40a00_0 *)sub_1450bb780(v12->f0x9c_32, 28);
+                        v13 = (struct s_144e40a00_0 *)((uint64_t (*)(FD_ANYARGS))sub_1450bb780)(v12->f0x9c_32, 28);
                         if (v13 != NULL) {
                             sub_144e40a00(v13, &local_b8);
                             *(uint128_t *)a2 = v_fadd32x4(*(uint128_t *)a2, local_b8);

@@ -16,7 +16,7 @@ void sub_1416b0c40(struct s_1416b0c40_0 *a1)
         return;
     }
     sub_1416b0c70(a1);
-    sub_144d9c130(a1, 80); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 80); return;
 }
 
 void sub_1416b0c70(struct s_1416b0c70_0 *a1)

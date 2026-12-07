@@ -55,7 +55,7 @@ void sub_1416d4c50(struct s_1416d4c50_0 *a1)
                 v14 = atomic_and32(v13, rol32(0xfffffffe, v9));
                 v15 = *(ptr_u *)(*(uint64_u *)&g_14a9f3ef0 + v5);
                 if (v15 != NULL) {
-                    sub_1416d4ed0(v15,   &v16);
+                    ((void (*)(FD_ANYARGS))sub_1416d4ed0)(v15,   &v16);
                     v17 = *(ptr_u *)&g_149e72050;
                     v18 = ((uint64_t)v15 - v17->f0x0_64) / v17->f0x8_32;
                     v19 = ((*(uint32_u *)(v17->f0x28_64 + ((uint64_t)v18 << 2)) & 0x7f000000) | v18) + (uint32_t)v16;

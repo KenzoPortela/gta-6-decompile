@@ -38,7 +38,7 @@ int8_t sub_141713320(uint32_t a1, struct s_141713320_1 *a2, uint32_t a3, uint64_
         v1 = ((uint64_t)a1 << 5) + (uint64_t)a2;
         v2 = sub_140bc0170(a3);
         for (;;) {
-            v3 = sub_140bc0170(a2->f0x0_32) ^ v2;
+            v3 = ((uint64_t)(sub_140bc0170(a2->f0x0_32))) ^ v2;
             v4 = ((a2->f0x8_64 ^ a4) | v3) == 0;
             a2 = (void *)a2 + 32;
             if ((((uint64_t)a2 == v1) | v4) == 1) {

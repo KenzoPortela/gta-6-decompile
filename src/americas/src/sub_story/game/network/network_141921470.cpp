@@ -8,7 +8,7 @@ uint64_t class_1463b0070::vf13()
 {
     uint64_t v1;
 
-    v1 = sub_141778ed0(this->f0x158_64, this->f0x3a4_32);
+    v1 = ((uint64_t)(sub_141778ed0(this->f0x158_64, this->f0x3a4_32)));
     if (v1 == 0) {
         return (v1 & 0xffffffffffffff00) | 1;
     }

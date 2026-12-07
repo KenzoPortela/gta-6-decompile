@@ -12,12 +12,12 @@ int32_t class_146209270::vf0()
 
 int32_t class_146209260::vf0()
 {
-    *(uint128_t *)((void *)this + 16) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 16) = 0;
     this->f0x24_32 = 0xffffffff;
     this->f0x28_64 = 0;
-    *(uint64_u *)((void *)this + 48) = 0;
-    *(uint64_u *)((void *)this + 56) = 0x3f80000000000000;
-    *(uint128_t *)((void *)this + 64) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 48) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 56) = 0x3f80000000000000;
+    *(uint128_t *)(((char *)((void *)this)) + 64) = 0;
     this->f0x54_32 = 0;
     this->f0x64_32 = 0;
     this->f0x74_32 = 0;

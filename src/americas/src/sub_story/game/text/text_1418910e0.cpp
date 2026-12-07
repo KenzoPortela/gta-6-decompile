@@ -34,7 +34,7 @@ uint64_t class_1465379f0::vf31()
             v2 = (struct class_146372020 *)v3;
         } else {
             v4 = (struct s_1418910e0_33 *)sub_144fb8950(v3);
-            v5 = sub_14122b490(v4->f0x8_64, v4->f0x10_16, 2);
+            v5 = ((uint64_t)(sub_14122b490(((void *)(v4->f0x8_64)), v4->f0x10_16, 2)));
             ((struct class_146372020 *)(v2))->vf1(v5);
             v2 = (struct class_146372020 *)v5;
         }

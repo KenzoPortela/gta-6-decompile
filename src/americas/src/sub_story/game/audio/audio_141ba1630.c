@@ -265,7 +265,7 @@ void sub_141ba1860(struct class_1466652d0 *a1)
             *(v256_u *)local_1a8 = *(v256_u *)(v13 + 8);
             v14 = (struct s_141ba1860_43 *)sub_140a479b0(local_1a8, 0);
             if (v14->f0x0_64 != 0 && v14->f0x8_64 != 0) {
-                v15 = (struct s_141ba1860_44 *)sub_1450ab0d0(v2->f0x9c_32, 0);
+                v15 = (struct s_141ba1860_44 *)((void * (*)(FD_ANYARGS))sub_1450ab0d0)(v2->f0x9c_32, 0);
                 if (v15 != NULL) {
                     v16 = (struct s_141ba1860_45 *)v15->f0x10_64;
                     v17 = (struct s_141ba1860_39 *)sub_140c59a70(v16->f0x60_32, v16->f0x68_64, v14);

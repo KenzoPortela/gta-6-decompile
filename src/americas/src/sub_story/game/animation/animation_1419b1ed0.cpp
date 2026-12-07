@@ -21,5 +21,5 @@ struct s_14011c5a0_0 *class_14632dcd0::vf2(uint64_t a2, uint32_t a3, uint8_t a4)
             sub_142858050(v2, 0);
         }
     }
-    return sub_141110fc0(v1, a4 ^ 1);
+    return ((struct s_14011c5a0_0 *)(sub_141110fc0(v1, a4 ^ 1)));
 }

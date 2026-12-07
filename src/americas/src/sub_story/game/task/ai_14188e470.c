@@ -104,7 +104,7 @@ L_b3:
                     sub_143623560(local_148, v16);
                     v22 = *(uint32_u *)&local_148[16];
                     local_108 = *(uint128_t *)local_148;
-                    sub_144edcc50(&local_108, v22, 1,   &v23);
+                    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_108, v22, 1,   &v23);
                     v20 = as_f32((uint32_t)v23);
                 }
                 v24 = as_f32((uint32_t)v13) - v20;
@@ -143,7 +143,7 @@ L_b3:
                 v46 = (struct s_14188e470_37 *)sub_144edcb10(sub_144d9f7c0(v2->f0x9c_32));
                 v47 = v46->f0x10_32;
                 local_128 = *(uint128_t *)v46;
-                sub_144edcc50(&local_128, v47, 1,   &v43);
+                ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_128, v47, 1,   &v43);
             }
         }
         if ((int32_t)((uint32_t)v43 & 0x7fffffff) < 2139095040) {

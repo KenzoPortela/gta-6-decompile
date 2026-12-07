@@ -24,7 +24,7 @@ int32_t class_14668a310::vf2(void *a2, uint32_t a3)
                     this->f0x20_32 = v2;
                     if ((uint32_t)v2 == -1 || (uint32_t)v2 == 34) break;
                     if ((int32_t)v4 < v3) {
-                        *(uint8_t *)(a2 + (int32_t)v4) = v2;
+                        *(uint8_t *)(((char *)(a2)) + (int32_t)v4) = v2;
                         v4 = v4 + 1;
                     }
                     v2 = this->sub_141af3b40();
@@ -68,7 +68,7 @@ int32_t class_14668a310::vf2(void *a2, uint32_t a3)
         break_b10:
             if ((uint32_t)v1 == -1) goto continue_b13;
             if ((int32_t)v4 < v6) {
-                *(uint8_t *)(a2 + (int32_t)v4) = v1;
+                *(uint8_t *)(((char *)(a2)) + (int32_t)v4) = v1;
                 v4 = v4 + 1;
             }
         continue_b13:
@@ -89,7 +89,7 @@ break_b31:
         }
     }
     if (a2 != NULL) {
-        *(uint8_t *)(a2 + (int32_t)v4) = 0;
+        *(uint8_t *)(((char *)(a2)) + (int32_t)v4) = 0;
     }
     return v4;
 }

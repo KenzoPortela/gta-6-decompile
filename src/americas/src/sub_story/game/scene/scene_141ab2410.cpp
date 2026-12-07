@@ -15,7 +15,7 @@ int32_t class_14629bf60::vf55(struct s_140001440_32 *a2)
     struct s_141ab2410_32 *v1;
     uint64_t v2;
 
-    v1 = (struct s_141ab2410_32 *)sub_145245780(this);
+    v1 = (struct s_141ab2410_32 *)sub_145245780(((struct class_14626b050 *)(this)));
     if (v1 == NULL) {
         v2 = 4;
     } else if ((uint8_t)sub_144e238f0(v1->f0x9c_32) == 0) {

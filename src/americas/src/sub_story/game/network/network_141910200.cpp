@@ -16,6 +16,6 @@ struct s_141910210_0 *sub_141910210(struct s_141910210_0 *a1)
     a1->f0x0_32 = 0;
     ((struct class_146323190 *)((struct class_146323190 *)((uint64_t)a1 + 16)))->ctor();
     a1->f0x60_64 = 0;
-    *(uint128_t *)((void *)a1 + 80) = 0;
+    *(uint128_t *)(((char *)((void *)a1)) + 80) = 0;
     return a1;
 }

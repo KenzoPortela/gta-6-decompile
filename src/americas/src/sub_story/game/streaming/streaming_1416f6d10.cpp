@@ -63,7 +63,7 @@ int32_t class_1461b2d20::vf17(struct s_14131c370_1 *a2)
                     }
                     v4 = sub_144e236f0(this->f0x22_8);
                     if ((uint8_t)v4 == 0) {
-                        sub_142354a70(this,   &v4);
+                        ((void (*)(FD_ANYARGS))sub_142354a70)(this,   &v4);
                         a2->f0x14_8 = v3;
                         return (v4 & 0xffffffffffffff00) | 1;
                     }

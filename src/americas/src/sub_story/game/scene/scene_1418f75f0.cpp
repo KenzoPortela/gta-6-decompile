@@ -13,7 +13,7 @@ uint64_t class_146514960::vf28(struct s_1400535c0_34 *a2)
 
     v1 = this->f0x4c_32;
     v2 = this->f0x48_32;
-    v3 = sub_1418f7640(a2, this->f0x44_32, v2, v1);
+    v3 = sub_1418f7640(((struct s_1414a7eb0_1 *)(a2)), this->f0x44_32, v2, v1);
     if ((uint8_t)v3 != 0) {
         *(uint32_u *)&local_20[8] = this->f0x288_32;
         *(uint64_u *)local_20 = this->f0x280_64;

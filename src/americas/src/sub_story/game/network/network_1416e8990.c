@@ -24,7 +24,7 @@ uint64_t sub_1416e89d0(struct s_1416e89d0_0 *a1)
     a1->f0x4_64 = 0xffffffffffffffff;
     *(v256_u *)((void *)a1 + 12) = v1;
     sub_1416e8a10(a1);
-    return sub_1451a3220((void *)a1 + 48);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1451a3220)((void *)a1 + 48);
 }
 
 void sub_1416e8a10(struct s_1416e8a10_0 *a1)

@@ -7,9 +7,9 @@
 
 uint64_t class_14635e190::vf19()
 {
-    sub_141670260(*(uint64_u *)&g_14ab73228 + 352);
+    sub_141670260(((struct s_1404184a0_51 *)(*(uint64_u *)&g_14ab73228 + 352)));
     *(uint32_u *)&g_147c30e60 = this->f0x8_32;
-    return sub_141670250();
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_141670250)()));
 }
 
 void sub_141670250(void)

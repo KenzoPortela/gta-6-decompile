@@ -6,8 +6,8 @@
 
 int8_t class_14655cad0::vf2(struct s_1403d5e50_1 *a2, uint8_t a3)
 {
-    sub_1403d5e50(this, a2, a3);
-    return sub_141af3820((void *)this + 192, a2);
+    sub_1403d5e50(((struct s_1402af170_0 *)(this)), a2, a3);
+    return sub_141af3820(((struct s_141af3820_0 *)(((char *)((void *)this)) + 192)), ((struct s_141af3820_1 *)(a2)));
 }
 
 int8_t sub_141af3820(struct s_141af3820_0 *a1, struct s_141af3820_1 *a2)
@@ -40,7 +40,7 @@ int8_t sub_141af3820(struct s_141af3820_0 *a1, struct s_141af3820_1 *a2)
             v8 = (void *)sub_144d9c140(2, v7 + 4);
             memcpy(v8, v5, v7);
             if (v5 != NULL) {
-                sub_144d9c130(v5);
+                sub_144d9c130(((uint64_t)(v5)));
             }
             a1->f0xa_16 = v4 + 1;
             a1->f0x0_64 = (uint64_t)v8;
@@ -48,7 +48,7 @@ int8_t sub_141af3820(struct s_141af3820_0 *a1, struct s_141af3820_1 *a2)
             v5 = v8;
         }
         a1->f0x8_16 = v6 + 1;
-        *(uint32_u *)(v5 + ((uint64_t)(uint16_t)v6 << 2)) = ((uint32_t)v1 * 0x3c0000) | v3;
+        *(uint32_u *)(((char *)(v5)) + ((uint64_t)(uint16_t)v6 << 2)) = ((uint32_t)v1 * 0x3c0000) | v3;
     continue_b2:
         if ((uint32_t)v1 < 23) {
             v1 = (uint32_t)(v1 + 1);

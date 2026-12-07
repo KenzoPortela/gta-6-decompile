@@ -510,7 +510,7 @@ int32_t sub_141849f50(struct class_1463c9130 *a1, struct s_141849f50_1 *a2)
                 return 0;
             }
             v14 = v11 + 5264;
-            sub_141125870(sub_144e2d5a0(v14, a2, &local_ac, 2, 0), 1.0f,   &v15);
+            ((void (*)(FD_ANYARGS))sub_141125870)(sub_144e2d5a0(v14, a2, &local_ac, 2, 0), 1.0f,   &v15);
             local_a8 = *(uint128_t *)((void *)a2 + 112);
             sub_144dc3790(&local_a8, &local_88);
             v16 = v_fsub32x4(*(uint128_t *)(local_b8 + 672), local_88);

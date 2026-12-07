@@ -30,7 +30,7 @@ void *class_1466c7160::sub_141bd9130(void *a2)
             v4 = (void *)sub_144d9c140(8, (uint64_t)v5 << 3);
             v6 = this->f0x14_32;
             if (v6 != 0) {
-                memcpy(v4, this->f0x18_64, (uint64_t)v6 << 3);
+                memcpy(v4, ((void *)(this->f0x18_64)), (uint64_t)v6 << 3);
             }
             v7 = this->f0x18_64;
             if (v7 != 0) {
@@ -41,15 +41,15 @@ void *class_1466c7160::sub_141bd9130(void *a2)
             v3 = this->f0x14_32;
         }
         this->f0x14_32 = v3 + 1;
-        *(ptr_u *)(v4 + ((uint64_t)(uint32_t)v3 << 3)) = v1;
+        *(ptr_u *)(((char *)(v4)) + ((uint64_t)(uint32_t)v3 << 3)) = v1;
     }
-    sub_145593570(this->f0x58_64 + 488, v1);
+    sub_145593570(((struct s_145593570_0 *)(this->f0x58_64 + 488)), v1);
     VCALL(v1, 27)(v1, *(uint32_u *)(this->f0x48_64 + 8));
     VCALL(v1, 2)(v1);
     v8 = (struct s_141bd9130_32 *)this->f0x58_64;
     VCALL(v1, 23)(v1, &local_28, 1);
     v9 = local_28;
-    sub_144215b80(v8->f0x208_32, v8->f0x210_64, &local_24, v9);
+    sub_144215b80(v8->f0x208_32, ((void *)(v8->f0x210_64)), &local_24, v9);
     VCALL(v1, 24)(v1, local_24, &local_24, v9);
     return v1;
 }

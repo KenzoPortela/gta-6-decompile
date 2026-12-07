@@ -356,7 +356,7 @@ void sub_1419777e0(void *a1)
     if (v1 == 0 || v1 > 96) {
         return;
     }
-    sub_141885c90((void *)&g_14aa27210 + (int64_t)v1 * 24, a1, 8); return;
+    ((void (*)(FD_ANYARGS))sub_141885c90)((void *)&g_14aa27210 + (int64_t)v1 * 24, a1, 8); return;
 }
 
 int32_t sub_141977810(struct s_145405220_0 *a1, struct s_144ffdf80_2 *a2)

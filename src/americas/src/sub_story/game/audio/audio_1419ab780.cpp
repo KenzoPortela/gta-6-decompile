@@ -17,7 +17,7 @@ void sub_1419ab780(struct s_1419ab780_0 *a1, uint32_t a2)
     struct class_146706290 *v2;
     uint8_t local_c8[168];
 
-    v1 = *(ptr_u *)&g_14ab7f658;
+    v1 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
     ((struct class_146249160 *)((struct class_146249160 *)local_c8))->ctor_2(a1->f0x188_32, a2);
     v1->vt->vf1(v1, local_c8, 0);
     ((struct class_146209880 *)((struct class_146209880 *)local_c8))->dtor();
@@ -43,7 +43,7 @@ struct class_146249160 *class_146249160::ctor_2(uint32_t a2, uint32_t a3)
 {
     ((struct class_146209880 *)((struct class_146209880 *)this))->ctor();
     this->f0x10_32 = 438;
-    this->vt = (void *)&g_146249160;
+    this->vt = ((struct class_146249160_vtbl *)((void *)&g_146249160));
     this->f0xa0_32 = a2;
     this->f0xa4_32 = a3;
     return this;

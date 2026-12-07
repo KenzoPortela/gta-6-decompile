@@ -76,7 +76,7 @@ int32_t sub_141be2cc0(struct s_141be2cc0_0 *a1, void *a2, uint32_t a3, uint32_t 
                 sub_141f67540(&local_4b8);
                 if ((uint8_t)sub_142218f50(sub_1452d5b70(a1->f0x58_64, a1->f0x74_32), &local_4b8, 0, 0) == 0) {
                     v8 = sub_1452d5b70(a1->f0x58_64, a1->f0x74_32);
-                    sub_1402675a0(&g_146cb4b68, 4, __noarg, 1484, 0xba30a15b, 8, v8);
+                    ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4b68, 4, __noarg, 1484, 0xba30a15b, 8, v8);
                     v3 = (struct s_1457d1ec0_0 *)&g_146cb4b68;
                     v4 = 1;
                     v5 = 1484;

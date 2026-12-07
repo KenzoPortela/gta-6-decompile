@@ -17,7 +17,7 @@ int32_t sub_141ba2310(struct s_141ba2310_0 *a1)
     if (!(((uint32_t)28 >> (a1->f0x30_32 & 0x1f)) & 1)) {
         return v1;
     }
-    v2 = sub_1452f71a0(a1->f0x9c_32, 28);
+    v2 = ((void * (*)(FD_ANYARGS))sub_1452f71a0)(a1->f0x9c_32, 28);
     if (v2 != 0) {
         if ((*(uint8_t *)(v2 + 17) & 8) != 0 || (*(uint8_t *)(v2 + 21) & 8) != 0) {
             v1 = 0;

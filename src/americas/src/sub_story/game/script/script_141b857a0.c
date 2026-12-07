@@ -43,7 +43,7 @@ struct s_141b857a0_0 *sub_141b857a0(struct s_141b857a0_0 *a1)
     v3 = *(ptr_u *)&g_14abbeef0;
     v4 = sub_1450cef40(v3->f0x8_64, v3->f0x10_32, 0x30a617de, 1);
     if (a1->f0x0_32 * 1392 / 100 < (uint32_t)v4) {
-        sub_141b85990(a1, (uint32_t)v4, 222);
+        ((void (*)(FD_ANYARGS))sub_141b85990)(a1, (uint32_t)v4, 222);
     }
     v5 = (struct class_1461d17f0 *)sub_144f97130(64);
     if (v5 != NULL) {

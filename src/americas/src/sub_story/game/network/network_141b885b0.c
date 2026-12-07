@@ -48,7 +48,7 @@ int8_t sub_141b885c0(struct s_141b885c0_0 *a1, void *a2)
             *(uint32_u *)a2 = v6;
             return 1;
         }
-        sub_1402675a0(&g_146cb4b68, 4, __noarg, 1813, 0x76bd49b6, 5, v5);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4b68, 4, __noarg, 1813, 0x76bd49b6, 5, v5);
         v1 = (struct s_1457d1ec0_0 *)&g_146cb4b68;
         v2 = 1;
         v3 = 1813;

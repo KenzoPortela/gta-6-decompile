@@ -495,7 +495,7 @@ __regs_t sub_141a51120(struct s_141a51120_0 *a1, uint64_t a2, uint8_t a3)
         default:
             __indirect_jump(__undef64(),   v2,   a1,   a2,   g_146751dc4,   r9,   r10,   r11);
         }
-        sub_1402425d0(v5, v6,   &v40);
+        ((int32_t (*)(FD_ANYARGS))sub_1402425d0)(v5, v6,   &v40);
         v41 = *(uint64_u *)(v7 + 120);
         if (v41 != 0) {
             ((fn_t)v41)((uint64_t)local_2a1 & 0xfffffffffffffff0,   &v40);

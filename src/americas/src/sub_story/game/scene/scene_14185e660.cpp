@@ -18,7 +18,7 @@ uint64_t class_1463efde0::vf7(void *a2)
     v3 = (void *)this->f0x48_64;
     v4 = (uint32_t)v2 << 2;
     v5 = 0;
-    while (*(uint32_u *)(v3 + v5) != (uint32_t)v1) {
+    while (*(uint32_u *)(((char *)(v3)) + v5) != (uint32_t)v1) {
         v5 = v5 + 4;
         if (v4 == v5) {
             return v1;

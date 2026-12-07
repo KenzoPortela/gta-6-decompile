@@ -14,7 +14,7 @@
 
 void class_1463c1188::vf1()
 {
-    sub_14194e1a0(this->f0x20_64); return;
+    sub_14194e1a0(((struct s_14194e1a0_0 *)(this->f0x20_64))); return;
 }
 
 void sub_14194e1a0(struct s_14194e1a0_0 *a1)
@@ -22,7 +22,7 @@ void sub_14194e1a0(struct s_14194e1a0_0 *a1)
     struct s_14194e200_0 *v1;
     struct s_14194e300_1 *v2;
 
-    v1 = (struct s_14194e200_0 *)sub_1403be750(a1->f0x1b0_32, a1->f0x1b8_64);
+    v1 = (struct s_14194e200_0 *)sub_1403be750(a1->f0x1b0_32, ((struct s_1400016d0_33 *)(a1->f0x1b8_64)));
     if (v1 != NULL) {
         v2 = (struct s_14194e300_1 *)a1->f0x1c8_64;
         if (v2 != NULL) {
@@ -131,7 +131,7 @@ void sub_14194e300(struct s_14194e300_0 *a1, struct s_14194e300_1 *a2)
     if (v2 != NULL) {
         return;
     }
-    v10 = (void *)sub_1417eb000(a2->f0x50_64, 0xf3acb1ea);
+    v10 = (void *)sub_1417eb000(((struct class_14633aab0 *)(a2->f0x50_64)), 0xf3acb1ea);
     if (v10 == NULL) {
         return;
     }
@@ -139,7 +139,7 @@ void sub_14194e300(struct s_14194e300_0 *a1, struct s_14194e300_1 *a2)
         return;
     }
     v11 = ((uint32_t (*)(FD_ANYARGS))VCALL(v10, 6))(v10);
-    sub_1417eafd0(a2->f0x50_64, &local_38, 0x4a75c3fe);
+    sub_1417eafd0(((struct class_14633aab0 *)(a2->f0x50_64)), &local_38, 0x4a75c3fe);
     v12 = (struct s_14194e300_34 *)local_38;
     if ((uint8_t)sub_140299090(v12) == 0) {
         v13 = v11;
@@ -160,10 +160,10 @@ void sub_14194e300(struct s_14194e300_0 *a1, struct s_14194e300_1 *a2)
         if (v18 == NULL) {
             v16 = (struct s_14194e300_35 *)local_38;
         } else {
-            sub_1455411a0((void *)a1 + 280, v18);
+            sub_1455411a0(((char *)((void *)a1)) + 280, v18);
             v16 = (struct s_14194e300_35 *)local_38;
             if ((uint8_t)sub_140299090(v16) != 0) {
-                a1->f0x10c_32 = (uint32_t)sub_1404638c0(v16, v17, a1->f0x108_32);
+                a1->f0x10c_32 = (uint32_t)sub_1404638c0(((struct s_140463880_0 *)(v16)), v17, a1->f0x108_32);
                 v16 = (struct s_14194e300_35 *)local_38;
             }
         }

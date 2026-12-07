@@ -17,7 +17,7 @@ void sub_141aab980(struct s_141aab980_0 *a1, struct s_141aab980_1 *a2)
     if (((v2 != 0) & (v1 != 0)) == 1) {
         v3 = (struct s_141aab980_32 *)((struct class_1466315c0 *)((struct class_1466315c0 *)a1))->vf30();
         if (v2 != v3->f0x8_64 || v1 != v3->f0x0_64) {
-            *(uint128_u *)((void *)a1 + 616) = *(uint128_u *)a2;
+            *(uint128_u *)(((char *)((void *)a1)) + 616) = *(uint128_u *)a2;
             a1->f0x288_8 = 0;
             return;
         }

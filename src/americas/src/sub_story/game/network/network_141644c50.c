@@ -41,7 +41,7 @@ uint64_t sub_141644c60(struct class_14663e7d0 *a1, struct s_141645130_0 *a2)
     if ((v3 & 0x1e) < 10) {
         v4 = v3;
     } else if ((v3 >> 9) & 1) {
-        sub_141a1bbd0(&local_38,   &v4);
+        ((uint128_t (*)(FD_ANYARGS))sub_141a1bbd0)(&local_38,   &v4);
     } else {
         v4 = sub_145282af0(&local_38);
     }

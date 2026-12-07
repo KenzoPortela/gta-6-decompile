@@ -39,12 +39,12 @@ void sub_141a97720(struct s_141a97720_0 *a1, uint8_t a2, uint8_t a3)
         v4 = v2 - 1;
         v5 = *(uint32_u *)(a1->f0x20_64 + v2 * 24 - 8);
         if (v5 != 0x1ffff) {
-            v6 = *(ptr_u *)&g_14abb6918;
+            v6 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abb6918));
             v7 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)(v5 & 0x1ffff) << 2));
             if ((~v7 & v6->f0x30_32) == 0) {
                 if ((v7 & 0x7fe0000) == (v5 & 0xfffe0000)) {
                     if (v6->f0x0_64 != 0) {
-                        v8 = *(uint32_u *)(sub_144f3a220(v5) + 156);
+                        v8 = *(uint32_u *)(((char *)(sub_144f3a220(v5))) + 156);
                         v9 = (struct s_141a987a0_0 *)sub_140de5ee0(v8);
                         if (v9 == NULL) {
                             v10 = v5;
@@ -54,8 +54,8 @@ void sub_141a97720(struct s_141a97720_0 *a1, uint8_t a2, uint8_t a3)
                         }
                         *(v256_u *)local_138 = v256(0, 0, 0, 0);
                         *(uint32_u *)&local_138[32] = 1;
-                        ((struct class_146248880 *)((struct class_146248880 *)local_110))->ctor(local_138, sub_144f3a220(v10), a1);
-                        v11 = *(ptr_u *)&g_14ab7f658;
+                        ((struct class_146248880 *)((struct class_146248880 *)local_110))->ctor(((struct s_14003aff0_32 *)(local_138)), sub_144f3a220(v10), a1);
+                        v11 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
                         v11->vt->vf1(v11, local_110, 0);
                         ((struct class_146209880 *)((struct class_146209880 *)local_110))->dtor();
                     }
@@ -64,7 +64,7 @@ void sub_141a97720(struct s_141a97720_0 *a1, uint8_t a2, uint8_t a3)
         }
         v12 = v3;
         if (a2 == 0) {
-            sub_1419bac20(v4 * 24 + a1->f0x20_64, 0);
+            sub_1419bac20(((struct s_1400ff690_0 *)(v4 * 24 + a1->f0x20_64)), 0);
         } else {
             v13 = (uint32_t)a1->f0x28_16 - 1;
             if (v13 > (uint16_t)v4) {
@@ -72,7 +72,7 @@ void sub_141a97720(struct s_141a97720_0 *a1, uint8_t a2, uint8_t a3)
                 v14 = (v12 << 3) + (v12 << 4);
                 for (;;) {
                     v15 = (void *)(a1->f0x20_64 + v14);
-                    sub_140baa9f0(v15, v15 + 24);
+                    sub_140baa9f0(((struct s_1400ff690_0 *)(v15)), ((struct s_1401b6170_1 *)(((char *)(v15)) + 24)));
                     v14 = v14 + 24;
                     v16 = local_13c + 1;
                     v17 = (uint32_t)a1->f0x28_16 - 1;

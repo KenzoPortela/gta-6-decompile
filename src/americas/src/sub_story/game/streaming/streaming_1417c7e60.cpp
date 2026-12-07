@@ -13,7 +13,7 @@ uint64_t class_146509660::vf1(uint64_t a2, uint64_t a3)
     if ((uint8_t)v1 != 0) {
         v2 = (void *)this->f0x18_64;
         if (v2 != NULL) {
-            v3 = sub_145509c60(*(uint64_u *)&g_146d30ba8, *(uint16_u *)&g_146d30bc4, this->f0xc_32);
+            v3 = sub_145509c60(((void *)(*(uint64_u *)&g_146d30ba8)), *(uint16_u *)&g_146d30bc4, this->f0xc_32);
             return VCALL(v2, 1)(v2, (uint32_t)v3, a3, a2);
         }
     }

@@ -255,7 +255,7 @@ void sub_141a3ae60(void *a1, struct s_141a3ae60_1 *a2, struct s_14580db80_2 *a3,
     v82 = *(ptr_u *)a1;
     local_1d8 = *(uint128_t *)((void *)a3 + 16);
     v80->f0x68_32 = (uint32_t)sub_14580d680(v82, v80, &local_1d8);
-    sub_14580d890(*(uint64_u *)a1, __noarg, v80, a3,   &v83);
+    ((uint128_t (*)(FD_ANYARGS))sub_14580d890)(*(uint64_u *)a1, __noarg, v80, a3,   &v83);
     v80->f0x64_32 = v83;
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)v81)) & 7) == 0) {
         v84 = (uint32_t)v80->f0x50_16 & 0xfffffff7;
@@ -423,7 +423,7 @@ uint64_t sub_141a3b920(void *a1, struct s_141a3b920_1 *a2, uint64_t a3, void *a4
     v21 = v20->f0x0_32;
     v22 = v20->f0x4_32;
     v23 = *(float_u *)&local_1f8[4];
-    v24 = sub_141a3bd50(*(uint32_u *)local_1f8, v21, v22,   &v25);
+    v24 = ((float (*)(FD_ANYARGS))sub_141a3bd50)(*(uint32_u *)local_1f8, v21, v22,   &v25);
     if (v23 - as_f32((uint32_t)v24) > 0.001f) {
         return v25;
     }
@@ -496,7 +496,7 @@ float sub_141a3bd50(float a1, float a2, float a3)
 uint128_t sub_141a3bd90(void)
 {
     if (*(uint8_t *)&g_149aa3405 == 1) {
-        return sub_1442e7440();
+        return ((uint64_t (*)(FD_ANYARGS))sub_1442e7440)();
     }
     return 0xc11ccccd;
 }

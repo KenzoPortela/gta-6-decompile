@@ -140,9 +140,9 @@ int8_t sub_141bc2de0(uint8_t a1, struct s_141bc2de0_1 *a2, struct s_141bc2de0_2 
             v32 = a3->f0x18_16;
             v33 = (void *)a3->f0x10_64;
             v34 = (void *)sub_144d9c140(8, (int64_t)(int32_t)v30 << 3);
-            memcpy(v34, v33, (uint32_t)v32 << 3,   &v1);
+            ((uint64_t (*)(FD_ANYARGS))memcpy)(v34, v33, (uint32_t)v32 << 3,   &v1);
             if (v33 != NULL) {
-                sub_144d9c130(v33,   &v1);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v33,   &v1);
             }
             a3->f0x1a_16 = v30;
             a3->f0x10_64 = (uint64_t)v34;
@@ -157,9 +157,9 @@ int8_t sub_141bc2de0(uint8_t a1, struct s_141bc2de0_1 *a2, struct s_141bc2de0_2 
             v37 = a3->f0x8_16;
             v38 = (void *)a3->f0x0_64;
             v39 = (void *)sub_144d9c140(8, (int64_t)(int32_t)v31 << 3);
-            memcpy(v39, v38, (uint32_t)v37 << 3,   &v1);
+            ((uint64_t (*)(FD_ANYARGS))memcpy)(v39, v38, (uint32_t)v37 << 3,   &v1);
             if (v38 != NULL) {
-                sub_144d9c130(v38,   &v1);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v38,   &v1);
             }
             a3->f0xa_16 = v31;
             a3->f0x0_64 = (uint64_t)v39;

@@ -8,8 +8,8 @@ uint64_t class_146622660::vf14()
     uint128_t local_28;
     uint128_t local_18;
 
-    local_18 = *(uint128_t *)((void *)this + 336);
+    local_18 = *(uint128_t *)(((char *)((void *)this)) + 336);
     this->vt->vf7(this, &local_18);
-    local_28 = *(uint128_t *)((void *)this + 352);
+    local_28 = *(uint128_t *)(((char *)((void *)this)) + 352);
     return this->vt->vf8(this, &local_28);
 }

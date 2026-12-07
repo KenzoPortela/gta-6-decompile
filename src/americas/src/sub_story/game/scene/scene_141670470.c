@@ -29,7 +29,7 @@ int32_t sub_141670470(struct s_141670470_0 *a1, void *a2, void *a3)
         v7 = (void *)a1->f0x118_64;
     } else {
         v8 = (v5 > 1 ? v5 >> 1 : 1) + v5;
-        v7 = (void *)sub_144d9c140(4, (uint64_t)v8 << 3, 0);
+        v7 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, (uint64_t)v8 << 3, 0);
         v9 = a1->f0x114_32;
         if (v9 != 0) {
             memcpy(v7, a1->f0x118_64, (uint64_t)v9 << 3);

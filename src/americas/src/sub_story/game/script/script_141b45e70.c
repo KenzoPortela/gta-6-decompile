@@ -16,7 +16,7 @@ uint64_t sub_141b45e70(struct s_141b45e70_0 *a1)
         sub_145227d10((void *)a1 + 80, &local_18);
         v2 = (struct s_141b45ed0_0 *)local_18;
         if (v2 != NULL) {
-            v3 = sub_141b45ed0(v2,   &v1);
+            v3 = ((float (*)(FD_ANYARGS))sub_141b45ed0)(v2,   &v1);
             if (as_f32((uint32_t)v3) >= 0.0f) {
                 return v1;
             }

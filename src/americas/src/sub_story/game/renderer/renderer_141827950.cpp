@@ -15,8 +15,8 @@ void sub_141827960(struct class_146396f80 *a1)
 {
     uint64_t v1;
 
-    sub_140cb9ac0((void *)a1 + 16);
-    sub_1410c2ea0((void *)a1 + 32);
+    sub_140cb9ac0(((struct s_140005570_0 *)(((char *)((void *)a1)) + 16)));
+    sub_1410c2ea0(((struct s_1410c2ea0_0 *)(((char *)((void *)a1)) + 32)));
     v1 = a1->f0x28_64;
     if (v1 != 0) {
         sub_144d9c130(v1);

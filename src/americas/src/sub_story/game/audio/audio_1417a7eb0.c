@@ -146,7 +146,7 @@ void sub_1417a7eb0(struct s_145003f30_0 *a1)
     sub_145003f30(a1, (__clobbered_rdx & 0xffffffffffffff00) | 1);
     v25 = *(ptr_u *)&g_149589058;
     *(uint64_u *)local_d8 = v_sitof32x4(v_zext16to32x4((uint64_t)v_umax16x8(v_lshr16x8((uint128_t)*(uint32_u *)(v25->f0x8_64 + 56), (uint64_t)(((uint32_t)v25->f0x12_8 >> 1) & 0xf)), u128(0x1000100010001, 0x1000100010001))));
-    sub_145004770(local_d8, 1);
+    ((uint64_t (*)(FD_ANYARGS))sub_145004770)(local_d8, 1);
     v26 = *(ptr_u *)&g_149588be0;
     v27 = v26->f0x8_16;
     if (v2->f0x1236e_16 != v27) {

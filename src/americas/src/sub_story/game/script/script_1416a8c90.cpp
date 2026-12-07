@@ -8,10 +8,10 @@ void class_14638b0b0::dtor()
     uint64_t v1, v3;
     void *v2;
 
-    this->vt = (void *)&g_14638b0b0;
+    this->vt = ((struct class_14638b0b0_vtbl *)((void *)&g_14638b0b0));
     v1 = this->f0x10_64;
     if (v1 != 0) {
-        sub_144d9c130(v1, 8);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 8);
     }
     v2 = (void *)this->f0x18_64;
     if (v2 != NULL) {
@@ -19,7 +19,7 @@ void class_14638b0b0::dtor()
     }
     v3 = this->f0x20_64;
     if (v3 != 0) {
-        sub_144d9c130(v3, 8); return;
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 8); return;
     }
     return;
 }

@@ -7,7 +7,7 @@
 
 uint64_t class_1463cb668::vf1()
 {
-    return sub_14164bce0(*(uint64_u *)(this->f0x20_64 + 16));
+    return ((uint64_t)(sub_14164bce0(((struct s_1400016d0_33 *)(*(uint64_u *)(this->f0x20_64 + 16))))));
 }
 
 struct s_14164bce0_16 *sub_14164bce0(struct s_141667d80_0 *a1)

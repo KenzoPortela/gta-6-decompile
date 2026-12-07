@@ -71,7 +71,7 @@ uint64_t sub_1416d35a0(struct s_1416d35a0_0 *a1, void *a2, struct s_1416d35a0_2 
         v5 = v2->f0xc4_32;
         if (v5 - 6 > 4) {
             v6 = v2->f0xd0_f32;
-            sub_1410ced30(v5, v2->f0xd4_32,   &v7);
+            ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v5, v2->f0xd4_32,   &v7);
             v4 = as_f32((uint32_t)v7) * v6;
         } else {
             v4 = v2->f0xd8_f32;

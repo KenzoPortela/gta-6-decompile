@@ -10,5 +10,5 @@ uint64_t class_1461adf00::sub_14169da70()
 
 uint64_t sub_14169da80(uint32_t a1)
 {
-    return sub_14169da90(a1);
+    return ((uint64_t)(sub_14169da90(a1)));
 }

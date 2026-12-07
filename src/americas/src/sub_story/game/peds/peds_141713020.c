@@ -74,7 +74,7 @@ void sub_141713070(void *a1, void *a2, uint32_t a3)
         if (v17 == NULL) goto continue_b12;
         v18 = v14 * v13->f0x8_32;
         local_39 = 0;
-        sub_1417131b0(v17 + v18, a3, &local_39,   &v9,   &v10);
+        ((void (*)(FD_ANYARGS))sub_1417131b0)(v17 + v18, a3, &local_39,   &v9,   &v10);
         if (local_39 == 1) {
             *(uint32_u *)v11 = 0x1ffff;
         }
@@ -114,7 +114,7 @@ void sub_1417131b0(struct s_1417131b0_0 *a1, uint32_t a2, void *a3)
         a1->f0x1416_8 = a1->f0x1416_8 & 0xfe;
         *(uint8_t *)a3 = 1;
     } else if ((a1->f0x1415_8 & (uint8_t)((uint32_t)1 << ((uint8_t)a2 & 7))) != 0) {
-        sub_140c30490(a1, v6, a2, 1); return;
+        ((void (*)(FD_ANYARGS))sub_140c30490)(a1, v6, a2, 1); return;
     }
     return;
 }

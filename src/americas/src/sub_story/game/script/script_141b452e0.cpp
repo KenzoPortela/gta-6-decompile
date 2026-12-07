@@ -22,15 +22,15 @@ int32_t class_1466a08d0::vf3(struct s_141b452e0_1 *a2)
     uint8_t local_188[32];
     uint8_t local_168[304];
 
-    sub_141b454c0(local_168, a2);
+    sub_141b454c0(((struct s_1408bbbd0_0 *)(local_168)), a2);
     if ((this->f0x35_8 & 1) != 0) {
         *(uint8_t *)&local_168[303] = *(uint8_t *)&local_168[303] | 1;
     }
-    if ((uint8_t)sub_14049e200(this, local_168) != 0) {
+    if ((uint8_t)sub_14049e200(this, ((struct s_14049e200_1 *)(local_168))) != 0) {
         if (a2->f0x131_8 != 1) {
             v1 = ((uint64_t)this & 0xffffffffffffff00) | 1;
         } else {
-            v2 = *(ptr_u *)&g_14a9b1b48;
+            v2 = ((struct class_1463ce850 *)(*(ptr_u *)&g_14a9b1b48));
             if (((uint8_t (*)(FD_ANYARGS))v2->vt->vf26)(v2, this->f0x14_32)   == 0) {
                 v1 = 0;
             } else {
@@ -46,12 +46,12 @@ int32_t class_1466a08d0::vf3(struct s_141b452e0_1 *a2)
         v4 = (uint64_t)v3 << 3;
         v5 = 0;
         do {
-            v6 = *(ptr_u *)(local_188 + v5 + 216);
+            v6 = ((struct s_140034e90_1 *)(*(ptr_u *)(local_188 + v5 + 216)));
             if (v6 == NULL) goto continue_b8;
             v7 = atomic_add32((uint64_t)&v6->f0x30_32, 0xffffffff);
             if (v7 == 1) {
                 sub_144e3f350(v6);
-                sub_144d9c130(v6, 64);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 64);
             }
         continue_b8:
             v5 = v5 + 8;
@@ -143,11 +143,11 @@ struct s_141b454c0_0 *sub_141b454c0(struct s_141b454c0_0 *a1, struct s_141b454c0
     void *v7;
 
     a1->f0x0_64 = 2;
-    *(uint64_u *)((void *)a1 + 16) = 0x8080808080808080;
-    *(uint64_u *)((void *)a1 + 24) = 0x8080808080808080;
-    *(uint64_u *)((void *)a1 + 96) = 0x8080808080808080;
-    *(uint64_u *)((void *)a1 + 104) = 0x8080808080808080;
-    sub_1414d2e20(a1, a2);
+    *(uint64_u *)(((char *)((void *)a1)) + 16) = 0x8080808080808080;
+    *(uint64_u *)(((char *)((void *)a1)) + 24) = 0x8080808080808080;
+    *(uint64_u *)(((char *)((void *)a1)) + 96) = 0x8080808080808080;
+    *(uint64_u *)(((char *)((void *)a1)) + 104) = 0x8080808080808080;
+    sub_1414d2e20(a1, ((struct s_140001550_33 *)(a2)));
     a1->f0xb0_64 = 2;
     v1 = a2->f0xb4_32;
     if (v1 != 0) {
@@ -157,8 +157,8 @@ struct s_141b454c0_0 *sub_141b454c0(struct s_141b454c0_0 *a1, struct s_141b454c0
         v2 = (uint64_t)v1 << 3;
         v3 = 0;
         do {
-            v4 = *(ptr_u *)((void *)a2 + v3 + 184);
-            *(ptr_u *)((void *)a1 + v3 + 184) = v4;
+            v4 = ((struct s_140052c00_37 *)(*(ptr_u *)(((char *)((void *)a2)) + v3 + 184)));
+            *(ptr_u *)(((char *)((void *)a1)) + v3 + 184) = v4;
             if (v4 != NULL) {
                 v5 = atomic_add32((uint64_t)&v4->f0x30_32, 1);
             }
@@ -169,15 +169,15 @@ struct s_141b454c0_0 *sub_141b454c0(struct s_141b454c0_0 *a1, struct s_141b454c0
     a1->f0xc8_64 = 2;
     v6 = a2->f0xcc_32;
     if (v6 != 0) {
-        v7 = (void *)a2 + 208;
+        v7 = ((char *)((void *)a2)) + 208;
         v8 = (uint64_t)v6 << 3;
         if (v6 >= 3) {
             a1->f0xc8_32 = v6;
         }
-        memcpy((void *)a1 + 208, v7, v8);
+        memcpy(((char *)((void *)a1)) + 208, v7, v8);
         a1->f0xcc_32 = v6;
     }
-    *(uint128_t *)((void *)a1 + 224) = *(uint128_t *)((void *)a2 + 224);
+    *(uint128_t *)(((char *)((void *)a1)) + 224) = *(uint128_t *)(((char *)((void *)a2)) + 224);
     a1->f0xf0_64 = a2->f0xf0_64;
     a1->f0xf8_32 = a2->f0xf8_32;
     a1->f0xfc_32 = a2->f0xfc_32;
@@ -217,7 +217,7 @@ struct s_141b454c0_0 *sub_141b454c0(struct s_141b454c0_0 *a1, struct s_141b454c0
     }
     a1->f0x115_8 = a2->f0x115_8;
     a1->f0x118_32 = a2->f0x118_32;
-    *(uint128_u *)((void *)a1 + 284) = *(uint128_u *)((void *)a2 + 284);
+    *(uint128_u *)(((char *)((void *)a1)) + 284) = *(uint128_u *)(((char *)((void *)a2)) + 284);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
         v10 = *(uint64_u *)v9;

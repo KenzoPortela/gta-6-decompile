@@ -282,7 +282,7 @@ void sub_1416dfc50(void)
             *(uint128_t *)&local_8e0[72] = *(uint128_t *)((void *)v11 + 256);
             *(uint128_t *)&local_8e0[88] = *(uint128_t *)((void *)v11 + 272);
             *(uint8_t *)&local_858[102] = (v11->f0x1bf_8 >> 3) & 1;
-            sub_141553620(local_908, v12, v59);
+            ((void (*)(FD_ANYARGS))sub_141553620)(local_908, v12, v59);
             v9 = v9 + 1;
         } while (v9 != local_e90);
     continue_b35:

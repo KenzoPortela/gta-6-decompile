@@ -8,6 +8,6 @@
 
 void class_146385340::dtor()
 {
-    this->vt = (void *)&g_146385340;
+    this->vt = ((struct class_146385340_vtbl *)((void *)&g_146385340));
     ((struct class_1466cc4f8 *)((struct class_1466cc4f8 *)((uint64_t)this + 8)))->dtor(); return;
 }

@@ -41,7 +41,7 @@ void sub_14165e710(struct s_14165e710_0 *a1, struct s_14165e710_1 *a2)
         *(uint64_u *)(v3 + 64) = 0x3f8000003f800000;
         *(uint64_u *)(v3 + 72) = 0x3f8000003f800000;
         *(uint128_t *)v4 = 0;
-        sub_141046710(sub_1452b6870(a1->f0x4_32, (uint8_t)v2), v4, 0.0f, 0.0f); return;
+        sub_141046710(((uint64_t (*)(FD_ANYARGS))sub_1452b6870)(a1->f0x4_32, (uint8_t)v2), v4, 0.0f, 0.0f); return;
     }
     v5 = (struct s_14165e710_32 *)sub_1452b6800(a1->f0x4_32);
     v6 = a2->f0x4_32;

@@ -30,7 +30,7 @@ uint64_t sub_141922280(void)
         if (v8 == NULL) goto continue_b5;
         do {
             v9 = (struct s_141922280_32 *)v8->f0xd0_64;
-            sub_144d9c130(v8, 224);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 224);
             v6 = v6 - 1;
             v8 = v9;
         } while (v8 != NULL);

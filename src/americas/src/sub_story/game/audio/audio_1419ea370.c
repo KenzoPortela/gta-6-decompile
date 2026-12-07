@@ -438,7 +438,7 @@ void sub_1419ea370(struct s_1419ea370_0 *a1, uint32_t a2)
             *(uint8_t *)v146 = v148 & 0xbe;
         } else if ((v148 & 4) == 0) {
             *(uint8_t *)v146 = v149 | 4;
-            *(uint32_u *)(g_1476627d0 + v145) = (uint32_t)sub_144db65a0(__noarg)   + 3;
+            *(uint32_u *)(g_1476627d0 + v145) = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144db65a0)(__noarg)   + 3;
         }
     }
     sub_144d9dab0(&g_147663cc0); return;

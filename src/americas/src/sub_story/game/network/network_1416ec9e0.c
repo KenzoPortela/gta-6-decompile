@@ -55,7 +55,7 @@ int8_t sub_1416eca60(struct s_1416eca60_0 *a1, float a2)
         if (v3 == 0) goto continue_b4;
         v4 = sub_1450e52e0(v3 + 16, 73);
         if ((uint32_t)v4 == 0) goto continue_b4;
-        v5 = sub_144dc06c0((uint32_t)v4, 73);
+        v5 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v4, 73);
         if ((uint32_t)v5 < v1) {
             return 1;
         }

@@ -21,7 +21,7 @@ float sub_141a03450(struct class_146523ca0 *a1)
     v1 = (struct s_141a03450_33 *)sub_145033e90(sub_144d9f7c0(*(uint32_u *)(a1->f0x10_64 + 156)));
     v2 = v1->f0x10_32;
     local_78 = *(uint128_t *)v1;
-    sub_144edcc50(&local_78, v2, 1,   &v3);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_78, v2, 1,   &v3);
     sub_141a03550(a1, local_68);
     v4 = as_f32((uint32_t)v3) - as_f32((uint32_t)sub_144f7b090(*(uint32_u *)local_68, *(uint32_u *)&local_68[4]));
     v5 = insert128(v3, as_u32(v4), 0, 32);

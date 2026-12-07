@@ -508,7 +508,7 @@ int32_t sub_1416b2240(struct s_1416b2240_0 *a1, struct s_1416b2240_1 *a2, void *
                 }
                 if (local_c0 != 0) {
                     if ((uint32_t)sub_144e92640(local_c0 + 288, 428) != -1) {
-                        v83 = (struct s_1416b2240_41 *)sub_144da6540(a1->f0x9c_32, 172);
+                        v83 = (struct s_1416b2240_41 *)((void * (*)(FD_ANYARGS))sub_144da6540)(a1->f0x9c_32, 172);
                         if (v83 != NULL) {
                             v84 = (struct s_1416b2240_42 *)v83->f0x1078_64;
                             if (v84 != NULL) {
@@ -527,7 +527,7 @@ int32_t sub_1416b2240(struct s_1416b2240_0 *a1, struct s_1416b2240_1 *a2, void *
             v86 = (struct s_1416b2240_48 *)sub_145440e00(v85->f0x1e0_64, v85->f0x3f0_64);
             if (v86 != NULL) {
                 if ((uint8_t)sub_1452fecb0(v86->f0x48_32, 32) != 0) {
-                    if ((uint8_t)sub_1414aab60(a2->f0x9c_32, 32)   != 0) {
+                    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1414aab60)(a2->f0x9c_32, 32)   != 0) {
                         return 2;
                     }
                 }
@@ -641,7 +641,7 @@ int32_t sub_1416b2ed0(struct s_1416b2ed0_0 *a1, struct s_1416b2ed0_1 *a2, struct
     }
     if (a2 != NULL) {
         if (a4 != 0) {
-            v5 = (struct s_1416b2ed0_33 *)sub_144f3aef0(a2->f0x9c_32, 82);
+            v5 = (struct s_1416b2ed0_33 *)((uint64_t (*)(FD_ANYARGS))sub_144f3aef0)(a2->f0x9c_32, 82);
             if (v5 != NULL) {
                 v6 = v5->f0xac4_32;
                 v7 = (uint64_t)v6 & 0x1ffff;
@@ -656,7 +656,7 @@ int32_t sub_1416b2ed0(struct s_1416b2ed0_0 *a1, struct s_1416b2ed0_1 *a2, struct
                                 if (v11 != NULL && (v12 = (uint64_t)v11 + (uint32_t)v7 * v8->f0x8_32, ((v12 != a1) | (*(uint8_t *)(v12 + 48) != 3)) == 0)) {
                                     v13 = sub_1450e52e0((void *)v5 + 16, 144);
                                     if ((uint32_t)v13 != 0) {
-                                        if ((uint32_t)sub_144dc06c0((uint32_t)v13, 144)   < 2000) {
+                                        if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v13, 144)   < 2000) {
                                             v1 = 0;
                                             return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
                                         }

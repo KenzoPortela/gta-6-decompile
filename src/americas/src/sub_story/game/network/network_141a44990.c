@@ -40,7 +40,7 @@ void sub_141a44990(struct s_141a44990_0 *a1, float a2)
     if (v4 == -1) {
         v12 = 0;
     } else {
-        sub_1453e9f20(a1->f0x4_32, a1->f0x8_64, v4,   &v12);
+        ((void * (*)(FD_ANYARGS))sub_1453e9f20)(a1->f0x4_32, a1->f0x8_64, v4,   &v12);
     }
     sub_1408dc4a0(a1, v2, v1, v12); return;
 }

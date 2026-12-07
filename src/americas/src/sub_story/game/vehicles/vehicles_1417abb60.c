@@ -37,7 +37,7 @@ void sub_1417abb60(struct s_1417abb60_0 *a1, struct s_1417abb60_1 *a2, uint64_t 
             v8 = a2->f0x4_32;
             if (v8 == a2->f0x0_32) {
                 v9 = v8 >> 1;
-                sub_14256fa00(a2, (v8 > 1 ? v9 : 1) + v8, (uint8_t)v9);
+                ((void (*)(FD_ANYARGS))sub_14256fa00)(a2, (v8 > 1 ? v9 : 1) + v8, (uint8_t)v9);
                 v10 = a2->f0x4_32;
             } else {
                 v10 = v8;

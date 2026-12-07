@@ -23,7 +23,7 @@ void sub_1416a67b0(struct s_1416a67b0_0 *a1)
         if (v2 != 0) {
             sub_144d9c130(v2);
         }
-        sub_144d9c130(v1, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 40);
     }
     v3 = (struct s_1416a67b0_33 *)a1->f0x68_64;
     if (v3 != NULL) {
@@ -33,7 +33,7 @@ void sub_1416a67b0(struct s_1416a67b0_0 *a1)
                 sub_144d9c130(v4);
             }
         }
-        sub_144d9c130(v3, 128);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 128);
     }
     v5 = a1->f0xcc_32;
     if (v5 != 0) {

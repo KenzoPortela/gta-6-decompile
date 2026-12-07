@@ -31,10 +31,10 @@ uint64_t class_14647ca90::vf4(struct s_14002dec0_36 *a2)
             v6 = (uint64_t)v4 << 3;
             v7 = 0;
             do {
-                v8 = *(ptr_u *)(v5 + v7);
+                v8 = ((struct s_14055c090_35 *)(*(ptr_u *)(((char *)(v5)) + v7)));
                 if (v8 != NULL) {
                     if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0x5392885e)   != 0) {
-                        return sub_1419afc20(v8->f0x20_32, v8->f0x28_64, this->f0x8_64);
+                        return sub_1419afc20(v8->f0x20_32, ((void *)(v8->f0x28_64)), this->f0x8_64);
                     }
                 }
                 v7 = v7 + 8;
@@ -48,11 +48,11 @@ uint64_t class_14647ca90::vf4(struct s_14002dec0_36 *a2)
     if (v9 == NULL) {
         return 0;
     }
-    v8 = (struct s_1419afb60_35 *)sub_14364d820(v9->f0x20_64);
+    v8 = (struct s_1419afb60_35 *)sub_14364d820(((struct s_14364d820_0 *)(v9->f0x20_64)));
     if (v8 == NULL) {
         return 0;
     }
-    return sub_1419afc20(v8->f0x20_32, v8->f0x28_64, this->f0x8_64);
+    return sub_1419afc20(v8->f0x20_32, ((void *)(v8->f0x28_64)), this->f0x8_64);
 }
 
 uint64_t sub_1419afc20(uint32_t a1, void *a2, uint64_t a3)
@@ -69,20 +69,20 @@ uint64_t sub_1419afc20(uint32_t a1, void *a2, uint64_t a3)
     v3 = (uint32_t)a3 >> 7;
     for (;;) {
         v4 = v3 & v1;
-        v5 = a2 + (uint64_t)v4 * 400;
+        v5 = ((char *)(a2)) + (uint64_t)v4 * 400;
         v6 = *(uint128_t *)v5;
         v7 = movemask8x16(v_eq8x16(v6, v_shuffle8x16(v2, v2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v7 != 0) {
-            v8 = v5 + 16;
+            v8 = ((char *)(v5)) + 16;
             v9 = (uint16_t)v7;
             do {
                 v10 = ctz32(v9);
-                if (*(uint64_u *)(v8 + (uint64_t)v10 * 24) != a3) goto continue_1419afc9f;
+                if (*(uint64_u *)(((char *)(v8)) + (uint64_t)v10 * 24) != a3) goto continue_1419afc9f;
                 v11 = (v4 << 4) | v10;
                 if (v11 == -1) {
                     return 0;
                 }
-                return *(uint64_u *)(a2 + (uint64_t)(v11 >> 4) * 400 + (uint64_t)(v10 & 0xf) * 24 + 32);
+                return *(uint64_u *)(((char *)(a2)) + (uint64_t)(v11 >> 4) * 400 + (uint64_t)(v10 & 0xf) * 24 + 32);
             continue_1419afc9f:
                 v12 = (v9 - 1) & v9;
                 v9 = v12;

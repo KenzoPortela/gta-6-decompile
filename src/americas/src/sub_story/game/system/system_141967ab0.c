@@ -99,7 +99,7 @@ L_b6:
         v8 = 0;
     }
     if ((uint32_t)v8 == a1->f0x10_32) {
-        sub_141967df0((void *)a1 + 16, ((uint32_t)v8 > 1 ? (uint32_t)v8 >> 1 : 1) + (uint32_t)v8, __noarg);
+        ((void (*)(FD_ANYARGS))sub_141967df0)((void *)a1 + 16, ((uint32_t)v8 > 1 ? (uint32_t)v8 >> 1 : 1) + (uint32_t)v8, __noarg);
         v8 = a1->f0x14_32;
     }
     v18 = (void *)a1->f0x18_64;

@@ -648,7 +648,7 @@ struct s_14188fa90_0 *sub_14188fa90(struct s_14188fa90_0 *a1, struct s_14188fa90
         v8 = v7;
     } else {
         v9 = v7 >> 1;
-        sub_140054850((void *)v6 + 32, (v7 > 1 ? v9 : 1) + v7, (uint8_t)v9);
+        ((void (*)(FD_ANYARGS))sub_140054850)((void *)v6 + 32, (v7 > 1 ? v9 : 1) + v7, (uint8_t)v9);
         v8 = v6->f0x24_32;
     }
     v10 = (void *)v6->f0x28_64;

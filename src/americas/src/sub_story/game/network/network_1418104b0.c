@@ -20,7 +20,7 @@ void sub_1418104b0(struct s_1418104b0_0 *a1)
     if (*(int32_u *)&g_148ef7ab0 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
         sub_1455db8cc(&g_148ef7ab0);
         if (*(uint32_u *)&g_148ef7ab0 == -1) {
-            sub_140bbed00(&g_148ef79b0,   &v1,   &v2);
+            ((struct s_140bbed00_0 * (*)(FD_ANYARGS))sub_140bbed00)(&g_148ef79b0,   &v1,   &v2);
             v3 = concat256_128(v1, v2);
             v4 = v_eq32x8(v3, v3);
             *(v256_u *)g_148ef7a30 = v4;

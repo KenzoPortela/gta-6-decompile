@@ -9,7 +9,7 @@ struct class_146620890 *sub_141a847d0(void)
 {
     struct class_146620890 *v1;
 
-    v1 = (struct class_146620890 *)sub_144d9c160(104, 8);
+    v1 = (struct class_146620890 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(104, 8);
     if (v1 != NULL) {
         ((struct class_146620890 *)(v1))->ctor();
     }
@@ -22,14 +22,14 @@ struct class_146620890 *class_146620890::ctor()
 
     this->f0x8_32 = 0xffff0040;
     this->f0xc_8 = 1;
-    this->vt = (void *)&g_146620890;
+    this->vt = ((struct class_146620890_vtbl *)((void *)&g_146620890));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
     v2 = *(uint64_u *)v1;
     if (v2 == 0) {
-        *(v256_u *)((void *)this + 20) = v256(0, 0, 0, 0);
+        *(v256_u *)(((char *)((void *)this)) + 20) = v256(0, 0, 0, 0);
         this->f0x34_32 = 0;
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -37,7 +37,7 @@ struct class_146620890 *class_146620890::ctor()
         v2 = *(uint64_u *)v1;
     }
     if (v2 == 0) {
-        *(v256_u *)((void *)this + 56) = v256(0, 0, 0, 0);
+        *(v256_u *)(((char *)((void *)this)) + 56) = v256(0, 0, 0, 0);
         this->f0x58_32 = 0;
     }
     return this;

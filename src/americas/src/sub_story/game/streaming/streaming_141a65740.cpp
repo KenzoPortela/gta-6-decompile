@@ -16,7 +16,7 @@ int32_t class_1465f49e0::vf13(struct s_141a65740_1 *a2)
         this->f0x7c_8 = a2->f0x13_8;
         this->f0x74_16 = a2->f0x10_16;
         this->f0x64_32 = v1->f0xc_32;
-        v2 = sub_144d9fb90(v1->f0x34_32, v1->f0x38_64, 0);
+        v2 = ((uint64_t)(sub_144d9fb90(v1->f0x34_32, ((void *)(v1->f0x38_64)), 0)));
         this->f0x58_64 = v2;
         this->f0x68_64 = v1->f0x0_64;
         this->f0x70_32 = *(uint32_u *)v2;

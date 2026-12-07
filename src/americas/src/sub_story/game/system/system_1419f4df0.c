@@ -179,7 +179,7 @@ void sub_1419f4df0(void *a1)
     *(uint16_u *)&local_58[18] = v44;
     *(uint8_t *)&local_58[23] = v45;
     *(uint64_u *)&local_58[24] = 0;
-    sub_140b5a5d0(local_58, 1, (uint8_t)v44);
+    ((void * (*)(FD_ANYARGS))sub_140b5a5d0)(local_58, 1, (uint8_t)v44);
     *(uint8_t *)&local_58[23] = 29;
     *(uint64_u *)&local_58[24] = 0;
     sub_140b5a5d0(local_58, 1);

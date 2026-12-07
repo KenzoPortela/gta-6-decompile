@@ -33,7 +33,7 @@ void sub_1418a9240(struct s_1418a9240_0 *a1, void *a2)
         *(uint128_t *)a2 = *(uint128_t *)a1;
         return;
     }
-    v3 = *(ptr_u *)(*(uint64_u *)&g_14a9e88c0 + (v2 << 3) + 3120);
+    v3 = ((struct s_14000b0e0_35 *)(*(ptr_u *)(*(uint64_u *)&g_14a9e88c0 + (v2 << 3) + 3120)));
     if (v3 == NULL) {
         *(uint128_t *)a2 = *(uint128_t *)a1;
         return;
@@ -45,7 +45,7 @@ void sub_1418a9240(struct s_1418a9240_0 *a1, void *a2)
     if (v5 < v4 && (v6 | v7) != 0) {
         v8 = (void *)v3->f0x0_64;
         if (v8 != NULL) {
-            *(uint128_t *)a2 = *(uint128_u *)(v8 + (uint64_t)v5 * 52);
+            *(uint128_t *)a2 = *(uint128_u *)(((char *)(v8)) + (uint64_t)v5 * 52);
             return;
         }
     }

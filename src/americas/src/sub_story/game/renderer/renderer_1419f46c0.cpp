@@ -18,7 +18,7 @@ int32_t class_146704bb0::vf44()
     v7 = sub_14544ed30((uint32_t)v6, 128);
     v8 = sub_14544ed30((uint32_t)v7, 256);
     this->f0x80_32 = this->f0x80_32 | (uint32_t)v8;
-    sub_140c92be0(this, 0);
+    sub_140c92be0(((struct class_146707380 *)(this)), 0);
     v9 = sub_1419f4750();
     this->f0x98_32 = v9;
     return v9;

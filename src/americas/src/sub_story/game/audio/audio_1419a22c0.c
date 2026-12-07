@@ -358,7 +358,7 @@ void *sub_1419a2c20(struct s_142e7c930_0 *a1, struct s_1419a2c20_1 *a2)
     uint8_t local_b8[146];
 
     sub_14068de80(local_b8, 0x3fffff, 4);
-    if ((uint8_t)sub_14133b300(a2->f0x88_32, local_b8, 4)   == 0) {
+    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_14133b300)(a2->f0x88_32, local_b8, 4)   == 0) {
         return NULL;
     }
     *(uint8_t *)&local_b8[145] = *(uint8_t *)&local_b8[145] & 0xfe;

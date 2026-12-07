@@ -14,5 +14,5 @@ uint64_t class_14654bdc0::vf18(void *a2, uint32_t a3)
     memset(local_428, 0, 1024);
     this->vt->vf19__purecall(this, local_428, 1024);
     v1 = (struct s_141a75fa0_0 *)sub_144f507b0();
-    return sub_141a75f00(v1, a2, a3, ((uint32_t (*)(FD_ANYARGS))this->vt->vf24)(this), local_428);
+    return sub_141a75f00(v1, a2, a3, ((uint32_t (*)(FD_ANYARGS))this->vt->vf24)(this), ((uint64_t)(local_428)));
 }

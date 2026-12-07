@@ -12,7 +12,7 @@ int32_t class_146636ac0::vf28()
     struct s_141ab9a00_32 *v3;
     struct s_141ab9a50_0 *v4;
 
-    v1 = sub_141ab9a50((void *)this + 0x5330);
+    v1 = sub_141ab9a50(((struct s_140180f00_0 *)(((char *)((void *)this)) + 0x5330)));
     if ((uint8_t)v1 == 0) {
         v2 = 0;
     } else {
@@ -35,8 +35,8 @@ int32_t sub_141ab9a50(struct s_141ab9a50_0 *a1)
     uint32_t v2;
 
     v1 = (void *)(a1->f0x78_64 + 16);
-    sub_14515adb0(v1);
+    sub_14515adb0(((struct s_140004b40_0 *)(v1)));
     v2 = (rbx & 0xffffffffffffff00) | ((a1->f0x98_64 == 0) & a1->f0xa2_8);
-    sub_14515ada0(v1);
+    sub_14515ada0(((struct s_140004b40_0 *)(v1)));
     return v2;
 }

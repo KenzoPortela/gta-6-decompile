@@ -18,7 +18,7 @@ struct class_146210750 *class_146210750::ctor(struct s_140bb2c30_34 *a2, uint32_
     v1 = a6;
     v2 = a5;
     ((struct class_146209880 *)((struct class_146209880 *)this))->ctor();
-    this->vt = (void *)&g_146210750;
+    this->vt = ((struct class_146210750_vtbl *)((void *)&g_146210750));
     this->f0xa0_8 = a2->f0x0_8;
     this->f0xa8_64 = 0;
     this->f0xb0_32 = 0;
@@ -33,7 +33,7 @@ struct class_146210750 *class_146210750::ctor(struct s_140bb2c30_34 *a2, uint32_
             v7 = (void *)(v5 + v6);
             if (v7 != NULL) {
                 *(uint64_u *)v7 = 0x3f80000000000000;
-                *(uint32_u *)(v7 + 8) = 0xffffffff;
+                *(uint32_u *)(((char *)(v7)) + 8) = 0xffffffff;
             }
             v6 = v6 + 16;
         } while (v4 != v6);
@@ -44,7 +44,7 @@ struct class_146210750 *class_146210750::ctor(struct s_140bb2c30_34 *a2, uint32_
             v10 = (uint32_t)v8 << 4;
             v11 = 0;
             do {
-                *(uint128_u *)(v5 + v11) = *(uint128_u *)(v9 + v11);
+                *(uint128_u *)(v5 + v11) = *(uint128_u *)(((char *)(v9)) + v11);
                 v11 = v11 + 16;
             } while (v10 != v11);
         }

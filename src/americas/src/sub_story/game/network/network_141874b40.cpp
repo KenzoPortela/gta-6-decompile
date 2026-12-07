@@ -41,7 +41,7 @@ uint64_t class_1461b1a80::vf3(struct s_14127ac00_0 *a2, uint64_t a3, uint32_t a4
     *(uint16_u *)&local_50[4] = 0xff01;
     *(uint32_u *)local_48 = v7;
     *(uint16_u *)&local_48[4] = v2;
-    if ((uint32_t)sub_140592930(&local_84, 4, (v3 & 0xffffffffffffff00) | 5, local_50, v3, v5, v4, local_48) != 0) {
+    if ((uint32_t)sub_140592930(((struct s_14127ac00_0 *)(&local_84)), 4, (v3 & 0xffffffffffffff00) | 5, ((struct s_140063cc0_0 *)(local_50)), v3, v5, v4, ((uint64_t)(local_48))) != 0) {
         v8 = this->f0x18_32;
         if (v8 != 0) {
             v9 = local_84;
@@ -54,14 +54,14 @@ uint64_t class_1461b1a80::vf3(struct s_14127ac00_0 *a2, uint64_t a3, uint32_t a4
             v16 = v13 >> 7;
             for (;;) {
                 v17 = v16 & v10;
-                v18 = v14 + (uint64_t)v17 * 144;
+                v18 = ((char *)(v14)) + (uint64_t)v17 * 144;
                 v19 = *(uint128_t *)v18;
                 v20 = movemask8x16(v_eq8x16(v19, v_shuffle8x16(v15, v15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
                 if (v20 != 0) {
                     v21 = (uint16_t)v20;
                     do {
                         v22 = ctz32(v21);
-                        if (*(uint32_u *)(v18 + ((uint64_t)v22 << 3) + 16) != v9) goto continue_141874cff;
+                        if (*(uint32_u *)(((char *)(v18)) + ((uint64_t)v22 << 3) + 16) != v9) goto continue_141874cff;
                         v23 = (v17 << 4) | v22;
                         if (v23 == -1) goto break_b12;
                         v24 = (uint64_t)v14 + (uint64_t)(v23 >> 4) * 144 + ((uint64_t)(v22 & 0xf) << 3) + 20;
@@ -94,7 +94,7 @@ break_b12:
         *(uint32_u *)local_70 = v6->f0x0_32;
         *(uint8_t *)&local_70[4] = v6->f0x4_8;
         *(uint8_t *)&local_70[5] = v6->f0x5_8;
-        v30 = sub_14100c3a0(a2, a3, a4, local_70, a6, v5, v4, local_68);
+        v30 = sub_14100c3a0(a2, a3, a4, ((struct s_140063cc0_0 *)(local_70)), a6, v5, v4, ((uint64_t)(local_68)));
         return v30;
     }
     this->vt->vf7__purecall(this, local_58);
@@ -109,6 +109,6 @@ break_b12:
     v28 = (uint64_t)local_60;
 L_b8:
     *(uint8_t *)(v28 + 5) = v27;
-    v30 = sub_140592930(a2, a3, a4, v28, local_a8, 4, local_98, local_90);
+    v30 = sub_140592930(a2, a3, a4, ((struct s_140063cc0_0 *)(v28)), local_a8, 4, local_98, local_90);
     return v30;
 }

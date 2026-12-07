@@ -19,7 +19,7 @@ void sub_141b9ea00(struct s_141b9ea70_0 *a1, struct s_141b9ea00_1 *a2, void *a3)
         *(uint32_u *)(v3 + 16) = v2;
         *(uint128_u *)(v3 + 24) = 0;
         *(uint128_u *)(v3 + 36) = 0;
-        sub_1451e87f0(v3 + 52, (uint8_t)v2);
+        ((struct s_1451e87f0_0 * (*)(FD_ANYARGS))sub_1451e87f0)(v3 + 52, (uint8_t)v2);
         *(uint64_u *)(v3 + 64) = 0;
         *(uint64_u *)(v3 + 72) = 0xffffffff;
     }

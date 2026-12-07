@@ -42,7 +42,7 @@ int8_t sub_141b406f0(void *a1, struct s_141b406f0_1 *a2, void *a3, struct s_141b
                     *(uint128_t *)local_118 = *(uint128_t *)((void *)a2 + 64);
                 } else {
                     local_e8 = *(uint128_t *)((void *)a2 + 112);
-                    sub_141b40fc0(v2, a2->f0x330_64, local_118, &local_e8,   &rax);
+                    ((void (*)(FD_ANYARGS))sub_141b40fc0)(v2, a2->f0x330_64, local_118, &local_e8,   &rax);
                 }
             }
         }

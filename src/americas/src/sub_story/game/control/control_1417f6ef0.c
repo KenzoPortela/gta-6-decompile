@@ -105,7 +105,7 @@ void sub_1417f7020(void *a1, struct s_1417f7020_1 *a2)
         v6 = (*(uint32_u *)v5 & 0xf0000000) | (v4 & 0xfffffff);
         *(uint32_u *)v5 = v6;
         *(uint32_u *)v5 = (v6 & 0xefffffff) | (a2->f0x30_32 & 0x10000000);
-        *(ptr_u *)sub_1447adf20(v3, (uint8_t)v4)   = v2;
+        *(ptr_u *)((void * (*)(FD_ANYARGS))sub_1447adf20)(v3, (uint8_t)v4)   = v2;
         *(ptr_u *)(*(uint64_u *)v2 + 8) = v2;
         v7 = *(ptr_u *)v2;
         for (;;) {

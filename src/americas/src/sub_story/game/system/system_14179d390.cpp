@@ -11,7 +11,7 @@ struct class_1461bed90 *sub_14179d390(void)
 {
     struct class_1461bed90 *v1;
 
-    v1 = (struct class_1461bed90 *)sub_144d9c160(176, 8);
+    v1 = (struct class_1461bed90 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(176, 8);
     if (v1 != NULL) {
         ((struct class_1461bed90 *)(v1))->ctor();
     }
@@ -22,9 +22,9 @@ struct class_1461bed90 *class_1461bed90::ctor()
 {
     ((struct class_1461b9c20 *)((struct class_1461b9c20 *)this))->ctor();
     this->f0x58_8 = 6;
-    *(uint128_u *)((void *)this + 96) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 96) = 0;
     this->f0x70_64 = 0;
-    sub_1405d1570((void *)this + 120);
+    sub_1405d1570(((char *)((void *)this)) + 120);
     this->f0x80_64 = 0;
     this->f0x88_32 = 0;
     this->f0x8c_16 = 1;
@@ -32,7 +32,7 @@ struct class_1461bed90 *class_1461bed90::ctor()
     this->f0x94_8 = 0;
     this->f0x98_32 = 0;
     this->f0xa0_32 = 0;
-    this->vt = (void *)&g_1461bed90;
+    this->vt = ((struct class_1461bed90_vtbl *)((void *)&g_1461bed90));
     this->f0x8_64 = (uint64_t)&g_1461bee70;
     this->f0x10_64 = (uint64_t)&g_1461bee80;
     this->f0x18_64 = (uint64_t)&g_1461bee90;

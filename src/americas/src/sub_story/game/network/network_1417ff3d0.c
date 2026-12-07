@@ -84,7 +84,7 @@ void sub_1417ff3d0(struct s_1417ff3d0_0 *a1, struct s_1417ff3d0_1 *a2, struct s_
         *(uint64_u *)&local_88[16] = a1->f0x43b0_64;
         *(uint128_t *)&local_88[64] = *(uint128_t *)((void *)a2 + 16);
         v2 = a1->f0x4354_f32;
-        sub_1417ff4c0(local_88,   &v3);
+        ((void (*)(FD_ANYARGS))sub_1417ff4c0)(local_88,   &v3);
     }
     a3->f0xc_f32 = as_f32((uint32_t)v3) * v2;
     return;
