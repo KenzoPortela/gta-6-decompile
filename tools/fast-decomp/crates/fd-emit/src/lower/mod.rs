@@ -747,7 +747,8 @@ pub(crate) fn low_arg(func: &Function, facts: &Facts<'_>, inst: Inst, index: usi
             && facts.params.is_some_and(|params| {
                 params.iter().any(|p| {
                     p.loc == crate::ParamLoc::Reg(data.reg())
-                        && matches!(p.ty, Some(crate::TypeHint::Int { bits: b, .. } | crate::TypeHint::Bits(b)) if u32::from(b) <= bits)
+                        && (matches!(p.ty, Some(crate::TypeHint::Int { bits: b, .. } | crate::TypeHint::Bits(b)) if u32::from(b) <= bits)
+                            || (p.ty == Some(crate::TypeHint::Float) && func.ty(value).bits() == 128))
                 })
             })
     };

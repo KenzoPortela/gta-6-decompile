@@ -369,7 +369,7 @@ impl FactBuffers {
                     // A position the callee does not read: none of its bits.
                     self.narrow.push((reg, 0));
                 }
-                if let (Loc::Reg(reg), 8 | 16) = (arg.loc, arg.likely_bits) {
+                if let (Loc::Reg(reg), 8 | 16 | 32 | 64) = (arg.loc, arg.likely_bits) {
                     self.narrow_likely.push((reg, arg.likely_bits));
                 }
             }

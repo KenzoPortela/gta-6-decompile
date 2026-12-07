@@ -151,7 +151,8 @@ pub(crate) fn present(
                             // with the callee's likely width where nothing narrower is proven (a
                             // parameter its body does not use: the narrowest).
                             let bits = callee_read_bits(abi, &callee, reg).or_else(|| match callee {
-                                Callee::Summary(..) => likely_read_bits(abi, &callee, reg, Some(8)),
+                                Callee::Summary(..) => likely_read_bits(abi, &callee, reg, Some(8))
+                                    .or_else(|| super::likely_vec_read_bits(abi, &callee, reg)),
                                 _ => None,
                             });
                             match bits {
@@ -719,7 +720,9 @@ fn call_args(
         let value = snapshot_value(func, inst, reg);
         let bits = callee_read_bits(abi, &callee, reg).unwrap_or(0);
         let likely_bits = if bits == 0 {
-            likely_read_bits(abi, &callee, reg, value.and_then(|v| prepared_low_bits(func, v))).unwrap_or(0)
+            likely_read_bits(abi, &callee, reg, value.and_then(|v| prepared_low_bits(func, v)))
+                .or_else(|| super::likely_vec_read_bits(abi, &callee, reg))
+                .unwrap_or(0)
         } else {
             0
         };
@@ -1778,6 +1781,109 @@ fn void_deletes_computation(
     false
 }
 
+/// Whether the integer result register's value at every return is an operand of what the
+/// vector result register returns there (an index or base of the `float` loaded into `xmm0`):
+/// the integer register is then the computation's scratch, not a result beside the `float`.
+fn int_feeds_vec(func: &Function, int: RegId, vec: Option<RegId>) -> bool {
+    let Some(vec) = vec else { return false };
+    let mut feeding: Vec<Inst> = Vec::new();
+    let mut others: Vec<(Inst, Inst)> = Vec::new();
+    for t in func.blocks().filter_map(|b| func.terminator(b)) {
+        if func.op(t) != Op::Return {
+            continue;
+        }
+        let (Some(i), Some(v)) = (snapshot_value(func, t, int), snapshot_value(func, t, vec)) else {
+            return false;
+        };
+        if i != v && feeds(func, i, v) {
+            feeding.push(i);
+        } else {
+            others.push((i, v));
+        }
+    }
+    if feeding.is_empty()
+        || !others.iter().all(|&(i, v)| {
+            feeding.contains(&i) && matches!(func.op(v), Op::Const | Op::ConstWide | Op::ZExt)
+        })
+    {
+        return false;
+    }
+    let mut uses = fd_ir::Uses::new();
+    uses.compute(func);
+    let only_returned = |v: Inst| {
+        uses.users(v).all(|u| matches!(func.op(u), Op::Return | Op::Jump | Op::Branch))
+            && (func.op(v) != Op::ZExt || uses.count(func.args(v)[0]) == 1)
+    };
+    func.blocks()
+        .filter_map(|b| func.terminator(b))
+        .filter(|&t| func.op(t) == Op::Return)
+        .filter_map(|t| snapshot_value(func, t, vec))
+        .all(only_returned)
+}
+
+/// Whether `reg` holds at every return a 32- or 64-bit value zero-extended into the register
+/// (`movss` or `movsd` from memory: a `float` or `double` in the low lane), directly or through
+/// the arguments of the edges into the return block.
+fn low_lane_at_every_exit(func: &Function, reg: RegId) -> bool {
+    let low = |v: Inst| {
+        (func.op(v) == Op::ZExt && matches!(func.ty(func.args(v)[0]).bits(), 32 | 64))
+            || (func.op(v) == Op::Const && func.inst(v).imm() == 0)
+    };
+    let mut any = false;
+    for t in func.blocks().filter_map(|b| func.terminator(b)) {
+        if func.op(t) != Op::Return {
+            continue;
+        }
+        let Some(v) = snapshot_value(func, t, reg) else { return false };
+        if low(v) {
+            any = true;
+            continue;
+        }
+        if func.op(v) != Op::Param {
+            return false;
+        }
+        let Some(block) = func.inst_block(v) else { return false };
+        let Some(index) = func.block_params(block).position(|p| p == v) else { return false };
+        for pred in func.blocks() {
+            for edge in func.block_succs(pred) {
+                if func.edge_target(edge) == block {
+                    match func.edge_args(edge).get(index) {
+                        Some(&arg) if low(arg) => {}
+                        _ => return false,
+                    }
+                }
+            }
+        }
+        any = true;
+    }
+    any
+}
+
+fn feeds(func: &Function, from: Inst, to: Inst) -> bool {
+    let reaches = |start: Inst, target: Inst, through_loads: bool, found: &mut Vec<Inst>| {
+        let mut stack = vec![start];
+        let mut seen = 0;
+        while let Some(v) = stack.pop() {
+            if v == target {
+                return true;
+            }
+            seen += 1;
+            if seen > 64 || matches!(func.op(v), Op::Call | Op::CallDef | Op::Param | Op::EntryReg) {
+                continue;
+            }
+            if through_loads && func.op(v) == Op::Load {
+                found.push(v);
+                continue;
+            }
+            stack.extend_from_slice(func.args(v));
+        }
+        false
+    };
+    let mut loads = Vec::new();
+    reaches(to, Inst::NONE, true, &mut loads);
+    loads.iter().any(|&l| func.args(l).iter().any(|&a| reaches(a, from, false, &mut Vec::new())))
+}
+
 /// Whether leaving `reg` out of the returns would leave computation out of the text (the rule of
 /// [`void_deletes_computation`] for that register alone).
 fn computed_for(
@@ -1925,7 +2031,10 @@ fn decide_result(
             // register; a heuristic either way.
             out.notes.push("integer and vector result registers both written at every exit");
             let float = vec.is_some_and(|reg| crate::types::float_at_every_exit(func, reg));
-            if float && int.is_some_and(|reg| crate::types::leftover_at_every_exit(func, reg)) {
+            let feeds = int.is_some_and(|reg| int_feeds_vec(func, reg, vec));
+            if (float || feeds && vec.is_some_and(|reg| low_lane_at_every_exit(func, reg)))
+                && (feeds || int.is_some_and(|reg| crate::types::leftover_at_every_exit(func, reg)))
+            {
                 vec
             } else if computed_for(func, cfg, vec, marks, walk, dead)
                 && !computed_for(func, cfg, int, marks, walk, dead)

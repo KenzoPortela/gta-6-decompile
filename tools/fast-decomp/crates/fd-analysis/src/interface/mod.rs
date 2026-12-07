@@ -308,6 +308,29 @@ pub fn likely_read_bits(abi: &AbiDesc, callee: &Callee, reg: RegId, prepared: Op
     }
 }
 
+/// How many low bits of the vector argument register `reg` the callee of a call likely reads:
+/// 32 or 64 when its presented parameter there is a `float` or a `double` (`ParamShape::narrow`,
+/// `ParamShape::double`), whatever a call without a summary it passes the register on to may
+/// read. Presentation only, like [`likely_read_bits`]: a wrapper that hands a `float` on
+/// presents it as one.
+pub fn likely_vec_read_bits(abi: &AbiDesc, callee: &Callee, reg: RegId) -> Option<u16> {
+    let k = abi.int_args.len() + abi.vec_args.iter().position(|&r| r == reg)?;
+    match callee {
+        Callee::Summary(s, _) if s.known && s.params.present & (1 << k) != 0 => {
+            if s.params.unused & (1 << k) != 0 {
+                None
+            } else if s.params.double & (1 << k) != 0 {
+                Some(64)
+            } else if s.params.narrow & (1 << k) != 0 {
+                Some(32)
+            } else {
+                None
+            }
+        }
+        _ => None,
+    }
+}
+
 /// Where an argument or parameter lives.
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 pub enum Loc {
