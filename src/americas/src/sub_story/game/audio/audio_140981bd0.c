@@ -51,7 +51,7 @@ void sub_140981bd0(void *a1, struct s_140981bd0_1 *a2)
             if ((v4->f0x94_8 & 1) != 0) {
                 v5 = (void *)sub_144e3bfa0(v4);
                 v6 = (struct s_140982000_0 *)sub_144e8f430(v5, *(uint32_u *)&g_14999af8c);
-                if (v6 != NULL) {
+                if (__builtin_expect(!!(v6 != NULL), 0)) {
                     if ((uint8_t)sub_140982000(v6, a1, a2) != 0) {
                         return;
                     }
@@ -62,7 +62,7 @@ void sub_140981bd0(void *a1, struct s_140981bd0_1 *a2)
     local_70 = 0;
     sub_140981ea0(&local_74, a2, &local_70);
     v7 = (struct s_140981bd0_33 *)local_70;
-    if (v7 == NULL) {
+    if (__builtin_expect(!!(v7 == NULL), 1)) {
         return;
     }
     if (v7->f0x38_16 == 0) {
@@ -251,7 +251,7 @@ int32_t sub_140982000(struct s_140982000_0 *a1, void *a2, struct s_140982000_2 *
     int32_t v9;
 
     v1 = a1->f0x30_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     v2 = (int16_t)a3->f0x92_16;

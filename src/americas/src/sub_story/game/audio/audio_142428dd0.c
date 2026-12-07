@@ -13,7 +13,7 @@ void sub_142428dd0(void *a1, uint128_t a2, float a3, int32_t a4)
     v2 = v1 + 88;
     *(float_u *)(v1 + 124) = a3;
     sub_144ef0d70(v2, a2, a2);
-    if ((*(uint8_t *)(v1 + 112) & 1) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(v1 + 112) & 1) == 0), 0)) {
         sub_145350910(v2, insert128(0x3f800000, as_u32(1.0f - a3), 0, 32), *(uint32_u *)&g_149f13f40); return;
     }
     return;

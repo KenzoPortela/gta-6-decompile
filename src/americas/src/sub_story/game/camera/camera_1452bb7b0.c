@@ -24,7 +24,7 @@ void sub_1452bb7b0(struct s_1452bb7b0_0 *a1, uint32_t a2)
     v10 = (v9 >> 32) | v9;
     v11 = v10 + 1;
     v12 = v11 >> 4;
-    if (v10 < 31) {
+    if (__builtin_expect(!!(v10 < 31), 0)) {
         v13 = (void *)a1 + 32;
         v14 = 1;
     } else {

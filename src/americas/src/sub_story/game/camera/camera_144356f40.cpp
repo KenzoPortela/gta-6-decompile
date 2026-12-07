@@ -105,7 +105,7 @@ void class_1465e8a90::dtor()
         this->f0xa0_64 = 256;
         ((struct class_1465e22a0 *)((struct class_1465e22a0 *)this))->dtor(); return;
     }
-    if (v1->f0x14_8 == 1) {
+    if (__builtin_expect(!!(v1->f0x14_8 == 1), 0)) {
         v2 = v1->f0x8_64;
         if (v2 != 0) {
             ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 144);
@@ -114,7 +114,7 @@ void class_1465e8a90::dtor()
     v1->f0x20_16 = 0;
     v1->f0x8_64 = 0;
     v1->f0xd_64 = 0;
-    if (v1->f0x24_8 == 1) {
+    if (__builtin_expect(!!(v1->f0x24_8 == 1), 0)) {
         v3 = v1->f0x18_64;
         if (v3 != 0) {
             sub_144d9c130(v3);

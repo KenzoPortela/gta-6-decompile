@@ -13,10 +13,10 @@ int8_t sub_141b41620(struct s_141b41620_0 *a1)
     struct s_141b41620_34 *v4;
 
     v1 = (struct s_141b41620_32 *)a1->f0x7d0_64;
-    if (v1->f0x137_8 != 1) {
+    if (__builtin_expect(!!(v1->f0x137_8 != 1), 1)) {
         return 0;
     }
-    if ((a1->f0xa98_8 & 1) != 0) {
+    if (__builtin_expect(!!((a1->f0xa98_8 & 1) != 0), 0)) {
         return 1;
     }
     v2 = (struct s_141b41620_33 *)a1->f0x5f0_64;

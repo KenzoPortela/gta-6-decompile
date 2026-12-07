@@ -34,7 +34,7 @@ int32_t sub_141b3ce40(uint64_t a1, struct s_141b3ce40_1 *a2, uint64_t a3, uint64
     v4 = (struct s_141b3ce40_34 *)local_30;
     v5 = local_28;
     v6 = v4->f0x0_32;
-    if ((v6 & 0x1e) > 9) {
+    if (__builtin_expect(!!((v6 & 0x1e) > 9), 0)) {
         if ((v6 >> 9) & 1) {
             sub_141a1bbd0(v4);
         } else {

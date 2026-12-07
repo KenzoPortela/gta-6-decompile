@@ -13,7 +13,7 @@ void *sub_145d52c90(void *a1)
     v2 = *(ptr_u *)&g_14abb9ae0;
     v3 = a1 + 560;
     v4 = v1 * 560 + (uint64_t)v2;
-    if ((uint64_t)v3 != v4) {
+    if (__builtin_expect(!!((uint64_t)v3 != v4), 0)) {
         v5 = a1 + 583;
         do {
             v6 = v3 - 8;
@@ -33,8 +33,8 @@ void *sub_145d52c90(void *a1)
             v3 = v3 + 560;
             v5 = v5 + 560;
         } while ((uint64_t)v3 != v4);
-        v1 = *(uint32_u *)&g_14abb9adc;
         v2 = *(ptr_u *)&g_14abb9ae0;
+        v1 = *(uint32_u *)&g_14abb9adc;
     }
     v10 = (uint32_t)v1 - 1;
     v11 = (uint64_t)v10 * 560;

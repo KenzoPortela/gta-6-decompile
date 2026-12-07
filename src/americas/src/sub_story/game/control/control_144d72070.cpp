@@ -10,14 +10,14 @@
 
 void class_14673cb10::vf11(uint32_t a2, struct s_140aa0d40_1 *a3)
 {
-    uint32_t v1;
+    int32_t v1;
     uint8_t local_1c[1];
     uint8_t local_1b[1];
     uint8_t local_1a[1];
     uint8_t local_19[1];
 
     v1 = a2 - 4;
-    if (v1 > 3) {
+    if (__builtin_expect(!!(v1 > 3), 0)) {
         if (a2 < 4) {
             ((struct class_14673d360 *)((struct class_14673d360 *)this))->vf11(a2, a3); return;
         }

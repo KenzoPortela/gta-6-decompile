@@ -27,7 +27,7 @@ int32_t sub_145356660(struct s_145356660_0 *a1)
     }
     v2 = a1->f0x98_32;
     v3 = (void *)a1->f0xa0_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v4 = 0;
     } else {
         v5 = v3;
@@ -46,16 +46,16 @@ int32_t sub_145356660(struct s_145356660_0 *a1)
     v6 = (uint32_t)v4;
     for (;;) {
         v7 = *(ptr_u *)(v3 + (v6 << 4) + 8);
-        if (((uint32_t (*)(FD_ANYARGS))VCALL(v7, 6))(v7)   == 133 && (v7->f0xa4_8 & 1) != 0 && (v7->f0x88_8 & 1) != 0) {
+        if (__builtin_expect(!!(((uint32_t (*)(FD_ANYARGS))VCALL(v7, 6))(v7)   == 133 && (v7->f0xa4_8 & 1) != 0 && (v7->f0x88_8 & 1) != 0), 0)) {
             if ((uint8_t)sub_144c9ea00(v7) != 0) break;
         }
-        if ((uint32_t)v4 == v2) {
+        if (__builtin_expect(!!((uint32_t)v4 == v2), 0)) {
             v6 = v2;
             v8 = v2;
         } else {
             v8 = (uint32_t)v4 + 1;
             for (;;) {
-                if (v8 >= v2) {
+                if (__builtin_expect(!!(v8 >= v2), 0)) {
                     if (v8 == v2) {
                         v6 = v2;
                         v8 = v2;
@@ -68,7 +68,7 @@ int32_t sub_145356660(struct s_145356660_0 *a1)
                 v8 = v8 + 1;
             }
         }
-        if ((v6 << 4) + (uint64_t)v3 == ((uint64_t)a1->f0x98_32 << 4) + a1->f0xa0_64) {
+        if (__builtin_expect(!!((v6 << 4) + (uint64_t)v3 == ((uint64_t)a1->f0x98_32 << 4) + a1->f0xa0_64), 1)) {
             return v1;
         }
         v4 = v8;
@@ -92,12 +92,12 @@ int8_t sub_145356780(uint32_t a1, void *a2)
             v4 = *(ptr_u *)(a2 + v3);
             v5 = (void *)v4->f0x0_64;
             v6 = *(uint64_u *)(v5 + 16);
-            if (v6 != (uint64_t)class_146712db0__vf2) {
+            if (__builtin_expect(!!(v6 != (uint64_t)class_146712db0__vf2), 0)) {
                 if (((uint8_t (*)(FD_ANYARGS))((fn_t)v6))(v4)   == 0) goto continue_b7;
                 v5 = (void *)v4->f0x0_64;
             } else if ((uint8_t)sub_144d9db40(v4->f0x18_64) == 0) goto continue_b7;
             v7 = *(uint64_u *)(v5 + 24);
-            if (v7 != (uint64_t)sub_140488d40) {
+            if (__builtin_expect(!!(v7 != (uint64_t)sub_140488d40), 0)) {
                 v8 = ((fn_t)v7)(v4);
             } else {
                 v8 = sub_14526ac00(v4->f0x18_64);

@@ -126,9 +126,9 @@ void class_146310f80::sub_142a42640()
     uint8_t local_18[12];
 
     v1 = this->f0x1c4_32;
-    if (v1 != -1) {
-        *(ptr_u *)local_18 = (void *)&g_146316e70;
+    if (__builtin_expect(!!(v1 != -1), 0)) {
         *(uint32_u *)&local_18[8] = v1;
+        *(ptr_u *)local_18 = (void *)&g_146316e70;
         sub_14583eed0(this->f0x80_32, local_18);
         this->f0x1c4_32 = 0xffffffff;
     }
@@ -141,7 +141,7 @@ struct s_141b18100_0 *sub_142a42690(struct class_1463112e0 *a1)
     uint64_t v2, v3;
 
     v1 = (struct s_141b18100_0 *)sub_1419e99a0(((struct s_14050c330_0 *)(a1)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return v1;
     }
     v2 = a1->f0x1f0_64;

@@ -287,7 +287,7 @@ uint64_t class_1465bce70::sub_144217f90()
     uint64_t v1;
     uint128_t v2, v5, v8;
     void *v3;
-    uint32_t v4;
+    int32_t v4;
     float v6, v7, v9;
 
     v1 = this->sub_1442180f0();
@@ -300,7 +300,7 @@ uint64_t class_1465bce70::sub_144217f90()
         if (this->f0x90_8 != 0) {
             return (uint64_t)v3;
         }
-        if ((this->f0x50_8 & 1) == 0) {
+        if (__builtin_expect(!!((this->f0x50_8 & 1) == 0), 0)) {
             v3 = (void *)this->f0x78_64;
             if (((v3 != NULL) & (this->f0x70_64 != 0)) != 1) {
                 v5 = sub_145210d50(*(uint32_u *)(this->f0x8_64 + 60), insert128(v2, as_u32((float)(int64_t)(uint64_t)v4), 0, 32), 0.0, insert128(v2, as_u32((float)(int64_t)(uint64_t)this->f0x9c_32), 0, 32), 0, 0x3f800000);
@@ -314,7 +314,7 @@ uint64_t class_1465bce70::sub_144217f90()
             }
         } else {
             v3 = (void *)this->f0x68_64;
-            if (((v3 != NULL) & (this->f0x60_64 != 0)) != 1) {
+            if (__builtin_expect(!!(((v3 != NULL) & (this->f0x60_64 != 0)) != 1), 1)) {
                 v8 = sub_145210d50(*(uint32_u *)(this->f0x8_64 + 60), insert128(v2, as_u32((float)(int64_t)(uint64_t)v4), 0, 32), 0.0, insert128(v2, as_u32((float)(int64_t)(uint64_t)this->f0x98_32), 0, 32), 0, 0x3f800000);
                 v3 = (void *)this->f0x8_64;
                 v9 = *(float_u *)(((char *)(v3)) + 64);
@@ -350,9 +350,9 @@ int8_t class_1465bce70::sub_1442180f0()
     void *v4, *v5;
 
     v1 = (struct class_1466416e0 *)this->f0x8_64;
-    if (v1->f0x78_8 != 1 || this->f0x93_8 == 0) {
+    if (__builtin_expect(!!(v1->f0x78_8 != 1 || this->f0x93_8 == 0), 1)) {
         v2 = v1->f0x7c_32;
-        if (v2 == 2) {
+        if (__builtin_expect(!!(v2 == 2), 0)) {
             if ((this->f0x50_8 & 1) != 0) {
                 v3 = 0;
             } else {
@@ -378,7 +378,7 @@ int8_t class_1465bce70::sub_1442180f0()
                 v3 = 0;
             } else {
                 v3 = 1;
-                if (*(uint8_t *)v5 == 0) {
+                if (__builtin_expect(!!(*(uint8_t *)v5 == 0), 0)) {
                     v3 = 0;
                 }
             }
@@ -387,8 +387,8 @@ int8_t class_1465bce70::sub_1442180f0()
         v3 = 0;
     }
 L_b13:
-    this->f0x93_8 = (((v3 ^ 1) & this->f0x92_8) | this->f0x93_8) & 1;
     this->f0x92_8 = v3;
+    this->f0x93_8 = (((v3 ^ 1) & this->f0x92_8) | this->f0x93_8) & 1;
     return v3;
 }
 

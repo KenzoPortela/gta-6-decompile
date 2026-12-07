@@ -11,7 +11,7 @@ void *sub_144e4f2a0(uint32_t a1)
     struct s_144e4f2a0_34 *v3;
 
     v1 = (struct s_144e4f2a0_32 *)sub_144e4f2e0(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_144e4f2a0_33 *)v1->f0x88_64;
         if (v2 != NULL) {
             v3 = (struct s_144e4f2a0_34 *)v2->f0x108_64;

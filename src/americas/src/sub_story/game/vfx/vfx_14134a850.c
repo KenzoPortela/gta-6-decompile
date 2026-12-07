@@ -28,7 +28,7 @@ void sub_14134a850(struct s_14134a850_0 *a1, struct s_140f03010_1 *a2)
         do {
             v5 = *(ptr_u *)(v2 + v4);
             if (v5 == NULL) goto continue_b5;
-            if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 0))(v5)   != 0) {
+            if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v5, 0))(v5)   != 0), 0)) {
                 sub_140f03010(v5, a2);
             } else {
                 sub_1454d37b0(v5, a2);
@@ -38,7 +38,7 @@ void sub_14134a850(struct s_14134a850_0 *a1, struct s_140f03010_1 *a2)
         } while (v3 != v4);
     }
     v6 = a1->f0x114_32;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         v7 = (void *)a1->f0x118_64;
         v8 = (uint64_t)v6 << 3;
         v9 = 0;
@@ -65,7 +65,7 @@ void sub_14134a850(struct s_14134a850_0 *a1, struct s_140f03010_1 *a2)
         } while (v13 != v14);
     }
     v16 = a1->f0x104_32;
-    if (v16 == 0) {
+    if (__builtin_expect(!!(v16 == 0), 1)) {
         return;
     }
     v17 = (void *)a1->f0x108_64;

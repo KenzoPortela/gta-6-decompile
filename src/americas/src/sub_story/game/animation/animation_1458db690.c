@@ -129,8 +129,8 @@ void *sub_1458db8c0(void *a1, void *a2)
 
 struct s_1458db8d0_0 *sub_1458db8d0(struct s_1458db8d0_0 *a1)
 {
-    a1->f0x8_64 = 127;
     a1->f0x0_64 = 0xffffffff00000000;
+    a1->f0x8_64 = 127;
     a1->f0x10_32 = 0;
     a1->f0x1c_32 = 1000;
     a1->f0x28_64 = 127;

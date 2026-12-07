@@ -25,7 +25,7 @@ int32_t sub_1425a3890(uint64_t a1, uint64_t a2)
     } else {
         do {
             rsi = (rsi & 0xffffffffffffff00) | (uint8_t)((uint32_t)a1 == (uint32_t)a2);
-            if ((uint32_t)a1 == (uint32_t)a2) {
+            if (__builtin_expect(!!((uint32_t)a1 == (uint32_t)a2), 1)) {
                 return rsi;
             }
             v1 = (uint32_t)sub_1425a3870(a1);

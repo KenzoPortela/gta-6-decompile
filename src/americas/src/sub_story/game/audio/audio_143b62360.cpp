@@ -34,7 +34,7 @@ int32_t class_14652d1a0::vf4(struct s_1400095e0_32 *a2)
         }
         v11 = *(uint32_u *)(((char *)(v8)) + 4);
         v12 = ((char *)(v8)) + 8;
-        if (*(int32_u *)v12 < v11) {
+        if (__builtin_expect(!!(*(int32_u *)v12 < v11), 0)) {
             *(uint32_u *)v12 = v11;
         }
         v13 = *(uint32_u *)(((char *)(v8)) + 12);

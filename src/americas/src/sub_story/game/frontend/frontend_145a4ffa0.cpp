@@ -21,7 +21,7 @@ void class_146515040::sub_145a4ffd0()
 
     this->f0x124_32 = 0;
     v1 = (void *)this->f0x128_64;
-    if ((uint64_t)this + 304 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)this + 304 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x120_32 = 4;

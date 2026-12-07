@@ -45,7 +45,7 @@ int32_t class_146263340::vf163(struct s_141f9d3f0_1 *a2)
     if (v5 == NULL || v6 == NULL) {
         return 0;
     }
-    if ((uint8_t)sub_144e52860(v5->f0x9c_32) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e52860(v5->f0x9c_32) == 0), 1)) {
         if ((uint8_t)sub_144e52860(v6->f0x9c_32) == 0 && v7 >= v9 && v6->f0x30_8 == v5->f0x30_8) {
             return v8;
         }
@@ -70,7 +70,7 @@ int8_t class_146263340::vf164(uint64_t a2, void *a3)
     v5 = this->f0xf8_f32;
     v6 = v_fmul32x4(v4, v4);
     v7 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7)));
-    if (v7 > v5 * v5) {
+    if (__builtin_expect(!!(v7 > v5 * v5), 0)) {
         this->f0xf8_f32 = f32_sqrt(v7);
     }
     this->f0x112_8 = this->f0x112_8 | 8;

@@ -27,7 +27,7 @@ void sub_1455c0b00(struct s_1455c0b00_0 *a1)
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;
-    if ((uint64_t)a1 + 16 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)a1 + 16 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x0_32 = 8;

@@ -16,7 +16,7 @@ void sub_14592bee0(struct s_14592bee0_0 *a1)
     sub_14592bf20(a1->f0x14_32, a1->f0x18_64);
     a1->f0x14_32 = 0;
     v1 = a1->f0x18_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x10_32 = 0;
@@ -29,7 +29,7 @@ void sub_14592bf20(uint32_t a1, void *a2)
     uint64_t v1, v2;
     void *v3;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return;
     }
     v1 = (uint64_t)a1 << 3;

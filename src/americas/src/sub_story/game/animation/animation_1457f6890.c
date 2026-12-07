@@ -10,7 +10,7 @@ void sub_1457f6890(uint32_t a1)
     uint32_t v2;
 
     v1 = (struct s_1457f6890_32 *)sub_1450572a0(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x10_32;
         if ((v2 >> 13) & 1) {
             v1->f0x10_32 = v2 & 0xffffdfff;

@@ -11,7 +11,7 @@ int8_t sub_141fc40d0(uint64_t a1, struct s_141fc40d0_1 *a2)
     uint8_t v2;
 
     v1 = (struct s_141fc40d0_32 *)sub_144f93d60(a2->f0x24_32, a2->f0x28_64, 145);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x20_32 == 1;

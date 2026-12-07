@@ -23,7 +23,7 @@ int8_t sub_140b87b80(uint32_t a1)
     struct s_140b87b80_35 *v23;
 
     v1 = (struct s_140b87b80_32 *)sub_144db6340(a1);
-    if ((v1->f0x6b1_8 & 0x10) == 0) {
+    if (__builtin_expect(!!((v1->f0x6b1_8 & 0x10) == 0), 1)) {
         return 2;
     }
     v2 = v1->f0x6b8_32;
@@ -60,7 +60,7 @@ int8_t sub_140b87b80(uint32_t a1)
                     v22 = (void *)v10->f0x18_64;
                     v23 = *(ptr_u *)(v22 + ((uint64_t)*(uint32_u *)(v12 + (uint64_t)(v21 >> 4) * 144 + ((uint64_t)(v20 & 0xf) << 3) + 20) << 3));
                     if (v23 == NULL) goto L_b16;
-                    if (v23->f0xb8_32 != 0) {
+                    if (__builtin_expect(!!(v23->f0xb8_32 != 0), 1)) {
                         return 1;
                     }
                     goto L_b16;

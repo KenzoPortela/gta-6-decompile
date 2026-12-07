@@ -17,13 +17,13 @@ uint64_t sub_140d01190(struct s_140d01190_0 *a1, uint64_t a2)
     *(uint64_u *)&local_18[8] = a2;
     v1 = sub_144e3ab00(a1, local_18, sub_143278f30);
     v2 = *(ptr_u *)&g_14849b890;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = v2->f0x8_64;
         v4 = a1->f0x0_64;
         v5 = a1->f0x8_64;
         if (v4 == 0) {
-            *(uint16_u *)&local_18[4] = v2->f0x16_16;
             *(uint32_u *)local_18 = v2->f0x12_32;
+            *(uint16_u *)&local_18[4] = v2->f0x16_16;
             v1 = ((fn_t)v5)(v3, local_18, 1, 0);
         } else {
             *(uint16_u *)&local_18[4] = v2->f0x16_16;

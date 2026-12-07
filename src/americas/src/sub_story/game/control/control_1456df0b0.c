@@ -24,7 +24,7 @@ void sub_1456df0b0(struct s_1456df0b0_0 *a1, struct s_1456df0b0_1 *a2, void *a3,
 
     *(uint128_u *)a1 = 0;
     v1 = (struct s_1456df0b0_32 *)a2->f0x0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 7))(v1)   == 0) {
             local_88 = *(uint128_t *)a3;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 27))(v1, &local_88, a4)   == 0) {
@@ -50,8 +50,8 @@ void sub_1456df0b0(struct s_1456df0b0_0 *a1, struct s_1456df0b0_1 *a2, void *a3,
                 *(uint64_u *)&local_c8[8] = 0;
                 local_98 = *(uint128_t *)a3;
                 sub_1456df0b0(local_d8, local_c8, &local_98, &local_b8);
-                v9 = *(uint64_u *)local_d8;
                 v10 = *(uint64_u *)&local_d8[8];
+                v9 = *(uint64_u *)local_d8;
                 if ((v9 | v10) != 0) {
                     v11 = local_b8;
                     v12 = v_fsub32x4(v11, *(uint128_u *)a3);
@@ -91,7 +91,7 @@ void sub_1456df0b0(struct s_1456df0b0_0 *a1, struct s_1456df0b0_1 *a2, void *a3,
         if (v17 == NULL) {
             return;
         }
-        if (((uint8_t (*)(FD_ANYARGS))VCALL(v17, 0))(v17, 0x5b7e886d)   == 0) {
+        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v17, 0))(v17, 0x5b7e886d)   == 0), 1)) {
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v17, 13))(v17, a3, a4)   == 0) {
                 return;
             }
@@ -116,8 +116,8 @@ void sub_1456df0b0(struct s_1456df0b0_0 *a1, struct s_1456df0b0_1 *a2, void *a3,
                 *(uint64_u *)&local_c8[8] = v25;
                 local_a8 = *(uint128_t *)a3;
                 sub_1456df0b0(local_d8, local_c8, &local_a8, &local_b8);
-                v26 = *(uint64_u *)local_d8;
                 v27 = *(uint64_u *)&local_d8[8];
+                v26 = *(uint64_u *)local_d8;
                 if ((v26 | v27) == 0) goto continue_b20;
                 v28 = local_b8;
                 v29 = v_fsub32x4(v28, *(uint128_u *)a3);
@@ -137,7 +137,7 @@ void sub_1456df0b0(struct s_1456df0b0_0 *a1, struct s_1456df0b0_1 *a2, void *a3,
         }
         a1->f0x0_64 = v19;
         a1->f0x8_64 = v20;
-        if ((v19 | v20) == 0) {
+        if (__builtin_expect(!!((v19 | v20) == 0), 1)) {
             return;
         }
     }

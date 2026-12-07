@@ -17,7 +17,7 @@ void sub_145a85a30(void)
     if (*(uint8_t *)&g_149974d7c == 0) {
         v1 = *(uint64_u *)&g_1499aad98;
         *(uint8_t *)&g_149974d7c = 1;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             sub_145b1a910();
         }
         sub_145a85a70();

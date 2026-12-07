@@ -11,7 +11,7 @@ void sub_141fc4180(struct s_141fc4180_0 *a1, uint8_t a2, float a3)
     float v4, v6, v7, v8, v13, v15, v16;
     bool v12;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 1)) {
         a1->f0xc_32 = 0;
         v1 = a1->f0x8_32;
         if (v1 != 0) {
@@ -25,13 +25,13 @@ void sub_141fc4180(struct s_141fc4180_0 *a1, uint8_t a2, float a3)
             }
             v2 = v3;
         }
-        if (a3 == 0.0f) {
+        if (__builtin_expect(!!(a3 == 0.0f), 0)) {
             a1->f0x18_32 = 0x3f800000;
             return;
         }
         v4 = a3 * 1000.0f;
         v5 = (uint32_t)sub_144dc06c0(v2);
-        if (((v5 == 0) | (!f32_lessgreater(v4, 0.0f) & !f32_unordered(v4, 0.0f))) == 0) {
+        if (__builtin_expect(!!(((v5 == 0) | (!f32_lessgreater(v4, 0.0f) & !f32_unordered(v4, 0.0f))) == 0), 0)) {
             v6 = (float)(int64_t)(uint64_t)v5 / v4;
             v7 = as_f32((uint32_t)~(int32_t)-(int32_t)(v6 < 0.0f) & as_u32(f32_min_x86(1.0f, v6)));
         } else {

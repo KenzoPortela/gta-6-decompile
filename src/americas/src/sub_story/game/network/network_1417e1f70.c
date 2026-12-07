@@ -7,7 +7,7 @@ int8_t sub_1417e1f70(void *a1, void *a2)
     bool v1;
 
     v1 = *(uint32_u *)a1 == 1;
-    if (v1) {
+    if (__builtin_expect(!!(v1), 0)) {
         memcpy(a2, a1 + 16, 224);
     }
     return v1;

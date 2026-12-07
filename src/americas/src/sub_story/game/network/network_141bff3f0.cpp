@@ -54,7 +54,7 @@ void sub_141bff3f0(struct s_141bff3f0_0 *a1)
     uint8_t local_258[16];
     uint8_t local_240[8];
 
-    if (a1->f0x2bad_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x2bad_8 != 1), 1)) {
         return;
     }
     v1 = sub_144fd53c0();
@@ -71,7 +71,7 @@ void sub_141bff3f0(struct s_141bff3f0_0 *a1)
     sub_141bff700(((struct s_140068730_0 *)(a1)), ((struct s_140001550_33 *)(local_240)), ((struct s_14065f9a0_0 *)(local_258)));
     v5 = *(uint32_u *)&local_240[4];
     v6 = *(uint64_u *)&local_258[8];
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         v7 = *(uint32_u *)&local_258[4];
         if (v7 != 0) {
             *(uint64_u *)&local_2d8[40] = v6;
@@ -174,7 +174,7 @@ void sub_141bff700(struct s_141bff700_0 *a1, struct s_141bff700_1 *a2, struct s_
     *(uint64_u *)local_1d8 = 50;
     sub_141bffa00(a1, ((struct s_140001550_33 *)(local_1d8)));
     v1 = *(uint32_u *)&local_1d8[4];
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (uint64_t)local_258 + ((uint64_t)v1 << 3) + 128;
@@ -200,7 +200,7 @@ void sub_141bff700(struct s_141bff700_0 *a1, struct s_141bff700_1 *a2, struct s_
                     v11 = ((struct s_141042800_32 *)(*(ptr_u *)&local_258[32]));
                     v9 = (uint8_t)sub_142de8600(((void *)(v11->f0xe8_64)), v11->f0xf0_16);
                 }
-                if (*(uint8_t *)(*(uint64_u *)&local_258[32] + 208) != 1) {
+                if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)&local_258[32] + 208) != 1), 0)) {
                     v10 = 0;
                 } else {
                     v12 = *(ptr_u *)&local_258[32];
@@ -317,7 +317,7 @@ void sub_141bffa00(struct s_141bffa00_0 *a1, struct s_141bffa00_1 *a2)
                             v11 = ((uint64_t)(sub_140083360(v10->f0x20_32)));
                             if (v11 != 0) {
                                 v12 = (uint64_t)v5 << 3;
-                                if (v5 != 0) {
+                                if (__builtin_expect(!!(v5 != 0), 0)) {
                                     v13 = 0;
                                     for (;;) {
                                         if (*(uint64_u *)(((char *)((void *)a2)) + v13 + 8) == v11) goto L_b10;

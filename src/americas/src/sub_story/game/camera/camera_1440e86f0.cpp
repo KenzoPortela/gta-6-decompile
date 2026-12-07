@@ -42,22 +42,22 @@ int32_t class_1465a6570::vf27(uint32_t a2, uint32_t a3)
                 sub_1440e8990(this);
                 return 0;
             }
-            if (a3 != 0) {
+            if (__builtin_expect(!!(a3 != 0), 0)) {
                 return 0;
             }
             sub_1440e8920(this);
             return 0;
         case 2:
-            if (a3 == 2) {
+            if (__builtin_expect(!!(a3 == 2), 0)) {
                 v1 = 0;
                 this->f0xc4_8 = this->f0xc4_8 | 0x20;
                 return v1;
             }
-            if (a3 == 1) {
+            if (__builtin_expect(!!(a3 == 1), 0)) {
                 sub_1440e89f0(this);
                 return 0;
             }
-            if (a3 != 0) {
+            if (__builtin_expect(!!(a3 != 0), 1)) {
                 return 0;
             }
             sub_1408d0550(((struct class_1463ca1c0 *)(this)));
@@ -167,8 +167,8 @@ void sub_1440e8920(struct class_1465a6570 *a1)
     uint8_t local_20[16];
 
     sub_144ecf9d0(((struct class_1463ca1c0 *)(a1)));
-    *(uint64_u *)local_20 = 0x3f00000000000000;
     *(uint64_u *)&local_20[8] = 0;
+    *(uint64_u *)local_20 = 0x3f00000000000000;
     v1 = (struct s_140aefa20_0 *)a1->f0x10_64;
     local_48 = 0;
     local_38 = 0x3f00000000000000;

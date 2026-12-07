@@ -18,7 +18,7 @@ void sub_140f0b800(struct s_140f0b800_0 *a1)
 
     a1->f0x6e_8 = 0;
     v1 = (struct s_140318010_0 *)sub_144da31b0((void *)a1 + 56);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_140318010(v1, 0x7585d45d); return;
     }
     return;

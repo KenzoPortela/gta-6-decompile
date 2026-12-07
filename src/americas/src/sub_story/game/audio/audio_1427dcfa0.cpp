@@ -61,7 +61,7 @@ uint64_t class_1462f10c0::vf8()
     uint64_t v1;
 
     v1 = sub_1459af8c0(((void *)(this->f0x20_64)));
-    if (this->f0x38_8 == 0) {
+    if (__builtin_expect(!!(this->f0x38_8 == 0), 0)) {
         return this->sub_1427dd150();
     }
     return v1;

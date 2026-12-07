@@ -12,7 +12,7 @@ void sub_14067ecd0(struct s_14067ecd0_0 *a1, struct s_14067ecd0_1 *a2, struct s_
     uint128_t v2, v3, v4, v5;
     uint8_t local_30[8];
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         a3->f0x0_64 = 0;
     } else {
         v1 = a2->f0x186_32;
@@ -45,7 +45,7 @@ int8_t sub_14067edb0(uint32_t a1, void *a2)
 
     v1 = (struct s_14067edb0_32 *)sub_144d9f7c0(a1);
     v2 = (struct s_14067edb0_33 *)v1->f0x2328_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v2 = (struct s_14067edb0_33 *)v1->f0x2680_64;
         if (v2 == NULL) {
             return 0;

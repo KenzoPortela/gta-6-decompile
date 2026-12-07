@@ -42,7 +42,7 @@ int32_t class_1465d5cf0__vf4(uint64_t a1, struct s_1442ea900_1 *a2)
                 } while (v6 != v7);
             }
             v3 = (struct s_1442ea900_34 *)v3->f0x28_64;
-            if (v3 == NULL) {
+            if (__builtin_expect(!!(v3 == NULL), 1)) {
                 return 0;
             }
         }

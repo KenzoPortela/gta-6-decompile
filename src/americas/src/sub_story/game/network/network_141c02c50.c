@@ -18,11 +18,11 @@ void sub_141c02c50(struct s_141c02c50_0 *a1, struct class_1463e30f0 *a2)
         v4 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         v3 = (void *)sub_144d9c140(8, (uint64_t)v4 << 3);
         v5 = a1->f0x44_32;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             memcpy(v3, a1->f0x48_64, (uint64_t)v5 << 3);
         }
         v6 = a1->f0x48_64;
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             sub_144d9c130(v6);
         }
         a1->f0x48_64 = (uint64_t)v3;

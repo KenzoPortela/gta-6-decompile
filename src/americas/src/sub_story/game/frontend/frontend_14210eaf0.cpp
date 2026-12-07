@@ -19,7 +19,7 @@ uint64_t class_146665ff0::vf31()
     }
     v2 = v1->f0x9c_32;
     v1 = (struct s_14210eaf0_32 *)sub_144dd7540(v2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return (uint64_t)v1;
     }
     if ((*(uint8_t *)(((char *)((void *)v1)) + 1361) & 8) != 0 || (*(uint8_t *)(((char *)((void *)v1)) + 1367) & 0x40) != 0) {

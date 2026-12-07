@@ -19,7 +19,7 @@ int32_t sub_1459810d0(struct s_1459810d0_0 *a1)
         do {
             v5 = (uint32_t)*(uint64_u *)((void *)a1 + v4 + 240) & 0x40;
             v2 = v5 >> 6;
-            if (v5 != 0) {
+            if (__builtin_expect(!!(v5 != 0), 1)) {
                 return v2;
             }
             v4 = v4 + 384;

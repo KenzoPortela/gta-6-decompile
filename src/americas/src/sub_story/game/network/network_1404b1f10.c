@@ -15,7 +15,7 @@ void *sub_1404b1f10(struct s_1404b1f10_0 *a1, void *a2)
     uint128_t local_38;
 
     v1 = VCALL(a1, 57)(a1);
-    if (v1 == 0 || (a1->f0x112_8 & 2) != 0) {
+    if (__builtin_expect(!!(v1 == 0 || (a1->f0x112_8 & 2) != 0), 0)) {
         *(uint128_t *)a2 = *(uint128_t *)sub_140420340(a1);
     } else {
         local_58 = *(uint128_t *)(v1 + 112);

@@ -9,13 +9,13 @@ int32_t sub_143dfeda0(void *a1, struct s_143dfeda0_1 *a2)
     uint128_t xmm0;
     struct s_143dfeda0_32 *v1;
     uint64_t v2, v6;
-    uint32_t v3;
+    int32_t v3;
     uint128_t v4;
     int32_t v5;
     float v7;
     double v8;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return 1;
     }
     v1 = (struct s_143dfeda0_32 *)a2->f0x0_64;
@@ -57,7 +57,7 @@ int32_t sub_143dfeda0(void *a1, struct s_143dfeda0_1 *a2)
             break;
         case 7:
             v6 = a2->f0x8_64;
-            if ((int64_t)v6 > -1) {
+            if (__builtin_expect(!!((int64_t)v6 > -1), 0)) {
                 v4 = insert128(xmm0, as_u32((float)(int64_t)v6), 0, 32);
             } else {
                 v7 = (float)(int64_t)(((uint32_t)v6 & 1) | (v6 >> 1));

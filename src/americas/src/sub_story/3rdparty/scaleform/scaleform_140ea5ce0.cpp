@@ -30,7 +30,7 @@ void *sub_140ea5d20(void *a1, void *a2)
     uint64_t v1, v2;
     void *v3, *v4;
 
-    if (a1 == a2) {
+    if (__builtin_expect(!!(a1 == a2), 1)) {
         return a1;
     }
     v1 = *(int32_u *)&g_1493f3590;
@@ -61,7 +61,7 @@ void sub_140ea5dc0(struct s_140ea5dc0_0 *a1, struct class_1461f7650 *a2)
     struct s_140ea5dc0_37 *v15;
 
     v1 = (struct s_140ea5dc0_32 *)a1->f0xab8_64;
-    if (v1->f0x24_32 != 0) {
+    if (__builtin_expect(!!(v1->f0x24_32 != 0), 0)) {
         v2 = 0;
         do {
             v3 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_14abbe8c8));

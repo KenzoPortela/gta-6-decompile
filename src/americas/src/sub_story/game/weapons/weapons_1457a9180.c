@@ -4,7 +4,7 @@
 
 void sub_1457a9180(void *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         VCALL(a1, 0)(a1, 1); return;
     }
     return;

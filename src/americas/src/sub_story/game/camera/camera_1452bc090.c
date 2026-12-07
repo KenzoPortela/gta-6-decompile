@@ -12,7 +12,7 @@ uint64_t sub_1452bc090(struct s_1452bc090_0 *a1, struct s_1452bc090_1 *a2)
 
     v1 = atomic_add32((uint64_t)&a2->f0x8_32, 1);
     v2 = (struct s_1452bc090_0 *)a2->f0x10_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_1400199d0(v2, a2);
     }
     a2->f0x10_64 = (uint64_t)a1;

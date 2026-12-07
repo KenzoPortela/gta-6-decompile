@@ -20,10 +20,10 @@ uint64_t class_146638320__vf4(struct class_146638320 *self, void *a2, void *a3, 
     int64_t v10;
 
     v1 = self->f0x40_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = v1;
         v3 = (struct s_14180dfc0_32 *)self->f0x10_64;
-        if (v3 == NULL) {
+        if (__builtin_expect(!!(v3 == NULL), 0)) {
             return v2;
         }
         v4 = *(uint64_u *)(v3->f0x10_64 + 32);
@@ -34,7 +34,7 @@ uint64_t class_146638320__vf4(struct class_146638320 *self, void *a2, void *a3, 
     }
     v5 = (void *)self + 32;
     sub_14515adb0(v5);
-    if ((uint32_t)a4 == 0) {
+    if (__builtin_expect(!!((uint32_t)a4 == 0), 0)) {
         return sub_14515ada0(v5);
     }
     a4 = (uint32_t)a4;
@@ -42,7 +42,7 @@ uint64_t class_146638320__vf4(struct class_146638320 *self, void *a2, void *a3, 
     v7 = 0;
     for (;;) {
         v8 = a2 + (v6 << 3);
-        if (*(uint64_u *)v8 == 0) {
+        if (__builtin_expect(!!(*(uint64_u *)v8 == 0), 0)) {
             v9 = (struct s_1456e9e70_0 *)self->f0x18_64;
             v10 = sub_1456e9e70(v9, *(uint32_u *)(a3 + (v6 << 2)));
             if (v10 < 0) {

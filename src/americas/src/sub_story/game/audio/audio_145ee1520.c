@@ -13,7 +13,7 @@ struct s_145ee1520_0 *sub_145ee1520(struct s_145ee1520_0 *a1)
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 4);
         v4 = 0;
         do {

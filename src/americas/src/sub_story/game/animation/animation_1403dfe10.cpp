@@ -5,7 +5,7 @@
 
 void class_14655f6c0::vf1(uint128_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
     void *v2;
 
     v1 = this->f0x20_32;

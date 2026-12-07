@@ -8,8 +8,8 @@ void *sub_144e4c850(uint32_t a1, uint8_t a2)
 {
     void *v1;
 
-    if ((a2 & 8) == 0) {
-        if ((a2 & 7) != 1) {
+    if (__builtin_expect(!!((a2 & 8) == 0), 0)) {
+        if (__builtin_expect(!!((a2 & 7) != 1), 1)) {
             return NULL;
         }
         if (*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 2585) == 0) {

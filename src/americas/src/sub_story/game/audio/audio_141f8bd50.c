@@ -22,15 +22,15 @@ void sub_141f8bd50(uint32_t a1, uint32_t a2)
         do {
             if (v5 != NULL) {
                 v5->f0x0_8 = 255;
-                v5->f0x1_32 = 0xaaaaaaaa;
                 v5->f0x5_16 = 0;
+                v5->f0x1_32 = 0xaaaaaaaa;
                 memset((void *)v5 + 7, 0, 8192);
             }
             v5 = (void *)v5 + 8199;
             v6 = v6 - 8199;
         } while (v6 != 0);
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     *(uint16_u *)&g_14764b588 = a1;

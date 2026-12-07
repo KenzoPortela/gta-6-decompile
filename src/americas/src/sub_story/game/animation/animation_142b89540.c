@@ -15,7 +15,7 @@ int32_t sub_142b89540(struct s_142b89540_0 *a1)
     struct s_142b89540_32 *v2;
     struct s_144ef62d0_0 *v3;
 
-    if (a1->f0xfa_8 != 0) {
+    if (__builtin_expect(!!(a1->f0xfa_8 != 0), 1)) {
         return 0;
     }
     v1 = a1->f0x9c_32;

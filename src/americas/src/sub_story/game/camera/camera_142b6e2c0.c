@@ -21,7 +21,7 @@ void sub_142b6e2c0(struct s_142b6e2c0_0 *a1, struct class_1463b0070 *a2)
     if (v1 != 0) {
         v2 = (void *)a2 + 1984;
         v3 = (uint64_t)v1 << 2;
-        if (a1->f0x18_32 < v1) {
+        if (__builtin_expect(!!(a1->f0x18_32 < v1), 0)) {
             a1->f0x18_32 = v1;
         }
         memcpy((void *)a1 + 32, v2, v3);

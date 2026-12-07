@@ -27,13 +27,13 @@ struct class_1465460e0 *sub_1407eca90(struct s_1407eca90_0 *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = v1->f0x0_64;
     local_10 = v3;
-    if (((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1), 0)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_10 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_10 < v4)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
-            v1 = (struct s_1407eca90_32 *)a1->f0x0_64;
             v3 = local_10;
+            v1 = (struct s_1407eca90_32 *)a1->f0x0_64;
         }
     }
     v6 = (struct class_1465460e0 *)sub_1407ecb20(((struct s_1407ecb30_0 *)(v3 + 8)), ((struct s_1407ecb30_1 *)(v1->f0x8_64)));
@@ -89,7 +89,7 @@ struct class_1465460e0 *sub_1407ecbd0(struct s_1407ecbd0_0 *a1)
         v1->vt = ((struct class_1465460e0_vtbl *)((void *)&g_1465460e0));
         v3 = atomic_add16((uint64_t)&v1->f0x38_16, 1);
         v4 = (struct class_1465460e0 *)atomic_cas64((uint64_t)&a1->f0x9b0_64, 0, (uint64_t)v1);
-        if (-(uint64_t)v4 != 0) {
+        if (__builtin_expect(!!(-(uint64_t)v4 != 0), 0)) {
             v5 = atomic_add16((uint64_t)&v1->f0x38_16, 0xffff);
             if (v5 == 1) {
                 ((struct class_1461ae0e0 *)((struct class_1461ae0e0 *)v1))->dtor();

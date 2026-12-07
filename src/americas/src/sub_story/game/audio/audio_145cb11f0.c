@@ -27,8 +27,8 @@ void sub_145cb11f0(uint32_t a1)
             v6 = v6 + 528;
         } while (v4 != v6);
     }
-    if (v2 == 0) {
-        if (v1 != NULL) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;
@@ -66,7 +66,7 @@ void sub_145cb11f0(uint32_t a1)
         v9 = v9 + 528;
         if ((uint64_t)v9 == v8) break;
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1); return;
     }
     return;

@@ -13,7 +13,7 @@ void sub_1419118a0(struct s_1419118a0_0 *a1, struct s_1419118a0_1 *a2)
     uint32_t v4;
 
     v1 = (struct s_1419118a0_1 *)a1->f0x40_64;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 1)) {
         return;
     }
     v2 = (struct s_1419118a0_32 *)a2->f0x38_64;

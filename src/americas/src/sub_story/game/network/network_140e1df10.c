@@ -21,18 +21,18 @@ int8_t sub_140e1df40(struct s_140e1df40_0 *a1, struct s_140e1df40_1 *a2)
     void *v3, *v4;
 
     v1 = (uint64_t)a1 | (uint64_t)a2;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 1;
     } else {
-        if (a1 == NULL || a2 == NULL) {
+        if (__builtin_expect(!!(a1 == NULL || a2 == NULL), 0)) {
             return 0;
         }
-        if ((a2->f0x14_8 & 4) != 0) {
+        if (__builtin_expect(!!((a2->f0x14_8 & 4) != 0), 0)) {
             v3 = (void *)a2->f0x28_64;
         } else {
             v3 = (void *)a2 + 40;
         }
-        if ((a1->f0x14_8 & 4) != 0) {
+        if (__builtin_expect(!!((a1->f0x14_8 & 4) != 0), 0)) {
             v4 = (void *)a1->f0x28_64;
         } else {
             v4 = (void *)a1 + 40;

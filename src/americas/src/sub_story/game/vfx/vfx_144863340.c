@@ -13,7 +13,7 @@ uint64_t sub_144863340(struct s_144863340_0 *a1, uint32_t a2)
             return 0;
         }
         v2 = a1->f0x38_32;
-        if (v2 == a2) {
+        if (__builtin_expect(!!(v2 == a2), 0)) {
             v3 = 1;
         L_b16:
             return (uint64_t)&a1->f0x30_32 + (v3 << 3);

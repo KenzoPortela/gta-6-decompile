@@ -11,7 +11,7 @@ uint64_t class_146535930::vf81()
     struct s_141155140_32 *v2;
 
     v1 = (uint32_t)this->f0x155_8 - 3;
-    if (v1 < 2 || (this->f0x154_8 & 1) == 0) {
+    if (__builtin_expect(!!(v1 < 2 || (this->f0x154_8 & 1) == 0), 0)) {
         v2 = (struct s_141155140_32 *)(uint64_t)v1;
     } else {
         v2 = (struct s_141155140_32 *)this->f0x48_64;

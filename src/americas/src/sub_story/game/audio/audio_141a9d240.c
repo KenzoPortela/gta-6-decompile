@@ -26,8 +26,8 @@ void sub_141a9d240(struct s_141a9d240_0 *a1, uint32_t a2, uint32_t a3)
             if (v5 != NULL) {
                 sub_1451fb610(v5, v6);
             }
-            v5 = v5 + 4;
             v6 = v6 + 4;
+            v5 = v5 + 4;
             v7 = v7 - 4;
         } while (v7 != 0);
     }
@@ -64,7 +64,7 @@ void sub_141a9d240(struct s_141a9d240_0 *a1, uint32_t a2, uint32_t a3)
             v26 = v26 - 4;
         } while (v26 != 0);
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xa_16 = a2;

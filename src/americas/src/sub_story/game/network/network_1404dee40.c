@@ -15,13 +15,13 @@ int8_t sub_1404dee40(uint32_t a1)
     uint8_t v4;
 
     v1 = (struct s_1404dee40_32 *)sub_144eda820(a1);
-    if (v1 == NULL || (v1->f0x12_8 & 0x10) == 0) {
+    if (__builtin_expect(!!(v1 == NULL || (v1->f0x12_8 & 0x10) == 0), 1)) {
         v2 = (struct s_1404dee40_33 *)sub_144dc8c00(a1);
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             v3 = (struct s_1404dee40_34 *)sub_143bdebc0(v2->f0x28_64);
             if (v3 != NULL) {
                 v4 = 1;
-                if ((v3->f0x44_8 & 1) != 0) {
+                if (__builtin_expect(!!((v3->f0x44_8 & 1) != 0), 1)) {
                     return v4;
                 }
             }

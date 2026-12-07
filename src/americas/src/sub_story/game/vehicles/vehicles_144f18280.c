@@ -43,7 +43,7 @@ void sub_144f18350(struct s_144f18350_0 *a1, float a2)
 
     a1->f0x2c_f32 = a2;
     v1 = a1->f0x1c_32;
-    if (a2 != -1.0f) {
+    if (__builtin_expect(!!(a2 != -1.0f), 0)) {
         v2 = v1 | 1;
     } else {
         v2 = v1 & 0xfffffffe;

@@ -8,7 +8,7 @@
 void sub_141f8b380(struct s_141f8b380_0 *a1, uint32_t a2)
 {
     void *v1, *v8, *v9, *v11, *v12, *v13, *v18, *v22;
-    uint32_t v2, v3, v14, v15, v16, v20;
+    int32_t v2, v3, v14, v15, v16, v20;
     uint64_t v4, v5, v6, v7, v10, v17, v21;
     uint128_t v19;
 

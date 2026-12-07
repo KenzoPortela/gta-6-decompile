@@ -13,7 +13,7 @@ int32_t sub_1454c26e0(struct s_1454c26e0_0 *a1, void *a2, uint64_t a3)
     struct s_1454c26e0_32 *v5;
 
     v1 = a1->f0x20_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = (void *)a1->f0x18_64;

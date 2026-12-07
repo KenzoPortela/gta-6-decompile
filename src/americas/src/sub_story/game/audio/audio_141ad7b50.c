@@ -11,7 +11,7 @@ void sub_141ad7b50(void *a1)
     struct s_141ad7b50_32 *v1;
     uint32_t v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     v1 = *(ptr_u *)a1;

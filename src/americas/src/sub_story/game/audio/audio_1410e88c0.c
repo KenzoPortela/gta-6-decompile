@@ -13,7 +13,7 @@ float sub_1410e88c0(struct s_1410e88c0_0 *a1)
     uint32_t local_14;
 
     v1 = a1->f0xcc_f32;
-    if (v1 > 0.0f) {
+    if (__builtin_expect(!!(v1 > 0.0f), 0)) {
         v2 = a1->f0xc4_32;
         if ((~v2 & 0x3fffff) != 0) {
             sub_144d9edb0(*(uint32_u *)&g_14a92e7d8, &local_14, v2);

@@ -157,7 +157,7 @@ int8_t class_146635df0::vf9(struct s_1415d5f10_0 *a2, struct s_1445b9bc0_2 *a3)
 
     if (a3->f0x0_64 == (uint64_t)this) {
         v1 = (struct s_1445b9bc0_32 *)a3->f0x8_64;
-        if ((uint32_t)strcmp(((void *)((a2->f0x18_64 & 0xfffffffffffffffc) + 12)), ((void *)((v1->f0x18_64 & 0xfffffffffffffffc) + 12))) == 0 && a2->f0x10_64 == v1->f0x10_64) {
+        if (__builtin_expect(!!((uint32_t)strcmp(((void *)((a2->f0x18_64 & 0xfffffffffffffffc) + 12)), ((void *)((v1->f0x18_64 & 0xfffffffffffffffc) + 12))) == 0 && a2->f0x10_64 == v1->f0x10_64), 0)) {
             v2 = a2->f0x20_32;
             return v2 == v1->f0x20_32;
         }

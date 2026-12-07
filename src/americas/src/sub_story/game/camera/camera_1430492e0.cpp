@@ -18,7 +18,7 @@ int32_t class_1463bbf80::vf21()
     sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = (struct s_1430492e0_32 *)this->f0x10_64;
     v2 = sub_144ef6280(v1->f0x9c_32);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
     } else {
         if ((*(uint8_t *)(v2 + 28) & 0x40) != 0) {

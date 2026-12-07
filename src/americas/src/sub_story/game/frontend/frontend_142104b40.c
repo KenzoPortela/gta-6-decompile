@@ -10,7 +10,7 @@ int8_t class_14664a710__vf4(void)
     struct s_142104b40_33 *v1;
     uint8_t v2;
 
-    if ((*(uint8_t *)(sub_144eb0860() + 341) & 0x20) != 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(sub_144eb0860() + 341) & 0x20) != 0), 0)) {
         v1 = (struct s_142104b40_33 *)sub_145073c10();
         v2 = v1->f0xbee_8 ^ 1;
     } else {

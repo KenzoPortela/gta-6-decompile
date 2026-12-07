@@ -11,7 +11,7 @@ int8_t sub_1406c9a00(void)
     uint32_t v3;
 
     v1 = (struct s_1406c9a00_32 *)sub_1406c9a20();
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = v1->f0x78_32;

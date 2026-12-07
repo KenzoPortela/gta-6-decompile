@@ -44,7 +44,7 @@ void sub_141998070(struct s_141998070_0 *a1, struct s_141998070_1 *a2, void *a3)
             }
             v5 = v10;
             for (;;) {
-                if (*(uint64_u *)(v4 + ((uint64_t)(uint32_t)v5 << 4)) != 0) {
+                if (__builtin_expect(!!(*(uint64_u *)(v4 + ((uint64_t)(uint32_t)v5 << 4)) != 0), 1)) {
                     v11 = v8;
                     goto break_b10;
                 }
@@ -147,7 +147,7 @@ void sub_141998190(struct s_141998190_0 *a1, uint32_t a2)
         v22 = a1->f0x0_32 - 1;
         v23 = (uint32_t)v20 & v22;
         v24 = (struct s_141998190_32 *)(v21 + (v23 << 4));
-        if (v24->f0x0_64 != 0) {
+        if (__builtin_expect(!!(v24->f0x0_64 != 0), 0)) {
             v25 = (void *)(v21 + 16);
             for (;;) {
                 v23 = (uint32_t)(((v23 << 4) + (uint64_t)v25 - v21) >> 4) & v22;

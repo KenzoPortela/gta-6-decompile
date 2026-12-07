@@ -14,8 +14,8 @@ uint64_t sub_142ba6890(struct s_142ba6890_0 *a1, struct s_142ba6890_1 *a2)
     bool v13;
 
     v1 = a1->f0x0_64;
-    v2 = a2->f0x48_32;
     v3 = *(uint32_u *)v1;
+    v2 = a2->f0x48_32;
     v4 = v2 == 0;
     if (((v3 == 0) | v4) != 0) {
         return (v1 & 0xffffffffffffff00) | v4;

@@ -37,7 +37,7 @@ void sub_141dde340(struct s_141dde340_0 *a1, uint32_t a2, struct s_141dde340_2 *
             v12 = v7 + (uint64_t)v11 * 2064;
             v13 = *(uint128_t *)v12;
             v14 = movemask8x16(v_eq8x16(v13, v_shuffle8x16(v9, v9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v14 != 0) {
+            if (__builtin_expect(!!(v14 != 0), 0)) {
                 v15 = v12 + 16;
                 v16 = (uint16_t)v14;
                 do {
@@ -127,7 +127,7 @@ break_b9:
                 v35 = v36 + 1;
             }
             v49 = a1->f0xc_32;
-            if (v49 != v30 * 1392 / 100) {
+            if (__builtin_expect(!!(v49 != v30 * 1392 / 100), 1)) {
                 v50 = ctz32(v48);
                 v51 = (v36 << 4) | v50;
                 *(uint8_t *)(v37 + v50) = v28;
@@ -184,7 +184,7 @@ break_b9:
             *(uint64_u *)((void *)(v65 + v66) + 8) = 0x8080808080808080;
             v66 = v66 + 2064;
         } while (v64 != v66);
-        if (v33 != 0) {
+        if (__builtin_expect(!!(v33 != 0), 1)) {
             v67 = (uint64_t)v33 * 2064 + (uint64_t)v31;
             v68 = v31;
             do {

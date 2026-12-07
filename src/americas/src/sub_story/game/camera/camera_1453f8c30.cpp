@@ -16,7 +16,7 @@ int32_t class_146537530::vf12(struct s_1453f8c30_1 *a2, void *a3, int32_t a4)
     ((void (*)(FD_ANYARGS))sub_14085ca20)(a2->f0x340_64,   &v1);
     v2 = cosf(as_f32((uint32_t)v1) * 0.017453292f);
     v3 = (struct s_1453f8c30_33 *)this->f0x8_64;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = 0;
     } else {
         v5 = a2->f0x25c_f32;

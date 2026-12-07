@@ -14,8 +14,8 @@ int32_t sub_145ed7bd0(uint32_t a1)
     uint32_t v5;
 
     v1 = a1;
-    if (*(uint8_t *)&g_14849fdd3 == 1) {
-        if (*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5184) != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14849fdd3 == 1), 0)) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5184) != 1), 0)) {
             v2 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
             v2->f0x1440_8 = 1;
             v3 = sub_1400063f0();

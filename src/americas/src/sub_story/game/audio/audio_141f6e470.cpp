@@ -17,7 +17,7 @@ int32_t class_1461ced80::vf22(uint32_t a2)
     if (v2 != NULL) {
         v3 = v2->f0xa0_8;
         if (v3 <= 4) {
-            if (((uint32_t)23 >> ((uint32_t)v3 & 0x1f)) & 1) {
+            if (__builtin_expect(!!(((uint32_t)23 >> ((uint32_t)v3 & 0x1f)) & 1), 0)) {
                 return ((uint64_t)v2 & 0xffffffffffffff00) | 1;
             }
         }

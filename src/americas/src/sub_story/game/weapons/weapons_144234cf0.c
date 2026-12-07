@@ -8,7 +8,7 @@ void sub_144234cf0(struct s_144234cf0_0 *a1, uint8_t a2, void *a3, void *a4)
     struct s_144234cf0_32 *v1;
     uint128_t v2, v3, v4;
 
-    if (((a1 == NULL) | (a2 != 2)) == 0) {
+    if (__builtin_expect(!!(((a1 == NULL) | (a2 != 2)) == 0), 0)) {
         v1 = (struct s_144234cf0_32 *)a1->f0x3b8_64;
         v2 = v1->f0x0_32;
         v3 = v1->f0x4_32;

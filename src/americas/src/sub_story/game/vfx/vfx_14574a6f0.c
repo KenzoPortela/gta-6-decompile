@@ -9,7 +9,7 @@ int32_t sub_14574a6f0(uint32_t a1, void *a2, uint64_t a3)
     uint128_t v3, v7;
     void *v6, *v11;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return 0xffffffff;
     }
     v1 = a1 - 1;

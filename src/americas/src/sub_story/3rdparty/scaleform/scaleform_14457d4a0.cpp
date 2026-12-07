@@ -81,8 +81,8 @@ uint64_t class_1466336f0::vf7(void *a2, uint64_t a3)
                 *(uint64_u *)local_2a8 = 0;
                 *(uint64_u *)&local_268[16] = v10;
                 local_284 = v10 + 3;
-                v13 = self->f0x1c_32;
                 *(uint64_u *)&local_268[40] = (uint64_t)v11 << 1;
+                v13 = self->f0x1c_32;
                 *(uint64_u *)&local_268[24] = v13;
                 local_2ad = self->f0x28_8;
                 v14 = local_2ac;
@@ -120,7 +120,7 @@ uint64_t class_1466336f0::vf7(void *a2, uint64_t a3)
                         *(uint128_t *)&local_268[320] = v27;
                         *(uint64_u *)&local_268[56] = v28;
                         *(uint128_t *)&local_268[304] = v19;
-                        if (v28 < *(uint64_u *)&local_268[48]) {
+                        if (__builtin_expect(!!(v28 < *(uint64_u *)&local_268[48]), 0)) {
                             v31 = v_fadd32x4((uint128_t)*(uint64_u *)(local_290 + ((uint64_t)((uint32_t)v29 & 0xfffffffe) << 2) + 44), v31);
                         }
                         v32 = f32_to_i32_trunc(as_f32((uint32_t)v31));

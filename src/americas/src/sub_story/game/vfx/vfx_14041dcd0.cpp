@@ -18,7 +18,7 @@ int32_t class_14639c610::vf6()
     }
     v2 = VCALL(v1, 6)(v1);
     v3 = v2;
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
         v4 = (void *)this->f0x8_64;
         VCALL(v4, 57)(v4, 1);
     }
@@ -26,7 +26,7 @@ int32_t class_14639c610::vf6()
     v6 = VCALL(v5, 7)(v5);
     v7 = (void *)this->f0x8_64;
     v8 = *(ptr_u *)v7;
-    if ((uint8_t)v6 == 0) {
+    if (__builtin_expect(!!((uint8_t)v6 == 0), 1)) {
         v9 = VTCALL(v8, 6)(v7);
         return (v9 & 0xffffffffffffff00) | ((uint8_t)v9 | (uint8_t)v2);
     }

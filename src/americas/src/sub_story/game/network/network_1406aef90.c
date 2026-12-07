@@ -21,7 +21,7 @@ int32_t sub_1406aef90(struct s_1406aef90_0 *a1, void *a2, uint32_t a3)
     }
     v4 = a1->f0x4c_32;
     v5 = v3 - v4;
-    if (v3 <= v4) {
+    if (__builtin_expect(!!(v3 <= v4), 0)) {
         v6 = v4;
         v7 = a3;
         v8 = 0;
@@ -39,7 +39,7 @@ int32_t sub_1406aef90(struct s_1406aef90_0 *a1, void *a2, uint32_t a3)
     if (v6 >= v3) {
         a1->f0x4c_64 = 0;
     }
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         v11 = (void *)a1->f0x20_64;
         v12 = ((uint32_t (*)(FD_ANYARGS))VCALL(v11, 10))(v11, a2, v7);
         a1->f0x54_32 = a1->f0x54_32 + v12;

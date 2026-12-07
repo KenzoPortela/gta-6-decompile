@@ -13,7 +13,7 @@ int32_t sub_14556ac30(struct s_14556ac30_0 *a1, uint64_t a2)
     uint64_t local_20;
 
     v1 = a1->f0x490_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     v2 = v1 - 1;
@@ -28,7 +28,7 @@ int32_t sub_14556ac30(struct s_14556ac30_0 *a1, uint64_t a2)
         v10 = v4 + (uint64_t)v9 * 272;
         v11 = *(uint128_t *)v10;
         v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 0)) {
             v13 = v10 + 16;
             v14 = (uint16_t)v12;
             for (;;) {

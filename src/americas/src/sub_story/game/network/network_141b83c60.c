@@ -8,7 +8,7 @@
 
 void sub_141b83c60(struct s_141b83c60_0 *a1, void *a2)
 {
-    uint16_t v1, v10;
+    int16_t v1, v10;
     void *v2, *v4, *v7, *v8, *v9;
     uint64_t v3, v5, v6, v11, v12;
 
@@ -20,7 +20,7 @@ void sub_141b83c60(struct s_141b83c60_0 *a1, void *a2)
     } else {
         v5 = (uint64_t)v1 << 3;
         v4 = (void *)sub_144d9c140(8, v5 + 128);
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             v6 = 0;
             for (;;) {
                 v7 = v4 + v6;
@@ -43,7 +43,7 @@ void sub_141b83c60(struct s_141b83c60_0 *a1, void *a2)
         *(uint128_u *)(v9 + 104) = 0;
         *(uint64_u *)(v9 + 120) = 0;
         v10 = a1->f0xa_16;
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             v11 = (uint32_t)v10 << 3;
             v12 = 0;
             for (;;) {
@@ -52,7 +52,7 @@ void sub_141b83c60(struct s_141b83c60_0 *a1, void *a2)
                 if (v11 == v12) break;
             }
         }
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             sub_144d9c130(v2);
         }
         a1->f0xa_16 = v1 + 16;

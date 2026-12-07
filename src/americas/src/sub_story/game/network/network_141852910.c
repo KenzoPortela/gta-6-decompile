@@ -14,7 +14,7 @@ void sub_141852910(void *a1, struct s_141852910_1 *a2, struct s_141852910_2 *a3)
 
     *(uint64_u *)a1 = 0x3f8000003f800000;
     *(uint64_u *)(a1 + 8) = 0x3f8000003f800000;
-    if (a2 == NULL && a3 != NULL) {
+    if (__builtin_expect(!!(a2 == NULL && a3 != NULL), 1)) {
         v1 = a3->f0x30_8;
         if (v1 != 4 && v1 != 1) {
             return;

@@ -16,7 +16,7 @@ int32_t sub_1458bd8c0(struct s_14066b190_0 *a1, uint32_t a2)
         v1 = a2;
     } else {
         v2 = (struct s_1458bd8c0_32 *)sub_1458bd8f0(a1);
-        if (v2 == NULL) {
+        if (__builtin_expect(!!(v2 == NULL), 0)) {
             v1 = 0;
         } else {
             v1 = ((uint64_t)v2 & 0xffffffffffffff00) | v2->f0x28_8;
@@ -30,7 +30,7 @@ void *sub_1458bd8f0(struct s_14066b190_0 *a1)
     void *v1;
     uint8_t local_14[4];
 
-    if ((uint8_t)sub_140299090(a1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140299090(a1) == 0), 0)) {
         v1 = NULL;
     } else {
         sub_140b852a0(local_14);

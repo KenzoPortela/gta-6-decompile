@@ -25,19 +25,19 @@ void class_14639a620::dtor()
         VCALL(v1, 0)(v1, 1);
     }
     v2 = (struct s_1416a74e0_32 *)this->f0x88_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         sub_1416a7590(((struct s_1416a7590_0 *)(((char *)((void *)this)) + 80))); return;
     }
     v2->f0x34_32 = 0;
     v3 = v2->f0x38_64;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_144d9c130(v3);
     }
     v2->f0x30_32 = 0;
     v2->f0x38_64 = 0;
     v2->f0x24_32 = 0;
     v4 = v2->f0x28_64;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         sub_144d9c130(v4);
     }
     v2->f0x20_32 = 0;

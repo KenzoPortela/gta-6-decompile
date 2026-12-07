@@ -13,12 +13,12 @@ uint64_t sub_140672850(struct s_140672850_0 *a1)
 
     v1 = a1->f0x70_16;
     v2 = (uint64_t)1 << (a1->f0x72_8 & 0x3f);
-    if (v2 > 8) {
+    if (__builtin_expect(!!(v2 > 8), 0)) {
         v3 = sub_144d9c140(v2, v1 + v2);
         v4 = a1->f0x70_16;
         v5 = (void *)(v3 + v2);
         v6 = v5 - 8;
-        if (v4 == 32) {
+        if (__builtin_expect(!!(v4 == 32), 0)) {
             *(v256_u *)v5 = v256(0, 0, 0, 0);
         } else {
             memset(v5, 0, v4);

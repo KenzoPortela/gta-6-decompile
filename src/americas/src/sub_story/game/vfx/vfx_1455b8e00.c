@@ -21,7 +21,7 @@ uint64_t class_14639b670__vf54(struct class_14639b670 *self)
         }
         if (v2 == (uint64_t)class_14639b670__vf54) goto continue_b4;
         if (v2 != (uint64_t)class_14639dce0__vf54) break;
-        if (v1->f0x35_8 != 0) {
+        if (__builtin_expect(!!(v1->f0x35_8 != 0), 1)) {
             return 0x14503f401;
         }
         v1 = (struct s_1455b8e00_32 *)v1->f0x8_64;

@@ -5,7 +5,7 @@
 
 void sub_144f28bf0(struct s_144f28bf0_0 *a1, uint64_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v6, v7, v9;
     uint16_t v3;
     void *v4, *v5;
@@ -31,10 +31,10 @@ void sub_144f28bf0(struct s_144f28bf0_0 *a1, uint64_t a2)
                 v7 = v7 + 1;
             } while (v7 != 20);
             v6 = v6 + 1;
-            v4 = v4 + 80;
             v5 = v5 + 20;
+            v4 = v4 + 80;
         } while (v6 != v1);
-        if (v1 > 154) {
+        if (__builtin_expect(!!(v1 > 154), 0)) {
             return;
         }
         v2 = v1;

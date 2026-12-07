@@ -17,10 +17,10 @@ void sub_145f1c0b0(struct s_145f1c0b0_0 *a1, uint64_t a2)
 
     v1 = (void *)a1->f0x0_64;
     v2 = a1->f0x8_64;
-    if (v2 != 1) {
+    if (__builtin_expect(!!(v2 != 1), 0)) {
         v3 = a2 << 3;
         v4 = *(ptr_u *)(v1 + v3);
-        if (v4 != NULL) {
+        if (__builtin_expect(!!(v4 != NULL), 0)) {
             v5 = *(uint32_u *)v4;
             *(uint32_u *)v4 = v5 - 1;
             if (v5 == 1) {
@@ -36,7 +36,7 @@ void sub_145f1c0b0(struct s_145f1c0b0_0 *a1, uint64_t a2)
         v9 = a1->f0x8_64 - 1;
     } else {
         v10 = *(ptr_u *)v1;
-        if (v10 != NULL) {
+        if (__builtin_expect(!!(v10 != NULL), 0)) {
             v11 = *(uint32_u *)v10;
             *(uint32_u *)v10 = v11 - 1;
             if (v11 == 1) {

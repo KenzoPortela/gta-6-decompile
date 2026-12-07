@@ -9,11 +9,11 @@ void sub_141b64970(void *a1)
 {
     void *v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return;
     }
     v1 = *(ptr_u *)&g_1498f86c0;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1457dab90(v1);
         sub_140093420(*(uint64_u *)&g_1498f86c0, a1); return;
     }

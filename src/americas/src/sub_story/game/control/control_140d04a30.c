@@ -8,12 +8,12 @@
 void sub_140d04a30(void *a1)
 {
     struct s_140d04a30_32 *v1;
-    uint32_t v2, v5;
+    int32_t v2, v5;
     int32_t v3;
     void *v4;
 
     v1 = *(ptr_u *)a1;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     if (((uint8_t)(uint64_t)v1 & 1) != 0) {
@@ -37,7 +37,7 @@ void sub_140d04a30(void *a1)
         } else {
             if (!(((uint32_t)v3 >> 24) & 1)) {
                 v1->f0x8_32 = (uint32_t)v3 & 0x8ec00000;
-                if (v3 < 0) {
+                if (__builtin_expect(!!(v3 < 0), 0)) {
                     sub_140d05660(v4, v1);
                 }
                 VCALL(v1, 2)(v1, 1); return;

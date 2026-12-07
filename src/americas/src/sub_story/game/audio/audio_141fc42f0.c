@@ -22,7 +22,7 @@ int32_t sub_141fc42f0(uint32_t a1, void *a2, uint64_t a3, void *a4)
     v2 = v1->f0x0_64;
     v3 = v1->f0x8_32;
     v4 = ((uint64_t)a4 - v2) / v3;
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return 0;
     }
     v5 = (void *)v1->f0x28_64;
@@ -50,7 +50,7 @@ int32_t sub_141fc42f0(uint32_t a1, void *a2, uint64_t a3, void *a4)
                 v21 = ctz32(v20);
                 local_58 = v20;
                 v22 = *(uint32_u *)(v19 + (uint64_t)v21 * 40 + 16);
-                if (v22 == 0x1ffff) {
+                if (__builtin_expect(!!(v22 == 0x1ffff), 0)) {
                     v23 = 0;
                 } else {
                     v24 = v22 & 0x1ffff;
@@ -67,7 +67,7 @@ int32_t sub_141fc42f0(uint32_t a1, void *a2, uint64_t a3, void *a4)
                     v26 = 0;
                 } else {
                     v27 = *(uint32_u *)v8;
-                    if ((~v27 & v1->f0x30_32) != 0) {
+                    if (__builtin_expect(!!((~v27 & v1->f0x30_32) != 0), 1)) {
                         v26 = 0;
                     } else if ((v27 & 0x7fe0000) != v9) {
                         v26 = 0;
@@ -91,7 +91,7 @@ int32_t sub_141fc42f0(uint32_t a1, void *a2, uint64_t a3, void *a4)
                 do {
                     v34 = sub_140263e80(*(uint64_u *)(v31 + v33)) == a3;
                     v35 = (__clobbered_r10 & 0xffffffffffffff00) | (uint8_t)v34;
-                    if (v34) {
+                    if (__builtin_expect(!!(v34), 1)) {
                         return v35;
                     }
                     v33 = v33 + 32;

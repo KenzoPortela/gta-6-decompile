@@ -13,8 +13,8 @@ int8_t sub_1420ce770(struct s_1420ce770_0 *a1, void *a2, void *a3, void *a4, uin
     uint8_t local_438[988];
 
     v1 = sub_140b8fe70(a1->f0x4_32, 5);
-    if ((uint32_t)v1 != 1) {
-        if ((uint32_t)v1 != 2) {
+    if (__builtin_expect(!!((uint32_t)v1 != 1), 0)) {
+        if (__builtin_expect(!!((uint32_t)v1 != 2), 0)) {
             *(uint32_u *)a2 = 0;
             return 0;
         }
@@ -58,7 +58,7 @@ int8_t sub_1420ce770(struct s_1420ce770_0 *a1, void *a2, void *a3, void *a4, uin
         *(uint32_u *)&local_438[984] = 0;
         v1 = sub_140b8fe80(a1->f0x4_32, local_438);
         a1->f0x4_32 = 0;
-        if ((uint32_t)v1 == 0) {
+        if (__builtin_expect(!!((uint32_t)v1 == 0), 1)) {
             v2 = a5;
             v3 = *(uint32_u *)&local_438[4];
             v4 = v3 < v2 ? v3 : v2;

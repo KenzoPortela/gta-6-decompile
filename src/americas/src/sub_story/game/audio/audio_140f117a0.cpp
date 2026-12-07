@@ -19,7 +19,7 @@ int32_t class_1464fbe10::vf4(struct s_14004dc20_0 *a2)
 
     v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
     v2 = (struct s_140f117a0_32 *)sub_144e587b0(a2, this->f0x14_32);
-    if (v1 == 0 || v2 == NULL) {
+    if (__builtin_expect(!!(v1 == 0 || v2 == NULL), 0)) {
         v3 = 0;
     } else {
         v4 = this->f0x1c_32;

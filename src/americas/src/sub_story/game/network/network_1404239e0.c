@@ -12,11 +12,11 @@ int8_t sub_1404239e0(uint32_t a1)
     uint8_t v3;
 
     v1 = (struct s_1404239e0_32 *)sub_144fa1860(a1);
-    if (v1 == NULL || (v1->f0x1580_8 & 2) == 0) {
+    if (__builtin_expect(!!(v1 == NULL || (v1->f0x1580_8 & 2) == 0), 1)) {
         v2 = sub_144ef6280(a1);
         if (v2 != 0) {
             v3 = 1;
-            if ((*(uint8_t *)(v2 + 123) & 0x40) != 0 || (*(uint8_t *)(v2 + 263) & 0x40) != 0) {
+            if (__builtin_expect(!!((*(uint8_t *)(v2 + 123) & 0x40) != 0 || (*(uint8_t *)(v2 + 263) & 0x40) != 0), 1)) {
                 return v3;
             }
         }

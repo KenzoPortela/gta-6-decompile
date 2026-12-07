@@ -22,7 +22,7 @@ int8_t sub_1458091f0(struct s_1458091f0_0 *a1)
 
     v1 = a1->f0x9c_32;
     v2 = (struct s_1458091f0_32 *)sub_144fa1860(v1);
-    if (v2 != NULL && (v2->f0xe48_8 & 0x40) != 0) {
+    if (__builtin_expect(!!(v2 != NULL && (v2->f0xe48_8 & 0x40) != 0), 0)) {
         v3 = *(ptr_u *)&g_14ab56e38;
         if (v3 != NULL) {
             local_48 = *(uint128_t *)(v3 + 112);

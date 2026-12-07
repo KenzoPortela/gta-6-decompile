@@ -9,7 +9,7 @@ struct class_1463dacb0 *sub_143211610(void)
     struct class_1463dacb0 *v1;
 
     v1 = (struct class_1463dacb0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(176, 16);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1->f0x8_64 = 0;
         v1->f0x10_32 = 0;
         v1->vt = (void *)&g_1463dacb0;

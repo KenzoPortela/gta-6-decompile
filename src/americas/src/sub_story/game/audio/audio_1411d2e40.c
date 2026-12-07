@@ -25,7 +25,7 @@ int32_t sub_1411d2e40(struct class_146663950 *a1)
     v6 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
     v7 = (struct s_1411d2e40_33 *)sub_144eb3780(*(uint32_u *)(((((v2 >> 22) ^ ((v6 >> 17) & 0x3ff)) | ((v6 & v5) ^ v5)) == 0 ? v4 * v3->f0x8_32 + v3->f0x0_64 : 0) + 156));
     v8 = (rdi & 0xffffffffffffff00) | 1;
-    if (v7 == NULL) {
+    if (__builtin_expect(!!(v7 == NULL), 1)) {
         return v8;
     }
     if (a1->f0x33d_8 != 1) {

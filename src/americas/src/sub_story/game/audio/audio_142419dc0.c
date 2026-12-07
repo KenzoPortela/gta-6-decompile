@@ -9,8 +9,8 @@ uint64_t sub_142419dc0(struct s_14241c9e0_0 *a1, int32_t a2, void *a3)
     uint64_t v1;
     uint64_t local_30;
 
-    if (a2 > -528345461) {
-        if (a2 > 1042114938) {
+    if (__builtin_expect(!!(a2 > -528345461), 0)) {
+        if (__builtin_expect(!!(a2 > 1042114938), 0)) {
             if (a2 == 1042114939) {
                 *(uint32_u *)a3 = 9;
                 v1 = (uint64_t)a1 + 24;
@@ -35,7 +35,7 @@ uint64_t sub_142419dc0(struct s_14241c9e0_0 *a1, int32_t a2, void *a3)
             v1 = (uint64_t)a1 + 32;
         }
     } else if (a2 > -1715413811) {
-        if (a2 == -1715413810) {
+        if (__builtin_expect(!!(a2 == -1715413810), 1)) {
             *(uint32_u *)a3 = 12;
             v1 = (uint64_t)a1 + 8;
         } else {

@@ -35,7 +35,7 @@ void sub_1406bd090(struct s_1406bd090_0 *a1, struct s_1406bd090_1 *a2)
     sub_1406bd100(local_28, v1->f0x1c_32, v1->f0x30_32, a2->f0x18_64);
     sub_1406bd110(local_38, a2->f0x8_64);
     v2 = *(uint32_u *)&local_28[8];
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         *(uint128_u *)a1 = *(uint128_u *)local_38;
     } else {
         v3 = v2 + *(uint32_u *)&local_38[8];

@@ -10,7 +10,7 @@ uint64_t sub_14169b0b0(void *a1, uint16_t a2, struct s_144e6e530_1 *a3)
     uint64_t rax;
     uint64_t v1, v2, v3;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 1)) {
         v1 = ((uint64_t)a2 << 3) - 8;
         v2 = 0;
         for (;;) {

@@ -9,7 +9,7 @@
 
 void sub_1425395a0(struct s_1425395a0_0 *a1, uint32_t a2, struct s_1425395a0_2 *a3)
 {
-    uint32_t v1, v2, v4, v10, v12, v16, v19, v20, v23, v24, v26, v29;
+    int32_t v1, v2, v4, v10, v12, v16, v19, v20, v23, v24, v26, v29;
     void *v3, *v5, *v6, *v7, *v8, *v11, *v13, *v14, *v15, *v17, *v18, *v21, *v22, *v25, *v27, *v28, *v30;
     uint64_t v9;
     struct s_1425395a0_32 *v31, *v32;
@@ -82,7 +82,7 @@ void sub_1425395a0(struct s_1425395a0_0 *a1, uint32_t a2, struct s_1425395a0_2 *
         v30 = v21 + 24;
         *(uint32_u *)v30 = (*(uint32_u *)v30 & v24) | (-(int32_t)(lshr32(v29, v16) & 1) & v23);
     }
-    if (v2 != 0 && a1->f0x14_32 == 0) {
+    if (__builtin_expect(!!(v2 != 0 && a1->f0x14_32 == 0), 1)) {
         v31 = (struct s_1425395a0_32 *)a3->f0x340_64;
         if (v31 != NULL) {
             v32 = (struct s_1425395a0_32 *)sub_144eaa5c0(v31->f0x9c_32);

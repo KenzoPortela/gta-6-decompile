@@ -15,7 +15,7 @@ __regs_t sub_140005030(struct s_140005030_0 *a1, struct s_140005030_1 *a2)
     uint128_t local_28;
 
     v1 = a2->f0x54_32;
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 0)) {
         v2 = a1->f0x28_16;
         v3 = (struct s_140005030_32 *)sub_144da6f80(a1->f0x20_64, v2);
         v4 = v3->f0x4_32;

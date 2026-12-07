@@ -12,7 +12,7 @@ uint64_t sub_144787850(struct s_144dc9cb0_0 *a1, struct class_146677800 *a2, uin
     uint32_t local_14;
 
     v1 = sub_144dc9ca0(a1, a3, a5, &local_14);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         return v1;
     }
     return ((struct class_146677800 *)(a2))->vf23(a4, local_14);

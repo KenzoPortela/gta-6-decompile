@@ -33,7 +33,7 @@ uint64_t class_146207e90::vf3()
     uint8_t local_98[64];
 
     v1 = this->f0x28_32;
-    if ((v1 & 4) == 0) {
+    if (__builtin_expect(!!((v1 & 4) == 0), 1)) {
         if ((v1 & 2) == 0) {
             v2 = this->f0x70_32;
             if (v2 != 0x1ffff) {

@@ -26,8 +26,8 @@ int32_t sub_14086c3a0(struct s_1453fecb0_0 *a1, struct s_14086c3a0_1 *a2)
     v4 = *(uint32_u *)(*(uint64_u *)&g_146cad4f8 + 104);
     v5 = ((v4 >> 16) ^ v4) * 0x85ebca6b;
     v6 = ((v5 >> 13) ^ v5) * 0xc2b2ae35;
-    v7 = (v6 >> 16) ^ v6;
     v8 = (void *)v1->f0x28_64;
+    v7 = (v6 >> 16) ^ v6;
     v9 = (uint8_t)v7 & 0x7f;
     v10 = v7 >> 7;
     for (;;) {
@@ -41,7 +41,7 @@ int32_t sub_14086c3a0(struct s_1453fecb0_0 *a1, struct s_14086c3a0_1 *a2)
                 v16 = ctz32(v15);
                 if (*(uint32_u *)(v12 + ((uint64_t)v16 << 3) + 16) != v4) goto continue_14086c44b;
                 v17 = (v11 << 4) | v16;
-                if (v17 == -1) {
+                if (__builtin_expect(!!(v17 == -1), 1)) {
                     return 0;
                 }
                 v18 = *(ptr_u *)(v1->f0x18_64 + ((uint64_t)*(uint32_u *)(v8 + (uint64_t)(v17 >> 4) * 144 + ((uint64_t)(v16 & 0xf) << 3) + 20) << 3));

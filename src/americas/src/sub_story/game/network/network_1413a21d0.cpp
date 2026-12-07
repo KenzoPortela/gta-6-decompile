@@ -43,7 +43,7 @@ void sub_1413a2240(struct class_146632480 *a1)
             v1 = v1 + 1;
         } while (v1 < a1->f0xa8_64);
     }
-    if (a1->f0xb8_64 != 0) {
+    if (__builtin_expect(!!(a1->f0xb8_64 != 0), 0)) {
         v2 = 0;
         for (;;) {
             v3 = *(ptr_u *)(a1->f0xb0_64 + (v2 << 3));

@@ -29,7 +29,7 @@ uint64_t sub_1450718c0(struct s_1450718c0_0 *a1, uint8_t a2)
     if ((uint8_t)sub_144e52860(v1) == 0) {
         return 0;
     }
-    if ((uint8_t)sub_145071940() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145071940() != 0), 0)) {
         return 0;
     }
     if (a2 == 0) {

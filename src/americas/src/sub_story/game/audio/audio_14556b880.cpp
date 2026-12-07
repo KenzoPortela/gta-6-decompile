@@ -32,7 +32,7 @@ void class_146324ee0::vf0(struct s_141a1d0a0_35 *a2)
         v2 = this->f0x58_32;
         v3 = (void *)this->f0x60_64;
         v4 = v2 << 4;
-        if (v4 == 0) {
+        if (__builtin_expect(!!(v4 == 0), 0)) {
             v5 = 0;
         } else {
             v5 = 0;
@@ -56,7 +56,7 @@ void class_146324ee0::vf0(struct s_141a1d0a0_35 *a2)
         v11 = v8 + 16;
         do {
             v12 = ((struct s_142ad8430_42 *)(*(ptr_u *)(((char *)(v3)) + v11 + 8)));
-            if (v12 != NULL) {
+            if (__builtin_expect(!!(v12 != NULL), 0)) {
                 v13 = (struct s_14556b880_35 *)v12->f0x8_64;
                 v14 = *(uint64_u *)(v13->f0x0_64 + 24);
                 if (v14 != (uint64_t)sub_1456b1090) {
@@ -84,7 +84,7 @@ void class_146324ee0::vf0(struct s_141a1d0a0_35 *a2)
             }
             v19 = v5 + 1;
             for (;;) {
-                if (v19 >= v4) {
+                if (__builtin_expect(!!(v19 >= v4), 0)) {
                     if (v19 == v4) {
                         v19 = v4;
                         break;
@@ -153,7 +153,7 @@ void class_146324ee0::vf0(struct s_141a1d0a0_35 *a2)
             v37 = v23 + 1;
             for (;;) {
                 if (v37 >= v22) {
-                    if (v37 == v22) {
+                    if (__builtin_expect(!!(v37 == v22), 1)) {
                         v37 = v22;
                         break;
                     }

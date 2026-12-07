@@ -7,7 +7,7 @@
 void sub_14461a500(void)
 {
     uint64_t v1, v3;
-    uint32_t v2, v4, v5, v6, v7, v8, v10;
+    int32_t v2, v4, v5, v6, v7, v8, v10;
     bool v9;
 
     v1 = *(uint64_u *)&g_149e384c0;
@@ -19,7 +19,7 @@ void sub_14461a500(void)
     if (v2 == 0) {
         return;
     }
-    if (*(uint32_u *)&g_149e384cc == *(uint32_u *)&g_149e384d0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149e384cc == *(uint32_u *)&g_149e384d0), 0)) {
         return;
     }
     v3 = v2;

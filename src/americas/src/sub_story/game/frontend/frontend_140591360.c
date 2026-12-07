@@ -8,7 +8,7 @@ void *sub_140591360(void *a1)
     void *v1;
     uint8_t local_14[4];
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = NULL;
     } else {
         sub_14066a3d0(local_14);

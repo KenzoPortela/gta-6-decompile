@@ -24,17 +24,17 @@ void *sub_141fd19b0(uint32_t a1, int32_t a2)
     if (v1 == NULL) {
         return NULL;
     }
-    if (a2 < 0 || ((uint32_t)((uint64_t)1551 >> ((uint8_t)a2 & 0x3f)) & 1) == 0) {
+    if (__builtin_expect(!!(a2 < 0 || ((uint32_t)((uint64_t)1551 >> ((uint8_t)a2 & 0x3f)) & 1) == 0), 0)) {
         v2 = (void *)&g_14ab6c948;
     } else {
         v2 = (void *)v1 + (int64_t)*(int32_u *)(g_14670ec90 + ((uint64_t)(uint32_t)a2 << 2)) * 40 + 136;
     }
     v3 = *(ptr_u *)v2;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = v3->f0x18_32;
         if (v4 != 0x1ffff) {
-            v5 = *(ptr_u *)&g_14abbe2e8;
             v6 = v4 & 0x1ffff;
+            v5 = *(ptr_u *)&g_14abbe2e8;
             v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
             if ((~v7 & v5->f0x30_32) == 0) {
                 if ((v7 & 0x7fe0000) == (v4 & 0xfffe0000)) {

@@ -431,7 +431,7 @@ void sub_144790b40(struct s_144790b40_0 *a1, void *a2, void *a3)
         }
         v151 = v139;
     L_b51:
-        if (v135 == a3 && v151 == a2) {
+        if (__builtin_expect(!!(v135 == a3 && v151 == a2), 1)) {
             a1->f0x0_64 = (uint64_t)v13;
             a1->f0x8_64 = (uint64_t)v138;
             return;
@@ -476,7 +476,7 @@ void sub_144790b40(struct s_144790b40_0 *a1, void *a2, void *a3)
             v139 = a2;
         } else {
             v139 = v151 - 72;
-            if (v135 == a3) {
+            if (__builtin_expect(!!(v135 == a3), 1)) {
                 v178 = v13 - 72;
                 if (v151 != v13) {
                     v179 = v151 - 8;
@@ -550,7 +550,7 @@ void sub_144791730(uint64_t a1, uint32_t a2, uint32_t a3, uint8_t a4)
         v2 = (void *)g_149e47998;
         v3 = v1;
         do {
-            if (*(uint64_u *)v2 == a1) {
+            if (__builtin_expect(!!(*(uint64_u *)v2 == a1), 0)) {
                 v4 = v2 + 8;
                 *(uint64_u *)v4 = v_umax32x4((uint128_t)*(uint64_u *)v4, insert128((uint128_t)a2, a3, 32, 32));
                 return;

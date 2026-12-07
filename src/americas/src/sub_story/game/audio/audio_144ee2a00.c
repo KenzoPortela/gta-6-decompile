@@ -13,7 +13,7 @@ void sub_144ee2a00(void *a1, uint32_t a2, void *a3, void *a4)
     uint32_t v1;
     uint64_t v2, v3, v4, v6, v7, v9, v10;
     void *v5;
-    uint8_t v8;
+    int8_t v8;
     uint8_t local_58[24];
     uint8_t local_38[24];
     uint64_t local_20;

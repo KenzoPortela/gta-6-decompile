@@ -53,7 +53,7 @@ int32_t class_1463b57f0::vf98(uint64_t a2)
 
     v1 = self->f0x2940_8;
     v2 = a2;
-    if ((v1 & 2) != 0) {
+    if (__builtin_expect(!!((v1 & 2) != 0), 0)) {
         if ((v1 & 8) != 0) {
             v3 = 0;
             return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
@@ -65,8 +65,8 @@ int32_t class_1463b57f0::vf98(uint64_t a2)
     v4 = (struct s_1412ea6a0_32 *)sub_1412eaab0(((struct s_14006a130_0 *)(self->f0x80_64)));
     if (v4 != NULL) {
         v5 = (struct s_1412ea6a0_33 *)v4->f0x40_64;
-        *(ptr_u *)local_148 = v5;
         *(uint64_u *)&local_148[32] = 0x3f80000000000000;
+        *(ptr_u *)local_148 = v5;
         *(uint64_u *)&local_148[40] = 0x7ea9dfc47ea9dfc4;
         *(uint32_u *)&local_148[48] = 0x313417be;
         v6 = v5->f0x1c_32;
@@ -74,7 +74,7 @@ int32_t class_1463b57f0::vf98(uint64_t a2)
         *(uint64_u *)&local_148[8] = 0xffffffff;
         *(uint64_u *)&local_148[16] = 0xffffffffffffffff;
         v7 = v6 & 0x7fffffff;
-        if (v7 != 0) {
+        if (__builtin_expect(!!(v7 != 0), 1)) {
             *(uint64_u *)&local_188[56] = v7;
             *(uint8_t *)&local_188[47] = a2;
             *(ptr_u *)&local_188[48] = self;
@@ -169,7 +169,7 @@ int32_t class_1463b57f0::vf98(uint64_t a2)
                         rdi = v27;
                         v2 = v34;
                     } else {
-                        if (v35 != 0xffffffffffffffe0 - (uint64_t)v33) {
+                        if (__builtin_expect(!!(v35 != 0xffffffffffffffe0 - (uint64_t)v33), 0)) {
                             v3 = ((uint64_t)v27 & 0xffffffffffffff00) | 1;
                             if (v34 != 0) {
                                 return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
@@ -195,7 +195,7 @@ L_b34:
             for (;;) {
                 v39 = ((struct s_1400535c0_34 *)(*(ptr_u *)(local_188 + (v38 << 3) + 64)));
                 if (v39 == NULL) goto continue_b43;
-                if (((uint32_t (*)(FD_ANYARGS))VCALL(v39, 5))(v39)   == 3) {
+                if (__builtin_expect(!!(((uint32_t (*)(FD_ANYARGS))VCALL(v39, 5))(v39)   == 3), 0)) {
                     if ((uint8_t)sub_1412eaaa0(((struct s_1412eaaa0_0 *)(v39))) != 0) break;
                 }
             continue_b43:

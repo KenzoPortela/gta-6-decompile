@@ -12,7 +12,7 @@ void sub_140fda900(struct s_140fda900_0 *a1)
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x0_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 * 272;
         v4 = 0;
         do {
@@ -21,7 +21,7 @@ void sub_140fda900(struct s_140fda900_0 *a1)
                 *(uint8_t *)v5 = 128;
             }
             v6 = v5 + 1;
-            if (!sub_overflow_s8(0, *(uint8_t *)v6)) {
+            if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v6)), 0)) {
                 *(uint8_t *)v6 = 128;
             }
             v7 = v5 + 2;
@@ -85,7 +85,7 @@ void sub_140fda900(struct s_140fda900_0 *a1)
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x8_64 = 0;

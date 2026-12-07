@@ -28,7 +28,7 @@ __regs_t class_14647bf90::vf1(struct s_14002dec0_36 *a2)
     local_18 = rdi;
     local_20 = rbx;
     v1 = (struct s_14203d9f0_32 *)sub_144f96a30(a2->f0x80_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return __regs(  (uint64_t)v1,   xmm0);
     }
     v2 = (struct s_14203d9f0_33 *)v1->f0x10_64;

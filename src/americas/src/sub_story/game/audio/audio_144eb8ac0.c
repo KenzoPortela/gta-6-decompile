@@ -19,7 +19,7 @@ int8_t sub_144eb8ac0(struct s_144eb8ac0_0 *a1, uint32_t a2)
         return 0;
     }
     v3 = *(uint64_u *)(a1->f0x0_64 + 240);
-    if (v3 != (uint64_t)sub_144e05fe0) {
+    if (__builtin_expect(!!(v3 != (uint64_t)sub_144e05fe0), 0)) {
         v4 = ((fn_t)v3)(a1, a2);
     } else {
         v4 = sub_144e05fe0(a1, a2);

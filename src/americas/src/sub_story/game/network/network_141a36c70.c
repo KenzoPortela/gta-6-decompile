@@ -25,7 +25,7 @@ struct s_141a36c70_0 *sub_141a36c70(struct s_141a36c70_0 *a1)
 struct s_141a36ce0_0 *sub_141a36ce0(struct s_141a36ce0_0 *a1)
 {
     a1->f0x0_32 = 0x3f800000;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {

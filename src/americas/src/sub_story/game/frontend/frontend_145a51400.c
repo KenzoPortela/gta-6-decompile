@@ -13,11 +13,11 @@ void sub_145a51400(struct s_145a51400_0 *a1)
 
     v1 = (void *)sub_144d9c140(8, 128);
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         memcpy(v1, a1->f0x8_64, (uint64_t)v2 << 4);
     }
     v3 = a1->f0x8_64;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_144d9c130(v3);
     }
     a1->f0x8_64 = (uint64_t)v1;

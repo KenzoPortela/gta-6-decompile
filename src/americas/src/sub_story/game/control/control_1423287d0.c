@@ -16,8 +16,8 @@ struct s_1423287d0_0 *sub_1423287d0(struct s_1423287d0_0 *a1)
     sub_144dd57c0(local_38, 0, sub_140004380, 0, 0);
     *(ptr_u *)&local_38[24] = (void *)sub_144fd1ab0;
     *(uint128_u *)((void *)a1 + 464) = *(uint128_u *)local_38;
-    a1->f0x1e0_64 = *(uint64_u *)&local_38[16];
     a1->f0x1e8_64 = *(uint64_u *)&local_38[24];
+    a1->f0x1e0_64 = *(uint64_u *)&local_38[16];
     a1->f0x1f0_64 = 0;
     return a1;
 }

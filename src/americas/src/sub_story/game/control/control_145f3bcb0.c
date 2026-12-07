@@ -13,10 +13,10 @@ void sub_145f3bcb0(void *a1)
     void *v4;
 
     v1 = *(ptr_u *)a1;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
-    if (((uint8_t)(uint64_t)v1 & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)(uint64_t)v1 & 1) != 0), 0)) {
         *(ptr_u *)a1 = (void *)v1 - 1;
     } else {
         v2 = v1->f0x8_32;
@@ -26,7 +26,7 @@ void sub_145f3bcb0(void *a1)
         v3 = v2 - 1;
         v1->f0x8_32 = v3;
         v4 = (void *)(v1->f0x20_64 & 0xfffffffffffffffc);
-        if (((uint32_t)v3 & 0x3fffff) == 0) {
+        if (__builtin_expect(!!(((uint32_t)v3 & 0x3fffff) == 0), 0)) {
             if (!(((uint32_t)v3 >> 24) & 1)) {
                 v1->f0x8_32 = (uint32_t)v3 & 0x8ec00000;
                 if (v3 <= -1) {

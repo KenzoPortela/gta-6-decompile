@@ -203,7 +203,7 @@ void sub_142cb9960(void *a1)
                     } else {
                         local_f0 = sub_144d9c140(8, v12 << 7);
                     }
-                    if (v9 != 0) {
+                    if (__builtin_expect(!!(v9 != 0), 1)) {
                         v13 = (struct s_142cb9960_33 *)local_e8;
                         v14 = ((uint32_t)v9 << 7) + (uint64_t)v13;
                         v15 = (struct s_142cb9960_34 *)local_f0;

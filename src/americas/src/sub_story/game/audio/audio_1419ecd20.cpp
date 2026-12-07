@@ -60,7 +60,7 @@ uint64_t sub_1419ecd20(uint64_t a1, struct s_1419ecd20_1 *a2, struct s_1419ecd20
     *(uint64_u *)&local_b8[40] = 0;
     sub_1452f6e20(((struct s_1452f6e20_0 *)(local_b8)), v7, v10, ((void *)(v9)), v8);
     v11 = ((uint64_t)(sub_144fb42c0(&g_149e487e0, ((struct s_140252dd0_1 *)(local_b8)))));
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         v12 = *(float_u *)v11;
         if (v12 >= 0.0f) {
             v13 = *(float_u *)(((char *)(sub_145105480(a2))) + 16);
@@ -153,7 +153,7 @@ uint64_t sub_1419ecd20(uint64_t a1, struct s_1419ecd20_1 *a2, struct s_1419ecd20
         sub_1452f6e20(((struct s_1452f6e20_0 *)(local_b8)), v51, v54, ((void *)(v53)), v52);
         v55 = *(uint32_u *)sub_144fb42c0(&g_149e487d8, ((struct s_140252dd0_1 *)(local_b8)));
         sub_145802570(a3, v55, v50);
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             v56 = v1 == 2;
             if (v1 == 7) {
                 v57 = 50.0f;

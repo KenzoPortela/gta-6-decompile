@@ -25,7 +25,7 @@ uint64_t class_146408570::vf32(uint32_t a2, struct s_141187eb0_0 *a3)
     uint128_t local_58;
     uint128_t local_48;
 
-    if (a2 == 1) {
+    if (__builtin_expect(!!(a2 == 1), 1)) {
         v1 = (rax & 0xffffffffffffff00) | 1;
     } else {
         v2 = 1;

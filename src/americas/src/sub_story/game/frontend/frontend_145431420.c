@@ -12,7 +12,7 @@ void sub_145431420(struct s_145431420_0 *a1)
     void *v4, *v7;
 
     v1 = a1->f0x54_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     a1->f0x64_32 = 0;

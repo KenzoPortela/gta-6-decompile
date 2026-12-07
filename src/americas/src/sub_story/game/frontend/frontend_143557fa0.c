@@ -8,13 +8,13 @@ int8_t sub_143557fa0(struct s_143557fa0_0 *a1, void *a2)
 {
     struct s_143557fa0_32 *v1;
     uint32_t v2;
-    uint64_t v3;
+    int64_t v3;
     void *v4;
     struct s_143557fa0_33 *v5, *v6, *v7;
 
     v1 = (struct s_143557fa0_32 *)a1->f0x8_64;
     v2 = v1->f0x8_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         return 0;
     }
     v3 = *(uint64_u *)a2;

@@ -10,18 +10,14 @@ __regs_t class_1463f0500::vf7(struct s_141985ee0_1 *a2)
 {
     uint64_t v1;
     uint128_t v2;
-    uint32_t v3;
+    int32_t v3;
     uint8_t v4;
 
     v1 = ((uint64_t (*)(FD_ANYARGS))sub_14074bdc0)(this->f0x8_8, a2,   &v2);
-    if ((int32_t)v1 < 106) {
-        if ((int32_t)v1 < 103) {
+    if (__builtin_expect(!!((int32_t)v1 < 106), 0)) {
+        if (__builtin_expect(!!((int32_t)v1 < 103), 0)) {
             v3 = v1 - 68;
-            if (v3 > 8) {
-                if ((uint32_t)v1 != 39 && (uint32_t)v1 != 64) {
-                    return __regs(  v1,   v2);
-                }
-            } else {
+            if (!(v3 > 8)) {
                 switch ((uint64_t)v3) {
                 case 0:
                     break;
@@ -31,6 +27,10 @@ __regs_t class_1463f0500::vf7(struct s_141985ee0_1 *a2)
                     return __tailcall(this->vt->vf8(this));
                 default:
                     __unreachable();
+                }
+            } else {
+                if ((uint32_t)v1 != 39 && (uint32_t)v1 != 64) {
+                    return __regs(  v1,   v2);
                 }
             }
             if ((uint8_t)sub_140638db0(this->f0x60_32, this->f0x64_32, 1) == 0) {
@@ -69,7 +69,7 @@ int8_t sub_141985fc0(uint32_t a1)
     uint8_t v2;
 
     v1 = sub_141985ff0(a1);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v2 = a1 == 0;
     } else {
         v2 = 1;

@@ -12,7 +12,7 @@ void sub_141a34230(struct s_141a34230_0 *a1, uint64_t a2, uint64_t a3, struct s_
     int64_t v3, v4;
     uint64_t v5, v8;
     struct s_141a34230_32 *v6;
-    uint16_t v7;
+    int16_t v7;
     struct s_141a34230_33 *v9;
     uint32_t v10;
     uint8_t local_288[40];

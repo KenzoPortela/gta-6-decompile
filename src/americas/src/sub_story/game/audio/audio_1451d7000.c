@@ -12,7 +12,7 @@ int8_t sub_1451d7000(uint8_t a1)
     struct s_1451d7000_34 *v1;
     uint8_t v2;
 
-    if ((uint8_t)sub_144fd22c0() != 0 && *(uint8_t *)&g_14801335c == 1) {
+    if (__builtin_expect(!!((uint8_t)sub_144fd22c0() != 0 && *(uint8_t *)&g_14801335c == 1), 0)) {
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }

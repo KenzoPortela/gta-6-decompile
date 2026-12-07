@@ -16,7 +16,7 @@ uint64_t sub_145b55100(uint64_t a1)
 
     v1 = ((struct s_1400262f0_0 *)(*(ptr_u *)&g_14ab5d000));
     v2 = (struct s_145b55100_33 *)sub_14074a300(v1->f0x0_32, ((void *)(v1->f0x8_64)), a1);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         return ((struct class_146400e18 *)(*(uint64_u *)&g_14ab83d78))->sub_141d6ed60(v2->f0x4c_16);
     }
     return 0;

@@ -16,7 +16,7 @@ void sub_145802b40(struct s_145802b40_0 *a1, uint32_t a2, uint32_t a3)
     v3 = (void *)sub_144d9c140(4, v2);
     v4 = (uint64_t)a3 << 2;
     memcpy(v3, v1, v4);
-    if (a3 != a2) {
+    if (__builtin_expect(!!(a3 != a2), 0)) {
         v5 = concat256_128(__clobbered_ymm4h, __clobbered_xmm4);
         v6 = v_eq32x8(v5, v5);
         v7 = v2 - v4 - 4;

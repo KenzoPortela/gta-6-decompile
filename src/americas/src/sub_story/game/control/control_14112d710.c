@@ -13,7 +13,7 @@ void sub_14112d710(struct s_14112d710_0 *a1, uint32_t a2, uint32_t a3)
     v2 = (uint64_t)a2 << 4;
     v3 = sub_144d9c140(8, v2);
     v4 = a3;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v5 = v4 << 4;
         v6 = 0;
         for (;;) {
@@ -39,7 +39,7 @@ void sub_14112d710(struct s_14112d710_0 *a1, uint32_t a2, uint32_t a3)
             v11 = v11 - 16;
         } while (v11 != 0);
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xa_16 = a2;

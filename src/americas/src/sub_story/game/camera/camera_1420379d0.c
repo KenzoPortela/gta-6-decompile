@@ -18,8 +18,8 @@ int32_t sub_1420379d0(uint32_t a1, struct s_1420379d0_1 *a2)
     }
     v1 = a2->f0x30_8;
     v2 = (rsi & 0xffffffffffffff00) | 1;
-    if (v1 != 2) {
-        if (v1 == 3) {
+    if (__builtin_expect(!!(v1 != 2), 0)) {
+        if (__builtin_expect(!!(v1 == 3), 0)) {
             return v2;
         }
     } else {

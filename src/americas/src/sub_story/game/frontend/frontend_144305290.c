@@ -10,8 +10,8 @@ struct class_1465d47d0 *sub_144305290(void)
 
     v1 = (struct class_1465d47d0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
     if (v1 != NULL) {
-        v1->f0x8_32 = 0;
         v1->vt = (void *)&g_1465d47d0;
+        v1->f0x8_32 = 0;
         v1->f0x10_64 = 0;
         v1->f0x18_32 = 0;
     }

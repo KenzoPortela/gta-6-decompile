@@ -15,7 +15,7 @@ void class_146212a90::vf95(struct s_140001440_32 *a2)
     uint64_t v6;
 
     v1 = this->f0xbc_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return;
     }
     v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));

@@ -121,7 +121,7 @@ int32_t class_146354700::vf2(struct class_146402ad0 *a2)
         v18 = v_fmul32x4(v17, v17);
         v19 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7)));
         v20 = as_f32(rsqrtss(as_u32(v19)));
-        if (!(as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v19), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v20 * v20 * v19, -0.5f, 0.5f), v20, v20) * v19), 0, 32))) > v14)) {
+        if (__builtin_expect(!!(!(as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v19), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v20 * v20 * v19, -0.5f, 0.5f), v20, v20) * v19), 0, 32))) > v14)), 1)) {
             return 0;
         }
         return ((struct class_14651be60 *)((struct class_14651be60 *)this))->vf2(a2);
@@ -157,7 +157,7 @@ void sub_1457dda80(struct s_1457dda80_0 *a1, uint64_t a2)
     struct s_1457dda80_32 *v1;
     uint32_t v2, v3;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14ab7f648));
         v2 = (uint32_t)((a2 - v1->f0x0_64) / v1->f0x8_32) & 0x1ffff;
         v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;

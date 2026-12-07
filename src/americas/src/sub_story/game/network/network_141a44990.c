@@ -8,7 +8,7 @@
 
 void sub_141a44990(struct s_141a44990_0 *a1, float a2)
 {
-    uint32_t v1, v2, v4, v11;
+    int32_t v1, v2, v4, v11;
     uint64_t v3, v7, v9, v12;
     float v5, v8;
     int32_t v6;
@@ -17,7 +17,7 @@ void sub_141a44990(struct s_141a44990_0 *a1, float a2)
     v1 = a1->f0x38_32;
     v2 = a1->f0x40_32;
     v3 = sub_1408dc480(a1);
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0xffffffff;
     } else {
         v4 = *(uint32_u *)v3;

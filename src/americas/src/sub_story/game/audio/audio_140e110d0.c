@@ -6,12 +6,12 @@
 
 void sub_140e110d0(void *a1, uint64_t a2, struct s_140e110d0_2 *a3, struct s_140e110d0_3 *a4)
 {
-    uint32_t v1, v2, v4, v6, v7;
+    int32_t v1, v2, v4, v6, v7;
     void *v3;
     uint64_t v5;
 
     v1 = a3->f0x8_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
         v3 = (void *)a4 + 4;
     } else {
@@ -23,7 +23,7 @@ void sub_140e110d0(void *a1, uint64_t a2, struct s_140e110d0_2 *a3, struct s_140
             v4 = v6;
         } while (v1 != v5);
         v7 = a4->f0x4_32;
-        if (v7 >= v6 || a4->f0x0_32 >= v6) {
+        if (__builtin_expect(!!(v7 >= v6 || a4->f0x0_32 >= v6), 1)) {
             v2 = v6;
             v3 = (void *)a4 + 4;
         } else {

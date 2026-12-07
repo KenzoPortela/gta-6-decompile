@@ -12,7 +12,7 @@ uint64_t sub_141a78480(struct s_141a78480_0 *a1)
     uint64_t v2;
 
     v1 = a1->f0x98_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = sub_141a784b0(v1);
         return sub_140686520((uint8_t)v2);
     }

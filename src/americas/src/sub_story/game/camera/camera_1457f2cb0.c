@@ -19,7 +19,7 @@ struct s_1457f2cb0_0 *sub_1457f2cb0(struct s_1457f2cb0_0 *a1, struct s_1457f2cb0
     }
     if (a1->f0x0_32 == 0) {
         v2 = (struct s_140d07710_0 *)a1->f0x8_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             sub_140d07710(v2);
         }
     }

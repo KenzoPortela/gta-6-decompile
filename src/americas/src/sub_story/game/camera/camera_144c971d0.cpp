@@ -119,7 +119,7 @@ uint64_t class_14670c180::vf58()
     local_14 = 0;
     v1 = (struct s_144c974b0_32 *)this->f0x8_64;
     v2 = sub_145467f40(v1->f0x23c_32, ((struct s_145467f50_1 *)(v1->f0x240_64)), this->f0x40_32, &local_14);
-    if (!(0.5f > as_f32(local_14))) {
+    if (__builtin_expect(!!(!(0.5f > as_f32(local_14))), 0)) {
         return v2;
     }
     return ((uint64_t)(((struct class_1466feb10 *)((struct class_1466feb10 *)this))->vf58()));

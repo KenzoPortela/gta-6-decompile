@@ -13,7 +13,7 @@ void sub_145b18e50(uint64_t a1, struct s_145b18e50_1 *a2, struct s_145b18e50_2 *
     struct s_145b18e50_32 *v1;
 
     v1 = (struct s_145b18e50_32 *)a6;
-    if (a2->f0xb8_8 != 0) {
+    if (__builtin_expect(!!(a2->f0xb8_8 != 0), 0)) {
         return;
     }
     sub_145b18e70(a3->f0x10_64, v1->f0x10_64); return;
@@ -23,11 +23,11 @@ void sub_145b18e70(struct s_145b18e70_0 *a1, struct s_145b18e70_1 *a2)
 {
     struct s_140eb5ca0_1 *v1;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = NULL;
     } else {
         v1 = (struct s_140eb5ca0_1 *)a2->f0x88_64;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             VCALL(a2, 27)(a2);
             v1 = (struct s_140eb5ca0_1 *)a2->f0x88_64;
         }

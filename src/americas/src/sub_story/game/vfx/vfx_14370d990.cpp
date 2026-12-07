@@ -15,7 +15,7 @@ int8_t class_1464fdfd0::vf11(uint64_t a2, struct s_14370d990_2 *a3)
     if (v1 >= this->f0x20_f32) {
         v2 = this->f0x24_f32;
         v3 = 1;
-        if (v2 != 0.0f) {
+        if (__builtin_expect(!!(v2 != 0.0f), 0)) {
             v3 = v2 >= v1;
         }
         return v3;

@@ -33,7 +33,7 @@ void class_1461bcc30::vf16(void *a2)
 {
     uint16_t v1;
 
-    if ((uint64_t)this + 392 != (uint64_t)a2) {
+    if (__builtin_expect(!!((uint64_t)this + 392 != (uint64_t)a2), 1)) {
         return;
     }
     if (this->f0x18d_8 == 0) {

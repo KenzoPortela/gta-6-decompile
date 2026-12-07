@@ -9,7 +9,7 @@
 
 int32_t sub_145919050(struct class_1466736f0 *a1)
 {
-    if ((uint8_t)sub_1459190a0((uint8_t)a1->f0x130_16, a1->f0x320_64) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1459190a0((uint8_t)a1->f0x130_16, a1->f0x320_64) != 0), 0)) {
         if ((uint8_t)sub_1417cba00(*(uint32_u *)(a1->f0x10_64 + 156)) != 0) {
             return 0;
         }
@@ -21,7 +21,7 @@ int32_t sub_1459190a0(uint8_t a1, struct s_14546afb0_0 *a2)
 {
     struct s_1451dc740_0 *v1;
 
-    if ((a1 & 2) != 0) {
+    if (__builtin_expect(!!((a1 & 2) != 0), 0)) {
         v1 = (struct s_1451dc740_0 *)sub_14546afb0(a2);
         if (v1 != NULL) {
             return sub_1451dc740(v1, 1);

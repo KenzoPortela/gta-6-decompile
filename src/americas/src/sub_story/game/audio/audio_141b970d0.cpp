@@ -46,8 +46,8 @@ int32_t class_1466b34f0::vf27(int32_t a2, uint32_t a3)
         return 1;
     }
     if (a2 >= 0) {
-        if (a2 == 0) {
-            if (a3 == 2) {
+        if (__builtin_expect(!!(a2 == 0), 1)) {
+            if (__builtin_expect(!!(a3 == 2), 1)) {
                 sub_141b971a0(this->f0x260_32, v1);
                 return 0;
             }
@@ -101,7 +101,7 @@ void sub_141b971a0(uint32_t a1, struct s_141b971a0_1 *a2)
 {
     struct s_141b971a0_32 *v1;
 
-    if (((a1 == 0) & (a2->f0xfa_8 == 7)) == 1) {
+    if (__builtin_expect(!!(((a1 == 0) & (a2->f0xfa_8 == 7)) == 1), 0)) {
         v1 = (struct s_141b971a0_32 *)sub_145504340(a2->f0x9c_32);
         if (v1 != NULL) {
             v1->f0xbf_8 = 0;

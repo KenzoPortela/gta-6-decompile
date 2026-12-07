@@ -10,12 +10,12 @@ void *sub_145026220(struct s_145026220_0 *a1, int32_t a2, void *a3)
     v256_t v2, v3, v12, v13;
     uint128_t v4, v5, v6, v7, v14, v15, v16, v17, v18, v19, v20, v22, v23, v24, v25, v26, v27, v28, v29,
         v30, v31, v33, v37, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52;
-    int32_t v8;
+    uint32_t v8;
     void *v9, *v21, *v32, *v34, *v35, *v36, *v38;
-    int16_t v10;
+    uint16_t v10;
     uint8_t local_88[48];
 
-    if (a2 == -1) {
+    if (__builtin_expect(!!(a2 == -1), 0)) {
         v1 = a1->f0x0_64 + (uint64_t)a1->f0x1d8_32 * 48;
         v2 = *(v256_u *)v1;
         v3 = *(v256_u *)(v1 + 16);

@@ -120,7 +120,7 @@ void sub_1442be300(void *a1, uint32_t a2, struct s_1442be300_2 *a3, struct s_144
                 *(uint32_u *)a1 = v2;
                 return;
             }
-            if ((uint8_t)sub_14519fae0(v27, a4) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_14519fae0(v27, a4) != 0), 1)) {
                 v2 = a3->f0x0_32;
                 *(uint32_u *)a1 = v2;
                 return;

@@ -15,7 +15,7 @@ void sub_1422bf3a0(struct s_1422bdf20_0 *a1)
     struct s_142a28430_0 *v4;
 
     v1 = sub_1422be0e0(a1);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(ptr_u *)v1;
         if (v2 != NULL) {
             sub_1457cee50(v2, 0, 0); return;

@@ -10,7 +10,7 @@ int8_t sub_1451a56b0(struct s_144f3ea40_0 *a1, uint64_t a2)
 {
     uint64_t v1;
 
-    if ((uint32_t)a2 != -1) {
+    if (__builtin_expect(!!((uint32_t)a2 != -1), 0)) {
         v1 = sub_144eb7510(a1, a2);
     } else {
         v1 = sub_1451a56d0(a1);

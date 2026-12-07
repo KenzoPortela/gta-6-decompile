@@ -11,7 +11,7 @@ int32_t sub_1411d4750(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
     uint32_t v1, v2;
 
-    if ((uint32_t)XDspActivate(a1, a2, a4, a3)   != 0) {
+    if (__builtin_expect(!!((uint32_t)XDspActivate(a1, a2, a4, a3)   != 0), 0)) {
         v1 = 0xffffffff;
     } else {
         v2 = *(uint32_u *)&g_149aea514;

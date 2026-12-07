@@ -22,7 +22,7 @@ __regs_t class_1465a0110::vf29(uint64_t a2, uint64_t a3, void *a4, uint64_t a5, 
     v3 = a9;
     v4 = (void *)a8;
     v5 = a6;
-    if (a2 == v5 || a4 == v4) {
+    if (__builtin_expect(!!(a2 == v5 || a4 == v4), 0)) {
         return __regs(  rax,   xmm0);
     }
     if (v2 != v3) {

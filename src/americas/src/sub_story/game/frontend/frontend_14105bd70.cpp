@@ -12,7 +12,7 @@ uint64_t class_1461b3b00::vf8(struct class_1463178b0 *a2)
 
     sub_14105bdc0(local_1c);
     v1 = a2->vt->vf0(a2, local_1c);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         if (this->f0x170_8 == 1) {
             this->f0x170_8 = 0;
             v1 = this->vt->vf20(this);

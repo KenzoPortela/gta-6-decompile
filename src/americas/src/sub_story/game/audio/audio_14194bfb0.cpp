@@ -28,7 +28,7 @@ struct class_146500770 *class_146500770::ctor(uint64_t a2)
     this->vt = ((struct class_146500770_vtbl *)((void *)&g_146500770));
     *(uint128_u *)(((char *)((void *)this)) + 32) = 0;
     this->f0x30_32 = 0;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if ((*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4824) & 6) == 0) {

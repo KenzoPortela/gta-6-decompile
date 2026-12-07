@@ -8,7 +8,7 @@
 uint64_t sub_14104e980(uint32_t a1, uint64_t a2)
 {
     struct s_14104e980_32 *v1;
-    uint8_t v2;
+    int8_t v2;
     uint32_t v3, v4, v5, v6, v7, v8, v9, v12, v13, v16, v17, v18, v19;
     void *v10, *v14;
     uint128_t v11, v15;
@@ -18,7 +18,7 @@ uint64_t sub_14104e980(uint32_t a1, uint64_t a2)
         v2 = a2;
     } else {
         v3 = v1->f0x30_32;
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             v2 = 0;
             v4 = v1 != NULL ? (uint32_t)v2 : (uint32_t)((uint8_t)((uint8_t)a2 - 9) < 3);
             return ((uint64_t)v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);

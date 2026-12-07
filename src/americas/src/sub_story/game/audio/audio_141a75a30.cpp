@@ -22,8 +22,8 @@ struct class_1467034b0 *class_1467034b0::ctor(uint64_t a2)
     this->vt = ((struct class_1467034b0_vtbl *)((void *)&g_1467034b0));
     this->f0xa0_64 = a2 + 64;
     this->f0xa8_8 = this->f0xa8_8 & 0xfc;
-    this->f0xb0_64 = 0;
     this->f0x98_64 = (uint64_t)&g_14670be20;
+    this->f0xb0_64 = 0;
     *(uint128_u *)(((char *)((void *)this)) + 184) = 0;
     return this;
 }

@@ -24,7 +24,7 @@ int32_t sub_1419a7370(struct class_146519440 *a1)
 
     v1 = (struct s_1419a7370_32 *)a1->f0x10_64;
     v2 = v1->f0x9c_32;
-    if ((uint8_t)sub_144e72530(v2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e72530(v2) == 0), 1)) {
         return 0;
     }
     if (*(float_u *)&g_14a9504bc > a1->f0xd8_f32) {

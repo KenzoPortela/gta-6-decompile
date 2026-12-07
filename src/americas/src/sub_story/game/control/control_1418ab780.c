@@ -31,7 +31,7 @@ void sub_1418ab7f0(struct s_1418ab7f0_0 *a1, void *a2)
     uint64_t v6;
 
     v1 = a1->f0x84_32;
-    if (v1 == a1->f0x80_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x80_32), 0)) {
         v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         if (v2 < 3) {
             v3 = v1;

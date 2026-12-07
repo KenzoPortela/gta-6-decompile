@@ -45,7 +45,7 @@ void sub_1417cb320(struct s_1417cb320_0 *a1)
     uint64_t v1;
 
     v1 = a1->f0x8_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_14110a540(a1->f0x0_64, v1);
         a1->f0x8_64 = 0;
     }

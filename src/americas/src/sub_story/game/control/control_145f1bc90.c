@@ -7,12 +7,12 @@
 
 void sub_145f1bc90(struct s_145f1bc90_0 *a1)
 {
-    uint32_t v1, v4;
+    int32_t v1, v4;
     int32_t v2;
     void *v3;
 
     v1 = a1->f0x8_32;
-    if ((v1 & 0x3fffff) == 0) {
+    if (__builtin_expect(!!((v1 & 0x3fffff) == 0), 1)) {
         return;
     }
     v2 = v1 - 1;

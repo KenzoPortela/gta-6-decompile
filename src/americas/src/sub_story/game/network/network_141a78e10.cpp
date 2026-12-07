@@ -17,7 +17,7 @@ void class_14619a4c0::vf24(struct s_1401f1400_1 *a2, struct s_140060340_1 *a3, u
 
     v1 = a5;
     ((struct class_146196a10 *)((struct class_146196a10 *)this))->vf24(a2, __noarg, a4, v1 != 0 ? v1 : 2);
-    if ((int16_t)this->f0x1a_16 < 0) {
+    if (__builtin_expect(!!((int16_t)this->f0x1a_16 < 0), 0)) {
         if (a4 != 0) {
             sub_1418ff730(a2); return;
         }
@@ -25,7 +25,7 @@ void class_14619a4c0::vf24(struct s_1401f1400_1 *a2, struct s_140060340_1 *a3, u
         if (a3 == NULL) {
             return;
         }
-        if (a4 == 0) {
+        if (__builtin_expect(!!(a4 == 0), 0)) {
             a3->f0x38_32 = 0;
         } else if (a3->f0x38_32 == 0) {
             v2 = *(uint32_u *)&g_14a943768;
@@ -41,7 +41,7 @@ uint64_t class_146196a10::vf24(void *a2, uint64_t a3, uint8_t a4, uint32_t a5)
     uint32_t v2, v3, v8, v16, v19, v22, v31, v34, v37;
     uint8_t v6, v11, v12, v15, v21, v23, v26, v27, v30, v36, v38;
     struct s_141a78e90_32 *v7;
-    uint16_t v9, v17, v18, v24, v32, v33;
+    int16_t v9, v17, v18, v24, v32, v33;
     bool v10, v25;
     void *v13, *v20, *v28, *v35;
     float v14, v29;
@@ -60,9 +60,7 @@ uint64_t class_146196a10::vf24(void *a2, uint64_t a3, uint8_t a4, uint32_t a5)
     v6 = __clobbered_r8;
     do {
         v7 = ((struct s_1415590e0_32 *)(*(ptr_u *)(local_b8 + v5 + 48)));
-        if (v3 == 0) {
-            v6 = this->f0x1e_8 ^ 1;
-        } else {
+        if (!(v3 == 0)) {
             if (v3 == 3) {
                 v8 = this->f0x18_32;
                 v1 = sub_141a79120(v7, this->f0x1c_8, (int16_t)v8 < 1 ? 0 : v8, 1.0f);
@@ -70,8 +68,10 @@ uint64_t class_146196a10::vf24(void *a2, uint64_t a3, uint8_t a4, uint32_t a5)
                 goto continue_b11;
             }
             v6 = 0;
+        } else {
+            v6 = this->f0x1e_8 ^ 1;
         }
-        if (this->f0x1d_8 != a4) {
+        if (__builtin_expect(!!(this->f0x1d_8 != a4), 0)) {
             v9 = this->f0x18_16;
             v10 = v9 == 0;
             if ((int16_t)v9 < 0) goto continue_b11;
@@ -108,8 +108,8 @@ uint64_t class_146196a10::vf24(void *a2, uint64_t a3, uint8_t a4, uint32_t a5)
             v21 = v11;
             v22 = (uint32_t)1 << (v21 & 0x1f);
             v23 = ~(uint8_t)v22;
-            v7->f0x65_8 = v7->f0x65_8 & v23;
             v1 = ((uint64_t)v22 & 0xffffffffffffff00) | v23;
+            v7->f0x65_8 = v7->f0x65_8 & v23;
         } else {
             v24 = this->f0x1a_16;
             v25 = v24 == 0;

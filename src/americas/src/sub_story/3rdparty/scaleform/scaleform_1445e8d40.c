@@ -13,7 +13,7 @@ void sub_1445e8d40(struct s_1445e8d40_0 *a1, void *a2, struct s_1445e8d40_2 *a3)
     uint64_t v1, v2, v4;
     struct s_1445e8d40_2 *v3;
     uint8_t v5, v9;
-    uint32_t v6, v8;
+    int32_t v6, v8;
     int32_t v7;
 
     v1 = a1->f0x40_64;
@@ -35,7 +35,7 @@ void sub_1445e8d40(struct s_1445e8d40_0 *a1, void *a2, struct s_1445e8d40_2 *a3)
                 *(uint64_u *)a2 = *(uint64_u *)a2 + 1;
                 goto L_1445e8e10;
             }
-            if ((uint32_t)((uint64_t)v5 - 71) < 2) {
+            if (__builtin_expect(!!((uint32_t)((uint64_t)v5 - 71) < 2), 0)) {
                 return;
             }
         } else {

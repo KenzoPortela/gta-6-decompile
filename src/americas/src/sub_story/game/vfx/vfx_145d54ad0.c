@@ -6,7 +6,7 @@
 
 void sub_145d54ad0(void)
 {
-    if (*(uint64_u *)&g_148759f38 != 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_148759f38 != 0), 0)) {
         return;
     }
     *(uint64_u *)&g_148759f30 = 0;

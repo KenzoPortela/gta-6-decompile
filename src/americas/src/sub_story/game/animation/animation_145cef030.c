@@ -12,7 +12,7 @@ float sub_145cef030(uint32_t a1)
     uint32_t local_14;
 
     v1 = (struct s_145cef030_32 *)sub_144db7b80(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         local_14 = 0;

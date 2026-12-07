@@ -37,7 +37,7 @@ void sub_140b271e0(struct s_140b271e0_0 *a1, uint8_t a2, uint8_t a3, uint8_t a4)
     a1->f0x150_32 = 0;
     a1->f0x14c_8 = 0;
     *(v256_u *)((void *)a1 + 112) = v256(0, 0, 0, 0);
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         if ((uint8_t)sub_14015a7f0(a1) == 0) {
             ((fn_t)*(uint64_u *)&g_146cad4a0)(a1->f0x8_64 & 0xfffffffffffffff0); return;
         }
@@ -50,7 +50,7 @@ uint64_t sub_140b272a0(struct s_140b272a0_0 *a1, void *a2, uint64_t a3, uint64_t
     struct s_140b272a0_32 *v1;
 
     v1 = (struct s_140b272a0_32 *)a1->f0x18_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return (uint64_t)v1;
     }
     if (v1 != a2) {
@@ -74,8 +74,8 @@ uint64_t sub_140b27320(struct s_140b27320_0 *a1)
 {
     uint16_t v1, v2, v8, v9;
     void *v3, *v6, *v14, *v15;
-    uint64_t v4, v5, v7, v10, v11, v12, v13, v18, v22, v23, v25;
-    uint32_t v16, v19, v21;
+    int64_t v4, v5, v7, v10, v11, v12, v13, v18, v22, v23, v25;
+    int32_t v16, v19, v21;
     int32_t v17;
     v256_t v20, v24, v26;
     uint128_t v27, v28;
@@ -88,8 +88,8 @@ uint64_t sub_140b27320(struct s_140b27320_0 *a1)
         sub_140004b40(&g_1499aa6f0);
         a1->f0x154_8 = a1->f0x154_8 | 1;
         v2 = *(uint16_u *)&g_1499aa6e0;
-        v3 = *(ptr_u *)&g_1499aa6d8;
         v4 = a1->f0x8_64 & 0xfffffffffffffff0;
+        v3 = *(ptr_u *)&g_1499aa6d8;
         if (v2 != *(uint16_u *)&g_1499aa6e8) {
             v5 = v2;
             v6 = v3;
@@ -97,7 +97,7 @@ uint64_t sub_140b27320(struct s_140b27320_0 *a1)
             v7 = (uint64_t)v2 << 3;
             v6 = (void *)sub_144d9c140(8, v7 + 128);
             memcpy(v6, v3, v7);
-            if (v3 != NULL) {
+            if (__builtin_expect(!!(v3 != NULL), 0)) {
                 sub_144d9c130(v3);
             }
             v5 = *(uint16_u *)&g_1499aa6e0;
@@ -122,7 +122,7 @@ uint64_t sub_140b27320(struct s_140b27320_0 *a1)
             v14 = (void *)(v11 + 8);
             while (v13 != 0) {
                 v15 = v14 - 8;
-                if (*(uint64_u *)(v14 - 16) == v12) {
+                if (__builtin_expect(!!(*(uint64_u *)(v14 - 16) == v12), 0)) {
                     v8 = ~(((uint32_t)v11 - (uint32_t)(uint64_t)v15) >> 3) + v9;
                     break;
                 }

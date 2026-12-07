@@ -5,7 +5,7 @@
 
 int8_t sub_141feee90(uint32_t a1)
 {
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         return sub_1402eb220(a1, 0, 1);
     }
     return 1;

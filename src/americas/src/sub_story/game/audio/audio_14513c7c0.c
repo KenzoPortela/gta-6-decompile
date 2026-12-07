@@ -34,7 +34,7 @@ int32_t sub_14513c7c0(void *a1)
     }
     v4 = *(ptr_u *)&g_14ab7f6e0;
     v5 = v3 & 0x7fff;
-    if ((~*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & v4->f0x30_32) == 0) {
+    if (__builtin_expect(!!((~*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & v4->f0x30_32) == 0), 1)) {
         v6 = (void *)v4->f0x0_64;
         if (v6 != NULL) {
             v7 = *(ptr_u *)&g_149ab14a8;
@@ -59,9 +59,9 @@ int8_t sub_14513c860(uint32_t a1, void *a2)
     void *v4;
     uint8_t v7;
 
-    if (a1 != 0) {
-        v1 = *(ptr_u *)&g_14ab5d000;
+    if (__builtin_expect(!!(a1 != 0), 1)) {
         v2 = ((uint64_t)a1 << 3) - 8;
+        v1 = *(ptr_u *)&g_14ab5d000;
         v3 = v1->f0x0_32;
         v4 = (void *)v1->f0x8_64;
         v5 = 0;

@@ -11,7 +11,7 @@ struct class_1461dcaf0 *class_1461dcaf0::deleting_dtor(uint64_t a2)
     this->vt = ((struct class_1461dcaf0_vtbl *)((void *)&g_1461dcaf0));
     this->f0xc_32 = 0;
     v1 = (void *)this->f0x10_64;
-    if ((uint64_t)this + 24 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)this + 24 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
         a2 = (uint32_t)a2;
     }

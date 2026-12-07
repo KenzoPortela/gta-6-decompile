@@ -96,8 +96,8 @@ uint64_t sub_144d29590(uint64_t a1, struct s_144d29590_1 *a2, struct s_144d29590
         v3 = (void *)v2 + 24;
     } else {
         v4 = *(ptr_u *)(a2->f0x10_64 + 536);
-        v3 = v4 + 152;
         v2 = v4 + 128;
+        v3 = v4 + 152;
     }
     v5 = (struct s_144d29590_34 *)a3->f0x10_64;
     *(uint32_u *)v3 = *(uint32_u *)v3 + 1;
@@ -107,7 +107,7 @@ uint64_t sub_144d29590(uint64_t a1, struct s_144d29590_1 *a2, struct s_144d29590
     }
     v6 = v2->f0x18_32;
     v2->f0x18_32 = v6 - 1;
-    if (v6 == 1) {
+    if (__builtin_expect(!!(v6 == 1), 0)) {
         return sub_140d0a190(v2, a2);
     }
     return (uint64_t)v3;

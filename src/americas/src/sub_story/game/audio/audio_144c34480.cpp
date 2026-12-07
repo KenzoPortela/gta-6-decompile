@@ -118,7 +118,7 @@ uint64_t sub_144c34580(struct s_144c34580_0 *a1, struct s_144c34580_1 *a2, uint3
         return v2;
     }
     v2 = sub_1450fcb50(v3);
-    if ((uint8_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = a2->f0x50_8 != 0 ? (uint32_t)0 : 7;
@@ -190,7 +190,7 @@ uint64_t class_1467183e0::vf52(struct s_1400065c0_32 *a2)
     uint128_t local_48;
 
     v1 = (struct s_144c34620_36 *)sub_144c350a0(((struct class_1463cd890 *)(this)), ((struct s_140006c10_32 *)(a2)));
-    if ((int32_t)(uint64_t)v1 < 0) {
+    if (__builtin_expect(!!((int32_t)(uint64_t)v1 < 0), 0)) {
         return (uint64_t)v1;
     }
     v2 = this->f0x40_32;
@@ -592,7 +592,7 @@ void class_146718230::vf5()
 {
     uint64_t v1;
 
-    if (this->f0x8_64 == 0) {
+    if (__builtin_expect(!!(this->f0x8_64 == 0), 0)) {
         v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146dd8ec0)))));
         this->vt->vf1(this, v1, 1); return;
     }
@@ -629,7 +629,7 @@ int32_t class_146718230::vf15()
 
     v1 = this->f0xa0_32;
     if ((v1 & 0x1fffffff) != 0) {
-        if ((uint8_t)sub_144e3ee00(v1) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144e3ee00(v1) == 0), 1)) {
             return 2;
         }
     }
@@ -724,7 +724,7 @@ int32_t class_146718230::vf52(struct s_1400065c0_32 *a2)
     struct s_144c35760_33 *v2, *v11, *v43, *v52;
     struct s_144c35760_34 *v3;
     float v5, v9, v57;
-    uint32_t v6, v7, v8, v56, v58;
+    int32_t v6, v7, v8, v56, v58;
     void *v10, *v18, *v22, *v24, *v26, *v28;
     uint16_t v12, v35, v37, v39, v41, v46;
     uint128_t v13, v14, v34, v36, v38, v40, v42, v45;
@@ -732,7 +732,7 @@ int32_t class_146718230::vf52(struct s_1400065c0_32 *a2)
     uint8_t v17, v31, v33;
     struct s_144c35760_35 *v19, *v20, *v21, *v23, *v25, *v27, *v29;
     struct s_1412ebfa0_0 *v47;
-    int8_t v51;
+    uint8_t v51;
     uint64_t local_78;
     uint8_t local_70[40];
 
@@ -798,7 +798,7 @@ int32_t class_146718230::vf52(struct s_1400065c0_32 *a2)
                 sub_1453588a0(((struct class_1463cda20 *)(this->f0x48_64)), local_70);
                 ((__regs_t (*)(FD_ANYARGS))sub_1407c1310)(v11->f0x110_64, *(uint64_u *)local_70, v12,   &v13);
                 v2 = (struct s_144c35760_33 *)this->f0x8_64;
-                if ((v2->f0xfd_8 & 0x20) != 0) {
+                if (__builtin_expect(!!((v2->f0xfd_8 & 0x20) != 0), 1)) {
                     v13 = insert128(v13, as_u32(as_f32((uint32_t)v13) * 0.033333335f * (float)(int32_t)sub_144dd4830()), 0, 32);
                 }
                 __unknown("unlifted vcvtps2ph",   v13,   &v14);

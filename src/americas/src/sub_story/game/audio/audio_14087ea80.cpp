@@ -17,7 +17,7 @@ struct class_146680948 *class_146680948::deleting_dtor(uint32_t a2)
             VCALL(v1, 0)(v1, 1);
         }
     }
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 112);
     }
     return this;

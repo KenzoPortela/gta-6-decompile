@@ -9,7 +9,7 @@ uint64_t class_1463d3710::dtor()
 
     this->vt = ((struct class_1463d3710_vtbl *)((void *)&g_1463d3710));
     v1 = (void *)this->f0x10_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return VCALL(v1, 0)(v1, 1);
     }
     return (uint64_t)&g_1463d3710;

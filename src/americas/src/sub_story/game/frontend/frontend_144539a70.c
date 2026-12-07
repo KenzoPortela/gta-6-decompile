@@ -10,7 +10,7 @@ struct s_145aac400_0 *sub_144539a70(struct s_144539a70_0 *a1)
     struct s_145aac400_0 *v1;
 
     v1 = (struct s_145aac400_0 *)sub_1405ef460(*(uint32_u *)(a1->f0x0_64 + 156));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return sub_145aac400(v1, a1->f0x8_32);
     }
     return v1;

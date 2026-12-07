@@ -27,7 +27,7 @@ void sub_1411cfa10(struct s_1411cfa10_0 *a1)
     void *v4;
 
     v1 = a1->f0x10_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         v3 = v1;
         for (;;) {

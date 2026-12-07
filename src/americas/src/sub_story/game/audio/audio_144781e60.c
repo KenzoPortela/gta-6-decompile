@@ -14,7 +14,7 @@ int16_t sub_144781e60(struct s_144781ee0_0 *a1, struct s_14122d4f0_0 *a2, uint32
     v1 = a5;
     local_c = 0;
     v2 = sub_1408b8a30(a1, a3, v1, &local_c);
-    if ((uint8_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
         return v2;
     }
     return sub_14122d4f0(a2, local_c);

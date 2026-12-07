@@ -10,7 +10,7 @@ uint64_t class_146402420::vf9()
     void *v2, *v5, *v8;
     uint64_t v3, v6;
 
-    if (this->f0x920_32 != 0) {
+    if (__builtin_expect(!!(this->f0x920_32 != 0), 0)) {
         sub_140255b70();
         this->f0x920_32 = 0;
     }
@@ -35,7 +35,7 @@ uint64_t class_146402420::vf9()
         do {
             *(uint64_u *)v5 = 0;
             v8 = *(ptr_u *)(((char *)(v5)) - 8);
-            if (v8 != NULL) {
+            if (__builtin_expect(!!(v8 != NULL), 0)) {
                 VCALL(v8, 3)(v8);
                 v7 = this->f0x900_32;
             }

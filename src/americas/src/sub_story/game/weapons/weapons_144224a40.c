@@ -8,7 +8,7 @@ void sub_144224a40(struct s_144224a40_0 *a1, void *a2)
     uint32_t v1, v2;
 
     v1 = a1->f0x98_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         if (a1->f0xd6_8 != 0) {
             v2 = 0;
         } else {
@@ -21,7 +21,7 @@ void sub_144224a40(struct s_144224a40_0 *a1, void *a2)
             return;
         }
         if (a1->f0xd6_8 == 1) {
-            if (a1->f0xd3_8 == 0 && a1->f0xde_8 == 0 && a1->f0xa8_32 != 0) {
+            if (__builtin_expect(!!(a1->f0xd3_8 == 0 && a1->f0xde_8 == 0 && a1->f0xa8_32 != 0), 1)) {
                 v2 = 0;
                 *(uint32_u *)a2 = v2;
                 return;

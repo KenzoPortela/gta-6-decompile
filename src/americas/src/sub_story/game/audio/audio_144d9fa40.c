@@ -10,7 +10,7 @@ uint64_t sub_144d9fa40(uint32_t a1)
     uint64_t v2;
 
     v1 = (struct s_144d9fa40_32 *)sub_144d9fa60(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x30_64;

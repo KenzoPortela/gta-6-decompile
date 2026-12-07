@@ -42,7 +42,7 @@ uint64_t class_1462ede80::vf10()
     if (this->f0x24_8 == 1) {
         sub_144ec8b40();
         v1 = *(ptr_u *)(((char *)(sub_14583e680())) + 104);
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 1)) {
             v2 = 0;
         } else {
             v2 = *(uint32_u *)v1;
@@ -63,7 +63,7 @@ void class_1462ede80::vf19()
     sub_144ec8b40();
     v1 = (struct s_142379c00_0 *)sub_14583e680();
     sub_142379c00(v1, this->f0x20_32, 0);
-    if (this->f0x24_8 == 1) {
+    if (__builtin_expect(!!(this->f0x24_8 == 1), 0)) {
         if (this->f0x28_32 != 0) {
             sub_144ec8b40();
             v2 = (struct s_142379c00_0 *)sub_14583e680();

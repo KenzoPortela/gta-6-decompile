@@ -150,7 +150,7 @@ void class_1461fa450::dtor()
     this->vt = ((struct class_1461fa450_vtbl *)((void *)&g_1461fa450));
     v1 = this->f0x40_16;
     if (v1 == 0) {
-        if (this->f0x42_16 != 0) {
+        if (__builtin_expect(!!(this->f0x42_16 != 0), 0)) {
             v2 = this->f0x38_64;
             if (v2 != 0) {
                 sub_144d9c130(v2); return;

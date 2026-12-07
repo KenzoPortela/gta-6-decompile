@@ -25,7 +25,7 @@ int32_t sub_14548a390(struct s_14548a390_0 *a1, uint32_t a2, uint32_t a3, void *
     *(v256_u *)((void *)a1 + 400) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 432) = v256(0, 0, 0, 0);
     v2 = a1->f0x7c_32;
-    if (((uint8_t)v2 & 3) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v2 & 3) != 0), 0)) {
         v3 = v2 & 0xffffbfff;
         a1->f0x7c_32 = v3;
         if (((uint8_t)v2 & 2) == 0) {
@@ -44,7 +44,7 @@ int32_t sub_14548a390(struct s_14548a390_0 *a1, uint32_t a2, uint32_t a3, void *
         a1->f0x7c_32 = v5;
         v4 = v5;
     }
-    if ((v4 & 0x180) != 0) {
+    if (__builtin_expect(!!((v4 & 0x180) != 0), 0)) {
         a1->f0x367_8 = a1->f0x367_8 | 1;
     }
     return v5;

@@ -16,7 +16,7 @@ struct class_146559920 *class_146559920::vf3()
     uint64_t local_a0;
 
     v1 = (struct class_146559920 *)sub_144f97130(64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return v1;
     }
     v1->vt = ((struct class_146559920_vtbl *)((void *)&g_146559920));

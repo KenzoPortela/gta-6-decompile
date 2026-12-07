@@ -38,7 +38,7 @@ void sub_141af0d80(uint64_t a1, uint64_t a2, uint32_t a3, struct s_141af0d80_3 *
     uint8_t local_198[72];
     uint8_t local_150[268];
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         return;
     }
     *(ptr_u *)&local_198[64] = (void *)a4 + ((uint64_t)a3 << 5);
@@ -100,7 +100,7 @@ void sub_141af0d80(uint64_t a1, uint64_t a2, uint32_t a3, struct s_141af0d80_3 *
                 continue_b17:
                     v5 = v5 + 4;
                 } while (v5 != v6);
-                if (v7 != 0 && *(uint64_u *)&local_198[40] != 0) {
+                if (__builtin_expect(!!(v7 != 0 && *(uint64_u *)&local_198[40] != 0), 1)) {
                     v19 = (struct s_141af0d80_39 *)sub_1457b7040(*(uint64_u *)&local_198[48]);
                     v20 = *(uint32_u *)(*(uint64_u *)&local_198[32] + 20);
                     if (v20 != 0) {

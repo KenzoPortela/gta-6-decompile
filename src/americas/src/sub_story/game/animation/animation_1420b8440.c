@@ -14,7 +14,7 @@ void sub_1420b8440(struct class_1465b6020 *a1)
 
     a1->f0xa20_64 = 0;
     v1 = a1->f0xa50_64;
-    if ((a1->f0xa60_64 | v1) != 0) {
+    if (__builtin_expect(!!((a1->f0xa60_64 | v1) != 0), 0)) {
         v2 = sub_144f820f0() + 400;
         v3 = *(uint128_t *)(a1->f0x928_64 + 112);
         v4 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v3, v3, 4, 12, 5, 13, 6, 14, 7, 15), 16));

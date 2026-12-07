@@ -34,8 +34,8 @@ int32_t class_1465f84d0::vf6(uint64_t a2)
     local_15 = 0;
     v5 = sub_144f1eaf0(((struct class_1465f7e20 *)(((char *)(v3)) + v4)), &local_15);
     v6 = this->f0x1b8_32;
-    if (v6 != -1) {
-        if (local_15 != 0) {
+    if (__builtin_expect(!!(v6 != -1), 0)) {
+        if (__builtin_expect(!!(local_15 != 0), 0)) {
             if (a2 != 0) {
                 *(uint8_t *)a2 = 1;
             }

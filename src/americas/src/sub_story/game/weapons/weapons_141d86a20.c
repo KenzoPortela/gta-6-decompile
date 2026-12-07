@@ -13,7 +13,7 @@ void sub_141d86a20(uint32_t a1, void *a2, struct s_141d86a20_2 *a3)
         return;
     }
     v1 = a1 << 4;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v2 = 0;
@@ -51,7 +51,7 @@ void sub_141d86a20(uint32_t a1, void *a2, struct s_141d86a20_2 *a3)
         v12 = v2 + 1;
         for (;;) {
             if (v12 >= v1) {
-                if (v12 == v1) {
+                if (__builtin_expect(!!(v12 == v1), 1)) {
                     v12 = v1;
                     break;
                 }

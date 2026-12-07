@@ -12,12 +12,12 @@ int32_t sub_1420fea70(struct s_1420fea70_0 *a1)
     uint64_t v3;
     uint32_t v4;
     void *v5;
-    uint8_t v6;
+    int8_t v6;
 
     a1->f0x29_8 = 0;
     v1 = a1->f0x4c_32;
     v2 = a1->f0x50_32;
-    if (v2 <= v1) {
+    if (__builtin_expect(!!(v2 <= v1), 0)) {
         sub_1407d5f90(a1);
         v3 = a1->f0x4c_32;
         v4 = a1->f0x50_32;

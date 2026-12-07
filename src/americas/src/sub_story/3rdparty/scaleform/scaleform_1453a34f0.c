@@ -18,7 +18,7 @@ int32_t class_1466345d0__vf9(struct class_1466345d0 *self, void *a2, struct s_14
     v3 = v1 + 1;
     v4 = *(uint8_t *)(v2 + v1);
     *(uint32_u *)a2 = v3;
-    if (v4 == 6) {
+    if (__builtin_expect(!!(v4 == 6), 0)) {
         v5 = 0;
     } else {
         v6 = v1 + 5;
@@ -27,7 +27,7 @@ int32_t class_1466345d0__vf9(struct class_1466345d0 *self, void *a2, struct s_14
         v7 = v1 + 9;
         a3->f0x4_32 = ((uint32_t)*(uint8_t *)(v2 + (v1 + 8)) << 24) | (((uint32_t)*(uint8_t *)(v2 + (v1 + 7)) << 16) | (((uint32_t)*(uint8_t *)(v2 + (v1 + 6)) << 8) | *(uint8_t *)(v2 + v6)));
         *(uint32_u *)a2 = v7;
-        if ((v4 & 0xfe) != 4) {
+        if (__builtin_expect(!!((v4 & 0xfe) != 4), 0)) {
             v5 = 1;
         } else {
             v8 = v1 + 13;
@@ -36,7 +36,7 @@ int32_t class_1466345d0__vf9(struct class_1466345d0 *self, void *a2, struct s_14
             v9 = v1 + 17;
             a3->f0xc_32 = ((uint32_t)*(uint8_t *)(v2 + (v1 + 16)) << 24) | (((uint32_t)*(uint8_t *)(v2 + (v1 + 15)) << 16) | (((uint32_t)*(uint8_t *)(v2 + (v1 + 14)) << 8) | *(uint8_t *)(v2 + v8)));
             *(uint32_u *)a2 = v9;
-            if (v4 == 5) {
+            if (__builtin_expect(!!(v4 == 5), 0)) {
                 v10 = v1 + 21;
                 a3->f0x10_32 = ((uint32_t)*(uint8_t *)(v2 + (v1 + 20)) << 24) | (((uint32_t)*(uint8_t *)(v2 + (v1 + 19)) << 16) | (((uint32_t)*(uint8_t *)(v2 + (v1 + 18)) << 8) | *(uint8_t *)(v2 + v9)));
                 *(uint32_u *)a2 = v10;

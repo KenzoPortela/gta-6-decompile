@@ -18,7 +18,7 @@ void sub_1450c0c50(void *a1, void *a2, int32_t a3)
         v2 = *(uint32_u *)(a2 + (v1 << 2));
         rbp = (rbp & 0xffffffffffff0000) | 0xffff;
         if ((~v2 & 0x1ffff) == 0) goto continue_b5;
-        if ((uint8_t)sub_1450c0cb0(v2, &local_34) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1450c0cb0(v2, &local_34) != 0), 0)) {
             rbp = local_34;
         }
     continue_b5:

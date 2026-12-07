@@ -23,7 +23,7 @@ uint64_t sub_1451d1b40(struct s_1451d1b40_0 *a1, struct s_1451d1b40_1 *a2)
     *(uint128_t *)((void *)a1 + 560) = v_shuffle32x4(v_shuffle32x4(v_sitof32x4(v_add32x4(v3, v_ftosi_rtz32x4(v_fadd32x4(v1, u128(0x3f0000003f000000, 0x3f0000003f000000))))), (uint128_t)a1->f0x728_32, 0, 1, 4, 3), 0x3f800000, 0, 1, 2, 4);
     v5 = (void *)*(uint64_t __seg_gs *)0x58;
     v6 = *(uint64_u *)v5 + 4776;
-    if (*(uint64_u *)v6 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)v6 == 0), 1)) {
         return (uint64_t)v5;
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

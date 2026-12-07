@@ -98,7 +98,7 @@ int8_t sub_144226550(struct s_144226550_0 *a1)
 {
     struct s_144226550_32 *v1;
 
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 4))(a1)   == 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a1, 4))(a1)   == 0), 1)) {
         if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 7))(a1)   != 0) {
             v1 = (struct s_144226550_32 *)a1->f0x8_64;
             return v1->f0x20_8;

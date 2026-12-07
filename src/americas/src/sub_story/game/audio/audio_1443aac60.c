@@ -12,7 +12,7 @@ struct s_1443aac60_0 *sub_1443aac60(struct s_1443aac60_0 *a1, struct s_1443aac60
 
     v1 = a2->f0x0_16;
     v2 = a1->f0x0_16;
-    if (((v2 == -1) | ((uint16_t)v2 == v1)) == 0) {
+    if (__builtin_expect(!!(((v2 == -1) | ((uint16_t)v2 == v1)) == 0), 0)) {
         sub_145026810((uint32_t)v2);
         v3 = a2->f0x0_16;
     } else {

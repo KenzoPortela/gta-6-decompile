@@ -10,7 +10,7 @@ int8_t sub_1457d7b30(uint32_t a1, uint16_t a2)
     uint32_t v2, v3, v5;
     void *v4;
 
-    if ((a2 >> 8) & 1) {
+    if (__builtin_expect(!!((a2 >> 8) & 1), 1)) {
         return 1;
     }
     if (a1 == 0x1ffff) {

@@ -10,7 +10,7 @@ uint64_t sub_141fb0c70(uint32_t a1)
     uint64_t v2;
 
     v1 = (struct s_141fb0c70_32 *)sub_144fa1860(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0xe48_64 >> 63;

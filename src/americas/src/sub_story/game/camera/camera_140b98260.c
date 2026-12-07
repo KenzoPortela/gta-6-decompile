@@ -19,7 +19,7 @@ void sub_140b98260(struct s_140b98260_0 *a1, struct s_140b98260_1 *a2)
     sub_140b98350(v2, a2);
     v3 = (struct s_140b98260_35 *)VCALL(a2, 17)(a2);
     v4 = (struct s_140b98260_1 *)a1->f0x30_64;
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         v5 = NULL;
         v6 = (struct s_140b98260_1 *)a2->f0x8_64;
         v7 = (void *)a1 + 48;
@@ -46,12 +46,12 @@ void sub_140b98260(struct s_140b98260_0 *a1, struct s_140b98260_1 *a2)
     if (v6 != v5) {
         *(uint64_u *)v7 = 0;
         a2->f0x8_64 = (uint64_t)v5;
-        if (v6 != NULL) {
+        if (__builtin_expect(!!(v6 != NULL), 0)) {
             VCALL(v6, 0)(v6, 1);
         }
         v5 = *(ptr_u *)v7;
     }
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         VCALL(v5, 0)(v5, 1);
     }
     *(ptr_u *)v7 = a2;

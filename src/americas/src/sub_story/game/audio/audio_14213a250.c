@@ -10,7 +10,7 @@ int8_t sub_14213a250(void *a1, void *a2)
     uint32_t v3, v4, v6, v7, v8, v9, v10, v11, v12, v13, v16, v17, v18, v19, v20, v21, v22, v23, v24,
         v25, v26, v28, v29, v32, v33, v34, v35, v36, v37, v38;
     uint64_t v5, v15, v30;
-    uint16_t v14;
+    int16_t v14;
     uint32_t local_a0;
     uint32_t local_9c;
     uint64_t local_98;
@@ -29,7 +29,7 @@ int8_t sub_14213a250(void *a1, void *a2)
     ((void (*)(FD_ANYARGS))sub_144e532a0)(&local_90, &local_88,   &v5);
     v6 = local_90;
     v7 = v6 / 0x451900;
-    if (v4 > v7) {
+    if (__builtin_expect(!!(v4 > v7), 0)) {
         return 1;
     }
     v8 = *(uint32_u *)&g_14a150580;
@@ -69,12 +69,12 @@ int8_t sub_14213a250(void *a1, void *a2)
                     v30 = (uint64_t)v29 * 80 + (uint64_t)g_14a150590;
                     v31 = *(uint128_t *)v30;
                     v32 = movemask8x16(v_eq8x16(v31, v_shuffle8x16(v27, v27, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                    if (v32 != 0) {
+                    if (__builtin_expect(!!(v32 != 0), 0)) {
                         v33 = (uint16_t)v32;
                         for (;;) {
                             v34 = ctz32(v33);
                             v35 = *(uint32_u *)(v30 + ((uint64_t)v34 << 2) + 16);
-                            if (v35 != -1 && v35 == v23) {
+                            if (__builtin_expect(!!(v35 != -1 && v35 == v23), 0)) {
                                 if ((v34 | (v29 << 4)) != -1) goto break_14213a403;
                                 return 0;
                             }
@@ -83,7 +83,7 @@ int8_t sub_14213a250(void *a1, void *a2)
                             v33 = v36;
                         }
                     }
-                    if (movemask8x16(v_select8x16(v31, v_neg8x16(v31), v31) & v_ne8x16(v31, 0)) != 0) {
+                    if (__builtin_expect(!!(movemask8x16(v_select8x16(v31, v_neg8x16(v31), v31) & v_ne8x16(v31, 0)) != 0), 0)) {
                         return 0;
                     }
                     v28 = v29 + 1;
@@ -103,7 +103,7 @@ int8_t sub_14213a250(void *a1, void *a2)
         } while ((uint16_t)v19 <= (uint16_t)v13);
     continue_b17:
         v5 = (uint32_t)(v15 + 1);
-        if ((uint32_t)v15 != v7) {
+        if (__builtin_expect(!!((uint32_t)v15 != v7), 0)) {
             v15 = v5;
         } else {
             break;

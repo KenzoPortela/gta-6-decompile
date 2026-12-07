@@ -14,7 +14,7 @@ void *sub_1451db530(uint32_t a1)
     bool v9, v10;
 
     v1 = (struct s_1451db530_32 *)sub_14501d0a0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return NULL;
     }
     v2 = v1->f0x164_32;
@@ -22,8 +22,8 @@ void *sub_1451db530(uint32_t a1)
         return NULL;
     }
     v3 = *(ptr_u *)&g_14abbe8c8;
-    v4 = v2 & 0xfffe0000;
     v5 = v2 & 0x1ffff;
+    v4 = v2 & 0xfffe0000;
     v6 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v5 << 2));
     v7 = ~v6 & v3->f0x30_32;
     v8 = v6 & 0x7fe0000;

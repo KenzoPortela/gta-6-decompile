@@ -19,7 +19,7 @@ void sub_142bb3900(struct s_142bb3900_0 *a1)
     void *v6, *v7, *v8, *v11, *v16, *v17, *v21, *v27, *v45, *v49, *v51, *v53, *v54;
     uint64_t v12, v25, v26, v35, v38, v52;
     struct s_142bb3900_34 *v13, *v18;
-    uint8_t v14, v20, v22;
+    int8_t v14, v20, v22;
     struct s_142bb3900_35 *v28;
     v256_t v30, v32, v36, v37, v39;
     uint128_t v40, v41;
@@ -121,7 +121,7 @@ void sub_142bb3900(struct s_142bb3900_0 *a1)
             v31 = (int32_t)a1->f0x190_32;
             v32 = concat256_128(__clobbered_ymm5h, __clobbered_xmm5);
             v33 = v31 - 1;
-            if (v24 < v31) {
+            if (__builtin_expect(!!(v24 < v31), 0)) {
                 v34 = v24 > v33 ? v24 : v33;
                 v35 = (v34 + v26) & 0xfffffffffffffffc;
                 v36 = zext256_64(v25 - v23 + v34);
@@ -147,9 +147,7 @@ void sub_142bb3900(struct s_142bb3900_0 *a1)
             }
             a1->f0x1b8_32 = v43;
             v46 = a1->f0x234_32;
-            if (v24 >= v46) {
-                v47 = (uint32_t)(v46 - 1);
-            } else {
+            if (!(v24 >= v46)) {
                 v48 = v29;
                 do {
                     v49 = (void *)a1 + (v48 << 2);
@@ -157,6 +155,8 @@ void sub_142bb3900(struct s_142bb3900_0 *a1)
                     *(uint32_u *)(v49 + 444) = *(uint32_u *)(v49 + 448);
                     v47 = (int64_t)(int32_t)a1->f0x234_32 - 1;
                 } while (v48 < v47);
+            } else {
+                v47 = (uint32_t)(v46 - 1);
             }
             a1->f0x234_32 = v47;
             sub_144ffe600(a1);
@@ -169,7 +169,7 @@ void sub_142bb3900(struct s_142bb3900_0 *a1)
     }
     v50 = a1->f0x238_32;
     v51 = (void *)a1->f0x240_64;
-    if (v50 == 0) {
+    if (__builtin_expect(!!(v50 == 0), 0)) {
         v52 = 0;
     } else {
         v53 = v51;
@@ -180,7 +180,7 @@ void sub_142bb3900(struct s_142bb3900_0 *a1)
             v53 = v53 + 112;
         }
     }
-    if ((uint32_t)v52 != v50) {
+    if (__builtin_expect(!!((uint32_t)v52 != v50), 1)) {
         for (;;) {
             v54 = v51 + (uint64_t)(uint32_t)v52 * 112;
             ((fn_t)*(uint64_u *)(v54 + 88))(((uint64_t)v54 + 23) & 0xfffffffffffffff0, a1);

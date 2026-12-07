@@ -56,8 +56,8 @@ void sub_14418fa20(struct class_1465af400 *a1)
             a1->f0x33b_8 = v3->f0x0_8;
             a1->f0x33c_8 = v3->f0x1_8;
             a1->f0x340_64 = v3->f0x4_64;
-            a1->f0x348_64 = v3->f0xc_64;
             a1->f0x350_8 = v3->f0x14_8;
+            a1->f0x348_64 = v3->f0xc_64;
         }
     }
     sub_141d28d60(((struct class_1465facf0 *)(&g_14ab43450)), 0x796ae739, 0x4bb8491d, 0, 0, 0xc2c80000);
@@ -172,7 +172,7 @@ void sub_14418fe30(struct class_1465af400 *a1)
     uint32_t v7;
 
     v1 = ((struct s_14418fe30_33 *)(*(ptr_u *)(((char *)(sub_14049e1a0())) + 1112)));
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 3))(v1, 2)   != 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v1, 3))(v1, 2)   != 0), 0)) {
         v2 = *(uint128_t *)(((char *)((void *)v1)) + 64);
         v3 = rcpps(u128(0x4200000042000000, 0x4200000042000000));
         v4 = v_fround_rtz32x4(v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v3), u128(0x4200000042000000, 0x4200000042000000), u128(0x3f8000003f800000, 0x3f8000003f800000)), v3, v3), v2));

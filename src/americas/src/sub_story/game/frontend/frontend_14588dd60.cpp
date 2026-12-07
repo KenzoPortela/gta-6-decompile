@@ -19,7 +19,7 @@ struct class_1465c8660 *class_1465c8660::vf3(uint32_t a2)
     if (a2 != 0) {
         v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a945390));
         sub_1455060a0(v1, this);
-        if (v1->f0x18_64 != 0) {
+        if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
             sub_140189080(v1, this);
         }
     }
@@ -35,14 +35,14 @@ void class_1465c8660::ctor_2()
     sub_140c47c70(((struct s_1403fb050_0 *)(((char *)((void *)this)) + 184)));
     this->f0xa4_32 = 0;
     v1 = this->f0xa8_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     this->f0xa0_32 = 0;
     this->f0xa8_64 = 0;
     this->f0x94_32 = 0;
     v2 = this->f0x98_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_144d9c130(v2);
     }
     this->f0x90_32 = 0;

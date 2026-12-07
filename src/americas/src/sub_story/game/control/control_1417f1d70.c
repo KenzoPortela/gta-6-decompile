@@ -35,13 +35,13 @@ int8_t sub_1417f1d70(uint32_t a1)
     v5 = (struct s_1417f1d70_33 *)sub_144f031d0(*(uint32_u *)(v4 + v2 * v1->f0x8_32 + 156));
     if (v5 != NULL) {
         v6 = (struct s_1417f1d70_34 *)sub_144f3ea60(v5->f0x70_64, 1, 0);
-        if (v6 == NULL) {
+        if (__builtin_expect(!!(v6 == NULL), 0)) {
             v6 = (struct s_1417f1d70_34 *)sub_144f3ea60(v5->f0x78_64, 1, 0);
             if (v6 == NULL) {
                 return 0;
             }
         }
-        if (v6->f0xa70_32 != 0) {
+        if (__builtin_expect(!!(v6->f0xa70_32 != 0), 0)) {
             return 1;
         }
     }

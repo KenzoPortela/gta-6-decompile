@@ -359,7 +359,7 @@ void sub_1422bfa00(struct class_146209ce0 *a1)
 
     ((struct class_1461ac380 *)((struct class_1461ac380 *)local_28))->ctor_2(*(uint64_u *)(((char *)(((struct class_146209ce0 *)(a1))->vf113())) + 8));
     *(ptr_u *)local_28 = (void *)&g_14658ff50;
-    if ((uint8_t)sub_144d9db40(((void *)(*(uint64_u *)&local_28[8]))) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144d9db40(((void *)(*(uint64_u *)&local_28[8]))) != 0), 0)) {
         sub_1411fccf0(((struct s_14052fd40_0 *)(local_28)), ((uint64_t)("Swatch_e")));
         sub_142317470(((struct s_1422b4290_0 *)(local_28)), 0xffffffff, 0xffffffff, 0xffffffff, 0);
         sub_1456c9a50(((struct s_14052fd40_0 *)(local_28)), 0.0);
@@ -421,7 +421,7 @@ void sub_1422bfb40(struct class_14658ff50 *a1)
         v7 = v5 - 48;
         for (;;) {
             if ((uint8_t)sub_1423179e0(v3, ((struct class_14658ff50 *)(&local_60))) != 0) break;
-            if (v7 == 0) {
+            if (__builtin_expect(!!(v7 == 0), 0)) {
                 v3 = v6;
                 goto L_b10;
             }
@@ -459,8 +459,8 @@ L_b10:
                 v13 = v16;
                 v14 = v15;
             } while ((uint64_t)v14 != v12);
-            v10 = *(uint32_u *)&g_1474f7994;
             v11 = *(ptr_u *)&g_1474f79a0;
+            v10 = *(uint32_u *)&g_1474f7994;
         }
         v17 = ((int64_t)((uint64_t)v9 - (uint64_t)v3) >> 4) * -6148914691236517205;
         v18 = v17 & 0xffffffff;
@@ -585,7 +585,7 @@ void sub_1422bff30(struct class_14658ff50 *a1, void *a2, uint128_t a3, uint32_t 
             v11 = v7;
             v12 = v9;
             do {
-                if (v10 != NULL) {
+                if (__builtin_expect(!!(v10 != NULL), 0)) {
                     ((struct class_1461ac380 *)((struct class_1461ac380 *)v10))->ctor_4(((struct class_1461ac380 *)(v11)));
                     v10->vt = ((struct class_14658ff50_vtbl *)((void *)&g_14658ff50));
                     *(uint128_t *)(((char *)((void *)v10)) + 16) = *(uint128_t *)(((char *)((void *)v11)) + 16);

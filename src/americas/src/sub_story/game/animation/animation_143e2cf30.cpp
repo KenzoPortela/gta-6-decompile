@@ -25,7 +25,7 @@ struct class_146559780 *class_146559780::vf3()
     uint32_t v76;
 
     v1 = (struct class_146559780 *)sub_144f97130(464);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return v1;
     }
     v1->vt = ((struct class_146559780_vtbl *)((void *)&g_146559780));
@@ -267,7 +267,7 @@ void sub_143e2d6e0(struct s_143e2d6e0_0 *a1, struct s_143e2d6e0_1 *a2)
 {
     uint128_t xmm9;
     uint16_t v1, v2, v7, v10, v11, v12, v13, v35, v36, v37, v38;
-    uint64_t v3, v5, v9, v14, v18, v19, v20, v22, v23, v33, v34, v39, v43, v44, v45, v47, v48, v58, v59;
+    int64_t v3, v5, v9, v14, v18, v19, v20, v22, v23, v33, v34, v39, v43, v44, v45, v47, v48, v58, v59;
     struct s_143e2d6e0_32 *v4;
     void *v6, *v15, *v24, *v32, *v40, *v49, *v57;
     struct s_143e2d6e0_33 *v8;
@@ -276,7 +276,7 @@ void sub_143e2d6e0(struct s_143e2d6e0_0 *a1, struct s_143e2d6e0_1 *a2)
 
     v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
-    if (v1 != v2) {
+    if (__builtin_expect(!!(v1 != v2), 1)) {
         a1->f0x8_16 = v2;
         a1->f0xa_16 = v2;
         if (v2 == 0) {
@@ -323,7 +323,7 @@ void sub_143e2d6e0(struct s_143e2d6e0_0 *a1, struct s_143e2d6e0_1 *a2)
                 v13 = v8->f0x18_16;
             }
         }
-        if (v12 != v13) {
+        if (__builtin_expect(!!(v12 != v13), 0)) {
             v4->f0x18_16 = v13;
             v4->f0x1a_16 = v13;
             if (v13 == 0) {
@@ -370,7 +370,7 @@ void sub_143e2d6e0(struct s_143e2d6e0_0 *a1, struct s_143e2d6e0_1 *a2)
     L_b26:
         v35 = v4->f0x28_16;
         v36 = v8->f0x28_16;
-        if (v35 == v36 || v4->f0x2a_16 == 0) {
+        if (__builtin_expect(!!(v35 == v36 || v4->f0x2a_16 == 0), 0)) {
             v37 = v35;
             v38 = v36;
         } else {

@@ -33,7 +33,7 @@ struct class_1465596e0 *class_1465596e0::ctor()
     sub_145b1d580(((struct s_140030e90_1 *)(((char *)((void *)this)) + 80)));
     sub_145b1d5b0(((struct s_145b1d5b0_0 *)(((char *)((void *)this)) + 112)));
     sub_14086c960(((struct s_14086c960_0 *)(((char *)((void *)this)) + 208)));
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {

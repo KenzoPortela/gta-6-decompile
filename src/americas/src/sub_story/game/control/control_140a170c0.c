@@ -60,7 +60,7 @@ void *sub_140a17150(uint32_t a1, uint8_t a2, uint8_t a3)
     }
     v7 = (struct s_140a17150_38 *)v4->f0xf70_64;
     if (v7 == NULL || (a2 != 0 && v7->f0x30_8 != 3)) {
-        if ((v6->f0x14_8 & 8) != 0) {
+        if (__builtin_expect(!!((v6->f0x14_8 & 8) != 0), 0)) {
             v7 = (struct s_140a17150_38 *)sub_144de7c70(v2->f0xfc0_32);
         }
         if (v7 == NULL || (a2 != 0 && v7->f0x30_8 != 3)) {
@@ -73,11 +73,11 @@ void *sub_140a17150(uint32_t a1, uint8_t a2, uint8_t a3)
         }
         return (void *)v7;
     }
-    if (v7 != NULL) {
+    if (__builtin_expect(!!(v7 != NULL), 0)) {
         if (a2 == 0) {
             return (void *)v7;
         }
-        if (v7->f0x30_8 == 3) {
+        if (__builtin_expect(!!(v7->f0x30_8 == 3), 1)) {
             if (((a2 ^ 1) | (v7 == NULL)) == 0) {
                 v7 = v7->f0x30_8 != 3 ? NULL : v7;
             }

@@ -22,7 +22,7 @@ void sub_1440f88f0(struct s_1440f88f0_0 *a1)
         v2 = (struct s_1440f88f0_33 *)sub_144da6540(v1->f0x9c_32);
         if (v2 != NULL) {
             v3 = (struct s_1440f8940_0 *)v2->f0x10e0_64;
-            if (v3 != NULL) {
+            if (__builtin_expect(!!(v3 != NULL), 1)) {
                 sub_1440f8940(v3, a1); return;
             }
         }

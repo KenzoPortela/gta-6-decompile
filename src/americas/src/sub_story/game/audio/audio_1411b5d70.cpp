@@ -13,7 +13,7 @@ void class_146651560::vf170()
     struct s_1411b5d70_33 *v1;
     uint128_t v2;
 
-    if (this->f0x660_8 == 1) {
+    if (__builtin_expect(!!(this->f0x660_8 == 1), 1)) {
         sub_14042fa70(((struct class_14633aab0 *)(this->f0x510_64)), 0xfcea20e0, 0.0);
         sub_1402f0750(((struct class_14633aab0 *)(this->f0x510_64)), 0xb38f06a8);
         this->f0x650_32 = 0;

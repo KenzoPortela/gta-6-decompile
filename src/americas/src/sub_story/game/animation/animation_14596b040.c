@@ -23,7 +23,7 @@ void sub_14596b080(struct s_14596b080_0 *a1)
     struct s_144ca2cc0_0 *v1;
 
     v1 = (struct s_144ca2cc0_0 *)a1->f0x4c0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144ca2cc0(v1);
         if ((uint8_t)sub_144ca2d60(a1->f0x4c0_64) == 0) {
             sub_141627d30(a1); return;

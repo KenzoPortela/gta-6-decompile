@@ -16,8 +16,8 @@ void class_1465a47e0::vf1(uint32_t a2)
         v3 = ((struct s_140cab700_0 *)(((char *)((void *)this)) + ((uint64_t)v1 << 5) + 56));
         do {
             *(uint128_u *)v3 = 0;
-            v3->f0x10_32 = 0;
             v3->f0x14_64 = 0xbf800000;
+            v3->f0x10_32 = 0;
             v3->f0x1c_8 = 0;
             v3 = ((struct s_140cab700_0 *)(((char *)((void *)v3)) + 32));
         } while ((uint64_t)v3 != v2);

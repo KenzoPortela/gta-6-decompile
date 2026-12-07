@@ -12,11 +12,11 @@ void *sub_1454014c0(void *a1)
     uint64_t v4, v5;
 
     v1 = (struct s_1454014c0_32 *)sub_14087cd40(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return NULL;
     }
     v2 = v1->f0x34_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         return NULL;
     }
     v3 = (void *)v1->f0x38_64;

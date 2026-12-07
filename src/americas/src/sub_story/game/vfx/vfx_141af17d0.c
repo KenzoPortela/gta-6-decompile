@@ -9,8 +9,8 @@ void sub_141af17d0(struct class_14646e660 *a1)
     struct class_1465f6d88 *v1;
 
     v1 = (struct class_1465f6d88 *)a1->f0x380_64;
-    if (v1 != NULL) {
-        if (a1->f0x388_8 == 1) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
+        if (__builtin_expect(!!(a1->f0x388_8 == 1), 0)) {
             v1->vt->vf0_deleting_dtor(v1, 1);
         }
         a1->f0x380_64 = 0;

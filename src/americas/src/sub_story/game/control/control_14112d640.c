@@ -14,9 +14,9 @@ struct s_14112d640_0 *sub_14112d640(struct s_14112d640_0 *a1, struct s_14112d640
     if ((void *)a1 == a2) {
         return a1;
     }
-    v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
-    if (v1 == v2 || a1->f0xa_16 == 0) {
+    v1 = a1->f0x8_16;
+    if (__builtin_expect(!!(v1 == v2 || a1->f0xa_16 == 0), 0)) {
         v3 = v1;
         v4 = v2;
     } else {

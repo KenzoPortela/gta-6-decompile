@@ -14,7 +14,7 @@ void *sub_14205fcf0(uint32_t a1, uint32_t a2)
     struct s_14205fcf0_34 *v4;
 
     v1 = (struct s_14205fcf0_32 *)sub_144e4f2e0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return NULL;
     }
     if ((int32_t)a2 < 0 || (v1->f0x121_8 & 4) == 0) {

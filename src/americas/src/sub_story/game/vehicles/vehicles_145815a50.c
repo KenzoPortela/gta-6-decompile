@@ -6,7 +6,7 @@
 
 void sub_145815a50(struct s_145815a50_0 *a1)
 {
-    if (a1->f0x18_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x18_8 == 1), 0)) {
         a1->f0x19_8 = 1;
         a1->f0x14_32 = a1->f0x14_32 - *(uint32_u *)&g_14abbef40 + a1->f0x10_32;
         a1->f0x18_8 = 0;

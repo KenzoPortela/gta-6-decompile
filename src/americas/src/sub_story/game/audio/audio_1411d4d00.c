@@ -6,11 +6,11 @@
 
 int32_t sub_1411d4d00(struct s_1411d4d00_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     uint128_t local_18;
 
-    v1 = a1->f0x10_32;
     local_18 = *(uint128_t *)a1;
+    v1 = a1->f0x10_32;
     if ((uint8_t)sub_1402c1080(&local_18, v1) == 0) {
         return 0;
     }

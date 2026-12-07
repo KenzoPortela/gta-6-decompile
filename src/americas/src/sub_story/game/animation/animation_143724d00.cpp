@@ -15,7 +15,7 @@ int8_t class_1464f35f0::vf4(struct s_14004dc20_0 *a2)
     uint8_t v3, v4;
     struct s_143724d00_34 *v5;
     uint64_t v6;
-    uint32_t v7, v8, v10;
+    int32_t v7, v8, v10;
     struct s_143724d00_35 *v9;
     bool v11;
 

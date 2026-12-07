@@ -20,7 +20,7 @@ int8_t sub_14212bd30(struct class_1466988f0 *a1, struct s_14212bd30_1 *a2, void 
     if ((uint8_t)v1 == 0) {
         return 0;
     }
-    if ((a1->f0x1e8_8 & 2) != 0) {
+    if (__builtin_expect(!!((a1->f0x1e8_8 & 2) != 0), 1)) {
         return 0;
     }
     v2 = *(uint32_u *)a3;

@@ -15,7 +15,7 @@ uint64_t class_1465bc770::vf1()
 
     v1 = this->sub_140a64b00();
     v2 = this->f0x14_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (void *)this->f0x18_64;
         v4 = (uint64_t)v2 << 3;
         v5 = 0;
@@ -82,7 +82,7 @@ uint64_t sub_140a64ba0(struct class_1465b76e0 *a1)
     a1->f0x5c_32 = ((uint32_t (*)(FD_ANYARGS))a1->vt->vf31__purecall)(a1);
     a1->f0x58_32 = ((uint32_t (*)(FD_ANYARGS))a1->vt->vf32__purecall)(a1);
     v1 = (void *)a1->f0x8_64;
-    if ((a1->f0x50_8 & 1) != 0) {
+    if (__builtin_expect(!!((a1->f0x50_8 & 1) != 0), 0)) {
         if (*(uint8_t *)(((char *)(v1)) + 56) != 0) {
             v2 = 60;
             a1->f0x5c_32 = *(uint32_u *)(((char *)(v1)) + v2);
@@ -105,7 +105,7 @@ int32_t sub_140a64c20(uint32_t a1)
     uint32_t v2;
 
     v1 = (struct s_140a64c20_32 *)sub_144f3a1d0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x758_32;

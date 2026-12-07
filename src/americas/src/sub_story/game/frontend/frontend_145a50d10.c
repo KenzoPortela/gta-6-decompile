@@ -15,7 +15,7 @@ struct s_145a50d10_0 *sub_145a50d10(struct s_145a50d10_0 *a1, struct s_145a50d10
     if ((void *)a1 == a2) {
         return a1;
     }
-    if (a1->f0x8_16 != a2->f0x8_16) {
+    if (__builtin_expect(!!(a1->f0x8_16 != a2->f0x8_16), 0)) {
         v1 = a1->f0xa_16;
         if (v1 != 0) {
             sub_145b76360(a1->f0x0_64, v1);
@@ -33,8 +33,8 @@ void sub_145a50d60(struct s_145a50d60_0 *a1, struct s_145a50d60_1 *a2)
     struct s_14554dbb0_1 *v7;
     struct s_14554dbb0_0 *v8;
 
-    v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
+    v1 = a1->f0x8_16;
     if (v1 == v2) {
         v3 = v1;
         v4 = a1->f0x0_64;

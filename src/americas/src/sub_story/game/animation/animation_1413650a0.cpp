@@ -16,7 +16,7 @@ int8_t class_146618130::vf4(struct s_140096f50_44 *a2)
         return 0;
     }
     v2 = (void *)a2->f0x50_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return 0;
     }
     v3 = VCALL(v2, 75)(v2, v1, this->f0x1d_8, this->f0x1c_8, this->f0x1e_8, this->f0x1f_8);

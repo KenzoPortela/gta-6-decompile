@@ -73,7 +73,7 @@ void sub_141a59070(struct s_141a59070_0 *a1, void *a2)
     v1 = (struct class_146696f80 *)a1->f0x0_64;
     v2 = v_fmul32x4(u128(0x3f0000003f000000, 0x3f0000003f000000), *(uint128_u *)local_e8);
     v3 = v1->vt->vf49(v1, a1->f0x8_32);
-    if ((uint8_t)v3 == 255) {
+    if (__builtin_expect(!!((uint8_t)v3 == 255), 0)) {
         *(ptr_u *)local_e8 = (void *)&g_1462feb60;
         *(uint64_u *)&local_e8[8] = 0;
         *(uint8_t *)&local_e8[16] = 255;
@@ -86,7 +86,7 @@ void sub_141a59070(struct s_141a59070_0 *a1, void *a2)
     *(uint64_u *)(a2 + 8) = 0xbf8000003f800000;
     v5 = (struct class_146696f80 *)a1->f0x0_64;
     v6 = v5->vt->vf49(v5, a1->f0x8_32);
-    if ((uint8_t)v6 == 255) {
+    if (__builtin_expect(!!((uint8_t)v6 == 255), 0)) {
         *(ptr_u *)local_e8 = (void *)&g_1462feb60;
         *(uint64_u *)&local_e8[8] = 0;
         *(uint8_t *)&local_e8[16] = 255;
@@ -100,7 +100,7 @@ void sub_141a59070(struct s_141a59070_0 *a1, void *a2)
     *(uint64_u *)(v8 + 8) = 0x3f8000003f800000;
     v9 = (struct class_146696f80 *)a1->f0x0_64;
     v10 = v9->vt->vf49(v9, a1->f0x8_32);
-    if ((uint8_t)v10 == 255) {
+    if (__builtin_expect(!!((uint8_t)v10 == 255), 0)) {
         *(ptr_u *)local_e8 = (void *)&g_1462feb60;
         *(uint64_u *)&local_e8[8] = 0;
         *(uint8_t *)&local_e8[16] = 255;
@@ -114,7 +114,7 @@ void sub_141a59070(struct s_141a59070_0 *a1, void *a2)
     *(uint64_u *)(v12 + 8) = 0xbf800000bf800000;
     v13 = (struct class_146696f80 *)a1->f0x0_64;
     v14 = v13->vt->vf49(v13, a1->f0x8_32);
-    if ((uint8_t)v14 == 255) {
+    if (__builtin_expect(!!((uint8_t)v14 == 255), 0)) {
         *(ptr_u *)local_e8 = (void *)&g_1462feb60;
         *(uint64_u *)&local_e8[8] = 0;
         *(uint8_t *)&local_e8[16] = 255;
@@ -128,8 +128,8 @@ void sub_141a59070(struct s_141a59070_0 *a1, void *a2)
     *(uint64_u *)(v16 + 8) = 0x3f800000bf800000;
     sub_1451e9330(a1->f0x0_64, a1->f0x8_32, local_100, 0);
     v17 = v_fmul32x4(v2, *(uint128_u *)a2);
-    v18 = *(ptr_u *)local_100;
     v19 = *(uint32_u *)&local_100[16];
+    v18 = *(ptr_u *)local_100;
     sub_14536b740(v18, *(uint64_u *)&local_100[8], local_e8);
     v20 = *(uint128_t *)local_e8;
     v21 = *(uint128_t *)&local_e8[16];

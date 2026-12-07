@@ -20,7 +20,7 @@ void class_1465bca70::vf2()
     v2 = ((~v1 << 1) & 2) | v1;
     v3 = v2;
     this->f0x50_8 = v2;
-    if ((v2 & 2) == 0) {
+    if (__builtin_expect(!!((v2 & 2) == 0), 0)) {
         v4 = 0;
     } else {
         v5 = this->vt->vf7(this);
@@ -58,8 +58,8 @@ void class_1465bca70::sub_14157bf30()
 
     *(ptr_u *)local_20 = &local_28;
     *(ptr_u *)&local_20[8] = (void *)sub_1408e9f60;
-    *(ptr_u *)&local_20[16] = (void *)sub_1401167b0;
     local_28 = (uint64_t)this;
+    *(ptr_u *)&local_20[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
     this->sub_140ecc5b0(((struct s_140007b80_0 *)(local_20)));
     return;

@@ -155,7 +155,7 @@ void sub_142bb1e50(struct s_142bb1e50_0 *a1)
     struct s_142bb1e50_34 *v6, *v7;
 
     v1 = (struct s_142bb1e50_32 *)a1->f0x8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         a1->f0x8_64 = 0;
         return;
     }

@@ -10,7 +10,7 @@ uint64_t sub_141364520(uint32_t a1)
 
 uint64_t sub_141364530(void *a1, uint16_t a2, uint32_t a3)
 {
-    if ((int32_t)a3 < 0 || a2 <= a3) {
+    if (__builtin_expect(!!((int32_t)a3 < 0 || a2 <= a3), 0)) {
         return 0;
     }
     return sub_141364550(*(uint32_u *)(a1 + ((uint64_t)a3 << 2)));
@@ -18,7 +18,7 @@ uint64_t sub_141364530(void *a1, uint16_t a2, uint32_t a3)
 
 uint64_t sub_141364550(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_141364550_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;
@@ -49,7 +49,7 @@ uint64_t sub_141364550(uint32_t a1)
 
 uint64_t sub_1413645c0(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_1413645c0_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

@@ -12,7 +12,7 @@ void sub_14025d0b0(struct s_14025d0b0_0 *a1, struct s_14025d0b0_1 *a2)
     uint64_t v2;
     bool v3, v9;
     struct s_14025d0b0_32 *v7, *v8, *v10, *v11, *v12, *v13, *v14, *v15, *v16, *v17;
-    uint32_t v18, v24;
+    int32_t v18, v24;
     struct s_14025d0b0_33 *v22;
     void *v26;
     uint8_t local_38[12];
@@ -20,11 +20,26 @@ void sub_14025d0b0(struct s_14025d0b0_0 *a1, struct s_14025d0b0_1 *a2)
     v1 = a1->f0x9_8;
     v2 = (uint32_t)v1 >> 5;
     v3 = (((uint32_t)1 << (v1 & 0x1f)) & *(uint32_u *)((void *)a1 + (v2 << 2))) != 0;
-    if (!v3) {
+    if (__builtin_expect(!!(!v3), 0)) {
         v4 = a1->f0x8_8;
         v5 = v4;
         v6 = ~v4;
-        if (((((v6 & 0xa) != 0) | v6) & 1) != 0) {
+        if (!(((((v6 & 0xa) != 0) | v6) & 1) != 0)) {
+            *(uint64_u *)local_38 = 0;
+            *(uint32_u *)&local_38[8] = 0x1000000;
+            if (a2->f0x14_8 == 0) {
+                v16 = (struct s_14025d0b0_32 *)a2->f0x30_64;
+                if (((v16 == NULL) | ((a2->f0x16_8 & 1) == 0)) != 0) goto L_b40;
+            } else {
+                v16 = (struct s_14025d0b0_32 *)a2->f0x30_64;
+                if (v16 == NULL) goto L_b40;
+            }
+            do {
+                v17 = (struct s_14025d0b0_32 *)v16->f0x10_64;
+                VCALL(v16, 2)(v16, local_38);
+                v16 = v17;
+            } while (v16 != NULL);
+        } else {
             if ((v4 & 2) != 0) {
                 *(uint64_u *)local_38 = 0;
                 *(uint32_u *)&local_38[8] = 0x1000002;
@@ -94,21 +109,6 @@ void sub_14025d0b0(struct s_14025d0b0_0 *a1, struct s_14025d0b0_1 *a2)
                     v14 = v15;
                 } while (v14 != NULL);
             }
-        } else {
-            *(uint64_u *)local_38 = 0;
-            *(uint32_u *)&local_38[8] = 0x1000000;
-            if (a2->f0x14_8 == 0) {
-                v16 = (struct s_14025d0b0_32 *)a2->f0x30_64;
-                if (((v16 == NULL) | ((a2->f0x16_8 & 1) == 0)) != 0) goto L_b40;
-            } else {
-                v16 = (struct s_14025d0b0_32 *)a2->f0x30_64;
-                if (v16 == NULL) goto L_b40;
-            }
-            do {
-                v17 = (struct s_14025d0b0_32 *)v16->f0x10_64;
-                VCALL(v16, 2)(v16, local_38);
-                v16 = v17;
-            } while (v16 != NULL);
         }
     }
 L_b40:

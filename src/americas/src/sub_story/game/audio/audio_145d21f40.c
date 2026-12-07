@@ -15,7 +15,7 @@ void sub_145d21f40(struct class_146399310 *a1)
     struct s_145d21f40_34 *v6;
 
     v1 = (struct s_145d21f40_32 *)a1->vt->vf40(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0xa24_32;

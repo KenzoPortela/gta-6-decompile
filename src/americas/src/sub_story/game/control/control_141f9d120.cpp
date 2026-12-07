@@ -11,12 +11,12 @@ int8_t class_146263340::vf2(struct s_140003340_34 *a2)
     uint128_t local_38;
     uint128_t local_28;
 
-    if (a2->f0x10_32 == this->f0x10_32) {
+    if (__builtin_expect(!!(a2->f0x10_32 == this->f0x10_32), 0)) {
         sub_14068a740(a2, &local_28);
         sub_14068a740(this, &local_38);
         v1 = v_fsub32x4(local_28, local_38);
         v2 = v_fmul32x4(v1, v1);
-        if (100.0f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v2, v2, 0, 2, 4, 6), v_shuffle32x4(v2, v2, 1, 3, 5, 7)))) {
+        if (__builtin_expect(!!(100.0f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v2, v2, 0, 2, 4, 6), v_shuffle32x4(v2, v2, 1, 3, 5, 7)))), 1)) {
             return 1;
         }
     }

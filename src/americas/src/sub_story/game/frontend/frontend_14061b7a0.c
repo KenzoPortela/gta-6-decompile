@@ -16,7 +16,7 @@ uint64_t sub_14061b7a0(uint128_t a1, float a2, uint128_t a3, uint32_t a4, uint32
     v4 = as_f32((uint32_t)a1) - a2;
     v5 = v_fcmp_une32x4(insert128(a1, as_u32(v4), 0, 32), 0);
     v6 = v5 & v_fcmp_une32x4(v3, 0);
-    if (a6 != 0) {
+    if (__builtin_expect(!!(a6 != 0), 0)) {
         if ((v6 & 1) == 0) {
             v7 = 0.0f;
         } else {

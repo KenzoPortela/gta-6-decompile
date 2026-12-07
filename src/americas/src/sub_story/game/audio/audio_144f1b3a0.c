@@ -18,7 +18,7 @@ void sub_144f1b3a0(void *a1, void *a2)
     } else {
         v1 = 1.0f >= *(float_u *)&g_14a210ca4;
     }
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if (*(uint8_t *)&g_14a210ca8 == 1) {
             v2 = *(uint128_t *)&g_14a210c80;
         } else {

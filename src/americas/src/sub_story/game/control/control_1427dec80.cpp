@@ -47,7 +47,7 @@ int8_t class_1462f0580::vf9()
     uint64_t v1, v2;
 
     v1 = sub_1428bc150(this->f0x20_32);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v2 = 0x728e4b44;
     } else {
         v1 = ((int32_t (*)(FD_ANYARGS))sub_1428bc170)(this->f0x20_32, 68);

@@ -28,7 +28,7 @@ void sub_141559e70(struct s_141559e70_0 *a1)
 
     sub_141559eb0(*(uint64_u *)(a1->f0x18_64 + 160), a1->f0x10_64);
     v1 = (void *)a1->f0x60_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 2)(v1); return;
     }
     return;
@@ -70,7 +70,7 @@ void sub_141559ec0(struct s_141559ec0_0 *a1)
         v5 = (struct s_141559ec0_34 *)__clobbered_rdx;
     }
     v2->f0x18_32 = v4;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         sub_140d0a190(v2, v5); return;
     }
     return;

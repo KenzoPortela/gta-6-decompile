@@ -20,9 +20,9 @@ void sub_14205bf40(struct s_14205bf40_0 *a1)
     for (;;) {
         v4 = *(ptr_u *)(a1->f0x558_64 + (v2 << 3));
         if ((uint8_t)sub_1452c83d0(v4->f0x15f0_8) != 0) {
-            if ((v4->f0x15ea_8 & 4) != 0) {
+            if (__builtin_expect(!!((v4->f0x15ea_8 & 4) != 0), 0)) {
                 v5 = v4->f0x1818_32;
-                if ((v4->f0x181c_8 & (v5 == 0)) != 0) {
+                if (__builtin_expect(!!((v4->f0x181c_8 & (v5 == 0)) != 0), 0)) {
                     v6 = 7;
                     v7 = v6 & 0xfffffffb;
                     v8 = 2;

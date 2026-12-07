@@ -7,7 +7,7 @@
 
 void sub_1412bdf40(struct s_1412bdf40_0 *a1)
 {
-    if (a1->f0x48_32 == -1) {
+    if (__builtin_expect(!!(a1->f0x48_32 == -1), 0)) {
         return;
     }
     if ((uint8_t)sub_1453df180(a1->f0x38_16, a1->f0x40_64) != 0) {

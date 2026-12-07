@@ -8,7 +8,7 @@ uint64_t sub_14190a010(struct s_14190a010_0 *a1)
     uint64_t v1;
 
     v1 = sub_14190a040(a1);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return VCALL(a1, 1)(a1);
     }
     return v1;

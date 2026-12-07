@@ -16,7 +16,7 @@ int8_t class_14641add0__vf0(struct class_14641add0 *self, void *a2, struct s_145
     uint32_t local_6c;
 
     v1 = self->f0x34_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 1.0f;
     } else {
         v3 = a3->f0x0_f32;

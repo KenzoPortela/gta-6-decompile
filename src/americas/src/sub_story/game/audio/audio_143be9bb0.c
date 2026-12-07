@@ -61,7 +61,7 @@ void sub_143be9c00(struct s_143be9c00_0 *a1, struct s_143be9c00_1 *a2)
     v6 = (void *)(v1 & 0xfffffffffffffff0);
     if ((uint8_t)sub_144e52850(a2->f0x9c_32) != 0) {
         v7 = (void *)sub_144e3bfa0(v6);
-        if (sub_144e8f430(v7, *(uint32_u *)&g_14aae383c) != 0 && *(uint64_u *)(v6 + 32) == 0) {
+        if (__builtin_expect(!!(sub_144e8f430(v7, *(uint32_u *)&g_14aae383c) != 0 && *(uint64_u *)(v6 + 32) == 0), 0)) {
             sub_1457d1ec0(&g_146ddf668, 1, 393, 0xe8c323b6);
         }
     }

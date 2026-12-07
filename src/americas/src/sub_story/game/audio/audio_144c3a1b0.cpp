@@ -46,7 +46,7 @@ uint64_t class_146717270::vf13(struct s_144c3a3d0_1 *a2)
         sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab46570)));
         v1 = this->f0x88_64;
     }
-    if (((uint8_t)v1 & 0x10) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 0x10) != 0), 0)) {
         sub_140004b40(((struct s_140004b40_0 *)(&g_14ab46570)));
         this->sub_144c3a4c0();
         return ((uint64_t)(sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab46570)))));
@@ -59,7 +59,7 @@ void class_146717270::vf40(uint64_t a2, uint32_t a3)
     uint128_t v1, v2;
     void *v3;
     struct s_1451fcd90_0 *v4;
-    uint32_t v5, v6, v9, v10;
+    int32_t v5, v6, v9, v10;
     uint64_t v7, v8, v11;
     uint64_t local_68;
     uint8_t local_60[20];
@@ -242,9 +242,9 @@ uint64_t class_146717270::sub_144c3a6e0()
     uint32_t local_3c;
     uint8_t local_38[8];
 
-    local_3c = 0;
-    local_40 = 0;
     local_44 = 0;
+    local_40 = 0;
+    local_3c = 0;
     local_48 = 0;
     sub_144c3a840(this, ((uint64_t)(&local_3c)), ((uint64_t)(&local_40)), ((uint64_t)(&local_44)), ((uint64_t)(&local_48)));
     sub_144ebb7c0(((struct s_14007c4d0_32 *)(local_38)), local_3c, local_40, 0);

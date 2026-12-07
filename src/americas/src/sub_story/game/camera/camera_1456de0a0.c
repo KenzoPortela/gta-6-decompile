@@ -54,7 +54,7 @@ void sub_1456de140(struct s_1456de140_0 *a1, uint128_t a2, uint128_t a3, uint32_
             return;
         }
     }
-    if (1e-6f >= as_f32((uint32_t)a3)) {
+    if (__builtin_expect(!!(1e-6f >= as_f32((uint32_t)a3)), 1)) {
         sub_1456de2f0(a1->f0x0_64, a2); return;
     }
     v1 = a1->f0x6c_32;

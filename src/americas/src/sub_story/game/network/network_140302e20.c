@@ -54,7 +54,7 @@ void sub_140302e20(struct s_1402c5990_1 *a1, struct s_140302e20_1 *a2)
                 return;
             }
             v2 = *(ptr_u *)(*(uint64_u *)&g_14abbf348 + 40);
-            if (*(uint16_u *)(v2 + v3 + 8) != (uint16_t)(v1 >> 16)) {
+            if (__builtin_expect(!!(*(uint16_u *)(v2 + v3 + 8) != (uint16_t)(v1 >> 16)), 1)) {
                 return;
             }
         }
@@ -69,7 +69,7 @@ void sub_140302e20(struct s_1402c5990_1 *a1, struct s_140302e20_1 *a2)
     }
     if (v10->f0x10_8 == 6) {
         v11 = *(uint16_u *)&local_28[4];
-        if (v11 != 0xfffe) {
+        if (__builtin_expect(!!(v11 != 0xfffe), 1)) {
             v12 = (uint16_t)sub_1403dc2f0(v9, v11);
             if (v12 == 0xffff || v12 >= v10->f0x9a_16) {
                 return;

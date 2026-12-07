@@ -30,8 +30,8 @@ int32_t sub_14457ddc0(struct s_14457ddc0_0 *a1, void *a2, void *a3, void *a4, ui
     *(uint32_u *)&local_88[56] = v3;
     *(ptr_u *)&local_88[64] = &local_8c;
     sub_14457dea0(((struct class_146630ff0 *)(a1)), ((struct class_146633740 *)(local_88)));
-    *(ptr_u *)local_88 = (void *)&g_146633740;
     v4 = local_8c;
+    *(ptr_u *)local_88 = (void *)&g_146633740;
     v5 = *(ptr_u *)&local_88[16];
     if (v5 != NULL) {
         VCALL(v5, 2)(v5);

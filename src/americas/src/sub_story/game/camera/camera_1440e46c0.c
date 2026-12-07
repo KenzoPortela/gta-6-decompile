@@ -18,7 +18,7 @@ int8_t sub_1440e46c0(struct s_1440e46c0_0 *a1, uint8_t a2)
     v1 = *(uint32_u *)&g_14abbef40;
     if (a2 == 0) {
         v2 = v1 - a1->f0x3c_32;
-        if (v2 < 51) {
+        if (__builtin_expect(!!(v2 < 51), 0)) {
             return a1->f0x38_8 & 1;
         }
     }
@@ -46,7 +46,7 @@ int32_t sub_1440e4740(struct s_1440e4740_0 *a1, uint8_t a2)
     struct s_1440e46c0_0 *v1;
 
     v1 = (struct s_1440e46c0_0 *)sub_140aaa390(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v1 = (struct s_1440e46c0_0 *)sub_1440e4710(a1->f0x9c_32);
         if (v1 == NULL) {
             return 0;

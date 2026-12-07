@@ -11,7 +11,7 @@ int32_t class_14662ba70::vf25()
     uint64_t v2, v3, v4;
 
     v1 = this->f0x78_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (int64_t)v1 << 3;
         v3 = 0;
         v4 = (rbx & 0xffffffffffffff00) | 1;
@@ -31,7 +31,7 @@ int8_t sub_140da5770(void *a1)
     uint64_t v1;
     uint8_t v2;
 
-    if (sub_144da31b0(((struct s_140837590_37 *)(((char *)(a1)) + 472))) == 0) {
+    if (__builtin_expect(!!(sub_144da31b0(((struct s_140837590_37 *)(((char *)(a1)) + 472))) == 0), 0)) {
         v1 = sub_144da31b0(((struct s_140837590_37 *)(((char *)(a1)) + 480)));
         v2 = v1 == 0;
     } else {

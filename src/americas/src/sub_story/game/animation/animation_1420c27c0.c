@@ -23,7 +23,7 @@ __regs_t class_1465d4da0__vf1(uint64_t a1, struct s_1420c27c0_1 *a2)
         return __regs(  (uint64_t)v1,   xmm0);
     }
     v2 = (struct s_1420c27c0_33 *)v1->f0x18_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 1)) {
         v3 = (struct s_1420c27c0_34 *)v2->f0x20_64;
         for (;;) {
             v4 = v3->f0xc_32;

@@ -16,7 +16,7 @@ void sub_145579c70(struct s_145579c70_0 *a1, struct s_145579c70_1 *a2)
     } else {
         v2 = a2->f0x28_64;
     }
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v3 = (uint32_t)v1 >> 2;
         v4 = (uint64_t)a1 + (v3 << 3) + 64;
         if (*(uint64_u *)v4 != v2) {

@@ -18,7 +18,7 @@ void sub_1420ef060(struct s_1420ef060_0 *a1, uint32_t a2)
     a1->f0x0_32 = 0;
     a1->f0x4_16 = 0;
     a1->f0x6_16 = a2;
-    if (a2 >= 2) {
+    if (__builtin_expect(!!(a2 >= 2), 1)) {
         v3 = (__clobbered_rcx & 0xffffffffffff0000) | 2;
         v4 = 1;
         v5 = v2;

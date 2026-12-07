@@ -5,7 +5,7 @@
 
 void *sub_14000a370(struct s_14000a370_0 *a1, uint64_t a2)
 {
-    uint64_t v1, v2, v3, v4, v9, v11, v12, v15, v16, v20, v21;
+    int64_t v1, v2, v3, v4, v9, v11, v12, v15, v16, v20, v21;
     uint32_t v5, v6, v10, v17;
     uint128_t v7, v13, v18;
     void *v8;
@@ -15,8 +15,8 @@ void *sub_14000a370(struct s_14000a370_0 *a1, uint64_t a2)
     v2 = v1 + 7;
     v3 = a1->f0x8_32 + v1;
     v4 = v2 & 0xfffffffffffffff8;
-    v5 = v4 + ((uint32_t)a2 - (uint32_t)v1);
     v6 = a1->f0x10_32;
+    v5 = v4 + ((uint32_t)a2 - (uint32_t)v1);
     v7 = v_shuffle64x2((uint128_t)a1->f0x20_64, (uint128_t)a1->f0x28_64, 0, 2);
     for (;;) {
         v8 = (void *)((v6 + v2) & 0xfffffffffffffff8);
@@ -25,8 +25,8 @@ void *sub_14000a370(struct s_14000a370_0 *a1, uint64_t a2)
         v11 = (uint64_t)(v7 >> 64);
         v12 = v7;
         for (;;) {
-            if (v6 < (uint32_t)v12) {
-                if ((uint32_t)v12 <= v10) {
+            if (__builtin_expect(!!(v6 < (uint32_t)v12), 1)) {
+                if (__builtin_expect(!!((uint32_t)v12 <= v10), 0)) {
                     v13 = *(uint128_t *)&a1->f0x20_64;
                     v14 = v13 == (((uint128_t)v11 << 64) | v12);
                     *(uint128_t *)&a1->f0x20_64 = v14 ? ((uint128_t)(((uint64_t)((uint32_t)(v11 >> 32) | 1) << 32) | (uint32_t)v11) << 64) | v12 : v13;
@@ -39,13 +39,13 @@ void *sub_14000a370(struct s_14000a370_0 *a1, uint64_t a2)
                         continue;
                     }
                     sub_1402a1be0(a1->f0x30_64, 1);
-                    v11 = a1->f0x28_64;
                     v12 = a1->f0x20_64;
+                    v11 = a1->f0x28_64;
                     continue;
                 }
                 v17 = v10;
             } else {
-                if (v9 <= v3) {
+                if (__builtin_expect(!!(v9 <= v3), 1)) {
                     v17 = v10;
                     a1->f0x10_32 = v17;
                     return v8;

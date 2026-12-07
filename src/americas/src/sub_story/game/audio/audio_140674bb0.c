@@ -44,7 +44,7 @@ int8_t sub_140674be0(struct s_140674be0_0 *a1)
         return 0;
     }
     v4 = a1->f0xdb0_32;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         if ((uint8_t)sub_144f982f0(v4) != 0) {
             v5 = (struct s_140674be0_33 *)sub_144e371c0(v2);
             if (v5 == NULL || (int8_t)v5->f0x63_8 >= 0) {

@@ -9,13 +9,13 @@ void sub_1450bc7a0(struct s_1450bc7a0_0 *a1)
     void *v2;
     uint64_t v4, v6, v7, v8, v9;
 
-    if ((uint8_t)sub_140299090(a1->f0x28_64) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140299090(a1->f0x28_64) == 0), 0)) {
         return;
     }
     v1 = a1->f0x30_32;
-    v2 = (void *)a1->f0x38_64;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    v2 = (void *)a1->f0x38_64;
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -39,13 +39,13 @@ void sub_1450bc7a0(struct s_1450bc7a0_0 *a1)
     v9 = v8 + 16;
     do {
         *(uint8_t *)(v2 + v9 + 8) = 0;
-        if ((uint32_t)v4 == v3) {
+        if (__builtin_expect(!!((uint32_t)v4 == v3), 1)) {
             v10 = v3;
             goto continue_b15;
         }
         v10 = (uint32_t)v4 + 1;
         for (;;) {
-            if (v10 >= v3) {
+            if (__builtin_expect(!!(v10 >= v3), 0)) {
                 if (v10 == v3) {
                     v10 = v3;
                     break;

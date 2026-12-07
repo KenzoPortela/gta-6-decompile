@@ -10,11 +10,11 @@ void *sub_140004b40(struct s_140004b40_0 *a1)
     uint64_t v2, v3, v6, v7, v8, v10, v12;
     bool v11, v13;
 
-    v1 = a1->f0x1c_32;
     v2 = a1->f0x0_64;
+    v1 = a1->f0x1c_32;
     v3 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5204;
     v4 = *(uint32_u *)v3;
-    if (v4 == -1) {
+    if (__builtin_expect(!!(v4 == -1), 0)) {
         v5 = (uint32_t)GetCurrentThreadId();
         *(uint32_u *)v3 = v5;
         v6 = v5;
@@ -28,7 +28,7 @@ void *sub_140004b40(struct s_140004b40_0 *a1)
         while (v9 != 0) {
             v10 = atomic_cas64((uint64_t)a1, 0xffffffff00000000, v8);
             v11 = v10 == 0xffffffff00000000;
-            if (v11) {
+            if (__builtin_expect(!!(v11), 1)) {
                 v2 = v11 ? 0xffffffff00000000 : v10;
                 a1->f0x10_32 = 1;
                 return (void *)v2;
@@ -37,7 +37,7 @@ void *sub_140004b40(struct s_140004b40_0 *a1)
             v9 = v9 - 1;
         }
         for (;;) {
-            if (v2 != 0xffffffff00000000) {
+            if (__builtin_expect(!!(v2 != 0xffffffff00000000), 0)) {
                 v7 = sub_140a7c330(a1, (uint32_t)v6, v2);
                 if ((uint8_t)v7 != 0) {
                     return (void *)v7;

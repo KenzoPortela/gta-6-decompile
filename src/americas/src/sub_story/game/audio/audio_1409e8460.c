@@ -59,8 +59,8 @@ int8_t sub_1409e8540(struct s_1409e8540_0 *a1, float a2, float a3, struct s_1409
     v2 = v1->f0x19a80_f32;
     a1->f0x73c_f32 = f32_max_x86(a2, 0.0001f);
     a1->f0x740_32 = as_u32(a3);
-    a1->f0x730_64 = a4->f0x0_64;
     a1->f0x738_f32 = v2 * a4->f0x8_f32;
+    a1->f0x730_64 = a4->f0x0_64;
     sub_140aca500(a1, (void *)a1 + 1840, v1->f0x19a34_32, v1->f0x19a38_32, v1->f0x19a3c_32, v1->f0x19a40_32);
     a1->f0x751_8 = 1;
     a1->f0x754_8 = 1;

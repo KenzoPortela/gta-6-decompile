@@ -13,7 +13,7 @@ int8_t sub_1417f8860(void *a1, void *a2, float a3)
 
     v1 = *(uint128_t *)a2;
     v2 = movemask32x4(v_fcmp_oeq32x4(v1, 0));
-    if ((~(uint8_t)v2 & 7) == 0) {
+    if (__builtin_expect(!!((~(uint8_t)v2 & 7) == 0), 0)) {
         v3 = 0;
     } else {
         local_58 = *(uint128_t *)a1;

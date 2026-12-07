@@ -12,7 +12,7 @@ uint64_t class_146642c00::vf4()
     v1 = (void *)sub_1450ea1c0();
     v2 = (void *)sub_140289370();
     ((fn_t)*(uint64_u *)(g_149e339c0 + ((int64_t)(int32_t)this->f0x10_32 << 3)))(&local_1c, g_149e339c0);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v3 = VCALL(v1, 1)(v1, local_1c);
         if ((uint8_t)v3 != 0) {
             return (v3 & 0xffffffffffffff00) | 1;

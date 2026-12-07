@@ -84,7 +84,7 @@ void sub_144223dc0(struct s_144223dc0_0 *a1, struct s_144223dc0_1 *a2)
                 memcpy(v15, a2->f0x8_64, (uint64_t)v17 << 3);
             }
             v18 = a2->f0x8_64;
-            if (v18 != 0) {
+            if (__builtin_expect(!!(v18 != 0), 0)) {
                 sub_144d9c130(v18);
             }
             a2->f0x8_64 = (uint64_t)v15;

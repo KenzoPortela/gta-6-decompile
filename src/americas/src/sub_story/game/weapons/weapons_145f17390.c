@@ -18,8 +18,8 @@ struct s_145f17390_16 *sub_145f17390(struct s_145f17390_0 *a1)
         return ((fn_t)v1)(v2, sub_145f17370);
     }
     v3 = (struct s_145f17390_16 *)v2->f0x28_64;
-    v4 = v3->f0x4_32;
     v5 = (void *)v3->f0x8_64;
+    v4 = v3->f0x4_32;
     v3->f0x4_32 = v4 + 1;
     *(uint16_u *)(v5 + ((uint64_t)v4 << 1)) = 0;
     return v3;

@@ -7,7 +7,7 @@ int8_t sub_1412664b0(void *a1, void *a2, void *a3)
     uint64_t rax;
     uint128_t local_28;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         if (a2 == NULL) {
             return 0;
         }

@@ -42,7 +42,7 @@ void sub_140863880(struct class_146306a70 *a1, struct s_140863880_1 *a2, struct 
     struct s_140863880_32 *v24;
     uint8_t local_e8[165];
 
-    if ((a3->f0x8a_8 & 2) == 0) {
+    if (__builtin_expect(!!((a3->f0x8a_8 & 2) == 0), 1)) {
         return;
     }
     v1 = a3->f0xaa_16;
@@ -73,7 +73,7 @@ void sub_140863880(struct class_146306a70 *a1, struct s_140863880_1 *a2, struct 
     *(v256_u *)&local_e8[48] = *(v256_u *)(v3 + 32);
     *(v256_u *)&local_e8[16] = v10;
     *(uint64_u *)&local_e8[144] = (uint64_t)(v8 >> 64);
-    if (a1->f0x34_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x34_8 == 1), 0)) {
         __unknown("unlifted vcvtph2ps mem=read",   a3,   &v11);
         v12 = v_fmuladd32x4(v11, u128(0x3f72a76f3f72a76f, 0x3f72a76f3f72a76f), u128(0x3d55891a3d55891a, 0x3d55891a3d55891a));
         v13 = (v12 & u128(0x7fffff007fffff, 0x7fffff007fffff)) | u128(0x3f8000003f800000, 0x3f8000003f800000);
@@ -81,8 +81,8 @@ void sub_140863880(struct class_146306a70 *a1, struct s_140863880_1 *a2, struct 
         v15 = v_ftosi_rne32x4(v_fadd32x4(v14, u128(0xbf000000bf000000, 0xbf000000bf000000)));
         v16 = v_fsub32x4(v14, v_sitof32x4(v15));
         v17 = pshufb(v_ftosi_rtz32x4(v_fmin_x86_32x4(v_fmax_x86_32x4(v_fmuladd32x4(u128(0x437f0000437f0000, 0x437f0000437f0000), v_shuffle32x4(v_select32x4(v_fcmp_ole32x4(v11, u128(0x3d25aee63d25aee6, 0x3d25aee63d25aee6)), v_fmul32x4(v11, u128(0x3d9e83913d9e8391, 0x3d9e83913d9e8391)), v_fmul32x4(v_fmuladd32x4(v16, v_fmuladd32x4(v16, v_fmuladd32x4(v16, v_fmuladd32x4(v16, u128(0x3c5dbe693c5dbe69, 0x3c5dbe693c5dbe69), u128(0x3d5509f93d5509f9, 0x3d5509f93d5509f9)), u128(0x3e773cc53e773cc5, 0x3e773cc53e773cc5)), u128(0x3f3168b33f3168b3, 0x3f3168b33f3168b3)), u128(0x3f8000163f800016, 0x3f8000163f800016)), v_add32x4(v_shl32x4(v15, 23), u128(0x3f8000003f800000, 0x3f8000003f800000)))), v11, 0, 1, 2, 7), u128(0x3f0000003f000000, 0x3f0000003f000000)), 0), u128(0x437f0000437f0000, 0x437f0000437f0000))), 0xc080400);
-        v18 = v17;
         v19 = v17 >> 8;
+        v18 = v17;
         v20 = v17 >> 16;
         v21 = v17 >> 24;
         v22 = (__clobbered_r8 & 0xffffffffffffff00) | 1;

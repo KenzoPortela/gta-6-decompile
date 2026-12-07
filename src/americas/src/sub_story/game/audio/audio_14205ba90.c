@@ -16,7 +16,7 @@ void sub_14205ba90(struct s_14205ba90_0 *a1)
     struct s_14205ba90_34 *v12;
 
     v1 = a1->f0xfc_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)a1->f0x100_64;

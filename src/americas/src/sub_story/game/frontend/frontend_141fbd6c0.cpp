@@ -11,7 +11,7 @@ uint64_t class_1463100a0::vf47()
     struct class_14630f7a0 *v1;
 
     v1 = (struct class_14630f7a0 *)this->f0xf0_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (struct class_14630f7a0 *)sub_144f97130(64);
         if (v1 != NULL) {
             ((struct class_14630f7a0 *)(v1))->ctor();

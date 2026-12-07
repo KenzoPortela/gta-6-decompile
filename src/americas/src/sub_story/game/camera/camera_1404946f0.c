@@ -23,7 +23,7 @@ int32_t sub_1404946f0(void *a1, struct s_1404946f0_1 *a2)
     v4 = *(ptr_u *)(v1->f0x8_64 + 64);
     v5 = v4->f0x104_8;
     v6 = v4->f0x108_8;
-    if ((uint8_t)sub_144d9db40(v3) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144d9db40(v3) == 0), 0)) {
         v7 = *(uint32_u *)(v1->f0x10_64 + 8) / 3;
     } else {
         v7 = v3->f0xa_32 & 0x7fffff;

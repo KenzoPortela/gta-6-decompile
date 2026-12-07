@@ -13,8 +13,8 @@ struct s_1425ad550_0 *sub_1425ad550(struct s_1425ad550_0 *a1, struct s_1425ad550
 {
     v256_t v1;
 
-    v1 = *(v256_t *)&g_14615ece0;
     *(uint128_u *)a1 = 0;
+    v1 = *(v256_t *)&g_14615ece0;
     *(v256_u *)((void *)a1 + 16) = v1;
     a1->f0x30_64 = 0x3f800000;
     a1->f0x38_32 = 0xffffffff;
@@ -71,7 +71,7 @@ void *sub_1425ad640(uint32_t a1, void *a2, uint32_t a3)
     uint64_t v16;
     struct s_1425ad550_0 *v17;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return NULL;
     }
     v1 = a1 - 1;

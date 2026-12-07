@@ -13,7 +13,7 @@ void sub_144481f90(struct s_144481f90_0 *a1)
     uint32_t v9;
     bool v10;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return;
     }
     v1 = a1->f0x8_32;
@@ -35,8 +35,8 @@ void sub_144481f90(struct s_144481f90_0 *a1)
         v5 = 0;
         v6 = v3 + 16;
         do {
-            v7 = v5 + 1;
             v8 = (void *)a1 + a1->f0x10_32 * (uint32_t)v5;
+            v7 = v5 + 1;
             v9 = *(uint32_u *)(v8 + 56);
             *(uint128_u *)(v6 - 16) = *(uint128_u *)(v8 + 40);
             *(uint32_u *)v6 = v9;
@@ -46,7 +46,7 @@ void sub_144481f90(struct s_144481f90_0 *a1)
     }
     v10 = (uint16_t)v1 == 0;
     sub_142b3baa0(v3, (uint16_t)v1);
-    if (((v3 == NULL) | v10) == 0) {
+    if (__builtin_expect(!!(((v3 == NULL) | v10) == 0), 0)) {
         sub_144d9c130(v3); return;
     }
     return;

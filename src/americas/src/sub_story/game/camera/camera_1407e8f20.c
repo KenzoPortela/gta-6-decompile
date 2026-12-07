@@ -10,7 +10,7 @@ void sub_1407e8f20(struct s_1407e8f20_0 *a1)
     uint32_t v3;
 
     v1 = a1->f0xb0_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 112);
         a1->f0xb0_64 = 0;
     }

@@ -12,7 +12,7 @@ int8_t sub_141fd2330(struct s_141fd2330_0 *a1)
     uint32_t v2, v4, v5;
     struct s_141fd2330_33 *v3;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0;
     }
     v1 = (struct s_141fd2330_32 *)sub_145226dc0(a1->f0x9c_32);

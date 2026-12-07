@@ -14,7 +14,7 @@ int32_t sub_1455945f0(void *a1)
     uint32_t v4;
 
     v1 = *(uint64_u *)(*(uint64_u *)a1 + 144);
-    if (v1 != (uint64_t)sub_145f0b930) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_145f0b930), 0)) {
         v2 = (struct s_1455945f0_32 *)((fn_t)v1)(a1, sub_145f0b930);
     } else {
         v2 = a1 + 256;

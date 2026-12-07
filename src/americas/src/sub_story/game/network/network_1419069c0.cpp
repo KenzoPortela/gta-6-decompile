@@ -21,8 +21,8 @@ int8_t class_1463e9220::vf3(struct s_14154a160_1 *a2)
         if (v2 != NULL) {
             *(ptr_u *)local_38 = local_48;
             *(ptr_u *)&local_38[8] = (void *)sub_141906ad0;
-            *(ptr_u *)local_48 = this;
             *(ptr_u *)&local_48[8] = &local_49;
+            *(ptr_u *)local_48 = this;
             *(ptr_u *)&local_38[16] = (void *)sub_1408d04c0;
             local_49 = 1;
             *(ptr_u *)&local_38[24] = (void *)sub_140004380;

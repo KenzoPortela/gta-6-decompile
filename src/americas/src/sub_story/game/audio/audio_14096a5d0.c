@@ -14,7 +14,7 @@ int32_t sub_14096a5d0(struct class_14620ae90 *a1, struct s_14096a5d0_1 *a2)
     struct s_14096a5d0_33 *v3;
 
     v1 = (struct s_14096a5d0_32 *)sub_144fdf400(a2->f0x9c_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = (struct s_14096a5d0_33 *)v1->f0xd40_64;

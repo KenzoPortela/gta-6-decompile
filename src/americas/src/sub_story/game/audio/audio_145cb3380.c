@@ -45,8 +45,8 @@ void sub_145cb3380(void)
     v18 = *(uint128_t *)&g_14764fe60;
     v19 = *(uint128_t *)&g_14764feb0;
     *(uint128_t *)&g_147650160 = insert128(v_shuffle32x4(v16, v18, 0, 4, 1, 5), (uint64_t)v_shuffle32x4(0x3f800000, v18, 0, 4, 1, 5), 64, 64);
-    v20 = *(uint128_t *)&g_14764fe70;
     v21 = *(uint128_t *)&g_14764ff10;
+    v20 = *(uint128_t *)&g_14764fe70;
     v22 = *(uint128_t *)&g_14764fef0;
     v23 = *(uint128_t *)&g_14764fec0;
     *(uint128_t *)&g_147650170 = insert128(v_shuffle32x4(v16, v17, 0, 4, 1, 5), (uint64_t)v_shuffle32x4(v19, v20, 0, 4, 1, 5), 64, 64);
@@ -59,13 +59,13 @@ void sub_145cb3380(void)
     v27 = *(uint128_t *)&g_14764ff00;
     *(uint128_t *)&g_1476501b0 = insert128(v_shuffle32x4(v21, v25, 0, 4, 1, 5), (uint64_t)v_shuffle32x4(v26, v27, 0, 4, 1, 5), 64, 64);
     v28 = *(uint128_t *)&g_14764fe90;
-    v29 = *(uint128_t *)&g_14764fed0;
     v30 = *(uint128_t *)&g_14764fe00;
+    v29 = *(uint128_t *)&g_14764fed0;
     *(uint128_t *)&g_1476501c0 = insert128(v_shuffle32x4(v29, v28, 0, 4, 1, 5), (uint64_t)v_shuffle32x4(0x3f800000, v28, 0, 4, 1, 5), 64, 64);
     *(uint128_t *)&g_1476501d0 = insert128(v_shuffle32x4(v29, v27, 0, 4, 1, 5), (uint64_t)v_shuffle32x4(v26, v25, 0, 4, 1, 5), 64, 64);
     v31 = *(uint128_t *)&g_14764fd80;
-    v32 = *(uint128_t *)&g_14764fdc0;
     v33 = *(uint128_t *)&g_14764fdd0;
+    v32 = *(uint128_t *)&g_14764fdc0;
     *(uint128_t *)&g_147650200 = insert128(v_shuffle32x4(v32, v31, 0, 4, 1, 5), (uint64_t)v_shuffle32x4(v15, v31, 0, 4, 1, 5), 64, 64);
     v34 = *(uint128_t *)&g_14764fd90;
     v35 = *(uint128_t *)&g_14764fe30;

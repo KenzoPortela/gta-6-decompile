@@ -13,14 +13,14 @@ int32_t sub_1438663f0(uint64_t a1, void *a2, uint16_t a3)
     void *v3, *v4, *v10, *v11, *v20;
     uint64_t v5, v6, v12, v13, v16, v18, v21, v22;
     struct s_1438663f0_33 *v8;
-    int32_t v9;
+    uint32_t v9;
     struct s_1438663f0_34 *v17;
 
     v1 = *(ptr_u *)&g_14a922f30;
     if (((a1 == 0) | (v1 == NULL)) != 0) {
         return 0;
     }
-    if (v1->f0x20_8 != 1 || v1->f0x21_8 == 1) {
+    if (__builtin_expect(!!(v1->f0x20_8 != 1 || v1->f0x21_8 == 1), 0)) {
         v2 = v1->f0x14_32;
         if (v2 == 0) {
             return 0;

@@ -25,7 +25,7 @@ void sub_141158ae0(struct class_1463f1b30 *a1, struct s_141158ae0_1 *a2)
     if (a2->f0x8_8 != 1) {
         VCALL(a2, 1)(a2, 1); return;
     }
-    if (a1->f0x2008_32 > 255) {
+    if (__builtin_expect(!!(a1->f0x2008_32 > 255), 0)) {
         VCALL(a2, 1)(a2, 1); return;
     }
     if ((uint8_t)sub_144edd480() == 0) {
@@ -44,7 +44,7 @@ void sub_141158ae0(struct class_1463f1b30 *a1, struct s_141158ae0_1 *a2)
             VCALL(a2, 1)(a2, 1); return;
         }
     }
-    if (a1->f0x68_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x68_32 == 0), 1)) {
         if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 5))(a2)   != 0) {
             VCALL(a2, 1)(a2, 1); return;
         }

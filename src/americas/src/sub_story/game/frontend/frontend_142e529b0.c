@@ -6,7 +6,7 @@
 
 void sub_142e529b0(struct s_142e529b0_0 *a1, void *a2)
 {
-    int32_t v1, v8, v9, v14;
+    uint32_t v1, v8, v9, v14;
     uint128_t v2, v10, v12;
     uint64_t v3, v5;
     void *v4;
@@ -21,8 +21,8 @@ void sub_142e529b0(struct s_142e529b0_0 *a1, void *a2)
     if (v1 < 1) {
         sub_141880b50(a1); return;
     }
-    v2 = local_38;
     v3 = a1->f0x3e4_32;
+    v2 = local_38;
     v4 = (void *)a1 + 32;
     v5 = 0;
     v6 = 3.4028235e38f;

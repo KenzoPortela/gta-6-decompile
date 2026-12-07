@@ -16,7 +16,7 @@ void sub_1420cb0d0(void *a1, void *a2)
     v1 = *(ptr_u *)(*(uint64_u *)a1 + 24);
     v2 = VCALL(v1, 26)(v1);
     v3 = *(uint128_t *)(sub_1400e0260(*(uint64_u *)a1) + 16);
-    if ((uint32_t)v2 != 3) {
+    if (__builtin_expect(!!((uint32_t)v2 != 3), 0)) {
         local_38 = v3;
         sub_144e46d90(&local_38, &local_28);
         v4 = local_28;

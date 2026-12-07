@@ -21,7 +21,7 @@ void sub_1457486c0(struct class_1466beb80 *a1, struct s_1457486c0_1 *a2)
         sub_14000a670(v1 + 0x3d38, 1, 5);
     }
     v2 = (struct s_1457486c0_32 *)a1->f0x3a8_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = v2->f0x14_32;
         if ((v3 >> 11) & 1) {
             v2->f0x14_32 = v3 & 0xfffff7ff;

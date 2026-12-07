@@ -12,7 +12,7 @@ int8_t sub_141f875b0(struct s_141f875b0_0 *a1)
         return 0;
     }
     v1 = sub_144ef6280(a1->f0x9c_32);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if ((*(uint8_t *)(v1 + 142) & 2) != 0 || (*(uint8_t *)(v1 + 282) & 2) != 0) {
             return 1;
         }

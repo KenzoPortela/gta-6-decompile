@@ -15,7 +15,7 @@ void sub_141997e90(struct s_141997e90_0 *a1, struct s_141997e90_1 *a2, struct s_
     a1->f0xa8_64 = sub_142f6df40(a1->f0x0_32);
     v1 = a1->f0x8_32;
     v2 = (void *)a1->f0x10_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = v2;
@@ -32,7 +32,7 @@ void sub_141997e90(struct s_141997e90_0 *a1, struct s_141997e90_1 *a2, struct s_
         for (;;) {
             v6 = v2 + (uint64_t)(uint32_t)v3 * 24;
             v7 = *(uint32_u *)(v6 + 12);
-            if (v7 != 0) {
+            if (__builtin_expect(!!(v7 != 0), 0)) {
                 v8 = *(ptr_u *)(v6 + 16);
                 v9 = ((uint64_t)v7 << 4) + ((uint64_t)v7 << 5);
                 do {
@@ -44,8 +44,8 @@ void sub_141997e90(struct s_141997e90_0 *a1, struct s_141997e90_1 *a2, struct s_
                     } else {
                         ((fn_t)v11)(v10, v8);
                     }
-                    v5 = v5 + 1;
                     v8 = v8 + 48;
+                    v5 = v5 + 1;
                     v9 = v9 - 48;
                 } while (v9 != 0);
             }
@@ -75,7 +75,7 @@ L_b6:
             v16 = v16 + 24;
         }
     }
-    if ((uint32_t)v15 == v13) {
+    if (__builtin_expect(!!((uint32_t)v15 == v13), 1)) {
         return;
     }
     v17 = 0;
@@ -94,8 +94,8 @@ L_b6:
                 } else {
                     ((fn_t)v23)(v22, v20);
                 }
-                v17 = v17 + 1;
                 v20 = v20 + 8;
+                v17 = v17 + 1;
                 v21 = v21 - 8;
             } while (v21 != 0);
         }

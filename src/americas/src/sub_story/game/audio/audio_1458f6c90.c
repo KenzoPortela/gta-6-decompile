@@ -43,18 +43,18 @@ uint64_t sub_1458f6d10(struct s_1458f6d10_0 *a1)
     uint64_t v4;
 
     v1 = a1->f0x18_32;
-    if (((uint8_t)v1 & 0x20) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 0x20) != 0), 0)) {
         sub_142dca310(a1);
         v2 = a1->f0x18_32;
     } else {
         v2 = v1;
     }
-    if ((v2 & 0x10) != 0) {
+    if (__builtin_expect(!!((v2 & 0x10) != 0), 0)) {
         sub_14116a9e0(a1, 0);
     }
     sub_141169bc0(a1, 0, 0);
     v3 = a1->f0x18_32;
-    if ((v3 >> 8) & 1) {
+    if (__builtin_expect(!!((v3 >> 8) & 1), 0)) {
         a1->f0x18_32 = v3 & 0xfffffeff;
         v4 = a1->f0x30_64 | a1->f0x20_64;
         if (v4 != 0) {

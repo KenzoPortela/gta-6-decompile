@@ -12,7 +12,7 @@ uint64_t sub_140073540(struct s_140073540_0 *a1)
     struct s_140073540_33 *v2;
 
     v1 = a1->f0x18_64;
-    if (*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5184) != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5184) != 1), 0)) {
         v2 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
         v2->f0x1440_8 = 1;
         v3 = sub_1400063f0();

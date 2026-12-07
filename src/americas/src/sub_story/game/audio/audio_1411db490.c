@@ -13,7 +13,7 @@ void sub_1411db490(void *a1)
     void *v3, *v4;
 
     v1 = *(uint32_u *)&g_148d44d8c;
-    if (v1 == *(uint32_u *)&g_148d44d88) {
+    if (__builtin_expect(!!(v1 == *(uint32_u *)&g_148d44d88), 0)) {
         sub_1411db520(&g_148d44d88, (v1 > 1 ? v1 >> 1 : 1) + v1);
         v2 = *(uint32_u *)&g_148d44d8c;
     } else {
@@ -21,7 +21,7 @@ void sub_1411db490(void *a1)
     }
     v3 = *(ptr_u *)&g_148d44d90;
     *(uint32_u *)&g_148d44d8c = v2 + 1;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         return;
     }
     v4 = v3 + (uint64_t)(uint32_t)v2 * 3856;

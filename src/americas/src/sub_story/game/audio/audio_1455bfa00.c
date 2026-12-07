@@ -13,7 +13,7 @@ void sub_1455bfa00(void)
     void *v3, *v6;
     uint64_t v4, v5;
 
-    if (*(uint32_u *)&g_148d7a9b0 != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_148d7a9b0 != 0), 0)) {
         v1 = atomic_add32((uint64_t)&g_148d7a9b0, 0x80000000);
         if (v1 != 0) {
             sub_1401784d0(*(uint64_u *)&g_148d7a9b8);

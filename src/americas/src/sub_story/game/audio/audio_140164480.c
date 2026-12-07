@@ -13,7 +13,7 @@ void sub_140164480(void)
     struct s_140164480_33 *v10;
 
     v1 = *(uint32_u *)&g_14aaf691c;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         (void)(atomic_xchg32((uint64_t)&g_14aaf691c, 0));
         return;
     }

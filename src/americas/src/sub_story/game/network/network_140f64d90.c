@@ -101,7 +101,7 @@ void sub_140f64d90(void *a1, void *a2, uint64_t a3)
     v45 = *(ptr_u *)local_138;
     if (v45 != NULL) {
         v46 = *(uint32_u *)&local_138[8];
-        if (v46 == (uint32_t)sub_144e05fa0(v45->f0x8_64)) {
+        if (__builtin_expect(!!(v46 == (uint32_t)sub_144e05fa0(v45->f0x8_64)), 0)) {
             v47 = u128(0x3f80000000000000, 0x0);
         } else {
             v48 = VCALL(v45, 30)(v45, v46);
@@ -147,7 +147,7 @@ void sub_140f64d90(void *a1, void *a2, uint64_t a3)
     v83 = (struct s_140f64d90_34 *)local_190;
     v84 = (void *)v83->f0x9c0_64;
     v85 = v83->f0x9b0_32 << 4;
-    if (v85 == 0) {
+    if (__builtin_expect(!!(v85 == 0), 0)) {
         v86 = 0;
     } else {
         v86 = 0;
@@ -311,7 +311,7 @@ void sub_140f65b50(struct s_140f65b50_0 *a1, struct s_140f65c90_1 *a2, void *a3)
     }
     v7 = (uint64_t)(v2 & 0xfffffff) * 1424;
     v8 = (uint64_t)(v5 >> 4) * 1424 + (v5 & 0xf) * 88;
-    if (v8 == v7) {
+    if (__builtin_expect(!!(v8 == v7), 1)) {
         return;
     }
     v9 = v7 + 16;
@@ -326,7 +326,7 @@ void sub_140f65b50(struct s_140f65b50_0 *a1, struct s_140f65c90_1 *a2, void *a3)
         v11 = v5 + 1;
         for (;;) {
             if (v11 >= v4) {
-                if (v11 == v4) {
+                if (__builtin_expect(!!(v11 == v4), 1)) {
                     v11 = v4;
                     break;
                 }
@@ -394,9 +394,9 @@ break_b6:
         return;
     }
     v19 = v18 - 1;
-    v20 = v17 + 16;
     v21 = ((a3 >> 16) ^ a3) * 0x85ebca6b;
     v22 = ((v21 >> 13) ^ v21) * 0xc2b2ae35;
+    v20 = v17 + 16;
     v23 = (v22 >> 16) ^ v22;
     v24 = (uint8_t)v23 & 0x7f;
     v25 = v23 >> 7;

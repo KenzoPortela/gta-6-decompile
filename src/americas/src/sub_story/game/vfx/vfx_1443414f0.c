@@ -13,10 +13,10 @@ int8_t sub_1443414f0(struct s_1443414f0_0 *a1, struct s_1443414f0_1 *a2)
         return (a1->f0x18_64 == 0) & a1->f0x16_8;
     }
     v1 = a2->f0xdc_32;
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 0)) {
         return 1;
     }
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 0)) {
         return 0;
     }
     rax = v1;

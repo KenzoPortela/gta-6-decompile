@@ -8,7 +8,7 @@ int8_t sub_141ff06d0(struct class_1463ba0c0 *a1)
 {
     uint64_t v1;
 
-    if ((a1->f0x7f1_8 & 8) != 0) {
+    if (__builtin_expect(!!((a1->f0x7f1_8 & 8) != 0), 0)) {
         if ((a1->f0x9a8_8 & 1) != 0) {
             v1 = sub_1450fb340(a1->f0x1c0_32);
             if (v1 != 0) {

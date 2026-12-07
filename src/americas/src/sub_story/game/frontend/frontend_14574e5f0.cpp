@@ -20,7 +20,7 @@ void class_14639a848::sub_14574e620()
 
     this->f0xc_32 = 0;
     v1 = this->f0x10_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     this->f0x10_64 = 0;

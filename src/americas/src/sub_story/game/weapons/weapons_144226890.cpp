@@ -65,7 +65,7 @@ int8_t sub_144226960(uint8_t a1, uint8_t a2)
     uint64_t v2;
     uint32_t local_c;
 
-    if ((a1 & 1) == 0 || (a2 & 1) != 0) {
+    if (__builtin_expect(!!((a1 & 1) == 0 || (a2 & 1) != 0), 0)) {
         v1 = 0;
     } else {
         v2 = sub_1442267f0(&local_c);

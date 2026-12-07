@@ -16,14 +16,14 @@ float sub_140073f60(struct s_140073f60_0 *a1, uint32_t a2)
     } else {
         v2 = *(uint32_u *)(g_14617a8a0 + ((uint64_t)((v1->f0x10_8 & 1) == 0) << 2));
     }
-    if ((uint32_t)sub_144e23950(a2) == 6) {
+    if (__builtin_expect(!!((uint32_t)sub_144e23950(a2) == 6), 0)) {
         v2 = as_u32(as_f32(v2) * 4.0f);
     }
-    if ((uint8_t)sub_144e72530(a2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e72530(a2) == 0), 1)) {
         return as_f32(v2);
     }
     v3 = a1->f0x1c8_32;
-    if (v3 - 3 < 2) {
+    if (__builtin_expect(!!(v3 - 3 < 2), 0)) {
         v2 = as_u32(as_f32(v2) * 0.5f);
     } else if (v3 <= 1) {
         v2 = as_u32(as_f32(v2) * 1.5f);

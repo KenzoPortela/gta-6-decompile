@@ -32,7 +32,7 @@ struct s_1400010f0_32 *class_1466899e0::vf49()
         }
     }
     v5 = (struct s_141cc24a0_16 *)this->f0x8_64;
-    if (v5->f0x130_32 == 0) {
+    if (__builtin_expect(!!(v5->f0x130_32 == 0), 0)) {
         return ((struct s_1400010f0_32 *)(sub_1459fe720(this)));
     }
     return v5;

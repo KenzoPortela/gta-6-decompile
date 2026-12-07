@@ -24,8 +24,8 @@ int8_t sub_1405f3140(void *a1)
         do {
             v5 = v1->f0x120_64 + v3;
             v6 = *(uint32_u *)(v5 + 4);
-            if (v6 == 3) {
-                if (((uint8_t)v2 & 1) == 0) {
+            if (__builtin_expect(!!(v6 == 3), 1)) {
+                if (__builtin_expect(!!(((uint8_t)v2 & 1) == 0), 1)) {
                     v2 = 0;
                     goto continue_b4;
                 }

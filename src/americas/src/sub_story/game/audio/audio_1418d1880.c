@@ -14,11 +14,11 @@ uint64_t sub_1418d1880(struct s_1418d1880_0 *a1)
     struct s_1418d1880_33 *v2;
 
     v1 = (struct s_1418d1880_32 *)sub_144da31b0((void *)a1 + 832);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return sub_140048d80(v1->f0x1c0_32);
     }
     v2 = (struct s_1418d1880_33 *)a1->f0x2f8_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return 0;
     }
     return sub_1418d18d0(v2->f0xc_32);
@@ -37,7 +37,7 @@ uint64_t sub_1418d18d0(uint32_t a1)
     local_24 = 0;
     sub_1453664e0(a1, &local_20, &local_24);
     v1 = local_18;
-    if (v1 > 0xfffffffd) {
+    if (__builtin_expect(!!(v1 > 0xfffffffd), 0)) {
         v2 = 0;
     } else {
         v2 = sub_140048d80(v1);

@@ -79,7 +79,7 @@ void class_14667eb80::vf39(uint64_t a2, uint64_t a3, uint128_t a4)
                 v26 = ((struct s_14024c4a0_34 *)(*(ptr_u *)(v2->f0x70_64 + ((int64_t)v25 << 4))));
                 if (v26 == NULL) break;
                 v27 = v26->f0x6c_8;
-                if (v22 >> 32 == 0) {
+                if (__builtin_expect(!!(v22 >> 32 == 0), 1)) {
                     if (((uint32_t)v27 & 3) != 2) {
                         if ((v27 & 1) != 0) break;
                     } else {

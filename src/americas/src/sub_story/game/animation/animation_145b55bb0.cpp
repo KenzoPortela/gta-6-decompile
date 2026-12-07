@@ -12,16 +12,16 @@ int8_t class_1463cb790::vf5()
 
 int8_t sub_145b55bc0(struct s_145b55bc0_0 *a1)
 {
-    uint32_t v1, v2, v6;
+    int32_t v1, v2, v6;
     uint8_t v3, v4, v11;
     uint64_t v5, v8;
     void *v7;
     struct s_145b55bc0_32 *v9, *v10;
 
-    v1 = a1->f0x8_32;
     v2 = a1->f0x10_32;
+    v1 = a1->f0x8_32;
     v3 = v1 != 0;
-    if (((v2 != 0) & v3) != 1) {
+    if (__builtin_expect(!!(((v2 != 0) & v3) != 1), 0)) {
         v4 = v3;
         a1->f0x10_32 = 0;
         return v4;

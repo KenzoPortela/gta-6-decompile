@@ -9,7 +9,7 @@ int32_t class_14630a370__vf11(void)
     uint8_t v1;
     uint64_t v2;
 
-    if (*(uint8_t *)&g_14abbe2e0 != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14abbe2e0 != 0), 0)) {
         v1 = 1;
     } else {
         v2 = sub_144f7b6a0();

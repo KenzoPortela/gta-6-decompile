@@ -30,7 +30,7 @@
 
 void class_1465f8890::dtor()
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v3, *v4;
     uint64_t v5;
 
@@ -65,7 +65,7 @@ void class_1465f8890::dtor()
 
 int32_t sub_1443d1c50(struct s_1443d1c50_0 *a1, void *a2)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v3;
     uint32_t local_14;
 
@@ -128,7 +128,7 @@ int32_t class_1465f8890::vf11(uint64_t a2, struct s_140140740_2 *a3, struct s_14
 
 void class_1465f8890::vf13(uint32_t a2, void *a3)
 {
-    uint16_t v1, v9;
+    int16_t v1, v9;
     void *v2, *v3, *v4, *v6, *v10, *v14;
     uint64_t v5, v11;
     v256_t v7, v8;
@@ -153,8 +153,8 @@ void class_1465f8890::vf13(uint32_t a2, void *a3)
     if (v3 == NULL) {
         return;
     }
-    v4 = (void *)this->f0x18_64;
     v5 = (uint32_t)this->f0xfc_16 & 0x1ff;
+    v4 = (void *)this->f0x18_64;
     v6 = ((char *)(v3)) + v1 * *(uint32_u *)&g_14ab73a88;
     sub_144ead240(v6, this->f0x30_64);
     *(uint32_u *)(((char *)(v6)) + 76) = (uint32_t)sub_144f1e280(this->f0x40_32, this->f0x58_32, a2);
@@ -251,7 +251,7 @@ int8_t class_1465f8890::vf14(uint32_t a2, void *a3)
 
 uint64_t sub_1443d20c0(struct s_1443d20c0_0 *a1, uint64_t a2, uint64_t a3)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v3, *v4;
     uint64_t v5;
 

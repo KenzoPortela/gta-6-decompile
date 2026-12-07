@@ -15,7 +15,7 @@ void *sub_14080b510(struct s_14080b510_0 *a1, struct s_14080b510_1 *a2)
     struct s_14080b510_32 *v16;
 
     v1 = a1->f0x54_32;
-    if (v1 != a1->f0x50_32) {
+    if (__builtin_expect(!!(v1 != a1->f0x50_32), 1)) {
         v2 = v1;
         v3 = (void *)a1->f0x58_64;
     } else {
@@ -30,8 +30,8 @@ void *sub_14080b510(struct s_14080b510_0 *a1, struct s_14080b510_1 *a2)
                 v9 = v3 + v8;
                 if (v9 != NULL) {
                     v10 = v6 + v8;
-                    *(uint128_u *)v9 = *(uint128_u *)v10;
                     *(uint128_u *)v10 = 0;
+                    *(uint128_u *)v9 = *(uint128_u *)v10;
                 }
                 v8 = v8 + 16;
             } while (v7 != v8);

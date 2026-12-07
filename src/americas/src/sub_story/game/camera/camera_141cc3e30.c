@@ -10,7 +10,7 @@ int32_t sub_141cc3e30(void)
     uint64_t v3, v6;
 
     v1 = *(uint32_u *)&g_1499fd808;
-    if (v1 == 624) {
+    if (__builtin_expect(!!(v1 == 624), 1)) {
         v2 = *(uint32_u *)g_1499fd80c;
         v3 = 0xfffffffffffff640;
         v4 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);

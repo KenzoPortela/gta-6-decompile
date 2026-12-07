@@ -22,7 +22,7 @@ uint128_t sub_14558dbb0(uint64_t a1, int8_t a2, void *a3)
     sub_144f2b0e0(&local_58);
     v7 = v_fsub32x4(v_fmuladd32x4(v_shuffle64x2(v6, v6, 1, 3), 0x4200000042000000, v3), local_58);
     sub_144f2b0e0(&local_68);
-    if (a2 >= 0) {
+    if (__builtin_expect(!!(a2 >= 0), 1)) {
         return 0x3f800000;
     }
     v8 = v_fsub32x4(v2, local_68);

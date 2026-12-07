@@ -53,7 +53,7 @@ void sub_1431a6340(struct s_1431a6340_0 *a1, struct s_1431a6340_1 *a2)
         a1->f0x10_32 = 0;
         v17 = sub_144d9c140(4, (uint64_t)v16 << 3);
         a1->f0x18_64 = v17;
-        if (v17 == 0) {
+        if (__builtin_expect(!!(v17 == 0), 1)) {
             __trap("bp");
         }
         v18 = v_eq32x4(__clobbered_xmm4, __clobbered_xmm4);
@@ -114,8 +114,8 @@ void sub_1431a6340(struct s_1431a6340_0 *a1, struct s_1431a6340_1 *a2)
     do {
         v38 = *(uint32_u *)v37;
         if (v38 == 0) goto continue_b36;
-        v39 = a1->f0x18_64;
         v40 = a1->f0x10_32 - 1;
+        v39 = a1->f0x18_64;
         v41 = v40 & v38;
         v42 = (void *)(v39 + 8);
         while (*(uint32_u *)(v39 + (v41 << 3)) != 0) {

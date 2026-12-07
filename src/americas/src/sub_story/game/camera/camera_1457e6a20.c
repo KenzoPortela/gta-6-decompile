@@ -13,7 +13,7 @@ int8_t sub_1457e6a20(struct s_1457e6a20_0 *a1)
     void *v3;
 
     v1 = *(uint32_u *)&g_14985139c == 3;
-    if (v1) {
+    if (__builtin_expect(!!(v1), 0)) {
         a1->f0x10_32 = *(uint32_u *)&g_14984dca8;
         *(uint128_u *)a1 = *(uint128_u *)&g_14984dc98;
         v2 = 0;

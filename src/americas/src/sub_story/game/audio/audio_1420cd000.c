@@ -15,7 +15,7 @@ int8_t sub_1420cd000(struct s_1420cd000_0 *a1)
     uint8_t local_38[32];
 
     v1 = 1;
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return v1;
     }
     if ((a1->f0xf9_8 & 0x20) == 0 || (a1->f0x154_8 & 1) == 0) {
@@ -29,7 +29,7 @@ int8_t sub_1420cd000(struct s_1420cd000_0 *a1)
         return v1;
     }
     v3 = (struct s_1420cd000_33 *)sub_1450ed6c0(v2->f0x9c_32);
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = (struct s_1420cd000_34 *)v3->f0x10_64;
         if (v4 != NULL && v4->f0x30_8 == 3) {
             return 0;

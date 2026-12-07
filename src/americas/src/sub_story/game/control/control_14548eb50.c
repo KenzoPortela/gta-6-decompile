@@ -34,7 +34,7 @@ int8_t sub_14548eb50(void *a1)
         v7 = (struct s_14548eb50_32 *)sub_144dd0bd0(*(uint32_u *)(g_14a4aaa10 + (v5 << 2)));
         if (v7 == NULL || v7 == a1) goto continue_b8;
         v8 = *(uint64_u *)(v7->f0x0_64 + 528);
-        if (v8 != (uint64_t)class_1462e68f0__vf66) {
+        if (__builtin_expect(!!(v8 != (uint64_t)class_1462e68f0__vf66), 0)) {
             v9 = as_f32(((uint32_t (*)(FD_ANYARGS))((fn_t)v8))(v7));
         } else {
             ((struct s_144f2b490_16 * (*)(FD_ANYARGS))class_1462e68f0__vf66)((struct class_1462e68f0 *)v7,   &v10);

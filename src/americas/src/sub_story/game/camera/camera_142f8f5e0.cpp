@@ -25,7 +25,7 @@ void class_1463b4f30::vf27(void *a2)
 
     *(uint8_t *)a2 = 0;
     v1 = this->f0x27e0_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = this->f0x18_64;

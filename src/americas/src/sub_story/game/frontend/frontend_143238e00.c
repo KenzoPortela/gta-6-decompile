@@ -11,11 +11,11 @@ void sub_143238e00(uint32_t a1, uint128_t a2)
     uint8_t v1;
     float v2, v3, v10, v11, v12;
     bool v4;
-    uint32_t v5, v6, v8;
+    int32_t v5, v6, v8;
     int32_t v7;
     uint128_t v9;
 
-    if (*(uint8_t *)&g_1498c16d5 != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_1498c16d5 != 0), 0)) {
         v1 = *(uint8_t *)&g_148012a28;
         *(uint8_t *)&g_1498c16e0 = v1;
         if ((v1 & 1) == 0) {

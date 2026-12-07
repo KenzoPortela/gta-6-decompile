@@ -13,7 +13,7 @@ void sub_14190d6c0(void *a1, void *a2, float a3, float a4, uint8_t a5)
     float v6, v80, v81, v83;
 
     v1 = a5;
-    if (a3 >= 0.0f) {
+    if (__builtin_expect(!!(a3 >= 0.0f), 1)) {
         v2 = v_fsub32x4(*(uint128_t *)(a1 + 48), *(uint128_u *)(a2 + 48));
         v3 = v_fmul32x4(v2, v2);
         if (v1 == 0) {
@@ -23,7 +23,7 @@ void sub_14190d6c0(void *a1, void *a2, float a3, float a4, uint8_t a5)
         } else {
             v6 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7)));
         }
-        if (v6 > a3 * a3) {
+        if (__builtin_expect(!!(v6 > a3 * a3), 1)) {
             return;
         }
     }

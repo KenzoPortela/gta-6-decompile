@@ -34,7 +34,7 @@ void sub_141a3f280(struct s_141a3f280_0 *a1, struct s_141a3f280_1 *a2, uint64_t 
     uint8_t local_110[8];
     uint8_t local_108[212];
 
-    if (a1->f0x10_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x10_64 != 0), 0)) {
         v1 = a2->f0x38_32;
         if (v1 != 0) {
             VCALL(a2, 4)(a2, &local_118);
@@ -62,8 +62,8 @@ void sub_141a3f280(struct s_141a3f280_0 *a1, struct s_141a3f280_1 *a2, uint64_t 
                 *(uint32_u *)&local_108[208] = v6 + 1;
                 *(uint32_u *)(local_138 + ((int64_t)v6 << 2) + 64) = v2;
                 v7 = *(int32_u *)&local_108[208];
-                *(ptr_u *)local_108 = &local_108[16];
                 *(uint64_u *)&local_108[8] = v7;
+                *(ptr_u *)local_108 = &local_108[16];
                 sub_1403877d0(local_110, &local_108[16], v7);
                 sub_140787a70(*(uint64_u *)&g_149e24da8, local_110);
             }

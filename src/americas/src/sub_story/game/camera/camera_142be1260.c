@@ -22,8 +22,8 @@ void sub_142be1260(struct s_142be1260_0 *a1, struct s_142be1260_1 *a2, void *a3)
             v3 = 0;
             v4 = 0;
         } else {
-            v5 = v1 - 1;
             v6 = *(uint32_u *)a3;
+            v5 = v1 - 1;
             v7 = ((v6 >> 16) ^ v6) * 0x85ebca6b;
             v8 = ((v7 >> 13) ^ v7) * 0xc2b2ae35;
             v9 = (v8 >> 16) ^ v8;
@@ -131,11 +131,11 @@ void sub_142be1260(struct s_142be1260_0 *a1, struct s_142be1260_1 *a2, void *a3)
                     if (sub_overflow_s8(0, *(uint8_t *)v47)) goto continue_b20;
                     v48 = v45 + (v46 << 4);
                     v49 = *(uint32_u *)v48;
+                    v54 = (void *)a1->f0x8_64;
                     v50 = a1->f0x0_32 - 1;
                     v51 = ((v49 >> 16) ^ v49) * 0x85ebca6b;
                     v52 = ((v51 >> 13) ^ v51) * 0xc2b2ae35;
                     v53 = (v52 >> 16) ^ v52;
-                    v54 = (void *)a1->f0x8_64;
                     v55 = (v53 >> 7) & v50;
                     for (;;) {
                         v56 = v54 + v55 * 272;

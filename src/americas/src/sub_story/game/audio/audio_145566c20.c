@@ -145,14 +145,14 @@ void sub_145566c20(struct s_145566c20_0 *a1, struct s_145566c20_1 *a2, struct s_
         for (;;) {
             if (*(uint16_u *)(v34 - 8) != 0xffff) goto continue_b39;
             v36 = (uint32_t)sub_144da5a50(a3, (uint32_t)v35);
-            if (v36 == -1) {
+            if (__builtin_expect(!!(v36 == -1), 0)) {
                 v37 = 0;
             } else {
                 v37 = *(uint16_u *)((void *)v33 + (uint64_t)v36 * 10 + 8);
             }
             *(uint16_u *)v34 = v37;
             *(uint16_u *)(v34 - 6) = v32;
-            if (*(uint16_u *)(v34 - 4) == 0xffff) {
+            if (__builtin_expect(!!(*(uint16_u *)(v34 - 4) == 0xffff), 0)) {
                 *(uint16_u *)(v34 - 2) = v32;
             }
         continue_b39:
@@ -169,7 +169,7 @@ void sub_145566c20(struct s_145566c20_0 *a1, struct s_145566c20_1 *a2, struct s_
     do {
         if (*(uint16_u *)(v39 - 8) != 0xffff) goto continue_145566f5e;
         v41 = *(uint16_u *)(v38 + (v40 << 1));
-        if (v41 == -1) {
+        if (__builtin_expect(!!(v41 == -1), 0)) {
             v42 = 0;
         } else {
             v42 = *(uint16_u *)((void *)v33 + (uint64_t)(uint32_t)v41 * 10 + 8);

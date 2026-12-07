@@ -17,7 +17,7 @@ uint64_t class_14669a6e0::vf42(uint32_t a2)
     v3 = VCALL(v2, 22)(v2);
     v4 = this->f0x8_64;
     v5 = (void *)this->f0x10_64;
-    if ((uint32_t)v1 == a2) {
+    if (__builtin_expect(!!((uint32_t)v1 == a2), 0)) {
         v6 = v4 == 0;
         v7 = (v5 == NULL) | v6 | ((uint8_t)v3 ^ 1);
         if (v7 != 1) {

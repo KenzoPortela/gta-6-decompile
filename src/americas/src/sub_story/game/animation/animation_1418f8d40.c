@@ -315,11 +315,11 @@ void sub_1418f8f40(uint64_t a1, void *a2)
                     v20 = *(uint32_u *)&local_2470[12];
                     if (v20 == v10 * 1392 / 100) break;
                     v21 = ctz32(v19);
-                    v22 = v10 << 4;
                     v23 = (v13 << 4) | v21;
+                    v22 = v10 << 4;
                     *(uint8_t *)(v14 + v21) = v8;
                     *(uint32_u *)&local_2470[12] = v20 + 1;
-                    if (v23 == v22) {
+                    if (__builtin_expect(!!(v23 == v22), 0)) {
                         v24 = v22;
                     } else {
                         v25 = v23;
@@ -377,7 +377,7 @@ void sub_1418f8f40(uint64_t a1, void *a2)
             *(uint8_t *)v35 = 128;
         }
         v36 = v30 + 85;
-        if (!sub_overflow_s8(0, *(uint8_t *)v36)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v36)), 0)) {
             *(uint8_t *)v36 = 128;
         }
         v37 = v30 + 86;

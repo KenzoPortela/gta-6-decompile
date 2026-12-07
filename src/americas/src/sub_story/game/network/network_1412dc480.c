@@ -88,7 +88,7 @@ void sub_1412dc480(uint32_t a1)
             v34 = *(uint32_u *)v33;
             v35 = v13 + 40;
             v36 = *(uint32_u *)v35;
-            if (((v36 != 0) | (v34 == 0)) != 1) {
+            if (__builtin_expect(!!(((v36 != 0) | (v34 == 0)) != 1), 0)) {
                 v37 = (void *)sub_144d9c140(8, (uint64_t)v34 << 3);
                 v38 = v27 + 64;
                 *(ptr_u *)v38 = v37;
@@ -110,8 +110,8 @@ void sub_1412dc480(uint32_t a1)
             v40 = v27 + 64;
             *(uint64_u *)v40 = 0;
             v41 = v13 + 48;
-            *(uint64_u *)v40 = *(uint64_u *)v41;
             *(uint64_u *)v41 = 0;
+            *(uint64_u *)v40 = *(uint64_u *)v41;
             *(uint32_u *)v35 = 0;
             *(uint64_u *)(v27 + 72) = *(uint64_u *)(v13 + 56);
             *(uint8_t *)v11 = 128;

@@ -32,7 +32,7 @@ void sub_145b408d0(uint64_t a1)
     }
     sub_145b40a10();
     memset(local_118, 0, 260);
-    if (strchr(a1, 46) != 0) {
+    if (__builtin_expect(!!(strchr(a1, 46) != 0), 1)) {
         sub_140643cd0();
         sub_141d49b50(local_118, 260, a1);
         a1 = (uint64_t)local_118;
@@ -78,7 +78,7 @@ void sub_145b40a10(void)
     uint64_t v1;
 
     v1 = *(uint64_u *)&g_1499fc958;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     *(uint64_u *)&g_1499fc958 = 0;

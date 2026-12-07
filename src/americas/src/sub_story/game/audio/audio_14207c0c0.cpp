@@ -14,15 +14,15 @@ void class_14652c9b8::sub_14207c0c0()
     uint8_t v7;
 
     v1 = ((struct s_14207c0c0_32 *)(*(ptr_u *)&g_149283b60));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0x4_32;
     if (v2 == 0) {
         return;
     }
-    v3 = this->f0x70_32;
     v4 = (struct s_14207c0c0_33 *)v1->f0x8_64;
+    v3 = this->f0x70_32;
     v5 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 4);
     for (; v4->f0x0_32 != v3; v5 = v6) {
         v4 = ((struct s_14207c0c0_33 *)(((char *)((void *)v4)) + 24));
@@ -32,7 +32,7 @@ void class_14652c9b8::sub_14207c0c0()
         }
     }
     sub_1402aee20(this, ((struct s_140007de0_32 *)(v4->f0x10_64)));
-    if (*(uint64_u *)&g_149283b68 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_149283b68 == 0), 0)) {
         v7 = 0;
     } else {
         v7 = v4->f0x8_8;

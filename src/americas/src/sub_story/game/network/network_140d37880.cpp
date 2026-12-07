@@ -34,7 +34,7 @@ struct class_146536cf0 *class_146536cf0::ctor(uint64_t a2)
     this->f0x100_64 = 0;
     this->f0xe8_64 = (uint64_t)&g_146712d60;
     this->f0x108_64 = (uint64_t)&g_1461d20b0;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
@@ -43,7 +43,7 @@ struct class_146536cf0 *class_146536cf0::ctor(uint64_t a2)
     this->f0x118_64 = 0;
     this->f0x108_64 = (uint64_t)&g_146712db0;
     sub_1452f06f0(((struct s_140003c80_0 *)(((char *)((void *)this)) + 288)));
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     this->f0x130_32 = 0;
@@ -60,7 +60,7 @@ struct s_140d379e0_0 *sub_140d379e0(struct s_140d379e0_0 *a1)
 
     a1->f0x0_64 = 0;
     a1->f0x8_64 = (uint64_t)&g_1461d20b0;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
@@ -82,7 +82,7 @@ struct s_140d379e0_0 *sub_140d379e0(struct s_140d379e0_0 *a1)
     a1->f0x38_64 = (uint64_t)&g_1466e1610;
     sub_1402d8ce0(((struct s_140003c80_0 *)(((char *)((void *)a1)) + 80)));
     a1->f0x60_64 = (uint64_t)&g_1461d20b0;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)v1 == 0) {

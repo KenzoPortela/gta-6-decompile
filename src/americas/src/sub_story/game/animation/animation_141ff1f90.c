@@ -13,10 +13,10 @@ int32_t sub_141ff1f90(struct class_1463c04f0 *a1)
 
     sub_144ecf9d0(a1);
     v1 = (void *)a1->f0x270_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v2 = 1;
     } else {
-        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x77b14c55)   == 0) {
+        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x77b14c55)   == 0), 0)) {
             v3 = (void *)a1->f0x270_64;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0xeb46971f)   == 0) {
                 v2 = 1;

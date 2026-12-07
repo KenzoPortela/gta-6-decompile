@@ -208,7 +208,7 @@ uint64_t sub_141d006d0(struct s_141d006d0_0 *a1, struct s_141d006d0_1 *a2, void 
         } while (v52 != v47);
         v49 = (void *)a1->f0x8_64;
     }
-    if (v49 != NULL) {
+    if (__builtin_expect(!!(v49 != NULL), 0)) {
         sub_144d9c130(v49);
     }
     a1->f0x8_64 = v31;

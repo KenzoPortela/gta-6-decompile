@@ -51,7 +51,7 @@ void sub_145972ab0(struct s_145972ab0_0 *a1, uint32_t a2)
         v9 = 0;
         do {
             v10 = *(ptr_u *)(v3 + v9);
-            if (v10 != NULL) {
+            if (__builtin_expect(!!(v10 != NULL), 0)) {
                 VCALL(v10, 0)(v10, 1);
             }
             v9 = v9 + 8;

@@ -36,7 +36,7 @@ void sub_1405e60f0(uint32_t a1, void *a2, void *a3, uint32_t a4, uint64_t a5, ui
             a3 = a3 + *(uint64_u *)&local_7c[4];
             *(uint128_t *)(a8 + v3) = v5;
             v3 = v3 + 16;
-            if (v2 == v3) {
+            if (__builtin_expect(!!(v2 == v3), 0)) {
                 return;
             }
         }
@@ -64,11 +64,11 @@ void sub_1405e60f0(uint32_t a1, void *a2, void *a3, uint32_t a4, uint64_t a5, ui
             v15 = v14 + (int64_t)*(int32_u *)local_7c * 80;
             v16 = *(uint32_u *)a3;
             if (v16 != 0x98e1750c) {
-                if (v16 == 0xf791a95f) {
-                    v15 = v15 + 16;
-                } else {
+                if (!(v16 == 0xf791a95f)) {
                     if (v16 != 0x7aaa9f60) goto continue_b15;
                     v15 = v15 + 32;
+                } else {
+                    v15 = v15 + 16;
                 }
             }
             *(uint128_t *)v10 = *(uint128_t *)v15;

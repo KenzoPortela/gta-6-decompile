@@ -10,7 +10,7 @@ uint64_t sub_145266f80(uint32_t a1, void *a2, uint64_t a3, uint32_t a4)
     uint128_t v6, v10;
     void *v9, *v14;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = a4;
         v2 = a1 - 1;
         v3 = ((a3 + 0x651e95c4d06fbfb1) ^ v1) * 0x9ddfea08eb382d69;
@@ -23,7 +23,7 @@ uint64_t sub_145266f80(uint32_t a1, void *a2, uint64_t a3, uint32_t a4)
             v9 = a2 + (uint64_t)v8 * 400;
             v10 = *(uint128_t *)v9;
             v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v11 != 0) {
+            if (__builtin_expect(!!(v11 != 0), 0)) {
                 v12 = (uint16_t)v11;
                 do {
                     v13 = ctz32(v12);
@@ -77,7 +77,7 @@ uint64_t sub_145266f80(uint32_t a1, void *a2, uint64_t a3, uint32_t a4)
                     v12 = (v12 - 1) & v12;
                 } while (v12 != 0);
             }
-            if (movemask8x16(v_select8x16(v10, v_neg8x16(v10), v10) & v_ne8x16(v10, 0)) != 0) {
+            if (__builtin_expect(!!(movemask8x16(v_select8x16(v10, v_neg8x16(v10), v10) & v_ne8x16(v10, 0)) != 0), 1)) {
                 v16 = a1 << 4;
                 break;
             }

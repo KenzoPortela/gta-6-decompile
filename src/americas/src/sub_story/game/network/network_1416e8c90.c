@@ -46,7 +46,7 @@ void sub_1416e8c90(struct s_1416e8c90_0 *a1)
         v4->f0x48_8 = v5->f0x48_8;
         if ((void *)v4 == v5) goto continue_b19;
         v8 = v4->f0x58_16;
-        if (v8 != v5->f0x58_16) {
+        if (__builtin_expect(!!(v8 != v5->f0x58_16), 0)) {
             v9 = v4->f0x5a_16;
             if (v9 != 0) {
                 v10 = (struct s_1416e8c90_34 *)v4->f0x50_64;
@@ -106,8 +106,8 @@ void sub_1416e8c90(struct s_1416e8c90_0 *a1)
             v18->f0xc_32 = 0;
             v24 = v22->f0xc_32;
             if (v24 == 0) goto continue_b18;
-            v25 = (void *)v22->f0x10_64;
             v26 = (uint64_t)v24 << 2;
+            v25 = (void *)v22->f0x10_64;
             if (v18->f0x8_32 < v24) {
                 v27 = v18->f0x10_64;
                 if (v27 != 0) {
@@ -117,7 +117,7 @@ void sub_1416e8c90(struct s_1416e8c90_0 *a1)
                 v18->f0x8_32 = 0;
                 v28 = sub_144d9c140(4, v26);
                 v18->f0x10_64 = v28;
-                if (v28 == 0) {
+                if (__builtin_expect(!!(v28 == 0), 1)) {
                     __trap("bp");
                 }
                 v18->f0x8_32 = v24;
@@ -125,13 +125,13 @@ void sub_1416e8c90(struct s_1416e8c90_0 *a1)
             memcpy(v18->f0x10_64, v25, v26);
             v18->f0xc_32 = v24;
         continue_b18:
-            v22 = (void *)v22 + 24;
             v18 = (void *)v18 + 24;
+            v22 = (void *)v22 + 24;
             v23 = v23 - 24;
         } while (v23 != 0);
     continue_b19:
-        v5 = (void *)v5 + 96;
         v4 = (void *)v4 + 96;
+        v5 = (void *)v5 + 96;
     } while ((uint64_t)v5 != v6);
     return;
 }
@@ -141,7 +141,7 @@ void *sub_1416e8f20(uint32_t a1)
     uint64_t v1, v2, v4;
     void *v3, *v5;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = a1;
         v2 = (v1 << 5) + (v1 << 6);
         v3 = (void *)sub_144d9c140(8, v2);

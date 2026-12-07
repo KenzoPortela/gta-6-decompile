@@ -11,7 +11,7 @@ void sub_141fcba80(struct s_141fcba80_0 *a1, struct s_141fcba80_1 *a2)
     *(uint128_u *)a2 = 0;
     a2->f0x30_32 = 0x1000101;
     v1 = (struct s_144ff22e0_0 *)a1->f0x0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144ff22e0(v1);
         a2->f0x8_64 = (uint64_t)v1;
     }

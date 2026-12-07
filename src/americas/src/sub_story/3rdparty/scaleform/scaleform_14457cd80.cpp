@@ -63,21 +63,21 @@ uint64_t class_146633680::vf7(void *a2, struct s_140724e30_0 *a3, void *a4)
             if ((int32_t)v14 >= *(int32_u *)&local_108[8]) break;
             v15 = *(ptr_u *)local_e8;
             VCALL(v15, 5)(v15, local_10c, local_e8, v14 - *(uint32_u *)local_f0);
-            if (*(uint8_t *)(this->f0x10_64 + 80) != 1) {
+            if (!(*(uint8_t *)(this->f0x10_64 + 80) != 1)) {
+                v16 = *(uint8_t *)&local_10c[3];
+            } else {
                 *(uint8_t *)&local_10c[3] = 255;
                 v16 = 255;
-            } else {
-                v16 = *(uint8_t *)&local_10c[3];
             }
             v17 = *(uint8_t *)&local_10c[2];
             v18 = *(uint8_t *)&local_10c[1];
             v19 = *(uint8_t *)local_10c;
-            v20 = (void *)this->f0x30_64;
             v21 = this->f0x38_32;
-            if ((v21 & 1) != 0) {
-                v22 = *(uint32_u *)(((char *)(v20)) + ((uint64_t)v17 << 2));
-            } else {
+            v20 = (void *)this->f0x30_64;
+            if (!((v21 & 1) != 0)) {
                 v22 = (uint32_t)v17 << 16;
+            } else {
+                v22 = *(uint32_u *)(((char *)(v20)) + ((uint64_t)v17 << 2));
             }
             if ((v21 & 2) != 0) {
                 v23 = *(uint32_u *)(((char *)(v20)) + ((uint64_t)v18 << 2) + 1024);
@@ -92,8 +92,8 @@ uint64_t class_146633680::vf7(void *a2, struct s_140724e30_0 *a3, void *a4)
             } else {
                 v24 = (uint32_t)v16 << 24;
             }
-            v25 = *(ptr_u *)local_b8;
             v26 = (uint32_t)v19 + (v23 + v22) + v24;
+            v25 = *(ptr_u *)local_b8;
             v2 = VCALL(v25, 3)(v25, local_b8, v14, *(uint8_t *)(this->f0x8_64 + 80) != 0 ? v26 : v26 | 0xff000000);
             v14 = v14 + 1;
         }

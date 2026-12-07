@@ -8,7 +8,7 @@ void sub_14580d500(struct s_14580d500_0 *a1)
 {
     uint64_t v1, v2, v3, v4, v5;
 
-    if (a1->f0x1b22_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x1b22_16 != 0), 0)) {
         v1 = a1->f0x1b18_64;
         if (v1 != 0) {
             sub_144d9c130(v1);
@@ -16,7 +16,7 @@ void sub_14580d500(struct s_14580d500_0 *a1)
     }
     a1->f0x1ac4_32 = 0;
     v2 = a1->f0x1ac8_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_144d9c130(v2);
     }
     a1->f0x1ac0_32 = 0;

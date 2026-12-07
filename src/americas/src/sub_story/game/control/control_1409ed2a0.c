@@ -71,7 +71,7 @@ uint64_t sub_1409ed3f0(struct s_1409ed3f0_0 *a1)
 
     v1 = sub_145232960(a1, 16);
     v2 = a1->f0x14_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = a1->f0x18_64;
         v4 = (uint64_t)v2 << 5;
         for (;;) {

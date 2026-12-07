@@ -12,7 +12,7 @@ void sub_145579520(struct s_145579520_0 *a1, uint64_t a2, struct s_145579520_2 *
     void *v5, *v8;
 
     v1 = a1->f0x34_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = 0;
@@ -22,7 +22,7 @@ void sub_145579520(struct s_145579520_0 *a1, uint64_t a2, struct s_145579520_2 *
         v5 = *(ptr_u *)(a1->f0x38_64 + (v2 << 3));
         if (*(uint64_u *)v5 != a2) goto continue_b3;
         v6 = a3->f0x4_32;
-        if (v6 != a3->f0x0_32) {
+        if (__builtin_expect(!!(v6 != a3->f0x0_32), 1)) {
             v7 = v6;
             v8 = (void *)a3->f0x8_64;
         } else {

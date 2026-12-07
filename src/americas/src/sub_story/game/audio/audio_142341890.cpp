@@ -36,7 +36,7 @@ void *class_1461b5790::vf16(void *a2)
     void *v1;
 
     v1 = ((char *)((void *)this)) + 64;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 0)) {
         return ((void *)(sub_14076c100(((struct s_14050c330_0 *)(sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64))))), 16)));
     }
     return v1;

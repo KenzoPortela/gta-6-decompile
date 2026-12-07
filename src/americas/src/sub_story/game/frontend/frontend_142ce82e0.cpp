@@ -10,7 +10,7 @@ struct class_14634db00 *sub_142ce82e0(void)
     struct class_14634db00 *v1;
 
     v1 = (struct class_14634db00 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(24, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14634db00 *)(v1))->ctor();
     }
     return v1;

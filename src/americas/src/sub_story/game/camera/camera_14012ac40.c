@@ -46,10 +46,10 @@ uint64_t sub_14012ac40(struct s_14012ac40_0 *a1, uint8_t a2)
     sub_1450bc1b0((void *)a1 + 1200, v3->f0x16d0_64);
     a1->f0x4c0_32 = v3->f0x1700_32;
     a1->f0x4c4_32 = v3->f0x16d8_32;
-    a1->f0x4c8_8 = v3->f0xf51_8;
     v6 = a1->f0x70_32;
+    a1->f0x4c8_8 = v3->f0xf51_8;
     v7 = (uint64_t)v6 & 0x1ffff;
-    if (v7 == 0x1ffff) {
+    if (__builtin_expect(!!(v7 == 0x1ffff), 1)) {
         a1->f0x4c9_8 = 0;
         return v7;
     }
@@ -94,7 +94,7 @@ void *sub_14012adf0(struct s_14012adf0_0 *a1, uint32_t a2)
     uint32_t v1;
 
     v1 = a1->f0x1700_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if ((uint32_t)sub_144dc06c0(v1) > a2) {
             return NULL;
         }

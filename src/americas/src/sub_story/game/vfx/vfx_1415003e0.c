@@ -35,7 +35,7 @@ int8_t sub_1415003e0(struct s_1415003e0_0 *a1, uint32_t a2, uint8_t a3)
                     v8 = v11 != 0;
                 } while (v11 != 0 && v11 != a2);
             }
-            if (v8 != 0) {
+            if (__builtin_expect(!!(v8 != 0), 0)) {
                 v3 = 1;
                 return v3 | a3;
             }

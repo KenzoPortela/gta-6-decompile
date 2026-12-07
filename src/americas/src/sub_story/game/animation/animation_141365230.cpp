@@ -36,7 +36,7 @@ uint128_t sub_141365290(struct class_1467149b0 *a1, void *a2, uint8_t a3, uint8_
     local_38 = *(uint128_t *)a2;
     sub_144dc3790(&local_38, local_58);
     a1->vt->vf72(a1, local_68);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         a1->vt->vf73(a1, local_48);
         v2 = (uint64_t)local_48;
         *(uint128_t *)local_68 = *(uint128_t *)v2;
@@ -45,12 +45,12 @@ uint128_t sub_141365290(struct class_1467149b0 *a1, void *a2, uint8_t a3, uint8_
         v3 = (uint64_t)local_48;
         *(uint128_t *)local_68 = *(uint128_t *)v3;
     }
-    if (a4 != 0) {
+    if (__builtin_expect(!!(a4 != 0), 0)) {
         v4 = v_shuffle32x4(0, *(uint128_u *)local_68, 0, 1, 6, 7);
         *(uint128_t *)local_58 = v_shuffle32x4(0, *(uint128_u *)local_58, 0, 1, 6, 7);
         *(uint128_t *)local_68 = v4;
     }
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         *(uint32_u *)&local_58[8] = 0;
         *(uint32_u *)&local_68[8] = 0;
     }

@@ -56,8 +56,8 @@ void sub_1423bb1e0(struct s_1423bb1e0_0 *a1, struct s_1423bb1e0_1 *a2)
                     *(ptr_u *)&local_48[8] = &local_ac;
                     local_ac = v5;
                     *(ptr_u *)&local_48[16] = local_a8;
-                    *(ptr_u *)&local_68[8] = (void *)sub_1423844b0;
                     *(ptr_u *)&local_68[16] = (void *)sub_141b7b630;
+                    *(ptr_u *)&local_68[8] = (void *)sub_1423844b0;
                     *(ptr_u *)&local_68[24] = (void *)sub_140004380;
                     sub_142383cb0(a2->f0x6c_32, a2->f0x70_64, local_68);
                 }

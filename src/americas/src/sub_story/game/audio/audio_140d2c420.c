@@ -51,7 +51,7 @@ void sub_140d2c420(struct s_140d2c420_0 *a1, struct s_140d2c420_1 *a2, void *a3,
     v5 = *(uint128_t *)((void *)a2 + 5824);
     if ((v_fcmp_uge32x4(0, v5) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
         *(v256_u *)local_e8 = *(v256_u *)a3;
-        if ((a1->f0x5fc_8 & 0x20) != 0) {
+        if (__builtin_expect(!!((a1->f0x5fc_8 & 0x20) != 0), 0)) {
             sub_144f64ac0(a2->f0x17c0_64, a1->f0xa24_16, local_b8);
             v6 = *(uint128_t *)local_b8;
             v7 = *(uint128_t *)&local_b8[16];
@@ -96,7 +96,7 @@ void sub_140d2c420(struct s_140d2c420_0 *a1, struct s_140d2c420_1 *a2, void *a3,
     v31 = *(uint128_t *)((void *)a2 + 5840);
     if ((v_fcmp_uge32x4(0, v31) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
         *(v256_u *)local_e8 = *(v256_u *)(a3 + 32);
-        if ((a1->f0x5fc_8 & 0x20) != 0) {
+        if (__builtin_expect(!!((a1->f0x5fc_8 & 0x20) != 0), 0)) {
             sub_144f64ac0(a2->f0x17c0_64, a1->f0xa26_16, local_b8);
             v32 = *(uint128_t *)local_b8;
             v33 = *(uint128_t *)&local_b8[16];
@@ -154,18 +154,18 @@ void sub_140d2c940(struct s_140d2c940_0 *a1, uint32_t a2, struct s_140b22f70_0 *
     struct s_145247300_0 *v7;
     struct s_140b22f70_2 *v11, *v12, *v18;
     struct s_140b22f70_1 *v13, *v14, *v20;
-    int32_t v15, v17, v19;
+    uint32_t v15, v17, v19;
     struct s_140d2cbc0_2 *v23;
 
     v1 = (struct s_140d2c940_34 *)a5;
     v2 = (void *)a6;
     v3 = (uint64_t)a1 + a2 + 2713;
-    v4 = *(uint8_t *)v3;
     v5 = a1->f0x5fb_8 & 1;
+    v4 = *(uint8_t *)v3;
     if (v4 != v5) {
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             v6 = *(ptr_u *)a4;
-            if (v6 == NULL) {
+            if (__builtin_expect(!!(v6 == NULL), 0)) {
                 v7 = (struct s_145247300_0 *)sub_144f12500(*(uint32_u *)(a1->f0x6b0_64 + 156));
                 if (v7 == NULL) {
                     v8 = a1->f0x5fb_8 & 1;
@@ -177,7 +177,7 @@ void sub_140d2c940(struct s_140d2c940_0 *a1, uint32_t a2, struct s_140b22f70_0 *
                 *(ptr_u *)a4 = v6;
             }
             v10 = *(ptr_u *)&g_14abbef18;
-            if (v10 == v6) {
+            if (__builtin_expect(!!(v10 == v6), 0)) {
                 v11 = (struct s_140b22f70_2 *)v6->f0x78_64;
                 v12 = v11 != NULL ? v11 : (struct s_140b22f70_2 *)&g_14abbeef8;
                 v13 = (struct s_140b22f70_1 *)v6->f0x68_64;
@@ -199,7 +199,7 @@ void sub_140d2c940(struct s_140d2c940_0 *a1, uint32_t a2, struct s_140b22f70_0 *
                 }
             L_b15:
                 v14 = (struct s_140b22f70_1 *)v6->f0x68_64;
-                if (v14 == NULL) {
+                if (__builtin_expect(!!(v14 == NULL), 0)) {
                     v19 = 0;
                     for (;;) {
                         if (v19 < v15) {
@@ -231,7 +231,7 @@ void sub_140d2c940(struct s_140d2c940_0 *a1, uint32_t a2, struct s_140b22f70_0 *
         v9 = v4;
     }
 L_b1:
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         sub_140d2cb50(a3, v1->f0x17c0_64, v2);
         sub_140d2cb50(a3, v1->f0x17c8_64, v2);
         if (a1->f0x6c0_64 != 0) {
@@ -312,7 +312,7 @@ void sub_140d2cc60(void *a1, struct s_140d2cc60_1 *a2, struct s_140d2cc60_2 *a3,
     v7 = a1 + 2691;
     v8 = *(uint8_t *)v7;
     v9 = *(uint16_u *)(a1 + (v3 << 1) + 2192);
-    if (v2 != v8) {
+    if (__builtin_expect(!!(v2 != v8), 0)) {
         v10 = (void *)a2 + 5872;
         v11 = *(uint128_t *)v10;
         if ((v_fcmp_une32x4(v11, 0) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
@@ -372,7 +372,7 @@ void sub_140d2cc60(void *a1, struct s_140d2cc60_1 *a2, struct s_140d2cc60_2 *a3,
         sub_1454baae0(v54->f0x0_64, v54->f0xc_8, (v3 << 32) | v9, local_158);
     }
     v55 = (void *)a5;
-    if (v5 != v6) {
+    if (__builtin_expect(!!(v5 != v6), 0)) {
         v56 = *(uint128_t *)((void *)a2 + (v1 << 4) + 3136);
         if ((v_fcmp_une32x4(v56, 0) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
             v57 = *(uint128_t *)((void *)a2 + ((int64_t)v5 << 4) + 448);

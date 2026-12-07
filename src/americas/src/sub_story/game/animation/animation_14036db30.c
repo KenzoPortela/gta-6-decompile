@@ -49,7 +49,7 @@ uint64_t sub_14036dbb0(uint64_t a1, uint8_t a2)
         v3 = (__clobbered_rcx & 0xffffffffffffff00) | 1;
     }
     v4 = sub_1406bfe80(v3);
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         return v4;
     }
     return 0;

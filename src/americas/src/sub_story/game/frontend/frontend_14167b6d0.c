@@ -47,7 +47,7 @@ void sub_14167b6d0(struct s_14167b6d0_0 *a1, void *a2)
         return;
     }
     v14 = *(ptr_u *)(v13->f0x8_64 + 32);
-    if (v14 == NULL) {
+    if (__builtin_expect(!!(v14 == NULL), 1)) {
         v15 = 0x3f800000;
         v16 = 0x3f80000000000000;
         v17 = u128(0x3f800000, 0x0);

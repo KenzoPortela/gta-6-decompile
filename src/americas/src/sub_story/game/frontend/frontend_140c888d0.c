@@ -7,7 +7,7 @@
 void sub_140c888d0(struct s_140c888d0_0 *a1, uint32_t a2)
 {
     struct s_140c888d0_32 *v1, *v4, *v25, *v27;
-    uint32_t v2, v3, v26, v28, v29, v30;
+    int32_t v2, v3, v26, v28, v29, v30;
     uint128_t v5, v9;
     uint64_t v6, v11, v15, v16, v18, v20, v21, v24, v31;
     v256_t v7, v8, v10, v13, v14, v17, v19, v22, v23;

@@ -21,7 +21,7 @@ int32_t sub_143b669f0(struct s_143b669f0_0 *a1)
     void *v3, *v6;
 
     v1 = (rdi & 0xffffffffffffff00) | 1;
-    if (a1->f0x55_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x55_8 != 0), 0)) {
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
     if ((uint8_t)sub_143b66ac0(a1->f0x58_64) == 0) {

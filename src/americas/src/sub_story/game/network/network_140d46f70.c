@@ -11,7 +11,7 @@ void *sub_140d46f70(struct s_140d46f70_0 *a1)
     struct s_140d46f70_33 *v2;
     uint64_t v3;
 
-    if (sub_140d052c0(*(uint64_u *)(a1->f0x18_64 + 56)) == 0) {
+    if (__builtin_expect(!!(sub_140d052c0(*(uint64_u *)(a1->f0x18_64 + 56)) == 0), 0)) {
         v1 = NULL;
     } else {
         v2 = (struct s_140d46f70_33 *)sub_140d052c0(*(uint64_u *)(a1->f0x18_64 + 56));

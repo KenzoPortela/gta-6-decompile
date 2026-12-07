@@ -130,7 +130,7 @@ __regs_t class_1465f9580::vf16(uint64_t a2, uint8_t a3)
         this->f0x7c_16 = (uint16_t)(mulhi_u64((uint64_t)v1 - *(uint64_u *)&g_14a9246e8, 0xf3a0d52cba872337) >> 11);
     }
     v4 = VCALL(v1, 2)(v1,   &xmm0);
-    if ((uint8_t)v4 == 0) {
+    if (__builtin_expect(!!((uint8_t)v4 == 0), 0)) {
         return __regs(  3,   xmm0);
     }
     v5 = this->f0x1c0_32;
@@ -143,7 +143,7 @@ __regs_t class_1465f9580::vf16(uint64_t a2, uint8_t a3)
         }
         v8 = v7->f0x130_32;
         this->f0x1c0_32 = v8;
-        if (v8 > 0xfffffffd) {
+        if (__builtin_expect(!!(v8 > 0xfffffffd), 0)) {
             return __regs(  19,   xmm0);
         }
         v6 = v8;
@@ -151,7 +151,7 @@ __regs_t class_1465f9580::vf16(uint64_t a2, uint8_t a3)
     if (this->f0x1c7_8 == 0) {
         r14 = ((struct s_1443b22f0_0 *)(*(ptr_u *)&g_149ce1080));
         if ((uint8_t)sub_1443b2350(r14, v1) != 0) {
-            if ((uint8_t)sub_1443b22f0(r14, v1) == 0) {
+            if (__builtin_expect(!!((uint8_t)sub_1443b22f0(r14, v1) == 0), 1)) {
                 return __regs(  0,   xmm0);
             }
         }
@@ -304,7 +304,7 @@ int32_t sub_1443d3670(struct class_1465f9580 *a1, struct s_1443d3670_1 *a2, void
         v8 = (rsi & 0xffffffffffffff00) | 1;
         do {
             v9 = (int32_t)v7;
-            if (*(uint8_t *)&local_148[55] == 0) {
+            if (__builtin_expect(!!(*(uint8_t *)&local_148[55] == 0), 0)) {
                 r14 = v8;
             } else {
                 v10 = sub_145f0c5b0(a1->f0x7e_8);
@@ -331,7 +331,7 @@ int32_t sub_1443d3670(struct class_1465f9580 *a1, struct s_1443d3670_1 *a2, void
             if (v14 != 0) {
                 memcpy(local_ac, ((void *)(*(uint64_u *)&local_148[72])), (int64_t)v14 << 2);
             }
-            if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+            if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
                 sub_1455db994();
                 v15 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
                 *(uint64_u *)&local_ac[28] = a2->f0x48_64;

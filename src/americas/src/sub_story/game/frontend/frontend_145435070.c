@@ -8,7 +8,7 @@ void sub_145435070(void *a1)
     uint64_t v1;
 
     v1 = *(uint64_u *)a1;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 1);
     }
     *(uint128_u *)a1 = 0;

@@ -16,13 +16,13 @@ uint128_t sub_143ef5f00(struct s_143ef5f00_0 *a1)
     v3 = v1->f0x48_f32;
     v4 = v1->f0x4c_f32;
     if (!(0.0f > a1->f0xc_f32) && v4 >= v3) {
-        if (v3 > v2) {
+        if (__builtin_expect(!!(v3 > v2), 0)) {
             return 0;
         }
         v5 = v4 - v3;
         return v_select32x4((uint128_t)(uint32_t)-(int32_t)(v4 < v2), 0x3f800000, v_select32x4((uint128_t)(uint32_t)-(int32_t)(v5 == 0.0f), 0x3f800000, (uint128_t)as_u32((v2 - v3) / v5)));
     }
-    if (v3 > v4) {
+    if (__builtin_expect(!!(v3 > v4), 0)) {
         v6 = v4 + 1.0f;
         if (!(v4 > v2)) {
             v7 = (uint128_t)as_u32(v2);
@@ -33,7 +33,7 @@ uint128_t sub_143ef5f00(struct s_143ef5f00_0 *a1)
         v7 = (uint128_t)as_u32(v2);
         v6 = v4;
     }
-    if (as_f32((uint32_t)v7) >= v3 && v6 >= as_f32((uint32_t)v7)) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v7) >= v3 && v6 >= as_f32((uint32_t)v7)), 1)) {
         v8 = v6 - v3;
         if (v8 != 0.0f) {
             return insert128(v7, as_u32((as_f32((uint32_t)v7) - v3) / v8), 0, 32);
@@ -60,7 +60,7 @@ void *sub_143ef6000(struct s_143ef6000_0 *a1)
     v1 = *(uint64_u *)&g_14abce178;
     v2 = *(ptr_u *)a1->f0x0_64;
     local_10 = (uint64_t)v2;
-    if (((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1) {
+    if (__builtin_expect(!!(((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1), 1)) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)&local_10 - v3;
         if (((v4 > 0xffffff) | ((uint64_t)&local_10 < v3)) == 0) {

@@ -21,7 +21,7 @@ struct class_146559a30 *class_146559a30::vf3()
     v1->f0x10_64 = 0;
     v1->f0x18_32 = 0;
     v2 = this->f0x18_16;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v1->f0x18_16 = v2;
         v1->f0x1a_16 = v2;
         v3 = (uint32_t)v2 << 2;

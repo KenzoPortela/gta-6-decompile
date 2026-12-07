@@ -9,7 +9,7 @@ void sub_141a95a00(void *a1, uint16_t a2)
     uint64_t v1, v2;
     void *v3;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return;
     }
     v1 = (uint64_t)((uint32_t)a2 << 4) * 5;

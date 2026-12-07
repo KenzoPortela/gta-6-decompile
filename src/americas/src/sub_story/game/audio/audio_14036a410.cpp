@@ -26,10 +26,10 @@ int8_t class_14631ed10::vf12(void *a2, void *a3)
     }
     v1 = ((struct s_140837590_37 *)(((char *)((void *)this)) + 456));
     v2 = (struct s_14036a410_32 *)sub_144da31b0(v1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v1 = ((struct s_140837590_37 *)(((char *)((void *)this)) + 8));
         v3 = (struct s_14036a410_34 *)sub_144da31b0(v1);
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 1)) {
             if ((int32_t)v3->f0x58_32 >= 0) {
                 v4 = 0;
                 goto L_b8;

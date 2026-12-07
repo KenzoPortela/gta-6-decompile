@@ -16,7 +16,7 @@ void sub_14421ee60(struct s_14421ee60_0 *a1, int8_t a2, void *a3, uint64_t a4, u
     v1 = a5;
     v2 = a1->f0x68_16;
     v3 = v2 == 0;
-    if (!v3) {
+    if (__builtin_expect(!!(!v3), 0)) {
         v4 = (struct s_14421ee60_32 *)a1->f0x60_64;
         v5 = v2;
         v6 = v4;

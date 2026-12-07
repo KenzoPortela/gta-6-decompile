@@ -93,7 +93,7 @@ void sub_141a36190(struct s_1404f0cc0_1 *a1, struct s_1403e1f30_0 *a2, struct s_
 {
     uint64_t v1, v6, v15, v16;
     struct s_141a36190_32 *v2, *v3;
-    uint32_t v4, v5, v8, v9, v13;
+    int32_t v4, v5, v8, v9, v13;
     struct s_141a36190_33 *v7;
     void *v10, *v11;
     struct s_141a36190_35 *v12;
@@ -102,7 +102,7 @@ void sub_141a36190(struct s_1404f0cc0_1 *a1, struct s_1403e1f30_0 *a2, struct s_
     struct s_141a36190_40 *v18;
     uint16_t v19, v20, v21;
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 1)) {
         v1 = 0x2e8ffceb;
         sub_1403e1f30(a2, 0x224034f0, v1); return;
     }
@@ -175,7 +175,7 @@ void sub_141a36190(struct s_1404f0cc0_1 *a1, struct s_1403e1f30_0 *a2, struct s_
             if (v18 == NULL) {
                 v16 = 0;
             } else {
-                if (v18->f0x10_8 == 6) {
+                if (__builtin_expect(!!(v18->f0x10_8 == 6), 0)) {
                     v19 = v3->f0x15a4_16;
                     if (v19 != 0xfffe) {
                         v20 = (uint16_t)sub_1403dc2f0(v17, v19);

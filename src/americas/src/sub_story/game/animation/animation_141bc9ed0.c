@@ -97,7 +97,7 @@ void sub_141bc9ed0(struct s_141bc9ed0_0 *a1)
     do {
         for (;;) {
             v33 = (uint32_t)v5 == 0;
-            if (!v33) {
+            if (__builtin_expect(!!(!v33), 1)) {
                 v34 = *(uint32_u *)v2;
                 v35 = v5 - 1;
                 v36 = v34 & v35;
@@ -123,7 +123,7 @@ void sub_141bc9ed0(struct s_141bc9ed0_0 *a1)
                         for (;;) {
                             if (*(uint32_u *)(v4 + ((uint64_t)v43 << 3)) != 0) break;
                             v44 = v43 + 1;
-                            if (v41 == v44) {
+                            if (__builtin_expect(!!(v41 == v44), 1)) {
                                 v43 = v41;
                                 break;
                             }

@@ -34,7 +34,7 @@ uint64_t sub_140006ef0(struct class_1465f4e20 *a1, struct s_140006ef0_1 *a2, uin
         *(uint32_u *)&local_60[44] = v5;
         v6 = a1->f0x114_32;
         v7 = ((v6 >> 17) & 0xf) - 4;
-        if (v7 <= 7) {
+        if (__builtin_expect(!!(v7 <= 7), 1)) {
             switch ((uint64_t)v7) {
             case 0:
                 *(uint32_u *)&local_60[16] = a2->f0x4_32 << 11;
@@ -108,8 +108,8 @@ uint64_t sub_140006ef0(struct class_1465f4e20 *a1, struct s_140006ef0_1 *a2, uin
                     v8 = v19;
                 }
                 v20 = a2->f0x4_32 << 11;
-                *(uint32_u *)&local_60[16] = v20;
                 v16 = a2->f0x34_8;
+                *(uint32_u *)&local_60[16] = v20;
                 break;
             default:
                 __unreachable();
@@ -152,7 +152,7 @@ uint64_t sub_140006ef0(struct class_1465f4e20 *a1, struct s_140006ef0_1 *a2, uin
                     v31 = (uint32_t)v8 + v29;
                     v32 = v6 & 0x1e0000;
                     *(uint32_u *)&local_60[24] = v31;
-                    if (v32 != 0xe0000 || v31 < 48) {
+                    if (__builtin_expect(!!(v32 != 0xe0000 || v31 < 48), 0)) {
                         v30 = v32;
                         v8 = v31;
                     } else {
@@ -164,7 +164,7 @@ uint64_t sub_140006ef0(struct class_1465f4e20 *a1, struct s_140006ef0_1 *a2, uin
                 }
                 if (((v30 != 0xe0000) | v26) == 0) {
                     if ((uint32_t)(uint64_t)v1 >= 1169) {
-                        if ((uint32_t)v8 >= 1169) {
+                        if (__builtin_expect(!!((uint32_t)v8 >= 1169), 0)) {
                             v34 = (uint32_t)(uint64_t)v1 - 1168;
                             v35 = (uint32_t)v8 - 1168;
                             *(uint32_u *)&local_60[20] = v34;
@@ -181,7 +181,7 @@ uint64_t sub_140006ef0(struct class_1465f4e20 *a1, struct s_140006ef0_1 *a2, uin
         *(uint8_t *)&local_60[51] = v36;
         v37 = a1->f0x68_16;
         *(uint32_u *)&local_60[40] = v37;
-        if (a2->f0x30_32 == 0) {
+        if (__builtin_expect(!!(a2->f0x30_32 == 0), 0)) {
             v38 = (struct s_140006ef0_32 *)a1->f0x70_64;
             if (v38->f0x1c_8 == 7 && v38->f0x18_16 == 1 && v38->f0x4_32 == -1) {
                 *(uint8_t *)&local_60[50] = 1;

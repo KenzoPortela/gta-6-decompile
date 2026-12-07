@@ -12,7 +12,7 @@ void sub_1407df100(uint32_t a1)
     uint64_t v2;
 
     v1 = a1 - (uint32_t)sub_14546cb10();
-    if (v1 <= 19) {
+    if (__builtin_expect(!!(v1 <= 19), 0)) {
         v2 = ((uint64_t)v1 << 2) + (uint64_t)g_1487ba7f0;
         v3 = atomic_add32(v2, 0xffffffff);
         if (v3 == 1) {
@@ -60,7 +60,7 @@ void sub_1407df140(uint32_t a1)
                 v12 = *(uint64_u *)&g_1487ba698;
                 v13 = v11;
                 for (;;) {
-                    if (v12 < 4294967296) {
+                    if (__builtin_expect(!!(v12 < 4294967296), 0)) {
                         pause();
                         v12 = *(uint64_u *)&g_1487ba698;
                     } else {

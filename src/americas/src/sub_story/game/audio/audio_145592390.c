@@ -9,7 +9,7 @@
 void sub_145592390(struct s_145592390_0 *a1, struct s_145592390_1 *a2)
 {
     int32_t v1, v29, v31, v38;
-    uint32_t v2, v30;
+    int32_t v2, v30;
     void *v3, *v11, *v12, *v14, *v32, *v35, *v37;
     uint64_t v4, v5, v6, v33;
     int16_t v7, v34;
@@ -68,7 +68,7 @@ void sub_145592390(struct s_145592390_0 *a1, struct s_145592390_1 *a2)
         v32 = (void *)a1->f0x0_64;
         v33 = (int64_t)(int32_t)v30 << 1;
         v34 = *(uint16_u *)(v32 + (int64_t)(int32_t)a1->f0x1d8_32 * 96 + v33 + 48);
-        if (v34 != -1) {
+        if (__builtin_expect(!!(v34 != -1), 0)) {
             v35 = (void *)(v4 + (int64_t)*(int16_u *)(v5 + v33 + 48) * 48);
             v36 = *(v256_u *)v35;
             v37 = v32 + (int64_t)v34 * 48;

@@ -87,8 +87,8 @@ struct s_1418c9730_0 *sub_1418c9730(struct s_1418c9730_0 *a1, struct class_1463f
     *(uint128_t *)&a1->f0x60_32 = 0;
     v1 = a2->f0x64_32;
     if (v1 != 0) {
-        v2 = (void *)a2->f0x68_64;
         v3 = (uint64_t)v1 << 3;
+        v2 = (void *)a2->f0x68_64;
         v4 = (void *)sub_144d9c140(4, v3);
         a1->f0x68_64 = (uint64_t)v4;
         if (v4 == NULL) {

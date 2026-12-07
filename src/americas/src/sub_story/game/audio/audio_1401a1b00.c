@@ -10,7 +10,7 @@
 
 void sub_1401a1b00(struct class_1465ae1d0 *a1)
 {
-    uint8_t v1, v3;
+    int8_t v1, v3;
     uint64_t v2, v10, v13, v15;
     struct s_1401a1b00_32 *v4;
     void *v5, *v8, *v9, *v11, *v12, *v16;

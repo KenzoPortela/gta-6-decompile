@@ -8,7 +8,7 @@ int32_t sub_142041270(uint32_t a1, void *a2)
     uint64_t v1;
 
     v1 = sub_140e00190(a1);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         *(uint32_u *)a2 = 0;
     }
     return v1;

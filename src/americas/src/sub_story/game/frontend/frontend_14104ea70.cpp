@@ -15,7 +15,7 @@ void sub_14104ea70(struct s_144ede720_0 *a1, struct s_14104ea70_1 *a2, uint32_t 
 
     v1 = (struct s_14104eab0_0 *)a2->f0x40_64;
     if (v1 != NULL) {
-        if ((uint8_t)sub_144da6210(a1, a3, a5, &local_c) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144da6210(a1, a3, a5, &local_c) != 0), 0)) {
             sub_14104eab0(v1, local_c); return;
         }
     }
@@ -27,7 +27,7 @@ uint64_t sub_14104eab0(struct s_14104eab0_0 *a1, uint32_t a2)
     uint64_t v1;
 
     a1->f0x288_32 = a2;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v1 = 0;
     } else {
         v1 = ((uint64_t)(((struct class_1464011d8 *)(*(uint64_u *)&g_14abc3b70))->sub_14104eaf0(((char *)((void *)a1)) + 648)));

@@ -146,10 +146,10 @@ int8_t sub_141a40c30(struct s_141a40c30_0 *a1, uint32_t a2, uint32_t a3)
     } else {
         v2 = (v2 & 0xffffffffffffff00) | (uint8_t)(v1->f0x41_8 != 0);
     }
-    if ((uint8_t)v2 == 0 && (a3 & 0x380000) != 0x180000) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0 && (a3 & 0x380000) != 0x180000), 1)) {
         if ((uint8_t)sub_141a40cb0(a1) == 0) {
             v2 = sub_14096fca0(a1->f0x68_32);
-            if ((uint32_t)v2 == 0) {
+            if (__builtin_expect(!!((uint32_t)v2 == 0), 1)) {
                 return 1;
             }
         }
@@ -186,7 +186,7 @@ void sub_141a40d30(struct s_141a40d30_0 *a1, uint32_t a2, struct s_141a40d30_2 *
 
     v1 = (struct s_141a40d30_32 *)sub_144eb3780(a2);
     v2 = a3->f0x9c_32;
-    if ((uint8_t)sub_144e238f0(v2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e238f0(v2) != 0), 0)) {
         v3 = 1;
     } else if (v1 == NULL) {
         v3 = 0;
@@ -209,23 +209,23 @@ int8_t sub_141a40e00(struct s_141a40e00_0 *a1, struct s_141a40e00_1 *a2, float a
     uint128_t v5, v7, v8;
     float v6;
 
-    if ((uint8_t)sub_141a40c30(a2, a1->f0x9c_32, a1->f0xe8_32) != 0) {
-        if (*(float_u *)&g_14abbe1e0 >= a3) {
+    if (__builtin_expect(!!((uint8_t)sub_141a40c30(a2, a1->f0x9c_32, a1->f0xe8_32) != 0), 1)) {
+        if (__builtin_expect(!!(*(float_u *)&g_14abbe1e0 >= a3), 0)) {
             return 0;
         }
     }
     v1 = (struct s_141a40e00_32 *)sub_144dd7540(a1->f0x9c_32);
     if (v1 != NULL) {
         v2 = v1->f0x5f0_32;
-        if ((uint8_t)sub_144f1bda0(a2->f0x68_32) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144f1bda0(a2->f0x68_32) != 0), 0)) {
             v3 = sub_1413e6420(a1, a2, 0x1b8601ea, v2);
-            if ((uint8_t)v3 == 0) {
+            if (__builtin_expect(!!((uint8_t)v3 == 0), 1)) {
                 return 1;
             }
         }
         if ((uint8_t)sub_144f1bdb0(a2->f0x48_32) != 0) {
             v4 = sub_1413e6420(a1, a2, 0x776ce6dc, v2);
-            if ((uint8_t)v4 == 0) {
+            if (__builtin_expect(!!((uint8_t)v4 == 0), 0)) {
                 return 1;
             }
         }

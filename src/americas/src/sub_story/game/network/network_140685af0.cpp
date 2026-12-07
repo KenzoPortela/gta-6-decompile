@@ -40,7 +40,7 @@ void class_1465b24e0::sub_140685b40(uint32_t a2, uint8_t a3)
         return;
     }
     sub_140073530(((struct class_14670d520 *)(local_28)), this->f0x90_32, this->f0x94_32);
-    if (a2 == 1) {
+    if (__builtin_expect(!!(a2 == 1), 0)) {
         sub_1406860b0(((struct s_140014c20_0 *)(local_28)));
         this->f0x284_8 = this->f0x284_8 | 0x40;
         v1 = 2;
@@ -87,7 +87,7 @@ int32_t sub_140685c10(struct s_140685c10_0 *a1)
         return 0xffffffff;
     }
     sub_144eda510(((struct s_1400716e0_0 *)(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40)));
-    if ((v1->f0x49_8 & 0x18) != 0) {
+    if (__builtin_expect(!!((v1->f0x49_8 & 0x18) != 0), 0)) {
         v2 = 0xffffffff;
     } else {
         v2 = v1->f0xe20_32;

@@ -59,7 +59,7 @@ int32_t class_1463c30a0::class_1463c2550__vf27_off1(uint32_t a2, uint32_t a3)
                 sub_141b64bb0(this);
                 return 0;
             }
-            if (a3 == 2) {
+            if (__builtin_expect(!!(a3 == 2), 1)) {
                 sub_145869bb0(this);
                 return 0;
             }
@@ -69,11 +69,11 @@ int32_t class_1463c30a0::class_1463c2550__vf27_off1(uint32_t a2, uint32_t a3)
             sub_145869c70(this);
             return 0;
         case 2:
-            if (a3 == 1) {
+            if (__builtin_expect(!!(a3 == 1), 1)) {
                 sub_141b64b80(this);
                 return 0;
             }
-            if (a3 == 2) {
+            if (__builtin_expect(!!(a3 == 2), 0)) {
                 this->f0xc4_8 = this->f0xc4_8 | 0x20;
                 return 0;
             }
@@ -133,7 +133,7 @@ void sub_141b64bb0(struct class_1463c30a0 *a1)
     sub_144ecf9d0(((struct class_1463ca1c0 *)(a1)));
     v1 = (struct s_141b64bb0_32 *)a1->f0x10_64;
     v2 = (struct s_141b64bb0_33 *)sub_144d9f7c0(v1->f0x9c_32);
-    if (a1->f0x868_32 == 4) {
+    if (__builtin_expect(!!(a1->f0x868_32 == 4), 0)) {
         v3 = ((char *)((void *)a1)) + 2120;
         if (a1->f0x866_16 == 0) {
             local_c8 = *(uint128_t *)(((char *)((void *)v1)) + 112);
@@ -201,11 +201,11 @@ void sub_141b64bb0(struct class_1463c30a0 *a1)
     }
     v44 = a1->f0x830_64;
     v45 = v2->f0x16c_32;
-    if (v44 != 0) {
+    if (!(v44 != 0)) {
+        v46 = v45 & 0xfffffffd;
+    } else {
         v2->f0x1210_64 = v44;
         v46 = v45 | 2;
-    } else {
-        v46 = v45 & 0xfffffffd;
     }
     v2->f0x16c_32 = v46;
     sub_14534a8e0(v2, 0.0);
@@ -269,7 +269,7 @@ float sub_141b652c0(float a1, float a2)
 
 void sub_141b652d0(struct s_141b652d0_0 *a1, struct s_14504fc60_0 *a2, uint8_t a3)
 {
-    if ((uint8_t)sub_145126dc0(a1->f0x0_32, (uint8_t)a1->f0x4_32) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145126dc0(a1->f0x0_32, (uint8_t)a1->f0x4_32) == 0), 0)) {
         if (a3 != 0) {
             sub_141b98a30(a2); return;
         }

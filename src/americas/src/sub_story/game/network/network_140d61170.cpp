@@ -158,7 +158,7 @@ int8_t sub_140d61440(struct s_140d61440_0 *a1, void *a2, struct s_140e77800_0 *a
     }
     sub_140637630(a2, ((uint64_t)(sub_140e77600)), a1, v4, ((uint64_t)(&g_14999e7e0)), 3, 3, v3, 2);
     v5 = a1->f0x0_64 != 0;
-    if (v5) {
+    if (__builtin_expect(!!(v5), 0)) {
         memcpy(a3, ((char *)((void *)a1)) + 16, 160);
         sub_140e77800(a3, a4);
     }

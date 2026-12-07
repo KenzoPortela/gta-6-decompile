@@ -10,7 +10,7 @@ int32_t sub_140603230(void *a1)
     struct s_140603230_32 *v1;
 
     v1 = (struct s_140603230_32 *)sub_144eb37f0(a1 + 64);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return sub_144e238f0(v1->f0x9c_32);
     }
     return 0;

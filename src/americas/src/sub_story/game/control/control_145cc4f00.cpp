@@ -36,12 +36,12 @@ int8_t class_146282220::vf163(struct s_1400189b0_35 *a2)
             v4 = (((v2 >> 22) ^ ((v7 >> 17) & 0x3ff)) | ((v7 & v6) ^ v6)) == 0 ? v5->f0x8_32 * (uint32_t)v3 + v5->f0x0_64 : 0;
         }
     }
-    if (v4 != VCALL(a2, 57)(a2)) {
+    if (__builtin_expect(!!(v4 != VCALL(a2, 57)(a2)), 1)) {
         return 0;
     }
     v8 = this->f0xf4_32;
     v9 = (uint64_t)v8 & 0x1ffff;
-    if (v9 != 0x1ffff) {
+    if (__builtin_expect(!!(v9 != 0x1ffff), 0)) {
         v10 = ((struct s_140002320_36 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v8 >> 17) & 0x1f) << 3))));
         if (v10 == NULL) {
             v11 = 0;

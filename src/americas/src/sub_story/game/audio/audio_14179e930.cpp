@@ -44,11 +44,11 @@ void class_1466a5ca0::vf6()
     v1 = *(uint32_u *)(((char *)(sub_144db7a60(((struct s_140214df0_32 *)(self->f0x10_64))))) + 156);
     v2 = (struct s_14179e930_34 *)sub_144d9f7c0(v1);
     *(uint128_u *)&local_80[20] = 0;
-    *(uint128_u *)&local_80[8] = 0;
     *(ptr_u *)local_80 = (void *)&g_1466a69c0;
+    *(uint128_u *)&local_80[8] = 0;
     *(uint128_u *)&local_80[40] = 0;
     v3 = (struct s_14179e930_35 *)v2->f0x1eb0_64;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = (struct s_140d74840_0 *)self->f0x30_64;
         if (v4 == NULL) goto L_b9;
         sub_140d74990(v4, 0);
@@ -86,8 +86,8 @@ void class_1466a5ca0::vf6()
         v15 = ((*(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2)) & 0x7f000000) | v13) + 0x1000000;
         v16 = (v15 & 0x7f000000) != 0 ? v15 : (v13 & 0xffffff) | 0x1000000;
         v17 = atomic_add32((uint64_t)&v12->f0x10_32, 0xffffffff);
-        v18 = v16 & 0xffffff;
         v19 = v16 & 0x7f000000;
+        v18 = v16 & 0xffffff;
         for (;;) {
             *(uint32_u *)(v12->f0x28_64 + (v18 << 2)) = ((uint32_t)v14 & 0xffffff) | v19;
             v20 = atomic_cas64((uint64_t)&v12->f0x20_64, v14, ((v14 & 0xffffffff00000000) | v18) + 0x100000000);
@@ -98,7 +98,7 @@ void class_1466a5ca0::vf6()
                 break;
             }
         }
-        if (v12->f0x18_64 != 0) {
+        if (__builtin_expect(!!(v12->f0x18_64 != 0), 0)) {
             sub_140189080(v12, v11);
         }
     }
@@ -147,7 +147,7 @@ void sub_14179ec10(struct s_14179ec10_0 *a1)
     uint32_t v2;
 
     v1 = (struct s_14179ec10_32 *)a1->f0xd0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
         if (v2 == 1) {
             sub_144e3f350(v1);
@@ -166,7 +166,7 @@ void sub_14179ec60(struct s_144ecff10_0 *a1, struct s_140d748f0_0 *a2)
     if (a2 != NULL) {
         v1 = *(uint32_u *)(((char *)(sub_144ecff10(a1))) + 156);
         v2 = ((struct s_1405f8fe0_33 *)(*(ptr_u *)(((char *)(sub_144d9f7c0(v1))) + 7856)));
-        if (v2 != NULL && v2->f0x380_64 == 0) {
+        if (__builtin_expect(!!(v2 != NULL && v2->f0x380_64 == 0), 1)) {
             sub_140d748f0(a2, 1); return;
         }
     }

@@ -12,7 +12,7 @@ void *sub_145071880(void)
     void *v2;
 
     v1 = *(ptr_u *)&g_14ab56e38;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v2 = (void *)sub_1450718b0(v1, 1);
         if (v2 != NULL) {
             return v2;

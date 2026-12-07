@@ -64,8 +64,8 @@ struct s_1457f5bb0_0 *sub_1457f5bb0(struct s_1457f5bb0_0 *a1)
 struct s_1457f5c10_0 *sub_1457f5c10(struct s_1457f5c10_0 *a1)
 {
     a1->f0x0_8 = 1;
-    a1->f0x4_64 = 0x4296000041a00000;
     a1->f0x10_64 = 0;
+    a1->f0x4_64 = 0x4296000041a00000;
     return a1;
 }
 
@@ -94,7 +94,7 @@ void sub_1457f5c50(struct s_1457f5c50_0 *a1)
         v2 = *(ptr_u *)&g_14a9b3f00;
         a1->f0x40100_8 = 0;
         v3 = a1->f0x40110_16;
-        if (v3 == a1->f0x40112_16) {
+        if (__builtin_expect(!!(v3 == a1->f0x40112_16), 0)) {
             sub_1419aca30((void *)a1 + 0x40108, (uint64_t)v3 + 16, v3);
             v4 = a1->f0x40110_16;
         } else {

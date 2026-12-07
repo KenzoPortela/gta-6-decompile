@@ -11,7 +11,7 @@
 
 void class_1465f9df0::dtor()
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v3, *v4;
     uint64_t v5;
 

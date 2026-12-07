@@ -14,7 +14,7 @@ struct s_142ad7fd0_16 *sub_142ad7fd0(void *a1, uint64_t a2, uint32_t a3, uint8_t
 
     v1 = *(ptr_u *)a1;
     v2 = (struct s_142ad7fd0_16 *)sub_144fcd1c0(*(uint32_u *)(v1->f0x28_64 + ((uint64_t)a3 << 2)));
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return v2;
     }
     if (((v1->f0x50_8 ^ 1) | a4) == 0) {

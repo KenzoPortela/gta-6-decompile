@@ -20,7 +20,7 @@ void sub_1420b8380(struct class_1465b6020 *a1, struct s_1420b8380_1 *a2)
     v1 = (void *)a1 + 2648;
     sub_1450bc1b0(v1, 0);
     sub_1450bc1b0(v1, *(uint64_u *)(sub_144f820f0() + 440));
-    if (a1->f0xa60_64 != 0) {
+    if (__builtin_expect(!!(a1->f0xa60_64 != 0), 0)) {
         return;
     }
     v2 = (struct s_1420b8380_33 *)sub_144da6540(a2->f0x9c_32);
@@ -28,7 +28,7 @@ void sub_1420b8380(struct class_1465b6020 *a1, struct s_1420b8380_1 *a2)
         return;
     }
     v3 = (struct s_1420b8380_34 *)v2->f0x10c8_64;
-    if (v3 == NULL || v3->f0x1434_8 != 1) {
+    if (__builtin_expect(!!(v3 == NULL || v3->f0x1434_8 != 1), 1)) {
         return;
     }
     if ((uint8_t)sub_14501bbd0(v3->f0x14f0_32, v3->f0x1540_8) != 0) {

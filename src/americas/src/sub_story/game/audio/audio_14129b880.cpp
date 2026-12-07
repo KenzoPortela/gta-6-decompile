@@ -14,9 +14,9 @@ void class_146509b30::vf1()
 
     this->f0x8_16 = 0xffff;
     v1 = this->f0x30_16;
-    if (this->f0x22_16 >= v1) {
+    if (__builtin_expect(!!(this->f0x22_16 >= v1), 0)) {
         this->f0x20_16 = v1;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             return;
         }
     } else {
@@ -24,7 +24,7 @@ void class_146509b30::vf1()
         v3 = (void *)this->f0x18_64;
         v4 = (void *)sub_144d9c140(8, (uint64_t)v1 << 3);
         memcpy(v4, v3, (uint32_t)v2 << 3);
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             sub_144d9c130(((uint64_t)(v3)));
         }
         this->f0x22_16 = v1;

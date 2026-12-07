@@ -12,7 +12,7 @@ void sub_143394000(struct s_143394000_0 *a1, struct s_143394000_1 *a2, void *a3)
         v26, v27, v28, v29, v45, v47, v51;
     uint8_t v8;
     uint128_t v11, v50;
-    uint64_t v30, v31, v32, v33, v34, v35, v36, v38, v39, v40, v42, v44, v48, v52;
+    int64_t v30, v31, v32, v33, v34, v35, v36, v38, v39, v40, v42, v44, v48, v52;
 
     v1 = (void *)a1 + 32;
     for (;;) {
@@ -72,8 +72,8 @@ void sub_143394000(struct s_143394000_0 *a1, struct s_143394000_1 *a2, void *a3)
                 *(uint8_t *)(v10 + v23) = v8;
                 a1->f0x4_32 = a1->f0x4_32 + 1;
                 v24 = (v9 << 4) | v23;
-                v25 = (void *)a1->f0x10_64;
                 v26 = a1->f0x0_32 << 4;
+                v25 = (void *)a1->f0x10_64;
                 if (v24 == v26) {
                     v27 = v24;
                 } else {
@@ -129,8 +129,8 @@ void sub_143394000(struct s_143394000_0 *a1, struct s_143394000_1 *a2, void *a3)
                     if (sub_overflow_s8(0, *(uint8_t *)v43)) goto continue_b21;
                     v44 = (uint64_t)v41 + (v42 << 3) + 16;
                     v45 = *(uint32_u *)v44;
-                    v46 = (void *)a1->f0x10_64;
                     v47 = a1->f0x0_32 - 1;
+                    v46 = (void *)a1->f0x10_64;
                     v48 = (v45 >> 7) & v47;
                     for (;;) {
                         v49 = v46 + v48 * 144;

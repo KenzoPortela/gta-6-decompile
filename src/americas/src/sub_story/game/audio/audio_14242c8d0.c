@@ -15,7 +15,7 @@ void sub_14242c8d0(struct s_142429310_0 *a1, uint32_t a2)
     uint16_t v10;
 
     v1 = sub_142429310(a1, a2);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(uint32_u *)v1;

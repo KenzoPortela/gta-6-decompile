@@ -394,8 +394,8 @@ void class_1465c0330::deleting_dtor()
     this->vt = ((struct class_1465c0330_vtbl *)((void *)&g_1465c0330));
     sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
-    v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

@@ -35,7 +35,7 @@ int32_t class_1465f8f20::vf6(void *a2)
                 v8 = v5 * *(uint32_u *)&g_14ab73a88;
                 local_2d = 0;
                 v9 = (uint32_t)sub_144f1eaf0(((struct class_1465f7e20 *)(((char *)(v7)) + v8)), &local_2d);
-                if (v9 == -1) {
+                if (__builtin_expect(!!(v9 == -1), 1)) {
                     return 0xffffffff;
                 }
                 v4 = this->f0x1a0_32;
@@ -63,15 +63,15 @@ int32_t class_1465f8f20::vf6(void *a2)
                 if ((uint32_t)v16 == -1) {
                     return 0xffffffff;
                 }
-                v11 = this->f0x1a0_32;
                 v2 = v2 + (uint32_t)v16;
+                v11 = this->f0x1a0_32;
             continue_b9:
                 v10 = v10 + 1;
             } while (v10 < v11);
         }
         local_2c = v2;
     }
-    if (a2 != NULL && this->f0x1af_8 != 0) {
+    if (__builtin_expect(!!(a2 != NULL && this->f0x1af_8 != 0), 0)) {
         *(uint8_t *)a2 = 1;
     }
     sub_144f1eac0(this->f0x30_64, this->f0xfe_8, &local_2c);

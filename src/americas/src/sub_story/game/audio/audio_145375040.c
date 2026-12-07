@@ -33,7 +33,7 @@ void sub_145375040(void *a1, uint32_t a2, float a3)
     }
     for (;;) {
         v7 = (struct s_145375040_33 *)v6->f0x8_64;
-        if (v7 == NULL) {
+        if (__builtin_expect(!!(v7 == NULL), 0)) {
             v6 = (struct s_145375040_32 *)v6->f0x10_64;
             if (v6 == NULL) {
                 v8 = *(uint32_u *)v2;
@@ -59,7 +59,7 @@ void sub_145375040(void *a1, uint32_t a2, float a3)
             v7->f0x10_f32 = v14;
             v15 = (struct s_145375040_32 *)v6->f0x10_64;
             v16 = *(uint32_u *)v2;
-            if (((v13 < v16) & (v15 == NULL)) != 1) {
+            if (__builtin_expect(!!(((v13 < v16) & (v15 == NULL)) != 1), 0)) {
                 if (0.0f > v14) {
                     sub_144d9c180(v7);
                     ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 24);
@@ -87,7 +87,7 @@ void sub_145375040(void *a1, uint32_t a2, float a3)
                 goto L_b13;
             }
             v22 = *(ptr_u *)v1;
-            if (!(0.0f > v14)) {
+            if (__builtin_expect(!!(!(0.0f > v14)), 1)) {
                 v23 = (int64_t)v13 + 1;
                 for (;;) {
                     v6 = *(ptr_u *)(v22 + (v23 << 3) - 8);

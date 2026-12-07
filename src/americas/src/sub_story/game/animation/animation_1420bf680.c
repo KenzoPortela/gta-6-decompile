@@ -13,14 +13,14 @@ int32_t sub_1420bf680(struct s_1420bf680_0 *a1, struct s_1420bf680_1 *a2, struct
     uint64_t v21, v22;
 
     v1 = a4 == 4;
-    if (v1) {
+    if (__builtin_expect(!!(v1), 0)) {
         v2 = a2->f0x4f0_32;
         if (v2 == 0) {
             v3 = 0xffffffff;
             v4 = (void *)a2->f0x4f8_64;
         } else {
-            v5 = a1->f0x20_32;
             v4 = (void *)a2->f0x4f8_64;
+            v5 = a1->f0x20_32;
             v6 = v2 - 1;
             v7 = ((v5 >> 16) ^ v5) * 0x85ebca6b;
             v8 = ((v7 >> 13) ^ v7) * 0xc2b2ae35;
@@ -32,7 +32,7 @@ int32_t sub_1420bf680(struct s_1420bf680_0 *a1, struct s_1420bf680_1 *a2, struct
                 v13 = v4 + (uint64_t)v12 * 400;
                 v14 = *(uint128_t *)v13;
                 v15 = movemask8x16(v_eq8x16(v14, v_shuffle8x16(v10, v10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v15 != 0) {
+                if (__builtin_expect(!!(v15 != 0), 0)) {
                     v16 = v13 + 16;
                     v17 = (uint16_t)v15;
                     do {
@@ -62,8 +62,8 @@ int32_t sub_1420bf680(struct s_1420bf680_0 *a1, struct s_1420bf680_1 *a2, struct
         }
     } else {
         v23 = a4 & 0xfffffffd;
-        if (v23 != 1) {
-            if (a4 != 2) {
+        if (__builtin_expect(!!(v23 != 1), 0)) {
+            if (__builtin_expect(!!(a4 != 2), 0)) {
                 if (a4 == 1) {
                     v24 = v23;
                     a1->f0xbf_8 = 1;
@@ -118,8 +118,8 @@ int32_t sub_1420bf680(struct s_1420bf680_0 *a1, struct s_1420bf680_1 *a2, struct
         a3->f0x8_64 = 4;
         a3->f0x140_64 = 0;
         a3->f0xf0_64 = 0;
-        a3->f0xf8_64 = 0xffffffff;
         a3->f0x100_32 = 0xbf800000;
+        a3->f0xf8_64 = 0xffffffff;
         a3->f0x104_16 = 0;
         *(uint128_u *)((void *)a3 + 596) = 0;
         *(uint128_u *)((void *)a3 + 584) = 0;

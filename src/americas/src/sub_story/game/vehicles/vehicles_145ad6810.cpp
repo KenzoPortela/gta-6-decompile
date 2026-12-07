@@ -16,8 +16,8 @@ struct class_146719dc0 *class_146719dc0::ctor()
     v256_t v1;
 
     v1 = *(v256_t *)&g_146185000;
-    this->f0x8_64 = 0;
     this->f0x10_32 = 0;
+    this->f0x8_64 = 0;
     this->vt = ((struct class_146719dc0_vtbl *)((void *)&g_146719dc0));
     *(uint64_u *)(((char *)((void *)this)) + 24) = 0;
     *(uint64_u *)(((char *)((void *)this)) + 32) = 0x3f80000000000000;

@@ -14,8 +14,8 @@ int32_t sub_1417fcb60(struct s_1417fcb70_0 *a1)
 
 int32_t sub_1417fcb70(struct s_1417fcb70_0 *a1)
 {
-    uint16_t v1;
-    int8_t v2;
+    int16_t v1;
+    uint8_t v2;
     uint32_t v3;
     bool v4;
     uint64_t v5, v7, v9, v10;
@@ -67,8 +67,8 @@ int32_t sub_1417fcc10(void *a1)
         v1 = (rax & 0xffffffffffffff00) | 1;
     } else {
         *(ptr_u *)local_30 = local_41;
-        *(ptr_u *)&local_30[8] = (void *)sub_142748f20;
         *(ptr_u *)&local_30[16] = (void *)sub_140004380;
+        *(ptr_u *)&local_30[8] = (void *)sub_142748f20;
         *(ptr_u *)&local_30[24] = (void *)sub_140004380;
         v2 = strlen(a1);
         *(ptr_u *)local_40 = a1;

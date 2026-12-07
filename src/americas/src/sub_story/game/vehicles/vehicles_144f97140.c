@@ -41,7 +41,7 @@ int8_t sub_144f971b0(struct s_144f971b0_0 *a1, struct s_144f971b0_1 *a2)
     uint64_t v2;
     uint32_t v4;
 
-    if (a1->f0x0_32 == a2->f0x0_32) {
+    if (__builtin_expect(!!(a1->f0x0_32 == a2->f0x0_32), 0)) {
         v1 = (void *)a1->f0x8_64;
         v2 = VCALL(v1, 1)(v1);
         v3 = (void *)a2->f0x8_64;
@@ -62,7 +62,7 @@ uint64_t sub_144f97200(struct s_144f97200_0 *a1)
         v2 = 0;
     } else {
         v3 = a1->f0x60_64;
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 1)) {
             return ((fn_t)v3)(((uint64_t)a1 + 31) & 0xfffffffffffffff0, v1, a1->f0x8_64);
         }
         v2 = (v1 & 0xffffffffffffff00) | 1;
@@ -86,7 +86,7 @@ int32_t sub_144f97280(struct s_144f97280_0 *a1)
     int32_t v3, v5;
 
     v1 = a1->f0x88_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return a1->f0x0_32;
     }
     if (v1 == 1) {
@@ -98,8 +98,8 @@ int32_t sub_144f97280(struct s_144f97280_0 *a1)
     if (a1->f0x78_8 != 1) {
         return a1->f0x0_32;
     }
-    v2 = a1->f0x0_32;
     v3 = a1->f0x7c_32;
+    v2 = a1->f0x0_32;
     v4 = a1->f0x80_32;
     if (a1->f0x84_8 != 1) {
         v5 = v4 - v2 + v3;

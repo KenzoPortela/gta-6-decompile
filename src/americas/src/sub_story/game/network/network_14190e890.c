@@ -16,13 +16,13 @@ int8_t sub_14190e890(uint32_t a1, uint32_t a2)
     struct s_14190e890_32 *v4;
     void *v7;
 
-    if (*(uint32_u *)&g_1492db2c0 != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_1492db2c0 != 0), 0)) {
         v1 = 0;
     } else {
         if (*(uint32_u *)&g_1492db2c4 != 0 || *(uint64_u *)&g_1492db330 != 0 || *(uint32_u *)&g_1492db2fc != 0 || *(uint64_u *)&g_1492db300 != 0 || *(uint64_u *)&g_1492db318 != 0 || *(uint32_u *)&g_1492db30c != 0 || *(uint32_u *)&g_1492db324 != 0 || *(uint32_u *)&g_149276360 != 0 || *(uint32_u *)&g_149276364 != 0 || *(uint64_u *)&g_1492763d0 != 0 || *(uint32_u *)&g_14927639c != 0 || *(uint64_u *)&g_1492763a0 != 0 || *(uint64_u *)&g_1492763b8 != 0 || *(uint32_u *)&g_1492763ac != 0 || *(uint32_u *)&g_1492763c4 != 0) {
             return 0;
         }
-        if (a1 == 0x1ffff) {
+        if (__builtin_expect(!!(a1 == 0x1ffff), 0)) {
             v2 = 0;
             v3 = NULL;
             return v2 == a2;
@@ -30,7 +30,7 @@ int8_t sub_14190e890(uint32_t a1, uint32_t a2)
         v4 = *(ptr_u *)&g_14abbe8c8;
         v5 = a1 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
-        if ((~v6 & v4->f0x30_32) != 0) {
+        if (__builtin_expect(!!((~v6 & v4->f0x30_32) != 0), 0)) {
             v2 = 0;
             v3 = (struct s_14190e890_33 *)(uint64_t)v5;
             return v2 == a2;

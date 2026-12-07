@@ -7,7 +7,7 @@
 
 uint64_t class_14619ce68::sub_141f6aaf0(struct s_1401afbd0_36 *a2)
 {
-    if (this->f0x138_64 == (uint64_t)a2) {
+    if (__builtin_expect(!!(this->f0x138_64 == (uint64_t)a2), 0)) {
         this->f0x138_64 = 0;
     }
     return sub_14097c940(a2);

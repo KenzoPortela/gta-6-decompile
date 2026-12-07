@@ -219,7 +219,7 @@ void class_1465e3fe0::dtor()
     this->f0x70_64 = 0;
     v5 = (void *)this->f0x20_64;
     v6 = this->f0x1c_32;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         v7 = (uint64_t)v6 << 3;
         v8 = 0;
         do {

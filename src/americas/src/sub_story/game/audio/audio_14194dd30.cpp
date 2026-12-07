@@ -14,7 +14,7 @@ uint64_t class_1465bbc30::sub_14194dd30(uint64_t a2)
     struct s_14194dd30_32 *v2;
 
     v1 = sub_1414316a0(this->f0xc_32, ((void *)(this->f0x10_64)), a2);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return (v1 & 0xffffffffffffff00) | 1;
     }
     v2 = (struct s_14194dd30_32 *)this->f0x38_64;
@@ -27,7 +27,7 @@ uint64_t sub_14194dd80(uint32_t a1, void *a2, uint64_t a3)
     void *v2, *v4, *v6;
     struct s_14194dd80_32 *v5;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v1 = 0;
         v2 = a2;
     } else {

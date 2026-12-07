@@ -38,9 +38,9 @@ int32_t sub_1419525b0(struct s_1419525b0_0 *a1, void *a2, void *a3, void *a4, ui
         v7 = (struct s_1419525b0_34 *)v6->f0x18_64;
         if (v7 == NULL || v7->f0x44_32 != 0xd418625e) goto continue_b4;
         v8 = v7->f0x5c_8;
-        if (v8 != 0) {
+        if (__builtin_expect(!!(v8 != 0), 0)) {
             if (v8 != 1) goto continue_b4;
-            if (VCALL(v7, 16)(v7, v4, 0)   == 0) {
+            if (__builtin_expect(!!(VCALL(v7, 16)(v7, v4, 0)   == 0), 0)) {
                 v9 = 0;
             } else {
                 v9 = *(uint64_u *)(VCALL(v7, 16)(v7)   + 24);
@@ -54,7 +54,7 @@ int32_t sub_1419525b0(struct s_1419525b0_0 *a1, void *a2, void *a3, void *a4, ui
             }
             *(uint64_u *)v1 = v10;
         } else {
-            if (VCALL(v7, 16)(v7, v4, 0)   == 0) {
+            if (__builtin_expect(!!(VCALL(v7, 16)(v7, v4, 0)   == 0), 0)) {
                 v11 = 0;
             } else {
                 v11 = *(uint64_u *)(VCALL(v7, 16)(v7)   + 24);

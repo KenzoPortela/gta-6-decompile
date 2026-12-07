@@ -11,7 +11,7 @@ uint64_t sub_140bb1340(struct s_140bb1390_0 *a1, struct s_140bb1390_1 *a2, uint6
 {
     struct s_140d6af90_0 *v1;
 
-    if (a2 != NULL && a4 != 0) {
+    if (__builtin_expect(!!(a2 != NULL && a4 != 0), 0)) {
         v1 = (struct s_140d6af90_0 *)sub_140bb1380(a1, a2);
         if (v1 != NULL) {
             return sub_140d6af90(v1, a3, a4);

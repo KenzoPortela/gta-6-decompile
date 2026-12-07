@@ -22,7 +22,7 @@ int32_t class_1465f4fc0__vf4(struct class_1465f4fc0 *self, struct s_1400785d0_1 
     uint8_t local_48[8];
 
     v1 = a2->f0x0_16;
-    if (((uint32_t)v1 & 0x7ff) != 0) {
+    if (__builtin_expect(!!(((uint32_t)v1 & 0x7ff) != 0), 0)) {
         v2 = v1;
         self->f0x2000_32 = 3;
         return v2;
@@ -80,13 +80,13 @@ int32_t class_1465f4fc0__vf4(struct class_1465f4fc0 *self, struct s_1400785d0_1 
     v22 = *(ptr_u *)&g_149ae9908;
     if (v22 != NULL) {
         v23 = (uint64_t)v22 + v8 + 4;
-        *(uint32_u *)v23 = (*(uint32_u *)v23 & 0xff0fffff) | 0x400000;
         v24 = *(ptr_u *)&g_149ae9908;
+        *(uint32_u *)v23 = (*(uint32_u *)v23 & 0xff0fffff) | 0x400000;
         if (v24 != NULL) {
             v25 = v24 + v8;
             *(uint32_u *)v25 = (*(uint32_u *)v25 & 0xf83fffff) | 0x5c00000;
-            v26 = *(ptr_u *)&g_149ae9908;
             v27 = *(uint64_u *)v10;
+            v26 = *(ptr_u *)&g_149ae9908;
             if (((v27 == 0) | (v26 == NULL)) == 0) {
                 if ((uint8_t)ApuIsVirtualAddressValid(v27, 64, v13)   != 0) {
                     *(uint32_u *)(v26 + v8 + 28) = (uint32_t)ApuMapVirtualAddress(v27);
@@ -95,8 +95,8 @@ int32_t class_1465f4fc0__vf4(struct class_1465f4fc0 *self, struct s_1400785d0_1 
             }
             if (v26 != NULL) {
                 v28 = (uint64_t)v26 + v8 + 7;
-                *(uint8_t *)v28 = *(uint8_t *)v28 | 0x80;
                 v29 = *(ptr_u *)&g_149ae9908;
+                *(uint8_t *)v28 = *(uint8_t *)v28 | 0x80;
                 v30 = *(uint64_u *)(*(uint64_u *)&g_149ae9938 + v7 + 8);
                 if (((v30 == 0) | (v29 == NULL)) == 0) {
                     if ((uint8_t)ApuIsVirtualAddressValid(v30, 128)   != 0) {
@@ -110,10 +110,15 @@ int32_t class_1465f4fc0__vf4(struct class_1465f4fc0 *self, struct s_1400785d0_1 
     v32 = (void *)a2->f0x0_64;
     *(ptr_u *)(v4 + 8048) = v32;
     *(uint32_u *)(v4 + 8096) = v31;
-    *(uint32_u *)local_48 = 0;
     v33 = a2->f0x14_32;
+    *(uint32_u *)local_48 = 0;
     v34 = a2->f0x20_32 == 0;
-    if ((v34 & (v33 != 0)) != 1) {
+    if (!((v34 & (v33 != 0)) != 1)) {
+        v48 = (uint32_t)sub_1455cbd10(v32, v31, v33, local_48);
+        v32 = v32 + v48;
+        v35 = v31 - v48;
+        *(uint128_u *)(v4 + 8072) = 0;
+    } else {
         if (v34) {
             v35 = v31;
             *(uint128_u *)(v4 + 8072) = 0;
@@ -142,11 +147,7 @@ int32_t class_1465f4fc0__vf4(struct class_1465f4fc0 *self, struct s_1400785d0_1 
                 v35 = v31;
             } else {
                 v43 = *(uint32_u *)(v4 + 8076);
-                if (v43 > 4) {
-                    v44 = v36 + v8;
-                    *(uint32_u *)v44 = *(uint32_u *)v44 | 0xff000;
-                    v35 = v31;
-                } else {
+                if (!(v43 > 4)) {
                     v45 = (uint64_t)v36 + v8 + 4;
                     *(uint32_u *)v45 = (*(uint32_u *)v45 & 0xfff1ffff) | (v43 << 17);
                     v46 = *(ptr_u *)&g_149ae9908;
@@ -157,14 +158,13 @@ int32_t class_1465f4fc0__vf4(struct class_1465f4fc0 *self, struct s_1400785d0_1 
                         *(uint32_u *)v47 = *(uint32_u *)v47 | 0xff000;
                         v35 = v31;
                     }
+                } else {
+                    v44 = v36 + v8;
+                    *(uint32_u *)v44 = *(uint32_u *)v44 | 0xff000;
+                    v35 = v31;
                 }
             }
         }
-    } else {
-        v48 = (uint32_t)sub_1455cbd10(v32, v31, v33, local_48);
-        v32 = v32 + v48;
-        v35 = v31 - v48;
-        *(uint128_u *)(v4 + 8072) = 0;
     }
     v49 = (uint32_t)sub_1455cbd70(v32, v35);
     v50 = v4 + 8056;
@@ -247,7 +247,7 @@ L_b52:
         v80 = (uint64_t)v79 + v8 + 19;
         *(uint8_t *)v80 = *(uint8_t *)v80 & 0x7f;
         v81 = *(ptr_u *)&g_149ae9908;
-        if ((v35 & 0x7ff) == 0 && v35 <= 0x7ff800 && v81 != NULL) {
+        if (__builtin_expect(!!((v35 & 0x7ff) == 0 && v35 <= 0x7ff800 && v81 != NULL), 1)) {
             v82 = v81 + v8;
             *(uint32_u *)v82 = (*(uint32_u *)v82 & 0xfffff000) | (v35 >> 11);
             v81 = *(ptr_u *)&g_149ae9908;

@@ -10,7 +10,7 @@ int32_t sub_1457489c0(struct s_1457489c0_0 *a1, void *a2)
     uint64_t local_58;
     uint128_t local_48;
 
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a2)) & 7) == 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a2)) & 7) == 0), 0)) {
         v1 = 0;
     } else {
         VCALL(a1, 138)(a1, &local_48, 0);

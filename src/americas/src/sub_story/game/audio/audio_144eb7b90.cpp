@@ -14,9 +14,9 @@ int8_t class_1466784a0::vf2()
     uint32_t v6, v8;
     uint16_t v9;
 
+    v3 = *(uint64_u *)&g_149fe64f0;
     v1 = this->f0x18_32;
     v2 = *(uint64_u *)&g_149fe5f78;
-    v3 = *(uint64_u *)&g_149fe64f0;
     v4 = this->f0x15_8;
     v5 = (struct s_144eb7b90_32 *)((v1 < 0 ? v3 : v2) + ((uint32_t)v1 & 0x7fffffff));
     if (v4 != 0) {

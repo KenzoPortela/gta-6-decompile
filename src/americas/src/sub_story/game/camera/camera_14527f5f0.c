@@ -28,7 +28,7 @@ uint128_t sub_14527f5f0(struct s_14527f5f0_0 *a1, uint128_t a2, uint128_t a3)
     v5 = a1->f0x8c_f32;
     v6 = as_f32((uint32_t)a3) - as_f32((uint32_t)a2);
     v7 = !(v5 > 0.0f);
-    if (!v7) {
+    if (__builtin_expect(!!(!v7), 0)) {
         if (!(1.0f > v5)) {
             v8 = -0.5f;
             goto L_b6;
@@ -50,7 +50,7 @@ L_b6:
         a3 = insert128(v12, as_u32(as_f32((uint32_t)v12) + as_f32((uint32_t)a2)), 0, 32);
     }
     v13 = a1->f0x70_f32;
-    if (((!f32_lessgreater(as_f32((uint32_t)a2), 0.0f) & !f32_unordered(as_f32((uint32_t)a2), 0.0f)) | ((int32_t)(as_u32(v13) & 0x7fffffff) > 2139095039)) == 0) {
+    if (__builtin_expect(!!(((!f32_lessgreater(as_f32((uint32_t)a2), 0.0f) & !f32_unordered(as_f32((uint32_t)a2), 0.0f)) | ((int32_t)(as_u32(v13) & 0x7fffffff) > 2139095039)) == 0), 0)) {
         v14 = v10 + as_f32((uint32_t)a2);
         v15 = v13 * f32_max_x86(as_f32((uint32_t)a2 ^ 0x80000000), as_f32((uint32_t)a2));
         v16 = as_f32((uint32_t)a2) - v15;

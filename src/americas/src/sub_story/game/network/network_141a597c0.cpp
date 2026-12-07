@@ -16,8 +16,8 @@ struct class_146688110 *sub_141a597c0(uint64_t a1, void *a2)
     v1->vt = ((struct class_146688110_vtbl *)((void *)&g_146687200));
     *(v256_u *)(((char *)((void *)v1)) + 24) = v256(0, 0, 0, 0);
     v1->f0x38_64 = 0;
-    v1->f0x48_64 = 0;
     v1->f0x50_64 = (uint64_t)&g_146300e48;
+    v1->f0x48_64 = 0;
     *(v256_u *)(((char *)((void *)v1)) + 88) = v256(0, 0, 0, 0);
     *(v256_u *)(((char *)((void *)v1)) + 120) = v256(0, 0, 0, 0);
     v1->f0x98_64 = 0;
@@ -46,7 +46,7 @@ void class_146688110::sub_141a598b0(void *a2)
 
     sub_14042a940(((struct class_146687200 *)(this)), a2);
     v1 = *(ptr_u *)(this->f0x8_64 + 80);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         this->f0x128_64 = VCALL(v1, 3)(v1, a2);
         this->f0x130_8 = 1;
     }

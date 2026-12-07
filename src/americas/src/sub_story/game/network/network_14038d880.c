@@ -8,7 +8,7 @@ int8_t sub_14038d880(struct s_14038d880_0 *a1, uint8_t a2)
 {
     uint32_t v1;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_140004810)(a1->f0x8_64)   != 0) {
             return 0;
         }

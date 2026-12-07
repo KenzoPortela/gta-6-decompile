@@ -244,11 +244,11 @@ int8_t sub_144a685d0(void)
     uint8_t v1;
 
     v1 = 1;
-    if (*(uint128_u *)&g_14a04ebb8 != 0) {
+    if (__builtin_expect(!!(*(uint128_u *)&g_14a04ebb8 != 0), 1)) {
         return v1;
     }
     if (*(uint32_u *)&g_14a04ebc8 == 0) {
-        if (*(uint128_u *)&g_14a04ebcc == 0 && *(uint32_u *)&g_14a04ebdc == 0) {
+        if (__builtin_expect(!!(*(uint128_u *)&g_14a04ebcc == 0 && *(uint32_u *)&g_14a04ebdc == 0), 0)) {
             v1 = 0;
         }
     }

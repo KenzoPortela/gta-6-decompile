@@ -19,7 +19,7 @@ uint64_t sub_1413aca50(struct s_1413aca50_0 *a1, uint64_t a2)
     uint64_t v2, v3;
     uint8_t local_138[258];
 
-    if (a1->f0x8_16 == 0) {
+    if (__builtin_expect(!!(a1->f0x8_16 == 0), 1)) {
         v1 = NULL;
     } else {
         v2 = 0;
@@ -28,7 +28,7 @@ uint64_t sub_1413aca50(struct s_1413aca50_0 *a1, uint64_t a2)
             v4 = (void *)a1->f0x0_64;
             v1 = v4 + v2;
             v5 = v1 + 8;
-            if (*(uint64_u *)v5 == 0) {
+            if (__builtin_expect(!!(*(uint64_u *)v5 == 0), 1)) {
                 return (uint64_t)v1;
             }
             *(uint16_u *)local_138 = 0;

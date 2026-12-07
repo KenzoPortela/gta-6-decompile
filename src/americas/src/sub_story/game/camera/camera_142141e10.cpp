@@ -16,7 +16,7 @@ int8_t class_1466e19b0::vf2(struct s_142141e10_1 *a2)
     uint8_t local_68[32];
 
     v1 = a2->f0x80_f32;
-    if (!(v1 >= 0.0f)) {
+    if (__builtin_expect(!!(!(v1 >= 0.0f)), 0)) {
         v1 = 0.0f;
     }
     v2 = *(uint128_t *)(((char *)((void *)a2)) + 96);
@@ -29,8 +29,8 @@ int8_t class_1466e19b0::vf2(struct s_142141e10_1 *a2)
     *(uint128_t *)&local_68[16] = v_fmuladd32x4(0x4200000042000000, v_shuffle64x2(v4, v4, 1, 3), v3);
     sub_1453159b0(v6, local_68, &local_78);
     v7 = this->f0x20_64 + 31;
-    *(uint8_t *)v7 = (*(uint8_t *)v7 & 0xdf) | (a2->f0x90_8 << 5);
     v8 = a2->f0x91_8;
+    *(uint8_t *)v7 = (*(uint8_t *)v7 & 0xdf) | (a2->f0x90_8 << 5);
     v6->f0x60_8 = v8;
     return v8;
 }

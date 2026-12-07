@@ -14,7 +14,7 @@ uint128_t sub_140d7c0e0(struct s_144dc9cb0_0 *a1, struct s_140d7c120_0 *a2, uint
     uint32_t local_c;
 
     v1 = ((int8_t (*)(FD_ANYARGS))sub_144dc9ca0)(a1, a3, a5, &local_c,   &v2);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         return v2;
     }
     return sub_140d7c120(a2, local_c);

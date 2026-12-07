@@ -10,7 +10,7 @@ void sub_141d8f5a0(struct s_141d8f5a0_0 *a1, struct s_141d8f5a0_1 *a2)
     struct s_141d8f5a0_32 *v2;
     uint32_t v3, v4;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v1 = a2->f0x30_8;
         v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3));
         v3 = (uint32_t)(((uint64_t)a2 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;

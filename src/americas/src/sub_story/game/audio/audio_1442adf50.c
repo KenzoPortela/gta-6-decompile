@@ -14,7 +14,7 @@ uint64_t class_1465d9480__vf8(uint64_t a1, struct s_1442adf50_1 *a2, struct s_14
     void *v5, *v10;
     uint32_t v6, v11;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         return 0;
     }
     v1 = (struct s_1442adf50_32 *)sub_144f96a30(a3->f0x80_64);
@@ -38,7 +38,7 @@ uint64_t class_1465d9480__vf8(uint64_t a1, struct s_1442adf50_1 *a2, struct s_14
         v7 = v11 >= v6 ? v9 : ~v9 + v7;
         v8 = v11 < v6 ? (uint64_t)v10 + 8 : v8;
     } while ((int64_t)v7 > 0);
-    if (v8 != (uint64_t)v5 + ((uint64_t)v4 << 3) && *(uint32_u *)v8 == v6) {
+    if (__builtin_expect(!!(v8 != (uint64_t)v5 + ((uint64_t)v4 << 3) && *(uint32_u *)v8 == v6), 0)) {
         return v8 + 4;
     }
     return 0;

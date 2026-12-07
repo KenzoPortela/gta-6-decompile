@@ -40,7 +40,7 @@ struct s_142531760_16 *sub_142531760(struct s_142531760_0 *a1)
     v10 = v1->f0xe98_32;
     v11 = v4 * v9;
     v12 = v8 + v11;
-    if (v10 != 0x1ffff) {
+    if (__builtin_expect(!!(v10 != 0x1ffff), 0)) {
         v13 = v10 & 0x1ffff;
         v14 = *(uint32_u *)(v5 + ((uint64_t)v13 << 2));
         if ((~v14 & v6) != 0) {

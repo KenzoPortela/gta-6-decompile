@@ -66,7 +66,7 @@ void sub_140de8c70(struct s_140de8c70_0 *a1, void *a2, uint64_t a3)
     uint8_t local_2c[4];
 
     v1 = a1->f0x8_64;
-    if (v1 > a3) {
+    if (__builtin_expect(!!(v1 > a3), 0)) {
         v2 = (void *)((v1 << 4) + a1->f0x0_64 - 16);
         do {
             v3 = *(ptr_u *)v2;
@@ -93,7 +93,7 @@ void sub_140de8c70(struct s_140de8c70_0 *a1, void *a2, uint64_t a3)
         v9 = (uint64_t)local_30;
     } else {
         v10 = a1->f0x10_64;
-        if (v10 >= a3) {
+        if (__builtin_expect(!!(v10 >= a3), 1)) {
             a1->f0x8_64 = a3;
             return;
         }

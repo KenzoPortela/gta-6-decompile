@@ -44,7 +44,7 @@ void class_146704d40::vf42(uint64_t a2, uint32_t a3)
         } else {
             v8 = this->f0xc8_32;
             v9 = (uint64_t)v8 & 0x1ffff;
-            if (v9 != 0x1ffff) {
+            if (__builtin_expect(!!(v9 != 0x1ffff), 1)) {
                 v10 = ((struct s_140002320_36 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v8 >> 17) & 0x1f) << 3))));
                 if (v10 != NULL) {
                     v11 = v10->f0x30_32;
@@ -60,7 +60,7 @@ void class_146704d40::vf42(uint64_t a2, uint32_t a3)
         v3 = (struct s_145e96790_33 *)this->f0x8_64;
         v5 = v3->f0x48_32;
     }
-    if ((v5 & 2) == 0) {
+    if (__builtin_expect(!!((v5 & 2) == 0), 1)) {
         return;
     }
     v13 = sub_14597e640(1);

@@ -26,7 +26,7 @@ void class_1461aa870::vf8(struct class_1463178b0 *a2)
         sub_14105be80(&local_34);
         if (v1 != local_34) {
             sub_1405916c0(&local_38);
-            if (v1 != local_38) {
+            if (__builtin_expect(!!(v1 != local_38), 1)) {
                 return;
             }
             v3 = a2->f0x8_64;

@@ -13,7 +13,7 @@ int8_t sub_1408e0680(struct s_1408e0680_0 *a1, struct s_1408e0680_1 *a2)
     uint16_t v17;
 
     v1 = a1->f0x38_8;
-    if ((uint8_t)sub_1408e07d0(v1, a1->f0x44_8) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1408e07d0(v1, a1->f0x44_8) == 0), 0)) {
         v2 = 0;
     } else {
         v3 = a1->f0x18_f32;
@@ -22,11 +22,11 @@ int8_t sub_1408e0680(struct s_1408e0680_0 *a1, struct s_1408e0680_1 *a2)
         if (f32_lessgreater(v3, v4) || v5) {
             a1->f0x40_8 = a1->f0x40_8 | 4;
         }
-        if (a1->f0x24_16 != a2->f0x1c_16) {
+        if (__builtin_expect(!!(a1->f0x24_16 != a2->f0x1c_16), 0)) {
             a1->f0x40_8 = a1->f0x40_8 | 0x10;
         }
         v6 = a2->f0x30_8;
-        if (((v6 ^ v1) & 4) != 0) {
+        if (__builtin_expect(!!(((v6 ^ v1) & 4) != 0), 0)) {
             a1->f0x40_8 = a1->f0x40_8 | 0x80;
             v7 = a2->f0x30_8;
             v8 = v7;

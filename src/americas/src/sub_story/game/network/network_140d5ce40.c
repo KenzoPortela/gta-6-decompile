@@ -12,7 +12,7 @@ void *sub_140d5ce40(uint16_t a1, struct s_140d5ce40_1 *a2)
     uint64_t v5;
 
     v1 = a2->f0x18_f32;
-    if (!(v1 > 0.0f)) {
+    if (__builtin_expect(!!(!(v1 > 0.0f)), 1)) {
         return NULL;
     }
     v2 = a2->f0xc_32;

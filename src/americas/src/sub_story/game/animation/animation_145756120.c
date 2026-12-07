@@ -8,7 +8,7 @@ void *sub_145756120(uint64_t a1, uint32_t a2)
     uint64_t v1;
 
     v1 = sub_145756140(a2);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v1 = a1;
     }
     return (void *)v1;

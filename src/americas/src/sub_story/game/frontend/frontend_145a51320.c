@@ -15,14 +15,14 @@ void sub_145a51320(struct s_145a51320_0 *a1)
     }
     a1->f0x3c_32 = 0;
     v2 = a1->f0x40_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_144d9c130(v2);
     }
     a1->f0x38_32 = 0;
     a1->f0x40_64 = 0;
     a1->f0x2c_32 = 0;
     v3 = a1->f0x30_64;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_144d9c130(v3);
     }
     a1->f0x28_32 = 0;

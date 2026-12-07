@@ -26,9 +26,9 @@ void sub_1417caca0(uint32_t a1)
     uint64_t v1;
     struct class_146308290 *v2;
 
-    if (*(uint16_u *)&g_149df7868 >= a1) {
+    if (__builtin_expect(!!(*(uint16_u *)&g_149df7868 >= a1), 0)) {
         *(uint16_u *)&g_149df7860 = a1;
-        if (a1 == 0) {
+        if (__builtin_expect(!!(a1 == 0), 1)) {
             return;
         }
     } else {
@@ -94,7 +94,7 @@ void sub_1417cae20(struct s_1417cae80_1 *a1)
 
     ((struct class_146246d70 *)((struct class_146246d70 *)&local_38))->ctor(a1);
     v1 = ((struct class_1462b0490 *)(*(ptr_u *)&g_149df7898));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         sub_145bd91a0();
         v1 = ((struct class_1462b0490 *)(*(ptr_u *)&g_149df7898));
     }
@@ -168,8 +168,8 @@ struct class_14654fca0 *class_14654fca0::ctor()
     this->f0x8_64 = 64;
     this->f0x218_64 = 4;
     memset(v1, 0, 512);
-    this->f0x228_64 = 127;
     this->f0x220_64 = 0xffffffff00000000;
+    this->f0x228_64 = 127;
     this->f0x230_32 = 0;
     this->f0x23c_32 = 1000;
     *(v256_u *)(((char *)((void *)this)) + 576) = v256(0, 0, 0, 0);

@@ -13,10 +13,10 @@ int32_t sub_14515d960(struct s_14515d960_0 *a1)
     uint32_t v2, v3;
 
     v1 = sub_14515d9b0(a1);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 1)) {
         v2 = (v1 & 0xffffffffffffff00) | 1;
     } else {
-        if ((~a1->f0xa4_32 & 0x7ffe) != 0) {
+        if (__builtin_expect(!!((~a1->f0xa4_32 & 0x7ffe) != 0), 1)) {
             v3 = a1->f0xa0_32;
             return sub_144d9d7a0((uint16_t)v3, v3 >> 16);
         }

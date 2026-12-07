@@ -41,7 +41,7 @@ void class_146362e40__vf19(uint64_t a1, struct s_145be8710_1 *a2)
     if (v6 == NULL) {
         return;
     }
-    if ((v6->f0x10_8 & 0x20) == 0) {
+    if (__builtin_expect(!!((v6->f0x10_8 & 0x20) == 0), 0)) {
         v7 = NULL;
     } else {
         v7 = (struct s_145be87a0_0 *)v6->f0x898_64;

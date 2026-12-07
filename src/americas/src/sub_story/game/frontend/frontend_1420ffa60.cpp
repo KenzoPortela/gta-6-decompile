@@ -12,7 +12,7 @@ uint64_t class_1466383b0::vf3(uint64_t a2)
     struct s_14503e5b0_0 *v4;
     void *v5;
 
-    if ((int32_t)a2 > 21) {
+    if (__builtin_expect(!!((int32_t)a2 > 21), 0)) {
         if ((uint32_t)a2 == 22) {
             v1 = (struct s_14503e5b0_0 *)this->f0x18_64;
             if (v1 == NULL) {
@@ -21,7 +21,7 @@ uint64_t class_1466383b0::vf3(uint64_t a2)
             sub_14503e5b0(v1);
             return this->f0x18_64;
         }
-        if ((uint32_t)a2 == 23) {
+        if (__builtin_expect(!!((uint32_t)a2 == 23), 0)) {
             v2 = (struct s_14503e5b0_0 *)this->f0x10_64;
             if (v2 == NULL) {
                 return 0;
@@ -30,7 +30,7 @@ uint64_t class_1466383b0::vf3(uint64_t a2)
             return this->f0x10_64;
         }
     } else {
-        if ((uint32_t)a2 == 1) {
+        if (__builtin_expect(!!((uint32_t)a2 == 1), 0)) {
             v3 = (struct s_14503e5b0_0 *)this->f0x20_64;
             if (v3 == NULL) {
                 return 0;

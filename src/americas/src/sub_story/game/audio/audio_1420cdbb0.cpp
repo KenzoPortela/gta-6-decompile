@@ -11,7 +11,7 @@ void class_1465f4d30::vf5()
 
     v1 = this->f0x26_16;
     this->f0x26_16 = v1 - 1;
-    if (v1 != 1) {
+    if (__builtin_expect(!!(v1 != 1), 1)) {
         return;
     }
     v2 = this->f0x8_16;

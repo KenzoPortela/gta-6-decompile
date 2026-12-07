@@ -19,8 +19,8 @@ void sub_14230a980(struct s_14230a980_0 *a1, struct s_14230a980_1 *a2, void *a3)
     uint8_t local_100[196];
 
     VCALL(&a1->f0x40_64, 3)((void *)a1 + 64, local_2c0);
-    v1 = a2->f0x8_64;
     v2 = *(uint64_u *)&local_2c0[8];
+    v1 = a2->f0x8_64;
     if (((v2 == 0) | (v1 == 0)) != 0) {
         return;
     }

@@ -23,7 +23,7 @@ int32_t class_1465f8020::vf6(void *a2)
             }
         }
     }
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return 0;
     }
     *(uint8_t *)a2 = 0;

@@ -27,7 +27,7 @@ void sub_141bc5ea0(uint32_t a1)
         } while (v4 != v6);
     }
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;
@@ -42,9 +42,9 @@ void sub_141bc5ea0(uint32_t a1)
             if (sub_overflow_s8(0, *(uint8_t *)v11)) goto continue_b13;
             v12 = v9 + (v10 << 4);
             v13 = *(uint64_u *)v12;
+            v16 = *(ptr_u *)&g_14ab56830;
             v14 = *(uint32_u *)&g_14ab56828 - 1;
             v15 = ((v13 >> 33) ^ v13) * 0xff51afd7ed558ccd;
-            v16 = *(ptr_u *)&g_14ab56830;
             v17 = ((v15 >> 33) ^ v15) * 0xc4ceb9fe1a85ec53;
             v18 = (v17 >> 33) ^ v17;
             v19 = (v18 >> 7) & v14;

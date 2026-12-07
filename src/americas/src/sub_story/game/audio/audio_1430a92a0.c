@@ -25,7 +25,7 @@ void *sub_1430a92a0(uint32_t a1)
         for (;;) {
             if ((uint32_t)*(uint16_u *)((void *)v1 + (v3 << 2) + 850) << 16 == 0x1640000) break;
             v3 = v3 + 1;
-            if ((uint64_t)v2 == v3) {
+            if (__builtin_expect(!!((uint64_t)v2 == v3), 1)) {
                 return sub_144f3ea40(v1->f0x658_64, 356);
             }
         }

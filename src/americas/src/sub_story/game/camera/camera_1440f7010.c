@@ -22,7 +22,7 @@ void sub_1440f7010(struct s_1440f7010_0 *a1, uint32_t a2)
     if (a2 >= 16) {
         v3 = sub_144d9c140(8, (uint64_t)a2 << 5);
         a1->f0x8_64 = v3;
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             a1->f0x8_64 = (uint64_t)v1;
         }
     }

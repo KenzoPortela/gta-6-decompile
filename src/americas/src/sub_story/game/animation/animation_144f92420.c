@@ -11,7 +11,7 @@ struct s_144f92420_16 *sub_144f92420(uint64_t a1, void *a2)
     struct s_144f92420_16 *v2;
 
     v1 = *(uint64_u *)&g_149e4eb38;
-    if (v1 != (uint64_t)sub_1401379f0) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_1401379f0), 0)) {
         v2 = (struct s_144f92420_16 *)((fn_t)v1)(96, 47);
     } else {
         v2 = (struct s_144f92420_16 *)sub_1401379f0(96);

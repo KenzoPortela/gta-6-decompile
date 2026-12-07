@@ -14,7 +14,7 @@ uint64_t class_1465bcd70::vf1()
 
     v1 = this->sub_140a644e0();
     v2 = this->f0x14_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (void *)this->f0x18_64;
         v4 = (uint64_t)v2 << 3;
         v5 = 0;
@@ -42,7 +42,7 @@ uint64_t class_1465bcd70::sub_140a644e0()
     ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(*(uint32_u *)(this->f0x8_64 + 48),   &v1);
     this->f0x5c_32 = v1;
     v2 = (struct class_146641680 *)this->f0x8_64;
-    if (v2->f0x80_8 == 1) {
+    if (__builtin_expect(!!(v2->f0x80_8 == 1), 0)) {
         ((void (*)(FD_ANYARGS))sub_1419e4b80)(v2->f0x30_32,   &v2);
         this->f0x5c_32 = this->f0x5c_32 - (uint32_t)(uint64_t)v2;
     }

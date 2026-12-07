@@ -12,7 +12,7 @@ void *sub_141549ce0(struct s_14073f790_0 *a1)
     struct s_141549ce0_33 *v4;
 
     v1 = (struct s_141549ce0_32 *)sub_14073f790(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return NULL;
     }
     v2 = v1->f0x70_32;

@@ -13,7 +13,7 @@ void sub_144a502d0(struct s_144a502d0_0 *a1, void *a2, uint64_t a3, uint64_t a4)
     int32_t v3;
     uint64_t v4;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     v1 = (struct s_144a502d0_32 *)sub_144f031d0(a1->f0x9c_32);

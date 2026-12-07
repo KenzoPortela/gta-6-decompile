@@ -10,7 +10,7 @@ uint64_t sub_1454c5800(struct s_1454c5800_0 *a1)
     void *v3;
     uint8_t v12;
 
-    if (a1->f0x1c_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x1c_32 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = a1->f0x18_32;
@@ -46,7 +46,7 @@ uint64_t sub_1454c5800(struct s_1454c5800_0 *a1)
                 v13 = v5 + 1;
                 for (;;) {
                     if (v13 >= v4) {
-                        if (v13 == v4) {
+                        if (__builtin_expect(!!(v13 == v4), 1)) {
                             v13 = v4;
                             break;
                         }

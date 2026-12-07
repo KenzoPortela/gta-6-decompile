@@ -14,7 +14,7 @@ int8_t class_1466069b0::vf4(struct s_14004dc20_0 *a2)
 
     v1 = this->f0x18_64;
     v2 = (struct s_145598370_32 *)sub_144e6ea20(a2, this->f0x10_32);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = (struct s_145598370_33 *)v2->f0x20_64;
         if (v3 != NULL && v3->f0x60_64 == v1) {
             return 1;

@@ -15,8 +15,8 @@ uint64_t sub_141644320(void *a1, float a2, void *a3, float a4, uint32_t a5, uint
     v2 = (void *)a9;
     v3 = as_f32(a5);
     v4 = as_f32(a7);
-    v5 = *(uint128_t *)a3;
     v6 = *(uint128_t *)a6;
+    v5 = *(uint128_t *)a3;
     if (v2 == NULL) {
         v7 = 0;
     } else {
@@ -49,7 +49,7 @@ uint64_t sub_141644320(void *a1, float a2, void *a3, float a4, uint32_t a5, uint
     v28 = v_fadd32x4(v_shuffle32x4(v27, v27, 0, 2, 4, 6), v_shuffle32x4(v27, v27, 1, 3, 5, 7));
     v29 = !(as_f32((uint32_t)v26) > v20) ? 0 : (uint64_t)(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v28, v28, 0, 2, 4, 6), v_shuffle32x4(v28, v28, 1, 3, 5, 7))) > as_f32((uint32_t)v26)) << 48;
     v30 = v7 != 0;
-    if (!v30) {
+    if (__builtin_expect(!!(!v30), 0)) {
         v8 = v22;
     }
     v31 = v30 ? 0 : v29;

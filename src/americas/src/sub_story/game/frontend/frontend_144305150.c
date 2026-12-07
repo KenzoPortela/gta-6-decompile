@@ -23,7 +23,7 @@ uint64_t sub_144305150(void *a1)
     }
     if (*(uint32_u *)((void *)v1 + 2116) == 2 || *(uint32_u *)((void *)v1 + 2120) == 2 || *(uint32_u *)((void *)v1 + 2124) == 2) {
         v3 = (struct s_144305150_34 *)sub_144e371c0(v2);
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             v3->f0x62_8 = 1;
         }
         *(uint32_u *)((void *)v1 + 2132) = 0;

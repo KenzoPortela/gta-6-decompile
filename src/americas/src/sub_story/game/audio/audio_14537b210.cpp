@@ -49,8 +49,8 @@ uint64_t class_1463d7670__vf10(struct class_1463d7670 *self, uint32_t a2, uint32
 
     v1 = sub_145297b80(((struct class_1463d74d0 *)(self)), a3);
     v2 = sub_144ea56b0(((struct class_1463d74d0 *)(self)), a2);
-    if ((uint16_t)v1 == 1) {
-        if (a3 != 7) {
+    if (__builtin_expect(!!((uint16_t)v1 == 1), 0)) {
+        if (__builtin_expect(!!(a3 != 7), 1)) {
             return sub_144ea56d0(((void *)(*(uint64_u *)(*(uint64_u *)&g_149e39e10 + 72))), self);
         }
         v3 = self->f0x1c_32;

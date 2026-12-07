@@ -28,7 +28,7 @@ struct class_146633f20 *class_146633f20::vf0(uint32_t a2)
 
 void sub_14041f250(void)
 {
-    if (*(int32_u *)&g_14999a118 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_14999a118 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_14999a118);
         if (*(uint32_u *)&g_14999a118 == -1) {
             *(uint64_u *)&g_14999a100 = 127;

@@ -19,7 +19,7 @@ void sub_141d5c8f0(struct s_141d5c8f0_0 *a1, void *a2)
     v2 = *(ptr_u *)&g_14875e540;
     for (;;) {
         v3 = (uint32_t)v1 == 0;
-        if (v3) {
+        if (__builtin_expect(!!(v3), 1)) {
             v4 = 0;
         } else {
             v5 = v1 - 1;

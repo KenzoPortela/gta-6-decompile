@@ -36,7 +36,7 @@ void sub_1413a84b0(struct s_1413a84b0_0 *a1)
     uint8_t local_48[40];
 
     ((struct class_1463e2020 *)((struct class_1463e2020 *)local_48))->ctor_22();
-    if ((uint8_t)sub_144e681a0(a1->f0x9c_32, ((struct s_144e68240_1 *)(local_48))) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e681a0(a1->f0x9c_32, ((struct s_144e68240_1 *)(local_48))) != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_1432e94f0)(*(uint64_u *)&local_48[32],   &v1);
         if (as_f32((uint32_t)v1) >= 0.0f) {
             return;

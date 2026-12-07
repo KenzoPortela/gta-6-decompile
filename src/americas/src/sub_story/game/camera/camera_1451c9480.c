@@ -26,8 +26,8 @@ void *sub_1451c9480(uint64_t a1, uint32_t a2, uint32_t a3)
     if (v2 == 0) {
         return NULL;
     }
-    v3 = v2 - 1;
     v4 = v1->f0x8_64;
+    v3 = v2 - 1;
     v5 = v3 & a2;
     v6 = v5 << 5;
     v7 = (struct s_1451c9480_35 *)(v4 + v6);
@@ -56,13 +56,13 @@ void *sub_1451c9480(uint64_t a1, uint32_t a2, uint32_t a3)
     v17 = v16 << 4;
     v18 = *(uint32_u *)(v15 + v17);
     v19 = v18 != 0;
-    if (((v18 != a3) & v19) == 1) {
+    if (__builtin_expect(!!(((v18 != a3) & v19) == 1), 0)) {
         for (;;) {
             v16 = (uint32_t)(((v16 << 4) + 16) >> 4) & v14;
             v20 = v16 << 4;
             v21 = *(uint32_u *)(v15 + v20);
             v22 = v21 != 0;
-            if ((v22 & (v21 != a3)) == 0) {
+            if (__builtin_expect(!!((v22 & (v21 != a3)) == 0), 1)) {
                 v23 = v22;
                 break;
             }

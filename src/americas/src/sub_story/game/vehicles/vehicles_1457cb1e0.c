@@ -11,7 +11,7 @@ void sub_1457cb1e0(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
     v2 = *(uint128_t *)a3;
     v3 = *(uint128_t *)a2;
     v4 = v_fmuladd32x4(v3, v3, v_fneg32x4(v_fmul32x4(v_fadd32x4(v2, v2), *(uint128_u *)a1)));
-    if ((v_fcmp_uge32x4(v4, 0) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+    if (__builtin_expect(!!((v_fcmp_uge32x4(v4, 0) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 0)) {
         v5 = u128(0xbf800000bf800000, 0xbf800000bf800000);
         v6 = u128(0xbf800000bf800000, 0xbf800000bf800000);
     } else {

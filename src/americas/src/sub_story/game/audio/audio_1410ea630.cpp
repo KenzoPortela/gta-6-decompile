@@ -36,7 +36,7 @@ struct class_14647b580 *class_14647b580::vf3(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -51,14 +51,14 @@ void class_14647b580::ctor_2()
     this->vt = ((struct class_14647b580_vtbl *)((void *)&g_14647b580));
     v1 = (void *)this->f0x30_64;
     v2 = this->f0x2c_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = ((char *)(v1)) + 40;
         v4 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 6);
         do {
             *(uint32_u *)(((char *)(v3)) - 12) = 0;
             v5 = ((char *)(v3)) - 8;
             v6 = *(ptr_u *)v5;
-            if (v3 != v6 && v6 != NULL) {
+            if (__builtin_expect(!!(v3 != v6 && v6 != NULL), 0)) {
                 sub_144d9c130(((uint64_t)(v6)));
             }
             *(uint32_u *)(((char *)(v3)) - 16) = 4;

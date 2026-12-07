@@ -24,7 +24,7 @@ void sub_1451d89b0(struct s_1451d89b0_0 *a1)
     if (v1 == (uint64_t)class_1462e6bf0__vf85) {
         class_1462e6bf0__vf85((struct class_1462e6bf0 *)a1); return;
     }
-    if (v1 != (uint64_t)class_1462e68f0__vf85) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_1462e68f0__vf85), 0)) {
         if (v1 != (uint64_t)class_14633e180__vf85_off1) {
             ((fn_t)v1)(a1); return;
         }
@@ -51,7 +51,7 @@ void class_1462e6bf0__vf85(struct class_1462e6bf0 *self)
     uint32_t v4, v6, v7;
     struct s_1451d8a50_32 *v5;
 
-    if (self->f0x15c_16 == 0) {
+    if (__builtin_expect(!!(self->f0x15c_16 == 0), 1)) {
         return;
     }
     v1 = self->f0x128_16;

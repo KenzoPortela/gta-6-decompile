@@ -23,7 +23,7 @@ int32_t class_146401a10::vf2(struct s_14006aff0_33 *a2)
         return 0;
     }
     v1 = (struct s_1403d5710_32 *)this->f0x8_64;
-    if ((uint8_t)sub_144ee2e60(v1, 9) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144ee2e60(v1, 9) != 0), 0)) {
         return 0;
     }
     if ((uint8_t)sub_145146220(((struct s_1400c9040_32 *)(v1->f0xa0_64)), 0) == 0 || this->f0x328_32 == 8) {
@@ -81,7 +81,7 @@ int8_t class_146401a10::sub_1403d5860(struct s_1403d5860_1 *a2)
     uint128_t local_b8;
     uint128_t local_a8;
 
-    if ((int32_t)this->f0x328_32 > 0) {
+    if (__builtin_expect(!!((int32_t)this->f0x328_32 > 0), 0)) {
         v1 = ((char *)((void *)this)) + 32;
         v2 = rcpps(u128(0x4000000040000000, 0x4000000040000000));
         v3 = 1;

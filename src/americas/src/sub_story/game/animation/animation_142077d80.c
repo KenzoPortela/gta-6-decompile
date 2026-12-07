@@ -15,7 +15,7 @@ void sub_142077d80(uint32_t a1, void *a2, struct s_142077d80_2 *a3)
     }
     v1 = a1 + a3->f0x4_32;
     v2 = a1;
-    if (v1 <= a3->f0x0_32) {
+    if (__builtin_expect(!!(v1 <= a3->f0x0_32), 0)) {
         v3 = (void *)a3->f0x8_64;
     } else {
         v3 = (void *)sub_144d9c140(8, (uint64_t)v1 << 3);

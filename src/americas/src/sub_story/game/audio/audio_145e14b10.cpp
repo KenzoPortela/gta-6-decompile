@@ -15,7 +15,7 @@ int8_t class_1465f7140::vf1(uint32_t a2, void *a3)
     this->f0x10_8 = a2;
     this->f0x8_64 = *(uint64_u *)a3;
     this->f0x11_8 = 0;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = 0;

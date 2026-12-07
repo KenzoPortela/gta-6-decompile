@@ -9,7 +9,7 @@ void sub_1419be330(void *a1, uint32_t a2, uint32_t a3)
     void *v1;
 
     v1 = (void *)sub_14165e650(a1, a3, a2);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_145ed02e0(v1); return;
     }
     return;

@@ -24,11 +24,11 @@ void sub_141f8a7a0(struct s_141f8a7a0_0 *a1, uint32_t a2)
     v8 = (v7 >> 16) | v7;
     v9 = v8 + 1;
     if (v2 <= v8) {
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
             sub_144d9c130(v3);
         }
         v10 = a1->f0x18_64;
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             sub_144d9c130(v10);
         }
         v11 = (uint64_t)v9 << 2;

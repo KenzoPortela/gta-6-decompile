@@ -14,7 +14,7 @@ void sub_141a4ec70(struct s_141a4ec70_0 *a1, void *a2, int64_t a3)
     void *v8;
     uint8_t local_58[13];
 
-    if (a3 >= 33) {
+    if (__builtin_expect(!!(a3 >= 33), 0)) {
         for (;;) {
             v1 = (void *)a1 + 32;
             v2 = a1;
@@ -38,7 +38,7 @@ void sub_141a4ec70(struct s_141a4ec70_0 *a1, void *a2, int64_t a3)
                         for (;;) {
                             v10 = (void *)v1 - 32;
                             *(v256_u *)v1 = *(v256_u *)v10;
-                            if (v6 >= *(uint8_t *)((void *)v1 - 51)) {
+                            if (__builtin_expect(!!(v6 >= *(uint8_t *)((void *)v1 - 51)), 1)) {
                                 v1 = v10;
                                 break;
                             }
@@ -57,14 +57,14 @@ void sub_141a4ec70(struct s_141a4ec70_0 *a1, void *a2, int64_t a3)
                 v3 = v3 + 32;
             } while (v3 != 1024);
             a1 = (void *)a1 + 1024;
-            if (a3 > 64) {
+            if (__builtin_expect(!!(a3 > 64), 1)) {
                 a3 = a3 - 32;
             } else {
                 break;
             }
         }
     }
-    if (a1 == a2) {
+    if (__builtin_expect(!!(a1 == a2), 1)) {
         return;
     }
     v12 = (void *)a1 + 32;

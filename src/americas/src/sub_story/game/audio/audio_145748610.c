@@ -9,7 +9,7 @@
 void sub_145748610(struct class_1466beb80 *a1)
 {
     sub_144ecf9d0(a1);
-    if (*(uint32_u *)&g_14abbef40 >= a1->f0x318_32) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14abbef40 >= a1->f0x318_32), 0)) {
         sub_14546c910(a1, (uint32_t)((int32_t)a1->f0xd0_32 >> 25));
     }
     sub_144ecf9b0(); return;

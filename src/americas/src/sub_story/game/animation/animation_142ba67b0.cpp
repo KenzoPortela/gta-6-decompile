@@ -9,7 +9,7 @@
 
 void class_14633bd60::vf3(uint8_t a2, int8_t a3)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2;
     struct s_142ba67b0_32 *v3;
 

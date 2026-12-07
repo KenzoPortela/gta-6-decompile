@@ -19,12 +19,12 @@ void sub_1445863e0(struct s_14456d580_0 *a1, uint64_t a2, struct s_1445863e0_2 *
 
     v1 = a3->f0x0_32;
     *(uint64_u *)&local_6c[4] = a2;
-    local_44 = v1;
     v2 = a3->f0x4_32;
+    local_44 = v1;
     local_48 = v2;
     v3 = a3->f0x8_32;
-    local_50 = v2;
     local_4c = v3;
+    local_50 = v2;
     local_54 = v3;
     v4 = a3->f0xc_32;
     *(uint32_u *)local_6c = v1;

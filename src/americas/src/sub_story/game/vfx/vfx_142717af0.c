@@ -52,7 +52,7 @@ void *sub_142717b20(struct s_142717b20_0 *a1, struct s_142717b20_1 *a2, struct s
     struct s_142717b20_32 *v3;
 
     v1 = a1->f0xc4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return NULL;
     }
     v2 = 0;
@@ -342,7 +342,7 @@ void sub_142717db0(struct s_142717db0_0 *a1, struct s_142717db0_1 *a2, void *a3)
             }
             v72 = *(uint32_u *)&local_1088[20];
             v73 = *(ptr_u *)&local_1088[24];
-            if (v72 != 0) {
+            if (__builtin_expect(!!(v72 != 0), 1)) {
                 memcpy(v71, v73, (uint64_t)v72 << 4);
                 v73 = *(ptr_u *)&local_1088[24];
             }
@@ -356,7 +356,7 @@ void sub_142717db0(struct s_142717db0_0 *a1, struct s_142717db0_1 *a2, void *a3)
         if (v70 == 0) goto continue_b87;
         v74 = (void *)v67->f0x0_64;
         v75 = v74 + ((uint64_t)v70 << 2);
-        if ((*(uint8_t *)&local_11a8[36] & 1) == 0) {
+        if (__builtin_expect(!!((*(uint8_t *)&local_11a8[36] & 1) == 0), 0)) {
             do {
                 v76 = *(ptr_u *)&local_11a8[56];
                 v77 = *(uint32_u *)v74;
@@ -383,8 +383,8 @@ void sub_142717db0(struct s_142717db0_0 *a1, struct s_142717db0_1 *a2, void *a3)
                     *(uint16_u *)(v86 + 4) = v85;
                     *(ptr_u *)(v86 + 8) = v78;
                 }
-                *(uint32_u *)&local_11a8[32] = *(uint32_u *)&local_11a8[32] + 1;
                 v87 = (void *)v78->f0x0_64;
+                *(uint32_u *)&local_11a8[32] = *(uint32_u *)&local_11a8[32] + 1;
                 v88 = v85 + 1;
                 *(uint32_u *)&local_11a8[40] = v88;
                 v89 = VTCALL(v87, 2)(v78, v88);
@@ -424,14 +424,14 @@ void sub_142717db0(struct s_142717db0_0 *a1, struct s_142717db0_1 *a2, void *a3)
                 v104 = *(ptr_u *)&local_1088[24];
                 *(uint32_u *)&local_1088[20] = v103 + 1;
                 v105 = *(uint32_u *)&local_11a8[40];
-                if (v104 != NULL) {
+                if (__builtin_expect(!!(v104 != NULL), 0)) {
                     v106 = v104 + ((uint64_t)v103 << 4);
                     *(uint32_u *)v106 = v101;
                     *(uint16_u *)(v106 + 4) = v105;
                     *(ptr_u *)(v106 + 8) = v94;
                 }
-                *(uint32_u *)&local_11a8[32] = *(uint32_u *)&local_11a8[32] + 1;
                 v107 = (void *)v94->f0x0_64;
+                *(uint32_u *)&local_11a8[32] = *(uint32_u *)&local_11a8[32] + 1;
                 v108 = v105 + 1;
                 *(uint32_u *)&local_11a8[40] = v108;
                 v109 = VTCALL(v107, 2)(v94, v108);
@@ -477,7 +477,7 @@ void sub_142717db0(struct s_142717db0_0 *a1, struct s_142717db0_1 *a2, void *a3)
             if (v116 == 0) goto continue_b122;
             v120 = (void *)v113->f0x18_64;
             v121 = v120 + ((uint64_t)v116 << 3);
-            if ((*(uint8_t *)&local_11a8[36] & 1) == 0) {
+            if (__builtin_expect(!!((*(uint8_t *)&local_11a8[36] & 1) == 0), 0)) {
                 do {
                     v122 = *(ptr_u *)v120;
                     v123 = VCALL(v122, 2)(v122);
@@ -502,8 +502,8 @@ void sub_142717db0(struct s_142717db0_0 *a1, struct s_142717db0_1 *a2, void *a3)
                         *(uint16_u *)(v130 + 4) = v124;
                         *(ptr_u *)(v130 + 8) = v122;
                     }
-                    *(uint32_u *)&local_11a8[32] = *(uint32_u *)&local_11a8[32] + 1;
                     v131 = (void *)v122->f0x0_64;
+                    *(uint32_u *)&local_11a8[32] = *(uint32_u *)&local_11a8[32] + 1;
                     v132 = v124 + 1;
                     *(uint32_u *)&local_11a8[40] = v132;
                     v133 = VTCALL(v131, 2)(v122, v129, v132);
@@ -543,8 +543,8 @@ void sub_142717db0(struct s_142717db0_0 *a1, struct s_142717db0_1 *a2, void *a3)
                         *(uint16_u *)(v147 + 4) = v146;
                         *(ptr_u *)(v147 + 8) = v136;
                     }
-                    *(uint32_u *)&local_11a8[32] = *(uint32_u *)&local_11a8[32] + 1;
                     v148 = (void *)v136->f0x0_64;
+                    *(uint32_u *)&local_11a8[32] = *(uint32_u *)&local_11a8[32] + 1;
                     v149 = v146 + 1;
                     *(uint32_u *)&local_11a8[40] = v149;
                     v150 = VTCALL(v148, 2)(v136, v149);
@@ -656,8 +656,8 @@ void sub_142717db0(struct s_142717db0_0 *a1, struct s_142717db0_1 *a2, void *a3)
             v170->f0xac_32 = v194;
             *(uint32_u *)&local_11a8[88] = v194;
             v195 = ~v169->f0x50_32 & *(uint32_u *)&local_11a8[84];
-            v196 = *(uint32_u *)&local_11a8[40];
             v170->f0xb0_32 = v195;
+            v196 = *(uint32_u *)&local_11a8[40];
             *(uint32_u *)&local_11a8[84] = v195;
             *(uint32_u *)&local_11a8[40] = ~v169->f0x54_32 & v196;
             v197 = *(uint32_u *)&local_11a8[40];

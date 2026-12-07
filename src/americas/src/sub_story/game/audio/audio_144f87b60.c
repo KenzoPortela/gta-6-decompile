@@ -9,7 +9,7 @@ int32_t sub_144f87b60(void *a1, uint32_t a2, uint32_t a3, uint32_t a4)
 
     v1 = a4;
     v2 = sub_144f87b90(a1, a2, a3, 2);
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v1 = (v1 & 0xffffffffffffff00) | *(uint8_t *)v2;
     }
     return v1;

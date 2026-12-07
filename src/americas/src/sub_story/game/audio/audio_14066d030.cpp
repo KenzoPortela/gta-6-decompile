@@ -89,7 +89,7 @@ void class_14633e640::dtor()
     self->f0x20_64 = (uint64_t)&g_14633e670;
     sub_14066d270(self);
     ((struct class_1466fe010 *)((struct class_1466fe010 *)((uint64_t)self + 168)))->dtor();
-    if (self->f0x6a_16 != 0) {
+    if (__builtin_expect(!!(self->f0x6a_16 != 0), 0)) {
         v1 = self->f0x60_64;
         if (v1 != 0) {
             sub_144d9c130(v1);
@@ -171,7 +171,7 @@ struct class_14633e640 *class_14633e640::ctor(struct s_14066d2e0_1 *a2)
     *(uint128_t *)v1 = 0;
     v2 = (struct s_14066d2e0_32 *)a2->f0x48_64;
     this->f0x94_32 = 0x1ffff;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = v2->f0x30_8;
         v4 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v3 << 3))));
         v5 = (uint32_t)(((uint64_t)v2 - v4->f0x0_64) / v4->f0x8_32) & 0x1ffff;

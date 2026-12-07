@@ -115,8 +115,8 @@ struct class_1462c97f0 *class_1462c97f0::vf1()
         v2 = *(v256_u *)(((char *)((void *)this)) + 192);
         *(v256_u *)(((char *)((void *)v1)) + 160) = *(v256_u *)(((char *)((void *)this)) + 160);
         *(v256_u *)(((char *)((void *)v1)) + 192) = v2;
-        v1->f0xe0_64 = this->f0xe0_64;
         v1->f0x10_32 = 384;
+        v1->f0xe0_64 = this->f0xe0_64;
     }
     return v1;
 }

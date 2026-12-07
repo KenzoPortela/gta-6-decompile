@@ -15,13 +15,13 @@ int8_t class_1464fe210::vf4(struct s_14004dc20_0 *a2)
     struct s_141af1ce0_32 *v1;
     uint8_t v2, v5;
     struct s_141af1ce0_33 *v3, *v4;
-    uint32_t v6;
+    int32_t v6;
     uint64_t v7;
     struct s_141af1d60_0 *v8;
     uint32_t local_1c;
 
     v1 = (struct s_141af1ce0_32 *)sub_144e6ea00(a2, this->f0x10_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = (struct s_141af1ce0_33 *)sub_144f68b80(v1->f0x9c_32);

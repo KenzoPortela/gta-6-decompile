@@ -18,7 +18,7 @@ struct s_141a9b270_0 *sub_141a9b270(struct s_141a9b270_0 *a1)
     *(uint64_u *)a1 = 0;
     *(uint64_u *)((void *)a1 + 8) = 0x100000000;
     a1->f0x10_32 = 0xbf800000;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {

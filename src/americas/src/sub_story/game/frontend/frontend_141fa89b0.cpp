@@ -15,7 +15,7 @@ uint64_t class_146504a00::vf3(struct s_141fa89b0_1 *a2)
 
     if ((uint64_t)a2 + 48 != (uint64_t)&self->f0x18_32) {
         v1 = self->f0x1c_32;
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             v2 = (void *)self->f0x20_64;
             v3 = (uint64_t)v1 << 4;
             v4 = 0;
@@ -67,12 +67,12 @@ uint64_t class_146504a00::vf3(struct s_141fa89b0_1 *a2)
                 v17 = (uint64_t)v15 << 3;
                 v18 = (void *)sub_144d9c140(4, v17);
                 *(ptr_u *)(((char *)(v13)) + 8) = v18;
-                if (v18 == NULL) {
+                if (__builtin_expect(!!(v18 == NULL), 0)) {
                     __trap("bp");
                 }
                 *(uint32_u *)v13 = v15;
-                if (v15 != 1) {
-                    if (v15 == 2) {
+                if (__builtin_expect(!!(v15 != 1), 0)) {
+                    if (__builtin_expect(!!(v15 == 2), 0)) {
                         *(uint128_u *)v18 = *(uint128_u *)v16;
                     } else {
                         memcpy(v18, v16, v17);
@@ -100,7 +100,7 @@ uint64_t class_146504a00::vf3(struct s_141fa89b0_1 *a2)
     v22 = (uint64_t)v20 << 3;
     if (self->f0x8_32 < v20) {
         v23 = self->f0x10_64;
-        if (v23 != 0) {
+        if (__builtin_expect(!!(v23 != 0), 0)) {
             sub_144d9c130(v23);
         }
         self->f0x10_64 = 0;

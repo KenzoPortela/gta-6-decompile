@@ -19,8 +19,8 @@ uint64_t class_1463cd210::vf10(uint64_t a2, void *a3, void *a4, uint32_t a5, uin
     v3 = a5;
     v4 = a6;
     this->vt->vf15(this, 2, a7, 0);
-    this->f0x1617_8 = v1;
     this->f0x161c_8 = v2;
+    this->f0x1617_8 = v1;
     v5 = (uint64_t)(uint32_t)(~(v3 >> 31) & v3) << 2;
     v6 = ((struct s_1412c9640_32 *)(((char *)((void *)this)) + 16));
     v7 = 0;

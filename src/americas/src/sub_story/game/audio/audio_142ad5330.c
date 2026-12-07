@@ -17,7 +17,7 @@ int8_t sub_142ad5330(void *a1, uint64_t a2, struct s_142ad5330_2 *a3)
     uint128_t local_18;
 
     v1 = (struct s_142ad5330_32 *)a3->f0x0_64;
-    if ((uint64_t)v1 != 0xdd67b85d5b973470 && (uint64_t)v1 != 0x1beed6bac0323ac3 && (a3->f0x14_8 & 1) == 0) {
+    if (__builtin_expect(!!((uint64_t)v1 != 0xdd67b85d5b973470 && (uint64_t)v1 != 0x1beed6bac0323ac3 && (a3->f0x14_8 & 1) == 0), 0)) {
         return 1;
     }
     v2 = a3->f0xc_64;

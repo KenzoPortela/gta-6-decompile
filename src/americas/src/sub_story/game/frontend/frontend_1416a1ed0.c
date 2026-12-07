@@ -73,8 +73,8 @@ void sub_1416a1f10(void *a1, struct s_1416a1f10_1 *a2, uint64_t a3)
                 if (*(uint32_u *)&local_c8[44] != v13) {
                     if (*(uint8_t *)*(uint64_u *)&local_c8[56] != 0 || (v10->f0x15_8 & 0x40) == 0) {
                         if (*(uint32_u *)(*(uint64_u *)&local_c8[48] + 16) == v13) {
-                            *(uint8_t *)*(uint64_u *)&local_c8[80] = 1;
                             v12 = v10->f0x20_32;
+                            *(uint8_t *)*(uint64_u *)&local_c8[80] = 1;
                         }
                     }
                 }

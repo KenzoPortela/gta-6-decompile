@@ -12,7 +12,7 @@ void *sub_141fcdab0(void)
     uint64_t v7, v8, v11;
 
     v1 = *(uint32_u *)&g_147c1cf9c;
-    if (v1 == *(uint32_u *)&g_147c1cf98) {
+    if (__builtin_expect(!!(v1 == *(uint32_u *)&g_147c1cf98), 0)) {
         v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         if (v2 < 129) {
             v3 = v1;

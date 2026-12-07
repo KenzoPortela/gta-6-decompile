@@ -13,14 +13,14 @@ void sub_140a8f2a0(struct s_140a8f2a0_0 *a1)
 
     a1->f0xc0_8 = a1->f0xc0_8 | 2;
     v1 = a1->f0x68_32;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         v2 = 0;
         v3 = v1;
         for (;;) {
             v4 = *(ptr_u *)((void *)a1 + (v2 << 3) + 32);
-            if (v4 != NULL) {
+            if (__builtin_expect(!!(v4 != NULL), 0)) {
                 if ((v4->f0xc0_8 & 6) == 0) {
-                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 6))(v4, 0, 0, local_24)   == 0) {
+                    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v4, 6))(v4, 0, 0, local_24)   == 0), 0)) {
                         VCALL(v4, 6)(v4, 1, 0, local_24);
                     }
                     v3 = a1->f0x68_32;

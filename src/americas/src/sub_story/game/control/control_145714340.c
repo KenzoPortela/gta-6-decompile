@@ -17,7 +17,7 @@ void sub_145714340(struct s_145714340_0 *a1)
 
     a1->f0xcc_32 = 0;
     v1 = (struct s_145714340_32 *)sub_140d914c0(*(uint64_u *)&g_149dc5c30 + 104, a1->f0x70_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = v1->f0x20_32;

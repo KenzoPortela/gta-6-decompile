@@ -9,7 +9,7 @@ void sub_1413c3090(struct s_1413c3090_0 *a1, struct s_1413c3090_1 *a2, int32_t a
     uint32_t v1, v2, v4;
     uint16_t v3;
 
-    if ((int32_t)a2->f0x7e4_32 >= a3) {
+    if (__builtin_expect(!!((int32_t)a2->f0x7e4_32 >= a3), 1)) {
         return;
     }
     a2->f0x7e4_32 = a3;

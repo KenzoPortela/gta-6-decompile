@@ -202,12 +202,12 @@ void sub_1418ce1b0(struct s_1418ce1b0_0 *a1)
                 sub_144d9c130(v25);
             }
             a1->f0x8_64 = v22;
-            a1->f0x0_32 = v23;
             v21 = a1->f0x4_32;
+            a1->f0x0_32 = v23;
         }
     } else {
         v22 = a1->f0x8_64;
-        if (a1->f0x4_32 != 0) {
+        if (__builtin_expect(!!(a1->f0x4_32 != 0), 0)) {
             v32 = (struct s_1418ce1b0_33 *)sub_145eb5140(a1, v22);
             v33 = *(v256_u *)local_6c;
             *(v256_u *)&local_a0[13] = *(v256_u *)&local_6c[9];

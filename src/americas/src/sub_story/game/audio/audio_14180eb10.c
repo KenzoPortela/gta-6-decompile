@@ -30,7 +30,7 @@ void sub_14180eb20(void *a1)
     uint8_t local_28[16];
 
     v1 = *(ptr_u *)a1;
-    if ((uint8_t)sub_142523e70(v1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_142523e70(v1) != 0), 0)) {
         return;
     }
     v2 = (struct s_14180eb20_33 *)v1->f0x780_64;

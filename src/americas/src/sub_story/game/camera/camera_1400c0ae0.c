@@ -12,7 +12,7 @@ int8_t sub_1400c0ae0(struct s_1400c0ae0_0 *a1, uint8_t a2, uint128_t a3, uint128
     struct s_1400c0ae0_32 *v3;
     uint128_t v4;
     uint64_t v7;
-    int32_t v9, v10;
+    uint32_t v9, v10;
     uint32_t v11;
     uint128_t local_98;
     uint128_t local_88;
@@ -25,12 +25,12 @@ int8_t sub_1400c0ae0(struct s_1400c0ae0_0 *a1, uint8_t a2, uint128_t a3, uint128
     *(uint128_t *)v3 = *(uint128_t *)local_78;
     *(uint32_u *)local_78 = 0;
     ((void (*)(FD_ANYARGS))sub_144f55b90)(a1, v3, a3, a4, local_78,   &v4);
-    *(float_u *)v2 = *(float_u *)v2 + *(float_u *)local_78;
     v5 = (void *)a1->f0x8_64;
+    *(float_u *)v2 = *(float_u *)v2 + *(float_u *)local_78;
     local_88 = *(uint128_t *)v3;
     sub_144f559b0(v5, &local_88);
     v6 = (void *)a1->f0x8_64;
-    if ((a2 & 2) != 0) {
+    if (__builtin_expect(!!((a2 & 2) != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_1400c0890)(v6, *(uint32_u *)((uint64_t)v1 + 0x1df2f8), v3->f0x8_32,   &v7);
         if ((uint8_t)v7 == 0) {
             return 0;

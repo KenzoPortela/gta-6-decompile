@@ -19,8 +19,8 @@ struct class_1463998b0 *class_1463998b0::ctor_3(struct class_1463998b0 *a2)
     this->f0x5c_32 = a2->f0x5c_32;
     *(uint128_t *)(((char *)((void *)this)) + 96) = 0;
     this->f0x70_64 = 0x1ffff;
-    this->f0x78_64 = 0x7f7fffff;
     this->f0x80_32 = a2->f0x80_32;
+    this->f0x78_64 = 0x7f7fffff;
     this->f0x84_32 = a2->f0x84_32;
     this->f0x88_32 = a2->f0x88_32;
     this->f0x90_32 = 0;

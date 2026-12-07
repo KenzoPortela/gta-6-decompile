@@ -13,7 +13,7 @@ void class_1467088d0::vf3(struct s_14003d350_40 *a2, uint8_t a3)
     struct s_144c3f6f0_32 *v1;
     struct s_144c3f6f0_33 *v2;
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         v1 = (struct s_144c3f6f0_32 *)sub_144eae890(a2->f0x110_32);
         if (v1 != NULL) {
             v2 = (struct s_144c3f6f0_33 *)sub_144e726b0(v1->f0x9c_32);

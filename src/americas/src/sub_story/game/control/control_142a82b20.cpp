@@ -21,7 +21,7 @@ uint64_t sub_142a82b20(struct s_142a82b80_0 *a1, void *a2, struct s_141998470_0 
 
     v1 = sub_142a82b70(a1, a6);
     *(uint64_u *)a2 = v1;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return sub_142a82b80(a1, a2, a3, a4, a5, a6);
     }
     return v1;

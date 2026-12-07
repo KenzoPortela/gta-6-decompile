@@ -19,7 +19,7 @@ void *sub_1417f1cd0(struct s_1417f1cd0_0 *a1, uint32_t a2)
     if (v1 == NULL) {
         return NULL;
     }
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         v2 = 112;
     } else if (a2 != 2) {
         v2 = 120;

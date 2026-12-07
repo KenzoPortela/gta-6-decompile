@@ -13,7 +13,7 @@ void sub_145f1c170(struct s_145f1c170_0 *a1, uint64_t a2, uint64_t a3)
     struct s_145189ef0_0 *v3;
 
     v1 = a1->f0x8_64;
-    if (v1 > a3) {
+    if (__builtin_expect(!!(v1 > a3), 0)) {
         v2 = (void *)a1->f0x0_64;
         do {
             v3 = *(ptr_u *)(v2 + (v1 << 3) - 8);
@@ -28,7 +28,7 @@ void sub_145f1c170(struct s_145f1c170_0 *a1, uint64_t a2, uint64_t a3)
         }
         v4 = a3;
     } else {
-        if (a1->f0x10_64 >= a3) {
+        if (__builtin_expect(!!(a1->f0x10_64 >= a3), 1)) {
             a1->f0x8_64 = a3;
             return;
         }

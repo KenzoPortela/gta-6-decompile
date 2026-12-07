@@ -150,8 +150,8 @@ void class_14647d6c0::ctor_2()
     v4 = *(uint32_u *)(this->f0x20_64 + 8);
     v5 = (uint64_t)v4 * 0x9ddfea08eb382d69 + 0x7927fb4e8c3fbc99;
     v6 = ((v5 >> 47) ^ v5) * 0x9ddfea08eb382d69;
-    v7 = (void *)v1->f0x36a0_64;
     v8 = ((v6 >> 47) ^ v6) * 0xeb382d69;
+    v7 = (void *)v1->f0x36a0_64;
     v9 = (uint8_t)v8 & 0x7f;
     v10 = v8 >> 7;
     for (;;) {
@@ -159,7 +159,7 @@ void class_14647d6c0::ctor_2()
         v12 = ((char *)(v7)) + (uint64_t)v11 * 400;
         v13 = *(uint128_t *)v12;
         v14 = movemask8x16(v_eq8x16(v13, v_shuffle8x16(v9, v9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v14 != 0) {
+        if (__builtin_expect(!!(v14 != 0), 0)) {
             v15 = ((char *)(v12)) + 16;
             v16 = (uint16_t)v14;
             for (;;) {

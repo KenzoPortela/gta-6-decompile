@@ -122,7 +122,7 @@ void sub_144d93770(uint64_t a1, struct s_144d93770_1 *a2)
                                 v18 = *(ptr_u *)v17;
                             }
                             *(uint32_u *)(v16 + 12) = 0;
-                            if (v18 != NULL) {
+                            if (__builtin_expect(!!(v18 != NULL), 0)) {
                                 sub_144d9c130(v18);
                             }
                             *(uint32_u *)v19 = 0;

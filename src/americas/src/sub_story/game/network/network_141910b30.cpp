@@ -19,7 +19,7 @@ void sub_141910b40(struct class_14647e040 *a1)
 
     v1 = (void *)a1->f0x40_64;
     v2 = a1->f0x3c_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 << 3;
         v4 = 0;
         do {
@@ -32,7 +32,7 @@ void sub_141910b40(struct class_14647e040 *a1)
         v1 = (void *)a1->f0x40_64;
     }
     a1->f0x3c_32 = 0;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     a1->f0x40_64 = 0;

@@ -34,7 +34,7 @@ int8_t sub_1416e6460(struct s_1416e6460_0 *a1)
         v6 = sub_144f3aef0(*(uint32_u *)(v5 + v3 * v2->f0x8_32 + 156));
         if (v6 != 0) {
             v7 = sub_1450e52e0(v6 + 16, 48);
-            if ((uint32_t)v7 != 0) {
+            if (__builtin_expect(!!((uint32_t)v7 != 0), 0)) {
                 return a1->f0xc4_32 < (uint32_t)v7;
             }
         }

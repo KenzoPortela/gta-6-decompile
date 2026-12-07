@@ -14,13 +14,13 @@ void sub_140117880(struct s_140117880_0 *a1, double a2, void *a3, struct s_14011
     struct s_140117880_33 *v9;
 
     v1 = (struct s_140117880_34 *)a5;
-    if (a3 == NULL || a4 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL || a4 == NULL), 0)) {
         *(uint128_u *)&a1->f0x50_64 = 0;
     } else {
         v2 = *(double_u *)a3;
         v3 = sub_1401179a0(a4);
         v4 = (struct s_140117880_32 *)a4->f0x2f0_64;
-        if (v4 == NULL || v4->f0x8_32 != a1->f0x38_32) {
+        if (__builtin_expect(!!(v4 == NULL || v4->f0x8_32 != a1->f0x38_32), 0)) {
             v5 = f64_min_x86(a2, as_f64((uint64_t)v3) - v2) + a1->f0x50_f64;
             a1->f0x50_f64 = v5;
             v6 = 88;
@@ -40,7 +40,7 @@ void sub_140117880(struct s_140117880_0 *a1, double a2, void *a3, struct s_14011
             return;
         }
         v9 = (struct s_140117880_33 *)v1->f0x2f0_64;
-        if (v9 != NULL) {
+        if (__builtin_expect(!!(v9 != NULL), 0)) {
             if (v9->f0x8_32 == a1->f0x38_32) {
                 a1->f0x58_f64 = f64_max_x86(0.0, v8 - v1->f0x80_f64) + v7;
                 a1->f0x50_64 = 0;

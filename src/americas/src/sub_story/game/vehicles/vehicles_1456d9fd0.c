@@ -76,7 +76,7 @@ int8_t sub_1456da190(struct s_1456da190_0 *a1, struct s_1456da190_1 *a2)
     uint8_t v12;
 
     v1 = a1->f0x0_32;
-    if (v1 != 0x1ffff) {
+    if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
         v2 = *(ptr_u *)&g_14abbe8c8;
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
@@ -97,7 +97,7 @@ int8_t sub_1456da190(struct s_1456da190_0 *a1, struct s_1456da190_1 *a2)
         v9 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2));
         if ((~v9 & v7->f0x30_32) == 0 && (v9 & 0x7fe0000) == (v6 & 0xfffe0000)) {
             v10 = v8 * v7->f0x8_32 + v7->f0x0_64;
-            if (v5 == v10 && a1->f0x4_32 == a2->f0x4_32) {
+            if (__builtin_expect(!!(v5 == v10 && a1->f0x4_32 == a2->f0x4_32), 0)) {
                 v11 = a1->f0x8_32;
                 v12 = v11 == a2->f0x8_32;
             } else {

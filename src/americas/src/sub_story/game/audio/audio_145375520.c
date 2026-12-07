@@ -82,7 +82,7 @@ void sub_145375520(struct s_145375520_0 *a1)
                 sub_1409519a0(sub_144da31b0(v21), 1, 0x7585d45d);
             }
             v23 = (struct s_145375520_35 *)sub_144da31b0(v8);
-            if (v23 != NULL) {
+            if (__builtin_expect(!!(v23 != NULL), 0)) {
                 *(uint16_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)v23->f0x7e_8 * 0x8ad0 + 0x8ac0) + v23->f0xd4_16 * *(uint32_u *)&g_14ab73a8c + 1574) = 3000;
                 sub_1409519a0(sub_144da31b0(v8), 1, 0x7585d45d);
             }
@@ -91,18 +91,18 @@ void sub_145375520(struct s_145375520_0 *a1)
             sub_1453758b0(v11, 0.0001f, 1);
             v12 = v12 + 16;
             v13 = v13 + 48;
-            v14 = v14 + 48;
             v15 = v15 + 48;
+            v14 = v14 + 48;
             v16 = v16 - 1;
         } while (v16 != 0);
         v3 = v3 + 1;
         v4 = v4 + 144;
-        v5 = v5 + 144;
         v6 = v6 + 144;
+        v5 = v5 + 144;
         v7 = v7 + 48;
     } while (v3 != 4);
     v24 = (struct s_1409519a0_0 *)sub_144da31b0((void *)a1 + 7120);
-    if (v24 != NULL) {
+    if (__builtin_expect(!!(v24 != NULL), 0)) {
         sub_1409519a0(v24, 1, 0x7585d45d); return;
     }
     return;

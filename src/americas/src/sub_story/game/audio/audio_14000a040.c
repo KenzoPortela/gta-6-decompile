@@ -18,13 +18,13 @@ void *sub_14000a040(struct s_14000a040_0 *a1, uint32_t a2, uint8_t a3)
 
     v1 = *(uint8_t *)&g_14abbe2e0;
     v2 = *(ptr_u *)&g_14a958670;
-    *(uint32_u *)&local_58[8] = a1->f0x2d278_32;
     *(ptr_u *)local_58 = (void *)&g_14638d890;
+    *(uint32_u *)&local_58[8] = a1->f0x2d278_32;
     v3 = *(uint128_u *)((void *)a1 + 0x2d280);
     *(uint128_u *)&local_58[28] = *(uint128_u *)((void *)a1 + 0x2d28c);
-    *(uint128_u *)&local_58[16] = v3;
     v4 = a1->f0x2d1dc_64;
-    if (v1 != 0) {
+    *(uint128_u *)&local_58[16] = v3;
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v5 = 0;
     } else if ((uint8_t)sub_144f7b6a0() != 0) {
         v5 = 0;

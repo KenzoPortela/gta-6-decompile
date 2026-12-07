@@ -71,8 +71,8 @@ void sub_14168b6f0(struct class_1462061c0 *a1, void *a2)
     v19 = v_fmin_x86_32x4(v18, v16);
     v20 = v_fmax_x86_32x4(v18, v17);
     *(uint128_t *)v13 = v19;
-    *(uint128_t *)v14 = v20;
     v21 = *(uint128_t *)v2;
+    *(uint128_t *)v14 = v20;
     v22 = v_fmin_x86_32x4(v21, v19);
     v23 = v_fmax_x86_32x4(v21, v20);
     *(uint128_t *)v13 = v22;

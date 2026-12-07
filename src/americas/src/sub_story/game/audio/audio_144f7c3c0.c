@@ -11,14 +11,14 @@ void sub_144f7c3c0(void *a1, uint32_t a2)
     void *v3;
 
     v1 = *(uint64_u *)&g_149e1dac0;
-    if (v1 <= (uint64_t)a1) {
+    if (__builtin_expect(!!(v1 <= (uint64_t)a1), 0)) {
         if (v1 + *(uint64_u *)&g_149e1dac8 > (uint64_t)a1) goto L_b2;
     }
     v2 = *(uint64_u *)&g_149e1dad0;
     if (v2 <= (uint64_t)a1) {
         if (v2 + *(uint64_u *)&g_149e1dac8 > (uint64_t)a1) goto L_b2;
     }
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return;
     }
     v3 = a1 - 16;

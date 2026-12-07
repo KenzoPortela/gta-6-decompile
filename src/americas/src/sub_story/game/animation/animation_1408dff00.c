@@ -91,7 +91,7 @@ void sub_1408dff00(struct s_1408dff00_0 *a1, uint32_t a2)
         v33 = a1->f0x0_32 - 1;
         v34 = v33 & v31;
         v35 = (void *)(v32 + v34 * 24);
-        if (*(uint32_u *)v35 != 0) {
+        if (__builtin_expect(!!(*(uint32_u *)v35 != 0), 0)) {
             v36 = (void *)(v32 + 24);
             do {
                 v34 = ((uint32_t)(((uint64_t)v36 + v34 * 24 - v32) >> 3) * 0xaaaaaaab) & v33;

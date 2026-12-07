@@ -9,7 +9,7 @@ void sub_1455c9530(struct s_1455c9530_0 *a1, void *a2, int32_t a3)
     uint64_t v1, v13;
     v256_t v2, v3, v14, v15;
     uint128_t v4, v5, v6, v7, v12;
-    int32_t v8;
+    uint32_t v8;
     void *v9, *v11;
     int16_t v10;
     uint8_t local_48[48];
@@ -23,8 +23,8 @@ void sub_1455c9530(struct s_1455c9530_0 *a1, void *a2, int32_t a3)
         v6 = trunc128_256(v2);
         v7 = extract128_256(v2, 128);
     } else {
-        v8 = a1->f0x1d8_32;
         v9 = (void *)a1->f0x0_64;
+        v8 = a1->f0x1d8_32;
         v10 = *(uint16_u *)(v9 + (int64_t)v8 * 96 + ((int64_t)a3 << 1) + 48);
         if (v10 == -1) {
             sub_144da5ae0(a1, local_48, (uint32_t)a3);

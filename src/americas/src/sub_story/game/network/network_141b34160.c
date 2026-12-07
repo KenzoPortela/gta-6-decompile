@@ -13,7 +13,7 @@ void sub_141b34160(void *a1, void *a2, uint64_t a3)
     int64_t v5, v58, v59, v62, v63, v65, v68, v70, v71, v72, v73, v76;
 
     v1 = (uint64_t)a2 - (uint64_t)a1;
-    if ((int64_t)v1 > 256) {
+    if (__builtin_expect(!!((int64_t)v1 > 256), 0)) {
         if ((int64_t)a3 >= 1) {
             v2 = a2;
             do {
@@ -150,8 +150,8 @@ void sub_141b34160(void *a1, void *a2, uint64_t a3)
                         if (v44 >= v45) {
                             if (v44 > v45) goto L_141b3437d;
                             if (v41 != v42) {
-                                v46 = *(uint64_u *)v42;
                                 *(uint64_u *)v42 = v45;
+                                v46 = *(uint64_u *)v42;
                                 *(uint64_u *)v41 = v46;
                             }
                             v42 = v42 + 8;
@@ -168,11 +168,11 @@ void sub_141b34160(void *a1, void *a2, uint64_t a3)
                             if (v49 >= v47) {
                                 if (v49 > v47) break;
                                 v50 = v9 - 8;
-                                if (v43 == v9) {
+                                if (__builtin_expect(!!(v43 == v9), 1)) {
                                     v9 = v50;
                                 } else {
-                                    v51 = *(uint64_u *)v50;
                                     *(uint64_u *)v50 = v49;
+                                    v51 = *(uint64_u *)v50;
                                     *(uint64_u *)v48 = v51;
                                     v9 = v50;
                                 }
@@ -259,7 +259,7 @@ void sub_141b34160(void *a1, void *a2, uint64_t a3)
                 *(uint64_u *)(a1 + (v58 << 3)) = *(uint64_u *)(a1 + (v1 & 0xfffffffffffffff8) - 8);
                 v62 = v57;
             }
-            if (v62 >= v59) {
+            if (__builtin_expect(!!(v62 >= v59), 0)) {
                 for (;;) {
                     v65 = (v62 - 1) >> 1;
                     v66 = *(uint64_u *)(a1 + (v65 << 3));
@@ -333,7 +333,7 @@ L_b1:
         return;
     }
     v78 = a1 + 8;
-    if (v78 == a2) {
+    if (__builtin_expect(!!(v78 == a2), 1)) {
         return;
     }
     v79 = a1;

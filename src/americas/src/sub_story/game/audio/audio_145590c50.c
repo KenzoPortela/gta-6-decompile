@@ -18,11 +18,11 @@ int32_t sub_145590c50(struct s_145590c50_0 *a1, int16_t a2)
 
     v1 = *(uint64_u *)(a1->f0x78_64 + 104) + (uint64_t)(uint32_t)a2 * 40;
     v2 = *(uint32_u *)(v1 + 28);
-    if (v2 < 1) {
+    if (__builtin_expect(!!(v2 < 1), 1)) {
         v3 = (rdi & 0xffffffffffffff00) | 1;
     } else {
         v4 = (struct s_145590c50_33 *)a1->f0x0_64;
-        if (a1->f0x71_8 != 0) {
+        if (__builtin_expect(!!(a1->f0x71_8 != 0), 0)) {
             v5 = 0;
             v3 = 0;
             for (;;) {

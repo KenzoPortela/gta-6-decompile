@@ -6,7 +6,7 @@
 
 void class_1465f7460::vf10(void *a2)
 {
-    uint8_t v1;
+    int8_t v1;
     void *v2, *v4, *v6;
     uint64_t v3, v5;
     float v7, v8, v9;

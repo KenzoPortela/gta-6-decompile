@@ -84,8 +84,8 @@ struct class_146370910 *class_146370910::ctor()
     v5 = ((char *)((void *)this)) + 0x9380;
     this->f0x9350_32 = 0;
     this->f0x9370_64 = (uint64_t)v5;
-    this->f0x9360_64 = 16;
     *(uint64_u *)v5 = 0x8080808080808080;
+    this->f0x9360_64 = 16;
     *(uint64_u *)(((char *)(v5)) + 8) = 0x8080808080808080;
     *(uint64_u *)(((char *)((void *)this)) + 0x9490) = 0x8080808080808080;
     *(uint64_u *)(((char *)((void *)this)) + 0x9498) = 0x8080808080808080;
@@ -145,8 +145,8 @@ struct class_146370910 *class_146370910::ctor()
     v9 = 0;
     do {
         v10 = v2->vt->vf1__purecall(v2);
-        v11 = v9 + 1;
         v2->f0x90_32 = (uint32_t)v9 | ((uint32_t)v10 << 30);
+        v11 = v9 + 1;
         v2 = ((struct class_146661740 *)(((char *)((void *)v2)) + 288));
         v9 = v11;
     } while (v9 < (int32_t)this->f0x9350_32);
@@ -315,7 +315,7 @@ void sub_140a4e3c0(struct s_140a4e3c0_0 *a1, void *a2)
         v5 = (uint64_t)v1 << 3;
         v4 = (void *)sub_144d9c140(8, v5 + 128);
         memcpy(v4, v2, v5);
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             sub_144d9c130(((uint64_t)(v2)));
         }
         a1->f0x12_16 = v1 + 16;

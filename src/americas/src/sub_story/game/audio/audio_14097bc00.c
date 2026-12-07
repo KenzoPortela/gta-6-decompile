@@ -20,14 +20,14 @@ struct s_14097bc00_16 *sub_14097bc00(struct s_14097bc00_0 *a1, void *a2)
     uint128_t local_108;
     uint8_t local_f8[96];
 
-    if ((a1->f0x26e_8 & 2) != 0) {
+    if (__builtin_expect(!!((a1->f0x26e_8 & 2) != 0), 0)) {
         sub_145336810((void *)a1 + 768);
         sub_1451ee910(a1);
     }
     *(uint64_u *)local_f8 = 0x3f800000;
     *(uint64_u *)&local_f8[8] = 0;
-    *(uint64_u *)&local_f8[16] = 0x3f80000000000000;
     *(uint64_u *)&local_f8[24] = 0;
+    *(uint64_u *)&local_f8[16] = 0x3f80000000000000;
     *(uint64_u *)&local_f8[32] = 0;
     *(uint64_u *)&local_f8[40] = 0x3f800000;
     *(uint128_t *)&local_f8[48] = 0;

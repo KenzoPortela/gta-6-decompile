@@ -16,10 +16,10 @@ uint64_t sub_1459727e0(uint64_t a1, struct s_1459727e0_1 *a2, struct s_1459727e0
 
     v1 = (struct s_1459727e0_35 *)a6;
     v2 = (struct s_1459727e0_32 *)v1->f0x10_64;
-    if (((v2 == NULL) & ((v1->f0x0_32 & 0x1f) == 12)) == 1) {
+    if (__builtin_expect(!!(((v2 == NULL) & ((v1->f0x0_32 & 0x1f) == 12)) == 1), 0)) {
         v3 = *(ptr_u *)(a2->f0x10_64 + 536);
-        v4 = v3 + 152;
         v2 = v3 + 128;
+        v4 = v3 + 152;
     } else {
         v4 = (void *)v2 + 24;
     }
@@ -31,7 +31,7 @@ uint64_t sub_1459727e0(uint64_t a1, struct s_1459727e0_1 *a2, struct s_1459727e0
     }
     v6 = v2->f0x18_32;
     v2->f0x18_32 = v6 - 1;
-    if (v6 == 1) {
+    if (__builtin_expect(!!(v6 == 1), 0)) {
         return sub_140d0a190(v2, a2);
     }
     return (uint64_t)v4;
@@ -49,10 +49,10 @@ int32_t sub_145972890(void *a1)
 {
     uint32_t v1;
 
-    if ((uint32_t)strcmp(a1, "normal") == 0) {
+    if (__builtin_expect(!!((uint32_t)strcmp(a1, "normal") == 0), 1)) {
         v1 = 1;
     } else {
-        if ((uint32_t)strcmp(a1, "add") == 0) {
+        if (__builtin_expect(!!((uint32_t)strcmp(a1, "add") == 0), 0)) {
             return 8;
         }
         if ((uint32_t)strcmp(a1, "alpha") == 0) {

@@ -26,7 +26,7 @@ int32_t class_14630e940::vf14(struct s_14052fe70_1 *a2)
     struct s_1406237a0_33 *v3;
     struct s_1406237a0_34 *v4;
     uint128_t v5, v8;
-    int16_t v6;
+    uint16_t v6;
     uint64_t v7, v14;
     uint8_t v12, v15;
     uint8_t local_88[16];
@@ -34,7 +34,7 @@ int32_t class_14630e940::vf14(struct s_14052fe70_1 *a2)
 
     v1 = (struct s_1406237a0_32 *)a2->f0x18_64;
     v2 = v1->f0xc_32;
-    if (v2 - 5 >= 0xfffffffe) {
+    if (__builtin_expect(!!(v2 - 5 >= 0xfffffffe), 1)) {
         return 2;
     }
     v3 = (struct s_1406237a0_33 *)sub_140420340(((void *)(a2->f0x0_64)));
@@ -44,7 +44,7 @@ int32_t class_14630e940::vf14(struct s_14052fe70_1 *a2)
             sub_14052faa0(v4, ((uint64_t)a2 & 0xffffffffffff0000) | 3);
         }
     } else {
-        if (v2 > 1) {
+        if (__builtin_expect(!!(v2 > 1), 0)) {
             v5 = 0;
         } else {
             v6 = v3->f0x56_16;

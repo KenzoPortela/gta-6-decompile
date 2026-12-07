@@ -14,7 +14,7 @@ void sub_141d10320(struct s_141d10320_0 *a1)
     v3 = v1;
     v4 = v2;
     while (v4 != 0) {
-        if (*(uint32_u *)v3 != 0) {
+        if (__builtin_expect(!!(*(uint32_u *)v3 != 0), 0)) {
             *(uint32_u *)v3 = 0;
             v5 = a1->f0x4_32 - 1;
             a1->f0x4_32 = v5;

@@ -17,7 +17,7 @@ uint128_t sub_144cd5fc0(uint128_t a1, float a2, float a3)
     uint128_t v1;
     float v2;
 
-    if (0.0f > a3) {
+    if (__builtin_expect(!!(0.0f > a3), 1)) {
         v1 = 0;
     } else if (0.0f >= a2) {
         v1 = 0;
@@ -36,8 +36,8 @@ void sub_144cd6000(struct s_144cd6000_0 *a1)
 
     a1->f0x318_64 = 0;
     a1->f0x5aa_8 = a1->f0x5aa_8 & 0x5f;
-    v1 = a1->f0x5ab_8;
     a1->f0x350_64 = 0;
+    v1 = a1->f0x5ab_8;
     a1->f0x5ab_8 = (v1 & 0x40) + 1;
     a1->f0x5ac_8 = (a1->f0x5ac_8 & 0x40) | 7;
     a1->f0x5ad_8 = 0;
@@ -46,7 +46,7 @@ void sub_144cd6000(struct s_144cd6000_0 *a1)
     a1->f0x58c_8 = 7;
     a1->f0x5a6_32 = 0x2000302;
     v2 = (struct s_144cd6000_32 *)a1->f0x348_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v2, 0)(v2, 1);
@@ -159,8 +159,8 @@ void sub_144cd60a0(struct s_144cd60a0_0 *a1, struct s_144cd60a0_1 *a2)
                 a1->f0x5aa_8 = a1->f0x5aa_8 & 0x5f;
                 v36 = a1->f0x5ab_8;
                 a1->f0x350_64 = 0;
-                a1->f0x5ab_8 = (v36 & 0x40) + 1;
                 a1->f0x5ac_8 = (a1->f0x5ac_8 & 0x44) + 1;
+                a1->f0x5ab_8 = (v36 & 0x40) + 1;
                 a1->f0x5ad_8 = 5;
                 a1->f0x5af_8 = a1->f0x5af_8 & 0xf8;
                 a1->f0x5ae_8 = v32;

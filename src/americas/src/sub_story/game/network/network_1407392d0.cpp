@@ -17,7 +17,7 @@ void class_1466c83b0::dtor()
     sub_140c2e1d0(((struct s_140c2e1d0_0 *)(((char *)((void *)this)) + 40)));
     sub_140c2e1d0(((struct s_140c2e1d0_0 *)(((char *)((void *)this)) + 56)));
     v1 = (struct s_1407392d0_32 *)this->f0x40_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 1)(v1);
@@ -28,7 +28,7 @@ void class_1466c83b0::dtor()
         }
     }
     v4 = (struct s_1407392d0_33 *)this->f0x30_64;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         v5 = atomic_add32((uint64_t)&v4->f0x8_32, 0xffffffff);
         if (v5 == 1) {
             VCALL(v4, 1)(v4);

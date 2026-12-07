@@ -19,10 +19,10 @@ int8_t sub_14036d270(uint32_t a1)
     uint64_t v1, v2;
 
     v1 = sub_144e70fe0(a1);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 1)) {
         v2 = sub_14036d2a0(a1);
         v1 = (v2 & 0xffffffffffffff00) | 1;
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 1)) {
             return v1;
         }
     }
@@ -56,7 +56,7 @@ uint64_t sub_14036d300(uint32_t a1)
 {
     uint64_t v1;
     struct s_14036d300_32 *v2;
-    uint32_t v3, v4, v6, v8, v9, v12, v14, v15, v17;
+    int32_t v3, v4, v6, v8, v9, v12, v14, v15, v17;
     void *v5, *v10, *v13;
     uint128_t v7, v11;
     bool v16;

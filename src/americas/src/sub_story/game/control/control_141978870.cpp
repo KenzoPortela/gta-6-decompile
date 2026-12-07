@@ -21,7 +21,7 @@ uint64_t class_14631a2b0::vf7(struct s_140231120_60 *a2)
         v3 = sub_1419788d0(((void *)(*(uint64_u *)&g_147bc7e58 + 536)), a2->f0x140_32);
         v2 = (v3 & 0xffffffffffffff00) | this->f0x8_8;
     }
-    if (((uint8_t)v2 & 2) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v2 & 2) != 0), 0)) {
         v4 = *(ptr_u *)&g_147c32790;
         return VCALL(v4, 34)(v4, a2->f0x140_32);
     }

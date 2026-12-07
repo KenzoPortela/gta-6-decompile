@@ -42,7 +42,7 @@ void sub_140d4fe00(void)
     } while (v2 < *(uint16_u *)&g_14a94d9d8);
     if (v3 != 0) {
         v11 = (uint64_t)v5 << 3;
-        if ((uint32_t)sub_140d4ff00(*(uint64_u *)(v1 + v11)) != 1) {
+        if (__builtin_expect(!!((uint32_t)sub_140d4ff00(*(uint64_u *)(v1 + v11)) != 1), 1)) {
             memcpy(&g_14a94da30, sub_144e3bfa0(*(uint64_u *)(*(uint64_u *)&g_14a94d9d0 + v11)), 1840); return;
         }
     }
@@ -52,7 +52,7 @@ void sub_140d4fe00(void)
 int32_t sub_140d4ff00(uint64_t a1)
 {
     struct s_140d4ff00_32 *v1;
-    uint32_t v2, v3, v4, v11;
+    int32_t v2, v3, v4, v11;
     uint128_t v5, v6, v7, v8, v10, v13, v14, v17;
     float v9, v12;
     uint64_t v15, v16;

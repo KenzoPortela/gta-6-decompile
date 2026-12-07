@@ -22,7 +22,7 @@ uint64_t sub_141f873b0(struct s_141f873b0_0 *a1, struct s_144e6e530_1 *a2)
 
     v1 = a1->f0x28_32;
     v2 = a1->f0x20_16;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (struct s_141f873b0_34 *)a1->f0x18_64;
         v4 = (uint32_t)v2 << 4;
         for (;;) {

@@ -10,7 +10,7 @@ int32_t sub_144ffa0e0(uint32_t a1, uint32_t a2)
     uint64_t v1;
 
     v1 = sub_144fd53c0();
-    if ((uint32_t)sub_144dc06d0(a2, (uint32_t)v1) > 0x240c83ff) {
+    if (__builtin_expect(!!((uint32_t)sub_144dc06d0(a2, (uint32_t)v1) > 0x240c83ff), 0)) {
         return 0;
     }
     return sub_144e3f230(a2, a1);

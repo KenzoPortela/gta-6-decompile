@@ -9,10 +9,10 @@ int32_t class_1465e3740::vf9()
     uint64_t v2, v3, v4;
 
     v1 = this->f0xb8_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return 1;
     }
-    if (*(uint8_t *)(this->f0x78_64 + 62) != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(this->f0x78_64 + 62) != 0), 0)) {
         return 0;
     }
     v2 = (uint64_t)v1 - 1;

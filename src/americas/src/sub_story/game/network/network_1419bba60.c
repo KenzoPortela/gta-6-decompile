@@ -8,7 +8,7 @@
 void sub_1419bba60(struct s_1419bba60_0 *a1, uint8_t a2)
 {
     a1->f0x20_8 = a2;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         sub_1419bba90(a1, 100);
         sub_140864100(a1, a1->f0x1c_32); return;
     }

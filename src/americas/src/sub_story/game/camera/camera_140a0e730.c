@@ -33,7 +33,7 @@ int8_t sub_140a0e730(struct s_140a0e730_0 *a1, uint32_t a2, uint8_t a3)
         }
     }
     v4 = (struct s_140a0e730_33 *)sub_1403e2080(v1);
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         if (v4->f0x1c_32 != 0) {
             return 1;
         }

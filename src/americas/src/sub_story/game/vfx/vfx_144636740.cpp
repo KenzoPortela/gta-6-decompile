@@ -24,7 +24,7 @@ int32_t class_1465304f0::class_146660100__vf1_off256(struct s_140003340_34 *a2)
 
     v1 = a2->f0x10_32;
     v2 = ((char *)((void *)this)) - 256;
-    if (v1 == 491) {
+    if (__builtin_expect(!!(v1 == 491), 1)) {
         return sub_144636b70(((struct class_146660100 *)(v2)), ((struct s_144636b70_1 *)(a2)));
     }
     if (v1 == 45) {
@@ -58,8 +58,8 @@ int32_t sub_144636770(struct s_144636770_0 *a1, struct s_144636770_1 *a2)
     v4 = (void *)v2->f0x5c0_64;
     v5 = ((char *)((void *)v2)) + 1632;
     v6 = (int32_t)(a1->f0xd0_32 << 7) >> 25;
-    if (v6 == 8) {
-        if ((*(uint8_t *)(((char *)(v4)) + 123) & 2) != 0) {
+    if (__builtin_expect(!!(v6 == 8), 0)) {
+        if (__builtin_expect(!!((*(uint8_t *)(((char *)(v4)) + 123) & 2) != 0), 0)) {
             if ((uint8_t)sub_1400028d0(((struct s_1400028d0_0 *)(v5)), ((struct s_1400028d0_0 *)(((char *)((void *)a1)) + 320))) != 0) {
                 v7 = a1->f0x68_32;
                 if (v7 >= 1) {
@@ -95,8 +95,8 @@ int32_t sub_144636770(struct s_144636770_0 *a1, struct s_144636770_1 *a2)
                                     v13 = (*(uint32_u *)(((char *)(v16)) + ((uint64_t)v20 << 2)) & 0xfffe0000) | v20;
                                 }
                             }
-                            v11->f0x310_32 = v13;
                             v11->f0x810_32 = v3;
+                            v11->f0x310_32 = v13;
                             return 280;
                         }
                         v21 = v11->f0x68_32;
@@ -180,7 +180,7 @@ int32_t sub_144636770(struct s_144636770_0 *a1, struct s_144636770_1 *a2)
                                     v35 = NULL;
                                 } else {
                                     v35 = ((struct s_1400016d0_33 *)(((char *)(v38)) + (uint32_t)v33 * v34->f0x8_32));
-                                    if (*(uint8_t *)(((char *)((void *)v35)) + 48) != 3) {
+                                    if (__builtin_expect(!!(*(uint8_t *)(((char *)((void *)v35)) + 48) != 3), 0)) {
                                         v35 = NULL;
                                     }
                                 }

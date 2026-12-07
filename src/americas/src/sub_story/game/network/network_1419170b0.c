@@ -14,8 +14,8 @@ void sub_1419170b0(struct s_1419170b0_0 *a1, uint32_t a2)
     v2 = a1->f0x4_32;
     if (v2 != 0) {
         v3 = (void *)a1->f0x8_64;
-        v4 = (uint64_t)v2 * 656;
         v5 = v3 + 8;
+        v4 = (uint64_t)v2 * 656;
         v6 = 0;
         do {
             v7 = (void *)(v1 + v6);

@@ -25,11 +25,11 @@ void sub_141dd6470(struct s_141dd6470_0 *a1)
     } else {
         v3 = (void *)sub_144d9c140(4, 24);
         v4 = a1->f0x4_32;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             memcpy(v3, a1->f0x8_64, (uint64_t)v4 << 2);
         }
         v5 = a1->f0x8_64;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             sub_144d9c130(v5);
         }
         a1->f0x8_64 = (uint64_t)v3;

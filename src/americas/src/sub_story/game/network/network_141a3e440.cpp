@@ -41,7 +41,7 @@ uint64_t class_1465462d0::vf6(struct s_140103a80_32 *a2, struct s_140031d50_32 *
         a4 = __clobbered_r9;
     } while (v2 != v3);
     *(uint32_u *)&local_d0[4] = v4;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         v6 = (struct class_1465462d0 *)sub_144f97130(168);
         v6->vt = ((struct class_1465462d0_vtbl *)((void *)&g_1465462d0));
         v6->f0x8_64 = 18;
@@ -115,7 +115,7 @@ void sub_141a3e580(struct s_141a3e580_0 *a1, struct s_141a3e580_1 *a2)
     a1->f0x8c_8 = (v8 & 0xfd) | (a2->f0x8c_8 & 2);
     v9 = (struct s_141a3e580_32 *)a2->f0x50_64;
     v10 = (struct s_141a3e580_32 *)a1->f0x50_64;
-    if (v10 == v9) {
+    if (__builtin_expect(!!(v10 == v9), 1)) {
         sub_141a3e680(((struct s_140944680_1 *)(a1)), a2);
         sub_141a3e6d0(a1, a2); return;
     }

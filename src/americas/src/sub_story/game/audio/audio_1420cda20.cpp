@@ -14,7 +14,7 @@ int32_t class_1465f49e0::vf4()
     struct s_144e59e00_0 *v7;
 
     v1 = this->f0x7c_32;
-    if ((v1 >> 16) & 1 || this->f0x48_32 == 2) {
+    if (__builtin_expect(!!((v1 >> 16) & 1 || this->f0x48_32 == 2), 0)) {
         v2 = v1 | 0x10000;
         this->f0x7c_32 = v2;
         v3 = v2;

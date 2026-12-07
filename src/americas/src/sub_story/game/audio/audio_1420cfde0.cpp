@@ -20,7 +20,7 @@ int32_t class_1465f7340::vf2()
     do {
         v4 = ((char *)(v1)) + v2 * 40;
         v5 = ((struct s_140007210_32 *)(*(ptr_u *)v4));
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 0)) {
             v6 = v5->f0x8_64;
             if (v6 != 0) {
                 sub_144d9c130(v6);

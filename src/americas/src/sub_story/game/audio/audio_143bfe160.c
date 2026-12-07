@@ -19,7 +19,7 @@ __regs_t sub_143bfe160(struct s_143bfe160_0 *a1)
     struct s_1407a9710_0 *v7;
 
     v1 = a1->f0x0_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 0)) {
         return __regs(  (uint64_t)rax,   xmm0);
     }
     rax = *(ptr_u *)&g_14abb6918;

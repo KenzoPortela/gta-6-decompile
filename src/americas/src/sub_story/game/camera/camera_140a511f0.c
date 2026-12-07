@@ -23,7 +23,7 @@ int8_t sub_140a511f0(struct s_145454950_0 *a1, void *a2)
     uint64_t local_60;
     uint8_t local_58[24];
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 1;
     }
     sub_145454950(a1, local_58);
@@ -50,7 +50,7 @@ int8_t sub_140a511f0(struct s_145454950_0 *a1, void *a2)
             v10 = (struct s_140a511f0_34 *)sub_144da10f0(v9->f0x9c_32);
             if (v10 != NULL) {
                 v11 = sub_144e92640((void *)v10 + 288, 398);
-                if ((uint32_t)v11 != -1) {
+                if (__builtin_expect(!!((uint32_t)v11 != -1), 0)) {
                     v12 = v10->f0x1a4_32;
                     if (v12 < 1) {
                         v13 = 0;
@@ -64,7 +64,7 @@ int8_t sub_140a511f0(struct s_145454950_0 *a1, void *a2)
                             if ((*(uint32_u *)(v16 - 4) ^ v15) >= 256) goto continue_140a5140c;
                             v18 = *(uint32_u *)v16;
                             if (((uint32_t)v18 & 0x7fffffff) != 0x4210d548) goto continue_140a5140c;
-                            if (v18 <= -1) {
+                            if (__builtin_expect(!!(v18 <= -1), 1)) {
                                 v13 = 0;
                                 break;
                             }
@@ -86,7 +86,7 @@ int8_t sub_140a511f0(struct s_145454950_0 *a1, void *a2)
                             break;
                         continue_140a5140c:
                             v17 = v17 + 1;
-                            if ((uint64_t)v12 == v17) {
+                            if (__builtin_expect(!!((uint64_t)v12 == v17), 0)) {
                                 v17 = 0;
                                 do {
                                     if ((*(uint32_u *)(v14 - 4) ^ v15) >= 256) goto continue_140a5144b;
@@ -116,7 +116,7 @@ int8_t sub_140a511f0(struct s_145454950_0 *a1, void *a2)
             }
             v1 = v1 + 4;
             for (;;) {
-                if (v1 == v2) {
+                if (__builtin_expect(!!(v1 == v2), 1)) {
                     return 0;
                 }
                 v25 = *(uint32_u *)v1;

@@ -18,7 +18,7 @@ int32_t sub_1438488b0(struct s_1438488b0_0 *a1, struct s_1438488b0_1 *a2)
     int32_t v24, v26;
 
     v1 = a2 == NULL;
-    if (v1) {
+    if (__builtin_expect(!!(v1), 0)) {
         v2 = 0.2f;
         v3 = 0x3e4ccccd;
         v4 = 0.06f;

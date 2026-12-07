@@ -7,7 +7,7 @@
 int8_t sub_142137d70(struct class_1466cbc60 *a1)
 {
     uint64_t rax;
-    int8_t v1;
+    uint8_t v1;
     uint32_t v2;
 
     v1 = a1->f0x408_8;

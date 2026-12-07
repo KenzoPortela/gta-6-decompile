@@ -38,7 +38,7 @@ struct class_1465cab40 *class_1465cab40::vf3(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -55,7 +55,7 @@ void class_1465cab40::ctor()
     }
     this->f0x48_64 = 0;
     v2 = this->f0x78_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         ((fn_t)v2)(((uint64_t)this + 95) & 0xfffffffffffffff0);
     }
     ((struct class_1465d2220 *)((struct class_1465d2220 *)this))->ctor_2(); return;

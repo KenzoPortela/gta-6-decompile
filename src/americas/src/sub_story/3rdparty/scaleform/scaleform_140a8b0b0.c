@@ -30,7 +30,7 @@
 
 uint64_t sub_140a8b0b0(void *a1, struct s_1440ab850_0 *a2)
 {
-    uint32_t v1, v2, v4, v5;
+    int32_t v1, v2, v4, v5;
     uint64_t v3;
     uint32_t local_70;
     uint32_t local_6c;
@@ -42,7 +42,7 @@ uint64_t sub_140a8b0b0(void *a1, struct s_1440ab850_0 *a2)
     *(uint8_t *)a1 = 1;
     sub_140a8b1e0(a2, &local_6c);
     v1 = local_6c;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = v1 - 1;
         if (v2 > 1) {
             if (v1 == -1) {
@@ -66,7 +66,7 @@ uint64_t sub_140a8b0b0(void *a1, struct s_1440ab850_0 *a2)
         return v3;
     }
     v5 = v4 - 1;
-    if (v5 > 5) {
+    if (__builtin_expect(!!(v5 > 5), 1)) {
         v3 = v5;
         *(uint8_t *)a1 = 0;
         return v3;
@@ -128,7 +128,7 @@ uint64_t sub_140a8b280(struct s_1440ab850_0 *a1, void *a2)
     uint128_t local_28;
 
     v1 = sub_14039b030(a1, 0x780e6f6b);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         *(uint128_t *)(v1 + 16) = *(uint128_t *)a2;
     } else {
         local_28 = *(uint128_t *)a2;
@@ -162,8 +162,8 @@ void sub_140a8b330(struct s_144da64b0_0 *a1, void *a2)
     uint64_t local_20;
 
     ((void * (*)(FD_ANYARGS))sub_140092750)(&local_20, sub_140092790(a1, 0x1a527ab7, 0x8fd9cabf), 191);
-    v1 = (struct s_140092760_0 *)local_20;
     local_24 = 0;
+    v1 = (struct s_140092760_0 *)local_20;
     if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140092760)(v1, &local_24, 191)   == 0) {
         v2 = 0;
     } else {
@@ -179,9 +179,9 @@ void sub_140a8b380(struct s_1440ab850_0 *a1, uint32_t a2)
     uint8_t local_30[12];
     uint8_t local_20[32];
 
-    *(ptr_u *)local_20 = local_30;
-    *(ptr_u *)&local_20[8] = (void *)sub_14434adb0;
     *(ptr_u *)&local_20[16] = (void *)sub_1408d04c0;
+    *(ptr_u *)&local_20[8] = (void *)sub_14434adb0;
+    *(ptr_u *)local_20 = local_30;
     *(ptr_u *)local_30 = a1;
     *(uint32_u *)&local_30[8] = a2;
     local_34 = a2;
@@ -196,9 +196,9 @@ uint64_t sub_140a8b3f0(struct s_1440ab850_0 *a1, uint32_t a2)
     uint8_t local_30[12];
     uint8_t local_20[32];
 
-    *(ptr_u *)local_20 = local_30;
-    *(ptr_u *)&local_20[8] = (void *)sub_14434af20;
     *(ptr_u *)&local_20[16] = (void *)sub_1408d04c0;
+    *(ptr_u *)&local_20[8] = (void *)sub_14434af20;
+    *(ptr_u *)local_20 = local_30;
     *(ptr_u *)local_30 = a1;
     *(uint32_u *)&local_30[8] = a2;
     local_34 = a2;
@@ -229,9 +229,9 @@ uint64_t sub_140a8b4c0(struct s_1440ab850_0 *a1, uint32_t a2)
     uint8_t local_30[12];
     uint8_t local_20[32];
 
-    *(ptr_u *)local_20 = local_30;
-    *(ptr_u *)&local_20[8] = (void *)sub_14434ad90;
     *(ptr_u *)&local_20[16] = (void *)sub_1408d04c0;
+    *(ptr_u *)&local_20[8] = (void *)sub_14434ad90;
+    *(ptr_u *)local_20 = local_30;
     *(ptr_u *)local_30 = a1;
     *(uint32_u *)&local_30[8] = a2;
     local_34 = a2;

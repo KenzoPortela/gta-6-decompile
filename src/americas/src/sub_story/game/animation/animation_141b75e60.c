@@ -16,7 +16,7 @@ uint64_t sub_141b75e60(struct s_141b75e60_0 *a1, float a2)
     a1->f0xb00_32 = as_u32(a2);
     a1->f0xb04_32 = 0;
     v1 = (struct s_141b75e60_32 *)a1->f0xb10_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
         if (v2 == 1) {
             sub_144e3f350(v1);
@@ -26,7 +26,7 @@ uint64_t sub_141b75e60(struct s_141b75e60_0 *a1, float a2)
     }
     a1->f0xb20_64 = 0;
     v3 = (struct s_141b75e60_33 *)a1->f0xb18_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = atomic_add32((uint64_t)&v3->f0x228_32, 0xffffffff);
         if (v4 == 1) {
             v3 = (struct s_141b75e60_33 *)VCALL(v3, 0)(v3, 1);

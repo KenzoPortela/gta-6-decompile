@@ -11,9 +11,9 @@ void sub_141cb9150(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
 
     *(uint64_u *)local_40 = 0x1000000400;
     *(uint32_u *)&local_40[8] = 11;
+    *(uint32_u *)&local_40[12] = a2 / 0x5000;
     *(uint64_u *)&g_149e47978 = a3;
     *(uint64_u *)&g_149e47980 = a4;
-    *(uint32_u *)&local_40[12] = a2 / 0x5000;
     *(ptr_u *)&local_40[16] = (void *)&g_146676b40;
     *(ptr_u *)&local_40[24] = (void *)&g_149e47740;
     *(ptr_u *)&local_40[32] = (void *)&g_149e477c0;

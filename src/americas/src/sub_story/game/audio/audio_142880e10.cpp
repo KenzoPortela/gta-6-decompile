@@ -222,7 +222,7 @@ void sub_142881100(struct s_142881100_0 *a1, struct s_142881100_1 *a2)
         } while (v14 != v16);
         v3 = a2->f0x4_32;
     }
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v17 = 0;
     } else {
         v18 = (void *)a2->f0x8_64;
@@ -321,7 +321,7 @@ void sub_142881100(struct s_142881100_0 *a1, struct s_142881100_1 *a2)
                 v56 = ((char *)(v33)) + 80;
                 *(uint128_u *)v56 = 0;
                 v57 = *(uint32_u *)(((char *)(v21)) + 68);
-                if (v57 != 0) {
+                if (__builtin_expect(!!(v57 != 0), 1)) {
                     v58 = *(ptr_u *)(((char *)(v21)) + 72);
                     v59 = ((uint64_t)v57 << 3) + ((uint64_t)v57 << 4);
                     v60 = sub_144d9c140(8, v59);
@@ -630,8 +630,8 @@ void sub_142881890(struct s_142881890_0 *a1, struct s_142881890_1 *a2)
                 v25 = ((v24 >> 13) ^ v24) * 0xc2b2ae35;
                 v26 = (v25 >> 16) ^ v25;
                 v27 = a1->f0x0_32;
-                v28 = (uint8_t)v26 & 0x7f;
                 v29 = (v27 - 1) & (v26 >> 7);
+                v28 = (uint8_t)v26 & 0x7f;
                 v30 = v27;
                 do {
                     v31 = a1->f0x8_64 + (uint64_t)v29 * 1296;

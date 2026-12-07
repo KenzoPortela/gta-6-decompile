@@ -14,7 +14,7 @@ int8_t class_146475870::vf4(struct s_14002dec0_36 *a2)
     uint8_t v3;
     bool v4;
 
-    if (sub_144f96a30(a2->f0x80_64) != 0) {
+    if (__builtin_expect(!!(sub_144f96a30(a2->f0x80_64) != 0), 1)) {
         v1 = (struct s_1420390e0_32 *)sub_144e6ea20(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
         if (v1 != NULL) {
             v1 = (struct s_1420390e0_32 *)sub_144ec2d10(v1->f0x9c_32);

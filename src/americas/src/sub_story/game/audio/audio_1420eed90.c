@@ -14,22 +14,22 @@ uint64_t sub_1420eed90(struct s_1420eed90_0 *a1, struct s_1420eed90_1 *a2)
 
     v1 = (void *)a1 + 88;
     v2 = (void *)BinkGetFrameBuffersInfo(a1->f0x50_64, v1);
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         if (a1->f0x48_8 == 0) {
             v2 = (void *)((fn_t)*(uint64_u *)&g_149dd6ec0)(&g_149dd6ea8, 0, v1, (void *)a1 + 352, a1->f0x20_32, 0xffff, 0);
         } else {
             a1->f0x198_8 = 1;
         }
     } else {
-        if ((void *)&a1->f0x160_64 != a2) {
-            v3 = a1->f0x168_16;
+        if (__builtin_expect(!!((void *)&a1->f0x160_64 != a2), 1)) {
             v4 = a2->f0x8_16;
-            if (v3 == v4 || a1->f0x16a_16 == 0) {
+            v3 = a1->f0x168_16;
+            if (__builtin_expect(!!(v3 == v4 || a1->f0x16a_16 == 0), 0)) {
                 v2 = (void *)(uint64_t)v3;
                 v5 = v4;
             } else {
                 v6 = a1->f0x160_64;
-                if (v6 == 0) {
+                if (__builtin_expect(!!(v6 == 0), 1)) {
                     v2 = (void *)(uint64_t)v3;
                     v5 = v4;
                 } else {
@@ -43,7 +43,7 @@ uint64_t sub_1420eed90(struct s_1420eed90_0 *a1, struct s_1420eed90_1 *a2)
             } else {
                 a1->f0x168_16 = v5;
                 a1->f0x16a_16 = v5;
-                if (v5 == 0) {
+                if (__builtin_expect(!!(v5 == 0), 0)) {
                     a1->f0x160_64 = 0;
                     goto L_b10;
                 }
@@ -63,14 +63,14 @@ uint64_t sub_1420eed90(struct s_1420eed90_0 *a1, struct s_1420eed90_1 *a2)
         }
     L_b10:
         if ((void *)&a1->f0x170_64 != &a2->f0x10_64) {
-            v10 = a1->f0x178_16;
             v11 = a2->f0x18_16;
-            if (v10 == v11 || a1->f0x17a_16 == 0) {
+            v10 = a1->f0x178_16;
+            if (__builtin_expect(!!(v10 == v11 || a1->f0x17a_16 == 0), 0)) {
                 v2 = (void *)(uint64_t)v10;
                 v12 = v11;
             } else {
                 v13 = a1->f0x170_64;
-                if (v13 == 0) {
+                if (__builtin_expect(!!(v13 == 0), 1)) {
                     v2 = (void *)(uint64_t)v10;
                     v12 = v11;
                 } else {
@@ -84,7 +84,7 @@ uint64_t sub_1420eed90(struct s_1420eed90_0 *a1, struct s_1420eed90_1 *a2)
             } else {
                 a1->f0x178_16 = v12;
                 a1->f0x17a_16 = v12;
-                if (v12 == 0) {
+                if (__builtin_expect(!!(v12 == 0), 0)) {
                     a1->f0x170_64 = 0;
                     goto L_b19;
                 }
@@ -104,9 +104,9 @@ uint64_t sub_1420eed90(struct s_1420eed90_0 *a1, struct s_1420eed90_1 *a2)
         }
     L_b19:
         if ((void *)&a1->f0x180_64 != &a2->f0x20_64) {
-            v17 = a1->f0x188_16;
             v18 = a2->f0x28_16;
-            if (v17 == v18 || a1->f0x18a_16 == 0) {
+            v17 = a1->f0x188_16;
+            if (__builtin_expect(!!(v17 == v18 || a1->f0x18a_16 == 0), 0)) {
                 v2 = (void *)(uint64_t)v17;
                 v19 = v18;
             } else {
@@ -125,7 +125,7 @@ uint64_t sub_1420eed90(struct s_1420eed90_0 *a1, struct s_1420eed90_1 *a2)
             } else {
                 a1->f0x188_16 = v19;
                 a1->f0x18a_16 = v19;
-                if (v19 == 0) {
+                if (__builtin_expect(!!(v19 == 0), 0)) {
                     a1->f0x180_64 = 0;
                     goto L_b29;
                 }

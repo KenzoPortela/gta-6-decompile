@@ -8,7 +8,7 @@ uint64_t sub_145f172d0(uint32_t a1)
 {
     struct s_145f172d0_32 *v1;
 
-    if (*(uint32_u *)&g_149dd6f50 != a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149dd6f50 != a1), 0)) {
         if (*(uint32_u *)&g_149dd6f90 != a1) {
             if (*(uint32_u *)&g_149dd6fd0 != a1) {
                 if (*(uint32_u *)&g_149dd7010 != a1) {

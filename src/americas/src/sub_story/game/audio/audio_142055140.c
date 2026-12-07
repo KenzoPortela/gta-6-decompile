@@ -20,7 +20,7 @@ int8_t sub_142055140(uint64_t a1)
     local_38 = *(uint64_u *)&g_14ab444d8;
     local_28 = a1;
     v2 = sub_1409b3190(&local_28, &local_38);
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
         return 1;
     }
     v3 = *(ptr_u *)(*(uint64_u *)&g_14ab44480 + (v1 << 3));

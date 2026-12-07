@@ -59,7 +59,7 @@ int32_t class_1465fa0c0::vf14(uint32_t a2, void *a3, uint128_t a4)
     uint64_t v5;
     uint8_t local_78[84];
 
-    if (this->f0xb4_16 != 0xffff) {
+    if (__builtin_expect(!!(this->f0xb4_16 != 0xffff), 1)) {
         v1 = *(ptr_u *)&g_14ab73aa0;
         if (v1 != NULL) {
             if (*(uint64_u *)(((char *)(v1)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8) != 0) {

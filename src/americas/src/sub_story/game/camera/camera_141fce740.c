@@ -11,7 +11,7 @@ uint64_t sub_141fce740(uint32_t a1, uint32_t a2, uint32_t a3)
 {
     struct s_141fce740_32 *v1;
     struct s_141fce740_33 *v2;
-    uint32_t v3, v10, v11;
+    int32_t v3, v10, v11;
     void *v4, *v7, *v8;
     uint8_t v5;
     uint64_t v6;
@@ -44,7 +44,7 @@ uint64_t sub_141fce740(uint32_t a1, uint32_t a2, uint32_t a3)
     v10 = v2->f0x3c_32;
     v11 = v10 - 1;
     v2->f0x3c_32 = v11;
-    if (((v10 == 1) & v9) == 1) {
+    if (__builtin_expect(!!(((v10 == 1) & v9) == 1), 1)) {
         return sub_1414002f0(v2);
     }
     return v11;

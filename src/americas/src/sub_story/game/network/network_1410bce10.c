@@ -79,7 +79,7 @@ __regs_t sub_1410bce40(struct s_1410bce40_0 *a1)
     }
 L_b5:
     v12 = (struct s_1410bce40_33 *)a1->f0x9e0_64;
-    if (v12 != NULL) {
+    if (__builtin_expect(!!(v12 != NULL), 0)) {
         sub_140ba38e0(v12);
         v12->f0x48_64 = 0;
         v12->f0x50_32 = 0;

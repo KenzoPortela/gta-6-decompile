@@ -16,7 +16,7 @@ int8_t sub_14124ea50(uint32_t a1, struct s_14124ea50_1 *a2)
     struct s_14124ea50_33 *v5;
 
     v1 = (struct s_14124ea50_32 *)sub_144da10f0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = sub_144e92640((void *)v1 + 288, 13);

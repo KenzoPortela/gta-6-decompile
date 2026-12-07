@@ -16,7 +16,7 @@ int8_t class_14626f710::vf163(struct s_1400189b0_35 *a2)
     struct s_141f9c9c0_33 *v11;
 
     v1 = (rbx & 0xffffffffffffff00) | this->f0x112_8;
-    if ((uint8_t)sub_1409f2bb0(v1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1409f2bb0(v1) == 0), 1)) {
         return 0;
     }
     if ((uint8_t)sub_144fc30b0(v1) != 0 || this->f0x10_32 != a2->f0x10_32) {

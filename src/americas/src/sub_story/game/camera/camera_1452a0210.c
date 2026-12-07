@@ -15,7 +15,7 @@ int32_t sub_1452a0210(struct s_1452a0210_0 *a1, void *a2)
     v1 = *(ptr_u *)a2;
     v2 = v1->f0x8_32 - 1;
     v1->f0x8_32 = v2;
-    if (v2 < 0) {
+    if (__builtin_expect(!!(v2 < 0), 0)) {
         sub_140d05660(a1, v1);
         v3 = v1->f0x8_32;
     } else {

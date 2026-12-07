@@ -32,7 +32,7 @@ uint64_t sub_140a61c90(uint32_t a1, uint32_t a2)
         v8 = v4 + (uint64_t)v7 * 400;
         v9 = *(uint128_t *)v8;
         v10 = movemask8x16(v_eq8x16(v9, u128(0x4444444444444444, 0x4444444444444444)));
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             v11 = v8 + 16;
             v12 = (uint16_t)v10;
             for (;;) {

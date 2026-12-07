@@ -12,7 +12,7 @@ struct s_144a9d120_16 *sub_144a9d120(struct s_144a9d120_0 *a1)
     uint64_t v5;
 
     v1 = (struct s_144a9d120_16 *)sub_141967a40(*(uint32_u *)(a1->f0x8_64 + 156));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v2 = v1->f0xe0_32;
         v3 = a1->f0x0_8;
         v4 = v2 & 8;

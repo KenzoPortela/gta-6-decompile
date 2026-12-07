@@ -42,13 +42,13 @@ void sub_1400955c0(uint32_t a1, float a2, struct s_1400955c0_2 *a3)
             } while ((uint64_t)v3 != v5);
             return;
         }
-        if (v2 == NULL || v2->f0x156_8 != 1 || (v2->f0x1a_8 & 0x20) != 0) {
+        if (__builtin_expect(!!(v2 == NULL || v2->f0x156_8 != 1 || (v2->f0x1a_8 & 0x20) != 0), 1)) {
             return;
         }
         v10 = (struct s_1400955c0_33 *)v2->f0x20_64;
     } else {
         v11 = a3->f0x18_8;
-        if ((v11 & 1) == 0) {
+        if (__builtin_expect(!!((v11 & 1) == 0), 1)) {
             if ((v11 & 2) == 0) {
                 v12 = NULL;
             } else {

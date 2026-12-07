@@ -12,7 +12,7 @@ void sub_140274f60(struct s_140274f60_0 *a1, uint8_t a2)
     struct s_140274f60_32 *v1;
 
     v1 = (struct s_140274f60_32 *)a1->f0x108_64;
-    if (v1->f0x88_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x88_64 != 0), 0)) {
         if ((v1->f0x9c_8 & 1) != 0) {
             return;
         }
@@ -40,7 +40,7 @@ void sub_140274fb0(struct s_140274fb0_0 *a1, uint8_t a2)
         v5 = a1->f0x9c_8;
         a1->f0x88_64 = (uint64_t)v4;
         a1->f0x9c_8 = (v5 & 0x20) ^ (v5 | 1);
-        if (v2 == 1) {
+        if (__builtin_expect(!!(v2 == 1), 0)) {
             *(uint128_u *)v4 = *(uint128_u *)v1;
             return;
         }

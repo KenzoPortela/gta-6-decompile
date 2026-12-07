@@ -9,7 +9,7 @@ void *sub_141910af0(struct s_141910af0_0 *a1, uint32_t a2)
 {
     void *v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = NULL;
     } else {
         if (a2 != 0) {

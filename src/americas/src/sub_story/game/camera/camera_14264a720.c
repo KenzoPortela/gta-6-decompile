@@ -14,8 +14,8 @@ void sub_14264a720(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
 
     v1 = *(uint128_t *)a4;
     v2 = *(uint128_t *)a2;
-    v3 = *(uint128_t *)a5;
     local_38 = *(uint128_t *)a3;
+    v3 = *(uint128_t *)a5;
     local_28 = v2;
     local_48 = v3;
     local_58 = v1;

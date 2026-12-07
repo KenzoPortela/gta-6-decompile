@@ -18,7 +18,7 @@ void sub_1420b8080(struct class_1465b6020 *a1)
     struct s_1420b8080_34 *v5;
     uint64_t v6, v7, v8;
 
-    if (a1->f0x288_32 < 2) {
+    if (__builtin_expect(!!(a1->f0x288_32 < 2), 0)) {
         v1 = (struct s_1420b8080_32 *)a1->f0x2a0_64;
         if (v1 == NULL) {
             v2 = 0;

@@ -20,7 +20,7 @@ void sub_140d377b0(struct s_140d377b0_0 *a1)
 
 void sub_140d377e0(struct s_140d377e0_0 *a1)
 {
-    if (a1->f0x10_8 > 1) {
+    if (__builtin_expect(!!(a1->f0x10_8 > 1), 0)) {
         sub_140a1c070(a1, 1);
         sub_143986320(a1); return;
     }

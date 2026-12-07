@@ -10,10 +10,10 @@ void sub_145d521c0(uint64_t a1, struct s_145d521c0_1 *a2)
     uint64_t v2;
 
     v1 = a2->f0x10_32;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         v2 = 16;
     } else {
-        if (v1 > -1) {
+        if (__builtin_expect(!!(v1 > -1), 0)) {
             return;
         }
         v2 = 32;

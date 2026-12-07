@@ -15,7 +15,7 @@ void sub_142123000(struct s_142123000_0 *a1, struct s_142123000_1 *a2, void *a3)
     v2 = (struct s_142123000_33 *)sub_140c5d260(a1);
     v3 = v2->f0x140_32;
     v4 = a2->f0x98_32;
-    if (((uint8_t)v1 & 2) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 2) != 0), 0)) {
         v5 = v4 | 0x80;
         v6 = v3 | 0x80;
     } else {
@@ -25,7 +25,7 @@ void sub_142123000(struct s_142123000_0 *a1, struct s_142123000_1 *a2, void *a3)
     v7 = ((uint32_t)v1 & 8) << 18;
     v8 = (v2->f0x1f4_32 & 0xffdfffff) | v7;
     v9 = v7 | (a2->f0xf0_32 & 0xffdfffff);
-    if ((v1 >> 46) & 1) {
+    if (__builtin_expect(!!((v1 >> 46) & 1), 0)) {
         v2->f0x1f4_32 = v8 | 8;
         a2->f0xf0_32 = v9 | 8;
     } else {

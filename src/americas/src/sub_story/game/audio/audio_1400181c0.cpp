@@ -7,7 +7,7 @@
 
 int32_t class_1465f87a0::vf6(void *a2)
 {
-    uint32_t v1, v3, v4, v10, v11, v12, v18;
+    int32_t v1, v3, v4, v10, v11, v12, v18;
     int32_t v2, v9;
     uint16_t v5, v13;
     void *v6, *v7, *v14, *v15;
@@ -16,7 +16,7 @@ int32_t class_1465f87a0::vf6(void *a2)
     uint32_t local_2c;
 
     v1 = this->f0x100_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else if (a2 == NULL) {
         v3 = 0;
@@ -28,7 +28,7 @@ int32_t class_1465f87a0::vf6(void *a2)
             v6 = *(ptr_u *)&g_14ab73aa0;
             if (v6 == NULL) goto continue_b16;
             v7 = *(ptr_u *)(((char *)(v6)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
-            if (v7 != NULL) {
+            if (__builtin_expect(!!(v7 != NULL), 0)) {
                 v8 = v5 * *(uint32_u *)&g_14ab73a88;
                 local_2d = 0;
                 v9 = (uint32_t)sub_144f1eaf0(((struct class_1465f7e20 *)(((char *)(v7)) + v8)), &local_2d);

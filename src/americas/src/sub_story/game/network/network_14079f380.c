@@ -11,7 +11,7 @@ void sub_14079f380(struct s_14079f380_0 *a1, uint32_t a2)
     struct s_14516b740_0 *v1;
     struct s_14079f3d0_0 *v2;
 
-    if (a1->f0x1a0_32 != a2) {
+    if (__builtin_expect(!!(a1->f0x1a0_32 != a2), 0)) {
         a1->f0x1a0_32 = a2;
     }
     v1 = (struct s_14516b740_0 *)a1->f0x20_64;

@@ -32,7 +32,7 @@ void sub_145835e10(struct s_145835e10_0 *a1)
 
     a1->f0x4_32 = 0;
     v1 = (void *)a1->f0x8_64;
-    if ((uint64_t)a1 + 16 != (uint64_t)v1) {
+    if (__builtin_expect(!!((uint64_t)a1 + 16 != (uint64_t)v1), 0)) {
         sub_144f5d9a0(v1);
     }
     a1->f0x0_32 = 8;
@@ -58,7 +58,7 @@ void sub_145835e60(struct s_145835e60_0 *a1)
             v5 = ((struct s_1400c3e00_32 *)(*(ptr_u *)(((char *)(v1)) + v4)));
             if (v5 == NULL) goto continue_b4;
             v6 = atomic_add32((uint64_t)&v5->f0x18_32, 0xffffffff);
-            if (v6 == 1) {
+            if (__builtin_expect(!!(v6 == 1), 0)) {
                 VCALL(v5, 0)(v5, 1);
             }
         continue_b4:
@@ -67,7 +67,7 @@ void sub_145835e60(struct s_145835e60_0 *a1)
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;
-    if ((uint64_t)a1 + 16 != (uint64_t)v1) {
+    if (__builtin_expect(!!((uint64_t)a1 + 16 != (uint64_t)v1), 0)) {
         sub_144f5d9a0(v1);
     }
     a1->f0x0_32 = 8;
@@ -93,7 +93,7 @@ void sub_145835ef0(struct s_145835ef0_0 *a1)
             v5 = ((struct s_1400c3e00_32 *)(*(ptr_u *)(((char *)(v1)) + v4)));
             if (v5 == NULL) goto continue_b4;
             v6 = atomic_add32((uint64_t)&v5->f0x18_32, 0xffffffff);
-            if (v6 == 1) {
+            if (__builtin_expect(!!(v6 == 1), 0)) {
                 VCALL(v5, 0)(v5, 1);
             }
         continue_b4:
@@ -102,7 +102,7 @@ void sub_145835ef0(struct s_145835ef0_0 *a1)
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;
-    if ((uint64_t)a1 + 16 != (uint64_t)v1) {
+    if (__builtin_expect(!!((uint64_t)a1 + 16 != (uint64_t)v1), 0)) {
         sub_144f5d9a0(v1);
     }
     a1->f0x0_32 = 8;

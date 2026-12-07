@@ -6,7 +6,7 @@
 
 void sub_142123e40(void *a1)
 {
-    if ((uint8_t)sub_1453597b0(a1, 35) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1453597b0(a1, 35) != 0), 0)) {
         if ((*(uint8_t *)&g_149fd6618 & 2) != 0) {
             *(uint8_t *)&g_149fd6618 = 0;
         }

@@ -12,13 +12,13 @@ uint64_t sub_141d18490(struct s_141d18490_0 *a1, uint32_t a2)
 
     v1 = a1->f0x18_8;
     v2 = (rax & 0xffffffffffffff00) | 1;
-    if ((v1 & 1) != 0) {
+    if (__builtin_expect(!!((v1 & 1) != 0), 0)) {
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    if ((a2 & 0x40000) != 0) {
+    if (__builtin_expect(!!((a2 & 0x40000) != 0), 0)) {
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    if ((v1 & 2) != 0 && (v1 & 4) == 0 && (a2 & 0x400000) == 0) {
+    if (__builtin_expect(!!((v1 & 2) != 0 && (v1 & 4) == 0 && (a2 & 0x400000) == 0), 0)) {
         v2 = 0;
     } else {
         v3 = a1->f0x8_f32;

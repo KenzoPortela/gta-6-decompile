@@ -28,11 +28,11 @@ struct s_1400947e0_0 *class_14639dce0::vf1()
     v2 = (void *)this->f0x8_64;
     v3 = this->f0x30_32;
     v4 = (v3 == 0) & (v2 != NULL);
-    if (v4 != 1) {
+    if (__builtin_expect(!!(v4 != 1), 0)) {
         v5 = v3;
     } else {
         VCALL(v2, 14)(v2, local_28, v4);
-        if (*(uint32_u *)&local_28[4] != 1) {
+        if (__builtin_expect(!!(*(uint32_u *)&local_28[4] != 1), 0)) {
             ((int32_t (*)(FD_ANYARGS))sub_1400947e0)(local_28,   &v6);
             v7 = (uint32_t)f32_to_i64_trunc(as_f32((uint32_t)v6)) + 1;
         } else {
@@ -63,18 +63,18 @@ struct s_141a4d960_0 *sub_141a4d960(struct s_141a4d960_0 *a1, struct s_1400947e0
     uint128_t v2;
 
     v1 = a1->f0x4_32;
-    if (v1 != 1) {
+    if (__builtin_expect(!!(v1 != 1), 0)) {
         if (v1 != 2) {
             return a1;
         }
         ((int32_t (*)(FD_ANYARGS))sub_1400947e0)(a2,   &v2);
-        if (!(1e-6f > f32_max_x86(as_f32((uint32_t)v2 ^ 0x80000000), as_f32((uint32_t)v2)))) {
+        if (__builtin_expect(!!(!(1e-6f > f32_max_x86(as_f32((uint32_t)v2 ^ 0x80000000), as_f32((uint32_t)v2)))), 1)) {
             a1->f0x0_32 = as_u32(as_f32(a1->f0x0_32) / as_f32((uint32_t)v2));
             return a1;
         }
     } else {
         v3 = (uint32_t)sub_144f260b0(a2);
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 1)) {
             a1->f0x0_32 = a1->f0x0_32 / v3;
             return a1;
         }

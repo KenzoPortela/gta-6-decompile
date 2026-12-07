@@ -32,7 +32,7 @@ int8_t sub_1404dac30(struct s_1404dac30_0 *a1, uint16_t a2, uint32_t a3)
         v3 = v7 >= a3 ? v5 : ~v5 + v3;
         v4 = (struct s_1404dac30_0 *)(v7 < a3 ? (uint64_t)v6 + 8 : (uint64_t)v4);
     } while ((int64_t)v3 > 0);
-    if ((uint64_t)v4 != (uint64_t)a1 + (v2 << 3) && v4->f0x0_32 == a3) {
+    if (__builtin_expect(!!((uint64_t)v4 != (uint64_t)a1 + (v2 << 3) && v4->f0x0_32 == a3), 1)) {
         return sub_1406132b0(v1, v4->f0x4_32, 2);
     }
     return 1;

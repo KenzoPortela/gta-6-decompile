@@ -14,7 +14,7 @@ uint64_t sub_142418f50(struct s_14241ca90_0 *a1, int32_t a2, void *a3)
             *(uint32_u *)a3 = 10;
             return (uint64_t)a1 + 8;
         }
-        if (a2 != -1540893695) {
+        if (__builtin_expect(!!(a2 != -1540893695), 0)) {
             return 0;
         }
         v1 = (uint64_t)a1 + 13;
@@ -26,7 +26,7 @@ uint64_t sub_142418f50(struct s_14241ca90_0 *a1, int32_t a2, void *a3)
             return local_30;
         }
         if (a2 != 2041204545) {
-            if (a2 != 1087118970) {
+            if (__builtin_expect(!!(a2 != 1087118970), 0)) {
                 return 0;
             }
             *(uint32_u *)a3 = 12;

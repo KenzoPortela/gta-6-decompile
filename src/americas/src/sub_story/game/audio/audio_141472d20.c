@@ -11,7 +11,7 @@ void sub_141472d20(struct s_141472d20_0 *a1, struct s_141472d20_1 *a2)
     void *v2, *v4;
     struct s_141472d20_32 *v5, *v6;
 
-    if (a2 == NULL || a2->f0x100_8 != 0) {
+    if (__builtin_expect(!!(a2 == NULL || a2->f0x100_8 != 0), 0)) {
         return;
     }
     v1 = a1->f0x78_32;
@@ -28,10 +28,10 @@ void sub_141472d20(struct s_141472d20_0 *a1, struct s_141472d20_1 *a2)
         VCALL(a2, 0)(a2, 0);
         sub_144ea5b80(v2, a2); return;
     }
-    if (v3 != v5->f0x0_32) {
+    if (__builtin_expect(!!(v3 != v5->f0x0_32), 0)) {
         for (;;) {
             v6 = (struct s_141472d20_32 *)v5->f0x10_64;
-            if (v6 == NULL) {
+            if (__builtin_expect(!!(v6 == NULL), 0)) {
                 v2 = (void *)a1 + 48;
                 VCALL(a2, 0)(a2, 0);
                 sub_144ea5b80(v2, a2); return;

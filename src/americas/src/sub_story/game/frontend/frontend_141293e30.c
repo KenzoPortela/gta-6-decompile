@@ -7,7 +7,7 @@
 
 int32_t sub_141293e30(struct s_141293e30_0 *a1, struct s_141293e30_1 *a2, struct s_141293e30_2 *a3)
 {
-    uint16_t v1, v2;
+    int16_t v1, v2;
     uint64_t v3, v4, v5;
     uint32_t v6;
 

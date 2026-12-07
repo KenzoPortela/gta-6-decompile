@@ -14,7 +14,7 @@ void sub_145560210(struct s_145560210_0 *a1, void *a2, void *a3)
     v1 = (struct s_145560210_32 *)a1->f0x1160_64;
     v2 = (uint32_t)*(int16_u *)(*(uint64_u *)*(uint64_u *)(v1->f0x20_64 + 248) + ((int64_t)(int16_t)a1->f0x11a0_16 << 1));
     v3 = *(uint64_u *)(v1->f0x0_64 + 232);
-    if (v3 != (uint64_t)class_1461f7650__vf29) {
+    if (__builtin_expect(!!(v3 != (uint64_t)class_1461f7650__vf29), 0)) {
         ((fn_t)v3)(v1, v2, a2, class_1461f7650__vf29);
     } else {
         ((uint64_t (*)(FD_ANYARGS))class_1461f7650__vf29)((struct class_1461f7650 *)v1, v2, a2, class_1461f7650__vf29);

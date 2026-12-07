@@ -28,8 +28,8 @@ int32_t sub_1411c6420(uint64_t a1, uint64_t a2, uint8_t a3, void *a4, uint64_t a
 
     v1 = (struct s_1411c6420_32 *)a5;
     v2 = *(uint32_u *)a4;
-    if (a3 != 6) {
-        if (a3 > 14) {
+    if (__builtin_expect(!!(a3 != 6), 0)) {
+        if (__builtin_expect(!!(a3 > 14), 0)) {
             v3 = (uint32_t)a3 - 28;
             if (v3 > 5) {
                 return 0;
@@ -57,7 +57,7 @@ int32_t sub_1411c6420(uint64_t a1, uint64_t a2, uint8_t a3, void *a4, uint64_t a
             case 2:
                 return 0;
             case 3:
-                if (a1 == 0) {
+                if (__builtin_expect(!!(a1 == 0), 0)) {
                     v8 = 0;
                 } else {
                     v8 = *(uint64_u *)a1;
@@ -97,7 +97,7 @@ int32_t sub_1411c6420(uint64_t a1, uint64_t a2, uint8_t a3, void *a4, uint64_t a
                 v7 = sub_1422e33a0(a1);
                 break;
             case 14:
-                if (a2 == 4) {
+                if (__builtin_expect(!!(a2 == 4), 1)) {
                     v7 = sub_1411c66f0(a1);
                     break;
                 }

@@ -17,7 +17,7 @@ void sub_1411b0b30(struct s_1411b0b30_0 *a1, uint32_t a2)
     a1->f0x8_32 = f32_to_i64_trunc((float)(int64_t)(uint64_t)*(uint32_u *)(*(uint64_u *)&g_14a924088 + 5448) * 5.3333335f);
     a1->f0x20_32 = *(uint32_u *)(g_14aa31a7c + ((uint64_t)a2 << 5));
     a1->f0x38_32 = *(uint32_u *)&g_14abbef40;
-    a1->f0x5c_32 = a2;
     a1->f0x60_32 = 0;
+    a1->f0x5c_32 = a2;
     return;
 }

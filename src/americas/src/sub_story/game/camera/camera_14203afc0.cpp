@@ -20,11 +20,11 @@ void class_1465d21c0::vf4(struct s_1400095e0_32 *a2)
     if (v1 == 0) {
         return;
     }
-    v2 = (void *)a2->f0x8_64;
     v3 = (uint64_t)v1 << 3;
+    v2 = (void *)a2->f0x8_64;
     if (self->f0x8_32 < v1) {
         v4 = self->f0x10_64;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             sub_144d9c130(v4);
         }
         self->f0x10_64 = 0;

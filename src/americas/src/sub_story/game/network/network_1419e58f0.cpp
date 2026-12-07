@@ -20,8 +20,8 @@ int8_t class_1463801f0::vf4()
         }
     }
     v2 = this->f0x70_32;
-    v3 = (void *)this->f0x78_64;
     v4 = v2 << 4;
+    v3 = (void *)this->f0x78_64;
     if (v4 == 0) {
         v5 = 0;
     } else {
@@ -49,7 +49,7 @@ int8_t class_1463801f0::vf4()
         if ((uint8_t)v12 != 0) {
             return v12;
         }
-        if (v5 == v4) {
+        if (__builtin_expect(!!(v5 == v4), 1)) {
             v13 = v4;
             goto continue_b14;
         }

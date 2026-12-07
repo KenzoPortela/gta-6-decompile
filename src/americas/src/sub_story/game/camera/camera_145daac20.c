@@ -6,7 +6,7 @@
 uint64_t sub_145daac20(void)
 {
     uint128_t v1;
-    uint32_t v2;
+    int32_t v2;
 
     v1 = sub_144d9df50();
     v2 = v_fcmp_ole32x4(v1, 0x3e800000) | v_fcmp_ole32x4(0x3f400000, v1);

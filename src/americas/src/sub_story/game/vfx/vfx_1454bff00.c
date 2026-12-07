@@ -11,7 +11,7 @@ float sub_1454bff00(struct s_1454bff00_0 *a1, uint8_t a2, float a3)
     v1 = f32_min_x86(a3 / (a1->f0xc_f32 * a1->f0x1c_f32), 1.0f);
     v2 = v1 * v1;
     v3 = !(v2 > 0.0f);
-    if (!v3 && a2 == 0) {
+    if (__builtin_expect(!!(!v3 && a2 == 0), 1)) {
         v4 = a1->f0x10_f32;
         v5 = a1->f0x14_f32;
         if (!(v4 > v2)) {
@@ -29,7 +29,7 @@ float sub_1454bff00(struct s_1454bff00_0 *a1, uint8_t a2, float a3)
     }
     v8 = a1->f0x10_f32;
     v9 = a1->f0x14_f32;
-    if (!(v8 > v2)) {
+    if (__builtin_expect(!!(!(v8 > v2)), 0)) {
         v10 = as_f32(a1->f0x18_32);
         v11 = (v2 - v8) / (1.0f - v8);
     } else {

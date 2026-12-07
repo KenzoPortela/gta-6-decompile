@@ -17,7 +17,7 @@ uint64_t class_146196cb0::vf6(uint64_t a2, void *a3)
     v2 = (void *)(v1 + 8);
     sub_1407e5920(((struct s_1407e5600_0 *)(v2)), (uint32_t)(int16_t)this->f0x14_16);
     v3 = (struct s_141651150_32 *)this->f0x8_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 1)) {
         v4 = v3->f0x8_64;
         if (v4 != 0) {
             sub_1416511e0(((struct s_1400db110_32 *)(v2)), v4);
@@ -26,7 +26,7 @@ uint64_t class_146196cb0::vf6(uint64_t a2, void *a3)
         }
     }
     v5 = *(ptr_u *)a3;
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         v3 = (struct s_141651150_32 *)VCALL(v5, 4)(v5, 1);
     }
     *(uint64_u *)a3 = v1;

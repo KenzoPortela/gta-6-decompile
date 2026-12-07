@@ -54,7 +54,7 @@ void class_1466a1c80::vf4(struct s_14494ce00_1 *a2)
     uint64_t local_f0;
 
     v1 = a2->f0x20_32;
-    if (v1 > 9) {
+    if (__builtin_expect(!!(v1 > 9), 1)) {
         return;
     }
     switch ((uint64_t)v1) {
@@ -77,7 +77,7 @@ void class_1466a1c80::vf4(struct s_14494ce00_1 *a2)
         } while (v4 < v3->f0x8_16);
         break;
     case 1:
-        if ((int32_t)this->f0x2c_32 >= 1) {
+        if (__builtin_expect(!!((int32_t)this->f0x2c_32 >= 1), 0)) {
             v6 = 0;
             do {
                 sub_14494d9e0(((struct class_1466976d0 *)(a2->f0x0_64)), *(uint16_u *)(this->f0x30_64 + (v6 << 2)));
@@ -395,8 +395,8 @@ void class_1466a1c80::vf4(struct s_14494ce00_1 *a2)
         v161 = ((v156->f0x10_32 % 4021) << 4) + 1184;
         v162 = 0;
         do {
-            v163 = (struct s_14494ce00_32 *)a2->f0x0_64;
             v164 = v161 | (uint32_t)v162;
+            v163 = (struct s_14494ce00_32 *)a2->f0x0_64;
             v165 = (struct s_14494ce00_38 *)sub_14494da10(v163->f0x8c_32, ((void *)(v163->f0x90_64)), (uint16_t)v164);
             if (v165 == NULL) {
                 ((void (*)(FD_ANYARGS))sub_144debd00)(v157,   &v166);

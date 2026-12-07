@@ -29,7 +29,7 @@ int32_t class_14650e250::vf5(struct s_140086830_43 *a2)
         return v2;
     }
     v4 = (struct s_145d93d20_34 *)sub_144ef6450(v3->f0x15c_16);
-    if (this->f0x10_8 == 1) {
+    if (__builtin_expect(!!(this->f0x10_8 == 1), 0)) {
         v5 = ~v4->f0x74_32 & this->f0x14_32;
         v6 = v5 == 0;
     } else {

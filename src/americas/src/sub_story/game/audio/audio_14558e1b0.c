@@ -14,10 +14,10 @@ void sub_14558e1b0(struct s_14558e1b0_0 *a1, void *a2)
         v41, v42, v43, v44, v45, v46;
     uint8_t local_f8[64];
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
-    if ((*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4824) & 6) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4824) & 6) == 0), 0)) {
         v1 = (void *)a1->f0x48_64;
         v2 = *(v256_u *)v1;
         *(v256_u *)(a2 + 16) = *(v256_u *)(v1 + 16);

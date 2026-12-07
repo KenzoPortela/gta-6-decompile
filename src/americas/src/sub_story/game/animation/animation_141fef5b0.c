@@ -16,7 +16,7 @@ uint64_t sub_141fef5b0(struct s_141fef5b0_0 *a1, uint32_t a2)
     v1 = a1->f0x38_32;
     v2 = a1->f0x40_32;
     v3 = sub_1408dc480(a1);
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0xffffffff;
     } else {
         v4 = *(uint32_u *)v3;
@@ -26,7 +26,7 @@ uint64_t sub_141fef5b0(struct s_141fef5b0_0 *a1, uint32_t a2)
         v6 = (struct s_141fef5b0_32 *)a1->f0x8_64;
         v7 = ((uint64_t)v5 << 6) + ((uint64_t)v5 << 2);
         do {
-            if (v6->f0x0_32 == a2) {
+            if (__builtin_expect(!!(v6->f0x0_32 == a2), 0)) {
                 sub_140d5dd60(v6);
             }
             v6 = (void *)v6 + 68;

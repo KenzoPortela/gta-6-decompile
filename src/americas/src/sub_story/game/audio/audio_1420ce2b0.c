@@ -20,7 +20,7 @@ uint64_t sub_1420ce2b0(struct s_1420ce2b0_0 *a1, uint64_t a2, void *a3)
     for (;;) {
         v5 = a1->f0x0_32;
         v6 = (void *)a1->f0x8_64;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             v7 = v5 - 1;
             v8 = v4 & v7;
             v9 = v6 + v8 * 48;
@@ -34,7 +34,7 @@ uint64_t sub_1420ce2b0(struct s_1420ce2b0_0 *a1, uint64_t a2, void *a3)
                     if (v12 == (uint32_t)a2) goto L_b34;
                     v11 = v12;
                 }
-                if (a1->f0x4_32 == v5 * 75 / 100) {
+                if (__builtin_expect(!!(a1->f0x4_32 == v5 * 75 / 100), 0)) {
                     v13 = v5;
                     goto L_b9;
                 }
@@ -43,7 +43,7 @@ uint64_t sub_1420ce2b0(struct s_1420ce2b0_0 *a1, uint64_t a2, void *a3)
                 v6 = (void *)a1->f0x8_64;
                 v14 = (uint32_t)(((uint64_t)v9 - (uint64_t)v6) >> 4) * 0xaaaaaaab;
                 v15 = a1->f0x0_32;
-                if (v15 == v14) {
+                if (__builtin_expect(!!(v15 == v14), 0)) {
                     v16 = v14;
                     break;
                 }
@@ -64,7 +64,7 @@ uint64_t sub_1420ce2b0(struct s_1420ce2b0_0 *a1, uint64_t a2, void *a3)
             L_b34:
                 if (v5 == (uint32_t)v8) break;
                 v16 = (uint32_t)v8;
-                if (*(uint32_u *)(v6 + v16 * 48) != 0) {
+                if (__builtin_expect(!!(*(uint32_u *)(v6 + v16 * 48) != 0), 1)) {
                     v17 = (uint64_t)(uint32_t)v16 * 48;
                     *(v256_u *)(v6 + v17 + 16) = *(v256_u *)a3;
                     return v17;
@@ -127,7 +127,7 @@ uint64_t sub_1420ce2b0(struct s_1420ce2b0_0 *a1, uint64_t a2, void *a3)
             v27 = v27 + 8;
             v21 = v21 + 384;
         } while (v22 != v27);
-        if (v13 != 0) {
+        if (__builtin_expect(!!(v13 != 0), 0)) {
             v40 = (uint64_t)v13 * 48 + (uint64_t)v6;
             v41 = v6;
             for (;;) {
@@ -139,7 +139,7 @@ uint64_t sub_1420ce2b0(struct s_1420ce2b0_0 *a1, uint64_t a2, void *a3)
                     v46 = ((v44 >> 13) ^ v44) * 0xc2b2ae35;
                     v47 = ((v46 >> 16) ^ v46) & v45;
                     v48 = (void *)(v43 + v47 * 48);
-                    if (*(uint32_u *)v48 != 0) {
+                    if (__builtin_expect(!!(*(uint32_u *)v48 != 0), 0)) {
                         v49 = (void *)(v43 + 48);
                         do {
                             v47 = ((uint32_t)((v47 * 48 + (uint64_t)v49 - v43) >> 4) * 0xaaaaaaab) & v45;

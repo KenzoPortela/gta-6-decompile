@@ -14,7 +14,7 @@ void sub_1448fa970(struct s_144e62380_0 *a1, struct s_1448fa970_1 *a2, uint32_t 
 
     v1 = (struct s_14582e700_0 *)a2->f0x50_64;
     if (v1 != NULL) {
-        if ((uint8_t)sub_144e62330(a1, a3, a5, &local_9) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144e62330(a1, a3, a5, &local_9) != 0), 0)) {
             sub_14582e700(v1, local_9);
         }
     }

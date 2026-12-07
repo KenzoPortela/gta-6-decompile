@@ -22,17 +22,17 @@ void class_1465e6050::dtor()
 
     this->vt = ((struct class_1465e6050_vtbl *)((void *)&g_1465e6050));
     v1 = (struct s_144f28750_32 *)this->f0x198_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
         }
     }
     v3 = (struct s_144f28750_33 *)this->f0x190_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = (struct s_144f28750_35 *)v3->f0x18_64;
         v5 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
-        if (v5 == 1) {
+        if (__builtin_expect(!!(v5 == 1), 0)) {
             VCALL(v3, 0)(v3, 1);
         }
         if (v4 != NULL) {
@@ -43,7 +43,7 @@ void class_1465e6050::dtor()
         }
     }
     v7 = (struct s_144f28750_34 *)this->f0x188_64;
-    if (v7 != NULL) {
+    if (__builtin_expect(!!(v7 != NULL), 0)) {
         v8 = atomic_add32((uint64_t)&v7->f0x10_32, 0xffffffff);
         if (v8 == 1) {
             VCALL(v7, 0)(v7, 1);

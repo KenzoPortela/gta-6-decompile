@@ -15,7 +15,7 @@ void class_14666dee0::vf33()
     this->f0xc4_8 = this->f0xc4_8 | 0x80;
     sub_145b3e4b0(this);
     v1 = (void *)this->f0x108_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     sub_1454d6430(((char *)((void *)this)) + 264, 0); return;
@@ -29,7 +29,7 @@ void sub_145b3e4b0(struct class_14666dee0 *a1)
     uint32_t v4, v6;
     struct s_145b3e4b0_34 *v5;
 
-    if ((a1->f0xd0_32 & 0x1fc0000) != 0x40000) {
+    if (__builtin_expect(!!((a1->f0xd0_32 & 0x1fc0000) != 0x40000), 1)) {
         return;
     }
     v1 = (struct s_145b3e4b0_33 *)sub_144dd7540(*(uint32_u *)(a1->f0x10_64 + 156));
@@ -41,7 +41,7 @@ void sub_145b3e4b0(struct class_14666dee0 *a1)
         return;
     }
     v3 = VCALL(v2, 67)(v2, 0);
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0x1ffff;
     } else {
         v5 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14ab7f648));

@@ -25,7 +25,7 @@ void class_1461de810::vf2(struct s_1400032a0_0 *a2, uint64_t a3, uint64_t a4, ui
     uint64_t v9, v13, v14;
     void *v10;
     int32_t v12;
-    int64_t v18, v20, v22, v23, v24;
+    uint64_t v18, v20, v22, v23, v24;
     uint32_t local_23c;
     uint8_t local_238[516];
 
@@ -36,7 +36,7 @@ void class_1461de810::vf2(struct s_1400032a0_0 *a2, uint64_t a3, uint64_t a4, ui
     v2 = a6;
     this->f0xe0_64 = (uint64_t)a2;
     ((struct class_146682670 *)((struct class_146682670 *)this))->vf2(((struct s_1417b5360_1 *)(a2)), ((void *)(a3)), a4, v1, v2);
-    if (this->f0xe8_8 != 0) {
+    if (__builtin_expect(!!(this->f0xe8_8 != 0), 1)) {
         return;
     }
     v3 = *(uint32_u *)&g_149e584d0;
@@ -88,7 +88,7 @@ void class_1461de810::vf2(struct s_1400032a0_0 *a2, uint64_t a3, uint64_t a4, ui
             v18 = *(uint64_u *)&g_149e584e0;
             v19 = v17;
             for (;;) {
-                if (v18 < 4294967296) {
+                if (__builtin_expect(!!(v18 < 4294967296), 0)) {
                     pause();
                     v18 = *(uint64_u *)&g_149e584e0;
                 } else {
@@ -163,7 +163,10 @@ void sub_144857490(struct s_144857490_0 *a1, void *a2, struct s_144857490_2 *a3)
     struct s_144857490_33 *v19;
 
     v1 = a1->f0x8_32;
-    if (v1 == 0) {
+    if (!(v1 == 0)) {
+        v4 = v1;
+        v5 = a1->f0x17_8 == 0;
+    } else {
         v2 = (uint32_t)sub_1400f6200(10);
         a1->f0x8_32 = v2;
         a1->f0x0_64 = sub_144f97130(v2 > -1 ? (uint64_t)(uint32_t)v2 << 3 : 0xffffffffffffffff);
@@ -177,9 +180,6 @@ void sub_144857490(struct s_144857490_0 *a1, void *a2, struct s_144857490_2 *a3)
         a1->f0x17_8 = 1;
         v4 = v2;
         v5 = 0;
-    } else {
-        v4 = v1;
-        v5 = a1->f0x17_8 == 0;
     }
     v6 = a1->f0x10_32 + 1;
     a1->f0x10_32 = v6;
@@ -320,11 +320,11 @@ uint64_t class_1461de810::vf4()
     bool v3, v18, v23, v27;
     struct s_144857740_32 *v4;
     struct s_144857740_33 *v6;
-    int32_t v8, v14;
+    uint32_t v8, v14;
     uint64_t v9, v10, v12, v15, v16;
     struct s_144857740_34 *v11;
     void *v13;
-    int64_t v20, v22, v24, v25, v26;
+    uint64_t v20, v22, v24, v25, v26;
     uint32_t local_23c;
     uint8_t local_238[516];
 
@@ -414,7 +414,7 @@ uint64_t class_1461de810::vf4()
         v20 = *(uint64_u *)&g_149e584e0;
         v21 = v19;
         while (v21 != 0) {
-            if (v20 < 4294967296) {
+            if (__builtin_expect(!!(v20 < 4294967296), 0)) {
                 pause();
                 v20 = *(uint64_u *)&g_149e584e0;
             } else {

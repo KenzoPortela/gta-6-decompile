@@ -14,7 +14,7 @@ void sub_1419098d0(struct s_1419098d0_0 *a1, void *a2)
         v47, v48, v49, v50, v51, v52, v53;
     struct s_1419098d0_33 *v15;
     struct s_1419098d0_35 *v16;
-    uint16_t v21, v22;
+    int16_t v21, v22;
 
     v1 = a1->f0x30_32;
     v2 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)v1 << 4);

@@ -11,7 +11,7 @@
 int32_t sub_140a0e140(struct s_140a0e140_0 *a1, struct s_140a0e140_1 *a2, int32_t a3, uint32_t a4)
 {
     struct s_144e25940_0 *v1;
-    int16_t v2;
+    uint16_t v2;
     struct s_140a0e140_33 *v3;
     uint64_t v4;
     uint32_t v5, v7, v9;
@@ -33,7 +33,7 @@ int32_t sub_140a0e140(struct s_140a0e140_0 *a1, struct s_140a0e140_1 *a2, int32_
         v4 = a4;
     } else {
         v5 = (uint32_t)sub_144ec90d0(v3, (uint32_t)v2, local_24);
-        if (v5 != (uint32_t)sub_144ec90d0(v3, (uint32_t)a3, local_28) || v2 == -1) {
+        if (__builtin_expect(!!(v5 != (uint32_t)sub_144ec90d0(v3, (uint32_t)a3, local_28) || v2 == -1), 1)) {
             v4 = v5;
         } else {
             v6 = (uint32_t)v2;
@@ -46,7 +46,7 @@ int32_t sub_140a0e140(struct s_140a0e140_0 *a1, struct s_140a0e140_1 *a2, int32_
             v4 = v5;
         }
     }
-    if (a3 != -1) {
+    if (__builtin_expect(!!(a3 != -1), 0)) {
         v7 = a3;
         do {
             v8 = v7 == (uint32_t)v2;

@@ -8,14 +8,14 @@ uint64_t class_1465339c0__vf4(uint64_t a1, struct s_143b9e4d0_1 *a2)
 {
     uint64_t v1, v2, v4, v5, v8;
     int32_t v3, v6;
-    uint32_t v7, v10, v11, v12;
+    int32_t v7, v10, v11, v12;
     struct s_143b9e4d0_33 *v9;
 
     v1 = a2->f0x20_64;
     if (v1 != 0) {
         v2 = sub_144da10f0(*(uint32_u *)(a2->f0x18_64 + 156));
         v3 = *(uint32_u *)(v2 + 420);
-        if (v3 < 1) {
+        if (__builtin_expect(!!(v3 < 1), 0)) {
             v4 = 0;
             return (v2 & 0xffffffffffffff00) | (uint8_t)(v1 == v4);
         }

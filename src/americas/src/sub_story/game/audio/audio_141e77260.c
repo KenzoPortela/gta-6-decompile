@@ -7,7 +7,7 @@
 void sub_141e77260(uint32_t a1, uint32_t a2)
 {
     void *v1, *v3, *v10, *v12, *v13, *v14, *v15, *v16, *v17, *v18;
-    uint64_t v2, v4, v7, v8, v11;
+    int64_t v2, v4, v7, v8, v11;
     v256_t v5, v6, v9, v19, v20, v21, v22, v23;
     uint128_t v24, v25;
 

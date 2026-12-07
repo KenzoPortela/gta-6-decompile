@@ -31,7 +31,7 @@ void sub_1458fcc10(struct class_146523ca0 *a1)
     v4 = (struct s_1458fcc10_33 *)a1->f0x498_64;
     v5 = (v3 & 0x20) >> 5;
     v6 = sub_1458fcd30(v4);
-    if (((uint8_t)v2 & v5) != 0 || (uint8_t)v6 == 0) {
+    if (__builtin_expect(!!(((uint8_t)v2 & v5) != 0 || (uint8_t)v6 == 0), 0)) {
         if ((uint8_t)sub_144e2c670(0x9f8a794c) == 0 || (a1->f0x96d_8 & 8) == 0) {
             return;
         }

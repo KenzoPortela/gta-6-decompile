@@ -12,7 +12,7 @@ int8_t sub_14078b0c0(uint32_t a1, void *a2)
 
     v1 = sub_144fca320(a1, 14);
     v2 = v1 != 0;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         v3 = *(ptr_u *)&g_1499aaa78;
         *(uint32_u *)a2 = (v1 - v3->f0x0_64) / v3->f0x8_32;
     }

@@ -9,7 +9,7 @@ void sub_140a10bc0(struct s_140a10bc0_0 *a1, void *a2)
     struct s_140a10bc0_32 *v1;
     uint16_t v2;
 
-    if (*(uint8_t *)a2 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)a2 == 0), 1)) {
         return;
     }
     if (a1 != NULL) {

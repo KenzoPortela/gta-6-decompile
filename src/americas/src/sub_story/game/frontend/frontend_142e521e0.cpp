@@ -61,8 +61,8 @@ int8_t sub_142e522f0(void *a1, void *a2, struct class_1462947c0 *a3, void *a4, u
 
     v1 = *(uint128_t *)a1;
     v2 = *(uint128_t *)a4;
-    v3 = *(uint128_t *)a5;
     local_28 = *(uint128_t *)a2;
+    v3 = *(uint128_t *)a5;
     local_18 = v1;
     local_38 = v2;
     local_48 = v3;

@@ -9,7 +9,7 @@ struct class_146324e20 *sub_142ad97e0(void)
     struct class_146324e20 *v1;
 
     v1 = (struct class_146324e20 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(224, 16);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_146324e20 *)(v1))->ctor();
     }
     return v1;

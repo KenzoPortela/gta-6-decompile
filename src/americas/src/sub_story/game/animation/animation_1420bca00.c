@@ -13,13 +13,13 @@ void sub_1420bca00(struct s_1420bca00_0 *a1, int32_t a2)
 
     v1 = sub_144d9c140(16, (int64_t)a2 * 208);
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (int64_t)v2 * 208;
         v4 = a1->f0x8_64 + 80;
         v5 = 0;
         do {
             v6 = (void *)(v1 + v5);
-            if (v6 != NULL) {
+            if (__builtin_expect(!!(v6 != NULL), 0)) {
                 v7 = (void *)(v4 + v5);
                 *(uint128_t *)v6 = *(uint128_t *)(v7 - 80);
                 *(uint128_t *)(v6 + 16) = *(uint128_t *)(v7 - 64);
@@ -37,7 +37,7 @@ void sub_1420bca00(struct s_1420bca00_0 *a1, int32_t a2)
         } while (v3 != v5);
     }
     v10 = a1->f0x8_64;
-    if (v10 != 0) {
+    if (__builtin_expect(!!(v10 != 0), 0)) {
         sub_144d9c130(v10);
     }
     a1->f0x8_64 = v1;

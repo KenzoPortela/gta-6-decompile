@@ -74,8 +74,8 @@ void sub_1457838d0(void)
     sub_141d20d40(v4, 3, 732, 4, 0, 0);
     sub_145783de0();
     v5 = *(uint32_u *)&g_149aa5e00;
-    *(ptr_u *)local_e0 = (void *)&g_149aa5da0;
     *(uint64_u *)&local_e0[8] = (int64_t)v5 << 1;
+    *(ptr_u *)local_e0 = (void *)&g_149aa5da0;
     *(uint128_u *)&local_e0[16] = 0;
     *(uint64_u *)&local_e0[29] = 0;
     v6 = (struct class_1461e0360 *)sub_144f97130(64);

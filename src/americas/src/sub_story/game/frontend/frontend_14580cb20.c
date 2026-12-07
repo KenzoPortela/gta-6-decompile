@@ -29,7 +29,7 @@ void sub_14580cb20(struct s_14580cb20_0 *a1, uint32_t a2)
         v9 = 0;
         do {
             v10 = *(uint64_u *)(v3 + v9);
-            if (v10 != 0) {
+            if (__builtin_expect(!!(v10 != 0), 0)) {
                 ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 8);
             }
             v9 = v9 + 8;

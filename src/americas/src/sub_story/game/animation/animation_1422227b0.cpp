@@ -9,7 +9,7 @@
 struct class_1463b9670 *class_1463b9670::vf2()
 {
     struct class_1463b9670 *v1;
-    uint16_t v2;
+    int16_t v2;
     uint64_t v3, v6, v7, v8, v10, v11, v20, v22;
     v256_t v4, v5, v9, v13, v14, v15, v16, v17;
     void *v12, *v21;

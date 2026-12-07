@@ -9,7 +9,7 @@ void sub_1422572d0(uint32_t a1)
     uint32_t v1;
 
     v1 = *(uint32_u *)&g_147453ed0;
-    if (v1 != a1) {
+    if (__builtin_expect(!!(v1 != a1), 0)) {
         sub_145b5d3d0(v1, a1);
         *(uint32_u *)&g_147453ed0 = a1;
     }

@@ -15,7 +15,7 @@ uint64_t class_1464772a0::vf4()
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    if (this->f0x18_8 == 0) {
+    if (__builtin_expect(!!(this->f0x18_8 == 0), 1)) {
         return (uint64_t)v1;
     }
     v1 = (struct s_145d65bc0_32 *)sub_144fdf400(v1->f0x9c_32);

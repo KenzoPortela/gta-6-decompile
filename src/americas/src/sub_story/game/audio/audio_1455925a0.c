@@ -8,20 +8,20 @@
 int32_t sub_1455925a0(struct s_1455925a0_0 *a1)
 {
     uint128_t xmm8;
-    uint32_t v1, v2, v6;
+    int32_t v1, v2, v6;
     void *v3, *v14, *v17;
     uint64_t v4, v12, v13, v15, v24;
     uint8_t v5, v8, v9;
     int32_t v7;
     struct s_1455925a0_32 *v10;
-    uint16_t v11;
+    int16_t v11;
     uint128_t v16, v18, v19, v20, v21, v22, v23;
 
-    if ((int32_t)a1->f0x1d4_32 > 64) {
+    if (__builtin_expect(!!((int32_t)a1->f0x1d4_32 > 64), 0)) {
         v1 = 0;
     } else {
         v2 = a1->f0x14_32;
-        if (v2 == 0) {
+        if (__builtin_expect(!!(v2 == 0), 0)) {
             v1 = 2;
         } else {
             v3 = (void *)a1->f0x0_64;

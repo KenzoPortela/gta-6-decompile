@@ -17,7 +17,7 @@ void sub_140d20b20(struct s_140d20b20_0 *a1)
         sub_140d20ba0(a1); return;
     }
     sub_140d20e50(a1);
-    if (a1->f0xb8_16 != 0) {
+    if (__builtin_expect(!!(a1->f0xb8_16 != 0), 0)) {
         v1 = (void *)a1 + 32;
         v2 = 0;
         for (;;) {
@@ -45,7 +45,7 @@ void sub_140d20ba0(struct s_140d20ba0_0 *a1)
 
     v1 = a1->f0xfc_32;
     v2 = v1 - 1;
-    if (v2 >= 0) {
+    if (__builtin_expect(!!(v2 >= 0), 0)) {
         v3 = *(ptr_u *)&g_14a9b3f48;
         v4 = (uint64_t)(uint32_t)v2 + 1;
         v5 = v1;
@@ -82,7 +82,7 @@ void sub_140d20ba0(struct s_140d20ba0_0 *a1)
             v17 = (void *)a1->f0x110_64;
             v18 = (uint64_t)v17 + (v15 << 2) - 4;
             v19 = *(uint32_u *)v18;
-            if (v19 != 0x1ffff) {
+            if (__builtin_expect(!!(v19 != 0x1ffff), 0)) {
                 v20 = *(uint32_u *)(v14->f0x28_64 + ((uint64_t)(v19 & 0x1ffff) << 2));
                 if ((v19 ^ v20) <= 0x1ffff && (v21 = v14->f0x30_32, (v20 & v21) == v21) && v14->f0x0_64 != 0) goto L_b19;
             }
@@ -109,7 +109,7 @@ void sub_140d20ba0(struct s_140d20ba0_0 *a1)
             v29 = (void *)a1->f0x120_64;
             v30 = (uint64_t)v29 + (v27 << 2) - 4;
             v31 = *(uint32_u *)v30;
-            if (v31 != 0x1ffff) {
+            if (__builtin_expect(!!(v31 != 0x1ffff), 0)) {
                 v32 = *(uint32_u *)(v26->f0x28_64 + ((uint64_t)(v31 & 0x1ffff) << 2));
                 if ((v31 ^ v32) <= 0x1ffff && (v33 = v26->f0x30_32, (v32 & v33) == v33) && v26->f0x0_64 != 0) goto L_b29;
             }
@@ -136,7 +136,7 @@ void sub_140d20ba0(struct s_140d20ba0_0 *a1)
             v41 = (void *)a1->f0x130_64;
             v42 = (uint64_t)v41 + (v39 << 2) - 4;
             v43 = *(uint32_u *)v42;
-            if (v43 != 0x1ffff) {
+            if (__builtin_expect(!!(v43 != 0x1ffff), 0)) {
                 v44 = *(uint32_u *)(v38->f0x28_64 + ((uint64_t)(v43 & 0x1ffff) << 2));
                 if ((v43 ^ v44) <= 0x1ffff && (v45 = v38->f0x30_32, (v44 & v45) == v45) && v38->f0x0_64 != 0) goto L_b39;
             }

@@ -22,8 +22,8 @@ struct class_1466838d0 *class_1466838d0::ctor()
     this->vt = ((struct class_1466838d0_vtbl *)((void *)&g_1466838d0));
     this->f0x910_32 = 0;
     this->f0x914_16 = this->f0x914_16 | 0x7ff;
-    v4 = (this->f0x91e_8 & 0xe0) | 0xf;
     this->f0x916_8 = (this->f0x916_8 & 0xe0) | 0xf;
+    v4 = (this->f0x91e_8 & 0xe0) | 0xf;
     this->f0x918_32 = 0;
     this->f0x91c_16 = this->f0x91c_16 | 0x7ff;
     this->f0x91e_8 = v4;

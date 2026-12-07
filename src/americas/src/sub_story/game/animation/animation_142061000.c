@@ -17,13 +17,13 @@ uint64_t sub_142061000(struct s_142061000_0 *a1, uint64_t a2, uint8_t a3)
     void *v7, *v16;
     uint128_t v13, v17;
 
-    if ((a3 & 1) == 0) {
+    if (__builtin_expect(!!((a3 & 1) == 0), 0)) {
         return 0;
     }
     v1 = a1->f0x9c_32;
     v2 = (struct s_142061000_32 *)sub_14515d910(v1);
     v3 = (struct s_142061000_33 *)sub_144fe37f0(v1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v4 = 0;
     } else {
         v4 = (int32_t)v2->f0x94_32 > 0;

@@ -16,7 +16,7 @@ void sub_1403999f0(struct s_1403999f0_0 *a1, float a2)
 {
     uint32_t v1;
 
-    if (a1->f0x12d_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x12d_8 != 0), 0)) {
         v1 = as_u32(a2);
     } else {
         v1 = 0xbf800000;

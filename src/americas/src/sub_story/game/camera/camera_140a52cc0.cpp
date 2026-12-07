@@ -30,10 +30,10 @@ int32_t class_1463a3e60::vf2(struct s_14004dc20_0 *a2)
             v5 = NULL;
         } else {
             v5 = (struct s_140a52cc0_34 *)sub_140a52d60(this->f0x8_32);
-            if (v5 != NULL) {
+            if (__builtin_expect(!!(v5 != NULL), 0)) {
                 v6 = sub_140c89640(v3->f0x48_32);
-                v7 = (void *)v5->f0x8_64;
                 v8 = v5->f0x4_32;
+                v7 = (void *)v5->f0x8_64;
                 v9 = (uint64_t)v8 << 2;
                 v10 = ((char *)(v7)) + v9;
                 if (v8 == 0) {

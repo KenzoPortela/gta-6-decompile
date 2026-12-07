@@ -23,7 +23,7 @@ int32_t sub_1420f6bd0(struct s_1420f6bd0_0 *a1, uint64_t a2, uint64_t a3)
     void *v13;
     uint8_t local_48[32];
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         v1 = 0;
     } else {
         v2 = (struct s_1420f6bd0_32 *)a1->f0x48_64;
@@ -31,7 +31,7 @@ int32_t sub_1420f6bd0(struct s_1420f6bd0_0 *a1, uint64_t a2, uint64_t a3)
         if (v3 == 0) {
             v4 = v2->f0x30_8;
             v5 = (rsi & 0xffffffffffffff00) | 1;
-            if (v4 == 2) {
+            if (__builtin_expect(!!(v4 == 2), 0)) {
                 if ((uint64_t)v2 == *(uint64_u *)&g_149e26110 || (uint64_t)v2 == *(uint64_u *)&g_14aab7e70) {
                     v6 = NULL;
                     v1 = (v5 & 0xffffffffffffff00) | ((uint8_t)v5 & (uint8_t)(uint64_t)v6);
@@ -57,7 +57,7 @@ int32_t sub_1420f6bd0(struct s_1420f6bd0_0 *a1, uint64_t a2, uint64_t a3)
                 }
                 v10 = v_shuffle32x4(v_fmul32x4(*(uint128_t *)&g_149e2a900, *(uint128_u *)((void *)v2 + 80)), 0, 0, 1, 2, 7);
                 v11 = v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7));
-                if (!(0.0f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7))))) {
+                if (__builtin_expect(!!(!(0.0f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7))))), 1)) {
                     v6 = NULL;
                     v1 = (v5 & 0xffffffffffffff00) | ((uint8_t)v5 & (uint8_t)(uint64_t)v6);
                     return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
@@ -75,7 +75,7 @@ int32_t sub_1420f6bd0(struct s_1420f6bd0_0 *a1, uint64_t a2, uint64_t a3)
             VCALL(v2, 70)(v2, local_48, v3);
             v12 = v_fsub32x4(*(uint128_t *)&local_48[16], *(uint128_u *)local_48);
             v5 = ((uint64_t)local_48 & 0xffffffffffffff00) | 1;
-            if (!(20.0f > as_f32((uint32_t)v12))) {
+            if (__builtin_expect(!!(!(20.0f > as_f32((uint32_t)v12))), 0)) {
                 if (!(20.0f > as_f32((uint32_t)v_shuffle32x4(v12, v12, 1, 1, 3, 3)))) {
                     v5 = 0;
                 }

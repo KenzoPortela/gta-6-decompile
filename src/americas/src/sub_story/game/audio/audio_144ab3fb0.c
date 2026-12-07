@@ -6,7 +6,7 @@
 
 uint64_t sub_144ab3fb0(uint32_t a1, uint32_t a2)
 {
-    uint8_t v1;
+    int8_t v1;
     uint64_t v2;
     uint64_t local_18;
 

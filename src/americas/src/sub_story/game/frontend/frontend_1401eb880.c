@@ -13,7 +13,7 @@ void *sub_1401eb880(struct s_1401eb880_0 *a1, uint32_t a2)
     uint32_t v4, v5;
 
     v1 = a2;
-    if (((uint8_t)a2 & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)a2 & 1) != 0), 0)) {
         return (void *)((v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1));
     }
     v2 = (struct s_1401eb880_32 *)sub_144d9f7c0(a1->f0x9c_32);

@@ -31,8 +31,8 @@ void sub_14574dff0(uint32_t a1, void *a2)
         *(uint32_u *)a2 = v1;
         return;
     }
-    v2 = *(ptr_u *)&g_14a1e8388;
     v3 = a1 & 0x1ffff;
+    v2 = *(ptr_u *)&g_14a1e8388;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
     if ((a1 ^ v4) > 0x1ffff || (v5 = v2->f0x30_32, (v4 & v5) != v5)) {
         v1 = 0xffffffff;

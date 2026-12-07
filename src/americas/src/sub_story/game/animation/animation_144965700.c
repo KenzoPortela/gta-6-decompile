@@ -60,8 +60,8 @@ uint64_t sub_144965810(void *a1)
         }
     }
     v6 = *(uint128_u *)((void *)v1 + 16);
-    v7 = v1->f0x8_32;
     v8 = (void *)v3->f0x10_64;
+    v7 = v1->f0x8_32;
     local_28 = *(uint128_u *)((void *)v1 + 32);
     local_18 = v6;
     return sub_144965700(v8, v7, &local_18, &local_28);

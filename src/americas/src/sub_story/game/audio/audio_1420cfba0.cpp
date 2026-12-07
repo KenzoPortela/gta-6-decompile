@@ -18,7 +18,7 @@ uint128_t class_1465f7200::vf5(uint32_t a2, uint128_t a3)
     switch ((uint64_t)v1) {
     case 0:
         if (as_f32((uint32_t)a3) >= -96.0f) {
-            if (!(40.0f >= as_f32((uint32_t)a3))) {
+            if (__builtin_expect(!!(!(40.0f >= as_f32((uint32_t)a3))), 0)) {
                 xmm0 = 0x42200000;
             } else {
                 xmm0 = (uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)a3) + 99.0f) & as_u128(exp2f(as_f32((uint32_t)a3) * 0.1660964f));
@@ -58,7 +58,7 @@ uint128_t class_1465f7200::vf5(uint32_t a2, uint128_t a3)
         break;
     case 4:
         if (as_f32((uint32_t)a3) >= 0.001f) {
-            if (2.0f >= as_f32((uint32_t)a3)) {
+            if (__builtin_expect(!!(2.0f >= as_f32((uint32_t)a3)), 0)) {
                 return sub_141aa7a60(this, a3);
             }
             xmm0 = 0x40000000;
@@ -66,7 +66,7 @@ uint128_t class_1465f7200::vf5(uint32_t a2, uint128_t a3)
         break;
     case 5:
         if (as_f32((uint32_t)a3) >= 1e-5f) {
-            if (1.0f >= as_f32((uint32_t)a3)) {
+            if (__builtin_expect(!!(1.0f >= as_f32((uint32_t)a3)), 0)) {
                 return sub_141aa79f0(this, a3);
             }
             xmm0 = 0x3f800000;

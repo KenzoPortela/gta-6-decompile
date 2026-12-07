@@ -14,7 +14,7 @@ int8_t sub_142054e70(struct s_142054e70_0 *a1)
     v1 = a1->f0x20_16;
     a1->f0x20_16 = v1 - 1;
     v2 = v1 == 1;
-    if (!v2) {
+    if (__builtin_expect(!!(!v2), 1)) {
         return v2;
     }
     v3 = a1->f0x4_32;

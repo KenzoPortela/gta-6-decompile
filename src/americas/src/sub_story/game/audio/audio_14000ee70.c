@@ -44,7 +44,7 @@ int8_t sub_14000ee70(int32_t a1, struct s_14000ee70_1 *a2, struct s_14000ee70_2 
                         } else {
                             v13 = v10;
                             for (;;) {
-                                if (v11 == NULL) {
+                                if (__builtin_expect(!!(v11 == NULL), 0)) {
                                     v6 = v2;
                                     break;
                                 }
@@ -56,8 +56,8 @@ int8_t sub_14000ee70(int32_t a1, struct s_14000ee70_1 *a2, struct s_14000ee70_2 
                                     v6 = v2;
                                     break;
                                 }
-                                v16 = v3->f0xc_16;
                                 v17 = v11->f0x4_16;
+                                v16 = v3->f0xc_16;
                                 v4 = v16 + 1;
                                 v3->f0xc_16 = v4;
                                 *(uint16_u *)((void *)v3 + (v16 << 1) + 18) = v17;
@@ -100,8 +100,8 @@ int8_t sub_14000ee70(int32_t a1, struct s_14000ee70_1 *a2, struct s_14000ee70_2 
                             a2 = NULL;
                             goto continue_b53;
                         }
-                        v21 = v3->f0xc_16;
                         v22 = a3->f0x4_16;
+                        v21 = v3->f0xc_16;
                         v4 = v21 + 1;
                         v3->f0xc_16 = v4;
                         *(uint16_u *)((void *)v3 + (v21 << 1) + 18) = v22;
@@ -130,7 +130,7 @@ int8_t sub_14000ee70(int32_t a1, struct s_14000ee70_1 *a2, struct s_14000ee70_2 
                             v6 = v2;
                             goto continue_b53;
                         }
-                        if (!(v8 >= as_f32((uint32_t)v24))) {
+                        if (__builtin_expect(!!(!(v8 >= as_f32((uint32_t)v24))), 1)) {
                             a3 = (struct s_14000ee70_2 *)a3->f0x18_64;
                             v7 = v7 - 1;
                             v6 = v2;
@@ -178,8 +178,8 @@ int8_t sub_14000ee70(int32_t a1, struct s_14000ee70_1 *a2, struct s_14000ee70_2 
                         a2 = (struct s_14000ee70_1 *)a2->f0x18_64;
                         goto continue_b53;
                     }
-                    v33 = v3->f0xc_16;
                     v34 = v27->f0x4_16;
+                    v33 = v3->f0xc_16;
                     v4 = v33 + 1;
                     v3->f0xc_16 = v4;
                     *(uint16_u *)((void *)v3 + (v33 << 1) + 18) = v34;
@@ -226,7 +226,7 @@ int8_t sub_14000ee70(int32_t a1, struct s_14000ee70_1 *a2, struct s_14000ee70_2 
             }
             a3 = (struct s_14000ee70_2 *)a3->f0x18_64;
         }
-        if (((uint8_t)(uint64_t)v5 & 1) == 0) {
+        if (__builtin_expect(!!(((uint8_t)(uint64_t)v5 & 1) == 0), 0)) {
             a2 = NULL;
         } else {
             v5 = (struct s_14000ee70_32 *)a2->f0x0_64;

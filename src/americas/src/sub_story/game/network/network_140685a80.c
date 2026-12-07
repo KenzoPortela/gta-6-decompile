@@ -8,7 +8,7 @@ int8_t sub_140685a80(uint32_t a1)
     uint64_t v1;
     uint8_t v2;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = sub_144dc06c0(a1);
         v2 = (uint32_t)v1 < 5000;
     } else {

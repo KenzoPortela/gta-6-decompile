@@ -12,7 +12,7 @@ void sub_1420cf860(struct s_1420cf860_0 *a1, uint32_t a2)
 
     v1 = (void *)sub_144d9c140(16, (uint64_t)a2 << 5);
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         memcpy(v1, a1->f0x8_64, (uint64_t)v2 << 5);
     }
     v3 = a1->f0x8_64;

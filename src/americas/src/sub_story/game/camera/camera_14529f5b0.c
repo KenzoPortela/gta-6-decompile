@@ -13,7 +13,7 @@ void *sub_14529f5b0(uint32_t a1)
     void *v7, *v8;
 
     v1 = (struct s_14529f5b0_32 *)sub_14529f640(a1);
-    if (v1 == NULL || v1->f0x149_8 != 0) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x149_8 != 0), 1)) {
         return NULL;
     }
     v2 = v1->f0x160_32;

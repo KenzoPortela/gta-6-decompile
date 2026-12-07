@@ -13,7 +13,7 @@ int32_t sub_144e62fc0(void *a1, void *a2)
     v1 = *(ptr_u *)a1;
     v2 = *(ptr_u *)a2;
     v3 = v2->f0x2038_32;
-    if (v1->f0x2038_32 == 2) {
+    if (__builtin_expect(!!(v1->f0x2038_32 == 2), 0)) {
         if (v3 != 2) {
             return 0xffffffff;
         }

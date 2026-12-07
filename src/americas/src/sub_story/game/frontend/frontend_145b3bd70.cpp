@@ -74,7 +74,7 @@ void sub_145b3bee0(struct s_145b3bee0_0 *a1)
     v256_t v11, v12, v13;
 
     v1 = sub_144d9c140(4, 0x8400);
-    if (a1->f0x4_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x4_32 != 0), 0)) {
         v2 = (void *)a1->f0x8_64;
         v3 = a1->f0x4_32;
         if (v3 != 0) {
@@ -110,7 +110,7 @@ void sub_145b3bee0(struct s_145b3bee0_0 *a1)
         }
     }
     v14 = a1->f0x8_64;
-    if (v14 != 0) {
+    if (__builtin_expect(!!(v14 != 0), 0)) {
         sub_144d9c130(v14);
     }
     a1->f0x8_64 = v1;

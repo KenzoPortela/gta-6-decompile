@@ -17,9 +17,9 @@ void sub_143e54800(void *a1, uint32_t a2, uint8_t a3, void *a4)
     uint8_t local_a8[15];
     uint8_t local_99[89];
 
-    v1 = *(ptr_u *)&g_149a631e0;
     v2 = ((uint64_t)a3 << 3) + 2;
-    if (v1->f0xc_32 - v1->f0x10_32 < 101) {
+    v1 = *(ptr_u *)&g_149a631e0;
+    if (__builtin_expect(!!(v1->f0xc_32 - v1->f0x10_32 < 101), 0)) {
         sub_1401ddbe0(a1, a2, v2); return;
     }
     v3 = (uint64_t)local_99 & 0xfffffffffffffff0;

@@ -13,7 +13,7 @@ void sub_142037a20(struct s_142037a20_0 *a1, uint32_t a2, uint64_t a3)
 
     v1 = sub_144d9c140(8, (uint64_t)a2 * 104);
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 1)) {
         v3 = (void *)a1->f0x8_64;
         v4 = (uint64_t)v2 * 104;
         v5 = (void *)(v1 + 15);

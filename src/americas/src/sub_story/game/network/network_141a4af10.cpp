@@ -14,7 +14,7 @@ void class_1462eb2b0::dtor()
     this->vt = ((struct class_1462eb2b0_vtbl *)((void *)&g_1462eb2b0));
     v1 = (void *)this->f0x48_64;
     v2 = this->f0x44_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = ((uint64_t)v2 << 6) + ((uint64_t)v2 << 9);
         v4 = 295;
         v5 = ((char *)(v1)) + 295;

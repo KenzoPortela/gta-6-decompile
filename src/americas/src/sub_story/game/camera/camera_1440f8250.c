@@ -31,7 +31,7 @@ int8_t sub_1440f8250(struct s_1440f8250_0 *a1, struct s_1440f8250_1 *a2)
     }
     v3 = a2->f0x60_32;
     v4 = (uint64_t)v3 & 0x1ffff;
-    if (v4 != 0x1ffff) {
+    if (__builtin_expect(!!(v4 != 0x1ffff), 1)) {
         v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
         if (v5 == NULL) {
             v6 = 0;
@@ -44,7 +44,7 @@ int8_t sub_1440f8250(struct s_1440f8250_0 *a1, struct s_1440f8250_1 *a2)
         v6 = 0;
     }
     v9 = v2->f0xfc0_32;
-    if ((uint8_t)sub_14501bbd0(v9, v2->f0x1010_8) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14501bbd0(v9, v2->f0x1010_8) == 0), 1)) {
         return 0;
     }
     v10 = v9 & 0x1ffff;

@@ -9,14 +9,14 @@
 
 void sub_1443703d0(struct s_1443703d0_0 *a1, struct s_1443703d0_1 *a2)
 {
-    uint32_t v1, v3, v9, v10, v21, v23;
+    int32_t v1, v3, v9, v10, v21, v23;
     uint64_t v2, v4, v5, v6, v7, v12, v13, v18;
     void *v8, *v11, *v14, *v15, *v16, *v17, *v19;
     struct s_1443703d0_32 *v20;
     struct s_1443703d0_33 *v22;
 
     v1 = a2->f0x4_32;
-    if ((a2->f0x18_8 & (v1 == 0x275822c4)) != 0) {
+    if (__builtin_expect(!!((a2->f0x18_8 & (v1 == 0x275822c4)) != 0), 1)) {
         return;
     }
     v2 = a1->f0x38_64;
@@ -36,7 +36,7 @@ void sub_1443703d0(struct s_1443703d0_0 *a1, struct s_1443703d0_1 *a2)
         } while (v6 != v7);
         v4 = v3;
     }
-    if ((uint32_t)v4 == a1->f0x30_32) {
+    if (__builtin_expect(!!((uint32_t)v4 == a1->f0x30_32), 0)) {
         v9 = ((uint32_t)v4 > 1 ? (uint32_t)v4 >> 1 : 1) + (uint32_t)v4;
         v2 = sub_144d9c140(8, (uint64_t)v9 << 5);
         v10 = a1->f0x34_32;
@@ -63,14 +63,14 @@ void sub_1443703d0(struct s_1443703d0_0 *a1, struct s_1443703d0_1 *a2)
             for (;;) {
                 v19 = v11 + v18;
                 v20 = *(ptr_u *)(v19 + 16);
-                if (v20 != NULL) {
+                if (__builtin_expect(!!(v20 != NULL), 0)) {
                     v21 = atomic_add32((uint64_t)&v20->f0x10_32, 0xffffffff);
                     if (v21 == 1) {
                         VCALL(v20, 0)(v20, 1);
                     }
                 }
                 v22 = *(ptr_u *)(v19 + 8);
-                if (v22 != NULL) {
+                if (__builtin_expect(!!(v22 != NULL), 0)) {
                     v23 = atomic_add32((uint64_t)&v22->f0x10_32, 0xffffffff);
                     if (v23 == 1) {
                         VCALL(v22, 0)(v22, 1);

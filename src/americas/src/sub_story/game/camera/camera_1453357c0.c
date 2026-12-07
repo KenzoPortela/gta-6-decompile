@@ -38,7 +38,7 @@ void sub_1453357c0(uint64_t a1, uint64_t a2, uint64_t a3, uint128_t a4)
         if (v3 != NULL) {
             v4 = (struct s_1453357c0_34 *)v3->f0x380_64;
             if ((v4 == NULL || (v4->f0x1_32 & 3) != 1) && (*(uint32_u *)(v3->f0x360_64 + 1) & 0x30) != 16) {
-                if ((uint8_t)sub_145335950(v3) != 0) {
+                if (__builtin_expect(!!((uint8_t)sub_145335950(v3) != 0), 0)) {
                     a4 = __clobbered_xmm3;
                     ymm3h = __clobbered_ymm3h;
                 } else if ((uint8_t)sub_144da2930(v3->f0x61c_32) != 0) {
@@ -58,11 +58,11 @@ void sub_1453357c0(uint64_t a1, uint64_t a2, uint64_t a3, uint128_t a4)
         if ((uint32_t)v2 >= v1->f0x964_32) break;
         v2 = (uint32_t)v2 + 1;
     } while (v6 != 4);
-    if (v6 <= 1) {
+    if (__builtin_expect(!!(v6 <= 1), 1)) {
         return;
     }
-    v7 = *(uint32_u *)&g_14a9ecee4;
     v8 = v6 - 1;
+    v7 = *(uint32_u *)&g_14a9ecee4;
     v9 = (uint64_t)(uint32_t)v8 + 3;
     v10 = (void *)&g_14a9ece58;
     v11 = 0;
@@ -115,10 +115,10 @@ int32_t sub_145335980(struct s_144eddc50_0 *a1)
 {
     uint64_t rsi;
     struct s_145335980_32 *v1;
-    uint32_t v2, v3, v4;
+    int32_t v2, v3, v4;
 
     v1 = (struct s_145335980_32 *)sub_1453359e0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = v1->f0x64_32;

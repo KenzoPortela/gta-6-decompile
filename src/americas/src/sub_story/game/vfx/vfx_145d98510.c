@@ -13,7 +13,7 @@ int32_t sub_145d98510(uint32_t a1, uint8_t a2, struct s_144ef66b0_0 *a3, uint32_
     struct s_145d98510_32 *v2;
 
     v1 = a1 & 0x1ffff;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return 0;
     }
     v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((a1 >> 17) & 0x1f) << 3));

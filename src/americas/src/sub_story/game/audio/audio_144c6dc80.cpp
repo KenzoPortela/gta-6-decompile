@@ -55,8 +55,8 @@ struct class_146704700 *class_146704700::ctor(uint64_t a2)
     this->vt = ((struct class_146704700_vtbl *)((void *)&g_146704700));
     this->f0xa0_64 = a2 + 56;
     this->f0xa8_8 = this->f0xa8_8 & 0xfc;
-    this->f0xb0_64 = 0;
     this->f0x98_64 = (uint64_t)&g_14670be20;
+    this->f0xb0_64 = 0;
     *(uint128_u *)(((char *)((void *)this)) + 184) = 0;
     this->f0xc8_32 = 0xffffffff;
     return this;
@@ -75,7 +75,7 @@ void class_146704700::vf5()
 {
     uint64_t v1;
 
-    if (this->f0x8_64 == 0) {
+    if (__builtin_expect(!!(this->f0x8_64 == 0), 0)) {
         v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146dd7980)))));
         this->vt->vf1(this, v1, 1); return;
     }
@@ -267,7 +267,7 @@ void class_146704700::vf41(uint64_t a2, uint32_t a3)
     void *v1;
     uint64_t local_18;
 
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 1)) {
         return;
     }
     sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 152)), &local_18);

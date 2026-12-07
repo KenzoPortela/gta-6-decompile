@@ -11,7 +11,7 @@ void *sub_145f05eb0(struct class_1465b8590 *a1, uint32_t a2, uint32_t a3)
     struct s_145f05eb0_32 *v1;
     uint64_t v2;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return (void *)(a1->f0xc0_64 + 184);
     }
     if (a3 != 0) {

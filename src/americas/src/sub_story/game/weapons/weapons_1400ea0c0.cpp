@@ -8,7 +8,7 @@ void class_146344f50::vf5()
     uint32_t v1;
 
     v1 = atomic_add32((uint64_t)&self->f0x9a0_32, 0xffffffff);
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 0)) {
         self->vt->vf0_deleting_dtor(self, 1); return;
     }
     return;

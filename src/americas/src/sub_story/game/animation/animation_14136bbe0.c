@@ -30,7 +30,7 @@ int32_t sub_14136bbf0(uint64_t a1)
         v6 = *(ptr_u *)(v3 + v5);
         if (v6 == NULL) goto continue_b4;
         a1 = (a1 & 0xffffffffffffff00) | v6->f0x38_8;
-        if ((uint8_t)sub_140005970(a1) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_140005970(a1) == 0), 0)) {
             v2 = 0;
             break;
         }

@@ -87,7 +87,7 @@ uint64_t sub_140b82e60(void *a1)
 
     v1 = (void *)sub_144e3bfa0(a1);
     v2 = (struct s_140b82e60_32 *)sub_144e8f430(v1, *(uint32_u *)&g_14aae383c);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         return VCALL(&v2->f0x8_64, 7)(((char *)((void *)v2)) + 8);
     }
     return 0;

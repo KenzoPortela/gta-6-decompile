@@ -42,7 +42,7 @@ int8_t sub_1420dbd20(void *a1)
         v5 = (struct s_1420dbd20_34 *)sub_144f3ea40(v3->f0x650_64, 266);
         if (v5 != NULL) {
             v6 = sub_144de7c70(v5->f0x128_32);
-            if (v6 != (uint64_t)a1) {
+            if (__builtin_expect(!!(v6 != (uint64_t)a1), 1)) {
                 return 0;
             }
         } else {
@@ -58,13 +58,13 @@ int8_t sub_1420dbd20(void *a1)
                 return 0;
             }
             v6 = sub_143ccaa30(v8, local_28, local_38);
-            if (v6 == 0) {
+            if (__builtin_expect(!!(v6 == 0), 1)) {
                 return 0;
             }
             if (v6 != (uint64_t)a1) {
                 return 0;
             }
-            if (v8->f0x3164_8 == 0) {
+            if (__builtin_expect(!!(v8->f0x3164_8 == 0), 1)) {
                 return 0;
             }
         }

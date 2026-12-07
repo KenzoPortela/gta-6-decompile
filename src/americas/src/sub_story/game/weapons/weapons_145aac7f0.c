@@ -50,7 +50,7 @@ uint64_t sub_145aac7f0(struct s_145aac7f0_0 *a1)
     v11 = (void *)v8->f0x70_64;
     v12 = sub_145aaca80(v10, v11, a1->f0x8_32);
     v13 = v10 << 4;
-    if ((uint32_t)v12 == -1) {
+    if (__builtin_expect(!!((uint32_t)v12 == -1), 1)) {
         v14 = v13;
     } else if ((uint32_t)v12 == v13) {
         v14 = v12;
@@ -130,14 +130,14 @@ uint64_t sub_145aaca20(void *a1, uint64_t a2)
         return 0;
     }
     v1 = *(ptr_u *)a1;
-    if (((uint8_t)a2 & 6) != 0) {
+    if (__builtin_expect(!!(((uint8_t)a2 & 6) != 0), 0)) {
         v2 = VTCALL(v1, 44)(a1);
     } else {
         v2 = VTCALL(v1, 45)(a1, 1);
     }
     if (v2 != 0) {
         v3 = (struct s_1404cc440_0 *)VCALL(v2, 44)(v2);
-        if (((uint8_t)a2 & 2) != 0) {
+        if (__builtin_expect(!!(((uint8_t)a2 & 2) != 0), 0)) {
             return sub_144dd9c70(v3, 0xd30a036b);
         }
         return sub_1452cd000(v3, 0xd30a036b);

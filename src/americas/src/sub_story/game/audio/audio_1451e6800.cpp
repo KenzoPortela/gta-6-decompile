@@ -23,7 +23,7 @@ uint64_t class_1465e9e50::vf29(void *a2, void *a3)
     local_78 = *(uint128_t *)a2;
     sub_144e46d60(&local_c8, &local_78);
     v2 = (uint64_t)this->vt->vf20;
-    if (v2 != (uint64_t)sub_144e0a940) {
+    if (__builtin_expect(!!(v2 != (uint64_t)sub_144e0a940), 0)) {
         ((fn_t)v2)(this, &local_b8, 0);
     } else {
         sub_144e0a940(((struct class_1465e9810 *)(this)), ((struct s_140003c30_33 *)(&local_b8)), 0);
@@ -51,8 +51,8 @@ void sub_1451e6930(void *a1, void *a2, void *a3)
     uint128_t local_18;
 
     v1 = v_fmul32x4(u128(0x3f0000003f000000, 0x3f0000003f000000), *(uint128_u *)a2);
-    local_28 = *(uint128_t *)a3;
     local_18 = v1;
+    local_28 = *(uint128_t *)a3;
     sub_144f15840(a1, &local_18, &local_28);
     return;
 }

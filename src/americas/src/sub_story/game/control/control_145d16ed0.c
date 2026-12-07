@@ -15,7 +15,7 @@ void sub_145d16ed0(struct s_145d16ed0_0 *a1, void *a2)
     struct s_145d16ed0_33 *v6;
     struct s_145d16ed0_34 *v7;
 
-    if ((a1->f0xae_8 & 2) != 0) {
+    if (__builtin_expect(!!((a1->f0xae_8 & 2) != 0), 0)) {
         *(uint32_u *)a2 = *(uint32_u *)a2 + 1;
     }
     v1 = *(ptr_u *)&g_146dd5860;

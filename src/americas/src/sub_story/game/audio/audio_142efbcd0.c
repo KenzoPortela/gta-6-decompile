@@ -12,7 +12,7 @@ void sub_142efbcd0(struct s_142efbcd0_0 *a1, struct s_142efbcd0_1 *a2, void *a3)
     uint32_t v2, v5, v6, v9, v10, v11, v13, v14, v15, v16, v17, v18, v41, v43;
     void *v3, *v8, *v26, *v40, *v45, *v46;
     bool v4;
-    uint64_t v7, v19, v20, v25, v29, v30, v33, v35, v36, v39, v42, v44;
+    int64_t v7, v19, v20, v25, v29, v30, v33, v35, v36, v39, v42, v44;
     uint8_t v12;
     v256_t v21, v22, v24, v27, v28, v32, v34, v37, v38;
 

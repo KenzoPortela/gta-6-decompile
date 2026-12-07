@@ -8,12 +8,12 @@ void sub_14574e270(struct s_14574e270_0 *a1, void *a2, int32_t a3)
     uint64_t v2, v3;
     void *v4;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return;
     }
     *(uint32_u *)a2 = 1;
     v1 = a1->f0x410_32;
-    if ((v1 >> 25) & 1) {
+    if (__builtin_expect(!!((v1 >> 25) & 1), 0)) {
         if (a3 >= 3) {
             v2 = (uint32_t)(2 - (a3 < 5 ? a3 : 5));
             v3 = 1;
@@ -34,8 +34,8 @@ void sub_14574e270(struct s_14574e270_0 *a1, void *a2, int32_t a3)
             return;
         }
         v6 = a1->f0x1dc_32;
-        if (v6 - 9 < 3) {
-            if (((uint8_t)~v6 & 0xa) != 0) {
+        if (__builtin_expect(!!(v6 - 9 < 3), 0)) {
+            if (__builtin_expect(!!(((uint8_t)~v6 & 0xa) != 0), 0)) {
                 if (a3 <= 3) {
                     return;
                 }

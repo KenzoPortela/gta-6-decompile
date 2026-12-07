@@ -23,7 +23,7 @@ struct class_14655bb80 *class_14655bb80::vf3()
     uint128_t v113;
 
     v1 = (struct class_14655bb80 *)sub_144f97130(352);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return v1;
     }
     v1->vt = ((struct class_14655bb80_vtbl *)((void *)&g_14655bb80));
@@ -39,7 +39,7 @@ struct class_14655bb80 *class_14655bb80::vf3()
         v5 = 0;
         do {
             v6 = (void *)(v4 + v5);
-            if (v6 != NULL) {
+            if (__builtin_expect(!!(v6 != NULL), 0)) {
                 sub_1457d94d0(((struct s_140004550_1 *)(v6)));
             }
             v5 = v5 + 12;
@@ -70,7 +70,7 @@ struct class_14655bb80 *class_14655bb80::vf3()
         v16 = 0;
         do {
             v17 = (void *)(v15 + v16);
-            if (v17 != NULL) {
+            if (__builtin_expect(!!(v17 != NULL), 0)) {
                 sub_1457d94d0(((struct s_140004550_1 *)(v17)));
             }
             v16 = v16 + 12;
@@ -101,7 +101,7 @@ struct class_14655bb80 *class_14655bb80::vf3()
         v27 = 0;
         do {
             v28 = (void *)(v26 + v27);
-            if (v28 != NULL) {
+            if (__builtin_expect(!!(v28 != NULL), 0)) {
                 sub_1457d94d0(((struct s_140004550_1 *)(v28)));
             }
             v27 = v27 + 12;
@@ -132,7 +132,7 @@ struct class_14655bb80 *class_14655bb80::vf3()
         v38 = 0;
         do {
             v39 = (void *)(v37 + v38);
-            if (v39 != NULL) {
+            if (__builtin_expect(!!(v39 != NULL), 0)) {
                 sub_1457d94d0(((struct s_140004550_1 *)(v39)));
             }
             v38 = v38 + 12;
@@ -163,7 +163,7 @@ struct class_14655bb80 *class_14655bb80::vf3()
         v49 = 0;
         do {
             v50 = (void *)(v48 + v49);
-            if (v50 != NULL) {
+            if (__builtin_expect(!!(v50 != NULL), 0)) {
                 sub_1457d94d0(((struct s_140004550_1 *)(v50)));
             }
             v49 = v49 + 12;
@@ -194,7 +194,7 @@ struct class_14655bb80 *class_14655bb80::vf3()
         v60 = 0;
         do {
             v61 = (void *)(v59 + v60);
-            if (v61 != NULL) {
+            if (__builtin_expect(!!(v61 != NULL), 0)) {
                 sub_1457d94d0(((struct s_140004550_1 *)(v61)));
             }
             v60 = v60 + 12;
@@ -225,7 +225,7 @@ struct class_14655bb80 *class_14655bb80::vf3()
         v71 = 0;
         do {
             v72 = (void *)(v70 + v71);
-            if (v72 != NULL) {
+            if (__builtin_expect(!!(v72 != NULL), 0)) {
                 sub_1457d94d0(((struct s_140004550_1 *)(v72)));
             }
             v71 = v71 + 12;

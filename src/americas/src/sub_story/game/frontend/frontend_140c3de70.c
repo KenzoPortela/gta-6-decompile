@@ -35,8 +35,8 @@ void sub_140c3de90(struct s_140c3de90_0 *a1)
         v3 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5120;
         v4 = *(uint64_u *)v3;
     }
-    *(uint64_u *)v3 = v1;
     v5 = (void *)a1->f0x88_64;
+    *(uint64_u *)v3 = v1;
     v6 = a1->f0x84_32;
     if (v6 != 0) {
         v7 = (uint64_t)v6 << 3;

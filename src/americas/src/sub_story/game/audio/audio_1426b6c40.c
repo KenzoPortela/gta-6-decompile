@@ -13,7 +13,7 @@ uint64_t sub_1426b6c40(struct s_1426b6c40_0 *a1)
     uint128_t local_18;
 
     v1 = (struct s_1426b6c40_33 *)sub_1401b01d0(*(uint32_u *)(a1->f0x0_64 + 156));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v2 = (void *)v1->f0x10_64;
         if (v2 != NULL) {
             v3 = a1->f0x24_32;

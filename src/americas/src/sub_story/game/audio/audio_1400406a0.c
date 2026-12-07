@@ -10,7 +10,7 @@ void sub_1400406a0(struct s_1400406a0_0 *a1)
     void *v3, *v6;
     int32_t v7;
 
-    if (*(uint64_u *)&g_14927f9c8 == (uint64_t)a1) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_14927f9c8 == (uint64_t)a1), 1)) {
         return;
     }
     v1 = *(uint32_u *)&g_14927f9f8;

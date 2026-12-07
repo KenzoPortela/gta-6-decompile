@@ -9,7 +9,7 @@ uint64_t sub_1457df440(void *a1, struct s_1457df440_1 *a2, void *a3, void *a4)
     uint64_t v2;
     uint128_t local_18;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         if (a2 != NULL) {
             v1 = (void *)a2->f0x18_64;
             if (v1 != NULL) {

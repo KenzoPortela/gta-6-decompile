@@ -10,7 +10,7 @@ struct s_145821000_0 *sub_14300f510(void)
     struct s_145821000_0 *v1;
 
     v1 = (struct s_145821000_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(288, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_145821000(v1);
     }
     return v1;

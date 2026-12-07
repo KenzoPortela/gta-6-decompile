@@ -122,12 +122,12 @@ int32_t class_1463bdc70::vf27(int32_t a2, uint32_t a3)
         if (a2 != 0) {
             return 1;
         }
-        if (a3 == 2) {
+        if (__builtin_expect(!!(a3 == 2), 1)) {
             v1 = 0;
             this->f0xc4_8 = this->f0xc4_8 | 0x20;
             return v1;
         }
-        if (a3 == 1) {
+        if (__builtin_expect(!!(a3 == 1), 0)) {
             return sub_14304c440(this);
         }
         if (a3 != 0) {

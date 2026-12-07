@@ -17,8 +17,8 @@ void sub_1445167b0(struct s_1445167b0_0 *a1, uint32_t a2, uint32_t a3)
         v2 = 0;
         v3 = 0;
     } else {
-        v2 = v1->f0x8_64;
         v3 = v1->f0x4_32;
+        v2 = v1->f0x8_64;
     }
     a1->f0x0_64 = v2;
     a1->f0x8_32 = v3;

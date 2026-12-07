@@ -40,7 +40,7 @@ uint64_t sub_142cd7c10(struct s_142cd7c10_0 *a1)
             v8 = ((v3 >> 22) ^ ((v7 >> 17) & 0x3ff)) | ((v7 & v6) ^ v6);
             v9 = v8 == 0 ? v5->f0x8_32 * (uint32_t)v4 + v5->f0x0_64 : 0;
             v1 = (struct s_142cd7c10_33 *)(uint64_t)v8;
-            if (v9 == a1->f0x8_64) {
+            if (__builtin_expect(!!(v9 == a1->f0x8_64), 0)) {
                 return sub_140932000(v2, 0xceed1dfc);
             }
             return (uint64_t)v1;

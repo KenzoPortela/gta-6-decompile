@@ -30,7 +30,7 @@ uint64_t class_14635bb90__vf19(uint64_t a1, struct s_145d09470_1 *a2)
         v1 = (void *)sub_141460980(*(uint32_u *)(v5 + v3 * *(uint32_u *)(v1 + 8) + 156));
         if (v1 != NULL) {
             v1 = (void *)sub_144fce000(*(uint32_u *)(v1 + 20));
-            if (v1 != NULL) {
+            if (__builtin_expect(!!(v1 != NULL), 0)) {
                 *(uint8_t *)(v1 + 166) = *(uint8_t *)(v1 + 166) & 0xfd;
             }
         }

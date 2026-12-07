@@ -103,7 +103,7 @@ void sub_145717a60(struct s_145717a60_0 *a1, uint32_t a2)
     v1 = a2;
     v2 = sub_144d9c140(8, (v1 << 3) + (v1 << 4));
     v3 = a1->f0x4_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = (void *)a1->f0x8_64;
         v5 = ((uint64_t)v3 << 3) + ((uint64_t)v3 << 4);
         v6 = 0;
@@ -134,7 +134,7 @@ void sub_145717a60(struct s_145717a60_0 *a1, uint32_t a2)
         } while (v5 != v10);
     }
     v13 = a1->f0x8_64;
-    if (v13 != 0) {
+    if (__builtin_expect(!!(v13 != 0), 0)) {
         sub_144d9c130(v13);
     }
     a1->f0x8_64 = v2;

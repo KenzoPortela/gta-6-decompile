@@ -12,7 +12,7 @@ void sub_145b91a30(uint32_t a1)
         return;
     }
     v1 = *(uint64_u *)&g_14983c0d0;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     *(uint64_u *)&g_14983c0d0 = 0;

@@ -14,7 +14,7 @@ void sub_140d5ae50(struct s_140d5ae50_0 *a1)
     uint8_t v2;
 
     v1 = a1->f0x19d7_8;
-    if (v1 > -1) {
+    if (__builtin_expect(!!(v1 > -1), 0)) {
         sub_140d5aea0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1368), a1);
         v2 = a1->f0x19d7_8;
     } else {

@@ -7,7 +7,7 @@
 
 void sub_141bc8c60(struct s_141bc8c60_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v7;
+    int32_t v1, v7;
     uint64_t v2, v4, v5, v8, v18;
     void *v3, *v6, *v17;
     v256_t v9, v11, v12, v14, v20, v21, v22, v24;
@@ -27,7 +27,7 @@ void sub_141bc8c60(struct s_141bc8c60_0 *a1, uint32_t a2)
     memset(v6, 0, v5);
     v7 = a2 - 1;
     a1->f0x1c_32 = 0;
-    if (a2 == 1) {
+    if (__builtin_expect(!!(a2 == 1), 0)) {
         v8 = 0;
     } else {
         v9 = concat256_128(__clobbered_ymm3h, __clobbered_xmm3);

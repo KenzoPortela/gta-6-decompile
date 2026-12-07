@@ -15,12 +15,12 @@ void sub_145bdefc0(struct s_145bdefc0_0 *a1, struct s_145bdefc0_1 *a2, void *a3,
     void *v9, *v16;
     uint16_t v12;
 
-    if ((a1->f0x17_8 & 8) == 0) {
+    if (__builtin_expect(!!((a1->f0x17_8 & 8) == 0), 0)) {
         if (a1->f0x14_16 < 8) {
             return;
         }
         v1 = a1->f0x10_32;
-        if ((int32_t)v1 < 0) {
+        if (__builtin_expect(!!((int32_t)v1 < 0), 0)) {
             if ((v1 >> 30) & 1) {
                 v2 = (struct s_145bdefc0_34 *)sub_1414a2270(v1);
             } else {

@@ -24,7 +24,7 @@ void sub_1420c9720(struct s_1420c9720_0 *a1, uint32_t a2)
             if (v7 == NULL) goto continue_b7;
             v8 = v3 + v6;
             *(uint64_u *)v7 = *(uint64_u *)v8;
-            if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+            if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
                 sub_1455db994();
             }
             if (*(uint64_u *)v5 == 0) {

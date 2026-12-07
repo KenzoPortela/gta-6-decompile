@@ -44,9 +44,9 @@ void sub_140865760(struct s_140865760_0 *a1)
     }
     do {
         v5 = (struct s_140865760_33 *)v4->f0x8_64;
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 0)) {
             VCALL(v5, 1)(v5);
-            if ((uint8_t)sub_140688e20(v5->f0x18_32) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_140688e20(v5->f0x18_32) != 0), 0)) {
                 v6 = a1->f0x8_32;
                 v7 = (struct s_140865760_32 *)v4->f0x10_64;
                 if (v7 == NULL) {

@@ -11,8 +11,8 @@ void sub_1443ab750(struct s_1443ab750_0 *a1, struct s_1443ab750_1 *a2)
 
     v1 = a2->f0x0_64;
     v2 = (uint32_t)(v1 >> 32);
-    if ((((uint32_t)v1 != 0) | ((uint32_t)(v1 >> 32) == 0)) == 0) {
-        if (a1->f0x0_32 >= (uint32_t)(v1 >> 32)) {
+    if (__builtin_expect(!!((((uint32_t)v1 != 0) | ((uint32_t)(v1 >> 32) == 0)) == 0), 0)) {
+        if (__builtin_expect(!!(a1->f0x0_32 >= (uint32_t)(v1 >> 32)), 0)) {
             v3 = (void *)a1->f0x8_64;
         } else {
             a1->f0x8_64 = 0;
@@ -24,9 +24,9 @@ void sub_1443ab750(struct s_1443ab750_0 *a1, struct s_1443ab750_1 *a2)
     } else {
         v4 = v1;
     }
-    a1->f0x0_64 = v4;
     a2->f0x4_32 = 0;
-    a1->f0x8_64 = a2->f0x8_64;
+    a1->f0x0_64 = v4;
     a2->f0x0_32 = 0;
+    a1->f0x8_64 = a2->f0x8_64;
     return;
 }

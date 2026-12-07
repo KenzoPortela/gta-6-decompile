@@ -51,8 +51,8 @@ struct s_143e272f0_0 *sub_143e272f0(struct s_143e272f0_0 *a1, struct s_143e272f0
         *(uint128_u *)v14 = 0;
         v15 = *(uint32_u *)(v8 - 4);
         if (v15 == 0) goto continue_b10;
-        v16 = *(ptr_u *)v8;
         v17 = (uint64_t)v15 << 2;
+        v16 = *(ptr_u *)v8;
         v18 = (void *)sub_144d9c140(4, v17);
         *(ptr_u *)(v7 + 64) = v18;
         if (v18 == NULL) {

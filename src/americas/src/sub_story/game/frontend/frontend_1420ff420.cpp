@@ -17,7 +17,7 @@ struct class_146638ca0 *class_146638ca0::deleting_dtor(uint32_t a2)
     v1 = (void *)(this->f0x30_64 & 0xfffffffffffffffc);
     v2 = ((char *)(v1)) + 8;
     v3 = atomic_add32((uint64_t)v2, 0xffffffff);
-    if (v3 == 1) {
+    if (__builtin_expect(!!(v3 == 1), 0)) {
         v4 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v4->vt->vf12__purecall(v4, v1);
     }

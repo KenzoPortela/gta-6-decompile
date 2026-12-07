@@ -17,7 +17,7 @@ int8_t sub_144efb760(struct s_144efb760_0 *a1)
     uint8_t v3;
 
     v1 = sub_144efb7e0(a1->f0x8_64, 6);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         return 1;
     }
     v2 = sub_144efb7e0(a1->f0x8_64, 4);

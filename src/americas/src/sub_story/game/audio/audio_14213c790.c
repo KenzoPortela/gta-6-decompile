@@ -19,7 +19,7 @@ int32_t sub_14213c790(struct s_14213c790_0 *a1)
             v1 = 0;
         } else {
             v3 = (struct s_14213c790_33 *)v2->f0x90_64;
-            if (v3 != NULL) {
+            if (__builtin_expect(!!(v3 != NULL), 0)) {
                 v1 = v3->f0x28_32;
             } else {
                 v1 = 0;

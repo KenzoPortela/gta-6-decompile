@@ -11,8 +11,8 @@ struct class_1463dbfb8 *class_1463dbfb8::ctor()
     *(v256_u *)(((char *)((void *)this)) + 8) = v256(0, 0, 0, 0);
     this->vt = ((struct class_1463dbfb8_vtbl *)((void *)&g_1463dbfb8));
     memset(((char *)((void *)this)) + 56, 0, 1128);
-    this->f0x60_32 = 5;
     this->f0x490_16 = 0;
+    this->f0x60_32 = 5;
     *(uint128_t *)(((char *)((void *)this)) + 1152) = 0;
     this->f0x30_64 = (uint64_t)&g_1463dc8c0;
     *(uint128_t *)(((char *)((void *)this)) + 1184) = 0;
@@ -61,7 +61,7 @@ void sub_145aad0b0(struct s_145aad0b0_0 *a1)
     a1->f0x84_32 = 0;
     a1->f0xc0_32 = 0xffffffff;
     a1->f0xc4_8 = 0;
-    if (a1->f0xa0_8 != 0) {
+    if (__builtin_expect(!!(a1->f0xa0_8 != 0), 0)) {
         a1->f0xa0_8 = 0;
     }
     a1->f0xc5_8 = 255;
@@ -71,13 +71,13 @@ void sub_145aad0b0(struct s_145aad0b0_0 *a1)
 
 void sub_145aad100(struct s_145aad100_0 *a1)
 {
-    if (a1->f0x4e0_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x4e0_16 != 0), 0)) {
         a1->f0x4e0_16 = 0;
     }
-    if (a1->f0x4c8_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x4c8_32 != 0), 0)) {
         a1->f0x4c8_32 = 0;
     }
-    if (a1->f0x4f8_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x4f8_8 != 0), 0)) {
         a1->f0x4f8_8 = 0;
     }
     a1->f0x52c_32 = 0;
@@ -88,7 +88,7 @@ void sub_145aad100(struct s_145aad100_0 *a1)
     VCALL(&a1->f0x30_64, 2)(((char *)((void *)a1)) + 48);
     sub_145aad1e0(((struct s_145aad1e0_0 *)(a1)));
     a1->f0x640_32 = 0;
-    if (a1->f0x510_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x510_8 != 0), 0)) {
         a1->f0x510_8 = 0;
     }
     a1->f0x73c_16 = 0;

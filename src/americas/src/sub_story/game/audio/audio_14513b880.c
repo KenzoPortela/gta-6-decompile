@@ -14,7 +14,7 @@ int8_t sub_14513b880(uint32_t a1, uint8_t a2)
         v1 = 1;
     } else {
         v2 = (struct s_14513b880_32 *)sub_144fce000(a1);
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             return sub_1403f15c0(v2->f0x58_32, v2->f0x88_32);
         }
         v1 = 0;

@@ -13,7 +13,7 @@ void sub_141a50970(struct s_141a509c0_1 *a1, struct s_141a50970_1 *a2, struct s_
 {
     uint32_t v1;
 
-    if (a2 != NULL && a2->f0x30_8 == 3) {
+    if (__builtin_expect(!!(a2 != NULL && a2->f0x30_8 == 3), 0)) {
         v1 = a2->f0x9c_32;
         if ((uint8_t)sub_144da28f0(v1) != 0) {
             sub_141a509c0(*(uint64_u *)(sub_144da6540(v1) + 4264), a1, a3); return;
@@ -30,7 +30,7 @@ void sub_141a509c0(struct s_141a509c0_0 *a1, struct s_141a509c0_1 *a2, struct s_
     uint64_t v4;
 
     v1 = (struct s_140c24aa0_0 *)a1->f0x8_64;
-    if ((a2->f0x11cb_8 & 2) == 0) {
+    if (__builtin_expect(!!((a2->f0x11cb_8 & 2) == 0), 0)) {
         v2 = 0;
     } else {
         v3 = a2->f0x338_32;

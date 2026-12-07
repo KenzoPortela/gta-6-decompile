@@ -11,7 +11,7 @@ void sub_14243d4d0(void *a1, int64_t a2, uint64_t a3, struct s_14243d4d0_3 *a4, 
     uint64_t v4, v22, v23, v54, v55;
     void *v7, *v9, *v14, *v17, *v35, *v36, *v37, *v38, *v41, *v45, *v49, *v67, *v68;
     float v8, v10, v42, v43, v63, v64, v65, v66;
-    uint32_t v11, v13, v15, v16, v18, v19, v20, v21, v44, v46, v47, v48, v50, v51, v52, v53;
+    int32_t v11, v13, v15, v16, v18, v19, v20, v21, v44, v46, v47, v48, v50, v51, v52, v53;
     struct s_14243d4d0_32 *v12;
     uint128_t v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v56, v57, v58, v59, v60, v61, v62;
     struct s_14243d4d0_34 *v39;
@@ -44,7 +44,7 @@ void sub_14243d4d0(void *a1, int64_t a2, uint64_t a3, struct s_14243d4d0_3 *a4, 
             v8 = *(float_u *)(v7 + 4);
             v9 = a1 + v6 * 20;
             v10 = *(float_u *)(v9 + 4);
-            if (v8 != v10) {
+            if (__builtin_expect(!!(v8 != v10), 1)) {
                 if (!(v8 > v10)) goto continue_b14;
             } else {
                 v11 = *(uint32_u *)v7;
@@ -101,7 +101,7 @@ void sub_14243d4d0(void *a1, int64_t a2, uint64_t a3, struct s_14243d4d0_3 *a4, 
             v36 = a1 + a2 * 20;
             *(uint32_u *)(v36 + 16) = *(uint32_u *)(v35 + 16);
             *(uint128_u *)v36 = *(uint128_u *)v35;
-            if (v5 < v2) {
+            if (__builtin_expect(!!(v5 < v2), 0)) {
                 a2 = v5;
             } else {
                 a2 = v5;

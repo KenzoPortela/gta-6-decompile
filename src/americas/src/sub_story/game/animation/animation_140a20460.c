@@ -21,11 +21,11 @@ void sub_140a20460(void)
     *(uint128_t *)&g_1498d79d0 = *(uint128_t *)local_18;
     sub_144f8c540(local_18);
     *(uint128_t *)&g_1498d79e0 = *(uint128_t *)local_18;
-    if ((uint8_t)sub_1451ed070() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1451ed070() != 0), 0)) {
         v1 = 500;
     } else {
         sub_144da3570(local_18);
-        if ((uint8_t)sub_144da3550(*(uint64_u *)&local_18[8]) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144da3550(*(uint64_u *)&local_18[8]) != 0), 0)) {
             v1 = 50;
         } else {
             v1 = (uint32_t)-(int32_t)((uint8_t)sub_144f862e0() != 0) | 0x28;

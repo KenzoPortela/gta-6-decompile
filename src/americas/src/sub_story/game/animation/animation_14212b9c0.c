@@ -20,7 +20,7 @@ void sub_14212b9c0(struct s_144ea3f30_0 *a1, struct s_14212b9c0_1 *a2, uint32_t 
     if (v1 == NULL) {
         return;
     }
-    if ((uint8_t)sub_144ea3ed0(a1, a3, a5, &local_20) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144ea3ed0(a1, a3, a5, &local_20) == 0), 1)) {
         return;
     }
     v2 = (struct s_14212b9c0_33 *)local_20;
@@ -28,13 +28,13 @@ void sub_14212b9c0(struct s_144ea3f30_0 *a1, struct s_14212b9c0_1 *a2, uint32_t 
     if (v3 == v2) {
         return;
     }
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v4 = atomic_add32((uint64_t)&v2->f0x30_32, 1);
         v3 = (struct s_14212b9c0_33 *)v1->f0x1d8_64;
     }
     if (v3 != NULL) {
         v5 = atomic_add32((uint64_t)&v3->f0x30_32, 0xffffffff);
-        if (v5 == 1) {
+        if (__builtin_expect(!!(v5 == 1), 0)) {
             sub_144e3f350(v3);
             ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 64);
         }

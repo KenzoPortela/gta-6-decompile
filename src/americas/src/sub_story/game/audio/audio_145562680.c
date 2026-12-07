@@ -38,7 +38,7 @@ void sub_145562680(uint64_t a1)
     } else {
         v6 = *(uint8_t *)&g_1476504b0;
     }
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 0)) {
         sub_1455db994();
         v3 = (void *)v2->f0x12a8_64;
     }

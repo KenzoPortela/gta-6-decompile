@@ -22,7 +22,7 @@ int32_t sub_14213a9c0(struct s_14213a9c0_0 *a1, void *a2, void *a3)
 
     *(uint32_u *)a3 = 0;
     v1 = a1->f0x20c_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     v2 = *(uint64_u *)&g_14a15a2c0;

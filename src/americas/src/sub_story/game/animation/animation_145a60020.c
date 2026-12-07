@@ -31,8 +31,8 @@ void *sub_145a60020(struct s_145a60020_0 *a1)
         r8 = 0;
         v2 = *(uint32_u *)&local_f8[20];
         rdx = (uint64_t)local_f8;
-        v3 = *(uint128_t *)local_f8;
         v4 = *(uint32_u *)&local_f8[16];
+        v3 = *(uint128_t *)local_f8;
     }
     v5 = (void *)a1->f0x8_64;
     if (*(uint16_u *)(*(uint64_u *)v5 + 112) != 12) {
@@ -48,7 +48,7 @@ void *sub_145a60020(struct s_145a60020_0 *a1)
         v8 = *(uint32_u *)&local_f8[16];
     }
     v9 = (void *)a1->f0x10_64;
-    if (*(uint16_u *)(*(uint64_u *)v9 + 112) != 12) {
+    if (__builtin_expect(!!(*(uint16_u *)(*(uint64_u *)v9 + 112) != 12), 0)) {
         v10 = u128(0x3dd0e561, 0x0);
         v11 = 0;
         v12 = 0;

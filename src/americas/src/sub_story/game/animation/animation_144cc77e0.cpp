@@ -35,8 +35,8 @@ uint64_t class_146722510::vf7(void *a2)
     v2 = (struct s_144cc77e0_32 *)sub_1453d8fb0(v1, 0);
     this->f0xb80_16 = v2->f0x18_16;
     v3 = this->f0xba2_16;
-    v4 = (v2->f0x12_8 & 0x20) == 0 ? 0 : v3 & 0x80;
     v5 = v3 & 0xff7f;
+    v4 = (v2->f0x12_8 & 0x20) == 0 ? 0 : v3 & 0x80;
     this->f0xba2_16 = v4 + v5;
     v6 = (struct s_144cc77e0_33 *)sub_1453d8fb0(v1, 1);
     this->f0xb7e_16 = v6->f0x18_16;
@@ -164,8 +164,8 @@ uint64_t class_146722510::vf7(void *a2)
         *(uint8_t *)v61 = (*(uint8_t *)v61 & 0xfc) | 2;
         v62 = *(uint8_t *)v39;
         *(uint8_t *)(((char *)(v60)) + 5) = v62;
-        *(uint8_t *)v35 = v59;
         *(uint8_t *)v39 = v62 + 1;
+        *(uint8_t *)v35 = v59;
         v34 = (struct s_144cc77e0_44 *)(uint64_t)v59;
     }
     return (uint64_t)v34;

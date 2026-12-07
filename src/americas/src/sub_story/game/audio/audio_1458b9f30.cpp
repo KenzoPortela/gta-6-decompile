@@ -14,7 +14,7 @@ struct class_146712de0 *class_146712de0::deleting_dtor(uint32_t a2)
     this->vt = ((struct class_146712de0_vtbl *)((void *)&g_146712de0));
     ((struct class_146712d10 *)((struct class_146712d10 *)((uint64_t)this + 272)))->dtor();
     ((struct class_1466feb10 *)((struct class_1466feb10 *)this))->dtor();
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 112);
     }
     return this;
@@ -28,7 +28,7 @@ void class_1466feb10::dtor()
     sub_140487090(((struct class_14671af50 *)(((char *)((void *)this)) + 176)));
     this->f0x98_64 = (uint64_t)&g_146688308;
     v1 = (void *)this->f0xa0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, (uint32_t)this->f0xa8_8 ^ 1);
         this->f0xa0_64 = 0;
     }

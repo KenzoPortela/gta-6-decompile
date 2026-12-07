@@ -15,7 +15,7 @@ __regs_t sub_1456a4520(struct s_1456a4520_0 *a1, uint64_t a2, void *a3)
     v1 = (void *)a1->f0x8_64;
     v2 = (void *)a1->f0x0_64;
     v3 = (int64_t)((uint64_t)v1 - (uint64_t)v2) >> 3;
-    if (v3 >= a2) {
+    if (__builtin_expect(!!(v3 >= a2), 0)) {
         while (v2 != v1) {
             *(ptr_u *)v2 = a3;
             v2 = v2 + 8;

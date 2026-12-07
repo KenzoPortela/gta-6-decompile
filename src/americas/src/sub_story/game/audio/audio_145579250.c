@@ -10,13 +10,13 @@ int8_t sub_145579250(struct s_145579250_0 *a1)
     uint8_t v1;
 
     v1 = a1->f0x8c_32;
-    if ((v1 & 1) == 0) {
-        if ((uint8_t)sub_1450903f0(a1->f0x84_32) != 0 || a1->f0x2b8_32 >= 2) {
+    if (__builtin_expect(!!((v1 & 1) == 0), 1)) {
+        if (__builtin_expect(!!((uint8_t)sub_1450903f0(a1->f0x84_32) != 0 || a1->f0x2b8_32 >= 2), 0)) {
             return 0;
         }
         rax = 0;
     }
-    if ((v1 & 2) != 0) {
+    if (__builtin_expect(!!((v1 & 2) != 0), 1)) {
         return 0;
     }
     return (v1 & 8) == 0;

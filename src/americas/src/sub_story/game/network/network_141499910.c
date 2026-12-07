@@ -33,18 +33,18 @@ void sub_141499910(struct s_141499910_0 *a1, uint64_t a2)
     uint32_t local_38;
 
     v1 = a1->f0x1e09_8;
-    if ((uint8_t)sub_14551d210(((uint64_t)a1 & 0xffffffffffffff00) | a1->f0x1e08_8, v1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14551d210(((uint64_t)a1 & 0xffffffffffffff00) | a1->f0x1e08_8, v1) != 0), 0)) {
         sub_1441d5050(a1, v1);
     }
     sub_141499c00(a1);
     sub_141499b60((void *)a1 + 6368);
     sub_141499bc0(a1);
     v2 = a1->f0x0_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_14110a4e0(a1, v2);
         a1->f0x0_64 = 0;
     }
-    if ((int32_t)a1->f0x1e04_32 > -1) {
+    if (__builtin_expect(!!((int32_t)a1->f0x1e04_32 > -1), 0)) {
         sub_141287830(a1);
         sub_1441d4170(a1->f0x1e04_32);
         a1->f0x1e04_32 = 0xffffffff;
@@ -85,12 +85,12 @@ void sub_141499910(struct s_141499910_0 *a1, uint64_t a2)
     sub_141499b90((void *)a1 + 7960);
     a1->f0x1f90_64 = 0;
     v5 = (struct s_141499910_33 *)a1->f0x1ed8_64;
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         v5->f0x4_32 = 0xffffffff;
         v6 = atomic_cas32((uint64_t)v5, 1, 2);
         v7 = v6 == 1;
         v8 = v7 ? 1 : (uint64_t)v6;
-        if (v6 != 1) {
+        if (__builtin_expect(!!(v6 != 1), 0)) {
             local_38 = v8;
             sub_1402675a0(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3);
         }
@@ -121,7 +121,7 @@ void sub_141499b90(struct s_141499b90_0 *a1)
     uint64_t v1;
 
     v1 = a1->f0x8_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_141499c90(v1, rdx);
         a1->f0x8_64 = 0;
     }
@@ -133,7 +133,7 @@ void sub_141499bc0(struct s_141499bc0_0 *a1)
     uint64_t v1;
 
     v1 = a1->f0x1d68_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_14110a540(a1->f0x1e10_64, v1);
         a1->f0x1d68_64 = 0;
     }
@@ -148,7 +148,7 @@ uint64_t sub_141499c00(struct s_141499c00_0 *a1)
     uint8_t local_28[24];
 
     v1 = (void *)a1->f0xb8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 22)(v1, a1->f0xc0_64);
         v2 = a1->f0x1f89_8;
         if ((v2 & 4) == 0) {

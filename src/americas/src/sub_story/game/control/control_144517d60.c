@@ -15,7 +15,7 @@ int32_t sub_144517d60(uint8_t a1, uint32_t a2, uint32_t a3)
         v1 = (void *)sub_14161fd90();
         if (v1 != NULL) {
             v2 = sub_14280ef50(v1, a3, a2);
-            if ((uint8_t)v2 != 0) {
+            if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
                 return (v2 & 0xffffffffffffff00) | 1;
             }
             return sub_14161fd80(v1, a3, a2);

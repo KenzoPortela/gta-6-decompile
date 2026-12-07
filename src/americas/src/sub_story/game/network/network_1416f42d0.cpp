@@ -38,7 +38,7 @@ struct class_1465c63a0 *class_1465c6480::vf4(uint64_t a2)
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
             v10 = ((struct class_1465c63a0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
-            if (v1->f0x18_64 != 0) {
+            if (__builtin_expect(!!(v1->f0x18_64 != 0), 1)) {
                 sub_14004c030(v1, v10);
             }
             ((struct class_1465c63a0 *)(v10))->ctor(this, a2);
@@ -96,7 +96,7 @@ void sub_1416f4400(struct s_1416f4400_0 *a1, uint32_t a2)
         v11 = v11 + 784;
     } while (v9 != v11);
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(((uint64_t)(v1))); return;
         }
         return;
@@ -112,10 +112,10 @@ void sub_1416f4400(struct s_1416f4400_0 *a1, uint32_t a2)
             v17 = ((char *)(v14)) + v15 * 48;
             v18 = *(uint32_u *)v17;
             v19 = a1->f0x0_32 - 1;
+            v23 = (void *)a1->f0x8_64;
             v20 = ((v18 >> 16) ^ v18) * 0x85ebca6b;
             v21 = ((v20 >> 13) ^ v20) * 0xc2b2ae35;
             v22 = (v21 >> 16) ^ v21;
-            v23 = (void *)a1->f0x8_64;
             v24 = (v22 >> 7) & v19;
             for (;;) {
                 v25 = ((char *)(v23)) + v24 * 784;
@@ -146,7 +146,7 @@ void sub_1416f4400(struct s_1416f4400_0 *a1, uint32_t a2)
 void sub_1416f45d0(struct s_1416f45d0_0 *a1, uint32_t a2)
 {
     void *v1, *v13, *v14, *v16, *v17, *v18, *v25, *v29, *v30, *v31, *v32, *v33;
-    uint32_t v2, v19, v20, v21, v22, v23, v27;
+    int32_t v2, v19, v20, v21, v22, v23, v27;
     uint64_t v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v15, v24, v28;
     uint128_t v26;
 
@@ -210,7 +210,7 @@ void sub_1416f45d0(struct s_1416f45d0_0 *a1, uint32_t a2)
             *(uint32_u *)(((char *)(v18)) + 12) = 0;
             v32 = ((char *)(v18)) + 16;
             v33 = *(ptr_u *)v32;
-            if (((v33 == NULL) | ((uint64_t)v18 + 24 == (uint64_t)v33)) == 0) {
+            if (__builtin_expect(!!(((v33 == NULL) | ((uint64_t)v18 + 24 == (uint64_t)v33)) == 0), 0)) {
                 sub_144d9c130(((uint64_t)(v33)));
             }
             *(uint32_u *)v29 = 2;

@@ -14,7 +14,7 @@ void sub_14571e020(struct s_14571e020_0 *a1, uint64_t a2)
     uint64_t v1;
     void *v2;
 
-    if (a1->f0x8_64 == 1) {
+    if (__builtin_expect(!!(a1->f0x8_64 == 1), 0)) {
         sub_1445b1a80(a1, 0); return;
     }
     v1 = a2 << 5;
@@ -41,7 +41,7 @@ void sub_14571e090(struct s_14571e090_0 *a1)
         sub_145189ef0(v2);
     }
     v3 = (struct s_14571e090_32 *)a1->f0x0_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = v3->f0x18_64;
         v3->f0x18_64 = v4 - 1;
         if (v4 == 1) {

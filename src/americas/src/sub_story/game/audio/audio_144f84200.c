@@ -16,7 +16,7 @@ void sub_144f84200(struct s_144f84200_0 *a1)
     uint64_t v3, v4, v23, v24;
 
     v1 = a1->f0x0_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x8_64;
         v3 = (uint64_t)v1 * 1296;
         v4 = 0;
@@ -92,7 +92,7 @@ void sub_144f84200(struct s_144f84200_0 *a1)
     *(uint128_u *)a1 = 0;
     sub_144f84430(a1);
     v21 = a1->f0x0_32;
-    if (v21 == 0) {
+    if (__builtin_expect(!!(v21 == 0), 1)) {
         *(uint128_u *)a1 = 0;
         return;
     }
@@ -177,9 +177,9 @@ void sub_144f84430(struct s_144f84430_0 *a1)
     uint32_t v2;
 
     v1 = (void *)a1->f0x18_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = a1->f0x14_32;
-        if (v2 != 1) {
+        if (__builtin_expect(!!(v2 != 1), 0)) {
             if (v2 == 2) {
                 sub_144d9c130(v1);
             }

@@ -11,7 +11,7 @@ void *sub_145ea81e0(struct s_145ea81e0_0 *a1)
     uint64_t v5, v6;
 
     v1 = a1->f0x4_32;
-    if (v1 == a1->f0x0_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x0_32), 0)) {
         v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         v3 = (void *)sub_144d9c140(4, ((uint64_t)v2 << 2) + ((uint64_t)v2 << 3));
         v4 = a1->f0x4_32;

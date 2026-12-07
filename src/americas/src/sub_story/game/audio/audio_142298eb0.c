@@ -102,7 +102,7 @@ int32_t sub_142298eb0(struct s_142298eb0_0 *a1)
     }
     sub_142299110(v11, v14, v19);
     v21 = v11->f0x44_32;
-    if (v21 == 0) {
+    if (__builtin_expect(!!(v21 == 0), 0)) {
         v22 = 0;
     } else {
         v23 = (void *)v11->f0x48_64;

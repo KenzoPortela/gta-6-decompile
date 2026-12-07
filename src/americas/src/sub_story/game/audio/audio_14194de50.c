@@ -27,7 +27,7 @@ int8_t sub_14194de90(struct s_14194de90_0 *a1, uint16_t a2, void *a3)
     v1 = (uint32_t)a2 << 4;
     v2 = *(uint8_t *)(*(uint64_u *)(a1->f0x8_64 + 8) + v1 + 12);
     if (v2 != 3) {
-        if (v2 != 4) {
+        if (__builtin_expect(!!(v2 != 4), 1)) {
             return 0;
         }
         v3 = *(uint8_t *)(*(uint64_u *)(a1->f0x8_64 + 8) + v1 + 8);

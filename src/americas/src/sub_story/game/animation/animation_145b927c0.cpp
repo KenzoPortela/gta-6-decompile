@@ -130,7 +130,7 @@ float sub_145b92a50(struct s_145b92a50_0 *a1, void *a2, uint32_t a3)
         return 0.0f;
     }
     v2 = sub_144f14c70(v1->f0x14_32, 1);
-    if (a3 != 2) {
+    if (__builtin_expect(!!(a3 != 2), 0)) {
         if (a3 == 1) {
             return 0.0f;
         }

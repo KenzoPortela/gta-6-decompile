@@ -35,7 +35,7 @@ void sub_144595ef0(void *a1)
         v7 = (void *)(*(uint64_u *)(v5 + 16) & 0xfffffffffffffffc);
         v8 = v7 + 8;
         v9 = atomic_add32((uint64_t)v8, 0xffffffff);
-        if (v9 == 1) {
+        if (__builtin_expect(!!(v9 == 1), 0)) {
             v10 = *(ptr_u *)&g_14abcc310;
             v10->vt->vf12__purecall(v10, v7);
         }

@@ -15,8 +15,8 @@ void sub_14338bfa0(float a1)
     *(uint64_u *)&g_148758a20 = v2 + 1;
     *(ptr_u *)&g_1492c7208 = (void *)&g_1492b6120 + v2;
     *(uint32_u *)&g_1492c7210 = (uint32_t)v1 + 6;
-    *(uint64_u *)&g_1492c7214 = 0x1ffff0001ffff;
     *(uint64_u *)&g_1492c7220 = 0xffffffff00000000;
+    *(uint64_u *)&g_1492c7214 = 0x1ffff0001ffff;
     *(uint32_u *)&g_1492c7228 = 0;
     *(v256_u *)&g_1492c7190 = v256(0, 0, 0, 0);
     *(uint64_u *)&g_1492c7238 = 0xbf800000;

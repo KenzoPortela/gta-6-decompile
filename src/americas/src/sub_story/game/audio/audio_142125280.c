@@ -31,11 +31,11 @@ void sub_142125280(struct s_142125280_0 *a1, uint32_t a2)
         v3 = v3 + 1;
         if (v1 == v3) break;
     }
-    if ((uint32_t)v1 == 0) {
+    if (__builtin_expect(!!((uint32_t)v1 == 0), 1)) {
         return;
     }
     v5 = atomic_add32((uint64_t)&a1->f0x690_32, (uint32_t)v1);
-    if ((int32_t)a1->f0x770_32 > -1) {
+    if (__builtin_expect(!!((int32_t)a1->f0x770_32 > -1), 0)) {
         sub_144da40d0(a1, (uint32_t)v1);
     }
     v6 = 0;

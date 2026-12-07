@@ -13,7 +13,7 @@ int32_t sub_1451586e0(struct class_146677d50 *a1, float a2, float a3, uint32_t a
     float v2;
     void *v4, *v5;
 
-    if (0.0f >= a2) {
+    if (__builtin_expect(!!(0.0f >= a2), 1)) {
         return (rax & 0xffffffffffffff00) | 1;
     }
     if (0.0f >= a3) {
@@ -23,7 +23,7 @@ int32_t sub_1451586e0(struct class_146677d50 *a1, float a2, float a3, uint32_t a
         v3 = a4;
         v4 = (void *)a1 + (v3 << 3);
         v5 = v4 + 44;
-        if (!(v2 >= *(float_u *)v5)) {
+        if (__builtin_expect(!!(!(v2 >= *(float_u *)v5)), 0)) {
             v1 = sub_145158750(a1->f0x8_64, v2, a4);
             *(float_u *)v5 = v2;
             *(uint8_t *)(v4 + 48) = v1;
@@ -64,7 +64,7 @@ int32_t sub_145158750(struct s_145158750_0 *a1, float a2, uint64_t a3)
                 if (v8 == 11) {
                     v9 = v6->f0x18_32;
                     v10 = (uint64_t)(uint32_t)v9 & 0x7fffffff;
-                    if (v10 == 0) {
+                    if (__builtin_expect(!!(v10 == 0), 1)) {
                         v11 = 0;
                     } else {
                         v12 = (struct s_145158750_32 *)((v9 < 0 ? v5 : v4) + v10);
@@ -109,7 +109,7 @@ int32_t sub_145158750(struct s_145158750_0 *a1, float a2, uint64_t a3)
             if ((uint32_t)a3 < 2) break;
         }
     L_b8:
-        if (a2 > v7) {
+        if (__builtin_expect(!!(a2 > v7), 1)) {
             v2 = 0;
             break;
         }

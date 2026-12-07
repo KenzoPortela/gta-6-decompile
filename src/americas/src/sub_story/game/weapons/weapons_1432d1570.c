@@ -30,8 +30,8 @@ struct s_1432d15b0_0 *sub_1432d15b0(struct s_1432d15b0_0 *a1)
     v2 = (uint16_t)v1;
     a1->f0x4_64 = v_shuffle16x8(v2, v2, 0, 0, 0, 0, 0, 0, 0, 0);
     *(uint128_u *)((void *)a1 + 12) = 0;
-    a1->f0x19_64 = 0;
     a1->f0x0_32 = 0x614094ed;
+    a1->f0x19_64 = 0;
     a1->f0x18_32 = 0x8f727655;
     a1->f0x1c_32 = 0x8f727655;
     return a1;

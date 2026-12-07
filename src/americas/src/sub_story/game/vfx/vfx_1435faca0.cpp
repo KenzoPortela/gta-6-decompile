@@ -203,10 +203,10 @@ uint64_t sub_1435faf40(struct s_1435faf40_0 *a1)
         v1 = 0;
     } else {
         v2 = a1->f0x30_8;
-        if (v2 == 4) {
+        if (__builtin_expect(!!(v2 == 4), 0)) {
             return sub_1435faf70(a1);
         }
-        if (v2 == 3) {
+        if (__builtin_expect(!!(v2 == 3), 0)) {
             return sub_14525b0a0(a1);
         }
         v1 = 0xd6279e1e;
@@ -314,8 +314,8 @@ uint64_t class_146472b20::vf3(uint64_t a2, uint32_t a3, struct s_140005a50_0 *a4
     if (v14 == NULL) {
         return 0;
     }
-    v15 = (void *)v14->f0x18_64;
     v16 = v14->f0x20_16;
+    v15 = (void *)v14->f0x18_64;
     v17 = (uint64_t)v15 + ((uint64_t)v16 << 2);
     if (v16 == 0) {
         return (v17 & 0xffffffffffffff00) | (uint8_t)((uint64_t)v15 != v17);

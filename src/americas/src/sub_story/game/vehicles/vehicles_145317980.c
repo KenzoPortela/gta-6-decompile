@@ -9,7 +9,7 @@ int8_t sub_145317980(struct s_145317980_0 *a1, uint64_t a2, void *a3, uint64_t a
 {
     void *v1, *v4, *v13, *v15, *v19, *v25, *v29;
     int32_t v2, v6, v12, v51;
-    int64_t v3, v10, v14, v16;
+    uint64_t v3, v10, v14, v16;
     uint32_t v5, v9, v11, v18, v22, v23, v24, v49;
     uint64_t v7, v8, v17, v20, v21, v33, v35, v50;
     uint128_t v26, v27, v28, v30, v31, v32, v34, v36, v37, v38, v39, v40, v41, v42, v43, v44, v45, v46,
@@ -52,8 +52,8 @@ int8_t sub_145317980(struct s_145317980_0 *a1, uint64_t a2, void *a3, uint64_t a
             v11 = (uint32_t)1 << ((uint8_t)v3 & 0x1f);
             *(uint32_u *)v8 = v9 | v11;
             v12 = *(uint32_u *)a3;
-            if (v12 > 31) {
-                if ((*(uint8_t *)&local_198[72] & 1) == 0) {
+            if (__builtin_expect(!!(v12 > 31), 0)) {
+                if (__builtin_expect(!!((*(uint8_t *)&local_198[72] & 1) == 0), 0)) {
                     *(uint8_t *)a6 = 1;
                 }
                 return 0;
@@ -66,8 +66,8 @@ int8_t sub_145317980(struct s_145317980_0 *a1, uint64_t a2, void *a3, uint64_t a
             *(uint32_u *)(v13 + (int64_t)*(int32_u *)a3 * 20 + 16) = 0;
             v14 = v3 + 1;
             v15 = v13 + (((int64_t)*(int32_u *)a3 * 5 + v7) << 2);
-            *(uint32_u *)v15 = *(uint32_u *)v15 | v11;
             *(uint64_u *)&local_198[112] = v14;
+            *(uint32_u *)v15 = *(uint32_u *)v15 | v11;
             v16 = (int32_t)a1->f0x3c00_32;
             if (v14 < v16) {
                 v17 = v3 * 96 + (uint64_t)a1;

@@ -43,7 +43,7 @@ struct class_146323fa0 *class_146323fa0::deleting_dtor(uint32_t a2)
     this->f0x38_64 = 0;
     this->f0x24_32 = 0;
     v9 = this->f0x28_64;
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         sub_144d9c130(v9);
     }
     this->f0x20_32 = 0;

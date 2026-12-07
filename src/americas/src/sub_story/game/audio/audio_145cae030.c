@@ -23,7 +23,7 @@ void *sub_145cae030(struct s_145cae030_0 *a1)
         return NULL;
     }
     v2 = (struct s_145cae030_33 *)sub_144da10f0(v1->f0x9c_32);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return NULL;
     }
     v3 = (struct s_145cae030_34 *)sub_144f3ea40(v2->f0x650_64, 119);

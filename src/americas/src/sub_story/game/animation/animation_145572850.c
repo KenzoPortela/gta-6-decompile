@@ -11,7 +11,7 @@ void sub_145572850(uint32_t a1, void *a2)
     void *v9, *v10, *v11;
 
     v1 = a1 << 4;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v2 = 0;
@@ -51,7 +51,7 @@ void sub_145572850(uint32_t a1, void *a2)
         v12 = v2 + 1;
         for (;;) {
             if (v12 >= v1) {
-                if (v12 == v1) {
+                if (__builtin_expect(!!(v12 == v1), 1)) {
                     v12 = v1;
                     break;
                 }

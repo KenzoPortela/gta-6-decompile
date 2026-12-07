@@ -31,7 +31,7 @@ int32_t class_14650c030__vf5(uint64_t a1, struct s_142057630_1 *a2)
     }
     v5 = *(uint32_u *)(sub_140a22d30(v2, v1) + 156);
     v6 = (struct s_142057630_33 *)sub_144da10f0(v5);
-    if (v6 == NULL) {
+    if (__builtin_expect(!!(v6 == NULL), 1)) {
         return v4;
     }
     if ((uint32_t)sub_144e92640((void *)v6 + 288, 207) == -1) {

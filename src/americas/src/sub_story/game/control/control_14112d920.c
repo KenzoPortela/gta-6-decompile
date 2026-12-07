@@ -11,8 +11,8 @@ uint64_t sub_14112d920(uint32_t a1, float a2, uint32_t a3)
 
     v1 = a2 * *(float_u *)&g_146848190;
     v2 = as_f32((uint32_t)~(int32_t)-(int32_t)(v1 < 0.0f) & as_u32(f32_min_x86(1.0f, v1)));
-    if (v2 != 0.0f) {
-        if (0.2f > v2) {
+    if (__builtin_expect(!!(v2 != 0.0f), 1)) {
+        if (__builtin_expect(!!(0.2f > v2), 1)) {
             v3 = 0;
             v4 = f32_to_i64_trunc(f32_fma(v2, 249.0f, 1.0f));
         } else {

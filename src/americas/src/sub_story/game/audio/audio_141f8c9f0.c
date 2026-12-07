@@ -14,13 +14,13 @@ void sub_141f8c9f0(struct s_141f8c9f0_0 *a1, struct s_141f8c9f0_1 *a2)
 
     v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
-    if (v1 == v2) {
+    if (__builtin_expect(!!(v1 == v2), 0)) {
         v3 = v1;
         v4 = (void *)a1->f0x0_64;
     } else {
         a1->f0x8_16 = v2;
         a1->f0xa_16 = v2;
-        if (v2 == 0) {
+        if (__builtin_expect(!!(v2 == 0), 0)) {
             a1->f0x0_64 = 0;
             return;
         }

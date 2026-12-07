@@ -23,7 +23,7 @@ int32_t sub_1422da630(struct s_1422da630_0 *a1, struct class_1461b9f10 *a2)
     v2 = local_14;
     v3 = *(ptr_u *)(a1->f0x40_64 + ((uint64_t)(v2 % v1) << 3));
     for (; v3 != NULL; v3 = v3->f0x40_64) {
-        if (v2 == v3->f0x0_32) {
+        if (__builtin_expect(!!(v2 == v3->f0x0_32), 0)) {
             return sub_1422da6a0(v3->f0x34_32, v3->f0x38_64, a2);
         }
     }
@@ -114,7 +114,7 @@ void sub_1422da800(struct s_1422be0e0_0 *a1, struct class_1461b9f10 *a2)
     uint64_t v1;
 
     v1 = sub_1422be0e0(a1);
-    if (v1 == 0 || *(uint64_u *)v1 != (uint64_t)a2) {
+    if (__builtin_expect(!!(v1 == 0 || *(uint64_u *)v1 != (uint64_t)a2), 1)) {
         return;
     }
     sub_1422bebb0(a1, 0); return;

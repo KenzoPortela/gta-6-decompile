@@ -32,14 +32,14 @@ uint64_t class_14658db60::vf7(struct s_140196350_32 *a2)
         v2 = 0;
     } else {
         v3 = (struct s_1457c10c0_33 *)v1->f0x8_64;
-        v4 = a2->f0x4_32;
         v5 = a2->f0x0_32;
+        v4 = a2->f0x4_32;
         v6 = (v1->f0x12_8 >> 1) & 0xf;
         v7 = lshr32((uint32_t)v3->f0x38_16, v6);
         v8 = lshr32((uint32_t)v3->f0x3a_16, v6);
         v9 = v7 + (v7 == 0);
         v10 = v8 + (v8 == 0);
-        if (v9 * v10 < v4 * v5) {
+        if (__builtin_expect(!!(v9 * v10 < v4 * v5), 1)) {
             v1 = NULL;
             v11 = 0;
         } else if (v9 != v5 || v10 != v4) {
@@ -91,8 +91,8 @@ struct class_14658db40 *class_14658db40::ctor(struct class_146568df0 *a2, void *
     }
     this->f0x28_64 = (uint64_t)a2;
     this->f0x30_32 = 0;
-    this->f0x34_64 = *(uint64_u *)a3;
     this->f0x40_64 = 0;
+    this->f0x34_64 = *(uint64_u *)a3;
     this->vt = ((struct class_14658db40_vtbl *)((void *)&g_14658db40));
     *(uint128_u *)(((char *)((void *)this)) + 72) = 0;
     return this;

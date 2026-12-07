@@ -27,7 +27,7 @@ void sub_142009670(void)
     v1 = sub_140d9b440(sub_145073c10());
     v2 = sub_144e74850();
     v3 = sub_144e6be10(v2);
-    if ((uint8_t)v3 != 0) {
+    if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
         v4 = (v3 & 0xffffffffffffff00) | 1;
     } else {
         v5 = sub_144e74840();
@@ -46,7 +46,7 @@ void sub_142009670(void)
     *(uint8_t *)&g_1498c14e7 = *(uint8_t *)&g_1498c14e7 | v8->f0x2c9_8;
 L_b4:
     v9 = (struct s_142009670_33 *)sub_144e6be00();
-    if (v9 != NULL) {
+    if (__builtin_expect(!!(v9 != NULL), 0)) {
         if ((uint8_t)sub_144e6be10(v9) != 0) {
             v10 = v9->f0x434_8;
             *(uint8_t *)&g_1480129dc = v10 >> 7;

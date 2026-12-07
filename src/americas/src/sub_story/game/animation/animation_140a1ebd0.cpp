@@ -57,9 +57,9 @@ void *class_1463ddef0::vf22(struct s_140a1ebd0_1 *a2)
     a2->f0x78c_f32 = v12;
     a2->f0x788_f32 = v12;
     a2->f0x794_64 = v_fmax_x86_32x4(v9, v13);
+    v15 = *(uint128_t *)&g_148527de0;
     a2->f0x790_32 = v1->f0x54_32;
     a2->f0x780_f32 = *(float_u *)&g_146ba7cd4 * 1.7320508f;
-    v15 = *(uint128_t *)&g_148527de0;
     v16 = *(uint32_u *)&g_148527de8;
     v17 = v_shuffle32x4(v16, v16, 0, 0, 0, 0);
     v18 = *(uint32_u *)&g_148527de4;

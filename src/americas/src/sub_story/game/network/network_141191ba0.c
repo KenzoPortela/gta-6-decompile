@@ -9,7 +9,7 @@ void *sub_141191ba0(struct s_141191ba0_0 *a1, uint32_t a2)
 
     v1 = (void *)a1->f0x10_64;
     v2 = sub_141191be0(v1 + a2);
-    if (v2 > a1->f0x8_32 + a1->f0x0_64) {
+    if (__builtin_expect(!!(v2 > a1->f0x8_32 + a1->f0x0_64), 0)) {
         v1 = NULL;
     } else {
         a1->f0x10_64 = v2;

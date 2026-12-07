@@ -10,12 +10,12 @@ void sub_140769270(struct s_140769270_0 *a1, uint32_t a2)
     void *v1;
     uint32_t v2;
 
-    if (a1->f0x4_32 >= a2 || a1->f0x0_32 >= a2) {
+    if (__builtin_expect(!!(a1->f0x4_32 >= a2 || a1->f0x0_32 >= a2), 0)) {
         v1 = (void *)a1->f0x8_64;
     } else {
         v1 = (void *)sub_1452d88f0((uint64_t)a2 << 2);
         v2 = a1->f0x4_32;
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             memcpy(v1, a1->f0x8_64, (uint64_t)v2 << 2);
         }
         sub_144f5d9a0(a1->f0x8_64);

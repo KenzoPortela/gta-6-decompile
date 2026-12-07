@@ -25,7 +25,7 @@ uint64_t class_1461d87f0::vf2(struct s_14003eee0_32 *a2)
     v4 = (uint64_t)v2 << 3;
     if (self->f0x20_32 < v2) {
         v5 = self->f0x28_64;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             sub_144d9c130(v5);
         }
         self->f0x28_64 = 0;
@@ -38,7 +38,7 @@ uint64_t class_1461d87f0::vf2(struct s_14003eee0_32 *a2)
         self->f0x20_32 = v2;
     }
     v7 = (void *)self->f0x28_64;
-    if (v2 != 1) {
+    if (__builtin_expect(!!(v2 != 1), 0)) {
         v1 = (void *)memcpy(v7, v3, v4);
     } else {
         v1 = *(ptr_u *)v3;

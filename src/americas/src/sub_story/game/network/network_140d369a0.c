@@ -75,7 +75,7 @@ __regs_t sub_140d369d0(struct s_140d369d0_0 *a1)
     }
 L_b6:
     v14 = (struct s_140d369d0_32 *)a1->f0x9e0_64;
-    if (v14 != NULL) {
+    if (__builtin_expect(!!(v14 != NULL), 0)) {
         v15 = a1->f0x8_64 & 0xfffffffffffffff0;
         sub_140ba38e0(v14);
         v14->f0x48_64 = v15;

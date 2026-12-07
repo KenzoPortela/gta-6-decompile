@@ -42,7 +42,7 @@ int32_t sub_141a1b550(uint32_t a1, void *a2, struct s_141a1b550_2 *a3)
     uint8_t v9, v10, v11, v12;
 
     v1 = (rax & 0xffffffffffffff00) | 1;
-    if (a3->f0x12_8 != 0) {
+    if (__builtin_expect(!!(a3->f0x12_8 != 0), 0)) {
         return v1;
     }
     v2 = a3->f0x4_32;
@@ -50,7 +50,7 @@ int32_t sub_141a1b550(uint32_t a1, void *a2, struct s_141a1b550_2 *a3)
         return v1;
     }
     v3 = (void *)a3->f0x8_64;
-    if (a3->f0x10_8 != 0) {
+    if (__builtin_expect(!!(a3->f0x10_8 != 0), 0)) {
         v4 = (uint64_t)v2 - 1;
         v5 = 0;
         for (;;) {
@@ -58,7 +58,7 @@ int32_t sub_141a1b550(uint32_t a1, void *a2, struct s_141a1b550_2 *a3)
             if ((uint8_t)v1 == 0) {
                 return v1;
             }
-            if (v4 != v5) {
+            if (__builtin_expect(!!(v4 != v5), 0)) {
                 v5 = v5 + 1;
             } else {
                 break;

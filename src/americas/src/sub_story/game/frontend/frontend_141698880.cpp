@@ -17,12 +17,12 @@
 int8_t class_1463e2e40::vf4()
 {
     struct s_141698880_32 *v1, *v22, *v44, *v46, *v56;
-    uint32_t v2, v5, v6, v11, v18, v19, v20, v23, v28, v35, v36, v38, v39, v41, v45, v49;
+    int32_t v2, v5, v6, v11, v18, v19, v20, v23, v28, v35, v36, v38, v39, v41, v45, v49;
     uint64_t v3, v9, v10, v16, v17, v26, v27, v33, v34, v37, v43, v47, v48, v50, v52, v53, v54;
     struct s_141698880_33 *v4;
     void *v7, *v8, *v14, *v15, *v24, *v25, *v31, *v32, *v40, *v42, *v51;
     struct s_141698880_34 *v12;
-    int32_t v13, v30;
+    uint32_t v13, v30;
     struct s_141698880_35 *v21;
     struct s_141698880_36 *v29;
     struct s_141a1fce0_0 *v55;
@@ -34,7 +34,7 @@ int8_t class_1463e2e40::vf4()
     v1 = (struct s_141698880_32 *)this->f0x10_64;
     v2 = v1->f0xc_32;
     sub_140019da0(v2, &local_34);
-    if (local_34 != 0) {
+    if (__builtin_expect(!!(local_34 != 0), 0)) {
         v3 = v1->f0x18_64;
         sub_140198500(v3, &local_30);
         if (local_30 != 0) {
@@ -247,7 +247,7 @@ void sub_141698cd0(struct s_141698cd0_0 *a1, struct class_1463e2e40 *a2)
     uint64_t v5, v6;
 
     v1 = a1->f0x34_32;
-    if (v1 == a1->f0x30_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x30_32), 0)) {
         v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         v3 = (void *)sub_144d9c140(8, (uint64_t)v2 << 3);
         v4 = a1->f0x34_32;

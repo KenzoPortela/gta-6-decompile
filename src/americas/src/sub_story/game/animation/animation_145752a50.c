@@ -12,7 +12,7 @@ uint64_t sub_145752a50(struct s_145752a50_0 *a1)
     struct s_145752a50_32 *v2;
 
     v1 = (struct s_145752a50_33 *)a1->f0x18_64;
-    if (!(((uint64_t)v1 >> 17) & 1)) {
+    if (__builtin_expect(!!(!(((uint64_t)v1 >> 17) & 1)), 1)) {
         return (uint64_t)v1;
     }
     v2 = (struct s_145752a50_32 *)a1->f0x28_64;

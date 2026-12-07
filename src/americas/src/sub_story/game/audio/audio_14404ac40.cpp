@@ -28,11 +28,11 @@ uint64_t class_14659d3a0::vf3(struct s_14404ac40_1 *a2, struct s_140e1df90_1 *a3
     } else {
         v5 = (void *)sub_144d9c140(4, ((uint64_t)v3 << 3) + ((uint64_t)v3 << 4));
         v6 = this->f0xc_32;
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             memcpy(v5, ((void *)(this->f0x10_64)), ((uint64_t)v6 << 3) + ((uint64_t)v6 << 4));
         }
         v7 = this->f0x10_64;
-        if (v7 != 0) {
+        if (__builtin_expect(!!(v7 != 0), 0)) {
             sub_144d9c130(v7);
         }
         this->f0x10_64 = (uint64_t)v5;

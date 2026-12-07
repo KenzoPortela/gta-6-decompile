@@ -14,7 +14,7 @@ uint64_t sub_144aaba80(uint64_t a1)
     void *v3, *v4, *v10, *v19, *v25;
     uint64_t v5, v6, v11, v12, v15, v20, v21, v26, v27;
     struct s_144aaba80_33 *v8;
-    int32_t v9, v24;
+    uint32_t v9, v24;
     struct s_144aaba80_35 *v16;
     struct s_144aaba80_36 *v23;
     uint32_t local_1c;

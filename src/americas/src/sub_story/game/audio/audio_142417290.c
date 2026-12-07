@@ -33,7 +33,7 @@ uint64_t sub_142417290(struct s_14241cd40_0 *a1, int32_t a2, void *a3)
             *(uint32_u *)a3 = 12;
             return v1;
         }
-        if (a2 == 1235444200) {
+        if (__builtin_expect(!!(a2 == 1235444200), 0)) {
             v1 = (uint64_t)a1 + 40;
             *(uint32_u *)a3 = 12;
             return v1;

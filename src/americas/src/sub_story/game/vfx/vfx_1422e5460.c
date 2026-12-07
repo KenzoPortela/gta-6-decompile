@@ -21,8 +21,8 @@ void sub_1422e5460(void *a1, void *a2, uint32_t a3, uint32_t a4)
     local_48 = a3;
     *(ptr_u *)&local_20[16] = &local_48;
     *(ptr_u *)local_40 = local_20;
-    *(ptr_u *)&local_20[24] = a1;
     *(ptr_u *)&local_40[8] = (void *)sub_1422e54d0;
+    *(ptr_u *)&local_20[24] = a1;
     *(ptr_u *)&local_40[16] = (void *)sub_1403a85f0;
     *(ptr_u *)&local_40[24] = (void *)sub_140004380;
     v1 = *(ptr_u *)a2;

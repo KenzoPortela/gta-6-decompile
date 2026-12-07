@@ -19,14 +19,14 @@ int8_t sub_1457f2fc0(struct s_1457f2fc0_0 *a1, struct s_1457f2fc0_1 *a2, struct 
     uint64_t v4;
 
     *(uint32_u *)a4 = 0;
-    if ((a2->f0x2c_32 | a2->f0x28_32) == 0 || a2->f0x30_8 != 0) {
+    if (__builtin_expect(!!((a2->f0x2c_32 | a2->f0x28_32) == 0 || a2->f0x30_8 != 0), 0)) {
         return 0;
     }
     v1 = (struct s_1457f2fc0_32 *)a2->f0x8_64;
     if (v1 != NULL) {
         v2 = v1->f0xd_f32;
         v3 = f32_unordered(v2, 0.0f);
-        if (f32_lessgreater(v2, 0.0f) || v3) {
+        if (__builtin_expect(!!(f32_lessgreater(v2, 0.0f) || v3), 0)) {
             return 0;
         }
     }
@@ -47,9 +47,9 @@ int32_t class_1461de490::vf12(uint32_t a2, int32_t a3)
         v1 = 0;
     } else {
         v2 = (void *)this->f0x168_64;
-        if (v2 == NULL) {
+        if (__builtin_expect(!!(v2 == NULL), 0)) {
             v3 = (void *)this->f0x170_64;
-            if (v3 == NULL) {
+            if (__builtin_expect(!!(v3 == NULL), 1)) {
                 v1 = 0;
             } else {
                 v4 = ((char *)(v3)) + 7;
@@ -68,7 +68,7 @@ int32_t class_1461de490::vf12(uint32_t a2, int32_t a3)
 
 int32_t sub_1457f3090(struct s_141998d00_0 *a1, struct s_1457f3090_1 *a2, struct s_1457f3090_2 *a3)
 {
-    uint32_t v1, v2;
+    int32_t v1, v2;
     void *v3, *v4;
     uint64_t v5, v6, v7, v8, v9;
     uint8_t local_70[44];
@@ -85,7 +85,7 @@ int32_t sub_1457f3090(struct s_141998d00_0 *a1, struct s_1457f3090_1 *a2, struct
         v5 = 0;
         do {
             v6 = sub_144e66270(*(uint32_u *)v4);
-            if ((uint32_t)v6 == a2->f0x28_32) {
+            if (__builtin_expect(!!((uint32_t)v6 == a2->f0x28_32), 0)) {
                 v2 = *(uint32_u *)(((char *)(v3)) + v5 * 12 + 8);
                 goto L_b4;
             }
@@ -95,10 +95,10 @@ int32_t sub_1457f3090(struct s_141998d00_0 *a1, struct s_1457f3090_1 *a2, struct
         v2 = 0;
     }
 L_b4:
-    if (a3 == NULL || v2 != 0) {
+    if (__builtin_expect(!!(a3 == NULL || v2 != 0), 1)) {
         return v2;
     }
-    if (a3->f0x28_32 == 0) {
+    if (__builtin_expect(!!(a3->f0x28_32 == 0), 1)) {
         v2 = 0;
     } else {
         v7 = 0;

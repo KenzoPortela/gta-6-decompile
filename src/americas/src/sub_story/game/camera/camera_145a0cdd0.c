@@ -17,7 +17,7 @@ int8_t sub_145a0cdd0(uint32_t a1, struct s_145a0cdd0_1 *a2)
     uint8_t local_58[64];
 
     v1 = (struct s_145a0cdd0_32 *)sub_1450ed6c0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = (struct s_145a0cdd0_33 *)v1->f0x10_64;
@@ -25,7 +25,7 @@ int8_t sub_145a0cdd0(uint32_t a1, struct s_145a0cdd0_1 *a2)
         return 0;
     }
     v3 = v1->f0x148_16;
-    if (v3 == -1) {
+    if (__builtin_expect(!!(v3 == -1), 0)) {
         v4 = *(uint128_t *)((void *)v2 + 112);
         v5 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v4, v4, 4, 12, 5, 13, 6, 14, 7, 15), 16));
         v6 = *(v256_u *)((void *)v2 + 64);

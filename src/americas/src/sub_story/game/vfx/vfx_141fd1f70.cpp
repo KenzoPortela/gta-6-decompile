@@ -12,7 +12,7 @@ void *class_1463536a0::vf16(void *a2)
         *(uint128_t *)a2 = *(uint128_t *)v1;
     } else {
         v2 = *(ptr_u *)(this->f0x68_64 + 24);
-        if (v2 == NULL) {
+        if (__builtin_expect(!!(v2 == NULL), 0)) {
             *(uint128_t *)a2 = 0;
         } else {
             VCALL(v2, 4)(v2);

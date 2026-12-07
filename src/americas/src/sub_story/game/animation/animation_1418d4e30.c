@@ -54,7 +54,7 @@ void sub_1418d4e90(struct s_1418d4e90_0 *a1, void *a2)
                         if (*(uint64_u *)(v13 + (uint64_t)v15 * 24) == v2) {
                             v16 = v1 << 4;
                             v17 = v15 | (v9 << 4);
-                            if (v17 != v16) {
+                            if (__builtin_expect(!!(v17 != v16), 0)) {
                                 v18 = v17;
                                 do {
                                     if (!sub_overflow_s8(0, *(uint8_t *)(v5 + (uint64_t)(v18 >> 4) * 400 + (v18 & 0xf)))) {
@@ -93,8 +93,8 @@ void sub_1418d4e90(struct s_1418d4e90_0 *a1, void *a2)
             *(uint8_t *)(v10 + v25) = v8;
             *(uint32_u *)&g_148d4502c = *(uint32_u *)&g_148d4502c + 1;
             v26 = (v9 << 4) | v25;
-            v27 = *(ptr_u *)&g_148d45030;
             v28 = *(uint32_u *)&g_148d45028 << 4;
+            v27 = *(ptr_u *)&g_148d45030;
             if (v26 == v28) {
                 v29 = v26;
             } else {

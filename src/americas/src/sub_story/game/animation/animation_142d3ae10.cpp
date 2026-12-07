@@ -16,8 +16,8 @@ uint64_t class_146369bd0::vf11(uint64_t a2, uint64_t a3, uint32_t a4)
 
     if (this->f0x30_64 != 0) {
         *(uint16_u *)local_140 = 0;
-        *(uint8_t *)&local_140[2] = 1;
         local_168 = 0;
+        *(uint8_t *)&local_140[2] = 1;
         *(v256_u *)&local_140[8] = v256(0, 0, 0, 0);
         *(v256_u *)&local_140[40] = v256(0, 0, 0, 0);
         *(uint16_u *)&local_140[72] = 0;

@@ -13,7 +13,7 @@ void sub_14212c6f0(struct s_144f1f360_0 *a1, struct s_14212c6f0_1 *a2, uint32_t 
     uint8_t local_78[12];
 
     v1 = (void *)a2->f0x50_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if ((uint8_t)sub_144f1f350(a1, a3, a5, local_78) != 0) {
             v2 = *(uint32_u *)&local_78[8];
             v3 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);

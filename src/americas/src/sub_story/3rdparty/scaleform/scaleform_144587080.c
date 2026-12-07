@@ -22,13 +22,13 @@ void sub_144587080(struct s_144587080_0 *a1, void *a2, uint32_t a3)
     v3 = 0;
     do {
         v4 = a1->f0x78_64;
-        if (v4 > 1023) {
+        if (__builtin_expect(!!(v4 > 1023), 0)) {
             v5 = a1->f0x80_64;
             if (v4 == 1024) {
                 v6 = v5 << 1;
                 a1->f0x80_64 = v6;
                 v7 = (void *)a1->f0x70_64;
-                if (v7 == NULL) {
+                if (__builtin_expect(!!(v7 == NULL), 0)) {
                     v8 = *(ptr_u *)&g_14abcc310;
                     v9 = (void *)v8->vt->vf14__purecall(v8, (void *)a1 + 112, v6, 0);
                 } else {

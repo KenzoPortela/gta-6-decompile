@@ -6,7 +6,7 @@ int32_t sub_1454d4b30(struct s_1454d4b30_0 *a1, uint64_t a2)
 {
     uint32_t v1, v2, v3, v4;
     uint64_t v5, v6, v8, v9;
-    uint16_t v7;
+    int16_t v7;
     void *v10;
 
     v1 = (uint32_t)a2 & 0x3e0000;

@@ -41,7 +41,7 @@ void sub_145820700(uint64_t a1, uint16_t a2)
 {
     uint64_t v1, v2;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return;
     }
     v1 = (uint64_t)((uint32_t)a2 << 4) * 3;
@@ -65,7 +65,7 @@ void sub_145820750(struct s_145820750_0 *a1)
     if (v1 != 0) {
         sub_140155dd0(a1->f0x20_64, v1);
     }
-    if (a1->f0x12_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x12_16 != 0), 0)) {
         v2 = a1->f0x8_64;
         if (v2 != 0) {
             sub_144d9c130(v2); return;

@@ -33,8 +33,8 @@ struct class_146680680 *class_146680680::ctor(struct s_1448311f0_1 *a2)
 
     ((struct class_146680610 *)((struct class_146680610 *)self))->ctor();
     self->vt = ((struct class_146680680_vtbl *)((void *)&g_146680680));
-    self->f0x8_64 = (uint64_t)&g_1466806e8;
     v1 = (struct s_1400746e0_0 *)a2->f0x8_64;
+    self->f0x8_64 = (uint64_t)&g_1466806e8;
     *(uint128_u *)(((char *)((void *)self)) + 32) = *(uint128_u *)a2;
     *(uint128_u *)&self->f0x30_64 = 0;
     self->f0x48_32 = a2->f0x48_32;
@@ -64,7 +64,7 @@ struct class_146680680 *class_146680680::ctor(struct s_1448311f0_1 *a2)
     } else {
         v7 = atomic_add32((uint64_t)&v2->f0x30_32, 1);
         v8 = (struct s_1448311f0_32 *)self->f0x30_64;
-        if (v8 != NULL) {
+        if (__builtin_expect(!!(v8 != NULL), 0)) {
             v9 = atomic_add32((uint64_t)&v8->f0x30_32, 0xffffffff);
             if (v9 == 1) {
                 sub_144e3f350(v8);

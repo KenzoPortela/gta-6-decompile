@@ -42,8 +42,8 @@ void *sub_1433fc900(struct class_1462e6510 *a1, uint8_t a2)
     uint8_t local_30[16];
     uint8_t local_20[32];
 
-    *(ptr_u *)local_30 = &local_38;
     local_39 = a2;
+    *(ptr_u *)local_30 = &local_38;
     local_38 = 0;
     *(ptr_u *)&local_30[8] = &local_39;
     v1 = ((uint64_t)(class_1462e6510__vf36(a1)));

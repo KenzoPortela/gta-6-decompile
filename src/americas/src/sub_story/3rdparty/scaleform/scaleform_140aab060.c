@@ -29,7 +29,7 @@ float sub_140aab060(void *a1, struct s_140aab060_1 *a2, uint8_t a3, uint8_t a4)
         v2 = *(ptr_u *)(*(uint64_u *)&g_14aad3ce0 + 8);
         v3 = (struct s_140aab060_32 *)v2->vt->vf9(v2);
         v4 = v3->f0x394_f32 * 0.1f;
-        if (a3 != 0 || a4 != 0) {
+        if (__builtin_expect(!!(a3 != 0 || a4 != 0), 0)) {
             if (a4 != 0) {
                 v5 = 0x42c80000;
                 v6 = 100.0f;
@@ -65,7 +65,7 @@ void *sub_140aab190(uint32_t a1)
     void *v2;
 
     v1 = (struct s_140aab190_32 *)sub_1451585e0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = NULL;
     } else {
         v2 = (void *)v1->f0x1340_64;
@@ -79,7 +79,7 @@ float sub_140aab1b0(struct s_142789d10_0 *a1, int32_t a2)
     float v3, v4, v5, v6, v7;
     uint32_t v8;
 
-    if (((a2 > 2) & *(uint8_t *)&g_1492de8c4) == 1) {
+    if (__builtin_expect(!!(((a2 > 2) & *(uint8_t *)&g_1492de8c4) == 1), 0)) {
         v1 = sub_1451586a0(3);
         ((__regs_t (*)(FD_ANYARGS))sub_142789d10)(a1,   &v2);
         v3 = 1.0f - as_f32((uint32_t)v1);

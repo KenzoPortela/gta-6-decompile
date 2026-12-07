@@ -12,8 +12,8 @@ int8_t sub_140d39820(struct s_140d39820_0 *a1, void *a2, void *a3, struct s_140d
     uint128_t local_58;
     uint128_t local_48;
 
-    v1 = *(uint128_t *)a3;
     local_68 = *(uint128_t *)a2;
+    v1 = *(uint128_t *)a3;
     sub_144dc3790(&local_68, &local_48);
     local_78 = v1;
     sub_144dc3790(&local_78, &local_58);

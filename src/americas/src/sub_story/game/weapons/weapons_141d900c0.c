@@ -11,7 +11,7 @@ void sub_141d900c0(void *a1, uint32_t a2)
     uint32_t v3, v8, v15, v16, v17;
     void *v4, *v5, *v11, *v12;
     uint64_t v6, v7, v13, v14;
-    int32_t v10;
+    uint32_t v10;
 
     if (a2 == 0) {
         v1 = NULL;
@@ -75,7 +75,7 @@ void sub_141d900c0(void *a1, uint32_t a2)
             }
         }
     }
-    if (v9 != NULL) {
+    if (__builtin_expect(!!(v9 != NULL), 0)) {
         v1 = v9->f0x19_8 != 0 ? v9 : NULL;
         *(ptr_u *)a1 = v1;
         return;

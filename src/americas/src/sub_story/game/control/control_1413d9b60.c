@@ -12,7 +12,7 @@ int8_t sub_1413d9b60(struct s_1413d9b60_0 *a1)
     int64_t rax;
     float v1, v2;
 
-    if ((a1->f0xae_8 & 1) != 0) {
+    if (__builtin_expect(!!((a1->f0xae_8 & 1) != 0), 0)) {
         return 1;
     }
     v1 = *(float_u *)(*(uint64_u *)&g_146dd5860 + 12);

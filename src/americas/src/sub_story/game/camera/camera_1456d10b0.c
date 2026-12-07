@@ -11,7 +11,7 @@ void sub_1456d10b0(struct s_1456d10b0_0 *a1, int32_t a2, uint32_t a3)
     v1 = (void *)a1->f0x0_64;
     v2 = (void *)sub_144d9c140(8, (int64_t)a2 << 4);
     memcpy(v2, v1, (uint64_t)a3 << 4);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xa_16 = a2;

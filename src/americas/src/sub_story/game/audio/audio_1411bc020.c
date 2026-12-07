@@ -161,7 +161,7 @@ int8_t sub_1411bc020(struct s_1411bc020_0 *a1)
         v6 = a1->f0x9c_32;
     }
     v10 = (struct s_143089f00_0 *)sub_144f3e9a0(v6, 0, 0xffffffff);
-    if (v10 != NULL) {
+    if (__builtin_expect(!!(v10 != NULL), 0)) {
         v1 = (struct s_1411bc020_32 *)sub_143089f00(v10);
         if ((uint8_t)(uint64_t)v1 != 0) goto L_b26;
     }
@@ -203,7 +203,7 @@ int8_t sub_1411bc330(uint32_t a1)
     uint8_t v2;
 
     v1 = (struct s_1411bc330_32 *)sub_144dd7540(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x544_32 == 9;
@@ -217,7 +217,7 @@ int8_t sub_1411bc360(uint32_t a1)
     uint8_t v2;
 
     v1 = sub_144da10f0(a1);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = sub_144e92640(v1 + 288, 266);

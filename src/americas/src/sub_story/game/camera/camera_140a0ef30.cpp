@@ -7,7 +7,7 @@
 void class_1463f31c0::sub_140a0ef30(uint32_t a2)
 {
     void *v1, *v6, *v9, *v10, *v12, *v13;
-    uint16_t v2;
+    int16_t v2;
     uint64_t v3, v4, v5, v7, v8;
     uint128_t v11, v18, v19, v20, v21, v25;
     v256_t v14, v15, v16, v17, v22, v23, v24, v26;

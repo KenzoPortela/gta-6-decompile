@@ -13,7 +13,7 @@ uint64_t class_146353400::vf30(void *a2)
     uint128_t local_18;
 
     v1 = (struct s_145206b00_0 *)sub_1404714f0((uint16_t)this->f0x168_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         local_18 = *(uint128_t *)a2;

@@ -63,8 +63,8 @@ void sub_142e569b0(struct s_142e569b0_0 *a1)
         return;
     }
     v2 = (void *)a1->f0x8_64;
-    v3 = (uint64_t)v1 * 1168 + (uint64_t)v2;
     v4 = v2 + 72;
+    v3 = (uint64_t)v1 * 1168 + (uint64_t)v2;
     do {
         v5 = 0;
         v6 = v4;

@@ -17,7 +17,7 @@ void sub_1458690c0(void *a1, struct s_1458690c0_1 *a2, uint32_t a3)
     uint32_t local_1c;
 
     v1 = *(ptr_u *)a1;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     *(ptr_u *)a1 = a2;

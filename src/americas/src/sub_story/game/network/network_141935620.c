@@ -17,7 +17,7 @@ void sub_141935620(struct s_141935620_0 *a1, void *a2)
 
     v1 = (struct s_141935620_32 *)a1->f0x0_64;
     v2 = a1->f0x8_32;
-    if (v2 == (uint32_t)sub_144e05fa0(v1->f0x8_64)) {
+    if (__builtin_expect(!!(v2 == (uint32_t)sub_144e05fa0(v1->f0x8_64)), 0)) {
         *(uint64_u *)a2 = 0;
         *(uint64_u *)(a2 + 8) = 0x3f80000000000000;
         *(uint128_t *)(a2 + 16) = 0;

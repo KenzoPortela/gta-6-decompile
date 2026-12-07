@@ -15,7 +15,7 @@ void sub_1453057a0(struct s_1453057a0_0 *a1)
     v2 = 0;
     do {
         v3 = (uint32_t)1 << ((uint8_t)v2 & 0x1f);
-        if ((a1->f0x1c_32 >> ((uint32_t)v2 & 0x1f)) & 1) {
+        if (__builtin_expect(!!((a1->f0x1c_32 >> ((uint32_t)v2 & 0x1f)) & 1), 0)) {
             if ((a1->f0x18_32 & v3) == 0) {
                 sub_140e61780(a1, (uint32_t)v2);
             }

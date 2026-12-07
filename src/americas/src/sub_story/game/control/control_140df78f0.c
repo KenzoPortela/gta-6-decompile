@@ -19,7 +19,7 @@ void sub_140df7910(struct s_140df7910_0 *a1)
     uint64_t v2;
 
     v1 = (struct s_140df7910_32 *)a1->f0x18_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (a1->f0x97_8 == 0) {
             v2 = sub_144d9f7c0(v1->f0x9c_32);
             if (v2 != 0) {

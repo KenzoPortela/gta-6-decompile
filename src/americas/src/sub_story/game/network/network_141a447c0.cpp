@@ -36,7 +36,7 @@ int32_t class_146208640::vf188(struct s_140145b90_0 *a2)
     do {
         v10 = v2->f0x1d0_32;
         v11 = v9;
-        if ((int32_t)v9 >= v10) {
+        if (__builtin_expect(!!((int32_t)v9 >= v10), 0)) {
             v12 = (void *)v2->f0x198_64;
             for (;;) {
                 v11 = sub_144e33d10(v12, (uint32_t)v10, (uint32_t)v11);
@@ -44,7 +44,7 @@ int32_t class_146208640::vf188(struct s_140145b90_0 *a2)
             }
         }
         v13 = ((char *)(v8)) + (uint64_t)(uint32_t)v11 * 48;
-        if (*(uint16_u *)(((char *)(v13)) + 6) != 0xffff || (*(uint8_t *)v13 & 1) != 0) {
+        if (__builtin_expect(!!(*(uint16_u *)(((char *)(v13)) + 6) != 0xffff || (*(uint8_t *)v13 & 1) != 0), 0)) {
             v14 = ((char *)(v7)) + ((uint64_t)(v9 >> 5) << 2);
             *(uint32_u *)v14 = *(uint32_u *)v14 | ((uint32_t)1 << ((uint8_t)v9 & 0x1f));
             v1 = (v1 & 0xffffffffffffff00) | 1;

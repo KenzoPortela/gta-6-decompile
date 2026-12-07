@@ -14,7 +14,7 @@ void sub_141b10810(struct s_141b10810_0 *a1, struct s_14006cfb0_0 *a2, uint32_t 
     uint128_t v8, v12;
 
     v1 = (struct s_141b10810_32 *)a1->f0x18_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0xa8_32;

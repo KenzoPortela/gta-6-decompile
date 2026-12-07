@@ -62,7 +62,7 @@ uint64_t sub_144236df0(struct s_144236df0_0 *a1)
 
     v1 = a1->f0xfa_8;
     if (v1 <= 6) {
-        if (((uint32_t)98 >> ((uint32_t)v1 & 0x1f)) & 1) {
+        if (__builtin_expect(!!(((uint32_t)98 >> ((uint32_t)v1 & 0x1f)) & 1), 1)) {
             return 0;
         }
     }
@@ -80,8 +80,8 @@ void class_1465be0a0::deleting_dtor()
     this->vt = ((struct class_1465be0a0_vtbl *)((void *)&g_1465be0a0));
     sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
-    v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

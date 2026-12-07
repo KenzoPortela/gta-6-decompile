@@ -16,7 +16,7 @@ struct s_140218f50_16 *class_1465e3a50::vf12(void *a2)
     int32_t v12, v15;
 
     v1 = ((struct s_140218f50_16 *)(*(ptr_u *)(sub_144f62370(((struct class_146696f80 *)(*(uint64_u *)(*(uint64_u *)a2 + 40)))) + 144)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return v1;
     }
     v1->f0x690_32 = 0;
@@ -57,8 +57,8 @@ struct s_140218f50_16 *class_1465e3a50::vf12(void *a2)
         v13 = *(v256_u *)(((char *)((void *)this)) + 384);
         v14 = ((char *)(v2)) + ((int64_t)v12 << 6);
         *(v256_u *)(((char *)(v14)) + 32) = *(v256_u *)(((char *)((void *)this)) + 416);
-        *(v256_u *)v14 = v13;
         v5 = this->f0x628_32;
+        *(v256_u *)v14 = v13;
     }
     if ((v5 & 0x10) != 0) {
         v15 = v1->f0x690_32;

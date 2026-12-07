@@ -31,13 +31,13 @@ void sub_140d86150(void)
     ((void (*)(FD_ANYARGS))sub_144f22960)(&local_58, 6,   &v5);
     v6 = local_58;
     v7 = *(uint32_u *)&g_14abbef40;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_1455db994)(  &v5);
     }
     v8 = v2 + (uint64_t)g_14876fb30;
     v9 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776;
     v10 = *(ptr_u *)v9;
-    if (v10 != NULL) {
+    if (__builtin_expect(!!(v10 != NULL), 0)) {
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             ((void (*)(FD_ANYARGS))sub_1455db994)(  &v5);
             v10 = *(ptr_u *)v9;

@@ -50,11 +50,11 @@ void sub_14076b190(struct s_14076b190_0 *a1, struct s_14076b190_1 *a2)
         v4->f0xc_32 = 0;
         v10 = v8->f0xc_32;
         if (v10 == 0) goto continue_b17;
-        v11 = (void *)v8->f0x10_64;
         v12 = (uint64_t)v10 << 2;
+        v11 = (void *)v8->f0x10_64;
         if (v4->f0x8_32 < v10) {
             v13 = v4->f0x10_64;
-            if (v13 != 0) {
+            if (__builtin_expect(!!(v13 != 0), 0)) {
                 sub_144d9c130(v13);
             }
             v4->f0x10_64 = 0;
@@ -69,8 +69,8 @@ void sub_14076b190(struct s_14076b190_0 *a1, struct s_14076b190_1 *a2)
         memcpy(v4->f0x10_64, v11, v12);
         v4->f0xc_32 = v10;
     continue_b17:
-        v8 = (void *)v8 + 24;
         v4 = (void *)v4 + 24;
+        v8 = (void *)v8 + 24;
         v9 = v9 - 24;
     } while (v9 != 0);
     return;

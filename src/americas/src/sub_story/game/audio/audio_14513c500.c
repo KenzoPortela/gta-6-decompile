@@ -8,8 +8,8 @@
 int32_t sub_14513c500(struct s_14513c500_0 *a1, struct s_14513c500_1 *a2, int32_t a3, int32_t a4, uint32_t a5, uint32_t a6, uint64_t a7, uint64_t a8)
 {
     void *v1, *v2;
-    int32_t v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
-    uint32_t v13, v14, v16;
+    uint32_t v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
+    int32_t v13, v14, v16;
     uint64_t v15, v17, v18;
 
     v1 = (void *)a7;
@@ -41,12 +41,12 @@ int32_t sub_14513c500(struct s_14513c500_0 *a1, struct s_14513c500_1 *a2, int32_
         v17 = v10;
         v18 = v14;
         for (;;) {
-            if (*(uint32_u *)((void *)a2 + (v17 << 3)) == v16) {
+            if (__builtin_expect(!!(*(uint32_u *)((void *)a2 + (v17 << 3)) == v16), 1)) {
                 *(uint32_u *)v1 = v15;
                 *(uint32_u *)v2 = v17;
                 return (v18 & 0xffffffffffffff00) | 1;
             }
-            if ((uint32_t)v18 != 1) {
+            if (__builtin_expect(!!((uint32_t)v18 != 1), 0)) {
                 v17 = v17 + 1;
                 v18 = (uint32_t)v18 - 1;
             } else {

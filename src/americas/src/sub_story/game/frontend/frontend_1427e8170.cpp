@@ -33,7 +33,7 @@ uint64_t class_1462ed470::vf8()
         }
         sub_1422fd790(v3, (uint32_t)v2, local_c, this->f0x31_8);
     } else {
-        if (((v4 == 0) & v5) != 0) {
+        if (__builtin_expect(!!(((v4 == 0) & v5) != 0), 1)) {
             return v2;
         }
         sub_142301080(v3, (uint32_t)v2, local_c, this->f0x31_8);
@@ -57,7 +57,7 @@ int32_t class_1462ed470::vf9()
     v2 = this->f0x34_32;
     if (v2 != 0) {
         v3 = sub_1427e8260(this->f0x24_32, this->f0x28_32);
-        if ((int32_t)(*(uint32_u *)&g_14ab73138 - v2) >= (int32_t)v3) {
+        if (__builtin_expect(!!((int32_t)(*(uint32_u *)&g_14ab73138 - v2) >= (int32_t)v3), 1)) {
             this->f0x34_32 = 0;
         } else {
             v1 = 0;

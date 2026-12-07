@@ -17,13 +17,13 @@
 
 uint64_t class_146514d80::vf22(struct class_14646f650 *a2, uint32_t a3)
 {
-    uint64_t v1, v9, v10, v16, v17;
+    int64_t v1, v9, v10, v16, v17;
     uint32_t v2, v5, v6, v11, v18, v19, v20;
     struct s_141467470_32 *v3;
     struct s_141467470_33 *v4;
     void *v7, *v8, *v14, *v15;
     struct s_141467470_34 *v12;
-    int32_t v13;
+    uint32_t v13;
     uint128_t v21;
     uint8_t local_68[40];
 

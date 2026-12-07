@@ -16,7 +16,7 @@ void sub_141af15b0(struct s_141af15b0_0 *a1, struct s_141af15b0_1 *a2)
     uint64_t v4, v11, v12, v18, v19, v22, v25, v26, v30, v32;
     struct s_141af15b0_33 *v6, *v14;
     void *v10, *v17, *v24;
-    int32_t v15;
+    uint32_t v15;
     uint8_t local_148[16];
     uint8_t local_138[256];
 
@@ -93,7 +93,7 @@ void sub_141af15b0(struct s_141af15b0_0 *a1, struct s_141af15b0_1 *a2)
                         }
                     }
                 }
-                if (v14 == NULL) {
+                if (__builtin_expect(!!(v14 == NULL), 1)) {
                     v6 = NULL;
                 } else {
                     v6 = v14->f0x19_8 != 0 ? v14 : NULL;
@@ -102,7 +102,7 @@ void sub_141af15b0(struct s_141af15b0_0 *a1, struct s_141af15b0_1 *a2)
         }
     L_b27:
         v23 = *(uint32_u *)&local_148[4];
-        if (v23 != 0) {
+        if (__builtin_expect(!!(v23 != 0), 0)) {
             v24 = *(ptr_u *)&local_148[8];
             v25 = (uint64_t)v23 << 2;
             v26 = 0;

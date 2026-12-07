@@ -40,7 +40,7 @@ int32_t sub_142a1a270(void *a1, uint32_t a2)
     v6 = (void *)v1->f0x0_64;
     v7 = v6 + ((uint64_t)((uint32_t)(v3 - 1) & a2) << 2);
     v8 = *(uint32_u *)v7;
-    if (v8 == a2) {
+    if (__builtin_expect(!!(v8 == a2), 1)) {
         return v3;
     }
     v9 = v8;
@@ -50,7 +50,7 @@ int32_t sub_142a1a270(void *a1, uint32_t a2)
             v11 = v7 + 4;
             v7 = v11 == v10 ? v6 : v11;
             v12 = *(uint32_u *)v7;
-            if (v12 == a2) {
+            if (__builtin_expect(!!(v12 == a2), 0)) {
                 return v3;
             }
             v9 = v12;

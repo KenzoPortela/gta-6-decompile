@@ -15,14 +15,14 @@ void sub_1455af6f0(void)
     v2 = *(uint64_u *)v1 + 1976;
     v3 = *(uint32_u *)v2;
     v4 = *(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-    if (v3 < 0) {
+    if (__builtin_expect(!!(v3 < 0), 0)) {
         if (v4 == 0) {
             sub_1455db994();
         }
         v5 = (void *)*(uint64_t __seg_gs *)0x58;
         v6 = 2;
     } else {
-        if (v4 == 0) {
+        if (__builtin_expect(!!(v4 == 0), 0)) {
             sub_1455db994();
         }
         v5 = (void *)*(uint64_t __seg_gs *)0x58;

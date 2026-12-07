@@ -31,7 +31,7 @@ uint64_t sub_141fbfe80(uint32_t a1, struct s_145213ab0_0 *a2)
     }
     if (v1 != 0) {
         v4 = sub_145213ab0(a2);
-        if (v1 == v4) {
+        if (__builtin_expect(!!(v1 == v4), 0)) {
             return (v4 & 0xffffffffffffff00) | 1;
         }
     }

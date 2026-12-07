@@ -11,16 +11,16 @@ void sub_14203d180(struct s_14203d180_0 *a1, uint64_t a2, struct class_146483530
     void *v3, *v6, *v8;
 
     v1 = a1->f0xc_32;
-    if (v1 != a1->f0x8_32) {
+    if (__builtin_expect(!!(v1 != a1->f0x8_32), 0)) {
         v2 = v1;
         v3 = (void *)a1->f0x10_64;
     } else {
         v4 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         v3 = (void *)sub_144d9c140(8, (uint64_t)v4 << 4);
         v5 = a1->f0xc_32;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             v6 = (void *)a1->f0x10_64;
-            if (v5 != 1) {
+            if (__builtin_expect(!!(v5 != 1), 0)) {
                 if (v5 != 2) {
                     memcpy(v3, v6, (uint64_t)v5 << 4);
                 } else {

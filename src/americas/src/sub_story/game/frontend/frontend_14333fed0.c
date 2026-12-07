@@ -84,7 +84,7 @@ int32_t sub_143340020(struct s_143340020_0 *a1)
     uint64_t v2;
 
     v1 = a1->f0x114_32;
-    if (v1 != -1) {
+    if (__builtin_expect(!!(v1 != -1), 0)) {
         v2 = sub_1456d02e0(v1);
         a1->f0x114_32 = 0xffffffff;
     } else {

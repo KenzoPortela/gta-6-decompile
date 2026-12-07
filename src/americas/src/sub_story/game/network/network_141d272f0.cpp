@@ -43,7 +43,7 @@ int8_t class_14667c1b0::vf16(struct class_14667b360 *a2, struct s_140005a50_0 *a
     v20 = v_shuffle32x4(v19, v19, 0, 0, 0, 0);
     v21 = self->f0x2c_32;
     v22 = v_fmin_x86_32x4(v_shuffle32x4(v21, v21, 0, 0, 0, 0), v_fmul32x4(v_fmin_x86_32x4(v20, v18), u128(0x3e8000003e800000, 0x3e8000003e800000)));
-    if (v_fcmp_ole32x4(0, v22) == 0) {
+    if (__builtin_expect(!!(v_fcmp_ole32x4(0, v22) == 0), 0)) {
         self->f0x2c_32 = 0x3d23d70a;
         v23 = *(uint128_t *)&self->f0x20_64;
     } else {

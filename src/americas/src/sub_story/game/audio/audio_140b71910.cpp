@@ -43,7 +43,7 @@ uint64_t sub_140b71940(struct s_140b71940_0 *a1)
     v2 = sub_144ef4040(v1);
     v3 = v1->f0x9c_32;
     v4 = (struct s_140b71940_33 *)sub_1450f21c0(v3);
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         if ((uint8_t)sub_144ead4e0(v4->f0x8_64, ((void *)(v4->f0x28_64))) != 0) {
             if ((uint8_t)v2 == 0) {
                 sub_142d8ffd0(((struct s_1400643a0_34 *)(sub_1450f21c0(v3))), 1, 0, 0, 0, 0, 0xee717723, 0, 0x3f400000, 0);
@@ -63,7 +63,7 @@ uint64_t sub_140b71940(struct s_140b71940_0 *a1)
     }
 L_b5:
     v6 = (struct s_140b71940_34 *)sub_144ecd460(a1->f0x8_64);
-    if (v6 != NULL) {
+    if (__builtin_expect(!!(v6 != NULL), 0)) {
         v7 = (struct s_140b71940_35 *)sub_1450da530(v6->f0x9c_32);
         if (v7 != NULL) {
             v7->f0xa8_8 = 1;

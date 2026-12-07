@@ -16,7 +16,7 @@ uint64_t sub_1453fbe20(struct s_1453fbe20_0 *a1)
     struct s_1453fbe20_33 *v4;
     uint32_t v5, v11, v17, v18;
     void *v6, *v7, *v19, *v22;
-    uint16_t v9, v14, v21, v23;
+    int16_t v9, v14, v21, v23;
     uint8_t v10, v12, v16;
     bool v15;
     uint16_t local_52;
@@ -24,7 +24,7 @@ uint64_t sub_1453fbe20(struct s_1453fbe20_0 *a1)
 
     a1->f0x130_16 = 0;
     v1 = a1->f0x90_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 132);
     }
     a1->f0x90_64 = 0;
@@ -65,16 +65,16 @@ uint64_t sub_1453fbe20(struct s_1453fbe20_0 *a1)
                 v10 = v8;
                 v11 = v18;
             }
-            v6 = v6 + 8;
             v9 = (uint8_t)v13 == 0 ? 0xffff : (uint32_t)v14;
+            v6 = v6 + 8;
         } while (v6 != v7);
     }
     v20 = 0;
     v21 = 0;
     for (;;) {
         v22 = (void *)v4 + (v20 << 1);
-        v23 = *(uint16_u *)v22;
         *(uint16_u *)v22 = v21;
+        v23 = *(uint16_u *)v22;
         v2 = (struct s_1453fbe20_32 *)(v20 + 1);
         if (v20 != 65) {
             v20 = (uint64_t)v2;

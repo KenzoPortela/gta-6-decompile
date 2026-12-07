@@ -13,7 +13,7 @@ void sub_14180e2b0(struct s_14180e2b0_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
 
     v1 = a6;
     v2 = a5;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         a2 = (uint32_t)a2;
         a3 = (uint32_t)a3;

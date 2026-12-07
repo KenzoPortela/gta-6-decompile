@@ -31,12 +31,12 @@ uint64_t class_1461bcc30::dtor()
     self->f0x20_64 = (uint64_t)&g_1461aa940;
     self->f0x28_64 = (uint64_t)&g_1461aa950;
     v1 = (struct s_14234e840_32 *)self->f0x180_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = ((char *)((void *)self)) + 352;
         local_20 = (uint64_t)v2;
         v3 = (struct s_14234e840_32 *)atomic_cas64((uint64_t)&self->f0x180_64, (uint64_t)v1, 0);
         v4 = v1 == v3;
-        if ((uint64_t)v1 == (v4 ? (uint64_t)v1 : (uint64_t)v3)) {
+        if (__builtin_expect(!!((uint64_t)v1 == (v4 ? (uint64_t)v1 : (uint64_t)v3)), 0)) {
             v5 = (struct s_1456c99f0_0 *)v1->f0x18_64;
             if (v5 != NULL) {
                 ((void (*)(FD_ANYARGS))sub_1456c99f0)(v5, &local_20, 64);
@@ -45,8 +45,8 @@ uint64_t class_1461bcc30::dtor()
             if (v6 != v2) {
                 v7 = (struct s_14234e840_34 *)v1->f0x8_64;
                 if (v7 == v2) {
-                    v1->f0x8_64 = v7->f0x18_64;
                     self->f0x178_64 = 0;
+                    v1->f0x8_64 = v7->f0x18_64;
                     v8 = (struct s_14234e840_34 *)v1->f0x8_64;
                     if (v8 != NULL) {
                         v8->f0x10_64 = 0;
@@ -58,8 +58,8 @@ uint64_t class_1461bcc30::dtor()
                     *(uint128_u *)&self->f0x170_64 = 0;
                 }
             } else {
-                v1->f0x0_64 = v6->f0x10_64;
                 self->f0x170_64 = 0;
+                v1->f0x0_64 = v6->f0x10_64;
                 v10 = (struct s_14234e840_33 *)v1->f0x0_64;
                 if (v10 != NULL) {
                     v10->f0x18_64 = 0;

@@ -29,7 +29,7 @@ struct class_14667da50 *class_14667da50::deleting_dtor(uint32_t a2)
     }
     this->f0x20_32 = 0;
     this->f0x28_64 = 0;
-    if (this->f0x12_16 != 0) {
+    if (__builtin_expect(!!(this->f0x12_16 != 0), 0)) {
         v4 = this->f0x8_64;
         if (v4 != 0) {
             sub_144d9c130(v4);

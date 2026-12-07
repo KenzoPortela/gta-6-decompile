@@ -52,7 +52,7 @@ void sub_144d88970(struct s_144d88970_0 *a1, struct s_144d88970_1 *a2, struct s_
     if (v2 >= 8192) {
         v3 = v2 + -16777226;
         if (v3 > 28) {
-            if (v2 == 8192) {
+            if (__builtin_expect(!!(v2 == 8192), 0)) {
                 v4 = 880;
             } else {
                 if (v2 != 16384) {
@@ -565,7 +565,7 @@ void sub_144d89620(struct s_144d89620_0 *a1, struct s_14538ddc0_2 *a2)
 
     v1 = (uint64_t)local_b8 & 0xffffffffffffffe0;
     v2 = (struct s_144d89620_32 *)a1->f0x50_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         *(uint128_u *)((void *)a1 + 112) = 0;
         return;
     }

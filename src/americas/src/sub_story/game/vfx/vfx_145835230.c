@@ -18,8 +18,8 @@ struct s_145835230_0 *sub_145835230(struct s_145835230_0 *a1)
     *(uint128_t *)((void *)a1 + 176) = 0;
     a1->f0xc0_32 = 0;
     *(uint128_t *)((void *)a1 + 208) = 0;
-    a1->f0xe0_64 = 0x1ffff;
     a1->f0x100_32 = 0;
+    a1->f0xe0_64 = 0x1ffff;
     *(uint128_t *)((void *)a1 + 240) = 0;
     *(uint128_t *)((void *)a1 + 272) = 0;
     a1->f0x120_64 = 0x1ffff;

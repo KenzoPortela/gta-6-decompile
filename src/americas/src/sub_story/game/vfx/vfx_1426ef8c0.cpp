@@ -29,7 +29,7 @@ struct class_14621ba60 *class_14621ba60::deleting_dtor(uint32_t a2)
 {
     struct s_1450cb0e0_0 *v1;
     struct s_1426ef910_32 *v2;
-    uint32_t v3, v7;
+    int32_t v3, v7;
     uint64_t v4, v6, v8;
     uint8_t v5;
     bool v9;

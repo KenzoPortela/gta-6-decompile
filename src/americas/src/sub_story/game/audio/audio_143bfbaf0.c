@@ -14,7 +14,7 @@ int8_t sub_143bfbaf0(void)
 
     v1 = *(ptr_u *)&g_14aad4598;
     v2 = v1->f0xc_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         v3 = 0;
     } else {
         v4 = (void *)v1->f0x28_64;

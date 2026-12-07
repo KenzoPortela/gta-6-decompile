@@ -31,7 +31,7 @@ int32_t sub_141a9a8f0(struct s_141a9a8f0_0 *a1, struct s_1451d2260_0 *a2)
         v2 = v2 + 4;
     }
     v3 = sub_140311770(v1);
-    if ((uint32_t)v3 != 2) {
+    if (__builtin_expect(!!((uint32_t)v3 != 2), 0)) {
         if ((uint32_t)v3 != 1) {
             return v3;
         }

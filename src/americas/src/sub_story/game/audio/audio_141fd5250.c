@@ -14,7 +14,7 @@ int8_t sub_141fd5250(uint32_t a1)
     struct s_141fd5250_33 *v2;
 
     v1 = (struct s_141fd5250_32 *)sub_145238e40(a1);
-    if (v1 == NULL || v1->f0x14_32 != 8) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x14_32 != 8), 1)) {
         return 1;
     }
     if ((uint8_t)sub_144eacc20(a1) != 0) {

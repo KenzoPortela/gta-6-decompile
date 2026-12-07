@@ -89,7 +89,7 @@ int8_t sub_1438660f0(struct s_143865fb0_0 *a1, uint32_t a2)
     uint8_t v1;
     struct s_1438660f0_32 *v2;
 
-    if ((uint8_t)sub_144f9f790(a2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144f9f790(a2) == 0), 1)) {
         if (a1 != NULL) {
             return sub_143865fb0(a1);
         }

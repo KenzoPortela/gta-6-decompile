@@ -18,7 +18,7 @@ void sub_1453b2290(struct s_1453b2290_0 *a1, void *a2)
     v1 = 0;
     for (;;) {
         v2 = *(uint64_u *)(a1->f0x0_64 + 88);
-        if (v2 != (uint64_t)sub_1454c3b30) {
+        if (__builtin_expect(!!(v2 != (uint64_t)sub_1454c3b30), 0)) {
             if (v2 == (uint64_t)sub_1456b1080) {
                 v3 = 1;
             } else {
@@ -41,7 +41,7 @@ void sub_1453b2290(struct s_1453b2290_0 *a1, void *a2)
         v8 = (uint32_t)v7 | *(uint32_u *)a2;
         *(uint32_u *)a2 = v8;
         v9 = *(uint64_u *)(v5 + 64);
-        if (v9 != (uint64_t)class_1466236a0__vf8) {
+        if (__builtin_expect(!!(v9 != (uint64_t)class_1466236a0__vf8), 0)) {
             v10 = ((fn_t)v9)(v4, 1);
             v11 = *(uint32_u *)a2;
             v5 = *(ptr_u *)v4;

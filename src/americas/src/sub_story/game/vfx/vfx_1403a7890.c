@@ -21,7 +21,7 @@ void sub_1403a7890(struct s_1403a7890_0 *a1, void *a2, void *a3)
     v1 = a3 - 64;
     v2 = (int64_t)((uint64_t)v1 - (uint64_t)a2) >> 6;
     v3 = a2 + ((int64_t)((uint64_t)a3 - (uint64_t)a2) >> 7 << 6);
-    if (v2 > 40) {
+    if (__builtin_expect(!!(v2 > 40), 0)) {
         v4 = (uint64_t)(v2 + 1) >> 3;
         v5 = v4 << 6;
         v6 = v4 << 7;
@@ -183,7 +183,7 @@ void sub_1403a7890(struct s_1403a7890_0 *a1, void *a2, void *a3)
         }
     } else {
         v79 = *(uint32_u *)v3;
-        if (v79 < *(uint32_u *)a2) {
+        if (__builtin_expect(!!(v79 < *(uint32_u *)a2), 0)) {
             v80 = *(v256_u *)v3;
             v81 = v3 + 32;
             v82 = *(v256_u *)v81;
@@ -209,7 +209,7 @@ void sub_1403a7890(struct s_1403a7890_0 *a1, void *a2, void *a3)
             *(v256_u *)v1 = v89;
             *(v256_u *)v3 = v86;
             *(v256_u *)v90 = v88;
-            if (*(uint32_u *)v3 < *(uint32_u *)a2) {
+            if (__builtin_expect(!!(*(uint32_u *)v3 < *(uint32_u *)a2), 0)) {
                 v91 = *(v256_u *)v3;
                 v92 = *(v256_u *)v90;
                 v93 = *(v256_u *)a2;
@@ -237,7 +237,7 @@ void sub_1403a7890(struct s_1403a7890_0 *a1, void *a2, void *a3)
     v97 = v96;
     v98 = v69;
     for (;;) {
-        if ((uint64_t)v96 < (uint64_t)a3) {
+        if (__builtin_expect(!!((uint64_t)v96 < (uint64_t)a3), 0)) {
             v99 = *(uint32_u *)v69;
             v100 = *(uint32_u *)v96;
             if (v99 >= v100) {
@@ -264,7 +264,7 @@ void sub_1403a7890(struct s_1403a7890_0 *a1, void *a2, void *a3)
                 v106 = *(uint32_u *)v69;
                 v107 = v98 - 64;
                 v108 = *(uint32_u *)v107;
-                if (v108 >= v106) {
+                if (__builtin_expect(!!(v108 >= v106), 0)) {
                     if (v108 > v106) break;
                     v109 = v69 - 64;
                     if (v98 == v69) {
@@ -293,12 +293,12 @@ void sub_1403a7890(struct s_1403a7890_0 *a1, void *a2, void *a3)
         v115 = v69;
     L_b21:
         v116 = v96 != a3;
-        if (!v116 && v107 == a2) {
+        if (__builtin_expect(!!(!v116 && v107 == a2), 1)) {
             a1->f0x0_64 = (uint64_t)v115;
             a1->f0x8_64 = (uint64_t)v97;
             return;
         }
-        if (v107 == a2) {
+        if (__builtin_expect(!!(v107 == a2), 0)) {
             if (v97 != v96) {
                 v117 = *(v256_u *)v115;
                 v118 = v115 + 32;

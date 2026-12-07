@@ -11,7 +11,7 @@ int32_t sub_141b8a0a0(void *a1)
 
     v1 = sub_145311e80(a1 + 16);
     v2 = (v1 & 0xffffffffffffff00) | 1;
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v3 = *(uint16_u *)a1;
         if (((uint8_t)v3 & 1) == 0) {
             v2 = ((uint32_t)v3 & 8) >> 3;

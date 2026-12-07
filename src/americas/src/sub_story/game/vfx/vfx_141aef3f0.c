@@ -43,7 +43,7 @@ void sub_141aef3f0(uint64_t a1, uint8_t a2)
 
 void sub_141aef470(void)
 {
-    int8_t v1;
+    uint8_t v1;
     uint64_t v2, v3, v5, v6;
     struct s_141aef470_34 *v4;
     uint32_t v7;
@@ -51,7 +51,7 @@ void sub_141aef470(void)
     uint32_t local_2c;
     uint8_t local_28[16];
 
-    if (*(uint64_u *)&g_14ab43f90 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_14ab43f90 == 0), 1)) {
         return;
     }
     v1 = *(uint8_t *)&g_14ab75f2d;
@@ -59,7 +59,7 @@ void sub_141aef470(void)
         return;
     }
     v2 = (int64_t)v1 * 4272;
-    if (*(uint64_u *)&g_14ab75db0 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_14ab75db0 == 0), 1)) {
         v3 = v2 + (uint64_t)g_14ab74ce0;
         if ((uint32_t)sub_144e66270(*(uint32_u *)(*(uint64_u *)v3 + 32)) != 0) {
             v4 = *(ptr_u *)v3;

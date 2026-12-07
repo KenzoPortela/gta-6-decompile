@@ -9,7 +9,7 @@ void sub_1410ff370(uint32_t a1)
     void *v1;
 
     v1 = (void *)sub_140890620(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1410ff3c0(v1, 0xe4b1cf68, 4, 0);
         sub_1410ff3c0(v1, 0xc9843c43, 4, 0); return;
     }

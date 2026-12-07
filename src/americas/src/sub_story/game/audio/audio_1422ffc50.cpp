@@ -71,7 +71,7 @@ uint64_t class_1461a9300::vf8(void *a2)
         return 0;
     }
     v2 = this->f0x8_32;
-    if (v2 - 1 > 1) {
+    if (__builtin_expect(!!(v2 - 1 > 1), 0)) {
         if (v2 == 3) {
             sub_1422ffd50(&local_1c);
             v3 = ((uint64_t)(sub_140c80c30(((struct s_140669d40_32 *)(v1->f0x78_64)), local_1c)));
@@ -81,7 +81,7 @@ uint64_t class_1461a9300::vf8(void *a2)
         sub_14059c340(&local_20);
         v4 = ((uint64_t)(sub_140c80c30(((struct s_140669d40_32 *)(v1->f0x78_64)), local_20)));
         if (v4 != 0) {
-            if (this->f0x8_32 != 1) {
+            if (__builtin_expect(!!(this->f0x8_32 != 1), 0)) {
                 return v4 + 68;
             }
             return v4 + 64;

@@ -7,7 +7,7 @@
 
 void sub_1424f8000(struct s_1424f8000_0 *a1, struct s_1424f8000_1 *a2, struct s_1424f8000_2 *a3, uint8_t a4, uint64_t a5, uint8_t a6, uint8_t a7, uint32_t a8, uint32_t a9, uint32_t a10, uint32_t a11)
 {
-    uint32_t v1, v2, v6, v7, v9, v11, v12, v13, v14, v15, v18, v19, v22, v23, v24, v25, v26;
+    int32_t v1, v2, v6, v7, v9, v11, v12, v13, v14, v15, v18, v19, v22, v23, v24, v25, v26;
     uint8_t v3, v4, v48;
     struct s_1424f8000_35 *v5;
     struct s_1424f8000_32 *v8;
@@ -32,8 +32,8 @@ void sub_1424f8000(struct s_1424f8000_0 *a1, struct s_1424f8000_1 *a2, struct s_
         v12 = *(uint32_u *)(*(uint64_u *)&g_146c40d28 + 104);
         v13 = ((v12 >> 16) ^ v12) * 0x85ebca6b;
         v14 = ((v13 >> 13) ^ v13) * 0xc2b2ae35;
-        v15 = (v14 >> 16) ^ v14;
         v16 = (void *)v8->f0x38_64;
+        v15 = (v14 >> 16) ^ v14;
         v17 = (uint8_t)v15 & 0x7f;
         v18 = v15 >> 7;
         for (;;) {

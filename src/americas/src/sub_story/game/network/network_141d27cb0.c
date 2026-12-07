@@ -29,7 +29,7 @@ void sub_141d27cb0(uint32_t a1)
             *(uint128_u *)v11 = 0;
             v12 = v9 + 8;
             v13 = *(uint64_u *)v12;
-            if ((((uint32_t)v13 != 0) | ((uint32_t)(v13 >> 32) == 0)) != 1) {
+            if (__builtin_expect(!!((((uint32_t)v13 != 0) | ((uint32_t)(v13 >> 32) == 0)) != 1), 0)) {
                 *(uint64_u *)v10 = 0;
                 *(uint32_u *)v11 = 0;
                 v14 = (void *)sub_144d9c140(8, (uint64_t)(uint32_t)(v13 >> 32) << 3);
@@ -41,8 +41,8 @@ void sub_141d27cb0(uint32_t a1)
                 memcpy(v14, *(uint64_u *)(v9 + 16), (uint64_t)*(uint32_u *)(v9 + 12) << 3);
                 v15 = *(uint64_u *)v10;
                 v10 = v8 + 16;
-                *(uint64_u *)v11 = *(uint64_u *)v12;
                 *(uint64_u *)v12 = 0;
+                *(uint64_u *)v11 = *(uint64_u *)v12;
                 if (v15 != 0) {
                     sub_144d9c130(v15);
                 }

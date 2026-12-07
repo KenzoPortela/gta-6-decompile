@@ -14,7 +14,7 @@ int8_t sub_143e83ed0(struct s_143e83ed0_0 *a1)
     uint128_t local_28;
     uint128_t local_18;
 
-    if ((int32_t)a1->f0x10_32 < 0) {
+    if (__builtin_expect(!!((int32_t)a1->f0x10_32 < 0), 0)) {
         *(uint64_u *)a1->f0x0_64 = 0x76517b4f83cd27c4;
     }
     v1 = (struct s_143e83ed0_32 *)a1->f0x0_64;

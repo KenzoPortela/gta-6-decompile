@@ -14,7 +14,7 @@ uint64_t class_1461fa1c0::vf2()
     uint128_t v10, v14;
 
     v1 = (struct s_1424fb270_32 *)this->f0x18_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = v1->f0x30_32;

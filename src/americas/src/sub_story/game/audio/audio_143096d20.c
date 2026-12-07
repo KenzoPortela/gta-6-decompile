@@ -73,7 +73,7 @@ L_b5:
     v15 = f32_max_x86(as_f32((uint32_t)v14), 0.0f);
     v16 = a1->f0x528_f32;
     v17 = f32_to_i64_trunc(f32_round_floor(v15 * 14.999999f));
-    if (v17 == 0) {
+    if (__builtin_expect(!!(v17 == 0), 0)) {
         v18 = 0.0f;
         v19 = v16;
     } else {

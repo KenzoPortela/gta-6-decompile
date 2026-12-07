@@ -8,7 +8,7 @@
 
 void sub_141f8ae80(struct s_141f8ae80_0 *a1, struct s_141f8ae80_1 *a2)
 {
-    uint16_t v1, v14, v18;
+    int16_t v1, v14, v18;
     bool v2;
     uint64_t v3, v6, v7, v8, v12, v15, v19;
     void *v4, *v5, *v10, *v13, *v16, *v20;
@@ -101,10 +101,10 @@ void sub_141f8b060(struct s_141f8b060_0 *a1, uint32_t a2, uint32_t a3)
 
     v1 = (void *)a1->f0x0_64;
     v2 = (void *)sub_144d9c140(8, (uint64_t)a2 << 3);
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         memcpy(v2, v1, (uint64_t)a3 << 3);
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xa_16 = a2;

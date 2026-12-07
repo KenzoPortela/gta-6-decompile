@@ -10,7 +10,7 @@ int8_t sub_144379f30(struct s_144379f30_0 *a1)
     void *v3, *v4;
 
     v1 = (struct s_144379f30_32 *)a1->f0x20_64;
-    if (v1 == NULL || a1->f0x5780_64 == 0) {
+    if (__builtin_expect(!!(v1 == NULL || a1->f0x5780_64 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = (void *)v1->f0x3b30_64;

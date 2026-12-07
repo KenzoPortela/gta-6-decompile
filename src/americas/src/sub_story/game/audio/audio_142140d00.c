@@ -19,7 +19,7 @@ void *sub_142140d00(void)
 
     v1 = (struct s_142140d00_32 *)sub_144ea4d00();
     v2 = (struct s_140ea3660_0 *)v1->f0xc8_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 1)) {
         return (void *)v2;
     }
     v2 = (struct s_140ea3660_0 *)v1->f0xd8_64;

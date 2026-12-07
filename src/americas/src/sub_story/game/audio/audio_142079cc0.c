@@ -18,7 +18,7 @@ int32_t sub_142079cc0(struct s_142079cc0_0 *a1)
 
     v1 = (void *)a1->f0x10_64;
     v2 = (rsi & 0xffffffffffffff00) | 1;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return v2;
     }
     v3 = *(uint32_u *)(v1 + 72);

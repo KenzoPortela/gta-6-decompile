@@ -27,7 +27,7 @@ void sub_14321cd00(struct s_14321cd00_0 *a1, uint32_t a2)
     v3 = 0;
     do {
         v4 = *(ptr_u *)(a1->f0xa0_64 + (v3 << 3));
-        if (v4->f0xc_32 == a2) {
+        if (__builtin_expect(!!(v4->f0xc_32 == a2), 0)) {
             sub_1456dab20(v4);
         }
         v3 = v3 + 1;

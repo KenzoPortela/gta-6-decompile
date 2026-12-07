@@ -62,13 +62,13 @@ void sub_1457ddd50(struct s_1457ddd50_0 *a1)
 
     v1 = *(uint16_u *)&g_14a9d61b0;
     v2 = a1->f0x8_16;
-    if (v1 == v2) {
+    if (__builtin_expect(!!(v1 == v2), 0)) {
         v3 = v1;
         v4 = *(uint64_u *)&g_14a9d61a8;
     } else {
         *(uint16_u *)&g_14a9d61b0 = v2;
         *(uint16_u *)&g_14a9d61b2 = v2;
-        if (v2 == 0) {
+        if (__builtin_expect(!!(v2 == 0), 0)) {
             *(uint64_u *)&g_14a9d61a8 = 0;
             return;
         }
@@ -96,7 +96,7 @@ uint64_t sub_1457dddf0(uint32_t a1)
     uint64_t v1, v2, v3, v4;
     void *v5;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 1)) {
         v1 = a1;
         v2 = (v1 << 6) + (v1 << 7);
         v3 = sub_144d9c140(16, v2);

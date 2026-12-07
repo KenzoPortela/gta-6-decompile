@@ -28,7 +28,7 @@ void sub_141fc0a80(struct s_141fc0a80_0 *a1, struct class_14631d4e0 *a2, struct 
         v1 = (uint32_t)((uint32_t)a4 == 0) + 12;
     }
     a1->f0x28_32 = v1;
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         v2 = a3->f0x24_8;
         v3 = a1->f0x1c_32;
         if (v3 < v2) {

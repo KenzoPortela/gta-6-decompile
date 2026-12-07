@@ -18,7 +18,7 @@ int8_t sub_145db17e0(struct s_145db17e0_0 *a1, struct s_145db17e0_1 *a2)
         return 0;
     }
     v2 = a2->f0x280_32;
-    if ((uint8_t)sub_1450903f0(v2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1450903f0(v2) == 0), 1)) {
         return 0;
     }
     if (((v1 ^ v2) | (uint32_t)strcmp(a1, a2)) != 0) {

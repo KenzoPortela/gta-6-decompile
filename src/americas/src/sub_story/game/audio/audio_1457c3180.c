@@ -17,9 +17,9 @@ void sub_1457c3190(void)
     struct s_1417c4350_0 *v1;
 
     v1 = *(ptr_u *)&g_14875b708;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (struct s_1417c4350_0 *)sub_144f97130(24);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_145edbba0(v1);
         }
         *(ptr_u *)&g_14875b708 = v1;

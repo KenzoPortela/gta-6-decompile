@@ -12,7 +12,7 @@ void sub_1414bf4e0(struct s_1414bf4e0_0 *a1, uint128_t a2)
 
     v1 = f32_unordered(as_f32((uint32_t)a2), 1.0f);
     v2 = a1->f0x153_8;
-    if (f32_lessgreater(as_f32((uint32_t)a2), 1.0f) || v1) {
+    if (__builtin_expect(!!(f32_lessgreater(as_f32((uint32_t)a2), 1.0f) || v1), 0)) {
         v3 = v2 | 4;
         v4 = f32_to_i32_trunc(as_f32((uint32_t)sub_140286fd0(a2)));
     } else {

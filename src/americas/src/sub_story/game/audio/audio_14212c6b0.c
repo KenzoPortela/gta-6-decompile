@@ -13,7 +13,7 @@ void sub_14212c6b0(struct s_144dc9cb0_0 *a1, struct s_14212c6b0_1 *a2, uint32_t 
 
     v1 = (struct s_14212c6b0_32 *)a2->f0x50_64;
     if (v1 != NULL) {
-        if ((uint8_t)sub_144dc9ca0(a1, a3, a5, &local_c) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144dc9ca0(a1, a3, a5, &local_c) != 0), 0)) {
             v1->f0xb0_32 = local_c;
         }
     }

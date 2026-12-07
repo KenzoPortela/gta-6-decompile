@@ -47,8 +47,8 @@ void sub_140c877b0(struct s_140c877b0_0 *a1, struct s_140c877b0_1 *a2)
     }
     memcpy(v9, v6, v11);
     a1->f0x8_32 = 0;
-    v12 = a2->f0x4_32;
     v13 = a1->f0x0_32;
+    v12 = a2->f0x4_32;
     a1->f0xc_32 = v12 - (v12 < v13 ? 0 : v13);
     a1->f0x4_32 = v12;
     return;

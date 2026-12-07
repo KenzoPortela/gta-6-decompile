@@ -11,7 +11,7 @@ uint64_t sub_142415660(struct s_14241cf10_0 *a1, int32_t a2, void *a3)
 
     if (a2 < -255669650) {
         if (a2 < -1296233711) {
-            if (a2 == -1587179327) {
+            if (__builtin_expect(!!(a2 == -1587179327), 0)) {
                 *(uint32_u *)a3 = 9;
                 return (uint64_t)a1 + 436;
             }
@@ -19,12 +19,12 @@ uint64_t sub_142415660(struct s_14241cf10_0 *a1, int32_t a2, void *a3)
                 *(uint32_u *)a3 = 4;
                 return (uint64_t)a1 + 425;
             }
-            if (a2 == -1424725414) {
+            if (__builtin_expect(!!(a2 == -1424725414), 0)) {
                 *(uint32_u *)a3 = 9;
                 return (uint64_t)a1 + 444;
             }
         } else if (a2 > -824011488) {
-            if (a2 == -824011487) {
+            if (__builtin_expect(!!(a2 == -824011487), 1)) {
                 *(uint32_u *)a3 = 12;
                 return (uint64_t)a1 + 428;
             }

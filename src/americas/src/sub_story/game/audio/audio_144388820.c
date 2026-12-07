@@ -18,7 +18,7 @@ void *sub_144388820(void *a1, struct s_144388820_1 *a2)
     v1 = (struct s_144388820_32 *)a2->f0x8_64;
     v2 = (struct s_144388820_33 *)v1->f0x0_64;
     v3 = v1->f0x8_32;
-    if (v3 == (uint32_t)sub_144e05fa0(v2->f0x8_64)) {
+    if (__builtin_expect(!!(v3 == (uint32_t)sub_144e05fa0(v2->f0x8_64)), 0)) {
         v4 = u128(0x3f80000000000000, 0x0);
         v5 = 0;
     } else {

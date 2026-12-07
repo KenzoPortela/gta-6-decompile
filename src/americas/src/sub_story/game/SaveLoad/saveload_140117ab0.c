@@ -15,15 +15,15 @@ int32_t sub_140117ab0(uint32_t a1, float a2, uint32_t a3, uint8_t a4)
 
     v1 = (r14 & 0xffffffffffffff00) | 3;
     v2 = sub_144fc4fe0(3);
-    if ((int32_t)v2 < *(uint16_u *)&g_1484a59fe) {
+    if (__builtin_expect(!!((int32_t)v2 < *(uint16_u *)&g_1484a59fe), 0)) {
         v3 = a2 > 0.75f;
-        if (!((a3 >> 21) & 1) && (v3 | a4) != 0) {
+        if (__builtin_expect(!!(!((a3 >> 21) & 1) && (v3 | a4) != 0), 0)) {
             return v1;
         }
     }
     v4 = sub_144fc4fe0(2);
     v5 = sub_144fc5000();
-    if ((uint8_t)v5 != 0) {
+    if (__builtin_expect(!!((uint8_t)v5 != 0), 0)) {
         if ((!(a2 > 0.5f) & (a4 ^ 1)) != 0) goto L_b5;
         v6 = !((a3 >> 21) & 1);
     } else {
@@ -39,7 +39,7 @@ int32_t sub_140117ab0(uint32_t a1, float a2, uint32_t a3, uint8_t a4)
 L_b5:
     v1 = (v1 & 0xffffffffffffff00) | 1;
     v8 = sub_144fc4fe0(1);
-    if ((int32_t)v8 < *(uint16_u *)&g_1484a59fa) {
+    if (__builtin_expect(!!((int32_t)v8 < *(uint16_u *)&g_1484a59fa), 0)) {
         return v1;
     }
     return sub_144fc4ff0();

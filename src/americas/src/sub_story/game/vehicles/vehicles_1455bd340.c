@@ -10,11 +10,11 @@ int8_t sub_1455bd340(struct s_1455bd340_0 *a1)
     uint64_t v3, v4;
 
     v1 = a1->f0x34_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return 0;
     }
     v2 = (void *)a1->f0x38_64;
-    if (*(uint32_u *)v2 == 0xd418625e) {
+    if (__builtin_expect(!!(*(uint32_u *)v2 == 0xd418625e), 0)) {
         return 1;
     }
     v3 = (uint64_t)v1 - 1;

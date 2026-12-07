@@ -17,7 +17,7 @@ uint64_t sub_140c89450(struct s_140c89450_0 *a1)
     struct s_144e589b0_0 *v1;
     uint64_t v2;
 
-    if (a1 != NULL && *(uint8_t *)&g_14712878a != 0) {
+    if (__builtin_expect(!!(a1 != NULL && *(uint8_t *)&g_14712878a != 0), 0)) {
         v1 = (struct s_144e589b0_0 *)sub_144dd7540(a1->f0x9c_32);
         if (v1 != NULL) {
             v2 = sub_144e589b0(v1);

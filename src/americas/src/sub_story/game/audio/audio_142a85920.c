@@ -21,16 +21,16 @@ uint64_t sub_142a85920(struct s_142a85920_0 *a1, struct s_142a85920_1 *a2)
 
     v1 = a2->f0x0_32;
     v2 = (struct s_142a85920_32 *)sub_1418e51b0(a1->f0x0_64, a1->f0x8_32, v1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return (uint64_t)v2;
     }
     sub_142a859e0(v2, a2);
     v2 = (struct s_142a85920_32 *)sub_142a85a70(v2->f0x4_32, v2->f0x8_64);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         return (uint64_t)v2;
     }
     v3 = a1->f0x8_32;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         return (uint64_t)v2;
     }
     v2 = (struct s_142a85920_32 *)a1->f0x0_64;
@@ -65,7 +65,7 @@ uint64_t sub_142a85920(struct s_142a85920_0 *a1, struct s_142a85920_1 *a2)
 
 void sub_142a859e0(struct s_142a859e0_0 *a1, struct s_142a859e0_1 *a2)
 {
-    uint32_t v1, v3, v4;
+    int32_t v1, v3, v4;
     void *v2, *v6, *v8, *v9;
     uint64_t v5, v7, v10;
 
@@ -90,8 +90,8 @@ void sub_142a859e0(struct s_142a859e0_0 *a1, struct s_142a859e0_1 *a2)
     }
     if ((int32_t)v4 >= 0) {
         v8 = v2 + ((uint64_t)v4 << 3);
-        v9 = v8 + 8;
         v10 = *(uint64_u *)v8;
+        v9 = v8 + 8;
         memmove(v8, v9, v6 - (uint64_t)v9);
         a1->f0x4_32 = a1->f0x4_32 - 1;
         if (v10 != 0) {

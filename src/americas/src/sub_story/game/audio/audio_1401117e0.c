@@ -8,7 +8,7 @@ int8_t sub_1401117e0(uint8_t a1, uint8_t a2)
     uint8_t v1;
     uint64_t v2;
 
-    if (a1 == 22) {
+    if (__builtin_expect(!!(a1 == 22), 0)) {
         v1 = 0;
     } else {
         v2 = sub_1450879e0(a2);

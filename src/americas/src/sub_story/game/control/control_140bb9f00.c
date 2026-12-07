@@ -49,7 +49,7 @@ void sub_140bba040(struct s_1406a7d60_0 *a1, uint32_t a2)
 
     v1 = ((a2 << 5) & 0x7ffe0) | 7;
     local_14 = v1;
-    if ((uint8_t)sub_1406a7d60(a1, &local_14) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1406a7d60(a1, &local_14) == 0), 0)) {
         sub_1429139a0(a1);
         local_18 = v1;
         sub_1406a7d60(a1, &local_18);
@@ -66,8 +66,8 @@ void sub_140bba090(struct s_140bba090_0 *a1, uint32_t a2, void *a3)
     uint8_t local_28[8];
 
     v1 = a1->f0x30_32;
-    v2 = a1->f0x28_64;
     v3 = v1 + 240;
+    v2 = a1->f0x28_64;
     if (v3 <= a1->f0x34_32) {
         a1->f0x30_32 = v3;
         if (v2 != 0) {
@@ -86,7 +86,7 @@ L_b5:
     v5 = a1->f0x30_32;
     v6 = a1->f0x28_64;
     v7 = v5 + 240;
-    if (v7 <= a1->f0x34_32) {
+    if (__builtin_expect(!!(v7 <= a1->f0x34_32), 0)) {
         a1->f0x30_32 = v7;
         if (v6 == 0) {
             *(uint32_u *)local_30 = ((a2 << 5) & 0x7ffe0) | 0x7800005;

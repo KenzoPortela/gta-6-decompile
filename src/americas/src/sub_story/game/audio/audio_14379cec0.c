@@ -37,10 +37,10 @@ int32_t sub_14379cf20(struct s_14379cf20_0 *a1, struct s_140080650_2 *a2, struct
     uint8_t v2, v3, v5;
     uint64_t v4, v6, v7;
 
-    if (((a2 == NULL) | (a1 == NULL)) != 0) {
+    if (__builtin_expect(!!(((a2 == NULL) | (a1 == NULL)) != 0), 0)) {
         return 0;
     }
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 1)) {
         v1 = (struct s_14379cf20_2 *)(a3->f0x160_64 == (uint64_t)a1 ? (uint64_t)a3 : (a3->f0x2d8_64 == (uint64_t)a1 ? (uint64_t)a3 + 376 : 0));
         if (v1 != NULL) {
             v2 = v1->f0x170_8;

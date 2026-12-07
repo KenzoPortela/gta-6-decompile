@@ -11,7 +11,7 @@ void sub_1426b14e0(uint8_t a1, void *a2, int32_t a3, void *a4, uint64_t a5, uint
     v1 = as_f32(a7);
     v2 = (void *)a5;
     v3 = (void *)a6;
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         *(uint128_t *)a2 = *(uint128_t *)a4;
     } else {
         v4 = (float)a3;

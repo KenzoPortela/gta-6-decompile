@@ -8,7 +8,7 @@
 void sub_142002b00(struct s_142002b00_0 *a1, uint32_t a2)
 {
     void *v1, *v4, *v9, *v10, *v12, *v13, *v14, *v21;
-    uint32_t v2, v3, v16, v19, v23, v25, v26, v27;
+    int32_t v2, v3, v16, v19, v23, v25, v26, v27;
     uint64_t v5, v6, v7, v8, v11, v15, v17, v18, v20, v29;
     uint128_t v22, v24;
     v256_t v28;
@@ -17,8 +17,8 @@ void sub_142002b00(struct s_142002b00_0 *a1, uint32_t a2)
     v2 = a1->f0x0_32;
     v3 = (uint32_t)sub_145503b80(a2 > 16 ? a2 : 16, 87);
     if (v3 < 3) {
-        v4 = (void *)a1 + 32;
         v5 = v3 & 3;
+        v4 = (void *)a1 + 32;
     } else {
         v4 = (void *)sub_144d9c140(16, (uint64_t)v3 * 784);
         v5 = v3;
@@ -35,7 +35,7 @@ void sub_142002b00(struct s_142002b00_0 *a1, uint32_t a2)
         } while (v6 != v7);
     }
     if (v2 == 0) {
-        if (((v1 == NULL) | ((uint64_t)a1 + 32 == (uint64_t)v1)) == 0) {
+        if (__builtin_expect(!!(((v1 == NULL) | ((uint64_t)a1 + 32 == (uint64_t)v1)) == 0), 1)) {
             sub_144d9c130(v1); return;
         }
         return;

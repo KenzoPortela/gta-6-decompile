@@ -10,7 +10,7 @@ int32_t class_1465c2670__vf6(struct class_1465c2670 *self)
     uint64_t v3;
 
     v1 = self->f0x24_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(ptr_u *)(self->f0x28_64 + ((uint64_t)(v1 - 1) << 3));
         v3 = *(uint64_u *)(v2->f0x10_64 + ((uint64_t)(v2->f0xc_32 - 1) << 3)) + 24;
     } else {

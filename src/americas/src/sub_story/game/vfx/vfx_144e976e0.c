@@ -16,7 +16,7 @@ uint64_t sub_144e976e0(struct s_144e976e0_0 *a1, void *a2)
     uint128_t local_18;
 
     v1 = *(uint8_t *)a1->f0x0_64;
-    if (v1 > 4) {
+    if (__builtin_expect(!!(v1 > 4), 0)) {
         v2 = 0;
     } else {
         switch ((uint64_t)v1) {
@@ -108,11 +108,11 @@ uint64_t sub_144e97940(struct s_144e97940_0 *a1, void *a2)
 {
     uint8_t v1;
     uint128_t v2, v8, v9, v10, v11;
-    uint64_t v3, v4, v5, v6;
+    int64_t v3, v4, v5, v6;
     float v7;
 
     v1 = a1->f0x28_8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     v2 = *(uint128_t *)a2;

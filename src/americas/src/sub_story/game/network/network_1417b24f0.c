@@ -7,7 +7,7 @@ int32_t sub_1417b24f0(void)
 {
     uint32_t v1;
 
-    if ((uint8_t)sub_144f56660(6, 12) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144f56660(6, 12) != 0), 0)) {
         v1 = 0;
     } else if ((uint8_t)sub_144f56660(12, 18) == 0) {
         v1 = (uint32_t)(uint8_t)sub_144f56660(18, 24) ^ 3;

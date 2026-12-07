@@ -16,8 +16,8 @@ void sub_144a4ffc0(struct class_1466cb1e0 *a1, struct s_144a4ffc0_1 *a2)
     if (v1 == NULL) {
         v1 = (struct class_1466cc9a8 *)sub_144f97130(88);
         if (v1 != NULL) {
-            v1->vt = (void *)&g_1466cc9a8;
             v1->f0x8_64 = 0x3f80000041200000;
+            v1->vt = (void *)&g_1466cc9a8;
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                 sub_1455db994();
             }

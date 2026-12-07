@@ -15,14 +15,14 @@ int32_t class_14652ba50__vf6(struct class_14652ba50 *self)
     struct s_140090d20_33 *v6;
 
     v1 = (struct s_140090d20_32 *)self->f0xa0_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     if (*(uint8_t *)&g_14927f938 != 0) {
         return 0;
     }
     v2 = (rsi & 0xffffffffffffff00) | 1;
-    if (*(uint8_t *)&g_14a9ec598 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14a9ec598 == 0), 1)) {
         return v2;
     }
     if (self->f0xd8_32 == 0) {

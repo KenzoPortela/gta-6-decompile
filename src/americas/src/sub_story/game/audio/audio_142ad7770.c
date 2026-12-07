@@ -49,7 +49,7 @@ int8_t sub_142ad7770(struct s_142ad7770_0 *a1, uint64_t a2, struct s_142ad7770_2
         v3 = sub_144ea88c0(&local_18, &local_28, &local_38, &local_48);
         if ((uint8_t)v3 != 0) {
             v3 = VCALL(v10, 8)(v10, &local_58, &local_38, &local_48);
-            if ((uint8_t)v3 != 0) {
+            if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
                 return 0;
             }
         }

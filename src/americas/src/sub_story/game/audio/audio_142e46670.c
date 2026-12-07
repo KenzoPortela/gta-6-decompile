@@ -20,12 +20,12 @@ float sub_142e46670(uint32_t a1, struct s_142e46670_1 *a2)
     if ((uint8_t)sub_1418806e0(a2) == 0) {
         v1 = 0x3f800000;
     } else {
-        if (a2->f0x8c_8 < 3) {
+        if (__builtin_expect(!!(a2->f0x8c_8 < 3), 0)) {
             v1 = *(uint32_u *)&g_147c73e7c;
         } else {
             v1 = 0x3f800000;
         }
-        if (a2->f0xd8_8 == 0) {
+        if (__builtin_expect(!!(a2->f0xd8_8 == 0), 0)) {
             v1 = 0x3f800000;
         }
     }

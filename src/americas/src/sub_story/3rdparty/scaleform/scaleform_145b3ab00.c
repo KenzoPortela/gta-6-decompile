@@ -10,7 +10,7 @@ void sub_145b3ab00(void *a1, uint32_t a2)
     void *v4;
     uint16_t v5;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         if (a1 != NULL) {
             sub_144d9c130(a1); return;
         }

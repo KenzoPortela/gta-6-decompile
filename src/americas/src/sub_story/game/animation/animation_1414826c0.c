@@ -19,7 +19,7 @@ void sub_1414826c0(uint32_t a1)
         v6 = 0;
         do {
             v7 = (void *)(v1 + v6);
-            if (v7 != NULL) {
+            if (__builtin_expect(!!(v7 != NULL), 0)) {
                 v8 = v4 + v6;
                 *(uint32_u *)(v7 + 8) = *(uint32_u *)(v8 - 40);
                 *(uint64_u *)v7 = *(uint64_u *)(v8 - 48);

@@ -7,7 +7,7 @@
 
 void sub_14554f280(struct s_14554f280_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v6;
+    int32_t v1, v6;
     uint64_t v2, v4, v7, v17;
     void *v3, *v5, *v16;
     v256_t v8, v10, v11, v13, v19, v20, v21, v23;
@@ -26,7 +26,7 @@ void sub_14554f280(struct s_14554f280_0 *a1, uint32_t a2)
     memset(v5, 0, v4);
     v6 = a2 - 1;
     a1->f0x1c_32 = 0;
-    if (a2 == 1) {
+    if (__builtin_expect(!!(a2 == 1), 0)) {
         v7 = 0;
     } else {
         v8 = concat256_128(__clobbered_ymm3h, __clobbered_xmm3);
@@ -37,8 +37,8 @@ void sub_14554f280(struct s_14554f280_0 *a1, uint32_t a2)
         v13 = xor256(v11, v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000));
         v14 = u128(0x1, 0x0);
         v15 = u128(0x3, 0x2);
-        v16 = v5 + 60;
         v17 = ((uint64_t)v6 + 3) & 0xfffffffffffffffc;
+        v16 = v5 + 60;
         do {
             v18 = v_sgt64x2(v14 ^ u128(0x8000000000000000, 0x8000000000000000), v12);
             v19 = concat256_128(v15, v14);

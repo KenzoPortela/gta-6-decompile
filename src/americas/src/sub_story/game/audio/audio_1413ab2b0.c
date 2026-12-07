@@ -10,7 +10,7 @@ void sub_1413ab2b0(struct s_1413ab2b0_0 *a1)
     uint64_t v1, v2;
     struct s_1413ab300_0 *v3;
 
-    if ((uint16_t)a1->f0x14_32 == 0) {
+    if (__builtin_expect(!!((uint16_t)a1->f0x14_32 == 0), 1)) {
         return;
     }
     v1 = 8;

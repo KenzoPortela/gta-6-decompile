@@ -30,7 +30,7 @@ int16_t sub_1455ae4b0(uint64_t a1)
     }
     v8 = *(uint64_u *)&g_147649c28 + v4 * 6 + 4;
     v9 = atomic_cas8(v8, 0, (uint8_t)a1);
-    if ((uint8_t)-v9 != 0) {
+    if (__builtin_expect(!!((uint8_t)-v9 != 0), 0)) {
         v10 = 1;
         for (;;) {
             v11 = *(uint16_u *)&g_147649c30;

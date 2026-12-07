@@ -95,12 +95,12 @@ void sub_145be0610(struct s_145be0610_0 *a1)
     uint64_t v2, v3;
 
     v1 = (void *)sub_144d9c140(4, 0x3000);
-    if (a1->f0x4_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x4_32 != 0), 0)) {
         v2 = a1->f0x4_32;
         memcpy(v1, ((void *)(a1->f0x8_64)), (v2 << 2) + (v2 << 3));
     }
     v3 = a1->f0x8_64;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_144d9c130(v3);
     }
     a1->f0x8_64 = (uint64_t)v1;

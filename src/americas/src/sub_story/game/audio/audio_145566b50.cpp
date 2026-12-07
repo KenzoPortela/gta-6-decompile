@@ -15,12 +15,12 @@ uint64_t class_146209120::vf24(uint64_t a2)
 
     v1 = (struct class_1462fc060 *)this->f0x20_64;
     v2 = (uint64_t)v1->vt->vf24__purecall;
-    if (v2 != (uint64_t)class_146187fe0__vf24) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_146187fe0__vf24), 0)) {
         v3 = ((fn_t)v2)(v1, a2);
     } else {
         v3 = class_146187fe0__vf24((struct class_146187fe0 *)v1, a2);
     }
-    if ((uint8_t)v3 != 0) {
+    if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
         return (v3 & 0xffffffffffffff00) | 1;
     }
     v4 = (struct class_146187fe0 *)sub_144fc99c0(0, 0);

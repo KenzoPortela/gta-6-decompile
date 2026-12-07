@@ -79,7 +79,7 @@ int32_t sub_1450f7740(struct s_1450f7740_0 *a1, uint32_t a2)
     struct s_1450f7740_54 *v88, *v91;
     struct s_1450f7740_37 *v97;
 
-    if (a2 > 28) {
+    if (__builtin_expect(!!(a2 > 28), 0)) {
         return 0;
     }
     switch ((uint64_t)a2) {
@@ -102,7 +102,7 @@ int32_t sub_1450f7740(struct s_1450f7740_0 *a1, uint32_t a2)
                     }
                 }
                 v7 = (struct s_1450f7740_47 *)sub_14023ca20(v4->f0x660_64);
-                if (v7 != NULL) {
+                if (__builtin_expect(!!(v7 != NULL), 0)) {
                     v2 = ((uint64_t)v7 & 0xffffffffffffff00) | 1;
                     if ((v7->f0xd0_32 & 0x1fc0000) == 0x180000) break;
                 }
@@ -113,7 +113,7 @@ int32_t sub_1450f7740(struct s_1450f7740_0 *a1, uint32_t a2)
                     v2 = 0;
                 } else {
                     v9 = (struct s_140447980_0 *)sub_144fe0500(v3);
-                    if (v9 == NULL) {
+                    if (__builtin_expect(!!(v9 == NULL), 1)) {
                         v2 = ((uint64_t)v9 & 0xffffffffffffff00) | 1;
                     } else {
                         v10 = sub_140447980(v9);
@@ -164,7 +164,7 @@ int32_t sub_1450f7740(struct s_1450f7740_0 *a1, uint32_t a2)
                 v2 = 0;
             } else {
                 v19 = v12->f0x3c0_64;
-                if ((v19 >> 18) & 1) {
+                if (__builtin_expect(!!((v19 >> 18) & 1), 0)) {
                     v20 = v12->f0x3b8_32;
                     if (v20 >= 1) {
                         v21 = 0;
@@ -349,7 +349,7 @@ int32_t sub_1450f7740(struct s_1450f7740_0 *a1, uint32_t a2)
         break;
     case 10:
         v51 = (void *)a1->f0x20_64;
-        if (v51 == NULL) {
+        if (__builtin_expect(!!(v51 == NULL), 1)) {
             v2 = 0;
         } else if (*(uint8_t *)(v51 + 40) != 0) {
             v2 = 0;
@@ -500,9 +500,9 @@ int32_t sub_1450f7740(struct s_1450f7740_0 *a1, uint32_t a2)
         if (v75 == NULL) {
             v2 = 0;
         } else {
-            v76 = v75->f0x0_32;
             v2 = ((uint64_t)v75 & 0xffffffffffffff00) | 1;
-            if (v76 > -209842842) {
+            v76 = v75->f0x0_32;
+            if (__builtin_expect(!!(v76 > -209842842), 1)) {
                 if (v76 > 332582971) {
                     if (v76 != 332582972 && v76 != 1211341775) {
                         v2 = 0;
@@ -555,14 +555,14 @@ int32_t sub_1450f7740(struct s_1450f7740_0 *a1, uint32_t a2)
             }
         }
         v84 = (struct s_1450f7740_33 *)a1->f0x0_64;
-        if (v84 == NULL) {
+        if (__builtin_expect(!!(v84 == NULL), 0)) {
             v83 = 0;
         } else {
             v83 = v84->f0x170_32;
         }
     L_b6:
         v85 = (uint16_t)sub_1450f8100(v83);
-        if (v85 == -1) {
+        if (__builtin_expect(!!(v85 == -1), 1)) {
             return sub_1450f7fd0(a1);
         }
         v86 = *(ptr_u *)&g_147895450;
@@ -588,7 +588,7 @@ int32_t sub_1450f7740(struct s_1450f7740_0 *a1, uint32_t a2)
         break;
     case 28:
         v95 = (struct s_1450f7740_34 *)a1->f0x10_64;
-        if (v95 == NULL) {
+        if (__builtin_expect(!!(v95 == NULL), 1)) {
             v2 = 0;
         } else {
             v96 = v95->f0xa0_32;
@@ -618,21 +618,21 @@ int32_t sub_1450f7fd0(struct s_1450f7fd0_0 *a1)
     struct s_1400825f0_0 *v4;
 
     v1 = (struct s_1450f7fd0_32 *)a1->f0x0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v2 = sub_1450f8020(v1->f0x244_32);
-        if ((uint8_t)v2 != 0) {
+        if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
             return (v2 & 0xffffffffffffff00) | 1;
         }
     }
     v3 = (struct s_1400825f0_0 *)a1->f0x10_64;
     if (v3 != NULL) {
         v2 = sub_1400825f0(v3);
-        if ((uint8_t)v2 != 0) {
+        if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
             return (v2 & 0xffffffffffffff00) | 1;
         }
     }
     v4 = (struct s_1400825f0_0 *)a1->f0x28_64;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         return sub_1400825f0(v4);
     }
     return 0;

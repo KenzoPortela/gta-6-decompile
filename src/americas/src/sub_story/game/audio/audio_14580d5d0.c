@@ -11,7 +11,7 @@ void sub_14580d5d0(struct s_14580d5d0_0 *a1, void *a2)
 
     v1 = (void *)a1->f0x1ac8_64;
     v2 = a1->f0x1ac4_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         v3 = v1;
     } else {
         v4 = (uint64_t)v2 << 3;

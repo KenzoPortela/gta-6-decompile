@@ -29,7 +29,7 @@ void sub_14184dc80(struct s_14184dc80_0 *a1, struct s_144da54f0_1 *a2)
     v3 = (struct s_14184dc80_32 *)sub_144db7870(v1);
     v4 = (struct s_14184dc80_33 *)v3->f0x80_64;
     v5 = v3->f0xa8_64;
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         v6 = 0;
     } else {
         v6 = v4->f0x40_64;

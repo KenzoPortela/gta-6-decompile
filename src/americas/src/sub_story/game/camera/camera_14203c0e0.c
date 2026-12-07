@@ -15,7 +15,7 @@ int8_t sub_14203c0e0(struct class_14647e510 *a1)
     struct s_14203c0e0_34 *v7;
     uint32_t v8;
 
-    if (sub_1406d1f40(a1->f0x10_64) == 0) {
+    if (__builtin_expect(!!(sub_1406d1f40(a1->f0x10_64) == 0), 0)) {
         v1 = 0;
     } else {
         v2 = *(ptr_u *)(sub_1406d1f40(a1->f0x10_64) + 24);

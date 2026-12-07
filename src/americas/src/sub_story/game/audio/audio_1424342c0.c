@@ -15,11 +15,11 @@ struct s_1424342c0_0 *sub_1424342c0(struct s_1424342c0_0 *a1, struct s_1424342c0
     void *v9, *v11;
     struct s_1424342c0_33 *v10;
 
-    if ((void *)a2 == a1) {
+    if (__builtin_expect(!!((void *)a2 == a1), 1)) {
         return a1;
     }
     v1 = a1->f0x4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (uint64_t)v1 * 88;
         v3 = 0;
         do {

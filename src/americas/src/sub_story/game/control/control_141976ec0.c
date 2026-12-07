@@ -29,7 +29,7 @@ int32_t sub_141976ec0(struct s_141976ec0_0 *a1, void *a2)
     if (v3 != NULL) {
         sub_141976f80(local_50, *(uint64_u *)a2 + 8);
         local_68 = 0;
-        if ((uint8_t)sub_141977810(v3, &local_68) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_141977810(v3, &local_68) != 0), 0)) {
             v4 = sub_144c05810(&local_68, local_50);
             return v4;
         }

@@ -5,8 +5,8 @@
 int8_t sub_141c86b60(void *a1, int32_t a2)
 {
     uint64_t v1, v3, v5, v7, v10, v14, v15;
-    uint32_t v2, v13, v17;
-    uint8_t v4, v8, v9, v12, v16;
+    int32_t v2, v13, v17;
+    int8_t v4, v8, v9, v12, v16;
     bool v6;
     void *v11;
 
@@ -15,24 +15,11 @@ int8_t sub_141c86b60(void *a1, int32_t a2)
     }
     v1 = strlen(a1);
     v2 = (uint32_t)v1 - 1;
-    if (v2 > 19) {
+    if (__builtin_expect(!!(v2 > 19), 0)) {
         return 0;
     }
     v3 = ((uint64_t)v2 & 0xffffffffffffff00) | 1;
-    if (a2 > 2) {
-        if (a2 == 3) {
-            if ((uint32_t)v1 - 3 < 14) {
-                return v3;
-            }
-            return 0;
-        }
-        if (a2 == 13) {
-            if ((uint32_t)v1 < 3) {
-                return 0;
-            }
-            return v3;
-        }
-    } else {
+    if (!(a2 > 2)) {
         if (a2 == 1) {
             if ((uint32_t)v1 > 15) {
                 return 0;
@@ -48,9 +35,9 @@ int8_t sub_141c86b60(void *a1, int32_t a2)
                 return 0;
             }
             v8 = (v4 & 0xdf) - 65;
-            if (v8 > 25) {
+            if (__builtin_expect(!!(v8 > 25), 0)) {
                 v9 = v5 - 48;
-                if (((v4 != 44) & (v9 > 9)) != 0) {
+                if (__builtin_expect(!!(((v4 != 44) & (v9 > 9)) != 0), 1)) {
                     return 0;
                 }
                 if (((v9 < 10) | (v8 < 26)) == 0 && v4 != 44) {
@@ -108,6 +95,19 @@ int8_t sub_141c86b60(void *a1, int32_t a2)
         continue_b11:
             v15 = v15 + 1;
         } while (v14 != v15);
+    } else {
+        if (a2 == 3) {
+            if ((uint32_t)v1 - 3 < 14) {
+                return v3;
+            }
+            return 0;
+        }
+        if (a2 == 13) {
+            if ((uint32_t)v1 < 3) {
+                return 0;
+            }
+            return v3;
+        }
     }
     return (v3 & 0xffffffffffffff00) | 1;
 }

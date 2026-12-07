@@ -8,7 +8,7 @@
 int8_t class_146622170::vf4()
 {
     struct s_1443e4530_32 *v1;
-    uint16_t v2;
+    int16_t v2;
     void *v3;
     uint32_t v4;
     uint64_t v5, v6;

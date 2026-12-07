@@ -9,7 +9,7 @@
 
 uint64_t class_14650eb60::vf5(struct s_140086830_43 *a2)
 {
-    uint32_t v1, v4, v5, v6;
+    int32_t v1, v4, v5, v6;
     struct s_14378d610_33 *v2;
     uint64_t v3;
 

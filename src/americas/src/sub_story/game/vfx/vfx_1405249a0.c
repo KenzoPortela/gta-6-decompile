@@ -10,11 +10,11 @@ int32_t sub_1405249a0(struct s_1405249a0_0 *a1)
     uint64_t v1, v3;
     uint32_t v2;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         if (a1->f0x30_8 == 6) {
             v1 = (rax & 0xffffffffffffff00) | 1;
         } else {
-            if ((~a1->f0xa4_32 & 0x7ffe) != 0) {
+            if (__builtin_expect(!!((~a1->f0xa4_32 & 0x7ffe) != 0), 1)) {
                 v2 = a1->f0xa0_32;
                 return sub_144d9d7a0((uint16_t)v2, v2 >> 16);
             }

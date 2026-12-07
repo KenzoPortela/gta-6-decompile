@@ -12,7 +12,7 @@ int32_t sub_1420b33d0(struct s_1420b33d0_0 *a1)
     struct s_1420b33d0_32 *v2;
     struct s_1420b33d0_33 *v3;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0;
     }
     v1 = (rsi & 0xffffffffffffff00) | 1;

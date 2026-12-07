@@ -21,7 +21,7 @@ struct s_1458dcf40_16 *sub_1458dcf40(struct s_1458dcf40_0 *a1)
         v1->f0x0_64 = VCALL(v2, 2)(v2);
     }
     v3 = (void *)a1->f0x8_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = sub_144f97130(4);
         v1->f0x8_64 = v4;
         *(uint32_u *)v4 = *(uint32_u *)v3;

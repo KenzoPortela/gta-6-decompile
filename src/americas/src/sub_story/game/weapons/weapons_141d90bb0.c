@@ -20,7 +20,7 @@ void *sub_141d90bb0(struct s_141d90bb0_0 *a1, void *a2)
     v5 = v2 & v4;
     v6 = (void *)(v3 + (v5 << 3));
     v7 = *(uint32_u *)v6;
-    if (v7 != v2) {
+    if (__builtin_expect(!!(v7 != v2), 0)) {
         v8 = v7;
         while (v8 != 0) {
             v5 = (uint32_t)(((uint64_t)v6 - v3 + 8) >> 3) & v4;

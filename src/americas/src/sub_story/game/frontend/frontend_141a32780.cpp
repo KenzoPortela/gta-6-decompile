@@ -30,15 +30,15 @@ void sub_141a32780(struct s_140598d50_0 *a1, void *a2, uint128_t a3, uint128_t a
     local_88 = *(uint64_u *)a2;
     sub_1416d63c0(a1, ((struct s_140005030_32 *)(&local_88)), a3, a4, ((uint64_t)(local_80)), ((uint64_t)(local_70)));
     v3 = ((struct class_146568df0 *)(*(ptr_u *)&local_70[32]));
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_14503e5c0(v3);
     }
     v4 = ((struct class_146568df0 *)(*(ptr_u *)&local_70[24]));
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         sub_14503e5c0(v4);
     }
     v5 = ((struct class_146568df0 *)(*(ptr_u *)&local_80[8]));
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         sub_14503e5c0(v5); return;
     }
     return;
@@ -52,7 +52,7 @@ uint64_t sub_141a328a0(struct s_141a328a0_0 *a1, struct s_141a328a0_1 *a2, uint8
     uint8_t local_40[32];
 
     v1 = sub_14530d6f0(a1);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         return v1;
     }
     if (a2 == NULL) {
@@ -132,15 +132,15 @@ void sub_141a32a70(struct s_14530d6f0_0 *a1, void *a2, void *a3, uint32_t a4, ui
     local_70 = *(uint64_u *)a2;
     sub_141a32c90(a1, ((struct s_140008a30_3 *)(&local_70)), ((struct s_140008a30_3 *)(&local_68)), ((struct s_14025ea20_1 *)(local_60)), ((uint64_t)(local_50)), 0, 0, 0xbf800000, 0xbf800000);
     v5 = ((struct class_146568df0 *)(*(ptr_u *)&local_50[32]));
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         sub_14503e5c0(v5);
     }
     v6 = ((struct class_146568df0 *)(*(ptr_u *)&local_50[24]));
-    if (v6 != NULL) {
+    if (__builtin_expect(!!(v6 != NULL), 0)) {
         sub_14503e5c0(v6);
     }
     v7 = ((struct class_146568df0 *)(*(ptr_u *)&local_60[8]));
-    if (v7 != NULL) {
+    if (__builtin_expect(!!(v7 != NULL), 0)) {
         sub_14503e5c0(v7); return;
     }
     return;
@@ -162,7 +162,7 @@ void sub_141a32b80(struct s_141a32b80_0 *a1, struct s_141a32b80_1 *a2, uint32_t 
     a1->f0x0_32 = ((uint32_t)(uint8_t)a3 << 16) | ((a3 & 0xff00) | ((a3 >> 16) & 0xff)) | (f32_to_i32_trunc(a4 * (float)(int32_t)(a3 >> 24) * 0.01f) << 24);
     v6 = (struct s_14503e5c0_0 *)a1->f0x8_64;
     v7 = f32_to_i32_trunc(v5 * (float)(int32_t)(v2 >> 24));
-    if (v6 != NULL) {
+    if (__builtin_expect(!!(v6 != NULL), 0)) {
         sub_14503e5c0(v6);
     }
     a1->f0x8_64 = 0;
@@ -170,7 +170,7 @@ void sub_141a32b80(struct s_141a32b80_0 *a1, struct s_141a32b80_1 *a2, uint32_t 
     a2->f0x0_32 = v1;
     a2->f0x4_32 = 0x3f800000;
     v8 = (struct s_14503e5c0_0 *)a2->f0x18_64;
-    if (v8 != NULL) {
+    if (__builtin_expect(!!(v8 != NULL), 0)) {
         sub_14503e5c0(v8);
     }
     a2->f0x18_64 = 0;

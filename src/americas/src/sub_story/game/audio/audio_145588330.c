@@ -17,7 +17,7 @@ int32_t sub_145588330(struct s_145588330_0 *a1)
     struct s_145588330_34 *v10;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
-    if ((a1->f0x65_8 & 0xc0) != 0) {
+    if (__builtin_expect(!!((a1->f0x65_8 & 0xc0) != 0), 1)) {
         return v1;
     }
     v2 = (struct s_145588330_32 *)a1->f0x40_64;

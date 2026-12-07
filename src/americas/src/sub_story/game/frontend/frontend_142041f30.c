@@ -23,7 +23,7 @@ int8_t sub_142041f30(struct s_142041f30_0 *a1, void *a2)
     }
     VCALL(a2, 1)(a2, local_4c);
     v1 = a1->f0x68_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(uint32_u *)local_4c;
         v3 = (void *)a1->f0x60_64;
         v4 = *(ptr_u *)(v3 + ((uint64_t)(v2 % v1) << 3));
@@ -69,7 +69,7 @@ L_b6:
     v12 = *(ptr_u *)(v11 + (v10 << 3));
     v13 = v12;
     while (v13 != NULL) {
-        if (v9 == v13->f0x0_32) {
+        if (__builtin_expect(!!(v9 == v13->f0x0_32), 0)) {
             v13->f0x8_64 = (uint64_t)a2;
             return a2 != NULL;
         }

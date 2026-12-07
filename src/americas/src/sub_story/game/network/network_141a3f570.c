@@ -37,24 +37,24 @@ void sub_141a3f570(void *a1, void *a2)
                 v6 = v10 >= (uint32_t)v3 ? v8 : ~v8 + v6;
                 v7 = (struct s_141a3f570_32 *)(v10 < (uint32_t)v3 ? (uint64_t)v9 + 16 : (uint64_t)v7);
             } while ((int64_t)v6 > 0);
-            if ((uint64_t)v7 != (uint64_t)v5 + ((uint32_t)v4 << 4) && v7->f0x0_32 == (uint32_t)v3) {
+            if (__builtin_expect(!!((uint64_t)v7 != (uint64_t)v5 + ((uint32_t)v4 << 4) && v7->f0x0_32 == (uint32_t)v3), 0)) {
                 if (v7->f0x8_64 != 0) {
                     v11 = *(int32_u *)&g_1491ac9fc < 1081;
                     v12 = (uint8_t)sub_144fd22c0();
-                    if (((v12 ^ 1) | v11) != 0) {
-                        if (v11) {
+                    if (__builtin_expect(!!(((v12 ^ 1) | v11) != 0), 0)) {
+                        if (!(v11)) {
+                            v16 = (void *)v7->f0x8_64;
+                            v17 = v16 + 16;
+                            v18 = v16 + 31;
+                            v19 = *(uint64_u *)v17;
+                            a2 = (void *)(*(int8_t *)v18 < 0 ? (uint64_t)v17 : (v19 != 0 ? v19 : (uint64_t)&g_14678d1bb));
+                        } else {
                             if (v12 != 0) {
                                 v13 = v7->f0x8_64;
                                 v14 = (void *)(v13 + 15);
                                 v15 = *(uint64_u *)v13;
                                 a2 = (void *)(*(int8_t *)v14 < 0 ? v13 : (v15 != 0 ? v15 : (uint64_t)&g_14678d1bb));
                             }
-                        } else {
-                            v16 = (void *)v7->f0x8_64;
-                            v17 = v16 + 16;
-                            v18 = v16 + 31;
-                            v19 = *(uint64_u *)v17;
-                            a2 = (void *)(*(int8_t *)v18 < 0 ? (uint64_t)v17 : (v19 != 0 ? v19 : (uint64_t)&g_14678d1bb));
                         }
                     } else {
                         v20 = (void *)v7->f0x8_64;
@@ -83,7 +83,7 @@ int8_t sub_141a3f6c0(void *a1)
     uint8_t v1, v2;
     void *v3;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 1;
     } else {
         v2 = *(uint8_t *)a1;

@@ -13,7 +13,7 @@ uint64_t class_1465d9950::vf2()
     uint64_t v4, v5;
 
     v1 = (struct s_1420bcb20_32 *)((struct class_1465d21c0 *)((struct class_1465d21c0 *)this))->vf2(rdx);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         return (uint64_t)v1;
     }
     v2 = this->f0xc_32;

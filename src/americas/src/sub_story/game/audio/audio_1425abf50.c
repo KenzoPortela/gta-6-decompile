@@ -4,7 +4,7 @@
 
 void class_1461fee40__vf2(uint128_t a1, uint32_t a2, uint128_t a3, void *a4)
 {
-    uint32_t v1;
+    int32_t v1;
     float v2, v4, v5, v7, v8;
     uint128_t v3, v6;
 

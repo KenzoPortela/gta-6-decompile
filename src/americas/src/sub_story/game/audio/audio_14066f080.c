@@ -10,7 +10,7 @@ void sub_14066f080(uint64_t a1, struct s_14066f080_1 *a2)
 {
     uint64_t v1;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v1 = a1 & 0xfffffffffffffff0;
         sub_140ba38e0(a2);
         a2->f0x48_64 = v1;

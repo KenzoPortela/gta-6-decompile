@@ -9,7 +9,7 @@ int8_t class_14662ae10::vf24()
     uint8_t v1;
     uint32_t v2;
 
-    if (this->f0xb2_8 != 0 || this->f0xb3_8 != 0) {
+    if (__builtin_expect(!!(this->f0xb2_8 != 0 || this->f0xb3_8 != 0), 1)) {
         v1 = 0;
     } else {
         v2 = *(uint32_u *)&g_14abbef40 - this->f0xa8_32;

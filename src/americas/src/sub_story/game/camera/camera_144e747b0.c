@@ -32,7 +32,7 @@ int32_t sub_144e747b0(void)
     }
     v3 = (struct s_144e74860_0 *)sub_144e74830();
     v4 = (struct s_144e747b0_33 *)sub_144e74860(v3);
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         if ((uint8_t)sub_1404e3730(((uint64_t)v3 & 0xffffffffffffff00) | v4->f0x58_8) != 0) {
             return 0;
         }

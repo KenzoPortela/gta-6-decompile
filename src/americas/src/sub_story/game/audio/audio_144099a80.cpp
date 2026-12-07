@@ -110,7 +110,7 @@ int8_t class_1465a2ca0::vf1(struct s_144099b50_1 *a2)
 struct class_1465a2ca0 *class_1465a2ca0::deleting_dtor(uint32_t a2)
 {
     uint64_t v1, v2, v6;
-    int32_t v3;
+    uint32_t v3;
     struct s_144099c40_32 *v4, *v5;
     uint32_t v7;
     void *v8;
@@ -126,7 +126,7 @@ struct class_1465a2ca0 *class_1465a2ca0::deleting_dtor(uint32_t a2)
         return this;
     }
     v2 = *(uint64_u *)&g_149e4ff18;
-    if (((v2 <= (uint64_t)this) & (v2 != 0) & (v2 + 0x1000000 > (uint64_t)this)) == 0) {
+    if (__builtin_expect(!!(((v2 <= (uint64_t)this) & (v2 != 0) & (v2 + 0x1000000 > (uint64_t)this)) == 0), 0)) {
         sub_144d9c130(((uint64_t)(this)));
     } else {
         v3 = *(uint32_u *)&g_149e4ff10;
@@ -147,7 +147,7 @@ struct class_1465a2ca0 *class_1465a2ca0::deleting_dtor(uint32_t a2)
         if (v3 >= 1) {
             v7 = v3 - 1;
             v8 = ((char *)((void *)v4)) + (uint64_t)v7 * 24;
-            if (*(uint64_u *)v8 == (uint64_t)this) {
+            if (__builtin_expect(!!(*(uint64_u *)v8 == (uint64_t)this), 0)) {
                 *(uint64_u *)&g_149e4ff20 = *(uint64_u *)&g_149e4ff20 - *(uint64_u *)(((char *)(v8)) + 8);
                 *(uint32_u *)&g_149e4ff10 = v7;
             }

@@ -11,19 +11,19 @@ void sub_141f87d90(uint32_t a1, struct s_141f87d90_1 *a2, struct s_141f87d90_2 *
     struct s_141f87d90_32 *v3, *v4, *v7;
 
     *(uint128_u *)a3 = 0;
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v1 = 0;
         v2 = 0;
         v3 = NULL;
     } else {
         v3 = (struct s_141f87d90_32 *)sub_144d9c140(8, 8);
         v3->f0x0_64 = a2->f0x10_64;
-        if (a1 != 1) {
+        if (__builtin_expect(!!(a1 != 1), 0)) {
             v4 = (struct s_141f87d90_32 *)sub_144d9c140(8, 16);
             v4->f0x0_64 = v3->f0x0_64;
             sub_144d9c130(v3);
             v4->f0x8_64 = a2->f0x30_64;
-            if (a1 != 2) {
+            if (__builtin_expect(!!(a1 != 2), 1)) {
                 v2 = 2;
                 v1 = 2;
                 v5 = 16;

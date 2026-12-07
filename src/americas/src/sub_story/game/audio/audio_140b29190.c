@@ -13,10 +13,10 @@ void sub_140b29190(struct class_1465f9fd0 *a1, uint64_t a2, uint8_t a3, uint128_
 
     v1 = *(uint8_t *)(a1->f0x18_64 + ((uint32_t)a1->f0xfc_16 & 0x1ff) + 5);
     v2 = sub_144ddfdc0(a1, a1->f0x198_64, a3, a4);
-    v3 = a1->f0x1b2_8;
     v4 = (uint64_t)v1 - 1;
+    v3 = a1->f0x1b2_8;
     v5 = a1->f0x1a8_32 != 0 ? (uint32_t)v4 : (uint32_t)v1;
-    if ((v3 & 2) == 0) {
+    if (__builtin_expect(!!((v3 & 2) == 0), 0)) {
         v6 = (float)(int32_t)(uint32_t)v5;
         if ((v3 & 4) != 0) {
             if (v5 == 0) {

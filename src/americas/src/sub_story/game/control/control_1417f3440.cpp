@@ -66,7 +66,7 @@ void sub_1417f3450(struct class_1463e2ad0 *a1, uint128_t a2)
     a1->f0x2c_32 = v9;
     v16 = (v7 & 0xffffffffffffff00) | v1->f0xc_8;
     v17 = (uint8_t)sub_144da4370(v16) != 0;
-    if (v17) {
+    if (__builtin_expect(!!(v17), 0)) {
         v18 = v1->f0xe_16;
         sub_1417f3990(v18, local_98);
         __unknown("unlifted vcvtph2ps",   *(uint16_u *)local_98,   &v19);
@@ -83,7 +83,7 @@ void sub_1417f3450(struct class_1463e2ad0 *a1, uint128_t a2)
     v25 = (uint8_t)sub_144da4370((v16 & 0xffffffffffffff00) | v1->f0x16_8);
     v26 = ((uint32_t)f32_to_i64_trunc(v24) & 0xff) << 16;
     a1->f0x38_32 = v26 + (uint64_t)(((uint32_t)((uint8_t)v22 ^ 1) << 24) | (uint16_t)((uint32_t)f32_to_i64_trunc(v23 * 255.0f) << 8) | (v25 == 0 ? (uint32_t)0 : 255)) + 0xffffffffff000000;
-    if (v17) {
+    if (__builtin_expect(!!(v17), 0)) {
         sub_1417f3990(v1->f0xe_16, local_98);
         __unknown("unlifted vcvtph2ps",   *(uint16_u *)local_98,   &v27);
         v28 = (uint32_t)f32_to_i64_trunc(as_f32((uint32_t)v27) * 255.0f) << 24;

@@ -11,7 +11,7 @@ int8_t sub_14093a500(struct s_14093a500_0 *a1)
 
     if (a1 != NULL && a1->f0x30_8 == 3) {
         v1 = (struct s_14093a500_32 *)sub_14093a530(a1->f0x9c_32);
-        if (v1 != NULL && (v1->f0x10_8 & 2) != 0) {
+        if (__builtin_expect(!!(v1 != NULL && (v1->f0x10_8 & 2) != 0), 0)) {
             return 1;
         }
     }

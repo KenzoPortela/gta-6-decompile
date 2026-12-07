@@ -29,7 +29,7 @@ int8_t class_14660a970::vf4(struct s_14004dc20_0 *a2)
     uint8_t local_44[10];
 
     v1 = (struct s_140d32160_32 *)sub_144e6ea20(a2, this->f0x10_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     if (v1->f0x30_8 != 3) {
@@ -105,7 +105,7 @@ int8_t sub_140d322b0(uint32_t a1, struct s_140d322b0_1 *a2)
     struct s_140d322b0_33 *v5;
 
     v1 = (struct s_140d322b0_32 *)sub_144da10f0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = sub_144e92640(((struct s_1404e0980_0 *)(((char *)((void *)v1)) + 288)), 13);

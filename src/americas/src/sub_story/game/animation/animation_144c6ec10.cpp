@@ -16,8 +16,8 @@ struct class_146711fd0 *sub_144c6ec10(uint64_t a1)
     v1->vt = ((struct class_146711fd0_vtbl *)((void *)&g_146711fd0));
     v1->f0xa0_64 = a1 + 64;
     v1->f0xa8_8 = v1->f0xa8_8 & 0xfc;
-    v1->f0xb0_64 = 0;
     v1->f0x98_64 = (uint64_t)&g_146712160;
+    v1->f0xb0_64 = 0;
     *(uint64_u *)(((char *)((void *)v1)) + 192) = 0x3f800000;
     *(uint64_u *)(((char *)((void *)v1)) + 200) = 0;
     *(uint64_u *)(((char *)((void *)v1)) + 208) = 0x3f80000000000000;
@@ -37,8 +37,8 @@ struct class_146711fd0 *sub_144c6ecb0(uint64_t a1, void *a2)
     v1->vt = ((struct class_146711fd0_vtbl *)((void *)&g_146711fd0));
     v1->f0xa0_64 = a1 + 64;
     v1->f0xa8_8 = v1->f0xa8_8 & 0xfc;
-    v1->f0xb0_64 = 0;
     v1->f0x98_64 = (uint64_t)&g_146712160;
+    v1->f0xb0_64 = 0;
     *(uint64_u *)(((char *)((void *)v1)) + 192) = 0x3f800000;
     *(uint64_u *)(((char *)((void *)v1)) + 200) = 0;
     *(uint64_u *)(((char *)((void *)v1)) + 208) = 0x3f80000000000000;

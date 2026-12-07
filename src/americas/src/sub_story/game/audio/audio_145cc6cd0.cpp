@@ -36,7 +36,7 @@ uint64_t class_146211010::vf58()
     }
     v7 = ((char *)(v6)) + (uint32_t)v2 * v3->f0x8_32;
     v8 = *(uint8_t *)(((char *)(v7)) + 48);
-    if (v8 == 2) {
+    if (__builtin_expect(!!(v8 == 2), 1)) {
         return ((uint64_t)(sub_144eb37f0(((void *)(sub_144eb3780(*(uint32_u *)(((char *)(v7)) + 156)) + 64)))));
     }
     if (v8 == 3) {

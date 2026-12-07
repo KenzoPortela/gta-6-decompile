@@ -31,7 +31,7 @@ void class_14651c9a0::sub_1408e9d60()
     struct class_14651c9a0 *self = this;
     uint32_t v1;
 
-    if (self->f0x9f0_32 != 0) {
+    if (__builtin_expect(!!(self->f0x9f0_32 != 0), 0)) {
         v1 = atomic_add32((uint64_t)&self->f0x9f0_32, 0x80000000);
         if (v1 != 0) {
             sub_1401784d0(((void *)(self->f0x9f8_64)));
@@ -46,7 +46,7 @@ void class_14651c9a0::sub_1408e9db0()
     struct class_14651c9a0 *self = this;
     uint32_t v1;
 
-    if (self->f0xa00_32 != 0) {
+    if (__builtin_expect(!!(self->f0xa00_32 != 0), 0)) {
         v1 = atomic_add32((uint64_t)&self->f0xa00_32, 0x80000000);
         if (v1 != 0) {
             sub_1401784d0(((void *)(self->f0xa08_64)));

@@ -12,10 +12,10 @@ int8_t sub_141354a50(uint32_t a1, uint32_t a2)
     uint8_t v3;
 
     v1 = (struct s_141354a50_32 *)sub_141668050(a1);
-    if (v1 == NULL || (v1->f0x50_8 & 0x18) == 0) {
+    if (__builtin_expect(!!(v1 == NULL || (v1->f0x50_8 & 0x18) == 0), 1)) {
         v2 = (struct s_141354a50_33 *)sub_141354a90(a2);
-        if (v2 != NULL) {
-            if ((v2->f0x50_8 & 0x18) != 0) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
+            if (__builtin_expect(!!((v2->f0x50_8 & 0x18) != 0), 1)) {
                 return 1;
             }
         }

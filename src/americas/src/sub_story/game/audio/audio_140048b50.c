@@ -7,7 +7,7 @@ void *sub_140048b50(struct s_140048b50_0 *a1)
 {
     void *v1, *v2;
 
-    if (a1->f0x24_32 == 0 && a1->f0x20_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x24_32 == 0 && a1->f0x20_32 != 0), 0)) {
         sub_140006410(a1);
     }
     v1 = (void *)a1->f0x0_64;

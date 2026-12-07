@@ -33,8 +33,8 @@ void sub_140a31c10(struct s_140a31c10_0 *a1, uint64_t a2)
         }
     } else {
         v9 = (void *)v1->f0x18_64;
-        v10 = *(ptr_u *)&g_14ab83ec0;
         v11 = v1->f0x14_32 - 1;
+        v10 = *(ptr_u *)&g_14ab83ec0;
         v12 = v11 >> 1;
         v13 = *(uint32_u *)(v9 + (v12 << 2));
         v6 = v10 + v13;

@@ -15,8 +15,8 @@ void *sub_145464da0(struct s_145464da0_0 *a1)
     uint64_t v7;
 
     v1 = a1->f0x30_8;
-    if (v1 != 3) {
-        if (v1 == 2) {
+    if (__builtin_expect(!!(v1 != 3), 1)) {
+        if (__builtin_expect(!!(v1 == 2), 1)) {
             return sub_144eb3750(a1->f0x9c_32);
         }
         a1 = NULL;

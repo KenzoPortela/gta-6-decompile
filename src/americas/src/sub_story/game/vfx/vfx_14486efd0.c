@@ -119,8 +119,8 @@ void sub_14486f470(void *a1, float a2, void *a3, void *a4)
     uint128_t local_48;
     uint128_t local_38;
 
-    v1 = *(uint128_t *)a1;
     local_58 = *(uint128_t *)a3;
+    v1 = *(uint128_t *)a1;
     local_48 = v1;
     sub_140203960(&local_48, &local_58, &local_38);
     v2 = (uint128_t)as_u32(a2);

@@ -22,7 +22,7 @@ void sub_141a40f30(void *a1)
         v5 = (uint32_t)v1 & v4;
         v6 = (void *)(v3 + (v5 << 4));
         v7 = *(uint32_u *)v6;
-        if (v7 != (uint32_t)v1) {
+        if (__builtin_expect(!!(v7 != (uint32_t)v1), 0)) {
             v8 = v7;
             while (v8 != 0) {
                 v5 = (uint32_t)(((uint64_t)v6 - v3 + 16) >> 4) & v4;
@@ -90,7 +90,7 @@ void *sub_141a41050(void *a1, void *a2)
 void sub_141a41090(uint32_t a1)
 {
     struct s_141a41090_32 *v1, *v27;
-    uint32_t v2, v3, v24, v28;
+    int32_t v2, v3, v24, v28;
     uint64_t v4, v6, v11, v15, v16, v18, v20, v21, v26, v29;
     uint128_t v5, v9;
     v256_t v7, v8, v10, v13, v14, v17, v19, v22, v23;
@@ -165,7 +165,7 @@ void sub_141a41090(uint32_t a1)
         if (v28 == 0) goto continue_b24;
         v29 = v24 & v28;
         v30 = (struct s_141a41090_33 *)(v4 + (v29 << 4));
-        if (v30->f0x0_32 != 0) {
+        if (__builtin_expect(!!(v30->f0x0_32 != 0), 0)) {
             for (;;) {
                 v29 = (uint32_t)(((v29 << 4) + (uint64_t)v25 - v4) >> 4) & v24;
                 v30 = (struct s_141a41090_33 *)(v4 + (v29 << 4));

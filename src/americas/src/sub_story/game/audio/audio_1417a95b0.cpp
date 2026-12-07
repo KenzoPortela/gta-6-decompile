@@ -15,7 +15,7 @@ void sub_1417a95b0(struct s_1417a95b0_0 *a1, uint32_t a2)
     struct class_146682388 *v10;
 
     v1 = a1->f0x4_32;
-    if (v1 >= a2) {
+    if (__builtin_expect(!!(v1 >= a2), 0)) {
         if (v1 > a2) {
             v2 = a2;
             v3 = (v2 << 9) + (v2 << 10);
@@ -28,7 +28,7 @@ void sub_1417a95b0(struct s_1417a95b0_0 *a1, uint32_t a2)
             } while (v5 != 0);
         }
     } else {
-        if (a1->f0x0_32 < a2) {
+        if (__builtin_expect(!!(a1->f0x0_32 < a2), 0)) {
             sub_145e132b0(a1, a2);
             v6 = a1->f0x4_32;
         } else {
@@ -91,8 +91,8 @@ struct class_146682388 *class_146682388::ctor()
     this->f0x8e_8 = 0;
     this->f0x98_64 = 0x3f35c28f;
     this->f0xa4_16 = 13;
-    this->f0xa0_32 = 0;
     this->f0xa6_8 = 0;
+    this->f0xa0_32 = 0;
     this->f0x148_64 = 0;
     *(v256_u *)(((char *)((void *)this)) + 296) = v256(0, 0, 0, 0);
     *(v256_u *)(((char *)((void *)this)) + 264) = v256(0, 0, 0, 0);

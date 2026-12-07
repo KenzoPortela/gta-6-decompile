@@ -94,7 +94,7 @@ void class_1465f72c0::vf10(struct s_145594c50_1 *a2)
         *(uint64_u *)v35 = v33;
         v36 = v1 + 76;
         *(uint32_u *)v36 = v34;
-        if (v33 == 0 || (this->f0x5e4_8 & 1) == 0) {
+        if (__builtin_expect(!!(v33 == 0 || (this->f0x5e4_8 & 1) == 0), 1)) {
             v37 = v34;
             v38 = (void *)((v37 << 4) + *(uint64_u *)v24);
             v39 = *(uint64_u *)v23 + (v37 << 5);

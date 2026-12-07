@@ -32,7 +32,7 @@ struct class_146638538 *class_146638538::ctor_2(struct class_146638538 *a2)
     if (v1 != NULL) {
         sub_14503e5b0(v1);
         v2 = (struct s_14503e5c0_0 *)self->f0x10_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             sub_14503e5c0(v2);
         }
     }
@@ -42,7 +42,7 @@ struct class_146638538 *class_146638538::ctor_2(struct class_146638538 *a2)
         sub_14503e5b0(v3);
     }
     v4 = (struct s_14503e5c0_0 *)self->f0x18_64;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         sub_14503e5c0(v4);
     }
     self->f0x18_64 = a2->f0x18_64;
@@ -51,43 +51,43 @@ struct class_146638538 *class_146638538::ctor_2(struct class_146638538 *a2)
         sub_14503e5b0(v5);
     }
     v6 = (struct s_14503e5c0_0 *)self->f0x20_64;
-    if (v6 != NULL) {
+    if (__builtin_expect(!!(v6 != NULL), 0)) {
         sub_14503e5c0(v6);
     }
     self->f0x20_64 = a2->f0x20_64;
     v7 = (struct s_14503e5b0_0 *)a2->f0x30_64;
-    if (v7 != NULL) {
+    if (__builtin_expect(!!(v7 != NULL), 0)) {
         sub_14503e5b0(v7);
     }
     v8 = (struct s_14503e5c0_0 *)self->f0x30_64;
-    if (v8 != NULL) {
+    if (__builtin_expect(!!(v8 != NULL), 0)) {
         sub_14503e5c0(v8);
     }
     self->f0x30_64 = a2->f0x30_64;
     v9 = (struct s_14503e5b0_0 *)a2->f0x38_64;
-    if (v9 != NULL) {
+    if (__builtin_expect(!!(v9 != NULL), 0)) {
         sub_14503e5b0(v9);
     }
     v10 = (struct s_14503e5c0_0 *)self->f0x38_64;
-    if (v10 != NULL) {
+    if (__builtin_expect(!!(v10 != NULL), 0)) {
         sub_14503e5c0(v10);
     }
     self->f0x38_64 = a2->f0x38_64;
     v11 = (struct s_14503e5b0_0 *)a2->f0x40_64;
-    if (v11 != NULL) {
+    if (__builtin_expect(!!(v11 != NULL), 0)) {
         sub_14503e5b0(v11);
     }
     v12 = (struct s_14503e5c0_0 *)self->f0x40_64;
-    if (v12 != NULL) {
+    if (__builtin_expect(!!(v12 != NULL), 0)) {
         sub_14503e5c0(v12);
     }
     self->f0x40_64 = a2->f0x40_64;
     v13 = (struct s_14503e5b0_0 *)a2->f0x48_64;
-    if (v13 != NULL) {
+    if (__builtin_expect(!!(v13 != NULL), 0)) {
         sub_14503e5b0(v13);
     }
     v14 = (struct s_14503e5c0_0 *)self->f0x48_64;
-    if (v14 != NULL) {
+    if (__builtin_expect(!!(v14 != NULL), 0)) {
         sub_14503e5c0(v14);
     }
     self->f0x48_64 = a2->f0x48_64;

@@ -15,7 +15,7 @@ void sub_1401115c0(struct s_144f1f360_0 *a1, struct s_1401115c0_1 *a2, uint32_t 
     if (v1 == NULL) {
         return;
     }
-    if ((uint8_t)sub_144f1f350(a1, a3, a5, local_78) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144f1f350(a1, a3, a5, local_78) != 0), 0)) {
         v2 = *(uint32_u *)&local_78[8];
         v3 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);
         v4 = *(uint64_u *)local_78;

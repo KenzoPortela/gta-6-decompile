@@ -37,7 +37,7 @@ void sub_1410be730(struct s_1410be730_0 *a1)
                 *(uint8_t *)v9 = 128;
             }
             v10 = v5 + 5;
-            if (!sub_overflow_s8(0, *(uint8_t *)v10)) {
+            if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v10)), 0)) {
                 *(uint8_t *)v10 = 128;
             }
             v11 = v5 + 6;
@@ -86,7 +86,7 @@ void sub_1410be730(struct s_1410be730_0 *a1)
     }
     v21 = (void *)a1 + 32;
     a1->f0x4_32 = 0;
-    if (v21 != v1 && v1 != NULL) {
+    if (__builtin_expect(!!(v21 != v1 && v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x10_64 = (uint64_t)v21;

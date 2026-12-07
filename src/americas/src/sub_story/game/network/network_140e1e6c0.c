@@ -33,7 +33,7 @@ void sub_140e1e6c0(uint32_t a1)
         *(uint64_u *)((void *)(v11 + v12) + 8) = 0x8080808080808080;
         v12 = v12 + 336;
     } while (v10 != v12);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         if (v1 != NULL) {
             sub_144d9c130(v1); return;
         }

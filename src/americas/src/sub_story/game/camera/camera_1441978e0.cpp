@@ -62,7 +62,7 @@ int32_t class_1465affd0::vf9()
                 }
             }
             v8 = this->f0x4c_32;
-            if (v8 >= 0 && v8 < (int32_t)this->f0x1c_32) {
+            if (__builtin_expect(!!(v8 >= 0 && v8 < (int32_t)this->f0x1c_32), 1)) {
                 v9 = this->f0x20_64;
                 if ((uint8_t)sub_140005970((v9 & 0xffffffffffffff00) | *(uint8_t *)(*(uint64_u *)(*(uint64_u *)(v9 + ((int64_t)v8 << 3)) + 24) + 64)) != 0) {
                     this->f0xa4_8 = (uint8_t)sub_144197c00(this);

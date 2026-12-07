@@ -11,7 +11,7 @@
 
 void sub_14021a460(struct s_14021a460_0 *a1, struct s_14021a460_1 *a2, uint64_t a3, struct s_14021a460_3 *a4)
 {
-    uint32_t v1, v2, v3, v4, v5, v6, v8, v9, v10, v11, v14, v23;
+    int32_t v1, v2, v3, v4, v5, v6, v8, v9, v10, v11, v14, v23;
     uint64_t v7, v12;
     void *v13;
     uint128_t v15, v16, v17, v18, v19, v20, v21, v22;
@@ -32,7 +32,7 @@ void sub_14021a460(struct s_14021a460_0 *a1, struct s_14021a460_1 *a2, uint64_t 
     *(uint32_u *)&local_ec[8] = 0;
     *(uint8_t *)&local_ec[4] = a3;
     v1 = a4->f0x4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return;
     }
     v2 = a2->f0x30_32;

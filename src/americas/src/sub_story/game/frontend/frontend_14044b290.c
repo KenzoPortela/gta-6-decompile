@@ -65,7 +65,7 @@ void sub_14044b290(struct s_14044b290_0 *a1, uint32_t a2)
             v29 = *(uint32_u *)v28;
             v30 = v18 + 8;
             v31 = *(uint32_u *)v30;
-            if (((v31 != 0) | (v29 == 0)) != 1) {
+            if (__builtin_expect(!!(((v31 != 0) | (v29 == 0)) != 1), 1)) {
                 v32 = (void *)sub_144d9c140(4, (uint64_t)v29 << 2);
                 v33 = v26 + 32;
                 *(ptr_u *)v33 = v32;
@@ -75,8 +75,8 @@ void sub_14044b290(struct s_14044b290_0 *a1, uint32_t a2)
                 *(uint32_u *)v27 = v29;
                 memcpy(v32, *(uint64_u *)(v18 + 16), (uint64_t)*(uint32_u *)v28 << 2);
                 v34 = *(uint64_u *)v33;
-                *(uint64_u *)v27 = *(uint64_u *)v30;
                 *(uint64_u *)v30 = 0;
+                *(uint64_u *)v27 = *(uint64_u *)v30;
                 if (v34 != 0) {
                     sub_144d9c130(v34);
                 }

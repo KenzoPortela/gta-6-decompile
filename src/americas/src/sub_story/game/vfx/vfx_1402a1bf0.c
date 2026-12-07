@@ -12,14 +12,14 @@ uint64_t sub_1402a1bf0(struct s_1402a1bf0_0 *a1, uint64_t a2)
     uint128_t v9, v15;
 
     v1 = (void *)a1->f0x8_64;
-    v2 = (uint32_t)a2;
     v3 = a2 << 1;
-    v4 = a1->f0x4_32;
+    v2 = (uint32_t)a2;
     v5 = v1 + v2 * 24;
+    v4 = a1->f0x4_32;
     v6 = *(float_u *)v5;
-    if ((uint32_t)v3 <= v4) {
+    if (__builtin_expect(!!((uint32_t)v3 <= v4), 0)) {
         v7 = (uint32_t)v3;
-        if (!(v6 > *(float_u *)(v1 + v7 * 24))) {
+        if (__builtin_expect(!!(!(v6 > *(float_u *)(v1 + v7 * 24))), 0)) {
             v7 = v2;
         }
     } else {
@@ -31,7 +31,7 @@ uint64_t sub_1402a1bf0(struct s_1402a1bf0_0 *a1, uint64_t a2)
             v7 = v8;
         }
     }
-    if ((uint32_t)v7 == (uint32_t)a2) {
+    if (__builtin_expect(!!((uint32_t)v7 == (uint32_t)a2), 1)) {
         return (uint64_t)v1;
     }
     v9 = *(uint128_u *)(v5 + 8);

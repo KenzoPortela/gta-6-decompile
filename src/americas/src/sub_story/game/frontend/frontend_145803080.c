@@ -57,7 +57,7 @@ void sub_145803080(void)
         *(uint64_u *)&g_14922df34 = 0;
         sub_140e6fb70(&g_14922df50);
     }
-    if (*(uint32_u *)&g_149235c38 != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149235c38 != 0), 0)) {
         sub_140255b80();
         *(uint32_u *)&g_14922ffa0 = 0;
         *(uint32_u *)&g_149235c40 = 0xffffffff;

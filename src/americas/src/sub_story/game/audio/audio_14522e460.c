@@ -12,7 +12,7 @@ uint64_t sub_14522e460(void *a1)
 {
     struct s_14522e460_32 *v1;
     uint64_t v2, v3, v4, v5;
-    uint32_t v6;
+    int32_t v6;
     uint64_t local_20;
     uint128_t local_18;
 
@@ -20,13 +20,13 @@ uint64_t sub_14522e460(void *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = v1->f0x0_64;
     local_20 = v3;
-    if (((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1), 0)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_20 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_20 < v4)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
-            v1 = *(ptr_u *)a1;
             v3 = local_20;
+            v1 = *(ptr_u *)a1;
         }
     }
     v6 = v1->f0x20_32;

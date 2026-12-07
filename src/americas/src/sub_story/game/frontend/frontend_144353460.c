@@ -46,8 +46,8 @@ void sub_144353580(void *a1, void *a2, void *a3, uint8_t a4, uint64_t a5, uint64
 
     v1 = *(uint128_t *)a2;
     v2 = *(uint128_t *)a6;
-    v3 = *(uint128_t *)a5;
     local_58 = *(uint128_t *)a3;
+    v3 = *(uint128_t *)a5;
     v4 = -(uint32_t)a4;
     local_68 = v3;
     local_78 = v2;

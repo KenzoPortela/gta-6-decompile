@@ -12,7 +12,7 @@ uint64_t class_146562190__vf3(uint64_t a1, uint32_t a2, uint64_t a3, uint64_t a4
     struct s_145adfd10_32 *v1;
     uint64_t v2, v5;
     void *v3, *v7;
-    uint8_t v4, v6;
+    int8_t v4, v6;
 
     v1 = *(ptr_u *)&g_14abbe040;
     v1->f0x20_64 = a3;

@@ -29,7 +29,7 @@ void sub_1458c0b30(void *a1, void *a2, void *a3)
     *(ptr_u *)local_30 = a2;
     v1 = sub_1458c0bc0(a1, local_30);
     v2 = v1 > 0 ? v1 : 0;
-    if (v1 > -1) {
+    if (__builtin_expect(!!(v1 > -1), 0)) {
         v3 = ((struct s_140007210_32 *)(*(ptr_u *)a1));
         if (v3 != NULL && v2 <= (int64_t)v3->f0x8_64) {
             *(uint32_u *)(((char *)((void *)v3)) + (v2 << 5) + 40) = *(uint32_u *)a3;

@@ -9,7 +9,7 @@
 
 void sub_14314cf30(struct s_14314cf30_0 *a1, void *a2)
 {
-    uint32_t v1, v3, v5, v6, v7, v10, v12, v13, v14, v16, v22;
+    int32_t v1, v3, v5, v6, v7, v10, v12, v13, v14, v16, v22;
     struct s_14314cf30_32 *v2;
     void *v4, *v8, *v11, *v17;
     uint128_t v9;

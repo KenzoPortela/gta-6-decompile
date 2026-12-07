@@ -17,7 +17,7 @@ int8_t sub_1416a3cd0(void *a1, uint32_t a2)
     if ((uint32_t)v1 == 0x20cda4a9 || (uint32_t)v1 == 0x38db99ac) {
         return v2;
     }
-    if ((uint32_t)v1 == 0x2e90c5d5) {
+    if (__builtin_expect(!!((uint32_t)v1 == 0x2e90c5d5), 0)) {
         return sub_144e2c670(0x58a37bc);
     }
     return 0;

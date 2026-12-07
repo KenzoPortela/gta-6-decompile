@@ -13,7 +13,7 @@ int32_t class_14631ee50::vf10()
         v2 = *(uint32_u *)(g_14aa31a7c + ((uint64_t)this->f0xa84_32 << 5)) - v1;
         v3 = (uint32_t)sub_1403220f0(this->f0xa60_32, this->f0xa6c_32);
         v4 = v2 - v3;
-        if (v2 >= v3) {
+        if (__builtin_expect(!!(v2 >= v3), 1)) {
             return sub_140322100(this->f0xa88_16, v4);
         }
     }

@@ -15,7 +15,7 @@ int32_t sub_144f23ee0(struct s_144f23ee0_0 *a1)
     uint32_t v7;
 
     v1 = (struct s_144f23ee0_32 *)sub_144f24030(a1->f0x9c_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         sub_144f23fa0(0);
     } else {
         v2 = v1->f0x38_16;
@@ -25,7 +25,7 @@ int32_t sub_144f23ee0(struct s_144f23ee0_0 *a1)
             for (;;) {
                 v4 = *(ptr_u *)(v1->f0x30_64 + (v3 << 3));
                 v5 = *(uint64_u *)(v4->f0x0_64 + 136);
-                if (v5 != (uint64_t)class_1462e68f0__vf17) {
+                if (__builtin_expect(!!(v5 != (uint64_t)class_1462e68f0__vf17), 0)) {
                     v6 = ((fn_t)v5)(v4);
                 } else {
                     v6 = class_1462e68f0__vf17((struct class_1462e68f0 *)v4);
@@ -84,7 +84,7 @@ uint64_t class_1462e68f0__vf17(struct class_1462e68f0 *self)
     uint64_t v1, v2;
 
     v1 = sub_144f24030(self->f0x9c_32);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = 0;
     } else {
         v2 = v1 + 16;

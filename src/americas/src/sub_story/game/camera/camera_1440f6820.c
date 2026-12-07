@@ -13,7 +13,7 @@ void *sub_1440f6820(struct s_1440f6820_0 *a1)
     struct s_1440f6820_32 *v4;
 
     v1 = (void *)a1->f0xf80_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         return v1;
     }
     v1 = (void *)a1->f0xf70_64;

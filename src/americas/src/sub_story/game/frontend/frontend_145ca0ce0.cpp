@@ -29,7 +29,7 @@ uint64_t class_1461b0070::vf8()
     self->f0x10_32 = self->f0xf8_32;
     self->f0xf8_32 = 1;
     v4 = (VCALL(&self->f0xf0_64, 4)(((char *)((void *)self)) + 240)   & 0xffffffffffffff00) | 1;
-    if (self->f0x10_32 != 1) {
+    if (__builtin_expect(!!(self->f0x10_32 != 1), 0)) {
         v4 = VCALL(&self->f0x8_64, 2)(((char *)((void *)self)) + 8);
     }
     return v4;

@@ -23,7 +23,7 @@ void sub_140526ed0(struct s_140526ed0_0 *a1)
     }
     a1->f0x194_32 = 0;
     v4 = a1->f0x1a4_32;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         v5 = (struct class_1461f73e0 *)a1->f0x1a8_64;
         v6 = ((uint64_t)v4 << 4) + ((uint64_t)v4 << 7);
         for (;;) {
@@ -36,7 +36,7 @@ void sub_140526ed0(struct s_140526ed0_0 *a1)
     }
     a1->f0x1a4_32 = 0;
     v8 = a1->f0x1b4_32;
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 0)) {
         v9 = (struct class_1461f73e0 *)a1->f0x1b8_64;
         v10 = ((uint64_t)v8 << 4) + ((uint64_t)v8 << 7);
         for (;;) {

@@ -19,9 +19,9 @@ void sub_144863fe0(struct s_144863fe0_0 *a1, void *a2)
     if (a1->f0x8_64 != 0) {
         v1 = *(uint32_u *)&g_149e70ce4;
         if (v1 != *(uint32_u *)&g_149e70ce0) {
+            *(uint32_u *)&g_149e70ce4 = v1 + 1;
             v2 = *(uint32_u *)&g_146d82740;
             v3 = (uint64_t)v1 << 5;
-            *(uint32_u *)&g_149e70ce4 = v1 + 1;
             *(uint32_u *)(g_149e70cf0 + v3) = v2;
             *(uint128_t *)(g_149e70d00 + v3) = *(uint128_t *)a2;
         }
@@ -89,7 +89,7 @@ void sub_1448640c0(struct s_1448640c0_0 *a1, void *a2)
 
 void sub_144864120(struct s_144864120_0 *a1, uint64_t a2)
 {
-    uint32_t v1, v3, v5, v7, v8, v9;
+    int32_t v1, v3, v5, v7, v8, v9;
     struct s_144864120_32 *v2;
     uint64_t v4, v6;
 

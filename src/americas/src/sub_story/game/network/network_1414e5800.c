@@ -16,7 +16,7 @@ int32_t sub_1414e5810(uint32_t a1)
 
     v1 = sub_140311760(a1);
     v2 = ((uint64_t)((uint32_t)sub_140311780(a1) != 0) << 2) + 20;
-    if ((uint32_t)v1 == 1) {
+    if (__builtin_expect(!!((uint32_t)v1 == 1), 1)) {
         v2 = (uint32_t)v2 + 8;
     } else if ((uint32_t)v1 == 2) {
         v2 = (uint32_t)v2 + 4;

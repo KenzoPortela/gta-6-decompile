@@ -19,7 +19,7 @@ void sub_140ee89c0(struct class_1465f49e0 *a1, void *a2, uint32_t a3)
     v7 = (void *)(v6 ? 0 : v3);
     v8 = v6 ? 0 : a3 - v5;
     memcpy(a2, v2 + v3, v5);
-    if (((v8 == 0) | (v7 == NULL)) == 0) {
+    if (__builtin_expect(!!(((v8 == 0) | (v7 == NULL)) == 0), 0)) {
         memcpy(a2 + (v5 & 0xfffffffe), v7, v8); return;
     }
     return;

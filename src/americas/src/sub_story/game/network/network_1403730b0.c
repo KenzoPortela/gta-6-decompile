@@ -23,7 +23,7 @@ void sub_1403730f0(struct s_1403730f0_0 *a1, struct s_140373130_2 *a2)
     uint8_t v1;
     uint128_t local_18;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         *(uint128_t *)a2 = 0;
     } else {
         v1 = a1->f0x482_8;

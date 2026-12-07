@@ -55,7 +55,7 @@ void sub_140d35770(void)
         return;
     }
     v2 = *(uint32_u *)&g_1492e1dbc;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         *(uint128_u *)&g_1492e287c = 0;
         return;
     }
@@ -67,7 +67,7 @@ void sub_140d35770(void)
         v4 = v3;
     }
     v5 = *(uint32_u *)&g_1492e2884;
-    if (v5 < v2) {
+    if (__builtin_expect(!!(v5 < v2), 1)) {
         v6 = v5;
     } else {
         *(uint64_u *)&g_1492e2884 = 0;
@@ -83,7 +83,7 @@ void sub_140d35770(void)
         v9 = v8;
     }
     v10 = (int32_t)v7 < 24 ? v7 : 24;
-    if (v9 >= v7) {
+    if (__builtin_expect(!!(v9 >= v7), 1)) {
         v11 = v2;
     } else {
         v12 = 0;
@@ -99,7 +99,7 @@ void sub_140d35770(void)
             if (v17 == NULL) goto continue_b16;
             v18 = *(uint32_u *)(*(uint64_u *)&g_1492e1dc0 + ((uint64_t)*(uint32_u *)&g_1492e287c << 2));
             v19 = sub_140d35ab0(*(uint64_u *)(v16 + 24), *(uint32_u *)(v16 + 32), v18);
-            if (v19 != 0) {
+            if (__builtin_expect(!!(v19 != 0), 0)) {
                 v20 = *(uint8_t *)(v19 + 8);
                 v21 = *(uint8_t *)(v19 + 9);
                 *(uint8_t *)local_43 = 1;
@@ -248,11 +248,11 @@ int32_t sub_140d35af0(struct s_140d35af0_0 *a1, uint32_t a2, void *a3)
         *(uint8_t *)a3 = 0;
     } else {
         v2 = (struct s_140d35af0_32 *)sub_144f855e0(v1);
-        if (v2 != NULL && (v2->f0x11_8 & 4) != 0) {
+        if (__builtin_expect(!!(v2 != NULL && (v2->f0x11_8 & 4) != 0), 0)) {
             return 0;
         }
         v3 = *(uint16_u *)&g_1492e2850;
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             return 0;
         }
         v4 = *(ptr_u *)&g_1492e2848;
@@ -273,7 +273,7 @@ int32_t sub_140d35af0(struct s_140d35af0_0 *a1, uint32_t a2, void *a3)
             return 0;
         }
         v10 = (struct s_140d35af0_34 *)a1->f0x20_64;
-        if (v10 == NULL) {
+        if (__builtin_expect(!!(v10 == NULL), 1)) {
             return 0;
         }
         v11 = (void *)sub_1402ec830();

@@ -25,7 +25,7 @@ void sub_14207dd90(struct s_14207dd90_0 *a1, float a2, float a3, int32_t a4, uin
     v5 = v_shuffle32x4(u128(0x3f0000003f000000, 0x3f0000003f000000), (uint128_t)*(uint32_u *)&g_149e44670, 0, 4, 2, 3);
     v6 = v2->f0x0_64;
     v7 = v3 * a4;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         sub_144d9c130(v6);
     }
     v2->f0x0_64 = 0;
@@ -102,7 +102,7 @@ void sub_14207dd90(struct s_14207dd90_0 *a1, float a2, float a3, int32_t a4, uin
             *(uint16_u *)v23 = v31 + 1;
         }
         v36 = v19 + 1;
-        if (v36 >= v3) {
+        if (__builtin_expect(!!(v36 >= v3), 0)) {
             v37 = v18 + 1;
             v38 = v37 >= a4;
             v17 = v17 + (uint32_t)v38;

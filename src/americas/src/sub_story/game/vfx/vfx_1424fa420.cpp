@@ -335,7 +335,7 @@ void sub_1424fadb0(struct s_1424fadb0_0 *a1, int32_t a2, uint64_t a3, uint128_t 
     v10 = u128(0x3, 0x2);
     do {
         v11 = v_sgt64x2(v8 ^ u128(0x8000000000000000, 0x8000000000000000), v6);
-        if (((uint8_t)~(uint32_t)v11 & 1) != 0) {
+        if (__builtin_expect(!!(((uint8_t)~(uint32_t)v11 & 1) != 0), 0)) {
             *(uint32_u *)(*(uint64_u *)(((char *)(v1)) + v9) + 3044) = 0x3f800000;
         }
         if (((uint8_t)((v_shuffle32x4(v11, v11, 2, 2, 2, 2) ^ v2) >> 32) & 1) != 0) {

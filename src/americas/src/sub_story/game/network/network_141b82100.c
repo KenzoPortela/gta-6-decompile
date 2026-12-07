@@ -43,7 +43,7 @@ void sub_141b82100(struct s_141b82100_0 *a1, void *a2)
     uint8_t local_6e[29];
 
     v1 = (struct s_141b82100_33 *)a1->f0x8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     if (v1->f0x24_8 == 0) {
@@ -68,8 +68,8 @@ void sub_141b82100(struct s_141b82100_0 *a1, void *a2)
         *(uint32_u *)&local_420[8] = v8;
         sub_145213fe0((uint8_t)v7, (uint32_t)(v7 >> 32), local_3e8);
         local_410 = *(uint64_u *)local_3e8;
-        if (v8 == 0x5be5804d) {
-            if ((uint32_t)sub_144e66270(0xffffffff) == 0) {
+        if (__builtin_expect(!!(v8 == 0x5be5804d), 1)) {
+            if (__builtin_expect(!!((uint32_t)sub_144e66270(0xffffffff) == 0), 1)) {
                 sub_14587bfd0(local_420, local_430);
             }
         } else if (v8 == 0x46938178) {
@@ -96,11 +96,11 @@ void sub_141b82100(struct s_141b82100_0 *a1, void *a2)
                     v10 = (void *)local_428;
                 } while (v11 != v12);
             }
-            if (*(uint8_t *)(a1->f0x8_64 + v6 + 49) != 0) {
+            if (__builtin_expect(!!(*(uint8_t *)(a1->f0x8_64 + v6 + 49) != 0), 0)) {
                 v13 = (void *)v9 + (int64_t)(int32_t)a1->f0x10_32 * 40;
                 if (*(uint64_u *)(v13 + 3680) != 0) {
                     *(uint8_t *)&local_6e[26] = (uint8_t)sub_140f29720(*(uint64_u *)(v13 + 3664), *(uint32_u *)(*(uint64_u *)(v13 + 3672) + 8));
-                    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+                    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
                         sub_1455db994();
                     }
                     *(uint8_t *)&local_3e8[888] = 1;
@@ -134,7 +134,7 @@ void sub_141b823e0(struct s_141b823e0_0 *a1, struct s_141b823e0_1 *a2)
 
     v1 = (void *)a2->f0x30_64;
     v2 = VCALL(v1, 20)(v1, 0);
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         a1->f0x2e8_64 = v2;
     } else if ((uint8_t)sub_140f28a00(a2->f0x30_64) != 0) {
         a1->f0x390_8 = 0;

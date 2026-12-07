@@ -45,7 +45,7 @@ uint64_t sub_1420c11c0(struct s_1420c11c0_0 *a1, uint128_t a2, struct s_1420c11c
     a1->f0x80_32 = v9 > 9 ? 0 : v9;
     v10 = (struct s_1420c11c0_34 *)sub_144e63d10(v5->f0x9c_32);
     v11 = a1->f0x88_f32;
-    if (v11 > v6) {
+    if (__builtin_expect(!!(v11 > v6), 0)) {
         v12 = as_f32((uint32_t)((uint128_t)as_u32(v6 - v11) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff))) > a3->f0x18_f32;
     } else {
         v12 = 0;
@@ -151,8 +151,8 @@ uint64_t sub_1420c11c0(struct s_1420c11c0_0 *a1, uint128_t a2, struct s_1420c11c
                                         v25 = v66;
                                     } else {
                                         v68 = a1->f0x78_f32;
-                                        v22 = v65 > v64 ? v65 : v64;
                                         v23 = v65 < v63 ? v65 : v63;
+                                        v22 = v65 > v64 ? v65 : v64;
                                         v24 = (uint128_t)as_u32(f32_max_x86(v68, v67));
                                         v25 = f32_min_x86(v68, v66);
                                     }

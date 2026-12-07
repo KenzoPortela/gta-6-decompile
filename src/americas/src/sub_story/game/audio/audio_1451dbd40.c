@@ -14,7 +14,7 @@ int8_t sub_1451dbd40(struct s_1451dbd40_0 *a1)
 
     v1 = a1->f0x3a8_f64;
     v2 = f64_unordered(v1, 0.0);
-    if (!f64_lessgreater(v1, 0.0) && !v2) {
+    if (__builtin_expect(!!(!f64_lessgreater(v1, 0.0) && !v2), 1)) {
         return 0;
     }
     if (sub_140321bf0(a1->f0x8_16) == 0) {

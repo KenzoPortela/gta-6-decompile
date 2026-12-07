@@ -11,7 +11,7 @@ int32_t sub_14135b9f0(struct s_14135b9f0_0 *a1, void *a2, uint32_t a3, uint64_t 
     uint16_t v4, v8;
     struct s_14135b9f0_32 *v7;
 
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 1)) {
         v1 = (uint64_t)a3 << 4;
         v2 = ~(uint32_t)a4;
         v3 = v2 & 0x7ff;

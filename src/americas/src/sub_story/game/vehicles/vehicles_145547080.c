@@ -33,7 +33,7 @@ void sub_145547080(struct s_145547080_0 *a1, void *a2)
     uint8_t local_ec[20];
     uint8_t local_d8[12];
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     if ((v_fcmp_une32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), *(uint128_u *)a2) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
@@ -99,7 +99,7 @@ void sub_145547080(struct s_145547080_0 *a1, void *a2)
         if (v29 == 1.0f) goto continue_b13;
         ((void (*)(FD_ANYARGS))sub_14506cc20)(a1->f0xa2_16, v27->f0x8_32,   &v30);
         v31 = sub_145547440(a1->f0xb0_64, v28);
-        if (!(v27->f0x18_f32 > as_f32((uint32_t)v31))) {
+        if (__builtin_expect(!!(!(v27->f0x18_f32 > as_f32((uint32_t)v31))), 0)) {
             v32 = ~(uint128_t)(uint32_t)-(int32_t)(v29 == 0.0f) & v30;
             v33 = *(float_u *)(local_118 + ((uint64_t)v27->f0xc_8 << 2) + 48);
             if (v33 > v27->f0x20_f32) {

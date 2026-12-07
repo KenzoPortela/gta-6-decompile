@@ -19,9 +19,9 @@ int8_t sub_1411d93d0(uint64_t a1)
 
     v1 = a1 & 0xfffffffffffffff0;
     v2 = *(ptr_u *)(v1 + 32);
-    if (v2 != NULL && (int8_t)v2->f0x9a_8 <= -1) {
+    if (__builtin_expect(!!(v2 != NULL && (int8_t)v2->f0x9a_8 <= -1), 1)) {
         v3 = 1;
-        if (*(uint8_t *)(v1 + 48) != 4 || (*(uint8_t *)(v1 + 258) & 0x10) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(v1 + 48) != 4 || (*(uint8_t *)(v1 + 258) & 0x10) == 0), 1)) {
             return v3;
         }
     }
@@ -50,7 +50,7 @@ int8_t sub_1411d93d0(uint64_t a1)
             }
         }
         v8 = v8 + 8;
-        if (v7 == v8) {
+        if (__builtin_expect(!!(v7 == v8), 1)) {
             return 0;
         }
     }

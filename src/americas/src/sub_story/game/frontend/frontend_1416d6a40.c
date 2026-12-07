@@ -111,11 +111,11 @@ void sub_1416d6a40(struct class_14663ef50 *a1, float a2, float a3, float a4, uin
                 v9 = 0;
                 v7 = 0;
             } else {
-                v10 = v1->f0x0_64;
                 v7 = (v5 + 3) & 0xfffffffffffffffc;
+                v10 = v1->f0x0_64;
                 if (v10 == 0) {
-                    v11 = *(ptr_u *)&g_14abcc310;
                     local_64 = 2;
+                    v11 = *(ptr_u *)&g_14abcc310;
                     v9 = v11->vt->vf10__purecall(v11, v7, &local_64);
                 } else {
                     v12 = *(ptr_u *)&g_14abcc310;
@@ -154,8 +154,8 @@ void sub_1416d6a40(struct class_14663ef50 *a1, float a2, float a3, float a4, uin
                 v22 = v13->f0x0_64;
                 v19 = (v17 + 3) & 0xfffffffffffffffc;
                 if (v22 == 0) {
-                    v23 = *(ptr_u *)&g_14abcc310;
                     local_64 = 2;
+                    v23 = *(ptr_u *)&g_14abcc310;
                     v21 = v23->vt->vf10__purecall(v23, v19, &local_64);
                 } else {
                     v24 = *(ptr_u *)&g_14abcc310;
@@ -194,8 +194,8 @@ void sub_1416d6a40(struct class_14663ef50 *a1, float a2, float a3, float a4, uin
                 v34 = v25->f0x0_64;
                 v31 = (v29 + 3) & 0xfffffffffffffffc;
                 if (v34 == 0) {
-                    v35 = *(ptr_u *)&g_14abcc310;
                     local_64 = 2;
+                    v35 = *(ptr_u *)&g_14abcc310;
                     v33 = v35->vt->vf10__purecall(v35, v31, &local_64);
                 } else {
                     v36 = *(ptr_u *)&g_14abcc310;
@@ -234,8 +234,8 @@ void sub_1416d6a40(struct class_14663ef50 *a1, float a2, float a3, float a4, uin
                 v46 = v37->f0x0_64;
                 v43 = (v41 + 3) & 0xfffffffffffffffc;
                 if (v46 == 0) {
-                    v47 = *(ptr_u *)&g_14abcc310;
                     local_64 = 2;
+                    v47 = *(ptr_u *)&g_14abcc310;
                     v45 = v47->vt->vf10__purecall(v47, v43, &local_64);
                 } else {
                     v48 = *(ptr_u *)&g_14abcc310;
@@ -274,8 +274,8 @@ void sub_1416d6a40(struct class_14663ef50 *a1, float a2, float a3, float a4, uin
                 v58 = v49->f0x0_64;
                 v55 = (v53 + 3) & 0xfffffffffffffffc;
                 if (v58 == 0) {
-                    v59 = *(ptr_u *)&g_14abcc310;
                     local_64 = 2;
+                    v59 = *(ptr_u *)&g_14abcc310;
                     v57 = v59->vt->vf10__purecall(v59, v55, &local_64);
                 } else {
                     v60 = *(ptr_u *)&g_14abcc310;
@@ -314,8 +314,8 @@ void sub_1416d6a40(struct class_14663ef50 *a1, float a2, float a3, float a4, uin
                 v70 = v61->f0x0_64;
                 v67 = (v65 + 3) & 0xfffffffffffffffc;
                 if (v70 == 0) {
-                    v71 = *(ptr_u *)&g_14abcc310;
                     local_64 = 2;
+                    v71 = *(ptr_u *)&g_14abcc310;
                     v69 = v71->vt->vf10__purecall(v71, v67, &local_64);
                 } else {
                     v72 = *(ptr_u *)&g_14abcc310;
@@ -354,8 +354,8 @@ void sub_1416d6a40(struct class_14663ef50 *a1, float a2, float a3, float a4, uin
                 v82 = v73->f0x0_64;
                 v79 = (v77 + 3) & 0xfffffffffffffffc;
                 if (v82 == 0) {
-                    v83 = *(ptr_u *)&g_14abcc310;
                     local_64 = 2;
+                    v83 = *(ptr_u *)&g_14abcc310;
                     v81 = v83->vt->vf10__purecall(v83, v79, &local_64);
                 } else {
                     v84 = *(ptr_u *)&g_14abcc310;
@@ -394,8 +394,8 @@ void sub_1416d6a40(struct class_14663ef50 *a1, float a2, float a3, float a4, uin
                 v94 = v85->f0x0_64;
                 v91 = (v89 + 3) & 0xfffffffffffffffc;
                 if (v94 == 0) {
-                    v95 = *(ptr_u *)&g_14abcc310;
                     local_64 = 2;
+                    v95 = *(ptr_u *)&g_14abcc310;
                     v93 = v95->vt->vf10__purecall(v95, v91, &local_64);
                 } else {
                     v96 = *(ptr_u *)&g_14abcc310;
@@ -434,8 +434,8 @@ void sub_1416d6a40(struct class_14663ef50 *a1, float a2, float a3, float a4, uin
                 v106 = v97->f0x0_64;
                 v103 = (v101 + 3) & 0xfffffffffffffffc;
                 if (v106 == 0) {
-                    v107 = *(ptr_u *)&g_14abcc310;
                     local_64 = 2;
+                    v107 = *(ptr_u *)&g_14abcc310;
                     v105 = v107->vt->vf10__purecall(v107, v103, &local_64);
                 } else {
                     v108 = *(ptr_u *)&g_14abcc310;
@@ -474,8 +474,8 @@ void sub_1416d6a40(struct class_14663ef50 *a1, float a2, float a3, float a4, uin
                 v118 = v109->f0x0_64;
                 v115 = (v113 + 3) & 0xfffffffffffffffc;
                 if (v118 == 0) {
-                    v119 = *(ptr_u *)&g_14abcc310;
                     local_64 = 2;
+                    v119 = *(ptr_u *)&g_14abcc310;
                     v117 = v119->vt->vf10__purecall(v119, v115, &local_64);
                 } else {
                     v120 = *(ptr_u *)&g_14abcc310;
@@ -514,8 +514,8 @@ void sub_1416d6a40(struct class_14663ef50 *a1, float a2, float a3, float a4, uin
                 v130 = v121->f0x0_64;
                 v127 = (v125 + 3) & 0xfffffffffffffffc;
                 if (v130 == 0) {
-                    v131 = *(ptr_u *)&g_14abcc310;
                     local_64 = 2;
+                    v131 = *(ptr_u *)&g_14abcc310;
                     v129 = v131->vt->vf10__purecall(v131, v127, &local_64);
                 } else {
                     v132 = *(ptr_u *)&g_14abcc310;
@@ -554,8 +554,8 @@ void sub_1416d6a40(struct class_14663ef50 *a1, float a2, float a3, float a4, uin
                 v142 = v133->f0x0_64;
                 v139 = (v137 + 3) & 0xfffffffffffffffc;
                 if (v142 == 0) {
-                    v143 = *(ptr_u *)&g_14abcc310;
                     local_64 = 2;
+                    v143 = *(ptr_u *)&g_14abcc310;
                     v141 = v143->vt->vf10__purecall(v143, v139, &local_64);
                 } else {
                     v144 = *(ptr_u *)&g_14abcc310;

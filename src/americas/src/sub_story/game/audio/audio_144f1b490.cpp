@@ -17,13 +17,13 @@ void class_146678a40::vf2(struct s_140014c20_0 *a2)
 
     v1 = a2->f0x8_32;
     if (v1 != 0x10004) {
-        if (v1 == 0x1000000 || v1 == 0x1000002) {
+        if (__builtin_expect(!!(v1 == 0x1000000 || v1 == 0x1000002), 0)) {
             sub_144ea36a0(((struct class_146675d60 *)(this))); return;
         }
     } else {
         v2 = (struct s_144f1b490_32 *)this->f0x8_64;
         v3 = (void *)v2->f0x40_64;
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             v4 = ((char *)(v3)) + 24;
             v5 = ((struct s_140034d40_0 *)(*(ptr_u *)(v2->f0x28_64 + 16)));
             if (v2->f0x48_8 == 1) {

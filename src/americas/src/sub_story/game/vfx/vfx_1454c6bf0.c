@@ -34,7 +34,7 @@ int32_t sub_1454c6bf0(struct s_1454c6bf0_0 *a1)
             v11 = v9 & 0x7fe0000;
             v12 = v11 == v8;
             v13 = v10 == 0;
-            if ((v10 == 0 && v11 == v8) || (v13 & v12) == 1) {
+            if (__builtin_expect(!!((v10 == 0 && v11 == v8) || (v13 & v12) == 1), 0)) {
                 v5 = v5 + 1 - (v2->f0x0_64 == 0);
             }
         continue_b7:

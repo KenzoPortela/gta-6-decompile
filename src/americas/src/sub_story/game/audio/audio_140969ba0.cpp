@@ -13,7 +13,7 @@ int8_t class_1464feab0::vf11(uint64_t a2, struct s_140969ba0_2 *a3)
 
     if (a3->f0x2b58_32 == 1) {
         v1 = (struct s_140969ba0_32 *)sub_140655950(a3->f0xb1f4_32);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             v2 = ((uint64_t)(sub_144f93d60(v1->f0x24_32, ((void *)(v1->f0x28_64)), 25)));
             if (v2 != 0) {
                 v3 = this->f0x20_32;

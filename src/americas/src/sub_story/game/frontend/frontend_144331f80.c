@@ -13,7 +13,7 @@ int32_t sub_144331f80(uint32_t a1, uint32_t a2)
     struct s_144331f80_32 *v3;
 
     v1 = sub_144da28f0(a1);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v2 = (v1 & 0xffffffffffffff00) | 1;
     } else {
         v3 = (struct s_144331f80_32 *)sub_14520f7a0(a1);

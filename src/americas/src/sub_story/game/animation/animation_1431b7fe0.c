@@ -55,8 +55,8 @@ uint64_t sub_1431b7fe0(struct s_1431b7fe0_0 *a1, uint32_t a2, uint64_t a3, uint1
         if (v18 == NULL) goto continue_b23;
         v19 = a1->f0x8_64;
         v20 = (((uint64_t)v18 >> 33) ^ (uint64_t)v18) * 0xff51afd7ed558ccd;
-        v21 = ((v20 >> 33) ^ v20) * 0xc4ceb9fe1a85ec53;
         v22 = a1->f0x0_32 - 1;
+        v21 = ((v20 >> 33) ^ v20) * 0xc4ceb9fe1a85ec53;
         v23 = ((uint32_t)(v21 >> 33) ^ (uint32_t)v21) & v22;
         v24 = (struct s_1431b7fe0_32 *)(v19 + v23 * 80);
         if (v24->f0x0_64 != 0) {
@@ -71,7 +71,7 @@ uint64_t sub_1431b7fe0(struct s_1431b7fe0_0 *a1, uint32_t a2, uint64_t a3, uint1
         v26 = v1 + 8;
         v27 = *(uint64_u *)v26;
         v18 = (void *)(uint64_t)(uint32_t)(v27 >> 32);
-        if ((((uint32_t)v27 > 16) | ((uint32_t)(v27 >> 32) == 0)) != 0) {
+        if (__builtin_expect(!!((((uint32_t)v27 > 16) | ((uint32_t)(v27 >> 32) == 0)) != 0), 0)) {
             v28 = v27;
         } else {
             if ((uint32_t)(v27 >> 32) >= 17) {

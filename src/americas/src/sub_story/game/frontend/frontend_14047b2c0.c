@@ -22,7 +22,7 @@ int8_t sub_14047b2c0(uint64_t a1, struct s_14047b2c0_1 *a2, struct s_14047b2c0_2
 
     v1 = a2->f0x10_16;
     v2 = *(uint32_u *)&g_1476d5b30;
-    if (v2 <= v1) {
+    if (__builtin_expect(!!(v2 <= v1), 1)) {
         return 0;
     }
     v3 = a2->f0x12_16;
@@ -140,8 +140,8 @@ int8_t sub_14047b2c0(uint64_t a1, struct s_14047b2c0_1 *a2, struct s_14047b2c0_2
     a2->f0x1c_f32 = v71;
     v72 = (void *)a3->f0x48_64;
     if (v71 > *(float_u *)v72) {
-        *(float_u *)v72 = v71;
         v73 = a2->f0x1c_f32;
+        *(float_u *)v72 = v71;
     } else {
         v73 = v71;
     }

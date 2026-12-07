@@ -34,7 +34,7 @@ struct class_1461a9ca0 *sub_14234d3e0(struct s_14234d3e0_0 *a1, uint32_t a2)
         if ((uint64_t)a1 != 0xffffffffffffff98) {
             v4 = (struct s_14234d3e0_32 *)atomic_cas64((uint64_t)&a1->f0x88_64, (uint64_t)v2, 0);
             v5 = v2 == v4;
-            if ((uint64_t)v2 == (v5 ? (uint64_t)v2 : (uint64_t)v4)) {
+            if (__builtin_expect(!!((uint64_t)v2 == (v5 ? (uint64_t)v2 : (uint64_t)v4)), 0)) {
                 v6 = (struct s_1456c99f0_0 *)v2->f0x18_64;
                 if (v6 != NULL) {
                     sub_1456c99f0(v6, &local_30);
@@ -56,8 +56,8 @@ struct class_1461a9ca0 *sub_14234d3e0(struct s_14234d3e0_0 *a1, uint32_t a2)
                         *(uint128_u *)&a1->f0x78_64 = 0;
                     }
                 } else {
-                    v2->f0x0_64 = v7->f0x10_64;
                     a1->f0x78_64 = 0;
+                    v2->f0x0_64 = v7->f0x10_64;
                     v11 = (struct s_14234d3e0_33 *)v2->f0x0_64;
                     if (v11 != NULL) {
                         v11->f0x18_64 = 0;

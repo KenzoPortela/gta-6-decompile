@@ -15,13 +15,13 @@ void sub_140aa6b60(struct s_140aa6b60_0 *a1, uint64_t a2)
     uint64_t local_40;
 
     v1 = (struct s_140aa6b60_32 *)a1->f0x18_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if ((v1->f0xcc_8 & 0x10) != 0) {
             v2 = (void *)v1->f0xc0_64;
             QueryPerformanceCounter(&local_40);
             v3 = local_40;
-            v4 = a1->f0x50_64;
             a1->f0x50_64 = v3;
+            v4 = a1->f0x50_64;
             v5 = (float)(int64_t)(v3 - v4) * *(float_u *)&g_149e4f5c0;
             v6 = (void *)VCALL(v2, 1)(v2);
             v7 = VCALL(v6, 9)(v6);

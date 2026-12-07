@@ -67,7 +67,7 @@ uint64_t class_1466338a0::vf7(void *a2, struct s_140724e30_0 *a3, void *a4)
             VCALL(v15, 5)(v15, local_10c, local_e8, v14 - *(uint32_u *)local_f0);
             v16 = this->f0x30_32;
             v17 = *(uint32_u *)local_10c;
-            if (v16 > 5) {
+            if (__builtin_expect(!!(v16 > 5), 0)) {
                 v18 = 0;
             } else {
                 v19 = this->f0x3c_32;

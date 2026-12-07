@@ -14,11 +14,11 @@ int8_t sub_14184a260(struct class_1463c9130 *a1, uint32_t a2)
         return 0;
     }
     v1 = a1->f0x3ac_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         a1->f0x3ac_32 = a2 + *(uint32_u *)&g_14abbef40;
     } else {
         v2 = sub_144db7770(v1);
-        if ((uint8_t)v2 != 0) {
+        if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
             return 1;
         }
     }

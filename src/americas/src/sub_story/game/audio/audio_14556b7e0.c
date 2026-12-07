@@ -32,7 +32,7 @@ uint64_t sub_14556b7e0(struct s_14556b7e0_0 *a1, void *a2)
     local_48 = v3;
     if ((uint8_t)sub_144ea88c0(&local_18, &local_28, &local_38, &local_48) != 0) {
         v4 = (uint64_t)v1->vt->vf8;
-        if (v4 != (uint64_t)class_146324a90__vf8) {
+        if (__builtin_expect(!!(v4 != (uint64_t)class_146324a90__vf8), 0)) {
             v5 = ((fn_t)v4)(v1, &local_58);
             return v5;
         }

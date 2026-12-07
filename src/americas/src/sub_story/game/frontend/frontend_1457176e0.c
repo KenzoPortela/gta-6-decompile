@@ -11,7 +11,7 @@ uint64_t sub_1457176e0(struct class_1461a3e80 *a1)
     struct s_1457176e0_32 *v2;
 
     v1 = a1->f0x148_32;
-    if (((uint8_t)v1 & 8) == 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 8) == 0), 0)) {
         return v1;
     }
     a1->f0x148_32 = v1 & 0xfffffff7;

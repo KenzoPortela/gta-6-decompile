@@ -27,7 +27,7 @@ int8_t sub_1405f30e0(uint32_t a1)
     uint8_t v1;
     struct s_1405f30e0_32 *v2;
 
-    if ((~a1 & 0x3fffff) == 0) {
+    if (__builtin_expect(!!((~a1 & 0x3fffff) == 0), 0)) {
         v1 = 0;
     } else {
         v2 = (struct s_1405f30e0_32 *)sub_144e929d0(a1);
@@ -40,11 +40,11 @@ int8_t sub_1405f3110(void *a1, uint32_t a2)
 {
     uint64_t rax;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         rax = sub_144ead9f0(a2);
         if ((uint8_t)rax != 0) {
             rax = sub_143c58970();
-            if ((uint8_t)rax == 0) {
+            if (__builtin_expect(!!((uint8_t)rax == 0), 0)) {
                 return 0;
             }
         }

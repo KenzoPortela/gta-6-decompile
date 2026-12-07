@@ -53,7 +53,7 @@ struct class_1465ed910 *class_1465ed910::ctor(struct class_1465ed910 *a2)
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
-        if (*(uint64_u *)v6 == 0) {
+        if (__builtin_expect(!!(*(uint64_u *)v6 == 0), 0)) {
             *(uint32_u *)(((char *)(v8)) + 48) = 0;
         }
         *(uint32_u *)(((char *)(v8)) + 48) = *(uint32_u *)(((char *)(v9)) - 4);

@@ -21,7 +21,7 @@ void sub_1422252e0(struct s_1422252e0_0 *a1, uint32_t a2, void *a3)
     for (;;) {
         v5 = a1->f0xf0_32;
         v6 = (void *)a1->f0x100_64;
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 0)) {
             v7 = 0;
             v8 = 0;
         } else {
@@ -104,7 +104,7 @@ void sub_1422252e0(struct s_1422252e0_0 *a1, uint32_t a2, void *a3)
         v38 = (v37 >> 16) | v37;
         v39 = v38 + 1;
         v40 = v39 >> 4;
-        if (v38 < 31) {
+        if (__builtin_expect(!!(v38 < 31), 0)) {
             v41 = v4;
             v42 = 1;
         } else {

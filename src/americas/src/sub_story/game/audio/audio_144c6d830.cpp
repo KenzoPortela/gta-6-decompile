@@ -28,8 +28,8 @@ struct class_146704a20 *class_146704a20::ctor(uint64_t a2)
     this->vt = ((struct class_146704a20_vtbl *)((void *)&g_146704a20));
     this->f0xa0_64 = a2 + 56;
     this->f0xa8_8 = this->f0xa8_8 & 0xfc;
-    this->f0xb0_64 = 0;
     this->f0x98_64 = (uint64_t)&g_14670be20;
+    this->f0xb0_64 = 0;
     *(uint128_u *)(((char *)((void *)this)) + 184) = 0;
     return this;
 }

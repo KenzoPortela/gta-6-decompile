@@ -16,7 +16,7 @@ void sub_140c19170(struct class_1465ae1d0 *a1)
 
     a1->f0x3fa_8 = a1->f0x3fa_8 & 0xfe;
     v1 = (struct s_140c19170_32 *)a1->f0x298_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = (struct s_140c19170_33 *)sub_140c19290(v1->f0x18_64);
@@ -43,7 +43,7 @@ void sub_140c19170(struct class_1465ae1d0 *a1)
     }
     if ((uint8_t)v3 != 0) {
         v7 = v2->f0x38_32;
-        if (v7 != 0) {
+        if (__builtin_expect(!!(v7 != 0), 0)) {
             a1->f0x368_32 = a1->f0x368_32 + 1;
             if (v7 == 1) {
                 a1->f0x36c_32 = 0;
@@ -65,8 +65,8 @@ void sub_140c19170(struct class_1465ae1d0 *a1)
             a1->f0x374_32 = 0;
             return;
         }
-        a1->f0x368_32 = 0;
         a1->f0x36c_32 = a1->f0x36c_32 + 1;
+        a1->f0x368_32 = 0;
     } else {
         a1->f0x368_32 = a1->f0x368_32 + 1;
         a1->f0x36c_32 = a1->f0x36c_32 + 1;

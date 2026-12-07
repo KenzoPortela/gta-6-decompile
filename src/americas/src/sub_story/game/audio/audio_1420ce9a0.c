@@ -15,14 +15,14 @@ void sub_1420ce9a0(struct s_1420ce9a0_0 *a1, struct s_1420ce9a0_1 *a2, struct s_
 
     a1->f0x0_64 = 0;
     a1->f0x8_32 = 0;
-    if ((uint8_t)sub_144e238f0(a2->f0x9c_32) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e238f0(a2->f0x9c_32) != 0), 0)) {
         v1 = a3->f0x10_32;
         if (((uint8_t)v1 & 0x40) != 0) {
             a1->f0x8_32 = 12;
         } else {
             if (((uint8_t)v1 & 1) != 0) {
-                a1->f0x8_32 = 2;
                 a1->f0x4_32 = a3->f0x2c_32;
+                a1->f0x8_32 = 2;
                 v2 = *(uint32_u *)&g_149c3a968;
                 v3 = *(uint32_u *)&g_149c3a96c;
             } else if (((uint8_t)v1 & 2) != 0) {

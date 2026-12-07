@@ -12,8 +12,8 @@ void sub_1425af970(uint8_t a1)
     uint64_t v2;
 
     if (a1 == 0) {
-        v1 = *(ptr_u *)&g_14764e850;
         *(uint32_u *)&g_146cee0b0 = *(uint32_u *)&g_146909910;
+        v1 = *(ptr_u *)&g_14764e850;
         if (v1 == NULL) {
             return;
         }
@@ -27,7 +27,7 @@ void sub_1425af970(uint8_t a1)
         if (v3 == NULL) {
             return;
         }
-        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 4))(v3)   == 0) {
+        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v3, 4))(v3)   == 0), 1)) {
             return;
         }
         v2 = 0;

@@ -22,7 +22,7 @@ uint64_t class_14631ed10::vf28(uint16_t a2)
         *(uint16_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)v2->f0x7e_8 * 0x8ad0 + 0x8ac0) + v2->f0xd4_16 * *(uint32_u *)&g_14ab73a8c + 1574) = a2;
     }
     v3 = (struct s_1459bbbd0_34 *)sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 16)));
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = *(ptr_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)v3->f0x7e_8 * 0x8ad0 + 0x8ac0);
         *(uint16_u *)(((char *)(v4)) + v3->f0xd4_16 * *(uint32_u *)&g_14ab73a8c + 1574) = a2;
         v3 = (struct s_1459bbbd0_34 *)v4;

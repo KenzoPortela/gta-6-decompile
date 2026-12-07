@@ -60,8 +60,8 @@ float sub_1453602f0(void *a1, void *a2, struct s_144f1d350_0 *a3)
     sub_144f1d2e0(a3, local_2e8, &local_2b8);
     v15 = *(uint32_u *)&local_2e8[28];
     v16 = v_shuffle32x4(0, *(uint128_u *)local_2e8, 4, 5, 2, 7);
-    *(ptr_u *)&local_2e8[8] = local_238;
     *(uint64_u *)local_2e8 = 0x800000008;
+    *(ptr_u *)&local_2e8[8] = local_238;
     *(uint64_u *)local_238 = v7;
     *(ptr_u *)&local_2c8[8] = local_1b8;
     *(uint32_u *)&local_238[8] = 0;
@@ -78,7 +78,7 @@ float sub_1453602f0(void *a1, void *a2, struct s_144f1d350_0 *a3)
     *(uint64_u *)local_2c8 = 0x1000000010;
     sub_145360620(local_2e8, local_2c8);
     v17 = *(uint32_u *)&local_2c8[4];
-    if (v17 != 0) {
+    if (__builtin_expect(!!(v17 != 0), 1)) {
         v18 = *(ptr_u *)&local_2c8[8];
         v19 = 1;
         v20 = v18;
@@ -106,7 +106,7 @@ void sub_145360620(struct s_145360620_0 *a1, struct s_145360620_1 *a2)
     uint32_t v4, v23;
     void *v5, *v7, *v8, *v16;
     uint128_t v9, v10, v11, v12, v19, v20, v21, v22;
-    int64_t v14;
+    uint64_t v14;
 
     v1 = a1->f0x4_32;
     qsort(a1->f0x8_64, (uint32_t)v1, 16, sub_142988870);
@@ -143,8 +143,8 @@ void sub_145360620(struct s_145360620_0 *a1, struct s_145360620_1 *a2)
             v14 = (uint32_t)(v1 - 2);
             v15 = (uint32_t)v13;
             for (;;) {
-                v16 = (void *)a2->f0x8_64;
                 v17 = (v14 << 4) + a1->f0x8_64;
+                v16 = (void *)a2->f0x8_64;
                 v2 = (int32_t)v15 < v13 ? (uint32_t)v15 : (uint32_t)v13;
                 for (;;) {
                     if ((int32_t)v15 <= v13) break;
@@ -170,7 +170,7 @@ void sub_145360620(struct s_145360620_0 *a1, struct s_145360620_1 *a2)
         }
     }
     v23 = a2->f0x4_32;
-    if (v23 < (uint32_t)v2 && a2->f0x0_32 < (uint32_t)v2) {
+    if (__builtin_expect(!!(v23 < (uint32_t)v2 && a2->f0x0_32 < (uint32_t)v2), 0)) {
         if (v23 != 0) {
             memcpy(0, a2->f0x8_64, (uint64_t)v23 << 4);
         }

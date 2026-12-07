@@ -24,7 +24,7 @@ void sub_14021a940(struct s_14021a940_0 *a1, struct s_14021a940_1 *a2, uint64_t 
     uint8_t local_f8[10];
     uint8_t local_ec[12];
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         a3 = (uint32_t)a3;
     }
@@ -32,7 +32,7 @@ void sub_14021a940(struct s_14021a940_0 *a1, struct s_14021a940_1 *a2, uint64_t 
     *(uint8_t *)&local_ec[5] = 0;
     *(uint32_u *)&local_ec[8] = 0;
     *(uint8_t *)&local_ec[4] = a3;
-    if (a4->f0x4_32 == 0) {
+    if (__builtin_expect(!!(a4->f0x4_32 == 0), 1)) {
         return;
     }
     v1 = (void *)a2 + 72;
@@ -118,7 +118,7 @@ void sub_14021a940(struct s_14021a940_0 *a1, struct s_14021a940_1 *a2, uint64_t 
                 goto continue_b18;
             }
         } else {
-            if (v8 != a2->f0x70_32) {
+            if (__builtin_expect(!!(v8 != a2->f0x70_32), 1)) {
                 a3 = (uint32_t)a3;
                 goto continue_b18;
             }

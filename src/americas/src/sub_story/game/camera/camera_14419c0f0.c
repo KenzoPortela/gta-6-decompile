@@ -12,7 +12,7 @@ uint64_t sub_14419c0f0(void)
     uint64_t v3;
 
     v1 = (struct s_14419c0f0_32 *)sub_145073c10();
-    if (v1->f0xbfc_16 == 0) {
+    if (__builtin_expect(!!(v1->f0xbfc_16 == 0), 0)) {
         return sub_14520d610();
     }
     if (v1->f0xc08_64 == 0) {

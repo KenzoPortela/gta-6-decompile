@@ -14,7 +14,7 @@ int32_t sub_141b46ba0(uint32_t a1, struct s_141b46bf0_0 *a2)
     struct s_141b46ba0_32 *v2;
     struct s_141b46ba0_33 *v3;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v1 = (rsi & 0xffffffffffffff00) | 1;
         if (a1 == 1) {
             v2 = (struct s_141b46ba0_32 *)sub_141b46bf0(a2);

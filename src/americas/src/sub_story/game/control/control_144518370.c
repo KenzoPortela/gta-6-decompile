@@ -49,8 +49,8 @@ void sub_144518370(struct s_144518370_0 *a1, uint32_t a2, int32_t a3, uint32_t a
                     v2 = 0;
                     v3 = 0;
                 } else {
-                    v12 = (struct s_144518370_34 *)v7->f0x10_64;
                     v13 = a3 + ((uint64_t)a2 << 32);
+                    v12 = (struct s_144518370_34 *)v7->f0x10_64;
                     v14 = v11;
                     v15 = v12;
                     do {

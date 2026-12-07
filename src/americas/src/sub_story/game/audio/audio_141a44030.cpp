@@ -14,7 +14,7 @@ uint128_t class_1463536a0::vf36(uint8_t a2)
     this->f0x214_32 = 0xffffffff;
     this->f0x21e_8 = this->f0x21e_8 & 0xf0;
     this->f0xf8_16 = 0;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         this->f0x21c_8 = 0;
     }
     return v1;

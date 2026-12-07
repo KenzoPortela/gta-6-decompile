@@ -9,7 +9,7 @@ void sub_14016b560(int32_t a1)
     uint32_t v3, v4, v5, v6, v8, v9, v10, v11, v15;
     bool v12;
 
-    if (a1 <= -1) {
+    if (__builtin_expect(!!(a1 <= -1), 1)) {
         return;
     }
     v1 = (uint32_t)a1;

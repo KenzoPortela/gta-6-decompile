@@ -11,13 +11,13 @@ int8_t sub_140686490(struct s_140686490_0 *a1, uint16_t a2)
     uint64_t v2;
     uint8_t v3;
 
-    if (a1 == NULL || (a1->f0x54_8 & 0x10) == 0) {
+    if (__builtin_expect(!!(a1 == NULL || (a1->f0x54_8 & 0x10) == 0), 1)) {
         if (a2 != 0) {
             v1 = *(ptr_u *)&g_14ab83d78;
             v2 = sub_144f1ba00(v1->f0xc_32, v1->f0x10_64, a2);
             if (v2 != 0) {
                 v3 = 1;
-                if ((*(uint8_t *)(v2 + 52) & 0x40) != 0 || (*(uint8_t *)(v2 + 66) & 1) != 0) {
+                if (__builtin_expect(!!((*(uint8_t *)(v2 + 52) & 0x40) != 0 || (*(uint8_t *)(v2 + 66) & 1) != 0), 1)) {
                     return v3;
                 }
             }

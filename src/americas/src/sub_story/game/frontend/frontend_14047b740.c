@@ -31,7 +31,7 @@ void sub_14047b740(struct s_14047b740_0 *a1, uint32_t a2)
         v11 = v11 + 720;
     } while (v9 != v11);
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;

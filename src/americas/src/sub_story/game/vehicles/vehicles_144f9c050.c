@@ -15,9 +15,9 @@ int8_t sub_144f9c070(uint8_t a1, uint8_t a2)
 {
     uint64_t rax;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         rax = (rax & 0xffffffffffffff00) | 1;
-        if ((a2 & 1) == 0) {
+        if (__builtin_expect(!!((a2 & 1) == 0), 1)) {
             return rax;
         }
     }

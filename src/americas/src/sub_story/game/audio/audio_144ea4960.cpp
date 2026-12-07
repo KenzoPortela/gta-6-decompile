@@ -14,7 +14,7 @@ void class_146675920::vf2(struct s_140014c20_0 *a2)
     uint32_t local_2c;
     uint8_t local_28[12];
 
-    if (a2->f0x8_32 != 0x10003) {
+    if (__builtin_expect(!!(a2->f0x8_32 != 0x10003), 1)) {
         return;
     }
     sub_144ea49f0(((struct s_140034d40_0 *)(*(uint64_u *)(*(uint64_u *)(this->f0x8_64 + 40) + 16))), this->f0x30_32, 1);

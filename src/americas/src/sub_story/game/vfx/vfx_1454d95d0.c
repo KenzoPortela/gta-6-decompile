@@ -6,7 +6,7 @@
 
 struct class_1462feb60 *class_146696f80__vf9(struct class_146696f80 *self, struct class_1462feb60 *a2, uint8_t a3)
 {
-    if (a3 == 255) {
+    if (__builtin_expect(!!(a3 == 255), 0)) {
         self = NULL;
     }
     a2->vt = (void *)&g_1462feb60;

@@ -45,7 +45,7 @@ void class_146636410::dtor()
     this->vt = ((struct class_146636410_vtbl *)((void *)&g_146636410));
     v1 = (void *)this->f0x78_64;
     v2 = this->f0x80_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         do {
             v3 = ((struct class_146568df0 *)(*(ptr_u *)(((char *)(v1)) + (v2 << 3) - 8)));
             if (v3 != NULL) {
@@ -55,7 +55,7 @@ void class_146636410::dtor()
         } while (v2 != 0);
         v1 = (void *)this->f0x78_64;
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v4 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v4->vt->vf12__purecall(v4, v1);
     }

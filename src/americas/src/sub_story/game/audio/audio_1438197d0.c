@@ -15,7 +15,7 @@ void sub_1438197d0(struct s_1438197d0_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
         return;
     }
     v2 = a4 - 2;
-    if (v2 > 1) {
+    if (__builtin_expect(!!(v2 > 1), 1)) {
         if (a4 == 1) {
             a1->f0x810_32 = a2;
             a1->f0x814_32 = a3 + v1->f0xc_32;

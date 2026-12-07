@@ -17,7 +17,7 @@ uint64_t sub_142137390(struct s_1405f0ff0_0 *a1, void *a2, struct s_142137390_2 
     v1 = (struct class_146719cb0 *)sub_144d9c140(8, 40);
     v2 = a3->f0x0_64;
     v3 = (struct class_14633d7c0 *)a3->f0x8_64;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 1)) {
         v4 = *(uint64_u *)a2;
         v1->f0x10_64 = v4 == 0 ? v4 : v4 + 256;
         v1->f0x18_64 = v2;

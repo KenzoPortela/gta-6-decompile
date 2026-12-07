@@ -9,7 +9,7 @@ void sub_140059dd0(struct s_140059dd0_0 *a1)
 {
     int64_t v1, v2;
 
-    if ((int32_t)a1->f0x25c_32 >= 1) {
+    if (__builtin_expect(!!((int32_t)a1->f0x25c_32 >= 1), 0)) {
         v1 = 0;
         do {
             sub_144e59e70(*(uint64_u *)&g_14a923120, *(uint16_u *)((void *)a1 + (v1 << 1) + 600));

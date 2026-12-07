@@ -50,13 +50,13 @@ int8_t class_1464758d0::vf4(struct s_14002dec0_36 *a2)
     }
     v5 = *(uint32_u *)(sub_144edcaf0(((void *)(v2))) + 12);
     v6 = v4->f0xc_32;
-    if (v4->f0x8_8 != 1) {
+    if (__builtin_expect(!!(v4->f0x8_8 != 1), 0)) {
         v7 = v6 < v5;
     } else {
         v7 = v6 <= v5;
     }
     v8 = v4->f0x10_32;
-    if (v4->f0x9_8 != 1) {
+    if (__builtin_expect(!!(v4->f0x9_8 != 1), 0)) {
         v9 = v5 < v8;
     } else {
         v9 = v5 <= v8;

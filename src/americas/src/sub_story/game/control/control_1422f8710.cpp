@@ -22,7 +22,7 @@ uint64_t sub_1422f8710(struct class_1461ab020 *a1, void *a2)
             } else {
                 local_14 = v1;
                 v4 = VCALL(&v2->f0x10_64, 1)(((char *)((void *)v2)) + 16, &local_14);
-                if (v4 != 0) {
+                if (__builtin_expect(!!(v4 != 0), 0)) {
                     a1 = (struct class_1461ab020 *)v4;
                     return (uint64_t)a1;
                 }

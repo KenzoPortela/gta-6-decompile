@@ -16,8 +16,8 @@ void sub_140007de0(void *a1, void *a2, void *a3, struct s_14006e3d0_0 *a4)
     local_48 = (uint64_t)a1;
     sub_14006e3d0(a4, local_40, &local_48);
     v1 = *(uint32_u *)&local_40[12];
-    v2 = v1 & 0xf;
     v3 = v1 >> 4;
+    v2 = v1 & 0xf;
     if (*(uint8_t *)&local_40[16] == 1) {
         v4 = v2 * 112 + (v3 * 1808 + *(uint64_u *)local_40);
         v5 = (struct s_140007de0_32 *)(v4 + 24);
@@ -33,12 +33,12 @@ void sub_140007de0(void *a1, void *a2, void *a3, struct s_14006e3d0_0 *a4)
         v5 = (struct s_140007de0_32 *)(v6 + 24);
         v7 = *(uint32_u *)(v6 + 120);
         *(ptr_u *)a3 = v5;
-        if (v7 != -1) {
+        if (__builtin_expect(!!(v7 != -1), 0)) {
             sub_14006e3d0(a4, local_40, &local_48);
             v8 = *(uint32_u *)&local_40[12];
             v9 = v8 & 0xf;
             v10 = v8 >> 4;
-            if (*(uint8_t *)&local_40[16] != 0) {
+            if (__builtin_expect(!!(*(uint8_t *)&local_40[16] != 0), 0)) {
                 v11 = *(ptr_u *)local_40;
                 v12 = v9 * 112 + (v10 * 1808 + (uint64_t)v11);
                 *(ptr_u *)(v12 + 16) = a1;

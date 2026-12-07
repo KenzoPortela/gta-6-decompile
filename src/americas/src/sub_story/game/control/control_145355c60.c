@@ -130,7 +130,7 @@ int32_t sub_145355c60(void *a1, struct s_145355c60_1 *a2, struct s_145355c60_2 *
             }
             v70 = v30->f0x188_64;
             if (((uint32_t)(v64 >> 32) & (uint32_t)v70) != 0) {
-                if (((uint8_t)v70 & 1) == 0) {
+                if (__builtin_expect(!!(((uint8_t)v70 & 1) == 0), 0)) {
                     v71 = v69;
                     v72 = v29;
                     v69 = v69 + 1;
@@ -143,7 +143,7 @@ int32_t sub_145355c60(void *a1, struct s_145355c60_1 *a2, struct s_145355c60_2 *
             }
             v73 = v30->f0x190_64;
             if (((uint32_t)(v64 >> 64) & (uint32_t)v73) != 0) {
-                if (((uint8_t)v73 & 1) == 0) {
+                if (__builtin_expect(!!(((uint8_t)v73 & 1) == 0), 0)) {
                     v74 = v69;
                     v75 = v29;
                     v69 = v69 + 1;
@@ -156,7 +156,7 @@ int32_t sub_145355c60(void *a1, struct s_145355c60_1 *a2, struct s_145355c60_2 *
             }
             v76 = v30->f0x198_64;
             if (((uint32_t)(v64 >> 96) & (uint32_t)v76) != 0) {
-                if (((uint8_t)v76 & 1) == 0) {
+                if (__builtin_expect(!!(((uint8_t)v76 & 1) == 0), 0)) {
                     v77 = v69;
                     v78 = v29;
                     v69 = v69 + 1;
@@ -169,7 +169,7 @@ int32_t sub_145355c60(void *a1, struct s_145355c60_1 *a2, struct s_145355c60_2 *
             }
             v79 = v30->f0x1a0_64;
             v80 = v49 & v56 & v60 & (v_fcmp_olt32x4(v62, v36) & v_fcmp_olt32x4(v65, v38)) & v_fcmp_olt32x4(v66, v42);
-            if (((uint32_t)v80 & (uint32_t)v79) != 0) {
+            if (__builtin_expect(!!(((uint32_t)v80 & (uint32_t)v79) != 0), 0)) {
                 v81 = *(uint128_t *)&local_11b8[48];
                 if (((uint8_t)v79 & 1) == 0) {
                     v82 = v69;
@@ -230,10 +230,10 @@ int32_t sub_145355c60(void *a1, struct s_145355c60_1 *a2, struct s_145355c60_2 *
             }
             v95 = v30->f0x1c0_64;
             v96 = v81 & (v92 & v91) & (v_fcmp_olt32x4(v53, v36) & v_fcmp_olt32x4(v43, v38)) & v_fcmp_olt32x4(v44, v42);
-            if (((uint32_t)v96 & (uint32_t)v95) != 0) {
+            if (__builtin_expect(!!(((uint32_t)v96 & (uint32_t)v95) != 0), 1)) {
                 v97 = *(uint128_t *)&local_11b8[112];
                 v98 = *(uint128_t *)&local_11b8[96];
-                if (((uint8_t)v95 & 1) == 0) {
+                if (__builtin_expect(!!(((uint8_t)v95 & 1) == 0), 1)) {
                     v99 = v69;
                     v100 = v29;
                     v69 = v69 + 1;
@@ -293,7 +293,7 @@ int32_t sub_145355c60(void *a1, struct s_145355c60_1 *a2, struct s_145355c60_2 *
             v16 = v97 & v108 & v98;
             v112 = v16 & (v_fcmp_olt32x4(v63, v36) & v_fcmp_olt32x4(v54, v38)) & v_fcmp_olt32x4(v45, v42);
             if (((uint32_t)v112 & (uint32_t)v111) != 0) {
-                if (((uint8_t)v111 & 1) == 0) {
+                if (__builtin_expect(!!(((uint8_t)v111 & 1) == 0), 0)) {
                     v113 = v69;
                     v114 = v29;
                     v69 = v69 + 1;

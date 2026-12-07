@@ -82,7 +82,7 @@ void sub_14139c0d0(struct s_14139c0d0_0 *a1, uint8_t a2, uint64_t a3, uint64_t a
         v17 = *(uint32_u *)(g_146698ff8 + ((int64_t)v16 << 2));
     }
     v18 = ((uint32_t (*)(FD_ANYARGS))VCALL(v15, 4))(v15, v17);
-    if (v18 == -1) {
+    if (__builtin_expect(!!(v18 == -1), 0)) {
         v15 = NULL;
     }
     *(ptr_u *)local_128 = v15;

@@ -91,8 +91,8 @@ void sub_1432ee2a0(uint32_t a1, struct s_1432ee2a0_1 *a2, void *a3, struct s_143
         return;
     }
     v1 = (void *)a5;
-    v2 = *(float_u *)a3;
     v3 = (uint64_t)a1 << 5;
+    v2 = *(float_u *)a3;
     do {
         v4 = a2->f0x4_f32;
         if (v2 > v4 * v4) goto continue_b7;

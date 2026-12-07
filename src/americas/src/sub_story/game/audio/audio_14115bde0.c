@@ -16,7 +16,7 @@ void sub_14115bde0(struct s_14115bde0_0 *a1, struct s_14115bde0_1 *a2, struct s_
     uint16_t local_e8;
 
     v1 = a2->f0x8c_32;
-    if (v1 < a1->f0x8c_32) {
+    if (__builtin_expect(!!(v1 < a1->f0x8c_32), 0)) {
         v2 = *(v256_u *)a2;
         v3 = (void *)a2 + 32;
         v4 = *(v256_u *)v3;
@@ -26,7 +26,7 @@ void sub_14115bde0(struct s_14115bde0_0 *a1, struct s_14115bde0_1 *a2, struct s_
         v8 = *(v256_u *)v7;
         v9 = a2->f0x80_64;
         v10 = a2->f0x88_16;
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 1)) {
             sub_1455db994();
         }
         v11 = a2->f0xac_16;
@@ -62,7 +62,7 @@ void sub_14115bde0(struct s_14115bde0_0 *a1, struct s_14115bde0_1 *a2, struct s_
     } else {
         v20 = v1;
     }
-    if (a3->f0x8c_32 >= v20) {
+    if (__builtin_expect(!!(a3->f0x8c_32 >= v20), 1)) {
         return;
     }
     v21 = *(v256_u *)a3;
@@ -74,7 +74,7 @@ void sub_14115bde0(struct s_14115bde0_0 *a1, struct s_14115bde0_1 *a2, struct s_
     v27 = *(v256_u *)v26;
     v28 = a3->f0x80_64;
     v29 = a3->f0x88_16;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 1)) {
         sub_1455db994();
     }
     v30 = a3->f0xac_16;
@@ -88,12 +88,12 @@ void sub_14115bde0(struct s_14115bde0_0 *a1, struct s_14115bde0_1 *a2, struct s_
     v36 = (void *)a2 + 64;
     v37 = *(v256_u *)v36;
     v38 = (void *)a2 + 96;
-    *(v256_u *)v26 = *(v256_u *)v38;
     *(v256_u *)v24 = v37;
+    *(v256_u *)v26 = *(v256_u *)v38;
     *(v256_u *)v22 = v35;
     *(v256_u *)a3 = v33;
-    a3->f0x88_16 = a2->f0x88_16;
     a3->f0x80_64 = a2->f0x80_64;
+    a3->f0x88_16 = a2->f0x88_16;
     a3->f0x8a_16 = a2->f0x8a_16;
     a3->f0xac_16 = a2->f0xac_16;
     *(v256_u *)&a3->f0x8c_32 = *(v256_u *)&a2->f0x8c_32;

@@ -14,11 +14,11 @@ int8_t sub_1406044e0(void)
     uint8_t v1;
     uint32_t v2, v3;
 
-    if ((uint8_t)sub_140229100() == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140229100() == 0), 0)) {
         v1 = 0;
     } else {
         v2 = *(uint32_u *)&g_147c742b8;
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             v1 = 1;
         } else {
             v3 = *(uint32_u *)&g_147c743c0;

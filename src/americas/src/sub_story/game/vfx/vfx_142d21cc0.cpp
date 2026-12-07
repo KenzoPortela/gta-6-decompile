@@ -310,8 +310,8 @@ void class_14636ece0::vf53(struct s_142d22040_1 *a2)
         *(ptr_u *)(v6 + 32) = &local_128;
     }
     *(ptr_u *)&local_d9[65] = (void *)sub_142d22890;
-    *(ptr_u *)&local_d9[73] = (void *)sub_1405591b0;
     *(ptr_u *)&local_d9[81] = (void *)sub_140004380;
+    *(ptr_u *)&local_d9[73] = (void *)sub_1405591b0;
     v7 = (uint64_t)local_71 & 0xfffffffffffffff0;
     if (v7 == 0) {
         *(ptr_u *)&local_71[65] = (void *)sub_142d22920;

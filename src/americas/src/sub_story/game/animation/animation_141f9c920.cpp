@@ -23,7 +23,7 @@ uint64_t class_14626f710::vf120()
         return ((uint64_t)(sub_14060d320(((struct class_14626b050 *)(this)))));
     }
     v2 = (struct s_141f9c920_33 *)sub_144f03110(v1->f0x9c_32);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return ((uint64_t)(sub_14060d320(((struct class_14626b050 *)(this)))));
     }
     v3 = v2->f0x50_32;

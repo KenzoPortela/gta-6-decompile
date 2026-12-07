@@ -8,7 +8,7 @@ int8_t class_1462bef30::vf2(struct s_140003340_34 *a2)
     uint64_t v1;
     uint8_t v2;
 
-    if (a2->f0x10_32 == this->f0x10_32) {
+    if (__builtin_expect(!!(a2->f0x10_32 == this->f0x10_32), 0)) {
         v1 = memcmp(((char *)((void *)a2)) + 160, ((char *)((void *)this)) + 160, 96);
         v2 = (uint32_t)v1 == 0;
     } else {

@@ -68,7 +68,7 @@ int32_t class_1465210e0::vf12(struct s_140025f40_2 *a2, struct s_140123730_33 *a
             v27 = a3->f0x8_16;
             v28 = *(uint32_u *)local_164;
             v29 = (void *)a3->f0x0_64;
-            if (v27 == a3->f0xa_16) {
+            if (__builtin_expect(!!(v27 == a3->f0xa_16), 0)) {
                 *(ptr_u *)&local_164[28] = self;
                 local_16c = v23;
                 v30 = (uint64_t)v27 << 2;

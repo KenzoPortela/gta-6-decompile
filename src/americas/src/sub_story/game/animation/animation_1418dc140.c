@@ -21,7 +21,7 @@ void sub_1418dc140(struct s_1418dc140_0 *a1, uint32_t a2, uint32_t a3)
     }
     v5 = (uint64_t)a3 << 2;
     memcpy(v2, v1, v5);
-    if (a3 != a2) {
+    if (__builtin_expect(!!(a3 != a2), 0)) {
         v6 = v3 - v5;
         v7 = concat256_128(__clobbered_ymm4h, __clobbered_xmm4);
         v8 = v_eq32x8(v7, v7);

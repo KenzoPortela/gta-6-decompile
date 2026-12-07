@@ -14,7 +14,7 @@ int8_t sub_1424f78c0(struct s_1424f78c0_0 *a1, uint8_t a2)
     v1 = a1->f0x20_32;
     v2 = *(uint32_u *)(*(uint64_u *)&g_146dc9bc0 + 104);
     if ((a2 & 4) != 0) {
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             v3 = v1 - 1;
             v4 = ((v2 >> 16) ^ v2) * 0x85ebca6b;
             v5 = ((v4 >> 13) ^ v4) * 0xc2b2ae35;

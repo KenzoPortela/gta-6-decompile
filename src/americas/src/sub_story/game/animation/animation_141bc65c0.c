@@ -15,7 +15,7 @@
 
 void sub_141bc65c0(struct s_141bc65c0_0 *a1)
 {
-    uint16_t v1, v2, v3, v10, v15;
+    int16_t v1, v2, v3, v10, v15;
     void *v4, *v7, *v8, *v14, *v16, *v17, *v19, *v20, *v21, *v23, *v25;
     uint64_t v5, v6, v9, v11, v12, v13, v18, v24, v26, v27;
     uint32_t v22;
@@ -94,8 +94,8 @@ void sub_141bc65c0(struct s_141bc65c0_0 *a1)
         *(uint32_u *)v21 = 0;
         v22 = *(uint32_u *)(v19 - 4);
         if (v22 == 0) goto continue_b28;
-        v23 = *(ptr_u *)v19;
         v24 = (uint64_t)v22 << 2;
+        v23 = *(ptr_u *)v19;
         v25 = v20 - 8;
         if (*(uint32_u *)v25 < v22) {
             v26 = *(uint64_u *)v20;
@@ -106,7 +106,7 @@ void sub_141bc65c0(struct s_141bc65c0_0 *a1)
             *(uint32_u *)v25 = 0;
             v27 = sub_144d9c140(4, v24);
             *(uint64_u *)v20 = v27;
-            if (v27 == 0) {
+            if (__builtin_expect(!!(v27 == 0), 1)) {
                 __trap("bp");
             }
             *(uint32_u *)v25 = v22;
@@ -122,7 +122,7 @@ void sub_141bc65c0(struct s_141bc65c0_0 *a1)
 
 void sub_141bc67c0(struct s_141bc67c0_0 *a1)
 {
-    uint16_t v1, v2, v3, v7, v12, v13, v18, v21, v22, v24, v29, v30;
+    int16_t v1, v2, v3, v7, v12, v13, v18, v21, v22, v24, v29, v30;
     struct s_141bc67c0_32 *v4, *v6;
     uint64_t v5, v9, v10, v14, v16, v20, v23, v26, v27, v31, v32, v35;
     void *v8, *v11, *v17, *v25, *v28, *v33, *v34;
@@ -230,7 +230,7 @@ void sub_141bc67c0(struct s_141bc67c0_0 *a1)
                 }
             }
             v30 = v19->f0x18_16;
-            if (v15->f0x18_16 != v30) {
+            if (__builtin_expect(!!(v15->f0x18_16 != v30), 0)) {
                 v15->f0x18_16 = v30;
                 v15->f0x1a_16 = v30;
                 if (v30 == 0) {
@@ -242,7 +242,7 @@ void sub_141bc67c0(struct s_141bc67c0_0 *a1)
                 v32 = 0;
                 do {
                     v33 = (void *)(v23 + v32);
-                    if (v33 != NULL) {
+                    if (__builtin_expect(!!(v33 != NULL), 0)) {
                         *(uint32_u *)v33 = 0;
                         *(uint64_u *)(v33 + 16) = 0;
                         *(uint32_u *)(v33 + 24) = 0;
@@ -274,8 +274,8 @@ void sub_141bc67c0(struct s_141bc67c0_0 *a1)
             }
         }
     continue_b39:
-        v19 = (void *)v19 + 32;
         v15 = (void *)v15 + 32;
+        v19 = (void *)v19 + 32;
     } while ((uint64_t)v19 != v20);
     return;
 }

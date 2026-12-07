@@ -13,7 +13,7 @@ int32_t sub_1455bac80(struct s_1455bac80_0 *a1, uint128_t a2, uint64_t a3)
     uint8_t v7;
 
     v1 = a1->f0x1d8_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = (void *)a1->f0x1d0_64;
@@ -25,7 +25,7 @@ int32_t sub_1455bac80(struct s_1455bac80_0 *a1, uint128_t a2, uint64_t a3)
         while (*(uint64_u *)(v3 + (v6 << 3)) != a3) {
             r11 = (r11 & 0xffffffffffffff00) | 1;
             if ((v7 & 1) != 0) goto continue_b6;
-            if (*(float_u *)(v4 + (v6 << 2)) > v5) {
+            if (__builtin_expect(!!(*(float_u *)(v4 + (v6 << 2)) > v5), 0)) {
                 v2 = v6;
             } else {
                 r11 = 0;

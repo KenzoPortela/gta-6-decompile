@@ -109,12 +109,12 @@ L_b22:
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v28, 3))(v28, 0x3d173d91)   == 0) goto continue_b32;
         v29 = (struct s_14120a580_1 *)sub_143680dc0(v28->f0x8_32);
         if (v29 == NULL) goto continue_b32;
-        if (v14 != 0 && a1->f0x28_8 == 0) {
+        if (__builtin_expect(!!(v14 != 0 && a1->f0x28_8 == 0), 0)) {
             sub_14120a580(&local_70, v29);
             if (local_70 == v14) goto continue_b32;
         }
         v30 = v26 + v27->f0x8_f32;
-        if (v30 >= v24) {
+        if (__builtin_expect(!!(v30 >= v24), 1)) {
             return (void *)v28;
         }
         v26 = v30;

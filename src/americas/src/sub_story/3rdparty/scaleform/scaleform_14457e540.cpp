@@ -54,7 +54,7 @@ uint64_t class_146633790::vf7(uint64_t a2, struct s_140724e30_0 *a3, void *a4)
     }
     v14 = *(uint32_u *)&local_108[4];
     v15 = (~(v4 >> 31) & v4) + local_120;
-    if (v14 < v15) {
+    if (__builtin_expect(!!(v14 < v15), 0)) {
         return (uint32_t)v13;
     }
     v16 = this->f0x28_32;
@@ -63,11 +63,11 @@ uint64_t class_146633790::vf7(uint64_t a2, struct s_140724e30_0 *a3, void *a4)
     local_128 = v17;
     v19 = v16 - v6;
     v20 = (~v18 & v6) + v19;
-    if (v17 < v20) {
+    if (__builtin_expect(!!(v17 < v20), 0)) {
         return (uint32_t)v13;
     }
     v21 = v12 + v19;
-    if (v21 < 0) {
+    if (__builtin_expect(!!(v21 < 0), 0)) {
         return (uint32_t)v13;
     }
     v22 = v15 >> 31;
@@ -83,8 +83,8 @@ uint64_t class_146633790::vf7(uint64_t a2, struct s_140724e30_0 *a3, void *a4)
     *(uint32_u *)&local_c8[24] = 0;
     *(uint128_u *)&local_c8[32] = 0;
     VCALL(v26, 1)(v26, local_c8);
-    v28 = *(ptr_u *)*(uint64_u *)&local_11c[12];
     *(uint64_u *)&local_11c[4] = *(uint64_u *)*(uint64_u *)&local_11c[4];
+    v28 = *(ptr_u *)*(uint64_u *)&local_11c[12];
     v29 = (void *)VCALL(v28, 37)(v28);
     v30 = (void *)VCALL(v29, 18)(v29);
     v31 = *(uint64_u *)&local_11c[4];
@@ -95,7 +95,7 @@ uint64_t class_146633790::vf7(uint64_t a2, struct s_140724e30_0 *a3, void *a4)
     *(uint128_u *)&local_f8[32] = 0;
     VCALL(v30, 1)(v30, local_f8);
     v32 = local_124;
-    if (v23 <= v32) {
+    if (__builtin_expect(!!(v23 <= v32), 0)) {
         return (uint32_t)v32;
     }
     v33 = local_128;
@@ -111,7 +111,7 @@ uint64_t class_146633790::vf7(uint64_t a2, struct s_140724e30_0 *a3, void *a4)
             VCALL(v38, 2)(v38, local_c8, (uint32_t)v39);
             v40 = *(ptr_u *)local_f8;
             v41 = VCALL(v40, 2)(v40, local_f8, (uint32_t)v37 + v36);
-            if (v39 <= (int32_t)local_124) {
+            if (__builtin_expect(!!(v39 <= (int32_t)local_124), 1)) {
                 return v41;
             }
             v37 = (uint32_t)v39;

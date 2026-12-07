@@ -8,7 +8,7 @@ void sub_1456a3770(struct s_1456a3770_0 *a1)
 {
     uint64_t v1;
     void *v2;
-    uint32_t v3, v4;
+    int32_t v3, v4;
 
     if (a1->f0xc_32 == 0) {
         return;

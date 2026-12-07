@@ -16,7 +16,7 @@ int8_t sub_14205c150(void *a1, uint32_t a2)
 
     v1 = *(uint128_t *)a1;
     v2 = (struct s_14205c150_32 *)sub_144dd1230(a2);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return 0;
     }
     if ((v2->f0x10_8 & 1) == 0) {

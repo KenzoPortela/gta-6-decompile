@@ -14,7 +14,7 @@ int32_t sub_140188120(struct s_140188120_0 *a1, struct s_1453588a0_0 *a2)
     sub_1453588a0(a2, &local_18);
     v1 = (struct s_140188120_32 *)local_18;
     v2 = v1->f0x80_64;
-    if ((v2 >> 23) & 1) {
+    if (__builtin_expect(!!((v2 >> 23) & 1), 0)) {
         v3 = 0;
     } else if ((a1->f0x158_8 & 1) != 0) {
         v3 = ((uint64_t)v1 & 0xffffffffffffff00) | 1;

@@ -97,7 +97,7 @@ void sub_141032780(struct s_141032780_0 *a1, struct s_141032780_1 *a2)
     v6 = a1->f0x1ad_8;
     *(uint128_t *)a1 = *(uint128_t *)a2;
     a1->f0x10_64 = a2->f0x10_64;
-    if ((void *)a1 == a2) {
+    if (__builtin_expect(!!((void *)a1 == a2), 0)) {
         a1->f0x7c_32 = a2->f0x7c_32;
         v7 = a2->f0x85_64;
         a1->f0x80_64 = a2->f0x80_64;
@@ -128,7 +128,7 @@ void sub_141032780(struct s_141032780_0 *a1, struct s_141032780_1 *a2)
         a1->f0xa0_64 = a2->f0xa0_64;
         v16 = a2->f0x108_32;
         a1->f0x108_32 = v16;
-        if (v16 != 0) {
+        if (__builtin_expect(!!(v16 != 0), 0)) {
             v17 = ((char *)((void *)a1)) + 168;
             v18 = ((char *)((void *)a2)) + 168;
             v19 = ((int64_t)v16 << 2) + ((int64_t)v16 << 3);
@@ -146,8 +146,8 @@ void sub_141032780(struct s_141032780_0 *a1, struct s_141032780_1 *a2)
     v23 = v6 & 2;
     a1->f0x10c_32 = a2->f0x10c_32;
     v24 = a2->f0x115_64;
-    a1->f0x110_64 = a2->f0x110_64;
     a1->f0x115_64 = v24;
+    a1->f0x110_64 = a2->f0x110_64;
     memcpy(v4, ((char *)((void *)a2)) + 288, 142);
     a1->f0x180_32 = v3;
     *(v256_u *)v1 = v2;
@@ -160,7 +160,7 @@ void sub_141032980(struct s_141032980_0 *a1, struct s_141032980_1 *a2, uint64_t 
 {
     uint64_t v1, v8, v11;
     struct s_141032980_32 *v2;
-    int16_t v3, v4;
+    uint16_t v3, v4;
     void *v5, *v6, *v7, *v14;
     struct s_141032980_34 *v9;
     int32_t v10, v13;
@@ -172,8 +172,8 @@ void sub_141032980(struct s_141032980_0 *a1, struct s_141032980_1 *a2, uint64_t 
     if (a1->f0x30_8 != 2) {
         return;
     }
-    v1 = ((uint64_t)a4 << 4) + a3;
     v2 = (struct s_141032980_32 *)a2->f0x170_64;
+    v1 = ((uint64_t)a4 << 4) + a3;
     do {
         if (a1->f0x30_8 != 2) goto continue_b10;
         v3 = *(uint16_u *)(*(uint64_u *)(a2->f0x1a8_64 + 40) + ((uint32_t)((uint64_t)*(uint16_u *)(a3 + 8) * 5) << 4) + 72);

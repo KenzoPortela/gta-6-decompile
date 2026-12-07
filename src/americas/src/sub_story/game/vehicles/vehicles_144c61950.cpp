@@ -5,7 +5,7 @@
 
 void class_146712fd0::vf40(uint64_t a2, uint32_t a3)
 {
-    if (((a3 != 0) | (a2 == 0)) == 0) {
+    if (__builtin_expect(!!(((a3 != 0) | (a2 == 0)) == 0), 1)) {
         sub_144846790(this); return;
     }
     return;

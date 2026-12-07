@@ -26,7 +26,7 @@ void sub_1401808c0(void *a1, uint8_t a2, uint32_t a3, uint32_t a4)
             break;
         }
         v4 = v3->f0x18_16;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 1)) {
             v5 = (struct s_1401808c0_33 *)v3->f0x10_64;
             v6 = v4;
             v7 = v5;

@@ -6,7 +6,7 @@
 
 int32_t sub_14180ffd0(struct s_1412380c0_0 *a1, uint32_t a2, uint32_t a3)
 {
-    int64_t v1, v2, v3;
+    uint64_t v1, v2, v3;
 
     v1 = (uint32_t)sub_1412380c0(a1);
     v2 = (int32_t)(a3 - a2 + 1);

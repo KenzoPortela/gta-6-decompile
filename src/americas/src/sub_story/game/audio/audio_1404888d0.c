@@ -30,8 +30,8 @@ void sub_1404888d0(struct s_1404888d0_0 *a1, uint32_t a2)
         *(uint64_u *)((void *)(v11 + v12) + 8) = 0x8080808080808080;
         v12 = v12 + 272;
     } while (v10 != v12);
-    if (v2 == 0) {
-        if (v1 != NULL) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;
@@ -79,7 +79,7 @@ void sub_1404888d0(struct s_1404888d0_0 *a1, uint32_t a2)
         v14 = v14 + 272;
         if ((uint64_t)v14 == v13) break;
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1); return;
     }
     return;

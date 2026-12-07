@@ -13,7 +13,7 @@ void *class_146216120::vf59(void *a2)
     uint128_t local_18;
 
     v1 = this->f0x100_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         *(uint128_t *)a2 = 0;
         return a2;
     }

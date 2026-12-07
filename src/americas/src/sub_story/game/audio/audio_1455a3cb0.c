@@ -16,7 +16,7 @@ void sub_1455a3cb0(uint32_t a1, struct s_1455a3cb0_1 *a2)
     v2 = a1 - 1;
     v3 = v1 + (uint64_t)v2;
     v4 = sub_144e53110((uint32_t)(v3 - 0x10000));
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         v5 = 0;
     } else {
         v6 = *(uint64_u *)v4;

@@ -24,7 +24,7 @@ void sub_1435fef10(struct s_1435fef10_0 *a1, struct s_1435fef10_1 *a2)
         v4 = a2->f0x8_16;
         v5 = (void *)a1->f0x8_64;
         v6 = (void *)a2->f0x0_64;
-        if (v4 != a2->f0xa_16) {
+        if (__builtin_expect(!!(v4 != a2->f0xa_16), 1)) {
             v7 = v4;
             goto continue_b6;
         }

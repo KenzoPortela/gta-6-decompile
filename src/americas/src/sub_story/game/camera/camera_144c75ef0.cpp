@@ -46,8 +46,8 @@ struct class_146703c80 *class_146703c80::ctor(uint64_t a2)
     this->vt = ((struct class_146703c80_vtbl *)((void *)&g_146703c80));
     this->f0xa0_64 = a2 + 56;
     this->f0xa8_8 = this->f0xa8_8 & 0xfc;
-    this->f0xb0_64 = 0;
     this->f0x98_64 = (uint64_t)&g_14670be20;
+    this->f0xb0_64 = 0;
     *(uint128_u *)(((char *)((void *)this)) + 184) = 0;
     return this;
 }
@@ -65,7 +65,7 @@ void class_146703c80::vf5()
 {
     uint64_t v1;
 
-    if (this->f0x8_64 == 0) {
+    if (__builtin_expect(!!(this->f0x8_64 == 0), 0)) {
         v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146dd74d0)))));
         this->vt->vf1(this, v1, 1); return;
     }
@@ -83,7 +83,7 @@ void class_146703c80::vf40(uint64_t a2, uint32_t a3)
     struct s_144c76030_32 *v1;
     struct s_144c76030_33 *v2;
 
-    if (a3 != 6) {
+    if (__builtin_expect(!!(a3 != 6), 1)) {
         return;
     }
     v1 = (struct s_144c76030_32 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
@@ -155,9 +155,9 @@ void class_146703c80::vf41(uint64_t a2, uint32_t a3)
         *(uint64_u *)&local_78[48] = v4->f0x70_64;
         v12 = (uint64_t)local_78;
     } else {
-        *(uint64_u *)local_78 = 10;
         *(uint64_u *)&local_78[8] = 0x1ffff00000000;
         *(uint128_t *)&local_78[32] = 0;
+        *(uint64_u *)local_78 = 10;
         *(uint64_u *)&local_78[48] = 0;
         *(uint64_u *)&local_78[56] = 0x3f80000000000000;
         *(uint8_t *)&local_78[72] = 0;
@@ -175,8 +175,8 @@ void class_146703c80::vf41(uint64_t a2, uint32_t a3)
         *(uint32_u *)&local_78[4] = v4->f0x48_32;
         *(uint32_u *)&local_78[16] = v6;
         *(uint32_u *)&local_78[8] = v4->f0x50_32;
-        *(uint64_u *)&local_78[64] = v4->f0x70_64;
         *(uint8_t *)&local_78[72] = (v7 & 3) | (*(uint8_t *)&local_78[72] & 0xfc);
+        *(uint64_u *)&local_78[64] = v4->f0x70_64;
         v12 = (uint64_t)local_78;
     }
     sub_1451d3090(v2, ((struct s_140315ed0_1 *)(v12)));
@@ -188,7 +188,7 @@ void class_146703c80::vf42(uint64_t a2, uint32_t a3)
     struct s_144c762b0_32 *v1;
     struct class_14651e490 *v2;
 
-    if (a3 != 8) {
+    if (__builtin_expect(!!(a3 != 8), 1)) {
         return;
     }
     v1 = (struct s_144c762b0_32 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));

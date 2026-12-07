@@ -15,14 +15,14 @@ void sub_14184b420(void *a1, struct class_1463cf220 *a2, uint32_t a3, struct s_1
     uint64_t v2;
     void *v3;
 
-    if ((uint8_t)sub_140810c60(a2->f0x38_32, 14) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140810c60(a2->f0x38_32, 14) == 0), 1)) {
         return;
     }
     sub_14184b4b0(a2, 14);
     v1 = a2->f0x40_32;
     v2 = a4->f0x60_64;
     v3 = (void *)(((uint64_t)a4 + 15) & 0xfffffffffffffff0);
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         ((fn_t)v2)(v3, 14);
     }
     if (v3 != NULL) {

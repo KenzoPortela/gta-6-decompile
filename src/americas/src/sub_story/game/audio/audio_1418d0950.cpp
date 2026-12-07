@@ -17,7 +17,7 @@ uint64_t class_14650f040::vf5(struct s_14004dc20_0 *a2, void *a3)
     v1 = (void *)sub_144e6ea20(a2, 0);
     if (v1 != NULL) {
         v2 = (void *)sub_144e6ea20(a2, 1);
-        if (v2 == NULL) {
+        if (__builtin_expect(!!(v2 == NULL), 0)) {
             v1 = v2;
         } else {
             local_58 = *(uint128_t *)(((char *)(v1)) + 112);

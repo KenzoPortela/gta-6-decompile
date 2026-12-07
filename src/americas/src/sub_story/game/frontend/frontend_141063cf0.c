@@ -13,7 +13,7 @@ void sub_141063cf0(void *a1)
     for (;;) {
         v2 = *(uint8_t *)v1;
         if (v2 > 60) break;
-        if (((uint64_t)0x100002600 >> ((uint64_t)v2 & 0x3f)) & 1) {
+        if (__builtin_expect(!!(((uint64_t)0x100002600 >> ((uint64_t)v2 & 0x3f)) & 1), 1)) {
             v1 = v1 + 1;
             *(ptr_u *)a1 = v1;
         } else {
@@ -25,7 +25,7 @@ void sub_141063cf0(void *a1)
             for (;;) {
                 *(ptr_u *)a1 = v1;
                 v3 = *(uint8_t *)v1;
-                if (v3 == 45) {
+                if (__builtin_expect(!!(v3 == 45), 0)) {
                     if (*(uint8_t *)(v1 + 1) != 45 || *(uint8_t *)(v1 + 2) != 62) goto continue_141063d73;
                     v1 = v1 + 3;
                     *(ptr_u *)a1 = v1;
@@ -60,14 +60,14 @@ void sub_141063cf0(void *a1)
                 for (;;) {
                     *(ptr_u *)a1 = v4;
                     v8 = *(uint8_t *)v4;
-                    if (v8 == 45) {
+                    if (__builtin_expect(!!(v8 == 45), 0)) {
                         if (*(uint8_t *)(v4 + 1) != 45 || *(uint8_t *)(v4 + 2) != 62) goto continue_141063dd8;
                         v4 = v4 + 3;
                         *(ptr_u *)a1 = v4;
                         v6 = *(uint8_t *)v4;
                         break;
                     }
-                    if (v8 == 0) {
+                    if (__builtin_expect(!!(v8 == 0), 0)) {
                         v6 = v8;
                         break;
                     }

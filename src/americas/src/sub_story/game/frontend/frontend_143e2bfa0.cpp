@@ -21,7 +21,7 @@ struct class_1465597a0 *class_1465597a0::vf3()
     uint128_t v18, v51, v72, v93, v114;
 
     v1 = (struct class_1465597a0 *)sub_144f97130(928);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return v1;
     }
     v1->vt = ((struct class_1465597a0_vtbl *)((void *)&g_1465597a0));

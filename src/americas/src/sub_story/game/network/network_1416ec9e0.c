@@ -16,7 +16,7 @@ int8_t sub_1416ec9e0(struct s_1416ec9e0_0 *a1)
     struct s_1416ec9e0_32 *v1;
     struct s_1416ec9e0_34 *v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0;
     }
     v1 = (struct s_1416ec9e0_32 *)sub_144fab120(a1->f0x9c_32);

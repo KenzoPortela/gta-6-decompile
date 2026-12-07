@@ -28,7 +28,7 @@ uint64_t sub_145ee06e0(struct s_145ee06e0_0 *a1, struct s_145ee06e0_1 *a2)
         } while (v4 != v6);
     }
     v7 = a2->f0x58_64;
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         ((fn_t)v7)((uint64_t)local_89 & 0xfffffffffffffff0, ((uint64_t)a2 + 15) & 0xfffffffffffffff0);
     }
     *(uint64_u *)&local_89[65] = a2->f0x50_64;
@@ -37,7 +37,7 @@ uint64_t sub_145ee06e0(struct s_145ee06e0_0 *a1, struct s_145ee06e0_1 *a2)
     ((struct class_14647c600 *)((struct class_14647c600 *)a1))->vf23(((struct s_1402432d0_32 *)(local_98)));
 L_b3:
     v8 = a2->f0x60_64;
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 1)) {
         v8 = ((fn_t)v8)(((uint64_t)a2 + 15) & 0xfffffffffffffff0);
     }
     return v8;

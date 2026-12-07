@@ -42,8 +42,8 @@ void sub_140f0b850(struct s_140f0b850_0 *a1, struct s_14525f1f0_1 *a2, void *a3,
             }
             v6 = v2->f0x0_64;
             v7 = v4 + 1;
-            *(uint32_u *)a4 = v7;
             *(uint64_u *)v5 = v6;
+            *(uint32_u *)a4 = v7;
             v2 = (struct s_140f0b850_32 *)v2->f0x8_64;
             v4 = v7;
             v5 = v5 + 8;
@@ -58,7 +58,7 @@ void sub_140f0b850(struct s_140f0b850_0 *a1, struct s_14525f1f0_1 *a2, void *a3,
     v10 = 0;
     do {
         v11 = *(uint16_u *)((void *)a1 + (v10 << 1) + 24);
-        if (v11 != 0xffff) {
+        if (__builtin_expect(!!(v11 != 0xffff), 0)) {
             if ((~*(uint32_u *)(v9->f0x28_64 + ((uint64_t)v11 << 2)) & v9->f0x30_32) == 0) {
                 v12 = v9->f0x0_64;
                 if (v12 != 0) {

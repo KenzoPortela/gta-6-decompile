@@ -12,7 +12,7 @@ void sub_141192570(struct s_141192570_0 *a1, void *a2, struct s_141192570_2 *a3)
     uint8_t v8;
 
     v1 = a1->f0x4c_32;
-    if (v1 == a1->f0x48_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x48_32), 0)) {
         v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         if (v2 < 4) {
             v3 = v1;
@@ -41,7 +41,7 @@ void sub_141192570(struct s_141192570_0 *a1, void *a2, struct s_141192570_2 *a3)
     a1->f0x30_f32 = v7 + a1->f0x30_f32;
     if (a1->f0x38_64 != 0) {
         v8 = a1->f0x46_8;
-        if (!(v7 > a1->f0x40_f32) || ((a3->f0x6_8 ^ v8) & 2) != 0) {
+        if (__builtin_expect(!!(!(v7 > a1->f0x40_f32) || ((a3->f0x6_8 ^ v8) & 2) != 0), 0)) {
             if ((v8 & 2) != 0 || (a3->f0x6_8 & 2) == 0) {
                 a1->f0x70_8 = 1;
                 return;
@@ -49,7 +49,7 @@ void sub_141192570(struct s_141192570_0 *a1, void *a2, struct s_141192570_2 *a3)
         }
     }
     a1->f0x38_64 = (uint64_t)a2;
-    a1->f0x40_64 = a3->f0x0_64;
     a1->f0x70_8 = 1;
+    a1->f0x40_64 = a3->f0x0_64;
     return;
 }

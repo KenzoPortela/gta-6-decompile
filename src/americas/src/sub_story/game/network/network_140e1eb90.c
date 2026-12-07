@@ -9,12 +9,12 @@
 
 void sub_140e1eb90(struct s_140e1eb90_0 *a1, uint8_t a2, uint8_t a3, uint8_t a4, uint8_t a5)
 {
-    uint8_t v1;
+    int8_t v1;
     struct s_140e1eb90_32 *v2;
     struct s_140e1eb90_33 *v3;
 
     v1 = a5;
-    if (a2 == 0 && a3 == 0 && a4 == 0 && v1 == 0) {
+    if (__builtin_expect(!!(a2 == 0 && a3 == 0 && a4 == 0 && v1 == 0), 1)) {
         return;
     }
     v2 = (struct s_140e1eb90_32 *)sub_14549d080(a1->f0x9c_32);

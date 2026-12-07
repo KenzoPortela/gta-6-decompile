@@ -22,7 +22,7 @@ uint64_t sub_140d85700(void *a1)
 {
     struct class_1463246b0 *v1;
 
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0x5b7e886d)   != 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0x5b7e886d)   != 0), 0)) {
         v1 = (struct class_1463246b0 *)sub_144f97130(24);
         if (v1 != NULL) {
             ((struct class_1463246b0 *)(v1))->ctor();
@@ -31,7 +31,7 @@ uint64_t sub_140d85700(void *a1)
         }
     } else if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0xc31e8875)   != 0) {
         v1 = (struct class_1463246b0 *)sub_144f97130(64);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             ((struct class_1465368d0 *)((struct class_1465368d0 *)v1))->ctor();
             sub_140d858d0(a1, v1);
             return (uint64_t)v1;
@@ -44,7 +44,7 @@ uint64_t sub_140d85700(void *a1)
             return (uint64_t)v1;
         }
     } else if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0x38da06a2)   == 0) {
-        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0x20dae4b4)   != 0) {
+        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0x20dae4b4)   != 0), 0)) {
             v1 = (struct class_1463246b0 *)sub_144f97130(64);
             if (v1 != NULL) {
                 ((struct class_1463248d0 *)((struct class_1463248d0 *)v1))->ctor();
@@ -53,7 +53,7 @@ uint64_t sub_140d85700(void *a1)
             }
         } else if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0x34a2a028)   != 0) {
             v1 = (struct class_1463246b0 *)sub_144f97130(64);
-            if (v1 != NULL) {
+            if (__builtin_expect(!!(v1 != NULL), 0)) {
                 ((struct class_1463249b0 *)((struct class_1463249b0 *)v1))->ctor();
                 sub_140d858d0(a1, v1);
                 return (uint64_t)v1;
@@ -66,7 +66,7 @@ uint64_t sub_140d85700(void *a1)
                 return (uint64_t)v1;
             }
         } else {
-            if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0xd4084271)   == 0) {
+            if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0xd4084271)   == 0), 0)) {
                 return 0;
             }
             v1 = (struct class_1463246b0 *)sub_144f97130(48);

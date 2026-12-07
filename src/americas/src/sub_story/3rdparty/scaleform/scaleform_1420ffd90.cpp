@@ -22,23 +22,23 @@ struct class_146638538 *class_146638538::deleting_dtor(uint32_t a2)
 
     this->vt = ((struct class_146638538_vtbl *)((void *)&g_146638538));
     v1 = (struct s_14503e5c0_0 *)this->f0x48_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14503e5c0(v1);
     }
     v2 = (struct s_14503e5c0_0 *)this->f0x40_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_14503e5c0(v2);
     }
     v3 = (struct s_14503e5c0_0 *)this->f0x38_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_14503e5c0(v3);
     }
     v4 = (struct s_14503e5c0_0 *)this->f0x30_64;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         sub_14503e5c0(v4);
     }
     v5 = (struct s_14503e5c0_0 *)this->f0x28_64;
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         sub_14503e5c0(v5);
     }
     v6 = (struct s_14503e5c0_0 *)this->f0x20_64;

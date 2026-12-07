@@ -38,7 +38,7 @@ struct class_146481ff0 *class_146481ff0::vf3(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -52,7 +52,7 @@ void class_14647f260::ctor_2()
     sub_140d60000(((struct s_140d60000_0 *)(this->f0x20_64)));
     this->vt = ((struct class_14647f260_vtbl *)((void *)&g_14647f260));
     v1 = (void *)this->f0x120_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 3)(v1, 1);
     }
     ((struct class_14647ffc0 *)((struct class_14647ffc0 *)this))->ctor_2(); return;

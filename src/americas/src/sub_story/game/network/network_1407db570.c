@@ -12,7 +12,7 @@ int32_t sub_1407db570(struct s_1407db570_0 *a1)
     struct s_1407db570_34 *v5;
 
     v1 = (uint32_t)a1->f0xa96_8 - 8;
-    if ((a1->f0xa9d_8 & 2) != 0) {
+    if (__builtin_expect(!!((a1->f0xa9d_8 & 2) != 0), 1)) {
         return v1;
     }
     v2 = *(ptr_u *)(a1->f0x8_64 + 8);

@@ -55,7 +55,7 @@ L_b7:
         return;
     }
     v10 = (struct s_1420bcfb0_36 *)this->f0x8_64;
-    if (v10->f0x1e_8 == 1) {
+    if (__builtin_expect(!!(v10->f0x1e_8 == 1), 0)) {
         sub_1414eda50(v9, 0, v10->f0x18_32);
     }
     if (v10->f0x1f_8 == 1) {

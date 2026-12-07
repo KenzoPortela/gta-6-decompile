@@ -22,7 +22,7 @@ __regs_t sub_143541ef0(struct s_143541ef0_0 *a1)
     }
     v1 = a1->f0x104_32;
     v2 = (uint64_t)v1 & 0xffff;
-    if (v2 == 0xffff || (uint32_t)v2 > 4799) {
+    if (__builtin_expect(!!(v2 == 0xffff || (uint32_t)v2 > 4799), 0)) {
         rax = v1;
         return __regs(  rax,   xmm1);
     }

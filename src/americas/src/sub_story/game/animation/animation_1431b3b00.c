@@ -106,7 +106,7 @@ void sub_1431b3b00(struct s_1431b3b00_0 *a1, struct s_1431b3b00_1 *a2, uint32_t 
                         v37 = sub_14161abc0(&local_90);
                         v35 = v35 | ((uint8_t)sub_1431b4450(&local_a0) | (uint8_t)v37);
                     }
-                    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+                    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
                         sub_1455db994();
                         v38 = a2->f0x0_16;
                         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) != 0) {
@@ -137,8 +137,8 @@ void sub_1431b3b00(struct s_1431b3b00_0 *a1, struct s_1431b3b00_1 *a2, uint32_t 
                     *(uint16_u *)v24 = v39;
                     *(uint8_t *)v26 = v40;
                     *(uint8_t *)v28 = v41;
-                    *(uint32_u *)v29 = v42;
                     *(uint32_u *)v31 = v43;
+                    *(uint32_u *)v29 = v42;
                     if (v35 != 0) {
                         sub_14161ae40();
                         sub_144e9b630(&g_148009ac0);
@@ -160,7 +160,7 @@ break_b11:
     v46 = sub_1431b4450(local_9c);
     v47 = (uint8_t)v46 | (uint8_t)v45;
     v48 = sub_1431b4450(&local_a0);
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         v49 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
         local_aa = a2->f0x0_16;
@@ -201,8 +201,8 @@ break_b11:
     v58 = ((v57 >> 13) ^ v57) * 0xc2b2ae35;
     v59 = (v58 >> 16) ^ v58;
     *(uint32_u *)&local_9c[8] = v59 >> 7;
-    v60 = (void *)*(uint64_t __seg_gs *)0x58;
     v61 = (uint8_t)v59 & 0x7f;
+    v60 = (void *)*(uint64_t __seg_gs *)0x58;
     *(uint32_u *)&local_9c[4] = ((uint64_t)v59 & 0xffffffffffffff00) | v61;
     v62 = *(ptr_u *)v60;
     *(uint64_u *)&local_7e[6] = v4;

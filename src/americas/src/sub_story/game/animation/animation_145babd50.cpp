@@ -39,7 +39,7 @@ void sub_145babd50(struct class_146673230 *a1)
     struct s_1447676f0_2 *v11;
 
     v1 = a1->f0x178_32;
-    if ((v1 & 0x20002) != 0) {
+    if (__builtin_expect(!!((v1 & 0x20002) != 0), 0)) {
         return;
     }
     a1->f0x178_32 = v1 | 2;

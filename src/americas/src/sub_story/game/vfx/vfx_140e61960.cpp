@@ -28,7 +28,7 @@ void class_14653d680::vf4(uint64_t a2)
     }
     v1 = (struct s_140003d30_0 *)sub_14056e4e0(this, (uint32_t)a2);
     v2 = (struct s_140e61960_32 *)sub_140e61c30(this->f0x8_32);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return;
     }
     sub_140003f60(v1, 0);
@@ -129,7 +129,7 @@ void *sub_140e61b80(struct s_140e61b80_0 *a1, uint32_t a2)
                     v10 = 0;
                     v4 = NULL;
                 }
-                if (((v4 != NULL) | (v10 != 0)) == 0) {
+                if (__builtin_expect(!!(((v4 != NULL) | (v10 != 0)) == 0), 1)) {
                     return NULL;
                 }
             }

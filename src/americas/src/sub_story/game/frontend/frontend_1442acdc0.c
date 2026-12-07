@@ -16,7 +16,7 @@ uint64_t class_1465d95e0__vf1(uint64_t a1, struct s_1442acdc0_1 *a2)
     struct s_1442acdc0_34 *v9;
 
     v1 = (struct s_1442acdc0_32 *)sub_144f96a30(a2->f0x80_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = (struct s_1442acdc0_33 *)v1->f0x18_64;

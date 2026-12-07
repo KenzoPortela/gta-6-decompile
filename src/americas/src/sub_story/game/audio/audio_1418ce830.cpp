@@ -14,7 +14,7 @@ uint64_t class_14647c5b0::vf1(struct s_1408064a0_1 *a2)
     uint32_t v3;
 
     v1 = (struct s_1418ce830_32 *)sub_144e6ea20(((struct s_14004dc20_0 *)(a2->f0x20_64)), this->f0x8_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = v1->f0x30_8;

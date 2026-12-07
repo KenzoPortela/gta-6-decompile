@@ -26,8 +26,8 @@ void sub_141dda8b0(void *a1)
         } while (v3 != 128);
         sub_14501f4a0(local_126, 65, 128, 1, 1, 0, 255, 1, 0);
         *(ptr_u *)local_150 = local_118;
-        *(uint64_u *)&local_150[8] = 128;
         *(uint64_u *)&local_150[29] = 0;
+        *(uint64_u *)&local_150[8] = 128;
         *(uint128_u *)&local_150[16] = 0;
         v4 = (uint64_t)a1 + (v1 << 3) + 520;
         v5 = *(uint64_u *)v4;

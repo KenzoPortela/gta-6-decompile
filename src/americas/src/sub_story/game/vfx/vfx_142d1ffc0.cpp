@@ -174,7 +174,7 @@ struct class_1463711c0 *class_14636b720::vf54()
     v3 = v1->f0x3c0_32;
     v4 = (struct s_142d200e0_32 *)this->f0x20_64;
     v5 = (uint64_t)v3 & 0x1ffff;
-    if (v5 != 0x1ffff) {
+    if (__builtin_expect(!!(v5 != 0x1ffff), 0)) {
         v6 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3))));
         if (v6 == NULL) {
             v7 = 0;
@@ -186,10 +186,10 @@ struct class_1463711c0 *class_14636b720::vf54()
     } else {
         v7 = 0;
     }
-    if (v7 == (uint64_t)v4) {
+    if (__builtin_expect(!!(v7 == (uint64_t)v4), 1)) {
         return v1;
     }
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 1)) {
         v10 = 0x1ffff;
     } else {
         v11 = v4->f0x30_8;

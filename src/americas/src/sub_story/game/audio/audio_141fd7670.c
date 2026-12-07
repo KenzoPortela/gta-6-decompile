@@ -15,7 +15,7 @@ int32_t sub_141fd7670(struct s_141fd7670_0 *a1)
     struct s_141fd7670_32 *v2;
     struct s_141fd7670_33 *v3;
 
-    if ((a1->f0xe59_8 & 0x10) == 0) {
+    if (__builtin_expect(!!((a1->f0xe59_8 & 0x10) == 0), 1)) {
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }

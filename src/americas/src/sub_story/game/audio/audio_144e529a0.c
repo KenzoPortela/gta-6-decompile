@@ -35,7 +35,7 @@ void sub_144e52a00(struct s_144e52a00_0 *a1)
 {
     uint64_t v1;
 
-    if (a1->f0x14_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x14_8 == 1), 0)) {
         v1 = a1->f0x8_64;
         if (v1 != 0) {
             sub_144d9c130(v1);
@@ -49,7 +49,7 @@ void sub_144e52a40(struct s_144e52a40_0 *a1, struct s_144e52a40_1 *a2)
 {
     void *v1;
 
-    if (a1->f0x18_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x18_32 != 0), 0)) {
         v1 = (void *)(a2->f0x0_64 + 8);
         sub_140004b40(v1);
         sub_144dcae80(a2);

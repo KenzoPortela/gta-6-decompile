@@ -23,7 +23,7 @@ int32_t sub_143884090(struct s_143884090_0 *a1)
     v5 = v1->f0x95c_32;
     v6 = (uint32_t)(((uint64_t)v2 - v4->f0x0_64) / v4->f0x8_32) & 0x1ffff;
     v7 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v6 << 2));
-    if (v5 != v1->f0x958_32) {
+    if (__builtin_expect(!!(v5 != v1->f0x958_32), 0)) {
         v8 = v5;
         v9 = (void *)v1->f0x960_64;
     } else {

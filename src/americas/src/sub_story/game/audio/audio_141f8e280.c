@@ -37,7 +37,7 @@ void sub_141f8e280(struct s_141f8e280_0 *a1, struct s_141f8e280_1 *a2, struct s_
     *(uint128_t *)((void *)a2 + 272) = *(uint128_t *)(g_149188ec0 + v3);
     *(uint128_t *)((void *)a2 + 288) = *(uint128_t *)(g_149188ed0 + v3);
     a2->f0x130_64 = *(uint64_u *)(g_149188e70 + v3);
-    if (a3->f0x28_64 != 0) {
+    if (__builtin_expect(!!(a3->f0x28_64 != 0), 0)) {
         v5 = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_144fd22c0)(208)   ^ 1;
     } else {
         v5 = 0;

@@ -14,14 +14,14 @@ int8_t sub_144aab580(uint64_t a1, void *a2, void *a3)
     void *v3, *v4, *v10, *v19, *v25;
     uint64_t v5, v6, v11, v12, v15, v20, v21, v26, v27;
     struct s_144aab580_33 *v8;
-    int32_t v9, v24;
+    uint32_t v9, v24;
     struct s_144aab580_35 *v16;
     struct s_144aab580_36 *v23;
     uint32_t local_2c;
     uint8_t local_28[8];
 
     v1 = *(ptr_u *)&g_14a922f30;
-    if (((a1 == 0) | (v1 == NULL)) != 0) {
+    if (__builtin_expect(!!(((a1 == 0) | (v1 == NULL)) != 0), 0)) {
         return 0;
     }
     if (v1->f0x20_8 != 1 || v1->f0x21_8 == 1) {
@@ -84,7 +84,7 @@ int8_t sub_144aab580(uint64_t a1, void *a2, void *a3)
     }
     if (v16->f0x20_8 != 1 || v16->f0x21_8 == 1) {
         v18 = v16->f0x14_32;
-        if (v18 == 0) {
+        if (__builtin_expect(!!(v18 == 0), 0)) {
             return 0;
         }
         v19 = (void *)v16->f0x18_64;
@@ -95,7 +95,7 @@ int8_t sub_144aab580(uint64_t a1, void *a2, void *a3)
             v23 = v4 + v22;
             if (*(uint32_u *)((v22 != 0 ? (uint64_t)v23 : (uint64_t)v22) + 32) == v17) break;
             v21 = v21 + 4;
-            if (v20 == v21) {
+            if (__builtin_expect(!!(v20 == v21), 1)) {
                 return 0;
             }
         }

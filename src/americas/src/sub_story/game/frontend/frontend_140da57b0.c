@@ -13,7 +13,7 @@ int32_t sub_140da57b0(void *a1, void *a2, uint32_t a3, struct s_140da57b0_3 *a4,
     uint128_t local_18;
 
     v1 = a4->f0x10_8;
-    if (v1 == 255) {
+    if (__builtin_expect(!!(v1 == 255), 0)) {
         v2 = 0;
     } else {
         v3 = a4->f0x8_64 + (uint64_t)v1 * 40;
@@ -21,14 +21,14 @@ int32_t sub_140da57b0(void *a1, void *a2, uint32_t a3, struct s_140da57b0_3 *a4,
     }
     *(uint32_u *)local_40 = v2;
     v4 = a4->f0x11_8;
-    if (v4 == 255) {
+    if (__builtin_expect(!!(v4 == 255), 0)) {
         v5 = 0;
     } else {
         v5 = *(uint64_u *)(a4->f0x8_64 + (uint64_t)v4 * 40 + 8);
     }
     *(uint64_u *)&local_40[8] = v5;
     v6 = a4->f0x12_8;
-    if (v6 == 255) {
+    if (__builtin_expect(!!(v6 == 255), 0)) {
         v7 = 0;
     } else {
         v7 = *(uint64_u *)(a4->f0x8_64 + (uint64_t)v6 * 40 + 8);

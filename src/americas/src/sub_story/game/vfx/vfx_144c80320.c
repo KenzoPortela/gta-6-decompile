@@ -10,8 +10,8 @@ struct s_144c80320_16 *sub_144c80320(uint64_t a1)
     v1 = (struct s_144c80320_16 *)sub_144f97130(48);
     v1->f0x8_64 = a1;
     v1->f0x10_8 = 0;
-    v1->f0x18_64 = 0;
     v1->f0x0_64 = (uint64_t)&g_14670ece0;
+    v1->f0x18_64 = 0;
     *(uint128_u *)((void *)v1 + 32) = 0;
     return v1;
 }

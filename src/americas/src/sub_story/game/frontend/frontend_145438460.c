@@ -17,7 +17,7 @@ uint64_t sub_145438460(void *a1, uint64_t a2)
     *(uint64_u *)&local_38[16] = a2;
     *(uint64_u *)&local_38[24] = 0;
     v2 = v1->f0xc_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = v2;
@@ -25,7 +25,7 @@ uint64_t sub_145438460(void *a1, uint64_t a2)
             v5 = v4 - 1;
             v6 = (void *)v1->f0x0_64;
             v7 = v5 & 0x1ffff;
-            if (((v6 == NULL) | ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v7 << 2)) & v1->f0x30_32) != 0)) == 0) {
+            if (__builtin_expect(!!(((v6 == NULL) | ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v7 << 2)) & v1->f0x30_32) != 0)) == 0), 0)) {
                 v8 = sub_14266dfc0(v6 + v7 * v1->f0x8_32, local_38);
                 if (v4 == 1) break;
                 if ((uint8_t)v8 == 0) break;

@@ -15,9 +15,9 @@ struct s_1440ee2c0_0 *sub_1440ee2c0(struct s_1440ee2c0_0 *a1, struct s_1440ee2c0
     if ((void *)a1 == a2) {
         return a1;
     }
-    v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
-    if (v1 == v2 || a1->f0xa_16 == 0) {
+    v1 = a1->f0x8_16;
+    if (__builtin_expect(!!(v1 == v2 || a1->f0xa_16 == 0), 0)) {
         v3 = v1;
         v4 = v2;
     } else {
@@ -43,7 +43,7 @@ struct s_1440ee2c0_0 *sub_1440ee2c0(struct s_1440ee2c0_0 *a1, struct s_1440ee2c0
         v8 = 0;
         do {
             v9 = (void *)(v7 + v8);
-            if (v9 != NULL) {
+            if (__builtin_expect(!!(v9 != NULL), 0)) {
                 sub_14588cd90(v9);
             }
             v8 = v8 + 40;

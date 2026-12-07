@@ -133,7 +133,7 @@ void sub_14105bb00(struct s_14105bb00_0 *a1, struct s_14066abb0_1 *a2)
         sub_144fd9d80(local_40);
         memcpy(v4, v2, v5);
         sub_144fc9930(&local_40, 0);
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             sub_144d9c130(((uint64_t)(v2)));
         }
         sub_144fd9d80(local_40);
@@ -197,7 +197,7 @@ uint64_t sub_14105bce0(struct class_1461aa0e0 *a1, struct s_14105bce0_1 *a2, uin
     v2 = a2->f0xd0_32;
     v1 = ((char *)((void *)a1)) + 96;
     a1->f0x120_32 = v2;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = (int64_t)v2 << 2;

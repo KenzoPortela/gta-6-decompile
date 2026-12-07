@@ -23,7 +23,7 @@ void sub_1452a1fb0(struct s_1452a1fb0_0 *a1, uint128_t a2, uint8_t a3)
 {
     uint64_t v1, v2, v3, v4;
 
-    if (a1->f0x14_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x14_32 != 0), 0)) {
         v1 = 0;
         v2 = 0;
         for (;;) {
@@ -56,7 +56,7 @@ void sub_1452a2030(struct s_1452a2030_0 *a1, uint8_t a2)
     sub_1452a2160(a1);
     v1 = (struct s_1452a2030_32 *)a1->f0x40_64;
     v2 = sub_1452a2130(a1->f0x30_32, v1->f0x9c_32);
-    if ((v1->f0x36_8 & 6) != 0 || (v1->f0x31_8 & 0x41) != 0) {
+    if (__builtin_expect(!!((v1->f0x36_8 & 6) != 0 || (v1->f0x31_8 & 0x41) != 0), 0)) {
         v3 = VCALL(a1, 14)(a1);
         v4 = v2;
         if ((uint8_t)v3 != 0) {
@@ -76,7 +76,7 @@ void sub_1452a2030(struct s_1452a2030_0 *a1, uint8_t a2)
             }
         }
     }
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
         v9 = a1->f0x8_f32;
         VCALL(a1, 7)(a1, ~(uint128_t)(uint32_t)-(int32_t)(v9 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v9)), 0, 32), 0.0);
     }
@@ -136,7 +136,7 @@ void sub_1452a2160(struct s_1452a2160_0 *a1)
                 v17 = ctz32(v16);
                 if (*(uint32_u *)(v13 + ((uint64_t)v17 << 3) + 16) != v5) goto continue_1452a221f;
                 v18 = (v12 << 4) | v17;
-                if (v18 == -1) {
+                if (__builtin_expect(!!(v18 == -1), 1)) {
                     return;
                 }
                 v19 = *(ptr_u *)(v2->f0x28_64 + ((uint64_t)*(uint32_u *)(v9 + (uint64_t)(v18 >> 4) * 144 + ((uint64_t)(v17 & 0xf) << 3) + 20) << 3));
@@ -160,7 +160,7 @@ void sub_1452a2160(struct s_1452a2160_0 *a1)
                 }
                 v23 = (float)(int64_t)(uint64_t)(*(uint32_u *)&g_14abbef40 - (v22->f0x454_32 + *(uint32_u *)&g_14abbef50)) * 0.001f;
                 v24 = VCALL(v21, 144)(v21, 1);
-                if (v23 > 0.2f) {
+                if (__builtin_expect(!!(v23 > 0.2f), 0)) {
                     if ((uint8_t)v24 == 0) {
                         if ((uint8_t)sub_144e25e90(a1->f0x40_64, a1->f0x30_32, 0.01f) != 0) {
                             VCALL(a1, 15)(a1, 1);

@@ -16,9 +16,9 @@ int8_t class_146642840::vf4()
 
     v1 = (struct s_142104c20_32 *)sub_144eb0860();
     v2 = (struct s_142104c20_33 *)sub_145073c10();
-    v3 = ((uint64_t)v2 & 0xffffffffffffff00) | v2->f0xbef_8;
     v4 = v1->f0x155_8;
-    if (this->f0x10_8 == 0) {
+    v3 = ((uint64_t)v2 & 0xffffffffffffff00) | v2->f0xbef_8;
+    if (__builtin_expect(!!(this->f0x10_8 == 0), 0)) {
         v5 = (struct s_142104c20_34 *)sub_145073c10();
         v6 = v5->f0xbee_8 ^ 1;
         v3 = v3;

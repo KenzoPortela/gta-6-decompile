@@ -33,7 +33,7 @@ void sub_144eec8e0(void *a1, void *a2, void *a3)
             v5 = *(uint32_u *)v3 & 0x7ff;
             v6 = (uint64_t)a1 + (v5 << 1) - 0xc100;
             v7 = *(uint16_u *)v6;
-            if (v7 != 0) {
+            if (__builtin_expect(!!(v7 != 0), 0)) {
                 *(uint16_u *)v6 = 0;
                 v8 = (uint64_t)a1 + (v5 << 3) + 0xfffffffffffedd40;
                 v9 = sub_144eecb20(v2, v5, *(uint64_u *)v8, v7);
@@ -41,7 +41,7 @@ void sub_144eec8e0(void *a1, void *a2, void *a3)
             } else {
                 v9 = *(uint64_u *)((uint64_t)a1 + (v5 << 3) + 0xfffffffffffedd40);
             }
-            if (v9 == 0) {
+            if (__builtin_expect(!!(v9 == 0), 0)) {
                 v10 = *(uint32_u *)v3;
                 v11 = (void *)g_1475e7540 + ((uint64_t)((int16_t)v10 < 0 ? 4 : (v10 >> 12) & 3) << 3);
                 v12 = v10;
@@ -61,7 +61,7 @@ void sub_144eec8e0(void *a1, void *a2, void *a3)
         do {
             v16 = *(uint32_u *)v3;
             v17 = *(ptr_u *)(a1 + ((uint64_t)(v16 & 0x7ff) << 3) - 0xe940);
-            if (v17 == NULL) {
+            if (__builtin_expect(!!(v17 == NULL), 0)) {
                 v18 = (void *)g_1475e7570 + ((uint64_t)((int16_t)v16 < 0 ? 4 : (v16 >> 12) & 3) << 3);
             } else {
                 v18 = v17 + 24;
@@ -140,7 +140,7 @@ void *sub_144eecb40(void *a1, uint64_t a2, void *a3, uint64_t a4)
     *(uint32_u *)&local_a8[24] = a4 / v3;
     v4 = *(uint64_u *)&g_149e1dac0;
     *(uint64_u *)&local_a8[28] = 0x100000000;
-    if (v4 <= (uint64_t)v2) {
+    if (__builtin_expect(!!(v4 <= (uint64_t)v2), 0)) {
         if (*(uint64_u *)&g_149e1dac8 + v4 > (uint64_t)v2) {
             v2 = v2 - v4 + *(uint64_u *)&g_149e1dad0;
         }
@@ -185,7 +185,7 @@ void *sub_144eeccb0(void *a1, uint64_t a2, void *a3, uint64_t a4)
     *(uint32_u *)&local_40[8] = v5 & 0xfffffff0;
     v10 = *(ptr_u *)&g_148759d00;
     v11 = *(ptr_u *)(v6 - 0xae88);
-    if (v10->f0x18_8 != 0) {
+    if (__builtin_expect(!!(v10->f0x18_8 != 0), 0)) {
         VCALL(v10, 17)(v10, local_40, v11);
     } else {
         v11->f0x0_64 = v9 + 0x10000000000000;

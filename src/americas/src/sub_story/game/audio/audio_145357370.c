@@ -39,8 +39,8 @@ int32_t sub_145357370(struct s_145357370_0 *a1, struct s_145357370_1 *a2)
     v4 = (struct s_145357370_33 *)sub_140656510(v1->f0x110_32, v1->f0x118_64, v2, (uint16_t)v3);
     v5 = v4 != NULL;
     v6 = v5;
-    if (v5) {
-        if ((uint8_t)sub_144e626a0(v4->f0x4c_32, v4->f0x50_64, a2) == 0) {
+    if (__builtin_expect(!!(v5), 0)) {
+        if (__builtin_expect(!!((uint8_t)sub_144e626a0(v4->f0x4c_32, v4->f0x50_64, a2) == 0), 1)) {
             return 0;
         }
     }
@@ -61,7 +61,7 @@ int32_t sub_145357370(struct s_145357370_0 *a1, struct s_145357370_1 *a2)
     v11 = (uint64_t)v10 << 4;
     if (v7->f0x10_64 == 0) {
         do {
-            if (v5) {
+            if (__builtin_expect(!!(v5), 0)) {
                 return 1;
             }
             v11 = v11 - 16;
@@ -75,7 +75,7 @@ int32_t sub_145357370(struct s_145357370_0 *a1, struct s_145357370_1 *a2)
             v15 = (struct class_1463246b0 *)v7->f0x10_64;
             if (v15 != NULL) {
                 v16 = (uint64_t)v15->vt->vf8;
-                if (v16 != (uint64_t)class_146324a90__vf8) {
+                if (__builtin_expect(!!(v16 != (uint64_t)class_146324a90__vf8), 0)) {
                     if (v16 != (uint64_t)class_1463246b0__vf8) {
                         v17 = ((fn_t)v16)(v15, &local_108);
                     } else {
@@ -84,7 +84,7 @@ int32_t sub_145357370(struct s_145357370_0 *a1, struct s_145357370_1 *a2)
                 } else {
                     v17 = class_146324a90__vf8((struct class_146324a90 *)v15, &local_108);
                 }
-                if ((uint8_t)v17 != 0) {
+                if (__builtin_expect(!!((uint8_t)v17 != 0), 0)) {
                     if ((v13 & 1) == 0) {
                         v6 = 1;
                         goto continue_b12;
@@ -92,7 +92,7 @@ int32_t sub_145357370(struct s_145357370_0 *a1, struct s_145357370_1 *a2)
                     return 1;
                 }
             }
-            if ((v6 & 1) != 0) {
+            if (__builtin_expect(!!((v6 & 1) != 0), 0)) {
                 return 1;
             }
             v6 = 0;
@@ -100,7 +100,7 @@ int32_t sub_145357370(struct s_145357370_0 *a1, struct s_145357370_1 *a2)
         continue_b12:
             v12 = v12 + 16;
         } while (v11 != v12);
-        if ((v13 & 1) == 0) {
+        if (__builtin_expect(!!((v13 & 1) == 0), 1)) {
             return 2;
         }
         if (v4 != NULL) {

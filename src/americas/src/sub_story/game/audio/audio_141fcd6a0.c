@@ -11,7 +11,7 @@ void sub_141fcd6a0(uint32_t a1)
     uint32_t v3;
     uint64_t v4, v5;
 
-    if (a1 < 101) {
+    if (__builtin_expect(!!(a1 < 101), 0)) {
         v1 = (void *)&g_147c1cd08;
     } else {
         v1 = (void *)sub_144d9c140(4, (uint64_t)a1 << 2);

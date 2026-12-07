@@ -19,7 +19,7 @@ void *sub_1400915b0(struct s_1400915b0_0 *a1)
     v3 = 32;
     do {
         v4 = (struct s_1400915b0_0 *)VCALL(v1, 95)(v1, 0);
-        if (v4 != NULL || v1->f0x30_8 != 3) {
+        if (__builtin_expect(!!(v4 != NULL || v1->f0x30_8 != 3), 1)) {
             v1 = v4;
         } else {
             v5 = (struct s_1400915b0_32 *)sub_144fa1860(v1->f0x9c_32);

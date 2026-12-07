@@ -20,7 +20,7 @@ int8_t sub_141102960(uint32_t a1)
         v3 = v1->f0xbe5_8;
         v4 = v3;
         v5 = (struct s_141102960_33 *)sub_1411029d0(v2, v3);
-        if (v5 == NULL) {
+        if (__builtin_expect(!!(v5 == NULL), 0)) {
             v5 = (struct s_141102960_33 *)sub_144f98270(v2, v3);
             if (v5 == NULL) {
                 v6 = 0;

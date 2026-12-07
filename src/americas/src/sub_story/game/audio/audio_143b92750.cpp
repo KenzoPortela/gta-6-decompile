@@ -115,7 +115,7 @@ uint64_t class_14652f188::vf1()
         this->f0x1f18_16 = v13;
     }
     v14 = *(uint8_t *)&local_1ef8[7872];
-    if (v14 != this->f0x1f30_8) {
+    if (__builtin_expect(!!(v14 != this->f0x1f30_8), 0)) {
         this->f0x1f30_8 = v14;
     }
     local_1f68 = (uint64_t)&g_14652f188;
@@ -146,7 +146,7 @@ struct class_14652f188 *class_14652f188::deleting_dtor(uint64_t a2)
     this->vt = ((struct class_14652f188_vtbl *)((void *)&g_14652f188));
     this->f0x30_64 = (uint64_t)&g_14652f1c0;
     v1 = this->f0x64_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = ((char *)((void *)this)) + 112;
         v3 = (uint64_t)v1 * 464;
         for (;;) {

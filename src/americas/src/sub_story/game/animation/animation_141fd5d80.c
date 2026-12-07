@@ -14,7 +14,7 @@ void sub_141fd5d80(struct s_141fd5d80_0 *a1, struct s_141fd5d80_1 *a2, void *a3,
     ((void (*)(FD_ANYARGS))sub_145234880)((void *)a1 + 16, &local_24, a2->f0x0_32, a2->f0x4_32,   &v1);
     v2 = (uint8_t)v1 != 0 ? ((uint64_t)local_24 << 2) + a1->f0x60_64 : (uint64_t)a1 + 112;
     v3 = *(uint16_u *)(v2 + 2);
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
         v5 = 0;
     } else {

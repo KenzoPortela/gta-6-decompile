@@ -9,7 +9,7 @@ int32_t sub_144eb0640(uint32_t a1, void *a2, struct s_144eb0640_2 *a3, void *a4,
 {
     uint128_t v1, v3, v11, v12, v13, v14, v15, v16, v17, v18, v19;
     uint32_t v2, v10;
-    uint8_t v4, v7;
+    int8_t v4, v7;
     uint64_t v5;
     struct s_144eb0640_32 *v6;
     struct s_144eb0640_33 *v8, *v9;
@@ -36,7 +36,7 @@ int32_t sub_144eb0640(uint32_t a1, void *a2, struct s_144eb0640_2 *a3, void *a4,
             v8 = v9;
         } else if ((void *)v9 != a3) goto continue_b14;
         if (v8 == NULL) goto continue_b14;
-        if (v8->f0x30_8 != 2 || (v6->f0x2c_8 & 1) != 0) {
+        if (__builtin_expect(!!(v8->f0x30_8 != 2 || (v6->f0x2c_8 & 1) != 0), 0)) {
             v10 = 1;
         } else {
             sub_144d9d8a0(v8->f0x52_16, &local_c0);

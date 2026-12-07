@@ -27,7 +27,7 @@ void sub_141959d80(struct s_141959d80_0 *a1, struct s_141959d80_1 *a2)
     uint64_t local_48;
 
     v1 = (void *)a2 + 48;
-    if ((uint32_t)sub_14195a120(a1->f0x38_64, a2, v1) != 0) {
+    if (__builtin_expect(!!((uint32_t)sub_14195a120(a1->f0x38_64, a2, v1) != 0), 1)) {
         return;
     }
     v2 = a1->f0x30c_32;
@@ -36,8 +36,8 @@ void sub_141959d80(struct s_141959d80_0 *a1, struct s_141959d80_1 *a2)
         v4 = (struct s_141959d80_32 *)sub_144d9c140(16, (uint64_t)v3 * 208);
         v5 = a1->f0x30c_32;
         if (v5 != 0) {
-            v6 = (struct s_141959d80_32 *)a1->f0x310_64;
             v7 = (uint64_t)v5 * 208;
+            v6 = (struct s_141959d80_32 *)a1->f0x310_64;
             v8 = (void *)v6 + v7;
             v9 = (void *)v6 + 192;
             v10 = 0;
@@ -84,7 +84,7 @@ void sub_141959d80(struct s_141959d80_0 *a1, struct s_141959d80_1 *a2)
             } while (v7 != v10);
             do {
                 v20 = v6->f0xba_16;
-                if (v20 != 0) {
+                if (__builtin_expect(!!(v20 != 0), 0)) {
                     v21 = v6->f0xb0_64;
                     local_50 = (uint64_t)v8;
                     local_48 = v3;
@@ -162,7 +162,7 @@ int32_t sub_14195a120(void *a1, struct s_14195a120_1 *a2, void *a3)
     struct s_14195a120_33 *v21;
     uint8_t v46;
     struct s_14195a120_36 *v51;
-    int32_t v53;
+    uint32_t v53;
     int16_t v54;
     struct s_14195a120_37 *v55;
     uint32_t local_a0;
@@ -209,7 +209,7 @@ int32_t sub_14195a120(void *a1, struct s_14195a120_1 *a2, void *a3)
         v21 = (struct s_14195a120_33 *)sub_144fbbe70(v20->f0x9c_32);
         if (v21 != NULL) {
             v22 = *(uint32_u *)(v21->f0x40_64 + 52);
-            if ((((v22 & 0x280000) == 0x80000) | (((uint8_t)v22 & 1) == 0)) != 0) {
+            if (__builtin_expect(!!((((v22 & 0x280000) == 0x80000) | (((uint8_t)v22 & 1) == 0)) != 0), 0)) {
                 return 8;
             }
         }
@@ -287,7 +287,7 @@ int32_t sub_14195a120(void *a1, struct s_14195a120_1 *a2, void *a3)
     if (v59 > 0.0f && as_f32((uint32_t)v61) > v59) {
         return 12;
     }
-    if (0.0f > v59) {
+    if (__builtin_expect(!!(0.0f > v59), 0)) {
         if (v59 > as_f32((uint32_t)v61)) {
             return 12;
         }

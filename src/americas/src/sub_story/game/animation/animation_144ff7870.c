@@ -33,7 +33,7 @@ void sub_144ff7870(void)
         v4 = (struct s_144ff7870_33 *)v3->f0xa0_64;
         if (v4 == NULL) goto continue_b10;
         v5 = *(uint64_u *)(v4->f0x0_64 + 288);
-        if (v5 != (uint64_t)class_1462e6510__vf36) {
+        if (__builtin_expect(!!(v5 != (uint64_t)class_1462e6510__vf36), 0)) {
             v6 = ((fn_t)v5)(v4);
         } else {
             v6 = class_1462e6510__vf36((struct class_1462e6510 *)v4);

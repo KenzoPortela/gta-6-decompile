@@ -12,13 +12,13 @@ void *sub_1411d05a0(void *a1, void *a2, uint32_t a3)
     uint64_t local_38;
 
     local_38 = (uint64_t)a2;
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         *(uint8_t *)a1 = 0;
         return a1;
     }
     v1 = strlen(a2);
     v2 = (uint32_t)v1 == 0;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         *(uint8_t *)a1 = 0;
         return a1;
     }

@@ -20,13 +20,13 @@ void sub_144586f60(struct s_144586f60_0 *a1, uint32_t a2, uint32_t a3)
     v2 = 0;
     do {
         v3 = a1->f0x78_64;
-        if (v3 > 1023) {
+        if (__builtin_expect(!!(v3 > 1023), 0)) {
             v4 = a1->f0x80_64;
             if (v3 == 1024) {
                 v5 = v4 << 1;
                 a1->f0x80_64 = v5;
                 v6 = (struct class_14663bde0 *)a1->f0x70_64;
-                if (v6 == NULL) {
+                if (__builtin_expect(!!(v6 == NULL), 0)) {
                     v7 = *(ptr_u *)&g_14abcc310;
                     v8 = (void *)v7->vt->vf14__purecall(v7, (void *)a1 + 112, v5, 0);
                 } else {

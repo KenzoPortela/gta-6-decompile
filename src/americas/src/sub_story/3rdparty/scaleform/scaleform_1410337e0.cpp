@@ -14,7 +14,7 @@ uint64_t class_1466315c0::vf52(struct s_1410337e0_1 *a2)
     uint64_t v1, v3, v7, v20, v23, v25, v29, v30, v31, v32, v33, v34, v39;
     void *v2, *v6, *v8, *v9, *v10, *v14, *v19, *v21, *v24, *v26, *v27, *v37, *v38, *v40, *v43, *v44, *v46;
     uint32_t v4, v11, v12, v18, v22;
-    uint8_t v5, v42, v45;
+    int8_t v5, v42, v45;
     struct s_1410337e0_32 *v13;
     bool v15;
     uint128_t v16, v17;
@@ -40,7 +40,7 @@ uint64_t class_1466315c0::vf52(struct s_1410337e0_1 *a2)
     if (((uint8_t (*)(FD_ANYARGS))self->vt->vf89__purecall)(self)   == 0) {
         *(uint8_t *)(v3 - 16) = 0;
         v1 = self->vt->vf21(self);
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             return v1;
         }
         v6 = (void *)(v3 - 832);
@@ -106,7 +106,7 @@ uint64_t class_1466315c0::vf52(struct s_1410337e0_1 *a2)
     v22 = v18 + 1;
     *(uint64_u *)&local_68[24] = v18;
     v23 = v20 - v22;
-    if (v20 > v22) {
+    if (__builtin_expect(!!(v20 > v22), 0)) {
         v24 = *(ptr_u *)v21;
         local_70 = (uint64_t)v21;
         v25 = (uint64_t)v24 + v20 * 40 - 32;
@@ -114,12 +114,12 @@ uint64_t class_1466315c0::vf52(struct s_1410337e0_1 *a2)
         for (;;) {
             v27 = *(ptr_u *)v25;
             *(uint64_u *)&local_68[8] = v25;
-            if (v27 != NULL) {
+            if (__builtin_expect(!!(v27 != NULL), 0)) {
                 VCALL(v27, 2)(v27, v26);
                 v25 = *(uint64_u *)&local_68[8];
             }
             v28 = ((struct class_146568df0 *)(*(ptr_u *)(v25 - 8)));
-            if (v28 != NULL) {
+            if (__builtin_expect(!!(v28 != NULL), 1)) {
                 sub_14503e5c0(v28);
             }
             v26 = (void *)local_70;
@@ -144,7 +144,7 @@ uint64_t class_1466315c0::vf52(struct s_1410337e0_1 *a2)
     }
     v33 = v32 & 0xfffffffffffffff8;
     v34 = (v33 << 3) + (v33 << 5);
-    if (v31 != 0) {
+    if (__builtin_expect(!!(v31 != 0), 0)) {
         v35 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v31 = v35->vt->vf11__purecall(v35, v31, v34);
     } else {
@@ -158,7 +158,7 @@ uint64_t class_1466315c0::vf52(struct s_1410337e0_1 *a2)
     v21 = v37;
 L_b22:
     *(uint64_u *)v19 = v22;
-    if (v20 < v22) {
+    if (__builtin_expect(!!(v20 < v22), 0)) {
         v38 = (void *)(v31 + v20 * 40);
         v39 = v22 - v20;
         do {

@@ -35,7 +35,7 @@ void class_14633bb60::sub_142bdbf60(uint32_t a2, float a3, uint8_t a4)
             } while (v6 < *(uint16_u *)v2);
         }
     }
-    if ((*(uint8_t *)(((char *)((void *)this)) + ((uint64_t)(uint8_t)a2 << 1) + 118) & 4) != 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(((char *)((void *)this)) + ((uint64_t)(uint8_t)a2 << 1) + 118) & 4) != 0), 0)) {
         this->vt->vf5(this, a2); return;
     }
     return;

@@ -20,7 +20,7 @@ int32_t class_14664d9b0__vf4(void)
         return 0;
     }
     v3 = (void *)v1->f0xc8_64;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 1)) {
         return 0;
     }
     v4 = sub_144fce550();

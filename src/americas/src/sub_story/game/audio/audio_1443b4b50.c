@@ -29,8 +29,8 @@ void sub_1443b4b50(struct s_1443b4b50_0 *a1, void *a2, void *a3, float a4, uint3
     a1->f0x28_16 = 0;
     local_38 = *(uint128_t *)(a2 + 112);
     sub_144dc3790(&local_38, &local_28);
-    v5 = *(uint128_t *)a3;
     v6 = local_28;
+    v5 = *(uint128_t *)a3;
     v7 = v_fsub32x4(v6, v5);
     v8 = v_fmul32x4(v7, v7);
     v9 = (uint32_t)v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));

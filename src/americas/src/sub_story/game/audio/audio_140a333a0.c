@@ -11,7 +11,7 @@ void sub_140a333a0(struct s_140a333a0_0 *a1, uint16_t a2, struct s_140a333a0_2 *
     uint64_t v1, v3, v4;
     struct s_140a333a0_32 *v2;
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         v1 = 0;
     } else {
         v1 = a3->f0x28_64;

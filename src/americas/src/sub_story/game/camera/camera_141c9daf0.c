@@ -47,7 +47,7 @@ void sub_141c9daf0(uint16_t a1)
         ((fn_t)v3)((uint64_t)local_301 & 0xfffffffffffffff0);
     }
     v4 = *(uint64_u *)&local_438[288];
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         ((fn_t)v4)(local_438);
     }
     return;
@@ -144,23 +144,23 @@ void sub_141c9dc10(struct s_141c9dc10_0 *a1)
             sub_140cdc1b0(1); return;
         }
         v19 = a1->f0x238_64;
-        if (v19 == 0) {
+        if (__builtin_expect(!!(v19 == 0), 0)) {
             *(v256_u *)local_48 = v256(0, 0, 0, 0);
         } else {
             v20 = a1->f0x248_64;
-            if (v20 == 0) {
+            if (__builtin_expect(!!(v20 == 0), 0)) {
                 *(uint64_u *)local_48 = 0;
                 *(uint64_u *)&local_48[8] = *(uint64_u *)(((uint64_t)a1 + 311) & 0xfffffffffffffff0);
                 *(uint128_u *)&local_48[16] = 0;
             } else {
-                *(uint64_u *)local_48 = ((uint64_t)a1 + 311) & 0xfffffffffffffff0;
                 *(uint64_u *)&local_48[8] = v19;
+                *(uint64_u *)local_48 = ((uint64_t)a1 + 311) & 0xfffffffffffffff0;
                 *(uint64_u *)&local_48[16] = a1->f0x240_64;
                 *(uint64_u *)&local_48[24] = v20;
             }
         }
         v21 = a1->f0x110_64;
-        if (v21 == 0) {
+        if (__builtin_expect(!!(v21 == 0), 0)) {
             *(v256_u *)local_68 = v256(0, 0, 0, 0);
         } else {
             v22 = a1->f0x120_64;
@@ -195,7 +195,7 @@ void sub_141c9e050(uint32_t a1, uint32_t a2)
     v2 = (uint64_t)a1 * 1072;
     v3 = sub_144d9c140(16, v2);
     v4 = a2;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v5 = v4 * 1072;
         v6 = v1 + 311;
         v7 = (void *)(v3 + 311);
@@ -210,7 +210,7 @@ void sub_141c9e050(uint32_t a1, uint32_t a2)
                 v10 = v1 + v8;
                 v11 = *(uint64_u *)(v10 + 280);
                 local_68 = (uint64_t)v10;
-                if (v11 != 0) {
+                if (__builtin_expect(!!(v11 != 0), 0)) {
                     ((fn_t)v11)(v9, v10);
                 }
                 *(uint64_u *)(v9 + 272) = *(uint64_u *)(v10 + 272);

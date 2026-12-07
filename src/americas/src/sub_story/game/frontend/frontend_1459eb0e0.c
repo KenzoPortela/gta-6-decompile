@@ -12,7 +12,7 @@ void sub_1459eb0e0(uint32_t a1)
     uint64_t v1;
     void *v2, *v3, *v4, *v5;
 
-    if (a1 != 8) {
+    if (__builtin_expect(!!(a1 != 8), 0)) {
         if (a1 != 2) {
             return;
         }

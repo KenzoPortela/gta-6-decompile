@@ -17,7 +17,7 @@ int8_t sub_14025d620(uint32_t a1)
     struct s_14025d620_32 *v3;
 
     v1 = sub_14025d650(a1);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v2 = 2;
     } else {
         v3 = (struct s_14025d620_32 *)sub_144e59150(a1);

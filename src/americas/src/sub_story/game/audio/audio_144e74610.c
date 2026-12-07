@@ -12,7 +12,7 @@ uint64_t sub_144e74610(struct s_144e74610_0 *a1)
     uint64_t v2, v3, v4;
 
     v1 = a1->f0x840_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = 0;
     } else {
         v3 = (int64_t)v1 << 3;

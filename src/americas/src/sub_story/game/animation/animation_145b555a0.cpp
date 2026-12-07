@@ -72,7 +72,7 @@ void sub_145b55650(void)
     struct class_1461cf360 *v1;
 
     v1 = (struct class_1461cf360 *)sub_144f97130(352);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         *(uint64_u *)&g_148fdce30 = 0;
         v1 = NULL;
     } else {

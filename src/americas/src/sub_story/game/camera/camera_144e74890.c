@@ -13,7 +13,7 @@ void sub_144e74890(struct s_144e74890_0 *a1)
     uint64_t rdx;
     uint64_t r8;
     struct s_144e74890_32 *v1, *v8;
-    uint8_t v2, v7, v9, v12, v18, v22, v28;
+    int8_t v2, v7, v9, v12, v18, v22, v28;
     uint32_t v3, v5, v13, v14, v16, v24, v26;
     uint64_t v4, v6, v15, v17, v21, v23, v25, v27;
     void *v10, *v11;
@@ -52,7 +52,7 @@ void sub_144e74890(struct s_144e74890_0 *a1)
                 do {
                     if ((*(uint8_t *)((void *)v1 + (v6 << 2) + 444) & 1) == 0) goto continue_b31;
                     v7 = *(uint8_t *)((void *)v1 + v6 + 408);
-                    if (((v7 != v2) & (v7 != 255)) == 0) {
+                    if (__builtin_expect(!!(((v7 != v2) & (v7 != 255)) == 0), 0)) {
                         sub_144e74b90(*(uint64_u *)((void *)v1 + (v6 << 3) + 160), 0, (uint32_t)rbx);
                         rdx = __clobbered_rdx;
                         r8 = __clobbered_r8;
@@ -63,7 +63,7 @@ void sub_144e74890(struct s_144e74890_0 *a1)
             }
         }
     }
-    if (a1->f0x10_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x10_8 == 0), 0)) {
         v8 = (struct s_144e74890_32 *)a1->f0x8_64;
         v9 = *(uint8_t *)((void *)v8 + (uint64_t)*(uint8_t *)&g_149e40e88 * 6 + 26);
         if (v9 != 30) {
@@ -115,12 +115,12 @@ void sub_144e74890(struct s_144e74890_0 *a1)
         for (;;) {
             v20 = (struct s_144e74890_33 *)v19->f0x18_64;
             v21 = *(uint64_u *)(v19->f0x0_64 + 8);
-            if (v21 != (uint64_t)class_1463b6720__vf1) {
+            if (__builtin_expect(!!(v21 != (uint64_t)class_1463b6720__vf1), 0)) {
                 ((fn_t)v21)(v19);
             } else {
                 class_1463b6720__vf1((struct class_1463b6720 *)v19);
             }
-            if (v20 == NULL) {
+            if (__builtin_expect(!!(v20 == NULL), 1)) {
                 rdx = __clobbered_rdx;
                 r8 = __clobbered_r8;
                 break;
@@ -150,7 +150,7 @@ void sub_144e74890(struct s_144e74890_0 *a1)
         } while (v24 != v25);
     } else {
         v26 = v1->f0x190_32;
-        if (v26 == 0) {
+        if (__builtin_expect(!!(v26 == 0), 1)) {
             return;
         }
         v27 = 0;

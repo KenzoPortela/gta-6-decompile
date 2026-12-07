@@ -14,7 +14,7 @@ int8_t class_146212630::vf2(struct s_1418e4a30_0 *a2)
     uint8_t v11;
 
     v1 = a2->f0x10_32;
-    if (v1 != this->f0x10_32) {
+    if (__builtin_expect(!!(v1 != this->f0x10_32), 0)) {
         return 0;
     }
     v2 = a2->f0xb0_32;

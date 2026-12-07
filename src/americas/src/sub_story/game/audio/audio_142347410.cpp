@@ -178,7 +178,7 @@ uint64_t class_1461b4840::vf7(float a2)
     if (v3 != 0) {
         v4 = this->f0x60_32;
         v5 = v3 - v4;
-        if (v5 >= v3) {
+        if (__builtin_expect(!!(v5 >= v3), 0)) {
             v6 = 0;
         } else {
             v7 = v5;
@@ -199,7 +199,7 @@ uint64_t class_1461b4840::vf7(float a2)
         }
         if (this->f0x64_8 == 0 && v6 == 0) {
             v12 = ((struct s_14050c330_0 *)(*(ptr_u *)v2->f0x170_64));
-            if (v12 != NULL) {
+            if (__builtin_expect(!!(v12 != NULL), 1)) {
                 if ((uint8_t)sub_144f82050((uint16_t)v12->f0x148_32) != 0) {
                     local_68 = v12->f0xa8_64;
                     sub_1451b8f80(&local_68, local_78);
@@ -253,7 +253,7 @@ uint64_t class_1461b4840::vf8(struct class_1463178b0 *a2)
         sub_140591580(&local_90);
         if (((uint8_t (*)(FD_ANYARGS))a2->vt->vf0)(a2, &local_90)   == 0) {
             sub_14105bdc0(&local_90);
-            if (((uint8_t (*)(FD_ANYARGS))a2->vt->vf0)(a2, &local_90)   == 0) {
+            if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))a2->vt->vf0)(a2, &local_90)   == 0), 0)) {
                 sub_142a2d8c0(&local_90);
                 if (((uint8_t (*)(FD_ANYARGS))a2->vt->vf0)(a2, &local_90)   == 0) {
                     sub_141860a30(&local_90);

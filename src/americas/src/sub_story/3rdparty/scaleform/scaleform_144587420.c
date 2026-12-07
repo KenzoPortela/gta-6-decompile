@@ -12,7 +12,7 @@ void sub_144587420(struct s_144587420_0 *a1, void *a2)
     struct class_14663bde0 *v6;
 
     v1 = a1->f0x8_64;
-    if (v1 > 31) {
+    if (__builtin_expect(!!(v1 > 31), 0)) {
         v2 = a1->f0x10_64;
         if (v1 != 32) {
             if (v1 >= v2) {
@@ -21,8 +21,8 @@ void sub_144587420(struct s_144587420_0 *a1, void *a2)
                 a1->f0x118_64 = v3->vt->vf11__purecall(v3, a1->f0x118_64, v2 << 4);
             }
         } else {
-            v4 = v2 << 4;
             a1->f0x10_64 = v2 << 1;
+            v4 = v2 << 4;
             v5 = (void *)a1->f0x0_64;
             if (v5 == NULL) {
                 v6 = *(ptr_u *)&g_14abcc310;

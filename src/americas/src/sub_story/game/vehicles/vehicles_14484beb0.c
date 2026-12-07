@@ -16,7 +16,7 @@ void sub_14484beb0(struct s_14484beb0_0 *a1, struct s_14484beb0_1 *a2)
         v3 = v2;
         v4 = v1;
     } else {
-        if (a1->f0x0_32 < v1) {
+        if (__builtin_expect(!!(a1->f0x0_32 < v1), 0)) {
             a1->f0x0_32 = v1;
         }
         v5 = (uint64_t)v1 << 3;
@@ -34,7 +34,7 @@ void sub_14484beb0(struct s_14484beb0_0 *a1, struct s_14484beb0_1 *a2)
         v4 = a2->f0x4_32;
     }
     a1->f0x0_32 = v3;
-    a1->f0x4_32 = v4;
     a2->f0x0_64 = 32;
+    a1->f0x4_32 = v4;
     return;
 }

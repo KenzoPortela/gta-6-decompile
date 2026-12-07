@@ -28,7 +28,7 @@ void sub_144bfd530(void *a1, void *a2)
         sub_1402a5ca0(&local_38, ((struct s_1400bd5f0_0 *)(&g_14a9ecad8)));
         v2 = local_38;
         v3 = v2 == 0;
-        if (v3) {
+        if (__builtin_expect(!!(v3), 0)) {
             v4 = 0xffffffff;
         } else {
             v4 = (uint32_t)sub_145171ec0(v2);

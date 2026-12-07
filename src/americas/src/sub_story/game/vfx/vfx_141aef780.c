@@ -70,12 +70,12 @@ void *sub_141aef850(void *a1, uint16_t a2, uint32_t a3)
         v2 = v2 >> 1;
         v5 = v2 * 2856;
         if (*(uint32_u *)(v3 + v5) < a3) {
-            v2 = ~v2 + v4;
             v3 = v3 + 2856 + v5;
+            v2 = ~v2 + v4;
         }
         v4 = v2;
     } while (v4 > 0);
-    if ((uint64_t)v3 != (uint64_t)a1 + v1 * 2856 && *(uint32_u *)v3 == a3) {
+    if (__builtin_expect(!!((uint64_t)v3 != (uint64_t)a1 + v1 * 2856 && *(uint32_u *)v3 == a3), 0)) {
         return v3 + 8;
     }
     return NULL;

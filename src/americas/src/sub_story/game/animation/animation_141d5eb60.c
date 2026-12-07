@@ -18,7 +18,7 @@ uint64_t sub_141d5eb60(struct s_141d5eb60_0 *a1, float a2)
         return 0;
     }
     v1 = (struct s_141d5eb60_32 *)sub_1451585e0(a1->f0x9c_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = (struct s_141d5eb60_33 *)v1->f0x1340_64;

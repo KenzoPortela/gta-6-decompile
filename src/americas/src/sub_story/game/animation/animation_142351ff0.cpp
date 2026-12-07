@@ -7,7 +7,7 @@ void sub_142351ff0(uint64_t a1, struct class_1461bc950 *a2)
 {
     void *v1;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v1 = ((char *)((void *)a2)) + 24;
         *(uint128_u *)(((char *)((void *)a2)) + 8) = 0;
         a2->vt = ((struct class_1461bc950_vtbl *)((void *)&g_1461bc950));

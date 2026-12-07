@@ -13,14 +13,14 @@ uint64_t sub_144e96590(void *a1, struct s_144e96590_1 *a2, uint32_t a3, uint32_t
     uint32_t v1, v6, v7, v20;
     void *v2, *v3, *v5, *v21;
     bool v4, v8, v9, v13, v14;
-    uint64_t v10, v11, v12, v15, v16, v17, v18, v19;
+    int64_t v10, v11, v12, v15, v16, v17, v18, v19;
 
     v1 = a3 << 2;
     v2 = a1 + ((uint64_t)a4 << 2);
     v3 = v2 + 0x34e20;
     v4 = v1 != 16;
     if (v4) {
-        if (v1 != 8) {
+        if (__builtin_expect(!!(v1 != 8), 0)) {
             if (v1 != 4) {
                 v5 = (void *)memcmp(v3, a2, v1);
             } else {
@@ -54,10 +54,12 @@ uint64_t sub_144e96590(void *a1, struct s_144e96590_1 *a2, uint32_t a3, uint32_t
             }
         }
     }
-    if ((uint32_t)(uint64_t)v5 == 0) {
+    if (__builtin_expect(!!((uint32_t)(uint64_t)v5 == 0), 1)) {
         return (uint64_t)v5;
     }
-    if (v4) {
+    if (!(v4)) {
+        *(uint128_u *)v3 = *(uint128_u *)a2;
+    } else {
         if (v1 != 8) {
             if (v1 != 4) {
                 v5 = (void *)memcpy(v3, a2, v1);
@@ -70,8 +72,6 @@ uint64_t sub_144e96590(void *a1, struct s_144e96590_1 *a2, uint32_t a3, uint32_t
             v5 = (void *)a2->f0x0_64;
             *(ptr_u *)v3 = v5;
         }
-    } else {
-        *(uint128_u *)v3 = *(uint128_u *)a2;
     }
     v21 = (void *)((uint64_t)a1 + 0xfffffffffffedd24);
     *(uint8_t *)v21 = *(uint8_t *)v21 | 0x40;

@@ -10,7 +10,7 @@ void class_1466736f0::sub_145919130()
     uint32_t v3;
     uint8_t local_11;
 
-    if (this->f0x4e0_8 != 1) {
+    if (__builtin_expect(!!(this->f0x4e0_8 != 1), 1)) {
         return;
     }
     if ((this->f0x130_8 & 1) != 0) {
@@ -20,7 +20,7 @@ void class_1466736f0::sub_145919130()
     this->vt->vf133(this, &local_11);
     v1 = this->f0x130_16;
     v2 = local_11;
-    if ((uint8_t)(((uint32_t)v1 & 2) >> 1) != v2) {
+    if (__builtin_expect(!!((uint8_t)(((uint32_t)v1 & 2) >> 1) != v2), 0)) {
         v3 = ((uint32_t)v1 & 0xfffffffd) + ((uint64_t)v2 << 1);
         this->f0x130_16 = v3;
     } else {

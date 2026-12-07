@@ -29,7 +29,7 @@ int8_t class_1463b4f30::vf47()
         v3 = (uint8_t)this->sub_141fed270() & v2;
         return v3;
     }
-    if (v1 == NULL || (int8_t)v1->f0x144_8 >= 0) {
+    if (__builtin_expect(!!(v1 == NULL || (int8_t)v1->f0x144_8 >= 0), 1)) {
         v2 = 0;
     } else {
         v2 = (this->f0x18_8 & 8) >> 3;

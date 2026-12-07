@@ -10,15 +10,15 @@ int8_t sub_144e92980(uint32_t a1, uint8_t a2)
     uint32_t v2, v4;
     uint64_t v3;
 
-    if ((~a1 & 0x3fffff) == 0) {
+    if (__builtin_expect(!!((~a1 & 0x3fffff) == 0), 0)) {
         return 0;
     }
     v1 = (struct s_144e92980_32 *)sub_144e929d0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 0;
     }
     v2 = (uint32_t)v1->f0x99_8 & 7;
-    if (v2 != 5) {
+    if (__builtin_expect(!!(v2 != 5), 0)) {
         if (v2 != 6) {
             return 0;
         }

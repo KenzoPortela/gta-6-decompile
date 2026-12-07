@@ -17,7 +17,7 @@ void class_1461d74b0::dtor()
     v1 = this->f0x48_32;
     v2 = (void *)this->f0x50_64;
     v3 = v1 << 4;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = 0;
         for (;;) {
             if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v4 >> 4) * 272 + (v4 & 0xf)))) break;
@@ -33,22 +33,22 @@ void class_1461d74b0::dtor()
     }
     v6 = (uint64_t)(v1 & 0xfffffff) * 272;
     v7 = (uint64_t)(v4 >> 4) * 272 + (uint8_t)(v4 << 4);
-    if (v7 != v6) {
+    if (__builtin_expect(!!(v7 != v6), 0)) {
         v8 = v6 + 16;
         v9 = ((char *)(v2)) + 8;
         v10 = v7 + 16;
         do {
             v11 = ((char *)(v9)) + v10;
-            if (*(uint32_u *)v11 != 0x1ffff) {
+            if (__builtin_expect(!!(*(uint32_u *)v11 != 0x1ffff), 0)) {
                 sub_141307ff0(v11);
             }
-            if (v4 == v3) {
+            if (__builtin_expect(!!(v4 == v3), 0)) {
                 v12 = v3;
                 goto continue_b54;
             }
             v12 = v4 + 1;
             for (;;) {
-                if (v12 >= v3) {
+                if (__builtin_expect(!!(v12 >= v3), 0)) {
                     if (v12 == v3) {
                         v12 = v3;
                         break;

@@ -65,7 +65,7 @@ int8_t sub_144a7a4e0(struct s_144a7a4e0_0 *a1, uint64_t a2, uint128_t a3)
         case 4:
             if ((v2 & 1) != 0) {
                 v22 = as_f32(*(uint32_u *)(v5 + (v12 << 2)) & 0x7fffffff);
-                if ((int32_t)as_u32(v22) < 2139095040) {
+                if (__builtin_expect(!!((int32_t)as_u32(v22) < 2139095040), 0)) {
                     v2 = 100000000.0f > v22;
                     goto continue_b18;
                 }

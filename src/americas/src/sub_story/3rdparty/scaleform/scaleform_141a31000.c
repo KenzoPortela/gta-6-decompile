@@ -10,8 +10,8 @@ uint64_t sub_141a31000(struct s_141a31000_0 *a1, uint8_t a2)
     uint64_t v1;
 
     sub_1417bbfc0(a1, a2);
-    a1->f0x208_64 = ((uint32_t)a2 << 8) | (a1->f0x208_64 & 0xfffffffffffffeff);
     a1->f0x0_8 = (a1->f0x0_8 & 0xfe) | a2;
+    a1->f0x208_64 = ((uint32_t)a2 << 8) | (a1->f0x208_64 & 0xfffffffffffffeff);
     if (a2 == 0) {
         sub_143059f30(a1);
         v1 = a1->f0x208_64 | 0x8000000;

@@ -28,7 +28,7 @@ void class_1463fee10::dtor()
     this->f0x28_64 = 0;
     this->f0x14_32 = 0;
     v2 = this->f0x18_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_144d9c130(v2);
     }
     this->f0x10_32 = 0;

@@ -24,7 +24,7 @@ void sub_1457f2d80(struct class_1464078d0 *a1)
 
     *(uint128_t *)(((char *)((void *)a1)) + 432) = 0;
     v1 = *(uint32_u *)(a1->f0x10_64 + 156);
-    if (*(int8_t *)(sub_144fa1860(v1) + 3650) < 0) {
+    if (__builtin_expect(!!(*(int8_t *)(sub_144fa1860(v1) + 3650) < 0), 0)) {
         v2 = *(uint32_u *)&g_14abbef40;
         *(uint32_u *)&g_1487633e0 = v2;
         v3 = sub_144f3aef0(v1);

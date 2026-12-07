@@ -27,7 +27,7 @@ int32_t class_146612e90::vf4(struct s_14004dc20_0 *a2)
     }
     v2 = v1->f0x9c_32;
     v3 = (struct s_144406390_33 *)sub_144fbbe70(v2);
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = (struct s_144406390_35 *)sub_144fa4e80(v2);
         if (v4 == NULL) {
             return 0;
@@ -67,7 +67,7 @@ int32_t class_146612e90::vf4(struct s_14004dc20_0 *a2)
     if (0.005f > as_f32((uint32_t)v12)) {
         return v13;
     }
-    if (this->f0x14_8 == 0) {
+    if (__builtin_expect(!!(this->f0x14_8 == 0), 1)) {
         if ((uint8_t)sub_145218b30(insert128(v12, v11->f0xf0_16, 0, 16), v3->f0x80_8) != 0) {
             return v13;
         }

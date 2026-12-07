@@ -20,7 +20,7 @@ int8_t sub_14305f900(void *a1, void *a2, void *a3, struct s_14305f900_3 *a4)
     v2 = *(uint128_t *)a3;
     v3 = *(uint128_t *)a2;
     v4 = *(uint128_t *)a1;
-    if (v1 >= 0.0f) {
+    if (__builtin_expect(!!(v1 >= 0.0f), 1)) {
         local_d8 = v3;
         sub_144dc3790(&local_d8, &local_b8);
         v5 = local_b8;

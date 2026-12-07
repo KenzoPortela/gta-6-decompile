@@ -16,8 +16,8 @@ int8_t sub_1420fe640(struct s_1420fe640_0 *a1, struct s_1420fe640_1 *a2)
     } else {
         v3 = sub_140b83810((a1->f0x10_64 & 0xfffffffffffffffc) + 12, (a2->f0x10_64 & 0xfffffffffffffffc) + 12);
         if ((uint32_t)v3 == 0) {
-            v4 = a1->f0x4a_8;
             v5 = a2->f0x4a_8;
+            v4 = a1->f0x4a_8;
             if (((v4 ^ v5) & 1) != 0) {
                 return 0;
             }
@@ -27,9 +27,9 @@ int8_t sub_1420fe640(struct s_1420fe640_0 *a1, struct s_1420fe640_1 *a2)
     }
     if ((v2 >> 11) & 1 && (a2->f0x4d_8 & 8) != 0) {
         v3 = a1->f0x38_64;
-        if (v3 == a2->f0x38_64) {
-            v4 = a1->f0x4a_8;
+        if (__builtin_expect(!!(v3 == a2->f0x38_64), 0)) {
             v5 = a2->f0x4a_8;
+            v4 = a1->f0x4a_8;
             if (((v4 ^ v5) & 1) == 0) {
                 return ((v5 & 2) == 0) ^ ((v4 & 2) >> 1);
             }

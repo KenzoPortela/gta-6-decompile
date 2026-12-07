@@ -35,7 +35,7 @@ int8_t class_14660d370::vf4(struct s_140001140_32 *a2)
                 v11 = (v9 != 1) & ((int32_t)v2 >= v5);
                 v12 = v11;
                 v13 = (int32_t)v8 < v5;
-                if (v11 != 1 || (v10 | v13) == 0) {
+                if (__builtin_expect(!!(v11 != 1 || (v10 | v13) == 0), 0)) {
                     return v12;
                 }
                 v14 = v6 + v8 + 1;
@@ -56,8 +56,8 @@ int8_t class_14660d370::vf4(struct s_140001140_32 *a2)
             if (v3 == 0) {
                 v21 = 1;
             } else {
-                *(uint16_u *)local_148 = 0;
                 *(uint8_t *)&local_148[2] = 1;
+                *(uint16_u *)local_148 = 0;
                 *(uint16_u *)&local_148[72] = 0;
                 *(v256_u *)&local_148[40] = v256(0, 0, 0, 0);
                 *(v256_u *)&local_148[8] = v256(0, 0, 0, 0);
@@ -81,7 +81,7 @@ int8_t class_14660d370::vf4(struct s_140001140_32 *a2)
             if (v25 < v24) {
                 return 0;
             }
-            if (v25 <= v22 && v23 >= v24) {
+            if (__builtin_expect(!!(v25 <= v22 && v23 >= v24), 0)) {
                 return 1;
             }
             v26 = (uint32_t)v20 - 1;

@@ -14,7 +14,7 @@ void sub_141508900(struct s_141508910_0 *a1, uint32_t a2, uint32_t a3, void *a4,
 
 void sub_141508910(struct s_141508910_0 *a1, uint32_t a2, uint32_t a3, void *a4, uint32_t a5)
 {
-    uint32_t v1, v5, v8, v9, v10, v13;
+    int32_t v1, v5, v8, v9, v10, v13;
     struct s_141508910_32 *v2;
     uint64_t v3, v7, v12;
     bool v4, v6, v11;
@@ -24,7 +24,7 @@ void sub_141508910(struct s_141508910_0 *a1, uint32_t a2, uint32_t a3, void *a4,
     v2 = (struct s_141508910_32 *)a1->f0x0_64;
     v3 = a3;
     if (v2 != NULL) {
-        if ((uint8_t)sub_144e52850(v2->f0x9c_32) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144e52850(v2->f0x9c_32) != 0), 1)) {
             return;
         }
     }
@@ -34,7 +34,7 @@ void sub_141508910(struct s_141508910_0 *a1, uint32_t a2, uint32_t a3, void *a4,
     }
     v5 = -(int32_t)v4 | (v1 + *(uint32_u *)&g_14abbef40);
     v6 = a4 != NULL;
-    if (v6) {
+    if (__builtin_expect(!!(v6), 0)) {
         if ((uint8_t)sub_141508a20(a1, *(uint32_u *)a4, a2, v3, v5) != 0) {
             return;
         }

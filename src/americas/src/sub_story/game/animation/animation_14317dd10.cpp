@@ -115,7 +115,7 @@ void class_1463cf280::vf7(struct s_14317dd80_1 *a2, uint64_t a3, uint64_t a4, ui
         v17 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
         v18 = v17->f0x20_64;
         for (;;) {
-            if ((uint32_t)v18 == 0x1fffe) {
+            if (__builtin_expect(!!((uint32_t)v18 == 0x1fffe), 1)) {
                 __trap("bp");
             }
             v19 = (uint64_t)(uint32_t)v18 << 2;
@@ -173,11 +173,11 @@ void sub_14317df10(void *a1, uint32_t a2)
     uint8_t local_58[16];
     uint8_t local_48[32];
 
-    if (*(uint8_t *)&g_14abcdc80 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14abcdc80 == 0), 0)) {
         sub_140004b40(((struct s_140004b40_0 *)(&g_14abcdc88)));
         if (*(uint8_t *)&g_14abcdc80 == 0) {
             v1 = (struct class_1466d09d0 *)sub_144f97130(80);
-            if (v1 != NULL) {
+            if (__builtin_expect(!!(v1 != NULL), 0)) {
                 ((struct class_1466d09d0 *)(v1))->ctor();
                 v2 = (struct class_14633d7c0 *)sub_144f97130(24);
                 if (v2 != NULL) {
@@ -243,7 +243,7 @@ struct class_146693140 *sub_14317e0a0(void)
     struct class_146693140 *v1;
 
     v1 = (struct class_146693140 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(48, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_146693140 *)(v1))->ctor();
     }
     return v1;

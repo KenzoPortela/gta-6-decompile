@@ -135,7 +135,7 @@ int32_t sub_140b2a3a0(uint64_t a1)
     if (v3->f0x30_8 == 2) {
         return sub_140b29550(v4->f0x404_32, v3->f0x9c_32, a1);
     }
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 1)) {
         v5 = 0;
     } else {
         v5 = sub_140c416c0(v4);

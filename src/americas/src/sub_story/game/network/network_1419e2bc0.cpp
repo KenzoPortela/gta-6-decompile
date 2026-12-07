@@ -127,13 +127,13 @@ void sub_1419e2e70(struct s_1419e2e70_0 *a1, void *a2)
         }
     }
     v2 = a1->f0x1f0_32;
-    if (((v1 == v2) | (v2 == 0)) == 0) {
+    if (__builtin_expect(!!(((v1 == v2) | (v2 == 0)) == 0), 0)) {
         local_38 = *(uint128_t *)(a1->f0x10_64 + 112);
         sub_144dc3790(&local_38, local_28);
         sub_1451b9ca0(((char *)((void *)a1)) + 384, local_28);
         sub_1457c2d50(a1);
-        v3 = a1->f0x1f0_32;
         v4 = *(uint32_u *)a2;
+        v3 = a1->f0x1f0_32;
     } else {
         v3 = v2;
         v4 = v1;

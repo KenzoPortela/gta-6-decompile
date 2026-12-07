@@ -20,7 +20,7 @@ void class_1463d5e20::sub_1411a4aa0(struct s_1411a4aa0_1 *a2)
     uint64_t rdi;
     uint64_t rbx;
     uint64_t rax;
-    uint8_t v1, v2, v21;
+    int8_t v1, v2, v21;
     struct s_1411a4aa0_32 *v3;
     uint64_t v4, v5, v6, v8, v9, v10, v12, v13, v17, v18, v19;
     void *v7;
@@ -48,7 +48,7 @@ void class_1463d5e20::sub_1411a4aa0(struct s_1411a4aa0_1 *a2)
     local_40 = rbx;
     local_48 = rax;
     v1 = this->f0xf6_8;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = a2->f0xf6_8;
         if (v2 == 0) {
             return;
@@ -100,7 +100,7 @@ void class_1463d5e20::sub_1411a4aa0(struct s_1411a4aa0_1 *a2)
         v20->f0xf6_8 = (uint8_t)v10 + v1;
         v21 = v20->f0x106_8;
         if ((v21 & 2) != 0) {
-            if ((v21 & 4) == 0) {
+            if (__builtin_expect(!!((v21 & 4) == 0), 0)) {
                 if (v7 != NULL) {
                     sub_144d9c130(((uint64_t)(v7)));
                     v20 = (struct s_1411a4aa0_33 *)local_48;
@@ -110,8 +110,8 @@ void class_1463d5e20::sub_1411a4aa0(struct s_1411a4aa0_1 *a2)
                 v20 = (struct s_1411a4aa0_33 *)local_48;
             }
         }
-        v20->f0x106_8 = (v20->f0x106_8 & 0xf9) | 2;
         v20->f0x20_64 = (uint64_t)v15;
+        v20->f0x106_8 = (v20->f0x106_8 & 0xf9) | 2;
     } else {
         this->f0x106_8 = this->f0x106_8 & 0xfd;
         this->f0xf6_8 = a2->f0xf6_8;

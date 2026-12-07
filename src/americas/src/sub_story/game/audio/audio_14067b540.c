@@ -32,12 +32,12 @@ void sub_14067b540(struct s_14067b540_0 *a1, uint64_t a2)
             while (v10 != 0) {
                 v9 = v7 + ((uint64_t)((uint32_t)(((uint64_t)v9 - (uint64_t)v7 + 8) >> 3) & v8) << 3);
                 v10 = *(uint64_u *)v9;
-                if (v10 == a2) {
+                if (__builtin_expect(!!(v10 == a2), 0)) {
                     a1->f0x3a_8 = 0;
                     return;
                 }
             }
-            if (a1->f0xc_32 == v6 * 75 / 100) {
+            if (__builtin_expect(!!(a1->f0xc_32 == v6 * 75 / 100), 0)) {
                 v11 = v6;
                 goto L_b12;
             }
@@ -63,8 +63,8 @@ void sub_14067b540(struct s_14067b540_0 *a1, uint64_t a2)
                 if (v18 == 0) goto continue_b17;
                 v19 = ((v18 >> 33) ^ v18) * 0xff51afd7ed558ccd;
                 v20 = a1->f0x10_64;
-                v21 = a1->f0x8_32 - 1;
                 v22 = ((v19 >> 33) ^ v19) * 0xc4ceb9fe1a85ec53;
+                v21 = a1->f0x8_32 - 1;
                 v23 = ((uint32_t)(v22 >> 33) ^ (uint32_t)v22) & v21;
                 if (*(uint64_u *)(v20 + (v23 << 3)) != 0) {
                     v24 = (void *)(v20 + 8);

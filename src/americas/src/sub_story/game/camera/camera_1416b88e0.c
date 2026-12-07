@@ -23,7 +23,7 @@ void sub_1416b88e0(struct s_1416b88e0_0 *a1)
     uint8_t local_38[32];
 
     v1 = a1->f0x8_64 & 0xfffffffffffffff0;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(uint32_u *)(v1 + 180) & 0x3e;
@@ -31,7 +31,7 @@ void sub_1416b88e0(struct s_1416b88e0_0 *a1)
         return;
     }
     v3 = (void *)a1 + 120;
-    if (a1->f0x88_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x88_64 != 0), 0)) {
         v4 = 1;
     } else {
         v5 = (struct s_1452bc090_0 *)sub_1416b89e0(a1->f0x30_64);

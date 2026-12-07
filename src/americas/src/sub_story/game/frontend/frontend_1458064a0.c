@@ -10,7 +10,7 @@ int32_t sub_1458064a0(uint32_t a1, struct s_1458064a0_1 *a2)
     uint64_t v2;
 
     v1 = (struct s_1458064a0_32 *)a2->f0x150_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = sub_14284e980(v1->f0x8_64, v1->f0x10_16, a1);
         if (v2 != 0) {
             return *(uint32_u *)v2 * 3600;

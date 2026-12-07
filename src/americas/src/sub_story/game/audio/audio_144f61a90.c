@@ -38,7 +38,7 @@ int16_t sub_144f61a90(void *a1)
             return (uint64_t)v3;
         continue_144f61ab7:
             v4 = v4 + 1;
-            if (v2 == v4) {
+            if (__builtin_expect(!!(v2 == v4), 1)) {
                 v3 = (struct s_144f61a90_32 *)(uint64_t)v2;
                 break;
             }
@@ -46,7 +46,7 @@ int16_t sub_144f61a90(void *a1)
     }
     v10 = *(uint32_u *)v1;
     v3 = (struct s_144f61a90_32 *)(((uint64_t)v3 & 0xffffffffffff0000) | 0xffff);
-    if (v10 == 0) {
+    if (__builtin_expect(!!(v10 == 0), 1)) {
         return (uint64_t)v3;
     }
     v11 = 0;
@@ -54,7 +54,7 @@ int16_t sub_144f61a90(void *a1)
         v12 = *(uint32_u *)(a1 + (v11 << 2) + 40);
         if ((v12 & 0x3f8000) == 0xd0000) break;
         v11 = v11 + 1;
-        if (v10 == v11) {
+        if (__builtin_expect(!!(v10 == v11), 1)) {
             return (uint64_t)v3;
         }
     }
@@ -75,7 +75,7 @@ int16_t sub_144f61ba0(int32_t a1, void *a2, uint64_t a3)
     uint64_t rax;
     uint64_t v1, v2, v3;
     void *v4;
-    uint16_t v5;
+    int16_t v5;
     uint8_t v6, v7;
 
     if (a1 < 1) {

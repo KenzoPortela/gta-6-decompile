@@ -14,11 +14,11 @@ int32_t sub_145b17ea0(struct s_145b17ea0_0 *a1, void *a2, uint16_t a3)
     struct s_145b17ea0_32 *v2;
     uint32_t local_24;
 
-    if (a1->f0x168_32 == -1) {
+    if (__builtin_expect(!!(a1->f0x168_32 == -1), 1)) {
         return 0;
     }
     v1 = a1->f0x160_32;
-    if (v1 != 0x1ffff) {
+    if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
         v2 = *(ptr_u *)&g_149eddc80;
         v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
         if ((v1 ^ v3) <= 0x1ffff) {

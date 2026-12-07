@@ -23,25 +23,25 @@ void sub_141b0ea60(struct s_141b0ea60_0 *a1)
     }
     a1->f0x178_32 = 0;
     a1->f0x180_64 = 0;
-    if (a1->f0x11a_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x11a_16 != 0), 0)) {
         v3 = a1->f0x110_64;
         if (v3 != 0) {
             sub_144d9c130(v3);
         }
     }
-    if (a1->f0x10a_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x10a_16 != 0), 0)) {
         v4 = a1->f0x100_64;
         if (v4 != 0) {
             sub_144d9c130(v4);
         }
     }
-    if (a1->f0xfa_16 != 0) {
+    if (__builtin_expect(!!(a1->f0xfa_16 != 0), 0)) {
         v5 = a1->f0xf0_64;
         if (v5 != 0) {
             sub_144d9c130(v5);
         }
     }
-    if (a1->f0xea_16 != 0) {
+    if (__builtin_expect(!!(a1->f0xea_16 != 0), 0)) {
         v6 = a1->f0xe0_64;
         if (v6 != 0) {
             sub_144d9c130(v6);
@@ -49,7 +49,7 @@ void sub_141b0ea60(struct s_141b0ea60_0 *a1)
     }
     if (a1->f0xda_16 != 0) {
         v7 = a1->f0xd0_64;
-        if (v7 != 0) {
+        if (__builtin_expect(!!(v7 != 0), 0)) {
             sub_144d9c130(v7);
         }
     }

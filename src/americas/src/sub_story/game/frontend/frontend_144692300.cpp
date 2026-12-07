@@ -111,8 +111,8 @@ int8_t sub_144692530(struct class_14665b220 *a1)
     uint128_t local_68;
     uint128_t local_58;
 
-    v1 = *(uint32_u *)&g_14a94ff70 + a1->f0x1d4_32;
     v2 = *(uint32_u *)&g_14abbef40;
+    v1 = *(uint32_u *)&g_14a94ff70 + a1->f0x1d4_32;
     if (v1 < v2) {
         a1->f0x1d4_32 = v2;
         v3 = *(uint64_u *)&g_146df5b88;

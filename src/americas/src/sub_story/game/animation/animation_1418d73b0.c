@@ -43,7 +43,7 @@ void sub_1418d73b0(struct s_1418d73b0_0 *a1, uint64_t a2, uint64_t a3, uint128_t
                     v10 = *(ptr_u *)(v1->f0x70_64 + ((int64_t)v9 << 4));
                     if (v10 == NULL) break;
                     v11 = v10->f0x6c_8;
-                    if (v6 >> 32 == 0) {
+                    if (__builtin_expect(!!(v6 >> 32 == 0), 1)) {
                         if (((uint32_t)v11 & 3) != 2) {
                             if ((v11 & 1) != 0) break;
                         } else {

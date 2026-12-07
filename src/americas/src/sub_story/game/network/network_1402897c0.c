@@ -34,8 +34,8 @@ int32_t sub_1402897c0(struct s_1402897c0_0 *a1, float a2, void *a3, uint8_t a4, 
         a1->f0xb4_8 = 0;
         a1->f0xb6_8 = v1;
         a1->f0x40_32 = as_u32(a2);
-        a1->f0xb7_8 = v2;
         a1->f0xc8_8 = 0;
+        a1->f0xb7_8 = v2;
         v4 = 0;
     }
     return v4;

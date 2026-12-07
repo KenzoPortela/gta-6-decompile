@@ -7,7 +7,7 @@
 uint64_t sub_14451fed0(struct s_14451fed0_0 *a1)
 {
     uint128_t v1;
-    uint32_t v2;
+    int32_t v2;
 
     ((void (*)(FD_ANYARGS))sub_140448070)(  &v1);
     v2 = v_fcmp_une32x4(v1, 0) & v_fcmp_ole32x4((uint128_t)a1->f0x8_32, v1);

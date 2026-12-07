@@ -27,7 +27,7 @@ int8_t sub_145567b50(struct s_145567b50_0 *a1, struct s_145567b50_1 *a2)
     } else {
         v3 = v2->f0x60_64;
     }
-    if (v1 != v3) {
+    if (__builtin_expect(!!(v1 != v3), 1)) {
         return 1;
     }
     v4 = a1->f0xb4_32;

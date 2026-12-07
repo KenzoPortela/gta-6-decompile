@@ -12,7 +12,7 @@ void sub_14558d880(struct s_14558d880_0 *a1, struct s_14558d880_1 *a2, uint8_t a
     if (a2 == NULL) {
         return;
     }
-    if ((*(uint8_t *)(*(uint64_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 32) + 1035) & 4) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(*(uint64_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 32) + 1035) & 4) == 0), 1)) {
         return;
     }
     sub_140019da0(*(uint32_u *)(a2->f0x10_64 + 12), &local_1c);

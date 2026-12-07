@@ -11,7 +11,7 @@
 void sub_14242a170(struct s_14242a170_0 *a1, uint64_t a2)
 {
     struct s_14242a170_32 *v1;
-    uint32_t v2, v4, v5, v6, v9, v11, v12;
+    int32_t v2, v4, v5, v6, v9, v11, v12;
     struct s_14242a170_33 *v3;
     struct s_14242a170_1 *v7;
     uint64_t v8;
@@ -28,13 +28,13 @@ void sub_14242a170(struct s_14242a170_0 *a1, uint64_t a2)
         v4 = v2 & 0x1ffff;
         v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
         v6 = v2 ^ v5;
-        if (v6 > 0x1ffff) {
+        if (__builtin_expect(!!(v6 > 0x1ffff), 0)) {
             v7 = NULL;
             a2 = v4;
             v8 = v6;
         } else {
             v9 = v3->f0x30_32;
-            if ((v5 & v9) != v9) {
+            if (__builtin_expect(!!((v5 & v9) != v9), 0)) {
                 v7 = NULL;
                 a2 = v4;
                 v8 = v9;

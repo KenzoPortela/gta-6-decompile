@@ -17,7 +17,7 @@ void *sub_145267140(void *a1, uint32_t a2, uint32_t a3)
     } else {
         v1 = a3 != 0;
     }
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return NULL;
     }
     if (*(uint8_t *)(sub_1452672a0(a1) + 136) == 0) {
@@ -28,13 +28,13 @@ void *sub_145267140(void *a1, uint32_t a2, uint32_t a3)
     if (v3 == 0) {
         return NULL;
     }
-    v4 = v3 - 1;
     v5 = v2->f0x8_64;
+    v4 = v3 - 1;
     v6 = v4 & a2;
     v7 = (struct s_145267140_35 *)(v5 + (v6 << 5));
     v8 = *(uint32_u *)v7;
     v9 = v8 != 0;
-    if (((v8 == a2) | (v8 == 0)) == 0) {
+    if (__builtin_expect(!!(((v8 == a2) | (v8 == 0)) == 0), 0)) {
         v10 = (void *)(v5 + 32);
         for (;;) {
             v6 = (uint32_t)(((v6 << 5) + (uint64_t)v10 - v5) >> 5) & v4;

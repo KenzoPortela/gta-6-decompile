@@ -15,7 +15,7 @@ int32_t sub_1412a6230(struct s_1412a6230_0 *a1, void *a2, void *a3, uint64_t a4,
     v1 = a7;
     v2 = (void *)a6;
     v3 = a5;
-    if (a1->f0x84_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x84_8 != 1), 0)) {
         local_28 = *(uint128_t *)v2;
         v4 = sub_1412a6ab0(a1, a2, a3, a4, v3, &local_28, v1);
     } else {

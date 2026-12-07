@@ -49,7 +49,7 @@ void sub_145b22080(struct s_145b22080_0 *a1, uint32_t a2, float a3, uint8_t a4)
     a1->f0x108_16 = a1->f0x108_16 | v2;
     a1->f0x10c_16 = a1->f0x10c_16 | v2;
     a1->f0x110_16 = a1->f0x110_16 | v2;
-    if (a4 != 0) {
+    if (__builtin_expect(!!(a4 != 0), 0)) {
         a1->f0x10a_16 = a1->f0x10a_16 | v2;
     }
     return;

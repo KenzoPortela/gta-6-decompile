@@ -46,7 +46,7 @@ void sub_14266bba0(void *a1, void *a2)
     uint128_t local_38;
     uint128_t local_28;
 
-    if (*(uint8_t *)&g_147c262b0 == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_147c262b0 == 1), 0)) {
         sub_141b0d9d0(1);
     }
     local_28 = *(uint128_t *)a2;

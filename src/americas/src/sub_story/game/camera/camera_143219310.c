@@ -11,8 +11,8 @@ int32_t sub_143219310(struct s_143219310_0 *a1)
     struct s_143219310_32 *v5;
     uint64_t local_10;
 
-    v1 = *(uint64_u *)&g_14abce178;
     v2 = *(uint64_u *)a1->f0x0_64;
+    v1 = *(uint64_u *)&g_14abce178;
     local_10 = v2;
     if (((v1 + 0x1fffff >= v2) & (v1 <= v2)) == 1) {
         v3 = *(uint64_u *)&g_14abce1e8;

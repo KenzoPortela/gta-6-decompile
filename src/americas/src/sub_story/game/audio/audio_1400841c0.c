@@ -11,7 +11,7 @@ uint128_t sub_1400841c0(struct s_1400841c0_0 *a1, uint8_t a2, uint128_t a3)
 {
     uint128_t v1, v10;
     uint64_t v2, v6, v14, v16, v18, v22;
-    uint16_t v3, v11, v20;
+    int16_t v3, v11, v20;
     void *v4, *v7, *v9, *v12, *v15, *v17, *v24;
     uint32_t v5, v13, v19, v21;
     int64_t v8, v23;

@@ -22,7 +22,7 @@ void sub_145572550(void)
     v3 = sub_14513f300();
     v4 = v1 + 75.0f;
     *(uint32_u *)&g_146ab4cd0 = v3;
-    if (1e-6f > as_f32((uint32_t)v3)) {
+    if (__builtin_expect(!!(1e-6f > as_f32((uint32_t)v3)), 0)) {
         v5 = v2 > 1000.0f;
         v6 = v_shuffle32x8(zext256_32(as_u32(v2)), zext256_32(as_u32(v2)), 0, 0, 0, 0, 0, 0, 0, 0);
         if (!(1000.0f > v1)) {
@@ -82,7 +82,7 @@ void sub_145572550(void)
         v43 = 1;
         do {
             v44 = v42 * *(float_u *)(g_147f562f0 + ((uint64_t)(v41 < (uint32_t)v43 ? v41 : (uint32_t)v43) << 2));
-            if (v44 > v1) {
+            if (__builtin_expect(!!(v44 > v1), 1)) {
                 v45 = f32_fma(v44 - v1, 0.125f, v1);
                 v46 = as_f32((uint32_t)v_select32x4(insert128(0x3f800000, (uint32_t)-(int32_t)(v45 < v2), 0, 32), (uint128_t)as_u32(v2), (uint128_t)as_u32(f32_min_x86(v4, v45))));
             } else {

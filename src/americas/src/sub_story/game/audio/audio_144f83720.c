@@ -17,7 +17,7 @@ void sub_144f83720(struct s_144f83720_0 *a1, struct s_144f83720_1 *a2)
 
     v1 = (struct s_144f83720_32 *)a1->f0x0_64;
     v2 = v1->f0x8_8;
-    if (v2 != 5) {
+    if (__builtin_expect(!!(v2 != 5), 0)) {
         if (v2 != 7 && v2 != 10) {
             v3 = a1->f0x8_64;
             a2->f0x0_64 = (uint64_t)&g_1499a6b88;

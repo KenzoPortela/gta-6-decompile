@@ -12,7 +12,7 @@ uint64_t class_1466d57e0::vf31()
     uint64_t v2;
 
     sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
-    if (this->f0x104_32 == 2) {
+    if (__builtin_expect(!!(this->f0x104_32 == 2), 0)) {
         v1 = (struct s_14213ea80_32 *)this->f0x10_64;
         if (v1 != NULL) {
             v2 = sub_144fa1860(v1->f0x9c_32) + 3648;

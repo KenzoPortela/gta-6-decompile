@@ -49,7 +49,7 @@ void sub_145ad2170(void)
     uint64_t v3, v4;
 
     v1 = *(uint16_u *)&g_149ab8100;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(ptr_u *)&g_149ab80f8;
         v3 = (uint64_t)((uint32_t)v1 << 3) * 5;
         for (;;) {
@@ -80,11 +80,11 @@ void sub_145ad21c0(struct s_145ad21c0_0 *a1, uint32_t a2)
     v5 = (v4 >> 2) | v4;
     v6 = v5 + 1;
     if (v2 <= v5) {
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
             sub_144d9c130(v3);
         }
         v7 = a1->f0x18_64;
-        if (v7 != 0) {
+        if (__builtin_expect(!!(v7 != 0), 0)) {
             sub_144d9c130(v7);
         }
         v3 = sub_144f97130((uint64_t)v6 << 2);

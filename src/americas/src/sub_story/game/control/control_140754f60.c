@@ -32,8 +32,8 @@ void sub_140754f60(struct s_140754f60_0 *a1, struct s_140754f60_1 *a2)
             v9 = a2->f0x18_32;
             v10 = a2->f0x28_8;
             v11 = a2->f0x20_64;
-            v12 = a2->f0x8_64;
             v13 = a2->f0x0_32;
+            v12 = a2->f0x8_64;
             *(uint32_u *)&local_58[16] = a2->f0x10_32;
             *(uint32_u *)&local_58[20] = v8;
             *(uint32_u *)&local_58[24] = v9;

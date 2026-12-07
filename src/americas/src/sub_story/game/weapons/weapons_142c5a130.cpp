@@ -144,8 +144,8 @@ struct class_146344fb0 *class_146344fb0::ctor(uint32_t a2, struct s_1411e4d50_1 
     *(uint128_t *)(((char *)((void *)this)) + 2320) = 0;
     *(uint128_u *)(((char *)((void *)this)) + 2333) = 0;
     *(v256_u *)(((char *)((void *)this)) + 2252) = v256(0, 0, 0, 0);
-    this->f0x8ec_8 = 0;
     this->f0x938_64 = 0xffffffffffffffff;
+    this->f0x8ec_8 = 0;
     *(uint128_u *)(((char *)((void *)this)) + 2380) = 0;
     *(uint128_t *)(((char *)((void *)this)) + 2368) = 0;
     *(uint64_u *)(((char *)((void *)this)) + 2400) = 0xffffffff00000000;

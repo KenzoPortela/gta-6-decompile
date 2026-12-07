@@ -22,7 +22,7 @@ void class_1466984a0::vf24(struct s_144958930_1 *a2)
     uint8_t local_11;
 
     v1 = a2->f0x0_32;
-    if (v1 > 4) {
+    if (__builtin_expect(!!(v1 > 4), 0)) {
         return;
     }
     switch ((uint64_t)v1) {
@@ -33,7 +33,7 @@ void class_1466984a0::vf24(struct s_144958930_1 *a2)
         sub_144e4e170(v4, 0xaa7a53c9, v3);
         sub_144ff7ca0(v4, 0x284d3ad); return;
     case 1:
-        if (*(uint8_t *)(this->f0x20_64 + 120) == 1) {
+        if (__builtin_expect(!!(*(uint8_t *)(this->f0x20_64 + 120) == 1), 0)) {
             ((void (*)(FD_ANYARGS))sub_14036f000)(this->f0x10_64, this->f0xc8_64, 212);
         }
         sub_144958a30(this); return;
@@ -76,10 +76,10 @@ uint64_t class_1466984a0::vf25(struct s_144958af0_1 *a2)
     uint32_t v1, v2;
 
     v1 = a2->f0x0_32;
-    if (v1 == 4) {
+    if (__builtin_expect(!!(v1 == 4), 0)) {
         return sub_14036f1e0(this, ((struct s_14036f1e0_1 *)(*(uint64_u *)(a2->f0x8_64 + 8))));
     }
-    if (v1 != 1) {
+    if (__builtin_expect(!!(v1 != 1), 0)) {
         return v1;
     }
     v2 = this->f0x1c4_32;

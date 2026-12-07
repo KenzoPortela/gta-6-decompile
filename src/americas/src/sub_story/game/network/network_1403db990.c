@@ -16,7 +16,7 @@ void *class_146481d30__vf22(struct class_146481d30 *self, struct s_1403db990_1 *
 
     v1 = (struct s_1403db990_32 *)self->f0x98_64;
     v2 = v1->f0x8c_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (void *)v1->f0x90_64;
         v4 = (uint64_t)v2 << 3;
         v5 = 0;

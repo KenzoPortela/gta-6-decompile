@@ -12,8 +12,8 @@ int8_t sub_144965ff0(struct s_144965ff0_0 *a1)
     uint8_t v3;
     uint64_t local_10;
 
-    v1 = *(uint64_u *)&g_14abce178;
     v2 = *(ptr_u *)a1->f0x0_64;
+    v1 = *(uint64_u *)&g_14abce178;
     local_10 = (uint64_t)v2;
     v3 = v1 <= (uint64_t)v2;
     if (((v1 + 0x1fffff >= (uint64_t)v2) & v3) != 1) {

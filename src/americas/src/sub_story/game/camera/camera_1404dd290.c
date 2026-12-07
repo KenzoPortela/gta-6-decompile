@@ -36,7 +36,7 @@ void sub_1404dd290(void *a1, struct s_1404dd290_1 *a2, uint32_t a3, uint32_t a4,
     v1 = (struct s_1404dd290_32 *)a9;
     if (a2 == NULL) {
         v2 = v1->f0x20_64;
-        if (v2 == 0) {
+        if (__builtin_expect(!!(v2 == 0), 1)) {
             *(uint32_u *)a1 = *(uint32_u *)&g_14ab3cd80;
             return;
         }
@@ -47,12 +47,12 @@ void sub_1404dd290(void *a1, struct s_1404dd290_1 *a2, uint32_t a3, uint32_t a4,
             *(uint32_u *)a1 = *(uint32_u *)&g_14ab3cd80;
             return;
         }
-        if ((uint8_t)sub_1404dd0a0(v4) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1404dd0a0(v4) != 0), 0)) {
             v5 = (struct s_1404dd290_33 *)a8;
             v6 = (struct s_1404dd290_34 *)a7;
             if (a5 != 0) {
                 v7 = v6->f0x58_64;
-                if (v7 != 0) {
+                if (__builtin_expect(!!(v7 != 0), 0)) {
                     *(uint64_u *)&local_58[16] = v7;
                     ((fn_t)*(uint64_u *)&local_58[16])((uint64_t)local_b1 & 0xfffffffffffffff0, ((uint64_t)v6 + 15) & 0xfffffffffffffff0, v7);
                     v7 = *(uint64_u *)&local_58[16];
@@ -96,7 +96,7 @@ void *sub_1404dd470(uint32_t a1)
     void *v2;
 
     v1 = (struct s_1404dd470_32 *)sub_1404dd490(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = NULL;
     } else {
         v2 = (void *)v1->f0x18_64;

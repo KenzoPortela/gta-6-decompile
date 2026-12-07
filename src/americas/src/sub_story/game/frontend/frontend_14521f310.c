@@ -16,8 +16,8 @@ uint64_t sub_14521f310(struct s_14521f360_0 *a1, void *a2, void *a3, uint128_t a
     v1 = *(uint128_t *)a2;
     v2 = a5;
     v3 = a6;
-    local_18 = *(uint128_t *)a3;
     local_28 = v1;
+    local_18 = *(uint128_t *)a3;
     ((void (*)(FD_ANYARGS))sub_14521f360)(a1, &local_28, &local_18, a4, v2, v3,   &v4);
     return v4;
 }

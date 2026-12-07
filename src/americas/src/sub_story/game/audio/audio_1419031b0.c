@@ -67,7 +67,7 @@ void sub_1419031f0(struct s_1419031f0_0 *a1)
     sub_141903260(v1);
     v1->f0x34_32 = 0;
     v4 = (void *)v1->f0x38_64;
-    if ((uint64_t)v1 + 64 != (uint64_t)v4 && v4 != NULL) {
+    if (__builtin_expect(!!((uint64_t)v1 + 64 != (uint64_t)v4 && v4 != NULL), 0)) {
         sub_144d9c130(v4);
     }
     ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 96);

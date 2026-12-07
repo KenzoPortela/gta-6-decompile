@@ -16,7 +16,7 @@ void *sub_141cc3860(struct s_141cc3860_0 *a1, uint32_t a2, void *a3)
     v1 = a1->f0x8_32;
     v2 = a2 >> 7;
     v3 = (uint8_t)a2 & 0x7f;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v4 = v_shuffle8x16((uint128_t)v3, (uint128_t)v3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
     } else {
         v5 = (void *)a1->f0x10_64;
@@ -28,7 +28,7 @@ void *sub_141cc3860(struct s_141cc3860_0 *a1, uint32_t a2, void *a3)
             v9 = v5 + (uint64_t)v8 * 272;
             v10 = *(uint128_t *)v9;
             v11 = movemask8x16(v_eq8x16(v10, v4));
-            if (v11 != 0) {
+            if (__builtin_expect(!!(v11 != 0), 0)) {
                 v12 = v9 + 16;
                 v13 = (uint16_t)v11;
                 do {
@@ -96,9 +96,9 @@ break_b9:
                 if (v36 != 0) break;
                 v23 = v24 + 1;
             }
-            v37 = a1->f0xc_32;
             v38 = (uint32_t)v18 * 1392 / 100;
-            if (v37 != v38) {
+            v37 = a1->f0xc_32;
+            if (__builtin_expect(!!(v37 != v38), 1)) {
                 v39 = ctz32(v36);
                 v40 = (v24 << 4) | v39;
                 *(uint8_t *)(v25 + v39) = v3;

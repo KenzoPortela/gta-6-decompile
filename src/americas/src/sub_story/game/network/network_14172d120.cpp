@@ -21,7 +21,7 @@ int8_t class_1466dcaa0::vf144(uint64_t x1)
         v3 = this->f0x778_32;
         v2 = sub_1406618e0(v3, 1);
         if ((uint8_t)v2 == 0) {
-            if ((uint8_t)sub_1406618e0(v3, 6) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_1406618e0(v3, 6) != 0), 0)) {
                 return 0;
             }
             return ((struct class_1466dd400 *)((struct class_1466dd400 *)this))->vf144((uint64_t)(6));
@@ -36,7 +36,7 @@ int8_t class_1466dd400::vf144(uint64_t x1)
     uint128_t v2;
     uint8_t local_4[4];
 
-    if ((this->f0x494_8 & 1) == 0) {
+    if (__builtin_expect(!!((this->f0x494_8 & 1) == 0), 0)) {
         v1 = 0;
     } else {
         v2 = sub_144e2d5a0(((struct s_140341340_1 *)(((char *)((void *)this)) + 1732)), ((struct s_1400016d0_33 *)(this->f0x10_64)), local_4, 2, 0);

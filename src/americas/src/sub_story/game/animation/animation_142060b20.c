@@ -62,11 +62,11 @@ void sub_142060b20(int16_t a1, void *a2, void *a3, void *a4)
                 v22 = v18->f0x64_32;
                 v23 = v22 < v21 ? v22 : v21;
                 *(uint32_u *)a3 = v23;
-                if (v23 <= 1) {
+                if (__builtin_expect(!!(v23 <= 1), 1)) {
                     return;
                 }
                 v24 = v18->f0x2c0_32;
-                if (v24 != 0) {
+                if (__builtin_expect(!!(v24 != 0), 1)) {
                     v25 = ((uint64_t)v24 << 5) + ((uint64_t)v24 << 6);
                     v26 = 0;
                     v27 = 0;

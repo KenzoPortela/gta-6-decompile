@@ -18,7 +18,7 @@ uint64_t class_1465bf760::vf8()
     if (this->f0x45_8 != 0) {
         this->f0x45_8 = 0;
     } else if (((uint32_t (*)(FD_ANYARGS))this->vt->vf2)(this)   == 0) {
-        if ((uint8_t)sub_1451cd980() != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1451cd980() != 0), 0)) {
             this->vt->vf9(this);
             this->vt->vf5(this);
         }
@@ -26,7 +26,7 @@ uint64_t class_1465bf760::vf8()
     v1 = this->vt->vf12(this);
     v2 = this->f0x58_64;
     v3 = this->vt->vf2(this);
-    if ((uint8_t)v1 == 0 || v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0 || v2 != 0), 1)) {
         if ((uint32_t)v3 != 2) {
             sub_1412ff1d0(this);
             v3 = this->vt->vf2(this);
@@ -42,7 +42,7 @@ uint64_t class_1465bf760::vf8()
 
 void sub_1412ff1d0(struct class_1465bf760 *a1)
 {
-    uint64_t v1, v2, v3, v32, v154;
+    int64_t v1, v2, v3, v32, v154;
     uint8_t v4, v5, v22;
     uint128_t v6, v8, v10, v14, v23, v24, v25, v26, v27, v28, v29, v31, v33, v34, v35, v36, v37, v38,
         v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57,
@@ -69,7 +69,7 @@ void sub_1412ff1d0(struct class_1465bf760 *a1)
     *(uint32_u *)&local_168[40] = 0x3f800000;
     v2 = sub_1412ffcc0(a1);
     v3 = sub_1412ffd30(a1);
-    if ((uint8_t)v3 != 0) {
+    if (__builtin_expect(!!((uint8_t)v3 != 0), 1)) {
         v4 = a1->f0x240_8;
         if ((v4 & 2) != 0) {
             v5 = v4;
@@ -92,8 +92,8 @@ void sub_1412ff1d0(struct class_1465bf760 *a1)
             v9 = v10;
         }
         v11 = *(v256_u *)local_168;
-        *(v256_u *)&local_128[32] = *(v256_u *)&local_168[32];
         *(v256_u *)local_128 = v11;
+        *(v256_u *)&local_128[32] = *(v256_u *)&local_168[32];
         sub_144267370(a1, ((struct s_140e07370_1 *)(local_168)));
         if ((a1->f0x240_8 & 2) != 0) {
             v12 = 0x3f800000;
@@ -320,7 +320,7 @@ int8_t sub_1412ffd30(struct class_1465bf760 *a1)
         return v2;
     }
     if (!(v1->f0x34_f32 > 0.0f)) {
-        if (a1->f0x1b8_64 == 0 && a1->f0x1c8_64 == 0) {
+        if (__builtin_expect(!!(a1->f0x1b8_64 == 0 && a1->f0x1c8_64 == 0), 1)) {
             v2 = a1->f0x1d8_64 != 0;
         }
     }

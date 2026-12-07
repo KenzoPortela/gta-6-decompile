@@ -34,10 +34,10 @@ void sub_144ea6620(uint64_t a1)
         v5->f0x12520_64 = ((uint32_t)(v5->f0x123ee_16 != v4) << 20) | (v5->f0x12520_64 & 0xffffffffffefffff);
     }
     v6 = *(uint8_t *)(g_1484dcb4c + v2);
-    if (v5->f0x1236c_8 != v6) {
+    if (__builtin_expect(!!(v5->f0x1236c_8 != v6), 0)) {
         v5->f0x1236c_8 = v6;
         v7 = v5->f0x12520_64;
-        if (v5->f0x123ec_8 == v6) {
+        if (__builtin_expect(!!(v5->f0x123ec_8 == v6), 0)) {
             v8 = v7 & 0xfffffffffff7ffff;
         } else {
             v8 = v7 | 0x80000;
@@ -45,7 +45,7 @@ void sub_144ea6620(uint64_t a1)
         v5->f0x12520_64 = v8;
     }
     v9 = *(uint16_u *)v3;
-    if (v5->f0x12378_16 != v9) {
+    if (__builtin_expect(!!(v5->f0x12378_16 != v9), 0)) {
         v5->f0x12378_16 = v9;
         v5->f0x12522_8 = v5->f0x12522_8 | 0x20;
     }

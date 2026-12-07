@@ -29,12 +29,12 @@ uint64_t class_1466d1480::vf4(struct s_145273380_1 *a2, struct s_144f659f0_2 *a3
         v6 = v2->f0x20_32;
     }
     v7 = this->f0x1a9_8;
-    if (v7 == 3) {
+    if (__builtin_expect(!!(v7 == 3), 1)) {
         v8 = a4->f0x64_f32 * a4->f0x60_f32 * a4->f0x68_f32 * 8.0f;
         v9 = f32_fma(-8.0f, a4->f0x74_f32 * a4->f0x70_f32 * a4->f0x78_f32, v8);
         v10 = as_f32((uint32_t)as_u128(powf(v_select32x4(insert128(0x3c23d70a, (uint32_t)-(int32_t)(0.01f < f32_max_x86(as_f32(as_u32(v9) ^ 0x80000000), v9)), 0, 32), (uint128_t)as_u32(v9), (uint128_t)as_u32(v8)), 0.33333334f)));
     } else if (v7 == 1) {
-        if (v3) {
+        if (__builtin_expect(!!(v3), 1)) {
             v10 = 0.0f;
         } else {
             v11 = a4->f0x60_f32;
@@ -55,7 +55,7 @@ uint64_t class_1466d1480::vf4(struct s_145273380_1 *a2, struct s_144f659f0_2 *a3
     v1->f0x1c_f32 = v10 * v1->f0x1c_f32;
     v1->f0x4_32 = f32_to_i64_trunc(v10 * (float)(int32_t)v1->f0x4_32);
 L_b5:
-    if (!v3 && this->f0x1ab_8 != 0) {
+    if (__builtin_expect(!!(!v3 && this->f0x1ab_8 != 0), 0)) {
         v1->f0x1c_f32 = (float)(int64_t)(uint64_t)v6 * v1->f0x1c_f32;
         v1->f0x4_32 = v6 * v1->f0x4_32;
     }

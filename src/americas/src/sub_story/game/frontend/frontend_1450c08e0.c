@@ -14,13 +14,13 @@ int8_t sub_1450c08e0(struct s_1450c08e0_0 *a1)
     uint8_t local_30[16];
 
     v1 = a1->f0x18_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1 + 36;
         v3 = v1;
         v4 = 0;
         for (;;) {
             v5 = *(uint32_u *)(v2 - 4);
-            if (v5 == 0) {
+            if (__builtin_expect(!!(v5 == 0), 0)) {
                 if (*(uint32_u *)v2 == 0) break;
             } else {
                 sub_140073530(local_30, v5, *(uint32_u *)v2);
@@ -36,7 +36,7 @@ int8_t sub_1450c08e0(struct s_1450c08e0_0 *a1)
     v3 = v1;
 L_b1:
     v6 = a1->f0x224_32;
-    if (v6 == 0) {
+    if (__builtin_expect(!!(v6 == 0), 0)) {
         return (v3 & 0xffffffffffffff00) | 1;
     }
     v7 = ((uint64_t)v6 << 4) - 16;

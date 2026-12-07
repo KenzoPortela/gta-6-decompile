@@ -42,8 +42,8 @@ void sub_14338ed00(struct s_14338ed00_0 *a1, struct s_14338ed00_1 *a2)
             v12 = v9 + v11;
             v13 = v7 + v11;
             *(uint64_u *)(v13 + 16) = *(uint64_u *)(v12 + 16);
-            *(uint128_u *)v13 = *(uint128_u *)v12;
             v11 = v11 + 24;
+            *(uint128_u *)v13 = *(uint128_u *)v12;
         } while (v10 != v11);
     }
     a1->f0x6c4_64 = a2->f0x6c4_64;

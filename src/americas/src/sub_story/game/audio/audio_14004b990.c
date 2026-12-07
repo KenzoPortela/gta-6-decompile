@@ -25,11 +25,11 @@ void sub_14004b9b0(uint8_t a1)
     uint64_t local_110;
     uint8_t local_108[144];
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         sub_144e68f50(*(uint64_u *)&g_146b52050); return;
     }
     v1 = *(int32_u *)&g_14a210d10;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v2 = v1 << 4;
@@ -41,7 +41,7 @@ void sub_14004b9b0(uint8_t a1)
         v5 = 92;
         v6 = v4;
     } else {
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
             v6 = *(uint32_u *)local_118;
         } else {
@@ -61,7 +61,7 @@ void sub_14004b9b0(uint8_t a1)
     v11 = *(float_u *)(g_14a94c2a4 + v9);
     v12 = *(uint128_t *)(g_14a94c160 + v9);
     v13 = f32_sqrt(f32_fma(v11, v11, f32_fma(v10, v10, 1.0f))) * *(float_u *)(g_14a94c280 + v9);
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         v6 = *(uint32_u *)local_118;
     }
@@ -72,7 +72,7 @@ void sub_14004b9b0(uint8_t a1)
     if ((v6 & 6) != 0) {
         v18 = 92;
     } else {
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
             v6 = *(uint32_u *)local_118;
         }

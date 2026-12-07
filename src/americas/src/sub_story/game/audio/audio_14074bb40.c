@@ -12,7 +12,7 @@ void sub_14074bb40(struct s_14074bb60_0 *a1)
 
 void sub_14074bb60(struct s_14074bb60_0 *a1)
 {
-    if (a1->f0x4_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x4_32 != 0), 0)) {
         sub_144fefc30(a1);
         a1->f0x4_32 = 0;
     }

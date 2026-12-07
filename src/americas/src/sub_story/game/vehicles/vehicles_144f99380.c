@@ -10,7 +10,7 @@ int32_t sub_144f99380(struct s_144f99380_0 *a1)
     void *v5;
 
     v1 = a1->f0xa4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (uint64_t)v1 << 3;
         v3 = 0;
         v4 = 0;

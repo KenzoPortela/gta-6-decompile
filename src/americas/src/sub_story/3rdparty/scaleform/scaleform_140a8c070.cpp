@@ -39,8 +39,8 @@ void class_1466d16a0::sub_140a8c090()
     *(ptr_u *)&local_69[73] = (void *)sub_140004380;
     *(ptr_u *)&local_69[81] = (void *)sub_140004380;
     sub_140a8c300();
-    v1 = *(uint8_t *)*(uint64_u *)&g_14a943ab0;
     this->f0x29734_32 = 0;
+    v1 = *(uint8_t *)*(uint64_u *)&g_14a943ab0;
     this->f0x29744_32 = 0;
     v2 = (uint64_t)this + ((uint32_t)v1 << 4) + 0x29754;
     (void)(atomic_xchg32(v2, 0));
@@ -77,8 +77,8 @@ void sub_140a8c1e0(void)
     struct s_140a8c1e0_32 *v3;
     struct s_140a8c1e0_33 *v4;
 
-    v1 = *(uint32_u *)&g_14a92d650;
     v2 = *(uint32_u *)&g_14a92d654;
+    v1 = *(uint32_u *)&g_14a92d650;
     v3 = ((struct s_140a8c1e0_32 *)(*(ptr_u *)&g_14a92d460));
     *(uint32_u *)&g_14a92d650 = 0;
     *(v256_t *)&g_14a92d500 = v256(0, 0, 0, 0);
@@ -162,7 +162,7 @@ void sub_140a8c300(void)
             v5 = *(uint32_u *)&g_14a9246f0;
         }
     }
-    if (*(uint8_t *)&g_14a924821 == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14a924821 == 1), 0)) {
         v7 = (uint64_t)local_e9 & 0xfffffffffffffff0;
         if (v7 != 0) {
             *(ptr_u *)v7 = (void *)&g_14a9246f0;

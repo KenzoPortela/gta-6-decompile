@@ -28,7 +28,7 @@ void sub_144ff7ff0(struct s_144ff7ff0_0 *a1, uint32_t a2)
     v1 = sub_144e7ca20(a2);
     v2 = (void *)(a1->f0x118_64 + ((uint32_t)v1 << 4));
     v3 = v2 + 4;
-    if (*(uint32_u *)v3 == 0) {
+    if (__builtin_expect(!!(*(uint32_u *)v3 == 0), 1)) {
         return;
     }
     v4 = v2 + 8;
@@ -36,7 +36,7 @@ void sub_144ff7ff0(struct s_144ff7ff0_0 *a1, uint32_t a2)
     for (;;) {
         v6 = a1->f0xf8_64 + (uint64_t)*(uint32_u *)(v5 + 16) * 104;
         ((fn_t)*(uint64_u *)(v6 + 80))((v6 + 15) & 0xfffffffffffffff0, v5);
-        if (*(uint32_u *)(v5 + 4) == 0) {
+        if (__builtin_expect(!!(*(uint32_u *)(v5 + 4) == 0), 0)) {
             sub_1456a7e70(v2, v5);
         } else {
             v5 = v5 + 24;

@@ -15,7 +15,7 @@ int8_t sub_144fc3d80(struct s_144fc3d80_0 *a1, struct s_144fc3d80_1 *a2)
     if (3.0f > f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v1) ^ u128(0x8000000080000000, 0x8000000080000000))), v1)) {
         local_18 = *(uint128_t *)a1;
         v2 = sub_144ed86f0(a2, &local_18);
-        if ((uint8_t)v2 != 0) {
+        if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
             return 1;
         }
     }

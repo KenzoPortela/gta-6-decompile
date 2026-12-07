@@ -14,7 +14,7 @@ int8_t sub_145592130(void *a1)
     uint64_t local_20;
 
     v1 = *(ptr_u *)a1;
-    if (v1->f0x0_32 - 256 >= 3072) {
+    if (__builtin_expect(!!(v1->f0x0_32 - 256 >= 3072), 1)) {
         return 0;
     }
     if ((v1->f0x8_8 & 0x38) != 0) {

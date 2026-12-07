@@ -12,7 +12,7 @@ void sub_140d25920(struct s_140d25920_0 *a1, uint32_t a2)
 
     v1 = (void *)sub_144d9c140(4, (uint64_t)a2 << 2);
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         memcpy(v1, a1->f0x8_64, (uint64_t)v2 << 2);
     }
     v3 = a1->f0x8_64;

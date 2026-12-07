@@ -27,7 +27,7 @@ void sub_141171300(struct class_14640cc30 *a1)
     uint64_t v2;
 
     v1 = (struct s_141171300_32 *)a1->f0x208_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = ((uint64_t)(sub_144d9f7c0(v1->f0x9c_32)));
         if (v2 != 0) {
             sub_140986280(((struct s_140030170_0 *)(v2 + 8144)), ((uint64_t)(sub_14346a870)), ((char *)((void *)a1)) + 520);

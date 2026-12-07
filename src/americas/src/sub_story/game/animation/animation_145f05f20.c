@@ -51,7 +51,7 @@ void sub_145f05f20(struct s_145f05f20_0 *a1, uint32_t a2)
         v12 = v12 + 64;
     } while (v6 != v11);
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;
@@ -65,7 +65,7 @@ void sub_145f05f20(struct s_145f05f20_0 *a1, uint32_t a2)
             v22 = a1->f0x0_32 - 1;
             v23 = (uint32_t)v20 & v22;
             v24 = (struct s_145f05f20_32 *)(v21 + (v23 << 4));
-            if (v24->f0x0_64 != 0) {
+            if (__builtin_expect(!!(v24->f0x0_64 != 0), 0)) {
                 v25 = (void *)(v21 + 16);
                 for (;;) {
                     v23 = (uint32_t)(((v23 << 4) + (uint64_t)v25 - v21) >> 4) & v22;

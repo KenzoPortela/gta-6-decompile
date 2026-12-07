@@ -24,7 +24,7 @@ void sub_140866a30(struct s_140866a30_0 *a1)
     a1->f0xa0_32 = 0;
     a1->f0xa8_64 = 0;
     v3 = (void *)a1->f0x8_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_140866ae0(*(uint64_u *)v3);
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 216); return;
     }

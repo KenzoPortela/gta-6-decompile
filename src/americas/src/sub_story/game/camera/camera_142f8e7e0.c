@@ -24,20 +24,20 @@ void sub_142f8e7e0(struct class_1463b0070 *a1, struct s_142f8e7e0_1 *a2)
     struct s_142f8e7e0_32 *v6;
     uint8_t local_58[64];
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     v1 = (uint64_t)a1 + 368;
     v2 = a1->f0x138_32 & 8;
     a2->f0x10_32 = (v2 >> 3) | (a2->f0x10_32 & 0xfffffffe);
-    if (v2 != 0) {
-        v3 = (void *)a2 + 40;
-        sub_14546b690(v3, a1->f0x10_64);
-    } else {
+    if (!(v2 != 0)) {
         sub_142f8e930(a2, v1);
         sub_145071840(local_58);
         sub_140fc9250(local_58, a1->f0x10_64);
         v1 = (uint64_t)local_58;
+    } else {
+        v3 = (void *)a2 + 40;
+        sub_14546b690(v3, a1->f0x10_64);
     }
     sub_1419cdaf0(a2, v1, (__clobbered_r8 & 0xffffffffffffff00) | 1);
     if ((uint8_t)sub_141b2a6e0(v1) != 0) {

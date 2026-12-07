@@ -16,7 +16,7 @@ void sub_141b8f430(struct s_141b8f430_0 *a1, uint32_t a2)
     v1 = a2;
     v2 = (struct s_141b8f430_32 *)sub_144d9c140(16, (v1 << 4) + (v1 << 7));
     v3 = a1->f0x4_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = (struct s_141b8f430_32 *)a1->f0x8_64;
         v5 = (uint64_t)v3 * 144 + (uint64_t)v4;
         v6 = v2;

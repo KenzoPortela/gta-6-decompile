@@ -11,7 +11,7 @@ int8_t sub_140e78ba0(struct s_140e78ba0_0 *a1)
     struct s_140e78ba0_32 *v4, *v6;
 
     v1 = a1->f0x78_8;
-    if ((v1 & 1) != 0) {
+    if (__builtin_expect(!!((v1 & 1) != 0), 1)) {
         return v1;
     }
     v2 = v1 | 1;

@@ -37,7 +37,7 @@ void sub_145431080(struct s_145431080_0 *a1, void *a2, fn_t a3)
         if ((v10 & 0x7fe0000) != v11) goto continue_b8;
         v12 = v8->f0x0_64;
         if (v12 == 0) goto continue_b8;
-        if (a3 != NULL) {
+        if (__builtin_expect(!!(a3 != NULL), 0)) {
             v13 = v9 * v8->f0x8_32;
             if ((uint8_t)a3(v12 + v13, v13, v8, v11)   == 0) goto continue_b8;
             v14 = *(uint32_u *)v6;

@@ -15,7 +15,7 @@ int8_t sub_144f8be40(uint32_t a1, uint8_t a2, uint8_t a3)
     }
     v2 = (void *)(v1 + 848);
     v1 = sub_144e92640(v2, 319);
-    if ((uint32_t)v1 == -1) {
+    if (__builtin_expect(!!((uint32_t)v1 == -1), 1)) {
         return (uint8_t)v1 & 0;
     }
     if (a2 != 0) {
@@ -24,7 +24,7 @@ int8_t sub_144f8be40(uint32_t a1, uint8_t a2, uint8_t a3)
             return (uint8_t)v1 & 1;
         }
     }
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         if ((uint32_t)sub_144e92640(v2, 303) != -1) {
             v1 = 0;
             return (uint8_t)v1 & 1;

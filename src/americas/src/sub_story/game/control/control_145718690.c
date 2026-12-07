@@ -18,7 +18,7 @@ void sub_145718690(struct s_145718690_0 *a1, struct s_145718690_1 *a2)
         return;
     }
     v2 = a1->f0x4_32;
-    if ((int32_t)v2 >= 1) {
+    if (__builtin_expect(!!((int32_t)v2 >= 1), 0)) {
         v3 = (void *)a1 + 16;
         v4 = (void *)a1 + 80;
         v5 = 0;

@@ -43,8 +43,8 @@ uint64_t sub_14149a710(struct s_14149a710_0 *a1, uint32_t a2, struct s_14149a870
     v5 = *(ptr_u *)&g_1499aade0;
     v6 = ((uint64_t)a3 - v5->f0x0_64) / v5->f0x8_32;
     v7 = (*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
-    v8 = v7 < 0xfffe0000 ? v7 + 0x20000 : (v6 & 0x1ffff) | 0x20000;
     v9 = v5->f0x20_64;
+    v8 = v7 < 0xfffe0000 ? v7 + 0x20000 : (v6 & 0x1ffff) | 0x20000;
     v10 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
     v11 = v8 & 0x1ffff;
     v12 = v8 & 0xfffe0000;
@@ -75,13 +75,13 @@ void sub_14149a870(struct s_14149a870_0 *a1)
 
     a1->f0x20_64 = 6;
     v1 = (struct s_1450cb0e0_0 *)a1->f0x978_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1450cb0e0(v1, (void *)a1 + 2424);
     }
     a1->f0x978_64 = 0;
     v2 = (void *)a1->f0x970_64;
     v3 = a1->f0x96c_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = (uint64_t)v3 << 3;
         do {
             v5 = *(ptr_u *)v2;
@@ -95,7 +95,7 @@ void sub_14149a870(struct s_14149a870_0 *a1)
         v2 = (void *)a1->f0x970_64;
     }
     a1->f0x96c_32 = 0;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_144d9c130(v2);
     }
     a1->f0x968_32 = 0;
@@ -130,14 +130,14 @@ void sub_14149a9d0(struct s_14149a9d0_0 *a1)
 
     v1 = (void *)a1->f0x10_64;
     v2 = a1->f0xc_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = v1 + 16;
         v4 = (uint64_t)v2 * 232;
         do {
             *(uint32_u *)(v3 - 12) = 0;
             v5 = v3 - 8;
             v6 = *(ptr_u *)v5;
-            if (v3 != v6 && v6 != NULL) {
+            if (__builtin_expect(!!(v3 != v6 && v6 != NULL), 1)) {
                 sub_144d9c130(v6);
             }
             *(uint32_u *)(v3 - 16) = 16;
@@ -148,7 +148,7 @@ void sub_14149a9d0(struct s_14149a9d0_0 *a1)
         v1 = (void *)a1->f0x10_64;
     }
     a1->f0xc_32 = 0;
-    if ((uint64_t)a1 + 24 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)a1 + 24 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x8_32 = 8;

@@ -24,7 +24,7 @@ int8_t sub_142428660(struct class_1461dc790 *a1, struct s_142428660_1 *a2)
 
     v1 = (void *)a1 + 392;
     v2 = (struct s_142428660_32 *)sub_144da31b0(v1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return v2 != NULL;
     }
     v3 = *(uint32_u *)&g_14ab73a8c;

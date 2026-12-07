@@ -24,8 +24,8 @@ int8_t class_1466d2650::vf0(struct class_1466d2670 *a2, uint64_t a3, uint32_t a4
 
     v1 = *(uint64_u *)sub_1454126e0(((void *)(a2->f0x50_64)), a4);
     v2 = ~v1 & this->f0x8_64;
-    if (v2 == 0) {
-        if ((this->f0x10_64 & v1) == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
+        if (__builtin_expect(!!((this->f0x10_64 & v1) == 0), 1)) {
             return 1;
         }
     }

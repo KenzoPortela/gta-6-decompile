@@ -76,8 +76,8 @@ struct class_1465ab260 *class_1465ab260::ctor(uint64_t a2)
     *(uint128_u *)(((char *)((void *)self)) + 120) = 0;
     self->f0x88_64 = 0;
     self->f0xb8_8 = 1;
-    self->f0x98_64 = 0xffffffffffffffff;
     self->f0xb0_64 = 0;
+    self->f0x98_64 = 0xffffffffffffffff;
     *(uint128_u *)(((char *)((void *)self)) + 160) = 0;
     self->f0xe8_8 = 1;
     self->f0xc8_64 = 0xffffffffffffffff;

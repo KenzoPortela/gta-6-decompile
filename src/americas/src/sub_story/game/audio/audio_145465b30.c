@@ -91,7 +91,7 @@ void sub_145465b30(struct s_145465b30_0 *a1, struct s_145465b30_1 *a2, struct s_
     v10 = 0;
     v11 = v1;
     do {
-        if (v5 > 99) {
+        if (__builtin_expect(!!(v5 > 99), 0)) {
             *(uint32_u *)(v4 + ((uint64_t)v9 << 2)) = v5;
             v5 = v5 + 1;
             v9 = v9 + 1;
@@ -99,7 +99,7 @@ void sub_145465b30(struct s_145465b30_0 *a1, struct s_145465b30_1 *a2, struct s_
         } else {
             v13 = *(uint128_t *)(a2->f0x0_64 + (v5 << 7) + 80);
             v14 = v5 == 0;
-            if (v14) {
+            if (__builtin_expect(!!(v14), 0)) {
                 v15 = v6->f0x648_64;
                 if (f32_lessgreater(as_f32((uint32_t)v15), -1000000.0f) || f32_unordered(as_f32((uint32_t)v15), -1000000.0f)) {
                     v16 = as_f32((uint32_t)v_shuffle64x2(v13, v13, 1, 2)) - as_f32((uint32_t)v15);
@@ -113,7 +113,7 @@ void sub_145465b30(struct s_145465b30_0 *a1, struct s_145465b30_1 *a2, struct s_
                     v8 = v13;
                 }
             }
-            if (v7 != 0) {
+            if (__builtin_expect(!!(v7 != 0), 0)) {
                 v17 = v3 + ((uint64_t)v7 << 2);
                 do {
                     v18 = *(uint32_u *)v3;
@@ -156,7 +156,7 @@ void sub_145465b30(struct s_145465b30_0 *a1, struct s_145465b30_1 *a2, struct s_
                             } else {
                                 v30 = v4;
                                 while (*(uint32_u *)v30 != v26) {
-                                    if (v28 == 4) {
+                                    if (__builtin_expect(!!(v28 == 4), 0)) {
                                         v30 = v29;
                                         break;
                                     }
@@ -174,7 +174,7 @@ void sub_145465b30(struct s_145465b30_0 *a1, struct s_145465b30_1 *a2, struct s_
                         v3 = *(uint64_u *)&local_e8[24] + ((uint64_t)v7 << 2);
                         if (v25 == v3) break;
                     }
-                    if (v7 == 0) {
+                    if (__builtin_expect(!!(v7 == 0), 1)) {
                         v3 = v25;
                         v7 = 0;
                         v23 = *(uint64_u *)&local_e8[24];

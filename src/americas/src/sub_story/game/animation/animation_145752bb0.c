@@ -11,7 +11,7 @@ int8_t sub_145752bb0(uint32_t a1, uint8_t a2)
     uint8_t v3;
 
     v1 = sub_141353ce0(a1);
-    if ((int32_t)v1 > -1) {
+    if (__builtin_expect(!!((int32_t)v1 > -1), 0)) {
         v2 = (uint64_t)(uint32_t)v1 << 5;
         if (*(uint32_u *)&g_14abbef40 - *(uint32_u *)(g_147c1834c + v2) < 2250) {
             v3 = 1;

@@ -46,7 +46,7 @@ void *sub_1419268d0(void *a1, uint16_t a2)
             v15 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v14 << 2));
             if ((~v15 & v3->f0x30_32) != 0 || (v15 & 0x7fe0000) != (v13 & 0xfffe0000)) goto continue_1419269bc;
             v16 = v3->f0x0_64;
-            if (v16 != 0) {
+            if (__builtin_expect(!!(v16 != 0), 0)) {
                 return (void *)(v16 + v14 * v3->f0x8_32);
             }
         continue_1419269bc:

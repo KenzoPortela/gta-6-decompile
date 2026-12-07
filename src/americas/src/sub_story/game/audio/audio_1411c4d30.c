@@ -30,7 +30,7 @@ void *sub_1411c4d30(uint32_t a1)
         v5 = v9 >= v4 ? v7 : ~v7 + v5;
         v6 = (struct s_1411c4d30_32 *)(v9 < v4 ? (uint64_t)v8 + 64 : (uint64_t)v6);
     } while ((int64_t)v5 > 0);
-    if ((uint64_t)v6 != (uint64_t)v3 + ((uint32_t)v2 << 6) && v6->f0x0_32 == v4 && v6->f0x3c_8 != 0) {
+    if (__builtin_expect(!!((uint64_t)v6 != (uint64_t)v3 + ((uint32_t)v2 << 6) && v6->f0x0_32 == v4 && v6->f0x3c_8 != 0), 0)) {
         return (void *)v6 + 8;
     }
     return NULL;

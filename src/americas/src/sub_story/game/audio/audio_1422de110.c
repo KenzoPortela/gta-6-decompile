@@ -73,8 +73,8 @@ void *sub_1422de110(struct s_1422de110_0 *a1, void *a2)
             v19 = v12;
         } else {
             sub_144d9c130(v7);
-            v18 = *(uint32_u *)a2;
             v19 = a1->f0x8_32;
+            v18 = *(uint32_u *)a2;
         }
         a1->f0x0_64 = (uint64_t)v11;
         v6 = v18 % v19;

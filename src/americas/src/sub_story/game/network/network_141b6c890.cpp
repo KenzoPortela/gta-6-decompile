@@ -21,9 +21,7 @@ int8_t class_146604eb0::vf4(struct s_14004dc20_0 *a2)
     uint128_t local_38;
 
     v1 = (struct s_141b6c890_32 *)sub_144e6ea00(a2, this->f0x10_32);
-    if (v1 == NULL) {
-        v2 = 0;
-    } else {
+    if (__builtin_expect(!!(!(v1 == NULL)), 1)) {
         v3 = (struct s_141b6c960_0 *)sub_1403acc10(v1->f0x9c_32);
         if (v3 == NULL) {
             v4 = __clobbered_rcx;
@@ -33,7 +31,7 @@ int8_t class_146604eb0::vf4(struct s_14004dc20_0 *a2)
             local_38 = v_fmuladd32x4(v_shuffle64x2(v6, v6, 1, 3), 0x4200000042000000, v5);
             ((__regs_t (*)(FD_ANYARGS))sub_141b6c960)(v3, &local_38,   &v7);
             v8 = f32_unordered(as_f32((uint32_t)v7), 0.0f);
-            if (f32_lessgreater(as_f32((uint32_t)v7), 0.0f) || v8) {
+            if (__builtin_expect(!!(f32_lessgreater(as_f32((uint32_t)v7), 0.0f) || v8), 0)) {
                 v9 = this->f0x14_f32;
                 if (!(v9 > 0.0f)) {
                     v10 = (double)as_f32((uint32_t)v7);
@@ -47,6 +45,8 @@ int8_t class_146604eb0::vf4(struct s_14004dc20_0 *a2)
             }
         }
         v2 = (v3 != NULL) & v4;
+    } else {
+        v2 = 0;
     }
     return v2;
 }

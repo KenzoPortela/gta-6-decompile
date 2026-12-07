@@ -304,8 +304,8 @@ void sub_14367ef30(uint64_t a1, struct s_14367ef30_1 *a2, struct s_14367ef30_2 *
     v11 = *(uint64_u *)&local_58[8];
     *(uint32_u *)*(uint64_u *)&local_7c[28] = 0;
     if ((uint32_t)v11 == 0) {
-        *(uint32_u *)&local_58[20] = 1;
         v12 = v3 + 12;
+        *(uint32_u *)&local_58[20] = 1;
     } else {
         *(uint32_u *)&local_58[20] = 1;
         *(ptr_u *)&local_c8[16] = v10;
@@ -326,7 +326,7 @@ void sub_14367ef30(uint64_t a1, struct s_14367ef30_1 *a2, struct s_14367ef30_2 *
             v18 = (void *)(v17 + 12);
             if (*(uint32_u *)v18 != 0) goto continue_b36;
             VCALL(v15, 4)(v15, a2, *(uint64_u *)&local_7c[28]);
-            if (*(uint32_u *)v18 != 0) {
+            if (__builtin_expect(!!(*(uint32_u *)v18 != 0), 0)) {
                 v19 = *(uint32_u *)&local_58[20];
                 if (v19 == 0) {
                     *(uint32_u *)&local_58[20] = 0;
@@ -373,8 +373,8 @@ void sub_14367ef30(uint64_t a1, struct s_14367ef30_1 *a2, struct s_14367ef30_2 *
                             }
                             v34 = 1;
                             do {
-                                v35 = (uint32_t)v29;
                                 *(uint64_u *)&local_7c[20] = (uint32_t)v29 + 1;
+                                v35 = (uint32_t)v29;
                                 v36 = (v35 << 2) + (v35 << 3);
                                 v37 = v3 + v36;
                                 *(uint32_u *)v37 = 1;
@@ -405,8 +405,8 @@ void sub_14367ef30(uint64_t a1, struct s_14367ef30_1 *a2, struct s_14367ef30_2 *
                                     goto L_b48;
                                 }
                                 sub_143659c30(((struct s_140006c10_32 *)(*(uint64_u *)&local_7c[4])), local_7c, v34, ((void *)(v37)));
-                                v29 = *(uint64_u *)&local_7c[20];
                                 v22 = *(uint32_u *)*(uint64_u *)&local_7c[28];
+                                v29 = *(uint64_u *)&local_7c[20];
                                 *(uint32_u *)(v37 + (v22 << 2) + 8) = *(uint32_u *)local_7c;
                                 v42 = *(uint32_u *)&local_58[20];
                                 v34 = v34 + 1;

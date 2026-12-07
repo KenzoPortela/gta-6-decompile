@@ -115,7 +115,7 @@ uint64_t class_1465f45a0::vf3(uint32_t a2, uint64_t a3, uint32_t a4)
     uint64_t v2;
 
     v1 = (struct s_140110730_32 *)this->f0xc0_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = sub_144f13210(((struct s_144f13210_0 *)(this->f0x8_64)), this->f0xbd_8, v1->f0xa0_64, a2, a4);
@@ -127,7 +127,7 @@ int32_t sub_140110770(uint32_t a1, uint32_t a2)
 {
     uint32_t v1;
 
-    if ((uint8_t)sub_144ee8680(a1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144ee8680(a1) == 0), 0)) {
         v1 = bswap32(a2);
     } else {
         v1 = a2;

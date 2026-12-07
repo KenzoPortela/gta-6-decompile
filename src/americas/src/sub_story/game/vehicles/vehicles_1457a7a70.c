@@ -12,7 +12,7 @@ uint64_t sub_1457a7a70(struct s_1457a7a70_0 *a1)
         v1 = (void *)VCALL(v1, 0)(v1, 1);
     }
     v2 = (void *)a1->f0x8_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         return VCALL(v2, 0)(v2, 1);
     }
     return (uint64_t)v1;

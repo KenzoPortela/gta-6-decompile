@@ -112,8 +112,8 @@ void class_1461b74b0::vf29(int32_t a2)
     uint8_t local_38[12];
 
     if (a2 != 0) {
-        v1 = this->f0xa4_f32;
         v2 = (float)a2;
+        v1 = this->f0xa4_f32;
         v3 = this->f0xa0_f32;
         v4 = v1 * v2;
         v5 = v3 + v4;

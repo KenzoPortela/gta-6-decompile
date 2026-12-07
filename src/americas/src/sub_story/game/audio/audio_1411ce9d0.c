@@ -27,8 +27,8 @@ void sub_1411ce9d0(struct s_1411ce9d0_0 *a1, uint32_t a2)
     }
     v6 = a1->f0x10_64;
     v7 = (v6 & 0x800000007fffffff) | ((uint64_t)((uint32_t)(v6 >> 31) & ~((uint32_t)1 << (a2 & 0x1f))) << 31);
-    a1->f0x10_64 = v7;
     v8 = *(ptr_u *)v5;
+    a1->f0x10_64 = v7;
     if (v8 == NULL) {
         v9 = v1;
     } else {

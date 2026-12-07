@@ -24,7 +24,7 @@ void class_146208550::sub_14512d980(uint64_t a2)
 
     v1 = this->f0x38_16;
     v2 = (uint32_t)a2;
-    if (this->f0x3a_16 < (uint32_t)a2) {
+    if (__builtin_expect(!!(this->f0x3a_16 < (uint32_t)a2), 0)) {
         v3 = (void *)this->f0x30_64;
         v4 = (void *)sub_144d9c140(8, v2 << 3);
         memcpy(v4, v3, (uint64_t)v1 << 3);

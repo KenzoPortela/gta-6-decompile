@@ -80,8 +80,8 @@ int32_t sub_1454328a0(struct s_1454328a0_0 *a1, void *a2)
         v29 = *(uint32_u *)(v10 + 8);
         v30 = v_shuffle32x4(v29, v29, 0, 0, 0, 0);
         v31 = *(uint128_t *)&local_9a8[256];
-        v32 = *(uint128_t *)&local_9a8[352];
         v33 = *(uint128_t *)&local_9a8[304];
+        v32 = *(uint128_t *)&local_9a8[352];
         *(uint128_t *)&local_9a8[416] = v_select32x4(v19, v16, v18);
         v34 = *(uint128_t *)&local_9a8[368];
         *(uint128_t *)&local_9a8[400] = v_select32x4(v24, v21, v23);
@@ -98,7 +98,7 @@ int32_t sub_1454328a0(struct s_1454328a0_0 *a1, void *a2)
         v10 = v10 + 32;
     } while (v3 != v14);
     v40 = v13 == 0;
-    if (v13 == 0) {
+    if (__builtin_expect(!!(v13 == 0), 1)) {
         return 0;
     }
     if (v40 | ((v13 >> 31) & 1)) {

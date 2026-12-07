@@ -15,7 +15,7 @@ void class_1465061e0::vf1()
 
     this->f0x8_16 = 0xffff;
     v1 = this->f0x28_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     this->f0x28_64 = 0;

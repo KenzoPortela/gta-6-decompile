@@ -10,11 +10,11 @@ void sub_141195260(struct s_141195260_0 *a1, struct s_141195260_1 *a2)
     void *v2, *v3, *v5, *v6, *v7, *v8, *v9, *v10;
 
     v1 = a2->f0x4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if (a2->f0x0_32 <= 3) {
-            if (a1->f0x0_32 < v1) {
-                v2 = (void *)a1 + 16;
+            if (__builtin_expect(!!(a1->f0x0_32 < v1), 0)) {
                 v3 = (void *)a1->f0x8_64;
+                v2 = (void *)a1 + 16;
                 if (((v3 == NULL) | (v2 == v3)) == 0) {
                     sub_144d9c130(v3);
                 }
@@ -27,7 +27,7 @@ void sub_141195260(struct s_141195260_0 *a1, struct s_141195260_1 *a2)
                 } else {
                     v5 = (void *)sub_144d9c140(8, (uint64_t)v1 << 3);
                     a1->f0x8_64 = (uint64_t)v5;
-                    if (v5 == NULL) {
+                    if (__builtin_expect(!!(v5 == NULL), 0)) {
                         a1->f0x8_64 = (uint64_t)v2;
                         v5 = v2;
                     }

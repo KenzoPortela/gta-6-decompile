@@ -71,7 +71,7 @@ uint64_t class_1465b7b90::vf5()
             return v3;
         }
     }
-    if ((uint8_t)v3 != 0) {
+    if (__builtin_expect(!!((uint8_t)v3 != 0), 1)) {
         return v3;
     }
     v9 = this->f0x5c_8;

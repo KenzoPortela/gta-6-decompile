@@ -8,7 +8,7 @@
 
 int8_t sub_1447846a0(struct class_1466784a0 *a1, struct s_1447846a0_1 *a2)
 {
-    uint32_t v1, v2, v3, v4;
+    int32_t v1, v2, v3, v4;
     struct s_1447846a0_32 *v5;
     uint8_t local_28[8];
 
@@ -34,7 +34,7 @@ int8_t sub_1447846a0(struct class_1466784a0 *a1, struct s_1447846a0_1 *a2)
         } else if (v3 == 0 && v4 > v1) {
             return 0;
         }
-        if (a2->f0x24_32 == *(uint32_u *)(a1->f0xd8_64 + (uint64_t)v4 * 72 + 56)) {
+        if (__builtin_expect(!!(a2->f0x24_32 == *(uint32_u *)(a1->f0xd8_64 + (uint64_t)v4 * 72 + 56)), 1)) {
             return 0;
         }
     } else if (a2->f0x18_32 != 0) {

@@ -27,10 +27,10 @@ int32_t sub_14545bd70(void *a1, struct s_14545bd70_1 *a2, float a3)
     v6 = sub_144e91d80(v4 + a3);
     v7 = (r15 & 0xffffffffffffff00) | 1;
     local_94 = v3;
-    if (v2 > (uint32_t)v3) {
+    if (__builtin_expect(!!(v2 > (uint32_t)v3), 0)) {
         return (v7 & 0xffffffffffffff00) | ((uint8_t)v7 & 1);
     }
-    if ((uint32_t)v5 > (uint32_t)v6) {
+    if (__builtin_expect(!!((uint32_t)v5 > (uint32_t)v6), 0)) {
         return (v7 & 0xffffffffffffff00) | ((uint8_t)v7 & 1);
     }
     v8 = *(uint128_t *)a2;

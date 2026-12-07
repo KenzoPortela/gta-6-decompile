@@ -11,7 +11,7 @@ void sub_141a16f80(struct s_141a16f80_0 *a1)
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = ((uint64_t)v2 << 4) + ((uint64_t)v2 << 5);
         v4 = 0;
         do {
@@ -30,13 +30,13 @@ void sub_141a16f80(struct s_141a16f80_0 *a1)
     }
     v8 = (void *)a1 + 16;
     a1->f0x4_32 = 0;
-    if (v8 != v1) {
+    if (__builtin_expect(!!(v8 != v1), 0)) {
         if (v1 != NULL) {
             sub_144d9c130(v1);
             v9 = a1->f0x4_32;
             a1->f0x8_64 = (uint64_t)v8;
             a1->f0x0_32 = 1;
-            if (v9 == 1) {
+            if (__builtin_expect(!!(v9 == 1), 1)) {
                 a1->f0x4_32 = 1;
                 return;
             }

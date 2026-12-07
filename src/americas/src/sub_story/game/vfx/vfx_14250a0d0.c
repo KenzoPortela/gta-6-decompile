@@ -12,7 +12,7 @@ int32_t sub_14250a0d0(struct s_14250a0d0_0 *a1)
 
     v1 = a1->f0x50_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 == 0x1ffff) {
+    if (__builtin_expect(!!(v2 == 0x1ffff), 1)) {
         return v1;
     }
     v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));

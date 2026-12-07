@@ -17,7 +17,7 @@ void sub_1457cab50(struct s_1457cab50_0 *a1, uint32_t a2)
         v4 = (v3 >> 4) | v3;
         v5 = (v4 >> 8) | v4;
         v6 = (uint32_t)(v5 >> 16) | (uint32_t)v5;
-        if (a1->f0x0_32 <= v6) {
+        if (__builtin_expect(!!(a1->f0x0_32 <= v6), 1)) {
             sub_141836d40(a1, v6 + 1); return;
         }
     }

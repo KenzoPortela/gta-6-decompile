@@ -19,7 +19,7 @@ void sub_140324700(struct s_140324700_0 *a1, void *a2, void *a3)
     uint8_t v20;
     uint8_t local_58[44];
 
-    if ((a1->f0x78_8 & 0x40) != 0) {
+    if (__builtin_expect(!!((a1->f0x78_8 & 0x40) != 0), 1)) {
         if (a2 == NULL) {
             do {
                 v1 = a1->f0x60_16;

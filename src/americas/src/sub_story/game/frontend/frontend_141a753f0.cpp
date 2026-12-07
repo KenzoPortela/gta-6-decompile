@@ -43,7 +43,7 @@ struct class_1466ca4b0 *class_1466ca4b0::deleting_dtor(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -56,7 +56,7 @@ void sub_141a754d0(struct class_1466ca4b0 *a1)
     uint64_t v3, v4;
 
     a1->f0x108_64 = (uint64_t)&g_1466dff70;
-    if (a1->f0x120_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x120_64 != 0), 0)) {
         v1 = (struct s_141a754d0_32 *)sub_1453b9a20(((struct class_1466dff70 *)(((char *)((void *)a1)) + 264)));
         if (v1 != NULL) {
             v2 = a1->f0x118_16;

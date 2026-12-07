@@ -85,7 +85,7 @@ void class_1465b7d20::vf5()
     } else {
         v5 = v3->f0x9c_32;
         v6 = (struct s_144223360_33 *)sub_144dd7540(v5);
-        if (v6 == NULL || (int8_t)v6->f0x56a_8 > -1) {
+        if (__builtin_expect(!!(v6 == NULL || (int8_t)v6->f0x56a_8 > -1), 1)) {
             v7 = v5;
         } else {
             this->f0x124_32 = v2;
@@ -236,7 +236,7 @@ void class_1465b7d20::sub_144223750(void *a2, uint64_t x1)
     if (v4 != (uint64_t)a2) {
         this->f0x114_32 = *(uint32_u *)&g_14a95835c;
         v5 = a2 == NULL;
-        if ((v5 | (v4 == 0)) == 0) {
+        if (__builtin_expect(!!((v5 | (v4 == 0)) == 0), 0)) {
             v3 = v2 | 0x40;
             this->f0x130_8 = v3;
         } else if (((v4 != 0) | v5) == 0) {
@@ -376,7 +376,7 @@ int32_t sub_144223af0(uint32_t a1, uint32_t a2, uint32_t a3)
 
     local_48 = a2;
     v1 = (void *)sub_144f516d0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = ((char *)(v1)) + 96;

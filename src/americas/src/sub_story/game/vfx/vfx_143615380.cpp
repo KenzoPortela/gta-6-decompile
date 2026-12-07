@@ -188,7 +188,7 @@ uint64_t sub_143615660(struct s_143615660_0 *a1)
     uint64_t v4, v6, v11, v13;
     void *v5, *v10, *v12;
     struct s_140118360_2 *v7;
-    uint16_t v9;
+    int16_t v9;
     struct class_1465b9380 *v15;
     uint32_t local_3c;
 
@@ -197,7 +197,7 @@ uint64_t sub_143615660(struct s_143615660_0 *a1)
         sub_141502c50(v1);
     }
     v2 = (struct class_146647b80 *)sub_144f97130(56);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         ((struct class_146647b80 *)(v2))->ctor();
     }
     a1->f0x18_64 = (uint64_t)v2;
@@ -223,7 +223,7 @@ uint64_t sub_143615660(struct s_143615660_0 *a1)
     v8 = (struct class_146647b80 *)a1->f0x18_64;
     v9 = v8->f0x20_16;
     v10 = (void *)v8->f0x18_64;
-    if (v9 != v8->f0x22_16) {
+    if (__builtin_expect(!!(v9 != v8->f0x22_16), 0)) {
         v11 = v9;
         v12 = v10;
     } else {

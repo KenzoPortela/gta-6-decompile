@@ -32,15 +32,15 @@ uint64_t sub_14234d070(uint64_t a1, struct s_14234d070_1 *a2)
     local_20 = (uint64_t)v2;
     v3 = (struct s_14234d070_32 *)atomic_cas64((uint64_t)&a2->f0xa0_64, (uint64_t)v1, 0);
     v4 = v1 == v3;
-    if ((uint64_t)v1 != (v4 ? (uint64_t)v1 : (uint64_t)v3)) {
+    if (__builtin_expect(!!((uint64_t)v1 != (v4 ? (uint64_t)v1 : (uint64_t)v3)), 1)) {
         return ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)a2))->dtor();
     }
     v5 = (struct s_1456c99f0_0 *)v1->f0x18_64;
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         sub_1456c99f0(v5, &local_20);
     }
     v6 = (struct s_14234d070_33 *)v1->f0x0_64;
-    if (v6 != v2) {
+    if (__builtin_expect(!!(v6 != v2), 0)) {
         v7 = (struct s_14234d070_34 *)v1->f0x8_64;
         if (v7 == v2) {
             v1->f0x8_64 = v7->f0x18_64;

@@ -6,7 +6,7 @@
 
 void sub_145491bf0(struct class_1465add40 *a1)
 {
-    if (*(uint8_t *)(a1->f0x260_64 + 24) == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(a1->f0x260_64 + 24) == 1), 0)) {
         if ((uint8_t)sub_1451d8c80() != 0) {
             return;
         }

@@ -43,7 +43,7 @@ void *sub_145a1a400(void *a1)
     void *v2;
 
     v1 = (struct s_145a1a400_32 *)sub_140886700(a1);
-    if (v1 == NULL || v1->f0x30_8 != 4) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x30_8 != 4), 0)) {
         v2 = NULL;
     } else {
         v2 = (uint8_t)sub_144eaa590(v1->f0x9c_32) != 0 ? (void *)v1 : NULL;

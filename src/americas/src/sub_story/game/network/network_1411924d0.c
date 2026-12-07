@@ -12,8 +12,8 @@ void sub_1411924d0(struct s_1411924d0_0 *a1, struct s_1411924d0_1 *a2)
     uint32_t v2;
 
     v1 = a1->f0x15f0_8;
-    if ((uint8_t)sub_1452c83d0(v1) == 0 || (a1->f0x15ea_8 & 1) == 0) {
-        if ((uint8_t)sub_1400c71d0(v1) == 0 || (a1->f0x6b0_8 & 2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1452c83d0(v1) == 0 || (a1->f0x15ea_8 & 1) == 0), 0)) {
+        if (__builtin_expect(!!((uint8_t)sub_1400c71d0(v1) == 0 || (a1->f0x6b0_8 & 2) == 0), 0)) {
             a2->f0x0_64 = 0;
             sub_1450e1440((void *)a2 + 8, 0); return;
         }

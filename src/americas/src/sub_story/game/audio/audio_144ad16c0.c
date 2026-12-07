@@ -10,8 +10,8 @@ void sub_144ad16c0(struct s_144ad16c0_0 *a1, void *a2, void *a3)
     uint64_t v2, v3;
     uint128_t local_48;
 
-    *(uint128_t *)a2 = *(uint128_t *)a3;
     v1 = *(uint128_t *)a2;
+    *(uint128_t *)a2 = *(uint128_t *)a3;
     if (a1->f0x8_16 != 0) {
         v2 = 0;
         v3 = 0;

@@ -19,7 +19,7 @@ int8_t class_14664f930__vf4(void)
 
     v1 = (struct s_14096f800_0 *)sub_144f96b80();
     v2 = (struct s_140f08ff0_32 *)sub_14520d610();
-    if (((v2 == NULL) | (v1 == NULL)) == 0) {
+    if (__builtin_expect(!!(((v2 == NULL) | (v1 == NULL)) == 0), 0)) {
         v3 = sub_140f09050(v2->f0x9c_32);
         if ((uint32_t)v3 != -1) {
             v4 = (struct s_140f08ff0_33 *)sub_140803d20(v1, (uint32_t)v3);

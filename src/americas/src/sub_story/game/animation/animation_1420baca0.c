@@ -10,7 +10,7 @@ void sub_1420baca0(struct class_1465bf0d0 *a1)
 
     a1->f0x358_8 = a1->f0x358_8 & 0xfe;
     v1 = (void *)(a1->f0x58_64 + 472);
-    if ((uint8_t)sub_145014060(v1, 49, (void *)a1 + 208) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145014060(v1, 49, (void *)a1 + 208) != 0), 1)) {
         return;
     }
     if ((uint8_t)sub_145014060(v1, 73, (void *)a1 + 96) != 0) {

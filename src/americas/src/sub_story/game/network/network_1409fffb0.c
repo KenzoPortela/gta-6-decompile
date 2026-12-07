@@ -8,7 +8,7 @@ int8_t sub_1409fffb0(struct class_1465ad3a0 *a1, uint8_t a2, uint8_t a3, uint8_t
 {
     uint64_t rax;
 
-    if ((a2 | a3 | a5) != 0) {
+    if (__builtin_expect(!!((a2 | a3 | a5) != 0), 1)) {
         return 0;
     }
     if (a4 != 0) {

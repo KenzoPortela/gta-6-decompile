@@ -11,8 +11,8 @@ void sub_1453a0720(void *a1, uint64_t a2, void *a3, uint64_t a4, uint64_t a5, ui
     v1 = a5;
     v2 = a6 * a2;
     v3 = (uint64_t)a1 + v2;
-    if (v1 != 1) {
-        if (v1 == 2) {
+    if (__builtin_expect(!!(v1 != 1), 0)) {
+        if (__builtin_expect(!!(v1 == 2), 0)) {
             if (v2 >= 1) {
                 do {
                     v4 = a1 + a2;
@@ -34,7 +34,7 @@ void sub_1453a0720(void *a1, uint64_t a2, void *a3, uint64_t a4, uint64_t a5, ui
             if (v2 < 1) {
                 return;
             }
-            if (v1 != 8) {
+            if (__builtin_expect(!!(v1 != 8), 1)) {
                 do {
                     memcpy(a3, a1, v1);
                     a1 = a1 + a2;

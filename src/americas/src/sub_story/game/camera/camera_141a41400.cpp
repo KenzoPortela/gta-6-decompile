@@ -50,13 +50,13 @@ struct class_1465ce8b8 *class_1465ce8b8::deleting_dtor(uint32_t a2)
     this->f0x50_64 = 0;
     this->f0x1c_32 = 0;
     v7 = this->f0x20_64;
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         sub_144d9c130(v7);
     }
     this->f0x18_32 = 0;
     this->f0x20_64 = 0;
     ((struct class_1465ce788 *)((struct class_1465ce788 *)this))->dtor();
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 152);
     }
     return this;

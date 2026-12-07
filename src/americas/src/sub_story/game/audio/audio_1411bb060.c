@@ -136,8 +136,8 @@ void sub_1411bb080(struct s_1411bb080_0 *a1, struct s_1411bb080_1 *a2, uint64_t 
                 if (!(as_f32((uint32_t)(v28 >> 32)) > as_f32((uint32_t)(v27 >> 32)))) {
                     v29 = as_f32((uint32_t)(v27 >> 32));
                 } else {
-                    v25->f0x0_64 = v28;
                     a1->f0x0_64 = v27;
+                    v25->f0x0_64 = v28;
                     v27 = v25->f0x0_64;
                     v29 = as_f32((uint32_t)(v27 >> 32));
                 }
@@ -157,8 +157,8 @@ void sub_1411bb080(struct s_1411bb080_0 *a1, struct s_1411bb080_1 *a2, uint64_t 
                     }
                 }
             } else {
-                v33 = v26 + 1;
                 v34 = a1->f0x0_64;
+                v33 = v26 + 1;
                 v35 = v33 & 0xfffffffffffffff8;
                 v36 = (void *)a1 + v35;
                 v37 = *(uint64_u *)v36;
@@ -197,7 +197,7 @@ void sub_1411bb080(struct s_1411bb080_0 *a1, struct s_1411bb080_1 *a2, uint64_t 
                 }
                 v49 = (void *)v25 + v35;
                 v50 = *(uint64_u *)v49;
-                if (v48 > as_f32((uint32_t)(v50 >> 32))) {
+                if (__builtin_expect(!!(v48 > as_f32((uint32_t)(v50 >> 32))), 1)) {
                     *(uint64_u *)v49 = v47;
                     v25->f0x0_64 = v50;
                     v51 = (void *)v25 + (v45 << 3);
@@ -303,8 +303,8 @@ void sub_1411bb080(struct s_1411bb080_0 *a1, struct s_1411bb080_1 *a2, uint64_t 
                                 v31 = v77;
                             } else {
                                 v78 = v77->f0x0_64;
-                                v77->f0x0_64 = v76;
                                 v74->f0x0_64 = v78;
+                                v77->f0x0_64 = v76;
                                 v31 = v77;
                             }
                         }
@@ -350,15 +350,15 @@ void sub_1411bb080(struct s_1411bb080_0 *a1, struct s_1411bb080_1 *a2, uint64_t 
                 }
             }
             a3 = (a3 >> 2) + (a3 >> 1);
-            if ((int64_t)((uint64_t)v31 - (uint64_t)a1) >= (int64_t)((uint64_t)v2 - (uint64_t)v69)) {
+            if (!((int64_t)((uint64_t)v31 - (uint64_t)a1) >= (int64_t)((uint64_t)v2 - (uint64_t)v69))) {
+                sub_1411bb080(a1, v31, a3);
+                v2 = a2;
+                a1 = v69;
+            } else {
                 sub_1411bb080(v69, a2, a3);
                 v2 = v31;
                 a2 = v31;
                 v69 = a1;
-            } else {
-                sub_1411bb080(a1, v31, a3);
-                v2 = a2;
-                a1 = v69;
             }
             v1 = (uint64_t)v2 - (uint64_t)a1;
         } while ((int64_t)v1 > 256);

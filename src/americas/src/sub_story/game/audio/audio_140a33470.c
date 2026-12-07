@@ -10,7 +10,7 @@ void sub_140a33470(struct s_140a33470_0 *a1, uint16_t a2, struct s_140a33470_2 *
     uint64_t v1, v3, v4;
     struct s_140a33470_33 *v2;
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         v1 = 0;
     } else {
         v1 = *(uint64_u *)(a3->f0x8_64 + 40);

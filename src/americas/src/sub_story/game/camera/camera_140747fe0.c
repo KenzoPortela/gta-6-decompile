@@ -66,7 +66,7 @@ void sub_140747fe0(struct s_140747fe0_0 *a1, struct s_140747fe0_1 *a2)
     v5 = *(ptr_u *)local_80;
     v6 = *(uint32_u *)&local_80[8];
     v7 = v5->f0x1c_32 & 0x7fffffff;
-    if (((v6 >= v7) | (v6 < *(int32_u *)&local_80[16])) != 0) {
+    if (__builtin_expect(!!(((v6 >= v7) | (v6 < *(int32_u *)&local_80[16])) != 0), 1)) {
         sub_1407481f0(a1, local_98);
         return;
     }
@@ -103,7 +103,7 @@ void sub_1407481a0(struct s_1407481a0_0 *a1)
     int64_t v2;
 
     *(uint128_u *)a1 = 0;
-    if ((int32_t)a1->f0x20_32 > 0) {
+    if (__builtin_expect(!!((int32_t)a1->f0x20_32 > 0), 0)) {
         v1 = (void *)a1 + 16;
         v2 = 0;
         for (;;) {

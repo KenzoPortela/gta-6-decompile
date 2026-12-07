@@ -42,8 +42,8 @@ int8_t sub_140efa9b0(struct s_140efa9b0_0 *a1, struct s_140efaa80_0 *a2, struct 
         return 1;
     }
     ((struct class_146680580 *)((struct class_146680580 *)&local_568))->ctor(a1, a2);
-    v2 = a3->f0x8_32;
     *(uint64_u *)local_578 = a3->f0x0_64;
+    v2 = a3->f0x8_32;
     *(uint32_u *)&local_578[8] = v2;
     v3 = sub_140efabe0(((struct s_14031c590_0 *)(a1)), ((struct class_146680320 *)(&local_568)), ((struct s_14001b020_1 *)(local_578)));
     v4 = *(uint32_u *)&local_558[196];

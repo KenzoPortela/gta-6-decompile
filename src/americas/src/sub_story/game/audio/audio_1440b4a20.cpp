@@ -13,7 +13,7 @@ struct class_1465a45e0 *class_1465a45e0::deleting_dtor(uint64_t a2)
     this->vt = ((struct class_1465a45e0_vtbl *)((void *)&g_1465a45e0));
     v1 = (void *)this->f0x38_64;
     v2 = this->f0x34_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = ((uint64_t)v2 << 5) + ((uint64_t)v2 << 6);
         do {
             VCALL(v1, 0)(v1, 0);
@@ -24,7 +24,7 @@ struct class_1465a45e0 *class_1465a45e0::deleting_dtor(uint64_t a2)
         a2 = (uint32_t)a2;
     }
     this->f0x34_32 = 0;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
         a2 = (uint32_t)a2;
     }

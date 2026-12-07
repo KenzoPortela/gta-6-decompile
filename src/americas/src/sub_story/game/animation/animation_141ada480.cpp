@@ -22,7 +22,7 @@ void sub_141ada480(struct class_1465e83c0 *a1, struct class_1465e83c0 *a2)
     }
     a2->f0x10_64 = v2;
     v3 = (struct class_1465e7ee8 *)a1->f0x18_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = (struct class_1465e7ee8 *)sub_144f97130(16);
         ((struct class_1465e7ee8 *)(v4))->ctor();
         v4->f0x8_32 = v3->f0x8_32;

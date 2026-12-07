@@ -18,7 +18,7 @@ int8_t sub_14213fc90(uint8_t a1, uint32_t a2, struct s_14213fc90_2 *a3, uint8_t 
         return 0;
     }
     v1 = (struct s_14213fc90_32 *)sub_144dd11e0(a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = v1->f0x27c_32;

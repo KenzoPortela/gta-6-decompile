@@ -49,8 +49,8 @@ uint64_t class_1461bcb90::vf8(struct class_1463178b0 *a2)
         v2 = (void *)(uint64_t)v1;
     } else {
         v3 = ((uint64_t)(sub_1407bcd50(((struct s_14050c330_0 *)(sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64))))))));
-        v4 = this->f0x40_64;
         v2 = (void *)a2->f0x8_64;
+        v4 = this->f0x40_64;
         v5 = (uint128_t)as_u32(*(float_u *)v3 * -0.5f / as_f32((uint32_t)v4));
         *(uint64_u *)v2 = v_fmul32x4(v_shuffle32x4(v5, v5, 0, 0, 0, 0), (uint128_t)v4);
     }

@@ -12,7 +12,7 @@ int8_t class_146676d00::vf2(struct s_14002cb00_35 *a2)
 
     v1 = sub_140047dc0(a2, this->f0x1c_32, ((char *)((void *)this)) + 24);
     v2 = this->f0x12_8;
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v3 = v2 & 0xdf;
     } else {
         v3 = v2 | 0x20;

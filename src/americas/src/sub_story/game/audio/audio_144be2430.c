@@ -16,7 +16,7 @@ __regs_t sub_144be2430(struct s_1424d7fb0_0 *a1, int32_t a2)
         return __regs(  (uint64_t)rax,   xmm0);
     }
     rax = (struct s_142d9e200_0 *)((void * (*)(FD_ANYARGS))sub_1424d7fb0)(a1,   &xmm0);
-    if (rax != NULL) {
+    if (__builtin_expect(!!(rax != NULL), 1)) {
         if (a2 < 1) {
             return __tailcall(sub_142d9e220(rax));
         }

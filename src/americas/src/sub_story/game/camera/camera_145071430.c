@@ -12,7 +12,7 @@ int8_t sub_145071430(struct s_145071430_0 *a1, uint8_t a2, uint32_t a3, uint8_t 
     if ((uint8_t)sub_144f9fed0(a1) == 0) {
         return 0;
     }
-    if (((a4 ^ 1) | (a1->f0x78_32 == 1)) != 1 || a1->f0x84_32 != 1) {
+    if (__builtin_expect(!!(((a4 ^ 1) | (a1->f0x78_32 == 1)) != 1 || a1->f0x84_32 != 1), 1)) {
         return 0;
     }
     if (a2 == 0 && (uint8_t)a3 == 0) {

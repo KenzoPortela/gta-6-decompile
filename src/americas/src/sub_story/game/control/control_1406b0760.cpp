@@ -80,7 +80,7 @@ int32_t sub_1406b0800(struct s_1406b0800_0 *a1, uint32_t a2, int32_t a3)
         v4 = (uint32_t)sub_1431ad4f0(a2);
         v3 = (uint32_t)(v4 > a3 ? v4 : a3);
     }
-    if ((int32_t)v3 >= (int32_t)a1->f0xe8_32) {
+    if (__builtin_expect(!!((int32_t)v3 >= (int32_t)a1->f0xe8_32), 0)) {
         a1->f0xa0_64 = 0;
         v5 = a2 | (v3 << 32);
         a1->f0xe4_64 = v5;

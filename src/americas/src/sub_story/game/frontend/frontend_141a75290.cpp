@@ -36,7 +36,7 @@ void sub_141a752f0(struct s_141a752f0_0 *a1)
 {
     struct s_1458168b0_0 *v1;
 
-    if (a1->f0x10_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x10_32 != 0), 0)) {
         sub_144ec8b40();
         v1 = (struct s_1458168b0_0 *)sub_141bf7a90();
         sub_1458168b0(v1, a1->f0x10_32);

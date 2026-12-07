@@ -12,7 +12,7 @@ void *sub_144223250(struct s_144223250_0 *a1, uint32_t a2)
 
     v1 = (void *)a1->f0x18_64;
     v2 = a1->f0x14_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
         v4 = v1;
     } else {

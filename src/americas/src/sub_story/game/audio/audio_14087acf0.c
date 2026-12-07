@@ -17,7 +17,7 @@ void *sub_14087acf0(uint32_t a1)
 
     v1 = *(ptr_u *)&g_1478b0db8;
     v2 = v1->f0xac_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (struct s_14087acf0_34 *)v1->f0xb0_64;
         v4 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 4);
         for (;;) {

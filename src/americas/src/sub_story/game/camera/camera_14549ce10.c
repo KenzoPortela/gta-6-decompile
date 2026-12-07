@@ -12,7 +12,7 @@ struct s_1409519a0_0 *sub_14549ce10(uint64_t a1, uint32_t a2)
 
     local_10 = a1;
     v1 = (struct s_1409519a0_0 *)sub_144da31b0(&local_10);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return sub_1409519a0(v1, 1, a2);
     }
     return v1;

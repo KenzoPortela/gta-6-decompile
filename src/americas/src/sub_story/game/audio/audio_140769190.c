@@ -22,7 +22,7 @@ int8_t sub_140769190(struct s_140769190_0 *a1)
         if ((uint8_t)sub_144e67180(v2) != 0) {
             v3 = v1->f0x30_8;
             v4 = sub_144dd12a0(v3, v2, &local_1c);
-            if ((uint8_t)v4 == 0) {
+            if (__builtin_expect(!!((uint8_t)v4 == 0), 0)) {
                 v5 = 0;
             } else {
                 v4 = *(uint64_u *)(*(uint64_u *)(g_14a951468 + ((uint64_t)v3 << 3)) + 8);

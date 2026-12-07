@@ -8,8 +8,8 @@
 
 void sub_141b24970(struct s_141b249c0_1 *a1, struct s_141b24970_1 *a2)
 {
-    if (a1 != NULL && a2 != NULL) {
-        if ((uint8_t)sub_141b249a0(a1, 1) != 0) {
+    if (__builtin_expect(!!(a1 != NULL && a2 != NULL), 1)) {
+        if (__builtin_expect(!!((uint8_t)sub_141b249a0(a1, 1) != 0), 0)) {
             a2->f0x496_8 = 1;
         }
     }

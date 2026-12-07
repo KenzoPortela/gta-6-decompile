@@ -20,16 +20,16 @@ void sub_141bcdd00(struct s_141bcdd00_0 *a1, uint32_t a2)
     v5 = (v4 >> 4) | v4;
     v6 = (v5 >> 8) | v5;
     v7 = ((v6 >> 16) | v6) + 1;
-    if (v2 >= v7) {
+    if (__builtin_expect(!!(v2 >= v7), 0)) {
         if (v2 == 0) goto L_b6;
         v8 = a1->f0x10_64;
     } else {
         v9 = a1->f0x10_64;
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             sub_144d9c130(v9);
         }
         v10 = a1->f0x18_64;
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             sub_144d9c130(v10);
         }
         v11 = (uint64_t)v7 << 2;

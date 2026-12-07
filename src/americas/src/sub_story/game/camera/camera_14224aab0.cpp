@@ -117,7 +117,7 @@ struct s_14224aca0_1 *sub_14224aca0(struct s_14224aca0_0 *a1, struct s_14224aca0
     uint128_t v3;
 
     v1 = (struct s_140c1c110_0 *)a1->f0x38_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v1 = (struct s_140c1c110_0 *)a1->f0x8_64;
     }
     if (v1 == NULL) {
@@ -165,7 +165,7 @@ L_b2:
         v9 = *(uint8_t *)v8;
         v10 = VCALL(v7, 6)(v7, 0);
         v11 = *(uint8_t *)v8;
-        if (v11 == 6) {
+        if (__builtin_expect(!!(v11 == 6), 0)) {
             return v5 + 84;
         }
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 5))(v7)   == 0) {

@@ -61,7 +61,7 @@ struct class_1463ff450 *class_1463ff450::ctor(struct class_1463ff450 *a2)
             __trap("bp");
         }
         *(uint32_u *)v8 = v9;
-        if (v9 != 1) {
+        if (__builtin_expect(!!(v9 != 1), 0)) {
             if (v9 != 2) {
                 memcpy(v12, v10, v11);
             } else {

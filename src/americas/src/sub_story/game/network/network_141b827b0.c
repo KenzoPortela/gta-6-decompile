@@ -10,7 +10,7 @@ void sub_141b827b0(void *a1)
     void *v1;
 
     v1 = *(ptr_u *)&g_149a62328;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14587ca00(v1);
         sub_140093420(*(uint64_u *)&g_149a62328, a1); return;
     }

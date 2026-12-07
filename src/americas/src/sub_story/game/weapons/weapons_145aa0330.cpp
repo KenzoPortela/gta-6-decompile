@@ -41,7 +41,7 @@ void sub_145aa0330(struct s_145aa0330_0 *a1, uint64_t a2, uint64_t a3, struct s_
     v8 = ((uint8_t)v5 & 2) != 0 ? v7 : v7 & 0xffffef7fe7f5ffc1;
     v9 = ((uint8_t)v5 & 1) != 0 ? v8 : v8 & 0xfffffffffbffffff;
     v10 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, v5, v8);
-    if (v10 != 1) {
+    if (__builtin_expect(!!(v10 != 1), 1)) {
         if (v10 != 2 && v10 != 0) {
             return;
         }
@@ -178,7 +178,7 @@ void *sub_145aa08d0(void *a1)
     v1 = (void *)VCALL(a1, 2)(a1);
     if (v1 != NULL) {
         v2 = ((char *)(a1)) + 16;
-        if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), *(uint128_u *)v2)) & 7) != 0) {
+        if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), *(uint128_u *)v2)) & 7) != 0), 0)) {
             local_18 = u128(0x3f8000003f800000, 0x3f8000003f800000);
             local_28 = *(uint128_t *)v2;
             VCALL(v1, 16)(v1, v1, &local_28, &local_18);

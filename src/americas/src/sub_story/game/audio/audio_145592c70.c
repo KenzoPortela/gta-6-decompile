@@ -21,7 +21,7 @@ int8_t sub_145592c70(int32_t a1, int32_t a2, struct s_145592c70_2 *a3)
     if (v1 <= a2) {
         return 0;
     }
-    if (a1 < 0 || v1 <= a1) {
+    if (__builtin_expect(!!(a1 < 0 || v1 <= a1), 0)) {
         v2 = 0;
     } else if (a2 == a1) {
         v2 = 1;

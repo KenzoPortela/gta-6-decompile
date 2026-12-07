@@ -21,7 +21,7 @@ int8_t sub_141979dc0(struct s_141979dc0_0 *a1)
 {
     uint32_t v1;
 
-    if ((uint8_t)sub_144dd11b0(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156)) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144dd11b0(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156)) == 0), 0)) {
         v1 = a1->f0x10_32;
         if (((uint8_t)v1 & 0x20) == 0 || a1->f0x898_64 == 0) {
             return (a1->f0x8e8_64 == 0) | !((v1 >> 11) & 1);

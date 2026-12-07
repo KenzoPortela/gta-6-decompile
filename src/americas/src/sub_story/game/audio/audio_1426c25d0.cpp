@@ -20,7 +20,7 @@ void class_14628fba0::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 *a3,
     a2->f0xe3_8 = a2->f0xe3_8 | 4;
     v1 = a2->f0x118_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 != 0x1ffff) {
+    if (__builtin_expect(!!(v2 != 0x1ffff), 0)) {
         v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
         if (v3 == NULL) {
             v4 = 0;

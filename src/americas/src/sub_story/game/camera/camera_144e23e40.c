@@ -18,11 +18,11 @@ int32_t sub_144e23e40(struct s_144e23e40_0 *a1)
         return 0;
     }
     v1 = a1->f0x44_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (void *)a1->f0x48_64;
         v3 = 0;
         do {
-            if (sub_14002c890(&g_14aad3da0, *(uint32_u *)(v2 + (v3 << 2))) == 0) {
+            if (__builtin_expect(!!(sub_14002c890(&g_14aad3da0, *(uint32_u *)(v2 + (v3 << 2))) == 0), 0)) {
                 return 0;
             }
             v3 = v3 + 1;
@@ -54,7 +54,7 @@ int32_t sub_144e23f00(uint32_t a1)
 {
     uint32_t v1;
 
-    if ((~a1 & 0x3fffff) == 0) {
+    if (__builtin_expect(!!((~a1 & 0x3fffff) == 0), 0)) {
         v1 = 0;
     } else {
         v1 = *(uint8_t *)sub_144e23f30(a1) ^ 1;

@@ -46,7 +46,7 @@ uint64_t sub_140e0cbf0(struct s_140e0cbf0_0 *a1, void *a2, void *a3, float a4)
         v14 = (void *)v11->f0x0_64;
         if (v14 == NULL) goto continue_b11;
         v15 = v14 + (uint32_t)v10 * v11->f0x8_32;
-        if ((*(uint8_t *)(v15 + 52) & 1) != 0) {
+        if (__builtin_expect(!!((*(uint8_t *)(v15 + 52) & 1) != 0), 0)) {
             local_b8 = *(uint128_t *)(v15 + 112);
             sub_144dc3790(&local_b8, &local_a8);
             v16 = v_fsub32x4(local_a8, v4);

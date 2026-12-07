@@ -75,7 +75,7 @@ struct class_1466365e0 *class_1466365e0::ctor(struct s_140045f20_0 *a2, uint32_t
     v10 = (struct class_146636690 *)v1->vt->vf10(v1, 512, 0);
     ((struct class_146636690 *)(v10))->ctor(this, a4, v1);
     v11 = (struct class_146636690 *)this->f0x40_64;
-    if (v11 != NULL) {
+    if (__builtin_expect(!!(v11 != NULL), 0)) {
         sub_14503e5c0(((struct class_146568df0 *)(v11)));
     }
     this->f0x40_64 = (uint64_t)v10;
@@ -146,7 +146,7 @@ struct class_146636690 *class_146636690::ctor(struct class_1466365e0 *a2, void *
     this->f0xf0_32 = 0;
     this->f0x140_32 = 0;
     this->f0x1d8_32 = 0;
-    if (a2->f0x38_32 == 2) {
+    if (__builtin_expect(!!(a2->f0x38_32 == 2), 0)) {
         sub_140d074e0(&local_38, a3);
         v3 = sub_141a49310(&local_38, 0, 0);
         v4 = (void *)(local_38 & 0xfffffffffffffffc);
@@ -166,7 +166,7 @@ struct class_146636690 *class_146636690::ctor(struct class_1466365e0 *a2, void *
     sub_1416623c0(((char *)((void *)v9)) + 56);
     v9->f0x40_8 = 0;
     v10 = (struct class_146638d80 *)this->f0xf8_64;
-    if (v10 != NULL) {
+    if (__builtin_expect(!!(v10 != NULL), 0)) {
         sub_14503e5c0(((struct class_146568df0 *)(v10)));
     }
     this->f0xf8_64 = (uint64_t)v9;

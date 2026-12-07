@@ -20,7 +20,7 @@ int8_t sub_14115bb90(struct s_14115bb90_0 *a1, uint64_t a2)
     v2 = a1->f0x4_32;
     v3 = (uint64_t)v2 << 2;
     v4 = v1 + v3;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v5 = 1;
         v6 = v1;
     } else {
@@ -45,7 +45,7 @@ int8_t sub_14115bb90(struct s_14115bb90_0 *a1, uint64_t a2)
         v11 = v10 & (uint32_t)a2;
         v12 = *(uint32_u *)(v9 + (v11 << 3));
         v13 = v12 == 0;
-        if (((v12 == (uint32_t)a2) | v13) != 0) {
+        if (__builtin_expect(!!(((v12 == (uint32_t)a2) | v13) != 0), 0)) {
             if (!v13) {
                 a1->f0x20_32 = a1->f0x20_32 | *(uint32_u *)(v9 + (v11 << 3) + 4);
             }
@@ -61,7 +61,7 @@ int8_t sub_14115bb90(struct s_14115bb90_0 *a1, uint64_t a2)
                 do {
                     v11 = (uint32_t)(((uint64_t)v14 + (v11 << 3) - v9) >> 3) & v10;
                     v18 = *(uint32_u *)(v9 + (v11 << 3));
-                    if (v18 == 0) {
+                    if (__builtin_expect(!!(v18 == 0), 0)) {
                         a1->f0x20_32 = a1->f0x20_32 | *(uint32_u *)(v9 + (v11 << 3) + 4);
                         goto L_b18;
                     }
@@ -107,8 +107,8 @@ L_b18:
             v27 = (uint64_t)v25 - (uint64_t)v26 - 4;
             *(uint32_u *)v25 = *(uint32_u *)(v20 + ((uint64_t)((uint32_t)v21 - 1) << 2));
             ((uint64_t (*)(FD_ANYARGS))memmove)(v25 - v27, v26, v27,   &v28);
-            a1->f0x4_32 = a1->f0x4_32 + 1;
             *(uint32_u *)v26 = a2;
+            a1->f0x4_32 = a1->f0x4_32 + 1;
             return 1;
         }
     } else {

@@ -32,10 +32,10 @@ void sub_140ee37a0(uint32_t a1)
     }
     v2 = (struct s_140ee37a0_36 *)sub_145451dc0(v1);
     sub_140ee3890(v2, local_28);
-    if ((*(uint8_t *)&local_28[11] & 2) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)&local_28[11] & 2) == 0), 1)) {
         return;
     }
-    if ((v1->f0x15c9_8 & 8) != 0) {
+    if (__builtin_expect(!!((v1->f0x15c9_8 & 8) != 0), 1)) {
         sub_14101fd30(v2, 89);
         return;
     }

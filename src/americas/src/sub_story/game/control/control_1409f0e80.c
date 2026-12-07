@@ -10,7 +10,7 @@ int8_t sub_1409f0e80(struct s_1409f0e80_0 *a1)
     uint8_t v1;
     uint64_t v2, v3;
 
-    if ((uint8_t)sub_140005970(((uint64_t)a1 & 0xffffffffffffff00) | a1->f0x3c_8) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140005970(((uint64_t)a1 & 0xffffffffffffff00) | a1->f0x3c_8) != 0), 0)) {
         v1 = 0;
     } else {
         v2 = sub_1409f0ec0(a1->f0x24_32);

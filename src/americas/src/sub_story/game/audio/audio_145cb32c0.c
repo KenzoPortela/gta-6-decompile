@@ -11,7 +11,7 @@ void sub_145cb32c0(void)
     uint16_t v3;
 
     v1 = *(uint64_u *)&g_14764e778;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     *(uint64_u *)&g_14764e778 = 0;

@@ -10,7 +10,7 @@ int32_t sub_145e8f210(uint32_t a1)
     uint32_t v2;
 
     v1 = (struct s_145e8f210_32 *)sub_144fcd1c0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x3c_32;

@@ -12,7 +12,7 @@ float sub_1451c9fb0(uint32_t a1)
     uint32_t v5;
 
     v1 = a1;
-    if (*(uint8_t *)&g_149e56d90 != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_149e56d90 != 0), 0)) {
         v2 = sub_14510df80();
         v3 = v1 << 2;
         v4 = *(float_u *)(g_149edccdc + v3);

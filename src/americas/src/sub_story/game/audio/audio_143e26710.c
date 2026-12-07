@@ -62,7 +62,7 @@ void sub_143e26710(uint64_t a1, struct s_143e26710_1 *a2)
     a2->f0x18_64 = 0;
     v11 = (void *)a2->f0x8_64;
     v12 = a2->f0x4_32;
-    if (v12 != 0) {
+    if (__builtin_expect(!!(v12 != 0), 0)) {
         v13 = (uint64_t)v12 << 4;
         v14 = 0;
         do {
@@ -80,7 +80,7 @@ void sub_143e26710(uint64_t a1, struct s_143e26710_1 *a2)
         v11 = (void *)a2->f0x8_64;
     }
     a2->f0x4_32 = 0;
-    if (v11 != NULL) {
+    if (__builtin_expect(!!(v11 != NULL), 0)) {
         sub_144d9c130(v11);
     }
     a2->f0x0_32 = 0;

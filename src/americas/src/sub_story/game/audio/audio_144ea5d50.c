@@ -5,12 +5,12 @@
 
 uint64_t sub_144ea5d50(uint32_t a1, void *a2, uint64_t a3, uint32_t a4)
 {
-    uint32_t v1, v5, v6, v8, v9, v12, v14, v15, v17, v20, v21, v22;
+    int32_t v1, v5, v6, v8, v9, v12, v14, v15, v17, v20, v21, v22;
     uint64_t v2, v3, v4, v18, v19;
     uint128_t v7, v11;
     void *v10, *v13, *v16;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v1 = a1 << 4;
     } else {
         v2 = a4;
@@ -44,10 +44,10 @@ uint64_t sub_144ea5d50(uint32_t a1, void *a2, uint64_t a3, uint32_t a4)
                         return v19;
                     }
                     v20 = a1 << 4;
-                    if (v17 == v20) {
+                    if (__builtin_expect(!!(v17 == v20), 1)) {
                         v1 = v17;
                         v18 = (uint64_t)(v1 >> 4) * 400 + (v1 & 0xf) * 24;
-                        if (v18 != (uint64_t)(a1 & 0xfffffff) * 400) {
+                        if (__builtin_expect(!!(v18 != (uint64_t)(a1 & 0xfffffff) * 400), 1)) {
                             v19 = *(uint64_u *)(a2 + (v18 + 16) + 16);
                         } else {
                             v19 = 0;

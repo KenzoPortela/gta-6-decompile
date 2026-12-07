@@ -20,7 +20,7 @@ int8_t sub_144a4d260(struct s_144a4d260_0 *a1)
         v2 = sub_1450e52e0(v1 + 16, 45);
         if ((uint32_t)v2 != 0) {
             v3 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v2, 45);
-            if (!((float)v3 * 0.001f > 6.0f)) {
+            if (__builtin_expect(!!(!((float)v3 * 0.001f > 6.0f)), 0)) {
                 return 1;
             }
         }

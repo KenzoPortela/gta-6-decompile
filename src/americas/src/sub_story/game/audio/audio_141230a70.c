@@ -8,7 +8,7 @@
 
 void sub_141230a70(struct s_141230a70_0 *a1, void *a2)
 {
-    uint32_t v1, v6, v8, v10, v11, v12;
+    int32_t v1, v6, v8, v10, v11, v12;
     void *v2, *v4, *v13;
     uint16_t v3;
     uint128_t v5, v14, v15, v16;

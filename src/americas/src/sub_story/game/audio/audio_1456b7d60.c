@@ -51,10 +51,10 @@ void sub_1456b7d60(struct s_1456b7d60_0 *a1)
         return;
     }
     v9 = (struct s_1456b7d60_36 *)sub_145050850(v8->f0x754_32, v8->f0x758_64, 0x2efdde96);
-    if (v9 == NULL || v9->f0x70_32 != 0) {
+    if (__builtin_expect(!!(v9 == NULL || v9->f0x70_32 != 0), 0)) {
         return;
     }
-    if ((v8->f0x11cb_8 & 2) == 0) {
+    if (__builtin_expect(!!((v8->f0x11cb_8 & 2) == 0), 0)) {
         v10 = 0;
     } else {
         v11 = v8->f0x338_32;

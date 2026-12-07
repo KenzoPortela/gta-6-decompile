@@ -36,7 +36,7 @@ struct s_142a49090_16 *class_146319b90__vf8(uint64_t a1, struct s_142a490f0_0 *a
 {
     struct s_142a49090_16 *v1;
 
-    if ((*(uint8_t *)(*(uint64_u *)a3 + 14) & 1) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(*(uint64_u *)a3 + 14) & 1) == 0), 0)) {
         sub_145717750(a2);
     }
     v1 = (struct s_142a49090_16 *)sub_142a490f0(a2);

@@ -22,7 +22,7 @@ uint64_t sub_1449917e0(int32_t a1, struct s_1449917e0_1 *a2, struct s_1449917e0_
     a3->f0x8_64 = 0;
     a3->f0x0_32 = 0;
     v2 = (struct s_1449917e0_32 *)sub_144dd7540(a2->f0x9c_32);
-    if (a1 > 1280548048) {
+    if (__builtin_expect(!!(a1 > 1280548048), 0)) {
         if (a1 == 1280548049) goto L_1449918b0;
         if (a1 != 1470102216) {
             if (a1 == 2012526102) goto L_1449918b0;
@@ -30,11 +30,11 @@ uint64_t sub_1449917e0(int32_t a1, struct s_1449917e0_1 *a2, struct s_1449917e0_
         }
         v3 = (void *)sub_144d9c140(4, 4);
         v4 = a3->f0x4_32;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             memcpy(v3, a3->f0x8_64, (uint64_t)v4 << 2);
         }
         v5 = a3->f0x8_64;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             sub_144d9c130(v5);
         }
         a3->f0x8_64 = (uint64_t)v3;
@@ -55,15 +55,15 @@ uint64_t sub_1449917e0(int32_t a1, struct s_1449917e0_1 *a2, struct s_1449917e0_
         v10 = (v7 > 1 ? v7 >> 1 : 1) + v7;
         v2 = (struct s_1449917e0_32 *)sub_144d9c140(4, (uint64_t)v10 << 2);
         v11 = a3->f0x4_32;
-        if (v11 != 0) {
+        if (__builtin_expect(!!(v11 != 0), 0)) {
             memcpy(v2, a3->f0x8_64, (uint64_t)v11 << 2);
         }
         v12 = a3->f0x8_64;
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 0)) {
             sub_144d9c130(v12);
         }
-        a3->f0x8_64 = (uint64_t)v2;
         a3->f0x0_32 = v10;
+        a3->f0x8_64 = (uint64_t)v2;
         v8 = a3->f0x4_32;
     } else {
         if (a1 == -1688607405) goto L_1449918b0;
@@ -73,11 +73,11 @@ uint64_t sub_1449917e0(int32_t a1, struct s_1449917e0_1 *a2, struct s_1449917e0_
             }
             v2 = (struct s_1449917e0_32 *)sub_144d9c140(4, 4);
             v13 = a3->f0x4_32;
-            if (v13 != 0) {
+            if (__builtin_expect(!!(v13 != 0), 0)) {
                 memcpy(v2, a3->f0x8_64, (uint64_t)v13 << 2);
             }
             v14 = a3->f0x8_64;
-            if (v14 != 0) {
+            if (__builtin_expect(!!(v14 != 0), 0)) {
                 sub_144d9c130(v14);
             }
             a3->f0x8_64 = (uint64_t)v2;
@@ -91,7 +91,7 @@ uint64_t sub_1449917e0(int32_t a1, struct s_1449917e0_1 *a2, struct s_1449917e0_
         }
         v2 = (struct s_1449917e0_32 *)sub_144d9c140(4, 4);
         v15 = a3->f0x4_32;
-        if (v15 != 0) {
+        if (__builtin_expect(!!(v15 != 0), 0)) {
             memcpy(v2, a3->f0x8_64, (uint64_t)v15 << 2);
         }
         v16 = a3->f0x8_64;
@@ -107,11 +107,11 @@ uint64_t sub_1449917e0(int32_t a1, struct s_1449917e0_1 *a2, struct s_1449917e0_
 L_1449918b0:
     v17 = (void *)sub_144d9c140(4, 4);
     v18 = a3->f0x4_32;
-    if (v18 != 0) {
+    if (__builtin_expect(!!(v18 != 0), 0)) {
         memcpy(v17, a3->f0x8_64, (uint64_t)v18 << 2);
     }
     v19 = a3->f0x8_64;
-    if (v19 != 0) {
+    if (__builtin_expect(!!(v19 != 0), 0)) {
         sub_144d9c130(v19);
     }
     a3->f0x8_64 = (uint64_t)v17;
@@ -128,11 +128,11 @@ L_1449918b0:
         v22 = (v21 > 1 ? v21 >> 1 : 1) + v21;
         v2 = (struct s_1449917e0_32 *)sub_144d9c140(4, (uint64_t)v22 << 2);
         v23 = a3->f0x4_32;
-        if (v23 != 0) {
+        if (__builtin_expect(!!(v23 != 0), 0)) {
             memcpy(v2, a3->f0x8_64, (uint64_t)v23 << 2);
         }
         v24 = a3->f0x8_64;
-        if (v24 != 0) {
+        if (__builtin_expect(!!(v24 != 0), 0)) {
             sub_144d9c130(v24);
         }
         a3->f0x8_64 = (uint64_t)v2;

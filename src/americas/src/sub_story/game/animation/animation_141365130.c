@@ -17,7 +17,7 @@ uint128_t sub_141365130(void *a1, void *a2, uint8_t a3, uint8_t a4, uint8_t a5, 
     local_38 = *(uint128_t *)(a2 + 112);
     sub_144dc3790(&local_38, local_58);
     VCALL(a1, 72)(a1, local_68);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         VCALL(a1, 73)(a1, local_48);
         v2 = (uint64_t)local_48;
         *(uint128_t *)local_68 = *(uint128_t *)v2;
@@ -26,7 +26,7 @@ uint128_t sub_141365130(void *a1, void *a2, uint8_t a3, uint8_t a4, uint8_t a5, 
         v3 = (uint64_t)local_48;
         *(uint128_t *)local_68 = *(uint128_t *)v3;
     }
-    if (a4 != 0) {
+    if (__builtin_expect(!!(a4 != 0), 0)) {
         v4 = v_shuffle32x4(0, *(uint128_u *)local_68, 0, 1, 6, 7);
         *(uint128_t *)local_58 = v_shuffle32x4(0, *(uint128_u *)local_58, 0, 1, 6, 7);
         *(uint128_t *)local_68 = v4;

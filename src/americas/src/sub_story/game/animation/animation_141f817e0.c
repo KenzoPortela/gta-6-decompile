@@ -15,14 +15,14 @@ float sub_141f817e0(struct s_141f817e0_0 *a1)
     float v3, v5;
     struct s_141f817e0_34 *v4;
 
-    if ((a1->f0x1193_8 & 0x20) == 0) {
+    if (__builtin_expect(!!((a1->f0x1193_8 & 0x20) == 0), 1)) {
         return 0.0f;
     }
     v1 = (struct s_141f817e0_32 *)sub_14066c890((void *)a1 + 3072);
     v2 = *(uint128_t *)v1;
     v3 = v1->f0x8_f32;
     v4 = (struct s_141f817e0_34 *)sub_144db7b80(*(uint32_u *)(a1->f0x1160_64 + 156));
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         v5 = 1.0f;
     } else {
         v5 = *(float_u *)(g_14615a1e0 + ((uint64_t)((v4->f0x12_8 & 4) == 0) << 2));

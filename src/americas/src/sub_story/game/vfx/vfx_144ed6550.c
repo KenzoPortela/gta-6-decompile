@@ -46,15 +46,15 @@ void sub_144ed6550(struct s_144ed6550_0 *a1, struct s_144ed6550_1 *a2)
     v23 = *(uint8_t *)v9;
     a2->f0x30_64 = v11;
     a2->f0x38_32 = v23;
-    v24 = *(uint8_t *)v12;
     a2->f0x40_64 = v14;
+    v24 = *(uint8_t *)v12;
     a2->f0x48_32 = v24;
-    v25 = *(uint8_t *)v15;
     a2->f0x50_64 = v17;
-    a2->f0x58_32 = v25;
+    v25 = *(uint8_t *)v15;
     v26 = *(uint8_t *)v18;
     a2->f0x60_64 = v20;
-    a2->f0x68_32 = v26;
+    a2->f0x58_32 = v25;
     a2->f0x78_64 = (v19 == 0 ? v18 + 1 : v20 + (uint64_t)v19 * 20) - (uint64_t)a1;
+    a2->f0x68_32 = v26;
     return;
 }

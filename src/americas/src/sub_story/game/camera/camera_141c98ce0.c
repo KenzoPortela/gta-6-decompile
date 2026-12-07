@@ -11,10 +11,10 @@ void sub_141c98ce0(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
     uint128_t local_38;
     uint128_t local_28;
 
-    v1 = *(uint128_t *)a2;
-    v2 = *(uint128_t *)a5;
     local_48 = *(uint128_t *)a4;
+    v1 = *(uint128_t *)a2;
     local_38 = v1;
+    v2 = *(uint128_t *)a5;
     local_58 = v2;
     sub_141c98d40(&local_28, &local_38, &local_48, &local_58);
     *(uint128_t *)a1 = v_fadd32x4(local_28, *(uint128_u *)a3);

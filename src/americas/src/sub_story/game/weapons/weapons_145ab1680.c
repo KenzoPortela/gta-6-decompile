@@ -6,7 +6,7 @@
 
 int8_t sub_145ab1680(struct s_145ab1680_0 *a1)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2;
     uint64_t v3;
     uint8_t v4;

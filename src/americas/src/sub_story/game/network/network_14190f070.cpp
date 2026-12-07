@@ -19,7 +19,7 @@ uint64_t class_1465f7200::vf6(uint32_t a2, uint32_t a3)
     struct s_14190f130_0 *v8;
 
     v1 = ror32(a2 - 1600, 1);
-    if (v1 > 6) {
+    if (__builtin_expect(!!(v1 > 6), 0)) {
         return v1;
     }
     v2 = ((struct s_1400364b0_33 *)(((char *)((void *)g_146767444)) + *(int32_u *)(g_146767444 + ((uint64_t)v1 << 2))));
@@ -80,7 +80,7 @@ void *sub_14190f130(struct s_14190f130_0 *a1, uint32_t a2)
     uint64_t v2;
 
     v1 = a1->f0x4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         if (a2 == 0) {
             v2 = 0;
             for (;;) {
@@ -99,7 +99,7 @@ void *sub_14190f130(struct s_14190f130_0 *a1, uint32_t a2)
                 return *(ptr_u *)(((char *)((void *)a1)) + ((uint64_t)(uint32_t)v2 << 3) + 8);
             }
             v2 = v2 + 1;
-            if (v1 == v2) {
+            if (__builtin_expect(!!(v1 == v2), 1)) {
                 return NULL;
             }
         }

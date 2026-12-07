@@ -16,7 +16,7 @@ void class_1466d16a0::sub_144e98210(void *a2, struct class_1466d0d20 *a3)
     void *v4, *v5, *v6;
     bool v10;
 
-    if (a3->f0x60a8_32 > 511) {
+    if (__builtin_expect(!!(a3->f0x60a8_32 > 511), 0)) {
         return;
     }
     v1 = sub_144e98420(((uint64_t)(a2)));

@@ -29,7 +29,7 @@ void sub_1454b8da0(struct s_1454b8da0_0 *a1, struct class_14663e700 *a2)
         }
         v5 = v4->f0x10_64 + (((uint32_t)v2 - v3) << 6);
         v6 = *(uint32_u *)(v5 + 16);
-        if (((uint8_t)v6 & 0x30) == 0) {
+        if (__builtin_expect(!!(((uint8_t)v6 & 0x30) == 0), 0)) {
             sub_140d04e10(v6, *(uint32_u *)(v5 + 20), a2);
         }
         v2 = v2 + 1;

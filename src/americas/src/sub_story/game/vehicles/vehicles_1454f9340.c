@@ -19,8 +19,8 @@ int8_t sub_1454f9340(int32_t a1, uint64_t a2, uint32_t a3, struct s_1454f9340_3 
     uint8_t local_148[104];
 
     v1 = (struct s_1454f9340_32 *)a5;
-    v2 = *(uint128_t *)a7;
     v3 = *(uint128_t *)a6;
+    v2 = *(uint128_t *)a7;
     v4 = a8;
     *(uint64_u *)&local_148[32] = 0x3f800000;
     *(uint64_u *)&local_148[40] = 0;
@@ -31,17 +31,17 @@ int8_t sub_1454f9340(int32_t a1, uint64_t a2, uint32_t a3, struct s_1454f9340_3 
     *(uint64_u *)&local_148[96] = v4;
     *(uint128_t *)&local_148[80] = v3;
     v5 = v1->f0x0_64;
-    v6 = v1->f0x8_32;
     *(uint64_u *)local_168 = a2;
     *(uint32_u *)&local_168[8] = a3;
+    v6 = v1->f0x8_32;
     *(uint64_u *)local_158 = v5;
     *(uint32_u *)&local_158[8] = v6;
     sub_1454f96a0((uint32_t)a1, local_168, local_158, local_148);
     v7 = *(uint128_t *)&local_148[16];
     *(uint64_u *)local_178 = v5;
     *(uint32_u *)&local_178[8] = v6;
-    v8 = a4->f0x8_32;
     *(uint64_u *)local_188 = a4->f0x0_64;
+    v8 = a4->f0x8_32;
     *(uint32_u *)&local_188[8] = v8;
     sub_1454f9790((uint32_t)a1, local_188, local_178, local_148);
     if (a1 < 1) {
@@ -109,7 +109,7 @@ void sub_1454f96a0(int32_t a1, void *a2, void *a3, struct s_1454f96a0_3 *a4)
     v10 = 48;
     v11 = 0;
     do {
-        if ((*(uint32_u *)(v6 + ((uint64_t)((uint32_t)v9 >> 5) << 2)) >> ((uint32_t)v9 & 0x1f)) & 1) {
+        if (__builtin_expect(!!((*(uint32_u *)(v6 + ((uint64_t)((uint32_t)v9 >> 5) << 2)) >> ((uint32_t)v9 & 0x1f)) & 1), 0)) {
             v12 = v_fsub32x4(*(uint128_t *)(*(uint64_u *)a3 + v10), v5);
             v13 = (uint32_t)v12;
             v14 = *(uint32_u *)(*(uint64_u *)a2 + (v9 << 2));
@@ -149,7 +149,7 @@ void sub_1454f9790(int32_t a1, void *a2, void *a3, struct s_1454f9790_3 *a4)
     v12 = 0;
     v13 = 0;
     do {
-        if ((*(uint32_u *)(v5 + ((uint64_t)((uint32_t)v11 >> 5) << 2)) >> ((uint32_t)v11 & 0x1f)) & 1) {
+        if (__builtin_expect(!!((*(uint32_u *)(v5 + ((uint64_t)((uint32_t)v11 >> 5) << 2)) >> ((uint32_t)v11 & 0x1f)) & 1), 0)) {
             v14 = *(uint64_u *)a3 + (v12 << 2);
             v15 = *(uint32_u *)v14;
             v16 = *(uint32_u *)(v14 + 4);

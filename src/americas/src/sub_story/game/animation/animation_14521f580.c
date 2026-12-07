@@ -146,9 +146,9 @@ void sub_14521f580(struct s_14521f580_0 *a1, void *a2, void *a3, void *a4)
     v104 = as_f32((uint32_t)v_shuffle64x2(v95, v95, 1, 2));
     v105 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v104), 0x40490fdb, 0xc0490fdb));
     v106 = fmodf(v105 + v104, 6.2831855f);
-    if (!(-3.1415927f >= v103)) {
+    if (__builtin_expect(!!(!(-3.1415927f >= v103)), 1)) {
         v107 = as_f32((uint32_t)v106) - v105;
-        if (!(-3.1415927f >= v107) && !(-3.1415927f >= v98)) {
+        if (__builtin_expect(!!(!(-3.1415927f >= v107) && !(-3.1415927f >= v98)), 1)) {
             v108 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v99, insert128(v102, as_u32((v103 + as_f32((uint32_t)sub_14513a1a0(a1->f0x12ac_32))) * 57.295776f), 0, 32), 0, 4, 2, 3), insert128(v106, as_u32(v107 * 57.295776f), 0, 32), 0, 1, 4, 3), v99, 0, 1, 2, 4);
             v109 = v_fsub32x4(local_168, *(uint128_u *)(v20 + 48)) & local_178;
             goto L_b4;

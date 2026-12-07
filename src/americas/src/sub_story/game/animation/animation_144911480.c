@@ -17,7 +17,7 @@ void sub_144911480(struct s_144911480_0 *a1, void *a2)
     uint16_t v14, v15;
 
     v1 = a1->f0x0_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         *(uint128_t *)a2 = *(uint128_t *)&a1->f0x20_32;
     } else {
         v2 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)v1 << 4);

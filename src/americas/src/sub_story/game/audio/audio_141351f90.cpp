@@ -12,8 +12,8 @@ void class_146727850::sub_141351f90(struct s_141351f90_1 *a2, struct s_1407db790
     uint128_t v19, v20;
 
     v1 = this->f0x7c4_f32;
-    if (v1 > 0.0f) {
-        if (1.0f > v1) {
+    if (__builtin_expect(!!(v1 > 0.0f), 0)) {
+        if (__builtin_expect(!!(1.0f > v1), 0)) {
             v2 = as_f32((uint32_t)as_u128(cosf(v1 * 3.1415927f))) * 0.5f;
         } else {
             v2 = -0.5f;
@@ -35,8 +35,8 @@ void class_146727850::sub_141351f90(struct s_141351f90_1 *a2, struct s_1407db790
     a2->f0x18_32 = v7;
     a2->f0x1c_32 = this->f0x718_32;
     a2->f0x20_32 = this->f0x71c_32;
-    a2->f0x24_32 = this->f0x728_32;
     v8 = this->f0x72c_32;
+    a2->f0x24_32 = this->f0x728_32;
     a2->f0x28_32 = v8;
     v9 = this->f0x704_f32;
     a2->f0x2c_f32 = f32_fma(v3, this->f0x7b4_f32 - v9, v9);
@@ -48,19 +48,19 @@ void class_146727850::sub_141351f90(struct s_141351f90_1 *a2, struct s_1407db790
     a2->f0x34_f32 = v13;
     a2->f0x38_32 = this->f0x750_32;
     v14 = this->f0x7c8_32;
-    a2->f0x3c_32 = v14;
     v15 = this->f0x7cc_32;
+    a2->f0x3c_32 = v14;
     a2->f0x40_32 = v15;
     v16 = this->f0x7d0_32;
-    a2->f0x44_32 = v16;
     v17 = this->f0x7d4_32;
+    a2->f0x44_32 = v16;
     a2->f0x48_32 = v17;
     if (((uint8_t)(this->f0xa84_8 - 1) < 2) ^ ((uint8_t)(this->f0xa85_8 - 3) < 254)) {
         a2->f0x8_f32 = f32_fma(v6 - v5, 0.5f, v5);
     }
     if (a3 != NULL) {
         v18 = (struct s_141352230_1 *)this->f0x6e0_64;
-        if (v18 != NULL) {
+        if (__builtin_expect(!!(v18 != NULL), 0)) {
             sub_141352230(a2, v18);
         }
         sub_141352230(a2, a3);

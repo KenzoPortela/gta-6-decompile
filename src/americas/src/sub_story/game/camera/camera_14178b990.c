@@ -12,7 +12,7 @@ float sub_14178b990(uint64_t a1, void *a2)
     uint128_t local_68;
 
     v1 = a1 & 0xfffffffffffffff0;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = *(uint128_t *)a2;

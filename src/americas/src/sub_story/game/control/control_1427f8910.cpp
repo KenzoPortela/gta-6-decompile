@@ -150,7 +150,10 @@ uint64_t sub_1427f8b60(struct s_1427f8b60_0 *a1, uint32_t a2, uint32_t a3)
     }
     v3->f0x10_64 = (uint64_t)v2;
     v4 = a1->f0x10_32;
-    if (v4 == 0) {
+    if (!(v4 == 0)) {
+        v10 = v4;
+        v11 = a1->f0x1f_8 == 0;
+    } else {
         v5 = (uint32_t)sub_1400f6200(10);
         a1->f0x10_32 = v5;
         v6 = (int64_t)v5 << 3;
@@ -169,9 +172,6 @@ uint64_t sub_1427f8b60(struct s_1427f8b60_0 *a1, uint32_t a2, uint32_t a3)
         a1->f0x1f_8 = 1;
         v10 = v8;
         v11 = 0;
-    } else {
-        v10 = v4;
-        v11 = a1->f0x1f_8 == 0;
     }
     v12 = a1->f0x18_32 + 1;
     a1->f0x18_32 = v12;

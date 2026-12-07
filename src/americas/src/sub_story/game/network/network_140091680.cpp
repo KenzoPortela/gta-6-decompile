@@ -39,14 +39,14 @@ int32_t class_1465f9760::vf6(void *a2)
             v6 = (struct s_144f1eaf0_0 *)(v5 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(((char *)(v7)) + v2 * 0x8ad0 + 0x8ab8));
         }
     }
-    local_25 = 0;
     local_26 = 0;
+    local_25 = 0;
     if (v3 == NULL) {
         v8 = 0;
     } else {
         v8 = (uint32_t)sub_144f1eaf0(v3, &local_25);
     }
-    if (v6 == NULL) {
+    if (__builtin_expect(!!(v6 == NULL), 0)) {
         v9 = 0;
     } else {
         v9 = sub_144f1eaf0(v6, &local_26);

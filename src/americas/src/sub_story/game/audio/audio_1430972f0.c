@@ -12,7 +12,7 @@ int32_t sub_1430972f0(uint32_t a1, struct class_14633aab0 *a2)
     struct class_14633ce90 *v3;
 
     v1 = *(uint32_u *)(sub_144f124c0(*(uint64_u *)(sub_144f12500(a1) + 48), 0) + 776);
-    if ((uint8_t)sub_14056a4b0(v1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14056a4b0(v1) != 0), 0)) {
         v2 = 0;
     } else if (a2 == NULL) {
         v2 = 1;

@@ -19,7 +19,7 @@ void *sub_1406af0b0(struct class_1463d2470 *a1)
     void *v2;
 
     v1 = (struct s_1406af0b0_32 *)a1->f0x6a0_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (struct s_1406af0b0_32 *)sub_144f97130(208);
         if (v1 != NULL) {
             v2 = (void *)v1 + 32;

@@ -10,14 +10,14 @@ struct class_146641dc8 *sub_145799580(struct class_146641dc8 *a1, uint64_t a2)
     uint64_t v1;
 
     a1->vt = (void *)&g_146641dc8;
-    if (a1->f0x22_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x22_16 != 0), 0)) {
         v1 = a1->f0x18_64;
         if (v1 != 0) {
             sub_144d9c130(v1);
             a2 = (uint32_t)a2;
         }
     }
-    if ((uint32_t)a2 != 0) {
+    if (__builtin_expect(!!((uint32_t)a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 88);
     }
     return a1;

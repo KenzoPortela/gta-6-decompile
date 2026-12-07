@@ -16,7 +16,7 @@ int8_t sub_141b9ecd0(struct s_141b9ecd0_0 *a1)
     struct s_141b9ecd0_33 *v8, *v11;
 
     v1 = (struct s_141b9ecd0_32 *)sub_140065fb0(a1->f0x8_8 ^ 1, a1->f0xc_32);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = *(uint32_u *)&g_1478a97bc;
         if (v2 != 0) {
             v3 = v1->f0x18_32;
@@ -25,7 +25,7 @@ int8_t sub_141b9ecd0(struct s_141b9ecd0_0 *a1)
             v6 = 0;
             do {
                 v1 = (struct s_141b9ecd0_32 *)(((uint64_t)v1 & 0xffffffffffffff00) | 1);
-                if (*(uint32_u *)(v4 + v6) == v3) {
+                if (__builtin_expect(!!(*(uint32_u *)(v4 + v6) == v3), 1)) {
                     return (uint64_t)v1;
                 }
                 v6 = v6 + 4;

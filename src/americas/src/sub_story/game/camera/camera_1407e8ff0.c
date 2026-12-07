@@ -12,7 +12,7 @@ int8_t sub_1407e8ff0(uint32_t a1, uint32_t a2)
     uint64_t v3;
 
     v1 = (struct s_1407e8ff0_32 *)sub_1407e9040(a2);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if ((v1->f0x1c_8 & 8) != 0) {
             v2 = (int32_t)(a1 << 7) < 67108864;
         } else {

@@ -32,7 +32,7 @@ void sub_142b96cc0(uint64_t a1, struct s_142b96cc0_1 *a2)
     a2->f0x18_64 = 0;
     v4 = (void *)a2->f0x8_64;
     v5 = a2->f0x4_32;
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         v6 = v4;
         v7 = v5;
         for (;;) {

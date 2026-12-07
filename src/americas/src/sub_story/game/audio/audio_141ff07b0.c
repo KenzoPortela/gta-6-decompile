@@ -18,7 +18,7 @@ int32_t sub_141ff07b0(struct s_141ff07b0_0 *a1, struct s_141ff07b0_1 *a2)
     void *v8;
 
     v1 = a1->f0x9c_32;
-    if ((uint8_t)sub_144fd55e0(v1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144fd55e0(v1) == 0), 1)) {
         return 0;
     }
     if (a2->f0x30_8 != 4) {

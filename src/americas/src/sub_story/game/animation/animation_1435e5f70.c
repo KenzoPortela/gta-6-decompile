@@ -15,7 +15,7 @@ void sub_1435e5f70(uint64_t a1, void *a2)
 
     v1 = *(uint16_u *)&g_14ab5cea0;
     if (v1 != *(uint16_u *)&g_14ab5cea2) {
-        if (v1 <= (int32_t)a1) {
+        if (__builtin_expect(!!(v1 <= (int32_t)a1), 0)) {
             v2 = (uint32_t)a1;
         } else {
             v2 = (int32_t)a1;
@@ -31,7 +31,7 @@ void sub_1435e5f70(uint64_t a1, void *a2)
     } else {
         v5 = v1 + 16;
         *(uint16_u *)&g_14ab5cea2 = v5;
-        if (v1 == 0xfff0) {
+        if (__builtin_expect(!!(v1 == 0xfff0), 0)) {
             v6 = 0;
         } else {
             v6 = sub_144d9c140(8, (uint32_t)v5 << 3);

@@ -40,7 +40,7 @@ void *sub_145b406f0(uint32_t a1)
     uint64_t v2, v3;
     uint64_t local_18;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v1 = NULL;
     } else {
         v2 = a1;
@@ -57,7 +57,7 @@ void sub_145b40740(void *a1, uint32_t a2)
     uint64_t v1, v3, v4, v6;
     void *v2, *v5;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         sub_145507240(a1); return;
     }
     v1 = a2;

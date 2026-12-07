@@ -78,7 +78,7 @@ void sub_140974ac0(struct s_140974ac0_0 *a1, void *a2)
             }
         }
     }
-    if (*(uint64_u *)&g_148d479c0 == 0xaaaaaaaaaaaaaaa) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_148d479c0 == 0xaaaaaaaaaaaaaaa), 0)) {
         v9 = (struct s_140974ac0_32 *)std__Xlength_error("unordered_map/set too long", v6, v2);
         v10 = __clobbered_rcx;
         v11 = __clobbered_rdx;
@@ -101,7 +101,7 @@ void sub_140974ac0(struct s_140974ac0_0 *a1, void *a2)
         } else {
             v18 = (float)(int64_t)v16;
         }
-        if (!(v15 / v18 > *(float_u *)&g_148d479b0)) {
+        if (__builtin_expect(!!(!(v15 / v18 > *(float_u *)&g_148d479b0)), 1)) {
             v1 = (v1 & *(uint64_u *)&g_148d479e0) << 1;
             v10 = *(uint64_u *)&g_148d479c8;
             v11 = v1 + 1;
@@ -118,7 +118,7 @@ void sub_140974ac0(struct s_140974ac0_0 *a1, void *a2)
         if (v9 == v3) goto L_b17;
         a2 = (void *)(uint64_t)v12;
     }
-    if ((uint32_t)(uint64_t)a2 != v9->f0x10_32) {
+    if (__builtin_expect(!!((uint32_t)(uint64_t)a2 != v9->f0x10_32), 0)) {
         v20 = *(ptr_u *)(v10 + (v1 << 3));
         do {
             if (v9 != v20) goto continue_140974c8d;

@@ -25,7 +25,7 @@ void sub_145821620(void)
     uint64_t local_10;
 
     v1 = *(uint32_u *)&g_14ab7612c;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(ptr_u *)&g_14ab76130;
         v3 = v1;
         for (;;) {
@@ -81,7 +81,7 @@ void sub_145821730(void)
     uint64_t v4;
 
     v1 = *(uint32_u *)&g_14ab7613c;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(ptr_u *)&g_14ab76140;
@@ -114,7 +114,7 @@ void sub_145821790(void)
 
     v1 = *(uint32_u *)&g_14ab76768;
     v2 = *(uint32_u *)&g_14ab76770;
-    if (((v2 != 0) & (v1 != 0)) != 1) {
+    if (__builtin_expect(!!(((v2 != 0) & (v1 != 0)) != 1), 1)) {
         *(uint32_u *)&g_14ab76770 = 0;
         return;
     }

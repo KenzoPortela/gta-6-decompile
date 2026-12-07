@@ -13,9 +13,9 @@ int8_t sub_145317070(void *a1, void *a2)
     struct s_145317070_32 *v12;
 
     v1 = *(uint32_u *)&g_14ab5d198;
-    v2 = *(ptr_u *)&g_14ab5d1a0;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    v2 = *(ptr_u *)&g_14ab5d1a0;
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -34,20 +34,20 @@ int8_t sub_145317070(void *a1, void *a2)
     if (v7 == v6) {
         return 0;
     }
-    v8 = *(uint128_t *)a1;
     v9 = *(uint128_t *)a2;
+    v8 = *(uint128_t *)a1;
     v10 = v6 + 16;
     v11 = v7 + 16;
     for (;;) {
         v12 = *(ptr_u *)(v2 + v11 + 8);
         if (v12->f0x14_8 == 1 && (~(uint8_t)movemask32x4(v_fcmp_ole32x4(*(uint128_t *)((void *)v12 + 336), v9) & v_fcmp_ole32x4(v8, *(uint128_u *)((void *)v12 + 352))) & 7) == 0) break;
-        if (v4 == v3) {
+        if (__builtin_expect(!!(v4 == v3), 1)) {
             v13 = v3;
             goto continue_b8;
         }
         v13 = v4 + 1;
         for (;;) {
-            if (v13 >= v3) {
+            if (__builtin_expect(!!(v13 >= v3), 0)) {
                 if (v13 == v3) {
                     v13 = v3;
                     break;

@@ -10,7 +10,7 @@ void sub_141a74500(struct s_141a74500_0 *a1)
     uint64_t v1;
 
     v1 = a1->f0x0_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x0_64 = 0;

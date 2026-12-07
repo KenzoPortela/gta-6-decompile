@@ -50,8 +50,8 @@ int8_t class_146196f80::vf7()
         v2 = *(ptr_u *)&g_14999abd0;
         *(ptr_u *)&local_40[8] = &local_45;
         local_44 = 0;
-        *(ptr_u *)&local_40[16] = &local_44;
         *(ptr_u *)local_28 = local_40;
+        *(ptr_u *)&local_40[16] = &local_44;
         local_45 = 0;
         *(ptr_u *)&local_28[8] = (void *)sub_14224a190;
         *(ptr_u *)&local_28[16] = (void *)sub_141b7b630;

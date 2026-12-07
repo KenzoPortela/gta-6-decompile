@@ -65,7 +65,7 @@ void sub_1456ce510(struct s_1456ce510_0 *a1, struct s_1456ce510_1 *a2)
     sub_1451f5440(&local_688);
     sub_144e43930(v1, &local_688);
     v13 = v12 / as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v1, 7))(v1, local_688, 1, 0, 0));
-    if (!(1.0f > v13)) {
+    if (__builtin_expect(!!(!(1.0f > v13)), 0)) {
         a1->f0x3f0_f32 = f32_min_x86(v13 + a1->f0x3f0_f32, 2.0f);
         a1->f0x3f4_f32 = f32_max_x86(f32_fma(v13, -0.4f, a1->f0x3f4_f32), (a1->f0x3c8_f32 - a1->f0x3b8_f32) * -0.5f);
     }

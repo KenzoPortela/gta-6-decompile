@@ -34,7 +34,7 @@ struct s_1400016d0_33 *class_14621b5e0::vf56(struct class_1463b7370 *a2, struct 
     if (v2 == 1) {
         a2->f0x16c_8 = a2->f0x16c_8 | 0x80;
     } else if (v2 == 3) {
-        if ((uint64_t)v1 != ((uint64_t)(this->vf57()))) {
+        if (__builtin_expect(!!((uint64_t)v1 != ((uint64_t)(this->vf57()))), 0)) {
             v3 = (struct s_1426ef550_32 *)this->vt->vf61(this);
             v4 = a2->f0x118_32;
             v5 = (uint64_t)v4 & 0x1ffff;
@@ -51,7 +51,7 @@ struct s_1400016d0_33 *class_14621b5e0::vf56(struct class_1463b7370 *a2, struct 
                 v7 = 0;
             }
             if (v7 != (uint64_t)v3) {
-                if (v3 == NULL) {
+                if (__builtin_expect(!!(v3 == NULL), 1)) {
                     v10 = 0x1ffff;
                 } else {
                     v11 = v3->f0x30_8;
@@ -86,7 +86,7 @@ struct s_1400016d0_33 *class_14621b5e0::vf56(struct class_1463b7370 *a2, struct 
     } else {
         v18 = 0;
     }
-    if (v18 != (uint64_t)v14) {
+    if (__builtin_expect(!!(v18 != (uint64_t)v14), 0)) {
         if (v14 == NULL) {
             a2->f0x130_32 = 0x1ffff;
         } else {

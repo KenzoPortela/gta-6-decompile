@@ -11,7 +11,7 @@ int8_t class_146646300::vf4(struct s_14004dc20_0 *a2)
     uint8_t v1;
     struct s_142102920_32 *v2;
 
-    if (sub_144e6ea20(a2, this->f0x10_32) == 0) {
+    if (__builtin_expect(!!(sub_144e6ea20(a2, this->f0x10_32) == 0), 0)) {
         v1 = 0;
     } else {
         v2 = (struct s_142102920_32 *)sub_144ea4d00();

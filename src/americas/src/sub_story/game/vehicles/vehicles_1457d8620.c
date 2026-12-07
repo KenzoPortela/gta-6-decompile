@@ -13,7 +13,7 @@ void sub_1457d8620(void *a1, void *a2, void *a3, fn_t a4)
     uint8_t local_78[48];
 
     v1 = (uint64_t)a3 - (uint64_t)a1;
-    if ((int64_t)v1 < 1921) {
+    if (__builtin_expect(!!((int64_t)v1 < 1921), 0)) {
         if ((uint8_t)a4(a2, a1)   != 0) {
             v2 = *(v256_u *)a2;
             v3 = a2 + 16;
@@ -21,8 +21,8 @@ void sub_1457d8620(void *a1, void *a2, void *a3, fn_t a4)
             *(v256_u *)local_78 = v2;
             v4 = *(v256_u *)a1;
             v5 = a1 + 16;
-            *(v256_u *)v3 = *(v256_u *)v5;
             *(v256_u *)a2 = v4;
+            *(v256_u *)v3 = *(v256_u *)v5;
             v6 = *(v256_u *)local_78;
             *(v256_u *)v5 = *(v256_u *)&local_78[16];
             *(v256_u *)a1 = v6;
@@ -34,8 +34,8 @@ void sub_1457d8620(void *a1, void *a2, void *a3, fn_t a4)
             *(v256_u *)local_78 = v7;
             v9 = *(v256_u *)a2;
             v10 = a2 + 16;
-            *(v256_u *)v8 = *(v256_u *)v10;
             *(v256_u *)a3 = v9;
+            *(v256_u *)v8 = *(v256_u *)v10;
             v11 = *(v256_u *)local_78;
             *(v256_u *)v10 = *(v256_u *)&local_78[16];
             *(v256_u *)a2 = v11;
@@ -45,8 +45,8 @@ void sub_1457d8620(void *a1, void *a2, void *a3, fn_t a4)
                 *(v256_u *)local_78 = v12;
                 v13 = *(v256_u *)a1;
                 v14 = a1 + 16;
-                *(v256_u *)v10 = *(v256_u *)v14;
                 *(v256_u *)a2 = v13;
+                *(v256_u *)v10 = *(v256_u *)v14;
                 v15 = *(v256_u *)local_78;
                 *(v256_u *)v14 = *(v256_u *)&local_78[16];
                 *(v256_u *)a1 = v15;
@@ -64,8 +64,8 @@ void sub_1457d8620(void *a1, void *a2, void *a3, fn_t a4)
             *(v256_u *)local_78 = v20;
             v22 = *(v256_u *)a1;
             v23 = a1 + 16;
-            *(v256_u *)v21 = *(v256_u *)v23;
             *(v256_u *)v18 = v22;
+            *(v256_u *)v21 = *(v256_u *)v23;
             v24 = *(v256_u *)local_78;
             *(v256_u *)v23 = *(v256_u *)&local_78[16];
             *(v256_u *)a1 = v24;
@@ -77,19 +77,19 @@ void sub_1457d8620(void *a1, void *a2, void *a3, fn_t a4)
             *(v256_u *)local_78 = v25;
             v27 = *(v256_u *)v18;
             v28 = v18 + 16;
-            *(v256_u *)v26 = *(v256_u *)v28;
             *(v256_u *)v19 = v27;
+            *(v256_u *)v26 = *(v256_u *)v28;
             v29 = *(v256_u *)local_78;
             *(v256_u *)v28 = *(v256_u *)&local_78[16];
             *(v256_u *)v18 = v29;
-            if ((uint8_t)a4(v18, a1)   != 0) {
+            if (__builtin_expect(!!((uint8_t)a4(v18, a1)   != 0), 0)) {
                 v30 = *(v256_u *)v18;
                 *(v256_u *)&local_78[16] = *(v256_u *)v28;
                 *(v256_u *)local_78 = v30;
                 v31 = *(v256_u *)a1;
                 v32 = a1 + 16;
-                *(v256_u *)v28 = *(v256_u *)v32;
                 *(v256_u *)v18 = v31;
+                *(v256_u *)v28 = *(v256_u *)v32;
                 v33 = *(v256_u *)local_78;
                 *(v256_u *)v32 = *(v256_u *)&local_78[16];
                 *(v256_u *)a1 = v33;
@@ -98,15 +98,15 @@ void sub_1457d8620(void *a1, void *a2, void *a3, fn_t a4)
         v34 = a2 + v17;
         v35 = ((-v16 << 1) - v16) << 4;
         v36 = a2 + v35;
-        if ((uint8_t)a4(a2, v36)   != 0) {
+        if (__builtin_expect(!!((uint8_t)a4(a2, v36)   != 0), 0)) {
             v37 = *(v256_u *)a2;
             v38 = a2 + 16;
             *(v256_u *)&local_78[16] = *(v256_u *)v38;
             *(v256_u *)local_78 = v37;
             v39 = *(v256_u *)v36;
             v40 = v36 + 16;
-            *(v256_u *)v38 = *(v256_u *)v40;
             *(v256_u *)a2 = v39;
+            *(v256_u *)v38 = *(v256_u *)v40;
             v41 = *(v256_u *)local_78;
             *(v256_u *)v40 = *(v256_u *)&local_78[16];
             *(v256_u *)v36 = v41;
@@ -119,8 +119,8 @@ void sub_1457d8620(void *a1, void *a2, void *a3, fn_t a4)
             *(v256_u *)local_78 = v43;
             v45 = *(v256_u *)a2;
             v46 = a2 + 16;
-            *(v256_u *)v44 = *(v256_u *)v46;
             *(v256_u *)v34 = v45;
+            *(v256_u *)v44 = *(v256_u *)v46;
             v47 = *(v256_u *)local_78;
             *(v256_u *)v46 = *(v256_u *)&local_78[16];
             *(v256_u *)a2 = v47;
@@ -130,8 +130,8 @@ void sub_1457d8620(void *a1, void *a2, void *a3, fn_t a4)
                 *(v256_u *)local_78 = v48;
                 v49 = *(v256_u *)v36;
                 v50 = v36 + 16;
-                *(v256_u *)v46 = *(v256_u *)v50;
                 *(v256_u *)a2 = v49;
+                *(v256_u *)v46 = *(v256_u *)v50;
                 v51 = *(v256_u *)local_78;
                 *(v256_u *)v50 = *(v256_u *)&local_78[16];
                 *(v256_u *)v36 = v51;
@@ -146,8 +146,8 @@ void sub_1457d8620(void *a1, void *a2, void *a3, fn_t a4)
             *(v256_u *)local_78 = v54;
             v56 = *(v256_u *)v53;
             v57 = v53 + 16;
-            *(v256_u *)v55 = *(v256_u *)v57;
             *(v256_u *)v52 = v56;
+            *(v256_u *)v55 = *(v256_u *)v57;
             v58 = *(v256_u *)local_78;
             *(v256_u *)v57 = *(v256_u *)&local_78[16];
             *(v256_u *)v53 = v58;
@@ -170,8 +170,8 @@ void sub_1457d8620(void *a1, void *a2, void *a3, fn_t a4)
                 *(v256_u *)local_78 = v64;
                 v65 = *(v256_u *)v53;
                 v66 = v53 + 16;
-                *(v256_u *)v62 = *(v256_u *)v66;
                 *(v256_u *)v52 = v65;
+                *(v256_u *)v62 = *(v256_u *)v66;
                 v67 = *(v256_u *)local_78;
                 *(v256_u *)v66 = *(v256_u *)&local_78[16];
                 *(v256_u *)v53 = v67;
@@ -184,8 +184,8 @@ void sub_1457d8620(void *a1, void *a2, void *a3, fn_t a4)
             *(v256_u *)local_78 = v68;
             v70 = *(v256_u *)v18;
             v71 = v18 + 16;
-            *(v256_u *)v69 = *(v256_u *)v71;
             *(v256_u *)a2 = v70;
+            *(v256_u *)v69 = *(v256_u *)v71;
             v72 = *(v256_u *)local_78;
             *(v256_u *)v71 = *(v256_u *)&local_78[16];
             *(v256_u *)v18 = v72;
@@ -197,8 +197,8 @@ void sub_1457d8620(void *a1, void *a2, void *a3, fn_t a4)
             *(v256_u *)local_78 = v73;
             v75 = *(v256_u *)a2;
             v76 = a2 + 16;
-            *(v256_u *)v74 = *(v256_u *)v76;
             *(v256_u *)v52 = v75;
+            *(v256_u *)v74 = *(v256_u *)v76;
             v77 = *(v256_u *)local_78;
             *(v256_u *)v76 = *(v256_u *)&local_78[16];
             *(v256_u *)a2 = v77;
@@ -208,8 +208,8 @@ void sub_1457d8620(void *a1, void *a2, void *a3, fn_t a4)
                 *(v256_u *)local_78 = v78;
                 v79 = *(v256_u *)v18;
                 v80 = v18 + 16;
-                *(v256_u *)v76 = *(v256_u *)v80;
                 *(v256_u *)a2 = v79;
+                *(v256_u *)v76 = *(v256_u *)v80;
                 v81 = *(v256_u *)local_78;
                 *(v256_u *)v80 = *(v256_u *)&local_78[16];
                 *(v256_u *)v18 = v81;

@@ -50,7 +50,7 @@ void sub_14582a880(int32_t a1, struct s_14582a880_1 *a2, uint64_t a3)
 
     if (a1 >= 182) {
         v1 = (struct s_14582a880_32 *)a2->f0x5a8_64;
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             v2 = (struct s_144e98dd0_0 *)v1->f0x10_64;
             if (v2 != NULL) {
                 v3 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499ab050));

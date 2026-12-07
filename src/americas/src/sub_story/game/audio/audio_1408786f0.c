@@ -10,7 +10,7 @@ int32_t sub_1408786f0(struct s_1408786f0_0 *a1, void *a2)
     struct s_1408786f0_32 *v1;
     void *v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return (rsi & 0xffffffffffffff00) | 1;
     }
     if (a1->f0x30_8 != 3 || a1->f0x38_64 == (uint64_t)a2) {

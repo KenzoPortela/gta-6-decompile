@@ -43,8 +43,8 @@ void sub_1410d4ba0(void *a1)
         v11 = (void *)v8->f0x0_64;
         if (v11 != NULL) {
             sub_1410d4ca0(v11 + v9 * v8->f0x8_32);
-            v3 = *(uint32_u *)&g_14926a99c;
             v5 = *(uint32_u *)&g_14926a988;
+            v3 = *(uint32_u *)&g_14926a99c;
             v6 = *(ptr_u *)&g_14926a990;
         }
     continue_b8:
@@ -90,13 +90,13 @@ void sub_1410d4d20(void)
     struct s_1410d4d20_33 *v15;
     struct s_1410d4d20_34 *v21;
 
-    v1 = *(uint32_u *)&g_14926a998;
     v2 = *(uint32_u *)&g_14926a99c;
+    v1 = *(uint32_u *)&g_14926a998;
     v3 = *(uint32_u *)&g_14926a988;
     *(uint64_u *)&g_14a4a0440 = 0xffffffffffffffff;
     v4 = v1 < v2 ? v3 : 0;
     v5 = v4 - v2 + v1;
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 1)) {
         return;
     }
     v6 = *(ptr_u *)&g_14926a990;
@@ -118,7 +118,7 @@ void sub_1410d4d20(void)
         if ((v15->f0x10_8 & 1) != 0) goto continue_b17;
         *(uint32_u *)&g_14a4a0440 = v8;
         *(uint32_u *)&g_14a4a0444 = v8;
-        if (v5 - 1 <= (uint32_t)v8) {
+        if (__builtin_expect(!!(v5 - 1 <= (uint32_t)v8), 1)) {
             return;
         }
         v16 = -v2;

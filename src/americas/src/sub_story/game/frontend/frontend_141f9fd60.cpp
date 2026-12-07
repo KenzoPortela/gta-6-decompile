@@ -34,7 +34,7 @@ int32_t class_146211d70::vf86()
         v6 = 334;
     } else {
         v7 = (struct s_141f9fd60_33 *)sub_1450f21c0(*(uint32_u *)(((char *)(v5)) + v3 * v2->f0x8_32 + 156));
-        if (v7 == NULL || *(uint8_t *)(v7->f0x28_64 + 342) != 1) {
+        if (__builtin_expect(!!(v7 == NULL || *(uint8_t *)(v7->f0x28_64 + 342) != 1), 1)) {
             return sub_145245880(((struct class_14620b310 *)(this)));
         }
         v6 = 21;

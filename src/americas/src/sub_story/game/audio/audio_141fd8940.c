@@ -26,7 +26,7 @@ void sub_141fd8940(struct s_141fd8940_0 *a1, void *a2)
             local_48 = v3;
             local_68 = v_fadd32x4(v2, u128(0xc2480000c2480000, 0xc2480000c2480000));
             local_78 = v_fadd32x4(v2, u128(0x4248000042480000, 0x4248000042480000));
-            if ((uint8_t)sub_144ea88c0(&local_48, &local_58, &local_68, &local_78) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_144ea88c0(&local_48, &local_58, &local_68, &local_78) != 0), 0)) {
                 a1->f0x25c_32 = 0;
             }
         }

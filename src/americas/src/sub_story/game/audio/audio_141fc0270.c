@@ -20,7 +20,7 @@ void sub_141fc0270(struct s_141fc0270_0 *a1, void *a2)
     v4 = v2 + v3;
     v5 = v2;
     while (*(uint64_u *)v5 != (uint64_t)a2) {
-        if (v3 == 8) {
+        if (__builtin_expect(!!(v3 == 8), 1)) {
             sub_141885d50(a1); return;
         }
         v5 = v5 + 8;

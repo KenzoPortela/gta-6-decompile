@@ -11,7 +11,7 @@ int32_t class_1465ab550__vf1(struct class_1465ab550 *self, uint32_t a2, struct s
     uint64_t v7;
     uint8_t local_88[28];
 
-    if (a2 != 27) {
+    if (__builtin_expect(!!(a2 != 27), 1)) {
         return 0;
     }
     *(uint64_u *)&local_88[16] = 0;

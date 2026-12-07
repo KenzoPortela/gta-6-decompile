@@ -115,25 +115,25 @@ void sub_1448b67a0(struct s_1448b67a0_0 *a1, void *a2, uint32_t a3)
 
     v1 = a3;
     v2 = v1 << 1;
-    if (a1->f0x8_32 < a3) {
+    if (__builtin_expect(!!(a1->f0x8_32 < a3), 0)) {
         a1->f0xc_32 = 0;
         v3 = (void *)sub_144d9c140(2, v2);
         v4 = a1->f0xc_32;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             memcpy(v3, a1->f0x10_64, (uint64_t)v4 << 1);
         }
         v5 = a1->f0x10_64;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             sub_144d9c130(v5);
         }
         a1->f0x10_64 = (uint64_t)v3;
         a1->f0x8_32 = a3;
     } else {
         v6 = a1->f0xc_32;
-        if (v6 >= a3) {
+        if (__builtin_expect(!!(v6 >= a3), 0)) {
             v3 = (void *)a1->f0x10_64;
         } else {
-            if (v6 != 0) {
+            if (__builtin_expect(!!(v6 != 0), 0)) {
                 memcpy(a1->f0x10_64, a2, (uint64_t)v6 << 1);
                 v7 = a1->f0xc_32;
             } else {

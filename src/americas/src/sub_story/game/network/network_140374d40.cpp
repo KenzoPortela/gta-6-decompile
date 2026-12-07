@@ -24,7 +24,7 @@ uint64_t class_146644900::vf4()
             v6 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
             v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
             v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
-            if (v5 * v5 >= as_f32((uint32_t)v8)) {
+            if (__builtin_expect(!!(v5 * v5 >= as_f32((uint32_t)v8)), 0)) {
                 v9 = (v3 & 0xffffffffffffff00) | 1;
                 return (v9 & 0xffffffffffffff00) | ((uint8_t)v9 & 1);
             }

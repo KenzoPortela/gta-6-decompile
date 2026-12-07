@@ -9,7 +9,7 @@
 int32_t sub_1417065e0(void *a1)
 {
     struct s_1417065e0_32 *v1;
-    uint16_t v2;
+    int16_t v2;
     uint8_t v3;
     uint32_t v4;
     void *v5, *v6;

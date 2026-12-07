@@ -12,7 +12,7 @@ int8_t sub_1419101a0(struct s_1419101a0_0 *a1)
     uint32_t v2;
     uint64_t v3;
 
-    if ((a1->f0x123_8 & 1) == 0) {
+    if (__builtin_expect(!!((a1->f0x123_8 & 1) == 0), 1)) {
         return (rax & 0xffffffffffffff00) | 1;
     }
     v1 = (struct s_141745bf0_0 *)VCALL(a1, 71)(a1);

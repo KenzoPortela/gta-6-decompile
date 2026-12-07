@@ -9,7 +9,7 @@ int8_t class_146187fe0__vf25(struct class_146187fe0 *self, void *a2)
     uint8_t v1;
     void *v2;
 
-    if ((uint8_t)class_146187fe0__vf24(self, a2) == 0 || (*(uint8_t *)(a2 - 1) & 4) == 0) {
+    if (__builtin_expect(!!((uint8_t)class_146187fe0__vf24(self, a2) == 0 || (*(uint8_t *)(a2 - 1) & 4) == 0), 0)) {
         v1 = 0;
     } else {
         v2 = a2 - 16;

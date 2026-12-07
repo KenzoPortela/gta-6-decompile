@@ -27,15 +27,15 @@ int32_t sub_141a28200(struct s_141a28200_0 *a1, float a2, void *a3)
     }
     v4 = (struct s_141a28200_34 *)v1->f0x13b0_64;
     v5 = v3->f0x28e0_64;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 1)) {
         v6 = v4->f0x2030_32;
-        if (((uint8_t)v6 & 8) != 0) {
+        if (__builtin_expect(!!(((uint8_t)v6 & 8) != 0), 1)) {
             if ((v5 & 1) == 0) {
                 return v2;
             }
             return 0;
         }
-        if ((v5 & 1) != 0 && (v6 & 2) != 0) {
+        if (__builtin_expect(!!((v5 & 1) != 0 && (v6 & 2) != 0), 0)) {
             return 0;
         }
     }
@@ -45,7 +45,7 @@ int32_t sub_141a28200(struct s_141a28200_0 *a1, float a2, void *a3)
         local_78 = v7;
         v9 = f32_max_x86(as_f32(as_u32(a2) ^ 0x80000000), a2);
         local_68 = v8;
-        if (!(f32_max_x86(0.2f, as_f32((uint32_t)sub_141a28360(&local_68, v3, &local_78)) * 0.5f) > v9)) {
+        if (__builtin_expect(!!(!(f32_max_x86(0.2f, as_f32((uint32_t)sub_141a28360(&local_68, v3, &local_78)) * 0.5f) > v9)), 0)) {
             local_88 = v8;
             sub_144dc3790(&local_88, &local_58);
             v10 = v_fsub32x4(v7, local_58);
@@ -71,8 +71,8 @@ float sub_141a28360(void *a1, struct s_141a28360_1 *a2, void *a3)
     uint128_t local_b8;
     uint128_t local_a8;
 
-    v1 = *(uint128_t *)a3;
     local_b8 = *(uint128_t *)a1;
+    v1 = *(uint128_t *)a3;
     sub_144dc3790(&local_b8, &local_a8);
     v2 = local_a8;
     if (a2 == NULL) {

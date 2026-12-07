@@ -12,10 +12,10 @@ void sub_142018100(struct s_140cf9e00_0 *a1)
     uint64_t v2, v5;
     bool v4;
 
-    if ((uint8_t)sub_144eec1e0(*(uint32_u *)*(uint64_u *)&g_14a02d000) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144eec1e0(*(uint32_u *)*(uint64_u *)&g_14a02d000) != 0), 0)) {
         return;
     }
-    if ((*(uint8_t *)&g_14a9cc018 & 1) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)&g_14a9cc018 & 1) == 0), 0)) {
         sub_140cf9e00(a1); return;
     }
     v1 = *(uint32_u *)&g_14a9cc020;

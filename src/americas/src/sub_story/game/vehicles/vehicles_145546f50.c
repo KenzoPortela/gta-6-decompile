@@ -20,7 +20,7 @@ int32_t sub_145546f50(struct s_145546f50_0 *a1, uint32_t a2)
     v3 = 0;
     for (;;) {
         v4 = (uint32_t)(v2 + v3) >> 1;
-        if (v1 <= v4) {
+        if (__builtin_expect(!!(v1 <= v4), 0)) {
             if (a2 == 0) break;
         } else {
             v5 = *(uint32_u *)((void *)a1 + ((uint64_t)v4 << 3) + 12);

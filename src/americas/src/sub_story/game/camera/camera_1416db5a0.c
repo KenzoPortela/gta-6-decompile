@@ -156,7 +156,7 @@ int8_t sub_1416dbad0(uint32_t a1)
     uint8_t v2;
 
     v1 = (struct s_1416dbad0_32 *)sub_144e23bb0(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (v1->f0x10_8 & 1) == 0;
     } else {
         v2 = 1;

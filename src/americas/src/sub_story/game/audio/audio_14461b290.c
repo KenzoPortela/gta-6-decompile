@@ -22,8 +22,8 @@ void sub_14461b290(void)
         if (*(uint16_u *)(g_149e3853c + v4) == 0xffff) {
             sub_1407a8be0(g_149e38528 + v4);
             v5 = (int64_t)*(int32_u *)&g_149e38b28 - 1;
-            *(uint32_u *)&g_149e38b28 = v5;
             v6 = v5 * 24;
+            *(uint32_u *)&g_149e38b28 = v5;
             v7 = (int64_t)(int32_t)v2 * 24;
             *(uint64_u *)(g_149e38538 + v7) = *(uint64_u *)(g_149e38538 + v6);
             *(uint128_u *)(g_149e38528 + v7) = *(uint128_u *)(g_149e38528 + v6);

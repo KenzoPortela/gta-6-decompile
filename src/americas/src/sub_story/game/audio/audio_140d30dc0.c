@@ -20,7 +20,7 @@ void sub_140d30dd0(void *a1, uint8_t a2)
 {
     struct s_140d30dd0_32 *v1;
     void *v2;
-    uint64_t v3, v7, v8, v9, v10, v11, v13;
+    int64_t v3, v7, v8, v9, v10, v11, v13;
     float v4, v6;
     uint32_t v5;
     int32_t v12;
@@ -63,7 +63,7 @@ void sub_140d30dd0(void *a1, uint8_t a2)
         v11 = (*(uint32_u *)&g_1476b44fc + 7) >> 3;
         VCALL(a1, 44)(a1, v11, v11, 1);
         v12 = (uint32_t)sub_14062b420(&g_14a4dc080);
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 0)) {
             VCALL(a1, 62)(a1, v7, 5);
             VCALL(a1, 18)(a1, *(uint16_u *)&g_147bb48cc, v7);
             VCALL(a1, 18)(a1, *(uint16_u *)&g_147bb48ce, v7);

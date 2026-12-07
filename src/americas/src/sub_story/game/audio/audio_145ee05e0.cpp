@@ -17,7 +17,7 @@ uint64_t class_1465d8f10::vf4(struct s_14002dec0_36 *a2)
     uint32_t local_14;
 
     this->vt->vf14__purecall(this, &local_14, a2);
-    if (local_14 == 0) {
+    if (__builtin_expect(!!(local_14 == 0), 1)) {
         return 0;
     }
     v1 = (struct s_145ee05e0_32 *)sub_144f96a30(a2->f0x80_64);

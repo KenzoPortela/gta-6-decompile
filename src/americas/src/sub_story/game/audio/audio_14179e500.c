@@ -45,7 +45,7 @@ void sub_14179e500(struct class_1463c0050 *a1)
         v11 = v8->f0x30_32;
         if ((v10 & v11) != v11) goto continue_b9;
         v12 = (void *)v8->f0x0_64;
-        if (v12 != NULL) {
+        if (__builtin_expect(!!(v12 != NULL), 0)) {
             sub_14179e5c0(*(uint32_u *)(v12 + v9 * v8->f0x8_32 + 348), !((v3 >> 10) & 1));
         }
     continue_b9:

@@ -20,7 +20,7 @@ struct class_1463daca0 *class_1463daca0::deleting_dtor(uint32_t a2)
         }
     }
     ((struct class_1463da678 *)((struct class_1463da678 *)this))->dtor();
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 208);
     }
     return this;

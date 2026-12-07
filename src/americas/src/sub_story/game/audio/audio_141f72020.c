@@ -12,18 +12,18 @@ int8_t class_1461ddad0__vf10(uint64_t a1, struct s_141f72020_1 *a2)
 
     v1 = a2->f0x5c_f32;
     v2 = f32_unordered(v1, 0.0f);
-    if (f32_lessgreater(v1, 0.0f) || v2) {
+    if (__builtin_expect(!!(f32_lessgreater(v1, 0.0f) || v2), 0)) {
         rax = (rax & 0xffffffffffffff00) | 1;
-        if ((a2->f0x55_8 & 1) == 0) {
+        if (__builtin_expect(!!((a2->f0x55_8 & 1) == 0), 1)) {
             return (uint8_t)rax & 1;
         }
     }
-    if ((a2->f0x57_8 & 1) != 0) {
+    if (__builtin_expect(!!((a2->f0x57_8 & 1) != 0), 0)) {
         rax = (rax & 0xffffffffffffff00) | 1;
         return (uint8_t)rax & 1;
     }
     v3 = sub_144da31b0((void *)a2 + 140);
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         rax = 0;
         return (uint8_t)rax & 1;
     }

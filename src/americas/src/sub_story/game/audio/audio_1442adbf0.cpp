@@ -62,7 +62,7 @@ uint64_t class_1465d94d0__vf8(uint64_t a1, struct s_1442adc70_1 *a2, struct s_14
     void *v5, *v10;
     uint32_t v6, v11;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         return 0;
     }
     v1 = (struct s_1442adc70_32 *)sub_144f96a30(a3->f0x80_64);
@@ -86,7 +86,7 @@ uint64_t class_1465d94d0__vf8(uint64_t a1, struct s_1442adc70_1 *a2, struct s_14
         v7 = v11 >= v6 ? v9 : ~v9 + v7;
         v8 = v11 < v6 ? (uint64_t)v10 + 8 : v8;
     } while ((int64_t)v7 > 0);
-    if (v8 != (uint64_t)v5 + ((uint64_t)v4 << 3) && *(uint32_u *)v8 == v6) {
+    if (__builtin_expect(!!(v8 != (uint64_t)v5 + ((uint64_t)v4 << 3) && *(uint32_u *)v8 == v6), 0)) {
         return v8 + 4;
     }
     return 0;
@@ -106,8 +106,8 @@ uint64_t class_1465d1140::sub_1442add10(void *a2)
     uint8_t local_68[32];
     uint32_t local_44;
 
-    v1 = this->f0x10_8;
     *(ptr_u *)&local_68[24] = a2;
+    v1 = this->f0x10_8;
     if (v1 != 1) {
         return 0;
     }

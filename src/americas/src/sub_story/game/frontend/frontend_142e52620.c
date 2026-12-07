@@ -31,7 +31,7 @@ void sub_142e52620(struct s_142e52620_0 *a1, uint128_t a2)
         for (;;) {
             v10 = as_f32((uint32_t)v8) * 0.1f;
             v11 = as_f32((uint32_t)as_u128(powf(a2, powf(v_select32x4(insert128(v8, (uint32_t)-(int32_t)(v10 < 0.0f), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), ~insert128(0x3f800000, (uint32_t)-(int32_t)(1.0f < v10), 0, 32) & insert128(0x3f800000, as_u32(1.0f - v10), 0, 32)), v5))));
-            if (v7 > v9 - v11) {
+            if (__builtin_expect(!!(v7 > v9 - v11), 1)) {
                 v6 = as_f32((uint32_t)v8);
                 break;
             }

@@ -22,25 +22,25 @@ struct class_1463cdea8 *class_1463cdea8::ctor()
 {
     this->vt = ((struct class_1463cdea8_vtbl *)((void *)&g_1463cdea8));
     memset(((char *)((void *)this)) + 8, 0, 384);
-    this->f0x188_64 = 127;
     this->f0x190_32 = 0;
+    this->f0x188_64 = 127;
     this->f0x1b0_64 = 127;
-    this->f0x1a8_32 = 0;
     this->f0x1a4_32 = this->f0x1a8_32;
+    this->f0x1a8_32 = 0;
     this->f0x1a0_32 = this->f0x1a4_32;
     memset(((char *)((void *)this)) + 440, 0, 384);
     this->f0x338_64 = 127;
     this->f0x340_32 = 0;
     this->f0x360_64 = 127;
-    this->f0x358_32 = 0;
     this->f0x354_32 = this->f0x358_32;
+    this->f0x358_32 = 0;
     this->f0x350_32 = this->f0x354_32;
     memset(((char *)((void *)this)) + 872, 0, 384);
     this->f0x4e8_64 = 127;
     this->f0x4f0_32 = 0;
     this->f0x510_64 = 127;
-    this->f0x508_32 = 0;
     this->f0x504_32 = this->f0x508_32;
+    this->f0x508_32 = 0;
     this->f0x500_32 = this->f0x504_32;
     return this;
 }

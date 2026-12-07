@@ -39,9 +39,9 @@ void sub_14554fb40(struct s_14554fb40_0 *a1)
         }
     }
     a1->f0x10_8 = 6;
-    v5 = (void *)a1->f0x8_64;
     v6 = a1->f0x0_32 << 4;
-    if (v6 == 0) {
+    v5 = (void *)a1->f0x8_64;
+    if (__builtin_expect(!!(v6 == 0), 0)) {
         v7 = 0;
     } else {
         v7 = 0;
@@ -66,7 +66,7 @@ void sub_14554fb40(struct s_14554fb40_0 *a1)
     for (;;) {
         v14 = *(uint32_u *)(v5 + v13);
         v15 = v11->f0x28_64 + ((uint32_t)(uint16_t)v14 << 4);
-        if (*(uint16_u *)(v15 + 8) != (uint16_t)(v14 >> 16) || *(uint64_u *)v15 == 0) {
+        if (__builtin_expect(!!(*(uint16_u *)(v15 + 8) != (uint16_t)(v14 >> 16) || *(uint64_u *)v15 == 0), 0)) {
             v16 = sub_141d819e0(a1->f0x0_32, a1->f0x8_64, v14);
             if ((uint32_t)v16 != -1) {
                 sub_145b657f0(a1, (uint32_t)v16);
@@ -78,7 +78,7 @@ void sub_14554fb40(struct s_14554fb40_0 *a1)
             v17 = v7 + 1;
             for (;;) {
                 if (v17 >= v6) {
-                    if (v17 == v6) {
+                    if (__builtin_expect(!!(v17 == v6), 1)) {
                         v17 = v6;
                         break;
                     }

@@ -11,20 +11,20 @@ void sub_1420b5db0(struct s_1420b5db0_0 *a1, void *a2, struct s_1420b5db0_2 *a3,
     uint64_t v2, v4, v9, v10, v15, v17, v20, v22, v24, v26, v28, v32, v33, v34, v37, v39;
     void *v3, *v6, *v7, *v8, *v11, *v12, *v16, *v18, *v21, *v23, *v25, *v27, *v31, *v35, *v36, *v38, *v40,
         *v41;
-    uint32_t v5, v13, v14, v19;
+    int32_t v5, v13, v14, v19;
     struct s_1420b5db0_2 *v29;
     bool v30;
 
     v1 = (uint64_t)a4 - (uint64_t)a3;
     v2 = v1 >> 3;
-    if ((uint32_t)((uint64_t)v1 >> 3) == 0) {
+    if (__builtin_expect(!!((uint32_t)((uint64_t)v1 >> 3) == 0), 1)) {
         return;
     }
     v3 = (void *)a1->f0x8_64;
     v4 = a1->f0x4_32;
     v5 = v4 + v2;
     v6 = v3 + (v4 << 3);
-    if (v5 > a1->f0x0_32) {
+    if (__builtin_expect(!!(v5 > a1->f0x0_32), 0)) {
         if (v5 < 2) {
             v7 = (void *)a1 + 16;
             v8 = v3;
@@ -47,7 +47,7 @@ void sub_1420b5db0(struct s_1420b5db0_0 *a1, void *a2, struct s_1420b5db0_2 *a3,
             } while (v9 != v10);
             v8 = (void *)a1->f0x8_64;
         }
-        if (((v8 == NULL) | ((uint64_t)a1 + 16 == (uint64_t)v8)) == 0) {
+        if (__builtin_expect(!!(((v8 == NULL) | ((uint64_t)a1 + 16 == (uint64_t)v8)) == 0), 1)) {
             sub_144d9c130(v8);
         }
         a1->f0x8_64 = (uint64_t)v7;
@@ -55,15 +55,15 @@ void sub_1420b5db0(struct s_1420b5db0_0 *a1, void *a2, struct s_1420b5db0_2 *a3,
     } else {
         v7 = v3;
     }
-    if (v6 != a2) {
+    if (__builtin_expect(!!(v6 != a2), 0)) {
         v13 = a1->f0x4_32;
         v14 = (uint32_t)(((uint64_t)a2 - (uint64_t)v3) >> 3);
         v15 = (uint64_t)v13 << 3;
         v16 = v7 + v15;
         v17 = (uint64_t)v14 << 3;
-        v18 = v7 + v17;
         v19 = v13 - v14;
-        if (v19 >= (uint32_t)((uint64_t)v1 >> 3)) {
+        v18 = v7 + v17;
+        if (__builtin_expect(!!(v19 >= (uint32_t)((uint64_t)v1 >> 3)), 0)) {
             v20 = (uint64_t)(uint32_t)((uint64_t)v1 >> 3) << 3;
             v21 = v16 - v20;
             if ((uint32_t)((uint64_t)v1 >> 3) != 0) {
@@ -132,8 +132,8 @@ void sub_1420b5db0(struct s_1420b5db0_0 *a1, void *a2, struct s_1420b5db0_2 *a3,
                     *(uint32_u *)v40 = *(uint32_u *)v38;
                     *(uint32_u *)(v40 + 4) = *(uint32_u *)(v38 + 4);
                 }
-                v38 = v38 + 8;
                 v40 = v40 + 8;
+                v38 = v38 + 8;
             } while (v38 != a4);
         }
     } else {

@@ -10,7 +10,7 @@ uint64_t sub_142419bb0(struct s_14241ca50_0 *a1, int32_t a2, void *a3)
     uint64_t local_30;
 
     if (a2 > 303578429) {
-        if (a2 == 303578430) {
+        if (__builtin_expect(!!(a2 == 303578430), 0)) {
             *(uint32_u *)a3 = 9;
             return (uint64_t)a1 + 24;
         }

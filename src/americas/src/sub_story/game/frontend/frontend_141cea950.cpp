@@ -18,7 +18,7 @@ void class_1463dc0e0::sub_141cea950(uint32_t a2, uint32_t a3, void *a4)
         return;
     }
     v2 = (struct s_14324b430_1 *)sub_14324b3e0(a2);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146adade0)), 1, 1150, 0x23f8920f); return;
     }
     this->sub_14324b3f0(v2, a3, (uint32_t)v1); return;

@@ -9,7 +9,7 @@ struct s_1455532c0_0 *sub_1455532c0(struct s_1455532c0_0 *a1)
     uint64_t v1, v2;
 
     a1->f0x0_8 = 255;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
@@ -17,7 +17,7 @@ struct s_1455532c0_0 *sub_1455532c0(struct s_1455532c0_0 *a1)
     if (v2 == 0) {
         a1->f0x1_16 = 0;
     }
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         v2 = *(uint64_u *)v1;
     }
@@ -57,8 +57,8 @@ struct s_1455532c0_0 *sub_1455532c0(struct s_1455532c0_0 *a1)
     *(v256_u *)((void *)a1 + 155) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 123) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 91) = v256(0, 0, 0, 0);
-    a1->f0xd3_64 = 0x64006400640064;
     a1->f0xdb_8 = 0;
+    a1->f0xd3_64 = 0x64006400640064;
     a1->f0xdc_16 = 71;
     a1->f0xde_8 = 0;
     *(uint64_u *)((void *)a1 + 223) = 0x4700015dc00047;

@@ -13,7 +13,7 @@ void sub_145ad7630(void)
     struct class_146186910 *v1;
 
     v1 = (struct class_146186910 *)sub_144f97130(8);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         sub_145f3c7d0();
     } else {
         v1->vt = ((struct class_146186910_vtbl *)((void *)&g_146186910));

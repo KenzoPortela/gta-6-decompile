@@ -10,7 +10,7 @@ uint64_t sub_14582a6e0(void *a1, uint64_t a2, uint32_t a3, struct class_1465435d
 {
     struct s_14582a6e0_32 *v1;
 
-    if ((a3 & 0x3e0000) == 0x40000) {
+    if (__builtin_expect(!!((a3 & 0x3e0000) == 0x40000), 0)) {
         if (*(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 5) << 1)) != 0xffff) {
             if (*(uint64_u *)(*(uint64_u *)&g_14abbe000 + 80) != 0) {
                 a4 = NULL;

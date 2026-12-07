@@ -49,7 +49,7 @@ void sub_141fcac10(struct s_141fcac10_0 *a1, float a2, uint8_t a3, void *a4)
     v7 = *(uint32_u *)&g_14abbef44;
     a1->f0x408_32 = v7;
     a1->f0x414_32 = v7;
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         QueryPerformanceCounter(local_88);
         v8 = *(uint64_u *)local_88 - v6;
         v9 = atomic_add64(v4, v8);

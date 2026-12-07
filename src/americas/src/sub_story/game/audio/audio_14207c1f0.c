@@ -15,8 +15,8 @@ void sub_14207c1f0(struct s_14207c1f0_0 *a1)
 
     v1 = a1->f0x0_32;
     v2 = v1 << 16;
-    v3 = v1 == 0x7fffffff ? v1 : a1->f0x4_16 | v2;
     v4 = (*(uint32_u *)&g_14ab5cdc4 << 16) | ((*(uint32_u *)&g_14ab5cdd0 >> 2) & 0xffff);
+    v3 = v1 == 0x7fffffff ? v1 : a1->f0x4_16 | v2;
     *(uint32_u *)local_10 = v3;
     *(uint32_u *)&local_10[4] = v4;
     v5 = ((int32_t (*)(FD_ANYARGS))sub_1401df760)(local_10, 2, (uint8_t)v2, (uint8_t)v3);

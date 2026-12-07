@@ -20,7 +20,7 @@ void sub_145ec4d50(uint32_t a1)
         v7 = 0;
         do {
             v8 = (void *)(v2 + v7);
-            if (v8 != NULL) {
+            if (__builtin_expect(!!(v8 != NULL), 0)) {
                 v9 = v5 + v7;
                 *(uint128_u *)v8 = *(uint128_u *)(v9 - 24);
                 *(uint32_u *)(v8 + 16) = *(uint32_u *)(v9 - 8);

@@ -15,12 +15,12 @@
 void class_1461a2c90::sub_1457ba5b0(struct s_14052fd40_0 *a2)
 {
     struct s_1457ba5b0_32 *v1;
-    int8_t v2;
+    uint8_t v2;
     uint32_t v3, v4;
     uint32_t local_1c;
 
     sub_140591a10(((struct s_14050c330_0 *)(this)), a2);
-    if ((uint8_t)sub_14530d6f0(a2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14530d6f0(a2) == 0), 1)) {
         return;
     }
     v1 = (struct s_1457ba5b0_32 *)this->f0x1b8_64;
@@ -47,7 +47,7 @@ void *sub_1457ba680(struct s_14066b190_0 *a1)
     void *v1;
     uint8_t local_14[4];
 
-    if ((uint8_t)sub_140299090(a1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140299090(a1) == 0), 0)) {
         v1 = NULL;
     } else {
         sub_1416d60e0(local_14);

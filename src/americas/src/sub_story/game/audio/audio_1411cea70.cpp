@@ -20,7 +20,7 @@ struct class_1465005f0 *class_1465005f0::deleting_dtor(uint32_t a2)
 void sub_1411ceaa0(struct class_1465005f0 *a1)
 {
     uint64_t v1, v5, v6, v9, v17, v25;
-    int32_t v2;
+    uint32_t v2;
     void *v3, *v7, *v8, *v16, *v24;
     uint32_t v4, v11, v12, v14, v15, v19, v20, v22, v23, v27, v28, v30, v31;
     struct s_1411ceaa0_32 *v10;
@@ -54,7 +54,7 @@ void sub_1411ceaa0(struct class_1465005f0 *a1)
             *(uint32_u *)(((char *)(v7)) + 456) = 0;
             *(uint64_u *)v8 = 0;
             v10 = ((struct s_140003fc0_36 *)(*(ptr_u *)(((char *)(v7)) + 448)));
-            if (v10 != NULL) {
+            if (__builtin_expect(!!(v10 != NULL), 0)) {
                 v11 = atomic_add32((uint64_t)&v10->f0x8_32, 0xffffffff);
                 if (v11 == 1) {
                     VCALL(v10, 1)(v10);
@@ -65,7 +65,7 @@ void sub_1411ceaa0(struct class_1465005f0 *a1)
                 }
             }
             v13 = ((struct s_140003fc0_36 *)(*(ptr_u *)(((char *)(v7)) + 432)));
-            if (v13 != NULL) {
+            if (__builtin_expect(!!(v13 != NULL), 0)) {
                 v14 = atomic_add32((uint64_t)&v13->f0x8_32, 0xffffffff);
                 if (v14 == 1) {
                     VCALL(v13, 1)(v13);
@@ -84,7 +84,7 @@ void sub_1411ceaa0(struct class_1465005f0 *a1)
             *(uint32_u *)(((char *)(v7)) + 296) = 0;
             *(uint64_u *)v16 = 0;
             v18 = ((struct s_140003fc0_36 *)(*(ptr_u *)(((char *)(v7)) + 288)));
-            if (v18 != NULL) {
+            if (__builtin_expect(!!(v18 != NULL), 0)) {
                 v19 = atomic_add32((uint64_t)&v18->f0x8_32, 0xffffffff);
                 if (v19 == 1) {
                     VCALL(v18, 1)(v18);
@@ -95,7 +95,7 @@ void sub_1411ceaa0(struct class_1465005f0 *a1)
                 }
             }
             v21 = ((struct s_140003fc0_36 *)(*(ptr_u *)(((char *)(v7)) + 272)));
-            if (v21 != NULL) {
+            if (__builtin_expect(!!(v21 != NULL), 0)) {
                 v22 = atomic_add32((uint64_t)&v21->f0x8_32, 0xffffffff);
                 if (v22 == 1) {
                     VCALL(v21, 1)(v21);
@@ -114,7 +114,7 @@ void sub_1411ceaa0(struct class_1465005f0 *a1)
             *(uint32_u *)(((char *)(v7)) + 136) = 0;
             *(uint64_u *)v24 = 0;
             v26 = ((struct s_140003fc0_36 *)(*(ptr_u *)(((char *)(v7)) + 128)));
-            if (v26 != NULL) {
+            if (__builtin_expect(!!(v26 != NULL), 0)) {
                 v27 = atomic_add32((uint64_t)&v26->f0x8_32, 0xffffffff);
                 if (v27 == 1) {
                     VCALL(v26, 1)(v26);

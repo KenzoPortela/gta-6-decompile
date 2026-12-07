@@ -12,7 +12,7 @@ void sub_144d968d0(struct s_144d968d0_0 *a1, void *a2)
     uint32_t v1, v3, v5, v6, v8, v10, v11, v12, v15, v17, v18;
     void *v2, *v4, *v7, *v9;
     struct s_144d968d0_33 *v13;
-    int32_t v14;
+    uint32_t v14;
     uint64_t v16;
     uint32_t local_40;
     uint32_t local_3c;

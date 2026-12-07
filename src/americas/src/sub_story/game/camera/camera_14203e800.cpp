@@ -9,18 +9,18 @@
 uint64_t class_14647b910::vf4(struct s_14002dec0_36 *a2)
 {
     uint64_t v1, v2, v5;
-    uint32_t v3, v7;
+    int32_t v3, v7;
     uint128_t v4;
     struct s_14203e800_32 *v6;
     bool v8;
 
     v1 = ((uint64_t)(sub_144f96a30(a2->f0x80_64)));
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
     v3 = this->f0x1c_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 1)) {
         if (v3 != 1) {
             v4 = 0;
             goto L_b5;
@@ -37,7 +37,7 @@ uint64_t class_14647b910::vf4(struct s_14002dec0_36 *a2)
     }
 L_b5:
     v7 = this->f0x10_32;
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         if (v7 != 1) {
             if (v7 != 2) {
                 v2 = 0;

@@ -9,7 +9,7 @@ void sub_140a8ba70(uint32_t a1)
     struct s_14098c330_0 *v1;
 
     v1 = (struct s_14098c330_0 *)sub_144f3aef0(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_140a8ba90(v1); return;
     }
     return;

@@ -33,8 +33,8 @@ void sub_14030a740(struct s_14030a740_0 *a1, struct s_14030a740_1 *a2, uint64_t 
     if ((uint8_t)sub_14030a800(v2, a2->f0x0_32) == 0) {
         return;
     }
-    v4 = *(uint64_u *)a1->f0x0_64;
     v5 = *(uint64_u *)a1->f0x10_64;
+    v4 = *(uint64_u *)a1->f0x0_64;
     if ((((uint64_t)v2 ^ v4) | v5) == 0) {
         v6 = ((uint64_t)(sub_14030aa40(v3, v2)));
         *(uint64_u *)a1->f0x10_64 = v6;
@@ -58,7 +58,7 @@ uint64_t sub_14030a800(void *a1, uint32_t a2)
         v1 = 0;
     } else {
         v2 = a2 - 75;
-        if (v2 > 13) {
+        if (__builtin_expect(!!(v2 > 13), 0)) {
             v1 = (rax & 0xffffffffffffff00) | 1;
         } else {
             v1 = (uint32_t)3999 >> ((uint8_t)v2 & 0x1f);

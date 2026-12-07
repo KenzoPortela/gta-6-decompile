@@ -23,7 +23,7 @@ uint128_t sub_1420f6da0(uint32_t a1)
 
     v1 = (struct s_1420f6da0_32 *)sub_1450572a0(a1);
     v2 = (struct s_1420f6da0_33 *)sub_144db7b80(a1);
-    if (((v1 == NULL) | (v2 == NULL)) != 0) {
+    if (__builtin_expect(!!(((v1 == NULL) | (v2 == NULL)) != 0), 1)) {
         return 0;
     }
     v3 = v1->f0xec_32;

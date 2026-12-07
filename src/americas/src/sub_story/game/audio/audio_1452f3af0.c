@@ -14,7 +14,7 @@ void sub_1452f3af0(struct s_1452f3af0_0 *a1, struct s_1452f3af0_1 *a2)
     uint32_t v5, v11, v12;
 
     v1 = a1->f0x8_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         a1->f0x8_16 = 0;
         return;
     }
@@ -26,7 +26,7 @@ void sub_1452f3af0(struct s_1452f3af0_0 *a1, struct s_1452f3af0_1 *a2)
     for (;;) {
         v7 = *(uint64_u *)(v2 + v4);
         v8 = (void *)a2->f0x0_64;
-        if ((uint16_t)v5 == v6) {
+        if (__builtin_expect(!!((uint16_t)v5 == v6), 0)) {
             v9 = (uint64_t)v6 << 3;
             v10 = (void *)sub_144d9c140(8, v9 + 128);
             memcpy(v10, v8, v9);

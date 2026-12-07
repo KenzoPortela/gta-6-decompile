@@ -144,7 +144,7 @@ int8_t class_1461a60b0::vf7()
     uint8_t v2;
 
     v1 = this->f0x8_32;
-    if (v1 == 3) {
+    if (__builtin_expect(!!(v1 == 3), 1)) {
         v2 = *(uint8_t *)&g_149e24bc6;
     } else if (v1 != 0) {
         if (v1 != 1) {

@@ -19,7 +19,7 @@ struct s_1418da210_0 *sub_1418da210(struct s_1418da210_0 *a1, uint64_t a2, uint3
         v2 = v1 << 2;
         v3 = (void *)sub_144f97130(v2);
         a1->f0x8_64 = (uint64_t)v3;
-        if (v1 != 1) {
+        if (__builtin_expect(!!(v1 != 1), 0)) {
             memset(v3, 0, v2);
         } else {
             *(uint32_u *)v3 = 0;

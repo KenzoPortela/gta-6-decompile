@@ -15,7 +15,7 @@ int32_t sub_14067ad40(struct s_14067ad40_0 *a1)
 
     v1 = (struct s_14067ad40_32 *)a1->f0x8_64;
     v2 = v1->f0x1d_8;
-    if (v2 == 3) {
+    if (__builtin_expect(!!(v2 == 3), 0)) {
         v3 = 16;
     } else {
         v4 = sub_144f83350(v1, 0);

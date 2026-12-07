@@ -56,7 +56,7 @@ void class_1466a57b0::vf6()
     v1 = (struct s_1417e9fe0_32 *)this->f0x10_64;
     v2 = (struct s_1417e9fe0_33 *)sub_144db7a60(v1);
     v3 = (struct s_1417e9fe0_34 *)sub_144d9f7c0(v2->f0x9c_32);
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = (struct s_1417e9fe0_35 *)v3->f0x6e68_64;
         if (v4 == NULL) {
             if (v1 == NULL) goto L_b4;
@@ -87,7 +87,7 @@ L_b4:
     this->vt->vf14__purecall(this);
     v12 = v2->f0x9c_32;
     v13 = (struct s_1417e9fe0_36 *)sub_14531ddb0(v12);
-    if (v13 != NULL) {
+    if (__builtin_expect(!!(v13 != NULL), 0)) {
         if ((uint8_t)sub_144da28f0(v12) != 0) {
             v14 = *(uint32_u *)(*(uint64_u *)(((char *)(sub_144da6540(v12))) + 4264) + 3220);
             if ((uint8_t)sub_140d522c0(v14) == 0) {
@@ -127,7 +127,7 @@ void sub_1417ea270(struct s_1417ea270_0 *a1, struct s_1417ea270_1 *a2, uint64_t 
     uint32_t v2;
 
     v1 = (struct s_1417ea270_32 *)a1->f0xc8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
         if (v2 == 1) {
             sub_144e3f350(v1);

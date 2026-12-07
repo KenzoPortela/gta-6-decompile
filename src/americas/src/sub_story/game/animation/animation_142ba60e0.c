@@ -58,7 +58,7 @@ uint64_t sub_142ba60e0(struct s_142ba60e0_0 *a1, struct s_142ba60e0_1 *a2, void 
                 }
                 v14 = v2 << 1;
                 v15 = v14 > 32 ? v14 : 32;
-                if (v14 < 257) {
+                if (__builtin_expect(!!(v14 < 257), 0)) {
                     v16 = v15 << 3;
                     v17 = v1;
                 } else {

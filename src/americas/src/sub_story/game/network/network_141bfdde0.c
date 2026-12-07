@@ -12,7 +12,7 @@ struct s_141bfdde0_0 *sub_141bfdde0(struct s_141bfdde0_0 *a1, struct s_141bfdde0
     uint32_t v2;
     void *v4;
 
-    if ((void *)a1 == a2) {
+    if (__builtin_expect(!!((void *)a1 == a2), 1)) {
         return a1;
     }
     v1 = a1->f0x0_64;

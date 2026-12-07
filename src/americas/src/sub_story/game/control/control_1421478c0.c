@@ -9,7 +9,7 @@ void sub_1421478c0(struct s_1421478c0_0 *a1)
     struct s_1421478c0_32 *v1;
     uint64_t local_10;
 
-    if ((a1->f0x88_8 & 8) != 0) {
+    if (__builtin_expect(!!((a1->f0x88_8 & 8) != 0), 0)) {
         sub_145227d00((void *)a1 + 80, &local_10);
         v1 = (struct s_1421478c0_32 *)local_10;
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 17))(v1)   != 0) {

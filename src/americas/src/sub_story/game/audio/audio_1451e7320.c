@@ -58,7 +58,7 @@ int32_t sub_1451e73c0(struct s_1451e7460_0 *a1, void *a2, uint32_t a3, uint64_t 
         return 0;
     }
     v3 = v2->f0x14_16;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         if ((v2->f0x35_8 & 1) != 0) {
             v4 = v2->f0x30_8;
         } else {

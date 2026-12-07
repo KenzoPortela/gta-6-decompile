@@ -23,7 +23,7 @@ int32_t class_1465d5db0__vf4(uint64_t a1, struct s_1442ea270_1 *a2)
         return 0;
     }
     v2 = (struct s_1442ea270_33 *)v1->f0x18_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = (struct s_1442ea270_34 *)v2->f0x20_64;
         for (;;) {
             v4 = v3->f0xc_32;

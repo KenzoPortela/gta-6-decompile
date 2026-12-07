@@ -69,7 +69,7 @@ void sub_145570c90(struct s_145570c90_0 *a1, uint32_t a2)
                 a1->f0x84_32 = a1->f0x84_32 + 1;
                 v24 = (void *)a1->f0x88_64;
                 v25 = a1->f0x80_32 << 4;
-                if (v23 == v25) {
+                if (__builtin_expect(!!(v23 == v25), 0)) {
                     v26 = v23;
                     *(uint32_u *)(v24 + (uint64_t)(v26 >> 4) * 80 + ((uint64_t)(v26 & 0xf) << 2) + 16) = a2;
                     return;
@@ -117,8 +117,8 @@ void sub_145570c90(struct s_145570c90_0 *a1, uint32_t a2)
                     if (sub_overflow_s8(0, *(uint8_t *)v41)) goto continue_b19;
                     v42 = (uint64_t)v39 + (v40 << 2) + 16;
                     v43 = *(uint32_u *)v42;
-                    v44 = (void *)a1->f0x88_64;
                     v45 = a1->f0x80_32 - 1;
+                    v44 = (void *)a1->f0x88_64;
                     v46 = (v43 >> 7) & v45;
                     v47 = v46 * 80;
                     v48 = v46;

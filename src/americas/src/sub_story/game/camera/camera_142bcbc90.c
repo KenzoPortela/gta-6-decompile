@@ -7,7 +7,7 @@
 
 void *sub_142bcbc90(void *a1, uint32_t a2)
 {
-    uint32_t v1, v4, v5, v7, v9, v10, v13, v15, v16, v18;
+    int32_t v1, v4, v5, v7, v9, v10, v13, v15, v16, v18;
     uint64_t v2;
     struct s_142bcbc90_32 *v3;
     void *v6, *v11, *v14;

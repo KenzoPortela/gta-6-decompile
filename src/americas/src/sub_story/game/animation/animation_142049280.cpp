@@ -13,7 +13,7 @@ int8_t class_1464f2cf0::vf11(uint64_t a2, void *a3)
     v1 = *(uint32_u *)(((char *)(a3)) + ((uint64_t)((uint32_t)this->f0x28_8 ^ 1) << 2) + 0x2c48);
     v2 = sub_144fd53c0();
     v3 = sub_144dc06d0(v1, (uint32_t)v2);
-    if ((uint32_t)v3 < this->f0x20_32) {
+    if (__builtin_expect(!!((uint32_t)v3 < this->f0x20_32), 0)) {
         v4 = 0;
     } else {
         v5 = this->f0x24_32;

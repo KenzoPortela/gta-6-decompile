@@ -22,7 +22,7 @@ void *sub_145316d80(struct s_1405d0b60_1 *a1, struct s_145316d80_1 *a2, void *a3
     uint64_t rsi;
     uint64_t rdi;
     uint64_t rbx;
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2, v3, v4, v6, v9;
     void *v5, *v10;
     uint32_t v7;
@@ -64,7 +64,7 @@ void *sub_145316d80(struct s_1405d0b60_1 *a1, struct s_145316d80_1 *a2, void *a3
         v8 = *(ptr_u *)(v5 + v6);
         if (v8 == NULL) goto continue_b4;
         v9 = sub_1405d0b60(v8, a1);
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             *(uint64_u *)(v4 + ((uint64_t)v7 << 3)) = v9;
             a4 = __clobbered_xmm3;
             v7 = v7 + 1;
@@ -133,7 +133,7 @@ int8_t sub_145316e70(uint64_t a1, uint32_t a2, int64_t a3, uint128_t a4)
                 for (;;) {
                     v18 = *(ptr_u *)(v15 + v17);
                     v19 = *(uint64_u *)(v18->f0x0_64 + 80);
-                    if (v19 == (uint64_t)sub_1403db4a0) {
+                    if (__builtin_expect(!!(v19 == (uint64_t)sub_1403db4a0), 1)) {
                         v20 = (struct s_145316e70_35 *)v18->f0x60_64;
                     } else if (v19 != (uint64_t)sub_1403db4a0) {
                         v20 = (struct s_145316e70_35 *)((fn_t)v19)(v18, sub_1403db4a0);
@@ -144,7 +144,7 @@ int8_t sub_145316e70(uint64_t a1, uint32_t a2, int64_t a3, uint128_t a4)
                         v2 = (uint64_t)sub_1403db4a0;
                         v20 = (struct s_145316e70_35 *)v18->f0x60_64;
                     }
-                    if (v20 == NULL) {
+                    if (__builtin_expect(!!(v20 == NULL), 0)) {
                         v1 = v_fmax_x86_32x4(v_fmax_x86_32x4(v1, v11), v12);
                     } else {
                         v21 = v20->f0x4_32;

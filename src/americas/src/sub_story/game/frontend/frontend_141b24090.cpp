@@ -15,7 +15,7 @@
 
 int8_t class_146217c00::vf40(struct s_140001440_32 *a2, struct s_1403e32e0_2 *a3)
 {
-    if ((uint8_t)sub_141b240d0(this->f0xa0_32) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141b240d0(this->f0xa0_32) != 0), 0)) {
         return 1;
     }
     return sub_1403e3370(((struct class_146209ce0 *)(this)), a2, a3);

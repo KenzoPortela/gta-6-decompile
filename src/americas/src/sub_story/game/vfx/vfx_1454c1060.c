@@ -14,7 +14,7 @@ void sub_1454c1060(uint32_t a1, void *a2)
     v2 = 0;
     do {
         v3 = a2 + v2;
-        if (*(uint8_t *)(v3 + 24) == 1) {
+        if (__builtin_expect(!!(*(uint8_t *)(v3 + 24) == 1), 0)) {
             v4 = *(ptr_u *)v3;
             VCALL(v4, 85)(v4);
         }

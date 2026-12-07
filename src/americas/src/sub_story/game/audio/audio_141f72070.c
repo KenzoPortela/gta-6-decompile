@@ -15,7 +15,7 @@ int32_t sub_141f72070(struct s_141f72070_0 *a1)
         return 0;
     }
     v2 = a1->f0x1d_8;
-    if (v2 != 1) {
+    if (__builtin_expect(!!(v2 != 1), 0)) {
         if (v2 != 0) {
             return 0;
         }

@@ -21,7 +21,7 @@ int8_t sub_141fefe70(struct s_141fefe70_0 *a1, struct s_141fefe70_1 *a2)
             return v1;
         }
     }
-    if (a1 == NULL || (int8_t)a1->f0xc9_8 >= 0) {
+    if (__builtin_expect(!!(a1 == NULL || (int8_t)a1->f0xc9_8 >= 0), 0)) {
         return 0;
     }
     return (v1 & 0xffffffffffffff00) | 1;

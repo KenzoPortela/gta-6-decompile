@@ -20,7 +20,7 @@ void sub_140bb7880(struct s_140bb7880_0 *a1, struct s_140bb7880_1 *a2, uint64_t 
     }
     v3 = (void *)a1->f0x8_64;
     v4 = a1->f0x4_32;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         v5 = (uint64_t)v4 << 5;
         v6 = 0;
         for (;;) {
@@ -39,11 +39,11 @@ void sub_140bb7880(struct s_140bb7880_0 *a1, struct s_140bb7880_1 *a2, uint64_t 
         v10 = (v4 > 1 ? v4 >> 1 : 1) + v4;
         v3 = (void *)sub_144d9c140(8, (uint64_t)v10 << 5);
         v11 = a1->f0x4_32;
-        if (v11 != 0) {
+        if (__builtin_expect(!!(v11 != 0), 0)) {
             memcpy(v3, a1->f0x8_64, (uint64_t)v11 << 5);
         }
         v12 = a1->f0x8_64;
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 0)) {
             sub_144d9c130(v12);
         }
         a1->f0x8_64 = (uint64_t)v3;

@@ -15,7 +15,7 @@ void sub_14080b630(struct s_14080b630_0 *a1, struct s_14080b630_1 *a2)
     struct s_14080b630_33 *v16;
 
     v1 = a1->f0x44_32;
-    if (v1 != a1->f0x40_32) {
+    if (__builtin_expect(!!(v1 != a1->f0x40_32), 0)) {
         v2 = v1;
         v3 = a1->f0x48_64;
     } else {
@@ -62,7 +62,7 @@ void sub_14080b630(struct s_14080b630_0 *a1, struct s_14080b630_1 *a2)
     if (v3 != 0) {
         v16 = (struct s_14080b630_33 *)a2->f0x8_64;
         *(uint128_u *)(v3 + ((uint64_t)(uint32_t)v2 << 4)) = *(uint128_u *)a2;
-        if (v16 != NULL) {
+        if (__builtin_expect(!!(v16 != NULL), 0)) {
             v17 = atomic_add32((uint64_t)&v16->f0x8_32, 1);
         }
     }

@@ -30,7 +30,7 @@ int8_t sub_141fc2710(struct s_141fc2710_0 *a1, void *a2, float a3)
         local_48 = v2;
         local_68 = v3;
         local_78 = v3;
-        if ((uint8_t)sub_144ea88c0(&local_48, &local_58, &local_68, &local_78) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144ea88c0(&local_48, &local_58, &local_68, &local_78) != 0), 0)) {
             v4 = VCALL(v1, 8)(v1, &local_98, &local_68, &local_78);
             if ((uint8_t)v4 != 0) {
                 return 1;
@@ -48,7 +48,7 @@ int8_t sub_141fc2710(struct s_141fc2710_0 *a1, void *a2, float a3)
             v7 = v_fsub32x4(local_a8, local_88);
             v8 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);
             v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));
-            if (a3 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7)))) {
+            if (__builtin_expect(!!(a3 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7)))), 0)) {
                 return 1;
             }
         }

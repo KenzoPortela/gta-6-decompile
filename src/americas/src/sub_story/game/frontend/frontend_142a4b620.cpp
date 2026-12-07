@@ -43,11 +43,11 @@ void class_146319530::vf6(uint64_t a2, void *a3)
 {
     struct class_14630eb10 *v1, *v2;
 
-    if (this->f0x8_16 == 0 && this->f0xe_8 != 1) {
+    if (__builtin_expect(!!(this->f0x8_16 == 0 && this->f0xe_8 != 1), 1)) {
         return;
     }
     v1 = (struct class_14630eb10 *)sub_144f97130(16);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14630eb10 *)(v1))->ctor();
     }
     v2 = ((struct class_14630eb10 *)(*(ptr_u *)a3));
@@ -70,7 +70,7 @@ void class_146319530::vf8(struct s_141831030_0 *a2, uint64_t a3, uint8_t a4)
         return;
     }
     v1 = this->f0xc_8;
-    if ((v1 & 1) != 0) {
+    if (__builtin_expect(!!((v1 & 1) != 0), 0)) {
         v2 = (struct s_142a4b6e0_35 *)a2->f0x58_64;
         v2->f0x18_32 = 0x3f800000;
         v2->f0x2c_32 = 0x3f800000;
@@ -133,17 +133,17 @@ int32_t class_146319530::vf12(void *a2, void *a3)
 
     v1 = this->f0x8_16;
     v2 = this->f0xe_8;
-    if (v1 == 0 && (v2 & 1) == 0) {
+    if (__builtin_expect(!!(v1 == 0 && (v2 & 1) == 0), 1)) {
         return 2;
     }
     v3 = sub_140dc15f0(*(uint32_u *)(*(uint64_u *)a3 + 8));
     v4 = (float)(int32_t)v3;
-    if (!(v4 >= (float)(int32_t)(uint32_t)v1)) {
+    if (__builtin_expect(!!(!(v4 >= (float)(int32_t)(uint32_t)v1)), 1)) {
         return 2;
     }
     v5 = ((struct s_142a4b7d0_33 *)(*(ptr_u *)a2));
     v6 = this->f0xc_8;
-    if ((v6 & 1) != 0) {
+    if (__builtin_expect(!!((v6 & 1) != 0), 1)) {
         v7 = (struct s_142a4b7d0_34 *)v5->f0x58_64;
         v8 = (v7->f0x65_8 & 2) == 0;
     } else {
@@ -174,13 +174,7 @@ int32_t class_146319530::vf12(void *a2, void *a3)
         v15 = 0;
         v14 = NULL;
     }
-    if (((v8 | v11 | (v13 | v15)) & 1) == 0) {
-        if ((v2 & 1) != 0 && this->f0xd_8 == 0) {
-            if (v4 > (float)(int32_t)(this->f0xa_16 + (uint32_t)v1)) {
-                sub_1418ff730(((struct s_1401f1400_1 *)(v5)));
-            }
-        }
-    } else {
+    if (!(((v8 | v11 | (v13 | v15)) & 1) == 0)) {
         if (v8 != 0) {
             sub_141aaf130(this->f0xa_16, this->f0xd_8, v7);
         }
@@ -192,6 +186,12 @@ int32_t class_146319530::vf12(void *a2, void *a3)
         }
         if (v15 != 0) {
             sub_141aaf130(this->f0xa_16, this->f0xd_8, v14);
+        }
+    } else {
+        if ((v2 & 1) != 0 && this->f0xd_8 == 0) {
+            if (v4 > (float)(int32_t)(this->f0xa_16 + (uint32_t)v1)) {
+                sub_1418ff730(((struct s_1401f1400_1 *)(v5)));
+            }
         }
     }
     return 2;

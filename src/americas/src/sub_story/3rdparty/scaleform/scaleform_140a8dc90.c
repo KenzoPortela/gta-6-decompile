@@ -9,11 +9,11 @@ void sub_140a8dc90(struct s_140a8dc90_0 *a1, uint64_t a2)
     void *v2, *v3, *v6;
     uint64_t v4, v5;
 
-    if (a1->f0x131_8 == (uint8_t)a2) {
+    if (__builtin_expect(!!(a1->f0x131_8 == (uint8_t)a2), 0)) {
         VCALL(a1, 4)(a1, a2); return;
     }
     v1 = a1->f0x5c_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)a1 + 96;

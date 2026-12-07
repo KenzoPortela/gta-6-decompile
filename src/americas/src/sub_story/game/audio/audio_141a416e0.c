@@ -11,7 +11,7 @@ void sub_141a416e0(struct s_141a416e0_0 *a1)
     void *v4;
 
     v1 = a1->f0x4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         v3 = v1;
         for (;;) {

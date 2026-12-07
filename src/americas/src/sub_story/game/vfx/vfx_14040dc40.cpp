@@ -58,8 +58,8 @@ uint64_t class_146385f90::vf1()
         v30 = 0;
     } else {
         v28 = (struct s_14040dc40_32 *)VCALL(v29, 4)(v29, &local_98, v27, v26);
-        v24 = local_a8;
         v30 = local_98;
+        v24 = local_a8;
         v25 = local_b8;
     }
     v31 = v_fmul32x4(v18, v24);

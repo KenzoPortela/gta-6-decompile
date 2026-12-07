@@ -13,7 +13,7 @@ void sub_145572f50(struct s_145572f50_0 *a1, struct s_145572f50_1 *a2)
     void *v9;
 
     v1 = a2->f0x78_32;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
@@ -36,7 +36,7 @@ void sub_145572f50(struct s_145572f50_0 *a1, struct s_145572f50_1 *a2)
     }
     a1->f0x38_32 = a1->f0x38_32 | v7;
     if (a2->f0x40_8 == 0) {
-        if (a1->f0x18_64 != 0) {
+        if (__builtin_expect(!!(a1->f0x18_64 != 0), 0)) {
             v8 = a1->f0x20_64 + 24;
             if (*(uint64_u *)v8 == 0) {
                 *(ptr_u *)v8 = a2;
@@ -55,7 +55,7 @@ void sub_145572f50(struct s_145572f50_0 *a1, struct s_145572f50_1 *a2)
     }
     if (((uint8_t)v6 & 1) != 0) {
         v11 = *(uint64_u *)(a2->f0x0_64 + 288);
-        if (v11 != (uint64_t)sub_1456b1080) {
+        if (__builtin_expect(!!(v11 != (uint64_t)sub_1456b1080), 0)) {
             v12 = ((fn_t)v11)(a2, 0, v11, sub_1456b1080);
         } else {
             v12 = 1;
@@ -72,7 +72,7 @@ void sub_145572f50(struct s_145572f50_0 *a1, struct s_145572f50_1 *a2)
     }
     if (((uint8_t)v6 & 2) != 0) {
         v15 = *(uint64_u *)(a2->f0x0_64 + 288);
-        if (v15 != (uint64_t)sub_1456b1080) {
+        if (__builtin_expect(!!(v15 != (uint64_t)sub_1456b1080), 0)) {
             v16 = ((fn_t)v15)(a2, 1, v15, sub_1456b1080);
         } else {
             v16 = 1;
@@ -89,7 +89,7 @@ void sub_145572f50(struct s_145572f50_0 *a1, struct s_145572f50_1 *a2)
     }
     if (v6 >= 256) {
         v19 = *(uint64_u *)(a2->f0x0_64 + 288);
-        if (v19 != (uint64_t)sub_1456b1080) {
+        if (__builtin_expect(!!(v19 != (uint64_t)sub_1456b1080), 0)) {
             v20 = ((fn_t)v19)(a2, 8, v19, sub_1456b1080);
         } else {
             v20 = 1;

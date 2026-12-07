@@ -45,7 +45,7 @@ void sub_140095400(struct s_140095400_0 *a1, void *a2, void *a3)
                 v10 = *(uint64_u *)v2;
                 v11 = v6 - 8;
                 v12 = *(uint64_u *)v11;
-                if (v12 >= v10) {
+                if (__builtin_expect(!!(v12 >= v10), 0)) {
                     if (v12 > v10) {
                         v11 = v6;
                         break;
@@ -54,8 +54,8 @@ void sub_140095400(struct s_140095400_0 *a1, void *a2, void *a3)
                     if (v6 == v2) {
                         v2 = v13;
                     } else {
-                        v14 = *(uint64_u *)v13;
                         *(uint64_u *)v13 = v12;
+                        v14 = *(uint64_u *)v13;
                         *(uint64_u *)v11 = v14;
                         v2 = v13;
                     }
@@ -100,8 +100,8 @@ void sub_140095400(struct s_140095400_0 *a1, void *a2, void *a3)
                 *(uint64_u *)v5 = v17;
                 v2 = v16;
             } else {
-                v19 = *(uint64_u *)v4;
                 *(uint64_u *)v4 = *(uint64_u *)v6;
+                v19 = *(uint64_u *)v4;
                 *(uint64_u *)v6 = v19;
                 v4 = v4 + 8;
             }

@@ -13,7 +13,7 @@ int8_t sub_141c02b30(uint32_t a1, uint8_t a2)
     if ((a2 & 4) != 0) {
         return v2;
     }
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else if ((*(uint8_t *)(v1 + 69) & 2) == 0) {
         v2 = (*(uint8_t *)(v1 + 209) & 2) >> 1;

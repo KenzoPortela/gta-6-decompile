@@ -9,7 +9,7 @@ struct s_141fd2c30_0 *sub_141fd2c30(struct s_141fd2c30_0 *a1, uint64_t a2, uint8
     uint8_t v1;
     uint64_t v2;
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = (uint32_t)sub_144fd53c0();

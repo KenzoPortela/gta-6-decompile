@@ -19,7 +19,7 @@ void sub_145a05310(struct s_141cc36e0_0 *a1)
         sub_145a05360(a1);
         v1 = *(ptr_u *)&g_147bdd7a8;
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_143ef80c0(v1);
     }
     *(ptr_u *)&g_147bdd7a8 = a1;

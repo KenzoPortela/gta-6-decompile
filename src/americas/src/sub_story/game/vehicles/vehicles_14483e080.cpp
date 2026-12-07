@@ -218,7 +218,7 @@ void sub_14483e340(void)
 
     *(ptr_u *)&g_149e520f0 = (void *)&g_146187b70;
     v1 = *(uint16_u *)&g_149e52102;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(ptr_u *)&g_149e520f8;
@@ -631,7 +631,7 @@ void sub_14483ea80(void)
     *(uint64_u *)&g_149e53e60 = 128;
     *(uint32_u *)&g_149e53e24 = 0;
     v1 = *(uint64_u *)&g_149e53e28;
-    if (v1 != (uint64_t)&g_149e53e30 && v1 != 0) {
+    if (__builtin_expect(!!(v1 != (uint64_t)&g_149e53e30 && v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     *(uint32_u *)&g_149e53e20 = 6;

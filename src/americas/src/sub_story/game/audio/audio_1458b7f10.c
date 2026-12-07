@@ -11,7 +11,7 @@ void sub_1458b7f10(struct s_1458b7f10_0 *a1)
 
     sub_1458b7f50(a1);
     v1 = (void *)a1->f0x8_64;
-    if ((uint64_t)a1 + 16 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)a1 + 16 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x0_32 = 4;
@@ -25,7 +25,7 @@ void sub_1458b7f50(struct s_1458b7f50_0 *a1)
     void *v2, *v4;
 
     v1 = a1->f0x4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)a1->f0x8_64;

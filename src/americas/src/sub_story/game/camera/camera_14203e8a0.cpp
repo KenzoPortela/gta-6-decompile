@@ -18,11 +18,11 @@ int8_t class_14647b8b0::vf4(struct s_1400704c0_1 *a2)
     struct class_146600350 *v19;
 
     v1 = this->f0x18_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     v2 = this->f0x20_32;
-    if (v2 == 1) {
+    if (__builtin_expect(!!(v2 == 1), 0)) {
         v3 = (void *)this->f0x10_64;
         v4 = (uint64_t)v1 << 3;
         v5 = 0;
@@ -30,7 +30,7 @@ int8_t class_14647b8b0::vf4(struct s_1400704c0_1 *a2)
             v6 = ((struct class_146600350 *)(*(ptr_u *)(((char *)(v3)) + v5)));
             if (v6 != NULL) {
                 v7 = sub_14519fae0(v6, a2);
-                if ((uint8_t)v7 != 0) {
+                if (__builtin_expect(!!((uint8_t)v7 != 0), 1)) {
                     return 1;
                 }
             }
@@ -71,13 +71,13 @@ int8_t class_14647b8b0::vf4(struct s_1400704c0_1 *a2)
         if ((uint8_t)v18 == 0) goto continue_b20;
         v20 = v17 & 1;
         v17 = v20 == 0 ? 1 : (uint32_t)v17;
-        if (v20 != 0) {
+        if (__builtin_expect(!!(v20 != 0), 0)) {
             v21 = 0;
             break;
         }
     continue_b20:
         v16 = v16 + 8;
-        if (v15 == v16) {
+        if (__builtin_expect(!!(v15 == v16), 1)) {
             v21 = 1;
             break;
         }

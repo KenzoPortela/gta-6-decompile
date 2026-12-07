@@ -15,7 +15,7 @@ uint128_t sub_14415c3a0(struct s_14415c3a0_0 *a1, void *a2, void *a3, uint32_t a
     uint64_t rdi;
     uint64_t rbx;
     uint128_t xmm6;
-    uint8_t v1, v10, v28, v39;
+    int8_t v1, v10, v28, v39;
     uint64_t v2, v3, v11, v12, v13, v16, v17, v22, v23, v24, v26, v29, v30, v35, v37, v40, v41, v44, v45,
         v46, v49, v50, v51, v53, v54, v62, v63;
     uint32_t v4, v5, v7, v9, v14, v15, v20, v21, v27, v38, v47;
@@ -195,7 +195,7 @@ L_14415c68d:
             v52 = v_fadd32x4(v_shuffle32x4(v48, v48, 0, 2, 4, 6), v_shuffle32x4(v48, v48, 1, 3, 5, 7));
             return v_fadd32x4(v_shuffle32x4(v52, v52, 0, 2, 4, 6), v_shuffle32x4(v52, v52, 1, 3, 5, 7));
         }
-        if (v6) {
+        if (__builtin_expect(!!(v6), 1)) {
             return 0;
         }
         v53 = v5 << 4;

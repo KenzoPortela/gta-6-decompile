@@ -8,7 +8,7 @@ int32_t sub_1454320b0(struct s_1454320b0_0 *a1)
 {
     float v1, v2, v4, v5, v6;
     uint32_t v3;
-    uint64_t v7;
+    int64_t v7;
     uint128_t v8;
 
     v1 = a1->f0x6d0_f32;

@@ -11,8 +11,8 @@ void sub_1440aa360(struct s_1440aa030_0 *a1, void *a2, uint32_t a3, uint32_t a4,
     uint8_t local_b8[96];
 
     v1 = *(uint128_t *)a6;
-    v2 = *(uint128_t *)a5;
     *(uint64_u *)local_b8 = 0;
+    v2 = *(uint128_t *)a5;
     *(uint64_u *)&local_b8[8] = 0x3f80000000000000;
     *(uint128_t *)&local_b8[16] = 0;
     *(uint64_u *)&local_b8[32] = 0x3f8000003f800000;

@@ -14,7 +14,7 @@ int32_t class_146706a60::vf44()
     v3 = sub_14544ed30((uint32_t)v2, 16);
     v4 = (uint32_t)v3 | this->f0x80_32;
     this->f0x80_32 = v4;
-    if (*(float_u *)(this->f0x8_64 + 64) > 0.0f) {
+    if (__builtin_expect(!!(*(float_u *)(this->f0x8_64 + 64) > 0.0f), 0)) {
         v5 = v4 | 0x20;
         this->f0x80_32 = v5;
         v6 = v5;

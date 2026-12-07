@@ -19,8 +19,8 @@ void sub_141aee3d0(uint32_t a1, uint64_t a2, struct class_14668b450 *a3, struct 
         a3->vt->vf10(a3, a2, a3, a4); return;
     }
     v1 = (void *)a4 + 32;
-    v2 = a4->f0x38_32;
     v3 = *(ptr_u *)a4->f0x0_64;
+    v2 = a4->f0x38_32;
     local_48 = *(uint128_u *)v1;
     VCALL(v3, 6)(v3, a3, &local_48, v2);
     v4 = a4->f0x8_32;
@@ -36,7 +36,7 @@ void sub_141aee3d0(uint32_t a1, uint64_t a2, struct class_14668b450 *a3, struct 
         } while (v4 != v5);
     }
     v8 = a4->f0x30_64;
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 0)) {
         a3->vt->vf8(a3, v8);
         a3->vt->vf2(a3, a4->f0x3c_32);
     }

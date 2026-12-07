@@ -26,7 +26,7 @@ void sub_1443b4590(int32_t a1)
     }
     v1 = *(ptr_u *)&g_149c35060;
     v2 = sub_142d67370((void *)v1 + 0x29ed0, &g_149c374e4);
-    if (a1 > 1) {
+    if (__builtin_expect(!!(a1 > 1), 0)) {
         if ((uint8_t)v2 == 0) {
             v3 = (uint64_t)(uint32_t)(a1 << 4) * 3;
             sub_14061ca80(g_149c377a8 + (uint64_t)(uint32_t)a1 * 12, (uint32_t)(v3 - 96), (uint32_t)(v3 - 48)); return;
@@ -93,7 +93,7 @@ void sub_1443b4590(int32_t a1)
             sub_140a0c0e0(v7, v1->f0x29f28_64); return;
         }
     } else {
-        if ((uint8_t)v2 == 0) {
+        if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
             v19 = v1->f0x109d0_32;
             v20 = v19 / 2;
             v21 = v19 % 2;

@@ -231,7 +231,7 @@ void sub_143390210(struct s_143390210_0 *a1)
         return;
     }
     v2 = (struct s_143390210_33 *)sub_144dd7540(v1->f0x9c_32);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return;
     }
     if (v2->f0x898_64 != a1->f0x0_64) {
@@ -250,8 +250,8 @@ void sub_143390210(struct s_143390210_0 *a1)
     *(uint32_u *)&local_f8[76] = 0;
     *(uint8_t *)&local_f8[80] = 0;
     *(uint128_u *)&local_f8[88] = 0;
-    *(uint64_u *)&local_f8[104] = 0;
     v4 = a1->f0x20_32;
+    *(uint64_u *)&local_f8[104] = 0;
     v5 = (void *)a1 + 16;
     v6 = *(uint128_t *)v5;
     *(uint8_t *)local_178 = 0;

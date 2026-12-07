@@ -82,7 +82,7 @@ int8_t sub_141a35f70(int32_t a1, void *a2, uint16_t a3)
     uint64_t v3;
 
     v1 = (uint32_t)sub_14048ee70((uint32_t)a1, a2, a3);
-    if (v1 == -1) {
+    if (__builtin_expect(!!(v1 == -1), 0)) {
         v2 = 0;
     } else {
         v3 = (uint64_t)v1 * 224;

@@ -16,7 +16,7 @@ int32_t class_146683590::vf18(uint32_t a2, float a3)
         v2 = 0;
     } else {
         v3 = this->f0x20_32;
-        if (v3 == a2) {
+        if (__builtin_expect(!!(v3 == a2), 0)) {
             v2 = 1;
         } else {
             v4 = this->f0x28_32;
@@ -24,7 +24,7 @@ int32_t class_146683590::vf18(uint32_t a2, float a3)
                 v2 = 2;
             } else {
                 v5 = this->f0x30_32;
-                if (v5 == a2) {
+                if (__builtin_expect(!!(v5 == a2), 0)) {
                     v2 = 3;
                 } else {
                     v6 = v1 != 0;

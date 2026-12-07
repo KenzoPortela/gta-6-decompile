@@ -15,7 +15,7 @@ uint64_t sub_1419124e0(struct s_14019bbb0_0 *a1, struct s_1419124e0_1 *a2)
     a2->f0x8_32 = *(uint32_u *)&local_24[8];
     a2->f0x0_64 = *(uint64_u *)local_24;
     v1 = (void *)sub_145059fd0(a1, a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = VCALL(v1, 16)(v1);

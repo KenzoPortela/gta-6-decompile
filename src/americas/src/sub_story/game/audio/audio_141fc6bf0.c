@@ -10,7 +10,7 @@ int8_t sub_141fc6bf0(struct s_141fc6bf0_0 *a1, void *a2)
     uint8_t v5;
 
     v1 = a1->f0x4_32;
-    if (((uint8_t)v1 & 0xf) == 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 0xf) == 0), 0)) {
         v2 = v1 | 1;
         a1->f0x4_32 = v2;
         v3 = v2;

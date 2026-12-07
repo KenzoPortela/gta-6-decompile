@@ -44,7 +44,7 @@ void sub_141ca3b50(uint32_t a1)
         } while (v5 != v11);
         v4 = *(ptr_u *)&g_1476d50b8;
     }
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         sub_144d9c130(v4);
     }
     *(uint64_u *)&g_1476d50b8 = v2;

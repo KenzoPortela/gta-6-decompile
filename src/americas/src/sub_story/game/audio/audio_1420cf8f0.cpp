@@ -16,7 +16,7 @@ int8_t class_1465f6fc0::vf1(uint32_t a2, void *a3)
         v1 = 0;
         v2 = 0;
         do {
-            if ((*(uint64_u *)(((char *)((void *)this)) + ((uint64_t)((uint32_t)v1 >> 6) << 3) + 8) >> (v1 & 0x3f)) & 1) {
+            if (__builtin_expect(!!((*(uint64_u *)(((char *)((void *)this)) + ((uint64_t)((uint32_t)v1 >> 6) << 3) + 8) >> (v1 & 0x3f)) & 1), 0)) {
                 v3 = v2 + 1;
                 this->f0x11_8 = v3;
                 v2 = v3;

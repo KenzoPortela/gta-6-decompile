@@ -82,7 +82,7 @@ void sub_140759930(struct s_140759930_0 *a1, void *a2, uint64_t a3, uint32_t a4,
                         v32 = (void *)(v27 + 4);
                         *(uint8_t *)v32 = *(uint8_t *)v32 | a1->f0x30_8;
                     }
-                    if ((v17 & 0x44) != 0) {
+                    if (__builtin_expect(!!((v17 & 0x44) != 0), 0)) {
                         v33 = ((((uint32_t)v17 >> 2) & 1) | v8) ^ 1;
                         v34 = *(uint64_u *)(*(uint64_u *)&g_14ab56258 + (v18 << 3)) + v12 * 12;
                         v35 = *(uint16_u *)v34;

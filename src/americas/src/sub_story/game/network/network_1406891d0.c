@@ -83,7 +83,7 @@ void sub_140689300(void *a1)
     sub_140689250(&local_14, rdx);
     v1 = local_14;
     *(uint32_u *)a1 = v1;
-    if ((uint8_t)sub_140689220(v1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140689220(v1) == 0), 0)) {
         *(uint32_u *)a1 = 0;
     }
     return;

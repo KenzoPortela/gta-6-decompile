@@ -24,7 +24,7 @@ void sub_145be6590(void *a1, void *a2)
     }
     v3 = *(uint32_u *)&g_1476d51b0 + 1;
     *(uint32_u *)&g_1476d51b0 = v3;
-    if (v3 == (uint32_t)v2 && *(uint8_t *)&g_1476d51b7 != 0) {
+    if (__builtin_expect(!!(v3 == (uint32_t)v2 && *(uint8_t *)&g_1476d51b7 != 0), 0)) {
         v4 = sub_1400f6200(v2);
         sub_141f952f0((uint32_t)v4);
         v2 = *(uint32_u *)&g_1476d51a8;

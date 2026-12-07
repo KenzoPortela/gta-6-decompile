@@ -13,8 +13,8 @@ int32_t sub_144e27570(struct s_144e27570_0 *a1, void *a2, void *a3)
         return 0;
     }
     v1 = a1->f0x8c_8;
-    if (v1 != 0) {
-        if (v1 != 2) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
+        if (__builtin_expect(!!(v1 != 2), 0)) {
             if (v1 != 1) {
                 sub_144e275f0(a2, a3);
                 return 1;

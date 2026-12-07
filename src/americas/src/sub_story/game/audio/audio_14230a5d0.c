@@ -20,7 +20,7 @@ void sub_14230a5d0(struct s_14230a5d0_0 *a1, void *a2)
     v1 = (void *)a1->f0x0_64;
     do {
         v2 = *(ptr_u *)v1;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             local_2c = *(uint32_u *)a2;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 3))(v2, &local_2c)   != 0) {
                 sub_1419e9bc0(v2);

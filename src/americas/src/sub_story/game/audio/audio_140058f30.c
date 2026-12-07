@@ -6,7 +6,7 @@
 
 struct s_140058f30_16 *sub_140058f30(struct s_140058f30_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v5, v6;
+    int32_t v1, v2, v5, v6;
     uint64_t v3;
     void *v4, *v7, *v9;
     struct s_140058f30_16 *v8;

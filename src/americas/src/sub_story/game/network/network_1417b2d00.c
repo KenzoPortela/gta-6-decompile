@@ -19,7 +19,7 @@ uint64_t sub_1417b2d00(struct s_1417b2d00_0 *a1, uint64_t a2, struct s_1417b2d00
     uint64_t rsi;
     uint64_t rdi;
     uint64_t rbx;
-    uint32_t v1, v4, v6, v7, v9, v10, v11, v12, v13, v15, v16, v19, v20, v21, v22, v23, v24, v25;
+    int32_t v1, v4, v6, v7, v9, v10, v11, v12, v13, v15, v16, v19, v20, v21, v22, v23, v24, v25;
     uint64_t v2, v3, v26, v27, v28, v29;
     void *v5, *v8, *v17;
     uint128_t v14, v18;
@@ -59,10 +59,10 @@ uint64_t sub_1417b2d00(struct s_1417b2d00_0 *a1, uint64_t a2, struct s_1417b2d00
         if ((uint8_t)sub_1417b2fa0(v5, &local_44) == 0) goto continue_b16;
         v6 = local_44;
         if (v6 == (uint32_t)sub_1417b2f70(*(uint64_u *)&local_68[8])) goto continue_b16;
-        if (*(uint8_t *)(*(uint64_u *)&local_68[16] + 23) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)&local_68[16] + 23) == 0), 1)) {
             v7 = a1->f0x78_32;
             v8 = (void *)a1->f0x80_64;
-            if (v7 == 0) {
+            if (__builtin_expect(!!(v7 == 0), 1)) {
                 v9 = v7 << 4;
             } else {
                 v10 = v7 - 1;
@@ -122,7 +122,7 @@ uint64_t sub_1417b2d00(struct s_1417b2d00_0 *a1, uint64_t a2, struct s_1417b2d00
     continue_b16:
         v3 = v3 + 1;
     } while (v3 != v1);
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         v27 = 0;
     } else {
         v28 = *(uint64_u *)&g_146df5b88;
@@ -144,7 +144,7 @@ int32_t sub_1417b2f70(struct s_140140130_0 *a1)
 
 int8_t sub_1417b2fa0(void *a1, void *a2)
 {
-    uint64_t v1, v8, v9;
+    int64_t v1, v8, v9;
     uint128_t v2, v3;
     float v4, v5, v6;
     uint8_t v7;
@@ -160,7 +160,7 @@ int8_t sub_1417b2fa0(void *a1, void *a2)
     } else {
         v8 = sub_1417b3090((uint32_t)v1);
         v9 = sub_1417b3090(v_shuffle32x4((uint128_t)v1, (uint128_t)v1, 1, 1, 3, 3));
-        if ((uint32_t)v8 != (uint32_t)v9) {
+        if (__builtin_expect(!!((uint32_t)v8 != (uint32_t)v9), 0)) {
             v7 = 0;
         } else {
             *(uint32_u *)a2 = v8;
@@ -176,7 +176,7 @@ int32_t sub_1417b3090(uint128_t a1)
     uint32_t v2;
 
     v1 = sub_14061ba90(a1);
-    if (45.0f > as_f32((uint32_t)v1 & 0x7fffffff)) {
+    if (__builtin_expect(!!(45.0f > as_f32((uint32_t)v1 & 0x7fffffff)), 0)) {
         v2 = 2;
     } else {
         if (as_f32((uint32_t)v1) >= -135.0f) {

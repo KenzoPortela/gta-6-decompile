@@ -9,7 +9,7 @@ void class_1465f4800__vf21(struct class_1465f4800 *self)
     struct s_140279eb0_32 *v2;
 
     v1 = (void *)self->f0x8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     if (self->f0x14_32 == 0) {

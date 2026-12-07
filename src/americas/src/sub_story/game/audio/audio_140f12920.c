@@ -16,14 +16,14 @@ void sub_140f12920(uint32_t a1, void *a2, struct s_140f12920_2 *a3)
     if (a1 == 0) {
         return;
     }
-    v1 = (void *)a3 + 16;
     v2 = (uint64_t)a1 * 104 + (uint64_t)a2;
+    v1 = (void *)a3 + 16;
     do {
         v3 = (uint32_t)sub_144f24100(*(uint64_u *)(a2 + 88));
         if (v3 == -1) goto continue_b3;
         v4 = a3->f0x0_32;
         v5 = v4 * 1392 / 100;
-        if (a3->f0x4_32 == v5) {
+        if (__builtin_expect(!!(a3->f0x4_32 == v5), 1)) {
             return;
         }
         v6 = ((v3 >> 16) ^ v3) * 0x85ebca6b;
@@ -31,7 +31,7 @@ void sub_140f12920(uint32_t a1, void *a2, struct s_140f12920_2 *a3)
         v8 = (v7 >> 16) ^ v7;
         v9 = v8 >> 7;
         v10 = (uint8_t)v8 & 0x7f;
-        if (v4 == 0) {
+        if (__builtin_expect(!!(v4 == 0), 1)) {
             __trap("bp");
         }
         v11 = v4 - 1;
@@ -45,7 +45,7 @@ void sub_140f12920(uint32_t a1, void *a2, struct s_140f12920_2 *a3)
                 v17 = (uint16_t)v16;
                 for (;;) {
                     v18 = ctz32(v17);
-                    if (*(uint32_u *)(v14 + ((uint64_t)v18 << 2) + 16) == v3) {
+                    if (__builtin_expect(!!(*(uint32_u *)(v14 + ((uint64_t)v18 << 2) + 16) == v3), 1)) {
                         v19 = v4 << 4;
                         v20 = v18 | (v13 << 4);
                         if (v20 == v19) goto continue_b3;

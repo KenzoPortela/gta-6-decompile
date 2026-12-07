@@ -34,7 +34,7 @@ int8_t sub_1456d9440(uint8_t a1, uint32_t a2, float a3, uint32_t a4, uint8_t a5)
 {
     uint8_t v1;
     uint32_t v2;
-    int16_t v3;
+    uint16_t v3;
     bool v4;
 
     v1 = a5;

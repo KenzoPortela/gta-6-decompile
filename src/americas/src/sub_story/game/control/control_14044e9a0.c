@@ -17,7 +17,7 @@ void *sub_14044e9a0(void *a1, struct s_14044e9a0_1 *a2, uint128_t a3)
     uint128_t local_88;
 
     v1 = (void *)a2->f0x20_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = NULL;
     } else {
         local_a8 = *(uint128_t *)a1;

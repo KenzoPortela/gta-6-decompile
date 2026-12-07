@@ -42,7 +42,7 @@ int8_t sub_141907f60(struct s_141908050_0 *a1)
         return 0;
     }
     v1 = sub_1419082c0(*(uint64_u *)&g_14a4bbff8, local_c8);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v2 = 0;
     } else {
         v2 = v1;

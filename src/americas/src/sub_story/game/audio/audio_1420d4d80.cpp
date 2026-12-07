@@ -9,12 +9,12 @@ void class_1465f8980::vf15()
 {
     int8_t v1, v2;
     int64_t v3;
-    uint16_t v4;
+    int16_t v4;
     void *v5;
 
     v1 = this->f0x224_8;
     v2 = v1;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 1)) {
         return;
     }
     v3 = 0;

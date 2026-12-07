@@ -13,7 +13,7 @@ void sub_144efdb00(struct s_144efdb00_0 *a1)
     struct s_144efdb00_33 *v13;
 
     v1 = *(uint8_t *)(a1->f0x50_64 + 244);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return;
     }
     v2 = 4;

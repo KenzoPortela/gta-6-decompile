@@ -19,7 +19,7 @@ void sub_14546a510(struct s_14546a510_0 *a1, struct s_14546a510_1 *a2)
     uint64_t rdi;
     uint64_t rbx;
     uint64_t rax;
-    uint16_t v1;
+    int16_t v1;
     uint64_t v2, v3, v4, v5, v6, v9, v11, v12, v16;
     struct s_14546a510_32 *v7;
     uint32_t v8;

@@ -8,7 +8,7 @@ uint64_t sub_14205ce60(struct s_14205ce60_0 *a1)
     uint64_t v1;
     struct s_14205ce60_32 *v2;
 
-    if ((a1->f0x5a_8 & 2) != 0) {
+    if (__builtin_expect(!!((a1->f0x5a_8 & 2) != 0), 0)) {
         v1 = sub_1419ed220(*(uint32_u *)(a1->f0x8_64 + 48), a1->f0x10_64);
         if ((uint8_t)v1 == 0) {
             return v1;

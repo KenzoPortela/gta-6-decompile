@@ -25,7 +25,7 @@ void sub_140686540(struct s_140686540_0 *a1, void *a2)
         *(uint8_t *)a2 = v3;
         return;
     }
-    if ((uint8_t)sub_1455c4530(insert128(xmm0, v1->f0xf0_16, 0, 16), a1->f0x80_8) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1455c4530(insert128(xmm0, v1->f0xf0_16, 0, 16), a1->f0x80_8) != 0), 0)) {
         v3 = 0;
         *(uint8_t *)a2 = v3;
         return;

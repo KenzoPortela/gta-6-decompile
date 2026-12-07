@@ -38,7 +38,7 @@ int8_t sub_1407b74c0(struct s_1407b74c0_0 *a1, struct s_1407b74c0_1 *a2)
         v5 = a2->f0x9c_32;
         local_38 = *(uint128_t *)((void *)a2 + 112);
         v6 = sub_1407b7550(a1, &local_38, v5, v4);
-        if ((uint8_t)v6 != 0) {
+        if (__builtin_expect(!!((uint8_t)v6 != 0), 0)) {
             return 1;
         }
     continue_b4:
@@ -104,7 +104,7 @@ int8_t sub_1407b7640(struct s_1407b7640_0 *a1, struct s_1407b7730_2 *a2, struct 
     if (a1->f0x14_32 == 0) {
         return 0;
     }
-    if (a3->f0x14_8 == 0) {
+    if (__builtin_expect(!!(a3->f0x14_8 == 0), 0)) {
         sub_1407bb4b0(a1, local_38, a2, 0);
         v1 = (uint64_t)local_38;
     } else {

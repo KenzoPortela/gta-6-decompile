@@ -16,7 +16,7 @@ uint64_t class_1466315c0::vf53()
     }
     v2 = (void *)this->vt->vf35(this, 72);
     v3 = this->f0x1b0_64;
-    if (v3 < 2) {
+    if (__builtin_expect(!!(v3 < 2), 0)) {
         this->f0x5c_32 = this->f0x5c_32 & 0xffffffbf;
     } else {
         v4 = this->f0x1a8_64 + v3 * 832;
@@ -39,7 +39,7 @@ uint64_t class_1466315c0::vf53()
         }
     }
     v7 = this->f0x1a8_64 + this->f0x1b0_64 * 832;
-    if (*(uint8_t *)(v7 - 15) != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(v7 - 15) != 1), 0)) {
         if (*(uint8_t *)(v7 - 13) != 1) {
             this->sub_14538c380(this->f0x204_32);
             return VCALL(v2, 2)(v2, 6);

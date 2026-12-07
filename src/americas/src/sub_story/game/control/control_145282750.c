@@ -21,8 +21,8 @@ void sub_145282750(fn_t a1)
     *(uint64_u *)local_50 = 0;
     *(uint32_u *)&local_50[8] = 0;
     v2 = v1->f0x18_64;
-    v3 = v1->f0x14_32;
     *(uint64_u *)local_50 = v2;
+    v3 = v1->f0x14_32;
     *(uint32_u *)&local_50[8] = v3;
     a1(local_50, v3, v2);
     v4 = *(ptr_u *)&g_1490905e0;
@@ -49,7 +49,7 @@ void sub_145282750(fn_t a1)
         if (v15 == NULL) goto continue_b9;
         v16 = v15 + (uint32_t)v9 * v10->f0x8_32;
         v17 = *(uint64_u *)(*(uint64_u *)v16 + 416);
-        if (v17 != (uint64_t)class_1462e68f0__vf52) {
+        if (__builtin_expect(!!(v17 != (uint64_t)class_1462e68f0__vf52), 0)) {
             ((fn_t)v17)(v16, v15, v14, v12);
         } else {
             class_1462e68f0__vf52((struct class_1462e68f0 *)v16);

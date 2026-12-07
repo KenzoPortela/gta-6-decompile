@@ -22,8 +22,8 @@ void sub_142077cb0(struct s_142077cb0_0 *a1, float a2)
             goto L_b8;
         }
     }
-    a1->f0x2b4_f32 = a2;
     v2 = (struct s_142077cb0_32 *)a1->f0x18_64;
+    a1->f0x2b4_f32 = a2;
     if (v2 == NULL || !(a2 >= 0.0f) || (*(uint32_u *)(v2->f0x10_64 + 364) & 0x40000000) == 0) {
         v1 = a2;
     } else {
@@ -32,7 +32,7 @@ void sub_142077cb0(struct s_142077cb0_0 *a1, float a2)
     }
 L_b8:
     v3 = (void *)sub_140b7d930(a1->f0x16c_32);
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 1)) {
         return;
     }
     if ((uint8_t)sub_1450e1330(v3, 107) == 0) {

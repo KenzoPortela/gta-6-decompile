@@ -22,7 +22,7 @@ int32_t class_146637d70::vf2(struct class_146632c30 *a2, uint64_t a3, uint64_t a
     if (v5 == NULL) {
         v6 = 0;
     } else {
-        if ((((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5)   & 4) != 0) {
+        if (__builtin_expect(!!((((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5)   & 4) != 0), 1)) {
             v6 = ((uint32_t (*)(FD_ANYARGS))VCALL(v5, 4))(v5, a3, a4, v1, v3, v2);
         } else {
             v6 = 0;

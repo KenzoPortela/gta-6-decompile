@@ -14,7 +14,7 @@ void sub_1406afcb0(struct s_1406afcb0_0 *a1, struct s_1406afcb0_1 *a2)
     uint8_t local_28[16];
 
     *(uint128_t *)local_28 = 0;
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         v1 = 0;
         v2 = 0;
     } else {
@@ -40,7 +40,7 @@ uint64_t sub_1406afd10(uint32_t a1)
     struct s_1406afd10_32 *v1;
 
     v1 = (struct s_1406afd10_32 *)sub_144e23c00(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return sub_14012d970(v1->f0x48_32);
     }
     return 0;

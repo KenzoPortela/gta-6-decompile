@@ -26,7 +26,7 @@ int8_t class_1465d5d50__vf4(uint64_t a1, struct s_1442ea3c0_1 *a2)
         v3 = (struct s_1442ea3c0_34 *)v2->f0x20_64;
         for (;;) {
             v4 = v3->f0xc_32;
-            if (v4 != 0) {
+            if (__builtin_expect(!!(v4 != 0), 0)) {
                 v5 = (void *)v3->f0x10_64;
                 v6 = (uint64_t)v4 << 3;
                 v7 = 0;
@@ -70,7 +70,7 @@ int8_t class_1465d5d50__vf4(uint64_t a1, struct s_1442ea3c0_1 *a2)
             } while (v14 != v15);
         }
         v11 = (struct s_1442ea3c0_37 *)v11->f0x28_64;
-        if (v11 == NULL) {
+        if (__builtin_expect(!!(v11 == NULL), 1)) {
             return 0;
         }
     }

@@ -45,7 +45,7 @@ uint128_t sub_14528f1e0(struct class_14667f0c0 *a1, uint64_t a2, uint128_t a3, u
 
 float class_14667f0c0__vf6(struct class_14667f0c0 *self, uint32_t a2, uint128_t a3, uint8_t a4)
 {
-    if (as_f32((uint32_t)a3) > 1.0f || 0.0f > as_f32((uint32_t)a3)) {
+    if (__builtin_expect(!!(as_f32((uint32_t)a3) > 1.0f || 0.0f > as_f32((uint32_t)a3)), 0)) {
         if (a4 == 0) {
             a3 = ~insert128(a3, (uint32_t)-(int32_t)(as_f32((uint32_t)a3) < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, as_f32((uint32_t)a3))), 0, 32);
             return as_f32((uint32_t)a3) * *(float_u *)(self->f0x10_64 + ((uint64_t)a2 << 2));

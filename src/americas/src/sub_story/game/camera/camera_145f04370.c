@@ -9,7 +9,7 @@ void sub_145f04370(struct s_145f04370_0 *a1, uint32_t a2)
     void *v1, *v2;
     uint64_t v3;
 
-    if (a1->f0x0_32 >= a2) {
+    if (__builtin_expect(!!(a1->f0x0_32 >= a2), 1)) {
         return;
     }
     v1 = (void *)a1 + 16;
@@ -22,7 +22,7 @@ void sub_145f04370(struct s_145f04370_0 *a1, uint32_t a2)
     if (a2 >= 17) {
         v3 = sub_144d9c140(8, (uint64_t)a2 << 3);
         a1->f0x8_64 = v3;
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             a1->f0x8_64 = (uint64_t)v1;
         }
     }

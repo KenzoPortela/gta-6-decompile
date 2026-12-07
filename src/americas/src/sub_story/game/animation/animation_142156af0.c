@@ -12,7 +12,7 @@ uint64_t sub_142156af0(struct s_142156af0_0 *a1, uint32_t a2)
     uint64_t local_20;
 
     v1 = (void *)a1->f0x110_64;
-    if (((uint32_t (*)(FD_ANYARGS))VCALL(v1, 4))(v1)   != 2) {
+    if (__builtin_expect(!!(((uint32_t (*)(FD_ANYARGS))VCALL(v1, 4))(v1)   != 2), 1)) {
         return 0;
     }
     local_20 = 0;

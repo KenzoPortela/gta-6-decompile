@@ -14,7 +14,7 @@ void sub_1440af220(struct s_1440af220_0 *a1, int32_t a2, void *a3)
     uint16_t v4, v23;
     struct s_1440af220_32 *v5;
     struct s_1440af220_33 *v6;
-    int32_t v7, v8, v10, v15, v19, v21;
+    uint32_t v7, v8, v10, v15, v19, v21;
     void *v18;
     struct s_1440af220_34 *v22;
     uint64_t local_50;

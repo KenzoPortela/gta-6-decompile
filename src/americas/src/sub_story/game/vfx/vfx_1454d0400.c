@@ -12,18 +12,18 @@ int32_t sub_1454d0400(uint32_t a1, void *a2, uint64_t a3)
 
     v1 = (uint16_t)a1;
     v2 = a1 >> 16;
-    if ((uint32_t)a3 == 1) {
+    if (__builtin_expect(!!((uint32_t)a3 == 1), 0)) {
         v3 = v1 + *(uint8_t *)a2;
         v4 = (uint32_t)v3 < 0xfff1 ? (uint32_t)v3 : (uint32_t)(v3 - 0xfff1);
         v5 = v2 + v4;
         v6 = v5 << 16;
         return (v5 < 0xfff1 ? v6 : v6 + 0xf0000) | v4;
     }
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return 1;
     }
     if ((uint32_t)a3 >= 16) {
-        if ((uint32_t)a3 < 5552) {
+        if (__builtin_expect(!!((uint32_t)a3 < 5552), 0)) {
             v7 = v2;
         } else {
             v7 = v2;
@@ -57,7 +57,7 @@ int32_t sub_1454d0400(uint32_t a1, void *a2, uint64_t a3)
                 a2 = a2 + 5552;
                 v1 = v26 % 0xfff1;
                 v7 = v27 % 0xfff1;
-                if (v28 > 5551) {
+                if (__builtin_expect(!!(v28 > 5551), 0)) {
                     a3 = v28;
                 } else {
                     break;
@@ -94,7 +94,7 @@ int32_t sub_1454d0400(uint32_t a1, void *a2, uint64_t a3)
             v48 = a2 + 16;
             v49 = *(uint8_t *)(a2 + 15) + v47;
             v7 = v44 + v45 + v46 + v47 + v49;
-            if (v31 > 15) {
+            if (__builtin_expect(!!(v31 > 15), 1)) {
                 a2 = v48;
                 a3 = v31;
                 v1 = v49;

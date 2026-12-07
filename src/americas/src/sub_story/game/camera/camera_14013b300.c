@@ -53,7 +53,7 @@ void sub_14013b300(struct s_14013b300_0 *a1, void *a2, uint8_t a3, float a4)
     } else {
         v4 = *(ptr_u *)(a2 + ((uint64_t)v9 << 3) + 160);
         if (v4 != NULL) {
-            if ((*(uint8_t *)(v4 + 18) & 4) != 0) {
+            if (__builtin_expect(!!((*(uint8_t *)(v4 + 18) & 4) != 0), 0)) {
                 v4 = NULL;
             }
         }
@@ -81,7 +81,7 @@ L_b19:
     }
     ((uint128_t (*)(FD_ANYARGS))sub_142bb3cb0)(v11, ((*(uint8_t *)(v4 + 282) & 0x10) >> 4) & ((*(uint8_t *)(v4 + 232) & 9) != 0), v14, v14, v12,   &v19);
     v20 = a3 != 0;
-    if (v20) {
+    if (__builtin_expect(!!(v20), 1)) {
         v21 = 0x3f800000;
     } else {
         v21 = v19;

@@ -18,17 +18,17 @@ uint64_t sub_140974e70(struct s_140974e70_0 *a1, void *a2, struct s_140974e70_2 
 
     v1 = (struct s_140974e70_33 *)a1->f0x10_64;
     v2 = sub_140974f80(a1, a2 - *(uint64_u *)(a1->f0x8_64 + 16), &local_48, local_40);
-    if (a4 == 0) {
+    if (__builtin_expect(!!(a4 == 0), 0)) {
         return v2;
     }
     v3 = local_48;
-    if (a5 == 0) {
+    if (__builtin_expect(!!(a5 == 0), 0)) {
         v4 = 0;
         do {
             v5 = sub_140974f70(a1->f0x8_64, v3, v4);
             v6 = a3->f0x0_64;
             v7 = a3->f0x8_64;
-            if (v6 == 0) {
+            if (__builtin_expect(!!(v6 == 0), 0)) {
                 v8 = ((fn_t)v7)(v1, v5);
             } else {
                 v8 = ((fn_t)v7)(v6, v1, v5);

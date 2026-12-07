@@ -137,7 +137,7 @@ int8_t class_1465bd870::sub_1442274c0()
         v1 = *(uint8_t *)v4;
     }
     v5 = (struct s_1442274c0_32 *)sub_144f820f0();
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         v6 = 0;
     } else {
         v6 = this->f0x27_8 != (uint8_t)((v5->f0x33c_32 >> 5) & 1);

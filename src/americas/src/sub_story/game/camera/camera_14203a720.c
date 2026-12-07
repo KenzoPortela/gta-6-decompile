@@ -16,7 +16,7 @@ int8_t sub_14203a720(struct s_14203a720_0 *a1, void *a2)
 
     if (a1 != NULL) {
         v1 = (struct s_14203a720_32 *)sub_144da10f0(a1->f0x9c_32);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             v2 = (struct s_14203a720_33 *)sub_144f3ea40(v1->f0x650_64, 266);
             if (v2 != NULL) {
                 v3 = sub_144de7c70(v2->f0x128_32);

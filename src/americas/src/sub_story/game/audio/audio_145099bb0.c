@@ -35,7 +35,7 @@ void sub_145099bb0(void)
         v10 = *(ptr_u *)(v9 + v5 * v6->f0x8_32 + 40);
         if (v10 == NULL) goto continue_b10;
         v11 = v10->f0x10_32;
-        if (v11 == (uint32_t)sub_144ee1290()) {
+        if (__builtin_expect(!!(v11 == (uint32_t)sub_144ee1290()), 0)) {
             v10->f0x12b_8 = v10->f0x12b_8 | 0x10;
         }
     continue_b10:

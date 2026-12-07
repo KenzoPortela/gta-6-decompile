@@ -16,11 +16,11 @@ uint64_t sub_145493230(struct s_145493240_0 *a1, uint8_t a2, uint8_t a3)
 
 uint64_t sub_145493240(struct s_145493240_0 *a1, uint8_t a2, uint8_t a3)
 {
-    uint32_t v1, v2, v6, v7, v8, v9;
+    int32_t v1, v2, v6, v7, v8, v9;
     uint64_t v3, v4, v5;
     uint64_t local_18;
 
-    if (a2 == 11) {
+    if (__builtin_expect(!!(a2 == 11), 1)) {
         return a1->f0x0_32;
     }
     v1 = (uint64_t)a2 - 1;

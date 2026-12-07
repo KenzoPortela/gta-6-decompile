@@ -19,13 +19,13 @@ void *sub_140bbc130(struct s_140bbc130_0 *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = v1->f0x0_64;
     local_40 = v3;
-    if (((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1), 0)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_40 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_40 < v4)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
-            v1 = (struct s_140bbc130_32 *)a1->f0x0_64;
             v3 = local_40;
+            v1 = (struct s_140bbc130_32 *)a1->f0x0_64;
         }
     }
     sub_140bbc1e0(v3 + 8, local_38, v1->f0x8_32);

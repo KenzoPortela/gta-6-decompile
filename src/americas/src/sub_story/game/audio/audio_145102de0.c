@@ -29,7 +29,7 @@ int32_t sub_145102de0(struct class_14671a240 *a1, struct s_145102de0_1 *a2)
     struct s_145102de0_32 *v5;
     uint8_t local_11;
 
-    if (a2->f0x32_8 == 1) {
+    if (__builtin_expect(!!(a2->f0x32_8 == 1), 0)) {
         local_11 = 0;
         v1 = (rbx & 0xffffffffffffff00) | (uint8_t)(as_f32(((uint32_t (*)(FD_ANYARGS))a1->vt->vf4)(a1, a2, &local_11)) >= 1.0f);
     } else {
@@ -105,7 +105,7 @@ int8_t class_14671dc50__vf2(struct class_14671dc50 *self, struct s_145102f50_1 *
         return 0;
     }
     v2 = (struct s_140241330_0 *)sub_145103140(v1);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = sub_140241330(v2, self->f0x10_32);
     } else {
         v4 = (struct s_140240aa0_0 *)sub_145103000(v1);

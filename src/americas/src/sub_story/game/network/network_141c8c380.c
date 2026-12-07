@@ -23,9 +23,9 @@ void sub_141c8c380(struct s_141c8c380_0 *a1, uint32_t a2)
         v4 = v4 + 168;
     } while (v2 != v4);
     v6 = a1->f0xa_16;
-    if (v6 != 0) {
-        v7 = (uint64_t)v6 * 168;
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         v8 = v1 + 15;
+        v7 = (uint64_t)v6 * 168;
         v9 = 0;
         for (;;) {
             v10 = *(uint64_u *)(v1 + v9 + 160);
@@ -36,7 +36,7 @@ void sub_141c8c380(struct s_141c8c380_0 *a1, uint32_t a2)
             if (v7 == v9) break;
         }
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xa_16 = a2;

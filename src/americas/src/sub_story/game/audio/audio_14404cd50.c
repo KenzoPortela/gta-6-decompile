@@ -71,8 +71,8 @@ void sub_14404cd50(struct s_14404cd50_0 *a1, struct s_14404cd50_1 *a2, void *a3)
                 *(uint8_t *)(v9 + v22) = v7;
                 a1->f0x4_32 = a1->f0x4_32 + 1;
                 v23 = (v8 << 4) | v22;
-                v24 = (void *)a1->f0x8_64;
                 v25 = a1->f0x0_32 << 4;
+                v24 = (void *)a1->f0x8_64;
                 if (v23 == v25) {
                     v26 = v23;
                 } else {

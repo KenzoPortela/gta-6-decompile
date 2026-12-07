@@ -7,7 +7,7 @@
 
 int32_t sub_144482610(void)
 {
-    if ((uint8_t)sub_1451ed070() == 0 || *(uint32_u *)&g_1476d4a40 == 3) {
+    if (__builtin_expect(!!((uint8_t)sub_1451ed070() == 0 || *(uint32_u *)&g_1476d4a40 == 3), 0)) {
         return 0;
     }
     return sub_14265c110();

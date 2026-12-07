@@ -44,7 +44,7 @@ int32_t sub_1424c72c0(struct s_140fccfe0_0 *a1, struct s_140fccfe0_1 *a2, void *
         return 0;
     }
     v5 = (struct s_1424c72c0_32 *)sub_140fccfe0(a1, a2);
-    if (v5 == NULL) {
+    if (__builtin_expect(!!(v5 == NULL), 1)) {
         return 0;
     }
     v6 = v5->f0x8_16;

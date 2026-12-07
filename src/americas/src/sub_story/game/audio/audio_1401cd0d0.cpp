@@ -35,8 +35,8 @@ void class_1463008d0::sub_1401cd0d0(struct s_1401cd0d0_1 *a2, struct s_140014c20
         __unknown("unlifted vcvtps2ph",   10.0f,   &v5);
         *(uint128_u *)&local_88[12] = 0;
         *(uint128_t *)local_88 = 0;
-        *(uint32_u *)&local_88[28] = v4 | (uint16_t)v5;
         *(uint64_u *)&local_88[48] = 0;
+        *(uint32_u *)&local_88[28] = v4 | (uint16_t)v5;
         *(uint64_u *)&local_88[53] = 0;
         *(uint32_u *)&local_88[32] = 12;
         *(uint64_u *)&local_88[40] = 0xffff0000ffff;
@@ -51,8 +51,8 @@ void class_1463008d0::sub_1401cd0d0(struct s_1401cd0d0_1 *a2, struct s_140014c20
             v8 = this->f0x2938_32;
             if (v8 < this->f0x2928_32) {
                 v9 = a2->f0x0_32;
-                v10 = (void *)this->f0x2930_64;
                 this->f0x2938_32 = v8 + 1;
+                v10 = (void *)this->f0x2930_64;
                 *(uint32_u *)(((char *)(v10)) + ((uint64_t)v8 << 2)) = (uint16_t)v7 | (v9 << 16);
             }
         }
@@ -65,7 +65,7 @@ void *sub_1401cd260(struct s_1401cd260_0 *a1, uint32_t a2, uint8_t a3)
     uint8_t v1;
     void *v2, *v4, *v7;
     uint32_t v3;
-    uint64_t v5, v6, v8;
+    int64_t v5, v6, v8;
     uint8_t local_1540[16];
     uint8_t local_1530[5376];
 
@@ -106,7 +106,7 @@ void *sub_1401cd260(struct s_1401cd260_0 *a1, uint32_t a2, uint8_t a3)
         } while (v5 != v8);
     }
     *(uint32_u *)&local_1540[4] = 0;
-    if ((void *)local_1530 != v2 && v2 != NULL) {
+    if (__builtin_expect(!!((void *)local_1530 != v2 && v2 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v2)));
     }
     return v4;
@@ -146,7 +146,7 @@ uint64_t sub_1401cd360(void *a1, int32_t a2, uint8_t a3)
             if (v11 == NULL) goto continue_1401cd3e8;
             v12 = *(uint32_u *)(*(uint64_u *)v11 + 3344);
             v13 = v12 == 0x389206d1;
-            if (v12 == 0xfa9cc069 || (v13 & a3) != 0) {
+            if (__builtin_expect(!!(v12 == 0xfa9cc069 || (v13 & a3) != 0), 0)) {
                 return (uint64_t)v11;
             }
         continue_1401cd3e8:

@@ -5,7 +5,7 @@
 
 void class_14639fcd0::vf1(uint64_t a2)
 {
-    if (this->f0x10_64 == 0) {
+    if (__builtin_expect(!!(this->f0x10_64 == 0), 1)) {
         this->f0x10_64 = a2;
     }
     return;

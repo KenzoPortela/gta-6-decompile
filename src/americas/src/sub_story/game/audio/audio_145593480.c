@@ -11,7 +11,7 @@ int32_t sub_145593480(void *a1)
     uint32_t v2;
 
     v1 = (struct s_145593480_32 *)sub_144e8f430(a1 + 16, *(uint32_u *)&g_1499f775c);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x34_32;
     } else {
         v2 = 0;

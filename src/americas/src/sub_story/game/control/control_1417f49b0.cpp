@@ -109,7 +109,7 @@ uint64_t class_146725b40::vf14()
     *(v256_u *)(((char *)((void *)this)) + 764) = v18;
     this->f0x330_32 = 0x42480000;
     v19 = (struct s_1417f4a10_42 *)this->vt->vf1(this, 0.0);
-    if ((uint8_t)(uint64_t)v19 == 0) {
+    if (__builtin_expect(!!((uint8_t)(uint64_t)v19 == 0), 1)) {
         return (uint64_t)v19;
     }
     v20 = (struct s_144ee2e80_0 *)this->f0x10_64;

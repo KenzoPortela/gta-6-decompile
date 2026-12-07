@@ -17,7 +17,7 @@ int8_t sub_14210e5a0(struct class_146663950 *a1)
     if (v2 != 7 && v2 != 10) {
         return 0;
     }
-    if ((a1->f0x1cb_8 & 0x40) == 0 && (a1->f0x1ce_8 & 0x12) == 0) {
+    if (__builtin_expect(!!((a1->f0x1cb_8 & 0x40) == 0 && (a1->f0x1ce_8 & 0x12) == 0), 1)) {
         v3 = (struct s_14210e5a0_33 *)sub_144fa1860(v1->f0x9c_32);
         if (v3 == NULL || (v3->f0xe40_8 & 0x24) == 0) {
             return 1;

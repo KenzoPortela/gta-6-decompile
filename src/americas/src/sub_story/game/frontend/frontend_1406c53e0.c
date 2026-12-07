@@ -36,7 +36,7 @@ int16_t sub_1406c5410(struct s_1406c5410_0 *a1, struct s_1406c5410_1 *a2)
     v5 = (uint32_t)a1->f0x28_16 & 1;
     v6 = (v4 & 0xffff7ffe) | v5;
     a2->f0xa4_32 = v6;
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         v7 = *(ptr_u *)&g_1498e6408;
         v8 = v6 & 0xffff0001;
         v9 = v7->f0x8_32;

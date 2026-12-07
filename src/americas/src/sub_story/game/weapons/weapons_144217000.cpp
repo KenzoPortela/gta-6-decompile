@@ -205,7 +205,7 @@ int8_t class_1465b7c80::sub_1442173e0(void *a2)
 {
     uint32_t v1;
 
-    if (this->f0x190_8 == 0) {
+    if (__builtin_expect(!!(this->f0x190_8 == 0), 1)) {
         if (this->f0x191_8 != 0) {
             v1 = 1;
             *(uint64_u *)a2 = *(uint64_u *)(((char *)((void *)this)) + (v1 << 4) + 152);

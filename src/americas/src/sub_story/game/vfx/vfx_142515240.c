@@ -9,7 +9,7 @@ int8_t class_1461fc470__vf24(uint64_t a1, struct s_142515240_1 *a2)
     uint8_t v2;
 
     v1 = VCALL(a2, 0)(a2, 0x4cfe483);
-    if ((uint8_t)v1 == 0 || a2->f0x1c_32 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0 || a2->f0x1c_32 != 0), 1)) {
         v2 = 0;
     } else {
         v2 = 1;

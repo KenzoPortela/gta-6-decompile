@@ -18,14 +18,14 @@ uint64_t class_146685a80::vf44()
     v2 = v1 | 0x40002;
     this->f0x78_32 = v2;
     v3 = (struct s_1421239f0_32 *)this->f0x8_64;
-    if (v3->f0x7c_32 != 0) {
+    if (__builtin_expect(!!(v3->f0x7c_32 != 0), 0)) {
         v4 = v1 | 0x40202;
         this->f0x78_32 = v4;
         v5 = v4;
     } else {
         v5 = v2;
     }
-    if ((uint8_t)sub_1406618e0(v3->f0x68_32, 0) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1406618e0(v3->f0x68_32, 0) != 0), 0)) {
         v6 = v5 | 0x202;
         this->f0x78_32 = v6;
         v5 = v6;

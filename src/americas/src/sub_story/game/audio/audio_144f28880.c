@@ -11,11 +11,11 @@ void sub_144f28880(struct s_144f28890_0 *a1)
 
 void sub_144f28890(struct s_144f28890_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     void *v2, *v3, *v4;
 
     v1 = (uint32_t)a1->f0x48_8 - 1;
-    if (v1 > 4) {
+    if (__builtin_expect(!!(v1 > 4), 1)) {
         a1->f0x48_8 = 0;
         return;
     }
@@ -34,7 +34,7 @@ void sub_144f28890(struct s_144f28890_0 *a1)
         a1->f0x14_32 = 0;
         v2 = (void *)a1 + 16;
         v3 = (void *)a1->f0x18_64;
-        if ((uint64_t)a1 + 32 == (uint64_t)v3) {
+        if (__builtin_expect(!!((uint64_t)a1 + 32 == (uint64_t)v3), 1)) {
             v4 = (void *)a1 + 24;
             goto L_b3;
         }

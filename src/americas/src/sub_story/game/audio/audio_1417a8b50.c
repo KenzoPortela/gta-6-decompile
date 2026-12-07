@@ -16,7 +16,7 @@ int32_t class_146651560__vf191(uint64_t a1, struct s_1417a8b50_1 *a2)
     void *v4;
 
     v1 = sub_144f3a1d0(a2->f0x9c_32);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     v2 = (struct s_1417a8b50_32 *)sub_145097680(v1 + 5136, 0);
@@ -26,7 +26,7 @@ int32_t class_146651560__vf191(uint64_t a1, struct s_1417a8b50_1 *a2)
     v3 = (struct s_1417a8b50_33 *)sub_1450976f0(v2->f0x20_64, v2->f0x70_64);
     if (v3 != NULL) {
         v4 = (void *)v3->f0x10_64;
-        if ((*(uint8_t *)(v4 + 866) & 0x20) != 0) {
+        if (__builtin_expect(!!((*(uint8_t *)(v4 + 866) & 0x20) != 0), 0)) {
             return 1;
         }
         return (uint32_t)((*(uint8_t *)(v4 + 859) & 0x10) >> 4);

@@ -15,11 +15,11 @@ void sub_144db84b0(struct s_144db84b0_0 *a1)
     uint64_t v3;
 
     v1 = a1->f0x158_8;
-    if ((v1 & 1) != 0) {
+    if (__builtin_expect(!!((v1 & 1) != 0), 0)) {
         v2 = 16;
     } else {
         v3 = sub_144db85e0(a1);
-        if ((uint8_t)v3 != 0) {
+        if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
             v2 = 16;
         } else {
             v2 = 0;
@@ -96,7 +96,7 @@ int32_t sub_144db85e0(struct s_144db85e0_0 *a1)
     bool v6;
 
     v1 = a1->f0xd4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         ((uint64_t (*)(FD_ANYARGS))sub_144db8640)((void *)a1 + 208, 0, *(uint32_u *)&g_14a9b3f50 | 8,   &v2);
         v3 = as_f32((uint32_t)v2) != 0.0f;
         v4 = v1 - 1;

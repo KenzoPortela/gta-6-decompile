@@ -12,7 +12,7 @@ void sub_144e74500(void *a1, void *a2, void *a3, void *a4)
     v1 = *(uint128_t *)a2;
     v2 = *(uint128_t *)a3;
     v3 = v_fcmp_ole32x4(v2, v_fadd32x4(v1, u128(0x358637bd358637bd, 0x358637bd358637bd)));
-    if ((~(v_fcmp_ole32x4(v_fadd32x4(v1, u128(0xb58637bdb58637bd, 0xb58637bdb58637bd)), v2) & v3) & v_eq32x4(v3, v3)) != 0) {
+    if (__builtin_expect(!!((~(v_fcmp_ole32x4(v_fadd32x4(v1, u128(0xb58637bdb58637bd, 0xb58637bdb58637bd)), v2) & v3) & v_eq32x4(v3, v3)) != 0), 0)) {
         v4 = v_fmul32x4(v1, v2);
         v5 = *(uint128_t *)a4;
         v6 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));

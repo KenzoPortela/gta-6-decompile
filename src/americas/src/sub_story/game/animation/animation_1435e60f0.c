@@ -73,7 +73,7 @@ void sub_1435e6180(uint32_t a1)
     uint16_t v3, v8, v13, v18, v23;
     uint64_t v4, v5, v9, v10, v14, v15, v19, v20, v24, v25, v26;
 
-    if (a1 != 8) {
+    if (__builtin_expect(!!(a1 != 8), 1)) {
         return;
     }
     sub_14576b6b0(&g_14ab680e8, &g_14ab5cf60);
@@ -214,7 +214,7 @@ uint128_t sub_1435e63e0(struct s_1435e63e0_0 *a1, uint32_t a2)
             sub_144d9edb0(*(uint32_u *)&g_14abcc4c0, &local_44, v5);
             v6 = local_44 & 0xfffffff;
             sub_144da2320(((uint64_t)(v6 == 0xfffffff ? 0xffffffff : v6) << 2) + *(uint64_u *)&g_14abcc598, &local_48);
-            if ((uint8_t)sub_144da2360(&local_48) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_144da2360(&local_48) != 0), 0)) {
                 v7 = sub_14003b530(&g_14abcc4b8, v5);
                 v8 = *(ptr_u *)v3;
                 if (*(uint64_u *)*(uint64_u *)v7 != (uint64_t)v8 && v8 != NULL) {
@@ -222,7 +222,7 @@ uint128_t sub_1435e63e0(struct s_1435e63e0_0 *a1, uint32_t a2)
                     ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 104);
                 }
             }
-            if ((uint32_t)sub_14503f4f0(*(uint32_u *)&g_14abcc4c0, v5) != 0) {
+            if (__builtin_expect(!!((uint32_t)sub_14503f4f0(*(uint32_u *)&g_14abcc4c0, v5) != 0), 0)) {
                 sub_1422275c0(v5);
             }
         continue_b19:
@@ -359,7 +359,7 @@ uint128_t sub_1435e63e0(struct s_1435e63e0_0 *a1, uint32_t a2)
     }
     v42 = (void *)((uint64_t)a1 + 0x13005c);
     v43 = *(uint32_u *)v42;
-    if (v43 != 0) {
+    if (__builtin_expect(!!(v43 != 0), 1)) {
         v44 = 0;
         v45 = v43;
         do {
@@ -600,7 +600,7 @@ void sub_1435e6bd0(struct s_1435e6bd0_0 *a1)
     *(uint32_u *)((uint64_t)a1 + 0x13134c) = 0;
     v6 = (void *)((uint64_t)a1 + 0x131350);
     v7 = *(ptr_u *)v6;
-    if ((uint64_t)a1 + 0x131358 != (uint64_t)v7 && v7 != NULL) {
+    if (__builtin_expect(!!((uint64_t)a1 + 0x131358 != (uint64_t)v7 && v7 != NULL), 0)) {
         sub_144d9c130(v7);
     }
     *(uint32_u *)((uint64_t)a1 + 0x131348) = 256;

@@ -7,7 +7,7 @@
 uint64_t class_1463fc780::vf33(uint64_t a2, struct s_140f10540_0 *a3)
 {
     uint64_t v1, v3, v4, v7, v8;
-    int32_t v2, v6;
+    uint32_t v2, v6;
     struct s_140f10470_32 *v5;
     uint8_t local_138[304];
 

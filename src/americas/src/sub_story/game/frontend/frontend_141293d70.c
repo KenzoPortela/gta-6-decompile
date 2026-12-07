@@ -12,7 +12,7 @@ int8_t sub_141293d70(uint32_t a1)
     v1 = (struct s_141293d70_32 *)sub_144dd7540(a1);
     if (v1 != NULL) {
         v2 = (struct s_141293d70_33 *)v1->f0x7b0_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             return v2->f0x4_8;
         }
     }

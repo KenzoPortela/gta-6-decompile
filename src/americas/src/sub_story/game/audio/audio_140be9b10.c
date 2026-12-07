@@ -38,7 +38,7 @@ int8_t sub_140be9b90(struct s_140be9b90_0 *a1)
         return 0;
     }
     v1 = sub_144ef6280(a1->f0x9c_32);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if ((*(uint8_t *)(v1 + 41) & 0x10) != 0 || (*(uint8_t *)(v1 + 181) & 0x10) != 0) {
             return 1;
         }

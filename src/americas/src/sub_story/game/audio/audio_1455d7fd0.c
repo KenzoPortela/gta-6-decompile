@@ -12,7 +12,7 @@ void sub_1455d7fd0(uint128_t a1, uint128_t a2, uint128_t a3, void *a4, uint64_t 
     v2 = (void *)a6;
     v3 = (void *)a7;
     v4 = (void *)a8;
-    if (!(1e-6f > as_f32((uint32_t)a2)) && !(1e-6f > as_f32((uint32_t)a3))) {
+    if (__builtin_expect(!!(!(1e-6f > as_f32((uint32_t)a2)) && !(1e-6f > as_f32((uint32_t)a3))), 0)) {
         if (!(0.01f > as_f32((uint32_t)a1)) && !(as_f32((uint32_t)a1) > 20000.16f)) {
             v5 = as_f32((uint32_t)a1) * 0.00013089969f;
             v6 = as_f32((uint32_t)a1) + as_f32((uint32_t)a1);
@@ -37,15 +37,15 @@ L_b5:
     v16 = v15 * v9;
     v17 = v7 * f32_sqrt(as_f32((uint32_t)a3)) * (v10 + v10) / v6;
     v18 = as_f32((uint32_t)a3) + 1.0f;
-    v19 = v18 - v16;
     v20 = v18 * v9;
+    v19 = v18 - v16;
     v21 = v16 + v18;
     v22 = v15 - v20;
     v23 = 1.0f / (v17 + v21);
     *(float_u *)a4 = (v17 + v19) * as_f32((uint32_t)a3) * v23;
     *(float_u *)v1 = (v22 + v22) * as_f32((uint32_t)a3) * v23;
     *(float_u *)v2 = (v19 - v17) * as_f32((uint32_t)a3) * v23;
-    *(float_u *)v3 = (v20 + v15) * -2.0f * v23;
     *(float_u *)v4 = (v21 - v17) * v23;
+    *(float_u *)v3 = (v20 + v15) * -2.0f * v23;
     return;
 }

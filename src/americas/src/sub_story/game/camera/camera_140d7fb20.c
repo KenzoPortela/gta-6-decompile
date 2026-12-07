@@ -12,7 +12,7 @@ int8_t sub_140d7fb20(void)
     uint8_t v3;
 
     v1 = (struct s_140d7fb20_32 *)sub_144e74840();
-    if (v1->f0x25e_8 != 0 || v1->f0x258_32 == 3) {
+    if (__builtin_expect(!!(v1->f0x25e_8 != 0 || v1->f0x258_32 == 3), 1)) {
         v2 = (struct s_140d7fb20_33 *)sub_144e74850();
         v3 = ~v2->f0x25e_8 & (v2->f0x258_32 != 3);
     } else {

@@ -38,7 +38,7 @@ uint64_t class_1466d21b0::vf13(void *a2, struct s_14213da20_2 *a3)
         v1 = (struct s_14213da20_32 *)v1->f0x8_64;
     }
     v8 = *(uint32_u *)&g_14a938ae0;
-    if (v8 <= 0) {
+    if (__builtin_expect(!!(v8 <= 0), 1)) {
         return v8;
     }
     v9 = 128 - (int64_t)v8;

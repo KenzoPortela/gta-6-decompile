@@ -13,7 +13,7 @@
 
 void class_1465fa2a0::vf13(uint32_t a2, void *a3, uint128_t a4)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v3, *v4;
     v256_t v5, v6;
     uint8_t local_88[84];

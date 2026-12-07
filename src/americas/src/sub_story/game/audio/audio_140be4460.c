@@ -18,7 +18,7 @@ int32_t sub_140be4460(struct s_140be4460_0 *a1)
     uint32_t v17;
 
     v1 = a1->f0x38_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = v1;
         a1->f0x2d_8 = 0;
         return v2;

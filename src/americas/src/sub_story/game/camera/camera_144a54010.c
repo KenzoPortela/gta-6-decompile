@@ -12,7 +12,7 @@ void sub_144a54010(struct class_1466cbc60 *a1, struct s_144a54010_1 *a2)
     uint32_t v2, v3;
 
     v1 = (struct s_144a54010_1 *)a1->f0x290_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
         if (v2 == 1) {
             sub_144e3f350(v1);

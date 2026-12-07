@@ -12,7 +12,7 @@ uint64_t sub_1420ff520(struct s_1420ff520_0 *a1, void *a2)
 
     a1->f0x29_8 = 0;
     v1 = a1->f0x4c_32;
-    if ((int32_t)a1->f0x50_32 <= v1) {
+    if (__builtin_expect(!!((int32_t)a1->f0x50_32 <= v1), 0)) {
         sub_1407d5f90(a1);
         v2 = a1->f0x4c_32;
     } else {
@@ -29,7 +29,7 @@ uint64_t sub_1420ff520(struct s_1420ff520_0 *a1, void *a2)
         do {
             a1->f0x29_8 = 0;
             v7 = a1->f0x4c_32;
-            if ((int32_t)a1->f0x50_32 <= v7) {
+            if (__builtin_expect(!!((int32_t)a1->f0x50_32 <= v7), 0)) {
                 sub_1407d5f90(a1);
                 v8 = a1->f0x4c_32;
             } else {

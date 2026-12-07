@@ -18,7 +18,7 @@ struct class_1465298c0 *class_1465298c0::ctor()
 {
     ((struct class_1465298a0 *)((struct class_1465298a0 *)this))->ctor();
     this->vt = ((struct class_1465298c0_vtbl *)((void *)&g_1465298c0));
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {

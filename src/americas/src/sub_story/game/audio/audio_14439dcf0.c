@@ -36,7 +36,7 @@ void sub_14439dd00(struct s_14439dd00_0 *a1, void *a2)
         v6 = (v2 > 1 ? v2 >> 1 : 1) + v2;
         v1 = (void *)sub_144d9c140(8, (uint64_t)v6 << 3);
         v7 = a1->f0x34_32;
-        if (v7 != 0) {
+        if (__builtin_expect(!!(v7 != 0), 0)) {
             memcpy(v1, a1->f0x38_64, (uint64_t)v7 << 3);
         }
         v8 = a1->f0x38_64;
@@ -100,7 +100,7 @@ void sub_14439de70(uint64_t a1, uint8_t a2, void *a3)
 {
     struct s_1433dd370_0 *v1;
 
-    if (a2 == 4) {
+    if (__builtin_expect(!!(a2 == 4), 0)) {
         v1 = (struct s_1433dd370_0 *)sub_14439dcf0(a1, 4);
         if (v1 != NULL) {
             sub_1433dd370(v1, a3); return;

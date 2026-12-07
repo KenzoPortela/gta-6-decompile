@@ -9,7 +9,7 @@ void sub_141ff1230(struct s_141ff1230_0 *a1, void *a2, int32_t a3)
     uint64_t v1;
     uint32_t v2, v6, v7, v8;
     struct s_141ff1230_32 *v3;
-    uint8_t v4;
+    int8_t v4;
     struct s_141ff1230_33 *v5;
 
     sub_14003d200(a1);

@@ -20,13 +20,13 @@ void class_1461fb980::vf5(uint64_t a2, uint8_t a3)
     if (v1 == NULL) {
         return;
     }
-    if ((uint8_t)sub_1405000f0(((struct class_1462e6510 *)(v1->f0x340_64))) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1405000f0(((struct class_1462e6510 *)(v1->f0x340_64))) != 0), 0)) {
         return;
     }
     if (this->f0x28_8 != 1) {
         sub_140500120(this); return;
     }
-    if (this->f0x34_8 == 1) {
+    if (__builtin_expect(!!(this->f0x34_8 == 1), 0)) {
         sub_1405001a0(this, a3);
     }
     if (this->f0x2a_8 == 1) {
@@ -55,7 +55,7 @@ void sub_140500120(struct class_1461fb980 *a1)
     uint32_t v3;
     struct s_140500120_34 *v4;
 
-    if (a1->f0x29_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x29_8 != 1), 1)) {
         return;
     }
     v1 = (struct s_140500120_32 *)a1->f0x20_64;
@@ -102,13 +102,13 @@ void sub_1405001a0(struct class_1461fb980 *a1, uint8_t a2)
             v6 = a1->f0x38_f32;
             v7 = a1->f0x3c_f32;
             v8 = f32_unordered(v6, v7);
-            if (!f32_lessgreater(v6, v7) && !v8) {
+            if (__builtin_expect(!!(!f32_lessgreater(v6, v7) && !v8), 1)) {
                 return;
             }
         }
     }
     v9 = (struct s_1405001a0_32 *)a1->f0x20_64;
-    if (v9 == NULL) {
+    if (__builtin_expect(!!(v9 == NULL), 1)) {
         return;
     }
     v10 = (struct s_1405001a0_33 *)sub_1453bc3d0(((struct class_1462e6510 *)(v9->f0x340_64)));
@@ -118,13 +118,13 @@ void sub_1405001a0(struct class_1461fb980 *a1, uint8_t a2)
     ((struct class_146300e48 *)((struct class_146300e48 *)local_40))->ctor_2();
     sub_14505b690(((struct class_1465eac40 *)(local_40)), ((void *)(*(uint64_u *)(a1->f0x10_64 + 16))));
     v11 = *(float_u *)(*(uint64_u *)&local_40[8] + 44);
-    if (!(v11 > 0.0f)) {
+    if (__builtin_expect(!!(!(v11 > 0.0f)), 0)) {
         a1->f0x40_32 = a1->f0x44_32;
     } else {
         v12 = a1->f0x40_f32;
         v13 = a1->f0x44_f32;
         v14 = *(float_u *)&g_14abbef4c;
-        if (!(v13 > v12)) {
+        if (__builtin_expect(!!(!(v13 > v12)), 1)) {
             if (!(v12 > v13)) goto L_14050026c;
             v15 = f32_fma(-v14, v11, v12);
             v16 = !(v13 > v15);
@@ -133,7 +133,7 @@ void sub_1405001a0(struct class_1461fb980 *a1, uint8_t a2)
             v16 = !(v15 > v13);
         }
         a1->f0x40_f32 = v15;
-        if (!v16) {
+        if (__builtin_expect(!!(!v16), 0)) {
             a1->f0x40_f32 = v13;
         }
     }

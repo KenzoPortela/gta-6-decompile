@@ -60,7 +60,7 @@ uint64_t sub_1458dbad0(uint64_t a1, uint32_t a2, uint32_t a3, void *a4, uint64_t
     *(v256_u *)(((char *)((void *)v6)) + 64) = v256(0, 0, 0, 0);
     v6->f0xac_8 = 1;
     v6->vt = ((struct class_146597e20_vtbl *)((void *)&g_146597e20));
-    if ((uint8_t)((struct class_146597e20 *)(v6))->vf1((__clobbered_rdx & 0xffffffffffffff00) | v1) == 0) {
+    if (__builtin_expect(!!((uint8_t)((struct class_146597e20 *)(v6))->vf1((__clobbered_rdx & 0xffffffffffffff00) | v1) == 0), 0)) {
         v6->vt->vf0(v6, 1);
         return 0;
     }
@@ -86,8 +86,8 @@ void sub_1458dbc50(struct s_1458dbc50_0 *a1, uint64_t a2, uint64_t a3)
     uint64_t v1, v2;
 
     v1 = a1->f0x10_64;
-    if (a1->f0x8_64 > a3) {
-        if (v1 >> 1 <= a3) {
+    if (__builtin_expect(!!(a1->f0x8_64 > a3), 0)) {
+        if (__builtin_expect(!!(v1 >> 1 <= a3), 1)) {
             a1->f0x8_64 = a3;
             return;
         }

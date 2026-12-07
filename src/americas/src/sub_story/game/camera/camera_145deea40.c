@@ -25,7 +25,7 @@ void sub_145deea40(struct class_1465af680 *a1, void *a2)
         }
         v2 = sub_144193190(v1);
         v3 = *(ptr_u *)(a1->f0x2d0_64 + 136);
-        if ((uint8_t)v2 == 0) {
+        if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
             if ((uint8_t)sub_1441931c0(v3) != 0) {
                 v4 = *(ptr_u *)(a1->f0x2d0_64 + 136);
                 a1->f0x340_32 = 1;

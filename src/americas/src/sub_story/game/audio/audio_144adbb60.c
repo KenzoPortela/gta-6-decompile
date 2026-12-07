@@ -22,8 +22,8 @@ void sub_144adbb60(struct s_144adbb60_0 *a1, uint32_t a2, struct s_144adbb60_2 *
             v2 = (struct s_144adbb60_32 *)a3->f0x0_64;
             v3 = v1 + (uint64_t)g_14a931ab0;
             v4 = v2->f0x2a00_32;
-            v2->f0x2a00_32 = v4 + 1;
             v5 = (void *)v2 + (int64_t)v4 * 48;
+            v2->f0x2a00_32 = v4 + 1;
             *(v256_u *)(v5 + 16) = v256(0, 0, 0, 0);
             *(v256_u *)v5 = v256(0, 0, 0, 0);
             VCALL(v3, 1)(v3, v5, *(uint64_u *)a3->f0x8_64, *(uint64_u *)a3->f0x10_64);
@@ -35,8 +35,8 @@ void sub_144adbb60(struct s_144adbb60_0 *a1, uint32_t a2, struct s_144adbb60_2 *
     if (v6 < 1) {
         return;
     }
-    v7 = (void *)&g_14a932ab0 - ((int64_t)v6 << 7);
     v8 = 33 - (int64_t)v6;
+    v7 = (void *)&g_14a932ab0 - ((int64_t)v6 << 7);
     for (;;) {
         if ((uint8_t)sub_14043a710(v7->f0x50_32, a2) != 0) {
             v9 = (struct s_144adbb60_32 *)a3->f0x0_64;

@@ -8,13 +8,13 @@
 void sub_1400c0f00(struct s_1400c0f00_0 *a1, struct s_1400c0f00_1 *a2)
 {
     uint64_t r12;
-    uint32_t v1, v4, v6;
+    int32_t v1, v4, v6;
     uint64_t v2, v3;
     void *v5;
 
     a2->f0x0_32 = 16;
     v1 = a1->f0xf4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 7);
         v3 = 0;
         v4 = 0;

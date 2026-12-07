@@ -64,8 +64,8 @@ struct s_14152dcc0_0 *sub_14152dcc0(struct s_14152dcc0_0 *a1)
     a1->f0x18_32 = 0x1ffff;
     a1->f0x1c_64 = 0xbf800000bf800000;
     *(uint128_u *)((void *)a1 + 40) = 0;
-    a1->f0x38_64 = 0;
     a1->f0x40_64 = 0xbf800000bf800000;
+    a1->f0x38_64 = 0;
     a1->f0x48_32 = 0xffffffff;
     a1->f0x4c_8 = 0;
     *(uint128_u *)((void *)a1 + 80) = 0;
@@ -89,7 +89,7 @@ void sub_14152dd40(struct s_14152dd40_0 *a1)
     a1->f0x18_32 = 0x1ffff;
     a1->f0x1c_64 = 0xbf800000bf800000;
     v1 = (struct s_14152dd40_32 *)a1->f0x28_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_14152dd40_33 *)v1->f0x18_64;
         v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v3 == 1) {

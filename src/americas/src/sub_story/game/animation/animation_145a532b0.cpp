@@ -35,7 +35,7 @@ uint64_t sub_145a532b0(struct s_145a532b0_0 *a1, struct s_145a532b0_1 *a2)
     uint8_t local_38[16];
 
     v1 = (struct class_1463245e0 *)sub_144f97130(224);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = (void *)a1->f0x8_64;
         v3 = NULL;
         v4 = ((char *)((void *)a1)) + 8;
@@ -53,7 +53,7 @@ uint64_t sub_145a532b0(struct s_145a532b0_0 *a1, struct s_145a532b0_1 *a2)
         sub_145bdf1a0(a1, ((char *)((void *)v1)) + 24);
         v7 = ((uint64_t)(sub_144f93d60(v1->f0x24_32, ((void *)(v1->f0x28_64)), 10)));
         *(uint64_u *)local_38 = v7;
-        if (v7 != 0) {
+        if (__builtin_expect(!!(v7 != 0), 0)) {
             sub_141ddd900(a1->f0x48_64, local_38);
         }
     }
@@ -107,8 +107,8 @@ void sub_145a53460(struct s_145a53460_0 *a1, void *a2)
             v6 = ((v5 >> 13) ^ v5) * 0xc2b2ae35;
             v7 = (v6 >> 16) ^ v6;
             v8 = *(ptr_u *)&g_149fd6490;
-            v9 = (uint8_t)v7 & 0x7f;
             v10 = (v7 >> 7) & v4;
+            v9 = (uint8_t)v7 & 0x7f;
             for (;;) {
                 v11 = ((char *)(v8)) + (uint64_t)v10 * 272;
                 v12 = *(uint128_t *)v11;
@@ -121,7 +121,7 @@ void sub_145a53460(struct s_145a53460_0 *a1, void *a2)
                         if (*(uint32_u *)(((char *)(v14)) + (v16 << 4)) == v3) {
                             v17 = v1 << 4;
                             v18 = v16 | (v10 << 4);
-                            if (v18 != v17) {
+                            if (__builtin_expect(!!(v18 != v17), 0)) {
                                 v19 = v18;
                                 do {
                                     if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v8)) + (uint64_t)(v19 >> 4) * 272 + (v19 & 0xf)))) {
@@ -152,7 +152,7 @@ void sub_145a53460(struct s_145a53460_0 *a1, void *a2)
                 v10 = (v10 + 1) & v4;
             }
             v24 = *(uint32_u *)&g_149fd648c;
-            if (v24 != v1 * 1392 / 100) {
+            if (__builtin_expect(!!(v24 != v1 * 1392 / 100), 0)) {
                 v25 = ctz32(v23);
                 v26 = v1 << 4;
                 *(uint8_t *)(((char *)(v11)) + v25) = v9;
@@ -209,7 +209,7 @@ void sub_145a53640(uint32_t a1)
         } while (v4 != v6);
     }
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(((uint64_t)(v1))); return;
         }
         return;

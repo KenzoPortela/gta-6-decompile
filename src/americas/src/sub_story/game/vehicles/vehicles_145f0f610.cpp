@@ -16,9 +16,9 @@ int8_t class_146618490::vf4(struct s_145f0f610_1 *a2)
         return 0;
     }
     v2 = v1->f0x100_f32;
-    if (v2 >= this->f0x10_f32) {
+    if (__builtin_expect(!!(v2 >= this->f0x10_f32), 1)) {
         v3 = this->f0x14_f32;
-        if (0.0f > v3) {
+        if (__builtin_expect(!!(0.0f > v3), 0)) {
             return 1;
         }
         return v3 >= v2;

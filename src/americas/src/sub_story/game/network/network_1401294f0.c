@@ -13,7 +13,7 @@ void sub_1401294f0(void *a1, void *a2, void *a3)
     uint64_t v2, v4, v6, v7, v8, v11, v12, v20, v21, v22, v23, v25, v28;
     struct s_1401294f0_32 *v3;
     void *v5, *v9, *v19, *v26;
-    uint32_t v10, v13, v16, v17, v27;
+    int32_t v10, v13, v16, v17, v27;
     uint8_t v14, v15, v24;
     struct s_1401294f0_42 *v18;
     uint64_t local_f8;
@@ -95,7 +95,7 @@ void sub_1401294f0(void *a1, void *a2, void *a3)
         v22 = 0;
         v23 = v7 + 56;
         do {
-            if (v22 >= *(uint32_u *)(v9 + (uint64_t)*(uint8_t *)(*(uint64_u *)&g_14a943ab0 + 1) * 0x2d78 + 0x2d1c)) {
+            if (__builtin_expect(!!(v22 >= *(uint32_u *)(v9 + (uint64_t)*(uint8_t *)(*(uint64_u *)&g_14a943ab0 + 1) * 0x2d78 + 0x2d1c)), 0)) {
                 v24 = 0;
             } else {
                 v25 = (uint64_t)*(uint8_t *)(*(uint64_u *)&g_14a943ab0 + 1) * 0x2d78 + (uint64_t)v19;

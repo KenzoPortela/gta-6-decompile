@@ -49,8 +49,8 @@ int32_t class_146472a20__vf3(uint64_t a1, struct s_1435fb690_1 *a2, uint8_t a3, 
                 v1 = 0;
                 return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
             }
-            v8 = v4->f0x4c0_16;
             v9 = (void *)v4->f0x4b8_64;
+            v8 = v4->f0x4c0_16;
             v10 = (void *)v5->f0x18_64;
             v11 = 0;
             do {
@@ -126,7 +126,7 @@ int32_t class_146472a20__vf3(uint64_t a1, struct s_1435fb690_1 *a2, uint8_t a3, 
         v29 = a2->f0x20_32;
         if (v29 != 0) {
             v1 = ((uint64_t)a2 & 0xffffffffffffff00) | 1;
-            if (v29 == v28->f0x4_32) {
+            if (__builtin_expect(!!(v29 == v28->f0x4_32), 0)) {
                 return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
             }
         }

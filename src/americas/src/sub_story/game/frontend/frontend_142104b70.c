@@ -6,12 +6,12 @@
 
 int32_t class_14664a6b0__vf4(void)
 {
-    int8_t v1;
+    uint8_t v1;
     uint8_t v2;
     uint32_t v3;
 
     v1 = *(uint8_t *)(sub_144eb0860() + 341);
-    if ((v1 & 0x10) != 0) {
+    if (__builtin_expect(!!((v1 & 0x10) != 0), 0)) {
         v2 = *(uint8_t *)(sub_145073c10() + 3055) ^ 1;
     } else {
         v2 = 0;

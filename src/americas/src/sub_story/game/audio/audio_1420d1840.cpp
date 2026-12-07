@@ -18,8 +18,8 @@ int32_t class_1465f7a60::vf6(void *a2)
     v1 = this->f0x7e_8;
     v2 = v1;
     v3 = this->f0xb4_16;
-    if (a2 == NULL) {
-        if (v3 != 0xffff) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
+        if (__builtin_expect(!!(v3 != 0xffff), 0)) {
             v4 = *(ptr_u *)&g_14ab73aa0;
             if (v4 == NULL) {
                 v5 = 0;

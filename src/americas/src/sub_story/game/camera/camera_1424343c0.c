@@ -18,7 +18,7 @@ int32_t sub_1424343c0(uint64_t a1, uint8_t a2, struct s_1424343c0_2 *a3)
     int32_t v5, v7;
     struct s_1424343c0_33 *v9;
 
-    if ((((a3 == NULL) | ~a2) & 1) != 0) {
+    if (__builtin_expect(!!((((a3 == NULL) | ~a2) & 1) != 0), 1)) {
         return 0;
     }
     v1 = (rsi & 0xffffffffffffff00) | 1;
@@ -27,7 +27,7 @@ int32_t sub_1424343c0(uint64_t a1, uint8_t a2, struct s_1424343c0_2 *a3)
     }
     v2 = a3->f0x9c_32;
     v3 = (struct s_1424343c0_32 *)sub_144da10f0(v2);
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = v3->f0x190_64;
         if ((v4 >> 60) & 1) {
             v5 = v3->f0x188_32;

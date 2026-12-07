@@ -36,7 +36,7 @@ void class_146705a30::sub_140632ff0()
         this->f0x1c8_8 = 1;
         v1 = (struct s_140632ff0_32 *)this->f0x8_64;
     }
-    if (v1->f0xf8_32 == 0 || v1->f0xfc_32 == 0) {
+    if (__builtin_expect(!!(v1->f0xf8_32 == 0 || v1->f0xfc_32 == 0), 1)) {
         return;
     }
     v6 = *(uint64_u *)&g_14abbb908;

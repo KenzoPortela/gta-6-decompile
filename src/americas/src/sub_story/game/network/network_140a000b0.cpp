@@ -34,7 +34,7 @@ __regs_t class_1463935d0::vf4()
     } else {
         rax = VCALL(v8, 4)(v8,   &v9);
     }
-    if (as_f32((uint32_t)v4) > as_f32((uint32_t)v2)) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v4) > as_f32((uint32_t)v2)), 0)) {
         v10 = as_f32((uint32_t)v9) * this->f0x2c_f32;
         ((float (*)(FD_ANYARGS))logf)(as_f32((uint32_t)v4) - as_f32((uint32_t)v2) + this->f0x28_f32,   &v11);
         rax = __clobbered_rax;

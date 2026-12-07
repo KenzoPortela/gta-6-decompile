@@ -10,7 +10,7 @@ int8_t sub_140f64a00(uint32_t a1, uint32_t a2)
     uint32_t v3;
 
     v1 = (struct s_140f64a00_32 *)sub_1450da490(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = v1->f0x864_32;

@@ -16,8 +16,8 @@ int32_t sub_14321ad20(struct s_14321ad20_0 *a1)
     uint64_t local_10;
 
     v1 = (struct s_14321ad20_32 *)a1->f0x0_64;
-    v2 = *(uint64_u *)&g_14abce178;
     v3 = v1->f0x0_64;
+    v2 = *(uint64_u *)&g_14abce178;
     local_10 = v3;
     if (((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1) {
         v4 = *(uint64_u *)&g_14abce1e8;
@@ -28,7 +28,7 @@ int32_t sub_14321ad20(struct s_14321ad20_0 *a1)
         }
     }
     v6 = v1->f0x8_32;
-    if (v6 == 0) {
+    if (__builtin_expect(!!(v6 == 0), 0)) {
         v7 = 0;
     } else {
         v8 = *(ptr_u *)&g_148012858;

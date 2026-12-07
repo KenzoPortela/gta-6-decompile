@@ -10,7 +10,7 @@ int8_t sub_1420586f0(struct s_1420586f0_0 *a1)
     struct s_1420586f0_32 *v1;
     uint16_t v2;
 
-    if ((uint8_t)sub_1412eb9e0(a1->f0x10_32) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1412eb9e0(a1->f0x10_32) == 0), 0)) {
         v1 = (struct s_1420586f0_32 *)a1->f0x0_64;
         if (v1 != NULL) {
             v2 = v1->f0x30_16;

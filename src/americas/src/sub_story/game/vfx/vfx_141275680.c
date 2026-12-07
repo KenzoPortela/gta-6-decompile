@@ -8,7 +8,7 @@ void *sub_141275680(struct s_141275680_0 *a1, uint64_t a2)
     uint32_t v1, v6, v13, v14;
     void *v2, *v3, *v7, *v9, *v10;
     uint64_t v4, v5, v11, v12, v15;
-    int32_t v8;
+    uint32_t v8;
 
     if (a2 == 0) {
         return NULL;

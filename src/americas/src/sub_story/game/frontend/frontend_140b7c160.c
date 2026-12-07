@@ -22,7 +22,7 @@ void sub_140b7c190(struct s_140b7c190_0 *a1, uint32_t a2)
 {
     uint32_t v1;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = a2 | 2;
         ((void (*)(FD_ANYARGS))sub_140ba38e0)(a1, (uint8_t)v1);
         a1->f0x50_32 = v1;

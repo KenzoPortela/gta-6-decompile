@@ -9,7 +9,7 @@
 
 void sub_1443cb3c0(struct class_1465f7340 *a1, uint64_t a2)
 {
-    uint8_t v1, v2;
+    int8_t v1, v2;
     void *v3, *v6, *v7, *v8, *v11;
     uint64_t v4, v10, v12, v13, v14;
     uint32_t v5, v9, v15, v16;
@@ -62,7 +62,7 @@ void sub_1443cb3c0(struct class_1465f7340 *a1, uint64_t a2)
             v15 = *(uint32_u *)v8;
         }
         v16 = v15 - 1;
-        if (v16 != (uint32_t)v10) {
+        if (__builtin_expect(!!(v16 != (uint32_t)v10), 0)) {
             *(uint64_u *)v13 = *(uint64_u *)(v11 + ((uint64_t)v16 << 3) + 8);
         }
         *(uint32_u *)v8 = v16;

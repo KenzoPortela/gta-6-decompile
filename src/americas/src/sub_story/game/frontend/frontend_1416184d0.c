@@ -45,8 +45,8 @@ uint64_t sub_1416184d0(struct s_1416184d0_0 *a1, uint32_t a2, struct s_1416184d0
     v5 = *(ptr_u *)&g_1499ab228;
     v6 = ((uint64_t)a3 - v5->f0x0_64) / v5->f0x8_32;
     v7 = (*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
-    v8 = v7 < 0xfffe0000 ? v7 + 0x20000 : (v6 & 0x1ffff) | 0x20000;
     v9 = v5->f0x20_64;
+    v8 = v7 < 0xfffe0000 ? v7 + 0x20000 : (v6 & 0x1ffff) | 0x20000;
     v10 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
     v11 = v8 & 0x1ffff;
     v12 = v8 & 0xfffe0000;
@@ -70,7 +70,7 @@ uint64_t sub_1416184d0(struct s_1416184d0_0 *a1, uint32_t a2, struct s_1416184d0
 void sub_141618650(struct s_141618650_0 *a1)
 {
     sub_1403f9200(a1);
-    if (a1->f0x444_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x444_32 != 0), 0)) {
         sub_140255b70();
         a1->f0x444_32 = 0;
     }

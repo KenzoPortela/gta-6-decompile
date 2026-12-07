@@ -31,7 +31,7 @@ void sub_1420ccf30(void *a1)
     }
     v4 = *(ptr_u *)&g_14ab7f6e0;
     v5 = v3 & 0x7fff;
-    if ((~*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & v4->f0x30_32) != 0) {
+    if (__builtin_expect(!!((~*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & v4->f0x30_32) != 0), 0)) {
         return;
     }
     v6 = (void *)v4->f0x0_64;

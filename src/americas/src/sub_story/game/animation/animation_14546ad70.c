@@ -23,7 +23,7 @@ void sub_14546ad70(struct s_14546ad70_0 *a1)
     uint128_t local_68;
 
     v1 = a1->f0x40_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 1.0f / (float)(int64_t)(uint64_t)v1;
         v3 = 0;
         v4 = 0;
@@ -58,7 +58,7 @@ void sub_14546ad70(struct s_14546ad70_0 *a1)
             v13 = (void *)a1 + 32;
             v14 = v11;
             while (*(uint64_u *)v13 != v8) {
-                if (v14 == 8) {
+                if (__builtin_expect(!!(v14 == 8), 0)) {
                     v13 = v12;
                     break;
                 }
@@ -66,13 +66,13 @@ void sub_14546ad70(struct s_14546ad70_0 *a1)
                 v14 = v14 - 8;
             }
             if ((uint64_t)v13 == (uint64_t)&a1->f0x20_64 + v11) {
-                a1->f0x10_64 = a1->f0x20_64;
                 v10 = *(uint64_u *)&g_14ab7ef38;
+                a1->f0x10_64 = a1->f0x20_64;
             } else {
                 v15 = (uint32_t)(((uint64_t)v13 - (uint64_t)&a1->f0x20_64) >> 3);
                 if (v15 == -1) {
-                    a1->f0x10_64 = a1->f0x20_64;
                     v10 = *(uint64_u *)&g_14ab7ef38;
+                    a1->f0x10_64 = a1->f0x20_64;
                 } else {
                     a1->f0x10_64 = *(uint64_u *)((void *)a1 + ((uint64_t)((v15 + 1) % v1) << 3) + 32);
                     v10 = *(uint64_u *)&g_14ab7ef38;

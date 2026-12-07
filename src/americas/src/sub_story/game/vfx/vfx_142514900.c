@@ -44,7 +44,7 @@ int32_t sub_142514900(struct s_142514900_0 *a1)
                 v13 = *(ptr_u *)(a1->f0x38_64 + (v11 << 3));
                 if (v13 == NULL) goto continue_b25;
                 v14 = v13->f0x10_f32;
-                if (v14 == v10 || (0.0f > v14 && v13->f0x14_8 == 0)) {
+                if (__builtin_expect(!!(v14 == v10 || (0.0f > v14 && v13->f0x14_8 == 0)), 1)) {
                     if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 4))(v13)   != 0) {
                         v15 = 1e-6f;
                     } else {
@@ -92,7 +92,7 @@ int32_t sub_142514aa0(struct s_142514aa0_0 *a1)
     uint8_t v1;
     uint32_t v2;
 
-    if (a1->f0x8_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x8_32 != 0), 0)) {
         return 0;
     }
     v1 = a1->f0x14_8;

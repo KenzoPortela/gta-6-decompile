@@ -16,7 +16,7 @@ void sub_141cbc4d0(struct s_141cbc4d0_0 *a1, uint32_t a2, uint32_t a3)
     v3 = (void *)sub_144d9c140(4, v2);
     v4 = (uint64_t)a3 << 2;
     memcpy(v3, v1, v4);
-    if (a3 != a2) {
+    if (__builtin_expect(!!(a3 != a2), 0)) {
         v5 = concat256_128(__clobbered_ymm4h, __clobbered_xmm4);
         v6 = v_eq32x8(v5, v5);
         v7 = v2 - v4 - 4;
@@ -38,7 +38,7 @@ void sub_141cbc4d0(struct s_141cbc4d0_0 *a1, uint32_t a2, uint32_t a3)
             v11 = v12;
         } while (v8 != v11);
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xa_16 = a2;

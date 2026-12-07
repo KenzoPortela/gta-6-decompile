@@ -12,13 +12,13 @@ void sub_1454b8e30(struct s_1454b8e30_0 *a1, struct class_14663e700 *a2)
     uint32_t v6;
 
     v1 = a1->f0x40_64 + a1->f0x28_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     for (;;) {
         v2 = a1->f0x28_64;
         v3 = v1 - 1;
-        if ((((int64_t)v3 > -1) & (v2 <= v3)) != 0) {
+        if (__builtin_expect(!!((((int64_t)v3 > -1) & (v2 <= v3)) != 0), 1)) {
             v4 = (void *)a1 + 40;
         } else {
             v4 = (void *)a1 + 40;

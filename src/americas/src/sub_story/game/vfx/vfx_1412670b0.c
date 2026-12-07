@@ -23,7 +23,7 @@ void *sub_1412670f0(void *a1)
     void *v1;
 
     v1 = (void *)sub_1409404a0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return sub_141267110();
     }
     return v1;

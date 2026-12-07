@@ -9,7 +9,7 @@ int8_t sub_142141ce0(struct s_142141ce0_0 *a1)
     uint8_t v1;
     struct s_142141ce0_32 *v2;
 
-    if ((uint8_t)sub_140f0f500(a1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140f0f500(a1) == 0), 0)) {
         v1 = 0;
     } else {
         v2 = (struct s_142141ce0_32 *)a1->f0x10_64;

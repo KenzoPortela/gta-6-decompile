@@ -76,7 +76,7 @@ void sub_145b3c4b0(struct s_141bcc4e0_0 *a1, struct s_145b3c4b0_1 *a2, void *a3)
     void *v3;
 
     sub_141bcc4e0(a1, a2, a3);
-    if (a2->f0x10_8 == 1) {
+    if (__builtin_expect(!!(a2->f0x10_8 == 1), 0)) {
         v1 = a2->f0xc_32;
         v2 = (uint64_t)(v1 >> 4) * 1168 + a2->f0x0_64 + (uint64_t)(v1 & 0xf) * 72;
         *(uint32_u *)(v2 + 16) = *(uint32_u *)a3;

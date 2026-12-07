@@ -34,9 +34,9 @@ int8_t sub_1407ce710(void)
 {
     uint64_t v1;
 
-    if (*(uint8_t *)&g_14abbe2e0 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14abbe2e0 == 0), 1)) {
         v1 = sub_144f7b6a0();
-        if ((uint8_t)v1 == 0) {
+        if (__builtin_expect(!!((uint8_t)v1 == 0), 1)) {
             return (*(uint8_t *)&g_14abbe2e1 ^ 1) & *(uint8_t *)&g_14aa552d0;
         }
     }

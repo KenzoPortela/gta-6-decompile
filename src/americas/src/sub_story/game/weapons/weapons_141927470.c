@@ -20,12 +20,12 @@ void sub_141927470(struct s_141927470_0 *a1, uint64_t a2)
     for (;;) {
         if (*(uint64_u *)(v2 + (v3 << 3)) == a2) break;
         v3 = v3 + 1;
-        if (v1 == v3) {
+        if (__builtin_expect(!!(v1 == v3), 1)) {
             return;
         }
     }
     v4 = (uint32_t)v1 - 1;
-    if (v4 > (uint16_t)v3) {
+    if (__builtin_expect(!!(v4 > (uint16_t)v3), 0)) {
         for (;;) {
             v5 = a1->f0x20_64 + (v3 << 3);
             *(uint64_u *)v5 = *(uint64_u *)(v5 + 8);

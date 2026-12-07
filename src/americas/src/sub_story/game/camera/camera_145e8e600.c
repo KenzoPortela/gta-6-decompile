@@ -21,7 +21,7 @@ int8_t sub_145e8e600(uint64_t a1, struct s_145e8e600_1 *a2, uint64_t a3, uint64_
     *(uint32_u *)&local_28[16] = v1;
     *(uint32_u *)&local_28[20] = 0x3f000000;
     v2 = sub_140352630(local_28, a2->f0x90_64, &local_2c, a4);
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
         v3 = 1;
         if (a2->f0x9c_f32 + as_f32(local_2c) > a2->f0x68_f32) {
             return v3;

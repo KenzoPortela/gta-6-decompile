@@ -13,7 +13,7 @@ uint64_t sub_140ee2010(void *a1)
     v1 = *(uint64_u *)*(uint64_u *)a1;
     v2 = *(uint64_u *)&g_14abce178;
     local_8 = v1;
-    if (((v2 + 0x1fffff >= v1) & (v2 <= v1)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= v1) & (v2 <= v1)) == 1), 0)) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)&local_8 - v3;
         if (((v4 > 0xffffff) | ((uint64_t)&local_8 < v3)) == 0) {
@@ -36,7 +36,7 @@ uint64_t sub_140ee20a0(struct s_140ee20a0_0 *a1)
     uint16_t v4, v12, v15, v17;
     void *v5, *v6, *v9, *v11, *v16;
     uint64_t v7, v18;
-    int32_t v23;
+    uint32_t v23;
 
     v1 = a1->f0x28_32;
     if (v1 == -1) {

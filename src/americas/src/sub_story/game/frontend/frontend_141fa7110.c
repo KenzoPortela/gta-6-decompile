@@ -23,7 +23,7 @@ uint64_t sub_141fa7110(struct s_141fa7110_0 *a1)
     v2 = v1->f0x8_8;
     v3 = v2;
     if (*(uint32_u *)&g_149c3a8f0 == 0) {
-        if (v2 == 0) {
+        if (__builtin_expect(!!(v2 == 0), 0)) {
             sub_1455db994();
             v4 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
             v3 = v4->f0x8_8;

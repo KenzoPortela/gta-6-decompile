@@ -15,7 +15,7 @@ uint64_t sub_141c878c0(uint64_t a1, int32_t a2, uint8_t a3, uint8_t a4)
         v4 = v3 | 0x10000000;
     } else {
         v4 = v1 & 0x8000000;
-        if (((uint8_t)a1 & 4) != 0) {
+        if (__builtin_expect(!!(((uint8_t)a1 & 4) != 0), 0)) {
             v4 = v4 | 0x10000000;
         }
     }

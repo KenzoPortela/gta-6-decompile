@@ -13,7 +13,7 @@ int32_t sub_141482200(struct s_141482200_0 *a1)
     uint64_t v3;
     uint32_t local_14;
 
-    if (a1->f0x0_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x0_64 != 0), 0)) {
         sub_144f16940((void *)a1 + 112, &local_14);
         if ((~local_14 & 0xfffffff) == 0) {
             v1 = (struct s_141482200_32 *)a1->f0x0_64;

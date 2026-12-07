@@ -13,7 +13,7 @@ void sub_141065fc0(struct s_140ce8180_0 *a1)
     uint64_t v4, v7, v9;
     bool v10;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     sub_141066090(a1);

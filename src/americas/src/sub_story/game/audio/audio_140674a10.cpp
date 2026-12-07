@@ -60,7 +60,7 @@ void class_14651c9a0::sub_140674ad0()
     struct class_14651c9a0 *self = this;
     uint32_t v1;
 
-    if (self->f0x9a0_32 != 0) {
+    if (__builtin_expect(!!(self->f0x9a0_32 != 0), 0)) {
         v1 = atomic_add32((uint64_t)&self->f0x9a0_32, 0x80000000);
         if (v1 != 0) {
             sub_1401784d0(((void *)(self->f0x9a8_64)));

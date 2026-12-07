@@ -26,7 +26,7 @@ void sub_142bcc250(uint32_t a1)
     uint64_t v3;
     struct s_14020f260_0 *v5;
 
-    if (a1 == 4) {
+    if (__builtin_expect(!!(a1 == 4), 1)) {
         sub_142bcc2e0(); return;
     }
     if (a1 != 8) {

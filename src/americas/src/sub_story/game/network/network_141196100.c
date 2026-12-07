@@ -29,7 +29,7 @@ int32_t sub_141196120(uint64_t a1)
     v6 = sub_14039d770(a1);
     v7 = (uint64_t)((uint32_t)v3 != 0) << 2;
     v8 = (uint32_t)v1 == 0 ? (uint32_t)(v7 + 24) : (uint32_t)(v7 + 28);
-    if ((uint32_t)v2 == 2) {
+    if (__builtin_expect(!!((uint32_t)v2 == 2), 1)) {
         v9 = v8 + 4;
     } else if ((uint32_t)v2 == 1) {
         v9 = v8 + 8;
@@ -39,7 +39,7 @@ int32_t sub_141196120(uint64_t a1)
     v10 = (uint32_t)v4 == 0 ? (uint32_t)v9 : (uint32_t)(v9 + 4);
     v11 = (uint32_t)v5 == 0 ? v10 : v10 + 4;
     v12 = (uint32_t)v6 == 0 ? v11 : v11 + 4;
-    if ((a1 >> 26) & 1) {
+    if (__builtin_expect(!!((a1 >> 26) & 1), 0)) {
         v13 = ((uint32_t)a1 & 0x18000000) == 0 ? v12 : v12 + 4;
     } else {
         v13 = v12;

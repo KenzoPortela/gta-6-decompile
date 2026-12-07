@@ -17,8 +17,8 @@ void sub_1420b87d0(struct s_1420b87d0_0 *a1, void *a2, void *a3)
         a1->f0xb8e_8 = v1 == (uint64_t)a3;
         a1->f0xa92_8 = 1;
         if (v1 == (uint64_t)a3) {
-            a1->f0xb90_32 = a1->f0xb94_32;
             a1->f0xb94_32 = *(uint32_u *)&g_14abbef40;
+            a1->f0xb90_32 = a1->f0xb94_32;
             local_38 = *(uint128_t *)(a3 + 112);
             sub_144dc3790(&local_38, &local_28);
             v2 = v_fsub32x4(*(uint128_t *)a2, local_28);

@@ -84,7 +84,7 @@ uint64_t sub_144785dc0(struct s_144ed4bc0_0 *a1, struct s_1448b6010_0 *a2, uint3
     uint64_t local_10;
 
     v1 = sub_144ed4bb0(a1, a3, a5, &local_10);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         return v1;
     }
     return ((uint64_t)(sub_1448b6010(a2, ((struct s_140004ce0_1 *)(local_10)))));
@@ -96,7 +96,7 @@ uint64_t sub_144785e00(struct s_144785e50_0 *a1, struct s_1448b5fb0_0 *a2, uint3
     uint64_t local_10;
 
     v1 = sub_144785e40(a1, a3, a5, &local_10);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         return v1;
     }
     return ((uint64_t)(sub_1448b5fb0(a2, ((struct s_140202200_35 *)(local_10)))));
@@ -116,7 +116,7 @@ int8_t sub_144785e50(struct s_144785e50_0 *a1, uint32_t a2, uint64_t a3, void *a
     uint8_t local_48[32];
 
     v1 = a1->f0x18_8;
-    if ((v1 & 4) != 0) {
+    if (__builtin_expect(!!((v1 & 4) != 0), 1)) {
         sub_144dc9d50(((struct s_140034d40_0 *)(a1->f0x10_64)), ((struct s_144dc9d50_1 *)(local_48)), a2, 21);
         v2 = (uint64_t)local_48;
         v3 = a3;
@@ -129,7 +129,7 @@ int8_t sub_144785e50(struct s_144785e50_0 *a1, uint32_t a2, uint64_t a3, void *a
         v3 = a3;
     }
     v4 = *(ptr_u *)v2;
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         a3 = v3;
         return sub_144785ee0(a1, a2, a3, a4);
     }
@@ -156,7 +156,7 @@ int8_t sub_144785ee0(struct s_144785ee0_0 *a1, uint32_t a2, uint32_t a3, void *a
     v4 = v2 != 0;
     v5 = v3 != 0;
     v6 = (int16_t)v1->f0x2a_16 < 0;
-    if (a3 != 2) {
+    if (__builtin_expect(!!(a3 != 2), 1)) {
         v7 = v4 & v5 & v6;
         if (a3 == 1) {
             if (v7 == 0) {
@@ -501,7 +501,7 @@ void sub_144786640(uint32_t a1, struct s_144e28fc0_0 *a2, uint64_t a3, void *a4)
         *(ptr_u *)a4 = ((char *)(v2)) + 8;
         ((fn_t)*(uint64_u *)&g_149e460c8)(&g_149e460b0, *(uint32_u *)v2, *(uint32_u *)(((char *)(v2)) + 4), a3); return;
     }
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 1)) {
         v3 = *(ptr_u *)a4;
         v4 = *(uint32_u *)v3;
         *(ptr_u *)a4 = ((char *)(v3)) + 4;

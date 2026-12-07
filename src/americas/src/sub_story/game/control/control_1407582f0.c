@@ -13,7 +13,7 @@ void *sub_1407582f0(struct s_1407582f0_0 *a1, void *a2)
     uint128_t local_68;
     uint64_t local_58;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 1)) {
         v1 = *(uint128_t *)a2;
         v2 = 3.4028235e38f;
         v3 = (void *)a1;

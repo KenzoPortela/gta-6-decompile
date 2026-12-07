@@ -8,7 +8,7 @@ int32_t class_146626010::vf8()
 {
     uint64_t v1, v2;
 
-    if (this->f0x24_32 != 0) {
+    if (__builtin_expect(!!(this->f0x24_32 != 0), 1)) {
         v1 = 0;
         v2 = 0;
         for (;;) {

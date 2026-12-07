@@ -15,7 +15,7 @@ void sub_145f33ea0(void *a1, void *a2, uint32_t a3)
 
     v1 = *(uint128_t *)a2;
     v2 = a3 - 1;
-    if (v2 < 5) {
+    if (__builtin_expect(!!(v2 < 5), 0)) {
         switch ((uint64_t)v2) {
         case 0:
             v3 = v_fmul32x4(v1, u128(0x3f22f9833f22f983, 0x3f22f9833f22f983));

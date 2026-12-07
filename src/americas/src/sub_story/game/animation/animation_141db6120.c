@@ -68,7 +68,7 @@ void sub_141db6120(uint32_t a1, uint32_t a2)
         v22 = v20 - 1;
         v23 = v19 & v22;
         v24 = *(uint32_u *)(v21 + (v23 << 3));
-        if (v24 != v15) {
+        if (__builtin_expect(!!(v24 != v15), 0)) {
             if (v24 != 0x1ffff) {
                 v25 = (void *)(v21 + 8);
                 for (;;) {
@@ -80,8 +80,8 @@ void sub_141db6120(uint32_t a1, uint32_t a2)
             }
             v27 = (void *)(v21 + (v23 << 3));
             if (v16->f0x4_32 == v20 * 75 / 100) goto continue_b26;
-            *(uint32_u *)v27 = v15;
             v16->f0x4_32 = v16->f0x4_32 + 1;
+            *(uint32_u *)v27 = v15;
             v28 = v16->f0x0_32;
             if (v28 != (uint32_t)v23) {
                 do {
@@ -120,7 +120,7 @@ void sub_141db6330(struct s_141db6330_0 *a1, uint32_t a2)
 {
     void *v1, *v23, *v24, *v25, *v31;
     uint32_t v2, v3, v26, v27, v28, v29;
-    uint64_t v4, v6, v11, v14, v15, v17, v19, v20, v30;
+    int64_t v4, v6, v11, v14, v15, v17, v19, v20, v30;
     uint128_t v5, v9;
     v256_t v7, v8, v10, v12, v13, v16, v18, v21, v22;
 
@@ -129,8 +129,8 @@ void sub_141db6330(struct s_141db6330_0 *a1, uint32_t a2)
     v3 = a2 > 32 ? a2 : 32;
     v4 = sub_144d9c140(4, (uint64_t)v3 << 3);
     v5 = v_eq32x4(__clobbered_xmm4, __clobbered_xmm4);
-    a1->f0x8_64 = v4;
     a1->f0x0_32 = v3;
+    a1->f0x8_64 = v4;
     v6 = ((uint64_t)v3 + 7) & 0xfffffffffffffff8;
     v7 = zext256_64((uint64_t)v3 - 1);
     v8 = v_shuffle64x4(v7, v7, 0, 0, 0, 0);
@@ -187,11 +187,11 @@ void sub_141db6330(struct s_141db6330_0 *a1, uint32_t a2)
     do {
         v26 = *(uint32_u *)v25;
         if (v26 == 0x1ffff) goto continue_b23;
+        v29 = a1->f0x0_32 - 1;
         v27 = ((v26 >> 16) ^ v26) * 0x85ebca6b;
         v28 = ((v27 >> 13) ^ v27) * 0xc2b2ae35;
-        v29 = a1->f0x0_32 - 1;
         v30 = ((v28 >> 16) ^ v28) & v29;
-        if (*(uint32_u *)(v4 + (v30 << 3)) != 0x1ffff) {
+        if (__builtin_expect(!!(*(uint32_u *)(v4 + (v30 << 3)) != 0x1ffff), 0)) {
             for (;;) {
                 v30 = (uint32_t)(((uint64_t)v24 + (v30 << 3) - v4) >> 3) & v29;
                 if (*(uint32_u *)(v4 + (v30 << 3)) == 0x1ffff) break;

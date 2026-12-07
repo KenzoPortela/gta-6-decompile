@@ -18,7 +18,7 @@ uint64_t sub_1422c32f0(struct s_1422c32f0_0 *a1)
     v2 = v1->f0x8_32;
     v3 = v1->f0x10_32;
     v4 = v2 != 0;
-    if (((v3 != 0) & v4) != 1) {
+    if (__builtin_expect(!!(((v3 != 0) & v4) != 1), 0)) {
         v5 = (void *)((rax & 0xffffffffffffff00) | v4);
         v1->f0x10_32 = 0;
         return (uint64_t)v5;

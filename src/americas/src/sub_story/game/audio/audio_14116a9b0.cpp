@@ -5,7 +5,7 @@
 
 struct class_1463b7310 *class_1463b7310::vf0(uint32_t a2)
 {
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 128);
     }
     return this;

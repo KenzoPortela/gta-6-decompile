@@ -14,7 +14,7 @@ uint64_t sub_14054efb0(void *a1)
     v1 = *(ptr_u *)&g_14abbe8c8;
     v2 = (void *)(((uint64_t)a1 - v1->f0x0_64) / v1->f0x8_32);
     v3 = *(uint32_u *)&g_14a4a0c5c;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         return (uint64_t)v2;
     }
     v4 = (uint32_t)(uint64_t)v2 & 0x1ffff;
@@ -26,7 +26,7 @@ uint64_t sub_14054efb0(void *a1)
         v8 = (void *)g_14a4a0c60 + (uint64_t)v2;
         if (*(uint32_u *)v8 == v7) break;
         v2 = v2 + 4;
-        if (v5 == (uint64_t)v2) {
+        if (__builtin_expect(!!(v5 == (uint64_t)v2), 1)) {
             return (uint64_t)v2;
         }
     }

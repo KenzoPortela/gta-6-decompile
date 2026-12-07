@@ -26,7 +26,7 @@ void sub_144ebb050(struct s_144ebb050_0 *a1)
     do {
         v4 = *(uint64_u *)v3;
         v5 = *(uint32_u *)&local_444[1056];
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 1)) {
             v6 = (uint64_t)local_444;
             v7 = (int64_t)v5 << 3;
             do {

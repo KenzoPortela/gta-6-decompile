@@ -10,8 +10,8 @@ void sub_1440a9f00(struct s_1440aa030_0 *a1, void *a2, uint32_t a3, uint32_t a4,
     uint64_t v2;
     uint8_t local_88[96];
 
-    v1 = *(uint128_t *)a5;
     *(uint64_u *)&local_88[48] = 0;
+    v1 = *(uint128_t *)a5;
     *(uint64_u *)&local_88[56] = 0x3f80000000000000;
     *(uint128_t *)&local_88[64] = 0;
     *(uint64_u *)&local_88[80] = 0x3f8000003f800000;

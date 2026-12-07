@@ -36,7 +36,7 @@ void sub_145467580(void)
             for (;;) {
                 if (v8 != NULL) {
                     if (v6 != v8->f0x0_32) goto continue_1454675b0;
-                    if (v8->f0x8_32 == 0) {
+                    if (__builtin_expect(!!(v8->f0x8_32 == 0), 1)) {
                         sub_144fefc30((void *)v8 + 4);
                         v9 = *(uint32_u *)&g_14abcd880;
                         if (v9 == 0) {
@@ -54,7 +54,7 @@ void sub_145467580(void)
                                             v4 = v9;
                                             goto L_b20;
                                         }
-                                        if (v6 == v12->f0x0_32) {
+                                        if (__builtin_expect(!!(v6 == v12->f0x0_32), 0)) {
                                             v10 = (void *)v11 + 16;
                                             v11 = v12;
                                             break;

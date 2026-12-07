@@ -32,7 +32,7 @@ void sub_140b7d280(struct s_140b7d280_0 *a1)
 
     v1 = (struct s_140b7d280_32 *)a1->f0x8_64;
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = ((uint64_t)v2 << 5) + (uint64_t)v1;
         do {
             v4 = (void *)v1->f0x18_64;

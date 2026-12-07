@@ -23,8 +23,8 @@ void sub_144ee0430(struct s_144ee0430_0 *a1, struct s_144ee0430_1 *a2, uint8_t a
         v5 = (struct s_144ee0430_34 *)a2->f0x10_64;
         v6 = v5->f0x8_32;
     } else {
-        v5 = (struct s_144ee0430_34 *)a2->f0x10_64;
         v6 = (v1->f0xa_32 & 0x7fffff) * 3;
+        v5 = (struct s_144ee0430_34 *)a2->f0x10_64;
     }
     v7 = (struct s_144ee0430_35 *)v2->f0x40_64;
     v8 = v7->f0x138_32;
@@ -40,7 +40,7 @@ void sub_144ee0430(struct s_144ee0430_0 *a1, struct s_144ee0430_1 *a2, uint8_t a
     if (!v4) {
         v10 = 1;
     }
-    if (v10 == 0) {
+    if (__builtin_expect(!!(v10 == 0), 0)) {
         a1->f0x10_64 = v5->f0x18_64;
         v11 = (v5->f0xc_16 & 0xfff) == 2 ? (uint32_t)57 : 42;
     } else {

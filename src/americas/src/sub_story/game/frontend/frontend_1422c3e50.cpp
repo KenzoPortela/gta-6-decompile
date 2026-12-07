@@ -140,8 +140,8 @@ void class_1461a87a0::vf63(uint64_t a2)
         v12 = ((uint64_t)(((struct class_146528770 *)((struct class_146528770 *)this))->sub_140593e30()));
         v9 = v_fdiv32x4((uint128_t)*(uint64_u *)v12, (uint128_t)this->f0x188_64);
         if ((v11 & 3) != 0) {
-            *(uint32_u *)local_2198 = 0;
             *(uint32_u *)&local_2188[16] = 0;
+            *(uint32_u *)local_2198 = 0;
             *(uint128_t *)local_2188 = 0;
             *(uint128_u *)&local_2188[24] = 0;
             *(uint64_u *)&local_2198[8] = 0;

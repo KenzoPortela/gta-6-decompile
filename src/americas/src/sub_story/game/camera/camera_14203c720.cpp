@@ -26,7 +26,7 @@ int8_t class_14647d4b0::vf1(struct s_140150d50_32 *a2, uint64_t a3)
     uint8_t local_38[32];
 
     sub_1402106a0(((char *)((void *)this)) + 16, ((void *)(a3)));
-    if (this->f0xc_8 == 1) {
+    if (__builtin_expect(!!(this->f0xc_8 == 1), 0)) {
         v1 = (struct s_14203c720_33 *)sub_144f96a30(a2->f0x80_64);
         if (v1 == NULL) {
             return 0 & 1;

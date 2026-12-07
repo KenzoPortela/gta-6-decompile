@@ -15,7 +15,7 @@ int32_t sub_142114ff0(struct s_142114ff0_0 *a1)
     uint64_t v6;
 
     v1 = (struct s_142114ff0_33 *)sub_14518cf60(*(uint32_u *)(a1->f0x18_64 + 156));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = v1->f0x24_32;
@@ -38,7 +38,7 @@ int32_t sub_142114ff0(struct s_142114ff0_0 *a1)
             v4 = v1->f0x24_32;
         }
         v8 = v3 + 1;
-        if (v8 >= v4) {
+        if (__builtin_expect(!!(v8 >= v4), 1)) {
             return 0;
         }
         v3 = v8;

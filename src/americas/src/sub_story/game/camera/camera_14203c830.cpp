@@ -21,7 +21,7 @@ int8_t class_1465d1590::vf1(struct s_14002dec0_36 *a2, void *a3)
     struct s_14203c830_34 *v10, *v14, *v22;
 
     v1 = (struct s_14203c830_32 *)sub_144f96a30(a2->f0x80_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         sub_1402106a0(((char *)((void *)this)) + 8, a3);
         return 1;
     }
@@ -80,7 +80,7 @@ int8_t class_1465d1590::vf1(struct s_14002dec0_36 *a2, void *a3)
             return 1;
         }
     }
-    if (v7) {
+    if (__builtin_expect(!!(v7), 0)) {
         v6 = v5;
     }
     v18 = *(uint32_u *)v6;

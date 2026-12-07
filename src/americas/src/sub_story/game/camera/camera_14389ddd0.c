@@ -28,7 +28,7 @@ void sub_14389ddd0(uint32_t a1, uint64_t a2)
     v4 = (uint32_t)((a2 - v3->f0x0_64) / v3->f0x8_32) & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000;
     v6 = v2->f0x28c_32;
-    if (v6 == v2->f0x288_32) {
+    if (__builtin_expect(!!(v6 == v2->f0x288_32), 0)) {
         v7 = (v6 > 1 ? v6 >> 1 : 1) + v6;
         v8 = sub_144d9c140(4, (uint64_t)v7 << 2);
         v9 = v2->f0x28c_32;

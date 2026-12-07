@@ -46,8 +46,8 @@ uint64_t sub_1438046e0(struct s_1438046e0_0 *a1, void *a2, void *a3)
         v9 = (struct s_1438046e0_34 *)sub_14019bad0(*(uint32_u *)(v4 + v6));
         if (v9 == NULL) goto continue_b15;
         local_9c = 0;
-        local_98 = *(uint128_t *)a2;
         v10 = (void *)v9->f0x18_64;
+        local_98 = *(uint128_t *)a2;
         if (v10 != NULL) {
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 8))(v10, &local_98)   != 0) goto continue_b15;
             v11 = (void *)v9->f0x18_64;

@@ -25,13 +25,13 @@ void *sub_144ed5b60(uint64_t a1, uint32_t a2, uint32_t a3)
 
     v1 = (struct s_144ed5b60_32 *)sub_144ed5c10(a1);
     if (v1 != NULL) {
-        if (a2 != 0) {
+        if (__builtin_expect(!!(a2 != 0), 0)) {
             v2 = *(ptr_u *)&g_1499f7748;
             if (v2 != NULL) {
                 v3 = (struct s_144ed5b60_33 *)sub_141421c80(v2, a2);
                 if (v3 != NULL && v3->f0x19_8 == 1) {
                     v4 = (struct s_144ed5b60_34 *)sub_142e614d0(v3->f0x2c_32, v3->f0x30_64, v1->f0x20_32);
-                    if (v4 != NULL) {
+                    if (__builtin_expect(!!(v4 != NULL), 0)) {
                         if ((int32_t)a3 >= 0) {
                             v5 = v4->f0xc_32;
                             if (v5 > (int32_t)a3) {

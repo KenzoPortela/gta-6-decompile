@@ -26,7 +26,7 @@ int8_t class_1463968e0::vf10(uint64_t a2)
             v5 = ((char *)(v1)) + v7;
             if (*(uint64_u *)v5 == a2) break;
             v7 = v7 + 8;
-            if (v3 == v7) {
+            if (__builtin_expect(!!(v3 == v7), 1)) {
                 v5 = v4;
                 sub_141032270(((struct s_14056f380_0 *)(((char *)((void *)this)) + 8)), v5, v4);
                 return a2 != 0;

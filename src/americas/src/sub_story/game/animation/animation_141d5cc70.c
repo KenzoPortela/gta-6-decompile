@@ -50,7 +50,7 @@ void sub_141d5cc70(uint32_t a1)
             v18 = (void *)(v5 + v17 * 144);
             v19 = *(uint128_t *)v18;
             v20 = movemask8x16(v_select8x16(v19, v_neg8x16(v19), v19) & v_ne8x16(v19, 0));
-            if (v20 == 0) {
+            if (__builtin_expect(!!(v20 == 0), 0)) {
                 for (;;) {
                     v17 = ((uint32_t)v17 + 1) & v7;
                     v18 = (void *)(v5 + v17 * 144);

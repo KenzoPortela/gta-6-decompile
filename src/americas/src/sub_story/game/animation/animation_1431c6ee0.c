@@ -15,7 +15,7 @@ void sub_1431c6ee0(struct s_1431c6ee0_0 *a1)
 
     v1 = a1->f0x8_32;
     v2 = (void *)a1->f0x10_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = v2;

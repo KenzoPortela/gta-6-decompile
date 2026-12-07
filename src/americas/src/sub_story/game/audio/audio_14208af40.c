@@ -47,7 +47,7 @@ void sub_14208af40(uint64_t a1, uint64_t a2, uint8_t a3)
     v1 = a2 >> 48;
     v2 = (uint32_t)(uint16_t)a2 << 4;
     v3 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + v2;
-    if (*(uint16_u *)(v3 + 8) != (uint16_t)(a2 >> 16)) {
+    if (__builtin_expect(!!(*(uint16_u *)(v3 + 8) != (uint16_t)(a2 >> 16)), 0)) {
         v4 = 0;
     } else {
         v5 = *(ptr_u *)v3;
@@ -69,7 +69,7 @@ void sub_14208af40(uint64_t a1, uint64_t a2, uint8_t a3)
                     v4 = 0;
                 } else {
                     v8 = *(ptr_u *)(v6->f0x70_64 + ((uint64_t)v7 << 3));
-                    if (v8 == NULL) {
+                    if (__builtin_expect(!!(v8 == NULL), 1)) {
                         v4 = 0;
                     } else {
                         VCALL(v8, 9)(v8, v1 != 0xffff ? v1 : 0,   &v4);

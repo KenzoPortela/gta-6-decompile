@@ -27,7 +27,7 @@ void sub_141cd42c0(struct s_141cd42c0_0 *a1)
     struct s_141cd42c0_32 *v9;
 
     v1 = a1->f0x8_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
         a1->f0x8_64 = 0;
     }
@@ -114,7 +114,7 @@ struct s_141cd4480_0 *sub_141cd4480(struct s_141cd4480_0 *a1, uint32_t a2)
 
 struct s_141cd44c0_0 *sub_141cd44c0(struct s_141cd44c0_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v7, v8, v19;
     void *v3, *v5, *v10, *v13, *v15, *v17;
     struct s_141cd44c0_32 *v4;
@@ -188,7 +188,7 @@ struct s_141cd44c0_0 *sub_141cd44c0(struct s_141cd44c0_0 *a1)
 
 struct s_141cd46a0_0 *sub_141cd46a0(struct s_141cd46a0_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v7, v8, v19;
     void *v3, *v5, *v10, *v13, *v15, *v17;
     struct s_141cd46a0_32 *v4;
@@ -262,7 +262,7 @@ struct s_141cd46a0_0 *sub_141cd46a0(struct s_141cd46a0_0 *a1)
 
 struct s_141cd4880_0 *sub_141cd4880(struct s_141cd4880_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v7, v8, v19;
     void *v3, *v5, *v10, *v13, *v15, *v17;
     struct s_141cd4880_32 *v4;
@@ -336,7 +336,7 @@ struct s_141cd4880_0 *sub_141cd4880(struct s_141cd4880_0 *a1)
 
 struct s_141cd4a70_0 *sub_141cd4a70(struct s_141cd4a70_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v7, v8, v19;
     void *v3, *v5, *v10, *v13, *v15, *v17;
     struct s_141cd4a70_32 *v4;
@@ -562,15 +562,15 @@ struct class_1461fe2f0 *class_1461fe2f0::ctor()
 
 struct class_1461fe2f0 *class_1461fe2f0::ctor_2(uint32_t a2)
 {
-    uint32_t v1, v2, v3, v6, v7, v9;
+    int32_t v1, v2, v3, v6, v7, v9;
     uint64_t v4, v5, v8, v14;
     struct s_141cd50b0_32 *v10, *v12;
     void *v11, *v15;
     uint128_t v13;
 
     this->vt = ((struct class_1461fe2f0_vtbl *)((void *)&g_1461fe2f0));
-    this->f0x8_32 = a2;
     v1 = a2 / 1365 + 1;
+    this->f0x8_32 = a2;
     v2 = a2 * 0xfcffcffd < 0x300301;
     v3 = v1 - v2;
     this->f0x20_32 = v3;
@@ -578,7 +578,7 @@ struct class_1461fe2f0 *class_1461fe2f0::ctor_2(uint32_t a2)
     this->f0x18_64 = v4;
     v5 = sub_144f97130(v3 << 4);
     this->f0x10_64 = v5;
-    if (v1 == v2) {
+    if (__builtin_expect(!!(v1 == v2), 1)) {
         return this;
     }
     v6 = a2;

@@ -11,7 +11,7 @@ uint64_t class_146568c90::vf14(uint64_t a2, uint32_t a3)
 {
     struct s_145a4ee90_32 *v1;
 
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         if (a3 != 1) {
             if (a3 != 2) {
                 return 0xffffffff;

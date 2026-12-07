@@ -16,7 +16,7 @@ struct s_14059d210_1 *sub_14059d210(struct s_14059d210_0 *a1, struct s_14059d210
     struct s_14059d210_34 *v6;
 
     v1 = (struct s_14059d210_32 *)a1->f0x50_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = (struct s_14059d210_33 *)VCALL(a1, 3)(a1);
         v3 = v2->f0x10_32;
         v4 = v2->f0x14_32;

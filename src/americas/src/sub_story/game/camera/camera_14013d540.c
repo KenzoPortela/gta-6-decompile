@@ -20,7 +20,7 @@ void sub_14013d540(struct class_1465f7e20 *a1, uint16_t a2, void *a3)
         return;
     }
     if ((uint8_t)sub_144fffa50((void *)a1 + 540, 3) != 0) {
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
         }
         *(uint32_u *)local_30 = 0x6000030;

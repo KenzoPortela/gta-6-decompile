@@ -32,8 +32,8 @@ uint64_t class_1463c4720::vf178(struct s_140001550_33 *a2, struct s_140001550_33
     v1 = *(uint128_u *)local_60;
     *(uint64_u *)&local_8c[20] = *(uint64_u *)&local_60[16];
     v2 = *(uint64_u *)&local_60[24];
-    *(uint128_u *)&local_8c[4] = v1;
     *(uint64_u *)&local_8c[28] = v2;
+    *(uint128_u *)&local_8c[4] = v1;
     v3 = a2->f0x4_32;
     a2->f0x4_32 = v3 + 1;
     v4 = ((char *)((void *)a2)) + (uint64_t)v3 * 48;
@@ -77,8 +77,8 @@ uint64_t class_1463c6900::vf178(struct s_140001550_33 *a2, struct s_140001550_33
     v1 = *(uint128_u *)local_60;
     *(uint64_u *)&local_8c[20] = *(uint64_u *)&local_60[16];
     v2 = *(uint64_u *)&local_60[24];
-    *(uint128_u *)&local_8c[4] = v1;
     *(uint64_u *)&local_8c[28] = v2;
+    *(uint128_u *)&local_8c[4] = v1;
     v3 = a2->f0x4_32;
     a2->f0x4_32 = v3 + 1;
     v4 = ((char *)((void *)a2)) + (uint64_t)v3 * 48;
@@ -132,8 +132,8 @@ uint64_t class_1463c2af0::vf178(struct s_140001550_33 *a2, struct s_140001550_33
     v1 = *(uint128_u *)local_70;
     *(uint64_u *)&local_9c[20] = *(uint64_u *)&local_70[16];
     v2 = *(uint64_u *)&local_70[24];
-    *(uint128_u *)&local_9c[4] = v1;
     *(uint64_u *)&local_9c[28] = v2;
+    *(uint128_u *)&local_9c[4] = v1;
     v3 = a2->f0x4_32;
     a2->f0x4_32 = v3 + 1;
     v4 = ((char *)((void *)a2)) + (uint64_t)v3 * 48;
@@ -593,7 +593,7 @@ uint64_t class_1463c2af0::vf178(struct s_140001550_33 *a2, struct s_140001550_33
     *(uint8_t *)(((char *)(v124)) + 48) = 1;
     v125 = (struct s_140a534e0_32 *)this->f0x290_64;
     v126 = v125->f0x151_8;
-    if (v126 != 0) {
+    if (__builtin_expect(!!(v126 != 0), 0)) {
         v127 = ((char *)((void *)a2)) + 8;
         *(uint64_u *)&local_70[40] = v125->f0xe0_64;
         v128 = 0;
@@ -629,8 +629,8 @@ uint64_t class_1463c2af0::vf178(struct s_140001550_33 *a2, struct s_140001550_33
     v135 = *(uint128_u *)local_70;
     *(uint64_u *)&local_9c[20] = *(uint64_u *)&local_70[16];
     v136 = *(uint64_u *)&local_70[24];
-    *(uint128_u *)&local_9c[4] = v135;
     *(uint64_u *)&local_9c[28] = v136;
+    *(uint128_u *)&local_9c[4] = v135;
     v137 = a3->f0x4_32;
     a3->f0x4_32 = v137 + 1;
     v138 = ((char *)((void *)a3)) + (uint64_t)v137 * 48;

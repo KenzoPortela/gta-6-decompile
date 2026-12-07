@@ -11,7 +11,7 @@
 uint64_t sub_143e20c70(struct s_143e20c70_0 *a1, void *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint8_t a6, uint8_t a7)
 {
     uint8_t v1, v2;
-    uint64_t v3, v5, v6, v7, v9, v10, v11, v12, v14, v15, v16, v17;
+    int64_t v3, v5, v6, v7, v9, v10, v11, v12, v14, v15, v16, v17;
     void *v4, *v13;
     struct s_143e20c70_32 *v8;
 
@@ -23,14 +23,7 @@ uint64_t sub_143e20c70(struct s_143e20c70_0 *a1, void *a2, uint64_t a3, uint64_t
     v6 = (-a4 & (a4 + v3 + 39)) - v3;
     v7 = (v5 + v6 + 1023) & 0xfffffffffffffc00;
     sub_140004b40(v4);
-    if (v7 < 0xf801) {
-        v8 = (struct s_143e20c70_32 *)sub_143e20e10(a1, v7);
-        if (v8 == NULL) {
-            v9 = 0;
-            sub_144d9dab0(v4);
-            return v9;
-        }
-    } else {
+    if (!(v7 < 0xf801)) {
         v10 = (v7 + 0xffff) & 0xffffffffffff0000;
         v8 = (struct s_143e20c70_32 *)sub_14209e230(v10);
         if (v8 == NULL) {
@@ -41,6 +34,13 @@ uint64_t sub_143e20c70(struct s_143e20c70_0 *a1, void *a2, uint64_t a3, uint64_t
         sub_143e20dd0(v8, v10);
         v11 = atomic_add64((uint64_t)&a1->f0x460_64, v10);
         v12 = atomic_add64((uint64_t)&a1->f0x490_64, 1);
+    } else {
+        v8 = (struct s_143e20c70_32 *)sub_143e20e10(a1, v7);
+        if (v8 == NULL) {
+            v9 = 0;
+            sub_144d9dab0(v4);
+            return v9;
+        }
     }
     memset(v8, 0, v7);
     v8->f0x8_64 = v2 == 0 ? v5 : v5 | 2;
@@ -86,8 +86,8 @@ void *sub_143e20e10(struct s_143e20e10_0 *a1, uint64_t a2)
     uint64_t v2, v3, v6, v7;
     struct s_143e20e10_32 *v5;
 
-    v1 = (void *)a1 + 64;
     v2 = a2 >> 10;
+    v1 = (void *)a1 + 64;
     for (;;) {
         v3 = v2;
         do {

@@ -11,7 +11,7 @@ float sub_14541e760(uint128_t a1, float a2, uint128_t a3, float a4, uint32_t a5,
     v2 = as_f32((uint32_t)a3) - a2;
     v3 = as_f32((uint32_t)a1) - a2;
     v4 = (uint32_t)v_fcmp_une32x4(insert128(a1, as_u32(v3), 0, 32), 0) & (uint32_t)v_fcmp_une32x4(insert128(a3, as_u32(v2), 0, 32), 0);
-    if (a6 != 0) {
+    if (__builtin_expect(!!(a6 != 0), 0)) {
         if ((v4 & 1) == 0) {
             v5 = 0.0f;
         } else {

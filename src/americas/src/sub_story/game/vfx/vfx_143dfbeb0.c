@@ -51,7 +51,7 @@ void sub_143dfbeb0(struct s_143dfbeb0_0 *a1, uint32_t a2, uint32_t a3, struct s_
     local_60 = (uint64_t)a4;
     v6 = NULL;
     do {
-        if (v4->f0x30_32 != 0) {
+        if (__builtin_expect(!!(v4->f0x30_32 != 0), 1)) {
             v7 = 0;
             v8 = 0;
             do {
@@ -149,7 +149,7 @@ void sub_143dfbeb0(struct s_143dfbeb0_0 *a1, uint32_t a2, uint32_t a3, struct s_
         v4 = (struct s_143dfbeb0_32 *)v4->f0x20_64;
     } while (v4 != NULL);
     v19 = (void *)a5;
-    if (v19 != NULL) {
+    if (__builtin_expect(!!(v19 != NULL), 0)) {
         *(ptr_u *)v19 = v6;
     }
     if (v6 != NULL) {
@@ -177,7 +177,7 @@ int8_t sub_143dfc2d0(uint64_t a1, uint32_t a2, struct s_143dfc2d0_2 *a3, uint32_
         v1 = 0;
         for (;;) {
             v7 = *(ptr_u *)((void *)a3 + v4 + 40);
-            if (v7 == NULL) {
+            if (__builtin_expect(!!(v7 == NULL), 0)) {
                 if (((uint32_t)(a1 >> ((uint8_t)v5 & 0x3f)) & 7) == 6) goto continue_143dfc458;
                 return v1 & 1;
             }
@@ -218,7 +218,7 @@ int8_t sub_143dfc2d0(uint64_t a1, uint32_t a2, struct s_143dfc2d0_2 *a3, uint32_
             }
         continue_143dfc458:
             v1 = v6 >= v2;
-            if (v6 != v2) {
+            if (__builtin_expect(!!(v6 != v2), 0)) {
                 v4 = v4 + v3;
                 v5 = v5 + 3;
                 v6 = v6 + 1;

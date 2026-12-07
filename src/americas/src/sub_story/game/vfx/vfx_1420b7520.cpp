@@ -16,10 +16,10 @@ void *class_1465c2670::vf1(void *a2)
     } else {
         v1 = (void *)this->f0x8_64;
     }
-    v2 = *(uint32_u *)v1;
     v3 = ((uint64_t)this->f0x24_32 << 3) + this->f0x28_64;
+    v2 = *(uint32_u *)v1;
     for (;;) {
-        if (v3 == this->f0x28_64) {
+        if (__builtin_expect(!!(v3 == this->f0x28_64), 0)) {
             *(uint32_u *)a2 = v2;
             break;
         }

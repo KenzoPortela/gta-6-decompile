@@ -31,7 +31,7 @@ uint128_t class_1462f9b60::vf3(struct s_1400016d0_33 *a2, uint8_t a3)
     } else {
         v3 = sub_142232cf0(v1, (uint32_t)(v2 - 1) * *(uint32_u *)&g_14a02e1d4);
     }
-    if (this->f0x44_8 != 0 || (uint32_t)v3 >= (uint32_t)v2) {
+    if (__builtin_expect(!!(this->f0x44_8 != 0 || (uint32_t)v3 >= (uint32_t)v2), 1)) {
         this->f0x44_8 = 1;
         if (a3 != 0) {
             this->sub_142822090(a2);

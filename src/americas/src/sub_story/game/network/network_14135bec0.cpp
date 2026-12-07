@@ -81,9 +81,9 @@ struct s_14135bfe0_0 *sub_14135bfe0(struct s_14135bfe0_0 *a1, struct class_1463f
     a1->f0x0_32 = a2->f0x8_32;
     *(uint128_u *)&a1->f0x8_32 = 0;
     v1 = a2->f0x14_32;
-    if (v1 != 0) {
-        v2 = (void *)a2->f0x18_64;
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v3 = (uint64_t)v1 << 2;
+        v2 = (void *)a2->f0x18_64;
         v4 = (void *)sub_144d9c140(4, v3);
         a1->f0x10_64 = (uint64_t)v4;
         if (v4 == NULL) {

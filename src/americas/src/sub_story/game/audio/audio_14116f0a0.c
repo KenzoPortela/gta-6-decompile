@@ -7,7 +7,7 @@
 
 void sub_14116f0a0(struct s_14116f0a0_0 *a1, uint32_t a2)
 {
-    if (a1->f0x10_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x10_32 != 0), 0)) {
         a1->f0x1d_8 = 0;
         sub_14116f0d0(a1, a2);
         a1->f0x10_32 = 0;

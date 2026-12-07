@@ -15,7 +15,7 @@ uint64_t sub_140d8f3e0(void *a1, uint32_t a2)
     void *v5, *v6, *v12, *v13;
     uint64_t v7, v8, v14, v15;
     struct s_140d8f3e0_34 *v10;
-    int32_t v11;
+    uint32_t v11;
 
     v1 = (struct s_140d8f3e0_32 *)sub_144e68150(a2);
     if (v1 == NULL) {

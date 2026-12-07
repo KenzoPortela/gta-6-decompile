@@ -17,7 +17,7 @@ int8_t class_1464766d0::vf5()
 
     v1 = (struct s_140676d30_32 *)this->f0x10_64;
     v2 = ((uint64_t)(sub_144db7a60(v1)));
-    if (v2 == 0 || v1 == NULL) {
+    if (__builtin_expect(!!(v2 == 0 || v1 == NULL), 0)) {
         return 0;
     }
     v3 = (struct s_140676d30_33 *)v1->f0x10_64;

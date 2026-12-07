@@ -24,7 +24,7 @@ int32_t class_14665ade0::vf28()
     sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = this->f0x1f4_f32;
     if (v1 > 0.0f) {
-        if (this->f0xd8_f32 >= v1) {
+        if (__builtin_expect(!!(this->f0xd8_f32 >= v1), 0)) {
             v2 = 1;
             sub_144ecf9b0();
             return v2;
@@ -66,7 +66,7 @@ void sub_1411c60d0(struct class_14665ade0 *a1)
 void sub_1411c6130(struct s_1411c6130_0 *a1, void *a2)
 {
     if (a1->f0x8_64 != 0) {
-        if ((uint8_t)sub_1411c6170(a1) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1411c6170(a1) != 0), 0)) {
             ((fn_t)a1->f0x8_64)(a2); return;
         }
     }
@@ -80,8 +80,8 @@ int8_t sub_1411c6170(void *a1)
     int32_t v4, v7;
 
     v1 = *(uint32_u *)a1;
-    if (v1 != 0) {
-        if ((uint8_t)sub_144db7770(v1) == 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
+        if (__builtin_expect(!!((uint8_t)sub_144db7770(v1) == 0), 1)) {
             return 0;
         }
     }

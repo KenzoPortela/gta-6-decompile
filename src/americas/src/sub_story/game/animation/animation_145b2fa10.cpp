@@ -29,9 +29,9 @@ int32_t class_1465a4880::vf27(int32_t a2, uint32_t a3)
 {
     uint32_t v1;
 
-    if (a2 >= 0) {
+    if (__builtin_expect(!!(a2 >= 0), 0)) {
         if (a2 == 1) {
-            if (a3 == 1) {
+            if (__builtin_expect(!!(a3 == 1), 0)) {
                 sub_145b2fab0(this);
                 return 0;
             }
@@ -46,10 +46,10 @@ int32_t class_1465a4880::vf27(int32_t a2, uint32_t a3)
             return 0;
         }
         if (a2 != 2) {
-            if (a2 != 0) {
+            if (__builtin_expect(!!(a2 != 0), 0)) {
                 return 1;
             }
-            if (a3 == 2) {
+            if (__builtin_expect(!!(a3 == 2), 1)) {
                 v1 = 0;
                 this->f0xc4_8 = this->f0xc4_8 | 0x20;
                 return v1;
@@ -91,7 +91,7 @@ void sub_145b2fab0(struct class_1465a4880 *a1)
     }
     if ((uint8_t)sub_145b2fb90(v1->f0x9c_32) != 0) {
         v2 = a1->f0x4c0_8;
-        if ((v2 & 1) == 0) {
+        if (__builtin_expect(!!((v2 & 1) == 0), 1)) {
             v3 = a1->f0x4ec_8;
             if ((v3 & 1) == 0) {
                 if (((v2 & 0x20) | (v3 & 2)) != 0) {
@@ -211,7 +211,7 @@ int8_t sub_145b2fd00(struct class_1465a4880 *a1, void *a2)
 
     v1 = a1->f0x300_32;
     v2 = ((uint64_t)(sub_1450fb340(v1)));
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = a1->f0x240_32;
         v4 = *(uint128_t *)(v2 + 112);
         v5 = a1->f0x244_32;
@@ -232,7 +232,7 @@ int8_t sub_145b2fd00(struct class_1465a4880 *a1, void *a2)
     *(uint32_u *)&local_48[8] = (uint32_t)(v14 >> 64);
     v15 = *(uint128_t *)local_48;
     v16 = ((uint64_t)(sub_1450fb340(v1)));
-    if (v16 != 0) {
+    if (__builtin_expect(!!(v16 != 0), 0)) {
         v17 = a1->f0x2a0_32;
         v18 = a1->f0x2a4_32;
         v19 = a1->f0x2a8_32;
@@ -323,15 +323,15 @@ void sub_145b2fee0(struct class_1465a4880 *a1)
     a1->f0x33c_32 = v5->f0x17c_32;
     a1->f0x35c_32 = v5->f0x19c_32;
     v20 = v5->f0x1b8_8;
-    if (v20 != a1->f0x378_8) {
+    if (__builtin_expect(!!(v20 != a1->f0x378_8), 0)) {
         a1->f0x378_8 = v20;
     }
     v21 = v5->f0x1d0_32;
-    if (v21 != a1->f0x390_32) {
+    if (__builtin_expect(!!(v21 != a1->f0x390_32), 0)) {
         a1->f0x390_32 = v21;
     }
     v22 = v5->f0x1e8_8;
-    if (v22 != a1->f0x3a8_8) {
+    if (__builtin_expect(!!(v22 != a1->f0x3a8_8), 0)) {
         a1->f0x3a8_8 = v22;
     }
     v23 = v5->f0x200_32;

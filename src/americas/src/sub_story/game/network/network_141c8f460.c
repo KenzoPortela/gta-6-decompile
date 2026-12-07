@@ -13,7 +13,7 @@ void *sub_141c8f460(void *a1, void *a2, uint64_t a3)
         *(uint8_t *)v1 = 0;
         return a1;
     }
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = (int32_t)strlen(a1);
@@ -21,7 +21,7 @@ void *sub_141c8f460(void *a1, void *a2, uint64_t a3)
     v3 = *(uint8_t *)a2;
     v4 = v3;
     v1 = a1 + v2;
-    if (v3 == 0 || ~v2 + a3 == 0) {
+    if (__builtin_expect(!!(v3 == 0 || ~v2 + a3 == 0), 0)) {
         *(uint8_t *)v1 = 0;
         return a1;
     }

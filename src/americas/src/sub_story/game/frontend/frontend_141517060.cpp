@@ -35,7 +35,7 @@ void *class_14663c750::vf63(void *a2, void *a3)
         sub_14538eaf0(((struct s_140185980_3 *)(local_98)));
         v5 = *(ptr_u *)(this->f0xd0_64 + 24);
         v6 = (void *)VCALL(v5, 9)(v5,   &v7);
-        if (v6 == NULL) {
+        if (__builtin_expect(!!(v6 == NULL), 0)) {
             v8 = insert128(v7, as_u32((float)(int64_t)(uint64_t)(uint32_t)sub_141517290(*(uint32_u *)&local_118[12])), 0, 32);
             v9 = insert128(v7, as_u32((float)(int64_t)(uint64_t)(uint32_t)sub_141517290(*(uint32_u *)&local_118[8])), 0, 32);
             v10 = (float)(int64_t)(uint64_t)(uint32_t)sub_141517290(*(uint32_u *)&local_118[4]);

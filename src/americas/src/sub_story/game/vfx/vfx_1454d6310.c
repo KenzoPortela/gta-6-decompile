@@ -6,7 +6,7 @@
 int8_t sub_1454d6310(struct s_1454d6310_0 *a1)
 {
     struct s_1454d6310_32 *v1;
-    int16_t v2;
+    uint16_t v2;
     uint32_t v3;
     struct s_1454d6310_33 *v4;
 
@@ -16,7 +16,7 @@ int8_t sub_1454d6310(struct s_1454d6310_0 *a1)
         return 0;
     }
     v3 = v1->f0x34c_32;
-    if ((v3 >> 29) & 1) {
+    if (__builtin_expect(!!((v3 >> 29) & 1), 1)) {
         return 0;
     }
     if (a1->f0x118_16 != 0) {

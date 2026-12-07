@@ -9,7 +9,7 @@ int8_t class_1463f1220::vf5()
     uint8_t v2;
 
     v1 = ((uint64_t)(sub_1450c9710(this->f0x8_8)));
-    if (*(uint8_t *)(v1 + 194) == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(v1 + 194) == 1), 0)) {
         if (*(uint8_t *)(v1 + 189) != 0) {
             v2 = 1;
         } else {

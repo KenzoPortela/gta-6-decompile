@@ -26,7 +26,7 @@ void sub_1455b1b90(int32_t a1, void *a2, void *a3, void *a4, uint64_t a5)
     v9 = 0;
     v10 = 0;
     do {
-        if ((*(uint32_u *)(v7 + ((uint64_t)((uint32_t)v8 >> 5) << 2)) >> ((uint32_t)v8 & 0x1f)) & 1) {
+        if (__builtin_expect(!!((*(uint32_u *)(v7 + ((uint64_t)((uint32_t)v8 >> 5) << 2)) >> ((uint32_t)v8 & 0x1f)) & 1), 0)) {
             v11 = *(uint64_u *)a4 + (v9 << 2);
             v12 = v_fsub32x4(*(uint128_t *)(v11 + 48), v6);
             v13 = v_shuffle32x4(v_fmul32x4(v3, v12), 0, 0, 1, 2, 7);

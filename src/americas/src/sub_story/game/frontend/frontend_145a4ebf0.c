@@ -7,14 +7,14 @@ int32_t sub_145a4ebf0(void *a1)
 {
     uint64_t v1;
     uint32_t v2, v5, v7, v9, v11;
-    uint8_t v3, v12, v13, v14, v15, v16;
+    int8_t v3, v12, v13, v14, v15, v16;
     bool v4, v6, v8, v10;
     void *v17, *v18;
     uint8_t local_1c[4];
 
     v1 = VCALL(a1, 4)(a1);
     *(uint32_u *)local_1c = 0;
-    if (((int32_t (*)(FD_ANYARGS))VCALL(a1, 10))(a1, local_1c, 4)   < 1) {
+    if (__builtin_expect(!!(((int32_t (*)(FD_ANYARGS))VCALL(a1, 10))(a1, local_1c, 4)   < 1), 1)) {
         v2 = 1;
     } else {
         v3 = *(uint8_t *)local_1c;
@@ -40,7 +40,7 @@ int32_t sub_145a4ebf0(void *a1)
                     v2 = v6 ? v7 : 1;
                     goto L_b3;
                 }
-                if (v3 != 80) {
+                if (__builtin_expect(!!(v3 != 80), 0)) {
                     if (v3 == 90) goto L_145a4ee0f;
                     v2 = 1;
                     goto L_b3;

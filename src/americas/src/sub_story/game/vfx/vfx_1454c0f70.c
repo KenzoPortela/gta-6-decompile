@@ -8,20 +8,20 @@
 
 int8_t sub_1454c0f70(uint32_t a1, uint16_t a2)
 {
-    uint32_t v1, v2, v5, v6, v8, v9, v12, v13, v14, v15, v16;
+    int32_t v1, v2, v5, v6, v8, v9, v12, v13, v14, v15, v16;
     void *v3, *v10;
     bool v4;
     uint128_t v7, v11;
 
-    if (*(uint32_u *)&g_148fef11c == 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_148fef11c == 0), 0)) {
         return sub_14205df30(a2);
     }
     v1 = *(uint32_u *)&g_148fef118;
     if (v1 == 0) {
         return 0;
     }
-    v2 = a1 & 0x3fffff;
     v3 = *(ptr_u *)&g_148fef120;
+    v2 = a1 & 0x3fffff;
     v4 = v2 != 0x3fffff;
     v5 = v4 ? v2 : 0xffffffff;
     v6 = v1 - 1;
@@ -32,7 +32,7 @@ int8_t sub_1454c0f70(uint32_t a1, uint16_t a2)
         v10 = v3 + (uint64_t)v9 * 80;
         v11 = *(uint128_t *)v10;
         v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 0)) {
             v13 = (uint16_t)v12;
             for (;;) {
                 v14 = ctz32(v13);

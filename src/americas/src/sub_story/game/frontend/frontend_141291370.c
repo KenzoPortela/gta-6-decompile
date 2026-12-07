@@ -13,7 +13,7 @@ void *sub_141291370(struct s_141291390_0 *a1, uint8_t a2)
     void *v2;
 
     v1 = (struct s_141291370_32 *)sub_141291390(a1, a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = NULL;
     } else {
         v2 = (void *)v1->f0x28_64;
@@ -32,7 +32,7 @@ void *sub_141291390(struct s_141291390_0 *a1, uint8_t a2)
     if (v1 != NULL) {
         if ((a2 & 1) != 0) {
             v2 = (struct s_141291390_33 *)v1->f0x90_64;
-            if (v2 != NULL) {
+            if (__builtin_expect(!!(v2 != NULL), 0)) {
                 v3 = (void *)v2->f0x20_64;
                 if (v3 != NULL) {
                     return v3;

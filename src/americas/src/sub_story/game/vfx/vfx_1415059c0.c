@@ -16,7 +16,7 @@ void *sub_1415059c0(struct s_1415059c0_0 *a1, uint32_t a2, uint32_t a3)
         return NULL;
     }
     v1 = a1->f0x1664_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return NULL;
     }
     v2 = *(ptr_u *)&g_14aa552d8;

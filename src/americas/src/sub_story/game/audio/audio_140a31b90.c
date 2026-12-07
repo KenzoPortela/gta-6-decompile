@@ -20,7 +20,7 @@ void *sub_140a31b90(struct s_140a31b90_0 *a1)
         return NULL;
     }
     v2 = (struct s_140a31b90_32 *)sub_145097680(v1 + 5136, 0);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return NULL;
     }
     v3 = (void *)v2->f0x20_64;

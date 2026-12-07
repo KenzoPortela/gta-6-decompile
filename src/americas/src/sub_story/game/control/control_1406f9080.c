@@ -14,7 +14,7 @@ int32_t sub_1406f9080(struct s_1406f9080_0 *a1)
     void *v10, *v11;
 
     v1 = a1->f0x30_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = *(ptr_u *)&g_1499fc910;
         v3 = (uint64_t)v1 << 2;
         v4 = 0;

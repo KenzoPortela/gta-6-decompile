@@ -19,8 +19,8 @@ void sub_141dd7020(uint32_t a1, struct s_141dd7020_1 *a2, uint64_t a3)
     v1 = (struct s_1417af0a0_0 *)sub_14060bf10(a1);
     if (v1 == NULL) {
         v2 = *(uint32_u *)&g_149e25070;
-        v3 = *(ptr_u *)&g_149e25078;
         v4 = v2 << 4;
+        v3 = *(ptr_u *)&g_149e25078;
         if (v4 == 0) {
             v5 = 0;
         } else {

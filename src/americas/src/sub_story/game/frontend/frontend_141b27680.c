@@ -12,11 +12,11 @@ void *sub_141b27680(struct s_141b27680_0 *a1, uint32_t a2)
     uint64_t v2;
 
     v1 = a1->f0xc_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if (a2 == 2) {
             v2 = 0;
             for (;;) {
-                if ((uint8_t)sub_14584c750(*(uint32_u *)(*(uint64_u *)((void *)a1 + (v2 << 3) + 16) + 52)) != 0) {
+                if (__builtin_expect(!!((uint8_t)sub_14584c750(*(uint32_u *)(*(uint64_u *)((void *)a1 + (v2 << 3) + 16) + 52)) != 0), 1)) {
                     return *(ptr_u *)((void *)a1 + ((uint64_t)(uint32_t)v2 << 3) + 16);
                 }
                 v2 = v2 + 1;
@@ -43,7 +43,7 @@ void *sub_141b27680(struct s_141b27680_0 *a1, uint32_t a2)
                 return *(ptr_u *)((void *)a1 + ((uint64_t)(uint32_t)v2 << 3) + 16);
             }
             v2 = v2 + 1;
-            if (v1 == v2) {
+            if (__builtin_expect(!!(v1 == v2), 1)) {
                 return NULL;
             }
         }

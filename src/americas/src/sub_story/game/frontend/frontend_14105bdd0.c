@@ -20,16 +20,16 @@ void sub_14105bdd0(struct s_1422f9b00_0 *a1, struct s_14105bdd0_1 *a2)
     VCALL(a2, 1)(a2, &local_2c);
     sub_14105be70(&local_30);
     v1 = local_2c;
-    if (v1 == local_30) {
+    if (__builtin_expect(!!(v1 == local_30), 0)) {
         v2 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
     } else {
         sub_14105be80(&local_34);
-        if (v1 != local_34) {
+        if (__builtin_expect(!!(v1 != local_34), 1)) {
             sub_14105bea0(&local_38);
-            if (v1 != local_38) {
+            if (__builtin_expect(!!(v1 != local_38), 1)) {
                 VCALL(a2, 1)(a2, &local_3c);
                 sub_14105be90(&local_40);
-                if (local_3c != local_40) {
+                if (__builtin_expect(!!(local_3c != local_40), 1)) {
                     return;
                 }
             }

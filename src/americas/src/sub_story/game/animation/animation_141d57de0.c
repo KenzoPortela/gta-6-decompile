@@ -7,7 +7,7 @@
 void *sub_141d57de0(uint32_t a1, uint32_t a2)
 {
     struct s_141d57de0_32 *v1;
-    uint32_t v2, v4, v6, v7, v10, v12, v13, v14, v16;
+    int32_t v2, v4, v6, v7, v10, v12, v13, v14, v16;
     void *v3, *v8, *v11;
     uint128_t v5, v9;
     uint64_t v15;

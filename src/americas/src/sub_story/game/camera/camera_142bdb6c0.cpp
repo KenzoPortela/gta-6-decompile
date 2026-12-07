@@ -23,15 +23,7 @@ void class_146546020::vf4(struct class_146546020 *a2)
     *(uint128_u *)&a2->f0x18_32 = 0;
     v1 = this->f0x1c_32;
     v2 = this->f0x18_32;
-    if (((v2 == 0) & (v1 != 0)) != 1) {
-        a2->f0x18_32 = v2;
-        a2->f0x1c_32 = v1;
-        this->f0x1c_32 = 0;
-        a2->f0x20_64 = 0;
-        a2->f0x20_64 = this->f0x20_64;
-        this->f0x20_64 = 0;
-        v3 = ((char *)((void *)this)) + 24;
-    } else {
+    if (!(((v2 == 0) & (v1 != 0)) != 1)) {
         v4 = mulhi_u64((uint64_t)v1 * 100 + 74, 0x369d0369d0369d1) - 1;
         v5 = (v4 >> 1) | v4;
         v6 = (v5 >> 2) | v5;
@@ -103,6 +95,14 @@ void class_146546020::vf4(struct class_146546020 *a2)
         }
         a2->f0x1c_32 = this->f0x1c_32;
         v3 = ((char *)((void *)this)) + 28;
+    } else {
+        a2->f0x18_32 = v2;
+        a2->f0x1c_32 = v1;
+        this->f0x1c_32 = 0;
+        a2->f0x20_64 = this->f0x20_64;
+        this->f0x20_64 = 0;
+        a2->f0x20_64 = 0;
+        v3 = ((char *)((void *)this)) + 24;
     }
     *(uint32_u *)v3 = 0;
     return;

@@ -19,7 +19,7 @@ void sub_1454c3730(struct s_1454c3730_0 *a1)
         v3 = *(ptr_u *)(a1->f0x0_64 + (v2 << 3));
         if (v3->f0x751_8 != 0) goto continue_b4;
         v4 = *(uint64_u *)(v3->f0x0_64 + 128);
-        if (v4 != (uint64_t)sub_145955790) {
+        if (__builtin_expect(!!(v4 != (uint64_t)sub_145955790), 0)) {
             ((fn_t)v4)(v3);
         }
     continue_b4:

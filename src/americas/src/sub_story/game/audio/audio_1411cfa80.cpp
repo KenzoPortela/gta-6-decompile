@@ -12,7 +12,7 @@ int8_t class_146535930::vf80()
     void *v3;
     uint64_t v4;
 
-    if ((uint32_t)this->f0x155_8 - 3 < 2) {
+    if (__builtin_expect(!!((uint32_t)this->f0x155_8 - 3 < 2), 0)) {
         v1 = 0;
     } else {
         if ((this->f0x154_8 & 1) == 0) {

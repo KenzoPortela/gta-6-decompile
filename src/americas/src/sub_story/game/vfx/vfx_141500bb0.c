@@ -15,7 +15,7 @@ void sub_141500bb0(struct s_141500bb0_0 *a1, uint32_t a2, uint8_t a3, uint32_t a
     struct s_140739650_0 *v6;
 
     v1 = a5;
-    if (a2 == 4) {
+    if (__builtin_expect(!!(a2 == 4), 1)) {
         return;
     }
     v2 = (uint32_t)((rbx & 0xffffffffffffff00) | v1);

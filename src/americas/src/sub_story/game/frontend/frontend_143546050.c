@@ -16,7 +16,7 @@ int8_t sub_143546050(struct s_143546050_0 *a1)
     uint32_t v4, v9, v16, v17, v20;
     void *v5, *v6, *v12, *v13, *v21;
     struct s_143546050_34 *v10;
-    int32_t v11;
+    uint32_t v11;
     struct s_143546050_35 *v19;
     bool v24;
 

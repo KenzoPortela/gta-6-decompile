@@ -12,7 +12,7 @@ int32_t sub_14264b800(struct s_14264b800_0 *a1)
     struct s_14264b800_33 *v2;
 
     v1 = (struct s_14264b800_32 *)sub_144da6540(a1->f0x9c_32);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_14264b800_33 *)v1->f0x1078_64;
         if (v2 != NULL && v2->f0x1c0_32 == 0) {
             return sub_1450a0e20(a1, 0);

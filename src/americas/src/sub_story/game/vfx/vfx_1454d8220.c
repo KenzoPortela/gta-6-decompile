@@ -15,8 +15,8 @@ void sub_1454d8220(struct s_1454d8220_0 *a1)
 
     v1 = *(ptr_u *)(a1->f0x100_64 + 424);
     v2 = a1->f0x518_8;
-    a1->f0x518_8 = v2 & 0xef;
     v3 = a1->f0x154_32;
+    a1->f0x518_8 = v2 & 0xef;
     if (v3 == 0) {
         return;
     }

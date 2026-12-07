@@ -34,7 +34,7 @@ void sub_141a21570(struct s_141a21570_0 *a1, struct s_141a21570_1 *a2, struct s_
     v1 = (struct s_141a21570_32 *)sub_1451e6790(a2->f0x9c_32);
     v2 = a3->f0x4_32;
     sub_140019da0(v2, &local_8c);
-    if (local_8c == 0xa7c6fe59) {
+    if (__builtin_expect(!!(local_8c == 0xa7c6fe59), 0)) {
         if (v1 == NULL) goto L_b3;
     } else {
         sub_140019da0(v2, &local_90);
@@ -55,7 +55,7 @@ L_b3:
     sub_14191e6a0(a2, a4, local_68, v4, v6, v5, 0);
     v7 = (struct s_141a21740_0 *)sub_145049640(a2->f0x9c_32);
     sub_141a21740(v7, a1->f0x68_64);
-    if (a4 == NULL || a4->f0x30_8 != 3) {
+    if (__builtin_expect(!!(a4 == NULL || a4->f0x30_8 != 3), 1)) {
         return;
     }
     v8 = a4->f0x9c_32;

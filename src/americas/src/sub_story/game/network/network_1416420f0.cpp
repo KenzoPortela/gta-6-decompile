@@ -20,7 +20,7 @@ void class_1465a0740::dtor()
 
     this->vt = ((struct class_1465a0740_vtbl *)((void *)&g_1465a0740));
     v1 = this->f0xa0_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         v3 = v1;
         for (;;) {

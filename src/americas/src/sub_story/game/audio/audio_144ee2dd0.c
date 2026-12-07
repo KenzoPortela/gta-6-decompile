@@ -13,7 +13,7 @@ int8_t sub_144ee2dd0(struct s_144ee2dd0_0 *a1, uint64_t a2, uint64_t a3)
     struct s_144ee2dd0_32 *v4;
     float v5;
 
-    if ((uint8_t)sub_144ee2e60(a1->f0x40_64, 14) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144ee2e60(a1->f0x40_64, 14) == 0), 1)) {
         if ((uint16_t)a3 == 1) {
             v1 = (struct s_144ee2e80_0 *)a1->f0x10_64;
             v2 = (void *)a1->f0x18_64;

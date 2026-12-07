@@ -23,7 +23,7 @@ int32_t class_1463c9590::vf27(uint32_t a2, uint32_t a3)
             if (a3 == 1) {
                 return sub_141abd160(this);
             }
-            if (a3 == 2) {
+            if (__builtin_expect(!!(a3 == 2), 0)) {
                 sub_145827d90(this);
                 return 0;
             }
@@ -37,12 +37,12 @@ int32_t class_1463c9590::vf27(uint32_t a2, uint32_t a3)
         }
         switch ((uint64_t)a2) {
         case 0:
-            if (a3 == 2) {
+            if (__builtin_expect(!!(a3 == 2), 0)) {
                 v1 = 0;
                 this->f0xc4_8 = this->f0xc4_8 | 0x20;
                 return v1;
             }
-            if (a3 == 1) {
+            if (__builtin_expect(!!(a3 == 1), 0)) {
                 return sub_145827e20(this);
             }
             if (a3 != 0) {
@@ -50,7 +50,7 @@ int32_t class_1463c9590::vf27(uint32_t a2, uint32_t a3)
             }
             return sub_145827de0(this);
         case 1:
-            if (a3 == 2) {
+            if (__builtin_expect(!!(a3 == 2), 0)) {
                 sub_1430be750(this);
                 return 0;
             }
@@ -158,7 +158,7 @@ void sub_141abd280(struct class_1463c9590 *a1, void *a2, void *a3, uint64_t a4)
     void *v2;
 
     v1 = (struct s_141abd280_32 *)sub_1416689b0(a1->f0x2f0_32);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = *(ptr_u *)(v1->f0x90_64 + 48);
         if (v2 != NULL) {
             VCALL(v2, 1)(v2, a1, a2, a3, a4);
@@ -177,7 +177,7 @@ void sub_141abd2e0(struct class_1463c9590 *a1, struct s_141abd2e0_1 *a2)
         return;
     }
     v2 = v1->f0x3e_8;
-    if ((v2 & 4) != 0) {
+    if (__builtin_expect(!!((v2 & 4) != 0), 0)) {
         sub_1430be950(a1, a2);
         v3 = v1->f0x3e_8 & 0xfb;
         v1->f0x3e_8 = v3;
@@ -221,7 +221,7 @@ void sub_141abd380(struct s_141abd380_0 *a1, struct s_141abd380_1 *a2, uint32_t 
     uint128_t local_68;
 
     v1 = (struct s_141abd380_32 *)sub_144d9f7c0(a1->f0x9c_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     if ((v1->f0x1e06_8 & 0x40) == 0) {

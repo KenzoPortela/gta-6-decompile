@@ -26,8 +26,8 @@ struct class_146347fd0 *class_146347fd0::ctor()
     this->f0xe0_32 = 0xffffffff;
     this->f0xe4_64 = 0xbf800000bf800000;
     *(uint128_u *)(((char *)((void *)this)) + 236) = 0;
-    this->f0xfc_32 = 0;
     this->f0x100_64 = 0xbf800000bf800000;
+    this->f0xfc_32 = 0;
     this->f0x108_32 = 0;
     return this;
 }

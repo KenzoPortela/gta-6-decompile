@@ -22,7 +22,7 @@ int8_t sub_140ee6eb0(struct s_140ee6eb0_0 *a1)
     uint8_t v2;
 
     v1 = sub_140299090(a1);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v2 = 0;
     } else {
         v2 = a1->f0x4_8 == 5;

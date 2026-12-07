@@ -20,7 +20,7 @@ uint64_t class_1466315c0::vf54()
     VCALL(v2, 1)(v2, 7, "virtual Scaleform::Render::HAL::PopMask");
     v3 = this->f0x1a8_64 + this->f0x1b0_64 * 832;
     v4 = (void *)(v3 - 44);
-    if (*(uint32_u *)v4 == 0) {
+    if (__builtin_expect(!!(*(uint32_u *)v4 == 0), 1)) {
         return VCALL(v2, 2)(v2, 7);
     }
     if (((uint8_t (*)(FD_ANYARGS))this->vt->vf89__purecall)(this)   == 0) {

@@ -33,7 +33,7 @@ int32_t sub_1451d1d50(struct s_1451d1d50_0 *a1, void *a2, void *a3)
 
     v1 = (uint32_t)sub_144e92640((void *)a1 + 288, 139);
     *(uint32_u *)a3 = v1;
-    if (v1 == -1) {
+    if (__builtin_expect(!!(v1 == -1), 1)) {
         return 0;
     }
     v2 = a1->f0x28c_32;

@@ -13,12 +13,12 @@ __regs_t sub_145f29290(struct s_144ea42c0_0 *a1, struct s_145f29290_1 *a2, uint3
     uint64_t local_18;
 
     v1 = (struct s_145f29290_32 *)((int8_t (*)(FD_ANYARGS))sub_144ea3f10)(a1, a3, a5, &local_18,   &v2);
-    if ((uint8_t)(uint64_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)(uint64_t)v1 == 0), 1)) {
         return __regs(  (uint64_t)v1,   v2);
     }
     v3 = (struct s_145f29290_32 *)local_18;
     v1 = (struct s_145f29290_32 *)a2->f0x60_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((void (*)(FD_ANYARGS))sub_144ea36f0)(v1,   &v2,   &v1);
         a2->f0x60_64 = 0;
     }

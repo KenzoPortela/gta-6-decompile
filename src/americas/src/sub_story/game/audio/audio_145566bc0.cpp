@@ -14,7 +14,7 @@ uint64_t class_146209120::vf25(void *a2)
 
     v1 = (struct class_1462fc060 *)this->f0x20_64;
     v2 = (uint64_t)v1->vt->vf25;
-    if (v2 != (uint64_t)class_1462fc060__vf25) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_1462fc060__vf25), 0)) {
         v3 = ((fn_t)v2)(v1, a2);
     } else {
         v3 = class_1462fc060__vf25(v1, a2);

@@ -20,7 +20,7 @@ void sub_1458adca0(struct s_1458adca0_0 *a1)
         return;
     }
     v1 = *(uint32_u *)&g_14ab5684c;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(ptr_u *)&g_14ab56850;
         v3 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 5);
         v4 = 0;
@@ -99,7 +99,7 @@ void sub_1458ade40(uint32_t a1)
         return;
     }
     v1 = *(uint64_u *)&g_14ab56850;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     v2 = a1;

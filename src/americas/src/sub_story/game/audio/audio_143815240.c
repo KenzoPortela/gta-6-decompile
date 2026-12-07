@@ -67,7 +67,7 @@ void sub_143815240(uint32_t a1)
                                 v30 = *(uint128_t *)v29;
                                 v31 = movemask8x16(v_select8x16(v30, v_neg8x16(v30), v30) & v_ne8x16(v30, 0));
                                 v32 = v31 == 0 ? 16 : ctz32(v31);
-                                if (v23 != v24) {
+                                if (__builtin_expect(!!(v23 != v24), 1)) {
                                     if (v32 == 0) break;
                                     v33 = v26 + 0x1ffffff;
                                     v34 = v29 + 16;
@@ -137,8 +137,8 @@ void sub_143815240(uint32_t a1)
                                 v23 = (v23 + 1) & (v54 - 1);
                                 v26 = v54;
                             }
-                            v55 = v25;
                             v56 = (uint64_t)v24 * 272 + *(uint64_u *)&g_148fe6890;
+                            v55 = v25;
                             *(uint8_t *)(v55 + v56) = 128;
                             v57 = *(ptr_u *)((v55 << 4) + v56 + 24);
                             if (v57 != NULL) {

@@ -25,8 +25,8 @@ void sub_1432caa50(uint64_t a1, struct s_1432caa60_0 *a2)
 
 struct s_1432caa60_0 *sub_1432caa60(struct s_1432caa60_0 *a1)
 {
-    a1->f0x0_64 = 0x40a000003f800000;
     a1->f0x8_32 = 0;
+    a1->f0x0_64 = 0x40a000003f800000;
     *(uint128_u *)((void *)a1 + 16) = 0;
     return a1;
 }

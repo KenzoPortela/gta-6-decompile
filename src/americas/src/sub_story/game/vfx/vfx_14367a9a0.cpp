@@ -95,7 +95,7 @@ uint64_t sub_14367aab0(struct s_14367aab0_0 *a1, uint128_t a2)
     float v3;
 
     v1 = a1->f0x9_8;
-    if (a1->f0x8_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x8_8 != 1), 0)) {
         if (v1 == 0) {
             v2 = 0;
         } else {
@@ -103,7 +103,7 @@ uint64_t sub_14367aab0(struct s_14367aab0_0 *a1, uint128_t a2)
         }
     } else {
         v3 = a1->f0x0_f32;
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 1)) {
             v2 = (uint32_t)(v_fcmp_ole32x4((uint128_t)as_u32(v3), a2) & v_fcmp_ole32x4(a2, (uint128_t)a1->f0x4_32));
         } else {
             v2 = (rax & 0xffffffffffffff00) | (uint8_t)(as_f32((uint32_t)a2) >= v3);

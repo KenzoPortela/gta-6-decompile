@@ -16,7 +16,7 @@ void sub_141426910(struct s_141426910_0 *a1, struct s_145072400_1 *a2)
     void *v11;
 
     v1 = a1->f0x4_32;
-    if (v1 == a1->f0x0_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x0_32), 0)) {
         v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         v3 = (struct s_145072400_0 *)sub_144d9c140(16, (uint64_t)v2 << 7);
         v4 = a1->f0x4_32;

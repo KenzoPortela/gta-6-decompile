@@ -66,7 +66,7 @@ void sub_145a88450(void)
     *(ptr_u *)&g_149c3a8d0 = (void *)sub_144f23a80;
     *(ptr_u *)&g_149c3a8d8 = (void *)sub_144f23d90;
     v1 = *(uint64_u *)&g_149c37870;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 128);
     }
     *(uint64_u *)&g_149c37870 = 0;
@@ -77,8 +77,8 @@ void sub_145a88450(void)
     if (v2 != 0) {
         ((fn_t)v2)(&g_149c3a8a0);
     }
-    *(ptr_u *)&g_149c3a8a0 = (void *)&g_149c37870;
     *(ptr_u *)&g_149c3a8b0 = (void *)sub_140093ba0;
+    *(ptr_u *)&g_149c3a8a0 = (void *)&g_149c37870;
     *(ptr_u *)&g_149c3a8b8 = (void *)sub_1401167b0;
     *(ptr_u *)&g_149c3a8c0 = (void *)sub_140004380;
     return;
@@ -95,7 +95,7 @@ void sub_145a88520(void)
         sub_141d0c810(v2);
         sub_141d0c810(((struct s_140005030_32 *)(((char *)((void *)v2)) + 0x3008)));
     }
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     *(uint16_u *)&g_149c3787a = 2;
@@ -189,8 +189,8 @@ struct class_146567010 *class_146567010::ctor()
     this->vt = ((struct class_146567010_vtbl *)((void *)&g_146567010));
     this->f0x480_32 = 0;
     this->f0x4c0_64 = 0;
-    this->f0x4c8_32 = 0;
     this->f0x4d0_16 = 0;
+    this->f0x4c8_32 = 0;
     this->f0x4d2_16 = 0;
     this->f0x4d4_16 = 0;
     this->f0x4d6_16 = 4096;

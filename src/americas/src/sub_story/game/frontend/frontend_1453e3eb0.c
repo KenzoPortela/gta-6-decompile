@@ -21,7 +21,7 @@ void sub_1453e3eb0(struct s_1453e3eb0_0 *a1, struct s_1453e3eb0_1 *a2, void *a3)
     for (;;) {
         v2 = a1->f0x0_32;
         v3 = (struct s_1453e3eb0_32 *)a1->f0x8_64;
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 1)) {
             v4 = *(uint32_u *)a3;
             v5 = v2 - 1;
             v6 = ((v4 >> 16) ^ v4) * 0x85ebca6b;

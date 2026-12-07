@@ -16,7 +16,7 @@ int8_t class_1463e45f0::vf4()
 
     v1 = (struct s_1432c8070_32 *)this->f0x10_64;
     v2 = v1->f0x1c_32;
-    if (v2 < 2) {
+    if (__builtin_expect(!!(v2 < 2), 0)) {
         v3 = 1;
     } else {
         v4 = (struct s_1432c8070_33 *)v1->f0x20_64;

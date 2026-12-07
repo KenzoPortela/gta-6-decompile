@@ -14,7 +14,7 @@ void sub_140ae9680(struct s_140ae9680_0 *a1, int32_t a2)
         return;
     }
     sub_140ae9720(local_38, (uint32_t)a2);
-    if (a1->f0x4_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x4_32 == 0), 0)) {
         v1 = sub_145eb6370(a1);
         *(v256_u *)v1 = v256(0, 0, 0, 0);
         *(v256_u *)(v1 + 32) = v256(0, 0, 0, 0);
@@ -60,10 +60,10 @@ void sub_140ae9760(struct s_140ae9760_0 *a1, uint32_t a2)
         v4 = v2;
     } else {
         v4 = (void *)sub_144d9c140(4, ((uint64_t)v1 << 2) + 64);
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             memcpy(v4, v2, (uint32_t)v1 << 2);
         }
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             sub_144d9c130(v2);
         }
         a1->f0xa_16 = v1 + 16;

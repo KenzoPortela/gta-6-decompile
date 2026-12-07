@@ -30,7 +30,7 @@ int32_t class_1466adfa0::vf21()
     v4 = v_fsub32x4(v3, local_38);
     v5 = v_fmul32x4(v4, v4);
     v6 = (uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
-    if ((v_fcmp_olt32x4(v_shuffle32x4(v6, v6, 0, 0, 0, 0), u128(0x4a7424004a742400, 0x4a7424004a742400)) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
+    if (__builtin_expect(!!((v_fcmp_olt32x4(v_shuffle32x4(v6, v6, 0, 0, 0, 0), u128(0x4a7424004a742400, 0x4a7424004a742400)) & u128(0x8000000080000000, 0x8000000080000000)) != 0), 0)) {
         v7 = v_fsub32x4(*(uint128_t *)(((char *)((void *)this)) + 640), v3);
         v8 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);
         v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));

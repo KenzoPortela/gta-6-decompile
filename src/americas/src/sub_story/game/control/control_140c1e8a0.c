@@ -63,8 +63,8 @@ void sub_140c1e940(void)
     uint8_t v2;
 
     v1 = *(uint32_u *)&g_14a210d10;
-    if (*(uint8_t *)&g_14abbe2e0 == 0) {
-        if ((uint8_t)sub_144f7b6a0() == 0 && *(uint8_t *)&g_14abbe2e1 != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14abbe2e0 == 0), 1)) {
+        if (__builtin_expect(!!((uint8_t)sub_144f7b6a0() == 0 && *(uint8_t *)&g_14abbe2e1 != 1), 1)) {
             v2 = 0;
             goto L_b4;
         }
@@ -118,13 +118,13 @@ void sub_140c1e9b0(void)
     v7 = *(uint32_u *)&g_147c17800;
     v8 = v5 >> 1;
     *(uint32_u *)&g_147c17808 = v7;
-    if (v6 == 0) {
+    if (__builtin_expect(!!(v6 == 0), 0)) {
         *(uint8_t *)&g_147c178d8 = 0;
         v9 = v7;
         v10 = v6;
     } else {
         v11 = *(uint32_u *)&g_147c178d0;
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
             v10 = *(uint32_u *)&g_147c1780c;
         } else {
@@ -140,7 +140,7 @@ void sub_140c1e9b0(void)
         v9 = *(uint32_u *)&g_147c17808;
     }
     v13 = v9 == 0;
-    if (v13 || v9 >= v8) {
+    if (__builtin_expect(!!(v13 || v9 >= v8), 1)) {
         if (v13) {
             v14 = 0;
             v15 = 1;
@@ -166,8 +166,8 @@ L_b18:
     v19 = *(uint32_u *)&g_147c1757c << 4;
     *(uint32_u *)&g_147c1781c = v19;
     *(uint32_u *)&g_147c17818 = v18;
-    *(uint32_u *)&g_147c17824 = *(uint32_u *)&g_147c17564 * 12;
     *(uint32_u *)&g_147c17820 = v19 + v18;
+    *(uint32_u *)&g_147c17824 = *(uint32_u *)&g_147c17564 * 12;
     if (v15 == 0) {
         v20 = *(uint32_u *)&g_147c17800;
     } else {
@@ -181,8 +181,8 @@ L_b18:
     v24 = v20 == 0 ? v20 : (((uint32_t)v23->f0xc_16 & 0xfff) * v23->f0x8_32) >> 1;
     *(uint32_u *)&g_147c17828 = v24;
     v25 = *(uint32_u *)&g_147c17594 << 4;
-    *(uint32_u *)&g_147c1782c = v25;
     *(uint32_u *)&g_147c17830 = v25 + v24;
+    *(uint32_u *)&g_147c1782c = v25;
     *(uint32_u *)&g_147c17834 = *(uint32_u *)&g_147c175a0 * 12;
     return;
 }

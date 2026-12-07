@@ -12,7 +12,7 @@ void sub_141b3df70(uint32_t a1)
     struct s_141b3df70_32 *v1;
     struct s_141b3df70_33 *v2;
 
-    if ((uint8_t)sub_144e238f0(a1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e238f0(a1) == 0), 1)) {
         return;
     }
     v1 = (struct s_141b3df70_32 *)sub_144da6540(a1);

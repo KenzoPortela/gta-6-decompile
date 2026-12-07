@@ -17,7 +17,7 @@ float sub_143ef6350(struct s_143ef6350_0 *a1)
     v4 = v2->f0x4c_f32;
     v5 = v2->f0x48_f32;
     if (0.0f > v1 || !(v4 >= v5)) {
-        if (v5 > v4) {
+        if (__builtin_expect(!!(v5 > v4), 0)) {
             v6 = v4 + 1.0f;
             if (!(v4 > v3)) {
                 v7 = v3;
@@ -64,7 +64,7 @@ void *sub_143ef64c0(struct s_143ef64c0_0 *a1)
     v1 = *(uint64_u *)&g_14abce178;
     v2 = *(ptr_u *)a1->f0x0_64;
     local_10 = (uint64_t)v2;
-    if (((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1) {
+    if (__builtin_expect(!!(((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1), 1)) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)&local_10 - v3;
         if (((v4 > 0xffffff) | ((uint64_t)&local_10 < v3)) == 0) {

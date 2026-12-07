@@ -39,7 +39,7 @@ void sub_1420ca6c0(struct s_1420ca6c0_0 *a1, void *a2, void *a3, uint8_t a4)
     v7 = a1->f0x274_32;
     v8 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 0, 0, 0), *(uint128_u *)a3);
     v9 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 1, 4, 4), v_fsub32x4(v4, v2));
-    if (((uint8_t)((v7 & 0x20) >> 5) | a4) != 0) {
+    if (__builtin_expect(!!(((uint8_t)((v7 & 0x20) >> 5) | a4) != 0), 1)) {
         v10 = 96;
     } else {
         v11 = v_fmul32x4(v9, v9);

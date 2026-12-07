@@ -45,11 +45,11 @@ void sub_140bdc9d0(struct s_140bdc9d0_0 *a1, struct class_1465cf230 *a2)
 
     v1 = a1->f0x17b0_16;
     v2 = (void *)a1->f0x17a8_64;
-    if (v1 == a1->f0x17b2_16) {
+    if (__builtin_expect(!!(v1 == a1->f0x17b2_16), 0)) {
         v3 = (uint64_t)v1 << 3;
         v4 = (void *)sub_144d9c140(8, v3 + 128);
         memcpy(v4, v2, v3);
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             sub_144d9c130(((uint64_t)(v2)));
         }
         a1->f0x17b2_16 = v1 + 16;

@@ -10,7 +10,7 @@ int32_t sub_144dd3820(uint32_t a1, uint32_t a2)
     uint32_t v2;
     uint8_t v3;
 
-    if (a1 == -1) {
+    if (__builtin_expect(!!(a1 == -1), 1)) {
         return 0;
     }
     if (a1 == a2) {

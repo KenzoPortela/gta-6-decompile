@@ -9,7 +9,7 @@ int8_t class_146396a20::vf4(struct s_141237ea0_1 *a2)
     uint32_t v1;
     uint8_t v2;
 
-    if ((uint8_t)sub_141237f00(this, a2) == 0 || this->f0x8_32 != a2->f0x8_32 || this->f0xc_32 != a2->f0xc_32 || this->f0x10_32 != a2->f0x10_32) {
+    if (__builtin_expect(!!((uint8_t)sub_141237f00(this, a2) == 0 || this->f0x8_32 != a2->f0x8_32 || this->f0xc_32 != a2->f0xc_32 || this->f0x10_32 != a2->f0x10_32), 1)) {
         return 0;
     }
     v1 = this->f0x14_32;

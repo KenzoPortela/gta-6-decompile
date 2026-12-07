@@ -40,7 +40,7 @@ void sub_14110f960(void *a1, uint8_t a2)
     }
     v12 = a1 + 2780;
     v13 = *(uint32_u *)v12;
-    if (v13 == 0) {
+    if (__builtin_expect(!!(v13 == 0), 1)) {
         return;
     }
     v14 = 0;

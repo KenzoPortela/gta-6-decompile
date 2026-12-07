@@ -16,7 +16,7 @@ int8_t sub_142fcbc40(struct s_142fcbc40_0 *a1, uint8_t a2)
         return 0;
     }
     if (a2 == 0) {
-        if (a1->f0x2f8_64 == 0) {
+        if (__builtin_expect(!!(a1->f0x2f8_64 == 0), 0)) {
             return 0;
         }
     } else if (a1->f0x2f0_64 == 0) {

@@ -13,7 +13,7 @@ int8_t sub_145f291d0(struct s_144e62380_0 *a1, struct s_145f291d0_1 *a2, uint32_
     uint8_t local_9;
 
     v1 = sub_144e62330(a1, a3, a5, &local_9);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         v2 = local_9;
         a2->f0xbd_8 = v2;
         v1 = (v1 & 0xffffffffffffff00) | v2;

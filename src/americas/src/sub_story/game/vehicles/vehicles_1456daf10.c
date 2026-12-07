@@ -9,8 +9,8 @@ void sub_1456daf10(struct s_1456daf10_0 *a1, void *a2, uint64_t a3)
     uint64_t v1, v2;
 
     v1 = a1->f0x10_64;
-    if (a1->f0x8_64 > a3) {
-        if (v1 >> 1 <= a3) {
+    if (__builtin_expect(!!(a1->f0x8_64 > a3), 0)) {
+        if (__builtin_expect(!!(v1 >> 1 <= a3), 1)) {
             a1->f0x8_64 = a3;
             return;
         }
@@ -39,7 +39,7 @@ void sub_1456daf60(struct s_1456daf60_0 *a1, void *a2, uint64_t a3)
     v1 = a1->f0x0_64;
     v2 = (a3 + 3) & 0xfffffffffffffffc;
     v3 = v2 << 5;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v4 = *(ptr_u *)&g_14abcc310;
         v5 = v4->vt->vf11__purecall(v4, v1, v3);
     } else {

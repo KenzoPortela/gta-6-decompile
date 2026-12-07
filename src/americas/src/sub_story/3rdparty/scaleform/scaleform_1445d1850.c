@@ -17,7 +17,7 @@ uint64_t sub_1445d1850(struct s_1445d1850_0 *a1)
         v3 = (struct s_1445d1850_33 *)v2->f0xd0_64;
     } else {
         v3 = (struct s_1445d1850_33 *)v2->f0xd0_64;
-        if ((uint8_t)sub_1445b61f0(a1->f0xd8_64, v3) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1445b61f0(a1->f0xd8_64, v3) == 0), 1)) {
             return 0xffffffffffffffff;
         }
     }

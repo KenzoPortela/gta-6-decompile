@@ -8,11 +8,11 @@ uint64_t sub_14138cec0(uint64_t a1, uint32_t a2, uint32_t a3)
 {
     uint64_t v1, v2;
 
-    if (a2 == 0 || a3 == 0) {
+    if (__builtin_expect(!!(a2 == 0 || a3 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = sub_14138cf00(a1, a2, a3);
-        if (v2 == 0) {
+        if (__builtin_expect(!!(v2 == 0), 0)) {
             v1 = 0;
         } else {
             v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2, 0xcebcfd68)   != 0 ? v2 : 0;
@@ -44,13 +44,13 @@ void *sub_14138cf00(uint64_t a1, uint32_t a2, uint32_t a3)
     if (v2 == 0) {
         return NULL;
     }
-    v3 = v2 - 1;
     v4 = v1->f0x8_64;
+    v3 = v2 - 1;
     v5 = v3 & a2;
     v6 = (struct s_14138cf00_35 *)(v4 + (v5 << 5));
     v7 = *(uint32_u *)v6;
     v8 = v7 != 0;
-    if (((v7 == a2) | (v7 == 0)) == 0) {
+    if (__builtin_expect(!!(((v7 == a2) | (v7 == 0)) == 0), 0)) {
         v9 = (void *)(v4 + 32);
         for (;;) {
             v5 = (uint32_t)(((v5 << 5) + (uint64_t)v9 - v4) >> 5) & v3;
@@ -58,7 +58,7 @@ void *sub_14138cf00(uint64_t a1, uint32_t a2, uint32_t a3)
             v6 = (struct s_14138cf00_35 *)(v4 + v10);
             v11 = *(uint32_u *)v6;
             v12 = v11 != 0;
-            if ((v12 & (v11 != a2)) == 0) {
+            if (__builtin_expect(!!((v12 & (v11 != a2)) == 0), 1)) {
                 v8 = v12;
                 break;
             }
@@ -76,7 +76,7 @@ void *sub_14138cf00(uint64_t a1, uint32_t a2, uint32_t a3)
     v16 = v14 & a3;
     v17 = *(uint32_u *)(v15 + (v16 << 4));
     v18 = v17 != 0;
-    if (((v17 != a3) & v18) == 1) {
+    if (__builtin_expect(!!(((v17 != a3) & v18) == 1), 0)) {
         v19 = (void *)(v15 + 16);
         for (;;) {
             v16 = (uint32_t)(((v16 << 4) + (uint64_t)v19 - v15) >> 4) & v14;

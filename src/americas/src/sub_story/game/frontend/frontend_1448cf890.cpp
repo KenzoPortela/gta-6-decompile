@@ -38,7 +38,7 @@ struct class_1466938a0 *class_1466938a0::deleting_dtor(uint32_t a2)
     this->vt = ((struct class_1466938a0_vtbl *)((void *)&g_1466938a0));
     v1 = (void *)this->f0x40_64;
     v2 = this->f0x3c_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 << 5;
         do {
             VCALL(v1, 0)(v1, 0);
@@ -48,7 +48,7 @@ struct class_1466938a0 *class_1466938a0::deleting_dtor(uint32_t a2)
         v1 = (void *)this->f0x40_64;
     }
     this->f0x3c_32 = 0;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     (*(uint32_u *)((char *)(this) + 0x38)) = 0;

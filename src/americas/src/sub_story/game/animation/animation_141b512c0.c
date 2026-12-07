@@ -12,7 +12,7 @@ void sub_141b512c0(uint32_t a1, uint64_t a2, void *a3)
     void *v4, *v5;
     uint64_t v6;
 
-    if (a1 != 0x1ffff) {
+    if (__builtin_expect(!!(a1 != 0x1ffff), 0)) {
         v1 = *(ptr_u *)&g_14abbe8c8;
         v2 = a1 & 0x1ffff;
         v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));

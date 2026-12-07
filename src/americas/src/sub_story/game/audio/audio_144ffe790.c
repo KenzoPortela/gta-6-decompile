@@ -16,8 +16,8 @@ uint64_t sub_144ffe790(uint32_t a1, void *a2, uint64_t a3, uint32_t a4)
         v2 = a4;
         v3 = ((a3 + 0x651e95c4d06fbfb1) ^ v2) * 0x9ddfea08eb382d69;
         v4 = ((v3 >> 47) ^ (v2 ^ v3)) * 0x9ddfea08eb382d69;
-        v5 = a1 - 1;
         v6 = ((v4 >> 47) ^ v4) * 0x9ddfea08eb382d69;
+        v5 = a1 - 1;
         v7 = (uint8_t)v6 & 0x7f;
         v8 = v6 >> 7;
         for (;;) {
@@ -25,7 +25,7 @@ uint64_t sub_144ffe790(uint32_t a1, void *a2, uint64_t a3, uint32_t a4)
             v10 = a2 + (uint64_t)v9 * 400;
             v11 = *(uint128_t *)v10;
             v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v12 != 0) {
+            if (__builtin_expect(!!(v12 != 0), 1)) {
                 v13 = v10 + 16;
                 v14 = (uint16_t)v12;
                 do {
@@ -33,7 +33,7 @@ uint64_t sub_144ffe790(uint32_t a1, void *a2, uint64_t a3, uint32_t a4)
                     v16 = v13 + (uint64_t)v15 * 24;
                     if ((uint8_t)sub_144ea5ef0(*(uint64_u *)v16, *(uint32_u *)(v16 + 8), a3, a4) == 0) goto continue_144ffe8ff;
                     v17 = v15 | (v9 << 4);
-                    if (v17 == -1) {
+                    if (__builtin_expect(!!(v17 == -1), 0)) {
                         v1 = a1 << 4;
                         v18 = (uint64_t)(v1 >> 4) * 400 + (v1 & 0xf) * 24;
                         if (v18 == (uint64_t)(a1 & 0xfffffff) * 400) {
@@ -44,7 +44,7 @@ uint64_t sub_144ffe790(uint32_t a1, void *a2, uint64_t a3, uint32_t a4)
                         return v19;
                     }
                     v20 = a1 << 4;
-                    if (v17 == v20) {
+                    if (__builtin_expect(!!(v17 == v20), 1)) {
                         v1 = v17;
                         v18 = (uint64_t)(v1 >> 4) * 400 + (v1 & 0xf) * 24;
                         if (v18 == (uint64_t)(a1 & 0xfffffff) * 400) {
@@ -81,7 +81,7 @@ uint64_t sub_144ffe790(uint32_t a1, void *a2, uint64_t a3, uint32_t a4)
                     v14 = v22;
                 } while (v14 != 0);
             }
-            if (movemask8x16(v_select8x16(v11, v_neg8x16(v11), v11) & v_ne8x16(v11, 0)) != 0) {
+            if (__builtin_expect(!!(movemask8x16(v_select8x16(v11, v_neg8x16(v11), v11) & v_ne8x16(v11, 0)) != 0), 1)) {
                 v1 = a1 << 4;
                 break;
             }

@@ -17,24 +17,24 @@ void sub_1411fc3c0(struct s_1411fc3c0_0 *a1, struct s_1411fc3c0_1 *a2, void *a3)
 
     for (;;) {
         v1 = a1->f0x0_32;
-        if (v1 != 0) {
-            v2 = *(uint64_u *)a3;
+        if (__builtin_expect(!!(v1 != 0), 1)) {
             v3 = v1 - 1;
+            v2 = *(uint64_u *)a3;
             v4 = ((v2 >> 33) ^ v2) * 0xff51afd7ed558ccd;
             v5 = (void *)a1->f0x10_64;
             v6 = ((v4 >> 33) ^ v4) * 0xc4ceb9fe1a85ec53;
             v7 = (v6 >> 33) ^ v6;
-            v8 = (uint8_t)v7 & 0x7f;
             v9 = (v7 >> 7) & v3;
+            v8 = (uint8_t)v7 & 0x7f;
             for (;;) {
                 v10 = v5 + (uint64_t)v9 * 144;
                 v11 = *(uint128_t *)v10;
                 v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16((uint128_t)v8, (uint128_t)v8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v12 != 0) {
+                if (__builtin_expect(!!(v12 != 0), 1)) {
                     v13 = (uint16_t)v12;
                     for (;;) {
                         v14 = ctz32(v13);
-                        if (*(uint64_u *)(v10 + ((uint64_t)v14 << 3) + 16) == v2) {
+                        if (__builtin_expect(!!(*(uint64_u *)(v10 + ((uint64_t)v14 << 3) + 16) == v2), 0)) {
                             v15 = v1 << 4;
                             v16 = v14 | (v9 << 4);
                             if (v16 == v15) {
@@ -115,7 +115,7 @@ void sub_1411fc5b0(struct s_1411fc5b0_0 *a1, uint32_t a2)
     v1 = (void *)a1->f0x10_64;
     v2 = a1->f0x0_32;
     v3 = (uint32_t)sub_145503b80(a2 > 16 ? a2 : 16, 87);
-    if (v3 < 9) {
+    if (__builtin_expect(!!(v3 < 9), 0)) {
         v4 = (void *)a1 + 32;
         v5 = v3 & 0xf;
     } else {
@@ -134,7 +134,7 @@ void sub_1411fc5b0(struct s_1411fc5b0_0 *a1, uint32_t a2)
         } while (v6 != v7);
     }
     if (v2 == 0) {
-        if (((v1 == NULL) | ((uint64_t)a1 + 32 == (uint64_t)v1)) == 0) {
+        if (__builtin_expect(!!(((v1 == NULL) | ((uint64_t)a1 + 32 == (uint64_t)v1)) == 0), 1)) {
             sub_144d9c130(v1); return;
         }
         return;

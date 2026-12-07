@@ -5,7 +5,7 @@
 
 void sub_1454f92a0(struct s_1454f92a0_0 *a1, uint32_t a2, void *a3)
 {
-    int16_t v1, v4, v9;
+    uint16_t v1, v4, v9;
     uint32_t v2, v5;
     void *v3, *v7, *v10;
     uint64_t v6;
@@ -14,8 +14,8 @@ void sub_1454f92a0(struct s_1454f92a0_0 *a1, uint32_t a2, void *a3)
     v1 = a1->f0x34_16;
     v2 = a2 + 1;
     v3 = a3 + ((uint64_t)((uint32_t)(int16_t)a2 >> 5) << 2);
-    *(uint32_u *)v3 = *(uint32_u *)v3 | ((uint32_t)1 << ((uint8_t)a2 & 0x1f));
     v4 = a1->f0x32_16;
+    *(uint32_u *)v3 = *(uint32_u *)v3 | ((uint32_t)1 << ((uint8_t)a2 & 0x1f));
     v5 = (int16_t)v2 > v4 ? v2 : (uint32_t)(uint16_t)v4;
     if (v1 > (int16_t)v5) {
         v6 = (int16_t)v5;

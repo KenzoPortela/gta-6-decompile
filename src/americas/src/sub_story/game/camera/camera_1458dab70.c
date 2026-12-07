@@ -10,7 +10,7 @@ void *sub_1458dab70(struct s_1458dab70_0 *a1)
     struct s_1458dab70_33 *v2;
 
     v1 = (struct s_1458dab70_32 *)sub_144e2a320(a1->f0x9c_32);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         for (;;) {
             v2 = (struct s_1458dab70_33 *)v1->f0x28_64;
             if (v2 == NULL) {

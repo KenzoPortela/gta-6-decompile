@@ -15,7 +15,7 @@ void *sub_1420cba90(void *a1, struct s_1420cba90_1 *a2, uint32_t a3, void *a4)
     a2->f0x10_32 = local_24;
     *(uint128_t *)((void *)a2 + 32) = *(uint128_t *)a4;
     v1 = *(ptr_u *)a1;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     *(ptr_u *)a1 = a2;

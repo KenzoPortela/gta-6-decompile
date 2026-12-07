@@ -9,13 +9,13 @@
 uint64_t sub_145540e50(struct s_145540e50_0 *a1)
 {
     uint8_t v1;
-    uint32_t v2, v3;
+    int32_t v2, v3;
     struct s_145540e50_32 *v4;
     int32_t v5;
     uint64_t v6;
 
     v1 = a1->f0xfa_8;
-    if (v1 != 1) {
+    if (__builtin_expect(!!(v1 != 1), 0)) {
         v2 = (uint32_t)v1 - 5;
         if (v2 >= 2) {
             return v2;

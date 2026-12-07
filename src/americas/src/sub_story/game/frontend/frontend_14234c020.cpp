@@ -26,7 +26,7 @@ uint64_t sub_14234c020(uint64_t a1, struct class_1461bd0f0 *a2)
     sub_144fb0750(((void *)(*(uint64_u *)(((char *)((void *)a2)) + 448))));
     v1 = ((char *)((void *)a2)) + 184;
     v2 = ((struct s_14234c020_32 *)(*(ptr_u *)v1));
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = ((char *)((void *)a2)) + 152;
         local_28 = (uint64_t)v3;
         v4 = (struct s_14234c020_32 *)atomic_cas64((uint64_t)v1, (uint64_t)v2, 0);

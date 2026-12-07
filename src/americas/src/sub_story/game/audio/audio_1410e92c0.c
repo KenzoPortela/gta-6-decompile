@@ -30,7 +30,7 @@ void sub_1410e92c0(struct s_1410e92c0_0 *a1, struct s_1410e92c0_1 *a2, uint32_t 
         v6 = (v3 > 1 ? v3 >> 1 : 1) + v3;
         v5 = (void *)sub_144d9c140(8, (uint64_t)v6 << 3);
         v7 = *(uint32_u *)v2;
-        if (v7 != 0) {
+        if (__builtin_expect(!!(v7 != 0), 0)) {
             memcpy(v5, *(uint64_u *)(v1 + 8), (uint64_t)v7 << 3);
         }
         v8 = v1 + 8;
@@ -46,7 +46,7 @@ void sub_1410e92c0(struct s_1410e92c0_0 *a1, struct s_1410e92c0_1 *a2, uint32_t 
     *(ptr_u *)(v5 + ((uint64_t)(uint32_t)v4 << 3)) = a2;
     sub_140019da0(a2->f0x6b0_32, &local_6c);
     v10 = local_6c;
-    if (v10 == 0) {
+    if (__builtin_expect(!!(v10 == 0), 0)) {
         return;
     }
     if (v10 != 0x2092e6c5) {
@@ -84,13 +84,13 @@ void sub_1410e92c0(struct s_1410e92c0_0 *a1, struct s_1410e92c0_1 *a2, uint32_t 
                     do {
                         v30 = ctz32(v29);
                         if (*(uint32_u *)(v28 + (v30 << 4)) != v11) goto continue_1410e945d;
-                        v31 = v18 << 4;
                         v32 = v30 | (v24 << 4);
+                        v31 = v18 << 4;
                         if (v32 != v31) {
                             v33 = local_80;
                             v34 = v32;
                             do {
-                                if (!sub_overflow_s8(0, *(uint8_t *)(v19 + (uint64_t)(v34 >> 4) * 272 + (v34 & 0xf)))) {
+                                if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)(v19 + (uint64_t)(v34 >> 4) * 272 + (v34 & 0xf)))), 1)) {
                                     v35 = v34;
                                     v36 = v35 >> 4;
                                     v37 = v35 & 0xf;
@@ -124,9 +124,9 @@ void sub_1410e92c0(struct s_1410e92c0_0 *a1, struct s_1410e92c0_1 *a2, uint32_t 
                 *(uint8_t *)(v25 + v42) = local_74;
                 a1->f0x54_32 = a1->f0x54_32 + 1;
                 v19 = (void *)a1->f0x58_64;
-                v43 = (v24 << 4) | v42;
                 v44 = a1->f0x50_32 << 4;
-                if (v43 != v44) {
+                v43 = (v24 << 4) | v42;
+                if (__builtin_expect(!!(v43 != v44), 0)) {
                     v33 = local_80;
                     v45 = v43;
                     for (;;) {

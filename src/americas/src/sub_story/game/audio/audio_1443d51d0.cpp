@@ -12,7 +12,7 @@ uint64_t class_1465f9ee0::vf26(struct s_1402232b0_2 *a2)
     int32_t v1, v4;
     void *v2, *v5, *v9;
     int64_t v3;
-    uint32_t v6, v7, v8;
+    int32_t v6, v7, v8;
     uint64_t v10;
 
     v1 = this->f0x1d0_32;

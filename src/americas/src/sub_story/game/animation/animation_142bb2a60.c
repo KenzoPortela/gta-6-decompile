@@ -14,7 +14,7 @@ uint64_t sub_142bb2a60(struct s_142bb2a60_0 *a1)
     uint64_t v4, v5, v6, v7;
     uint64_t local_10;
 
-    if ((int32_t)a1->f0x10_32 < 0) {
+    if (__builtin_expect(!!((int32_t)a1->f0x10_32 < 0), 0)) {
         *(uint64_u *)a1->f0x0_64 = 0x7951f625ac95f4e;
     }
     v1 = (struct s_142bb2a60_32 *)a1->f0x0_64;

@@ -18,7 +18,7 @@ void *sub_1418e02c0(struct s_1418e02c0_0 *a1, void *a2, uint32_t a3, uint128_t a
         return (void *)((v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1));
     }
     v2 = a1->f0x370_32;
-    if (v2 < 1) {
+    if (__builtin_expect(!!(v2 < 1), 0)) {
         v3 = 0;
         v4 = 0;
         if (f32_lessgreater(as_f32((uint32_t)a4), 0.0f) || f32_unordered(as_f32((uint32_t)a4), 0.0f)) {
@@ -28,7 +28,7 @@ void *sub_1418e02c0(struct s_1418e02c0_0 *a1, void *a2, uint32_t a3, uint128_t a
         v1 = 0;
         return (void *)((v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1));
     }
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v5 = (uint64_t)(uint32_t)v2 * 88;
         if (f32_lessgreater(as_f32((uint32_t)a4), 0.0f) || f32_unordered(as_f32((uint32_t)a4), 0.0f)) {
             v6 = 0;
@@ -92,7 +92,7 @@ void *sub_1418e02c0(struct s_1418e02c0_0 *a1, void *a2, uint32_t a3, uint128_t a
     } else {
         v3 = v4;
     }
-    if (v2 == 1) {
+    if (__builtin_expect(!!(v2 == 1), 0)) {
         if (f32_lessgreater(as_f32((uint32_t)a4), 0.0f) || f32_unordered(as_f32((uint32_t)a4), 0.0f)) {
             v1 = (uint32_t)(v_fcmp_olt32x4(0, v4) & v_fcmp_olt32x4(a4, insert128(v3, as_u32(as_f32((uint32_t)v3) / as_f32((uint32_t)v4)), 0, 32)));
             return (void *)((v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1));
@@ -105,7 +105,7 @@ void *sub_1418e02c0(struct s_1418e02c0_0 *a1, void *a2, uint32_t a3, uint128_t a
     do {
         v15 = *(float_u *)v13;
         if (*(uint64_u *)(v13 - 44) != (uint64_t)a2) goto continue_b27;
-        if (!f32_lessgreater(as_f32((uint32_t)a4), 0.0f) && !f32_unordered(as_f32((uint32_t)a4), 0.0f)) {
+        if (__builtin_expect(!!(!f32_lessgreater(as_f32((uint32_t)a4), 0.0f) && !f32_unordered(as_f32((uint32_t)a4), 0.0f)), 1)) {
             v1 = 1;
             return (void *)((v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1));
         }
@@ -115,7 +115,7 @@ void *sub_1418e02c0(struct s_1418e02c0_0 *a1, void *a2, uint32_t a3, uint128_t a
         v13 = v13 + 88;
         v14 = v14 - 1;
     } while (v14 != 0);
-    if (f32_lessgreater(as_f32((uint32_t)a4), 0.0f) || f32_unordered(as_f32((uint32_t)a4), 0.0f)) {
+    if (__builtin_expect(!!(f32_lessgreater(as_f32((uint32_t)a4), 0.0f) || f32_unordered(as_f32((uint32_t)a4), 0.0f)), 0)) {
         v1 = (uint32_t)(v_fcmp_olt32x4(0, v4) & v_fcmp_olt32x4(a4, insert128(v3, as_u32(as_f32((uint32_t)v3) / as_f32((uint32_t)v4)), 0, 32)));
     } else {
         v1 = 0;

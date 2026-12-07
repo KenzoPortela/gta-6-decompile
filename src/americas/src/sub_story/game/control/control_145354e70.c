@@ -44,7 +44,7 @@ void sub_145354e70(struct s_145354e70_0 *a1, struct s_145354e70_1 *a2)
     v6 = 0;
     do {
         v7 = *(ptr_u *)(a1->f0x10_64 + ((uint32_t)*(uint16_u *)(a1->f0x20_64 + (v6 << 1)) << 4));
-        if ((v7->f0x14_8 & 0x1f) == 17) {
+        if (__builtin_expect(!!((v7->f0x14_8 & 0x1f) == 17), 0)) {
             v8 = sub_140653e50(v7, 0);
             if ((uint8_t)v8 == 0) goto continue_b15;
             v9 = a2->f0x4_32;
@@ -74,12 +74,12 @@ void sub_145354e70(struct s_145354e70_0 *a1, struct s_145354e70_1 *a2)
             } else {
                 v22 = *(ptr_u *)v21;
             }
-            if (v19 == NULL) {
+            if (__builtin_expect(!!(v19 == NULL), 0)) {
                 v23 = NULL;
             } else {
                 v23 = (struct s_1453550a0_1 *)v19->f0x20_64;
             }
-            if (v22 != NULL) {
+            if (__builtin_expect(!!(v22 != NULL), 0)) {
                 v24 = (void *)v22->f0x20_64;
             } else {
                 v24 = NULL;
@@ -109,8 +109,8 @@ void sub_145354e70(struct s_145354e70_0 *a1, struct s_145354e70_1 *a2)
         v13->f0x50_32 = 0;
         v13->f0x54_16 = v5;
         v13->f0x56_32 = 0xffff0000;
-        v13->f0x5a_8 = v14;
         v13->f0x5b_8 = (v12 >> 1) & 0x1f;
+        v13->f0x5a_8 = v14;
         v13->f0x5c_8 = v15;
     continue_b15:
         v6 = v6 + 1;
@@ -123,8 +123,8 @@ int8_t sub_1453550a0(struct s_1453550a0_0 *a1, struct s_1453550a0_1 *a2, void *a
     uint8_t v1;
     uint64_t v2, v3;
 
-    if (((a2 == NULL) | (a2 != a3)) == 0) {
-        if ((a2->f0x26e_8 & 2) == 0) {
+    if (__builtin_expect(!!(((a2 == NULL) | (a2 != a3)) == 0), 0)) {
+        if (__builtin_expect(!!((a2->f0x26e_8 & 2) == 0), 0)) {
             v1 = 0;
         } else {
             v2 = sub_145022fb0(a2, a1->f0x18_64);

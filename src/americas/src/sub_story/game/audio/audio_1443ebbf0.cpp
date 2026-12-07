@@ -32,7 +32,7 @@ uint64_t class_14661e490::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v3 = (struct s_1443ebbf0_33 *)sub_144da6540(v2->f0x9c_32);
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 1)) {
         v4 = 0;
     } else {
         v4 = ((uint64_t)v3 & 0xffffffffffffff00) | 1;

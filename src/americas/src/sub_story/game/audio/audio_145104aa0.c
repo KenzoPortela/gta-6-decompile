@@ -60,7 +60,7 @@ uint64_t sub_145104aa0(struct s_145104aa0_0 *a1)
     sub_140252910(local_68, v7, v2);
     v9 = atomic_add32((uint64_t)&v2->f0x8a8_32, 1);
     v10 = v9 + 1;
-    if (v10 < v2->f0x14c_32 && v10 <= 122) {
+    if (__builtin_expect(!!(v10 < v2->f0x14c_32 && v10 <= 122), 1)) {
         v11 = (void *)v2 + 1360;
         v12 = v10;
         do {
@@ -80,7 +80,7 @@ void *sub_145104c10(struct s_145104c10_0 *a1)
     void *v1;
 
     v1 = (void *)a1->f0x898_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (void *)sub_144f97130(7880);
         if (v1 != NULL) {
             *(uint64_u *)v1 = 123;
@@ -104,7 +104,7 @@ int32_t sub_145104c50(void *a1)
 
 void sub_145104c80(struct s_145104d50_0 *a1, struct s_145104c80_1 *a2, struct s_1402529b0_3 *a3, void *a4, uint32_t a5, uint32_t a6)
 {
-    uint32_t v1, v2;
+    int32_t v1, v2;
     void *v3, *v5, *v6;
     uint64_t v4, v7;
 
@@ -151,7 +151,7 @@ int8_t sub_145104d50(struct s_145104d50_0 *a1, struct s_145104d50_1 *a2, struct 
         return 0;
     }
     v3 = sub_1452c83d0(a2->f0x15f0_8);
-    if ((uint8_t)v3 != 0 && a2->f0x15e8_8 != 2) {
+    if (__builtin_expect(!!((uint8_t)v3 != 0 && a2->f0x15e8_8 != 2), 0)) {
         if ((uint8_t)sub_140252980(a2) == 0) {
             *(uint8_t *)(a4 + 4) = 1;
             return 0;
@@ -164,13 +164,13 @@ int8_t sub_145104d50(struct s_145104d50_0 *a1, struct s_145104d50_1 *a2, struct 
         if (v5 == NULL) {
             v5 = (struct s_145104d50_34 *)(v2->f0x10_64 + 8);
         }
-        if (v5->f0xc_32 != v4) {
+        if (__builtin_expect(!!(v5->f0xc_32 != v4), 1)) {
             *(uint8_t *)(a4 + 4) = 1;
             return 0;
         }
     }
     v6 = a2->f0x1604_32;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         v7 = (struct s_145104d50_35 *)v2->f0x8_64;
         v8 = (struct s_145104d50_34 *)v1->f0x8_64;
         if (v8 == NULL) {
@@ -189,7 +189,7 @@ int8_t sub_145104d50(struct s_145104d50_0 *a1, struct s_145104d50_1 *a2, struct 
         for (;;) {
             v13 = v10 == *(uint32_u *)((void *)a2 + v12 + 5648);
             v3 = (v3 & 0xffffffffffffff00) | (uint8_t)v13;
-            if (v13) {
+            if (__builtin_expect(!!(v13), 0)) {
                 return v3;
             }
             v14 = v12 + 4;

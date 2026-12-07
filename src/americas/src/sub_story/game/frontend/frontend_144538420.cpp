@@ -13,7 +13,7 @@
 
 void class_14662f2f0::vf34(uint64_t a2, struct s_1404a7dc0_0 *a3)
 {
-    uint32_t v1, v2;
+    int32_t v1, v2;
     struct s_144538420_34 *v3;
     struct s_144538420_35 *v4;
     struct s_144538420_32 *v5;
@@ -22,7 +22,7 @@ void class_14662f2f0::vf34(uint64_t a2, struct s_1404a7dc0_0 *a3)
     uint128_t local_28;
 
     v1 = a3->f0x5e8_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(uint32_u *)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
         v3 = (struct s_144538420_34 *)sub_14515d910(v2);
         if (v3 != NULL) {

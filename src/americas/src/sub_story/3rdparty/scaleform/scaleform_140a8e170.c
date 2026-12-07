@@ -37,7 +37,7 @@ int8_t sub_140a8e1d0(uint8_t a1, struct s_140a8e1d0_1 *a2)
     v1 = (struct s_140a8e1d0_32 *)sub_144d9f7c0(a2->f0x9c_32);
     if (v1 != NULL) {
         v2 = (struct s_140a8e1d0_33 *)v1->f0x1710_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             v3 = (struct s_140a8e1d0_34 *)v2->f0x20_64;
             if (v3 != NULL) {
                 return v3->f0x4e6_8 >> 7;

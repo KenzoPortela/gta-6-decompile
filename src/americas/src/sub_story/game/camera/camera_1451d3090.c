@@ -23,7 +23,7 @@ uint64_t sub_1451d3090(struct s_140315fb0_0 *a1, struct s_1451d3090_1 *a2)
     v6 = 0;
     for (;;) {
         v7 = *(ptr_u *)(v4 + v6);
-        if (v7->f0x12_8 == 0) {
+        if (__builtin_expect(!!(v7->f0x12_8 == 0), 0)) {
             sub_140315fb0(a1, v7);
         }
         v8 = (uint64_t)v7->vt->vf2;

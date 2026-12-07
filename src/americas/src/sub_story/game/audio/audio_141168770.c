@@ -15,10 +15,10 @@ uint64_t sub_141168770(struct s_141168770_0 *a1)
     v2 = sub_1454fd3b0(v1, a1->f0x14_32);
     a1->f0x38_32 = v2;
     v3 = a1->f0x20_16;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         return v2;
     }
-    if (a1->f0x32_16 >= v3) {
+    if (__builtin_expect(!!(a1->f0x32_16 >= v3), 0)) {
         a1->f0x30_16 = v3;
         v4 = v3;
         v5 = (void *)a1->f0x28_64;
@@ -26,10 +26,10 @@ uint64_t sub_141168770(struct s_141168770_0 *a1)
         v6 = a1->f0x30_16;
         v7 = (void *)a1->f0x28_64;
         v5 = (void *)sub_144d9c140(4, (uint32_t)v3 << 2);
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             memcpy(v5, v7, (uint32_t)v6 << 2);
         }
-        if (v7 != NULL) {
+        if (__builtin_expect(!!(v7 != NULL), 0)) {
             sub_144d9c130(v7);
         }
         a1->f0x32_16 = v3;

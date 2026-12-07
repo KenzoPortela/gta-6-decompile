@@ -25,14 +25,14 @@ void sub_141fdddf0(struct s_141fdddf0_0 *a1, void *a2, uint64_t a3)
                 v3 = *(uint64_u *)local_50;
                 v4 = *(ptr_u *)&local_50[8];
                 a3 = (a3 >> 2) + (a3 >> 1);
-                if ((int64_t)(v3 - (uint64_t)a1) >= (int64_t)(v2 - (uint64_t)v4)) {
-                    sub_141fdddf0(v4, local_58, a3);
-                    local_58 = v3;
-                    v2 = v3;
-                } else {
+                if (__builtin_expect(!!(!((int64_t)(v3 - (uint64_t)a1) >= (int64_t)(v2 - (uint64_t)v4))), 0)) {
                     sub_141fdddf0(a1, v3, a3);
                     v2 = local_58;
                     a1 = v4;
+                } else {
+                    sub_141fdddf0(v4, local_58, a3);
+                    local_58 = v3;
+                    v2 = v3;
                 }
                 v1 = v2 - (uint64_t)a1;
                 if ((int64_t)v1 <= 512) {
@@ -42,10 +42,10 @@ void sub_141fdddf0(struct s_141fdddf0_0 *a1, void *a2, uint64_t a3)
             } while (a3 != 0);
         }
         v5 = (v1 >> 4) - 1;
-        v6 = v5 >> 1;
         v7 = (v5 << 4) + (uint64_t)a1;
-        v8 = (v6 << 4) + (uint64_t)a1;
+        v6 = v5 >> 1;
         v9 = v1 >> 5;
+        v8 = (v6 << 4) + (uint64_t)a1;
         for (;;) {
             v10 = v9 - 1;
             v11 = (void *)a1 + (v10 << 4);
@@ -71,7 +71,7 @@ void sub_141fdddf0(struct s_141fdddf0_0 *a1, void *a2, uint64_t a3)
                 *(uint128_u *)v8 = *(uint128_u *)v7;
                 v13 = v5;
             }
-            if (v13 >= v9) {
+            if (__builtin_expect(!!(v13 >= v9), 0)) {
                 for (;;) {
                     v17 = (v13 - 1) >> 1;
                     v18 = (void *)a1 + (v17 << 4);
@@ -134,7 +134,7 @@ void sub_141fdddf0(struct s_141fdddf0_0 *a1, void *a2, uint64_t a3)
                 v32 = (void *)a1 + (v31 << 4);
                 if (*(uint32_u *)v32 >= v22) break;
                 *(uint128_u *)((void *)a1 + (v26 << 4)) = *(uint128_u *)v32;
-                if (v30 <= 1) {
+                if (__builtin_expect(!!(v30 <= 1), 1)) {
                     v26 = 0;
                     break;
                 }

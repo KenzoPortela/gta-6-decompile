@@ -143,7 +143,7 @@ L_b12:
     if (v19 - 10 >= 0xfffffffc && v20 == 0 && v2 == 0) {
         this->sub_144c80780(((struct s_140007de0_32 *)(a2))); return;
     }
-    if (((v20 == 0) | (v19 - 6 < 4)) == 0) {
+    if (__builtin_expect(!!(((v20 == 0) | (v19 - 6 < 4)) == 0), 0)) {
         this->sub_144c805d0(); return;
     }
     return;

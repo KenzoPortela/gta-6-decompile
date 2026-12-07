@@ -19,8 +19,8 @@ void sub_1417daff0(struct s_1417daff0_0 *a1, struct s_1417daff0_1 *a2)
         v2 = 0;
         do {
             v3 = a1->f0x90_32;
-            v4 = (void *)a1 + (int64_t)v3 * 72;
             a1->f0x90_32 = v3 + 1;
+            v4 = (void *)a1 + (int64_t)v3 * 72;
             sub_1417db070(v4, a1);
             *(uint64_u *)(v4 + 48) = *(uint64_u *)a1->f0xa0_64 + v1;
             sub_1417db0a0(v4);
@@ -48,7 +48,7 @@ void sub_1417db0a0(struct s_1417db0a0_0 *a1)
     uint64_t v4, v5, v7;
 
     v1 = *(ptr_u *)(sub_1417db130(a1->f0x28_64) + 272);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0x4_8;

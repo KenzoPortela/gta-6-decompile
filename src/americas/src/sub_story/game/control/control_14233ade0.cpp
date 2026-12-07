@@ -39,8 +39,8 @@ void class_1461b75b0::vf29(int32_t a2)
     uint8_t local_38[16];
 
     if (a2 != 0) {
-        v1 = this->f0xa8_f64;
         v2 = (double)a2;
+        v1 = this->f0xa8_f64;
         v3 = this->f0xa0_f64;
         v4 = v1 * v2;
         v5 = v3 + v4;

@@ -17,7 +17,7 @@ void sub_1441a05b0(struct s_1441a05b0_0 *a1, uint32_t a2, uint8_t a3)
             v1 = (struct s_1441a05b0_32 *)a1->f0x58_64;
         }
     }
-    if (a1->f0x50_64 != (uint64_t)v1) {
+    if (__builtin_expect(!!(a1->f0x50_64 != (uint64_t)v1), 1)) {
         return;
     }
     if (a1->f0xc2_8 == 0) {

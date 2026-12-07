@@ -20,8 +20,8 @@ int8_t sub_144975cd0(struct s_144975cd0_0 *a1, void *a2, void *a3, uint64_t a4)
     uint128_t local_a8;
 
     v1 = *(uint128_t *)a2;
-    v2 = *(uint128_t *)a3;
     v3 = a1->f0x4_32;
+    v2 = *(uint128_t *)a3;
     v4 = 1;
     if ((v_fcmp_uge32x4(v1, 0) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
         if (v3 == 0) {

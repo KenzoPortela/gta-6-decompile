@@ -10,7 +10,7 @@ void sub_145cb1460(struct s_145cb1460_0 *a1, int32_t a2)
 
     v1 = a1->f0x0_64;
     v2 = sub_144d9c140(4, (int64_t)a2 << 3);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xc_32 = a2;

@@ -8,7 +8,7 @@
 void sub_141ddf000(uint32_t a1)
 {
     void *v1, *v8, *v9, *v11, *v12, *v18, *v20, *v24, *v25;
-    uint32_t v2, v3, v13, v14, v15, v16, v17, v22, v23;
+    int32_t v2, v3, v13, v14, v15, v16, v17, v22, v23;
     uint64_t v4, v5, v6, v7, v10, v19, v26, v27;
     uint128_t v21;
 
@@ -61,8 +61,8 @@ void sub_141ddf000(uint32_t a1)
             v24 = v20 + (v23 << 4);
             *(uint32_u *)(v24 + 16) = *(uint32_u *)v12;
             v25 = v12 + 8;
-            v26 = *(uint64_u *)v25;
             *(uint64_u *)v25 = 0;
+            v26 = *(uint64_u *)v25;
             *(uint64_u *)(v24 + 24) = v26;
             *(uint8_t *)v11 = 128;
             v27 = *(uint64_u *)v25;

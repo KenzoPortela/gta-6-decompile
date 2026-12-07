@@ -12,7 +12,7 @@ void sub_142089960(struct s_142089960_0 *a1, struct s_142089960_1 *a2)
     uint64_t v3, v4;
 
     v1 = a1->f0x50c_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         sub_141504200((void *)a1 + 1288, a2); return;
     }
     v2 = (void *)a1->f0x510_64;
@@ -22,7 +22,7 @@ void sub_142089960(struct s_142089960_0 *a1, struct s_142089960_1 *a2)
         v5 = v2 + v4;
         if (*(uint32_u *)v5 == a2->f0x0_32) break;
         v4 = v4 + 64;
-        if (v3 == v4) {
+        if (__builtin_expect(!!(v3 == v4), 1)) {
             sub_141504200((void *)a1 + 1288, a2); return;
         }
     }

@@ -21,7 +21,7 @@ void sub_145593680(struct s_145593680_0 *a1, struct s_145593680_1 *a2, uint32_t 
     struct s_145593680_32 *v58;
     uint8_t local_9c[36];
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         return;
     }
     v1 = v_eq32x4(xmm7, xmm7);
@@ -136,7 +136,7 @@ void sub_145593680(struct s_145593680_0 *a1, struct s_145593680_1 *a2, uint32_t 
                 v25 = v25 + 8;
                 v19 = v19 + 160;
             } while (v20 != v25);
-            if (v3 != 0) {
+            if (__builtin_expect(!!(v3 != 0), 0)) {
                 v38 = v4 + (uint64_t)v3 * 20;
                 v39 = v4;
                 for (;;) {

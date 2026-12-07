@@ -13,7 +13,7 @@ uint64_t class_1465d9400::vf1(struct s_14002dec0_36 *a2)
     struct s_1442ae170_33 *v2;
 
     v1 = (struct s_1442ae170_32 *)sub_144f96a30(a2->f0x80_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = (struct s_1442ae170_33 *)v1->f0x18_64;

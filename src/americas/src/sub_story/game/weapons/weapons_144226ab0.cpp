@@ -104,7 +104,7 @@ int8_t sub_144226c00(struct s_144226c00_0 *a1)
     int32_t v2;
     void *v3, *v14, *v39, *v44;
     uint64_t v4, v6, v8, v15, v18, v38, v42;
-    uint32_t v5, v7, v27, v40, v41;
+    int32_t v5, v7, v27, v40, v41;
     struct s_144226c00_35 *v9;
     uint128_t v10, v11, v13, v16, v17, v20, v21, v22, v23, v25, v26, v28, v29, v30, v31, v32, v33, v34;
     uint16_t v12;
@@ -123,7 +123,7 @@ int8_t sub_144226c00(struct s_144226c00_0 *a1)
             v4 = v6;
             v5 = v7;
         } while ((uint64_t)v2 != v4);
-        if (v7 != (uint32_t)v2) {
+        if (__builtin_expect(!!(v7 != (uint32_t)v2), 1)) {
             return 0;
         }
         v8 = 0;
@@ -209,7 +209,7 @@ uint64_t sub_144226e50(uint32_t a1, void *a2)
     v1 = *(uint32_u *)a2;
     v2 = *(float_u *)(((char *)(a2)) + ((uint64_t)(v1 != a1) << 3) + 4);
     v3 = *(float_u *)(((char *)(a2)) + ((uint64_t)(v1 == a1) << 3) + 4);
-    if (0.65f > v2 || 0.65f > v3) {
+    if (__builtin_expect(!!(0.65f > v2 || 0.65f > v3), 0)) {
         v4 = (uint32_t)(v_fcmp_olt32x4((uint128_t)as_u32(v2), 0x3f266666) & v_fcmp_olt32x4((uint128_t)as_u32(v2), (uint128_t)as_u32(v3)));
     } else {
         v4 = 0;

@@ -21,7 +21,7 @@ __regs_t sub_14581d240(struct s_14581d240_0 *a1, struct s_14581d240_1 *a2, float
         return __regs(  (uint64_t)rax,   xmm0);
     }
     v1 = a1->f0x15c_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 0)) {
         return __regs(  (uint64_t)rax,   xmm0);
     }
     rax = *(ptr_u *)&g_14abbe2e8;
@@ -42,7 +42,7 @@ __regs_t sub_14581d240(struct s_14581d240_0 *a1, struct s_14581d240_1 *a2, float
         return __regs(  (uint64_t)rax,   xmm0);
     }
     rax = (struct s_14581d240_32 *)sub_1450705d0(v5 + 24, 17);
-    if (rax == NULL) {
+    if (__builtin_expect(!!(rax == NULL), 1)) {
         return __regs(  (uint64_t)rax,   xmm0);
     }
     v6 = f32_max_x86(*(float_u *)((void *)rax + 136) - a3, 0.0f);

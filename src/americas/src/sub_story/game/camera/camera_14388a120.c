@@ -15,10 +15,10 @@ void sub_14388a120(uint32_t a1, uint64_t a2, uint64_t a3, void *a4, uint64_t a5,
     if (v3 != NULL) {
         if (v3->f0xa0_8 == 1) {
             v3->f0x140_8 = 1;
-            v4 = *(uint128_t *)a4;
             v5 = *(uint128_t *)v2;
-            v6 = *(uint128_t *)v1;
+            v4 = *(uint128_t *)a4;
             v3->f0x150_64 = a2;
+            v6 = *(uint128_t *)v1;
             v3->f0x158_64 = a3;
             *(uint128_t *)((void *)v3 + 352) = v4;
             *(uint128_t *)((void *)v3 + 368) = v6;

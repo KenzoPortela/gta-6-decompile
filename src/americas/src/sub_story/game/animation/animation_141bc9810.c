@@ -10,7 +10,7 @@ void sub_141bc9810(uint32_t a1)
     struct s_1458ae7e0_0 *v1;
 
     v1 = (struct s_1458ae7e0_0 *)sub_140fd6200(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1458ae7e0(v1); return;
     }
     return;

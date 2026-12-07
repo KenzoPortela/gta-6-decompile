@@ -15,7 +15,7 @@ void sub_145f06160(void *a1, uint8_t a2, void *a3)
         v2 = 0;
     } else {
         v3 = (void *)v1->f0x10_64;
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             v4 = *(ptr_u *)v3;
             v2 = VTCALL(v4, 1)(v3, v4, v1);
             v1 = *(ptr_u *)a1;

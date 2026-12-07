@@ -12,7 +12,7 @@ uint64_t sub_1411536a0(struct s_1411536a0_0 *a1)
     void *v2;
 
     v1 = a1->f0xb8_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xb8_64 = 0;
@@ -21,7 +21,7 @@ uint64_t sub_1411536a0(struct s_1411536a0_0 *a1)
     if (v2 != NULL) {
         VCALL(v2, 3)(v2, 1);
         a1->f0xc8_64 = 0;
-        if (a1->f0xc2_16 != 0) {
+        if (__builtin_expect(!!(a1->f0xc2_16 != 0), 0)) {
             v3 = a1->f0xb8_64;
             if (v3 != 0) {
                 sub_144d9c130(v3);
@@ -31,7 +31,7 @@ uint64_t sub_1411536a0(struct s_1411536a0_0 *a1)
     a1->f0x40_64 = (uint64_t)&g_146472588;
     sub_141153750((void *)a1 + 80);
     a1->f0x40_64 = (uint64_t)&g_146302d80;
-    if (a1->f0x4d_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x4d_8 != 1), 0)) {
         return (uint64_t)&g_146302d80;
     }
     return sub_140cf2580((void *)a1 + 64);

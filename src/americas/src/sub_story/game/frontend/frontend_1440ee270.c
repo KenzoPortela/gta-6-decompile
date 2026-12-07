@@ -15,7 +15,7 @@ void *sub_1440ee270(uint32_t a1)
     v4 = 0;
     do {
         v5 = v3 + v4;
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 0)) {
             sub_14588cd90(v5);
         }
         v4 = v4 + 40;

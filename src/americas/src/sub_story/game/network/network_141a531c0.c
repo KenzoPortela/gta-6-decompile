@@ -19,7 +19,7 @@ int32_t sub_141a531c0(uint32_t a1)
     uint8_t local_210[512];
 
     v1 = (struct s_1400f0100_0 *)sub_144db7b80(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         *(ptr_u *)&local_220[8] = local_210;

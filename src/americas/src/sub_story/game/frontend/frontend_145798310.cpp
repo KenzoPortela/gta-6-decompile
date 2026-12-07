@@ -8,7 +8,7 @@
 struct class_146647ba0 *sub_145798310(struct class_146647ba0 *a1, uint32_t a2)
 {
     ((struct class_146647ba0 *)(a1))->dtor();
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 80);
     }
     return a1;

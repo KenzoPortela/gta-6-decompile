@@ -16,11 +16,11 @@ int32_t class_14639b880__vf60(struct class_14639b880 *self)
     struct s_1450df7d0_33 *v7;
 
     v1 = (struct s_1450df7d0_32 *)self->f0x8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = *(uint64_u *)(v1->f0x0_64 + 480);
-        if (v3 == (uint64_t)class_14639cab0__vf60) {
+        if (__builtin_expect(!!(v3 == (uint64_t)class_14639cab0__vf60), 0)) {
             v2 = (rsi & 0xffffffffffffff00) | v1->f0x22_8;
         } else {
             if (v3 == (uint64_t)class_14639b880__vf60) {
@@ -35,7 +35,7 @@ int32_t class_14639b880__vf60(struct class_14639b880 *self)
     }
     v5 = (uint64_t)self->vt->vf67__purecall;
     v6 = v5 == (uint64_t)sub_14080b2c0;
-    if (v6 || v6 || v5 == (uint64_t)sub_14080b2c0) {
+    if (__builtin_expect(!!(v6 || v6 || v5 == (uint64_t)sub_14080b2c0), 1)) {
         v7 = (struct s_1450df7d0_33 *)self->f0x10_64;
     } else {
         v7 = (struct s_1450df7d0_33 *)((fn_t)v5)(self);
@@ -72,12 +72,12 @@ uint64_t class_14639c3d0__vf60(struct class_14639c3d0 *self)
         for (;;) {
             v5 = *(ptr_u *)(self->f0x20_64 + (v3 << 3) - 8);
             v6 = *(uint64_u *)(v5->f0x0_64 + 480);
-            if (v6 != (uint64_t)class_14639cab0__vf60) {
+            if (__builtin_expect(!!(v6 != (uint64_t)class_14639cab0__vf60), 0)) {
                 if (v6 != (uint64_t)class_14639b670__vf60) {
                     v2 = ((fn_t)v6)(v5, v4);
                 } else {
                     v7 = (struct s_1450df8c0_33 *)v5->f0x8_64;
-                    if (v7 == NULL) {
+                    if (__builtin_expect(!!(v7 == NULL), 1)) {
                         v2 = 0;
                         goto L_b11;
                     }
@@ -101,7 +101,7 @@ uint64_t class_14639c3d0__vf60(struct class_14639c3d0 *self)
             } else {
                 v2 = v5->f0x22_8;
             }
-            if ((uint8_t)v2 != 0) {
+            if (__builtin_expect(!!((uint8_t)v2 != 0), 1)) {
                 return v2;
             }
             if (v3 < (uint16_t)v4) {
@@ -120,7 +120,7 @@ uint64_t class_14639b670__vf60(struct class_14639b670 *self)
     uint64_t v2, v3;
 
     v1 = (struct s_1450df9a0_32 *)self->f0x8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = *(uint64_u *)(v1->f0x0_64 + 480);

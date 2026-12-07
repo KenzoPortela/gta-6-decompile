@@ -35,7 +35,7 @@ int32_t sub_14169c140(struct s_14169c140_0 *a1)
     uint64_t local_40;
 
     v1 = (struct s_14169c140_32 *)a1->f0x4c8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0xffffffff;
     }
     v2 = a1->f0x5b0_32;
@@ -123,7 +123,7 @@ void *sub_14169c340(struct s_1452feca0_0 *a1, uint64_t a2)
     void *v2;
 
     v1 = ((uint64_t)(sub_145440e00(a1, ((void *)(a2)))));
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = NULL;
     } else {
         v2 = (void *)(((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x77b14c55)   != 0 ? v1 : 0);

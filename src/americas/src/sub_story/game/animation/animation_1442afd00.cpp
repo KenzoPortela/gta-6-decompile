@@ -22,7 +22,7 @@ struct s_140001440_32 *class_1465d0a80::vf6()
     struct s_1442afd10_16 *v1;
 
     v1 = (struct s_1442afd10_16 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v1;
     }
     return ((struct s_140001440_32 *)(sub_1442afd50(((struct s_140067900_33 *)(this->f0x8_64)), this->f0x18_32, v1->f0x9c_32)));
@@ -95,7 +95,7 @@ uint64_t sub_1442afe10(struct class_1465d0a80 *a1)
     uint32_t local_44;
 
     v1 = (struct s_1442afe10_32 *)sub_144db7a60(((struct s_140214df0_32 *)(a1->f0x10_64)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = v1->f0x9c_32;
@@ -153,7 +153,7 @@ uint64_t sub_1442afe10(struct class_1465d0a80 *a1)
             } else {
                 v22 = v18->f0x4_32;
                 local_48 = v22;
-                if (v22 == 0) {
+                if (__builtin_expect(!!(v22 == 0), 0)) {
                     v13 = v22;
                 } else {
                     v13 = sub_1419aabd0(v1, &local_48, v10);

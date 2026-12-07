@@ -11,8 +11,8 @@ void sub_145741490(void)
     uint8_t local_20[32];
 
     *(ptr_u *)local_20 = local_21;
-    *(ptr_u *)&local_20[8] = (void *)sub_142a56f70;
     *(ptr_u *)&local_20[16] = (void *)sub_140004380;
+    *(ptr_u *)&local_20[8] = (void *)sub_142a56f70;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
     sub_141b40680(local_20);
     return;

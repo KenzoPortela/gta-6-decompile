@@ -13,7 +13,7 @@ struct class_14674abf0 *class_14674abf0::vf1(void *a2)
     struct class_14663bde0 *v1;
     struct class_14674abf0 *v2;
     float v3, v9;
-    uint32_t v4;
+    int32_t v4;
     uint128_t v5, v8;
     struct s_14503e5b0_0 *v6;
     uint64_t v7;

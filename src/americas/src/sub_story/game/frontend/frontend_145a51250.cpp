@@ -21,7 +21,7 @@ void class_146351ce0::dtor()
     uint64_t v1;
 
     this->vt = ((struct class_146351ce0_vtbl *)((void *)&g_146351ce0));
-    if (this->f0x32_16 != 0) {
+    if (__builtin_expect(!!(this->f0x32_16 != 0), 0)) {
         v1 = this->f0x28_64;
         if (v1 != 0) {
             sub_144d9c130(v1);

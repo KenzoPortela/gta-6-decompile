@@ -13,7 +13,7 @@ void class_14658fcc0::vf1(uint64_t a2, void *a3, struct s_1409ecc10_32 *a4, uint
 
     v1 = a5;
     if (a3 == NULL) {
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             return;
         }
     } else {
@@ -51,13 +51,13 @@ void class_14658fcc0::vf1(uint64_t a2, void *a3, struct s_1409ecc10_32 *a4, uint
     for (;;) {
         v9 = v6->f0x0_64;
         v10 = v6->f0x8_64;
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             ((fn_t)v10)(v9, a2, v8, v7);
         } else {
             ((fn_t)v10)(a2, v8, v7);
         }
         v6 = (struct s_1417fe1c0_33 *)v6->f0x10_64;
-        if (v6 == NULL) {
+        if (__builtin_expect(!!(v6 == NULL), 1)) {
             return;
         }
     }

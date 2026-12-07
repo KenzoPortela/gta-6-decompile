@@ -20,8 +20,8 @@ void sub_144acf5e0(uint128_t a1, float a2, void *a3, void *a4, uint64_t a5, uint
     v10 = as_f32((uint32_t)v5) * -2.0f * v8;
     *(float_u *)a3 = v9;
     *(float_u *)a4 = v10;
-    *(float_u *)v1 = v7 * v8;
     *(float_u *)v2 = v10;
+    *(float_u *)v1 = v7 * v8;
     *(float_u *)v3 = v9;
     return;
 }

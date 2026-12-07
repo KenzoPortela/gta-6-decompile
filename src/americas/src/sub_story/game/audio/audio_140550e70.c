@@ -13,7 +13,7 @@ int32_t sub_140550e70(uint32_t a1, uint32_t a2)
     uint8_t v4;
 
     v1 = sub_144ead9f0(a2);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         v2 = (struct s_140550e70_32 *)sub_140048260(a1);
         if (v2 == NULL) {
             v3 = ((uint64_t)v2 & 0xffffffffffffff00) | 2;

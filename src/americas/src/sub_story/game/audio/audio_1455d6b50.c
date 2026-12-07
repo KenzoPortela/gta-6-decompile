@@ -23,8 +23,8 @@ L_b4:
     v5 = as_f32((uint32_t)a1) * 0.00013089969f;
     v6 = 1.0f / as_f32((uint32_t)as_u128(tanf(v4)));
     v7 = v6 * (as_f32((uint32_t)as_u128(cosf(v5))) * -2.0f);
-    *(float_u *)a3 = 1.0f / (v6 + 1.0f);
     *(uint32_u *)a4 = 0;
+    *(float_u *)a3 = 1.0f / (v6 + 1.0f);
     *(uint32_u *)v1 = *(uint32_u *)a3 ^ 0x80000000;
     *(float_u *)v2 = v7 * *(float_u *)a3;
     *(float_u *)v3 = (v6 + -1.0f) * *(float_u *)a3;

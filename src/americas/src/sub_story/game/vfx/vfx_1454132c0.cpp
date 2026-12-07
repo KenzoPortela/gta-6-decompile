@@ -11,7 +11,7 @@ void *class_14639b670::vf13(void *a2)
     uint64_t v2, v3;
 
     v1 = (struct s_1454132c0_32 *)this->f0x8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0x100000000;
     } else {
         v3 = *(uint64_u *)(v1->f0x0_64 + 104);

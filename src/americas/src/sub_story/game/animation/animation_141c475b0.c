@@ -12,8 +12,8 @@ int8_t sub_141c475b0(struct s_141c475b0_0 *a1, uint32_t a2)
     uint8_t v4;
     uint32_t local_24;
 
-    v1 = a1->f0xd8_16;
     v2 = (void *)a1->f0xd0_64;
+    v1 = a1->f0xd8_16;
     v3 = sub_1427ff7a0(v2, v1, a2);
     if (v3 != 0) {
         v4 = 1;

@@ -29,7 +29,7 @@ void class_1465f8980::dtor()
     this->vt = ((struct class_1465f8980_vtbl *)((void *)&g_1465f8980));
     v1 = this->f0x224_8;
     v2 = v1;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 0)) {
         v3 = 0;
         do {
             if ((this->f0xf8_8 & 0x40) != 0) goto continue_b4;
@@ -42,7 +42,7 @@ void class_1465f8980::dtor()
             if (v7 == NULL) goto continue_b4;
             v8 = ((char *)(v7)) + v4 * *(uint32_u *)&g_14ab73a88;
             v9 = *(uint64_u *)(*(uint64_u *)v8 + 80);
-            if (v9 == (uint64_t)class_1465f7e20__deleting_dtor) {
+            if (__builtin_expect(!!(v9 == (uint64_t)class_1465f7e20__deleting_dtor), 0)) {
                 class_1465f7e20__deleting_dtor((struct class_1465f7e20 *)v8, 1);
             } else if (v9 == (uint64_t)class_1465f9850__deleting_dtor) {
                 class_1465f9850__deleting_dtor((struct class_1465f9850 *)v8, 1);

@@ -18,11 +18,11 @@ uint64_t sub_142a56560(struct s_142a56560_0 *a1)
 
     sub_1419e98a0(a1->f0x78_64);
     v1 = (struct s_1457ce020_0 *)a1->f0x70_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1457ce020(v1, a1);
     }
     v2 = (struct s_142a56560_32 *)sub_140591360(a1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return (uint64_t)v2;
     }
     v3 = v2->f0x16c_32;

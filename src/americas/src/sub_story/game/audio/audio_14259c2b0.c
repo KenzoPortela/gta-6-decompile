@@ -30,7 +30,7 @@ void sub_14259c2b0(struct s_14259c2b0_0 *a1, void *a2, void *a3, void *a4)
         local_48 = (uint64_t)v6;
         v7 = (void *)sub_144d9c140(4, (uint64_t)v5 << 2);
         v9 = a1->f0x4_32;
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             memcpy(v7, a1->f0x8_64, (uint64_t)v9 << 2);
         }
         v10 = a1->f0x8_64;

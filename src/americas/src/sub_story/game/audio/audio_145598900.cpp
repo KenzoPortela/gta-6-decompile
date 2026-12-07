@@ -26,7 +26,7 @@ int32_t class_146600d10::vf4(struct s_14004dc20_0 *a2)
     sub_144dc3790(&local_28, local_48);
     local_38 = *(uint128_t *)(v2 + 112);
     sub_144dc3790(&local_38, local_58);
-    if (this->f0x20_8 == 1) {
+    if (__builtin_expect(!!(this->f0x20_8 == 1), 0)) {
         v3 = v_shuffle32x4(0, *(uint128_u *)local_58, 0, 1, 6, 7);
         *(uint128_t *)local_48 = v_shuffle32x4(0, *(uint128_u *)local_48, 0, 1, 6, 7);
         *(uint128_t *)local_58 = v3;
@@ -35,12 +35,12 @@ int32_t class_146600d10::vf4(struct s_14004dc20_0 *a2)
         *(uint32_u *)&local_48[8] = 0;
         *(uint32_u *)&local_58[8] = 0;
     } else {
-        if (this->f0x22_8 == 1) {
-            if (*(float_u *)&local_58[8] > *(float_u *)&local_48[8]) {
+        if (__builtin_expect(!!(this->f0x22_8 == 1), 0)) {
+            if (__builtin_expect(!!(*(float_u *)&local_58[8] > *(float_u *)&local_48[8]), 1)) {
                 return 0;
             }
         }
-        if (this->f0x23_8 == 1) {
+        if (__builtin_expect(!!(this->f0x23_8 == 1), 0)) {
             if (*(float_u *)&local_48[8] > *(float_u *)&local_58[8]) {
                 return 0;
             }
@@ -51,7 +51,7 @@ int32_t class_146600d10::vf4(struct s_14004dc20_0 *a2)
     v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
     v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
     v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
-    if (0.0f > v4 || (v9 = (uint128_t)as_u32(v4 * v4), (v_fcmp_uge32x4(v8, v_shuffle32x4(v9, v9, 0, 0, 0, 0)) & u128(0x8000000080000000, 0x8000000080000000)) == 0)) {
+    if (__builtin_expect(!!(0.0f > v4 || (v9 = (uint128_t)as_u32(v4 * v4), (v_fcmp_uge32x4(v8, v_shuffle32x4(v9, v9, 0, 0, 0, 0)) & u128(0x8000000080000000, 0x8000000080000000)) == 0)), 0)) {
         v10 = this->f0x18_f32;
         if (0.0f > v10) {
             v11 = 1;

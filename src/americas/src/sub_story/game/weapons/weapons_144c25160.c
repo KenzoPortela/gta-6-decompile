@@ -6,7 +6,7 @@ uint64_t sub_144c25160(uint32_t a1)
 {
     uint64_t v1;
 
-    if (*(uint32_u *)&g_146dd95a8 != a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_146dd95a8 != a1), 1)) {
         if (*(uint32_u *)&g_146dd95ac == a1) {
             return 4 + (uint64_t)&g_146dd95a8;
         }

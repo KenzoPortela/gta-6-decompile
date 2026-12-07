@@ -28,7 +28,7 @@ uint64_t class_1463d75f0__vf6(struct class_1463d75f0 *self, int32_t a2)
         v6 = (struct s_144ea55f0_32 *)sub_145297a90(*(uint16_u *)(v3 + v5));
         v7 = (uint32_t)a2;
         v8 = *(uint64_u *)(v6->f0x0_64 + 48);
-        if (v8 != (uint64_t)class_1463d7670__vf6) {
+        if (__builtin_expect(!!(v8 != (uint64_t)class_1463d7670__vf6), 0)) {
             if (v8 != (uint64_t)class_1463d75f0__vf6) {
                 v1 = ((fn_t)v8)(v6, v7);
             } else {

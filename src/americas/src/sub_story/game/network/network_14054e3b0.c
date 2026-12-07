@@ -5,7 +5,7 @@
 
 void sub_14054e3b0(struct s_14054e3b0_0 *a1, void *a2, void *a3)
 {
-    uint32_t v1, v13, v14, v15, v19, v21, v29;
+    int32_t v1, v13, v14, v15, v19, v21, v29;
     uint64_t v2, v3, v4, v5, v7, v8, v10, v16, v18, v22, v23, v24, v25, v30, v31;
     void *v6, *v9, *v11, *v12, *v17, *v20, *v26, *v27, *v28;
 
@@ -51,7 +51,7 @@ void sub_14054e3b0(struct s_14054e3b0_0 *a1, void *a2, void *a3)
             v12 = v9 + 8;
             v9 = v12 == v11 ? v6 : v12;
             v10 = *(uint64_u *)v9;
-            if (v10 == v5) {
+            if (__builtin_expect(!!(v10 == v5), 1)) {
                 *(ptr_u *)a3 = v9;
                 return;
             }
@@ -84,7 +84,7 @@ void sub_14054e3b0(struct s_14054e3b0_0 *a1, void *a2, void *a3)
                 } while (v18 != 0);
                 a1->f0xc_32 = 0;
                 a1->f0x8_32 = v15;
-                if (v13 != 0) {
+                if (__builtin_expect(!!(v13 != 0), 0)) {
                     v19 = v15 - 1;
                     v20 = v6;
                     v21 = 0;

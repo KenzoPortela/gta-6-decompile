@@ -24,7 +24,7 @@ void sub_142225ef0(uint32_t a1, void *a2)
             *(ptr_u *)&g_147127598 = v3;
         } else {
             for (;;) {
-                if (v2->f0x0_32 == a1) {
+                if (__builtin_expect(!!(v2->f0x0_32 == a1), 0)) {
                     v3 = v2;
                     goto L_b16;
                 }

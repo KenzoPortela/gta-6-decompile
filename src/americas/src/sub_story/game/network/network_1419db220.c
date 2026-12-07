@@ -21,7 +21,7 @@ int8_t sub_1419db260(void *a1)
     uint8_t v2;
 
     v1 = (struct s_1419db260_32 *)sub_1419db280(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x2c_8;
@@ -34,7 +34,7 @@ void *sub_1419db280(void *a1)
     void *v1;
     uint8_t local_14[4];
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = NULL;
     } else {
         sub_1419db2c0(local_14);

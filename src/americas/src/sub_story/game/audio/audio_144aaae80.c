@@ -12,7 +12,7 @@ int32_t sub_144aaae80(uint32_t a1)
     void *v3, *v4, *v10, *v11;
     uint64_t v5, v6, v12, v13;
     struct s_144aaae80_33 *v8;
-    int32_t v9;
+    uint32_t v9;
     uint32_t local_14;
 
     v1 = *(ptr_u *)&g_14ab83eb8;
@@ -24,8 +24,8 @@ int32_t sub_144aaae80(uint32_t a1)
         if (v2 == 0) {
             return 0xffffffff;
         }
-        v3 = (void *)v1->f0x18_64;
         v4 = *(ptr_u *)&g_14ab83ec0;
+        v3 = (void *)v1->f0x18_64;
         v5 = (uint64_t)v2 << 2;
         v6 = 0;
         for (;;) {
@@ -42,8 +42,8 @@ int32_t sub_144aaae80(uint32_t a1)
         if (v9 < 0) {
             return 0xffffffff;
         }
-        v10 = (void *)v1->f0x18_64;
         v11 = *(ptr_u *)&g_14ab83ec0;
+        v10 = (void *)v1->f0x18_64;
         v12 = 0;
         v13 = (uint32_t)v9;
         for (;;) {

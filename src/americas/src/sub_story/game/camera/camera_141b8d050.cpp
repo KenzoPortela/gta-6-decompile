@@ -29,7 +29,7 @@ uint64_t sub_141b8d090(struct class_146705510 *a1)
     memset(v1, 0, 288);
     v2 = (struct s_141b8d090_32 *)a1->f0x8_64;
     v3 = v2->f0x40_16;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = (void *)v2->f0x38_64;
         v5 = *(ptr_u *)&g_146dd5bb0;
         v6 = 0;
@@ -72,18 +72,18 @@ uint64_t sub_141b8d090(struct class_146705510 *a1)
         }
     }
     v21 = v2->f0x60_16;
-    if (v21 != 0) {
+    if (__builtin_expect(!!(v21 != 0), 0)) {
         v22 = ((struct s_141b8d090_33 *)(*(ptr_u *)&g_146dd5bd0));
         v23 = (void *)v2->f0x58_64;
         v24 = 0;
         for (;;) {
             v25 = *(uint32_u *)(((char *)(v23)) + (v24 << 2));
-            if (v22->f0x0_32 == v25) {
+            if (__builtin_expect(!!(v22->f0x0_32 == v25), 1)) {
                 v26 = v22;
             } else if (v22->f0xc_32 == v25) {
                 v26 = ((struct s_141b8d090_33 *)(((char *)((void *)v22)) + 12));
             } else if (v22->f0x18_32 != v25) {
-                if (v22->f0x24_32 == v25) {
+                if (__builtin_expect(!!(v22->f0x24_32 == v25), 1)) {
                     v26 = ((struct s_141b8d090_33 *)(((char *)((void *)v22)) + 36));
                 } else if (v22->f0x30_32 == v25) {
                     v26 = ((struct s_141b8d090_33 *)(((char *)((void *)v22)) + 48));
@@ -137,7 +137,7 @@ uint64_t sub_141b8d090(struct class_146705510 *a1)
         }
     }
     v29 = v2->f0x70_16;
-    if (v29 == 0) {
+    if (__builtin_expect(!!(v29 == 0), 1)) {
         return (uint64_t)v2;
     }
     v30 = ((struct s_141b8d090_33 *)(*(ptr_u *)&g_146dd5bd0));
@@ -145,7 +145,7 @@ uint64_t sub_141b8d090(struct class_146705510 *a1)
     v31 = 0;
     for (;;) {
         v32 = *(uint32_u *)(((char *)((void *)v2)) + (v31 << 2));
-        if (v30->f0x0_32 == v32) {
+        if (__builtin_expect(!!(v30->f0x0_32 == v32), 1)) {
             v33 = v30;
         } else if (v30->f0xc_32 == v32) {
             v33 = ((struct s_141b8d090_33 *)(((char *)((void *)v30)) + 12));

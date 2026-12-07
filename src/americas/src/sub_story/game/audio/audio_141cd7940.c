@@ -9,10 +9,10 @@ void sub_141cd7940(void)
     void *v1;
     uint64_t v2;
 
-    *(uint64_u *)&g_149fe5d08 = 127;
     *(uint64_u *)&g_149fe5d00 = 0xffffffff00000000;
-    *(uint32_u *)&g_149fe5d10 = 0;
+    *(uint64_u *)&g_149fe5d08 = 127;
     *(uint32_u *)&g_149fe5d1c = 1000;
+    *(uint32_u *)&g_149fe5d10 = 0;
     *(uint64_u *)&g_149fe5d28 = 127;
     *(uint64_u *)&g_149fe5d20 = 0xffffffff00000000;
     *(uint32_u *)&g_149fe5d30 = 0;

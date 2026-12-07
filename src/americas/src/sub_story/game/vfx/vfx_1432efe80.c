@@ -9,7 +9,7 @@ int8_t sub_1432efe80(struct s_1432efe80_0 *a1)
     struct s_1432efe80_33 *v3;
 
     v1 = (struct s_1432efe80_32 *)a1->f0x10_64;
-    if ((v1->f0x348_32 & 0x410) != 16) {
+    if (__builtin_expect(!!((v1->f0x348_32 & 0x410) != 16), 0)) {
         return 0;
     }
     if (a1->f0x118_16 == 0) {

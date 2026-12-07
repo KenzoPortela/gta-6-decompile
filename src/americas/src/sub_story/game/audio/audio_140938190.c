@@ -10,7 +10,7 @@ int32_t class_1465ff630__vf4_off1(struct s_140938190_0 *a1)
     uint32_t v3;
 
     v1 = (struct s_140938190_32 *)sub_1409381e0(a1->f0x10_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     if (a1->f0x18_8 != 1) {

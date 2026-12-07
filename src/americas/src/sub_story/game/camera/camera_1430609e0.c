@@ -31,8 +31,8 @@ void sub_1430609e0(struct s_1430609e0_0 *a1, struct s_1430609e0_1 *a2, struct s_
                     if ((void *)&v1->f0x1490_32 == a1) {
                         return;
                     }
-                    a1->f0x0_64 = v1->f0x1490_64;
                     a1->f0xc_32 = v2;
+                    a1->f0x0_64 = v1->f0x1490_64;
                     v4 = (void *)v1 + 5272;
                     a1->f0x8_32 = *(uint32_u *)v4;
                     return;
@@ -51,7 +51,7 @@ L_b9:
     }
     if (v6 == 5) {
         v7 = v5->f0x0_f32;
-        if (1e-6f >= f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v7) ^ u128(0x8000000080000000, 0x8000000080000000))), v7)) {
+        if (__builtin_expect(!!(1e-6f >= f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v7) ^ u128(0x8000000080000000, 0x8000000080000000))), v7)), 1)) {
             return;
         }
     }

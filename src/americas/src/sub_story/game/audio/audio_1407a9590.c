@@ -10,7 +10,7 @@ int8_t sub_1407a9590(void)
     uint32_t v3;
 
     v1 = sub_1407a95e0();
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v2 = 0;
     } else {
         v2 = 1;

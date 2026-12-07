@@ -56,8 +56,8 @@ struct s_141d1f530_0 *sub_141d1f530(struct s_141d1f530_0 *a1)
     *(uint64_u *)(((char *)((void *)a1)) + 0x28c28) = 0x3f800000;
     *(uint128_t *)(((char *)((void *)a1)) + 0x28c30) = 0;
     a1->f0x28c40_32 = 0xbf800000;
-    a1->f0x28c50_32 = 0x1ffff;
     a1->f0x28c80_32 = 0;
+    a1->f0x28c50_32 = 0x1ffff;
     *(v256_u *)(((char *)((void *)a1)) + 0x28c60) = v256(0, 0, 0, 0);
     a1->f0x28c90_32 = 0x1ffff;
     *(v256_u *)(((char *)((void *)a1)) + 0x28ca0) = v256(0, 0, 0, 0);

@@ -7,7 +7,7 @@
 
 int8_t sub_1420f2f90(uint64_t a1, uint32_t a2, uint32_t a3)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_1420f2f90_32 *v2, *v4;
     uint64_t v3, v5, v9;
     void *v6;
@@ -37,7 +37,7 @@ int8_t sub_1420f2f90(uint64_t a1, uint32_t a2, uint32_t a3)
     v8 = (struct s_1420f2f90_33 *)v4->f0x8_64;
     if (v8 != NULL) {
         v9 = sub_1406e5ea0(v8->f0xf0_64, v8->f0xf8_16, a1, 0);
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             v10 = *(uint32_u *)(v9 + ((uint64_t)(a3 >> 5) << 2) + 24);
             if ((v10 >> (a3 & 0x1f)) & 1) {
                 return 1;

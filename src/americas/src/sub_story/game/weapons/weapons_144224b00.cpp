@@ -120,7 +120,7 @@ void class_1465b7dc0::sub_144224d00()
         v5 = ((uint64_t)(sub_140417e80(((struct s_140d24360_0 *)(*(uint64_u *)&g_14a9b3e18)), *(uint32_u *)(this->f0x8_64 + 100), ((struct s_1404e9720_34 *)(local_88)))));
         v6 = (void *)this->f0x8_64;
         v7 = *(float_u *)(((char *)(v6)) + ((uint64_t)((uint32_t)this->f0x155_8 & 1) << 2) + 124);
-        if ((v4 | v2) != 0 && (v3 | v5) != 0) {
+        if (__builtin_expect(!!((v4 | v2) != 0 && (v3 | v5) != 0), 0)) {
             sub_140417e80(((struct s_140d24360_0 *)(*(uint64_u *)&g_14a9b3e18)), 0x5685cbc9, ((struct s_1404e9720_34 *)(local_88)));
             v6 = (void *)this->f0x8_64;
         }
@@ -221,8 +221,8 @@ void sub_144224f20(struct s_144224f20_0 *a1, struct s_144224f20_1 *a2, void *a3)
                 *(uint8_t *)(((char *)(v9)) + v23) = v7;
                 a1->f0x4_32 = a1->f0x4_32 + 1;
                 v24 = (v8 << 4) | v23;
-                v25 = (void *)a1->f0x8_64;
                 v26 = a1->f0x0_32 << 4;
+                v25 = (void *)a1->f0x8_64;
                 if (v24 == v26) {
                     v27 = v24;
                 } else {

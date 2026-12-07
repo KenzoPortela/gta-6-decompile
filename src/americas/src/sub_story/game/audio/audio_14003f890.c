@@ -19,7 +19,7 @@ void sub_14003f890(struct s_14003f890_0 *a1, struct s_14003f890_1 *a2)
     int16_t v83;
 
     v1 = a1->f0x1864_32;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 0)) {
         a2->f0xf8_8 = 0;
         memset((void *)a1 + 5680, 0, 544);
         rbp = 0;
@@ -30,7 +30,7 @@ void sub_14003f890(struct s_14003f890_0 *a1, struct s_14003f890_1 *a2)
         for (;;) {
             if (*(uint16_u *)(v3 + (v4 << 1)) != v2) goto continue_14003fa64;
             v5 = v1 - 1;
-            if (v5 != (uint32_t)v4) {
+            if (__builtin_expect(!!(v5 != (uint32_t)v4), 0)) {
                 *(uint16_u *)(v3 + ((uint64_t)(uint32_t)v4 << 1)) = *(uint16_u *)(v3 + ((uint64_t)v5 << 1));
                 v4 = a1->f0x1864_32 - 1;
             }
@@ -39,18 +39,18 @@ void sub_14003f890(struct s_14003f890_0 *a1, struct s_14003f890_1 *a2)
             break;
         continue_14003fa64:
             v4 = v4 + 1;
-            if ((uint32_t)v1 == v4) {
+            if (__builtin_expect(!!((uint32_t)v1 == v4), 1)) {
                 v6 = v1;
                 break;
             }
         }
         a2->f0xf8_8 = 0;
-        if ((int32_t)v6 > 0) {
+        if (__builtin_expect(!!((int32_t)v6 > 0), 0)) {
             v7 = (void *)a1->f0x1868_64;
             v8 = (void *)a1->f0x1aa0_64;
             v9 = (void *)a1 + 5680;
             memcpy(v9, v8 + (uint64_t)(uint32_t)*(int16_u *)v7 * 544, 544);
-            if (v6 != 1) {
+            if (__builtin_expect(!!(v6 != 1), 0)) {
                 v10 = (void *)a1 + 5952;
                 v11 = (void *)a1 + 5984;
                 v12 = (void *)a1 + 6016;

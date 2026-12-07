@@ -35,7 +35,7 @@ void class_1465f9580::vf15()
                             if (v8 != NULL) {
                                 v9 = ((char *)(v8)) + v6 * *(uint32_u *)&g_14ab73a88;
                                 v10 = *(uint64_u *)(*(uint64_u *)v9 + 80);
-                                if (v10 == (uint64_t)class_1465f7e20__deleting_dtor) {
+                                if (__builtin_expect(!!(v10 == (uint64_t)class_1465f7e20__deleting_dtor), 0)) {
                                     class_1465f7e20__deleting_dtor((struct class_1465f7e20 *)v9, 1);
                                 } else if (v10 == (uint64_t)class_1465f9850__deleting_dtor) {
                                     class_1465f9850__deleting_dtor((struct class_1465f9850 *)v9, 1);

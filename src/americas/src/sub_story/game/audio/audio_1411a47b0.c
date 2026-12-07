@@ -71,8 +71,8 @@ void sub_1411a47b0(struct s_1411a47b0_0 *a1, void *a2)
                 *(uint8_t *)(v9 + v22) = v7;
                 *(uint32_u *)&g_148010bbc = *(uint32_u *)&g_148010bbc + 1;
                 v23 = (v8 << 4) | v22;
-                v24 = *(ptr_u *)&g_148010bc0;
                 v25 = *(uint32_u *)&g_148010bb8 << 4;
+                v24 = *(ptr_u *)&g_148010bc0;
                 if (v23 == v25) {
                     v26 = v23;
                 } else {
@@ -123,8 +123,8 @@ void sub_1411a47b0(struct s_1411a47b0_0 *a1, void *a2)
                     if (sub_overflow_s8(0, *(uint8_t *)v41)) goto continue_b20;
                     v42 = (uint64_t)v39 + (v40 << 3) + 16;
                     v43 = *(uint32_u *)v42;
-                    v44 = *(ptr_u *)&g_148010bc0;
                     v45 = *(uint32_u *)&g_148010bb8 - 1;
+                    v44 = *(ptr_u *)&g_148010bc0;
                     v46 = (v43 >> 7) & v45;
                     for (;;) {
                         v47 = v44 + v46 * 144;

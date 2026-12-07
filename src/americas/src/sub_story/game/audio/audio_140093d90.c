@@ -38,7 +38,7 @@ void sub_140093d90(struct s_140093d90_0 *a1)
     v3 = sub_144f24130(&local_48, &local_50);
     v4 = (struct s_140093d90_32 *)local_50;
     a1->f0x2c_32 = 0;
-    if (a1->f0x28_32 < (uint32_t)v3) {
+    if (__builtin_expect(!!(a1->f0x28_32 < (uint32_t)v3), 0)) {
         v5 = (void *)sub_144d9c140(8, (uint64_t)(uint32_t)v3 << 3);
         v6 = a1->f0x2c_32;
         if (v6 != 0) {
@@ -58,8 +58,8 @@ void sub_140093d90(struct s_140093d90_0 *a1)
     do {
         v8 = (struct s_142079110_1 *)v4->f0x0_64;
         if (v8 == NULL) goto continue_b10;
-        v9 = a1->f0x2c_32;
         v10 = (void *)a1->f0x30_64;
+        v9 = a1->f0x2c_32;
         a1->f0x2c_32 = v9 + 1;
         *(ptr_u *)(v10 + ((uint64_t)v9 << 3)) = v8;
         v11 = *(ptr_u *)&g_149e576c8;
@@ -108,7 +108,7 @@ void sub_140093f70(void *a1)
     do {
         v2 = (struct s_140093f70_32 *)v1->f0x8_64;
         v3 = *(ptr_u *)a1;
-        if (v3 != v1) {
+        if (__builtin_expect(!!(v3 != v1), 0)) {
             while (v3 != NULL) {
                 v4 = (struct s_140093f70_32 *)v3->f0x8_64;
                 if (v4 == v1) {
@@ -242,8 +242,8 @@ break_b11:
         if (v21 == v24) {
             v26 = atomic_add32((uint64_t)&v20->f0x10_32, 1);
             v27 = v20->f0x28_64 + v22;
-            *(uint32_u *)v27 = *(uint32_u *)v27 | v20->f0x30_32;
             v28 = (void *)v20->f0x0_64;
+            *(uint32_u *)v27 = *(uint32_u *)v27 | v20->f0x30_32;
             if (v28 == NULL) break;
             v18 = v28 + v20->f0x8_32 * (uint32_t)v21;
             if (v20->f0x18_64 != 0) {

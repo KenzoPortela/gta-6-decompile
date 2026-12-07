@@ -64,7 +64,7 @@ int32_t sub_141166090(void *a1, uint32_t a2, int32_t a3, uint32_t a4)
     uint64_t v4;
     uint32_t local_34;
 
-    if (a3 < 0) {
+    if (__builtin_expect(!!(a3 < 0), 0)) {
         v1 = 0;
     } else {
         v2 = a1 + 1184;
@@ -93,7 +93,7 @@ int32_t sub_141166150(void *a1, uint32_t a2, struct s_141166150_2 *a3, uint32_t 
 
     v1 = a5;
     v2 = a6;
-    if (a4 == 0) {
+    if (__builtin_expect(!!(a4 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = a4;

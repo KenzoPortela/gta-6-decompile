@@ -113,7 +113,7 @@ void sub_1418106e0(void *a1, struct s_1418106e0_1 *a2)
     v18 = f32_min_x86(v15, as_f32((uint32_t)v16) - v7);
     *(uint16_u *)&local_e0[16] = v17 + (uint32_t)v9;
     sub_141810a60(a1, local_e0);
-    if (*(float_u *)&local_e0[12] > v18 * v18) {
+    if (__builtin_expect(!!(*(float_u *)&local_e0[12] > v18 * v18), 0)) {
         v19 = v17 + v10;
         *(uint32_u *)&local_e0[92] = 3;
         *(uint32_u *)&local_e0[100] = 1;
@@ -137,7 +137,7 @@ void sub_1418106e0(void *a1, struct s_1418106e0_1 *a2)
                 v25 = *(uint32_u *)&local_e0[80];
                 v26 = *(uint32_u *)&local_e0[92];
                 do {
-                    if (v24 <= 79) {
+                    if (__builtin_expect(!!(v24 <= 79), 0)) {
                         *(uint16_u *)&local_e0[16] = v25;
                         sub_141810a60(*(uint64_u *)&local_e0[56], local_e0);
                     }
@@ -153,7 +153,7 @@ void sub_1418106e0(void *a1, struct s_1418106e0_1 *a2)
                 v29 = 0;
                 v30 = *(uint32_u *)&local_e0[84];
                 do {
-                    if ((uint32_t)*(uint64_u *)&local_e0[32] + v29 <= 79) {
+                    if (__builtin_expect(!!((uint32_t)*(uint64_u *)&local_e0[32] + v29 <= 79), 0)) {
                         *(uint16_u *)&local_e0[16] = v30;
                         sub_141810a60(v27, local_e0);
                     }
@@ -169,7 +169,7 @@ void sub_1418106e0(void *a1, struct s_1418106e0_1 *a2)
                     v34 = *(uint32_u *)&local_e0[88];
                     v35 = *(uint32_u *)&local_e0[100];
                     do {
-                        if (v33 <= 59) {
+                        if (__builtin_expect(!!(v33 <= 59), 0)) {
                             *(uint16_u *)&local_e0[16] = v34;
                             sub_141810a60(*(uint64_u *)&local_e0[56], local_e0);
                         }
@@ -201,8 +201,8 @@ void sub_1418106e0(void *a1, struct s_1418106e0_1 *a2)
             *(uint32_u *)&local_e0[92] = *(uint32_u *)&local_e0[92] + 2;
             *(uint32_u *)&local_e0[84] = *(uint32_u *)&local_e0[84] - 59;
             *(uint32_u *)&local_e0[88] = *(uint32_u *)&local_e0[88] - 61;
-            *(uint32_u *)&local_e0[100] = *(uint32_u *)&local_e0[100] + 2;
             *(uint64_u *)&local_e0[32] = v40 - 1;
+            *(uint32_u *)&local_e0[100] = *(uint32_u *)&local_e0[100] + 2;
             v42 = *(uint64_u *)&local_e0[40];
             *(uint64_u *)&local_e0[64] = v41 + 1;
             *(uint64_u *)&local_e0[40] = v42 + 59;
@@ -236,7 +236,7 @@ void sub_141810a60(void *a1, struct s_141810a60_1 *a2)
     struct s_141810a60_32 *v3;
     struct s_141810a60_33 *v5;
     float v6, v7, v16, v18, v19, v20;
-    int32_t v8, v9, v23;
+    uint32_t v8, v9, v23;
     void *v10, *v12, *v24, *v32;
     uint32_t v11, v33;
     uint128_t v13, v14, v15, v17;
@@ -258,8 +258,8 @@ void sub_141810a60(void *a1, struct s_141810a60_1 *a2)
         return;
     }
     v5 = (struct s_141810a60_33 *)a2->f0x0_64;
-    local_8c = 0;
     local_90 = v4;
+    local_8c = 0;
     v6 = a2->f0x8_f32;
     v7 = v5->f0x4_f32;
     sub_14513c360(a1, v1, v7 - v6, v6 + v7, &local_8c, &local_90);

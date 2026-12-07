@@ -26,7 +26,7 @@ uint64_t class_146337d60::vf31()
     }
     this->f0x2ba_8 = this->f0x2ba_8 & 0x7f;
     v2 = (struct s_1414963d0_32 *)sub_140dcee30(((struct s_1400016d0_33 *)(this->f0x10_64)), this->f0x230_32);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v2->f0x6_8 = v2->f0x6_8 & 0xbf;
     }
     return sub_140c30d20(((struct class_14632f570 *)(this)));

@@ -44,7 +44,7 @@ struct class_14667a940 *class_14667a940::ctor(struct s_1407d3690_1 *a2)
 
     v1 = (struct s_1407d3690_32 *)a2->f0x80_64;
     v2 = a2->f0xa8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v3 = 0;
     } else {
         v3 = v1->f0x40_64;
@@ -79,7 +79,7 @@ void class_14667abc0__vf9(struct class_14667abc0 *self)
         }
     }
     v4 = atomic_cas32((uint64_t)&self->f0x20_32, 0, 0xffffffff);
-    if (-v4 != 0) {
+    if (__builtin_expect(!!(-v4 != 0), 0)) {
         do {
             pause();
             v5 = atomic_cas32((uint64_t)&self->f0x20_32, 0, 0xffffffff);
@@ -88,7 +88,7 @@ void class_14667abc0__vf9(struct class_14667abc0 *self)
     sub_1407d3ba0(((struct s_14076b190_32 *)(((char *)((void *)self)) + 32)));
     v6 = atomic_add32((uint64_t)&self->f0x20_32, 1);
     v7 = atomic_cas32((uint64_t)&self->f0x38_32, 0, 0xffffffff);
-    if (-v7 != 0) {
+    if (__builtin_expect(!!(-v7 != 0), 0)) {
         do {
             pause();
             v8 = atomic_cas32((uint64_t)&self->f0x38_32, 0, 0xffffffff);
@@ -97,7 +97,7 @@ void class_14667abc0__vf9(struct class_14667abc0 *self)
     sub_1407d3ba0(((struct s_14076b190_32 *)(((char *)((void *)self)) + 56)));
     v9 = atomic_add32((uint64_t)&self->f0x38_32, 1);
     v10 = atomic_cas32((uint64_t)&self->f0x50_32, 0, 0xffffffff);
-    if (-v10 != 0) {
+    if (__builtin_expect(!!(-v10 != 0), 0)) {
         do {
             pause();
             v11 = atomic_cas32((uint64_t)&self->f0x50_32, 0, 0xffffffff);
@@ -126,9 +126,9 @@ void sub_1407d37f0(struct class_1465e2180 *a1)
     if (*(uint8_t *)(a1->f0x20_64 + 120) == 255) {
         return;
     }
-    if (a1->f0x78_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x78_64 == 0), 0)) {
         v1 = (struct s_144f92480_0 *)sub_144f97130(72);
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             sub_140433170(local_108);
         } else {
             sub_144f92480(v1);

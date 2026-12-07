@@ -26,7 +26,7 @@ void sub_14186a560(struct s_14186a560_0 *a1, void *a2, void *a3)
     VCALL(a3, 1)(a3, &local_3c, v2, v1);
     v5 = local_3c;
     v6 = a1->f0x6f94_32;
-    if (v6 == a1->f0x6f90_32) {
+    if (__builtin_expect(!!(v6 == a1->f0x6f90_32), 0)) {
         v7 = (v6 > 1 ? v6 >> 1 : 1) + v6;
         if (v7 < 33) {
             v8 = v6;

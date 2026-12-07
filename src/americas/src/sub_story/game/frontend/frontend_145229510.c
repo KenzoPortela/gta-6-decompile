@@ -13,7 +13,7 @@ int32_t sub_145229510(struct s_145229510_0 *a1)
     uint32_t v3;
     int32_t v4;
 
-    if (a1->f0x28_16 == 0) {
+    if (__builtin_expect(!!(a1->f0x28_16 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = (void *)a1 + 24;

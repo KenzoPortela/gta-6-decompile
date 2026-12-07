@@ -28,7 +28,7 @@ void sub_1413b4d80(struct class_146519000 *a1)
     struct s_144f01450_0 *v12;
     struct class_14620d2a0 *v14;
 
-    if ((uint32_t)sub_144dc06c0(a1->f0x7d0_32) < 750) {
+    if (__builtin_expect(!!((uint32_t)sub_144dc06c0(a1->f0x7d0_32) < 750), 1)) {
         return;
     }
     v1 = a1->f0x10_64 + 156;
@@ -72,7 +72,7 @@ void sub_1413b4d80(struct class_146519000 *a1)
     v12 = (struct s_144f01450_0 *)sub_144f013e0(*(uint32_u *)(((char *)(v11)) + 156));
     if (v12 != NULL) {
         v13 = sub_1457570d0(v12);
-        if (v13 != 0) {
+        if (__builtin_expect(!!(v13 != 0), 1)) {
             v14 = (struct class_14620d2a0 *)sub_140871a00();
             if (v14 != NULL) {
                 ((struct class_14620d2a0 *)(v14))->ctor(v13, v11);
@@ -93,7 +93,7 @@ int32_t sub_1413b4ed0(struct s_1413b4ed0_0 *a1)
     uint32_t local_1c;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
-    if (a1->f0x154_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x154_8 != 0), 1)) {
         return v1;
     }
     v2 = a1->f0x230_32;

@@ -550,7 +550,7 @@ struct class_146396670 *sub_142513940(void)
     struct class_146396670 *v1;
 
     v1 = (struct class_146396670 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(96, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_146396670 *)(v1))->ctor();
     }
     return v1;
@@ -812,7 +812,7 @@ struct class_14659e650 *sub_142513d40(void)
 
 void sub_142513d50(uint64_t a1, void *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_145741480(a2); return;
     }
     return;
@@ -915,7 +915,7 @@ void sub_142513f00(uint64_t a1, struct s_142513f00_1 *a2)
 {
     void *v1;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         a2->f0x8_64 = 0;
         a2->f0x10_32 = 0;
         a2->f0x0_8 = 1;
@@ -1046,7 +1046,7 @@ struct s_145af4350_0 *sub_142514100(void)
     struct s_145af4350_0 *v1;
 
     v1 = (struct s_145af4350_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(12, 4);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_145af4350(v1);
     }
     return v1;
@@ -1054,7 +1054,7 @@ struct s_145af4350_0 *sub_142514100(void)
 
 void sub_142514130(uint64_t a1, struct s_145af4350_0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_145af4350(a2); return;
     }
     return;
@@ -1085,7 +1085,7 @@ struct class_14659e650 *sub_142514170(void)
 
 void sub_142514180(uint64_t a1, void *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_1457d7840(a2); return;
     }
     return;
@@ -1173,7 +1173,7 @@ struct class_14659e650 *sub_1425142a0(void)
 
 void sub_1425142b0(uint64_t a1, struct s_145810fe0_0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_145810fe0(a2); return;
     }
     return;
@@ -1194,7 +1194,7 @@ struct s_1457429e0_0 *sub_1425142e0(void)
     struct s_1457429e0_0 *v1;
 
     v1 = (struct s_1457429e0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1457429e0(v1);
     }
     return v1;

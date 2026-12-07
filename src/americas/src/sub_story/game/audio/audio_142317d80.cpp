@@ -22,17 +22,17 @@ void sub_142317d80(struct s_142317d80_0 *a1, void *a2)
     if ((uint8_t)sub_14530d6f0(a1) == 0) {
         return;
     }
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = (struct s_142317d80_32 *)a1->f0x8_64;
         v2 = (uint64_t)local_1028;
         a2 = NULL;
     } else {
         v3 = (uint32_t)strlen(a2);
         if ((int32_t)v3 > 255) {
-            if (v3 > 2047) {
-                ((struct class_1461ace10 *)((struct class_1461ace10 *)local_1028))->ctor(*(uint32_u *)(a1->f0x8_64 + 20), a2);
-            } else {
+            if (!(v3 > 2047)) {
                 ((struct class_1461acd90 *)((struct class_1461acd90 *)local_1028))->ctor(*(uint32_u *)(a1->f0x8_64 + 20), a2);
+            } else {
+                ((struct class_1461ace10 *)((struct class_1461ace10 *)local_1028))->ctor(*(uint32_u *)(a1->f0x8_64 + 20), a2);
             }
             sub_1406c5270(a1);
             return;

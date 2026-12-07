@@ -22,7 +22,7 @@ uint64_t class_146483610::vf7(struct s_14002dec0_36 *a2)
 
     ((struct class_1465d8f10 *)((struct class_1465d8f10 *)this))->vf7();
     v1 = (struct s_14364dd20_32 *)sub_144f96a30(a2->f0x80_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = (struct s_14364dd20_33 *)v1->f0x18_64;
@@ -92,7 +92,7 @@ break_b19:
         v2 = (struct s_14364dd20_33 *)VCALL(v16, 5)(v16, 0xc6d2b81e);
         if ((uint8_t)(uint64_t)v2 != 0) {
             v2 = (struct s_14364dd20_33 *)sub_140be7460(v16->f0xbc_32, ((void *)(v16->f0xc0_64)), v14);
-            if (v2 != NULL) {
+            if (__builtin_expect(!!(v2 != NULL), 1)) {
                 v2 = (struct s_14364dd20_33 *)VCALL(v2, 7)(v2, a2);
             }
         }

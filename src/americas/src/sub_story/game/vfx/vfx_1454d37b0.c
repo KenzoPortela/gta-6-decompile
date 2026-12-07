@@ -37,7 +37,7 @@ void sub_1454d37b0(struct s_1454d37b0_0 *a1, void *a2)
         } while (v2 != v3);
     }
     v18 = (struct s_1454d37b0_32 *)a1->f0x90_64;
-    if (v18 == NULL) {
+    if (__builtin_expect(!!(v18 == NULL), 1)) {
         return;
     }
     if (v18->f0x14_32 != 0) {

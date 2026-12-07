@@ -12,11 +12,11 @@ uint64_t sub_140302fd0(uint32_t a1)
     uint32_t v2;
 
     v1 = (struct s_140302fd0_32 *)sub_144e929d0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = (uint32_t)v1->f0x99_8 & 7;
-    if (v2 == 4) {
+    if (__builtin_expect(!!(v2 == 4), 0)) {
         return sub_140058f30(&g_1492653a0, a1);
     }
     if (v2 == 5) {

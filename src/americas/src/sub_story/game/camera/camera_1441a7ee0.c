@@ -24,7 +24,7 @@ void sub_1441a7ee0(uint32_t a1, void *a2, uint32_t a3, uint64_t a4)
         sub_140019da0(*(uint32_u *)v3->f0x0_64, &local_3c);
         if (local_3c == a3) break;
         v2 = v2 + 8;
-        if (v1 == v2) {
+        if (__builtin_expect(!!(v1 == v2), 1)) {
             return;
         }
     }

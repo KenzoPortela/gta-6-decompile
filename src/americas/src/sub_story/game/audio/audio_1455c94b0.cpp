@@ -11,7 +11,7 @@ uint64_t class_14659f5d0::vf36(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a
     uint64_t v2, v3, v4;
 
     v1 = ((struct s_14004bc60_32 *)(*(ptr_u *)(a5 + 8)));
-    if (v1->f0x1d_8 == 3) {
+    if (__builtin_expect(!!(v1->f0x1d_8 == 3), 0)) {
         v2 = sub_144f83350(v1, this->f0x8_64);
         v3 = this->f0x40_64;
         v4 = v3 > 4 ? v3 : 4;

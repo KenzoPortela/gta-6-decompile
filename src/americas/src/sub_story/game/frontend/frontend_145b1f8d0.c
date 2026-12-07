@@ -11,7 +11,7 @@ void *sub_145b1f8d0(struct s_145b1f8d0_0 *a1)
     void *v4, *v5;
 
     v1 = a1->f0x4_32;
-    if (v1 == a1->f0x0_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x0_32), 0)) {
         v2 = v1 >> 1;
         ((void (*)(FD_ANYARGS))sub_145b1f930)(a1, (v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
         v3 = a1->f0x4_32;
@@ -38,8 +38,8 @@ void sub_145b1f930(struct s_145b1f930_0 *a1, uint32_t a2)
     v2 = sub_144d9c140(8, (v1 << 3) + (v1 << 4));
     v3 = a1->f0x4_32;
     if (v3 != 0) {
-        v4 = ((uint64_t)v3 << 3) + ((uint64_t)v3 << 4);
         v5 = a1->f0x8_64 + 8;
+        v4 = ((uint64_t)v3 << 3) + ((uint64_t)v3 << 4);
         v6 = 0;
         do {
             v7 = (void *)(v2 + v6);

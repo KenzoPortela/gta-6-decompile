@@ -20,7 +20,7 @@ uint64_t class_146568df0::vf107(uint32_t a2)
         return (uint64_t)v2;
     }
     v2 = (void *)sub_144e88f60(v1);
-    if ((uint8_t)(uint64_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)(uint64_t)v2 == 0), 1)) {
         return (uint64_t)v2;
     }
     v3 = (void *)v1->f0x12198_64;

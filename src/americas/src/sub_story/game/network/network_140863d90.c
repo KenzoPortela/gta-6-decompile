@@ -35,8 +35,8 @@ void sub_140863e50(void *a1, void *a2, void *a3)
     uint128_t local_38;
     uint128_t local_28;
 
-    v1 = *(ptr_u *)a2;
     local_28 = *(uint128_t *)a1;
+    v1 = *(ptr_u *)a2;
     sub_1453fa2c0(&local_28, v1, a3);
     v2 = *(ptr_u *)a2;
     local_38 = *(uint128_t *)(a1 + 16);

@@ -19,7 +19,7 @@ int8_t sub_14486fb40(uint64_t a1, void *a2, uint64_t a3, struct s_14486fb40_3 *a
     *(uint128_t *)local_58 = 0;
     *(uint128_u *)&local_58[12] = 0;
     *(uint64_u *)&local_58[28] = 0xffffffff;
-    if ((uint32_t)a1 == 0) {
+    if (__builtin_expect(!!((uint32_t)a1 == 0), 1)) {
         return 0;
     }
     v1 = (rsi & 0xffffffffffffff00) | 1;
@@ -67,7 +67,7 @@ void sub_14486fc10(struct s_14486fc10_0 *a1, struct s_14486fc10_1 *a2)
         }
     }
     if (a2->f0x10_64 != 0) {
-        if (a1->f0x10_64 == 0) {
+        if (__builtin_expect(!!(a1->f0x10_64 == 0), 1)) {
             a1->f0x20_64 = a2->f0x20_64;
             *(uint128_u *)&a1->f0x10_64 = *(uint128_u *)&a2->f0x10_64;
         }

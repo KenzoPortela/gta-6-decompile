@@ -47,7 +47,7 @@ int32_t sub_1457cd190(uint32_t a1, struct s_1457cd190_1 *a2, float a3)
             v1 = 0;
         } else {
             v3 = (struct s_1457cd190_32 *)sub_141211e30(v2 + 16, a1, 0);
-            if (v3 != NULL) {
+            if (__builtin_expect(!!(v3 != NULL), 0)) {
                 ((void (*)(FD_ANYARGS))sub_140019da0)(v3->f0x1c_32, &local_3c, 0);
                 v1 = local_3c;
             } else {
@@ -56,7 +56,7 @@ int32_t sub_1457cd190(uint32_t a1, struct s_1457cd190_1 *a2, float a3)
         }
     }
     v4 = (struct s_1457cd190_33 *)sub_1453bc3d0(a2);
-    if (((v4 == NULL) | (v1 == 0)) == 0) {
+    if (__builtin_expect(!!(((v4 == NULL) | (v1 == 0)) == 0), 0)) {
         v5 = (uint128_t)as_u32(a3);
         local_38 = v_shuffle32x4(v5, v5, 0, 0, 0, 0);
         v6 = (struct s_1457cd190_34 *)v4->f0x8_64;

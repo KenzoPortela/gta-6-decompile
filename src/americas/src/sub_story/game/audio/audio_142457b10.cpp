@@ -13,8 +13,8 @@ float class_1461d86b0::vf7()
     v256_t v8, v9, v10, v15, v16;
     uint128_t v11, v12, v13, v14;
 
-    v1 = this->f0x20_f32;
     v2 = this->f0x24_f32;
+    v1 = this->f0x20_f32;
     v3 = *(uint16_u *)&g_14aa4bb98;
     v4 = *(ptr_u *)&g_14aa4bb90;
     if (v3 != *(uint16_u *)&g_14aa4bb9a) {
@@ -22,7 +22,7 @@ float class_1461d86b0::vf7()
     } else {
         v6 = (uint64_t)v3 << 2;
         v7 = (void *)sub_144d9c140(4, v6 + 64);
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 1)) {
             if (v3 != 16) {
                 if (v3 != 32) {
                     memcpy(v7, v4, v6);

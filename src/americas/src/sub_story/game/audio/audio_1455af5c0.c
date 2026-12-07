@@ -10,8 +10,8 @@ void sub_1455af5c0(uint64_t a1, uint64_t a2)
     void *v2;
 
     v1 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-    if ((int32_t)a1 < 0) {
-        if (v1 == 0) {
+    if (__builtin_expect(!!((int32_t)a1 < 0), 1)) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             sub_1455db994();
             a1 = __clobbered_rcx;
         }

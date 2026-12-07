@@ -20,11 +20,11 @@ int32_t sub_1417f1640(void *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = (struct s_1417f1640_33 *)v1->f0x0_64;
     local_8 = (uint64_t)v3;
-    if (v2 <= (uint64_t)v3) {
+    if (__builtin_expect(!!(v2 <= (uint64_t)v3), 0)) {
         if (v2 + 0x1fffff >= (uint64_t)v3) {
             v4 = *(uint64_u *)&g_14abce1e8;
             v5 = (uint64_t)&local_8 - v4;
-            if (((v5 > 0xffffff) | ((uint64_t)&local_8 < v4)) == 0) {
+            if (__builtin_expect(!!(((v5 > 0xffffff) | ((uint64_t)&local_8 < v4)) == 0), 1)) {
                 *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
                 v1 = ((struct s_1417f1640_32 *)(*(ptr_u *)a1));
                 v3 = (struct s_1417f1640_33 *)local_8;

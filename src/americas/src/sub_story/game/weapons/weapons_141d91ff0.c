@@ -5,7 +5,7 @@
 void sub_141d91ff0(struct s_141d91ff0_0 *a1, uint64_t a2)
 {
     uint32_t v1, v5;
-    int32_t v2, v3, v4, v6;
+    uint32_t v2, v3, v4, v6;
 
     v1 = a1->f0x100_32;
     v2 = (uint32_t)(a2 << 3) / 10;

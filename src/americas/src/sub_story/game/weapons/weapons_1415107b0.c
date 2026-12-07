@@ -6,7 +6,7 @@ int8_t sub_1415107b0(struct s_1415107b0_0 *a1)
 {
     uint16_t v1;
 
-    if (a1->f0x10_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x10_16 != 0), 0)) {
         return 1;
     }
     v1 = a1->f0x20_16;

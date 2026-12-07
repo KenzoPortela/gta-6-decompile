@@ -12,7 +12,7 @@ int32_t sub_140da3ba0(struct s_140da3ba0_0 *a1, uint8_t a2)
 
     v1 = sub_144da10f0(a1->f0x9c_32);
     if (v1 != 0) {
-        if ((uint32_t)sub_144e92640(v1 + 288, 338) != -1) {
+        if (__builtin_expect(!!((uint32_t)sub_144e92640(v1 + 288, 338) != -1), 0)) {
             return sub_140da3bf0(a1, a2, 1);
         }
     }

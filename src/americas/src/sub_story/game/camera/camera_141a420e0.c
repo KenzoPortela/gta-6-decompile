@@ -27,7 +27,7 @@ void sub_141a420f0(struct s_141a420f0_0 *a1, struct s_141a420f0_1 *a2)
     uint16_t v13;
 
     v1 = a2->f0x4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = a1->f0x10_32;
@@ -126,10 +126,10 @@ void sub_141a42270(struct s_141a42270_0 *a1, uint32_t a2)
         v6 = v2 + ((uint64_t)(a2 % v5) << 3);
         v7 = *(ptr_u *)v6;
         if (v7 == NULL) break;
-        if (v7->f0x0_32 != a2) {
+        if (__builtin_expect(!!(v7->f0x0_32 != a2), 0)) {
             for (;;) {
                 v8 = (struct s_141a42270_33 *)v7->f0x8_64;
-                if (v8 == NULL) {
+                if (__builtin_expect(!!(v8 == NULL), 0)) {
                     return;
                 }
                 if (v8->f0x0_32 != a2) {

@@ -11,7 +11,7 @@ void sub_1416abfa0(struct s_1416abfa0_0 *a1)
     struct s_1416abfa0_33 *v5, *v6;
 
     v1 = a1->f0x8_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = 0;
         v3 = v1;
         do {

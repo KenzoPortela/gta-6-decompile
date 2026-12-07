@@ -26,7 +26,7 @@ void class_146681ae0::vf3()
         }
     }
     this->f0x11f94_32 = 0;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x11f98_64 = 0;

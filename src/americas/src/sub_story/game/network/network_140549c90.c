@@ -5,12 +5,12 @@
 
 int8_t sub_140549c90(uint64_t a1)
 {
-    uint8_t v1;
+    int8_t v1;
     uint64_t v2;
 
     v1 = a1 - 2;
     if (v1 <= 8) {
-        if (((uint32_t)353 >> ((uint32_t)v1 & 0x1f)) & 1) {
+        if (__builtin_expect(!!(((uint32_t)353 >> ((uint32_t)v1 & 0x1f)) & 1), 1)) {
             return 0;
         }
     }

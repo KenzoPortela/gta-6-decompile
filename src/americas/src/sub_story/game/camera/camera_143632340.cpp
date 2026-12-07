@@ -38,7 +38,7 @@ uint64_t class_146481c70::vf23(struct s_14006be10_32 *a2)
     ((struct class_14647c600 *)((struct class_14647c600 *)this))->vf23(((struct s_1402432d0_32 *)(local_98)));
 L_b7:
     v8 = a2->f0x60_64;
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 1)) {
         v8 = ((fn_t)v8)(((uint64_t)a2 + 15) & 0xfffffffffffffff0);
     }
     return v8;

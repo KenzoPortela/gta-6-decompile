@@ -10,7 +10,7 @@ uint64_t sub_1452648c0(uint32_t a1, void *a2, uint64_t a3, uint64_t a4)
     uint128_t v6, v10;
     void *v9, *v12, *v15;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = (uint32_t)a4;
         v2 = ((a3 + 0x651e95c4d06fbfb1) ^ v1) * 0x9ddfea08eb382d69;
         v3 = ((v2 >> 47) ^ (v1 ^ v2)) * 0x9ddfea08eb382d69;

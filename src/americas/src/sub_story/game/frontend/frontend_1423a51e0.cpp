@@ -80,8 +80,8 @@ uint64_t sub_1423a5350(struct class_1461c60a0 *a1, uint32_t a2, void *a3)
     uint8_t local_40[32];
     uint8_t local_20[28];
 
-    *(ptr_u *)local_20 = a1;
     *(ptr_u *)&local_20[8] = &local_44;
+    *(ptr_u *)local_20 = a1;
     *(ptr_u *)&local_20[16] = a3;
     *(uint32_u *)&local_20[24] = a2;
     local_44 = 0;

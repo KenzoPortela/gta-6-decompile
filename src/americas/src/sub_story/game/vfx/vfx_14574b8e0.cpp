@@ -45,7 +45,7 @@ void sub_14574b960(struct s_140757140_0 *a1, struct s_140757140_0 *a2, struct s_
     if ((uint8_t)sub_144f7b6a0() != 0 || *(uint8_t *)&g_14abbe2e1 != 0) {
         return;
     }
-    if (a4 != 1) {
+    if (__builtin_expect(!!(a4 != 1), 0)) {
         a1 = a2;
     }
     if (a1 != NULL) {

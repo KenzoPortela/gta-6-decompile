@@ -53,7 +53,7 @@ void sub_140e0e410(struct s_144e6e530_1 *a1, struct s_140e0e410_1 *a2, void *a3)
         v5 = a2->f0x8_64 + v2;
         v6 = *(ptr_u *)(v5 + 8);
         if (v6 == NULL) goto continue_b5;
-        if ((uint8_t)sub_14519fae0(v6, a1) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_14519fae0(v6, a1) != 0), 0)) {
             *(uint32_u *)a3 = *(uint32_u *)v5;
             break;
         }

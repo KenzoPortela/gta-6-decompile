@@ -20,7 +20,7 @@ void sub_1411d9480(struct s_1411d9480_0 *a1, float a2)
 
     v1 = a1->f0x8_64 & 0xfffffffffffffff0;
     v2 = *(uint8_t *)(v1 + 250);
-    if (v2 == 7) {
+    if (__builtin_expect(!!(v2 == 7), 1)) {
         v3 = 1.0f;
         a1->f0x448_f32 = v3 * a2;
         return;

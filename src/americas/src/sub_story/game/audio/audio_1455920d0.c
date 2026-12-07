@@ -11,9 +11,9 @@ struct s_1455920d0_0 *sub_1455920d0(struct s_1455920d0_0 *a1, struct s_1455920d0
     uint32_t v1;
     uint64_t local_18;
 
-    *(uint128_u *)a1 = *(uint128_u *)a3;
     a1->f0x10_64 = a3->f0x10_64;
     a1->f0x18_64 = (uint64_t)&g_1499a6ba8;
+    *(uint128_u *)a1 = *(uint128_u *)a3;
     v1 = *(uint32_u *)(a1->f0x0_64 + 12);
     if (v1 != 0) {
         ((void (*)(FD_ANYARGS))sub_144fbb5d0)(*(uint64_u *)a2->f0x10_64, &local_18, v1, 168);

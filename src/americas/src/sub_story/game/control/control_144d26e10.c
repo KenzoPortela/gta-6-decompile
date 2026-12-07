@@ -26,8 +26,8 @@ uint64_t sub_144d26e10(uint64_t a1, struct s_144d26e10_1 *a2, struct s_144d26e10
         v4 = (void *)v3 + 24;
     } else {
         v5 = *(ptr_u *)(a2->f0x10_64 + 536);
-        v4 = v5 + 152;
         v3 = v5 + 128;
+        v4 = v5 + 152;
     }
     *(uint32_u *)v4 = *(uint32_u *)v4 + 1;
     local_10 = (uint64_t)v3;
@@ -37,7 +37,7 @@ uint64_t sub_144d26e10(uint64_t a1, struct s_144d26e10_1 *a2, struct s_144d26e10
     }
     v6 = v3->f0x18_32;
     v3->f0x18_32 = v6 - 1;
-    if (v6 == 1) {
+    if (__builtin_expect(!!(v6 == 1), 0)) {
         return sub_140d0a190(v3, a2);
     }
     return (uint64_t)v4;

@@ -32,7 +32,7 @@ void class_146197250::sub_14134fbc0()
     uint32_t v3;
     uint8_t local_28[16];
 
-    if (this->f0x40_32 == 0) {
+    if (__builtin_expect(!!(this->f0x40_32 == 0), 1)) {
         return;
     }
     v1 = (struct s_14134fbc0_32 *)this->vf23();
@@ -44,7 +44,7 @@ void class_146197250::sub_14134fbc0()
     sub_1427510e0(v1->f0x9c_32, local_28);
     v2 = sub_140d0d800(*(uint32_u *)&local_28[12]);
     v3 = this->f0x40_32;
-    if ((uint8_t)v2 == 0 || *(uint32_u *)&local_28[4] != v3) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0 || *(uint32_u *)&local_28[4] != v3), 0)) {
         if (*(uint32_u *)&local_28[8] == v3) {
             *(uint32_u *)&local_28[8] = 0;
             sub_142751000(v1, ((struct s_140006c10_32 *)(local_28)));

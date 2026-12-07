@@ -14,7 +14,7 @@ void sub_1457f1560(void)
     v1 = sub_144d9c140(16, 0x6bd00);
     v2 = *(uint32_u *)&g_14a922bac;
     v3 = *(uint64_u *)&g_14a922bb0;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v4 = (uint64_t)v2 * 4416;
         v5 = 0;
         do {
@@ -25,7 +25,7 @@ void sub_1457f1560(void)
             v5 = v5 + 4416;
         } while (v4 != v5);
     }
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_144d9c130(v3);
     }
     *(uint64_u *)&g_14a922bb0 = v1;

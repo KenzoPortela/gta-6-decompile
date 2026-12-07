@@ -16,7 +16,7 @@ float class_1466dcaa0::vf145()
     if (v1 >= 0.0f) {
         return v1;
     }
-    if (this->f0x758_32 == 2) {
+    if (__builtin_expect(!!(this->f0x758_32 == 2), 0)) {
         if ((uint8_t)sub_1406618e0(this->f0x778_32, 13) != 0) {
             return 0.25f;
         }

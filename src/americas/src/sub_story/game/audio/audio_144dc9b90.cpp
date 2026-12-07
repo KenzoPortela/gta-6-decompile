@@ -14,13 +14,13 @@
 
 int8_t class_14668bf60::vf2(struct s_140006c10_32 *a2)
 {
-    uint64_t v1;
+    int64_t v1;
     struct s_144dc9b90_34 *v2;
     uint8_t v3;
     uint128_t v4;
 
     v1 = *(uint64_u *)(*(uint64_u *)(this->f0x38_64 + 152) + 208);
-    if (this->f0x108_8 == 1) {
+    if (__builtin_expect(!!(this->f0x108_8 == 1), 0)) {
         sub_14000ec50(((struct s_14000eac0_0 *)(((char *)((void *)this)) + 64)), 2, v1);
         v2 = (struct s_144dc9b90_34 *)sub_144dc9fb0(((struct s_144dc9fb0_0 *)(this->f0x70_64)));
         if (v2 != NULL) {

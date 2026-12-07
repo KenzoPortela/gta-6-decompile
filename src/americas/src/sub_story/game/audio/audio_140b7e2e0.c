@@ -88,8 +88,8 @@ void sub_140b7e2e0(struct s_140b7e2e0_0 *a1, struct s_140b7e2e0_1 *a2)
     *(ptr_u *)((void *)a1 + ((uint64_t)(uint8_t)(v5 + 11) << 3) + 296) = v27;
     a1->f0xe20_16 = v28 + 2;
     a1->f0x222_8 = v4 + 12;
-    a1->f0x122_8 = v5 + 12;
     v29 = (void *)a1 + 6936;
+    a1->f0x122_8 = v5 + 12;
     v30 = a1->f0x322_8;
     v31 = a1->f0x1b20_16;
     a1->f0x322_8 = v30 + 1;
@@ -416,8 +416,8 @@ void sub_140b7f2a0(void *a1, uint64_t a2, uint8_t a3, struct s_140b7f2a0_3 *a4, 
         a4->f0x8e8_32 = 0x80040;
         a4->f0x8ec_8 = a3;
         a4->f0x900_64 = (uint64_t)sub_144834480;
-        a4->f0x908_32 = 0;
         a4->f0x90c_16 = 1280;
+        a4->f0x908_32 = 0;
         a4->f0x90b_8 = 1;
         a4->f0x980_64 = (uint64_t)v3;
         a4->f0x9c8_64 = 0x4240000042000000;
@@ -455,8 +455,8 @@ void sub_140b7f2a0(void *a1, uint64_t a2, uint8_t a3, struct s_140b7f2a0_3 *a4, 
         a4->f0x480_64 = (uint64_t)v3;
         a4->f0x4c8_64 = 0x41c0000000000000;
         a4->f0x4d0_64 = 0;
-        a4->f0x4d8_64 = v2 + 16;
         a4->f0x4e0_64 = v1 + 64;
+        a4->f0x4d8_64 = v2 + 16;
         a4->f0x4e8_32 = 0x40040;
         a4->f0x4ec_8 = a3;
         a4->f0x4ef_8 = *(uint8_t *)&local_60[2];
@@ -546,8 +546,8 @@ void sub_140b7f2a0(void *a1, uint64_t a2, uint8_t a3, struct s_140b7f2a0_3 *a4, 
     } else {
         a4->f0x8c8_64 = 0x4240000000000000;
         a4->f0x8d0_64 = a2 + 0x6000;
-        a4->f0x8d8_64 = v2 + 32;
         a4->f0x8e0_64 = v1 + 128;
+        a4->f0x8d8_64 = v2 + 32;
         a4->f0x8e8_32 = 0x80040;
         a4->f0x8ec_8 = a3;
         a4->f0x900_64 = (uint64_t)sub_144834480;
@@ -578,8 +578,8 @@ void sub_140b7f2a0(void *a1, uint64_t a2, uint8_t a3, struct s_140b7f2a0_3 *a4, 
         a4->f0xb0b_8 = 1;
         a4->f0xb80_64 = (uint64_t)v3;
         a4->f0xbc8_64 = 0x4240000042c00000;
-        a4->f0xbd0_64 = a2 + 0x6300;
         a4->f0xbd8_64 = v2 + 44;
+        a4->f0xbd0_64 = a2 + 0x6300;
         a4->f0xbe0_64 = v1 + 176;
         a4->f0xbe8_32 = 0xb0040;
         a4->f0xbec_8 = a3;
@@ -603,8 +603,8 @@ void sub_140b7f2a0(void *a1, uint64_t a2, uint8_t a3, struct s_140b7f2a0_3 *a4, 
         a4->f0x580_64 = (uint64_t)v3;
         a4->f0x5c8_64 = 0x41c0000042000000;
         a4->f0x5d0_64 = a2 + 0x3100;
-        a4->f0x5d8_64 = v2 + 20;
         a4->f0x5e0_64 = v1 + 80;
+        a4->f0x5d8_64 = v2 + 20;
         a4->f0x5e8_32 = 0x50040;
         a4->f0x5ec_8 = a3;
         a4->f0x5ed_16 = *(uint16_u *)local_60;

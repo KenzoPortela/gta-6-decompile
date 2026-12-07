@@ -9,7 +9,7 @@ void sub_145f1c450(struct s_145f1c450_0 *a1, uint64_t a2, uint64_t a3)
     uint64_t v1, v2;
 
     v1 = a1->f0x10_64;
-    if (a1->f0x8_64 > a3) {
+    if (__builtin_expect(!!(a1->f0x8_64 > a3), 0)) {
         if (v1 >> 1 <= a3) {
             a1->f0x8_64 = a3;
             return;

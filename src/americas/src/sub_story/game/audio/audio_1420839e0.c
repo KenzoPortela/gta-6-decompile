@@ -13,7 +13,7 @@ int8_t sub_1420839e0(uint16_t a1)
     uint64_t v3;
 
     v1 = (struct s_144edf270_0 *)sub_144fd4840(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = sub_144edf270(v1);

@@ -29,7 +29,7 @@ void class_1466350b0::ctor_2()
 
     this->vt = ((struct class_1466350b0_vtbl *)((void *)&g_1466350b0));
     v1 = this->f0x50_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v2->vt->vf12__purecall(v2, v1);
     }
@@ -46,7 +46,7 @@ void sub_1458db520(struct s_1458db520_0 *a1)
 
     v1 = (void *)a1->f0x0_64;
     v2 = a1->f0x8_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         v3 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v3->vt->vf12__purecall(v3, v1); return;
     }

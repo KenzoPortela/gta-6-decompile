@@ -20,7 +20,7 @@ uint64_t sub_144ea54a0(void *a1)
     uint64_t v2;
 
     v1 = *(uint16_u *)a1;
-    if ((uint8_t)sub_144ea54f0(v1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144ea54f0(v1) != 0), 0)) {
         v2 = sub_1452e4460(*(uint64_u *)(*(uint64_u *)&g_149e39e10 + 72), v1) + 28;
         v3 = atomic_add16(v2, 0xffff);
     }

@@ -20,19 +20,19 @@ int32_t sub_145800a30(struct s_145800a30_0 *a1, int32_t a2, void *a3, void *a4)
     if (((v1 != 0) & (v1 >= a2)) != 0) {
         return 0;
     }
-    if ((a1->f0xd0_32 & 0x1fc0000) == 0x280000) {
+    if (__builtin_expect(!!((a1->f0xd0_32 & 0x1fc0000) == 0x280000), 0)) {
         if ((uint8_t)sub_143b7dcd0((uint32_t)v1, (uint32_t)a2) == 0) {
             return 0;
         }
     }
-    if (v1 != a2) {
+    if (__builtin_expect(!!(v1 != a2), 0)) {
         a1->f0x898_32 = a2;
     }
     sub_1451b9ca0((void *)a1 + 1408, a3);
     v2 = (void *)a1 + 1440;
     sub_1451b9ca0(v2, a4);
     v3 = ((uint64_t)a4 & 0xffffffffffffff00) | 1;
-    if (a2 == 2) {
+    if (__builtin_expect(!!(a2 == 2), 0)) {
         v4 = *(uint64_u *)&g_146df5b88;
         v5 = (uint64_t)(uint32_t)v4 * 0x5cdcfaa7 + (v4 >> 32);
         *(uint64_u *)&g_146df5b88 = v5;

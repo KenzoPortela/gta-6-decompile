@@ -73,7 +73,7 @@ void sub_1456d42f0(struct s_1456d42f0_0 *a1, void *a2)
     sub_14073cd30(a2, &local_28[8]);
     *(ptr_u *)local_28 = a2;
     v1 = a1->f0x138_16;
-    if (v1 == a1->f0x13a_16) {
+    if (__builtin_expect(!!(v1 == a1->f0x13a_16), 0)) {
         sub_140f0fba0(((struct s_140123730_33 *)(((char *)((void *)a1)) + 304)), (uint64_t)v1 + 16, v1);
         v2 = a1->f0x138_16;
     } else {
@@ -105,7 +105,7 @@ void sub_1456d43b0(struct s_1456d43b0_0 *a1, uint32_t a2)
 
     v1 = (struct s_1456d43b0_32 *)sub_144d9c140(8, (uint64_t)a2 * 784);
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (struct s_1456d43b0_32 *)a1->f0x8_64;
         v4 = (uint64_t)v2 * 784;
         v5 = v1;
@@ -143,7 +143,7 @@ void sub_1456d4480(struct s_1456d4480_0 *a1)
     struct s_1456d4480_33 *v3;
 
     v1 = (struct s_1456d4480_32 *)a1->f0x10_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         a1->f0x18_8 = 255;
         return;
     }
@@ -319,12 +319,12 @@ struct class_1465b8750 *class_1465b8750::ctor_2(struct class_14664ff70 *a2)
     }
     v8 = (struct class_14664ff70 *)local_68;
     v9 = (void *)v8->f0x28_64;
-    if (v9 != NULL) {
+    if (__builtin_expect(!!(v9 != NULL), 0)) {
         this->f0x20_64 = VCALL(v9, 2)(v9, ((char *)((void *)this)) + 81);
     }
     v10 = (void *)v8->f0x30_64;
     v11 = ((char *)((void *)this)) + 64;
-    if (v10 != NULL) {
+    if (__builtin_expect(!!(v10 != NULL), 0)) {
         this->f0x28_64 = VCALL(v10, 2)(v10, ((char *)((void *)this)) + 81);
     }
     v12 = (uint32_t)*(uint8_t *)(this->f0x8_64 + 24) + 3;

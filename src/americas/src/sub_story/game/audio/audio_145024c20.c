@@ -64,7 +64,7 @@ void *sub_145024d30(struct s_145024d30_0 *a1)
     v3 = (uint32_t)sub_144e50630(a1->f0x8_16);
     a1->f0x10_32 = v2 % v3;
     v4 = a1->f0x14_32;
-    if (v4 < v3) {
+    if (__builtin_expect(!!(v4 < v3), 0)) {
         a1->f0x14_32 = v4 + 1;
     }
     return (void *)(((uint64_t)v1 << 3) + a1->f0x0_64);

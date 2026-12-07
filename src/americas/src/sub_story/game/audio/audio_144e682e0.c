@@ -15,13 +15,13 @@ int8_t sub_144e682e0(struct s_144e682e0_0 *a1, struct s_144e682e0_1 *a2)
     uint8_t v11;
 
     v1 = a2->f0x10_32;
-    if (v1 != -1) {
-        if ((uint8_t)sub_144e683b0((void *)a1 + 88, v1) == 0) {
+    if (__builtin_expect(!!(v1 != -1), 1)) {
+        if (__builtin_expect(!!((uint8_t)sub_144e683b0((void *)a1 + 88, v1) == 0), 1)) {
             return 0;
         }
     }
-    v2 = a1->f0x70_8;
     v3 = a2->f0xc_32;
+    v2 = a1->f0x70_8;
     v4 = a1->f0x2c_32 - v2;
     if (v3 < v4) {
         v5 = (v2 << 3) + a1->f0x30_64;

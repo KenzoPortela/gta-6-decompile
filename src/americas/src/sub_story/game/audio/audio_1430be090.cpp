@@ -230,8 +230,8 @@ uint64_t class_1463c9590::vf31()
                     *(ptr_u *)local_50 = local_60;
                     *(ptr_u *)&local_50[8] = (void *)sub_1430be520;
                     *(uint64_u *)local_60 = v9;
-                    *(ptr_u *)&local_50[16] = (void *)sub_1408d04c0;
                     *(ptr_u *)&local_60[8] = v1;
+                    *(ptr_u *)&local_50[16] = (void *)sub_1408d04c0;
                     *(ptr_u *)&local_50[24] = (void *)sub_140004380;
                     sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_50)));
                 }
@@ -318,7 +318,7 @@ uint64_t sub_1430be5c0(struct s_1430be5c0_0 *a1)
     }
     v2 = *(uint32_u *)&g_14abbef40;
     v3 = a1->f0x8_64;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0x1ffff;
     } else {
         v5 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abb6918));

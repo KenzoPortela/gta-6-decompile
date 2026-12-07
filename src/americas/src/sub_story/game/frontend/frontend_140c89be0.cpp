@@ -23,7 +23,7 @@ void class_1461f7b18::sub_140c89c20(uint64_t x1)
     void *v9, *v11;
 
     v1 = this->f0x24_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         this->f0x24_32 = 0;
         return;
     }

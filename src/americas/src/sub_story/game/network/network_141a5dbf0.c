@@ -79,7 +79,7 @@ void sub_141a5dc80(struct s_141a5dc80_0 *a1)
     v1 = (struct s_141a5dc80_32 *)sub_145289d30((uint32_t)(int16_t)a1->f0x3c8_16);
     v2 = v1->f0x20_32;
     v3 = v2 == 0;
-    if (v3) {
+    if (__builtin_expect(!!(v3), 0)) {
         v4 = 0xffffffff;
         v5 = (void *)v1->f0x28_64;
     } else {
@@ -238,7 +238,7 @@ L_b20:
             v78 = v5 + (uint64_t)v77 * 144;
             v79 = *(uint128_t *)v78;
             v80 = movemask8x16(v_eq8x16(v79, v_shuffle8x16(v75, v75, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v80 != 0) {
+            if (__builtin_expect(!!(v80 != 0), 0)) {
                 v81 = (uint16_t)v80;
                 do {
                     v82 = ctz32(v81);

@@ -9,14 +9,14 @@
 
 struct class_14667da50 *sub_141037130(void *a1, struct s_141037130_1 *a2, struct s_141037130_2 *a3)
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v4, *v8, *v11, *v15, *v18;
     uint64_t v3, v7, v12, v14, v19;
     struct class_14667da50 *v5;
     uint32_t v6, v9, v10, v13, v16, v17;
 
     v1 = a2->f0x4_32;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 0)) {
         v2 = (void *)a2->f0x8_64;
         v3 = 0;
         do {
@@ -64,7 +64,7 @@ struct class_14667da50 *sub_141037130(void *a1, struct s_141037130_1 *a2, struct
         v9 = (v6 > 1 ? v6 >> 1 : 1) + v6;
         v8 = (void *)sub_144d9c140(8, (uint64_t)v9 << 3);
         v10 = a2->f0x4_32;
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             v11 = (void *)a2->f0x8_64;
             if (v10 != 1) {
                 memcpy(v8, v11, (uint64_t)v10 << 3);
@@ -91,7 +91,7 @@ L_b12:
         v16 = (v13 > 1 ? v13 >> 1 : 1) + v13;
         v15 = (void *)sub_144d9c140(8, (uint64_t)v16 << 3);
         v17 = a3->f0x4_32;
-        if (v17 != 0) {
+        if (__builtin_expect(!!(v17 != 0), 0)) {
             v18 = (void *)a3->f0x8_64;
             if (v17 != 1) {
                 memcpy(v15, v18, (uint64_t)v17 << 3);

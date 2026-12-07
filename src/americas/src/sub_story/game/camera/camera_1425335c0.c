@@ -11,7 +11,7 @@
 void sub_1425335c0(struct class_1461fb740 *a1, uint8_t a2, uint8_t a3)
 {
     if (a2 == 0) {
-        if (a3 == 0) {
+        if (__builtin_expect(!!(a3 == 0), 1)) {
             sub_142533680(); return;
         }
     } else {

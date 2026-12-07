@@ -36,7 +36,7 @@ void sub_144c8ea60(struct s_144c8ea60_0 *a1, uint8_t a2, struct s_144c8ea60_2 *a
             }
         }
     }
-    if ((uint8_t)sub_144da3550(a3->f0x8_64) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144da3550(a3->f0x8_64) != 0), 0)) {
         sub_1431622b0(a3, a4, a1); return;
     }
     return;

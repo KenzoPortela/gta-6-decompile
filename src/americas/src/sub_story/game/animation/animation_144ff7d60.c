@@ -56,7 +56,7 @@ void sub_144ff7e60(struct s_144ff7e60_0 *a1, int32_t a2, void *a3)
     v3 = (uint64_t)a1 + (v1 << 1) + 32;
     v4 = *(uint16_u *)v3;
     *(uint16_u *)v3 = v4 & 0x3fff;
-    if (((uint32_t)v4 & 0x4000) == 0) {
+    if (__builtin_expect(!!(((uint32_t)v4 & 0x4000) == 0), 0)) {
         return;
     }
     v5 = (struct s_144ff7e60_32 *)a1->f0x8_64;

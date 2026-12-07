@@ -16,7 +16,7 @@ void sub_141a95ac0(void *a1, uint32_t a2)
     do {
         v4 = a1 + v3;
         v5 = *(uint16_u *)(v4 + 90);
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             sub_140155dd0(*(uint64_u *)(v4 + 80), v5);
         }
         v3 = v3 + 96;

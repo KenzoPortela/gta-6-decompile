@@ -15,7 +15,7 @@ int8_t sub_143839e80(uint32_t a1)
         v2 = 0;
     } else {
         v3 = sub_144e2e850(v1->f0x4e4_32);
-        if ((uint8_t)v3 == 0) {
+        if (__builtin_expect(!!((uint8_t)v3 == 0), 0)) {
             v2 = 1;
         } else {
             v2 = (v1->f0x54d_8 & 2) >> 1;

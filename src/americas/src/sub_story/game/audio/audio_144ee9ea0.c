@@ -76,7 +76,7 @@ void sub_144ee9ea0(struct s_144ee9ea0_0 *a1)
                 v21 = (uint64_t)v19 * 80 + (uint64_t)v20;
                 v22 = v16;
                 do {
-                    if (v22 == v12) {
+                    if (__builtin_expect(!!(v22 == v12), 0)) {
                         v22 = v12;
                     } else {
                         if (v22 == 0) {

@@ -14,7 +14,7 @@ void sub_140685930(struct class_1463fc300 *a1)
     uint64_t r9;
     uint32_t v1;
 
-    if (a1->f0x740_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x740_64 == 0), 0)) {
         return;
     }
     v1 = a1->f0xd0_32;
@@ -48,7 +48,7 @@ void sub_1406859b0(struct class_1463fc300 *a1, uint64_t a2, uint64_t a3, uint64_
     struct s_1406859b0_32 *v1;
 
     v1 = (struct s_1406859b0_32 *)a1->f0x740_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if ((uint8_t)sub_1454c57f0(v1->f0x90_32, v1->f0x284_8) == 0 && (a1->f0xb75_8 & 0x20) == 0) {
             VCALL(v1, 5)(v1, a1->f0x10_64, 0, 1); return;
         }

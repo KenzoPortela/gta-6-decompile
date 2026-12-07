@@ -32,8 +32,8 @@ int16_t class_146567010::vf13()
     uint64_t v3, v4, v5, v7;
     bool v9;
 
-    v1 = self->f0x4d0_16;
     v2 = self->f0x4d4_16;
+    v1 = self->f0x4d0_16;
     if (v1 == v2) {
         return v2;
     }

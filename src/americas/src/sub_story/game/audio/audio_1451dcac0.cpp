@@ -44,7 +44,7 @@ int8_t sub_1451dcb50(struct s_1451dcb50_0 *a1)
 
     v1 = (struct s_1451dcb50_32 *)a1->f0x8_64;
     v2 = 1;
-    if (v1 == NULL || a1->f0x1c_32 == 0) {
+    if (__builtin_expect(!!(v1 == NULL || a1->f0x1c_32 == 0), 1)) {
         return v2;
     }
     v3 = v1->f0x24_8;
@@ -73,11 +73,11 @@ int8_t class_14631ed10::vf6()
     struct s_1451dcba0_33 *v2;
     struct s_1451dcba0_34 *v3;
 
-    if ((this->f0xa8d_8 & 1) == 0) {
+    if (__builtin_expect(!!((this->f0xa8d_8 & 1) == 0), 0)) {
         return 0;
     }
     v1 = (struct s_1451dcba0_32 *)sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 456)));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if ((~v1->f0xfe_8 & 3) != 0) {
             return 1;
         }
@@ -89,7 +89,7 @@ int8_t class_14631ed10::vf6()
         }
     }
     v3 = (struct s_1451dcba0_34 *)sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 16)));
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         if ((~v3->f0xfe_8 & 3) != 0) {
             return 1;
         }

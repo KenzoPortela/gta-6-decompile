@@ -21,7 +21,7 @@ int32_t sub_14207d3b0(struct s_14207d3b0_0 *a1, void *a2, float a3)
     struct s_1408c1580_0 *v54;
 
     v1 = (struct s_14207d3b0_32 *)a1->f0x38_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     if ((((uint32_t)1 << (a1->f0x30_8 & 0x1f)) & 0x1c) == 0) {

@@ -9,7 +9,7 @@ void *sub_1450021f0(uint32_t a1, uint32_t a2)
     struct s_1450021f0_32 *v1;
     uint32_t v2, v3;
 
-    if ((a1 & 0x100000) == 0) {
+    if (__builtin_expect(!!((a1 & 0x100000) == 0), 1)) {
         return NULL;
     }
     if (a2 != 0x1ffff) {

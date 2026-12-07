@@ -19,7 +19,7 @@ uint64_t class_1466ffbe0::vf40(uint64_t a2, uint32_t a3)
     if (v1 != NULL && a3 == 3 && v1->f0x10_16 == 3) {
         v2 = (struct s_144c8aeb0_33 *)this->f0x8_64;
         v3 = v2->f0x3c_32;
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             v1 = (struct s_144c8aeb0_32 *)(uint64_t)v3;
         } else {
             v4 = v2->f0x38_32;

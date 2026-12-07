@@ -9,7 +9,7 @@ int32_t sub_141fdad10(uint32_t a1)
     uint64_t v1;
 
     v1 = sub_144e58c90(a1);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return sub_14044d8f0(a1);
     }
     return v1;

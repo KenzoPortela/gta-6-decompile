@@ -12,10 +12,10 @@ uint64_t sub_141fd3ef0(struct s_141fd3ef0_0 *a1, void *a2, uint64_t a3, struct s
     uint64_t v1;
     uint8_t local_128[258];
 
-    if (a1->f0x10_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x10_64 == 0), 0)) {
         v1 = 0;
     } else {
-        if (a4 != NULL) {
+        if (__builtin_expect(!!(a4 != NULL), 0)) {
             if (sub_144e6ea20(a4, 0) == (uint64_t)a2) {
                 if (sub_144e6ea20(a4, 1) == a3) {
                     return sub_14519fae0(a1->f0x10_64, a4);

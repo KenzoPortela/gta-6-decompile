@@ -28,7 +28,7 @@ int8_t sub_14047bb50(struct s_14047bb50_0 *a1, uint32_t a2)
     v2 = a1->f0x4290_32;
     v3 = a2 - v2;
     v4 = sub_1401416e0(a1);
-    if ((uint8_t)v4 == 0) {
+    if (__builtin_expect(!!((uint8_t)v4 == 0), 0)) {
         return v3 > 800;
     }
     if (v2 == 0) {

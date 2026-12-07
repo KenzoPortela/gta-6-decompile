@@ -49,8 +49,8 @@ void sub_1453d29c0(void)
     local_120 = (v5 << 2) + (uint64_t)&g_14aac197c;
     local_128 = (uint32_t)v6;
     *(uint128_t *)&local_10c[4] = v4;
-    v7 = v6 + 48;
     v8 = v6 + 47;
+    v7 = v6 + 48;
     v9 = v6 + 49;
     v10 = 0;
     v11 = 0;
@@ -76,7 +76,7 @@ void sub_1453d29c0(void)
         v27 = sub_144d9ff70(&g_14aac1730, v22);
         v28 = sub_144d9ff70(&g_14aac1730, v23);
         v29 = v26 + (as_f32((uint32_t)v27) + as_f32((uint32_t)v28));
-        if (!(v29 > 0.0f)) {
+        if (__builtin_expect(!!(!(v29 > 0.0f)), 0)) {
             v30 = *(uint128_t *)sub_1453d2dc0(v15);
             v31 = insert128(0x3e800000, as_u32(0.25f * (as_f32((uint32_t)v21) + as_f32((uint32_t)v20) + (as_f32((uint32_t)v22) + as_f32((uint32_t)v23)))), 0, 32);
             v32 = v30 ^ u128(0x8000000080000000, 0x8000000080000000);

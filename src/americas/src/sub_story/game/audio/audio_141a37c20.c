@@ -29,7 +29,7 @@ void sub_141a37c20(struct s_141a37c20_0 *a1, struct s_141a37c20_1 *a2, struct s_
 
 void sub_141a37c90(uint32_t a1, struct s_141a37c90_1 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         if (!(((uint32_t)28 >> (a2->f0x30_32 & 0x1f)) & 1)) {
             return;
         }

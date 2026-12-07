@@ -23,7 +23,7 @@ struct class_146317120 *class_146317120::ctor()
     *(uint8_t *)(((char *)((void *)this)) + 48) = 0;
     *(uint64_u *)(((char *)((void *)this)) + 56) = 0;
     *(uint32_u *)(((char *)((void *)this)) + 64) = 0;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {

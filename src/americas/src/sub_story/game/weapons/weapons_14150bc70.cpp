@@ -27,7 +27,7 @@ uint64_t class_14659d720::vf3(struct s_14150bd40_1 *a2, struct s_1401506a0_32 *a
         v6 = (uint64_t)v2 << 3;
         v5 = (void *)sub_144d9c140(8, v6 + 128);
         memcpy(v5, v3, v6);
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             sub_144d9c130(((uint64_t)(v3)));
         }
         this->f0x12_16 = v2 + 16;

@@ -14,7 +14,7 @@ int8_t class_146644960::vf4()
     uint32_t local_c;
 
     v1 = sub_14074eb80(((void *)(sub_144fce550())), &local_c);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         v2 = as_f32(local_c);
         if (v2 >= this->f0x10_f32 * 0.017453292f) {
             return this->f0x14_f32 * 0.017453292f >= v2;
@@ -49,7 +49,7 @@ int32_t sub_14074ebc0(void *a1, struct s_14074ebc0_1 *a2, void *a3)
     uint128_t local_28;
 
     v1 = sub_14074eca0(a1, &local_48, local_59);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         v2 = (void *)a2->f0x0_64;
         v3 = *(uint128_t *)VTCALL(v2, 6)(a2, v2, local_59);
         v4 = local_48;

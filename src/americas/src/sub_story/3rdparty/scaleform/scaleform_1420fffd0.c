@@ -26,13 +26,13 @@ void sub_1420fffd0(struct s_1420fffd0_0 *a1, uint32_t a2, void *a3)
     v1 = (void *)a1 + 24;
     sub_14515adb0(v1);
     v2 = (a2 & 0xfffffff0) + 16;
-    if (v2 > a1->f0x8_32) {
+    if (__builtin_expect(!!(v2 > a1->f0x8_32), 0)) {
         local_48 = (uint64_t)a3;
         v3 = a1->f0x10_64;
         v4 = (struct class_14639cab0 *)a1->f0x0_64;
         v5 = (uint64_t)v2 << 4;
         v6 = v4->vt->vf10(v4, v5, 0);
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
             v7 = 0;
             do {
                 v8 = (void *)(v6 + v7);

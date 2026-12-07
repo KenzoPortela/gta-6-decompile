@@ -23,7 +23,7 @@ float sub_14037d3c0(struct s_14037d3c0_0 *a1, void *a2)
     local_38 = *(uint128_t *)(a2 + 112);
     sub_144dc3790(&local_38, &local_58);
     v1 = a1->f0xd0_32;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 1)) {
         v2 = *(ptr_u *)&g_14abb6918;
         v3 = v_fsub32x4(local_48, local_58);
         v4 = ((int64_t)v1 << 2) + ((int64_t)v1 << 3);

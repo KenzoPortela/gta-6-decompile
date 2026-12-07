@@ -14,9 +14,9 @@ void sub_141fef660(struct s_141fef660_0 *a1, uint32_t a2)
     v1 = a2;
     v2 = sub_144d9c140(4, (v1 << 6) + (v1 << 2));
     v3 = a1->f0x4_32;
-    if (v3 != 0) {
-        v4 = (void *)a1->f0x8_64;
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v5 = ((uint64_t)v3 << 6) + ((uint64_t)v3 << 2);
+        v4 = (void *)a1->f0x8_64;
         v6 = 0;
         do {
             v7 = (void *)(v2 + v6);
@@ -31,7 +31,7 @@ void sub_141fef660(struct s_141fef660_0 *a1, uint32_t a2)
         } while (v5 != v6);
     }
     v10 = a1->f0x8_64;
-    if (v10 != 0) {
+    if (__builtin_expect(!!(v10 != 0), 0)) {
         sub_144d9c130(v10);
     }
     a1->f0x8_64 = v2;

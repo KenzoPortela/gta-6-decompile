@@ -5,18 +5,18 @@
 
 int8_t sub_1412e4a70(struct s_1412e4a70_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     struct s_1412e4a70_33 *v2;
     uint64_t v3;
 
-    if (a1->f0x4_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x4_32 == 0), 1)) {
         return 0;
     }
     v1 = *(uint32_u *)(a1->f0x8_64 + 52);
     if ((v1 <= 1 || (v1 & 0xfffffffe) == 2) && a1->f0x14_32 != 0) {
         v2 = (struct s_1412e4a70_33 *)a1->f0x18_64;
         v3 = sub_1412e4ac0(v2->f0x4_32, v2->f0x8_64);
-        if ((uint8_t)v3 != 0) {
+        if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
             return 1;
         }
     }

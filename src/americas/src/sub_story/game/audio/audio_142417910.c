@@ -19,13 +19,13 @@ uint64_t sub_142417910(struct s_14241cd10_0 *a1, int32_t a2, void *a3)
             *(uint32_u *)a3 = 17;
             return local_30;
         }
-        *(uint32_u *)a3 = 3;
         v1 = (uint64_t)a1 + 8;
+        *(uint32_u *)a3 = 3;
     } else if (a2 == 828747869) {
         *(uint32_u *)a3 = 4;
         v1 = (uint64_t)a1 + 4;
     } else {
-        if (a2 != 1029707075) {
+        if (__builtin_expect(!!(a2 != 1029707075), 1)) {
             return 0;
         }
         *(uint32_u *)a3 = 3;

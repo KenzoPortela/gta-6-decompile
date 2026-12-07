@@ -42,7 +42,7 @@ int8_t sub_144ca2d70(struct s_144ca2d70_0 *a1, void *a2)
     v9 = a1->f0x38_8;
     if ((v9 & 4) != 0) {
         v2 = 1;
-        if ((v9 & 0x73) != 0) {
+        if (__builtin_expect(!!((v9 & 0x73) != 0), 0)) {
             return v2;
         }
     } else {

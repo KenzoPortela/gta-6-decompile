@@ -40,7 +40,7 @@ struct class_1465cc140 *class_1465cc140::vf3(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -53,7 +53,7 @@ void class_1465cc140::ctor()
     this->vt = ((struct class_1465cc140_vtbl *)((void *)&g_1465cc140));
     this->f0x18_64 = (uint64_t)&g_146477e28;
     v1 = (struct s_145402560_0 *)this->f0x30_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((void (*)(FD_ANYARGS))sub_14186f170)(v1, 40);
         sub_145402550(v1);
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 32);

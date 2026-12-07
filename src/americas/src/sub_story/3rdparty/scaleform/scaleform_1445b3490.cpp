@@ -31,7 +31,7 @@ int32_t class_146637d70::vf1(uint64_t a2, struct s_1445b3490_2 *a3)
         *(uint128_u *)&local_88[40] = v_fmul32x4(u128(0x3d4ccccd3d4ccccd, 0x3d4ccccd3d4ccccd), *(uint128_u *)(((char *)((void *)a3)) + 40));
         *(uint8_t *)&local_88[72] = a3->f0x48_8;
         *(uint8_t *)&local_88[56] = a3->f0x38_8;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             v6 = concat256_128(__clobbered_ymm4h, __clobbered_xmm4);
             v7 = (v4 + 7) & 0xfffffffffffffff8;
             v8 = zext256_64(v4 - 1);

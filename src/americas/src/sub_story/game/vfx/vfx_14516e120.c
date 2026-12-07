@@ -23,7 +23,7 @@ void sub_14516e120(struct s_14516e120_0 *a1, uint32_t a2)
         v4 = *(uint128_t *)((void *)a1 + 96);
         v5 = *(uint64_u *)(a1->f0x0_64 + 560);
         v6 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v1, v1, 4, 12, 5, 13, 6, 14, 7, 15), 16));
-        if (v5 != (uint64_t)class_1462e6510__vf70) {
+        if (__builtin_expect(!!(v5 != (uint64_t)class_1462e6510__vf70), 0)) {
             ((fn_t)v5)(a1, local_b8);
         } else {
             class_1462e6510__vf70((struct class_1462e6510 *)a1, local_b8);
@@ -76,8 +76,8 @@ int8_t sub_14516e2d0(struct s_14516e2d0_0 *a1, uint32_t a2)
     v256_t v15;
     uint8_t local_38[48];
 
-    v1 = a1->f0x0_64;
     v2 = (int64_t)*(int32_u *)&g_14a210d10 << 4;
+    v1 = a1->f0x0_64;
     v3 = a1->f0x8_32;
     v4 = *(uint128_t *)((void *)a1 + 16);
     *(v256_u *)&local_38[16] = *(v256_u *)((void *)a1 + 48);

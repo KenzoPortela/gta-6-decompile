@@ -13,10 +13,10 @@ void sub_1450f83a0(struct s_1450f83a0_0 *a1, struct s_1450f83a0_1 *a2, uint64_t 
     uint32_t v2, v3;
 
     v1 = (struct s_1450f83a0_1 *)a1->f0x6c0_64;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 0)) {
         return;
     }
-    if ((uint8_t)a3 == 0) {
+    if (__builtin_expect(!!((uint8_t)a3 == 0), 1)) {
         a1->f0x6c0_64 = (uint64_t)a2;
         sub_1450f8530((void *)a1 + 80, a2, a3); return;
     }
@@ -42,10 +42,10 @@ void sub_1450f8430(struct s_1450f8430_0 *a1, struct s_1450f8430_1 *a2, uint64_t 
     uint32_t v2, v3;
 
     v1 = (struct s_1450f8430_1 *)a1->f0x6b8_64;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 0)) {
         return;
     }
-    if ((uint8_t)a3 == 0) {
+    if (__builtin_expect(!!((uint8_t)a3 == 0), 1)) {
         a1->f0x6b8_64 = (uint64_t)a2;
         sub_1450f84c0((void *)a1 + 80, a2, a3); return;
     }
@@ -71,7 +71,7 @@ void sub_1450f84c0(struct s_1450f84c0_0 *a1, struct s_1450f84c0_1 *a2, uint8_t a
     uint32_t v2, v3;
 
     v1 = (struct s_1450f84c0_1 *)a1->f0x338_64;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 1)) {
         return;
     }
     if (a3 == 0) {
@@ -99,7 +99,7 @@ void sub_1450f8530(struct s_1450f8530_0 *a1, struct s_1450f8530_1 *a2, uint8_t a
     uint32_t v2, v3;
 
     v1 = (struct s_1450f8530_1 *)a1->f0x340_64;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 1)) {
         return;
     }
     if (a3 == 0) {

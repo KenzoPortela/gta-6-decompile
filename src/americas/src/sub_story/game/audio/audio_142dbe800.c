@@ -32,7 +32,7 @@ int8_t sub_142dbe800(uint64_t a1, void *a2)
     for (;;) {
         v8 = *(float_u *)(a2 + (v7 << 2)) > 0.0f;
         v4 = v8;
-        if (v8) {
+        if (__builtin_expect(!!(v8), 1)) {
             return v4;
         }
         if (v6 != v7) {

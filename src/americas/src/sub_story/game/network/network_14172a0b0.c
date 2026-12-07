@@ -41,8 +41,8 @@ uint64_t sub_14172a0b0(struct s_14172a0b0_0 *a1, uint32_t a2, struct s_14172a210
     v5 = *(ptr_u *)&g_1499ab260;
     v6 = ((uint64_t)a3 - v5->f0x0_64) / v5->f0x8_32;
     v7 = (*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
-    v8 = v7 < 0xfffe0000 ? v7 + 0x20000 : (v6 & 0x1ffff) | 0x20000;
     v9 = v5->f0x20_64;
+    v8 = v7 < 0xfffe0000 ? v7 + 0x20000 : (v6 & 0x1ffff) | 0x20000;
     v10 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
     v11 = v8 & 0x1ffff;
     v12 = v8 & 0xfffe0000;
@@ -67,7 +67,7 @@ void sub_14172a210(struct s_14172a210_0 *a1)
 {
     uint64_t v1, v2, v3;
 
-    if (a1->f0x14_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x14_32 != 0), 0)) {
         sub_140255b70();
     }
     if (a1->f0xc7a_16 != 0) {

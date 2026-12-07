@@ -10,7 +10,7 @@ void sub_142041c50(struct s_142041c50_0 *a1, uint32_t a2)
     uint64_t v2, v4, v5, v6;
     uint32_t v3;
 
-    if (a2 < 33) {
+    if (__builtin_expect(!!(a2 < 33), 0)) {
         v1 = (void *)a1 + 16;
     } else {
         v2 = a2;
@@ -18,8 +18,8 @@ void sub_142041c50(struct s_142041c50_0 *a1, uint32_t a2)
     }
     v3 = a1->f0x4_32;
     if (v3 != 0) {
-        v4 = ((uint64_t)v3 << 2) + ((uint64_t)v3 << 3);
         v5 = a1->f0x8_64 + 4;
+        v4 = ((uint64_t)v3 << 2) + ((uint64_t)v3 << 3);
         v6 = 0;
         do {
             v7 = v1 + v6;

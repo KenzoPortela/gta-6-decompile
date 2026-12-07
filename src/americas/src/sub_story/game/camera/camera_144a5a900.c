@@ -203,7 +203,7 @@ void sub_144a5a900(void)
                 *(uint32_u *)(v46 - 12) = 0;
                 v48 = v46 - 8;
                 v49 = *(ptr_u *)v48;
-                if (v46 != v49 && v49 != NULL) {
+                if (__builtin_expect(!!(v46 != v49 && v49 != NULL), 1)) {
                     sub_144d9c130(v49);
                 }
                 *(uint32_u *)(v46 - 16) = 12;

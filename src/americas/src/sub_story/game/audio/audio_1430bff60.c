@@ -10,8 +10,8 @@ int8_t sub_1430bff60(struct s_140047dc0_0 *a1, void *a2, struct s_1430bff60_2 *a
     void *v1;
     uint8_t v2, v3;
 
-    *(uint64_u *)a2 = 0xffffffffffffffff;
     v1 = a2 + 4;
+    *(uint64_u *)a2 = 0xffffffffffffffff;
     a3->f0x0_64 = 0;
     v2 = (uint8_t)sub_140047dc0(a1, 0x4fb3fd73, a2);
     if (v2 != 0) {

@@ -8,7 +8,7 @@
 void sub_145d41220(uint32_t a1)
 {
     if (a1 != 2) {
-        if (a1 == 32) {
+        if (__builtin_expect(!!(a1 == 32), 0)) {
             if (*(uint8_t *)&g_14801335c == 0) {
                 do {
                     Sleep(1);

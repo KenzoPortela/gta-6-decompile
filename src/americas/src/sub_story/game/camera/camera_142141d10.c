@@ -13,15 +13,15 @@ int8_t sub_142141d10(struct s_142141d10_0 *a1)
     uint64_t v5, v6, v10;
 
     v1 = (struct s_142141d10_32 *)a1->f0x10_64;
-    v2 = a1->f0xfc_32;
     v3 = v1->f0x8_8;
-    if (v2 != 0) {
+    v2 = a1->f0xfc_32;
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v4 = (void *)a1->f0x100_64;
         v5 = (uint64_t)v2 << 4;
         v6 = 0;
         for (;;) {
             v7 = v4 + v6;
-            if (*(uint8_t *)(v7 + 9) == 1) {
+            if (__builtin_expect(!!(*(uint8_t *)(v7 + 9) == 1), 0)) {
                 v8 = 1;
                 if ((v3 & 1) == 0) {
                     v3 = *(uint8_t *)(v7 + 8);
@@ -37,7 +37,7 @@ int8_t sub_142141d10(struct s_142141d10_0 *a1)
             if (v5 == v6) break;
         }
     }
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v9 = 0;
     } else {
         v10 = sub_140f0f4c0(a1->f0xdc_32, a1->f0xe0_64);

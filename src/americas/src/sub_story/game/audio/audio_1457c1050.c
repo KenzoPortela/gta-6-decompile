@@ -11,7 +11,7 @@ int8_t sub_1457c1050(struct class_146630d80 *a1, uint32_t a2, uint64_t a3)
 
     v1 = a1->f0x18_64;
     v2 = a1->f0x28_64 + a3;
-    if (v2 <= v1) {
+    if (__builtin_expect(!!(v2 <= v1), 1)) {
         return v2 <= v1;
     }
     v3 = (uint64_t)a1 + ((uint64_t)a2 << 4) + 64;

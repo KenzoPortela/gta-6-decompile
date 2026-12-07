@@ -18,7 +18,7 @@ void sub_140db6370(struct s_140db6370_0 *a1)
 
     v1 = a1->f0x9c_32;
     v2 = (uint32_t)sub_140db6440(v1);
-    if (v2 == -1) {
+    if (__builtin_expect(!!(v2 == -1), 1)) {
         return;
     }
     v3 = (struct s_140db6370_32 *)sub_144db7a10(v1);
@@ -28,7 +28,7 @@ void sub_140db6370(struct s_140db6370_0 *a1)
         v6 = (uint64_t)(uint32_t)v4 << 3;
         v7 = *(ptr_u *)(v5 + v6);
         v8 = (struct s_1419b4130_0 *)sub_144e98ab0(v3->f0x8_64);
-        if (v8 == NULL) {
+        if (__builtin_expect(!!(v8 == NULL), 0)) {
             if (v7 == NULL) goto continue_b7;
         } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 1))(v7)   != 0) {
             sub_1419b40c0(v8, v7);
@@ -61,7 +61,7 @@ int32_t sub_140db6440(uint32_t a1)
     v4 = 0;
     while (*(uint32_u *)(*(uint64_u *)(v3 + (v4 << 3)) + 8) != 2) {
         v4 = v4 + 1;
-        if (v2 == v4) {
+        if (__builtin_expect(!!(v2 == v4), 1)) {
             return 0xffffffff;
         }
     }

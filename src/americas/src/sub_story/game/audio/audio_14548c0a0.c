@@ -19,9 +19,9 @@ void sub_14548c0a0(struct s_14548c0a0_0 *a1)
         return;
     }
     v1 = a1->f0x230_32;
-    v2 = (void *)a1->f0x240_64;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    v2 = (void *)a1->f0x240_64;
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -60,7 +60,7 @@ void sub_14548c0a0(struct s_14548c0a0_0 *a1)
         v13 = v4 + 1;
         for (;;) {
             if (v13 >= v3) {
-                if (v13 == v3) {
+                if (__builtin_expect(!!(v13 == v3), 1)) {
                     v13 = v3;
                     break;
                 }

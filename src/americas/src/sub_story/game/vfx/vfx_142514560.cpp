@@ -73,7 +73,7 @@ __regs_t sub_1425146e0(struct s_1425146e0_0 *a1, uint32_t a2)
     uint128_t xmm0;
     struct s_1425146e0_32 *rax;
     void *v1;
-    uint32_t v2;
+    int32_t v2;
 
     if (a1 == NULL) {
         return __regs(  (uint64_t)rax,   xmm0);
@@ -83,7 +83,7 @@ __regs_t sub_1425146e0(struct s_1425146e0_0 *a1, uint32_t a2)
         return __regs(  (uint64_t)rax,   xmm0);
     }
     v1 = ((char *)((void *)rax)) + 6016;
-    if (a2 == 0x319c4689) {
+    if (__builtin_expect(!!(a2 == 0x319c4689), 0)) {
         sub_14125d510(rax->f0x1790_64, ((void *)(rax->f0x17a8_64)), 0);
         ((void (*)(FD_ANYARGS))sub_142514790)(v1,   &xmm0);
         v2 = *(uint32_u *)&g_14abbef40 - 1;
@@ -134,7 +134,7 @@ void class_1461fa540::dtor()
     this->vt = ((struct class_1461fa540_vtbl *)((void *)&g_1461fa540));
     v1 = this->f0x30_16;
     if (v1 == 0) {
-        if (this->f0x32_16 != 0) {
+        if (__builtin_expect(!!(this->f0x32_16 != 0), 0)) {
             v2 = this->f0x28_64;
             if (v2 != 0) {
                 sub_144d9c130(v2); return;

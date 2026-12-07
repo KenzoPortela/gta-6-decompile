@@ -11,7 +11,7 @@ void sub_145aead00(uint32_t a1, void *a2, struct s_145aead00_2 *a3)
     uint128_t xmm6;
     uint64_t v1, v3, v8, v9, v10, v12;
     void *v2, *v6;
-    int32_t v4, v5;
+    uint32_t v4, v5;
     v256_t v7, v11, v13, v14, v15, v17;
     uint128_t v16, v18, v19;
     uint8_t local_c0[16];
@@ -45,7 +45,7 @@ void sub_145aead00(uint32_t a1, void *a2, struct s_145aead00_2 *a3)
             v5 = *(uint32_u *)&local_b0[128];
             *(ptr_u *)local_c0 = local_b0;
             *(uint64_u *)&local_c0[8] = v5;
-            if (v1 + 32 == (uint64_t)local_c0) {
+            if (__builtin_expect(!!(v1 + 32 == (uint64_t)local_c0), 1)) {
                 return;
             }
             v2 = (void *)(v1 + 48);

@@ -11,7 +11,7 @@ struct s_14503e5b0_0 *sub_140ec0690(struct s_140ec0690_0 *a1)
     bool v2;
     uint64_t local_18;
 
-    if ((a1->f0x52d0_8 & 2) != 0) {
+    if (__builtin_expect(!!((a1->f0x52d0_8 & 2) != 0), 0)) {
         return (struct s_14503e5b0_0 *)a1->f0x220_64;
     }
     sub_140433170(&local_18);

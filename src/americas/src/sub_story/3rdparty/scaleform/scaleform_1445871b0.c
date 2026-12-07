@@ -27,13 +27,13 @@ void sub_1445871b0(struct s_1445871b0_0 *a1, float a2, float a3, float a4, uint1
     v4 = 0;
     do {
         v5 = a1->f0x78_64;
-        if (v5 > 1023) {
+        if (__builtin_expect(!!(v5 > 1023), 0)) {
             v6 = a1->f0x80_64;
             if (v5 == 1024) {
                 v7 = v6 << 1;
                 a1->f0x80_64 = v7;
                 v8 = (void *)a1->f0x70_64;
-                if (v8 == NULL) {
+                if (__builtin_expect(!!(v8 == NULL), 0)) {
                     v9 = *(ptr_u *)&g_14abcc310;
                     v10 = (void *)v9->vt->vf14__purecall(v9, (void *)a1 + 112, v7, 0);
                 } else {

@@ -18,7 +18,7 @@ uint64_t sub_145a2a030(struct class_14631b060 *a1)
     struct class_146316bd0 *v1;
 
     v1 = (struct class_146316bd0 *)a1->f0xf0_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (struct class_146316bd0 *)sub_144f97130(40);
         if (v1 != NULL) {
             v1->f0x20_64 = 0;

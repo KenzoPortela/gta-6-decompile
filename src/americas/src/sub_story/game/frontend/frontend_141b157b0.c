@@ -17,7 +17,7 @@ void sub_141b157b0(struct s_141b157b0_0 *a1)
     sub_141b15820((void *)a1 + 52);
     a1->f0x64_32 = 0;
     v1 = (void *)a1->f0x70_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     a1->f0x70_64 = 0;

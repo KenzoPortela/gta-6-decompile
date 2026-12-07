@@ -12,7 +12,7 @@ void sub_141b44390(struct s_141b44390_0 *a1, void *a2)
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
         v4 = v1;
     } else {
@@ -22,7 +22,7 @@ void sub_141b44390(struct s_141b44390_0 *a1, void *a2)
             v7 = *(ptr_u *)v1;
             v8 = VCALL(v7, 0)(v7);
             if ((uint32_t)v8 == ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2)) break;
-            if (v5 == 8) {
+            if (__builtin_expect(!!(v5 == 8), 0)) {
                 v1 = v6;
                 break;
             }
@@ -34,7 +34,7 @@ void sub_141b44390(struct s_141b44390_0 *a1, void *a2)
         v1 = (void *)a1->f0x8_64;
     }
     v9 = (uint32_t)v3;
-    if ((uint64_t)v4 != (uint64_t)v1 + (v9 << 3)) {
+    if (__builtin_expect(!!((uint64_t)v4 != (uint64_t)v1 + (v9 << 3)), 1)) {
         return;
     }
     if ((uint32_t)v3 == a1->f0x0_32) {

@@ -21,7 +21,7 @@ int8_t sub_140604170(struct s_140604170_0 *a1)
     v1 = (struct s_140604170_32 *)sub_14501d0a0(a1->f0x9c_32);
     if (v1 != NULL) {
         v2 = sub_1406041c0(v1->f0x154_32, v1->f0x158_8);
-        if ((uint8_t)v2 != 0) {
+        if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
             return 2;
         }
     }

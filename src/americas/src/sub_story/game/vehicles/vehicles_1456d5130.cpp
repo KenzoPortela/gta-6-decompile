@@ -7,7 +7,7 @@ void class_1465b4ce0::sub_1456d5130(void *a2)
 {
     void *v1;
 
-    if (this->f0x24_8 != 1) {
+    if (__builtin_expect(!!(this->f0x24_8 != 1), 0)) {
         v1 = (void *)(this->f0x8_64 + 16);
     } else {
         v1 = ((char *)((void *)this)) + 32;

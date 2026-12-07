@@ -12,7 +12,7 @@ void sub_141ff7740(struct s_141ff7740_0 *a1, struct s_141ff7740_1 *a2)
     uint32_t v2, v3;
 
     v1 = (struct s_141ff7740_1 *)a1->f0x7b0_64;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 1)) {
         return;
     }
     if (a2 != NULL) {

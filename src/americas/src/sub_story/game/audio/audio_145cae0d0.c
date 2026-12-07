@@ -16,7 +16,7 @@ float sub_145cae0d0(struct s_145cae0d0_0 *a1, struct s_145cae0d0_1 *a2)
             return v1;
         }
     }
-    if (a1 == NULL || a1->f0x54_32 == 0) {
+    if (__builtin_expect(!!(a1 == NULL || a1->f0x54_32 == 0), 1)) {
         v2 = *(uint32_u *)(sub_140579090() + 8);
         return as_f32(v2);
     }

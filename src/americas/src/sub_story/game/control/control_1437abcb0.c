@@ -15,7 +15,7 @@ uint64_t sub_1437abcb0(struct s_1437abcb0_0 *a1, void *a2, void *a3)
 
     v1 = (struct s_1437abcb0_33 *)a1->f0x8_64;
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = *(uint32_u *)a2;
         v4 = v1;
         v5 = (uint64_t)v2 << 3;
@@ -48,7 +48,7 @@ uint64_t sub_1437abcb0(struct s_1437abcb0_0 *a1, void *a2, void *a3)
             } while (v10 != v11);
             v9 = (struct s_1437abcb0_33 *)a1->f0x8_64;
         }
-        if (v9 != NULL) {
+        if (__builtin_expect(!!(v9 != NULL), 0)) {
             sub_144d9c130(v9);
         }
         a1->f0x8_64 = (uint64_t)v1;

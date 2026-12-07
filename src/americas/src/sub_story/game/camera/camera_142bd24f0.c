@@ -19,7 +19,7 @@ void sub_142bd24f0(uint8_t a1)
     struct s_142bd24f0_33 *v2;
     uint32_t v3;
 
-    if (*(uint8_t *)&g_14abbe2e0 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14abbe2e0 == 0), 1)) {
         if ((uint8_t)sub_144f7b6a0() == 0) {
             if (((*(uint8_t *)&g_14abbe2e1 ^ 1) | a1) != 0) goto L_b5;
             *(uint8_t *)&g_147c173a0 = *(uint8_t *)&g_147c173a0 & 0xfe;
@@ -54,7 +54,7 @@ void sub_142bd2570(uint8_t a1)
     uint32_t v2;
     uint8_t v8, v12;
 
-    if (*(uint8_t *)&g_14abbe2e0 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14abbe2e0 == 0), 1)) {
         if ((uint8_t)sub_144f7b6a0() == 0) {
             if (((*(uint8_t *)&g_14abbe2e1 ^ 1) | a1) != 0) goto L_b5;
             return;

@@ -18,7 +18,7 @@ void sub_1457b64a0(struct s_1457b64a0_0 *a1)
 
 void sub_1457b64e0(struct s_1457b64e0_0 *a1, uint8_t a2)
 {
-    if (a1->f0x10_8 != a2) {
+    if (__builtin_expect(!!(a1->f0x10_8 != a2), 0)) {
         a1->f0x10_8 = a2;
     }
     return;
@@ -26,7 +26,7 @@ void sub_1457b64e0(struct s_1457b64e0_0 *a1, uint8_t a2)
 
 void sub_1457b64f0(struct s_1457b64f0_0 *a1)
 {
-    if (a1->f0x35_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x35_8 != 0), 0)) {
         a1->f0x35_8 = 0;
     }
     return;

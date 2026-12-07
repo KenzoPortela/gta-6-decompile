@@ -14,7 +14,7 @@ uint64_t sub_14242a220(struct s_142429310_0 *a1, uint32_t a2)
     void *v7;
 
     v1 = sub_142429310(a1, a2);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return v1;
     }
     v2 = *(uint32_u *)v1;

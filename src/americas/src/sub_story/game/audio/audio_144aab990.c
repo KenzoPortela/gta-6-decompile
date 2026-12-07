@@ -12,7 +12,7 @@ int32_t sub_144aab990(uint64_t a1)
     void *v3, *v4, *v10, *v11;
     uint64_t v5, v6, v12, v13, v16;
     struct s_144aab990_33 *v8;
-    int32_t v9;
+    uint32_t v9;
     uint32_t local_14;
 
     v1 = *(ptr_u *)&g_14a922f30;

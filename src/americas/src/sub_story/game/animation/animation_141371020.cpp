@@ -75,8 +75,8 @@ struct class_1461f5cb0 *class_1461f5cb0::ctor()
     this->f0x1b4_64 = 0xbf800000bf800000;
     this->f0x1d0_32 = 0;
     *(uint128_u *)(((char *)((void *)this)) + 448) = 0;
-    this->f0x1d4_32 = 0xffffffff;
     this->f0x1d8_64 = 0;
+    this->f0x1d4_32 = 0xffffffff;
     this->f0x1e0_64 = 0xffffffff;
     this->f0x34_32 = 0x1104f8bb;
     this->f0x5c_32 = 0x9b6afc1a;

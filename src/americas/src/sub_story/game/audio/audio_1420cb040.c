@@ -13,7 +13,7 @@ int8_t sub_1420cb040(struct s_1420cb040_0 *a1)
     uint64_t v2;
 
     if (a1 != NULL) {
-        if ((uint8_t)sub_144da4370(((uint64_t)a1 & 0xffffffffffffff00) | a1->f0x50_8) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144da4370(((uint64_t)a1 & 0xffffffffffffff00) | a1->f0x50_8) != 0), 0)) {
             v1 = *(ptr_u *)(sub_144e7b570(a1) + 56);
             if (v1 != NULL) {
                 v2 = sub_141736980(v1->f0x14_32, v1->f0x18_64, 0);

@@ -32,7 +32,7 @@ void sub_145546fa0(struct s_145546fa0_0 *a1, struct s_145546fa0_1 *a2)
     if (v4 == v5) {
         return;
     }
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v8 = 0x1ffff;
     } else {
         v9 = a2->f0x30_8;

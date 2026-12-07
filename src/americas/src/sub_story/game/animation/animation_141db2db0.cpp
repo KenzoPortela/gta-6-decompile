@@ -21,7 +21,7 @@ void class_1466228f0::sub_141db2db0(struct s_14007c4d0_32 *a2, uint64_t x1)
     struct class_1466228f0 *v2;
     void *v3, *v6;
     uint64_t v4, v8, v14;
-    uint16_t v5, v9;
+    int16_t v5, v9;
     struct s_141db3040_0 *v11;
     struct s_141db2fa0_0 *v12;
     struct s_140ad5cf0_0 *v13;
@@ -88,7 +88,7 @@ void class_1466228f0::sub_141db2db0(struct s_14007c4d0_32 *a2, uint64_t x1)
     this->sub_1451c3780();
     v14 = this->sub_1451c3780();
     *(uint16_u *)(this->f0x28_64 + ((uint32_t)(uint16_t)v14 << 4) + 8) = 1;
-    if (this->f0x30_32 > 4095) {
+    if (__builtin_expect(!!(this->f0x30_32 > 4095), 0)) {
         return;
     }
     sub_141d117e0(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 48)), 4096); return;
@@ -102,8 +102,8 @@ struct s_141db2fa0_0 *sub_141db2fa0(struct s_141db2fa0_0 *a1, uint32_t a2)
 
     *(uint128_u *)&a1->f0x8_64 = 0;
     a1->f0x0_32 = 0;
-    a1->f0x4_16 = 0xffff;
     a1->f0x6_16 = 0;
+    a1->f0x4_16 = 0xffff;
     v1 = (void *)sub_144d9c140(16, (uint64_t)a2 << 6);
     a1->f0x8_64 = (uint64_t)v1;
     a1->f0x10_32 = a2;
@@ -111,7 +111,7 @@ struct s_141db2fa0_0 *sub_141db2fa0(struct s_141db2fa0_0 *a1, uint32_t a2)
     a1->f0x0_32 = 0;
     a1->f0x4_16 = 0;
     a1->f0x6_16 = a2;
-    if (a2 < 2) {
+    if (__builtin_expect(!!(a2 < 2), 0)) {
         v2 = v1;
     } else {
         v3 = (__clobbered_rcx & 0xffffffffffff0000) | 2;
@@ -139,10 +139,10 @@ struct s_141db3040_0 *sub_141db3040(struct s_141db3040_0 *a1, uint32_t a2)
     uint64_t v3;
     uint32_t v4;
 
-    *(uint128_u *)&a1->f0x8_64 = 0;
     a1->f0x0_32 = 0;
-    a1->f0x4_16 = 0xffff;
+    *(uint128_u *)&a1->f0x8_64 = 0;
     a1->f0x6_16 = 0;
+    a1->f0x4_16 = 0xffff;
     v1 = (void *)sub_144d9c140(16, (uint64_t)a2 * 224);
     a1->f0x8_64 = (uint64_t)v1;
     a1->f0x10_32 = a2;
@@ -150,7 +150,7 @@ struct s_141db3040_0 *sub_141db3040(struct s_141db3040_0 *a1, uint32_t a2)
     a1->f0x0_32 = 0;
     a1->f0x4_16 = 0;
     a1->f0x6_16 = a2;
-    if (a2 < 2) {
+    if (__builtin_expect(!!(a2 < 2), 0)) {
         v2 = v1;
     } else {
         v3 = (__clobbered_rdx & 0xffffffffffff0000) | 2;
@@ -184,7 +184,7 @@ void sub_141db30e0(struct s_141db30e0_0 *a1, uint32_t a2)
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x14_32;
     v3 = a1->f0x0_64;
-    if ((~v3 & 0xffff00000000) == 0) {
+    if (__builtin_expect(!!((~v3 & 0xffff00000000) == 0), 0)) {
         v4 = NULL;
     } else {
         for (;;) {

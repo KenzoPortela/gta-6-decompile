@@ -10,7 +10,7 @@ int8_t sub_1425397d0(uint32_t a1, struct s_1425397d0_1 *a2)
     uint64_t v3, v4, v6;
 
     v1 = a2->f0x4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     v2 = (void *)a2 + 8;

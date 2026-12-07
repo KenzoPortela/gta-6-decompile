@@ -25,7 +25,7 @@ uint64_t sub_1431acea0(uint32_t a1, uint32_t a2)
     v1 = (struct s_1431acea0_32 *)sub_140e40830(a1);
     if (v1 != NULL) {
         v2 = sub_1431a45c0(v1->f0x8_64, v1->f0x10_16, a2);
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             return v2;
         }
     }

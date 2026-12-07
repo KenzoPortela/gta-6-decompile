@@ -14,7 +14,7 @@ int8_t sub_140094c10(struct s_140094c10_0 *a1, struct s_1400947e0_0 *a2)
     uint128_t v6;
 
     v1 = a1->f0x4_32;
-    if (v1 != 2) {
+    if (__builtin_expect(!!(v1 != 2), 0)) {
         if (v1 != 1) {
             v2 = 0;
         } else {

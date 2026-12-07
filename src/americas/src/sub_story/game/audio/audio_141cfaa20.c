@@ -50,7 +50,7 @@ void sub_141cfaa20(struct s_141cfaa20_0 *a1)
     *(uint32_u *)&g_14ab73aa8 = v5;
     v13 = (void *)sub_1458f4f80(*(uint32_u *)&g_14ab73a90 * 0x8ad0, 128);
     v14 = *(uint32_u *)&g_14ab73a90;
-    if (v14 == 0) {
+    if (__builtin_expect(!!(v14 == 0), 1)) {
         v15 = 0;
     } else if (v13 == NULL) {
         v15 = v14;
@@ -126,9 +126,9 @@ void sub_141cfaa20(struct s_141cfaa20_0 *a1)
     }
     v28 = *(ptr_u *)&g_14ab73aa0;
     v29 = (uint32_t)v15 - *(uint32_u *)&g_14ab73a94;
-    v30 = *(uint32_u *)&g_14ab73a8c;
     v31 = *(uint64_u *)&g_14ab73ab0;
     *(uint32_u *)local_80 = *(uint32_u *)&g_14ab73a88;
+    v30 = *(uint32_u *)&g_14ab73a8c;
     v32 = 0;
     v33 = v28 + 0x5600;
     v34 = v28 + 0x60a0;

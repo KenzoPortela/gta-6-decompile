@@ -7,7 +7,7 @@
 
 void sub_1459f84d0(struct s_1459f84d0_0 *a1, uint8_t a2, struct s_1409f6670_1 *a3)
 {
-    if (a1->f0x12c_8 == a2) {
+    if (__builtin_expect(!!(a1->f0x12c_8 == a2), 0)) {
         return;
     }
     a1->f0x12c_8 = a2;

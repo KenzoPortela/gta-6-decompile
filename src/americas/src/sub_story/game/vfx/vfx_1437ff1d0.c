@@ -16,8 +16,8 @@ void *sub_1437ff1d0(struct s_1437ff1d0_0 *a1)
     if (v1 == 0) {
         return NULL;
     }
-    v2 = v1 + 1;
     v3 = (void *)a1 + (uint64_t)v1 * 88 - 80;
+    v2 = v1 + 1;
     do {
         v4 = v2 - 1;
         if (v4 < 1) {

@@ -8,7 +8,7 @@
 
 void sub_1445df980(struct s_1445df980_0 *a1, void *a2, uint32_t a3, struct s_1445df980_3 *a4)
 {
-    uint32_t v1, v3;
+    int32_t v1, v3;
     uint64_t v2;
     struct s_1445df980_33 *v4;
 

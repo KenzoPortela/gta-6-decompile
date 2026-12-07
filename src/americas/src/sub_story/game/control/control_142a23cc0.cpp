@@ -13,8 +13,8 @@ struct class_14674ac30 *class_14631ca70::vf1()
     struct class_14663bde0 *v4;
     struct class_14674ac30 *v5;
 
-    v1 = this->f0x10_32;
     v2 = this->f0x8_32;
+    v1 = this->f0x10_32;
     v3 = this->f0xc_32;
     v4 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
     v5 = (struct class_14674ac30 *)v4->vt->vf10__purecall(v4, 80, 0);

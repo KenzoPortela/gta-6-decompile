@@ -23,8 +23,8 @@ void sub_141079840(struct class_1465a8b10 *a1, uint32_t a2)
         v5 = (void *)(v3->f0x0_64 + (*(uint32_u *)((void *)a1 + ((uint64_t)*(uint16_u *)((void *)a1 + (v2 << 1) + 3128) << 2) + 1680) & 0x1ffff) * v3->f0x8_32);
         if (((*(uint32_u *)v5 >> 17) & 0x1f) == a2) {
             sub_1402e3b70(a1->f0x40_64, v5);
-            v4 = a1->f0xc34_32;
             v3 = *(ptr_u *)&g_14ab5cff8;
+            v4 = a1->f0xc34_32;
         }
         v2 = v2 + 1;
     } while (v2 < v4);

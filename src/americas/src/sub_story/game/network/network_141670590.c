@@ -68,11 +68,11 @@ break_b9:
         }
         v19 = (void *)sub_144d9c140(8, (uint32_t)(v15 << 3) * 3);
         v20 = a1->f0xfc_32;
-        if (v20 != 0) {
+        if (__builtin_expect(!!(v20 != 0), 0)) {
             memcpy(v19, a1->f0x100_64, ((uint64_t)v20 << 3) + ((uint64_t)v20 << 4));
         }
         v21 = a1->f0x100_64;
-        if (v21 != 0) {
+        if (__builtin_expect(!!(v21 != 0), 0)) {
             sub_144d9c130(v21);
         }
         a1->f0x100_64 = (uint64_t)v19;
@@ -92,11 +92,11 @@ break_b9:
         v24 = ((uint32_t)v15 > 1 ? (uint32_t)v15 >> 1 : 1) + (uint32_t)v15;
         v19 = (void *)sub_144d9c140(8, ((uint64_t)v24 << 3) + ((uint64_t)v24 << 4));
         v25 = a1->f0xfc_32;
-        if (v25 != 0) {
+        if (__builtin_expect(!!(v25 != 0), 0)) {
             memcpy(v19, a1->f0x100_64, ((uint64_t)v25 << 3) + ((uint64_t)v25 << 4));
         }
         v26 = a1->f0x100_64;
-        if (v26 != 0) {
+        if (__builtin_expect(!!(v26 != 0), 0)) {
             sub_144d9c130(v26);
         }
         a1->f0x100_64 = (uint64_t)v19;

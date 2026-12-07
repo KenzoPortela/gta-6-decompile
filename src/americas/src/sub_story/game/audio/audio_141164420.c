@@ -148,7 +148,7 @@ void sub_141164580(struct s_141164580_0 *a1, uint32_t a2)
         v23 = a1->f0x0_32 - 1;
         v24 = ((uint32_t)(v22 >> 33) ^ (uint32_t)v22) & v23;
         v25 = (void *)(v20 + v24 * 24);
-        if (*(uint64_u *)v25 != 0) {
+        if (__builtin_expect(!!(*(uint64_u *)v25 != 0), 0)) {
             v26 = (void *)(v20 + 24);
             for (;;) {
                 v24 = ((uint32_t)(((uint64_t)v26 + v24 * 24 - v20) >> 3) * 0xaaaaaaab) & v23;

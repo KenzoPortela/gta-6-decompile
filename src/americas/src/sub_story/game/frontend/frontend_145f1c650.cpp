@@ -10,16 +10,16 @@ void class_14663fa38::sub_145f1c650(void *a2)
     struct s_14503e5b0_0 *v1, *v2, *v3;
 
     v1 = ((struct class_146568df0 *)(*(ptr_u *)a2));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14503e5b0(v1);
     }
     v2 = (struct s_14503e5b0_0 *)this->f0x50_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_14503e5c0(v2);
     }
     v3 = ((struct class_146568df0 *)(*(ptr_u *)a2));
     this->f0x50_64 = (uint64_t)v3;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_14503e5c0(v3); return;
     }
     return;

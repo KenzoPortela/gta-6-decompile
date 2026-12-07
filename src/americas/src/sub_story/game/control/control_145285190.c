@@ -81,13 +81,13 @@ int32_t sub_145285190(struct s_145285190_0 *a1)
             } while ((uint64_t)v8 != v7);
         }
     }
-    if ((v5 & 1) == 0) {
+    if (__builtin_expect(!!((v5 & 1) == 0), 1)) {
         return v3;
     }
     v29 = (struct s_145285190_36 *)sub_14501d0a0(a1->f0x9c_32);
-    if (v29 != NULL) {
+    if (__builtin_expect(!!(v29 != NULL), 0)) {
         v3 = (rbx & 0xffffffffffffff00) | 3;
-        if (v29->f0x6d4_8 != 0) {
+        if (__builtin_expect(!!(v29->f0x6d4_8 != 0), 0)) {
             return v3;
         }
     }

@@ -178,7 +178,7 @@ void class_1465bdd90::sub_144230da0()
                 if (v2 == NULL) {
                     v2 = (void *)this->f0x60_64;
                 }
-                if (v2 != NULL) {
+                if (__builtin_expect(!!(v2 != NULL), 1)) {
                     v3 = (void *)((struct class_1466c7160 *)(this))->sub_144230730(v2);
                     v4 = (struct s_144230da0_32 *)this->f0x58_64;
                     sub_140bd14b0(v4->f0x1dc_32, ((void *)(v4->f0x1e0_64)), 42, ((char *)((void *)this)) + 104, ((uint64_t)(v3)));
@@ -235,8 +235,8 @@ void class_1465bdd90::deleting_dtor()
     this->vt = ((struct class_1465bdd90_vtbl *)((void *)&g_1465bdd90));
     sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
-    v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

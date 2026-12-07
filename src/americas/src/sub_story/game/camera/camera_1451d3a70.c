@@ -35,7 +35,7 @@ int8_t sub_1451d3a70(struct s_1451d3a70_0 *a1)
     v7 = 0;
     while (*(uint32_u *)(v4 + v7) > v5) {
         v7 = v7 + 8;
-        if (v6 == v7) {
+        if (__builtin_expect(!!(v6 == v7), 0)) {
             return 0;
         }
     }

@@ -14,7 +14,7 @@ void *sub_1409cfa60(uint32_t a1)
     struct s_1409cfa60_33 *v5;
 
     v1 = (struct s_1409cfa60_32 *)sub_144dd30d0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = (struct s_1409cfa60_34 *)sub_144f20ff0(a1);
         if (v2 == NULL) {
             return NULL;

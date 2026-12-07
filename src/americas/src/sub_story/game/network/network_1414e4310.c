@@ -26,7 +26,7 @@ int8_t sub_1414e4340(struct s_1414e4340_0 *a1)
 
     v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
     v2 = sub_140606b10(*(uint64_u *)(*(uint64_u *)&g_14ab56e30 + 64), *(uint16_u *)(v1 + 194));
-    if ((uint8_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
         v3 = 1;
     } else if (a1->f0x10_32 != 0 || a1->f0x14_32 != 0 || a1->f0x80_32 != -1) {
         v3 = 0;

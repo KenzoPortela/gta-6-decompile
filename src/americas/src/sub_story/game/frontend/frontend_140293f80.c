@@ -22,7 +22,7 @@ int8_t sub_140293fa0(struct s_144ef66b0_0 *a1, uint32_t a2)
     struct s_140293fa0_33 *v3;
 
     v1 = (struct s_140293fa0_32 *)sub_145161000(a1, a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = (struct s_140293fa0_33 *)v1->f0x10_64;

@@ -9,7 +9,7 @@ uint64_t class_146396d00::vf20()
     struct s_1452f3210_32 *v1;
 
     v1 = (struct s_1452f3210_32 *)sub_1452f3230(this);
-    if (v1 == NULL || v1->f0x30_8 != 3) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x30_8 != 3), 0)) {
         v1 = NULL;
     }
     return (uint64_t)v1;

@@ -13,7 +13,7 @@ int32_t class_1465f7b50::vf6(void *a2)
     uint32_t local_14;
 
     v1 = this->f0xb4_16;
-    if (v1 != 0xffff) {
+    if (__builtin_expect(!!(v1 != 0xffff), 0)) {
         v2 = *(ptr_u *)&g_14ab73aa0;
         if (v2 == NULL) {
             v3 = 0;

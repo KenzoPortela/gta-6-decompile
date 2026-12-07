@@ -8,7 +8,7 @@
 __regs_t sub_141275720(struct s_141275720_0 *a1)
 {
     uint128_t xmm0;
-    uint32_t v1, v4, v6, v7, v8, v9;
+    int32_t v1, v4, v6, v7, v8, v9;
     uint64_t v2, v5;
     bool v3;
 
@@ -30,7 +30,7 @@ __regs_t sub_141275720(struct s_141275720_0 *a1)
     if (((uint8_t)v5 & 0x10) != 0) {
         v6 = (uint32_t)v5 & 0xffffffef;
         a1->f0x10_32 = v6;
-        if ((a1->f0x28_64 | a1->f0x18_64) != 0) {
+        if (__builtin_expect(!!((a1->f0x28_64 | a1->f0x18_64) != 0), 0)) {
             ((fn_t)a1->f0x30_64)((void *)a1 + 24, 4,   &xmm0);
             v5 = a1->f0x10_32;
         } else {
@@ -40,7 +40,7 @@ __regs_t sub_141275720(struct s_141275720_0 *a1)
     if (((uint8_t)v5 & 0x20) != 0) {
         v7 = (uint32_t)v5 & 0xffffffdf;
         a1->f0x10_32 = v7;
-        if ((a1->f0x28_64 | a1->f0x18_64) == 0) {
+        if (__builtin_expect(!!((a1->f0x28_64 | a1->f0x18_64) == 0), 1)) {
             v5 = v7;
         } else {
             ((fn_t)a1->f0x30_64)((void *)a1 + 24, 5,   &xmm0);

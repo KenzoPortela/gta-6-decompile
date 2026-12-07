@@ -29,7 +29,7 @@ uint64_t sub_14264b0e0(struct s_14264b0e0_0 *a1)
         return sub_14264b1a0(a1, v2);
     }
     v3 = (struct s_14264b0e0_33 *)sub_14513b8b0(v1->f0x18_32);
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 1)) {
         v2 = 0;
         return sub_14264b1a0(a1, v2);
     }

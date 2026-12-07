@@ -35,7 +35,7 @@ struct class_1463d7670 *class_1463d7670::vf3(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -62,7 +62,7 @@ void sub_140db5f70(struct class_1463d7670 *a1)
         v1 = (void *)a1->f0x20_64;
     }
     a1->f0x1c_32 = 0;
-    if ((uint64_t)a1 + 40 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)a1 + 40 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     a1->f0x18_32 = 4;

@@ -22,10 +22,10 @@ int32_t sub_141111260(uint128_t a1, uint128_t a2)
     if (as_f32((uint32_t)a2) > as_f32((uint32_t)a1)) {
         return 0xffffffff;
     }
-    if (as_f32((uint32_t)a1) > as_f32((uint32_t)a2)) {
+    if (__builtin_expect(!!(as_f32((uint32_t)a1) > as_f32((uint32_t)a2)), 1)) {
         return 1;
     }
-    if (f32_lessgreater(as_f32((uint32_t)a1), as_f32((uint32_t)a2)) || f32_unordered(as_f32((uint32_t)a1), as_f32((uint32_t)a2))) {
+    if (__builtin_expect(!!(f32_lessgreater(as_f32((uint32_t)a1), as_f32((uint32_t)a2)) || f32_unordered(as_f32((uint32_t)a1), as_f32((uint32_t)a2))), 0)) {
         if ((uint8_t)sub_14598e0d0(a1) == 0) {
             v1 = 1;
         } else {

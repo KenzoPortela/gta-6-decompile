@@ -167,8 +167,8 @@ void sub_143e5d220(struct s_143e5d220_0 *a1)
 
     __chkstk();
     sub_140c99be0((void *)a1 + 96);
-    *(ptr_u *)local_8d20 = (void *)&g_14a024230;
     *(ptr_u *)&local_8d20[16] = local_8d08;
+    *(ptr_u *)local_8d20 = (void *)&g_14a024230;
     *(uint64_u *)&local_8d20[8] = 3000;
     sub_145350ed0(local_8d20, local_8d30);
     v1 = *(ptr_u *)local_8d30;
@@ -227,8 +227,8 @@ void sub_143e5d220(struct s_143e5d220_0 *a1)
             v18 = *(uint32_u *)&local_8d20[12];
             if (v18 == 0) goto continue_b51;
             v19 = *(ptr_u *)&local_8d20[16];
-            v20 = *(uint32_u *)*(uint64_u *)&local_8d54[4];
             *(ptr_u *)&local_8d54[20] = v19 + (uint64_t)v18 * 12;
+            v20 = *(uint32_u *)*(uint64_u *)&local_8d54[4];
             local_8d60 = v20;
             do {
                 if ((*(uint32_u *)(v19 + 8) & local_8d5c) == 0 || *(uint32_u *)(v19 + 4) != local_8d60) goto L_b50;
@@ -258,7 +258,7 @@ void sub_143e5d220(struct s_143e5d220_0 *a1)
                             v34 = local_8d70 + (uint64_t)v33 * 80;
                             v35 = *(uint128_t *)v34;
                             v36 = movemask8x16(v_eq8x16(v35, v_shuffle8x16((uint128_t)v28, (uint128_t)v28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                            if (v36 != 0) {
+                            if (__builtin_expect(!!(v36 != 0), 1)) {
                                 v37 = (uint16_t)v36;
                                 do {
                                     v38 = *(uint32_u *)(v34 + ((uint64_t)ctz32(v37) << 2) + 16) & 0x3fffff;
@@ -384,7 +384,7 @@ void sub_143e5d800(void *a1, uint64_t a2)
     uint8_t v12, v13;
 
     v1 = *(uint32_u *)&g_1498e6384;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(uint128_t *)a1;

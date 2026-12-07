@@ -121,7 +121,7 @@ void class_1465bdfc0::sub_144235560()
     uint8_t local_28[24];
 
     v1 = this->f0x30_32;
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 1)) {
         return;
     }
     if (v1 != 0) {
@@ -147,8 +147,8 @@ void sub_144235600(struct class_1465bdfc0 *a1)
     float v2;
 
     v1 = (struct class_146646910 *)a1->f0x48_64;
-    v2 = a1->f0xac_f32 * v1->f0x28_f32;
     a1->f0x80_f32 = a1->f0xa8_f32 * v1->f0x24_f32;
+    v2 = a1->f0xac_f32 * v1->f0x28_f32;
     a1->f0xa0_f32 = v2;
     return;
 }
@@ -203,8 +203,8 @@ void class_1465bdfc0::deleting_dtor()
     this->vt = ((struct class_1465bdfc0_vtbl *)((void *)&g_1465bdfc0));
     sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
-    v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

@@ -10,7 +10,7 @@ int32_t sub_14110f8e0(struct s_14110f8e0_0 *a1)
     uint32_t v3;
     uint64_t v4;
 
-    if (a1->f0xb13_8 != 1) {
+    if (__builtin_expect(!!(a1->f0xb13_8 != 1), 0)) {
         v1 = a1->f0xb10_8;
         v2 = v1;
         if ((uint32_t)((uint64_t)v1 - 1) <= 1) {

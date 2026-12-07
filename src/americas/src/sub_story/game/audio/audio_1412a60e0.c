@@ -17,7 +17,7 @@ uint64_t sub_1412a60e0(struct s_1412a60e0_0 *a1, struct class_1463e5de0 *a2)
 
     v1 = (void *)a1->f0x20_64;
     v2 = sub_14006bb80(v1, a1->f0x34_16, 0x1b5fbc3c);
-    if ((uint16_t)v2 == 0xffff) {
+    if (__builtin_expect(!!((uint16_t)v2 == 0xffff), 1)) {
         return v2;
     }
     v2 = (int64_t)(int16_t)v2 * 112;

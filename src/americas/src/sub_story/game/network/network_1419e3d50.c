@@ -15,13 +15,13 @@ int32_t sub_1419e3d50(struct s_1419e3d50_0 *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = (struct s_1419e3d50_33 *)v1->f0x0_64;
     local_10 = (uint64_t)v3;
-    if (((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1), 0)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_10 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_10 < v4)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
-            v1 = (struct s_1419e3d50_32 *)a1->f0x0_64;
             v3 = (struct s_1419e3d50_33 *)local_10;
+            v1 = (struct s_1419e3d50_32 *)a1->f0x0_64;
         }
     }
     v6 = sub_1419e3de0(v3->f0x10_64, v1->f0x8_32);

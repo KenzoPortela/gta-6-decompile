@@ -18,7 +18,7 @@ int8_t sub_145588430(struct s_145588430_0 *a1)
     v1 = (struct s_145588430_32 *)sub_144dd11e0(a1->f0x9c_32);
     if (v1 != NULL && (v1->f0x304_8 & 2) == 0) {
         v2 = (struct s_145588430_33 *)sub_1453f8b90(v1);
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             return v2->f0x145_8;
         }
     }

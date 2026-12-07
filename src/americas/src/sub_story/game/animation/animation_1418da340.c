@@ -67,7 +67,7 @@ void sub_1418da430(struct s_1418da430_0 *a1, uint8_t a2)
     }
     a1->f0x19_8 = (v1 & 0xfe) | a2;
     v2 = (struct s_1418da430_32 *)sub_1404714f0((uint16_t)a1->f0x0_32);
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v3 = 1;
     } else {
         if (v2->f0x126_16 == 0) {

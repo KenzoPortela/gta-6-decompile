@@ -21,7 +21,7 @@
 
 void class_1465f9490::dtor()
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v3, *v4;
     uint64_t v5;
 
@@ -101,7 +101,7 @@ int32_t class_1465f9490::vf11(uint64_t a2, struct s_140140740_2 *a3, struct s_14
 
 void sub_1443d3030(struct s_1443d3030_0 *a1, uint32_t a2, void *a3)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v3, *v4;
     v256_t v5, v6;
     uint8_t local_88[84];
@@ -129,7 +129,7 @@ void sub_1443d3030(struct s_1443d3030_0 *a1, uint32_t a2, void *a3)
 
 int32_t class_1465f9490::vf14(uint32_t a2, void *a3)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v3, *v6;
     v256_t v4, v5;
     uint64_t v7;

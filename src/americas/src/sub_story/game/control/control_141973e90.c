@@ -10,7 +10,7 @@
 
 int8_t sub_141973e90(struct class_1466a92e0 *a1, struct s_141973e90_1 *a2, void *a3, uint8_t a4)
 {
-    uint64_t v1;
+    int64_t v1;
     uint128_t v2, v3, v4;
     float v5;
     int32_t v6;
@@ -21,7 +21,7 @@ int8_t sub_141973e90(struct class_1466a92e0 *a1, struct s_141973e90_1 *a2, void 
         return 0;
     }
     v1 = sub_141973fe0(a2);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 1)) {
         sub_144e40a00(sub_1450bb780(a2->f0x9c_32), &local_48);
         v2 = v_shuffle32x4(v_fmul32x4(local_48, *(uint128_u *)a3), 0, 0, 1, 2, 7);
         v3 = v_fadd32x4(v_shuffle32x4(v2, v2, 0, 2, 4, 6), v_shuffle32x4(v2, v2, 1, 3, 5, 7));
@@ -35,7 +35,7 @@ int8_t sub_141973e90(struct class_1466a92e0 *a1, struct s_141973e90_1 *a2, void 
                 if (!(as_f32((uint32_t)v4) > v5)) {
                     return 0;
                 }
-                if (!(-0.1f > v5)) {
+                if (__builtin_expect(!!(!(-0.1f > v5)), 1)) {
                     return 0;
                 }
                 v1 = 0;

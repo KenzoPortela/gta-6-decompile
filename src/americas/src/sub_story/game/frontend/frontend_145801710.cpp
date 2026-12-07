@@ -41,7 +41,7 @@ void class_1461b5c70::vf27()
 
 void class_1461b4fa0::vf14()
 {
-    if (this->f0xcd_8 == 1) {
+    if (__builtin_expect(!!(this->f0xcd_8 == 1), 0)) {
         sub_1422db460(((struct class_1461b4740 *)(this)));
     } else {
         sub_14572a810(((struct class_1461b4740 *)(this)));

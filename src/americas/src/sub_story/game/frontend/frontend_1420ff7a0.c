@@ -18,7 +18,7 @@ void sub_1420ff7a0(struct s_1420ff7a0_0 *a1, struct s_1420ff7a0_1 *a2, struct s_
 
     *(uint128_u *)a2 = 0;
     v1 = a3->f0x0_32;
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 1)) {
         v2 = a3->f0x8_64;
         if ((a1->f0x38_8 & 1) == 0) {
             sub_1420feb60(a1, a2, v2); return;

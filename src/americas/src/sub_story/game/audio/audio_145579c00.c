@@ -23,7 +23,7 @@ void sub_145579c00(struct s_145579c00_0 *a1)
     }
     v4 = (uint32_t)v1 >> 2;
     v5 = (uint64_t)a1 + (v4 << 3) + 64;
-    if (*(uint64_u *)v5 != v3) {
+    if (__builtin_expect(!!(*(uint64_u *)v5 != v3), 0)) {
         *(uint64_u *)v5 = v3;
         a1->f0x20_64 = a1->f0x20_64 | ((uint64_t)1 << ((uint8_t)v1 & 3));
         sub_144d9dcb0(a1, v1, 0);

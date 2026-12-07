@@ -28,7 +28,7 @@ void sub_1404dd120(struct s_1404dd120_0 *a1)
     }
     v4 = v2->f0x2b_8;
     v5 = (struct class_1461f0460 *)a1->f0x40_64;
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         if ((v4 & 2) == 0) {
             v5->vt->vf1(v5, &local_28);
             if (local_28 == 0x9e92e922) {
@@ -46,7 +46,7 @@ void sub_1404dd120(struct s_1404dd120_0 *a1)
         }
         a1->f0x40_64 = 0;
     }
-    if ((v4 & 2) != 0) {
+    if (__builtin_expect(!!((v4 & 2) != 0), 0)) {
         v7 = (struct class_1461f0460 *)sub_144f97130(1616);
         if (v7 != NULL) {
             ((struct class_1461f0480 *)((struct class_1461f0480 *)v7))->ctor(v1);

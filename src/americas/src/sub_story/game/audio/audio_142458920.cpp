@@ -14,7 +14,7 @@ int8_t class_1461da040::vf22()
 {
     struct s_142458920_32 *v1;
     struct s_1451fcd90_0 *v2;
-    uint32_t v3, v6, v7;
+    int32_t v3, v6, v7;
     uint64_t v4, v5;
     uint64_t local_38;
 

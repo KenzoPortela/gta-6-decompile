@@ -282,7 +282,7 @@ void sub_1456d7470(void)
 {
     struct s_14056eb30_0 *v1;
 
-    if (*(uint8_t *)&g_14a024610 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14a024610 == 0), 1)) {
         v1 = (struct s_14056eb30_0 *)sub_140643cd0();
         if ((uint8_t)sub_14056eb10(v1, "common:/data/ai/vehicleAI/ParkingSplineData", "meta") != 0) {
             if ((uint8_t)sub_1456d74c0(*(uint64_u *)&g_14abcd240) != 0) {
@@ -314,8 +314,8 @@ void sub_1456d7500(uint32_t a1)
         sub_141bf2af0(&g_14ab6c350, &g_147c80850);
         sub_141bf2af0(&g_14ab6c228, &g_147c808c8);
         *(ptr_u *)local_20 = &local_28;
-        *(ptr_u *)&local_20[8] = (void *)sub_142e1c0a0;
         local_28 = (uint64_t)&g_14a020eb0;
+        *(ptr_u *)&local_20[8] = (void *)sub_142e1c0a0;
         *(ptr_u *)&local_20[16] = (void *)sub_1401167b0;
         *(ptr_u *)&local_20[24] = (void *)sub_140004380;
         sub_141bf2cb0(205, local_20, sub_140004380, sub_1401167b0);
@@ -539,11 +539,11 @@ void sub_1456d7b00(struct s_1456d7b00_0 *a1, uint32_t a2)
     v1 = a2;
     v2 = (void *)sub_144d9c140(16, (v1 << 4) + (v1 << 6));
     v3 = a1->f0x4_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         memcpy(v2, a1->f0x8_64, ((uint64_t)v3 << 4) + ((uint64_t)v3 << 6));
     }
     v4 = a1->f0x8_64;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         sub_144d9c130(v4);
     }
     a1->f0x8_64 = (uint64_t)v2;
@@ -578,7 +578,7 @@ void sub_1456d7b70(void)
     v6 = *(uint32_u *)(v4 + 4);
     if (v6 != -1) {
         v7 = v6 & 0x3fffff;
-        if (v7 != 0x3fffff) {
+        if (__builtin_expect(!!(v7 != 0x3fffff), 1)) {
             sub_144d9edb0(*(uint32_u *)&g_14abcc4c0, &local_c, ((*(uint32_u *)&g_14abcc4c4 & 0x3f) << 22) | v7);
             sub_14044a6e0(local_c, (__clobbered_rdx & 0xffffffffffff0000) | 19, 1);
             return;
@@ -596,7 +596,7 @@ struct s_1456d7c20_0 *sub_1456d7c20(struct s_1456d7c20_0 *a1)
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x0_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 * 272;
         v4 = 0;
         do {
@@ -669,7 +669,7 @@ struct s_1456d7c20_0 *sub_1456d7c20(struct s_1456d7c20_0 *a1)
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x8_64 = 0;
@@ -685,7 +685,7 @@ void sub_1456d7d60(void)
     struct s_1456d7d60_32 *v4, *v6;
 
     v1 = *(uint32_u *)&g_14a1e78d0;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         *(uint32_u *)&g_14a1e78d4 = 0;
         return;
     }
@@ -735,7 +735,7 @@ void sub_1456d7e40(uint32_t a1)
     uint32_t local_2c;
     uint8_t local_28[17];
 
-    if (a1 != 32) {
+    if (__builtin_expect(!!(a1 != 32), 0)) {
         if (a1 == 2) {
             sub_1456d8090(*(uint64_u *)&g_14abcd240); return;
         }
@@ -839,7 +839,7 @@ void sub_1456d8180(void *a1, uint32_t a2)
     uint64_t v1, v2, v3, v5;
     void *v4;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         if (a1 != NULL) {
             sub_144d9c130(a1); return;
         }
@@ -870,7 +870,7 @@ void sub_1456d81e0(void *a1, uint32_t a2)
     uint64_t v1, v2, v3, v5;
     void *v4;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         if (a1 != NULL) {
             sub_144d9c130(a1); return;
         }

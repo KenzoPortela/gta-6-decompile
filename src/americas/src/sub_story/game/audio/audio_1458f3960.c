@@ -13,7 +13,7 @@ void sub_1458f3960(struct s_1458f3960_0 *a1, struct s_1458f3960_1 *a2, void *a3)
     uint32_t v2;
     struct s_1456cf460_0 *v3;
 
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 3))(a3, 108)   != 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a3, 3))(a3, 108)   != 0), 0)) {
         v1 = (void *)a1->f0x140_64;
         v2 = (uint32_t)sub_1458f39d0(a1->f0x138_32, v1, a2->f0x14_32);
         if (v2 != -1) {

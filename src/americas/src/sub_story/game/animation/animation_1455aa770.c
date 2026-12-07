@@ -15,7 +15,7 @@ int32_t sub_1455aa770(void *a1)
         if ((uint32_t)strcmp(a1, *(uint64_u *)v1) != 0) goto continue_1455aa792;
         return (uint32_t)v2 | 0x40;
     continue_1455aa792:
-        if (v2 == 51) {
+        if (__builtin_expect(!!(v2 == 51), 1)) {
             v2 = 0;
             do {
                 if ((uint32_t)strcmp(a1, *(uint64_u *)(g_14618db80 + (v2 << 3))) == 0) {

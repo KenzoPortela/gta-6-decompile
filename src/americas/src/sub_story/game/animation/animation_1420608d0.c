@@ -51,8 +51,8 @@ int8_t sub_1420608d0(int16_t a1)
                     return 0;
                 }
                 v19 = v18->f0x10_32;
-                v20 = (void *)v18->f0x18_64;
                 v21 = v19 << 4;
+                v20 = (void *)v18->f0x18_64;
                 if (v21 == 0) {
                     v22 = 0;
                 } else {
@@ -91,7 +91,7 @@ int8_t sub_1420608d0(int16_t a1)
                     v25 = v22 + 1;
                     for (;;) {
                         if ((uint32_t)v25 >= v21) {
-                            if ((uint32_t)v25 == v21) {
+                            if (__builtin_expect(!!((uint32_t)v25 == v21), 1)) {
                                 v25 = v21;
                                 break;
                             }

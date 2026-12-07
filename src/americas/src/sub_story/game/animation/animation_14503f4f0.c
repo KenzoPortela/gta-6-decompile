@@ -65,7 +65,7 @@ int32_t sub_14503f5a0(void *a1)
     uint32_t v3;
     uint8_t local_14[12];
 
-    if ((uint8_t)sub_144e51f40(*(uint32_u *)a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e51f40(*(uint32_u *)a1) != 0), 0)) {
         sub_1400e8f70(local_14, 0);
         v1 = (struct s_144e4f4f0_0 *)sub_144d9eda0();
         v2 = (struct s_14503f5a0_32 *)sub_144e4f4a0(v1, *(uint32_u *)a1);
@@ -93,7 +93,7 @@ int32_t sub_14503f600(struct s_14503f600_0 *a1, uint32_t a2)
     sub_1400e8f70(local_34, 0);
     v1 = (struct s_14503f600_32 *)sub_144e4f4a0(a1, a2);
     v2 = a2 & 0xfffffff;
-    if (v2 == 0xfffffff) {
+    if (__builtin_expect(!!(v2 == 0xfffffff), 0)) {
         if (v1 == NULL) {
             v3 = 0;
             sub_1400e8c30(local_34);
@@ -101,7 +101,7 @@ int32_t sub_14503f600(struct s_14503f600_0 *a1, uint32_t a2)
         }
         v4 = v1->f0x8_32;
         v5 = v1->f0xc_16 + (uint32_t)v1->f0xe_16;
-        if (v4 > -1) {
+        if (__builtin_expect(!!(v4 > -1), 0)) {
             if ((uint32_t)(((int32_t)((v4 - (uint32_t)sub_144db65a0()) << 1) >> 1) - 1) < 3) {
                 v6 = 1;
             } else {
@@ -118,8 +118,8 @@ int32_t sub_14503f600(struct s_14503f600_0 *a1, uint32_t a2)
         }
         v7 = v1->f0x8_32;
         v5 = v1->f0xc_16 + (uint32_t)v1->f0xe_16;
-        if (v7 > -1) {
-            if ((uint32_t)(((int32_t)((v7 - (uint32_t)sub_144db65a0()) << 1) >> 1) - 1) < 3) {
+        if (__builtin_expect(!!(v7 > -1), 0)) {
+            if (__builtin_expect(!!((uint32_t)(((int32_t)((v7 - (uint32_t)sub_144db65a0()) << 1) >> 1) - 1) < 3), 0)) {
                 v6 = 1;
                 goto L_b4;
             }
@@ -155,7 +155,7 @@ int32_t class_146306520__vf19(struct class_146306520 *self, uint32_t a2)
     uint32_t v2;
 
     v1 = *(ptr_u *)sub_144fb5500(self, a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x18_32;
@@ -169,7 +169,7 @@ int32_t sub_14503f7c0(struct s_144da24a0_0 *a1, uint32_t a2)
     uint32_t v2;
 
     v1 = *(ptr_u *)sub_144da24a0(a1, a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x10_32 - 1;

@@ -18,7 +18,7 @@ uint64_t class_146712660::vf44()
     v3 = (uint32_t)v2 | this->f0x80_32;
     this->f0x80_32 = v3;
     v4 = (struct s_145e96720_32 *)this->f0x8_64;
-    if (v4->f0x48_32 == 0 && (v4->f0x54_8 & 0x20) != 0) {
+    if (__builtin_expect(!!(v4->f0x48_32 == 0 && (v4->f0x54_8 & 0x20) != 0), 0)) {
         this->f0x80_32 = v3 | 0x20;
     }
     sub_140a21bd0(((char *)((void *)this)) + 152);

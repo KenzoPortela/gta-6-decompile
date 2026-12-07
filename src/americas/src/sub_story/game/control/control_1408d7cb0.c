@@ -33,8 +33,8 @@ float sub_1408d7cb0(struct s_1408d7cb0_0 *a1, void *a2, void *a3)
         if ((uint8_t)v7 == 0) {
             return as_f32(v1);
         }
-        v8 = local_60;
         v9 = local_68;
+        v8 = local_60;
         if (v8 > v9) {
             return as_f32(v1);
         }

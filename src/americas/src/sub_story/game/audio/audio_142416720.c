@@ -17,7 +17,7 @@ uint64_t sub_142416720(struct s_14241cda0_0 *a1, int32_t a2, void *a3)
                     *(uint32_u *)a3 = 1;
                     return v1;
                 }
-                if (a2 != 1172343374) {
+                if (__builtin_expect(!!(a2 != 1172343374), 1)) {
                     return 0;
                 }
                 v1 = (uint64_t)a1 + 18;

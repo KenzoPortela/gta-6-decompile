@@ -25,7 +25,7 @@ void sub_1413ac620(struct s_1413ac620_0 *a1)
     a1->f0x18_64 = 53;
     a1->f0x4_32 = 0;
     v4 = a1->f0x8_64;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         sub_144d9c130(v4);
     }
     a1->f0x0_32 = 0;
@@ -39,12 +39,12 @@ void sub_1413ac690(struct s_1413ac690_0 *a1)
     struct s_145efa990_1 *v2;
 
     v1 = a1->f0x10_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (struct s_145efa990_1 *)a1->f0x0_64;
     for (;;) {
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 1)) {
             sub_145efa990(a1, v2);
             v1 = a1->f0x10_64;
             v2 = (struct s_145efa990_1 *)a1->f0x0_64;
@@ -164,7 +164,7 @@ void sub_1413ac6d0(struct s_1413ac6d0_0 *a1)
         v29 = a1->f0x6f8_64;
         v30 = v28;
         while (v30 != 0) {
-            if (v29 < 4294967296) {
+            if (__builtin_expect(!!(v29 < 4294967296), 0)) {
                 pause();
                 v29 = a1->f0x6f8_64;
             } else {

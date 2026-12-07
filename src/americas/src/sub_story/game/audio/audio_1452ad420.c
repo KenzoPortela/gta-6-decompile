@@ -13,7 +13,7 @@ uint64_t sub_1452ad420(void *a1)
     struct s_1452ad420_32 *v1;
     uint64_t v2, v3, v4, v5;
     uint128_t v6;
-    uint32_t v7;
+    int32_t v7;
     uint64_t local_40;
     uint8_t local_38[48];
 
@@ -21,13 +21,13 @@ uint64_t sub_1452ad420(void *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = v1->f0x0_64;
     local_40 = v3;
-    if (((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1), 0)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_40 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_40 < v4)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
-            v1 = *(ptr_u *)a1;
             v3 = local_40;
+            v1 = *(ptr_u *)a1;
         }
     }
     v6 = *(uint128_u *)((void *)v1 + 48);
@@ -50,16 +50,16 @@ uint64_t sub_1452ad4d0(struct s_1452ad4d0_0 *a1, uint32_t a2, void *a3, float a4
     uint8_t local_d8[48];
 
     v1 = (struct s_1452ad4d0_32 *)sub_14003f3e0(a1->f0x28_64, a2, &local_dc);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return (uint64_t)v1;
     }
     v2 = (void *)a1 + 32;
     v3 = f32_unordered(a4, 1.0f);
-    if (f32_lessgreater(a4, 1.0f) || v3) {
-        v4 = *(uint128_t *)a3;
+    if (__builtin_expect(!!(f32_lessgreater(a4, 1.0f) || v3), 0)) {
         v5 = v1->f0xc_32;
-        v6 = v1->f0x0_32;
+        v4 = *(uint128_t *)a3;
         v7 = v1->f0x4_32;
+        v6 = v1->f0x0_32;
         v8 = v1->f0x8_32;
         v9 = v4 ^ u128(0x8000000080000000, 0x8000000080000000);
         v10 = v_shuffle32x4(v9, v4, 0, 5, 2, 7);
@@ -108,8 +108,8 @@ uint64_t sub_1452ad4d0(struct s_1452ad4d0_0 *a1, uint32_t a2, void *a3, float a4
         v49 = *(uint128_t *)a3;
         v50 = v1->f0xc_32;
         v51 = v1->f0x0_32;
-        v52 = v1->f0x4_32;
         v53 = v1->f0x8_32;
+        v52 = v1->f0x4_32;
         v54 = v_fadd32x4(*(uint128_t *)((void *)v1 + 32), *(uint128_u *)(a3 + 32));
         v55 = v_fadd32x4(*(uint128_t *)((void *)v1 + 16), *(uint128_u *)(a3 + 16));
         v56 = v49 ^ u128(0x8000000080000000, 0x8000000080000000);

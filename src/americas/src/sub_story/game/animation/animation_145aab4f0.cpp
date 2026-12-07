@@ -13,7 +13,7 @@ void sub_145aab4f0(void)
     struct s_14583ec30_0 *v2;
 
     v1 = (struct class_1463d0f20 *)sub_144f97130(8);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = (struct s_14583ec30_0 *)&g_1493f3668;
         v1 = NULL;
         v3 = NULL;

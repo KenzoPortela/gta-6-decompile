@@ -26,7 +26,7 @@ void sub_145c397e0(struct s_145c397e0_0 *a1, struct s_145c397e0_1 *a2, struct s_
     uint128_t local_98;
     uint128_t local_88;
 
-    if (a3 == NULL || a3->f0x30_8 != 2) {
+    if (__builtin_expect(!!(a3 == NULL || a3->f0x30_8 != 2), 1)) {
         sub_140c4abf0(a1, 0x663367dc, 0);
         return;
     }
@@ -72,18 +72,18 @@ void sub_145c397e0(struct s_145c397e0_0 *a1, struct s_145c397e0_1 *a2, struct s_
     v20 = rsqrtps(v19);
     v21 = v_shuffle32x4(v_fmul32x4(v15, v_fcmp_olt32x4(0, v19) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v20, v20), v19), u128(0x3f0000003f000000, 0x3f0000003f000000)), v20, v20), v16)), 0, 0, 1, 2, 7);
     v22 = v_fadd32x4(v_shuffle32x4(v21, v21, 0, 2, 4, 6), v_shuffle32x4(v21, v21, 1, 3, 5, 7));
-    if (!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v22, v22, 0, 2, 4, 6), v_shuffle32x4(v22, v22, 1, 3, 5, 7))) > 0.2f)) {
-        if (!(v5 > as_f32((uint32_t)v9))) {
-            sub_140c4abf0(a1, 0x663367dc, 0);
-            return;
-        }
-        v23 = (void *)&g_14653050c;
-    } else {
+    if (!(!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v22, v22, 0, 2, 4, 6), v_shuffle32x4(v22, v22, 1, 3, 5, 7))) > 0.2f))) {
         if (!(as_f32((uint32_t)v9) > 36.0f)) {
             sub_140c4abf0(a1, 0x663367dc, 0);
             return;
         }
         v23 = (void *)&g_146530508;
+    } else {
+        if (__builtin_expect(!!(!(as_f32((uint32_t)v9) > 36.0f)), 0)) {
+            sub_140c4abf0(a1, 0x663367dc, 0);
+            return;
+        }
+        v23 = (void *)&g_14653050c;
     }
     sub_140c4abf0(a1, *(uint32_u *)v23, 0);
     sub_140c4abf0(a1, 0x663367dc, 0);
@@ -95,7 +95,7 @@ int8_t sub_145c39a40(uint32_t a1)
     uint8_t v1;
     struct s_145c39a40_32 *v2;
 
-    if ((a1 & 0x3e0000) != 0x60000 || *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 65) << 1)) == 0xffff) {
+    if (__builtin_expect(!!((a1 & 0x3e0000) != 0x60000 || *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 65) << 1)) == 0xffff), 1)) {
         v1 = 0;
     } else {
         v2 = *(ptr_u *)&g_14abbeee8;

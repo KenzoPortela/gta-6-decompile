@@ -69,8 +69,8 @@ uint128_t class_1465ac290::vf45()
         v18 = (struct s_140e74460_36 *)sub_144d9f7c0(*(uint32_u *)(local_158 + 156));
         if (v17 != NULL && v18 != NULL) {
             v19 = v17->f0x10a0_f32;
-            if (v19 > 1e-12f) {
-                if ((uint8_t)sub_144eea730(v18, 1, 0) != 0) {
+            if (__builtin_expect(!!(v19 > 1e-12f), 0)) {
+                if (__builtin_expect(!!((uint8_t)sub_144eea730(v18, 1, 0) != 0), 0)) {
                     v16 = v16 + v19;
                     if ((uint8_t)sub_140f4fcf0(v18->f0x149c_32, v18->f0x14a0_32) == 0) {
                         v16 = v16 + 0.4f;

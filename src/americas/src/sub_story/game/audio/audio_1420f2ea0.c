@@ -46,7 +46,7 @@ int8_t sub_1420f2ea0(uint64_t a1, uint64_t a2, uint64_t a3)
     v8 = (struct s_1420f2ea0_35 *)v4->f0x8_64;
     if (v8 != NULL) {
         v9 = (struct s_1420f2ea0_36 *)sub_1406e5ea0(v8->f0xf0_64, v8->f0xf8_16, a1, 0);
-        if (v9 != NULL && (v9->f0x18_32 & (uint32_t)a3) != 0) {
+        if (__builtin_expect(!!(v9 != NULL && (v9->f0x18_32 & (uint32_t)a3) != 0), 0)) {
             return 1;
         }
     }

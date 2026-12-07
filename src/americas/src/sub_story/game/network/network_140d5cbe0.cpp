@@ -39,7 +39,7 @@ struct class_1465a9450 *class_1465a9450::deleting_dtor(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -55,7 +55,7 @@ void class_1465a9450::dtor()
     this->vt = ((struct class_1465a9450_vtbl *)((void *)&g_1465a9450));
     this->f0x288_64 = 5;
     v1 = this->f0x258_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         v3 = v1;
         do {

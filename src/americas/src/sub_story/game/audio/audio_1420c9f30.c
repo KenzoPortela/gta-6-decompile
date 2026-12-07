@@ -15,9 +15,9 @@ void sub_1420c9f30(struct s_1420c9f30_0 *a1, struct s_1420c9f30_1 *a2)
     uint8_t v15, v16;
     uint16_t v17;
 
-    if (a2->f0x200_32 != 0) {
-        v1 = (void *)a2 + 352;
+    if (__builtin_expect(!!(a2->f0x200_32 != 0), 1)) {
         v2 = (void *)a2 + 520;
+        v1 = (void *)a2 + 352;
         v3 = 0;
         for (;;) {
             v4 = v2 + (int64_t)(int32_t)v3 * 24;
@@ -58,7 +58,7 @@ void sub_1420c9f30(struct s_1420c9f30_0 *a1, struct s_1420c9f30_1 *a2)
             *(ptr_u *)(v11 + ((uint64_t)v16 << 3) + 8) = a1;
             v17 = atomic_add16((uint64_t)&a1->f0x8_16, 1);
             v18 = a2->f0x200_32;
-            if (v13 >= v18) {
+            if (__builtin_expect(!!(v13 >= v18), 1)) {
                 v19 = v18;
                 sub_1452718b0((void *)a2 + 352, v19, 40); return;
             }

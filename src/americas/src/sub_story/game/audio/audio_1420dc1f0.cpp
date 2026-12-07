@@ -24,7 +24,7 @@ uint64_t class_1465ff810::vf4(struct s_14004dc20_0 *a2)
     uint128_t local_18;
 
     v1 = ((uint64_t)(sub_144e6ea20(a2, this->f0x10_32)));
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         sub_144f2b0e0(&local_68);
     } else {
         local_18 = *(uint128_t *)(v1 + 112);
@@ -34,7 +34,7 @@ uint64_t class_1465ff810::vf4(struct s_14004dc20_0 *a2)
     if (v2 != NULL) {
         local_78 = local_68;
         v3 = (void *)v2->f0x18_64;
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             v4 = *(uint128_t *)(((char *)((void *)v2)) + 144);
             v5 = local_78;
             local_38 = *(uint128_t *)(((char *)((void *)v2)) + 160);

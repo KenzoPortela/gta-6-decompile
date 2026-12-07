@@ -12,7 +12,7 @@ void sub_145f0c530(struct s_145f0c530_0 *a1, uint64_t a2)
     struct s_145f0c530_32 *v4;
 
     v1 = a1->f0x4_32;
-    if (v1 >= (uint32_t)a2) {
+    if (__builtin_expect(!!(v1 >= (uint32_t)a2), 1)) {
         a1->f0x4_32 = a2;
         return;
     }

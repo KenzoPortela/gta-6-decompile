@@ -10,7 +10,7 @@ void sub_1411628f0(struct s_1411628f0_0 *a1)
     uint32_t v1;
 
     v1 = a1->f0xc8_32;
-    if (v1 != -1) {
+    if (__builtin_expect(!!(v1 != -1), 0)) {
         sub_141276940(v1);
         a1->f0xc8_32 = 0xffffffff;
     }

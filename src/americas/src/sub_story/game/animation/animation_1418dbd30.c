@@ -15,12 +15,12 @@ void sub_1418dbd30(struct s_1418dbd30_0 *a1)
 
     v1 = a1->f0x20_16;
     v2 = (void *)a1->f0x18_64;
-    if (v1 == a1->f0x22_16) {
+    if (__builtin_expect(!!(v1 == a1->f0x22_16), 0)) {
         v3 = (void *)sub_144d9c140(8, ((uint64_t)v1 << 3) + 128);
         if (v1 != 0) {
             memcpy(v3, v2, (uint32_t)v1 << 3);
         }
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             sub_144d9c130(v2);
         }
         a1->f0x22_16 = v1 + 16;
@@ -33,7 +33,7 @@ void sub_1418dbd30(struct s_1418dbd30_0 *a1)
     a1->f0x20_16 = v4 + 1;
     *(uint64_u *)(v2 + ((uint64_t)(uint16_t)v4 << 3)) = 0;
     v5 = a1->f0x10_16;
-    if (v5 == a1->f0x12_16) {
+    if (__builtin_expect(!!(v5 == a1->f0x12_16), 0)) {
         v6 = (void *)a1->f0x8_64;
         v7 = (uint64_t)v5 << 3;
         v8 = (void *)sub_144d9c140(8, (v7 + 128) * 5);
@@ -51,7 +51,7 @@ void sub_1418dbd30(struct s_1418dbd30_0 *a1)
             }
             v10 = v10 + 40;
         } while (v10 != 640);
-        if (v6 != NULL) {
+        if (__builtin_expect(!!(v6 != NULL), 0)) {
             sub_144d9c130(v6);
         }
         a1->f0x12_16 = v5 + 16;
@@ -63,13 +63,13 @@ void sub_1418dbd30(struct s_1418dbd30_0 *a1)
     a1->f0x10_16 = v12 + 1;
     v13 = a1->f0x30_16;
     v14 = (void *)a1->f0x28_64;
-    if (v13 == a1->f0x32_16) {
+    if (__builtin_expect(!!(v13 == a1->f0x32_16), 0)) {
         v15 = (uint64_t)v13 + 16;
         v16 = (void *)sub_144d9c140(1, v15);
-        if (v13 != 0) {
+        if (__builtin_expect(!!(v13 != 0), 0)) {
             memcpy(v16, v14, v13);
         }
-        if (v14 != NULL) {
+        if (__builtin_expect(!!(v14 != NULL), 0)) {
             sub_144d9c130(v14);
         }
         a1->f0x32_16 = v15;
@@ -82,7 +82,7 @@ void sub_1418dbd30(struct s_1418dbd30_0 *a1)
     a1->f0x30_16 = v17 + 1;
     *(uint8_t *)(v14 + (uint16_t)v17) = 0;
     v18 = a1->f0x40_16;
-    if (v18 != a1->f0x42_16) {
+    if (__builtin_expect(!!(v18 != a1->f0x42_16), 1)) {
         v19 = v18;
         a1->f0x40_16 = v19 + 1;
         return;

@@ -17,7 +17,7 @@ int32_t sub_14147e190(uint64_t a1, uint64_t a2, uint8_t a3, void *a4, uint64_t a
     struct s_14147e190_32 *v1;
     uint8_t v2;
     uint32_t v3, v4, v22, v23;
-    uint64_t v5, v7, v13, v19, v24, v25;
+    int64_t v5, v7, v13, v19, v24, v25;
     int32_t v6, v10, v14, v18, v21;
     int64_t v8, v9, v15, v16, v20;
     uint128_t v11, v26;
@@ -29,17 +29,17 @@ int32_t sub_14147e190(uint64_t a1, uint64_t a2, uint8_t a3, void *a4, uint64_t a
     v1 = (struct s_14147e190_32 *)a5;
     v2 = *(uint8_t *)a4;
     v3 = (rbx & 0xffffffffffffff00) | v2;
-    if (a3 != 7) {
-        if (a3 > 14) {
+    if (__builtin_expect(!!(a3 != 7), 0)) {
+        if (__builtin_expect(!!(a3 > 14), 0)) {
             v4 = (uint32_t)a3 - 28;
-            if (v4 > 5) {
+            if (__builtin_expect(!!(v4 > 5), 1)) {
                 return 0;
             }
             switch ((uint64_t)v4) {
             case 0:
                 break;
             case 1: case 4:
-                if (a1 == 0) {
+                if (__builtin_expect(!!(a1 == 0), 0)) {
                     v5 = 0;
                 } else {
                     v5 = *(uint64_u *)a1;
@@ -58,7 +58,7 @@ int32_t sub_14147e190(uint64_t a1, uint64_t a2, uint8_t a3, void *a4, uint64_t a
             case 2:
                 return 0;
             case 3:
-                if (a1 == 0) {
+                if (__builtin_expect(!!(a1 == 0), 0)) {
                     v9 = 0;
                 } else {
                     v9 = *(uint64_u *)a1;
@@ -135,12 +135,12 @@ int32_t sub_14147e190(uint64_t a1, uint64_t a2, uint8_t a3, void *a4, uint64_t a
                 v8 = sub_141420820(v19);
                 break;
             case 5:
-                if (a1 == 0) {
+                if (__builtin_expect(!!(a1 == 0), 0)) {
                     v20 = 0;
                 } else {
                     v20 = *(uint32_u *)a1;
                 }
-                if (v1->f0x10_32 == 1) {
+                if (__builtin_expect(!!(v1->f0x10_32 == 1), 0)) {
                     v21 = v1->f0x4_32;
                     if (v21 >= 1) {
                         v20 = (uint32_t)((int32_t)v20 % v21);

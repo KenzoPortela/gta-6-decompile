@@ -152,8 +152,8 @@ struct class_1465a3d60 *class_1465a3d60::ctor()
     self->f0x440_32 = 0xffffffff;
     *(uint128_u *)(((char *)((void *)self)) + 1096) = 0;
     self->f0x458_32 = 0xffffffff;
-    *(uint128_t *)v4 = 0;
     self->f0x470_32 = 0xffffffff;
+    *(uint128_t *)v4 = 0;
     *(uint128_u *)(((char *)((void *)self)) + 1144) = 0;
     self->f0x488_32 = 0xffffffff;
     *(uint128_t *)(((char *)((void *)self)) + 1168) = 0;

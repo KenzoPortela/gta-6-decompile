@@ -19,7 +19,7 @@ int8_t sub_1409ea7e0(struct s_1409ea7e0_0 *a1, uint64_t a2)
     if (v1 != NULL) {
         v2 = v1->f0x6a4_32;
         v1->f0x6a4_32 = v2 | 1;
-        if (v2 & 1) {
+        if (__builtin_expect(!!(v2 & 1), 1)) {
             return 0;
         }
     }

@@ -42,7 +42,7 @@ int8_t class_1465c64e0::vf4(struct s_14002dec0_36 *a2)
             v8 = 0;
             do {
                 v3 = ((struct s_140ad00d0_32 *)(*(ptr_u *)(((char *)(v6)) + v8)));
-                if (v3 != NULL) {
+                if (__builtin_expect(!!(v3 != NULL), 1)) {
                     v1 = (struct s_140ad00d0_32 *)VCALL(v3, 0)(v3, 0xfd5ee426);
                     if ((uint8_t)(uint64_t)v1 != 0) goto break_b12;
                 }

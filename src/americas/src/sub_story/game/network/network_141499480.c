@@ -9,7 +9,7 @@ void sub_141499480(struct s_141499480_0 *a1)
     uint64_t v2, v3;
 
     v1 = (void *)a1->f0x0_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         memset(v1, 0, a1->f0x8_32);

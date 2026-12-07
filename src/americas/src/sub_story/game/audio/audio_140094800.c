@@ -13,7 +13,7 @@ int32_t sub_140094800(struct s_140094800_0 *a1, uint64_t a2)
 
     local_10 = a2;
     v1 = a1->f0x4_32;
-    if (v1 != 1) {
+    if (__builtin_expect(!!(v1 != 1), 0)) {
         if (v1 != 2) {
             v2 = v1;
         } else {

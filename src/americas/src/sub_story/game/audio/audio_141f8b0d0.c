@@ -9,7 +9,7 @@ void sub_141f8b0d0(struct s_141f8b0d0_0 *a1, uint32_t a2)
     void *v1, *v3;
     uint32_t v2;
 
-    if (a2 < 101) {
+    if (__builtin_expect(!!(a2 < 101), 0)) {
         v1 = (void *)a1 + 16;
     } else {
         v1 = (void *)sub_144d9c140(8, (uint64_t)a2 << 3);

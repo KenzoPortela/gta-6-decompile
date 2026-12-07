@@ -9,7 +9,7 @@ void *sub_14093da20(void)
 {
     struct s_14093da20_32 *v1;
 
-    if (*(uint8_t *)&g_14849bb78 != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14849bb78 != 1), 0)) {
         v1 = (struct s_14093da20_32 *)sub_145098370();
     } else {
         v1 = *(ptr_u *)(g_14849b770 + ((uint64_t)*(uint32_u *)&g_14849bb90 << 3));

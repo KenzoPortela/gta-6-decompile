@@ -9,7 +9,7 @@ void sub_144860cf0(void)
     float v3, v4, v5;
 
     v1 = *(uint32_u *)&g_14aa4bbb8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(uint32_u *)&g_14aa4bbb4;

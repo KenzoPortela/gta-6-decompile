@@ -14,7 +14,7 @@ void sub_145806560(struct s_145806560_0 *a1)
     struct s_145806560_32 *v4;
     struct s_145806560_33 *v5;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     v1 = a1->f0x54_32;

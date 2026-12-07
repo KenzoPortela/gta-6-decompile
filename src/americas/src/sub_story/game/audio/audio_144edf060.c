@@ -18,7 +18,7 @@ int32_t sub_144edf060(struct s_144edf060_0 *a1)
             return rdi;
         }
         v1 = (struct s_144edf060_32 *)a1->f0x18_64;
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             v2 = sub_1450ed6c0(v1->f0x9c_32);
             if (v2 != 0) {
                 if ((uint8_t)sub_144edf060(v2)   == 0) {

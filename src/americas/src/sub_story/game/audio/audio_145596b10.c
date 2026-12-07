@@ -6,7 +6,7 @@
 
 void sub_145596b10(struct class_1465f8b60 *a1, uint8_t a2)
 {
-    int8_t v1;
+    uint8_t v1;
     uint64_t v2;
     void *v3;
     uint8_t v4;

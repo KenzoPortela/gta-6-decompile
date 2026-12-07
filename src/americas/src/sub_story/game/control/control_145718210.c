@@ -85,8 +85,8 @@ void sub_145718340(struct class_146337d60 *a1, struct s_145718340_1 *a2)
     *(ptr_u *)&local_38[24] = (void *)sub_1403b4dc0;
     v1 = *(uint128_u *)local_38;
     v2 = *(uint64_u *)&local_38[24];
-    *(uint64_u *)&local_58[16] = *(uint64_u *)&local_38[16];
     *(uint64_u *)&local_58[24] = v2;
+    *(uint64_u *)&local_58[16] = *(uint64_u *)&local_38[16];
     *(uint128_u *)local_58 = v1;
     sub_140a53010(a2->f0x50_64, (void *)a1 + 1880, 0x61499fea, local_58, 1);
     return;

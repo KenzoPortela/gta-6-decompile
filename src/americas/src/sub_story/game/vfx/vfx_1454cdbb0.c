@@ -60,7 +60,7 @@ void sub_1454cdbb0(struct s_1454cdbb0_0 *a1)
             }
         }
     L_b9:
-        if (v6 != 0 && (uint8_t)r10 != 0) {
+        if (__builtin_expect(!!(v6 != 0 && (uint8_t)r10 != 0), 0)) {
             VCALL(v6, 0)(v6, 1, v4);
             v3 = a1->f0x24_32;
             r10 = __clobbered_r10;

@@ -135,7 +135,7 @@ void sub_144251ba0(struct class_1465beff0 *a1)
     uint64_t rbp;
     uint32_t v1;
     float v2, v25, v26, v32, v41;
-    uint8_t v3, v8, v11, v12, v13, v14, v15, v16, v17, v19, v20, v51;
+    int8_t v3, v8, v11, v12, v13, v14, v15, v16, v17, v19, v20, v51;
     void *v4, *v6;
     struct s_144251ba0_34 *v5, *v40, *v52, *v54;
     uint64_t v7, v21, v42, v53;
@@ -432,7 +432,7 @@ void class_1465beff0::sub_1442523f0()
     uint64_t rbx;
     uint32_t v1, v2, v11, v16;
     struct s_1442523f0_32 *v3;
-    int8_t v4;
+    uint8_t v4;
     uint128_t v5, v6, v13, v20, v21, v24, v25, v26, v36, v39;
     float v7, v8, v19, v22, v27, v33, v34, v35, v37, v40;
     uint64_t v9;
@@ -498,7 +498,7 @@ void class_1465beff0::sub_1442523f0()
                     v18 = (this->f0x300_8 & 0xdf) | (v17 << 5);
                     v16 = (__clobbered_rcx & 0xffffffffffffff00) | v18;
                     this->f0x300_8 = v18;
-                    if (v17 != 0) {
+                    if (__builtin_expect(!!(v17 != 0), 0)) {
                         if ((v10 & 0x20) != 0) {
                             v19 = *(float_u *)v9 + this->f0x2f4_f32;
                             v20 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v19 <= 3.1415927f), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v19 + 3.1415927f), (uint128_t)as_u32(v19), (uint128_t)as_u32(v19 + 6.2831855f)), (uint128_t)as_u32(v19 + -6.2831855f));
@@ -707,7 +707,7 @@ uint64_t class_1465beff0::sub_144252a70()
             v29 = rsqrtps(v28);
             v30 = v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v29, v29), v28), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v29, v29), v25);
             v31 = v_shuffle64x2(v30, v30, 1, 2);
-            if (!(as_f32((uint32_t)v31) > -1.0f)) {
+            if (__builtin_expect(!!(!(as_f32((uint32_t)v31) > -1.0f)), 1)) {
                 v24 = 0xbfc90fdb;
             } else if (!(1.0f > as_f32((uint32_t)v31))) {
                 v24 = 0x3fc90fdb;
@@ -775,7 +775,7 @@ L_b29:
     v47 = ((char *)((void *)this)) + 192;
     v48 = ((char *)((void *)this)) + 288;
     v49 = ((char *)((void *)this)) + 256;
-    if ((this->f0x301_8 & 0x12) != 0) {
+    if (__builtin_expect(!!((this->f0x301_8 & 0x12) != 0), 1)) {
         v50 = (struct s_144252a70_35 *)this->f0x58_64;
         this->f0x88_32 = *(uint32_u *)(this->f0x48_64 + 68);
         sub_140bd14b0(v50->f0x1dc_32, ((void *)(v50->f0x1e0_64)), 88, ((char *)((void *)this)) + 128, ((uint64_t)(v6)));
@@ -841,13 +841,13 @@ L_b29:
         } else {
             v73 = *(float_u *)&local_e8[8];
             v70 = ~(uint128_t)(uint32_t)-(int32_t)(0.0f <= f32_max_x86(as_f32(as_u32(v73) ^ 0x80000000), v73) + -1.0f) & as_u128(atan2f((uint128_t)*(uint32_u *)local_e8 ^ u128(0x8000000080000000, 0x8000000080000000), *(uint32_u *)&local_e8[4]));
-            this->f0x2f0_32 = v70;
             v72 = (struct s_144252a70_33 *)__clobbered_rax;
+            this->f0x2f0_32 = v70;
         }
     }
     v74 = this->f0x301_8;
     v75 = (struct s_144252a70_33 *)(((uint64_t)v72 & 0xffffffffffffff00) | v74);
-    if ((v74 & 8) == 0) {
+    if (__builtin_expect(!!((v74 & 8) == 0), 1)) {
         v70 = v10->f0x10_32;
     }
     this->f0x78_32 = v70;
@@ -942,7 +942,7 @@ void *sub_1442533e0(struct s_1442533e0_0 *a1)
 
     v1 = (void *)a1->f0x10_64;
     v2 = a1->f0xc_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
         v4 = v1;
     } else {
@@ -963,7 +963,7 @@ void *sub_1442533e0(struct s_1442533e0_0 *a1)
         v4 = v1;
         v1 = (void *)a1->f0x10_64;
     }
-    if ((uint64_t)v4 != (uint64_t)v1 + (v3 << 3)) {
+    if (__builtin_expect(!!((uint64_t)v4 != (uint64_t)v1 + (v3 << 3)), 1)) {
         return *(ptr_u *)v4;
     }
     v8 = (void *)a1->f0x20_64;
@@ -1045,8 +1045,8 @@ void class_1465beff0::deleting_dtor()
     this->vt = ((struct class_1465beff0_vtbl *)((void *)&g_1465beff0));
     sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
-    v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

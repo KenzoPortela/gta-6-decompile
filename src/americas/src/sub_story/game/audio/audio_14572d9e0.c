@@ -10,7 +10,7 @@ int8_t sub_14572d9e0(uint32_t a1, void *a2)
     bool v4;
     uint8_t v5;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 1)) {
         v1 = ((uint64_t)a1 << 3) - 8;
         v2 = 0;
         for (;;) {

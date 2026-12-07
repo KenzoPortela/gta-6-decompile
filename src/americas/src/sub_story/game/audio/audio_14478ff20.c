@@ -29,7 +29,7 @@ void sub_14478ff20(struct s_14478ff20_0 *a1, void *a2)
 
 float sub_14478ffc0(struct s_14478ffc0_0 *a1, struct s_14478ffc0_1 *a2)
 {
-    uint32_t v1, v4;
+    int32_t v1, v4;
     float v2, v5, v6, v10, v11;
     uint128_t v3, v7, v8, v9;
 
@@ -57,7 +57,7 @@ float sub_1447900a0(struct s_1447900a0_0 *a1, void *a2, void *a3, void *a4)
 
     v1 = *(uint128_t *)a2;
     v2 = a1->f0x10_32;
-    if (v2 == 3) {
+    if (__builtin_expect(!!(v2 == 3), 0)) {
         v3 = *(uint128_t *)((void *)a1 + 32);
         v4 = v_shuffle32x4(v1, v1, 1, 2, 4, 7);
         v5 = *(uint128_t *)a3;
@@ -130,7 +130,7 @@ float sub_144790450(struct s_144f64640_0 *a1, uint32_t a2, struct s_144790450_2 
     sub_144db6f00(a1, local_f8, a2);
     sub_144db6f30(a1, local_148, a2);
     v3 = a3->f0x10_32;
-    if (v3 == 1) {
+    if (__builtin_expect(!!(v3 == 1), 1)) {
         v4 = *(uint128_t *)((void *)a3 + 32);
         v5 = *(uint32_u *)&local_148[12];
         v6 = *(uint32_u *)local_148;

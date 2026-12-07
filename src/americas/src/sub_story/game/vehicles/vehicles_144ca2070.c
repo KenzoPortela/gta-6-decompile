@@ -25,7 +25,7 @@ void sub_144ca20a0(uint64_t a1, struct s_144ca20b0_0 *a2)
 
 struct s_144ca20b0_0 *sub_144ca20b0(struct s_144ca20b0_0 *a1)
 {
-    a1->f0x0_64 = 0x400000003f800000;
     a1->f0x8_32 = 0x3e19999a;
+    a1->f0x0_64 = 0x400000003f800000;
     return a1;
 }

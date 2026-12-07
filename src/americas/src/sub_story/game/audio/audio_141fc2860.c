@@ -12,7 +12,7 @@ int32_t sub_141fc2860(void *a1)
     uint64_t v11;
 
     v1 = *(uint32_u *)&g_14ab5d1d4;
-    if (v1 == *(uint32_u *)&g_14ab5d1d0) {
+    if (__builtin_expect(!!(v1 == *(uint32_u *)&g_14ab5d1d0), 0)) {
         v2 = *(ptr_u *)&g_14ab5d1e0;
         v3 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         v4 = (void *)sub_144d9c140(4, (uint64_t)v3 << 4);
@@ -22,7 +22,7 @@ int32_t sub_141fc2860(void *a1)
             v7 = *(uint32_u *)&g_14ab5d1d0;
             v8 = v5 + v6;
             v9 = v2 + ((uint64_t)v6 << 4);
-            if (v8 > v7) {
+            if (__builtin_expect(!!(v8 > v7), 0)) {
                 memcpy(v4, v9, (v7 - (uint64_t)v6) << 4);
                 v10 = v4 + ((uint64_t)(*(uint32_u *)&g_14ab5d1d0 - *(uint32_u *)&g_14ab5d1d8) << 4);
                 v9 = v2;
@@ -45,8 +45,8 @@ int32_t sub_141fc2860(void *a1)
         v4 = *(ptr_u *)&g_14ab5d1e0;
     }
     *(uint128_u *)(v4 + ((uint64_t)*(uint32_u *)&g_14ab5d1dc << 4)) = *(uint128_u *)a1;
-    v13 = *(uint32_u *)&g_14ab5d1dc;
     v14 = *(uint32_u *)&g_14ab5d1d0;
+    v13 = *(uint32_u *)&g_14ab5d1dc;
     v15 = v13 + (uint64_t)-(v13 + 1 >= v14 ? v14 : 0) + 1;
     *(uint32_u *)&g_14ab5d1dc = v15;
     *(uint32_u *)&g_14ab5d1d4 = *(uint32_u *)&g_14ab5d1d4 + 1;

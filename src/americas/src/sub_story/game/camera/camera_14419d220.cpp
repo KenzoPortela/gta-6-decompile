@@ -15,8 +15,8 @@ int32_t class_1465b0b70::vf19()
     } else {
         v3 = v1->f0x220_32;
         v4 = v1->f0x21c_32;
-        v5 = this->f0x24_32;
         v6 = v3 < v4 ? 0 : v3 - v4;
+        v5 = this->f0x24_32;
         v2 = v6 >= v5 ? v5 : v6;
     }
     return v2;

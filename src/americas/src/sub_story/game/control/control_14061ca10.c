@@ -15,7 +15,7 @@ int8_t sub_14061ca10(void *a1, uint32_t a2)
     v2 = *(int32_u *)(a1 + 736);
     v3 = *(uint32_u *)(a1 + (v2 << 2) + 724);
     sub_14061ca70(a1 + v2 * 52 + 568, local_18, a2);
-    if (v1 > 7) {
+    if (__builtin_expect(!!(v1 > 7), 0)) {
         v4 = 0;
     } else if ((int32_t)v1 <= v3) {
         v4 = *(uint8_t *)&local_18[4] ^ 1;

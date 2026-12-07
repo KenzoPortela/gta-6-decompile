@@ -27,10 +27,10 @@ void sub_145567da0(uint64_t a1, uint32_t a2, void *a3, void *a4)
     if (v1 > 8) {
         v2 = (uint16_t)a1 == 3;
         if ((uint16_t)a1 > 2) {
-            if (v2) {
+            if (__builtin_expect(!!(v2), 1)) {
                 return;
             }
-            if ((uint16_t)(a1 - 132) < 107) {
+            if (__builtin_expect(!!((uint16_t)(a1 - 132) < 107), 0)) {
                 sub_144d9edb0(*(uint32_u *)&g_14ab42e90, &local_1c, a2);
                 *(uint32_u *)a3 = local_1c;
                 v3 = *(uint32_u *)&g_14ab42e94;
@@ -39,13 +39,13 @@ void sub_145567da0(uint64_t a1, uint32_t a2, void *a3, void *a4)
                     return;
                 }
                 sub_144d9edb0(*(uint32_u *)&g_149251180, &local_1c, a2);
-                *(uint32_u *)a3 = local_1c;
                 v3 = *(uint32_u *)&g_149251184;
+                *(uint32_u *)a3 = local_1c;
             }
         } else {
             sub_144d9edb0(*(uint32_u *)&g_14a92e708, &local_1c, a2);
-            *(uint32_u *)a3 = local_1c;
             v3 = *(uint32_u *)&g_14a92e70c;
+            *(uint32_u *)a3 = local_1c;
         }
     } else {
         switch ((uint64_t)v1) {

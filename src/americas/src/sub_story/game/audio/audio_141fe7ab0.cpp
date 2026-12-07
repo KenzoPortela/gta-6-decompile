@@ -54,7 +54,7 @@ int8_t class_1463a34f0::vf4(struct s_1404bed30_32 *a2)
         }
     continue_b8:
         v8 = v8 + 8;
-        if (v7 == v8) {
+        if (__builtin_expect(!!(v7 == v8), 1)) {
             return 0;
         }
     }

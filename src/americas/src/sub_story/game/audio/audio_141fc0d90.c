@@ -12,7 +12,7 @@ int32_t sub_141fc0d90(struct s_141fc0d90_0 *a1)
     struct s_141fc0d90_32 *v4;
 
     v1 = a1->f0xb78_32;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 1)) {
         v2 = 0;
         v3 = 0;
         for (;;) {

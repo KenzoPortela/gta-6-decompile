@@ -12,13 +12,13 @@ void sub_141391620(void *a1)
     struct s_141391620_32 *v1, *v2;
 
     v1 = *(ptr_u *)a1;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     sub_141391660(v1);
     v2 = *(ptr_u *)a1;
-    if (v2->f0x20_32 != 0) {
-        if ((uint8_t)sub_145513000(v2) != 0) {
+    if (__builtin_expect(!!(v2->f0x20_32 != 0), 0)) {
+        if (__builtin_expect(!!((uint8_t)sub_145513000(v2) != 0), 0)) {
             return;
         }
     }
@@ -41,7 +41,7 @@ uint64_t sub_141391670(void *a1)
     void *v1;
 
     v1 = *(ptr_u *)a1;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1 = *(ptr_u *)v1;
         if (v1 != NULL) {
             sub_1457560f0(*(uint32_u *)(*(uint64_u *)v1 + 2004), *(uint32_u *)(*(uint64_u *)&g_149e2a8e0 + 2004));

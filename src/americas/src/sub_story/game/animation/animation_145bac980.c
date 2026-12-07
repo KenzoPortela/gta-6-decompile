@@ -18,28 +18,28 @@ void sub_145bac990(void)
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8;
 
     v1 = *(uint64_u *)&g_148fdfac8;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     *(uint64_u *)&g_148fdfac8 = 0;
     *(uint32_u *)&g_148fdfad0 = 0;
     *(uint8_t *)&g_148fdfac0 = 1;
     v2 = *(uint64_u *)&g_148fdfae0;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_144d9c130(v2);
     }
     *(uint64_u *)&g_148fdfae0 = 0;
     *(uint32_u *)&g_148fdfae8 = 0;
     *(uint8_t *)&g_148fdfad8 = 1;
     v3 = *(uint64_u *)&g_148fdfaf8;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_144d9c130(v3);
     }
     *(uint64_u *)&g_148fdfaf8 = 0;
     *(uint32_u *)&g_148fdfb00 = 0;
     *(uint8_t *)&g_148fdfaf0 = 1;
     v4 = *(uint64_u *)&g_148fdfb10;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         sub_144d9c130(v4);
     }
     *(uint64_u *)&g_148fdfb10 = 0;
@@ -53,7 +53,7 @@ void sub_145bac990(void)
     *(uint32_u *)&g_148fdfb30 = 0;
     *(uint8_t *)&g_148fdfb20 = 1;
     v6 = *(uint64_u *)&g_148fdfb40;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         sub_144d9c130(v6);
     }
     *(uint64_u *)&g_148fdfb40 = 0;

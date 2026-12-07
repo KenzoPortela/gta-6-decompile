@@ -17,7 +17,7 @@ void sub_140a0e560(struct s_140a0e560_0 *a1, void *a2)
     struct s_140a0e560_32 *v1;
     uint32_t v2;
 
-    if ((uint8_t)sub_1404f36f0(a1->f0x20_64) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1404f36f0(a1->f0x20_64) == 0), 0)) {
         *(uint128_u *)a2 = 0;
     } else {
         v1 = (struct s_140a0e560_32 *)a1->f0x28_64;

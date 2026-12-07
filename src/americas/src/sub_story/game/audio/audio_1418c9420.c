@@ -17,7 +17,7 @@ uint64_t sub_1418c9420(struct s_1418c9420_0 *a1, struct class_14652df90 *a2)
     struct s_1418c9420_33 *v5;
     uint8_t local_120[258];
 
-    if (a1->f0x8_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x8_64 == 0), 0)) {
         v1 = 0;
     } else {
         *(uint16_u *)local_120 = 0;
@@ -35,13 +35,13 @@ uint64_t sub_1418c9420(struct s_1418c9420_0 *a1, struct class_14652df90 *a2)
         sub_144ed0120(local_120, 0, a2->f0x6138_64);
         sub_144ed0120(local_120, 1, sub_1418c9570(a2, 0));
         v2 = (struct s_1418c9420_32 *)a2->f0x6140_64;
-        if (v2 == NULL) {
+        if (__builtin_expect(!!(v2 == NULL), 1)) {
             v1 = sub_14519fae0(a1->f0x8_64, local_120);
             return v1;
         }
         v3 = v2->f0x2a78_32;
         v4 = (uint64_t)v3 & 0x1ffff;
-        if (v4 != 0x1ffff) {
+        if (__builtin_expect(!!(v4 != 0x1ffff), 0)) {
             v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
             if (v5 != NULL) {
                 v6 = v5->f0x30_32;

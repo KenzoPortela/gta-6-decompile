@@ -17,7 +17,7 @@ int8_t sub_145589ce0(struct s_145589ce0_0 *a1, void *a2)
         return 0;
     }
     v1 = (struct s_145589ce0_32 *)sub_1450bb780(a1->f0x9c_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = v1->f0x14c_32;

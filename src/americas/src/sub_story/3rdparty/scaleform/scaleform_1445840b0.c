@@ -13,7 +13,7 @@ void sub_1445840b0(struct class_14658db60 *a1, struct class_14658db40 *a2)
     struct class_14658db40 *v3;
     uint64_t v4;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         return;
     }
     v1 = (struct s_1445840b0_32 *)a1->f0x78_64;
@@ -22,7 +22,7 @@ void sub_1445840b0(struct class_14658db60 *a1, struct class_14658db40 *a2)
     if (((uint8_t (*)(FD_ANYARGS))a1->vt->vf9)(a1)   == 0) {
         v3 = (struct class_14658db40 *)a2->f0x10_64;
         v4 = a2->f0x18_64;
-        if (((v4 != 0) & (v3 != NULL)) == 1) {
+        if (__builtin_expect(!!(((v4 != 0) & (v3 != NULL)) == 1), 1)) {
             v3->f0x18_64 = v4;
             *(uint64_u *)(a2->f0x18_64 + 16) = a2->f0x10_64;
             *(uint128_u *)&a2->f0x10_64 = 0;

@@ -11,7 +11,7 @@ int32_t sub_140188050(struct s_144fb5500_0 *a1, uint32_t a2)
     uint32_t v2;
 
     v1 = *(ptr_u *)sub_144fb5500(a1, a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x10_32 - 1;

@@ -12,7 +12,7 @@ void sub_1419e5590(struct s_1419e5590_0 *a1, void *a2)
     struct s_1419e5590_32 *v2;
 
     sub_1413457c0(a1, 0);
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = *(ptr_u *)&g_14abbe2e8;

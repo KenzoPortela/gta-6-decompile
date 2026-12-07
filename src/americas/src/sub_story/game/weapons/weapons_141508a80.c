@@ -13,7 +13,7 @@ void sub_141508a80(struct s_141508a80_0 *a1)
     bool v4;
     uint8_t v14, v16;
 
-    if ((a1->f0x450_8 & 1) != 0) {
+    if (__builtin_expect(!!((a1->f0x450_8 & 1) != 0), 0)) {
         return;
     }
     if (a1->f0x78_32 != 0) {
@@ -55,7 +55,7 @@ void sub_141508b70(struct s_141508b70_0 *a1, uint32_t a2, uint8_t a3)
 {
     void *v1;
 
-    if (a1->f0x344_32 != a2) {
+    if (__builtin_expect(!!(a1->f0x344_32 != a2), 1)) {
         v1 = (void *)a1 + 1112;
         sub_140004b40(v1);
         a1->f0x344_32 = a2;

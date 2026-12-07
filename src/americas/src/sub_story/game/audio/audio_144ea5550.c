@@ -14,7 +14,7 @@ uint64_t sub_144ea5550(struct s_144ea5550_0 *a1)
 
     v1 = a1->f0x0_16;
     v2 = sub_144ddb170(v1);
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
         v2 = sub_144da4370(((uint64_t)v1 & 0xffffffffffffff00) | a1->f0x3_8);
         if ((uint8_t)v2 != 0) {
             v3 = (void *)sub_145297a90(v1);

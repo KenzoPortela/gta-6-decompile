@@ -19,7 +19,7 @@ void sub_14036d400(struct s_14036d400_0 *a1, void *a2)
 
     v1 = (struct s_14036d400_32 *)a1->f0x40_64;
     v2 = v1->f0x34_32;
-    if ((v2 & 0x280000) == 0x80000) {
+    if (__builtin_expect(!!((v2 & 0x280000) == 0x80000), 1)) {
         v3 = 0;
         *(uint8_t *)a2 = v3;
         return;
@@ -55,7 +55,7 @@ void sub_14036d400(struct s_14036d400_0 *a1, void *a2)
         } else {
             v9 = as_f32((uint32_t)v8 ^ 0x80000000);
         }
-        if (0.005f > v9) {
+        if (__builtin_expect(!!(0.005f > v9), 0)) {
             v3 = 0;
             *(uint8_t *)a2 = v3;
             return;

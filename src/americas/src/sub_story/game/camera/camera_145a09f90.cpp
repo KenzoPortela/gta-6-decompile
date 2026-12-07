@@ -41,7 +41,7 @@ void sub_145a09f90(struct s_145a09f90_0 *a1)
     }
     a1->f0x170_64 = 0;
     a1->f0x168_32 = 0;
-    if (a1->f0x17c_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x17c_32 != 0), 0)) {
         v6 = 0;
         v7 = 0;
         do {
@@ -86,7 +86,7 @@ void sub_145a09f90(struct s_145a09f90_0 *a1)
 struct class_146627cd0 *class_146627cd0::deleting_dtor(uint32_t a2)
 {
     this->dtor();
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 96);
     }
     return this;
@@ -133,7 +133,7 @@ void class_146627cd0::dtor()
     this->vt = ((struct class_146627cd0_vtbl *)((void *)&g_146627cd0));
     this->f0x24c_32 = 0;
     v1 = this->f0x250_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     this->f0x248_32 = 0;

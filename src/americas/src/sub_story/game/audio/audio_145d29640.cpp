@@ -11,8 +11,8 @@ struct class_1463d5a10 *class_1463d5a10::ctor_2()
     this->vt = ((struct class_1463d5a10_vtbl *)((void *)&g_1463d5a10));
     this->f0x10_64 = 0x1cf8c4600000000;
     this->f0x18_32 = 0;
-    this->f0x1c_64 = 0xbf800000;
     this->f0x24_32 = 0;
+    this->f0x1c_64 = 0xbf800000;
     this->f0x80_64 = 0;
     *(v256_u *)(((char *)((void *)this)) + 64) = v256(0, 0, 0, 0);
     *(v256_u *)(((char *)((void *)this)) + 90) = v256(0, 0, 0, 0);

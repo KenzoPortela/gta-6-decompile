@@ -21,17 +21,17 @@ struct s_141af2c10_16 *class_1461d80a0::vf29()
     *(uint128_u *)&local_828[2048] = 0;
     sub_141af2d50(((struct s_140088aa0_34 *)(*(uint64_u *)(this->f0x48_64 + 16))), ((struct s_141af2d50_1 *)(local_828)));
     v1 = *(uint32_u *)&local_828[2040];
-    if (this->f0x68_32 >= v1) {
+    if (__builtin_expect(!!(this->f0x68_32 >= v1), 0)) {
         if (v1 == 0) goto L_b13;
         v2 = (void *)this->f0x70_64;
     } else {
         v2 = (void *)sub_144d9c140(8, (uint64_t)v1 << 5);
         v3 = this->f0x6c_32;
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
             memcpy(v2, ((void *)(this->f0x70_64)), (uint64_t)v3 << 5);
         }
         v4 = this->f0x70_64;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             sub_144d9c130(v4);
         }
         this->f0x70_64 = (uint64_t)v2;

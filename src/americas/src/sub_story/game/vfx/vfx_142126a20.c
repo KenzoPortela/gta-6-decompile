@@ -11,9 +11,9 @@ uint128_t sub_142126a20(struct s_142126a20_0 *a1)
     float v4, v5;
 
     v1 = a1->f0x14_8;
-    if (v1 != 13) {
+    if (__builtin_expect(!!(v1 != 13), 0)) {
         if (v1 != 12) {
-            if (v1 == 44) {
+            if (__builtin_expect(!!(v1 == 44), 1)) {
                 return sub_1448311d0(a1->f0x4c_32, a1->f0x50_64);
             }
             v2 = 0;

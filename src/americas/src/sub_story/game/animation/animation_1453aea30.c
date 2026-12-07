@@ -9,7 +9,7 @@ int8_t sub_1453aea30(struct s_1453aea30_0 *a1, uint16_t a2)
     struct s_1453aea30_32 *v1;
     uint64_t v2;
 
-    if ((a2 >> 8) & 1 || a1 == NULL) {
+    if (__builtin_expect(!!((a2 >> 8) & 1 || a1 == NULL), 0)) {
         return 0;
     }
     v1 = (struct s_1453aea30_32 *)a1->f0xb8_64;

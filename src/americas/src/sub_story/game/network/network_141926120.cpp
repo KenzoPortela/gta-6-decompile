@@ -14,7 +14,7 @@ int32_t class_146398d20::vf1()
 
     ((struct class_146398ce0 *)((struct class_146398ce0 *)this))->vf1();
     v1 = this->f0xc0_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)this->f0xc8_64;
         v3 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 6);
         v4 = 0;

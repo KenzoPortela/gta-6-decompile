@@ -13,7 +13,7 @@ uint64_t sub_144d9e2f0(struct s_144d9e2f0_0 *a1, uint32_t a2)
     v1 = a1->f0x18_64;
     v2 = (void *)(v1 != 1 ? v1 + (uint64_t)a1 + 24 : 0);
     v3 = (uint64_t)a1->f0x14_32 & 0x7fffffff;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         v4 = v2;
     } else {
         v5 = v3;

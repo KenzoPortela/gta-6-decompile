@@ -22,7 +22,7 @@ int8_t class_146483200::vf4(struct s_14002dec0_36 *a2)
         return 0;
     }
     v2 = (struct s_14203e660_33 *)v1->f0x18_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 1)) {
         v3 = (struct s_14203e660_34 *)v2->f0x20_64;
         for (;;) {
             v4 = v3->f0xc_32;

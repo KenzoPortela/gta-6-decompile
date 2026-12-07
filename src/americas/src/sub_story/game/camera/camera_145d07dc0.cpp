@@ -26,7 +26,7 @@ uint64_t class_14634ff90::vf19(struct s_14055b390_1 *a2)
         v5 = *(ptr_u *)v1;
         if (v5 != NULL) {
             v1 = (void *)sub_144ef6280(*(uint32_u *)(((char *)(v5)) + v3 * *(uint32_u *)(((char *)(v1)) + 8) + 156));
-            if (v1 != NULL) {
+            if (__builtin_expect(!!(v1 != NULL), 1)) {
                 *(uint32_u *)(((char *)(v1)) + 36) = (*(uint32_u *)(((char *)(v1)) + 36) & 0xffff7fff) | (-(uint32_t)this->f0x8_8 & 0x8000);
             }
         }

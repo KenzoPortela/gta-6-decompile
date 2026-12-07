@@ -6,7 +6,7 @@
 uint64_t sub_141d5ed80(uint32_t a1, void *a2, uint32_t a3, uint128_t a4)
 {
     uint128_t v1;
-    uint32_t v2;
+    int32_t v2;
 
     v1 = ((uint64_t (*)(FD_ANYARGS))sub_143c8bc20)(a1, a2, a3);
     v2 = v_fcmp_olt32x4(0, v1) & v_fcmp_ole32x4(v1, a4);

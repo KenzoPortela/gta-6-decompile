@@ -4,7 +4,7 @@
 
 int32_t sub_145ec9e70(uint32_t a1, void *a2)
 {
-    if (a1 == 2) {
+    if (__builtin_expect(!!(a1 == 2), 0)) {
         *(uint64_u *)a2 = 0x6200000061;
         *(uint64_u *)(a2 + 8) = 0x6400000063;
         return 4;

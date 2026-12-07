@@ -8,7 +8,7 @@
 void *sub_142d3b160(uint32_t a1)
 {
     void *v1, *v7;
-    uint16_t v2;
+    int16_t v2;
     struct s_142d3b160_32 *v3, *v5;
     uint64_t v4, v6;
     uint32_t v8;

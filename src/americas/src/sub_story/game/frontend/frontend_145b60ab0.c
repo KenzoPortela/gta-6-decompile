@@ -19,7 +19,7 @@ void sub_145b60ab0(struct s_145b60ab0_0 *a1, struct s_145b60ab0_1 *a2)
     void *v10, *v12;
 
     v1 = a1->f0x8_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         a2->f0x48_32 = 0;
     } else {
         v2 = 0;
@@ -42,7 +42,7 @@ void sub_145b60ab0(struct s_145b60ab0_0 *a1, struct s_145b60ab0_1 *a2)
             sub_140788840((void *)a2 + 40, (uint16_t)v3);
         }
         a2->f0x4a_16 = v4;
-        if ((uint16_t)v4 != 0) {
+        if (__builtin_expect(!!((uint16_t)v4 != 0), 0)) {
             sub_140788730((void *)a2 + 48, (uint16_t)v4);
         }
     }
@@ -86,7 +86,7 @@ void sub_145b60ba0(struct s_145b60ba0_0 *a1, uint32_t a2, struct s_145b60ba0_2 *
     uint64_t v2, v5, v8, v9, v12, v13, v16, v19, v21, v22, v23, v25, v28, v29, v30;
     void *v4, *v14, *v15, *v18, *v20, *v27, *v33, *v34, *v35;
     struct s_145b60ba0_32 *v6;
-    uint32_t v7, v10, v32;
+    int32_t v7, v10, v32;
     uint8_t v17, v26, v31;
     int32_t v24;
     uint8_t local_58[24];
@@ -114,7 +114,7 @@ void sub_145b60ba0(struct s_145b60ba0_0 *a1, uint32_t a2, struct s_145b60ba0_2 *
     a3->f0x1c_16 = a1->f0x8_16;
     v1 = a1->f0x2_16;
     a3->f0x1e_16 = v1;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = 1;
     } else {
         sub_1407885c0((void *)a3 + 16, v1);
@@ -212,7 +212,7 @@ void sub_145b60ba0(struct s_145b60ba0_0 *a1, uint32_t a2, struct s_145b60ba0_2 *
                         if (v32 != 5) goto continue_b32;
                         v34 = (void *)(v30 - 4);
                         *(uint16_u *)v34 = *(uint16_u *)(v22 + ((uint64_t)*(uint16_u *)v34 << 1));
-                        if ((uint8_t)(v31 - 89) <= 1) {
+                        if (__builtin_expect(!!((uint8_t)(v31 - 89) <= 1), 0)) {
                             v35 = (void *)(v30 - 2);
                             *(uint16_u *)v35 = *(uint16_u *)(v22 + ((uint64_t)*(uint16_u *)v35 << 1));
                         }
@@ -265,7 +265,10 @@ void sub_145b60e90(struct s_145b60e90_0 *a1, struct s_145b60e90_1 *a2, struct s_
         a3->f0x9_8 = (uint8_t)((uint32_t)a1->f0xa_16 >> 12);
         a3->f0xa_16 = a1->f0xa_16 & 0xfff;
         v5 = a1->f0x8_16;
-        if ((uint8_t)(v2 - 89) < 2) {
+        if (!((uint8_t)(v2 - 89) < 2)) {
+            v4 = v5;
+            a3->f0xc_32 = v4;
+        } else {
             v6 = a2->f0x2_16;
             if (v6 == 0) {
                 return;
@@ -284,9 +287,6 @@ void sub_145b60e90(struct s_145b60e90_0 *a1, struct s_145b60e90_1 *a2, struct s_
                 v8 = v8 + 1;
                 v7 = v7 + 12;
             } while (v8 < v9);
-        } else {
-            v4 = v5;
-            a3->f0xc_32 = v4;
         }
         break;
     case 6:

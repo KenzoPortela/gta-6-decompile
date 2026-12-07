@@ -110,7 +110,19 @@ uint64_t class_146370fd0__vf1_off1(struct s_142d262f0_0 *a1, uint32_t a2)
     void *v5, *v8, *v10;
 
     v1 = a1->f0x34_32;
-    if (v1 >= a2) {
+    if (!(v1 >= a2)) {
+        v7 = a2;
+        v8 = ((char *)((void *)a1)) + 64;
+        v9 = (v7 << 3) + (v7 << 5);
+        v2 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 5);
+        do {
+            v10 = ((char *)(v8)) + v2;
+            *(uint128_u *)(((char *)(v10)) + 9) = 0;
+            *(uint128_u *)v10 = 0;
+            *(ptr_u *)(((char *)(v10)) - 8) = (void *)&g_1463545f8;
+            v2 = v2 + 40;
+        } while (v9 != v2);
+    } else {
         if (v1 <= a2) {
             v2 = v1;
         } else {
@@ -124,18 +136,6 @@ uint64_t class_146370fd0__vf1_off1(struct s_142d262f0_0 *a1, uint32_t a2)
                 v6 = v6 - 40;
             } while (v6 != 0);
         }
-    } else {
-        v7 = a2;
-        v8 = ((char *)((void *)a1)) + 64;
-        v9 = (v7 << 3) + (v7 << 5);
-        v2 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 5);
-        do {
-            v10 = ((char *)(v8)) + v2;
-            *(uint128_u *)(((char *)(v10)) + 9) = 0;
-            *(uint128_u *)v10 = 0;
-            *(ptr_u *)(((char *)(v10)) - 8) = (void *)&g_1463545f8;
-            v2 = v2 + 40;
-        } while (v9 != v2);
     }
     a1->f0x34_32 = a2;
     return v2;
@@ -183,7 +183,7 @@ struct class_14636a2d0 *class_14636a4c8::vf1()
     *(ptr_u *)local_50 = (void *)&g_146370ff0;
     *(uint32_u *)&local_50[8] = this->f0x40_32;
     v1 = (struct class_14636a2d0 *)sub_144f97130(40);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14636a2d0 *)(v1))->ctor(local_50);
     }
     if (this->f0x7c_32 == 0) {
@@ -204,7 +204,7 @@ struct class_14636a2d0 *class_14636a4c8::vf1()
             v9 = (v6 < 2 ? 1 : v6 >> 1) + v6;
             v8 = (void *)sub_144d9c140(8, (uint64_t)v9 << 3);
             v10 = v1->f0x1c_32;
-            if (v10 != 0) {
+            if (__builtin_expect(!!(v10 != 0), 0)) {
                 memcpy(v8, ((void *)(v1->f0x20_64)), (uint64_t)v10 << 3);
             }
             v11 = v1->f0x20_64;

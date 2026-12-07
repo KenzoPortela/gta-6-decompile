@@ -14,7 +14,7 @@ int8_t class_146401770::vf2(void *a2)
     uint8_t local_19;
 
     v1 = *(uint32_u *)a2;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         memcpy(((char *)((void *)this)) + 80, a2, 240);
         return 1;
     }

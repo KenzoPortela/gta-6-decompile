@@ -23,7 +23,7 @@ uint64_t class_146297340::vf56(struct class_1463b7370 *a2, struct s_1400554e0_0 
     v1 = (struct s_1426c5b70_32 *)sub_145245810(((struct class_14626b050 *)(this)));
     v2 = a2->f0x130_32;
     v3 = (uint64_t)v2 & 0x1ffff;
-    if (v3 != 0x1ffff) {
+    if (__builtin_expect(!!(v3 != 0x1ffff), 0)) {
         v4 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
         if (v4 == NULL) {
             v5 = 0;

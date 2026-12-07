@@ -22,9 +22,9 @@ uint64_t sub_14439da70(struct s_14439da70_0 *a1)
         return 53;
     }
     v2 = a1->f0x2c_32;
-    if (v2 != 0) {
-        v3 = (void *)a1->f0x30_64;
+    if (__builtin_expect(!!(v2 != 0), 1)) {
         v4 = ((uint64_t)v2 << 4) + ((uint64_t)v2 << 6);
+        v3 = (void *)a1->f0x30_64;
         v5 = 0;
         do {
             v6 = (*(uint32_u *)(v3 + v5 + 16) >> 24) & 1;

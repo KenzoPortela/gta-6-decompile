@@ -21,33 +21,33 @@ int8_t sub_1451a6530(struct s_1451a66b0_0 *a1, struct s_1451a66b0_0 *a2, struct 
 
     v1 = a6;
     v2 = a5;
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 1)) {
         if ((uint8_t)sub_1451a6620(v2) != 0) goto L_b9;
     }
     if (a4 != NULL) {
         if ((uint8_t)sub_1451a6620(v1) == 0) goto L_b4;
         a4 = a3;
     L_b9:
-        if ((uint8_t)sub_1402e7190(a4) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1402e7190(a4) == 0), 0)) {
             return 0;
         }
     }
 L_b4:
-    if ((uint8_t)sub_1451a66b0(a1, v2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1451a66b0(a1, v2) != 0), 0)) {
         v3 = *(uint128_t *)((void *)a1 + 96);
-        local_58 = *(uint128_t *)a7;
         local_48 = v3;
+        local_58 = *(uint128_t *)a7;
         if ((uint8_t)sub_1402e71e0(&local_48, &local_58) == 0) {
             return 0;
         }
     }
     v4 = sub_1451a66b0(a2, v1);
-    if ((uint8_t)v4 != 0) {
+    if (__builtin_expect(!!((uint8_t)v4 != 0), 0)) {
         v5 = *(uint128_t *)((void *)a2 + 96);
-        local_78 = *(uint128_t *)a8;
         local_68 = v5;
+        local_78 = *(uint128_t *)a8;
         v4 = sub_1402e71e0(&local_68, &local_78);
-        if ((uint8_t)v4 == 0) {
+        if (__builtin_expect(!!((uint8_t)v4 == 0), 0)) {
             return 0;
         }
     }
@@ -59,7 +59,7 @@ int32_t sub_1451a6620(uint64_t a1)
     uint64_t v1, v3, v4;
     struct s_1451a6620_33 *v2;
     struct s_1451a6620_35 *v5;
-    uint16_t v6;
+    int16_t v6;
 
     v1 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)a1 << 4);
     if (*(uint16_u *)(v1 + 8) != (uint16_t)(a1 >> 16)) {
@@ -94,9 +94,9 @@ int32_t sub_1451a66b0(struct s_1451a66b0_0 *a1, uint64_t a2)
     uint64_t v2, v3, v6;
     struct s_1451a66b0_33 *v4;
     struct s_1451a66b0_35 *v5;
-    uint16_t v7;
+    int16_t v7;
 
-    if (a1 == NULL || a1->f0x30_8 != 2) {
+    if (__builtin_expect(!!(a1 == NULL || a1->f0x30_8 != 2), 1)) {
         v1 = 0;
     } else {
         v2 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)a2 << 4);

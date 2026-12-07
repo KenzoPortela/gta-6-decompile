@@ -45,7 +45,7 @@ void sub_140bed320(struct s_140bed320_0 *a1)
         v3 = (struct s_140bed320_34 *)v2->f0x10a0_64;
     }
     v4 = (void *)v3 + 9712;
-    if ((uint8_t)sub_140bed440(v1, &local_a8) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140bed440(v1, &local_a8) == 0), 1)) {
         sub_140bed4a0(a1, v4);
         return;
     }
@@ -84,13 +84,13 @@ int8_t sub_140bed440(uint32_t a1, struct s_140bed440_1 *a2)
     if ((uint8_t)v2 == 0) {
         return 0;
     }
-    if ((v1->f0x10_8 & 0x20) == 0) {
+    if (__builtin_expect(!!((v1->f0x10_8 & 0x20) == 0), 1)) {
         v3 = 0;
     } else {
         v3 = v1->f0x898_64;
     }
     v4 = v3 != 0;
-    if (a2 == NULL || v3 == 0) {
+    if (__builtin_expect(!!(a2 == NULL || v3 == 0), 0)) {
         return v4;
     }
     a2->f0x8_64 = v3;
@@ -101,11 +101,11 @@ void sub_140bed4a0(struct s_140bed4a0_0 *a1, struct s_140bed4a0_1 *a2)
 {
     sub_140bed540(a1);
     a1->f0x51_16 = 0;
-    if (a1->f0x58_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x58_8 == 1), 0)) {
         a1->f0x58_8 = 0;
         sub_144a5f4f0(*(uint32_u *)(a1->f0x8_64 + 156), 1);
     }
-    if (a1->f0x50_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x50_8 == 1), 0)) {
         a1->f0x50_8 = 0;
         *(uint64_u *)((void *)a2 + 32) = 0xc000000000000000;
         *(uint64_u *)((void *)a2 + 40) = 0;
@@ -170,9 +170,9 @@ uint64_t sub_140bed550(struct s_1450718c0_0 *a1, struct s_140bed550_1 *a2, struc
         v12 = *(uint128_t *)((void *)v1 + ((uint64_t)*(uint32_u *)local_50 << 4));
     }
     v13 = !(as_f32((uint32_t)v6) > 1e-6f);
-    if (!v13) {
+    if (__builtin_expect(!!(!v13), 1)) {
         v14 = v_fmul32x4(v12, v12);
-        if (1.0f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7)))) {
+        if (__builtin_expect(!!(1.0f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7)))), 0)) {
             sub_14576c6c0(a2, 4);
             sub_14576c6c0(a2, 8);
             return sub_14576c6c0(a2, 2048);

@@ -15,8 +15,8 @@ struct class_14670eee0 *sub_144c7e220(uint64_t a1)
     v1->vt = ((struct class_14670eee0_vtbl *)((void *)&g_14670eee0));
     v1->f0xa0_64 = a1 + 56;
     v1->f0xa8_8 = v1->f0xa8_8 & 0xfc;
-    v1->f0xb0_64 = 0;
     v1->f0x98_64 = (uint64_t)&g_14670be20;
+    v1->f0xb0_64 = 0;
     *(uint128_u *)(((char *)((void *)v1)) + 184) = 0;
     return v1;
 }
@@ -30,8 +30,8 @@ struct class_14670eee0 *sub_144c7e290(uint64_t a1, void *a2)
     v1->vt = ((struct class_14670eee0_vtbl *)((void *)&g_14670eee0));
     v1->f0xa0_64 = a1 + 56;
     v1->f0xa8_8 = v1->f0xa8_8 & 0xfc;
-    v1->f0xb0_64 = 0;
     v1->f0x98_64 = (uint64_t)&g_14670be20;
+    v1->f0xb0_64 = 0;
     *(uint128_u *)(((char *)((void *)v1)) + 184) = 0;
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 208;

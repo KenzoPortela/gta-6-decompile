@@ -13,7 +13,7 @@ void sub_14205c230(uint32_t a1)
     void *v4;
 
     v1 = (struct s_14205c230_32 *)sub_14518cf60(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0x24_32;

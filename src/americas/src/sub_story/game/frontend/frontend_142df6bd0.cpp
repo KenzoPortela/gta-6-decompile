@@ -24,7 +24,7 @@ void class_14637d760::vf33(struct s_1400016d0_33 *a2, uint32_t a3)
 {
     uint64_t v1, v2;
 
-    if (a3 == 0x5b1b30dd) {
+    if (__builtin_expect(!!(a3 == 0x5b1b30dd), 1)) {
         if (this->f0xd0_32 == 0) {
             v1 = 1;
             this->sub_142df7110(v1);
@@ -58,13 +58,13 @@ void class_14637d760::vf40()
     sub_14144ee00(((struct class_14637e0e0 *)(this)));
     this->sub_142df6ef0();
     v1 = this->f0xd0_32;
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 0)) {
         this->sub_142df7050(); return;
     }
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 0)) {
         this->sub_142df70b0(); return;
     }
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         sub_145b80810(this->f0x38_32); return;
     }
     return;
@@ -86,7 +86,7 @@ __regs_t class_14637d760::vf72()
     local_8 = rsi;
     local_10 = rdi;
     local_18 = rbx;
-    if (this->f0xd0_32 != 0) {
+    if (__builtin_expect(!!(this->f0xd0_32 != 0), 1)) {
         return __regs(  0,   xmm0);
     }
     v1 = (struct s_1412669d0_0 *)this->f0x10_64;
@@ -99,7 +99,7 @@ __regs_t class_14637d760::vf72()
     case 0:
         v4 = *(uint32_u *)&g_14abbef40;
         v5 = (rsi & 0xffffffffffffff00) | 1;
-        if (v4 - this->f0xf0_32 < 5001) {
+        if (__builtin_expect(!!(v4 - this->f0xf0_32 < 5001), 0)) {
             return __regs(  v5,   xmm0);
         }
         this->sub_142df6e10((uint64_t)(&xmm0));

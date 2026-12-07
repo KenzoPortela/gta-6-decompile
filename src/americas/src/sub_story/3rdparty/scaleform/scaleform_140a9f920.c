@@ -24,7 +24,7 @@ void sub_140a9f960(void *a1, uint32_t a2)
 
     v1 = (uint64_t)a1 + ((uint64_t)a2 << 3) + 104;
     v2 = *(ptr_u *)v1;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_1404a7ed0(v2);
         *(uint64_u *)(*(uint64_u *)v1 + 1104) = 0;
         *(uint64_u *)v1 = 0;

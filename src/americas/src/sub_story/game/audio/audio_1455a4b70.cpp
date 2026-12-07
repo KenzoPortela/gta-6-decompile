@@ -19,13 +19,13 @@ int32_t class_1466d1840::vf7(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5)
         v1->f0xc4_32 = v4;
         return v4;
     }
-    if (this->f0x39_8 == 1) {
+    if (__builtin_expect(!!(this->f0x39_8 == 1), 0)) {
         sub_144f8f9e0(v1, 14);
         v5 = this->f0x1c_32;
     } else {
         v5 = v2;
     }
-    if (v5 == 10) {
+    if (__builtin_expect(!!(v5 == 10), 0)) {
         v3 = 10;
     } else {
         sub_144f8f9e0(v1, 13);

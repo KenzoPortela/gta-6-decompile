@@ -22,7 +22,7 @@ uint64_t sub_144f240a0(uint32_t a1, void *a2, uint32_t a3)
         v4 = (void *)v2->f0x48_64;
         v5 = (uint64_t)v3 * 104;
         do {
-            if ((uint32_t)sub_144f24100(*(uint64_u *)(v4 + 88)) == a3) {
+            if (__builtin_expect(!!((uint32_t)sub_144f24100(*(uint64_u *)(v4 + 88)) == a3), 1)) {
                 return (uint64_t)v4;
             }
             v4 = v4 + 104;

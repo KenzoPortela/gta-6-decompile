@@ -21,7 +21,7 @@ void sub_1403db170(uint64_t a1, void *a2)
     }
     v3 = *(uint64_u *)&g_14abce178;
     *(uint64_u *)a2 = v1;
-    if (((v3 + 0x1fffff >= v1) & (v3 <= v1)) == 1) {
+    if (__builtin_expect(!!(((v3 + 0x1fffff >= v1) & (v3 <= v1)) == 1), 0)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)a2 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)a2 < v4)) == 0) {

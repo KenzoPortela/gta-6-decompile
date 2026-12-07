@@ -12,7 +12,7 @@ void sub_14554e350(struct s_14554e350_0 *a1, struct s_14554e350_1 *a2, struct s_
     uint32_t v1, v2, v3, v4, v5, v6, v7, v8, v9;
 
     v1 = a3->f0x8_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (a1->f0x10_32 >> 7) & 0x3f;
         if (v2 > 45) {
             v3 = (uint32_t)sub_144d9f3c0((uint8_t)v1) >> 3;
@@ -27,7 +27,7 @@ void sub_14554e350(struct s_14554e350_0 *a1, struct s_14554e350_1 *a2, struct s_
     v4 = a3->f0x0_32;
     v5 = a1->f0x8_32;
     v6 = ((uint32_t)a1->f0xc_16 & 0xfff) * v5;
-    if (v4 * v3 >= v6) {
+    if (__builtin_expect(!!(v4 * v3 >= v6), 0)) {
         v7 = v6 / v3 - 1;
         a3->f0x0_32 = v7;
         v8 = v7;

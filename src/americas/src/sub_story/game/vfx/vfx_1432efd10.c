@@ -9,7 +9,7 @@ void *sub_1432efd10(struct s_1432efd10_0 *a1)
 {
     struct s_1432efd10_32 *v1;
     uint32_t v2, v8, v9, v11, v12, v17;
-    int32_t v3;
+    uint32_t v3;
     void *v4, *v5, *v10, *v13, *v14;
     uint64_t v6, v7, v15, v16;
 
@@ -47,7 +47,7 @@ void *sub_1432efd10(struct s_1432efd10_0 *a1)
         return NULL;
     }
     v12 = v1->f0x14_32;
-    if (v12 != 0) {
+    if (__builtin_expect(!!(v12 != 0), 1)) {
         v13 = (void *)v1->f0x18_64;
         v14 = *(ptr_u *)&g_14ab83ec0;
         v15 = (uint64_t)v12 << 2;

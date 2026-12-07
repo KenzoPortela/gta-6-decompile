@@ -14,7 +14,7 @@ void sub_1438186a0(struct s_1438186a0_0 *a1)
     uint64_t v7, v9;
 
     v1 = a1->f0x0_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return;
     }
     v2 = *(ptr_u *)&g_14abbe8c8;

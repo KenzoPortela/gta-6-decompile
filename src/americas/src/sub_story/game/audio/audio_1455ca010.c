@@ -31,7 +31,7 @@ void sub_1455ca010(void *a1, uint32_t a2, void *a3)
                 *(uint128_t *)(local_4058 + v4 + 32) = insert128(insert128(insert128(insert128(insert128(insert128(insert128(v6, *(uint8_t *)(a3 + *(uint16_u *)(v5 + 18)), 72, 8), *(uint8_t *)(a3 + *(uint16_u *)(v5 + 20)), 80, 8), *(uint8_t *)(a3 + *(uint16_u *)(v5 + 22)), 88, 8), *(uint8_t *)(a3 + *(uint16_u *)(v5 + 24)), 96, 8), *(uint8_t *)(a3 + *(uint16_u *)(v5 + 26)), 104, 8), *(uint8_t *)(a3 + *(uint16_u *)(v5 + 28)), 112, 8), *(uint8_t *)(a3 + *(uint16_u *)(v5 + 30)), 120, 8);
                 v4 = v4 + 16;
             } while (v3 != v4);
-            if (v3 == a2) {
+            if (__builtin_expect(!!(v3 == a2), 0)) {
                 memcpy(a3, local_4038, (int64_t)(int32_t)a2);
                 return;
             }

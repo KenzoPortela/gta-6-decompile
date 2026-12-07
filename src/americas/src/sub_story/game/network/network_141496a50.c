@@ -26,7 +26,7 @@ void sub_141496a50(struct s_141496a50_0 *a1, uint32_t a2, uint32_t a3)
             v6 = v6 - 64;
         } while (v6 != 0);
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xa_16 = a2;

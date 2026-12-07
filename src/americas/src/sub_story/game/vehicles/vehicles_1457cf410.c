@@ -93,12 +93,12 @@ void sub_1457cf520(struct class_1466c0cb0 *a1)
     }
     v9 = v8 + v5 * v4->f0x8_32;
     v10 = *(uint32_u *)(v9 + 24);
-    if ((uint16_t)v10 == 0xffff) {
+    if (__builtin_expect(!!((uint16_t)v10 == 0xffff), 1)) {
         return;
     }
     v11 = (struct s_1457493d0_0 *)sub_14094fd30(v10);
     v12 = (struct s_1457493d0_2 *)sub_14120ab50(v10);
-    if (v11 == NULL || v12 == NULL) {
+    if (__builtin_expect(!!(v11 == NULL || v12 == NULL), 0)) {
         return;
     }
     local_34 = *(uint32_u *)(v9 + 12);

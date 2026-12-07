@@ -20,7 +20,7 @@ void class_146690fe0::dtor()
 
     this->vt = ((struct class_146690fe0_vtbl *)((void *)&g_146690fe0));
     v1 = this->f0x68_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 24);
     }
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->dtor(); return;

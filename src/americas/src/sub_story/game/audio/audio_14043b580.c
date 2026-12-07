@@ -23,11 +23,11 @@ float sub_14043b580(uint32_t a1)
     }
     v2 = *(ptr_u *)&g_1474558f8;
     v3 = a1 & 0xfffffff;
-    *(uint64_u *)&local_5c[20] = *(uint64_u *)&g_147455908;
     v4 = v2->f0x30_32;
+    *(uint64_u *)&local_5c[20] = *(uint64_u *)&g_147455908;
     v5 = v2->f0x0_64;
-    v6 = v2->f0x8_32;
     *(uint64_u *)&local_5c[12] = v2->f0x28_64;
+    v6 = v2->f0x8_32;
     *(uint32_u *)&local_98[56] = v4;
     *(uint64_u *)&local_98[40] = v5;
     *(uint32_u *)&local_98[52] = v6;

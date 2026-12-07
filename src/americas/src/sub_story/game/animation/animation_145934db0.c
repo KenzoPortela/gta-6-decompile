@@ -51,7 +51,7 @@ int32_t sub_145934dc0(struct s_145934dc0_0 *a1)
     }
     if (v2 != 0) {
         v7 = *(uint32_u *)&local_30[4] != 1 ? (uint32_t)(v3 + 4) : (uint32_t)v3 + 16;
-        if (*(uint32_u *)&local_30[8] == 1) {
+        if (__builtin_expect(!!(*(uint32_u *)&local_30[8] == 1), 0)) {
             v3 = v7 + 12;
         } else {
             v3 = v7 + 4;

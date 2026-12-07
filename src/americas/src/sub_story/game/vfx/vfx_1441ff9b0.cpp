@@ -20,7 +20,7 @@ void *class_1465c2cf0::vf1(void *a2)
     }
     v2 = *(uint32_u *)v1;
     v3 = this->f0x24_32;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         *(uint32_u *)a2 = v2;
         return a2;
     }

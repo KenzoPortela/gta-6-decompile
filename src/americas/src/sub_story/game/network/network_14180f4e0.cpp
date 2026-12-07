@@ -46,7 +46,7 @@ void class_146636ef0::ctor_2()
             v3 = v6;
         } while (v3 < v4);
     }
-    if (this->f0x2c_32 == 0) {
+    if (__builtin_expect(!!(this->f0x2c_32 == 0), 1)) {
         v7 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v7->vt->vf12__purecall(v7, this->f0x20_64);
         ((struct class_146639ac0 *)((struct class_146639ac0 *)this))->dtor(); return;

@@ -18,7 +18,7 @@ void class_1463e3290::vf6()
     uint64_t v3, v7, v8, v14, v15, v18, v22, v23, v26, v28, v31, v32, v35, v36, v41, v42, v43;
     uint32_t v4, v9, v16, v17, v38, v45, v46;
     void *v5, *v6, *v12, *v13, *v21, *v24, *v25, *v27, *v30, *v33, *v34, *v39, *v40, *v44;
-    int32_t v11;
+    uint32_t v11;
     struct s_144d96cb0_0 *v19;
     uint16_t v20, v29;
     struct s_140ed17b0_34 *v37;
@@ -78,7 +78,7 @@ void class_1463e3290::vf6()
                     }
                 }
             }
-            if (v10 == NULL) {
+            if (__builtin_expect(!!(v10 == NULL), 1)) {
                 v2 = NULL;
             } else {
                 v2 = v10->f0x19_8 != 0 ? v10 : NULL;

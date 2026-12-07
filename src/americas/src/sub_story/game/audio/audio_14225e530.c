@@ -44,8 +44,8 @@ int32_t sub_14225e530(struct s_14225e530_0 *a1)
                 v6 = v12;
             }
         }
-        v14 = v8 - a1->f0x4_32;
         v15 = a1->f0x0_32;
+        v14 = v8 - a1->f0x4_32;
         v4 = v15;
     } while (v14 < v4);
     return (uint64_t)v14;

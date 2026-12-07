@@ -6,10 +6,10 @@
 
 uint64_t sub_140a9ffa0(struct s_140a9ffa0_0 *a1)
 {
-    uint32_t v1, v3, v4;
+    int32_t v1, v3, v4;
     uint64_t v2;
 
-    if (a1->f0x8_32 == 0x1ffff) {
+    if (__builtin_expect(!!(a1->f0x8_32 == 0x1ffff), 0)) {
         v1 = a1->f0x3c_32;
         if (v1 == 0) {
             return ((uint64_t)v1 & 0xffffffffffffff00) | 255;
@@ -26,7 +26,7 @@ uint64_t sub_140a9ffa0(struct s_140a9ffa0_0 *a1)
         sub_1455db994();
         v2 = a1->f0x3c_32;
     } else {
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
         }
         v2 = a1->f0x34_32;

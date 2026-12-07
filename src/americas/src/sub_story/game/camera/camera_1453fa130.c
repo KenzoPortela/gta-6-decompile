@@ -22,16 +22,16 @@ uint64_t sub_1453fa130(uint32_t a1, struct s_1453fa130_1 *a2, uint64_t a3)
     if (v2 == NULL) {
         return v1;
     }
-    if ((uint32_t)a3 != 1) {
+    if (__builtin_expect(!!((uint32_t)a3 != 1), 0)) {
         *(uint8_t *)&local_40[12] = 0;
         *(uint64_u *)local_40 = v2->f0x18_64;
         *(uint32_u *)&local_40[8] = 0;
         v1 = VCALL(a2, 2)(a2, local_40, a3, &g_14763a730);
     } else {
         v3 = v2->f0x4_32;
-        if (v3 == v2->f0x0_32) {
-            v4 = (void *)v2->f0x10_64;
+        if (__builtin_expect(!!(v3 == v2->f0x0_32), 0)) {
             v5 = (v3 > 1 ? v3 >> 1 : 1) + v3;
+            v4 = (void *)v2->f0x10_64;
             v6 = (void *)sub_144d9c140(8, (uint64_t)v5 << 3);
             v7 = v2->f0x4_32;
             if (v7 != 0) {
@@ -39,7 +39,7 @@ uint64_t sub_1453fa130(uint32_t a1, struct s_1453fa130_1 *a2, uint64_t a3)
                 v9 = v2->f0x0_32;
                 v10 = v7 + v8;
                 v11 = v4 + ((uint64_t)v8 << 3);
-                if (v10 > v9) {
+                if (__builtin_expect(!!(v10 > v9), 0)) {
                     memcpy(v6, v11, (v9 - (uint64_t)v8) << 3);
                     v12 = v6 + ((uint64_t)(v2->f0x0_32 - v2->f0x8_32) << 3);
                     v11 = v4;

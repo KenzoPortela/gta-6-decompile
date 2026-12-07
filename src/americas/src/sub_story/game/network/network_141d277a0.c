@@ -83,7 +83,7 @@ void sub_141d277a0(struct s_141d277a0_0 *a1, uint32_t a2, void *a3)
 void sub_141d27910(struct s_141d27910_0 *a1, uint32_t a2)
 {
     struct s_141d27910_32 *v1, *v4, *v24, *v26;
-    uint32_t v2, v3, v25, v27, v28, v29;
+    int32_t v2, v3, v25, v27, v28, v29;
     uint128_t v5, v9;
     uint64_t v6, v11, v14, v15, v17, v19, v20, v30;
     v256_t v7, v8, v10, v12, v13, v16, v18, v21, v22;
@@ -95,8 +95,8 @@ void sub_141d27910(struct s_141d27910_0 *a1, uint32_t a2)
     v3 = a2 > 32 ? a2 : 32;
     v4 = (struct s_141d27910_32 *)sub_144d9c140(4, ((uint64_t)v3 << 2) + ((uint64_t)v3 << 3));
     v5 = v_eq32x4(__clobbered_xmm4, __clobbered_xmm4);
-    a1->f0x8_64 = (uint64_t)v4;
     a1->f0x0_32 = v3;
+    a1->f0x8_64 = (uint64_t)v4;
     v6 = ((uint64_t)v3 + 7) & 0xfffffffffffffff8;
     v7 = zext256_64((uint64_t)v3 - 1);
     v8 = v_shuffle64x4(v7, v7, 0, 0, 0, 0);
@@ -143,7 +143,7 @@ void sub_141d27910(struct s_141d27910_0 *a1, uint32_t a2)
         v4 = (void *)v4 + 96;
     } while (v6 != v11);
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;

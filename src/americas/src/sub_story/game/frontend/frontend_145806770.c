@@ -8,7 +8,7 @@
 
 void sub_145806770(struct class_1465f7200 *a1, uint32_t a2)
 {
-    uint8_t v1, v2;
+    int8_t v1, v2;
     void *v3, *v5, *v6, *v7;
     uint64_t v4, v9, v10, v11, v12;
     uint32_t v8, v13, v14;

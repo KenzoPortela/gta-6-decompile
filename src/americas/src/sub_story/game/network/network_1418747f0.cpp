@@ -17,7 +17,7 @@ uint64_t class_1461bd0c0::vf3(uint64_t a2, uint64_t a3, uint32_t a4, uint64_t a5
     uint8_t local_30[6];
 
     v1 = (void *)sub_1418748a0(this->f0x10_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = (struct s_1418747f0_32 *)a9;

@@ -23,11 +23,11 @@ void sub_14212e0a0(struct s_144dc9cb0_0 *a1, struct s_14212e0a0_1 *a2, uint32_t 
     }
     v2 = v1->f0x150_f32;
     v3 = local_1c;
-    if (!(v2 >= 0.0f)) {
+    if (__builtin_expect(!!(!(v2 >= 0.0f)), 0)) {
         v1->f0x140_32 = v3;
     } else {
         v4 = (void *)v1->f0x148_64;
-        if (v4 != NULL) {
+        if (__builtin_expect(!!(v4 != NULL), 0)) {
             v5 = VCALL(v4, 1)(v4);
         } else {
             v5 = (uint128_t)as_u32(v2);

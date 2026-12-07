@@ -11,7 +11,7 @@ void sub_140769300(struct s_140769300_0 *a1)
     void *v5;
 
     v1 = (struct s_140769300_32 *)a1->f0x2c_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = a1->f0x34_64;
         if (v2 != 0) {
             sub_140769300(v2);

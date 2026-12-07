@@ -25,8 +25,8 @@ void sub_1454d4940(uint64_t a1)
         return;
     }
     v5 = *(ptr_u *)(g_1477ae4d8 + v3);
-    v6 = (uint64_t)v2 * 568;
     v7 = v5 + ((uint64_t)v4 << 3);
+    v6 = (uint64_t)v2 * 568;
     for (;;) {
         v8 = *(ptr_u *)v5;
         v9 = *(uint64_u *)(v8->f0x0_64 + 8);

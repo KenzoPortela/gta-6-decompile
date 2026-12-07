@@ -47,7 +47,7 @@ int32_t sub_1414228e0(struct s_1414228e0_0 *a1)
     v11 = 0;
     for (;;) {
         v12 = *(ptr_u *)(v10 + (v11 << 3));
-        if (v12 != NULL) {
+        if (__builtin_expect(!!(v12 != NULL), 0)) {
             v13 = v9;
             break;
         }

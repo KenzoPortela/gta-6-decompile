@@ -19,7 +19,7 @@ void sub_142058930(struct s_142058930_0 *a1, void *a2)
     uint128_t v9, v10;
 
     v1 = (void *)a1 + 96;
-    if ((uint8_t)sub_145311e80(v1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145311e80(v1) != 0), 0)) {
         v2 = a1->f0x88_32;
         v3 = (uint64_t)v2 & 0x1ffff;
         if (v3 != 0x1ffff) {

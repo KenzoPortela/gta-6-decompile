@@ -22,11 +22,11 @@ uint64_t class_1461fa540::vf10(void *a2)
     if (v2 != 0) {
         if (this->f0x40_8 != 1) {
             v3 = v1->f0xac_32;
-            if (v3 <= 31) {
+            if (__builtin_expect(!!(v3 <= 31), 0)) {
                 v4 = v3;
                 v5 = 0;
                 do {
-                    if (v4 > 31) {
+                    if (__builtin_expect(!!(v4 > 31), 0)) {
                         v4 = 32;
                     } else {
                         v6 = v1->f0xa4_32;
@@ -42,8 +42,8 @@ uint64_t class_1461fa540::vf10(void *a2)
                 } while (v2 != v5);
             }
         } else {
-            v10 = v1->f0xac_32;
             v11 = *(uint64_u *)&g_146df5b88;
+            v10 = v1->f0xac_32;
             v12 = v10;
             v13 = 0;
             do {
@@ -51,7 +51,7 @@ uint64_t class_1461fa540::vf10(void *a2)
                 v11 = (uint64_t)(uint32_t)v11 * 0x5cdcfaa7 + (v11 >> 32);
                 v15 = f32_to_i32_trunc((float)v14 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v11 & 0x7fff));
                 if (v15 == 0) {
-                    if ((uint32_t)v10 == 32) {
+                    if (__builtin_expect(!!((uint32_t)v10 == 32), 1)) {
                         v10 = 32;
                     } else {
                         *(uint32_u *)(((char *)((void *)v1)) + ((int64_t)(int32_t)v1->f0xa8_32 << 2) + 36) = v13;
@@ -162,8 +162,8 @@ uint64_t sub_140e4ccc0(struct class_1461fa540 *a1, struct s_140e4ccc0_1 *a2)
     if (a1->f0x40_8 != 1) {
         v2 = 1;
     } else {
-        v3 = *(uint64_u *)&g_146df5b88;
         v4 = (uint32_t)a1->f0x30_16 - 2;
+        v3 = *(uint64_u *)&g_146df5b88;
         v5 = (uint64_t)(uint32_t)v3 * 0x5cdcfaa7 + (v3 >> 32);
         *(uint64_u *)&g_146df5b88 = v5;
         v2 = f32_to_i32_trunc((float)v4 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v5 & 0x7fff)) + 1;
@@ -193,7 +193,7 @@ uint64_t sub_140e4ccc0(struct class_1461fa540 *a1, struct s_140e4ccc0_1 *a2)
     v16 = a2->f0xa4_32;
     v17 = v16 != 0 ? v16 - 1 : 31;
     a2->f0xa4_32 = v17;
-    if (v7 > 32) {
+    if (__builtin_expect(!!(v7 > 32), 0)) {
         v18 = a2->f0x20_32;
     } else {
         v19 = v17 != 31 ? v17 + 1 : 0;

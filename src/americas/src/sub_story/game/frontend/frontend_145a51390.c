@@ -9,13 +9,13 @@ void sub_145a51390(struct s_145a51390_0 *a1, uint32_t a2, uint32_t a3)
     void *v1, *v2;
 
     v1 = (void *)a1->f0x0_64;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v2 = NULL;
     } else {
         v2 = (void *)sub_144d9c140(4, (uint64_t)a2 << 3);
     }
     memcpy(v2, v1, (uint64_t)a3 << 3);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xa_16 = a2;

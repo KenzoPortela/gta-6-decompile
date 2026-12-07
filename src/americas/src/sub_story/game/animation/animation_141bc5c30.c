@@ -23,7 +23,7 @@ struct s_141bc5c60_0 *sub_141bc5c60(struct s_141bc5c60_0 *a1)
     *(v256_u *)&a1->f0xa908_32 = v256(0, 0, 0, 0);
     v1 = (void *)sub_144d9c140(8, 0x29040);
     v2 = a1->f0xa90c_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         memcpy(v1, a1->f0xa910_64, (uint64_t)v2 * 56);
     }
     v3 = a1->f0xa910_64;

@@ -37,7 +37,7 @@ int8_t sub_142e42aa0(struct s_142e42aa0_0 *a1, struct s_142e42aa0_1 *a2)
     if (7.0f > v4 && a2->f0x100_8 != 0) {
         v7 = sub_1418806e0(a2);
         v6 = 29;
-        if ((uint8_t)v7 == 0) {
+        if (__builtin_expect(!!((uint8_t)v7 == 0), 1)) {
             return v6;
         }
     }

@@ -17,7 +17,7 @@ int8_t sub_1402e5180(uint32_t a1)
     struct s_1402e5180_32 *v3;
 
     v1 = sub_144e23950(a1);
-    if ((uint32_t)v1 == 6) {
+    if (__builtin_expect(!!((uint32_t)v1 == 6), 0)) {
         v2 = 2;
     } else {
         v3 = (struct s_1402e5180_32 *)sub_144e59150(a1);

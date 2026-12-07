@@ -19,7 +19,7 @@ void sub_1458a7960(struct s_1458a7960_0 *a1, struct s_1458a7960_1 *a2)
     a1->f0x10_32 = a2->f0x10_32;
     a1->f0xc_32 = 0;
     a1->f0x0_64 = sub_144f97130(v1 > -1 ? (int64_t)v1 << 3 : -1);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         a1->f0x17_8 = 0;
         return;
     }

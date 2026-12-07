@@ -13,7 +13,7 @@ int32_t sub_144f9a230(struct s_144f9a230_0 *a1)
 
     v1 = sub_144f9a280(a1->f0x250_64);
     v2 = (rsi & 0xffffffffffffff00) | 1;
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 1)) {
         return v2;
     }
     if ((a1->f0xe1_8 & 0x20) != 0) {
@@ -26,7 +26,7 @@ int32_t sub_144f9a230(struct s_144f9a230_0 *a1)
 
 int32_t sub_144f9a280(struct s_144f9a280_0 *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         return sub_144f9a2a0((uint16_t)a1->f0xa8_32, a1->f0xdc_32);
     }
     return 0;

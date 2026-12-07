@@ -93,7 +93,7 @@ uint64_t class_1463037c0::vf4()
         }
     }
     v22 = (struct s_140998ac0_32 *)sub_144e59150(*(uint32_u *)(((char *)(v19)) + 156));
-    if (v22 != NULL && (v22->f0x10_8 & 2) != 0) {
+    if (__builtin_expect(!!(v22 != NULL && (v22->f0x10_8 & 2) != 0), 1)) {
         return (uint64_t)v22;
     }
     v22 = (struct s_140998ac0_32 *)sub_140998d10(((struct s_140001440_32 *)(v19)));

@@ -28,7 +28,7 @@ void *sub_141fd1370(struct class_146344b20 *a1)
     if (v4 == NULL) {
         return NULL;
     }
-    if (a1->f0x23e_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x23e_8 == 1), 0)) {
         v1 = (void *)v4->f0xa8_64;
         if (v1 != NULL) {
             a1->f0x130_64 = (uint64_t)v1;

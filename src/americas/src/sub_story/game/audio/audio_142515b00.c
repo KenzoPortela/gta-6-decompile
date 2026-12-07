@@ -15,8 +15,8 @@ void sub_142515b00(uint64_t a1, struct s_142515b00_1 *a2)
 
     v1 = (struct s_142515b00_32 *)sub_144febb80(a1);
     v2 = sub_14010a570(a2);
-    v3 = v1->f0xe8_8;
     v4 = (void *)v1->f0xc0_64;
+    v3 = v1->f0xe8_8;
     v1->f0xe8_8 = v3 + 1;
     v5 = *(v256_u *)v2;
     v6 = *(v256_u *)(v2 + 32);

@@ -9,7 +9,7 @@ void sub_144e67f30(struct s_144e67f30_0 *a1, uint32_t a2, void *a3)
     uint64_t v1, v4;
     uint128_t v2, v3, v5, v6;
 
-    if ((a1->f0x28_8 & 1) == 0) {
+    if (__builtin_expect(!!((a1->f0x28_8 & 1) == 0), 0)) {
         v1 = sub_144e67fd0(a1, a2);
         v2 = *(uint128_t *)(v1 + 32);
         v3 = *(uint128_t *)(v1 + 48);

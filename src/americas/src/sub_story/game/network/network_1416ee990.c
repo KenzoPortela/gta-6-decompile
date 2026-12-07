@@ -41,7 +41,7 @@ int32_t sub_1416eea30(struct s_1416eea30_0 *a1)
 {
     uint32_t v1;
 
-    if ((uint8_t)sub_1416eea70() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1416eea70() != 0), 0)) {
         v1 = 0;
     } else {
         v1 = bswap16(*(uint16_u *)((void *)a1 + ((uint8_t)(a1->f0x5_8 - 5) < 2 ? (uint32_t)16 : 10)));
@@ -58,7 +58,7 @@ void sub_1416eea80(struct s_1416eea80_0 *a1, void *a2)
 {
     uint32_t local_14;
 
-    if ((uint8_t)sub_1416eea70() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1416eea70() != 0), 0)) {
         sub_144f1fb40(a2); return;
     }
     sub_1416eeae0(&local_14, bswap32(*(uint32_u *)((void *)a1 + ((uint8_t)(a1->f0x5_8 - 5) < 2 ? (uint32_t)12 : 6))));

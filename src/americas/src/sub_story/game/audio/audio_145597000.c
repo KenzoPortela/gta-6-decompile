@@ -16,15 +16,15 @@ void *sub_145597000(struct s_145597000_0 *a1, void *a2, void *a3, void *a4)
     uint16_t v9;
 
     v1 = a1->f0x340_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return NULL;
     }
     v2 = *(ptr_u *)&g_149dbbd78;
     v3 = (int64_t)v1 << 1;
     v4 = (void *)v2->f0x28_64;
-    v5 = v2->f0x30_32;
     v6 = (void *)v2->f0x0_64;
     v7 = v2->f0x8_32;
+    v5 = v2->f0x30_32;
     v8 = 0;
     do {
         v9 = *(uint16_u *)((void *)a1 + v8 + 232);

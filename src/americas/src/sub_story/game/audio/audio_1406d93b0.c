@@ -45,8 +45,8 @@ void sub_1406d93b0(struct s_1406d93b0_0 *a1, uint32_t a2)
             if (sub_overflow_s8(0, *(uint8_t *)v16)) goto continue_b10;
             v17 = (uint64_t)v14 + (v15 << 2) + 16;
             v18 = *(uint32_u *)v17;
-            v19 = (void *)a1->f0x8_64;
             v20 = a1->f0x0_32 - 1;
+            v19 = (void *)a1->f0x8_64;
             v21 = (v18 >> 7) & v20;
             v22 = v21 * 80;
             v23 = v21;

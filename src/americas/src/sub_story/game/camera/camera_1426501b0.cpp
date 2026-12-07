@@ -41,7 +41,7 @@ void sub_1426501b0(struct s_1426501b0_0 *a1)
             sub_14264f760(((struct s_14239b070_1 *)(a1)), 0); return;
         }
     } else {
-        if (v1 != 2) {
+        if (__builtin_expect(!!(v1 != 2), 0)) {
             return;
         }
         v2 = a1->f0x54_32;
@@ -187,7 +187,7 @@ void sub_142650310(struct s_142650310_0 *a1, uint32_t a2)
 
 uint64_t sub_142650600(struct s_142650600_0 *a1, uint32_t a2, uint32_t a3)
 {
-    uint32_t v1, v2, v3;
+    int32_t v1, v2, v3;
     uint64_t v4;
 
     v1 = *(uint32_u *)&g_1476d4e34;

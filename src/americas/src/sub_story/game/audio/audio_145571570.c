@@ -34,7 +34,7 @@ void sub_145571570(void)
     v5 = 1;
     do {
         v6 = (struct s_145571570_33 *)v3->f0x8_64;
-        if ((v6->f0x8_8 & 1) == 0) {
+        if (__builtin_expect(!!((v6->f0x8_8 & 1) == 0), 0)) {
             VCALL(v6, 3)(v6, &local_2c, &g_149e254c0);
             v7 = sub_140314430(local_2c);
             v4 = *(ptr_u *)&g_149e250c0;

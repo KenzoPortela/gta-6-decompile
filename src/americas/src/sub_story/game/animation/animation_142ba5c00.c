@@ -23,8 +23,8 @@ struct s_142ba5c00_16 *sub_142ba5c00(void *a1, struct s_142ba5c00_1 *a2)
         v3 = v2;
     } else {
         v4 = (struct s_142ba5c00_16 *)a2->f0x40_64;
-        v5 = v1->f0x148_32;
         v6 = v1->f0x144_8;
+        v5 = v1->f0x148_32;
         v7 = v1->f0x140_32;
         *(uint64_u *)local_20 = v1->f0x134_64;
         *(uint32_u *)&local_20[8] = v1->f0x13c_32;

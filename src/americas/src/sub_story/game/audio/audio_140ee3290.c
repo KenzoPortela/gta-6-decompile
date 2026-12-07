@@ -43,8 +43,8 @@ uint64_t sub_140ee3290(struct s_140ee3290_0 *a1, uint32_t a2, struct s_140ee33f0
     v5 = *(ptr_u *)&g_1499ab150;
     v6 = ((uint64_t)a3 - v5->f0x0_64) / v5->f0x8_32;
     v7 = (*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
-    v8 = v7 < 0xfffe0000 ? v7 + 0x20000 : (v6 & 0x1ffff) | 0x20000;
     v9 = v5->f0x20_64;
+    v8 = v7 < 0xfffe0000 ? v7 + 0x20000 : (v6 & 0x1ffff) | 0x20000;
     v10 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
     v11 = v8 & 0x1ffff;
     v12 = v8 & 0xfffe0000;
@@ -67,7 +67,7 @@ uint64_t sub_140ee3290(struct s_140ee3290_0 *a1, uint32_t a2, struct s_140ee33f0
 
 void sub_140ee33f0(struct s_140ee33f0_0 *a1)
 {
-    int32_t v1, v5, v6;
+    uint32_t v1, v5, v6;
     void *v2, *v7, *v13;
     uint64_t v3, v11, v14, v17, v20, v21;
     struct s_140ee33f0_32 *v4;
@@ -78,12 +78,12 @@ void sub_140ee33f0(struct s_140ee33f0_0 *a1)
 
     sub_140ee3580(a1);
     v1 = a1->f0x58_32;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         v2 = (void *)a1->f0x50_64;
         v3 = 0;
         for (;;) {
             v4 = *(ptr_u *)(v2 + (v3 << 3));
-            if (v4 != NULL) {
+            if (__builtin_expect(!!(v4 != NULL), 0)) {
                 for (;;) {
                     sub_141162530(v4->f0x8_64);
                     v5 = a1->f0x58_32;
@@ -91,8 +91,8 @@ void sub_140ee33f0(struct s_140ee33f0_0 *a1)
                     if (v4 == NULL) {
                         v6 = v3 + 1;
                         if (v6 < v5) {
-                            v7 = (void *)a1->f0x50_64;
                             v8 = (int64_t)v6 + 1;
+                            v7 = (void *)a1->f0x50_64;
                             for (;;) {
                                 v4 = *(ptr_u *)(v7 + (v8 << 3) - 8);
                                 if (v4 != NULL) break;
@@ -122,7 +122,7 @@ void sub_140ee33f0(struct s_140ee33f0_0 *a1)
     }
 break_b1:
     v10 = a1->f0x60_32;
-    if (((v10 != 0) & (v9 != 0)) == 1) {
+    if (__builtin_expect(!!(((v10 != 0) & (v9 != 0)) == 1), 0)) {
         v11 = 0;
         v12 = v10;
         do {
@@ -161,14 +161,14 @@ break_b1:
         }
     }
     v20 = a1->f0x50_64;
-    if (v20 != 0) {
+    if (__builtin_expect(!!(v20 != 0), 0)) {
         sub_144d9c130(v20);
     }
     a1->f0x50_64 = 0;
     a1->f0x60_32 = 0;
     a1->f0x58_32 = 0;
     v21 = a1->f0x28_64;
-    if (v21 != 0) {
+    if (__builtin_expect(!!(v21 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v21, 184); return;
     }
     return;

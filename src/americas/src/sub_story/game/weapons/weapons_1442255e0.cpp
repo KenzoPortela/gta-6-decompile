@@ -108,7 +108,7 @@ void sub_144225630(struct class_1465b8340 *a1)
         v9 = (void *)a1->f0x58_64;
     }
     a1->f0x54_32 = 0;
-    if (v9 != NULL) {
+    if (__builtin_expect(!!(v9 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v9)));
     }
     a1->f0x50_32 = 0;
@@ -399,12 +399,12 @@ void class_1465bd9e0::sub_144225ff0()
     struct s_1452dfd90_0 *v1;
 
     this->f0x48_8 = 0;
-    if (this->f0x40_64 == 0) {
+    if (__builtin_expect(!!(this->f0x40_64 == 0), 1)) {
         return;
     }
     sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));
     v1 = (struct s_1452dfd90_0 *)this->f0x40_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1452dfd90(v1, ((char *)((void *)this)) + 64);
     }
     this->f0x40_64 = 0;

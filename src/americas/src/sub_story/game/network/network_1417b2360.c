@@ -17,7 +17,7 @@ void *sub_1417b2360(uint32_t a1)
             return v2;
         }
         v2 = (void *)sub_144f3ea60(v1->f0x658_64, 347, 1);
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             return v2;
         }
     }

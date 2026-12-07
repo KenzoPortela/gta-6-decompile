@@ -57,7 +57,7 @@ void sub_14136bb40(void *a1, uint128_t a2, uint32_t a3, uint32_t a4)
         sub_1401ffe80(a1 + (uint64_t)(uint8_t)a3 * 224 + 1024, a2); return;
     }
     v1 = sub_140643160((uint8_t)a3);
-    if ((uint8_t)sub_145092450(a3) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145092450(a3) != 0), 0)) {
         if (*(uint32_u *)(a1 + ((uint64_t)(uint8_t)v1 << 2) + 800) != a4) {
             return;
         }

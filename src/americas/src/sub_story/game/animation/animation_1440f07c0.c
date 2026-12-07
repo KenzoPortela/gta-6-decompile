@@ -11,8 +11,8 @@ void sub_1440f07c0(void *a1, uint32_t a2)
     uint128_t v26;
 
     v1 = *(uint32_u *)a1;
-    v2 = a1 + 16;
     v3 = (uint64_t)v1 * 1296 + (uint64_t)a1;
+    v2 = a1 + 16;
     v4 = mulhi_u64((uint64_t)(a2 > 16 ? a2 : 16) * 100 + 86, 0x2f149902f149903) - 1;
     v5 = (v4 >> 1) | v4;
     v6 = (v5 >> 2) | v5;

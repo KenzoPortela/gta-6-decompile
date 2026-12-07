@@ -19,7 +19,7 @@ void class_14635b630__vf19(uint64_t a1, struct s_145d09590_1 *a2)
 
     v1 = (struct s_145d09590_32 *)a2->f0x108_64;
     v2 = v1->f0x0_32;
-    if (v2 == 0x1ffff) {
+    if (__builtin_expect(!!(v2 == 0x1ffff), 1)) {
         return;
     }
     v3 = *(ptr_u *)&g_14abb6918;

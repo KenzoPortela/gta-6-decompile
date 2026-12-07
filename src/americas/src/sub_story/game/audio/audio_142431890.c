@@ -20,7 +20,7 @@ void sub_142431890(struct s_142431890_0 *a1, struct s_142431890_1 *a2)
             v3 = (uint64_t)v1 * 3;
         } else {
             v4 = a1->f0x8_64;
-            if (v4 != 0) {
+            if (__builtin_expect(!!(v4 != 0), 0)) {
                 sub_144d9c130(v4);
             }
             a1->f0x8_64 = 0;

@@ -77,7 +77,7 @@ void class_14618c640::vf1(uint32_t a2)
                 v12 = (uint64_t)v8 * 112;
                 memcpy(v11, v9, v12);
                 v13 = *(v256_u *)&local_c0[56];
-                if (v8 != 64 && v11 != NULL) {
+                if (__builtin_expect(!!(v8 != 64 && v11 != NULL), 1)) {
                     v14 = mulhi_u64((7056 - v12) >> 4, 0x2492492492492493);
                     v15 = (v14 + 4) & 0xfffffffffffffffc;
                     v16 = v_shuffle64x4(zext256_64(v14), zext256_64(v14), 0, 0, 0, 0);
@@ -107,7 +107,7 @@ void class_14618c640::vf1(uint32_t a2)
                         v20 = ((char *)(v20)) + 448;
                     } while (v15 != v19);
                 }
-                if (v9 != NULL) {
+                if (__builtin_expect(!!(v9 != NULL), 0)) {
                     sub_144d9c130(((uint64_t)(v9)));
                 }
                 *(uint16_u *)&local_d0[10] = 64;
@@ -206,7 +206,7 @@ uint64_t class_14618c640::vf2(uint32_t a2)
 {
     struct s_142225cc0_32 *v1;
     struct s_142225cc0_33 *v2;
-    uint16_t v3;
+    int16_t v3;
     uint64_t v4, v7;
     uint32_t v5;
     void *v6;

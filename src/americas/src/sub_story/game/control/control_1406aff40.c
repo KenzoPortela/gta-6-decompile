@@ -16,7 +16,7 @@ int8_t sub_1406aff40(void)
     sub_144ec8b40();
     v1 = (struct s_1406aff40_32 *)sub_144ec8b50();
     sub_1406affb0(v1->f0x20_64, v1->f0x28_16, &local_14, 0x72417e17);
-    if (local_14 == 0xe65683e1) {
+    if (__builtin_expect(!!(local_14 == 0xe65683e1), 0)) {
         v2 = 1;
     } else {
         sub_1406affb0(v1->f0x20_64, v1->f0x28_16, &local_18, 0xbaab6434);

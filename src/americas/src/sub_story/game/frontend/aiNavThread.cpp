@@ -143,7 +143,7 @@ struct s_14554d5e0_0 *sub_145a29bb0(struct s_14554d5e0_0 *a1, uint32_t a2)
         v5 = *(ptr_u *)v1;
         v6 = (void *)sub_144d9c140(8, 2048);
         memcpy(v6, v5, (uint32_t)v4 << 3);
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 0)) {
             sub_144d9c130(((uint64_t)(v5)));
         }
         *(uint16_u *)v3 = 256;
@@ -192,7 +192,7 @@ struct s_145a29d40_0 *sub_145a29d40(struct s_145a29d40_0 *a1)
         v3 = (void *)a1->f0x10_64;
         v4 = (void *)sub_144d9c140(8, 6144);
         memcpy(v4, v3, (uint32_t)v2 << 3);
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             sub_144d9c130(((uint64_t)(v3)));
         }
         a1->f0x1a_16 = 768;

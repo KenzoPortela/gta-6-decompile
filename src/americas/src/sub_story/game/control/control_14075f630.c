@@ -11,8 +11,8 @@ void *sub_14075f630(void *a1, uint32_t a2, uint8_t a3)
     uint8_t local_a8[49];
     uint8_t local_68[96];
 
-    v1 = *(uint128_t *)a1;
     *(uint64_u *)&local_a8[24] = 0;
+    v1 = *(uint128_t *)a1;
     *(uint32_u *)&local_a8[16] = a2;
     v2 = v_shuffle32x4(v1, 0x40400000, 0, 1, 2, 4);
     *(uint128_t *)local_a8 = v1;

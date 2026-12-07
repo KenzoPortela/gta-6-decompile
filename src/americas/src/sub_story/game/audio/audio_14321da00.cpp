@@ -11,7 +11,7 @@ void class_1463d8f90::vf6()
 {
     struct class_1463daca0 *v1;
 
-    if (this->f0x30_64 == 0) {
+    if (__builtin_expect(!!(this->f0x30_64 == 0), 0)) {
         v1 = (struct class_1463daca0 *)sub_144f97130(208);
         if (v1 != NULL) {
             v1->f0x8_32 = 0;

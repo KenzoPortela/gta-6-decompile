@@ -30,7 +30,7 @@ uint64_t class_1465b7290::vf1()
         return (uint64_t)v1;
     }
     v2 = this->f0x20_64;
-    if (((v2 != 0) & (this->f0x18_64 != 0)) != 1) {
+    if (__builtin_expect(!!(((v2 != 0) & (this->f0x18_64 != 0)) != 1), 1)) {
         v1 = NULL;
     } else {
         v1 = (struct s_144216ce0_32 *)((v2 & 0xffffffffffffff00) | *(uint8_t *)v2);
@@ -91,7 +91,7 @@ int8_t class_1465b7290::sub_144216dc0()
     uint8_t v2;
 
     v1 = (void *)this->f0x20_64;
-    if (((v1 != NULL) & (this->f0x18_64 != 0)) != 1) {
+    if (__builtin_expect(!!(((v1 != NULL) & (this->f0x18_64 != 0)) != 1), 1)) {
         v2 = 0;
     } else {
         v2 = *(uint8_t *)v1;
@@ -110,7 +110,7 @@ uint64_t class_1465b7290::sub_144216df0()
         return (uint64_t)v1;
     }
     v2 = this->f0x20_64;
-    if (((v2 != 0) & (this->f0x18_64 != 0)) != 1) {
+    if (__builtin_expect(!!(((v2 != 0) & (this->f0x18_64 != 0)) != 1), 1)) {
         v1 = NULL;
     } else {
         v1 = (struct class_146641500 *)((v2 & 0xffffffffffffff00) | *(uint8_t *)v2);

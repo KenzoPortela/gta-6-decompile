@@ -96,8 +96,8 @@ int32_t class_1461ba770::vf8(uint64_t a2, void *a3, uint64_t a4, uint8_t a5)
                 v1 = 2;
             } else {
                 ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(8, this->f0x8_64,   &v4);
-                *(ptr_u *)local_30 = (void *)&g_1461bc370;
                 *(uint32_u *)&local_30[8] = v4;
+                *(ptr_u *)local_30 = (void *)&g_1461bc370;
                 sub_140591110(v3, ((uint64_t)(local_30)));
                 v1 = 1;
             }

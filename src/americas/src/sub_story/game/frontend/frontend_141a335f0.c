@@ -42,7 +42,7 @@ void sub_141a33630(struct s_141a33630_0 *a1, struct s_141a33630_1 *a2)
         }
     }
     v6 = a2->f0x1b8_32;
-    if (v6 < a1->f0x6165_8) {
+    if (__builtin_expect(!!(v6 < a1->f0x6165_8), 0)) {
         *(uint32_u *)((void *)a1 + (uint64_t)v6 * 352 + 8912) = 0xffffffff;
     }
     a2->f0x1b8_32 = 0xffffffff;

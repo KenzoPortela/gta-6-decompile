@@ -15,7 +15,7 @@ void *sub_141f81e50(struct s_141f81e50_0 *a1, uint32_t a2)
     uint64_t local_50;
     uint64_t local_48;
 
-    if ((int32_t)a1->f0xac_32 < 1) {
+    if (__builtin_expect(!!((int32_t)a1->f0xac_32 < 1), 1)) {
         return NULL;
     }
     v1 = (void *)a1 + 64;
@@ -39,7 +39,7 @@ void *sub_141f81e50(struct s_141f81e50_0 *a1, uint32_t a2)
     continue_b4:
         v9 = a1->f0xac_32;
         v2 = v2 + 1;
-        if (v2 >= v9) {
+        if (__builtin_expect(!!(v2 >= v9), 0)) {
             if (v9 < 1) break;
             v10 = 0;
             for (;;) {

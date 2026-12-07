@@ -23,7 +23,7 @@ uint64_t class_1465b1bb0::vf11()
     v4 = *(uint32_u *)&g_1499feb90 + 1;
     *(uint32_u *)&g_1499feb90 = v4;
     v5 = this->f0x5c_32;
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 0)) {
         return v4;
     }
     v6 = (void *)this->f0x60_64;

@@ -21,7 +21,7 @@ struct class_1466a1490 *class_1466a1490::vf1()
     uint8_t v25, v26, v27, v28, v29;
 
     v1 = (struct class_1466a1490 *)sub_144f97130(56);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return v1;
     }
     v1->vt = ((struct class_1466a1490_vtbl *)((void *)&g_1466a1490));

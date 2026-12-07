@@ -10,10 +10,10 @@ int8_t sub_14384a9f0(uint32_t a1)
     uint8_t v2;
 
     v1 = (struct s_14384a9f0_32 *)sub_144eb3780(a1);
-    if (v1 == NULL || (v1->f0x10_8 & 0x81) == 0) {
-        v2 = 1;
-    } else {
+    if (!(v1 == NULL || (v1->f0x10_8 & 0x81) == 0)) {
         v2 = 0;
+    } else {
+        v2 = 1;
     }
     return v2;
 }

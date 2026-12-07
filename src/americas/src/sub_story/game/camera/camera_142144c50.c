@@ -17,7 +17,7 @@ int32_t sub_142144c50(struct s_142144c50_0 *a1)
         return 0;
     }
     v1 = (struct s_142144c50_32 *)sub_144da10f0(a1->f0x9c_32);
-    if (v1 == NULL || (v1->f0x3c7_8 & 4) == 0) {
+    if (__builtin_expect(!!(v1 == NULL || (v1->f0x3c7_8 & 4) == 0), 1)) {
         return 0;
     }
     v2 = v1->f0x3b8_32;

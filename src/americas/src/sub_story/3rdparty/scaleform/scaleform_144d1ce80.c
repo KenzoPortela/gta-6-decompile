@@ -69,19 +69,19 @@ void sub_144d1cf20(struct s_144d1cf20_0 *a1, uint32_t a2)
     struct class_14663bde0 *v9;
     uint32_t local_34;
 
-    v1 = a1->f0x58_64;
     v2 = a2;
+    v1 = a1->f0x58_64;
     v3 = v2 - v1;
     if (v2 > v1) {
         v4 = a1->f0x60_64;
-        if (v4 < v2) {
+        if (__builtin_expect(!!(v4 < v2), 0)) {
             v5 = a1->f0x50_64;
             v6 = (a2 >> 2) + v2;
             if (v4 != v6) {
                 v7 = (v6 + 3) & 0xfffffffffffffffc;
-                if (v5 == 0) {
-                    v8 = *(ptr_u *)&g_14abcc310;
+                if (__builtin_expect(!!(v5 == 0), 0)) {
                     local_34 = 2;
+                    v8 = *(ptr_u *)&g_14abcc310;
                     v5 = v8->vt->vf14__purecall(v8, (void *)a1 + 80, v7, &local_34);
                 } else {
                     v9 = *(ptr_u *)&g_14abcc310;
@@ -169,7 +169,7 @@ void sub_144d1d060(struct s_144d1d060_0 *a1, uint32_t a2, uint32_t a3)
         v5 = (struct s_144d1d060_34 *)__clobbered_rdx;
     }
     v2->f0x18_32 = v4;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         sub_140d0a190(v2, v5); return;
     }
     return;
@@ -206,7 +206,7 @@ void sub_144d1d150(struct s_144d1d150_0 *a1)
         v5 = (struct s_144d1d150_34 *)__clobbered_rdx;
     }
     v2->f0x18_32 = v4;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         sub_140d0a190(v2, v5); return;
     }
     return;
@@ -243,7 +243,7 @@ void sub_144d1d220(struct s_144d1d220_0 *a1)
         v5 = (struct s_144d1d220_34 *)__clobbered_rdx;
     }
     v2->f0x18_32 = v4;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         sub_140d0a190(v2, v5); return;
     }
     return;
@@ -284,7 +284,7 @@ void sub_144d1d2f0(struct s_144d1d2f0_0 *a1, void *a2)
     if ((uint8_t)v5 != 0) {
         sub_140ea9f40((void *)a1 + 136, v6);
     }
-    if (((((uint8_t)(uint64_t)v6 & 1) == 0) & (v6 != NULL)) != 1) {
+    if (__builtin_expect(!!(((((uint8_t)(uint64_t)v6 & 1) == 0) & (v6 != NULL)) != 1), 0)) {
         v7 = (struct s_144d1d2f0_36 *)__clobbered_rdx;
     } else {
         v8 = v6->f0x8_32;
@@ -309,7 +309,7 @@ void sub_144d1d2f0(struct s_144d1d2f0_0 *a1, void *a2)
                 }
             } else {
                 v12 = (uint32_t)v9 & 0x70000000;
-                if (v12 == 0x30000000) {
+                if (__builtin_expect(!!(v12 == 0x30000000), 0)) {
                     v7 = (struct s_144d1d2f0_36 *)(uint64_t)v12;
                 } else if (((uint32_t)v9 & 0x81000000) == 0) {
                     sub_14044e720(v10, v6, 0);

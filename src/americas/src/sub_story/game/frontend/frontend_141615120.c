@@ -18,11 +18,11 @@ int8_t sub_141615120(struct s_141615120_0 *a1, void *a2, uint32_t a3)
 
     v1 = a1->f0x25_8;
     local_58 = (uint64_t)a2;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = a1->f0x18_32;
         v3 = v2 + 32;
         v4 = *(uint32_u *)((void *)a1 + ((uint64_t)((uint32_t)a1->f0x24_8 ^ 1) << 3) + 20);
-        if (v3 <= v4) {
+        if (__builtin_expect(!!(v3 <= v4), 1)) {
             v5 = a1->f0x10_32;
             v6 = (void *)a1->f0x0_64;
             sub_141615220(v6, &local_48, 32, v5 + v2);

@@ -30,7 +30,7 @@ void *sub_141af1ae0(struct s_141af1ae0_0 *a1, struct s_141af1ae0_1 *a2)
             v4 = (struct s_141af1ae0_32 *)(v8 < (uint32_t)(v1 >> 5) ? (uint64_t)v7 + 16 : (uint64_t)v4);
         } while ((int64_t)v5 > 0);
     }
-    if ((uint64_t)v4 != (uint64_t)v2 + ((uint64_t)v3 << 4)) {
+    if (__builtin_expect(!!((uint64_t)v4 != (uint64_t)v2 + ((uint64_t)v3 << 4)), 0)) {
         return v4->f0x8_32 == (uint32_t)(v1 >> 5) ? (void *)v4 : NULL;
     }
     return NULL;

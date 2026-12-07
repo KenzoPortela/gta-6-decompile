@@ -119,7 +119,7 @@ void class_1461a8b00::vf38(uint64_t a2, struct s_140008a30_3 *a3)
     uint32_t local_70;
     uint8_t local_6c[4];
 
-    if ((uint8_t)sub_1407be1e0(this->f0x58_32, this->f0x60_32) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1407be1e0(this->f0x58_32, this->f0x60_32) == 0), 1)) {
         if ((uint8_t)sub_1407be1e0(this->f0x5c_32, this->f0x64_32) == 0) {
             return;
         }
@@ -359,7 +359,7 @@ void class_1461a8b00::vf38(uint64_t a2, struct s_140008a30_3 *a3)
                                 do {
                                     v92 = (uint32_t)(v90 + v91) >> 1;
                                     v93 = *(uint32_u *)(((char *)(v89)) + ((uint64_t)v92 << 2));
-                                    if (v93 == v86) {
+                                    if (__builtin_expect(!!(v93 == v86), 1)) {
                                         v94 = v92;
                                         v95 = ((struct s_1400603b0_32 *)(*(ptr_u *)(v87->f0x30_64 + (v94 << 3))));
                                         goto break_b67;
@@ -394,8 +394,8 @@ void class_1461a8b00::vf38(uint64_t a2, struct s_140008a30_3 *a3)
                                             break;
                                         }
                                         v106 = v104 < v86;
-                                        v107 = v106 ? (uint32_t)v101 : v103 - 1;
                                         v108 = v106 ? v103 + 1 : (uint32_t)v102;
+                                        v107 = v106 ? (uint32_t)v101 : v103 - 1;
                                         if (v108 > v107) {
                                             v95 = NULL;
                                             goto break_b67;
@@ -418,7 +418,7 @@ void class_1461a8b00::vf38(uint64_t a2, struct s_140008a30_3 *a3)
                                 do {
                                     v114 = (uint32_t)(v112 + v113) >> 1;
                                     v115 = *(uint32_u *)(((char *)(v111)) + ((uint64_t)v114 << 2));
-                                    if (v115 == v109) {
+                                    if (__builtin_expect(!!(v115 == v109), 1)) {
                                         v116 = v114;
                                         v117 = ((struct s_1400603b0_32 *)(*(ptr_u *)(v13->f0x30_64 + (v116 << 3))));
                                         goto break_b80;

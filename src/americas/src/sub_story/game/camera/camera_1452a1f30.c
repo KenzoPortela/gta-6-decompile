@@ -33,8 +33,8 @@ uint64_t sub_1452a1f40(struct s_1452a1f40_0 *a1, uint32_t a2, uint32_t a3)
     } else {
         v4 = *(ptr_u *)a1->f0x48_64;
         v5 = v4->f0x10_32;
-        if (v5 == 0x7fffffff) {
-            if (a2 == 0x7fffffff) {
+        if (__builtin_expect(!!(v5 == 0x7fffffff), 0)) {
+            if (__builtin_expect(!!(a2 == 0x7fffffff), 0)) {
                 return (uint64_t)v4;
             }
         } else if (v5 == a2 && v4->f0x14_32 == a3) {

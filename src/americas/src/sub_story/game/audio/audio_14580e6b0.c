@@ -24,7 +24,7 @@ int8_t sub_14580e6e0(void)
     uint8_t v2;
 
     v1 = sub_145268610();
-    if (((uint8_t)v1 & 0xfc) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 0xfc) != 0), 0)) {
         v2 = 0;
     } else {
         v3 = (uint32_t)v1 & 3;

@@ -36,7 +36,7 @@ void class_14653f390::sub_1406c9b00(struct s_1406c9b00_1 *a2)
 
 void class_14653f390::sub_1406c9b70(struct s_14537ac60_0 *a2)
 {
-    if ((uint8_t)sub_14537ac60(a2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14537ac60(a2) != 0), 0)) {
         sub_1406c9bb0(((struct s_1406c9bb0_0 *)(((char *)((void *)this)) + 16)), ((uint64_t)(a2))); return;
     }
     return;
@@ -205,7 +205,7 @@ void sub_1406c9bb0(struct s_1406c9bb0_0 *a1, uint64_t a2)
                 v48 = ((char *)(v48)) + 272;
             } while ((uint64_t)v48 != v46);
         }
-        if (((v8 == NULL) | (v2 == v8)) == 0) {
+        if (__builtin_expect(!!(((v8 == NULL) | (v2 == v8)) == 0), 1)) {
             sub_144d9c130(((uint64_t)(v8)));
         }
     }

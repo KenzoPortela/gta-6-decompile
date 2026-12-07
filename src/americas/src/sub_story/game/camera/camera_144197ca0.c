@@ -6,7 +6,7 @@
 int8_t sub_144197ca0(struct s_144197ca0_0 *a1, uint64_t a2)
 {
     uint8_t v1;
-    int32_t v2;
+    uint32_t v2;
     uint64_t v3;
 
     if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 4))(a1, 1)   == 0) {

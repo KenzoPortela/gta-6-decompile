@@ -26,7 +26,7 @@ int8_t sub_14104bb80(uint64_t a1)
         return (v3 & 0x82000001400) != 0;
     }
     v5 = *(ptr_u *)(v2->f0x8_64 + 32);
-    if (v5->f0x10_8 != 6) {
+    if (__builtin_expect(!!(v5->f0x10_8 != 6), 1)) {
         return (v3 & 0x82000001400) != 0;
     }
     if (v5->f0x88_64 == 0) {

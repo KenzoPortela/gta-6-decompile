@@ -12,10 +12,10 @@ void *sub_141a21970(struct s_141a21970_0 *a1)
     uint64_t local_10;
 
     v1 = (struct s_141a21970_32 *)a1->f0x0_64;
-    v2 = *(uint64_u *)&g_14abce178;
     v3 = v1->f0x0_64;
+    v2 = *(uint64_u *)&g_14abce178;
     local_10 = v3;
-    if (((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1), 0)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_10 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_10 < v4)) == 0) {
@@ -24,8 +24,8 @@ void *sub_141a21970(struct s_141a21970_0 *a1)
         }
     }
     v6 = sub_141a21a00(v1->f0x8_64, v1->f0x10_32);
-    *(uint64_u *)a1->f0x8_64 = 0;
     v7 = (void *)a1->f0x8_64;
+    *(uint64_u *)a1->f0x8_64 = 0;
     *(uint32_u *)v7 = v6;
     return v7;
 }

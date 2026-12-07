@@ -20,7 +20,7 @@ uint64_t sub_1458bba00(uint64_t a1)
     if (v3 >= 0) {
         v4 = *(ptr_u *)((void *)v2 + ((int64_t)v3 << 3) + 32);
         if (v4 != NULL) {
-            if (VCALL(v4, 70)(v4, 0)   != 0) {
+            if (__builtin_expect(!!(VCALL(v4, 70)(v4, 0)   != 0), 0)) {
                 return VCALL(v4, 71)(v4);
             }
         }

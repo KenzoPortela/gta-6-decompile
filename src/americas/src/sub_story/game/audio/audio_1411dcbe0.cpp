@@ -27,7 +27,7 @@ uint64_t sub_1411dcbe0(void *a1, uint64_t a2, uint32_t a3, struct class_1465450a
     void *v9;
     struct s_1411dcbe0_33 *v10;
 
-    if ((a3 & 0x3e0000) == 0x40000 && *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 34) << 1)) != 0xffff) {
+    if (__builtin_expect(!!((a3 & 0x3e0000) == 0x40000 && *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 34) << 1)) != 0xffff), 0)) {
         if (*(uint64_u *)(*(uint64_u *)&g_14abbe000 + 544) != 0) {
             a4 = NULL;
             return (uint64_t)a4;
@@ -42,7 +42,7 @@ uint64_t sub_1411dcbe0(void *a1, uint64_t a2, uint32_t a3, struct class_1465450a
             v4 = (*(uint32_u *)(v1->f0x28_64 + v3) & 0x1ffff) | (v2 & 0xffffffff00000000);
             v5 = atomic_cas64((uint64_t)&v1->f0x20_64, v2, v4);
             v6 = v2 == v5;
-            if (v2 == v5) {
+            if (__builtin_expect(!!(v2 == v5), 0)) {
                 v7 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
                 v8 = v1->f0x28_64 + v3;
                 *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
@@ -137,7 +137,7 @@ uint64_t class_1465450a0::vf1()
     } else {
         this->f0x10_32 = (v4 & 0xffffffbf) | ((uint32_t)v5 << 6);
         v6 = this->f0x28_64 | this->f0x18_64;
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 1)) {
             return ((fn_t)this->f0x30_64)(((char *)((void *)this)) + 24, 6);
         }
     }
@@ -148,7 +148,7 @@ struct class_1465450a0 *class_1465450a0::ctor()
 {
     this->f0x8_64 = 0;
     this->vt = ((struct class_1465450a0_vtbl *)((void *)&g_1465450a0));
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {

@@ -13,7 +13,7 @@ int8_t class_1466736f0::sub_141cc3d10()
     float v5, v7;
     uint128_t v6, v8;
 
-    if ((this->f0x148_8 & 8) != 0) {
+    if (__builtin_expect(!!((this->f0x148_8 & 8) != 0), 1)) {
         return 0;
     }
     if ((this->f0x130_8 & 1) != 0) {
@@ -25,7 +25,7 @@ int8_t class_1466736f0::sub_141cc3d10()
     v1 = sub_144fd53c0();
     v2 = this->f0x4d8_32;
     v3 = sub_144dc06d0(v2, (uint32_t)v1);
-    if ((uint32_t)v3 < 0x240c8400) {
+    if (__builtin_expect(!!((uint32_t)v3 < 0x240c8400), 0)) {
         v4 = sub_144fd53c0();
         v5 = (float)(int64_t)(uint64_t)(uint32_t)sub_144dc06d0(v2, (uint32_t)v4);
         v6 = this->vt->vf138(this, (uint32_t)v4,   &v3);

@@ -65,7 +65,7 @@ void sub_141479730(struct s_141479730_0 *a1, struct s_141479730_1 *a2, struct s_
     } else {
         v11 = ((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(a2, 0);
     }
-    if ((uint8_t)v11 != 0) {
+    if (__builtin_expect(!!((uint8_t)v11 != 0), 0)) {
         v12 = a3->f0x24_8;
         if ((v12 & 1) == 0 && ((v12 & 2) != 0 || a1->f0x6d_8 != 0)) {
             v13 = (void *)a1 + 64;
@@ -122,8 +122,8 @@ void sub_141479990(void *a1, void *a2)
         if (v1 != NULL) {
             sub_1414799f0(v1->f0x30_32, &local_28);
             sub_141479a20((uint16_t)v1->f0x20_32, &local_30);
-            v2 = local_30;
             *(uint128_t *)a2 = local_28;
+            v2 = local_30;
             *(uint128_t *)(a2 + 16) = v_shuffle32x4(v2, v2, 0, 1, 4, 4);
         }
     }

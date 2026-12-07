@@ -43,7 +43,7 @@ uint64_t class_1465f5630::vf143(struct s_1400016d0_33 *a2, uint128_t a3, uint32_
     v4 = (struct s_1457c9c40_32 *)sub_144da10f0(v1);
     local_198 = *(uint128_t *)(((char *)((void *)a2)) + 112);
     sub_144dc3790(&local_198, &local_1b8);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v5 = ((struct s_1401645b0_0 *)(*(ptr_u *)(v4->f0x668_64 + 32)));
         if (v5 != NULL && v5->f0x68_32 != 0) {
             v6 = (struct s_1457c9c40_35 *)v5->f0x20_64;
@@ -65,8 +65,8 @@ uint64_t class_1465f5630::vf143(struct s_1400016d0_33 *a2, uint128_t a3, uint32_
         } else {
             v10 = f32_max_x86(f32_min_x86(1.5f, as_f32((uint32_t)sub_144e2d5a0(((struct s_140341340_1 *)(((char *)(v3)) + 5264)), a2, local_178, 2, 0))), as_f32((uint32_t)v7));
             v11 = (struct s_1457c9c40_36 *)sub_144edcb10(v3);
-            v12 = v11->f0x10_32;
             local_1a8 = *(uint128_t *)v11;
+            v12 = v11->f0x10_32;
             ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_1a8, v12, 1,   &v9);
         }
         v13 = cosf(v9);

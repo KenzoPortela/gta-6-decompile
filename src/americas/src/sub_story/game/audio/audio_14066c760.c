@@ -22,7 +22,7 @@ float sub_14066c760(struct s_14066c760_0 *a1, float a2, uint8_t a3)
     v8 = v_fmuladd32x4(v_shuffle32x4(v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v6) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v7, v7), v6), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v7, v7), v6), (uint128_t)v3->f0x8_32 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), 0, 4, 2, 3), 0x3dcccccd41200001, 0xbf800000bfc00002);
     v9 = v_fcmp_uge32x4(v8, 0) & v_fmin_x86_32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v8);
     v10 = f32_max_x86(0.0f, f32_max_x86(as_f32((uint32_t)v9), as_f32((uint32_t)v_shuffle32x4(v9, v9, 1, 1, 7, 7)))) * -0.75f;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v11 = as_u32(1.0f / (1.0f - v10));
     } else {
         v12 = as_f32(a1->f0x12bc_32 & 0x7fffffff) / a2;

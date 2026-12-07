@@ -32,7 +32,7 @@ uint64_t sub_142424670(void *a1, void *a2)
         sub_14429c990(v7->f0x10_64, v7->f0x18_8, local_38);
         v8 = *(ptr_u *)a1;
         v9 = v8->f0x4_32;
-        if (v9 != v8->f0x0_32 && *(uint32_u *)&local_38[8] != 0) {
+        if (__builtin_expect(!!(v9 != v8->f0x0_32 && *(uint32_u *)&local_38[8] != 0), 0)) {
             v10 = (void *)v8->f0x8_64;
             v8->f0x4_32 = v9 + 1;
             *(ptr_u *)(v10 + ((uint64_t)v9 << 3)) = v6;

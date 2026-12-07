@@ -15,7 +15,7 @@ uint64_t sub_1414342f0(uint32_t a1)
     if (v1 == NULL) {
         return 0;
     }
-    if (v1->f0x544_f32 > 0.0f) {
+    if (__builtin_expect(!!(v1->f0x544_f32 > 0.0f), 0)) {
         v2 = v1->f0x4f4_32;
         v3 = (uint64_t)v2 & 0x1ffff;
         if (v3 != 0x1ffff) {

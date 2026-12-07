@@ -13,7 +13,7 @@ void sub_1456d9bc0(void)
 {
     if (*(int32_u *)&g_147b99038 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
         sub_1455db8cc(&g_147b99038);
-        if (*(uint32_u *)&g_147b99038 == -1) {
+        if (__builtin_expect(!!(*(uint32_u *)&g_147b99038 == -1), 1)) {
             sub_1456d9c20();
             sub_1455db934(&g_147b99038); return;
         }

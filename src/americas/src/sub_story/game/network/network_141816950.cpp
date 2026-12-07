@@ -31,7 +31,7 @@ struct class_1461ab1b0 *class_1461ab1b0::ctor(struct s_141816960_1 *a2, uint64_t
         v3 = a2->f0xe0_32;
         v4 = ((char *)((void *)self)) + 32;
         self->f0xe0_32 = v3;
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             v5 = 0;
         } else {
             v6 = (int64_t)v3 << 2;

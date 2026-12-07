@@ -21,7 +21,7 @@ int32_t sub_1408e0f70(uint32_t a1, void *a2)
     uint64_t v1, v2, v4;
     struct s_1408e0f70_32 *v3;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 1)) {
         v1 = 0;
         v2 = 0;
         for (;;) {

@@ -103,7 +103,7 @@ void sub_142bae7d0(struct s_142bae7d0_0 *a1)
                 v9 = *(ptr_u *)v8;
             }
             *(uint32_u *)(v7 + 20) = 0;
-            if (v9 != NULL) {
+            if (__builtin_expect(!!(v9 != NULL), 0)) {
                 sub_144d9c130(v9);
             }
             *(uint32_u *)v10 = 0;

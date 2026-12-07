@@ -43,7 +43,7 @@ void sub_145568150(struct s_145568150_0 *a1, struct s_140047dc0_0 *a2)
         v8 = sub_1451e7450(v7->f0x28_64, v7->f0x31_8);
         v9 = v7->f0x14_16;
         if (v9 == 0) {
-            if ((v7->f0x35_8 & 1) != 0) {
+            if (__builtin_expect(!!((v7->f0x35_8 & 1) != 0), 1)) {
                 v10 = v7->f0x30_8;
             } else {
                 v10 = 0;

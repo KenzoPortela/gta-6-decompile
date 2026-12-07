@@ -30,7 +30,7 @@ void sub_141a18f20(struct s_141a18f20_0 *a1, struct s_141a18f20_1 *a2, uint8_t a
     }
     v5 = (void *)a1->f0x10_64;
     v6 = sub_1450ab0d0(a2->f0x9c_32);
-    if (v6 == 0) {
+    if (__builtin_expect(!!(v6 == 0), 0)) {
         v7 = (uint32_t)v4 << 2;
         v8 = 0;
         for (;;) {
@@ -43,7 +43,7 @@ void sub_141a18f20(struct s_141a18f20_0 *a1, struct s_141a18f20_1 *a2, uint8_t a
                     v14 = (void *)v10->f0x0_64;
                     if (v14 != NULL) {
                         v15 = v14 + v11 * v10->f0x8_32;
-                        if ((uint8_t)sub_141a19110(v15, a2, a3, a4) == 0) {
+                        if (__builtin_expect(!!((uint8_t)sub_141a19110(v15, a2, a3, a4) == 0), 0)) {
                             sub_141cd6bd0(v15, a2, 1);
                         } else {
                             sub_141a19200(v15, a2, 1, v1, v3, v2, 0);
@@ -103,9 +103,9 @@ int8_t sub_141a19110(struct s_141a19110_0 *a1, struct s_141a19110_1 *a2, uint8_t
             v2 = (struct s_141a19110_33 *)(v3 * rax->f0x8_32 + rax->f0x0_64);
         }
     }
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v5 = 1;
-        if (v2 == NULL) {
+        if (__builtin_expect(!!(v2 == NULL), 0)) {
             return v5;
         }
         if ((v2->f0x36_8 & 2) == 0) {
@@ -113,11 +113,11 @@ int8_t sub_141a19110(struct s_141a19110_0 *a1, struct s_141a19110_1 *a2, uint8_t
         }
     } else if (v2 == NULL) goto L_b7;
     rax = (struct s_141a19110_32 *)sub_144fa4c80(v2, 23);
-    if ((uint8_t)(uint64_t)rax != 0) {
+    if (__builtin_expect(!!((uint8_t)(uint64_t)rax != 0), 0)) {
         return 1;
     }
 L_b7:
-    if (a4 == 0 && (a1->f0x209_8 & 2) != 0) {
+    if (__builtin_expect(!!(a4 == 0 && (a1->f0x209_8 & 2) != 0), 0)) {
         return 1;
     }
     rax = (struct s_141a19110_32 *)sub_141a191d0((uint16_t)a1->f0xfc_32, a2->f0x9c_32);
@@ -136,7 +136,7 @@ int32_t sub_141a191d0(uint16_t a1, uint32_t a2)
     if (((uint8_t)a1 & 2) != 0) {
         return v1;
     }
-    if ((uint8_t)sub_144da28f0(a2) == 0 || !((a1 >> 9) & 1)) {
+    if (__builtin_expect(!!((uint8_t)sub_144da28f0(a2) == 0 || !((a1 >> 9) & 1)), 0)) {
         v1 = 0;
     }
     return v1;

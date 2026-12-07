@@ -61,13 +61,13 @@ void sub_142a33e10(uint64_t a1, struct class_146312eb0 *a2)
     void *v1, *v2, *v3;
 
     a2->vt = ((struct class_146312eb0_vtbl *)((void *)&g_146312eb0));
-    a2->f0x8_64 = (uint64_t)&g_146313218;
     a2->f0x10_64 = (uint64_t)&g_146313228;
-    a2->f0x18_64 = (uint64_t)&g_146313238;
+    a2->f0x8_64 = (uint64_t)&g_146313218;
     a2->f0x20_64 = (uint64_t)&g_146313248;
-    a2->f0x28_64 = (uint64_t)&g_146313258;
+    a2->f0x18_64 = (uint64_t)&g_146313238;
     a2->f0x1c8_64 = (uint64_t)&g_146313268;
     a2->f0x1d0_64 = (uint64_t)&g_1463174e0;
+    a2->f0x28_64 = (uint64_t)&g_146313258;
     a2->f0x1d8_64 = (uint64_t)&g_14619e6c8;
     a2->f0x1e0_64 = (uint64_t)&g_1461aa920;
     a2->f0x1e8_64 = (uint64_t)&g_1461aa930;
@@ -165,8 +165,8 @@ struct class_146310470 *class_146313258::vf0(uint32_t a2)
     *(ptr_u *)(((char *)((void *)self)) - 16) = (void *)&g_146313238;
     *(ptr_u *)(((char *)((void *)self)) - 8) = (void *)&g_146313248;
     self->vt = ((struct class_146313258_vtbl *)((void *)&g_146313258));
-    self->f0x1a0_64 = (uint64_t)&g_146313268;
     self->f0x1a8_64 = (uint64_t)&g_1463174e0;
+    self->f0x1a0_64 = (uint64_t)&g_146313268;
     self->f0x1b0_64 = (uint64_t)&g_14619e6c8;
     self->f0x1b8_64 = (uint64_t)&g_1461aa920;
     self->f0x1c0_64 = (uint64_t)&g_1461aa930;
@@ -211,9 +211,9 @@ struct class_146310470 *class_146313248::vf0(uint32_t a2)
     *(ptr_u *)(((char *)((void *)self)) - 16) = (void *)&g_146313228;
     *(ptr_u *)(((char *)((void *)self)) - 8) = (void *)&g_146313238;
     self->vt = ((struct class_146313248_vtbl *)((void *)&g_146313248));
-    self->f0x8_64 = (uint64_t)&g_146313258;
     self->f0x1a8_64 = (uint64_t)&g_146313268;
     self->f0x1b0_64 = (uint64_t)&g_1463174e0;
+    self->f0x8_64 = (uint64_t)&g_146313258;
     self->f0x1b8_64 = (uint64_t)&g_14619e6c8;
     self->f0x1c0_64 = (uint64_t)&g_1461aa920;
     self->f0x1c8_64 = (uint64_t)&g_1461aa930;
@@ -257,10 +257,10 @@ struct class_146310470 *class_146313238::vf0(uint32_t a2)
     *(ptr_u *)(((char *)((void *)self)) - 16) = (void *)&g_146313218;
     *(ptr_u *)(((char *)((void *)self)) - 8) = (void *)&g_146313228;
     self->vt = ((struct class_146313238_vtbl *)((void *)&g_146313238));
-    self->f0x8_64 = (uint64_t)&g_146313248;
     self->f0x10_64 = (uint64_t)&g_146313258;
-    self->f0x1b0_64 = (uint64_t)&g_146313268;
+    self->f0x8_64 = (uint64_t)&g_146313248;
     self->f0x1b8_64 = (uint64_t)&g_1463174e0;
+    self->f0x1b0_64 = (uint64_t)&g_146313268;
     self->f0x1c0_64 = (uint64_t)&g_14619e6c8;
     self->f0x1c8_64 = (uint64_t)&g_1461aa920;
     self->f0x1d0_64 = (uint64_t)&g_1461aa930;
@@ -303,11 +303,11 @@ struct class_146310470 *class_146313228::vf0(uint32_t a2)
     v1->vt = ((struct class_146310470_vtbl *)((void *)&g_146312eb0));
     *(ptr_u *)(((char *)((void *)self)) - 8) = (void *)&g_146313218;
     self->vt = ((struct class_146313228_vtbl *)((void *)&g_146313228));
-    self->f0x8_64 = (uint64_t)&g_146313238;
     self->f0x10_64 = (uint64_t)&g_146313248;
-    self->f0x18_64 = (uint64_t)&g_146313258;
+    self->f0x8_64 = (uint64_t)&g_146313238;
     self->f0x1b8_64 = (uint64_t)&g_146313268;
     self->f0x1c0_64 = (uint64_t)&g_1463174e0;
+    self->f0x18_64 = (uint64_t)&g_146313258;
     self->f0x1c8_64 = (uint64_t)&g_14619e6c8;
     self->f0x1d0_64 = (uint64_t)&g_1461aa920;
     self->f0x1d8_64 = (uint64_t)&g_1461aa930;
@@ -349,12 +349,12 @@ struct class_146310470 *class_146313218::vf0(uint32_t a2)
     v1 = ((struct class_146310470 *)(((char *)((void *)self)) - 8));
     v1->vt = ((struct class_146310470_vtbl *)((void *)&g_146312eb0));
     self->vt = ((struct class_146313218_vtbl *)((void *)&g_146313218));
-    self->f0x8_64 = (uint64_t)&g_146313228;
     self->f0x10_64 = (uint64_t)&g_146313238;
-    self->f0x18_64 = (uint64_t)&g_146313248;
+    self->f0x8_64 = (uint64_t)&g_146313228;
     self->f0x20_64 = (uint64_t)&g_146313258;
-    self->f0x1c0_64 = (uint64_t)&g_146313268;
+    self->f0x18_64 = (uint64_t)&g_146313248;
     self->f0x1c8_64 = (uint64_t)&g_1463174e0;
+    self->f0x1c0_64 = (uint64_t)&g_146313268;
     self->f0x1d0_64 = (uint64_t)&g_14619e6c8;
     self->f0x1d8_64 = (uint64_t)&g_1461aa920;
     self->f0x1e0_64 = (uint64_t)&g_1461aa930;
@@ -393,13 +393,13 @@ struct class_146312eb0 *class_146312eb0::deleting_dtor(uint32_t a2)
     void *v1, *v2, *v3;
 
     self->vt = ((struct class_146312eb0_vtbl *)((void *)&g_146312eb0));
-    self->f0x8_64 = (uint64_t)&g_146313218;
     self->f0x10_64 = (uint64_t)&g_146313228;
-    self->f0x18_64 = (uint64_t)&g_146313238;
+    self->f0x8_64 = (uint64_t)&g_146313218;
     self->f0x20_64 = (uint64_t)&g_146313248;
-    self->f0x28_64 = (uint64_t)&g_146313258;
+    self->f0x18_64 = (uint64_t)&g_146313238;
     self->f0x1c8_64 = (uint64_t)&g_146313268;
     self->f0x1d0_64 = (uint64_t)&g_1463174e0;
+    self->f0x28_64 = (uint64_t)&g_146313258;
     self->f0x1d8_64 = (uint64_t)&g_14619e6c8;
     self->f0x1e0_64 = (uint64_t)&g_1461aa920;
     self->f0x1e8_64 = (uint64_t)&g_1461aa930;
@@ -492,11 +492,11 @@ void *class_146312eb0::vf108(void *a2, struct s_140086830_43 *a3)
         return a2;
     }
     v1 = a3->f0x8_8;
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 0)) {
         this->f0x280_8 = 0;
         v2 = 8;
     } else {
-        if (v1 != 1) {
+        if (__builtin_expect(!!(v1 != 1), 1)) {
             sub_140b85100(((struct s_14050c330_0 *)(this)), 0xef445889);
             *(uint32_u *)a2 = local_34;
             return a2;

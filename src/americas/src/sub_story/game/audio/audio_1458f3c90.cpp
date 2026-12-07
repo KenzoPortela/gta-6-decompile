@@ -22,7 +22,7 @@ struct class_14668c960 *class_14668c960::ctor()
     *(uint64_u *)(((char *)((void *)this)) + 144) = 0;
     *(uint64_u *)(((char *)((void *)this)) + 152) = 0x3f80000000000000;
     this->f0xa0_8 = 0;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {

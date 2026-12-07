@@ -22,7 +22,7 @@ void sub_1445841d0(struct s_1445841d0_0 *a1, struct s_1445841d0_1 *a2)
     sub_1404333d0(*(uint64_u *)(v2->f0x78_64 + 88));
     v3 = (struct s_1445841d0_35 *)a2->f0x10_64;
     v4 = a2->f0x18_64;
-    if (((v4 != 0) & (v3 != NULL)) == 1) {
+    if (__builtin_expect(!!(((v4 != 0) & (v3 != NULL)) == 1), 1)) {
         v3->f0x18_64 = v4;
         *(uint64_u *)(a2->f0x18_64 + 16) = a2->f0x10_64;
         *(uint128_u *)&a2->f0x10_64 = 0;
@@ -40,7 +40,7 @@ void sub_1445841d0(struct s_1445841d0_0 *a1, struct s_1445841d0_1 *a2)
     sub_1404333d0(*(uint64_u *)(a1->f0x78_64 + 88));
     v7 = (struct s_1445841d0_35 *)a2->f0x10_64;
     v8 = a2->f0x18_64;
-    if (((v8 != 0) & (v7 != NULL)) == 1) {
+    if (__builtin_expect(!!(((v8 != 0) & (v7 != NULL)) == 1), 1)) {
         v7->f0x18_64 = v8;
         *(uint64_u *)(a2->f0x18_64 + 16) = a2->f0x10_64;
         *(uint128_u *)&a2->f0x10_64 = 0;

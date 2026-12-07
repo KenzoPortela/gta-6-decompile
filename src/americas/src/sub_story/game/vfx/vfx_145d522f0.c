@@ -16,7 +16,7 @@ void sub_145d522f0(void *a1, void *a2)
     v1 = a2 + 8;
     v2 = *(uint8_t *)v1;
     v3 = (rax & 0xffffffffffffff00) | v2;
-    if ((v2 & 4) == 0) {
+    if (__builtin_expect(!!((v2 & 4) == 0), 0)) {
         if ((v2 & 1) == 0) {
             v4 = 176;
             ((void (*)(FD_ANYARGS))sub_1409620b0)(a1 + v4, 1,   &v3);
@@ -30,37 +30,37 @@ void sub_145d522f0(void *a1, void *a2)
     }
     v6 = a2 + 9;
     v7 = *(uint8_t *)v6;
-    if ((v7 & 0x40) != 0) {
+    if (__builtin_expect(!!((v7 & 0x40) != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_1409620b0)(a1 + 240, 1,   &v8);
         v9 = (v8 & 0xffffffffffffff00) | *(uint8_t *)v6;
     } else {
         v9 = (v3 & 0xffffffffffffff00) | v7;
     }
-    if ((int8_t)v9 < 0) {
+    if (__builtin_expect(!!((int8_t)v9 < 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_1409620b0)(a1 + 256, 1,   &v10);
         v9 = (v10 & 0xffffffffffffff00) | *(uint8_t *)v6;
     }
-    if ((uint8_t)v9 > 63) {
+    if (__builtin_expect(!!((uint8_t)v9 > 63), 0)) {
         ((void (*)(FD_ANYARGS))sub_1409620b0)(a1 + 272, 1,   &v9);
     }
-    if ((*(uint8_t *)(a2 + 10) & 1) != 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(a2 + 10) & 1) != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_1409620b0)(a1 + 288, 1,   &v9);
     }
     v11 = *(uint8_t *)v6;
-    if ((v11 & 8) == 0 && (v11 & 4) == 0 && (*(uint8_t *)v1 & 1) == 0) {
+    if (__builtin_expect(!!((v11 & 8) == 0 && (v11 & 4) == 0 && (*(uint8_t *)v1 & 1) == 0), 0)) {
         sub_1409620b0(a1 + 16, 1);
         if ((*(uint8_t *)v1 & 8) != 0) {
             sub_1409620b0(a1 + 32, 1);
         }
     }
     v12 = *(uint8_t *)v6;
-    if ((v12 & 0x10) != 0) {
+    if (__builtin_expect(!!((v12 & 0x10) != 0), 0)) {
         sub_1409620b0(a1 + 224, 1);
         v13 = *(uint8_t *)v6;
     } else {
         v13 = v12;
     }
-    if ((v13 & 0x20) != 0) {
+    if (__builtin_expect(!!((v13 & 0x20) != 0), 0)) {
         sub_1409620b0(a1 + 48, 1);
     }
     if ((*(uint8_t *)v1 & 0xa) != 2) {
@@ -73,7 +73,7 @@ void sub_145d522f0(void *a1, void *a2)
     } else if ((v14 & 0x10) != 0) {
         v15 = a1 + 96;
     } else {
-        if ((v14 & 0x40) == 0) {
+        if (__builtin_expect(!!((v14 & 0x40) == 0), 0)) {
             if ((int8_t)v14 < 0) {
                 v16 = 208;
                 sub_1409620b0(a1 + v16, 1); return;

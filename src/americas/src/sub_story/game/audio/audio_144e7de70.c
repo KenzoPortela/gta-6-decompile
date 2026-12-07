@@ -16,7 +16,7 @@ void *sub_144e7de70(void *a1)
         return NULL;
     }
     v1 = *(uint64_u *)(*(uint64_u *)a1 + 352);
-    if (v1 != (uint64_t)sub_14504c120) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_14504c120), 0)) {
         v2 = (struct s_144dd9c90_0 *)((fn_t)v1)(a1, sub_14504c120);
     } else {
         v2 = a1 + 304;

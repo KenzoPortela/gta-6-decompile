@@ -28,7 +28,7 @@ uint64_t sub_1407d3610(struct s_14073c5a0_0 *a1, struct s_14073c5a0_2 *a2)
     v1 = (struct s_1407d3610_32 *)sub_145073c10();
     v2 = v1->f0xc26_8;
     v3 = ((uint64_t)v1 & 0xffffffffffffff00) | v2;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         return v3;
     }
     return sub_14073c5a0(a1, 3, a2);

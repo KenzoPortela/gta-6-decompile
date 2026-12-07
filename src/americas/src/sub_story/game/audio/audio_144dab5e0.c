@@ -11,11 +11,11 @@ int8_t sub_144dab5e0(float a1, uint128_t a2, float a3, void *a4, uint32_t a5)
     uint64_t v4;
 
     v1 = a5;
-    if (0.0f > a1) {
+    if (__builtin_expect(!!(0.0f > a1), 0)) {
         rax = 0;
         return rax;
     }
-    if (v1 >= 2) {
+    if (__builtin_expect(!!(v1 >= 2), 0)) {
         v2 = as_f32((uint32_t)sub_144dab670(insert128(a2, as_u32(as_f32((uint32_t)a2) * as_f32((uint32_t)a2) * (a1 * a3)), 0, 32)));
         *(float_u *)a4 = v2;
         v3 = 1.0f;
@@ -31,7 +31,7 @@ int8_t sub_144dab5e0(float a1, uint128_t a2, float a3, void *a4, uint32_t a5)
             v3 = v5;
         }
     }
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         *(uint32_u *)a4 = (uint32_t)sub_144dab670(insert128(a2, as_u32(as_f32((uint32_t)a2) * as_f32((uint32_t)a2) * (a1 * a3)), 0, 32));
         rax = (rax & 0xffffffffffffff00) | 1;
         return rax;

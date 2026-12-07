@@ -16,7 +16,7 @@ void class_1463f7ba0::vf44(void *a2)
         return;
     }
     v1 = this->f0x1c_32;
-    if (v1 != this->f0x18_32) {
+    if (__builtin_expect(!!(v1 != this->f0x18_32), 0)) {
         v2 = v1;
         v3 = (void *)this->f0x20_64;
     } else {

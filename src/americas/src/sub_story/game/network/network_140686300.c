@@ -22,7 +22,7 @@ uint64_t sub_140686300(struct s_140686300_0 *a1)
         } while (v4 != v5);
         v1 = a1->f0x68_64;
     }
-    if (((uint8_t)v1 & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 1) != 0), 0)) {
         a1->f0x2d4_32 = 0;
     }
     return v1;

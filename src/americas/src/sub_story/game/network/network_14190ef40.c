@@ -14,7 +14,7 @@ void sub_14190ef40(struct s_14190ef40_0 *a1)
 
     v1 = (void *)a1->f0x10_64;
     v2 = a1->f0x0_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 * 6160 + (uint64_t)v1;
         v4 = v1 + 360;
         do {
@@ -54,7 +54,7 @@ void sub_14190ef40(struct s_14190ef40_0 *a1)
     }
     v11 = (void *)a1 + 32;
     a1->f0x4_32 = 0;
-    if (v11 != v1 && v1 != NULL) {
+    if (__builtin_expect(!!(v11 != v1 && v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x10_64 = (uint64_t)v11;

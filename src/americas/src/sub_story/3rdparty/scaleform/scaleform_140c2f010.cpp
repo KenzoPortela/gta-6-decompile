@@ -55,7 +55,7 @@ void sub_140c2f050(struct class_1463c6ea0 *a1)
     sub_1407a2220(((struct s_14067ec80_0 *)(a1)), local_78);
     v10 = *(float_u *)local_78;
     v11 = f32_unordered(v10, 1.0f);
-    if (f32_lessgreater(v10, 1.0f) || v11) {
+    if (__builtin_expect(!!(f32_lessgreater(v10, 1.0f) || v11), 0)) {
         sub_1407a1f20(((struct s_1403de2c0_0 *)(((char *)((void *)a1)) + 1264)), 0xad2b14ce, v10, 0);
     }
     v12 = ((char *)((void *)a1)) + 1264;
@@ -83,7 +83,7 @@ void sub_140c2f290(struct s_140c2f290_0 *a1, struct s_14504fc60_0 *a2, struct s_
     uint32_t local_3c;
 
     v1 = a1->f0x42_16;
-    if ((uint8_t)sub_140c15130(v1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140c15130(v1) != 0), 0)) {
         local_3c = 0x3f800000;
         sub_140214c50(v1, a2, &local_3c);
         ((float (*)(FD_ANYARGS))sub_145ed62c0)(a1->f0x10_32,   &v2);

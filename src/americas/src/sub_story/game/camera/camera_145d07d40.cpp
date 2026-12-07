@@ -32,7 +32,7 @@ uint64_t class_146350120::vf19(struct s_14055b390_1 *a2)
     }
     v1 = (void *)sub_144fa1860(*(uint32_u *)(((char *)(v5)) + v3 * *(uint32_u *)(((char *)(v1)) + 8) + 156));
     v6 = *(uint8_t *)(((char *)(v1)) + 36);
-    if (this->f0x8_8 == 1) {
+    if (__builtin_expect(!!(this->f0x8_8 == 1), 0)) {
         v7 = v6 | 1;
     } else {
         v7 = v6 & 0xfe;

@@ -58,7 +58,7 @@ void sub_1411da640(void *a1)
 
 void sub_1411da660(struct s_1411da660_0 *a1)
 {
-    if (a1->f0x18_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x18_8 == 1), 0)) {
         sub_140986280(a1->f0x0_64, sub_1431f6ad0, a1);
         a1->f0x18_8 = 0;
     }

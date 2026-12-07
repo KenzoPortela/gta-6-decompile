@@ -15,7 +15,7 @@ void sub_1414faec0(uint32_t a1, struct s_141961940_0 *a2, struct s_141961940_0 *
     uint128_t local_38;
 
     v1 = (struct s_1419611d0_0 *)sub_144f3aef0(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = sub_1414faf40(a4);
         if ((uint32_t)v2 != 0) {
             v3 = sub_141961940(a2);
@@ -32,13 +32,13 @@ int32_t sub_1414faf40(uint64_t a1)
 {
     uint32_t v1;
 
-    if ((uint32_t)a1 == 41) {
+    if (__builtin_expect(!!((uint32_t)a1 == 41), 0)) {
         v1 = 22;
     } else {
-        if ((uint32_t)(a1 - 29) < 2) {
+        if (__builtin_expect(!!((uint32_t)(a1 - 29) < 2), 0)) {
             return 35;
         }
-        if ((uint32_t)a1 - 27 < 2) {
+        if (__builtin_expect(!!((uint32_t)a1 - 27 < 2), 1)) {
             return 34;
         }
         v1 = 0;

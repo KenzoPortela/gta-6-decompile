@@ -30,8 +30,8 @@ void sub_144367000(struct s_144367000_0 *a1, void *a2, float a3, uint128_t a4, u
     local_c8 = 0;
     sub_140a59550(&local_118, &local_98, &local_a8, &local_b8, &local_c8);
     a1->f0x38_64 = local_118;
-    v5 = *(uint128_t *)a2;
     local_e8 = 0;
+    v5 = *(uint128_t *)a2;
     local_d8 = v5;
     local_f8 = u128(0x4120000041200000, 0x4120000041200000);
     local_108 = 0;

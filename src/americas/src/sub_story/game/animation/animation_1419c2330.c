@@ -25,10 +25,10 @@ int8_t sub_1419c2330(uint32_t a1)
     }
     v3 = (void *)v1->f0x38_64;
     v4 = *(uint32_u *)(*(uint64_u *)&g_146c40d28 + 104);
+    v8 = v2 - 1;
     v5 = ((v4 >> 16) ^ v4) * 0x85ebca6b;
     v6 = ((v5 >> 13) ^ v5) * 0xc2b2ae35;
     v7 = (v6 >> 16) ^ v6;
-    v8 = v2 - 1;
     v9 = (uint8_t)v7 & 0x7f;
     v10 = v7 >> 7;
     for (;;) {
@@ -41,7 +41,7 @@ int8_t sub_1419c2330(uint32_t a1)
             do {
                 v16 = ctz32(v15);
                 if (*(uint32_u *)(v12 + ((uint64_t)v16 << 3) + 16) != v4) goto continue_1419c23d0;
-                if ((v16 | (v11 << 4)) != -1) {
+                if (__builtin_expect(!!((v16 | (v11 << 4)) != -1), 0)) {
                     v17 = (uint32_t)sub_14519e820(v2, v3, v4);
                     v18 = *(ptr_u *)(v1->f0x28_64 + ((uint64_t)*(uint32_u *)(v3 + (uint64_t)(v17 >> 4) * 144 + ((uint64_t)(v17 & 0xf) << 3) + 20) << 3));
                     return v18->f0x28_8 & 1;

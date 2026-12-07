@@ -23,7 +23,7 @@ int32_t class_146642000::vf4()
         rsi = 0;
     }
     v3 = (rsi & 0xffffffffffffff00) | 1;
-    if (this->f0x10_8 != 1) {
+    if (__builtin_expect(!!(this->f0x10_8 != 1), 1)) {
         return v3;
     }
     v4 = (struct s_142105300_34 *)sub_144e74840();

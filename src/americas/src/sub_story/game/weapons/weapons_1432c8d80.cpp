@@ -18,7 +18,7 @@ void sub_1432c8db0(struct s_1432c8db0_0 *a1, void *a2)
 {
     uint32_t v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v1 = a1->f0x8_32;
@@ -35,10 +35,10 @@ uint64_t sub_1432c8dc0(uint32_t a1)
     void *v4, *v5, *v21;
     uint64_t v6, v7, v13, v14, v18, v19, v20;
     struct s_1432c8dc0_33 *v9;
-    int32_t v12;
+    uint32_t v12;
 
     v1 = ((struct s_140ed14d0_32 *)(*(ptr_u *)&g_1485683c0));
-    if (((a1 == 0) | (v1 == NULL)) != 0) {
+    if (__builtin_expect(!!(((a1 == 0) | (v1 == NULL)) != 0), 0)) {
         return a1;
     }
     v2 = v1->f0x20_8;

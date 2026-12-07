@@ -12,7 +12,7 @@ void sub_141fcbb10(struct s_141fcbb10_0 *a1, struct s_141fcbb10_1 *a2)
     a2->f0x2c_64 = 0x100010100000000;
     *(uint128_u *)a2 = 0;
     v1 = (struct s_144ff22e0_0 *)a1->f0x0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144ff22e0(v1);
         a2->f0x8_64 = (uint64_t)v1;
     }

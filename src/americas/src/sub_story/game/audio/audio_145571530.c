@@ -10,7 +10,7 @@ void sub_145571530(void *a1, uint32_t a2, void *a3)
     uint128_t local_28;
 
     v1 = sub_144de7c70(a2);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         local_28 = *(uint128_t *)(v1 + 112);
         sub_144dc3790(&local_28, a1);
     } else {

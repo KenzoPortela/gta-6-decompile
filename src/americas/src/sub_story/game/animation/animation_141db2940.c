@@ -9,7 +9,7 @@ int8_t sub_141db2940(struct s_141db2940_0 *a1)
     uint32_t v1;
     uint64_t v2;
 
-    if (a1->f0x43c_32 == 10) {
+    if (__builtin_expect(!!(a1->f0x43c_32 == 10), 0)) {
         v1 = a1->f0xad8_32;
         if (v1 != 0) {
             v2 = sub_145228e90(a1->f0x497_8);

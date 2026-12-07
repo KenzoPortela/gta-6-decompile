@@ -27,13 +27,13 @@ uint64_t class_1465aa2a0::vf2()
     struct s_141502290_32 *v2;
     uint32_t v3;
 
-    if (this->f0xb4_8 != 1) {
+    if (__builtin_expect(!!(this->f0xb4_8 != 1), 0)) {
         sub_141502520(this);
     } else {
         sub_141502300(this);
     }
     v1 = sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 172)));
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = (struct s_141502290_32 *)this->f0x48_64;
         v3 = (uint32_t)v2->f0x1e_16 & 0xc;
         if ((uint16_t)v3 == 8) {
@@ -59,7 +59,7 @@ void sub_141502300(struct class_1465aa2a0 *a1)
     uint8_t local_4e[29];
 
     v1 = ((char *)((void *)a1)) + 172;
-    if (sub_144da31b0(((struct s_140837590_37 *)(v1))) != 0) {
+    if (__builtin_expect(!!(sub_144da31b0(((struct s_140837590_37 *)(v1))) != 0), 1)) {
         return;
     }
     v2 = a1->f0x70_32;
@@ -112,11 +112,11 @@ L_b12:
         *(uint8_t *)&local_4e[28] = *(uint8_t *)&local_4e[28] | 0x80;
         *(uint8_t *)&local_4e[22] = 0;
         *(uint64_u *)&local_3c8[688] = sub_140f27350(a1->f0x70_32);
-        if (a1->f0xb5_8 == 1) {
+        if (__builtin_expect(!!(a1->f0xb5_8 == 1), 0)) {
             *(uint64_u *)&local_3c8[736] = ((uint64_u)(sub_14520aef0(0x944fa9d9)));
         }
         sub_140843520(((struct s_14018e5b0_0 *)(a1)), a1->f0xa4_64, ((struct s_140094bc0_1 *)(v1)), ((uint64_t)(local_3c8)));
-        if (sub_144da31b0(((struct s_140837590_37 *)(v1))) == 0) {
+        if (__builtin_expect(!!(sub_144da31b0(((struct s_140837590_37 *)(v1))) == 0), 0)) {
             sub_140319230(((struct s_140223560_0 *)(v3)));
             a1->f0xb4_8 = 0;
         } else {
@@ -142,7 +142,7 @@ uint64_t sub_141502520(struct class_1465aa2a0 *a1)
     struct s_1409519a0_0 *v1;
 
     v1 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)a1)) + 172)));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1409519a0(v1, 1, 0x7585d45d);
     }
     return sub_140319230(((struct s_140223560_0 *)(((char *)((void *)a1)) + 104)));

@@ -17,7 +17,7 @@ void sub_140e75720(struct s_140e75720_0 *a1)
     uint8_t local_28[16];
 
     v1 = a1->f0x3b8_32;
-    if (v1 != 1) {
+    if (__builtin_expect(!!(v1 != 1), 0)) {
         v2 = (struct s_140e75720_32 *)a1->f0x38_64;
         sub_140e75800(((struct s_1405e5f00_32 *)(v2)), ((struct s_140004ce0_1 *)(local_28)), ((struct s_1401ca7b0_38 *)(((char *)((void *)a1)) + (int64_t)v1 * 24 + 968)));
         VCALL(v2, 2)(v2, local_28, 0);
@@ -66,7 +66,7 @@ void sub_140e75800(struct s_140e75800_0 *a1, struct s_140e75800_1 *a2, struct s_
     v2 = a1->f0x18_64;
     v3 = v1 << 3;
     v4 = v2 - v3;
-    if (v2 < v3) {
+    if (__builtin_expect(!!(v2 < v3), 0)) {
         v5 = (void *)sub_140e758e0(((struct s_140e758e0_0 *)(((char *)((void *)a1)) + 16)), v3);
     } else {
         v5 = (void *)a1->f0x10_64;
@@ -74,14 +74,14 @@ void sub_140e75800(struct s_140e75800_0 *a1, struct s_140e75800_1 *a2, struct s_
         a1->f0x18_64 = v4;
     }
     a2->f0x0_64 = (uint64_t)v5;
-    if (v5 == NULL) {
+    if (__builtin_expect(!!(v5 == NULL), 0)) {
         v6 = a3->f0x8_64;
     } else {
         memcpy(v5, ((void *)(a3->f0x0_64)), v3);
         v6 = a3->f0x8_64;
         a2->f0x8_32 = v6;
     }
-    if (v6 == 0) {
+    if (__builtin_expect(!!(v6 == 0), 1)) {
         a3->f0x8_64 = 0;
         return;
     }
@@ -90,7 +90,7 @@ void sub_140e75800(struct s_140e75800_0 *a1, struct s_140e75800_1 *a2, struct s_
         return;
     }
     v7 = a3->f0x0_64;
-    if (v7 == 0) {
+    if (__builtin_expect(!!(v7 == 0), 0)) {
         v8 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         local_1c = 2;
         v9 = v8->vt->vf10__purecall(v8, 256, &local_1c);

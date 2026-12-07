@@ -47,7 +47,7 @@ void sub_144a62610(struct class_1466cd2f0 *a1)
     uint8_t v4;
     uint32_t v5;
 
-    if (a1->f0x32_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x32_8 != 0), 0)) {
         return;
     }
     v1 = (struct s_144a62610_33 *)sub_144eb34d0(*(uint32_u *)(a1->f0x8_64 + 156));
@@ -120,8 +120,8 @@ int32_t sub_144a626c0(struct class_1466cd2f0 *a1)
         return 0;
     }
     VCALL(v9, 142)(v9, &local_38, 0);
-    v14 = local_38;
     v15 = local_68;
+    v14 = local_38;
     v16 = v_fmul32x4(v_shuffle64x2(v15, v15, 0, 0), v_shuffle64x2(v14, v14, 0, 0));
     if ((v_fcmp_uge32x4(0, v_fadd32x4(v_shuffle32x4(v16, v16, 0, 2, 4, 6), v_shuffle32x4(v16, v16, 1, 3, 5, 7))) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
         if ((uint8_t)sub_145221f60(a1) == 0) {
@@ -252,7 +252,7 @@ void sub_144a62ab0(struct class_1466cd2f0 *a1)
     float v5, v6;
     uint64_t v8, v16, v26;
     struct s_144eb6c10_0 *v11;
-    uint32_t v13, v14, v19, v24, v29, v32, v34, v35, v36, v37;
+    int32_t v13, v14, v19, v24, v29, v32, v34, v35, v36, v37;
     struct s_144a62ab0_34 *v15;
     struct s_144a62ab0_35 *v17;
     uint16_t v18;
@@ -560,7 +560,7 @@ void sub_144a62f10(struct class_1466cd2f0 *a1)
     v33 = v31;
     do {
         v34 = v32->f0xc_32;
-        if (v34 == v32->f0x8_32) {
+        if (__builtin_expect(!!(v34 == v32->f0x8_32), 0)) {
             v35 = (v34 < 2 ? 1 : v34 >> 1) + v34;
             if (v35 < 11) {
                 v36 = v34;

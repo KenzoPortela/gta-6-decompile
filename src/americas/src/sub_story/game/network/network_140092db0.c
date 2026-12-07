@@ -10,10 +10,10 @@ int8_t sub_140092db0(struct s_140092db0_0 *a1, uint64_t a2, uint32_t a3)
     bool v2;
 
     v1 = (rax & 0xffffffffffffff00) | 1;
-    if ((uint32_t)(a2 - 21) <= 6) {
+    if (__builtin_expect(!!((uint32_t)(a2 - 21) <= 6), 1)) {
         return v1;
     }
-    if ((uint32_t)a2 > 34) {
+    if (__builtin_expect(!!((uint32_t)a2 > 34), 1)) {
         return 0;
     }
     switch ((uint64_t)(uint32_t)a2) {

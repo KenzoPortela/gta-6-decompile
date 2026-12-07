@@ -12,7 +12,7 @@ int8_t sub_144f97b70(void *a1, void *a2)
     v1 = (uint64_t)((uint32_t)*(uint8_t *)&g_14abbe8d0 << 1) * 3;
     v2 = a1 + v1;
     v3 = *(uint8_t *)(v2 + 24);
-    if (v3 == 30) {
+    if (__builtin_expect(!!(v3 == 30), 0)) {
         v4 = *(uint8_t *)(v2 + 25);
         if (v4 != 30) {
             v5 = v4;
@@ -43,7 +43,7 @@ int8_t sub_144f97b70(void *a1, void *a2)
         v5 = v3;
     }
     v10 = *(uint64_u *)(a1 + ((uint64_t)v5 << 3) + 160);
-    if (v10 == 0) {
+    if (__builtin_expect(!!(v10 == 0), 0)) {
         *(uint8_t *)a2 = 4;
         return 4;
     }

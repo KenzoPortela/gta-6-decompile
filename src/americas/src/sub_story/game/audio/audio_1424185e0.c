@@ -10,7 +10,7 @@ uint64_t sub_1424185e0(struct s_14241cb60_0 *a1, int32_t a2, void *a3)
     uint8_t local_40[24];
 
     if (a2 > -364648195) {
-        if (a2 == -364648194) {
+        if (__builtin_expect(!!(a2 == -364648194), 0)) {
             *(uint64_u *)&local_40[16] = 0;
             sub_14241cb60(a1, local_40);
             *(uint32_u *)a3 = 17;

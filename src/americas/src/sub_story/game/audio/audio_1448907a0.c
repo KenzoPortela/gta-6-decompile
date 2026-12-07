@@ -26,8 +26,8 @@ void sub_1448907a0(struct s_1448907a0_0 *a1, struct class_146717a40 *a2)
         v6 = v5 + (v2 << 3);
         v7 = *(ptr_u *)v6;
         if ((void *)v7 != a2) {
-            v2 = v2 + 1;
             v4 = v4 | (v7->f0xc8_8 != 1);
+            v2 = v2 + 1;
             if (v2 >= v3) break;
         } else {
             v8 = v6 + 8;
@@ -38,7 +38,7 @@ void sub_1448907a0(struct s_1448907a0_0 *a1, struct class_146717a40 *a2)
             v3 = v9;
         }
     }
-    if ((v4 & 1) != 0) {
+    if (__builtin_expect(!!((v4 & 1) != 0), 1)) {
         return;
     }
     a1->f0x6d_8 = a1->f0x6d_8 & 0xdf;

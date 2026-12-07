@@ -60,10 +60,10 @@ void sub_14259ba30(void)
                 *(uint32_u *)v15 = *(uint32_u *)v15 | ((uint32_t)1 << ((uint8_t)v9 & 0x1f));
             }
             *(uint32_u *)v8 = v13;
-            if ((uint16_t)v10 == v11) {
+            if (__builtin_expect(!!((uint16_t)v10 == v11), 0)) {
                 v16 = (uint64_t)v11 + 16;
                 v12 = (void *)sub_144d9c140(4, v16 << 4);
-                if (v11 != 0) {
+                if (__builtin_expect(!!(v11 != 0), 0)) {
                     memcpy(v12, *(uint64_u *)&local_b0[16], (uint32_t)v11 << 4);
                 }
                 v17 = *(uint64_u *)&local_b0[16];
@@ -129,9 +129,9 @@ void sub_14259bce0(struct s_14259bce0_0 *a1, struct s_14259bce0_1 *a2)
     if ((void *)&a1->f0x28_64 == a2) {
         return;
     }
-    v1 = a1->f0x30_16;
     v2 = a2->f0x8_16;
-    if (v1 == v2 || a1->f0x32_16 == 0) {
+    v1 = a1->f0x30_16;
+    if (__builtin_expect(!!(v1 == v2 || a1->f0x32_16 == 0), 0)) {
         v3 = v1;
         v4 = v2;
     } else {

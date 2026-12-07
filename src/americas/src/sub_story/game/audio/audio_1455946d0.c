@@ -45,7 +45,7 @@ void sub_1455946d0(void *a1)
         }
         v3 = v6 - 1;
     continue_b11:
-        if (v4 == NULL) {
+        if (__builtin_expect(!!(v4 == NULL), 1)) {
             return;
         }
     }
@@ -58,7 +58,7 @@ void sub_1455946d0(void *a1)
     if (v9 == NULL) {
         return;
     }
-    if (v7 == v9->f0x0_32) {
+    if (__builtin_expect(!!(v7 == v9->f0x0_32), 0)) {
         v10 = v9;
     } else {
         for (;;) {

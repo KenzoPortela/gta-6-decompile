@@ -47,13 +47,13 @@ uint64_t sub_140d6b210(struct s_140d6b210_0 *a1, struct s_140d6b210_1 *a2)
         v8 = (v2 > 1 ? v2 >> 1 : 1) + v2;
         v1 = (struct s_140d6b210_32 *)sub_144d9c140(8, ((uint64_t)v8 << 3) + ((uint64_t)v8 << 4));
         v9 = a1->f0x4_32;
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             v10 = ((uint64_t)v9 << 3) + ((uint64_t)v9 << 4);
             v11 = a1->f0x8_64 + 16;
             v12 = 0;
             for (;;) {
                 v13 = (void *)v1 + v12;
-                if (v13 != NULL) {
+                if (__builtin_expect(!!(v13 != NULL), 0)) {
                     v14 = (void *)(v11 + v12);
                     *(uint128_u *)v13 = *(uint128_u *)(v14 - 16);
                     *(uint8_t *)(v13 + 16) = *(uint8_t *)v14;

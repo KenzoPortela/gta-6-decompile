@@ -22,7 +22,7 @@ int8_t sub_145757370(struct class_146660100 *a1)
             v2 = v2 + 1;
         } while ((uint64_t)v1 != v2);
     }
-    if ((uint8_t)sub_14501bbd0(a1->f0x1a0_32, a1->f0x1f0_8) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14501bbd0(a1->f0x1a0_32, a1->f0x1f0_8) == 0), 1)) {
         return 0;
     }
     v3 = a1->f0x130_32;
@@ -30,7 +30,7 @@ int8_t sub_145757370(struct class_146660100 *a1)
     if ((uint8_t)v4 != 0 || !((v3 >> 9) & 1)) {
         return 0;
     }
-    if (a1->f0x400_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x400_8 != 1), 0)) {
         return 1;
     }
     if (a1->f0x401_8 == 0) {

@@ -27,7 +27,7 @@ int8_t class_1465cd550::vf4(struct s_1400704c0_1 *a2, void *a3)
     do {
         v6 = ((char *)(v3)) + v5;
         v7 = ((struct class_146600350 *)(*(ptr_u *)(((char *)(v6)) + 32)));
-        if (v7 != NULL) {
+        if (__builtin_expect(!!(v7 != NULL), 0)) {
             if ((uint8_t)sub_14519fae0(v7, a2) == 0) goto continue_b4;
         }
         sub_1402b5680(((struct s_1401a3360_32 *)(v1)), *(uint32_u *)(((char *)(v6)) + 8));

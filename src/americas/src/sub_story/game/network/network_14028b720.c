@@ -19,7 +19,7 @@ void sub_14028b720(uint32_t a1)
     uint32_t local_44;
 
     v1 = (struct s_14028b720_32 *)sub_144e4f2e0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = (struct s_14028b720_33 *)v1->f0xb0_64;

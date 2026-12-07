@@ -18,7 +18,7 @@ int32_t sub_141f800e0(struct s_141f800e0_0 *a1, struct s_141f800e0_1 *a2, void *
     uint128_t local_d8;
     uint128_t local_c8;
 
-    if (a1->f0x9a_16 == 0) {
+    if (__builtin_expect(!!(a1->f0x9a_16 == 0), 0)) {
         v1 = 0;
         v2 = 0;
     } else {

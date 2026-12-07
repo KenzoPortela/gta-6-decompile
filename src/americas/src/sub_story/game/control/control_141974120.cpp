@@ -53,7 +53,7 @@ struct class_1463fecd0 *class_1463fecd0::ctor(struct class_1463fecd0 *a2)
                 v4 = a2->f0x18_16;
             }
         }
-        if (v3 != v4) {
+        if (__builtin_expect(!!(v3 != v4), 0)) {
             this->f0x18_16 = v4;
             this->f0x1a_16 = v4;
             if (v4 == 0) {
@@ -113,7 +113,7 @@ struct class_1463fecd0 *class_1463fecd0::ctor(struct class_1463fecd0 *a2)
                 v29 = a2->f0x28_16;
             }
         }
-        if (v28 != v29) {
+        if (__builtin_expect(!!(v28 != v29), 0)) {
             this->f0x28_16 = v29;
             this->f0x2a_16 = v29;
             if (v29 == 0) {
@@ -173,7 +173,7 @@ struct class_1463fecd0 *class_1463fecd0::ctor(struct class_1463fecd0 *a2)
                 v54 = a2->f0x38_16;
             }
         }
-        if (v53 != v54) {
+        if (__builtin_expect(!!(v53 != v54), 0)) {
             this->f0x38_16 = v54;
             this->f0x3a_16 = v54;
             if (v54 == 0) {
@@ -233,7 +233,7 @@ struct class_1463fecd0 *class_1463fecd0::ctor(struct class_1463fecd0 *a2)
                 v79 = a2->f0x48_16;
             }
         }
-        if (v78 != v79) {
+        if (__builtin_expect(!!(v78 != v79), 0)) {
             this->f0x48_16 = v79;
             this->f0x4a_16 = v79;
             if (v79 == 0) {
@@ -293,7 +293,7 @@ struct class_1463fecd0 *class_1463fecd0::ctor(struct class_1463fecd0 *a2)
                 v104 = a2->f0x58_16;
             }
         }
-        if (v103 != v104) {
+        if (__builtin_expect(!!(v103 != v104), 0)) {
             this->f0x58_16 = v104;
             this->f0x5a_16 = v104;
             if (v104 == 0) {
@@ -344,7 +344,7 @@ struct class_1463fecd0 *class_1463fecd0::ctor(struct class_1463fecd0 *a2)
             v129 = v127;
         } else {
             v130 = this->f0x60_64;
-            if (v130 == 0) {
+            if (__builtin_expect(!!(v130 == 0), 1)) {
                 v128 = v126;
                 v129 = v127;
             } else {
@@ -353,7 +353,7 @@ struct class_1463fecd0 *class_1463fecd0::ctor(struct class_1463fecd0 *a2)
                 v129 = a2->f0x68_16;
             }
         }
-        if (v128 != v129) {
+        if (__builtin_expect(!!(v128 != v129), 0)) {
             this->f0x68_16 = v129;
             this->f0x6a_16 = v129;
             if (v129 == 0) {

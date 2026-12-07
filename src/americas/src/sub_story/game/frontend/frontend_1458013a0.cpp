@@ -49,7 +49,7 @@ int8_t class_146404bd0::vf75(struct s_1411b4a70_33 *a2, struct s_1400016d0_33 *a
         sub_140d49bf0(((struct class_1464029b0 *)(v1)), ((struct s_14048a690_39 *)(local_88)), 0);
     }
     v3 = (uint8_t)sub_1458015d0(this);
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         if (sub_1419e69e0(((struct s_1419e69e0_0 *)(this)), a3) == 0) {
             local_8c = 0x17bef;
             sub_1403e6850(((struct class_1463ca1c0 *)(this)), local_88, a3, &local_8c);
@@ -88,7 +88,7 @@ int32_t sub_1458015d0(struct class_146404bd0 *a1)
 
     v1 = sub_1451565c0(a1->f0x420_32, a1->f0x438_32);
     v2 = (rsi & 0xffffffffffffff00) | 1;
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 1)) {
         return v2;
     }
     v3 = (struct s_1458015d0_32 *)a1->f0x20_64;

@@ -15,7 +15,7 @@ void sub_14112d7c0(struct s_14112d7c0_0 *a1, uint32_t a2, uint32_t a3)
     v2 = (uint64_t)a2 << 5;
     v3 = sub_144d9c140(8, v2);
     v4 = a3;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v5 = v4 << 5;
         v6 = 0;
         for (;;) {

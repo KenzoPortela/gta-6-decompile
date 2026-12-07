@@ -7,7 +7,7 @@
 
 struct s_14554d5e0_0 *sub_14554d5e0(struct s_14554d5e0_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v7, v8, v19;
     void *v3, *v5, *v10, *v13, *v15, *v17;
     struct s_14554d5e0_32 *v4;

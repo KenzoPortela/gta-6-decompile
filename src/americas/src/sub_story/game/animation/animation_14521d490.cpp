@@ -14,7 +14,7 @@ uint64_t sub_14521d490(struct class_14655f2f0 *a1, void *a2, uint128_t a3)
 
     ((struct class_14655f650 *)((struct class_14655f650 *)local_30))->ctor(((uint64_t)(a2)), 1);
     v1 = (uint64_t)a1->vt->vf6__purecall;
-    if (v1 != (uint64_t)class_14655f2f0__vf6) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_14655f2f0__vf6), 0)) {
         local_40 = 0;
         local_48 = 0;
         v2 = ((fn_t)v1)(a1, local_30, a3, 0.0);

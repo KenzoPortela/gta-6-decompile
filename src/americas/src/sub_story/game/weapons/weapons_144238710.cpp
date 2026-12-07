@@ -157,16 +157,16 @@ uint128_t sub_144238930(struct class_1465c0020 *a1)
     v3 = v2->f0x30_f32;
     v4 = v2->f0x34_f32;
     v5 = v4 - v3;
-    if (v5 >= 1e-6f) {
+    if (!(v5 >= 1e-6f)) {
+        v8 = 0x3f800000;
+        v9 = (uint128_t)as_u32(v4);
+        v10 = as_f32((uint32_t)-(int32_t)(v4 <= as_f32((uint32_t)v1)) & 0x3f800000);
+    } else {
         v6 = (as_f32((uint32_t)v1) - v3) / v5;
         v7 = f32_min_x86(1.0f, v6);
         v8 = insert128(0x3f800000, as_u32(v7), 0, 32);
         v9 = 0;
         v10 = as_f32((uint32_t)~(int32_t)-(int32_t)(v6 < 0.0f) & as_u32(v7));
-    } else {
-        v8 = 0x3f800000;
-        v9 = (uint128_t)as_u32(v4);
-        v10 = as_f32((uint32_t)-(int32_t)(v4 <= as_f32((uint32_t)v1)) & 0x3f800000);
     }
     if (v2->f0x44_8 == 1) {
         v11 = (void *)a1->f0x68_64;
@@ -299,8 +299,8 @@ void class_1465c0020::deleting_dtor()
     this->vt = ((struct class_1465c0020_vtbl *)((void *)&g_1465c0020));
     sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
-    v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

@@ -16,7 +16,7 @@ void sub_1458097d0(struct s_1458097d0_0 *a1, void *a2, struct s_1458097d0_2 *a3)
     struct s_1458097d0_33 *v23;
 
     v1 = a1->f0x1644_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1 + 5712;
         v3 = v2;
         v4 = v1;
@@ -35,7 +35,7 @@ void sub_1458097d0(struct s_1458097d0_0 *a1, void *a2, struct s_1458097d0_2 *a3)
             } else {
                 v8 = 0;
             }
-            if (v8 == (uint64_t)a3 && (v11 = v_fsub32x4(*(uint128_t *)v3, *(uint128_u *)a2), v12 = v_shuffle32x4(v_fmul32x4(v11, v11), 0, 0, 1, 2, 7), v13 = v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7)), 1.0f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v13, v13, 0, 2, 4, 6), v_shuffle32x4(v13, v13, 1, 3, 5, 7))))) {
+            if (__builtin_expect(!!(v8 == (uint64_t)a3 && (v11 = v_fsub32x4(*(uint128_t *)v3, *(uint128_u *)a2), v12 = v_shuffle32x4(v_fmul32x4(v11, v11), 0, 0, 1, 2, 7), v13 = v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7)), 1.0f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v13, v13, 0, 2, 4, 6), v_shuffle32x4(v13, v13, 1, 3, 5, 7))))), 1)) {
                 v14 = v3 + 32;
                 memmove(v3, v14, v2 + ((uint64_t)v1 << 5) - (uint64_t)v14);
                 v15 = a1->f0x1644_32 - 1;
@@ -54,7 +54,7 @@ void sub_1458097d0(struct s_1458097d0_0 *a1, void *a2, struct s_1458097d0_2 *a3)
     } else {
         v16 = 0;
     }
-    if ((uint32_t)v16 == a1->f0x1640_32) {
+    if (__builtin_expect(!!((uint32_t)v16 == a1->f0x1640_32), 0)) {
         v18 = (void *)a1 + 5744;
         memmove((void *)a1 + 5712, v18, (void *)a1 + ((uint64_t)(uint32_t)v16 << 5) + 5712 - (uint64_t)v18);
         v19 = (uint32_t)v16 - 1;
@@ -63,7 +63,7 @@ void sub_1458097d0(struct s_1458097d0_0 *a1, void *a2, struct s_1458097d0_2 *a3)
     }
     v20 = *(uint128_t *)a2;
     v21 = *(uint32_u *)&g_14abbef40;
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         v22 = a3->f0x30_8;
         v23 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v22 << 3));
         v24 = (uint32_t)(((uint64_t)a3 - v23->f0x0_64) / v23->f0x8_32) & 0x1ffff;

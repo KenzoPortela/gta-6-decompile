@@ -25,7 +25,7 @@ void sub_1411c2720(struct s_1411c2720_0 *a1, uint64_t a2)
     do {
         local_48 = a2 + 1;
         v5 = *(uint8_t *)(v3 + a2);
-        if (v5 == 16) {
+        if (__builtin_expect(!!(v5 == 16), 0)) {
             v6 = sub_141632450(v3, &local_48);
             a2 = (int32_t)v6 + local_48;
             local_48 = a2;
@@ -53,7 +53,7 @@ void sub_1411c2720(struct s_1411c2720_0 *a1, uint64_t a2)
             } else {
                 v14 = v10;
             }
-            if ((v9 & 4) != 0) {
+            if (__builtin_expect(!!((v9 & 4) != 0), 0)) {
                 v16 = shl32((uint32_t)sub_1411c2960(v3, &local_48), (uint8_t)(v5 == 85));
                 v17 = v14 - v16;
                 if (v14 <= v16) {
@@ -70,7 +70,7 @@ void sub_1411c2720(struct s_1411c2720_0 *a1, uint64_t a2)
                     a2 = local_48;
                 } else {
                     if (v5 <= 36) {
-                        if (v5 == 36) {
+                        if (__builtin_expect(!!(v5 == 36), 1)) {
                             local_48 = local_48 + 1;
                             a2 = local_48;
                             continue;
@@ -80,7 +80,7 @@ void sub_1411c2720(struct s_1411c2720_0 *a1, uint64_t a2)
                             a2 = local_48;
                             continue;
                         }
-                        if (v5 == 27) {
+                        if (__builtin_expect(!!(v5 == 27), 0)) {
                             sub_141632450(v3, &local_48);
                             v18 = (uint32_t)sub_1411c2960(v3, &local_48);
                             if (v18 < 0) {

@@ -96,8 +96,8 @@ int8_t class_1461b0dc0::vf7()
                 v10 = *(uint32_u *)local_5c;
                 *(uint32_u *)local_48 = 0;
                 *(uint16_u *)&local_48[4] = 0xff00;
-                *(uint32_u *)local_54 = v10;
                 *(uint16_u *)&local_54[4] = *(uint16_u *)&local_5c[4];
+                *(uint32_u *)local_54 = v10;
                 sub_140592930(((struct s_14127ac00_0 *)(&local_5e)), 1, 0, ((struct s_140063cc0_0 *)(local_48)), v7, v8, (uint8_t)v9, ((uint64_t)(local_54)));
                 if ((local_5e & 1) != 0 && this->f0xe8_8 == 1) {
                     local_5d = 0;
@@ -108,8 +108,8 @@ int8_t class_1461b0dc0::vf7()
                         v14 = VCALL(v11, 3)(v11);
                         VCALL(v11, 4)(v11, local_5c);
                         if (v12 != NULL && v13 != 0 && (uint8_t)v14 != 255) {
-                            v15 = *(uint16_u *)&local_5c[4];
                             v16 = *(uint32_u *)local_5c;
+                            v15 = *(uint16_u *)&local_5c[4];
                             *(uint32_u *)local_54 = 0;
                             *(uint16_u *)&local_54[4] = 0xff00;
                             *(uint32_u *)local_48 = v16;

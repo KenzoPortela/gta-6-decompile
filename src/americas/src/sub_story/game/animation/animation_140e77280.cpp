@@ -84,7 +84,7 @@ int8_t sub_140e77480(struct s_140e77480_0 *a1, uint64_t a2)
     uint32_t local_c;
 
     v1 = (struct s_140e77480_32 *)a1->f0x298_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = v1->f0x34_8;

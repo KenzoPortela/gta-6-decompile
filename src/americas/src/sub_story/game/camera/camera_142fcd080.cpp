@@ -6,7 +6,7 @@
 
 void sub_142fcd080(uint64_t a1, struct class_1463b6960 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1463b4760 *)((struct class_1463b4760 *)a2))->ctor();
         a2->vt = ((struct class_1463b6960_vtbl *)((void *)&g_1463b6960));
     }

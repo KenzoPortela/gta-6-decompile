@@ -20,7 +20,7 @@ int32_t class_1465f76a0::vf6(void *a2)
     v1 = this->f0x7e_8;
     v2 = v1;
     v3 = this->f0xb4_16;
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         if (v3 != 0xffff) {
             v4 = *(ptr_u *)&g_14ab73aa0;
             if (v4 == NULL) {
@@ -53,7 +53,7 @@ int32_t class_1465f76a0::vf6(void *a2)
                     v12 = ((char *)(v11)) + v9 * *(uint32_u *)&g_14ab73a88;
                     local_25 = 0;
                     v13 = sub_144f1eaf0(((struct class_1465f7e20 *)(v12)), &local_25);
-                    if ((int32_t)v13 > v5) {
+                    if (__builtin_expect(!!((int32_t)v13 > v5), 0)) {
                         v5 = v13;
                     }
                     v2 = this->f0x7e_8;
@@ -69,7 +69,7 @@ int32_t class_1465f76a0::vf6(void *a2)
                     v17 = ((char *)(v16)) + v14 * *(uint32_u *)&g_14ab73a88;
                     local_25 = 0;
                     v18 = sub_144f1eaf0(((struct class_1465f7e20 *)(v17)), &local_25);
-                    if ((int32_t)v18 > v5) {
+                    if (__builtin_expect(!!((int32_t)v18 > v5), 0)) {
                         v5 = v18;
                     }
                     v2 = this->f0x7e_8;
@@ -124,7 +124,7 @@ int32_t class_1465f76a0::vf6(void *a2)
                     if (local_25 == 1) {
                         *(uint8_t *)a2 = 1;
                     }
-                    if ((int32_t)v32 > v5) {
+                    if (__builtin_expect(!!((int32_t)v32 > v5), 0)) {
                         v5 = v32;
                     }
                     v2 = this->f0x7e_8;
@@ -143,7 +143,7 @@ int32_t class_1465f76a0::vf6(void *a2)
                     if (local_25 == 1) {
                         *(uint8_t *)a2 = 1;
                     }
-                    if ((int32_t)v37 > v5) {
+                    if (__builtin_expect(!!((int32_t)v37 > v5), 0)) {
                         v5 = v37;
                     }
                     v2 = this->f0x7e_8;
@@ -163,7 +163,7 @@ int32_t class_1465f76a0::vf6(void *a2)
             *(uint8_t *)a2 = 1;
         }
     }
-    if ((int32_t)v23 > v5) {
+    if (__builtin_expect(!!((int32_t)v23 > v5), 0)) {
         v5 = v23;
     }
 L_b15:

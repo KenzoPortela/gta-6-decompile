@@ -35,7 +35,7 @@ uint128_t sub_1404f74a0(void *a1, void *a2, void *a3)
         }
         v19 = as_f32((uint32_t)v18) * as_f32((uint32_t)v16);
         v20 = insert128(v18, as_u32(v19), 0, 32);
-        if (9.424778f >= as_f32(as_u32(v19) & 0x7fffffff)) {
+        if (__builtin_expect(!!(9.424778f >= as_f32(as_u32(v19) & 0x7fffffff)), 1)) {
             return sub_1452a1570(v20);
         }
         v21 = 0;

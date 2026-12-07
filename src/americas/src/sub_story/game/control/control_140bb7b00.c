@@ -19,15 +19,15 @@ void sub_140bb7b00(void)
     }
     v1 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776);
     v2 = (struct s_140bb7b00_36 *)v1->f0x12748_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = v2->f0xa_8;
         if ((v3 & 0xf) != 0) {
             if ((v3 & 1) != 0) {
                 v4 = v1->f0x12750_8;
-                if (v1->f0x1236c_8 != v4) {
+                if (__builtin_expect(!!(v1->f0x1236c_8 != v4), 0)) {
                     v1->f0x1236c_8 = v4;
                     v5 = v1->f0x12520_64;
-                    if (v1->f0x123ec_8 == v4) {
+                    if (__builtin_expect(!!(v1->f0x123ec_8 == v4), 0)) {
                         v6 = v5 & 0xfffffffffff7ffff;
                     } else {
                         v6 = v5 | 0x80000;
@@ -35,12 +35,12 @@ void sub_140bb7b00(void)
                     v1->f0x12520_64 = v6;
                 }
             }
-            if ((v3 & 2) != 0) {
+            if (__builtin_expect(!!((v3 & 2) != 0), 0)) {
                 v7 = v1->f0x12752_16;
                 if (v1->f0x1236e_16 != v7) {
                     v1->f0x1236e_16 = v7;
                     v8 = v1->f0x12520_64;
-                    if (v1->f0x123ee_16 == v7) {
+                    if (__builtin_expect(!!(v1->f0x123ee_16 == v7), 0)) {
                         v9 = v8 & 0xffffffffffefffff;
                     } else {
                         v9 = v8 | 0x100000;
@@ -48,12 +48,12 @@ void sub_140bb7b00(void)
                     v1->f0x12520_64 = v9;
                 }
             }
-            if ((v3 & 8) != 0) {
+            if (__builtin_expect(!!((v3 & 8) != 0), 0)) {
                 v10 = v1->f0x12758_32;
-                if (v1->f0x12368_32 != v10) {
+                if (__builtin_expect(!!(v1->f0x12368_32 != v10), 1)) {
                     v1->f0x12368_32 = v10;
                     v11 = v1->f0x12520_64;
-                    if (v1->f0x123e8_32 == v10) {
+                    if (__builtin_expect(!!(v1->f0x123e8_32 == v10), 0)) {
                         v12 = v11 & 0xfffffffffdffffff;
                     } else {
                         v12 = v11 | 0x2000000;
@@ -76,7 +76,7 @@ void sub_140bb7b00(void)
     }
     v1->f0x12330_64 = 0;
     v14 = v1->f0x12520_64;
-    if (v1->f0x123b0_64 == 0) {
+    if (__builtin_expect(!!(v1->f0x123b0_64 == 0), 0)) {
         v15 = v14 & 0xfffffff37f46ffff;
     } else {
         v15 = v14 | 0x480b90000;

@@ -19,7 +19,7 @@ void *sub_1452bbdc0(struct s_1452bbdc0_0 *a1, void *a2)
 
     v1 = (void *)a1->f0x0_64;
     v2 = *(uint64_u *)(v1 + 456);
-    if (v2 != (uint64_t)class_146209ce0__vf57) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_146209ce0__vf57), 0)) {
         if (v2 == (uint64_t)sub_140872fc0) {
             v3 = a1->f0xb8_32;
             if (v3 == 0x1ffff) {
@@ -46,7 +46,7 @@ void *sub_1452bbdc0(struct s_1452bbdc0_0 *a1, void *a2)
     } else {
         v7 = class_146209ce0__vf57((struct class_146209ce0 *)a1);
     }
-    if (v7 == 0) {
+    if (__builtin_expect(!!(v7 == 0), 0)) {
         v1 = (void *)a1->f0x0_64;
         ((fn_t)*(uint64_u *)(v1 + 472))(a1, a2, v1);
         return a2;

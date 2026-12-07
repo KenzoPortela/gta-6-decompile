@@ -83,10 +83,10 @@ int32_t sub_140bbe2c0(struct s_140bbe2c0_0 *a1)
                 }
                 v17 = (struct s_140bbe2c0_37 *)sub_144ec2d10(v15);
                 v18 = ((uint64_t)v15 & 0xffffffffffffff00) | 1;
-                if (v17 == NULL) {
+                if (__builtin_expect(!!(v17 == NULL), 1)) {
                     return v18;
                 }
-                if ((uint8_t)sub_145048660(v17->f0x1c_32, v17->f0x20_64, 0x74d5e09100000000) == 0 || v17->f0xfb_8 != 0) {
+                if (__builtin_expect(!!((uint8_t)sub_145048660(v17->f0x1c_32, v17->f0x20_64, 0x74d5e09100000000) == 0 || v17->f0xfb_8 != 0), 0)) {
                     sub_140bbe710(a1, v14, 1);
                     return v18;
                 }
@@ -115,7 +115,7 @@ void sub_140bbe450(void *a1, struct s_140bbe450_1 *a2, struct s_140bbe450_2 *a3,
     if ((uint8_t)sub_144fa7490() == 0) {
         if ((uint8_t)sub_145073ad0(1, 1, 0) == 0) goto L_140bbe492;
     }
-    if (sub_14548bea0(a3->f0x9c_32) != 0) {
+    if (__builtin_expect(!!(sub_14548bea0(a3->f0x9c_32) != 0), 0)) {
         v3 = a1 + 52;
         v4 = 56;
         v5 = 60;
@@ -168,7 +168,7 @@ void sub_140bbe510(uint32_t a1, uint8_t a2, uint64_t a3)
         v12 = v8 + (uint64_t)v11 * 144;
         v13 = *(uint128_t *)v12;
         v14 = movemask8x16(v_eq8x16(v13, v_shuffle8x16(v9, v9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v14 != 0) {
+        if (__builtin_expect(!!(v14 != 0), 0)) {
             v15 = (uint16_t)v14;
             do {
                 v16 = ctz32(v15);

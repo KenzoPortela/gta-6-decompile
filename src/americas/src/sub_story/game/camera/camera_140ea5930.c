@@ -28,10 +28,10 @@ void sub_140ea5930(struct s_140ea5930_0 *a1, struct s_140ea5930_1 *a2)
     } else {
         v4 = sub_1407e5250(a1->f0x9c_32);
     }
-    if (a2 == NULL) {
-        v5 = 3.4028235e38f;
-    } else {
+    if (!(a2 == NULL)) {
         v5 = as_f32((uint32_t)sub_1407e5250(a2->f0x9c_32));
+    } else {
+        v5 = 3.4028235e38f;
     }
     v6 = f32_min_x86(as_f32((uint32_t)v4), v5);
     ((void (*)(FD_ANYARGS))sub_140ea5a00)(  &v7);
@@ -74,7 +74,7 @@ int32_t sub_140ea5a50(struct s_140ea5a50_0 *a1, void *a2, void *a3)
     sub_140004b40(&g_147c30e20);
     v1 = sub_140ea5b00(a2, a3);
     v2 = a1->f0x5738_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         v3 = 0;
         sub_144d9dab0(&g_147c30e20);
         return v3;

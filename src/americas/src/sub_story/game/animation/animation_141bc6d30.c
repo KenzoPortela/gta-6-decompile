@@ -7,7 +7,7 @@
 
 struct s_141bc6d30_0 *sub_141bc6d30(struct s_141bc6d30_0 *a1, struct s_141bc6d30_1 *a2)
 {
-    uint16_t v1, v2, v3, v10, v15;
+    int16_t v1, v2, v3, v10, v15;
     struct s_141bc6d30_32 *v4, *v12;
     uint64_t v5, v6, v9, v11, v13, v17, v20, v21, v22;
     void *v7, *v8, *v14, *v19;
@@ -80,8 +80,8 @@ struct s_141bc6d30_0 *sub_141bc6d30(struct s_141bc6d30_0 *a1, struct s_141bc6d30
         v12->f0xc_32 = 0;
         v18 = v16->f0xc_32;
         if (v18 == 0) goto continue_b28;
-        v19 = (void *)v16->f0x10_64;
         v20 = (uint64_t)v18 << 2;
+        v19 = (void *)v16->f0x10_64;
         if (v12->f0x8_32 < v18) {
             v21 = v12->f0x10_64;
             if (v21 != 0) {
@@ -91,7 +91,7 @@ struct s_141bc6d30_0 *sub_141bc6d30(struct s_141bc6d30_0 *a1, struct s_141bc6d30
             v12->f0x8_32 = 0;
             v22 = sub_144d9c140(4, v20);
             v12->f0x10_64 = v22;
-            if (v22 == 0) {
+            if (__builtin_expect(!!(v22 == 0), 1)) {
                 __trap("bp");
             }
             v12->f0x8_32 = v18;
@@ -99,8 +99,8 @@ struct s_141bc6d30_0 *sub_141bc6d30(struct s_141bc6d30_0 *a1, struct s_141bc6d30
         memcpy(v12->f0x10_64, v19, v20);
         v12->f0xc_32 = v18;
     continue_b28:
-        v16 = (void *)v16 + 24;
         v12 = (void *)v12 + 24;
+        v16 = (void *)v16 + 24;
         v17 = v17 - 24;
     } while (v17 != 0);
     return a1;

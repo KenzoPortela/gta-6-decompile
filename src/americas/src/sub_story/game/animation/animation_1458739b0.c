@@ -33,7 +33,7 @@ void sub_145873a10(struct s_145873a10_0 *a1, uint32_t a2)
 
     v1 = sub_144d9c140(8, (uint64_t)a2 << 5);
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (void *)a1->f0x8_64;
         v4 = (uint64_t)v2 << 5;
         v5 = 0;
@@ -46,7 +46,7 @@ void sub_145873a10(struct s_145873a10_0 *a1, uint32_t a2)
         } while (v4 != v5);
     }
     v7 = a1->f0x8_64;
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         sub_144d9c130(v7);
     }
     a1->f0x8_64 = v1;

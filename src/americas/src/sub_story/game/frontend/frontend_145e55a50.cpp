@@ -16,7 +16,7 @@ uint64_t class_14662f2f0::vf31()
 
     v1 = *(uint32_u *)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
     v2 = (struct s_145e55a50_33 *)sub_144dd1230(v1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         this->f0xcb_16 = 0;
         v3 = *(uint32_u *)(g_149e2fac8 + ((uint64_t)*(uint8_t *)&g_149e2fad4 << 2));
         v4 = (uint64_t)&g_149e2fa60;
@@ -24,7 +24,7 @@ uint64_t class_14662f2f0::vf31()
         v5 = v2->f0x10_8 & 1;
         this->f0xcc_8 = v5;
         this->f0xcb_8 = v5;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             v3 = 0;
             v4 = ((uint64_t)v2 & 0xffffffffffffff00) | v5;
         } else {
