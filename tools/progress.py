@@ -20,6 +20,18 @@ def run_paths():
     return out
 
 
+def cause_of(op):
+    if op.startswith("v") or op.startswith("p") and op not in ("push", "pop") or op in ("movd", "movq", "movss", "movsd", "movaps", "movups") or op.endswith(("ps", "pd", "ss", "sd")):
+        return "vector and float code"
+    if op.startswith("j"):
+        return "block layout"
+    if op in ("mov", "lea", "push", "pop", "xchg", "movzx", "movsx", "movsxd"):
+        return "register allocation"
+    if op in ("call", "ret"):
+        return "calls and tail calls"
+    return "instruction selection"
+
+
 def tuning():
     p = os.path.join(ROOT, "build", "results", "climb.jsonl")
     last = {}
@@ -38,14 +50,23 @@ def tuning():
                     gain += r.get("score", 0) - r.get("start", 0)
                     moves.update(r.get("moves", []))
     tuned = converged = skipped = 0
+    causes = collections.Counter()
     for r in last.values():
         if r.get("skip"):
             skipped += 1
             continue
         tuned += 1
         converged += bool(r.get("converged"))
+        weight = collections.Counter()
         for part in (r.get("residual") or "").split():
-            residual[part.rsplit(":", 1)[0]] += 1
+            op, n = part.rsplit(":", 1)
+            residual[op] += 1
+            weight[cause_of(op[1:])] += int(n)
+        if weight:
+            causes[weight.most_common(1)[0][0]] += 1
+    residual["__causes__"] = 0
+    residual.pop("__causes__")
+    tuning.causes = causes
     return tuned, gain, moves, residual, converged, skipped
 
 
@@ -150,7 +171,9 @@ def main(since, decompiler, blocked, nxt):
     tuned, gain, moves, residual, converged, skipped = tuning()
     below = o["functions"] - o["exact"]
     mv = ", ".join(f"{k} {v}" for k, v in moves.most_common()) or "none yet"
-    res = table([(k, v) for k, v in residual.most_common(15)], ["instruction difference left after tuning (- original, + ours)", "functions"]) if residual else "Not measured yet."
+    causes = getattr(tuning, "causes", collections.Counter())
+    res = (table([(k, v) for k, v in causes.most_common()], ["main remaining difference", "functions"]) + "\n\n" +
+           table([(k, v) for k, v in residual.most_common(15)], ["instruction difference left after tuning (- original, + ours)", "functions"])) if residual else "Not measured yet."
     cpp_files = sum(1 for d, _, fs in os.walk(os.path.join(ROOT, "src")) for x in fs if x.endswith((".cpp", ".cc")))
     text = f"""# Progress
 
