@@ -5,7 +5,7 @@
 
 void sub_144ed1420(struct s_144ed1420_0 *a1)
 {
-    if (a1->f0x70_32 == 1) {
+    if (__builtin_expect(!!(a1->f0x70_32 == 1), 0)) {
         a1->f0x70_32 = 2;
         a1->f0x74_8 = a1->f0x74_8 | 8;
         return;

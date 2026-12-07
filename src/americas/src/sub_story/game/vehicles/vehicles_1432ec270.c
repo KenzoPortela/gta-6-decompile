@@ -10,7 +10,7 @@ int8_t sub_1432ec270(uint32_t a1, void *a2)
     uint64_t v3, v6;
 
     v1 = *(uint32_u *)&g_1485662cc;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     if (a1 == 0) {

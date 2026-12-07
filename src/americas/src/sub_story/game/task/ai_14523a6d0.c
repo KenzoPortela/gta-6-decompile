@@ -12,12 +12,12 @@ int32_t sub_14523a6d0(uint16_t a1, uint32_t a2)
     void *v6;
     bool v12;
 
-    if (a1 != 2) {
+    if (__builtin_expect(!!(a1 != 2), 0)) {
         v1 = a1;
         if ((uint32_t)(v1 - 5) < 2) {
             return v1;
         }
-        if (a1 == 11) {
+        if (__builtin_expect(!!(a1 == 11), 1)) {
             return sub_14523a7b0(a2);
         }
         if (a1 != 1) {

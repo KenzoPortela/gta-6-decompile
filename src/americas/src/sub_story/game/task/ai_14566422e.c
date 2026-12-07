@@ -32,9 +32,9 @@ int8_t sub_14566422e(struct s_14566422e_0 *a1, struct s_14566422e_1 *a2, struct 
     a1->f0x20_64 = v13 + v14 + v12;
     v17 = a3->f0x28_64;
     v18 = adc_carry_u64(v16, v17, v15);
-    v19 = a2->f0x30_64;
     a1->f0x28_64 = v16 + v17 + v15;
     v20 = a3->f0x30_64;
+    v19 = a2->f0x30_64;
     v21 = adc_carry_u64(v19, v20, v18);
     v22 = a2->f0x38_64;
     a1->f0x30_64 = v19 + v20 + v18;
@@ -48,9 +48,9 @@ int8_t sub_14566422e(struct s_14566422e_0 *a1, struct s_14566422e_1 *a2, struct 
     a1->f0x40_64 = v25 + v26 + v24;
     v29 = a3->f0x48_64;
     v30 = adc_carry_u64(v28, v29, v27);
-    v31 = a2->f0x50_64;
     a1->f0x48_64 = v28 + v29 + v27;
     v32 = a3->f0x50_64;
+    v31 = a2->f0x50_64;
     v33 = adc_carry_u64(v31, v32, v30);
     v34 = a2->f0x58_64;
     a1->f0x50_64 = v31 + v32 + v30;
@@ -64,9 +64,9 @@ int8_t sub_14566422e(struct s_14566422e_0 *a1, struct s_14566422e_1 *a2, struct 
     a1->f0x60_64 = v37 + v38 + v36;
     v41 = a3->f0x68_64;
     v42 = adc_carry_u64(v40, v41, v39);
-    v43 = a2->f0x70_64;
     a1->f0x68_64 = v40 + v41 + v39;
     v44 = a3->f0x70_64;
+    v43 = a2->f0x70_64;
     v45 = adc_carry_u64(v43, v44, v42);
     v46 = a2->f0x78_64;
     a1->f0x70_64 = v43 + v44 + v42;

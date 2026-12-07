@@ -20,7 +20,7 @@ void *sub_1432edc20(struct s_1432edc20_0 *a1, uint32_t a2)
     struct s_1432edc20_32 *v13;
     uint64_t v18, v19, v25, v26;
     struct s_1432edc20_33 *v21;
-    int32_t v22;
+    uint32_t v22;
 
     if (a2 == 0) {
         return NULL;
@@ -122,7 +122,7 @@ void *sub_1432edda0(struct s_144f3efe0_0 *a1)
     struct s_1432edda0_33 *v3;
     uint32_t v4, v7, v10;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return NULL;
     }
     v1 = sub_144f3efe0(a1);

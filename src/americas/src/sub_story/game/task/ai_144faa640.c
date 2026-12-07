@@ -21,7 +21,7 @@ int32_t sub_144faa640(void *a1, struct s_144faa640_1 *a2, uint8_t a3)
     uint128_t local_38;
 
     v1 = (struct s_144faa640_32 *)sub_1450ed6c0(a2->f0x9c_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         *(uint64_u *)a1 = 0x3f800000;
@@ -32,7 +32,7 @@ int32_t sub_144faa640(void *a1, struct s_144faa640_1 *a2, uint8_t a3)
         *(uint64_u *)(a1 + 40) = 0x3f800000;
         *(uint128_t *)(a1 + 48) = 0;
         v3 = *(uint64_u *)(a2->f0x0_64 + 168);
-        if (v3 != (uint64_t)class_1462e6510__vf21) {
+        if (__builtin_expect(!!(v3 != (uint64_t)class_1462e6510__vf21), 0)) {
             v4 = ((fn_t)v3)(a2);
         } else {
             v4 = class_1462e6510__vf21((struct class_1462e6510 *)a2);

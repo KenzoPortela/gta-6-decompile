@@ -14,7 +14,7 @@ void sub_141736e60(struct class_146343980 *a1, struct s_141736e60_1 *a2, uint128
         return;
     }
     v1 = a2->f0x40_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if (v1 != 1) {
             return;
         }

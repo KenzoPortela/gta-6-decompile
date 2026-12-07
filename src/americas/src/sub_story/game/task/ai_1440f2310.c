@@ -34,7 +34,7 @@ void sub_1440f2310(struct s_1440f2310_0 *a1, void *a2, void *a3)
                     v4 = (struct s_1440f2310_35 *)sub_14523d920(v3->f0x130_16);
                     if (v4 != NULL) {
                         v5 = v4->f0x1f8_8;
-                        if (v5 == 1) {
+                        if (__builtin_expect(!!(v5 == 1), 1)) {
                             if (a1->f0x40_8 == 4) {
                                 v6 = (void *)a1 + 48;
                                 *(uint128_t *)a3 = *(uint128_t *)v6;
@@ -71,7 +71,7 @@ void sub_1440f2310(struct s_1440f2310_0 *a1, void *a2, void *a3)
         v16 = v_fadd32x4(v_shuffle32x4(v15, v15, 0, 2, 4, 6), v_shuffle32x4(v15, v15, 1, 3, 5, 7));
         v17 = v_fadd32x4(v_shuffle32x4(v16, v16, 0, 2, 4, 6), v_shuffle32x4(v16, v16, 1, 3, 5, 7));
         v18 = (v_fcmp_uge32x4(v17, v8) & u128(0x8000000080000000, 0x8000000080000000)) == 0;
-        if (!v18) {
+        if (__builtin_expect(!!(!v18), 0)) {
             v17 = v8;
         }
         v8 = v17;

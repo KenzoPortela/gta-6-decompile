@@ -9,7 +9,7 @@ int32_t sub_1432e7310(struct s_1432e7310_0 *a1, uint64_t a2, uint64_t a3, uint8_
 
     if (a1 != NULL) {
         v1 = (struct s_1435c4510_0 *)a1->f0x28_64;
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             return sub_1435c4510(v1, a2, a3, a4);
         }
     }

@@ -8,7 +8,7 @@ void *sub_145768150(void *a1, uint16_t a2, uint32_t a3)
     void *v5;
     uint32_t v6;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return NULL;
     }
     v1 = a2;

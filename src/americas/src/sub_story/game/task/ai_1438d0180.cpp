@@ -140,7 +140,7 @@ int32_t class_14651a500::vf27(uint32_t a2, uint32_t a3)
         }
         switch ((uint64_t)a2) {
         case 0:
-            if (a3 == 2) {
+            if (__builtin_expect(!!(a3 == 2), 0)) {
                 v1 = 0;
                 this->f0xc4_8 = this->f0xc4_8 | 0x20;
                 return v1;
@@ -149,13 +149,13 @@ int32_t class_14651a500::vf27(uint32_t a2, uint32_t a3)
                 sub_1438d0540(this);
                 return 0;
             }
-            if (a3 != 0) {
+            if (__builtin_expect(!!(a3 != 0), 1)) {
                 return 0;
             }
             sub_1438d04b0(this);
             return 0;
         case 1:
-            if (a3 == 1) {
+            if (__builtin_expect(!!(a3 == 1), 1)) {
                 sub_1438d0620(this);
                 return 0;
             }
@@ -167,7 +167,7 @@ int32_t class_14651a500::vf27(uint32_t a2, uint32_t a3)
             }
             break;
         case 3:
-            if (a3 == 1) {
+            if (__builtin_expect(!!(a3 == 1), 1)) {
                 return 1;
             }
             break;

@@ -37,7 +37,7 @@ int32_t sub_142e326c0(uint32_t a1, void *a2, uint32_t a3, void *a4, uint32_t a5)
                 v14 = ctz32(v13);
                 if (*(uint32_u *)(v12 + (uint64_t)v14 * 108) != v1) goto continue_142e32730;
                 v15 = (v8 << 4) | v14;
-                if (v15 == -1) {
+                if (__builtin_expect(!!(v15 == -1), 0)) {
                     return 0;
                 }
                 v16 = *(uint32_u *)(a4 + (uint64_t)(v14 & 0xf) * 108 + (uint64_t)(v15 >> 4) * 1744 + (v2 << 3) + 28);

@@ -14,7 +14,7 @@ int32_t sub_14257ee50(struct s_14257ee50_0 *a1, struct s_14257ee50_1 *a2)
         return 1;
     }
     v3 = f64_unordered(v1, v2);
-    if (f64_lessgreater(v1, v2) || v3) {
+    if (__builtin_expect(!!(f64_lessgreater(v1, v2) || v3), 0)) {
         return 0;
     }
     return (uint32_t)(a2->f0x38_f64 >= a1->f0x38_f64);

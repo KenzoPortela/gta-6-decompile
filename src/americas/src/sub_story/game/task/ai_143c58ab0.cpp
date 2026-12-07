@@ -10,7 +10,7 @@ int32_t class_1465379f0::vf32(uint32_t a2, struct s_1400189b0_35 *a3)
     uint32_t v1, v2;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
-    if (((a2 == 1) | (a3 == NULL)) != 0 || (this->f0xd0_32 & 0x1fc0000) != 0xc0000) {
+    if (__builtin_expect(!!(((a2 == 1) | (a3 == NULL)) != 0 || (this->f0xd0_32 & 0x1fc0000) != 0xc0000), 1)) {
         return v1;
     }
     if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 34))(a3, 0, 0)   != 0) {

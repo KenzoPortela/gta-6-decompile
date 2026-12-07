@@ -13,7 +13,7 @@ int8_t sub_141d32ce0(struct s_141d32ce0_0 *a1, int32_t a2)
     int32_t v11;
 
     v1 = a1->f0x10_16;
-    if (a1->f0x0_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_8 == 0), 0)) {
         if (v1 == 0) {
             rax = 0;
             return rax;

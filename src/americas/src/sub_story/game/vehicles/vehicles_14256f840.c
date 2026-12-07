@@ -18,7 +18,7 @@ void sub_14256f860(void *a1)
 {
     struct s_14256f860_33 *v1;
     uint8_t v2;
-    uint32_t v3;
+    int32_t v3;
     uint64_t v4, v5;
 
     v1 = *(ptr_u *)a1;

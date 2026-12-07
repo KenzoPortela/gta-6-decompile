@@ -14,7 +14,7 @@ void sub_143bfc5a0(struct s_143bfc5a0_0 *a1, uint8_t a2)
         }
         v1 = *(uint32_u *)&g_14abbef40;
     } else {
-        if (a2 != 0) {
+        if (__builtin_expect(!!(a2 != 0), 0)) {
             return;
         }
         v1 = 0;

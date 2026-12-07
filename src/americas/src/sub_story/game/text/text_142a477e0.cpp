@@ -57,7 +57,7 @@ uint64_t sub_142a47870(uint64_t a1, uint64_t a2, void *a3)
     struct class_14630eb10 *v2;
 
     v1 = (struct class_14630eb10 *)sub_144f97130(16);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct class_14630eb10 *)((struct class_14630eb10 *)(v1))->ctor();
     } else {
         v2 = (struct class_14630eb10 *)v1;
@@ -110,10 +110,10 @@ int32_t sub_142a478e0(struct s_142a478e0_0 *a1, struct s_142a478e0_1 *a2, void *
         v4->f0x14_32 = 0;
         v4->f0x28_32 = 0;
         v4->f0x3c_32 = 0;
-        v4->f0x0_32 = 0;
         v4->f0x65_8 = v4->f0x65_8 & 0xfe;
-        v4->f0x60_32 = v4->f0x60_32 + 1;
+        v4->f0x0_32 = 0;
         v5->f0x14_32 = 0;
+        v4->f0x60_32 = v4->f0x60_32 + 1;
         v8 = 0;
         v9 = 1;
     } else {

@@ -124,7 +124,7 @@ void sub_142670f60(uint32_t a1)
     struct class_14651ca30 *v6;
     struct class_14651c9a0 *v7;
 
-    if (a1 == 32) {
+    if (__builtin_expect(!!(a1 == 32), 0)) {
         *(uint64_u *)&g_1476d57b0 = 0;
         *(uint8_t *)&g_149975a50 = 0;
         *(uint8_t *)&g_149975a51 = 0;
@@ -200,7 +200,7 @@ __regs_t sub_142671110(uint32_t a1)
     struct class_1462095a0 *v16;
     uint8_t local_2c[12];
 
-    if (a1 == 1) {
+    if (__builtin_expect(!!(a1 == 1), 1)) {
         sub_1425710d0();
         *(uint32_u *)&g_14875b6c4 = 0;
         v1 = *(uint64_u *)&g_14875b6c8;

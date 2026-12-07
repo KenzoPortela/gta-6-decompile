@@ -11,7 +11,7 @@ int8_t class_146516450::vf1()
     uint16_t v5;
 
     v1 = this->f0x298_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     if (v1 >= 1) {

@@ -14,7 +14,7 @@ void *class_1463536a0::vf12(void *a2)
         *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)this)) + 480);
     } else {
         v2 = (void *)v1->f0x18_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             VCALL(v2, 4)(v2);
             return a2;
         }

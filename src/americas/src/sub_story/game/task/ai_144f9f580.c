@@ -5,7 +5,7 @@
 
 uint64_t sub_144f9f580(struct s_144f9f580_0 *a1, uint64_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v3;
     void *v4;
 

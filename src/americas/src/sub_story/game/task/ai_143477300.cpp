@@ -5,7 +5,7 @@
 
 int8_t class_14640dfd0::vf162()
 {
-    if ((int32_t)this->f0x210_32 < *(int32_u *)(this->f0x200_64 + 20) || this->f0x380_8 == 0) {
+    if (__builtin_expect(!!((int32_t)this->f0x210_32 < *(int32_u *)(this->f0x200_64 + 20) || this->f0x380_8 == 0), 0)) {
         return this->f0x381_8 ^ 1;
     }
     return 0;

@@ -725,8 +725,8 @@ void sub_14566620b(struct s_14566620b_0 *a1, struct s_14566620b_1 *a2)
     v651 = add_carry_u64(v600, v648);
     v652 = v601 + v650 + v651;
     v653 = ((adc_carry_u64(v605, v609, v611) + (uint64_t)adc_carry_u64(v612, v616, v618) + adc_carry_u64(v619, v623, v625) + adc_carry_u64(v626, v630, v632) + adc_carry_u64(v633, v637, v639) + adc_carry_u64(v640, v644, v646)) << 1) + adc_carry_u64(v647, v647, v649) + adc_carry_u64(v601, v650, v651);
-    a1->f0x88_64 = v600 + v648;
     v654 = a2->f0x78_64;
+    a1->f0x88_64 = v600 + v648;
     v655 = a2->f0x18_64;
     v656 = v654 * v655;
     v657 = mulhi_u64(v654, v655);
@@ -868,8 +868,8 @@ void sub_14566620b(struct s_14566620b_0 *a1, struct s_14566620b_1 *a2)
     v791 = add_carry_u64(v748, v788);
     v792 = v749 + v790 + v791;
     v793 = ((adc_carry_u64(v753, v757, v759) + (uint64_t)adc_carry_u64(v760, v764, v766) + adc_carry_u64(v767, v771, v773) + adc_carry_u64(v774, v778, v780)) << 1) + adc_carry_u64(v781, v781, v786) + adc_carry_u64(v787, v784, v789) + adc_carry_u64(v749, v790, v791);
-    a1->f0xa0_64 = v748 + v788;
     v794 = a2->f0x78_64;
+    a1->f0xa0_64 = v748 + v788;
     v795 = a2->f0x30_64;
     v796 = v794 * v795;
     v797 = mulhi_u64(v794, v795);
@@ -907,8 +907,8 @@ void sub_14566620b(struct s_14566620b_0 *a1, struct s_14566620b_1 *a2)
     v829 = add_carry_u64(v792, v826);
     v830 = v793 + v828 + v829;
     v831 = ((adc_carry_u64(v797, v801, v803) + (uint64_t)adc_carry_u64(v804, v808, v810) + adc_carry_u64(v811, v815, v817) + adc_carry_u64(v818, v822, v824)) << 1) + adc_carry_u64(v825, v825, v827) + adc_carry_u64(v793, v828, v829);
-    a1->f0xa8_64 = v792 + v826;
     v832 = a2->f0x78_64;
+    a1->f0xa8_64 = v792 + v826;
     v833 = a2->f0x38_64;
     v834 = v832 * v833;
     v835 = mulhi_u64(v832, v833);
@@ -1008,8 +1008,8 @@ void sub_14566620b(struct s_14566620b_0 *a1, struct s_14566620b_1 *a2)
     v927 = add_carry_u64(v898, v924);
     v928 = v899 + v926 + v927;
     v929 = ((adc_carry_u64(v903, v907, v909) + (uint64_t)adc_carry_u64(v910, v914, v916)) << 1) + adc_carry_u64(v917, v917, v922) + adc_carry_u64(v923, v920, v925) + adc_carry_u64(v899, v926, v927);
-    a1->f0xc0_64 = v898 + v924;
     v930 = a2->f0x78_64;
+    a1->f0xc0_64 = v898 + v924;
     v931 = a2->f0x50_64;
     v932 = v930 * v931;
     v933 = mulhi_u64(v930, v931);
@@ -1081,8 +1081,8 @@ void sub_14566620b(struct s_14566620b_0 *a1, struct s_14566620b_1 *a2)
     v997 = add_carry_u64(v994, v992);
     v998 = v996 + v993 + v997;
     v999 = adc_carry_u64(v979, v983, v985) + (uint64_t)adc_carry_u64(v986, v983, v988) + adc_carry_u64(v989, v993, v995) + adc_carry_u64(v996, v993, v997);
-    a1->f0xd8_64 = v994 + v992;
     v1000 = a2->f0x78_64;
+    a1->f0xd8_64 = v994 + v992;
     v1001 = a2->f0x68_64;
     v1002 = v1000 * v1001;
     v1003 = mulhi_u64(v1000, v1001);

@@ -19,7 +19,7 @@ void sub_14523af50(struct s_14523af50_0 *a1, struct s_14523af50_1 *a2, uint64_t 
     v3 = a1->f0x3d_8;
     v4 = a1->f0x54_8;
     a1->f0x3d_8 = v3 | 0x10;
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v5 = v4;
         v6 = (a3 & 0xffffffffffffff00) | 1;
     } else {
@@ -90,23 +90,23 @@ void sub_14523b0a0(struct s_14523b0a0_0 *a1, struct s_14523b0a0_1 *a2)
     v1 = (a1->f0x14_8 & 0xfe) | (a2->f0x15_8 & 1);
     a1->f0x14_8 = v1;
     v2 = (v1 & 0xfd) | ((a2->f0x15_8 >> 1) & 2);
-    a1->f0x14_8 = v2;
     v3 = (v2 & 0xfb) | ((a2->f0x15_8 << 1) & 4);
+    a1->f0x14_8 = v2;
     a1->f0x14_8 = v3;
     v4 = a2->f0x4_32;
     v5 = a1->f0x4_32;
-    if (v5 < v4) {
-        if (a1->f0x0_32 >= v4) {
+    if (__builtin_expect(!!(v5 < v4), 0)) {
+        if (__builtin_expect(!!(a1->f0x0_32 >= v4), 0)) {
             v6 = v5;
             v7 = (void *)a1->f0x8_64;
         } else {
             v7 = (void *)sub_144d9c140(8, ((uint64_t)v4 << 5) + ((uint64_t)v4 << 6));
             v8 = a1->f0x4_32;
-            if (v8 != 0) {
+            if (__builtin_expect(!!(v8 != 0), 0)) {
                 memcpy(v7, a1->f0x8_64, ((uint64_t)v8 << 5) + ((uint64_t)v8 << 6));
             }
             v9 = a1->f0x8_64;
-            if (v9 != 0) {
+            if (__builtin_expect(!!(v9 != 0), 0)) {
                 sub_144d9c130(v9);
             }
             a1->f0x8_64 = (uint64_t)v7;
@@ -159,7 +159,7 @@ void sub_14523b0a0(struct s_14523b0a0_0 *a1, struct s_14523b0a0_1 *a2)
         v17 = v17 - 1;
     } while (v17 != 0);
     v22 = a1->f0x14_8;
-    if ((v22 & 0x10) == 0) {
+    if (__builtin_expect(!!((v22 & 0x10) == 0), 1)) {
         v14 = v22;
         a1->f0x14_8 = v14 & 0xcf;
         return;

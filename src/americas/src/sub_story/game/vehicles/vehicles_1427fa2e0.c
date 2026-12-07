@@ -8,7 +8,7 @@ void sub_1427fa2e0(void)
     struct s_145834a30_0 *v1;
 
     v1 = *(ptr_u *)&g_1478b0790;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_145834a30(v1, &g_1478b0770); return;
     }
     return;

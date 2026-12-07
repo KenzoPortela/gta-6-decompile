@@ -9,7 +9,7 @@ uint64_t class_146561180__vf3(uint64_t a1, uint32_t a2, uint64_t a3, uint64_t a4
 {
     uint64_t v1, v4;
     void *v2, *v6;
-    uint8_t v3, v5;
+    int8_t v3, v5;
 
     v1 = (uint64_t)a2 * 568;
     v2 = (void *)g_14abbf3b0 + v1;

@@ -11,7 +11,7 @@ void sub_1438b2bf0(void *a1)
     void *v7, *v8;
 
     v1 = *(uint32_u *)a1;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return;
     }
     v2 = *(ptr_u *)&g_149e24cc0;

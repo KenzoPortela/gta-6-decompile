@@ -8,7 +8,7 @@ void sub_142570b90(struct s_142570b90_0 *a1, void *a2, void *a3)
     uint128_t ymm5h;
     void *v1, *v9, *v38;
     int32_t v2, v11, v35, v36, v45, v50;
-    uint8_t v3, v4, v19, v20, v48, v49;
+    int8_t v3, v4, v19, v20, v48, v49;
     uint64_t v5, v6, v12, v15, v18, v21, v24, v28, v32, v37, v39, v47;
     v256_t v7, v8, v25, v26, v29, v30, v33, v34, v40, v41, v42;
     uint32_t v10, v17, v22, v23, v27, v31;
@@ -16,7 +16,7 @@ void sub_142570b90(struct s_142570b90_0 *a1, void *a2, void *a3)
     struct s_142570b90_32 *v16;
     int64_t v46;
 
-    if ((a1->f0xc9_8 & 0x20) != 0) {
+    if (__builtin_expect(!!((a1->f0xc9_8 & 0x20) != 0), 0)) {
         sub_142570ef0(a1);
         v1 = (void *)__clobbered_r8;
     } else {
@@ -196,7 +196,7 @@ void sub_142570ef0(struct s_142570ef0_0 *a1)
         a1->f0xc9_8 = a1->f0xc9_8 & 0xdf;
         return;
     }
-    if (*(uint8_t *)(v6 + 200) != 0 || *(int8_t *)(v6 + 197) < 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(v6 + 200) != 0 || *(int8_t *)(v6 + 197) < 0), 1)) {
         local_108 = (uint64_t)v6;
         v7 = 1;
         for (;;) {
@@ -205,8 +205,8 @@ void sub_142570ef0(struct s_142570ef0_0 *a1)
                 v9 = a1->f0xa8_32;
                 a1->f0xa8_32 = v9 + 1;
                 *(ptr_u *)((void *)a1 + ((int64_t)v9 << 3) + 88) = v8;
-                v10 = a1->f0xbc_32;
                 v11 = v8->f0xc8_8;
+                v10 = a1->f0xbc_32;
                 a1->f0xbc_32 = v10 + 1;
                 *(uint8_t *)((void *)a1 + v10 + 176) = v11;
                 v8->f0xc2_8 = v8->f0xc2_8 | 1;
@@ -228,7 +228,7 @@ void sub_142570ef0(struct s_142570ef0_0 *a1)
             for (;;) {
                 v17 = *(ptr_u *)((void *)v8 + (v16 << 3) + 16);
                 if (v17 != NULL) {
-                    if (*(uint8_t *)(v17 + 200) != 0 || *(int8_t *)(v17 + 197) < 0) {
+                    if (__builtin_expect(!!(*(uint8_t *)(v17 + 200) != 0 || *(int8_t *)(v17 + 197) < 0), 0)) {
                         *(ptr_u *)((void *)&local_108 + ((int64_t)v7 << 3)) = v17;
                         v7 = v7 + 1;
                     }

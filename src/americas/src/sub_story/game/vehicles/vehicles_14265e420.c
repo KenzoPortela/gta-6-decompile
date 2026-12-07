@@ -25,8 +25,8 @@ void sub_14265e420(uint32_t a1, void *a2, struct s_14265e420_2 *a3, uint32_t a4)
             return;
         }
     }
-    v4 = v3->f0xc_32;
     a3->f0x0_64 = v3->f0x10_64;
+    v4 = v3->f0xc_32;
     a3->f0x8_32 = v4;
     return;
 }

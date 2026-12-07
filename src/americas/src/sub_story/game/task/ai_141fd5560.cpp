@@ -17,17 +17,17 @@ int8_t class_146376ea0::vf11(struct s_141fd5560_1 *a2, uint64_t a3, struct s_140
     uint128_t local_38;
 
     VCALL(a4, 4)(a4, &local_38);
-    if (this->f0x40_8 == 0) {
+    if (__builtin_expect(!!(this->f0x40_8 == 0), 0)) {
         if (((uint8_t (*)(FD_ANYARGS))VCALL(a4, 7))(a4)   != 0) {
             return 0;
         }
     }
-    if (this->f0x41_8 == 0) {
-        if (((uint8_t (*)(FD_ANYARGS))VCALL(a4, 8))(a4)   != 0) {
+    if (__builtin_expect(!!(this->f0x41_8 == 0), 0)) {
+        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a4, 8))(a4)   != 0), 0)) {
             return 0;
         }
     }
-    if ((~a4->f0x48_32 & this->f0x8_32) != 0 || (~a4->f0x4c_32 & this->f0xc_32) != 0) {
+    if (__builtin_expect(!!((~a4->f0x48_32 & this->f0x8_32) != 0 || (~a4->f0x4c_32 & this->f0xc_32) != 0), 0)) {
         return 0;
     }
     v1 = (struct s_141fd5560_32 *)a2->f0x10_64;

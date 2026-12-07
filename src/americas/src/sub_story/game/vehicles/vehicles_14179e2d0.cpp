@@ -11,7 +11,7 @@ uint64_t class_1467212b0::vf11(struct class_146696f80 *a2, uint16_t a3, struct s
 {
     uint64_t v1, v4;
     bool v2;
-    uint32_t v3;
+    int32_t v3;
     uint8_t local_18;
     uint32_t local_10;
 
@@ -19,8 +19,8 @@ uint64_t class_1467212b0::vf11(struct class_146696f80 *a2, uint16_t a3, struct s
         return sub_14179e370(this, a4);
     }
     v1 = a3;
-    if ((uint32_t)(v1 - 3) > 1) {
-        if ((uint32_t)(v1 - 1) > 1) {
+    if (__builtin_expect(!!((uint32_t)(v1 - 3) > 1), 0)) {
+        if (__builtin_expect(!!((uint32_t)(v1 - 1) > 1), 0)) {
             if (a3 != 0) {
                 return (uint64_t)a4;
             }

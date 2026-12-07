@@ -13,7 +13,7 @@ uint64_t class_1463632c0::vf19(struct s_14055b390_1 *a2)
     uint64_t v5;
 
     v1 = *(uint32_u *)a2->f0x108_64;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 0)) {
         return v1;
     }
     v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));

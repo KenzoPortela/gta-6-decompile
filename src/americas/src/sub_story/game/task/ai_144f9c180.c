@@ -5,7 +5,7 @@
 
 uint64_t sub_144f9c180(uint32_t a1, uint32_t a2)
 {
-    if (a1 == 0 || a2 == 0) {
+    if (__builtin_expect(!!(a1 == 0 || a2 == 0), 0)) {
         return 0;
     }
     return sub_1400fd520(a1, a2);

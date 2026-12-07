@@ -23,7 +23,7 @@ void sub_145321660(struct s_145321660_0 *a1, struct s_145321660_1 *a2, uint8_t a
     v2 = *(uint8_t *)(v1->f0xc70_64 + (uint64_t)(((*(uint32_u *)(v1->f0xc68_64 + ((uint64_t)a3 << 2)) >> 15) & 0x1ff) + a4) * 24 + 5);
     v3 = *(uint64_u *)(a2->f0x0_64 + 96);
     v4 = *(ptr_u *)(v1->f0xc60_64 + ((uint64_t)v2 << 3));
-    if (v3 != (uint64_t)sub_145161cf0 && v3 != (uint64_t)sub_145161cf0) {
+    if (__builtin_expect(!!(v3 != (uint64_t)sub_145161cf0 && v3 != (uint64_t)sub_145161cf0), 0)) {
         ((fn_t)v3)(a2, v4, v3, sub_145161cf0);
     } else {
         v5 = (struct s_145321660_34 *)a2->f0x8_64;

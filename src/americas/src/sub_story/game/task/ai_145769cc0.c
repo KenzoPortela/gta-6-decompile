@@ -22,13 +22,13 @@ uint64_t sub_145769cc0(uint64_t a1)
     v4 = v2 & (uint32_t)a1;
     v5 = v4 << 4;
     v6 = *(uint64_u *)(v3 + v5);
-    if (((v6 == a1) | (v6 == 0)) == 0) {
+    if (__builtin_expect(!!(((v6 == a1) | (v6 == 0)) == 0), 1)) {
         for (;;) {
             v4 = (uint32_t)(((v4 << 4) + 16) >> 4) & v2;
             v7 = v4 << 4;
             v8 = *(uint64_u *)(v3 + v7);
             v9 = v8 != 0;
-            if ((v9 & (v8 != a1)) == 0) {
+            if (__builtin_expect(!!((v9 & (v8 != a1)) == 0), 1)) {
                 v10 = v9;
                 break;
             }

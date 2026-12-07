@@ -8,7 +8,7 @@ int32_t sub_14516db00(uint8_t a1)
     uint32_t v2, v3, v4;
 
     v1 = a1;
-    if (a1 < 28) {
+    if (__builtin_expect(!!(a1 < 28), 1)) {
         v2 = v1 - 2;
         if (v2 > 14) {
             if (a1 == 24) {

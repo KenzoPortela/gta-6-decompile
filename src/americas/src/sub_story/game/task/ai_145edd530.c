@@ -15,7 +15,7 @@ int8_t class_14641aa50__vf0(struct class_14641aa50 *self, void *a2, void *a3)
     uint128_t v9;
 
     v1 = (void *)self->f0x30_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         rax = VCALL(v1, 1)(v1, a3);
         if ((uint8_t)rax == 0) {
             v2 = self->f0x28_f32;
@@ -33,7 +33,7 @@ int8_t class_14641aa50__vf0(struct class_14641aa50 *self, void *a2, void *a3)
         *(uint8_t *)v6 = 1;
         v7 = *(uint64_u *)&g_1487659e0;
         v8 = *(uint64_u *)&g_1487659e8;
-        if (v7 != 0) {
+        if (__builtin_expect(!!(v7 != 0), 0)) {
             ((fn_t)v8)(v7, (uint32_t)v4,   &rax);
         } else {
             ((fn_t)v8)((uint32_t)v4, a3,   &rax);
@@ -49,10 +49,10 @@ int8_t class_14641aa50__vf0(struct class_14641aa50 *self, void *a2, void *a3)
     if (self->f0x14_8 != 0) {
         v9 = v9 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
     }
-    if (self->f0x15_8 != 0) {
+    if (__builtin_expect(!!(self->f0x15_8 != 0), 0)) {
         v10 = self->f0x18_f32;
         v11 = self->f0x1c_f32;
-        if (f32_min_x86(v11, v10) > as_f32((uint32_t)v9) || as_f32((uint32_t)v9) > f32_max_x86(v10, v11)) {
+        if (__builtin_expect(!!(f32_min_x86(v11, v10) > as_f32((uint32_t)v9) || as_f32((uint32_t)v9) > f32_max_x86(v10, v11)), 1)) {
             v2 = 1.0f;
             v3 = 0;
             *(float_u *)a2 = v2;

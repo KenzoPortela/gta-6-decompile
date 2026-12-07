@@ -25,8 +25,8 @@ void sub_143a92f50(uint64_t a1, struct s_143a92f60_0 *a2)
 
 struct s_143a92f60_0 *sub_143a92f60(struct s_143a92f60_0 *a1)
 {
-    a1->f0x0_64 = 0x3f2666663f266666;
     a1->f0x8_32 = 0;
     a1->f0xc_8 = 0;
+    a1->f0x0_64 = 0x3f2666663f266666;
     return a1;
 }

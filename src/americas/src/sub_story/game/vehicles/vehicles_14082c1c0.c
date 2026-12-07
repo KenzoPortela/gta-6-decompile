@@ -70,7 +70,7 @@ float sub_14082c300(struct s_14082c300_0 *a1, float a2, float a3)
     uint16_t v1, v4;
     uint64_t v2;
     struct s_14082c300_32 *v3;
-    int32_t v5, v6;
+    uint32_t v5, v6;
     float v7, v8, v9;
     uint128_t v10;
     uint32_t v11, v12;

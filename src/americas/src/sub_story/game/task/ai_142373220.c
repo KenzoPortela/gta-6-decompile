@@ -12,7 +12,7 @@ int8_t sub_142373220(void *a1, struct s_142373220_1 *a2)
 {
     uint64_t v1, v3, v7;
     struct s_142373220_32 *v2;
-    uint32_t v4, v5, v6, v8, v10, v11;
+    int32_t v4, v5, v6, v8, v10, v11;
     void *v9;
     uint64_t local_40;
     uint8_t local_38[17];
@@ -111,7 +111,7 @@ void sub_142373400(struct s_142373400_0 *a1, struct s_142373400_1 *a2, void *a3)
 
     v1 = (void *)a1 + 16;
     v2 = a1->f0x0_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         __trap("bp");
     }
     v3 = v2 - 1;
@@ -119,8 +119,8 @@ void sub_142373400(struct s_142373400_0 *a1, struct s_142373400_1 *a2, void *a3)
     v5 = ((v4 >> 33) ^ v4) * 0xff51afd7ed558ccd;
     v6 = ((v5 >> 33) ^ v5) * 0xc4ceb9fe1a85ec53;
     v7 = (v6 >> 33) ^ v6;
-    v8 = (uint8_t)v7 & 0x7f;
     v9 = v7 >> 7;
+    v8 = (uint8_t)v7 & 0x7f;
     for (;;) {
         v10 = v9 & v3;
         v11 = v1 + (uint64_t)v10 * 272;
@@ -132,8 +132,8 @@ void sub_142373400(struct s_142373400_0 *a1, struct s_142373400_1 *a2, void *a3)
             do {
                 v16 = ctz32(v15);
                 if (*(uint64_u *)(v14 + (v16 << 4)) != v4) goto continue_1423734c7;
-                v17 = v2 << 4;
                 v18 = v16 | (v10 << 4);
+                v17 = v2 << 4;
                 if (v18 == v17) {
                     v19 = v17;
                 } else {

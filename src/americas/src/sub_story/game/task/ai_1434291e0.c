@@ -4,7 +4,7 @@
 
 int8_t sub_1434291e0(struct s_1434291e0_0 *a1, uint32_t a2, void *a3)
 {
-    uint32_t v1;
+    int32_t v1;
     void *v2;
     uint64_t v3;
 

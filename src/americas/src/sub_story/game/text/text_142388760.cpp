@@ -102,7 +102,7 @@ void sub_1423888a0(struct s_1423888a0_0 *a1, void *a2)
         return;
     }
     v1 = (uint32_t)sub_142387a70(a1->f0x18_32);
-    if (v1 == 0xa4a3cb17) {
+    if (__builtin_expect(!!(v1 == 0xa4a3cb17), 0)) {
         v2 = VCALL(a2, 16)(a2);
     } else {
         if (v1 == 0x4d0a6333) {
@@ -123,7 +123,7 @@ void sub_1423888a0(struct s_1423888a0_0 *a1, void *a2)
 
 void sub_142388920(struct s_142388920_0 *a1, void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2, v3, v4;
 
     if (a2 == NULL) {
@@ -143,7 +143,7 @@ void sub_142388920(struct s_142388920_0 *a1, void *a2)
         v2 = 128;
         v3 = 136;
     } else {
-        if (v1 != 1563425365) {
+        if (__builtin_expect(!!(v1 != 1563425365), 0)) {
             return;
         }
         v2 = 160;

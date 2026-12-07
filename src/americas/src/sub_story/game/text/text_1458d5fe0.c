@@ -48,7 +48,7 @@ void sub_1458d5fe0(void)
     if (*(uint32_u *)&g_1499f71d8 <= 1023) {
         sub_1458d61b0(&g_1499f71d8, 1024);
     }
-    if (*(uint32_u *)&g_1499f7200 > 1023) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_1499f7200 > 1023), 0)) {
         return;
     }
     sub_1458d61b0(&g_1499f7200, 1024); return;

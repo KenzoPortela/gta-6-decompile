@@ -141,7 +141,7 @@ void class_1461f8a28::dtor()
     this->f0x88_32 = 0;
     v30 = (void *)this->f0xa0_64;
     v31 = this->f0x9c_32;
-    if (v31 != 0) {
+    if (__builtin_expect(!!(v31 != 0), 0)) {
         v32 = (uint64_t)v31 << 4;
         v33 = 0;
         do {
@@ -166,7 +166,7 @@ void class_1461f8a28::dtor()
     this->f0xa0_64 = 0;
     v37 = (void *)this->f0x90_64;
     v38 = this->f0x8c_32;
-    if (v38 != 0) {
+    if (__builtin_expect(!!(v38 != 0), 0)) {
         v39 = (uint64_t)v38 << 4;
         v40 = 0;
         do {
@@ -189,7 +189,7 @@ void class_1461f8a28::dtor()
     }
     this->f0x88_32 = 0;
     this->f0x90_64 = 0;
-    if (this->f0x82_16 != 0) {
+    if (__builtin_expect(!!(this->f0x82_16 != 0), 0)) {
         v44 = this->f0x78_64;
         if (v44 != 0) {
             sub_144d9c130(v44); return;

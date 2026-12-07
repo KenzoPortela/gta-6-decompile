@@ -7,7 +7,7 @@ void sub_142cf3ab0(void *a1, void *a2, int32_t a3)
     uint128_t v1, v3;
     uint64_t v2;
 
-    if (*(int32_u *)(a1 + 8320) <= a3) {
+    if (__builtin_expect(!!(*(int32_u *)(a1 + 8320) <= a3), 0)) {
         v1 = 0;
     } else {
         v2 = a3;

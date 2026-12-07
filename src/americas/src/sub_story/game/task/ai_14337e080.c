@@ -6,7 +6,7 @@
 
 void sub_14337e080(uint32_t a1)
 {
-    if (*(uint32_u *)&g_14a9b0504 == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14a9b0504 == a1), 0)) {
         *(uint8_t *)&g_14a9b0501 = *(uint8_t *)&g_14a9b0500;
         *(uint32_u *)&g_14a9b0504 = 0;
     }

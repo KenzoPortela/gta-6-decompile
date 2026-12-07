@@ -10,11 +10,11 @@ int8_t sub_14451f040(void *a1)
     uint64_t v5, v6;
 
     v1 = *(uint32_u *)(a1 + 8);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = *(uint32_u *)(*(uint64_u *)&g_14ab73228 + 524);
-        if (*(uint32_u *)(a1 + 12) == v3) {
+        if (__builtin_expect(!!(*(uint32_u *)(a1 + 12) == v3), 0)) {
             v2 = 1;
         } else {
             v4 = v1 - 1;

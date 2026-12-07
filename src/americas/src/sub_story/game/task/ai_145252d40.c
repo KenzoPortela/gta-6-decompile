@@ -45,7 +45,7 @@ void sub_145252d40(void)
     struct s_14022c920_0 *v1;
     uint8_t v2, v56;
     struct s_145252d40_33 *v3;
-    int32_t v4, v9;
+    uint32_t v4, v9;
     bool v5;
     uint32_t v6, v15, v23, v25, v39, v40, v43, v45, v46, v49, v50, v51, v52, v53, v54, v57;
     uint64_t v7, v8, v10, v11, v17, v18, v21, v22, v26, v32, v41, v42, v55, v59, v60;
@@ -157,8 +157,8 @@ void sub_145252d40(void)
                 if (*(uint64_u *)(v18 + 8) == 0) goto continue_b22;
                 v19 = *(ptr_u *)v18;
                 v20 = *(uint16_u *)(v18 + 30);
-                if (v19->f0x30_8 == 3) {
-                    if (v5) {
+                if (__builtin_expect(!!(v19->f0x30_8 == 3), 0)) {
+                    if (__builtin_expect(!!(v5), 0)) {
                         v21 = v19->f0x28_64;
                         *(ptr_u *)&local_108[32] = v19;
                         *(uint64_u *)&local_118[8] = v21;
@@ -169,7 +169,7 @@ void sub_145252d40(void)
                         } else {
                             v24 = *(ptr_u *)&local_108[40];
                             v25 = v24->f0x90_32;
-                            if (v25 >= *(uint32_u *)(sub_144db8000(v24) + 112)) {
+                            if (__builtin_expect(!!(v25 >= *(uint32_u *)(sub_144db8000(v24) + 112)), 1)) {
                                 v23 = ((uint32_t)v20 & 0xffffffe0) | 0x10;
                             } else {
                                 v26 = *(uint64_u *)&local_108[40] + 144;
@@ -361,11 +361,11 @@ void sub_1452533b0(void *a1, uint16_t a2, uint8_t a3, uint8_t a4)
     *(uint32_u *)&g_1484ce0e4 = v1 + 1;
     *(ptr_u *)(v2 + ((uint64_t)v1 << 3)) = a1;
     *(uint32_u *)&g_1484ce0f4 = *(uint32_u *)&g_1484ce0f4 + 1;
-    v3 = *(uint32_u *)&g_1484ce114;
     v4 = *(ptr_u *)&g_1484ce118;
+    v3 = *(uint32_u *)&g_1484ce114;
     *(uint32_u *)&g_1484ce114 = v3 + 1;
     *(uint16_u *)(v4 + ((uint64_t)v3 << 1)) = a2;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v5 = *(uint32_u *)&g_1484ce0e4 - 1;
         v6 = *(uint64_u *)&g_1484ce120 + ((uint64_t)(v5 >> 5) << 2);
         *(uint32_u *)v6 = *(uint32_u *)v6 | ((uint32_t)1 << ((uint8_t)v5 & 0x1f));

@@ -38,8 +38,8 @@ void sub_142cf3ba0(uint64_t a1, uint64_t a2, uint64_t a3, uint128_t a4)
     v23 = v_sub32x4(v_zext16to32x4(*(uint64_u *)&g_147c2a700), v_eq32x4(trunc128_256(v19), trunc128_256(v19)));
     v24 = v_truncsats32to16x4(v_sgt32x4(v_zext16to32x4((uint64_t)insert128(insert128(insert128(v22, (uint16_t)(v22 >> 64), 16, 16), *(uint16_u *)&g_147c2a7d0, 32, 16), *(uint16_u *)&g_147c2a7d8, 48, 16)), v23));
     *(uint64_u *)&g_147c2a700 = v_select8x16(((uint128_t)v24 << 64) | v24, pshufb(v23, 0xd0c090805040100), 0);
-    v25 = (uint32_t)*(uint16_u *)&g_147c2a708 + 1;
     v26 = *(uint16_u *)&g_147c2a7e8;
+    v25 = (uint32_t)*(uint16_u *)&g_147c2a708 + 1;
     *(uint16_u *)&g_147c2a708 = v25 >= v8 ? 0 : v25;
     v27 = (uint32_t)*(uint16_u *)&g_147c2a70a + 1;
     *(uint16_u *)&g_147c2a70a = v27 >= v26 ? 0 : v27;

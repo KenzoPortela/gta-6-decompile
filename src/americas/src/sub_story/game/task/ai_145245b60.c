@@ -11,7 +11,7 @@ void sub_145245b60(struct s_145245b60_0 *a1, struct s_145245b60_1 *a2)
 {
     float v1;
     struct s_145245b60_32 *v2, *v8, *v11;
-    uint16_t v3;
+    int16_t v3;
     uint64_t v4, v5, v7, v9, v10;
     void *v6;
     uint8_t local_58[40];

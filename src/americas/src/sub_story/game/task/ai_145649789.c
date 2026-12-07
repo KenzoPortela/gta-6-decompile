@@ -19,7 +19,7 @@ void sub_145649789(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint3
     v4 = v3 & 7;
     v5 = v3 >> 3;
     v6 = *(uint128_u *)a3;
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 1)) {
         v7 = a2 - 128;
         for (;;) {
             v8 = a1 + 16;
@@ -48,7 +48,7 @@ void sub_145649789(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint3
             v31 = aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(*(uint128_u *)v12 ^ v15, v16), v17), v18), v19), v20), v21), v22), v23), v24);
             v32 = aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(*(uint128_u *)v13 ^ v15, v16), v17), v18), v19), v20), v21), v22), v23), v24);
             v33 = aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(*(uint128_u *)v14 ^ v15, v16), v17), v18), v19), v20), v21), v22), v23), v24);
-            if (v1 < 12) {
+            if (__builtin_expect(!!(v1 < 12), 1)) {
                 v34 = *(uint128_t *)v25;
                 goto continue_b7;
             }
@@ -97,7 +97,7 @@ void sub_145649789(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint3
             *(uint128_u *)(v7 + 224) = v47;
             *(uint128_u *)(v7 + 240) = v48;
             a1 = a1 + 128;
-            if (v5 != 1) {
+            if (__builtin_expect(!!(v5 != 1), 0)) {
                 v7 = v40;
                 v6 = v45;
                 v5 = v5 - 1;

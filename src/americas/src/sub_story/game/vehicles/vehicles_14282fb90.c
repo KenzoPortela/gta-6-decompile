@@ -30,7 +30,7 @@ void sub_14282fb90(struct s_14282fb90_0 *a1, struct s_14282fb90_1 *a2)
 uint64_t sub_14282fbd0(struct s_14282fbd0_0 *a1, uint64_t a2)
 {
     uint64_t rax;
-    uint8_t v1, v3;
+    int8_t v1, v3;
     uint64_t v2;
 
     v1 = a1->f0xa9_8;
@@ -145,7 +145,7 @@ void sub_14282fe10(struct s_1402837d0_0 *a1, struct s_14282fe10_1 *a2)
 
     sub_14282fb90((void *)a1 + 80, a2);
     v1 = a2->f0x8_f32;
-    if (v1 >= 0.0f) {
+    if (__builtin_expect(!!(v1 >= 0.0f), 0)) {
         sub_143026300(sub_1402837d0(a1), v1); return;
     }
     return;

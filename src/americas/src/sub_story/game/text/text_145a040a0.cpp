@@ -32,14 +32,14 @@ void class_146637df0::ctor_2()
     v1 = (void *)(this->f0x78_64 & 0xfffffffffffffffc);
     v2 = ((char *)(v1)) + 8;
     v3 = atomic_add32((uint64_t)v2, 0xffffffff);
-    if (v3 == 1) {
+    if (__builtin_expect(!!(v3 == 1), 0)) {
         v4 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v4->vt->vf12__purecall(v4, v1);
     }
     v5 = (void *)(this->f0x70_64 & 0xfffffffffffffffc);
     v6 = ((char *)(v5)) + 8;
     v7 = atomic_add32((uint64_t)v6, 0xffffffff);
-    if (v7 == 1) {
+    if (__builtin_expect(!!(v7 == 1), 0)) {
         v8 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v8->vt->vf12__purecall(v8, v5);
     }
@@ -52,7 +52,7 @@ void class_146637df0::ctor_2()
     }
     if (this->f0x20_32 == 0) {
         v13 = (struct s_140d07710_0 *)this->f0x28_64;
-        if (v13 != NULL) {
+        if (__builtin_expect(!!(v13 != NULL), 0)) {
             sub_140d07710(v13); return;
         }
     }

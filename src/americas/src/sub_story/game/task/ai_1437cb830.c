@@ -27,7 +27,7 @@ void *sub_1437cb830(struct s_1437cb830_0 *a1, uint16_t a2, uint32_t a3)
     } while ((int64_t)v1 > 0);
     if ((uint64_t)v2 != (uint64_t)a1 + ((uint32_t)a2 << 4) && v2->f0x0_32 == a3) {
         v6 = (void *)v2->f0x8_64;
-        if (v6 != NULL) {
+        if (__builtin_expect(!!(v6 != NULL), 0)) {
             return v6;
         }
     }

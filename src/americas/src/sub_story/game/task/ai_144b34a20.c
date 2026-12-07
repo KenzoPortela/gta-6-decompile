@@ -4,7 +4,7 @@
 
 int8_t sub_144b34a20(uint32_t a1, uint8_t a2)
 {
-    if (a1 != -1) {
+    if (__builtin_expect(!!(a1 != -1), 0)) {
         if ((a2 & 1) != 0) {
             return 1;
         }

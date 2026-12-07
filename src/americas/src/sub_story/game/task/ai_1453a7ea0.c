@@ -65,7 +65,7 @@ void sub_1453a7ea0(struct s_1453a7ea0_0 *a1, void *a2)
         v14 = a2 + 5;
         *(uint8_t *)v14 = *(uint8_t *)v14 | 0x10;
     }
-    if (a1->f0x2c_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x2c_32 == 0), 1)) {
         v15 = a2 + 9;
         *(uint8_t *)v15 = *(uint8_t *)v15 | 8;
     }

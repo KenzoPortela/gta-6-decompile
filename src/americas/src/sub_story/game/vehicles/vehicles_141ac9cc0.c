@@ -10,47 +10,47 @@ int8_t sub_141ac9cc0(uint32_t a1, void *a2)
     uint8_t local_9;
 
     v1 = sub_144e238f0(a1);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return 1;
     }
     local_9 = 0;
-    if ((uint8_t)sub_140e5f830(a2, 6, &local_9) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140e5f830(a2, 6, &local_9) != 0), 0)) {
         v1 = sub_141ac9e50(6, (__clobbered_rdx & 0xffffffffffffff00) | local_9);
         if ((uint8_t)v1 != 0) {
             return 1;
         }
     }
-    if ((uint8_t)sub_140e5f830(a2, 5, &local_9) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140e5f830(a2, 5, &local_9) != 0), 0)) {
         v1 = sub_141ac9e50(5, (__clobbered_rdx & 0xffffffffffffff00) | local_9);
         if ((uint8_t)v1 != 0) {
             return 1;
         }
     }
-    if ((uint8_t)sub_140e5f830(a2, 4, &local_9) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140e5f830(a2, 4, &local_9) != 0), 0)) {
         v1 = sub_141ac9e50(4, (__clobbered_rdx & 0xffffffffffffff00) | local_9);
         if ((uint8_t)v1 != 0) {
             return 1;
         }
     }
-    if ((uint8_t)sub_140e5f830(a2, 3, &local_9) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140e5f830(a2, 3, &local_9) != 0), 0)) {
         v1 = sub_141ac9e50(3, (__clobbered_rdx & 0xffffffffffffff00) | local_9);
         if ((uint8_t)v1 != 0) {
             return 1;
         }
     }
-    if ((uint8_t)sub_140e5f830(a2, 2, &local_9) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140e5f830(a2, 2, &local_9) != 0), 0)) {
         v1 = sub_141ac9e50(2, (__clobbered_rdx & 0xffffffffffffff00) | local_9);
         if ((uint8_t)v1 != 0) {
             return 1;
         }
     }
-    if ((uint8_t)sub_140e5f830(a2, 1, &local_9) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140e5f830(a2, 1, &local_9) != 0), 0)) {
         v1 = sub_141ac9e50(1, (__clobbered_rdx & 0xffffffffffffff00) | local_9);
         if ((uint8_t)v1 != 0) {
             return 1;
         }
     }
-    if ((uint8_t)sub_140e5f830(a2, 0, &local_9) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140e5f830(a2, 0, &local_9) != 0), 0)) {
         v1 = sub_141ac9e50(0, (__clobbered_rdx & 0xffffffffffffff00) | local_9);
         if ((uint8_t)v1 != 0) {
             return 1;

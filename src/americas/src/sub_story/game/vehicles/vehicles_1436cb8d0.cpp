@@ -50,7 +50,7 @@ void *sub_1436cb920(struct s_1436cb920_0 *a1)
     struct s_1436cb920_32 *v2;
 
     v1 = (void *)a1->f0x160_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return v1;
     }
     v2 = (struct s_1436cb920_32 *)a1->f0x1e0_64;
@@ -68,7 +68,7 @@ void *sub_1436cb920(struct s_1436cb920_0 *a1)
         }
     }
     v1 = (void *)sub_144f97130(32);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1457b8010(v1);
         a1->f0x160_64 = (uint64_t)v1;
         return v1;
@@ -400,7 +400,7 @@ void *sub_1436cbdc0(struct s_1436cbdc0_0 *a1)
         }
     }
     v1 = (void *)sub_144f97130(8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14573bc70(v1);
         a1->f0x170_64 = (uint64_t)v1;
         return v1;

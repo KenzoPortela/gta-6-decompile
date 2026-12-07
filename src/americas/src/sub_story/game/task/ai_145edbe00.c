@@ -16,7 +16,7 @@ void sub_145edbe00(struct s_145edbe00_0 *a1)
         return;
     }
     v2 = a1->f0x1a0_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         v3 = 0;
     } else {
         ((fn_t)v2)(v1);

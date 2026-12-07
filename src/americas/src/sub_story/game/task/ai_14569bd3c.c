@@ -32,8 +32,8 @@ struct s_14569bd3c_0 *sub_14569bd3c(struct s_14569bd3c_0 *a1, struct s_14569bd3c
     a1->f0x1d0_64 = (uint64_t)(shl128(((uint128_t)v10 << 64) | v9, v6) >> 64);
     a1->f0x1d8_64 = (uint64_t)(shl128(((uint128_t)v1 << 64) | v10, v6) >> 64);
     v11 = a2->f0x198_64;
-    v12 = a2->f0x1a0_64;
     v13 = a2->f0x1a8_64;
+    v12 = a2->f0x1a0_64;
     v14 = a2->f0x1b0_64;
     a1->f0x1a0_64 = (uint64_t)(shl128(((uint128_t)v12 << 64) | v11, v6) >> 64);
     a1->f0x1a8_64 = (uint64_t)(shl128(((uint128_t)v13 << 64) | v12, v6) >> 64);
@@ -56,8 +56,8 @@ struct s_14569bd3c_0 *sub_14569bd3c(struct s_14569bd3c_0 *a1, struct s_14569bd3c
     a1->f0x170_64 = (uint64_t)(shl128(((uint128_t)v22 << 64) | v21, v6) >> 64);
     a1->f0x178_64 = (uint64_t)(shl128(((uint128_t)v15 << 64) | v22, v6) >> 64);
     v23 = a2->f0x138_64;
-    v24 = a2->f0x140_64;
     v25 = a2->f0x148_64;
+    v24 = a2->f0x140_64;
     v26 = a2->f0x150_64;
     a1->f0x140_64 = (uint64_t)(shl128(((uint128_t)v24 << 64) | v23, v6) >> 64);
     a1->f0x148_64 = (uint64_t)(shl128(((uint128_t)v25 << 64) | v24, v6) >> 64);
@@ -80,8 +80,8 @@ struct s_14569bd3c_0 *sub_14569bd3c(struct s_14569bd3c_0 *a1, struct s_14569bd3c
     a1->f0x110_64 = (uint64_t)(shl128(((uint128_t)v34 << 64) | v33, v6) >> 64);
     a1->f0x118_64 = (uint64_t)(shl128(((uint128_t)v27 << 64) | v34, v6) >> 64);
     v35 = a2->f0xd8_64;
-    v36 = a2->f0xe0_64;
     v37 = a2->f0xe8_64;
+    v36 = a2->f0xe0_64;
     v38 = a2->f0xf0_64;
     a1->f0xe0_64 = (uint64_t)(shl128(((uint128_t)v36 << 64) | v35, v6) >> 64);
     a1->f0xe8_64 = (uint64_t)(shl128(((uint128_t)v37 << 64) | v36, v6) >> 64);
@@ -104,8 +104,8 @@ struct s_14569bd3c_0 *sub_14569bd3c(struct s_14569bd3c_0 *a1, struct s_14569bd3c
     a1->f0xb0_64 = (uint64_t)(shl128(((uint128_t)v46 << 64) | v45, v6) >> 64);
     a1->f0xb8_64 = (uint64_t)(shl128(((uint128_t)v39 << 64) | v46, v6) >> 64);
     v47 = a2->f0x78_64;
-    v48 = a2->f0x80_64;
     v49 = a2->f0x88_64;
+    v48 = a2->f0x80_64;
     v50 = a2->f0x90_64;
     a1->f0x80_64 = (uint64_t)(shl128(((uint128_t)v48 << 64) | v47, v6) >> 64);
     a1->f0x88_64 = (uint64_t)(shl128(((uint128_t)v49 << 64) | v48, v6) >> 64);

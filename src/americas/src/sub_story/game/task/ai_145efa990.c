@@ -12,9 +12,9 @@ void sub_145efa990(struct s_145efa990_0 *a1, struct s_145efa990_1 *a2)
     struct s_145efa990_34 *v3;
 
     v1 = (struct s_145efa990_32 *)a1->f0x0_64;
-    if ((void *)v1 != a2) {
+    if (__builtin_expect(!!((void *)v1 != a2), 0)) {
         v2 = (struct s_145efa990_33 *)a1->f0x8_64;
-        if ((void *)v2 != a2) {
+        if (__builtin_expect(!!((void *)v2 != a2), 0)) {
             v3 = (struct s_145efa990_34 *)a2->f0x10_64;
             *(ptr_u *)(a2->f0x18_64 + 16) = v3;
             v3->f0x18_64 = a2->f0x18_64;

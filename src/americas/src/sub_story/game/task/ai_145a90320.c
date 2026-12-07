@@ -25,8 +25,8 @@ void sub_145a90320(struct s_145a90320_0 *a1, uint32_t a2)
     uint8_t local_40[16];
 
     local_44 = a2;
-    v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x0_32;
+    v1 = (void *)a1->f0x8_64;
     v3 = (uint32_t)sub_145a90440(v2, v1, 0x625de99a);
     v4 = v3 == -1;
     v5 = v4 ? 0 : (v4 ? 0 : ((v3 & 0xf) << 6) + ((uint64_t)(v3 >> 4) * 1040 + (uint64_t)v1) + 16) + 8;
@@ -45,7 +45,7 @@ void sub_145a90320(struct s_145a90320_0 *a1, uint32_t a2)
     *(uint64_u *)(v10 + 24) = *(uint64_u *)v5;
     v11 = (void *)(v5 + 8);
     v12 = *(ptr_u *)v11;
-    if (v12 != NULL) {
+    if (__builtin_expect(!!(v12 != NULL), 0)) {
         v13 = atomic_add16((uint64_t)&v12->f0x10_16, 1);
         *(uint64_u *)(v10 + 32) = *(uint64_u *)v11;
     }
@@ -151,7 +151,7 @@ void sub_145a90520(struct s_145a90520_0 *a1, struct s_145a90520_1 *a2, void *a3)
                         if (*(uint32_u *)(v8 + (v12 << 6) + 16) == v3) {
                             v13 = v1 << 4;
                             v14 = v12 | (v7 << 4);
-                            if (v14 != v13) {
+                            if (__builtin_expect(!!(v14 != v13), 0)) {
                                 v15 = v14;
                                 do {
                                     if (!sub_overflow_s8(0, *(uint8_t *)(v4 + (uint64_t)(v15 >> 4) * 1040 + (v15 & 0xf)))) {
@@ -242,7 +242,7 @@ void sub_145a906c0(struct s_145a906c0_0 *a1, uint32_t a2)
             v6 = v6 + 1040;
         } while (v4 != v6);
     }
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         sub_145507240(v1);
         return;
     }

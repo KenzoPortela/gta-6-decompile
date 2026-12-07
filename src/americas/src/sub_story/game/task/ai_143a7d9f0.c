@@ -22,7 +22,7 @@ void sub_143a7d9f0(struct s_143a7d9f0_0 *a1, struct s_143a7d9f0_1 *a2, struct s_
 
     v1 = (void *)a6;
     v2 = (struct s_143a7d9f0_37 *)a5;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return;
     }
     if ((v2->f0x18_32 & 0xf00000) != 0x500000) {
@@ -63,7 +63,7 @@ void sub_143a7d9f0(struct s_143a7d9f0_0 *a1, struct s_143a7d9f0_1 *a2, struct s_
     v24 = a4->f0xc8_32;
     v25 = (uint32_t)(((uint64_t)a3 - *(uint64_u *)(v20->f0x10_64 + ((uint32_t)v21 << 4))) >> 2) * 0xba2e8ba3 + *(uint32_u *)(v20->f0x18_64 + ((uint64_t)v21 << 2));
     v26 = *(uint32_u *)(a4->f0xe0_64 + 24);
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v27 = 0;
     } else {
         v27 = a1->f0x8_8 >> 7;

@@ -189,7 +189,7 @@ uint64_t sub_1446000e0(struct s_1446000e0_0 *a1)
     }
     a1->f0x30_64 = (uint64_t)&g_14671a010;
     v4 = (void *)a1->f0x38_64;
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         return (uint64_t)&g_14671a010;
     }
     return VCALL(v4, 0)(v4, 1);

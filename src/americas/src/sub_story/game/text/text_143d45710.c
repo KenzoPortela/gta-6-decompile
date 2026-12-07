@@ -26,7 +26,7 @@ int8_t sub_143d45710(void *a1, uint32_t a2)
             v8 = *(uint32_u *)((v7 == 0 ? (uint64_t)v7 : (uint64_t)v3 + v7) + 32);
             if (v8 == a2) {
                 v9 = v6;
-                if ((uint32_t)v9 > 1055) {
+                if (__builtin_expect(!!((uint32_t)v9 > 1055), 1)) {
                     return 0;
                 }
                 return (*(uint32_u *)(a1 + ((uint64_t)((uint32_t)v9 >> 5) << 2) + 976) >> ((uint32_t)v9 & 0x1f)) & 1;

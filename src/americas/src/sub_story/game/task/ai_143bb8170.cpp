@@ -245,7 +245,7 @@ void sub_143bb8490(struct class_146535210 *a1, struct s_143bb8490_1 *a2)
     }
     for (;;) {
     L_b16:
-        if (v8 == (uint32_t)v13) {
+        if (__builtin_expect(!!(v8 == (uint32_t)v13), 0)) {
             v20 = v8;
             break;
         }
@@ -332,7 +332,7 @@ uint64_t sub_143bb89a0(void)
     *(uint64_u *)((uint64_t)v3 + 0x117bd8) = 2000;
     *(uint64_u *)((uint64_t)v3 + 0x116c30) = 2000;
     v4 = v3->f0x14f24_32;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 1)) {
         v5 = ((struct s_143bb8d60_0 *)(((char *)((void *)v3)) + 0x14f30));
         v6 = (uint64_t)v4 * 528;
         do {

@@ -9,19 +9,19 @@
 
 void sub_14339dc60(uint32_t a1)
 {
-    if (*(uint32_u *)&g_14a95e644 == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14a95e644 == a1), 0)) {
         *(uint8_t *)&g_14a95e641 = *(uint8_t *)&g_14a95e640;
         *(uint32_u *)&g_14a95e644 = 0;
     }
-    if (*(uint32_u *)&g_14a95e660 == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14a95e660 == a1), 0)) {
         *(uint8_t *)&g_14a95e65d = *(uint8_t *)&g_14a95e65c;
         *(uint32_u *)&g_14a95e660 = 0;
     }
-    if (*(uint32_u *)&g_14a95e678 == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14a95e678 == a1), 0)) {
         *(uint32_u *)&g_14a95e674 = *(uint32_u *)&g_14a95e670;
         *(uint32_u *)&g_14a95e678 = 0;
     }
-    if (*(uint32_u *)&g_14a95e684 == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14a95e684 == a1), 0)) {
         *(uint32_u *)&g_14a95e680 = *(uint32_u *)&g_14a95e67c;
         *(uint32_u *)&g_14a95e684 = 0;
     }

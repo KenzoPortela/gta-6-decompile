@@ -10,7 +10,7 @@ void class_1463f1b30::vf1(uint64_t a2)
 {
     uint32_t v1;
 
-    if ((uint32_t)a2 == 32) {
+    if (__builtin_expect(!!((uint32_t)a2 == 32), 0)) {
         this->vt->vf13(this);
         v1 = *(uint32_u *)&g_1498f828c;
         a2 = (uint32_t)a2;

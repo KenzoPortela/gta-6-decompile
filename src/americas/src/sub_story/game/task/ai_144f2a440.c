@@ -15,12 +15,12 @@ int8_t sub_144f2a440(uint32_t a1, uint64_t a2)
     uint32_t v4;
     struct s_144f2a440_33 *v6;
 
-    if ((uint32_t)sub_144f2a4d0() <= a1) {
+    if (__builtin_expect(!!((uint32_t)sub_144f2a4d0() <= a1), 1)) {
         return 0;
     }
     v1 = *(uint64_u *)&g_149c3e078;
     v2 = *(uint8_t *)&g_149c3e0be;
-    if (v2 != 255) {
+    if (__builtin_expect(!!(v2 != 255), 0)) {
         v3 = *(uint64_u *)(*(uint64_u *)&g_149c3e070 + ((uint64_t)v2 << 3));
     } else {
         v3 = 0;
@@ -42,7 +42,7 @@ int32_t sub_144f2a4d0(void)
     int32_t v5;
 
     v1 = *(uint32_u *)&g_149c3e0b8;
-    if (*(uint64_u *)&g_149c3e090 != 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_149c3e090 != 0), 0)) {
         v2 = *(uint32_u *)&g_149c3e0b4;
         v3 = *(uint32_u *)&g_149c3e0b0;
         v4 = v1 - (v2 > v3 ? v2 : v3);

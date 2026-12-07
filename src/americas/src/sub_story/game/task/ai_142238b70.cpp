@@ -8,7 +8,7 @@ uint64_t class_1464eba00::vf10(uint64_t a2, uint64_t a3)
     uint64_t v1, v2;
 
     v1 = this->f0x18_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return v1;
     }
     v2 = this->f0x10_64;

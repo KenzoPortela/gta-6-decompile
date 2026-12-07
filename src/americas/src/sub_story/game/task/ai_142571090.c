@@ -11,7 +11,7 @@ int8_t sub_142571090(struct s_142571090_0 *a1, uint64_t a2)
     if (v1 < 1) {
         return 0;
     }
-    if (a1->f0x20_64 == a2) {
+    if (__builtin_expect(!!(a1->f0x20_64 == a2), 0)) {
         return 1;
     }
     v2 = (int64_t)v1 - 1;

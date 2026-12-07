@@ -80,7 +80,7 @@ int32_t class_1465163d0::vf7(uint64_t a2, uint64_t a3)
     uint32_t v2;
 
     v1 = this->f0xf0_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         ((fn_t)v1)(((uint64_t)this + 175) & 0xfffffffffffffff0, a2, ((char *)((void *)this)) + 8, a3);
@@ -104,8 +104,8 @@ void sub_1418a9540(struct s_1418a9540_0 *a1, void *a2, struct s_1418a9540_2 *a3,
     *(uint32_u *)&local_108[4] = 0x3f800000;
     *(uint128_t *)&local_108[16] = *(uint128_t *)a4;
     *(uint128_t *)&local_108[32] = *(uint128_t *)(((char *)(a4)) + 16);
-    *(uint128_t *)&local_108[192] = *(uint128_u *)a3;
     *(uint64_u *)&local_108[208] = a3->f0x10_64;
+    *(uint128_t *)&local_108[192] = *(uint128_u *)a3;
     *(uint32_u *)&local_108[60] = 0xffffffff;
     *(uint32_u *)&local_108[76] = 0xffffffff;
     *(uint32_u *)&local_108[92] = 0xffffffff;
@@ -115,7 +115,7 @@ void sub_1418a9540(struct s_1418a9540_0 *a1, void *a2, struct s_1418a9540_2 *a3,
     *(uint32_u *)&local_108[156] = 0xffffffff;
     *(uint32_u *)&local_108[172] = 0xffffffff;
     *(uint32_u *)&local_108[188] = 0xffffffff;
-    if (*(uint32_u *)&local_108[196] == 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&local_108[196] == 0), 0)) {
         sub_1419b4320(((struct s_140238170_32 *)(a1)), ((struct s_1419b4270_32 *)(local_108)));
     }
     v2 = a1->f0x294_32;

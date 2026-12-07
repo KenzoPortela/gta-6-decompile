@@ -18,7 +18,7 @@ uint64_t sub_1419cf6f0(uint32_t a1, int32_t a2)
 {
     uint64_t v1;
 
-    if (a1 > 3) {
+    if (__builtin_expect(!!(a1 > 3), 0)) {
         return (uint64_t)&g_149890f08;
     }
     v1 = a1;

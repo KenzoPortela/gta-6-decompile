@@ -12,8 +12,8 @@ uint64_t class_1466d7cc0::vf140()
     uint64_t v3;
     uint32_t v4;
 
-    v1 = (struct s_144b38420_32 *)this->f0x20_64;
     v2 = this->f0x68_32 == 0;
+    v1 = (struct s_144b38420_32 *)this->f0x20_64;
     if (((v1 == NULL) | v2) != 0) {
         v3 = (rax & 0xffffffffffffff00) | v2;
     } else {

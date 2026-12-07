@@ -12,7 +12,7 @@ void *sub_14266fce0(uint32_t a1)
     uint64_t v3;
 
     v1 = *(uint16_u *)&g_14aaf3f70;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return NULL;
     }
     v2 = *(ptr_u *)&g_14aaf3f68;

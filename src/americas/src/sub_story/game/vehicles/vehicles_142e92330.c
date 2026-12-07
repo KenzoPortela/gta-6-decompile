@@ -14,7 +14,7 @@ uint64_t sub_142e92330(struct s_142e92330_0 *a1)
     struct s_142e92330_33 *v9;
 
     v1 = a1->f0x0_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 0)) {
         return v1;
     }
     v2 = *(ptr_u *)&g_14abb6918;

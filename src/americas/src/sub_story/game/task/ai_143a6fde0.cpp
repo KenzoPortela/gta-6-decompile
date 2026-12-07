@@ -7,7 +7,7 @@
 
 uint64_t class_146526bc0::vf4()
 {
-    int32_t v1, v2;
+    uint32_t v1, v2;
     uint64_t v3, v5, v10, v14;
     uint32_t v4;
     void *v6, *v7, *v9, *v16;

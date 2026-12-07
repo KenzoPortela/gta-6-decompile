@@ -15,7 +15,7 @@ void *sub_14114ac30(struct s_14114ac30_0 *a1, uint64_t a2, uint32_t a3)
     struct s_14114ac30_33 *v2;
     struct s_14114ac30_34 *v3;
     uint64_t v4, v6, v8, v9;
-    uint16_t v5;
+    int16_t v5;
     void *v7, *v10, *v12;
     int64_t v11;
 
@@ -62,7 +62,7 @@ void *sub_14114ac30(struct s_14114ac30_0 *a1, uint64_t a2, uint32_t a3)
 void *sub_14114ace0(uint32_t a1)
 {
     struct s_14114ace0_32 *v1;
-    int32_t v2;
+    uint32_t v2;
     void *v3, *v4, *v12, *v13;
     uint64_t v5, v6, v14, v15;
     uint32_t v7, v8, v10, v11, v16;
@@ -75,7 +75,7 @@ void *sub_14114ace0(uint32_t a1)
     if (v1 == NULL) {
         return NULL;
     }
-    if (v1->f0x20_8 == 1 && v1->f0x21_8 != 1) {
+    if (__builtin_expect(!!(v1->f0x20_8 == 1 && v1->f0x21_8 != 1), 0)) {
         v2 = v1->f0x14_32 - 1;
         if (v2 < 0) {
             return NULL;
@@ -128,14 +128,14 @@ void *sub_14114ace0(uint32_t a1)
 void *sub_14114adb0(uint32_t a1)
 {
     struct s_14114adb0_32 *v1;
-    int32_t v2;
+    uint32_t v2;
     void *v3, *v4, *v12, *v13;
     uint64_t v5, v6, v14, v15;
     uint32_t v7, v8, v10, v11, v16;
     struct s_14114adb0_33 *v9;
 
     v1 = *(ptr_u *)&g_149fefb08;
-    if (((a1 == 0) | (v1 == NULL)) != 0) {
+    if (__builtin_expect(!!(((a1 == 0) | (v1 == NULL)) != 0), 1)) {
         return NULL;
     }
     if (v1->f0x20_8 == 1 && v1->f0x21_8 != 1) {
@@ -167,7 +167,7 @@ void *sub_14114adb0(uint32_t a1)
         return NULL;
     }
     v11 = v1->f0x14_32;
-    if (v11 == 0) {
+    if (__builtin_expect(!!(v11 == 0), 0)) {
         return NULL;
     }
     v12 = (void *)v1->f0x18_64;

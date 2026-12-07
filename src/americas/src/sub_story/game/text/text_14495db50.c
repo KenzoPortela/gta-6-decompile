@@ -53,8 +53,8 @@ void *sub_14495dce0(struct s_14495dce0_0 *a1)
     uint8_t local_38[32];
 
     v1 = (struct s_14495dce0_32 *)a1->f0x0_64;
-    v2 = *(uint64_u *)&g_14abce178;
     v3 = v1->f0x0_64;
+    v2 = *(uint64_u *)&g_14abce178;
     local_40 = v3;
     if (((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1) {
         v4 = *(uint64_u *)&g_14abce1e8;

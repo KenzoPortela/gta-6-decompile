@@ -80,7 +80,7 @@ void class_14647a550__vf3(uint64_t a1, struct s_145a90820_1 *a2, struct s_145a90
                             sub_141d245a0(((struct s_141d245a0_0 *)(a3)));
                             v11 = v10->f0x1e48_8;
                             v12 = (struct class_1463c9590 *)sub_14130ca10();
-                            if (v11 != 1) {
+                            if (__builtin_expect(!!(v11 != 1), 0)) {
                                 if (v12 == NULL) goto L_b16;
                                 v13 = (struct s_145a90820_36 *)v10->f0x1e18_64;
                                 v14 = ((char *)((void *)v10)) + 7712;
@@ -171,7 +171,7 @@ struct class_1463c9590 *class_1463c9590::ctor_2(struct s_1430bdd00_1 *a2, uint64
     }
     this->f0x2d8_64 = 0;
     this->f0x2e0_32 = 0x1ffff;
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         v3 = 0x1ffff;
     } else {
         v4 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abbe2e8));

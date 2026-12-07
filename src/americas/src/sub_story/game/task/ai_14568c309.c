@@ -22,8 +22,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     v2 = a2->f0x0_64;
     v3 = v1 < v2;
     v4 = a1->f0x8_64;
-    a1->f0x0_64 = v1 - v2;
     v5 = a2->f0x8_64;
+    a1->f0x0_64 = v1 - v2;
     v6 = sbb_borrow_u64(v4, v5, v3);
     v7 = a1->f0x10_64;
     a1->f0x8_64 = v4 - v5 - v3;
@@ -33,8 +33,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0x10_64 = v7 - v8 - v6;
     v11 = a2->f0x18_64;
     v12 = sbb_borrow_u64(v10, v11, v9);
-    v13 = a1->f0x20_64;
     a1->f0x18_64 = v10 - v11 - v9;
+    v13 = a1->f0x20_64;
     v14 = a2->f0x20_64;
     v15 = sbb_borrow_u64(v13, v14, v12);
     v16 = a1->f0x28_64;
@@ -49,8 +49,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0x30_64 = v19 - v20 - v18;
     v23 = a2->f0x38_64;
     v24 = sbb_borrow_u64(v22, v23, v21);
-    v25 = a1->f0x40_64;
     a1->f0x38_64 = v22 - v23 - v21;
+    v25 = a1->f0x40_64;
     v26 = a2->f0x40_64;
     v27 = sbb_borrow_u64(v25, v26, v24);
     v28 = a1->f0x48_64;
@@ -65,8 +65,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0x50_64 = v31 - v32 - v30;
     v35 = a2->f0x58_64;
     v36 = sbb_borrow_u64(v34, v35, v33);
-    v37 = a1->f0x60_64;
     a1->f0x58_64 = v34 - v35 - v33;
+    v37 = a1->f0x60_64;
     v38 = a2->f0x60_64;
     v39 = sbb_borrow_u64(v37, v38, v36);
     v40 = a1->f0x68_64;
@@ -81,8 +81,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0x70_64 = v43 - v44 - v42;
     v47 = a2->f0x78_64;
     v48 = sbb_borrow_u64(v46, v47, v45);
-    v49 = a1->f0x80_64;
     a1->f0x78_64 = v46 - v47 - v45;
+    v49 = a1->f0x80_64;
     v50 = a2->f0x80_64;
     v51 = sbb_borrow_u64(v49, v50, v48);
     v52 = a1->f0x88_64;
@@ -97,8 +97,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0x90_64 = v55 - v56 - v54;
     v59 = a2->f0x98_64;
     v60 = sbb_borrow_u64(v58, v59, v57);
-    v61 = a1->f0xa0_64;
     a1->f0x98_64 = v58 - v59 - v57;
+    v61 = a1->f0xa0_64;
     v62 = a2->f0xa0_64;
     v63 = sbb_borrow_u64(v61, v62, v60);
     v64 = a1->f0xa8_64;
@@ -113,8 +113,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0xb0_64 = v67 - v68 - v66;
     v71 = a2->f0xb8_64;
     v72 = sbb_borrow_u64(v70, v71, v69);
-    v73 = a1->f0xc0_64;
     a1->f0xb8_64 = v70 - v71 - v69;
+    v73 = a1->f0xc0_64;
     v74 = a2->f0xc0_64;
     v75 = sbb_borrow_u64(v73, v74, v72);
     v76 = a1->f0xc8_64;
@@ -129,8 +129,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0xd0_64 = v79 - v80 - v78;
     v83 = a2->f0xd8_64;
     v84 = sbb_borrow_u64(v82, v83, v81);
-    v85 = a1->f0xe0_64;
     a1->f0xd8_64 = v82 - v83 - v81;
+    v85 = a1->f0xe0_64;
     v86 = a2->f0xe0_64;
     v87 = sbb_borrow_u64(v85, v86, v84);
     v88 = a1->f0xe8_64;
@@ -145,8 +145,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0xf0_64 = v91 - v92 - v90;
     v95 = a2->f0xf8_64;
     v96 = sbb_borrow_u64(v94, v95, v93);
-    v97 = a1->f0x100_64;
     a1->f0xf8_64 = v94 - v95 - v93;
+    v97 = a1->f0x100_64;
     v98 = a2->f0x100_64;
     v99 = sbb_borrow_u64(v97, v98, v96);
     v100 = a1->f0x108_64;
@@ -161,8 +161,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0x110_64 = v103 - v104 - v102;
     v107 = a2->f0x118_64;
     v108 = sbb_borrow_u64(v106, v107, v105);
-    v109 = a1->f0x120_64;
     a1->f0x118_64 = v106 - v107 - v105;
+    v109 = a1->f0x120_64;
     v110 = a2->f0x120_64;
     v111 = sbb_borrow_u64(v109, v110, v108);
     v112 = a1->f0x128_64;
@@ -177,8 +177,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0x130_64 = v115 - v116 - v114;
     v119 = a2->f0x138_64;
     v120 = sbb_borrow_u64(v118, v119, v117);
-    v121 = a1->f0x140_64;
     a1->f0x138_64 = v118 - v119 - v117;
+    v121 = a1->f0x140_64;
     v122 = a2->f0x140_64;
     v123 = sbb_borrow_u64(v121, v122, v120);
     v124 = a1->f0x148_64;
@@ -193,8 +193,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0x150_64 = v127 - v128 - v126;
     v131 = a2->f0x158_64;
     v132 = sbb_borrow_u64(v130, v131, v129);
-    v133 = a1->f0x160_64;
     a1->f0x158_64 = v130 - v131 - v129;
+    v133 = a1->f0x160_64;
     v134 = a2->f0x160_64;
     v135 = sbb_borrow_u64(v133, v134, v132);
     v136 = a1->f0x168_64;
@@ -209,8 +209,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0x170_64 = v139 - v140 - v138;
     v143 = a2->f0x178_64;
     v144 = sbb_borrow_u64(v142, v143, v141);
-    v145 = a1->f0x180_64;
     a1->f0x178_64 = v142 - v143 - v141;
+    v145 = a1->f0x180_64;
     v146 = a2->f0x180_64;
     v147 = sbb_borrow_u64(v145, v146, v144);
     v148 = a1->f0x188_64;
@@ -225,8 +225,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0x190_64 = v151 - v152 - v150;
     v155 = a2->f0x198_64;
     v156 = sbb_borrow_u64(v154, v155, v153);
-    v157 = a1->f0x1a0_64;
     a1->f0x198_64 = v154 - v155 - v153;
+    v157 = a1->f0x1a0_64;
     v158 = a2->f0x1a0_64;
     v159 = sbb_borrow_u64(v157, v158, v156);
     v160 = a1->f0x1a8_64;
@@ -241,8 +241,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0x1b0_64 = v163 - v164 - v162;
     v167 = a2->f0x1b8_64;
     v168 = sbb_borrow_u64(v166, v167, v165);
-    v169 = a1->f0x1c0_64;
     a1->f0x1b8_64 = v166 - v167 - v165;
+    v169 = a1->f0x1c0_64;
     v170 = a2->f0x1c0_64;
     v171 = sbb_borrow_u64(v169, v170, v168);
     v172 = a1->f0x1c8_64;
@@ -257,8 +257,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0x1d0_64 = v175 - v176 - v174;
     v179 = a2->f0x1d8_64;
     v180 = sbb_borrow_u64(v178, v179, v177);
-    v181 = a1->f0x1e0_64;
     a1->f0x1d8_64 = v178 - v179 - v177;
+    v181 = a1->f0x1e0_64;
     v182 = a2->f0x1e0_64;
     v183 = sbb_borrow_u64(v181, v182, v180);
     v184 = a1->f0x1e8_64;
@@ -269,8 +269,8 @@ int8_t sub_14568c309(struct s_14568c309_0 *a1, struct s_14568c309_1 *a2)
     a1->f0x1e8_64 = v184 - v185 - v183;
     v188 = a2->f0x1f0_64;
     v189 = sbb_borrow_u64(v187, v188, v186);
-    v190 = a1->f0x1f8_64;
     a1->f0x1f0_64 = v187 - v188 - v186;
+    v190 = a1->f0x1f8_64;
     v191 = a2->f0x1f8_64;
     a1->f0x1f8_64 = v190 - v191 - v189;
     return (int64_t)-(int32_t)sbb_borrow_u64(v190, v191, v189);

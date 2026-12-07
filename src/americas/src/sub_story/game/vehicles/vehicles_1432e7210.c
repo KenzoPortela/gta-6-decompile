@@ -12,7 +12,7 @@ void sub_1432e7210(uint32_t a1)
     void *v3, *v4, *v14;
     uint64_t v5, v6, v10;
     struct s_1432e7210_33 *v8;
-    int32_t v9;
+    uint32_t v9;
 
     v1 = *(ptr_u *)&g_14a922f18;
     if (((a1 == 0) | (v1 == NULL)) != 0) {

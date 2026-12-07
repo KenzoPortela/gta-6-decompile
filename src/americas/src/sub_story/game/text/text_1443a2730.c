@@ -94,8 +94,8 @@ int32_t sub_1443a2800(struct s_1443a2800_0 *a1)
     *(v256_u *)v1 = v256(0, 0, 0, 0);
     *(v256_u *)((void *)v1 + 24) = v256(0, 0, 0, 0);
     v1->f0x0_64 = sub_145925880();
-    v1->f0x8_64 = (uint64_t)&g_1474517c8;
     v1->f0x10_64 = (uint64_t)sub_1443a2a00;
+    v1->f0x8_64 = (uint64_t)&g_1474517c8;
     *(uint32_u *)&g_1474523c8 = 0;
     *(uint32_u *)&g_147452800 = 0;
     *(uint16_u *)&g_147452400 = 0;
@@ -139,7 +139,7 @@ int32_t sub_1443a2800(struct s_1443a2800_0 *a1)
     *(uint32_u *)(v3 - 8) = v15;
     *(uint32_u *)(v3 - 16) = v16;
     v18 = sub_1455dfdf0(v17, v4, v8, v12, __unset(stack_28), __unset(stack_30));
-    if ((int32_t)v18 < 0) {
+    if (__builtin_expect(!!((int32_t)v18 < 0), 0)) {
         sub_1443a2a30(&g_1474517c8);
         *(uint32_u *)&g_147452800 = 3;
         v18 = (uint32_t)v18;

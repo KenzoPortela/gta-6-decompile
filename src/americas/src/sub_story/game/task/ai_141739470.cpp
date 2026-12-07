@@ -53,7 +53,7 @@ int32_t class_1463d0f20__vf1(uint64_t a1, uint32_t a2)
 
 void *sub_141739540(struct s_141739540_0 *a1, uint32_t a2, struct s_141739540_2 *a3, struct s_141739540_3 *a4)
 {
-    uint32_t v1, v2, v5, v6, v7, v9, v10, v12, v13, v15;
+    int32_t v1, v2, v5, v6, v7, v9, v10, v12, v13, v15;
     struct class_1461d1f90 *v3;
     uint64_t v4, v11, v18, v19;
     void *v8, *v14, *v17, *v20;
@@ -115,7 +115,7 @@ void *sub_141739540(struct s_141739540_0 *a1, uint32_t a2, struct s_141739540_2 
         v3 = NULL;
     }
 L_b2:
-    if (a3 == NULL || v3 != NULL) {
+    if (__builtin_expect(!!(a3 == NULL || v3 != NULL), 1)) {
         return (void *)v3;
     }
     v16 = a3->f0x8_16;
@@ -171,7 +171,7 @@ int32_t sub_141739710(struct s_141739710_0 *a1, uint64_t a2)
             v6 = v6 - 12;
         } while (v6 != 0);
     }
-    if (v2 == a1->f0xe0_32) {
+    if (__builtin_expect(!!(v2 == a1->f0xe0_32), 0)) {
         v8 = v2 >> 1;
         v9 = (v2 > 1 ? v8 : 1) + v2;
         v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, ((uint64_t)v9 << 2) + ((uint64_t)v9 << 3), (uint8_t)v8);

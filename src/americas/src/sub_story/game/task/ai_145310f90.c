@@ -27,7 +27,7 @@ uint64_t sub_145310f90(void *a1, struct s_145310f90_1 *a2)
     }
     v2 = a2->f0x10_32;
     v3 = (uint64_t)v2 & 0x1ffff;
-    if (v3 == 0x1ffff) {
+    if (__builtin_expect(!!(v3 == 0x1ffff), 0)) {
         return *(uint64_u *)v1;
     }
     v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));

@@ -50,7 +50,7 @@ uint64_t sub_141897510(struct class_14662c020 *a1, struct s_141897510_1 *a2)
 
     v1 = ((char *)((void *)a2)) + 20;
     v2 = sub_144da31b0(((struct s_140837590_37 *)(v1)));
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return v2;
     }
     if (a2->f0x25_8 == 0) {
@@ -72,7 +72,7 @@ uint64_t sub_141897510(struct class_14662c020 *a1, struct s_141897510_1 *a2)
     *(uint32_u *)local_88 = 0x3f800000;
     *(uint32_u *)&local_88[20] = 0x3f800000;
     *(uint32_u *)&local_88[40] = 0x3f800000;
-    if (a2->f0x20_32 != -1) {
+    if (__builtin_expect(!!(a2->f0x20_32 != -1), 0)) {
         v7 = (void *)sub_140007d70(((struct class_1465fb480 *)(a1->f0x40_64)));
         VCALL(v7, 27)(v7, a2->f0x20_32, local_88);
     }

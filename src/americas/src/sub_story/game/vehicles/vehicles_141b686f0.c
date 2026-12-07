@@ -6,7 +6,7 @@
 
 int8_t sub_141b686f0(struct s_141b686f0_0 *a1)
 {
-    if ((a1->f0x160_8 & 0x10) == 0) {
+    if (__builtin_expect(!!((a1->f0x160_8 & 0x10) == 0), 0)) {
         return sub_1447675a0(a1->f0x1a8_8, a1->f0x1e0_32);
     }
     return 1;

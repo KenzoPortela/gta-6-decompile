@@ -39,8 +39,8 @@ int32_t sub_144f9c280(struct s_144f9c280_0 *a1, void *a2, struct s_144f9c280_2 *
         } while (v2 != v10);
         v14 = (uint32_t)(v4 - 1);
         if ((int32_t)v4 > 1) {
-            a4 = (uint32_t)a4 + 1;
             a2 = a2 + 8;
+            a4 = (uint32_t)a4 + 1;
             v4 = v14;
         } else {
             break;

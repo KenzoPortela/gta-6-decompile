@@ -8,12 +8,12 @@
 
 uint64_t sub_1433c6a50(struct s_1433c6a50_0 *a1)
 {
-    uint32_t v1, v3, v4, v5, v7;
+    int32_t v1, v3, v4, v5, v7;
     struct s_1433c6a50_32 *v2;
     uint64_t v6;
 
     v1 = a1->f0x0_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 0)) {
         return v1;
     }
     v2 = *(ptr_u *)&g_14ab56668;

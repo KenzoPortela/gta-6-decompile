@@ -18,7 +18,7 @@ void sub_1423644f0(struct s_1423644f0_0 *a1)
 {
     uint64_t v1, v2, v3, v6, v10, v12;
     struct s_1423644f0_32 *v4;
-    uint32_t v5, v7, v8, v9, v11;
+    int32_t v5, v7, v8, v9, v11;
     bool v13;
     uint8_t local_30[12];
 
@@ -45,8 +45,8 @@ void sub_1423644f0(struct s_1423644f0_0 *a1)
     v7 = ((*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & 0x7f000000) | v5) + 0x1000000;
     v8 = (v7 & 0x7f000000) != 0 ? v7 : (v5 & 0xffffff) | 0x1000000;
     v9 = atomic_add32((uint64_t)&v4->f0x10_32, 0xffffffff);
-    v10 = v8 & 0xffffff;
     v11 = v8 & 0x7f000000;
+    v10 = v8 & 0xffffff;
     for (;;) {
         *(uint32_u *)(v4->f0x28_64 + (v10 << 2)) = ((uint32_t)v6 & 0xffffff) | v11;
         v12 = atomic_cas64((uint64_t)&v4->f0x20_64, v6, ((v6 & 0xffffffff00000000) | v10) + 0x100000000);
@@ -101,7 +101,7 @@ void sub_142364620(uint32_t a1)
                         goto L_b19;
                     }
                     v17 = v2 << 4;
-                    if (v16 == v17) {
+                    if (__builtin_expect(!!(v16 == v17), 1)) {
                         v4 = v16;
                         v3 = v16;
                         goto L_b19;
@@ -174,7 +174,7 @@ void sub_1423647a0(uint32_t a1)
         v10 = *(uint128_t *)v8;
         v11 = movemask8x16(v_select8x16(v10, v_neg8x16(v10), v10) & v_ne8x16(v10, 0));
         v12 = v11 == 0 ? 16 : ctz32(v11);
-        if (v2 != v4) {
+        if (__builtin_expect(!!(v2 != v4), 0)) {
             if (v12 == 0) break;
             v13 = v9;
             v14 = 0;

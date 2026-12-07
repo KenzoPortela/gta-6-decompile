@@ -18,7 +18,7 @@ int32_t class_146261810__vf21(uint64_t a1, struct s_1426cecf0_1 *a2)
         v3 = sub_1450e52e0(v1 + 16, 24);
         if ((uint32_t)v3 != 0) {
             v4 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v3, 24);
-            if ((uint32_t)v4 < *(uint32_u *)&g_1477b43e4) {
+            if (__builtin_expect(!!((uint32_t)v4 < *(uint32_u *)&g_1477b43e4), 0)) {
                 v2 = 0;
             }
         }

@@ -11,7 +11,7 @@ void sub_143a89ca0(void *a1, uint32_t a2)
 
     v1 = 0;
     for (;;) {
-        if (*(uint32_u *)(g_1491cc970 + v1) == a2) {
+        if (__builtin_expect(!!(*(uint32_u *)(g_1491cc970 + v1) == a2), 0)) {
             v2 = *(uint16_u *)(g_1491cc974 + v1);
             break;
         }

@@ -23,7 +23,7 @@ uint64_t sub_141acb730(struct s_1400ff260_0 *a1, uint16_t a2, struct s_141acb730
     for (;;) {
         if (*(uint32_u *)(v2 + (v3 << 2)) == a4) break;
         v3 = v3 + 1;
-        if (v1 == v3) {
+        if (__builtin_expect(!!(v1 == v3), 1)) {
             return 0;
         }
     }

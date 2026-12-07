@@ -44,7 +44,7 @@ void sub_1423739d0(struct s_1423739d0_0 *a1, struct s_1423739d0_1 *a2, uint8_t a
     *(v256_u *)((void *)a2 + 280) = *(v256_u *)(v9 + 648);
     *(v256_u *)((void *)a2 + 248) = v11;
     *(v256_u *)((void *)a2 + 216) = v10;
-    if (a1->f0x8198_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x8198_8 == 1), 0)) {
         a2->f0x4_32 = 1;
         v12 = 3;
     } else {

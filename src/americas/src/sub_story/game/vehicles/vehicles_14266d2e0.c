@@ -38,7 +38,7 @@ void sub_14266d2e0(void *a1, struct s_14266d2e0_1 *a2)
             v10 = v9 + ((uint64_t)v8 << 2);
             do {
                 v11 = a2->f0x40_32;
-                if (v11 == 0) {
+                if (__builtin_expect(!!(v11 == 0), 0)) {
                     v12 = 0;
                     v13 = 0;
                 } else {

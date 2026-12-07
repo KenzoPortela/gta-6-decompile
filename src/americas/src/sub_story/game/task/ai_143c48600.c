@@ -12,7 +12,7 @@ float sub_143c48600(struct s_143c48600_0 *a1, float a2)
 
     v1 = a1->f0x20_f32;
     v2 = a1->f0x24_f32;
-    if (v2 == v1) {
+    if (__builtin_expect(!!(v2 == v1), 0)) {
         return v2;
     }
     v3 = (struct s_143c48600_32 *)a1->f0x8_64;

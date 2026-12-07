@@ -11,7 +11,7 @@ int8_t sub_144ff7310(struct s_144ff7310_0 *a1)
 
 int8_t sub_144ff7320(uint32_t a1)
 {
-    if ((a1 & 0x3e0000) != 0x40000 || *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 7) << 1)) == 0xffff) {
+    if (__builtin_expect(!!((a1 & 0x3e0000) != 0x40000 || *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 7) << 1)) == 0xffff), 1)) {
         return 0;
     }
     return *(uint64_u *)(*(uint64_u *)&g_14abbe000 + 112) != 0;

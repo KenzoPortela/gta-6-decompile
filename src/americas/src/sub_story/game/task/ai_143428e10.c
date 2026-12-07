@@ -28,7 +28,7 @@ void sub_143428e10(struct s_143428e10_0 *a1, float a2)
         do {
             v9 = v3 + (uint64_t)v6 * 20;
             v10 = *(uint32_u *)(v9 + 8);
-            if (v10 <= v1) {
+            if (__builtin_expect(!!(v10 <= v1), 0)) {
                 v11 = v10 + *(uint32_u *)(v9 + 12);
                 v12 = *(uint32_u *)(v9 + 16);
                 if (v11 + v12 >= v1) {

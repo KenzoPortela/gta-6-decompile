@@ -177,7 +177,7 @@ void sub_1409cab30(struct s_1409cab30_0 *a1)
     v1 = a1->f0x18_16;
     v2 = (struct s_141d4f830_0 *)a1->f0x10_64;
     v3 = sub_1409cabd0(v2, v1);
-    if ((int32_t)v3 <= -1) {
+    if (__builtin_expect(!!((int32_t)v3 <= -1), 1)) {
         return;
     }
     if (a1->f0x8_8 != 1) {
@@ -241,7 +241,7 @@ void sub_1409cac00(struct s_1409cac00_0 *a1)
 
     v1 = a1->f0x3b8_16;
     v2 = a1->f0x3c8_16;
-    if (v2 != v1) {
+    if (__builtin_expect(!!(v2 != v1), 0)) {
         if (a1->f0x3ca_16 < v1) {
             sub_144add050((void *)a1 + 960, v1, v2);
             xmm4 = __clobbered_xmm4;
@@ -259,7 +259,7 @@ void sub_1409cac00(struct s_1409cac00_0 *a1)
         }
     }
     v5 = a1->f0x3d8_16;
-    if (v5 == v1) {
+    if (__builtin_expect(!!(v5 == v1), 1)) {
         return;
     }
     if (a1->f0x3da_16 < v1) {

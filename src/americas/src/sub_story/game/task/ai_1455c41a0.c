@@ -10,7 +10,7 @@ int8_t sub_1455c41a0(struct s_1455c41a0_0 *a1, void *a2)
     uint8_t v3;
 
     v1 = a1->f0x680_64;
-    if (!((v1 >> 37) & 1)) {
+    if (__builtin_expect(!!(!((v1 >> 37) & 1)), 1)) {
         return 0;
     }
     v2 = *(uint32_u *)(*(uint64_u *)((uint64_t)a2 + 0x1da6e8) + 220);

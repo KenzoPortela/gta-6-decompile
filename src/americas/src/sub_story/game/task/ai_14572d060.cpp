@@ -8,10 +8,10 @@ struct s_140196350_32 *class_14639e980::vf8(struct s_140196350_32 *a2, uint32_t 
 {
     uint32_t v1, v2;
 
-    if (this->f0x18_16 > a3) {
+    if (__builtin_expect(!!(this->f0x18_16 > a3), 1)) {
         v1 = *(uint32_u *)(this->f0x10_64 + ((uint64_t)a3 << 2));
-        a2->f0x4_32 = 1;
         a2->f0x0_32 = v1;
+        a2->f0x4_32 = 1;
         return a2;
     }
     if (this->f0x28_16 <= a3) {

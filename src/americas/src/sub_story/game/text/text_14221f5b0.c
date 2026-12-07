@@ -13,17 +13,17 @@ int32_t sub_14221f5b0(void *a1)
     }
     v1 = *(uint8_t *)a1;
     v2 = v1;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     v3 = 0;
     do {
-        if ((int8_t)v2 >= 0) {
+        if (__builtin_expect(!!((int8_t)v2 >= 0), 1)) {
             v4 = 1;
             goto continue_b4;
         }
         v5 = v2;
-        if ((v5 & 0xffffffe0) != 192) {
+        if (__builtin_expect(!!((v5 & 0xffffffe0) != 192), 1)) {
             if ((v5 & 0xfffffff0) != 224) {
                 v6 = v5 & 0xfffffff8;
                 if (v6 != 240) {

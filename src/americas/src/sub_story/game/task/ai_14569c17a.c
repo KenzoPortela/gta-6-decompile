@@ -13,8 +13,8 @@ void sub_14569c17a(struct s_14569c17a_0 *a1, struct s_14569c17a_1 *a2, struct s_
         v90, v91, v92, v94, v95, v96, v97, v98, v100, v101, v102, v103;
     bool v9, v15, v23, v30, v36, v44, v51, v58, v64, v72, v79, v85, v93, v99;
 
-    v1 = a3->f0x0_64;
     v2 = a2->f0x0_64;
+    v1 = a3->f0x0_64;
     v3 = mulhi_u64(v1, v2);
     v4 = a3->f0x8_64;
     v5 = a2->f0x0_64;
@@ -122,7 +122,7 @@ void sub_14569c17a(struct s_14569c17a_0 *a1, struct s_14569c17a_1 *a2, struct s_
     a1->f0x38_64 = adc_carry_u64(v87, v91, v93) + (uint64_t)adc_carry_u64(v94, v98, v99) + mulhi_u64(v101, v102) + add_carry_u64(v100, v103);
     a1->f0x0_64 = v1 * v2;
     a1->f0x8_64 = v8 + v13;
-    a1->f0x10_64 = v29 + v34;
     a1->f0x18_64 = v57 + v62;
+    a1->f0x10_64 = v29 + v34;
     return;
 }

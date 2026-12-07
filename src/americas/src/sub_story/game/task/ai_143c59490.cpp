@@ -93,7 +93,7 @@ void sub_143c59540(void)
 uint64_t sub_143c59580(void)
 {
     *(ptr_u *)&g_1492db028 = (void *)&g_146186898;
-    if (*(int32_u *)&g_14999f018 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_14999f018 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_14999f018);
         if (*(uint32_u *)&g_14999f018 == -1) {
             sub_141b505a0(((struct s_141b505a0_0 *)(&g_14999eff0)));

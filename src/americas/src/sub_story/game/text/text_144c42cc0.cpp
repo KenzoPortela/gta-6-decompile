@@ -92,7 +92,7 @@ void class_146708690::vf6()
 {
     uint64_t v1;
 
-    if (this->f0x8_64 == 0) {
+    if (__builtin_expect(!!(this->f0x8_64 == 0), 0)) {
         v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146dd86d8)))));
         this->vt->vf1(this, v1, 1); return;
     }
@@ -270,8 +270,8 @@ void class_146708690::vf19(struct class_146707380 *a2, uint32_t a3)
             v27 = NULL;
         }
         if (*(uint32_u *)(this->f0x8_64 + 16) != 1) {
-            v28 = *(uint128_t *)local_218;
             local_e8 = 0;
+            v28 = *(uint128_t *)local_218;
             local_f8 = 0;
             local_118 = v20;
             local_108 = v28;

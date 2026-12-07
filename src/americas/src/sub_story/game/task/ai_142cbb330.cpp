@@ -52,8 +52,8 @@ struct class_146351d00 *class_146351d00::vf4()
         v3->f0xc_32 = 0;
         v4 = v2->f0xc_32;
         if (v4 != 0) {
-            v5 = (void *)v2->f0x10_64;
             v6 = (uint64_t)v4 << 2;
+            v5 = (void *)v2->f0x10_64;
             if (v3->f0x8_32 < v4) {
                 v7 = v3->f0x10_64;
                 if (v7 != 0) {
@@ -76,8 +76,8 @@ struct class_146351d00 *class_146351d00::vf4()
         if (v9 == 0) {
             return v1;
         }
-        v10 = (void *)v2->f0x20_64;
         v11 = (uint64_t)v9 << 2;
+        v10 = (void *)v2->f0x20_64;
         if (v3->f0x18_32 < v9) {
             v12 = v3->f0x20_64;
             if (v12 != 0) {

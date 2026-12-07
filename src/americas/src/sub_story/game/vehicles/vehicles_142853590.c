@@ -12,7 +12,7 @@ void sub_142853590(uint32_t a1)
     if (v1 == NULL) {
         return;
     }
-    if (v1->f0x190_8 == 0 && v1->f0x191_8 == 0) {
+    if (__builtin_expect(!!(v1->f0x190_8 == 0 && v1->f0x191_8 == 0), 1)) {
         if (v1->f0x194_32 != a1) {
             v1->f0x194_32 = a1;
             v1->f0x180_64 = 0;

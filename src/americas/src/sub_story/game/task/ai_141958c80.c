@@ -94,7 +94,7 @@ break_b11:
         v32 = (void *)(v29 + (v31 << 3));
         v33 = *(uint32_u *)v32 & 0x3fffff;
         v34 = v33 == 0x3fffff;
-        if (((v2 == v33) & (v33 != 0x3fffff)) == 0) {
+        if (__builtin_expect(!!(((v2 == v33) & (v33 != 0x3fffff)) == 0), 0)) {
             while ((v34 & 1) == 0) {
                 v31 = (uint32_t)(((uint64_t)v32 - v29 + 8) >> 3) & v30;
                 v32 = (void *)(v29 + (v31 << 3));
@@ -176,7 +176,7 @@ void sub_141958fa0(uint32_t a1, void *a2, void *a3, uint32_t a4)
     v5 = ((v4 >> 16) ^ v4) & v2;
     v6 = *(uint32_u *)(a2 + (v5 << 3));
     v7 = v6 != 0;
-    if (((v6 == a4) | (v6 == 0)) == 0) {
+    if (__builtin_expect(!!(((v6 == a4) | (v6 == 0)) == 0), 0)) {
         v8 = a2 + 8;
         for (;;) {
             v5 = (uint32_t)(((uint64_t)v8 + (v5 << 3) - (uint64_t)a2) >> 3) & v2;
@@ -220,8 +220,8 @@ void sub_141959040(struct s_141959040_0 *a1, void *a2)
         } else {
             *(uint32_u *)a2 = v8;
             sub_144fefc00(a2 + 4, v3 + 4);
-            v15 = a1->f0x0_32;
             v1 = a1->f0x8_64;
+            v15 = a1->f0x0_32;
             v14 = v15 - 1;
             v7 = v15;
             a2 = v3;
@@ -240,7 +240,7 @@ void sub_141959040(struct s_141959040_0 *a1, void *a2)
 
 void *sub_141959160(uint32_t a1, void *a2, uint32_t a3)
 {
-    uint32_t v1, v2, v3, v4, v6, v7, v8;
+    int32_t v1, v2, v3, v4, v6, v7, v8;
     void *v5;
 
     if (a1 == 0) {
@@ -270,7 +270,7 @@ void *sub_141959160(uint32_t a1, void *a2, uint32_t a3)
 void sub_1419591f0(struct s_1419591f0_0 *a1, uint32_t a2)
 {
     void *v1, *v23, *v24, *v32, *v33;
-    uint32_t v2, v3, v25, v26, v28, v29, v30;
+    int32_t v2, v3, v25, v26, v28, v29, v30;
     uint64_t v4, v6, v11, v14, v15, v17, v19, v20, v27, v31;
     uint128_t v5, v9;
     v256_t v7, v8, v10, v12, v13, v16, v18, v21, v22;
@@ -280,8 +280,8 @@ void sub_1419591f0(struct s_1419591f0_0 *a1, uint32_t a2)
     v3 = a2 > 32 ? a2 : 32;
     v4 = sub_144d9c140(4, (uint64_t)v3 << 3);
     v5 = v_eq32x4(__clobbered_xmm4, __clobbered_xmm4);
-    a1->f0x8_64 = v4;
     a1->f0x0_32 = v3;
+    a1->f0x8_64 = v4;
     v6 = ((uint64_t)v3 + 7) & 0xfffffffffffffff8;
     v7 = zext256_64((uint64_t)v3 - 1);
     v8 = v_shuffle64x4(v7, v7, 0, 0, 0, 0);

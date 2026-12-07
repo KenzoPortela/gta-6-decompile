@@ -32,8 +32,8 @@ void sub_145693005(struct s_145693005_0 *a1, struct s_145693005_1 *a2, uint64_t 
 
     v1 = a2->f0x0_64;
     v2 = mulhi_u64(a3, v1);
-    a1->f0x0_64 = a3 * v1;
     v3 = a2->f0x8_64;
+    a1->f0x0_64 = a3 * v1;
     v4 = a3 * v3;
     v5 = mulhi_u64(a3, v3);
     v6 = add_carry_u64(v2, v4);

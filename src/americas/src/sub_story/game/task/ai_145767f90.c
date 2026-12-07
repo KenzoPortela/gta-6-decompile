@@ -14,11 +14,11 @@ void sub_145767f90(struct s_145767f90_0 *a1, struct s_145767f90_1 *a2, struct s_
     if (v1 != a2->f0x8_32 || v1 != a3->f0x8_32) {
         return;
     }
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 1)) {
         v2 = a1->f0xc_32;
         v3 = a2->f0xc_32;
-        if (v2 >= v3) {
-            if (v2 == v3) {
+        if (__builtin_expect(!!(v2 >= v3), 1)) {
+            if (__builtin_expect(!!(v2 == v3), 0)) {
                 if (a2->f0x0_f32 > a1->f0x0_f32) goto L_b6;
             }
             v4 = a3->f0xc_32;
@@ -28,11 +28,11 @@ void sub_145767f90(struct s_145767f90_0 *a1, struct s_145767f90_1 *a2, struct s_
                 }
                 v5 = a3->f0x0_f32;
             } else {
-                if (v2 != v4 || (void *)a3 == a1) {
+                if (__builtin_expect(!!(v2 != v4 || (void *)a3 == a1), 0)) {
                     return;
                 }
                 v5 = a3->f0x0_f32;
-                if (!(a1->f0x0_f32 > v5)) {
+                if (__builtin_expect(!!(!(a1->f0x0_f32 > v5)), 1)) {
                     return;
                 }
             }
@@ -62,16 +62,16 @@ void sub_145767f90(struct s_145767f90_0 *a1, struct s_145767f90_1 *a2, struct s_
         if (!(v7 > v9)) {
             return;
         }
-        a1->f0x0_f32 = v9;
         a1->f0x4_32 = a3->f0x4_32;
+        a1->f0x0_f32 = v9;
         v10 = a3->f0xc_32;
     } else {
         if ((void *)a2 == a1) {
             return;
         }
         a1->f0x0_f32 = v8;
-        a1->f0x4_32 = a2->f0x4_32;
         v10 = a2->f0xc_32;
+        a1->f0x4_32 = a2->f0x4_32;
     }
     a1->f0xc_32 = v10;
     return;

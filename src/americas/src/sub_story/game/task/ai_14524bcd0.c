@@ -32,13 +32,13 @@ void sub_14524bcd0(struct s_14524bcd0_0 *a1)
     }
     v5 = *(uint8_t *)&g_149e2fec8;
     v6 = (struct s_14524bcd0_33 *)v1->f0x8_64;
-    if ((v2 & 0xc) == 8) {
+    if (__builtin_expect(!!((v2 & 0xc) == 8), 0)) {
         if (((uint8_t)v2 & 2) != 0) {
             a1->f0x60_32 = v4;
             return;
         }
         v7 = v6->f0x10_16;
-        if (((v7 == 0) | v5) != 0) {
+        if (__builtin_expect(!!(((v7 == 0) | v5) != 0), 0)) {
             v8 = 1.0f;
         } else {
             v8 = f32_min_x86(1.0f, *(float_u *)&g_14abbef4c * 999.99994f / (float)(int32_t)(uint32_t)v7 + a1->f0x5c_f32);

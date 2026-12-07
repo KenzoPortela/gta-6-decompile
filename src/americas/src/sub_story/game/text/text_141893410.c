@@ -21,7 +21,7 @@ void sub_141893410(void *a1, struct s_141893410_1 *a2)
     *(uint64_u *)(v2 + 8) = 0xff7fffffff7fffff;
     sub_1418934c0(v1, a1 + 240, a1 + 272);
     if (a2 != NULL) {
-        if (((uint8_t)movemask32x4(v_fcmp_ole32x4(*(uint128_t *)v1, *(uint128_u *)v2)) & 7) != 7) {
+        if (__builtin_expect(!!(((uint8_t)movemask32x4(v_fcmp_ole32x4(*(uint128_t *)v1, *(uint128_u *)v2)) & 7) != 7), 1)) {
             v3 = a2->f0x10_64;
             v4 = (struct s_1418934c0_2 *)sub_14036b6c0(v3);
             sub_1418934c0(v1, sub_1403744e0(v3), v4); return;

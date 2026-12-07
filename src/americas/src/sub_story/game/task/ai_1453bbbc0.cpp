@@ -13,10 +13,10 @@ int8_t class_1463cd210::sub_1453bbbc0(uint64_t a2, void *a3, void *a4)
     uint16_t v5, v13;
     void *v7, *v16;
     uint8_t v8, v15;
-    int32_t v9, v17;
+    uint32_t v9, v17;
     struct s_1453bbbc0_33 *v11;
 
-    if (this->f0x1640_32 != 0) {
+    if (__builtin_expect(!!(this->f0x1640_32 != 0), 1)) {
         return 0;
     }
     if (this->f0x161a_8 != 1) {
@@ -31,14 +31,14 @@ int8_t class_1463cd210::sub_1453bbbc0(uint64_t a2, void *a3, void *a4)
             v4 = v1 >> 16;
             v5 = v3->f0x8_16;
             v6 = (rdi & 0xffffffffffffff00) | (uint8_t)(v3->f0x48_16 != 0);
-            if (v5 == 0) {
+            if (__builtin_expect(!!(v5 == 0), 0)) {
                 rbx = v6;
             } else {
                 rbx = (rbx & 0xffffffffffffff00) | 1;
             }
-            if (v4 < v5 && (uint8_t)rbx != 0) {
+            if (__builtin_expect(!!(v4 < v5 && (uint8_t)rbx != 0), 1)) {
                 v7 = (void *)v3->f0x0_64;
-                if (v7 != NULL && *(uint8_t *)(((char *)(v7)) + (uint64_t)v4 * 52 + 44) > 2) {
+                if (__builtin_expect(!!(v7 != NULL && *(uint8_t *)(((char *)(v7)) + (uint64_t)v4 * 52 + 44) > 2), 0)) {
                     v8 = 0;
                     goto L_b22;
                 }

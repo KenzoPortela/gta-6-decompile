@@ -168,8 +168,8 @@ void sub_14223cb30(struct s_14223cb30_0 *a1, uint32_t a2, struct s_14223cb30_2 *
             v4 = *(uint64_u *)local_38;
             *(ptr_u *)local_50 = local_f8;
             *(ptr_u *)&local_50[8] = &local_78;
-            *(uint64_u *)&local_50[16] = 0x400000002;
             v5 = a3->f0x50_64;
+            *(uint64_u *)&local_50[16] = 0x400000002;
             if (v5 != 0) {
                 ((fn_t)v5)(((uint64_t)a3 + 15) & 0xfffffffffffffff0, local_50, v1, a4, v3, v4);
             }
@@ -216,7 +216,7 @@ void sub_14223cd30(void)
     uint64_t v3, v4;
 
     v1 = *(uint32_u *)&g_147453bac;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(ptr_u *)&g_147453bb0;
         v3 = (uint64_t)v1 << 2;
         v4 = 0;

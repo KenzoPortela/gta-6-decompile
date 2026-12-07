@@ -55,8 +55,8 @@ void sub_145af7ed0(void)
     v6 = v_eq32x8(v5, v5);
     *(uint8_t *)&g_149dd8f65 = 1;
     *(uint64_u *)&g_149dd8f70 = 64;
-    *(uint64_u *)&g_149de8380 = 16;
     *(uint64_u *)&g_149de8790 = 32;
+    *(uint64_u *)&g_149de8380 = 16;
     *(uint64_u *)&g_149de9fa0 = 16;
     *(uint64_u *)&g_149dea5b0 = 16;
     *(uint64_u *)&g_149deb2c0 = 16;

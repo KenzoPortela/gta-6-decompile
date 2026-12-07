@@ -81,7 +81,7 @@ void sub_141aea9e0(int32_t a1, struct s_141aea9e0_1 *a2)
 {
     uint64_t v1, v2;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = *(uint64_u *)&g_146df5b88;
         v2 = (uint64_t)(uint32_t)v1 * 0x5cdcfaa7 + (v1 >> 32);
         *(uint64_u *)&g_146df5b88 = v2;
@@ -103,7 +103,7 @@ void sub_141aeaa30(struct class_1465c4300 *a1)
 
     v1 = *(float_u *)(a1->f0x8_64 + 36);
     v2 = f32_unordered(v1, 0.0f);
-    if (!f32_lessgreater(v1, 0.0f) && !v2) {
+    if (__builtin_expect(!!(!f32_lessgreater(v1, 0.0f) && !v2), 1)) {
         return;
     }
     v3 = (struct s_141aeaa30_33 *)a1->f0x10_64;
@@ -137,7 +137,7 @@ void sub_141aeaad0(struct class_1465c4300 *a1)
     struct s_1450e1b40_0 *v9;
     struct s_1450e1b40_1 *v10;
     struct s_141aeaad0_35 *v11;
-    uint16_t v12, v25;
+    int16_t v12, v25;
     struct s_141aeaad0_36 *v13, *v15;
     struct s_141aeaad0_37 *v19;
     struct s_141aeaad0_38 *v21;

@@ -43,7 +43,7 @@ uint64_t sub_141090f40(struct s_141090f40_0 *a1)
     v9 = v8 + (uint32_t)(uint64_t)v2 * v3->f0x8_32;
     v10 = *(ptr_u *)v9;
     v11 = a1->f0x8_32;
-    if ((v11 & 6) == 0) {
+    if (__builtin_expect(!!((v11 & 6) == 0), 0)) {
         v2 = (void *)VTCALL(v10, 45)(v9, 1, v7, v5);
     } else {
         v2 = (void *)VTCALL(v10, 44)(v9, v3, v7, v5);
@@ -52,7 +52,7 @@ uint64_t sub_141090f40(struct s_141090f40_0 *a1)
         return (uint64_t)v2;
     }
     v12 = (struct s_1404cc440_0 *)VCALL(v2, 44)(v2);
-    if ((v11 & 2) == 0) {
+    if (__builtin_expect(!!((v11 & 2) == 0), 0)) {
         v2 = (void *)sub_1452cd000(v12, 0x6a7c1695);
     } else {
         v2 = (void *)sub_144dd9c70(v12, 0x6a7c1695);

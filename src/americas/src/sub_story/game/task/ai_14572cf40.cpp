@@ -9,7 +9,7 @@ uint64_t class_14639d600::vf18()
     uint64_t v2;
 
     v1 = (void *)this->f0x8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0x1000000;
     } else {
         v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 18))(v1)   | 0x1000000;

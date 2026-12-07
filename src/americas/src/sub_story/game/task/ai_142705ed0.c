@@ -5,7 +5,7 @@
 
 int8_t sub_142705ed0(struct s_142705ed0_0 *a1, struct s_142705ed0_1 *a2)
 {
-    if (a2->f0x10_32 == a1->f0x10_32) {
+    if (__builtin_expect(!!(a2->f0x10_32 == a1->f0x10_32), 0)) {
         return a2->f0xa0_32 == a1->f0xa0_32;
     }
     return 0;

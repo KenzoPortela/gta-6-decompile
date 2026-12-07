@@ -67,7 +67,7 @@ void sub_143132f20(struct s_143132f20_0 *a1)
 {
     uint64_t v1;
 
-    if (a1->f0x8_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x8_64 == 0), 0)) {
         v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146de5888)))));
         VCALL(a1, 1)(a1, v1, 1); return;
     }

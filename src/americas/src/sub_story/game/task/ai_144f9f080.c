@@ -18,12 +18,12 @@ __regs_t sub_144f9f080(struct s_144f9f080_0 *a1, void *a2, uint128_t a3, struct 
 {
     void *v1;
     uint128_t v2, v4, v5, v6;
-    uint64_t v3, v7;
+    int64_t v3, v7;
     uint128_t local_68;
     uint128_t local_58;
     uint128_t local_48;
 
-    if (a1->f0xc98_32 == 0) {
+    if (__builtin_expect(!!(a1->f0xc98_32 == 0), 0)) {
         v1 = (void *)a1->f0xc40_64;
         if (*(uint8_t *)v1 == 0) {
             if ((uint8_t)sub_1401346f0(a1) == 0) {
@@ -38,7 +38,7 @@ __regs_t sub_144f9f080(struct s_144f9f080_0 *a1, void *a2, uint128_t a3, struct 
         }
     }
     v3 = ((int32_t (*)(FD_ANYARGS))sub_144f9f1d0)(a1, a4,   &v4);
-    if ((uint8_t)v3 != 0) {
+    if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
         sub_144e99350(a1, &local_58);
         v5 = v_fsub32x4(local_58, *(uint128_u *)a2);
         v6 = v_fmul32x4(v5, v5);
@@ -54,7 +54,7 @@ __regs_t sub_144f9f080(struct s_144f9f080_0 *a1, void *a2, uint128_t a3, struct 
 
 int32_t sub_144f9f1a0(struct s_144f9f1a0_0 *a1)
 {
-    if (*(uint8_t *)a1->f0xc38_64 != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)a1->f0xc38_64 != 0), 0)) {
         return 1;
     }
     if (a1->f0xc98_32 == 0) {
@@ -68,7 +68,7 @@ int32_t sub_144f9f1d0(struct s_144f9f1d0_0 *a1, struct s_1403930b0_1 *a2)
     uint64_t v1;
 
     v1 = sub_1403930b0(a1, a2);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 1)) {
         return v1;
     }
     if ((uint8_t)sub_144f9f260(a1) == 0) {
@@ -92,7 +92,7 @@ int8_t sub_144f9f260(struct s_144f9f260_0 *a1)
     int32_t v1;
     uint64_t v2, v6, v16, v23, v30, v37, v44;
     void *v3, *v9, *v13, *v14, *v22, *v34, *v35, *v43;
-    uint32_t v4, v5, v8, v12, v15, v19, v26, v33, v36, v40, v47, v51;
+    int32_t v4, v5, v8, v12, v15, v19, v26, v33, v36, v40, v47, v51;
     bool v7, v10, v20, v41, v48;
     struct s_144f9f260_35 *v11;
     struct s_144f9f260_36 *v17;
@@ -106,7 +106,7 @@ int8_t sub_144f9f260(struct s_144f9f260_0 *a1)
 
     v1 = a1->f0x8f4_32;
     v2 = (int64_t)v1 + 5;
-    if ((int32_t)v2 >= (int32_t)a1->f0x940_32) {
+    if (__builtin_expect(!!((int32_t)v2 >= (int32_t)a1->f0x940_32), 1)) {
         return 0;
     }
     v3 = (void *)a1 + (v2 << 6);

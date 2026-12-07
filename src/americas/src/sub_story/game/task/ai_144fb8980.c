@@ -17,7 +17,7 @@ void *sub_144fb8980(struct s_144fb8980_0 *a1, uint32_t a2, uint32_t a3)
     }
     v2 = a1->f0x10_16;
     v3 = (void *)a1->f0x8_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return v3;
     }
     if ((uint8_t)sub_144fb8a10(*(uint32_u *)v3, *(uint32_u *)(v3 + 4), v1, a3) != 0) {

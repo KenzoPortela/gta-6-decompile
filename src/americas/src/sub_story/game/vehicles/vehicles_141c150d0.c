@@ -9,14 +9,14 @@ uint64_t sub_141c150d0(struct s_141c150d0_0 *a1)
 {
     uint32_t v1, v3;
     uint64_t v2, v6, v7;
-    uint8_t v4;
+    int8_t v4;
     uint16_t v5;
     void *v8;
 
     v1 = a1->f0x9c_32;
     v2 = (uint64_t)((v1 >> 17) & 0x1f) * 568;
     v3 = *(uint32_u *)(g_14abbf3c4 + v2);
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         return 0;
     }
     v4 = *(uint8_t *)(g_14abbf41e + v2);
@@ -24,7 +24,7 @@ uint64_t sub_141c150d0(struct s_141c150d0_0 *a1)
         return 0;
     }
     v5 = *(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v2) + ((uint64_t)(v3 * (v1 & 0x1ffff) + v4) << 1));
-    if (v5 != 0xffff) {
+    if (__builtin_expect(!!(v5 != 0xffff), 0)) {
         v6 = *(uint64_u *)(g_14abbf3e0 + v2) + ((uint32_t)v4 << 4);
         v7 = *(uint64_u *)v6;
         if (v7 != 0) {

@@ -10,7 +10,7 @@ void sub_145f1a6e0(struct s_145f1a6e0_0 *a1)
     uint64_t v1;
     struct class_14663bde0 *v2;
 
-    if (a1->f0x8_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x8_64 == 0), 1)) {
         a1->f0x8_64 = 0;
         return;
     }

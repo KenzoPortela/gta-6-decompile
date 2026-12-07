@@ -5,9 +5,9 @@
 uint64_t sub_142649180(struct s_142649180_0 *a1, uint32_t a2)
 {
     v256_t v1, v2, v3, v4, v5, v6, v7;
-    uint32_t v8;
+    int32_t v8;
 
-    if ((a1->f0x330_32 >> (a2 & 0x1f)) & 1) {
+    if (__builtin_expect(!!((a1->f0x330_32 >> (a2 & 0x1f)) & 1), 0)) {
         return 0;
     }
     v1 = zext256_32(a1->f0x104_32);

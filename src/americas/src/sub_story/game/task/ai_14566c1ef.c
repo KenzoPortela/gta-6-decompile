@@ -35,15 +35,15 @@ void sub_14566c1ef(struct s_14566c1ef_0 *a1, struct s_14566c1ef_1 *a2, struct s_
     v19 = a3->f0x90_64 & a4;
     v20 = a3->f0x98_64 & a4;
     v21 = a3->f0xa0_64 & a4;
-    v22 = a3->f0xa8_64 & a4;
     v23 = a3->f0xb0_64 & a4;
+    v22 = a3->f0xa8_64 & a4;
     v24 = a3->f0xb8_64 & a4;
     v25 = a3->f0xc0_64 & a4;
     v26 = a3->f0xc8_64 & a4;
     v27 = a3->f0xd0_64 & a4;
     v28 = a3->f0xd8_64 & a4;
-    v29 = a3->f0xe0_64 & a4;
     v30 = a3->f0xe8_64 & a4;
+    v29 = a3->f0xe0_64 & a4;
     v31 = a3->f0xf0_64 & a4;
     v32 = a3->f0xf8_64 & a4;
     v33 = a2->f0x0_64;
@@ -92,8 +92,8 @@ void sub_14566c1ef(struct s_14566c1ef_0 *a1, struct s_14566c1ef_1 *a2, struct s_
     a1->f0x68_64 = v59 - v14 - v58;
     v63 = a2->f0x78_64;
     v64 = sbb_borrow_u64(v63, v16, v62);
-    a1->f0x70_64 = v61 - v15 - v60;
     v65 = a2->f0x80_64;
+    a1->f0x70_64 = v61 - v15 - v60;
     v66 = sbb_borrow_u64(v65, v17, v64);
     a1->f0x78_64 = v63 - v16 - v62;
     v67 = a2->f0x88_64;

@@ -12,16 +12,16 @@ int32_t sub_14113ef70(struct s_14113ef70_0 *a1, struct s_14113ef70_1 *a2)
     uint32_t v1, v3;
     uint64_t v2;
 
-    if ((a1->f0x40_8 & 1) == 0) {
+    if (__builtin_expect(!!((a1->f0x40_8 & 1) == 0), 0)) {
         return 0;
     }
     v1 = (rsi & 0xffffffffffffff00) | 1;
-    if ((a2->f0x40_8 & 1) == 0) {
+    if (__builtin_expect(!!((a2->f0x40_8 & 1) == 0), 1)) {
         return v1;
     }
     v2 = sub_144fd53c0();
     v3 = a1->f0x2c_32;
-    if ((uint32_t)sub_144dc06d0(v3, (uint32_t)v2) <= 0x240c83ff) {
+    if (__builtin_expect(!!((uint32_t)sub_144dc06d0(v3, (uint32_t)v2) <= 0x240c83ff), 1)) {
         if ((uint8_t)sub_144e3f230(v3, a2->f0x2c_32) != 0) {
             if ((uint8_t)sub_14113eff0(a1, a2) != 0) {
                 return 0;

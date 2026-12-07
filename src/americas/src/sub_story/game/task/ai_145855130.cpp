@@ -83,7 +83,7 @@ void sub_1458552b0(struct s_144f01450_0 *a1)
     struct s_1458552b0_32 *v1;
 
     v1 = (struct s_1458552b0_32 *)sub_144f01450(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         (void)((uint8_t)sub_140377170(v1->f0x12d8_64) != 0);
     }
     return;
@@ -96,7 +96,7 @@ float sub_145855300(struct s_145855300_0 *a1)
     if (a1 != NULL) {
         v1 = (struct s_145855300_32 *)sub_144f3a1d0(a1->f0x9c_32);
         if (v1 != NULL) {
-            if ((uint8_t)sub_1419dc990(((void *)(v1->f0x1488_64)), v1->f0x1490_16) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_1419dc990(((void *)(v1->f0x1488_64)), v1->f0x1490_16) != 0), 0)) {
                 return *(float_u *)&g_149dc5540;
             }
         }

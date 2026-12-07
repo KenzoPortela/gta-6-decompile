@@ -8,7 +8,7 @@ uint64_t sub_143bb6c90(int32_t a1, void *a2, void *a3)
     uint64_t v1;
 
     v1 = *(uint64_u *)(a3 + ((int64_t)a1 << 3) + 48);
-    if (((a2 == NULL) | (v1 == 0)) == 0) {
+    if (__builtin_expect(!!(((a2 == NULL) | (v1 == 0)) == 0), 0)) {
         return VCALL(a2, 2)(a2, v1);
     }
     return 0;

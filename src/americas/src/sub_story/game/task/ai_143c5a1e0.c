@@ -60,7 +60,7 @@ struct s_140424b10_0 *sub_143c5a280(struct s_143c5a280_0 *a1)
     struct s_140424b10_0 *v1;
 
     v1 = (struct s_140424b10_0 *)sub_14074f4f0(*(uint32_u *)(a1->f0x0_64 + 156));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v1;
     }
     return sub_140424b10(v1, a1->f0x8_8, a1->f0x9_8, a1->f0xc_32);

@@ -17,7 +17,7 @@ int8_t class_14641a910__vf0(struct class_14641a910 *self, void *a2, struct s_145
     uint128_t v10;
 
     v1 = (void *)self->f0x30_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         rax = VCALL(v1, 1)(v1, a3);
         if ((uint8_t)rax == 0) {
             v2 = self->f0x28_f32;
@@ -39,7 +39,7 @@ int8_t class_14641a910__vf0(struct class_14641a910 *self, void *a2, struct s_145
         *(uint8_t *)v7 = 1;
         v8 = *(uint64_u *)&g_148766108;
         v9 = *(uint64_u *)&g_148766110;
-        if (v8 != 0) {
+        if (__builtin_expect(!!(v8 != 0), 0)) {
             ((fn_t)v9)(v8, (uint32_t)v5,   &rax);
         } else if (v9 != (uint64_t)sub_1452617d0) {
             ((fn_t)v9)((uint32_t)v5, a3,   &rax);
@@ -54,7 +54,7 @@ int8_t class_14641a910__vf0(struct class_14641a910 *self, void *a2, struct s_145
         return v3;
     }
     v10 = *(uint32_u *)((void *)a3 + ((int64_t)v5 << 2) + 8);
-    if (self->f0x14_8 != 0) {
+    if (__builtin_expect(!!(self->f0x14_8 != 0), 0)) {
         v10 = v10 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
     }
     if (self->f0x15_8 == 0) {

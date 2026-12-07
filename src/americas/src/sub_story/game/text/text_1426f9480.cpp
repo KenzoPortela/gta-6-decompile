@@ -217,8 +217,8 @@ struct class_1462c0e40 *class_1462c0e40::vf1()
         ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
         v1->vt = ((struct class_1462c0e40_vtbl *)((void *)&g_1462c0e40));
         *(v256_u *)(((char *)((void *)v1)) + 160) = *(v256_u *)(((char *)((void *)this)) + 160);
-        v1->f0xc0_32 = this->f0xc0_32;
         v1->f0x10_32 = 577;
+        v1->f0xc0_32 = this->f0xc0_32;
     }
     return v1;
 }

@@ -15,7 +15,7 @@ void sub_14237a930(uint64_t a1, void *a2)
 
     v1 = *(ptr_u *)&g_147528468;
     v2 = v1->f0x8_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return;
     }
     v3 = *(uint32_u *)a2;
@@ -83,7 +83,7 @@ void sub_14237a930(uint64_t a1, void *a2)
                                     v41 = 0;
                                     while ((v42 = (*(uint32_u *)v40 >> 7) & v39, (v30 < v42 ? (uint32_t)v32 : 0) + (v30 - v42) > v29 - v42 + (v29 < v42 ? (uint32_t)v32 : 0))) {
                                         v41 = v41 + 1;
-                                        if (v38 == v41) {
+                                        if (__builtin_expect(!!(v38 == v41), 0)) {
                                             v43 = v38;
                                             goto L_b31;
                                         }

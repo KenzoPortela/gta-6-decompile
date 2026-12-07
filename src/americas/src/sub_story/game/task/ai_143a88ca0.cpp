@@ -90,7 +90,7 @@ int8_t sub_143a88e30(struct s_143a88e30_0 *a1, struct s_143a88e30_1 *a2, struct 
     }
     if (!(a3->f0x0_f32 > a2->f0x0_f32)) {
         if (!(a3->f0x4_f32 > a2->f0x4_f32)) {
-            if (!(a3->f0x8_f32 > a2->f0x8_f32)) {
+            if (__builtin_expect(!!(!(a3->f0x8_f32 > a2->f0x8_f32)), 0)) {
                 return 1;
             }
         }
@@ -270,7 +270,7 @@ int8_t sub_143a89290(uint32_t a1)
     uint8_t v1;
 
     v1 = 1;
-    if (*(uint32_u *)&g_149237d70 != a1 && *(uint32_u *)&g_149237d74 != a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149237d70 != a1 && *(uint32_u *)&g_149237d74 != a1), 0)) {
         v1 = *(uint32_u *)&g_149237d78 == a1;
     }
     return v1;
@@ -308,7 +308,7 @@ void sub_143a89350(uint32_t a1, struct s_143a88ca0_0 *a2)
     if (*(uint32_u *)&g_149237d70 == a1) {
         sub_143a88ca0(a2); return;
     }
-    if (*(uint32_u *)&g_149237d74 == a1 || *(uint32_u *)&g_149237d78 == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149237d74 == a1 || *(uint32_u *)&g_149237d78 == a1), 1)) {
         sub_143a88cc0(((struct s_143a88cc0_0 *)(a2))); return;
     }
     return;

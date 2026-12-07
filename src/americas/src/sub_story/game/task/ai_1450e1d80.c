@@ -23,8 +23,8 @@ int32_t sub_1450e1d80(struct s_1450e1d80_0 *a1, void *a2)
     for (;;) {
         v5 = *(uint32_u *)((void *)a1 + (v4 << 2) + 68);
         if (v5 != 0x1ffff) {
-            v6 = v5 & 0xfffe0000;
             v7 = v5 & 0x1ffff;
+            v6 = v5 & 0xfffe0000;
             v8 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v7 << 2));
             v9 = ~v8 & v2->f0x30_32;
             v10 = v8 & 0x7fe0000;
@@ -38,7 +38,7 @@ int32_t sub_1450e1d80(struct s_1450e1d80_0 *a1, void *a2)
         if (a2 == NULL) break;
     continue_1450e1df4:
         v4 = v4 + 1;
-        if (v3 == v4) {
+        if (__builtin_expect(!!(v3 == v4), 1)) {
             return 0xffffffff;
         }
     }

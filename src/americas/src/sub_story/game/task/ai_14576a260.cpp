@@ -17,7 +17,7 @@ int32_t class_146625920::vf1(struct s_14006a130_0 *a2)
     } else {
         v3 = a2->f0xd0_32;
         self->f0xd8_32 = v3;
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             v2 = 0;
         } else {
             v4 = (int64_t)v3 << 2;

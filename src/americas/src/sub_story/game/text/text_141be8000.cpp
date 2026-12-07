@@ -335,7 +335,7 @@ void sub_141be8b60(struct s_141be8b60_0 *a1)
     *(uint64_u *)(((char *)((void *)a1)) + 120) = 0;
     a1->f0x0_64 = v15;
     a1->f0x80_32 = 0;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v16 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
         if (v16 == 1) {
             VCALL(v3, 1)(v3, v5, u128(0x35a0000035a00000, 0x35a0000035a00000));
@@ -348,7 +348,7 @@ void sub_141be8b60(struct s_141be8b60_0 *a1)
     v18 = ((char *)((void *)a1)) + 152;
     *(uint128_u *)v4 = 0;
     v19 = (struct s_141be8b60_33 *)a1->f0xa0_64;
-    if (v19 != NULL) {
+    if (__builtin_expect(!!(v19 != NULL), 0)) {
         v20 = atomic_add32((uint64_t)&v19->f0x8_32, 0xffffffff);
         if (v20 == 1) {
             VCALL(v19, 1)(v19);
@@ -360,7 +360,7 @@ void sub_141be8b60(struct s_141be8b60_0 *a1)
     }
     *(uint128_u *)v18 = 0;
     v22 = (struct s_141be8b60_34 *)a1->f0xb0_64;
-    if (v22 != NULL) {
+    if (__builtin_expect(!!(v22 != NULL), 0)) {
         v23 = atomic_add32((uint64_t)&v22->f0x8_32, 0xffffffff);
         if (v23 == 1) {
             VCALL(v22, 1)(v22);

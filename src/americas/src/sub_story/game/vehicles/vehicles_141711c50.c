@@ -55,8 +55,8 @@ void sub_141711c50(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
     if ((v_fcmp_uge32x4(v30, u128(0x38d1b71738d1b717, 0x38d1b71738d1b717)) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
         v30 = v28;
     }
-    local_b8 = *(uint128_t *)a3;
     local_c8 = *(uint128_t *)a2;
+    local_b8 = *(uint128_t *)a3;
     v32 = *(uint128_t *)a1;
     local_e8 = v14;
     local_d8 = v32;
@@ -77,9 +77,9 @@ void sub_1417120f0(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t
     uint128_t local_88;
 
     v1 = *(uint128_t *)a4;
+    v4 = *(uint128_t *)a5;
     v2 = *(uint128_t *)a2;
     v3 = *(uint128_t *)a1;
-    v4 = *(uint128_t *)a5;
     v5 = *(uint128_t *)a6;
     v6 = *(uint128_t *)a7;
     v7 = a8;

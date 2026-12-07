@@ -4,7 +4,7 @@
 
 void sub_14114d430(struct s_14114d430_0 *a1)
 {
-    if (a1->f0x242_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x242_8 != 0), 0)) {
         return;
     }
     a1->f0x242_8 = 1;

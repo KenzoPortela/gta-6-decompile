@@ -12,10 +12,10 @@ uint64_t class_1465b9460::vf8()
 {
     uint64_t v1, v2, v3;
 
-    if (this->f0x45_8 != 0) {
+    if (__builtin_expect(!!(this->f0x45_8 != 0), 0)) {
         this->f0x45_8 = 0;
     } else if (((uint32_t (*)(FD_ANYARGS))this->vt->vf2)(this)   == 0) {
-        if ((uint8_t)sub_1451cd980() != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1451cd980() != 0), 0)) {
             this->vt->vf9(this);
             this->vt->vf5(this);
         }
@@ -23,7 +23,7 @@ uint64_t class_1465b9460::vf8()
     v1 = this->vt->vf12(this);
     v2 = this->f0x58_64;
     v3 = this->vt->vf2(this);
-    if ((uint8_t)v1 == 0 || v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0 || v2 != 0), 0)) {
         if ((uint32_t)v3 != 2) {
             sub_141894a90(this);
             v3 = this->vt->vf2(this);
@@ -41,7 +41,7 @@ void sub_141894a90(struct class_1465b9460 *a1)
 {
     struct class_146646a30 *v1;
 
-    if (a1->f0x30_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x30_32 == 0), 1)) {
         v1 = (struct class_146646a30 *)a1->f0x48_64;
         if (v1->f0x1c_8 != 1 || *(uint32_u *)&g_14a95835c == a1->f0x60_32) {
             sub_141894ac0(v1, ((struct s_14003dfb0_32 *)(a1->f0x58_64))); return;

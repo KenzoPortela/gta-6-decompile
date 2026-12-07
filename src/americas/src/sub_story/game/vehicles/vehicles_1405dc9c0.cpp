@@ -13,13 +13,13 @@ uint64_t class_14631ebf0::vf9(uint32_t a2)
     struct s_1405dc9c0_32 *v8, *v9;
 
     v1 = (void *)((struct class_14631eb30 *)((struct class_14631eb30 *)this))->vf9(a2);
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 1)) {
         return (uint64_t)v1;
     }
     v2 = this->f0x40_32;
     v3 = this->f0x48_32;
     v4 = v2 != 0;
-    if (((v3 != 0) & v4) != 1) {
+    if (__builtin_expect(!!(((v3 != 0) & v4) != 1), 0)) {
         v1 = (void *)(((uint64_t)v1 & 0xffffffffffffff00) | v4);
         this->f0x48_32 = 0;
         return (uint64_t)v1;
@@ -55,7 +55,7 @@ int32_t class_14631fbe0::vf9(uint32_t a2)
 {
     uint32_t v1;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v1 = 3;
         this->f0x20_32 = v1;
         return v1;

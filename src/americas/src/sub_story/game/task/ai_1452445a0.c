@@ -13,7 +13,7 @@ void sub_1452445a0(void *a1, void *a2)
     v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
     v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
     v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
-    if (0.001f > as_f32((uint32_t)v7)) {
+    if (__builtin_expect(!!(0.001f > as_f32((uint32_t)v7)), 0)) {
         v4 = v_fmuladd32x4(v2, u128(0x80000000bf800000, 0x8000000080000000), v_fmul32x4(v3, 0x3f800000));
         v8 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
         v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));

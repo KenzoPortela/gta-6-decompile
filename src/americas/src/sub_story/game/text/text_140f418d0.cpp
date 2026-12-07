@@ -34,7 +34,7 @@ uint64_t sub_140f418d0(void *a1, uint64_t a2, uint32_t a3, struct class_1465457f
     void *v9;
     struct s_140f418d0_33 *v10;
 
-    if ((a3 & 0x3e0000) == 0x40000 && *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 38) << 1)) != 0xffff) {
+    if (__builtin_expect(!!((a3 & 0x3e0000) == 0x40000 && *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 38) << 1)) != 0xffff), 0)) {
         if (*(uint64_u *)(*(uint64_u *)&g_14abbe000 + 608) != 0) {
             a4 = NULL;
             return (uint64_t)a4;
@@ -49,7 +49,7 @@ uint64_t sub_140f418d0(void *a1, uint64_t a2, uint32_t a3, struct class_1465457f
             v4 = (*(uint32_u *)(v1->f0x28_64 + v3) & 0x1ffff) | (v2 & 0xffffffff00000000);
             v5 = atomic_cas64((uint64_t)&v1->f0x20_64, v2, v4);
             v6 = v2 == v5;
-            if (v2 == v5) {
+            if (__builtin_expect(!!(v2 == v5), 0)) {
                 v7 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
                 v8 = v1->f0x28_64 + v3;
                 *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
@@ -171,7 +171,7 @@ int32_t class_1465457f0::vf1()
     uint32_t v5, v10, v17, v18, v21, v22, v23, v27, v29, v30, v31, v35, v36;
     void *v6, *v7, *v13, *v14;
     struct s_140f41c20_34 *v11;
-    int32_t v12;
+    uint32_t v12;
     struct s_140f41c20_35 *v20;
     uint8_t v25, v33;
     struct s_140f41fc0_2 *v26;
@@ -227,11 +227,11 @@ int32_t class_1465457f0::vf1()
     }
 L_b21:
     v20 = (struct s_140f41c20_35 *)sub_14501d0a0(*(uint32_u *)(v1 + 156));
-    if (v20 != NULL) {
+    if (__builtin_expect(!!(v20 != NULL), 0)) {
         v21 = this->f0x10_32;
         v22 = ((-(uint32_t)v20->f0x700_8 ^ v21) & 0x2000) ^ ((v21 & 0xfffffff7) | (-v20->f0x6fe_8 & 8));
         this->f0x10_32 = v22;
-        if (v20->f0x6fd_8 == 1) {
+        if (__builtin_expect(!!(v20->f0x6fd_8 == 1), 0)) {
             v23 = atomic_add32((uint64_t)&g_14a210db8, 1);
             this->f0x10_32 = v22 | 0x1000;
         }
@@ -250,7 +250,7 @@ L_b21:
         this->f0x20_64 = v20->f0x2d4_64;
         this->f0x28_32 = v20->f0x2dc_32;
         v26 = (struct s_140f41fc0_2 *)v20->f0x2e0_64;
-        if (v26 != NULL) {
+        if (__builtin_expect(!!(v26 != NULL), 0)) {
             sub_140f41fc0(this, 0, v26);
         }
         v27 = v20->f0x6f8_32;

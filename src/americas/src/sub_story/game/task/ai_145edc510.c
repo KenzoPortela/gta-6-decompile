@@ -22,7 +22,7 @@ void sub_145edc510(struct s_145edc510_0 *a1)
         v5 = (void *)a1->f0x8_64;
         v6 = (uint64_t)v5 + (v3 << 3) - 8;
         if (*(uint64_u *)v6 != 0) goto continue_b5;
-        if ((uint32_t)v3 != v4) {
+        if (__builtin_expect(!!((uint32_t)v3 != v4), 0)) {
             *(uint64_u *)v6 = *(uint64_u *)(v5 + ((uint64_t)(v4 - 1) << 3));
             v4 = a1->f0x4_32;
         }

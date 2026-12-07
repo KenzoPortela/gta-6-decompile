@@ -31,8 +31,8 @@ void sub_14264a230(struct s_14264a230_0 *a1, struct s_14264a230_1 *a2, void *a3)
             v7 = v2;
             goto L_b27;
         }
-        v8 = *(uint64_u *)v1;
         *(uint64_u *)v1 = v2->f0x0_64;
+        v8 = *(uint64_u *)v1;
         v2->f0x0_64 = v8;
         if (!(as_f32((uint32_t)v8) > a2->f0x0_f32)) {
             v7 = v2;
@@ -49,8 +49,8 @@ void sub_14264a230(struct s_14264a230_0 *a1, struct s_14264a230_1 *a2, void *a3)
         v15 = v12 >> 3;
         v16 = v15 << 1;
         if (v14 > a2->f0x0_f32) {
-            v17 = v9->f0x0_64;
             v9->f0x0_64 = a2->f0x0_64;
+            v17 = v9->f0x0_64;
             a2->f0x0_64 = v17;
             v14 = v9->f0x0_f32;
         }
@@ -69,20 +69,20 @@ void sub_14264a230(struct s_14264a230_0 *a1, struct s_14264a230_1 *a2, void *a3)
         v22 = -v15;
         if (v21 > *(float_u *)((void *)v2 - v13)) {
             v23 = (void *)v2 + (v22 << 3);
-            v24 = v2->f0x0_64;
             v2->f0x0_64 = *(uint64_u *)v23;
+            v24 = v2->f0x0_64;
             *(uint64_u *)v23 = v24;
             v21 = v2->f0x0_f32;
         }
         v25 = (void *)v2 + v13;
         if (*(float_u *)v25 > v21) {
-            v26 = *(uint64_u *)v25;
             *(uint64_u *)v25 = v2->f0x0_64;
+            v26 = *(uint64_u *)v25;
             v2->f0x0_64 = v26;
             v27 = (void *)v2 + (v22 << 3);
             if (as_f32((uint32_t)v26) > *(float_u *)v27) {
-                v2->f0x0_64 = *(uint64_u *)v27;
                 *(uint64_u *)v27 = v26;
+                v2->f0x0_64 = *(uint64_u *)v27;
             }
         }
         v28 = v1 + (v22 << 3);
@@ -90,19 +90,19 @@ void sub_14264a230(struct s_14264a230_0 *a1, struct s_14264a230_1 *a2, void *a3)
         v30 = -v16;
         if (v29 > *(float_u *)(v1 - v18)) {
             v31 = v1 + (v30 << 3);
-            v32 = *(uint64_u *)v28;
             *(uint64_u *)v28 = *(uint64_u *)v31;
+            v32 = *(uint64_u *)v28;
             *(uint64_u *)v31 = v32;
             v29 = *(float_u *)v28;
         }
         if (*(float_u *)v1 > v29) {
             v33 = *(uint64_u *)v1;
-            *(uint64_u *)v1 = *(uint64_u *)v28;
             *(uint64_u *)v28 = v33;
+            *(uint64_u *)v1 = *(uint64_u *)v28;
             v34 = v1 + (v30 << 3);
             if (as_f32((uint32_t)v33) > *(float_u *)v34) {
-                *(uint64_u *)v28 = *(uint64_u *)v34;
                 *(uint64_u *)v34 = v33;
+                *(uint64_u *)v28 = *(uint64_u *)v34;
             }
         }
         v35 = v2->f0x0_f32;
@@ -118,8 +118,8 @@ void sub_14264a230(struct s_14264a230_0 *a1, struct s_14264a230_1 *a2, void *a3)
             v7 = v2;
             goto L_b27;
         }
-        v38 = *(uint64_u *)v28;
         *(uint64_u *)v28 = v2->f0x0_64;
+        v38 = *(uint64_u *)v28;
         v2->f0x0_64 = v38;
         if (!(as_f32((uint32_t)v38) > v9->f0x0_f32)) {
             v7 = v2;

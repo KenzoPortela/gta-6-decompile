@@ -43,8 +43,8 @@ struct class_1462041f0 *class_1462041f0::ctor()
     sub_1412aeda0(((struct s_1412aeda0_0 *)(local_230)), ((uint64_t)(sub_14263dc30)), this);
     sub_1412aeda0(((struct s_1412aeda0_0 *)(local_258)), ((uint64_t)(sub_14263e420)), this);
     v1 = *(v256_u *)local_258;
-    v2 = *(v256_u *)local_230;
     *(uint64_u *)&local_78[32] = *(uint64_u *)&local_258[32];
+    v2 = *(v256_u *)local_230;
     v3 = *(uint64_u *)&local_230[32];
     *(v256_u *)local_78 = v1;
     *(v256_u *)&local_78[40] = v2;
@@ -53,8 +53,8 @@ struct class_1462041f0 *class_1462041f0::ctor()
     sub_1412aeda0(((struct s_1412aeda0_0 *)(local_280)), ((uint64_t)(sub_14263dc30)), this);
     sub_1412aeda0(((struct s_1412aeda0_0 *)(local_2a8)), ((uint64_t)(sub_14263e420)), this);
     v4 = *(v256_u *)local_2a8;
-    v5 = *(v256_u *)local_280;
     *(uint64_u *)&local_c8[32] = *(uint64_u *)&local_2a8[32];
+    v5 = *(v256_u *)local_280;
     v6 = *(uint64_u *)&local_280[32];
     *(v256_u *)local_c8 = v4;
     *(v256_u *)&local_c8[40] = v5;
@@ -63,8 +63,8 @@ struct class_1462041f0 *class_1462041f0::ctor()
     sub_1412aeda0(((struct s_1412aeda0_0 *)(local_2d0)), ((uint64_t)(sub_14263dc30)), this);
     sub_1412aeda0(((struct s_1412aeda0_0 *)(local_2f8)), ((uint64_t)(sub_14263e420)), this);
     v7 = *(v256_u *)local_2f8;
-    v8 = *(v256_u *)local_2d0;
     *(uint64_u *)&local_118[32] = *(uint64_u *)&local_2f8[32];
+    v8 = *(v256_u *)local_2d0;
     v9 = *(uint64_u *)&local_2d0[32];
     *(v256_u *)local_118 = v7;
     *(v256_u *)&local_118[40] = v8;
@@ -73,8 +73,8 @@ struct class_1462041f0 *class_1462041f0::ctor()
     sub_1412aeda0(((struct s_1412aeda0_0 *)(local_320)), ((uint64_t)(sub_14263dc30)), this);
     sub_1412aeda0(((struct s_1412aeda0_0 *)(local_348)), ((uint64_t)(sub_14263e420)), this);
     v10 = *(v256_u *)local_348;
-    v11 = *(v256_u *)local_320;
     *(uint64_u *)&local_168[32] = *(uint64_u *)&local_348[32];
+    v11 = *(v256_u *)local_320;
     v12 = *(uint64_u *)&local_320[32];
     *(v256_u *)local_168 = v10;
     *(v256_u *)&local_168[40] = v11;
@@ -83,8 +83,8 @@ struct class_1462041f0 *class_1462041f0::ctor()
     sub_1412aeda0(((struct s_1412aeda0_0 *)(local_370)), ((uint64_t)(sub_142640bd0)), this);
     sub_1412aeda0(((struct s_1412aeda0_0 *)(local_398)), ((uint64_t)(sub_142640f30)), this);
     v13 = *(v256_u *)local_398;
-    v14 = *(v256_u *)local_370;
     *(uint64_u *)&local_1b8[32] = *(uint64_u *)&local_398[32];
+    v14 = *(v256_u *)local_370;
     v15 = *(uint64_u *)&local_370[32];
     *(v256_u *)local_1b8 = v13;
     *(v256_u *)&local_1b8[40] = v14;
@@ -93,8 +93,8 @@ struct class_1462041f0 *class_1462041f0::ctor()
     sub_1412aeda0(((struct s_1412aeda0_0 *)(local_3c0)), ((uint64_t)(sub_142642170)), this);
     sub_1412aeda0(((struct s_1412aeda0_0 *)(local_3e8)), ((uint64_t)(sub_1426424d0)), this);
     v16 = *(v256_u *)local_3e8;
-    v17 = *(v256_u *)local_3c0;
     *(uint64_u *)&local_208[32] = *(uint64_u *)&local_3e8[32];
+    v17 = *(v256_u *)local_3c0;
     v18 = *(uint64_u *)&local_3c0[32];
     *(v256_u *)local_208 = v16;
     *(v256_u *)&local_208[40] = v17;
@@ -120,7 +120,7 @@ void sub_145a81aa0(struct s_145a81aa0_0 *a1, void *a2, void *a3)
     v256_t v9, v10;
 
     v1 = a1->f0x8_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         sub_145810bd0(a1);
         v2 = a1->f0x8_32;
     } else {
@@ -128,7 +128,7 @@ void sub_145a81aa0(struct s_145a81aa0_0 *a1, void *a2, void *a3)
     }
     v3 = a1->f0x10_32 + 1;
     a1->f0x10_32 = v3;
-    if (v3 == v2 && a1->f0x17_8 != 0) {
+    if (__builtin_expect(!!(v3 == v2 && a1->f0x17_8 != 0), 0)) {
         v4 = sub_1400f6200(v2);
         sub_142642ca0(a1, (uint32_t)v4);
         v2 = a1->f0x8_32;
@@ -186,7 +186,7 @@ void sub_145a81bf0(struct s_145a81bf0_0 *a1)
         return;
     }
     v2 = ((struct s_14220ed60_37 *)(*(ptr_u *)&g_147133f90));
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v2->f0x10_64 = (uint64_t)a1;
         a1->f0x18_64 = (uint64_t)v2;
         *(ptr_u *)&g_147133f90 = a1;

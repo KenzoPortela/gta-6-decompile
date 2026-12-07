@@ -9,7 +9,7 @@ void *sub_145ec60e0(uint32_t a1, void *a2)
     uint32_t v1, v3, v4;
     struct s_145ec60e0_32 *v2;
 
-    if (a1 != 1) {
+    if (__builtin_expect(!!(a1 != 1), 1)) {
         return NULL;
     }
     v1 = *(uint32_u *)a2;

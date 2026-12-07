@@ -11,7 +11,7 @@ void sub_143a7d760(struct s_143a7d760_0 *a1, struct s_143a7d760_1 *a2, struct s_
     uint32_t v3, v19, v26, v27, v28;
     struct s_143a7d760_32 *v4;
     struct s_143a7d760_33 *v5;
-    int32_t v6, v12;
+    uint32_t v6, v12;
     float v7, v10, v11, v23, v24;
     uint128_t v9, v15, v16, v17, v18, v25;
     uint64_t v14;
@@ -64,7 +64,7 @@ void sub_143a7d760(struct s_143a7d760_0 *a1, struct s_143a7d760_1 *a2, struct s_
     v26 = a4->f0xc8_32;
     v27 = (uint32_t)(((uint64_t)a3 - *(uint64_u *)(v21->f0x10_64 + ((uint32_t)v22 << 4))) >> 2) * 0xba2e8ba3 + *(uint32_u *)(v21->f0x18_64 + ((uint64_t)v22 << 2));
     v28 = *(uint32_u *)(a4->f0xe0_64 + 24);
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v29 = 0;
     } else {
         v29 = a1->f0x8_8 >> 7;

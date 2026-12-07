@@ -45,7 +45,7 @@ void sub_143c63f70(struct class_146538870 *a1, uint128_t a2)
             *(uint32_u *)&local_5cb8[176] = 0;
             *(uint32_u *)&local_5bf8[6960] = 0;
             v3 = (struct s_143c63f70_32 *)a1->f0x80_64;
-            if (v3 == NULL) {
+            if (__builtin_expect(!!(v3 == NULL), 0)) {
                 v4 = 0.0f;
             } else {
                 sub_1453a7f50(v3, local_5cc7);

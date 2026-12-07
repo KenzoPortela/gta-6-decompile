@@ -5,7 +5,7 @@
 
 void sub_145ee0470(struct s_145ee0470_0 *a1)
 {
-    if (a1->f0x18_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x18_8 == 1), 0)) {
         ((fn_t)a1->f0x20_64)(a1->f0x28_64);
     }
     a1->f0x0_8 = 0;

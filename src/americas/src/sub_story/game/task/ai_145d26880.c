@@ -34,8 +34,8 @@ int32_t sub_145d26880(void)
     *(uint64_u *)&g_147f026b8 = 0;
     *(uint64_u *)&g_147f026e8 = 0;
     *(uint32_u *)&g_147f02790 = 0;
-    *(ptr_u *)&g_147f026d0 = (void *)sub_140004380;
     v1 = *(uint64_u *)&g_14abce390;
+    *(ptr_u *)&g_147f026d0 = (void *)sub_140004380;
     *(ptr_u *)&g_147f026a0 = (void *)sub_140004380;
     *(ptr_u *)&g_147f026c0 = (void *)sub_144083fb0;
     *(ptr_u *)&g_147f026f0 = (void *)sub_144083fb0;

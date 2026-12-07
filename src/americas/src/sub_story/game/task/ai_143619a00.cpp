@@ -18,7 +18,7 @@
 void class_14647a810::vf3(uint32_t a2)
 {
     struct s_143619a00_32 *v1;
-    uint32_t v2, v4, v6, v7, v10, v12, v13, v14, v15;
+    int32_t v2, v4, v6, v7, v10, v12, v13, v14, v15;
     void *v3, *v8, *v11;
     uint128_t v5, v9;
 
@@ -99,7 +99,7 @@ uint64_t sub_143619b00(struct s_143619b00_0 *a1, uint32_t a2)
             v9 = v1->f0x0_64;
             v10 = (void *)(v1->f0x8_32 * (uint32_t)v2 + v9);
             v11 = v9 == 0;
-            if (v11 || v1->f0x18_64 == 0) {
+            if (__builtin_expect(!!(v11 || v1->f0x18_64 == 0), 0)) {
                 if (v11) {
                     v2 = v9;
                     break;
@@ -140,8 +140,8 @@ uint64_t sub_143619b00(struct s_143619b00_0 *a1, uint32_t a2)
                 a1->f0x80_32 = v15;
                 v13 = a1->f0x84_32;
             }
-            v2 = (uint32_t)v13;
             a1->f0x84_32 = v13 + 1;
+            v2 = (uint32_t)v13;
             *(ptr_u *)(((char *)(v14)) + (v2 << 3)) = v10;
             break;
         }

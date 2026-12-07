@@ -52,7 +52,7 @@ struct s_1406d18b0_0 *sub_1406d18b0(struct s_1406d18b0_0 *a1, uint32_t a2)
     struct s_1406d18b0_32 *v1;
     uint32_t v2, v3, v4;
     void *v5, *v6;
-    int32_t v7;
+    uint32_t v7;
     float v8;
 
     a1->f0x0_32 = 0;

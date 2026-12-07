@@ -19,7 +19,7 @@ int8_t sub_14192b1a0(uint32_t a1)
     uint8_t v2;
 
     v1 = (struct s_14192b1a0_32 *)sub_144ef6280(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x128_32 != 1;

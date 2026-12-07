@@ -9,7 +9,7 @@ int32_t sub_143c4c730(struct s_140140130_0 *a1, uint32_t a2, uint32_t a3, void *
 {
     uint64_t v1, v2, v3;
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         return 0;
     }
     if (a2 > 7) {

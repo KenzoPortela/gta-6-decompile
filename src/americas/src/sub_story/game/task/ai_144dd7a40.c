@@ -16,7 +16,7 @@ float sub_144dd7a40(void *a1, struct s_144dd7a40_1 *a2)
     uint128_t local_48;
     uint128_t local_38;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return 0.0f;
     }
     v1 = (struct s_144dd7a40_32 *)sub_144dd7ad0(a2->f0x8_64);
@@ -41,7 +41,7 @@ float sub_144dd7a40(void *a1, struct s_144dd7a40_1 *a2)
 
 void *sub_144dd7ad0(struct s_144dd7ad0_0 *a1)
 {
-    if (a1 == NULL || (a1->f0x98_8 & 1) == 0) {
+    if (__builtin_expect(!!(a1 == NULL || (a1->f0x98_8 & 1) == 0), 1)) {
         return NULL;
     }
     return (void *)a1 + 96;

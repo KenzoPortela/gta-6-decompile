@@ -7,7 +7,7 @@ int32_t sub_1405dac60(int32_t a1, void *a2, void *a3, float a4, uint64_t a5, uin
 {
     void *v1, *v4, *v6, *v7, *v40;
     struct s_1405dac60_32 *v2;
-    int32_t v3;
+    uint32_t v3;
     float v5, v8, v9, v10, v11;
     uint64_t v12, v16, v17;
     uint128_t v13, v14, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33,
@@ -24,8 +24,8 @@ int32_t sub_1405dac60(int32_t a1, void *a2, void *a3, float a4, uint64_t a5, uin
     v8 = as_f32(a9);
     if (a1 >= 1) {
         v9 = a4 + v8;
-        v10 = a4 + v5;
         v11 = v9 * v9;
+        v10 = a4 + v5;
         v12 = 0;
         v13 = *(uint128_t *)v7;
         v14 = *(uint128_t *)v6;
@@ -68,8 +68,8 @@ int32_t sub_1405dac60(int32_t a1, void *a2, void *a3, float a4, uint64_t a5, uin
                 return v15;
             }
             v12 = v12 + 16;
-            v16 = v16 + 0x10000;
             v17 = v17 + 1;
+            v16 = v16 + 0x10000;
         }
     }
     return 0;

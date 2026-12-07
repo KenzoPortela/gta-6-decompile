@@ -11,7 +11,7 @@ struct s_140005030_32 *class_14639e9d0::vf49(struct s_140005030_32 *a2, uint32_t
     uint8_t local_20[8];
 
     v1 = (struct class_14639e980 *)this->f0x10_64;
-    if (((uint32_t (*)(FD_ANYARGS))v1->vt->vf9)(v1)   <= a3) {
+    if (__builtin_expect(!!(((uint32_t (*)(FD_ANYARGS))v1->vt->vf9)(v1)   <= a3), 0)) {
         this->vt->vf13__purecall(this, local_20);
         a2->f0x4_32 = *(uint32_u *)&local_20[4];
         a2->f0x0_32 = 0;

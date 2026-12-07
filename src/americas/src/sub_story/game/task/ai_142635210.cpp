@@ -10,7 +10,7 @@ int8_t class_146203eb0::vf10(int32_t a2, void *a3)
     if (a2 > 236630555) {
         if (a2 < 1132130114) {
             if (a2 > 808337193) {
-                if (a2 == 808337194) {
+                if (__builtin_expect(!!(a2 == 808337194), 1)) {
                     v1 = (int32_t)this->f0x134_32;
                 } else if (a2 == 809605011) {
                     v1 = this->f0x164_32;

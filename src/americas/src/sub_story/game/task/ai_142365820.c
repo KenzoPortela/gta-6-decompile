@@ -16,7 +16,7 @@ void sub_142365820(struct s_142365820_0 *a1, void *a2)
     uint128_t v11;
 
     v1 = *(uint32_u *)&g_1474fc2b0;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         __trap("bp");
     }
     v2 = v1 - 1;
@@ -31,7 +31,7 @@ void sub_142365820(struct s_142365820_0 *a1, void *a2)
         v10 = v9 + (uint64_t)g_1474fc2c0;
         v11 = *(uint128_t *)v10;
         v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16((uint128_t)v6, (uint128_t)v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 0)) {
             v13 = v9 + (uint64_t)&g_1474fc2d0;
             v14 = v3 != 0x3fffff;
             v15 = (uint16_t)v12;
@@ -39,8 +39,8 @@ void sub_142365820(struct s_142365820_0 *a1, void *a2)
                 v16 = ctz32(v15);
                 v17 = *(uint32_u *)(v13 + (v16 << 4)) & 0x3fffff;
                 if ((uint8_t)(v17 != 0x3fffff ? (uint32_t)((v3 == v17) & v14) : (uint32_t)v4) == 1) {
-                    v18 = v1 << 4;
                     v19 = v16 | (v8 << 4);
+                    v18 = v1 << 4;
                     if (v19 != v18) {
                         v20 = v19;
                         do {

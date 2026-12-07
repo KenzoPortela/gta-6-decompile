@@ -25,7 +25,7 @@ int32_t class_1465f9ee0::vf14(uint32_t a2, void *a3)
 void sub_144ed35e0(struct class_1465f9ee0 *a1)
 {
     uint32_t v1;
-    uint16_t v2;
+    int16_t v2;
     float v3, v6, v11, v12, v14, v15, v18, v19;
     void *v4, *v9, *v10;
     uint64_t v5, v7, v8;
@@ -33,7 +33,7 @@ void sub_144ed35e0(struct class_1465f9ee0 *a1)
     uint128_t v16;
 
     v1 = a1->f0x1dc_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = a1->f0x1e2_16;
@@ -57,7 +57,7 @@ void sub_144ed35e0(struct class_1465f9ee0 *a1)
         v12 = *(float_u *)*(uint64_u *)v9;
         v13 = f32_unordered(v12, v11);
         if (f32_lessgreater(v12, v11) || v13) {
-            if (!(v12 - v11 >= 0.0f)) {
+            if (__builtin_expect(!!(!(v12 - v11 >= 0.0f)), 0)) {
                 v14 = 1.0f / (1e-6f + *(float_u *)(((char *)(v9)) + 12));
                 v15 = f32_fma(-v14, v6, v11);
                 v16 = (uint128_t)as_u32(v15);

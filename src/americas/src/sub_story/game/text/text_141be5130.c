@@ -13,7 +13,7 @@ uint64_t sub_141be5130(struct s_141be5130_0 *a1)
     struct s_141be5130_32 *v2;
 
     v1 = a1->f0x30_8;
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 1)) {
         return sub_144fd45c0(a1);
     }
     if (v1 == 3) {

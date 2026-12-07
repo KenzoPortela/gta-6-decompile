@@ -17,7 +17,7 @@ int8_t sub_1433cc2d0(struct s_1433cc2d0_0 *a1)
         return 0;
     }
     v1 = a1->f0x4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     v2 = (void *)a1->f0x8_64;
@@ -26,7 +26,7 @@ int8_t sub_1433cc2d0(struct s_1433cc2d0_0 *a1)
         v4 = *(ptr_u *)(v2 + (v3 << 3));
         v5 = (v4->f0x14_8 & 2) >> 1;
         v6 = v5;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 1)) {
             return v6;
         }
         v3 = v3 + 1;

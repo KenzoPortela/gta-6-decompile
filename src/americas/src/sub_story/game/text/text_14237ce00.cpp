@@ -172,11 +172,11 @@ uint64_t class_1461cd4e0::vf3(uint64_t a2, uint64_t a3, uint8_t a4, uint64_t a5,
     local_98 = a2;
     local_99 = a4;
     local_90 = a3;
-    *(uint32_u *)local_48 = v1->f0x0_32;
     *(uint16_u *)&local_48[4] = v2;
+    *(uint32_u *)local_48 = v1->f0x0_32;
     this->vt->vf7__purecall(this, local_50);
     v7 = this->vt->vf6__purecall(this);
-    if ((uint32_t)sub_140592930(((struct s_14127ac00_0 *)(&local_84)), 4, (uint32_t)v7, ((struct s_140063cc0_0 *)(local_50)), v5, v4, v3, ((uint64_t)(local_48))) == 0) {
+    if (__builtin_expect(!!((uint32_t)sub_140592930(((struct s_14127ac00_0 *)(&local_84)), 4, (uint32_t)v7, ((struct s_140063cc0_0 *)(local_50)), v5, v4, v3, ((uint64_t)(local_48))) == 0), 0)) {
         v8 = __clobbered_r8;
     } else {
         v9 = this->f0x18_32;
@@ -187,8 +187,8 @@ uint64_t class_1461cd4e0::vf3(uint64_t a2, uint64_t a3, uint8_t a4, uint64_t a5,
             v11 = v9 - 1;
             v12 = ((v10 >> 16) ^ v10) * 0x85ebca6b;
             v13 = ((v12 >> 13) ^ v12) * 0xc2b2ae35;
-            v14 = (v13 >> 16) ^ v13;
             v8 = this->f0x20_64;
+            v14 = (v13 >> 16) ^ v13;
             v15 = (uint8_t)v14 & 0x7f;
             v16 = v14 >> 7;
             for (;;) {
@@ -196,7 +196,7 @@ uint64_t class_1461cd4e0::vf3(uint64_t a2, uint64_t a3, uint8_t a4, uint64_t a5,
                 v18 = (void *)(v8 + (uint64_t)v17 * 144);
                 v19 = *(uint128_t *)v18;
                 v20 = movemask8x16(v_eq8x16(v19, v_shuffle8x16(v15, v15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v20 != 0) {
+                if (__builtin_expect(!!(v20 != 0), 1)) {
                     v21 = (uint16_t)v20;
                     do {
                         v22 = ctz32(v21);
@@ -403,7 +403,7 @@ uint64_t sub_14237d430(uint64_t a1, void *a2)
 
 void sub_14237d4c0(uint64_t a1, struct class_1461c9dd0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1461c9dd0 *)(a2))->ctor(); return;
     }
     return;
@@ -458,8 +458,8 @@ int32_t class_1461c9dd0::vf3(struct s_14127ac00_0 *a2, uint64_t a3, uint8_t a4, 
         *(uint32_u *)local_f8 = 0;
         *(uint16_u *)&local_f8[4] = 0xff01;
         v11 = strlen(v8);
-        v12 = (__clobbered_r8 & 0xffffffffffffff00) | local_129;
         *(uint32_u *)local_100 = v10->f0x0_32;
+        v12 = (__clobbered_r8 & 0xffffffffffffff00) | local_129;
         *(uint8_t *)&local_100[4] = v10->f0x4_8;
         *(uint8_t *)&local_100[5] = v10->f0x5_8;
         v9 = (uint32_t)sub_14100c3a0(a2, a3, v12, ((struct s_140063cc0_0 *)(local_100)), ((uint64_t)(v8)), (uint32_t)v11, 11, ((uint64_t)(local_f8)));
@@ -538,8 +538,8 @@ int32_t class_1461c9d90::vf3(struct s_14127ac00_0 *a2, uint64_t a3, uint32_t a4,
     v1 = (struct s_14237d750_32 *)a9;
     v2 = ((uint128_t)a7 << 64) | a6;
     v3 = a8;
-    v4 = v1->f0x4_16;
     *(uint32_u *)local_f0 = v1->f0x0_32;
+    v4 = v1->f0x4_16;
     *(uint16_u *)&local_f0[4] = v4;
     this->vt->vf7(this, local_118);
     v5 = this->vt->vf6(this);
@@ -636,8 +636,8 @@ int32_t class_1461c9d50::vf3(struct s_14127ac00_0 *a2, uint64_t a3, uint32_t a4,
     v1 = (struct s_14237d980_32 *)a9;
     v2 = ((uint128_t)a7 << 64) | a6;
     v3 = a8;
-    v4 = v1->f0x4_16;
     *(uint32_u *)local_f0 = v1->f0x0_32;
+    v4 = v1->f0x4_16;
     *(uint16_u *)&local_f0[4] = v4;
     this->vt->vf7(this, local_118);
     v5 = this->vt->vf6(this);

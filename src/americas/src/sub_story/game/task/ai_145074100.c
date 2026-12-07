@@ -15,8 +15,8 @@ void sub_145074100(void)
     if (v1 == *(uint32_u *)&g_1498cc2b4) {
         return;
     }
-    *(uint32_u *)&g_1498cc2b4 = v1;
     v2 = *(uint8_t *)&g_1498cc222;
+    *(uint32_u *)&g_1498cc2b4 = v1;
     v3 = *(uint32_u *)&g_1498cc22c;
     if (v3 == 0) {
         sub_1401b2ba0(); return;

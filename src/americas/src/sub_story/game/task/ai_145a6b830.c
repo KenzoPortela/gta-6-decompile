@@ -15,7 +15,7 @@ float sub_145a6b830(uint64_t a1, struct s_145a6b830_1 *a2, struct s_145a6b830_2 
     *(uint128_t *)a3 = *(uint128_t *)((void *)v1 + 16);
     v2 = (struct s_145a6b830_33 *)v1->f0x20_64;
     v3 = (struct s_145a6b830_33 *)a3->f0x10_64;
-    if (v3 != v2) {
+    if (__builtin_expect(!!(v3 != v2), 0)) {
         if (v2 != NULL) {
             v4 = atomic_add32((uint64_t)&v2->f0x10_32, 1);
             v3 = (struct s_145a6b830_33 *)a3->f0x10_64;
@@ -50,7 +50,7 @@ float sub_145a6b830(uint64_t a1, struct s_145a6b830_1 *a2, struct s_145a6b830_2 
         a3->f0xb4_f32 = v11;
         v10 = as_u32(v11);
     }
-    if (a2->f0x9c_8 == 1) {
+    if (__builtin_expect(!!(a2->f0x9c_8 == 1), 0)) {
         a3->f0x94_32 = 0x3f0ccccd;
     }
     return as_f32(v10);

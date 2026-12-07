@@ -10,7 +10,7 @@ void *class_146353400::vf16(void *a2)
     struct s_1418a9240_0 *v1;
 
     v1 = (struct s_1418a9240_0 *)this->f0x170_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         *(uint128_t *)a2 = 0;
     } else {
         sub_1418a9240(v1, a2);

@@ -5,7 +5,7 @@
 
 int32_t sub_145322500(void *a1, int32_t a2)
 {
-    uint8_t v1;
+    int8_t v1;
     uint32_t v2, v3, v4, v5;
 
     if (a2 < 1) {

@@ -26,7 +26,7 @@ uint64_t sub_14595d3a0(struct s_14595d3a0_0 *a1, int32_t a2)
         v5 = sub_14595d420(a1, 1);
         v6 = a1->f0xb224_32;
     }
-    if (v1 != v6) {
+    if (__builtin_expect(!!(v1 != v6), 0)) {
         return sub_14595d460(a1, v1, v6);
     }
     return v5;
@@ -37,7 +37,7 @@ uint64_t sub_14595d420(struct s_14595d420_0 *a1, uint8_t a2)
     uint64_t v1, v2;
 
     v1 = a1->f0xb240_64;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v2 = 0;
     } else {
         if ((v1 >> 32) & 1 && (int32_t)a1->f0xb268_32 < 3) {

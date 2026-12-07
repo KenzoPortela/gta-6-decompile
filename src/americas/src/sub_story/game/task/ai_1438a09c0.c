@@ -50,8 +50,8 @@ uint64_t sub_1438a09c0(void *a1, uint32_t a2)
             v23 = ((v22 >> 13) ^ v22) * 0xc2b2ae35;
             v24 = (v23 >> 16) ^ v23;
             v25 = *(uint32_u *)a1;
-            v26 = (uint8_t)v24 & 0x7f;
             v27 = (v25 - 1) & (v24 >> 7);
+            v26 = (uint8_t)v24 & 0x7f;
             v28 = v25;
             do {
                 v29 = v2 + (uint64_t)v27 * 0x3510;
@@ -73,7 +73,7 @@ uint64_t sub_1438a09c0(void *a1, uint32_t a2)
                 v37 = *(uint32_u *)v36;
                 v38 = v19 + 20;
                 v39 = *(uint32_u *)v38;
-                if (v39 == 0 || (v37 & 0xfffffff) != 2) {
+                if (__builtin_expect(!!(v39 == 0 || (v37 & 0xfffffff) != 2), 0)) {
                     *(uint32_u *)v34 = v37;
                     *(uint32_u *)(v33 + 36) = v39;
                     *(uint64_u *)v36 = 2;
@@ -92,7 +92,7 @@ uint64_t sub_1438a09c0(void *a1, uint32_t a2)
                         v45 = (v44 >> 8) | v44;
                         v46 = (v45 >> 16) | v45;
                         v47 = (v46 >> 32) | v46;
-                        if (v47 > 46) {
+                        if (__builtin_expect(!!(v47 > 46), 0)) {
                             v48 = v47 + 1;
                             *(uint32_u *)v34 = (uint32_t)(v48 >> 4);
                             v40 = (v48 >> 4) * 400;

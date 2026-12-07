@@ -62,7 +62,7 @@ void sub_14257e4a0(struct s_14257e4a0_0 *a1, uint32_t a2)
             } else if ((v40 & v37) != 0) {
                 v41 = 1;
             } else {
-                if ((v38 & v39) == 0 && (v40 & v36) == 0) {
+                if (__builtin_expect(!!((v38 & v39) == 0 && (v40 & v36) == 0), 0)) {
                     return;
                 }
                 v41 = 0;
@@ -86,7 +86,7 @@ void sub_14257e4a0(struct s_14257e4a0_0 *a1, uint32_t a2)
     v49 = v_fsub32x4(v48, *(uint128_u *)&a1->f0x10_32);
     v50 = v_fsub32x4(v48, *(uint128_u *)a1);
     v51 = v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v50, v50, 2, 0, 5, 7)), v_shuffle32x4(v49, v49, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v50, v50, 1, 2, 4, 7), v_shuffle32x4(v49, v49, 2, 0, 5, 7)));
-    if (0.0f > as_f32((uint32_t)v_shuffle64x2(v51, v51, 1, 2))) {
+    if (__builtin_expect(!!(0.0f > as_f32((uint32_t)v_shuffle64x2(v51, v51, 1, 2))), 0)) {
         *(uint128_t *)v46 = v_fsub32x4(v47, v45);
     }
     return;

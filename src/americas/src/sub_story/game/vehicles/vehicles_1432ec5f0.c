@@ -50,7 +50,7 @@ uint64_t sub_1432ec5f0(struct s_1432ec5f0_0 *a1, void *a2, uint32_t a3)
             v18 = *(uint32_u *)((v16 != 0 ? (uint64_t)v17 : (uint64_t)v16) + 32);
             v19 = v1;
             do {
-                if (v18 == v19) {
+                if (__builtin_expect(!!(v18 == v19), 1)) {
                     v20 = v17;
                     goto continue_b22;
                 }
@@ -59,7 +59,7 @@ uint64_t sub_1432ec5f0(struct s_1432ec5f0_0 *a1, void *a2, uint32_t a3)
                 v23 = 0;
                 v24 = v14;
                 do {
-                    if (v21 > v19) {
+                    if (__builtin_expect(!!(v21 > v19), 0)) {
                         v24 = (uint32_t)v22 - 1;
                     } else {
                         v23 = (uint32_t)v22 + 1;

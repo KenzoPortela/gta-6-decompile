@@ -101,8 +101,8 @@ struct class_1463be090 *class_1463be090::vf4()
         if (v4 == v7) {
             v9 = atomic_add32((uint64_t)&v3->f0x10_32, 1);
             v10 = v3->f0x28_64 + v5;
-            *(uint32_u *)v10 = *(uint32_u *)v10 | v3->f0x30_32;
             v11 = (void *)v3->f0x0_64;
+            *(uint32_u *)v10 = *(uint32_u *)v10 | v3->f0x30_32;
             if (v11 == NULL) break;
             v12 = ((struct class_1463be090 *)(((char *)(v11)) + v3->f0x8_32 * (uint32_t)v4));
             if (v3->f0x18_64 != 0) {

@@ -50,7 +50,7 @@ void sub_1458ce940(struct class_146519880 *a1)
 
     v1 = ((struct s_1419118a0_1 *)(*(ptr_u *)(a1->f0x118_64 + 64)));
     v2 = (struct s_1458ce940_33 *)sub_141be7cd0(v1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return;
     }
     if ((v2->f0x2f_8 & 0x20) == 0) {
@@ -105,7 +105,7 @@ int8_t sub_1458cead0(void *a1, uint32_t a2, void *a3)
 
     v1 = *(uint128_t *)a1;
     v2 = 1;
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, 0)) & 7) != 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, 0)) & 7) != 0), 0)) {
         v3 = v_fsub32x4(*(uint128_t *)a3, v1);
         v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
         v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
@@ -133,7 +133,7 @@ void sub_1458ceb40(struct class_146519880 *a1)
     v1 = ((struct s_1419118a0_1 *)(*(ptr_u *)(a1->f0x118_64 + 64)));
     v2 = v1->f0x30_32 == 8 ? v1 : NULL;
     v3 = v2 == NULL;
-    if (v3 || a1->f0x255_8 == 0) {
+    if (__builtin_expect(!!(v3 || a1->f0x255_8 == 0), 0)) {
         if (!v3) {
             v4 = (struct s_1458ceb40_34 *)sub_14130ca10();
             if (v4 != NULL) {
@@ -154,7 +154,7 @@ void sub_1458ceb40(struct class_146519880 *a1)
             ((struct class_1463fc300 *)((struct class_1463fc300 *)v4))->ctor((uint32_t)v7, 0, 0, ((uint64_t)(&local_58)), v6, 0);
         }
         v8 = v2->f0x44_f32;
-        if (v8 >= 0.0f) {
+        if (__builtin_expect(!!(v8 >= 0.0f), 0)) {
             *(float_u *)local_48 = v8;
             *(uint64_u *)&local_48[8] = 0x500000000;
             sub_1409c7a60(((struct s_140341340_1 *)(local_48)), v8);
@@ -185,7 +185,7 @@ void sub_1458cecb0(struct s_1458cecb0_0 *a1)
         local_28 = *(uint128_t *)(((char *)((void *)a1)) + 32);
         local_38 = *(uint128_t *)(((char *)((void *)a1)) + 16);
         sub_1443b4a30(((struct s_140406f40_0 *)(a1)), &local_38, &local_28, v2, v1, 0);
-        if (a1->f0x9_8 != 1) {
+        if (__builtin_expect(!!(a1->f0x9_8 != 1), 1)) {
             return;
         }
     }
@@ -289,7 +289,7 @@ void *sub_1458cefc0(uint32_t a1)
     uint32_t v2, v3, v4;
     void *v5;
 
-    if (a1 == 0x1ffff) {
+    if (__builtin_expect(!!(a1 == 0x1ffff), 1)) {
         return NULL;
     }
     v1 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14ab7f648));

@@ -91,9 +91,9 @@ int32_t sub_141be2cc0(struct s_141be2cc0_0 *a1, void *a2, uint32_t a3, uint32_t 
                     v10 = (void *)a1 + 448;
                     v11 = (void *)a1 + 152;
                     v12 = (void *)sub_1452d5b70(a1->f0x58_64, a1->f0x74_32);
-                    if ((uint8_t)sub_141897770(a1->f0x10_64, v12, v11, v10) != 0) {
-                        a1->f0xec_8 = 2;
+                    if (__builtin_expect(!!((uint8_t)sub_141897770(a1->f0x10_64, v12, v11, v10) != 0), 1)) {
                         v9 = ((uint64_t)a1 & 0xffffffffffffff00) | 1;
+                        a1->f0xec_8 = 2;
                         sub_144d9dab0(v2);
                         return v9;
                     }

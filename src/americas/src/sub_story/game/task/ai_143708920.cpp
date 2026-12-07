@@ -120,11 +120,11 @@ int8_t class_1465001f0::vf4(struct s_14004dc20_0 *a2)
     uint8_t local_54[20];
 
     v1 = (struct s_143708ac0_32 *)sub_144e6ea00(a2, this->f0x10_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = (struct s_143708ac0_33 *)sub_144f68b80(v1->f0x9c_32);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return 0;
     }
     v3 = this->f0x18_32;
@@ -137,14 +137,14 @@ int8_t class_1465001f0::vf4(struct s_14004dc20_0 *a2)
     }
     v5 = (struct s_143708ac0_34 *)sub_140081740(v2, v4);
     v6 = v5->f0x1a4_32;
-    if (v6 == 0) {
+    if (__builtin_expect(!!(v6 == 0), 1)) {
         return 0;
     }
     v7 = (void *)v5->f0x1a8_64;
     v8 = this->f0x28_16;
     v9 = this->f0x30_32;
-    v10 = *(uint32_u *)&g_14ab76ae0;
     v11 = *(ptr_u *)&g_14ab76ae8;
+    v10 = *(uint32_u *)&g_14ab76ae0;
     v12 = (void *)this->f0x20_64;
     *(uint64_u *)&local_54[4] = 0;
     v13 = ((char *)(v7)) + ((uint64_t)v6 << 2);
@@ -168,7 +168,7 @@ int8_t class_1465001f0::vf4(struct s_14004dc20_0 *a2)
                 v26 = ((char *)(v11)) + (uint64_t)v25 * 1296;
                 v27 = *(uint128_t *)v26;
                 v28 = movemask8x16(v_eq8x16(v27, v_shuffle8x16(v23, v23, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v28 != 0) {
+                if (__builtin_expect(!!(v28 != 0), 0)) {
                     local_5c = v16;
                     v29 = ((char *)(v26)) + 16;
                     v30 = (uint16_t)v28;
@@ -189,7 +189,7 @@ int8_t class_1465001f0::vf4(struct s_14004dc20_0 *a2)
                             v17 = (uint32_t)v17;
                             if (v37 != 0) {
                                 *(ptr_u *)&local_54[12] = v36;
-                                if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1401337d0)(v37, v4, 0)   == 0) {
+                                if (__builtin_expect(!!((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1401337d0)(v37, v4, 0)   == 0), 1)) {
                                     v38 = v17;
                                     v10 = v17;
                                     v16 = local_5c;

@@ -47,7 +47,7 @@ void sub_14362a260(void *a1, void *a2, uint8_t a3)
     v3 = v_fsub32x4(v2, v1);
     v4 = v_shuffle32x4(v3, v3, 1, 1, 3, 3);
     v5 = v_fmul32x4(v_fadd32x4(v2, v1), u128(0x3f0000003f000000, 0x3f0000003f000000));
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v6 = f32_fma(-as_f32((uint32_t)v4), 0.5f, -0.0f);
     } else {
         v6 = as_f32((uint32_t)v4) * 0.5f;
@@ -93,7 +93,7 @@ uint128_t sub_14362a3d0(struct s_14362a3d0_0 *a1)
             v2 = a1->f0x9c_32;
             if ((uint8_t)sub_144e52850(v2) == 0) {
                 v3 = (struct s_14362a3d0_32 *)sub_144f03110(v2);
-                if (v3 != NULL) {
+                if (__builtin_expect(!!(v3 != NULL), 1)) {
                     if ((uint8_t)sub_14296bbb0(v3->f0x50_32) != 0) goto L_b5;
                 }
                 v4 = (struct s_14362a3d0_33 *)sub_1450f21c0(v2);

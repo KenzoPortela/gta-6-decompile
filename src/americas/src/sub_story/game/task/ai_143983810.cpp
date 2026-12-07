@@ -308,7 +308,7 @@ int16_t class_14651fbe0__vf2(uint64_t a1, uint32_t a2, uint64_t a3, uint8_t a4)
         sub_143983dc0(v1, a2, a3, a4);
     }
     v2 = *(uint16_u *)&g_149099748;
-    if (v2 == *(uint16_u *)&g_14909974a) {
+    if (__builtin_expect(!!(v2 == *(uint16_u *)&g_14909974a), 0)) {
         sub_145d9a1b0((uint64_t)v2 + 16, v2);
         v3 = *(uint16_u *)&g_149099748;
     } else {

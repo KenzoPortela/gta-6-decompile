@@ -20,7 +20,7 @@ void *class_1465c2cb0::vf1(void *a2)
     *(uint128_t *)a2 = *(uint128_t *)v1;
     v2 = *(uint128_t *)a2;
     v3 = this->f0x34_32;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         *(uint128_t *)a2 = v2;
         return a2;
     }

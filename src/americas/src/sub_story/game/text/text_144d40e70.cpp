@@ -58,8 +58,8 @@ uint64_t sub_144d40f20(uint64_t a1, struct s_144d40f20_1 *a2, uint64_t a3, uint6
         v4 = ((char *)(v5)) + 152;
         v3 = ((struct s_1402bd670_32 *)(((char *)(v5)) + 128));
     }
-    *(uint32_u *)v4 = *(uint32_u *)v4 + 1;
     v6 = (struct s_144d40f20_34 *)v1->f0x50_64;
+    *(uint32_u *)v4 = *(uint32_u *)v4 + 1;
     v7 = v1->f0x40_32 & 0x1f;
     v8 = v7 == 12;
     v9 = ((uint64_t)v7 & 0xffffffffffffff00) | v8;
@@ -79,7 +79,7 @@ uint64_t sub_144d40f20(uint64_t a1, struct s_144d40f20_1 *a2, uint64_t a3, uint6
     }
     v13 = v3->f0x18_32;
     v3->f0x18_32 = v13 - 1;
-    if (v13 == 1) {
+    if (__builtin_expect(!!(v13 == 1), 0)) {
         return ((uint64_t)(sub_140d0a190(v3, v9)));
     }
     return (uint64_t)v10;

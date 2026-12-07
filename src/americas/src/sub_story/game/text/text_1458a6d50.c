@@ -6,9 +6,9 @@
 int8_t sub_1458a6d50(struct s_1458a6d50_0 *a1)
 {
     uint64_t rax;
-    uint32_t v1, v2;
+    int32_t v1, v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 1;
     }
     v1 = a1->f0x40_32;

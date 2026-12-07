@@ -182,7 +182,7 @@ L_b6:
         self->f0x468_64 = 0x1ffff0001ffff;
     }
     v51 = atomic_cas8((uint64_t)&self->f0x47d_8, 0, 1);
-    if ((uint8_t)-v51 != 0) {
+    if (__builtin_expect(!!((uint8_t)-v51 != 0), 0)) {
         v52 = self->f0x47d_8;
         if (v52 == 0) {
             v53 = v52;

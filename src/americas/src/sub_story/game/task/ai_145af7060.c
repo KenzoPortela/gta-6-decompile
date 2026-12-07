@@ -69,7 +69,7 @@ struct s_145af7170_0 *sub_145af7170(struct s_145af7170_0 *a1)
     a1->f0x7c_8 = 0;
     a1->f0x90_16 = 0;
     *(uint128_u *)((void *)a1 + 128) = 0;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
@@ -96,8 +96,8 @@ void sub_145af7290(void)
 {
     *(uint32_u *)&g_1492e1a7c = 0x42c80000;
     *(uint8_t *)&g_1492e1a80 = 0;
-    *(uint64_u *)&g_1492e1a84 = 0x3f0000003f800000;
     *(uint8_t *)&g_1492e1a8c = 1;
+    *(uint64_u *)&g_1492e1a84 = 0x3f0000003f800000;
     *(uint64_u *)&g_1492e1a90 = 0;
     *(uint64_u *)((void *)&g_1492e1a90 + 8) = 0x3dcccccd3f000000;
     *(uint32_u *)&g_1492e1aa0 = 0x40e00000;

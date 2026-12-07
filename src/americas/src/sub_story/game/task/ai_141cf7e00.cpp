@@ -128,7 +128,7 @@ void sub_141cf8070(void *a1, uint32_t a2)
     uint32_t v3, v8, v15, v16, v17;
     void *v4, *v5, *v11, *v12;
     uint64_t v6, v7, v13, v14;
-    int32_t v10;
+    uint32_t v10;
 
     if (a2 == 0) {
         v1 = NULL;
@@ -192,7 +192,7 @@ void sub_141cf8070(void *a1, uint32_t a2)
             }
         }
     }
-    if (v9 != NULL) {
+    if (__builtin_expect(!!(v9 != NULL), 0)) {
         v1 = v9->f0x19_8 != 0 ? v9 : NULL;
         *(ptr_u *)a1 = v1;
         return;
@@ -213,7 +213,7 @@ void sub_141cf8140(struct s_141cf8140_0 *a1, struct s_141cf8140_1 *a2, void *a3,
 
     for (;;) {
         v1 = a1->f0x0_32;
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 1)) {
             v2 = *(uint32_u *)a3;
             v3 = (void *)a1->f0x8_64;
             v4 = v1 - 1;
@@ -261,7 +261,7 @@ void sub_141cf8140(struct s_141cf8140_0 *a1, struct s_141cf8140_1 *a2, void *a3,
                 v6 = (v6 + 1) & v4;
             }
             v20 = a1->f0x4_32;
-            if (v20 == v1 * 1392 / 100) {
+            if (__builtin_expect(!!(v20 == v1 * 1392 / 100), 0)) {
                 v21 = v20;
                 goto continue_b12;
             }
@@ -367,7 +367,7 @@ void sub_141cf8300(struct s_141cf8300_0 *a1, uint32_t a2)
             v30 = *(uint32_u *)v29;
             v31 = ((char *)(v19)) + 8;
             v32 = *(uint32_u *)v31;
-            if (((v32 != 0) | (v30 == 0)) != 1) {
+            if (__builtin_expect(!!(((v32 != 0) | (v30 == 0)) != 1), 0)) {
                 v33 = (void *)sub_144d9c140(8, (uint64_t)v30 << 4);
                 v34 = ((char *)(v27)) + 32;
                 *(ptr_u *)v34 = v33;

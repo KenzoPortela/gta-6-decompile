@@ -71,7 +71,7 @@ struct class_146519cc0 *class_146519cc0::ctor()
 void sub_1457f4390(struct class_146519440 *a1)
 {
     sub_144ecf9d0(((struct class_1463ca1c0 *)(a1)));
-    if (a1->f0x373_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x373_8 == 1), 0)) {
         if (*(uint8_t *)(((char *)(sub_142cba0e0(((struct class_146402ad0 *)(((char *)((void *)a1)) + 448))))) + 1) != 1) {
             sub_144ecf9b0(); return;
         }
@@ -124,7 +124,7 @@ void sub_1457f4470(struct class_146519440 *a1, uint32_t a2)
         }
     }
     v3 = (struct s_1457f4470_32 *)sub_1457f4520(((struct class_14632f570 *)(a1->f0x20_64)), a1->f0x68_32);
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v3->f0x13c_8 = 1;
         return;
     }
@@ -135,7 +135,7 @@ void *sub_1457f4520(struct s_1457f4520_0 *a1, uint32_t a2)
 {
     void *v1;
 
-    if (a2 == 0 || a1 == NULL) {
+    if (__builtin_expect(!!(a2 == 0 || a1 == NULL), 0)) {
         v1 = NULL;
     } else {
         v1 = (a1->f0xd0_32 & 0x7ff) == 126 ? (void *)a1 : NULL;

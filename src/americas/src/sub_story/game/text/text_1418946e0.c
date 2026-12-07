@@ -86,7 +86,7 @@ void *sub_141894800(struct s_141894800_0 *a1)
     void *v3, *v4;
 
     v1 = a1->f0x8_16;
-    if (v1 == a1->f0xa_16) {
+    if (__builtin_expect(!!(v1 == a1->f0xa_16), 0)) {
         sub_141894860(a1, (uint64_t)v1 + 16, v1);
         v2 = a1->f0x8_16;
     } else {
@@ -125,7 +125,7 @@ void sub_141894860(struct s_141894860_0 *a1, uint32_t a2, uint32_t a3)
             v8 = v8 - 36;
         } while (v8 != 0);
     }
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_144d9c130(v2);
     }
     a1->f0xa_16 = a2;

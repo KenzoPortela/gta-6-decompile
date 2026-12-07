@@ -38,7 +38,7 @@ void sub_1436bb640(struct s_1436bb640_0 *a1, uint32_t a2, struct s_1458637d0_1 *
     struct s_1436bb640_34 *v18;
 
     v1 = a1->f0x10f8_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = v1;
     } else {
         v3 = (uint32_t)sub_1400f6200(10);

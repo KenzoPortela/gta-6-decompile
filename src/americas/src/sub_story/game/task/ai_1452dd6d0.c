@@ -9,7 +9,7 @@ void sub_1452dd6d0(struct s_1452dd6d0_0 *a1, struct s_1452dd6d0_1 *a2)
     uint16_t v1;
     uint8_t v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
         v2 = 0;
     } else {

@@ -7,7 +7,7 @@
 
 int32_t class_14621d5c0::vf22()
 {
-    if (*(uint32_u *)&g_14abbef44 >= this->f0xd8_32) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14abbef44 >= this->f0xd8_32), 1)) {
         return sub_144f98280(((struct class_146209ce0 *)(this)));
     }
     return 0;

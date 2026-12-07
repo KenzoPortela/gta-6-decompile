@@ -13,7 +13,7 @@ void sub_14451db50(void)
 
     *(ptr_u *)&g_149e25d40 = (void *)&g_146187b70;
     v1 = *(uint16_u *)&g_149e25d52;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(ptr_u *)&g_149e25d48;

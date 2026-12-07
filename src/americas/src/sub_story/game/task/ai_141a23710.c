@@ -13,8 +13,8 @@ int8_t sub_141a23710(struct s_141a23710_0 *a1, struct s_141a23710_1 *a2)
         return 1;
     }
     if (v1 <= v2) {
-        v3 = a1->f0x170_32;
         v4 = a2->f0x170_32;
+        v3 = a1->f0x170_32;
         if (((v3 ^ v4) | (v1 ^ v2)) == 0) {
             return (int32_t)a1->f0x174_32 < (int32_t)a2->f0x174_32;
         }

@@ -25,7 +25,7 @@ void sub_145242c30(void *a1, void *a2)
 {
     uint128_t v1, v2, v3, v4, v5;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
         v2 = u128(0xff7fffffff7fffff, 0xff7fffffff7fffff);
     } else {

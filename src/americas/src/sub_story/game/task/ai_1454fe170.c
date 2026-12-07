@@ -23,12 +23,12 @@ void sub_1454fe170(struct s_1454fe170_0 *a1, int32_t a2, struct s_1454fe170_2 *a
     }
     v1 = ((int64_t)a2 << 4) + (uint64_t)a1;
     do {
-        if ((int16_t)a3->f0x30_16 > (int16_t)a1->f0x6_16) {
+        if (__builtin_expect(!!((int16_t)a3->f0x30_16 > (int16_t)a1->f0x6_16), 1)) {
             v2 = 0;
         } else {
             v2 = (int16_t)a1->f0x0_16 <= (int16_t)a3->f0x36_16;
         }
-        if ((int16_t)a3->f0x32_16 > (int16_t)a1->f0x8_16) {
+        if (__builtin_expect(!!((int16_t)a3->f0x32_16 > (int16_t)a1->f0x8_16), 0)) {
             v3 = 0;
         } else {
             v4 = a1->f0x2_16;

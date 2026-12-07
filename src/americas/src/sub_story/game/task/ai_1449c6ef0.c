@@ -9,7 +9,7 @@ void sub_1449c6ef0(struct s_1449c6ef0_0 *a1, uint32_t a2, uint8_t a3)
     struct s_1449c6ef0_32 *v1;
     uint32_t v2;
 
-    if (((a2 != 1024) | (a3 ^ 1)) == 0) {
+    if (__builtin_expect(!!(((a2 != 1024) | (a3 ^ 1)) == 0), 0)) {
         v1 = (struct s_1449c6ef0_32 *)a1->f0x10_64;
         if (v1 != NULL) {
             if ((uint8_t)(v1->f0xfa_8 - 12) <= 2) {

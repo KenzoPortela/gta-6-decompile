@@ -16,7 +16,7 @@ int8_t sub_140343b90(struct s_140343b90_0 *a1, uint32_t a2)
     uint32_t v1;
 
     v1 = a1->f0x244_32;
-    if (v1 < a1->f0x124_32) {
+    if (__builtin_expect(!!(v1 < a1->f0x124_32), 0)) {
         return *(uint32_u *)(a1->f0x128_64 + ((uint64_t)v1 << 5) + 4) == a2;
     }
     return 0;

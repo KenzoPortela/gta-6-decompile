@@ -26,7 +26,7 @@ int8_t sub_141becb00(struct s_141becb00_0 *a1, void *a2, void *a3)
     struct s_1457d1ec0_0 *v1;
     int64_t v2;
     uint64_t v3, v4, v6, v7, v9, v10, v11, v12, v14, v15;
-    uint32_t v5, v13;
+    int32_t v5, v13;
     void *v8;
     uint16_t v16;
     uint8_t local_38[12];

@@ -14,8 +14,8 @@ void *sub_1431a3340(uint32_t a1)
     bool v19;
 
     v1 = *(uint32_u *)&g_1480086b0;
-    v2 = *(ptr_u *)&g_1480086b8;
     v3 = v1 << 4;
+    v2 = *(ptr_u *)&g_1480086b8;
     if (v3 == 0) {
         v4 = 0;
     } else {

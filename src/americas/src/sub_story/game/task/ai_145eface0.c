@@ -8,8 +8,8 @@ void sub_145eface0(uint64_t a1)
 {
     uint32_t v1;
 
-    v1 = (uint32_t)a1 + 65;
     *(uint32_u *)&g_146c2434c = a1 + 1;
+    v1 = (uint32_t)a1 + 65;
     *(uint32_u *)&g_14929c608 = v1;
     *(uint32_u *)&g_146c24348 = v1;
     return;

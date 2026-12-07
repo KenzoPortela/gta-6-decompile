@@ -12,7 +12,7 @@ int8_t sub_144dc9800(void *a1, int32_t a2, void *a3, void *a4, uint32_t a5, uint
     bool v9;
     uint8_t v15;
     uint128_t v16, v17, v23, v24, v25, v27, v28;
-    int32_t v18, v19, v20, v21;
+    uint32_t v18, v19, v20, v21;
 
     v1 = a5;
     v2 = (void *)a6;
@@ -30,7 +30,7 @@ int8_t sub_144dc9800(void *a1, int32_t a2, void *a3, void *a4, uint32_t a5, uint
             v11 = (uint64_t)v3 + ((uint64_t)*(uint32_u *)v10 << 2) + 40;
             v12 = *(uint32_u *)v11 + 1;
             *(uint32_u *)v11 = v12;
-            if (v12 == v1) {
+            if (__builtin_expect(!!(v12 == v1), 0)) {
                 *(uint32_u *)((void *)v3 + ((uint64_t)*(uint32_u *)v10 << 2) + 40) = 0;
             }
             v6 = v6 + 1;

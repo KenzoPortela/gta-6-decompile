@@ -136,8 +136,8 @@ void sub_142e2b950(struct s_142e2b950_0 *a1, struct s_142e2b950_1 *a2)
     if (a2 == NULL) {
         v7 = 0;
     } else {
-        a2->f0x78_32 = 0x1ffff;
         v8 = a2->f0x0_32;
+        a2->f0x78_32 = 0x1ffff;
         if (v8 == 0x1ffff) {
             v7 = 0;
         } else {
@@ -179,7 +179,7 @@ void sub_142e2b950(struct s_142e2b950_0 *a1, struct s_142e2b950_1 *a2)
 
 int32_t sub_142e2baa0(struct s_142e2baa0_0 *a1, struct s_142e2baa0_1 *a2, uint8_t a3, void *a4, uint64_t a5)
 {
-    uint32_t v1, v3, v5, v6, v8, v9, v11, v12;
+    int32_t v1, v3, v5, v6, v8, v9, v11, v12;
     struct s_142e2baa0_32 *v2;
     void *v4;
     uint64_t v7, v10, v13;
@@ -206,8 +206,8 @@ int32_t sub_142e2baa0(struct s_142e2baa0_0 *a1, struct s_142e2baa0_1 *a2, uint8_
     if (a1->f0x8_64 == 0) {
         return 0;
     }
-    v8 = v2->f0x8_32;
     v9 = a2->f0x0_32;
+    v8 = v2->f0x8_32;
     v10 = v3 * v8 + v7;
     if (v9 != 0x1ffff) {
         v11 = v9 & 0x1ffff;
@@ -305,7 +305,7 @@ int32_t sub_142e2bb60(struct s_142e2bb60_0 *a1, struct s_142e2bb60_1 *a2, uint8_
     } else {
         v22 = 10.0f;
     }
-    if (v22 > as_f32((uint32_t)-(int32_t)v20 & as_u32(v19))) {
+    if (__builtin_expect(!!(v22 > as_f32((uint32_t)-(int32_t)v20 & as_u32(v19))), 0)) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
@@ -346,7 +346,7 @@ int32_t sub_142e2bb60(struct s_142e2bb60_0 *a1, struct s_142e2bb60_1 *a2, uint8_
     v36 = as_f32(local_f8);
     v37 = *(ptr_u *)&local_ec[4];
     v38 = *(ptr_u *)&local_ec[12];
-    if (v34 > (v36 + as_f32(local_f0)) * v35) {
+    if (__builtin_expect(!!(v34 > (v36 + as_f32(local_f0)) * v35), 1)) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
@@ -386,7 +386,7 @@ int32_t sub_142e2bb60(struct s_142e2bb60_0 *a1, struct s_142e2bb60_1 *a2, uint8_
     v46 = v44 ^ u128(0x8000000080000000, 0x8000000080000000);
     v47 = insert128(v46, as_u32(f32_max_x86(as_f32((uint32_t)v46), as_f32((uint32_t)v44))), 0, 32);
     v48 = insert128(v45, as_u32(as_f32((uint32_t)v45) + as_f32(local_f4) + *(float_u *)local_ec), 0, 32);
-    if (v21) {
+    if (__builtin_expect(!!(v21), 1)) {
         v49 = 0x41100000;
     } else {
         v49 = 0x40e00000;

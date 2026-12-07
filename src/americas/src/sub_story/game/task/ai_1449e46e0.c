@@ -19,9 +19,9 @@ int32_t sub_1449e4700(int32_t a1)
 {
     uint32_t v1;
 
-    if (a1 != 8) {
-        if (a1 > 11) {
-            if (a1 == 12) {
+    if (__builtin_expect(!!(a1 != 8), 0)) {
+        if (__builtin_expect(!!(a1 > 11), 0)) {
+            if (__builtin_expect(!!(a1 == 12), 1)) {
                 return 518;
             }
             if (a1 == 14) {
@@ -33,7 +33,7 @@ int32_t sub_1449e4700(int32_t a1)
             return 514;
         }
         if (a1 != 1 && a1 != 4) {
-            if (a1 != 9) {
+            if (__builtin_expect(!!(a1 != 9), 1)) {
                 return sub_1449e46e0((uint32_t)a1);
             }
             return 485;

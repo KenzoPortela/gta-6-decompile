@@ -14,7 +14,7 @@ int32_t class_146376ea0::vf3(void *a2, struct s_142d19690_2 *a3)
     bool v8;
 
     v1 = (struct s_142d19690_32 *)a3->f0x10_64;
-    if (v1 == NULL || v1->f0x30_16 == 0) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x30_16 == 0), 1)) {
         v2 = 0;
     } else {
         v3 = ((struct s_1400682f0_33 *)(((char *)((void *)v1)) + 32));

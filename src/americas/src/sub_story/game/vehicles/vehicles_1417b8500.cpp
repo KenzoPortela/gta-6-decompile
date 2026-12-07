@@ -34,7 +34,7 @@ uint64_t sub_1417b8520(struct s_1417b8520_0 *a1)
     v2 = a1->f0x6b8_64;
     *(uint64_u *)local_38 = v2;
     a1->f0x6b8_64 = (uint64_t)local_38;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         a1->f0x6b8_64 = v2;
         return (uint64_t)v1;
     }

@@ -23,7 +23,7 @@ int8_t sub_14274b8e0(uint32_t a1)
 
 int8_t sub_14274b910(uint32_t a1)
 {
-    if (a1 == 0xbe885bb1) {
+    if (__builtin_expect(!!(a1 == 0xbe885bb1), 0)) {
         if ((uint8_t)sub_145a7eaa0() == 0) {
             return sub_142213350();
         }

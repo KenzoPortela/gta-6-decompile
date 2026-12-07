@@ -11,7 +11,7 @@ uint64_t class_1465283d0::vf1(void *a2)
     void *v9;
     uint128_t local_18;
 
-    if ((this->f0x1d8_8 & 1) == 0) {
+    if (__builtin_expect(!!((this->f0x1d8_8 & 1) == 0), 0)) {
         v1 = v_fsub32x4(*(uint128_t *)a2, *(uint128_u *)(((char *)((void *)this)) + 80));
         v2 = v_shuffle32x4(v_fmul32x4(v1, *(uint128_u *)(((char *)((void *)this)) + 32)), 0, 0, 1, 2, 7);
         v3 = v_shuffle32x4(v_fmul32x4(v1, *(uint128_u *)(((char *)((void *)this)) + 48)), 0, 0, 1, 2, 7);
@@ -22,7 +22,7 @@ uint64_t class_1465283d0::vf1(void *a2)
         v8 = ((uint64_t)v7 & 0xffffffffffffff00) | (uint8_t)((~(uint8_t)v7 & 7) == 0);
     } else {
         v9 = (void *)this->f0x1d0_64;
-        if (v9 == NULL) {
+        if (__builtin_expect(!!(v9 == NULL), 0)) {
             v8 = 0;
         } else {
             local_18 = *(uint128_t *)a2;

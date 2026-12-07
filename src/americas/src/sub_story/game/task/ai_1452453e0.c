@@ -38,12 +38,12 @@ float sub_1452453e0(struct s_1452453e0_0 *a1, struct s_1452453e0_1 *a2, void *a3
             v12 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7)));
             v13 = as_f32(rsqrtss(as_u32(v12)));
             v14 = as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v12) & as_u32(f32_fma(f32_fma(v13 * v13 * v12, -0.5f, 0.5f), v13, v13) * v12));
-            if (!(0.05f >= v14)) {
+            if (__builtin_expect(!!(!(0.05f >= v14)), 0)) {
                 if (a1->f0xf76_8 != 1 || a2->f0xf76_8 != 1) {
                     return f32_fma(1.0f - v9, a1->f0xf8_f32, v9);
                 }
                 v15 = v_fmul32x4(v_fsub32x4(*(uint128_t *)a2, *(uint128_u *)a1), v2);
-                if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v15, v15, 0, 2, 4, 6), v_shuffle32x4(v15, v15, 1, 3, 5, 7))) > 0.0f) {
+                if (__builtin_expect(!!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v15, v15, 0, 2, 4, 6), v_shuffle32x4(v15, v15, 1, 3, 5, 7))) > 0.0f), 0)) {
                     v16 = v9 - v11;
                     v17 = v_shuffle32x4(v10, 0, 0, 1, 2, 7);
                     v18 = v_fadd32x4(v_shuffle32x4(v17, v17, 0, 2, 4, 6), v_shuffle32x4(v17, v17, 1, 3, 5, 7));
@@ -70,7 +70,7 @@ float sub_1452453e0(struct s_1452453e0_0 *a1, struct s_1452453e0_1 *a2, void *a3
                     v9 = v11;
                 }
             } else {
-                if (v7 == 0) {
+                if (__builtin_expect(!!(v7 == 0), 0)) {
                     v9 = v11;
                 }
                 if (a2->f0xf75_8 != 0) {
@@ -97,20 +97,10 @@ int32_t sub_1452456e0(uint64_t a1)
 {
     uint32_t v1;
 
-    if ((int32_t)a1 > 31) {
-        if ((uint32_t)a1 == 255) {
-            return 7;
-        }
-        if ((uint32_t)a1 == 64) {
-            return 6;
-        }
-        if ((uint32_t)a1 == 32) {
-            return 5;
-        }
-    } else {
+    if (!((int32_t)a1 > 31)) {
         v1 = a1 - 1;
-        if (v1 > 7) {
-            if ((uint32_t)a1 == 16) {
+        if (__builtin_expect(!!(v1 > 7), 1)) {
+            if (__builtin_expect(!!((uint32_t)a1 == 16), 0)) {
                 return 4;
             }
         } else {
@@ -128,6 +118,16 @@ int32_t sub_1452456e0(uint64_t a1)
             default:
                 __unreachable();
             }
+        }
+    } else {
+        if (__builtin_expect(!!((uint32_t)a1 == 255), 1)) {
+            return 7;
+        }
+        if ((uint32_t)a1 == 64) {
+            return 6;
+        }
+        if ((uint32_t)a1 == 32) {
+            return 5;
         }
     }
     return 7;

@@ -13,7 +13,7 @@ void sub_14576a8e0(struct s_14576a8e0_0 *a1, struct s_14534beb0_0 *a2)
     uint64_t v1;
     struct s_14576a930_0 *v2;
 
-    if (a1 != NULL && a2 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL && a2 != NULL), 1)) {
         v1 = sub_14534beb0(a2);
         if (v1 != 0) {
             v2 = (struct s_14576a930_0 *)sub_1403acc10(a1->f0x9c_32);

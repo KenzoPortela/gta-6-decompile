@@ -923,8 +923,8 @@ void sub_14566265d(uint64_t a1, struct s_14566265d_1 *a2, struct s_14566265d_2 *
     *(uint64_u *)v797 = v906;
     v916 = a1 + 184;
     *(uint64_u *)v916 = v910;
-    v917 = a2->f0x40_64;
     v918 = *(uint64_u *)v51;
+    v917 = a2->f0x40_64;
     v919 = *(uint64_u *)v56;
     v920 = *(uint64_u *)v59;
     v921 = *(uint64_u *)v66;
@@ -1226,8 +1226,8 @@ void sub_14566265d(uint64_t a1, struct s_14566265d_1 *a2, struct s_14566265d_2 *
     *(uint64_u *)v1154 = v1263;
     v1273 = a1 + 208;
     *(uint64_u *)v1273 = v1267;
-    v1274 = a2->f0x58_64;
     v1275 = *(uint64_u *)v66;
+    v1274 = a2->f0x58_64;
     v1276 = *(uint64_u *)v71;
     v1277 = *(uint64_u *)v76;
     v1278 = *(uint64_u *)v83;
@@ -1728,7 +1728,7 @@ void sub_14566265d(uint64_t a1, struct s_14566265d_1 *a2, struct s_14566265d_2 *
     __unknown("unlifted adcx",   v1860,   v1747,   v1859,   &v1861);
     *(uint64_u *)v1749 = v1858;
     *(uint64_u *)(a1 + 248) = v1861;
-    if ((uint64_t)a2 == a1 || (uint64_t)a3 == a1) {
+    if (__builtin_expect(!!((uint64_t)a2 == a1 || (uint64_t)a3 == a1), 0)) {
         *(uint128_u *)a1 = *(uint128_u *)v1;
         *(uint128_u *)(a1 + 16) = *(uint128_u *)v16;
         *(uint128_u *)(a1 + 32) = *(uint128_u *)v26;

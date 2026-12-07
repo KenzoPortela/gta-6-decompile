@@ -12,20 +12,20 @@ int32_t class_1464089a0::vf27(int32_t a2, uint32_t a3)
 {
     uint32_t v1;
 
-    if (a2 >= 0) {
+    if (__builtin_expect(!!(a2 >= 0), 1)) {
         if (a2 != 1) {
             if (a2 != 0) {
                 return 1;
             }
-            if (a3 == 2) {
+            if (__builtin_expect(!!(a3 == 2), 0)) {
                 v1 = 0;
                 this->f0xc4_8 = this->f0xc4_8 | 0x20;
                 return v1;
             }
-            if (a3 == 1) {
+            if (__builtin_expect(!!(a3 == 1), 0)) {
                 sub_143463000(this);
             } else {
-                if (a3 != 0) {
+                if (__builtin_expect(!!(a3 != 0), 1)) {
                     return 0;
                 }
                 sub_143462fb0(this);
@@ -52,10 +52,10 @@ int8_t class_1464089a0::vf32()
     uint32_t v4;
     uint64_t v5;
 
-    v1 = (struct s_143462f50_32 *)this->f0x20_64;
     v2 = this->f0x68_32 == 0;
+    v1 = (struct s_143462f50_32 *)this->f0x20_64;
     v3 = 1;
-    if (((v1 == NULL) | v2) == 0) {
+    if (__builtin_expect(!!(((v1 == NULL) | v2) == 0), 1)) {
         v4 = (int32_t)(v1->f0xd0_32 << 21) >> 21;
         if (v4 - 97 < 2 || v4 == 100) {
             v5 = VCALL(v1, 32)(v1);

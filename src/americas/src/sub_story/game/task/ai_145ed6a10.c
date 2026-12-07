@@ -19,7 +19,7 @@ void sub_145ed6a10(struct s_145ed6a10_0 *a1)
         rax = v1;
     }
     v2 = a1->f0x8_f32;
-    if (v2 >= 0.0f) {
+    if (__builtin_expect(!!(v2 >= 0.0f), 0)) {
         *(float_u *)&g_1498c143c = v2;
         *(float_u *)&g_1498c1438 = v2;
         v3 = as_u32(v2);

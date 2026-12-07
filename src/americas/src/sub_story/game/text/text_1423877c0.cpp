@@ -118,14 +118,14 @@ void class_1461cdef0::vf10(void *a2)
         return;
     }
     v1 = (uint32_t)sub_142387a70(this->f0x18_32);
-    if (v1 == 0xa4a3cb17) {
+    if (__builtin_expect(!!(v1 == 0xa4a3cb17), 0)) {
         if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 16))(a2)   != 0) {
             v2 = 1.0f;
         } else {
             v2 = 0.0f;
         }
     } else {
-        if (v1 == 0x4d0a6333) {
+        if (__builtin_expect(!!(v1 == 0x4d0a6333), 0)) {
             v3 = VCALL(a2, 5)(a2);
         } else {
             if (v1 != 0x66593d26) {
@@ -152,7 +152,7 @@ void class_1461cdef0::vf11(void *a2)
         if (v1 == -1532769513) {
             v2 = sub_141228050(a2);
         } else {
-            if (v1 != 1258009013) {
+            if (__builtin_expect(!!(v1 != 1258009013), 0)) {
                 return;
             }
             v2 = VCALL(a2, 25)(a2);
@@ -162,7 +162,7 @@ void class_1461cdef0::vf11(void *a2)
     } else if (v1 == 1563425365) {
         v2 = VCALL(a2, 27)(a2);
     } else {
-        if (v1 != 1717124390) {
+        if (__builtin_expect(!!(v1 != 1717124390), 0)) {
             return;
         }
         v2 = VCALL(a2, 16)(a2, 0);
@@ -652,11 +652,11 @@ void class_1461cde90::vf10(void *a2)
     uint32_t v1, v2, v4, v5;
     uint64_t v3;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         return;
     }
     v1 = (uint32_t)sub_142387a70(this->f0x18_32);
-    if (v1 == 0xa4a3cb17) {
+    if (__builtin_expect(!!(v1 == 0xa4a3cb17), 0)) {
         this->f0x38_32 = ((uint8_t (*)(FD_ANYARGS))VCALL(a2, 16))(a2);
         v2 = this->f0x3c_32;
         v3 = v2 + (v2 == 0);
@@ -669,7 +669,7 @@ void class_1461cde90::vf10(void *a2)
             v3 = VCALL(a2, 7)(a2);
         }
     } else {
-        if (v1 != 0x66593d26) {
+        if (__builtin_expect(!!(v1 != 0x66593d26), 0)) {
             this->sub_142388500(); return;
         }
         this->f0x38_32 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 4))(a2);
@@ -686,11 +686,11 @@ void class_1461cde90::vf10(void *a2)
 
 void class_1461cde90::vf11(void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     uint32_t v2, v4, v5, v6, v7;
     uint64_t v3;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         return;
     }
     v1 = (uint32_t)sub_1423870e0(this->f0x18_32);

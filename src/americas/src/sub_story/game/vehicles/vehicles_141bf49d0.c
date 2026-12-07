@@ -20,7 +20,7 @@ int32_t sub_141bf49e0(struct s_141bf49e0_0 *a1, uint32_t a2, uint8_t a3, uint8_t
     void *v16, *v23, *v26;
     uint128_t v20, v24;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return 0;
     }
     v1 = a1->f0x30_8;
@@ -65,7 +65,7 @@ int32_t sub_141bf49e0(struct s_141bf49e0_0 *a1, uint32_t a2, uint8_t a3, uint8_t
             v27 = (uint16_t)v25;
             for (;;) {
                 v28 = ctz32(v27);
-                if (*(uint64_u *)(v26 + (v28 << 4)) == v15) {
+                if (__builtin_expect(!!(*(uint64_u *)(v26 + (v28 << 4)) == v15), 0)) {
                     v29 = (v22 << 4) | v28;
                     v30 = ((v28 & 0xf) << 4) + ((uint64_t)v16 + (uint64_t)(v29 >> 4) * 272);
                     v31 = v29 != -1 ? v30 + 16 : 0;
@@ -76,7 +76,7 @@ int32_t sub_141bf49e0(struct s_141bf49e0_0 *a1, uint32_t a2, uint8_t a3, uint8_t
                         return 0;
                     }
                     v32 = *(uint8_t *)(v30 + 29);
-                    if (a3 == 0) {
+                    if (__builtin_expect(!!(a3 == 0), 0)) {
                         return (uint32_t)((v32 & 0xfc) == 4);
                     }
                     v33 = (v32 >> 1) & 1;

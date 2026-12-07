@@ -7,7 +7,7 @@
 
 void *class_146340410::vf3(void *a2, struct s_14003ef50_32 *a3)
 {
-    uint32_t v1, v2, v3;
+    int32_t v1, v2, v3;
     uint64_t v4, v6;
     struct s_143beac80_32 *v5;
     void *v7;
@@ -31,7 +31,7 @@ void *class_146340410::vf3(void *a2, struct s_14003ef50_32 *a3)
         v6 = v6 - 32;
     }
     v7 = (void *)v5->f0x10_64;
-    if (v7 == NULL) {
+    if (__builtin_expect(!!(v7 == NULL), 0)) {
         *(uint32_u *)a2 = v5->f0x18_32;
         return a2;
     }

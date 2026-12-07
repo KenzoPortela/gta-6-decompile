@@ -10,7 +10,7 @@ void sub_141893c80(struct class_146368ac0 *a1, struct s_141893c80_1 *a2)
     struct s_141893ce0_1 *v1;
     struct s_141893c80_32 *v2;
 
-    if (((uint8_t (*)(FD_ANYARGS))a1->vt->vf21)(a1)   == 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))a1->vt->vf21)(a1)   == 0), 0)) {
         return;
     }
     if (a1->f0x50_8 == 0) {

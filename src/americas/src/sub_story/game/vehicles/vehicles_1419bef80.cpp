@@ -37,8 +37,8 @@ struct class_146726d30 *class_146726d30::ctor()
     sub_1451a33f0(((struct s_140038110_0 *)(((char *)((void *)this)) + 2976)));
     sub_1451a33f0(((struct s_140038110_0 *)(((char *)((void *)this)) + 2992)));
     sub_1451a33f0(((struct s_140038110_0 *)(((char *)((void *)this)) + 3008)));
-    this->f0xc00_64 = 0x3e00000000000000;
     this->f0xc2c_64 = 0x7904070000000000;
+    this->f0xc00_64 = 0x3e00000000000000;
     *(uint128_u *)(((char *)((void *)this)) + 3080) = 0;
     this->f0xc18_32 = 0;
     this->f0xc34_8 = this->f0xc34_8 & 0xf8;

@@ -19,7 +19,7 @@ uint64_t class_14641ab30__vf1(struct class_14641ab30 *self, void *a2)
         *(uint8_t *)v3 = 1;
         v4 = *(uint64_u *)&g_1487669f8;
         v5 = *(uint64_u *)&g_148766a00;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             ((fn_t)v5)(v4, (uint32_t)v1, a2);
         } else {
             ((fn_t)v5)((uint32_t)v1);

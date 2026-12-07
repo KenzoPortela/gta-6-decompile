@@ -14,9 +14,9 @@ void sub_145f1abc0(struct s_145f1abc0_0 *a1, void *a2, uint64_t a3)
     if (a1->f0x10_64 == a3) {
         return;
     }
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         v1 = a1->f0x0_64;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             v2 = 0;
             a1->f0x10_64 = v2;
             return;
@@ -26,9 +26,9 @@ void sub_145f1abc0(struct s_145f1abc0_0 *a1, void *a2, uint64_t a3)
         v4 = 0;
         v2 = 0;
     } else {
-        v5 = a1->f0x0_64;
         v2 = (a3 + 3) & 0xfffffffffffffffc;
-        if (v5 == 0) {
+        v5 = a1->f0x0_64;
+        if (__builtin_expect(!!(v5 == 0), 0)) {
             local_14 = 2;
             v4 = VCALL(a2, 10)(a2, v2, &local_14);
         } else {

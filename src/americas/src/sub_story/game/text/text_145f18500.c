@@ -11,7 +11,7 @@ void sub_145f18500(uint8_t a1, uint32_t a2)
 {
     void *v1;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         if (a2 != 1) {
             if (a2 != 2) {
                 if (a2 != 3) {

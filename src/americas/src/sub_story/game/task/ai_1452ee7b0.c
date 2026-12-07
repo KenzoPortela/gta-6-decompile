@@ -10,7 +10,7 @@ void *sub_1452ee7b0(struct s_1452ee7b0_0 *a1, uint32_t a2)
     void *v5;
 
     v1 = a1->f0x1_8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return NULL;
     }
     v2 = a2 & 0x3fffffff;

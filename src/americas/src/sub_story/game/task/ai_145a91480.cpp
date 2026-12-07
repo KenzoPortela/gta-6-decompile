@@ -58,7 +58,7 @@ void sub_145a914f0(struct class_1463c9590 *a1, struct s_145a914f0_1 *a2, struct 
     uint128_t local_98;
     uint8_t local_88[64];
 
-    if (a1->f0x260_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x260_64 == 0), 1)) {
         return;
     }
     v1 = (struct s_145a914f0_32 *)sub_1416689b0(a1->f0x2f0_32);
@@ -83,8 +83,8 @@ void sub_145a914f0(struct class_1463c9590 *a1, struct s_145a914f0_1 *a2, struct 
         sub_144fbdf60(v2, local_88);
         sub_1419a0450(&local_98, a2, a3, v1->f0x8_32, v1->f0xc_32, 1);
         v4 = *(uint128_t *)&local_88[16];
-        v5 = local_98;
         local_c8 = *(uint128_t *)&local_88[48];
+        v5 = local_98;
         local_b8 = v5;
         local_d8 = v4;
         sub_143093780(&local_a8, &local_b8, &local_c8, &local_d8);

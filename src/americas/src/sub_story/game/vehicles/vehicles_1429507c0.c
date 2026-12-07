@@ -7,7 +7,7 @@
 int8_t sub_1429507c0(struct s_1429507c0_0 *a1)
 {
     int32_t v1, v2;
-    uint32_t v3, v7, v11;
+    int32_t v3, v7, v11;
     uint64_t v4, v6, v8;
     void *v5, *v14, *v15;
     struct s_1429507c0_32 *v9;

@@ -99,7 +99,7 @@ void sub_14189c760(struct class_14667af70 *a1)
     v57 = (uint32_t)v56;
     v58 = a1->f0x2c_32;
     v59 = v_fmin_x86_32x4(v_shuffle32x4(v58, v58, 0, 0, 0, 0), v_fmin_x86_32x4(v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v54) & v_fmul32x4(v_fmul32x4(v54, u128(0x3e0000003e000000, 0x3e0000003e000000)), v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v55, v55), v54), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v55, v55)), v_fmul32x4(u128(0x3e0000003e000000, 0x3e0000003e000000), v_fmin_x86_32x4(v_fmin_x86_32x4(v_shuffle32x4(v57, v57, 0, 0, 0, 0), v_shuffle32x4(v56, v56, 1, 1, 5, 5)), v_shuffle32x4(v56, v56, 2, 2, 6, 6)))));
-    if (v_fcmp_ole32x4(0, v59) == 0) {
+    if (__builtin_expect(!!(v_fcmp_ole32x4(0, v59) == 0), 0)) {
         a1->f0x2c_32 = 0x3d23d70a;
     } else {
         v60 = ((char *)((void *)a1)) + 32;
@@ -248,8 +248,8 @@ uint64_t sub_14189cb20(struct class_14667af70 *a1, void *a2, void *a3)
     v70 = 0;
     do {
         v71 = (uint64_t)local_148 + ((uint32_t)*(uint16_u *)(((char *)(v69)) - 2) << 5);
-        v72 = *(uint128_t *)v71;
         v73 = (uint64_t)local_148 + ((uint32_t)*(uint16_u *)v69 << 5);
+        v72 = *(uint128_t *)v71;
         v74 = *(uint128_t *)v73;
         v75 = v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v72, v72, 2, 0, 5, 7)), v_shuffle32x4(v74, v74, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v74, v74, 2, 0, 5, 7), v_shuffle32x4(v72, v72, 1, 2, 4, 7)));
         v76 = (uint64_t)local_148 + ((uint32_t)*(uint16_u *)(((char *)(v69)) - 4) << 5);

@@ -17,7 +17,7 @@ int8_t sub_140798f20(uint8_t a1, struct s_140798f20_1 *a2)
 {
     uint8_t v1;
 
-    if ((a1 & 1) == 0) {
+    if (__builtin_expect(!!((a1 & 1) == 0), 0)) {
         v1 = 0;
     } else {
         v1 = a2->f0x8a0_8;

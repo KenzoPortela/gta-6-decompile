@@ -97,7 +97,7 @@ int32_t class_1464c7690::vf74(void *a2)
     if (v3 == NULL) {
         return 1;
     }
-    if ((int8_t)v3->f0x1d4_8 < 0) {
+    if (__builtin_expect(!!((int8_t)v3->f0x1d4_8 < 0), 0)) {
         return 855;
     }
     v4 = this->f0x58_32;
@@ -198,11 +198,11 @@ int32_t class_1464c7690::vf50(void *a2)
         return 33;
     }
     v7 = (struct s_1436a7ff0_34 *)sub_144da10f0(*(uint32_u *)(*(uint64_u *)a2 + 156));
-    if (v7 == NULL) {
+    if (__builtin_expect(!!(v7 == NULL), 0)) {
         v8 = 1;
     } else {
         v9 = (struct s_1436a7ff0_35 *)sub_144f3ea40(((struct class_146628a10 *)(v7->f0x650_64)), 266);
-        if (v9 == NULL) {
+        if (__builtin_expect(!!(v9 == NULL), 1)) {
             v8 = 65;
         } else {
             v10 = v9->f0x128_32;

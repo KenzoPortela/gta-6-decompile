@@ -22,8 +22,8 @@ int8_t sub_1432ec0f0(uint32_t a1, void *a2)
             v4 = v4 + 4;
         } while (v3 != v4);
     }
-    v5 = *(ptr_u *)&g_1485662b0;
     v6 = *(uint32_u *)&g_1485662a8 << 4;
+    v5 = *(ptr_u *)&g_1485662b0;
     if (v6 == 0) {
         v7 = 0;
     } else {

@@ -7,7 +7,7 @@
 int32_t sub_145f184b0(void)
 {
     struct s_145f184b0_32 *v1;
-    int32_t v2;
+    uint32_t v2;
 
     v1 = *(ptr_u *)&g_14a94b7a8;
     if (v1 == NULL) {

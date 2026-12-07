@@ -70,7 +70,7 @@ int32_t sub_1453de3f0(uint32_t a1, struct s_1453de3f0_1 *a2, uint64_t a3)
             }
         }
     }
-    if ((uint32_t)a3 != 0) {
+    if (__builtin_expect(!!((uint32_t)a3 != 0), 0)) {
         v17 = 0;
         for (;;) {
             v18 = v17 + 1;

@@ -10,7 +10,7 @@ uint64_t sub_1453bc1e0(struct s_1453bc1e0_0 *a1, uint32_t a2, uint32_t a3)
     void *v3, *v6;
 
     v1 = a1->f0x4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = (void *)a1 + 8;

@@ -40,8 +40,8 @@ int8_t sub_145eb5b70(struct s_145eb5b70_0 *a1, void *a2)
         v14 = 0xffff;
         for (;;) {
             v15 = v13 + ((uint64_t)(uint16_t)v12 << 1);
-            v16 = *(uint16_u *)v15;
             *(uint16_u *)v15 = v14;
+            v16 = *(uint16_u *)v15;
             if (v16 != 0xffff) {
                 v14 = v12;
                 v12 = v16;

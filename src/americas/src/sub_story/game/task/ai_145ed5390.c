@@ -11,7 +11,7 @@ void sub_145ed5390(uint64_t a1, uint64_t a2, void *a3)
     uint64_t v1;
 
     v1 = *(uint64_u *)&g_148009b20;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((fn_t)v1)(&g_148009ae0);
     }
     *(uint64_u *)&g_148009ae0 = a1;

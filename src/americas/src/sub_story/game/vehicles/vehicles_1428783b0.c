@@ -21,7 +21,7 @@ void sub_1428783b0(void)
     }
     v2 = (struct s_1428783b0_32 *)atomic_cas64((uint64_t)&g_1478ccb38, (uint64_t)v1, 0);
     v3 = v1 == v2;
-    if ((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
+    if (__builtin_expect(!!((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)), 1)) {
         return;
     }
     v4 = (struct s_1428783b0_33 *)v1->f0x18_64;
@@ -33,7 +33,7 @@ void sub_1428783b0(void)
         }
         v4 = (struct s_1428783b0_33 *)v4->f0x0_64;
     }
-    if (v1->f0x0_64 == (uint64_t)&g_1478ccb18) {
+    if (__builtin_expect(!!(v1->f0x0_64 == (uint64_t)&g_1478ccb18), 0)) {
         v1->f0x0_64 = *(uint64_u *)&g_1478ccb28;
         *(uint64_u *)&g_1478ccb28 = 0;
         v6 = (struct s_1428783b0_36 *)v1->f0x0_64;
@@ -43,8 +43,8 @@ void sub_1428783b0(void)
             v6->f0x18_64 = 0;
         }
     } else if (v1->f0x8_64 == (uint64_t)&g_1478ccb18) {
-        v1->f0x8_64 = *(uint64_u *)&g_1478ccb30;
         *(uint64_u *)&g_1478ccb30 = 0;
+        v1->f0x8_64 = *(uint64_u *)&g_1478ccb30;
         v7 = (struct s_1428783b0_37 *)v1->f0x8_64;
         if (v7 != NULL) {
             v7->f0x10_64 = 0;
@@ -75,7 +75,7 @@ void sub_1428784a0(void)
     }
     v2 = (struct s_1428784a0_32 *)atomic_cas64((uint64_t)&g_1478ccb70, (uint64_t)v1, 0);
     v3 = v1 == v2;
-    if ((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
+    if (__builtin_expect(!!((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)), 1)) {
         return;
     }
     v4 = (struct s_1428784a0_33 *)v1->f0x18_64;
@@ -87,7 +87,7 @@ void sub_1428784a0(void)
         }
         v4 = (struct s_1428784a0_33 *)v4->f0x0_64;
     }
-    if (v1->f0x0_64 == (uint64_t)&g_1478ccb50) {
+    if (__builtin_expect(!!(v1->f0x0_64 == (uint64_t)&g_1478ccb50), 0)) {
         v1->f0x0_64 = *(uint64_u *)&g_1478ccb60;
         *(uint64_u *)&g_1478ccb60 = 0;
         v6 = (struct s_1428784a0_36 *)v1->f0x0_64;
@@ -97,8 +97,8 @@ void sub_1428784a0(void)
             v6->f0x18_64 = 0;
         }
     } else if (v1->f0x8_64 == (uint64_t)&g_1478ccb50) {
-        v1->f0x8_64 = *(uint64_u *)&g_1478ccb68;
         *(uint64_u *)&g_1478ccb68 = 0;
+        v1->f0x8_64 = *(uint64_u *)&g_1478ccb68;
         v7 = (struct s_1428784a0_37 *)v1->f0x8_64;
         if (v7 != NULL) {
             v7->f0x10_64 = 0;

@@ -72,8 +72,8 @@ uint64_t sub_14195c380(struct class_14630f060 *a1)
 
     ((struct class_14630f060 *)(a1))->vf8();
     *(ptr_u *)local_28 = local_29;
-    *(ptr_u *)&local_28[8] = (void *)sub_1407e13d0;
     *(ptr_u *)&local_28[16] = (void *)sub_140004380;
+    *(ptr_u *)&local_28[8] = (void *)sub_1407e13d0;
     *(ptr_u *)&local_28[24] = (void *)sub_140004380;
     return sub_145359c80(a1, ((uint64_t)(local_28)));
 }
@@ -136,7 +136,7 @@ void sub_14195c490(void *a1, uint16_t a2, struct s_1419c36b0_0 *a3)
     struct s_140118360_2 *v4;
     uint64_t local_38;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return;
     }
     v1 = (uint32_t)a2 << 3;

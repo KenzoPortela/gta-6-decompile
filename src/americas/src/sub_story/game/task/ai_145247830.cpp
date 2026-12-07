@@ -53,7 +53,7 @@ int8_t sub_1452478a0(uint32_t a1, void *a2, uint32_t a3, void *a4)
                 v10 = ctz32(v9);
                 if (*(uint32_u *)(((char *)(v8)) + (v10 << 4)) != a3) goto continue_1452478f7;
                 v11 = (v4 << 4) | v10;
-                if (v11 == -1) {
+                if (__builtin_expect(!!(v11 == -1), 1)) {
                     return 0;
                 }
                 v12 = ((struct s_1452478a0_32 *)(*(ptr_u *)(((char *)(a2)) + (uint64_t)(v11 >> 4) * 272 + ((v10 & 0xf) << 4) + 24)));

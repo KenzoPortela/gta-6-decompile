@@ -312,7 +312,7 @@ void *sub_142372a30(struct s_142372a30_0 *a1)
         v25 = movemask8x16(v_select8x16(v12, v_neg8x16(v12), v12) & v_ne8x16(v12, 0));
         if (v25 == 0) goto continue_142372b9b;
         v26 = *(uint32_u *)&g_14751b184;
-        if (v26 == v7 * 1392 / 100) {
+        if (__builtin_expect(!!(v26 == v7 * 1392 / 100), 1)) {
             __trap("bp");
         }
         v27 = ctz32(v25);

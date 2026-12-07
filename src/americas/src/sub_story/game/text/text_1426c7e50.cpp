@@ -58,7 +58,7 @@ int32_t class_14628c540::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 *
     uint128_t v4, v5;
     uint32_t v6, v10, v11, v12, v13, v14, v17;
     struct s_1426c7ec0_34 *v8;
-    uint8_t v15;
+    int8_t v15;
     struct s_1426c7ec0_33 *v16;
     uint128_t local_78;
     uint128_t local_68;
@@ -91,7 +91,7 @@ int32_t class_14628c540::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 *
     a2->f0xd4_32 = this->f0x130_32;
     v6 = a2->f0x130_32;
     v7 = (uint64_t)v6 & 0x1ffff;
-    if (v7 != 0x1ffff) {
+    if (__builtin_expect(!!(v7 != 0x1ffff), 0)) {
         v8 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3))));
         if (v8 == NULL) {
             v9 = 0;
@@ -110,7 +110,7 @@ int32_t class_14628c540::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 *
     if (v9 == (uint64_t)v2) {
         return v10;
     }
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v14 = 0x1ffff;
     } else {
         v15 = v2->f0x30_8;
@@ -133,7 +133,7 @@ int32_t class_14628c540::vf86(struct s_1400016d0_33 *a2)
     struct s_1426c8070_33 *v10;
     struct s_1426c8070_34 *v11;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v1 = (void *)sub_14055a9a0(((struct s_14055a920_0 *)(((char *)((void *)this)) + 304)));
         if (v1 == NULL) {
             return ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf86(a2);

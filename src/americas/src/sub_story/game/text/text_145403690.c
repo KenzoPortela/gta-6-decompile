@@ -11,13 +11,13 @@ uint64_t sub_145403690(uint64_t a1, struct s_144f3ea40_0 *a2)
     uint32_t v2;
 
     v1 = *(uint8_t *)((a1 & 0xfffffffffffffff0) + 250);
-    if (v1 > 14) {
+    if (__builtin_expect(!!(v1 > 14), 0)) {
         return 0;
     }
-    if (((uint32_t)0x718d >> ((uint32_t)v1 & 0x1f)) & 1) {
+    if (__builtin_expect(!!(((uint32_t)0x718d >> ((uint32_t)v1 & 0x1f)) & 1), 1)) {
         v2 = *(uint32_u *)(g_146546af8 + ((uint64_t)v1 << 2));
     } else {
-        if ((uint8_t)(v1 - 9) >= 3) {
+        if (__builtin_expect(!!((uint8_t)(v1 - 9) >= 3), 1)) {
             return 0;
         }
         v2 = 518;

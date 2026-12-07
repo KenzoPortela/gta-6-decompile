@@ -30,7 +30,7 @@ int8_t class_1462aad20::vf2(struct s_1400189b0_35 *a2)
     uint32_t v2, v5, v6;
     struct s_1427176d0_32 *v4;
 
-    if (a2->f0x10_32 != 621) {
+    if (__builtin_expect(!!(a2->f0x10_32 != 621), 0)) {
         return 0;
     }
     v1 = VCALL(a2, 57)(a2);
@@ -58,7 +58,7 @@ int8_t class_1462aad20::vf2(struct s_1400189b0_35 *a2)
 struct class_1462aad20 *class_1462aad20::vf140()
 {
     struct s_142717780_16 *v1;
-    uint32_t v2, v6, v7, v8, v12, v13, v14, v15, v17, v19, v20, v21;
+    int32_t v2, v6, v7, v8, v12, v13, v14, v15, v17, v19, v20, v21;
     uint64_t v3, v9;
     struct s_140872e30_2 *v4;
     struct s_142717780_32 *v5;

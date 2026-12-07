@@ -26,7 +26,7 @@ void sub_1430c5920(struct s_1430c5920_0 *a1, void *a2)
     uint64_t v2, v3;
     void *v4, *v5;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return;
     }
     if (a1->f0x8_64 == 0) {
@@ -77,7 +77,7 @@ void sub_1430c59b0(struct s_1430c59b0_0 *a1, uint32_t a2, struct s_1430c59b0_2 *
 
 void sub_1430c5a00(struct s_1430c5a00_0 *a1, struct s_1452c2450_0 *a2, uint64_t a3)
 {
-    if (((a2 == NULL) | (a1 == NULL)) == 0) {
+    if (__builtin_expect(!!(((a2 == NULL) | (a1 == NULL)) == 0), 0)) {
         sub_1452c2450(a2, a1->f0x10_32, a3); return;
     }
     return;

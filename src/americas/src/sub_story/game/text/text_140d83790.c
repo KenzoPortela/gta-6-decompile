@@ -23,7 +23,7 @@ void sub_140d83790(struct s_140d83800_2 *a1)
 
 void sub_140d837d0(struct s_140d837d0_0 *a1, struct s_144ae1ab0_1 *a2)
 {
-    if (a1->f0x8_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x8_16 != 0), 0)) {
         sub_144ae2030(a1, a2);
     }
     sub_140d838b0(a1, a2); return;
@@ -42,8 +42,8 @@ struct s_140d83800_0 *sub_140d83800(struct s_140d83800_0 *a1, void *a2, struct s
     if ((int32_t)v1 < 1) {
         return a1;
     }
-    v2 = *(ptr_u *)&g_14abb6918;
     v3 = v1 < 20 ? v1 : 20;
+    v2 = *(ptr_u *)&g_14abb6918;
     v4 = 0;
     v5 = (void *)a3 + 5336;
     do {
@@ -74,7 +74,7 @@ void sub_140d838b0(struct s_140d838b0_0 *a1, struct s_144ae1ab0_1 *a2)
     void *v1;
     struct s_140d838b0_32 *v2;
 
-    if (a1->f0x18_16 == 0) {
+    if (__builtin_expect(!!(a1->f0x18_16 == 0), 1)) {
         return;
     }
     v1 = (void *)a1->f0x10_64;

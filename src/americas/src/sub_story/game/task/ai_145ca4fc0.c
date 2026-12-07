@@ -10,7 +10,7 @@ struct class_14659e650 *sub_145ca4fc0(void)
     struct class_14659e650 *v1;
 
     v1 = *(ptr_u *)&g_14691bdd8;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return v1;
     }
     return sub_140c884b0(&g_14691bdd8, sub_1423899a0);

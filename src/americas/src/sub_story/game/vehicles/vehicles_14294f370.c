@@ -16,7 +16,7 @@ int32_t sub_14294f370(struct s_14294f370_0 *a1, void *a2)
     v4 = v_fsub32x4(v3, v2);
     v5 = v_fmul32x4(v4, v4);
     v6 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7)));
-    if (!(v1 * v1 > v6)) {
+    if (__builtin_expect(!!(!(v1 * v1 > v6)), 1)) {
         return 5;
     }
     v7 = a1->f0x2c_f32;

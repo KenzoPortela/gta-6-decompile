@@ -93,8 +93,8 @@ void *sub_1430bdf30(void *a1, struct s_1430bdf30_1 *a2)
     struct s_1430bdf30_32 *v1;
     uint32_t v2;
 
-    v1 = (struct s_1430bdf30_32 *)a2->f0x8_64;
     *(uint128_u *)a1 = *(uint128_t *)a2;
+    v1 = (struct s_1430bdf30_32 *)a2->f0x8_64;
     v2 = atomic_add32((uint64_t)&v1->f0x8_32, 1);
     return a1;
 }

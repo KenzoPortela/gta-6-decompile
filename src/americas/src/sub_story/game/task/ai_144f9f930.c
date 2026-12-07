@@ -7,7 +7,7 @@ int8_t sub_144f9f930(struct s_144f9f930_0 *a1, uint8_t a2, uint8_t a3)
 {
     uint64_t rax;
     bool v1;
-    uint32_t v2, v3;
+    int32_t v2, v3;
 
     if (a2 == 11) {
         v1 = a1->f0x0_32 == 0;
@@ -53,7 +53,7 @@ int8_t sub_144f9f930(struct s_144f9f930_0 *a1, uint8_t a2, uint8_t a3)
     case 6: case 7: case 8: case 9: case 10: case 11: case 12:
         return 0;
     case 13:
-        if (a3 == 1) {
+        if (__builtin_expect(!!(a3 == 1), 1)) {
             rax = 0;
             v1 = a1->f0x0_32 == 0;
             return !v1;

@@ -15,7 +15,7 @@ void sub_141a290c0(struct s_141a290c0_0 *a1, uint32_t a2, uint8_t a3, uint32_t a
     }
     v1 = a2;
     v2 = (void *)a1 + 0x6d48;
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         v3 = v2 + v1 * 24;
         v4 = v3 + 12;
         v5 = *(uint32_u *)v4;

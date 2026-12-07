@@ -10,7 +10,7 @@ void sub_142838100(void *a1)
     uint32_t v1, v3;
     struct s_142838100_32 *v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         v1 = 0x1ffff;
     } else {
         v2 = *(ptr_u *)&g_14abbe8c8;

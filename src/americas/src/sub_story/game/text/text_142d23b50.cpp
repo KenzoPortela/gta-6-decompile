@@ -115,7 +115,7 @@ uint64_t class_14636e1a0::vf53(struct s_1414f31a0_36 *a2)
     }
     v5 = (struct s_142d23c40_33 *)sub_142d24290(((void *)(this->f0x8_64)));
     v6 = (struct s_142d23c40_34 *)sub_143c998b0(((struct s_1415059c0_0 *)(a2->f0x30_64)), a2->f0x504_32, v5->f0xb0_32);
-    if (v6 == NULL) {
+    if (__builtin_expect(!!(v6 == NULL), 1)) {
         v6 = (struct s_142d23c40_34 *)sub_144efb210(v1->f0x9c_32);
         if (v6 == NULL) {
             return (uint64_t)v6;

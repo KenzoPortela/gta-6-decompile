@@ -23,11 +23,11 @@ int32_t sub_14178f270(struct s_14178f270_0 *a1, int32_t a2, uint8_t a3, uint8_t 
     v2 = a1->f0x7c8_8 != 0 ? a1->f0x7c4_32 + a1->f0x7c0_32 - v1 : 0;
     v3 = a2 > v2 ? a2 : v2;
     a1->f0x7d4_32 = v1 + v3;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         a1->f0x97c_32 = v3;
     }
     v4 = a1->f0xa28_64;
-    if (a4 != 0 && ((uint8_t)v4 & 0x10) == 0) {
+    if (__builtin_expect(!!(a4 != 0 && ((uint8_t)v4 & 0x10) == 0), 0)) {
         a1->f0x7d0_32 = a2;
         return v1;
     }

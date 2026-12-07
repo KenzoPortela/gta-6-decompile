@@ -46,7 +46,7 @@ void *sub_145929730(struct s_145929730_0 *a1, uint32_t a2)
         v6 = a1->f0x14_32;
     }
     v7 = v6 - 1;
-    if (v7 != a2) {
+    if (__builtin_expect(!!(v7 != a2), 0)) {
         v8 = (void *)a1->f0x18_64;
         *(uint64_u *)(v8 + v4) = *(uint64_u *)(v8 + ((uint64_t)v7 << 3));
         v9 = a1->f0x14_32 - 1;
@@ -55,7 +55,7 @@ void *sub_145929730(struct s_145929730_0 *a1, uint32_t a2)
     }
     a1->f0x14_32 = v9;
     v10 = a1->f0x24_32 - 1;
-    if (v10 != a2) {
+    if (__builtin_expect(!!(v10 != a2), 0)) {
         v11 = (void *)a1->f0x28_64;
         *(uint32_u *)(v11 + (v3 << 2)) = *(uint32_u *)(v11 + ((uint64_t)v10 << 2));
         v3 = a1->f0x24_32 - 1;

@@ -29,7 +29,7 @@ void sub_141faf0e0(struct s_141faf0e0_0 *a1, uint64_t a2, void *a3)
     if (*(uint8_t *)(a3 + 7) == 1) {
         sub_141a33f10(7, a2, a1->f0x7c_32 != 0);
     }
-    if (*(uint8_t *)(a3 + 8) == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(a3 + 8) == 1), 0)) {
         sub_141a33f10(8, a2, a1->f0x8c_32 != 0); return;
     }
     return;

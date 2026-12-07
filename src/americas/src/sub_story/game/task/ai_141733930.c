@@ -30,11 +30,11 @@ int32_t sub_141733930(struct s_141733930_0 *a1, struct s_141733930_1 *a2, struct
         return 0;
     }
     v4 = (rbx & 0xffffffffffffff00) | 1;
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 1)) {
         return v4;
     }
     v5 = a3->f0x30_8;
-    if (v5 == 3) {
+    if (__builtin_expect(!!(v5 == 3), 0)) {
         if ((uint8_t)sub_144ed25d0(a3->f0x9c_32) != 0) {
             return v4;
         }
@@ -67,14 +67,14 @@ int32_t sub_141733a90(uint32_t a1, struct s_141733a90_1 *a2, uint64_t a3)
     uint32_t v1, v3;
     uint64_t v2;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v1 = a2->f0x30_32;
         rax = v1;
         v2 = (a3 & 0xffffffffffffff00) | (uint8_t)((a1 >> (v1 & 0x1f)) & 1);
     } else {
         v2 = 0;
     }
-    if (a1 != 1) {
+    if (__builtin_expect(!!(a1 != 1), 0)) {
         v3 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 | ((uint8_t)((a1 & 2) >> 1) & (a2 == NULL)));
     } else {
         v3 = (rax & 0xffffffffffffff00) | 1;

@@ -9,12 +9,12 @@ int8_t class_146203dd0::vf10(int32_t a2, void *a3)
 
     if (a2 > -392077640) {
         if (a2 > 468567902) {
-            if (a2 == 468567903) {
+            if (__builtin_expect(!!(a2 == 468567903), 0)) {
                 v1 = (int32_t)this->f0x4c_32;
             } else if (a2 == 797562634) {
                 v1 = this->f0xd4_32;
             } else {
-                if (a2 != 1184212226) {
+                if (__builtin_expect(!!(a2 != 1184212226), 0)) {
                     return 0;
                 }
                 v1 = this->f0x7c_32;

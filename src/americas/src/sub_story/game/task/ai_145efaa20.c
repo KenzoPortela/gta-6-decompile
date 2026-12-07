@@ -40,7 +40,7 @@ uint64_t sub_145efaa20(void *a1, uint32_t a2)
             }
         }
     }
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 0)) {
         return (uint64_t)v6;
     }
     return 0;

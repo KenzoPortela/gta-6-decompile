@@ -6,7 +6,7 @@
 
 void *sub_142374db0(uint64_t a1)
 {
-    uint32_t v1, v2, v3, v6, v8, v9, v12, v14, v15, v16, v19, v20, v21;
+    int32_t v1, v2, v3, v6, v8, v9, v12, v14, v15, v16, v19, v20, v21;
     uint64_t v4, v5, v10, v13, v17;
     uint128_t v7, v11;
     void *v18;
@@ -15,9 +15,9 @@ void *sub_142374db0(uint64_t a1)
     if (v1 == 0) {
         v2 = v1 << 4;
     } else {
-        v3 = v1 - 1;
         v4 = ((a1 >> 33) ^ a1) * 0xff51afd7ed558ccd;
         v5 = ((v4 >> 33) ^ v4) * 0xc4ceb9fe1a85ec53;
+        v3 = v1 - 1;
         v6 = (v5 >> 33) ^ v5;
         v7 = (uint8_t)v6 & 0x7f;
         v8 = v6 >> 7;
@@ -44,7 +44,7 @@ void *sub_142374db0(uint64_t a1)
                         return v18;
                     }
                     v19 = v1 << 4;
-                    if (v16 == v19) {
+                    if (__builtin_expect(!!(v16 == v19), 0)) {
                         v2 = v16;
                         v17 = (uint64_t)(v2 >> 4) * 272 + (uint8_t)(v2 << 4);
                         if (v17 != (uint64_t)(v1 & 0xfffffff) * 272) {

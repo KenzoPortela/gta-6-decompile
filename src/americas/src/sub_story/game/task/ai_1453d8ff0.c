@@ -13,7 +13,7 @@ void sub_1453d8ff0(struct s_1453d8ff0_0 *a1, struct s_1453d8ff0_1 *a2)
     uint32_t v8;
     uint8_t v13, v14;
 
-    if (a2->f0x1a30_8 != 0) {
+    if (__builtin_expect(!!(a2->f0x1a30_8 != 0), 1)) {
         return;
     }
     v1 = (void *)a2 + 448;
@@ -66,7 +66,7 @@ void sub_1453d8ff0(struct s_1453d8ff0_0 *a1, struct s_1453d8ff0_1 *a2)
     *(uint128_t *)v3 = v_fmuladd32x4(v_shuffle32x4(v4, v4, 2, 2, 6, 6), v_shuffle32x4(v12, v12, 1, 0, 7, 6), v_fmuladd32x4(v_shuffle32x4(v4, v4, 1, 1, 5, 5), v_shuffle64x2(v5, v10, 1, 2), v_fmuladd32x4(v_shuffle32x4(v9, v9, 0, 0, 0, 0), v_shuffle32x4(v11, v11, 3, 2, 5, 4), v_fmul32x4(v_shuffle32x4(v4, v4, 3, 3, 7, 7), v5))));
     v13 = a1->f0xa82_8;
     v14 = a1->f0xa83_8;
-    if (v13 != v14) {
+    if (__builtin_expect(!!(v13 != v14), 0)) {
         v15 = *(uint128_t *)((void *)a2 + 5872);
         if ((v_fcmp_une32x4(v15, 0) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
             v16 = *(uint128_t *)(v1 + ((uint32_t)v13 << 4));

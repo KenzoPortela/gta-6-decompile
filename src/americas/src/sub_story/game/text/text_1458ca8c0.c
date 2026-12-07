@@ -17,10 +17,10 @@ void sub_1458ca8c0(int32_t a1)
         return;
     }
     v1 = (uint32_t)a1 & 0x7fffffff;
-    if (v1 > 39) {
+    if (__builtin_expect(!!(v1 > 39), 0)) {
         return;
     }
-    if (a1 > -1) {
+    if (__builtin_expect(!!(a1 > -1), 0)) {
         *(uint8_t *)(g_147c273a4 + (uint64_t)v1 * 80) = 0;
     } else {
         sub_1458ca930(g_147c26be0 + (uint64_t)v1 * 48);
@@ -42,7 +42,7 @@ void sub_1458ca930(struct s_1458ca930_0 *a1)
 {
     void *v1;
 
-    if ((a1->f0x2c_8 & 1) != 0) {
+    if (__builtin_expect(!!((a1->f0x2c_8 & 1) != 0), 0)) {
         v1 = (void *)a1->f0x20_64;
         if (v1 != NULL) {
             VCALL(v1, 0)(v1, 1);

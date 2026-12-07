@@ -36,10 +36,10 @@ int8_t class_1466263c0::vf23(struct s_1419045c0_1 *a2, uint64_t a3, uint64_t a4)
     uint128_t v3;
 
     v1 = (struct s_1419047c0_1 *)this->f0x4b8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v1 = (struct s_1419047c0_1 *)sub_1419046d0(((struct class_146627e80 *)(this->f0x10_64)), ((struct s_144525b00_1 *)(a2)));
         this->f0x4b8_64 = (uint64_t)v1;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             return 0;
         }
         a4 = __clobbered_r9;
@@ -71,12 +71,12 @@ int32_t sub_141904670(struct s_141904670_0 *a1, struct s_1407e4880_0 *a2, uint8_
         return 0;
     }
     v1 = a1->f0x1_32;
-    if ((v1 & 0x30) == 0) {
-        if ((uint8_t)sub_1407e4880(a2, a1, a3, (a4 & 0xffffffffffffff00) | 1) != 0) {
+    if (__builtin_expect(!!((v1 & 0x30) == 0), 0)) {
+        if (__builtin_expect(!!((uint8_t)sub_1407e4880(a2, a1, a3, (a4 & 0xffffffffffffff00) | 1) != 0), 0)) {
             return 0;
         }
     } else if ((v1 & 0xc) == 0) {
-        if ((uint8_t)sub_1407e4880(a2, a1, a3, 0) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1407e4880(a2, a1, a3, 0) != 0), 0)) {
             return 0;
         }
         rsi = 0;
@@ -101,7 +101,7 @@ void *sub_1419046d0(struct class_146627e80 *a1, struct s_144525b00_1 *a2)
     } else {
         sub_14007b220(((struct s_140005980_1 *)(((char *)((void *)a1)) + 1368)));
         v2 = a1->f0x644_32;
-        if (v2 == a1->f0x640_32) {
+        if (__builtin_expect(!!(v2 == a1->f0x640_32), 0)) {
             v3 = v2 >> 1;
             ((void (*)(FD_ANYARGS))sub_145761eb0)(((char *)((void *)a1)) + 1600, (v2 > 1 ? v3 : 1) + v2, (uint8_t)v3);
             v4 = a1->f0x644_32;
@@ -166,7 +166,7 @@ double sub_141904900(struct class_146627e80 *a1)
     struct s_141904900_32 *v5;
 
     v1 = a1->f0x564_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = 0;
         v3 = 0;
         v4 = v1;
@@ -238,18 +238,18 @@ uint128_t sub_141904a40(struct s_141904a40_0 *a1)
     uint32_t local_50;
     uint32_t local_4c;
 
-    if ((uint32_t)sub_144e66270(*(uint32_u *)(a1->f0x8_64 + 100)) == 0) {
+    if (__builtin_expect(!!((uint32_t)sub_144e66270(*(uint32_u *)(a1->f0x8_64 + 100)) == 0), 1)) {
         return 0;
     }
     v1 = (struct s_141904a40_32 *)a1->f0x8_64;
     if (v1->f0x79_8 == 0) {
         v2 = v1->f0x71_32;
-        if (v2 == 0) {
+        if (__builtin_expect(!!(v2 == 0), 0)) {
             v3 = insert128(__clobbered_xmm1, as_u64((double)v1->f0x75_f32), 0, 64);
         } else {
             v4 = -v2;
             v3 = sub_140d2a5d0(a1, (uint32_t)(v4 < 0 ? v2 : v4));
-            if (*(int32_u *)(a1->f0x8_64 + 113) <= -1) {
+            if (__builtin_expect(!!(*(int32_u *)(a1->f0x8_64 + 113) <= -1), 0)) {
                 v3 = v3 ^ u128(0x8000000000000000, 0x8000000000000000);
             }
         }
@@ -257,7 +257,7 @@ uint128_t sub_141904a40(struct s_141904a40_0 *a1)
         sub_144dd3330(((void *)(v1->f0x64_32)), &local_4c);
         v5 = local_4c;
         v6 = (struct s_141904a40_33 *)sub_144dd3550(((struct s_140258b20_0 *)(sub_144ddb100(6))), v5, 3);
-        if (v6 == NULL) {
+        if (__builtin_expect(!!(v6 == NULL), 1)) {
             v3 = 0;
         } else {
             if (v6->f0x12_8 == 0) {
@@ -296,7 +296,7 @@ uint128_t sub_141904ba0(struct s_141904ba0_0 *a1)
     uint32_t local_27c;
     uint8_t local_278[560];
 
-    if ((uint32_t)sub_144e66270(*(uint32_u *)(a1->f0x8_64 + 39)) == 0) {
+    if (__builtin_expect(!!((uint32_t)sub_144e66270(*(uint32_u *)(a1->f0x8_64 + 39)) == 0), 1)) {
         return 0;
     }
     v1 = (struct s_141904ba0_32 *)a1->f0x8_64;
@@ -343,7 +343,7 @@ uint128_t sub_141904ba0(struct s_141904ba0_0 *a1)
         if (v15 != 0) {
             v16 = -v15;
             v5 = sub_140d2a5d0(a1, (uint32_t)(v16 < 0 ? v15 : v16));
-            if (*(int32_u *)(a1->f0x8_64 + 52) <= -1) {
+            if (__builtin_expect(!!(*(int32_u *)(a1->f0x8_64 + 52) <= -1), 0)) {
                 v5 = v5 ^ u128(0x8000000000000000, 0x8000000000000000);
             }
         } else {

@@ -71,11 +71,11 @@ void sub_143bb7eb0(void *a1, uint32_t a2)
     for (;;) {
         v25 = v24->f0x0_32;
         if (v25 == -1) goto continue_143bb813a;
+        v28 = *(uint32_u *)a1 - 1;
         v26 = ((v25 >> 16) ^ v25) * 0x85ebca6b;
         v27 = ((v26 >> 13) ^ v26) * 0xc2b2ae35;
-        v28 = *(uint32_u *)a1 - 1;
         v29 = ((v27 >> 16) ^ v27) & v28;
-        if (*(uint32_u *)(a1 + (v29 << 3) + 8) != -1) {
+        if (__builtin_expect(!!(*(uint32_u *)(a1 + (v29 << 3) + 8) != -1), 0)) {
             do {
                 v29 = (uint32_t)(((uint64_t)v4 + (v29 << 3) - (uint64_t)v6) >> 3) & v28;
             } while (*(uint32_u *)((void *)v6 + (v29 << 3)) != -1);
@@ -85,7 +85,7 @@ void sub_143bb7eb0(void *a1, uint32_t a2)
         *(uint16_u *)(v30 + 4) = v24->f0x4_16;
         v24->f0x0_32 = 0xffffffff;
     continue_143bb813a:
-        if (v24 != v23) {
+        if (__builtin_expect(!!(v24 != v23), 0)) {
             v24 = (void *)v24 + 8;
         } else {
             break;

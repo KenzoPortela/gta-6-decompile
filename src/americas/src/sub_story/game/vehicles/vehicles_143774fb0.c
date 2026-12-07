@@ -11,7 +11,7 @@ uint64_t sub_143774fb0(uint32_t a1)
     void *v4, *v5, *v13, *v14;
     uint64_t v6, v7, v15, v16;
     struct s_143774fb0_33 *v9;
-    int32_t v12;
+    uint32_t v12;
 
     v1 = *(ptr_u *)&g_148fe1150;
     if (v1 == NULL) {

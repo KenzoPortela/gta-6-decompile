@@ -20,7 +20,7 @@ uint64_t class_146519000::vf126()
 
     this->f0x6b0_32 = 39;
     v1 = (struct s_1438a8cf0_32 *)this->f0x10_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = (void *)v1->f0xe0_64;

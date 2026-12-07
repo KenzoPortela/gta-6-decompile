@@ -458,7 +458,7 @@ void sub_144b5e2f0(struct s_144b5e2f0_0 *a1)
             sub_1455db994();
             goto L_b12;
         }
-        if (v5 != 1) {
+        if (__builtin_expect(!!(v5 != 1), 0)) {
             return;
         }
     }

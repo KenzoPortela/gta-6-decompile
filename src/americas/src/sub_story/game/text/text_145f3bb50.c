@@ -12,7 +12,7 @@ uint64_t sub_145f3bb50(struct s_145f3bb50_0 *a1, struct s_145f3bb50_1 *a2)
     void *v3, *v6;
     struct s_145f3bb50_32 *v4;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0xffffffffffffffff;
     }
     v1 = a2->f0x2_8 + (a2->f0x3_8 + (a2->f0x4_8 + (a2->f0x5_8 + (a2->f0x6_8 + (uint64_t)a2->f0x7_8 * 0x1003f) * 0x1003f) * 0x1003f) * 0x1003f) * 0x1003f;

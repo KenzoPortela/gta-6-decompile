@@ -108,7 +108,7 @@ uint32_t sub_143bfd6c0(struct s_143bfd6c0_0 *a1, uint32_t a2)
 
     v1 = a1->f0x4_32;
     if (v1 >= a2) {
-        if (v1 > a2) {
+        if (__builtin_expect(!!(v1 > a2), 0)) {
             v2 = (uint64_t)a2 * 960;
             v3 = (void *)(a1->f0x8_64 + v2);
             v4 = (uint64_t)v1 * 960 - v2;
@@ -212,8 +212,8 @@ uint32_t sub_143bfd6c0(struct s_143bfd6c0_0 *a1, uint32_t a2)
                 memset(((char *)((void *)v16)) + 672, 0, 264);
                 v16->f0x2c8_32 = 8;
                 *(uint128_t *)(((char *)((void *)v16)) + 912) = 0;
-                v16->f0x3a0_16 = 0;
                 v16->f0x298_64 = (uint64_t)&g_1465463d0;
+                v16->f0x3a0_16 = 0;
                 *(uint128_t *)(((char *)((void *)v16)) + 720) = 0;
                 v16->f0x2e0_8 = 0;
                 *(uint128_u *)(((char *)((void *)v16)) + 744) = 0;
@@ -268,7 +268,7 @@ struct class_146561d28 *class_146561d28::ctor(struct s_143bfda60_1 *a2)
         v3 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
         v4 = sub_144d9c140(8, v3);
         self->f0xa0_64 = v4;
-        if (v4 == 0) {
+        if (__builtin_expect(!!(v4 == 0), 1)) {
             __trap("bp");
         }
         self->f0x98_32 = v1;
@@ -386,8 +386,8 @@ void class_1465463f0::vf1(uint32_t a2)
     if (v1 < a2) {
         v2 = a2;
         v3 = ((char *)((void *)this)) + 56;
-        v4 = (v2 << 3) + (v2 << 4);
         v5 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
+        v4 = (v2 << 3) + (v2 << 4);
         do {
             v6 = ((char *)(v3)) + v5;
             *(uint128_u *)v6 = 0;

@@ -9,7 +9,7 @@ void sub_141148cd0(struct s_141148cd0_0 *a1)
     struct s_141148cd0_32 *v1;
 
     v1 = (struct s_141148cd0_32 *)a1->f0x7d0_64;
-    if ((v1->f0x7fd_8 & 1) != 0) {
+    if (__builtin_expect(!!((v1->f0x7fd_8 & 1) != 0), 0)) {
         sub_141148d40(v1);
         v1 = (struct s_141148cd0_32 *)a1->f0x7d0_64;
     }

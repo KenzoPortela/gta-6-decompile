@@ -91,7 +91,7 @@ int8_t sub_1452ec500(struct s_1452ec500_0 *a1)
         }
     }
     v25 = (struct s_1452ec500_41 *)a1->f0x68_64;
-    if (v25 == NULL) {
+    if (__builtin_expect(!!(v25 == NULL), 1)) {
         return 0;
     }
     v26 = v25->f0x8_16;
@@ -116,7 +116,7 @@ int8_t sub_1452ec500(struct s_1452ec500_0 *a1)
             }
         }
         v28 = v28 + 1;
-        if (v28 == v26) {
+        if (__builtin_expect(!!(v28 == v26), 1)) {
             return 0;
         }
     }

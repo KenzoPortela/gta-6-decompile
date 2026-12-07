@@ -8,7 +8,7 @@
 
 void class_146698380::vf17(uint32_t a2, struct s_1418a2810_1 *a3)
 {
-    if (a2 > 3) {
+    if (__builtin_expect(!!(a2 > 3), 0)) {
         return;
     }
     switch ((uint64_t)a2) {

@@ -32,7 +32,7 @@ void sub_145041cd0(struct s_145041cd0_0 *a1)
             v4 = v4 + 8;
         } while (v3 != v4);
     }
-    if (a1->f0xb4_32 == 0) {
+    if (__builtin_expect(!!(a1->f0xb4_32 == 0), 1)) {
         return;
     }
     v5 = a1->f0x5c_32;
@@ -55,7 +55,7 @@ void sub_145041d50(struct s_145041d50_0 *a1)
     struct s_140189130_1 *v3;
     uint64_t v4, v7, v8;
 
-    if (a1->f0x8_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x8_64 == 0), 1)) {
         return;
     }
     v1 = a1->f0x3c_32 - 1;
@@ -99,11 +99,11 @@ void sub_145041de0(struct s_145041de0_0 *a1)
     struct s_14517d710_0 *v10;
     uint8_t local_30[8];
 
-    if (a1->f0x30_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x30_8 == 0), 0)) {
         sub_140189230(a1->f0x5c_32, ((void *)(a1->f0x60_64)));
     }
     v1 = a1->f0xb4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         if (a1->f0x30_8 == 0) {
             sub_144ee5090(a1); return;
         }

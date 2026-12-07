@@ -6,8 +6,8 @@
 
 void sub_141cc9960(struct s_141cc9960_0 *a1)
 {
-    uint32_t v1, v2;
-    int32_t v3;
+    int32_t v1, v2;
+    uint32_t v3;
 
     if (a1->f0x14_32 != 0) {
         a1->f0x18_32 = 11;
@@ -105,7 +105,7 @@ void sub_141cc99c0(struct s_141cc99c0_0 *a1)
     v1 = a1->f0x10_32;
     if (v1 < -316247696) {
         if (v1 > -1163584438) {
-            if (v1 >= -845505947) {
+            if (__builtin_expect(!!(v1 >= -845505947), 1)) {
                 if (v1 < -571271203) {
                     if (v1 == -845505947) {
                     L_141cc9c09:
@@ -118,7 +118,7 @@ void sub_141cc99c0(struct s_141cc99c0_0 *a1)
                     a1->f0x18_32 = v2;
                     return;
                 }
-                if (v1 == -571271203) {
+                if (__builtin_expect(!!(v1 == -571271203), 0)) {
                     v2 = 12;
                     a1->f0x18_32 = v2;
                     return;
@@ -168,7 +168,7 @@ void sub_141cc99c0(struct s_141cc99c0_0 *a1)
         }
         if (v1 < -1375266050) {
             if (v1 > -1806555346) {
-                if (v1 == -1806555345) {
+                if (__builtin_expect(!!(v1 == -1806555345), 1)) {
                     v2 = 6;
                     a1->f0x18_32 = v2;
                     return;
@@ -225,8 +225,8 @@ void sub_141cc99c0(struct s_141cc99c0_0 *a1)
         a1->f0x18_32 = v2;
         return;
     }
-    if (v1 >= 1115750597) {
-        if (v1 <= 1787937600) {
+    if (__builtin_expect(!!(v1 >= 1115750597), 1)) {
+        if (__builtin_expect(!!(v1 <= 1787937600), 1)) {
             if (v1 < 1255846829) {
                 if (v1 == 1115750597) {
                     v2 = 7;
@@ -237,7 +237,7 @@ void sub_141cc99c0(struct s_141cc99c0_0 *a1)
                 a1->f0x18_32 = v2;
                 return;
             }
-            if (v1 == 1255846829) {
+            if (__builtin_expect(!!(v1 == 1255846829), 0)) {
                 v2 = 0;
                 a1->f0x18_32 = v2;
                 return;
@@ -256,7 +256,7 @@ void sub_141cc99c0(struct s_141cc99c0_0 *a1)
             a1->f0x18_32 = v2;
             return;
         }
-        if (v1 < 1988245271) {
+        if (__builtin_expect(!!(v1 < 1988245271), 1)) {
             if (v1 == 1787937601) {
                 v2 = 6;
                 a1->f0x18_32 = v2;
@@ -297,7 +297,7 @@ void sub_141cc99c0(struct s_141cc99c0_0 *a1)
             a1->f0x18_32 = v2;
             return;
         }
-        if (v1 == -316247696) {
+        if (__builtin_expect(!!(v1 == -316247696), 1)) {
             v2 = 2;
             a1->f0x18_32 = v2;
             return;

@@ -55,7 +55,7 @@ void sub_143c63980(struct s_143c63980_0 *a1)
     void *v1;
     uint8_t local_30[24];
 
-    if (a1->f0x80_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x80_8 != 0), 0)) {
         v1 = (void *)a1 + 8;
         sub_145ac2780(local_30);
         sub_140107cf0(local_30, v1, (__clobbered_r8 & 0xffffffffffffff00) | 1);

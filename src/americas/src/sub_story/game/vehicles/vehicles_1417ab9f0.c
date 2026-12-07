@@ -7,7 +7,7 @@ int32_t sub_1417ab9f0(struct s_1417ab9f0_0 *a1, uint128_t a2)
 {
     struct s_1417ab9f0_32 *v1;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = (struct s_1417ab9f0_32 *)a1->f0x10_64;
         return sub_1417aba10(v1->f0x1c_32, v1->f0x20_64, a2);
     }

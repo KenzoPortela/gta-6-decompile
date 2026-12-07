@@ -349,7 +349,7 @@ void sub_1425c24f0(void)
     uint16_t v1;
 
     v1 = *(uint16_u *)&g_14765a052;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_145a17400(((void *)(*(uint64_u *)&g_14765a048)), v1); return;
     }
     return;
@@ -360,7 +360,7 @@ void sub_1425c2510(void)
     struct s_1458fb770_0 *v1;
 
     v1 = ((struct s_1458fb770_0 *)(*(ptr_u *)&g_14765a668));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1458fb770(v1, ((struct s_1419c5fc0_1 *)(&g_14765a648))); return;
     }
     return;
@@ -839,7 +839,7 @@ void sub_1425c2e90(void)
     struct s_1458356b0_0 *v1;
 
     v1 = ((struct s_140268ef0_0 *)(*(ptr_u *)&g_14765ec68));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1458356b0(v1, ((struct s_140268ef0_32 *)(&g_14765ec48))); return;
     }
     return;
@@ -862,8 +862,8 @@ void sub_1425c2eb0(struct s_1425c2eb0_0 *a1)
     v3 = v1 - 1;
     v4 = ((v2 >> 16) ^ v2) * 0x85ebca6b;
     v5 = ((v4 >> 13) ^ v4) * 0xc2b2ae35;
-    v6 = (v5 >> 16) ^ v5;
     v7 = *(ptr_u *)&g_14765da30;
+    v6 = (v5 >> 16) ^ v5;
     v8 = v6 >> 7;
     v9 = (uint8_t)v6 & 0x7f;
     v10 = v_shuffle8x16(v9, v9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
@@ -879,7 +879,7 @@ void sub_1425c2eb0(struct s_1425c2eb0_0 *a1)
                 v17 = ctz32(v16);
                 if (*(uint32_u *)(((char *)(v13)) + ((uint64_t)v17 << 3) + 16) != v2) goto continue_1425c307c;
                 v18 = (v12 << 4) | v17;
-                if (v18 == -1) {
+                if (__builtin_expect(!!(v18 == -1), 1)) {
                     return;
                 }
                 v19 = *(uint32_u *)(((char *)(v7)) + (uint64_t)(v18 >> 4) * 144 + ((uint64_t)(v17 & 0xf) << 3) + 20);
@@ -989,7 +989,7 @@ void sub_1425c31b0(void)
     struct s_1458356b0_0 *v1;
 
     v1 = ((struct s_140268ef0_0 *)(*(ptr_u *)&g_14765ec90));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1458356b0(v1, ((struct s_140268ef0_32 *)(&g_14765ec70))); return;
     }
     return;

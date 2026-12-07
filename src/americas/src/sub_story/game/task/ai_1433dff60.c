@@ -33,7 +33,7 @@ void sub_1433dff60(uint64_t a1)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, a1); return;
     }
     return;

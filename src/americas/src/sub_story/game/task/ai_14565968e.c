@@ -90,7 +90,7 @@ void sub_14565968e(void *a1, void *a2, uint64_t a3, void *a4, uint64_t a5, uint3
         if (v4 == 0) {
             v39 = 0;
         } else {
-            if (v4 < 16) {
+            if (__builtin_expect(!!(v4 < 16), 1)) {
                 v40 = 0;
                 v39 = 0;
             } else {
@@ -156,7 +156,7 @@ void sub_14565968e(void *a1, void *a2, uint64_t a3, void *a4, uint64_t a5, uint3
         }
         v25 = aesenclast(v73, v74);
     }
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v75 = 0;
     } else {
         if (v3 < 16) {
@@ -479,7 +479,7 @@ L_b28:
             *(uint128_u *)(a2 + v103) = v266;
             v267 = v75 ^ pshufb(v266, *(uint128_u *)&g_1468426a0);
             v268 = (uint32_t)v103 + 16;
-            if (v268 >= v251) {
+            if (__builtin_expect(!!(v268 >= v251), 1)) {
                 v103 = (uint32_t)v268;
             } else {
                 v269 = (uint32_t)v268;
@@ -496,7 +496,7 @@ L_b28:
                     if (v265) goto continue_b47;
                     v276 = aesenc(aesenc(v276, v278), *(uint128_u *)(v6 + 176));
                     v278 = *(uint128_u *)(v6 + 192);
-                    if (v7 >= 13) {
+                    if (__builtin_expect(!!(v7 >= 13), 1)) {
                         v276 = aesenc(aesenc(v276, v278), *(uint128_u *)(v6 + 208));
                         v278 = *(uint128_u *)(v6 + 224);
                     }
@@ -505,7 +505,7 @@ L_b28:
                     *(uint128_u *)(a2 + v269) = v279;
                     v267 = v277 ^ v275 ^ pshufb(v279, *(uint128_u *)&g_1468426a0);
                     v280 = (uint32_t)v269 + 16;
-                    if (v280 < v251) {
+                    if (__builtin_expect(!!(v280 < v251), 0)) {
                         v269 = (uint32_t)v280;
                         v252 = v271;
                     } else {
@@ -521,7 +521,7 @@ L_b28:
             v101 = v252;
             v75 = pclmulqdq(v267, v102, 17) ^ v_shuffle8x16(v281, v281, 8, 9, 10, 11, 12, 13, 14, 15, -1, -1, -1, -1, -1, -1, -1, -1) ^ v_shuffle32x4(v283, v283, 2, 3, 0, 1) ^ pclmulqdq(v283, *(uint128_u *)&g_1468426c0, 16);
         }
-        if (((uint32_t)v2 & 0xf) != 0) {
+        if (__builtin_expect(!!(((uint32_t)v2 & 0xf) != 0), 1)) {
             v284 = aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(pshufb(v101, *(uint128_u *)&g_146842680) ^ *(uint128_u *)v6, *(uint128_u *)(v6 + 16)), *(uint128_u *)(v6 + 32)), *(uint128_u *)(v6 + 48)), *(uint128_u *)(v6 + 64)), *(uint128_u *)(v6 + 80)), *(uint128_u *)(v6 + 96)), *(uint128_u *)(v6 + 112)), *(uint128_u *)(v6 + 128)), *(uint128_u *)(v6 + 144));
             v285 = *(uint128_u *)(v6 + 160);
             if (v7 >= 11) {
@@ -562,7 +562,7 @@ L_b28:
         for (;;) {
             *(uint8_t *)(v1 + v299) = *(uint8_t *)(local_178 + v299);
             v300 = (uint32_t)v299 + 1;
-            if (v300 == v5) {
+            if (__builtin_expect(!!(v300 == v5), 1)) {
                 return;
             }
             v299 = v300;
@@ -645,7 +645,7 @@ void sub_14565afdd(void *a1, void *a2, uint64_t a3, void *a4, uint64_t a5, uint3
         v37 = v6 + 160;
         v38 = *(uint128_u *)v37;
         v39 = v7 < 11;
-        if (!v39) {
+        if (__builtin_expect(!!(!v39), 0)) {
             v36 = aesenc(aesenc(v36, v38), *(uint128_u *)(v6 + 176));
             v38 = *(uint128_u *)(v6 + 192);
             if (v7 >= 13) {
@@ -657,7 +657,7 @@ void sub_14565afdd(void *a1, void *a2, uint64_t a3, void *a4, uint64_t a5, uint3
         if (v4 == 0) {
             v40 = 0;
         } else {
-            if (v4 < 16) {
+            if (__builtin_expect(!!(v4 < 16), 1)) {
                 v41 = 0;
                 v40 = 0;
             } else {
@@ -773,7 +773,7 @@ L_b28:
     v101 = v_lshr64x2(v25, 63);
     v102 = v_add32x4(pshufb(v10, *(uint128_u *)&g_146842680), *(uint128_u *)&g_146842560);
     v103 = (v_ashr32x4(v_shuffle32x4(v25, v25, 3, 3, 3, 3), 31) & *(uint128_u *)&g_1468426c0) ^ (v_shl64x2(v25, 1) | v_shuffle8x16(v101, v101, -1, -1, -1, -1, -1, -1, -1, -1, 0, 1, 2, 3, 4, 5, 6, 7));
-    if (v2 < 128) {
+    if (__builtin_expect(!!(v2 < 128), 0)) {
         v104 = 0;
     } else {
         v105 = (uint32_t)v2 & 0xffffff80;
@@ -916,7 +916,7 @@ L_b28:
         v103 = *(uint128_u *)local_188;
         v26 = *(uint128_u *)&local_188[144];
     }
-    if ((int32_t)v104 < v2) {
+    if (__builtin_expect(!!((int32_t)v104 < v2), 1)) {
         v195 = (uint32_t)v2 & 0xfffffff0;
         if ((int32_t)v104 < v195) {
             for (;;) {
@@ -1065,7 +1065,7 @@ void *sub_14565c269(void *a1, int32_t a2, void *a3, int32_t a4, uint64_t a5, uin
         v32 = a1 + 160;
         v33 = *(uint128_u *)v32;
         v34 = a2 < 11;
-        if (!v34) {
+        if (__builtin_expect(!!(!v34), 0)) {
             v31 = aesenc(aesenc(v31, v33), *(uint128_u *)(a1 + 176));
             v33 = *(uint128_u *)(a1 + 192);
             if (a2 >= 13) {
@@ -1244,7 +1244,7 @@ void *sub_14565c9ae(void *a1, int32_t a2, void *a3, void *a4, uint32_t a5, uint6
     v6 = *(uint128_u *)v1;
     v7 = v_lshr64x2(v5, 63);
     v8 = (v_ashr32x4(v_shuffle32x4(v5, v5, 3, 3, 3, 3), 31) & *(uint128_u *)&g_1468426c0) ^ (v_shl64x2(v5, 1) | v_shuffle8x16(v7, v7, -1, -1, -1, -1, -1, -1, -1, -1, 0, 1, 2, 3, 4, 5, 6, 7));
-    if (v3 < 128) {
+    if (__builtin_expect(!!(v3 < 128), 0)) {
         v9 = 0;
     } else {
         v10 = (uint32_t)v3 & 0xffffff80;
@@ -1303,8 +1303,8 @@ void *sub_14565c9ae(void *a1, int32_t a2, void *a3, void *a4, uint32_t a5, uint6
         v63 = aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(pshufb(v_add32x4(v6, *(uint128_u *)&g_146842600), v36) ^ v38, v40), v42), v44), v46), v48), v50), v52), v54), v56);
         v64 = aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(pshufb(v_add32x4(v6, *(uint128_u *)&g_146842620), v36) ^ v38, v40), v42), v44), v46), v48), v50), v52), v54), v56);
         v65 = a1 + 160;
-        v66 = *(uint128_u *)v65;
         v67 = a2 < 11;
+        v66 = *(uint128_u *)v65;
         if (!v67) {
             v68 = *(uint128_u *)(a1 + 176);
             v57 = aesenc(aesenc(v57, v66), v68);
@@ -1345,7 +1345,7 @@ void *sub_14565c9ae(void *a1, int32_t a2, void *a3, void *a4, uint32_t a5, uint6
         *(uint128_u *)(a3 + 80) = v75;
         *(uint128_u *)(a3 + 96) = v76;
         *(uint128_u *)(a3 + 112) = v77;
-        if (v10 < 129) {
+        if (__builtin_expect(!!(v10 < 129), 1)) {
             v9 = 128;
         } else {
             v78 = 128;
@@ -1573,7 +1573,7 @@ void *sub_14565dc43(void *a1, int32_t a2, uint64_t a3, uint64_t a4, uint32_t a5,
     v6 = *(uint128_u *)v1;
     v7 = v_lshr64x2(v5, 63);
     v8 = (v_ashr32x4(v_shuffle32x4(v5, v5, 3, 3, 3, 3), 31) & *(uint128_u *)&g_1468426c0) ^ (v_shl64x2(v5, 1) | v_shuffle8x16(v7, v7, -1, -1, -1, -1, -1, -1, -1, -1, 0, 1, 2, 3, 4, 5, 6, 7));
-    if (v3 < 128) {
+    if (__builtin_expect(!!(v3 < 128), 0)) {
         v9 = 0;
     } else {
         v10 = (uint32_t)v3 & 0xffffff80;

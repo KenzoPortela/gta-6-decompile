@@ -13,9 +13,9 @@ void sub_141f91940(struct s_141f91940_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
     v1 = *(uint64_u *)&g_14909ec40;
     v2 = a1->f0x0_64;
     v3 = a1->f0x8_64;
-    if (v2 == 0) {
-        *(uint32_u *)local_e = 0xffffffff;
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         *(uint16_u *)&local_e[4] = 0xffff;
+        *(uint32_u *)local_e = 0xffffffff;
         ((fn_t)v3)(v1, local_e, 1, 1);
     } else {
         *(uint32_u *)local_e = 0xffffffff;
@@ -25,9 +25,9 @@ void sub_141f91940(struct s_141f91940_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
     v4 = *(uint64_u *)&g_14909ec48;
     v5 = a1->f0x0_64;
     v6 = a1->f0x8_64;
-    if (v5 == 0) {
-        *(uint32_u *)local_e = 0xffffffff;
+    if (__builtin_expect(!!(v5 == 0), 0)) {
         *(uint16_u *)&local_e[4] = 0xffff;
+        *(uint32_u *)local_e = 0xffffffff;
         ((fn_t)v6)(v4, local_e, 1, 1);
     } else {
         *(uint32_u *)local_e = 0xffffffff;

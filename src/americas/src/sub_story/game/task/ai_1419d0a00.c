@@ -9,7 +9,7 @@ void sub_1419d0a00(uint64_t a1, struct s_1419d0a00_1 *a2, struct s_1419d0a00_2 *
     struct s_1419d0a00_32 *v1;
 
     v1 = (struct s_1419d0a00_32 *)a6;
-    if (a2->f0xb8_8 != 0) {
+    if (__builtin_expect(!!(a2->f0xb8_8 != 0), 0)) {
         return;
     }
     sub_1419d0a20(a3->f0x10_64, v1->f0x10_32); return;

@@ -6,7 +6,7 @@ float sub_14361a760(float a1)
 {
     float v1, v2;
 
-    if (0.5f > a1) {
+    if (__builtin_expect(!!(0.5f > a1), 0)) {
         v1 = a1 * a1;
         return v1 + v1;
     }

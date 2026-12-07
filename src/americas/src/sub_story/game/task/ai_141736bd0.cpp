@@ -43,7 +43,7 @@ void sub_141736c60(struct s_141736c60_0 *a1, void *a2, uint64_t a3)
     uint32_t v3;
 
     a1->f0x8_64 = (uint64_t)a2;
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abbe940));

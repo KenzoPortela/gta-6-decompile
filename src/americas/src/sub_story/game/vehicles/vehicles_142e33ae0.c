@@ -22,7 +22,7 @@ void sub_142e33ae0(void *a1, uint32_t a2, uint8_t a3)
     struct s_142e33ae0_32 *v20;
     uint8_t v33;
     uint64_t v44, v54, v56;
-    int64_t v60, v62, v64, v65, v66;
+    uint64_t v60, v62, v64, v65, v66;
     uint64_t local_48;
 
     v1 = *(uint32_u *)&g_147c73a38;
@@ -83,7 +83,7 @@ void sub_142e33ae0(void *a1, uint32_t a2, uint8_t a3)
                         *(uint8_t *)v24 = *(uint8_t *)v24 | a3;
                         for (;;) {
                             v25 = *(uint32_u *)&g_147c36690;
-                            if (v25 == 0) {
+                            if (__builtin_expect(!!(v25 == 0), 0)) {
                                 v26 = 0;
                             } else {
                                 v27 = *(uint32_u *)a1;
@@ -98,7 +98,7 @@ void sub_142e33ae0(void *a1, uint32_t a2, uint8_t a3)
                                     v35 = v32 + (uint64_t)v34 * 272;
                                     v36 = *(uint128_t *)v35;
                                     v37 = movemask8x16(v_eq8x16(v36, v_shuffle8x16((uint128_t)v33, (uint128_t)v33, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                                    if (v37 != 0) {
+                                    if (__builtin_expect(!!(v37 != 0), 0)) {
                                         v38 = v35 + 16;
                                         v39 = (uint16_t)v37;
                                         for (;;) {
@@ -136,7 +136,7 @@ void sub_142e33ae0(void *a1, uint32_t a2, uint8_t a3)
                                     v34 = (v34 + 1) & v28;
                                 }
                                 v47 = *(uint32_u *)&g_147c36694;
-                                if (v47 != v25 * 1392 / 100) {
+                                if (__builtin_expect(!!(v47 != v25 * 1392 / 100), 1)) {
                                     v48 = ctz32(v46);
                                     *(uint8_t *)(v35 + v48) = v33;
                                     *(uint32_u *)&g_147c36694 = *(uint32_u *)&g_147c36694 + 1;
@@ -190,7 +190,7 @@ void sub_142e33ae0(void *a1, uint32_t a2, uint8_t a3)
             v60 = *(uint64_u *)&g_147c73a48;
             v61 = v59;
             for (;;) {
-                if (v60 < 4294967296) {
+                if (__builtin_expect(!!(v60 < 4294967296), 0)) {
                     pause();
                     v60 = *(uint64_u *)&g_147c73a48;
                 } else {

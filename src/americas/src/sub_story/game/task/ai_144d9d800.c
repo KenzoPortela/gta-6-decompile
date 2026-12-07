@@ -12,7 +12,7 @@ void sub_144d9d800(void *a1, struct s_144d9d800_1 *a2)
     v3 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);
     v4 = rcpps(v3);
     v5 = v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v4, v3, u128(0xbf800000bf800000, 0xbf800000bf800000))), v4, v4), *(uint128_u *)a2);
-    if (!(as_f32((uint32_t)v_shuffle64x2(v5, v5, 1, 2)) >= 0.0f)) {
+    if (__builtin_expect(!!(!(as_f32((uint32_t)v_shuffle64x2(v5, v5, 1, 2)) >= 0.0f)), 0)) {
         v6 = v_fsub32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v_shuffle32x4(v5, v5, 1, 0, 6, 7) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff));
         v5 = v_select32x4(v_fcmp_ole32x4(0, v5), v6, v6 ^ u128(0x8000000080000000, 0x8000000080000000));
     }

@@ -9,7 +9,7 @@ void sub_142cb6420(struct s_142cb6420_0 *a1)
     int32_t v2;
 
     a1->f0x68_64 = 0;
-    if ((int32_t)a1->f0x1f8_32 > 0) {
+    if (__builtin_expect(!!((int32_t)a1->f0x1f8_32 > 0), 0)) {
         v1 = 0;
         for (;;) {
             *(uint32_u *)sub_142cb6470((void *)a1 + 504, v1) = 0x1ffff;

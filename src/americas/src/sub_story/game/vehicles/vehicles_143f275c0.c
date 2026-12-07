@@ -29,7 +29,7 @@ uint64_t sub_143f275c0(struct s_143f275c0_0 *a1, uint32_t a2, void *a3)
     v5 = (uint64_t)((a2 >> 17) & 0x1f) * 568;
     v4 = v5 + (uint64_t)g_14abbf3b0;
     v6 = *(uint8_t *)(g_14abbf3f7 + v5);
-    if (v6 != 255) {
+    if (__builtin_expect(!!(v6 != 255), 0)) {
         *(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v5) + ((uint64_t)((a2 & 0x1ffff) * *(uint32_u *)(g_14abbf3c4 + v5) + v6) << 1)) = 0xffff;
     }
     v7 = *(uint8_t *)(g_14abbf3ea + v5);

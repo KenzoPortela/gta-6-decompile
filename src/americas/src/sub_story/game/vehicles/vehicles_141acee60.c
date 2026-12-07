@@ -12,7 +12,7 @@ void sub_141acee60(struct s_141700fe0_0 *a1, struct s_141700fe0_1 *a2, uint128_t
     struct s_141acee60_33 *v2;
 
     v1 = (struct s_141acee60_32 *)sub_141700fe0(a1, a2);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_141acee60_33 *)v1->f0x10_64;
         sub_141aceeb0(v2->f0x1c_32, v2->f0x20_64, a3); return;
     }

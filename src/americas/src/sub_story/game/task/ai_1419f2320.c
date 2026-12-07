@@ -4,7 +4,7 @@
 
 void sub_1419f2320(struct s_1419f2320_0 *a1)
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2;
 
     v1 = a1->f0x90_32;

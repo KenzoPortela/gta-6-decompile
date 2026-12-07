@@ -9,9 +9,9 @@ int8_t class_1466264d0::vf13()
     uint64_t v2, v4;
 
     v1 = (void *)this->f0x578_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = VCALL(v1, 13)(v1);
-        if ((uint8_t)v2 != 0) {
+        if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
             return 1;
         }
     }

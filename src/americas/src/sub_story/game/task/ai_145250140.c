@@ -12,7 +12,7 @@ uint64_t sub_145250140(struct s_145250140_0 *a1)
     struct s_145250140_34 *v3;
     struct s_145250140_35 *v4, *v6;
 
-    if (a1->f0x100_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x100_8 != 1), 1)) {
     L_b1:
         v1 = (void *)a1->f0x18_64;
         if (v1 != NULL) {
@@ -103,11 +103,11 @@ uint64_t sub_1452502a0(struct class_14647f600 *a1)
     struct s_1452502a0_34 *v3;
     struct s_1452502a0_35 *v4, *v6;
 
-    if (a1->f0x100_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x100_8 != 1), 1)) {
     L_b1:
         v1 = (void *)a1->f0x18_64;
         if (v1 != NULL) {
-            if (*(uint32_u *)(a1->f0x8_64 + 176) == 0) {
+            if (__builtin_expect(!!(*(uint32_u *)(a1->f0x8_64 + 176) == 0), 0)) {
                 return VCALL(v1, 32)(v1);
             }
         }

@@ -48,7 +48,7 @@ void sub_14113b6e0(struct s_14113b6e0_0 *a1)
 {
     uint64_t v1;
 
-    if (a1->f0x194_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x194_32 != 0), 0)) {
         v1 = a1->f0x260_64;
         if (v1 != 0) {
             ((fn_t)v1)(((char *)((void *)a1)) + 528, a1->f0x1a0_64, ((char *)((void *)a1)) + 400); return;

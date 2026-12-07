@@ -13,7 +13,7 @@ uint64_t sub_145d25a30(void *a1, struct s_145d25a30_1 *a2)
     struct s_145d25a30_32 *v3;
 
     v1 = a1 == NULL;
-    if (v1 || a2 == NULL) {
+    if (__builtin_expect(!!(v1 || a2 == NULL), 0)) {
         if (v1) {
             return 0;
         }

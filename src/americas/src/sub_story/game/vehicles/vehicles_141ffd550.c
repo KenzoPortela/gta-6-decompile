@@ -17,8 +17,8 @@ void sub_141ffd550(uint32_t a1)
     v2 = v1;
     v3 = a1 & 0xf;
     for (;;) {
-        v4 = v1;
         v5 = *(ptr_u *)&g_148003070;
+        v4 = v1;
         v6 = v4 * 4496;
         v7 = v5 + v6;
         v8 = *(uint128_t *)v7;
@@ -35,7 +35,7 @@ void sub_141ffd550(uint32_t a1)
             v15 = 0;
             while ((v16 = v14->f0x0_32, v17 = ((v16 >> 16) ^ v16) * 0x85ebca6b, v18 = ((v17 >> 13) ^ v17) * 0xc2b2ae35, v19 = ((v18 >> 7) ^ (v18 >> 23)) & v13, (v2 < v19 ? v12 : 0) + (v2 - v19) > (v1 < v19 ? v12 : 0) + (v1 - v19))) {
                 v15 = v15 + 1;
-                if (v10 == v15) {
+                if (__builtin_expect(!!(v10 == v15), 1)) {
                     v20 = v10;
                     v11 = v12;
                     goto L_b5;

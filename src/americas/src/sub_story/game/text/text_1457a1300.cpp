@@ -13,11 +13,11 @@ uint64_t class_1463d3790::dtor()
 
     this->vt = ((struct class_1463d3790_vtbl *)((void *)&g_1463d3790));
     v1 = (void *)this->f0x18_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     v2 = (struct class_1463d3560 *)this->f0x20_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v2->vt->vf0(v2, 1);
     }
     v3 = (void *)this->f0x28_64;

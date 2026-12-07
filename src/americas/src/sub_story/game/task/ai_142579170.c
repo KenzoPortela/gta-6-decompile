@@ -15,7 +15,7 @@ void sub_142579170(struct s_142579170_0 *a1, void *a2, void *a3, void *a4)
     if (v1 > 63) {
         return;
     }
-    if (a2 == NULL || v1 < 1) {
+    if (__builtin_expect(!!(a2 == NULL || v1 < 1), 0)) {
         if (a2 != NULL) {
             *(uint128_t *)((void *)a1 + ((int64_t)v1 << 4) + 608) = *(uint128_t *)a2;
             v2 = a1->f0xe4_32;

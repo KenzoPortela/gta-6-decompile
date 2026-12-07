@@ -9,10 +9,10 @@ int8_t class_1461dcb20::sub_144ed3d80(uint32_t a2)
     uint64_t v2, v3, v4;
 
     v1 = this->f0x1014_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return 0;
     }
-    if (this->f0x1018_32 == a2) {
+    if (__builtin_expect(!!(this->f0x1018_32 == a2), 0)) {
         return 1;
     }
     v2 = (uint64_t)v1 - 1;

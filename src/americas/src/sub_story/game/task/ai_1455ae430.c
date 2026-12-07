@@ -9,7 +9,7 @@ void *sub_1455ae430(struct s_1455ae430_0 *a1, uint64_t a2)
     struct s_1455ae430_32 *v2;
 
     v1 = a1->f0x8_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return NULL;
     }
     v2 = *(ptr_u *)(a1->f0x0_64 + ((a2 % v1) << 3));

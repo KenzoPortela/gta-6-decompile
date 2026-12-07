@@ -36,13 +36,13 @@ void sub_1419332b0(uint64_t a1, struct s_1457b7040_0 *a2, uint32_t a3, struct s_
     uint8_t local_1a8[88];
     uint8_t local_150[268];
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         return;
     }
     v1 = ((uint64_t)a3 << 5) + (uint64_t)a4;
     for (;;) {
         v2 = a4->f0x4_32;
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 1)) {
             if (a4->f0x14_32 != 0) {
                 v3 = (void *)a4->f0x8_64;
                 *(uint64_u *)&local_1a8[72] = a1;
@@ -78,7 +78,7 @@ void sub_1419332b0(uint64_t a1, struct s_1457b7040_0 *a2, uint32_t a3, struct s_
                                 v16 = (struct s_1419332b0_34 *)v5->f0x8_64;
                                 if (v16->f0x18_32 != v14) goto continue_1419333b8;
                                 v17 = *(uint64_u *)(local_1a8 + (v10 << 3) + 88);
-                                if (v16->f0x1c_8 != 12) {
+                                if (__builtin_expect(!!(v16->f0x1c_8 != 12), 1)) {
                                     v4 = v17 + v16->f0x10_64;
                                     goto continue_b14;
                                 }

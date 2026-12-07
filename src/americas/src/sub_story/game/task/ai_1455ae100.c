@@ -25,9 +25,9 @@ void sub_1455ae100(struct s_1455ae100_0 *a1)
                 if (v8 != NULL) {
                     v9 = (struct s_1455ae100_33 *)v1->f0x28_64;
                     do {
-                        v10 = (struct s_1455ae100_33 *)v8->f0x20_64;
                         v8->f0x0_64 = (uint64_t)v9;
                         v1->f0x28_64 = (uint64_t)v8;
+                        v10 = (struct s_1455ae100_33 *)v8->f0x20_64;
                         v5 = v5 - 1;
                         v9 = v8;
                         v8 = v10;

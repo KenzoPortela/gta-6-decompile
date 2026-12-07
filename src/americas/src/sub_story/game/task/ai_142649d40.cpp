@@ -37,8 +37,8 @@ void sub_142649d70(struct class_146205340 *a1)
     *(uint8_t *)&local_a8[88] = 1;
     *(uint32_u *)&local_a8[140] = 0;
     *(v256_u *)&local_a8[108] = v256(0, 0, 0, 0);
-    *(uint16_u *)&local_a8[145] = 0;
     *(uint64_u *)&local_a8[92] = 0x419d1463;
+    *(uint16_u *)&local_a8[145] = 0;
     *(uint64_u *)&local_a8[100] = 0xbf80000000000000;
     *(uint8_t *)&local_a8[144] = 140;
     *(uint16_u *)&local_a8[56] = 135;
@@ -130,13 +130,13 @@ void class_146205340::dtor()
 
     this->vt = ((struct class_146205340_vtbl *)((void *)&g_146205340));
     v1 = this->f0x40_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((uint64_t (*)(FD_ANYARGS))sub_140255b70)(v1);
         this->f0x40_32 = 0;
     }
     this->f0x964_32 = 0;
     v2 = (void *)this->f0x970_64;
-    if ((uint64_t)this + 2432 != (uint64_t)v2 && v2 != NULL) {
+    if (__builtin_expect(!!((uint64_t)this + 2432 != (uint64_t)v2 && v2 != NULL), 1)) {
         sub_144d9c130(((uint64_t)(v2)));
     }
     this->f0x960_32 = 16;

@@ -34,8 +34,8 @@ void sub_1405d1da0(void *a1)
     *(uint64_u *)&local_30[32] = 0;
     *(uint32_u *)&local_30[8] = 8;
     *(uint64_u *)&local_30[16] = 5;
-    v3 = *(ptr_u *)&g_14a210cb0;
     *(uint32_u *)&local_30[12] = v2;
+    v3 = *(ptr_u *)&g_14a210cb0;
     *(ptr_u *)local_60 = a1;
     *(uint64_u *)&local_60[8] = v1;
     *(ptr_u *)local_50 = local_60;

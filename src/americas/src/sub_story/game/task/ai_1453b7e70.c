@@ -17,9 +17,9 @@ void *sub_1453b7e70(uint64_t a1)
     if (v1 == 0) {
         return NULL;
     }
-    v2 = v1 - 1;
     v3 = ((a1 >> 33) ^ a1) * 0xff51afd7ed558ccd;
     v4 = ((v3 >> 33) ^ v3) * 0xc4ceb9fe1a85ec53;
+    v2 = v1 - 1;
     v5 = *(uint64_u *)&g_149edd998;
     v6 = ((uint32_t)(v4 >> 33) ^ (uint32_t)v4) & v2;
     v7 = (void *)(v5 + (v6 << 4));

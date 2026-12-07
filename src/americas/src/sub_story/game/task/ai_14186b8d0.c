@@ -71,7 +71,7 @@ void sub_14186b8d0(struct s_14186b8d0_0 *a1, uint32_t a2)
         a1->f0x70_64 = 0xffffffffffffffff;
         sub_140f154c0((void *)a1 + 40);
     }
-    if (a1->f0x78_32 == a2) {
+    if (__builtin_expect(!!(a1->f0x78_32 == a2), 0)) {
         v11 = a1->f0xa8_32;
         a1->f0xa8_32 = v11 + 1;
         *(uint32_u *)((void *)a1 + ((uint64_t)v11 << 2) + 128) = 9;

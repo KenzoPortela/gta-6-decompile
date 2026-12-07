@@ -12,7 +12,7 @@ void class_146415300::vf33(uint64_t a2, struct s_1426e8570_1 *a3)
     struct s_1434e9ad0_32 *v4;
     void *v7, *v8;
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 1)) {
         return;
     }
     v1 = a3->f0x10_32;

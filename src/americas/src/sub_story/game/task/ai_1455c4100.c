@@ -15,7 +15,7 @@ void sub_1455c4100(struct s_1455c4100_0 *a1, void *a2, void *a3)
     v5 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
     v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
     v7 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7)));
-    if (!(v4 * v4 > v7)) {
+    if (__builtin_expect(!!(!(v4 * v4 > v7)), 0)) {
         v8 = v2 * 0.85f;
         if (!(v7 > v8 * v8)) {
             v9 = (f32_sqrt(v7) - v4) / (v2 * 0.35000002f);

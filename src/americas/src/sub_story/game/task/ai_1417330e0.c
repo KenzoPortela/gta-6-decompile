@@ -5,10 +5,10 @@
 
 void *sub_1417330e0(struct s_1417330e0_0 *a1, uint32_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = a2 - 1;
-    if (v1 > 10) {
+    if (__builtin_expect(!!(v1 > 10), 0)) {
         return NULL;
     }
     switch ((uint64_t)v1) {

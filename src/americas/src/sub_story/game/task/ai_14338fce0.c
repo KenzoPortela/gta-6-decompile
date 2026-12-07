@@ -5,7 +5,7 @@
 
 void sub_14338fce0(uint32_t a1)
 {
-    if (*(uint32_u *)&g_149e494b4 == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149e494b4 == a1), 0)) {
         *(uint8_t *)&g_149e494b1 = *(uint8_t *)&g_149e494b0;
         *(uint32_u *)&g_149e494b4 = 0;
     }

@@ -6,7 +6,7 @@
 
 void sub_145eb5b10(struct s_145eb5b10_0 *a1, uint16_t a2, uint32_t a3)
 {
-    if (a3 == 2) {
+    if (__builtin_expect(!!(a3 == 2), 0)) {
         sub_144e98ec0(a1->f0x18_64, a2, a3); return;
     }
     return;

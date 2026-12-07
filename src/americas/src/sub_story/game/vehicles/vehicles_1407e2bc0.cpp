@@ -38,7 +38,7 @@ uint64_t class_1461dcdf0::vf6()
 
     sub_1453ebea0(((struct class_1463da560 *)(this)));
     v1 = sub_1450c5b80(0, 0);
-    if ((uint8_t)v1 != this->f0xd20f_8) {
+    if (__builtin_expect(!!((uint8_t)v1 != this->f0xd20f_8), 0)) {
         ((void (*)(FD_ANYARGS))sub_141bafaa0)(this, 0);
     }
     v2 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
@@ -69,10 +69,10 @@ struct s_1407e2cf0_16 *sub_1407e2cf0(struct s_1407e2cf0_0 *a1)
     if (v1 == NULL) {
         return ((struct s_1407e2cf0_16 *)(VCALL(a1, 5)(a1)));
     }
-    if ((uint8_t)sub_145254c50(0) == 0 && (int16_t)v1->f0x10_16 >= 1) {
+    if (__builtin_expect(!!((uint8_t)sub_145254c50(0) == 0 && (int16_t)v1->f0x10_16 >= 1), 1)) {
         VCALL(a1, 4)(a1);
         v2 = ((struct s_1407e2cf0_16 *)(*(ptr_u *)(a1->f0x18_64 + 0xb010)));
-        if (v2 == NULL) {
+        if (__builtin_expect(!!(v2 == NULL), 0)) {
             return v2;
         }
         return ((struct s_1407e2cf0_16 *)(sub_1407e2dd0(a1, v2->f0x38_32, v2->f0x3c_32, v2->f0x40_32)));
@@ -156,11 +156,11 @@ uint64_t sub_1407e2dd0(struct s_1407e2dd0_0 *a1, float a2, float a3, uint32_t a4
             *(float_u *)&local_a0[4] = a2;
             *(float_u *)&local_a0[8] = a3;
             *(uint32_u *)&local_a0[12] = a4;
+            *(uint32_u *)&local_a0[16] = (((uint32_t)v11 & 0x1f) << 17) | v13 | ((v14 << 5) & 0xffc00000);
             *(ptr_u *)local_88 = local_a0;
             *(ptr_u *)&local_88[8] = (void *)sub_1407dd670;
             *(ptr_u *)&local_88[16] = (void *)sub_14580bfa0;
             *(ptr_u *)&local_88[24] = (void *)sub_140004380;
-            *(uint32_u *)&local_a0[16] = (((uint32_t)v11 & 0x1f) << 17) | v13 | ((v14 << 5) & 0xffc00000);
             *(uint32_u *)&local_a0[20] = 0;
             v1 = (struct s_1407e2dd0_32 *)sub_1407e3090(((struct s_14002cd70_36 *)(v1)), ((struct s_1400016d0_33 *)(v10)), 0xe68a4a98, local_88);
             v7 = (struct s_1407e2dd0_35 *)a1->f0x18_64;

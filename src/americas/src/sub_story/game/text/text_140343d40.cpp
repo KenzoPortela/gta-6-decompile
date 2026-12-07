@@ -4,12 +4,12 @@
 
 uint64_t class_14653d680::vf1()
 {
-    uint32_t v1, v2, v3, v4;
+    int32_t v1, v2, v3, v4;
     uint64_t v5;
 
     v1 = this->f0x20_32;
     v2 = this->f0x18_32;
-    if ((uint8_t)sub_140343df0(v2, v1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140343df0(v2, v1) != 0), 0)) {
         this->vt->vf3__purecall(this, 0);
         v3 = this->f0x18_32;
         v4 = this->f0x20_32;
@@ -17,12 +17,12 @@ uint64_t class_14653d680::vf1()
         v3 = v2;
         v4 = v1;
     }
-    if ((uint8_t)sub_140343e00(v3, v4) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140343e00(v3, v4) != 0), 0)) {
         this->vt->vf3__purecall(this, 1);
         v3 = this->f0x18_32;
         v4 = this->f0x20_32;
     }
-    if ((uint8_t)sub_140343e10(v3, v4) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140343e10(v3, v4) != 0), 0)) {
         this->vt->vf3__purecall(this, 2);
         v3 = this->f0x18_32;
         v4 = this->f0x20_32;

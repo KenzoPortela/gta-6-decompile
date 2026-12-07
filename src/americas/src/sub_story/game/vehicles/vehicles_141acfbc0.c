@@ -10,7 +10,7 @@ void *sub_141acfbc0(struct s_141acfbc0_0 *a1, uint64_t a2)
     uint64_t v3, v4;
 
     v1 = a1->f0x1_8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return NULL;
     }
     v2 = (void *)a1 + 16;

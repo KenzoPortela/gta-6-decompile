@@ -29,7 +29,7 @@ void *sub_144fd45c0(struct s_144fd45c0_0 *a1)
         return NULL;
     }
     v2 = *(uint64_u *)(*(uint64_u *)v1 + 352);
-    if (v2 != (uint64_t)sub_144e6da50) {
+    if (__builtin_expect(!!(v2 != (uint64_t)sub_144e6da50), 0)) {
         v3 = (struct s_144dd9c90_0 *)((fn_t)v2)(v1);
     } else {
         v3 = v1 + 432;
@@ -53,7 +53,7 @@ uint64_t sub_144fd4620(uint32_t a1, void *a2, struct s_144fd4620_2 *a3)
         return 0;
     }
     v1 = (struct s_144fd4620_32 *)a3->f0x20_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x60_64;

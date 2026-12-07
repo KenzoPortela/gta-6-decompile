@@ -139,7 +139,7 @@ void *sub_145a7fa20(struct s_145a7fa20_0 *a1)
         }
     }
     v3 = (struct s_145a7fa20_33 *)sub_144e59150(v1);
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = (struct s_145a7fa20_34 *)v3->f0x128_64;
         if (v4 != NULL) {
             v5 = (void *)v4->f0x10_64;

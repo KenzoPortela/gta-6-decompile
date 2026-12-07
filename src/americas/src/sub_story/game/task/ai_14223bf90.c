@@ -16,7 +16,7 @@ int32_t sub_14223bf90(void *a1, uint32_t a2, struct s_14223bf90_2 *a3, uint32_t 
     v2 = a3->f0x30_8;
     v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v2 << 3));
     v4 = ((uint64_t)a3 - v3->f0x0_64) / v3->f0x8_32;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         return 0;
     }
     v5 = v4 & 0x1ffff;
@@ -32,7 +32,7 @@ int32_t sub_14223bf90(void *a1, uint32_t a2, struct s_14223bf90_2 *a3, uint32_t 
             return 0;
         }
         v9 = *(ptr_u *)(v7->f0x8_64 + ((uint64_t)(a4 % v8) << 3));
-        if (v9 == NULL) {
+        if (__builtin_expect(!!(v9 == NULL), 1)) {
             v10 = 0;
             break;
         }

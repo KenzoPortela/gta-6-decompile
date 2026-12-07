@@ -108,8 +108,8 @@ void sub_142e612f0(void *a1, uint16_t a2, uint64_t a3, uint8_t a4, uint64_t a5)
             *(uint64_u *)&local_68[24] = v3;
             local_90 = (uint64_t)v4;
             *(ptr_u *)&local_68[32] = &local_90;
-            *(ptr_u *)local_88 = local_68;
             *(ptr_u *)&local_88[8] = (void *)sub_142e613c0;
+            *(ptr_u *)local_88 = local_68;
             *(ptr_u *)&local_88[16] = (void *)sub_1422e66b0;
             *(ptr_u *)&local_88[24] = (void *)sub_140004380;
             VCALL(v4, 2)(v4, local_88, &local_90);

@@ -10,7 +10,7 @@ void sub_145f18570(uint32_t a1, uint64_t a2)
     struct s_1430f70c0_0 *v1;
 
     if ((int32_t)a1 >= 0) {
-        if (*(uint16_u *)&g_14a951d10 > a1) {
+        if (__builtin_expect(!!(*(uint16_u *)&g_14a951d10 > a1), 0)) {
             v1 = *(ptr_u *)(*(uint64_u *)&g_14a951d08 + ((uint64_t)a1 << 3));
             if (v1 != NULL) {
                 sub_1430f70c0(v1, 1); return;

@@ -5,7 +5,7 @@
 
 int8_t sub_14501c1a0(struct s_14501c1a0_0 *a1, uint16_t a2, uint32_t a3)
 {
-    uint16_t v1;
+    int16_t v1;
     uint8_t v2;
     uint32_t v3;
     void *v4;

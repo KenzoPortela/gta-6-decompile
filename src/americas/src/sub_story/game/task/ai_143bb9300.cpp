@@ -51,7 +51,7 @@ uint128_t class_146535160::vf1()
 
     this->f0x84_32 = 0;
     v1 = this->f0x88_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         sub_144d9c130(v1);
     }
     this->f0x88_64 = 0;

@@ -62,7 +62,7 @@ float sub_14547b9a0(uint32_t a1, uint64_t a2, uint128_t a3, struct s_14547b9a0_3
     if (f32_lessgreater(as_f32((uint32_t)v7), 0.0f) || f32_unordered(as_f32((uint32_t)v7), 0.0f)) {
         v16 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)a3)), a3, v7));
         v17 = f32_min_x86(v4, v16) * (v4 * v2) / (v3 * v16);
-        if (v6 > 0.0f) {
+        if (__builtin_expect(!!(v6 > 0.0f), 0)) {
             v18 = f32_min_x86(v5 / v6, 1.0f);
         } else {
             v18 = 0.0f;

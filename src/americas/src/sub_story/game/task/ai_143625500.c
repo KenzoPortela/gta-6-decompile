@@ -8,7 +8,7 @@ int8_t sub_143625500(struct s_143625500_0 *a1, void *a2)
     uint8_t v1;
 
     *(uint8_t *)a2 = 0;
-    if (a1 != NULL && a1->f0x18_32 == 0x784d94ad) {
+    if (__builtin_expect(!!(a1 != NULL && a1->f0x18_32 == 0x784d94ad), 0)) {
         *(uint8_t *)a2 = a1->f0x1fe_8;
         v1 = 1;
     } else {

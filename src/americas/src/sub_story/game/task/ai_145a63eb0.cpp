@@ -11,7 +11,7 @@ void class_1466975c0::vf4()
     struct s_145a63eb0_32 *v3;
     uint32_t v4;
 
-    if (this->f0x18_16 == 0) {
+    if (__builtin_expect(!!(this->f0x18_16 == 0), 1)) {
         sub_145a63f10(this); return;
     }
     v1 = 8;
@@ -34,7 +34,7 @@ void sub_145a63f10(struct s_145a63f10_0 *a1)
     uint64_t v1;
 
     v1 = a1->f0x10_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x10_64 = 0;

@@ -36,7 +36,7 @@ int8_t class_1463768a0::vf7(struct s_142d1aaa0_1 *a2, void *a3, void *a4)
     local_188 = *(uint128_t *)(((char *)(v1)) + 0x2a050);
     sub_142d1b070(&local_188, &local_198);
     v2 = local_198;
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v2, 0)) & 7) == 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v2, 0)) & 7) == 0), 0)) {
         v2 = 0x3f80000000000000;
     }
     v3 = *(uint64_u *)&g_146df5b88;
@@ -77,8 +77,8 @@ int8_t class_1463768a0::vf7(struct s_142d1aaa0_1 *a2, void *a3, void *a4)
     *(uint128_t *)&local_e8[32] = v_shuffle32x4(v31, v31, 0, 0, 0, 0);
     *(uint8_t *)&local_e8[48] = 0.0f >= this->f0x48_f32;
     sub_140bbed00(((struct s_140bbed00_0 *)(local_168)));
-    *(uint128_t *)local_168 = local_1a8;
     *(uint32_u *)&local_168[16] = this->f0x3c_32;
+    *(uint128_t *)local_168 = local_1a8;
     *(ptr_u *)&local_168[40] = (void *)sub_142d1b0d0;
     *(ptr_u *)&local_168[48] = local_e8;
     if ((uint8_t)sub_14513b900(((struct s_14513b900_0 *)(local_168))) != 0) {

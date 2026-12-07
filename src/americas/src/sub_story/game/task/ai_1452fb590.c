@@ -12,7 +12,7 @@ int32_t sub_1452fb590(uint32_t a1, void *a2, void *a3)
     bool v5;
     void *v8;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         v1 = 19;
         *(uint8_t *)a2 = 0;
         return v1;
@@ -31,7 +31,7 @@ int32_t sub_1452fb590(uint32_t a1, void *a2, void *a3)
     }
     v4 = atomic_cas8((uint64_t)&v2->f0xcd_8, 5, 6);
     v5 = v4 == 5;
-    if ((uint8_t)((uint8_t)(v5 ? (v3 & 0xffffffffffffff00) | 5 : (v3 & 0xffffffffffffff00) | v4) - 5) > 1) {
+    if (__builtin_expect(!!((uint8_t)((uint8_t)(v5 ? (v3 & 0xffffffffffffff00) | 5 : (v3 & 0xffffffffffffff00) | v4) - 5) > 1), 0)) {
         v1 = 21;
         *(uint8_t *)a2 = 0;
         return v1;
@@ -40,7 +40,7 @@ int32_t sub_1452fb590(uint32_t a1, void *a2, void *a3)
     v7 = v2->f0x610_8;
     *(uint8_t *)a2 = v7;
     if (a3 != NULL) {
-        if (v7 == 0) {
+        if (__builtin_expect(!!(v7 == 0), 0)) {
             v8 = (void *)v2 + 1568;
         } else {
             v8 = (void *)v2 + ((int64_t)(int32_t)v2->f0x5ec_32 << 4) + 944;

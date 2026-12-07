@@ -28,8 +28,8 @@ void sub_1426709e0(struct s_1426709e0_0 *a1, struct s_1426709e0_1 *a2, struct s_
         v2 = 32;
         v3 = 0;
         for (;;) {
-            v4 = a2->f0x0_64;
             v5 = v1->f0x90_64 + v2;
+            v4 = a2->f0x0_64;
             v6 = *(uint32_u *)(v5 - 4);
             v7 = v_shuffle32x4(*(uint128_t *)(v5 - 32), *(uint128_u *)v5, 3, 0, 7, 4);
             v8 = a2->f0x8_64;
@@ -71,8 +71,8 @@ void sub_1426709e0(struct s_1426709e0_0 *a1, struct s_1426709e0_1 *a2, struct s_
                 }
             }
         }
-        v18 = a2->f0x0_64;
         v19 = v1->f0x90_64 + (v14 << 2);
+        v18 = a2->f0x0_64;
         v20 = *(uint32_u *)(v19 - 4);
         v21 = v_shuffle32x4(*(uint128_t *)(v19 - 32), *(uint128_u *)v19, 3, 0, 7, 4);
         v22 = a2->f0x8_64;

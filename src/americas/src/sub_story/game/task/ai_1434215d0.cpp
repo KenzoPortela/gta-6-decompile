@@ -57,16 +57,16 @@ struct class_1464024e0 *class_1464024e0::ctor()
     ((struct class_1463cd620 *)((struct class_1463cd620 *)((uint64_t)self + 336)))->ctor();
     *(uint64_u *)(((char *)((void *)self)) + 1024) = 0xffffffffffffffff;
     *(uint64_u *)(((char *)((void *)self)) + 1032) = 0x100000000;
-    self->f0x136_8 = 1;
     local_60 = (uint64_t)sub_143421890;
+    self->f0x136_8 = 1;
     sub_144dd57c0(((struct s_1401850f0_32 *)(local_58)), self, 0, &local_60, 8);
     *(ptr_u *)&local_58[24] = (void *)sub_1403b4dc0;
     v1 = self->f0x120_32;
     if (v1 == 2) {
         v2 = 0;
     } else {
-        self->f0x120_32 = v1 + 1;
         v3 = (uint64_t)&self->f0xa0_64 + ((int64_t)v1 << 6);
+        self->f0x120_32 = v1 + 1;
         *(v256_u *)v3 = *(v256_u *)local_58;
         *(uint32_u *)(v3 + 32) = 0x3f800000;
         *(uint128_u *)(v3 + 40) = 0;
@@ -204,7 +204,7 @@ uint64_t class_14640acf0::vf1(void *a2)
 {
     uint128_t v1;
     void *v2;
-    uint32_t v3, v4;
+    int32_t v3, v4;
     uint64_t v5;
 
     v1 = *(uint64_u *)a2;
@@ -279,8 +279,8 @@ struct class_1464024e0 *class_1464024e0::vf0(uint32_t a2)
     v7 = ((*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & 0x7f000000) | v5) + 0x1000000;
     v8 = (v7 & 0x7f000000) != 0 ? v7 : (v5 & 0xffffff) | 0x1000000;
     v9 = atomic_add32((uint64_t)&v4->f0x10_32, 0xffffffff);
-    v10 = v8 & 0xffffff;
     v11 = v8 & 0x7f000000;
+    v10 = v8 & 0xffffff;
     for (;;) {
         *(uint32_u *)(v4->f0x28_64 + (v10 << 2)) = ((uint32_t)v6 & 0xffffff) | v11;
         v12 = atomic_cas64((uint64_t)&v4->f0x20_64, v6, ((v6 & 0xffffffff00000000) | v10) + 0x100000000);

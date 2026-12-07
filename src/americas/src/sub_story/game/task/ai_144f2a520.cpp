@@ -54,7 +54,7 @@ int8_t class_1465f4ad0::vf0(uint64_t a2, uint64_t a3, uint128_t a4)
     v9 = 0;
     do {
         v10 = ((struct s_140096370_0 *)(*(ptr_u *)(((char *)(v7)) + v9)));
-        if ((v10->f0x1a7_8 & 0x40) != 0 && (v10->f0x1a8_8 & 0x10) != 0) {
+        if (__builtin_expect(!!((v10->f0x1a7_8 & 0x40) != 0 && (v10->f0x1a8_8 & 0x10) != 0), 0)) {
             v11 = ((struct s_144f2a520_41 *)(*(ptr_u *)v10->f0xc8_64));
             v12 = (float)(int64_t)(uint64_t)v11->f0xb0_32 + v11->f0xac_f32;
             sub_140096370(v10, ((uint64_t)(sub_144d9f6a0(((void *)(*(uint64_u *)(*(uint64_u *)&g_14a923120 + 40))), *(uint16_u *)(((char *)((void *)this)) + ((uint64_t)v10->f0x1a6_8 << 1) + 8)))));
@@ -127,7 +127,7 @@ void sub_144f2a750(uint32_t a1, void *a2, uint64_t a3, uint128_t a4)
     continue_b7:
         a2 = ((char *)(a2)) + 8;
     } while (a2 != v2);
-    if (v4 <= -1) {
+    if (__builtin_expect(!!(v4 <= -1), 1)) {
         return;
     }
     if (v3 == 0) {

@@ -26,7 +26,7 @@ int8_t sub_1452eb8d0(struct s_1452eb8d0_0 *a1, struct s_1452eb8d0_1 *a2)
     v8 = v3 & 0x1ffff;
     v9 = (((uint32_t)v1 & 0x1f) << 17) | v8 | ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v8 << 2)) << 5) & 0xffc00000);
     do {
-        if (*(uint32_u *)v5 == v9) {
+        if (__builtin_expect(!!(*(uint32_u *)v5 == v9), 1)) {
             return v5 != v7;
         }
         v5 = v5 + 4;

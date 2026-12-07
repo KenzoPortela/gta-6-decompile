@@ -176,7 +176,7 @@ uint64_t sub_142d39ba0(void *a1, void *a2, struct s_142d39ba0_2 *a3, struct s_14
             return 0;
         }
         v4 = (struct s_142d39ba0_33 *)sub_144dd7540(a3->f0x9c_32);
-        if (v4 != NULL) {
+        if (__builtin_expect(!!(v4 != NULL), 1)) {
             v5 = (struct s_1408a52a0_0 *)v4->f0x898_64;
             if (((v5 == NULL) | ((v4->f0x10_8 & 0x20) == 0)) == 0) {
                 if (((uint64_t)(sub_145234970(v5, 0, 0))) == (uint64_t)a3) {
@@ -196,8 +196,8 @@ uint64_t sub_142d39ba0(void *a1, void *a2, struct s_142d39ba0_2 *a3, struct s_14
                     *(uint128_t *)&local_648[192] = 0;
                     *(uint32_u *)&local_648[208] = 0;
                     *(uint64_u *)&local_648[212] = 0x42700000;
-                    *(uint8_t *)&local_648[220] = 0;
                     *(uint128_t *)&local_648[224] = 0;
+                    *(uint8_t *)&local_648[220] = 0;
                     *(uint32_u *)&local_648[244] = 0;
                     *(v256_u *)&local_648[273] = v256(0, 0, 0, 0);
                     *(v256_u *)&local_648[256] = v256(0, 0, 0, 0);
@@ -305,7 +305,7 @@ uint64_t sub_142d39ba0(void *a1, void *a2, struct s_142d39ba0_2 *a3, struct s_14
                     do {
                         v42 = ((char *)(v39)) + v41;
                         v43 = ((struct s_1400016d0_33 *)(*(ptr_u *)v42));
-                        if (v43 != NULL) {
+                        if (__builtin_expect(!!(v43 != NULL), 0)) {
                             sub_1450cb0e0(v43, v42);
                         }
                         v41 = v41 + 8;
@@ -378,7 +378,7 @@ uint64_t sub_142d39ba0(void *a1, void *a2, struct s_142d39ba0_2 *a3, struct s_14
     v60 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v61 = v60->f0x20_64;
     for (;;) {
-        if ((uint32_t)v61 == 0x1fffe) {
+        if (__builtin_expect(!!((uint32_t)v61 == 0x1fffe), 1)) {
             __trap("bp");
         }
         v62 = (uint64_t)(uint32_t)v61 << 2;
@@ -459,8 +459,8 @@ void *sub_142d3a300(struct s_142d3a300_0 *a1)
     uint32_t v1, v4;
     void *v2, *v3, *v5;
 
-    v1 = a1->f0x8_32;
     v2 = (void *)a1->f0x0_64;
+    v1 = a1->f0x8_32;
     v3 = (void *)sub_140504440(v2, v1, 0xda2c46c3);
     if (v3 == NULL) {
         v4 = v1;

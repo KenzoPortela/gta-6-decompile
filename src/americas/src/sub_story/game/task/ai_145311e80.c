@@ -7,7 +7,7 @@
 
 void *sub_145311e80(struct s_145311e80_0 *a1)
 {
-    uint32_t v1, v3, v4, v6, v7, v9, v12;
+    int32_t v1, v3, v4, v6, v7, v9, v12;
     uint64_t v2, v8;
     struct s_145311e80_32 *v5;
     uint8_t v10;
@@ -31,7 +31,7 @@ void *sub_145311e80(struct s_145311e80_0 *a1)
             v7 = ~v6 & v5->f0x30_32;
             v8 = v5->f0x0_64;
             v9 = v3 >> 22;
-            if (((v6 >> 17) & 0x3ff) != v9) {
+            if (__builtin_expect(!!(((v6 >> 17) & 0x3ff) != v9), 0)) {
                 v10 = 0;
             } else {
                 v10 = v7 == 0;
@@ -40,7 +40,7 @@ void *sub_145311e80(struct s_145311e80_0 *a1)
         }
         break;
     case 2:
-        if (a1->f0x2e_16 != 0) {
+        if (__builtin_expect(!!(a1->f0x2e_16 != 0), 0)) {
             return (void *)((v2 & 0xffffffffffffff00) | 1);
         }
     case 4:

@@ -31,7 +31,7 @@ void sub_144da66d0(struct s_144da6750_0 *a1, void *a2, uint16_t a3, struct s_144
         return;
     }
     v1 = a3;
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 1)) {
         v2 = 0;
         for (;;) {
             v3 = *(uint16_u *)(a2 + (v2 << 1));
@@ -77,8 +77,8 @@ void sub_144da6750(struct s_144da6750_0 *a1, uint16_t a2, struct s_144da6750_2 *
 
     v1 = (void *)a3->f0x10_64;
     v2 = a1->f0x0_16;
-    if (v1 == NULL) {
-        if (v2 == 0) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
+        if (__builtin_expect(!!(v2 == 0), 1)) {
             v3 = sub_144da6c30(a3->f0x28_64, a1->f0x4_32);
             v4 = (struct s_144da6750_0 *)a3->f0x0_64;
             v5 = a1->f0x2_16;
@@ -198,13 +198,13 @@ void sub_144da6750(struct s_144da6750_0 *a1, uint16_t a2, struct s_144da6750_2 *
                 __unreachable();
             }
             if ((int32_t)((uint32_t)v3 & 0x7fffffff) < 2139095040) {
-                v4 = (struct s_144da6750_0 *)a3->f0x0_64;
                 v5 = a1->f0x2_16;
+                v4 = (struct s_144da6750_0 *)a3->f0x0_64;
                 *(uint32_u *)((void *)v4 + (v5 << 2)) = v3;
                 return;
             }
-            v16 = a1->f0x2_16;
             v17 = (struct s_144da6750_0 *)a3->f0x0_64;
+            v16 = a1->f0x2_16;
             sub_144838da0(v16, v17);
             return;
         }
@@ -332,7 +332,7 @@ void sub_144da6c80(uint64_t a1, uint64_t a2, uint64_t a3, uint32_t a4, uint32_t 
     v2 = (struct s_144da6c80_32 *)a6;
     v3 = a4;
     v4 = *(uint64_u *)(g_149e50120 + (v3 << 3));
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         if (a4 == 35) {
             v2->f0x0_64 = 0;
             *(uint64_u *)((void *)v2 + 8) = 0x3f80000000000000;
@@ -350,8 +350,8 @@ void sub_144da6c80(uint64_t a1, uint64_t a2, uint64_t a3, uint32_t a4, uint32_t 
             v2->f0x8_32 = 0;
             return;
         case 2: case 7:
-            v2->f0x0_64 = 0x3f800000;
             v2->f0x8_32 = 0;
+            v2->f0x0_64 = 0x3f800000;
             return;
         case 3: case 8: case 11: case 17: case 26:
             break;

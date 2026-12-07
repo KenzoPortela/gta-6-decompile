@@ -12,7 +12,7 @@ int8_t sub_142d02d20(struct s_142d02d20_0 *a1, struct s_142d02d20_1 *a2, struct 
 
     v1 = (struct s_142d02d20_32 *)a1->f0x70_64;
     v2 = v1 != NULL;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         a2->f0x20_32 = v1->f0x24_32;
         *(v256_u *)a2 = *(v256_u *)((void *)v1 + 4);
         v3 = (struct s_142d02d20_32 *)a1->f0x70_64;

@@ -7,7 +7,7 @@ uint64_t class_146195080::vf11(struct s_145ea6e30_1 *a2)
 {
     uint64_t v1;
     uint16_t v2;
-    uint8_t v3;
+    int8_t v3;
 
     v1 = VCALL(a2, 0)(a2, 0x49bda254);
     if ((uint8_t)v1 != 0) {

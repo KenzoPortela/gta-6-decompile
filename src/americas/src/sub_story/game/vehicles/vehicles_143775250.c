@@ -8,12 +8,12 @@ void *sub_143775250(void *a1, uint16_t a2, uint32_t a3)
 {
     struct s_143775250_32 *v1;
     uint32_t v2, v8, v9, v11, v12, v17;
-    int32_t v3;
+    uint32_t v3;
     void *v4, *v5, *v13, *v14;
     uint64_t v6, v7, v15, v16;
     struct s_143775250_33 *v10;
 
-    if ((int32_t)a3 < 0 || a2 <= a3) {
+    if (__builtin_expect(!!((int32_t)a3 < 0 || a2 <= a3), 0)) {
         return NULL;
     }
     v1 = *(ptr_u *)&g_14908f818;

@@ -70,7 +70,7 @@ int8_t class_1463765a0__vf11(uint64_t a1, void *a2, uint64_t a3, struct s_142d1b
                     v9 = (void *)a4->f0x108_64;
                     v10 = (void *)a4->f0x110_64;
                     v11 = sub_142d1bf30(v9, v10, 12);
-                    if ((uint8_t)v11 == 0) {
+                    if (__builtin_expect(!!((uint8_t)v11 == 0), 1)) {
                         v11 = sub_142d1bf30(v9, v10, 13);
                         if ((uint8_t)v11 == 0) {
                             return 0;

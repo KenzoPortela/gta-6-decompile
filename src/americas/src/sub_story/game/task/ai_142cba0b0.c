@@ -56,7 +56,7 @@ uint64_t sub_142cba150(struct s_142cba150_0 *a1, struct class_146354700 *a2)
     uint64_t v3;
 
     v1 = a1->f0x510_32;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 1)) {
         v2 = (void *)a1 + 16;
         v3 = v1;
         do {

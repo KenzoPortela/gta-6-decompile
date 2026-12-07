@@ -26,7 +26,7 @@ int8_t sub_1453bc4e0(void)
             v10 = (uint16_t)v8;
             do {
                 v11 = ctz32(v10);
-                if (*(uint32_u *)(v9 + (v11 << 4)) == 0x9be3c0bc) {
+                if (__builtin_expect(!!(*(uint32_u *)(v9 + (v11 << 4)) == 0x9be3c0bc), 0)) {
                     return (v11 | (v5 << 4)) != -1;
                 }
                 v12 = (v10 - 1) & v10;

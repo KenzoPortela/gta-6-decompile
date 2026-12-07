@@ -67,7 +67,7 @@ void sub_141d4fd90(struct class_1465af680 *a1, void *a2, void *a3, uint8_t a4, u
         sub_141d50430(a1, local_d8);
         v35 = as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= as_f32((uint32_t)v7)) & as_u32(as_f32((uint32_t)v9) * as_f32((uint32_t)v7)));
         v36 = *(float_u *)local_d8 / v35;
-        if (v36 > -1.0f) {
+        if (__builtin_expect(!!(v36 > -1.0f), 0)) {
             if (!(1.0f > v36)) {
                 v37 = 1.5707964f;
             } else {

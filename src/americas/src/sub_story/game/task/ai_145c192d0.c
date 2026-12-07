@@ -16,8 +16,8 @@ void sub_145c192d0(void)
     *(uint64_u *)((void *)&g_148fcfcdc + 8) = 0x3f8000003f800000;
     *(uint64_u *)&g_148fcfcec = 0x3f19999a3f800000;
     *(uint32_u *)&g_148fcfd04 = 0;
-    *(uint128_u *)&g_148fcfcf4 = 0;
     *(v256_u *)&g_148fcfd20 = v1;
+    *(uint128_u *)&g_148fcfcf4 = 0;
     *(v256_u *)&g_148fcfd40 = v2;
     *(uint64_u *)&g_148fcfd60 = 0x4248000041b80000;
     *(uint64_u *)&g_148fcfd10 = 0xbe6147ae3f9ae148;

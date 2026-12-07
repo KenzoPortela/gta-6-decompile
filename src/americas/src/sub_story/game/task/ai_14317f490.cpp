@@ -155,20 +155,20 @@ void sub_14317f490(struct s_14317f490_0 *a1)
                         *(uint32_u *)(v25 + 8) = v22 | v21;
                     }
                     *(ptr_u *)&local_99[65] = (void *)sub_14317fd20;
-                    *(ptr_u *)&local_99[73] = (void *)sub_1423b0af0;
                     *(ptr_u *)&local_99[81] = (void *)sub_140004380;
+                    *(ptr_u *)&local_99[73] = (void *)sub_1423b0af0;
                     sub_14317fe70(v23, ((struct s_14006be10_32 *)(local_a8)), ((struct s_14006be10_32 *)(&local_138)));
                     v1->f0x6e_8 = 1;
                     v11 = __clobbered_r8;
                 } else {
                     v26 = (struct s_14317f490_35 *)v17->f0x8_64;
                     v27 = VCALL(v26, 3)(v26);
-                    if (v27 == *(uint64_u *)&g_146ac2198) {
+                    if (__builtin_expect(!!(v27 == *(uint64_u *)&g_146ac2198), 1)) {
                         if (v1->f0x6d_8 == 0) {
                             sub_14317ff60(((struct s_14317ff60_0 *)(sub_140e408b0(((struct s_1407d12a0_32 *)(sub_144f12500(*(uint32_u *)(((char *)(v9)) + 156))))))));
                             v1->f0x6d_8 = 1;
                         }
-                        if (v1->f0x6c_8 != 0) {
+                        if (__builtin_expect(!!(v1->f0x6c_8 != 0), 1)) {
                             v11 = __clobbered_r8;
                         } else {
                             v1->f0x6c_8 = 1;
@@ -234,7 +234,7 @@ void sub_14317f490(struct s_14317f490_0 *a1)
                 v34 = ((struct s_1400016d0_33 *)(*(ptr_u *)(v1->f0x28_64 + 16)));
             }
             v40 = *(uint32_u *)v35;
-            if ((uint8_t)sub_144e238f0(v40) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_144e238f0(v40) != 0), 0)) {
                 if ((uint8_t)sub_145d08590(v40) == 0) {
                     sub_143c961e0(v9, v34, 1, 1);
                     v11 = __clobbered_r8;
@@ -401,8 +401,8 @@ void sub_14317fb50(uint32_t a1, struct s_14317fb50_1 *a2)
                 *(v256_u *)&local_138[128] = v256(0, 0, 0, 0);
                 *(v256_u *)&local_138[160] = v256(0, 0, 0, 0);
                 *(v256_u *)&local_138[204] = v256(0, 0, 0, 0);
-                *(uint128_t *)&local_138[240] = 0;
                 *(uint64_u *)&local_138[256] = 0x17bef;
+                *(uint128_t *)&local_138[240] = 0;
                 local_198 = 0;
                 sub_145224aa0(((struct s_1400ff690_0 *)(local_188)), ((struct s_1400016d0_33 *)(a2->f0x10_64)));
                 sub_1403eadd0(((struct s_1403eadd0_0 *)(&local_148)), v1, ((struct s_1401013c0_1 *)(local_188)), &local_19c, ((uint64_t)(&local_198)));

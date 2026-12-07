@@ -15,8 +15,8 @@ void sub_145af73d0(void)
     uint8_t v3;
 
     v1 = *(uint16_u *)&g_149c3d7e8;
-    v2 = *(uint16_u *)&g_149c3d7e6;
     v3 = *(uint8_t *)&g_149c3d7e4;
+    v2 = *(uint16_u *)&g_149c3d7e6;
     *(uint16_u *)&g_149188b9a = 0;
     *(uint128_u *)&g_149188b88 = 0;
     *(uint16_u *)&g_149188b9c = v1;

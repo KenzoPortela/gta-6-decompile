@@ -14,9 +14,9 @@ void sub_143be5700(struct s_143be5700_0 *a1, uint32_t a2)
     if (((a2 == 0) | (v1 == 0)) != 0) {
         return;
     }
-    v2 = v1 - 1;
     v3 = ((a2 >> 16) ^ a2) * 0x85ebca6b;
     v4 = ((v3 >> 13) ^ v3) * 0xc2b2ae35;
+    v2 = v1 - 1;
     v5 = a1->f0x30_64;
     v6 = ((v4 >> 16) ^ v4) & v2;
     v7 = (void *)(v5 + (v6 << 4));
@@ -52,7 +52,7 @@ void sub_143be5700(struct s_143be5700_0 *a1, uint32_t a2)
         } else {
             v22 = 0;
         }
-        if ((uint64_t)v13 >= v21) {
+        if (__builtin_expect(!!((uint64_t)v13 >= v21), 0)) {
             v17 = 0;
         }
         if ((uint32_t)(((v22 << 4) + (uint64_t)v7 - v21) >> 4) >= (uint32_t)(((v17 << 4) + (uint64_t)v13 - v21) >> 4)) {

@@ -60,7 +60,7 @@ struct class_14659e650 *sub_1433b7f20(void)
 
 void sub_1433b7f30(uint64_t a1, struct class_1463fac90 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1463fac90 *)(a2))->ctor(); return;
     }
     return;
@@ -136,7 +136,7 @@ void class_1463fac90::dtor()
     this->vt = ((struct class_1463fac90_vtbl *)((void *)&g_1463fac90));
     v1 = this->f0x10_16;
     if (v1 == 0) {
-        if (this->f0x12_16 != 0) {
+        if (__builtin_expect(!!(this->f0x12_16 != 0), 0)) {
             v2 = this->f0x8_64;
             if (v2 != 0) {
                 sub_144d9c130(v2); return;

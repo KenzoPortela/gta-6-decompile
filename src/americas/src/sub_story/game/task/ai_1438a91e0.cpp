@@ -82,7 +82,7 @@ void sub_1438a92e0(struct class_146519000 *a1)
     }
     sub_1408faca0(a1);
     v2 = a1->f0x1e8_32;
-    if (v2 != 0x1ffff) {
+    if (__builtin_expect(!!(v2 != 0x1ffff), 0)) {
         v3 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14ab7f648));
         v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)(v2 & 0x1ffff) << 2));
         if ((v2 ^ v4) <= 0x1ffff) {

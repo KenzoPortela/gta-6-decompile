@@ -36,7 +36,7 @@ void sub_14599b600(struct s_14599b600_0 *a1)
         v6 = VCALL(v5, 5)(v5, v3);
         v7 = a1->f0x14_32;
         v1 = (void *)a1->f0x18_64;
-        if ((uint8_t)v6 == 0) {
+        if (__builtin_expect(!!((uint8_t)v6 == 0), 1)) {
             v4 = v7;
         } else if ((uint8_t)sub_14599b890(v7, v1) == 0) {
             v8 = (void *)a1->f0x0_64;
@@ -94,19 +94,19 @@ int8_t sub_14599b790(struct s_14599b7b0_0 *a1, uint64_t a2)
 
 int32_t sub_14599b7b0(struct s_14599b7b0_0 *a1, uint64_t a2)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2;
     uint64_t v3, v4;
 
     v1 = a1->f0xd0_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0xffffffff;
     }
     v2 = (void *)a1->f0xc8_64;
     v3 = 0;
     for (;;) {
         v4 = (uint32_t)v3;
-        if (*(uint64_u *)(v2 + (v4 << 3)) != a2) {
+        if (__builtin_expect(!!(*(uint64_u *)(v2 + (v4 << 3)) != a2), 1)) {
             v4 = 0xffffffff;
         }
         v3 = v3 + 1;
@@ -154,7 +154,7 @@ int8_t sub_14599b890(uint32_t a1, void *a2)
     uint64_t v6;
 
     v1 = (struct s_14599b890_32 *)sub_14045e690(a1, a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = (struct s_14599b890_33 *)sub_141c9b8d0(a1, a2);

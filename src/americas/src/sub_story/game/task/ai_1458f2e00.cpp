@@ -47,7 +47,7 @@ void sub_1458f2e00(struct class_14666dee0 *a1)
         v1 = 1;
     } else {
         v2 = (struct s_1458f2e00_33 *)sub_144dd7540(*(uint32_u *)(a1->f0x10_64 + 156));
-        if (v2 == NULL || v2->f0x898_64 == 0) {
+        if (__builtin_expect(!!(v2 == NULL || v2->f0x898_64 == 0), 0)) {
             v1 = 2;
         } else {
             v1 = 8 - (uint32_t)((v2->f0x10_8 & 0x20) == 0);
@@ -74,9 +74,9 @@ void sub_1458f2eb0(struct class_14666dee0 *a1)
 
     a1->f0x110_8 = a1->f0x110_8 & 0xfd;
     v1 = (struct s_1458f2eb0_33 *)sub_144dd7540(*(uint32_u *)(a1->f0x10_64 + 156));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v2 = (struct s_1458f2eb0_34 *)v1->f0x898_64;
-        if ((v1->f0x10_8 & 0x20) != 0 && v2 != NULL) {
+        if (__builtin_expect(!!((v1->f0x10_8 & 0x20) != 0 && v2 != NULL), 1)) {
             v3 = 4 - (uint32_t)(uint8_t)sub_14501bf10(v1);
             sub_1458f2e80(a1, v3); return;
         }
@@ -131,7 +131,7 @@ void sub_1458f2fc0(struct class_14666dee0 *a1)
     struct s_1458f2fc0_38 *v11;
 
     v1 = (struct s_1458f2fc0_33 *)sub_144dd7540(*(uint32_u *)(a1->f0x10_64 + 156));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         a1->f0x110_8 = a1->f0x110_8 & 0xfd;
         sub_1458f2e80(a1, 2); return;
     }
@@ -208,7 +208,7 @@ void sub_1458f3130(struct class_14666dee0 *a1)
     uint8_t local_138[16];
     uint8_t local_128[258];
 
-    if (a1->f0x108_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x108_64 != 0), 1)) {
         return;
     }
     v1 = a1->f0x100_32;
@@ -251,9 +251,9 @@ void sub_1458f3130(struct class_14666dee0 *a1)
     }
     v10 = (struct class_146519000 *)sub_14130ca10();
     if (v10 != NULL) {
-        v11 = a1->f0x104_16;
         v12 = a1->f0x100_32;
-        if (v12 != 0x1ffff) {
+        v11 = a1->f0x104_16;
+        if (__builtin_expect(!!(v12 != 0x1ffff), 0)) {
             v13 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14ab7f648));
             v14 = v12 & 0x1ffff;
             v15 = *(uint32_u *)(v13->f0x28_64 + ((uint64_t)v14 << 2));

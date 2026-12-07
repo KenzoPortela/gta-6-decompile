@@ -133,7 +133,7 @@ void sub_143e20f60(struct s_143e20f60_0 *a1)
     a1->f0x1b8_64 = 0;
     a1->f0x164_32 = 0;
     v17 = (void *)a1->f0x168_64;
-    if ((uint64_t)a1 + 368 != (uint64_t)v17 && v17 != NULL) {
+    if (__builtin_expect(!!((uint64_t)a1 + 368 != (uint64_t)v17 && v17 != NULL), 0)) {
         sub_144d9c130(v17);
     }
     a1->f0x160_32 = 16;

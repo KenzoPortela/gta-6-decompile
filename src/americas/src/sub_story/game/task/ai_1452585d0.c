@@ -44,7 +44,7 @@ void sub_1452586f0(struct s_1452586f0_0 *a1, int32_t a2, void *a3)
     uint16_t v18, v19;
     uint8_t local_78[32];
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return;
     }
     v1 = ((int64_t)a2 << 4) + (uint64_t)a1;

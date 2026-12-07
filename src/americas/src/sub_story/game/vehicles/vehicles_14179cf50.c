@@ -8,7 +8,7 @@ void sub_14179cf50(uint32_t a1)
     struct s_14179cf50_32 *v1;
 
     v1 = (struct s_14179cf50_32 *)sub_144da6540(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         (void)((uint8_t)sub_14179cfa0(v1->f0xcb0_32) != 0);
     }
     return;

@@ -109,7 +109,7 @@ void sub_140c7b660(struct class_1463e2d30 *a1, struct s_140c7b660_1 *a2, uint32_
     v36 = v35->f0x24_32;
     local_78 = v36;
     sub_140c7bbc0(((uint64_t)(&local_78)), local_d8);
-    if (*(float_u *)local_d8 >= 0.0f) {
+    if (__builtin_expect(!!(*(float_u *)local_d8 >= 0.0f), 0)) {
         local_88 = v36;
         sub_140c7bbc0(((uint64_t)(&local_88)), local_d8);
         v37 = *(float_u *)local_d8;
@@ -121,7 +121,7 @@ void sub_140c7b660(struct class_1463e2d30 *a1, struct s_140c7b660_1 *a2, uint32_
     }
     local_98 = v36;
     sub_140c7bbc0(((uint64_t)(&local_98)), local_d8);
-    if (*(float_u *)&local_d8[4] >= 0.0f) {
+    if (__builtin_expect(!!(*(float_u *)&local_d8[4] >= 0.0f), 0)) {
         local_a8 = v36;
         sub_140c7bbc0(((uint64_t)(&local_a8)), local_d8);
         v39 = *(float_u *)&local_d8[4];

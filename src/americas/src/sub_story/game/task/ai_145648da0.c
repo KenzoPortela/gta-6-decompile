@@ -12,7 +12,7 @@ void sub_145648da0(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint3
     v1 = a6;
     v2 = (void *)a5;
     v3 = a4 >> 4;
-    if (a4 << 60 != 0) {
+    if (__builtin_expect(!!(a4 << 60 != 0), 0)) {
         v3 = v3 + 1;
     }
     v4 = *(uint128_t *)a3;

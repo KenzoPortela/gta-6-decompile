@@ -8,7 +8,7 @@ uint64_t class_1466db020::vf27(int32_t a2, uint32_t a3)
     uint32_t v1;
 
     if (a2 < 0) {
-        if ((a3 & 0xfffffffd) != 0) {
+        if (__builtin_expect(!!((a3 & 0xfffffffd) != 0), 0)) {
             return 0;
         }
         v1 = 0;

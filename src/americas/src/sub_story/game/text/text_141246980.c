@@ -19,7 +19,7 @@ int32_t sub_141246980(uint32_t a1, void *a2)
     sub_141246b10(local_158);
     v1 = a1 - 205;
     *(ptr_u *)local_158 = a2;
-    if (v1 > 61) {
+    if (__builtin_expect(!!(v1 > 61), 1)) {
         return 0xffffffff;
     }
     switch ((uint64_t)v1) {
@@ -177,7 +177,7 @@ int32_t sub_141246c00(struct s_141246c00_0 *a1)
         return 0xffffffff;
     }
     v2 = v1->f0xfa_8;
-    if (v2 > 14) {
+    if (__builtin_expect(!!(v2 > 14), 0)) {
         return 0xffffffff;
     }
     switch ((uint64_t)v2) {

@@ -8,7 +8,7 @@ void sub_1452ea050(struct s_1452ea050_0 *a1)
 {
     uint32_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13;
 
-    if (a1->f0x60_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x60_8 != 1), 1)) {
         return;
     }
     v1 = a1->f0x0_32;

@@ -14,7 +14,7 @@ struct s_145edcf10_0 *sub_145edcf10(struct s_145edcf10_0 *a1, struct s_145edcf10
     a1->f0x10_32 = 0;
     a1->f0x14_8 = a1->f0x14_8 & 0xe0;
     v1 = a2->f0x0_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = a2->f0x8_64;
         if (v2 == 0) {
             *(uint128_u *)&a1->f0xa8_64 = 0;

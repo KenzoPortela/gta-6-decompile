@@ -13,7 +13,7 @@ uint64_t sub_1452399b0(uint64_t a1, uint32_t a2, void *a3)
 
     *(uint32_u *)a3 = 0;
     v1 = a2 & 0xf000;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if (v1 == 4096 || v1 == 8192) {
             return sub_145239a60(a2, a3);
         }
@@ -35,7 +35,7 @@ uint64_t sub_1452399b0(uint64_t a1, uint32_t a2, void *a3)
             v9 = 0;
         }
         *(uint32_u *)a3 = v9 | v8;
-        if (v7 != 0) {
+        if (__builtin_expect(!!(v7 != 0), 0)) {
             v2 = v7;
         } else {
             v2 = v7;
@@ -46,12 +46,12 @@ uint64_t sub_1452399b0(uint64_t a1, uint32_t a2, void *a3)
 
 float sub_145239a60(uint64_t a1, void *a2)
 {
-    uint32_t v1, v2;
+    int32_t v1, v2;
 
     v1 = a1 - 4096;
-    if (v1 > 11) {
+    if (__builtin_expect(!!(v1 > 11), 0)) {
         v2 = (uint32_t)a1 - 8192;
-        if (v2 > 3) {
+        if (__builtin_expect(!!(v2 > 3), 0)) {
             return 0.0f;
         }
         switch ((uint64_t)v2) {

@@ -12,12 +12,12 @@ void *sub_145c50ee0(uint32_t a1, void *a2, uint32_t a3)
 
 uint64_t sub_145c50f00(uint32_t a1, void *a2, uint32_t a3)
 {
-    uint32_t v1, v2, v3, v6, v10;
+    int32_t v1, v2, v3, v6, v10;
     uint64_t v4, v9;
     void *v5, *v8;
     uint8_t v7, v11;
 
-    if (((a3 == 0) | (a1 == 0)) != 0) {
+    if (__builtin_expect(!!(((a3 == 0) | (a1 == 0)) != 0), 1)) {
         return 0;
     }
     v1 = a1 - 1;

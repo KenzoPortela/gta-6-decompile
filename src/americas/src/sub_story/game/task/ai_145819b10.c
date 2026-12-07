@@ -18,7 +18,7 @@ void sub_145819b10(struct s_145819b10_0 *a1, uint64_t a2)
     bool v7;
 
     v1 = a1->f0x8_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(uint32_u *)&g_1476cfca4;

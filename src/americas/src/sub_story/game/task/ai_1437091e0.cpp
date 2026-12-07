@@ -8,7 +8,7 @@ int32_t class_1464fffb0::vf11(uint64_t a2, struct s_1437091e0_2 *a3)
     int32_t v1;
     int8_t v2;
 
-    if (a3->f0x2b58_32 != 1) {
+    if (__builtin_expect(!!(a3->f0x2b58_32 != 1), 1)) {
         return 0;
     }
     v1 = a3->f0xb21a_8;

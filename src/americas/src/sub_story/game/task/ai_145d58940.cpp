@@ -10,7 +10,7 @@ uint64_t class_14640aea0::vf9()
     uint64_t v3, v4, v7;
 
     v1 = this->f0x24_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = ((char *)((void *)this)) + 48;
         v3 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 5);
         for (;;) {

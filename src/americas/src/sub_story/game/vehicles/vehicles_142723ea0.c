@@ -12,15 +12,15 @@ int32_t sub_142723ea0(uint64_t a1, struct s_142723ea0_1 *a2)
     int32_t v1;
 
     v1 = a2->f0x90_32;
-    if (v1 > 323) {
+    if (__builtin_expect(!!(v1 > 323), 0)) {
         if (v1 == 328) {
             return sub_141dfca40(a2);
         }
-        if (v1 == 324) {
+        if (__builtin_expect(!!(v1 == 324), 0)) {
             return sub_145878730(a2);
         }
     } else {
-        if (v1 == 269) {
+        if (__builtin_expect(!!(v1 == 269), 1)) {
             return sub_14169b100(a2);
         }
         if (v1 == 323) {

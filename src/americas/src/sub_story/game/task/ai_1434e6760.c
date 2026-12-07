@@ -13,7 +13,7 @@ int8_t sub_1434e6760(struct s_1434e6760_0 *a1)
         return 0 & 1;
     }
     v1 = a1->f0x965_8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0 & 1;
     }
     v2 = 0;

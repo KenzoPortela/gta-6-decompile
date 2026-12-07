@@ -102,8 +102,8 @@ void sub_14283fb20(struct s_14283fb20_0 *a1)
         v5 = (uint32_t)sub_144dc06c0(*(uint32_u *)((void *)a1 + (v2 << 3) + 628));
         v6 = v5 > v3;
         v7 = v6 ? (uint32_t)v2 : v4;
-        v2 = v2 + 1;
         v3 = v6 ? v5 : v3;
+        v2 = v2 + 1;
         v4 = v7;
     } while ((uint64_t)v1 != v2);
     if (v7 != -1) {

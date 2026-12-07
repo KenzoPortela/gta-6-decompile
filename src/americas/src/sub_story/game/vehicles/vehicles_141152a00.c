@@ -6,7 +6,7 @@
 
 uint64_t sub_141152a00(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_141152a00_32 *v2;
     uint64_t v3;
     void *v4;

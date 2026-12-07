@@ -30,7 +30,7 @@ uint128_t class_1464ce790::vf96(struct class_1462e6510 *a2)
     float v1;
 
     v1 = this->f0x988_f32;
-    if (!(v1 > 0.0f)) {
+    if (__builtin_expect(!!(!(v1 > 0.0f)), 0)) {
         return sub_1436a5270(a2);
     }
     return (uint128_t)as_u32(v1);
@@ -38,7 +38,7 @@ uint128_t class_1464ce790::vf96(struct class_1462e6510 *a2)
 
 int8_t class_1464ce790::vf146(struct s_1400016d0_33 *a2, void *a3, void *a4)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v5;
     uint32_t v3;
     uint64_t v4, v7;

@@ -11,7 +11,7 @@ struct s_1400668b0_32 *class_14633ef80::vf3(struct s_143beb840_1 *a2)
 
     v1 = (struct s_143beb840_16 *)a2->f0x8_64;
     v2 = v1->f0x34_32;
-    if (this->f0x8_8 == 1) {
+    if (__builtin_expect(!!(this->f0x8_8 == 1), 0)) {
         v3 = v2 | 0x40000000;
     } else {
         v3 = v2 & 0xbfffffff;

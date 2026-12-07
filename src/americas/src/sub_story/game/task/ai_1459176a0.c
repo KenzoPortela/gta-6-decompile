@@ -32,7 +32,7 @@ int32_t sub_1459176d0(struct s_1459176d0_0 *a1)
     uint32_t local_14;
 
     v1 = (struct s_1459176d0_32 *)sub_144f68b80(a1->f0x9c_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         sub_140019da0(v1->f0xcc00_32, &local_14);
@@ -52,9 +52,9 @@ int32_t sub_145917730(uint32_t a1, struct s_145917730_1 *a2)
     uint32_t v1;
     uint64_t v2, v3, v4;
 
-    if (a1 != 15) {
+    if (__builtin_expect(!!(a1 != 15), 0)) {
         v1 = (rax & 0xffffffffffffff00) | 1;
-        if (a1 > 20) {
+        if (__builtin_expect(!!(a1 > 20), 1)) {
             return v1;
         }
         switch ((uint64_t)a1) {

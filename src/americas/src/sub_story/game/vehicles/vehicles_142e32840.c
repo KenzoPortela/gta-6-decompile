@@ -28,7 +28,7 @@ uint64_t sub_142e32840(uint32_t a1, void *a2, uint32_t a3)
         v10 = a2 + (uint64_t)v9 * 0xb190;
         v11 = *(uint128_t *)v10;
         v12 = movemask8x16(v_eq8x16(v11, v7));
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 0)) {
             v13 = v10 + 16;
             v14 = (uint16_t)v12;
             for (;;) {
@@ -43,7 +43,7 @@ uint64_t sub_142e32840(uint32_t a1, void *a2, uint32_t a3)
                         v18 = a2 + (uint64_t)v17 * 0xb190;
                         v19 = *(uint128_t *)v18;
                         v20 = movemask8x16(v_eq8x16(v19, v7));
-                        if (v20 != 0) {
+                        if (__builtin_expect(!!(v20 != 0), 0)) {
                             v21 = v18 + 16;
                             v22 = (uint16_t)v20;
                             for (;;) {

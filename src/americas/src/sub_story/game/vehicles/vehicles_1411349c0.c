@@ -7,7 +7,7 @@ void sub_1411349c0(void *a1, struct s_1411349c0_1 *a2)
 {
     uint32_t v1, v4, v6, v7;
     uint64_t v2, v3;
-    int32_t v5;
+    uint32_t v5;
 
     v1 = a2->f0x4_32;
     if (v1 == 0) {
@@ -18,8 +18,8 @@ void sub_1411349c0(void *a1, struct s_1411349c0_1 *a2)
     v4 = *(uint32_u *)a1;
     do {
         v5 = *(uint32_u *)((void *)a2 + v3 + 8);
-        if (v5 > 786119644) {
-            if (v5 == 1654537865) {
+        if (__builtin_expect(!!(v5 > 786119644), 0)) {
+            if (__builtin_expect(!!(v5 == 1654537865), 0)) {
                 v6 = 32;
             } else if (v5 == 786119645) {
                 v6 = 8;

@@ -9,7 +9,7 @@
 void sub_141ac04f0(struct class_1463c6360 *a1)
 {
     struct s_141ac04f0_32 *v1;
-    uint32_t v2, v4, v5;
+    int32_t v2, v4, v5;
     uint128_t v3, v10, v12;
     uint64_t v6, v8;
     float v7, v9, v11;
@@ -18,8 +18,8 @@ void sub_141ac04f0(struct class_1463c6360 *a1)
 
     v1 = (struct s_141ac04f0_32 *)a1->f0x290_64;
     v2 = v1->f0x1e8_32;
-    if (v2 != 0) {
-        if (v2 != 1) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
+        if (__builtin_expect(!!(v2 != 1), 0)) {
             v3 = 0;
         } else {
             v4 = a1->f0x840_32;

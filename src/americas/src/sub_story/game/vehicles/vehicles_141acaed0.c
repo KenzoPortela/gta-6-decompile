@@ -73,7 +73,7 @@ void sub_141acaed0(struct s_141acaed0_0 *a1, struct s_14305a220_1 *a2, void *a3,
         }
     }
     v3 = a1->f0x9c_32;
-    if (a1->f0x30_8 == 3) {
+    if (__builtin_expect(!!(a1->f0x30_8 == 3), 0)) {
         v4 = (struct s_144e40a00_0 *)sub_144e63d10(v3);
         if (v4 != NULL) {
             if (a4 == NULL) {
@@ -209,8 +209,8 @@ void sub_141acaed0(struct s_141acaed0_0 *a1, struct s_14305a220_1 *a2, void *a3,
             local_e8 = v_select32x4(v_shuffle32x4(v65, v65, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v72, v72, 3, 3, 7, 7), v_shuffle32x4(v71, v64, 0, 1, 2, 7)), v_select32x4(v_fcmp_olt32x4(v81, v74) & v_fcmp_olt32x4(v79, v74), v_fmul32x4(v_shuffle32x4(v72, v72, 2, 2, 6, 6), v_shuffle32x4(v_shuffle32x4(v70, v71, 1, 0, 6, 6), v64, 0, 1, 6, 3)), v_select32x4(v_fcmp_olt32x4(v79, v81), v_fmul32x4(v_shuffle32x4(v72, v72, 1, 1, 5, 5), v_shuffle32x4(v_shuffle64x2(v76, v76, 1, 2), v64, 0, 5, 2, 3)), v_fmul32x4(v_shuffle32x4(v_shuffle32x4(v75, v75, 0, 2, 5, 4), v64, 4, 1, 2, 3), v_shuffle32x4(v77, v77, 0, 0, 0, 0)))));
             local_f8 = v_select32x4(v_shuffle32x4(v59, v59, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v49, v49, 3, 3, 7, 7), v_shuffle32x4(v48, v42, 0, 1, 2, 7)), v_select32x4(v_fcmp_olt32x4(v56, v38) & v_fcmp_olt32x4(v54, v38), v_fmul32x4(v_shuffle32x4(v49, v49, 2, 2, 6, 6), v_shuffle32x4(v_shuffle32x4(v47, v48, 1, 0, 6, 6), v42, 0, 1, 6, 3)), v_select32x4(v_fcmp_olt32x4(v54, v56), v_fmul32x4(v_shuffle32x4(v49, v49, 1, 1, 5, 5), v_shuffle32x4(v_shuffle64x2(v51, v51, 1, 2), v42, 0, 5, 2, 3)), v_fmul32x4(v_shuffle32x4(v_shuffle32x4(v50, v50, 0, 2, 5, 4), v42, 4, 1, 2, 3), v_shuffle32x4(v52, v52, 0, 0, 0, 0)))));
             sub_144e74500(&local_128, &local_e8, &local_f8, &local_108);
-            *(uint128_t *)a3 = local_128;
             v82 = *(uint128_t *)a2;
+            *(uint128_t *)a3 = local_128;
             v83 = v_shuffle32x4(v_fmul32x4(v82, v82), 0, 0, 1, 2, 7);
             goto L_b8;
         }
@@ -269,7 +269,7 @@ int8_t sub_141acb6a0(struct s_141acb6a0_0 *a1, void *a2)
     v256_t v2;
 
     v1 = (int32_t)a1->f0xba0_32 > -1;
-    if (v1) {
+    if (__builtin_expect(!!(v1), 0)) {
         v2 = *(v256_u *)((void *)a1 + 2912);
         *(v256_u *)(a2 + 32) = *(v256_u *)((void *)a1 + 2944);
         *(v256_u *)a2 = v2;

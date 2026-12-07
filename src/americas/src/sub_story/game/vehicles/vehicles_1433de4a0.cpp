@@ -251,8 +251,8 @@ struct s_1433de8d0_0 *sub_1433de8d0(struct s_1433de8d0_0 *a1)
     *(uint64_u *)(((char *)((void *)a1)) + 24) = 0x3e800000;
     *(uint64_u *)(((char *)((void *)a1)) + 32) = 0;
     *(uint64_u *)(((char *)((void *)a1)) + 40) = 0x3eb33333;
-    a1->f0x30_64 = 0x41f0000041200000;
     a1->f0x38_16 = 0;
+    a1->f0x30_64 = 0x41f0000041200000;
     *(uint64_u *)(((char *)((void *)a1)) + 60) = 0xffffff00ff0000ff;
     *(uint64_u *)(((char *)((void *)a1)) + 68) = 0xffff0000ff00ff00;
     a1->f0x4c_32 = 0xffffbfcc;

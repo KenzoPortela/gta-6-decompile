@@ -20,7 +20,7 @@ uint64_t sub_144ef6e30(void *a1, uint8_t a2)
     }
     v3 = a1 + ((uint64_t)a2 << 2);
     v4 = *(float_u *)(v3 + 44);
-    if (!(0.0f > v4)) {
+    if (__builtin_expect(!!(!(0.0f > v4)), 0)) {
         v5 = *(float_u *)(v3 + 64);
         if (0.0f > v5) {
             v6 = 0;

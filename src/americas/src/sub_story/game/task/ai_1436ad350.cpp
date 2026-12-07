@@ -203,7 +203,7 @@ int32_t class_1464bc800::vf56(void *a2)
 
 void sub_1436ad590(struct s_1436ad590_0 *a1)
 {
-    if (a1->f0xac0_8 == 0) {
+    if (__builtin_expect(!!(a1->f0xac0_8 == 0), 1)) {
         a1->f0xac0_8 = 1;
         a1->f0xabc_32 = *(uint32_u *)&g_14abbef40;
     }
@@ -275,7 +275,7 @@ void sub_1436ad740(struct s_1436ad740_0 *a1, struct s_145072460_1 *a2, void *a3)
 {
     struct s_1436ad740_32 *v1;
     struct s_1403e2d30_0 *v2;
-    uint32_t v3;
+    int32_t v3;
     uint128_t v4, v5;
     uint128_t local_38;
 
@@ -346,7 +346,7 @@ uint64_t class_1464bc800::vf76()
 
     v1 = (struct s_1422d60e0_0 *)this->f0x1f0_64;
     v2 = (struct s_1436ad850_33 *)sub_14139c7b0(this->f0x58_32);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return (uint64_t)v2;
     }
     v3 = sub_1406af070(v2->f0x9c_32, 0);
@@ -1181,7 +1181,7 @@ int32_t class_1464bb850::vf50(struct s_1436aeee0_1 *a2)
 
     v1 = *(uint32_u *)(*(uint64_u *)(((char *)(sub_144da6540(*(uint32_u *)(a2->f0x0_64 + 156)))) + 4296) + 5360);
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 != 0x1ffff) {
+    if (__builtin_expect(!!(v2 != 0x1ffff), 0)) {
         v3 = ((struct s_14000b5b0_33 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
         if (v3 != NULL) {
             v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
@@ -1198,7 +1198,7 @@ int32_t class_1464bb850::vf50(struct s_1436aeee0_1 *a2)
     if ((int8_t)a2->f0x70_8 >= 0) {
         return ((struct class_1464bb310 *)((struct class_1464bb310 *)this))->vf50(a2);
     }
-    if (this->f0xb50_8 != 0) {
+    if (__builtin_expect(!!(this->f0xb50_8 != 0), 0)) {
         return 207;
     }
     v6 = this->f0xb54_32;
@@ -1270,7 +1270,7 @@ int32_t class_1464bade0::vf56(void *a2)
         return v1;
     }
     v2 = (struct s_14379eda0_1 *)sub_1450718b0(((struct s_1400016d0_33 *)(*(uint64_u *)a2)), 1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v1 = 19;
     } else {
         sub_14379eda0(&local_ac0, v2);
@@ -1335,11 +1335,11 @@ uint64_t class_1464bade0::vf163()
     uint32_t v9;
 
     v1 = ((char *)((void *)this)) + 2432;
-    if (this->f0xaa0_64 != 0) {
+    if (__builtin_expect(!!(this->f0xaa0_64 != 0), 0)) {
         v2 = (void *)sub_1456e8a50(((struct s_1400028d0_0 *)(v1)), ((struct s_143442c10_32 *)(((char *)((void *)this)) + 2720)), 1);
         *(uint8_t *)(((char *)(v2)) + 2696) = *(uint8_t *)(((char *)(v2)) + 2696) | 0x40;
     } else {
-        if ((uint8_t)sub_14501bbd0(this->f0x9e0_32, this->f0xa30_8) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_14501bbd0(this->f0x9e0_32, this->f0xa30_8) != 0), 0)) {
             v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
             v4 = v3->f0x20_64;
             for (;;) {

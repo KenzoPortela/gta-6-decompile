@@ -33,13 +33,13 @@ uint64_t sub_1455be840(struct s_1455be840_0 *a1, struct s_1455be840_1 *a2, void 
             a2->f0x1c_32 = *(uint32_u *)(v10 + 1560);
             a2->f0x20_32 = v12;
             a2->f0x24_32 = v11;
-            if (a4 + 1 >= v2 || v4 < 2) {
+            if (__builtin_expect(!!(a4 + 1 >= v2 || v4 < 2), 0)) {
                 v13 = 0;
                 v14 = 1;
             } else if (a3 != NULL) {
                 v15 = v6 + 2;
-                v16 = v10 + 1564;
                 v17 = v9 + 1048;
+                v16 = v10 + 1564;
                 v18 = v7 + 16;
                 v19 = 0;
                 v20 = (void *)a2 + 84;

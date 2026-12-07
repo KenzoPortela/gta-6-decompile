@@ -10,7 +10,7 @@ void *sub_141bf4be0(void *a1, struct s_141bf4be0_1 *a2)
     struct s_141bf4be0_32 *v3, *v5;
 
     v1 = *(ptr_u *)a1;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 1)) {
         return a1;
     }
     if (a2 != NULL) {
@@ -21,13 +21,13 @@ void *sub_141bf4be0(void *a1, struct s_141bf4be0_1 *a2)
         }
         v1 = *(ptr_u *)a1;
     }
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         *(ptr_u *)a1 = a2;
         return a1;
     }
     v5 = (struct s_141bf4be0_32 *)v1->f0x18_64;
     v6 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
-    if (v6 == 1) {
+    if (__builtin_expect(!!(v6 == 1), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     if (v5 != NULL) {

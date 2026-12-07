@@ -11,7 +11,23 @@ uint64_t class_146354640::vf1(uint32_t a2)
     void *v5, *v8, *v10;
 
     v1 = this->f0x34_32;
-    if (v1 >= a2) {
+    if (!(v1 >= a2)) {
+        v7 = a2;
+        v8 = ((char *)((void *)this)) + 124;
+        v2 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 6);
+        v9 = (v7 << 5) + (v7 << 6);
+        do {
+            v10 = ((char *)(v8)) + v2;
+            *(v256_u *)(((char *)(v10)) - 60) = v256(0, 0, 0, 0);
+            *(uint32_u *)(((char *)(v10)) - 28) = 0;
+            *(ptr_u *)(((char *)(v10)) - 68) = (void *)&g_1462f9ce8;
+            *(uint128_u *)(((char *)(v10)) - 20) = 0;
+            *(uint32_u *)(((char *)(v10)) - 4) = 0x1ffff;
+            *(uint128_u *)v10 = 0;
+            *(uint64_u *)(((char *)(v10)) + 16) = 0;
+            v2 = v2 + 96;
+        } while (v9 != v2);
+    } else {
         if (v1 <= a2) {
             v2 = v1;
         } else {
@@ -25,22 +41,6 @@ uint64_t class_146354640::vf1(uint32_t a2)
                 v6 = v6 - 96;
             } while (v6 != 0);
         }
-    } else {
-        v7 = a2;
-        v8 = ((char *)((void *)this)) + 124;
-        v9 = (v7 << 5) + (v7 << 6);
-        v2 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 6);
-        do {
-            v10 = ((char *)(v8)) + v2;
-            *(v256_u *)(((char *)(v10)) - 60) = v256(0, 0, 0, 0);
-            *(uint32_u *)(((char *)(v10)) - 28) = 0;
-            *(ptr_u *)(((char *)(v10)) - 68) = (void *)&g_1462f9ce8;
-            *(uint128_u *)(((char *)(v10)) - 20) = 0;
-            *(uint32_u *)(((char *)(v10)) - 4) = 0x1ffff;
-            *(uint128_u *)v10 = 0;
-            *(uint64_u *)(((char *)(v10)) + 16) = 0;
-            v2 = v2 + 96;
-        } while (v9 != v2);
     }
     this->f0x34_32 = a2;
     return v2;

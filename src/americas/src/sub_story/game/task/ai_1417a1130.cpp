@@ -20,7 +20,7 @@ int32_t class_1463c9590::vf29()
 
     if (sub_1417a11f0(this) != 0) {
         v1 = (struct s_1430be540_0 *)this->f0x240_64;
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             if ((uint8_t)sub_1430be540(v1) != 0) {
                 sub_141cbc6e0(this);
             }
@@ -34,7 +34,7 @@ int32_t class_1463c9590::vf29()
         sub_1417a11c0(v3, this);
         v2 = (struct s_1417a1130_32 *)this->f0x10_64;
     }
-    if ((this->f0x341_8 & 2) != 0 && v2 != NULL && this->f0x260_64 != 0) {
+    if (__builtin_expect(!!((this->f0x341_8 & 2) != 0 && v2 != NULL && this->f0x260_64 != 0), 0)) {
         v4 = (void *)sub_144da10f0(v2->f0x9c_32);
         if (v4 != NULL) {
             sub_14020cc30(v4, 1);

@@ -24,8 +24,8 @@ int32_t sub_141ae34e0(struct s_141ae34e0_0 *a1)
     v7 = a1->f0xb0_32;
     v8 = v4 - v2 + a1->f0xb8_f32 + a1->f0x120_f32;
     a1->f0x90_f32 = v8 + v6;
-    a1->f0x70_32 = 0;
     a1->f0x74_32 = v7;
+    a1->f0x70_32 = 0;
     a1->f0x78_f32 = v8;
     v9 = a1->f0xb4_32;
     a1->f0x7c_64 = 0;
@@ -51,8 +51,8 @@ void sub_141ae35e0(struct s_141ae35e0_0 *a1)
     a1->f0x12c_16 = v4 == 0 ? 0xffff : (uint32_t)v3;
     v6 = a1->f0x14_8;
     v7 = v5 + v6;
-    a1->f0x1c_16 = v6 == 0 ? 0xffff : (uint32_t)v5;
     v8 = v4 & (uint32_t)v6;
+    a1->f0x1c_16 = v6 == 0 ? 0xffff : (uint32_t)v5;
     a1->f0x12e_16 = v8 == 0 ? 0xffff : (uint32_t)v7;
     a1->f0x130_16 = (a1->f0x129_8 & v4) == 0 ? 0xffff : (uint32_t)(v7 + v8);
     return;

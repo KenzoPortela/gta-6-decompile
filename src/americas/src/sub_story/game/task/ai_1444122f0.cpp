@@ -63,7 +63,7 @@ int8_t sub_144412400(float a1, float a2, void *a3, void *a4, uint64_t a5)
                 return 0;
             }
         }
-        if (!(a2 >= 0.0f)) {
+        if (__builtin_expect(!!(!(a2 >= 0.0f)), 1)) {
             return 1;
         }
         v5 = (uint128_t)as_u32(a2 * a2);
@@ -74,7 +74,7 @@ int8_t sub_144412400(float a1, float a2, void *a3, void *a4, uint64_t a5)
     }
     v6 = VCALL(a4, 22)(a4,   &rax);
     v7 = (uint128_t)as_u32(as_f32((uint32_t)v6) * as_f32((uint32_t)v6));
-    if ((v_fcmp_uge32x4(*(uint128_t *)a3, v_shuffle32x4(v7, v7, 0, 0, 0, 0)) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+    if (__builtin_expect(!!((v_fcmp_uge32x4(*(uint128_t *)a3, v_shuffle32x4(v7, v7, 0, 0, 0, 0)) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 1)) {
         return 0;
     }
     if (v1 == NULL) {

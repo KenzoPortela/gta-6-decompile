@@ -12,7 +12,7 @@ void sub_143c78e50(uint32_t a1)
         *(uint32_u *)&g_1492dcd58 = 0;
         *(uint64_u *)&g_1492dcd5c = 0xbf800000bf800000;
     }
-    if (*(uint32_u *)&g_1492dcd64 == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_1492dcd64 == a1), 0)) {
         *(uint32_u *)&g_1492dcd64 = 0;
         *(uint64_u *)&g_1492dcd68 = 0xbf800000bf800000;
     }

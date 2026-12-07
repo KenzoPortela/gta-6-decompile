@@ -37,7 +37,7 @@ int32_t class_146376aa0::vf7(void *a2, void *a3, struct s_142d19db0_3 *a4)
         v10 = *(uint32_u *)(v8 + 48);
         v11 = v9 - v10;
         if (v9 > v10) {
-            if (v5 <= v11) {
+            if (__builtin_expect(!!(v5 <= v11), 0)) {
                 v12 = (void *)(v8 + 16);
                 do {
                     v13 = (uint64_t)(uint32_t)v4 * 0x5cdcfaa7 + (v4 >> 32);

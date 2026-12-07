@@ -7,7 +7,7 @@ int32_t class_14666dee0::vf32(uint32_t a2, void *a3)
 {
     uint64_t rsi;
 
-    if (a2 == 1) {
+    if (__builtin_expect(!!(a2 == 1), 1)) {
         return (rsi & 0xffffffffffffff00) | 1;
     }
     if (a3 != NULL && this->f0x108_64 != 0 && ((uint32_t)this->f0xd2_16 & 0x1fc) == 0) {

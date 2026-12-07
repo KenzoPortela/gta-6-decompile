@@ -31,8 +31,8 @@ void *sub_14286f230(uint32_t a1)
         v3 = v3 >> 1;
         v6 = v3 * 464;
         if (*(uint32_u *)((void *)v4 + v6) < a1) {
-            v3 = ~v3 + v5;
             v4 = (void *)v4 + 464 + v6;
+            v3 = ~v3 + v5;
         }
         v5 = v3;
     } while (v5 > 0);
@@ -86,8 +86,8 @@ void *sub_14286f230(uint32_t a1)
             v22 = v22 >> 1;
             v25 = v22 * 464;
             if (*(uint32_u *)((void *)v23 + v25) < v21) {
-                v22 = ~v22 + v24;
                 v23 = (void *)v23 + 464 + v25;
+                v22 = ~v22 + v24;
             }
             v24 = v22;
         } while (v24 > 0);

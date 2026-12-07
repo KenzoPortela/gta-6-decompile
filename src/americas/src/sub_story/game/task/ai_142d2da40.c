@@ -8,7 +8,7 @@ void sub_142d2da40(void *a1, int32_t a2)
 
     if (a2 < -248321073) {
         if (a2 > -1270411097) {
-            if (a2 == -1270411096) {
+            if (__builtin_expect(!!(a2 == -1270411096), 0)) {
                 v1 = 0x25c1c0dd;
                 *(uint32_u *)a1 = v1;
                 return;

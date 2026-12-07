@@ -14,7 +14,7 @@ void class_14674a830::ctor_2(uint64_t a2)
     self->vt = ((struct class_14674a830_vtbl *)((void *)&g_14674a830));
     v1 = (void *)self->f0x18_64;
     v2 = ((void *)v1 == &self->f0x20_64) | (v1 == NULL);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         VCALL(v1, 2)(v1, v2);
     }
     v3 = (void *)self->f0x50_64;

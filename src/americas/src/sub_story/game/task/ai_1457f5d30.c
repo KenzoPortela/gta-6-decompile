@@ -29,7 +29,7 @@ void sub_1457f5d30(struct s_1457f5d30_0 *a1, struct s_1457f5d30_1 *a2, void *a3)
         v11 = v1 + (uint64_t)v10 * 80;
         v12 = *(uint128_t *)v11;
         v13 = movemask8x16(v_eq8x16(v12, v_shuffle8x16((uint128_t)v8, (uint128_t)v8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v13 != 0) {
+        if (__builtin_expect(!!(v13 != 0), 0)) {
             v14 = (uint16_t)v13;
             for (;;) {
                 v15 = ctz32(v14);
@@ -41,7 +41,7 @@ void sub_1457f5d30(struct s_1457f5d30_0 *a1, struct s_1457f5d30_1 *a2, void *a3)
                     } else {
                         v19 = v17;
                         do {
-                            if (!sub_overflow_s8(0, *(uint8_t *)(v1 + (uint64_t)(v19 >> 4) * 80 + (v19 & 0xf)))) {
+                            if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)(v1 + (uint64_t)(v19 >> 4) * 80 + (v19 & 0xf)))), 0)) {
                                 v18 = v19;
                                 goto L_b17;
                             }

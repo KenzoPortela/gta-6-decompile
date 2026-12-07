@@ -11,7 +11,7 @@ void sub_142d02230(uint32_t a1, void *a2, struct s_142d02230_2 *a3)
 
 void sub_142d02250(struct s_142d02250_0 *a1, void *a2, void *a3, void *a4)
 {
-    uint64_t v1, v2, v3, v12, v13, v14, v16, v18, v19, v21, v22;
+    int64_t v1, v2, v3, v12, v13, v14, v16, v18, v19, v21, v22;
     void *v4, *v6, *v7, *v9, *v10, *v11, *v15, *v20;
     uint32_t v5, v8, v17;
     uint64_t local_50;

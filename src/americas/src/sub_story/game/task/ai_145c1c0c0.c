@@ -17,7 +17,7 @@ uint64_t sub_145c1c0c0(struct s_145c1c0c0_0 *a1, uint32_t a2, struct s_141e0ce40
     uint64_t v3, v4;
 
     v1 = a1->f0x12c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x130_64;
         v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         for (;;) {

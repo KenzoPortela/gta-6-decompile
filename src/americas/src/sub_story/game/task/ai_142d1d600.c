@@ -174,7 +174,7 @@ int32_t sub_142d1d800(struct s_142d1d800_0 *a1)
         } while (v5 != v6);
     }
     v8 = a1->f0x18_16;
-    if (v8 == 0) {
+    if (__builtin_expect(!!(v8 == 0), 1)) {
         return v3;
     }
     v9 = (void *)a1->f0x10_64;
@@ -182,7 +182,7 @@ int32_t sub_142d1d800(struct s_142d1d800_0 *a1)
     v11 = 0;
     for (;;) {
         v12 = *(uint32_u *)(v9 + v11 + 60);
-        if (v12 > (int32_t)v3) {
+        if (__builtin_expect(!!(v12 > (int32_t)v3), 0)) {
             a1->f0x3c_32 = v12;
             v3 = v12;
         }

@@ -47,7 +47,7 @@ void *sub_142dda020(uint32_t a1, int32_t a2)
         v10 = v14 >= a2 ? v12 : ~v12 + v10;
         v11 = v14 < a2 ? (uint64_t)v13 + 24 : v11;
     } while ((int64_t)v10 > 0);
-    if (v11 != (uint64_t)v9 + (uint64_t)v8 * 24 && *(uint32_u *)v11 == (uint32_t)a2) {
+    if (__builtin_expect(!!(v11 != (uint64_t)v9 + (uint64_t)v8 * 24 && *(uint32_u *)v11 == (uint32_t)a2), 0)) {
         return (void *)(v11 + 8);
     }
     return NULL;

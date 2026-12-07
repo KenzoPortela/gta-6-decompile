@@ -9,8 +9,8 @@ void sub_14516bc40(void *a1, void *a2, void *a3, void *a4)
     uint128_t local_18;
 
     v1 = v_fsub32x4(*(uint128_t *)a2, *(uint128_u *)a4);
-    local_28 = *(uint128_t *)a3;
     local_18 = v1;
+    local_28 = *(uint128_t *)a3;
     sub_14516bc70(a1, &local_18, &local_28);
     return;
 }

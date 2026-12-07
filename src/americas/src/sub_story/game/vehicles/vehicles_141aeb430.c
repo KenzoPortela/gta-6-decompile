@@ -44,7 +44,7 @@ uint64_t sub_141aeb430(void *a1, void *a2, struct s_141aeb430_2 *a3, struct s_14
     v19 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7)));
     v20 = as_f32(rsqrtss(as_u32(v19)));
     v21 = atan2f(v_shuffle64x2(v17, v17, 1, 2), insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v19), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v20 * v20 * v19, -0.5f, 0.5f), v20, v20) * v19), 0, 32));
-    if (!(v7 > -1.0f)) {
+    if (__builtin_expect(!!(!(v7 > -1.0f)), 0)) {
         v22 = 3.1415927f;
     } else if (!(1.0f > v7)) {
         v22 = 0.0f;

@@ -124,7 +124,7 @@ void *sub_1424d4030(struct s_1424d4030_0 *a1, struct s_1424d4030_1 *a2)
     do {
         v6 = *(ptr_u *)(a2->f0x8_64 + (v2 << 3));
         v7 = *(uint16_u *)((void *)v6 + ((uint64_t)(a1->f0x30_32 != 1) << 1) + 288);
-        if (v3 > v7) {
+        if (__builtin_expect(!!(v3 > v7), 1)) {
             v8 = (uint32_t)sub_14138de00(a1, v6);
             v9 = v8 > 19;
             v3 = v9 ? v7 : v3;
@@ -156,7 +156,7 @@ int8_t sub_1424d40f0(struct s_1424d40f0_0 *a1, uint64_t a2)
             return 0;
         }
     }
-    if ((uint8_t)a2 != 0) {
+    if (__builtin_expect(!!((uint8_t)a2 != 0), 0)) {
         v5 = atomic_add16((uint64_t)&a1->f0x122_16, 1);
         v6 = (a2 & 0xffffffffffff0000) | v5;
         v7 = a1->f0x8_32;

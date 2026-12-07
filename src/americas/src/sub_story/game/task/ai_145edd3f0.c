@@ -22,13 +22,13 @@ float class_14641ad70__vf0(struct class_14641ad70 *self, void *a2, void *a3)
     v3 = self->f0x10_32;
     v4 = a3 + v3;
     v5 = v4 + 676;
-    if (*(uint8_t *)v5 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)v5 == 0), 0)) {
         *(uint8_t *)(v4 + 843) = 0;
         *(uint32_u *)(a3 + ((int64_t)v3 << 2) + 8) = 0xc479c000;
         *(uint8_t *)v5 = 1;
         v6 = *(uint64_u *)&g_1487669f8;
         v7 = *(uint64_u *)&g_148766a00;
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             ((fn_t)v7)(v6, (uint32_t)v3);
         } else {
             ((fn_t)v7)((uint32_t)v3, a3);

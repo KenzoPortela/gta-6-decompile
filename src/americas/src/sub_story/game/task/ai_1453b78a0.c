@@ -23,10 +23,10 @@ int32_t sub_1453b78a0(struct s_1453b78a0_0 *a1, struct s_1453b78a0_1 *a2, uint32
     struct s_1453b78a0_34 *v12;
     struct s_1453b78a0_32 *v16;
 
-    if ((uint8_t)sub_1453b7d90(a1, (uint16_t)a3) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1453b7d90(a1, (uint16_t)a3) != 0), 0)) {
         v1 = 0;
     } else {
-        if (a2 != NULL) {
+        if (__builtin_expect(!!(a2 != NULL), 0)) {
             v2 = a2->f0x30_8;
             v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v2 << 3));
             a2 = (void *)a2 - v3->f0x0_64;
@@ -98,7 +98,7 @@ void sub_1453b7a20(void *a1)
         v3 = *(uint32_u *)(a1 + (v2 << 2) + 40);
         if ((v3 & 0x3f8000) == 0x50000) break;
         v2 = v2 + 1;
-        if (v1 == v2) {
+        if (__builtin_expect(!!(v1 == v2), 1)) {
             return;
         }
     }
@@ -142,7 +142,7 @@ void sub_1453b7ab0(void *a1)
     }
     v4 = *(ptr_u *)&g_14ab7f6e0;
     v5 = v3 & 0x7fff;
-    if ((~*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & v4->f0x30_32) != 0) {
+    if (__builtin_expect(!!((~*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & v4->f0x30_32) != 0), 0)) {
         return;
     }
     v6 = (void *)v4->f0x0_64;
@@ -215,8 +215,8 @@ struct s_1453b7b40_0 *sub_1453b7b40(struct s_1453b7b40_0 *a1)
     a1->f0x61_8 = v3;
     a1->f0x62_8 = v4;
     a1->f0x63_8 = v18;
-    a1->f0x64_8 = v5;
     a1->f0x56_8 = v6;
+    a1->f0x64_8 = v5;
     a1->f0x57_8 = v7;
     if (v18 == 0) {
         a1->f0x50_32 = 0x1ffff;
@@ -246,7 +246,7 @@ void sub_1453b7c70(struct s_1453b7c70_0 *a1, uint64_t a2)
         return;
     }
     v1 = atomic_and16((uint64_t)&a1->f0x1e_16, (uint16_t)~(uint32_t)a2);
-    if (a1->f0x1e_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x1e_16 != 0), 0)) {
         if ((uint32_t)a2 != 4) goto L_b3;
         v2 = 0xfeffffff;
     } else {
@@ -278,7 +278,7 @@ L_b3:
         v9 = *(uint32_u *)((void *)a1 + (v8 << 2) + 40);
         if ((v9 & 0x3f8000) == 0x50000) break;
         v8 = v8 + 1;
-        if (v7 == v8) {
+        if (__builtin_expect(!!(v7 == v8), 1)) {
             return;
         }
     }

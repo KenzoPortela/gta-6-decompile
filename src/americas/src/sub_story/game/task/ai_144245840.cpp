@@ -175,8 +175,8 @@ void sub_144245c00(struct class_1465bea40 *a1)
 
     v1 = (struct class_146646ff0 *)a1->f0x48_64;
     v2 = a1->f0xf8_f32;
-    v3 = v2 * v1->f0x2c_f32;
     v4 = v2 * v1->f0x24_f32;
+    v3 = v2 * v1->f0x2c_f32;
     v5 = v2 * v1->f0x28_f32;
     v6 = (uint128_t)as_u32(v2 * v1->f0x20_f32);
     *(uint128_t *)(((char *)((void *)a1)) + 224) = v_shuffle32x4(v6, v6, 0, 0, 0, 0);
@@ -238,8 +238,8 @@ void class_1465bea40::deleting_dtor()
     this->vt = ((struct class_1465bea40_vtbl *)((void *)&g_1465bea40));
     sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
-    v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

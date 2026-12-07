@@ -18,13 +18,13 @@ void sub_141c15170(struct class_14655ce30 *a1)
     uint8_t local_38[12];
 
     v1 = (struct s_141c15170_32 *)a1->f0x20_64;
-    if (v1 == NULL || (v1->f0x85_8 & 0x20) == 0) {
+    if (__builtin_expect(!!(v1 == NULL || (v1->f0x85_8 & 0x20) == 0), 1)) {
         return;
     }
     v2 = v1->f0x10_64;
     sub_141c15220(local_38, v2);
     v3 = *(uint32_u *)&local_38[8];
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = *(ptr_u *)local_38;
         v5 = (uint64_t)v3 << 2;
         v6 = 0;

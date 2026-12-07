@@ -11,7 +11,7 @@ int8_t sub_145f185e0(float a1, float a2)
 
     v1 = *(ptr_u *)&g_14ab73228;
     v2 = v1->f0x3140_f32;
-    if (v2 > a1) {
+    if (__builtin_expect(!!(v2 > a1), 0)) {
         if (0.0f > a2) {
             v3 = 1;
         } else {

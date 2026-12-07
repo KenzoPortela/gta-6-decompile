@@ -62,7 +62,7 @@ void sub_141f8f400(struct s_141f8f400_0 *a1, void *a2)
     a1->f0x4_32 = v13;
     v14 = v2 + (uint64_t)v13 * 48;
     v15 = *(ptr_u *)(v14 + 40);
-    if (v15 != NULL) {
+    if (__builtin_expect(!!(v15 != NULL), 0)) {
         v16 = atomic_add32((uint64_t)&v15->f0x8_32, 0xffffffff);
         if (v16 == 1) {
             v17 = (void *)v15->f0x0_64;
@@ -74,7 +74,7 @@ void sub_141f8f400(struct s_141f8f400_0 *a1, void *a2)
         }
     }
     v19 = *(ptr_u *)(v14 + 24);
-    if (v19 != NULL) {
+    if (__builtin_expect(!!(v19 != NULL), 0)) {
         v20 = atomic_add32((uint64_t)&v19->f0x8_32, 0xffffffff);
         if (v20 == 1) {
             VCALL(v19, 1)(v19);

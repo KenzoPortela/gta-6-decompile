@@ -13,7 +13,7 @@ void sub_1450773d0(struct s_1450773d0_0 *a1)
     uint64_t v8;
 
     v1 = (void *)a1->f0x10_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = a1->f0x30_8;

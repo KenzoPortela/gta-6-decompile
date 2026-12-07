@@ -12,7 +12,7 @@ void sub_1452f75e0(struct s_1452f7670_0 *a1, void *a2, void *a3)
     uint32_t local_1c;
 
     v1 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         if (v1 == 0) {
             sub_1455db994();
         }
@@ -20,7 +20,7 @@ void sub_1452f75e0(struct s_1452f7670_0 *a1, void *a2, void *a3)
             *(uint64_u *)a2 = 0;
         }
     } else {
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             sub_1455db994();
         }
         local_1c = *(uint32_u *)a3;
@@ -33,11 +33,11 @@ void sub_1452f7670(struct s_1452f7670_0 *a1, void *a2, void *a3)
 {
     uint64_t v1, v2, v6, v13;
     void *v3;
-    uint32_t v4, v7, v9, v10, v11, v12, v14, v15, v16;
+    int32_t v4, v7, v9, v10, v11, v12, v14, v15, v16;
     int32_t v5, v8;
     uint8_t local_30[12];
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) != 0) {
@@ -52,7 +52,7 @@ void sub_1452f7670(struct s_1452f7670_0 *a1, void *a2, void *a3)
     for (;;) {
         v5 = v4;
         for (;;) {
-            if (v5 == -1) {
+            if (__builtin_expect(!!(v5 == -1), 0)) {
                 *(uint64_u *)a2 = v1;
                 return;
             }
@@ -90,8 +90,8 @@ void sub_1452f7670(struct s_1452f7670_0 *a1, void *a2, void *a3)
                 v6 = v2;
             }
             v9 = 0;
-            v10 = (uint32_t)0xfffffffe << ((uint8_t)v5 & 0x1f);
             v1 = v1 | v6;
+            v10 = (uint32_t)0xfffffffe << ((uint8_t)v5 & 0x1f);
             break;
         continue_b16:
             v5 = (((uint32_t)v13 << 5) | 0x1f) - clz32(-v12 & v12);
@@ -113,7 +113,7 @@ void sub_1452f77b0(void *a1, struct s_1452f77b0_1 *a2)
     a2->f0x0_64 = (uint64_t)a1;
     a2->f0x8_32 = 0;
     v1 = *(uint32_u *)a1;
-    if (((uint8_t)v1 & 1) == 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 1) == 0), 0)) {
         a2->f0x8_32 = -(int32_t)(v1 == 0) | (31 - clz32(-v1 & v1));
     }
     return;

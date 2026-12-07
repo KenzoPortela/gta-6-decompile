@@ -9,7 +9,7 @@ int8_t sub_142950680(struct s_142950680_0 *a1, uint8_t a2)
     int32_t v1, v2, v3, v4;
     uint8_t v5, v15, v16, v23, v24;
     void *v6, *v7, *v17, *v25, *v26;
-    uint32_t v8, v10, v14, v18, v22;
+    int32_t v8, v10, v14, v18, v22;
     int64_t v9;
     uint64_t v11, v19;
     struct s_142950680_33 *v12;
@@ -20,7 +20,7 @@ int8_t sub_142950680(struct s_142950680_0 *a1, uint8_t a2)
     v2 = a1->f0x88_32;
     v3 = v1 + 12;
     v4 = v3 >= v2 ? v2 : v3;
-    if (v2 <= v1) {
+    if (__builtin_expect(!!(v2 <= v1), 0)) {
         v5 = 0;
     } else {
         v6 = *(ptr_u *)&g_14a9e88c0;
@@ -28,7 +28,7 @@ int8_t sub_142950680(struct s_142950680_0 *a1, uint8_t a2)
         v8 = v4 - v1;
         v9 = (int64_t)v1 + 1;
         v5 = 1;
-        if (a2 == 0) {
+        if (__builtin_expect(!!(a2 == 0), 1)) {
             do {
                 v10 = *(uint32_u *)(v7 + (v9 << 2) - 4);
                 v11 = (uint64_t)v10 & 0xffff;

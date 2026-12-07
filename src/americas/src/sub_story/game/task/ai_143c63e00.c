@@ -5,7 +5,7 @@
 
 int32_t sub_143c63e00(void *a1)
 {
-    int32_t v1, v5, v7;
+    uint32_t v1, v5, v7;
     uint32_t v2, v6;
     uint64_t v3, v4;
 

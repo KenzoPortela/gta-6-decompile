@@ -49,7 +49,7 @@ void *sub_144407d90(struct s_14004dc20_0 *a1, int32_t a2)
     }
     v2 = (struct s_144407d90_33 *)sub_144dd7540(v1->f0x9c_32);
     if (v2 != NULL) {
-        if ((uint8_t)sub_14501bf10(v2) != 0 && (v2->f0x10_8 & 0x20) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_14501bf10(v2) != 0 && (v2->f0x10_8 & 0x20) != 0), 1)) {
             return (void *)v2->f0x898_64;
         }
     }

@@ -23,7 +23,7 @@ struct s_14516b5d0_16 *sub_14516b5d0(struct s_14516b5d0_0 *a1, void *a2)
     uint32_t local_2c;
 
     v1 = *(ptr_u *)a2;
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         v2 = a1->f0x0_32;
         v3 = (uint64_t)(v2 & 0xfff) * 56;
         v4 = a1->f0x6_16;

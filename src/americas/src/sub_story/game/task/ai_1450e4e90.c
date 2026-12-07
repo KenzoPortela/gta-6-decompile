@@ -30,9 +30,9 @@ int32_t sub_1450e4ed0(void *a1, void *a2)
         a2 = a2 + 1;
         v4 = (uint8_t)(v2 - 65) < 26 ? (uint32_t)v2 | 0x20 : (v2 == 61 ? 0 : (uint32_t)v2);
     } while (v3 != 0 && v3 == v4);
-    if (v3 == 115) {
+    if (__builtin_expect(!!(v3 == 115), 0)) {
         v5 = *(uint8_t *)a1;
-        if ((v5 == 0 || v5 == 61) && v4 == 0) {
+        if (__builtin_expect(!!((v5 == 0 || v5 == 61) && v4 == 0), 0)) {
             return 0;
         }
     } else if (v3 == 0 && v4 == 115) {

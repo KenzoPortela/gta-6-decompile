@@ -13,7 +13,7 @@ void sub_142cf01a0(void)
     uint64_t v5, v6, v7;
 
     v1 = *(uint32_u *)&g_1469ece78;
-    if (v1 > -1) {
+    if (__builtin_expect(!!(v1 > -1), 0)) {
         v2 = (void *)(uint64_t)((int64_t)v1 * 80 + 5498893220);
         v3 = v1;
         while (*(uint8_t *)v2 == 0) {

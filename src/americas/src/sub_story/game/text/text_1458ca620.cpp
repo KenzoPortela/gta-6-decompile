@@ -29,7 +29,7 @@ int32_t sub_1458ca670(struct s_1458ca670_0 *a1, void *a2)
     uint32_t v2, v3, v4, v7, v12;
     uint64_t v5, v6, v11;
     bool v8, v13;
-    int32_t v9, v10;
+    uint32_t v9, v10;
 
     v1 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14875e370));
     v2 = ((uint64_t)a2 - v1->f0x0_64) / v1->f0x8_32;

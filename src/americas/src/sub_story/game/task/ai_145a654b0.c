@@ -26,8 +26,8 @@ void sub_145a654e0(void)
 {
     uint32_t v1;
 
-    v1 = ~*(uint32_u *)&g_1499aaba4 & 0xa;
     *(uint32_u *)&g_1499aaba0 = ~*(uint32_u *)&g_1499aaba0 & 0x15;
+    v1 = ~*(uint32_u *)&g_1499aaba4 & 0xa;
     *(uint32_u *)&g_1499aaba4 = v1;
     return;
 }
@@ -62,8 +62,8 @@ void sub_145a65590(void)
     *(uint64_u *)&g_1499aa910 = 0x40000080;
     *(uint64_u *)&g_1499aa918 = 0xb4150000080;
     *(v256_u *)&g_1499aa940 = v1;
-    *(v256_u *)&g_1499aa960 = v2;
     v4 = *(v256_t *)&g_14617a700;
+    *(v256_u *)&g_1499aa960 = v2;
     *(uint64_u *)&g_1499aa980 = 0xb41d0000080;
     *(v256_u *)&g_1499aa988 = v3;
     *(uint64_u *)&g_1499aa9a8 = 0xb4001000000;

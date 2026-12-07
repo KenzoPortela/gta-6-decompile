@@ -10,7 +10,7 @@ int32_t sub_143135930(uint64_t a1, struct s_143135930_1 *a2)
     uint32_t v1;
 
     v1 = a2->f0x90_32;
-    if (v1 == 603) {
+    if (__builtin_expect(!!(v1 == 603), 0)) {
         return sub_145a06cc0(a2);
     }
     if (v1 == 599) {

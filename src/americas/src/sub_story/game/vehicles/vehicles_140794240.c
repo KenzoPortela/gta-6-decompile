@@ -44,7 +44,7 @@ void sub_140794240(struct s_140794240_0 *a1)
     v13 = a1->f0xc0_32;
     v14 = (void *)a1->f0xc8_64;
     v15 = v13 << 4;
-    if (v15 != 0) {
+    if (__builtin_expect(!!(v15 != 0), 0)) {
         v16 = 0;
         for (;;) {
             if (!sub_overflow_s8(0, *(uint8_t *)(v14 + (uint64_t)(v16 >> 4) * 400 + (v16 & 0xf)))) break;
@@ -83,7 +83,7 @@ void sub_140794240(struct s_140794240_0 *a1)
             }
             v28 = v16 + 1;
             for (;;) {
-                if (v28 >= v15) {
+                if (__builtin_expect(!!(v28 >= v15), 0)) {
                     if (v28 == v15) {
                         v28 = v15;
                         break;
@@ -97,8 +97,8 @@ void sub_140794240(struct s_140794240_0 *a1)
         } while (v21 != v20);
     }
     v29 = a1->f0xd0_32;
-    v30 = (void *)a1->f0xd8_64;
     v31 = v29 << 4;
+    v30 = (void *)a1->f0xd8_64;
     if (v31 != 0) {
         v32 = 0;
         for (;;) {
@@ -133,13 +133,13 @@ void sub_140794240(struct s_140794240_0 *a1)
                     v3 = v_smax32x4(v3, v44);
                 } while (v42 != v43);
             }
-            if ((uint32_t)v32 == v31) {
+            if (__builtin_expect(!!((uint32_t)v32 == v31), 0)) {
                 v45 = v31;
                 goto continue_b29;
             }
             v45 = (uint32_t)v32 + 1;
             for (;;) {
-                if (v45 >= v31) {
+                if (__builtin_expect(!!(v45 >= v31), 0)) {
                     if (v45 == v31) {
                         v45 = v31;
                         break;

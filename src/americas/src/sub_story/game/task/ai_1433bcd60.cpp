@@ -15,7 +15,7 @@ void sub_1433bcd60(struct s_1433bcd60_0 *a1)
 {
     struct class_1465b24e0 *v1;
 
-    if (a1->f0x768_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x768_64 != 0), 0)) {
         sub_1433bcdc0(a1);
         ((struct class_1465b24e0 *)(a1->f0x768_64))->sub_1433bce80();
         v1 = (struct class_1465b24e0 *)a1->f0x768_64;
@@ -41,7 +41,7 @@ void sub_1433bcdc0(struct s_1433bcdc0_0 *a1)
     v1 = (struct s_1433bcdc0_32 *)a1->f0x6d0_64;
     sub_140e21480(v1, a1->f0xb70_8, local_20);
     v2 = *(uint64_u *)(a1->f0x768_64 + 144);
-    if (((v1 == NULL) | ((((uint32_t)(v2 >> 32) ^ *(uint32_u *)&local_20[4]) | (*(uint32_u *)local_20 ^ (uint32_t)v2)) != 0)) != 0) {
+    if (__builtin_expect(!!(((v1 == NULL) | ((((uint32_t)(v2 >> 32) ^ *(uint32_u *)&local_20[4]) | (*(uint32_u *)local_20 ^ (uint32_t)v2)) != 0)) != 0), 1)) {
         v3 = (struct class_1465b24e0 *)a1->f0x768_64;
         v3->vt->vf4(v3);
         return;
@@ -75,7 +75,7 @@ void class_1465b24e0::sub_1433bce80()
         return;
     }
     v2 = this->f0x270_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         ((fn_t)v2)(v1);
         v3 = *(uint64_u *)&local_71[73];
         if (v3 != 0) {

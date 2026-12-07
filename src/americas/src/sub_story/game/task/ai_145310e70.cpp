@@ -12,7 +12,7 @@ uint64_t class_1465f6180::ctor_2()
 
     this->vt = ((struct class_1465f6180_vtbl *)((void *)&g_1465f6180));
     v1 = this->f0x14_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = (void *)&g_1465f6180;
         this->f0x10_64 = 128;
         return (uint64_t)v2;

@@ -62,7 +62,7 @@ void *class_1465cd1f0::vf1(void *a2, struct s_14002dec0_36 *a3)
                 } while (v9 != v10);
             }
             v6 = (struct s_1442cc0b0_37 *)v6->f0x28_64;
-            if (v6 == NULL) {
+            if (__builtin_expect(!!(v6 == NULL), 1)) {
                 v2 = 0;
                 *(uint32_u *)a2 = v2;
                 return a2;
@@ -85,7 +85,7 @@ void *class_1465cd1f0::vf1(void *a2, struct s_14002dec0_36 *a3)
                 } while (v15 != v16);
             }
             v12 = (struct s_1442cc0b0_34 *)v12->f0x28_64;
-            if (v12 == NULL) {
+            if (__builtin_expect(!!(v12 == NULL), 1)) {
                 v2 = 0;
                 *(uint32_u *)a2 = v2;
                 return a2;

@@ -42,7 +42,7 @@ uint64_t sub_145648e93(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, u
             v24 = aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(v9 ^ v12, v13), v14), v15), v16), v17), v18), v19), v20), v21);
             v25 = aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(v10 ^ v12, v13), v14), v15), v16), v17), v18), v19), v20), v21);
             v26 = aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(v11 ^ v12, v13), v14), v15), v16), v17), v18), v19), v20), v21);
-            if (v1 < 12) {
+            if (__builtin_expect(!!(v1 < 12), 1)) {
                 v27 = *(uint128_t *)v22;
                 goto continue_b7;
             }
@@ -71,7 +71,7 @@ uint64_t sub_145648e93(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, u
             *(uint128_u *)(v7 + 80) = aesdeclast(v24, v27) ^ v8;
             *(uint128_u *)(v7 + 96) = aesdeclast(v25, v27) ^ v9;
             *(uint128_u *)(v7 + 112) = aesdeclast(v26, v27) ^ v10;
-            if (v5 != 1) {
+            if (__builtin_expect(!!(v5 != 1), 1)) {
                 v7 = v33;
                 v5 = v5 - 1;
                 v6 = v11;
@@ -90,7 +90,7 @@ uint64_t sub_145648e93(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, u
         a1 = a1 + 16;
         v35 = v2 + 160;
         v36 = aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(v34 ^ *(uint128_t *)v2, *(uint128_t *)(v2 + 16)), *(uint128_t *)(v2 + 32)), *(uint128_t *)(v2 + 48)), *(uint128_t *)(v2 + 64)), *(uint128_t *)(v2 + 80)), *(uint128_t *)(v2 + 96)), *(uint128_t *)(v2 + 112)), *(uint128_t *)(v2 + 128)), *(uint128_t *)(v2 + 144));
-        if (v1 < 12) {
+        if (__builtin_expect(!!(v1 < 12), 1)) {
             v37 = *(uint128_u *)v35;
             goto continue_b13;
         }

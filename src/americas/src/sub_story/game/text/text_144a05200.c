@@ -38,7 +38,7 @@ int32_t sub_144a05200(uint64_t a1)
         }
     } else {
         v2 = (uint32_t)a1 - 510;
-        if (v2 > 30) {
+        if (__builtin_expect(!!(v2 > 30), 0)) {
             return 0;
         }
         switch ((uint64_t)v2) {

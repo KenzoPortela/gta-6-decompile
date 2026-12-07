@@ -28,7 +28,7 @@ uint32_t sub_1419056d0(struct s_1419056d0_0 *a1, uint32_t a2, uint8_t a3)
 {
     uint32_t v1;
 
-    if (a3 != 0 && a1 != NULL) {
+    if (__builtin_expect(!!(a3 != 0 && a1 != NULL), 0)) {
         v1 = a1->f0x20_32;
     } else {
         v1 = 0;

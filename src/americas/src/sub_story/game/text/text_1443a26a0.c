@@ -41,7 +41,7 @@ void sub_1443a2700(void)
         if (v2 == 0) break;
         *(uint16_u *)(g_1474517c8 + v1) = v2;
         v3 = v1 + 2;
-        if (v1 == 1020) {
+        if (__builtin_expect(!!(v1 == 1020), 1)) {
             v1 = v3;
             break;
         }

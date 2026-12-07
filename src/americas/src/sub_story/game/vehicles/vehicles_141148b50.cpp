@@ -64,14 +64,14 @@ uint64_t sub_141148be0(struct s_141148be0_0 *a1)
             ((fn_t)v4)(v3);
         }
         v5 = *(uint8_t *)&local_48[40];
-        if ((v5 & 1) == 0) {
+        if (__builtin_expect(!!((v5 & 1) == 0), 0)) {
             *(uint8_t *)&local_48[40] = v5 | 1;
             v1 = ((struct s_140007b80_0 *)(*(ptr_u *)&local_48[8]));
         } else {
             v6 = ((struct s_141148be0_33 *)(*(ptr_u *)&local_48[8]));
-            if (v6 == NULL) {
+            if (__builtin_expect(!!(v6 == NULL), 0)) {
                 v7 = *(uint64_u *)&local_48[16];
-                if (((((uint8_t)v7 & 1) == 0) | (v7 < 2)) != 0) {
+                if (__builtin_expect(!!(((((uint8_t)v7 & 1) == 0) | (v7 < 2)) != 0), 0)) {
                     v1 = NULL;
                     continue;
                 }

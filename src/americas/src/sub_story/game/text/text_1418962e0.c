@@ -15,7 +15,7 @@ void sub_1418962e0(struct s_1418962e0_0 *a1)
     }
     v1 = (struct s_1418962e0_32 *)a1->f0xd0_64;
     v2 = v_fsub32x4(*(uint128_t *)((void *)a1 + 256), *(uint128_u *)((void *)a1 + 16));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v3 = f32_max_x86(v1->f0x60_f32, 1.0f);
         if (v3 > 25.0f) {
             sub_142e86e30((void *)a1 + 312); return;
@@ -47,14 +47,14 @@ void sub_141896360(struct s_141896360_0 *a1)
         return;
     }
     v2 = *(ptr_u *)&g_149e40c90;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         *(ptr_u *)&g_149e40c90 = a1;
         *(ptr_u *)&g_149e40c88 = a1;
     } else {
         v2->f0x1a0_64 = (uint64_t)a1;
         a1->f0x1a8_64 = (uint64_t)v2;
         *(ptr_u *)&g_149e40c90 = a1;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             *(ptr_u *)&g_149e40c88 = a1;
         }
     }

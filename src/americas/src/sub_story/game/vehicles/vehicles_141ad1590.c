@@ -10,7 +10,7 @@ void *sub_141ad1590(struct s_141ad1590_0 *a1, uint32_t a2)
     struct s_141ad1590_33 *v4;
 
     v1 = a1->f0x78_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = *(ptr_u *)(a1->f0x70_64 + ((uint64_t)(a2 % v1) << 3));
         for (; v2 != NULL; v2 = v2->f0x10_64) {
             if (v2->f0x0_32 == a2) {

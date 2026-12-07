@@ -13,12 +13,12 @@ uint64_t class_14638af30::vf2(struct s_140007b80_0 *a2)
     void *v7, *v12, *v15, *v27, *v30, *v43, *v46;
     uint64_t v8, v9, v11, v14, v17, v18, v19, v21, v22, v23, v24, v26, v29, v32, v33, v34, v37, v38, v39,
         v40, v42, v45, v48, v49, v50;
-    int32_t v13, v16, v28, v31, v44, v47;
+    uint32_t v13, v16, v28, v31, v44, v47;
 
     v1 = this->f0x50_8;
     v2 = v1;
     v3 = this->f0x60_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         if (v3 == 0) {
             v4 = 0;
             goto L_b10;
@@ -72,7 +72,7 @@ uint64_t class_14638af30::vf2(struct s_140007b80_0 *a2)
     v17 = v5->f0x8_64;
     v18 = a2->f0x0_64;
     v19 = a2->f0x8_64;
-    if (v18 == 0) {
+    if (__builtin_expect(!!(v18 == 0), 0)) {
         ((fn_t)v19)(0, v17, v17, v8);
         v2 = this->f0x50_8;
         v4 = this->f0x60_16;
@@ -82,7 +82,7 @@ uint64_t class_14638af30::vf2(struct s_140007b80_0 *a2)
         v4 = this->f0x60_16;
     }
 L_b10:
-    if ((v2 & 1) == 0) {
+    if (__builtin_expect(!!((v2 & 1) == 0), 0)) {
         if (v4 == 0) goto L_b19;
         v20 = (struct s_14433d770_32 *)this->f0x58_64;
         v21 = (uint32_t)v4 << 4;
@@ -117,14 +117,14 @@ L_b10:
     v32 = v20->f0x8_64;
     v33 = a2->f0x0_64;
     v34 = a2->f0x8_64;
-    if (v33 == 0) {
+    if (__builtin_expect(!!(v33 == 0), 0)) {
         ((fn_t)v34)(1, v32, v32, v23);
     } else {
         ((fn_t)v34)(v33, 1, v32, v23);
     }
 L_b19:
     v35 = this->f0x60_16;
-    if (this->f0x50_8 == 0) {
+    if (__builtin_expect(!!(this->f0x50_8 == 0), 0)) {
         if (v35 == 0) {
             return v35;
         }
@@ -167,7 +167,7 @@ L_b19:
     v48 = v36->f0x8_64;
     v49 = a2->f0x0_64;
     v50 = a2->f0x8_64;
-    if (v49 == 0) {
+    if (__builtin_expect(!!(v49 == 0), 1)) {
         return ((fn_t)v50)(2, v48, v48, v39);
     }
     return ((fn_t)v50)(v49, 2, v48, v39);

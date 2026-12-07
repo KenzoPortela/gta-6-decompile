@@ -7,7 +7,7 @@
 
 uint64_t sub_145250410(void)
 {
-    if ((*(uint8_t *)(*(uint64_u *)&g_14a02cf00 + 0x73a0) & 8) != 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(*(uint64_u *)&g_14a02cf00 + 0x73a0) & 8) != 0), 0)) {
         return sub_145250430();
     }
     return *(uint64_u *)(*(uint64_u *)&g_14a958670 + 40);

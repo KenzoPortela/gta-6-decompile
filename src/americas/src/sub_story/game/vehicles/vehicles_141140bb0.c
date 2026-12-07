@@ -13,7 +13,7 @@ int8_t sub_141140bb0(struct s_141140bb0_0 *a1, void *a2, int32_t a3)
     struct s_141140bb0_33 *v12;
     bool v13;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = a1->f0x2c_32;
@@ -21,7 +21,7 @@ int8_t sub_141140bb0(struct s_141140bb0_0 *a1, void *a2, int32_t a3)
             v3 = (void *)a1->f0x30_64;
             v4 = 0;
             do {
-                if (*(uint64_u *)(*(uint64_u *)(v3 + (v4 << 3)) + 8) == (uint64_t)a2) {
+                if (__builtin_expect(!!(*(uint64_u *)(*(uint64_u *)(v3 + (v4 << 3)) + 8) == (uint64_t)a2), 0)) {
                     return 1;
                 }
                 v4 = v4 + 1;

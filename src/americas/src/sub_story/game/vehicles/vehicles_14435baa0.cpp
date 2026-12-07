@@ -12,7 +12,7 @@ int8_t class_1465ead20::vf2(uint32_t a2, void *a3, uint64_t a4, uint64_t a5)
 
     v1 = (void *)a5;
     v2 = this->f0x10_16;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return 0;
     }
     v3 = a2 >> 6;

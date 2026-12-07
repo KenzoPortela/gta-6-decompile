@@ -20,7 +20,7 @@ void sub_145251660(struct s_145251660_0 *a1, uint128_t a2, struct s_145251660_2 
     struct s_145251660_35 *v10;
     void *v14, *v18, *v19, *v31, *v33, *v36, *v37, *v46, *v47, *v51, *v53, *v56, *v60, *v63, *v66;
     uint8_t v15, v49;
-    uint16_t v48;
+    int16_t v48;
 
     v1 = (struct s_145251660_32 *)a1->f0x8_64;
     if (v1 == NULL) {
@@ -36,8 +36,8 @@ void sub_145251660(struct s_145251660_0 *a1, uint128_t a2, struct s_145251660_2 
     }
     v4 = a1->f0x28_64;
     if (v4 == 0 || v4 != a3->f0x28_64) {
-        v5 = v1->f0x30_32;
         v6 = v2->f0x30_32;
+        v5 = v1->f0x30_32;
         if (((v6 < 1) | (v5 < 1)) != 0) {
             return;
         }
@@ -54,8 +54,8 @@ void sub_145251660(struct s_145251660_0 *a1, uint128_t a2, struct s_145251660_2 
                 if (v13 == v12) {
                     v14 = (void *)a3->f0x0_64;
                     if (*(uint32_u *)(v14 + ((uint64_t)*(uint16_u *)(*(uint64_u *)a3->f0x8_64 + (uint64_t)v8 * 12 + 10) << 2)) == -1) {
-                        v8 = v8 + 1;
                         v10 = (void *)v10 + 12;
+                        v8 = v8 + 1;
                         break;
                     }
                     v15 = v9->f0x8_8;
@@ -122,8 +122,8 @@ void sub_145251660(struct s_145251660_0 *a1, uint128_t a2, struct s_145251660_2 
                         v37 = v36 + (v17 << 2);
                         v38 = *(float_u *)v37;
                         *(float_u *)v37 = f32_fma(v3, *(float_u *)(v14 + (v16 << 2)) - v38, v38);
-                        v8 = v8 + 1;
                         v10 = (void *)v10 + 12;
+                        v8 = v8 + 1;
                         goto L_b39;
                     default:
                         __unreachable();
@@ -162,7 +162,7 @@ void sub_145251660(struct s_145251660_0 *a1, uint128_t a2, struct s_145251660_2 
             v47 = (void *)v42 + v44;
             v48 = *(uint16_u *)v47;
             v49 = *(uint8_t *)(v47 - 2);
-            if (v49 != 0) {
+            if (__builtin_expect(!!(v49 != 0), 0)) {
                 v50 = (uint32_t)v49 - 1;
                 if (v50 > 3) goto continue_1452517cb;
                 switch ((uint64_t)v50) {
@@ -206,7 +206,7 @@ void sub_145251660(struct s_145251660_0 *a1, uint128_t a2, struct s_145251660_2 
                 v51 = (void *)a1->f0x0_64;
                 v65 = (uint64_t)v48 << 2;
                 v66 = v46 + v65;
-                if (*(uint32_u *)(v51 + ((uint64_t)*(uint16_u *)(*(uint64_u *)a1->f0x8_64 + (uint64_t)(uint16_t)v45 * 12 + 10) << 2)) == -1) {
+                if (__builtin_expect(!!(*(uint32_u *)(v51 + ((uint64_t)*(uint16_u *)(*(uint64_u *)a1->f0x8_64 + (uint64_t)(uint16_t)v45 * 12 + 10) << 2)) == -1), 0)) {
                     *(uint128_t *)(v51 + ((uint64_t)v48 << 2)) = *(uint128_t *)v66;
                     goto continue_1452517cb;
                 }

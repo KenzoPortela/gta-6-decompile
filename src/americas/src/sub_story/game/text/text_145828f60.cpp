@@ -18,7 +18,7 @@ uint64_t class_1466264d0::vf19(void *a2)
         }
     }
     v3 = (struct s_145828fb0_0 *)this->f0x580_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         return sub_145828fb0(v3, a2);
     }
     return 0;

@@ -15,7 +15,7 @@ struct s_141c171b0_0 *sub_141c171b0(struct s_141c171b0_0 *a1, struct s_141c171b0
     }
     v1 = a1->f0x4_32;
     v2 = (void *)a1 + 16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v3 = v2;
         v4 = (uint64_t)v1 << 5;
         for (;;) {

@@ -26,7 +26,7 @@ int8_t sub_143c43b50(uint32_t a1, struct s_143c43b50_1 *a2, void *a3, void *a4)
                 v7 = (uint64_t)v5 << 4;
                 v8 = 0;
                 do {
-                    if (*(uint64_u *)(v6 + v8 + 8) == (uint64_t)a4) {
+                    if (__builtin_expect(!!(*(uint64_u *)(v6 + v8 + 8) == (uint64_t)a4), 1)) {
                         return 1;
                     }
                     v8 = v8 + 16;

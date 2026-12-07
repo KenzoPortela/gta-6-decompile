@@ -30,7 +30,7 @@ void sub_141679110(struct s_141679110_0 *a1, uint128_t a2)
 
     a1->f0x68_32 = a2;
     v1 = (struct class_1463fd650 *)a1->f0x50_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_1463fd650 *)(v1))->vf134(a2); return;
     }
     return;

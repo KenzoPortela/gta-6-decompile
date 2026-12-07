@@ -8,7 +8,7 @@ void sub_1453691f0(uint32_t a1, void *a2, struct s_1453691f0_2 *a3)
     uint16_t v2, v3;
     uint8_t v4, v5;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = a2 + ((uint64_t)(a1 - 1) << 4);
         v2 = *(uint16_u *)v1;
         v3 = *(uint16_u *)(v1 + 4);

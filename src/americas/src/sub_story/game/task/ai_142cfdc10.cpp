@@ -7,7 +7,7 @@ void class_14634d550::vf94()
 {
     uint8_t v1;
 
-    if ((this->f0xc0_8 & 0x10) != 0) {
+    if (__builtin_expect(!!((this->f0xc0_8 & 0x10) != 0), 0)) {
         v1 = this->f0x280_8;
         if ((this->f0xca_8 & 2) != 0) {
             if (v1 != 0) {

@@ -55,8 +55,8 @@ void sub_1418a2d80(struct s_1418a2d80_0 *a1, uint8_t a2)
         a1->f0x52_8 = a2;
         return;
     }
-    v4 = local_60;
     v5 = *(ptr_u *)&g_14a922c10;
+    v4 = local_60;
     v6 = v3 - 1;
     v7 = (uint8_t)v4 & 0x7f;
     v8 = (uint32_t)v4 >> 7;

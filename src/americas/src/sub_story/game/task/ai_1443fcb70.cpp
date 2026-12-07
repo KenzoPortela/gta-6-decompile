@@ -215,7 +215,7 @@ int8_t class_146617550::vf11(void *a2, struct class_146600350 *a3, struct s_1443
         v3 = 0.0f;
         do {
             v1 = ((struct class_1466175b0 *)(this))->sub_1443fccd0(((struct s_1400704c0_1 *)(local_150)), a3, v2);
-            if ((uint8_t)v1 != 0) {
+            if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
                 v3 = v3 + 1.0f;
             }
             v2 = (struct s_1443fce60_32 *)v2->f0x10_64;

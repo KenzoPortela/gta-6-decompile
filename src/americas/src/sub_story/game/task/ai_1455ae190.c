@@ -26,12 +26,12 @@ void sub_1455ae190(struct s_1455ae190_0 *a1)
         v5 = (void *)a1->f0x0_64;
         v6 = v3 << 3;
         v7 = *(ptr_u *)(v5 + v6);
-        if (v7 != NULL) {
+        if (__builtin_expect(!!(v7 != NULL), 0)) {
             v8 = (struct s_1455ae190_32 *)a1->f0x28_64;
             do {
-                v9 = (struct s_1455ae190_32 *)v7->f0x10_64;
                 v7->f0x0_64 = (uint64_t)v8;
                 a1->f0x28_64 = (uint64_t)v7;
+                v9 = (struct s_1455ae190_32 *)v7->f0x10_64;
                 v4 = v4 - 1;
                 v8 = v7;
                 v7 = v9;

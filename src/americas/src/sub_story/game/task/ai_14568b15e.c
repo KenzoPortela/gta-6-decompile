@@ -14,8 +14,8 @@ int8_t sub_14568b15e(struct s_14568b15e_0 *a1, struct s_14568b15e_1 *a2, struct 
     v1 = a3->f0x0_64 & a4;
     v2 = a3->f0x8_64 & a4;
     v3 = a3->f0x10_64 & a4;
-    v4 = a3->f0x18_64 & a4;
     v5 = a3->f0x20_64 & a4;
+    v4 = a3->f0x18_64 & a4;
     v6 = a3->f0x28_64 & a4;
     v7 = a3->f0x30_64 & a4;
     v8 = a3->f0x38_64 & a4;
@@ -25,11 +25,11 @@ int8_t sub_14568b15e(struct s_14568b15e_0 *a1, struct s_14568b15e_1 *a2, struct 
     v12 = a3->f0x58_64 & a4;
     v13 = a3->f0x60_64 & a4;
     v14 = a3->f0x68_64 & a4;
-    v15 = a3->f0x70_64 & a4;
     v16 = a3->f0x78_64 & a4;
+    v15 = a3->f0x70_64 & a4;
     v17 = a3->f0x80_64 & a4;
-    v18 = a3->f0x88_64 & a4;
     v19 = a3->f0x90_64 & a4;
+    v18 = a3->f0x88_64 & a4;
     v20 = a3->f0x98_64 & a4;
     v21 = a3->f0xa0_64 & a4;
     v22 = a3->f0xa8_64 & a4;
@@ -39,8 +39,8 @@ int8_t sub_14568b15e(struct s_14568b15e_0 *a1, struct s_14568b15e_1 *a2, struct 
     v26 = add_carry_u64(v25, v1);
     v27 = a2->f0x8_64;
     v28 = adc_carry_u64(v27, v2, v26);
-    a1->f0x0_64 = v25 + v1;
     v29 = a2->f0x10_64;
+    a1->f0x0_64 = v25 + v1;
     v30 = adc_carry_u64(v29, v3, v28);
     a1->f0x8_64 = v27 + v2 + v26;
     v31 = a2->f0x18_64;

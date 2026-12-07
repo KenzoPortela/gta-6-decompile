@@ -6,7 +6,7 @@
 
 int8_t class_1465263e0::vf5()
 {
-    if (*(uint8_t *)((uint64_t)this + 0x1bc420) != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)((uint64_t)this + 0x1bc420) != 0), 0)) {
         return 0;
     }
     return *(uint32_u *)&g_14abbef40 - this->f0xc_32 >= this->f0x8_32;

@@ -24,7 +24,7 @@ int8_t sub_145ef76a0(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint32
     v12 = as_f32((uint32_t)v_shuffle32x4(v10, v10, 1, 1, 3, 3));
     v13 = f32_fma(as_f32((uint32_t)v9), v8, v7 * v11);
     v14 = f32_fma(as_f32((uint32_t)v10), v8, v7 * v12);
-    if (((uint8_t)((uint32_t)v_fcmp_olt32x4(0, (uint128_t)as_u32(v13)) ^ (uint32_t)v_fcmp_uge32x4(0, (uint128_t)as_u32(v14))) & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)((uint32_t)v_fcmp_olt32x4(0, (uint128_t)as_u32(v13)) ^ (uint32_t)v_fcmp_uge32x4(0, (uint128_t)as_u32(v14))) & 1) != 0), 1)) {
         return 0;
     }
     v15 = (uint128_t)as_u32(v13 / (v13 - v14));

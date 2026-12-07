@@ -8,7 +8,7 @@ void sub_14153c050(struct s_14153c050_0 *a1)
     void *v1;
 
     v1 = (void *)a1->f0x818_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     sub_14542c280((void *)a1 + 2064, 0); return;

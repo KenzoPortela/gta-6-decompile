@@ -8,11 +8,11 @@ void sub_1418a4850(struct s_1418a4850_0 *a1)
     uint128_t xmm4;
     int32_t v1;
     uint128_t v2, v7, v9, v11, v12, v13, v18;
-    uint64_t v3, v4, v10, v14, v15, v20, v21, v22;
+    int64_t v3, v4, v10, v14, v15, v20, v21, v22;
     v256_t v5, v6, v8, v16, v17, v19, v23, v24, v25, v26;
 
     v1 = a1->f0xc10_32;
-    if (v1 <= 0) {
+    if (__builtin_expect(!!(v1 <= 0), 1)) {
         return;
     }
     v2 = v_eq32x4(xmm4, xmm4);
@@ -33,7 +33,7 @@ void sub_1418a4850(struct s_1418a4850_0 *a1)
         if (((uint8_t)v15 & 1) != 0) {
             *(uint32_u *)((void *)a1 + v10 + 144) = 0x1ffff;
         }
-        if (((uint8_t)(v15 >> 16) & 1) != 0) {
+        if (__builtin_expect(!!(((uint8_t)(v15 >> 16) & 1) != 0), 0)) {
             *(uint32_u *)((void *)a1 + v10 + 336) = 0x1ffff;
         }
         v16 = concat256_128(v11, v9);

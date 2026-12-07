@@ -16,7 +16,7 @@ void sub_141f652b0(void *a1, uint16_t a2)
     v3 = 0;
     do {
         v4 = *(uint64_u *)(a1 + v3 + 160);
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             ((fn_t)v4)(((uint64_t)v1 + v3) & 0xfffffffffffffff0);
         }
         v3 = v3 + 168;

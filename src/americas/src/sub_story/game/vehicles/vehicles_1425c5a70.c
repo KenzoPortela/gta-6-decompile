@@ -32,8 +32,8 @@ struct s_1425c5ab0_0 *sub_1425c5ab0(struct s_1425c5ab0_0 *a1)
     v2 = (uint16_t)v1;
     a1->f0x1c_32 = v_shuffle16x8(v2, v2, 0, 0, 0, 0, 0, 0, 0, 0);
     __unknown("unlifted vcvtps2ph",   0.0,   &v3);
-    a1->f0x20_64 = 0x23f800000;
     v4 = (uint16_t)v3;
+    a1->f0x20_64 = 0x23f800000;
     a1->f0x28_64 = v_shuffle16x8(v4, v4, 0, 0, 0, 0, 0, 0, 0, 0);
     a1->f0x30_16 = v3;
     a1->f0x32_16 = v3;

@@ -26,7 +26,7 @@ void sub_142578830(struct s_142578830_0 *a1, uint32_t a2, void *a3, void *a4, ui
         v8 = v8 + 1;
         v9 = v11;
     }
-    if ((v7 & 0x3fff) >= v2) {
+    if (__builtin_expect(!!((v7 & 0x3fff) >= v2), 0)) {
         a1->f0x0_16 = ((uint32_t)a1->f0x0_16 & 0xffffc000) | 0x200;
         a1->f0x2_8 = a1->f0x2_8 & 0xfc;
     } else {

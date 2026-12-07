@@ -52,7 +52,7 @@ uint64_t sub_144f1f6a0(struct s_144f1f6a0_0 *a1, void *a2)
     uint128_t local_18;
 
     v1 = a1->f0x0_32;
-    if (v1 == 3) {
+    if (__builtin_expect(!!(v1 == 3), 1)) {
         v2 = (struct s_144f1f6a0_32 *)sub_144f1f810(a1->f0x58_32);
         if (v2 == NULL) {
             return 0;
@@ -125,7 +125,7 @@ void *sub_144f1f810(uint32_t a1)
     v5 = *(uint64_u *)&g_14ab5d230;
     v6 = ((v4 >> 16) ^ v4) & v2;
     v7 = *(uint32_u *)(v5 + (v6 << 4));
-    if (((v7 == a1) | (v7 == 0)) != 0) {
+    if (__builtin_expect(!!(((v7 == a1) | (v7 == 0)) != 0), 0)) {
         v8 = v7 != 0;
     } else {
         v9 = (void *)(v5 + 16);

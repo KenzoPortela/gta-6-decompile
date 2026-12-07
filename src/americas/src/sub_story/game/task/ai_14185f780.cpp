@@ -32,7 +32,7 @@ int8_t class_146209ce0::vf40(struct s_140001440_32 *a2, struct s_1403e32e0_2 *a3
     }
     v2 = a2->f0x9c_32;
     v3 = (struct s_14185f780_33 *)sub_144da10f0(v2);
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = this->f0xb3_8;
         v5 = this->f0xe8_8;
         if ((uint8_t)sub_14185f9f0(v4, (uint32_t)((r12 & 0xffffffffffffff00) | v5), v2) != 0) {
@@ -50,7 +50,7 @@ int8_t class_146209ce0::vf40(struct s_140001440_32 *a2, struct s_1403e32e0_2 *a3
     }
     v6 = this->f0xb8_32;
     v7 = (uint64_t)v6 & 0x1ffff;
-    if (v7 != 0x1ffff) {
+    if (__builtin_expect(!!(v7 != 0x1ffff), 0)) {
         v8 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3))));
         if (v8 != NULL) {
             v9 = v8->f0x30_32;

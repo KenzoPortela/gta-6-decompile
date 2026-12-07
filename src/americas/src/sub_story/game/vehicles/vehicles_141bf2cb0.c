@@ -13,7 +13,7 @@ void sub_141bf2cb0(uint32_t a1, struct s_141bf2cb0_1 *a2, uint64_t a3, uint64_t 
     v1 = (uint64_t)a1 * 296;
     v2 = *(uint32_u *)(g_14ab5d5b8 + v1);
     v3 = *(ptr_u *)(g_14ab5d5c0 + v1);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v4 = 0;
     } else {
         v5 = v3;
@@ -26,12 +26,12 @@ void sub_141bf2cb0(uint32_t a1, struct s_141bf2cb0_1 *a2, uint64_t a3, uint64_t 
             v5 = v5 + 16;
         }
     }
-    if ((uint32_t)v4 == v2) {
+    if (__builtin_expect(!!((uint32_t)v4 == v2), 0)) {
         return;
     }
     for (;;) {
         v6 = *(uint64_u *)(v3 + ((uint64_t)(uint32_t)v4 << 4) + 8);
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 1)) {
             v7 = a2->f0x0_64;
             v8 = a2->f0x8_64;
             if (v7 == 0) {

@@ -4,7 +4,7 @@
 
 int8_t sub_140392c80(struct s_140392c80_0 *a1, void *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         *(uint32_u *)a2 = a1->f0xe1c_32;
     }
     return a1->f0xe18_32 == 3;

@@ -8,8 +8,8 @@ float sub_142e490f0(uint128_t a1, void *a2, void *a3)
     uint128_t v1, v2, v3, v4, v5, v6;
     float v7, v8;
 
-    v1 = *(uint128_t *)a2;
     v2 = *(uint128_t *)a3;
+    v1 = *(uint128_t *)a2;
     v3 = v_fmul32x4(v1, v1);
     v4 = v_fmul32x4(v2, v2);
     v5 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));

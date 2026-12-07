@@ -18,11 +18,11 @@ uint64_t sub_142d2eeb0(uint64_t a1, void *a2)
     bool v15, v16;
 
     v1 = *(uint32_u *)a2;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return 0;
     }
-    v2 = *(ptr_u *)&g_149df7ab0;
     v3 = v1 & 0x1ffff;
+    v2 = *(ptr_u *)&g_149df7ab0;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
     if ((v1 ^ v4) > 0x1ffff || (v5 = v2->f0x30_32, (v4 & v5) != v5)) {
         return 0;

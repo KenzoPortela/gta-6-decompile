@@ -280,7 +280,7 @@ void sub_14432c550(struct s_14432c550_0 *a1)
             if (v7 == NULL) goto continue_b6;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 0))(v7, 0x24e7293a)   == 0) goto continue_b6;
             v8 = a1->f0x10_32;
-            if (v8 == 0x1ffff) {
+            if (__builtin_expect(!!(v8 == 0x1ffff), 1)) {
                 return;
             }
             v9 = ((struct s_140001440_34 *)(*(ptr_u *)&g_149aa4180));
@@ -298,8 +298,8 @@ void sub_14432c550(struct s_14432c550_0 *a1)
                 return;
             }
             v14 = v7->f0x20_64;
-            v15 = (struct s_14432c550_37 *)a1->f0x0_64;
             v16 = (uint64_t)v13 + v10 * v9->f0x8_32 + 328;
+            v15 = (struct s_14432c550_37 *)a1->f0x0_64;
             v17 = *(uint32_u *)v16;
             if (((uint8_t)v17 & 2) != 0) {
                 v18 = (void *)v15->f0x20_64;
@@ -399,7 +399,7 @@ void sub_14432c6f0(struct s_14432c6f0_0 *a1)
             if (v7 == NULL) goto continue_b6;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 0))(v7, 0x24e7293a)   == 0) goto continue_b6;
             v8 = a1->f0x0_32;
-            if (v8 == 0x1ffff) {
+            if (__builtin_expect(!!(v8 == 0x1ffff), 1)) {
                 return;
             }
             v9 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14a9b3f48));
@@ -417,8 +417,8 @@ void sub_14432c6f0(struct s_14432c6f0_0 *a1)
                 return;
             }
             v14 = v7->f0x20_64;
-            v15 = (struct s_14432c6f0_37 *)a1->f0x8_64;
             v16 = (uint64_t)v13 + v10 * v9->f0x8_32 + 140;
+            v15 = (struct s_14432c6f0_37 *)a1->f0x8_64;
             v17 = *(uint32_u *)v16;
             if (((uint8_t)v17 & 2) != 0) {
                 v18 = (void *)v15->f0x28_64;
@@ -640,8 +640,8 @@ void sub_14432cad0(struct s_14432cad0_0 *a1)
             v5->f0x38_32 = (v5->f0x38_32 & 0xfff7ffff) | ((v4->f0xc_32 & 2) << 18);
             v6 = v5->f0x4c_32;
             v7 = (v6 & 0xefffffff) | ((v4->f0xc_32 & 8) << 25);
-            v5->f0x4c_32 = v7;
             v5->f0x4c_32 = (((v4->f0xc_32 << 25) ^ v6) & 0x20000000) ^ v7;
+            v5->f0x4c_32 = v7;
         }
     }
     v8 = v4->f0x18_16;

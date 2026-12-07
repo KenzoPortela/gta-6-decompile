@@ -47,7 +47,7 @@ void sub_14536acd0(void *a1, struct s_14536acd0_1 *a2, int32_t a3)
     }
     v18 = v2 + (uint64_t)(uint32_t)a3 * 24;
     *(uint64_u *)(v18 + 16) = v4;
-    *(uint128_u *)v18 = v5;
     a2->f0x28_16 = a3;
+    *(uint128_u *)v18 = v5;
     return;
 }

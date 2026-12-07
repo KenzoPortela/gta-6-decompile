@@ -51,7 +51,7 @@ int32_t sub_1443f8c20(struct s_1443f8c20_0 *a1, void *a2, uint16_t a3)
         }
         return rsi;
     }
-    if (v1 != 271) {
+    if (__builtin_expect(!!(v1 != 271), 0)) {
         rsi = 0;
         return rsi;
     }

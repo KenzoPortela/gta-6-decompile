@@ -12,7 +12,7 @@ uint64_t sub_144efdc80(struct s_144efdc80_0 *a1, struct s_144efdc80_1 *a2, uint1
     uint64_t v2, v3, v4;
 
     v1 = a1->f0x88_8;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if (v1 != 1) {
             if (v1 != 2) {
                 *(uint128_u *)((void *)a2 + 12) = 0;
@@ -61,9 +61,9 @@ void *sub_144efdd40(struct s_144efdd40_0 *a1, uint128_t a2, void *a3, void *a4, 
             v5 = 0;
             for (;;) {
                 v6 = v5 + 1;
-                if (*(float_u *)((void *)a1 + (v5 << 3) + 44) > as_f32((uint32_t)a2)) {
-                    v7 = (uint32_t)v5;
+                if (__builtin_expect(!!(*(float_u *)((void *)a1 + (v5 << 3) + 44) > as_f32((uint32_t)a2)), 0)) {
                     v8 = (uint32_t)v6;
+                    v7 = (uint32_t)v5;
                     break;
                 }
                 if (v3 == v6) {

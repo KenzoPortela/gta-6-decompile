@@ -18,7 +18,7 @@ void sub_144ed4a70(void *a1)
     v1 = 0;
     for (;;) {
         v2 = *(uint64_u *)(*(uint64_u *)a1 + 128);
-        if (v2 != (uint64_t)class_1463d2470__vf16) {
+        if (__builtin_expect(!!(v2 != (uint64_t)class_1463d2470__vf16), 0)) {
             if (v2 == (uint64_t)sub_144ff3e30) {
                 v3 = (struct s_144ed4a70_32 *)&g_149fedb68;
             } else {
@@ -56,7 +56,7 @@ void sub_144ed4b40(struct s_144ed4b40_0 *a1)
 {
     struct s_144ed4b40_32 *v1;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = (struct s_144ed4b40_32 *)a1->f0x8_64;
         sub_1453b56b0((void *)v1 + (uint64_t)v1->f0x648_32 * 48 + 1616, (void *)v1 + 24); return;
     }

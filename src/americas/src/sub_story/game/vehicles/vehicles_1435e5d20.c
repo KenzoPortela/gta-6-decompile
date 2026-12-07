@@ -12,13 +12,13 @@ uint64_t sub_1435e5d20(struct s_1435e5d20_0 *a1, struct s_1435e5d20_1 *a2)
 
     v1 = a1->f0xb0_32;
     v2 = v1 != 2;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         if (v1 != 0) {
             v3 = a2->f0x30_32;
-            if (v1 != 1) {
+            if (__builtin_expect(!!(v1 != 1), 1)) {
                 v4 = v3;
             } else {
-                if (v3 == -1) {
+                if (__builtin_expect(!!(v3 == -1), 1)) {
                     return 0;
                 }
                 v4 = v3;
@@ -40,7 +40,7 @@ uint64_t sub_1435e5d20(struct s_1435e5d20_0 *a1, struct s_1435e5d20_1 *a2)
         return 0;
     }
     if (v2) {
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             v6 = ((uint64_t)v5 & 0xffffffffffffff00) | 1;
             if (v1 != 1) {
                 return v6;

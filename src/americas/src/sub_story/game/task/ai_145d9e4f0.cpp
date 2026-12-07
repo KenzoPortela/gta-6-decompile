@@ -7,19 +7,19 @@ int32_t class_146526ac0::vf2()
 {
     struct class_146526ac0 *self = this;
     uint64_t rdx;
-    uint8_t v1, v2, v4, v6, v9, v11, v13, v14, v15, v16;
+    int8_t v1, v2, v4, v6, v9, v11, v13, v14, v15, v16;
     uint64_t v3, v5, v8;
     bool v7, v10, v12;
 
     self->f0x120_8 = 1;
-    if ((uint8_t)(self->f0xed_8 - 3) < 2) {
+    if (__builtin_expect(!!((uint8_t)(self->f0xed_8 - 3) < 2), 0)) {
         self->f0x28_32 = 0;
         self->f0xed_8 = 0;
         self->f0xee_8 = 0;
         self->f0xd8_64 = 0x1ffff0001ffff;
     }
     v1 = atomic_cas8((uint64_t)&self->f0xed_8, 0, 1);
-    if ((uint8_t)-v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)-v1 != 0), 0)) {
         v2 = self->f0xed_8;
         if (v2 == 0) {
             v3 = v2;

@@ -7,8 +7,8 @@ void sub_14564a504(struct s_14564a504_0 *a1, void *a2)
 {
     uint128_t v1, v2, v3;
 
-    v1 = a1->f0x10_64;
     *(uint128_t *)a2 = *(uint128_u *)a1;
+    v1 = a1->f0x10_64;
     sub_14564a629();
     *(uint128_t *)(a2 + 16) = v_shuffle64x2(v1, __clobbered_xmm1, 0, 2);
     v2 = v_shuffle64x2(__clobbered_xmm1, __clobbered_xmm3, 1, 2);

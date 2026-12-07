@@ -58,7 +58,7 @@ uint64_t class_14638aeb0::vf2(struct s_140007b80_0 *a2)
     v15 = v2->f0x8_64;
     v16 = a2->f0x0_64;
     v17 = a2->f0x8_64;
-    if (v16 == 0) {
+    if (__builtin_expect(!!(v16 == 0), 0)) {
         return ((fn_t)v17)(0, v15, v15, v13);
     }
     return ((fn_t)v17)(v16, 0, v15, v13);

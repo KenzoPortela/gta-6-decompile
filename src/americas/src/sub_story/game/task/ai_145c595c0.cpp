@@ -11,7 +11,7 @@ void class_14651c9a0::sub_145c595c0(void *a2, struct s_145c595c0_2 *a3)
     struct s_145c595c0_32 *v4;
     struct s_145c595c0_33 *v5;
     struct s_145c595c0_34 *v6;
-    uint32_t v7, v25;
+    int32_t v7, v25;
     struct s_145c595c0_35 *v8;
     struct s_145c595c0_36 *v9;
     int16_t v10, v11, v15, v16, v20, v21;
@@ -31,7 +31,7 @@ void class_14651c9a0::sub_145c595c0(void *a2, struct s_145c595c0_2 *a3)
         v8 = ((struct s_145c595c0_35 *)(*(ptr_u *)(((char *)(v3)) + ((uint64_t)v7 << 3))));
         if ((v8->f0xdb_8 & 0x20) == 0) goto continue_145c59605;
         v9 = ((struct s_1401468a0_35 *)(*(ptr_u *)a2));
-        if (v4 != NULL) {
+        if (__builtin_expect(!!(v4 != NULL), 1)) {
             v10 = v4->f0xce_16;
             v11 = v8->f0xce_16;
             v12 = (void *)v9->f0x1aa0_64;

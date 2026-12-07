@@ -18,9 +18,9 @@ int8_t sub_142dd0a50(struct s_142dd0a50_0 *a1)
         }
     }
     v2 = a1->f0x70_32;
-    v3 = (void *)a1->f0x78_64;
     v4 = v2 << 4;
-    if (v4 == 0) {
+    v3 = (void *)a1->f0x78_64;
+    if (__builtin_expect(!!(v4 == 0), 1)) {
         v5 = 0;
     } else {
         v5 = 0;
@@ -44,17 +44,17 @@ int8_t sub_142dd0a50(struct s_142dd0a50_0 *a1)
     for (;;) {
         v11 = v3 + v10;
         v12 = *(ptr_u *)(v11 + 8);
-        if (v12 != NULL) {
+        if (__builtin_expect(!!(v12 != NULL), 0)) {
             v13 = VCALL(v12, 3)(v12, v8);
             if ((uint8_t)v13 != 0) break;
         }
         v14 = *(ptr_u *)(v11 + 16);
-        if (v14 != NULL) {
+        if (__builtin_expect(!!(v14 != NULL), 0)) {
             v13 = VCALL(v14, 3)(v14);
             if ((uint8_t)v13 != 0) break;
         }
         v15 = *(ptr_u *)(v11 + 24);
-        if (v15 != NULL) {
+        if (__builtin_expect(!!(v15 != NULL), 0)) {
             v13 = VCALL(v15, 3)(v15);
             if ((uint8_t)v13 != 0) break;
         }

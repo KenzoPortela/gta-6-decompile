@@ -14,7 +14,7 @@ int8_t class_146416460::vf32(uint32_t a2, void *a3)
         return v1;
     }
     v2 = this->f0xd0_32 & 0x1fc0000;
-    if (v2 != 0x80000) {
+    if (__builtin_expect(!!(v2 != 0x80000), 0)) {
         if (a3 != NULL) {
             v3 = VCALL(a3, 3)(a3, v2);
             v1 = (int32_t)v3 > 435;

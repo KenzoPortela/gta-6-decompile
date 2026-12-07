@@ -72,7 +72,7 @@ void sub_145a927a0(struct s_145a927a0_0 *a1, struct s_145a927a0_1 *a2)
         v3 = v1 == v2;
         v4 = ((uint64_t)v2 + 16 == (uint64_t)a2) | v3;
     } while (v4 != 1);
-    if (v3) {
+    if (__builtin_expect(!!(v3), 0)) {
         sub_1402675a0(&g_146dd5b58, 1, __noarg, 341, 0xc210bf52, 0);
     } else {
         v5 = (struct s_145a927a0_32 *)v2->f0x0_64;

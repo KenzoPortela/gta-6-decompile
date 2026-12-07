@@ -21,8 +21,8 @@ void sub_144f9e650(struct s_144f9e650_0 *a1, struct s_144f9e650_1 *a2, uint32_t 
     } else {
         v3 = a2->f0x78_f32;
         v4 = (uint64_t)v1->vt->vf4__purecall;
-        if (v4 != (uint64_t)class_14655f2f0__vf4) {
-            if (v4 != (uint64_t)class_14655f280__vf4) {
+        if (__builtin_expect(!!(v4 != (uint64_t)class_14655f2f0__vf4), 0)) {
+            if (__builtin_expect(!!(v4 != (uint64_t)class_14655f280__vf4), 0)) {
                 v5 = as_f32(((uint32_t (*)(FD_ANYARGS))((fn_t)v4))(v1, class_14655f280__vf4));
             } else {
                 v5 = as_f32((uint32_t)((float (*)(FD_ANYARGS))class_14655f280__vf4)(v1, 16));

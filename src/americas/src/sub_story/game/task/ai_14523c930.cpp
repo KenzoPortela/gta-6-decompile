@@ -35,7 +35,7 @@ uint64_t sub_14523c940(struct class_146306c50 *a1, struct s_14523c940_1 *a2, voi
     *(uint64_u *)v3 = 0xff7fffffff7fffff;
     *(uint64_u *)(((char *)(v3)) + 8) = 0xff7fffffff7fffff;
     v4 = a1->f0x98_32;
-    if (v4 == 5) {
+    if (__builtin_expect(!!(v4 == 5), 1)) {
         v5 = a2->f0x0_64 + 576;
     } else {
         if (v4 == 3) {
@@ -62,8 +62,8 @@ L_14523c98e:
     v12 = ((char *)(a3)) + 32;
     *(uint128_t *)v12 = 0;
     v13 = a1->f0x98_32;
-    if (v13 != 1) {
-        if (v13 != 2) {
+    if (__builtin_expect(!!(v13 != 1), 0)) {
+        if (__builtin_expect(!!(v13 != 2), 0)) {
             v14 = v13;
             goto L_b7;
         }
@@ -71,12 +71,12 @@ L_14523c98e:
     } else {
         v14 = a2->f0x0_64 + 576;
     }
-    *(uint128_t *)v12 = *(uint128_t *)v14;
     *(uint8_t *)v11 = 1;
+    *(uint128_t *)v12 = *(uint128_t *)v14;
 L_b7:
     v15 = a1->f0x90_f32;
     v16 = f32_unordered(v15, 1.0f);
-    if (f32_lessgreater(v15, 1.0f) || v16) {
+    if (__builtin_expect(!!(f32_lessgreater(v15, 1.0f) || v16), 0)) {
         v17 = *(uint128_u *)(((char *)((void *)a1)) + 136);
         v18 = v_shuffle32x4(v_shuffle32x4(v17, (uint128_t)as_u32(v15), 0, 1, 4, 3), v17, 0, 1, 2, 4);
         v19 = v_shuffle32x4(v18, v18, 2, 0, 5, 7);

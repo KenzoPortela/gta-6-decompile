@@ -18,7 +18,7 @@ uint128_t sub_141acb940(struct s_141acb940_0 *a1, uint128_t a2, uint128_t a3, ui
 
     v1 = a1->f0x1c_f32;
     v2 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v1 < 0.0f), u128(0xbf800000bf800000, 0xbf800000bf800000), ~(uint128_t)(uint32_t)-(int32_t)(v1 == 0.0f) & 0x3f800000));
-    if (v2 == 0.0f) {
+    if (__builtin_expect(!!(v2 == 0.0f), 0)) {
         v3 = (struct s_141acb940_32 *)a1->f0x0_64;
         v4 = v3->f0x4_f32;
         v5 = *(float_u *)((void *)v3 + ((uint64_t)((uint32_t)a1->f0x8_16 - 1) << 3) + 4);
@@ -32,7 +32,7 @@ uint128_t sub_141acb940(struct s_141acb940_0 *a1, uint128_t a2, uint128_t a3, ui
     if (!(v2 > 0.0f)) {
         return ((uint64_t (*)(FD_ANYARGS))sub_144811f70)(v6, v7, a2, a3);
     }
-    if (as_f32((uint32_t)a2) >= 0.0f) {
+    if (__builtin_expect(!!(as_f32((uint32_t)a2) >= 0.0f), 0)) {
         if (v7 == 0) {
             v8 = 0;
             v9 = 0;

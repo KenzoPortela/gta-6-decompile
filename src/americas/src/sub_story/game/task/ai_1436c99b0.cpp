@@ -75,7 +75,7 @@ uint64_t class_1464947a0::vf47()
 
     v1 = ((char *)((void *)this)) + 2432;
     v2 = sub_1453219e0(((struct s_14025cfe0_0 *)(v1)));
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
         v2 = sub_1436c7000();
         if ((uint8_t)v2 == 0) {
             return sub_14025cfe0(((struct s_14025cfe0_0 *)(v1)));
@@ -118,7 +118,7 @@ int32_t class_1464947a0::vf149()
     }
     v6 = v5->f0xe0_64;
     v7 = (struct s_1436c9b10_35 *)sub_144da6540(v3);
-    if (v7 == NULL) {
+    if (__builtin_expect(!!(v7 == NULL), 1)) {
         v8 = 0;
     } else {
         v9 = (struct s_1436c9b10_36 *)v7->f0x10e8_64;

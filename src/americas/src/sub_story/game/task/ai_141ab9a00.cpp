@@ -8,7 +8,7 @@
 int32_t class_146636ac0::vf28()
 {
     uint64_t v1;
-    uint32_t v2;
+    int32_t v2;
     struct s_141ab9a00_32 *v3;
     struct s_141ab9a50_0 *v4;
 

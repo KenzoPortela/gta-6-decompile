@@ -19,7 +19,7 @@ int32_t sub_142670330(struct s_142670330_0 *a1, void *a2, uint8_t a3)
     uint128_t local_28;
 
     v1 = (struct s_142670330_32 *)a1->f0x110_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 0xffffffff;
     }
     v2 = *(uint128_t *)a2;
@@ -32,7 +32,7 @@ int32_t sub_142670330(struct s_142670330_0 *a1, void *a2, uint8_t a3)
         local_38 = v2;
         v5 = sub_142670530(v3, v4, &local_38, a1);
     }
-    if (v5 == (uint64_t)v4) {
+    if (__builtin_expect(!!(v5 == (uint64_t)v4), 1)) {
         v6 = 0xffffffff;
     } else {
         v6 = (uint32_t)((v5 - (uint64_t)v3) >> 6);
@@ -114,7 +114,7 @@ void *sub_1426704a0(struct s_1426704a0_0 *a1, void *a2, void *a3)
         v13 = (uint32_t)v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7));
         v14 = v_shuffle32x4(v13, v13, 0, 0, 0, 0);
         v15 = (v_fcmp_uge32x4(v14, v8) & u128(0x8000000080000000, 0x8000000080000000)) == 0;
-        if (v15) {
+        if (__builtin_expect(!!(v15), 0)) {
             v8 = v14;
         }
         a1 = v15 ? (struct s_1426704a0_0 *)v1 : a1;

@@ -16,10 +16,10 @@ int32_t sub_143bb9420(struct s_143bb9420_0 *a1)
     struct s_143bb9420_34 *v13;
 
     v1 = a1->f0x28_32;
-    if (v1 != 0x1ffff) {
+    if (__builtin_expect(!!(v1 != 0x1ffff), 1)) {
         v2 = *(ptr_u *)&g_1499aaf40;
         v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
-        if ((v1 ^ v3) > 0x1ffff || (v4 = v2->f0x30_32, (v3 & v4) != v4)) {
+        if (__builtin_expect(!!((v1 ^ v3) > 0x1ffff || (v4 = v2->f0x30_32, (v3 & v4) != v4)), 1)) {
             return 0;
         }
         if (v2->f0x0_64 == 0) {
@@ -27,7 +27,7 @@ int32_t sub_143bb9420(struct s_143bb9420_0 *a1)
         }
     }
     v5 = a1->f0x2c_32;
-    if (v5 != 0x1ffff) {
+    if (__builtin_expect(!!(v5 != 0x1ffff), 1)) {
         v6 = *(ptr_u *)&g_1499ab2b0;
         v7 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)(v5 & 0x1ffff) << 2));
         if ((v5 ^ v7) > 0x1ffff || (v8 = v6->f0x30_32, (v7 & v8) != v8) || v6->f0x0_64 == 0 || a1->f0x0_64 == 0) {

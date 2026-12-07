@@ -11,7 +11,7 @@ void *sub_144ed2720(struct s_144ed2720_0 *a1)
     struct s_144ed2720_32 *v3;
 
     v1 = a1->f0x248_32;
-    if (v1 >= a1->f0x134_32) {
+    if (__builtin_expect(!!(v1 >= a1->f0x134_32), 1)) {
         return NULL;
     }
     v2 = *(uint32_u *)(a1->f0x138_64 + ((uint64_t)v1 << 2));

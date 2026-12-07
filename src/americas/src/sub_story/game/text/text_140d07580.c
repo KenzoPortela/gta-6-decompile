@@ -10,7 +10,7 @@ void *sub_140d07580(void *a1, uint64_t a2, uint64_t a3)
     uint32_t v1;
     struct s_140d07580_32 *v2;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v1 = atomic_add32((uint64_t)&g_146d32de8, 1);
         v2 = (struct s_140d07580_32 *)&g_146d32de0;
     } else {

@@ -10,12 +10,12 @@ uint64_t class_1465ec2c0::vf1()
 
 uint64_t sub_145244c50(uint32_t a1, void *a2)
 {
-    uint32_t v1, v2, v3;
+    int32_t v1, v2, v3;
     uint64_t v4, v5, v6, v7, v8;
     void *v9;
 
     v1 = a1 << 4;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v2 = 0;
@@ -32,7 +32,7 @@ uint64_t sub_145244c50(uint32_t a1, void *a2)
     v4 = (uint64_t)(a1 & 0xfffffff) * 400;
     v5 = (uint64_t)(v2 >> 4) * 400;
     v6 = v5 + (v2 & 0xf) * 24;
-    if (v6 == v4) {
+    if (__builtin_expect(!!(v6 == v4), 1)) {
         return v5;
     }
     v7 = v4 + 16;
@@ -46,7 +46,7 @@ uint64_t sub_145244c50(uint32_t a1, void *a2)
             v5 = v2 + 1;
             for (;;) {
                 if ((uint32_t)v5 >= v1) {
-                    if ((uint32_t)v5 == v1) {
+                    if (__builtin_expect(!!((uint32_t)v5 == v1), 1)) {
                         v5 = v1;
                         break;
                     }

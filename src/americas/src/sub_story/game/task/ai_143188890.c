@@ -11,7 +11,7 @@ void class_1463d2470__vf17(struct class_1463d2470 *self, uint32_t a2)
     uint64_t r11;
     uint64_t v1, v2;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         v1 = 144;
     } else {
         if (a2 != 1) {

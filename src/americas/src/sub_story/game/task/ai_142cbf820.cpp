@@ -79,11 +79,11 @@ uint64_t class_1463683e0::vf19(struct s_14055b390_1 *a2)
         sub_1450422a0(((struct s_140d885d0_0 *)(local_68)));
     }
     v1 = ((uint64_t)(sub_144f013e0(*(uint32_u *)(((char *)(v8)) + 156))));
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return v1;
     }
     v20 = *(uint32_u *)(v1 + 1556);
-    if (v20 == 0) {
+    if (__builtin_expect(!!(v20 == 0), 0)) {
         return v20;
     }
     v21 = (uint64_t)v20 * 1840;
@@ -137,7 +137,7 @@ uint64_t class_1463683e0::vf19(struct s_14055b390_1 *a2)
     v37 = v35;
     do {
         v1 = ((uint64_t)(sub_142cbfb50(v22, v36)));
-        if (v1 != 0 && *(uint8_t *)(v1 + 48) == 3 && v1 != (uint64_t)v9 && v1 != (uint64_t)v8) {
+        if (__builtin_expect(!!(v1 != 0 && *(uint8_t *)(v1 + 48) == 3 && v1 != (uint64_t)v9 && v1 != (uint64_t)v8), 0)) {
             v38 = *(uint64_u *)&g_146df5b88;
             v39 = this->f0xc_32;
             v40 = this->f0x10_32 - v39;

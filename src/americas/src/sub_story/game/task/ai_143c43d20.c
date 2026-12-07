@@ -23,7 +23,7 @@ int8_t sub_143c43d20(uint32_t a1, struct s_143c43d20_1 *a2, uint32_t a3, struct 
         v1 = v1 - 1512;
     }
     v2 = a2->f0xc_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return 0;
     }
     v3 = (struct s_143c43d20_32 *)a2->f0x10_64;

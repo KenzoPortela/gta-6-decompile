@@ -5,7 +5,7 @@
 
 struct s_1458cad30_0 *sub_1458cad30(struct s_1458cad30_0 *a1)
 {
-    a1->f0x0_64 = 0x41a0000041f00000;
     a1->f0x8_32 = 0x41f00000;
+    a1->f0x0_64 = 0x41a0000041f00000;
     return a1;
 }

@@ -53,7 +53,7 @@ uint64_t sub_141895290(struct class_1461fb670 *a1)
     struct s_141895290_39 *v43;
     struct s_141895290_40 *v44;
     struct s_141895290_41 *v45;
-    int16_t v55;
+    uint16_t v55;
     v256_t v58;
     struct s_141895290_42 *v87, *v88;
     uint32_t local_1b0;
@@ -70,19 +70,19 @@ uint64_t sub_141895290(struct class_1461fb670 *a1)
 
     v1 = (struct s_141895290_32 *)a1->f0x20_64;
     v2 = ((uint64_t)(((struct class_146300e48 *)((struct class_146300e48 *)local_168))->ctor_19()));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v2;
     }
     sub_14505b690(((struct class_1465eac40 *)(local_168)), ((void *)(*(uint64_u *)(a1->f0x10_64 + 16))));
     sub_140019da0(*(uint32_u *)(*(uint64_u *)&local_168[8] + 32), &local_1ac);
     v3 = (struct s_141895290_35 *)v1->f0x340_64;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = NULL;
     } else {
         v4 = (struct s_141895290_36 *)class_1462e6510__vf21((struct class_1462e6510 *)v3);
     }
     v2 = ((uint64_t)(sub_1453bc3d0(v3)));
-    if (v2 == 0 || v4 == NULL) {
+    if (__builtin_expect(!!(v2 == 0 || v4 == NULL), 0)) {
         return v2;
     }
     v5 = local_1ac;
@@ -103,7 +103,7 @@ uint64_t sub_141895290(struct class_1461fb670 *a1)
     }
     v9 = v4->f0x1d0_32;
     v10 = (uint32_t)(v8 - v9);
-    if (v8 < v9) {
+    if (__builtin_expect(!!(v8 < v9), 0)) {
         v11 = (void *)(v4->f0x18_64 + 48);
         v12 = v8;
     } else {

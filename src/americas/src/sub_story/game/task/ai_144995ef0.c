@@ -13,14 +13,14 @@ uint64_t sub_144995ef0(struct class_1466c1a00 *a1, uint64_t a2)
     v1 = (void *)a1->f0x20_64;
     v2 = a1->f0x68_32 == 0;
     v3 = (v1 == NULL) | v2;
-    if (v3 != 0) {
-        v4 = (rax & 0xffffffffffffff00) | v2;
-    } else {
+    if (!(v3 != 0)) {
         v4 = VCALL(v1, 48)(v1, v3);
         if ((uint8_t)v4 != 0) {
             v5 = (void *)a1->f0x20_64;
             return VCALL(v5, 126)(v5);
         }
+    } else {
+        v4 = (rax & 0xffffffffffffff00) | v2;
     }
     return v4;
 }

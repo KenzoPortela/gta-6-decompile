@@ -8,7 +8,7 @@ void sub_140794c90(void)
     uint64_t v2, v3, v4;
 
     v1 = *(uint32_u *)&g_14a031824;
-    if (v1 <= 299) {
+    if (__builtin_expect(!!(v1 <= 299), 1)) {
         v2 = (uint64_t)v1 * 368;
         for (;;) {
             *(uint64_u *)(g_14a031828 + v2) = 32;

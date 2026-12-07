@@ -13,7 +13,7 @@ void sub_1436fc4f0(struct s_1436fc4f0_0 *a1, struct s_1436fc4f0_1 *a2)
     *(uint128_t *)((void *)a1 + 2592) = *(uint128_t *)((void *)a2 + 160);
     a1->f0x9d8_32 = a2->f0x58_32;
     v1 = a2->f0x78_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         a1->f0x9f8_32 = v1;
     }
     return;

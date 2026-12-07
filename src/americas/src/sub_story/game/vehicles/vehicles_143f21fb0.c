@@ -10,7 +10,7 @@ uint64_t sub_143f21fb0(struct s_143f21fb0_0 *a1, uint32_t a2, void *a3)
     uint32_t v1;
     void *v2, *v4;
     uint64_t v3, v5;
-    uint8_t v6;
+    int8_t v6;
 
     v1 = a1->f0x12c_32;
     if (v1 != 0) {

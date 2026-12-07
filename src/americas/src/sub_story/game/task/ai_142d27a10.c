@@ -20,7 +20,7 @@ void sub_142d27a10(struct class_14636cb60 *a1, uint32_t a2, uint32_t a3, struct 
     a1->f0x24_32 = a3;
     v2 = a1->f0x38_32;
     v3 = (uint64_t)v2 & 0x1ffff;
-    if (v3 != 0x1ffff) {
+    if (__builtin_expect(!!(v3 != 0x1ffff), 0)) {
         v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
         if (v4 == NULL) {
             v5 = 0;
@@ -43,7 +43,7 @@ void sub_142d27a10(struct class_14636cb60 *a1, uint32_t a2, uint32_t a3, struct 
         }
         a1->f0x38_32 = v8;
     }
-    if (a4 != NULL) {
+    if (__builtin_expect(!!(a4 != NULL), 0)) {
         v12 = 0;
     } else {
         v12 = *(uint128_t *)v1;

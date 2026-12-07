@@ -5,7 +5,7 @@
 
 void sub_142b67370(void *a1, uint128_t a2)
 {
-    if ((int32_t)((uint32_t)a2 & 0x7fffffff) < 2139095040) {
+    if (__builtin_expect(!!((int32_t)((uint32_t)a2 & 0x7fffffff) < 2139095040), 0)) {
         sub_141a8cc00(a1 + 288, a2); return;
     }
     return;

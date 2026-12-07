@@ -95,7 +95,7 @@ int8_t sub_143612f60(void *a1, void *a2)
     float v5, v6;
 
     v1 = *(uint128_t *)a1;
-    if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v1 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7) != 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v1 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7) != 0), 0)) {
         return 1;
     }
     v2 = v_fsub32x4(v1, *(uint128_u *)a2);

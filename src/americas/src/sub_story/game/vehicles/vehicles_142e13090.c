@@ -44,9 +44,9 @@ struct s_142e13090_0 *sub_142e13090(struct s_142e13090_0 *a1, uint64_t a2, void 
     a1->f0x154_32 = v1;
     a1->f0x158_32 = v3;
     a1->f0x15c_64 = 0xbf800000;
+    a1->f0x169_8 = v4;
     a1->f0x164_32 = 0xbf800000;
     a1->f0x168_8 = 0;
-    a1->f0x169_8 = v4;
     a1->f0x16c_32 = 0x3dcccccd;
     a1->f0x170_8 = 0;
     *(uint64_u *)((void *)a1 + 372) = 0;

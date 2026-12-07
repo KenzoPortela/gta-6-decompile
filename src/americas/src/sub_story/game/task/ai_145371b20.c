@@ -36,7 +36,7 @@ void sub_145371b60(struct s_145371b60_0 *a1)
         return;
     }
     if ((a1->f0x603_8 & 1) == 0) {
-        if (a1->f0x604_8 == 1) {
+        if (__builtin_expect(!!(a1->f0x604_8 == 1), 0)) {
             a1->f0x608_32 = *(uint32_u *)&g_14abbef40;
         }
         sub_145371ba0(a1, 0); return;

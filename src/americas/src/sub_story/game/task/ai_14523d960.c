@@ -12,7 +12,7 @@ void sub_14523d970(struct s_14523d970_0 *a1)
     struct s_14523d970_32 *v1;
 
     sub_14523d9d0(a1->f0x1e8_64, a1->f0x208_8);
-    if (a1->f0x221_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x221_8 == 1), 0)) {
         v1 = (struct s_14523d970_32 *)a1->f0x218_64;
         while (v1 != NULL) {
             sub_14523d9d0(v1->f0x1e8_64, v1->f0x208_8);
@@ -27,7 +27,7 @@ void sub_14523d9d0(struct s_14523d9d0_0 *a1, uint8_t a2)
     struct s_14523d9d0_0 *v1;
     uint8_t local_20[16];
 
-    if ((a2 & 1) == 0) {
+    if (__builtin_expect(!!((a2 & 1) == 0), 1)) {
         return;
     }
     *(uint32_u *)local_20 = 4;

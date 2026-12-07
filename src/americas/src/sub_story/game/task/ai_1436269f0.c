@@ -51,8 +51,8 @@ void sub_1436269f0(struct s_1436269f0_0 *a1, void *a2, uint8_t a3)
             ((fn_t)*(uint64_u *)(*(uint64_u *)v1 + v19))(v1, (uint32_t)(int16_t)a1->f0x148_16, local_e8, v19);
             v21 = *(uint128_t *)local_e8;
             v22 = *(uint128_t *)&local_e8[16];
-            v23 = *(uint128_t *)&local_e8[32];
             xmm12 = *(uint128_t *)&local_e8[48];
+            v23 = *(uint128_t *)&local_e8[32];
         L_b6:
             v24 = (uint32_t)v21;
             v25 = (uint32_t)v22;

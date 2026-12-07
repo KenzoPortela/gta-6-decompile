@@ -8,7 +8,7 @@ int8_t sub_143a8cd90(void)
 {
     uint8_t v1;
 
-    if (*(uint8_t *)&g_14aa552d0 != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14aa552d0 != 1), 0)) {
         v1 = 0;
     } else if (*(uint32_u *)&g_1491f9154 != 0) {
         v1 = 1;

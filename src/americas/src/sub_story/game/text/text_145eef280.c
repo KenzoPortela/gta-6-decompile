@@ -5,7 +5,7 @@
 
 int32_t sub_145eef280(struct s_145eef280_0 *a1)
 {
-    uint32_t v1, v2, v3, v4;
+    int32_t v1, v2, v3, v4;
 
     v1 = a1->f0xc_32;
     if (v1 == 3) {

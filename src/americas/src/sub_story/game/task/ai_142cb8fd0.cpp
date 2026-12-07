@@ -12,7 +12,7 @@
 
 void class_146353550::vf11()
 {
-    if (this->f0x68_64 == 0 || this->f0x108_32 == 0) {
+    if (__builtin_expect(!!(this->f0x68_64 == 0 || this->f0x108_32 == 0), 1)) {
         return;
     }
     this->sub_142cb9040(); return;

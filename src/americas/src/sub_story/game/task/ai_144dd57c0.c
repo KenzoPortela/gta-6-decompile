@@ -8,13 +8,13 @@ struct s_144dd57c0_0 *sub_144dd57c0(struct s_144dd57c0_0 *a1, void *a2, uint64_t
     uint64_t v1;
 
     v1 = a5;
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         a1->f0x10_64 = 0;
         a1->f0x0_64 = a3;
         return a1;
     }
     a1->f0x10_64 = (uint64_t)a2;
-    if (v1 == 8) {
+    if (__builtin_expect(!!(v1 == 8), 1)) {
         a1->f0x0_64 = *(uint64_u *)a4;
         return a1;
     }

@@ -15,7 +15,7 @@ void class_146398d60::sub_14572ed30(struct s_1410c1bb0_0 *a2)
         sub_14572ed80(v1, 0);
     }
     this->f0x2b70_64 = (uint64_t)a2;
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_14572ed80(a2, this); return;
     }
     return;
@@ -26,7 +26,7 @@ void sub_14572ed80(struct s_14572ed80_0 *a1, struct class_146398d60 *a2)
     uint32_t v1, v3;
     struct s_14572ed80_32 *v2;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         v1 = 0x1ffff;
     } else {
         v2 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14a02ceb8));

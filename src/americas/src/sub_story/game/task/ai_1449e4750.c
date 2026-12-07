@@ -4,7 +4,7 @@
 
 int32_t sub_1449e4750(uint32_t a1, uint32_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = a1 - 2;
     if (v1 > 26) {

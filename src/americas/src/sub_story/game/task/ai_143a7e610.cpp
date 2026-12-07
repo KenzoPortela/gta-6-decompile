@@ -8,7 +8,7 @@ int32_t class_146526550::vf1(uint32_t a2)
 {
     struct s_143a7e610_32 *v1;
 
-    if (this->f0x28_32 == a2) {
+    if (__builtin_expect(!!(this->f0x28_32 == a2), 0)) {
         v1 = ((struct s_140095b30_0 *)(((char *)((void *)this)) + 32));
     } else if (this->f0x45d8_32 == a2) {
         v1 = ((struct s_140095b30_0 *)(((char *)((void *)this)) + 0x45d0));

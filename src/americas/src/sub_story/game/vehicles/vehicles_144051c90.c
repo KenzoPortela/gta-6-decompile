@@ -55,7 +55,7 @@ struct s_145af7500_0 *sub_144051d60(void)
     struct s_145af7500_0 *v1;
 
     v1 = (struct s_145af7500_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(296, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_145af7500(v1);
     }
     return v1;
@@ -63,7 +63,7 @@ struct s_145af7500_0 *sub_144051d60(void)
 
 void sub_144051d90(uint64_t a1, struct s_145af7500_0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_145af7500(a2); return;
     }
     return;

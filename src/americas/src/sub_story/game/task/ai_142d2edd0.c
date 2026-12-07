@@ -12,7 +12,7 @@ int8_t sub_142d2edd0(uint64_t a1, void *a2)
     uint8_t v8;
 
     v1 = *(uint32_u *)a2;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return 0;
     }
     v2 = *(ptr_u *)&g_149df7ab0;
@@ -26,7 +26,7 @@ int8_t sub_142d2edd0(uint64_t a1, void *a2)
         v7 = v6 + v3 * v2->f0x8_32;
         if (*(int32_u *)(v7 + 136) >= 1) {
             v8 = 1;
-            if (*(uint32_u *)(v7 + 100) == 3) {
+            if (__builtin_expect(!!(*(uint32_u *)(v7 + 100) == 3), 1)) {
                 return v8;
             }
         }

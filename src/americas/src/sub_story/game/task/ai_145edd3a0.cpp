@@ -10,7 +10,7 @@ int8_t class_146416900::vf32(uint32_t a2, void *a3)
     uint64_t v3;
 
     v1 = 1;
-    if (a2 == 1) {
+    if (__builtin_expect(!!(a2 == 1), 1)) {
         return v1;
     }
     v2 = this->f0xd0_32 & 0x1fc0000;

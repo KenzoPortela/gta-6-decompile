@@ -10,7 +10,7 @@ void *sub_1452eb880(struct s_1452eb880_0 *a1, uint32_t a2)
     uint8_t v2;
 
     v1 = a2 - 30;
-    if (v1 > 21) {
+    if (__builtin_expect(!!(v1 > 21), 0)) {
         return sub_143cfd770(a1->f0x94_32, a1->f0x98_64, a2);
     }
     v2 = *(uint8_t *)((void *)a1 + v1 + 200);

@@ -23,8 +23,8 @@ void sub_1450b8130(struct s_1450b8130_0 *a1)
         if ((v2->f0x10_8 & 2) != 0) goto continue_b5;
         local_48 = a1->f0x8_64;
         v4 = *(ptr_u *)(v2->f0x0_64 + 8);
-        v5 = v4->f0x14_8;
         *(ptr_u *)local_40 = &local_48;
+        v5 = v4->f0x14_8;
         *(uint32_u *)&local_40[8] = ((uint32_t)(v5 != 12) << 16) | 0xc001a;
         v6 = (struct s_1450b8130_35 *)v4->f0x30_64;
         while (v6 != NULL) {

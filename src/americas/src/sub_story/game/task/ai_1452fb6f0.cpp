@@ -28,8 +28,8 @@ int8_t class_1463249b0::vf13(void *a2, void *a3)
     v15 = v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7));
     v16 = v_fadd32x4(v_shuffle32x4(v15, v15, 0, 2, 4, 6), v_shuffle32x4(v15, v15, 1, 3, 5, 7));
     v17 = this->f0x30_f32;
-    if (!(as_f32((uint32_t)v16) > v17 * v17)) {
-        if (v10 > 1.0f) {
+    if (__builtin_expect(!!(!(as_f32((uint32_t)v16) > v17 * v17)), 1)) {
+        if (__builtin_expect(!!(v10 > 1.0f), 0)) {
             v18 = (uint128_t)as_u32(v10 + -1.0f);
             v11 = v_shuffle32x4(v18, v18, 0, 0, 0, 0);
         } else if (!(0.0f > v10)) {

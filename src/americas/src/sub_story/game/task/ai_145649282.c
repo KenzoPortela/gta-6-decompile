@@ -14,13 +14,13 @@ uint64_t sub_145649282(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, u
     v1 = a6;
     v2 = (void *)a5;
     v3 = a4 >> 4;
-    if (a4 << 60 != 0) {
+    if (__builtin_expect(!!(a4 << 60 != 0), 0)) {
         v3 = v3 + 1;
     }
     v4 = v3 / 6;
     v5 = v3 % 6;
     v6 = *(uint128_u *)a3;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         v7 = a2 - 96;
         for (;;) {
             v8 = a1 + 16;
@@ -45,7 +45,7 @@ uint64_t sub_145649282(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, u
             v27 = aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(*(uint128_u *)v10 ^ v13, v14), v15), v16), v17), v18), v19), v20), v21), v22);
             v28 = aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(*(uint128_u *)v11 ^ v13, v14), v15), v16), v17), v18), v19), v20), v21), v22);
             v29 = aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(*(uint128_u *)v12 ^ v13, v14), v15), v16), v17), v18), v19), v20), v21), v22);
-            if (v1 < 12) {
+            if (__builtin_expect(!!(v1 < 12), 1)) {
                 v30 = *(uint128_t *)v23;
                 goto continue_b7;
             }
@@ -86,7 +86,7 @@ uint64_t sub_145649282(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, u
             *(uint128_u *)(v7 + 160) = v41;
             *(uint128_u *)(v7 + 176) = v42;
             a1 = a1 + 96;
-            if (v4 != 1) {
+            if (__builtin_expect(!!(v4 != 1), 1)) {
                 v7 = v36;
                 v6 = v37;
                 v4 = v4 - 1;

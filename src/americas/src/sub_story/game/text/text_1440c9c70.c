@@ -11,7 +11,7 @@ int8_t sub_1440c9c70(struct s_1440c9c70_0 *a1, uint32_t a2, struct s_1440c9c70_2
     struct s_1440c9c70_32 *v2;
     uint64_t v3;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return 0;
     }
     v1 = a1->f0x99c_32;

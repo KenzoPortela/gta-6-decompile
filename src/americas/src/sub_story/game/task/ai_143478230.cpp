@@ -75,8 +75,8 @@ struct class_14640e9f0 *class_14640e9f0::vf4()
         if (v2 == v5) {
             v7 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
             v8 = v1->f0x28_64 + v3;
-            *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
+            *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             if (v9 == NULL) break;
             v10 = ((struct class_14640e9f0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
@@ -104,16 +104,16 @@ int32_t class_14640e9f0::vf27(int32_t a2, uint32_t a3)
         v2 = 0;
     } else {
         v3 = (struct s_143478470_1 *)this->f0x10_64;
-        if (a2 == 1) {
-            if (a3 == 2) {
+        if (__builtin_expect(!!(a2 == 1), 0)) {
+            if (__builtin_expect(!!(a3 == 2), 0)) {
                 v1 = 0;
                 this->f0xc4_8 = this->f0xc4_8 | 0x20;
                 return v1;
             }
-            if (a3 == 1) {
+            if (__builtin_expect(!!(a3 == 1), 0)) {
                 return sub_143478660(this, v3);
             }
-            if (a3 == 0) {
+            if (__builtin_expect(!!(a3 == 0), 0)) {
                 return sub_1434785c0(this);
             }
             v2 = 0;
@@ -222,10 +222,10 @@ int32_t sub_143478570(struct class_14640e9f0 *a1)
 
     sub_144ecf9d0(((struct class_1463ca1c0 *)(a1)));
     v1 = (uint32_t)sub_140255b50(a1->f0x1e0_32);
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 0)) {
         v2 = 1;
     } else {
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 1)) {
             sub_14546c910(((struct class_1463ca1c0 *)(a1)), 1);
         }
         v2 = 0;
@@ -248,7 +248,7 @@ int32_t sub_1434785c0(struct class_14640e9f0 *a1)
         sub_144ecf9b0();
         return v2;
     }
-    if ((uint8_t)sub_143478730(a1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_143478730(a1) == 0), 0)) {
         v2 = 1;
     } else {
         ((struct class_1466dfa90 *)((struct class_1466dfa90 *)local_338))->ctor(v1);
@@ -313,7 +313,7 @@ int8_t sub_143478730(struct class_14640e9f0 *a1)
 
     __chkstk();
     *(uint32_u *)&local_3048[12288] = 0;
-    if ((uint32_t)sub_143a8fbf0(a1->f0x1e0_32, ((struct s_140d2c320_1 *)(local_3048))) != 0) {
+    if (__builtin_expect(!!((uint32_t)sub_143a8fbf0(a1->f0x1e0_32, ((struct s_140d2c320_1 *)(local_3048))) != 0), 0)) {
         v1 = 0;
     } else {
         v2 = (struct s_143478730_32 *)sub_1443b9fb0(a1);

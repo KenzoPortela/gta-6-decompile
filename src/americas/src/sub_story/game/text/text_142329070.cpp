@@ -59,7 +59,7 @@ int32_t class_1461ba700::sub_142329110(void *a2, uint8_t a3)
     uint64_t local_38;
     uint8_t local_30[8];
 
-    if ((a3 & 8) != 0) {
+    if (__builtin_expect(!!((a3 & 8) != 0), 0)) {
         sub_1407cc710(&local_38);
         v1 = ((struct s_14230bbe0_32 *)(*(ptr_u *)&g_14999abe0));
         sub_14402d560(&local_3c, a2, 0);

@@ -12,7 +12,7 @@ void sub_143f30760(struct s_143f30760_0 *a1, struct s_143f30760_1 *a2, void *a3)
 
     v1 = atomic_add16((uint64_t)&a1->f0x3950_16, 1);
     v2 = (uint32_t)((rax & 0xffffffffffff0000) | v1) + 1;
-    if (v2 > 460) {
+    if (__builtin_expect(!!(v2 > 460), 0)) {
         v3 = atomic_add16((uint64_t)&a1->f0x3950_16, 0xffff);
         return;
     }

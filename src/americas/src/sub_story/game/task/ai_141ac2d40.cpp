@@ -35,7 +35,7 @@ int8_t sub_141ac2db0(struct s_141ac2db0_0 *a1)
     uint32_t v2;
     uint16_t v3;
 
-    if ((int32_t)a1->f0x11a0_32 < 1) {
+    if (__builtin_expect(!!((int32_t)a1->f0x11a0_32 < 1), 0)) {
         v1 = 1;
     } else if ((a1->f0x11cb_8 & 2) == 0) {
         v1 = 0;

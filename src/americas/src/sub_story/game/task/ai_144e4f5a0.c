@@ -62,7 +62,7 @@ void *sub_144e4f5a0(void *a1, struct s_144e4f5a0_1 *a2, struct s_144e4f5a0_2 *a3
         do {
             v16 = *(uint16_u *)(*(uint64_u *)v14 + (v15 << 1));
             v7 = (struct s_144e4f5a0_34 *)sub_144e4f780(*(uint32_u *)(*(uint64_u *)v11 + (v15 << 2)));
-            if (v7 == NULL) {
+            if (__builtin_expect(!!(v7 == NULL), 0)) {
                 v7 = (struct s_144e4f5a0_34 *)__clobbered_rcx;
             } else {
                 sub_144e4f790(v7, v9);
@@ -108,7 +108,7 @@ uint64_t sub_144e4f7c0(uint32_t a1)
 
     if (a1 != -1) {
         v1 = (uint16_t)a1;
-        if (((*(uint32_u *)(*(uint64_u *)&g_147c17778 + (v1 << 2)) ^ a1) & 0xff0000) == 0) {
+        if (__builtin_expect(!!(((*(uint32_u *)(*(uint64_u *)&g_147c17778 + (v1 << 2)) ^ a1) & 0xff0000) == 0), 1)) {
             return *(uint64_u *)(*(uint64_u *)&g_147c177a8 + (v1 << 3));
         }
     }

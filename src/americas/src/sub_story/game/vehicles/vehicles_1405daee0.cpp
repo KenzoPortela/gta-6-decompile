@@ -25,7 +25,7 @@ int32_t sub_1405daf30(struct s_1405daf30_0 *a1, uint64_t a2, float a3)
     if (a1->f0x20_8 == 0) {
         a1->f0x1c_32 = as_u32(a3);
         v2 = a1->f0x10_16;
-        if ((uint16_t)a2 != (uint16_t)v2) {
+        if (__builtin_expect(!!((uint16_t)a2 != (uint16_t)v2), 0)) {
             VCALL(a1, 4)(a1, a2, (uint32_t)v2);
         } else {
             v1 = 0;
@@ -38,10 +38,10 @@ int32_t sub_1405daf70(uint64_t a1, float a2)
 {
     uint32_t v1;
 
-    if (a2 >= 0.66f) {
+    if (__builtin_expect(!!(a2 >= 0.66f), 0)) {
         return 3;
     }
-    if (a2 >= 0.33f) {
+    if (__builtin_expect(!!(a2 >= 0.33f), 0)) {
         return 2;
     }
     if (a2 > 0.0f) {
@@ -57,7 +57,7 @@ float sub_1405dafb0(void *a1, uint16_t a2)
     uint64_t v1, v3;
     uint32_t v2;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = (uint32_t)a2 << 4;
         v2 = 0;
         v3 = 0;

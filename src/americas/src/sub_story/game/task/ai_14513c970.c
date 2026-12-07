@@ -4,7 +4,7 @@
 
 void *sub_14513c970(uint32_t a1, void *a2, uint64_t a3)
 {
-    uint32_t v1, v3, v4, v7, v9, v10, v11, v12;
+    int32_t v1, v3, v4, v7, v9, v10, v11, v12;
     uint128_t v2, v6;
     void *v5, *v8;
 

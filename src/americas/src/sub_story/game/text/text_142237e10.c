@@ -11,7 +11,7 @@ int32_t sub_142237e10(struct s_142237e10_0 *a1, uint8_t a2)
 
     if (a2 == 0) {
         v1 = a1->f0xc0_64;
-        if (!((v1 >> 22) & 1)) {
+        if (__builtin_expect(!!(!((v1 >> 22) & 1)), 0)) {
             return sub_144f2aa40(v1);
         }
     }

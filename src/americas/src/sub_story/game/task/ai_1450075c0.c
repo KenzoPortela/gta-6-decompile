@@ -13,7 +13,7 @@ int32_t sub_1450075c0(uint32_t a1)
     struct s_1450075c0_32 *v2;
 
     v1 = a1 & 0x1ffff;
-    if (v1 != 0x1ffff) {
+    if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
         v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((a1 >> 17) & 0x1f) << 3));
         if (v2 != NULL) {
             v3 = v2->f0x30_32;
@@ -35,7 +35,7 @@ int32_t sub_145007630(struct s_145007630_0 *a1)
         rsi = 0;
         return rsi;
     }
-    if (!(((uint32_t)28 >> (a1->f0x30_32 & 0x1f)) & 1)) {
+    if (__builtin_expect(!!(!(((uint32_t)28 >> (a1->f0x30_32 & 0x1f)) & 1)), 0)) {
         rsi = 0;
         return rsi;
     }
@@ -48,7 +48,7 @@ int32_t sub_145007630(struct s_145007630_0 *a1)
     if ((v1->f0x1d_8 & 2) != 0) {
         return rsi;
     }
-    if (v1->f0x156_8 == 1) {
+    if (__builtin_expect(!!(v1->f0x156_8 == 1), 0)) {
         ((__regs_t (*)(FD_ANYARGS))sub_144ee9db0)(v1->f0x20_64, 28,   &v2);
         v3 = f32_unordered(as_f32((uint32_t)v2), 1.0f);
         if (f32_lessgreater(as_f32((uint32_t)v2), 1.0f) || v3) {
@@ -65,7 +65,7 @@ uint64_t sub_1450076b0(uint32_t a1, uint32_t a2)
     struct s_1450076b0_33 *v2;
 
     v1 = (struct s_1450076b0_32 *)sub_144de6230(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     while (!((a2 >> (v1->f0x30_32 & 0x1f)) & 1)) {

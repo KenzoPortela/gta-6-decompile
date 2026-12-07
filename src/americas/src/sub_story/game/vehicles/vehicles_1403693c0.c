@@ -15,8 +15,8 @@ void sub_1403693c0(struct s_1403693c0_0 *a1, uint32_t a2, void *a3)
     struct s_1403693c0_34 *v8;
 
     if (a2 != 0x1ffff) {
-        v1 = *(ptr_u *)&g_14abbe2e8;
         v2 = a2 & 0x1ffff;
+        v1 = *(ptr_u *)&g_14abbe2e8;
         v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));
         if ((~v3 & v1->f0x30_32) == 0 && (v3 & 0x7fe0000) == (a2 & 0xfffe0000)) {
             v4 = (void *)v1->f0x0_64;

@@ -16,7 +16,7 @@ uint64_t sub_14582aa20(struct s_14582aa20_0 *a1, uint32_t a2, uint64_t a3)
     uint64_t v3, v4;
 
     v1 = a1->f0x12c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x130_64;
         v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         for (;;) {

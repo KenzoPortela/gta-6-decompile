@@ -12,7 +12,7 @@ void sub_1452569d0(struct s_1452569d0_0 *a1, uint32_t a2)
     uint128_t v14;
 
     v1 = a2 & 0x3fffff;
-    if (v1 == 0x3fffff) {
+    if (__builtin_expect(!!(v1 == 0x3fffff), 1)) {
         return;
     }
     v2 = a1->f0x0_32;
@@ -40,7 +40,7 @@ void sub_1452569d0(struct s_1452569d0_0 *a1, uint32_t a2)
             v16 = (uint16_t)v15;
             do {
                 v17 = *(uint32_u *)(v13 + ((uint64_t)ctz32(v16) << 3) + 16) & 0x3fffff;
-                if (v17 != 0x3fffff && v1 == v17) {
+                if (__builtin_expect(!!(v17 != 0x3fffff && v1 == v17), 1)) {
                     return;
                 }
                 v18 = (v16 - 1) & v16;

@@ -163,7 +163,7 @@ int32_t sub_14285d220(struct s_14285d220_0 *a1, uint8_t a2)
     uint32_t local_3c;
     uint8_t local_38[16];
 
-    if (((a1->f0xe8_32 >> 18) & 0xf) - 1 > 4) {
+    if (__builtin_expect(!!(((a1->f0xe8_32 >> 18) & 0xf) - 1 > 4), 1)) {
         return 0;
     }
     if ((uint8_t)sub_144ead9e0(*(uint32_u *)(a1->f0x20_64 + 612)) == 0) {
@@ -315,8 +315,8 @@ void sub_14285d4f0(void *a1, void *a2, struct s_14285d4f0_2 *a3)
             v10 = (uint32_t)v6;
             v11 = a3->f0x10_64;
             if (v11 < v10) continue;
-            v3 = a3->f0x8_64;
             v8 = v10 | (v8 << ((v7 - 1) & 0x3f) << 1);
+            v3 = a3->f0x8_64;
             v9 = (v9 << ((uint8_t)(v3 - 1) & 0x3f) << 1) | v11;
             if (v9 < v2) {
                 v7 = v3;

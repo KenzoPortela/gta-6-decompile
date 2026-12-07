@@ -7,7 +7,7 @@
 
 int32_t class_1466d2250::vf7(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5)
 {
-    uint64_t v1;
+    int64_t v1;
     struct s_1450bbc20_32 *v2;
     uint128_t v3, v4;
     float v5;

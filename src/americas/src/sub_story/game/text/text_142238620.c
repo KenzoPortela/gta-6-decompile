@@ -20,7 +20,7 @@ int32_t sub_142238620(void *a1, struct s_142238620_1 *a2, struct s_142238620_2 *
 
     v1 = a5;
     v2 = (rsi & 0xffffffffffffff00) | 1;
-    if (v1 <= -1) {
+    if (__builtin_expect(!!(v1 <= -1), 1)) {
         return v2;
     }
     v3 = *(ptr_u *)(a1 + ((uint64_t)(uint32_t)v1 << 3));

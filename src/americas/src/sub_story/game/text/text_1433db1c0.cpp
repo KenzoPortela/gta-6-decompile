@@ -210,8 +210,8 @@ struct class_1463fec30 *class_1463fec30::ctor_2(struct class_1463fec30 *a2, uint
     }
     v1 = a2->f0xc_32;
     if (v1 != 0) {
-        v2 = (void *)a2->f0x10_64;
         v3 = (uint64_t)v1 << 3;
+        v2 = (void *)a2->f0x10_64;
         v4 = (void *)sub_144d9c140(4, v3);
         self->f0x10_64 = (uint64_t)v4;
         if (v4 == NULL) {
@@ -233,8 +233,8 @@ struct s_1433db580_0 *sub_1433db580(struct s_1433db580_0 *a1, struct class_1463f
     *(uint128_u *)a1 = 0;
     v1 = a2->f0xc_32;
     if (v1 != 0) {
-        v2 = (void *)a2->f0x10_64;
         v3 = (uint64_t)v1 << 3;
+        v2 = (void *)a2->f0x10_64;
         v4 = (void *)sub_144d9c140(4, v3);
         a1->f0x8_64 = (uint64_t)v4;
         if (v4 == NULL) {

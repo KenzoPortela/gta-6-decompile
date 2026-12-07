@@ -44,7 +44,7 @@ struct s_140014c20_0 *class_1463b4410::vf6(struct s_140014c20_0 *a2, struct s_14
     }
     v6 = *(uint128_t *)(((char *)((void *)a3)) + 112);
     v7 = *(uint128_t *)(((char *)(a4)) + 48);
-    if ((v5 & 8) != 0) {
+    if (__builtin_expect(!!((v5 & 8) != 0), 1)) {
         v8 = v_fmuladd32x4(v_fneg32x4(v_shuffle32x4((uint128_t)as_u32(v2), (uint128_t)as_u32(v2), 0, 0, 0, 0)), *(uint128_u *)(((char *)(a4)) + 16), v7);
     } else {
         local_118 = v6;

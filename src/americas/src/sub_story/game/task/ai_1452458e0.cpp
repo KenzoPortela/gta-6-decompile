@@ -32,7 +32,7 @@ uint64_t sub_1452458f0(uint32_t a1, void *a2)
     v4 = (uint64_t)(a1 & 0xfffffff) * 400;
     v5 = (uint64_t)(v2 >> 4) * 400;
     v6 = v5 + (v2 & 0xf) * 24;
-    if (v6 == v4) {
+    if (__builtin_expect(!!(v6 == v4), 1)) {
         return v5;
     }
     v7 = v4 + 16;
@@ -40,12 +40,12 @@ uint64_t sub_1452458f0(uint32_t a1, void *a2)
     for (;;) {
         v9 = *(ptr_u *)(((char *)(a2)) + v8 + 16);
         VCALL(v9, 1)(v9);
-        if (v2 == v1) {
+        if (__builtin_expect(!!(v2 == v1), 0)) {
             v5 = v1;
         } else {
             v5 = v2 + 1;
             for (;;) {
-                if ((uint32_t)v5 >= v1) {
+                if (__builtin_expect(!!((uint32_t)v5 >= v1), 0)) {
                     if ((uint32_t)v5 == v1) {
                         v5 = v1;
                         break;

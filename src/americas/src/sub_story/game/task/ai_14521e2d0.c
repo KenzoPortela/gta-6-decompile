@@ -11,7 +11,7 @@ void sub_14521e2d0(struct s_14521e2d0_0 *a1)
     uint128_t v7, v9, v10, v11, v12, v13, v14, v15, v16, v18, v19, v20, v21, v22;
 
     v1 = a1->f0x270_8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = (void *)a1 + 32;

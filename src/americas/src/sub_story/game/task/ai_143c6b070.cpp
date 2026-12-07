@@ -179,13 +179,13 @@ int32_t class_146538b00::vf27(uint32_t a2, uint32_t a3)
 {
     uint32_t v1;
 
-    if ((int32_t)a2 >= 0) {
+    if (__builtin_expect(!!((int32_t)a2 >= 0), 1)) {
         if (a2 > 4) {
             return 1;
         }
         switch ((uint64_t)a2) {
         case 0:
-            if (a3 == 1) {
+            if (__builtin_expect(!!(a3 == 1), 1)) {
                 sub_143c6b5a0(this);
                 return 0;
             }
@@ -197,12 +197,12 @@ int32_t class_146538b00::vf27(uint32_t a2, uint32_t a3)
             }
             break;
         case 2:
-            if (a3 == 2) {
+            if (__builtin_expect(!!(a3 == 2), 0)) {
                 v1 = 0;
                 this->f0xc4_8 = this->f0xc4_8 | 0x20;
                 return v1;
             }
-            if (a3 == 1) {
+            if (__builtin_expect(!!(a3 == 1), 0)) {
                 sub_143c6b7e0(this);
                 return 0;
             }
@@ -221,7 +221,7 @@ int32_t class_146538b00::vf27(uint32_t a2, uint32_t a3)
                 sub_143c6ba50(this);
                 return 0;
             }
-            if (a3 != 0) {
+            if (__builtin_expect(!!(a3 != 0), 0)) {
                 return 0;
             }
             sub_143c6b8d0(this);
@@ -472,7 +472,7 @@ void sub_143c6b8d0(struct class_146538b00 *a1)
     uint64_t v4, v14;
     struct s_143c6b8d0_34 *v6;
     void *v9, *v10;
-    uint8_t v11;
+    int8_t v11;
     struct s_143c6b8d0_35 *v12;
     uint8_t local_1e8[228];
     uint8_t local_c8[20];
@@ -594,8 +594,8 @@ void sub_143c6baf0(struct class_146538b00 *a1, struct class_1461bf888 *a2)
         ((struct class_1461bf888 *)(a2))->ctor_5(); return;
     }
     v3 = ((char *)((void *)a1)) + 304;
-    *(uint64_u *)local_828 = 0x3f00000000000000;
     *(uint64_u *)&local_828[8] = 0;
+    *(uint64_u *)local_828 = 0x3f00000000000000;
     sub_1405c2db0(v1, ((struct s_140341340_1 *)(local_828)), ((struct class_1464029b0 *)(v3)), 1);
     sub_144fa06a0(((struct s_1401013c0_1 *)(sub_144edcb00(v3))), local_838);
     ((struct class_1466e1680 *)((struct class_1466e1680 *)&local_818))->ctor(((struct s_140007b80_0 *)(local_828)), local_838);

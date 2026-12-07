@@ -47,7 +47,7 @@ uint64_t class_1464ec960::vf1(void *a2)
     uint32_t v4;
 
     v1 = (struct s_143739b00_32 *)VCALL(a2, 2)(a2);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v1 = (struct s_143739b00_32 *)VCALL(a2, 2)(a2);
         if (v1->f0x2ab0_64 != 0) {
             v2 = *(ptr_u *)(VCALL(a2, 2)(a2)   + 0x2ab0);

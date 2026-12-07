@@ -10,7 +10,7 @@ void *sub_1452ec110(void *a1, uint16_t a2, uint64_t a3)
     uint32_t v4, v6, v7;
     struct s_1452ec110_32 *v5;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         v1 = NULL;
     } else {
         v2 = a1 + 88;

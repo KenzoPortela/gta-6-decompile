@@ -11,7 +11,7 @@ int8_t class_1466185b0__vf4(uint64_t a1, struct s_1420e1450_1 *a2)
     v1 = (void *)a2->f0x50_64;
     if (v1 != NULL) {
         v2 = VCALL(v1, 27)(v1);
-        if ((uint8_t)v2 != 0) {
+        if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
             return 1;
         }
     }

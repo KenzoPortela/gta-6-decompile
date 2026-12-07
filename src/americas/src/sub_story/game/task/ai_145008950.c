@@ -43,7 +43,7 @@ int8_t sub_145008a20(struct s_145008a20_0 *a1, uint8_t a2)
 {
     int32_t v1;
     uint8_t v2, v3;
-    uint64_t v4;
+    int64_t v4;
     void *v5;
     bool v6;
 

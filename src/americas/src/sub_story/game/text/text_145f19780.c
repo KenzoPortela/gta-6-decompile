@@ -10,8 +10,8 @@ void sub_145f19780(struct s_145f19780_0 *a1)
     struct s_145f19780_33 *v2, *v4;
     uint64_t v3;
 
-    v1 = (struct s_145f19780_32 *)a1->f0x10_64;
     v2 = (struct s_145f19780_33 *)a1->f0x38_64;
+    v1 = (struct s_145f19780_32 *)a1->f0x10_64;
     *(ptr_u *)(a1->f0x8_64 + 16) = v1;
     v1->f0x8_64 = a1->f0x8_64;
     *(uint128_u *)&a1->f0x8_64 = v_eq32x4(xmm0, xmm0);

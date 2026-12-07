@@ -10,7 +10,7 @@ int8_t class_1463ac8c0::vf4()
     uint8_t v1;
     void *v2;
 
-    if (*(uint8_t *)&g_1498f8088 != 1 || *(uint32_u *)&g_1498f8054 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_1498f8088 != 1 || *(uint32_u *)&g_1498f8054 == 0), 1)) {
         v1 = 0;
     } else {
         v2 = *(ptr_u *)&g_1498f8058;

@@ -167,7 +167,7 @@ void sub_142cbb750(struct s_142cbb750_0 *a1)
                 v39 = *(ptr_u *)v38;
                 v40 = v37 + 8;
                 v41 = *(uint32_u *)v40;
-                if (v41 != 0) {
+                if (__builtin_expect(!!(v41 != 0), 0)) {
                     local_68 = v35;
                     local_70 = (uint64_t)v37;
                     v42 = (uint64_t)v41 * 400 + (uint64_t)v39;
@@ -247,7 +247,7 @@ void sub_142cbb750(struct s_142cbb750_0 *a1)
                     v39 = *(ptr_u *)v38;
                 }
                 *(uint32_u *)(v37 + 12) = 0;
-                if (v39 != NULL) {
+                if (__builtin_expect(!!(v39 != NULL), 0)) {
                     sub_144d9c130(v39);
                 }
                 *(uint32_u *)v40 = 0;

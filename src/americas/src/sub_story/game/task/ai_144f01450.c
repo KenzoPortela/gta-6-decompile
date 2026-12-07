@@ -14,7 +14,7 @@ void *sub_144f01450(struct s_144f01450_0 *a1)
     } else {
         v2 = 0;
     }
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v1 = (void *)a1->f0x110_64;
     }
     return v1;

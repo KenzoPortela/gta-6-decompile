@@ -56,7 +56,7 @@ void sub_1414ea370(struct class_1463fc300 *a1)
     v1 = (struct s_1414ea370_32 *)a1->f0x10_64;
     sub_145071840(local_4d8);
     v2 = sub_144e23bb0(v1->f0x9c_32);
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         *(uint128_t *)local_2a8 = 0;
         if ((uint8_t)sub_1414ea620(v2 + 112, local_2a8) != 0) {
             v3 = *(uint128_t *)((void *)v1 + 112);
@@ -76,7 +76,7 @@ void sub_1414ea370(struct class_1463fc300 *a1)
         }
     }
     v10 = (uint64_t)a1 + 512;
-    if ((uint8_t)sub_145311e80(v10) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145311e80(v10) == 0), 0)) {
         v11 = (uint64_t)a1 + 592;
         v10 = (uint8_t)sub_145311e80(v11) != 0 ? v11 : (uint64_t)local_4d8;
     }
@@ -123,7 +123,7 @@ int8_t sub_1414ea620(struct s_1414ea620_0 *a1, void *a2)
     uint8_t local_28[24];
 
     v1 = a1->f0xa4_32;
-    if (v1 == 4) {
+    if (__builtin_expect(!!(v1 == 4), 0)) {
         *(uint128_t *)local_58 = 0;
         *(uint64_u *)&local_58[16] = 0;
         if ((uint8_t)sub_140ecdbe0(a1, local_58) == 0) {
@@ -133,7 +133,7 @@ int8_t sub_1414ea620(struct s_1414ea620_0 *a1, void *a2)
         sub_144dc3790(&local_38, local_28);
         sub_1414ea6b0(local_58, local_28, 2.5f, a2);
     } else {
-        if (v1 != 6) {
+        if (__builtin_expect(!!(v1 != 6), 1)) {
             return 0;
         }
         *(uint128_t *)a2 = *(uint128_t *)((void *)a1 + 176);
@@ -157,14 +157,14 @@ int32_t sub_1414ea6b0(struct s_1414ea6b0_0 *a1, void *a2, uint128_t a3, void *a4
     uint8_t local_38[16];
 
     v1 = (struct s_1453110b0_0 *)a1->f0x0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (uint32_t)a3;
         local_48 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);
         local_58 = *(uint128_t *)a2;
         v3 = sub_1453110b0(v1, &local_58, &local_48, a4, local_38, local_6c, 0, 0xffffffff, 0, 0, 0, 0, 0, 0);
     } else {
         v4 = (void *)a1->f0x8_64;
-        if (v4 != NULL) {
+        if (__builtin_expect(!!(v4 != NULL), 1)) {
             local_68 = *(uint128_t *)a2;
             v3 = sub_1414ea850(v4, &local_68, a3, a4);
             return v3;

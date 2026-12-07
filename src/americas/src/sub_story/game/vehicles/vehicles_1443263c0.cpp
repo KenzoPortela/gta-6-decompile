@@ -18,7 +18,7 @@ struct class_1465c5350 *class_1465d2e10__vf4(uint64_t a1, uint64_t a2)
     struct s_1443263c0_32 *v1;
     uint64_t v2, v3, v4, v5, v8;
     bool v6;
-    uint32_t v7;
+    int32_t v7;
     void *v9;
     struct class_1465c5350 *v10;
 

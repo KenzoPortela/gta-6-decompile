@@ -6,7 +6,7 @@
 void sub_1437758f0(struct s_1437758f0_0 *a1, float a2, void *a3)
 {
     uint64_t rax;
-    uint8_t v1, v2, v3, v4, v5, v6, v7, v8, v11, v12, v13, v14, v15;
+    int8_t v1, v2, v3, v4, v5, v6, v7, v8, v11, v12, v13, v14, v15;
     float v9;
     uint32_t v10, v16;
     uint8_t local_48[8];

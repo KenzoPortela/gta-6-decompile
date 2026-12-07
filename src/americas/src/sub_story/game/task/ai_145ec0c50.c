@@ -12,7 +12,7 @@ int8_t sub_145ec0c50(struct s_145ec0c50_0 *a1, void *a2)
 
     for (;;) {
     continue_145ec0c51:
-        if (a1->f0x4_32 != a1->f0x8_32) {
+        if (__builtin_expect(!!(a1->f0x4_32 != a1->f0x8_32), 1)) {
             v1 = a1->f0x0_32;
             v2 = v1 - 1;
             for (;;) {

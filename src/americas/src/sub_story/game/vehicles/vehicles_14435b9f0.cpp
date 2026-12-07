@@ -6,7 +6,7 @@
 
 void sub_14435b9f0(uint64_t a1, struct class_1465e2430 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1465e2430 *)(a2))->ctor(0); return;
     }
     return;

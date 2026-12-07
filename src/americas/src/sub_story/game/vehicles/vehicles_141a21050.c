@@ -18,7 +18,7 @@ int8_t sub_141a21050(struct s_141a21120_0 *a1, struct s_141a21050_1 *a2, struct 
     struct s_141a21180_1 *v8;
 
     v1 = a2->f0x14_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return 1;
     }
     if (a3 == NULL) {
@@ -38,14 +38,14 @@ int8_t sub_141a21050(struct s_141a21120_0 *a1, struct s_141a21050_1 *a2, struct 
     for (;;) {
         v8 = (struct s_141a21180_1 *)sub_141a21100(a2->f0x14_32, a2->f0x18_64, v7);
         v9 = (uint8_t)sub_141a21120(a1, v8);
-        if (v9 == 2) {
+        if (__builtin_expect(!!(v9 == 2), 0)) {
             sub_141a21180(a3, v8);
         } else if (v9 == 1) {
             rax = v9;
             break;
         }
         v10 = v7 + 1;
-        if (v1 == v10) {
+        if (__builtin_expect(!!(v1 == v10), 1)) {
             return 0;
         }
         v7 = v10;
@@ -110,8 +110,8 @@ void sub_141a21180(struct s_141a21180_0 *a1, struct s_141a21180_1 *a2)
                 v9 = (void *)v3 + v8;
                 if (v9 != NULL) {
                     v10 = (void *)v6 + v8;
-                    *(uint128_u *)v9 = *(uint128_u *)v10;
                     *(uint128_u *)v10 = 0;
+                    *(uint128_u *)v9 = *(uint128_u *)v10;
                 }
                 v8 = v8 + 16;
             } while (v7 != v8);
