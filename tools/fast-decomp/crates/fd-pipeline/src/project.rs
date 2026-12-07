@@ -276,7 +276,7 @@ impl Bound {
                     let Some(id) = resolve(*func, line, &mut problems) else { continue };
                     funcs.entry(id).or_default().frames.push((*offset, a.value.clone()));
                 }
-                Subject::Field { .. } => {}
+                Subject::Field { .. } | Subject::Class(_) => {}
             }
         }
         // Parameter records and signatures: a signature names its parameters itself.

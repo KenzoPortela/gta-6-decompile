@@ -689,7 +689,14 @@ impl Session {
                 image: &self.image,
                 options: fd_classes::BuildOptions { use_rtti: !self.options.no_class_metadata },
             };
-            let index = self.pool.install(|| ClassIndex::build(&input));
+            let mut index = self.pool.install(|| ClassIndex::build(&input));
+            if let Some(bound) = &self.project {
+                for ((subject, prop), a) in &bound.project.state {
+                    if let (fd_project::Subject::Class(address), fd_project::Prop::Name) = (subject, prop) {
+                        index.rename_at(*address, &a.value);
+                    }
+                }
+            }
             let _ = self.classes_time.set(clock.elapsed());
             index
         })

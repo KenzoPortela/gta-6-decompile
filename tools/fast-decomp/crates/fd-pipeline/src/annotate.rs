@@ -168,12 +168,12 @@ fn name_problem(session: &Session, table: &NameTable, bound: &Bound, r: &Record)
     }
     let except = match &r.subject {
         Subject::Func(a) | Subject::Global(a) => Some(Va(*a)),
-        Subject::Param { .. } | Subject::Frame { .. } | Subject::Field { .. } | Subject::Line(_) => None,
+        Subject::Param { .. } | Subject::Frame { .. } | Subject::Field { .. } | Subject::Line(_) | Subject::Class(_) => None,
     };
     let ident = match &r.subject {
         Subject::Func(_) | Subject::Global(_) => session.spell_identifier(name),
         // Members are their own namespace; parameters and locals must not hide a global name.
-        Subject::Field { .. } => return None,
+        Subject::Field { .. } | Subject::Class(_) => return None,
         _ => name.clone(),
     };
     if matches!(r.subject, Subject::Param { .. } | Subject::Frame { .. }) && ident == "this" {

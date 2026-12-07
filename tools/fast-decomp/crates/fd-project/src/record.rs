@@ -30,6 +30,8 @@ pub enum Subject {
         record: String,
         offset: u64,
     },
+    /// The class whose primary vtable's address point is at this address.
+    Class(u64),
 }
 
 impl Subject {
@@ -48,6 +50,7 @@ impl Subject {
             Subject::Global(_) => "global",
             Subject::Param { .. } | Subject::Frame { .. } => "local",
             Subject::Field { .. } => "field",
+            Subject::Class(_) => "class",
         }
     }
 
@@ -60,6 +63,7 @@ impl Subject {
             Subject::Param { .. } => &[Prop::Name, Prop::Type],
             Subject::Frame { .. } => &[Prop::Name],
             Subject::Field { .. } => &[Prop::Name, Prop::Type, Prop::Comment],
+            Subject::Class(_) => &[Prop::Name],
         }
     }
 }
@@ -75,6 +79,7 @@ impl fmt::Display for Subject {
                 write!(f, "stack object {} of function {func:#x}", signed_hex(*offset))
             }
             Subject::Field { record, offset } => write!(f, "field {offset:#x} of struct {record}"),
+            Subject::Class(a) => write!(f, "class with vtable {a:#x}"),
         }
     }
 }
@@ -141,7 +146,7 @@ pub const RESERVED_KEYS: &[&str] = &[
     "bound",
 ];
 
-const SUBJECT_KEYS: &[&str] = &["func", "line", "global", "local", "field"];
+const SUBJECT_KEYS: &[&str] = &["func", "line", "global", "local", "field", "class"];
 const META_KEYS: &[&str] = &["delete", "by", "note", "fp", "size"];
 
 fn column_of(text: &str, offset: usize) -> u32 {
@@ -315,6 +320,7 @@ pub fn parse_line(text: &str) -> Result<Record, LineError> {
         "func" => Subject::Func(parse_address(subject_value).map_err(|m| fail(key, "address", m))?),
         "line" => Subject::Line(parse_address(subject_value).map_err(|m| fail(key, "address", m))?),
         "global" => Subject::Global(parse_address(subject_value).map_err(|m| fail(key, "address", m))?),
+        "class" => Subject::Class(parse_address(subject_value).map_err(|m| fail(key, "address", m))?),
         "local" => {
             let Json::Object(local) = subject_value else {
                 return Err(fail(key, "schema", "`local` is an object: {\"func\": \"0x…\", \"param\": 2} or {\"func\": \"0x…\", \"frame\": \"-0x18\"}".to_string()));
@@ -434,6 +440,7 @@ pub fn parse_line(text: &str) -> Result<Record, LineError> {
                     "a C identifier or a C++ qualified name (`Player::take_damage`, `Player::~Player`)"
                 }
                 Subject::Global(_) => "a C identifier or a qualified name (`ns::g_count`)",
+                Subject::Class(_) => "a C identifier or a qualified name (`rage::fwEntity`)",
                 _ => "a C identifier",
             };
             return Err(fail(prop.key(), "name", format!("`{text}` is not a name: a name is {what}")));
@@ -508,7 +515,7 @@ pub fn valid_name(subject: &Subject, name: &str) -> bool {
                         && !p.contains(char::is_whitespace)
             })
         }
-        Subject::Global(_) => name.split("::").all(is_c_identifier),
+        Subject::Global(_) | Subject::Class(_) => name.split("::").all(is_c_identifier),
         _ => is_c_identifier(name),
     }
 }
@@ -526,6 +533,7 @@ pub fn write_line(r: &Record) -> String {
         Subject::Func(a) => members.push(("func".into(), hex(*a))),
         Subject::Line(a) => members.push(("line".into(), hex(*a))),
         Subject::Global(a) => members.push(("global".into(), hex(*a))),
+        Subject::Class(a) => members.push(("class".into(), hex(*a))),
         Subject::Param { func, index } => members.push((
             "local".into(),
             Json::Object(vec![
@@ -582,6 +590,7 @@ mod tests {
             r#"{"field":{"struct":"node","offset":"0x8"},"name":"next","type":"struct node *","comment":"singly linked"}"#,
             r#"{"func":"0x14d0","name":"list_sum","delete":true}"#,
             r#"{"func":"0x14d0","name":"Player::~Player","fp":"0123456789abcdef","size":29}"#,
+            r#"{"class":"0x4100","name":"rage::fwEntity","note":"inferred from strings"}"#,
         ];
         for line in lines {
             let r = parse_line(line).unwrap_or_else(|e| panic!("{line}: {e:?}"));

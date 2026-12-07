@@ -237,12 +237,12 @@ pub(crate) fn diff(old: Option<&Project>, new: Option<&Project>) -> Diff {
             Subject::Line(a) => {
                 out.lines.insert(*a);
             }
-            Subject::Global(_) | Subject::Field { .. } => {}
+            Subject::Global(_) | Subject::Field { .. } | Subject::Class(_) => {}
         }
-        if prop == Prop::Name && matches!(subject, Subject::Func(_) | Subject::Global(_)) {
+        if prop == Prop::Name && matches!(subject, Subject::Func(_) | Subject::Global(_) | Subject::Class(_)) {
             out.names = true;
         }
-        if prop == Prop::Sig || prop == Prop::Type || matches!(subject, Subject::Field { .. }) {
+        if prop == Prop::Sig || prop == Prop::Type || matches!(subject, Subject::Field { .. } | Subject::Class(_)) {
             out.types = true;
         }
     };

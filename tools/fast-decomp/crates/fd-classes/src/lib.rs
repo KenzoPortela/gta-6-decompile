@@ -474,6 +474,34 @@ impl ClassIndex {
 
     /// The class and table whose address point is `address` (a constructor's store, a
     /// vtable pointer loaded from an object).
+    /// Names the class whose table has its address point at `address` (a project's `class`
+    /// record): `name` is the spelled name (`CPed`, `rage::fwEntity`), its C identifier replaces
+    /// `::` with `__` and gets `_2`, `_3`, … when another class has it. Returns the class, or
+    /// `None` when no table is there or the name has no identifier characters.
+    pub fn rename_at(&mut self, address: u64, name: &str) -> Option<ClassId> {
+        let (id, _) = self.table_at(address)?;
+        let base: String = name
+            .replace("::", "__")
+            .chars()
+            .map(|c| if c.is_ascii_alphanumeric() || c == '_' { c } else { '_' })
+            .collect();
+        if base.is_empty() || base.starts_with(|c: char| c.is_ascii_digit()) {
+            return None;
+        }
+        let taken = |s: &str, me: usize| self.classes.iter().enumerate().any(|(i, c)| i != me && &*c.ident == s);
+        let mut ident = base.clone();
+        let mut k = 2;
+        while taken(&ident, id.index()) {
+            ident = format!("{base}_{k}");
+            k += 1;
+        }
+        let c = &mut self.classes[id.index()];
+        c.name = name.into();
+        c.ident = ident.into();
+        c.name_source = NameSource::Symbol;
+        Some(id)
+    }
+
     pub fn table_at(&self, address: u64) -> Option<(ClassId, &ClassTable)> {
         let i = self.by_address.binary_search_by_key(&address, |e| e.0).ok()?;
         let t = &self.tables[self.by_address[i].1 as usize];
