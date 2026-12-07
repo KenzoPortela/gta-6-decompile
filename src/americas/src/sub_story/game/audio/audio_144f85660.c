@@ -9,7 +9,7 @@ void *sub_144f85660(uint32_t a1, uint8_t a2, uint8_t a3)
     struct s_144f85660_32 *v1;
     uint32_t v2, v3, v4;
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         if (a1 == 0x1ffff) {
             return NULL;
         }

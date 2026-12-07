@@ -97,8 +97,8 @@ int8_t sub_144b5abd0(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64
     v5 = *(uint128_t *)a6;
     v6 = *(uint128_t *)a9;
     v7 = *(uint128_t *)a11;
-    local_a8 = *(uint128_t *)a5;
     local_98 = v1;
+    local_a8 = *(uint128_t *)a5;
     local_b8 = v_fsub32x4(v5, v7);
     sub_144b5ad70(&local_78, &local_88, &local_98, &local_a8, &local_b8);
     v8 = *(uint128_t *)v2;

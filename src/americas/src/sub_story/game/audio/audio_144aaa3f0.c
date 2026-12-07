@@ -11,7 +11,7 @@ int32_t sub_144aaa3f0(uint64_t a1)
     void *v4, *v5, *v11, *v12;
     uint64_t v6, v7, v13, v14, v17;
     struct s_144aaa3f0_33 *v9;
-    int32_t v10;
+    uint32_t v10;
 
     v1 = *(ptr_u *)&g_14a922f30;
     if (((a1 == 0) | (v1 == NULL)) != 0) {
@@ -36,7 +36,7 @@ int32_t sub_144aaa3f0(uint64_t a1)
                 return *(uint32_u *)(v9->f0x10_64 + 20);
             continue_144aaa453:
                 v7 = v7 + 4;
-                if (v6 == v7) {
+                if (__builtin_expect(!!(v6 == v7), 1)) {
                     return 0;
                 }
             }

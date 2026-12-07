@@ -28,12 +28,12 @@ void sub_144563460(struct s_144563460_0 *a1, uint64_t a2, uint64_t a3)
         v4 = 0;
         v2 = 0;
     } else {
-        v5 = a1->f0x0_64;
         v2 = (a3 + 3) & 0xfffffffffffffffc;
+        v5 = a1->f0x0_64;
         v6 = v2 << 3;
         if (v5 == 0) {
-            v7 = *(ptr_u *)&g_14abcc310;
             local_14 = 2;
+            v7 = *(ptr_u *)&g_14abcc310;
             v4 = v7->vt->vf14__purecall(v7, a2, v6, &local_14);
         } else {
             v8 = *(ptr_u *)&g_14abcc310;

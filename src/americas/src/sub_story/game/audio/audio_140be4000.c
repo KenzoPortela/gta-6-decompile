@@ -55,9 +55,9 @@ int16_t sub_140be4000(struct s_140be4000_0 *a1)
             }
             a1->f0xd2_16 = v14;
             v19 = a1->f0xcc_32;
+            v20 = (uint16_t)v14 * v19;
             v4 = (void *)a1->f0xc0_64;
             v6 = *(uint16_u *)v17;
-            v20 = (uint16_t)v14 * v19;
             v21 = v4 + v20;
             v8 = *(uint32_u *)v21;
             v22 = (uint64_t)(uint16_t)(v20 / v19) << 32;

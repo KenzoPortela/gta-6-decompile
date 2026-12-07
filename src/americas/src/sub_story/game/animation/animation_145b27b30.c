@@ -13,7 +13,7 @@ void sub_145b27b30(struct s_145b27b30_0 *a1)
     a1->f0x64_32 = v2;
     v3 = a1->f0x48_f32;
     v4 = (float)v2;
-    if (as_f32((uint32_t)((uint128_t)as_u32(v3) ^ u128(0x8000000080000000, 0x8000000080000000))) >= v3 * (v4 + v4) / (float)(int32_t)a1->f0x44_32 + -0.0001f) {
+    if (__builtin_expect(!!(as_f32((uint32_t)((uint128_t)as_u32(v3) ^ u128(0x8000000080000000, 0x8000000080000000))) >= v3 * (v4 + v4) / (float)(int32_t)a1->f0x44_32 + -0.0001f), 0)) {
         a1->f0x68_8 = 1;
     }
     return;

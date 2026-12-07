@@ -15,7 +15,7 @@ uint64_t class_1462fd480::vf63(uint64_t a2)
     v2 = a2 + v1->f0x20_64;
     v3 = (void *)v1->f0x10_64;
     v4 = *(uint64_u *)(*(uint64_u *)v3 + 504);
-    if (v4 != (uint64_t)class_1462fcaa0__vf63) {
+    if (__builtin_expect(!!(v4 != (uint64_t)class_1462fcaa0__vf63), 0)) {
         return ((fn_t)v4)(v3, v2);
     }
     return v2;

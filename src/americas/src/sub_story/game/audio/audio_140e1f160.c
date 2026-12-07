@@ -51,7 +51,7 @@ void sub_140e1f1c0(struct s_140e1f1c0_0 *a1, uint32_t a2, uint32_t a3, uint8_t a
         *(uint32_u *)(v6 + 300) = a2;
         v7 = ((uint32_t)0x1000000 << ((uint8_t)v2 & 0x1f)) & 0x7000000;
         a1->f0x138_32 = a1->f0x138_32 | v7;
-        if (a4 == 0) {
+        if (__builtin_expect(!!(a4 == 0), 1)) {
             return;
         }
         a1->f0x13c_32 = a1->f0x13c_32 | v7;

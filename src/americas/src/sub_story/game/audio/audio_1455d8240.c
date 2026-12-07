@@ -5,7 +5,7 @@
 
 void sub_1455d8240(void *a1, struct s_1455d8240_1 *a2, float a3)
 {
-    uint32_t v1, v3;
+    int32_t v1, v3;
     float v2;
     void *v4, *v5, *v6, *v9;
     uint64_t v7;
@@ -14,7 +14,7 @@ void sub_1455d8240(void *a1, struct s_1455d8240_1 *a2, float a3)
     v1 = a2->f0x80_32;
     v2 = a3 - f32_round_floor(a3);
     v3 = (uint32_t)f32_to_i64_trunc(a3) % v1;
-    if (v2 != 0.0f && v3 < v1 - 1) {
+    if (__builtin_expect(!!(v2 != 0.0f && v3 < v1 - 1), 1)) {
         v4 = (void *)a2 + ((uint64_t)v3 << 3);
         v5 = *(ptr_u *)v4;
         v6 = *(ptr_u *)(v4 + 8);

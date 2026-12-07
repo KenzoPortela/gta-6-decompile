@@ -24,10 +24,10 @@ int8_t sub_144dd3870(struct s_144dd3870_0 *a1, struct s_144dd3870_1 *a2, uint32_
     if (v1 == NULL) {
         return 0;
     }
-    if ((v1->f0x1b8_8 & 2) == 0) {
+    if (__builtin_expect(!!((v1->f0x1b8_8 & 2) == 0), 1)) {
         return 0;
     }
-    if (a3 > 23) {
+    if (__builtin_expect(!!(a3 > 23), 1)) {
         return 0;
     }
     v2 = a3;
@@ -78,11 +78,11 @@ int8_t sub_144dd3870(struct s_144dd3870_0 *a1, struct s_144dd3870_1 *a2, uint32_
         v4 = as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v9), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v10 * v10 * v9, -0.5f, 0.5f), v10, v10) * v9), 0, 32)));
         break;
     case 11: case 12:
-        if (a4 == 0) {
+        if (__builtin_expect(!!(a4 == 0), 1)) {
             return 0;
         }
         v11 = a5;
-        if (v11 == 0) {
+        if (__builtin_expect(!!(v11 == 0), 0)) {
             return 0;
         }
         v12 = (void *)a1->f0x50_64;
@@ -160,7 +160,7 @@ void sub_144dd3b80(void *a1, uint32_t a2, void *a3, void *a4, uint64_t a5, uint6
     v1 = (void *)a6;
     v2 = (void *)a7;
     v3 = (void *)a5;
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         v4 = 0;
         v5 = u128(0x3f800000, 0x0);
         v6 = 0x3f800000;
@@ -184,13 +184,13 @@ void sub_144dd3b80(void *a1, uint32_t a2, void *a3, void *a4, uint64_t a5, uint6
         v12 = *(uint128_t *)(v3 + 80);
     }
     v13 = a2 - 1;
-    if (v13 > 18) {
+    if (__builtin_expect(!!(v13 > 18), 0)) {
         v14 = 0;
         *(uint128_t *)a1 = v14;
         return;
     }
-    v15 = (uint32_t)v4;
     v16 = *(uint128_t *)v2;
+    v15 = (uint32_t)v4;
     v17 = *(uint128_t *)(v2 + 48);
     v18 = v2 + 16;
     v19 = *(uint128_t *)v18;
@@ -318,7 +318,7 @@ void sub_144dd3b80(void *a1, uint32_t a2, void *a3, void *a4, uint64_t a5, uint6
         return;
     case 13:
         v59 = (uint32_t)v9;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             v60 = 0;
         } else {
             v60 = *(uint128_t *)(v1 + 112);

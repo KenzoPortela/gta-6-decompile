@@ -39,7 +39,7 @@ void class_1462b4ca0::vf24(void *a2, void *a3)
     v7 = *(uint64_u *)a3;
     v8 = (uint64_t)(uint32_t)v7 * 0x5cdcfaa7 + (v7 >> 32);
     *(uint64_u *)a3 = v8;
-    if (v2 != 1) {
+    if (__builtin_expect(!!(v2 != 1), 0)) {
         v9 = (uint32_t)(v2 - 1);
         v10 = 0;
         v11 = v3 * 1.1920929e-7f * (float)(int32_t)((uint32_t)v8 & 0x7fffff);

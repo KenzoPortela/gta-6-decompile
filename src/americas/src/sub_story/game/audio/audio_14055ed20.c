@@ -40,8 +40,8 @@ void sub_14055ed40(uint32_t a1, int32_t a2, int32_t a3)
     v1 = *(uint8_t *)&g_14aa31a80;
     v2 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
     *(ptr_u *)&local_89[65] = (void *)sub_14043c940;
-    *(ptr_u *)&local_89[73] = (void *)sub_140004380;
     v2->f0x7ac_8 = 1;
+    *(ptr_u *)&local_89[73] = (void *)sub_140004380;
     *(ptr_u *)&local_89[81] = (void *)sub_140004380;
     v3 = *(uint32_u *)&g_149e645dc;
     v4 = v3 / a2;

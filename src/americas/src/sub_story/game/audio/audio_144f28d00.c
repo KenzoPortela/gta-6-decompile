@@ -29,7 +29,7 @@ int32_t sub_144f28d20(struct s_144f28d20_0 *a1)
     }
     v2 = (void *)a1->f0x20_64;
     v3 = *(uint64_u *)(*(uint64_u *)v2 + 128);
-    if (v3 != (uint64_t)sub_144dd12e0) {
+    if (__builtin_expect(!!(v3 != (uint64_t)sub_144dd12e0), 0)) {
         v4 = ((fn_t)v3)(v2, &g_149247ed0);
     } else {
         v4 = sub_144dd12e0(v2, &g_149247ed0);

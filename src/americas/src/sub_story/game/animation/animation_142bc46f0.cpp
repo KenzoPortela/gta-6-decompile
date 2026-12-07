@@ -5,7 +5,7 @@
 
 void class_14633a4f0::sub_142bc46f0()
 {
-    if (*(uint8_t *)&g_147bdef38 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_147bdef38 == 0), 0)) {
         *(uint8_t *)&g_147bdef38 = 1;
     }
     this->f0xc0_8 = 0;

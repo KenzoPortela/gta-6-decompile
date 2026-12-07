@@ -7,7 +7,7 @@ void sub_1455d7b00(void *a1, float a2, float a3, float a4, uint32_t a5, uint64_t
     void *v1, *v2, *v12, *v23, *v30, *v36;
     float v3, v5, v7, v13, v16, v22, v24, v27, v28, v31, v37, v41;
     uint64_t v4, v9, v15, v18, v26, v29, v32, v35, v39;
-    int32_t v6, v14, v19, v25, v33, v38, v40;
+    uint32_t v6, v14, v19, v25, v33, v38, v40;
     bool v8;
     uint32_t v10, v11, v17, v20, v21, v34;
 
@@ -19,12 +19,12 @@ void sub_1455d7b00(void *a1, float a2, float a3, float a4, uint32_t a5, uint64_t
     v6 = f32_to_i32_trunc(v5);
     v7 = v5 - (float)v6;
     v8 = f32_unordered(v7, 0.0f);
-    if (f32_lessgreater(v7, 0.0f) || v8) {
-        if (v6 == 0) {
+    if (__builtin_expect(!!(f32_lessgreater(v7, 0.0f) || v8), 0)) {
+        if (__builtin_expect(!!(v6 == 0), 1)) {
             v9 = 0;
             do {
                 v10 = (((~((int32_t)v4 >> 31) & (uint32_t)v4) - (uint32_t)v4 + 255) & 0xffffff00) + (uint32_t)v4;
-                if (v10 == 0) {
+                if (__builtin_expect(!!(v10 == 0), 1)) {
                     v11 = 255;
                 } else {
                     v11 = v10 - 1;
@@ -46,7 +46,7 @@ void sub_1455d7b00(void *a1, float a2, float a3, float a4, uint32_t a5, uint64_t
             do {
                 v19 = (uint32_t)v4 - v6;
                 v20 = (((~(v19 >> 31) & v19) + v17 - (uint32_t)v4) & 0xffffff00) + v19;
-                if (v20 == 0) {
+                if (__builtin_expect(!!(v20 == 0), 1)) {
                     v21 = 255;
                 } else {
                     v21 = v20 - 1;
@@ -65,7 +65,7 @@ void sub_1455d7b00(void *a1, float a2, float a3, float a4, uint32_t a5, uint64_t
             v4 = v26;
         }
     } else {
-        if (v6 == 0) {
+        if (__builtin_expect(!!(v6 == 0), 1)) {
             v28 = a3 + a2;
             v29 = 0;
             for (;;) {

@@ -53,7 +53,7 @@ void sub_14185aac0(struct s_14185aac0_0 *a1, uint64_t a2, struct s_14185aac0_2 *
 {
     uint32_t v1, v2;
     void *v3;
-    int32_t v4;
+    uint32_t v4;
 
     if (a1 == NULL) {
         return;
@@ -63,7 +63,7 @@ void sub_14185aac0(struct s_14185aac0_0 *a1, uint64_t a2, struct s_14185aac0_2 *
     v3 = (void *)a1 + (uint64_t)v1 * 88;
     for (;;) {
         v4 = v2 - 1;
-        if (v4 < 1) {
+        if (__builtin_expect(!!(v4 < 1), 1)) {
             return;
         }
         if (*(uint64_u *)(v3 - 80) != a2) {

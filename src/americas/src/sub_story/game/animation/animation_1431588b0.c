@@ -8,10 +8,10 @@ uint64_t sub_1431588b0(void *a1)
     struct s_1431588b0_32 *v1, *v2;
 
     v1 = *(ptr_u *)&g_148002ef8;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return (uint64_t)v1;
     }
-    if (v1 == a1) {
+    if (__builtin_expect(!!(v1 == a1), 0)) {
         v2 = *(ptr_u *)&g_148002ef8;
         if (v2 == NULL) {
             return (uint64_t)v2;

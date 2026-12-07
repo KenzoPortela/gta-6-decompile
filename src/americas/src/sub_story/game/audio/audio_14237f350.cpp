@@ -309,7 +309,7 @@ struct s_14587b200_0 *sub_14237f990(void)
     struct s_14587b200_0 *v1;
 
     v1 = (struct s_14587b200_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(56, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14587b200(v1);
     }
     return v1;
@@ -317,7 +317,7 @@ struct s_14587b200_0 *sub_14237f990(void)
 
 void sub_14237f9c0(uint64_t a1, struct s_14587b200_0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_14587b200(a2); return;
     }
     return;
@@ -339,7 +339,7 @@ struct class_1461c9550 *sub_14237fa20(void)
     struct class_1461c9550 *v1;
 
     v1 = (struct class_1461c9550 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_1461c9550 *)(v1))->ctor_2();
     }
     return v1;
@@ -347,7 +347,7 @@ struct class_1461c9550 *sub_14237fa20(void)
 
 void sub_14237fa50(uint64_t a1, struct class_1461c9550 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1461c9550 *)(a2))->ctor_2(); return;
     }
     return;

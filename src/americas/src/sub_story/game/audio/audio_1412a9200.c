@@ -6,7 +6,7 @@
 int32_t sub_1412a9200(float a1, uint8_t a2, uint8_t a3)
 {
     uint64_t v1, v4;
-    uint32_t v2, v3, v9, v10, v11, v12, v14, v15, v22, v23, v24, v26;
+    int32_t v2, v3, v9, v10, v11, v12, v14, v15, v22, v23, v24, v26;
     struct s_1412a9200_32 *v5;
     float v6, v8, v16, v17, v19, v21, v25;
     uint16_t v7, v18, v20, v27;
@@ -19,7 +19,7 @@ int32_t sub_1412a9200(float a1, uint8_t a2, uint8_t a3)
     } else {
         v4 = (uint32_t)v1;
         v5 = (struct s_1412a9200_32 *)(v4 * 336 + 0x1484c58f0);
-        if (a2 == 0) {
+        if (__builtin_expect(!!(a2 == 0), 1)) {
             v3 = 0xffffffff;
             v6 = a1;
             v7 = 0;
@@ -30,7 +30,7 @@ int32_t sub_1412a9200(float a1, uint8_t a2, uint8_t a3)
             v12 = 0xffffffff;
             do {
                 v13 = v5->f0x1a_8;
-                if (v13 == 0) {
+                if (__builtin_expect(!!(v13 == 0), 0)) {
                     if (v5->f0x0_64 == 0) {
                         return v4;
                     }
@@ -96,7 +96,7 @@ int32_t sub_1412a9200(float a1, uint8_t a2, uint8_t a3)
                         v26 = v5->f0xc_16;
                     } else {
                         v27 = v5->f0xc_16;
-                        if (v19 > v25 || v27 > v20) {
+                        if (__builtin_expect(!!(v19 > v25 || v27 > v20), 0)) {
                             v26 = v27;
                             v19 = v25;
                             v20 = v27;
@@ -135,9 +135,9 @@ int16_t sub_1412a93e0(uint8_t a1)
 {
     uint16_t v1;
 
-    if (a1 != 1) {
+    if (__builtin_expect(!!(a1 != 1), 0)) {
         if (a1 != 2) {
-            if (a1 == 0) {
+            if (__builtin_expect(!!(a1 == 0), 0)) {
                 v1 = *(uint16_u *)&g_1484a5a04 + *(uint16_u *)&g_1484a5a02 + *(uint16_u *)&g_1484a5a06;
             } else {
                 v1 = 0;
@@ -156,7 +156,7 @@ int16_t sub_1412a9430(uint8_t a1)
     uint16_t v1;
     uint64_t v2;
 
-    if (a1 > 3) {
+    if (__builtin_expect(!!(a1 > 3), 0)) {
         v1 = 0;
     } else {
         v2 = a1;

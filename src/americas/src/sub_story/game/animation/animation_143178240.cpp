@@ -77,7 +77,7 @@ void class_1463cf5e0::vf5(struct class_1463cd830 *a2, struct s_143178290_2 *a3)
     }
     v5 = (void *)v2->f0x0_64;
     v6 = v5 == NULL;
-    if (((a3 == NULL) | v6) != 0) {
+    if (__builtin_expect(!!(((a3 == NULL) | v6) != 0), 0)) {
         return;
     }
     v7 = v3 * v2->f0x8_32;

@@ -29,7 +29,7 @@ void sub_145f28440(struct s_145f28440_0 *a1, struct s_145f28440_1 *a2)
     if (a1->f0x20_32 == 0) {
         a1->f0x20_32 = a2->f0x20_32;
     }
-    if (a1->f0x24_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x24_32 == 0), 1)) {
         a1->f0x24_32 = a2->f0x24_32;
     }
     return;

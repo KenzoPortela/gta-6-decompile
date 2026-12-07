@@ -37,12 +37,12 @@ int32_t class_1465b86b0::vf16(uint64_t a2)
         v8 = ((v1 & 0x20) >> 5) & v9;
     }
     this->f0x52_8 = (v5 & 0xdf) | v7;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         v10 = (a2 & 0xffffffffffffff00) | (uint8_t)(this->f0x50_8 == 0);
     } else {
         v10 = 0;
     }
-    if (this->f0x50_8 != 0) {
+    if (__builtin_expect(!!(this->f0x50_8 != 0), 1)) {
         if (v8 == 0) {
             v11 = (rax & 0xffffffffffffff00) | 1;
             this->f0x51_8 = v11;

@@ -105,7 +105,7 @@ int32_t sub_144ea2ec0(void)
         v3 = 0;
         do {
             v7 = *(ptr_u *)(v4 + (v6 << 3));
-            if (v5 > v7->f0x100_f32) {
+            if (__builtin_expect(!!(v5 > v7->f0x100_f32), 0)) {
                 v8 = (float)(int64_t)(uint64_t)(uint32_t)sub_140062b20(v7);
                 v3 = v3 + (uint32_t)f32_to_i64_trunc(as_f32((uint32_t)sub_140062b50(v7)) * v8);
             }

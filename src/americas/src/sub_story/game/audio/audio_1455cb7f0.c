@@ -26,7 +26,7 @@ void sub_1455cb7f0(uint32_t a1, void *a2, uint64_t a3, uint32_t a4, uint64_t a5)
         v10 = a2 + (uint64_t)v9 * 528;
         v11 = *(uint128_t *)v10;
         v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 0)) {
             v13 = v10 + 16;
             v14 = (uint16_t)v12;
             for (;;) {
@@ -34,7 +34,7 @@ void sub_1455cb7f0(uint32_t a1, void *a2, uint64_t a3, uint32_t a4, uint64_t a5)
                 v16 = v13 + (v15 << 5);
                 if (*(uint32_u *)(v16 + 16) == a4 && *(uint64_u *)(v16 + 8) == a3) {
                     v17 = (v9 << 4) | v15;
-                    if (v17 != -1) {
+                    if (__builtin_expect(!!(v17 != -1), 0)) {
                         *(uint8_t *)v1 = *(uint8_t *)(a2 + (uint64_t)(v17 >> 4) * 528 + ((v15 & 0xf) << 5) + 40);
                         return;
                     }

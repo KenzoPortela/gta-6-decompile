@@ -19,7 +19,7 @@ uint64_t sub_1411ceec0(struct s_1411ceec0_0 *a1)
 
     v1 = a1->f0x13_8;
     v2 = ((uint64_t)a1->f0x12_8 << 3) + 88;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v3 = (void *)a1 + (int32_t)a1->f0x24_32 + 36;
         v4 = v1;
         for (;;) {

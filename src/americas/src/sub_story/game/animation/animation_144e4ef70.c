@@ -9,7 +9,7 @@ uint64_t sub_144e4ef70(uint64_t a1, struct class_14667a960 *a2, void *a3)
     uint64_t v1, v2, v3, v4;
 
     v1 = (uint64_t)a2->vt->vf8;
-    if (v1 != (uint64_t)class_14667a960__vf8) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_14667a960__vf8), 0)) {
         v2 = ((fn_t)v1)(a2, a3);
     } else {
         v2 = class_14667a960__vf8(a2, a3);

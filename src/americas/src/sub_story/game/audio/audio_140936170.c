@@ -25,9 +25,7 @@ int32_t sub_1409361e0(struct s_1409363c0_0 *a1, uint128_t a2, uint128_t a3)
     uint32_t v1;
     uint64_t v2;
 
-    if (a1 == NULL) {
-        v1 = 0;
-    } else {
+    if (!(a1 == NULL)) {
         v2 = sub_140936350(a1, a2, a3);
         v1 = (rsi & 0xffffffffffffff00) | 1;
         if ((uint8_t)v2 != 0) {
@@ -58,6 +56,8 @@ int32_t sub_1409361e0(struct s_1409363c0_0 *a1, uint128_t a2, uint128_t a3)
                 }
             }
         }
+    } else {
+        v1 = 0;
     }
     return v1;
 }

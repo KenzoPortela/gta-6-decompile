@@ -57,7 +57,7 @@ void sub_14005a470(struct s_14005a470_0 *a1, struct s_14005a470_1 *a2)
         sub_144e3d5c0(local_768, local_7c8, 0);
     }
     *(uint8_t *)&local_768[1813] = 1;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v6 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
@@ -76,7 +76,7 @@ void sub_14005a470(struct s_14005a470_0 *a1, struct s_14005a470_1 *a2)
     sub_14005a930();
     sub_1452d22e0(a2, 24);
     v10 = a1->f0xa8_64;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v11 = *(ptr_u *)v5;
@@ -86,7 +86,7 @@ void sub_14005a470(struct s_14005a470_0 *a1, struct s_14005a470_1 *a2)
     *(uint128_t *)local_788 = *(uint128_u *)&g_147c82240;
     *(uint128_t *)&local_788[16] = 0;
     sub_140755860(4, v6, sub_140004870, v12, local_788);
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v13 = *(uint64_u *)v5 + 0x1237c;
@@ -111,7 +111,7 @@ void sub_14005a760(void *a1, void *a2, uint64_t a3, uint64_t a4, uint32_t a5, ui
     v3 = a1 + ((uint64_t)(~*(uint32_u *)(a1 + 0x2d2e4) & 1) << 2);
     v4 = f32_to_i32_trunc(*(float_u *)(v3 + 0x2d2b0));
     v5 = f32_to_i32_trunc(*(float_u *)(v3 + 0x2d2b8));
-    if ((v4 | v5) == 0) {
+    if (__builtin_expect(!!((v4 | v5) == 0), 1)) {
         return;
     }
     VCALL(a2, 63)(a2, a3, 5);
@@ -120,7 +120,7 @@ void sub_14005a760(void *a1, void *a2, uint64_t a3, uint64_t a4, uint32_t a5, ui
     v7 = (void *)v6->f0xc68_64;
     v8 = *(uint8_t *)(v6->f0xc70_64 + (uint64_t)((*(uint32_u *)(v7 + ((uint64_t)*(uint8_t *)&g_146a4522e << 2)) >> 15) & 0x1ff) * 24 + 917);
     VCALL(a2, 12)(a2, *(uint64_u *)(v6->f0xc60_64 + (v8 << 3)), v7, 2319);
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         v9 = -v4;
         VCALL(a2, 14)(a2, (v4 >> 30) & 0xfffffffe, 1, v9 < 0 ? v4 : (uint32_t)v9, v1);
         VCALL(a2, 44)(a2, 1, v2, 1);

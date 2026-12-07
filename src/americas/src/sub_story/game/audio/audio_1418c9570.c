@@ -6,7 +6,7 @@
 
 void *sub_1418c9570(struct s_1418c9570_0 *a1, void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2, v3, v8;
     uint32_t v4, v6, v7;
     struct s_1418c9570_32 *v5;

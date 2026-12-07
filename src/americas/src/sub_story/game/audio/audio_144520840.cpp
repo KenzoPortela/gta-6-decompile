@@ -38,7 +38,9 @@ void *sub_1445208a0(struct class_146627820 *a1, uint32_t a2)
     void *v9, *v10;
 
     v1 = a1->f0x2640_32;
-    if (v1 != (uint32_t)sub_144e66270(a2)) {
+    if (!(v1 != (uint32_t)sub_144e66270(a2))) {
+        v10 = ((char *)((void *)a1)) + 9784;
+    } else {
         v2 = a1->f0x2650_32;
         if (v2 != (uint32_t)sub_144e66270(a2)) {
             v3 = a1->f0x2660_32;
@@ -72,8 +74,6 @@ void *sub_1445208a0(struct class_146627820 *a1, uint32_t a2)
         } else {
             v10 = ((char *)((void *)a1)) + 9800;
         }
-    } else {
-        v10 = ((char *)((void *)a1)) + 9784;
     }
     return v10;
 }
@@ -101,7 +101,7 @@ int8_t sub_1445209f0(struct class_146627820 *a1, uint32_t a2)
     struct s_144520b20_0 *v1;
     uint64_t v2;
 
-    if ((uint32_t)sub_144e66270(a2) == 0) {
+    if (__builtin_expect(!!((uint32_t)sub_144e66270(a2) == 0), 0)) {
         return 0;
     }
     if (sub_1445208a0(a1, a2) != 0) {

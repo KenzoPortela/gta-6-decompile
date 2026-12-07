@@ -60,8 +60,8 @@ void sub_1425a8f00(struct s_1425a8f00_0 *a1, struct s_1425a8f00_1 *a2)
     v41 = (uint32_t)v20;
     v42 = v_fmuladd32x4(v40, v23, v_fneg32x4(v_fmul32x4(v38, v_shuffle32x4(v41, v41, 0, 0, 0, 0))));
     v43 = v_shuffle32x4(v24, v_shuffle32x4(v42, v_fmuladd32x4(v38, v23, v_fmul32x4(v20, v40)), 0, 4, 1, 5), 2, 0, 5, 4);
-    *(uint128_t *)a2 = v43;
     v44 = a1->f0x8_32;
+    *(uint128_t *)a2 = v43;
     v45 = v_shuffle32x4(v44, v44, 0, 0, 0, 0);
     v46 = (uint128_t)as_u32(as_f32((uint32_t)v45) * 0.63661975f);
     v47 = v_shuffle32x4(v46, v46, 0, 0, 0, 0);

@@ -18,8 +18,8 @@ int8_t class_14670bb00::vf15()
     if (v1 != 0) {
         return v2 ^ 1;
     }
-    v3 = *(uint32_u *)&g_14ab56460;
     v4 = *(uint32_u *)&g_14ab56464;
+    v3 = *(uint32_u *)&g_14ab56460;
     for (;;) {
         if ((uint32_t)v4 == v3) {
             return v2 ^ 1;

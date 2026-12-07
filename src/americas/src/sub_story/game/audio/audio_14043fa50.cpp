@@ -15,12 +15,12 @@ void sub_14043fa50(struct s_14043fa50_0 *a1, void *a2)
     uint8_t local_58[32];
 
     v1 = (void *)sub_1450b1cd0(((struct s_142ba1040_32 *)(a1->f0x40_64)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = *(uint128_t *)&g_149aaefa0;
     } else {
         v3 = ((char *)((void *)a1)) + 48;
         local_78 = *(uint128_t *)v3;
-        if ((uint8_t)sub_14043fb50(&local_78) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_14043fb50(&local_78) == 0), 0)) {
             local_68 = 0;
             ((struct class_146681060 *)((struct class_146681060 *)local_58))->ctor();
             VCALL(v1, 6)(v1, &local_68, local_58);

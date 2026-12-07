@@ -19,7 +19,7 @@ void class_1466755b0::sub_144ea4900(struct s_1400189b0_35 *a2)
     }
     if (v1 != NULL) {
         v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
-        if (v3 == 1) {
+        if (__builtin_expect(!!(v3 == 1), 0)) {
             VCALL(v1, 0)(v1, 1);
         }
     }

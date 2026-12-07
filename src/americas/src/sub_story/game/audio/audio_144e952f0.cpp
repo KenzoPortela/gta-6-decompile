@@ -31,7 +31,7 @@ int32_t class_14651e490::vf21(uint8_t a2, uint8_t a3)
 
 int8_t class_1465a6f70__vf21(uint64_t a1, uint8_t a2, uint8_t a3)
 {
-    if (a2 == 2 || a3 != 0) {
+    if (__builtin_expect(!!(a2 == 2 || a3 != 0), 0)) {
         return ~(uint8_t)atomic_add32((uint64_t)&g_1499aa6d4, 1) & 1;
     }
     return 0;

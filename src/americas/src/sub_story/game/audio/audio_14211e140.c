@@ -14,8 +14,8 @@ void sub_14211e140(struct s_14211e140_0 *a1)
     v2 = 0;
     v3 = 519;
     do {
-        v4 = (void *)a1 + v2;
         v5 = (void *)a1 + (v2 << 1);
+        v4 = (void *)a1 + v2;
         *(uint128_u *)(v5 + 10) = 0;
         *(uint128_t *)v5 = 0;
         *(uint128_t *)(v5 + 1024) = 0;

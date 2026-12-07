@@ -25,7 +25,7 @@ void class_146715160::vf18(void *a2, uint32_t a3)
 
 void class_146715160::vf20(void *a2, uint32_t a3)
 {
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         if (*(uint8_t *)(this->f0x8_64 + 9) == 1 && this->f0x20_8 == 1) {
             sub_144c445c0(this, this->f0x21_8, a2); return;
         }

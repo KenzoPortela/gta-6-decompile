@@ -38,18 +38,18 @@ int32_t sub_14180ef40(uint32_t a1, struct s_14180ef40_1 *a2)
     uint32_t v1;
     uint32_t local_c;
 
-    if (a1 == 0x7c434b06) {
-        v1 = a2->f0x8_32;
-    } else {
+    if (__builtin_expect(!!(!(a1 == 0x7c434b06)), 1)) {
         sub_141759280(a2, &local_c, a1);
         v1 = local_c;
+    } else {
+        v1 = a2->f0x8_32;
     }
     return v1;
 }
 
 int32_t sub_14180ef70(int32_t a1)
 {
-    if (a1 > 2081333380) {
+    if (__builtin_expect(!!(a1 > 2081333380), 0)) {
         if (a1 != 2081333381) {
             return 0;
         }
@@ -68,7 +68,7 @@ int32_t sub_14180efb0(int32_t a1)
 {
     uint32_t v1;
 
-    if (a1 == 423812366) {
+    if (__builtin_expect(!!(a1 == 423812366), 0)) {
         return 2;
     }
     if (a1 > 322778424) {
@@ -94,13 +94,13 @@ int32_t sub_14180efb0(int32_t a1)
 uint64_t sub_14180f000(int32_t a1, uint32_t a2)
 {
     bool v1;
-    uint32_t v2, v3;
+    int32_t v2, v3;
 
-    if (a1 < 2081333381) {
+    if (__builtin_expect(!!(a1 < 2081333381), 0)) {
         if (a1 == 1417422313) {
             return 0x1942dd0e;
         }
-        if (a1 == -1995431856) {
+        if (__builtin_expect(!!(a1 == -1995431856), 1)) {
             return 0x8141e5e4;
         }
         if (a1 != 556977600) {
@@ -110,7 +110,7 @@ uint64_t sub_14180f000(int32_t a1, uint32_t a2)
         v2 = 0x7c434b06;
         v3 = a2 == 1 ? (uint32_t)0x133d3539 : 5;
     } else {
-        if (a1 != 2081333381) {
+        if (__builtin_expect(!!(a1 != 2081333381), 0)) {
             return 5;
         }
         v1 = a2 == 0;
@@ -155,15 +155,15 @@ void sub_14180f100(void *a1, uint32_t a2)
     int64_t v4;
     uint64_t v5, v6;
 
-    if ((int32_t)sub_14180f1a0(a1, a2) > -1) {
+    if (__builtin_expect(!!((int32_t)sub_14180f1a0(a1, a2) > -1), 0)) {
         return;
     }
     v1 = *(uint32_u *)a1;
-    if (v1 <= 63) {
+    if (__builtin_expect(!!(v1 <= 63), 0)) {
         if ((int32_t)sub_14152d7e0(a2) < 1) {
             return;
         }
-        if (v1 > 0) {
+        if (__builtin_expect(!!(v1 > 0), 0)) {
             v2 = (void *)sub_14152d790(a1, sub_14152d730(a1, (uint32_t)(v1 - 1)));
             if (v2 == NULL) {
                 v3 = (struct s_1457d1ec0_0 *)&g_146c31bb8;
@@ -193,7 +193,7 @@ int32_t sub_14180f1a0(void *a1, uint64_t a2)
     uint32_t v3, v4;
 
     v1 = *(uint32_u *)a1;
-    if (v1 <= 0) {
+    if (__builtin_expect(!!(v1 <= 0), 1)) {
         return 0xffffffff;
     }
     v2 = a1 + 12;

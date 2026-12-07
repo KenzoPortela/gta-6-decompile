@@ -13,7 +13,7 @@ void sub_145820a90(uint64_t a1, struct s_145820aa0_0 *a2)
 
 struct s_145820aa0_0 *sub_145820aa0(struct s_145820aa0_0 *a1)
 {
-    a1->f0x0_64 = 0x429600003f800000;
     a1->f0x8_32 = 0;
+    a1->f0x0_64 = 0x429600003f800000;
     return a1;
 }

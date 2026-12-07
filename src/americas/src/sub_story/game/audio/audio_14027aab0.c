@@ -26,8 +26,8 @@ void sub_14027aab0(struct s_14027aab0_0 *a1, void *a2, uint64_t a3, uint64_t a4)
     v7 = a1->f0xc_32;
     v8 = a1->f0x4_8;
     v9 = a1->f0x5_8;
-    v10 = a1->f0x9_8;
     v11 = a1->f0xa_8;
+    v10 = a1->f0x9_8;
     *(ptr_u *)&local_118[144] = a1;
     *(uint64_u *)&local_118[56] = v5;
     v12 = a1->f0x6_8;
@@ -44,8 +44,8 @@ void sub_14027aab0(struct s_14027aab0_0 *a1, void *a2, uint64_t a3, uint64_t a4)
     *(uint64_u *)&local_118[136] = (~v16 & v15) | ((v15 & v16 & 0xfffffffc) << 1);
     *(uint64_u *)&local_118[80] = v18;
     *(uint64_u *)&local_118[96] = v19;
-    v21 = *(uint32_u *)&local_118[80];
     v22 = ((v20 | (v9 >> 4)) & 0xfe) | v14;
+    v21 = *(uint32_u *)&local_118[80];
     v23 = v14 | (v4 & 0xfe);
     v24 = (((uint8_t)(((r12 & 0xffffffffffffff00) | v9) << 3) | (v8 >> 5)) & 0xfe) | v13;
     *(uint32_u *)&local_118[76] = ((r11 & 0xffffffffffffff00) | v11) << 1;

@@ -6,7 +6,7 @@
 void sub_14027b140(void *a1, void *a2)
 {
     uint64_t rax;
-    uint8_t v1, v2, v3, v4, v5, v6, v7, v8, v11, v12, v13, v14, v15, v16, v17;
+    int8_t v1, v2, v3, v4, v5, v6, v7, v8, v11, v12, v13, v14, v15, v16, v17;
     uint32_t v9, v10, v18, v19, v25, v26, v27, v28, v30, v32, v36, v38, v40, v43, v44, v49, v50, v52,
         v53, v54, v55, v56;
     uint64_t v20, v21, v22, v23, v24, v29, v31, v33, v34, v35, v37, v39, v41, v42, v45, v46, v47;
@@ -27,20 +27,20 @@ void sub_14027b140(void *a1, void *a2)
     *(ptr_u *)&local_e8[152] = a1;
     v10 = v9 & 1;
     v11 = v2 >> 7;
-    v12 = (v1 & 0xfe) | v11;
     v13 = (((v1 << 7) | (v3 >> 1)) & 0xfe) | (uint8_t)v10;
+    v12 = (v1 & 0xfe) | v11;
     *(uint64_u *)&local_e8[96] = v12;
     v14 = (((v3 << 6) | (v4 >> 2)) & 0xfe) | v11;
-    v15 = (((v4 << 5) | (v6 >> 3)) & 0xfe) | (uint8_t)v10;
     v16 = (((v6 << 4) | (v5 >> 4)) & 0xfe) | v11;
+    v15 = (((v4 << 5) | (v6 >> 3)) & 0xfe) | (uint8_t)v10;
     v17 = (((v5 << 3) | (v8 >> 5)) & 0xfe) | (uint8_t)v10;
     *(uint64_u *)&local_e8[128] = v15;
     *(uint64_u *)local_e8 = v16;
     *(uint64_u *)&local_e8[8] = (((uint8_t)(((rax & 0xffffffffffffff00) | v8) << 2) | (v7 >> 6)) & 0xfe) | v11;
     v18 = (uint8_t)(v2 << 1) | v10;
     v19 = *(uint64_u *)local_e8;
-    v20 = *(uint64_u *)&local_e8[8];
     *(uint64_u *)&local_e8[112] = v18;
+    v20 = *(uint64_u *)&local_e8[8];
     *(uint64_u *)&local_e8[136] = v17;
     v21 = ((uint32_t)v12 << 24) | ((uint32_t)v16 << 8) | ((uint32_t)v14 << 16);
     *(uint64_u *)&local_e8[144] = v21;

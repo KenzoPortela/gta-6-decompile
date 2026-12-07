@@ -633,7 +633,7 @@ void sub_145615e70(uint64_t a1)
         sub_1455f6a80(v1, a1);
     }
     v2 = ((struct std__Ref_count_resource_alloc_Tb9733200 *)(*(ptr_u *)&local_18[8]));
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return;
     }
     v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
@@ -661,7 +661,7 @@ void sub_145615ef0(uint64_t a1)
         sub_1455f68b0(v1, a1);
     }
     v2 = ((struct std__Ref_count_resource_alloc_Tb9733200 *)(*(ptr_u *)&local_18[8]));
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return;
     }
     v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
@@ -1150,13 +1150,13 @@ void *sub_145616ae0(struct s_145616ae0_0 *a1, void *a2)
     v4 = v1;
     while (v2->f0x19_8 == 0) {
         *(ptr_u *)&local_48[16] = v2;
-        if ((int32_t)v2->f0x20_32 >= v3) {
+        if (!((int32_t)v2->f0x20_32 >= v3)) {
+            v2 = (struct s_145616ae0_32 *)v2->f0x10_64;
+            *(uint32_u *)&local_48[24] = 0;
+        } else {
             *(uint32_u *)&local_48[24] = 1;
             v4 = v2;
             v2 = (struct s_145616ae0_32 *)v2->f0x0_64;
-        } else {
-            *(uint32_u *)&local_48[24] = 0;
-            v2 = (struct s_145616ae0_32 *)v2->f0x10_64;
         }
     }
     if (v4->f0x19_8 == 0 && *(int32_u *)a2 >= (int32_t)v4->f0x20_32) {
@@ -1169,7 +1169,7 @@ void *sub_145616ae0(struct s_145616ae0_0 *a1, void *a2)
     *(ptr_u *)local_48 = a1;
     *(uint64_u *)&local_48[8] = 0;
     v5 = (struct s_145616ae0_33 *)((void * (*)(FD_ANYARGS))sub_1456136d0)(72);
-    if (v5 == NULL) {
+    if (__builtin_expect(!!(v5 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_20))->ctor_4();
         _CxxThrowException(local_20, &g_1467e1988, v5);
     }
@@ -1201,7 +1201,7 @@ void sub_145616c10(struct s_145616c10_0 *a1, uint64_t a2)
     v2 = a2 << 4;
     v3 = (void *)sub_1456136d0();
     shadow_2 = (uint64_t)v3;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_38))->ctor_4();
         _CxxThrowException(local_38, &g_1467e1988);
     }
@@ -1323,8 +1323,8 @@ uint64_t sub_145616d50(uint64_t a1, struct s_145616d50_1 *a2)
     sub_1455eb7d0(((struct s_1455eb7d0_0 *)(local_1c0)), ((struct s_1455eb7d0_1 *)(local_210)));
     sub_1455eb7d0(((struct s_1455eb7d0_0 *)(local_1a0)), ((struct s_1455eb7d0_1 *)(local_1f0)));
     *(uint128_u *)local_180 = *(uint128_u *)local_90;
-    *(uint128_u *)&local_180[16] = *(uint128_u *)&local_90[16];
     *(uint64_u *)&local_90[16] = 0;
+    *(uint128_u *)&local_180[16] = *(uint128_u *)&local_90[16];
     *(uint64_u *)&local_90[24] = 15;
     *(uint8_t *)local_90 = 0;
     if (*(uint64_u *)&local_1f0[24] >= 16) {
@@ -1402,7 +1402,7 @@ void sub_145617170(struct s_145617170_0 *a1, void *a2, void *a3)
     v4 = v3 + 1;
     v5 = (int64_t)(a1->f0x10_64 - v1) >> 4;
     v6 = v5 >> 1;
-    if (v5 > 0xfffffffffffffff - v6) {
+    if (__builtin_expect(!!(v5 > 0xfffffffffffffff - v6), 0)) {
         v7 = 0xfffffffffffffff;
     } else {
         v8 = v6 + v5;
@@ -1412,7 +1412,7 @@ void sub_145617170(struct s_145617170_0 *a1, void *a2, void *a3)
     v9 = v7 << 4;
     v10 = (void *)sub_1456136d0();
     shadow_3 = (uint64_t)v10;
-    if (v10 == NULL) {
+    if (__builtin_expect(!!(v10 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_58))->ctor_4();
         _CxxThrowException(local_58, &g_1467e1988);
     }

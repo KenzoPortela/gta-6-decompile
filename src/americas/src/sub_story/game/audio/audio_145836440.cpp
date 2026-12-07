@@ -18,7 +18,7 @@ void sub_145836440(struct class_1461e06a0 *a1, uint8_t a2)
     uint8_t local_38[37];
 
     ((struct class_1461e0480 *)(a1))->sub_145836540((uint8_t)(2 - a2));
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = 0xffffffff;
     } else {
         v2 = (__clobbered_rcx & 0xffffffffffffff00) | *(uint8_t *)&g_1475ddb7c;

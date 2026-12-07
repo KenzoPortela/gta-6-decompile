@@ -519,10 +519,10 @@ int32_t class_1467247e0::vf11(struct class_146696f80 *a2, uint16_t a3, struct s_
     float v1;
     uint128_t v2;
 
-    if (a3 < 2) {
+    if (__builtin_expect(!!(a3 < 2), 0)) {
         return sub_144ce4770(this, a2, a4, (uint16_t)(3 - (uint32_t)(a3 == 0)));
     }
-    if (a3 == 2) {
+    if (__builtin_expect(!!(a3 == 2), 0)) {
         a4->f0x58_32 = 0;
         v1 = this->f0xc4_f32;
         a4->f0x5c_32 = (uint32_t)~(int32_t)-(int32_t)(v1 < 0.0f) & as_u32(f32_min_x86(1.0f, v1));
@@ -572,7 +572,7 @@ int8_t class_1467247e0::vf17()
             return v2;
         }
         v2 = sub_145146220(((struct s_1400c9040_32 *)(this->f0xb0_64)), 0);
-        if ((uint8_t)v2 != 0) {
+        if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
             return v2;
         }
         v3 = 255;
@@ -1095,7 +1095,7 @@ uint64_t sub_144ce4ee0(struct class_1467247e0 *a1, uint64_t a2)
     v54 = v_fmul32x4(v46, v_shuffle32x4(v_shuffle32x4(v39, v38, 2, 6, 3, 7), v_shuffle32x4(v40, 0, 2, 6, 3, 7), 0, 4, 1, 5));
     v55 = v_shuffle32x4(v_fmul32x4(v14, v53), 0, 0, 1, 2, 7);
     v56 = v_fadd32x4(v_shuffle32x4(v55, v55, 0, 2, 4, 6), v_shuffle32x4(v55, v55, 1, 3, 5, 7));
-    if ((v_fcmp_uge32x4(v_fadd32x4(v_shuffle32x4(v56, v56, 0, 2, 4, 6), v_shuffle32x4(v56, v56, 1, 3, 5, 7)), 0) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+    if (__builtin_expect(!!((v_fcmp_uge32x4(v_fadd32x4(v_shuffle32x4(v56, v56, 0, 2, 4, 6), v_shuffle32x4(v56, v56, 1, 3, 5, 7)), 0) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 0)) {
         v53 = v53 ^ u128(0x8000000080000000, 0x8000000080000000);
     }
     v57 = v_shuffle32x4(v53, 0x358637bd, 0, 1, 4, 3);
@@ -1155,7 +1155,7 @@ uint64_t sub_144ce4ee0(struct class_1467247e0 *a1, uint64_t a2)
     if ((v_fcmp_uge32x4(v_fadd32x4(u128(0xbf800000bf800000, 0xbf800000bf800000), v104) & v99, u128(0x358637bd358637bd, 0x358637bd358637bd)) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
         v105 = u128(0x3f80000000000000, 0x0);
     } else {
-        if ((v_fcmp_uge32x4(v_fadd32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v104) & v99, u128(0x358637bd358637bd, 0x358637bd358637bd)) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+        if (__builtin_expect(!!((v_fcmp_uge32x4(v_fadd32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v104) & v99, u128(0x358637bd358637bd, 0x358637bd358637bd)) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 0)) {
             v106 = u128(0x3fc000003fc00000, 0x3fc000003fc00000);
             v107 = u128(0x3fc90fdb3fc90fdb, 0x3fc90fdb3fc90fdb);
             v108 = v82;
@@ -1408,8 +1408,8 @@ uint64_t sub_144ce4ee0(struct class_1467247e0 *a1, uint64_t a2)
         v334 = ((struct s_140004850_16 *)(*(ptr_u *)local_408));
         v329->f0x2c_32 = 1;
         *(uint128_t *)(((char *)((void *)v329)) + 48) = v333;
-        v335 = *(uint128_t *)&local_228[48];
         v330->f0x2c_32 = 1;
+        v335 = *(uint128_t *)&local_228[48];
         *(uint128_t *)(((char *)((void *)v330)) + 48) = v335;
         v336 = *(uint128_t *)local_1e8;
         v337 = *(uint128_t *)&local_1e8[16];
@@ -1479,8 +1479,8 @@ uint64_t sub_144ce4ee0(struct class_1467247e0 *a1, uint64_t a2)
         v391 = *(uint128_t *)&local_268[48];
         v387->f0x2c_32 = 1;
         *(uint128_t *)(((char *)((void *)v387)) + 48) = v391;
-        v392 = *(uint128_t *)&local_2a8[48];
         v388->f0x2c_32 = 1;
+        v392 = *(uint128_t *)&local_2a8[48];
         *(uint128_t *)(((char *)((void *)v388)) + 48) = v392;
         v393 = *(uint128_t *)local_268;
         v394 = *(uint128_t *)&local_268[16];
@@ -1589,8 +1589,8 @@ void *sub_144ce6b40(uint32_t a1, struct s_144ce6b40_1 *a2)
     v19 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v18, v18, 4, 12, 5, 13, 6, 14, 7, 15), 16));
     v20 = *(v256_u *)(((char *)((void *)v2)) + 64);
     a2->f0x20_64 = v2->f0x60_64;
-    a2->f0x28_64 = v2->f0x68_64;
     *(v256_u *)a2 = v20;
+    a2->f0x28_64 = v2->f0x68_64;
     v17 = v_fmuladd32x4(v_shuffle64x2(v19, v19, 1, 3), 0x4200000042000000, v18);
 L_b8:
     v21 = *(uint128_t *)a2;

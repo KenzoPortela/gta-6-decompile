@@ -11,7 +11,7 @@ void sub_14376cbd0(struct s_14376cbd0_0 *a1, uint32_t a2, void *a3, void *a4)
     uint64_t v2;
 
     v1 = (struct s_14376cbd0_32 *)a1->f0xd8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (a2 <= 30 && v1->f0x8_16 > a2) {
             v2 = (uint64_t)a2 * 112;
             *(uint32_u *)a3 = *(uint32_u *)(v1->f0x0_64 + v2 + 52);

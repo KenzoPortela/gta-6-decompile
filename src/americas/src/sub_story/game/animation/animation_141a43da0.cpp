@@ -86,7 +86,7 @@ void class_1463536a0::sub_141a43da0()
     } else {
         v13 = NULL;
     }
-    if (this->f0x154_32 == 0 && this->f0x218_32 - 2 < 3) {
+    if (__builtin_expect(!!(this->f0x154_32 == 0 && this->f0x218_32 - 2 < 3), 0)) {
         v23 = this->f0x21c_8 + 1;
         this->f0x21c_8 = v23;
         if (v23 >= 5) {

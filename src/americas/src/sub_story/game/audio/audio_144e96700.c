@@ -13,7 +13,7 @@ void *sub_144e96700(struct s_144e96700_0 *a1)
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x14_32;
     v3 = a1->f0x0_64;
-    if ((~v3 & 0xffff00000000) == 0) {
+    if (__builtin_expect(!!((~v3 & 0xffff00000000) == 0), 0)) {
         v4 = NULL;
     } else {
         do {
@@ -22,7 +22,7 @@ void *sub_144e96700(struct s_144e96700_0 *a1)
             v6 = atomic_cas64((uint64_t)a1, v3, v5);
             v7 = v3 == v6;
             v8 = v7 ? v3 : v6;
-            if (v3 == v6) {
+            if (__builtin_expect(!!(v3 == v6), 0)) {
                 return v4;
             }
             v3 = v8;

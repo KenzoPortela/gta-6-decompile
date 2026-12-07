@@ -7,7 +7,7 @@ float sub_1454fd370(struct s_1454fd370_0 *a1, uint8_t a2)
 {
     float v1;
 
-    if (a1 != NULL && (a2 & 1) == 0) {
+    if (__builtin_expect(!!(a1 != NULL && (a2 & 1) == 0), 1)) {
         v1 = *(float_u *)(a1->f0x10_64 + 64);
         if (v1 != 0.0f) {
             return f32_min_x86(v1, 200.0f);

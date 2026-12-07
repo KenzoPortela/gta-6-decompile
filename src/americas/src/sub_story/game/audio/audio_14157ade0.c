@@ -11,7 +11,7 @@ struct s_14157ade0_0 *sub_14157ade0(struct s_14157ade0_0 *a1, void *a2)
     uint32_t v2, v3;
 
     a1->f0xc_32 = 0x1ffff;
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v1 = *(ptr_u *)&g_14abbe2e8;
         v2 = (uint32_t)(((uint64_t)a2 - v1->f0x0_64) / v1->f0x8_32) & 0x1ffff;
         v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;

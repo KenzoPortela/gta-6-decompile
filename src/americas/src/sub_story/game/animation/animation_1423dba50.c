@@ -84,7 +84,7 @@ void sub_1423dbbb0(uint32_t a1, uint32_t a2)
 
 void sub_1423dbc50(uint32_t a1)
 {
-    if (a1 == 4) {
+    if (__builtin_expect(!!(a1 == 4), 1)) {
         sub_1423dba50(); return;
     }
     if (a1 == 1) {

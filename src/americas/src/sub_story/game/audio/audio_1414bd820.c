@@ -73,7 +73,7 @@ void sub_1414bd8e0(struct s_1414bd8e0_0 *a1, uint64_t a2)
     void *v4;
 
     v1 = a1->f0x1c_32;
-    if (v1 == a1->f0x18_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x18_32), 0)) {
         v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         sub_1457647d0((void *)a1 + 24, v2);
         v3 = a1->f0x1c_32;

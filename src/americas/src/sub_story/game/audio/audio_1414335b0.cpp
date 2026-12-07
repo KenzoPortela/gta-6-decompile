@@ -33,8 +33,8 @@ int32_t class_146509fb0::vf3(uint64_t a2, uint32_t a3)
     if ((int32_t)a2 < 0) {
         return 0;
     }
-    if ((uint32_t)a2 != 1) {
-        if ((uint32_t)a2 != 0) {
+    if (__builtin_expect(!!((uint32_t)a2 != 1), 0)) {
+        if (__builtin_expect(!!((uint32_t)a2 != 0), 0)) {
             v1 = 1;
         } else if (a3 == 1) {
             sub_141433660(this);
@@ -56,7 +56,7 @@ int32_t class_146509fb0::vf3(uint64_t a2, uint32_t a3)
 
 void sub_141433600(struct class_146509fb0 *a1)
 {
-    if ((uint8_t)((struct class_146509f00 *)(a1))->sub_140f8ff80(((struct s_1400016d0_33 *)(a1->f0x38_64)), *(uint32_u *)&g_148fe3abc, *(uint32_u *)&g_148fe3acc) != 0) {
+    if (__builtin_expect(!!((uint8_t)((struct class_146509f00 *)(a1))->sub_140f8ff80(((struct s_1400016d0_33 *)(a1->f0x38_64)), *(uint32_u *)&g_148fe3abc, *(uint32_u *)&g_148fe3acc) != 0), 0)) {
         sub_145309ff0(((struct s_14012eab0_0 *)(a1)), 0); return;
     }
     return;
@@ -234,7 +234,7 @@ int8_t sub_141433910(uint32_t a1, void *a2, struct s_141433910_2 *a3)
             v13 = v2 + 1;
             for (;;) {
                 if (v13 >= v1) {
-                    if (v13 == v1) {
+                    if (__builtin_expect(!!(v13 == v1), 1)) {
                         v13 = v1;
                         break;
                     }
@@ -248,7 +248,7 @@ int8_t sub_141433910(uint32_t a1, void *a2, struct s_141433910_2 *a3)
     }
     v14 = a3->f0x30_8;
     v15 = sub_144dd12a0(v14, a3->f0x9c_32, local_68);
-    if ((uint8_t)v15 == 0) {
+    if (__builtin_expect(!!((uint8_t)v15 == 0), 0)) {
         v16 = 0;
     } else {
         v15 = *(uint64_u *)(*(uint64_u *)(g_14a951468 + ((uint64_t)v14 << 3)) + 8);
@@ -279,7 +279,7 @@ void sub_141433b30(struct class_146509fb0 *a1, struct s_141433b30_1 *a2)
     uint64_t v6, v19;
     struct s_141433b30_33 *v8;
     struct s_141433b30_35 *v9;
-    uint16_t v10, v11, v18;
+    int16_t v10, v11, v18;
     uint128_t v13, v14, v15, v20, v21, v22, v23, v24, v25;
     struct s_141433b30_36 *v16;
     struct s_141433b30_38 *v17;

@@ -19,7 +19,7 @@ int32_t sub_1412a7dd0(struct s_1412a7dd0_0 *a1, struct s_1451d2260_0 *a2)
     sub_1451d2260(a2, (void *)a1 + 12, 4);
     v1 = (void *)a1 + 16;
     v2 = a1->f0x8_32 & 3;
-    if (v2 != 2) {
+    if (__builtin_expect(!!(v2 != 2), 0)) {
         if (v2 != 1) {
             return v2;
         }

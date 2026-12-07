@@ -8,7 +8,7 @@
 
 uint64_t class_1461fed88::vf1(struct s_140110880_33 *a2)
 {
-    uint16_t v1;
+    int16_t v1;
     uint64_t v2, v4, v5;
     void *v3;
     uint128_t v6;

@@ -18,7 +18,7 @@ void sub_1421c2fb0(struct s_1421c2fb0_0 *a1, uint8_t a2, uint32_t a3, uint32_t a
     if ((int32_t)v1 <= (int32_t)v2) {
         v4 = v3 + 1;
         if (v1 <= v2) {
-            if (a1->f0x10_32 > v2) {
+            if (__builtin_expect(!!(a1->f0x10_32 > v2), 0)) {
                 v5 = v1;
                 v6 = (void *)a1->f0x18_64;
             } else {

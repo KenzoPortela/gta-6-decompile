@@ -15,8 +15,8 @@ int8_t class_1466222f0::vf4()
     if (v1 == 0) {
         return 0;
     }
-    v2 = this->f0x10_64;
     v3 = *(ptr_u *)&g_14a922d10;
+    v2 = this->f0x10_64;
     v4 = v1 - 1;
     v5 = (uint8_t)v2 & 0x7f;
     v6 = (uint32_t)v2 >> 7;
@@ -25,7 +25,7 @@ int8_t class_1466222f0::vf4()
         v8 = ((char *)(v3)) + (uint64_t)v7 * 272;
         v9 = *(uint128_t *)v8;
         v10 = movemask8x16(v_eq8x16(v9, v_shuffle8x16(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             v11 = ((char *)(v8)) + 16;
             v12 = (uint16_t)v10;
             for (;;) {

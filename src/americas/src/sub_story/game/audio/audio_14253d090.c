@@ -44,11 +44,11 @@ int8_t sub_14253d090(void *a1, float a2, void *a3, uint8_t a4)
             v10 = v10 + 16;
         } while (v4 != v9);
     }
-    if (a4 != 0) {
+    if (__builtin_expect(!!(a4 != 0), 0)) {
         return 0;
     }
     v14 = *(uint32_u *)&g_147643440;
-    if (v14 < 1) {
+    if (__builtin_expect(!!(v14 < 1), 0)) {
         return 0;
     }
     if (a3 == NULL) {

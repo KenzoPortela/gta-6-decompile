@@ -25,7 +25,7 @@ void class_1465f4440::sub_1455cba00(void *a2, uint64_t a3, uint64_t a4)
     v4 = *(uint64_u *)(((char *)(v1)) + 40);
     v5 = (uint8_t)a4 + 24;
     v6 = (a4 & 0xffffffffffffff00) | v5;
-    if (v4 != (uint64_t)class_1465f4440__vf5) {
+    if (__builtin_expect(!!(v4 != (uint64_t)class_1465f4440__vf5), 0)) {
         v7 = ((fn_t)v4)(this, v6, a3, v5);
         v8 = v5;
         a3 = (uint32_t)a3;

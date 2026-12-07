@@ -13,7 +13,7 @@ int32_t sub_141728bd0(uint64_t a1)
 int32_t sub_141728be0(struct s_141728be0_0 *a1)
 {
     uint32_t v1, v4, v5, v6, v7, v8, v10, v11, v12, v13, v18, v19;
-    uint8_t v2;
+    int8_t v2;
     struct s_141728be0_32 *v3;
     uint64_t v9, v15, v16, v17;
     bool v14;

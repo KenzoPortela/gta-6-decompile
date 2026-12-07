@@ -30,7 +30,7 @@ uint64_t sub_141170720(uint64_t a1, uint64_t a2, struct s_141170720_2 *a3, uint6
     v4 = local_18;
     v5 = v3->f0x0_32;
     if ((v5 & 0x1e) >= 10) {
-        if ((v5 >> 9) & 1) {
+        if (__builtin_expect(!!((v5 >> 9) & 1), 0)) {
             sub_141a1bbd0(v3);
         } else {
             sub_145282af0(v3);
@@ -46,7 +46,7 @@ void sub_1411707a0(void *a1, void *a2)
 {
     uint32_t v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 109))(a1)   + 1;

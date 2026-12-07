@@ -40,7 +40,7 @@ void class_1465f51a0::vf2(uint64_t a2)
     v12 = a2 - *(uint64_u *)(((char *)(v11)) + 40);
     v13 = *(uint64_u *)(((char *)(v11)) + 104);
     v14 = v12 / v13;
-    if (v12 % v13 != 0) {
+    if (__builtin_expect(!!(v12 % v13 != 0), 0)) {
         return;
     }
     v15 = *(uint8_t *)(((char *)(v8)) + 168) - (uint64_t)v10;

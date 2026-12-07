@@ -55,18 +55,18 @@ uint64_t class_146324a90::vf24(struct s_1400095e0_32 *a2, struct s_1400095e0_32 
         v15 = v4 + v6 - 1;
         v16 = v4 + (uint32_t)v7;
         for (;;) {
-            v17 = a3->f0x4_32;
             v18 = (void *)a3->f0x8_64;
+            v17 = a3->f0x4_32;
             v19 = v16 - 1;
             a3->f0x4_32 = v17 + 1;
             *(uint16_u *)(((char *)(v18)) + ((uint64_t)v17 << 1)) = v19;
-            v20 = a3->f0x4_32;
             v21 = (void *)a3->f0x8_64;
+            v20 = a3->f0x4_32;
             a3->f0x4_32 = v20 + 1;
             *(uint16_u *)(((char *)(v21)) + ((uint64_t)v20 << 1)) = v16;
             v22 = a3->f0x4_32;
-            v23 = (void *)a3->f0x8_64;
             a3->f0x4_32 = v22 + 1;
+            v23 = (void *)a3->f0x8_64;
             *(uint16_u *)(((char *)(v23)) + ((uint64_t)v22 << 1)) = v15;
             if ((uint16_t)v7 != 1) {
                 v16 = v19;
@@ -149,8 +149,8 @@ int8_t sub_142add920(float a1, uint128_t a2, struct s_1406816d0_0 *a3, void *a4,
         if ((uint32_t)v2 != 1) {
             v6 = (uint32_t)v1 - 1;
             v7 = v3 * 14;
-            v8 = v7 + 15;
             v9 = v7 | 1;
+            v8 = v7 + 15;
             v10 = (v8 >= v6 ? v6 : v8) - v9;
             v11 = v10 + 1;
             local_148 = *(uint128_t *)v5;

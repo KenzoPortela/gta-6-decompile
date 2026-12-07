@@ -78,7 +78,7 @@ void sub_142f65680(struct s_142f65680_0 *a1, void *a2)
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
     v3 = ((char *)(v1)) + v2 * 12;
-    if ((uint64_t)a2 + 12 != (uint64_t)v3) {
+    if (__builtin_expect(!!((uint64_t)a2 + 12 != (uint64_t)v3), 1)) {
         v4 = ((char *)(a2)) + 16;
         for (;;) {
             *(uint32_u *)(((char *)(v4)) - 16) = *(uint32_u *)(((char *)(v4)) - 4);
@@ -207,7 +207,7 @@ void class_1463a0480::dtor()
             if (v12 == NULL) continue;
             v13 = atomic_cas64((uint64_t)&v12->f0x20_64, (uint64_t)&self->f0xe8_64, 0);
             v14 = (uint64_t)&self->f0xe8_64 == v13;
-            if ((uint64_t)&self->f0xe8_64 == (v14 ? (uint64_t)&self->f0xe8_64 : v13)) {
+            if (__builtin_expect(!!((uint64_t)&self->f0xe8_64 == (v14 ? (uint64_t)&self->f0xe8_64 : v13)), 0)) {
                 v15 = (struct s_142f657c0_40 *)self->f0x100_64;
                 for (; v15 != NULL; v15 = ((struct s_142f657c0_40 *)(v15->f0x0_64))) {
                     v16 = (struct s_142f657c0_41 *)v15->f0x8_64;

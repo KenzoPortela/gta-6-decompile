@@ -4,7 +4,7 @@
 
 int32_t sub_141d5cc60(uint32_t a1)
 {
-    if ((uint16_t)a1 > 999) {
+    if (__builtin_expect(!!((uint16_t)a1 > 999), 0)) {
         return a1 + 5;
     }
     __trap("bp");

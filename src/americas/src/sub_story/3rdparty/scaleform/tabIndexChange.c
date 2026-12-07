@@ -91,7 +91,7 @@ uint64_t sub_144d79890(uint64_t a1, uint64_t a2, struct s_144d79890_2 *a3, uint6
     v4 = local_18;
     v5 = v3->f0x0_32;
     if ((v5 & 0x1e) >= 10) {
-        if ((v5 >> 9) & 1) {
+        if (__builtin_expect(!!((v5 >> 9) & 1), 0)) {
             sub_141a1bbd0(v3);
         } else {
             sub_145282af0(v3);
@@ -154,7 +154,7 @@ uint64_t sub_144d79980(uint64_t a1, uint64_t a2, struct s_144d79980_2 *a3, uint6
     v4 = local_18;
     v5 = v3->f0x0_32;
     if ((v5 & 0x1e) >= 10) {
-        if ((v5 >> 9) & 1) {
+        if (__builtin_expect(!!((v5 >> 9) & 1), 0)) {
             sub_141a1bbd0(v3);
         } else {
             sub_145282af0(v3);
@@ -201,7 +201,7 @@ uint64_t sub_144d79a30(uint64_t a1, uint64_t a2, struct s_144d79a30_2 *a3, uint6
     v4 = local_18;
     v5 = v3->f0x0_32;
     if ((v5 & 0x1e) >= 10) {
-        if ((v5 >> 9) & 1) {
+        if (__builtin_expect(!!((v5 >> 9) & 1), 0)) {
             sub_141a1bbd0(v3);
         } else {
             sub_145282af0(v3);
@@ -247,7 +247,7 @@ uint64_t sub_144d79ad0(uint64_t a1, uint64_t a2, struct s_144d79ad0_2 *a3, uint6
     v4 = local_18;
     v5 = v3->f0x0_32;
     if ((v5 & 0x1e) >= 10) {
-        if ((v5 >> 9) & 1) {
+        if (__builtin_expect(!!((v5 >> 9) & 1), 0)) {
             sub_141a1bbd0(v3);
         } else {
             sub_145282af0(v3);
@@ -354,7 +354,7 @@ void sub_144d79d20(struct s_144d79d20_0 *a1, struct s_144d79d20_1 *a2)
     } else {
         v1 = sub_140d04ef0(a2);
         v2 = a1->f0xb8_32;
-        if ((uint8_t)v1 == 0) {
+        if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
             v3 = (v2 & 0xfffffe7f) | 0x100;
         } else {
             v3 = v2 | 0x180;
@@ -369,10 +369,10 @@ int32_t sub_144d79d70(uint32_t a1, struct s_144d79d70_1 *a2)
     uint32_t v1, v2, v3, v4, v5, v6;
 
     v1 = a1 & 0x60;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = a2->f0x0_32;
         if ((v2 & 0x1e) >= 10) {
-            if ((v2 >> 9) & 1) {
+            if (__builtin_expect(!!((v2 >> 9) & 1), 0)) {
                 sub_141a1bbd0(a2);
             } else {
                 sub_145282af0(a2);

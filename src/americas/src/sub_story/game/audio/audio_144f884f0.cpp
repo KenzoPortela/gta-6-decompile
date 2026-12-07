@@ -16,16 +16,16 @@ uint64_t sub_144f884f0(struct s_144f884f0_0 *a1)
     v1 = a1->f0x4_32;
     v2 = (struct class_1462fd480 *)sub_144efc9f0(((void *)(*(uint64_u *)&g_1498d4b30)), v1);
     v3 = (uint64_t)v2->vt->vf94;
-    if (v3 != (uint64_t)class_1462fd480__vf94) {
+    if (__builtin_expect(!!(v3 != (uint64_t)class_1462fd480__vf94), 0)) {
         v4 = ((fn_t)v3)(v2);
     } else {
         v4 = class_1462fd480__vf94(v2);
     }
-    if ((uint8_t)v4 != 0 && (a1->f0xa_8 & 0x20) == 0) {
+    if (__builtin_expect(!!((uint8_t)v4 != 0 && (a1->f0xa_8 & 0x20) == 0), 0)) {
         v5 = 0;
     } else {
         v6 = (uint64_t)v2->vt->vf96;
-        if (v6 != (uint64_t)class_1462fd480__vf96) {
+        if (__builtin_expect(!!(v6 != (uint64_t)class_1462fd480__vf96), 0)) {
             v7 = ((fn_t)v6)(v2, v1);
         } else {
             v7 = class_1462fd480__vf96(v2, v1);

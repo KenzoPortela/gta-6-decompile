@@ -16,7 +16,7 @@ void sub_140073cd0(struct s_140073cd0_0 *a1)
     if (v2 > 350) {
         return;
     }
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v3 = 0x1ffff;
     } else {
         v4 = a1->f0x30_8;

@@ -7,10 +7,10 @@ int8_t sub_145466370(struct s_145466370_0 *a1)
 {
     int8_t v1;
     void *v2, *v4, *v5, *v6, *v7, *v8;
-    uint32_t v3;
+    int32_t v3;
 
     v1 = a1->f0x131e_8;
-    if ((v1 & 0x40) != 0) {
+    if (__builtin_expect(!!((v1 & 0x40) != 0), 0)) {
         if (v1 > -1) {
             return 1;
         }
@@ -19,7 +19,7 @@ int8_t sub_145466370(struct s_145466370_0 *a1)
         if (v2 == NULL) {
             v2 = (void *)a1->f0x12d0_64;
         }
-        if (v1 >= 0 && *(uint8_t *)(v2 + 19) != 0) {
+        if (__builtin_expect(!!(v1 >= 0 && *(uint8_t *)(v2 + 19) != 0), 0)) {
             return 1;
         }
     }

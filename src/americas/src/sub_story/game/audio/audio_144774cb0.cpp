@@ -17,7 +17,7 @@ void class_146679ca0::vf2(struct s_140014c20_0 *a2)
         sub_144ea36a0(((struct class_146675d60 *)(this))); return;
     }
     v2 = ((struct s_14002d460_32 *)(*(ptr_u *)(this->f0x8_64 + 40)));
-    if (this->f0x34_32 != v1) {
+    if (__builtin_expect(!!(this->f0x34_32 != v1), 1)) {
         if (this->f0x3c_32 != v1) {
             if (this->f0x44_32 != v1) {
                 if (this->f0x4c_32 != v1) {

@@ -11,8 +11,8 @@ uint64_t sub_140aabc70(struct s_140aabc70_0 *a1)
     uint64_t v1, v2, v3, v5, v6;
     uint8_t v4;
 
-    v1 = a1->f0x12d8_64;
     v2 = a1->f0x12d0_64;
+    v1 = a1->f0x12d8_64;
     v3 = v1 | v2;
     if (v3 != 0) {
         if (a1->f0x1314_8 == 0) {
@@ -67,7 +67,7 @@ int32_t sub_140aabd10(struct s_140aabd10_0 *a1)
         v15 = *(uint8_t *)(v1 + 8) == 0 ? v14 : v14 | 0x1000;
         v16 = *(uint8_t *)(v1 + 7) == 0 ? v15 : v15 | 0x2000;
         v17 = *(uint8_t *)(v1 + 9) == 0 ? v16 : v16 | 0x4000;
-        if (v4 != NULL) {
+        if (__builtin_expect(!!(v4 != NULL), 0)) {
             if ((uint8_t)sub_144e238f0(v4->f0x9c_32) == 0) {
                 v2 = v17;
             } else {

@@ -21,7 +21,7 @@ uint64_t class_1465ff690::vf4()
         v2 = (v3 & 0xffffffffffffff00) | (uint8_t)((uint32_t)v3 != 0);
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    if ((uint32_t)v3 != 0) {
+    if (__builtin_expect(!!((uint32_t)v3 != 0), 0)) {
         v5 = this->f0x18_f32;
         v6 = (float)(int64_t)(uint64_t)(*(uint32_u *)&g_14abbef40 - (uint32_t)v3) * 0.001f;
         v7 = insert128(v4, as_u32(v6), 0, 32);
@@ -71,7 +71,7 @@ int32_t sub_1418d2ff0(struct s_1418d2ff0_0 *a1, uint32_t a2)
                     v11 = v15;
                 } while (v11 != 0);
             }
-            if (movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0)) != 0) {
+            if (__builtin_expect(!!(movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0)) != 0), 1)) {
                 return 0;
             }
             v5 = v6 + 1;

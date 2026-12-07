@@ -10,7 +10,7 @@ int8_t sub_144f205e0(uint64_t a1)
     uint64_t v1;
     uint8_t v2;
     struct s_144f205e0_32 *v3;
-    uint32_t v4;
+    int32_t v4;
 
     v1 = a1 & 0xfffffffffffffff0;
     v2 = *(uint8_t *)(v1 + 48);

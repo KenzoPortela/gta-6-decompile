@@ -11,7 +11,7 @@ void sub_145f28920(struct class_146660100 *a1)
 
     a1->f0x132_8 = a1->f0x132_8 & 0x7f;
     v1 = (struct s_145f28920_32 *)a1->f0x5c0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if ((v1->f0x7d_8 & 1) == 0) {
             sub_144641510(a1, 1); return;
         }

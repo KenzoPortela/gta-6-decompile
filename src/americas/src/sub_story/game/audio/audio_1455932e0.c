@@ -13,7 +13,7 @@ void sub_1455932e0(uint64_t a1, uint8_t a2)
         return;
     }
     v1 = *(ptr_u *)((a1 & 0xfffffffffffffff0) + 56);
-    if (v1 != NULL && (v1->f0x1d_8 & 2) == 0 && v1->f0x156_8 == 1) {
+    if (__builtin_expect(!!(v1 != NULL && (v1->f0x1d_8 & 2) == 0 && v1->f0x156_8 == 1), 0)) {
         sub_1414b2d80(v1, &g_149fedda8, 0); return;
     }
     return;

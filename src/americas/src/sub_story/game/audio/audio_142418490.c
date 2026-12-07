@@ -7,8 +7,8 @@ uint64_t sub_142418490(void *a1, int32_t a2, void *a3)
 {
     uint64_t v1;
 
-    if (a2 > 835637897) {
-        if (a2 == 1986010949) {
+    if (__builtin_expect(!!(a2 > 835637897), 0)) {
+        if (__builtin_expect(!!(a2 == 1986010949), 1)) {
             *(uint32_u *)a3 = 12;
             v1 = (uint64_t)a1 + 16;
         } else {

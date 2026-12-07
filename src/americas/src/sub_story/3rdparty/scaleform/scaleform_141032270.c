@@ -14,7 +14,7 @@ void *sub_141032270(struct s_141032270_0 *a1, void *a2, void *a3)
     }
     v1 = a1->f0x8_16;
     v2 = (v1 << 3) + a1->f0x0_64;
-    if (v2 != (uint64_t)a3) {
+    if (__builtin_expect(!!(v2 != (uint64_t)a3), 0)) {
         v3 = a3;
         v4 = a2;
         for (;;) {

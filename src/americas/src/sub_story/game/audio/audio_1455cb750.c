@@ -11,7 +11,7 @@ int8_t sub_1455cb750(struct s_1455cb750_0 *a1, struct s_1455cb750_1 *a2)
     int32_t v3;
     uint8_t v5;
 
-    if (a2->f0x13_8 <= 1) {
+    if (__builtin_expect(!!(a2->f0x13_8 <= 1), 1)) {
         rax = 0;
         return rax;
     }

@@ -20,7 +20,7 @@ int8_t class_146568df0::vf89()
         v3 = v1 * 832;
         v4 = this->f0x1a8_64 + v3;
         v5 = (void *)(v4 - 16);
-        if (*(uint8_t *)v5 != 1) {
+        if (__builtin_expect(!!(*(uint8_t *)v5 != 1), 0)) {
             v6 = (void *)(v4 - 15);
             *(uint8_t *)v6 = 0;
             v7 = (void *)(v4 - 13);
@@ -33,13 +33,13 @@ int8_t class_146568df0::vf89()
                 return (v9 | v10) & 1;
             }
             v11 = (struct s_140c2f830_34 *)v8->f0x8_64;
-            if (v11 == NULL) {
+            if (__builtin_expect(!!(v11 == NULL), 0)) {
                 v9 = 0;
                 v10 = 0;
             } else {
                 v12 = v11->f0x3f_8;
                 if (v12 != 20) {
-                    if (v12 == 40) {
+                    if (__builtin_expect(!!(v12 == 40), 0)) {
                         v13 = 0;
                         *(uint8_t *)v7 = 1;
                         v9 = 1;

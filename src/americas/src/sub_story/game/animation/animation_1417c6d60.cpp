@@ -35,7 +35,7 @@ void sub_1417c6d60(void *a1, struct s_1417c6d60_1 *a2)
     uint128_t local_e8;
 
     v1 = a2->f0x7c_32;
-    if (v1 != 2) {
+    if (__builtin_expect(!!(v1 != 2), 0)) {
         if (v1 == 0) {
             v2 = 0;
             v3 = 0.0f;

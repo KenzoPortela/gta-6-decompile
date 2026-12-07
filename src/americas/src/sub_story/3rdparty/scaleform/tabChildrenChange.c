@@ -67,7 +67,7 @@ uint64_t sub_144d7ea30(uint64_t a1, uint64_t a2, struct s_144d7ea30_2 *a3, uint6
     v4 = local_18;
     v5 = v3->f0x0_32;
     if ((v5 & 0x1e) >= 10) {
-        if ((v5 >> 9) & 1) {
+        if (__builtin_expect(!!((v5 >> 9) & 1), 0)) {
             sub_141a1bbd0(v3);
         } else {
             sub_145282af0(v3);
@@ -184,7 +184,7 @@ int32_t sub_144d7ebf0(uint64_t a1, struct s_144d7ebf0_1 *a2, struct s_144d7ebf0_
     }
     v4 = a4->f0x0_32;
     if ((v4 & 0x1e) >= 10) {
-        if ((v4 >> 9) & 1) {
+        if (__builtin_expect(!!((v4 >> 9) & 1), 0)) {
             sub_141a1bbd0(a4);
         } else {
             sub_145282af0(a4);
@@ -225,7 +225,7 @@ uint64_t sub_144d7ec60(uint64_t a1, struct s_144d7ec60_1 *a2, struct s_144d7ec60
     v5 = local_20;
     v6 = v4->f0x0_32;
     if ((v6 & 0x1e) >= 10) {
-        if ((v6 >> 9) & 1) {
+        if (__builtin_expect(!!((v6 >> 9) & 1), 0)) {
             sub_141a1bbd0(v4);
         } else {
             sub_145282af0(v4);
@@ -391,7 +391,7 @@ void sub_144d7ee70(struct s_144d7ee70_0 *a1, void *a2, struct s_144d7ee70_2 *a3)
         v28 = v25 + 8;
         v29 = *(ptr_u *)v28;
         v30 = v27 == NULL ? v29 : v27;
-        if ((((uint8_t)(uint64_t)v30 & 1) == 0 ? (uint64_t)v30 : (uint64_t)v30 - 1) == 0) {
+        if (__builtin_expect(!!((((uint8_t)(uint64_t)v30 & 1) == 0 ? (uint64_t)v30 : (uint64_t)v30 - 1) == 0), 0)) {
             VCALL(v25, 14)(v25, 1, v24, v30);
             v27 = *(ptr_u *)v26;
             v29 = *(ptr_u *)v28;

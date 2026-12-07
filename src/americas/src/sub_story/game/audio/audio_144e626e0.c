@@ -31,7 +31,7 @@ void sub_144e626e0(void *a1, struct s_144e626e0_1 *a2, uint32_t a3, float a4, ui
     v9 = insert128(xmm0, as_u32(v8), 0, 32);
     v10 = f32_to_i64_trunc(v8);
     v11 = f32_to_i64_trunc(f32_round_floor(v6 * v4));
-    if (v5 != (uint64_t)class_1465f4fc0__vf11) {
+    if (__builtin_expect(!!(v5 != (uint64_t)class_1465f4fc0__vf11), 0)) {
         v12 = ((fn_t)v5)(a2, v9, v7);
     } else {
         v12 = class_1465f4fc0__vf11((struct class_1465f4fc0 *)a2);
@@ -42,7 +42,7 @@ void sub_144e626e0(void *a1, struct s_144e626e0_1 *a2, uint32_t a3, float a4, ui
         v15 = v3 + 28;
         *(uint32_u *)v15 = *(uint32_u *)v15 + v14;
         v16 = *(uint64_u *)(a2->f0x0_64 + 80);
-        if (v16 != (uint64_t)class_1465f4fc0__vf10) {
+        if (__builtin_expect(!!(v16 != (uint64_t)class_1465f4fc0__vf10), 0)) {
             ((fn_t)v16)(a2, v14); return;
         }
         class_1465f4fc0__vf10((struct class_1465f4fc0 *)a2, v14); return;

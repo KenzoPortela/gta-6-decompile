@@ -13,7 +13,7 @@ uint64_t sub_1451e7180(uint64_t a1, int32_t a2)
 {
     uint64_t v1;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         v1 = (uint64_t)&g_14ab6c948;
     } else if (a2 < 0 || ((uint32_t)((uint64_t)1551 >> ((uint8_t)a2 & 0x3f)) & 1) == 0) {
         v1 = (uint64_t)&g_14ab6c948;

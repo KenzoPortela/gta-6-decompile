@@ -47,7 +47,7 @@ uint64_t sub_144782f80(struct s_145153cc0_0 *a1, struct s_144782f80_1 *a2, uint3
     uint128_t local_28;
 
     v1 = sub_145153cb0(a1, a3, a5, &local_38);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 1)) {
         v2 = (struct s_144817570_0 *)a2->f0x40_64;
         local_28 = local_38;
         v1 = sub_144817570(v2, a4, &local_28);
@@ -109,7 +109,7 @@ int8_t sub_144783070(struct s_144783070_0 *a1, uint32_t a2, uint32_t a3, void *a
     v4 = v2 != 0;
     v5 = v3 != 0;
     v6 = (int16_t)v1->f0x2a_16 < 0;
-    if (a3 != 2) {
+    if (__builtin_expect(!!(a3 != 2), 1)) {
         v7 = v4 & v5 & v6;
         if (a3 == 1) {
             if (v7 == 0) {

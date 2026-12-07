@@ -74,12 +74,12 @@ struct s_1407efee0_0 *sub_1407efee0(struct s_1407efee0_0 *a1, struct s_1407efee0
             v13 = 0;
             v14 = v12;
             do {
-                if (*(uint16_u *)(local_1548 + (v13 << 1) + 3804) == 0 && a1->f0x100_32 != 64) {
+                if (__builtin_expect(!!(*(uint16_u *)(local_1548 + (v13 << 1) + 3804) == 0 && a1->f0x100_32 != 64), 0)) {
                     v15 = (uint64_t)local_1548 + (v13 << 2);
                     v16 = sub_1407f0560(a1, *(uint16_u *)(v15 + 728), local_14fc, &local_1478);
                     v17 = sub_1407f0560(a1, *(uint16_u *)(v15 + 730), local_14fc, &local_1478);
-                    v18 = ((uint32_t)v17 << 16) | (uint16_t)v16;
                     v19 = a1->f0x100_32;
+                    v18 = ((uint32_t)v17 << 16) | (uint16_t)v16;
                     a1->f0x100_32 = v19 + 1;
                     *(uint32_u *)((void *)a1 + ((int64_t)v19 << 2)) = (uint16_t)v16 <= (uint16_t)v17 ? v18 : ror32(v18, 16);
                     v14 = *(uint32_u *)&local_1270[3072];
@@ -147,7 +147,7 @@ void sub_1407f02c0(uint32_t a1, void *a2, void *a3)
 
     v1 = a2 + 3072;
     v2 = *(uint32_u *)v1;
-    if (v2 >= 1) {
+    if (__builtin_expect(!!(v2 >= 1), 0)) {
         v3 = (int64_t)v2 << 2;
         v4 = a2 + v3;
         v5 = a2;
@@ -184,7 +184,7 @@ void sub_1407f0320(struct s_1407f0320_0 *a1, uint64_t a2, struct s_1407f0320_2 *
     uint16_t v3;
     uint32_t v6;
 
-    if (a1->f0x18_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x18_64 == 0), 0)) {
         v1 = a2 * 3;
         v2 = *(ptr_u *)(a1->f0x10_64 + 24);
         a3->f0x0_16 = *(uint16_u *)(v2 + ((uint64_t)(uint32_t)v1 << 1));
@@ -194,10 +194,10 @@ void sub_1407f0320(struct s_1407f0320_0 *a1, uint64_t a2, struct s_1407f0320_2 *
         v4 = (void *)a1->f0x1f8_64;
         v5 = a1->f0x1f0_64 + ((uint64_t)(uint32_t)a2 << 2);
         v6 = *(uint32_u *)v5;
-        v7 = v6 & 0x7f;
         v8 = a1->f0x1e8_64 + (v6 >> 21 << 4);
+        v7 = v6 & 0x7f;
         v9 = *(uint16_u *)(v8 + 4) + ((uint64_t)(*(uint32_u *)v8 & 0x4000) << 2);
-        if (*(int8_t *)(a1->f0x1e0_64 + 9) < 0) {
+        if (__builtin_expect(!!(*(int8_t *)(a1->f0x1e0_64 + 9) < 0), 0)) {
             v10 = v4 + (v9 << 2);
             a3->f0x0_16 = *(uint16_u *)(v10 + (v7 << 2));
             a3->f0x2_16 = *(uint16_u *)(v10 + ((uint64_t)((*(uint32_u *)v5 >> 7) & 0x7f) << 2));
@@ -230,12 +230,12 @@ void sub_1407f0420(struct s_1407f0420_0 *a1, struct s_1407f0420_1 *a2, uint32_t 
     }
     v2 = VCALL(a1, 5)(a1, 0, a3, &local_38);
     v3 = local_38;
-    if ((uint32_t)sub_14516db00(v1->f0x104_8) != 5) {
+    if (__builtin_expect(!!((uint32_t)sub_14516db00(v1->f0x104_8) != 5), 0)) {
         v4 = a1->f0x10_8;
-        if (v4 == 4) {
+        if (__builtin_expect(!!(v4 == 4), 0)) {
             sub_1443a4b10(a2, *(uint32_u *)(v2 + v3)); return;
         }
-        if (v4 == 8) {
+        if (__builtin_expect(!!(v4 == 8), 0)) {
             v5 = v2 + v3;
             __unknown("unlifted vcvtph2ps",   *(uint32_u *)v5,   &v6);
             a2->f0x0_64 = v6;
@@ -259,15 +259,15 @@ void sub_1407f0420(struct s_1407f0420_0 *a1, struct s_1407f0420_1 *a2, uint32_t 
 
 uint64_t sub_1407f0560(struct s_1407f0560_0 *a1, uint16_t a2, struct s_1407f0560_2 *a3, void *a4)
 {
-    int32_t v1, v7;
-    uint64_t v2, v5;
+    uint32_t v1, v7;
+    int64_t v2, v5;
     void *v3, *v8;
     struct s_1407f0560_2 *v4;
     uint128_t v6;
     uint128_t local_28;
 
     v1 = a3->f0x80_32;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 1)) {
         v2 = (int64_t)v1 << 1;
         v3 = (void *)a3 + v2;
         v4 = a3;
@@ -288,9 +288,9 @@ uint64_t sub_1407f0560(struct s_1407f0560_0 *a1, uint16_t a2, struct s_1407f0560
     a3->f0x80_32 = v1 + 1;
     *(uint16_u *)((void *)a3 + ((int64_t)v1 << 1)) = a2;
     sub_1407f02b0(a4, &local_28, a2);
-    v6 = local_28;
     v7 = a1->f0x404_32;
     a1->f0x404_32 = v7 + 1;
+    v6 = local_28;
     v8 = (void *)a1 + (int64_t)v7 * 12;
     *(uint64_u *)(v8 + 260) = v6;
     *(uint32_u *)(v8 + 268) = (uint32_t)(v6 >> 64);

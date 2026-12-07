@@ -9,7 +9,7 @@ void sub_144e4ef50(struct s_144e4ef50_0 *a1, uint64_t a2, struct s_144e4ef50_2 *
 {
     uint64_t v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v1 = a1->f0x40_64;

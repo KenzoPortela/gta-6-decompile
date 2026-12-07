@@ -24,7 +24,7 @@ void class_14670b650::vf40()
     v4 = v1->f0x28_f32;
     v5 = v1->f0x2c_f32;
     v6 = f32_unordered(v4, v5);
-    if (!f32_lessgreater(v4, v5) && !v6) {
+    if (__builtin_expect(!!(!f32_lessgreater(v4, v5) && !v6), 1)) {
         sub_144851ee0(v2); return;
     }
     return;

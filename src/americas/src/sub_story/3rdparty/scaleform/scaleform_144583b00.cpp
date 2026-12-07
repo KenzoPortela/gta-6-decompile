@@ -166,7 +166,7 @@ void class_146631be0::vf13()
     void *v1;
 
     v1 = (void *)this->f0x58_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 2)(v1); return;
     }
     return;
@@ -174,7 +174,7 @@ void class_146631be0::vf13()
 
 uint64_t class_146631be0__vf18(void)
 {
-    if (*(int32_u *)&g_149e300b8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_149e300b8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_149e300b8);
         if (*(uint32_u *)&g_149e300b8 == -1) {
             sub_1455db934(&g_149e300b8);
@@ -261,7 +261,7 @@ void class_146631be0::ctor()
             v2 = v3;
             v3 = v3 + 1;
         } while (v1 > v2);
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             if (self->f0xa8_64 >= 2) {
                 v5 = self->f0x98_64;
                 if (v5 != 0) {

@@ -12,13 +12,13 @@ void sub_141175900(struct s_141175900_0 *a1, struct s_141175900_1 *a2)
     struct s_141175900_1 *v1;
 
     v1 = (struct s_141175900_1 *)a1->f0x90_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         a1->f0x90_64 = (uint64_t)a2;
     } else {
         v1->f0x48_64 = (uint64_t)a2;
         a2->f0x50_64 = a1->f0x90_64;
         a1->f0x90_64 = (uint64_t)a2;
-        if (a1->f0x88_64 != 0) {
+        if (__builtin_expect(!!(a1->f0x88_64 != 0), 1)) {
             a1->f0x98_64 = a1->f0x98_64 + 1;
             return;
         }

@@ -8,7 +8,7 @@ void sub_1450f75c0(void *a1)
     void *v1, *v2, *v4;
     uint64_t v3, v5, v6, v7;
 
-    if (*(uint64_u *)&g_149e1dac0 != *(uint64_u *)&g_149e1dad0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_149e1dac0 != *(uint64_u *)&g_149e1dad0), 1)) {
         return;
     }
     v1 = a1 + 1;

@@ -16,7 +16,7 @@ uint64_t sub_144079e00(void *a1)
             v3 = 0;
             break;
         }
-        if (!(((uint64_t)0x100002600 >> ((uint64_t)v2 & 0x3f)) & 1)) {
+        if (__builtin_expect(!!(!(((uint64_t)0x100002600 >> ((uint64_t)v2 & 0x3f)) & 1)), 0)) {
             if (v2 != 60) {
                 if (v2 != 45) {
                     v3 = 0;
@@ -62,7 +62,7 @@ uint64_t sub_144079e00(void *a1)
         continue_b34:
             if (v9 > 60) break;
             v10 = v9;
-            if (((uint64_t)0x100002600 >> (v10 & 0x3f)) & 1) {
+            if (__builtin_expect(!!(((uint64_t)0x100002600 >> (v10 & 0x3f)) & 1), 0)) {
                 v7 = v7 + 1;
                 *(ptr_u *)a1 = v7;
                 v9 = *(uint8_t *)v7;

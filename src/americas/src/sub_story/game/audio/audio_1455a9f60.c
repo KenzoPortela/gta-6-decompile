@@ -20,15 +20,15 @@ int8_t sub_1455a9f60(void)
     if (v3 == NULL) {
         return 0 & 1;
     }
-    v4 = (void *)v1->f0x28_64;
     v5 = v1->f0x30_32;
+    v4 = (void *)v1->f0x28_64;
     v6 = 0;
     v7 = 0;
     do {
         v8 = v6 & 0xffffff;
         if ((~*(uint32_u *)(v4 + ((uint64_t)v8 << 2)) & v5) != 0) goto continue_b4;
         v9 = v3 + v8 * v1->f0x8_32;
-        if (*(uint32_u *)(v9 + 84) != 0 || *(uint32_u *)(v9 + 132) != 0 || *(uint32_u *)(v9 + 180) != 0 || *(uint32_u *)(v9 + 228) != 0 || *(uint32_u *)(v9 + 276) != 0 || *(uint32_u *)(v9 + 324) != 0 || *(uint32_u *)(v9 + 372) != 0 || *(uint32_u *)(v9 + 420) != 0 || *(uint32_u *)(v9 + 468) != 0 || *(uint32_u *)(v9 + 516) != 0) {
+        if (__builtin_expect(!!(*(uint32_u *)(v9 + 84) != 0 || *(uint32_u *)(v9 + 132) != 0 || *(uint32_u *)(v9 + 180) != 0 || *(uint32_u *)(v9 + 228) != 0 || *(uint32_u *)(v9 + 276) != 0 || *(uint32_u *)(v9 + 324) != 0 || *(uint32_u *)(v9 + 372) != 0 || *(uint32_u *)(v9 + 420) != 0 || *(uint32_u *)(v9 + 468) != 0 || *(uint32_u *)(v9 + 516) != 0), 0)) {
             v7 = 1;
         }
     continue_b4:

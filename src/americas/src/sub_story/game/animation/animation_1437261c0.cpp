@@ -12,7 +12,7 @@ int8_t class_1464f2e10::vf11(uint64_t a2, struct s_1437261c0_2 *a3)
     if (v1 > this->f0x20_f32) {
         v2 = this->f0x24_f32;
         v3 = 1;
-        if (0.0f > v2 || v2 > v1) {
+        if (__builtin_expect(!!(0.0f > v2 || v2 > v1), 1)) {
             return v3;
         }
     }

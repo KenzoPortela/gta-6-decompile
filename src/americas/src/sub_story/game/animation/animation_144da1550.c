@@ -8,7 +8,7 @@ int8_t class_146682388__vf1(struct class_146682388 *self, struct s_144da1580_1 *
     uint64_t v1, v2;
 
     v1 = (uint64_t)self->vt->vf0;
-    if (v1 != (uint64_t)class_146682388__vf0) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_146682388__vf0), 0)) {
         v2 = ((fn_t)v1)(self, a2, class_146682388__vf0);
     } else {
         v2 = ((int32_t (*)(FD_ANYARGS))class_146682388__vf0)(self, a2, 128);

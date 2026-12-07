@@ -6,7 +6,7 @@
 
 void sub_143ef7bf0(uint64_t a1)
 {
-    if (*(uint64_u *)&g_1498fa9d0 == a1) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_1498fa9d0 == a1), 0)) {
         sub_143dde680(&g_1498fa980); return;
     }
     return;

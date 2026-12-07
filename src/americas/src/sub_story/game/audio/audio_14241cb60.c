@@ -13,8 +13,8 @@ void sub_14241cb60(struct s_14241cb60_0 *a1, struct s_14241cb60_1 *a2)
     a2->f0x20_64 = 20;
     v1 = a1->f0x14_8;
     v2 = v1 == 0 ? (uint64_t)a1 + 21 : (uint64_t)a1 + (uint64_t)v1 * 40 + 24;
-    v3 = *(uint8_t *)v2;
     a2->f0x0_64 = (uint64_t)a1 + 24;
+    v3 = *(uint8_t *)v2;
     a2->f0x8_32 = v1;
     v4 = (v2 + 4) & 0xfffffffffffffffc;
     v5 = *(uint8_t *)v2;

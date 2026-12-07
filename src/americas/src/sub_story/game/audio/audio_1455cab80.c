@@ -8,7 +8,7 @@ int32_t sub_1455cab80(struct s_1455cab80_0 *a1, struct s_1455cab80_1 *a2)
         v31, v32, v34, v35, v37, v38;
     bool v3, v6, v9, v12, v15, v18, v21, v24, v27, v30, v33, v36, v39;
 
-    if (a1->f0x50_8 != a2->f0x50_8 || a1->f0x0_32 != a2->f0x0_32 || a1->f0x4_32 != a2->f0x4_32 || a1->f0x8_32 != a2->f0x8_32 || a1->f0x1c_32 != a2->f0x1c_32 || a1->f0x4c_32 != a2->f0x4c_32) {
+    if (__builtin_expect(!!(a1->f0x50_8 != a2->f0x50_8 || a1->f0x0_32 != a2->f0x0_32 || a1->f0x4_32 != a2->f0x4_32 || a1->f0x8_32 != a2->f0x8_32 || a1->f0x1c_32 != a2->f0x1c_32 || a1->f0x4c_32 != a2->f0x4c_32), 1)) {
         return 0;
     }
     v1 = a1->f0x10_f32;

@@ -25,7 +25,7 @@ void *sub_14154a050(void *a1, struct s_14154a050_1 *a2)
     *(uint64_u *)a1 = 0;
     v1 = atomic_add32((uint64_t)&a2->f0x10_32, 1);
     v2 = *(ptr_u *)a1;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v2, 0)(v2, 1);

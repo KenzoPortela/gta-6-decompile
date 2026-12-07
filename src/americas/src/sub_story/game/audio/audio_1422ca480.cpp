@@ -55,7 +55,7 @@ uint64_t class_14619de90::vf45(void *a2)
 
     v1 = *(uint32_u *)a2;
     if (v1 != 0x5aae9029) {
-        if (v1 == 0x4374abeb) {
+        if (__builtin_expect(!!(v1 == 0x4374abeb), 1)) {
             if (this->f0x188_64 != 0 || this->f0x190_32 != 0) {
                 this->f0x188_64 = 0;
                 this->f0x190_32 = 0;
@@ -103,7 +103,7 @@ void sub_1422ca5f0(struct s_1422ca5f0_0 *a1, uint64_t a2, uint32_t a3)
 
 void class_14619de90::sub_1422ca610()
 {
-    if (this->f0x1a1_8 == 1) {
+    if (__builtin_expect(!!(this->f0x1a1_8 == 1), 0)) {
         this->f0x1a2_8 = 1;
     }
     return;

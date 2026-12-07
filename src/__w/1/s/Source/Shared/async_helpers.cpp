@@ -25,7 +25,7 @@ int32_t sub_145614140(uint64_t a1, uint32_t a2, struct s_145614140_2 *a3)
     v1 = a2;
     v2 = (struct s_145614140_32 *)a3->f0x18_64;
     v3 = v2->f0x8_64;
-    if (a2 > 30) {
+    if (__builtin_expect(!!(a2 > 30), 0)) {
         *(uint64_u *)local_288 = 0;
         *(uint64_u *)&local_288[16] = 0;
         *(uint64_u *)&local_288[24] = 15;
@@ -42,9 +42,9 @@ int32_t sub_145614140(uint64_t a1, uint32_t a2, struct s_145614140_2 *a3)
     if (*(uint64_u *)&local_288[24] >= 16) {
         ((uint64_t (*)(FD_ANYARGS))sub_145613720)(*(uint64_u *)local_288, 0);
     }
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v7 = sub_1455dde50(a3->f0x0_64, v2->f0x10_32);
-        if ((int32_t)v7 > -1) {
+        if (__builtin_expect(!!((int32_t)v7 > -1), 0)) {
             v7 = 0;
         }
     } else if (a2 == 1 || a2 == 2 || a2 == 3) {
@@ -55,7 +55,7 @@ int32_t sub_145614140(uint64_t a1, uint32_t a2, struct s_145614140_2 *a3)
         v7 = v6;
     } else if (a2 == 4) {
         v9 = (void *)v2->f0x0_64;
-        if (v9 != NULL) {
+        if (__builtin_expect(!!(v9 != NULL), 0)) {
             v6 = ((uint32_t (*)(FD_ANYARGS))VCALL(v9, 1))(v9, 4, a3);
         }
         v10 = (struct s_145614140_33 *)v2->f0x20_64;
@@ -109,7 +109,7 @@ int32_t sub_145f3de50(uint64_t a1, struct s_145f3de50_1 *a2)
         if (v7 == 1) {
             VCALL(v6, 0)(v6);
             v8 = atomic_add32((uint64_t)&v6->f0xc_32, 0xffffffff);
-            if (v8 == 1) {
+            if (__builtin_expect(!!(v8 == 1), 0)) {
                 VCALL(v6, 1)(v6);
             }
         }
@@ -146,7 +146,7 @@ int32_t sub_145f3df40(uint64_t a1, struct s_145f3df40_1 *a2)
         if (v6 == 1) {
             VCALL(v5, 0)(v5);
             v7 = atomic_add32((uint64_t)&v5->f0xc_32, 0xffffffff);
-            if (v7 == 1) {
+            if (__builtin_expect(!!(v7 == 1), 0)) {
                 VCALL(v5, 1)(v5);
             }
         }

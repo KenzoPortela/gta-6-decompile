@@ -4,7 +4,7 @@
 
 void *sub_14458b800(void *a1, void *a2)
 {
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return NULL;
     }
     if (a2 != NULL) {

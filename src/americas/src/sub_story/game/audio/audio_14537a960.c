@@ -17,13 +17,13 @@ uint64_t sub_14537a960(void *a1, void *a2, uint8_t a3)
     v1 = *(uint128_t *)a2;
     v2 = *(uint64_u *)&g_14ab83ef0 + 31;
     v3 = v_fmul32x4(v1, v1);
-    if ((v2 & 0x1fffffffe0) == 0) {
+    if (__builtin_expect(!!((v2 & 0x1fffffffe0) == 0), 0)) {
         v4 = 0;
     } else {
         v5 = *(ptr_u *)&g_14ab83ed8;
         v6 = *(ptr_u *)&g_14ab83ed0;
         v7 = (v2 >> 5) & 0xffffffff;
-        if (a3 == 0) {
+        if (__builtin_expect(!!(a3 == 0), 0)) {
             v8 = 0;
             v4 = 0;
             do {
@@ -84,14 +84,14 @@ uint64_t sub_14537a960(void *a1, void *a2, uint8_t a3)
         }
     }
     v32 = *(uint64_u *)&g_14ab83f20 + 31;
-    if ((v32 & 0x1fffffffe0) == 0) {
+    if (__builtin_expect(!!((v32 & 0x1fffffffe0) == 0), 0)) {
         v4 = 0;
         return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);
     }
     v33 = *(ptr_u *)&g_14ab83f00;
     v34 = (v32 >> 5) & 0xffffffff;
     v35 = *(ptr_u *)&g_14ab83f08;
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         v36 = v33 + 32;
         v37 = 0;
         for (;;) {

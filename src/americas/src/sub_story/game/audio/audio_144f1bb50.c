@@ -28,7 +28,7 @@ void sub_144f1bb60(struct s_144f1bb60_0 *a1)
     uint128_t local_68;
 
     v1 = sub_144f1bdd0(a1);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         sub_140bb1480(a1); return;
     }
     v2 = (struct s_144f1bb60_32 *)a1->f0x450_64;
@@ -109,7 +109,7 @@ int8_t sub_144f1bdd0(struct s_144f1bdd0_0 *a1)
         return 0;
     }
     v2 = (struct s_144f1bdd0_33 *)sub_144f1bf10(v1->f0x9c_32);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return 0;
     }
     v3 = v2->f0x24_32;
@@ -130,7 +130,7 @@ int8_t sub_144f1bdd0(struct s_144f1bdd0_0 *a1)
                 return v8;
             }
             v11 = v7 + 1;
-            if (v6 == v7) {
+            if (__builtin_expect(!!(v6 == v7), 1)) {
                 return v8;
             }
             v7 = v11;
@@ -169,7 +169,7 @@ void *sub_144f1bf10(uint32_t a1)
 
     if ((a1 & 0x3e0000) == 0x40000) {
         v1 = *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 15) << 1));
-        if (v1 != 0xffff) {
+        if (__builtin_expect(!!(v1 != 0xffff), 0)) {
             v2 = *(ptr_u *)&g_14abbe000;
             return (void *)(v1 * v2->f0xf8_64 + v2->f0xf0_64);
         }
@@ -204,7 +204,7 @@ void sub_144f1bf60(struct s_144f1bf60_0 *a1, uint128_t a2)
     local_b8 = v3;
     local_108 = v6;
     sub_144f1c370((void *)a1 + 304, a2, &local_108, &local_b8);
-    if (as_f32((uint32_t)a2 & 0x7fffffff) > 0.05f || a1->f0x4b8_8 == 1) {
+    if (__builtin_expect(!!(as_f32((uint32_t)a2 & 0x7fffffff) > 0.05f || a1->f0x4b8_8 == 1), 0)) {
         v8 = (struct s_144f1bf60_32 *)a1->f0x450_64;
         v9 = as_f32((uint32_t)as_u128(atan2f(v8->f0x44_32, v8->f0x54_32)));
         v10 = (void *)a1 + 1152;
@@ -276,7 +276,7 @@ void sub_144f1c370(struct s_144f1c370_0 *a1, uint128_t a2, void *a3, void *a4)
     v1 = v_fsub32x4(*(uint128_t *)a4, *(uint128_u *)a3);
     v2 = (void *)a1 + 784;
     *(uint128_t *)v2 = v_fadd32x4(v1, *(uint128_u *)v2);
-    if (as_f32((uint32_t)(a2 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff))) > 0.05f) {
+    if (__builtin_expect(!!(as_f32((uint32_t)(a2 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff))) > 0.05f), 0)) {
         v3 = sinf(a2);
         v4 = cosf(a2);
         v5 = a1->f0x4_32;

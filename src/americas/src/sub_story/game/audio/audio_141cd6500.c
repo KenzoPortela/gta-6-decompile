@@ -14,7 +14,7 @@ void sub_141cd6500(struct s_144f86e10_0 *a1, void *a2)
     void *v7, *v15, *v23, *v31, *v39, *v47;
 
     v1 = *(ptr_u *)a2;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return;
     }
     v2 = v1->f0x8_32;

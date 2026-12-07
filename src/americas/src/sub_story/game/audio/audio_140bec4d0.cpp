@@ -93,7 +93,7 @@ void *class_1466e18d0::vf1(void *a2)
 {
     uint128_t v1, v8, v9, v10, v11, v12, v13, v19, v21, v22, v24, v25, v26, v27, v28, v29, v30;
     void *v2, *v4, *v7, *v16, *v20, *v23;
-    uint32_t v3, v14, v15;
+    int32_t v3, v14, v15;
     uint64_t v5, v6, v17, v18;
     uint128_t local_98;
     uint128_t local_88;
@@ -130,7 +130,7 @@ void *class_1466e18d0::vf1(void *a2)
         }
     }
     v15 = this->f0x4c_32;
-    if (v15 != 0) {
+    if (__builtin_expect(!!(v15 != 0), 0)) {
         v16 = (void *)this->f0x50_64;
         v17 = (uint64_t)v15 << 6;
         v18 = 0;

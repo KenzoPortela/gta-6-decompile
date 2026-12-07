@@ -31,7 +31,7 @@ void sub_144ab2230(void *a1, uint32_t a2)
                 v13 = ctz32(v12);
                 if (*(uint32_u *)(v11 + (v13 << 4)) != a2) goto continue_144ab229d;
                 v14 = (v7 << 4) | v13;
-                if (v14 == -1) {
+                if (__builtin_expect(!!(v14 == -1), 1)) {
                     v2 = 0;
                     *(uint128_u *)a1 = v2;
                     return;

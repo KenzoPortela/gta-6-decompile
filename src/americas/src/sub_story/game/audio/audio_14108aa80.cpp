@@ -22,7 +22,7 @@ uint64_t class_1461b6c00::vf8(struct class_1463178b0 *a2)
 
     sub_14108abd0(local_68);
     v1 = a2->vt->vf0(a2, local_68);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         v2 = (struct s_14108aa80_32 *)a2->f0x8_64;
         sub_1405c63f0(local_68);
         sub_14108abf0(((struct s_14050c330_0 *)(sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64))))), ((struct s_140007b80_0 *)(local_68)));

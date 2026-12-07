@@ -10,7 +10,7 @@ void sub_14157c450(struct s_14157c450_0 *a1, void *a2, void *a3)
     uint32_t v4, v5, v17, v22;
     uint64_t v7, v18, v20;
     v256_t v11, v13, v14, v24, v26, v28, v29, v30;
-    int32_t v16;
+    uint32_t v16;
     uint8_t local_f8[48];
     uint128_t local_c8;
     uint128_t local_b8;
@@ -31,11 +31,11 @@ void sub_14157c450(struct s_14157c450_0 *a1, void *a2, void *a3)
         local_c8 = v3;
         local_b8 = v1;
         sub_14157c770(&local_b8, &local_c8, &local_a8, v5);
-        if ((uint64_t)v6 < v7) {
+        if (__builtin_expect(!!((uint64_t)v6 < v7), 0)) {
             v8 = local_a8;
             do {
                 v9 = v6 + 16;
-                if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v_fmul32x4(v_fadd32x4(*(uint128_t *)v6, *(uint128_u *)v9), u128(0x3f0000003f000000, 0x3f0000003f000000)), v8)) & 7) == 0) {
+                if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v_fmul32x4(v_fadd32x4(*(uint128_t *)v6, *(uint128_u *)v9), u128(0x3f0000003f000000, 0x3f0000003f000000)), v8)) & 7) == 0), 0)) {
                     v6 = v6 + 48;
                 } else {
                     v10 = (void *)(v7 - 48);
@@ -43,8 +43,8 @@ void sub_14157c450(struct s_14157c450_0 *a1, void *a2, void *a3)
                     v12 = (void *)(v7 - 32);
                     *(v256_u *)&local_f8[16] = *(v256_u *)v12;
                     *(v256_u *)local_f8 = v11;
-                    v13 = *(v256_u *)v6;
                     *(v256_u *)v12 = *(v256_u *)v9;
+                    v13 = *(v256_u *)v6;
                     *(v256_u *)v10 = v13;
                     v14 = *(v256_u *)local_f8;
                     *(v256_u *)v9 = *(v256_u *)&local_f8[16];
@@ -68,7 +68,7 @@ void sub_14157c450(struct s_14157c450_0 *a1, void *a2, void *a3)
             v19 = v21;
         }
         v22 = v20 / (int32_t)((uint32_t)((v18 - (uint64_t)v6) >> 4) * 0xaaaaaaab);
-        if (v18 <= (uint64_t)v6) {
+        if (__builtin_expect(!!(v18 <= (uint64_t)v6), 1)) {
             v15 = v6;
             break;
         }
@@ -81,8 +81,8 @@ void sub_14157c450(struct s_14157c450_0 *a1, void *a2, void *a3)
                 *(v256_u *)local_f8 = v24;
                 v26 = *(v256_u *)v6;
                 v27 = v6 + 16;
-                *(v256_u *)v25 = *(v256_u *)v27;
                 *(v256_u *)v23 = v26;
+                *(v256_u *)v25 = *(v256_u *)v27;
                 v28 = *(v256_u *)local_f8;
                 *(v256_u *)v27 = *(v256_u *)&local_f8[16];
                 *(v256_u *)v6 = v28;

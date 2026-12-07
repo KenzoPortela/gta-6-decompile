@@ -31,14 +31,14 @@ void *sub_144e4f4f0(struct s_144e4f4f0_0 *a1, uint32_t a2)
     do {
         v9 = *(uint32_u *)v7 & 0xfffffff;
         v10 = v1 == v9;
-        if (v9 == 0xfffffff) {
+        if (__builtin_expect(!!(v9 == 0xfffffff), 0)) {
             r10 = (r10 & 0xffffffffffffff00) | (uint8_t)v2;
             r11 = (r11 & 0xffffffffffffff00) | v10;
         } else {
             r11 = (r11 & 0xffffffffffffff00) | (v10 & v6);
             r10 = (uint32_t)r11;
         }
-        if ((uint8_t)r10 != 0) {
+        if (__builtin_expect(!!((uint8_t)r10 != 0), 1)) {
             return v7;
         }
         v7 = v7 + 28;

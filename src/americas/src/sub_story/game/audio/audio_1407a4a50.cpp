@@ -62,12 +62,12 @@ int32_t class_146528920::vf27(struct s_1401936f0_32 *a2)
         if (v4 == NULL) {
             return 0;
         }
-        a2->f0x8_32 = 0;
         v11 = v4->f0x8b_8;
+        a2->f0x8_32 = 0;
         a2->f0xc_32 = v11;
         if (v11 == 0) {
             v4 = (struct s_1407a4a50_32 *)v4->f0x20_64;
-            if ((a2->f0x10_8 & 1) == 0) {
+            if (__builtin_expect(!!((a2->f0x10_8 & 1) == 0), 0)) {
                 for (;;) {
                     if (v4 == NULL) goto break_1407a4bb2;
                     v12 = v4->f0x8b_8;

@@ -6,7 +6,7 @@
 
 void sub_1420d6350(struct s_1420d6350_0 *a1)
 {
-    uint16_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16;
+    int16_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16;
 
     v1 = a1->f0xb4_16;
     if (v1 != 0xffff) {

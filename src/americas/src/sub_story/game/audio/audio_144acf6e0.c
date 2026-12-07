@@ -8,7 +8,7 @@ void sub_144acf6e0(struct s_144acf6e0_0 *a1)
     void *v2;
     uint64_t v3, v5;
     float v4, v6, v9;
-    uint32_t v8;
+    int32_t v8;
 
     v1 = a1->f0xadb8_32;
     if (v1 != 0) {

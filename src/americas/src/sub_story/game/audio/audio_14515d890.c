@@ -10,7 +10,7 @@ uint128_t sub_14515d890(uint128_t a1, uint128_t a2)
     if (!(v1 > as_f32((uint32_t)a1))) {
         v1 = as_f32((uint32_t)a1);
     }
-    if (!(1e-6f >= v1)) {
+    if (__builtin_expect(!!(!(1e-6f >= v1)), 0)) {
         a2 = a1;
     }
     return a2;

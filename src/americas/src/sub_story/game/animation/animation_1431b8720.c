@@ -9,8 +9,8 @@ void sub_1431b8720(uint32_t a1, struct s_1431b8720_1 *a2)
     void *v2;
 
     if (a1 != 0) {
-        v1 = a2->f0x4_32;
         v2 = (void *)a2->f0x8_64;
+        v1 = a2->f0x4_32;
         a2->f0x4_32 = v1 + 1;
         *(uint32_u *)(v2 + ((uint64_t)v1 << 2)) = a1;
     }

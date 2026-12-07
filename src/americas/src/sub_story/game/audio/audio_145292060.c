@@ -16,7 +16,7 @@ int32_t sub_145292060(void)
     v1 = *(uint32_u *)&g_14ab73a90;
     v2 = *(uint32_u *)&g_14ab73a94;
     v3 = v1 - v2;
-    if (v1 != v2) {
+    if (__builtin_expect(!!(v1 != v2), 1)) {
         v4 = (void *)(*(uint64_u *)&g_14ab73aa0 + 0x8aaa);
         v5 = 0;
         v6 = 0;

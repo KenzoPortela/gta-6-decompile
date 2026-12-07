@@ -4,7 +4,7 @@
 
 void sub_142079ca0(uint32_t a1, void *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         VCALL(a2, 6)(a2, a1, 21); return;
     }
     return;

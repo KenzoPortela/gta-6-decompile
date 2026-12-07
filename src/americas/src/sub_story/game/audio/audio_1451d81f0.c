@@ -10,7 +10,7 @@ int8_t sub_1451d81f0(struct s_1451d81f0_0 *a1)
 
     if (a1 != NULL) {
         rax = (struct s_1451d81f0_32 *)a1->f0x10_64;
-        if (rax->f0x4_32 == rax->f0x0_32) {
+        if (__builtin_expect(!!(rax->f0x4_32 == rax->f0x0_32), 0)) {
             return 0;
         }
     }

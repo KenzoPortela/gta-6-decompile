@@ -12,7 +12,7 @@ int8_t sub_141d0a090(void *a1, void *a2, uint32_t a3, uint32_t a4, uint32_t a5, 
     v1 = a6;
     v2 = a7;
     v3 = a5;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         if (a3 != 4) {
             if (a3 != 3) {
                 return v2;

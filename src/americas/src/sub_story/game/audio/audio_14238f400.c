@@ -4,7 +4,7 @@
 
 struct s_14238f400_0 *sub_14238f400(struct s_14238f400_0 *a1, uint64_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = a2 - 3;
     if (v1 > 14) {

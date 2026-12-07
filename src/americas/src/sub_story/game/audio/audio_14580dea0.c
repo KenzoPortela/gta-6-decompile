@@ -10,8 +10,8 @@ int8_t sub_14580dea0(void *a1, void *a2, void *a3, uint8_t a4)
 
     v1 = *(uint128_t *)a3;
     v2 = movemask32x4(v_fcmp_oeq32x4(v1, 0));
-    if ((~(uint8_t)v2 & 7) != 0) {
-        if (a4 != 0) {
+    if (__builtin_expect(!!((~(uint8_t)v2 & 7) != 0), 1)) {
+        if (__builtin_expect(!!(a4 != 0), 0)) {
             v3 = *(uint128_t *)a2;
             v4 = v_fsub32x4(v3, *(uint128_u *)a1);
             v5 = v_fsub32x4(v1, v3);

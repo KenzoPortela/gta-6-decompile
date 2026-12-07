@@ -1227,15 +1227,15 @@ void sub_142a8fc60(void *a1)
 
 void sub_142a8fd50(void *a1)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v7;
     uint64_t v3, v4, v5, v6;
 
     sub_1400fd6e0(((struct s_1400716e0_0 *)(&g_147bd13b8)));
     v1 = *(uint16_u *)&g_147bd13a8;
     if (v1 == 0) {
-        v2 = *(ptr_u *)&g_147bd13a0;
         *(uint32_u *)&g_147bd1400 = 0;
+        v2 = *(ptr_u *)&g_147bd13a0;
         v3 = 0;
     } else {
         v2 = *(ptr_u *)&g_147bd13a0;

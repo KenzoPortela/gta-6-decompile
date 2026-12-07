@@ -6,7 +6,7 @@
 
 void sub_144964f00(struct s_144964f00_0 *a1, uint64_t a2)
 {
-    if ((uint32_t)a2 > 5) {
+    if (__builtin_expect(!!((uint32_t)a2 > 5), 0)) {
         a2 = 5;
     }
     a1->f0x8c_32 = a2;
@@ -24,7 +24,7 @@ struct s_144964f20_16 *sub_144964f20(void *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = (struct s_144964f20_16 *)v1->f0x0_64;
     local_8 = (uint64_t)v3;
-    if (((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1), 1)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_8 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_8 < v4)) == 0) {

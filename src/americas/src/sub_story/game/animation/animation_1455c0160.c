@@ -13,7 +13,7 @@ int8_t sub_1455c0160(uint32_t a1, void *a2, void *a3, void *a4)
     uint16_t v6;
 
     v1 = *(uint32_u *)&g_148982234;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return 0;
     }
     v2 = *(ptr_u *)&g_148982238;

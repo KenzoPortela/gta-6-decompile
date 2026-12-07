@@ -25,7 +25,7 @@ void sub_1458da3b0(void *a1)
 
 void sub_1458da3f0(struct s_1458da3f0_0 *a1)
 {
-    if (a1->f0xf0_32 == 7) {
+    if (__builtin_expect(!!(a1->f0xf0_32 == 7), 0)) {
         a1->f0xf0_32 = 0;
         sub_1413b1110(a1); return;
     }

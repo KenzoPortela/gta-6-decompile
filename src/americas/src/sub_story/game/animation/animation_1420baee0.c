@@ -6,7 +6,7 @@
 
 uint64_t sub_1420baee0(void *a1, uint64_t a2)
 {
-    if ((uint32_t)a2 == 1) {
+    if (__builtin_expect(!!((uint32_t)a2 == 1), 1)) {
         return sub_14520d610();
     }
     if ((uint32_t)a2 == 2) {

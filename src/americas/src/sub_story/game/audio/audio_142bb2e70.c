@@ -96,7 +96,7 @@ void *sub_142bb2f70(uint64_t a1, void *a2, uint32_t a3, uint32_t a4)
     void *v6, *v9, *v17, *v19, *v24, *v27;
     uint64_t v16, v32;
 
-    if ((uint32_t)a1 == 0) {
+    if (__builtin_expect(!!((uint32_t)a1 == 0), 0)) {
         v1 = (uint32_t)a1 << 4;
     } else {
         v2 = a1 - 1;
@@ -145,7 +145,7 @@ void *sub_142bb2f70(uint64_t a1, void *a2, uint32_t a3, uint32_t a4)
     }
 L_b15:
     v16 = (uint64_t)(v1 >> 4) * 400 + (v1 & 0xf) * 24;
-    if (v16 == (uint64_t)((uint32_t)a1 & 0xfffffff) * 400) {
+    if (__builtin_expect(!!(v16 == (uint64_t)((uint32_t)a1 & 0xfffffff) * 400), 1)) {
         return NULL;
     }
     v17 = a2 + (v16 + 16);

@@ -23,7 +23,7 @@ void sub_144f20630(void)
 {
     uint16_t v1, v16;
     int64_t v2, v5;
-    uint32_t v3, v4, v15, v17, v19, v20;
+    int32_t v3, v4, v15, v17, v19, v20;
     struct s_144f20630_32 *v6;
     void *v7, *v11, *v12, *v13, *v14;
     uint64_t v8, v9, v10, v21, v23, v25;
@@ -43,7 +43,7 @@ void sub_144f20630(void)
         v6 = ((struct class_1465f45d0 *)(*(ptr_u *)(*(uint64_u *)&g_149ae8948 + (v2 << 3) - 8)));
         v7 = (void *)v6->f0x0_64;
         v8 = *(uint64_u *)(((char *)(v7)) + 112);
-        if (v8 != (uint64_t)sub_1456e7ce0) {
+        if (__builtin_expect(!!(v8 != (uint64_t)sub_1456e7ce0), 1)) {
             if (((uint8_t (*)(FD_ANYARGS))((fn_t)v8))(v6)   == 0) goto continue_b12;
             v7 = (void *)v6->f0x0_64;
         }
@@ -66,7 +66,7 @@ void sub_144f20630(void)
                 v6->f0x44_32 = 0;
                 v11 = ((char *)((void *)v6)) + 80;
                 v12 = (void *)v6->f0x48_64;
-                if ((v11 != v12 || v12 == NULL) && v11 != v12 && v12 != NULL) {
+                if (__builtin_expect(!!((v11 != v12 || v12 == NULL) && v11 != v12 && v12 != NULL), 1)) {
                     sub_144d9c130(((uint64_t)(v12)));
                 }
                 v6->f0x40_32 = 1;
@@ -78,7 +78,7 @@ void sub_144f20630(void)
             v6->f0x134_32 = 0;
             v13 = ((char *)((void *)v6)) + 320;
             v14 = (void *)v6->f0x138_64;
-            if ((v13 != v14 || v14 == NULL) && v13 != v14 && v14 != NULL) {
+            if (__builtin_expect(!!((v13 != v14 || v14 == NULL) && v13 != v14 && v14 != NULL), 1)) {
                 sub_144d9c130(((uint64_t)(v14)));
             }
             v6->f0x130_32 = 1;
@@ -89,7 +89,7 @@ void sub_144f20630(void)
         v15 = atomic_add32((uint64_t)&g_149ae8930, 0xffffffff);
         v16 = *(uint16_u *)&g_149ae8950;
         v17 = (uint64_t)v16 - 1;
-        if ((int32_t)v17 > (uint16_t)v5) {
+        if (__builtin_expect(!!((int32_t)v17 > (uint16_t)v5), 1)) {
             v18 = concat256_128(__clobbered_ymm3h, __clobbered_xmm3);
             v19 = (uint32_t)v2 & 0xffff;
             v20 = (v1 - v4) & 0xffff;
@@ -135,8 +135,8 @@ uint64_t class_1465f4730__vf2(struct class_1465f4730 *self)
     uint8_t local_20[12];
 
     *(uint32_u *)local_20 = 2;
-    v1 = *(uint64_u *)&g_149ae8960;
     *(uint32_u *)&local_20[4] = self->f0x5b58_32;
+    v1 = *(uint64_u *)&g_149ae8960;
     *(uint32_u *)&local_20[8] = 0;
     XApuEnqueueCommand(v1, local_20, 0);
     return sub_144eaa940(self->f0x5b58_32, 3);
@@ -161,7 +161,7 @@ void sub_144f20990(struct s_144f20990_0 *a1, uint8_t a2)
     void *v6;
     uint32_t v7;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = a1->f0x4_32;
         v2 = (struct s_144f20990_32 *)a1->f0x8_64;
         sub_1443a7770(((struct s_1443a7770_0 *)(v2)), ((struct s_1443a7770_1 *)(((char *)((void *)v2)) + v1 * 40)), v1);
@@ -172,9 +172,9 @@ void sub_144f20990(struct s_144f20990_0 *a1, uint8_t a2)
         v5 = v3;
     } else {
         do {
-            if ((uint8_t)sub_144f20a60(v3->f0x14_32) == 0) {
-                v4 = a1->f0x4_32;
+            if (__builtin_expect(!!((uint8_t)sub_144f20a60(v3->f0x14_32) == 0), 0)) {
                 v5 = (struct s_144f20990_32 *)a1->f0x8_64;
+                v4 = a1->f0x4_32;
                 break;
             }
             sub_144f20ad0(v3);
@@ -204,11 +204,11 @@ int8_t sub_144f20a60(int32_t a1)
     uint32_t v3;
 
     v1 = (int64_t)a1 * 12 + (uint64_t)g_149ae8c98;
-    if (*(uint32_u *)v1 != -1) {
+    if (__builtin_expect(!!(*(uint32_u *)v1 != -1), 0)) {
         return 0;
     }
     v2 = *(uint16_u *)&g_149ae8b6a;
-    if (v2 != 128) {
+    if (__builtin_expect(!!(v2 != 128), 1)) {
         *(uint16_u *)&g_149ae8b6a = *(uint16_u *)(g_149ae8b6c + ((uint64_t)v2 << 1));
         *(uint32_u *)v1 = v2;
         v3 = *(uint32_u *)&g_149ae8c6c;
@@ -229,7 +229,7 @@ void sub_144f20ad0(struct s_144f20ad0_0 *a1)
     uint8_t local_58[64];
 
     v1 = *(uint32_u *)(g_149ae8c98 + (int64_t)(int32_t)a1->f0x14_32 * 12);
-    if (v1 < 0) {
+    if (__builtin_expect(!!(v1 < 0), 0)) {
         v2 = NULL;
     } else {
         v2 = (void *)((uint32_t)(v1 * 640) + *(uint64_u *)&g_149ae98a8);

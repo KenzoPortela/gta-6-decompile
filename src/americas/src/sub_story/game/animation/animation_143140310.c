@@ -238,8 +238,8 @@ void sub_143140560(struct s_143140560_0 *a1)
                 v16 = v6;
             }
         L_b42:
-            v18 = v4 + 0x1ffffff;
             v19 = v4 - 1;
+            v18 = v4 + 0x1ffffff;
             v20 = v16 >> 4;
             v21 = v20;
             v22 = v16 & 0xf;
@@ -309,7 +309,7 @@ void sub_143140560(struct s_143140560_0 *a1)
             v45 = *(uint64_u *)&g_1480030e8;
             v46 = v44;
             for (;;) {
-                if (v45 < 4294967296) {
+                if (__builtin_expect(!!(v45 < 4294967296), 0)) {
                     pause();
                     v45 = *(uint64_u *)&g_1480030e8;
                 } else {

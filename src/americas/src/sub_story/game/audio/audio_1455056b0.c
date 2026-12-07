@@ -19,7 +19,7 @@ __regs_t sub_1455056b0(struct s_1455056b0_0 *a1)
     int32_t v1;
     uint64_t v2, v4, v5, v7, v13, v15, v16;
     int64_t v3;
-    uint32_t v6, v9, v10, v11, v12, v14, v17, v21;
+    int32_t v6, v9, v10, v11, v12, v14, v17, v21;
     struct s_1455056b0_32 *v8;
     void *v18, *v19, *v20;
     uint128_t local_58;
@@ -64,7 +64,7 @@ __regs_t sub_1455056b0(struct s_1455056b0_0 *a1)
                         v13 = v8->f0x0_64;
                         if (v13 != 0) {
                             v14 = (uint32_t)*(uint8_t *)(v5 + 8) - 1;
-                            if (v14 < 4) {
+                            if (__builtin_expect(!!(v14 < 4), 1)) {
                                 v15 = (uint32_t)v7 * v8->f0x8_32;
                                 v16 = *(int32_u *)(g_14675a0b8 + ((uint64_t)v14 << 2)) + (uint64_t)g_14675a0b8;
                                 __indirect_jump(v16,   v15,   a1,   v16,   2577,   1297,   v13 + v15,   v4,   v14,   v12,   v10,   g_14675a0b8,   0x1ffff,   g_14abbe7c0,   v3,   v2);

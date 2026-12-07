@@ -42,14 +42,14 @@ struct class_1466384b0 *class_1466384b0::deleting_dtor(uint64_t a2)
 
     self->vt = ((struct class_1466384b0_vtbl *)((void *)&g_1466384b0));
     v1 = self->f0x28_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)self->f0x18_64;
         v3 = v1 - 1;
         self->f0x28_64 = v3;
         v4 = ((char *)(v2)) + v1 * 24 - 24;
         do {
             v5 = *(uint64_u *)v4;
-            if (v5 != 0) {
+            if (__builtin_expect(!!(v5 != 0), 0)) {
                 v6 = (struct class_14663bde0 *)self->f0x8_64;
                 v6->vt->vf12__purecall(v6, v5);
                 v7 = self->f0x28_64;
@@ -91,14 +91,14 @@ struct class_1466313e0 *class_1466313e0::deleting_dtor(uint64_t a2)
 
     self->vt = ((struct class_1466313e0_vtbl *)((void *)&g_1466313e0));
     v1 = self->f0x30_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)self->f0x20_64;
         v3 = v1 - 1;
         self->f0x30_64 = v3;
         v4 = ((char *)(v2)) + v1 * 24 - 24;
         do {
             v5 = *(uint64_u *)v4;
-            if (v5 != 0) {
+            if (__builtin_expect(!!(v5 != 0), 0)) {
                 v6 = (struct class_14663bde0 *)self->f0x10_64;
                 v6->vt->vf12__purecall(v6, v5);
                 v7 = self->f0x30_64;
@@ -228,14 +228,14 @@ void class_146631320::dtor()
     self->f0x18_64 = (uint64_t)&g_146631340;
     sub_1456c0630(self);
     v1 = self->f0x1970_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)self->f0x1960_64;
         v3 = v1 - 1;
         self->f0x1970_64 = v3;
         v4 = ((char *)(v2)) + v1 * 24 - 24;
         do {
             v5 = *(uint64_u *)v4;
-            if (v5 != 0) {
+            if (__builtin_expect(!!(v5 != 0), 0)) {
                 v6 = (struct class_14663bde0 *)self->f0x1950_64;
                 v6->vt->vf12__purecall(v6, v5);
                 v7 = self->f0x1970_64;
@@ -252,14 +252,14 @@ void class_146631320::dtor()
     self->f0x1970_64 = 0;
     *(uint128_u *)&self->f0x1960_64 = 0;
     v9 = self->f0x1948_64;
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         v10 = (void *)self->f0x1938_64;
         v11 = v9 - 1;
         self->f0x1948_64 = v11;
         v12 = ((char *)(v10)) + v9 * 24 - 24;
         do {
             v13 = *(uint64_u *)v12;
-            if (v13 != 0) {
+            if (__builtin_expect(!!(v13 != 0), 0)) {
                 v14 = (struct class_14663bde0 *)self->f0x1928_64;
                 v14->vt->vf12__purecall(v14, v13);
                 v15 = self->f0x1948_64;
@@ -287,14 +287,14 @@ void class_146631320::dtor()
     v21->vt->vf12__purecall(v21, self->f0x18a8_64);
     self->f0x12d8_64 = (uint64_t)&g_1466384b0;
     v22 = self->f0x1300_64;
-    if (v22 != 0) {
+    if (__builtin_expect(!!(v22 != 0), 0)) {
         v23 = (void *)self->f0x12f0_64;
         v24 = v22 - 1;
         self->f0x1300_64 = v24;
         v25 = ((char *)(v23)) + v22 * 24 - 24;
         do {
             v26 = *(uint64_u *)v25;
-            if (v26 != 0) {
+            if (__builtin_expect(!!(v26 != 0), 0)) {
                 v27 = (void *)self->f0x12e0_64;
                 VCALL(v27, 12)(v27, v26);
                 v28 = self->f0x1300_64;
@@ -312,14 +312,14 @@ void class_146631320::dtor()
     *(uint128_u *)&self->f0x12f0_64 = 0;
     self->f0x11b8_64 = (uint64_t)&g_1466313e0;
     v30 = self->f0x11e8_64;
-    if (v30 != 0) {
+    if (__builtin_expect(!!(v30 != 0), 0)) {
         v31 = (void *)self->f0x11d8_64;
         v32 = v30 - 1;
         self->f0x11e8_64 = v32;
         v33 = ((char *)(v31)) + v30 * 24 - 24;
         do {
             v34 = *(uint64_u *)v33;
-            if (v34 != 0) {
+            if (__builtin_expect(!!(v34 != 0), 0)) {
                 v35 = (void *)self->f0x11c8_64;
                 VCALL(v35, 12)(v35, v34);
                 v36 = self->f0x11e8_64;

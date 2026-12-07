@@ -13,7 +13,7 @@ void sub_140a9adf0(struct class_1466a5a40 *a1, struct s_140a9ae10_0 *a2, uint32_
 
 void sub_140a9ae10(struct s_140a9ae10_0 *a1, uint32_t a2, struct class_1466a5a40 *a3)
 {
-    if (a2 == 0x12110fe4) {
+    if (__builtin_expect(!!(a2 == 0x12110fe4), 1)) {
         a1->f0xc0_64 = (uint64_t)a3;
         return;
     }

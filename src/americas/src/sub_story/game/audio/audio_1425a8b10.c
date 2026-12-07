@@ -11,7 +11,7 @@ void sub_1425a8b10(uint128_t a1, uint128_t a2)
     uint128_t v3;
     uint64_t v4, v5;
 
-    if (!(0.0f > as_f32((uint32_t)a2))) {
+    if (__builtin_expect(!!(!(0.0f > as_f32((uint32_t)a2))), 0)) {
         if (as_f32((uint32_t)a2) > 80000.0f) {
             a1 = insert128(a1, as_u32(as_f32((uint32_t)a1) + -89.51f), 0, 32);
         } else {

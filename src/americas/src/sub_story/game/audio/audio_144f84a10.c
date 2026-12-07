@@ -8,7 +8,7 @@
 int8_t sub_144f84a10(void *a1, void *a2, uint32_t a3, void *a4)
 {
     uint32_t v1;
-    uint8_t v2;
+    int8_t v2;
     uint64_t v3;
     uint128_t local_38;
     uint128_t local_28;
@@ -41,7 +41,7 @@ int8_t sub_144f84aa0(void *a1, uint32_t a2, void *a3)
 {
     uint32_t local_14;
 
-    if ((uint8_t)sub_144f84ae0(&local_14, a2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144f84ae0(&local_14, a2) != 0), 0)) {
         return sub_144f84b10(a1, local_14, a3);
     }
     *(uint128_t *)a1 = *(uint128_t *)a3;
@@ -64,7 +64,7 @@ int8_t sub_144f84b10(void *a1, uint32_t a2, void *a3)
 {
     uint64_t rax;
 
-    if (a2 > 3) {
+    if (__builtin_expect(!!(a2 > 3), 0)) {
         if (a2 > 10) {
             return 0;
         }
@@ -85,7 +85,7 @@ int8_t sub_144f84b40(struct s_14436dca0_0 *a1, uint32_t a2, void *a3)
     uint128_t local_28;
 
     v1 = sub_144f84ae0(&local_2c, a2);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         v2 = local_2c;
         local_28 = *(uint128_t *)a3;
         v1 = sub_1400f35a0(a1, v2, &local_28);

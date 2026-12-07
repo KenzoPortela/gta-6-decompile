@@ -29,7 +29,7 @@ int32_t sub_14194df00(uint32_t a1, uint32_t a2)
         v3 = v7 >= a1 ? v5 : ~v5 + v3;
         v4 = (struct s_14194df00_32 *)(v7 < a1 ? (uint64_t)v6 + 16 : (uint64_t)v4);
     } while ((int64_t)v3 > 0);
-    if ((uint64_t)v4 != (uint64_t)v2 + ((uint32_t)v1 << 4) && v4->f0x0_32 == a1) {
+    if (__builtin_expect(!!((uint64_t)v4 != (uint64_t)v2 + ((uint32_t)v1 << 4) && v4->f0x0_32 == a1), 0)) {
         v8 = (struct s_14194df70_0 *)v4->f0x8_64;
         if (v8 != NULL) {
             return sub_14194df70(v8, a2);

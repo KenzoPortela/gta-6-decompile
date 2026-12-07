@@ -4,7 +4,7 @@
 
 void *sub_14461a700(struct s_14461a700_0 *a1, uint32_t a2, uint32_t a3)
 {
-    if (a1->f0x0_32 == a2 && a1->f0x4_32 == a3) {
+    if (__builtin_expect(!!(a1->f0x0_32 == a2 && a1->f0x4_32 == a3), 1)) {
         return (void *)a1;
     }
     if (a1->f0x10_32 == a2 && a1->f0x14_32 == a3) {

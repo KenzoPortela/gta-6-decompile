@@ -53,7 +53,7 @@ void sub_141b7b3e0(struct s_141b7b3e0_0 *a1, uint128_t a2)
         v11 = (struct s_141b7b3e0_34 *)sub_141b7b4f0(v8);
         if (v11 == NULL) goto continue_b5;
         ((void (*)(FD_ANYARGS))sub_14006d3e0)(v5->f0x8_64,   &v12);
-        if ((uint8_t)v6 != (uint8_t)v12) {
+        if (__builtin_expect(!!((uint8_t)v6 != (uint8_t)v12), 0)) {
             v11->f0x1c_8 = v12;
         }
     continue_b5:
@@ -70,7 +70,7 @@ void *sub_141b7b4f0(uint32_t a1)
 
     if ((a1 & 0x3e0000) == 0x40000) {
         v1 = *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 3) << 1));
-        if (v1 != 0xffff) {
+        if (__builtin_expect(!!(v1 != 0xffff), 0)) {
             v2 = *(ptr_u *)&g_14abbe000;
             return (void *)(v1 * v2->f0x38_64 + v2->f0x30_64);
         }

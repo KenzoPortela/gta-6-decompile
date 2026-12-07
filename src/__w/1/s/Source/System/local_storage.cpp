@@ -59,7 +59,7 @@ struct s_145638c30_0 *sub_145638c30(struct s_145638c30_0 *a1, struct s_145638c30
     if (v1 != v2) {
         v3 = (uint64_t)v2 - (uint64_t)v1;
         v4 = (void *)sub_1456136d0();
-        if (v4 == NULL) {
+        if (__builtin_expect(!!(v4 == NULL), 0)) {
             ((struct class_146623640 *)((struct class_146623640 *)local_28))->ctor_4();
             _CxxThrowException(local_28, &g_1467e1988);
         }
@@ -96,8 +96,8 @@ struct s_145638d10_0 *sub_145638d10(struct s_145638d10_0 *a1, void *a2)
     uint64_t shadow_0;
     uint64_t shadow_2;
 
-    shadow_0 = (uint64_t)a1;
     a1->f0x0_64 = 0;
+    shadow_0 = (uint64_t)a1;
     a1->f0x8_64 = 0;
     _Mtx_init_in_situ(((char *)((void *)a1)) + 16, 2);
     v1 = ((char *)((void *)a1)) + 96;
@@ -109,7 +109,7 @@ struct s_145638d10_0 *sub_145638d10(struct s_145638d10_0 *a1, void *a2)
     a1->f0x80_64 = 0;
     a1->f0x88_64 = 0;
     v2 = (struct s_145638d10_32 *)sub_1456136d0();
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_38))->ctor_4();
         _CxxThrowException(local_38, &g_1467e1988);
     }
@@ -638,7 +638,7 @@ struct s_145639be0_0 *sub_145639be0(struct s_145639be0_0 *a1, struct s_145639be0
     a1->f0x0_64 = 0;
     a1->f0x10_64 = 0;
     a1->f0x18_64 = 0;
-    if (v3 < 16) {
+    if (__builtin_expect(!!(v3 < 16), 1)) {
         v4 = 15;
         v5 = a1;
     } else {
@@ -655,8 +655,8 @@ struct s_145639be0_0 *sub_145639be0(struct s_145639be0_0 *a1, struct s_145639be0
         }
         a1->f0x0_64 = (uint64_t)v5;
     }
-    a1->f0x10_64 = v3;
     a1->f0x18_64 = v4;
+    a1->f0x10_64 = v3;
     memcpy(v5, a2, v1);
     memcpy(((char *)((void *)v5)) + v1, a3, v2);
     *(uint8_t *)(((char *)((void *)v5)) + v3) = 0;

@@ -78,13 +78,13 @@ int32_t class_146514c20::vf1(struct s_14004cb50_0 *a2, struct s_140fa45b0_2 *a3)
             v10 = ((struct class_1463e2310 *)(((char *)(v6)) + v9));
             if (*(uint32_u *)((v9 != 0 ? (uint64_t)v10 : (uint64_t)v9) + 32) == v3) break;
             v8 = v8 + 4;
-            if (v7 == v8) {
+            if (__builtin_expect(!!(v7 == v8), 1)) {
                 return v2;
             }
         }
     } else {
         v11 = v1->f0x14_32 - 1;
-        if (v11 < 0) {
+        if (__builtin_expect(!!(v11 < 0), 0)) {
             return v2;
         }
         v12 = (void *)v1->f0x18_64;
@@ -111,7 +111,7 @@ int32_t class_146514c20::vf1(struct s_14004cb50_0 *a2, struct s_140fa45b0_2 *a3)
         return v2;
     }
     ((struct class_1463e2020 *)((struct class_1463e2020 *)local_98))->ctor_45();
-    if ((uint8_t)sub_144e682e0(v10, ((struct s_144e68240_1 *)(local_98))) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e682e0(v10, ((struct s_144e68240_1 *)(local_98))) != 0), 0)) {
         v19 = *(uint32_u *)sub_1432ea540(((void *)(*(uint64_u *)&local_98[32])));
         this->f0x170_32 = v19 != 0 ? v19 : 0xc5632281;
     }
@@ -147,7 +147,7 @@ int8_t class_146514c20::vf42(struct s_140fa47c0_1 *a2)
     uint8_t v2;
 
     v1 = (struct s_140fa47c0_32 *)a2->f0x848_64;
-    if (v1 == NULL || (*(uint8_t *)(v1->f0x20_64 + 153) & 7) != 5) {
+    if (__builtin_expect(!!(v1 == NULL || (*(uint8_t *)(v1->f0x20_64 + 153) & 7) != 5), 0)) {
         v2 = 0;
     } else {
         this->vt->vf23(this);
@@ -159,7 +159,7 @@ int8_t class_146514c20::vf42(struct s_140fa47c0_1 *a2)
 int8_t class_146514850::sub_140fa4800(struct s_14004cb50_0 *a2)
 {
     void *rax;
-    uint32_t v1, v2, v4, v6, v7, v8, v12, v16;
+    int32_t v1, v2, v4, v6, v7, v8, v12, v16;
     uint64_t v3, v9, v11, v14, v15;
     struct s_140fa4800_32 *v5;
     void *v10, *v13;
@@ -236,7 +236,7 @@ int8_t class_146514850::sub_140fa4800(struct s_14004cb50_0 *a2)
     }
 L_b25:
     *(uint32_u *)&local_90[4] = 0;
-    if ((void *)local_80 != rax && rax != NULL) {
+    if (__builtin_expect(!!((void *)local_80 != rax && rax != NULL), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(rax,   &rax);
     }
     this->f0x5e_8 = (this->f0x5e_8 & 0xbf) | ((this->f0x54_32 != -1) << 6);
@@ -280,9 +280,9 @@ void class_146514c20::vf23()
     do {
         v8 = *(uint32_u *)*(uint64_u *)(((char *)((void *)v3)) + v7 + 8);
         v9 = this->f0x124_32;
-        if (v9 == this->f0x120_32) {
+        if (__builtin_expect(!!(v9 == this->f0x120_32), 0)) {
             v10 = (v9 < 2 ? 1 : v9 >> 1) + v9;
-            if (v10 < 5) {
+            if (__builtin_expect(!!(v10 < 5), 0)) {
                 v11 = v9;
                 v12 = v6;
             } else {
@@ -336,7 +336,7 @@ int8_t class_146514a70::vf2(struct s_14004cb50_0 *a2)
     struct s_140fa4b30_41 *v54;
     uint8_t local_168[160];
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return 0;
     }
     ((struct class_146514850 *)(this))->sub_14046abc0();
@@ -471,7 +471,7 @@ int8_t class_146514a70::vf2(struct s_14004cb50_0 *a2)
         return 0;
     }
     v30 = this->f0x54_32;
-    if ((int32_t)v30 < 0 || v12 != 1) {
+    if (__builtin_expect(!!((int32_t)v30 < 0 || v12 != 1), 0)) {
         this->f0x70_64 = 0;
         return 0;
     }
@@ -538,7 +538,7 @@ int8_t class_146514a70::vf2(struct s_14004cb50_0 *a2)
             break;
         continue_b71:
             v46 = v46 + 1;
-            if (v42 == v46) {
+            if (__builtin_expect(!!(v42 == v46), 0)) {
                 v49 = v42;
                 break;
             }
@@ -580,12 +580,12 @@ int8_t class_146514d80::vf42(struct s_140fa5050_1 *a2)
     uint32_t v3, v4, v9, v16, v17, v18;
     void *v5, *v6, *v12, *v13;
     struct s_140fa5050_33 *v10;
-    int32_t v11;
+    uint32_t v11;
     struct s_1409665a0_0 *v19;
     struct s_140fa5050_34 *v20;
 
     v1 = a2->f0x848_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return v1 != 0;
     }
     v2 = ((struct s_140049890_33 *)(*(ptr_u *)&g_14908f858));

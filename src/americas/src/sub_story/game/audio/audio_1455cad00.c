@@ -21,8 +21,8 @@ float sub_1455cad00(struct s_1455cad00_0 *a1)
         }
         v6 = 0;
     } else {
-        v7 = a1->f0xcc_f32;
         v8 = a1->f0x132_16;
+        v7 = a1->f0xcc_f32;
         __unknown("unlifted vcvtph2ps",   v8,   &v9);
         if (as_f32((uint32_t)v9) > 0.0f) {
             v10 = (struct s_1455cad00_32 *)a1->f0x80_64;

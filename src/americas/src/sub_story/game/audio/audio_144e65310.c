@@ -13,7 +13,7 @@ int32_t sub_144e65310(void *a1, int32_t a2)
     v1 = (int64_t)a2 + 24;
     for (;;) {
         v2 = *(uint32_u *)(a1 + (v1 << 2));
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 1)) {
             return v2 & 0xfffeffff;
         }
         if ((uint32_t)v1 != 27) {

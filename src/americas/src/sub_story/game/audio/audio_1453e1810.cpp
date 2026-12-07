@@ -407,7 +407,7 @@ int8_t class_14646d390::vf2(struct s_1400016d0_33 *a2, uint32_t a3, uint64_t a4)
     v7 = ((char *)((void *)this)) + 64;
     *(v256_u *)v7 = v4;
     this->f0x140_8 = this->f0x140_8 & 0xf7;
-    if ((a2->f0x31_8 & 0x10) != 0) {
+    if (__builtin_expect(!!((a2->f0x31_8 & 0x10) != 0), 0)) {
         v8 = (struct s_1453e2300_32 *)sub_1450ed6c0(a2->f0x9c_32);
         if (v8 == NULL) {
             v9 = trunc128_256(v5);
@@ -484,7 +484,7 @@ int8_t class_14646d390::vf2(struct s_1400016d0_33 *a2, uint32_t a3, uint64_t a4)
         v9 = trunc128_256(v60);
     }
     v61 = *(uint64_u *)(a2->f0x0_64 + 168);
-    if (v61 != (uint64_t)class_1462e6510__vf21) {
+    if (__builtin_expect(!!(v61 != (uint64_t)class_1462e6510__vf21), 0)) {
         v62 = ((fn_t)v61)(a2, v9);
     } else {
         v62 = class_1462e6510__vf21((struct class_1462e6510 *)a2);
@@ -495,8 +495,8 @@ int8_t class_14646d390::vf2(struct s_1400016d0_33 *a2, uint32_t a3, uint64_t a4)
         sub_140079d80(((struct s_140031d50_1 *)(((char *)((void *)this)) + 400)), a2, v1, (this->f0x127_8 & 8) >> 3, (this->f0x140_32 >> 4) & 1, 0, 0);
         v63 = this->f0x140_8 | 1;
     }
-    this->f0x140_8 = v63 & 0xfb;
     v64 = a2->f0x34_32;
+    this->f0x140_8 = v63 & 0xfb;
     v65 = (v63 & 0xf9) | (uint8_t)((v64 & 4) != 0 ? 0 : (uint32_t)((v64 >> 3) & 2));
     this->f0x140_8 = v65;
     return v65;

@@ -8,7 +8,7 @@ struct s_141f8a570_0 *sub_141f8a570(struct s_141f8a570_0 *a1, struct s_141f8a570
     void *v1;
 
     v1 = (void *)a1->f0x10_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     *(uint128_t *)a1 = *(uint128_t *)a2;

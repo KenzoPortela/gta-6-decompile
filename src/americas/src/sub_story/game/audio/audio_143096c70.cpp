@@ -10,7 +10,7 @@ uint64_t class_1463c1270::vf159(uint64_t a2)
 
     v1 = (void *)this->f0x20_64;
     v2 = (v1 == NULL) | (this->f0x68_32 == 0);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         return VCALL(v1, 159)(v1, v2);
     }
     return 0;

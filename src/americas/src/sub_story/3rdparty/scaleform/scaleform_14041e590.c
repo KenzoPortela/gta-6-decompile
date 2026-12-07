@@ -15,7 +15,7 @@ float sub_14041e590(struct s_14041e590_0 *a1, void *a2)
     uint32_t v9;
 
     v1 = (struct s_14041e590_32 *)a1->f0x18_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return as_f32((uint32_t)0);
     }
     if (v1->f0x8_32 != 0) {

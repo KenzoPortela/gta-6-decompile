@@ -320,7 +320,7 @@ void class_146719690::dtor(uint64_t x1)
 
     this->vt = ((struct class_146719690_vtbl *)((void *)&g_146719690));
     v1 = (struct s_1423dc1f0_0 *)this->f0x28_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1423dc1f0(v1, this);
     }
     this->sub_144ea6fd0();
@@ -356,7 +356,7 @@ void sub_144ea7050(struct s_144ea7050_0 *a1)
     float v4, v6;
 
     v1 = *(uint128_t *)&a1->f0xc0_32;
-    if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(0, v1)) & 7) == 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_olt32x4(0, v1)) & 7) == 0), 1)) {
         return;
     }
     v2 = v1 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
@@ -426,12 +426,12 @@ uint128_t sub_144ea70d0(struct s_144ea70d0_0 *a1)
 void sub_144ea7210(struct s_144ea7210_0 *a1, void *a2)
 {
     void *v1, *v2, *v5;
-    int32_t v3, v6;
+    uint32_t v3, v6;
     int64_t v4, v8;
     uint32_t v7;
 
     *(uint64_u *)a2 = 0xffffffff00000000;
-    if ((int32_t)a1->f0x1010_32 > 0) {
+    if (__builtin_expect(!!((int32_t)a1->f0x1010_32 > 0), 0)) {
         v1 = ((char *)(a2)) + 16;
         v2 = ((char *)((void *)a1)) + 44;
         v3 = 0;

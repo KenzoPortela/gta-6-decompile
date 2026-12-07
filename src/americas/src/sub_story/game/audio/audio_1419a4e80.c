@@ -10,9 +10,9 @@ uint64_t sub_1419a4e80(uint64_t a1, int32_t a2, int32_t a3)
     int32_t v5;
     uint64_t v6, v7;
 
-    if (((uint8_t)a1 & 3) == 0) {
+    if (__builtin_expect(!!(((uint8_t)a1 & 3) == 0), 0)) {
         v1 = (uint32_t)a1 * 0xc28f5c29 + 0x51eb850;
-        if (ror32(v1, 2) < 0x28f5c29) {
+        if (__builtin_expect(!!(ror32(v1, 2) < 0x28f5c29), 0)) {
             v2 = ror32(v1, 4) < 0xa3d70b ? (void *)&g_1465500d0 : (void *)&g_146550090;
         } else {
             v2 = (void *)&g_1465500d0;
@@ -23,7 +23,7 @@ uint64_t sub_1419a4e80(uint64_t a1, int32_t a2, int32_t a3)
     if (a3 >= 1) {
         v3 = v2 + ((int64_t)a2 << 2);
         v4 = *(uint32_u *)(v3 - 4);
-        if ((int32_t)(*(uint32_u *)v3 - v4) >= a3) {
+        if (__builtin_expect(!!((int32_t)(*(uint32_u *)v3 - v4) >= a3), 1)) {
             v5 = a1 - 1;
             v6 = (int64_t)v5 * -1374389535;
             v7 = (int64_t)v5 * 1374389535;

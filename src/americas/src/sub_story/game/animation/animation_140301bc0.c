@@ -21,7 +21,7 @@ int8_t sub_140301bc0(struct s_140301c70_0 *a1, void *a2)
 int32_t sub_140301c00(struct s_140301c00_0 *a1)
 {
     struct s_140301c00_32 *v1;
-    int16_t v2, v4, v6;
+    uint16_t v2, v4, v6;
     uint16_t v3, v5;
 
     if (a1 != NULL) {

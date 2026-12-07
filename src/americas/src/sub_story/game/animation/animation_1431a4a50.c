@@ -23,7 +23,7 @@ uint64_t sub_1431a4a50(struct s_1431a4a50_0 *a1, struct s_1431a4a50_1 *a2, float
         }
         v1 = (struct s_1431a4a50_1 *)a1->f0x8_64;
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v5 = (struct s_1431a4a50_32 *)v1->f0x18_64;
         v6 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v6 == 1) {

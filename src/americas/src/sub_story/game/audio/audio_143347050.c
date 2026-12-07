@@ -24,7 +24,7 @@ void sub_143347050(struct s_143347050_0 *a1, uint32_t a2, uint32_t a3)
     uint64_t v19, v20, v21, v27, v28, v33, v34, v39;
 
     v1 = a1->f0x10_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         sub_1419b3f20(a3); return;
     }
     v2 = (void *)a1->f0x18_64;
@@ -59,7 +59,7 @@ void sub_143347050(struct s_143347050_0 *a1, uint32_t a2, uint32_t a3)
                     v23 = *(uint128_t *)v22;
                     v24 = movemask8x16(v_select8x16(v23, v_neg8x16(v23), v23) & v_ne8x16(v23, 0));
                     v25 = v24 == 0 ? 16 : ctz32(v24);
-                    if (v16 != v17) {
+                    if (__builtin_expect(!!(v16 != v17), 1)) {
                         if (v25 == 0) break;
                         v26 = v19 - 1;
                         v27 = 0;
@@ -312,7 +312,7 @@ break_b12:
             *(uint64_u *)((void *)(v61 + v62) + 8) = 0x8080808080808080;
             v62 = v62 + 1552;
         } while (v60 != v62);
-        if (v29 != 0) {
+        if (__builtin_expect(!!(v29 != 0), 1)) {
             v63 = *(uint64_u *)&local_fc[36];
             *(uint64_u *)&local_fc[68] = (uint64_t)v29 * 1552 + v63;
             do {
@@ -372,7 +372,7 @@ break_b12:
                             v91 = *(ptr_u *)&local_fc[84];
                             *(uint64_u *)v90 = 0;
                         } else {
-                            if (v87 < 14) {
+                            if (__builtin_expect(!!(v87 < 14), 0)) {
                                 v92 = 1;
                             } else {
                                 v93 = mulhi_u64((uint64_t)v87 * 100 + 86, 0x2f149902f149903) - 1;
@@ -735,8 +735,8 @@ void sub_143347e70(struct s_143347e70_0 *a1, struct s_143347e70_1 *a2, void *a3)
             v7 = ((v5 >> 16) ^ v5) * 0x85ebca6b;
             v8 = ((v7 >> 13) ^ v7) * 0xc2b2ae35;
             v9 = (v8 >> 16) ^ v8;
-            v10 = (uint8_t)v9 & 0x7f;
             v11 = (v9 >> 7) & v6;
+            v10 = (uint8_t)v9 & 0x7f;
             for (;;) {
                 v12 = v2 + (uint64_t)v11 * 144;
                 v13 = *(uint128_t *)v12;
@@ -783,8 +783,8 @@ void sub_143347e70(struct s_143347e70_0 *a1, struct s_143347e70_1 *a2, void *a3)
                 *(uint8_t *)(v12 + v25) = v10;
                 a1->f0x4_32 = a1->f0x4_32 + 1;
                 v26 = (v11 << 4) | v25;
-                v27 = (void *)a1->f0x8_64;
                 v28 = a1->f0x0_32 << 4;
+                v27 = (void *)a1->f0x8_64;
                 if (v26 == v28) {
                     v29 = v26;
                 } else {

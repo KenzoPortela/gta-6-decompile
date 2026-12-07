@@ -6,7 +6,7 @@
 
 int8_t sub_1455ca9d0(struct s_1455ca9d0_0 *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         return sub_140005970(((uint64_t)a1 & 0xffffffffffffff00) | a1->f0x40_8);
     }
     return 1;

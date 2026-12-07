@@ -7,7 +7,7 @@ uint128_t sub_14041e6b0(struct s_14041e6b0_0 *a1, uint128_t a2)
     uint16_t v1;
     int64_t v2;
     uint128_t v3;
-    int32_t v4;
+    uint32_t v4;
     float v5;
 
     v1 = *(uint16_u *)(*(uint64_u *)(a1->f0x10_64 + 16) + 16);

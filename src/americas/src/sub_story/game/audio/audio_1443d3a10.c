@@ -25,7 +25,7 @@ void *sub_1443d3a10(struct s_1443d3a10_0 *a1, void *a2)
         v4 = 0;
     } else {
         v5 = *(ptr_u *)(v1 + (uint64_t)v2->f0x7e_8 * 0x8ad0 + 0x8ac0);
-        if (v5 == NULL) {
+        if (__builtin_expect(!!(v5 == NULL), 1)) {
             v4 = 0;
         } else {
             v6 = (uint64_t)*(uint32_u *)&g_149e2fecc * 160 + ((uint64_t)v5 + v3 * *(uint32_u *)&g_14ab73a8c);

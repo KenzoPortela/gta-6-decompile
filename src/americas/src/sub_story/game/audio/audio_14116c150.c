@@ -15,7 +15,7 @@ uint64_t sub_14116c150(struct s_14116c150_0 *a1, uint32_t a2)
         v2 = a2 >> 24;
         v3 = (void *)(*(uint64_u *)(*(uint64_u *)(a1->f0x0_64 + ((uint64_t)((a2 >> 16) & 0xff) << 3)) + 8) + (v2 * 9 + v2 * 18 + v2));
         v1 = sub_144eae890(*(uint32_u *)(v3 + 4));
-        if (v1 != 0 && *(uint8_t *)(v3 + 24) == 3) {
+        if (__builtin_expect(!!(v1 != 0 && *(uint8_t *)(v3 + 24) == 3), 1)) {
             return sub_14025f410(v3, 1);
         }
     }
@@ -31,7 +31,7 @@ int8_t sub_14116c1c0(struct s_14116c1c0_0 *a1, uint32_t a2)
         v1 = (a2 >> 16) & 0xff;
         if (v1 < a1->f0x8_16) {
             v2 = *(ptr_u *)(a1->f0x0_64 + ((uint64_t)v1 << 3));
-            if (a2 >> 24 < v2->f0x10_16) {
+            if (__builtin_expect(!!(a2 >> 24 < v2->f0x10_16), 1)) {
                 return 1;
             }
         }

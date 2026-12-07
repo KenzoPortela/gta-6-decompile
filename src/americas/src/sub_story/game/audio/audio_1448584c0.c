@@ -46,8 +46,8 @@ void sub_1448585d0(void *a1, void *a2)
     uint128_t v2, v3, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16;
     float v4;
 
-    v1 = *(uint8_t *)&g_149e70e30;
     *(uint128_t *)a1 = *(uint128_t *)a2;
+    v1 = *(uint8_t *)&g_149e70e30;
     if (v1 == 1) {
         v2 = *(uint32_u *)&g_149e585bc;
         v3 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);

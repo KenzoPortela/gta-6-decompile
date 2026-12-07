@@ -51,7 +51,7 @@ void sub_142259130(struct s_142259130_0 *a1)
     if (v1 - 1 < 2) {
         sub_142259160(a1, 3); return;
     }
-    if (v1 != 4) {
+    if (__builtin_expect(!!(v1 != 4), 1)) {
         return;
     }
     sub_142259160(a1, 5); return;
@@ -59,16 +59,14 @@ void sub_142259130(struct s_142259130_0 *a1)
 
 void sub_142259160(struct s_142259160_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v23, v24;
+    int32_t v1, v23, v24;
     uint64_t v2, v12, v21, v22, v25;
     void *v3, *v4, *v13;
     float v5, v6, v7, v8, v9, v10, v11, v14, v15, v16, v17, v18, v19, v20;
     uint32_t local_14;
 
     v1 = a2 - 1;
-    if (v1 > 4) {
-        a1->f0x10_32 = a2;
-    } else {
+    if (!(v1 > 4)) {
         switch ((uint64_t)v1) {
         case 0:
             if (a1->f0x10_32 == 0) {
@@ -167,6 +165,8 @@ void sub_142259160(struct s_142259160_0 *a1, uint32_t a2)
         }
         v22 = 0;
         sub_142259160(a1, v22);
+    } else {
+        a1->f0x10_32 = a2;
     }
     a1->f0x19_8 = 1;
     return;

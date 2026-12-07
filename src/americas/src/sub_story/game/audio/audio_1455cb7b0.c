@@ -19,7 +19,7 @@ struct s_1455cb7b0_0 *sub_1455cb7b0(struct s_1455cb7b0_0 *a1, struct s_1455cb7b0
     }
     v3 = (struct s_1455cb7b0_33 *)a2->f0x10_64;
     a1->f0x10_64 = (uint64_t)v3;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = atomic_add32((uint64_t)&v3->f0x10_32, 1);
     }
     a1->f0x18_8 = a2->f0x18_8;

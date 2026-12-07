@@ -11,10 +11,10 @@ uint64_t sub_142f1c580(uint32_t a1)
     struct s_141b16390_0 *v1;
 
     v1 = *(ptr_u *)&g_14a922bd8;
-    if (a1 == 0x385530ba) {
+    if (__builtin_expect(!!(a1 == 0x385530ba), 0)) {
         return sub_141b16390(v1, 0xc0000003);
     }
-    if (a1 != 0x499ed34d) {
+    if (__builtin_expect(!!(a1 != 0x499ed34d), 1)) {
         return sub_142ede700();
     }
     return sub_141b16390(v1, 0xc0000002);

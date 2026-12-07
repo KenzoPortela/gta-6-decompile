@@ -7,7 +7,7 @@ int8_t sub_142b7ec00(uint32_t a1, void *a2, uint32_t a3)
 {
     uint64_t v1;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return 0;
     }
     v1 = (uint64_t)a1 << 3;

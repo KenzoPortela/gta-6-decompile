@@ -9,7 +9,7 @@ void sub_1431419c0(void *a1, uint8_t a2)
 
     *(uint8_t *)(a1 + 80) = a2;
     *(uint8_t *)(a1 + 81) = 0;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = atomic_cas8((uint64_t)&g_148002ee8, 0, 1);
         return;
     }

@@ -71,8 +71,8 @@ void sub_14478fba0(void *a1, void *a2, uint32_t a3, void *a4, uint64_t a5)
             v15 = v_fmuladd32x4(v37, v_shuffle32x4(v47, v47, 0, 0, 0, 0), v_fmuladd32x4(v39, v_shuffle32x4(v38, v38, 0, 0, 0, 0), v_fmul32x4(v40, v_shuffle32x4(v36, v36, 0, 0, 0, 0))));
             v49 = *(uint32_u *)(v35 + 40);
             v17 = v_fmuladd32x4(v37, v_shuffle32x4(v48, v48, 0, 0, 0, 0), v_fmuladd32x4(v39, v_shuffle32x4(v41, v41, 0, 0, 0, 0), v_fmul32x4(v40, v_shuffle32x4(v43, v43, 0, 0, 0, 0))));
-            *(uint128_t *)v35 = v15;
             *(uint128_t *)v42 = v17;
+            *(uint128_t *)v35 = v15;
             v16 = v_fmuladd32x4(v37, v_shuffle32x4(v49, v49, 0, 0, 0, 0), v_fmuladd32x4(v39, v_shuffle32x4(v46, v46, 0, 0, 0, 0), v_fmul32x4(v40, v_shuffle32x4(v45, v45, 0, 0, 0, 0))));
             *(uint128_t *)v44 = v16;
         }

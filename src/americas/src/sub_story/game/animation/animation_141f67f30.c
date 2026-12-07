@@ -51,7 +51,7 @@ void *sub_141f67f30(void *a1, uint32_t a2, struct s_141f67f30_2 *a3, struct s_14
         }
         if ((uint64_t)v7 != (uint64_t)v4 + ((uint64_t)v6 << 3) && (((uint64_t)v7 - (uint64_t)v4) & 0x7fffffff8) != 0x7fffffff8) goto continue_141f67fe0;
         v11 = a3->f0x4_32;
-        if (v11 == 0) {
+        if (__builtin_expect(!!(v11 == 0), 1)) {
             return (void *)a3;
         }
         v12 = *(ptr_u *)a1;

@@ -22,8 +22,8 @@ void sub_141549e80(struct s_141549e80_0 *a1, uint16_t a2, void *a3, void *a4)
         return;
     }
     v3 = *(ptr_u *)(v1 + 40);
-    v4 = *(ptr_u *)&g_14abbf348;
     v5 = v3 + ((uint64_t)v2 << 1);
+    v4 = *(ptr_u *)&g_14abbf348;
     do {
         v6 = *(uint16_u *)v3;
         v7 = *(uint64_u *)(a1->f0x10_64 + 72) + ((uint32_t)v6 << 6);

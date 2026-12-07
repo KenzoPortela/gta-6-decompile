@@ -21,7 +21,7 @@ void sub_141d0c450(uint64_t a1, uint128_t a2)
     uint128_t v2, v3;
     uint64_t v4;
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         a2 = __clobbered_xmm1;
         ymm1h = __clobbered_ymm1h;

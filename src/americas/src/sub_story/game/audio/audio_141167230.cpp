@@ -38,7 +38,7 @@ struct class_146478860 *class_146478860::vf3(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -53,7 +53,7 @@ void class_146478860::ctor()
     this->vt = ((struct class_146478860_vtbl *)((void *)&g_146478860));
     this->f0x18_64 = (uint64_t)&g_146477e28;
     v1 = (struct s_141167310_32 *)this->f0x48_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 1)(v1, &g_146477e28);
@@ -64,7 +64,7 @@ void class_146478860::ctor()
         }
     }
     v4 = (struct s_141167310_33 *)this->f0x38_64;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         v5 = atomic_add32((uint64_t)&v4->f0x8_32, 0xffffffff);
         if (v5 == 1) {
             VCALL(v4, 1)(v4);

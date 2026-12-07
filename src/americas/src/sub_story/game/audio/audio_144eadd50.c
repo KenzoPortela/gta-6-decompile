@@ -11,7 +11,7 @@ uint128_t sub_144eadd50(struct s_144eadd50_0 *a1, void *a2, uint8_t a3, struct s
     struct s_144eadd50_32 *v10;
     uint32_t v11;
 
-    if (a4 != NULL) {
+    if (__builtin_expect(!!(a4 != NULL), 0)) {
         if (a3 != 0) {
             v1 = *(uint128_t *)a2;
         } else {

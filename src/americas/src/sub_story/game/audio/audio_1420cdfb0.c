@@ -7,7 +7,7 @@
 
 void sub_1420cdfb0(struct s_1420cdfb0_0 *a1, uint32_t a2)
 {
-    if (a1->f0x50_32 != 2) {
+    if (__builtin_expect(!!(a1->f0x50_32 != 2), 1)) {
         sub_140fd60f0(a1, 2); return;
     }
     if (a2 == -1) {

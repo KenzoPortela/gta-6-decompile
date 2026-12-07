@@ -9,11 +9,11 @@ int32_t sub_142224250(void *a1)
     uint64_t rsi;
     uint64_t v1, v4, v5, v8, v9, v10, v11;
     uint32_t v2;
-    int32_t v3, v6, v7, v12;
+    uint32_t v3, v6, v7, v12;
 
     v1 = ((fn_t)*(uint64_u *)(*(uint64_u *)&g_14aad5eb0 + 104))(&g_14aad5eb0, a1, 0);
     v2 = (rsi & 0xffffffffffffff00) | 1;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         return v2;
     }
     v3 = *(uint32_u *)&g_14aae18f8;

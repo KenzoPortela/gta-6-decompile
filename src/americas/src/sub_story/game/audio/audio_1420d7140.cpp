@@ -7,7 +7,7 @@
 
 void class_1465f8f20::vf15()
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2;
 
     v1 = this->f0x1a4_32;

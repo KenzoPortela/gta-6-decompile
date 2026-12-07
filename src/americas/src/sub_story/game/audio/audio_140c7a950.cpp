@@ -16,7 +16,7 @@ void class_1461fcc50::dtor()
     void *v6;
 
     this->vt = ((struct class_1461fcc50_vtbl *)((void *)&g_1461fcc50));
-    if (this->f0xef_8 != 0) {
+    if (__builtin_expect(!!(this->f0xef_8 != 0), 1)) {
         v1 = this->f0xd0_64;
         if (v1 == 0) {
             return;

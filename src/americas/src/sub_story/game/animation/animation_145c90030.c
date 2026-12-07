@@ -20,7 +20,7 @@ uint64_t sub_145c90030(struct s_145c90030_0 *a1, uint32_t a2)
     v2 = a1->f0x18_64;
     *(uint64_u *)local_40 = v2;
     a1->f0x18_64 = (uint64_t)local_40;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         a1->f0x18_64 = v2;
         return (uint64_t)v1;
     }

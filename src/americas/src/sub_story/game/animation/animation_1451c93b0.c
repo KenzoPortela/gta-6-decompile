@@ -12,7 +12,7 @@ int32_t sub_1451c93b0(struct s_1451c93b0_0 *a1, uint32_t a2)
 
     v1 = a2 & 0x3fffff;
     v2 = v1 == 0x3fffff;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 1)) {
         v3 = 0xffffffff;
     } else {
         v3 = v1;

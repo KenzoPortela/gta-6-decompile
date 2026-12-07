@@ -7,7 +7,7 @@ void sub_14461b3e0(struct s_14461b3e0_0 *a1)
 {
     uint8_t v1;
 
-    if (a1->f0xa4_8 == 0) {
+    if (__builtin_expect(!!(a1->f0xa4_8 == 0), 0)) {
         v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 13))(a1);
         a1->f0xa4_8 = v1;
         if (v1 == 1) {

@@ -20,8 +20,8 @@ int8_t sub_145467f50(int32_t a1, struct s_145467f50_1 *a2, uint128_t a3, void *a
     uint32_t local_18;
     uint32_t local_10;
 
-    if (a1 != 0) {
-        if (a1 == 1) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
+        if (__builtin_expect(!!(a1 == 1), 0)) {
             v1 = a2->f0x10_32;
             v2 = a2->f0x8_32;
             local_10 = v1;

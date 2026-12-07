@@ -46,7 +46,7 @@ int8_t sub_144f86e90(struct s_144f86e90_0 *a1, struct s_144f86e90_1 *a2)
 {
     uint8_t v1, v2;
     struct s_144f86e90_32 *v3;
-    uint32_t v4;
+    int32_t v4;
 
     if (a2 == NULL) {
         a1->f0x20_64 = 0;
@@ -61,7 +61,7 @@ int8_t sub_144f86e90(struct s_144f86e90_0 *a1, struct s_144f86e90_1 *a2)
         v3 = (struct s_144f86e90_32 *)sub_144ddb100(8);
         v4 = (uint32_t)v2 - 1;
         a1->f0x2c_32 = *(uint32_u *)(g_14ab7f610 + ((int64_t)(int32_t)v3->f0xac_32 << 2));
-        if (v4 > 16) {
+        if (__builtin_expect(!!(v4 > 16), 1)) {
             return 0;
         }
         switch ((uint64_t)v4) {

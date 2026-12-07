@@ -5,7 +5,7 @@
 
 void *sub_1433f4a50(uint32_t a1)
 {
-    uint32_t v1, v3, v5, v7, v8, v11, v13, v14, v15;
+    int32_t v1, v3, v5, v7, v8, v11, v13, v14, v15;
     void *v2, *v9, *v12;
     bool v4;
     uint128_t v6, v10;

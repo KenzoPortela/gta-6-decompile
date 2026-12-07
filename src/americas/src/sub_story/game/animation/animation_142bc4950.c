@@ -48,7 +48,7 @@ uint64_t sub_142bc4950(void *a1, uint32_t a2)
         v13 = v15;
     }
     v16 = *(uint32_u *)(v14 + 4);
-    if (v16 == -1) {
+    if (__builtin_expect(!!(v16 == -1), 1)) {
         v11 = (void *)(uint64_t)v16;
     } else {
         v17 = v16 & 0x3fffff;

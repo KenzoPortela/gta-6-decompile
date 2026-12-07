@@ -10,7 +10,7 @@
 
 uint128_t class_1466fe980::vf40(struct s_144c3df10_1 *a2)
 {
-    if (!(0.0f > a2->f0x468_f32)) {
+    if (__builtin_expect(!!(!(0.0f > a2->f0x468_f32)), 1)) {
         return this->sub_144c92ba0();
     }
     return 0;
@@ -53,7 +53,7 @@ struct s_144c92b30_16 *class_1466fe980::vf44(uint64_t a2)
     this->f0x80_32 = this->f0x80_32 | (uint32_t)v2;
     sub_140c92be0(((struct class_146707380 *)(this)), 1);
     v3 = (struct s_144c92b30_16 *)this->f0x98_64;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         return ((struct s_144c92b30_16 *)(sub_140249fd0(((struct class_146707380 *)(this)), 1)));
     }
     VCALL(v3, 5)(v3, a2);

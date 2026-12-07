@@ -19,8 +19,8 @@ void sub_14027bb00(struct s_14027bb00_0 *a1, void *a2)
     v2 = a1->f0x3_8;
     v3 = a1->f0x4_8;
     *(ptr_u *)&local_a8[56] = a2;
-    v4 = a1->f0x2_8;
     v5 = a1->f0x6_8;
+    v4 = a1->f0x2_8;
     v6 = a1->f0x1_8;
     v7 = a1->f0x7_8;
     v8 = v6 & 0x7f;
@@ -77,7 +77,7 @@ void sub_14027bb00(struct s_14027bb00_0 *a1, void *a2)
         v47 = *(uint32_u *)&local_a8[48];
         v48 = *(uint32_u *)&local_a8[52];
         *(uint32_u *)&local_a8[28] = v41;
-        if (v24 == 2) {
+        if (__builtin_expect(!!(v24 == 2), 1)) {
             v49 = *(ptr_u *)&local_a8[56];
             v50 = insert128(insert128(insert128((uint128_t)v37, *(uint32_u *)&local_a8[32], 32, 32), *(uint32_u *)&local_a8[28], 64, 32), v44, 96, 32);
             v51 = *(v256_t *)&g_14615c780;

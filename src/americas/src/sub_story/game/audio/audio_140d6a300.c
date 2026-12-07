@@ -31,7 +31,7 @@ int8_t sub_140d6a360(struct s_140d6a360_0 *a1, struct s_140d6a360_1 *a2)
         v2 = 0;
     } else {
         v3 = *(uint32_u *)(a1->f0x0_64 + 3344);
-        if (a2->f0x30_8 == 2) {
+        if (__builtin_expect(!!(a2->f0x30_8 == 2), 1)) {
             return sub_140d6a620(v3);
         }
         v4 = sub_140d6a3b0(v3);
@@ -65,7 +65,7 @@ int32_t sub_140d6a3e0(struct s_140d6a3e0_0 *a1)
     uint64_t rsi;
     struct s_140d6a3e0_32 *v1;
     uint32_t v2;
-    int32_t v3;
+    uint32_t v3;
     struct s_140d6a3e0_33 *v4;
     uint64_t v5, v7;
     void *v6;
@@ -75,7 +75,7 @@ int32_t sub_140d6a3e0(struct s_140d6a3e0_0 *a1)
     v3 = v1->f0xd10_32;
     if (v3 > 445713286) {
         if (v3 < 1654393052) {
-            if (v3 > 1521764332) {
+            if (__builtin_expect(!!(v3 > 1521764332), 0)) {
                 if (v3 == 1552436057 || v3 == 1521764333) {
                     return v2;
                 }
@@ -88,7 +88,7 @@ int32_t sub_140d6a3e0(struct s_140d6a3e0_0 *a1)
                 }
             }
         } else if (v3 > 1886009121) {
-            if (v3 == 1886009122) {
+            if (__builtin_expect(!!(v3 == 1886009122), 0)) {
                 return v2;
             }
             if (v3 == 2090390023) {
@@ -164,7 +164,7 @@ void *sub_140d6a590(void *a1)
     v3 = v2 ? 0 : (uint64_t)v1;
     v4 = v2 ? 0 : (uint64_t)(v1 >> 64);
     for (;;) {
-        if (v3 >> 32 == 0) {
+        if (__builtin_expect(!!(v3 >> 32 == 0), 0)) {
             v4 = 0;
             break;
         }
@@ -188,7 +188,7 @@ int8_t sub_140d6a620(int32_t a1)
     uint8_t v1;
 
     v1 = 1;
-    if (a1 > -90390424) {
+    if (__builtin_expect(!!(a1 > -90390424), 0)) {
         if (a1 > 1252229761) {
             if (a1 > 2010688294) {
                 if (a1 == 2010688295) {
@@ -208,7 +208,7 @@ int8_t sub_140d6a620(int32_t a1)
             return v1;
         }
     } else if (a1 < -1023383112) {
-        if (a1 < -1291459257) {
+        if (__builtin_expect(!!(a1 < -1291459257), 0)) {
             if (a1 < -1558042300) {
                 if (a1 == -1971704849 || a1 == -1585692108 || a1 == -2093266958) {
                     return v1;
@@ -220,7 +220,7 @@ int8_t sub_140d6a620(int32_t a1)
             return v1;
         }
     } else if (a1 > -459798678) {
-        if (a1 > -303539446) {
+        if (__builtin_expect(!!(a1 > -303539446), 1)) {
             if (a1 == -100961487 || a1 == -303539445) {
                 return v1;
             }

@@ -8,7 +8,7 @@ uint64_t sub_142418940(void *a1, int32_t a2, void *a3)
     uint64_t v1;
 
     if (a2 < 194123749) {
-        if (a2 < -1519152404) {
+        if (__builtin_expect(!!(a2 < -1519152404), 0)) {
             if (a2 < -1600165640) {
                 if (a2 == -1833394441) {
                     *(uint32_u *)a3 = 13;
@@ -17,8 +17,8 @@ uint64_t sub_142418940(void *a1, int32_t a2, void *a3)
                     if (a2 != -1772181647) {
                         return sub_142418920(a1, (uint32_t)a2, a3);
                     }
-                    *(uint32_u *)a3 = 13;
                     v1 = (uint64_t)a1 + 140;
+                    *(uint32_u *)a3 = 13;
                 }
             } else if (a2 == -1600165640) {
                 *(uint32_u *)a3 = 13;
@@ -30,8 +30,8 @@ uint64_t sub_142418940(void *a1, int32_t a2, void *a3)
                 if (a2 != -1539497254) {
                     return sub_142418920(a1, (uint32_t)a2, a3);
                 }
-                *(uint32_u *)a3 = 13;
                 v1 = (uint64_t)a1 + 32;
+                *(uint32_u *)a3 = 13;
             }
         } else if (a2 > -404247077) {
             if (a2 == -404247076) {
@@ -41,7 +41,7 @@ uint64_t sub_142418940(void *a1, int32_t a2, void *a3)
                 *(uint32_u *)a3 = 13;
                 v1 = (uint64_t)a1 + 148;
             } else {
-                if (a2 != 2600916) {
+                if (__builtin_expect(!!(a2 != 2600916), 0)) {
                     return sub_142418920(a1, (uint32_t)a2, a3);
                 }
                 *(uint32_u *)a3 = 9;
@@ -54,7 +54,7 @@ uint64_t sub_142418940(void *a1, int32_t a2, void *a3)
             *(uint32_u *)a3 = 3;
             v1 = (uint64_t)a1 + 52;
         } else {
-            if (a2 != -627406043) {
+            if (__builtin_expect(!!(a2 != -627406043), 0)) {
                 return sub_142418920(a1, (uint32_t)a2, a3);
             }
             *(uint32_u *)a3 = 13;
@@ -62,7 +62,7 @@ uint64_t sub_142418940(void *a1, int32_t a2, void *a3)
         }
     } else if (a2 > 1278521523) {
         if (a2 > 1822413410) {
-            if (a2 == 1822413411) {
+            if (__builtin_expect(!!(a2 == 1822413411), 0)) {
                 *(uint32_u *)a3 = 13;
                 v1 = (uint64_t)a1 + 164;
             } else if (a2 == 1943517124) {
@@ -89,7 +89,7 @@ uint64_t sub_142418940(void *a1, int32_t a2, void *a3)
             v1 = (uint64_t)a1 + 76;
         }
     } else if (a2 > 1131998686) {
-        if (a2 == 1131998687) {
+        if (__builtin_expect(!!(a2 == 1131998687), 0)) {
             *(uint32_u *)a3 = 3;
             v1 = (uint64_t)a1 + 56;
         } else if (a2 == 1188179766) {

@@ -147,7 +147,7 @@ void sub_144953530(struct s_144953530_0 *a1, uint64_t a2, void *a3, uint64_t a4)
     v3 = a1->f0x8_64;
     v4 = v2;
     while (v4 != 0) {
-        if (v3 < 4294967296) {
+        if (__builtin_expect(!!(v3 < 4294967296), 0)) {
             pause();
             v3 = a1->f0x8_64;
         } else {
@@ -162,7 +162,7 @@ void sub_144953530(struct s_144953530_0 *a1, uint64_t a2, void *a3, uint64_t a4)
     v8 = a1->f0x8_64;
     local_60 = v8;
     for (;;) {
-        if (v8 > 4294967295) {
+        if (__builtin_expect(!!(v8 > 4294967295), 0)) {
             v9 = atomic_cas64((uint64_t)&a1->f0x8_64, (uint64_t)v8, (uint64_t)(v8 + -4294967296));
             v10 = v8 == v9;
             v8 = v10 ? v8 : v9;

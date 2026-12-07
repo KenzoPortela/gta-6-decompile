@@ -14,7 +14,7 @@ uint64_t class_14662f8e0::vf2()
     uint8_t v17;
 
     v1 = (struct s_144550010_32 *)this->f0x40_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = *(uint128_t *)(((char *)((void *)v1)) + 80);

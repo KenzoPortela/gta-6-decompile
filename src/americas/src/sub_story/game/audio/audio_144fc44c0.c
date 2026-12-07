@@ -14,7 +14,7 @@ int32_t sub_144fc44c0(void *a1, void *a2, int32_t a3)
 
     local_24 = 0xffffffff;
     v1 = sub_144fc4520(0, 1, &local_24);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         v2 = *(uint32_u *)&g_1475919b4;
         v3 = local_24;
         v4 = a3 / v3;

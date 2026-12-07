@@ -79,8 +79,8 @@ struct s_144cd9a10_0 *sub_144cd9820(void *a1, struct s_144cd9820_1 *a2)
     struct s_144cd9a10_0 *v1;
     uint128_t local_18;
 
-    v1 = (struct s_144cd9a10_0 *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
+    v1 = (struct s_144cd9a10_0 *)a2->f0x40_64;
     sub_144cd9a10(v1, &local_18);
     return v1;
 }
@@ -119,8 +119,8 @@ struct s_144cd99e0_0 *sub_144cd98e0(void *a1, struct s_144cd98e0_1 *a2)
     struct s_144cd99e0_0 *v1;
     uint128_t local_18;
 
-    v1 = (struct s_144cd99e0_0 *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
+    v1 = (struct s_144cd99e0_0 *)a2->f0x40_64;
     sub_144cd99e0(v1, &local_18);
     return v1;
 }

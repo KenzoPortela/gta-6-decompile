@@ -35,7 +35,7 @@ void sub_144d16210(struct s_144d16210_0 *a1, void *a2, struct s_144d16210_2 *a3,
     }
 L_b8:
     *(uint32_u *)a2 = v6;
-    if (!v1) {
+    if (__builtin_expect(!!(!v1), 0)) {
         v8 = a3->f0x18_32;
         a3->f0x18_32 = v8 - 1;
         if (v8 == 1) {

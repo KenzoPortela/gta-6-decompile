@@ -14,7 +14,7 @@ uint64_t class_146196a10::vf7(uint64_t a2)
     uint8_t local_40[8];
 
     v1 = this->vt->vf25__purecall(this, a2);
-    if (this->f0x1f_8 != 1) {
+    if (__builtin_expect(!!(this->f0x1f_8 != 1), 1)) {
         return v1;
     }
     *(uint64_u *)local_40 = 4;

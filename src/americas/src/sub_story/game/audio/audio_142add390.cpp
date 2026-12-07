@@ -22,8 +22,8 @@ void *class_146324a90::vf18(void *a2)
             v4 = v_shuffle32x4(v3, v3, 0, 0, 0, 0);
             v5 = 0;
         } else {
-            v6 = (void *)v1->f0x0_64;
             v7 = (uint32_t)v2 << 4;
+            v6 = (void *)v1->f0x0_64;
             v8 = 0;
             v9 = 0;
             do {

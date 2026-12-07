@@ -11,7 +11,7 @@ int8_t sub_144f25d00(void *a1)
 
 int8_t sub_144f25d10(void *a1)
 {
-    if ((uint8_t)(*(uint32_u *)*(uint64_u *)(a1 - 360) >> 8) > *(uint32_u *)&g_146cee310 >> 1) {
+    if (__builtin_expect(!!((uint8_t)(*(uint32_u *)*(uint64_u *)(a1 - 360) >> 8) > *(uint32_u *)&g_146cee310 >> 1), 0)) {
         return 1;
     }
     return sub_144e88fa0(a1 - 336);

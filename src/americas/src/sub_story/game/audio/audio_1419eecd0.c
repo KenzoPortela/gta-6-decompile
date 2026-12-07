@@ -32,7 +32,7 @@ int32_t sub_1419eecd0(void *a1, uint16_t a2, void *a3)
                 v4 = v5 * v1->f0x8_32 + v1->f0x0_64;
             }
         }
-        if (v4 == (uint64_t)a3) {
+        if (__builtin_expect(!!(v4 == (uint64_t)a3), 0)) {
             v7 = v2;
             break;
         }

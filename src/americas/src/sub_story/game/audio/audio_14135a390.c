@@ -4,7 +4,7 @@
 
 int8_t sub_14135a390(uint32_t a1)
 {
-    if (a1 > 127) {
+    if (__builtin_expect(!!(a1 > 127), 0)) {
         return 0;
     }
     return (*(uint8_t *)(g_1465a0350 + a1) & 2) >> 1;

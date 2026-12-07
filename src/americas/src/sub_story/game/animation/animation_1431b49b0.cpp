@@ -39,7 +39,7 @@ int32_t sub_1431b49b0(struct s_1431b49b0_0 *a1, struct s_1431b49b0_1 *a2, struct
     uint32_t local_3c;
 
     v1 = (uint32_t)a1->f0x8_8 - 1;
-    if (v1 > 9) {
+    if (__builtin_expect(!!(v1 > 9), 0)) {
         return 0;
     }
     switch ((uint64_t)v1) {
@@ -161,7 +161,7 @@ int8_t sub_1431b4c80(uint8_t a1, uint8_t a2, float a3, float a4)
     uint64_t v1;
     bool v2, v3;
 
-    if (a2 > 5) {
+    if (__builtin_expect(!!(a2 > 5), 0)) {
         return 0;
     }
     v1 = a2;
@@ -257,14 +257,14 @@ int32_t class_146546050::vf1(struct s_1431b4d50_1 *a2, struct s_1400262f0_0 *a3)
     }
     v9 = (void *)a3->f0x8_64;
     v10 = a3->f0x0_32 << 4;
-    if (v10 == 0) {
+    if (__builtin_expect(!!(v10 == 0), 0)) {
         v11 = 0;
     } else {
         v11 = 0;
         for (;;) {
             if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v9)) + (uint64_t)(v11 >> 4) * 144 + (v11 & 0xf)))) break;
             v12 = v11 + 1;
-            if (v10 == v12) {
+            if (__builtin_expect(!!(v10 == v12), 0)) {
                 v11 = v10;
                 break;
             }
@@ -293,13 +293,13 @@ int32_t class_146546050::vf1(struct s_1431b4d50_1 *a2, struct s_1400262f0_0 *a3)
         for (;;) {
             v24 = a2->f0x0_32;
             v25 = (struct s_1431b4d50_35 *)a2->f0x8_64;
-            if (v24 != 0) {
+            if (__builtin_expect(!!(v24 != 0), 1)) {
                 v26 = v24 - 1;
                 v27 = ((char *)((void *)v25)) + ((uint64_t)(v26 & v23) << 4);
                 v28 = *(ptr_u *)v27;
                 while (v28 != v19) {
                     if (v28 != NULL) goto continue_1431b4f46;
-                    if (a2->f0x4_32 == v24 * 75 / 100) {
+                    if (__builtin_expect(!!(a2->f0x4_32 == v24 * 75 / 100), 0)) {
                         v29 = v24 << 1;
                         local_c4 = v20;
                         v30 = ((struct s_140004550_1 *)(((char *)((void *)v25)) + ((uint64_t)v24 << 4)));
@@ -342,7 +342,7 @@ int32_t class_146546050::vf1(struct s_1431b4d50_1 *a2, struct s_1400262f0_0 *a3)
                     v27 = ((char *)((void *)v25)) + ((uint64_t)((uint32_t)(((uint64_t)v27 - (uint64_t)v25 + 16) >> 4) & v26) << 4);
                     v28 = *(ptr_u *)v27;
                 }
-                if (v11 == v10) {
+                if (__builtin_expect(!!(v11 == v10), 1)) {
                     v42 = v10;
                     break;
                 }

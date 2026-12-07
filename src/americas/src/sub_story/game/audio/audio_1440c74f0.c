@@ -4,8 +4,8 @@
 
 int8_t sub_1440c74f0(int32_t a1)
 {
-    if (a1 > 556797526) {
-        if (a1 < 1306913076) {
+    if (__builtin_expect(!!(a1 > 556797526), 0)) {
+        if (__builtin_expect(!!(a1 < 1306913076), 0)) {
             if (a1 == 556797527) {
                 return 2;
             }
@@ -14,7 +14,7 @@ int8_t sub_1440c74f0(int32_t a1)
             }
             return 0;
         }
-        if (a1 == 1702388390) {
+        if (__builtin_expect(!!(a1 == 1702388390), 1)) {
             return 1;
         }
         if (a1 != 1307531423) {

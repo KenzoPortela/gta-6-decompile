@@ -22,14 +22,14 @@ void *sub_144e589e0(uint32_t a1, void *a2, uint64_t a3)
         v5 = *(ptr_u *)(a2 + v2);
         v6 = (void *)v5->f0x0_64;
         v7 = *(uint64_u *)(v6 + 120);
-        if (v7 != (uint64_t)class_1465ea210__vf15) {
+        if (__builtin_expect(!!(v7 != (uint64_t)class_1465ea210__vf15), 0)) {
             if (((uint8_t (*)(FD_ANYARGS))((fn_t)v7))(v5, 3, (uint32_t)a3)   != 0) break;
             v3 = (void *)__clobbered_rdx;
             v4 = __clobbered_r8;
         } else {
             if (v5->f0x28_32 != 3) goto continue_b7;
             v8 = *(uint64_u *)(v6 + 96);
-            if (v8 != (uint64_t)class_1465ea210__vf12) {
+            if (__builtin_expect(!!(v8 != (uint64_t)class_1465ea210__vf12), 0)) {
                 v9 = ((fn_t)v8)(v5, v3, v4, v7);
                 v3 = (void *)__clobbered_rdx;
                 v4 = __clobbered_r8;

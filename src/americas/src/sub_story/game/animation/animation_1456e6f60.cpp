@@ -25,7 +25,7 @@ int32_t class_146509a40::vf4(struct s_140a25b10_1 *a2, uint32_t a3, uint64_t a4)
     uint128_t v1, v2, v3, v5, v6, v7, v8, v9, v10, v11, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23,
         v24, v26, v33;
     uint64_t v4, v28, v30, v37, v38, v39;
-    uint32_t v12, v13, v27, v32, v35;
+    int32_t v12, v13, v27, v32, v35;
     struct s_1456e6f60_32 *v25;
     struct s_1456e6f60_34 *v29;
     struct s_140ea44c0_2 *v31;
@@ -112,8 +112,8 @@ int32_t class_146509a40::vf4(struct s_140a25b10_1 *a2, uint32_t a3, uint64_t a4)
     *(uint8_t *)&local_2938[36] = 0;
     *(v256_u *)&local_2908[16] = v256(0, 0, 0, 0);
     *(v256_u *)local_2908 = v256(0, 0, 0, 0);
-    *(uint64_u *)&local_2908[32] = 0xffffffff00000000;
     *(uint16_u *)&local_2908[40] = 0xffff;
+    *(uint64_u *)&local_2908[32] = 0xffffffff00000000;
     *(v256_u *)&local_2908[80] = v256(0, 0, 0, 0);
     *(v256_u *)&local_2908[64] = v256(0, 0, 0, 0);
     *(uint64_u *)&local_2908[96] = 0xffffffff00000000;
@@ -264,10 +264,10 @@ int32_t class_146509a40::vf4(struct s_140a25b10_1 *a2, uint32_t a3, uint64_t a4)
     v28 = *(uint64_u *)local_31a8 + 31;
     *(uint8_t *)v28 = *(uint8_t *)v28 | 0x20;
     v29 = (struct s_1456e6f60_34 *)a2->f0x0_64;
-    if ((uint8_t)a3 != 0) {
+    if (__builtin_expect(!!((uint8_t)a3 != 0), 0)) {
         v30 = sub_144de7c70(v29->f0x6e0_32);
-        v31 = (struct s_140ea44c0_2 *)v29->f0x890_64;
         *(uint64_u *)&local_3298[24] = v30;
+        v31 = (struct s_140ea44c0_2 *)v29->f0x890_64;
     } else {
         v32 = v29->f0x6e0_32;
         *(uint64_u *)&local_3298[24] = v29->f0x890_64;
@@ -289,7 +289,7 @@ int32_t class_146509a40::vf4(struct s_140a25b10_1 *a2, uint32_t a3, uint64_t a4)
     *(uint64_u *)&local_2b78[48] = 128;
     *(uint32_u *)&local_31a8[1572] = 0;
     v39 = *(uint64_u *)&local_31a8[1576];
-    if ((uint64_t)local_2b78 != v39 && v39 != 0) {
+    if (__builtin_expect(!!((uint64_t)local_2b78 != v39 && v39 != 0), 1)) {
         sub_144d9c130(v39);
     }
     *(uint32_u *)&local_31a8[1568] = 6;

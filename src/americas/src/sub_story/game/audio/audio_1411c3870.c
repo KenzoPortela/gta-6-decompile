@@ -27,7 +27,7 @@ int8_t sub_1411c38a0(struct s_1411c38a0_0 *a1, struct s_1411c38a0_1 *a2)
     struct s_1411c38a0_33 *v17;
     float v18;
 
-    if (a1->f0x0_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_64 == 0), 1)) {
         return 0;
     }
     v1 = a1->f0x18_32;
@@ -67,7 +67,7 @@ int8_t sub_1411c38a0(struct s_1411c38a0_0 *a1, struct s_1411c38a0_1 *a2)
                 }
                 a1->f0x1c_32 = 0;
                 v17 = (struct s_1411c38a0_33 *)a1->f0x0_64;
-                if (a2 != NULL && v17->f0x8_8 != 0) {
+                if (__builtin_expect(!!(a2 != NULL && v17->f0x8_8 != 0), 0)) {
                     v18 = a2->f0x20_f32;
                     if (1.0f > v18) {
                         a1->f0x1c_f32 = v18;

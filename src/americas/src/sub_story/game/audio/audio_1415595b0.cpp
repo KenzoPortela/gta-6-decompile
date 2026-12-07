@@ -25,7 +25,7 @@ void class_1463cf220::dtor()
     this->vt = ((struct class_1463cf220_vtbl *)((void *)&g_1463cf220));
     this->vf3();
     v1 = (void *)this->f0x38_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 2)(v1);
     }
     sub_140c41c40(((struct s_140a16ed0_0 *)(((char *)((void *)this)) + 32)));
@@ -37,7 +37,7 @@ void class_1463cf160::dtor()
     void *v1;
 
     this->vt = ((struct class_1463cf160_vtbl *)((void *)&g_1463cf160));
-    if (this->f0x18_32 == 2) {
+    if (__builtin_expect(!!(this->f0x18_32 == 2), 0)) {
         v1 = (void *)this->f0x10_64;
         if (v1 != NULL) {
             VCALL(v1, 0)(v1, 1); return;
@@ -54,7 +54,7 @@ uint64_t class_1463cf220::vf3()
     v1 = sub_140c41c80(((struct s_140a16ed0_0 *)(((char *)((void *)this)) + 32)));
     this->f0x44_32 = 0;
     v2 = (void *)this->f0x38_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v1 = VCALL(v2, 2)(v2);
         this->f0x38_64 = 0;
     }

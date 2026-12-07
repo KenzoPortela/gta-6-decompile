@@ -8,10 +8,10 @@ void sub_140078c40(struct s_140078c40_0 *a1, uint64_t a2, float a3, void *a4, ui
     void *v1, *v15, *v38;
     uint16_t v2, v4, v41;
     struct s_140078c40_32 *v3;
-    int32_t v5, v6, v8, v11, v17, v25, v27, v34, v36;
+    uint32_t v5, v6, v8, v11, v17, v25, v27, v34, v36;
     struct s_140078c40_33 *v7;
     float v9, v13, v21, v28, v37;
-    int16_t v10, v19, v22, v29, v35;
+    uint16_t v10, v19, v22, v29, v35;
     uint32_t v12, v18, v23, v24, v26, v31, v32, v33, v40;
     int64_t v14, v16, v39;
     uint64_t v20, v30;
@@ -25,7 +25,7 @@ void sub_140078c40(struct s_140078c40_0 *a1, uint64_t a2, float a3, void *a4, ui
     v7 = (struct s_140078c40_33 *)v3->f0x8_64;
     v8 = v4 > (uint16_t)v6 ? (uint32_t)v4 : ((uint16_t)v6 < v2 ? (uint32_t)v6 : (uint32_t)v2);
     v9 = *(float_u *)((void *)v7 + (uint64_t)(uint32_t)a2 * 20 + 4);
-    if (!(*(float_u *)((void *)v7 + (uint64_t)(uint32_t)(v5 - 1) * 20 + 4) > v7->f0x4_f32)) {
+    if (__builtin_expect(!!(!(*(float_u *)((void *)v7 + (uint64_t)(uint32_t)(v5 - 1) * 20 + 4) > v7->f0x4_f32)), 1)) {
         v10 = a1->f0xda_16;
         v11 = a2 - 1;
         if (v11 < 1 || (uint16_t)v8 == 0) {
@@ -78,7 +78,7 @@ void sub_140078c40(struct s_140078c40_0 *a1, uint64_t a2, float a3, void *a4, ui
                         break;
                     }
                     v26 = (uint32_t)v20 + 1;
-                    if (v18 + v26 == 0) {
+                    if (__builtin_expect(!!(v18 + v26 == 0), 0)) {
                         v19 = v10;
                         v20 = v23;
                         break;
@@ -167,7 +167,7 @@ void sub_140078c40(struct s_140078c40_0 *a1, uint64_t a2, float a3, void *a4, ui
             }
         }
     }
-    if (v19 < 0 || (int16_t)a1->f0xd8_16 < 0) {
+    if (__builtin_expect(!!(v19 < 0 || (int16_t)a1->f0xd8_16 < 0), 0)) {
         *(uint16_u *)v1 = (uint16_t)v20 >= v4 ? ((uint16_t)v20 < (uint16_t)v8 ? (uint32_t)v20 : (uint32_t)v8) : (uint32_t)v4;
         v41 = a1->f0x102_16;
         v12 = (uint16_t)v12 < v41 ? (uint32_t)v41 : ((uint16_t)v12 >= (uint16_t)v8 ? (uint32_t)v8 : v12);

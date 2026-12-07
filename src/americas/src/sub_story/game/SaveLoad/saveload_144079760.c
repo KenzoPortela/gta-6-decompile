@@ -38,7 +38,7 @@ int8_t sub_144079760(struct s_144079760_0 *a1, void *a2, uint32_t a3, uint32_t a
     }
     v3 = a1->f0x4_32;
     v4 = *(uint64_u *)a2;
-    if ((v3 >> 12) & 1) {
+    if (__builtin_expect(!!((v3 >> 12) & 1), 1)) {
         v5 = NULL;
         v6 = (void *)a1 + ((uint64_t)(v3 & 0x1f) << 2) + ((uint64_t)((v3 >> 5) & 0x3f) << 2) + 8;
         do {
@@ -95,7 +95,7 @@ int32_t sub_1440798d0(struct s_1440798d0_0 *a1)
     *(uint128_t *)local_68 = 0;
     v1 = a1->f0x4_32;
     v2 = (v1 >> 5) & 0x3f;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 1)) {
         v3 = (void *)a1 + ((uint64_t)(v1 & 0x1f) << 2) + 8;
         v4 = (void *)v3 + ((uint64_t)v2 << 2);
         for (;;) {
@@ -118,7 +118,7 @@ int32_t sub_1440798d0(struct s_1440798d0_0 *a1)
             v8 = ((uint64_t)&v3->f0x4_8 & 0xffffffffffffff00) | 1;
             sub_141ceaf40(local_50, local_68, &g_1467783be, 1);
             v9 = *(uint32_u *)&local_68[4];
-            if (v9 == 0) {
+            if (__builtin_expect(!!(v9 == 0), 1)) {
                 v10 = 0;
                 goto L_b47;
             }
@@ -161,7 +161,7 @@ L_b20:
     *(uint32_u *)&local_68[4] = 0;
     v19 = a1->f0x4_32;
     v20 = (v19 >> 5) & 0x3f;
-    if (v20 == 0) {
+    if (__builtin_expect(!!(v20 == 0), 0)) {
         v21 = *(uint64_u *)&local_68[8];
         v8 = 0;
         goto L_b50;
@@ -214,12 +214,12 @@ L_b20:
             if ((uint8_t)sub_1428d7bf0(v28, &g_14678a1f7) == 0) goto continue_b43;
             v32 = (struct s_1440798d0_34 *)v28->f0x0_64;
             v33 = (uint32_t)sub_144fc21d0(((int8_t)v28->f0xf_8 < 0 ? (uint64_t)v28 : (v32 == NULL ? (uint64_t)&g_14678d1bb : (uint64_t)v32)) + 1, 0);
-            if (v33 == 0xcc2d4526) {
-                if ((uint32_t)sub_14501ad20() != 1) break;
-            } else {
+            if (!(v33 == 0xcc2d4526)) {
                 if (v33 == 0xdf3407b5) goto continue_b43;
                 if (v33 != 0x1d3530d1) break;
                 if ((uint32_t)sub_14501ad20() != 2) break;
+            } else {
+                if ((uint32_t)sub_14501ad20() != 1) break;
             }
         continue_b43:
             if (v29 == 1) {
@@ -260,7 +260,7 @@ int8_t sub_144079c40(struct s_144079c40_0 *a1)
 
     v1 = a1->f0x4_32;
     v2 = (v1 >> 5) & 0x3f;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = v1 & 0x1f;
         v4 = (void *)a1 + (v3 << 2);
         v5 = (uint64_t)v4 + ((uint64_t)v2 << 2) + 8;

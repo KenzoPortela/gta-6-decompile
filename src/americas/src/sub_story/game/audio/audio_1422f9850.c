@@ -4,10 +4,10 @@
 
 uint64_t sub_1422f9850(void *a1, void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
 
     v1 = *(uint32_u *)a2;
-    if (v1 < -43285763) {
+    if (__builtin_expect(!!(v1 < -43285763), 1)) {
         if (v1 == -833774734) {
             return (uint64_t)a1 + 24;
         }

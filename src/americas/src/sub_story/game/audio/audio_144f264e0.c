@@ -75,7 +75,7 @@ int32_t sub_144f264e0(struct s_140094f60_0 *a1, void *a2, void *a3, void *a4, ui
     *(v256_u *)&local_1e8[160] = v256(0, 0, 0, 0);
     local_268 = *(uint128_t *)a2;
     v28 = sub_144f26860(a1, &local_268, local_1e8, &local_258, &local_248, &local_238, &local_228, local_288, local_278, v8, v15);
-    if ((uint8_t)v28 != 0) {
+    if (__builtin_expect(!!((uint8_t)v28 != 0), 0)) {
         v29 = (void *)a9;
         v30 = (void *)a8;
         if ((v_fcmp_une32x4(0, *(uint128_u *)v8) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
@@ -150,8 +150,8 @@ int8_t sub_144f26860(struct s_144f26860_0 *a1, void *a2, struct s_144f26f20_0 *a
     for (;;) {
         local_1e8 = v8;
         v19 = *(uint64_u *)(a1->f0x0_64 + 160);
-        if (v19 != (uint64_t)class_14667c280__vf20) {
-            if (v19 == (uint64_t)class_14667c1b0__vf20) {
+        if (__builtin_expect(!!(v19 != (uint64_t)class_14667c280__vf20), 0)) {
+            if (__builtin_expect(!!(v19 == (uint64_t)class_14667c1b0__vf20), 0)) {
                 v20 = v_fmul32x4(v8, v8);
                 v21 = a1->f0x2c_32;
                 v22 = *(uint128_t *)((void *)a1 + 64);
@@ -188,7 +188,7 @@ int8_t sub_144f26860(struct s_144f26860_0 *a1, void *a2, struct s_144f26f20_0 *a
         v44 = v_shuffle32x4(v_fmul32x4(v8, v_fsub32x4(v27, v15)), 0, 0, 1, 2, 7);
         v45 = v_fadd32x4(v_shuffle32x4(v44, v44, 0, 2, 4, 6), v_shuffle32x4(v44, v44, 1, 3, 5, 7));
         v46 = v_fadd32x4(v_fadd32x4(v_shuffle32x4(v45, v45, 0, 2, 4, 6), v_shuffle32x4(v45, v45, 1, 3, 5, 7)), v6);
-        if ((v_fcmp_olt32x4(v46, 0) & v_fcmp_olt32x4(v43, 0)) != 0) {
+        if (__builtin_expect(!!((v_fcmp_olt32x4(v46, 0) & v_fcmp_olt32x4(v43, 0)) != 0), 0)) {
             v47 = (void *)a6;
             *(uint128_t *)&local_1d8[48] = v5;
             *(uint128_t *)&local_1d8[32] = v16;
@@ -210,7 +210,7 @@ int8_t sub_144f26860(struct s_144f26860_0 *a1, void *a2, struct s_144f26f20_0 *a
             v60 = *(uint128_t *)local_1d8;
             v61 = v_select32x4(v60, v57, v59);
             v62 = v_fadd32x4(v61, local_208);
-            if ((v_fcmp_olt32x4(v62, u128(0x3f8000003f800000, 0x3f8000003f800000)) & v_fcmp_olt32x4(0, v61)) == 0) {
+            if (__builtin_expect(!!((v_fcmp_olt32x4(v62, u128(0x3f8000003f800000, 0x3f8000003f800000)) & v_fcmp_olt32x4(0, v61)) == 0), 1)) {
                 v63 = 0;
                 break;
             }

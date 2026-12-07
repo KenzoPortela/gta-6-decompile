@@ -59,12 +59,12 @@ int8_t sub_14322d1f0(struct class_1463da960 *a1, struct s_14322d1f0_1 *a2)
     a1->f0x54_16 = 0;
     v1 = (struct s_145302dc0_1 *)a2->f0x28_64;
     v2 = (struct s_1452dfd90_0 *)a1->f0x38_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         a1->f0x54_8 = v2 == NULL ? (uint32_t)a2->f0x37_8 : 1;
         if (v2 != NULL) {
             sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));
             v3 = (struct s_1452dfd90_0 *)a1->f0x38_64;
-            if (v3 != NULL) {
+            if (__builtin_expect(!!(v3 != NULL), 0)) {
                 sub_1452dfd90(v3, ((char *)((void *)a1)) + 56);
             }
             a1->f0x38_64 = 0;

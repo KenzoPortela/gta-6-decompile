@@ -7,13 +7,13 @@
 void *class_14646dd30::vf47(void *a2)
 {
     uint128_t v1;
-    uint32_t v2, v4;
+    int32_t v2, v4;
     uint64_t v3;
 
     v1 = this->f0x2c0_32;
     v2 = this->f0x2b4_32;
     v3 = (uint64_t)this->vt->vf48;
-    if (v3 != (uint64_t)class_14646dd30__vf48) {
+    if (__builtin_expect(!!(v3 != (uint64_t)class_14646dd30__vf48), 0)) {
         v4 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v3))(this, class_14646dd30__vf48);
     } else {
         v4 = (uint32_t)((float (*)(FD_ANYARGS))class_14646dd30__vf48)(this, 128);

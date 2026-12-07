@@ -7,18 +7,18 @@ uint64_t sub_1424173d0(void *a1, int32_t a2, void *a3)
     uint64_t v1;
     uint32_t v2;
 
-    if (a2 > 882831200) {
-        if (a2 > 1712889267) {
+    if (__builtin_expect(!!(a2 > 882831200), 0)) {
+        if (__builtin_expect(!!(a2 > 1712889267), 1)) {
             if (a2 == 1712889268) {
                 v1 = 16;
             } else {
-                if (a2 != 2121452631) {
+                if (__builtin_expect(!!(a2 != 2121452631), 1)) {
                     return 0;
                 }
                 v1 = 12;
             }
         } else {
-            if (a2 == 882831201) {
+            if (__builtin_expect(!!(a2 == 882831201), 0)) {
                 v1 = 8;
                 v2 = 12;
                 *(uint32_u *)a3 = v2;

@@ -8,7 +8,7 @@ void sub_1455cadd0(void *a1, uint8_t a2, void *a3)
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39,
         v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52;
 
-    if ((a2 & 1) != 0) {
+    if (__builtin_expect(!!((a2 & 1) != 0), 0)) {
         v1 = v_fmul32x4(u128(0x3fb504f33fb504f3, 0x3fb504f33fb504f3), *(uint128_u *)a1);
         v2 = v_fmul32x4(v1, v1);
         v3 = v_shuffle32x4(v1, v1, 3, 3, 7, 7);

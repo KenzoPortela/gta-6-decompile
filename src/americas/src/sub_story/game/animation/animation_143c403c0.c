@@ -106,7 +106,7 @@ int8_t sub_143c40560(struct s_1431b8690_0 *a1)
 
 void *sub_143c40570(struct s_143c40570_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
-    uint32_t v1, v3, v5, v7, v8, v11, v13, v14, v15, v17;
+    int32_t v1, v3, v5, v7, v8, v11, v13, v14, v15, v17;
     struct s_143c40570_32 *v2;
     void *v4, *v9, *v12, *v16;
     uint128_t v6, v10;
@@ -133,7 +133,7 @@ void *sub_143c40570(struct s_143c40570_0 *a1, uint64_t a2, uint64_t a3, uint64_t
         v9 = v4 + (uint64_t)v8 * 272;
         v10 = *(uint128_t *)v9;
         v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v11 != 0) {
+        if (__builtin_expect(!!(v11 != 0), 0)) {
             v12 = v9 + 16;
             v13 = (uint16_t)v11;
             do {

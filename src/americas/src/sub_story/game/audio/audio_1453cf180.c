@@ -39,7 +39,7 @@ void sub_1453cf180(void)
     local_44 = 0;
     sub_144fc44c0(&local_48, &local_44, v1->f0xc_32);
     v2 = local_44;
-    if (v2 <= (int32_t)local_48) {
+    if (__builtin_expect(!!(v2 <= (int32_t)local_48), 0)) {
         v3 = 1;
         v4 = 0;
         v5 = 0;
@@ -56,7 +56,7 @@ void sub_1453cf180(void)
             v13 = (uint32_t)v11 & 0x1ffff;
             if (((v12 == NULL) | ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v13 << 2)) & v1->f0x30_32) != 0)) != 0) goto continue_b3;
             v14 = v12 + v13 * v1->f0x8_32;
-            if ((uint8_t)sub_1453cf4e0(v14) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_1453cf4e0(v14) != 0), 0)) {
                 sub_1407b0b60(v14);
                 sub_1407ae820(v14);
                 v15 = *(ptr_u *)&g_149e58320;
@@ -71,7 +71,7 @@ void sub_1453cf180(void)
                     *(uint32_u *)(v15->f0x28_64 + (v21 << 2)) = ((uint32_t)v18 & 0x1ffff) | v22;
                     v23 = atomic_cas64((uint64_t)&v15->f0x20_64, v18, ((v18 & 0xffffffff00000000) | v21) + 0x100000000);
                     v24 = v18 == v23;
-                    if (v18 != v23) {
+                    if (__builtin_expect(!!(v18 != v23), 0)) {
                         v18 = v24 ? v18 : v23;
                     } else {
                         break;
@@ -154,7 +154,7 @@ void sub_1453cf450(struct s_1453cf450_0 *a1)
     uint32_t v8, v9;
 
     v1 = a1->f0x358_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (int64_t)v1 << 3;
@@ -162,11 +162,11 @@ void sub_1453cf450(struct s_1453cf450_0 *a1)
     for (;;) {
         v4 = (uint64_t)a1 + v3 + 728;
         v5 = *(ptr_u *)v4;
-        if (v5 != NULL && v5->f0x28_8 == 0) {
+        if (__builtin_expect(!!(v5 != NULL && v5->f0x28_8 == 0), 1)) {
             v6 = (struct s_1453cf450_33 *)v5->f0x0_64;
             if (v6 != NULL) {
                 v7 = v6->f0xf_16;
-                if (v7 != 0) {
+                if (__builtin_expect(!!(v7 != 0), 0)) {
                     v8 = v5->f0x14_32;
                     v9 = v6->f0xd_16;
                     if ((v8 < v9 ? 0 : v8 - v9) > v7) {
@@ -193,7 +193,7 @@ int8_t sub_1453cf4e0(struct s_1453cf4e0_0 *a1)
     }
     if (a1->f0x2c8_64 == 0) {
         v1 = a1->f0x358_32;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             return 1;
         }
         v2 = ((int64_t)v1 << 3) - 8;

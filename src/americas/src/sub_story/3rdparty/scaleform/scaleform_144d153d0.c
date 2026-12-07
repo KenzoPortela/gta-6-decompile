@@ -28,8 +28,8 @@ void sub_144d15410(void *a1, uint64_t a2)
             v3 = (uint64_t)a1 + (v2 << 3) - 8;
             v4 = *(uint64_u *)v3;
             v5 = a1 + (v1 << 3);
-            *(uint64_u *)v3 = *(uint64_u *)v5;
             *(uint64_u *)v5 = v4;
+            *(uint64_u *)v3 = *(uint64_u *)v5;
             v1 = v1 - 1;
             if (v2 < v1) {
                 v2 = v2 + 1;

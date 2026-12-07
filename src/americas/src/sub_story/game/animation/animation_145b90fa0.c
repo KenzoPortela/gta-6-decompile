@@ -29,31 +29,31 @@ void sub_145b90fa0(struct s_145b90fa0_0 *a1)
     if (v2 != 0) {
         sub_141da5050(a1->f0x418_64, v2);
     }
-    if (a1->f0x40a_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x40a_16 != 0), 0)) {
         v3 = a1->f0x400_64;
         if (v3 != 0) {
             sub_144d9c130(v3);
         }
     }
-    if (a1->f0x3f2_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x3f2_16 != 0), 0)) {
         v4 = a1->f0x3e8_64;
         if (v4 != 0) {
             sub_144d9c130(v4);
         }
     }
-    if (a1->f0x3da_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x3da_16 != 0), 0)) {
         v5 = a1->f0x3d0_64;
         if (v5 != 0) {
             sub_144d9c130(v5);
         }
     }
-    if (a1->f0x3c2_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x3c2_16 != 0), 0)) {
         v6 = a1->f0x3b8_64;
         if (v6 != 0) {
             sub_144d9c130(v6);
         }
     }
-    if (a1->f0x3aa_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x3aa_16 != 0), 0)) {
         v7 = a1->f0x3a0_64;
         if (v7 != 0) {
             sub_144d9c130(v7);
@@ -324,7 +324,7 @@ void sub_145b91720(struct s_145b91720_0 *a1)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8;
 
-    if (a1->f0x7a_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x7a_16 != 0), 0)) {
         v1 = a1->f0x70_64;
         if (v1 != 0) {
             sub_144d9c130(v1);
@@ -336,19 +336,19 @@ void sub_145b91720(struct s_145b91720_0 *a1)
             sub_144d9c130(v2);
         }
     }
-    if (a1->f0x5a_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x5a_16 != 0), 0)) {
         v3 = a1->f0x50_64;
         if (v3 != 0) {
             sub_144d9c130(v3);
         }
     }
-    if (a1->f0x4a_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x4a_16 != 0), 0)) {
         v4 = a1->f0x40_64;
         if (v4 != 0) {
             sub_144d9c130(v4);
         }
     }
-    if (a1->f0x3a_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x3a_16 != 0), 0)) {
         v5 = a1->f0x30_64;
         if (v5 != 0) {
             sub_144d9c130(v5);
@@ -356,11 +356,11 @@ void sub_145b91720(struct s_145b91720_0 *a1)
     }
     if (a1->f0x2a_16 != 0) {
         v6 = a1->f0x20_64;
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             sub_144d9c130(v6);
         }
     }
-    if (a1->f0x1a_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x1a_16 != 0), 0)) {
         v7 = a1->f0x10_64;
         if (v7 != 0) {
             sub_144d9c130(v7);

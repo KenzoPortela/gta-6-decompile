@@ -52,7 +52,7 @@ uint64_t sub_14241da30(void *a1, uint32_t a2, uint32_t a3)
             v15 = (((v13 >> 22) ^ ((v18 >> 17) & 0x3ff)) | ((v18 & v17) ^ v17)) == 0 ? v16->f0x8_32 * (uint32_t)v14 + v16->f0x0_64 : 0;
         }
     }
-    if (v9 != v15) {
+    if (__builtin_expect(!!(v9 != v15), 1)) {
         if ((uint32_t)v8 == 0x1ffff) {
             v19 = 0;
         } else {
@@ -65,7 +65,7 @@ uint64_t sub_14241da30(void *a1, uint32_t a2, uint32_t a3)
                 v19 = (((v7 >> 22) ^ ((v22 >> 17) & 0x3ff)) | ((v22 & v21) ^ v21)) == 0 ? v20->f0x8_32 * (uint32_t)v8 + v20->f0x0_64 : 0;
             }
         }
-        if ((uint32_t)v14 != 0x1ffff) {
+        if (__builtin_expect(!!((uint32_t)v14 != 0x1ffff), 1)) {
             v23 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v13 >> 17) & 0x1f) << 3));
             if (v23 != NULL) {
                 v24 = v23->f0x30_32;

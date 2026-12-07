@@ -43,8 +43,8 @@ int8_t sub_1451acd90(int32_t a1, uint32_t a2, uint64_t a3)
 
 int32_t sub_1451acdd0(uint64_t a1, uint32_t a2)
 {
-    if ((uint32_t)a1 == 1) {
-        if ((uint8_t)sub_1451acf00(a2) != 0) {
+    if (__builtin_expect(!!((uint32_t)a1 == 1), 0)) {
+        if (__builtin_expect(!!((uint8_t)sub_1451acf00(a2) != 0), 0)) {
             return 29;
         }
         a1 = (uint32_t)a1;
@@ -111,7 +111,7 @@ int32_t sub_1451acfb0(struct s_1451ad0b0_0 *a1, uint64_t a2)
 {
     uint32_t v1, v2, v3, v4, v5, v6, v7;
 
-    if ((uint32_t)(a2 - 60) > 0x34b83) {
+    if (__builtin_expect(!!((uint32_t)(a2 - 60) > 0x34b83), 0)) {
         if ((int32_t)a2 < 60) {
             v1 = 0;
             v2 = 0;
@@ -128,7 +128,7 @@ int32_t sub_1451acfb0(struct s_1451ad0b0_0 *a1, uint64_t a2)
     } else {
         v7 = (uint32_t)a2 / 60;
         v4 = (uint32_t)a2 % 60;
-        if ((uint32_t)a2 < 3600) {
+        if (__builtin_expect(!!((uint32_t)a2 < 3600), 0)) {
             v1 = 0;
             v2 = 0;
             v3 = v7;

@@ -13,7 +13,7 @@ int8_t sub_145eaf4b0(struct s_145eaf4b0_0 *a1, void *a2)
     bool v10, v24;
 
     v1 = a1->f0x1a_16;
-    if (v1 != 0xffff) {
+    if (__builtin_expect(!!(v1 != 0xffff), 0)) {
         *(uint32_u *)a2 = *(uint32_u *)(a1->f0x8_64 + v1 * a1->f0x14_32);
         v2 = a1->f0x1a_16;
         v3 = a1->f0x14_32;

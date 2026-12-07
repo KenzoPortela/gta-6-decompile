@@ -43,10 +43,10 @@ int32_t sub_1406699b0(struct s_1406699b0_0 *a1, void *a2, uint64_t a3)
     }
     v8 = v6 + v3;
     *(uint16_u *)v6 = v4;
-    if ((uint16_t)a3 == 16) {
+    if (__builtin_expect(!!((uint16_t)a3 == 16), 1)) {
         *(uint128_u *)v8 = *(uint128_u *)a2;
     } else if ((uint16_t)a3 != 8) {
-        if ((uint16_t)a3 == 32) {
+        if (__builtin_expect(!!((uint16_t)a3 == 32), 0)) {
             *(v256_u *)v8 = *(v256_u *)a2;
         } else {
             memcpy(v8, a2, a3);
@@ -75,13 +75,10 @@ void sub_140669b00(struct s_140669b00_0 *a1, void *a2, int64_t a3, void *a4, uin
     v1 = (void *)a5;
     v2 = a1->f0x8_64;
     v3 = a1->f0x0_64;
-    *(uint64_u *)a2 = v3;
     v4 = v2 >> 32;
     v5 = v3 >> 32;
-    if ((((uint32_t)v3 == (uint32_t)v2) | (v5 != (uint64_t)v4)) == 0) {
-        *(uint64_u *)a4 = 0;
-        *(uint8_t *)v1 = 0;
-    } else {
+    *(uint64_u *)a2 = v3;
+    if (!((((uint32_t)v3 == (uint32_t)v2) | (v5 != (uint64_t)v4)) == 0)) {
         v6 = a1->f0x18_64;
         v7 = v6 + v5;
         if ((uint32_t)(v3 >> 32) < (uint32_t)(v2 >> 32)) {
@@ -89,7 +86,7 @@ void sub_140669b00(struct s_140669b00_0 *a1, void *a2, int64_t a3, void *a4, uin
         } else {
             v8 = a1->f0x20_64;
         }
-        if (v7 + a3 > v8 + v6) {
+        if (__builtin_expect(!!(v7 + a3 > v8 + v6), 0)) {
             v9 = (v4 >= a3) & ((uint32_t)(v3 >> 32) >= (uint32_t)(v2 >> 32));
             *(uint8_t *)v1 = v9;
             if (v9 != 0) {
@@ -101,6 +98,9 @@ void sub_140669b00(struct s_140669b00_0 *a1, void *a2, int64_t a3, void *a4, uin
             *(uint8_t *)v1 = 0;
         }
         *(uint64_u *)a4 = v7;
+    } else {
+        *(uint8_t *)v1 = 0;
+        *(uint64_u *)a4 = 0;
     }
     return;
 }

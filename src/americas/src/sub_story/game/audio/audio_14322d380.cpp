@@ -93,7 +93,7 @@ void class_1463da340::dtor()
         v1 = (void *)this->f0x40_64;
     }
     this->f0x3c_32 = 0;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x38_32 = 0;

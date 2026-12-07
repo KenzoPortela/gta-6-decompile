@@ -13,7 +13,7 @@ uint64_t class_1465ba3d0::vf6(uint64_t a2)
     struct s_1455caab0_33 *v6;
 
     v1 = *(uint64_u *)(this->f0x48_64 + 32);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         a2 = v1;
     }
     v2 = this->f0x64_32;
@@ -26,7 +26,7 @@ uint64_t class_1465ba3d0::vf6(uint64_t a2)
     do {
         v6 = ((struct s_140521ec0_0 *)(*(ptr_u *)(((char *)(v3)) + v5)));
         v1 = *(uint64_u *)(v6->f0x0_64 + 48);
-        if (v1 != (uint64_t)sub_141015ba0) {
+        if (__builtin_expect(!!(v1 != (uint64_t)sub_141015ba0), 0)) {
             v1 = ((fn_t)v1)(v6);
         } else {
             v6->f0x90_64 = a2;

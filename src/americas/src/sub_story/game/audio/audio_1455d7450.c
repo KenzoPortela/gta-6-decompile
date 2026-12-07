@@ -16,16 +16,16 @@ void sub_1455d7450(uint32_t a1, float a2, float a3, void *a4, uint64_t a5, uint6
     v4 = (void *)a8;
     v5 = *(uint32_u *)a4;
     v6 = v5 & 0xff;
-    if (((a2 >= 1.0f) & ((v6 != 0) & (a1 == 2))) != 0) {
+    if (__builtin_expect(!!(((a2 >= 1.0f) & ((v6 != 0) & (a1 == 2))) != 0), 1)) {
         v7 = 0;
     } else {
         v7 = v6;
     }
     v8 = v5 >> 8;
-    if ((uint32_t)v7 <= 10) {
+    if (__builtin_expect(!!((uint32_t)v7 <= 10), 0)) {
         switch ((uint64_t)(uint32_t)v7) {
         case 0:
-            if (!(a2 >= 1.0f)) {
+            if (__builtin_expect(!!(!(a2 >= 1.0f)), 1)) {
                 v7 = 0;
             } else {
                 v8 = f32_to_i64_trunc(a3 * 48000.0f);
@@ -98,12 +98,12 @@ L_b8:
     return;
 L_b18:
     v15 = *(float_u *)v1;
-    if (!(v15 >= 0.0f)) {
+    if (__builtin_expect(!!(!(v15 >= 0.0f)), 0)) {
         v7 = 2;
         goto L_b8;
     }
     v8 = f32_to_i64_trunc(v15 * 48000.0f);
-    if (v8 > 255) {
+    if (__builtin_expect(!!(v8 > 255), 0)) {
         v7 = 3;
         goto L_b8;
     }
@@ -136,7 +136,7 @@ L_b27:
         goto L_b8;
     }
     v8 = f32_to_i64_trunc(v18 * 48000.0f);
-    if (v8 > 255) {
+    if (__builtin_expect(!!(v8 > 255), 0)) {
         v7 = 9;
         goto L_b8;
     }

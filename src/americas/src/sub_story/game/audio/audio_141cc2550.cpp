@@ -12,7 +12,7 @@ void class_1465f7140::vf5(uint64_t a2, uint128_t a3)
     uint64_t v7, v10;
     uint32_t v8, v17;
 
-    if (((uint32_t)a2 & 0xfffffff0) == 400) {
+    if (__builtin_expect(!!(((uint32_t)a2 & 0xfffffff0) == 400), 0)) {
         v1 = (uint32_t)a3;
         v2 = rcpps(u128(0x41a0000041a00000, 0x41a0000041a00000));
         v3 = (uint128_t)as_u32(as_f32((uint32_t)a3) * 3.3219173f);
@@ -35,7 +35,7 @@ void class_1465f7140::vf5(uint64_t a2, uint128_t a3)
         v16 = v_shuffle32x4(v_fcmp_olt32x4(u128(0xc2c80000c2c80000, 0xc2c80000c2c80000), v_shuffle32x4(v9, v9, 0, 0, 0, 0)) & v_fmul32x4(v_fmuladd32x4(v15, v_fmuladd32x4(v15, v_fmuladd32x4(v15, v_fmuladd32x4(v15, u128(0x3c5dbe693c5dbe69, 0x3c5dbe693c5dbe69), u128(0x3d5509f93d5509f9, 0x3d5509f93d5509f9)), u128(0x3e773cc53e773cc5, 0x3e773cc53e773cc5)), u128(0x3f3168b33f3168b3, 0x3f3168b33f3168b3)), u128(0x3f8000163f800016, 0x3f8000163f800016)), v_add32x4(v_shl32x4(v14, 23), u128(0x3f8000003f800000, 0x3f8000003f800000))), *(uint128_u *)(((char *)((void *)this)) + v10 + 304), 4, 1, 6, 7);
     } else {
         v17 = a2 - 451;
-        if (v17 >= 16) {
+        if (__builtin_expect(!!(v17 >= 16), 0)) {
             if ((uint32_t)a2 == 469) {
                 if (!(20000.0f > as_f32((uint32_t)a3))) {
                     sub_1458277b0(this); return;

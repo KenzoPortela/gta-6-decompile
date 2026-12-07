@@ -15,7 +15,7 @@ __regs_t sub_141159430(struct s_1450b3ee0_0 *a1, struct s_141159430_1 *a2, uint3
     v1 = (struct s_141159470_0 *)a2->f0x40_64;
     if (v1 != NULL) {
         rax = ((int8_t (*)(FD_ANYARGS))sub_1450b3ed0)(a1, a3, a5, &local_c,   &xmm0);
-        if ((uint8_t)rax != 0) {
+        if (__builtin_expect(!!((uint8_t)rax != 0), 0)) {
             return __tailcall(sub_141159470(v1, local_c));
         }
     }
@@ -24,7 +24,7 @@ __regs_t sub_141159430(struct s_1450b3ee0_0 *a1, struct s_141159430_1 *a2, uint3
 
 void sub_141159470(struct s_141159470_0 *a1, uint64_t a2)
 {
-    if ((uint32_t)a2 > 3) {
+    if (__builtin_expect(!!((uint32_t)a2 > 3), 0)) {
         a2 = 0;
     }
     a1->f0xda4_32 = a2;

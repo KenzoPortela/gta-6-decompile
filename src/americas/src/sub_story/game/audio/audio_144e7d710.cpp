@@ -17,11 +17,11 @@ uint64_t sub_144e7d710(struct class_1461d96f0 *a1)
 {
     uint64_t v1, v2;
 
-    if (a1->f0x1c0_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x1c0_64 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = (uint64_t)a1->vt->vf16;
-        if (v2 == (uint64_t)class_1461d96f0__vf16) {
+        if (__builtin_expect(!!(v2 == (uint64_t)class_1461d96f0__vf16), 0)) {
             return class_1461d96f0__vf16(a1);
         }
         if (v2 != (uint64_t)sub_1456e7ce0) {
@@ -78,7 +78,7 @@ int8_t sub_144e7d810(struct s_144e7d8d0_0 *a1)
         v2 = 0;
     } else {
         v3 = (struct s_144e7d810_32 *)sub_144e7dec0(a1);
-        if (v3 == NULL) {
+        if (__builtin_expect(!!(v3 == NULL), 0)) {
             v2 = 0;
         } else {
             v2 = v3->f0x3d7_8;

@@ -8,7 +8,7 @@ uint64_t sub_142bb2d30(struct s_142bb2d30_0 *a1)
 {
     uint64_t v1;
 
-    if ((int32_t)a1->f0x10_32 < 0) {
+    if (__builtin_expect(!!((int32_t)a1->f0x10_32 < 0), 0)) {
         *(uint64_u *)a1->f0x0_64 = 0xc4b8bf0e06733f78;
     }
     v1 = sub_142bb2d70(*(uint32_u *)a1->f0x0_64);
@@ -31,9 +31,9 @@ uint64_t sub_142bb2d70(uint32_t a1)
         return 0;
     }
     v2 = *(uint64_u *)&g_147bdd6b0;
-    v3 = v1 - 1;
     v4 = ((a1 >> 16) ^ a1) * 0x85ebca6b;
     v5 = ((v4 >> 13) ^ v4) * 0xc2b2ae35;
+    v3 = v1 - 1;
     v6 = ((v5 >> 16) ^ v5) & v3;
     v7 = (void *)(v2 + (v6 << 4));
     v8 = *(uint32_u *)v7;

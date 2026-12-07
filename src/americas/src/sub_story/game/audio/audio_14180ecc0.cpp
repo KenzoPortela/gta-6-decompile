@@ -23,13 +23,13 @@ void sub_14180ecd0(struct class_1463245b0 *a1)
         return;
     }
     v1 = ((struct class_1463245b0 *)(*(ptr_u *)&g_14ab6c828));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         *(ptr_u *)&g_14ab6c828 = a1;
     } else {
         v1->f0x18_64 = (uint64_t)a1;
         a1->f0x20_64 = *(uint64_u *)&g_14ab6c828;
         *(ptr_u *)&g_14ab6c828 = a1;
-        if (*(uint64_u *)&g_14ab6c820 != 0) {
+        if (__builtin_expect(!!(*(uint64_u *)&g_14ab6c820 != 0), 1)) {
             *(uint64_u *)&g_14ab6c830 = *(uint64_u *)&g_14ab6c830 + 1;
             return;
         }

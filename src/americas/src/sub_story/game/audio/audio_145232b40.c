@@ -13,7 +13,7 @@ uint64_t sub_145232b40(uint32_t a1, void *a2)
     struct s_145232b40_32 *v3;
 
     v1 = a1 & 0xfffff;
-    if (v1 != 0xfffff) {
+    if (__builtin_expect(!!(v1 != 0xfffff), 0)) {
         v2 = sub_145213f70(a1);
         if ((uint32_t)v2 <= 9) {
             v3 = (struct s_145232b40_32 *)sub_144ddb100((uint32_t)v2);
@@ -47,7 +47,7 @@ uint64_t sub_145232bf0(struct s_145232bf0_0 *a1, uint64_t a2, void *a3)
     uint64_t v2;
     void *v3;
 
-    if (a1->f0xc_32 <= (uint32_t)a2) {
+    if (__builtin_expect(!!(a1->f0xc_32 <= (uint32_t)a2), 0)) {
         v1 = 0;
         v2 = 0;
     } else {

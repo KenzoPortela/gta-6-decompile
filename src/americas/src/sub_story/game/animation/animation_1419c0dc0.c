@@ -26,7 +26,7 @@ void sub_1419c0dc0(struct class_146647b60 *a1, struct s_1419c0dc0_1 *a2)
         if (v5 == NULL || v5->f0x8_64 == 0) goto continue_b7;
         v6 = a2->f0x0_64;
         v7 = a2->f0x8_64;
-        if (v6 == 0) {
+        if (__builtin_expect(!!(v6 == 0), 0)) {
             ((fn_t)v7)(v5);
         } else {
             ((fn_t)v7)(v6, v5);

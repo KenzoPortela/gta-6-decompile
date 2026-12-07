@@ -42,7 +42,7 @@ void class_1466a1ec0::vf4(struct s_1411aca00_1 *a2)
     struct s_1411aca00_37 *v10;
     struct s_1411aca00_38 *v11;
     void *v15, *v18, *v21;
-    int16_t v22;
+    uint16_t v22;
     struct s_1411aca00_42 *v24;
     uint8_t v25;
     struct s_1411aca00_43 *v26;
@@ -60,7 +60,7 @@ void class_1466a1ec0::vf4(struct s_1411aca00_1 *a2)
     if (v2 != 6) {
         if (v2 == 3) {
             v3 = ((struct s_1411aca00_34 *)(*(ptr_u *)(a2->f0x8_64 + 0x3b50)));
-            if (v3 == NULL) {
+            if (__builtin_expect(!!(v3 == NULL), 0)) {
                 v4 = v1;
                 v5 = this->f0x10_32;
                 v1 = v4;
@@ -86,7 +86,7 @@ void class_1466a1ec0::vf4(struct s_1411aca00_1 *a2)
                 sub_141372fb0(v1, (v5 << 16) | 2, 0); return;
             }
             v8 = (struct s_1411aca00_36 *)sub_1411ace30();
-            if (v8 == NULL) {
+            if (__builtin_expect(!!(v8 == NULL), 1)) {
                 return;
             }
             if (sub_1411ace00(this->f0x10_16, ((struct s_14036ec40_0 *)(a2->f0x0_64))) != 0) {
@@ -146,7 +146,7 @@ void class_1466a1ec0::vf4(struct s_1411aca00_1 *a2)
     v21 = *(ptr_u *)(*(uint64_u *)(v1->f0x28_64 + 56) + 152);
     ((struct class_146699e40 *)((struct class_146699e40 *)local_3ba8))->ctor(((struct class_146696f80 *)(*(uint64_u *)(((char *)(v21)) + ((uint64_t)*(uint8_t *)(((char *)(v21)) + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 32)), ((struct s_140034e90_1 *)(a2->f0x18_64)));
     v22 = (uint16_t)sub_14536c1f0(((void *)(*(uint64_u *)(*(uint64_u *)&local_3b98[15136] + 16))));
-    if (v22 >= 2) {
+    if (__builtin_expect(!!(v22 >= 2), 1)) {
         v23 = 1;
         do {
             sub_14540f110(((struct class_146696f80 *)(local_3ba8)), ((struct s_14001cf40_32 *)(local_3bf0)), (uint16_t)v23);
@@ -155,7 +155,7 @@ void class_1466a1ec0::vf4(struct s_1411aca00_1 *a2)
             if (v25 == 1 || v25 == 0) {
                 v26 = ((struct s_14001bfc0_32 *)(*(ptr_u *)local_3bf0));
                 v27 = *(uint32_u *)&local_3bf0[8];
-                if (v27 == (uint32_t)sub_144e05fa0(((struct class_146699e40 *)(v26->f0x8_64)))) {
+                if (__builtin_expect(!!(v27 == (uint32_t)sub_144e05fa0(((struct class_146699e40 *)(v26->f0x8_64)))), 0)) {
                     v28 = u128(0x3f80000000000000, 0x0);
                 } else {
                     v29 = VCALL(v26, 30)(v26, v27);

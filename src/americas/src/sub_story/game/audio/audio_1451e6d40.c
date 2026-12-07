@@ -15,7 +15,7 @@ void *sub_1451e6d40(struct s_1451e6d40_0 *a1, uint64_t a2)
         return (void *)a2;
     }
     v1 = (struct s_1451e6d40_33 *)a1->f0x468_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (struct s_1451e6d40_33 *)a1->f0x4a0_64;
         if (v1 == NULL) {
             return NULL;

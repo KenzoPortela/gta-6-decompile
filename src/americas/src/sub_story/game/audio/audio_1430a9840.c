@@ -11,7 +11,7 @@ void *sub_1430a9840(void *a1, uint64_t a2, void *a3)
     uint128_t local_58;
     uint64_t local_48;
 
-    if (((a2 == 0) | (a1 == NULL)) != 0) {
+    if (__builtin_expect(!!(((a2 == 0) | (a1 == NULL)) != 0), 0)) {
         v1 = NULL;
     } else {
         local_58 = *(uint128_t *)a3;

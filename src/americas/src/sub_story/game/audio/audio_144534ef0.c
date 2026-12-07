@@ -57,7 +57,7 @@ uint128_t sub_144534f90(struct s_144534f90_0 *a1)
         return xmm0;
     }
     v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         return xmm0;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
@@ -102,12 +102,12 @@ uint128_t sub_144535080(struct s_144535080_0 *a1, uint32_t a2, uint128_t a3)
     uint128_t xmm0;
     float v1, v2;
 
-    if (a2 == 0x7ab78474) {
+    if (__builtin_expect(!!(a2 == 0x7ab78474), 0)) {
         v1 = f32_max_x86(as_f32((uint32_t)a3), a1->f0x1150_f32);
         a1->f0x1150_f32 = v1;
         return insert128(a3, as_u32(v1), 0, 32);
     }
-    if (a2 == 0x4c3bcb7d) {
+    if (__builtin_expect(!!(a2 == 0x4c3bcb7d), 0)) {
         v2 = f32_max_x86(as_f32((uint32_t)a3), a1->f0x1154_f32);
         a1->f0x1154_f32 = v2;
         xmm0 = insert128(a3, as_u32(v2), 0, 32);
@@ -121,8 +121,8 @@ uint128_t sub_144535080(struct s_144535080_0 *a1, uint32_t a2, uint128_t a3)
 
 void sub_1445350c0(struct s_1445350c0_0 *a1, int32_t a2, float a3)
 {
-    if (a2 > 1441575035) {
-        if (a2 == 1441575036) {
+    if (__builtin_expect(!!(a2 > 1441575035), 0)) {
+        if (__builtin_expect(!!(a2 == 1441575036), 1)) {
             a1->f0x664_32 = as_u32(a3);
         } else if (a2 == 1626929639) {
             a1->f0x658_32 = as_u32(a3);
@@ -133,7 +133,7 @@ void sub_1445350c0(struct s_1445350c0_0 *a1, int32_t a2, float a3)
             a1->f0x65c_32 = as_u32(a3);
             return;
         }
-        if (a2 == 716472532) {
+        if (__builtin_expect(!!(a2 == 716472532), 1)) {
             a1->f0x660_32 = as_u32(a3);
             return;
         }

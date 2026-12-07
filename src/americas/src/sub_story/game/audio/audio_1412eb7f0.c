@@ -116,7 +116,7 @@ uint64_t sub_1412eb9f0(struct s_1412eb9f0_0 *a1)
         return 0;
     }
     v4 = a1->f0x4_32;
-    if (v4 == 0x1ffff) {
+    if (__builtin_expect(!!(v4 == 0x1ffff), 0)) {
         return ((uint64_t)v4 & 0xffffffffffffff00) | 1;
     }
     v5 = v4 & 0x1ffff;

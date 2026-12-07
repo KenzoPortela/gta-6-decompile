@@ -9,10 +9,10 @@ int8_t sub_14451ff70(float a1, float a2)
     uint8_t v2;
 
     v1 = *(float_u *)&g_14a9f3c50;
-    if (!(v1 > a1)) {
+    if (__builtin_expect(!!(!(v1 > a1)), 1)) {
         return 0;
     }
-    if (0.0f > a2) {
+    if (__builtin_expect(!!(0.0f > a2), 1)) {
         v2 = 1;
     } else {
         v2 = a2 >= v1;

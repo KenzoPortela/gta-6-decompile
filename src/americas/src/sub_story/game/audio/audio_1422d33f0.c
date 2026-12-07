@@ -183,7 +183,7 @@ void sub_1422d3620(void)
     sub_1456be350(&g_1474dff98);
     *(uint32_u *)&g_1474e0068 = *(uint32_u *)&g_1474e006c;
     v1 = *(ptr_u *)&g_1474e0050;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 1)(v1);

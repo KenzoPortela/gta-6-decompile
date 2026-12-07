@@ -17,7 +17,7 @@ uint64_t sub_1458a7800(struct s_1458a7800_0 *a1, struct s_1458a7800_1 *a2)
 
     a1->f0x59_8 = 1;
     v1 = a1->f0x3c_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return sub_1458a7850((void *)a1 + 56, a2);
     }
     v2 = a2->f0x0_64;

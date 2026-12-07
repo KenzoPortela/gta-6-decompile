@@ -28,10 +28,10 @@ void sub_144f88700(struct s_144f88700_0 *a1, uint64_t a2, struct s_144f88700_2 *
     uint128_t local_78;
     uint128_t local_68;
 
-    if ((a3->f0x7e_8 & 4) == 0) {
+    if (__builtin_expect(!!((a3->f0x7e_8 & 4) == 0), 1)) {
         return;
     }
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = 0;
         v2 = 0;
         for (;;) {
@@ -67,7 +67,7 @@ void sub_144f88700(struct s_144f88700_0 *a1, uint64_t a2, struct s_144f88700_2 *
             local_e8 = v5;
             sub_144f88bb0(a3, (uint32_t)v1, &local_e8, local_128, v19);
         continue_b14:
-            if (v1 == 7) {
+            if (__builtin_expect(!!(v1 == 7), 1)) {
                 return;
             }
             v1 = v1 + 1;

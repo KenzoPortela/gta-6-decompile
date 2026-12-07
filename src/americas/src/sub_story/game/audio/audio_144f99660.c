@@ -73,7 +73,7 @@ void sub_144f99710(struct s_144f99710_0 *a1)
     } else {
         v2 = v1;
     }
-    if (v2 == 2) {
+    if (__builtin_expect(!!(v2 == 2), 0)) {
         if ((uint8_t)sub_145441be0(*(uint64_u *)(g_149ab8130 + ((int64_t)(int8_t)a1->f0xa8_8 << 3))) != 0) {
             if (a1->f0xaa_8 == 1) {
                 ((void (*)(FD_ANYARGS))sub_1443b1000)(a1, 4);

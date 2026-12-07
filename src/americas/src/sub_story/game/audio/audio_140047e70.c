@@ -12,7 +12,7 @@ void sub_140047e70(void *a1, uint32_t a2, uint32_t a3, void *a4, uint64_t a5)
     v1 = (void *)a5;
     v2 = a2;
     v3 = a1 + v2 * 12;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         v4 = a1;
     } else {
         v4 = a1;

@@ -66,7 +66,7 @@ void sub_144e63280(struct s_144e63280_0 *a1, void *a2, void *a3)
     *(uint64_u *)a2 = 0x7f7fffff7f7fffff;
     *(uint64_u *)(a2 + 8) = 0x7f7fffff7f7fffff;
     v1 = *(uint128_t *)a3;
-    if (a1->f0x60_32 != 1) {
+    if (__builtin_expect(!!(a1->f0x60_32 != 1), 0)) {
         v2 = a1->f0x40_32;
         local_58 = v1;
         sub_144e2cfe0(a2, a1, v2, &local_58);

@@ -16,7 +16,7 @@ int32_t sub_144079cb0(void *a1)
             v3 = 0;
             break;
         }
-        if (v2 == 45) {
+        if (__builtin_expect(!!(v2 == 45), 1)) {
             v3 = 1;
             break;
         }
@@ -30,9 +30,9 @@ int32_t sub_144079cb0(void *a1)
                     if (*(uint8_t *)(v1 + 3) == 45) {
                         v1 = v1 + 4;
                         for (;;) {
-                            *(ptr_u *)a1 = v1;
                             v4 = *(uint8_t *)v1;
-                            if (v4 == 45) {
+                            *(ptr_u *)a1 = v1;
+                            if (__builtin_expect(!!(v4 == 45), 0)) {
                                 if (*(uint8_t *)(v1 + 1) != 45 || *(uint8_t *)(v1 + 2) != 62) goto continue_144079d14;
                                 v1 = v1 + 3;
                                 *(ptr_u *)a1 = v1;
@@ -83,14 +83,14 @@ int32_t sub_144079cb0(void *a1)
                 for (;;) {
                     *(ptr_u *)a1 = v7;
                     v11 = *(uint8_t *)v7;
-                    if (v11 == 45) {
+                    if (__builtin_expect(!!(v11 == 45), 0)) {
                         if (*(uint8_t *)(v7 + 1) != 45 || *(uint8_t *)(v7 + 2) != 62) goto continue_144079de9;
                         v7 = v7 + 3;
                         *(ptr_u *)a1 = v7;
                         v9 = *(uint8_t *)v7;
                         break;
                     }
-                    if (v11 == 0) {
+                    if (__builtin_expect(!!(v11 == 0), 0)) {
                         v9 = v11;
                         break;
                     }

@@ -32,7 +32,7 @@ uint64_t sub_141167ca0(struct s_141167d00_0 *a1, struct s_141167ca0_1 *a2)
     uint8_t v4;
 
     v1 = (struct s_141167ca0_32 *)a2->f0x20_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x60_64;

@@ -46,7 +46,7 @@ void sub_1443aa730(uint32_t a1, void *a2, uint16_t a3, uint128_t a4)
     v5 = v_shuffle64x4(v4, v4, 0, 0, 0, 0);
     v6 = trunc128_256(v5) ^ u128(0x8000000000000000, 0x8000000000000000);
     v7 = xor256(v5, v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000));
-    if (a3 > 9) {
+    if (__builtin_expect(!!(a3 > 9), 0)) {
         v8 = u128(0x1, 0x0);
         v9 = 0;
         v10 = u128(0x3, 0x2);
@@ -82,7 +82,7 @@ void sub_1443aa730(uint32_t a1, void *a2, uint16_t a3, uint128_t a4)
     }
     do {
         v19 = v_sgt64x2(v16 ^ u128(0x8000000000000000, 0x8000000000000000), v6);
-        if (((uint8_t)~(uint32_t)v19 & 1) != 0) {
+        if (__builtin_expect(!!(((uint8_t)~(uint32_t)v19 & 1) != 0), 0)) {
             *(uint16_u *)(*(uint64_u *)(a2 + v17) + 268) = a3;
         }
         if (((uint8_t)((v_shuffle32x4(v19, v19, 2, 2, 2, 2) ^ v2) >> 32) & 1) != 0) {
@@ -157,7 +157,7 @@ void sub_1443aa990(struct s_1443aa990_0 *a1, uint32_t a2)
 
 void sub_1443aa9f0(uint32_t a1, void *a2, uint8_t a3, uint128_t a4, uint32_t a5)
 {
-    uint32_t v1;
+    int32_t v1;
     uint128_t v2;
     uint64_t v3, v4;
     struct s_1443aa9f0_32 *v5;

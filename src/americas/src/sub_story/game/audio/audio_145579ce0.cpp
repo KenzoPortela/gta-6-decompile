@@ -11,7 +11,7 @@ float class_14646d6d0::vf49(struct s_1407be330_33 *a2, struct s_14001b8c0_0 *a3)
 {
     struct s_145579ce0_32 *v1;
     uint128_t v2;
-    uint32_t v3, v4, v5, v6, v7, v9;
+    int32_t v3, v4, v5, v6, v7, v9;
     uint64_t v8;
     float v10, v11, v12, v13, v14;
 
@@ -35,7 +35,7 @@ float class_14646d6d0::vf49(struct s_1407be330_33 *a2, struct s_14001b8c0_0 *a3)
             } else {
                 v6 = v1->f0x78_32;
                 a2->f0x8_32 = v6;
-                if (v1->f0x68_64 == 0) {
+                if (__builtin_expect(!!(v1->f0x68_64 == 0), 1)) {
                     v2 = v6;
                     v3 = 2;
                 } else {
@@ -62,7 +62,7 @@ float class_14646d6d0::vf49(struct s_1407be330_33 *a2, struct s_14001b8c0_0 *a3)
         v10 = 5.0f;
     }
     a3->f0x0_f32 = f32_min_x86(v10, 0.5f * a2->f0x0_f32);
-    if (v3 == 2) {
+    if (__builtin_expect(!!(v3 == 2), 1)) {
         v11 = 20.0f;
     } else {
         v11 = 5.0f;

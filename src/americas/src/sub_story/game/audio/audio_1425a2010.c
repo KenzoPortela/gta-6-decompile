@@ -53,8 +53,8 @@ struct s_1425a20b0_0 *sub_1425a20b0(struct s_1425a20b0_0 *a1, struct s_1425a2160
 {
     v256_t v1;
 
-    v1 = *(v256_t *)&g_14615ece0;
     *(uint128_u *)a1 = 0;
+    v1 = *(v256_t *)&g_14615ece0;
     *(v256_u *)((void *)a1 + 16) = v1;
     a1->f0x30_64 = 0x3f800000;
     a1->f0x38_32 = 0xffffffff;
@@ -68,8 +68,8 @@ struct s_1425a2100_0 *sub_1425a2100(struct s_1425a2100_0 *a1, struct s_1425a2160
 {
     v256_t v1;
 
-    v1 = *(v256_t *)&g_14615ece0;
     *(uint128_u *)a1 = 0;
+    v1 = *(v256_t *)&g_14615ece0;
     *(v256_u *)((void *)a1 + 16) = v1;
     a1->f0x30_64 = 0x3f800000;
     a1->f0x38_32 = 0xffffffff;
@@ -151,8 +151,8 @@ struct s_1425a2260_0 *sub_1425a2260(struct s_1425a2260_0 *a1)
 {
     v256_t v1;
 
-    v1 = *(v256_t *)&g_14615ece0;
     *(uint128_u *)a1 = 0;
+    v1 = *(v256_t *)&g_14615ece0;
     *(v256_u *)((void *)a1 + 16) = v1;
     *(uint64_u *)((void *)a1 + 48) = 0x3f800000;
     *(uint64_u *)((void *)a1 + 56) = 0xffffffff;

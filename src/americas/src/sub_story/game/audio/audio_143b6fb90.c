@@ -30,7 +30,7 @@ int8_t sub_143b6fb90(struct s_143b6fb90_0 *a1)
 uint64_t sub_143b6fbe0(uint32_t a1)
 {
     struct s_143b6fbe0_32 *v1;
-    uint16_t v2;
+    int16_t v2;
     void *v3;
     uint64_t v4;
 

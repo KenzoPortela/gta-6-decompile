@@ -16,13 +16,13 @@ int32_t sub_1412a7290(void *a1, uint32_t a2, int32_t a3, uint32_t a4, uint32_t a
     void *v3, *v4;
     uint32_t local_3c;
 
-    if (a3 < 0) {
+    if (__builtin_expect(!!(a3 < 0), 0)) {
         v1 = 0;
     } else {
         v2 = a5;
         v3 = a1 + 1184;
         sub_140004b40(v3);
-        if ((uint32_t)sub_1412a7340(a1, a2) < v2) {
+        if (__builtin_expect(!!((uint32_t)sub_1412a7340(a1, a2) < v2), 0)) {
             v1 = 0;
         } else {
             local_3c = 0;

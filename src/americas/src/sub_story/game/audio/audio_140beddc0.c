@@ -24,7 +24,7 @@ void sub_140beddc0(void *a1)
     uint32_t local_1c;
 
     local_1c = 9;
-    if ((uint8_t)sub_140bede90(*(uint32_u *)a1, &local_1c) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140bede90(*(uint32_u *)a1, &local_1c) != 0), 0)) {
         v1 = local_1c;
         v2 = sub_140bee000((uint32_t)v1);
         v3 = a1 + 8;
@@ -40,7 +40,7 @@ void sub_140bede40(struct s_140bede40_0 *a1, uint8_t a2)
     struct s_141517f60_0 *v1;
     uint8_t local_1c[4];
 
-    if (a1->f0x18_8 != a2) {
+    if (__builtin_expect(!!(a1->f0x18_8 != a2), 0)) {
         a1->f0x18_8 = a2;
         sub_144ec8b40();
         v1 = (struct s_141517f60_0 *)sub_140787a40();
@@ -56,10 +56,10 @@ int8_t sub_140bede90(uint32_t a1, void *a2)
     uint32_t v2;
 
     v1 = a1 != 0;
-    if (!v1) {
+    if (__builtin_expect(!!(!v1), 1)) {
         return v1;
     }
-    if (((uint8_t)a1 & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)a1 & 1) != 0), 0)) {
         v2 = 0;
     } else if (((uint8_t)a1 & 2) != 0) {
         v2 = 1;
@@ -84,7 +84,7 @@ int8_t sub_140bede90(uint32_t a1, void *a2)
     } else if ((a1 >> 11) & 1) {
         v2 = 11;
     } else {
-        if (!((a1 >> 12) & 1)) {
+        if (__builtin_expect(!!(!((a1 >> 12) & 1)), 1)) {
             return v1;
         }
         v2 = 12;
@@ -98,7 +98,7 @@ void sub_140bedf40(struct s_140bedf40_0 *a1, uint32_t a2)
     struct s_141517f60_0 *v1;
     uint8_t local_1c[4];
 
-    if (a1->f0x8_32 != a2) {
+    if (__builtin_expect(!!(a1->f0x8_32 != a2), 0)) {
         a1->f0x8_32 = a2;
         sub_144ec8b40();
         v1 = (struct s_141517f60_0 *)sub_140787a40();
@@ -115,10 +115,10 @@ void sub_140bedf90(struct s_140bedf90_0 *a1, void *a2)
     uint8_t local_1c[4];
 
     v1 = (void *)a1->f0x10_64;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 1)) {
         return;
     }
-    if (a2 != NULL && v1 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL && v1 != NULL), 1)) {
         if ((uint32_t)strcmp(v1, a2) == 0) {
             return;
         }
@@ -148,7 +148,7 @@ int32_t sub_140bee000(uint32_t a1)
     v5 = sub_14006e640(v4->f0x20_64, v4->f0x28_16, 0xbaab6434);
     v6 = sub_14006e640(v4->f0x20_64, v4->f0x28_16, 0x8d41e8ea);
     v7 = sub_14006e640(v4->f0x20_64, v4->f0x28_16, 0xa053bda2);
-    if ((uint8_t)v5 != 0 || (uint8_t)v6 != 0 || (uint8_t)v7 != 0) {
+    if (__builtin_expect(!!((uint8_t)v5 != 0 || (uint8_t)v6 != 0 || (uint8_t)v7 != 0), 0)) {
         if (a1 == 7 || a1 == 9) {
             return 0;
         }

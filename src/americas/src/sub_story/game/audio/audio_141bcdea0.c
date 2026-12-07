@@ -11,8 +11,8 @@ void sub_141bcdea0(void)
         v28, v29, v30;
 
     v1 = *(uint64_u *)atan2f;
-    *(uint64_u *)&g_14aa41264 = 0;
     *(uint128_u *)&g_14aa41254 = 0;
+    *(uint64_u *)&g_14aa41264 = 0;
     v2 = 0x3f800000;
     v3 = 0;
     v4 = 0;

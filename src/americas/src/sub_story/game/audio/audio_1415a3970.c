@@ -14,7 +14,7 @@ void sub_1415a3980(struct s_1415a3980_0 *a1)
     int32_t v1;
 
     v1 = a1->f0x8_32;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         sub_144daa220(a1->f0x0_64, (uint32_t)v1); return;
     }
     return;

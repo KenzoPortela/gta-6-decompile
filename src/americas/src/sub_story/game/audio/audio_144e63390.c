@@ -43,7 +43,7 @@ void sub_144e63390(void *a1, uint128_t a2)
             v12 = a1 + 16;
             *(uint128_t *)v12 = v4;
             *(uint128_t *)v10 = v7;
-            if (1.0f > v1) {
+            if (__builtin_expect(!!(1.0f > v1), 0)) {
                 *(v256_u *)v12 = v256(0, 0, 0, 0);
                 *(uint128_t *)a1 = v_shuffle32x4(v_shuffle32x4(*(uint128_t *)a1, v3, 0, 1, 4, 3), v4, 0, 2, 6, 7);
             }

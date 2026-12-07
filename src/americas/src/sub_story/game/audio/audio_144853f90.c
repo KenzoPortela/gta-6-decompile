@@ -4,10 +4,10 @@
 
 float sub_144853f90(uint64_t a1, float a2, float a3)
 {
-    if ((uint32_t)(a1 - 3) <= 5) {
+    if (__builtin_expect(!!((uint32_t)(a1 - 3) <= 5), 1)) {
         return a3 * a2;
     }
-    if ((uint32_t)a1 == 2) {
+    if (__builtin_expect(!!((uint32_t)a1 == 2), 1)) {
         return f32_max_x86(a2, a3);
     }
     if ((uint32_t)a1 == 1) {

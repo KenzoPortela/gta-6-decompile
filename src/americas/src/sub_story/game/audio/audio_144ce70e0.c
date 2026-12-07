@@ -7,7 +7,7 @@ float sub_144ce70e0(struct s_144ce70e0_0 *a1)
     uint32_t v1, v2;
 
     v1 = a1->f0xa58_32;
-    if (v1 != 2) {
+    if (__builtin_expect(!!(v1 != 2), 0)) {
         if (v1 == 1) {
             return a1->f0x704_f32;
         }

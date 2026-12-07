@@ -45,8 +45,8 @@ void sub_141b23fa0(void)
 {
     uint32_t v1, v2, v3, v5, v7, v8, v10, v11, v13, v15, v17, v19, v20, v21;
     uint64_t v4, v12;
-    int32_t v6, v14, v16, v18, v22;
-    uint16_t v9;
+    uint32_t v6, v14, v16, v18, v22;
+    int16_t v9;
 
     *(uint32_u *)g_14a14bfec = 0;
     v1 = 1;
@@ -56,8 +56,8 @@ void sub_141b23fa0(void)
     v5 = 0xffff;
     do {
         v6 = -v1;
-        v7 = v6 << 16;
         v8 = 1 - v1;
+        v7 = v6 << 16;
         v9 = v2;
         do {
             v10 = v3 + 1;

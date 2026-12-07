@@ -47,7 +47,7 @@ uint64_t sub_1435e9260(uint32_t a1, void *a2, struct s_1435e9260_2 *a3, struct s
     } else {
         v16 = v14;
     }
-    if ((v15 & 8) != 0 && (a3->f0xc_8 & 0x40) != 0) {
+    if (__builtin_expect(!!((v15 & 8) != 0 && (a3->f0xc_8 & 0x40) != 0), 0)) {
         v16 = (uint32_t)v16 + (uint32_t)f32_to_i64_trunc(v12 * 600.0f);
     }
     return v16;

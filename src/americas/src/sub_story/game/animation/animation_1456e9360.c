@@ -6,13 +6,13 @@
 
 void sub_1456e9360(struct s_1456e9360_0 *a1, uint8_t a2)
 {
-    int32_t v1, v3, v6;
+    uint32_t v1, v3, v6;
     uint64_t v2, v4, v7, v8;
     struct s_1456e9360_32 *v5;
     uint8_t local_108[264];
 
     a1->f0xa86_8 = (a1->f0xa86_8 & 0xef) | (a2 << 4);
-    if ((a1->f0xd0_32 & 0x1fc0000) != 0x2c0000) {
+    if (__builtin_expect(!!((a1->f0xd0_32 & 0x1fc0000) != 0x2c0000), 1)) {
         return;
     }
     v1 = a1->f0x68_32;

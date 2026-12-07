@@ -27,14 +27,14 @@ int8_t sub_145b58ae0(struct class_1465af680 *a1)
     uint8_t v4, v5, v6, v14, v15, v18, v19;
 
     v1 = ((uint64_t)(sub_144f96b80()));
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v1 = ((uint64_t)(sub_14520d610()));
     }
     v2 = (struct s_145b58ae0_32 *)a1->f0x2d0_64;
     v3 = (struct s_145b58ae0_33 *)a1->f0x268_64;
     v4 = (a1->f0x4a0_8 & 0xf7) | (v2->f0xd1_8 << 3);
     a1->f0x4a0_8 = v4;
-    if ((uint64_t)v3 != v1) {
+    if (__builtin_expect(!!((uint64_t)v3 != v1), 0)) {
         v5 = 0;
     } else {
         v5 = (v2->f0xd0_8 << 4) ^ 0x10;
@@ -42,7 +42,7 @@ int8_t sub_145b58ae0(struct class_1465af680 *a1)
     v6 = (v4 & 0xef) | v5;
     a1->f0x4a0_8 = v6;
     v7 = (struct s_145b58ae0_33 *)a1->f0x258_64;
-    if ((v6 & 0x20) != 0) {
+    if (__builtin_expect(!!((v6 & 0x20) != 0), 0)) {
         v8 = (uint64_t)v3;
         v3 = v7;
         v7 = (struct s_145b58ae0_33 *)v8;
@@ -61,7 +61,7 @@ int8_t sub_145b58ae0(struct class_1465af680 *a1)
     v15 = v14 << 1;
     a1->f0x4a0_8 = (a1->f0x4a0_8 & 0xfd) | v15;
     v16 = (struct s_145b58ae0_33 *)a1->f0x258_64;
-    if (v16->f0x30_8 == 3) {
+    if (__builtin_expect(!!(v16->f0x30_8 == 3), 0)) {
         v17 = sub_145f04070(v16, v10->f0xc0_32);
         v18 = (uint8_t)v17 << 6;
         a1->f0x4a0_8 = (a1->f0x4a0_8 & 0xbf) | v18;
@@ -85,7 +85,7 @@ int32_t sub_145b58c10(struct s_1441716e0_1 *a1, void *a2)
     v1 = (void *)sub_144e76200();
     VCALL(v1, 24)(v1, &local_48);
     v2 = local_48;
-    if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v_fadd32x4(v2, u128(0xb58637bdb58637bd, 0xb58637bdb58637bd)), u128(0x4880000046a8c000, 0x4880000048800000)) & v_fcmp_ole32x4(u128(0x4880000046a8c000, 0x4880000048800000), v_fadd32x4(v2, u128(0x358637bd358637bd, 0x358637bd358637bd)))) & 7) == 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v_fadd32x4(v2, u128(0xb58637bdb58637bd, 0xb58637bdb58637bd)), u128(0x4880000046a8c000, 0x4880000048800000)) & v_fcmp_ole32x4(u128(0x4880000046a8c000, 0x4880000048800000), v_fadd32x4(v2, u128(0x358637bd358637bd, 0x358637bd358637bd)))) & 7) == 0), 0)) {
         sub_144f2b0e0(&local_28);
         local_48 = local_28;
     }

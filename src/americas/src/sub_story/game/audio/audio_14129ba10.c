@@ -13,7 +13,7 @@ uint64_t sub_14129ba10(struct s_145038240_0 *a1, uint16_t a2, int32_t a3, uint8_
     if (v1 == NULL) {
         return 0;
     }
-    if (a4 != 0) {
+    if (__builtin_expect(!!(a4 != 0), 0)) {
         return sub_14129ba50(v1->f0x4_32);
     }
     return sub_14129ba50(v1->f0x0_32);
@@ -26,7 +26,7 @@ uint64_t sub_14129ba50(uint32_t a1)
 
 uint64_t sub_14129ba60(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_14129ba60_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

@@ -59,7 +59,7 @@ void class_14639aa60::sub_1412cf6e0()
     v5 = (v3 << 6) + (v3 << 7);
     for (;;) {
         v6 = v4 - 1;
-        if (v4 < 2) {
+        if (__builtin_expect(!!(v4 < 2), 0)) {
             v7 = ((struct s_14041bc50_35 *)(((char *)((void *)v1)) + 96));
             break;
         }
@@ -107,7 +107,7 @@ void class_14639aa60::sub_1412cf6e0()
 
 uint64_t class_14639aa60::class_14639a9e0__vf14_off1()
 {
-    uint32_t v1, v4, v10, v11, v12, v13, v14, v20, v21, v22, v27, v28, v35, v36;
+    int32_t v1, v4, v10, v11, v12, v13, v14, v20, v21, v22, v27, v28, v35, v36;
     void *v2, *v3, *v5, *v7, *v8, *v9, *v15, *v18, *v19, *v23, *v25, *v30, *v32, *v33, *v34;
     uint64_t v6, v16, v24, v26, v29, v31;
     struct s_1412cf820_32 *v17;
@@ -148,7 +148,7 @@ uint64_t class_14639aa60::class_14639a9e0__vf14_off1()
             v15 = (void *)this->f0x40_64;
             v16 = (uint64_t)v13 << 3;
             v17 = ((struct s_1400c71e0_0 *)(*(ptr_u *)(((char *)(v15)) + v16)));
-            if (v17 != NULL) {
+            if (__builtin_expect(!!(v17 != NULL), 1)) {
                 if (v17->f0x8_64 != 0 && (v17->f0x11_8 & 1) != 0) {
                     v2 = (void *)sub_141093b10(v17);
                     v14 = this->f0x3c_32;
@@ -156,8 +156,8 @@ uint64_t class_14639aa60::class_14639a9e0__vf14_off1()
                 }
                 sub_142f61690(v17);
                 ((void (*)(FD_ANYARGS))sub_144d9c130)(v17, 48);
-                v14 = this->f0x3c_32;
                 v15 = (void *)this->f0x40_64;
+                v14 = this->f0x3c_32;
             }
             v18 = ((char *)(v15)) + v16;
             v19 = ((char *)(v18)) + 8;
@@ -177,7 +177,7 @@ uint64_t class_14639aa60::class_14639a9e0__vf14_off1()
                 v24 = v22;
                 v2 = (void *)sub_144fdebb0(v14, v23, v22);
                 if (v2 != NULL) {
-                    if ((*(uint8_t *)(((char *)(v2)) + 17) & 1) != 0) {
+                    if (__builtin_expect(!!((*(uint8_t *)(((char *)(v2)) + 17) & 1) != 0), 0)) {
                         v25 = *(ptr_u *)(((char *)(v2)) + 8);
                         if (v25 != NULL) {
                             v26 = VCALL(v25, 40)(v25, &local_44, v24);
@@ -186,7 +186,7 @@ uint64_t class_14639aa60::class_14639a9e0__vf14_off1()
                                 v2 = (void *)v26;
                             } else {
                                 v28 = this->f0xb4_32;
-                                if (v28 == this->f0xb0_32) {
+                                if (__builtin_expect(!!(v28 == this->f0xb0_32), 0)) {
                                     sub_1458073f0(((struct s_1400f9e50_32 *)(((char *)((void *)this)) + 176)), (v28 < 2 ? 1 : v28 >> 1) + v28);
                                     v29 = this->f0xb4_32;
                                 } else {
@@ -313,8 +313,8 @@ void sub_1412cfa50(struct s_1412cfa50_0 *a1, uint64_t a2)
                 v22 = v19;
             } else {
                 sub_14571fe80(((struct s_140196e10_32 *)(((char *)((void *)a1)) + 24)), (v19 < 2 ? 1 : v19 >> 1) + v19);
-                v22 = a1->f0x1c_32;
                 v18 = (void *)a1->f0x20_64;
+                v22 = a1->f0x1c_32;
             }
             a1->f0x1c_32 = (uint32_t)v22 + 1;
             *(uint32_u *)(((char *)(v18)) + (v22 << 2)) = v17;
@@ -343,8 +343,8 @@ void sub_1412cfa50(struct s_1412cfa50_0 *a1, uint64_t a2)
                 v31 = v28;
             } else {
                 sub_14571fe80(((struct s_140196e10_32 *)(((char *)((void *)a1)) + 40)), (v28 < 2 ? 1 : v28 >> 1) + v28);
-                v31 = a1->f0x2c_32;
                 v27 = (void *)a1->f0x30_64;
+                v31 = a1->f0x2c_32;
             }
             a1->f0x2c_32 = (uint32_t)v31 + 1;
             *(uint32_u *)(((char *)(v27)) + (v31 << 2)) = v26;
@@ -431,7 +431,7 @@ struct s_1412cfdd0_0 *sub_1412cfdd0(struct s_1412cfdd0_0 *a1, struct s_1412cfdd0
     if (v3 != NULL) {
         a1->f0x20_64 = VCALL(v3, 1)(v3);
     }
-    if ((a2->f0x4_8 & 1) != 0) {
+    if (__builtin_expect(!!((a2->f0x4_8 & 1) != 0), 0)) {
         a1->f0x13_8 = a1->f0x13_8 | 0x20;
     }
     return a1;

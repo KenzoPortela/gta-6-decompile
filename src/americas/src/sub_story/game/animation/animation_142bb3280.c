@@ -101,7 +101,7 @@ void sub_142bb3280(struct s_142bb3280_0 *a1, struct s_142bb3280_1 *a2, uint32_t 
                     v20 = *(uint8_t *)(v9 + ((uint64_t)(uint32_t)v8 << 3) + 4);
                     v21 = sub_142bb3870(*(uint32_u *)(v18 + (v19 << 2)));
                     v22 = a1->f0xbc_32;
-                    if (v22 == a1->f0xb8_32) {
+                    if (__builtin_expect(!!(v22 == a1->f0xb8_32), 0)) {
                         v23 = local_d0;
                         *(uint64_u *)&local_b8[16] = v21;
                         v24 = (v22 < 2 ? 1 : v22 >> 1) + v22;
@@ -254,7 +254,7 @@ void sub_142bb3280(struct s_142bb3280_0 *a1, struct s_142bb3280_1 *a2, uint32_t 
 
 uint64_t sub_142bb3740(uint32_t a1, struct s_142bb3740_1 *a2)
 {
-    uint32_t v1, v2, v6, v10, v11, v15, v16, v18, v20, v21, v23;
+    int32_t v1, v2, v6, v10, v11, v15, v16, v18, v20, v21, v23;
     uint64_t v3, v4, v17;
     void *v5, *v9, *v13, *v14, *v19, *v22;
     uint8_t v7, v8;
@@ -308,12 +308,12 @@ uint64_t sub_142bb3740(uint32_t a1, struct s_142bb3740_1 *a2)
         do {
             v20 = *(uint32_u *)(v13 + 4) + v18;
             if ((*(uint8_t *)(v19 + ((uint64_t)v20 << 4) + 13) & 1) != 0) {
-                v21 = a2->f0x4_32;
                 v22 = (void *)a2->f0x8_64;
+                v21 = a2->f0x4_32;
                 a2->f0x4_32 = v21 + 1;
                 *(uint32_u *)(v22 + ((uint64_t)v21 << 2)) = v20;
-                v16 = *(uint32_u *)v14;
                 v19 = *(ptr_u *)&g_147bdd828;
+                v16 = *(uint32_u *)v14;
                 v17 = (uint32_t)v17 + 1;
             }
             v23 = v18 + 1;

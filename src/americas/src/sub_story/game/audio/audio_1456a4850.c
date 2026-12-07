@@ -11,7 +11,7 @@
 
 void sub_1456a4850(struct s_1456a4850_0 *a1)
 {
-    if (a1->f0x138_32 == 1) {
+    if (__builtin_expect(!!(a1->f0x138_32 == 1), 0)) {
         sub_143da14e0((void *)a1 + 312);
     }
     sub_140091c80(a1);
@@ -28,7 +28,7 @@ void sub_1456a4850(struct s_1456a4850_0 *a1)
 void sub_1456a48d0(struct s_1456a48d0_0 *a1)
 {
     a1->f0xc_32 = 0;
-    if (a1->f0x0_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_32 == 0), 1)) {
         a1->f0x0_32 = 1;
         a1->f0x8_32 = 1;
     }

@@ -4,7 +4,7 @@
 
 float sub_1456e7cc0(void *a1)
 {
-    if (a1 == NULL || *(uint8_t *)a1 == 0) {
+    if (__builtin_expect(!!(a1 == NULL || *(uint8_t *)a1 == 0), 1)) {
         return 0.0f;
     }
     return 1.0f;

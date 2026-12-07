@@ -25,7 +25,7 @@ void sub_145744730(struct s_145744730_0 *a1, float a2, float a3, float a4, uint3
     a1->f0x10_32 = v3;
     a1->f0x1c_32 = 0;
     a1->f0x28_64 = 0;
-    if (1.1920929e-7f >= f32_max_x86(as_f32(as_u32(v5) ^ 0x80000000), v5)) {
+    if (__builtin_expect(!!(1.1920929e-7f >= f32_max_x86(as_f32(as_u32(v5) ^ 0x80000000), v5)), 0)) {
         v7 = 1.1920929e-7f >= f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v6) ^ u128(0x8000000080000000, 0x8000000080000000))), v6);
     } else {
         v7 = 0;

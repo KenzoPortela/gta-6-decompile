@@ -21,7 +21,7 @@ void sub_1451e6e80(void *a1, struct s_1451e6e80_1 *a2, uint32_t a3)
     uint8_t local_58[16];
     uint128_t local_48;
 
-    if ((int32_t)a3 > -1) {
+    if (__builtin_expect(!!((int32_t)a3 > -1), 0)) {
         v1 = a3;
         v2 = v_shuffle32x4(v1, v1, 0, 0, 0, 0);
         local_98 = v_fmul32x4(v_sitof32x4(insert128(v2, a3 >> 8, 32, 32) & 0xff000000ff), u128(0x3b8080813b808081, 0x3b8080813b808081));
@@ -80,10 +80,10 @@ void sub_1451e70b0(struct s_1451e70b0_0 *a1, void *a2, void *a3)
     v1 = a1->f0x8_f32;
     v2 = a1->f0x0_f32;
     v3 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v1), u128(0x3f8000003f800000, 0x3f8000003f800000), u128(0xbf800000bf800000, 0xbf800000bf800000)));
-    v4 = v2 * v3;
     v5 = 1.0f / (v3 + v1);
     v6 = v5 * a1->f0x4_f32;
     v7 = v6 * v2;
+    v4 = v2 * v3;
     v8 = insert128(0x3f800000, as_u32(v7), 0, 32);
     v9 = (uint128_t)as_u32(f32_fma(v5, v4 * v2, -1.0f));
     *(uint128_t *)a2 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v9, insert128(0x3f800000, as_u32(v7 * v3), 0, 32), 0, 4, 2, 3), (uint128_t)as_u32(v4), 0, 1, 4, 3), v9, 0, 1, 2, 4);

@@ -79,19 +79,19 @@ int32_t class_146636e50::sub_1445afc40(struct s_1400065c0_32 *a2, struct s_14000
         v8 = a3->f0x4_f32;
         if (*(float_u *)&local_68[12] >= v8) {
             v9 = v8 >= *(float_u *)&local_68[4];
-            if ((a4 & v9) != 1) {
+            if (__builtin_expect(!!((a4 & v9) != 1), 0)) {
                 v7 = v9;
             } else {
                 *(ptr_u *)local_58 = (void *)&g_1466390a0;
                 *(ptr_u *)local_48 = (void *)&g_1466390d0;
                 *(uint64_u *)&local_58[8] = 0;
                 *(uint64_u *)&local_48[8] = 0;
-                if (v3) {
-                    *(ptr_u *)&local_58[8] = (void *)&g_14abcc2f0;
-                    v10 = (uint64_t)local_58;
-                } else {
+                if (!(v3)) {
                     *(ptr_u *)&local_48[8] = v2;
                     v10 = (uint64_t)local_48;
+                } else {
+                    *(ptr_u *)&local_58[8] = (void *)&g_14abcc2f0;
+                    v10 = (uint64_t)local_58;
                 }
                 v7 = (uint32_t)sub_14456f340(this, ((void *)(v10)), v6, v8);
             }

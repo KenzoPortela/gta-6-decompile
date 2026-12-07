@@ -29,7 +29,7 @@ void sub_140d7fba0(struct s_140d7fba0_0 *a1, uint8_t a2)
 {
     uint8_t v1, v2;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = atomic_or8((uint64_t)&a1->f0x108_8, 2);
     } else {
         v2 = atomic_and8((uint64_t)&a1->f0x108_8, 253);

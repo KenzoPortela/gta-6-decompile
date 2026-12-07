@@ -19,7 +19,7 @@ uint64_t class_1461cf360::vf6(uint32_t a2)
     if (v5 != v7) {
         *(uint64_u *)v6 = 0;
         *(ptr_u *)v4 = v7;
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 0)) {
             return VCALL(v5, 0)(v5, 1, v7);
         }
     }

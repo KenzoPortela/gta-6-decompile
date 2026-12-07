@@ -13,9 +13,9 @@ void sub_1412aa760(struct s_1404fea20_0 *a1, struct s_1412aa820_0 *a2, void *a3,
     uint32_t local_30;
     uint32_t local_2c;
 
-    if (a1 != NULL) {
-        local_2c = 0xbf800000;
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         local_30 = 0xbf800000;
+        local_2c = 0xbf800000;
         sub_1404fea20(a1, 0x4ed90d92, &local_2c);
         sub_1404fea20(a1, 0xa0165cff, &local_30);
         v1 = as_f32(local_2c);

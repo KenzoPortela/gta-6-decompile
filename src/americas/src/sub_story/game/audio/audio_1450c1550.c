@@ -6,7 +6,7 @@
 
 int32_t sub_1450c1550(uint64_t a1, uint32_t a2)
 {
-    uint64_t v1, v2;
+    int64_t v1, v2;
     uint16_t v3;
     void *v4, *v7;
     uint32_t v5, v6, v8, v9;

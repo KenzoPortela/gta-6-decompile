@@ -60,7 +60,7 @@ void class_1462f3350::sub_145b3a760(struct s_1401180c0_34 *a2)
 
 int32_t sub_145b3a7a0(struct s_145b3a7a0_0 *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         return sub_140299090(((void *)(a1->f0x90_64)));
     }
     return 0;

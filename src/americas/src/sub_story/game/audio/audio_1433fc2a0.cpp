@@ -21,7 +21,7 @@ void class_1464019a0::vf1(uint32_t a2, struct s_1400554e0_0 *a3)
 {
     uint8_t v1, v2;
 
-    if (a2 != 3 || a3->f0x0_32 != 6) {
+    if (__builtin_expect(!!(a2 != 3 || a3->f0x0_32 != 6), 1)) {
         return;
     }
     v1 = a3->f0x4_8;

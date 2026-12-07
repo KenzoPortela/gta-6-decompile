@@ -9,7 +9,7 @@ void class_146719cb0::vf1()
     uint32_t v2, v3;
 
     v1 = (struct s_140fed570_32 *)this->f0x20_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 1)(v1);

@@ -59,11 +59,11 @@ int32_t sub_1443a3e80(uint128_t a1, float a2, uint128_t a3, float a4, uint32_t a
         }
     }
     if (v6 >= a4 && a4 >= v4) {
-        if (as_f32((uint32_t)a3) >= v3 && v5 >= as_f32((uint32_t)a3)) {
+        if (__builtin_expect(!!(as_f32((uint32_t)a3) >= v3 && v5 >= as_f32((uint32_t)a3)), 0)) {
             return (rax & 0xffffffffffffff00) | 1;
         }
     }
-    if (v6 >= v2 && v2 >= v4 && v1 >= v3 && v5 >= v1) {
+    if (__builtin_expect(!!(v6 >= v2 && v2 >= v4 && v1 >= v3 && v5 >= v1), 0)) {
         return (rax & 0xffffffffffffff00) | 1;
     }
     local_ac = a1;

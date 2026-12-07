@@ -45,7 +45,7 @@ uint64_t class_146632b40::vf12(struct s_144583380_1 *a2)
     } else {
         v12 = v2;
         v13 = VCALL(v9, 4)(v9, v12);
-        if ((v13 >> 8) & 1 && (~(uint32_t)v13 & a2->f0x0_32 & 0xc0) == 0) {
+        if (__builtin_expect(!!((v13 >> 8) & 1 && (~(uint32_t)v13 & a2->f0x0_32 & 0xc0) == 0), 1)) {
             v14 = (void *)a2->f0x10_64;
             v15 = VCALL(v14, 9)(v14);
             v16 = v10 | 0x100;
@@ -113,14 +113,68 @@ uint64_t class_146632b40::vf12(struct s_144583380_1 *a2)
 
 uint64_t sub_1445835e0(uint32_t a1, int32_t a2)
 {
-    uint32_t v1, v4, v5, v6, v7, v8, v9;
+    int32_t v1, v4, v5, v6, v7, v8, v9;
     void *v2;
     uint64_t v3;
 
     if (a1 == (uint32_t)a2) {
         return (uint64_t)sub_141336700;
     }
-    if (a2 > 20) {
+    if (!(a2 > 20)) {
+        v5 = a2 - 1;
+        if (v5 > 8) {
+            return (uint64_t)sub_141336700;
+        }
+        switch ((uint64_t)v5) {
+        case 0:
+            if (a1 == 2) {
+                return *(uint64_u *)(((char *)((void *)&g_1466325b0)) + 8);
+            }
+            if (a1 == 9) {
+                return *(uint64_u *)(((char *)((void *)&g_1466325e0)) + 8);
+            }
+            if (a1 != 3) {
+                return (uint64_t)sub_141336700;
+            }
+            return *(uint64_u *)(((char *)((void *)&g_1466325c0)) + 8);
+        case 1:
+            v6 = a1 - 1;
+            if (__builtin_expect(!!(v4 > 3), 0)) {
+                return (uint64_t)sub_141336700;
+            }
+            v2 = (void *)&g_1466349f8;
+            v3 = v6;
+            break;
+        case 2:
+            v7 = a1 - 1;
+            if (v7 > 8 || !(((uint32_t)267 >> (v7 & 0x1f)) & 1)) {
+                return (uint64_t)sub_141336700;
+            }
+            v2 = (void *)&g_146634a40;
+            v3 = v7;
+            break;
+        case 3:
+            v8 = a1 - 1;
+            if (__builtin_expect(!!(a1 == 9), 1)) {
+                return (uint64_t)sub_141336700;
+            }
+            v2 = (void *)&g_146634a88;
+            v3 = v8;
+            break;
+        case 4: case 5: case 6: case 7:
+            return (uint64_t)sub_141336700;
+        case 8:
+            v9 = a1 - 1;
+            if (v9 > 3) {
+                return (uint64_t)sub_141336700;
+            }
+            v2 = (void *)&g_146634ad0;
+            v3 = v9;
+            break;
+        default:
+            __unreachable();
+        }
+    } else {
         if (a2 == 21) {
             if (a1 != 1) {
                 return (uint64_t)sub_141336700;
@@ -144,60 +198,6 @@ uint64_t sub_1445835e0(uint32_t a1, int32_t a2)
             }
             v2 = (void *)&g_146634b38;
             v3 = v4;
-        }
-    } else {
-        v5 = a2 - 1;
-        if (v5 > 8) {
-            return (uint64_t)sub_141336700;
-        }
-        switch ((uint64_t)v5) {
-        case 0:
-            if (a1 == 2) {
-                return *(uint64_u *)(((char *)((void *)&g_1466325b0)) + 8);
-            }
-            if (a1 == 9) {
-                return *(uint64_u *)(((char *)((void *)&g_1466325e0)) + 8);
-            }
-            if (a1 != 3) {
-                return (uint64_t)sub_141336700;
-            }
-            return *(uint64_u *)(((char *)((void *)&g_1466325c0)) + 8);
-        case 1:
-            v6 = a1 - 1;
-            if (v6 > 8 || !(((uint32_t)269 >> (v6 & 0x1f)) & 1)) {
-                return (uint64_t)sub_141336700;
-            }
-            v2 = (void *)&g_1466349f8;
-            v3 = v6;
-            break;
-        case 2:
-            v7 = a1 - 1;
-            if (v7 > 8 || !(((uint32_t)267 >> (v7 & 0x1f)) & 1)) {
-                return (uint64_t)sub_141336700;
-            }
-            v2 = (void *)&g_146634a40;
-            v3 = v7;
-            break;
-        case 3:
-            v8 = a1 - 1;
-            if (v8 > 8 || !(((uint32_t)263 >> (v8 & 0x1f)) & 1)) {
-                return (uint64_t)sub_141336700;
-            }
-            v2 = (void *)&g_146634a88;
-            v3 = v8;
-            break;
-        case 4: case 5: case 6: case 7:
-            return (uint64_t)sub_141336700;
-        case 8:
-            v9 = a1 - 1;
-            if (v9 > 3) {
-                return (uint64_t)sub_141336700;
-            }
-            v2 = (void *)&g_146634ad0;
-            v3 = v9;
-            break;
-        default:
-            __unreachable();
         }
     }
     return *(uint64_u *)(*(uint64_u *)(((char *)(v2)) + (v3 << 3)) + 8);

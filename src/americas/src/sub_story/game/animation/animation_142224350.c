@@ -87,7 +87,7 @@ void sub_142224350(struct class_146195780 *a1)
             }
             v17 = a1->f0x18_32 + 1;
             a1->f0x18_32 = v17;
-            if (v17 == (uint32_t)v15 && a1->f0x1f_8 != 0) {
+            if (__builtin_expect(!!(v17 == (uint32_t)v15 && a1->f0x1f_8 != 0), 0)) {
                 v18 = sub_1400f6200(v15);
                 sub_14043b290((void *)a1 + 8, (uint32_t)v18);
                 v15 = a1->f0x10_32;
@@ -119,7 +119,7 @@ int8_t sub_142224530(struct s_142224530_0 *a1)
     uint32_t v1, v2, v3;
 
     v1 = a1->f0x0_32;
-    if ((((*(uint32_u *)&g_147445f18 & v1) == 0) & (v1 != 0)) != 0) {
+    if (__builtin_expect(!!((((*(uint32_u *)&g_147445f18 & v1) == 0) & (v1 != 0)) != 0), 0)) {
         return 0;
     }
     v2 = a1->f0x8_32;

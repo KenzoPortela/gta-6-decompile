@@ -24,7 +24,7 @@ void sub_1452929c0(void *a1, uint32_t a2, uint32_t a3, struct s_144e32cc0_2 *a4)
 
     *(uint32_u *)a1 = 0xffffffff;
     v1 = (struct s_1452929c0_32 *)sub_145292b10(a2, a3);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0x600_32;
@@ -82,7 +82,7 @@ void *sub_145292b10(uint32_t a1, uint32_t a2)
 
     v1 = (uint64_t)a1 * 24;
     v2 = *(uint32_u *)(g_14aa28348 + v1);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         return NULL;
     }
     v3 = *(ptr_u *)(*(uint64_u *)(g_14aa28340 + v1) + ((uint64_t)(a2 % v2) << 3));

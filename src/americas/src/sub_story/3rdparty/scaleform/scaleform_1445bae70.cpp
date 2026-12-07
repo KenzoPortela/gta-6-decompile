@@ -15,7 +15,7 @@ uint64_t class_146637080::vf91(uint64_t a2)
         return ((struct class_146636050 *)((struct class_146636050 *)this))->vf91(1);
     }
     v1 = this->f0x139_8;
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 1)) {
         v2 = this->f0x6d_8;
         if (v2 != 0) {
             v3 = ((char *)((void *)this)) + ((uint64_t)v2 << 2);

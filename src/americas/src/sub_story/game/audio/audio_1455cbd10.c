@@ -14,7 +14,7 @@ int32_t sub_1455cbd10(void *a1, uint32_t a2, uint32_t a3, void *a4)
         v3 = v1;
         if (v1 >= a2) break;
         v4 = a1 + v3;
-        if ((*(uint8_t *)(v4 + 2) & 7) != 1) {
+        if (__builtin_expect(!!((*(uint8_t *)(v4 + 2) & 7) != 1), 0)) {
             v3 = 0;
             break;
         }

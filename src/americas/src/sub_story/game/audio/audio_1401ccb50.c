@@ -8,7 +8,7 @@ void sub_1401ccb50(void *a1, void *a2, struct s_1401ccb50_2 *a3)
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39,
         v40, v41, v42, v43;
 
-    if (a3->f0x714_8 != 1) {
+    if (__builtin_expect(!!(a3->f0x714_8 != 1), 0)) {
         v1 = *(uint128_t *)((void *)a3 + 1360);
         v2 = *(uint128_t *)((void *)a3 + 240);
         v3 = *(uint128_t *)((void *)a3 + 208);

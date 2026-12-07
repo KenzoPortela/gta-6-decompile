@@ -12,7 +12,7 @@ int8_t class_1465b86b0::vf5()
         return 0;
     }
     v1 = (void *)this->f0x38_64;
-    if (this->f0x30_64 == 0) {
+    if (__builtin_expect(!!(this->f0x30_64 == 0), 1)) {
         v2 = 0;
     } else {
         v2 = v1 != NULL;

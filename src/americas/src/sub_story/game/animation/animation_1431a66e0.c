@@ -9,7 +9,7 @@ void sub_1431a66e0(struct s_1431a66e0_0 *a1)
     void *v2;
 
     v1 = a1->f0x14_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)a1->f0x18_64;

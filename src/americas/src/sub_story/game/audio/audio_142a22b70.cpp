@@ -91,7 +91,7 @@ int32_t sub_142a22ca0(struct s_142a22ca0_0 *a1, uint32_t a2)
     int32_t v19, v20, v21, v23, v25;
 
     v1 = a1->f0x10_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return (uint64_t)v1;
     }
     v2 = (void *)a1->f0x8_64;
@@ -109,7 +109,7 @@ int32_t sub_142a22ca0(struct s_142a22ca0_0 *a1, uint32_t a2)
         return (uint64_t)v1;
     }
     v9 = a1->f0x0_8 == 0;
-    if (v9) {
+    if (__builtin_expect(!!(v9), 0)) {
         v10 = v2;
         v11 = 0;
         while (*(uint32_u *)v10 != a2) {
@@ -214,7 +214,7 @@ void sub_142a22ed0(struct s_142a22ed0_0 *a1, uint32_t a2, void *a3)
             v4 = v8 >= a2 ? v6 : ~v6 + v4;
             v5 = (struct s_142a22ed0_32 *)(v8 < a2 ? (uint64_t)v7 + 16 : (uint64_t)v5);
         } while ((int64_t)v4 > 0);
-        if ((uint64_t)v5 != ((uint32_t)v1 << 4) + (uint64_t)v3) {
+        if (__builtin_expect(!!((uint64_t)v5 != ((uint32_t)v1 << 4) + (uint64_t)v3), 1)) {
             if (((a3 == NULL) | (v5->f0x0_32 == a2)) == 0) goto L_b8;
             return;
         }

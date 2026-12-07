@@ -5,7 +5,7 @@
 
 void sub_1425ac9d0(void *a1, void *a2, uint32_t a3)
 {
-    uint8_t v1;
+    int8_t v1;
     struct s_1425ac9d0_32 *v2;
     uint64_t v3, v7, v10;
     void *v4;

@@ -48,7 +48,7 @@ void class_1463a0030::vf1()
     int32_t v6;
 
     ((struct class_14639f400 *)((struct class_14639f400 *)this))->vf1();
-    if (this->f0x38_16 == 0) {
+    if (__builtin_expect(!!(this->f0x38_16 == 0), 1)) {
         return;
     }
     v1 = 0;
@@ -115,7 +115,7 @@ void sub_14080bc40(void)
 {
     struct s_14080bc40_32 *v1;
 
-    if (*(uint32_u *)&g_147efccb4 == 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_147efccb4 == 0), 1)) {
         return;
     }
     v1 = ((struct s_14080bc40_32 *)(*(ptr_u *)&g_147efccb8));

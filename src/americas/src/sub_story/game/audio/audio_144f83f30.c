@@ -110,7 +110,7 @@ void sub_144f83f30(struct s_144f83f30_0 *a1, uint8_t a2)
             v28 = *(ptr_u *)v27;
             v29 = v26 + 28;
             v30 = *(uint32_u *)v29;
-            if (v30 != 0) {
+            if (__builtin_expect(!!(v30 != 0), 0)) {
                 v31 = ((uint64_t)v30 << 3) + ((uint64_t)v30 << 4);
                 do {
                     sub_144e2aa90(v28 + 16);

@@ -13,16 +13,16 @@ int32_t sub_141aa3d70(uint32_t a1, struct s_141aa3d70_1 *a2, struct s_141aa3d70_
     struct s_141aa3d70_35 *v6;
     struct s_141aa3d70_32 *v8;
 
-    if (((a2 == NULL) | (a1 == 1)) != 0) {
+    if (__builtin_expect(!!(((a2 == NULL) | (a1 == 1)) != 0), 1)) {
         return 0;
     }
     v1 = a2->f0x10_32;
-    if (v1 == 125) {
+    if (__builtin_expect(!!(v1 == 125), 0)) {
         if ((uint8_t)sub_141aa3eb0((uint32_t)((int32_t)(*(uint32_u *)(a2->f0xa8_64 + 208) << 21) >> 21)) != 0) {
             return 0;
         }
     } else {
-        if (v1 == 45) {
+        if (__builtin_expect(!!(v1 == 45), 0)) {
             v2 = (struct s_141aa3d70_34 *)a2->f0xb0_64;
             if (v2 == NULL) goto L_b12;
             v3 = v2->f0xd0_32;

@@ -98,13 +98,13 @@ void sub_142341770(struct class_1461b59a0 *a1, struct s_142341770_1 *a2)
         a2->f0x0_32 = v3;
     }
     v4 = a1->f0x48_32;
-    if (v4 == 2) {
-        v5 = a1->f0x44_f32 * -0.5f;
-    } else {
+    if (!(v4 == 2)) {
         if (v4 != 1) {
             return;
         }
         v5 = as_f32((uint32_t)((uint128_t)a1->f0x44_32 ^ u128(0x8000000080000000, 0x8000000080000000)));
+    } else {
+        v5 = a1->f0x44_f32 * -0.5f;
     }
     a2->f0x4_32 = as_u32(v5);
     return;

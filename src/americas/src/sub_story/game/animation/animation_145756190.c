@@ -7,7 +7,7 @@
 
 void sub_145756190(struct s_145756190_0 *a1)
 {
-    if (a1->f0xbe5_8 != 0) {
+    if (__builtin_expect(!!(a1->f0xbe5_8 != 0), 0)) {
         return;
     }
     sub_14139e430((void *)a1 + 3024); return;

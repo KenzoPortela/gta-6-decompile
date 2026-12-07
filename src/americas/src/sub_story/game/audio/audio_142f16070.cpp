@@ -273,7 +273,7 @@ uint64_t sub_142f164b0(void *a1, struct s_142f164b0_1 *a2)
 void class_14639aa60::sub_142f164c0(void *a2, uint32_t a3, struct s_14006be10_32 *a4)
 {
     uint64_t v1, v4, v9, v13, v15, v20, v22, v26, v28, v29, v30, v33, v34, v36, v38, v39, v41, v43, v44;
-    uint32_t v2, v6, v10, v12, v19;
+    int32_t v2, v6, v10, v12, v19;
     bool v3;
     struct s_142f164c0_32 *v5;
     uint8_t v7;
@@ -378,7 +378,7 @@ L_b12:
 L_b26:
     v24 = v5->f0x10_16;
     v25 = (void *)v5->f0x8_64;
-    if (v24 != v5->f0x12_16) {
+    if (__builtin_expect(!!(v24 != v5->f0x12_16), 1)) {
         v26 = v24;
         v27 = v25;
     } else {
@@ -386,8 +386,8 @@ L_b26:
         v27 = (void *)sub_144d9c140(8, v28 * 112);
         if (v24 != 0) {
             v29 = (uint64_t)v24 * 112;
-            local_b8 = (uint64_t)v25 + 23;
             local_c0 = (uint64_t)v27 + 23;
+            local_b8 = (uint64_t)v25 + 23;
             v30 = 0;
             for (;;) {
                 v31 = ((char *)(v27)) + v30;

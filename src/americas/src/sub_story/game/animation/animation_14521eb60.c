@@ -20,8 +20,8 @@ void sub_14521eb60(struct s_14521eb60_0 *a1, void *a2, void *a3, struct s_14521e
     v5 = *(uint128_t *)a3;
     v6 = *(uint128_t *)a4;
     v7 = (void *)a4 + 16;
-    v8 = *(uint128_t *)v7;
     v9 = a4->f0x14_32;
+    v8 = *(uint128_t *)v7;
     v10 = v_shuffle32x4(v9, v9, 0, 0, 0, 0);
     v11 = a4->f0x24_f32;
     v12 = a4->f0x4_f32;
@@ -46,7 +46,7 @@ void sub_14521eb60(struct s_14521eb60_0 *a1, void *a2, void *a3, struct s_14521e
     v31 = v_shuffle32x4(v23, v23, 1, 1, 3, 3);
     v32 = (uint32_t)v_fcmp_olt32x4(v23, v18) & (uint32_t)v_fcmp_olt32x4(v31, v18);
     v33 = as_f32((uint32_t)v23) > as_f32((uint32_t)v31);
-    if (!(as_f32((uint32_t)v23) > as_f32((uint32_t)v31))) {
+    if (__builtin_expect(!!(!(as_f32((uint32_t)v23) > as_f32((uint32_t)v31))), 0)) {
         if ((v32 & 1) != 0) {
             v34 = as_f32((uint32_t)v8);
             v35 = as_f32((uint32_t)v20);

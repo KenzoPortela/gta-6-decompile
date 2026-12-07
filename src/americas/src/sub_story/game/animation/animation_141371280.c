@@ -12,7 +12,7 @@ int8_t sub_141371280(uint32_t a1, uint32_t a2)
     void *v5;
     uint8_t v7;
 
-    if (a1 == a2) {
+    if (__builtin_expect(!!(a1 == a2), 1)) {
         return (rax & 0xffffffffffffff00) | 1;
     }
     v1 = (uint64_t)a1 * 40;

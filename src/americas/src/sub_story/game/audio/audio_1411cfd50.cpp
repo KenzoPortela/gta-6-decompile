@@ -36,7 +36,7 @@ void sub_1411cfd50(struct s_1411cfd50_0 *a1, struct s_1411cfd50_1 *a2, uint32_t 
 
     v1 = atomic_add8((uint64_t)&a1->f0xa8_8, 1);
     v2 = a2->f0xb74_32;
-    if ((~v2 & 0x1ffff) != 0) {
+    if (__builtin_expect(!!((~v2 & 0x1ffff) != 0), 0)) {
         v3 = (struct s_1409ea7e0_0 *)sub_144dd0bd0(v2);
         if (v3 != NULL) {
             sub_145741470(v3);
@@ -52,7 +52,7 @@ void sub_1411cfd50(struct s_1411cfd50_0 *a1, struct s_1411cfd50_1 *a2, uint32_t 
         ((fn_t)v4)(((char *)((void *)a2)) + 368, a2->f0x0_32);
     }
     v5 = a2->f0xb72_16;
-    if ((a2->f0xb70_8 & 2) != 0 || ((uint32_t)v5 & 1) == 0) {
+    if (__builtin_expect(!!((a2->f0xb70_8 & 2) != 0 || ((uint32_t)v5 & 1) == 0), 0)) {
         v6 = v5;
     } else {
         sub_1411cfe50(((char *)((void *)a2)) + 1072);
@@ -100,7 +100,7 @@ void sub_1411cfea0(struct s_1411cfea0_0 *a1)
     uint8_t v15;
 
     v1 = a1->f0x8_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = ((char *)((void *)a1)) + 136;
         v3 = 0;
         for (;;) {
@@ -116,7 +116,7 @@ void sub_1411cfea0(struct s_1411cfea0_0 *a1)
     }
     a1->f0x4_64 = 32;
     v6 = a1->f0x30_32;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         v7 = ((char *)((void *)a1)) + 136;
         v8 = 0;
         for (;;) {
@@ -132,7 +132,7 @@ void sub_1411cfea0(struct s_1411cfea0_0 *a1)
     }
     a1->f0x2c_64 = 32;
     v11 = a1->f0x58_32;
-    if (v11 != 0) {
+    if (__builtin_expect(!!(v11 != 0), 0)) {
         v12 = 0;
         for (;;) {
             v13 = ((char *)((void *)a1)) + (uint64_t)*(uint8_t *)(((char *)((void *)a1)) + v12 + 92) * 56 + 152;
@@ -161,7 +161,7 @@ void sub_1411cffd0(struct s_1411cffd0_0 *a1, struct s_1411cffd0_1 *a2, int32_t a
     void *v13, *v25, *v26, *v27;
     uint64_t v14, v19, v21, v23, v28;
     struct s_1411cffd0_32 *v15;
-    int64_t v32, v34, v36, v37, v38;
+    uint64_t v32, v34, v36, v37, v38;
     uint64_t local_48;
 
     v1 = a2->f0xb70_16;
@@ -254,7 +254,7 @@ void sub_1411cffd0(struct s_1411cffd0_0 *a1, struct s_1411cffd0_1 *a2, int32_t a
             v32 = a1->f0x10_64;
             v33 = v31;
             for (;;) {
-                if (v32 < 4294967296) {
+                if (__builtin_expect(!!(v32 < 4294967296), 0)) {
                     pause();
                     v32 = a1->f0x10_64;
                 } else {

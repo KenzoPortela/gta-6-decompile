@@ -71,7 +71,7 @@ uint64_t sub_1423dbfa0(void)
 
 void sub_1423dc0e0(uint32_t a1)
 {
-    if (a1 == 4) {
+    if (__builtin_expect(!!(a1 == 4), 1)) {
         sub_1423dbf70(); return;
     }
     if (a1 == 1) {

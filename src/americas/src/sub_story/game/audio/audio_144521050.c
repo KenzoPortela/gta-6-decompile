@@ -12,7 +12,7 @@ int8_t class_146628570__vf8(void)
 
 void sub_144521070(struct s_144521070_0 *a1)
 {
-    if ((a1->f0xa8_32 & 0xfffffffd) != 0) {
+    if (__builtin_expect(!!((a1->f0xa8_32 & 0xfffffffd) != 0), 0)) {
         sub_140bf5320(a1, 2); return;
     }
     return;

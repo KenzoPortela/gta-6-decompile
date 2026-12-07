@@ -10,7 +10,7 @@ int8_t class_1463536a0::sub_141fd1ff0()
     uint8_t v2;
 
     v1 = (struct s_141fd1ff0_32 *)this->vt->vf14(this);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = (v1->f0x8_8 & 4) >> 2;

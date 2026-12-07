@@ -51,8 +51,8 @@ struct class_146631200 *class_146631200::ctor(void *a2, void *a3, uint32_t a4, u
     this->f0x28_32 = a4;
     this->f0x2c_32 = v1;
     this->f0x30_32 = v2;
-    this->f0x34_32 = v4;
     this->f0x38_32 = v5;
+    this->f0x34_32 = v4;
     this->f0x3c_32 = *(uint32_u *)v3;
     return this;
 }
@@ -90,11 +90,11 @@ struct class_146631200 *class_146631200::vf1(void *a2)
     }
     v2 = (struct class_146631200 *)VCALL(a2, 10)(a2, 64, 0);
     if (v2 != NULL) {
-        local_14 = this->f0x3c_32;
         v3 = this->f0x38_32;
-        v4 = this->f0x34_32;
+        local_14 = this->f0x3c_32;
         v5 = this->f0x30_32;
         v6 = this->f0x2c_32;
+        v4 = this->f0x34_32;
         v7 = this->f0x28_32;
         local_10 = this->f0x20_64;
         ((struct class_146631200 *)(v2))->ctor(((void *)(this->f0x18_64)), &local_10, v7, v6, v5, v4, v3, ((uint64_t)(&local_14)));

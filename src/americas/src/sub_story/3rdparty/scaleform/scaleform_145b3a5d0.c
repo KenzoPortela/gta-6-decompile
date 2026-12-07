@@ -12,8 +12,8 @@ void sub_145b3a5d0(void)
     *(uint32_u *)&g_147b999c8 = 1;
     *(uint8_t *)&g_147b999b8 = 0;
     *(uint8_t *)&g_147b999d8 = 1;
-    *(ptr_u *)&g_147b999c0 = (void *)&g_147b99478;
     *(ptr_u *)&g_147b999d0 = (void *)&g_14a4dc080;
+    *(ptr_u *)&g_147b999c0 = (void *)&g_147b99478;
     *(uint8_t *)&g_147b999e8 = 1;
     return;
 }

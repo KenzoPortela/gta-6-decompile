@@ -40,14 +40,14 @@ void sub_1452202a0(struct s_1452202a0_0 *a1)
         if (v12 >= (uint32_t)v2) goto continue_b10;
         v13 = v8 + (uint64_t)v12 * 3;
         if (*(uint8_t *)v13 == 0) {
-            if ((uint8_t)sub_145220380(v11, 0) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_145220380(v11, 0) != 0), 0)) {
                 *(uint8_t *)v13 = 1;
                 *(uint8_t *)(v13 + 2) = 1;
             }
         }
         v14 = v13 + 1;
         if (*(uint8_t *)v14 != 0) goto continue_b10;
-        if ((uint8_t)sub_145220380(*(uint32_u *)v9, 1) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_145220380(*(uint32_u *)v9, 1) != 0), 0)) {
             *(uint16_u *)v14 = 257;
         }
     continue_b10:

@@ -14,7 +14,7 @@ void sub_141173ef0(struct s_141173ef0_0 *a1, uint128_t a2)
 
     v1 = a1->f0x80_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 == 0x1ffff) {
+    if (__builtin_expect(!!(v2 == 0x1ffff), 1)) {
         sub_141174030(a1, a2); return;
     }
     v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));

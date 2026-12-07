@@ -7,7 +7,7 @@ uint64_t sub_1453a3930(void *a1, uint64_t a2, uint32_t a3)
     uint32_t v1;
     uint64_t v2, v3, v4;
 
-    if ((int64_t)a2 >= 1) {
+    if (__builtin_expect(!!((int64_t)a2 >= 1), 1)) {
         v1 = a3 & 0xfffffff;
         v2 = 0;
         v3 = a2;

@@ -7,20 +7,20 @@
 
 void *sub_1457c0e40(struct s_1457c0e40_0 *a1)
 {
-    int32_t v1, v3, v6;
+    uint32_t v1, v3, v6;
     uint64_t v2, v4, v7, v8;
     struct s_1457c0e40_32 *v5;
     uint8_t local_108[264];
 
     v1 = a1->f0x68_32;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 1)) {
         return NULL;
     }
     v2 = (int64_t)v1 + 1;
     v3 = 0;
     do {
         v4 = *(uint64_u *)((void *)a1 + (v2 << 3) + 16);
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             *(uint64_u *)(local_108 + ((int64_t)v3 << 3)) = v4;
             v3 = v3 + 1;
         }
@@ -45,7 +45,7 @@ void *sub_1457c0e40(struct s_1457c0e40_0 *a1)
                 v7 = v7 - 1;
             } while (v7 > 1);
         }
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 1)) {
             return NULL;
         }
     }

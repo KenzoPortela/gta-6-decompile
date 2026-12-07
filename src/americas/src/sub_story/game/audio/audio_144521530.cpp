@@ -38,7 +38,7 @@ int8_t class_146628520::vf8()
         v2 = *(ptr_u *)&g_14ab73228;
         v3 = sub_144e66270(*(uint32_u *)(this->f0x18_64 + 20));
         v4 = (uint32_t)sub_1445215a0(((struct class_146627820 *)(v2)), (uint32_t)v3);
-        if (v4 == 2) {
+        if (__builtin_expect(!!(v4 == 2), 1)) {
             return 0;
         }
         v1 = v4;
@@ -143,7 +143,7 @@ int8_t class_146628390::vf8()
 
     v1 = (struct s_144521730_32 *)this->f0x18_64;
     sub_144521960(v1->f0x40_32, v1->f0x44_32, v1->f0x48_32, v1->f0x4c_32, v1->f0x50_32, v1->f0x54_32);
-    if (this->f0x24_8 == 1) {
+    if (__builtin_expect(!!(this->f0x24_8 == 1), 0)) {
         if (this->f0x28_32 != 2) {
             v2 = ((struct class_146627820 *)(*(ptr_u *)&g_14ab73228));
             local_40 = 0;
@@ -244,7 +244,7 @@ void sub_1445219a0(struct class_146627820 *a1, uint32_t a2)
         sub_1404a7a60(v2);
     }
     *(uint8_t *)(((char *)(v1)) + 0x2bd4) = 0;
-    if (a1->f0x3181_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x3181_8 == 1), 0)) {
         sub_145eb1c40(((struct s_145eb1c40_0 *)(*(uint64_u *)&g_14ab5cdf8)), 1);
         a1->f0x3181_8 = 0;
     }
@@ -312,7 +312,7 @@ int32_t sub_144521b50(struct class_146627820 *a1, uint32_t a2, int32_t a3, int32
     v4 = ((char *)((void *)a1)) + v3 * 1136;
     *(uint32_u *)(((char *)(v4)) + 0x2bd0) = a5;
     sub_1452b3070(((struct s_1402232b0_2 *)(local_3d8)));
-    if (a4 >= 1) {
+    if (__builtin_expect(!!(a4 >= 1), 0)) {
         *(uint32_u *)&local_3d8[760] = a4;
     }
     v5 = a6;
@@ -327,7 +327,7 @@ int32_t sub_144521b50(struct class_146627820 *a1, uint32_t a2, int32_t a3, int32
     v7 = sub_144521d50(a1, (uint32_t)v2);
     *(uint64_u *)(((char *)(v4)) + 0x2780) = v7;
     *(uint64_u *)&local_3d8[688] = v7;
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 1)) {
         v8 = ((char *)(v4)) + 0x2774;
         sub_14149e6e0(a1, a2, ((struct s_1409d8bb0_32 *)(v8)), ((uint64_t)(local_3d8)));
         v9 = (struct s_1408404b0_0 *)sub_144da31b0(((struct s_140837590_37 *)(v8)));

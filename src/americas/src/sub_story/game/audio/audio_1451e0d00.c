@@ -26,16 +26,16 @@ void *sub_1451e0d00(struct s_1451e0d00_0 *a1, uint32_t a2, struct s_1450e1b40_1 
         a3 = (struct s_1450e1b40_1 *)sub_144e58980(v1);
     }
     v3 = (struct s_1451e0d00_33 *)sub_1451e0db0(v2->f0x724_32);
-    if (((a3 == NULL) | (v3 != NULL)) == 0) {
+    if (__builtin_expect(!!(((a3 == NULL) | (v3 != NULL)) == 0), 0)) {
         v3 = (struct s_1451e0d00_33 *)sub_1450e1b40(a1, a3, 1);
     }
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         return NULL;
     }
     if (a2 == 0x579ffac8) {
         return sub_1451e0e80(v3, a3);
     }
-    if (a2 == 0x77f4b616) {
+    if (__builtin_expect(!!(a2 == 0x77f4b616), 0)) {
         return (void *)v3->f0x38_64;
     }
     if (a2 == 0x9b59e553) {
@@ -47,7 +47,7 @@ void *sub_1451e0d00(struct s_1451e0d00_0 *a1, uint32_t a2, struct s_1450e1b40_1 
 void *sub_1451e0db0(uint32_t a1)
 {
     struct s_1451e0db0_32 *v1;
-    int32_t v2;
+    uint32_t v2;
     void *v3, *v4, *v12, *v13;
     uint64_t v5, v6, v14, v15;
     uint32_t v7, v8, v10, v11, v16;

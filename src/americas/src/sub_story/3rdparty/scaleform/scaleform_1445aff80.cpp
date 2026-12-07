@@ -101,7 +101,7 @@ void class_146637640::ctor(struct class_146568df0 *a2, uint64_t a3, struct class
     *(uint128_t *)local_1a8 = v6;
     v7 = a2->f0x58_32;
     *(uint64_u *)&local_1a8[56] = v7;
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 1)) {
         *(ptr_u *)&local_1a8[48] = a2;
         v8 = 0;
         v9 = 0;
@@ -132,10 +132,10 @@ void class_146637640::ctor(struct class_146568df0 *a2, uint64_t a3, struct class
             v14->vt = ((struct class_146638560_vtbl *)((void *)&g_146638560));
             v14->f0x38_64 = 0;
             v16 = v10->f0x8_64;
-            if (v16 > 255 || (*(uint8_t *)(v11->f0x18_64 + 29) & 0x20) != 0) {
-                v17 = 1;
-            } else {
+            if (!(v16 > 255 || (*(uint8_t *)(v11->f0x18_64 + 29) & 0x20) != 0)) {
                 v17 = 0;
+            } else {
+                v17 = 1;
             }
             v18 = ((struct s_1401ca7b0_38 *)(*(ptr_u *)&local_1a8[64]));
             *(uint64_u *)&local_1a8[80] = v8;
@@ -176,7 +176,7 @@ void class_146637640::ctor(struct class_146568df0 *a2, uint64_t a3, struct class
             v19->f0xc_32 = v31;
             v19->f0x10_32 = v30;
             v33 = (struct s_1445aff80_42 *)sub_141284050(v19);
-            if (v16 == 0) {
+            if (__builtin_expect(!!(v16 == 0), 0)) {
                 v34 = 0;
             } else {
                 v35 = ((char *)((void *)v19)) + v32;
@@ -188,7 +188,7 @@ void class_146637640::ctor(struct class_146568df0 *a2, uint64_t a3, struct class
                 v38 = (v37 >> 25) & 0xffffffc0;
                 v39 = v10->f0x34_f32;
                 v40 = 0.05f * v39;
-                if (!(256.0f > v40)) {
+                if (__builtin_expect(!!(!(256.0f > v40)), 0)) {
                     v41 = f32_to_i64_trunc(v40);
                     v42 = v38;
                 } else {
@@ -239,8 +239,8 @@ void class_146637640::ctor(struct class_146568df0 *a2, uint64_t a3, struct class
                         v34 = v34 + v56;
                         *(uint16_u *)(((char *)(v54)) + 6) = v59;
                         *(uint16_u *)(((char *)(v54)) + 4) = (v58 & 0xfff) | 0x1000;
-                        v53 = v53 + 1;
                         v52 = v52 + (v52 < v16);
+                        v53 = v53 + 1;
                     } while (v50 != v53);
                 }
             }

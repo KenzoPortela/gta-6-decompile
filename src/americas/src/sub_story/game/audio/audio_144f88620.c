@@ -16,7 +16,7 @@ void sub_144f88620(struct s_144f88620_0 *a1, void *a2)
     v1 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 1320);
     v2 = (void *)v1->f0x0_64;
     v3 = *(uint64_u *)(v2 + 200);
-    if (v3 != (uint64_t)class_146188120__vf25) {
+    if (__builtin_expect(!!(v3 != (uint64_t)class_146188120__vf25), 0)) {
         if (((uint8_t (*)(FD_ANYARGS))((fn_t)v3))(v1, a2, v3, class_146188120__vf25)   == 0) {
             v1 = (struct s_144f88620_34 *)a1->f0x20_64;
             v4 = *(uint64_u *)(v1->f0x0_64 + 16);
@@ -58,7 +58,7 @@ void class_146188120__vf2(struct class_146188120 *self, void *a2)
     }
     v3 = self->f0x34_32 + ((uint32_t)(v1 >> 32) - v2);
     self->f0x34_32 = v3;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         self->f0x2c_64 = 0;
     }
     return;

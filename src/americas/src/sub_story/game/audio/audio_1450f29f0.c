@@ -15,7 +15,7 @@ void sub_1450f29f0(void *a1, uint8_t a2)
         return;
     }
     v2 = a1 + 40;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v3 = 0;
         for (;;) {
             if ((*(uint8_t *)v2 & 4) == 0) goto continue_b13;
@@ -63,13 +63,13 @@ int32_t class_1465f4fc0__vf7(struct class_1465f4fc0 *self)
     int32_t v1, v2;
 
     v1 = self->f0x1f68_32;
-    if (v1 > -1) {
+    if (__builtin_expect(!!(v1 > -1), 0)) {
         sub_1400925e0((uint32_t)v1);
     }
     self->f0x1f68_32 = 0xffffffff;
     self->f0x1f9c_32 = 0;
     v2 = self->f0x1fb0_32;
-    if (v2 > -1) {
+    if (__builtin_expect(!!(v2 > -1), 0)) {
         sub_1400925e0((uint32_t)v2);
     }
     self->f0x1fb0_32 = 0xffffffff;

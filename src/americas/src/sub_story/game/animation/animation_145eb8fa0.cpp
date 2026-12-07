@@ -6,7 +6,7 @@
 
 void class_1462b04e0::sub_145eb8fa0()
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v8, *v11;
     uint32_t v3;
     uint64_t v4, v5, v10;

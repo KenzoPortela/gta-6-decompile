@@ -16,7 +16,7 @@ uint128_t sub_14005ae10(uint64_t a1, uint8_t a2)
         return 0x3f800000;
     }
     v1 = insert128(xmm1, as_u32(f32_fma((float)*(int32_u *)&g_14ab5cdd4, 0.016666668f, (float)*(int32_u *)&g_14ab5cdd0)), 0, 32);
-    if ((uint32_t)(a1 + 2) > 2) {
+    if (__builtin_expect(!!((uint32_t)(a1 + 2) > 2), 0)) {
         return ((uint64_t (*)(FD_ANYARGS))sub_144f86d70)(v1, (uint32_t)a1);
     }
     return sub_144d9ff70(&g_149e728c8, v1);

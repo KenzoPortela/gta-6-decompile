@@ -9,7 +9,7 @@ struct s_144e62550_16 *sub_144e62550(struct s_144e62550_0 *a1, float a2, uint8_t
     float v2, v3;
 
     v1 = (struct s_144e62550_16 *)a1->f0x0_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v2 = f32_max_x86(a2, 0.0f);
     } else {
         v3 = a1->f0x30_f32;

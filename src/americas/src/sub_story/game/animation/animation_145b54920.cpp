@@ -10,7 +10,7 @@
 struct class_14655da90 *class_14655da90::deleting_dtor(uint32_t a2)
 {
     this->dtor();
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 136);
     }
     return this;
@@ -24,7 +24,7 @@ void class_14655da90::dtor()
     this->vt = ((struct class_14655da90_vtbl *)((void *)&g_14655da90));
     this->f0x2138_64 = (uint64_t)"pH";
     v1 = (struct s_145b54950_32 *)this->f0x2780_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 1)(v1, "pH");

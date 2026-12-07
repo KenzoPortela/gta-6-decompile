@@ -42,7 +42,7 @@ void *sub_145213c60(struct s_145213c60_0 *a1)
         return NULL;
     }
     v9 = *(uint64_u *)(v8->f0x0_64 + 160);
-    if (v9 == (uint64_t)class_1465fb190__vf20) {
+    if (__builtin_expect(!!(v9 == (uint64_t)class_1465fb190__vf20), 1)) {
         return class_1465fb190__vf20((struct class_1465fb190 *)v8, 0);
     }
     if (v9 != (uint64_t)sub_140004810) {

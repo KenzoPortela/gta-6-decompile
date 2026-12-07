@@ -11,7 +11,7 @@ void sub_1445e0d80(struct s_1445e0d80_0 *a1, uint64_t a2, uint64_t a3)
     v1 = (struct s_1445e0d80_32 *)a1->f0x10_64;
     v2 = v1->f0x0_16;
     v1->f0x0_16 = v2 - 1;
-    if (v2 != 1) {
+    if (__builtin_expect(!!(v2 != 1), 1)) {
         a1->f0x8_64 = a3;
         return;
     }

@@ -17,7 +17,7 @@ void sub_145bdea60(struct s_145bdea60_0 *a1)
     if (a1->f0xd0_32 != -1) {
         a1->f0xd0_32 = 0xffffffff;
     }
-    if (a1->f0xe8_32 != -1) {
+    if (__builtin_expect(!!(a1->f0xe8_32 != -1), 0)) {
         a1->f0xe8_32 = 0xffffffff;
     }
     if (a1->f0x178_32 != 0) {

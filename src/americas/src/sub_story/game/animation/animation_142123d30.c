@@ -8,7 +8,7 @@ void *sub_142123d30(struct s_142123d30_0 *a1)
     void *v1;
     uint64_t v2;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = (void *)a1->f0x60_64;
         if (v1 != NULL) {
             v2 = VCALL(v1, 1)(v1);

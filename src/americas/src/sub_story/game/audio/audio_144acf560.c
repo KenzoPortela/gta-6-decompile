@@ -4,7 +4,7 @@
 
 uint64_t sub_144acf560(int32_t a1)
 {
-    if (a1 < 1182075558) {
+    if (__builtin_expect(!!(a1 < 1182075558), 0)) {
         if (a1 == -1398899147) {
             return (uint64_t)&g_1466d0a40;
         }
@@ -12,10 +12,10 @@ uint64_t sub_144acf560(int32_t a1)
             return (uint64_t)&g_1466d0a10;
         }
     } else {
-        if (a1 == 1182075558) {
+        if (__builtin_expect(!!(a1 == 1182075558), 0)) {
             return (uint64_t)&g_1466d0a00;
         }
-        if (a1 == 1530873226) {
+        if (__builtin_expect(!!(a1 == 1530873226), 0)) {
             return (uint64_t)&g_1466d0a20;
         }
         if (a1 == 1654511086) {

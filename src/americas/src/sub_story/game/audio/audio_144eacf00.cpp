@@ -20,10 +20,10 @@ void sub_144eacf30(void *a1)
     void *v1, *v3;
     uint8_t v2, v4;
 
-    if (*(uint8_t *)(((char *)(a1)) + 737) != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(((char *)(a1)) + 737) != 1), 1)) {
         return;
     }
-    if (*(uint8_t *)(((char *)(a1)) + 735) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(((char *)(a1)) + 735) == 0), 0)) {
         v1 = ((char *)(a1)) + 732;
         v2 = *(uint8_t *)v1 + 1;
         *(uint8_t *)v1 = v2;

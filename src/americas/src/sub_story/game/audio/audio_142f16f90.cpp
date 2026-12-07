@@ -124,8 +124,8 @@ struct class_1463a7860 *class_14639c1c0::vf2()
     }
     v1->f0x8_64 = v3;
     v4 = this->f0x1d_8;
-    v5 = this->f0x1e_8;
     v6 = this->f0x18_32;
+    v5 = this->f0x1e_8;
     v7 = (*(uint8_t *)(this->f0x10_64 + 18) & v4) != 0 ? (uint32_t)v5 : 0;
     v1->f0x10_8 = v6 == 2;
     v1->f0x11_8 = v6 == 1 ? v6 : v7;

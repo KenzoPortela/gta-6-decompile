@@ -13,7 +13,7 @@ int32_t class_1461ddad0__vf12(uint64_t a1, struct s_14242a010_1 *a2)
     struct s_14242a010_32 *v4;
     uint64_t v5;
 
-    if (a2->f0x48_32 == 2) {
+    if (__builtin_expect(!!(a2->f0x48_32 == 2), 0)) {
         v1 = *(uint32_u *)&g_14759a500;
         if (v1 == 0) {
             v2 = a2;

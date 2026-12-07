@@ -25,7 +25,7 @@ uint64_t sub_140681530(struct s_140681530_0 *a1, struct s_140681530_1 *a2)
 void sub_140681570(void *a1, void *a2)
 {
     uint64_t v1, v2, v3, v7;
-    uint32_t v4, v5;
+    int32_t v4, v5;
     bool v6;
 
     for (;;) {

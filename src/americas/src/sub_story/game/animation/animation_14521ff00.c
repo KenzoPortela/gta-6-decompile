@@ -12,7 +12,7 @@ void *sub_14521ff00(struct s_14521ff00_0 *a1, uint64_t a2, void *a3)
 
     v1 = a1->f0x1d0_32;
     v2 = (uint32_t)a2 - v1;
-    if ((int32_t)a2 >= v1) {
+    if (__builtin_expect(!!((int32_t)a2 >= v1), 0)) {
         v3 = (void *)a1 + 416;
         a2 = v2;
     } else {

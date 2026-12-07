@@ -26,7 +26,7 @@ int32_t sub_1404b7f40(struct s_1404b7f40_0 *a1, uint8_t a2)
 {
     uint32_t v1, v2;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = a1->f0x1c_32;
         if ((uint8_t)sub_140006170(v1) != 0) {
             v2 = *(uint32_u *)(sub_1404b7f90(a1, 0) + 8);

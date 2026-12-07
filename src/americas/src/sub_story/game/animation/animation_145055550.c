@@ -22,7 +22,7 @@ void sub_145055550(struct s_145055550_0 *a1, struct class_14633d530 *a2)
             v3 = v1 + v6;
             if (*(uint64_u *)v3 == (uint64_t)a2) break;
             v6 = v6 + 8;
-            if (v4 == v6) {
+            if (__builtin_expect(!!(v4 == v6), 1)) {
                 return;
             }
         }
@@ -52,7 +52,7 @@ void sub_145055550(struct s_145055550_0 *a1, struct class_14633d530 *a2)
     v12 = (void *)a1->f0x110_64;
     v13 = a1->f0x10c_32;
     v14 = v12 + (v13 << 3);
-    if (v14 != v11) {
+    if (__builtin_expect(!!(v14 != v11), 0)) {
         v15 = v3;
         v16 = v11;
         do {

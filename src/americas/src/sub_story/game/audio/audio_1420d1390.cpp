@@ -26,7 +26,7 @@ void class_1465f7880::vf15()
         }
     }
     v5 = this->f0xb6_16;
-    if (v5 != 0xffff) {
+    if (__builtin_expect(!!(v5 != 0xffff), 0)) {
         v6 = *(ptr_u *)&g_14ab73aa0;
         if (v6 != NULL) {
             v7 = (struct s_144de2690_0 *)(v5 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(((char *)(v6)) + v2 * 0x8ad0 + 0x8ab8));

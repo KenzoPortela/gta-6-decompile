@@ -9,7 +9,7 @@ uint64_t sub_144f24100(uint64_t a1)
     struct s_144f24100_32 *v1;
     uint64_t v2;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = *(ptr_u *)&g_149e576c8;
         v2 = (a1 - v1->f0x0_64) / v1->f0x8_32;
     } else {

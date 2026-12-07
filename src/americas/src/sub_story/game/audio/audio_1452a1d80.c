@@ -74,10 +74,10 @@ void sub_1452a1eb0(struct s_1452a1eb0_0 *a1)
     struct s_1452a1eb0_0 *v3;
 
     v1 = *(ptr_u *)&g_149276e90;
-    if ((void *)v1 == a1) {
+    if (__builtin_expect(!!((void *)v1 == a1), 1)) {
         return;
     }
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         *(ptr_u *)&g_149276e90 = a1;
         v2 = (void *)&g_149276e98;
     } else {

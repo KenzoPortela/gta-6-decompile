@@ -108,7 +108,7 @@ struct s_143663810_1 *sub_143663810(struct s_143663810_0 *a1, struct s_143663810
     }
     v2 = a2->f0x0_64;
     v3 = a2->f0x8_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         return ((struct s_140007b80_0 *)(((fn_t)v3)(v1)));
     }
     return ((struct s_140007b80_0 *)(((fn_t)v3)(v2, v1)));
@@ -236,7 +236,7 @@ uint64_t sub_143663960(struct s_143663960_0 *a1, void *a2)
             v4 = v19 < v9 ? v18 : v4;
         } while ((int64_t)v8 > 0);
         v20 = (struct s_143663960_0 *)v4->f0x8_64;
-        if (((uint8_t (*)(FD_ANYARGS))VCALL(v20, 5))(v20, 0x3cd06ff4, v16, v18)   != 0) {
+        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v20, 5))(v20, 0x3cd06ff4, v16, v18)   != 0), 1)) {
             a1 = v20;
             v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1, 0x3cd06ff4)   != 0 ? (uint64_t)a1 : 0;
             return v2;

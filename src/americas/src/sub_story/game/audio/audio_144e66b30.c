@@ -11,13 +11,13 @@ int32_t sub_144e66b30(uint64_t a1)
     if ((uint8_t)sub_144e66b80(a1, 1) == 0) {
         return 0;
     }
-    if ((uint8_t)sub_144e66bb0((uint32_t)a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e66bb0((uint32_t)a1) != 0), 0)) {
         return 2;
     }
-    if ((uint8_t)sub_144e66cb0((uint32_t)a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e66cb0((uint32_t)a1) != 0), 0)) {
         return 1;
     }
-    if ((uint8_t)sub_144e66c30((uint32_t)a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e66c30((uint32_t)a1) != 0), 0)) {
         return 3;
     }
     return 0;
@@ -46,7 +46,7 @@ int32_t sub_144e66bb0(uint16_t a1)
     } else {
         v5 = 0;
     }
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         return 0;
     }
     return sub_144e66c00(sub_144f1ba00(v3, v1->f0x10_64, a1));
@@ -58,7 +58,7 @@ int8_t sub_144e66c00(void *a1)
 
     if (a1 != NULL) {
         v1 = VCALL(a1, 1)(a1, 0xfb9ad9d7);
-        if ((uint8_t)v1 != 0) {
+        if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
             return 1;
         }
     }
@@ -80,7 +80,7 @@ int32_t sub_144e66c30(uint16_t a1)
     } else {
         v5 = 0;
     }
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         return 0;
     }
     return sub_144e66c80(sub_144f1ba00(v3, v1->f0x10_64, a1));
@@ -92,7 +92,7 @@ int8_t sub_144e66c80(void *a1)
 
     if (a1 != NULL) {
         v1 = VCALL(a1, 1)(a1, 0xaf4cfc98);
-        if ((uint8_t)v1 != 0) {
+        if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
             return 1;
         }
     }
@@ -114,7 +114,7 @@ int32_t sub_144e66cb0(uint16_t a1)
     } else {
         v5 = 0;
     }
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         return 0;
     }
     return sub_144e66d00(sub_144f1ba00(v3, v1->f0x10_64, a1));
@@ -126,7 +126,7 @@ int8_t sub_144e66d00(void *a1)
 
     if (a1 != NULL) {
         v1 = VCALL(a1, 1)(a1, 0x9992d98f);
-        if ((uint8_t)v1 != 0) {
+        if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
             return 1;
         }
     }

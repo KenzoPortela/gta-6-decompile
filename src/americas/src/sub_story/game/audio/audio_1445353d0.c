@@ -12,7 +12,7 @@ void sub_1445353d0(void *a1, void *a2, uint32_t a3, void *a4)
         *(uint128_t *)a2 = *(uint128_t *)(a1 + ((uint32_t)v1 << 4) + 1632);
         return;
     }
-    *(uint32_u *)a4 = 0;
     *(uint128_t *)a2 = 0;
+    *(uint32_u *)a4 = 0;
     return;
 }

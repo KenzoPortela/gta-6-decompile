@@ -5,7 +5,7 @@
 
 uint64_t class_1461cf360::vf3(uint32_t a2, void *a3)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2;
     void *v3, *v4, *v5, *v6;
     uint64_t local_20;

@@ -53,8 +53,8 @@ int8_t sub_1425abd30(struct s_1425abd30_0 *a1, uint64_t a2, uint64_t a3)
     if (a1->f0x60_16 <= (int32_t)a2) {
         return 0;
     }
-    v1 = (uint32_t)a2;
     v2 = (void *)a1->f0x58_64;
+    v1 = (uint32_t)a2;
     v3 = v1 * 248;
     if (*(uint8_t *)(v2 + v3 + 241) == (uint8_t)a3) {
         return 0;

@@ -13,7 +13,7 @@ void sub_1455d7a40(void *a1, float a2, float a3, uint64_t a4)
 
     __unknown("unlifted vcvtph2ps mem=read",   a4,   &v1,   &v2);
     *(v256_u *)local_28 = concat256_128(v1, v2);
-    if (!(0.0f > a2)) {
+    if (__builtin_expect(!!(!(0.0f > a2)), 0)) {
         v3 = f32_to_i32_trunc(a2);
         v4 = 0;
         for (;;) {

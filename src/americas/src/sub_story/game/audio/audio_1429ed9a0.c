@@ -15,7 +15,7 @@ struct s_1429ed9a0_0 *sub_1429ed9a0(struct s_1429ed9a0_0 *a1, uint32_t a2, struc
     v2 = a6;
     a1->f0x0_32 = a2;
     v3 = a3->f0x0_64;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = a3->f0x8_64;
         if (v4 == 0) {
             *(uint128_u *)&a1->f0x30_64 = 0;
@@ -28,13 +28,13 @@ struct s_1429ed9a0_0 *sub_1429ed9a0(struct s_1429ed9a0_0 *a1, uint32_t a2, struc
     } else {
         ((fn_t)a3->f0x10_64)(((uint64_t)a1 + 23) & 0xfffffffffffffff0, v3);
         a1->f0x30_64 = a3->f0x8_64;
-        a1->f0x38_64 = a3->f0x10_64;
         a1->f0x40_64 = a3->f0x18_64;
+        a1->f0x38_64 = a3->f0x10_64;
     }
     v5 = a4->f0x0_64;
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 0)) {
         v6 = a4->f0x8_64;
-        if (v6 == 0) {
+        if (__builtin_expect(!!(v6 == 0), 0)) {
             *(uint128_u *)&a1->f0x70_64 = 0;
         } else {
             *(uint64_u *)(((uint64_t)a1 + 87) & 0xfffffffffffffff0) = v6;
@@ -45,8 +45,8 @@ struct s_1429ed9a0_0 *sub_1429ed9a0(struct s_1429ed9a0_0 *a1, uint32_t a2, struc
     } else {
         ((fn_t)a4->f0x10_64)(((uint64_t)a1 + 87) & 0xfffffffffffffff0, v5);
         a1->f0x70_64 = a4->f0x8_64;
-        a1->f0x78_64 = a4->f0x10_64;
         a1->f0x80_64 = a4->f0x18_64;
+        a1->f0x78_64 = a4->f0x10_64;
     }
     a1->f0x88_32 = v1;
     a1->f0x8c_32 = v2;

@@ -14,7 +14,7 @@ int32_t sub_1443a4210(float a1)
 
 void sub_1443a4240(void *a1, struct s_1443a4240_1 *a2)
 {
-    uint8_t v1;
+    int8_t v1;
     uint32_t v2, v3;
 
     v1 = (uint8_t)sub_1443a4210(a2->f0x0_32);

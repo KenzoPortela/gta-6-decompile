@@ -26,7 +26,7 @@ struct s_144930930_16 *sub_144930930(struct s_144930930_0 *a1, struct s_14493093
         v15 = v_select32x4(v_eq32x4(v13, 0), v14, v12);
         v16 = v_select32x4(v_sub32x4(0, v13), v14, v12);
         *(uint128_t *)((void *)v1 + 3088) = v_shuffle32x4(v_shuffle32x4(0, v_select32x4(v_eq32x4(v_sub32x4(v8, v_eq32x4(v7, v7)) & u128(0x200000002, 0x200000002), 0), v16, v16 ^ u128(0x8000000080000000, 0x8000000080000000)), 4, 1, 2, 3), v_select32x4(v_eq32x4(v8 & u128(0x200000002, 0x200000002), 0), v15, v15 ^ u128(0x8000000080000000, 0x8000000080000000)), 0, 4, 1, 5);
-        if (*(uint8_t *)(v1->f0x20_64 + 1841) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(v1->f0x20_64 + 1841) == 0), 0)) {
             v17 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
             v18 = v_fadd32x4(v_shuffle32x4(v17, v17, 0, 2, 4, 6), v_shuffle32x4(v17, v17, 1, 3, 5, 7));
             v19 = v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7));

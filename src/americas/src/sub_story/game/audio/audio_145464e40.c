@@ -13,11 +13,11 @@ void *sub_145464e40(uint64_t a1)
 
     v1 = *(ptr_u *)&g_149e576c8;
     v2 = v1->f0xc_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
     } else {
-        v4 = (void *)v1->f0x28_64;
         v5 = v1->f0x30_32;
+        v4 = (void *)v1->f0x28_64;
         v3 = 0;
         for (;;) {
             if ((~*(uint32_u *)(v4 + ((uint64_t)((uint32_t)v3 & 0xffffff) << 2)) & v5) == 0) break;
@@ -51,7 +51,7 @@ void *sub_145464e40(uint64_t a1)
             }
             v3 = v13;
         }
-        if ((uint32_t)v3 == v2) {
+        if (__builtin_expect(!!((uint32_t)v3 == v2), 1)) {
             return NULL;
         }
     }

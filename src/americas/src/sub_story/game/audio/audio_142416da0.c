@@ -22,7 +22,7 @@ void *sub_142416da0(void *a1, int32_t a2, void *a3)
                     *(uint32_u *)a3 = v2;
                     return a1 + v1;
                 }
-                if (a2 != -364058151) {
+                if (__builtin_expect(!!(a2 != -364058151), 0)) {
                     return NULL;
                 }
                 v1 = 60;
@@ -30,7 +30,7 @@ void *sub_142416da0(void *a1, int32_t a2, void *a3)
                 *(uint32_u *)a3 = v2;
                 return a1 + v1;
             }
-            if (a2 != -808093776) {
+            if (__builtin_expect(!!(a2 != -808093776), 0)) {
                 if (a2 == -807968516) {
                     v1 = 156;
                     v2 = 13;
@@ -47,8 +47,8 @@ void *sub_142416da0(void *a1, int32_t a2, void *a3)
             }
             v1 = 132;
         } else {
-            if (a2 > -1142578008) {
-                if (a2 == -1142578007) {
+            if (__builtin_expect(!!(a2 > -1142578008), 0)) {
+                if (__builtin_expect(!!(a2 == -1142578007), 1)) {
                     v1 = 148;
                     v2 = 13;
                     *(uint32_u *)a3 = v2;

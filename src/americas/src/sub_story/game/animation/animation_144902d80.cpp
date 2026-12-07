@@ -61,7 +61,7 @@ void sub_144902da0(struct class_146697fb0 *a1, uint32_t a2, struct s_144902da0_2
     struct s_144f62a80_2 *v1;
     void *v2, *v7, *v9, *v11, *v14;
     struct s_144902da0_34 *v3, *v4, *v20, *v26;
-    uint32_t v5, v6, v17, v25;
+    int32_t v5, v6, v17, v25;
     uint128_t v8;
     struct s_144902da0_35 *v10;
     struct s_144902da0_37 *v12;
@@ -80,7 +80,7 @@ void sub_144902da0(struct class_146697fb0 *a1, uint32_t a2, struct s_144902da0_2
     uint8_t local_3b98[15192];
 
     __chkstk();
-    if (a2 > 4) {
+    if (__builtin_expect(!!(a2 > 4), 0)) {
         return;
     }
     switch ((uint64_t)a2) {
@@ -106,7 +106,7 @@ void sub_144902da0(struct class_146697fb0 *a1, uint32_t a2, struct s_144902da0_2
             }
             a1->f0x140_64 = (uint64_t)v3;
         }
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             a1->f0x150_8 = (a1->f0x150_8 & 0xfe) | v3->f0x198_8;
         }
         sub_1418d6f40(a1, local_3bc8, ((struct s_1408c82b0_2 *)(local_3b98)));
@@ -121,7 +121,7 @@ void sub_144902da0(struct class_146697fb0 *a1, uint32_t a2, struct s_144902da0_2
         v10 = (struct s_144902da0_35 *)a1->f0x20_64;
         v11 = *(ptr_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152);
         v12 = (struct s_144902da0_37 *)((void * (*)(FD_ANYARGS))sub_14036f1c0)(*(uint64_u *)(*(uint64_u *)(((char *)(v11)) + ((uint64_t)*(uint8_t *)(((char *)(v11)) + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 48), 244);
-        if ((v12->f0x90_8 & 1) != 0) {
+        if (__builtin_expect(!!((v12->f0x90_8 & 1) != 0), 0)) {
             if (a1->f0x140_64 != 0) {
                 *(uint64_u *)&local_3b98[15184] = 0;
                 v13 = (struct s_144f62a80_2 *)((uint64_t (*)(FD_ANYARGS))sub_14037bcb0)(v11, 244);
@@ -535,8 +535,8 @@ uint64_t sub_144903390(struct class_146697fb0 *a1)
         sub_140acbf60(((char *)((void *)a1)) + 328, a1->f0x120_32);
     }
     v66 = (struct s_144903390_32 *)a1->f0x28_64;
-    v67 = (struct s_144f63820_0 *)v66->f0x28_64;
     v68 = v66->f0xc_32;
+    v67 = (struct s_144f63820_0 *)v66->f0x28_64;
     sub_144f63820(v67);
     v2 = (void *)sub_1450283f0(((char *)((void *)a1)) + 328, v67, v68);
     return (uint64_t)v2;

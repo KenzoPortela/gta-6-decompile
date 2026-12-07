@@ -40,7 +40,7 @@ int8_t sub_141265910(struct s_141265910_0 *a1, struct s_141265bc0_2 *a2)
     int32_t v7;
 
     a1->f0xa9f4_32 = 0;
-    if ((uint8_t)sub_141265bc0(a1->f0x14_32, a1->f0x18_64, a2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141265bc0(a1->f0x14_32, a1->f0x18_64, a2) != 0), 0)) {
         v1 = (void *)a1 + 48;
         if ((uint8_t)sub_141265a20(v1) != 0) {
             v2 = a1->f0xa9f4_32 | 1;
@@ -50,7 +50,7 @@ int8_t sub_141265910(struct s_141265910_0 *a1, struct s_141265bc0_2 *a2)
         v3 = sub_140006170(a1->f0x24_32);
         v1 = (void *)a1 + 48;
         v4 = (uint8_t)sub_141265a20(v1);
-        if (((uint8_t)v3 | v4) != 1) {
+        if (__builtin_expect(!!(((uint8_t)v3 | v4) != 1), 0)) {
             return 0;
         }
         if (v4 != 0) {
@@ -94,8 +94,8 @@ int32_t sub_141265a20(struct s_141265a20_0 *a1)
     uint64_t v3, v4;
 
     if (a1->f0x4_32 != 0) {
-        v1 = (void *)a1 + 0xa928;
         v2 = (void *)a1 + 8;
+        v1 = (void *)a1 + 0xa928;
         v3 = 0;
         v4 = 0;
         for (;;) {
@@ -117,7 +117,7 @@ int8_t sub_141265a80(struct s_141265a80_0 *a1, void *a2)
     uint64_t v2;
 
     v1 = (uint8_t)sub_1406af430(a1);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         *(uint32_u *)a2 = *(uint32_u *)a2 - a1->f0x51c_32;
         a1->f0x0_8 = a1->f0x0_8 | 1;
         a1->f0x51c_32 = 0;
@@ -135,7 +135,7 @@ int8_t sub_141265a80(struct s_141265a80_0 *a1, void *a2)
 
 int32_t sub_141265af0(struct s_141265af0_0 *a1, void *a2)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v4, v5;
     void *v3, *v6, *v7, *v8, *v9;
 
@@ -143,8 +143,8 @@ int32_t sub_141265af0(struct s_141265af0_0 *a1, void *a2)
     if (v1 == 0) {
         v2 = 0;
     } else {
-        v3 = (void *)a1 + 16;
         v4 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
+        v3 = (void *)a1 + 16;
         v5 = 0;
         v2 = 0;
         do {
@@ -188,7 +188,7 @@ int32_t sub_141265bc0(uint32_t a1, struct s_141265bc0_1 *a2, struct s_141265bc0_
     uint64_t v1, v2, v4;
     struct s_141265bc0_1 *v3;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         rbx = 0;
     } else {
         v1 = a1;
@@ -220,7 +220,7 @@ void sub_141265c40(struct s_141265c40_0 *a1, struct s_141265c40_1 *a2)
 {
     uint64_t rbp;
     uint32_t v1, v4, v5, v7, v19;
-    int32_t v2;
+    uint32_t v2;
     int64_t v3, v20;
     void *v6, *v12, *v15, *v16;
     uint64_t v8, v9, v10, v11, v13, v17;

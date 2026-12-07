@@ -77,7 +77,7 @@ void sub_142bed820(struct s_142bed820_0 *a1, uint32_t a2, uint64_t a3, struct s_
     sub_142bedb20(((struct s_142bedb20_0 *)(&local_60)), a2, (uint32_t)a3, a4, a5, a6, a7);
     v1 = a1->f0x38_16;
     v2 = (void *)a1->f0x30_64;
-    if (v1 != a1->f0x3a_16) {
+    if (__builtin_expect(!!(v1 != a1->f0x3a_16), 0)) {
         v3 = v1;
         v4 = v2;
     } else {
@@ -273,16 +273,16 @@ void sub_142bedc70(struct s_142bedc70_0 *a1, uint8_t a2)
         v2 = 0;
         v3 = 0;
     } else {
-        v4 = a1->f0xb8_f32;
         v5 = a1->f0xb0_32;
+        v4 = a1->f0xb8_f32;
         v6 = a1->f0xac_32;
         v7 = v5 > v6;
         v2 = v7;
         v3 = v5 <= v6;
-        if (v7) {
-            v1 = f32_round_floor(v4 + 0.2f);
-        } else {
+        if (!(v7)) {
             v1 = f32_round_ceil(v4 + -0.2f);
+        } else {
+            v1 = f32_round_floor(v4 + 0.2f);
         }
     }
     *(uint32_u *)&local_20[4] = f32_to_i32_trunc(v1);

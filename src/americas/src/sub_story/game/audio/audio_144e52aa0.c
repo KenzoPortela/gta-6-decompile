@@ -11,7 +11,7 @@ struct s_144e52aa0_0 *sub_144e52aa0(struct s_144e52aa0_0 *a1, uint32_t a2, uint6
     void *v1;
     uint64_t v2;
     uint8_t v3;
-    int32_t v4;
+    uint32_t v4;
 
     sub_144e52b50(a1);
     v1 = (void *)*(uint64_t __seg_gs *)0x58;

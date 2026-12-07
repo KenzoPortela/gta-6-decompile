@@ -265,7 +265,7 @@ uint64_t sub_142317320(struct s_142317320_0 *a1, uint64_t a2, void *a3, void *a4
     uint8_t local_60[64];
 
     v1 = sub_14530d6f0(a1);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 1)) {
         v2 = a5;
         v3 = *(uint32_u *)(a1->f0x8_64 + 20);
         local_78 = *(uint64_u *)a3;
@@ -296,7 +296,7 @@ uint64_t sub_1423173f0(struct s_1423173f0_0 *a1, uint32_t a2, void *a3, void *a4
     uint8_t local_60[64];
 
     v1 = sub_14530d6f0(a1);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 1)) {
         v2 = a5;
         local_68 = *(uint64_u *)a3;
         ((struct class_1461ad750 *)((struct class_1461ad750 *)local_60))->ctor(*(uint32_u *)(a1->f0x8_64 + 20), 0, a2, ((uint64_t)(&local_68)), ((uint64_t)(a4)), v2);
@@ -326,8 +326,8 @@ struct class_1461aca90 *class_1461aca90::ctor(uint32_t a2, uint32_t a3, uint32_t
     this->vt = ((struct class_1461aca90_vtbl *)((void *)&g_1461aca90));
     this->f0x10_32 = a3;
     this->f0x14_32 = a4;
-    this->f0x18_32 = v1;
     this->f0x1c_32 = v2;
+    this->f0x18_32 = v1;
     return this;
 }
 

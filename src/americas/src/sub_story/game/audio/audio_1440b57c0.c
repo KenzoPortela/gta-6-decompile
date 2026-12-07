@@ -11,7 +11,7 @@ int8_t sub_1440b57c0(uint32_t a1, void *a2, void *a3, uint8_t a4)
     struct s_1440b57c0_32 *v6;
     uint8_t v10;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         rax = 0;
     } else {
         v1 = ((uint64_t)a1 << 5) - 32;
@@ -24,7 +24,7 @@ int8_t sub_1440b57c0(uint32_t a1, void *a2, void *a3, uint8_t a4)
             }
             v4 = *(uint32_u *)(a2 + v2 + 16);
             v5 = (uint64_t)v4 & 0x1ffff;
-            if (v5 != 0x1ffff) {
+            if (__builtin_expect(!!(v5 != 0x1ffff), 0)) {
                 v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
                 if (v6 == NULL) {
                     v7 = 0;

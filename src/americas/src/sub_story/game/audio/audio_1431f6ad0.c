@@ -30,7 +30,7 @@ uint64_t sub_1431f6af0(struct s_1431f6af0_0 *a1, uint64_t a2, uint64_t a3, uint8
     v4 = 0;
     while (v3->f0x0_64 != a2 || v3->f0x8_64 != a3) {
         v4 = v4 + 1;
-        if (v1 == v4) {
+        if (__builtin_expect(!!(v1 == v4), 1)) {
             return v1;
         }
         v3 = (void *)v3 + 24;
@@ -68,7 +68,7 @@ void sub_1431f6bc0(struct s_1431f6bc0_0 *a1)
     if (a1->f0x180_64 == 0) {
         sub_1411da630(a1); return;
     }
-    if (a1->f0x42ad_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x42ad_8 == 0), 1)) {
         a1->f0x42ad_8 = 1;
     }
     return;

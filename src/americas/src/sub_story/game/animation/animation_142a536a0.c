@@ -129,7 +129,7 @@ void sub_142a537c0(struct s_142a537c0_0 *a1)
         }
         do {
             v6 = (struct s_145897670_0 *)v5->f0x8_64;
-            if (v6 != NULL) {
+            if (__builtin_expect(!!(v6 != NULL), 0)) {
                 sub_145897670(v6);
                 ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 192);
                 v2 = a1->f0x8_32;
@@ -154,7 +154,7 @@ void sub_142a537c0(struct s_142a537c0_0 *a1)
     }
 L_b14:
     v10 = a1->f0x10_32;
-    if (((v10 != 0) & (v2 != 0)) == 1) {
+    if (__builtin_expect(!!(((v10 != 0) & (v2 != 0)) == 1), 0)) {
         v11 = 0;
         v12 = v10;
         for (;;) {
@@ -196,7 +196,7 @@ L_b14:
         }
         do {
             v22 = (struct s_145897670_0 *)v21->f0x8_64;
-            if (v22 != NULL) {
+            if (__builtin_expect(!!(v22 != NULL), 0)) {
                 sub_145897670(v22);
                 ((void (*)(FD_ANYARGS))sub_144d9c130)(v22, 192);
                 v18 = a1->f0x40_32;
@@ -221,7 +221,7 @@ L_b14:
     }
 L_b29:
     v26 = a1->f0x48_32;
-    if (((v26 != 0) & (v18 != 0)) == 1) {
+    if (__builtin_expect(!!(((v26 != 0) & (v18 != 0)) == 1), 0)) {
         v27 = 0;
         v28 = v26;
         for (;;) {

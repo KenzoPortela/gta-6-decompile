@@ -10,7 +10,7 @@ int32_t sub_143981030(struct s_143981030_0 *a1, uint32_t a2)
     void *v3;
 
     v1 = a1->f0x174_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0xffffffff;
     }
     v2 = 0;
@@ -26,7 +26,7 @@ int32_t sub_143981030(struct s_143981030_0 *a1, uint32_t a2)
             break;
         }
         v2 = v2 + 1;
-        if (v1 == v2) {
+        if (__builtin_expect(!!(v1 == v2), 1)) {
             v5 = 0xffffffff;
             break;
         }

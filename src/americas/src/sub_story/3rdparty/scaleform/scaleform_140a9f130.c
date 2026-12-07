@@ -28,7 +28,7 @@ void sub_140a9f150(struct s_140a9f150_0 *a1)
     uint64_t v4;
     struct s_140a9f150_32 *v5;
 
-    if (a1->f0x568_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x568_32 == 0), 1)) {
         return;
     }
     v1 = a1->f0x564_32;
@@ -66,7 +66,7 @@ uint64_t sub_140a9f210(void)
     struct s_140a9f210_33 *v4;
 
     v1 = *(ptr_u *)&g_14a02d000;
-    if (*(uint32_u *)v1 == 0) {
+    if (__builtin_expect(!!(*(uint32_u *)v1 == 0), 1)) {
         return (uint64_t)v1;
     }
     v2 = *(ptr_u *)&g_14ab56e38;
@@ -76,7 +76,7 @@ uint64_t sub_140a9f210(void)
     sub_1452ef740(v2, 0);
     v3 = v2->f0x9c_32;
     v4 = (struct s_140a9f210_33 *)sub_144f99da0(v3);
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 1)) {
         v5 = v3;
     } else {
         do {

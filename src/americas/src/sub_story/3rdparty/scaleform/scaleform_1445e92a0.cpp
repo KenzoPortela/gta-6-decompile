@@ -32,7 +32,7 @@ uint64_t class_14663e700__vf9(uint64_t a1, uint64_t a2, struct s_1445e92d0_2 *a3
     uint64_t v2;
 
     v1 = a3->f0x0_32;
-    if ((v1 & 0x1e) <= 9) {
+    if (__builtin_expect(!!((v1 & 0x1e) <= 9), 1)) {
         v2 = v1;
         a3->f0x0_8 = a3->f0x0_8 & 0xe0;
         return v2;
@@ -159,15 +159,15 @@ void sub_1445e9500(struct class_14663e700 *a1, void *a2, void *a3)
     v1->f0x60_32 = v1->f0x60_32 + 1;
     ((void (*)(FD_ANYARGS))sub_141126550)(((char *)(a3)) + 16, &local_49, &local_48,   &v2);
     if (local_49 == 0) {
-        v3 = (struct s_1445e9500_36 *)local_48;
         *(uint8_t *)a2 = 0;
+        v3 = (struct s_1445e9500_36 *)local_48;
         v4 = __clobbered_rdx;
     } else {
         v3 = (struct s_1445e9500_36 *)local_48;
         v5 = v3->f0x18_32;
         v3->f0x18_32 = v5 + 1;
         v6 = (struct s_1445e9500_37 *)a1->f0x30_64;
-        if (v6->f0x8_32 == 0) {
+        if (__builtin_expect(!!(v6->f0x8_32 == 0), 0)) {
             v4 = __clobbered_rdx;
             v7 = 0;
             v8 = v5;
@@ -192,7 +192,7 @@ void sub_1445e9500(struct class_14663e700 *a1, void *a2, void *a3)
                     v8 = v5;
                 } else {
                     v18 = (((void *)v16 == v3) & (v17 == v11)) == 0;
-                    if (v18) {
+                    if (__builtin_expect(!!(v18), 0)) {
                         v19 = v13->f0x8_64;
                         if (v19 == -1) {
                             v4 = v11;
@@ -229,7 +229,7 @@ void sub_1445e9500(struct class_14663e700 *a1, void *a2, void *a3)
                     v23 = (void *)(v6->f0x28_64 + (v14 << 5));
                     v24 = *(uint32_u *)v23;
                     if ((v24 & 0x1e) >= 10) {
-                        if ((v24 >> 9) & 1) {
+                        if (__builtin_expect(!!((v24 >> 9) & 1), 0)) {
                             v2 = sub_141a1bbd0(((struct s_14041fc70_0 *)(v23)));
                         } else {
                             ((uint64_t (*)(FD_ANYARGS))sub_145282af0)(v23,   &v2);
@@ -243,7 +243,7 @@ void sub_1445e9500(struct class_14663e700 *a1, void *a2, void *a3)
                         v6->f0xc_32 = v14;
                     }
                     v6->f0x8_32 = v6->f0x8_32 - 1;
-                    if (v18) {
+                    if (__builtin_expect(!!(v18), 0)) {
                         v21->f0x8_64 = v13->f0x8_64;
                     } else {
                         v27 = v13->f0x8_64;

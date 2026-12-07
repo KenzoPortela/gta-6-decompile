@@ -19,7 +19,7 @@ float class_1465c25b0::vf1()
     }
     v2 = *(uint32_u *)v1;
     v3 = this->f0x24_32;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         return as_f32(v2);
     }
     v4 = (void *)this->f0x28_64;

@@ -10,10 +10,10 @@ void *sub_145b3ab70(void *a1, struct s_145b3ab70_1 *a2)
     struct s_145b3ab70_32 *v3, *v5;
 
     v1 = *(ptr_u *)a1;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 1)) {
         return a1;
     }
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&a2->f0x10_32, 1);
         v3 = (struct s_145b3ab70_32 *)a2->f0x18_64;
         if (v3 != NULL) {

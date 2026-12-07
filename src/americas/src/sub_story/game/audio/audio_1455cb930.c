@@ -16,7 +16,7 @@ void *sub_1455cb930(uint32_t a1, void *a2, uint64_t a3)
     for (;;) {
         v3 = *(ptr_u *)(a2 + v2);
         v4 = *(uint64_u *)(v3->f0x0_64 + 120);
-        if (v4 != (uint64_t)sub_14507f790) {
+        if (__builtin_expect(!!(v4 != (uint64_t)sub_14507f790), 0)) {
             if (((uint8_t (*)(FD_ANYARGS))((fn_t)v4))(v3, 10)   != 0) break;
             a3 = (uint32_t)a3;
         } else if (v3->f0x28_32 == 10 && v3->f0x60_32 == (uint32_t)a3) break;

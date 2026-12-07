@@ -11,7 +11,7 @@
 void sub_140ae3280(struct s_140ae3280_0 *a1, uint8_t a2)
 {
     if (a2 == 0) {
-        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 3))(a1)   != 0) {
+        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a1, 3))(a1)   != 0), 0)) {
             if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 4))(a1)   != 0) {
                 sub_140ae3470(a1); return;
             }
@@ -28,7 +28,7 @@ int8_t sub_140ae32c0(void *a1)
     v1 = (struct s_144ebbed0_0 *)VCALL(a1, 71)(a1);
     if (v1 != NULL) {
         v2 = ((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(v1, 0);
-        if ((uint8_t)v2 != 0) {
+        if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
             return 1;
         }
     }
@@ -40,7 +40,7 @@ void sub_140ae32f0(struct s_140ae32f0_0 *a1)
     if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1)   != 0) {
         VCALL(a1, 8)(a1);
     }
-    if (a1->f0x5c_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x5c_32 != 0), 0)) {
         sub_1411a3ea0(((char *)((void *)a1)) + 92, 0); return;
     }
     return;
@@ -48,7 +48,7 @@ void sub_140ae32f0(struct s_140ae32f0_0 *a1)
 
 void class_14637cc70::vf8()
 {
-    if (this->f0x11c_32 != 0) {
+    if (__builtin_expect(!!(this->f0x11c_32 != 0), 0)) {
         sub_1411a3ea0(((char *)((void *)this)) + 284, 0);
         sub_1411a3ea0(((char *)((void *)this)) + 288, 0); return;
     }
@@ -57,10 +57,10 @@ void class_14637cc70::vf8()
 
 void class_14637c770::vf8()
 {
-    if (this->f0x19c_32 != 0) {
+    if (__builtin_expect(!!(this->f0x19c_32 != 0), 0)) {
         sub_1411a3ea0(((char *)((void *)this)) + 412, 0);
     }
-    if (this->f0x1a0_32 != 0) {
+    if (__builtin_expect(!!(this->f0x1a0_32 != 0), 0)) {
         sub_140ae5d10(((char *)((void *)this)) + 416); return;
     }
     return;
@@ -72,11 +72,11 @@ void class_14637e0e0::vf8()
     void *v2;
     uint64_t v3;
 
-    if (this->f0x244_32 != 0) {
+    if (__builtin_expect(!!(this->f0x244_32 != 0), 0)) {
         sub_1411a3ea0(((char *)((void *)this)) + 580, 0);
     }
     v1 = this->f0xe4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = ((char *)((void *)this)) + 240;

@@ -8,7 +8,7 @@
 void sub_14556ad60(void *a1, struct s_14556ad60_1 *a2, void *a3, int32_t a4)
 {
     struct s_14556ad60_32 *v1;
-    int32_t v2, v4;
+    uint32_t v2, v4;
     uint64_t v3, v12, v13, v14;
     uint32_t v5, v6, v8, v9;
     void *v7, *v11;

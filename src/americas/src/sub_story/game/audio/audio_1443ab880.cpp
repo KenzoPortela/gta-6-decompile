@@ -28,9 +28,9 @@ int32_t class_1465f49e0::vf7()
         v7 = v3;
     }
     v8 = this->f0x48_32;
-    if ((v7 & 1) != 0 && v8 == 1) {
-        this->f0x48_32 = 2;
+    if (__builtin_expect(!!((v7 & 1) != 0 && v8 == 1), 1)) {
         v9 = v4 | 0x50000;
+        this->f0x48_32 = 2;
         this->f0x7c_32 = v9;
         v10 = v9;
     } else if (v8 == 2) {
@@ -41,7 +41,7 @@ int32_t class_1465f49e0::vf7()
         v10 = v5;
     }
     v12 = this->f0x20_32;
-    if (v12 != -1 && *(uint32_u *)(*(uint64_u *)&g_14a924088 + 5448) >= v12) {
+    if (__builtin_expect(!!(v12 != -1 && *(uint32_u *)(*(uint64_u *)&g_14a924088 + 5448) >= v12), 0)) {
         this->f0x7c_32 = v10 | 0x10000;
         v13 = v12;
     } else {

@@ -64,7 +64,7 @@ int8_t sub_14282dc20(uint32_t a1)
             v8 = v7 >= v2->f0x10_16;
             v9 = v8 ? 0 : v7;
             v2 = v8 ? NULL : v2;
-            if (((v2 != NULL) | (v9 != 0)) == 0) {
+            if (__builtin_expect(!!(((v2 != NULL) | (v9 != 0)) == 0), 1)) {
                 rax = 0;
                 return rax;
             }
@@ -147,7 +147,7 @@ void sub_14282dd70(struct s_14282dd70_0 *a1)
         sub_14199eac0(v1->f0x60_32); return;
     }
     v3 = v2->f0x9c_32;
-    if ((uint8_t)sub_1453d8230(v3) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1453d8230(v3) != 0), 0)) {
         if (v1 == NULL) {
             return;
         }

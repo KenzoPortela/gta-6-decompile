@@ -337,14 +337,14 @@ int8_t sub_1437f1c70(struct s_1437f1c70_0 *a1, uint8_t a2)
                         v27 = 0;
                     } else {
                         v28 = *(uint16_u *)&local_f90[4];
-                        if (v28 == 0xfffe) {
+                        if (__builtin_expect(!!(v28 == 0xfffe), 0)) {
                             v24 = 0x3f800000;
                             v25 = 0x3f80000000000000;
                             v26 = u128(0x3f800000, 0x0);
                             v27 = 0;
                         } else {
                             v29 = (uint16_t)sub_1403dc2f0(v22, v28);
-                            if (v29 == 0xffff) {
+                            if (__builtin_expect(!!(v29 == 0xffff), 0)) {
                                 v24 = 0x3f800000;
                                 v25 = 0x3f80000000000000;
                                 v26 = u128(0x3f800000, 0x0);
@@ -488,7 +488,7 @@ L_b34:
             v85 = atomic_add32((uint64_t)&v82->f0x3c_32, 1);
             v84 = (struct s_1437f1c70_46 *)v83->f0x140_64;
         }
-        if (v84 != NULL) {
+        if (__builtin_expect(!!(v84 != NULL), 0)) {
             sub_14017dc60(v84, 1);
         }
         v83->f0x140_64 = (uint64_t)v82;
@@ -578,7 +578,7 @@ int8_t sub_1437f26b0(uint32_t a1, void *a2)
     uint32_t v4;
     struct s_1437f26b0_33 *v6;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = (uint64_t)a1 << 3;
         v2 = *(ptr_u *)(*(uint64_u *)&g_14abbf348 + 40);
         v3 = 0;
@@ -588,13 +588,13 @@ int8_t sub_1437f26b0(uint32_t a1, void *a2)
             if (*(uint16_u *)(v5 + 8) == (uint16_t)(v4 >> 16)) {
                 v6 = *(ptr_u *)v5;
                 if (v6 != NULL) {
-                    if (v6->f0x156_8 == 1) {
+                    if (__builtin_expect(!!(v6->f0x156_8 == 1), 1)) {
                         return 1;
                     }
                 }
             }
             v3 = v3 + 8;
-            if (v1 == v3) {
+            if (__builtin_expect(!!(v1 == v3), 1)) {
                 return 0;
             }
         }
@@ -607,7 +607,7 @@ int8_t sub_1437f2710(uint32_t a1, void *a2)
     uint64_t v1, v2, v3, v5;
     bool v4;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = a1;
         v2 = (v1 << 3) - 8;
         v3 = 0;

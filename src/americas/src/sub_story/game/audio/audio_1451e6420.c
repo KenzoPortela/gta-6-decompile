@@ -18,7 +18,7 @@ void sub_1451e6420(struct s_1451e6420_0 *a1)
 {
     uint64_t v1;
 
-    if ((a1->f0x419_8 & 1) != 0) {
+    if (__builtin_expect(!!((a1->f0x419_8 & 1) != 0), 0)) {
         v1 = sub_144fdf400(*(uint32_u *)(a1->f0x410_64 + 156)) + 8;
         if ((uint8_t)sub_1451e6480(a1->f0x3e4_32, *(uint64_u *)v1) != 0) {
             sub_140327520((void *)a1 + 944, *(uint64_u *)v1); return;
@@ -36,9 +36,9 @@ int8_t sub_1451e6480(uint32_t a1, uint64_t a2)
     v1 = a2 & 0xfffffffffffffff0;
     v2 = *(uint32_u *)(v1 + 156);
     v3 = sub_1451e64e0(v2);
-    if ((uint8_t)v3 != 0) {
+    if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
         v4 = sub_144e23920(v2);
-        if (((uint8_t)v4 & (a1 == 0)) == 0) {
+        if (__builtin_expect(!!(((uint8_t)v4 & (a1 == 0)) == 0), 1)) {
             return 1;
         }
     } else if (a1 != 0) {
@@ -60,7 +60,7 @@ int8_t sub_1451e64e0(uint32_t a1)
     if (v2 != 0) {
         v3 = *(uint8_t *)(g_14abbf3fd + v1);
         if (v3 != 255) {
-            if (*(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v1) + ((uint64_t)(v2 * (a1 & 0x1ffff) + v3) << 1)) != 0xffff) {
+            if (__builtin_expect(!!(*(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v1) + ((uint64_t)(v2 * (a1 & 0x1ffff) + v3) << 1)) != 0xffff), 0)) {
                 return *(uint64_u *)(*(uint64_u *)(g_14abbf3e0 + v1) + ((uint32_t)v3 << 4)) != 0;
             }
         }
@@ -83,7 +83,7 @@ void *sub_1451e6540(void *a1)
     *(v256_u *)local_228 = v256(0, 0, 0, 0);
     *(uint64_u *)&local_208[16] = 0;
     *(uint8_t *)&local_208[24] = 0;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v1 = *(uint64_u *)&g_14ab76f98;
@@ -98,7 +98,7 @@ void *sub_1451e6540(void *a1)
     *(uint64_u *)&local_208[64] = v1;
     sub_145024b40(local_228, local_240);
     v2 = *(ptr_u *)&local_240[8];
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = (void *)sub_144f93d60(v2->f0x24_32, v2->f0x28_64, 50);
     } else {
         v3 = NULL;

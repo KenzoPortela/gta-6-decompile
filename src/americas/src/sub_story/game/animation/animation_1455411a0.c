@@ -21,7 +21,7 @@ void *sub_1455411a0(void *a1, struct s_1455411a0_1 *a2)
         }
         v1 = *(ptr_u *)a1;
     }
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         *(ptr_u *)a1 = a2;
         return a1;
     }

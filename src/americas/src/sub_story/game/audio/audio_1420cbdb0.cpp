@@ -19,7 +19,7 @@ void class_1465eaa80::vf1(struct s_140007b80_0 *a2)
             v5 = *(uint64_u *)(((char *)(v2)) + v4);
             v6 = a2->f0x0_64;
             v7 = a2->f0x8_64;
-            if (v6 == 0) {
+            if (__builtin_expect(!!(v6 == 0), 0)) {
                 ((fn_t)v7)(5, v5);
             } else {
                 ((fn_t)v7)(v6, 5, v5);
@@ -38,7 +38,7 @@ void class_1465eaa80::vf1(struct s_140007b80_0 *a2)
         v12 = *(uint64_u *)(((char *)(v9)) + v11);
         v13 = a2->f0x0_64;
         v14 = a2->f0x8_64;
-        if (v13 == 0) {
+        if (__builtin_expect(!!(v13 == 0), 0)) {
             ((fn_t)v14)(5, v12);
         } else {
             ((fn_t)v14)(v13, 5, v12);

@@ -7,7 +7,7 @@
 
 void sub_141d01c50(struct s_141d01c50_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     struct s_141d01c50_32 *v2;
     uint64_t v3, v4;
     int32_t v5, v7;
@@ -15,7 +15,7 @@ void sub_141d01c50(struct s_141d01c50_0 *a1)
     uint8_t local_100[96];
     uint8_t local_a0[96];
 
-    if (a1->f0xd0_16 == 0) {
+    if (__builtin_expect(!!(a1->f0xd0_16 == 0), 1)) {
         return;
     }
     v1 = 0;

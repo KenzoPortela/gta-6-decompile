@@ -9,7 +9,7 @@ int8_t sub_1420c7d20(struct s_1420c7d20_0 *a1, uint64_t a2)
     struct class_1463ce850 *v2;
     uint64_t v3;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v1 = 1;
     } else {
         v2 = *(ptr_u *)&g_14a9b1b48;

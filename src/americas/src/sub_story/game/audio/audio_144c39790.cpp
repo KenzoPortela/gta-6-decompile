@@ -18,11 +18,7 @@ void class_1467178b0::vf42(void *a2, uint32_t a3)
 {
     uint8_t v1;
 
-    if (a3 == 8) {
-        if (this->f0x98_8 == 1) {
-            sub_144c397e0(this); return;
-        }
-    } else {
+    if (!(a3 == 8)) {
         if (a3 != 0) {
             return;
         }
@@ -33,6 +29,10 @@ void class_1467178b0::vf42(void *a2, uint32_t a3)
         v1 = *(uint8_t *)(((char *)(a2)) + 81);
         this->f0x98_8 = v1;
         if (v1 == 0) {
+            sub_144c397e0(this); return;
+        }
+    } else {
+        if (this->f0x98_8 == 1) {
             sub_144c397e0(this); return;
         }
     }

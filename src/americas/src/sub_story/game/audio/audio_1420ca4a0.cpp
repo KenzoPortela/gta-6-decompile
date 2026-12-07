@@ -9,7 +9,7 @@ int8_t class_1465e35e0::vf11()
     uint8_t v2;
 
     v1 = this->f0x30_f32;
-    if (v1 != 0.0f) {
+    if (__builtin_expect(!!(v1 != 0.0f), 1)) {
         v2 = 0.0f == *(float_u *)(this->vt->vf22(this, v1, 0xffffffff)   + 144);
     } else {
         v2 = 1;

@@ -43,7 +43,7 @@ void class_1466984a0::vf23(struct s_144958230_1 *a2)
 
     __chkstk();
     v1 = a2->f0x0_32;
-    if (v1 > 6) {
+    if (__builtin_expect(!!(v1 > 6), 0)) {
         return;
     }
     switch ((uint64_t)v1) {
@@ -109,7 +109,7 @@ void class_1466984a0::vf23(struct s_144958230_1 *a2)
                 }
                 v17 = (struct s_144958230_35 *)this->f0x168_64;
             }
-            if (v17 != NULL) {
+            if (__builtin_expect(!!(v17 != NULL), 0)) {
                 v21 = (struct s_144958230_36 *)v17->f0x18_64;
                 v22 = atomic_add32((uint64_t)&v17->f0x10_32, 0xffffffff);
                 if (v22 == 1) {
@@ -195,7 +195,7 @@ void sub_144958730(struct class_1466984a0 *a1)
     v14 = v_select32x4(insert128(v12, (uint32_t)-(int32_t)(v13 < -3.1415927f), 0, 32), 0xc0490fdb, insert128(0x40490fdb, as_u32(f32_min_x86(3.1415927f, v13)), 0, 32));
     v15 = a1->f0x40_f32;
     if (!(as_f32((uint32_t)v14) > v6)) {
-        if (!(v6 > as_f32((uint32_t)v14))) {
+        if (__builtin_expect(!!(!(v6 > as_f32((uint32_t)v14))), 0)) {
             v14 = (uint128_t)as_u32(v6);
         } else {
             v16 = f32_fma(-v15, v5, v6);

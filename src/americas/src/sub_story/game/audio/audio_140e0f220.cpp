@@ -11,9 +11,9 @@ uint64_t class_14667d9c0::vf12(int32_t a2)
     uint8_t local_38[32];
 
     v1 = ((uint32_t (*)(FD_ANYARGS))this->vt->vf2)(this)   - 1;
-    if (v1 > a2) {
-        v2 = (void *)this->f0x8_64;
+    if (__builtin_expect(!!(v1 > a2), 0)) {
         v3 = (uint32_t)a2;
+        v2 = (void *)this->f0x8_64;
         v4 = ((char *)(v2)) + v3 * 36;
         v5 = ((char *)(v4)) + 32;
         v6 = *(uint32_u *)v5;
@@ -28,8 +28,8 @@ uint64_t class_14667d9c0::vf12(int32_t a2)
         v10 = ((char *)(v9)) + (v3 << 4);
         *(uint128_t *)local_38 = *(uint128_u *)v10;
         v11 = ((char *)(v9)) + ((uint32_t)v1 << 4);
-        *(uint128_u *)v10 = *(uint128_u *)v11;
         *(uint128_u *)v11 = *(uint128_t *)local_38;
+        *(uint128_u *)v10 = *(uint128_u *)v11;
         v12 = (void *)this->f0x60_64;
         v13 = ((char *)(v12)) + v3 * 12;
         v14 = ((char *)(v13)) + 8;

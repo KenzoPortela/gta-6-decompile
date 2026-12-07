@@ -19,7 +19,7 @@ void sub_1411d4910(void *a1, uint32_t a2, struct s_1411d4910_2 *a3)
 
     v1 = a1 + 5136;
     v2 = (struct s_1405339b0_0 *)sub_140087ad0(v1, a2);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v2 = (struct s_1405339b0_0 *)sub_140533bf0(v1, a2);
         sub_1405339b0(v2, a3, a3->f0x28_32, 0xffffffff, 0x7f13eb4a);
     }
@@ -50,7 +50,7 @@ void sub_1411d4a00(struct s_1411d4a00_0 *a1, struct s_1411d4a00_1 *a2, void *a3)
 
     a1->f0x10_64 = a2->f0x10_64;
     *(uint128_u *)a1 = *(uint128_u *)a2;
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = *(ptr_u *)&g_14abbe2e8;

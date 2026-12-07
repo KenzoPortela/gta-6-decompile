@@ -50,7 +50,7 @@ uint64_t sub_143a944f0(struct s_143a944f0_0 *a1)
     a1->f0x88_64 = 0;
     a1->f0x90_32 = 0;
     v2 = a1->f0x0_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = v2;
     } else {
         v3 = sub_143a94570(((struct s_143a94570_0 *)(a1)));
@@ -64,7 +64,7 @@ uint64_t sub_143a944f0(struct s_143a944f0_0 *a1)
         }
         v3 = a1->f0x0_32;
     }
-    if ((int32_t)v3 <= 2) {
+    if (__builtin_expect(!!((int32_t)v3 <= 2), 1)) {
         __trap("bp");
     }
     v4 = ((struct s_1455181b0_0 *)(*(ptr_u *)&g_1492e3560));

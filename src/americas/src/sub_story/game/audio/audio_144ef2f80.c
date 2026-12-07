@@ -18,7 +18,7 @@ void sub_144ef2f80(struct s_144ef2f80_0 *a1, float a2, float a3)
     v2 = (struct s_144ef2f80_32 *)a1->f0x8_64;
     v3 = f32_min_x86(v2->f0x4_f32, *(float_u *)((void *)v2 + (uint64_t)(v1 - 1) * 20 + 4));
     v4 = a1->f0x24_32;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 1)) {
         v5 = (void *)a1->f0x28_64;
         v6 = v3 - a2;
         if (v4 < 16) {

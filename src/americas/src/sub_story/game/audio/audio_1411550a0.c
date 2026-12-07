@@ -25,7 +25,7 @@ __regs_t sub_1411550a0(struct s_1411550a0_0 *a1, uint64_t a2, uint64_t a3)
         break;
     case 1:
         v5 = a1->f0xd0_32;
-        if ((v5 & 0x7ff) != 1) {
+        if (__builtin_expect(!!((v5 & 0x7ff) != 1), 0)) {
             v6 = (int32_t)(v5 << 21) >> 21;
             if (v6 != 141 && v6 != 13) {
                 v3 = 577;

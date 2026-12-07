@@ -19,8 +19,8 @@ struct class_1463fec80 *class_1463fec80::ctor(struct class_1463fec80 *a2)
 {
     this->vt = ((struct class_1463fec80_vtbl *)((void *)&g_1463fec80));
     *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
-    this->f0x18_64 = 0;
     this->f0x1c_32 = 0xfffcffff;
+    this->f0x18_64 = 0;
     this->f0x18_32 = a2->f0x18_32;
     this->f0x10_64 = a2->f0x10_64;
     return this;

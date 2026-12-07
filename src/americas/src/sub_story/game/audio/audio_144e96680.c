@@ -23,7 +23,7 @@ int8_t sub_144e966a0(uint64_t a1, struct class_14646e990 *a2)
     uint8_t v2;
 
     v1 = sub_144e966d0(a1, a2);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v2 = 0;
     } else {
         v2 = (a2->f0xac9_8 & 0x10) >> 4;
@@ -37,7 +37,7 @@ int8_t sub_144e966d0(void *a1, struct s_144e966d0_1 *a2)
     uint8_t v2;
 
     v1 = (struct s_144e966d0_32 *)sub_144db8000(a1);
-    if (v1->f0x62_8 != 1) {
+    if (__builtin_expect(!!(v1->f0x62_8 != 1), 0)) {
         v2 = 0;
     } else {
         v2 = a2->f0x138_8 == 0;

@@ -8,7 +8,7 @@ void sub_1455af410(struct s_1455af410_0 *a1, void *a2)
     void *v1, *v3, *v5, *v7;
     v256_t v2, v4, v6, v8;
 
-    if (a1->f0x4_32 == 4) {
+    if (__builtin_expect(!!(a1->f0x4_32 == 4), 0)) {
         v1 = (void *)a1->f0x8_64;
         v2 = *(v256_u *)v1;
         *(v256_u *)(a2 + 32) = *(v256_u *)(v1 + 32);

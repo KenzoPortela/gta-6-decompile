@@ -347,7 +347,7 @@ int8_t sub_1431b59a0(uint32_t a1, void *a2, uint32_t a3)
                     v32 = 0;
                     do {
                         v22 = 1;
-                        if (*(uint32_u *)(a2 + v32) == v31) {
+                        if (__builtin_expect(!!(*(uint32_u *)(a2 + v32) == v31), 1)) {
                             v20 = ((uint64_t)v31 & 0xffffffffffffff00) | 1;
                             return v22 & (uint8_t)v20;
                         }

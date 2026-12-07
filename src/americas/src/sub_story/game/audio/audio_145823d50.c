@@ -28,11 +28,11 @@ void sub_145823d80(struct s_145823d80_0 *a1)
     uint32_t v2;
 
     v1 = (a1->f0x8_64 & 0xfffffffffffffff0) + 156;
-    if ((uint8_t)sub_1409c7420(*(uint32_u *)v1, 0x2004b) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1409c7420(*(uint32_u *)v1, 0x2004b) != 0), 0)) {
         return;
     }
     v2 = *(uint32_u *)v1;
-    if ((uint8_t)sub_144e238f0(v2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e238f0(v2) != 0), 0)) {
         v3 = sub_144d9f7c0(v2);
         if (v3 != 0) {
             sub_141a659f0(v3, a1);
@@ -46,7 +46,7 @@ void sub_145823df0(struct s_145823df0_0 *a1)
     struct s_14255c8d0_0 *v1;
 
     v1 = (struct s_14255c8d0_0 *)a1->f0xe8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14255c8d0(v1, (void *)a1 + 200); return;
     }
     return;

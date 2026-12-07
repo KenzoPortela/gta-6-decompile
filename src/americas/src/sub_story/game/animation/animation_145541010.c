@@ -13,11 +13,11 @@ int32_t sub_145541010(struct s_145541010_0 *a1, void *a2, void *a3, uint8_t a4)
     uint128_t v7;
 
     v1 = a1->f0x14_32;
-    if (((uint8_t)v1 & 0x20) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 0x20) != 0), 0)) {
         v2 = a1->f0x8_f32 * 0.5f;
     } else {
-        v3 = a1->f0x8_f32;
         v4 = a1->f0x1b_8;
+        v3 = a1->f0x8_f32;
         v5 = a1->f0x1a_8;
         if (v4 == 0) {
             v6 = v5;
@@ -35,7 +35,7 @@ int32_t sub_145541010(struct s_145541010_0 *a1, void *a2, void *a3, uint8_t a4)
     *(float_u *)a3 = v2;
     *(float_u *)a2 = v2;
 L_b7:
-    if (a4 != 0 && (int8_t)v1 <= -1) {
+    if (__builtin_expect(!!(a4 != 0 && (int8_t)v1 <= -1), 0)) {
         *(float_u *)a2 = 2.0f + *(float_u *)a2;
         *(float_u *)a3 = 2.0f + *(float_u *)a3;
     }

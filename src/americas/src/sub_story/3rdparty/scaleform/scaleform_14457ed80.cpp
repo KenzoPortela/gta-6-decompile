@@ -49,7 +49,7 @@ uint64_t class_146633850::vf7(void *a2, uint64_t a3)
         v5 = v14;
     }
     v10 = (void *)this->f0x28_64;
-    if (v10 == NULL) {
+    if (__builtin_expect(!!(v10 == NULL), 1)) {
         return (uint64_t)v10;
     }
     *(uint8_t *)v10 = 1;

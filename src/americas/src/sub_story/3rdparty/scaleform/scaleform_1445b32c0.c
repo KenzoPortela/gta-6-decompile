@@ -18,8 +18,8 @@ void sub_1445b32c0(struct s_1445b32c0_0 *a1, uint64_t a2)
     v2 = (a2 + 3) & 0xfffffffffffffffc;
     v3 = v2 << 3;
     if (v1 == 0) {
-        v4 = *(ptr_u *)&g_14abcc310;
         local_14 = 264;
+        v4 = *(ptr_u *)&g_14abcc310;
         v5 = v4->vt->vf10__purecall(v4, v3, &local_14);
     } else {
         v6 = *(ptr_u *)&g_14abcc310;

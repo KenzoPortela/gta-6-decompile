@@ -9,7 +9,7 @@ int32_t class_1464fed50__vf11(uint64_t a1, uint64_t a2, struct s_14370bde0_2 *a3
     uint8_t v2;
     uint32_t v3;
 
-    if (a3->f0x2b58_32 != 1) {
+    if (__builtin_expect(!!(a3->f0x2b58_32 != 1), 0)) {
         return 0;
     }
     v1 = a3->f0xaca4_32;

@@ -14,7 +14,7 @@ void sub_1455bfcc0(struct s_1455bfcc0_0 *a1, void *a2, void *a3, void *a4)
     v3 = *(uint128_t *)a3;
     v4 = a1->f0x11d_8;
     v5 = (uint128_t)as_u32(f32_max_x86(v1, v1 * a1->f0xcc_f32));
-    if (v4 != 2) {
+    if (__builtin_expect(!!(v4 != 2), 0)) {
         if (v4 == 1) {
             v6 = v_shuffle32x4(v5, v5, 0, 0, 0, 0);
             *(uint128_t *)a2 = v_fsub32x4(v3, v6);

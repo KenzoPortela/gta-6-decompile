@@ -11,7 +11,7 @@ void sub_141561490(struct s_141561490_0 *a1)
     uint32_t v2;
 
     v1 = (struct s_141561490_32 *)a1->f0x1f8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);

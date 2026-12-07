@@ -10,10 +10,10 @@ uint128_t sub_1455d7db0(float a1, uint128_t a2, struct s_1455d7db0_2 *a3)
     uint32_t v2;
     float v7;
 
-    v1 = *(uint128_t *)a3;
     v2 = a3->f0x4_32;
+    v1 = *(uint128_t *)a3;
     *(uint128_t *)a3 = v_shuffle32x4(v1, 0x3f800000, 0, 4, 2, 3);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = *(uint128_t *)&g_14a923100;
         v4 = v_lshr32x4(v3, 11) ^ v3;
         v5 = (v_shl32x4(v4, 13) ^ v4) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);

@@ -9,7 +9,7 @@ uint64_t sub_140e77520(void *a1)
     uint64_t v2;
 
     v1 = (struct s_140e77520_32 *)VCALL(a1, 16)(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x18_64;
     } else {
         v2 = 0;

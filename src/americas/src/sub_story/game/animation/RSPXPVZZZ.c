@@ -9,7 +9,7 @@ void sub_1402948a0(void *a1, uint8_t a2, uint64_t a3)
     uint8_t v3, v7, v9;
 
     v1 = a2;
-    if (a2 > 40) {
+    if (__builtin_expect(!!(a2 > 40), 0)) {
         v2 = (uint32_t)a2 - 200;
         if (v2 > 6) {
             v3 = 0;
@@ -109,7 +109,7 @@ void sub_1402948a0(void *a1, uint8_t a2, uint64_t a3)
         *(uint8_t *)a1 = v3;
         return;
     case 13:
-        if ((uint8_t)a3 > 12) {
+        if (__builtin_expect(!!((uint8_t)a3 > 12), 0)) {
             v3 = 0;
             *(uint8_t *)a1 = v3;
             return;
@@ -120,7 +120,7 @@ void sub_1402948a0(void *a1, uint8_t a2, uint64_t a3)
         *(uint8_t *)a1 = v3;
         return;
     case 14:
-        if ((uint8_t)a3 > 3) {
+        if (__builtin_expect(!!((uint8_t)a3 > 3), 1)) {
             v3 = 0;
             *(uint8_t *)a1 = v3;
             return;
@@ -131,7 +131,7 @@ void sub_1402948a0(void *a1, uint8_t a2, uint64_t a3)
         *(uint8_t *)a1 = v3;
         return;
     case 15:
-        if ((uint8_t)a3 > 4) {
+        if (__builtin_expect(!!((uint8_t)a3 > 4), 1)) {
             v3 = 0;
             *(uint8_t *)a1 = v3;
             return;

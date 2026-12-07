@@ -9,7 +9,7 @@ void sub_145747240(struct s_145747240_0 *a1, void *a2)
 
     *(uint128_t *)a2 = 0;
     v1 = a1->f0x3c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         *(uint128_t *)a2 = *(uint128_t *)(*(uint64_u *)(a1->f0x40_64 + ((uint64_t)(v1 - 1) << 3)) + 368);
     }
     return;

@@ -237,8 +237,8 @@ uint64_t sub_14459d9c0(struct s_14459d9c0_0 *a1, uint32_t a2, void *a3)
                 v9 = ((char *)(v4)) + v8;
                 v10 = *(uint32_u *)(((char *)(v9)) + 24);
                 v11 = (v10 < v1) | (v10 > a2);
-                v1 = v11 != 0 ? v1 : v10;
                 v2 = v11 == 0 ? (uint64_t)v9 + 16 : v2;
+                v1 = v11 != 0 ? v1 : v10;
                 if ((int64_t)v6 > (int64_t)v3) continue;
                 v6 = v6 + 1;
                 v12 = ((char *)(v7)) + v8;

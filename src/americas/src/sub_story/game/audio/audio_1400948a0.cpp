@@ -11,7 +11,7 @@ void *class_14639b880::vf9()
         VCALL(v1, 9)(v1);
     }
     v2 = (void *)this->vt->vf67__purecall(this);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return v2;
     }
     return ((void *)(VCALL(v2, 9)(v2)));

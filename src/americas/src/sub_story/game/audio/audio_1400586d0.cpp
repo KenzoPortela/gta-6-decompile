@@ -15,7 +15,7 @@ void sub_1400586d0(struct s_1400586d0_0 *a1, uint64_t a2, void *a3)
     v256_t v2;
     uint8_t local_78[80];
 
-    if (a1->f0x42b_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x42b_8 == 1), 0)) {
         v1 = (struct class_1466d14c0 *)a1->f0xa60_64;
         if (v1 == NULL) {
             v1 = (struct class_1466d14c0 *)sub_144f97130(32);
@@ -36,7 +36,7 @@ void sub_1400586d0(struct s_1400586d0_0 *a1, uint64_t a2, void *a3)
 void class_1466d14c0::sub_140058760(void *a2)
 {
     uint32_t v1, v6;
-    uint16_t v2;
+    int16_t v2;
     void *v3, *v4, *v8;
     uint64_t v5;
     v256_t v7, v9;
@@ -132,7 +132,7 @@ void class_1466d14c0::sub_140058930()
     struct s_140058930_32 *v2;
 
     v1 = this->f0x10_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     this->f0x10_64 = 0;

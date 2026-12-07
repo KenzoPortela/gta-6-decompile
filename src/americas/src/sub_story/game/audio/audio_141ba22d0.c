@@ -7,7 +7,7 @@ int8_t sub_141ba22d0(void *a1, uint16_t a2, void *a3)
     uint64_t v1, v2, v3, v4;
     uint8_t v5;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         if (*(uint64_u *)a1 == (uint64_t)a3) {
             return 1;
         }

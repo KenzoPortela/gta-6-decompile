@@ -146,7 +146,7 @@ void sub_142b85c70(struct s_142b85c70_0 *a1, uint16_t a2, uint64_t a3)
         v10 = (v9 & 0xfffe0000) | v8;
         if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1451e64e0)(v2, __noarg)   == 0) {
             v11 = (struct s_142b85c70_35 *)sub_140651480(*(uint64_u *)&g_14ab56e30, a1, 21, 0, 1, 5);
-            if (v11 == NULL) {
+            if (__builtin_expect(!!(v11 == NULL), 0)) {
                 return;
             }
             v12 = v11->f0x70_64;
@@ -310,7 +310,7 @@ void sub_142b85e60(struct s_142b85e60_0 *a1, uint64_t a2, struct s_142b85e60_2 *
                 *(uint64_u *)&local_19a2[2] = 0;
             } else {
                 v25 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + *(uint64_u *)&local_1972[2];
-                if (*(uint16_u *)(v25 + 8) != (uint16_t)*(uint32_u *)&local_1998[32]) {
+                if (__builtin_expect(!!(*(uint16_u *)(v25 + 8) != (uint16_t)*(uint32_u *)&local_1998[32]), 1)) {
                     *(uint64_u *)&local_19a2[2] = 0;
                 } else {
                     v26 = *(ptr_u *)v25;

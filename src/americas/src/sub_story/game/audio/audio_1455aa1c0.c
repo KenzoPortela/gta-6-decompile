@@ -10,8 +10,8 @@ uint64_t sub_1455aa1c0(uint64_t a1, uint64_t a2, uint64_t a3)
     struct s_1455aa1c0_33 *v3;
 
     v1 = a2 < 5;
-    if (v1 || a3 == 0) {
-        if (v1) {
+    if (__builtin_expect(!!(v1 || a3 == 0), 0)) {
+        if (__builtin_expect(!!(v1), 0)) {
             v2 = 3;
         } else {
             v2 = a2 > 8 ? (a3 != 0 ? a3 - 1 : 15) : 7;
@@ -27,7 +27,7 @@ uint64_t sub_1455aa1c0(uint64_t a1, uint64_t a2, uint64_t a3)
         v5 = v4;
     }
     v3->f0x508_64 = v5;
-    if (v6) {
+    if (__builtin_expect(!!(v6), 0)) {
         v4 = 0;
     }
     return v4;

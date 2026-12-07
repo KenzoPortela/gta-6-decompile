@@ -4,7 +4,7 @@
 
 uint64_t sub_14135a3b0(uint32_t a1)
 {
-    uint32_t v1, v5, v7;
+    int32_t v1, v5, v7;
     uint128_t v2, v3, v4;
     uint64_t v6;
 

@@ -54,7 +54,7 @@ struct class_1465ce940 *sub_1442bcc50(void)
     struct class_1465ce940 *v1;
 
     v1 = (struct class_1465ce940 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(64, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_1465ce940 *)(v1))->ctor();
     }
     return v1;
@@ -147,7 +147,7 @@ L_b21:
         return 1;
     }
     v24 = v23->f0x6e0c_f32;
-    if (v24 >= 0.0f) {
+    if (__builtin_expect(!!(v24 >= 0.0f), 0)) {
         *(float_u *)a3 = v24;
         sub_1456dfa10(v23, -1.0f);
         return 1;

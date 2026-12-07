@@ -15,7 +15,7 @@ void class_14618ded0__vf1(struct class_14618ded0 *self)
     }
     do {
         v2 = *(uint64_u *)(v1->f0x0_64 + 8);
-        if (v2 != (uint64_t)class_14618dec0__vf1) {
+        if (__builtin_expect(!!(v2 != (uint64_t)class_14618dec0__vf1), 0)) {
             ((fn_t)v2)(v1);
         } else {
             ((fn_t)v1->f0x18_64)();

@@ -62,7 +62,7 @@ void sub_1445831e0(uint32_t a1, void *a2, void *a3, uint32_t a4)
 
     v1 = a1 & 0xffefffff;
     v2 = v1 - 1;
-    if (v2 > 8) {
+    if (__builtin_expect(!!(v2 > 8), 1)) {
         if (v1 != 0x3001) {
             return;
         }

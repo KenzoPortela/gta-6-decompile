@@ -89,7 +89,7 @@ int32_t sub_14537ac60(struct s_14537ac60_0 *a1)
             if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, 0xe4ca2cd)   == 0) goto L_b27;
         }
         v2 = a1->f0x18_16;
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             v3 = (struct s_14537ac60_0 *)a1->f0x10_64;
             v4 = (uint32_t)v2 << 3;
             v5 = 0;

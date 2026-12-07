@@ -34,8 +34,8 @@ void sub_1455d4330(uint64_t a1, float a2)
             return;
         }
     }
-    v5 = (int64_t)v1 << 4;
     *(uint32_u *)&g_149e74b28 = v1 + 1;
+    v5 = (int64_t)v1 << 4;
     *(uint64_u *)(g_149e74a28 + v5) = a1;
     v4 = (void *)&g_149e74a30 + v5;
     *(float_u *)v4 = a2;

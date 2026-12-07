@@ -39,7 +39,7 @@ uint64_t sub_1411673a0(struct s_1411673a0_0 *a1, struct s_1411673a0_1 *a2)
             v4 = v6 * v5->f0x8_32 + v5->f0x0_64;
         }
     }
-    if (v2 == 0 || (a2->f0x20_32 & 0x40) == 0) {
+    if (__builtin_expect(!!(v2 == 0 || (a2->f0x20_32 & 0x40) == 0), 1)) {
         *(uint16_u *)local_138 = 0;
         *(uint8_t *)&local_138[2] = 1;
         *(v256_u *)&local_138[8] = v256(0, 0, 0, 0);

@@ -14,7 +14,7 @@ int8_t class_146194cc0::vf4()
         return v2;
     }
     v3 = this->f0x844_8;
-    if ((v3 & 2) == 0 && v1 != 0 && (v3 & 1) == 0 && this->f0x2488_8 == 0) {
+    if (__builtin_expect(!!((v3 & 2) == 0 && v1 != 0 && (v3 & 1) == 0 && this->f0x2488_8 == 0), 0)) {
         v2 = this->f0x2489_8;
     }
     return v2;

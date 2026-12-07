@@ -318,8 +318,8 @@ struct s_144cb43f0_0 *sub_144cb4210(void *a1, struct s_144cb4210_1 *a2)
     struct s_144cb43f0_0 *v1;
     uint128_t local_18;
 
-    v1 = (struct s_144cb43f0_0 *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
+    v1 = (struct s_144cb43f0_0 *)a2->f0x40_64;
     sub_144cb43f0(v1, ((struct s_140005030_32 *)(&local_18)));
     return v1;
 }

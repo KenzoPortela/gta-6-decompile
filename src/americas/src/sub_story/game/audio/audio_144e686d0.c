@@ -9,7 +9,7 @@ float sub_144e686d0(uint32_t a1, void *a2, uint32_t a3)
     void *v5;
     float v6, v7;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return 0.0f;
     }
     v1 = a1;
@@ -25,7 +25,7 @@ float sub_144e686d0(uint32_t a1, void *a2, uint32_t a3)
             v6 = *(float_u *)(v5 + 16);
             if (v6 > 0.0f) {
                 v7 = *(float_u *)(v5 + 12);
-                if (v7 == 0.0f) {
+                if (__builtin_expect(!!(v7 == 0.0f), 0)) {
                     v4 = as_u32(1000.0f / v6 + as_f32(v4));
                 }
             }

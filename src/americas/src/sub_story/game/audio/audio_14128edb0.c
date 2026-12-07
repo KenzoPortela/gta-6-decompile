@@ -52,7 +52,7 @@ void sub_14128ee10(void *a1)
         if (((v3 == NULL) | ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v4 << 2)) & v1->f0x30_32) != 0)) != 0) goto continue_b12;
         v5 = v3 + v4 * v1->f0x8_32;
         v6 = (struct s_14128ee10_33 *)sub_144dd79f0(*(uint32_u *)((*(uint64_u *)(v5 + 8) & 0xfffffffffffffff0) + 156));
-        if (v6 == NULL) {
+        if (__builtin_expect(!!(v6 == NULL), 0)) {
             v7 = NULL;
         } else {
             v7 = (struct s_14128ee10_34 *)v6->f0x13b0_64;
@@ -74,7 +74,7 @@ void sub_14128ee10(void *a1)
     L_b19:
         if (v12->f0x14_32 != 0) {
             if ((uint8_t)sub_14128efc0(v12, a1, local_58, local_5c) != 0) {
-                if (v10 == NULL) {
+                if (__builtin_expect(!!(v10 == NULL), 1)) {
                     if (v11 != NULL) {
                         v13 = v11;
                         sub_1416a3870(v13);
@@ -97,7 +97,7 @@ void sub_14128ee10(void *a1)
             } else if ((uint8_t)sub_14128efc0(v7, a1, local_58, local_5c) == 0) {
                 v1 = *(ptr_u *)&g_1499ab218;
             } else {
-                if (v10 == NULL) {
+                if (__builtin_expect(!!(v10 == NULL), 0)) {
                     if (v11 == NULL) {
                         v1 = *(ptr_u *)&g_1499ab218;
                         goto continue_b12;
@@ -128,7 +128,7 @@ int8_t sub_14128efc0(struct s_14128efc0_0 *a1, void *a2, uint64_t a3, uint64_t a
     uint128_t local_68;
     uint128_t local_58;
 
-    if ((int32_t)a1->f0x14_32 < 2) {
+    if (__builtin_expect(!!((int32_t)a1->f0x14_32 < 2), 0)) {
         return 0;
     }
     local_90 = a4;
@@ -143,7 +143,7 @@ int8_t sub_14128efc0(struct s_14128efc0_0 *a1, void *a2, uint64_t a3, uint64_t a
         local_78 = *(uint128_t *)v1;
         local_88 = *(uint128_t *)v3;
         if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 23))(a2, &local_88, &local_78, a3)   != 0) break;
-        if ((int64_t)(v2 + 2) >= (int32_t)a1->f0x14_32) {
+        if (__builtin_expect(!!((int64_t)(v2 + 2) >= (int32_t)a1->f0x14_32), 1)) {
             return 0;
         }
         v1 = v1 + 64;

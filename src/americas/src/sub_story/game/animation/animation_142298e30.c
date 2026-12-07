@@ -15,7 +15,7 @@ void sub_142298e30(void)
     struct class_14619b9a0 *v6;
 
     *(uint8_t *)&g_14ab44320 = 1;
-    if (*(uint32_u *)&g_14ab442cc != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14ab442cc != 0), 0)) {
         v1 = *(ptr_u *)&g_1485644e0;
         v1->vt->vf4(v1);
         v2 = *(ptr_u *)&g_1485644e8;

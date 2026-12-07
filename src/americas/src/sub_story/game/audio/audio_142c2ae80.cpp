@@ -15,7 +15,7 @@ int8_t class_14634c6f0::vf4(struct s_142c2ae80_1 *a2)
         return 0;
     }
     v2 = this->f0xc_32;
-    if (v2 > 3) {
+    if (__builtin_expect(!!(v2 > 3), 0)) {
         return 0;
     }
     v3 = v1->f0x8_64 + (uint64_t)this->f0x8_32 * 24;

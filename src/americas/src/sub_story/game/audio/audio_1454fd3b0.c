@@ -8,7 +8,7 @@ uint64_t sub_1454fd3b0(void *a1, uint32_t a2)
 
     v1 = 0;
     while (*(uint32_u *)(a1 + (v1 << 3)) != a2) {
-        if (v1 == 585) {
+        if (__builtin_expect(!!(v1 == 585), 1)) {
             v1 = 0xffffffff;
             break;
         }

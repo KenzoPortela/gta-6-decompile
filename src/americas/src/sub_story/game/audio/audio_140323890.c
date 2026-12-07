@@ -26,7 +26,7 @@ void sub_140323890(void)
     v3 = *(ptr_u *)&g_14a943e08;
     if (v3 == NULL) {
         v4 = *(ptr_u *)&g_14a943e10;
-        if (v4 == NULL || (v4->f0x45c_8 == 0 && v4->f0x45d_8 != 1)) {
+        if (__builtin_expect(!!(v4 == NULL || (v4->f0x45c_8 == 0 && v4->f0x45d_8 != 1)), 1)) {
             return;
         }
         sub_140323930(v4); return;
@@ -75,7 +75,7 @@ void sub_140323930(struct s_140323930_0 *a1)
 
 void sub_140323c10(struct s_140323c10_0 *a1, uint32_t a2, uint8_t a3)
 {
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         a1->f0x30_32 = a1->f0x30_32 | a2;
         return;
     }

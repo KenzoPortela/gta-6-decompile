@@ -26,9 +26,9 @@ void sub_144ea4db0(struct s_144ea4db0_0 *a1)
     bool v9;
     void *v15;
 
-    v1 = a1->f0x10_16;
     v2 = a1->f0x14_16;
-    if (v1 != v2) {
+    v1 = a1->f0x10_16;
+    if (__builtin_expect(!!(v1 != v2), 0)) {
         v3 = v1;
         for (;;) {
             v4 = *(uint16_u *)&g_1499759d6;

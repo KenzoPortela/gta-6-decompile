@@ -6,7 +6,7 @@ void sub_1440c73b0(void *a1, int32_t a2)
 {
     uint32_t v1;
 
-    if (a2 > 556797526) {
+    if (__builtin_expect(!!(a2 > 556797526), 0)) {
         if (a2 < 1306913076) {
             if (a2 == 556797527) {
                 v1 = 0xdf9cf37b;
@@ -19,7 +19,7 @@ void sub_1440c73b0(void *a1, int32_t a2)
                 return;
             }
         } else {
-            if (a2 == 1702388390) {
+            if (__builtin_expect(!!(a2 == 1702388390), 1)) {
                 v1 = 0xc90edac6;
                 *(uint32_u *)a1 = v1;
                 return;
@@ -47,7 +47,7 @@ void sub_1440c73b0(void *a1, int32_t a2)
             return;
         }
     } else {
-        if (a2 == -1049194638) {
+        if (__builtin_expect(!!(a2 == -1049194638), 0)) {
             v1 = 0x696230c6;
             *(uint32_u *)a1 = v1;
             return;

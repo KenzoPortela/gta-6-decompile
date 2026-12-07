@@ -11,11 +11,11 @@ int8_t class_1462fc060__vf25(struct class_1462fc060 *self, void *a2)
     uint8_t v1;
     uint64_t v2;
 
-    if ((uint8_t)class_146187fe0__vf24((struct class_146187fe0 *)self, a2) == 0) {
+    if (__builtin_expect(!!((uint8_t)class_146187fe0__vf24((struct class_146187fe0 *)self, a2) == 0), 0)) {
         v1 = 0;
     } else {
         v2 = sub_144d9f9f0(self->f0x1290_64, self->f0x1298_64, a2);
-        if ((uint8_t)v2 == 0) {
+        if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
             return class_146187fe0__vf25((struct class_146187fe0 *)self, a2);
         }
         v1 = 1;

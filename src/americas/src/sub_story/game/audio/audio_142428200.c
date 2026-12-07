@@ -5,7 +5,7 @@
 
 uint64_t sub_142428200(uint32_t a1)
 {
-    if (*(uint16_u *)&g_149dbbe98 == (uint16_t)a1 && *(uint8_t *)&g_149dbbe9b == (uint8_t)(a1 >> 16)) {
+    if (__builtin_expect(!!(*(uint16_u *)&g_149dbbe98 == (uint16_t)a1 && *(uint8_t *)&g_149dbbe9b == (uint8_t)(a1 >> 16)), 0)) {
         return (uint64_t)&g_149dbbdb0;
     }
     if (*(uint16_u *)&g_149dbbf88 == (uint16_t)a1 && *(uint8_t *)&g_149dbbf8b == (uint8_t)(a1 >> 16)) {

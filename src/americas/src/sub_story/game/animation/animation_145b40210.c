@@ -5,7 +5,7 @@
 
 void sub_145b40210(void)
 {
-    if (*(uint8_t *)&g_1498e6058 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_1498e6058 == 0), 1)) {
         *(uint8_t *)&g_1498e6058 = 1;
     }
     return;

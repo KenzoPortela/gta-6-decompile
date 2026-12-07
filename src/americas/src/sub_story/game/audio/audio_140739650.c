@@ -40,7 +40,7 @@ void sub_140739650(struct s_140739650_0 *a1, uint32_t a2)
     }
     sub_14120a580(&local_1c, v6);
     v7 = local_1c;
-    if (v7 == 0) {
+    if (__builtin_expect(!!(v7 == 0), 1)) {
         return;
     }
     v8 = a1->f0xcf8_32;

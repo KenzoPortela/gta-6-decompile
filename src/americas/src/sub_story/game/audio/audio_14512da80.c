@@ -22,7 +22,7 @@ __regs_t sub_14512da80(uint64_t a1, uint64_t a2, void *a3, void *a4, uint32_t a5
     uint64_t r11;
     uint128_t v1, v11, v13, v16, v36, v37;
     float v2, v4, v8;
-    uint32_t v3, v5, v6, v7, v19, v20, v22, v23, v24, v25, v30, v31, v32, v33;
+    int32_t v3, v5, v6, v7, v19, v20, v22, v23, v24, v25, v30, v31, v32, v33;
     uint64_t v9, v15, v17, v18, v27, v28, v34, v35;
     bool v10, v12, v26;
     int64_t v14, v21, v29;
@@ -73,13 +73,13 @@ __regs_t sub_14512da80(uint64_t a1, uint64_t a2, void *a3, void *a4, uint32_t a5
     v8 = as_f32(a5);
     v9 = (uint32_t)v1;
     v10 = (uint8_t)v1 > 7;
-    if (!v10) {
+    if (__builtin_expect(!!(!v10), 0)) {
         if (!(0.0f > v8)) {
             local_138 = v_shuffle32x4(v1, v1, 2, 2, 2, 2);
             v11 = v_shuffle32x4(v1, v1, 3, 3, 3, 3);
             local_148 = v11;
             v12 = v2 >= 1.0f;
-            if ((v12 & (((uint8_t)v1 != 0) & ((uint32_t)a2 == 2))) != 0) {
+            if (__builtin_expect(!!((v12 & (((uint8_t)v1 != 0) & ((uint32_t)a2 == 2))) != 0), 0)) {
                 v9 = 0;
             }
             v13 = v_shuffle32x4(v1, v1, 1, 1, 1, 1);
@@ -92,7 +92,7 @@ __regs_t sub_14512da80(uint64_t a1, uint64_t a2, void *a3, void *a4, uint32_t a5
                     goto L_b6;
                 }
                 v14 = f32_to_i64_trunc(v8 * 48000.0f);
-                if ((uint32_t)v14 > 255) {
+                if (__builtin_expect(!!((uint32_t)v14 > 255), 0)) {
                     v15 = 1;
                     v16 = 0;
                     goto L_b6;
@@ -131,7 +131,7 @@ __regs_t sub_14512da80(uint64_t a1, uint64_t a2, void *a3, void *a4, uint32_t a5
             }
             v21 = sub_14026ba70(v7, &local_148);
             local_138 = 0;
-            if ((uint32_t)v21 >= 256) {
+            if (__builtin_expect(!!((uint32_t)v21 >= 256), 1)) {
                 v11 = local_148;
                 v14 = (uint32_t)v21;
                 v17 = (uint64_t)local_f8;
@@ -197,7 +197,7 @@ __regs_t sub_14512da80(uint64_t a1, uint64_t a2, void *a3, void *a4, uint32_t a5
     v28 = *(int32_u *)(g_146770da4 + (v27 << 2)) + (uint64_t)g_146770da4;
     switch (v27) {
     case 0:
-        if (v26) {
+        if (__builtin_expect(!!(v26), 1)) {
             v15 = 0;
             v16 = 0;
             goto L_b6;
@@ -239,7 +239,7 @@ __regs_t sub_14512da80(uint64_t a1, uint64_t a2, void *a3, void *a4, uint32_t a5
     }
     v29 = sub_14026ba70(v7, &local_148);
     local_138 = 0;
-    if ((uint32_t)v29 >= 256) {
+    if (__builtin_expect(!!((uint32_t)v29 >= 256), 0)) {
         v11 = local_148;
         v14 = (uint32_t)v29;
         v17 = (uint64_t)local_b8;
@@ -248,7 +248,7 @@ __regs_t sub_14512da80(uint64_t a1, uint64_t a2, void *a3, void *a4, uint32_t a5
 L_14512e407:
     v30 = (uint32_t)sub_14026ba70(v6, &local_148);
     local_138 = 0;
-    if (v30 >= 256) {
+    if (__builtin_expect(!!(v30 >= 256), 0)) {
         v11 = local_148;
         v14 = v30;
         v18 = (uint64_t)local_c8;
@@ -256,7 +256,7 @@ L_14512e407:
     }
     v14 = v30;
 L_b60:
-    if (v4 >= 0.0f) {
+    if (__builtin_expect(!!(v4 >= 0.0f), 0)) {
         v31 = (uint32_t)sub_14026ba70(v4, &local_148);
         local_138 = 0;
         if (v31 <= 255) {
@@ -279,7 +279,7 @@ L_b60:
             v16 = 0x3f800000;
             v15 = 0;
         L_b36:
-            if (!(as_f32((uint32_t)v16) > v2)) {
+            if (__builtin_expect(!!(!(as_f32((uint32_t)v16) > v2)), 1)) {
                 v15 = 7;
             }
         L_b6:
@@ -499,8 +499,8 @@ __regs_t sub_14512e470(void *a1, uint64_t a2)
     uint32_t v3;
     uint64_t v4, v5;
 
-    v1 = a1 + a2;
     v2 = a1 - (-(uint32_t)a2 & 0x7f);
+    v1 = a1 + a2;
     v3 = ((uint32_t)a2 >> 4) & 7;
     if (v3 != 0) {
         v4 = (uint64_t)v3 - 1;

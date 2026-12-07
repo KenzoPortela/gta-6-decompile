@@ -7,7 +7,7 @@
 void sub_144691f90(struct s_144691f90_0 *a1)
 {
     uint32_t v1;
-    int32_t v2, v4, v7;
+    uint32_t v2, v4, v7;
     uint64_t v3, v5, v8, v9;
     struct s_144691f90_32 *v6;
     uint8_t local_108[264];

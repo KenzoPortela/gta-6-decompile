@@ -5,7 +5,7 @@
 
 int8_t sub_14245b170(struct s_14245b170_0 *a1)
 {
-    int32_t v1;
+    uint32_t v1;
 
     if (a1 == NULL) {
         return 0;

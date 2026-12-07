@@ -240,7 +240,7 @@ void class_14639e1d0::dtor()
         }
         v5 = v5 + 1;
     } while (v5 < v6);
-    if (this->f0x2a_16 != 0) {
+    if (__builtin_expect(!!(this->f0x2a_16 != 0), 0)) {
         v4 = this->f0x20_64;
         if (v4 != 0) {
             sub_144d9c130(v4); return;

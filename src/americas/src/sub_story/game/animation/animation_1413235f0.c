@@ -56,7 +56,7 @@ void *sub_1413235f0(struct s_141323730_0 *a1, uint32_t a2, void *a3)
     *(uint8_t *)&local_54[4] = 0;
     *(uint8_t *)&local_54[12] = 1;
     *(uint8_t *)&local_54[13] = *(uint8_t *)(a3 + 4) ^ 1;
-    if (*(uint8_t *)(a3 + 2) == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(a3 + 2) == 1), 0)) {
         v3 = sub_145751720(a1);
         v4 = (v3 & 0xffffffffffffff00) | ((uint8_t)v3 ^ 1);
         v5 = v4;
@@ -67,7 +67,7 @@ void *sub_1413235f0(struct s_141323730_0 *a1, uint32_t a2, void *a3)
     *(uint8_t *)&local_54[18] = v4;
     *(uint8_t *)&local_54[19] = v5;
     v6 = (void *)sub_141323700(a1, a2, local_54);
-    if (v6 != NULL) {
+    if (__builtin_expect(!!(v6 != NULL), 1)) {
         return v6;
     }
     if (*(uint8_t *)(a3 + 3) != 1) {
@@ -88,7 +88,7 @@ void *sub_1413235f0(struct s_141323730_0 *a1, uint32_t a2, void *a3)
 
 uint64_t sub_141323700(struct s_141323730_0 *a1, uint32_t a2, struct s_141323950_1 *a3)
 {
-    if (a2 == 1) {
+    if (__builtin_expect(!!(a2 == 1), 1)) {
         return sub_141323730(a1, a3);
     }
     if (a2 == 4) {
@@ -107,7 +107,7 @@ uint64_t sub_141323730(struct s_141323730_0 *a1, struct s_141323950_1 *a2)
     uint64_t v3, v9, v12, v16, v21, v24;
     struct s_141323730_32 *v5;
     struct s_145311de0_0 *v6;
-    int32_t v7, v10;
+    uint32_t v7, v10;
     void *v8, *v23;
     struct s_141323730_38 *v13;
     struct s_141323730_35 *v18;
@@ -122,12 +122,12 @@ uint64_t sub_141323730(struct s_141323730_0 *a1, struct s_141323950_1 *a2)
     if (v2 == NULL || v3 != 0) {
         return sub_141323920(a1, a2);
     }
-    if ((uint8_t)sub_144edb730(v2, 112) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144edb730(v2, 112) == 0), 1)) {
         return sub_141323920(a1, a2);
     }
     v4 = a1->f0x9c_32;
     v5 = (struct s_141323730_32 *)((uint64_t (*)(FD_ANYARGS))sub_144da10f0)(v4, 112);
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 1)) {
         v6 = (struct s_145311de0_0 *)sub_144f3ea40(v5->f0x650_64, 398);
         if (v6 == NULL) {
             v7 = v5->f0x1a4_32;

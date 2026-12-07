@@ -75,11 +75,11 @@ void sub_1431b6e40(struct s_1431b6e40_0 *a1, uint32_t a2)
     if ((uint8_t)sub_1431b7000(a1, a2) != 0) {
         return;
     }
-    if (*(uint8_t *)&g_14abcdc80 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14abcdc80 == 0), 0)) {
         sub_140004b40(((struct s_140004b40_0 *)(&g_14abcdc88)));
         if (*(uint8_t *)&g_14abcdc80 == 0) {
             v1 = (struct class_1466d09d0 *)sub_144f97130(80);
-            if (v1 != NULL) {
+            if (__builtin_expect(!!(v1 != NULL), 0)) {
                 ((struct class_1466d09d0 *)(v1))->ctor();
                 v2 = (struct class_14633d7c0 *)sub_144f97130(24);
                 if (v2 != NULL) {

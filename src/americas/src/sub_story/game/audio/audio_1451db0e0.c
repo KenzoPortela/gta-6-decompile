@@ -26,7 +26,7 @@ int32_t sub_1451db0e0(struct s_1451db0e0_0 *a1)
 
     v1 = (struct s_1451db0e0_32 *)a1->f0x10_64;
     v2 = (struct s_140320dd0_1 *)sub_144db7a60(v1);
-    if (v2 == NULL || v1 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL || v1 == NULL), 0)) {
         return 0;
     }
     v3 = (struct s_1451db0e0_33 *)v1->f0x20_64;
@@ -80,7 +80,7 @@ int32_t sub_1451db0e0(struct s_1451db0e0_0 *a1)
                 VCALL(v22, 4)(v22, v2, v17);
                 sub_1451db2a0(v22->f0xc_32, v22->f0x10_64, v2, __noarg);
                 v23 = *(uint64_u *)(v22->f0x0_64 + 40);
-                if (v23 != (uint64_t)sub_1451db2e0) {
+                if (__builtin_expect(!!(v23 != (uint64_t)sub_1451db2e0), 0)) {
                     if (v23 != (uint64_t)class_1465c7490__vf5) {
                         ((fn_t)v23)(v22, v2);
                     } else {
@@ -156,7 +156,7 @@ void sub_1451db340(struct s_1451db340_0 *a1, uint64_t a2, uint64_t a3, uint8_t a
     uint32_t local_4c;
 
     v1 = *(ptr_u *)(a1->f0x28_64 + 24);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0xc_f32;
@@ -165,8 +165,8 @@ void sub_1451db340(struct s_1451db340_0 *a1, uint64_t a2, uint64_t a3, uint8_t a
     local_50 = as_u32(v3);
     v4 = a1->f0x0_32;
     v5 = (uint64_t)v1->vt->vf1;
-    if (v5 != (uint64_t)class_14638afc0__vf1) {
-        if (v5 != (uint64_t)class_14638b050__vf1) {
+    if (__builtin_expect(!!(v5 != (uint64_t)class_14638afc0__vf1), 0)) {
+        if (__builtin_expect(!!(v5 != (uint64_t)class_14638b050__vf1), 0)) {
             ((fn_t)v5)(v1, &local_4c, &local_50, (void *)a1 + 12, v4, a2);
         } else {
             class_14638b050__vf1(v1, &local_4c, &local_50, a4, __noarg, a2);
@@ -187,8 +187,8 @@ void sub_1451db340(struct s_1451db340_0 *a1, uint64_t a2, uint64_t a3, uint8_t a
     if (f32_max_x86(f32_max_x86(1.0f, f32_max_x86(as_f32(as_u32(v8) ^ 0x80000000), v8)), f32_max_x86(as_f32(as_u32(v6) ^ 0x80000000), v6)) * 1e-6f >= f32_max_x86(as_f32(as_u32(v10) ^ 0x80000000), v10) && (v11 = a1->f0x10_f32, 1e-6f > f32_max_x86(as_f32(as_u32(v11) ^ 0x80000000), v11))) {
         a1->f0xc_f32 = v6;
     } else if (1e-6f > v2) {
-        a1->f0xc_f32 = v6;
         a1->f0x10_32 = 0;
+        a1->f0xc_f32 = v6;
     } else {
         v12 = v9 * v2;
         v13 = a1->f0x10_f32;

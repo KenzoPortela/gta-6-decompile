@@ -8,7 +8,7 @@ int8_t class_1465f51a0::vf24(uint64_t a2)
     uint64_t v1;
     void *v2;
 
-    if (this->f0x28_64 > a2) {
+    if (__builtin_expect(!!(this->f0x28_64 > a2), 0)) {
         return 0;
     }
     v1 = (int32_t)this->f0x20_32;

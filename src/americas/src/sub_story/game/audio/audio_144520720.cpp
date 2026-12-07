@@ -44,7 +44,7 @@ int8_t sub_144520750(struct s_144520750_0 *a1, uint32_t a2)
         return 0;
     }
     v4 = (uint32_t)sub_141789060(v3);
-    if (v4 < 1) {
+    if (__builtin_expect(!!(v4 < 1), 1)) {
         return 0;
     }
     v5 = 0;

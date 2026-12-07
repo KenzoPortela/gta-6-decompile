@@ -15,8 +15,8 @@ void sub_144854de0(struct s_144854de0_0 *a1, struct s_144854de0_1 *a2)
         v3 = 0;
         v4 = 0;
         do {
-            v5 = v1 + v3;
             v6 = (void *)a2->f0x0_64;
+            v5 = v1 + v3;
             v3 = v3 + 1;
             a1->f0x4_32 = v5 + 1;
             v7 = v2 + (uint64_t)(uint32_t)v5 * 12;

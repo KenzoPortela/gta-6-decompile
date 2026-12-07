@@ -27,7 +27,7 @@ int8_t class_14659d460::vf3(struct s_141426670_1 *a2, struct s_1401a8fa0_46 *a3)
         v4 = (*(uint32_u *)(v1->f0x28_64 + v3) & 0xffffff) | (v2 & 0xffffffff00000000);
         v5 = atomic_cas64((uint64_t)&v1->f0x20_64, v2, v4);
         v6 = v2 == v5;
-        if (v2 == v5) {
+        if (__builtin_expect(!!(v2 == v5), 0)) {
             v7 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
             v8 = v1->f0x28_64 + v3;
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
@@ -39,7 +39,7 @@ int8_t class_14659d460::vf3(struct s_141426670_1 *a2, struct s_1401a8fa0_46 *a3)
             }
             *(uint32_u *)(((char *)(v10)) + 60) = 0;
             *(uint32_u *)(((char *)(v10)) + 72) = 0;
-            if ((uint8_t)sub_141426670(((struct s_141426670_0 *)(v10)), a2) == 0) {
+            if (__builtin_expect(!!((uint8_t)sub_141426670(((struct s_141426670_0 *)(v10)), a2) == 0), 0)) {
                 v11 = ((struct class_146628a10 *)(*(ptr_u *)&g_14999e500));
                 sub_14551cc70(v11, v10);
                 if (v11->f0x18_64 != 0) {
@@ -103,7 +103,7 @@ int8_t sub_141426670(struct s_141426670_0 *a1, struct s_141426670_1 *a2)
     v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
     v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
     v6 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7))) + -1.0f;
-    if (!(0.001f >= f32_max_x86(as_f32(as_u32(v6) ^ 0x80000000), v6))) {
+    if (__builtin_expect(!!(!(0.001f >= f32_max_x86(as_f32(as_u32(v6) ^ 0x80000000), v6))), 0)) {
         return 0;
     }
     v7 = v_fsub32x4(*(uint128_t *)v1, *(uint128_u *)a1);

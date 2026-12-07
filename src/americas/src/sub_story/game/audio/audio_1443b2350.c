@@ -33,7 +33,7 @@ int8_t sub_1443b2350(struct s_1443b2350_0 *a1, void *a2)
         v7 = *(ptr_u *)((void *)a1 + v6 + 192);
         v8 = v7->f0x48_64 == (uint64_t)a2;
         v9 = v8;
-        if (v8) {
+        if (__builtin_expect(!!(v8), 1)) {
             return v9;
         }
         if (v5 != v6) {

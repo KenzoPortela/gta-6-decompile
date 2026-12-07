@@ -12,7 +12,7 @@ int8_t sub_140a97030(void *a1)
     bool v10, v24;
 
     v1 = *(uint16_u *)&g_1491ad92a;
-    if (v1 != 0xffff) {
+    if (__builtin_expect(!!(v1 != 0xffff), 0)) {
         *(uint64_u *)a1 = *(uint64_u *)(*(uint64_u *)&g_1491ad918 + v1 * *(uint32_u *)&g_1491ad924);
         v2 = *(uint16_u *)&g_1491ad92a;
         v3 = *(uint32_u *)&g_1491ad924;
@@ -35,7 +35,7 @@ int8_t sub_140a97030(void *a1)
     }
     v12 = atomic_xchg16((uint64_t)&g_1491ad928, 0xffff);
     v13 = (rdx & 0xffffffffffff0000) | v12;
-    if (v12 != 0xffff) {
+    if (__builtin_expect(!!(v12 != 0xffff), 0)) {
         v14 = *(ptr_u *)&g_1491ad930;
         v15 = 0xffff;
         for (;;) {

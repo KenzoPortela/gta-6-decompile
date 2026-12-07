@@ -34,7 +34,7 @@ void sub_140d833d0(struct s_140d833d0_0 *a1, uint32_t a2)
     uint32_t local_4c;
     uint64_t local_48;
 
-    if (a1->f0xe7_8 != 1) {
+    if (__builtin_expect(!!(a1->f0xe7_8 != 1), 0)) {
         return;
     }
     v1 = a1->f0xc_32;
@@ -76,8 +76,8 @@ void sub_140d833d0(struct s_140d833d0_0 *a1, uint32_t a2)
             if (v8 == 0) {
                 v9 = 0;
             } else {
-                v10 = v8 - 1;
                 v11 = v4->f0x18_32 & 0x3fffff;
+                v10 = v8 - 1;
                 v12 = v11 == 0x3fffff;
                 v13 = v12 ? 0xffffffff : v11;
                 v14 = ((v13 >> 16) ^ v13) * 0x85ebca6b;
@@ -103,10 +103,10 @@ void sub_140d833d0(struct s_140d833d0_0 *a1, uint32_t a2)
                             v27 = ctz32(v26);
                             local_4c = v12;
                             v28 = *(uint32_u *)(v25 + (uint64_t)v27 * 12) & 0x3fffff;
-                            if ((uint8_t)(v28 != 0x3fffff ? (uint32_t)((v11 == v28) & v21) : (uint32_t)v12) == 1) {
+                            if (__builtin_expect(!!((uint8_t)(v28 != 0x3fffff ? (uint32_t)((v11 == v28) & v21) : (uint32_t)v12) == 1), 0)) {
                                 v29 = v8 << 4;
                                 v30 = v27 | (v19 << 4);
-                                if (v30 == v29) {
+                                if (__builtin_expect(!!(v30 == v29), 0)) {
                                     v31 = v29;
                                 } else {
                                     v32 = v30;
@@ -151,7 +151,7 @@ void sub_140d833d0(struct s_140d833d0_0 *a1, uint32_t a2)
                     } else {
                         v44 = v42;
                         do {
-                            if (!sub_overflow_s8(0, *(uint8_t *)(v17 + (uint64_t)(v44 >> 4) * 208 + (v44 & 0xf)))) {
+                            if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)(v17 + (uint64_t)(v44 >> 4) * 208 + (v44 & 0xf)))), 1)) {
                                 v43 = v44;
                                 goto L_b41;
                             }
@@ -161,8 +161,8 @@ void sub_140d833d0(struct s_140d833d0_0 *a1, uint32_t a2)
                         v43 = v41;
                     }
                 L_b41:
-                    v35 = v43 & 0xf;
                     v34 = v43 >> 4;
+                    v35 = v43 & 0xf;
                     v46 = v34 * 208 + (uint64_t)v17 + v35 * 12;
                     *(uint32_u *)(v46 + 16) = v4->f0x18_32;
                     *(uint64_u *)(v46 + 20) = 0x3fffff;

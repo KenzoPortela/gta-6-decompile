@@ -10,7 +10,7 @@ void sub_1453a0550(void *a1, uint32_t a2, uint32_t a3, uint8_t a4)
 
     v1 = a3 + *(uint32_u *)(g_147c24d20 + ((uint64_t)a2 << 2));
     v2 = (uint32_t)1 << ((uint8_t)v1 & 0x1f);
-    if (a4 != 0) {
+    if (__builtin_expect(!!(a4 != 0), 0)) {
         v3 = a1 + ((uint64_t)(v1 >> 5) << 2);
         *(uint32_u *)v3 = *(uint32_u *)v3 | v2;
         return;

@@ -13,7 +13,7 @@ int32_t sub_141cd35b0(void)
     v1 = *(uint32_u *)&g_147bc3520;
     v2 = *(uint16_u *)&g_149df7860;
     for (;;) {
-        if ((int32_t)v1 >= v2) {
+        if (__builtin_expect(!!((int32_t)v1 >= v2), 1)) {
             v3 = 0;
             break;
         }

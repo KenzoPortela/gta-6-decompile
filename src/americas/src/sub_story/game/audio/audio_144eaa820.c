@@ -43,7 +43,7 @@ void sub_144eaa840(void)
         if (((v7 == 3) & v8) != 0) goto continue_b8;
         if (v5 != 3) {
             if (v5 != 1) {
-                if (!v8) {
+                if (__builtin_expect(!!(!v8), 1)) {
                     sub_144eaa970((uint32_t)v4);
                     goto continue_b8;
                 }
@@ -98,7 +98,7 @@ void sub_144eaa970(int32_t a1)
 uint64_t sub_144eaa9b0(uint64_t a1)
 {
     void *v1, *v6, *v8, *v9, *v10, *v12, *v17, *v18;
-    uint32_t v2, v11, v19;
+    int32_t v2, v11, v19;
     uint64_t v3, v4, v5, v7, v13, v14, v15, v16;
 
     v1 = *(ptr_u *)&g_149ae8c78;

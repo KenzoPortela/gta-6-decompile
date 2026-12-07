@@ -6,7 +6,7 @@ uint64_t sub_1451e60d0(struct s_1451e60d0_0 *a1)
 {
     uint8_t v1, v13, v16, v18, v20, v22, v24, v27, v29, v31;
     float v2, v6, v9, v10, v11, v12;
-    uint32_t v3, v5, v8, v14, v25;
+    int32_t v3, v5, v8, v14, v25;
     bool v4, v15, v19, v21, v23, v26, v28;
     uint64_t v7, v17, v30;
 
@@ -38,7 +38,7 @@ uint64_t sub_1451e60d0(struct s_1451e60d0_0 *a1)
     } else {
         v8 = a1->f0x18_32;
     }
-    if (((v8 == 8) | v1) != 0) {
+    if (__builtin_expect(!!(((v8 == 8) | v1) != 0), 1)) {
         return v7;
     }
     v9 = a1->f0xc_f32;
@@ -71,8 +71,8 @@ uint64_t sub_1451e60d0(struct s_1451e60d0_0 *a1)
                 v7 = (v17 & 0xffffffffffffff00) | (uint8_t)(v14 < 2);
                 return (v7 & 0xffffffffffffff00) | ((uint8_t)v7 & v18);
             }
-            v21 = v8 == 6;
             v22 = v8 == 1;
+            v21 = v8 == 6;
         } else {
             if (!(v9 > 0.0f)) {
                 return v7;

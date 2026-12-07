@@ -20,7 +20,7 @@ void sub_142e807a0(struct s_142e807a0_0 *a1)
 
     v1 = a1->f0x10_32;
     v2 = (void *)a1->f0x18_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = v2;
@@ -170,7 +170,7 @@ void *sub_142e809d0(void)
     void *v1;
 
     v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 4);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_145c0e6f0(v1);
     }
     return v1;
@@ -178,7 +178,7 @@ void *sub_142e809d0(void)
 
 void sub_142e80a00(uint64_t a1, void *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_145c0e6f0(a2); return;
     }
     return;

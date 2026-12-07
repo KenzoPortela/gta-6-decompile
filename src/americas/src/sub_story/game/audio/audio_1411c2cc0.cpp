@@ -94,7 +94,7 @@ int32_t sub_1411c2e40(struct s_1411c2e40_0 *a1, uint32_t a2)
     uint64_t v3, v4, v5;
 
     v1 = a1->f0x40_8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else if (a1->f0x8_32 == a2) {
         v2 = 1;
@@ -122,7 +122,7 @@ int32_t sub_1411c2e80(struct s_1411c2e80_0 *a1, uint32_t a2)
     uint64_t v3, v4, v5;
 
     v1 = a1->f0x7c_8;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if (a1->f0x44_32 == a2) {
             v2 = 1;
         } else {

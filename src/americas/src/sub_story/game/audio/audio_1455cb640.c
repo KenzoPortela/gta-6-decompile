@@ -7,8 +7,8 @@ void sub_1455cb640(struct s_1455cb640_0 *a1, struct s_1455cb640_1 *a2)
     struct s_1455cb640_1 *v1;
 
     v1 = (struct s_1455cb640_1 *)a1->f0xe8_64;
-    if (v1 != a2) {
-        if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != a2), 0)) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             v1->f0xf0_64 = 0;
         }
         a2->f0xf0_64 = (uint64_t)a1;

@@ -130,7 +130,7 @@ void sub_14222d340(struct s_14222d340_0 *a1, struct s_14222d340_1 *a2)
         return;
     }
     v2 = (struct s_14222d340_1 *)a1->f0x10_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v2->f0x10_64 = (uint64_t)a2;
         a2->f0x18_64 = a1->f0x10_64;
         a1->f0x10_64 = (uint64_t)a2;
@@ -157,8 +157,8 @@ uint64_t sub_14222d3b0(void)
     uint32_t v2, v3;
     uint128_t v4;
 
-    v1 = *(uint64_u *)&g_14abce390;
     *(ptr_u *)&g_147451160 = (void *)sub_145c90130;
+    v1 = *(uint64_u *)&g_14abce390;
     *(uint128_u *)&g_147451170 = 0;
     *(ptr_u *)&g_14abce390 = (void *)&g_147451160;
     *(uint64_u *)&g_147451168 = v1;
@@ -179,10 +179,10 @@ uint64_t sub_14222d3b0(void)
     *(uint32_u *)&g_147451400 = 0;
     *(uint64_u *)&g_147451408 = sub_1419ecd00();
     atexit(sub_14222dd60);
-    *(uint64_u *)&g_147451418 = 127;
     *(uint64_u *)&g_147451410 = 0xffffffff00000000;
-    *(uint32_u *)&g_147451420 = 0;
+    *(uint64_u *)&g_147451418 = 127;
     *(uint32_u *)&g_14745142c = 1000;
+    *(uint32_u *)&g_147451420 = 0;
     sub_145c90140(((struct s_140538b30_0 *)(&g_14a9e7c70)));
     sub_145c90140(((struct s_140538b30_0 *)(&g_14a9e7f78)));
     sub_145c90140(((struct s_140538b30_0 *)(&g_14a9e8280)));
@@ -264,8 +264,8 @@ uint64_t sub_14222d3b0(void)
     *(uint64_u *)&g_147453ae0 = 0;
     *(uint128_u *)&g_147453b00 = 0;
     *(ptr_u *)&g_147453a20 = (void *)sub_140004380;
-    *(ptr_u *)&g_147453a78 = (void *)sub_145c90400;
     *(ptr_u *)&g_147453a98 = (void *)sub_1458cc490;
+    *(ptr_u *)&g_147453a78 = (void *)sub_145c90400;
     *(ptr_u *)&g_147453a50 = (void *)sub_144083ff0;
     *(ptr_u *)&g_147453a60 = (void *)sub_144083fb0;
     *(ptr_u *)&g_147453a30 = (void *)sub_140004380;
@@ -293,8 +293,8 @@ uint64_t sub_14222d3b0(void)
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    v8 = *(uint64_u *)&g_14abce390;
     *(ptr_u *)&g_147453b38 = (void *)sub_145c90460;
+    v8 = *(uint64_u *)&g_14abce390;
     *(ptr_u *)&g_147453b48 = (void *)sub_145c90470;
     *(uint64_u *)&g_147453b78 = 0;
     *(uint32_u *)&g_147453b80 = 0;

@@ -19,12 +19,12 @@ void sub_141d08850(struct class_14641ce20 *a1)
         v48, v51, v52, v53, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v72, v77,
         v80, v81, v83, v84, v86, v87, v90, v94, v95, v96, v99, v100, v103, v104, v105, v108, v109, v110,
         v111, v112, v113, v114, v115, v116, v117, v118, v119;
-    uint8_t v124, v126;
+    int8_t v124, v126;
     uint8_t local_cd;
     uint32_t local_cc;
 
     v1 = *(uint32_u *)&g_149c3b7e0;
-    if (v1 != (uint8_t)sub_1458365a0(2)) {
+    if (__builtin_expect(!!(v1 != (uint8_t)sub_1458365a0(2)), 0)) {
         v2 = a1->f0x4fc_32;
         if (v2 != 0) {
             v3 = (uint64_t)v2 - 1;
@@ -253,7 +253,7 @@ void sub_141d08850(struct class_14641ce20 *a1)
         local_cc = 0;
         sub_141d09150(v122, 0, &local_cd, &local_cc);
         v123 = local_cc;
-        if (v123 != 0) {
+        if (__builtin_expect(!!(v123 != 0), 0)) {
             v124 = local_cd;
             if (((v124 != 255) & (v123 < v120)) == 1) {
                 *(uint8_t *)(v121 + (v123 << 1)) = v124;

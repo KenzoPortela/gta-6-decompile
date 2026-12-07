@@ -45,7 +45,7 @@ int8_t sub_144eab5e0(struct s_144eab5e0_0 *a1)
     v7 = 0;
     for (;;) {
         v8 = (int64_t)*(int32_u *)(g_1484ce040 + v6) * 752;
-        if (*(uint64_u *)(g_1484be478 + v8) == v2) {
+        if (__builtin_expect(!!(*(uint64_u *)(g_1484be478 + v8) == v2), 0)) {
             v9 = *(uint16_u *)(g_1484be486 + v8);
             v10 = *(uint8_t *)(g_1484be480 + v8) & 4;
             v5 = v10 == 0 ? (uint32_t)v5 : (uint32_t)v9;

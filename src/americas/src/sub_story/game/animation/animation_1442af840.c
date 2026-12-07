@@ -86,8 +86,8 @@ struct s_1442af970_0 *sub_1442af970(struct s_1442af970_0 *a1)
     a1->f0x10_8 = 0;
     *(uint64_u *)((void *)a1 + 20) = 0;
     *(uint64_u *)((void *)a1 + 28) = 0x3dcccccd3dcccccd;
-    a1->f0x24_64 = 0x3e8000003e8;
     a1->f0x40_32 = 0;
+    a1->f0x24_64 = 0x3e8000003e8;
     *(uint128_u *)((void *)a1 + 48) = 0;
     return a1;
 }

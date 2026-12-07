@@ -11,7 +11,7 @@ int32_t sub_1425ab760(struct class_1465fa1b0 *a1)
     uint64_t v3, v4;
 
     v1 = *(uint32_u *)&g_14aa311d8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0xffffffff;
     }
     v2 = (void *)&g_14aa30dd8;

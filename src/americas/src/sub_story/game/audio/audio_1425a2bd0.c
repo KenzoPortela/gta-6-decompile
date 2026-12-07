@@ -7,7 +7,7 @@ void sub_1425a2bd0(struct s_1425a2bd0_0 *a1, void *a2, void *a3)
 {
     uint128_t v1, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
         v22;
-    uint32_t v2;
+    int32_t v2;
     uint64_t v23, v24, v27, v30, v33, v36, v39, v42, v45;
     void *v25, *v28, *v29, *v31, *v34, *v35, *v37, *v40, *v41, *v43, *v46, *v47;
     float v26, v32, v38, v44;
@@ -82,7 +82,7 @@ void sub_1425a2bd0(struct s_1425a2bd0_0 *a1, void *a2, void *a3)
     for (;;) {
         v31 = (void *)a1 + (v30 << 3);
         v32 = *(float_u *)(v31 + 20);
-        if (v32 >= as_f32((uint32_t)v_shuffle32x4(v9, v9, 1, 1, 3, 3))) {
+        if (__builtin_expect(!!(v32 >= as_f32((uint32_t)v_shuffle32x4(v9, v9, 1, 1, 3, 3))), 1)) {
             v33 = (uint64_t)(uint32_t)(v30 + 0xffffffff) << 3;
             v34 = (void *)a1 + v33;
             v35 = (void *)(v23 + v33);

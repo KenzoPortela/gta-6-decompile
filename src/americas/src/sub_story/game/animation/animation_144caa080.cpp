@@ -97,8 +97,8 @@ uint64_t sub_144caa080(struct s_144caa080_0 *a1)
             v19 = (uint64_t)(v21 >> 4) * 272 + (uint8_t)(v21 << 4) + 16;
             v13 = v21;
         } while (v19 != v18);
-        v17 = a1->f0x78_32;
         v11 = (void *)a1->f0x80_64;
+        v17 = a1->f0x78_32;
     }
     if (v17 != 0) {
         v23 = (uint64_t)v17 * 272;

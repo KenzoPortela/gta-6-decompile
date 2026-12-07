@@ -24,7 +24,7 @@ void *class_1465c28b0::vf1(void *a2)
     *(v256_u *)local_58 = v2;
     v4 = ((uint64_t)this->f0x64_32 << 3) + this->f0x68_64;
     for (;;) {
-        if (v4 == this->f0x68_64) {
+        if (__builtin_expect(!!(v4 == this->f0x68_64), 0)) {
             *(v256_u *)(((char *)(a2)) + 32) = v3;
             *(v256_u *)a2 = v2;
             break;

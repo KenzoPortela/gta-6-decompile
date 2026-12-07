@@ -10,7 +10,7 @@ struct class_14659e760 *class_1465a16c0::vf36(struct s_14001b020_1 *a2, uint64_t
     struct s_1420ac440_16 *v1;
 
     v1 = (struct s_1420ac440_16 *)a5;
-    if (*(uint8_t *)(v1->f0x8_64 + 29) != 3) {
+    if (__builtin_expect(!!(*(uint8_t *)(v1->f0x8_64 + 29) != 3), 0)) {
         return ((struct class_14659e760 *)(sub_144f83270(v1, this->f0x8_64)));
     }
     if (a2 != NULL) {

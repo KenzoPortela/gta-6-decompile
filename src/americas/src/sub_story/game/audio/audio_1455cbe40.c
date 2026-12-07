@@ -20,7 +20,7 @@ void *sub_1455cbe40(struct s_1455cbe40_0 *a1)
         v6 = (v5 >> 22) + v3;
         a1->f0x8_32 = v6;
         a1->f0xc_32 = a1->f0xc_32 + 1;
-        if (((uint8_t)~*(uint32_u *)v4 & 7) != 0) {
+        if (__builtin_expect(!!(((uint8_t)~*(uint32_u *)v4 & 7) != 0), 1)) {
             return v4;
         }
         v2 = v6;

@@ -5,7 +5,7 @@
 
 void *sub_140c300b0(uint32_t a1, struct s_140c300b0_1 *a2)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = a1 - 1;
     if (v1 >= 5) {

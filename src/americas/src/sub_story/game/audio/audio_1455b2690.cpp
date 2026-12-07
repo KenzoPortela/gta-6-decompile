@@ -18,7 +18,7 @@ uint64_t class_1462fd480::vf47()
     v2 = (struct s_1455b2690_33 *)v1->f0x10_64;
     v3 = (void *)v1->f0x38_64;
     v4 = v1->f0x47_8;
-    if (v3 == NULL || v4 < 0) {
+    if (__builtin_expect(!!(v3 == NULL || v4 < 0), 0)) {
         v5 = (void *)(v4 < 0 ? (uint64_t)&v1->f0x38_64 : (v3 != NULL ? (uint64_t)v3 : (uint64_t)&g_14678d1bb));
         v6 = *(uint64_u *)(v2->f0x0_64 + 384);
         if (v6 == (uint64_t)class_1462fc810__vf48) {

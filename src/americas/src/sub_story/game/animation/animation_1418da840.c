@@ -8,7 +8,7 @@ int32_t sub_1418da840(uint32_t a1)
     struct s_1418da840_32 *v2;
 
     v1 = *(uint32_u *)&g_147ed0cb0;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return 0;
     }
     v2 = *(ptr_u *)(*(uint64_u *)&g_147ed0ca8 + ((uint64_t)(a1 % v1) << 3));

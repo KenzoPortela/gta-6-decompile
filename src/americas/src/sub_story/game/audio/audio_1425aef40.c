@@ -7,7 +7,7 @@ int32_t sub_1425aef40(uint32_t a1, uint32_t a2, void *a3)
     uint32_t v1, v3;
     int32_t v2, v4;
 
-    if ((int32_t)a1 < 65) {
+    if (__builtin_expect(!!((int32_t)a1 < 65), 1)) {
         v1 = *(uint32_u *)a3;
         v2 = (int32_t)((uint32_t)sub_1425aefa0(a1, v1) + a2) % (int32_t)a1;
         if (v2 != 0) {

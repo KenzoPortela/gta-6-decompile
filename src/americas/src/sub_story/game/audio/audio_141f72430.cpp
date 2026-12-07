@@ -8,11 +8,11 @@ int32_t class_1461da3a0::vf7()
 {
     void *v1;
 
-    if ((*(uint8_t *)(this->f0xa8_64 + 32) & 2) != 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(this->f0xa8_64 + 32) & 2) != 0), 0)) {
         return 1;
     }
     v1 = (void *)this->f0x70_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 2;
     }
     return sub_1401276e0(((struct class_146627d10 *)(((char *)(v1)) + 16)));

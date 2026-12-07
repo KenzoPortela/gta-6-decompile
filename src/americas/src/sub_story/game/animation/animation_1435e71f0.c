@@ -29,12 +29,12 @@ void sub_1435e71f0(struct s_1435e7250_0 *a1, struct s_1435e7250_1 *a2, uint32_t 
 
 void sub_1435e7250(struct s_1435e7250_0 *a1, struct s_1435e7250_1 *a2, uint8_t a3, uint8_t a4)
 {
-    uint32_t v1, v3, v4, v5, v6, v7, v8, v11, v12, v15, v16, v17, v18, v24;
+    int32_t v1, v3, v4, v5, v6, v7, v8, v11, v12, v15, v16, v17, v18, v24;
     uint8_t v2, v21;
     void *v9, *v13, *v19, *v20, *v22, *v23;
     uint128_t v10, v14;
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 1)) {
         sub_1455db994();
         v1 = (uint32_t)1 << (a4 & 0x1f);
         v2 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);

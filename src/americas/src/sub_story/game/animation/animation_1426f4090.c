@@ -9,7 +9,7 @@ int32_t sub_1426f4090(struct s_1426f4090_0 *a1, struct s_1426f4090_1 *a2, uint32
     if (a2 == NULL) {
         return 1;
     }
-    if (a3 != 36) {
+    if (__builtin_expect(!!(a3 != 36), 0)) {
         return 2;
     }
     a2->f0x20_32 = a1->f0xc0_32;

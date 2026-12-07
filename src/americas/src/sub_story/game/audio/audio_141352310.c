@@ -40,7 +40,7 @@ void sub_141352310(struct s_141352310_0 *a1, struct s_1413524b0_1 *a2)
         sub_1413524b0(a1, a2, v3, (uint32_t)v5, v1);
         v6 = a1->f0x50_64;
         if (v6 == 0) goto continue_b5;
-        if (((uint8_t (*)(FD_ANYARGS))((fn_t)v6))(v4)   != 0) {
+        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))((fn_t)v6))(v4)   != 0), 0)) {
             sub_14550f720(local_c8, "@lookup64:%u", v4);
             v7 = sub_144fc21d0(local_c8, 0);
             sub_141352790(a1, a2, v3, (uint32_t)v7, v2);
@@ -55,10 +55,10 @@ void sub_141352310(struct s_141352310_0 *a1, struct s_1413524b0_1 *a2)
 
 int32_t sub_141352410(int32_t a1)
 {
-    uint32_t v1;
+    int32_t v1;
 
-    if (a1 > 50) {
-        if (a1 > 195) {
+    if (__builtin_expect(!!(a1 > 50), 0)) {
+        if (__builtin_expect(!!(a1 > 195), 0)) {
             if (a1 > 229) {
                 if (a1 != 230 && a1 != 321) {
                     return 0;
@@ -74,7 +74,7 @@ int32_t sub_141352410(int32_t a1)
             return 0;
         }
     } else if (a1 > 13) {
-        if (a1 > 21) {
+        if (__builtin_expect(!!(a1 > 21), 0)) {
             if (a1 != 22 && a1 != 49) {
                 return 0;
             }
@@ -113,7 +113,7 @@ void sub_1413524b0(struct s_1413524b0_0 *a1, struct s_1413524b0_1 *a2, uint32_t 
     v1 = (struct s_1413524b0_32 *)a5;
     v2 = v1->f0x0_32;
     v3 = sub_145752af0(v2, v1->f0x8_64, a3);
-    if (a4 == 0) {
+    if (__builtin_expect(!!(a4 == 0), 1)) {
         return;
     }
     if ((uint32_t)v3 != -1) {
@@ -138,11 +138,11 @@ void sub_1413524b0(struct s_1413524b0_0 *a1, struct s_1413524b0_1 *a2, uint32_t 
     v14 = (uint8_t)v12 & 0x7f;
     v15 = v2;
     for (;;) {
-        if ((uint32_t)v15 == 0) {
+        if (__builtin_expect(!!((uint32_t)v15 == 0), 0)) {
             v16 = 0;
         } else {
-            v17 = (void *)v1->f0x8_64;
             v18 = v15 - 1;
+            v17 = (void *)v1->f0x8_64;
             v19 = v13 & v18;
             for (;;) {
                 v20 = v17 + (uint64_t)v19 * 272;
@@ -182,7 +182,7 @@ void sub_1413524b0(struct s_1413524b0_0 *a1, struct s_1413524b0_1 *a2, uint32_t 
                 v19 = (v19 + 1) & v18;
             }
             v31 = v1->f0x4_32;
-            if (v31 != (uint32_t)v15 * 1392 / 100) {
+            if (__builtin_expect(!!(v31 != (uint32_t)v15 * 1392 / 100), 1)) {
                 v32 = ctz32(v30);
                 *(uint8_t *)(v20 + v32) = v14;
                 v1->f0x4_32 = v1->f0x4_32 + 1;
@@ -253,12 +253,12 @@ void sub_141352790(struct s_141352790_0 *a1, struct s_141352790_1 *a2, uint32_t 
     local_5c = a3;
     v2 = 1;
     v3 = v1->f0x0_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = v3 - 1;
+        v8 = (void *)v1->f0x8_64;
         v5 = ((a3 >> 16) ^ a3) * 0x85ebca6b;
         v6 = ((v5 >> 13) ^ v5) * 0xc2b2ae35;
         v7 = (v6 >> 16) ^ v6;
-        v8 = (void *)v1->f0x8_64;
         v9 = (uint8_t)v7 & 0x7f;
         v10 = v7 >> 7;
         for (;;) {
@@ -289,7 +289,7 @@ break_b1:
     }
     if (v2 != 0) {
         v19 = (uint32_t)sub_144e7e380(a1->f0xd6_8, a4, a2);
-        if (v19 != -1) {
+        if (__builtin_expect(!!(v19 != -1), 0)) {
             v20 = *(uint32_u *)(a2->f0x28_64 + ((uint64_t)v19 << 3) + 4);
             v21 = a1->f0xd0_32;
             v22 = ((v21 == 3) | (v21 == 0)) != 0;
@@ -328,7 +328,7 @@ void sub_141352900(struct s_141352900_0 *a1, uint32_t a2)
         } while (v4 != v6);
     }
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;
@@ -343,11 +343,11 @@ void sub_141352900(struct s_141352900_0 *a1, uint32_t a2)
             if (sub_overflow_s8(0, *(uint8_t *)v11)) goto continue_b13;
             v12 = v9 + (v10 << 4);
             v13 = *(uint32_u *)v12;
+            v18 = (void *)a1->f0x8_64;
             v14 = a1->f0x0_32 - 1;
             v15 = ((v13 >> 16) ^ v13) * 0x85ebca6b;
             v16 = ((v15 >> 13) ^ v15) * 0xc2b2ae35;
             v17 = (v16 >> 16) ^ v16;
-            v18 = (void *)a1->f0x8_64;
             v19 = (v17 >> 7) & v14;
             for (;;) {
                 v20 = v18 + v19 * 272;

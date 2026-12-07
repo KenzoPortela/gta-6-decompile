@@ -34,7 +34,7 @@ uint64_t sub_144da1500(uint64_t a1)
 
 uint64_t sub_144da1510(uint64_t a1)
 {
-    if ((uint8_t)sub_144da1540(a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144da1540(a1) != 0), 0)) {
         return sub_144da1500(a1);
     }
     return 0;

@@ -13,7 +13,7 @@ int32_t class_146370a90::vf3(void *a2, struct s_140068800_2 *a3)
     bool v8;
 
     v1 = (struct s_140068800_32 *)a3->f0x10_64;
-    if (v1 == NULL || v1->f0x30_16 == 0) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x30_16 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = ((struct s_1400682f0_33 *)(((char *)((void *)v1)) + 32));

@@ -12,7 +12,7 @@ void sub_1455d4300(struct s_1455d4300_0 *a1, float a2)
     struct s_1455d4300_32 *v4;
 
     v1 = a1->f0x44_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)a1->f0x48_64;

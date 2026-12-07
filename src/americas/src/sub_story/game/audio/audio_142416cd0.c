@@ -13,7 +13,7 @@ uint64_t sub_142416cd0(void *a1, int32_t a2, void *a3)
         } else if (a2 == -916428453) {
             v1 = 8;
         } else {
-            if (a2 != 152436526) {
+            if (__builtin_expect(!!(a2 != 152436526), 1)) {
                 return 0;
             }
             v1 = 32;

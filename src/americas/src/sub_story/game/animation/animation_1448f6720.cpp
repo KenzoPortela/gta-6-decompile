@@ -27,7 +27,7 @@ void sub_1448f6750(struct class_146698670 *a1, uint32_t a2)
     struct s_141266040_0 *v1;
     uint32_t local_14;
 
-    if (a2 == 2) {
+    if (__builtin_expect(!!(a2 == 2), 0)) {
         v1 = (struct s_141266040_0 *)((struct class_146695010 *)(a1))->sub_14036ec40();
         local_14 = 0;
         sub_141266040(v1, 0x98f5fde0, &local_14);

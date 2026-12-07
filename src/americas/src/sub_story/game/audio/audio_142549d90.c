@@ -45,7 +45,7 @@
 
 uint64_t sub_142549d90(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_142549d90_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;
@@ -135,7 +135,7 @@ L_b14:
         a1->f0x20_32 = v16->f0x21c_32;
     }
     v17 = a3->f0x9c_32;
-    if ((uint8_t)sub_144e725b0(v17) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e725b0(v17) != 0), 0)) {
         v18 = 0x2c9c4e99;
         a1->f0x28_32 = v18;
         v19 = a3->f0x9c_32;
@@ -224,7 +224,7 @@ uint64_t sub_14254a020(struct s_14254a020_0 *a1, uint32_t a2, uint8_t a3)
         return (uint64_t)v2;
     }
     v3 = a1->f0x4_32;
-    if (v3 == 0x1ffff) {
+    if (__builtin_expect(!!(v3 == 0x1ffff), 0)) {
         return (uint64_t)v2;
     }
     v2 = *(ptr_u *)&g_14abb6918;
@@ -373,7 +373,7 @@ void sub_14254a2c0(struct s_14254a2c0_0 *a1, struct s_14254a2c0_1 *a2)
         }
     }
     v17 = sub_142549d90(v4);
-    if (v17 == 0) {
+    if (__builtin_expect(!!(v17 == 0), 0)) {
         v17 = sub_142549d90(0xd6ff6d61);
     }
     v18 = a1->f0x68_8;

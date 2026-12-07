@@ -14,7 +14,7 @@ void sub_1407d3570(struct class_1463d97e0 *a1)
     v1 = sub_140885d90();
     v2 = sub_1407d35d0();
     v3 = (void *)a1->f0x408_64;
-    if (((v3 != NULL) & (a1->f0x400_64 != 0)) == 1) {
+    if (__builtin_expect(!!(((v3 != NULL) & (a1->f0x400_64 != 0)) == 1), 0)) {
         v4 = *(uint8_t *)v3;
     } else {
         v4 = 0;

@@ -13,7 +13,7 @@ void *sub_1457c3de0(struct s_1417dc4c0_0 *a1, struct s_1417dc4c0_1 *a2)
     void *v1;
 
     v1 = (void *)sub_1457c3e10(a1, a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return sub_1417dc4c0(a1, a2);
     }
     return v1;
@@ -28,7 +28,7 @@ uint64_t sub_1457c3e10(struct s_1457c3e10_0 *a1, struct s_1457c3e10_1 *a2)
     bool v7;
 
     v1 = (struct s_1457c3e10_32 *)sub_144f93d60(a2->f0x24_32, a2->f0x28_64, 45);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (void *)a1->f0x1e8_64;
         v3 = (uint32_t)sub_1417dc430(a1->f0x1e0_32, v2, v1->f0x18_32);
         if (v3 != -1) {
@@ -64,7 +64,7 @@ int32_t sub_1457c3ee0(uint32_t a1, void *a2, uint32_t a3)
         v8 = a2 + (uint64_t)v7 * 912;
         v9 = *(uint128_t *)v8;
         v10 = movemask8x16(v_eq8x16(v9, v_shuffle8x16(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             v11 = v8 + 16;
             v12 = (uint16_t)v10;
             for (;;) {

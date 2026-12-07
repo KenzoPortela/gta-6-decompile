@@ -23,12 +23,12 @@
 int32_t sub_143b6fc10(struct s_143b6fc10_0 *a1)
 {
     uint64_t rdi;
-    uint64_t v1;
+    int64_t v1;
     void *v2;
     uint8_t local_138[24];
     uint8_t local_120[258];
 
-    if (a1->f0x18_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x18_8 != 0), 0)) {
         return 0;
     }
     if (a1->f0x8_64 != 0) {

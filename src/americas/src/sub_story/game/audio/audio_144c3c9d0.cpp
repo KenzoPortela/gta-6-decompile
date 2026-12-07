@@ -236,7 +236,7 @@ int32_t class_146709d20::sub_144c3cf00(struct class_1463cd830 *a2)
     if (((uint8_t (*)(FD_ANYARGS))this->vt->vf24)(this)   != 0) {
         v1 = 0;
     } else {
-        if (this->f0x98_8 == 0) {
+        if (__builtin_expect(!!(this->f0x98_8 == 0), 1)) {
             if ((uint8_t)this->sub_144c3cf70(a2) == 0) {
                 return 5;
             }
@@ -440,8 +440,8 @@ break_b15:
         }
         return v3 != 0 ? v3 : v26;
     }
-    v29 = a2 * 0x85ebca6b;
     v30 = (void *)a1->f0x58_64;
+    v29 = a2 * 0x85ebca6b;
     v31 = v28 - 1;
     v32 = ((v29 >> 13) ^ v29) * 0xc2b2ae35;
     v33 = (v32 >> 16) ^ v32;
@@ -579,8 +579,8 @@ break_b15:
         }
         return v3 != 0 ? v3 : v26;
     }
-    v29 = a2 * 0x85ebca6b;
     v30 = (void *)a1->f0x68_64;
+    v29 = a2 * 0x85ebca6b;
     v31 = v28 - 1;
     v32 = ((v29 >> 13) ^ v29) * 0xc2b2ae35;
     v33 = (v32 >> 16) ^ v32;

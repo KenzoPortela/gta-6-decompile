@@ -8,7 +8,7 @@
 
 void class_1461dee90::vf2(struct s_1400032a0_0 *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6)
 {
-    if (a2 == NULL || a3 == 0 || a2->f0x0_8 != 41) {
+    if (__builtin_expect(!!(a2 == NULL || a3 == 0 || a2->f0x0_8 != 41), 0)) {
         return;
     }
     this->f0xe0_64 = (uint64_t)a2;

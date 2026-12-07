@@ -39,7 +39,7 @@ void sub_144ad1390(void *a1, uint16_t a2, void *a3, void *a4, uint64_t a5, uint6
             v13 = *(uint16_u *)(v11 + 8);
             v14 = (float)(int32_t)(uint32_t)*(uint8_t *)(v2 + v12) * 0.003921569f;
             if (*(uint8_t *)(v11 + 36) != 1) {
-                if (v13 == 0) {
+                if (__builtin_expect(!!(v13 == 0), 1)) {
                     v15 = *(ptr_u *)(v11 + 24);
                     if (v15 == NULL) {
                         v16 = 0;
@@ -49,7 +49,7 @@ void sub_144ad1390(void *a1, uint16_t a2, void *a3, void *a4, uint64_t a5, uint6
                 } else {
                     v17 = *(ptr_u *)v11;
                     v16 = *(uint128_t *)((void *)v17 + ((uint64_t)(uint32_t)((uint64_t)v13 + 0xffffffff) << 5) + 16);
-                    if (v13 != 1) {
+                    if (__builtin_expect(!!(v13 != 1), 1)) {
                         v18 = v17->f0x20_32;
                         v19 = *(uint128_t *)&v17->f0x20_32;
                         v20 = *(uint128_t *)((void *)v17 + 48);
@@ -84,7 +84,7 @@ void sub_144ad1390(void *a1, uint16_t a2, void *a3, void *a4, uint64_t a5, uint6
             } else {
                 if (v13 == 0) {
                     v28 = *(ptr_u *)(v11 + 24);
-                    if (v28 == NULL) {
+                    if (__builtin_expect(!!(v28 == NULL), 0)) {
                         v6 = 0;
                     } else {
                         v6 = *(uint128_t *)v28;

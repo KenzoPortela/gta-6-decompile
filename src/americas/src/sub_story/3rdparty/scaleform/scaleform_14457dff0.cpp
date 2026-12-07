@@ -28,7 +28,7 @@ uint64_t class_146633740::vf7(void *a2, uint64_t a3, void *a4)
     VCALL(v3, 1)(v3, local_b8);
     v4 = (void *)this->f0x8_64;
     VCALL(v4, 5)(v4, local_c8);
-    if (this->f0x8_64 == this->f0x10_64) {
+    if (__builtin_expect(!!(this->f0x8_64 == this->f0x10_64), 0)) {
         v5 = this->f0x24_32;
         v6 = *(uint32_u *)&local_c8[4];
         v7 = this->f0x1c_32;
@@ -79,8 +79,8 @@ uint64_t class_146633740::vf7(void *a2, uint64_t a3, void *a4)
         *(uint32_u *)v11 = v16;
         return (uint64_t)v11;
     }
-    v25 = *(ptr_u *)a2;
     v26 = *(uint64_u *)a4;
+    v25 = *(ptr_u *)a2;
     v27 = (void *)VCALL(v25, 37)(v25);
     v28 = (void *)VCALL(v27, 18)(v27);
     *(ptr_u *)local_88 = v28;
@@ -90,7 +90,7 @@ uint64_t class_146633740::vf7(void *a2, uint64_t a3, void *a4)
     *(uint128_u *)&local_88[32] = 0;
     VCALL(v28, 1)(v28, local_88);
     v29 = *(uint32_u *)local_c8 - (this->f0x28_32 << 1);
-    if (v29 < 1) {
+    if (__builtin_expect(!!(v29 < 1), 0)) {
         v11 = (void *)(uint64_t)(uint32_t)v29;
         this->f0x40_64 = 0;
         return (uint64_t)v11;

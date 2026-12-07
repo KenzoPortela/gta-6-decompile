@@ -58,7 +58,7 @@ int8_t sub_144f21110(struct s_144f21110_0 *a1, uint64_t a2, uint32_t a3)
         return 0;
     }
     v1 = (struct s_144f21110_34 *)sub_144f212b0(*(uint64_u *)(*(uint64_u *)&g_14ab56e30 + 64), a3);
-    if (v1 == NULL || v1->f0x142_8 != 1) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x142_8 != 1), 1)) {
         return 0;
     }
     v2 = v1->f0x28_64;

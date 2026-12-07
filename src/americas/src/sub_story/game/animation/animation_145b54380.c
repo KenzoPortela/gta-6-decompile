@@ -24,7 +24,7 @@ void sub_145b54380(struct s_145b54380_0 *a1, struct s_145b54380_1 *a2)
     }
     VCALL(a2, 21)(a2, local_68);
     v3 = (void *)a1 + 64;
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)v3, *(uint128_u *)local_68)) & 7) == 0 && (~(uint8_t)movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)((void *)a1 + 80), *(uint128_u *)&local_68[16])) & 7) == 0 && (~(uint8_t)movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)((void *)a1 + 96), *(uint128_u *)&local_68[32])) & 7) == 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)v3, *(uint128_u *)local_68)) & 7) == 0 && (~(uint8_t)movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)((void *)a1 + 80), *(uint128_u *)&local_68[16])) & 7) == 0 && (~(uint8_t)movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)((void *)a1 + 96), *(uint128_u *)&local_68[32])) & 7) == 0), 0)) {
         if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)((void *)a1 + 112), *(uint128_u *)&local_68[48])) & 7) == 0) goto L_b6;
     }
     v4 = *(v256_u *)local_68;

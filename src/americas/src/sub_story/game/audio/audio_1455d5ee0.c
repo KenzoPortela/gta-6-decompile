@@ -10,8 +10,8 @@ uint128_t sub_1455d5ee0(float a1, float a2, uint128_t a3, struct s_1455d5ee0_3 *
     uint32_t v2;
     float v7;
 
-    v1 = *(uint128_t *)a4;
     v2 = a4->f0x4_32;
+    v1 = *(uint128_t *)a4;
     *(uint128_t *)a4 = v_shuffle32x4(v1, 0x3f800000, 0, 4, 2, 3);
     if (a1 >= 1.0f || v2 == 0) {
         v3 = *(uint128_t *)&g_14a923100;

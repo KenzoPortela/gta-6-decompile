@@ -47,7 +47,7 @@ void sub_1457473f0(void *a1, uint8_t a2, struct s_14123ed60_1 *a3, void *a4, uin
 
     v1 = (void *)a5;
     v2 = (struct s_14123ed60_0 *)sub_145073c10();
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v3 = a1 + 32;
         sub_145747490(v2, v3);
         v4 = sub_140ea73f0(v3);
@@ -72,7 +72,7 @@ void sub_145747490(struct s_145747490_0 *a1, void *a2)
     uint128_t local_28;
 
     local_28 = *(uint128_t *)((void *)a1 + 2544);
-    if (a1->f0xa40_64 != 0) {
+    if (__builtin_expect(!!(a1->f0xa40_64 != 0), 0)) {
         if ((uint8_t)sub_140ea73f0(&local_28) != 0) {
             v1 = local_28;
             v2 = (void *)a1->f0xa40_64;

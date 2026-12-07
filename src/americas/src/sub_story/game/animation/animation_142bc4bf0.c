@@ -59,7 +59,7 @@ int32_t sub_142bc4c60(uint32_t a1)
         v4 = v2 + (uint64_t)v3 * 12;
         if (*(uint32_u *)v4 == a1) break;
         v5 = *(uint32_u *)(v4 + 8);
-        if (v5 == -1) {
+        if (__builtin_expect(!!(v5 == -1), 1)) {
             return 0;
         }
         v3 = v5;

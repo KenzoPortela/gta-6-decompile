@@ -30,7 +30,7 @@ void *sub_142ba6a10(uint32_t a1, uint32_t a2)
         v13 = v2 + (uint64_t)v12 * 400;
         v14 = *(uint128_t *)v13;
         v15 = movemask8x16(v_eq8x16(v14, v_shuffle8x16(v10, v10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v15 != 0) {
+        if (__builtin_expect(!!(v15 != 0), 0)) {
             v16 = v13 + 16;
             v17 = (uint16_t)v15;
             for (;;) {

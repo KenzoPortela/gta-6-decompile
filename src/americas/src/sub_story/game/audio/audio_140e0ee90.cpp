@@ -49,14 +49,14 @@ int32_t class_14667d1e0::vf12(int32_t a2)
         v22 = ((char *)(v21)) + v16;
         v23 = *(uint128_t *)v22;
         v24 = ((char *)(v21)) + v18;
-        *(uint128_t *)v22 = *(uint128_t *)v24;
         *(uint128_t *)v24 = v23;
+        *(uint128_t *)v22 = *(uint128_t *)v24;
         v25 = (void *)this->f0x40_64;
         v26 = ((char *)(v25)) + v16;
         v27 = *(uint128_t *)v26;
         v28 = ((char *)(v25)) + v18;
-        *(uint128_t *)v26 = *(uint128_t *)v28;
         *(uint128_t *)v28 = v27;
+        *(uint128_t *)v26 = *(uint128_t *)v28;
         v29 = (void *)this->f0x50_64;
         v30 = ((char *)(v29)) + v16;
         v31 = *(uint128_t *)v30;
@@ -67,8 +67,8 @@ int32_t class_14667d1e0::vf12(int32_t a2)
         v34 = ((char *)(v33)) + (v4 << 5);
         *(v256_u *)local_78 = *(v256_u *)v34;
         v35 = ((char *)(v33)) + v2;
-        *(v256_u *)v34 = *(v256_u *)v35;
         *(v256_u *)v35 = *(v256_u *)local_78;
+        *(v256_u *)v34 = *(v256_u *)v35;
     }
     this->f0x10_16 = this->f0x10_16 - 1;
     this->f0x1c_32 = this->f0x1c_32 - 1;

@@ -22,7 +22,7 @@ void sub_1456e7c10(struct s_1456e7c10_0 *a1, uint16_t a2, uint16_t a3, uint16_t 
             v4 = ((uint8_t)v6 & 3) == 0 ? v6 : 0;
         }
     }
-    a1->f0x0_64 = v4 + (uint64_t)a2 * 20;
     a1->f0x8_32 = a3;
+    a1->f0x0_64 = v4 + (uint64_t)a2 * 20;
     return;
 }

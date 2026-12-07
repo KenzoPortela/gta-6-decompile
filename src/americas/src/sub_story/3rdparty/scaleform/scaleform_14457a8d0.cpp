@@ -36,8 +36,8 @@ uint64_t class_146633390::vf7(void *a2, uint64_t a3)
     }
     v11 = v9 < v8 ? v9 : v8;
     v12 = ~(v7 >> 31) & v7;
-    v13 = this->f0x20_32;
     v14 = v6 < v5 ? v6 : v5;
+    v13 = this->f0x20_32;
     v15 = *(uint8_t *)(this->f0x8_64 + 80) != 0 ? v13 : v13 | 0xff000000;
     if (v12 >= v14) {
         return (uint32_t)v10;

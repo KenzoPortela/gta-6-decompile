@@ -15,8 +15,8 @@ void sub_1457414d0(void *a1)
     uint8_t local_20[32];
 
     *(ptr_u *)local_20 = local_21;
-    *(ptr_u *)&local_20[8] = (void *)sub_14599de30;
     *(ptr_u *)&local_20[16] = (void *)sub_140004380;
+    *(ptr_u *)&local_20[8] = (void *)sub_14599de30;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
     sub_145741510(a1, local_20);
     return;
@@ -39,7 +39,7 @@ void sub_145741510(void *a1, uint64_t a2)
 void sub_145741550(void *a1, struct s_145741550_1 *a2)
 {
     struct s_145741550_32 *v1;
-    int32_t v2, v3, v5;
+    uint32_t v2, v3, v5;
     uint64_t v4, v9, v10, v11;
     uint32_t v6;
     void *v7, *v8;

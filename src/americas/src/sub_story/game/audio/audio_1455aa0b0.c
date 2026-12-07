@@ -22,8 +22,8 @@ uint64_t sub_1455aa0b0(uint8_t a1)
         v3 = 0;
         return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
     }
-    v5 = (void *)v1->f0x28_64;
     v6 = v1->f0x30_32;
+    v5 = (void *)v1->f0x28_64;
     v7 = (uint64_t)v4 + ((uint32_t)((uint64_t)a1 * 3) << 4) + 660;
     v8 = 0;
     v3 = 0;

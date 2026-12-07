@@ -8,7 +8,7 @@ void sub_1457bd8c0(struct s_1457bd8c0_0 *a1, uint32_t a2)
     uint16_t v1;
     uint32_t v2;
 
-    if ((a1->f0xd0_32 & 0x1fc0000) == 0x100000) {
+    if (__builtin_expect(!!((a1->f0xd0_32 & 0x1fc0000) == 0x100000), 0)) {
         if (a1->f0x3cc_32 == a2) {
             return;
         }

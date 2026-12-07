@@ -158,7 +158,7 @@ void class_146708740::vf5()
 {
     uint64_t v1;
 
-    if (this->f0x8_64 == 0) {
+    if (__builtin_expect(!!(this->f0x8_64 == 0), 0)) {
         v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146dd8730)))));
         this->vt->vf1(this, v1, 1); return;
     }
@@ -234,8 +234,8 @@ int32_t class_146708740::vf14()
             if (v7 == 5) {
                 return 5;
             }
-            v5 = this->f0x9c_32;
             v4 = v4 & (v7 == 0);
+            v5 = this->f0x9c_32;
         continue_b5:
             v3 = v3 + 1;
         } while (v3 < v5);
@@ -265,8 +265,8 @@ int32_t class_146708740::vf15()
             if (v7 == 5) {
                 return 5;
             }
-            v5 = this->f0x9c_32;
             v4 = v4 & (v7 == 0);
+            v5 = this->f0x9c_32;
         continue_b5:
             v3 = v3 + 1;
         } while (v3 < v5);

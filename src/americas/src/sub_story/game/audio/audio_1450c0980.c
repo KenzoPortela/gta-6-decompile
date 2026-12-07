@@ -53,7 +53,7 @@ uint128_t sub_1450c0a50(struct s_1450c0a50_0 *a1, float a2)
     }
     v3 = a1->f0x8_16;
     v4 = (void *)a1->f0x0_64;
-    if (v3 < 2) {
+    if (__builtin_expect(!!(v3 < 2), 0)) {
         v5 = 1;
     } else {
         v5 = 1;

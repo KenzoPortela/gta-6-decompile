@@ -9,7 +9,7 @@ uint64_t sub_1431b8dc0(void)
     uint64_t v2;
 
     v1 = *(uint32_u *)&g_14800a308;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = v1;
     } else {
         v3 = v1 - 1;

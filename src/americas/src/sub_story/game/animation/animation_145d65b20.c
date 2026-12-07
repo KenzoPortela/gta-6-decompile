@@ -9,8 +9,8 @@ void sub_145d65b20(uint64_t a1, struct class_146479640 *a2)
     if (a2 == NULL) {
         return;
     }
-    a2->f0x8_32 = 0;
     a2->vt = (void *)&g_146479640;
+    a2->f0x8_32 = 0;
     sub_1457429e0((void *)a2 + 16);
     sub_1457429e0((void *)a2 + 28); return;
 }

@@ -5,7 +5,7 @@
 
 uint64_t class_1465f51a0::sub_1443a69c0(uint64_t a2)
 {
-    int32_t v1, v3;
+    uint32_t v1, v3;
     void *v2;
     uint64_t v4, v5, v6;
 
@@ -22,7 +22,7 @@ uint64_t class_1465f51a0::sub_1443a69c0(uint64_t a2)
     v5 = 0xffffffffffffffff;
     while (v5 - v4 != -1) {
         v6 = v5 + 1;
-        if (*(uint64_u *)(((char *)((void *)this)) + (v5 << 3) + 56) > a2) {
+        if (__builtin_expect(!!(*(uint64_u *)(((char *)((void *)this)) + (v5 << 3) + 56) > a2), 1)) {
             v4 = (uint32_t)v6;
             break;
         }

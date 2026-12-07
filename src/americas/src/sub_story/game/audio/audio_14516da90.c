@@ -23,7 +23,7 @@ int8_t sub_14516da90(struct s_14516da90_0 *a1, uint8_t a2, uint32_t a3, void *a4
         v2 = a1->f0x138_32;
     }
     v3 = 1;
-    if ((v2 & 1) != 0) {
+    if (__builtin_expect(!!((v2 & 1) != 0), 1)) {
         return v3;
     }
     if (a1->f0xd4_8 != 0) {

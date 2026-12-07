@@ -74,8 +74,8 @@ void sub_1424294b0(struct s_1424294b0_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
                 v17 = (void *)a1 + 0x6d30;
                 if (v4 < 0) {
                     v18 = a1->f0x6d2c_32;
-                    v19 = v17 + (uint64_t)v18 * 24;
                     a1->f0x6d2c_32 = v18 + 1;
+                    v19 = v17 + (uint64_t)v18 * 24;
                     *(uint128_u *)v19 = 0;
                     *(uint64_u *)&v19->f0x10_32 = 0;
                 } else {

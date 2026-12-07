@@ -15,7 +15,7 @@ void class_14669b8d0::sub_141c53e30(struct s_141c53e30_1 *a2)
     *(uint128_t *)(((char *)((void *)this)) + 16) = *(uint128_t *)v1;
     v2 = (struct s_141c53e30_33 *)v1->f0x10_64;
     v3 = (struct s_141c53e30_33 *)this->f0x20_64;
-    if (v3 != v2) {
+    if (__builtin_expect(!!(v3 != v2), 0)) {
         if (v2 != NULL) {
             v4 = atomic_add32((uint64_t)&v2->f0x10_32, 1);
             v3 = (struct s_141c53e30_33 *)this->f0x20_64;

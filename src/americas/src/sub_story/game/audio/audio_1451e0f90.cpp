@@ -17,7 +17,7 @@ int8_t class_1465f8d40::vf14(uint32_t a2, void *a3, uint128_t a4)
     struct class_1465f8d40 *self = this;
     uint128_t xmm1;
     uint64_t r10;
-    int32_t v1, v35, v42, v56;
+    uint32_t v1, v35, v42, v56;
     void *v2, *v4, *v11, *v12, *v13, *v19, *v20, *v21, *v23, *v27, *v28, *v43, *v49, *v50;
     uint32_t v3, v8, v24, v29, v30, v31, v32, v33, v34, v41, v44, v53;
     uint64_t v5, v7, v9, v16, v18, v22, v25, v47, v54, v55, v57;
@@ -66,7 +66,7 @@ int8_t class_1465f8d40::vf14(uint32_t a2, void *a3, uint128_t a4)
         v16 = sub_144ddab50(((struct class_1465f7e20 *)(v13)), a2, ((struct s_144ddab50_2 *)(local_98)));
         v17 = *(uint16_u *)v9;
         v18 = self->f0x7e_8;
-        if ((uint8_t)v16 == 0) {
+        if (__builtin_expect(!!((uint8_t)v16 == 0), 0)) {
             if (v17 == 0xffff) {
                 r10 = __clobbered_r10;
                 xmm1 = __clobbered_xmm1;
@@ -104,7 +104,7 @@ int8_t class_1465f8d40::vf14(uint32_t a2, void *a3, uint128_t a4)
     continue_b6:
         v7 = v7 + 1;
     } while (v7 != 16);
-    if ((self->f0x202_8 & 1) != 0) {
+    if (__builtin_expect(!!((self->f0x202_8 & 1) != 0), 0)) {
         v23 = *(ptr_u *)&g_14ab73aa0;
         v24 = *(uint32_u *)&g_14ab73a88;
         v25 = 112;
@@ -145,7 +145,7 @@ int8_t class_1465f8d40::vf14(uint32_t a2, void *a3, uint128_t a4)
         v39 = v38;
         if (v38 != 0) {
             v40 = self->f0x202_8;
-            if ((v40 & 2) != 0) {
+            if (__builtin_expect(!!((v40 & 2) != 0), 0)) {
                 v41 = self->f0x1a8_32 + 2;
                 if (v41 < 3) break;
                 if ((((v40 & 4) == 0) & v37) == 0) break;
@@ -156,7 +156,7 @@ int8_t class_1465f8d40::vf14(uint32_t a2, void *a3, uint128_t a4)
         if ((((v36 & 0x10) == 0) & v37) != 1) break;
     L_b31:
         if (v34 >= v3) {
-            if (v35 != -1) {
+            if (__builtin_expect(!!(v35 != -1), 0)) {
                 v42 = v35 - 1;
                 self->f0x1a0_32 = v42;
                 v43 = (void *)self->f0x1b8_64;
@@ -283,10 +283,10 @@ uint32_t sub_1451e15b0(void *a1, uint16_t a2, uint32_t a3)
 void sub_1451e15d0(struct s_1451e15d0_0 *a1, uint64_t a2, void *a3)
 {
     void *rbp;
-    int32_t v1, v11;
+    uint32_t v1, v11;
     uint32_t v2, v5, v9, v10, v12, v13, v14, v15;
     uint64_t v3;
-    uint16_t v4;
+    int16_t v4;
     void *v6;
     struct s_1451e15d0_32 *v7;
     uint8_t v8;

@@ -13,7 +13,7 @@ uint64_t sub_144ee2ed0(struct s_144ee2ed0_0 *a1)
     v1 = a1->f0xb8_8;
     v2 = a1->f0x78_32;
     v3 = (void *)a1->f0x80_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v4 = 0;
     } else {
         v5 = v3;
@@ -28,7 +28,7 @@ uint64_t sub_144ee2ed0(struct s_144ee2ed0_0 *a1)
     }
     v6 = v1 & 0x20;
     v7 = v6 >> 5;
-    if ((uint32_t)v4 == v2) {
+    if (__builtin_expect(!!((uint32_t)v4 == v2), 1)) {
         return v7;
     }
     if (v6 != 0) {

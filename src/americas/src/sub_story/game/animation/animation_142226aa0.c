@@ -12,7 +12,7 @@ void sub_142226aa0(struct s_142226aa0_0 *a1)
 
     v1 = a1->f0x18_32;
     v2 = (void *)a1 + 36;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 0)) {
         v3 = 0xffffffff;
         v4 = v2;
     } else {

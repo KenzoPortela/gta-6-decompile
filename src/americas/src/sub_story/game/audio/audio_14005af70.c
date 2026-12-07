@@ -6,14 +6,14 @@
 int32_t sub_14005af70(void *a1, uint32_t a2, uint16_t a3)
 {
     uint64_t v1, v3, v4, v6, v7, v9, v11, v12, v15, v17;
-    uint32_t v2, v13, v14, v16, v18;
+    int32_t v2, v13, v14, v16, v18;
     void *v5, *v10;
     bool v8;
 
     v1 = *(uint64_u *)&g_149e47720;
     v2 = *(uint32_u *)&g_149e4772c;
     v3 = *(uint64_u *)&g_149e47718;
-    if ((~v3 & 0xffff00000000) != 0) {
+    if (__builtin_expect(!!((~v3 & 0xffff00000000) != 0), 0)) {
         for (;;) {
             v4 = (uint16_t)(v3 >> 32) * v2;
             v5 = (void *)(v1 + v4);

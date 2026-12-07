@@ -10,7 +10,7 @@ void sub_1449118c0(struct s_1449118c0_0 *a1, uint8_t a2)
     if (a2 == 0) {
         v1 = 4;
     } else {
-        if (a1->f0x58_32 != 4) {
+        if (__builtin_expect(!!(a1->f0x58_32 != 4), 1)) {
             return;
         }
         v1 = 0;

@@ -11,7 +11,7 @@ int8_t sub_1450264d0(void *a1)
 
     v1 = *(uint128_t *)a1;
     v2 = ~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, 0));
-    if ((v2 & 7) != 0) {
+    if (__builtin_expect(!!((v2 & 7) != 0), 0)) {
         v3 = a1 + 32;
         v4 = *(uint128_t *)v3;
         v5 = a1 + 16;

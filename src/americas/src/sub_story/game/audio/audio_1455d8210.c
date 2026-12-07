@@ -8,7 +8,7 @@ void sub_1455d8210(void *a1, struct s_1455d8210_1 *a2, float a3)
     void *v1;
 
     v1 = *(ptr_u *)((void *)a2 + ((uint64_t)((uint32_t)f32_to_i64_trunc(a3) % a2->f0x80_32) << 3));
-    if (v1 != a1) {
+    if (__builtin_expect(!!(v1 != a1), 0)) {
         memcpy(a1, v1, 1024); return;
     }
     return;

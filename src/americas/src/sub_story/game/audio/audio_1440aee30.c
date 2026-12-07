@@ -5,7 +5,7 @@
 int32_t sub_1440aee30(int32_t a1, int32_t a2, void *a3, void *a4)
 {
     uint64_t v1;
-    int16_t v2, v3;
+    uint16_t v2, v3;
     void *v4;
 
     v1 = a1;
@@ -33,10 +33,10 @@ float sub_1440aee70(uint64_t a1, uint64_t a2, void *a3, void *a4)
     uint32_t v7, v28;
     float v8, v15, v16, v17, v19, v26, v27, v29, v36, v37, v38, v45, v46;
     int32_t v9, v18;
-    int16_t v11, v21, v32, v41;
+    uint16_t v11, v21, v32, v41;
     uint128_t v12, v13, v14, v22, v23, v24, v25, v31, v33, v34, v35, v40, v42, v43, v44;
 
-    if ((uint32_t)a1 == (uint32_t)a2) {
+    if (__builtin_expect(!!((uint32_t)a1 == (uint32_t)a2), 1)) {
         return 0.0f;
     }
     v1 = a3 + (int64_t)(int32_t)a2 * 80;

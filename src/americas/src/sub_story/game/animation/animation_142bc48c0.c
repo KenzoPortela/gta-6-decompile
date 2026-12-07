@@ -10,7 +10,7 @@ int8_t sub_142bc48c0(void *a1)
     bool v8;
     uint64_t v10;
 
-    if (*(uint32_u *)&g_147bdf01c == *(uint32_u *)&g_147bdf020) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_147bdf01c == *(uint32_u *)&g_147bdf020), 0)) {
         v1 = 0;
     } else {
         do {

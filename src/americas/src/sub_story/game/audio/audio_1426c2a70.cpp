@@ -40,7 +40,7 @@
 struct class_1467149b0 *sub_1426c2a70(struct class_1467149b0 *a1, uint32_t a2)
 {
     struct s_1426c2a70_32 *v1;
-    uint32_t v2, v6;
+    int32_t v2, v6;
     uint64_t v3, v5, v7;
     uint8_t v4;
     bool v8;

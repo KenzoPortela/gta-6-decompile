@@ -13,7 +13,7 @@ void sub_1455c0040(struct s_1455c0040_0 *a1)
     void *v6;
     uint64_t v7, v8;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = a1->f0x30_8;

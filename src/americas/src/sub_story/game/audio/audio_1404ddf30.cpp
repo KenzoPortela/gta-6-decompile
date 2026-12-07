@@ -117,7 +117,7 @@ int8_t sub_1404de120(struct s_1404de120_0 *a1)
         v5 = ((fn_t)*(uint64_u *)(((char *)(v3)) + 8))(a1, v4);
         return *(uint8_t *)(((uint8_t)v5 != 0 ? (uint64_t)a1 : 0) + 440);
     }
-    if (v1 == 2048) {
+    if (__builtin_expect(!!(v1 == 2048), 1)) {
         v6 = VCALL(a1, 1)(a1, 0x5cc656a9);
         return *(uint8_t *)(((uint8_t)v6 != 0 ? (uint64_t)a1 : 0) + 442);
     }

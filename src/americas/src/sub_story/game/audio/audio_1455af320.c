@@ -5,7 +5,7 @@
 
 void sub_1455af320(struct s_1455af320_0 *a1, uint32_t a2, uint32_t a3)
 {
-    uint32_t v1, v3;
+    int32_t v1, v3;
     uint64_t v2, v5;
     bool v4;
     void *v6;

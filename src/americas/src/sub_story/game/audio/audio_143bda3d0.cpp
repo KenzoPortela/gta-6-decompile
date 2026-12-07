@@ -47,7 +47,7 @@ void *sub_143bda400(struct s_141b4d0a0_1 *a1, struct s_143bda400_1 *a2)
     v3 = (struct s_143bda400_32 *)sub_1451041c0(v1, v2);
     v4 = v3 == NULL;
     if (v4) {
-        if (v1 == 2) {
+        if (__builtin_expect(!!(v1 == 2), 0)) {
             v5 = (struct s_143bda400_32 *)sub_144eae8c0(v2);
             if (v5 != NULL) goto L_b2;
             sub_14052a0c0(((struct class_1465a8b10 *)(*(uint64_u *)&g_14ab56e30)), a2, a2->f0xc0_16, 0x3000e, 1, 1, 1, 1, 5);
@@ -75,8 +75,8 @@ L_b2:
         v11 = v5->f0x6c_32;
         *(uint64_u *)local_58 = v7;
         *(ptr_u *)&local_58[8] = a2;
-        *(ptr_u *)&local_58[16] = v5;
         *(uint32_u *)&local_58[24] = v11 - 1;
+        *(ptr_u *)&local_58[16] = v5;
         *(uint16_u *)&local_58[28] = 1;
         *(uint64_u *)&local_58[32] = 0;
         sub_1451d82a0(((struct s_1400854e0_0 *)(local_70)), ((struct s_1404b37b0_1 *)(local_58)));

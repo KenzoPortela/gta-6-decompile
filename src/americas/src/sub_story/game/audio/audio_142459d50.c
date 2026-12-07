@@ -79,7 +79,7 @@ int32_t sub_142459e10(struct s_142459e10_0 *a1, struct s_142459e10_1 *a2)
         sub_1451a7560(local_c0, local_90);
         v3 = a2->f0x130_32;
         if (v3 == 0) {
-            if (*(uint32_u *)&local_c0[44] != popcnt32(*(uint32_u *)&local_c0[36]) + popcnt32(*(uint32_u *)&local_c0[32]) + (popcnt32(*(uint32_u *)&local_c0[28]) + popcnt32(*(uint32_u *)&local_c0[24]))) {
+            if (__builtin_expect(!!(*(uint32_u *)&local_c0[44] != popcnt32(*(uint32_u *)&local_c0[36]) + popcnt32(*(uint32_u *)&local_c0[32]) + (popcnt32(*(uint32_u *)&local_c0[28]) + popcnt32(*(uint32_u *)&local_c0[24]))), 1)) {
                 v4 = as_f64(a2->f0x48_64);
                 v5 = as_f64(a2->f0x50_64);
                 v6 = (struct s_142459e10_32 *)a1->f0xd0_64;
@@ -108,17 +108,17 @@ int32_t sub_142459e10(struct s_142459e10_0 *a1, struct s_142459e10_1 *a2)
                         if (a2->f0x120_8 == 0) {
                             if ((uint8_t)sub_14245a120(*(uint64_u *)(local_c8 + 136), *(uint32_u *)&local_c0[40] ^ (uint32_t)v10) != 0) goto continue_b25;
                         }
-                        if (v11 != v12) {
+                        if (__builtin_expect(!!(v11 != v12), 0)) {
                             v15 = v12;
                             v16 = (void *)local_d0;
                         } else {
                             v15 = (v12 < 2 ? 1 : v12 >> 1) + v12;
                             v16 = (void *)sub_144d9c140(4, v15 << 2);
                             v17 = (void *)local_d0;
-                            if (v12 != 0) {
+                            if (__builtin_expect(!!(v12 != 0), 1)) {
                                 memcpy(v16, v17, (uint64_t)v12 << 2);
                             }
-                            if (v17 != NULL) {
+                            if (__builtin_expect(!!(v17 != NULL), 0)) {
                                 sub_144d9c130(v17);
                             }
                         }
@@ -189,7 +189,7 @@ int8_t sub_14245a120(void *a1, uint32_t a2)
     v2 = *(uint32_u *)(a1 + 296);
     v3 = *(uint32_u *)(a1 + 288);
     v4 = v2 >= v3 ? v3 : 0;
-    if (*(uint32_u *)(a1 + ((uint64_t)(v2 - v4) << 2) + 304) == a2) {
+    if (__builtin_expect(!!(*(uint32_u *)(a1 + ((uint64_t)(v2 - v4) << 2) + 304) == a2), 0)) {
         v5 = 1;
     } else {
         v6 = v2 + 1;
@@ -212,7 +212,7 @@ int8_t sub_14245a120(void *a1, uint32_t a2)
 void sub_14245a1a0(struct s_14245a1a0_0 *a1, void *a2, struct s_14245a1a0_2 *a3, struct s_14245a1a0_3 *a4)
 {
     uint32_t v1, v6, v15;
-    int32_t v2, v3;
+    uint32_t v2, v3;
     struct s_14245a1a0_32 *v4;
     struct s_14245a1a0_33 *v5;
     struct s_1418d1880_0 *v7;

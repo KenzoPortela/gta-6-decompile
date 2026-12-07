@@ -13,7 +13,7 @@ void sub_14116b500(struct s_14116b500_0 *a1, uint64_t a2)
     struct s_14116b500_32 *v12;
 
     v1 = a1->f0x10_32;
-    if (v1 != 0x1ffff) {
+    if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
         v2 = *(ptr_u *)&g_14abb6918;
         v3 = v1 & 0xfffe0000;
         v4 = v1 & 0x1ffff;
@@ -33,7 +33,7 @@ void sub_14116b500(struct s_14116b500_0 *a1, uint64_t a2)
     if (v10 == a2) {
         return;
     }
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v11 = 0x1ffff;
     } else {
         v12 = *(ptr_u *)&g_14abb6918;

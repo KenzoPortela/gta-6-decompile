@@ -33,7 +33,7 @@ uint64_t sub_1419a8fd0(struct s_1419a8fd0_0 *a1)
     } while ((int64_t)v4 > 0);
     if ((uint64_t)v5 != (uint64_t)v2 + ((uint32_t)v1 << 4) && v5->f0x0_32 == v3) {
         v9 = (struct s_1419a8fd0_33 *)v5->f0x8_64;
-        if (v9 != NULL) {
+        if (__builtin_expect(!!(v9 != NULL), 0)) {
             v10 = sub_1452fec90(v9->f0x48_32);
             if ((uint8_t)v10 != 0) {
                 return (v10 & 0xffffffffffffff00) | 1;
@@ -45,7 +45,7 @@ uint64_t sub_1419a8fd0(struct s_1419a8fd0_0 *a1)
 
 uint64_t sub_1419a9070(struct s_1419a9070_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = ~a1->f0x3c_32 | (a1->f0x44_32 | a1->f0x40_32);
     return ((uint64_t)v1 & 0xffffffffffffff00) | (uint8_t)(v1 != 0);

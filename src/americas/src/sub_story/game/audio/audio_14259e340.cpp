@@ -196,7 +196,7 @@ void sub_14259e560(void)
     uint16_t v1;
 
     v1 = *(uint16_u *)&g_14764b5a0;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_145ad0110(((void *)(*(uint64_u *)&g_14764b590)), v1); return;
     }
     return;
@@ -686,7 +686,7 @@ void sub_14259ed20(struct s_14259ed20_0 *a1)
     uint64_t v17, v21, v25, v31, v33, v36, v56, v57, v62, v64, v67, v68, v70, v71, v74, v75, v76, v80,
         v81, v82, v86, v87, v88, v89;
     bool v19;
-    int32_t v23, v28, v29, v73, v85;
+    uint32_t v23, v28, v29, v73, v85;
     v256_t v30, v34, v35, v37;
     uint32_t local_74;
     uint64_t local_70;
@@ -696,7 +696,7 @@ void sub_14259ed20(struct s_14259ed20_0 *a1)
     if (a1->f0x8_32 != 0) {
         sub_140004b40(((struct s_140004b40_0 *)(&g_14764b4a0)));
         v1 = *(uint32_u *)&g_14764b4c0;
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             v2 = a1->f0x8_32;
             v3 = *(ptr_u *)&g_14764b4c8;
             v4 = v1 - 1;
@@ -724,7 +724,7 @@ void sub_14259ed20(struct s_14259ed20_0 *a1)
                         if (v19) goto break_b23;
                         v22 = (void *)(v17 + 88);
                         v23 = *(uint32_u *)v22;
-                        if (v23 < 1) {
+                        if (__builtin_expect(!!(v23 < 1), 0)) {
                             v24 = v23;
                         } else {
                             v25 = (int64_t)v23 << 3;
@@ -742,7 +742,7 @@ void sub_14259ed20(struct s_14259ed20_0 *a1)
                             v28 = (uint32_t)(((uint64_t)v27 - v21) >> 3);
                             if (v28 == -1) goto break_b23;
                             v29 = v23 - 1;
-                            if (v29 > v28) {
+                            if (__builtin_expect(!!(v29 > v28), 0)) {
                                 v30 = concat256_128(__clobbered_ymm4h, __clobbered_xmm4);
                                 v31 = (uint32_t)v29 - (uint64_t)v28;
                                 v32 = (void *)(v21 + ((int64_t)v28 << 3) + 8);
@@ -802,7 +802,7 @@ void sub_14259ed20(struct s_14259ed20_0 *a1)
                                             v65 = ((char *)(v51)) + v57;
                                             while ((v66 = (*(uint32_u *)v63 >> 7) & v53, v54 - v66 + (v54 < v66 ? v49 : 0) > (v50 < v66 ? v49 : 0) + (v50 - v66))) {
                                                 v64 = v64 + 1;
-                                                if (v61 == v64) {
+                                                if (__builtin_expect(!!(v61 == v64), 0)) {
                                                     v62 = v61;
                                                     goto L_b54;
                                                 }

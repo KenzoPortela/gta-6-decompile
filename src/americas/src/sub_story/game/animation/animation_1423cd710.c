@@ -43,8 +43,8 @@ int16_t sub_1423cd710(struct s_1423cd710_0 *a1)
             v15 = 0xffff;
             for (;;) {
                 v16 = v14 + ((uint64_t)(uint16_t)v13 << 1);
-                v17 = *(uint16_u *)v16;
                 *(uint16_u *)v16 = v15;
+                v17 = *(uint16_u *)v16;
                 if (v17 != 0xffff) {
                     v15 = v13;
                     v13 = v17;

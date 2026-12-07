@@ -51,11 +51,11 @@ int32_t class_1461b1dd0::vf7(uint8_t a2)
     uint8_t local_48[33];
 
     v1 = ((int8_t (*)(FD_ANYARGS))sub_14059cd20)(this->f0x28_32, this->f0x30_64,   &v2);
-    if ((uint8_t)v1 == a2) {
+    if (__builtin_expect(!!((uint8_t)v1 == a2), 0)) {
         v3 = 0;
     } else {
         v4 = this->f0x28_32 & 0x8f;
-        if (v4 != 10) {
+        if (__builtin_expect(!!(v4 != 10), 0)) {
             v3 = ((uint64_t)v4 & 0xffffffffffffff00) | 1;
         } else {
             *(uint128_t *)local_48 = v_eq32x4(v2, v2);
@@ -77,7 +77,7 @@ void sub_1456c99f0(struct s_1456c99f0_0 *a1, void *a2)
     do {
         v2 = a1->f0x8_64;
         if (v2 == a1->f0x18_64 || (uint64_t)v1 != v2) goto continue_b7;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             v3 = a1->f0x10_64;
             if (((((uint8_t)v3 & 1) == 0) | (v3 < 2)) != 0) {
                 a1->f0x28_8 = a1->f0x28_8 & 0xfe;

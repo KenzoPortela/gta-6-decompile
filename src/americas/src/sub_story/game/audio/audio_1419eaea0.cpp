@@ -57,7 +57,7 @@ void sub_1419eaff0(struct class_14669f950 *a1, struct class_146699020 *a2)
     uint32_t v1, v2, v3, v4;
 
     a1->f0x30_32 = 0;
-    if (((uint32_t (*)(FD_ANYARGS))a2->vt->vf4)(a2, 0x52ca6204)   == -1) {
+    if (__builtin_expect(!!(((uint32_t (*)(FD_ANYARGS))a2->vt->vf4)(a2, 0x52ca6204)   == -1), 0)) {
         if (((uint32_t (*)(FD_ANYARGS))a2->vt->vf4)(a2, 0x9386b154)   != -1) {
             v1 = 0x9386b154;
             a1->f0x30_32 = v1;
@@ -70,7 +70,7 @@ void sub_1419eaff0(struct class_14669f950 *a1, struct class_146699020 *a2)
         a1->f0x30_32 = v3;
     }
     a1->f0x34_32 = 0;
-    if (((uint32_t (*)(FD_ANYARGS))a2->vt->vf4)(a2, 0x340061a6)   == -1) {
+    if (__builtin_expect(!!(((uint32_t (*)(FD_ANYARGS))a2->vt->vf4)(a2, 0x340061a6)   == -1), 0)) {
         if (((uint32_t (*)(FD_ANYARGS))a2->vt->vf4)(a2, 0xca135a19)   != -1) {
             v4 = 0xca135a19;
         } else {

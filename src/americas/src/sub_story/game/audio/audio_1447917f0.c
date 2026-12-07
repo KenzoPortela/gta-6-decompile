@@ -25,7 +25,7 @@ void sub_1447917f0(struct s_1447917f0_0 *a1)
     *(uint32_u *)&g_149e47718 = 0;
     *(uint16_u *)&g_149e4771c = 0;
     *(uint16_u *)&g_149e4771e = (uint16_t)(v1 >> 96);
-    if ((uint32_t)(v1 >> 96) >= 2) {
+    if (__builtin_expect(!!((uint32_t)(v1 >> 96) >= 2), 1)) {
         v3 = (rdx & 0xffffffffffff0000) | 2;
         v4 = 1;
         v5 = v2;

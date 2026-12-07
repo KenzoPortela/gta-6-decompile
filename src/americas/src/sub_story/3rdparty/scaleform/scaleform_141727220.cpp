@@ -33,13 +33,13 @@ uint64_t sub_141727220(struct s_140b21df0_0 *a1, struct s_141727220_1 *a2, uint6
     uint64_t local_28;
 
     local_28 = a3;
-    if ((uint8_t)sub_140b21e50(22, ((void *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(a2->f0x8_64 + 1776) + 464) + 8)))) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140b21e50(22, ((void *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(a2->f0x8_64 + 1776) + 464) + 8)))) == 0), 0)) {
         sub_140b21df0(a1, 0, 20, 1);
         v1 = NULL;
     } else {
         v1 = (struct s_141727220_35 *)sub_1417279c0(a2);
         sub_140b21df0(a1, ((struct class_14639cab0 *)(v1)), 20, 1);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 1)) {
             sub_145476200(&g_14abbede0, a1, a2, &local_28, a4, 0);
             v1->f0x58_8 = v1->f0x58_8 & 0xfe;
             VCALL(v1, 28)(v1);
@@ -57,7 +57,7 @@ int8_t class_146726fe0::vf28()
     void *v9;
     struct class_146726e60 *v10, *v13;
 
-    if (this->f0x60_64 == 0) {
+    if (__builtin_expect(!!(this->f0x60_64 == 0), 0)) {
         this->f0x60_64 = ((uint64_t)(sub_1452f95c0(((struct s_1400cb560_0 *)(this->f0x40_64)))));
     }
     v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14abbed78));
@@ -93,7 +93,7 @@ int8_t class_146726fe0::vf28()
             sub_141727400(((struct s_14014e5e0_33 *)(v10)), this->f0x6c_32);
             sub_141727420(((struct s_141727420_0 *)(v10)), this->f0x70_32);
             v13 = (struct class_146726e60 *)this->f0x50_64;
-            if (v13 != NULL) {
+            if (__builtin_expect(!!(v13 != NULL), 0)) {
                 v13->vt->vf0_deleting_dtor(v13, 1,   &v12);
             }
             this->f0x50_64 = (uint64_t)v10;

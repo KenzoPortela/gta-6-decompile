@@ -12,7 +12,7 @@ int32_t sub_1451a7920(uint32_t a1, uint32_t a2, struct s_1451a7920_2 *a3)
     uint64_t v2, v7, v8, v15, v16;
     uint32_t v3, v9, v11, v17, v19;
     void *v4, *v6, *v10, *v14, *v18;
-    int32_t v5, v12, v13, v20;
+    uint32_t v5, v12, v13, v20;
     uint8_t local_68[28];
 
     v1 = *(uint16_u *)(sub_144ddb100(3) + 96);
@@ -60,7 +60,7 @@ int32_t sub_1451a7920(uint32_t a1, uint32_t a2, struct s_1451a7920_2 *a3)
                         v17 = (uint32_t)(v15 + v16) >> 1;
                         v18 = v14 + ((uint64_t)v17 << 3);
                         v19 = *(uint32_u *)v18;
-                        if (v19 >= a2) {
+                        if (__builtin_expect(!!(v19 >= a2), 0)) {
                             if (v19 <= a2) {
                                 a3->f0xc_32 = *(uint32_u *)(v18 + 4);
                                 break;
@@ -101,8 +101,8 @@ void sub_1451a7a70(void *a1, struct s_1451a7a70_1 *a2)
     a2->f0x0_64 = (uint64_t)v1;
     a2->f0x8_32 = v2;
     v5 = (void *)(v3 + 4);
-    v6 = *(uint32_u *)v3;
     a2->f0x10_64 = (uint64_t)v5;
+    v6 = *(uint32_u *)v3;
     a2->f0x18_32 = v6;
     a2->f0x28_64 = (v4 == 0 ? (uint64_t)v5 : v3 + ((uint64_t)v4 << 3) + 4) - (uint64_t)a1;
     return;

@@ -16,7 +16,7 @@ void sub_1413539f0(struct s_1413539f0_0 *a1, float a2, float a3, float a4, uint3
     v4 = as_f32(a5);
     v5 = a1->f0x20_f32;
     v6 = v3 != NULL;
-    if (v6) {
+    if (__builtin_expect(!!(v6), 0)) {
         if (a4 > v5 * v3->f0x8_f32) {
             return;
         }
@@ -44,7 +44,7 @@ void sub_1413539f0(struct s_1413539f0_0 *a1, float a2, float a3, float a4, uint3
     }
     v8 = a1->f0x1c_f32;
     if (!(a1->f0x18_f32 > a2)) {
-        if (v6) {
+        if (__builtin_expect(!!(v6), 0)) {
             v9 = v3->f0x4_f32;
         } else {
             v9 = 1.0f;

@@ -19,7 +19,7 @@ float sub_1455313e0(void *a1, float a2, uint32_t a3)
     v5 = *(float_u *)(v2 + 24);
     v6 = f32_fma(v4, v5 - v3, v3);
     if (v6 > v5 || v3 > v6 || v6 > v3 || v5 > v6) {
-        if (v5 > v3) {
+        if (__builtin_expect(!!(v5 > v3), 0)) {
             return as_f64(v_select32x4((uint128_t)(uint32_t)-(int32_t)(v6 < v3), (uint128_t)as_u32(v3), (uint128_t)as_u32(f32_min_x86(v5, v6))));
         }
         v7 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v6 < v5), (uint128_t)as_u32(v5), (uint128_t)as_u32(f32_min_x86(v3, v6)));

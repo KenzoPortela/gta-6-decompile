@@ -10,7 +10,7 @@ float sub_144db86a0(struct s_144db86a0_0 *a1, uint128_t a2, uint32_t a3)
     v1 = (uint8_t)((a3 & 8) >> 3) | ((a1->f0x46_8 ^ 1) & a1->f0x45_8);
     if (!(0.0f > as_f32((uint32_t)a2)) && (a3 & 0x20) == 0) {
         if (v1 == 0) {
-            if (((uint8_t)(a1->f0x48_32 & a3) & 0x10) == 0) {
+            if (__builtin_expect(!!(((uint8_t)(a1->f0x48_32 & a3) & 0x10) == 0), 1)) {
                 return 0.0f;
             }
         }

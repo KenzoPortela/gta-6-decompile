@@ -14,7 +14,7 @@ int8_t sub_1406698e0(struct s_1406698e0_0 *a1, struct s_1406698e0_1 *a2, uint8_t
     struct s_1406698e0_32 *v5;
     uint32_t v8;
 
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         if (a2->f0x10_16 != 0 || a2->f0x12_8 != 0) {
             return 0;
         }

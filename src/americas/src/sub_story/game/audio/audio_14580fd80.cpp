@@ -10,7 +10,7 @@ void class_1466c7160::sub_14580fd80()
     uint64_t v3, v4;
 
     v1 = this->f0x2a8_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         this->f0x2a8_16 = 0;
         return;
     }

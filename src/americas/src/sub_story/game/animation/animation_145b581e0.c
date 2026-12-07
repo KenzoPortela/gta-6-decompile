@@ -45,7 +45,7 @@
 void sub_145b581e0(uint32_t a1)
 {
     sub_145b58300(a1);
-    if (a1 == 32) {
+    if (__builtin_expect(!!(a1 == 32), 1)) {
         sub_141d72320();
         sub_145b582c0();
         sub_145b582a0();
@@ -164,7 +164,7 @@ void sub_145b58400(void)
     struct s_141206fc0_0 *v3;
     struct s_145b58400_32 *v4;
 
-    if (*(int32_u *)&g_1495874f8 <= 0) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1495874f8 <= 0), 1)) {
         *(uint32_u *)&g_1495874f8 = 0;
         return;
     }

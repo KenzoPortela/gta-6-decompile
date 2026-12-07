@@ -15,7 +15,7 @@ void sub_1451c3650(struct s_1451c3650_0 *a1)
 
     a1->f0x60_8 = 0;
     v1 = a1->f0x5c_16;
-    if (v1 == 0xffff) {
+    if (__builtin_expect(!!(v1 == 0xffff), 1)) {
         return;
     }
     v2 = *(ptr_u *)&g_14a95dee0;

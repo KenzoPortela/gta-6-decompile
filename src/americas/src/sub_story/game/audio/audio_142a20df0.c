@@ -50,7 +50,7 @@ break_b9:
         v19 = v14 + (uint64_t)v18 * 400;
         v20 = *(uint128_t *)v19;
         v21 = movemask8x16(v_eq8x16(v20, v_shuffle8x16(v16, v16, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v21 != 0) {
+        if (__builtin_expect(!!(v21 != 0), 0)) {
             v22 = v19 + 16;
             v23 = (uint16_t)v21;
             do {

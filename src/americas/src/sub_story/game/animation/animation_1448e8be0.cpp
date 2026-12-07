@@ -58,7 +58,7 @@ void class_14669f470::vf9(struct s_1448e8be0_1 *a2)
     struct s_144f62a80_2 *v6;
     struct s_1448e8be0_35 *v8, *v17, *v25, *v35;
     uint128_t v9;
-    int32_t v11, v26;
+    uint32_t v11, v26;
     struct s_1448e8be0_41 *v12;
     struct s_14026db50_1 *v16;
     uint8_t v18, v36;
@@ -76,7 +76,7 @@ void class_14669f470::vf9(struct s_1448e8be0_1 *a2)
     __chkstk();
     v1 = (struct s_1448e8be0_32 *)this->f0x20_64;
     v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         if (this->f0x60_8 != 0) {
             return;
         }
@@ -164,14 +164,14 @@ void class_14669f470::vf9(struct s_1448e8be0_1 *a2)
         this->f0x61_8 = 1;
         this->f0x62_8 = this->f0x62_8 & 0xfd;
     } else {
-        if (v2 != 11) {
+        if (__builtin_expect(!!(v2 != 11), 0)) {
             return;
         }
         if (this->f0x60_8 != 0) {
             return;
         }
         v23 = this->f0x48_f32;
-        if (!(as_f32((uint32_t)sub_1448e98a0(this->f0xd0_8, v1->f0x60_32)) > v23)) {
+        if (__builtin_expect(!!(!(as_f32((uint32_t)sub_1448e98a0(this->f0xd0_8, v1->f0x60_32)) > v23)), 1)) {
             return;
         }
         v24 = *(uint64_u *)(a2->f0x28_64 + 32);
@@ -377,7 +377,7 @@ void sub_1448e9400(struct class_14669f470 *a1, uint32_t a2)
     struct s_1448e9400_32 *v1;
     uint32_t local_1c;
 
-    if (a2 == 2) {
+    if (__builtin_expect(!!(a2 == 2), 0)) {
         v1 = (struct s_1448e9400_32 *)a1->f0x20_64;
         local_1c = 0;
         sub_141266040(((struct s_14036ed20_0 *)(((struct class_146695010 *)(a1))->sub_14036ec40())), 0x98f5fde0, &local_1c);
@@ -491,7 +491,7 @@ void sub_1448e94b0(struct class_14669f470 *a1, struct s_144e4df70_0 *a2, struct 
         v15 = v14;
     } else {
         v16 = (struct s_144e4e3b0_3 *)sub_14036ec20(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152), 0x2e26be8c, 0x9d9e1000);
-        if (v16 == NULL) {
+        if (__builtin_expect(!!(v16 == NULL), 0)) {
             v15 = a1->f0xd0_8;
         } else {
             sub_144ff7ca0(a2, 0xd3e7772b);

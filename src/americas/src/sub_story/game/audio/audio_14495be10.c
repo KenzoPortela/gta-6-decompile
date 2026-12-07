@@ -11,9 +11,9 @@ uint64_t sub_14495be10(struct s_14495be10_0 *a1)
     uint64_t local_8;
 
     local_8 = rax;
-    v1 = *(uint64_u *)&g_14abce178;
     v2 = *(uint64_u *)a1->f0x0_64;
-    if (((v1 + 0x1fffff >= v2) & (v1 <= v2)) == 1) {
+    v1 = *(uint64_u *)&g_14abce178;
+    if (__builtin_expect(!!(((v1 + 0x1fffff >= v2) & (v1 <= v2)) == 1), 0)) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)&local_8 - v3;
         if (((v4 > 0xffffff) | ((uint64_t)&local_8 < v3)) == 0) {

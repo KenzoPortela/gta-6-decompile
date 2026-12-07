@@ -11,7 +11,7 @@ uint64_t class_1465e6d20::vf1(struct s_140007b80_0 *a2)
     v1 = this->f0x30_64;
     v2 = a2->f0x0_64;
     v3 = a2->f0x8_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         ((fn_t)v3)(5, v1);
     } else {
         ((fn_t)v3)(v2, 5, v1);
@@ -19,7 +19,7 @@ uint64_t class_1465e6d20::vf1(struct s_140007b80_0 *a2)
     v4 = this->f0x38_64;
     v5 = a2->f0x0_64;
     v6 = a2->f0x8_64;
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 0)) {
         v7 = ((fn_t)v6)(5, v4);
     } else {
         v7 = ((fn_t)v6)(v5, 5, v4);
@@ -30,7 +30,7 @@ uint64_t class_1465e6d20::vf1(struct s_140007b80_0 *a2)
     v8 = this->f0x40_64;
     v9 = a2->f0x0_64;
     v10 = a2->f0x8_64;
-    if (v9 == 0) {
+    if (__builtin_expect(!!(v9 == 0), 0)) {
         return ((fn_t)v10)(7, v8);
     }
     return ((fn_t)v10)(v9, 7, v8);

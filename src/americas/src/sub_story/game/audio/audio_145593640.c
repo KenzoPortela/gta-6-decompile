@@ -12,7 +12,7 @@ void *sub_145593640(void *a1, struct s_145593640_1 *a2)
 
     v1 = *(ptr_u *)a1;
     v2 = *(uint64_u *)(a2->f0x0_64 + 56);
-    if (v2 != (uint64_t)sub_145210880) {
+    if (__builtin_expect(!!(v2 != (uint64_t)sub_145210880), 0)) {
         v3 = ((fn_t)v2)(a2, a2, sub_145210880);
         v4 = *(ptr_u *)a1;
     } else {

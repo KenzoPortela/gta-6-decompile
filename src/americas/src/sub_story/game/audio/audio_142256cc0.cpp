@@ -113,7 +113,7 @@ void sub_142256ee0(uint32_t a1, struct s_142256ee0_1 *a2)
 
     a2->f0x4_32 = 0;
     v1 = ((struct s_140001550_33 *)(*(ptr_u *)&g_147528450));
-    if (v1 == NULL || a1 > 17) {
+    if (__builtin_expect(!!(v1 == NULL || a1 > 17), 0)) {
         return;
     }
     switch ((uint64_t)a1) {
@@ -163,7 +163,7 @@ void sub_142256ee0(uint32_t a1, struct s_142256ee0_1 *a2)
 void sub_142256fe0(void *a1, uint32_t a2)
 {
     *(uint32_u *)a1 = 0;
-    if (a2 > 17) {
+    if (__builtin_expect(!!(a2 > 17), 0)) {
         return;
     }
     sub_1440427e0(a1, *(uint32_u *)(g_14619b2e8 + ((uint64_t)a2 << 2))); return;

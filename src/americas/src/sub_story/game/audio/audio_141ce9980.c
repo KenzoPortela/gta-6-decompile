@@ -12,7 +12,7 @@ int32_t sub_141ce9980(struct s_141ce9980_0 *a1)
 
     v1 = (void *)a1->f0x10_64;
     v2 = a1->f0xc_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
         v4 = v1;
     } else {
@@ -39,7 +39,7 @@ int32_t sub_141ce9980(struct s_141ce9980_0 *a1)
     }
     v9 = (void *)a1->f0x20_64;
     v10 = a1->f0x1c_32;
-    if (v10 == 0) {
+    if (__builtin_expect(!!(v10 == 0), 0)) {
         v11 = 0;
         v12 = v9;
     } else {
@@ -65,7 +65,7 @@ int32_t sub_141ce9980(struct s_141ce9980_0 *a1)
     }
     v16 = (void *)a1->f0x30_64;
     v17 = a1->f0x2c_32;
-    if (v17 == 0) {
+    if (__builtin_expect(!!(v17 == 0), 0)) {
         v18 = 0;
         v19 = v16;
     } else {

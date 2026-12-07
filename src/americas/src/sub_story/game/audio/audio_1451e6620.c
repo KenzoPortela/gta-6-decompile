@@ -11,7 +11,7 @@ int32_t sub_1451e6620(struct s_1451e6620_0 *a1, void *a2, uint32_t a3)
     struct s_1451e6620_32 *v2, *v5;
     uint64_t v3, v4, v6, v7;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0;
     }
     if (a3 == 0) {
@@ -21,7 +21,7 @@ int32_t sub_1451e6620(struct s_1451e6620_0 *a1, void *a2, uint32_t a3)
     do {
         v2 = (struct s_1451e6620_32 *)a1->f0x8_64;
         v3 = *(uint64_u *)(v2->f0x0_64 + 128);
-        if (v3 != (uint64_t)sub_1451e66d0) {
+        if (__builtin_expect(!!(v3 != (uint64_t)sub_1451e66d0), 0)) {
             if (v3 == (uint64_t)sub_140004810) goto continue_b9;
             v4 = ((fn_t)v3)(v2);
         } else {

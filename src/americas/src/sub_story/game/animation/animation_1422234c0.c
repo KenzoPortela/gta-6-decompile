@@ -6,7 +6,7 @@ int8_t sub_1422234c0(struct s_1422234c0_0 *a1, void *a2)
 {
     bool v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return 0;
     }
     do {

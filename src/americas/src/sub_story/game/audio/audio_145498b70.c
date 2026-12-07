@@ -10,7 +10,7 @@ void sub_145498b70(struct s_145498b70_0 *a1, int32_t a2, struct s_145498b70_2 *a
     uint64_t r10;
     uint64_t v1;
     uint8_t v2, v3, v6;
-    int16_t v4;
+    uint16_t v4;
     uint32_t v5, v10, v11, v12, v13;
     struct s_145498b70_32 *v7;
     uint16_t v8, v9;
@@ -31,7 +31,7 @@ void sub_145498b70(struct s_145498b70_0 *a1, int32_t a2, struct s_145498b70_2 *a
             v4 = a1->f0x2_16;
             v3 = v4 <= (int16_t)a3->f0x38_16;
         }
-        if ((int16_t)a3->f0x34_16 > (int16_t)a1->f0xa_16) {
+        if (__builtin_expect(!!((int16_t)a3->f0x34_16 > (int16_t)a1->f0xa_16), 1)) {
             v5 = 0;
             goto continue_b10;
         }
@@ -60,7 +60,7 @@ void sub_145498b70(struct s_145498b70_0 *a1, int32_t a2, struct s_145498b70_2 *a
                 v9 = v11;
             }
             v12 = v10 + 1;
-            if (v6 == v12) {
+            if (__builtin_expect(!!(v6 == v12), 1)) {
                 v5 = 0xffffffff;
                 break;
             }

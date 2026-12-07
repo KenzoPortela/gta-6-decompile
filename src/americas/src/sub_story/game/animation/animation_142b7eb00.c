@@ -4,7 +4,7 @@
 
 uint64_t sub_142b7eb00(uint64_t a1, void *a2, uint32_t a3)
 {
-    uint32_t v1, v2, v4, v5, v8, v10, v11, v12, v15, v16, v17;
+    int32_t v1, v2, v4, v5, v8, v10, v11, v12, v15, v16, v17;
     uint128_t v3, v7;
     void *v6, *v9;
     uint64_t v13, v14;

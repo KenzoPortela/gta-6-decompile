@@ -14,7 +14,7 @@ int8_t class_14652c220::sub_142079d70()
     uint32_t v4;
 
     v1 = this->vt->vf21(this);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14ab7f648));

@@ -26,7 +26,7 @@ uint64_t sub_1411a55c0(struct s_1411a55c0_0 *a1, int32_t a2)
     }
     v4 = v3 + v1 * *(uint32_u *)&g_14ab73a88;
     v5 = *(uint64_u *)(*(uint64_u *)v4 + 80);
-    if (v5 == (uint64_t)class_1465f7e20__deleting_dtor) {
+    if (__builtin_expect(!!(v5 == (uint64_t)class_1465f7e20__deleting_dtor), 0)) {
         class_1465f7e20__deleting_dtor((struct class_1465f7e20 *)v4, 1);
     } else if (v5 == (uint64_t)class_1465f9850__deleting_dtor) {
         class_1465f9850__deleting_dtor((struct class_1465f9850 *)v4, 1);

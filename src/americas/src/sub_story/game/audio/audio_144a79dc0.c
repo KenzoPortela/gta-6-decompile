@@ -70,14 +70,14 @@ void sub_144a79ed0(struct s_144a79ed0_0 *a1, struct s_144a79ed0_1 *a2, void *a3,
 {
     int32_t v1, v4, v36;
     struct s_144a79ed0_32 *v2, *v31, *v34;
-    uint32_t v3, v35, v68, v69, v71;
+    int32_t v3, v35, v68, v69, v71;
     void *v5, *v6, *v7, *v11, *v37, *v38, *v43, *v59, *v61;
     uint64_t v8, v32, v33;
     uint128_t v9, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28,
         v29, v30, v41, v44, v45, v46, v47, v48, v49, v50, v51, v53, v54, v55, v56, v57, v58, v62, v63,
         v64, v65, v66, v67;
     uint16_t v10, v42, v52;
-    int16_t v39, v60;
+    uint16_t v39, v60;
     bool v40;
     struct s_144a79ed0_33 *v70;
     struct s_144a79ed0_34 *v72;
@@ -272,8 +272,8 @@ void sub_144a7a470(void *a1, void *a2)
 {
     uint64_t v1;
 
-    v1 = *(uint64_u *)a1;
     *(uint64_u *)a1 = *(uint64_u *)a2;
+    v1 = *(uint64_u *)a1;
     *(uint64_u *)a2 = v1;
     return;
 }

@@ -7,7 +7,7 @@
 
 int32_t class_1465f86b0::vf17(uint32_t a2, uint64_t a3, uint128_t a4)
 {
-    uint16_t v1;
+    int16_t v1;
 
     v1 = this->f0x118_16;
     if (v1 == 0xffff) {

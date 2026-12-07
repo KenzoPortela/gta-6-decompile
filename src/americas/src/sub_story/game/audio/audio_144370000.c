@@ -59,7 +59,7 @@ void sub_144370000(struct s_144370000_0 *a1, uint32_t a2, struct s_144370000_2 *
                 } else {
                     local_78 = (uint64_t)v7;
                     v9 = sub_144d9c140(4, v8);
-                    if (v9 == 0) {
+                    if (__builtin_expect(!!(v9 == 0), 0)) {
                         v9 = (uint64_t)local_58;
                     }
                     v7 = (void *)local_78;

@@ -78,7 +78,7 @@ void sub_1431a34b0(struct s_1431a34b0_0 *a1, uint32_t a2, struct s_1431a34b0_2 *
                 v18 = *(ptr_u *)v17;
                 if (v18 != NULL) {
                     v19 = *(uint32_u *)&local_78[24];
-                    if (v19 != 2) {
+                    if (__builtin_expect(!!(v19 != 2), 0)) {
                         v20 = v18;
                     } else {
                         VCALL(v18, 2)(v18,   &v20);
@@ -97,8 +97,8 @@ void sub_1431a34b0(struct s_1431a34b0_0 *a1, uint32_t a2, struct s_1431a34b0_2 *
                 local_80 = v22;
                 local_98 = sub_144d9c140(8, (((uint64_t)v22 << 3) + 128) * 5);
                 if (v22 != 0) {
-                    v25 = (void *)local_98;
                     v26 = v23 + 24;
+                    v25 = (void *)local_98;
                     v27 = (uint64_t)(uint32_t)(local_80 << 3) * 5;
                     do {
                         if (v25 != NULL) {
@@ -181,7 +181,7 @@ void sub_1431a34b0(struct s_1431a34b0_0 *a1, uint32_t a2, struct s_1431a34b0_2 *
                 *(uint32_u *)(v30 + 632) = 0;
                 *(uint128_u *)(v30 + 616) = 0;
                 v31 = a1->f0x12_16;
-                if (v31 != 0) {
+                if (__builtin_expect(!!(v31 != 0), 0)) {
                     v32 = (uint64_t)((uint32_t)v31 << 3) * 5;
                     v33 = 0;
                     do {
@@ -296,7 +296,7 @@ void sub_1431a3a40(void *a1, void *a2, int64_t a3)
 
     v1 = (uint64_t)a2 - (uint64_t)a1;
     local_90 = (uint64_t)a1;
-    if ((int64_t)v1 > 1319) {
+    if (__builtin_expect(!!((int64_t)v1 > 1319), 1)) {
         if (a3 >= 1) {
             v2 = a2;
             do {
@@ -404,9 +404,9 @@ void sub_1431a3a40(void *a1, void *a2, int64_t a3)
                         v2 = *(ptr_u *)&local_70[16];
                     }
                     if (v17 == (uint64_t)v2 && v26 == local_90) break;
-                    if (v26 == local_90) {
+                    if (__builtin_expect(!!(v26 == local_90), 0)) {
                         v35 = *(uint32_u *)a2;
-                        if ((uint64_t)v18 == v17) {
+                        if (__builtin_expect(!!((uint64_t)v18 == v17), 1)) {
                             v36 = v35;
                             v37 = (uint64_t)&local_80;
                         } else {
@@ -448,8 +448,8 @@ void sub_1431a3a40(void *a1, void *a2, int64_t a3)
                         v19 = (void *)local_90;
                     } else {
                         v19 = (void *)(v26 - 40);
-                        if (v17 == (uint64_t)v2) {
-                            if (v26 != (uint64_t)a2) {
+                        if (__builtin_expect(!!(v17 == (uint64_t)v2), 0)) {
+                            if (__builtin_expect(!!(v26 != (uint64_t)a2), 1)) {
                                 local_88 = *(uint32_u *)v19;
                                 v46 = (void *)(v26 - 32);
                                 local_80 = *(uint128_u *)v46;
@@ -509,13 +509,13 @@ void sub_1431a3a40(void *a1, void *a2, int64_t a3)
                 }
                 v62 = *(uint64_u *)&local_70[32];
                 a3 = (v62 >> 2) + (v62 >> 1);
-                if ((int64_t)((uint64_t)a2 - local_90) >= (int64_t)(*(uint64_u *)&local_70[24] - (uint64_t)v18)) {
-                    sub_1431a3a40(v18, v2, a3);
-                    v2 = a2;
-                } else {
+                if (!((int64_t)((uint64_t)a2 - local_90) >= (int64_t)(*(uint64_u *)&local_70[24] - (uint64_t)v18))) {
                     sub_1431a3a40(local_90, a2, a3);
                     local_90 = (uint64_t)v18;
                     a2 = v2;
+                } else {
+                    sub_1431a3a40(v18, v2, a3);
+                    v2 = a2;
                 }
                 v1 = (uint64_t)a2 - local_90;
                 if ((int64_t)v1 < 1320) {
@@ -562,7 +562,7 @@ void sub_1431a3a40(void *a1, void *a2, int64_t a3)
             v69 = v69 - 40;
             sub_1431a42c0(v71, 0, ((int64_t)v69 >> 3) * -3689348814741910323, &local_88);
             sub_142000ed0(*(uint64_u *)local_70, *(uint32_u *)&local_70[8]);
-            if ((int64_t)v69 <= 40) {
+            if (__builtin_expect(!!((int64_t)v69 <= 40), 1)) {
                 return;
             }
             v74 = (void *)v74 - 40;

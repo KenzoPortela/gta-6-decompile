@@ -17,7 +17,7 @@ uint64_t class_1465addd0::vf26()
 
     this->vt->vf27(this, &local_98, &local_9c);
     v1 = as_f32(local_9c);
-    if (v1 >= 1e-6f) {
+    if (__builtin_expect(!!(v1 >= 1e-6f), 0)) {
         v2 = *(uint128_t *)(((char *)((void *)this)) + 256);
         v3 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v2, v2, 4, 12, 5, 13, 6, 14, 7, 15), 16));
         v4 = v_fsub32x4(v_fmuladd32x4(v_shuffle64x2(v3, v3, 1, 3), 0x4200000042000000, v2), local_98);

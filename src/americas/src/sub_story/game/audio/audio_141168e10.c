@@ -12,14 +12,14 @@ void sub_141168e10(struct s_141168e10_0 *a1)
     uint64_t v7, v8, v13, v14, v15;
     struct s_141168e10_32 *v9;
 
-    if (a1->f0x0_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_64 == 0), 1)) {
         v1 = a1->f0x28_32;
         v2 = (void *)a1->f0x30_64;
     } else {
         v3 = a1->f0x28_32;
         v2 = (void *)a1->f0x30_64;
         v4 = v3 << 4;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             v5 = 0;
             for (;;) {
                 if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v5 >> 4) * 272 + (v5 & 0xf)))) break;
@@ -43,12 +43,12 @@ void sub_141168e10(struct s_141168e10_0 *a1)
                     VCALL(v10, 0)(v10, 1, v7, v8);
                 }
                 v9->f0x8_64 = 0;
-                if (v5 == v4) {
+                if (__builtin_expect(!!(v5 == v4), 0)) {
                     v7 = v4;
                 } else {
                     v7 = v5 + 1;
                     for (;;) {
-                        if ((uint32_t)v7 >= v4) {
+                        if (__builtin_expect(!!((uint32_t)v7 >= v4), 0)) {
                             if ((uint32_t)v7 == v4) {
                                 v7 = v4;
                                 break;

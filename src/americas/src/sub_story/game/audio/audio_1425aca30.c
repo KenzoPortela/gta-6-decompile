@@ -6,7 +6,7 @@
 void sub_1425aca30(void *a1, void *a2, void *a3, uint32_t a4, uint32_t a5)
 {
     int32_t v1;
-    uint8_t v2;
+    int8_t v2;
     struct s_1425aca30_32 *v3;
     uint64_t v4, v6;
     uint32_t v5;

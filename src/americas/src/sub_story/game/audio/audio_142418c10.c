@@ -8,16 +8,16 @@ void *sub_142418c10(void *a1, int32_t a2, void *a3)
     void *v1;
 
     if (a2 < 503605524) {
-        if (a2 < -1364409504) {
+        if (__builtin_expect(!!(a2 < -1364409504), 0)) {
             if (a2 == -2018114112) {
-                *(uint32_u *)a3 = 13;
                 v1 = a1 + 52;
+                *(uint32_u *)a3 = 13;
             } else {
                 if (a2 != -1972864971) {
                     return sub_142418920(a1, (uint32_t)a2, a3);
                 }
-                *(uint32_u *)a3 = 13;
                 v1 = a1 + 28;
+                *(uint32_u *)a3 = 13;
             }
         } else if (a2 == -1364409504) {
             *(uint32_u *)a3 = 13;

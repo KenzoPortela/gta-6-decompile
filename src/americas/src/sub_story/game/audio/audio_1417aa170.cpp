@@ -38,7 +38,7 @@ void sub_1417aa170(struct s_1417aa170_0 *a1, uint32_t a2)
             v3 = v3 + 1;
         } while (v3 < v4);
     }
-    if (a1->f0x564_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x564_32 != 0), 0)) {
         v7 = 0;
         for (;;) {
             v8 = *(ptr_u *)(a1->f0x568_64 + (v7 << 3));
@@ -54,7 +54,7 @@ void sub_1417aa170(struct s_1417aa170_0 *a1, uint32_t a2)
         VCALL(v10, 0)(v10, 1);
     }
     v11 = a1->f0x554_32 - 1;
-    if (v11 != a2) {
+    if (__builtin_expect(!!(v11 != a2), 0)) {
         v12 = (void *)a1->f0x558_64;
         *(uint64_u *)(((char *)(v12)) + v9) = *(uint64_u *)(((char *)(v12)) + ((uint64_t)v11 << 3));
         v2 = a1->f0x554_32 - 1;
@@ -79,7 +79,7 @@ void sub_1417aa2c0(void *a1, int32_t a2, void *a3)
     struct s_1417aa2c0_32 *v3;
     int32_t v4;
 
-    if (a2 < 1) {
+    if (__builtin_expect(!!(a2 < 1), 1)) {
         return;
     }
     v1 = (uint32_t)a2;
@@ -120,7 +120,7 @@ void sub_1417aa2c0(void *a1, int32_t a2, void *a3)
 void sub_1417aa330(struct s_1417aa330_0 *a1)
 {
     struct s_1409519a0_0 *v1;
-    uint32_t v2, v6;
+    int32_t v2, v6;
     uint64_t v3, v4, v5, v7, v8, v10;
     struct s_1445261b0_0 *v9;
 

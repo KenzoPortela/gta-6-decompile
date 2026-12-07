@@ -25,7 +25,7 @@ void sub_144f838b0(struct s_144f838b0_0 *a1, uint8_t a2)
 
     a1->f0xc_32 = 0;
     v1 = a1->f0x448_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x450_64;
         v3 = (uint64_t)v1 * 2448 + (uint64_t)v2;
         v4 = v2 + 40;
@@ -39,7 +39,7 @@ void sub_144f838b0(struct s_144f838b0_0 *a1, uint8_t a2)
                 *(uint32_u *)(v6 - 12) = 0;
                 v8 = v6 - 8;
                 v9 = *(ptr_u *)v8;
-                if (((v9 == NULL) | (v6 == v9)) == 0) {
+                if (__builtin_expect(!!(((v9 == NULL) | (v6 == v9)) == 0), 0)) {
                     sub_144d9c130(v9);
                 }
                 *(uint32_u *)(v6 - 16) = 16;
@@ -62,7 +62,7 @@ void sub_144f838b0(struct s_144f838b0_0 *a1, uint8_t a2)
     a1->f0x2cc_32 = 0;
     a1->f0x2dc_32 = 0;
     v10 = a1->f0x41c_32;
-    if (v10 == 0) {
+    if (__builtin_expect(!!(v10 == 0), 1)) {
         sub_144f83a10(a1);
         return;
     }
@@ -149,7 +149,7 @@ int8_t sub_144f83b20(struct s_144f83b20_0 *a1)
     bool v5;
 
     v1 = a1->f0x5c_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 1;
     }
     v2 = ((uint64_t)v1 << 4) - 16;
@@ -169,7 +169,7 @@ int8_t sub_144f83b20(struct s_144f83b20_0 *a1)
 
 void sub_144f83b50(struct s_144f83b50_0 *a1)
 {
-    uint32_t v1, v2, v7, v9, v12, v14;
+    int32_t v1, v2, v7, v9, v12, v14;
     int32_t v3;
     void *v4, *v5, *v8, *v10, *v11;
     struct s_144f83b50_32 *v6;
@@ -230,7 +230,7 @@ void sub_144f83bf0(struct s_144f83bf0_0 *a1)
         *(uint128_t *)(v1 + 64) = 0;
     }
     v2 = (struct s_1400f2f00_0 *)a1->f0x50_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_1400f2f00(v2);
     }
     v3 = a1->f0xe4_32;
@@ -245,7 +245,7 @@ void sub_144f83bf0(struct s_144f83bf0_0 *a1)
         v7 = *(ptr_u *)(v4 + v6);
         if (v7 == NULL) goto continue_b7;
         v8 = atomic_add32((uint64_t)&v7->f0x10_32, 0xffffffff);
-        if (v8 == 1) {
+        if (__builtin_expect(!!(v8 == 1), 0)) {
             VCALL(v7, 0)(v7, 1);
         }
     continue_b7:
@@ -267,7 +267,7 @@ int32_t sub_144f83cb0(struct s_144f83cb0_0 *a1)
     struct s_144f83cb0_33 *v19;
 
     v1 = a1->f0x5c_32;
-    if (v1 < 2) {
+    if (__builtin_expect(!!(v1 < 2), 1)) {
         return v1;
     }
     v2 = (void *)a1 + 96;

@@ -7,7 +7,7 @@
 
 uint64_t class_1461a3e80::vf44(void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     uint32_t v2;
     float v3, v5, v6, v9, v11, v13, v14, v15, v16, v17, v18;
     uint128_t v4, v12;
@@ -18,7 +18,7 @@ uint64_t class_1461a3e80::vf44(void *a2)
     v1 = *(uint32_u *)a2;
     if (v1 > 429655459) {
         if (v1 < 1225117962) {
-            if (v1 == 429655460) {
+            if (__builtin_expect(!!(v1 == 429655460), 0)) {
                 if (this->f0x229_8 == 1) {
                     v2 = this->f0x20c_32;
                     if (v2 == 2) {

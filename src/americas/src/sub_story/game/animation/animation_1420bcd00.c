@@ -45,12 +45,12 @@ L_b6:
             }
         }
         v8 = v6->f0x2c_32;
-        if (v8 == 0) {
+        if (__builtin_expect(!!(v8 == 0), 1)) {
             return ((uint64_t)v8 & 0xffffffffffffff00) | 1;
         }
         return ((uint64_t)v8 & 0xffffffffffffff00) | (uint8_t)((int32_t)(*(uint32_u *)&g_14a943768 - v8) >= (int32_t)a2->f0x24_32);
     }
-    if (v7 != NULL) {
+    if (__builtin_expect(!!(v7 != NULL), 0)) {
         return sub_14519fae0(v7, a3->f0x20_64);
     }
     return 0;

@@ -18,7 +18,7 @@ void sub_141fc0120(struct class_14631e160 *a1, int32_t a2)
 
     v1 = a1->f0x8_32;
     v2 = 1;
-    if (v1 != 0x1ffff) {
+    if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
         v3 = *(ptr_u *)&g_149eddc80;
         v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
         if ((v1 ^ v4) <= 0x1ffff && (v5 = v3->f0x30_32, (v4 & v5) == v5)) {
@@ -39,7 +39,7 @@ void sub_141fc0120(struct class_14631e160 *a1, int32_t a2)
         sub_141417630(a1, 0); return;
     }
     v10 = v7->f0x30_32;
-    if ((v9 & v10) != v10) {
+    if (__builtin_expect(!!((v9 & v10) != v10), 0)) {
         sub_141417630(a1, 0); return;
     }
     v11 = (void *)(v8 * v7->f0x8_32 + v7->f0x0_64);

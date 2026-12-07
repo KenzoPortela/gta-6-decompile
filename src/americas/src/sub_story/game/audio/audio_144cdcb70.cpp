@@ -66,8 +66,8 @@ void *sub_144cdcbc0(void *a1, struct s_144cdcbc0_1 *a2)
     void *v1;
     uint128_t local_18;
 
-    v1 = (void *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
+    v1 = (void *)a2->f0x40_64;
     sub_144cdd950(v1, &local_18);
     return v1;
 }

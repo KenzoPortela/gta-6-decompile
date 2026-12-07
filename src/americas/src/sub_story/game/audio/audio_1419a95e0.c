@@ -11,7 +11,7 @@ void sub_1419a95e0(struct s_1419a95e0_0 *a1, void *a2)
     uint128_t v10, v13, v20;
 
     v1 = a1->f0x4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return;
     }
     v2 = a1->f0x8_64;
@@ -20,8 +20,8 @@ void sub_1419a95e0(struct s_1419a95e0_0 *a1, void *a2)
     v5 = (uint32_t)v4;
     v6 = (v5 << 3) + (v5 << 4);
     v7 = (void *)(v2 + v6);
-    v8 = *(uint32_u *)v7;
     *(uint32_u *)v7 = *(uint32_u *)v3;
+    v8 = *(uint32_u *)v7;
     *(uint32_u *)v3 = v8;
     v9 = v7 + 8;
     v10 = *(uint128_u *)v9;

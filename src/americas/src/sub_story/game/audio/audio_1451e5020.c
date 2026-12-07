@@ -29,12 +29,12 @@ void sub_1451e5050(struct s_1451e5050_0 *a1)
 void sub_1451e5070(struct s_1451e5070_0 *a1, struct s_1451e5070_1 *a2)
 {
     uint16_t v1, v2, v6;
-    uint32_t v3, v4;
+    int32_t v3, v4;
     uint64_t v5, v7, v8, v9;
     bool v10;
 
     v1 = a1->f0x2_16;
-    if (v1 == 0xffff) {
+    if (__builtin_expect(!!(v1 == 0xffff), 1)) {
         a1->f0x0_32 = 0xffffffff;
         return;
     }
@@ -71,7 +71,7 @@ void sub_1451e5110(struct s_1451e5110_0 *a1)
     bool v7;
 
     v1 = (struct s_1451e5110_32 *)a1->f0x0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = *(ptr_u *)&g_14a95dee0;
         for (;;) {
             v3 = (struct s_1451e5110_32 *)v1->f0x20_64;

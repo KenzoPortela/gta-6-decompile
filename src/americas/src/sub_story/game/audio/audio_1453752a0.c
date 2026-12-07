@@ -23,7 +23,7 @@ void sub_1453752a0(struct s_1453752a0_0 *a1, struct s_1453752a0_1 *a2)
 
     v1 = a1->f0x40_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 == 0x1ffff) {
+    if (__builtin_expect(!!(v2 == 0x1ffff), 1)) {
         a2->f0x0_64 = a1->f0x80_64;
         return;
     }
@@ -79,8 +79,8 @@ struct s_1453753d0_1 *class_1462f7170__vf33(struct class_1462f7170 *self, struct
     uint128_t local_28;
 
     v1 = a3->f0x0_64;
-    if (v1 != 0x40b12b8dd29ff1da) {
-        if (v1 != 0x3e23dc23f87e70c8) {
+    if (__builtin_expect(!!(v1 != 0x40b12b8dd29ff1da), 0)) {
+        if (__builtin_expect(!!(v1 != 0x3e23dc23f87e70c8), 1)) {
             local_28 = *(uint128_u *)a3;
             class_1462e68f0__vf33((struct class_1462e68f0 *)self, a2, &local_28);
             return a2;

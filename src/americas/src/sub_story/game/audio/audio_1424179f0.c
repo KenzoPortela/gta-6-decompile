@@ -7,7 +7,7 @@ uint64_t sub_1424179f0(void *a1, int32_t a2, void *a3)
     uint64_t v1;
     uint32_t v2;
 
-    if (a2 > 313333398) {
+    if (__builtin_expect(!!(a2 > 313333398), 0)) {
         if (a2 != 1241644485) {
             if (a2 != 313333399) {
                 return 0;
@@ -19,7 +19,7 @@ uint64_t sub_1424179f0(void *a1, int32_t a2, void *a3)
         }
         v1 = 16;
     } else {
-        if (a2 != -1640741317) {
+        if (__builtin_expect(!!(a2 != -1640741317), 1)) {
             if (a2 != -743200822) {
                 return 0;
             }

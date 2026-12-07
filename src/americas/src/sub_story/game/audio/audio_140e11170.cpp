@@ -18,7 +18,7 @@ int32_t class_14667f6a0::vf7(struct s_140001140_32 *a2, uint32_t a3, void *a4)
     uint128_t v20, v21, v22, v23, v24, v25, v33;
     uint32_t local_7c;
 
-    if (this->f0x40_8 != 0) {
+    if (__builtin_expect(!!(this->f0x40_8 != 0), 0)) {
         sub_140e11350(((struct s_140001550_33 *)(this->f0x10_64)), this->f0x18_16, &local_7c, ((void *)(a2->f0x8_64)));
         v1 = (void *)this->f0x20_64;
         v2 = a3;
@@ -48,7 +48,7 @@ int32_t class_14667f6a0::vf7(struct s_140001140_32 *a2, uint32_t a3, void *a4)
         v1 = (void *)this->f0x20_64;
     }
     v14 = *(uint16_u *)(((char *)(v1)) + (v2 << 4) + 8);
-    if (v14 == 0) {
+    if (__builtin_expect(!!(v14 == 0), 1)) {
         return 0;
     }
     v15 = concat256_128(ymm6h, xmm6);

@@ -21,7 +21,7 @@ uint64_t sub_14179efe0(uint64_t a1)
 
     v1 = *(ptr_u *)&g_14a02ceb8;
     v2 = v1->f0xc_32;
-    if (v2 < 1) {
+    if (__builtin_expect(!!(v2 < 1), 0)) {
         return 0;
     }
     v3 = (void *)v1->f0x28_64;

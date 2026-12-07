@@ -10,7 +10,7 @@ int32_t sub_141353ce0(uint32_t a1)
     uint32_t v4, v5, v6, v7;
 
     v1 = *(uint32_u *)&g_147c18b40;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 1)) {
         v2 = (void *)&g_147c1834c;
         v3 = 0;
         v4 = 0;

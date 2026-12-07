@@ -40,8 +40,8 @@ void sub_1443e1b10(struct s_1443e1b10_0 *a1)
     *(uint32_u *)&local_108[80] = v_shuffle16x8(v6, v6, 1, 0, 2, 3, 4, 5, 6, 7);
     *(uint32_u *)&local_b4[4] = v15;
     *(uint128_u *)&local_b4[8] = v4;
-    *(uint64_u *)&local_b4[24] = v5;
     *(uint32_u *)&local_b4[32] = v7;
+    *(uint64_u *)&local_b4[24] = v5;
     *(uint32_u *)&local_b4[36] = v8;
     *(uint8_t *)&local_b4[40] = v13;
     sub_1443e1cf0(v3, local_108);

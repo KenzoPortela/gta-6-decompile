@@ -20,7 +20,7 @@ void sub_1418d4750(struct s_1418d4750_0 *a1, void *a2, float a3, uint128_t a4)
         return;
     }
     v1 = a3 - a1->f0x148_f32;
-    if (!(1e-6f > f32_max_x86(as_f32(as_u32(v1) ^ 0x80000000), v1)) || a1->f0x14c_8 != 0) {
+    if (__builtin_expect(!!(!(1e-6f > f32_max_x86(as_f32(as_u32(v1) ^ 0x80000000), v1)) || a1->f0x14c_8 != 0), 0)) {
         a1->f0x14c_8 = 0;
         a1->f0x148_f32 = a3;
         v2 = as_f32((uint32_t)sub_1418d4d30(a1, &local_3c, a4));
@@ -46,7 +46,7 @@ float sub_1418d4850(struct s_1418d4850_0 *a1, void *a2, float a3, uint8_t a4)
 
     v1 = a1->f0x140_f32;
     v2 = *(float_u *)a2;
-    if (a4 == 0) {
+    if (__builtin_expect(!!(a4 == 0), 0)) {
         if (!(0.0f > v2)) {
             if (!(v2 >= v1)) {
                 v3 = (uint128_t)as_u32(v2);
@@ -116,7 +116,7 @@ void sub_1418d4970(struct s_1418d4970_0 *a1, uint64_t a2)
     uint32_t local_9c;
 
     v1 = a1->f0x24_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         a1->f0x14c_8 = 0;
     } else {
         v2 = (struct s_1418d4970_32 *)a1->f0x28_64;
@@ -127,7 +127,7 @@ void sub_1418d4970(struct s_1418d4970_0 *a1, uint64_t a2)
             *(uint32_u *)local_a4 = 0x3f800000;
             *(uint32_u *)&local_a4[4] = v4;
             v6 = (struct s_1418d4970_33 *)v2->f0x0_64;
-            if (*(uint32_u *)((void *)v6 + v6->f0x20_64 + 32) < 3) {
+            if (__builtin_expect(!!(*(uint32_u *)((void *)v6 + v6->f0x20_64 + 32) < 3), 0)) {
                 *(uint32_u *)local_a4 = 0;
                 v7 = 0;
             } else {
@@ -261,7 +261,7 @@ void sub_1418d4970(struct s_1418d4970_0 *a1, uint64_t a2)
             if ((uint64_t)v2 != v3) continue;
             a1->f0x14c_8 = v5;
             if ((v5 & 1) == 0) break;
-            if (((uint8_t)v4 & 1) == 0) {
+            if (__builtin_expect(!!(((uint8_t)v4 & 1) == 0), 1)) {
                 sub_1457d7ba0(a1, xmm1);
                 break;
             }
@@ -277,7 +277,7 @@ float sub_1418d4d30(struct s_1418d4d30_0 *a1, void *a2, uint128_t a3)
     float v1, v11, v12, v14;
     uint128_t v2, v3;
     void *v4, *v7, *v9, *v13;
-    uint32_t v5;
+    int32_t v5;
     uint64_t v6, v10;
     int64_t v8;
 

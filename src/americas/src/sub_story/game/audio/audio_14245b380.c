@@ -39,7 +39,7 @@ void sub_14245b410(struct s_14245b410_0 *a1, uint32_t a2)
     uint32_t v1, v2, v6, v8, v10;
     bool v3, v7, v12, v16;
     uint64_t v4, v5;
-    int64_t v9, v11, v13, v14, v15;
+    uint64_t v9, v11, v13, v14, v15;
     uint64_t local_48;
 
     v1 = a1->f0x338_32;
@@ -72,7 +72,7 @@ void sub_14245b410(struct s_14245b410_0 *a1, uint32_t a2)
             v9 = a1->f0x348_64;
             v10 = v8;
             for (;;) {
-                if (v9 < 4294967296) {
+                if (__builtin_expect(!!(v9 < 4294967296), 0)) {
                     pause();
                     v9 = a1->f0x348_64;
                 } else {

@@ -50,7 +50,7 @@ void *sub_14245b5d0(uint32_t a1, void *a2, uint32_t a3)
     uint64_t v1;
     void *v2;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return NULL;
     }
     v1 = 0;
@@ -81,8 +81,8 @@ void sub_14245b600(struct s_14245b600_0 *a1, struct s_14245b600_1 *a2)
     if ((v1 & 2) == 0) {
         return;
     }
-    v2 = a1->f0x890_32;
     v3 = a1->f0x888_32;
+    v2 = a1->f0x890_32;
     v4 = a1->f0x88c_32;
     v5 = (void *)a1->f0x898_64;
     if (v4 == 0) {
@@ -129,8 +129,8 @@ void sub_14245b600(struct s_14245b600_0 *a1, struct s_14245b600_1 *a2)
             v19 = (uint32_t)(((uint64_t)v13 + ((uint64_t)a1->f0x888_32 << 3) - (uint64_t)v14) >> 3);
             if (v17 == v19) {
                 v20 = a1->f0x888_32;
-                v21 = a1->f0x88c_32;
                 v22 = v20 - v11 + a1->f0x894_32;
+                v21 = a1->f0x88c_32;
                 a1->f0x894_32 = v22 - (v22 >= v20 ? v20 : 0);
                 a1->f0x88c_32 = v21 - v11;
                 return;

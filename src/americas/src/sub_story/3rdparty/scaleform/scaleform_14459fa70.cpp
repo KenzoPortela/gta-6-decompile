@@ -12,7 +12,7 @@ int32_t class_146638c00::vf14(uint32_t a2, uint32_t a3)
         this->f0x24_32 = v1;
         return v1;
     }
-    if (a3 != 1) {
+    if (__builtin_expect(!!(a3 != 1), 0)) {
         if (a3 != 2) {
             return this->f0x24_32;
         }

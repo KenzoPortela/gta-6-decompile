@@ -58,7 +58,7 @@ void sub_144e71530(struct s_144e71530_0 *a1, uint32_t a2, uint64_t a3, uint128_t
             }
             a4 = __clobbered_xmm3;
         }
-        if ((uint8_t)sub_144e71fd0(a1, 3, (uint32_t)v3) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144e71fd0(a1, 3, (uint32_t)v3) == 0), 0)) {
             v14 = *(ptr_u *)(v5 + 16);
             v15 = *(uint64_u *)(a1->f0x0_64 + 24);
             if (v15 != (uint64_t)sub_144e72010) {
@@ -74,7 +74,7 @@ void sub_144e71530(struct s_144e71530_0 *a1, uint32_t a2, uint64_t a3, uint128_t
         v17 = *(uint32_u *)(v5 + 32);
         if (f32_lessgreater(as_f32((uint32_t)v11), 0.0f) || f32_unordered(as_f32((uint32_t)v11), 0.0f)) {
             if (!(as_f32((uint32_t)v11) > as_f32((uint32_t)v8)) && (f32_lessgreater(as_f32((uint32_t)v8), 0.0f) || f32_unordered(as_f32((uint32_t)v8), 0.0f))) {
-                if (v17 > 38) {
+                if (__builtin_expect(!!(v17 > 38), 1)) {
                     v8 = 0;
                     goto L_b21;
                 }
@@ -212,7 +212,7 @@ void sub_144e71530(struct s_144e71530_0 *a1, uint32_t a2, uint64_t a3, uint128_t
                 }
             }
         }
-        if (v17 > 38) {
+        if (__builtin_expect(!!(v17 > 38), 1)) {
             v8 = 0;
         } else {
             switch ((uint64_t)v17) {
@@ -433,7 +433,7 @@ void sub_144e71530(struct s_144e71530_0 *a1, uint32_t a2, uint64_t a3, uint128_t
     L_b21:
         v84 = *(ptr_u *)v6;
         v85 = *(uint64_u *)(a1->f0x0_64 + 32);
-        if (v85 != (uint64_t)sub_144e71ff0) {
+        if (__builtin_expect(!!(v85 != (uint64_t)sub_144e71ff0), 1)) {
             ((fn_t)v85)(a1, v84, v8);
             a4 = __clobbered_xmm3;
         } else {
@@ -477,10 +477,10 @@ void sub_144e72060(void *a1, float a2, uint32_t a3)
 {
     float v1;
 
-    if ((uint64_t)a1 < 1024) {
+    if (__builtin_expect(!!((uint64_t)a1 < 1024), 1)) {
         return;
     }
-    if (a3 == 4) {
+    if (__builtin_expect(!!(a3 == 4), 1)) {
         v1 = a2;
         *(float_u *)a1 = v1;
         return;

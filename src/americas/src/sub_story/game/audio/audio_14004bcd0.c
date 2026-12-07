@@ -13,8 +13,8 @@ int8_t sub_14004bcd0(struct s_14004bcd0_0 *a1)
     if (v1 != 0) {
         return v1;
     }
-    v2 = a1->f0x8_64;
     v3 = (a1->f0x78_8 & 1) == 0 ? (uint64_t)1 : 8;
+    v2 = a1->f0x8_64;
     if (v2 != 0) {
         v4 = sub_14004bcd0(v2);
         v3 = v3 <= v4 ? v4 : v3;

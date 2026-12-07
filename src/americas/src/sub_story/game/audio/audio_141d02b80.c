@@ -11,7 +11,7 @@ int32_t sub_141d02b80(void *a1)
         v1 = 1;
         for (;;) {
             v2 = *(uint8_t *)a1;
-            if (v2 == 32) {
+            if (__builtin_expect(!!(v2 == 32), 0)) {
                 v1 = v1 + 1;
             } else if (v2 == 0) {
                 return v1;

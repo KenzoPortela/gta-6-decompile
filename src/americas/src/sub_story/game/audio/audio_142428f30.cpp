@@ -70,7 +70,7 @@ uint64_t sub_142428ff0(void *a1, struct s_142428ff0_1 *a2)
     uint32_t v1, v5, v6;
     struct s_142428ff0_32 *v2;
     struct s_142428ff0_33 *v3;
-    int32_t v4;
+    uint32_t v4;
 
     v1 = a2->f0xc_32 | a2->f0x8_32;
     if (v1 == 0) {

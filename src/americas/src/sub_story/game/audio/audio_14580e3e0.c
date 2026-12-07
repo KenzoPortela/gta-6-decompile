@@ -22,7 +22,7 @@ int32_t sub_14580e3e0(struct s_14580e3e0_0 *a1)
     struct s_14580e3e0_34 *v15;
     struct s_144dc42f0_1 *v16;
 
-    if (*(uint64_u *)&g_14a4b9c50 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_14a4b9c50 == 0), 1)) {
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
@@ -60,10 +60,10 @@ int32_t sub_14580e3e0(struct s_14580e3e0_0 *a1)
     v1 = 0;
     for (;;) {
         v13 = *(uint64_u *)(*(uint64_u *)(v9 + 16) + (v11 << 3));
-        if (v13 != v5) {
-            if (v12 == NULL) {
+        if (__builtin_expect(!!(v13 != v5), 1)) {
+            if (__builtin_expect(!!(v12 == NULL), 0)) {
                 v14 = sub_144dc4490(a1->f0x9c_32);
-                if (v14 == 0) {
+                if (__builtin_expect(!!(v14 == 0), 1)) {
                     v1 = (v1 & 0xffffffffffffff00) | 1;
                     sub_144d9dab0(&g_1478b11d8);
                     return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
@@ -108,7 +108,7 @@ int32_t sub_14580e590(uint32_t a1, void *a2, uint64_t a3)
         v8 = a2 + (uint64_t)v7 * 400;
         v9 = *(uint128_t *)v8;
         v10 = movemask8x16(v_eq8x16(v9, v_shuffle8x16(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             v11 = (uint16_t)v10;
             for (;;) {
                 v12 = ctz32(v11);

@@ -112,7 +112,7 @@ void sub_1424a05a0(struct s_1424a05a0_0 *a1)
     }
     v22 = (struct s_1424a05a0_32 *)a1->f0xe8_64;
     v23 = a1->f0xe4_32;
-    if (v23 != 0) {
+    if (__builtin_expect(!!(v23 != 0), 0)) {
         v24 = (uint64_t)v23 * 704 + (uint64_t)v22;
         do {
             v25 = v22->f0x8c_32;
@@ -137,7 +137,7 @@ void sub_1424a05a0(struct s_1424a05a0_0 *a1)
         v22 = (struct s_1424a05a0_32 *)a1->f0xe8_64;
     }
     a1->f0xe4_32 = 0;
-    if (v22 != NULL) {
+    if (__builtin_expect(!!(v22 != NULL), 0)) {
         sub_144d9c130(v22);
     }
     a1->f0xe0_32 = 0;
@@ -198,7 +198,7 @@ struct s_145badb30_0 *sub_1424a08f0(void)
     struct s_145badb30_0 *v1;
 
     v1 = (struct s_145badb30_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(136, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_145badb30(v1);
     }
     return v1;
@@ -206,7 +206,7 @@ struct s_145badb30_0 *sub_1424a08f0(void)
 
 void sub_1424a0920(uint64_t a1, struct s_145badb30_0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_145badb30(a2); return;
     }
     return;

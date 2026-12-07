@@ -10,7 +10,7 @@ uint64_t class_1465f1cc0::vf9(uint32_t a2, void *a3)
 
 uint128_t sub_1451a4590(struct class_1465f1cc0 *a1, uint32_t a2, void *a3)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = a2 - 0x3000;
     if (v1 > 19) {

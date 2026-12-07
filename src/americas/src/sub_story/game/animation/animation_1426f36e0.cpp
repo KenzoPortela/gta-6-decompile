@@ -25,7 +25,7 @@ struct class_1462239f0 *class_1462239f0::ctor(struct s_141aa3d70_1 *a2, uint64_t
     struct s_1426f36e0_34 *v4;
     uint8_t local_70[60];
 
-    if (*(int32_u *)&g_14ab767b8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_14ab767b8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_14ab767b8);
         if (*(uint32_u *)&g_14ab767b8 != -1) {
             v1 = (struct s_1450caf90_0 *)__clobbered_r9;
@@ -70,7 +70,7 @@ struct class_1462239f0 *class_1462239f0::ctor(struct s_141aa3d70_1 *a2, uint64_t
 struct class_1462239f0 *class_1462239f0::deleting_dtor(uint32_t a2)
 {
     struct s_1426f3870_32 *v1;
-    uint32_t v2, v6;
+    int32_t v2, v6;
     uint64_t v3, v5, v7;
     uint8_t v4;
     bool v8;

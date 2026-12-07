@@ -87,7 +87,7 @@ uint64_t sub_144d1f2e0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
     v3 = local_18;
     v4 = v2->f0x0_32;
     if ((v4 & 0x1e) >= 10) {
-        if ((v4 >> 9) & 1) {
+        if (__builtin_expect(!!((v4 >> 9) & 1), 0)) {
             sub_141a1bbd0(((struct s_14041fc70_0 *)(v2)));
         } else {
             sub_145282af0(((struct s_14041fc70_0 *)(v2)));
@@ -151,7 +151,7 @@ uint64_t sub_144d1f3e0(uint64_t a1, struct s_144d1f3e0_1 *a2, struct s_144d1f3e0
     }
     v6 = v2->f0x18_32;
     v2->f0x18_32 = v6 - 1;
-    if (v6 == 1) {
+    if (__builtin_expect(!!(v6 == 1), 0)) {
         return ((uint64_t)(sub_140d0a190(v2, ((uint64_t)(a2)))));
     }
     return (uint64_t)v3;

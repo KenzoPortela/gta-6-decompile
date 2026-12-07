@@ -7,7 +7,7 @@
 int8_t sub_1404a22b0(uint64_t a1)
 {
     struct s_1404a22b0_32 *v1;
-    int32_t v2;
+    uint32_t v2;
     void *v3, *v4, *v12, *v13;
     uint64_t v5, v6, v10, v14;
     uint32_t v7, v8, v11, v15;
@@ -17,13 +17,13 @@ int8_t sub_1404a22b0(uint64_t a1)
     if (((a1 == 0) | (v1 == NULL)) != 0) {
         return 0;
     }
-    if (v1->f0x20_8 == 1 && v1->f0x21_8 != 1) {
+    if (__builtin_expect(!!(v1->f0x20_8 == 1 && v1->f0x21_8 != 1), 0)) {
         v2 = v1->f0x14_32 - 1;
         if (v2 < 0) {
             return 0;
         }
-        v3 = (void *)v1->f0x18_64;
         v4 = *(ptr_u *)&g_14ab83ec0;
+        v3 = (void *)v1->f0x18_64;
         v5 = 0;
         v6 = (uint32_t)v2;
         for (;;) {

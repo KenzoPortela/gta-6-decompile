@@ -12,18 +12,18 @@ void *sub_1451e0e80(struct s_1451e0e80_0 *a1, struct s_1451e0e80_1 *a2)
     uint16_t v4;
     void *v11, *v16;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         return *(ptr_u *)((void *)a1 + 40);
     }
     v1 = (struct s_1451e0e80_32 *)a2->f0x20_64;
     v2 = v1 == NULL;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         v3 = 0;
     } else {
         v3 = v1->f0x60_64;
     }
     v4 = a1->f0x68_16;
-    if (a1->f0x58_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x58_8 == 0), 0)) {
         if (v4 == 0) {
             return *(ptr_u *)((void *)a1 + 40);
         }
@@ -54,7 +54,7 @@ void *sub_1451e0e80(struct s_1451e0e80_0 *a1, struct s_1451e0e80_1 *a2)
             return *(ptr_u *)((void *)a1 + 40);
         }
     }
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         v13 = v4;
         v14 = 0;
     } else {

@@ -7,7 +7,7 @@ int32_t class_1461fc470__vf9(uint64_t a1, struct s_145750910_1 *a2)
 {
     uint32_t v1;
 
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, 0x4cfe483)   == 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, 0x4cfe483)   == 0), 0)) {
         v1 = 0xffffffff;
     } else {
         v1 = a2->f0x1c_32;

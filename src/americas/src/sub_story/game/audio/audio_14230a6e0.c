@@ -16,7 +16,7 @@ void *sub_14230a6e0(struct s_14230a6e0_0 *a1, void *a2)
     v2 = (void *)a1->f0x0_64;
     v3 = v1;
     do {
-        if ((uint64_t)v2 == ((uint32_t)a1->f0x8_16 << 3) + a1->f0x0_64) {
+        if (__builtin_expect(!!((uint64_t)v2 == ((uint32_t)a1->f0x8_16 << 3) + a1->f0x0_64), 1)) {
             return NULL;
         }
         v4 = *(ptr_u *)v2;

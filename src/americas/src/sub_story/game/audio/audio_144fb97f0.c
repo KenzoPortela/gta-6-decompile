@@ -23,7 +23,7 @@ void sub_144fb9810(struct s_144fb9810_0 *a1)
     sub_144fb9880(a1);
     sub_144fb98c0(a1);
     sub_1403b2080(a1);
-    if ((uint32_t)sub_144fb9860(a1->f0xb4_16) != 0 || a1->f0xc0_64 == 0) {
+    if (__builtin_expect(!!((uint32_t)sub_144fb9860(a1->f0xb4_16) != 0 || a1->f0xc0_64 == 0), 1)) {
         return;
     }
     sub_140110400(a1); return;
@@ -59,12 +59,12 @@ uint64_t sub_144fb98c0(struct s_144fb98c0_0 *a1)
     struct s_144fb98c0_33 *rax;
     uint32_t v1, v2;
 
-    if (a1->f0xd0_64 == 0) {
+    if (__builtin_expect(!!(a1->f0xd0_64 == 0), 1)) {
         return   (uint64_t)rax;
     }
-    if (a1->f0x6e8_32 == 1) {
+    if (__builtin_expect(!!(a1->f0x6e8_32 == 1), 1)) {
         rax = (struct s_144fb98c0_33 *)a1->f0x6e0_64;
-        if (rax != NULL) {
+        if (__builtin_expect(!!(rax != NULL), 0)) {
             v1 = rax->f0xc_32;
             if (v1 != 4) {
                 if (v1 != 5) {
@@ -88,7 +88,7 @@ uint64_t sub_144fb98c0(struct s_144fb98c0_0 *a1)
     }
     v2 = rax->f0xc_32;
     if (v2 != 4) {
-        if (v2 == 5) {
+        if (__builtin_expect(!!(v2 == 5), 0)) {
             return ((uint64_t (*)(FD_ANYARGS))sub_1443b0ff0)(a1);
         }
         rax = (struct s_144fb98c0_33 *)(uint64_t)v2;

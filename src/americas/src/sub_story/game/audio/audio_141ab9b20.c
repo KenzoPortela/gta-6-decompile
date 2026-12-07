@@ -66,7 +66,7 @@ void sub_141ab9c30(struct s_141ab9c30_0 *a1, int32_t a2)
 
     if (a2 <= -1) {
         v1 = sub_145351dc0(&g_14ab5cdc0, 1970);
-        if ((uint32_t)v1 < a1->f0xa8_32) {
+        if (__builtin_expect(!!((uint32_t)v1 < a1->f0xa8_32), 0)) {
             sub_141ab9db0(a1, (uint32_t)v1);
             a1->f0xa8_32 = v1;
         }
@@ -90,7 +90,7 @@ void sub_141ab9c80(int32_t a1)
     }
     v1 = -a1;
     v2 = v1 < 0 ? a1 : v1;
-    if (v2 >= (int32_t)f32_to_i32_trunc(*(float_u *)(g_147593e70 + ((uint64_t)*(uint8_t *)&g_147593e7c << 2)))) {
+    if (__builtin_expect(!!(v2 >= (int32_t)f32_to_i32_trunc(*(float_u *)(g_147593e70 + ((uint64_t)*(uint8_t *)&g_147593e7c << 2)))), 0)) {
         sub_145827610();
         v3 = *(ptr_u *)&g_14ab56e38;
         *(uint8_t *)&g_14a9f49d7 = 1;
@@ -99,8 +99,8 @@ void sub_141ab9c80(int32_t a1)
             v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v4 << 3));
             v6 = (uint32_t)(((uint64_t)v3 - v5->f0x0_64) / v5->f0x8_32) & 0x1ffff;
             v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
-            *(ptr_u *)local_30 = local_38;
             v8 = (((uint32_t)v4 & 0x1f) << 17) | v6 | ((v7 << 5) & 0xffc00000);
+            *(ptr_u *)local_30 = local_38;
             local_3c = v8;
             *(uint32_u *)&local_38[4] = v8;
             *(ptr_u *)&local_30[8] = (void *)sub_1458562e0;
@@ -123,7 +123,7 @@ void sub_141ab9da0(struct s_14243d270_0 *a1, uint128_t a2)
 
 void sub_141ab9db0(struct s_141ab9db0_0 *a1, uint32_t a2)
 {
-    int32_t v1, v5, v6, v9, v13, v14, v17, v22, v23;
+    uint32_t v1, v5, v6, v9, v13, v14, v17, v22, v23;
     void *v2, *v7, *v10, *v15, *v18, *v21, *v24;
     uint64_t v3, v11, v19;
     struct s_141ab9db0_33 *v4;
@@ -132,7 +132,7 @@ void sub_141ab9db0(struct s_141ab9db0_0 *a1, uint32_t a2)
     struct s_141ab9db0_32 *v20;
 
     v1 = a1->f0x8_32;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         v2 = (void *)a1->f0x0_64;
         v3 = 0;
         for (;;) {
@@ -168,7 +168,7 @@ void sub_141ab9db0(struct s_141ab9db0_0 *a1, uint32_t a2)
     }
 break_b1:
     v9 = a1->f0x20_32;
-    if (v9 > 0) {
+    if (__builtin_expect(!!(v9 > 0), 0)) {
         v10 = (void *)a1->f0x18_64;
         v11 = 0;
         for (;;) {

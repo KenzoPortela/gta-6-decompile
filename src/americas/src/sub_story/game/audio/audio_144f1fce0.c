@@ -16,7 +16,7 @@ int32_t sub_144f1fce0(uint32_t a1, uint32_t a2)
     v3 = v1->f0xc_32;
     v4 = v1->f0x9c_32 + v3;
     v5 = v2 - v3;
-    if (v2 >= v3) {
+    if (__builtin_expect(!!(v2 >= v3), 0)) {
         v6 = v4 > v2;
     } else {
         v6 = 0;

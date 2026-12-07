@@ -31,7 +31,7 @@ int16_t sub_1450f8100(uint32_t a1)
                 v13 = ctz32(v12);
                 if (*(uint32_u *)(v11 + (uint64_t)v13 * 232) != a1) goto continue_1450f8172;
                 v14 = (v7 << 4) | v13;
-                if (v14 == -1) {
+                if (__builtin_expect(!!(v14 == -1), 1)) {
                     return v2;
                 }
                 return *(uint16_u *)(v3 + (uint64_t)(v14 >> 4) * 3728 + (uint64_t)(v13 & 0xf) * 232 + 24);

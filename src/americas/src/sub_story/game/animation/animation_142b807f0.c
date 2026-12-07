@@ -4,11 +4,11 @@
 
 int32_t sub_142b807f0(int32_t a1)
 {
-    if (a1 > -700727949) {
+    if (__builtin_expect(!!(a1 > -700727949), 0)) {
         if (a1 == -700727948) {
             return 2;
         }
-        if (a1 == 996632005) {
+        if (__builtin_expect(!!(a1 == 996632005), 0)) {
             return 5;
         }
         if (a1 == 2124988888) {

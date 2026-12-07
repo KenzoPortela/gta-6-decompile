@@ -15,7 +15,7 @@ int32_t sub_140074fa0(struct s_140074fa0_0 *a1)
     v2 = v1->f0x14_32;
     v3 = v1->f0x8_64;
     v4 = v1->f0x0_64;
-    if ((~v4 & 0xffff00000000) != 0) {
+    if (__builtin_expect(!!((~v4 & 0xffff00000000) != 0), 0)) {
         for (;;) {
             v5 = (uint16_t)(v4 >> 32) * v2;
             v6 = (void *)(v3 + v5);
@@ -30,7 +30,7 @@ int32_t sub_140074fa0(struct s_140074fa0_0 *a1)
             v4 = v10;
         }
         v11 = a1->f0x14_32;
-        if (v11 == 0) {
+        if (__builtin_expect(!!(v11 == 0), 0)) {
             v12 = 0xffffffff;
         } else {
             v13 = a1->f0x10_32;

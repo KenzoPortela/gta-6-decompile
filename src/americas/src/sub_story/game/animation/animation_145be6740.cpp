@@ -63,7 +63,7 @@ void sub_145be6740(struct class_146697800 *a1, struct class_1466998a0 *a2)
     v13 = *(uint128_t *)local_d8;
     v14 = *(uint128_t *)&local_d8[16];
     v15 = *(uint128_t *)&local_d8[32];
-    if (*(uint8_t *)(a1->f0x20_64 + 1841) == 1 && (a1->f0xf7a_8 & 2) != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(a1->f0x20_64 + 1841) == 1 && (a1->f0xf7a_8 & 2) != 0), 0)) {
         v16 = (struct s_145be6740_36 *)(a1->f0xf40_64 + 416);
     } else {
         v16 = ((struct s_140006c10_32 *)(((char *)((void *)a1)) + 2944));

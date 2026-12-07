@@ -44,7 +44,7 @@ uint64_t class_146282790::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 
     v1 = (struct s_1426bf550_32 *)sub_1426bf750(this);
     v2 = a2->f0x118_32;
     v3 = (uint64_t)v2 & 0x1ffff;
-    if (v3 != 0x1ffff) {
+    if (__builtin_expect(!!(v3 != 0x1ffff), 0)) {
         v4 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
         if (v4 == NULL) {
             v5 = 0;
@@ -56,8 +56,8 @@ uint64_t class_146282790::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 
     } else {
         v5 = 0;
     }
-    if (v5 != (uint64_t)v1) {
-        if (v1 == NULL) {
+    if (__builtin_expect(!!(v5 != (uint64_t)v1), 0)) {
+        if (__builtin_expect(!!(v1 == NULL), 1)) {
             v8 = 0x1ffff;
         } else {
             v9 = v1->f0x30_8;
@@ -135,10 +135,10 @@ void *sub_1426bf750(struct class_146282790 *a1)
     v2 = v1->f0x30_8;
     v3 = v1->f0x9c_32;
     v4 = ((uint64_t)(sub_144fc0fb0(v2, v3)));
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         return (void *)v4;
     }
-    if (v2 == 2) {
+    if (__builtin_expect(!!(v2 == 2), 0)) {
         v5 = sub_144eb3780(v3);
         if (v5 == 0) {
             v6 = 0;

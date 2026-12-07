@@ -11,7 +11,7 @@ int32_t sub_145266ef0(struct s_145266ef0_0 *a1, uint8_t a2)
 
     v1 = sub_145266f30(a1, a2);
     local_c = v1;
-    if ((int32_t)v1 > -1) {
+    if (__builtin_expect(!!((int32_t)v1 > -1), 0)) {
         v2 = (void *)a1->f0xb0_64;
         VCALL(v2, 29)(v2, &local_c);
         v1 = local_c;
@@ -23,7 +23,7 @@ int32_t sub_145266f30(struct s_145266f30_0 *a1, uint8_t a2)
 {
     uint32_t v1;
 
-    if (a1->f0xa6_16 != 0) {
+    if (__builtin_expect(!!(a1->f0xa6_16 != 0), 1)) {
         return 0xffffff9c;
     }
     if (a2 != 3) {

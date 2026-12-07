@@ -21,12 +21,12 @@ void sub_14004be40(void *a1, uint32_t a2)
     }
     v2 = *(uint64_u *)&g_1475289b0 + (uint64_t)a2 * 24;
     v3 = *(uint8_t *)(v2 + 20);
-    if ((v3 & 1) == 0) {
+    if (__builtin_expect(!!((v3 & 1) == 0), 0)) {
         v1 = *(uint32_u *)&g_149f361c8;
         *(uint32_u *)a1 = v1;
         return;
     }
-    if ((v3 & 6) == 2) {
+    if (__builtin_expect(!!((v3 & 6) == 2), 1)) {
         v1 = *(uint32_u *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_1475289a0 + ((uint64_t)*(uint32_u *)v2 << 5) + 8) + ((uint64_t)*(uint32_u *)(v2 + 4) << 6) + 8) + ((uint64_t)*(uint32_u *)(v2 + 12) << 4) + 8);
         *(uint32_u *)a1 = v1;
         return;

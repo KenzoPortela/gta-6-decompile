@@ -89,7 +89,7 @@ struct class_146511fb0 *class_146511fb0::ctor(uint64_t a2)
     ((struct class_14638beb0 *)((struct class_14638beb0 *)&self->f0x10_64))->ctor();
     self->f0x10_64 = (uint64_t)&g_1465121c0;
     self->f0x20_32 = 0;
-    if (*(int32_u *)&g_148fe6bd8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_148fe6bd8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_148fe6bd8);
         if (*(uint32_u *)&g_148fe6bd8 == -1) {
             ((struct class_14638beb0 *)((struct class_14638beb0 *)&g_148fe6bc8))->ctor();
@@ -163,11 +163,11 @@ uint64_t class_146511fb0::vf4(struct s_143821e10_1 *a2)
     uint128_t local_68;
 
     v1 = *(uint64_u *)(this->f0x8_64 + 8);
-    if ((uint8_t)sub_143821db0() == 0) {
-        v2 = 0.0f;
-    } else {
+    if (!((uint8_t)sub_143821db0() == 0)) {
         ((void (*)(FD_ANYARGS))sub_143821e10)(this, a2,   &v3);
         v2 = as_f32((uint32_t)v3);
+    } else {
+        v2 = 0.0f;
     }
     v4 = *(float_u *)&g_14abbef4c;
     v5 = ((struct s_1400016d0_33 *)(*(ptr_u *)&g_14ab56e38));
@@ -178,12 +178,12 @@ uint64_t class_146511fb0::vf4(struct s_143821e10_1 *a2)
         }
     }
     v7 = (struct s_143821c30_32 *)this->f0x8_64;
-    if ((uint8_t)sub_1450486f0(v7->f0x1c_32, ((void *)(v7->f0x20_64)), 0xaec0682700000000) == 0) {
+    if (!((uint8_t)sub_1450486f0(v7->f0x1c_32, ((void *)(v7->f0x20_64)), 0xaec0682700000000) == 0)) {
+        v8 = this->f0x20_f32;
+    } else {
         sub_144ec2da0(v7, ((struct s_140005030_32 *)(local_70)), 0xaec0682700000000);
         v8 = as_f32((uint32_t)sub_144ec2d90(*(uint32_u *)local_70, *(uint32_u *)&local_70[4]));
         v7 = (struct s_143821c30_32 *)this->f0x8_64;
-    } else {
-        v8 = this->f0x20_f32;
     }
     v9 = f32_fma(v2 - v8, f32_min_x86(1.0f, v4 * *(float_u *)(g_146173b50 + ((uint64_t)(*(uint8_t *)(((char *)(sub_140830a50(v1))) + 250) == 8) << 2))), v8);
     v10 = v_select32x4(insert128(0x3f800000, (uint32_t)-(int32_t)(v9 < -1.0f), 0, 32), u128(0xbf800000bf800000, 0xbf800000bf800000), insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v9)), 0, 32));

@@ -125,7 +125,7 @@ void sub_1422cabb0(struct class_14619dba0 *a1, struct s_141517e00_0 *a2, uint64_
             a1->f0x1a2_8 = 1;
             return;
         }
-        if ((a3 | v2) == 0) {
+        if (__builtin_expect(!!((a3 | v2) == 0), 0)) {
             return;
         }
         if (a3 != 0) {
@@ -148,12 +148,12 @@ void sub_1422cabb0(struct class_14619dba0 *a1, struct s_141517e00_0 *a2, uint64_
             return;
         }
     }
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         return;
     }
     v8 = 0;
 L_b11:
-    if ((uint8_t)sub_1413b8a20(((struct s_1404f4210_37 *)(((char *)((void *)a1)) + 368))) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1413b8a20(((struct s_1404f4210_37 *)(((char *)((void *)a1)) + 368))) == 0), 0)) {
         return;
     }
     v11 = (void *)(a1->f0x1a8_8 != 0 ? (uint64_t)a1 + 428 : 0);

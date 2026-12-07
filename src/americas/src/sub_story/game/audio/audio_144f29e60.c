@@ -15,7 +15,7 @@ struct s_144f29e60_16 *sub_144f29e60(struct s_144f29e60_0 *a1, void *a2)
     struct s_144f29e60_16 *v2;
 
     v1 = *(uint64_u *)(a1->f0x0_64 + 128);
-    if (v1 != (uint64_t)class_1462e6510__vf16) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_1462e6510__vf16), 0)) {
         ((fn_t)v1)(a1);
     } else {
         class_1462e6510__vf16((struct class_1462e6510 *)a1);
@@ -37,7 +37,7 @@ uint64_t class_1462e6510__vf16(struct class_1462e6510 *self)
     uint32_t v8;
 
     v1 = (void *)self->f0xf0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         return (uint64_t)v1;
     }
     v2 = *(ptr_u *)&g_14788fb50;

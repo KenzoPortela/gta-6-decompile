@@ -4,7 +4,7 @@
 
 int32_t sub_1431ad100(int32_t a1)
 {
-    if (a1 > 499655805) {
+    if (__builtin_expect(!!(a1 > 499655805), 0)) {
         if (a1 == 1902451285) {
             return 2;
         }

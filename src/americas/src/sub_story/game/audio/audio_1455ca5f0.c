@@ -8,14 +8,14 @@ void sub_1455ca5f0(struct s_1455ca5f0_0 *a1)
 {
     uint32_t v1, v4, v9;
     int32_t v2;
-    int64_t v3, v10;
+    uint64_t v3, v10;
     void *v5, *v6;
     uint64_t v7;
     struct s_1455ca5f0_32 *v8;
 
     v1 = a1->f0x24_32;
     v2 = v1 - 1;
-    if (v2 <= -1) {
+    if (__builtin_expect(!!(v2 <= -1), 1)) {
         return;
     }
     v3 = (uint32_t)v2;

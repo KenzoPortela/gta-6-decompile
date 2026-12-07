@@ -13,7 +13,7 @@ void *sub_145265ed0(uint64_t a1)
 
     v1 = (void *)(a1 & 0xfffffffffffffff0);
     v2 = *(uint64_u *)(*(uint64_u *)v1 + 288);
-    if (v2 != (uint64_t)class_1462e6510__vf36) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_1462e6510__vf36), 0)) {
         v3 = ((fn_t)v2)(v1, class_1462e6510__vf36);
     } else {
         v3 = ((void * (*)(FD_ANYARGS))class_1462e6510__vf36)((struct class_1462e6510 *)v1, 96);

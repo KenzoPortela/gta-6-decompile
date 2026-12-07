@@ -80,7 +80,7 @@ int32_t sub_145857dc0(uint32_t a1)
 
 void sub_145857de0(struct s_145857de0_0 *a1, uint32_t a2, struct s_145857de0_2 *a3)
 {
-    if (a2 == 2) {
+    if (__builtin_expect(!!(a2 == 2), 0)) {
         *(uint128_t *)((void *)a3 + 16) = *(uint128_t *)a1;
         a3->f0x20_32 = a1->f0x10_8;
     }
@@ -89,7 +89,7 @@ void sub_145857de0(struct s_145857de0_0 *a1, uint32_t a2, struct s_145857de0_2 *
 
 void sub_145857e00(struct s_145857e00_0 *a1, uint32_t a2, struct s_145857e00_2 *a3, float a4)
 {
-    if (a2 == 1) {
+    if (__builtin_expect(!!(a2 == 1), 0)) {
         a3->f0x10_32 = a1->f0x0_32;
         a3->f0x14_f32 = a4 * a1->f0x4_f32;
     }
@@ -119,7 +119,7 @@ int32_t sub_145857e50(uint32_t a1)
 
 void sub_145857e70(uint32_t a1, uint32_t a2, void *a3)
 {
-    if (a1 <= 3) {
+    if (__builtin_expect(!!(a1 <= 3), 0)) {
         if (a2 <= 4) {
             memcpy(g_147b95d10 + (uint64_t)a1 * 1360 + (uint64_t)a2 * 272, a3, 272); return;
         }

@@ -40,11 +40,11 @@ int32_t sub_141b94380(void *a1, struct class_14655f2f0 *a2, uint64_t a3, uint8_t
     *(uint64_u *)&local_108[16] = *(uint64_u *)&g_1498fb0a0;
     sub_14521d490(a2, local_108, __noarg);
     v1 = *(ptr_u *)&local_108[8];
-    v2 = *(ptr_u *)local_108;
     *(uint128_t *)a1 = 0;
+    v2 = *(ptr_u *)local_108;
     v3 = (struct s_141b94380_33 *)v1->f0x0_64;
     sub_1401cfec0(v2, v3, v1->f0x30_32, v3->f0x4_32, v3->f0x0_32, a1);
-    if (a4 != 0) {
+    if (__builtin_expect(!!(a4 != 0), 0)) {
         if ((uint8_t)sub_1453eebc0(a2->f0x48_64) != 0) {
             ((uint64_t (*)(FD_ANYARGS))sub_140c35620)(a2->f0x48_64,   &v4);
             v5 = (uint32_t)v4;

@@ -54,7 +54,7 @@ void class_1463cdc30::vf5()
 {
     uint64_t v1;
 
-    if (this->f0x8_64 == 0) {
+    if (__builtin_expect(!!(this->f0x8_64 == 0), 0)) {
         v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146dec588)))));
         this->vt->vf1(this, v1, 1); return;
     }
@@ -91,7 +91,7 @@ void *class_1463cdc30::vf13(void *a2)
 {
     void *v1;
 
-    if ((*(uint8_t *)(this->f0x8_64 + 72) & 1) != 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(this->f0x8_64 + 72) & 1) != 0), 0)) {
         v1 = ((char *)((void *)this)) + 464;
     } else {
         v1 = (void *)this->f0x40_64;
@@ -114,7 +114,7 @@ void class_1463cdbb0::vf5()
 {
     uint64_t v1;
 
-    if (this->f0x8_64 == 0) {
+    if (__builtin_expect(!!(this->f0x8_64 == 0), 0)) {
         v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146dec4a8)))));
         this->vt->vf1(this, v1, 1); return;
     }

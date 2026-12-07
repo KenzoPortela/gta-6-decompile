@@ -14,7 +14,7 @@ void sub_145755b00(struct s_145755b00_0 *a1, void *a2, void *a3, void *a4, uint6
     v2 = a6;
     v3 = *(uint128_t *)a4;
     v4 = *(uint128_t *)a3;
-    if (a7 != 0) {
+    if (__builtin_expect(!!(a7 != 0), 0)) {
         *(uint128_t *)a2 = v_fadd32x4(v4, v3);
         return;
     }

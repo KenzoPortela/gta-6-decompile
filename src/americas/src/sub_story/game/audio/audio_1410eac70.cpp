@@ -7,13 +7,13 @@ int32_t class_14651a0e0::vf50()
 {
     uint64_t rsi;
     uint32_t v1, v2;
-    int32_t v3;
+    uint32_t v3;
     uint64_t v4;
     void *v5;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
     v2 = (int32_t)(this->f0xd0_32 << 7) >> 25;
-    if (v2 <= 7 && ((uint32_t)152 >> (v2 & 0x1f)) & 1) {
+    if (__builtin_expect(!!(v2 <= 7 && ((uint32_t)152 >> (v2 & 0x1f)) & 1), 0)) {
         return v1;
     }
     v3 = this->f0x68_32;

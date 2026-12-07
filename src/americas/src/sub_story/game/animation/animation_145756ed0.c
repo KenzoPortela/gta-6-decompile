@@ -17,9 +17,9 @@ void sub_145756ed0(struct s_145756ed0_0 *a1, void *a2, uint64_t a3)
     v1 = a1->f0x0_64;
     v2 = ((a3 > 8 ? a3 : 8) + 7) & 0xfffffffffffffff8;
     v3 = (v2 << 7) + (v2 << 3);
-    if (v1 == 0) {
-        v4 = *(ptr_u *)&g_14abcc310;
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         local_14 = 67;
+        v4 = *(ptr_u *)&g_14abcc310;
         v5 = v4->vt->vf14__purecall(v4, a2, v3, &local_14);
     } else {
         v6 = *(ptr_u *)&g_14abcc310;

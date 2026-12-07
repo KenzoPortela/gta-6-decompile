@@ -48,7 +48,7 @@ uint64_t class_1466851e0::vf70()
     }
     sub_14186adf0(this);
     v4 = (struct s_14186ad00_34 *)sub_144ed8740(v1->f0x9c_32);
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         v5 = sub_144ffea40(v4->f0x54_32);
         if ((uint8_t)v5 != 0) {
             return ((uint64_t)(sub_1451f2f80(v1)));
@@ -64,7 +64,7 @@ int8_t sub_14186add0(void *a1)
 {
     uint8_t v1;
 
-    if (*(uint8_t *)(((char *)(a1)) + 48) == 2) {
+    if (__builtin_expect(!!(*(uint8_t *)(((char *)(a1)) + 48) == 2), 0)) {
         v1 = (uint8_t)(*(uint8_t *)(((char *)(a1)) + 250) - 15) < 253;
     } else {
         v1 = 1;

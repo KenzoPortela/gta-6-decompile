@@ -9,7 +9,7 @@ void *sub_142100420(struct s_142100420_0 *a1)
     uint64_t v2, v3;
     struct class_14663bde0 *v4;
 
-    if (a1->f0x210_64 >= 72) {
+    if (__builtin_expect(!!(a1->f0x210_64 >= 72), 1)) {
         v1 = (void *)a1->f0x208_64;
         v2 = (((uint64_t)v1 + 71) & 0xfffffffffffffff8) + 8;
         a1->f0x208_64 = v2;

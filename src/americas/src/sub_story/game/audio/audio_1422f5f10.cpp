@@ -155,7 +155,7 @@ void sub_1422f60f0(struct s_1422f60f0_0 *a1, void *a2)
         return;
     }
     if (((a2 == NULL) | (v1 == NULL)) == 0) {
-        if ((uint32_t)strcmp(v1, a2) == 0) {
+        if (__builtin_expect(!!((uint32_t)strcmp(v1, a2) == 0), 0)) {
             return;
         }
         v2 = (int32_t)strlen(a2);
@@ -192,8 +192,8 @@ struct class_1461ac220 *class_1461ac220::ctor()
     *(v256_u *)self = v256(0, 0, 0, 0);
     ((struct class_1461abe30 *)((struct class_1461abe30 *)self))->ctor();
     self->vt = ((struct class_1461ac220_vtbl *)((void *)&g_1461afca0));
-    self->f0x10_64 = (uint64_t)&g_1461abe98;
     self->f0x18_64 = (uint64_t)&g_1461abea8;
+    self->f0x10_64 = (uint64_t)&g_1461abe98;
     self->f0x30_64 = sub_144fb5bf0(0, 0xffffffff);
     self->vt = ((struct class_1461ac220_vtbl *)((void *)&g_1461ac220));
     self->f0x10_64 = (uint64_t)&g_1461ac2a0;
@@ -998,7 +998,7 @@ struct class_14659e650 *sub_1422f7120(void)
 
 void sub_1422f7130(uint64_t a1, struct class_1461ac120 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1461ac120 *)(a2))->ctor(); return;
     }
     return;

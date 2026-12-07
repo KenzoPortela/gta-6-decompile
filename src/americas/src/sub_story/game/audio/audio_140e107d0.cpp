@@ -53,7 +53,7 @@ void sub_140e10850(struct s_140e10850_0 *a1)
     uint64_t v4, v5;
 
     v1 = (struct s_140e10c50_0 *)a1->f0x0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_140e10c50(v1, a1);
     }
     v2 = (void *)a1->f0x10_64;
@@ -108,7 +108,7 @@ struct class_1465d2220 *class_1465d2220::vf3(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -149,7 +149,7 @@ struct class_14647b780 *class_14647b780::vf3(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -184,7 +184,7 @@ struct class_14647d680 *class_14647d680::vf3(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -219,7 +219,7 @@ void sub_140e10c00(void *a1, uint32_t a2)
     v1 = ((char *)(a1)) + (uint64_t)a2 * 24;
     v2 = ((char *)(v1)) + 32;
     v3 = ((struct s_1400095a0_32 *)(*(ptr_u *)v2));
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_14055dec0(((void *)(v3->f0x28_64)));
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 48);
     }
@@ -263,7 +263,7 @@ __regs_t sub_140e10c50(struct s_140e10c50_0 *a1, struct s_140e10c50_1 *a2)
         v9 = 0;
         do {
             v10 = ((char *)(v8)) + v9;
-            if (v10 == rax && *(uint8_t *)(((char *)((void *)a1)) + v9 + 2536) != 0) {
+            if (__builtin_expect(!!(v10 == rax && *(uint8_t *)(((char *)((void *)a1)) + v9 + 2536) != 0), 1)) {
                 *(uint8_t *)(((char *)(v10)) + 2528) = 0;
                 return __tailcall(sub_144ecfdc0(v5));
             }
@@ -285,7 +285,7 @@ void class_14647b780::ctor()
     this->vt = ((struct class_14647b780_vtbl *)((void *)&g_14647b780));
     v1 = (void *)this->f0x38_64;
     v2 = this->f0x30_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 * 1808;
         v4 = 0;
         do {

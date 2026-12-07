@@ -56,7 +56,7 @@ int32_t sub_141154380(struct s_1424afed0_0 *a1, uint32_t a2)
         v3 = v6 >= a2 ? v4 : ~v4 + v3;
         rax = (void *)(v6 < a2 ? (uint64_t)v5 + 72 : (uint64_t)rax);
     } while ((int64_t)v3 > 0);
-    if ((uint64_t)rax != (uint64_t)v2 + (uint64_t)v1 * 72 && *(uint32_u *)rax == a2) {
+    if (__builtin_expect(!!((uint64_t)rax != (uint64_t)v2 + (uint64_t)v1 * 72 && *(uint32_u *)rax == a2), 0)) {
         return sub_1424afed0(a1, rax + 8);
     }
     return ((uint64_t)rax & 0xffffffffffffff00) | 1;
@@ -69,7 +69,7 @@ uint64_t sub_1411543f0(uint64_t a1, struct s_1411543f0_1 *a2, void *a3)
     uint8_t local_128[258];
 
     v1 = a1 & 0xfffffffffffffff0;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (struct class_146600350 *)a2->f0x10_64;
         if (v2 != NULL) {
             *(uint16_u *)local_128 = 0;

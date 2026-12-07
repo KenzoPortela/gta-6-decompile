@@ -14,7 +14,7 @@
 int8_t sub_140881410(struct class_1461dc790 *a1, struct s_140881410_1 *a2)
 {
     void *v1, *v2, *v10, *v11;
-    uint32_t v3;
+    int32_t v3;
     uint16_t v4;
     uint64_t v5;
     uint128_t v6, v7, v8, v9;
@@ -28,7 +28,7 @@ int8_t sub_140881410(struct class_1461dc790 *a1, struct s_140881410_1 *a2)
     v3 = *(uint32_u *)&g_14aa31a7c;
     v4 = *(uint16_u *)(sub_1408815c0(a2->f0x30_32) + 162);
     v5 = sub_140881640(v4);
-    if (sub_144da31b0((void *)a1 + 384) != 0) {
+    if (__builtin_expect(!!(sub_144da31b0((void *)a1 + 384) != 0), 0)) {
         sub_14140cd60(a2);
         if ((uint8_t)v5 != 0) {
             v6 = 0;
@@ -90,7 +90,7 @@ void sub_140881680(struct s_140881680_0 *a1)
     uint128_t local_18;
 
     v1 = (void *)sub_1408815c0(a1->f0x30_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = NULL;
     } else {
         v2 = (struct s_1408816e0_1 *)VCALL(v1, 20)(v1, 0);

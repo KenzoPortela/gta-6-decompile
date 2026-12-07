@@ -48,7 +48,7 @@ void sub_1429edae0(struct s_1429edae0_0 *a1, struct s_1429edae0_1 *a2)
         ((fn_t)v10)(((uint64_t)v9 + 87) & 0xfffffffffffffff0, v8);
     }
     v11 = *(uint64_u *)(v9 + 64);
-    if (v11 != 0) {
+    if (__builtin_expect(!!(v11 != 0), 0)) {
         ((fn_t)v11)(((uint64_t)v9 + 23) & 0xfffffffffffffff0);
     }
     return;

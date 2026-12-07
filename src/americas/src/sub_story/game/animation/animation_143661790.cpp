@@ -326,7 +326,7 @@ void sub_143661cc0(struct s_143661cc0_0 *a1, struct s_143661cc0_1 *a2, struct s_
     }
     v14 = (struct s_1455c0990_0 *)sub_144f96a30(a2->f0x88_64);
     a1->f0x0_32 = 0;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         v15 = ((struct s_1405a6a00_1 *)(*(ptr_u *)&local_54[4]));
         v16 = ((struct s_140007b80_0 *)(*(ptr_u *)&local_c8[80]));
         *(uint32_u *)&local_54[16] = 1;
@@ -353,7 +353,7 @@ void sub_143661cc0(struct s_143661cc0_0 *a1, struct s_143661cc0_1 *a2, struct s_
             VCALL(v20, 4)(v20, a2, a1);
             if (*(uint32_u *)v23 == 0) goto continue_b33;
             v24 = *(uint32_u *)&local_54[16];
-            if (v24 == 0) {
+            if (__builtin_expect(!!(v24 == 0), 1)) {
                 *(uint32_u *)&local_54[16] = 0;
             } else {
                 *(uint64_u *)&local_c8[88] = v22;
@@ -393,15 +393,15 @@ void sub_143661cc0(struct s_143661cc0_0 *a1, struct s_143661cc0_1 *a2, struct s_
                         v34 = (uint32_t)sub_143659ca0(((struct s_140006c10_32 *)(*(uint64_u *)&local_c8[88])), v33);
                         v35 = v32 + (uint32_t)(v34 < 2 ? 1 : v34) - 1;
                         *(uint32_u *)&local_54[16] = v35;
-                        if ((uint32_t)v32 == v35) {
+                        if (__builtin_expect(!!((uint32_t)v32 == v35), 0)) {
                             v36 = v35;
                             goto continue_b29;
                         }
                         v37 = 1;
                         do {
                             v38 = *(uint64_u *)&local_54[4];
-                            v39 = (uint32_t)v32;
                             *(uint64_u *)&local_c8[104] = (uint32_t)v32 + 1;
+                            v39 = (uint32_t)v32;
                             v40 = (v39 << 3) + (v39 << 4);
                             v41 = v38 + v40;
                             *(uint32_u *)v41 = 4;
@@ -655,7 +655,7 @@ void sub_143662470(struct s_143662470_0 *a1, struct s_143662470_1 *a2)
     void *v2, *v10, *v12, *v16;
     struct s_143662470_32 *v3;
     struct class_1464846e0 *v4, *v5;
-    uint16_t v6;
+    int16_t v6;
     uint64_t v7, v8, v9, v11, v13;
     struct s_143662470_33 *v14;
     uint32_t v15;

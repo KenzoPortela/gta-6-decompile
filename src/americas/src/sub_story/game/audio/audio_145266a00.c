@@ -53,7 +53,7 @@ void sub_145266a90(struct s_145266a90_0 *a1)
         }
     }
     v2 = (struct s_145266a90_32 *)a1->f0x8_64;
-    if ((v2->f0x18_8 & 2) != 0) {
+    if (__builtin_expect(!!((v2->f0x18_8 & 2) != 0), 1)) {
         return;
     }
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 13))(v2)   == 0) {
@@ -116,7 +116,7 @@ void sub_145266c70(struct s_145266c70_0 *a1, float a2)
     bool v12, v20;
 
     v1 = (struct s_145266c70_32 *)a1->f0x8_64;
-    if ((v1->f0x18_8 & 2) != 0) {
+    if (__builtin_expect(!!((v1->f0x18_8 & 2) != 0), 1)) {
         return;
     }
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 13))(v1)   == 0) {
@@ -144,7 +144,7 @@ void sub_145266c70(struct s_145266c70_0 *a1, float a2)
     v8 = v3->f0x10_f32 - v3->f0x14_f32;
     v9 = ((uint64_t)a1 & 0xffffffffffffff00) | *(uint8_t *)(v5 + 12);
     v10 = (uint8_t)sub_144da4370(v9);
-    if (v10 != 0) {
+    if (__builtin_expect(!!(v10 != 0), 0)) {
         v11 = 0.02f;
     } else {
         v9 = ((uint64_t)a1 & 0xffffffffffffff00) | *(uint8_t *)(v5 + 13);
@@ -171,7 +171,7 @@ void sub_145266c70(struct s_145266c70_0 *a1, float a2)
     }
 L_b18:
     v15 = v2 & 2;
-    if (v15 != 0) {
+    if (__builtin_expect(!!(v15 != 0), 1)) {
         v16 = v15;
         if (v16 == 0) {
             return;

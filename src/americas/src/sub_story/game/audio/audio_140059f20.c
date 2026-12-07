@@ -63,7 +63,7 @@ uint64_t sub_14005a010(struct s_14005a010_0 *a1)
     struct s_140059f30_0 *v2;
 
     v1 = a1->f0x180_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = NULL;
     } else {
         v2 = (struct s_140059f30_0 *)sub_144f97130(24);

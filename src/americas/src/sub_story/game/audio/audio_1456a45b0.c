@@ -45,7 +45,7 @@ void sub_1456a4660(struct s_1456a4660_0 *a1, void *a2, uint128_t a3)
 
     v1 = (void *)a1->f0x3a0_64;
     if (v1 != NULL) {
-        if (as_f32((uint32_t)a3) > 1e-6f) {
+        if (__builtin_expect(!!(as_f32((uint32_t)a3) > 1e-6f), 1)) {
             v2 = VCALL(v1, 11)(v1);
             v3 = (void *)a1->f0x3a0_64;
             v4 = VCALL(v3, 33)(v3, a3);

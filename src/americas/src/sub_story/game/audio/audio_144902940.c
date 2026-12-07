@@ -241,10 +241,10 @@ int32_t sub_144902cc0(uint32_t a1)
 {
     uint32_t v1;
 
-    if (a1 == 0x994edfe1) {
+    if (__builtin_expect(!!(a1 == 0x994edfe1), 0)) {
         return 0;
     }
-    if (*(uint32_u *)&g_146dbef8c == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_146dbef8c == a1), 0)) {
         return 1;
     }
     if (*(uint32_u *)&g_146dbef90 == a1) {
@@ -274,7 +274,7 @@ uint64_t sub_144902d30(uint32_t a1)
 {
     uint64_t v1;
 
-    if (*(uint32_u *)&g_146dbef80 == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_146dbef80 == a1), 0)) {
         return 0;
     }
     if (*(uint32_u *)&g_146dbef78 == a1) {

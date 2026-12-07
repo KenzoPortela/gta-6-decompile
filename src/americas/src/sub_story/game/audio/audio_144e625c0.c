@@ -47,8 +47,8 @@ uint64_t sub_144e625c0(struct s_144e625c0_0 *a1)
     if (v12 == 0) {
         return ((uint64_t)v12 & 0xffffffffffffff00) | 1;
     }
-    v13 = (void *)a1->f0x28_64;
     v14 = ((uint64_t)v12 << 3) - 8;
+    v13 = (void *)a1->f0x28_64;
     v15 = 0;
     for (;;) {
         v16 = *(ptr_u *)(v13 + v15);

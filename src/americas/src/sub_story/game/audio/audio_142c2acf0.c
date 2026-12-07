@@ -10,7 +10,7 @@ void *sub_142c2acf0(uint32_t a1)
     uint32_t v2, v7, v14, v15, v16;
     void *v3, *v4, *v8, *v10, *v11;
     uint64_t v5, v6, v12, v13;
-    int32_t v9;
+    uint32_t v9;
 
     v1 = *(ptr_u *)&g_148568438;
     if (((a1 == 0) | (v1 == NULL)) != 0) {

@@ -7,7 +7,7 @@
 
 int32_t sub_144f87a90(struct s_144f87a90_0 *a1)
 {
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return 0;
     }
     if ((a1->f0x1_32 & 0xc) == 4) {

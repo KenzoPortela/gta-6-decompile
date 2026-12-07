@@ -20,7 +20,7 @@ int32_t class_14664d770__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
     }
     v2 = (struct s_14116b810_33 *)sub_144da6540(v1->f0x9c_32);
     if (v2 != NULL && v2->f0x10c8_64 != 0) {
-        if ((uint8_t)sub_14116b860() != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_14116b860() != 0), 0)) {
             return 1;
         }
     }

@@ -30,8 +30,8 @@ uint64_t sub_140685260(void)
         }
     } else {
         v8 = (void *)v1->f0x18_64;
-        v9 = *(ptr_u *)&g_14ab83ec0;
         v10 = v1->f0x14_32 - 1;
+        v9 = *(ptr_u *)&g_14ab83ec0;
         v11 = v10 >> 1;
         v12 = *(uint32_u *)(v8 + (v11 << 2));
         v5 = v9 + v12;

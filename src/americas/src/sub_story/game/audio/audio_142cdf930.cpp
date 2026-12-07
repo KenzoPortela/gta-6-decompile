@@ -122,7 +122,7 @@ uint64_t class_14635c940::vf20(struct s_142cdf930_1 *a2)
         }
     L_b13:
         v17 = ((uint64_t)(sub_1450e1520(*(uint32_u *)v11)));
-        if (v17 == 0) {
+        if (__builtin_expect(!!(v17 == 0), 0)) {
             sub_14052a0c0(((struct class_1465a8b10 *)(*(uint64_u *)&g_14ab56e30)), ((struct s_1400016d0_33 *)(v6)), *(uint16_u *)(((char *)(v6)) + 192), 0x20019, 1, 1, 1, 1, 5);
             v17 = ((uint64_t)(sub_1450e1520(*(uint32_u *)v11)));
             if (v17 == 0) {
@@ -299,8 +299,8 @@ L_b71:
         }
     }
     sub_145072400(((struct s_1400ff690_0 *)(local_2b8)), ((struct s_1404e9720_34 *)(v48)));
-    v50 = *(uint128_t *)&g_14abb6900;
     *(uint128_t *)&local_2a9[65] = 0;
+    v50 = *(uint128_t *)&g_14abb6900;
     *(uint128_u *)&local_2a9[89] = v50;
     *(uint16_u *)&local_2a9[105] = 0;
     *(uint64_u *)&local_2a9[113] = 0x300000002;
@@ -346,7 +346,7 @@ void sub_142cdff70(struct s_142cdff70_0 *a1, struct s_142cdff70_1 *a2)
     }
     v4 = (struct s_142cdff70_35 *)a1->f0x10_64;
     v5 = ((uint64_t)(sub_1450e1520(v4->f0x9c_32)));
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 0)) {
         sub_14052a0c0(((struct class_1465a8b10 *)(*(uint64_u *)&g_14ab56e30)), v4, v4->f0xc0_16, 0x20019, 1, 1, 1, 1, 5);
         v5 = ((uint64_t)(sub_1450e1520(v4->f0x9c_32)));
         if (v5 == 0) {
@@ -439,10 +439,10 @@ uint64_t class_14635c7b0::vf20(struct s_142ce00d0_1 *a2)
     v11 = ((char *)(v8)) + 156;
     v12 = *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)(uint8_t)v10 << 2) + 36);
     v13 = (struct s_142ce00d0_35 *)sub_1450e1520(*(uint32_u *)v11);
-    if (v13 == NULL) {
+    if (__builtin_expect(!!(v13 == NULL), 0)) {
         sub_14052a0c0(((struct class_1465a8b10 *)(*(uint64_u *)&g_14ab56e30)), ((struct s_1400016d0_33 *)(v8)), *(uint16_u *)(((char *)(v8)) + 192), 0x20019, 1, 1, 1, 1, 5);
         v13 = (struct s_142ce00d0_35 *)sub_1450e1520(*(uint32_u *)v11);
-        if (v13 == NULL) {
+        if (__builtin_expect(!!(v13 == NULL), 0)) {
             return 0;
         }
     }

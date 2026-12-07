@@ -19,7 +19,7 @@ void sub_141a27e60(struct s_141a27e60_0 *a1)
     if ((uint8_t)sub_141a27ee0(a1) == 0) {
         return;
     }
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 18))(a1, 0xa9cc1a47)   == 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a1, 18))(a1, 0xa9cc1a47)   == 0), 1)) {
         sub_141a28010(a1, 0); return;
     }
     v1 = a1->f0x16c_32;
@@ -71,7 +71,7 @@ int32_t sub_141a27ee0(struct s_141a27ee0_0 *a1)
     if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 18))(a1, 0x46ec9cb9)   != 0) {
         return v2;
     }
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 18))(a1, 0xa9cc1a47)   == 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a1, 18))(a1, 0xa9cc1a47)   == 0), 1)) {
         return 0;
     }
     v3 = a1->f0x16c_32;

@@ -8,17 +8,17 @@ uint64_t sub_1455c93d0(void *a1, void *a2, struct s_1455c93d0_2 *a3)
     uint8_t v2, v3, v6, v8, v9, v10;
     uint64_t v4;
     uint32_t v5;
-    uint16_t v7;
+    int16_t v7;
 
     v1 = (struct s_1455c93d0_16 *)a3->f0x8_64;
     v2 = v1->f0x1d_8;
-    if (v2 > 3) {
+    if (__builtin_expect(!!(v2 > 3), 0)) {
         return (uint64_t)v1;
     }
     switch ((uint64_t)v2) {
     case 0:
         v3 = *(uint8_t *)(a1 + 40);
-        if (v3 == 1) {
+        if (__builtin_expect(!!(v3 == 1), 0)) {
             if (*(uint64_u *)a2 != v1->f0x24_64) goto L_b18;
         } else if (v3 == 0) {
             v4 = v1->f0x24_64;

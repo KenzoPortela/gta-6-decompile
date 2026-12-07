@@ -7,7 +7,7 @@ void sub_144767c00(void *a1, uint8_t a2)
 {
     uint32_t v1;
 
-    if (a2 > 2) {
+    if (__builtin_expect(!!(a2 > 2), 0)) {
         v1 = 0x1ffff;
     } else {
         v1 = *(uint32_u *)(g_146d77fb8 + ((uint64_t)a2 << 2));

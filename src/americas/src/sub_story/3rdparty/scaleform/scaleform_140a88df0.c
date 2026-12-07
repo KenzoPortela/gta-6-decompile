@@ -66,7 +66,7 @@ void sub_140a88ec0(struct s_140a88ec0_0 *a1, struct s_140a88ec0_1 *a2)
     if (v1 != NULL) {
         v1->f0x8_64 = (uint64_t)a2;
     }
-    if (a1->f0x0_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_64 == 0), 0)) {
         a1->f0x0_64 = (uint64_t)a2;
     }
     a1->f0x10_32 = a1->f0x10_32 + 1;

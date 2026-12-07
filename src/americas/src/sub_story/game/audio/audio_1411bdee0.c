@@ -7,7 +7,7 @@
 void sub_1411bdee0(struct s_1411bdee0_0 *a1, uint32_t a2, struct s_1411bdf50_0 *a3)
 {
     uint8_t v1;
-    uint32_t v2;
+    int32_t v2;
     uint64_t v3;
     void *v4;
 

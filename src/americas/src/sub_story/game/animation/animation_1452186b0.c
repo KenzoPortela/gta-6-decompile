@@ -36,7 +36,7 @@ uint64_t sub_1452186b0(uint64_t a1, struct s_1452186b0_1 *a2, struct s_1452186b0
     v5 = f32_max_x86(as_f32((uint32_t)(v4 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)v4));
     v6 = sub_145218a40(*(uint8_t *)(a3->f0x50_64 + 4));
     sub_145218ac0(local_6c, a2, v3);
-    if (a3->f0x80_8 == 1) {
+    if (__builtin_expect(!!(a3->f0x80_8 == 1), 0)) {
         v7 = v1->f0x34_32;
         if ((((v7 & 0x280000) == 0x80000) | (((uint8_t)v7 & 1) == 0)) == 0) {
             __unknown("unlifted vcvtph2ps",   v1->f0xea_16,   &v8);
@@ -52,7 +52,7 @@ uint64_t sub_1452186b0(uint64_t a1, struct s_1452186b0_1 *a2, struct s_1452186b0
         }
     } else {
         local_70 = 0;
-        if ((uint8_t)sub_145218c40(a3, &local_70, 0) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_145218c40(a3, &local_70, 0) != 0), 0)) {
             v11 = as_f32(local_70);
             if (!(v5 > 0.005f)) {
                 __unknown("unlifted vcvtph2ps",   v1->f0xea_16,   &v12);
@@ -72,7 +72,7 @@ uint64_t sub_1452186b0(uint64_t a1, struct s_1452186b0_1 *a2, struct s_1452186b0
 L_b6:
     sub_145218a50(a2, v3, 0xbfdf66f3);
     ((uint64_t (*)(FD_ANYARGS))sub_145218b70)(a2, v3, 1.0f,   &v10);
-    if ((uint8_t)v6 == 0) {
+    if (__builtin_expect(!!((uint8_t)v6 == 0), 1)) {
         return sub_145218d70(a3, *(float_u *)(a3->f0x50_64 + 68) * 0.017453292f);
     }
 L_b7:

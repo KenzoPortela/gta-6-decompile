@@ -19,7 +19,7 @@ void sub_1451e2e90(struct s_1451e2e90_0 *a1)
     uint128_t v9;
 
     v1 = (struct s_1451e2e90_32 *)a1->f0x18_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = (struct s_1451e2f50_1 *)a1->f0xc0_64;
@@ -34,7 +34,7 @@ void sub_1451e2e90(struct s_1451e2e90_0 *a1)
             v2 = ((int32_t (*)(FD_ANYARGS))class_14667ed10__vf5)((struct class_14667ed10 *)v1, v3, 80);
         }
     }
-    if ((uint32_t)v2 != a1->f0x1bc_16) {
+    if (__builtin_expect(!!((uint32_t)v2 != a1->f0x1bc_16), 0)) {
         v5 = (struct s_1451e2e90_32 *)a1->f0x18_64;
         v6 = (struct s_1451e2e90_33 *)VCALL(v5, 37)(v5, (uint32_t)v2);
         if (v6 != NULL) {

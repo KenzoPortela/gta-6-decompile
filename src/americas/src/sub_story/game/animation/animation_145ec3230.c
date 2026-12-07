@@ -16,15 +16,15 @@ uint64_t sub_145ec3230(void)
     *(uint8_t *)&g_147bdd210 = 1;
     v2 = *(v256_t *)&g_146165f80;
     *(uint64_u *)&g_147bdd2a0 = 0;
-    *(ptr_u *)&g_147bdd2a8 = (void *)sub_140004380;
     v3 = *(uint64_u *)&g_14abce390;
+    *(ptr_u *)&g_147bdd2a8 = (void *)sub_140004380;
     *(uint64_u *)&g_147bdd2b0 = 0;
     *(v256_u *)&g_147bdd214 = v1;
     *(uint32_u *)&g_147bdd234 = 0x1010101;
     *(uint16_u *)&g_147bdd238 = 257;
     *(uint8_t *)&g_147bdd23a = 0;
-    *(uint8_t *)&g_147bdd240 = 0;
     *(uint64_u *)&g_147bdd244 = 0x40accccd3e4ccccd;
+    *(uint8_t *)&g_147bdd240 = 0;
     *(uint64_u *)((void *)&g_147bdd244 + 8) = 0x3f8000003f333333;
     v4 = *(v256_t *)&g_146165f60;
     *(uint64_u *)&g_147bdd254 = 0x3f8ccccd3e4ccccd;

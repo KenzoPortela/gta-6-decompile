@@ -21,7 +21,7 @@
 
 void *sub_1445edaa0(uint32_t a1)
 {
-    if (a1 > 5) {
+    if (__builtin_expect(!!(a1 > 5), 0)) {
         return (void *)"Invalid Namespace type";
     }
     return *(ptr_u *)(g_14663fce8 + ((uint64_t)a1 << 3));
@@ -94,7 +94,7 @@ void sub_1445edac0(void *a1, struct s_1445edac0_1 *a2, struct s_1445edac0_2 *a3)
             sub_1445c1b20(a1, v12->f0x0_64, v12->f0x20_32); return;
         case 12:
             v13 = (struct s_1445edac0_33 *)a2->f0x10_64;
-            if (v13 == NULL) {
+            if (__builtin_expect(!!(v13 == NULL), 0)) {
                 v6 = (struct s_1445edac0_33 *)a3->f0x10_64;
                 goto L_b10;
             }

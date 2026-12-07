@@ -142,7 +142,7 @@ __regs_t sub_1426b0b60(struct s_1426b0b60_0 *a1)
         v4 = *(uint32_u *)v1;
     }
     rax = (struct s_142971a70_0 *)sub_144fa1860(v4);
-    if (rax == NULL) {
+    if (__builtin_expect(!!(rax == NULL), 1)) {
         if (v3 == NULL) {
             return __tailcall(sub_1426b1080());
         }
@@ -217,12 +217,12 @@ __regs_t sub_1426b0b60(struct s_1426b0b60_0 *a1)
         v20 = *(ptr_u *)&g_14abb6918;
         v21 = v10 & 0x1ffff;
         v22 = *(uint32_u *)(v20->f0x28_64 + ((uint64_t)v21 << 2));
-        if ((~v22 & v20->f0x30_32) != 0 || (v22 & 0x7fe0000) != (v10 & 0xfffe0000)) {
+        if (__builtin_expect(!!((~v22 & v20->f0x30_32) != 0 || (v22 & 0x7fe0000) != (v10 & 0xfffe0000)), 1)) {
             rax = (struct s_142971a70_0 *)v3;
             return __regs(  (uint64_t)rax,   xmm0);
         }
         v23 = (void *)v20->f0x0_64;
-        if (((v23 == NULL) | (v5 == NULL)) != 0) {
+        if (__builtin_expect(!!(((v23 == NULL) | (v5 == NULL)) != 0), 0)) {
             rax = (struct s_142971a70_0 *)v3;
             return __regs(  (uint64_t)rax,   xmm0);
         }
@@ -257,7 +257,7 @@ __regs_t sub_1426b0dc0(struct s_1426b0dc0_0 *a1)
     v3 = sub_144da10f0(v2);
     if (v3 != 0) {
         rax = (struct s_142971a20_0 *)sub_144e92640(v3 + 288, 402);
-        if ((uint32_t)(uint64_t)rax != -1) {
+        if (__builtin_expect(!!((uint32_t)(uint64_t)rax != -1), 0)) {
             return __regs(  (uint64_t)rax,   xmm0);
         }
     }
@@ -272,7 +272,7 @@ __regs_t sub_1426b0dc0(struct s_1426b0dc0_0 *a1)
         v5 = *(uint32_u *)v1;
     }
     rax = (struct s_142971a20_0 *)sub_144fa1860(v5);
-    if (rax == NULL) {
+    if (__builtin_expect(!!(rax == NULL), 1)) {
         if (v4 == NULL) {
             return __tailcall(sub_1426b1080());
         }
@@ -347,12 +347,12 @@ __regs_t sub_1426b0dc0(struct s_1426b0dc0_0 *a1)
         v21 = *(ptr_u *)&g_14abb6918;
         v22 = v11 & 0x1ffff;
         v23 = *(uint32_u *)(v21->f0x28_64 + ((uint64_t)v22 << 2));
-        if ((~v23 & v21->f0x30_32) != 0 || (v23 & 0x7fe0000) != (v11 & 0xfffe0000)) {
+        if (__builtin_expect(!!((~v23 & v21->f0x30_32) != 0 || (v23 & 0x7fe0000) != (v11 & 0xfffe0000)), 1)) {
             rax = (struct s_142971a20_0 *)v4;
             return __regs(  (uint64_t)rax,   xmm0);
         }
         v24 = (void *)v21->f0x0_64;
-        if (((v24 == NULL) | (v6 == NULL)) != 0) {
+        if (__builtin_expect(!!(((v24 == NULL) | (v6 == NULL)) != 0), 0)) {
             rax = (struct s_142971a20_0 *)v4;
             return __regs(  (uint64_t)rax,   xmm0);
         }

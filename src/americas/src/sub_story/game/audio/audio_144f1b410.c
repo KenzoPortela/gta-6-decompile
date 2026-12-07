@@ -11,7 +11,7 @@ void sub_144f1b410(void *a1, void *a2)
     uint128_t v1, v2, v3, v4;
     float v5;
 
-    if (*(uint8_t *)&g_14a210ca8 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14a210ca8 == 0), 0)) {
         *(uint128_t *)a1 = *(uint128_t *)&g_14a15dff0;
         return;
     }

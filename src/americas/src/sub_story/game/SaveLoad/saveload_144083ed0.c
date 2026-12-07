@@ -5,10 +5,10 @@
 
 uint64_t sub_144083ed0(struct s_144083ed0_0 *a1, uint64_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = (uint32_t)a1->f0x1d_8 - 8;
-    if (v1 > 7) {
+    if (__builtin_expect(!!(v1 > 7), 0)) {
         return 0;
     }
     switch ((uint64_t)v1) {

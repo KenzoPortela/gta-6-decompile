@@ -26,7 +26,7 @@ void sub_144daa8a0(struct s_144daa8a0_0 *a1, uint32_t a2, struct s_144daa8a0_2 *
 {
     void *v1, *v10, *v12, *v17, *v19, *v27, *v29, *v37, *v39, *v42, *v44;
     uint16_t v2, v32, v34, v36, v41;
-    uint32_t v3, v31;
+    int32_t v3, v31;
     struct s_144daa8a0_32 *v4, *v5, *v6;
     struct s_144daa8a0_33 *v7, *v14, *v21, *v25;
     struct s_144daa8a0_34 *v8, *v15, *v22;
@@ -40,9 +40,9 @@ void sub_144daa8a0(struct s_144daa8a0_0 *a1, uint32_t a2, struct s_144daa8a0_2 *
 
     v1 = (void *)a3->f0x10_64;
     v2 = a1->f0x0_16;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v3 = (uint64_t)v2 - 10;
-        if (v3 <= 35) {
+        if (__builtin_expect(!!(v3 <= 35), 0)) {
             switch ((uint64_t)v3) {
             case 0:
                 if (sub_14003f3e0(*(uint64_u *)(a3->f0x20_64 + 8), a1->f0x4_32, local_68) == 0) {
@@ -220,7 +220,7 @@ void sub_144daac40(struct s_144daac40_0 *a1, uint32_t a2, uint64_t a3, uint32_t 
     if (v3 == 0) {
         return;
     }
-    if (v3 == (uint64_t)sub_14556ebb0) {
+    if (__builtin_expect(!!(v3 == (uint64_t)sub_14556ebb0), 0)) {
         v4 = a1->f0x108_64;
         if (v4 != 0) {
             v5 = *(uint32_u *)v2;
@@ -249,8 +249,8 @@ int32_t sub_144daace0(float a1, uint8_t a2, uint8_t a3, uint8_t a4, uint64_t a5)
     uint8_t local_58[16];
 
     v1 = (void *)a5;
-    if (a2 > 3) {
-        if (a2 > 7) {
+    if (__builtin_expect(!!(a2 > 3), 0)) {
+        if (__builtin_expect(!!(a2 > 7), 1)) {
             v2 = 0;
         } else if (a4 > 1) {
             v2 = 0;
@@ -315,7 +315,7 @@ void sub_144daae90(void *a1, uint32_t a2, struct s_144daae90_2 *a3, uint8_t a4)
 
     local_48 = *(uint128_t *)a3;
     sub_144daaf20(a2, &local_48, a4, a1 + 480);
-    if (*(int8_t *)(a1 + 555) > -1) {
+    if (__builtin_expect(!!(*(int8_t *)(a1 + 555) > -1), 0)) {
         v1 = a3->f0x0_32;
         v2 = a3->f0x4_32;
         v3 = a3->f0x8_32;
@@ -378,7 +378,7 @@ void sub_144dab000(void *a1, uint32_t a2, void *a3)
 
 void sub_144dab040(struct s_144dab040_0 *a1, uint32_t a2)
 {
-    uint8_t v1;
+    int8_t v1;
     struct s_144dab040_32 *v2;
     bool v3;
     uint64_t v4, v6;
@@ -391,7 +391,7 @@ void sub_144dab040(struct s_144dab040_0 *a1, uint32_t a2)
     v1 = *(uint8_t *)(g_148fc3188 + a2);
     v2 = *(ptr_u *)&g_148fc3168;
     v3 = v2->f0x20_64 < v1;
-    if (!v3 && v1 != 0) {
+    if (__builtin_expect(!!(!v3 && v1 != 0), 0)) {
         a1->f0xc_32 = v1;
         v4 = 0;
         for (;;) {

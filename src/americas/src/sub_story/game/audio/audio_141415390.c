@@ -43,7 +43,7 @@ void sub_141415400(struct s_141415400_0 *a1, struct s_141415420_0 *a2)
 
     v1 = atomic_cas8((uint64_t)&a1->f0x2059_8, 1, 0);
     v2 = v1 == 1;
-    if ((uint8_t)(v2 ? (rax & 0xffffffffffffff00) | 1 : (rax & 0xffffffffffffff00) | v1) == 0) {
+    if (__builtin_expect(!!((uint8_t)(v2 ? (rax & 0xffffffffffffff00) | 1 : (rax & 0xffffffffffffff00) | v1) == 0), 1)) {
         return;
     }
     sub_141415420(a2); return;

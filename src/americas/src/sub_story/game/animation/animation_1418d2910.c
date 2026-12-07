@@ -19,7 +19,7 @@ int8_t sub_1418d2920(struct s_1418d2920_0 *a1)
     uint64_t v4, v5;
     void *v6;
 
-    if (*(uint32_u *)&g_147134a48 != a1->f0x0_32 || *(uint32_u *)&g_147134a4c != a1->f0x4_32) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_147134a48 != a1->f0x0_32 || *(uint32_u *)&g_147134a4c != a1->f0x4_32), 0)) {
         return 0;
     }
     v1 = *(uint32_u *)&g_147134a50;

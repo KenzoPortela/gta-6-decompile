@@ -69,7 +69,7 @@ void class_14625dc00::vf95(struct s_1400016d0_33 *a2)
     if (v6 == NULL) {
         return;
     }
-    if ((uint8_t)sub_142e1bb30(v6->f0x3b58_32) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_142e1bb30(v6->f0x3b58_32) != 0), 0)) {
         return;
     }
     sub_144faf080(v2, &local_88, 0);

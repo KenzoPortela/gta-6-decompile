@@ -21,7 +21,7 @@ struct s_1425a1be0_0 *sub_1425a1be0(struct s_1425a1be0_0 *a1, uint64_t a2)
     v3 = v2 == 0xffff;
     v4 = (r9 & 0xffffffffffffff00) | v3;
     v5 = (uint32_t)a2 != 0xffff;
-    if ((v5 & v3) != 0) {
+    if (__builtin_expect(!!((v5 & v3) != 0), 1)) {
         v6 = 88;
         v7 = v2;
         v8 = a2;

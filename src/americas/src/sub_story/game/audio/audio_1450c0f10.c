@@ -10,11 +10,11 @@ void sub_1450c0f10(struct s_1450c0f10_0 *a1, uint64_t a2)
 
     v1 = a1->f0x24_8;
     v2 = a1->f0x2a_8;
-    if ((a1->f0x1e_8 | a1->f0x18_8) != 0) {
+    if (__builtin_expect(!!((a1->f0x1e_8 | a1->f0x18_8) != 0), 0)) {
         sub_1450c0fa0(a1->f0x650_64, a2);
         sub_1450c0fa0(a1->f0x658_64, a2);
     }
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_1450c0fa0(a1->f0x660_64, a2);
     }
     if (v2 != 0) {
@@ -37,7 +37,7 @@ void sub_1450c0fa0(struct s_1450c0fa0_0 *a1, uint64_t a2)
         v2 = *(ptr_u *)((void *)a1 + ((int64_t)v1 << 3) + 32);
     }
     v3 = *(uint64_u *)(a1->f0x0_64 + 48);
-    if (v3 != (uint64_t)class_1465f5b60__vf6) {
+    if (__builtin_expect(!!(v3 != (uint64_t)class_1465f5b60__vf6), 0)) {
         if (v3 != (uint64_t)sub_144ead3c0) {
             ((fn_t)v3)(a1, v2, a2);
         } else {

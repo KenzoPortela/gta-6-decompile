@@ -32,7 +32,7 @@ void sub_144e4c8a0(struct s_144e4c8a0_0 *a1)
     v6 = 0;
     do {
         v7 = *(ptr_u *)((void *)a1 + (v6 << 3) + 1288);
-        if (v7 != NULL && v7->f0x1c_32 == 16) {
+        if (__builtin_expect(!!(v7 != NULL && v7->f0x1c_32 == 16), 0)) {
             sub_144e4c9f0(v7->f0x20_64);
         }
         v6 = v6 + 1;
@@ -40,20 +40,20 @@ void sub_144e4c8a0(struct s_144e4c8a0_0 *a1)
     a1->f0x802_8 = 0;
     a1->f0x804_8 = 0;
     a1->f0x7dc_32 = 0;
-    a1->f0x7c0_32 = a1->f0x7bc_32;
     a1->f0x7bc_32 = 0;
+    a1->f0x7c0_32 = a1->f0x7bc_32;
     return;
 }
 
 void sub_144e4c970(struct s_144e4c970_0 *a1)
 {
-    int16_t v1;
+    uint16_t v1;
     uint64_t v2, v3, v5;
     v256_t v4;
 
     v1 = a1->f0x14_16;
     if (v1 != -1) {
-        if ((a1->f0x1b_8 & 0x38) != 0) {
+        if (__builtin_expect(!!((a1->f0x1b_8 & 0x38) != 0), 0)) {
             v2 = sub_144e4c9d0((uint32_t)(int16_t)a1->f0x16_16);
             v3 = sub_144e4c9d0((uint32_t)v1);
             v4 = *(v256_u *)(v3 + 32);
@@ -93,7 +93,7 @@ void sub_144e4ca20(struct s_144e4ca20_0 *a1)
     void *v3;
 
     v1 = a1->f0x90_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = a1->f0xa8_32 == 2;
     } else {
         v2 = 0;

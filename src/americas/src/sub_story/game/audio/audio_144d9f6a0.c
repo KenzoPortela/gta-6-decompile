@@ -4,7 +4,7 @@
 
 void *sub_144d9f6a0(void *a1, uint32_t a2)
 {
-    if (a2 > 0xfffe) {
+    if (__builtin_expect(!!(a2 > 0xfffe), 1)) {
         return NULL;
     }
     return a1 + ((uint64_t)(a2 << 8) << 2);

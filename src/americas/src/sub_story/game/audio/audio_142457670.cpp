@@ -119,7 +119,7 @@ int32_t class_1461d8610::vf7()
 
 uint64_t class_1461d8610::vf8()
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2;
 
     v1 = this->f0x34_32;

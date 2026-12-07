@@ -69,7 +69,7 @@ void sub_141158a30(void *a1)
     if (v3 != NULL) {
         *(uint64_u *)&g_14a98e4c8 = v3->f0x8_64;
         v3->f0x8_64 = 0;
-        if (*(uint64_u *)&g_14a98e4d0 == (uint64_t)v3) {
+        if (__builtin_expect(!!(*(uint64_u *)&g_14a98e4d0 == (uint64_t)v3), 0)) {
             *(uint64_u *)&g_14a98e4d0 = 0;
         }
         *(uint32_u *)&g_14a98e4d8 = *(uint32_u *)&g_14a98e4d8 - 1;
@@ -85,7 +85,7 @@ void sub_141158a60(struct s_141158a60_0 *a1)
     if (v1 != NULL) {
         a1->f0x8_64 = v1->f0x8_64;
         v1->f0x8_64 = 0;
-        if (a1->f0x8_64 == 0) {
+        if (__builtin_expect(!!(a1->f0x8_64 == 0), 0)) {
             *(ptr_u *)&g_14a98e4d0 = a1;
         }
         *(uint32_u *)&g_14a98e4d8 = *(uint32_u *)&g_14a98e4d8 - 1;

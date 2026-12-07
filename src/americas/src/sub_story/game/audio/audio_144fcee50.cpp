@@ -37,7 +37,7 @@ uint64_t sub_144fceed0(struct class_14659ef10 *a1, void *a2, struct s_144fcef20_
         return (rax & 0xffffffffffffff00) | 1;
     }
     rax = (uint64_t)a1->vt->vf56;
-    if (rax != (uint64_t)sub_144f6f700) {
+    if (__builtin_expect(!!(rax != (uint64_t)sub_144f6f700), 0)) {
         if (rax != (uint64_t)sub_144fcef20) {
             return ((fn_t)rax)(a1, v1, a3, sub_144fcef20);
         }
@@ -52,7 +52,7 @@ int8_t sub_144fcef20(struct class_14659ef10 *a1, uint64_t a2, struct s_144fcef20
     struct s_144fcef20_32 *v2;
 
     v1 = (uint64_t)a1->vt->vf2;
-    if (v1 != (uint64_t)sub_144e89130) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_144e89130), 0)) {
         v2 = (struct s_144fcef20_32 *)a3->f0x8_64;
         ((fn_t)v1)(a1, a1->f0x8_64 + v2->f0x10_64, a3, v2);
     }

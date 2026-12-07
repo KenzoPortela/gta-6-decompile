@@ -15,7 +15,7 @@ struct s_1400f6910_1 *class_1465eab90__vf6(struct class_1465eab90 *self, struct 
     v1 = (void *)self->f0x8_64;
     v2 = (struct s_1420cc7d0_32 *)self->f0x20_64;
     v3 = *(uint64_u *)(v2->f0x0_64 + 96);
-    if (v3 != (uint64_t)class_1465e73a0__vf12) {
+    if (__builtin_expect(!!(v3 != (uint64_t)class_1465e73a0__vf12), 0)) {
         if (v3 != (uint64_t)class_1465e7310__vf12) {
             ((fn_t)v3)(v2, a2, v1);
         } else {

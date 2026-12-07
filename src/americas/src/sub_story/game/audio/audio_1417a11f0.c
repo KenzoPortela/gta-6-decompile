@@ -9,7 +9,7 @@ void *sub_1417a11f0(struct class_1463c9590 *a1)
     struct s_1417a11f0_32 *v1;
     uint64_t v2;
 
-    if ((a1->f0x341_8 & 2) != 0) {
+    if (__builtin_expect(!!((a1->f0x341_8 & 2) != 0), 0)) {
         return (void *)a1->f0x230_64;
     }
     v1 = (struct s_1417a11f0_32 *)a1->f0x240_64;

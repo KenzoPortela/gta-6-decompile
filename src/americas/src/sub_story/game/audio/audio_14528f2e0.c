@@ -99,10 +99,10 @@ void sub_14528f2e0(uint32_t a1, uint32_t a2, uint128_t a3)
     for (;;) {
     continue_b6:
         v9 = v8;
-        if ((v8 & 0x10000ff) == 0) {
+        if (__builtin_expect(!!((v8 & 0x10000ff) == 0), 1)) {
             v10 = atomic_cas32((uint64_t)&g_14abce0d8, v8, v8 | 0x1000000);
             v11 = v8 == v10;
-            if (!v11) {
+            if (__builtin_expect(!!(!v11), 0)) {
                 v8 = v11 ? v9 : (uint64_t)v10;
                 continue;
             }
@@ -114,7 +114,7 @@ void sub_14528f2e0(uint32_t a1, uint32_t a2, uint128_t a3)
             *(uint32_u *)&local_78[20] = ((uint64_t)v14 & 0xffffffffffffff00) | v16;
             for (;;) {
                 v17 = *(uint32_u *)&g_14abce0f0;
-                if (v17 != 0) {
+                if (__builtin_expect(!!(v17 != 0), 1)) {
                     v18 = *(ptr_u *)&g_14abce0f8;
                     v19 = v17 - 1;
                     v20 = v15 & v19;
@@ -159,7 +159,7 @@ void sub_14528f2e0(uint32_t a1, uint32_t a2, uint128_t a3)
                     *(uint32_u *)&g_14abce0f4 = *(uint32_u *)&g_14abce0f4 + 1;
                     v37 = *(ptr_u *)&g_14abce0f8;
                     v38 = *(uint32_u *)&g_14abce0f0 << 4;
-                    if (v36 == v38) {
+                    if (__builtin_expect(!!(v36 == v38), 1)) {
                         v39 = v36;
                     } else {
                         v39 = v36;
@@ -256,11 +256,11 @@ void sub_14528f760(uint32_t a1, uint128_t a2)
 void sub_14528f790(void *a1, float a2)
 {
     bool v1, v9;
-    uint8_t v2;
+    int8_t v2;
     uint64_t v3, v4, v5, v6, v7, v8;
 
     v1 = 0.0f > a2;
-    if (v1 || a2 >= 8.0f) {
+    if (__builtin_expect(!!(v1 || a2 >= 8.0f), 0)) {
         if (v1) {
             v2 = 0;
         } else if (0.03125f > a2) {
@@ -329,8 +329,8 @@ void sub_14528f880(uint32_t a1)
             if (sub_overflow_s8(0, *(uint8_t *)v11)) goto continue_b11;
             v12 = v10 << 3;
             v13 = v9 + v12;
-            v14 = *(ptr_u *)&g_14abce0f8;
             v15 = *(uint32_u *)v13 & 0xfffffff;
+            v14 = *(ptr_u *)&g_14abce0f8;
             v16 = v15 == 0xfffffff ? 0xffffffff : v15;
             v17 = *(uint32_u *)&g_14abce0f0 - 1;
             v18 = (v16 >> 7) & v17;

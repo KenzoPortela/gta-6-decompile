@@ -5,7 +5,7 @@
 int32_t sub_144562d60(struct s_144562d60_0 *a1)
 {
     uint64_t rsi;
-    uint32_t v1, v4;
+    int32_t v1, v4;
     uint64_t v2, v3;
     void *v5, *v6;
 

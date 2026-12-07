@@ -9,7 +9,7 @@ void *sub_1453cdb30(struct s_1453cdb30_0 *a1, uint32_t a2)
     uint32_t local_1c;
 
     v1 = (void *)a1->f0x70_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 1)(v1, &local_1c);
         if (local_1c == a2) {
             v2 = (void *)a1 + 112;

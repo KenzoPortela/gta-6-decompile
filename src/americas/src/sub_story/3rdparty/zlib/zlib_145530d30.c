@@ -17,7 +17,7 @@ float sub_145530d30(struct s_145530d30_0 *a1, void *a2)
     v6 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
     v7 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
     if (!(as_f32(as_u32(v1) ^ 0x80000000) > as_f32((uint32_t)v7))) {
-        if (!(as_f32((uint32_t)v7) > v1)) {
+        if (__builtin_expect(!!(!(as_f32((uint32_t)v7) > v1)), 0)) {
             v8 = 0;
         } else {
             v9 = as_f32((uint32_t)v7) - v1;

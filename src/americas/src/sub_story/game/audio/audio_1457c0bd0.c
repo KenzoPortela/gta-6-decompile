@@ -14,12 +14,12 @@ void sub_1457c0bd0(void *a1, struct s_1457c0bd0_1 *a2)
     }
     v1 = (struct s_1457c0bd0_32 *)a2->f0x0_64;
     v2 = v1->f0x10_32 & 0x1f;
-    if (v2 == 16) {
+    if (__builtin_expect(!!(v2 == 16), 0)) {
         if (v1->f0x18_32 != 6) {
             return;
         }
     } else {
-        if (v2 != 15) {
+        if (__builtin_expect(!!(v2 != 15), 1)) {
             return;
         }
         if ((v1->f0x18_32 & 0xfffffffe) != 12) {

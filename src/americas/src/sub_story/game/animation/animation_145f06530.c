@@ -10,7 +10,7 @@ void *sub_145f06530(struct s_145f06530_0 *a1, struct s_145f06530_1 *a2)
     uint64_t v5, v6, v10, v11;
     struct s_145f06530_32 *v7;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         if (a1 == NULL) {
             v1 = NULL;
         } else {

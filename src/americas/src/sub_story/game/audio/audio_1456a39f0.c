@@ -14,9 +14,9 @@ void sub_1456a39f0(struct s_1456a39f0_0 *a1, struct s_1456a39f0_1 *a2, struct s_
     if (v1 == a3) {
         return;
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_1456a39f0_1 *)a2->f0x0_64;
-        if (v2 == NULL) {
+        if (__builtin_expect(!!(v2 == NULL), 0)) {
             v3 = (struct s_1456a39f0_1 *)a2->f0x8_64;
             v1->f0x10_64 = (uint64_t)v3;
             if (v3 == NULL) {
@@ -27,26 +27,26 @@ void sub_1456a39f0(struct s_1456a39f0_0 *a1, struct s_1456a39f0_1 *a2, struct s_
         } else {
             v4 = (struct s_1456a39f0_1 *)a2->f0x8_64;
             v2->f0x8_64 = (uint64_t)v4;
-            if (v4 == NULL) {
+            if (__builtin_expect(!!(v4 == NULL), 0)) {
                 v1->f0x18_64 = a2->f0x0_64;
             } else {
                 v4->f0x0_64 = a2->f0x0_64;
             }
         }
-        *(uint128_u *)a2 = 0;
         v1->f0x20_32 = v1->f0x20_32 - 1;
+        *(uint128_u *)a2 = 0;
         a2->f0x28_64 = (uint64_t)a3;
         if (a3 != NULL) {
             v5 = 0;
             goto L_b7;
         }
     } else {
-        if (a3 != NULL) {
+        if (__builtin_expect(!!(a3 != NULL), 1)) {
             v6 = (struct s_1456a39f0_1 *)a2->f0x0_64;
-            if (v6 == NULL) {
+            if (__builtin_expect(!!(v6 == NULL), 0)) {
                 v7 = (struct s_1456a39f0_1 *)a2->f0x8_64;
                 a1->f0x0_64 = (uint64_t)v7;
-                if (v7 == NULL) {
+                if (__builtin_expect(!!(v7 == NULL), 0)) {
                     a1->f0x8_64 = 0;
                 } else {
                     v7->f0x0_64 = 0;
@@ -54,7 +54,7 @@ void sub_1456a39f0(struct s_1456a39f0_0 *a1, struct s_1456a39f0_1 *a2, struct s_
             } else {
                 v8 = (struct s_1456a39f0_1 *)a2->f0x8_64;
                 v6->f0x8_64 = (uint64_t)v8;
-                if (v8 != NULL) {
+                if (__builtin_expect(!!(v8 != NULL), 0)) {
                     v8->f0x0_64 = a2->f0x0_64;
                 } else {
                     a1->f0x8_64 = a2->f0x0_64;
@@ -72,10 +72,10 @@ void sub_1456a39f0(struct s_1456a39f0_0 *a1, struct s_1456a39f0_1 *a2, struct s_
         }
     }
     v9 = (struct s_1456a39f0_1 *)a1->f0x0_64;
-    if (((v9 == a2) | (a2->f0x0_64 != 0)) != 0) {
+    if (__builtin_expect(!!(((v9 == a2) | (a2->f0x0_64 != 0)) != 0), 1)) {
         return;
     }
-    if (v9 == NULL) {
+    if (__builtin_expect(!!(v9 == NULL), 0)) {
         a1->f0x0_64 = (uint64_t)a2;
         a1->f0x8_64 = (uint64_t)a2;
         *(uint128_u *)a2 = 0;

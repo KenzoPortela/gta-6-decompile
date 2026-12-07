@@ -14,8 +14,8 @@ void sub_141cbb5a0(void)
     if (*(uint64_u *)&g_148766868 == 0) {
         v1 = *(ptr_u *)&g_14aad3ce0;
         *(uint64_u *)&g_148766860 = 0;
-        *(ptr_u *)&g_148766868 = (void *)sub_1419c6160;
         v2 = (struct class_146194cc0 *)v1->f0x8_64;
+        *(ptr_u *)&g_148766868 = (void *)sub_1419c6160;
         v2->vt->vf27(v2, &g_148766860); return;
     }
     return;

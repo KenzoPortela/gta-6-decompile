@@ -12,7 +12,7 @@ void sub_1455af650(struct s_1455af650_0 *a1, struct s_1455af650_1 *a2)
     uint64_t v3, v4;
 
     v1 = a1->f0x2_16;
-    if (a2->f0x1236e_16 != v1) {
+    if (__builtin_expect(!!(a2->f0x1236e_16 != v1), 0)) {
         a2->f0x1236e_16 = v1;
         a2->f0x12520_64 = ((uint32_t)(a2->f0x123ee_16 != v1) << 20) | (a2->f0x12520_64 & 0xffffffffffefffff);
     }
@@ -20,7 +20,7 @@ void sub_1455af650(struct s_1455af650_0 *a1, struct s_1455af650_1 *a2)
     if (a2->f0x1236c_8 != v2) {
         a2->f0x1236c_8 = v2;
         v3 = a2->f0x12520_64;
-        if (a2->f0x123ec_8 == v2) {
+        if (__builtin_expect(!!(a2->f0x123ec_8 == v2), 0)) {
             v4 = v3 & 0xfffffffffff7ffff;
         } else {
             v4 = v3 | 0x80000;

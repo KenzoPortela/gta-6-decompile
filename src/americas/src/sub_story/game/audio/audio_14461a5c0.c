@@ -22,7 +22,7 @@ void *sub_14461a5c0(void *a1, struct s_14461a5c0_1 *a2)
         v7 = v5;
     }
     v8 = *(uint32_u *)v3;
-    if (*(uint32_u *)a1 != v8 || *(uint32_u *)(a1 + 4) != *(uint32_u *)v4) {
+    if (__builtin_expect(!!(*(uint32_u *)a1 != v8 || *(uint32_u *)(a1 + 4) != *(uint32_u *)v4), 1)) {
         v9 = *(uint32_u *)(a1 + 28);
         v10 = a1 + 16;
         if (v9 >= v7) {

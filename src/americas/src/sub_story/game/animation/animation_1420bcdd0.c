@@ -54,7 +54,7 @@ L_b6:
         return ((uint64_t)v8 & 0xffffffffffffff00) | (uint8_t)((int32_t)(*(uint32_u *)&g_14a943768 - v8) >= (int32_t)a2->f0x28_32);
     }
     v9 = (struct class_146600350 *)a2->f0x38_64;
-    if (v9 != NULL) {
+    if (__builtin_expect(!!(v9 != NULL), 0)) {
         return sub_14519fae0(v9, a3->f0x20_64);
     }
     return 0;

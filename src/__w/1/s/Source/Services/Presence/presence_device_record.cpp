@@ -98,7 +98,7 @@ struct s_145647760_0 *sub_145647760(struct s_145647760_0 *a1, struct s_145647760
     uint64_t v2, v5, v6;
     uint32_t v3, v4, v13, v14, v15, v16, v17, v20, v21;
     void *v7;
-    int32_t v8, v11;
+    uint32_t v8, v11;
     struct s_145647760_32 *v9;
     struct s_145647d10_1 *v10;
     struct s_145647760_33 *v12;
@@ -119,7 +119,7 @@ struct s_145647760_0 *sub_145647760(struct s_145647760_0 *a1, struct s_145647760
         *(ptr_u *)&local_1d8[64] = local_1e8;
         *(uint64_u *)&local_1d8[72] = 0;
         v1 = (struct std__Ref_count_obj_alloc3_T4091d296 *)((void * (*)(FD_ANYARGS))sub_1456136d0)(48);
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             ((struct class_146623640 *)((struct class_146623640 *)local_178))->ctor_4();
             _CxxThrowException(local_178, &g_1467e1988);
         }
@@ -217,14 +217,14 @@ struct s_145647760_0 *sub_145647760(struct s_145647760_0 *a1, struct s_145647760
                             xbox__services__presence__DeviceRecord__DeserializeTitleRecord(((struct s_145647d10_0 *)(&local_a8)), v10);
                             v11 = local_a8;
                             if (v11 < 0) {
-                                if (*(uint64_u *)&local_a0[80] >= 16) {
+                                if (__builtin_expect(!!(*(uint64_u *)&local_a0[80] >= 16), 0)) {
                                     ((uint64_t (*)(FD_ANYARGS))sub_145613720)(*(uint64_u *)&local_a0[56], 0);
                                 }
                                 v8 = v11;
                                 goto L_b47;
                             }
                             v12 = (struct s_145647760_33 *)v1->f0x20_64;
-                            if ((uint64_t)v12 == v1->f0x28_64) {
+                            if (__builtin_expect(!!((uint64_t)v12 == v1->f0x28_64), 1)) {
                                 sub_145648ab0(((struct s_140594db0_1 *)(((char *)((void *)v1)) + 24)), v12, ((struct s_14005bce0_43 *)(local_a0)));
                             } else {
                                 *(uint128_u *)v12 = *(uint128_u *)local_a0;
@@ -308,7 +308,7 @@ struct s_145647760_0 *sub_145647760(struct s_145647760_0 *a1, struct s_145647760
         if (v20 == 1) {
             v1->vt->vf0(v1);
             v21 = atomic_add32((uint64_t)&v1->f0xc_32, v17);
-            if (v21 == 1) {
+            if (__builtin_expect(!!(v21 == 1), 0)) {
                 v1->vt->vf1(v1);
             }
         }
@@ -330,7 +330,7 @@ struct s_145647760_0 *sub_145647760(struct s_145647760_0 *a1, struct s_145647760
 
 struct s_145647d10_0 *xbox__services__presence__DeviceRecord__DeserializeTitleRecord(struct s_145647d10_0 *a1, struct s_145647d10_1 *a2)
 {
-    uint64_t v1, v2, v3, v4, v7, v9;
+    int64_t v1, v2, v3, v4, v7, v9;
     uint8_t v5;
     uint32_t v6;
     struct s_145647d10_32 *v8;
@@ -408,7 +408,7 @@ struct s_145647d10_0 *xbox__services__presence__DeviceRecord__DeserializeTitleRe
                     ((uint64_t (*)(FD_ANYARGS))sub_145613720)(*(uint64_u *)local_170, 0);
                 }
                 if ((int32_t)v4 > -1) {
-                    if (*(uint64_u *)&local_130[16] == 0) {
+                    if (__builtin_expect(!!(*(uint64_u *)&local_130[16] == 0), 0)) {
                         v5 = 0;
                         *(uint8_t *)&local_1a0[8] = 0;
                     } else {
@@ -457,7 +457,7 @@ struct s_145647d10_0 *xbox__services__presence__DeviceRecord__DeserializeTitleRe
                                 if (*(uint64_u *)&local_170[24] >= 16) {
                                     ((uint64_t (*)(FD_ANYARGS))sub_145613720)(*(uint64_u *)local_170, 0);
                                 }
-                                if ((int32_t)v9 <= -1) {
+                                if (__builtin_expect(!!((int32_t)v9 <= -1), 1)) {
                                     *(uint64_u *)local_170 = 0;
                                     *(uint64_u *)&local_170[16] = 0;
                                     *(uint64_u *)&local_170[24] = 15;
@@ -544,9 +544,9 @@ struct s_145647d10_0 *xbox__services__presence__DeviceRecord__DeserializeTitleRe
                 *(uint64_u *)&local_130[24] = 15;
                 *(uint8_t *)local_130 = 0;
             } else {
+                *(uint64_u *)&local_170[24] = 15;
                 *(uint64_u *)local_170 = 0;
                 *(uint64_u *)&local_170[16] = 0;
-                *(uint64_u *)&local_170[24] = 15;
                 a1->f0x0_32 = v3;
                 *(uint128_u *)(((char *)((void *)a1)) + 8) = 0;
                 *(uint128_u *)(((char *)((void *)a1)) + 24) = 0;
@@ -698,8 +698,8 @@ struct s_145648390_0 *sub_145648390(struct s_145648390_0 *a1, struct s_145648390
                             *(uint128_u *)(((char *)((void *)a1)) + 40) = 0;
                             *(uint128_u *)(((char *)((void *)a1)) + 56) = 0;
                         }
-                        *(uint64_u *)local_98 = 0;
                         v8 = *(uint128_u *)local_98;
+                        *(uint64_u *)local_98 = 0;
                         *(uint64_u *)&local_98[16] = 0;
                         *(uint64_u *)&local_98[24] = 15;
                         *(uint128_u *)&a1->f0x48_8 = v8;
@@ -802,7 +802,7 @@ int32_t sub_145648790(struct s_145648790_0 *a1)
         if (*(uint64_u *)&local_38[24] >= 16) {
             ((uint64_t (*)(FD_ANYARGS))sub_145613720)(*(uint64_u *)local_38, 0);
         }
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             v7 = a1->f0x18_64;
             *(uint64_u *)local_38 = 0;
             *(uint32_u *)local_38 = 0x70616e73;
@@ -820,7 +820,7 @@ int32_t sub_145648790(struct s_145648790_0 *a1)
             if (*(uint64_u *)&local_38[24] >= 16) {
                 ((uint64_t (*)(FD_ANYARGS))sub_145613720)(*(uint64_u *)local_38, 0);
             }
-            if (v9 != 0) {
+            if (__builtin_expect(!!(v9 != 0), 0)) {
                 v10 = a1->f0x18_64;
                 *(uint64_u *)local_38 = 0x756f72676b636162;
                 *(uint16_u *)&local_38[8] = 0x646e;
@@ -939,7 +939,7 @@ void sub_145648ab0(struct s_145648ab0_0 *a1, void *a2, struct s_145648ab0_2 *a3)
     v9 = v7 * 56;
     v10 = (void *)sub_1456136d0();
     shadow_3 = (uint64_t)v10;
-    if (v10 == NULL) {
+    if (__builtin_expect(!!(v10 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_58))->ctor_4();
         _CxxThrowException(local_58, &g_1467e1988);
     }
@@ -950,7 +950,7 @@ void sub_145648ab0(struct s_145648ab0_0 *a1, void *a2, struct s_145648ab0_2 *a3)
     *(uint64_u *)(v11 + 48) = a3->f0x30_64;
     v12 = (void *)a1->f0x8_64;
     v13 = (void *)a1->f0x0_64;
-    if (a2 != v12) {
+    if (__builtin_expect(!!(a2 != v12), 1)) {
         memmove(v10, v13, ((uint64_t)(((char *)(a2)) - (uint64_t)v13)));
         v14 = (void *)(v11 + 56);
         v13 = a2;
@@ -992,7 +992,7 @@ int32_t sub_145a05d40(struct s_145a06080_0 *a1, struct s_145a05d40_1 *a2, uint64
     uint128_t v5;
     uint8_t v8, v9, v16, v17;
     bool v10, v13, v20;
-    uint64_t v14, v23, v25, v26, v29, v30;
+    int64_t v14, v23, v25, v26, v29, v30;
     struct s_145a06080_3 *v15;
     void *v24;
     int32_t v27;
@@ -1011,21 +1011,21 @@ int32_t sub_145a05d40(struct s_145a06080_0 *a1, struct s_145a05d40_1 *a2, uint64
     *(uint64_u *)&local_9c[12] = a5;
     v3 = (struct s_145a05d40_32 *)sub_141cc3750(v1);
     v4 = (struct s_145a05d40_33 *)((void * (*)(FD_ANYARGS))sub_145a06040)(v3,   &v5);
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         v6 = v4->f0x70_32;
         if (v6 == 0) {
             return 0;
         }
         v3 = (struct s_145a05d40_32 *)sub_141cc3750(v6);
     }
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         return 0;
     }
-    v7 = v3->f0x54_32;
     v8 = a2->f0x3f_8;
+    v7 = v3->f0x54_32;
     v9 = v7 != 0;
     v10 = v8 != 0;
-    if ((v10 | v9) != 1) {
+    if (__builtin_expect(!!((v10 | v9) != 1), 0)) {
         if ((v3->f0x60_8 & 0x40) == 0) {
             sub_141cc3710(v2, local_68, a2->f0x30_32, a2->f0x3c_8);
             return sub_145cdf570(v3, *(uint32_u *)local_68, *(uint64_u *)&local_118[104], *(uint64_u *)&local_118[96], a5, a6);
@@ -1058,7 +1058,7 @@ int32_t sub_145a05d40(struct s_145a06080_0 *a1, struct s_145a05d40_1 *a2, uint64
     v20 = v17 != 0;
     v21 = v20 ? v19 : v18;
     v22 = v20 ? v18 : v19;
-    if (v10) {
+    if (__builtin_expect(!!(v10), 0)) {
         *(uint32_u *)&local_118[112] = v21;
         *(uint64_u *)&local_88[24] = v8;
         v23 = 0;
@@ -1069,8 +1069,8 @@ int32_t sub_145a05d40(struct s_145a06080_0 *a1, struct s_145a05d40_1 *a2, uint64
             *(uint64_u *)(local_118 + (v23 << 3) + 176) = v25;
             sub_14231eab0(v2, &local_a4, *(uint32_u *)(((char *)(v24)) + 16));
             v27 = *(uint32_u *)&local_88[16];
-            v28 = local_a4;
             *(uint32_u *)&local_88[16] = v27 + 1;
+            v28 = local_a4;
             *(uint32_u *)(local_118 + ((int64_t)v27 << 2) + 144) = v28;
             v23 = v26;
         } while (*(uint64_u *)&local_88[24] != v23);
@@ -1090,7 +1090,7 @@ void *sub_145a06040(void *a1)
     void *v1;
     uint8_t local_14[4];
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = NULL;
     } else {
         sub_141cc37c0(local_14);
@@ -1127,7 +1127,7 @@ int32_t xbox__services__presence__DeviceRecord__TitleViewStateFromString(struct 
     uint128_t local_58;
 
     v1 = (struct s_145a06080_32 *)sub_145a06400(((struct s_14006e3c0_1 *)(a1)));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = ((char *)((void *)a1)) + 16;
         local_d8 = (uint64_t)v2;
         sub_140004b40(((struct s_140004b40_0 *)(v2)));
@@ -1135,7 +1135,7 @@ int32_t xbox__services__presence__DeviceRecord__TitleViewStateFromString(struct 
         a1->f0x650_32 = v3;
         local_a4 = v3;
         sub_145a06510(((struct s_140003fc0_0 *)(((char *)((void *)a1)) + 96)), ((struct s_1400155c0_1 *)(local_80)), &local_a4);
-        if (*(uint8_t *)&local_80[16] != 1) {
+        if (__builtin_expect(!!(*(uint8_t *)&local_80[16] != 1), 0)) {
             v4 = (struct s_144d9dab0_0 *)local_d8;
             v5 = 0;
             sub_144d9dab0(v4);
@@ -1170,7 +1170,7 @@ int32_t xbox__services__presence__DeviceRecord__TitleViewStateFromString(struct 
         sub_145a064d0(local_d0, &local_58, a4, v11, v10);
         v18 = *(uint64_u *)local_d0;
         v12->f0x0_64 = v18;
-        if (a4 == NULL) {
+        if (__builtin_expect(!!(a4 == NULL), 0)) {
             v19 = v18;
             v20 = a12;
             v21 = v13;
@@ -1178,8 +1178,8 @@ int32_t xbox__services__presence__DeviceRecord__TitleViewStateFromString(struct 
             v4 = (struct s_144d9dab0_0 *)local_d8;
         } else {
             v20 = a12;
-            local_88 = v18;
             local_90 = a4->f0x20_64;
+            local_88 = v18;
             v22 = (uint32_t)sub_145a06590(((struct s_145a06590_0 *)(a4)), v13, ((struct s_140089a50_32 *)(&local_90)), ((struct s_140008a30_3 *)(&local_88)), v20, ((uint64_t)("background")), v17 + 56);
             v19 = v12->f0x0_32;
             v21 = v13;
@@ -1201,7 +1201,7 @@ int32_t xbox__services__presence__DeviceRecord__TitleViewStateFromString(struct 
         }
         v5 = (v22 & 0xffffffffffffff00) | ((uint8_t)v22 & (uint8_t)v25);
         v27 = a8;
-        if (v27 == 0) {
+        if (__builtin_expect(!!(v27 == 0), 1)) {
             sub_144d9dab0(v4);
             return v5;
         }
@@ -1281,7 +1281,7 @@ void sub_145a064d0(void *a1, void *a2, void *a3, void *a4, uint32_t a5)
     if (a3 != NULL) {
         v2 = v_fmax_x86_32x4(*(uint128_t *)(((char *)(a3)) + 32), v2);
     }
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v3 = 0;
         for (;;) {
             v4 = v3 + 1;
@@ -1331,7 +1331,7 @@ int32_t sub_145a06590(struct s_145a06590_0 *a1, uint32_t a2, struct s_145a06590_
     v2 = a6;
     v3 = (struct s_14059ab40_0 *)a5;
     v4 = a1->f0x8_64 == 0;
-    if (v4) {
+    if (__builtin_expect(!!(v4), 0)) {
         v5 = ((uint64_t)(sub_144da8040(1, a1->f0x44_32)));
         if (v5 != 0) {
             sub_14059ab40(v3, v1, ((void *)(v5)), v2, 2, 0, 0);
@@ -1366,11 +1366,11 @@ void sub_145a06710(struct s_145a06710_0 *a1, struct s_145a06710_1 *a2, void *a3)
 
     for (;;) {
         v1 = a1->f0x0_32;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             v2 = 0;
         } else {
-            v3 = *(uint32_u *)a3;
             v4 = v1 - 1;
+            v3 = *(uint32_u *)a3;
             v5 = ((v3 >> 16) ^ v3) * 0x85ebca6b;
             v6 = ((v5 >> 13) ^ v5) * 0xc2b2ae35;
             v7 = (v6 >> 16) ^ v6;
@@ -1381,14 +1381,14 @@ void sub_145a06710(struct s_145a06710_0 *a1, struct s_145a06710_1 *a2, void *a3)
                 v11 = ((char *)(v8)) + (uint64_t)v10 * 912;
                 v12 = *(uint128_t *)v11;
                 v13 = movemask8x16(v_eq8x16(v12, v_shuffle8x16((uint128_t)v9, (uint128_t)v9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v13 != 0) {
+                if (__builtin_expect(!!(v13 != 0), 0)) {
                     v14 = (uint16_t)v13;
                     for (;;) {
                         v15 = ctz32(v14);
                         if (*(uint32_u *)(((char *)(v11)) + (uint64_t)v15 * 56 + 16) == v3) {
                             v16 = v1 << 4;
                             v17 = v15 | (v10 << 4);
-                            if (v17 != v16) {
+                            if (__builtin_expect(!!(v17 != v16), 0)) {
                                 v18 = v17;
                                 do {
                                     if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v8)) + (uint64_t)(v18 >> 4) * 912 + (v18 & 0xf)))) {
@@ -1419,21 +1419,21 @@ void sub_145a06710(struct s_145a06710_0 *a1, struct s_145a06710_1 *a2, void *a3)
                 v10 = (v10 + 1) & v4;
             }
             v23 = a1->f0x4_32;
-            if (v23 != v1 * 1392 / 100) {
+            if (__builtin_expect(!!(v23 != v1 * 1392 / 100), 1)) {
                 v24 = ctz32(v22);
                 *(uint8_t *)(((char *)(v11)) + v24) = v9;
                 a1->f0x4_32 = a1->f0x4_32 + 1;
                 v25 = (v10 << 4) | v24;
-                v26 = (void *)a1->f0x8_64;
                 v27 = a1->f0x0_32 << 4;
-                if (v25 == v27) {
+                v26 = (void *)a1->f0x8_64;
+                if (__builtin_expect(!!(v25 == v27), 0)) {
                     v28 = v25;
                 } else {
                     v28 = v25;
                     for (;;) {
                         if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v26)) + (uint64_t)(v28 >> 4) * 912 + (v28 & 0xf)))) break;
                         v29 = v28 + 1;
-                        if (v27 == v29) {
+                        if (__builtin_expect(!!(v27 == v29), 0)) {
                             v28 = v27;
                             break;
                         }
@@ -1479,7 +1479,7 @@ void sub_145a068c0(struct s_145a068c0_0 *a1, uint32_t a2)
             v6 = v6 + 912;
         } while (v4 != v6);
     }
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         sub_145507240(v1);
         return;
     }

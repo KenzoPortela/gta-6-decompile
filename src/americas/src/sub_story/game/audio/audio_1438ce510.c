@@ -13,11 +13,11 @@ int8_t sub_1438ce510(struct class_146517f10 *a1, struct s_1438ce510_1 *a2)
 {
     uint64_t v1, v2, v3;
 
-    if ((uint8_t)sub_140b2f3d0(a2->f0x9c_32) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140b2f3d0(a2->f0x9c_32) == 0), 1)) {
         if ((uint8_t)sub_140bc19b0(a1, a2) != 0) {
             v1 = sub_1438c3a30();
             v2 = sub_1438ce590();
-            if (((v1 == 0) | ((uint8_t)v2 ^ 1)) != 0) {
+            if (__builtin_expect(!!(((v1 == 0) | ((uint8_t)v2 ^ 1)) != 0), 0)) {
                 return 1;
             }
             v3 = sub_141166ce0(a2->f0x9c_32);

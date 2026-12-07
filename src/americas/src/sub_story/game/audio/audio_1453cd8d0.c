@@ -28,14 +28,14 @@ void sub_1453cd8d0(struct class_146528920 *a1, struct s_1453cd8d0_1 *a2, uint8_t
         a2->f0xe4_f32 = v7;
         a2->f0xe8_f32 = v8;
         a2->f0xec_32 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)a4)), a4, u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff));
-        if (v4) {
+        if (__builtin_expect(!!(v4), 0)) {
             a1->f0x250_32 = v2;
         }
         a1->f0x24c_32 = v2;
         return;
     }
     v9 = a1->f0x24c_32;
-    if (v9 == 0) {
+    if (__builtin_expect(!!(v9 == 0), 1)) {
         return;
     }
     v10 = f32_fma((float)(int64_t)(uint64_t)(v2 - v9), -0.0005f, 1.0f) * as_f32((uint32_t)a4);

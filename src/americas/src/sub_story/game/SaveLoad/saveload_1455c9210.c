@@ -8,7 +8,7 @@ uint32_t sub_1455c9210(struct s_1455c9210_0 *a1, uint32_t a2)
     void *v2;
     uint64_t v3;
 
-    if ((a1->f0x1e_8 & 8) != 0) {
+    if (__builtin_expect(!!((a1->f0x1e_8 & 8) != 0), 1)) {
         return a2 < a1->f0x1c_16 ? a2 : 0xffffffff;
     }
     v1 = a1->f0x1c_16;

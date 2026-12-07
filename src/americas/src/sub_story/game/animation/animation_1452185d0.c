@@ -14,7 +14,7 @@ void sub_1452185d0(struct s_1452185d0_0 *a1)
     struct s_1452185d0_33 *v14;
 
     v1 = a1->f0x4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x8_64;
         v3 = (uint64_t)v1 << 3;
         v4 = 0;
@@ -22,7 +22,7 @@ void sub_1452185d0(struct s_1452185d0_0 *a1)
             v5 = *(ptr_u *)(v2 + v4);
             if (v5 != NULL) {
                 v6 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
-                if (v6 == 1) {
+                if (__builtin_expect(!!(v6 == 1), 0)) {
                     VCALL(v5, 0)(v5, 1);
                 }
             }
@@ -32,14 +32,14 @@ void sub_1452185d0(struct s_1452185d0_0 *a1)
     }
     a1->f0x4_32 = 0;
     v7 = a1->f0x34_32;
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         v8 = (void *)a1->f0x38_64;
         v9 = (uint64_t)v7 << 5;
         v10 = 0;
         for (;;) {
             v11 = v8 + v10;
             v12 = *(ptr_u *)(v11 + 16);
-            if (v12 != NULL) {
+            if (__builtin_expect(!!(v12 != NULL), 0)) {
                 v13 = atomic_add32((uint64_t)&v12->f0x10_32, 0xffffffff);
                 if (v13 == 1) {
                     VCALL(v12, 0)(v12, 1);

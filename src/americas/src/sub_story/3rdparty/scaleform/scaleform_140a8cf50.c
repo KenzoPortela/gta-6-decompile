@@ -190,7 +190,7 @@ uint64_t sub_140a8d630(struct s_140a8d630_0 *a1, struct s_140a8d630_1 *a2, struc
 {
     uint32_t v1;
 
-    if ((uint8_t)sub_140a8d6a0(a2->f0x8_64, a1->f0x10_32, a3) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140a8d6a0(a2->f0x8_64, a1->f0x10_32, a3) != 0), 1)) {
         if ((uint8_t)sub_140a8d6a0(a2->f0x8_64, a1->f0x14_32, a4) != 0) {
             if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a3)) & 7) != 0) {
                 v1 = movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a4));

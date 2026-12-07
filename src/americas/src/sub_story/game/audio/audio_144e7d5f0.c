@@ -16,7 +16,7 @@ void *sub_144e7d5f0(struct s_144e7d5f0_0 *a1, uint64_t a2)
         v4 = a1->f0x8_64 + (v3 << 3);
         v5 = *(uint64_u *)v4;
         v6 = sub_144e7d6a0(v5, v1);
-        if (v6 == 64) {
+        if (__builtin_expect(!!(v6 == 64), 1)) {
             v3 = v3 + 1;
             if (v3 >= a1->f0x18_32) {
                 v7 = NULL;

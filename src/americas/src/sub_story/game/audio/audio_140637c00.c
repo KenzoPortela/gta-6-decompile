@@ -10,7 +10,7 @@ void sub_140637c00(struct s_140637c40_0 *a1, uint8_t a2)
 
     v1 = (uint64_t)a1 + ((uint64_t)a2 << 2) + 0x3988;
     v2 = atomic_add32(v1, 0xffffffff);
-    if (v2 == 1) {
+    if (__builtin_expect(!!(v2 == 1), 0)) {
         v3 = sub_140637c40(a1);
         if ((uint8_t)v3 != 2) {
             sub_145350d10(a1, (uint8_t)v3); return;
@@ -21,7 +21,7 @@ void sub_140637c00(struct s_140637c40_0 *a1, uint8_t a2)
 
 int32_t sub_140637c40(struct s_140637c40_0 *a1)
 {
-    uint32_t v1, v2, v3;
+    int32_t v1, v2, v3;
 
     v1 = a1->f0x3990_32;
     if (v1 == 2) {

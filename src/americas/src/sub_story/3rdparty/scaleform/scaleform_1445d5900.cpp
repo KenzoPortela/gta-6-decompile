@@ -66,7 +66,7 @@ uint64_t class_1466394a0::vf4()
     if (this->f0x20_32 != 1) {
         v1 = (struct class_14663c660 *)this->f0x10_64;
         v2 = v1->vt->vf4(v1);
-        if ((uint32_t)v2 == -1) {
+        if (__builtin_expect(!!((uint32_t)v2 == -1), 0)) {
             return 0xffffffff;
         }
         if (this->f0x20_32 != 2) {
@@ -94,8 +94,8 @@ uint64_t class_1466394a0::vf5()
         }
         v3 = this->f0x24_32;
     } else {
-        v2 = this->f0x24_32;
         v3 = this->f0x30_64 - this->f0x28_32;
+        v2 = this->f0x24_32;
     }
     return v2 + v3;
 }
@@ -108,7 +108,7 @@ uint64_t class_1466394a0::vf6()
 
     v1 = (struct class_14663c660 *)this->f0x10_64;
     v2 = v1->vt->vf6(v1);
-    if ((uint32_t)v2 == -1) {
+    if (__builtin_expect(!!((uint32_t)v2 == -1), 1)) {
         v2 = 0xffffffff;
     } else if (this->f0x20_32 == 2) {
         v3 = (struct class_14663c660 *)this->f0x10_64;
@@ -158,12 +158,12 @@ int32_t class_1466394a0::vf9(void *a2, int32_t a3)
         if ((uint8_t)this->sub_1445d6030(2) == 0) goto L_b4;
     }
     v2 = this->f0x24_32;
-    if ((int32_t)(8184 - v2) >= a3) {
-        v3 = v2;
-    } else {
+    if (!((int32_t)(8184 - v2) >= a3)) {
         sub_1445d5fb0(this);
         if (a3 >= 4097) goto L_b4;
         v3 = this->f0x24_32;
+    } else {
+        v3 = v2;
     }
     memcpy(((void *)(v3 + this->f0x18_64)), a2, (int64_t)a3);
     this->f0x24_32 = this->f0x24_32 + a3;
@@ -191,7 +191,7 @@ int32_t class_1466394a0::vf10(void *a2, int32_t a3)
         if ((uint8_t)this->sub_1445d6030(1) == 0) {
             v2 = (struct class_14663c660 *)this->f0x10_64;
             v3 = ((uint32_t (*)(FD_ANYARGS))v2->vt->vf10)(v2, a2, v1);
-            if (v3 < 1) {
+            if (__builtin_expect(!!(v3 < 1), 0)) {
                 return (uint64_t)(uint32_t)v3;
             }
             this->f0x30_64 = this->f0x30_64 + (uint32_t)v3;
@@ -210,7 +210,7 @@ int32_t class_1466394a0::vf10(void *a2, int32_t a3)
     memcpy(a2, v6, (int64_t)v5);
     v8 = ((char *)(a2)) + v5;
     this->f0x24_32 = this->f0x28_32;
-    if (v7 < 4097) {
+    if (__builtin_expect(!!(v7 < 4097), 0)) {
         this->sub_1445d6090();
         v9 = this->f0x24_32;
         v10 = this->f0x28_32 - v9;
@@ -221,7 +221,7 @@ int32_t class_1466394a0::vf10(void *a2, int32_t a3)
     }
     v12 = (struct class_14663c660 *)this->f0x10_64;
     v13 = ((uint32_t (*)(FD_ANYARGS))v12->vt->vf10)(v12, v8, (uint32_t)v7);
-    if (v13 >= 1) {
+    if (__builtin_expect(!!(v13 >= 1), 1)) {
         this->f0x30_64 = this->f0x30_64 + (uint32_t)v13;
         this->f0x24_64 = 0;
     }
@@ -352,12 +352,12 @@ uint64_t class_1466394a0::vf15(uint64_t a2, uint32_t a3)
         v4 = this->f0x28_32;
         v5 = this->f0x24_32 + a2;
         if ((uint32_t)v5 <= v4) {
-            this->f0x24_32 = v5;
             a2 = (uint32_t)v5 - (uint64_t)v4 + this->f0x30_64;
+            this->f0x24_32 = v5;
             return a2;
         }
-        a2 = v5 - v4 + this->f0x30_64;
         this->f0x24_64 = 0;
+        a2 = v5 - v4 + this->f0x30_64;
         v1 = 0;
     }
     v6 = (struct class_14663c660 *)this->f0x10_64;
@@ -434,7 +434,15 @@ void sub_1445d5fb0(struct s_1445d5fb0_0 *a1)
     uint64_t v8;
 
     v1 = a1->f0x20_32;
-    if (v1 == 1) {
+    if (!(v1 == 1)) {
+        if (v1 != 2) {
+            return;
+        }
+        v7 = (struct class_14663c660 *)a1->f0x10_64;
+        v8 = v7->vt->vf9(v7, a1->f0x18_64, a1->f0x24_32);
+        a1->f0x30_64 = a1->f0x30_64 + (int32_t)v8;
+        v6 = ((char *)((void *)a1)) + 36;
+    } else {
         v2 = a1->f0x24_32;
         v3 = a1->f0x28_32;
         v4 = v2 - v3;
@@ -443,14 +451,6 @@ void sub_1445d5fb0(struct s_1445d5fb0_0 *a1)
             a1->f0x30_64 = v5->vt->vf15(v5, (int64_t)v4, 1);
         }
         a1->f0x28_32 = 0;
-        v6 = ((char *)((void *)a1)) + 36;
-    } else {
-        if (v1 != 2) {
-            return;
-        }
-        v7 = (struct class_14663c660 *)a1->f0x10_64;
-        v8 = v7->vt->vf9(v7, a1->f0x18_64, a1->f0x24_32);
-        a1->f0x30_64 = a1->f0x30_64 + (int32_t)v8;
         v6 = ((char *)((void *)a1)) + 36;
     }
     *(uint32_u *)v6 = 0;

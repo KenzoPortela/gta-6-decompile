@@ -8,7 +8,7 @@ void sub_1455aefe0(struct s_1455aefe0_0 *a1, struct s_1455aefe0_1 *a2)
     struct s_1455aefe0_32 *v1;
     uint32_t v2, v3;
     uint64_t v4, v5, v6;
-    uint16_t v7;
+    int16_t v7;
 
     v1 = (struct s_1455aefe0_32 *)a1->f0x0_64;
     v2 = a1->f0xc_32;

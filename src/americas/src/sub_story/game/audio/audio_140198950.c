@@ -12,8 +12,8 @@ void sub_140198950(struct s_140198950_0 *a1, struct s_140198950_1 *a2)
     a2->f0x20_64 = 40;
     v1 = a1->f0x28_8;
     v2 = v1 == 0 ? (uint64_t)a1 + 41 : (uint64_t)a1 + ((uint64_t)v1 << 2) + 44;
-    v3 = *(uint8_t *)v2;
     a2->f0x0_64 = (uint64_t)a1 + 44;
+    v3 = *(uint8_t *)v2;
     a2->f0x8_32 = v1;
     v4 = (v2 + 4) & 0xfffffffffffffffc;
     v5 = *(uint8_t *)v2;

@@ -10,7 +10,7 @@ void *sub_144db7a60(struct s_144db7a60_0 *a1)
 
     if (a1 != NULL) {
         v1 = (struct s_144db7a60_32 *)a1->f0x10_64;
-        if (v1 != NULL && v1->f0x30_8 == 3) {
+        if (__builtin_expect(!!(v1 != NULL && v1->f0x30_8 == 3), 1)) {
             return (void *)v1;
         }
     }

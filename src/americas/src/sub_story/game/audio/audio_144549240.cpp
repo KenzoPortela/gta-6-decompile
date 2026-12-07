@@ -57,7 +57,7 @@ int8_t class_14662f948::vf1(uint32_t a2, uint64_t a3)
     bool v1;
 
     v1 = a2 == 21;
-    if (v1) {
+    if (__builtin_expect(!!(v1), 0)) {
         this->f0x8_64 = a3;
     }
     return v1;
@@ -72,7 +72,7 @@ void sub_144549310(struct s_144549310_0 *a1)
     v1 = (struct s_1456db2e0_0 *)a1->f0xe0_64;
     v2 = (struct s_1456db2e0_0 *)a1->f0x118_64;
     if (((v2 != NULL) | ((a1->f0xe8_64 != 0) & (v1 != NULL))) != 1) {
-        if ((*(uint8_t *)(*(uint64_u *)(a1->f0x10_64 + 72) + 30) & 8) == 0 || a1->f0x18_32 == 1) {
+        if (__builtin_expect(!!((*(uint8_t *)(*(uint64_u *)(a1->f0x10_64 + 72) + 30) & 8) == 0 || a1->f0x18_32 == 1), 0)) {
             return;
         }
         sub_1413c90b0(a1); return;

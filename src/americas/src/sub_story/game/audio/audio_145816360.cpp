@@ -7,11 +7,11 @@ void class_146205e28::vf1(void *a2)
 {
     uint64_t v1, v2;
 
-    if (((uint32_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2)   == 0) {
+    if (__builtin_expect(!!(((uint32_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2)   == 0), 0)) {
         v1 = 12;
         v2 = 8;
     } else {
-        if (((uint32_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2)   != 2) {
+        if (__builtin_expect(!!(((uint32_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2)   != 2), 0)) {
             return;
         }
         v1 = 20;

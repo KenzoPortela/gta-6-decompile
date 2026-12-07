@@ -18,14 +18,14 @@ uint64_t class_146504c00::vf3(struct s_1400ff2c0_1 *a2)
 
     v1 = a2->f0x20_16;
     v2 = (struct s_1412aa510_32 *)sub_1412aa620(a2->f0x10_32);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return (uint64_t)v2;
     }
     v3 = v2->f0x4_32;
     v4 = v2->f0x8_32;
     if (this->f0x12_16 >= v1) {
         this->f0x10_16 = v1;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             v5 = (uint64_t)v2;
             this->f0x18_64 = (uint64_t)v2;
             return v5;
@@ -41,16 +41,16 @@ uint64_t class_146504c00::vf3(struct s_1400ff2c0_1 *a2)
         if (v9 != 0) {
             memcpy(v7, v8, (uint32_t)v9 << 2);
         }
-        if (v8 != NULL) {
+        if (__builtin_expect(!!(v8 != NULL), 0)) {
             sub_144d9c130(((uint64_t)(v8)));
         }
         this->f0x12_16 = v1;
         this->f0x8_64 = (uint64_t)v7;
-        this->f0x10_16 = v1;
         v6 = v2->f0xc_32;
+        this->f0x10_16 = v1;
     }
-    v10 = v6 == 0 ? 0 : v6 - 1;
     v11 = (void *)a2->f0x18_64;
+    v10 = v6 == 0 ? 0 : v6 - 1;
     v12 = 0;
     for (;;) {
         v13 = v12 << 2;

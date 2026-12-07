@@ -15,7 +15,7 @@ uint64_t sub_140c2f320(struct s_140c2f320_0 *a1, uint128_t a2)
     if (a1->f0xd_8 == 1) {
         return v1;
     }
-    if (a1->f0x30_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x30_64 != 0), 0)) {
         return v1;
     }
     v2 = (struct s_140c2f320_32 *)a1->f0x40_64;

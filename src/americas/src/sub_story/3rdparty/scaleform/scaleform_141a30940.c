@@ -26,7 +26,7 @@ void sub_141a309b0(struct s_141a309b0_0 *a1, void *a2)
     uint8_t v1, v2;
 
     v1 = atomic_add8((uint64_t)&a1->f0x8fd4_8, 1);
-    if (v1 > 23) {
+    if (__builtin_expect(!!(v1 > 23), 0)) {
         v2 = atomic_add8((uint64_t)&a1->f0x8fd4_8, 255);
         return;
     }

@@ -7,7 +7,7 @@ void class_14634ddf0__vf21(struct class_14634ddf0 *self)
 {
     uint16_t v1, v4;
     uint32_t v2, v3;
-    int32_t v5, v8;
+    uint32_t v5, v8;
     uint64_t v6, v7;
 
     v1 = self->f0x10_16;

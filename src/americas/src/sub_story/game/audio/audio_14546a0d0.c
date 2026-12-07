@@ -32,7 +32,7 @@ int32_t sub_14546a0d0(uint32_t a1, void *a2, uint32_t a3, uint32_t a4, uint32_t 
                 v15 = ctz32(v14);
                 if (*(uint32_u *)(v13 + v15 * 48) == a3) {
                     v16 = (v9 << 4) | v15;
-                    if (v16 == -1) {
+                    if (__builtin_expect(!!(v16 == -1), 1)) {
                         return 0;
                     }
                     return sub_140ace680(a2 + (uint64_t)(v16 >> 4) * 784 + (v15 & 0xf) * 48 + 24, a4, v1, v2);

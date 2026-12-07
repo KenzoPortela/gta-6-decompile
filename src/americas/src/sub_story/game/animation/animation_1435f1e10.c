@@ -23,7 +23,7 @@ int32_t sub_1435f1e10(struct s_1435f1e10_0 *a1, void *a2)
             v6 = 0;
         } else {
             v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
-            if (v7 == NULL) {
+            if (__builtin_expect(!!(v7 == NULL), 1)) {
                 v6 = 0;
             } else {
                 v8 = *(uint32_u *)(v7->f0x28_64 + (v5 << 2));

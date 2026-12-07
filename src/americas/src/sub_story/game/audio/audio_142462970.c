@@ -23,7 +23,7 @@ void sub_142462970(struct s_142462970_0 *a1, uint16_t a2, uint32_t a3, struct s_
     }
     a4->f0x0_32 = a3;
     a4->f0x4_32 = a1->f0x4_32;
-    a4->f0x8_64 = a1->f0x8_64;
     a4->f0x10_32 = a1->f0x10_32;
+    a4->f0x8_64 = a1->f0x8_64;
     return;
 }

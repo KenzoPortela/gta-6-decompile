@@ -7,14 +7,14 @@
 
 void class_146678e90::vf2(struct s_140014c20_0 *a2)
 {
-    uint32_t v1, v7, v11;
+    int32_t v1, v7, v11;
     uint8_t v2, v5, v6, v8, v12, v13;
     struct s_144fbb610_32 *v3;
     struct s_144fbb610_33 *v4;
     uint64_t v9, v10;
 
     v1 = a2->f0x8_32;
-    if (v1 == 0x10004) {
+    if (__builtin_expect(!!(v1 == 0x10004), 0)) {
         v2 = this->f0x28_8;
         if ((v2 & 9) != 0) {
             if ((v2 & 1) != 0) {
@@ -41,7 +41,7 @@ void class_146678e90::vf2(struct s_140014c20_0 *a2)
         v9 = this->f0x48_32;
         v10 = this->f0x40_64;
     } else {
-        if (v1 != 0x10003) {
+        if (__builtin_expect(!!(v1 != 0x10003), 1)) {
             v11 = v1 + 0xff000000;
             if (v11 > 4) {
                 return;
@@ -62,7 +62,7 @@ void class_146678e90::vf2(struct s_140014c20_0 *a2)
             }
         }
         v12 = this->f0x28_8;
-        if ((v12 & 9) == 0) {
+        if (__builtin_expect(!!((v12 & 9) == 0), 1)) {
             return;
         }
         if ((v12 & 1) == 0) {

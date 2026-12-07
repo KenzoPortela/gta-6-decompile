@@ -11,7 +11,7 @@ __regs_t sub_144be12a0(struct s_142965d10_0 *a1, uint128_t a2)
 
     if (a1 != NULL) {
         if (as_f32((uint32_t)a2) >= -1.0f) {
-            if (50.0f >= as_f32((uint32_t)a2)) {
+            if (__builtin_expect(!!(50.0f >= as_f32((uint32_t)a2)), 0)) {
                 return __tailcall(sub_142965d10(a1, a2));
             }
             xmm0 = 0x42480000;

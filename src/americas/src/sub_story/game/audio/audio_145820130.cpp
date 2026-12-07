@@ -84,7 +84,7 @@ void sub_1458201e0(uint64_t a1)
     if (v2 >= 1) {
         v6 = v2 - 1;
         v7 = ((char *)((void *)v3)) + (uint64_t)v6 * 24;
-        if (*(uint64_u *)v7 == a1) {
+        if (__builtin_expect(!!(*(uint64_u *)v7 == a1), 0)) {
             *(uint64_u *)&g_149e4ff20 = *(uint64_u *)&g_149e4ff20 - *(uint64_u *)(((char *)(v7)) + 8);
             *(uint32_u *)&g_149e4ff10 = v6;
         }

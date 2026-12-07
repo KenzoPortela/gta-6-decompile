@@ -106,13 +106,13 @@ void class_146631d90::vf11()
     if (this->f0x280_8 != 1) {
         return;
     }
-    v1 = this->f0x1c0_f32;
     v2 = this->f0x1d0_f32;
+    v1 = this->f0x1c0_f32;
     if (v2 != v1) {
         v3 = this->f0x1c8_f32;
     } else {
-        v3 = this->f0x1c8_f32;
         v4 = this->f0x1d8_f32;
+        v3 = this->f0x1c8_f32;
         v5 = f32_unordered(v4, v3);
         if (!f32_lessgreater(v4, v3) && !v5) {
             v6 = this->f0x1d4_f32;
@@ -132,8 +132,8 @@ void class_146631d90::vf11()
         v14 = f32_unordered(v12, v11);
         if (!f32_lessgreater(v12, v11) && !v14) goto L_b14;
     }
-    v15 = this->f0x1d8_f32;
     v16 = this->f0x1dc_f32;
+    v15 = this->f0x1d8_f32;
     v17 = this->f0x1d4_f32;
     *(v256_u *)local_188 = v256(0, 0, 0, 0);
     *(v256_u *)&local_148[32] = v256(0, 0, 0, 0);
@@ -145,8 +145,8 @@ void class_146631d90::vf11()
     *(uint32_u *)&local_188[40] = 0x3f800000;
     *(uint32_u *)&local_188[60] = 0x3f800000;
     v18 = 1.0f / (v15 - v2);
-    v19 = 1.0f / (v16 - v17);
     *(float_u *)local_148 = (v3 - v1) * v18;
+    v19 = 1.0f / (v16 - v17);
     *(float_u *)&local_148[20] = (v12 - v11) * v19;
     *(float_u *)&local_188[12] = v18 * (v1 + v3 - (v2 + v15));
     *(uint32_u *)&local_148[40] = 0x3f800000;

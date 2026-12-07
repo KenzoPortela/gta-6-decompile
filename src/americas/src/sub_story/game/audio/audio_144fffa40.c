@@ -47,7 +47,7 @@ int8_t sub_144fffa90(struct s_144fffa90_0 *a1, struct s_144fffa90_1 *a2, uint32_
     a1->f0x0_16 = v1;
     v2 = (struct s_144fffa90_32 *)a2->f0x8_64;
     v3 = sub_144fffb00(v2->f0x30_64, v2->f0x40_64, a3);
-    if ((uint32_t)v3 == -1) {
+    if (__builtin_expect(!!((uint32_t)v3 == -1), 0)) {
         v4 = 0;
     } else {
         a1->f0x2_16 = v3;
@@ -93,7 +93,7 @@ int32_t sub_144fffb50(void *a1, uint32_t a2, int32_t a3)
     for (;;) {
         v3 = (uint32_t)(v1 + v2) >> 1;
         v4 = *(uint32_u *)(a1 + ((uint64_t)v3 << 2)) & 0x1fffffff;
-        if (v4 < a2) {
+        if (__builtin_expect(!!(v4 < a2), 1)) {
             v2 = v3 + 1;
         } else {
             if (v4 <= a2) {
@@ -126,14 +126,14 @@ void sub_144fffba0(struct s_144fffba0_0 *a1, void *a2, uint128_t a3, uint32_t a4
     v5 = (void *)a1 + 540;
     v6 = insert128(a3, (uint32_t)-(int32_t)(as_f32((uint32_t)a3) <= 99.0f), 0, 32) & v4;
     a1->f0x140_32 = v_select32x4(insert128(0x3fa147ae, (uint32_t)-(int32_t)(1.26f < as_f32((uint32_t)v6)), 0, 32), u128(0x3fa1249e3fa1249e, 0x3fa1249e3fa1249e), v6);
-    a1->f0x1fc_32 = a4;
     a1->f0x23c_8 = (a1->f0x23c_8 & 0xfb) | (v1 << 2);
+    a1->f0x1fc_32 = a4;
     a1->f0x22a_16 = v2;
     __unknown("unlifted vcvtps2ph",   v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v3), (uint128_t)as_u32(v3), (uint128_t)*(uint32_u *)&g_149c60e28),   &v7);
     a1->f0x22c_16 = v7;
     sub_144fb9a80(v5, *(uint16_u *)a2);
     v8 = a1->f0x228_8;
-    if (v8 != -1) {
+    if (__builtin_expect(!!(v8 != -1), 0)) {
         sub_144fffa60(*(uint16_u *)a2, 0xd20b058c, (uint32_t)v8);
     }
     v9 = a1->f0x232_16;

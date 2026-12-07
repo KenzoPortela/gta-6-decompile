@@ -26,7 +26,7 @@ int32_t sub_14060b4b0(uint64_t a1, uint64_t a2)
     uint64_t v2, v4, v5, v6, v9, v20, v22;
     struct s_14060b640_0 *v3;
     bool v7, v11, v18;
-    uint32_t v8, v12, v13, v14, v15, v16, v17, v19, v21, v23;
+    int32_t v8, v12, v13, v14, v15, v16, v17, v19, v21, v23;
     void *v10;
     uint64_t local_18;
     uint64_t local_10;
@@ -123,7 +123,7 @@ struct s_14060b640_0 *sub_14060b640(struct s_14060b640_0 *a1, struct s_14060b640
     a1->f0x11c_16 = a2->f0xec_16;
     a1->f0x11e_16 = a2->f0xee_16;
     sub_14053e3d0(a1, 0);
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if ((*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4824) & 6) == 0) {

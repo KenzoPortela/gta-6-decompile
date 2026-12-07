@@ -21,7 +21,7 @@ uint64_t sub_1442cc570(struct s_1442cc570_0 *a1, struct s_1442cc570_1 *a2)
                 do {
                     v6 = *(ptr_u *)(v3 + v5);
                     if (v6 != NULL) {
-                        if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 0))(v6, 0x29432610)   != 0) {
+                        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v6, 0))(v6, 0x29432610)   != 0), 0)) {
                             return (uint64_t)v6;
                         }
                     }
@@ -34,7 +34,7 @@ uint64_t sub_1442cc570(struct s_1442cc570_0 *a1, struct s_1442cc570_1 *a2)
             }
         }
     }
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 1)) {
         v7 = (struct s_1442cc570_33 *)a1->f0x20_64;
         for (;;) {
             v8 = v7->f0xc_32;
@@ -44,7 +44,7 @@ uint64_t sub_1442cc570(struct s_1442cc570_0 *a1, struct s_1442cc570_1 *a2)
                 v11 = 0;
                 do {
                     v6 = *(ptr_u *)(v9 + v11);
-                    if (v6 != NULL) {
+                    if (__builtin_expect(!!(v6 != NULL), 0)) {
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 0))(v6, 0x29432610)   != 0) {
                             return (uint64_t)v6;
                         }

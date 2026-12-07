@@ -13,7 +13,7 @@ int8_t class_1465ea210::vf27(void *a2, void *a3, void *a4)
 
     v1 = ((struct class_14633c140 *)(*(ptr_u *)(*(uint64_u *)(*(uint64_u *)this->f0x20_64 + 8) + 24)));
     v2 = *(uint64_u *)(v1->f0x0_64 + 16);
-    if (v2 != (uint64_t)class_14633c140__vf2) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_14633c140__vf2), 0)) {
         v3 = ((fn_t)v2)(v1, class_14633c140__vf2);
     } else {
         v3 = ((int32_t (*)(FD_ANYARGS))class_14633c140__vf2)((struct class_14633c140 *)v1, 80);
@@ -21,7 +21,7 @@ int8_t class_1465ea210::vf27(void *a2, void *a3, void *a4)
     *(uint32_u *)a2 = v3;
     *(uint32_u *)a3 = 0;
     v4 = (uint64_t)this->vt->vf12;
-    if (v4 != (uint64_t)class_1465ea210__vf12) {
+    if (__builtin_expect(!!(v4 != (uint64_t)class_1465ea210__vf12), 0)) {
         v5 = ((fn_t)v4)(this);
     } else {
         v5 = class_1465ea210__vf12(this);

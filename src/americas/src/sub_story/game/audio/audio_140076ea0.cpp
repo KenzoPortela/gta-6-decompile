@@ -17,11 +17,11 @@ int32_t class_14652c320::vf7()
     if (v2 == NULL) {
         return 0;
     }
-    if (v2->f0x88_8 == 0) {
+    if (__builtin_expect(!!(v2->f0x88_8 == 0), 0)) {
         if (v2->f0x18_32 > 3) {
             return 0;
         }
-        if (v2->f0x89_8 != 0) {
+        if (__builtin_expect(!!(v2->f0x89_8 != 0), 0)) {
             return 0;
         }
         v3 = 80;

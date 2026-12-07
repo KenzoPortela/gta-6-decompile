@@ -27,7 +27,7 @@ void *sub_1424181a0(void *a1, int32_t a2, void *a3)
             *(uint32_u *)a3 = v2;
             return a1 + v1;
         }
-        if (a2 == -1390528540) {
+        if (__builtin_expect(!!(a2 == -1390528540), 0)) {
             v1 = 8;
             v2 = 10;
             *(uint32_u *)a3 = v2;

@@ -7,8 +7,8 @@ int32_t sub_1440c7460(int32_t a1, int32_t a2)
     if (a2 < 0) {
         return 0xfffffffe;
     }
-    if (a1 > 556797526) {
-        if (a1 < 1306913076) {
+    if (__builtin_expect(!!(a1 > 556797526), 0)) {
+        if (__builtin_expect(!!(a1 < 1306913076), 0)) {
             if (a1 != 556797527) {
                 if (a1 == 675018461) {
                     return 0;
@@ -25,7 +25,7 @@ int32_t sub_1440c7460(int32_t a1, int32_t a2)
         }
         return 1;
     }
-    if (a1 < -1049194638) {
+    if (__builtin_expect(!!(a1 < -1049194638), 0)) {
         if (a1 != -2008810621) {
             if (a1 == -1125622984) {
                 return 0;

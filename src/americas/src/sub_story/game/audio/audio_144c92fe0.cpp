@@ -99,7 +99,7 @@ void class_14670c720::vf6()
 {
     uint64_t v1;
 
-    if (this->f0x8_64 == 0) {
+    if (__builtin_expect(!!(this->f0x8_64 == 0), 0)) {
         v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146dd6058)))));
         this->vt->vf1(this, v1, 1); return;
     }
@@ -147,7 +147,7 @@ void class_14670c6c0::vf6()
 {
     uint64_t v1;
 
-    if (this->f0x8_64 == 0) {
+    if (__builtin_expect(!!(this->f0x8_64 == 0), 0)) {
         v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146dd6038)))));
         this->vt->vf1(this, v1, 1); return;
     }
@@ -242,12 +242,12 @@ float sub_144c93420(struct s_144c93420_0 *a1)
         v2 = 0x3f800000;
     } else {
         v3 = a1->f0x28_f32;
-        if (!(0.0f > v3)) {
-            v4 = a1->f0x18_64 + 1128;
-        } else {
-            a1->f0x28_32 = 0;
+        if (!(!(0.0f > v3))) {
             v4 = a1->f0x20_64 + 64;
+            a1->f0x28_32 = 0;
             v3 = 0.0f;
+        } else {
+            v4 = a1->f0x18_64 + 1128;
         }
         v5 = *(float_u *)v4;
         if (v5 != 0.0f) {

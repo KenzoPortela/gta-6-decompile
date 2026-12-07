@@ -11,10 +11,10 @@ int8_t sub_1404de630(void *a1, uint16_t a2, void *a3, uint32_t a4, uint32_t a5, 
 
     v1 = a5;
     v2 = a6;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         return *(uint64_u *)a3 != 0;
     }
-    if (v2 == 0x36cd9e35) {
+    if (__builtin_expect(!!(v2 == 0x36cd9e35), 0)) {
         v3 = (uint32_t)a2 << 3;
         v4 = 0;
         do {

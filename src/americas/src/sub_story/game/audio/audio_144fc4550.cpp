@@ -19,7 +19,7 @@ uint128_t class_1461da120::vf18()
 
 uint128_t sub_144fc4590(struct s_144fc4590_0 *a1, uint128_t a2)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         a2 = insert128(a2, as_u64(as_f64((uint64_t)a2) - (double)a1->f0x18_f32), 0, 64);
     }
     return a2;

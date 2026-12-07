@@ -29,7 +29,7 @@ void sub_1455d76b0(void *a1, float a2, float a3, void *a4)
     }
     v11 = 0;
     do {
-        if (1.0f > as_f32((uint32_t)v1)) {
+        if (__builtin_expect(!!(1.0f > as_f32((uint32_t)v1)), 0)) {
             v12 = 0.0f;
         } else {
             v10 = *(uint32_u *)(a1 + (v11 << 2));

@@ -19,7 +19,7 @@ int32_t sub_14134b7f0(void *a1, void *a2, void *a3)
     v1 = *(uint128_t *)a1;
     local_58 = v1;
     v2 = sub_14134b8f0(&local_58);
-    if ((uint8_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
         return v2;
     }
     v3 = *(uint8_t *)&g_1499a7ee8;
@@ -36,8 +36,8 @@ int32_t sub_14134b7f0(void *a1, void *a2, void *a3)
     v7 = *(uint32_u *)&g_14abbef40;
     *(uint32_u *)&g_14a951b64 = v6;
     *(uint32_u *)&g_14a951b60 = v7;
-    *(uint128_t *)&g_14a951b50 = *(uint128_t *)a1;
     *(uint32_u *)a3 = v6;
+    *(uint128_t *)&g_14a951b50 = *(uint128_t *)a1;
     return (uint64_t)(uint32_t)v2;
 }
 

@@ -29,8 +29,8 @@ int16_t class_14619be70::vf17()
     uint8_t local_38[32];
 
     *(ptr_u *)local_38 = local_39;
-    *(ptr_u *)&local_38[8] = (void *)sub_1412d6dd0;
     *(ptr_u *)&local_38[16] = (void *)sub_145955790;
+    *(ptr_u *)&local_38[8] = (void *)sub_1412d6dd0;
     *(ptr_u *)&local_38[24] = (void *)sub_140004380;
     v1 = (struct s_1422b21a0_32 *)sub_141c86590(local_38, 0x9c13862e, 0);
     v2 = (struct s_1422b21a0_33 *)v1->f0xe8_64;
@@ -65,7 +65,7 @@ int16_t class_14619be70::sub_1422b2290(uint32_t a2, void *a3)
     struct s_1422b2290_33 *v7, *v9;
     struct s_1422b2290_34 *v11;
     struct s_1422b2290_36 *v12;
-    uint16_t v13, v27;
+    int16_t v13, v27;
     uint32_t v19;
     struct s_1422b2290_38 *v21, *v23;
     struct s_1422b2290_39 *v25;
@@ -95,8 +95,8 @@ int16_t class_14619be70::sub_1422b2290(uint32_t a2, void *a3)
     *(uint32_u *)local_90 = a2;
     *(ptr_u *)&local_90[8] = v5;
     *(ptr_u *)local_60 = local_90;
-    *(ptr_u *)&local_60[8] = (void *)sub_1409f5a40;
     *(ptr_u *)&local_60[16] = (void *)sub_1459aa0d0;
+    *(ptr_u *)&local_60[8] = (void *)sub_1409f5a40;
     *(ptr_u *)&local_60[24] = (void *)sub_140004380;
     v6 = (struct s_1422b2290_32 *)sub_141c86590(local_60, 0x559c24d4, 0);
     v7 = (struct s_1422b2290_33 *)v6->f0xe8_64;
@@ -124,7 +124,7 @@ int16_t class_14619be70::sub_1422b2290(uint32_t a2, void *a3)
     v12 = (struct s_1422b2290_36 *)sub_144f2e340(((void *)(*(uint64_u *)(v11->f0x80_64 + 32))), v11->f0x88_32);
     v13 = v12->f0xf08_16;
     v14 = (void *)v12->f0xf00_64;
-    if (v13 != v12->f0xf0a_16) {
+    if (__builtin_expect(!!(v13 != v12->f0xf0a_16), 0)) {
         v15 = v13;
         v16 = v14;
     } else {
@@ -174,9 +174,9 @@ int16_t class_14619be70::sub_1422b2290(uint32_t a2, void *a3)
     *(ptr_u *)v20 = v23;
     v25 = ((struct s_1422b2290_39 *)(*(ptr_u *)(this->f0x40_64 + ((uint64_t)(this->f0x3c_32 - 1) << 3))));
     v26 = (struct s_1422b2290_41 *)sub_144f2e340(((void *)(*(uint64_u *)(v25->f0x80_64 + 32))), v25->f0x88_32);
-    v27 = v26->f0xf08_16;
     v28 = (void *)v26->f0xf00_64;
-    if (v27 != v26->f0xf0a_16) {
+    v27 = v26->f0xf08_16;
+    if (__builtin_expect(!!(v27 != v26->f0xf0a_16), 0)) {
         v29 = v27;
         v30 = v28;
     } else {

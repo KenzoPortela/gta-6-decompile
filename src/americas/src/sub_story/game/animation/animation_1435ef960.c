@@ -7,7 +7,7 @@ void sub_1435ef960(struct s_1435ef960_0 *a1, uint32_t a2, struct s_1435ef960_2 *
 {
     a1->f0x0_32 = 0xffffffff;
     a1->f0x4_64 = 0x7f7fffff7f7fffff;
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         a1->f0x0_32 = a2;
         a1->f0xd_8 = a3->f0x1_8;
         a1->f0xc_8 = a3->f0x0_8;

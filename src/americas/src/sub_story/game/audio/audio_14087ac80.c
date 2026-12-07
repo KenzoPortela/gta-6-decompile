@@ -23,8 +23,8 @@ int8_t sub_14087ac80(struct s_14087ac80_0 *a1, uint32_t a2)
     }
     v5 = *(uint32_u *)v1;
     v6 = *(uint32_u *)v2;
-    a1->f0x94_32 = *(uint32_u *)v3;
     a1->f0xb0_32 = v6;
+    a1->f0x94_32 = *(uint32_u *)v3;
     a1->f0xa0_32 = v5;
     a1->f0xa4_8 = v4;
     a1->f0xb4_8 = 0;

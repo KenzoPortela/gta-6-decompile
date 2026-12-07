@@ -6,12 +6,12 @@
 int32_t sub_1410eace0(struct s_1410eace0_0 *a1)
 {
     uint64_t rdi;
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2, v3;
     void *v4;
 
     v1 = a1->f0x68_32;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 0)) {
         v2 = 0;
     } else {
         v3 = 0;

@@ -17,7 +17,7 @@ int8_t sub_1458210c0(struct s_1458210c0_0 *a1)
         return 1;
     }
     v1 = (struct s_1458210c0_32 *)a1->f0x108_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x50_32;
@@ -26,7 +26,7 @@ int8_t sub_1458210c0(struct s_1458210c0_0 *a1)
         return 1;
     }
     v3 = (struct s_1458210c0_32 *)a1->f0x108_64;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = 0;
     } else {
         v4 = v3->f0x4c_32;

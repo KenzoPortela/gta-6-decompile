@@ -27,7 +27,7 @@ void class_146685fb0::vf43()
         VCALL(v1, 5)(v1);
     }
     v2 = (void *)this->f0x110_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         VCALL(v2, 5)(v2); return;
     }
     return;

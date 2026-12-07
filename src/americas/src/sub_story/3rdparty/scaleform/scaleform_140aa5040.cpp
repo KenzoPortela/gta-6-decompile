@@ -35,7 +35,7 @@ void class_146209258::sub_140aa5080(uint128_t a2)
     this->f0x8_32 = this->f0x8_32 + 1;
     this->f0x14_32 = 0;
     v1 = this->f0x58_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return;
     }
     v2 = (void *)this->f0x50_64;
@@ -71,15 +71,15 @@ void class_146209258::sub_140aa5080(uint128_t a2)
             v15 = v9;
         }
         v16 = *(uint32_u *)v13;
-        if (v16 == *(uint32_u *)v14) {
+        if (__builtin_expect(!!(v16 == *(uint32_u *)v14), 0)) {
             v17 = v16;
             sub_145791040(v14, (v17 < 2 ? 1 : v17 >> 1) + v17);
             v18 = *(uint32_u *)v13;
         } else {
             v18 = v16;
         }
-        v19 = *(ptr_u *)v15;
         *(uint32_u *)v13 = v18 + 1;
+        v19 = *(ptr_u *)v15;
         *(ptr_u *)(((char *)(v19)) + ((uint64_t)(uint32_t)v18 << 3)) = v12;
     L_b11:
         v20 = (void *)this->f0x50_64;

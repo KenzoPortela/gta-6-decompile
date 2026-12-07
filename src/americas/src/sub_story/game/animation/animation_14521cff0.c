@@ -20,7 +20,7 @@ void sub_14521cff0(void *a1, struct class_14655f2f0 *a2, float a3, float a4)
     uint128_t v2, v4;
 
     v1 = (uint64_t)a2->vt->vf4__purecall;
-    if (v1 != (uint64_t)class_14655f2f0__vf4) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_14655f2f0__vf4), 0)) {
         v2 = ((fn_t)v1)(a2);
         v3 = (uint64_t)a2->vt->vf4__purecall;
         if (v3 != (uint64_t)class_14655f2f0__vf4) {

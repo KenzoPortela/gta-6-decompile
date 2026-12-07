@@ -7,7 +7,7 @@
 
 int8_t sub_14062f330(void *a1)
 {
-    if ((uint8_t)sub_14062f360(a1, 0x1b2dc1a5) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14062f360(a1, 0x1b2dc1a5) != 0), 0)) {
         return 1;
     }
     return sub_14062f360(a1, 0xf995e8e8);
@@ -23,7 +23,7 @@ int8_t sub_14062f360(void *a1, uint32_t a2)
     v1 = *(ptr_u *)&g_148566288;
     v2 = (struct s_14062f360_33 *)v1->f0x10_64;
     v3 = sub_1432ebd00(v2->f0x14_32, v2->f0x18_64, v1->f0x3c_32, a2);
-    if ((uint32_t)v3 > 849) {
+    if (__builtin_expect(!!((uint32_t)v3 > 849), 0)) {
         v4 = 0;
     } else {
         v4 = (*(uint32_u *)(a1 + ((uint64_t)((uint32_t)v3 >> 5) << 2)) >> ((uint32_t)v3 & 0x1f)) & 1;

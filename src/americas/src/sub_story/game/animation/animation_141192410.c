@@ -7,7 +7,7 @@
 void sub_141192410(struct s_141192410_0 *a1, void *a2)
 {
     uint32_t v1;
-    uint16_t v2, v5, v7;
+    int16_t v2, v5, v7;
     void *v3;
     uint64_t v4, v6, v8;
     uint32_t local_1c;

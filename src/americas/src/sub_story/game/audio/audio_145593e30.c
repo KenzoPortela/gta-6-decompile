@@ -15,7 +15,7 @@ int8_t sub_145593e30(void *a1, void *a2)
     v1 = *(uint64_u *)(*(uint64_u *)a2 + 56);
     v2 = v1 == (uint64_t)sub_14503f490;
     v3 = (v1 == (uint64_t)sub_140004810) | v2;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = *(ptr_u *)a1;
         v5 = ((fn_t)v1)(a2, a2, v2, v3);
         if ((uint8_t)v5 != 0) {

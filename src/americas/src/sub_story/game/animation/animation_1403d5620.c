@@ -45,8 +45,8 @@ uint64_t sub_1403d5620(struct s_1403d5620_0 *a1, uint32_t a2, uint8_t a3)
     if (v11 == 0) {
         return 0;
     }
-    v12 = a1->f0xc_32;
     v13 = (void *)a1->f0xa0_64;
+    v12 = a1->f0xc_32;
     v14 = 0;
     while (*(uint32_u *)*(uint64_u *)(v13 + (v14 << 3)) != a2) {
         v14 = v14 + 1;

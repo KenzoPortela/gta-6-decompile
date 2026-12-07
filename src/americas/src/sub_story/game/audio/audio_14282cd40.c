@@ -5,7 +5,7 @@
 
 uint64_t sub_14282cd40(struct s_14282cd40_0 *a1, uint32_t a2)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v5, *v9;
     uint64_t v3, v4, v6, v7, v8;
     uint32_t v10;

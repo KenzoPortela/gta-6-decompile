@@ -20,8 +20,8 @@ void *sub_1408e0590(uint32_t a1)
         return NULL;
     }
     v2 = *(ptr_u *)&g_149e25438;
-    v3 = a1 >> 7;
     v4 = ((uint64_t)v1 << 4) + (uint64_t)v2;
+    v3 = a1 >> 7;
     v5 = (uint8_t)a1 & 0x7f;
     do {
         v6 = *(ptr_u *)v2;

@@ -22,7 +22,7 @@ struct s_144eaa760_0 *sub_144eaa760(struct s_144eaa760_0 *a1)
         }
         v3 = v1 & 0x3fffff;
         v4 = *(uint64_u *)(v2->f0x0_64 + 240);
-        if (v4 != (uint64_t)sub_145eafc40) {
+        if (__builtin_expect(!!(v4 != (uint64_t)sub_145eafc40), 0)) {
             v5 = v4 == (uint64_t)sub_1423c73d0;
             if (!v5 && !v5) {
                 if (((uint8_t (*)(FD_ANYARGS))((fn_t)v4))(v2, ((v2->f0xc_32 & 0x3f) << 22) | v3, v3)   == 0) continue;

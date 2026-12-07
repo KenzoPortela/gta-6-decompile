@@ -5,7 +5,7 @@
 
 void *sub_144ee12a0(void *a1, uint64_t a2)
 {
-    int64_t v1;
+    uint64_t v1;
     uint64_t v2, v3;
     uint32_t v4;
     uint8_t v5;

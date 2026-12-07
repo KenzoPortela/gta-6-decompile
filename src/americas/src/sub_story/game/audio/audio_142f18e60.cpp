@@ -156,8 +156,8 @@ void class_14639cab0::vf64(struct s_140003fc0_0 *a2)
         return;
     }
     VCALL(v1, 6)(v1, local_2c);
-    v2 = *(uint64_u *)local_2c;
     v3 = this->f0x8_64;
+    v2 = *(uint64_u *)local_2c;
     local_30 = *(uint32_u *)&local_2c[8];
     local_38 = v2;
     v4 = a2->f0x4_32;

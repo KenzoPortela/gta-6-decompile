@@ -23,7 +23,7 @@ void sub_1411c3a00(struct s_1411c3a00_0 *a1, void *a2)
     do {
         v5 = *(ptr_u *)(v2 + v4);
         v6 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v5, 4))(v5));
-        if (v6 != -1.0f) {
+        if (__builtin_expect(!!(v6 != -1.0f), 1)) {
             return;
         }
         v4 = v4 + 8;

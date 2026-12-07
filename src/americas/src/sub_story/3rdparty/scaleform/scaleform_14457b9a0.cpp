@@ -141,8 +141,8 @@ uint64_t class_146633570::vf7(void *a2, uint64_t a3, void *a4)
         v2 = *(ptr_u *)a2;
         v3 = (void *)VCALL(v2, 37)(v2);
         v4 = (void *)VCALL(v3, 18)(v3);
-        *(ptr_u *)local_b8 = v4;
         *(uint64_u *)&local_b8[8] = 0;
+        *(ptr_u *)local_b8 = v4;
         *(uint64_u *)&local_b8[16] = a3;
         *(uint32_u *)&local_b8[24] = 0;
         *(uint128_u *)&local_b8[32] = 0;
@@ -208,9 +208,9 @@ uint64_t class_146633570::vf7(void *a2, uint64_t a3, void *a4)
         VCALL(v32, 5)(v32, local_d0);
         v36 = *(uint32_u *)local_d0;
         v37 = *(uint32_u *)local_d8;
-        v38 = this->f0x34_32;
         *(uint64_u *)&local_c8[8] = v35;
         v39 = v37 < v36 ? v37 : v36;
+        v38 = this->f0x34_32;
         v40 = this->f0x2c_32;
         v41 = v38 - v40;
         v42 = ~(v41 >> 31) & v41;
@@ -258,7 +258,7 @@ uint64_t class_146633570::vf7(void *a2, uint64_t a3, void *a4)
     }
 break_b27:
     v61 = (void *)this->f0x40_64;
-    if (v61 == NULL) {
+    if (__builtin_expect(!!(v61 == NULL), 1)) {
         return (uint64_t)v61;
     }
     *(uint8_t *)v61 = 1;

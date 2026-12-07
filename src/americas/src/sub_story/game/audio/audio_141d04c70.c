@@ -9,7 +9,7 @@ struct s_141d04c70_0 *sub_141d04c70(struct s_141d04c70_0 *a1, void *a2)
     uint32_t v2, v3;
 
     v1 = (struct s_141d04c70_32 *)a1->f0x8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 1)(v1, a2);
@@ -19,7 +19,7 @@ struct s_141d04c70_0 *sub_141d04c70(struct s_141d04c70_0 *a1, void *a2)
             }
         }
     }
-    *(uint128_u *)a1 = *(uint128_u *)a2;
     *(uint128_u *)a2 = 0;
+    *(uint128_u *)a1 = *(uint128_u *)a2;
     return a1;
 }

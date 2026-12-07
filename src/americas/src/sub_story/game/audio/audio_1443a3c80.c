@@ -20,10 +20,10 @@ int8_t sub_1443a3c80(void *a1, void *a2, void *a3)
     if (!(as_f32((uint32_t)v5) > as_f32((uint32_t)v9))) {
         v10 = as_f32((uint32_t)v_shuffle32x4(v6, v6, 1, 1, 3, 3));
         v11 = as_f32((uint32_t)v_shuffle32x4(v7, v7, 1, 1, 3, 3));
-        if (as_f32((uint32_t)v_shuffle32x4(v5, v5, 1, 1, 3, 3)) > v11 + v10) {
-            v12 = 1;
-        } else {
+        if (!(as_f32((uint32_t)v_shuffle32x4(v5, v5, 1, 1, 3, 3)) > v11 + v10)) {
             v12 = (uint8_t)(v_fcmp_olt32x4(v9, v5) >> 64);
+        } else {
+            v12 = 1;
         }
     } else {
         v10 = as_f32((uint32_t)v_shuffle32x4(v6, v6, 1, 1, 3, 3));
@@ -32,7 +32,7 @@ int8_t sub_1443a3c80(void *a1, void *a2, void *a3)
     }
     v13 = as_f32((uint32_t)v_shuffle64x2(v6, v6, 1, 2));
     v14 = as_f32((uint32_t)v_shuffle64x2(v7, v7, 1, 2));
-    if (as_f32((uint32_t)v_shuffle32x4(v8, v8, 1, 1, 3, 3)) > f32_fma(as_f32((uint32_t)v6), v14, as_f32((uint32_t)v7) * v13)) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v_shuffle32x4(v8, v8, 1, 1, 3, 3)) > f32_fma(as_f32((uint32_t)v6), v14, as_f32((uint32_t)v7) * v13)), 1)) {
         v15 = 1;
     } else {
         v15 = as_f32((uint32_t)v_shuffle64x2(v8, v8, 1, 2)) > f32_fma(v11, as_f32((uint32_t)v6), as_f32((uint32_t)v7) * v10);

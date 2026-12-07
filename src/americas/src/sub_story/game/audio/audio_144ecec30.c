@@ -29,8 +29,8 @@ void sub_144ecec30(struct s_144ecec30_0 *a1, uint16_t a2)
             *(uint64_u *)&local_38[32] = 0;
             *(uint32_u *)&local_38[8] = 8;
             *(uint64_u *)&local_38[16] = 0x400000001;
-            v3 = *(ptr_u *)&g_14a210cb0;
             *(uint16_u *)local_68 = a2;
+            v3 = *(ptr_u *)&g_14a210cb0;
             *(ptr_u *)&local_68[8] = a1;
             *(ptr_u *)local_58 = local_68;
             *(ptr_u *)&local_58[8] = (void *)sub_143f2f2b0;

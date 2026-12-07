@@ -8,7 +8,7 @@
 
 void class_14668bf60::vf5(struct s_1400668b0_0 *a2)
 {
-    if ((uint8_t)sub_144ead040(((struct s_140072420_39 *)(this->f0xe0_64))) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144ead040(((struct s_140072420_39 *)(this->f0xe0_64))) != 0), 0)) {
         sub_1400668b0(a2, this->f0x104_32, ((char *)((void *)this)) + 64); return;
     }
     return;
@@ -20,7 +20,7 @@ int8_t sub_144ead040(struct s_144ead070_0 *a1)
     uint64_t v2;
     uint8_t local_1[1];
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = sub_144ead070(a1, ((uint64_t)(local_1)), ((fn_t)(sub_1448b4020)));
@@ -41,7 +41,7 @@ uint64_t sub_144ead070(struct s_144ead070_0 *a1, uint64_t a2, fn_t a3)
     }
     v3 = (int64_t)v2 << 4;
     v4 = (int64_t)v2 * 48 + v1;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v5 = v3 + ((int64_t)v2 << 5);
         for (;;) {
             if ((uint8_t)a3(a2, v1)   != 0) {

@@ -14,8 +14,8 @@ float class_1465e1e90::vf2(void *a2, uint32_t a3, uint32_t a4, uint32_t a5)
     uint128_t local_58;
     uint128_t local_48;
 
-    v1 = *(uint128_t *)a2;
     v2 = this->f0x10_32;
+    v1 = *(uint128_t *)a2;
     v3 = *(uint128_t *)(((char *)((void *)this)) + 64);
     v4 = this->f0x90_8 & 1;
     local_58 = *(uint128_t *)(((char *)((void *)this)) + 48);

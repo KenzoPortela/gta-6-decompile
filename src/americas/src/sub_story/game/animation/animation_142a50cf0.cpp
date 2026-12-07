@@ -87,7 +87,7 @@ void sub_142a50d20(struct s_142a50d20_0 *a1, uint32_t a2)
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0));
         v10 = v9 == 0 ? 16 : ctz32(v9);
-        if (v1 != v2) {
+        if (__builtin_expect(!!(v1 != v2), 0)) {
             if (v10 == 0) break;
             v11 = a1->f0x0_32;
             local_68 = v6;
@@ -156,7 +156,7 @@ void sub_142a50d20(struct s_142a50d20_0 *a1, uint32_t a2)
                 }
                 v23->f0xc_32 = 0;
                 v34 = v13->f0xc_32;
-                if (v34 > v26 * 1392 / 100) {
+                if (__builtin_expect(!!(v34 > v26 * 1392 / 100), 0)) {
                     if (v34 < 14) {
                         v35 = 1;
                     } else {
@@ -214,8 +214,8 @@ void sub_142a50d20(struct s_142a50d20_0 *a1, uint32_t a2)
                             local_b0 = (uint64_t)v55;
                             local_90 = (uint64_t)v46;
                             *(uint8_t *)(((char *)(v55)) + v61) = (uint8_t)v53 & 0x7f;
-                            v62 = *(uint16_u *)v49;
                             v63 = v61 * 48;
+                            v62 = *(uint16_u *)v49;
                             v64 = ((char *)(v55)) + v63;
                             v65 = ((char *)(v64)) + 16;
                             v66 = ((char *)(v64)) + 24;
@@ -435,7 +435,7 @@ void sub_142a514d0(struct s_142a514d0_0 *a1, struct s_142a514d0_1 *a2)
         v9 = (struct class_14658ff50 *)a1->f0x8_64;
         v10 = v7;
         do {
-            if (v9 != NULL) {
+            if (__builtin_expect(!!(v9 != NULL), 0)) {
                 ((struct class_1461ac380 *)((struct class_1461ac380 *)v9))->ctor_4(v10);
                 v9->vt = ((struct class_14658ff50_vtbl *)((void *)&g_14658ff50));
             }

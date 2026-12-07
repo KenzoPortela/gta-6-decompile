@@ -23,7 +23,7 @@ void sub_1456a3d80(int32_t a1, void *a2, void *a3, void *a4)
             }
         }
     }
-    if (*(float_u *)a3 > *(float_u *)a4) {
+    if (__builtin_expect(!!(*(float_u *)a3 > *(float_u *)a4), 0)) {
         v6 = *(ptr_u *)a2;
         if (v6 != NULL) {
             v7 = v6->f0x2c_32;

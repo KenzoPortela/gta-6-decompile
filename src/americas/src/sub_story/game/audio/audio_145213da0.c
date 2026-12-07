@@ -8,7 +8,7 @@ float sub_145213da0(int32_t a1, uint32_t a2)
 {
     uint64_t v1, v2, v5;
     float v3;
-    int8_t v4;
+    uint8_t v4;
     uint32_t v6;
 
     v1 = ((uint64_t)a2 << 6) + (uint64_t)g_149e8e210;

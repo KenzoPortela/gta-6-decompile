@@ -75,7 +75,7 @@ int8_t sub_1429ed110(void *a1, struct s_1402b5780_2 *a2)
                 if (v9 == 0) goto continue_b16;
                 v13 = *(uint64_u *)&g_14abce178;
                 local_68 = v9;
-                if (((v13 + 0x1fffff >= v9) & (v13 <= v9)) == 1) {
+                if (__builtin_expect(!!(((v13 + 0x1fffff >= v9) & (v13 <= v9)) == 1), 1)) {
                     v14 = *(uint64_u *)&g_14abce1e8;
                     v15 = (uint64_t)&local_68 - v14;
                     if (((v15 > 0xffffff) | ((uint64_t)&local_68 < v14)) == 0) {
@@ -283,8 +283,8 @@ void sub_1429ed620(struct s_1429ed620_0 *a1, struct s_1402b5780_2 *a2)
             sub_1402b5780(a1, a1->f0x6e8_32 + (uint32_t)v2, a2);
             v3 = v3 - 1;
         }
-        v1 = (void *)v1 + 16;
         v2 = v2 + 1;
+        v1 = (void *)v1 + 16;
     } while (v2 != 400);
     v4 = atomic_sub32((uint64_t)&a1->f0x6fc_32, v3);
     if (v4 != v3) {

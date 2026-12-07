@@ -73,8 +73,8 @@ void *sub_144cd9ca0(void *a1, struct s_144cd9ca0_1 *a2)
     void *v1;
     uint128_t local_18;
 
-    v1 = (void *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
+    v1 = (void *)a2->f0x40_64;
     sub_1409c12b0(v1, &local_18);
     return v1;
 }
@@ -144,8 +144,8 @@ void *sub_144cd9df0(void *a1, struct s_144cd9df0_1 *a2)
     void *v1;
     uint128_t local_18;
 
-    v1 = (void *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
+    v1 = (void *)a2->f0x40_64;
     sub_1409bc790(v1, &local_18);
     return v1;
 }
@@ -186,8 +186,8 @@ void *sub_144cd9eb0(void *a1, struct s_144cd9eb0_1 *a2)
     void *v1;
     uint128_t local_18;
 
-    v1 = (void *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
+    v1 = (void *)a2->f0x40_64;
     sub_143401d50(v1, &local_18);
     return v1;
 }
@@ -259,8 +259,8 @@ void *sub_144cda000(void *a1, struct s_144cda000_1 *a2)
     void *v1;
     uint128_t local_18;
 
-    v1 = (void *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
+    v1 = (void *)a2->f0x40_64;
     sub_144cdabe0(v1, &local_18);
     return v1;
 }
@@ -319,8 +319,8 @@ void *sub_144cda110(void *a1, struct s_144cda110_1 *a2)
     void *v1;
     uint128_t local_18;
 
-    v1 = (void *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
+    v1 = (void *)a2->f0x40_64;
     sub_144cdabc0(v1, &local_18);
     return v1;
 }
@@ -569,8 +569,8 @@ struct s_144cdab30_0 *sub_144cda530(void *a1, struct s_144cda530_1 *a2)
     struct s_144cdab30_0 *v1;
     uint128_t local_18;
 
-    v1 = (struct s_144cdab30_0 *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
+    v1 = (struct s_144cdab30_0 *)a2->f0x40_64;
     sub_144cdab30(v1, &local_18);
     return v1;
 }
@@ -613,8 +613,8 @@ struct s_144cdab00_0 *sub_144cda610(void *a1, struct s_144cda610_1 *a2)
     struct s_144cdab00_0 *v1;
     uint128_t local_18;
 
-    v1 = (struct s_144cdab00_0 *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
+    v1 = (struct s_144cdab00_0 *)a2->f0x40_64;
     sub_144cdab00(v1, &local_18);
     return v1;
 }
@@ -657,8 +657,8 @@ struct s_144cdaad0_0 *sub_144cda6f0(void *a1, struct s_144cda6f0_1 *a2)
     struct s_144cdaad0_0 *v1;
     uint128_t local_18;
 
-    v1 = (struct s_144cdaad0_0 *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
+    v1 = (struct s_144cdaad0_0 *)a2->f0x40_64;
     sub_144cdaad0(v1, &local_18);
     return v1;
 }
@@ -701,8 +701,8 @@ struct s_144cdaaa0_0 *sub_144cda7d0(void *a1, struct s_144cda7d0_1 *a2)
     struct s_144cdaaa0_0 *v1;
     uint128_t local_18;
 
-    v1 = (struct s_144cdaaa0_0 *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
+    v1 = (struct s_144cdaaa0_0 *)a2->f0x40_64;
     sub_144cdaaa0(v1, &local_18);
     return v1;
 }
@@ -745,8 +745,8 @@ struct s_144cdaa70_0 *sub_144cda8b0(void *a1, struct s_144cda8b0_1 *a2)
     struct s_144cdaa70_0 *v1;
     uint128_t local_18;
 
-    v1 = (struct s_144cdaa70_0 *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
+    v1 = (struct s_144cdaa70_0 *)a2->f0x40_64;
     sub_144cdaa70(v1, &local_18);
     return v1;
 }
@@ -789,8 +789,8 @@ struct s_144cdaa40_0 *sub_144cda990(void *a1, struct s_144cda990_1 *a2)
     struct s_144cdaa40_0 *v1;
     uint128_t local_18;
 
-    v1 = (struct s_144cdaa40_0 *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
+    v1 = (struct s_144cdaa40_0 *)a2->f0x40_64;
     sub_144cdaa40(v1, &local_18);
     return v1;
 }

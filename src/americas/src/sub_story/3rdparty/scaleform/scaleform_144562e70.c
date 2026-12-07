@@ -35,9 +35,9 @@ int32_t sub_144562e70(struct s_144562e70_0 *a1, struct s_144562e70_1 *a2, struct
     v2 = (struct s_144562e70_33 *)sub_1406fecf0(v1, 1);
     sub_14538eaf0(local_118);
     sub_14288e650(local_118);
-    if (a4 == 0) {
+    if (__builtin_expect(!!(a4 == 0), 0)) {
         v3 = v1->f0xf_8;
-        if ((v3 & 4) != 0 && ne1_256(*(v256_u *)v2, *(v256_u *)local_118)) {
+        if (__builtin_expect(!!((v3 & 4) != 0 && ne1_256(*(v256_u *)v2, *(v256_u *)local_118)), 1)) {
             v4 = a3->f0xc_f32;
             v5 = v2->f0xc_f32;
             if (!(v4 + 0.0001f >= v5)) {
@@ -87,7 +87,7 @@ int32_t sub_144562e70(struct s_144562e70_0 *a1, struct s_144562e70_1 *a2, struct
             v31 = a2->f0x10_32;
             v32 = a2->f0x0_32;
             v33 = as_f32((uint32_t)sub_1458c98b0(v32, v31));
-            if (v33 + 0.0001f >= as_f32((uint32_t)v30) && as_f32((uint32_t)v30) >= v33 + -0.0001f) {
+            if (__builtin_expect(!!(v33 + 0.0001f >= as_f32((uint32_t)v30) && as_f32((uint32_t)v30) >= v33 + -0.0001f), 0)) {
                 v34 = sub_1458c9930(*(uint32_u *)(v22 + 20), *(uint32_u *)(v22 + 36));
                 v35 = sub_1458c9930(a2->f0x4_32, a2->f0x14_32);
                 local_124 = ((uint32_t)v_fcmp_ugt32x4(v34, insert128(v35, as_u32(as_f32((uint32_t)v35) + 0.0001f), 0, 32)) | (uint32_t)v_fcmp_ugt32x4(insert128(v35, as_u32(as_f32((uint32_t)v35) + -0.0001f), 0, 32), v34)) & 1;

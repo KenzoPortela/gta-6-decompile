@@ -19,7 +19,7 @@ void sub_141c47290(struct s_141c47290_0 *a1)
     v4 = 0;
     for (;;) {
         v5 = v2 + v4;
-        if (*(uint8_t *)(v5 + 400) != 1) {
+        if (__builtin_expect(!!(*(uint8_t *)(v5 + 400) != 1), 1)) {
             v6 = 0;
         } else {
             v6 = *(uint128_t *)*(uint64_u *)(v5 + 352);

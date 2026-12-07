@@ -32,7 +32,7 @@ int8_t sub_1443b22f0(struct s_1443b22f0_0 *a1, void *a2)
     v7 = 0;
     do {
         v4 = *(ptr_u *)((void *)a1 + v7 + 192);
-        if (v4->f0x48_64 == (uint64_t)a2) {
+        if (__builtin_expect(!!(v4->f0x48_64 == (uint64_t)a2), 1)) {
             return (v2 & 0xffffffffffffff00) | (uint8_t)(v4->f0x50_32 == 1);
         }
         v7 = v7 + 8;

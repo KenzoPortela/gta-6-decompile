@@ -11,7 +11,7 @@ void sub_144ff7970(struct s_144ff7970_0 *a1, struct s_144ff7970_1 *a2)
         if (a1 == NULL) break;
         v1 = a2->f0x0_64;
         v2 = a2->f0x8_64;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             v3 = ((fn_t)v2)();
         } else {
             v3 = ((fn_t)v2)(v1, a1);

@@ -62,9 +62,9 @@ void sub_145b926c0(void *a1, uint64_t a2)
 {
     uint32_t v1;
 
-    if ((int32_t)a2 > 12) {
+    if (__builtin_expect(!!((int32_t)a2 > 12), 0)) {
         v1 = a2 - 200;
-        if (v1 < 7) {
+        if (__builtin_expect(!!(v1 < 7), 0)) {
             switch ((uint64_t)v1) {
             case 0:
                 *(uint8_t *)a1 = 68;
@@ -100,7 +100,7 @@ void sub_145b926c0(void *a1, uint64_t a2)
             *(uint8_t *)a1 = 0;
             return;
         }
-        if ((uint32_t)a2 == 12) {
+        if (__builtin_expect(!!((uint32_t)a2 == 12), 1)) {
             *(uint8_t *)a1 = 66;
             return;
         }

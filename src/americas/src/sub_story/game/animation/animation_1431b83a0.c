@@ -35,7 +35,7 @@ void sub_1431b83a0(struct s_1431b83a0_0 *a1, struct s_1431b83a0_1 *a2, uint128_t
     v5 = v4 + 16;
     v6 = *(float_u *)v5;
     v7 = f32_unordered(v6, as_f32((uint32_t)a3));
-    if (!f32_lessgreater(v6, as_f32((uint32_t)a3)) && !v7) {
+    if (__builtin_expect(!!(!f32_lessgreater(v6, as_f32((uint32_t)a3)) && !v7), 1)) {
         v8 = *(float_u *)(v4 + 20);
         v9 = f32_unordered(v8, as_f32((uint32_t)a4));
         if (!f32_lessgreater(v8, as_f32((uint32_t)a4)) && !v9 && *(uint8_t *)(v4 + 24) == v1) {

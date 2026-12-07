@@ -13,13 +13,13 @@ void *sub_1455af090(struct s_1455af090_0 *a1)
 
     v1 = a1->f0xc_32;
     v2 = a1->f0x14_32;
-    if (v2 >= v1) {
+    if (__builtin_expect(!!(v2 >= v1), 0)) {
         return NULL;
     }
     v3 = (struct s_1455af090_32 *)a1->f0x0_64;
     v4 = a1->f0x8_32;
-    v5 = *(ptr_u *)&g_14ab73aa0;
     v6 = a1->f0x18_32;
+    v5 = *(ptr_u *)&g_14ab73aa0;
     v7 = a1->f0x1c_32;
     v8 = v2;
     v9 = a1->f0x10_32;
@@ -32,8 +32,8 @@ void *sub_1455af090(struct s_1455af090_0 *a1)
                         v11 = v4 * (v10 | (uint32_t)v7) + v3->f0x8ab8_64;
                         goto L_b16;
                     }
-                    v12 = v9 << 1;
                     v13 = (uint32_t)v7 + 1;
+                    v12 = v9 << 1;
                     a1->f0x10_32 = v12;
                     a1->f0x1c_32 = v13;
                     if ((uint32_t)v7 == 31) goto L_1455af150;

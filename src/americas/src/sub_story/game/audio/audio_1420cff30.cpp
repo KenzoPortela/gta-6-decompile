@@ -6,7 +6,7 @@
 
 void class_1465f7460::vf6(uint32_t a2, uint32_t a3)
 {
-    if (a2 == 703) {
+    if (__builtin_expect(!!(a2 == 703), 1)) {
         sub_145271bd0(((struct s_140004c80_0 *)(((char *)((void *)this)) + 48)), a3); return;
     }
     if (a2 == 704) {

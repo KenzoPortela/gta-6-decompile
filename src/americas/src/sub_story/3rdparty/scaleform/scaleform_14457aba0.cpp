@@ -34,7 +34,7 @@ uint64_t class_1466333e0::vf7(void *a2, uint64_t a3)
     }
     v5 = this->f0x14_32;
     v6 = (v5 < 0) | (v5 > (int32_t)(uint32_t)(v2 >> 32));
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         return ((uint64_t)(uint32_t)v5 & 0xffffffffffffff00) | v6;
     }
     v7 = this->f0x18_32;
@@ -146,7 +146,7 @@ uint64_t sub_14457aef0(struct s_14457aef0_0 *a1, uint64_t a2)
 
     v1 = a1->f0x10_64;
     if (a1->f0x8_64 <= a2) {
-        if (v1 >= a2) {
+        if (__builtin_expect(!!(v1 >= a2), 1)) {
             a1->f0x8_64 = a2;
             return v1;
         }
@@ -196,8 +196,8 @@ L_14457af85:
     v1 = a1->f0x0_64;
     if (v1 == 0) {
         v9 = 0;
-        a1->f0x10_64 = v9;
         a1->f0x8_64 = a2;
+        a1->f0x10_64 = v9;
         return v1;
     }
     v10 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));

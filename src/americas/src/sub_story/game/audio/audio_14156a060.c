@@ -24,7 +24,7 @@ void sub_14156a060(struct s_14156a060_0 *a1, struct s_14156a060_1 *a2)
     v1 = (void *)a1 + 16;
     sub_14156a170(v1, a2);
     v2 = (struct s_14156a060_32 *)a1->f0xc0_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         a1->f0x114_f32 = f32_max_x86(a1->f0x114_f32, a2->f0x74_f32);
         return;
     }
@@ -74,7 +74,7 @@ void sub_14156a170(struct s_14156a170_0 *a1, struct s_14156a170_1 *a2)
         return;
     }
     v2 = a2->f0x4c_f32;
-    if (v2 > a1->f0x84_f32) {
+    if (__builtin_expect(!!(v2 > a1->f0x84_f32), 0)) {
         a1->f0x84_f32 = v2;
     }
     v3 = a1->f0x98_f32;
@@ -99,8 +99,8 @@ void sub_14156a170(struct s_14156a170_0 *a1, struct s_14156a170_1 *a2)
     v13 = (uint64_t)(uint32_t)v12 * 0x5cdcfaa7 + (v12 >> 32);
     v14 = f32_fma((float)(int32_t)((uint32_t)v11 & 0x7fffff), (a2->f0x58_f32 - v10) * 1.1920929e-7f, v10);
     v15 = (void *)a1 + 48;
-    v16 = *(uint128_t *)v15;
     a1->f0x38_f32 = v14;
+    v16 = *(uint128_t *)v15;
     v17 = a2->f0x54_f32;
     v18 = v_shuffle32x4(v_shuffle32x4(v16, (uint128_t)as_u32(v14), 0, 1, 4, 3), (uint128_t)as_u32(f32_fma((float)(int32_t)((uint32_t)v12 & 0x7fffff), (a2->f0x58_f32 - v17) * 1.1920929e-7f, v17)), 0, 1, 2, 4);
     *(uint128_t *)v15 = v18;
@@ -145,10 +145,10 @@ void sub_14156a350(struct s_14156a350_0 *a1, struct s_14156a350_1 *a2)
     v9 = (uint64_t)(uint32_t)v8 * 0x5cdcfaa7 + (v8 >> 32);
     v10 = f32_fma((float)(int32_t)((uint32_t)v8 & 0x7fffff), (a2->f0x58_f32 - v7) * 1.1920929e-7f, v7);
     v11 = *(uint128_t *)&a1->f0x30_32;
-    a1->f0x38_f32 = v10;
     v12 = a2->f0x54_f32;
-    v13 = a2->f0x58_f32;
+    a1->f0x38_f32 = v10;
     a1->f0x70_64 = v9;
+    v13 = a2->f0x58_f32;
     *(uint128_t *)&a1->f0x30_32 = v_shuffle32x4(v_shuffle32x4(v11, (uint128_t)as_u32(v10), 0, 1, 4, 3), (uint128_t)as_u32(f32_fma((float)(int32_t)((uint32_t)v9 & 0x7fffff), (v13 - v12) * 1.1920929e-7f, v12)), 0, 1, 2, 4);
     v14 = a2->f0x48_32;
     v15 = v_shuffle32x4(v14, v14, 0, 0, 0, 0);
@@ -245,11 +245,11 @@ void sub_14156a790(struct s_14156a790_0 *a1, void *a2, void *a3)
     v3 = v_shuffle32x4(v_shuffle32x4(insert128(v2, (uint64_t)v1, 64, 64), v1, 0, 2, 5, 7), v2, 0, 1, 2, 4);
     v4 = v3 ^ u128(0x8000000080000000, 0x8000000080000000);
     v5 = v_eq32x4(v3, v3);
-    if ((~v_fcmp_oeq32x4(v4, v4) & v5) == 0) {
+    if (__builtin_expect(!!((~v_fcmp_oeq32x4(v4, v4) & v5) == 0), 1)) {
         v6 = a1->f0x38_32;
         v7 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v6, v6, 0, 0, 0, 0), v1, 0, 7, -1, -1), (uint128_t)a1->f0x40_32, 0, 1, 4, 3);
         v8 = v_shuffle32x4(v7, v1, 0, 1, 2, 6);
-        if ((~v_fcmp_oeq32x4(v8, v8) & v5) == 0) {
+        if (__builtin_expect(!!((~v_fcmp_oeq32x4(v8, v8) & v5) == 0), 1)) {
             v9 = *(uint128_t *)local_d8;
             v10 = *(uint128_t *)&local_d8[16];
             v11 = *(uint128_t *)&local_d8[32];
@@ -345,9 +345,9 @@ uint64_t sub_14156abb0(struct s_14156abb0_0 *a1, void *a2)
 
     v1 = a1->f0x44_32;
     v2 = (struct s_14156abb0_33 *)((uint64_t)v1 & 0x1ffff);
-    if ((uint64_t)v2 != 0x1ffff) {
+    if (__builtin_expect(!!((uint64_t)v2 != 0x1ffff), 0)) {
         v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v2 << 2));
             if (((v4 >> 17) & 0x3ff) == v1 >> 22) {
                 v5 = v3->f0x30_32;
@@ -369,10 +369,10 @@ uint64_t sub_14156abb0(struct s_14156abb0_0 *a1, void *a2)
                     }
                     v10 = v6 + (uint64_t)v2;
                     v11 = *(uint8_t *)(v10 + 48);
-                    if (v11 == 1) {
+                    if (__builtin_expect(!!(v11 == 1), 0)) {
                         return (uint64_t)v2;
                     }
-                    if (v11 != 12) {
+                    if (__builtin_expect(!!(v11 != 12), 1)) {
                         v12 = *(uint128_t *)(v10 + 80);
                         v13 = *(uint128_t *)(v10 + 96);
                         v14 = *(uint128_t *)(v10 + 112);

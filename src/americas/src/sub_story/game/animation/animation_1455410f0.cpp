@@ -8,7 +8,7 @@ void class_1465f72c0::vf6(uint32_t a2, uint32_t a3)
 {
     bool v1;
 
-    if (a2 != 605) {
+    if (__builtin_expect(!!(a2 != 605), 0)) {
         if (a2 == 604) {
             this->f0x5e4_8 = (this->f0x5e4_8 & 0xfe) | (a3 != 0);
             return;

@@ -37,8 +37,8 @@ void sub_14495ca70(void *a1)
     uint64_t local_8;
 
     v1 = *(ptr_u *)a1;
-    v2 = *(uint64_u *)&g_14abce178;
     v3 = v1->f0x0_64;
+    v2 = *(uint64_u *)&g_14abce178;
     local_8 = v3;
     if (((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1) {
         v4 = *(uint64_u *)&g_14abce1e8;

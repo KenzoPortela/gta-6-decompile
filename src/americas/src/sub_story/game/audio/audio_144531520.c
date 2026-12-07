@@ -33,8 +33,8 @@ void sub_144531570(struct class_146627820 *a1, uint64_t a2)
     uint64_t v4, v5, v10;
 
     v1 = a1->f0x3174_32;
-    v2 = (void *)a1->f0x3178_64;
     v3 = *(ptr_u *)&g_14abb6918;
+    v2 = (void *)a1->f0x3178_64;
     v4 = v1;
     for (;;) {
         v5 = v4 - 1;

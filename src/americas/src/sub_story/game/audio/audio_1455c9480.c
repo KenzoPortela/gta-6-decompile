@@ -8,7 +8,7 @@ int32_t sub_1455c9480(void *a1, void *a2)
     uint32_t v2;
 
     v1 = *(uint8_t *)(a1 + 40);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         *(uint64_u *)a2 = 0;
         return v1;
     }

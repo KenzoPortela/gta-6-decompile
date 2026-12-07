@@ -37,7 +37,7 @@ int8_t sub_1413c91e0(struct s_1413c91e0_0 *a1, uint32_t a2)
     uint8_t v1;
     uint64_t v2;
 
-    if (a1->f0x10_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x10_64 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = sub_140048780(a2, *(uint8_t *)&g_149e2fec9, 1);

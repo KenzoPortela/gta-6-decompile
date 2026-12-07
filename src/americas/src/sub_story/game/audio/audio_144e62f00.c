@@ -36,7 +36,7 @@ uint64_t class_1465e2180__vf14(struct class_1465e2180 *self)
     v1 = *(ptr_u *)&g_14a9b1b48;
     v2 = (struct class_14633bb20 *)self->f0x88_64;
     v3 = (uint64_t)v1->vt->vf63__purecall;
-    if (v3 != (uint64_t)class_1463ce850__vf63) {
+    if (__builtin_expect(!!(v3 != (uint64_t)class_1463ce850__vf63), 0)) {
         return ((fn_t)v3)(v1, v2, class_1463ce850__vf63);
     }
     return ((uint64_t (*)(FD_ANYARGS))class_1463ce850__vf63)((struct class_1463ce850 *)__noarg, v2, class_1463ce850__vf63);
@@ -47,7 +47,7 @@ uint64_t class_1463ce850__vf63(uint64_t a1, struct class_14633bb20 *a2)
     struct s_144e62f90_32 *v1;
     uint64_t v2;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         return 0;
     }
     v1 = *(ptr_u *)a2->f0x8_64;

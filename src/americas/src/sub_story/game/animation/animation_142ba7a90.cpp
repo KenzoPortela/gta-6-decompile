@@ -58,7 +58,7 @@ uint64_t sub_142ba7ab0(struct s_144ffe2e0_0 *a1, struct class_14633c0b0 *a2)
     struct class_14633bbb0 *v1;
 
     v1 = (struct class_14633bbb0 *)sub_144e96700(((struct s_141035750_0 *)(&g_147c17cd8)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v1 = (struct class_14633bbb0 *)sub_144fac3c0(((struct class_1461ecb50 *)(sub_144fc99c0(0, 0))), 88, 16);
     }
     ((struct class_14633bbb0 *)(v1))->ctor(a1, a2);
@@ -290,7 +290,7 @@ int32_t class_14633bbd0::vf5(uint32_t a2, uint32_t a3, void *a4)
         return ((uint64_t)self & 0xffffffffffffff00) | 1;
     }
     v1 = ((struct class_14633bbd0 *)(*(ptr_u *)a4));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         self = v1;
         return ((uint64_t)self & 0xffffffffffffff00) | 1;
     }
@@ -347,7 +347,7 @@ uint64_t class_14633bbb0::vf3(uint8_t a2)
     uint32_t v1;
     uint64_t v2;
 
-    if (a2 == 10) {
+    if (__builtin_expect(!!(a2 == 10), 1)) {
         v1 = *(uint32_u *)&g_14abbef44;
         this->f0x50_32 = v1;
         v2 = v1;

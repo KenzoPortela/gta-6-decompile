@@ -29,7 +29,7 @@ void sub_142dca270(struct s_142dca270_0 *a1)
 
 int32_t sub_142dca2e0(uint32_t a1, struct s_142dca2e0_1 *a2)
 {
-    if (((a2 == NULL) | ((a1 & 0x120) == 0)) == 0) {
+    if (__builtin_expect(!!(((a2 == NULL) | ((a1 & 0x120) == 0)) == 0), 0)) {
         return sub_140674cd0(a2->f0x7d0_32, a2->f0x7d8_64, 0);
     }
     return 0;

@@ -25,7 +25,7 @@ void *sub_145ec4fa0(uint64_t a1)
     v7 = (void *)(v5 + (v6 << 4));
     v8 = *(uint64_u *)v7;
     v9 = v8 != 0;
-    if (((v8 == a1) | (v8 == 0)) == 0) {
+    if (__builtin_expect(!!(((v8 == a1) | (v8 == 0)) == 0), 1)) {
         v10 = (void *)(v5 + 16);
         for (;;) {
             v6 = (uint32_t)(((v6 << 4) + (uint64_t)v10 - v5) >> 4) & v2;
@@ -33,7 +33,7 @@ void *sub_145ec4fa0(uint64_t a1)
             v7 = (void *)(v5 + v11);
             v12 = *(uint64_u *)v7;
             v13 = v12 != 0;
-            if ((v13 & (v12 != a1)) == 0) {
+            if (__builtin_expect(!!((v13 & (v12 != a1)) == 0), 1)) {
                 v9 = v13;
                 if (v9 != 0) {
                     return v7;

@@ -14,7 +14,7 @@ uint64_t class_1465f51a0::vf0(uint64_t a2)
     if (v1 < 1) {
         return 0;
     }
-    if ((this->f0x24_8 & 1) == 0) {
+    if (__builtin_expect(!!((this->f0x24_8 & 1) == 0), 0)) {
         v2 = 0;
         while (*(uint64_u *)(((char *)((void *)this)) + (v2 << 3) + 104) < a2) {
             v2 = v2 + 1;

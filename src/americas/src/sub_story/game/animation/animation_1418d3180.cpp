@@ -13,7 +13,7 @@ struct s_140001440_32 *class_146364970::vf19(struct s_14004dc20_0 *a2)
     uint64_t v2;
 
     v1 = (struct s_1418d3180_16 *)sub_144e6ea00(a2, this->f0x8_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v1;
     }
     v2 = sub_144fa1860(v1->f0x9c_32);

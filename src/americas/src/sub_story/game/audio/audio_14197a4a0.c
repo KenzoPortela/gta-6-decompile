@@ -26,7 +26,7 @@ int8_t sub_14197a4a0(struct s_14197a4a0_0 *a1, struct s_14197a4a0_1 *a2)
         v2 = (struct s_14197a4a0_34 *)sub_144f1ffd0(a1->f0x2cc_32, a1->f0x480_8);
         if ((uint32_t)(uint64_t)v2 != 20) {
             v2 = (struct s_14197a4a0_34 *)sub_144f1ffe0(a2, (uint32_t)(uint64_t)v2);
-            if ((int8_t)v2->f0xf9_8 > -1) {
+            if (__builtin_expect(!!((int8_t)v2->f0xf9_8 > -1), 0)) {
                 return 0;
             }
         }

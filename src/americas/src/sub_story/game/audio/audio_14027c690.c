@@ -39,9 +39,9 @@ void sub_14027c690(struct s_14027c690_0 *a1, struct s_14027c690_1 *a2)
     v22 = (uint32_t)((v17 >> 3) + ((uint64_t)(((uint32_t)v18 >> 6) | v17) << 3)) | ((((uint32_t)((((uint32_t)v1 >> 5) & 3) + (v6 << 3)) | v11) << 8) & 0xffff);
     v23 = v22 >> 8;
     v24 = (((uint32_t)v12 & 0xff) << 16) | ((uint32_t)(v12 >> 32) << 24) | v22 | v11;
+    *(uint32_u *)local_f8 = v24;
     v25 = a1->f0x8_8;
     v26 = a1->f0xc_32;
-    *(uint32_u *)local_f8 = v24;
     v27 = v24 & 0xff;
     v28 = ((v7 << 3) | (v25 >> 5)) & 0x1f;
     v29 = insert128((uint128_t)(v25 & 0x1f), ((v4 << 4) | (v5 >> 4)) & 0x1f, 32, 8);

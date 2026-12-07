@@ -13,7 +13,7 @@ void *class_1462fd480::vf62()
     v1 = (struct s_1455b2740_32 *)this->f0x8_64;
     v2 = v1->f0x47_8;
     v3 = v1->f0x38_64;
-    if (v3 == 0 || v2 < 0) {
+    if (__builtin_expect(!!(v3 == 0 || v2 < 0), 0)) {
         v3 = v2 < 0 ? (uint64_t)&v1->f0x38_64 : (v3 != 0 ? v3 : (uint64_t)&g_14678d1bb);
     }
     return (void *)(v1->f0xe_16 + v3);

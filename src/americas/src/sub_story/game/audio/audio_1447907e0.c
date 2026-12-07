@@ -92,8 +92,8 @@ void sub_1447907e0(struct s_1447907e0_0 *a1, void *a2)
         *(uint64_u *)local_98 = v3;
         local_c8 = v6;
         *(uint32_u *)&local_98[8] = v1;
-        v21 = a1->f0x8_32;
         *(uint64_u *)local_88 = a1->f0x0_64;
+        v21 = a1->f0x8_32;
         *(uint32_u *)&local_88[8] = v21;
         sub_144790a40(local_88, local_98, &local_c8);
         v15 = v15 + 1;

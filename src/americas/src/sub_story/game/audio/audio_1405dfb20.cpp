@@ -73,7 +73,7 @@ int8_t sub_1405dfc10(struct class_146725b40 *a1, uint32_t a2)
     ((void (*)(FD_ANYARGS))sub_1405dfc70)(a1, a2,   &v1);
     if (!(as_f32((uint32_t)v1) > 0.0f)) {
         ((void (*)(FD_ANYARGS))sub_1453b87f0)(a1, a2,   &v2);
-        if (as_f32((uint32_t)v2) > 0.0f) {
+        if (__builtin_expect(!!(as_f32((uint32_t)v2) > 0.0f), 1)) {
             v3 = 1;
         } else {
             ((void (*)(FD_ANYARGS))sub_140760f90)(a1, a2,   &v4);
@@ -94,7 +94,7 @@ void sub_1405dfc70(struct class_146725b40 *a1, uint32_t a2)
     uint8_t v12;
     float v13;
 
-    if (a2 > 4) {
+    if (__builtin_expect(!!(a2 > 4), 1)) {
         v1 = (struct s_1453222b0_0 *)a1->f0x10_64;
         v2 = (void *)a1->f0x18_64;
         v3 = 0;
@@ -107,8 +107,8 @@ void sub_1405dfc70(struct class_146725b40 *a1, uint32_t a2)
             v3 = 0;
             break;
         case 1:
-            v5 = (struct s_1453222b0_0 *)a1->f0x10_64;
             v6 = (void *)a1->f0x18_64;
+            v5 = (struct s_1453222b0_0 *)a1->f0x10_64;
             v7 = (v4 & 0xffffffffffff0000) | 1;
             v8 = (struct s_1405dfc70_32 *)sub_1453222b0(v5, v6, v7);
             goto L_b4;
@@ -142,7 +142,7 @@ L_b4:
 
 int8_t sub_1405dfd30(struct class_146725b40 *a1)
 {
-    if ((uint8_t)sub_1405dfc10(a1, 0) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1405dfc10(a1, 0) != 0), 1)) {
         return 1;
     }
     if ((uint8_t)sub_1405dfc10(a1, 1) != 0) {

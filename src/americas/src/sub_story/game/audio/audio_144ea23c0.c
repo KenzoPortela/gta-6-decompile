@@ -28,7 +28,7 @@ void sub_144ea23c0(struct s_144ea23c0_0 *a1)
         } else {
             v5 = a1->f0x94_32;
         }
-        if (v2 >= (int32_t)v5) {
+        if (__builtin_expect(!!(v2 >= (int32_t)v5), 0)) {
             if ((v3 & 1) == 0) {
                 return;
             }
@@ -64,7 +64,7 @@ void sub_144ea23c0(struct s_144ea23c0_0 *a1)
             } else {
                 v15 = *(uint32_u *)(v1 + (v2 << 6) + 44);
             }
-            if (as_f32((uint32_t)v9) > as_f32((uint32_t)v13) + 0.25f) {
+            if (__builtin_expect(!!(as_f32((uint32_t)v9) > as_f32((uint32_t)v13) + 0.25f), 0)) {
                 VCALL(a1, 5)(a1, &local_118, (uint32_t)v2);
                 v16 = (uint32_t)v7;
                 VCALL(a1, 5)(a1, &local_f8, v16);

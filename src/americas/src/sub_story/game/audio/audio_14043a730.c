@@ -7,7 +7,7 @@ void *sub_14043a730(void *a1, uint8_t a2)
 {
     void *v1;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = a1 + (uint64_t)*(uint8_t *)(*(uint64_u *)&g_14a943ab0 + 1) * 480 + 3280;
     } else {
         v1 = a1 + 4128;

@@ -2594,7 +2594,7 @@ void sub_142b96360(struct s_142b96360_0 *a1, struct s_142b96360_1 *a2, void *a3)
         v1 = a1->f0x0_32;
         v2 = (void *)a1->f0x8_64;
         v3 = v1 == 0;
-        if (!v3) {
+        if (__builtin_expect(!!(!v3), 1)) {
             v4 = *(uint32_u *)a3;
             v5 = v1 - 1;
             v6 = v4 & v5;

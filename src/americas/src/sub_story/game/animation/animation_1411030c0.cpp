@@ -107,14 +107,14 @@ void sub_1411031a0(struct s_1411031a0_0 *a1)
 
 void sub_141103250(uint32_t a1)
 {
-    uint32_t v1, v2, v6, v10, v11, v15;
+    int32_t v1, v2, v6, v10, v11, v15;
     uint64_t v3, v4;
     void *v5, *v9, *v13, *v14;
     uint8_t v7, v8;
     bool v12;
 
     v1 = *(uint32_u *)&g_148fc3210;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = v1 - 1;
@@ -189,7 +189,7 @@ void sub_141103360(uint32_t a1)
     struct s_141103360_33 *v62, *v64;
 
     v1 = *(uint32_u *)&g_148fc3220;
-    if (((a1 == 0) | (v1 == 0)) != 0) {
+    if (__builtin_expect(!!(((a1 == 0) | (v1 == 0)) != 0), 0)) {
         v2 = NULL;
     } else {
         v3 = v1 - 1;
@@ -211,7 +211,7 @@ void sub_141103360(uint32_t a1)
                 if (v11 == a1) break;
             }
         }
-        if (v8 == 0) {
+        if (__builtin_expect(!!(v8 == 0), 0)) {
             v2 = NULL;
         }
     }
@@ -231,7 +231,7 @@ void sub_141103360(uint32_t a1)
             v19 = (void *)(v17 + (v18 << 4));
             v20 = *(uint64_u *)v19;
             v14 = v20 != 0;
-            if (v20 != 0 && v20 != v15) {
+            if (__builtin_expect(!!(v20 != 0 && v20 != v15), 0)) {
                 v21 = (void *)(v17 + 16);
                 do {
                     v18 = (uint32_t)(((v18 << 4) + (uint64_t)v21 - v17) >> 4) & v16;
@@ -313,7 +313,7 @@ void sub_141103360(uint32_t a1)
     v48 = (void *)(v46 + (v47 << 4));
     v49 = *(uint64_u *)v48;
     v50 = v49 != 0;
-    if (v49 != 0 && v49 != v43) {
+    if (__builtin_expect(!!(v49 != 0 && v49 != v43), 0)) {
         v51 = (void *)(v46 + 16);
         do {
             v47 = (uint32_t)(((v47 << 4) + (uint64_t)v51 - v46) >> 4) & v45;

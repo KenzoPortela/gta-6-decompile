@@ -30,7 +30,7 @@ void sub_141659ec0(void)
     v2 = (struct s_141659ec0_32 *)&g_149254a68;
     v3 = (uint64_t)v1 * 2824;
     do {
-        if (v2->f0x0_16 != 0) {
+        if (__builtin_expect(!!(v2->f0x0_16 != 0), 0)) {
             sub_141659f30(v2);
         }
         v2 = (void *)v2 + 2824;
@@ -42,7 +42,7 @@ void sub_141659ec0(void)
 
 void sub_141659f30(struct s_141659f30_0 *a1)
 {
-    if (a1->f0xb04_8 == 1) {
+    if (__builtin_expect(!!(a1->f0xb04_8 == 1), 0)) {
         if (a1->f0xb05_8 == 0) {
             a1->f0xb04_8 = 0;
             sub_141659f50(a1); return;
@@ -87,7 +87,7 @@ void sub_141659f50(struct s_141659f50_0 *a1)
         if (v11 == NULL) goto continue_b5;
         v12 = v5 + 176;
         v13 = *(uint32_u *)v12;
-        if (v13 != 0) {
+        if (__builtin_expect(!!(v13 != 0), 0)) {
             v14 = sub_1400f7490(*(uint32_u *)(v11 + (uint32_t)v7 * v8->f0x8_32 + 156));
             if (v14 != 0) {
                 v15 = (void *)(v14 + 64);

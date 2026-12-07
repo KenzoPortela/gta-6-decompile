@@ -5,7 +5,7 @@
 
 int8_t sub_141564e40(void *a1, uint32_t a2)
 {
-    uint64_t v1;
+    int64_t v1;
     void *v2;
     uint128_t v3, v4, v5, v7;
     float v6;

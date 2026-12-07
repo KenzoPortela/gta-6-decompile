@@ -5,7 +5,7 @@
 
 int8_t class_14674ac30::vf2()
 {
-    if (!(this->f0x20_f32 > 20.0f)) {
+    if (__builtin_expect(!!(!(this->f0x20_f32 > 20.0f)), 0)) {
         if (!(this->f0x24_f32 > 20.0f)) {
             return 0;
         }

@@ -30,7 +30,7 @@ void sub_1457c4010(struct s_1457c4010_0 *a1, struct s_1457c4010_1 *a2, void *a3)
     uint128_t v11;
 
     v1 = a1->f0x0_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         __trap("bp");
     }
     v2 = *(uint32_u *)a3;
@@ -45,7 +45,7 @@ void sub_1457c4010(struct s_1457c4010_0 *a1, struct s_1457c4010_1 *a2, void *a3)
         v10 = v7 + (uint64_t)v9 * 912;
         v11 = *(uint128_t *)v10;
         v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16((uint128_t)v8, (uint128_t)v8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 0)) {
             v13 = (uint16_t)v12;
             for (;;) {
                 v14 = ctz32(v13);
@@ -87,8 +87,8 @@ void sub_1457c4010(struct s_1457c4010_0 *a1, struct s_1457c4010_1 *a2, void *a3)
         *(uint8_t *)(v10 + v22) = v8;
         a1->f0x4_32 = a1->f0x4_32 + 1;
         v23 = (v9 << 4) | v22;
-        v24 = (void *)a1->f0x8_64;
         v25 = a1->f0x0_32 << 4;
+        v24 = (void *)a1->f0x8_64;
         if (v23 == v25) {
             v26 = v23;
         } else {
@@ -96,7 +96,7 @@ void sub_1457c4010(struct s_1457c4010_0 *a1, struct s_1457c4010_1 *a2, void *a3)
             for (;;) {
                 if (!sub_overflow_s8(0, *(uint8_t *)(v24 + (uint64_t)(v26 >> 4) * 912 + (v26 & 0xf)))) break;
                 v27 = v26 + 1;
-                if (v25 == v27) {
+                if (__builtin_expect(!!(v25 == v27), 0)) {
                     v26 = v25;
                     break;
                 }

@@ -56,7 +56,7 @@ uint64_t sub_143b9ba90(struct s_143b9ba90_0 *a1)
     v1 = (struct class_1465314b0 *)a1->f0x8_64;
     v2 = (struct class_1465314b0 *)a1->f0x10_64;
     v3 = v1 == NULL;
-    if (!v3 && v2 != NULL) {
+    if (__builtin_expect(!!(!v3 && v2 != NULL), 1)) {
         return (uint64_t)v1;
     }
     if (!v3) {

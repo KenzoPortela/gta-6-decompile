@@ -46,7 +46,7 @@ void *sub_1411ca900(struct s_1411ca900_0 *a1, uint64_t a2)
     struct s_1411ca900_32 *v2, *v3, *v10;
     uint64_t v4, v7, v9;
     void *v5;
-    uint32_t v6, v8;
+    int32_t v6, v8;
 
     v1 = a1->f0x8_16;
     if (v1 == 0) {

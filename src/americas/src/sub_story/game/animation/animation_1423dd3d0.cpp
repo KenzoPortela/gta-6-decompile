@@ -22,8 +22,8 @@ int8_t class_1462b4ca0::vf27(void *a2, void *a3)
     v2 = 0;
     v3 = u128(0x4cbebc204cbebc20, 0x4cbebc204cbebc20);
     do {
-        v4 = (void *)v1->f0x0_64;
         local_88 = *(uint128_t *)a2;
+        v4 = (void *)v1->f0x0_64;
         v5 = VCALL(v4, 27)(v4, &local_88, &local_78);
         if ((uint8_t)v5 == 0) goto continue_b6;
         v6 = local_78;
@@ -31,7 +31,7 @@ int8_t class_1462b4ca0::vf27(void *a2, void *a3)
         v8 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);
         v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));
         v10 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
-        if ((v2 & 1) != 0) {
+        if (__builtin_expect(!!((v2 & 1) != 0), 0)) {
             v11 = movemask32x4(v_fcmp_ugt32x4(v10, v3));
             if ((uint8_t)v11 != 0) {
                 v5 = v11;
@@ -45,7 +45,7 @@ int8_t class_1462b4ca0::vf27(void *a2, void *a3)
     continue_b6:
         v1 = (struct s_1423dd3d0_32 *)v1->f0x8_64;
     } while (v1 != NULL);
-    if ((v2 & 1) != 0) {
+    if (__builtin_expect(!!((v2 & 1) != 0), 1)) {
         *(uint128_t *)a3 = xmm8;
         return 1;
     }

@@ -22,7 +22,7 @@ int8_t sub_144f20f20(uint64_t a1, uint8_t a2)
     v3 = (struct s_144f20f20_33 *)sub_144fdf400(v1);
     v4 = (struct s_144f20f20_34 *)sub_144e371c0(v1);
     v5 = v3 == NULL;
-    if (!v5) {
+    if (__builtin_expect(!!(!v5), 1)) {
         if ((uint8_t)sub_144f20fc0((void *)v3 + 0x5d00) != 0) {
             return 1;
         }
@@ -40,8 +40,8 @@ int8_t sub_144f20fc0(void *a1)
 {
     uint8_t v1;
 
-    if ((*(uint8_t *)(a1 + 1053) & 1) == 0) {
-        if ((*(uint8_t *)(a1 + 1049) & 0x20) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(a1 + 1053) & 1) == 0), 0)) {
+        if (__builtin_expect(!!((*(uint8_t *)(a1 + 1049) & 0x20) == 0), 0)) {
             v1 = 0;
         } else {
             v1 = *(uint8_t *)(a1 + 1052) ^ 1;

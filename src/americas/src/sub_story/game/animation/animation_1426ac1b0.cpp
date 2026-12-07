@@ -185,7 +185,7 @@ uint64_t class_1462b0840::vf6(struct s_1401b3190_35 *a2, void *a3, uint8_t a4)
 
 uint64_t class_1462b0840::vf8()
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v8, *v11, *v12, *v13, *v15;
     uint32_t v3;
     uint64_t v4, v5, v10;
@@ -243,7 +243,7 @@ uint64_t class_1462b0840::vf8()
         for (;;) {
             v15 = *(ptr_u *)(((char *)(v13)) + ((uint32_t)*(uint16_u *)(((char *)((void *)this)) + (v14 << 1) + 2484) << 4) + 8);
             if (v15 != NULL) {
-                if (this->vt->vf1(this, v15, 1)   != (uint64_t)v15) {
+                if (__builtin_expect(!!(this->vt->vf1(this, v15, 1)   != (uint64_t)v15), 0)) {
                     VCALL(v15, 0)(v15, 1);
                 }
             }
@@ -296,7 +296,7 @@ void class_1462b0890::sub_1426ac710(int32_t a2)
 
 void class_1462b0890::sub_1426ac7a0(void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v8, *v11;
     uint32_t v3;
     uint64_t v4, v5, v6, v10;
@@ -345,7 +345,7 @@ void class_1462b0890::sub_1426ac7a0(void *a2)
 
 void class_1462b0890::sub_1426ac890()
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v8, *v11;
     uint32_t v3;
     uint64_t v4, v5, v10;

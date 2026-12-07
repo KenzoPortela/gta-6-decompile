@@ -15,7 +15,7 @@ void sub_141ff18e0(struct class_1463c0050 *a1, uint8_t a2)
         return;
     }
     v2 = a1->f0x2d8_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_141303b50(v1->f0x9c_32, v2, a2);
     }
     v3 = a1->f0x2dc_32;

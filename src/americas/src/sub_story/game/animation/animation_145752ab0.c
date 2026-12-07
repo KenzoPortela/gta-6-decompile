@@ -6,7 +6,7 @@ int32_t sub_145752ab0(float a1)
 {
     uint32_t v1;
 
-    if (!(a1 > 1.2f)) {
+    if (__builtin_expect(!!(!(a1 > 1.2f)), 0)) {
         if (a1 > 0.5f) {
             v1 = 3;
         } else if (a1 > 0.25f) {

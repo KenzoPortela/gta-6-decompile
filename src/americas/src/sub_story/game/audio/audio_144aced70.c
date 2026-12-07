@@ -11,7 +11,7 @@ void sub_144aced70(uint128_t a1, float a2, struct s_144aced70_2 *a3)
     v1 = a3->f0x4_32;
     v2 = v_shuffle32x4(*(uint128_t *)a3, 0x3f800000, 0, 4, 2, 3);
     *(uint128_t *)a3 = v2;
-    if (a2 >= 1.0f || v1 == 0) {
+    if (__builtin_expect(!!(a2 >= 1.0f || v1 == 0), 0)) {
         *(uint128_t *)a3 = v_shuffle32x4(v2, a1, 4, 1, 2, 3);
         return;
     }

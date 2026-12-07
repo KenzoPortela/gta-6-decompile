@@ -39,7 +39,7 @@ void sub_140126b20(void *a1, uint32_t a2, uint64_t a3, uint128_t a4)
             v12 = ((v10 >> 1) & 0x7fff) + *(uint32_u *)(v11 + (uint64_t)(v10 >> 16) * 60 + 56);
             v13 = (uint64_t)*(uint16_u *)(*(uint64_u *)(v9->f0x8_64 + 8) + v12 * 20 + 2) * 60 + (uint64_t)v11;
             v14 = (struct s_140126b20_36 *)((uint64_t (*)(FD_ANYARGS))sub_140126da0)(v10, v12 * 5);
-            if (v14 == NULL) {
+            if (__builtin_expect(!!(v14 == NULL), 0)) {
                 v15 = *(uint8_t *)(v13 + 43);
                 rbp = (rbp & 0xffffffffffffff00) | v15;
                 if (v15 > 4) goto continue_b8;

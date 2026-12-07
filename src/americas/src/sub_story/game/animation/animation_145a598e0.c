@@ -15,11 +15,11 @@ uint64_t sub_145a598f0(uint32_t a1)
 
     v1 = (a1 >> 2) & 3;
     v2 = ((uint64_t)(((uint8_t)a1 & 3) != 0) << 2) + 16;
-    if (v1 == 1 || v1 == 2) {
+    if (__builtin_expect(!!(v1 == 1 || v1 == 2), 0)) {
         v2 = (uint32_t)v2 + 4;
     }
     v3 = (a1 >> 4) & 3;
-    if (v3 == 1 || v3 == 2) {
+    if (__builtin_expect(!!(v3 == 1 || v3 == 2), 0)) {
         v2 = (uint32_t)v2 + 4;
     }
     v4 = (a1 >> 6) & 3;
@@ -29,7 +29,7 @@ uint64_t sub_145a598f0(uint32_t a1)
         v2 = (uint32_t)v2 + 4;
     }
     v5 = (a1 >> 8) & 3;
-    if (v5 == 1) {
+    if (__builtin_expect(!!(v5 == 1), 1)) {
         v2 = (uint32_t)v2 + 8;
     } else if (v5 == 2) {
         return (uint32_t)v2 + 4;

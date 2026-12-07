@@ -28,7 +28,7 @@ int8_t sub_141cbd610(void *a1, void *a2)
         v10 = v_shuffle32x4(v9, 0, 0, 1, 2, 7);
         v11 = v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7));
         v12 = v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7));
-        if ((v_fcmp_ugt32x4(v12, v_shuffle32x4(v8, v8, 3, 3, 7, 7)) & u128(0x8000000080000000, 0x8000000080000000)) == 0 || (as_f32((uint32_t)v_shuffle32x4(v6, v6, 3, 3, 7, 7)) >= 0.0f && (uint8_t)movemask32x4(v_fcmp_ugt32x4(v12, v_shuffle32x4(v9, v9, 3, 3, 7, 7))) == 0)) {
+        if (__builtin_expect(!!((v_fcmp_ugt32x4(v12, v_shuffle32x4(v8, v8, 3, 3, 7, 7)) & u128(0x8000000080000000, 0x8000000080000000)) == 0 || (as_f32((uint32_t)v_shuffle32x4(v6, v6, 3, 3, 7, 7)) >= 0.0f && (uint8_t)movemask32x4(v_fcmp_ugt32x4(v12, v_shuffle32x4(v9, v9, 3, 3, 7, 7))) == 0)), 1)) {
             v1->f0x8_32 = 0x3f800000;
             v13 = *(uint128_t *)a2;
             v14 = v_fsub32x4(v5, v13);

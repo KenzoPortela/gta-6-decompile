@@ -50,7 +50,7 @@ struct s_140e688d0_0 *sub_140e688d0(struct s_140e688d0_0 *a1, struct s_140e688d0
                     v8 = v14;
                 } while (v8 != v10);
                 v3 = v5;
-                if (v13 == 0) {
+                if (__builtin_expect(!!(v13 == 0), 1)) {
                     v2 = 0;
                     break;
                 }
@@ -90,7 +90,7 @@ int32_t sub_140e68a00(struct s_140e68a00_0 *a1, struct s_140e68a00_1 *a2, uint64
     local_4c = a4;
     v2 = a1->f0xc_8;
     local_48 = a3;
-    if (((v1 | v2) & 1) != 0) {
+    if (__builtin_expect(!!(((v1 | v2) & 1) != 0), 1)) {
         v3 = a1->f0x8_32;
         if (v3 >= 1) {
             v4 = a2->f0x10_32;
@@ -154,7 +154,7 @@ int32_t sub_140e68b00(struct s_140e68b00_0 *a1, struct s_140e68b00_1 *a2, float 
     v2 = (void *)a5;
     v3 = a1->f0x8_32;
     v4 = (void *)a1->f0x0_64;
-    if (((v3 > 0) & (a3 > 0.0f)) == 1) {
+    if (__builtin_expect(!!(((v3 > 0) & (a3 > 0.0f)) == 1), 0)) {
         v5 = v4;
         v6 = 0;
         while (a3 > *(float_u *)(*(uint64_u *)v5 + 72)) {
@@ -170,7 +170,7 @@ int32_t sub_140e68b00(struct s_140e68b00_0 *a1, struct s_140e68b00_1 *a2, float 
     }
     v7 = a2->f0x10_32;
     v8 = (void *)a2->f0x8_64;
-    if (((v7 > 0) & (a4 > 0.0f)) == 1) {
+    if (__builtin_expect(!!(((v7 > 0) & (a4 > 0.0f)) == 1), 1)) {
         v9 = v8;
         v10 = 0;
         for (;;) {
@@ -260,7 +260,7 @@ L_b2:
         *(uint64_u *)(v27 - 16) = 0;
         *(uint32_u *)v27 = v17;
         v29 = (uint32_t)v13 + 1;
-        if (v29 >= v1) {
+        if (__builtin_expect(!!(v29 >= v1), 0)) {
             return v29;
         }
         v26 = v28;
@@ -279,8 +279,8 @@ L_b2:
             if (v16 >= v30) {
                 return v33;
             }
-            v34 = v33 + 1;
             v6 = (uint32_t)v6 + 1;
+            v34 = v33 + 1;
             v16 = v16 + 1;
             v33 = v34;
         } while ((int32_t)v33 < v1);
@@ -289,7 +289,7 @@ L_b2:
     v35 = v31 | a2->f0x14_8 | v32;
     v33 = v25;
     while ((v35 & 1) != 0) {
-        if ((int32_t)v6 >= v15) {
+        if (__builtin_expect(!!((int32_t)v6 >= v15), 0)) {
             return v33;
         }
         if (v16 >= v30) {

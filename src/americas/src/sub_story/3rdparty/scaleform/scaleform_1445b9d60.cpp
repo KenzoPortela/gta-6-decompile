@@ -153,7 +153,7 @@ uint64_t class_146635100::vf66(struct s_140089a50_32 *a2, struct s_1445ba030_2 *
     uint8_t local_58[48];
 
     v1 = this->vt->vf123(this);
-    if ((this->f0xb9_8 & 8) != 0) {
+    if (__builtin_expect(!!((this->f0xb9_8 & 8) != 0), 1)) {
         a3->f0x0_64 = 0;
         return 2;
     }
@@ -320,7 +320,7 @@ void class_146635100::vf107()
         v4->f0xb8_32 = (v4->f0xb8_32 & 0xfffffffb) | ((this->f0xb8_32 | v2) & 4);
         VCALL(v4, 107)(v4);
         v5 = ((uint32_t (*)(FD_ANYARGS))VCALL(v4, 105))(v4, (v4->f0xb8_32 & 0x600000) == 0x200000);
-        if (v5 == 1) {
+        if (__builtin_expect(!!(v5 == 1), 1)) {
             sub_14518ab40(v4);
         } else if (v5 == -1) {
             v4->f0xba_8 = v4->f0xba_8 | 0x40;
@@ -571,8 +571,8 @@ void sub_1445ba920(struct s_1445ba920_0 *a1, uint64_t a2)
     }
     v6 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
     v7 = v6->vt->vf11__purecall(v6, v3, v4);
-    a1->f0x0_64 = v7;
     a1->f0x10_64 = v4;
+    a1->f0x0_64 = v7;
     a1->f0x8_64 = a2;
     return;
 L_b14:
@@ -618,7 +618,7 @@ void sub_1445baa10(struct s_1445baa10_0 *a1, void *a2, void *a3)
         v2 = 0;
         do {
             v4 = *(ptr_u *)(a1->f0x0_64 + v3);
-            if (v4 != NULL) {
+            if (__builtin_expect(!!(v4 != NULL), 0)) {
                 *(v256_u *)local_88 = *(v256_u *)a3;
                 sub_14511e990(((struct s_140185980_3 *)(local_88)), ((struct s_14455fc50_35 *)(VCALL(v4, 3)(v4))));
                 VCALL(v4, 64)(v4, &local_98, local_88);
@@ -714,7 +714,7 @@ uint64_t class_146637080::vf66(struct s_140089a50_32 *a2, struct s_1445ba030_2 *
         if (v2 == NULL) {
             return 3;
         }
-        if (a3->f0x24_8 == 0) {
+        if (__builtin_expect(!!(a3->f0x24_8 == 0), 1)) {
             v6 = v2->f0x6d_8;
             if (v6 == 0) {
                 return 3;
@@ -731,7 +731,7 @@ L_b10:
         v1 = 3;
     } else {
         if (v2 != NULL) {
-            if (a3->f0x24_8 == 0) {
+            if (__builtin_expect(!!(a3->f0x24_8 == 0), 1)) {
                 v9 = v2->f0x6d_8;
                 if (v9 == 0) goto L_b17;
                 v10 = ((char *)((void *)v2)) + ((uint64_t)v9 << 2);
@@ -753,7 +753,7 @@ L_b10:
             if (((v13 == this) | (v13 == NULL)) == 0 && (int8_t)v13->f0x6a_8 < 0) {
                 return 3;
             }
-            if ((uint64_t)v12 == a3->f0x18_64) {
+            if (__builtin_expect(!!((uint64_t)v12 == a3->f0x18_64), 0)) {
                 a3->f0x0_64 = (uint64_t)this;
                 return 1;
             }

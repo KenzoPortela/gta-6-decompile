@@ -46,10 +46,10 @@ int32_t sub_1419a5410(struct s_1419a5410_0 *a1, struct s_1419a5410_1 *a2, void *
     v28 = rcpps(v27);
     v29 = v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v28, v27, u128(0xbf800000bf800000, 0xbf800000bf800000))), v28, v28);
     v30 = v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v26, v26), v25), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v26, v26), v25) & v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v25);
-    if ((v14 & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
+    if (__builtin_expect(!!((v14 & u128(0x8000000080000000, 0x8000000080000000)) != 0), 0)) {
         v31 = v_fmuladd32x4(v_fneg32x4(v23), v21, v30);
-        *(uint128_t *)v3 = v31;
         v32 = a2->f0x8_32;
+        *(uint128_t *)v3 = v31;
         v33 = a1->f0x8_32;
         v34 = v_fmuladd32x4(v31, v_shuffle32x4(v32, v32, 0, 0, 0, 0), v_shuffle32x4(v33, v33, 0, 0, 0, 0));
         v1 = v4;
@@ -65,7 +65,7 @@ int32_t sub_1419a5410(struct s_1419a5410_0 *a1, struct s_1419a5410_1 *a2, void *
         v38 = a2->f0x8_32;
         v39 = a1->f0x8_32;
         *(uint128_t *)v4 = v_fmuladd32x4(v29, v_fmuladd32x4(v_shuffle32x4(v38, v38, 0, 0, 0, 0), *(uint128_u *)v3, v_shuffle32x4(v39, v39, 0, 0, 0, 0)), u128(0x3f0000003f000000, 0x3f0000003f000000));
-        if ((v15 & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
+        if (__builtin_expect(!!((v15 & u128(0x8000000080000000, 0x8000000080000000)) != 0), 0)) {
             return 1;
         }
         v40 = a2->f0x8_32;

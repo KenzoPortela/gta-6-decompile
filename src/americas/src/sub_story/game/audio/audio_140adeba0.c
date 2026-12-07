@@ -30,7 +30,7 @@ uint64_t sub_140adeba0(struct s_140adeba0_0 *a1, void *a2, void *a3, void *a4, u
     v1 = *(uint128_t *)a3;
     v2 = a1->f0x9c_32;
     v3 = (struct s_140adeba0_32 *)sub_145044930(a1->f0x30_8, v2);
-    if ((uint8_t)(uint64_t)v3 != 0) {
+    if (__builtin_expect(!!((uint8_t)(uint64_t)v3 != 0), 0)) {
         return (uint64_t)v3;
     }
     v3 = (struct s_140adeba0_32 *)sub_140adf0e0(v2);
@@ -54,8 +54,8 @@ uint64_t sub_140adeba0(struct s_140adeba0_0 *a1, void *a2, void *a3, void *a4, u
     v11 = a5;
     if ((uint8_t)sub_144dd11b0(v2) == 0) {
         v12 = (struct s_1402897c0_0 *)sub_144faf160(v2);
-        if (v12 != NULL) {
-            if (a4 == NULL) {
+        if (__builtin_expect(!!(v12 != NULL), 0)) {
+            if (__builtin_expect(!!(a4 == NULL), 0)) {
                 v13 = v_fadd32x4(v1, v1);
                 v14 = v_shuffle32x4(v1, v1, 3, 3, 7, 7);
                 v15 = v_shuffle32x4(v1, v1, 1, 2, 4, 7);
@@ -75,8 +75,8 @@ uint64_t sub_140adeba0(struct s_140adeba0_0 *a1, void *a2, void *a3, void *a4, u
                 sub_142d9b240(&local_1b8, &local_1a8, a4, v11, local_198);
                 v22 = *(uint128_t *)local_198;
                 v23 = *(uint128_t *)&local_198[16];
-                v24 = *(uint128_t *)&local_198[32];
                 v25 = *(uint128_t *)&local_198[48];
+                v24 = *(uint128_t *)&local_198[32];
             }
             sub_1453ecc10(v12);
             v26 = v_shuffle32x4(v24, v24, 2, 2, 6, 6);
@@ -149,7 +149,7 @@ int8_t sub_140adf0e0(uint32_t a1)
     struct s_140adf0e0_32 *v1;
 
     v1 = (struct s_140adf0e0_32 *)sub_144dd7540(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (((uint32_t)v1->f0x10_16 & 0x820) != 0) {
             return 1;
         }
@@ -162,7 +162,7 @@ uint64_t sub_140adf110(void *a1, struct s_140adf110_1 *a2)
     struct s_140adf110_32 *v1;
 
     v1 = (struct s_140adf110_32 *)a2->f0x0_64;
-    if (v1 != NULL && v1->f0x30_8 == 4) {
+    if (__builtin_expect(!!(v1 != NULL && v1->f0x30_8 == 4), 0)) {
         a2->f0x70_32 = 0;
     }
     return ((uint64_t (*)(FD_ANYARGS))sub_140adf130)(a1, a2, 0);

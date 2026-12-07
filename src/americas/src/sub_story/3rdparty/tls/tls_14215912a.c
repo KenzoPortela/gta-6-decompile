@@ -5,13 +5,13 @@
 int32_t sub_14215912a(void *a1, void *a2)
 {
     uint16_t v1, v2;
-    int64_t v3;
+    uint64_t v3;
     uint64_t v4, v5, v6;
 
     if (a1 == a2) {
         return 0;
     }
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return 0xffffffff;
     }
     if (a2 == NULL) {
@@ -22,12 +22,12 @@ int32_t sub_14215912a(void *a1, void *a2)
     if (v2 > v1) {
         return 1;
     }
-    if (v2 < v1) {
+    if (__builtin_expect(!!(v2 < v1), 0)) {
         return 0xffffffff;
     }
     v3 = v2;
     for (;;) {
-        if (v3 < 1) {
+        if (__builtin_expect(!!(v3 < 1), 0)) {
             return 0;
         }
         v4 = v3 << 3;

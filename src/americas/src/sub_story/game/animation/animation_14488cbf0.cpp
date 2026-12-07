@@ -10,7 +10,7 @@ struct s_142e96440_33 *class_146687000::vf45()
 
     v1 = (struct s_14488cbf0_16 *)this->f0x48_64;
     if (v1 != NULL) {
-        if (v1->f0xab8_64 == (uint64_t)this) {
+        if (__builtin_expect(!!(v1->f0xab8_64 == (uint64_t)this), 0)) {
             v1->f0xab8_64 = 0;
         }
     }

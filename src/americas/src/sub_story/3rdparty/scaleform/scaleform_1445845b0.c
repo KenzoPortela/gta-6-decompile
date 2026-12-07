@@ -61,7 +61,7 @@ void sub_144584650(struct s_144584650_0 *a1, struct s_144584650_1 *a2, uint32_t 
             v19 = v17 ^ 0x3ff;
             v20 = (v12 >> 10) * v4 + a2->f0x18_64;
             if (v11 < 2) {
-                if (v16 != 0) {
+                if (__builtin_expect(!!(v16 != 0), 1)) {
                     v21 = v18 + v14;
                     v22 = v10;
                     v23 = 0;
@@ -122,7 +122,7 @@ void sub_144584650(struct s_144584650_0 *a1, struct s_144584650_1 *a2, uint32_t 
             v14 = v14 + v1;
         }
     }
-    if (v2 != 1) {
+    if (__builtin_expect(!!(v2 != 1), 1)) {
         v48 = (void *)a1->f0x18_64;
         v49 = a3 & 0xffefffff;
         v50 = (void *)a2->f0x18_64;

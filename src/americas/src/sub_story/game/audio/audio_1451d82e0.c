@@ -14,7 +14,7 @@ uint64_t sub_1451d82e0(struct s_1451d82e0_0 *a1, struct s_1451d82e0_1 *a2, struc
     uint64_t v7;
 
     a1->f0x0_64 = (uint64_t)a2;
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = a3->f0x30_8;
@@ -24,7 +24,7 @@ uint64_t sub_1451d82e0(struct s_1451d82e0_0 *a1, struct s_1451d82e0_1 *a2, struc
     }
     a1->f0x10_32 = v1;
     v5 = a2->f0x76_16;
-    if (((a4 == NULL) | (v5 == -1)) == 0) {
+    if (__builtin_expect(!!(((a4 == NULL) | (v5 == -1)) == 0), 0)) {
         v6 = *(uint16_u *)(a4->f0x0_64 + ((uint64_t)(uint32_t)v5 << 1));
         if (v6 == -1) {
             v7 = v6;

@@ -16,7 +16,7 @@ struct s_1411625d0_0 *sub_141162450(void *a1, uint32_t a2)
     struct s_1411625d0_0 *v1;
 
     v1 = (struct s_1411625d0_0 *)sub_141162480(*(uint32_u *)a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1411625c0(v1, a2);
     }
     *(uint32_u *)a1 = 0xffffffff;
@@ -29,7 +29,7 @@ void *sub_141162480(uint32_t a1)
     uint32_t v2, v3;
 
     v1 = *(ptr_u *)&g_147f039e0;
-    if ((((int32_t)a1 < 0) | (v1 == NULL)) == 0) {
+    if (__builtin_expect(!!((((int32_t)a1 < 0) | (v1 == NULL)) == 0), 0)) {
         v2 = a1 >> 8;
         v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));
         if ((~v3 & v1->f0x30_32) == 0 && ((v3 ^ (a1 << 24)) & 0x7f000000) == 0) {
@@ -80,7 +80,7 @@ void sub_141162550(struct s_141162550_0 *a1)
     uint64_t v4;
 
     v1 = (struct s_141162550_32 *)a1->f0x170_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         a1->f0x170_64 = 0;
         return;
     }

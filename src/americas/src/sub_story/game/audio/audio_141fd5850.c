@@ -18,7 +18,7 @@ uint64_t class_146376aa0__vf6(uint64_t a1, void *a2, struct s_141fd5850_2 *a3)
     uint128_t local_58;
 
     v1 = VCALL(a2, 2)(a2);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 1)) {
         return v1;
     }
     v2 = (struct s_141fd5850_32 *)a3->f0x10_64;

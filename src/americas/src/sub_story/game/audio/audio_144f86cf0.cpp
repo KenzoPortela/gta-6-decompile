@@ -11,7 +11,7 @@ void *class_146324a90::vf4(void *a2)
     uint64_t v4, v6, v10;
 
     v1 = this->f0x10_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = (void *)this->f0x8_64;

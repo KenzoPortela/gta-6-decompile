@@ -53,7 +53,7 @@ void *sub_1411b96e0(uint32_t a1, uint32_t a2, uint8_t a3)
     v1 = (void *)sub_144fa1860(a1);
     if (v1 != NULL) {
         v2 = (uint32_t)1 << ((uint8_t)a2 & 0x1f);
-        if (a3 == 0) {
+        if (__builtin_expect(!!(a3 == 0), 0)) {
             v3 = (uint64_t)v1 + ((uint64_t)(a2 >> 5) << 2) + 5456;
             v4 = atomic_and32(v3, ~v2);
         } else {

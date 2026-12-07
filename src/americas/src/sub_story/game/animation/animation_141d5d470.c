@@ -15,7 +15,7 @@ struct s_141d5d470_0 *sub_141d5d470(struct s_141d5d470_0 *a1, uint8_t a2)
         return a1;
     }
     a1->f0x2a8_32 = *(uint32_u *)&g_14abbef40;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v2 = (*(uint8_t *)(v1 + 236) << 2) & 0x80;
     } else {
         v2 = 0;

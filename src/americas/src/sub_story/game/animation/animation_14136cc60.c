@@ -4,14 +4,14 @@
 
 void sub_14136cc60(struct s_14136cc60_0 *a1)
 {
-    if (a1->f0x40_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x40_32 != 0), 0)) {
         a1->f0x40_32 = 0;
     }
     if (a1->f0x58_32 != 0) {
         a1->f0x58_32 = 0;
     }
     a1->f0x60_32 = 0;
-    if (a1->f0x78_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x78_8 != 0), 0)) {
         a1->f0x78_8 = 0;
     }
     if (a1->f0x90_8 != 0) {

@@ -54,8 +54,8 @@ struct s_14147dd00_0 *sub_14147dd00(struct s_14147dd00_0 *a1, uint128_t a2)
     *(uint128_u *)a1 = v1;
     *(uint128_u *)((void *)a1 + 16) = *(uint128_u *)local_38;
     *(v256_u *)((void *)a1 + 32) = *(v256_u *)&local_38[16];
-    a1->f0x40_64 = 0;
     a1->f0x48_32 = 0x3f800000;
+    a1->f0x40_64 = 0;
     *(uint128_u *)((void *)a1 + 128) = 0;
     *(uint128_u *)((void *)a1 + 144) = v1;
     return a1;

@@ -26,9 +26,9 @@ struct s_14378c740_0 *sub_14378c740(struct s_14378c740_0 *a1)
 {
     a1->f0x0_32 = 0x1000101;
     a1->f0x4_8 = 0;
-    a1->f0x8_64 = 0x3dcccccd3e99999a;
     a1->f0x10_32 = 0x1010101;
     a1->f0x14_8 = 1;
     a1->f0x15_16 = 0;
+    a1->f0x8_64 = 0x3dcccccd3e99999a;
     return a1;
 }

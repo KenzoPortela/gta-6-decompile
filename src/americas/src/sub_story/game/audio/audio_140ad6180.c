@@ -19,14 +19,14 @@ int32_t sub_140ad6180(struct s_140ad6180_0 *a1, int32_t a2, uint32_t a3)
     v2 = *(uint32_u *)&g_14a943768;
     v3 = *(uint32_u *)&g_14ab73138;
     v4 = v1 != 0;
-    if ((int32_t)((v4 ? v3 : v2) - *(uint32_u *)((void *)a1 + ((uint64_t)v1 << 2) + 16)) < a2) {
+    if (__builtin_expect(!!((int32_t)((v4 ? v3 : v2) - *(uint32_u *)((void *)a1 + ((uint64_t)v1 << 2) + 16)) < a2), 1)) {
         return v3;
     }
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         return sub_140ad61e0(a1);
     }
     a1->f0x24_32 = 1;
-    if (v4) {
+    if (__builtin_expect(!!(v4), 0)) {
         v5 = v3 + (v3 == 0);
         a1->f0x14_32 = v5;
         return v5;

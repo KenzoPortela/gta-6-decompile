@@ -27,7 +27,7 @@ int32_t class_146265ec0::vf117(struct s_1400016d0_33 *a2)
     if ((v4 & v5) != v5) {
         return sub_14060c420(this, a2);
     }
-    if ((uint32_t)v2 * v3->f0x8_32 + v3->f0x0_64 != (uint64_t)a2) {
+    if (__builtin_expect(!!((uint32_t)v2 * v3->f0x8_32 + v3->f0x0_64 != (uint64_t)a2), 1)) {
         return sub_14060c420(this, a2);
     }
     return 0;

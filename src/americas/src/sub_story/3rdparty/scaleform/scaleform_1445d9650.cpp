@@ -107,7 +107,7 @@ uint64_t class_14663bde0__vf13(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a
     for (;;) {
         v12 = ((char *)((void *)v7)) - a2;
         if ((((uint64_t)v12 < v8) & ((uint64_t)v7 >= a2)) != 1) goto continue_b5;
-        if ((uint64_t)v7 != a2) {
+        if (__builtin_expect(!!((uint64_t)v7 != a2), 0)) {
             v8 = (uint64_t)v12;
             v11 = v7;
             goto continue_b5;
@@ -140,7 +140,7 @@ uint64_t class_14663bde0__vf13(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a
             v9 = v9 << 1;
         } else {
             for (;;) {
-                if (v10 == NULL) {
+                if (__builtin_expect(!!(v10 == NULL), 0)) {
                     v7 = v11;
                     goto L_b11;
                 }
@@ -159,7 +159,7 @@ uint64_t class_14663bde0__vf16(uint64_t a1, uint64_t a2)
     void *v1, *v3, *v9;
     struct s_140599a90_0 *v2;
     struct s_1445d9930_32 *v4, *v7, *v8, *v11;
-    uint64_t v5, v6, v10, v12;
+    int64_t v5, v6, v10, v12;
     bool v13;
     uint8_t local_30[24];
 

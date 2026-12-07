@@ -12,7 +12,7 @@ void sub_1455d77f0(float a1, float a2, float a3, float a4, uint64_t a5)
     if (a1 >= 1.0f) {
         v3 = 0;
     } else {
-        if (a4 > 0.0f && as_f32((uint32_t)v2) >= a4) {
+        if (__builtin_expect(!!(a4 > 0.0f && as_f32((uint32_t)v2) >= a4), 0)) {
             v3 = 0;
             *(uint128_t *)v1 = v_shuffle32x4(v2, v3, 4, 1, 2, 3);
             return;
