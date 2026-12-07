@@ -144,10 +144,14 @@ def matching(text, a):
     return None
 
 
-def callee_in(text, a, b):
+def callee_in(text, a, b, members=False):
     for m in re.finditer(r"([A-Za-z_]\w*)\s*\(", text[a:b]):
         name = m.group(1)
-        if name in ("sizeof", "__typeof__", "FD_ANY") or text[a + m.start() - 1: a + m.start()] in (">", "."):
+        if name in ("sizeof", "__typeof__", "FD_ANY") or text[a + m.end() - 1: a + m.end() + 2] == "(*)":
+            continue
+        if text[a + m.start() - 1: a + m.start()] in (">", "."):
+            if members:
+                return None
             continue
         return a + m.start(), a + m.start() + len(name)
     return None
@@ -164,12 +168,28 @@ DOUBLE_CAST_RE = re.compile(r"\(\(\(([\w ]+?) \(\*\)\(FD_ANYARGS\)\)([\w ]+?)\) 
 
 
 def undouble(text):
-    return DOUBLE_CAST_RE.sub(lambda m: f"(({m.group(2)} (*)(FD_ANYARGS))", text)
+    return DOUBLE_CAST_RE.sub(lambda m: f"({m.group(1)} (*)(FD_ANYARGS))", text)
+
+
+CAST_RE = re.compile(r"\(\(([\w ]+?\**) \(\*\)\(FD_ANYARGS\)\)")
+
+
+def retype(text, a, b, to):
+    m = CAST_RE.search(text, a, b)
+    arrow = text.find("->", a, b)
+    if m and (arrow < 0 or m.start() < arrow):
+        return (m.start(1), m.end(1), to)
+    return None
 
 
 def repair(path, src_root, rounds=40, cpp=True):
     with open(path) as f:
         text = f.read()
+    fixed = undouble(text)
+    if fixed != text:
+        text = fixed
+        with open(path, "w") as f:
+            f.write(text)
     inc = ["-I", os.path.join(src_root, "include"), "-I", src_root]
     _LANG["cpp"] = cpp
     for rnd in range(rounds):
@@ -215,6 +235,13 @@ def repair(path, src_root, rounds=40, cpp=True):
                     if close is not None:
                         edits.append((at, close + 1, "((uint64_t)(", ").reg[0])"))
                         continue
+            m = re.match(r"returning 'void' from a function with incompatible result type '([^']+)'", msg)
+            if m and ranges:
+                l1, c1, l2, c2 = ranges[0]
+                r = retype(text, offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1, m.group(1))
+                if r:
+                    repl.append(r)
+                continue
             if msg.startswith("operand of type 'void' where") and ranges:
                 l1, c1, l2, c2 = ranges[0]
                 a, b = offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1
@@ -258,13 +285,16 @@ def repair(path, src_root, rounds=40, cpp=True):
             if m and ranges:
                 l1, c1, l2, c2 = ranges[0]
                 a, b = offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1
-                callee = callee_in(text, a, b)
-                if callee:
+                callee = callee_in(text, a, b, members=True)
+                r = retype(text, a, b, m.group(1) or m.group(2))
+                if r and (not callee or r[0] < callee[0]):
+                    repl.append(r)
+                elif callee:
                     edits.append((callee[0], callee[1], f"(({m.group(1) or m.group(2)} (*)(FD_ANYARGS))", ")"))
-                elif m.group(1) and text[a] == "(":
+                elif text[a] == "(":
                     close = matching(text, a)
                     if close is not None and close < b:
-                        repl.append((a, b, f"__tailcall_value({m.group(1)}, {text[close + 1: b].strip()})"))
+                        repl.append((a, b, f"__tailcall_value({m.group(1) or m.group(2)}, {text[close + 1: b].strip()})"))
                 continue
             m = re.match(r"no viable conversion from returned value of type '__regs_t' to function return type '([^']+)'", msg)
             if m and ranges:
@@ -282,9 +312,15 @@ def repair(path, src_root, rounds=40, cpp=True):
             m = re.match(r"invalid operands to binary expression \('([^']+)'(?: \(aka '[^']+'\))? and '([^']+)'", msg)
             if m and len(ranges) == 2 and "void" in (m.group(1), m.group(2)):
                 l1, c1, l2, c2 = ranges[0 if m.group(1) == "void" else 1]
-                callee = callee_in(text, offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1)
-                if callee:
+                a, b = offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1
+                callee = callee_in(text, a, b, members=True)
+                r = retype(text, a, b, "uint64_t")
+                if r and (not callee or r[0] < callee[0]):
+                    repl.append(r)
+                elif callee:
                     edits.append((callee[0], callee[1], "((uint64_t (*)(FD_ANYARGS))", ")"))
+                else:
+                    edits.append((a, b, "__tailcall_value(uint64_t, ", ")"))
                 continue
             if m and len(ranges) == 2 and "*" in m.group(1) and "*" in m.group(2):
                 at = offs[int(d.group("line")) - 1] + int(d.group("col")) - 1
