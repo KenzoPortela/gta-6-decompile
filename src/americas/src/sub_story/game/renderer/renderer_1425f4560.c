@@ -71,7 +71,7 @@ void *sub_1425f4620(int32_t a1)
 
 void sub_1425f4630(void)
 {
-    if (*(uint8_t *)&g_148770340 != 1 || *(uint8_t *)&g_148770341 != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_148770340 != 1 || *(uint8_t *)&g_148770341 != 1), 1)) {
         return;
     }
     if (*(uint8_t *)&g_148770346 == 0) {
@@ -102,8 +102,8 @@ void sub_1425f46d0(struct s_1425f46d0_0 *a1)
     v3 = (v1->f0x12_8 >> 1) & 0xf;
     v4 = lshr32((uint32_t)v2->f0x38_16, v3);
     v5 = lshr32((uint32_t)v2->f0x3a_16, v3);
-    v6 = v4 + (v4 == 0);
     v7 = *(uint32_u *)&g_148770390 == 0;
+    v6 = v4 + (v4 == 0);
     v8 = lshr32(v5 + (v5 == 0), (uint8_t)v7);
     v9 = lshr32(v6, (uint8_t)v7);
     v10 = *(uint64_u *)(((void * (*)(FD_ANYARGS))sub_144e6b070)(v7, (uint8_t)v6)   + 8);

@@ -32,7 +32,7 @@ void sub_14489d160(struct s_14489d160_0 *a1)
 {
     uint128_t v1;
 
-    if ((a1->f0x0_8 & 1) == 0) {
+    if (__builtin_expect(!!((a1->f0x0_8 & 1) == 0), 0)) {
         *(uint128_t *)((void *)a1 + 336) = *(uint128_t *)a1->f0x160_64;
         return;
     }
@@ -218,7 +218,7 @@ void sub_14489d360(void *a1, struct s_14489d360_1 *a2, struct s_14489d360_2 *a3,
         v4 = v4;
     }
     *(uint8_t *)local_1b4 = 255;
-    if (v18 != NULL) {
+    if (__builtin_expect(!!(v18 != NULL), 1)) {
         v22 = (struct s_14489d360_32 *)a2->f0x0_64;
         if (v22 != NULL) {
             v23 = (struct s_14489d360_34 *)v22->f0x20_64;
@@ -275,8 +275,8 @@ L_b19:
             v26 = 0;
         } else {
             sub_14026fee0(local_188, v19, local_1a0, (uint16_t)v17 | (((uint32_t)(uint8_t)v15 << 16) | ((uint32_t)(uint8_t)v14 << 24)));
-            v11 = (uint32_t)v11;
             v26 = *(uint128_t *)local_188;
+            v11 = (uint32_t)v11;
         }
     }
     v28 = NULL;
@@ -284,8 +284,8 @@ L_b28:
     v29 = a2->f0x18_8;
     *(ptr_u *)local_188 = v18;
     *(ptr_u *)&local_188[8] = v19;
-    *(uint8_t *)local_138 = v29 & 1;
     *(uint8_t *)&local_138[1] = (v29 >> 1) & 1;
+    *(uint8_t *)local_138 = v29 & 1;
     sub_14527ebf0(local_108, local_188, local_138, v11);
     sub_14543f880((void *)a3 + 72, (void *)a3 + 52, local_108, (__clobbered_r9 & 0xffffffffffffff00) | *(uint8_t *)local_1b0, *(uint8_t *)local_1b4);
     if (a3->f0x50_8 != 1) {
@@ -309,7 +309,7 @@ L_b28:
         *(uint128_t *)&local_188[16] = v44;
         *(uint128_t *)&local_188[32] = v45;
         v46 = *(uint128_t *)((void *)a3 + 112);
-        if ((uint8_t)v11 == 0) {
+        if (__builtin_expect(!!((uint8_t)v11 == 0), 1)) {
             v47 = v_shuffle32x4(v46, v46, 3, 3, 7, 7);
             v48 = v47 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
             v49 = rcpps(v48);
@@ -515,8 +515,8 @@ void sub_14489de10(void *a1, struct s_14489de10_1 *a2, void *a3, void *a4, uint8
     local_78 = *(uint128_t *)a3;
     sub_1409b5060(a1 + 608, a2, v1->f0x60_64, &local_78, &local_68, v2);
     if (*(uint8_t *)a1 == 1) {
-        local_88 = *(uint128_t *)a4;
         local_98 = *(uint128_t *)a3;
+        local_88 = *(uint128_t *)a4;
         sub_1409b98a0(a1 + 1024, a2, v1->f0x68_64, &local_98, &local_88, v2);
     }
     return;

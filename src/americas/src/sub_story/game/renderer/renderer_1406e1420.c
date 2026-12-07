@@ -12,7 +12,7 @@ void sub_1406e1420(int16_t a1)
     bool v14, v31;
     int16_t v19;
 
-    if (a1 < 0) {
+    if (__builtin_expect(!!(a1 < 0), 1)) {
         return;
     }
     v1 = (uint16_t)a1;

@@ -20,7 +20,7 @@ void sub_142742670(struct class_1462e68f0 *a1)
     }
     v4 = *(uint8_t *)(g_14abbf425 + v2);
     if (v4 != 255) {
-        if (*(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v2) + ((uint64_t)(v3 * (v1 & 0x1ffff) + v4) << 1)) == 0xffff || *(uint64_u *)(*(uint64_u *)(g_14abbf3e0 + v2) + ((uint32_t)v4 << 4)) == 0) {
+        if (__builtin_expect(!!(*(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v2) + ((uint64_t)(v3 * (v1 & 0x1ffff) + v4) << 1)) == 0xffff || *(uint64_u *)(*(uint64_u *)(g_14abbf3e0 + v2) + ((uint32_t)v4 << 4)) == 0), 1)) {
             v5 = *(ptr_u *)(*(uint64_u *)(g_14abbf3b8 + v2) + ((uint64_t)v4 << 3));
             VCALL(v5, 1)(v5, a1, v1, 0); return;
         }

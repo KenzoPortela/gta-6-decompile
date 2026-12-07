@@ -6,7 +6,7 @@
 void sub_1451886f0(struct s_1451886f0_0 *a1)
 {
     void *v1;
-    uint32_t v2;
+    int32_t v2;
 
     v1 = (void *)a1 + 0x2ff8;
     v2 = a1->f0x414c_32;

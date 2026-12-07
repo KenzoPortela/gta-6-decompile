@@ -22,7 +22,7 @@ void class_146703af0::sub_141567a90()
     void *v1;
 
     v1 = *(ptr_u *)(this->f0x8_64 + 112);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         this->f0xc8_64 = VCALL(v1, 3)(v1, rdx);
     }
     return;

@@ -16,7 +16,7 @@ void sub_142cdb2a0(struct s_142cdb2a0_0 *a1, void *a2, uint32_t a3)
 
     v1 = a1->f0x3194_32;
     v2 = *(ptr_u *)&g_14abb6918;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 1)) {
         v3 = (void *)a1 + 0x3198;
         v4 = v3;
         v5 = (uint32_t)v1;
@@ -48,9 +48,9 @@ void sub_142cdb2a0(struct s_142cdb2a0_0 *a1, void *a2, uint32_t a3)
                 v4 = v3 + (uint64_t)(uint32_t)v15 * 96;
                 v16 = v4 + 64;
                 v17 = *(uint32_u *)v16;
-                if (v17 != 0x1ffff) {
-                    v18 = (void *)v2->f0x28_64;
+                if (__builtin_expect(!!(v17 != 0x1ffff), 0)) {
                     v19 = v17 & 0x1ffff;
+                    v18 = (void *)v2->f0x28_64;
                     v20 = *(uint32_u *)(v18 + ((uint64_t)v19 << 2));
                     if ((~v20 & v2->f0x30_32) == 0 && (v20 & 0x7fe0000) == (v17 & 0xfffe0000)) {
                         if (v19 * v2->f0x8_32 + v2->f0x0_64 == (uint64_t)a2) break;

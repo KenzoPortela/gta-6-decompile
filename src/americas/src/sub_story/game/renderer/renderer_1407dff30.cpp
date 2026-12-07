@@ -31,7 +31,7 @@ uint64_t sub_1407dff70(struct s_144ffe2e0_0 *a1, struct class_14633ddb0 *a2)
     struct class_14633bae0 *v1;
 
     v1 = (struct class_14633bae0 *)sub_144e96700(((struct s_141035750_0 *)(&g_147c17b98)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (struct class_14633bae0 *)sub_144fac3c0(((struct class_1461ecb50 *)(sub_144fc99c0(0, 0))), 176, 16);
     }
     ((struct class_14633bae0 *)(v1))->ctor(a1, a2);

@@ -13,9 +13,9 @@ void sub_141ffca30(struct class_1462fe9e8 *a1)
     uint32_t v4;
 
     a1->f0x20_64 = 0;
-    if (a1->f0x30_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x30_8 == 1), 0)) {
         v1 = (struct s_141ffca30_32 *)a1->f0x28_64;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             v2 = (struct s_141ffca30_33 *)(uint64_t)a1->vt;
             v3 = v2->f0x93c_32 - 1;
             a1->f0x14_32 = v3;

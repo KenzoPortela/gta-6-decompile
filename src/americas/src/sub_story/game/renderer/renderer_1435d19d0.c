@@ -64,7 +64,7 @@ uint64_t sub_1435d19d0(struct s_1435d19d0_0 *a1, uint32_t a2, uint8_t a3)
         v8 = (*(uint32_u *)(v5->f0x28_64 + v7) & 0x1ffff) | (v6 & 0xffffffff00000000);
         v9 = atomic_cas64((uint64_t)&v5->f0x20_64, v6, v8);
         v10 = v6 == v9;
-        if (v6 == v9) {
+        if (__builtin_expect(!!(v6 == v9), 0)) {
             v11 = atomic_add32((uint64_t)&v5->f0x10_32, 1);
             v12 = v5->f0x28_64 + v7;
             *(uint32_u *)v12 = *(uint32_u *)v12 | v5->f0x30_32;
@@ -81,12 +81,12 @@ uint64_t sub_1435d19d0(struct s_1435d19d0_0 *a1, uint32_t a2, uint8_t a3)
                 v17 = (void *)sub_144d9c140(1, v16);
                 v18 = v14 + 4;
                 v19 = *(uint32_u *)v18;
-                if (v19 != 0) {
+                if (__builtin_expect(!!(v19 != 0), 0)) {
                     memcpy(v17, *(uint64_u *)(v14 + 8), (uint64_t)v19 << 1);
                 }
                 v20 = v14 + 8;
                 v21 = *(uint64_u *)v20;
-                if (v21 != 0) {
+                if (__builtin_expect(!!(v21 != 0), 0)) {
                     sub_144d9c130(v21);
                 }
                 *(ptr_u *)v20 = v17;
@@ -109,7 +109,7 @@ uint64_t sub_1435d19d0(struct s_1435d19d0_0 *a1, uint32_t a2, uint8_t a3)
             }
             *(uint32_u *)(v14 + 4) = v15;
             v27 = *(uint32_u *)&g_148982234;
-            if (v27 == *(uint32_u *)&g_148982230) {
+            if (__builtin_expect(!!(v27 == *(uint32_u *)&g_148982230), 0)) {
                 v28 = (v27 > 1 ? v27 >> 1 : 1) + v27;
                 v29 = sub_144d9c140(16, (uint64_t)v28 << 6);
                 v30 = *(uint32_u *)&g_148982234;

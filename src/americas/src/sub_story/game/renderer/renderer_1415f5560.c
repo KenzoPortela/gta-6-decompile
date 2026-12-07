@@ -21,7 +21,7 @@
 
 void sub_1415f5560(struct s_1415f5560_0 *a1, uint32_t a2)
 {
-    if (((uint8_t)((a2 >> 19) & 1) & (uint8_t)sub_144e37190(a1->f0x9c_32)) == 1) {
+    if (__builtin_expect(!!(((uint8_t)((a2 >> 19) & 1) & (uint8_t)sub_144e37190(a1->f0x9c_32)) == 1), 0)) {
         sub_1415f55a0(a1); return;
     }
     return;
@@ -51,10 +51,10 @@ void sub_1415f55a0(struct s_1415f55a0_0 *a1)
     v2 = sub_144f20050(v1);
     v3 = (struct s_1406b8d70_0 *)sub_144fab120(v1);
     v4 = (struct s_1404ae1a0_0 *)sub_144fdf400(v1);
-    if (v2 == 0 || v3 == NULL || v4 == NULL) {
+    if (__builtin_expect(!!(v2 == 0 || v3 == NULL || v4 == NULL), 0)) {
         return;
     }
-    if ((uint8_t)sub_1404ae1a0(v4, 16) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1404ae1a0(v4, 16) == 0), 1)) {
         return;
     }
     v5 = (struct s_1415f55a0_32 *)sub_1415f5790(v2 + 1040);

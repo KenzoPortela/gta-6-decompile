@@ -23,20 +23,20 @@ void sub_14261f110(uint32_t a1)
         v9 = *(uint128_t *)v8;
         v10 = movemask8x16(v_select8x16(v9, v_neg8x16(v9), v9) & v_ne8x16(v9, 0));
         v11 = v10 == 0 ? 16 : ctz32(v10);
-        if (v3 != v5) {
+        if (__builtin_expect(!!(v3 != v5), 1)) {
             if (v11 == 0) break;
             v12 = v8 + 16;
             v13 = 0;
             while ((v14 = *(uint64_u *)v12, v15 = ((v14 >> 33) ^ v14) * 0xff51afd7ed558ccd, v16 = ((v15 >> 33) ^ v15) * 0xc4ceb9fe1a85ec53, v17 = (((uint32_t)(v16 >> 33) ^ (uint32_t)v16) >> 7) & v4, (v5 < v17 ? v2 : 0) + (v5 - v17) > v3 - v17 + (v3 < v17 ? v2 : 0))) {
                 v13 = v13 + 1;
-                if (v11 == v13) {
+                if (__builtin_expect(!!(v11 == v13), 0)) {
                     v18 = v11;
                     goto L_b12;
                 }
                 v12 = v12 + 32;
             }
-            v19 = v6;
             v20 = (uint64_t)v5 * 528 + (uint64_t)v1;
+            v19 = v6;
             *(uint8_t *)(v19 + v20) = *(uint8_t *)(v8 + v13);
             *(v256_u *)((v19 << 5) + v20 + 16) = *(v256_u *)v12;
             v21 = *(uint128_t *)v8;

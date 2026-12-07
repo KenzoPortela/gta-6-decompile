@@ -18,7 +18,7 @@ void sub_1439d0700(struct s_1439d0700_0 *a1)
     }
     v2 = a1->f0x38_32 + *(uint32_u *)&g_14abbef50;
     a1->f0x38_32 = v2;
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 0)) {
         if (v2 >= 301) {
             sub_1439d0860(1); return;
         }

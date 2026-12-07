@@ -34,7 +34,7 @@ void sub_1438e1ed0(struct s_1438e1ed0_0 *a1, uint32_t a2)
             v4 = v4 - 4;
         }
     }
-    if (v3 == v5 && v2 != a1->f0x0_32) {
+    if (__builtin_expect(!!(v3 == v5 && v2 != a1->f0x0_32), 1)) {
         a1->f0x4_32 = v2 + 1;
         *(uint32_u *)v5 = a2;
     }

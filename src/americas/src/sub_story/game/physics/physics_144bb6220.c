@@ -34,8 +34,8 @@ void sub_144bb6220(struct s_144bb6220_0 *a1, void *a2, void *a3)
         if (v6 >= v5->f0x20_8) {
             v7 = v6;
         } else {
-            *(ptr_u *)v2 = v5;
             *(ptr_u *)a2 = v4;
+            *(ptr_u *)v2 = v5;
             v4 = *(ptr_u *)v2;
             v7 = v4->f0x20_8;
         }
@@ -56,8 +56,8 @@ void sub_144bb6220(struct s_144bb6220_0 *a1, void *a2, void *a3)
             }
         }
     } else {
-        v12 = v3 + 1;
         v13 = *(ptr_u *)a2;
+        v12 = v3 + 1;
         v14 = v12 & 0xfffffffffffffff8;
         v15 = a2 + v14;
         v16 = *(ptr_u *)v15;
@@ -100,7 +100,7 @@ void sub_144bb6220(struct s_144bb6220_0 *a1, void *a2, void *a3)
         v31 = v2 + v14;
         v32 = *(ptr_u *)v31;
         v33 = v32->f0x20_8;
-        if (v33 < v30) {
+        if (__builtin_expect(!!(v33 < v30), 1)) {
             *(ptr_u *)v31 = v28;
             *(ptr_u *)v2 = v32;
             v34 = v2 + (v26 << 3);

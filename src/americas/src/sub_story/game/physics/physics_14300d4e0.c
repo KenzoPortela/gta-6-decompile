@@ -6,8 +6,8 @@ uint64_t sub_14300d4e0(void *a1, int32_t a2)
 {
     uint64_t v1;
 
-    if (a2 > -458109081) {
-        if (a2 < 352650453) {
+    if (__builtin_expect(!!(a2 > -458109081), 0)) {
+        if (__builtin_expect(!!(a2 < 352650453), 0)) {
             if (a2 == -458109080) {
                 v1 = 0xc9843c43;
                 *(uint32_u *)a1 = v1;
@@ -29,14 +29,14 @@ uint64_t sub_14300d4e0(void *a1, int32_t a2)
                 *(uint32_u *)a1 = v1;
                 return v1;
             }
-            if (a2 == 1361708989) {
+            if (__builtin_expect(!!(a2 == 1361708989), 1)) {
                 v1 = 0x150504d5;
                 *(uint32_u *)a1 = v1;
                 return v1;
             }
         }
     } else if (a2 < -1102153645) {
-        if (a2 == -1838450623) {
+        if (__builtin_expect(!!(a2 == -1838450623), 1)) {
             v1 = 0xdc2c816;
             *(uint32_u *)a1 = v1;
             return v1;

@@ -11,7 +11,7 @@ uint64_t sub_1424926a0(struct s_1424926a0_0 *a1, uint64_t a2, uint64_t a3, uint3
     struct s_1424926a0_32 *v3;
 
     v1 = a5;
-    if ((uint16_t)a4 != v1) {
+    if (__builtin_expect(!!((uint16_t)a4 != v1), 0)) {
         v2 = (a3 == 0) | (a2 == 0);
         if (v2 == 0) {
             v3 = (struct s_1424926a0_32 *)a1->f0x8_64;

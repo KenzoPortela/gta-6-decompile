@@ -230,7 +230,7 @@ int8_t class_14665cbc0::vf83(struct class_1463ca1c0 *a2)
     struct s_142d8ffd0_0 *v10;
 
     v1 = (struct s_1446676c0_32 *)this->f0x170_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
         if (this->f0x170_64 != 0) {
             sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));
@@ -337,7 +337,7 @@ uint64_t sub_144667940(struct s_144667940_0 *a1)
 
     sub_141fd8910(((struct s_140051d40_34 *)(a1->f0x8_64)));
     v1 = (struct s_144667940_33 *)sub_144f12500(*(uint32_u *)(a1->f0x8_64 + 156));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v1 = (struct s_144667940_33 *)sub_144f124c0(((void *)(v1->f0x30_64)), 0);
         if (*(uint32_u *)(((char *)((void *)v1)) + 780) != 0) {
             v1 = (struct s_144667940_33 *)sub_142d8ffd0(((struct s_1400643a0_34 *)(a1->f0x0_64)), 1, 1, 0, 0, 0, 0xee717723, 0, 0x3f400000, 0);
@@ -363,10 +363,10 @@ void sub_1446679c0(struct class_14665cbc0 *a1)
     *(ptr_u *)&local_28[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_28[24] = (void *)sub_140004380;
     sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_28)));
-    if (a1->f0x1e8_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x1e8_64 != 0), 0)) {
         sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));
         v2 = (struct s_1452dfd90_0 *)a1->f0x1e8_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             sub_1452dfd90(v2, ((char *)((void *)a1)) + 488);
         }
         a1->f0x1e8_64 = 0;
@@ -419,8 +419,8 @@ void sub_144667ab0(void *a1)
     local_b8 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);
     *(uint64_u *)local_a8 = 0x3f800000;
     *(uint64_u *)&local_a8[8] = 0;
-    *(uint64_u *)&local_a8[16] = 0x3f80000000000000;
     *(uint64_u *)&local_a8[24] = 0;
+    *(uint64_u *)&local_a8[16] = 0x3f80000000000000;
     *(uint64_u *)&local_a8[32] = 0;
     *(uint64_u *)&local_a8[40] = 0x3f800000;
     local_d8 = *(uint128_t *)(v1->f0x10_64 + 112);
@@ -521,7 +521,7 @@ void sub_144667ce0(struct class_14665cbc0 *a1, struct s_140a34d00_2 *a2)
             if ((v13 >> 21) & 1) {
                 a1->f0x130_64 = v13 & 0xffffffffffdfffff;
             }
-            if (a1->f0x178_64 == 0) {
+            if (__builtin_expect(!!(a1->f0x178_64 == 0), 1)) {
                 return;
             }
             sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));

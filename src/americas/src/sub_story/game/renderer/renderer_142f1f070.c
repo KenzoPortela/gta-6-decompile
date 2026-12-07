@@ -15,7 +15,7 @@ void sub_142f1f070(struct s_142f1f070_0 *a1)
     int32_t v11, v15;
 
     v1 = a1->f0x8_16;
-    if (v1 < 2) {
+    if (__builtin_expect(!!(v1 < 2), 1)) {
         return;
     }
     v2 = (void *)a1->f0x0_64;

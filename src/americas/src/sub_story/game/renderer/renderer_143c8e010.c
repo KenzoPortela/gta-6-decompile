@@ -22,7 +22,7 @@
 
 void sub_143c8e010(struct s_143c8e020_0 *a1, uint64_t a2, uint32_t a3)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         sub_143c8e020(a1, __noarg, a3); return;
     }
     return;
@@ -78,8 +78,8 @@ uint64_t sub_143c8e020(struct s_143c8e020_0 *a1, uint64_t a2, uint64_t a3)
     *(ptr_u *)local_40 = local_50;
     *(ptr_u *)&local_40[8] = (void *)sub_143c8e170;
     *(uint64_u *)local_50 = v2;
-    *(ptr_u *)&local_40[16] = (void *)sub_1408d04c0;
     *(uint8_t *)&local_50[8] = v1;
+    *(ptr_u *)&local_40[16] = (void *)sub_1408d04c0;
     *(ptr_u *)&local_40[24] = (void *)sub_140004380;
     return sub_1402e5b80(4, local_40);
 }

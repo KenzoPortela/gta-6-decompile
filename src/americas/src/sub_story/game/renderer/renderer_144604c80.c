@@ -6,7 +6,7 @@
 
 void sub_144604c80(uint64_t a1, struct s_145a8bff0_0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_145a8bff0(a2); return;
     }
     return;

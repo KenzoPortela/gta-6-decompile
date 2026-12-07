@@ -120,8 +120,8 @@ int32_t class_14667f2a0::vf5(struct s_140001140_32 *a2, struct s_140004ce0_1 *a3
             v6 = v3 + 1;
             *(uint32_u *)(*(uint64_u *)&local_68[8] + v4) = v5;
             v7 = (uint64_t)local_88 + (v3 >> 5 << 2) + 48;
-            *(uint32_u *)v7 = *(uint32_u *)v7 | ((uint32_t)1 << ((uint8_t)v3 & 0x1f));
             v2 = *(uint32_u *)&local_68[4];
+            *(uint32_u *)v7 = *(uint32_u *)v7 | ((uint32_t)1 << ((uint8_t)v3 & 0x1f));
             v3 = v6;
             v4 = v4 + 16;
         } while (v3 < v2);
@@ -160,8 +160,8 @@ float class_14667f2a0::vf6(struct s_140001140_32 *a2, struct s_140001140_32 *a3)
     if (v1 == 0) {
         v2 = 0;
     } else {
-        v3 = this->f0x18_16;
         v4 = (void *)this->f0x10_64;
+        v3 = this->f0x18_16;
         v5 = (void *)a2->f0x8_64;
         if (a3 == NULL) {
             v6 = 0;
@@ -244,7 +244,7 @@ uint64_t class_14667f2a0__vf12(void)
 
 struct class_14667f2a0 *class_14667f2a0::ctor_2(struct class_14667f2a0 *a2)
 {
-    uint16_t v1, v2, v3, v9, v14, v17, v18, v19, v20;
+    int16_t v1, v2, v3, v9, v14, v17, v18, v19, v20;
     struct s_14480cc50_32 *v4, *v11;
     uint64_t v5, v6, v8, v10, v12, v21, v22, v24, v25;
     void *v7, *v13, *v16, *v23;
@@ -320,9 +320,9 @@ struct class_14667f2a0 *class_14667f2a0::ctor_2(struct class_14667f2a0 *a2)
     v16 = ((char *)((void *)v15)) + (uint64_t)v14 * 24;
     do {
         if ((void *)v11 == v15) goto continue_b35;
-        v17 = v11->f0x8_16;
         v18 = v15->f0x8_16;
-        if (v17 == v18 || v11->f0xa_16 == 0) {
+        v17 = v11->f0x8_16;
+        if (__builtin_expect(!!(v17 == v18 || v11->f0xa_16 == 0), 0)) {
             v19 = v17;
             v20 = v18;
         } else {
@@ -596,7 +596,7 @@ uint128_t sub_14480d7d0(struct s_14480d7d0_0 *a1, uint16_t a2, uint128_t a3)
     if (a2 == 0) {
         return a3;
     }
-    if (a1->f0x0_f32 >= as_f32((uint32_t)a3)) {
+    if (__builtin_expect(!!(a1->f0x0_f32 >= as_f32((uint32_t)a3)), 0)) {
         return a1->f0x4_32;
     }
     if (a2 == 1) {

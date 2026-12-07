@@ -24,7 +24,7 @@ void sub_1436004d0(void *a1, uint32_t a2, uint32_t a3)
     }
     v3 = (void *)(*(uint64_u *)v1 + ((uint64_t)(a2 % v2) << 3));
     v4 = *(ptr_u *)v3;
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         return;
     }
     v5 = v4;
@@ -64,7 +64,7 @@ int32_t sub_143600570(void *a1)
 {
     uint32_t v1;
 
-    if (*(uint8_t *)a1 != 0 || *(uint8_t *)(a1 + 2) != 0 || *(uint8_t *)(a1 + 3) != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)a1 != 0 || *(uint8_t *)(a1 + 2) != 0 || *(uint8_t *)(a1 + 3) != 0), 0)) {
         v1 = 0;
     } else {
         v1 = *(uint8_t *)(a1 + 1) == 0;
@@ -164,7 +164,7 @@ int32_t sub_1436006e0(void *a1, uint32_t a2, uint32_t a3, void *a4, uint32_t a5)
     struct s_1436006e0_36 *v25, *v26;
     uint8_t local_4c[12];
 
-    if (a3 > 6) {
+    if (__builtin_expect(!!(a3 > 6), 0)) {
         v1 = 0;
     } else {
         v2 = a1 + (uint64_t)a3 * 24;
@@ -194,7 +194,7 @@ int32_t sub_1436006e0(void *a1, uint32_t a2, uint32_t a3, void *a4, uint32_t a5)
             continue_b8:
                 v6 = v6 + 1;
             } while (v6 != (uint32_t)v3);
-            if (v3 >= 1) {
+            if (__builtin_expect(!!(v3 >= 1), 1)) {
                 v11 = 0;
                 for (;;) {
                     v12 = *(ptr_u *)(v4 + (v11 << 3));
@@ -203,8 +203,8 @@ int32_t sub_1436006e0(void *a1, uint32_t a2, uint32_t a3, void *a4, uint32_t a5)
                     if ((uint32_t)v3 == v11) goto L_b24;
                 }
                 v13 = *(ptr_u *)&local_4c[4];
-                v14 = v13->f0xf0_16;
                 v15 = (struct s_1427ff7f0_0 *)v13->f0xe8_64;
+                v14 = v13->f0xf0_16;
                 do {
                     v16 = v12->f0x0_32;
                     if (v16 != a5) {
@@ -310,7 +310,7 @@ void sub_143600920(void *a1, uint32_t a2, uint32_t a3)
     }
     v3 = (void *)(*(uint64_u *)v1 + ((uint64_t)(a2 % v2) << 3));
     v4 = *(ptr_u *)v3;
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         return;
     }
     v5 = v4;

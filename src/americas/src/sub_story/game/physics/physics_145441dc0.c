@@ -17,7 +17,7 @@ void sub_145441dc0(struct s_145441dc0_0 *a1)
     struct s_145441dc0_32 *v7;
     struct s_145441dc0_33 *v9;
     bool v12, v15, v20, v24;
-    int64_t v16, v19, v21, v22, v23;
+    uint64_t v16, v19, v21, v22, v23;
     uint8_t local_2cc8[32];
     uint8_t local_2ca8[12];
     uint8_t local_2c98[12];
@@ -33,8 +33,8 @@ void sub_145441dc0(struct s_145441dc0_0 *a1)
         a1->f0x10_32 = 0;
     } else {
         a1->f0x14_32 = ~a1->f0x14_32 & 1;
-        v2 = a1->f0x1670c_32;
         *(uint64_u *)local_2ca8 = a1->f0x16710_64;
+        v2 = a1->f0x1670c_32;
         *(uint32_u *)&local_2ca8[8] = v2;
         sub_1409dafb0(a1, local_2ca8);
         v3 = a1->f0x13a80_32;
@@ -84,8 +84,8 @@ void sub_145441dc0(struct s_145441dc0_0 *a1)
                     memcpy((void *)a1 + 0x16528, local_2c88, 416);
                     a1->f0x166e8_32 = 0;
                     *(uint128_u *)((void *)a1 + 0x166f0) = 0;
-                    *(uint32_u *)&g_147bd24f8 = a1->f0x13aa8_32;
                     a1->f0x10_32 = 0;
+                    *(uint32_u *)&g_147bd24f8 = a1->f0x13aa8_32;
                     sub_1400e8f70(local_2c88, 4);
                     sub_1400e8c30(local_2c88);
                     break;

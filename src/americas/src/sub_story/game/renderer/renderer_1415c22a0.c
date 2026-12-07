@@ -22,8 +22,8 @@ void sub_1415c22a0(struct s_1415c22a0_0 *a1, uint32_t a2)
         return;
     }
     v2 = v_eq32x4(xmm10, xmm10);
-    v3 = ((uint64_t)v1 + 31) >> 5;
     v4 = a2 + (uint64_t)a1 + 210;
+    v3 = ((uint64_t)v1 + 31) >> 5;
     v5 = (v3 << 6) + (v3 << 7);
     v6 = zext256_64((uint64_t)v1 - 1);
     v7 = v_shuffle64x4(v6, v6, 0, 0, 0, 0);

@@ -213,7 +213,7 @@ void sub_142923730(struct s_142923730_0 *a1, void *a2, uint128_t a3)
     *(uint32_u *)&local_160[224] = 0;
     *(uint64_u *)&local_160[232] = 0;
     *(uint32_u *)&local_160[240] = 0;
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_145b24990(a2, &local_168);
         a3 = __clobbered_xmm2;
         v1 = *(uint16_u *)&local_160[224];
@@ -224,7 +224,7 @@ void sub_142923730(struct s_142923730_0 *a1, void *a2, uint128_t a3)
         v2 = a1->f0x8_16;
         v3 = (void *)a1->f0x0_64;
         v4 = sub_144d9c140(4, 0x4db00);
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 1)) {
             v5 = (uint64_t)v2 * 44;
             v6 = 0;
             do {
@@ -346,8 +346,8 @@ void sub_142923730(struct s_142923730_0 *a1, void *a2, uint128_t a3)
     }
     sub_1455b31f0(a1);
     sub_145132790(a1, __noarg, a3);
-    a1->f0xc150_8 = 0;
     local_168 = (uint64_t)&g_146300e08;
+    a1->f0xc150_8 = 0;
     if (*(uint16_u *)&local_160[242] != 0) {
         v50 = *(uint64_u *)&local_160[232];
         if (v50 != 0) {
@@ -461,8 +461,8 @@ int8_t sub_142923c10(uint64_t a1, void *a2, void *a3, void *a4)
         v18 = (uint64_t)local_46c;
         v19 = v17;
         do {
-            v20 = *(uint128_t *)a2;
             local_4d8 = *(uint128_t *)a3;
+            v20 = *(uint128_t *)a2;
             local_4c8 = v20;
             v21 = sub_1429233b0(v18, &local_4c8, &local_4d8, a4);
             if ((uint8_t)v21 != 0) {
@@ -475,8 +475,8 @@ int8_t sub_142923c10(uint64_t a1, void *a2, void *a3, void *a4)
     v22 = *(uint32_u *)&local_548[48];
     v23 = ~(v22 >> 31) & v22;
     v24 = *(uint32_u *)&local_548[64];
-    v25 = v24 < 59 ? v24 : 59;
     v26 = (int32_t)v15 < 67 ? (uint32_t)v15 : 67;
+    v25 = v24 < 59 ? v24 : 59;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
@@ -519,7 +519,7 @@ int8_t sub_142923c10(uint64_t a1, void *a2, void *a3, void *a4)
                 v38 = v40;
             } while ((int32_t)v38 < v37);
         continue_b17:
-            if (v33 < *(uint64_u *)&local_548[56]) {
+            if (__builtin_expect(!!(v33 < *(uint64_u *)&local_548[56]), 0)) {
                 v33 = v33 + 1;
             } else {
                 break;

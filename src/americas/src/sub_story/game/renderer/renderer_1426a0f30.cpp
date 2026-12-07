@@ -198,7 +198,7 @@ void sub_1426a1170(struct s_1426a1170_0 *a1, void *a2)
         *(uint64_u *)(((char *)(v19)) + 60) = *(uint64_u *)(((char *)(v18)) + 60);
         v11 = v9;
     }
-    if (v11 >= 1) {
+    if (__builtin_expect(!!(v11 >= 1), 1)) {
         for (;;) {
             v21 = v11 - 1;
             v22 = v21 >> 1;
@@ -211,7 +211,7 @@ void sub_1426a1170(struct s_1426a1170_0 *a1, void *a2)
             *(v256_u *)(((char *)(v25)) + 8) = *(v256_u *)(((char *)(v23)) + 8);
             *(v256_u *)(((char *)(v25)) + 26) = v26;
             *(uint64_u *)(((char *)(v25)) + 60) = *(uint64_u *)(((char *)(v23)) + 60);
-            if (v21 <= 1) {
+            if (__builtin_expect(!!(v21 <= 1), 1)) {
                 v11 = 0;
                 break;
             }
@@ -415,13 +415,13 @@ __regs_t class_1462095e0::vf1(uint64_t a2, struct s_1400189b0_35 *a3, struct s_1
     v5 = 0;
     v6 = 0;
     for (;;) {
-        v7 = a4->f0x0_16;
         v8 = a4->f0x2_16;
+        v7 = a4->f0x0_16;
         v9 = (void *)this->f0x18_64;
         v10 = (v8 != 0xffff) & (v7 != 0xffff);
-        if (v10 == 1) {
+        if (__builtin_expect(!!(v10 == 1), 1)) {
             v11 = ((struct s_140014c20_0 *)(*(ptr_u *)(((char *)(v9)) + v5 + 8)));
-            if (v11 == NULL) {
+            if (__builtin_expect(!!(v11 == NULL), 0)) {
                 v12 = VCALL(a3, 46)(a3, v8, v10,   &v4);
                 v13 = a4->f0x2_16;
                 v14 = a4->f0x0_16;

@@ -10,7 +10,7 @@ int8_t sub_1455bc840(struct s_1455bc840_0 *a1)
     uint64_t v1;
     uint8_t v2;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = (int64_t)(int32_t)a1->f0x184_32 << 4;
         if (*(uint32_u *)(g_148563b8c + v1) == 0) {
             return *(uint32_u *)(g_148563f0c + v1) != 0;

@@ -9,7 +9,7 @@ uint64_t sub_144eab5a0(struct s_144eab5a0_0 *a1)
     uint64_t v2;
 
     v1 = a1->f0x7c_32;
-    if (((uint8_t)v1 & 8) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 8) != 0), 1)) {
         if ((a1->f0x3cb_8 & 0xc) != 0) {
             v2 = 0;
         } else {

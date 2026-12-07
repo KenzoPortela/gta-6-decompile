@@ -29,8 +29,8 @@ void sub_14175d7d0(struct s_14175d7d0_0 *a1, struct s_14175d7d0_1 *a2, struct s_
     uint8_t local_54[20];
 
     v1 = (void *)a2->f0x60_64;
-    if (v1 != NULL) {
-        if (a3->f0x4c_32 != 0) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
+        if (__builtin_expect(!!(a3->f0x4c_32 != 0), 0)) {
             v2 = 0;
             do {
                 v3 = (struct s_14175d7d0_32 *)a3->f0x50_64;
@@ -73,12 +73,12 @@ void sub_14175d7d0(struct s_14175d7d0_0 *a1, struct s_14175d7d0_1 *a2, struct s_
             } while (v2 < a3->f0x4c_32);
         }
         v15 = a3->f0x94_32;
-        if (v15 != 0) {
+        if (__builtin_expect(!!(v15 != 0), 0)) {
             v16 = (struct s_14175d7d0_35 *)a3->f0x98_64;
             v17 = ((uint64_t)v15 << 3) + ((uint64_t)v15 << 5);
             for (;;) {
                 v18 = (struct s_14175d7d0_36 *)sub_142eff2e0(a2, v16->f0x24_32);
-                if (v18 != NULL) {
+                if (__builtin_expect(!!(v18 != NULL), 1)) {
                     v19 = (struct s_14175d7d0_37 *)sub_142eff3b0(a2->f0x38_64, v18->f0x10_32);
                     if (v19 != NULL) {
                         sub_142eff3d0(v19, v16);
@@ -103,7 +103,7 @@ void sub_14175d7d0(struct s_14175d7d0_0 *a1, struct s_14175d7d0_1 *a2, struct s_
             if ((uint8_t)sub_14175db50(v23, *(uint32_u *)v1, local_54) == 0) goto continue_b18;
             if ((uint8_t)sub_1457bce30(a2->f0x20_32, a2->f0x28_64, v23->f0x8_32) != 0) goto continue_b18;
             v25 = (void *)(a3->f0x50_64 + ((uint64_t)v23->f0x10_32 << 6));
-            if (*(uint64_u *)(v25 + 16) == 0) {
+            if (__builtin_expect(!!(*(uint64_u *)(v25 + 16) == 0), 1)) {
                 v26 = v23->f0xc_32;
                 if (((uint8_t)v26 & 8) != 0) goto continue_b18;
                 v27 = sub_142eff2e0(a2, *(uint32_u *)local_54);
@@ -201,8 +201,8 @@ int8_t sub_14175db50(struct s_14175db50_0 *a1, uint32_t a2, void *a3)
     uint32_t v1, v2;
 
     v1 = a1->f0x0_32;
-    if (v1 != a2) {
-        if ((a1->f0xc_8 & 1) != 0 || a1->f0x4_32 != a2) {
+    if (__builtin_expect(!!(v1 != a2), 1)) {
+        if (__builtin_expect(!!((a1->f0xc_8 & 1) != 0 || a1->f0x4_32 != a2), 1)) {
             return 0;
         }
         rax = 0;

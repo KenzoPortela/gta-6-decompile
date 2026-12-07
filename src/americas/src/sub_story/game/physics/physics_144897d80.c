@@ -7,7 +7,7 @@ void sub_144897d80(struct s_144897d80_0 *a1)
     uint64_t v1, v2;
     uint128_t v3;
 
-    if ((a1->f0x0_8 & 1) == 0) {
+    if (__builtin_expect(!!((a1->f0x0_8 & 1) == 0), 1)) {
         *(uint128_t *)((void *)a1 + 160) = *(uint128_t *)a1->f0xb0_64;
         if (a1->f0xb8_8 == 2) {
             return;

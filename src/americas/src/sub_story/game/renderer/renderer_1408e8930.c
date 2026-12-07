@@ -20,14 +20,14 @@ int32_t sub_1408e8930(uint32_t a1, uint8_t a2)
             v7 = v3 - 1;
             v8 = ((v6 >> 16) ^ v6) & v7;
             v9 = *(uint32_u *)(v4 + (v8 << 3));
-            if (((v9 == a1) | (v9 == 0)) == 0) {
+            if (__builtin_expect(!!(((v9 == a1) | (v9 == 0)) == 0), 0)) {
                 v10 = (void *)(v4 + 8);
                 do {
                     v8 = (uint32_t)(((uint64_t)v10 + (v8 << 3) - v4) >> 3) & v7;
                     v9 = *(uint32_u *)(v4 + (v8 << 3));
                 } while (((v9 != 0) & (v9 != a1)) != 0);
             }
-            if (v9 != 0) {
+            if (__builtin_expect(!!(v9 != 0), 0)) {
                 v11 = v8;
                 for (;;) {
                     v12 = v3 == v11;

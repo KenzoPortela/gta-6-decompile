@@ -28,7 +28,7 @@ uint64_t sub_144db7670(struct s_144db7670_0 *a1)
             v9 = v5 == v7;
             if (v7 != 0 && (v8 | v9) != 0) break;
             v2 = v6 - 1;
-            if (v6 == 1) {
+            if (__builtin_expect(!!(v6 == 1), 1)) {
                 a1->f0x21_8 = 1;
                 return v2;
             }

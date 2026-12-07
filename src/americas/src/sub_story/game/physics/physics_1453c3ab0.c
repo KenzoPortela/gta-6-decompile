@@ -16,7 +16,7 @@ void sub_1453c3ab0(struct s_1453c3ab0_0 *a1)
 {
     int32_t v1, v17, v30;
     struct s_1453c3ab0_32 *v2;
-    uint32_t v3, v5, v10, v11, v15, v16, v28;
+    int32_t v3, v5, v10, v11, v15, v16, v28;
     float v4;
     uint64_t v6, v7, v14, v18, v19, v21, v26;
     void *v8, *v12, *v20, *v25;
@@ -27,7 +27,7 @@ void sub_1453c3ab0(struct s_1453c3ab0_0 *a1)
     struct s_1453c3ab0_38 *v27;
 
     a1->f0x18e_16 = 0;
-    if (a1->f0x174_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x174_32 == 0), 1)) {
         return;
     }
     v1 = a1->f0x2c_32;

@@ -6,7 +6,7 @@
 
 void sub_1415a46d0(struct s_1415a4700_0 *a1, struct s_1415a46d0_1 *a2)
 {
-    if ((a2->f0xd4_8 & 1) == 0) {
+    if (__builtin_expect(!!((a2->f0xd4_8 & 1) == 0), 0)) {
         sub_1415a4700(a1, a2);
         a2->f0xd4_8 = a2->f0xd4_8 | 1;
     }

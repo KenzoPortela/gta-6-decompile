@@ -22,8 +22,8 @@ int32_t sub_141a681a0(struct s_141a681a0_0 *a1, uint8_t a2)
     uint8_t local_140[264];
 
     v1 = *(ptr_u *)&g_14ab7f650;
-    v2 = v1->f0x30_16;
     v3 = (struct s_1400ff260_0 *)v1->f0x28_64;
+    v2 = v1->f0x30_16;
     v4 = sub_141a68270(sub_1400ff260(v3, v2, a1->f0x40_32), a2);
     v5 = (rbp & 0xffffffffffffff00) | 1;
     if ((uint8_t)v4 != 0) {
@@ -57,7 +57,7 @@ int8_t sub_141a68270(struct s_141a68270_0 *a1, uint8_t a2)
     uint32_t v1, v2;
     uint8_t v3;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0;
     }
     v1 = a1->f0x70_32;

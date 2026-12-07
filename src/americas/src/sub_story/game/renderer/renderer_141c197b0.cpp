@@ -11,7 +11,7 @@ void class_14662b170::vf33()
 
 void sub_141c197c0(struct class_14662b170 *a1)
 {
-    if (*(uint64_u *)&g_149e2dfe8 == (uint64_t)a1) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_149e2dfe8 == (uint64_t)a1), 0)) {
         sub_145f18dd0(&g_149e2dfe0);
     }
     if (*(uint64_u *)&g_149e2e000 == (uint64_t)a1) {
@@ -104,7 +104,7 @@ void sub_141c197c0(struct class_14662b170 *a1)
     if (*(uint64_u *)&g_149e2e2b8 == (uint64_t)a1) {
         sub_145f18dd0(&g_149e2e2b0);
     }
-    if (*(uint64_u *)&g_149e2e2d0 == (uint64_t)a1) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_149e2e2d0 == (uint64_t)a1), 0)) {
         sub_145f18dd0(&g_149e2e2c8); return;
     }
     return;

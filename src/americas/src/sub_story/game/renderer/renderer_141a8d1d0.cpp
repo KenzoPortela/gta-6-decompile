@@ -36,7 +36,7 @@ __regs_t class_14670b970::vf45()
 
 void sub_141a8d250(struct s_141a8d250_0 *a1, struct class_14670b970 *a2)
 {
-    if (a1->f0x108_64 == (uint64_t)a2) {
+    if (__builtin_expect(!!(a1->f0x108_64 == (uint64_t)a2), 0)) {
         a1->f0x108_64 = 0;
     }
     return;

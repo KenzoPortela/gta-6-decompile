@@ -13,7 +13,7 @@ int32_t sub_143281cc0(uint8_t a1, uint32_t a2)
     uint32_t v1;
 
     v1 = a2;
-    if (a2 == 2 && (a1 & 1) != 0) {
+    if (__builtin_expect(!!(a2 == 2 && (a1 & 1) != 0), 0)) {
         v1 = 1;
     }
     return v1;
@@ -40,8 +40,8 @@ void class_1463def10::sub_143281ce0(struct s_143281ce0_1 *a2)
     this->f0x18d_8 = 1;
     v1 = a2->f0x13c_32;
     v2 = a2->f0x68_32;
-    v3 = v1 != 0;
     v4 = v2 > 1;
+    v3 = v1 != 0;
     if (v4) {
         v5 = 0x40000000;
     } else {
@@ -98,7 +98,7 @@ void class_1463def10::sub_143281e80(uint8_t a2, float a3, float a4, uint32_t a5,
     v8 = as_f32(a11);
     this->sub_140f1f880();
     this->f0x194_32 = 0x3f800000;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v9 = 0;
     } else {
         v10 = this->f0x18e_8;
@@ -107,7 +107,7 @@ void class_1463def10::sub_143281e80(uint8_t a2, float a3, float a4, uint32_t a5,
         this->f0x1a8_8 = v2;
         v12 = this->f0x1ac_f32;
         v13 = !(v12 > 0.0f);
-        if (!v13) {
+        if (__builtin_expect(!!(!v13), 1)) {
             this->f0xc4_8 = 1;
         }
         if (*(float_u *)&g_14ab49050 > 0.5f) {
@@ -155,7 +155,7 @@ void class_1463def10::sub_143281e80(uint8_t a2, float a3, float a4, uint32_t a5,
             if (!(*(float_u *)&g_14ab48d54 > 0.0f)) {
                 v23 = *(float_u *)&g_14ab4a3ac;
                 v24 = f32_unordered(v23, 0.0f);
-                if (f32_lessgreater(v23, 0.0f) || v24) {
+                if (__builtin_expect(!!(f32_lessgreater(v23, 0.0f) || v24), 0)) {
                     v25 = 0;
                     goto L_b18;
                 }

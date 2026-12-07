@@ -101,7 +101,7 @@ break_b18:
             v49 = v44 + (uint64_t)v48 * 400;
             v50 = *(uint128_t *)v49;
             v51 = movemask8x16(v_eq8x16(v50, v_shuffle8x16(v46, v46, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v51 != 0) {
+            if (__builtin_expect(!!(v51 != 0), 0)) {
                 v52 = v49 + 16;
                 v53 = (uint16_t)v51;
                 for (;;) {

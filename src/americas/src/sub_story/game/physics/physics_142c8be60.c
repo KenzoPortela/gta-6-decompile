@@ -41,7 +41,7 @@ void sub_142c8be60(void *a1, void *a2, struct s_142c8be60_2 *a3, void *a4, uint6
                 v14 = v10;
                 v15 = v11;
             }
-            if ((v7 & 2) != 0) {
+            if (__builtin_expect(!!((v7 & 2) != 0), 0)) {
                 v3 = v12;
                 v6 = v13;
                 v4 = v14;

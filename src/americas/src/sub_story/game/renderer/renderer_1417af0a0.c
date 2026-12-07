@@ -23,7 +23,7 @@ int32_t sub_1417af0a0(struct s_1417af0a0_0 *a1, struct s_1417af0a0_1 *a2)
             if (v5 == NULL || *(uint64_u *)v5 == 0) goto continue_b7;
             v6 = a2->f0x0_64;
             v7 = a2->f0x8_64;
-            if (v6 == 0) {
+            if (__builtin_expect(!!(v6 == 0), 0)) {
                 v8 = ((fn_t)v7)(v5);
             } else {
                 v8 = ((fn_t)v7)(v6, v5);

@@ -6,10 +6,10 @@ int8_t sub_1455bf640(uint32_t a1, void *a2)
 {
     uint64_t v1, v2, v3, v4;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         return 0;
     }
-    if (*(uint32_u *)a2 != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)a2 != 0), 0)) {
         return 1;
     }
     v1 = a1;

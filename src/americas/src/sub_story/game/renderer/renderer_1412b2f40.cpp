@@ -20,7 +20,7 @@ __regs_t class_146342a00__vf132(uint64_t a1, struct s_1412b2f50_1 *a2)
 
     if (a2 != NULL) {
         rax = (struct s_1412b2f50_32 *)sub_144da6540(a2->f0x9c_32);
-        if (rax != NULL) {
+        if (__builtin_expect(!!(rax != NULL), 0)) {
             v1 = (void *)rax->f0x10a8_64;
             if (v1 != NULL) {
                 return __tailcall(sub_1412b2f90(v1));

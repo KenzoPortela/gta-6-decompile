@@ -21,8 +21,8 @@ int8_t sub_141fb4e30(void)
         v5 = v2;
     } else {
         VCALL(v3, 11)(v3, &local_24, &local_28, (uint32_t)v1, v2);
-        v4 = local_24;
         v5 = local_28;
+        v4 = local_24;
     }
     return (v5 < v2) | (v4 < v1);
 }

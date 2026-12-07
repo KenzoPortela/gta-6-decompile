@@ -4,7 +4,7 @@
 
 void sub_143d54260(struct s_143d54260_0 *a1, uint32_t a2)
 {
-    if (a2 > 4) {
+    if (__builtin_expect(!!(a2 > 4), 0)) {
         return;
     }
     switch ((uint64_t)a2) {

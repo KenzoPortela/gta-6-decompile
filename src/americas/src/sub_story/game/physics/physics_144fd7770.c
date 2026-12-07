@@ -33,7 +33,7 @@ int32_t sub_144fd77e0(struct s_144fd77e0_0 *a1)
 
 int8_t sub_144fd7800(uint32_t a1)
 {
-    uint8_t v1;
+    int8_t v1;
 
     v1 = (uint8_t)a1 & 0xef;
     return ((uint8_t)a1 == 32) | (v1 == 12) | ((v_sext8to32x4((uint32_t)v_eq8x16(pshufb(insert128((uint128_t)a1, v1, 8, 8), 0x10000), 0x9061d01)) & u128(0x8000000080000000, 0x8000000080000000)) != 0);

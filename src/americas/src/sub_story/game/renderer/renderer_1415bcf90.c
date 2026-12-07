@@ -11,7 +11,7 @@ int8_t sub_1415bcf90(struct s_1415bcf90_0 *a1)
     struct s_1415bcf90_32 *v3;
 
     v1 = VCALL(a1, 7)(a1);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v2 = 1;
     } else {
         v3 = (struct s_1415bcf90_32 *)VCALL(a1, 15)(a1, a1->f0x18_32);

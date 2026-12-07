@@ -8,7 +8,7 @@ int8_t class_146678080::vf2()
     struct s_1455a2ca0_32 *v1;
 
     v1 = (struct s_1455a2ca0_32 *)this->f0x48_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (v1->f0x28_64 != this->f0x50_64) {
             this->vt->vf13(this);
             if (this->f0x48_64 == 0) {

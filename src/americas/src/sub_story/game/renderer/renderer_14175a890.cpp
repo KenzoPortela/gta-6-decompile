@@ -19,7 +19,7 @@ void class_146517ad0::vf33(uint64_t a2, struct s_140f10540_0 *a3)
     struct s_14175a890_32 *v5;
     uint8_t local_138[304];
 
-    if ((uint8_t)sub_140f10540(a3) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140f10540(a3) == 0), 1)) {
         sub_14175a970(this); return;
     }
     v1 = this->f0x68_32;
@@ -71,7 +71,7 @@ void sub_14175a970(struct class_146517ad0 *a1)
     struct s_14175a970_32 *v1, *v2, *v3;
 
     v1 = (struct s_14175a970_32 *)a1->f0x138_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     sub_14175aa00(((struct s_1400016d0_33 *)(a1->f0x10_64)), ((struct s_14006a130_0 *)(v1)));

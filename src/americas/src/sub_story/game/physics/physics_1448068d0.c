@@ -25,8 +25,8 @@ int32_t sub_1448068d0(int32_t a1, void *a2, void *a3, float a4, uint64_t a5, uin
     if (a1 < 1) {
         v9 = 0;
     } else {
-        v10 = a4 + v8;
         v11 = a4 + v7;
+        v10 = a4 + v8;
         v12 = v10 + v11;
         v13 = 1.0f / v10 * 0.5f;
         v14 = 0;

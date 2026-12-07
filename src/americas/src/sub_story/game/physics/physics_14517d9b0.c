@@ -38,13 +38,13 @@ void sub_14517d9b0(void)
     v9 = v2;
     do {
         v10 = *(ptr_u *)(v4 + v7);
-        if ((v5 & 1) != 0) {
+        if (__builtin_expect(!!((v5 & 1) != 0), 1)) {
             v11 = (rdx & 0xffffffffffffff00) | (uint8_t)(1.0f > v10->f0x34_f32);
         } else {
             v12 = v10->f0xd4_32;
             v13 = v10->f0xd0_32 + v12 - v10->f0xd8_32;
             if (!(v10->f0x34_f32 >= 1.0f)) {
-                if (v10->f0x31_8 == 1) {
+                if (__builtin_expect(!!(v10->f0x31_8 == 1), 1)) {
                     v14 = v10->f0xe4_32;
                     v15 = v13 > v14 ? v13 : v14;
                     if (v3 == v2) {
@@ -77,8 +77,8 @@ void sub_14517d9b0(void)
                 }
                 v19 = v12;
                 v11 = (v16 & 0xffffffffffffff00) | 1;
-                v8 = v8 - v19;
                 v9 = v9 - v19;
+                v8 = v8 - v19;
                 goto continue_b5;
             }
             v18 = v13;

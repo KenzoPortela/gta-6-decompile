@@ -6,7 +6,7 @@
 
 int8_t sub_145318300(void)
 {
-    uint32_t v1, v2, v3, v5, v6, v11, v15;
+    int32_t v1, v2, v3, v5, v6, v11, v15;
     uint64_t v4, v7, v8, v10, v14;
     void *v9;
     bool v12, v16;
@@ -14,7 +14,7 @@ int8_t sub_145318300(void)
     int64_t v17;
 
     v1 = *(uint32_u *)&g_149e4ebc0;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     if (*(uint64_u *)&g_149e4ebb8 == 0) {

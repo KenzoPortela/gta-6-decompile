@@ -16,7 +16,7 @@
 void class_1463dea90::vf11()
 {
     void *v1;
-    uint32_t v2, v6;
+    int32_t v2, v6;
     uint128_t v3;
     struct s_140cefc50_32 *v4;
     struct s_140cefc50_33 *v5;
@@ -40,8 +40,8 @@ void class_1463dea90::vf11()
     sub_145432060(((struct s_140031a00_35 *)(v1)), v3, v2, v3, v2, 0xc3fa0000, 0x43fa0000);
     *(uint64_u *)local_b8 = 0x3f800000;
     *(uint64_u *)&local_b8[8] = 0;
-    *(uint64_u *)&local_b8[16] = 0x3f80000000000000;
     *(uint64_u *)&local_b8[24] = 0;
+    *(uint64_u *)&local_b8[16] = 0x3f80000000000000;
     *(uint64_u *)&local_b8[32] = 0;
     *(uint64_u *)&local_b8[40] = 0x3f800000;
     *(uint128_t *)&local_b8[48] = 0;
@@ -65,10 +65,10 @@ int32_t class_1463dea90__vf23(void)
     uint16_t v2;
 
     v1 = *(uint32_u *)&g_149188500;
-    if ((*(uint32_u *)&g_149188514 & v1) != 0 || (*(uint32_u *)&g_149188518 & v1) != 0) {
-        v2 = 0x4076;
-    } else {
+    if (!((*(uint32_u *)&g_149188514 & v1) != 0 || (*(uint32_u *)&g_149188518 & v1) != 0)) {
         v2 = 0;
+    } else {
+        v2 = 0x4076;
     }
     v3 = v2;
     return (*(uint32_u *)&g_149188504 & *(uint32_u *)&g_149188520) != 0 ? v3 | 0x64 : v3;

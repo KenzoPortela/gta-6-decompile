@@ -10,7 +10,7 @@
 
 uint128_t sub_14154f4c0(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4)
 {
-    if ((v_sgt32x4(v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(a1, a2, 0, 4, 2, 3), a3, 0, 1, 4, 3), a4, 0, 1, 2, 4) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff)) & u128(0x8000000080000000, 0x8000000080000000)) != 0 || *(uint8_t *)&g_1476d5b50 == 0) {
+    if (__builtin_expect(!!((v_sgt32x4(v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(a1, a2, 0, 4, 2, 3), a3, 0, 1, 4, 3), a4, 0, 1, 2, 4) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff)) & u128(0x8000000080000000, 0x8000000080000000)) != 0 || *(uint8_t *)&g_1476d5b50 == 0), 1)) {
         return 0;
     }
     return ((uint64_t (*)(FD_ANYARGS))sub_14154f510)(a1, a2, a3, a4);
@@ -62,7 +62,7 @@ void sub_14154f510(uint128_t a1, uint128_t a2, uint128_t a3, float a4)
                     goto continue_b11;
                 }
                 v24 = sub_144da24a0(&g_148002788, v23);
-                if (v24 == 0) {
+                if (__builtin_expect(!!(v24 == 0), 1)) {
                     v22 = 0x7f7fffff;
                     goto continue_b11;
                 }
@@ -90,7 +90,7 @@ void sub_14154f510(uint128_t a1, uint128_t a2, uint128_t a3, float a4)
             return;
         }
     }
-    if (*(uint64_u *)&g_1476d5918 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_1476d5918 == 0), 1)) {
         return;
     }
     sub_145520690(&g_1476d58d0, a1, a2, a3, a4);

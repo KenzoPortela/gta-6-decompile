@@ -12,7 +12,7 @@ uint64_t sub_144fce050(struct s_144fce050_0 *a1)
     struct s_144fce050_32 *v6, *v9;
     uint32_t v7, v20, v26, v32;
     uint64_t v8, v12, v18, v21, v27;
-    int64_t v10, v23, v29, v34;
+    uint64_t v10, v23, v29, v34;
     float v13;
     uint8_t v14;
     uint128_t v15, v16, v17;
@@ -77,7 +77,7 @@ uint64_t sub_144fce050(struct s_144fce050_0 *a1)
             }
             v23 = v21;
         } while (v23 >= 1);
-        if ((uint64_t)v22 != (uint64_t)v19 + v12 && v22->f0x0_32 == v20) {
+        if (__builtin_expect(!!((uint64_t)v22 != (uint64_t)v19 + v12 && v22->f0x0_32 == v20), 0)) {
             v13 = v13 * v22->f0x20_f32;
             v14 = 1;
             v15 = v_fmul32x4(v15, (uint128_t)v22->f0x4_64);

@@ -28,8 +28,8 @@ void sub_14478acb0(uint32_t a1, struct s_14478acb0_1 *a2, struct s_14478acb0_2 *
     }
     v2 = a1;
     v3 = a4->f0xf_8;
-    v4 = a4->f0x8_32;
     v5 = (v2 << 2) + (v2 << 4);
+    v4 = a4->f0x8_32;
     for (;;) {
         v6 = a2->f0x0_32;
         if ((v6 == 0 || v6 == v3) && (a2->f0x4_32 == 0 || a2->f0x8_32 == v4)) break;

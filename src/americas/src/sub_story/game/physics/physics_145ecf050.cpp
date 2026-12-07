@@ -5,8 +5,8 @@
 
 void class_146396e20::vf5(uint64_t a2, uint64_t a3, uint64_t a4)
 {
-    if (this->f0x8_64 != a4) {
-        if (((a4 != 0) | (a2 == 0)) != 0) {
+    if (__builtin_expect(!!(this->f0x8_64 != a4), 0)) {
+        if (__builtin_expect(!!(((a4 != 0) | (a2 == 0)) != 0), 0)) {
             return;
         }
     }

@@ -12,7 +12,7 @@ int8_t class_1466e1998::vf1()
     v3 = v_fmuladd32x4(v_shuffle64x2(v2, v2, 1, 3), 0x4200000042000000, v1);
     if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v3 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7) == 0) {
         v4 = movemask32x4(v_fcmp_oeq32x4(v3, u128(0x4880000046a8c000, 0x4880000048800000)));
-        if ((~(uint8_t)v4 & 7) != 0) {
+        if (__builtin_expect(!!((~(uint8_t)v4 & 7) != 0), 1)) {
             v5 = this->f0x70_32;
             return (~v_fcmp_olt32x4(v_shuffle32x4(v5, v5, 0, 0, 0, 0) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000)) & u128(0x8000000080000000, 0x8000000080000000)) == 0;
         }

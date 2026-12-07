@@ -79,7 +79,7 @@ L_b10:
         v26 = v21 + (uint64_t)v25 * 272;
         v27 = *(uint128_t *)v26;
         v28 = movemask8x16(v_eq8x16(v27, v_shuffle8x16(v23, v23, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v28 != 0) {
+        if (__builtin_expect(!!(v28 != 0), 0)) {
             v29 = v26 + 16;
             v30 = (uint16_t)v28;
             do {

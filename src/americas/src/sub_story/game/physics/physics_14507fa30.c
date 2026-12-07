@@ -100,7 +100,7 @@ void sub_14507fc20(struct s_14507ff90_0 *a1, void *a2, struct s_14438eb90_1 *a3,
     v3 = a8;
     v4 = ((uint64_t)a2 & 0xffffffffffffff00) | a7;
     v5 = v_fsub32x4(*(uint128_t *)v1, *(uint128_u *)a4);
-    if (as_f32(a9) > 0.001f) {
+    if (__builtin_expect(!!(as_f32(a9) > 0.001f), 0)) {
         local_110 = (uint64_t)a4;
         local_e8 = 0x3f80000000000000;
         sub_14438eb90(&local_d8, a3, &local_e8);
@@ -111,7 +111,7 @@ void sub_14507fc20(struct s_14507ff90_0 *a1, void *a2, struct s_14438eb90_1 *a3,
             v8 = (struct s_14507fc20_32 *)a6;
             v9 = (struct s_14507fc20_33 *)v8->f0x0_64;
             v10 = v8->f0x8_32;
-            if (v10 == (uint32_t)sub_144e05fa0(v9->f0x8_64)) {
+            if (__builtin_expect(!!(v10 == (uint32_t)sub_144e05fa0(v9->f0x8_64)), 0)) {
                 v11 = 0;
             } else {
                 v12 = VCALL(v9, 30)(v9, v10);
@@ -154,7 +154,7 @@ void sub_14507fc20(struct s_14507ff90_0 *a1, void *a2, struct s_14438eb90_1 *a3,
     }
     v32 = *(ptr_u *)&g_14ab7ef10;
     v33 = (uint64_t)v32->vt->vf6;
-    if (v33 != (uint64_t)class_1463d1380__vf6) {
+    if (__builtin_expect(!!(v33 != (uint64_t)class_1463d1380__vf6), 0)) {
         if (!(as_f32(((uint32_t (*)(FD_ANYARGS))((fn_t)v33))(v32)) >= 0.0f)) {
             return;
         }
@@ -188,8 +188,8 @@ void sub_14507ff90(struct s_14507ff90_0 *a1, uint8_t a2, uint32_t a3, void *a4, 
     v2 = *(uint128_t *)a6;
     sub_145080140(a4, &local_78, a2, a3, 0);
     v3 = local_78;
-    if (as_f32((uint32_t)v3) > 0.001f) {
-        if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff))) & 7) == 0 || (v4 = v_shuffle32x4(v_fmul32x4(v1, v1), 0, 0, 1, 2, 7), v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7)), !(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7))) > 9.999999e-9f))) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v3) > 0.001f), 0)) {
+        if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff))) & 7) == 0 || (v4 = v_shuffle32x4(v_fmul32x4(v1, v1), 0, 0, 1, 2, 7), v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7)), !(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7))) > 9.999999e-9f))), 0)) {
             v6 = 0;
             v3 = 0;
         } else {

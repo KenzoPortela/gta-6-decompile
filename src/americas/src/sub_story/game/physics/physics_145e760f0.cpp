@@ -16,7 +16,7 @@ void class_14668a5a0::vf2(uint8_t a2)
         return;
     }
     this->f0x15_8 = (v1 & 0xbf) | (a2 << 6);
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v2 = (struct s_145e760f0_32 *)this->f0x8_64;
         if (v2 != NULL) {
             ((fn_t)v2->f0x50_64)(((uint64_t)v2 + 15) & 0xfffffffffffffff0);

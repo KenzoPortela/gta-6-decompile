@@ -87,8 +87,8 @@ void sub_1453f1c70(void)
             *(uint32_u *)(v23 + 64) = (uint32_t)-(int32_t)(1.1754944e-38f <= v21) & as_u32(f32_fma(f32_fma(-0.5f, v22 * v22 * v21, 0.5f), v22, v22) * v21);
             v24 = *(uint128_t *)v17;
             v25 = (uint64_t)local_318 + ((v14 + 2) << 4) + 272;
-            *(uint128_t *)v25 = v12;
             v26 = *(uint128_t *)v25;
+            *(uint128_t *)v25 = v12;
             v27 = (uint64_t)local_318 + ((v14 + 3) << 4) + 272;
             *(uint128_t *)v27 = v13;
             v28 = v_fsub32x4(v24, v10);

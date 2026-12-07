@@ -25,7 +25,7 @@ void sub_1401f4430(struct s_1401f4430_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
 
     v1 = a5;
     v2 = *(ptr_u *)(sub_1450b8210(0) + 40);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = (struct s_1401f4430_34 *)v2->f0x8_64;
         if ((uint16_t)(v3->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             *(uint16_u *)&local_38[4] = v2->f0x16_16;

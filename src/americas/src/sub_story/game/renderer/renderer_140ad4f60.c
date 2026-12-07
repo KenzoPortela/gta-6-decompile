@@ -48,7 +48,7 @@ void sub_140ad4fe0(uint32_t a1)
     v3 = v2 * 48;
     v4 = v1 + v3;
     v5 = *(uint8_t *)(v4 + 24);
-    if (v5 != 1) {
+    if (__builtin_expect(!!(v5 != 1), 0)) {
         if (v5 == 0) {
             sub_144d9dab0(&g_1476b8e50); return;
         }

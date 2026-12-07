@@ -10,7 +10,7 @@ uint64_t class_1465f5c80__vf4(struct class_1465f5c80 *self, uint128_t a2)
     void *v4;
 
     v1 = self->f0x188_32;
-    if (v1 < 0 || *(uint64_u *)((void *)self + ((int64_t)v1 << 3) + 32) != 0) {
+    if (__builtin_expect(!!(v1 < 0 || *(uint64_u *)((void *)self + ((int64_t)v1 << 3) + 32) != 0), 1)) {
         v2 = v1;
     } else {
         v3 = self->vt->vf12(self);

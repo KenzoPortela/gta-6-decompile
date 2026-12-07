@@ -13,7 +13,7 @@ void sub_144ed37c0(struct s_144ed37c0_0 *a1)
         v1->f0x60_32 = v1->f0x60_32 - 1;
         v2 = (void *)a1->f0x30_64;
         v3 = (void *)a1->f0x38_64;
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             v4 = v3 + 48;
         } else {
             v4 = (void *)v1 + 72;

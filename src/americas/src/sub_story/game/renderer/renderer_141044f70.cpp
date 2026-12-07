@@ -13,7 +13,7 @@ void class_146679130::vf2(struct s_140014c20_0 *a2)
     struct s_141044f70_33 *v7;
 
     v1 = a2->f0x8_32;
-    if (v1 != 0x10004) {
+    if (__builtin_expect(!!(v1 != 0x10004), 0)) {
         v2 = v1 + 0xff000000;
         if (v2 <= 4) {
             switch ((uint64_t)v2) {
@@ -49,7 +49,7 @@ void class_146679130::vf2(struct s_140014c20_0 *a2)
     v6 = (struct s_141044f70_32 *)this->f0x8_64;
     v7 = (struct s_141044f70_33 *)v6->f0x28_64;
     v8 = v7->f0x18_8;
-    if ((v4 & 2) != 0) {
+    if (__builtin_expect(!!((v4 & 2) != 0), 0)) {
         v7->f0x18_8 = v8 & 0xfd;
     }
     v9 = (v4 & 8) == 0 ? (uint32_t)((v4 >> 2) & 1) : 2;

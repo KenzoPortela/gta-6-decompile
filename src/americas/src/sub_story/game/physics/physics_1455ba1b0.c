@@ -6,9 +6,9 @@ int32_t sub_1455ba1b0(uint32_t a1, uint32_t a2)
 {
     bool v1;
 
-    if ((int32_t)a1 <= 511) {
-        if (a1 > 64) {
-            if (a1 == 128) {
+    if (__builtin_expect(!!((int32_t)a1 <= 511), 0)) {
+        if (__builtin_expect(!!(a1 > 64), 1)) {
+            if (__builtin_expect(!!(a1 == 128), 1)) {
                 v1 = *(uint8_t *)&g_148011f84 == 0;
                 return ((v1 ? (uint32_t)0 : 0xaff0) & a2) != 0;
             }
@@ -39,8 +39,8 @@ int32_t sub_1455ba1b0(uint32_t a1, uint32_t a2)
             __unreachable();
         }
     }
-    if ((int32_t)a1 >= 131072) {
-        if ((int32_t)a1 <= 524287) {
+    if (__builtin_expect(!!((int32_t)a1 >= 131072), 1)) {
+        if (__builtin_expect(!!((int32_t)a1 <= 524287), 1)) {
             if (a1 == 0x20000 || a1 == 0x40000) {
                 return 1;
             }
@@ -56,7 +56,7 @@ int32_t sub_1455ba1b0(uint32_t a1, uint32_t a2)
             v1 = *(uint8_t *)&g_148011f94 == 0;
             return ((v1 ? (uint32_t)0 : 0xd1ff) & a2) != 0;
         }
-        if (a1 == 0x4000) {
+        if (__builtin_expect(!!(a1 == 0x4000), 1)) {
             v1 = *(uint8_t *)&g_148011f8c == 0;
             return ((v1 ? (uint32_t)0 : 0xd80f) & a2) != 0;
         }
@@ -73,7 +73,7 @@ int32_t sub_1455ba1b0(uint32_t a1, uint32_t a2)
         v1 = *(uint8_t *)&g_148011f90 == 0;
         return ((v1 ? (uint32_t)0 : 0xfff3) & a2) != 0;
     }
-    if (a1 == 512) {
+    if (__builtin_expect(!!(a1 == 512), 1)) {
         v1 = *(uint8_t *)&g_148011f80 == 0;
         return ((v1 ? (uint32_t)0 : 0xaff0) & a2) != 0;
     }

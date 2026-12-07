@@ -78,11 +78,11 @@ int32_t sub_141b351d0(uint32_t a1, struct s_141b351d0_1 *a2)
     }
     v3 = atomic_cas8((uint64_t)&v2->f0xcd_8, 5, 6);
     v4 = v3 == 5;
-    if ((uint8_t)((uint8_t)(v4 ? 5 : (uint64_t)v3) - 5) > 1) {
+    if (__builtin_expect(!!((uint8_t)((uint8_t)(v4 ? 5 : (uint64_t)v3) - 5) > 1), 0)) {
         v5 = 21;
     } else {
         v6 = v2->f0x18_32;
-        if (v2->f0xfc_32 == 17 && v6 == 0) {
+        if (__builtin_expect(!!(v2->f0xfc_32 == 17 && v6 == 0), 1)) {
             v7 = v2->f0xb68_32;
             a2->f0xb40_32 = v7;
             if (v7 != 0) {

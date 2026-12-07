@@ -42,7 +42,7 @@ void sub_145b13510(void)
             v4->vt->vf1(v4, &local_30, &local_1c, v6, v5);
             v7 = local_30;
             v8 = local_28;
-            if (v7 == 0 || local_1c == 0) {
+            if (__builtin_expect(!!(v7 == 0 || local_1c == 0), 0)) {
                 if (v8 != 0) {
                     sub_144d9c130(v8);
                     v7 = local_30;

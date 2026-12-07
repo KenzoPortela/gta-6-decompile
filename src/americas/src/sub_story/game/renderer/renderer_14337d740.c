@@ -12,8 +12,8 @@ void sub_14337d740(void *a1)
 
     v1 = *(uint32_u *)&g_14aaeb7d4;
     if (v1 != *(uint32_u *)&g_14aaeb7d0) {
-        v2 = (uint64_t)v1 << 7;
         *(uint32_u *)&g_14aaeb7d4 = v1 + 1;
+        v2 = (uint64_t)v1 << 7;
         v3 = *(v256_u *)a1;
         v4 = *(v256_u *)(a1 + 32);
         v5 = *(v256_u *)(a1 + 64);

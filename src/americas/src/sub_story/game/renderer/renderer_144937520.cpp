@@ -443,7 +443,7 @@ void sub_1449382a0(struct class_146697800 *a1, struct class_1466998a0 *a2, uint6
     sub_14536b740(((struct s_1400e24b0_32 *)(*(uint64_u *)local_100)), *(uint64_u *)&local_100[8], ((struct s_14029a420_1 *)(local_188)));
     v21 = *(uint128_t *)&local_188[32];
     v22 = v21 ^ u128(0x8000000080000000, 0x8000000080000000);
-    if (v7 == (uint32_t)sub_144e05fa0(((struct class_146699e40 *)(v6->f0x8_64)))) {
+    if (__builtin_expect(!!(v7 == (uint32_t)sub_144e05fa0(((struct class_146699e40 *)(v6->f0x8_64)))), 0)) {
         v23 = u128(0x3f80000000000000, 0x0);
     } else {
         v24 = v6->vt->vf30(v6, v7);
@@ -474,14 +474,14 @@ void sub_1449382a0(struct class_146697800 *a1, struct class_1466998a0 *a2, uint6
     local_d8 = v29;
     local_c8 = v31;
     sub_144938120(local_98, &local_c8, &local_d8, &local_148, ((uint64_t)(&local_138)), ((uint64_t)(local_128)), ((uint64_t)(&local_118)), ((uint64_t)(local_188)));
-    v33 = (struct s_1449382a0_39 *)a1->f0xf40_64;
     local_e8 = *(uint128_t *)local_198;
+    v33 = (struct s_1449382a0_39 *)a1->f0xf40_64;
     sub_1449387a0(&local_b8, local_188, &local_e8);
     v34 = (struct s_1449382a0_40 *)local_190;
     *(uint128_t *)(((char *)((void *)v33)) + 256) = local_b8;
     *(uint128_t *)(((char *)((void *)v33)) + 272) = local_b8;
-    v33->f0x128_32 = 0;
     v35 = (struct s_1449382a0_39 *)a1->f0xf40_64;
+    v33->f0x128_32 = 0;
     v36 = v34->f0x6bc_f32;
     v37 = v35->f0x128_f32;
     if (v37 >= 0.0f) {

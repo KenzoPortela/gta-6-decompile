@@ -17,7 +17,7 @@ void sub_141aa4380(uint64_t a1, struct s_141aa4380_1 *a2, struct s_141aa4380_2 *
     struct s_141aa4380_32 *v2;
 
     v1 = (struct s_141aa4380_33 *)a6;
-    if (a2->f0xb8_8 != 0) {
+    if (__builtin_expect(!!(a2->f0xb8_8 != 0), 0)) {
         return;
     }
     v2 = (struct s_141aa4380_32 *)a3->f0x10_64;

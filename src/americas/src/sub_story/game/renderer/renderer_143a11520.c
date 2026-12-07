@@ -18,8 +18,8 @@ void sub_143a11520(void *a1, float a2)
     }
     v2 = *(ptr_u *)&g_14ab83ed0;
     v3 = a2 * a2;
-    v4 = (v1 >> 5) & 0xffffffff;
     v5 = *(ptr_u *)&g_14ab83ed8;
+    v4 = (v1 >> 5) & 0xffffffff;
     v6 = 0;
     do {
         v7 = v5 + (v6 << 2);

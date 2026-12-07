@@ -13,7 +13,7 @@ uint64_t sub_144059890(uint32_t a1)
 
 uint64_t sub_1440598a0(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_1440598a0_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;
@@ -49,7 +49,7 @@ uint64_t sub_144059910(uint32_t a1)
 
 uint64_t sub_144059920(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_144059920_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

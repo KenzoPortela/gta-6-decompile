@@ -8,7 +8,7 @@ void sub_14337c590(int32_t a1)
 
     v1 = a1 < 365 ? a1 : 365;
     v2 = v1 > 1 ? v1 : 1;
-    if (*(uint32_u *)&g_146b16394 != (uint32_t)v2) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_146b16394 != (uint32_t)v2), 0)) {
         *(uint32_u *)&g_146b16394 = v2;
         *(uint8_t *)&g_148617fe0 = 0;
     }

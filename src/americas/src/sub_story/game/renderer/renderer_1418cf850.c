@@ -17,7 +17,7 @@ int32_t sub_1418cf870(uint8_t a1, struct s_1418cf870_1 *a2, struct s_1418cf870_2
     if (*(uint8_t *)&g_1499f760b != 1) {
         return 0;
     }
-    if (((a2 == NULL) | (a1 != 3)) == 0) {
+    if (__builtin_expect(!!(((a2 == NULL) | (a1 != 3)) == 0), 0)) {
         if (a3 == NULL || a2->f0x30_8 != 3) {
             return 0;
         }

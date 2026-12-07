@@ -45,7 +45,7 @@ int8_t sub_1447d5860(void *a1, void *a2, struct s_1447d5860_2 *a3, float a4, uin
         v28 = rcpps(v27);
         v29 = v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v28, v27, u128(0xbf800000bf800000, 0xbf800000bf800000))), v28, v28), v_fadd32x4(v_fmuladd32x4(v23, v_shuffle32x4(v25, v25, 1, 2, 4, 7), v_fneg32x4(v_fmul32x4(v_shuffle32x4(v25, v25, 2, 0, 5, 7), v22))), v_fmuladd32x4(v_fneg32x4(v25), v11, v_fneg32x4(v13))));
     } else {
-        if (as_f32((uint32_t)v18) > 0.0f) {
+        if (__builtin_expect(!!(as_f32((uint32_t)v18) > 0.0f), 1)) {
             v30 = 0x3f80000000000000;
         } else {
             v30 = u128(0x8000000080000000, 0xbf80000080000000);

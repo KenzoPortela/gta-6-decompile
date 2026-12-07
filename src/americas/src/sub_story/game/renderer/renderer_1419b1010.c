@@ -34,7 +34,7 @@ void sub_1419b1010(struct s_1419b1010_0 *a1)
         v11 = (uint8_t)v9 & 0x7f;
         for (;;) {
             v12 = a1->f0x10_32;
-            if (v12 == 0) {
+            if (__builtin_expect(!!(v12 == 0), 0)) {
                 v13 = 0;
             } else {
                 v14 = (void *)a1->f0x18_64;
@@ -44,7 +44,7 @@ void sub_1419b1010(struct s_1419b1010_0 *a1)
                     v17 = v14 + (uint64_t)v16 * 272;
                     v18 = *(uint128_t *)v17;
                     v19 = movemask8x16(v_eq8x16(v18, v_shuffle8x16((uint128_t)v11, (uint128_t)v11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                    if (v19 != 0) {
+                    if (__builtin_expect(!!(v19 != 0), 0)) {
                         v20 = v17 + 16;
                         v21 = (uint16_t)v19;
                         for (;;) {
@@ -67,7 +67,7 @@ void sub_1419b1010(struct s_1419b1010_0 *a1)
                     v26 = (v16 << 4) | v25;
                     v27 = (void *)a1->f0x18_64;
                     v28 = a1->f0x10_32 << 4;
-                    if (v26 == v28) {
+                    if (__builtin_expect(!!(v26 == v28), 0)) {
                         v29 = v26;
                     } else {
                         v29 = v26;
@@ -117,7 +117,7 @@ uint64_t sub_1419b1270(uint64_t a1, void *a2, uint32_t a3, uint32_t a4)
     void *v6, *v9, *v17, *v19, *v24, *v27;
     uint64_t v16, v32;
 
-    if ((uint32_t)a1 == 0) {
+    if (__builtin_expect(!!((uint32_t)a1 == 0), 0)) {
         v1 = (uint32_t)a1 << 4;
     } else {
         v2 = a1 - 1;
@@ -190,7 +190,7 @@ L_b15:
                     v29 = ctz32(v28);
                     if (*(uint32_u *)(v27 + (v29 << 4)) != a4) goto continue_1419b13bd;
                     v30 = v29 | (v23 << 4);
-                    if (v30 == -1) {
+                    if (__builtin_expect(!!(v30 == -1), 1)) {
                         v31 = v18 << 4;
                         v32 = (uint64_t)(v31 >> 4) * 272 + (uint8_t)(v31 << 4);
                         if (v32 != (uint64_t)(v18 & 0xfffffff) * 272) {

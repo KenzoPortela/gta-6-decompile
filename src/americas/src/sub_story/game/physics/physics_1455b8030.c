@@ -21,7 +21,7 @@ int32_t sub_1455b8030(struct s_1455b8030_0 *a1)
         v6 = 0xffffffff;
         for (;;) {
             v7 = *(float_u *)(v2 + 4);
-            if (!(v3 > v7)) {
+            if (__builtin_expect(!!(!(v3 > v7)), 0)) {
                 if (v7 != v3) goto continue_b6;
                 v8 = *(float_u *)v2;
                 if (!(v4 > v8)) goto continue_b6;

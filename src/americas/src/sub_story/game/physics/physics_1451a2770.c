@@ -13,7 +13,7 @@ void sub_1451a2770(int32_t a1, void *a2, void *a3, uint32_t a4)
     } else {
         v1 = a1 > (int32_t)a4;
     }
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = *(ptr_u *)(a2 + ((uint64_t)a4 << 3));
         if (v2 != NULL) {
             v3 = *(v256_u *)(v2 + 16);

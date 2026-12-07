@@ -15,7 +15,12 @@ void sub_144890c40(struct class_1466854c0 *a1, struct s_144890c40_1 *a2)
         ((fn_t)v1)((void *)a1 + 624);
     }
     v2 = a2->f0x0_64;
-    if (v2 == 0) {
+    if (!(v2 == 0)) {
+        ((fn_t)a2->f0x10_64)((void *)a1 + 624, v2);
+        a1->f0x2c0_64 = a2->f0x8_64;
+        a1->f0x2d0_64 = a2->f0x18_64;
+        a1->f0x2c8_64 = a2->f0x10_64;
+    } else {
         v3 = a2->f0x8_64;
         if (v3 == 0) {
             *(uint128_t *)&a1->f0x2c0_64 = 0;
@@ -25,11 +30,6 @@ void sub_144890c40(struct class_1466854c0 *a1, struct s_144890c40_1 *a2)
             a1->f0x2c8_64 = (uint64_t)sub_145220e00;
         }
         a1->f0x2d0_64 = 0;
-    } else {
-        ((fn_t)a2->f0x10_64)((void *)a1 + 624, v2);
-        a1->f0x2c0_64 = a2->f0x8_64;
-        a1->f0x2c8_64 = a2->f0x10_64;
-        a1->f0x2d0_64 = a2->f0x18_64;
     }
     return;
 }

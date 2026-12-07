@@ -8,7 +8,7 @@ int8_t sub_1430c0110(struct s_1430c0110_0 *a1, struct s_1430c0110_1 *a2)
     struct s_1430c0110_1 *v1;
 
     v1 = (struct s_1430c0110_1 *)a1->f0x8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (!(a2->f0x28_f32 > v1->f0x28_f32)) {
             return 0;
         }

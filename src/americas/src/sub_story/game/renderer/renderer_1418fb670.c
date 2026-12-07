@@ -11,7 +11,7 @@ int8_t sub_1418fb670(struct s_1418fb670_0 *a1, struct s_1418fb670_1 *a2)
     uint8_t v1;
     uint64_t v2;
 
-    if ((uint8_t)sub_144ead9e0(*(uint32_u *)(a2->f0x20_64 + 612)) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144ead9e0(*(uint32_u *)(a2->f0x20_64 + 612)) == 0), 0)) {
         v1 = 0;
     } else {
         v2 = sub_1418fb6c0(a1->f0x14_32, a2);

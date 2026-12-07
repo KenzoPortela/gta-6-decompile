@@ -12,7 +12,7 @@ void sub_145450a30(void *a1, void *a2)
     v2 = *(uint32_u *)a2;
     v3 = (void *)&g_14651e5d0;
     do {
-        if ((v2 >> ((uint32_t)v1 & 0x1f)) & 1) {
+        if (__builtin_expect(!!((v2 >> ((uint32_t)v1 & 0x1f)) & 1), 0)) {
             v4 = *(uint32_u *)v3;
             v5 = (uint64_t)a1 + ((uint64_t)(v4 >> 5) << 2) + 532;
             *(uint32_u *)v5 = *(uint32_u *)v5 | ((uint32_t)1 << ((uint8_t)v4 & 0x1f));

@@ -5,13 +5,13 @@
 
 void *sub_1453f0c50(struct s_1453f0c50_0 *a1, uint32_t a2, void *a3)
 {
-    uint32_t v1, v2;
+    int32_t v1, v2;
     uint64_t v3, v4, v5;
 
     v1 = a2 & 0x1f;
     if (v1 != 12) {
         v2 = v1 - 1;
-        if (v2 > 13) {
+        if (__builtin_expect(!!(v2 > 13), 0)) {
             v3 = a1->f0x298_64 + 208;
         } else {
             switch ((uint64_t)v2) {

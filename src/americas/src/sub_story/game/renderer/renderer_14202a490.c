@@ -7,7 +7,7 @@
 
 int32_t sub_14202a490(void)
 {
-    if (*(uint32_u *)(*(uint64_u *)&g_14a943ce0 + 16) != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)(*(uint64_u *)&g_14a943ce0 + 16) != 0), 0)) {
         return sub_144db7770(*(uint32_u *)&g_148766384);
     }
     return 0;

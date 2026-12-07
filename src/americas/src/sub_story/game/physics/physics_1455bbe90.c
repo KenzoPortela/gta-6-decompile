@@ -9,7 +9,7 @@ void sub_1455bbe90(uint8_t a1, uint8_t a2)
     uint64_t v1, v2, v3, v4, v6, v8, v10, v11, v12;
     uint16_t v5, v7, v9, v13;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = 330;
         do {
             *(uint64_u *)(g_1484c57a6 + v1) = 0;
@@ -17,7 +17,7 @@ void sub_1455bbe90(uint8_t a1, uint8_t a2)
             v1 = v1 + 336;
         } while (v1 != 0x6f8a);
     } else {
-        if (a1 == 0) {
+        if (__builtin_expect(!!(a1 == 0), 1)) {
             v2 = 332;
             for (;;) {
                 v3 = v2 + (uint64_t)g_1484c57be;

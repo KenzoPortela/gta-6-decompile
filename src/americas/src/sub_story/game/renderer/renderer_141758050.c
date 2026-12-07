@@ -20,7 +20,7 @@ int8_t sub_141758050(struct s_141758050_0 *a1, void *a2, void *a3)
         a1->f0x140_32 = 1;
         v2 = 0;
     } else {
-        if (v1 > 8) {
+        if (__builtin_expect(!!(v1 > 8), 0)) {
             local_28 = VCALL(a2, 3)(a2);
             local_30 = 8;
             local_38 = 0x397f020e;
@@ -33,15 +33,15 @@ int8_t sub_141758050(struct s_141758050_0 *a1, void *a2, void *a3)
         v2 = v1 - 1;
     }
     v6 = v2;
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 1)) {
         sub_141758140((void *)a1 + v6 * 24 + 128, a2);
         return 1;
     }
     v7 = (void *)a1 + (v6 << 4);
-    if (*(uint64_u *)v7 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)v7 == 0), 0)) {
         v8 = (void *)VCALL(a3, 2)(a3);
         *(ptr_u *)v7 = v8;
-        if (v8 == NULL) {
+        if (__builtin_expect(!!(v8 == NULL), 0)) {
             local_28 = VCALL(a2, 3)(a2);
             local_30 = 8;
             local_38 = 0x1d887a7c;

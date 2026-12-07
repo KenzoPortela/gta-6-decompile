@@ -13,7 +13,7 @@ int16_t sub_141806590(void *a1)
     v1 = *(uint64_u *)*(uint64_u *)a1;
     v2 = *(uint64_u *)&g_14abce178;
     local_8 = v1;
-    if (((v2 + 0x1fffff >= v1) & (v2 <= v1)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= v1) & (v2 <= v1)) == 1), 0)) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)&local_8 - v3;
         if (((v4 > 0xffffff) | ((uint64_t)&local_8 < v3)) == 0) {
@@ -31,8 +31,8 @@ int16_t sub_141806610(struct s_141806610_0 *a1)
     uint16_t v4, v5, v6;
     bool v7;
 
-    v1 = a1->f0x28_32;
     v2 = *(ptr_u *)&g_14aad4518;
+    v1 = a1->f0x28_32;
     for (;;) {
         v3 = v2 + (v1 << 1);
         v4 = *(uint16_u *)v3;

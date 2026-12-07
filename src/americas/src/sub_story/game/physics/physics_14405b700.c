@@ -6,7 +6,7 @@
 
 void *sub_14405b700(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_14405b700_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;
@@ -34,7 +34,7 @@ void *sub_14405b700(uint32_t a1)
 
 uint64_t sub_14405b770(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_14405b770_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

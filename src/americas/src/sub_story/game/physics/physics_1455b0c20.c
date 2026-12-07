@@ -26,7 +26,7 @@ int32_t sub_1455b0c20(struct s_1455b0c20_0 *a1)
             v8 = v_shuffle64x2(v7, v7, 1, 2);
             v9 = (((uint8_t)((uint32_t)v_fcmp_oeq32x4(v8, v5) & (uint32_t)v_fcmp_olt32x4(v7, v1)) | (as_f32((uint32_t)v5) > as_f32((uint32_t)v8))) & 1) == 0;
             v4 = v9 ? v4 : (uint32_t)v6;
-            if (!v9) {
+            if (__builtin_expect(!!(!v9), 0)) {
                 v1 = v7;
                 v5 = v8;
             }

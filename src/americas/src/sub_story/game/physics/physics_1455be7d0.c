@@ -11,7 +11,7 @@ int8_t sub_1455be7d0(struct s_1455be7d0_0 *a1, struct s_1455be7d0_1 *a2, struct 
     uint32_t v3;
 
     v1 = a5;
-    if (a3 == NULL || (a2->f0xf0_8 & 1) == 0) {
+    if (__builtin_expect(!!(a3 == NULL || (a2->f0xf0_8 & 1) == 0), 1)) {
         if (a3 == NULL) {
             return 0;
         }
@@ -32,7 +32,7 @@ int8_t sub_1455be7d0(struct s_1455be7d0_0 *a1, struct s_1455be7d0_1 *a2, struct 
     if (v2 != 3) {
         return 0;
     }
-    if (a1->f0x300_64 == (uint64_t)a3) {
+    if (__builtin_expect(!!(a1->f0x300_64 == (uint64_t)a3), 0)) {
         a1->f0x38d_8 = 1;
     } else if (v1 == 0) {
         if (a2->f0xe0_8 == 3) {

@@ -26,7 +26,7 @@ int8_t sub_1404b2280(struct s_1404b2280_0 *a1)
     struct s_1404b2280_34 *v8;
 
     v1 = a1->f0x30_8;
-    if (v1 != 4) {
+    if (__builtin_expect(!!(v1 != 4), 1)) {
         v2 = v1;
     } else {
         v3 = (struct s_1404b2280_32 *)sub_144ecb080(a1);
@@ -57,14 +57,14 @@ int8_t sub_1404b2280(struct s_1404b2280_0 *a1)
             v5 = NULL;
         }
         v3 = (struct s_1404b2280_32 *)sub_1404b2380(a1, v5);
-        if ((uint8_t)(uint64_t)v3 != 0) {
+        if (__builtin_expect(!!((uint8_t)(uint64_t)v3 != 0), 0)) {
             return 3;
         }
         v2 = a1->f0x30_8;
     }
-    if (v2 == 2) {
+    if (__builtin_expect(!!(v2 == 2), 0)) {
         v3 = (struct s_1404b2280_32 *)sub_1404b24c0(a1->f0x9c_32);
-        if (v3->f0x0_8 != 0) {
+        if (__builtin_expect(!!(v3->f0x0_8 != 0), 0)) {
             return 3;
         }
     }
@@ -99,15 +99,15 @@ int8_t sub_1404b23c0(struct s_1404b23c0_0 *a1)
     uint8_t local_20[16];
 
     VCALL(a1, 15)(a1, local_20);
-    if (*(uint32_u *)local_20 != 0 || *(uint32_u *)&local_20[4] != 0 || *(uint32_u *)&local_20[8] != 0 || *(uint32_u *)&local_20[12] != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)local_20 != 0 || *(uint32_u *)&local_20[4] != 0 || *(uint32_u *)&local_20[8] != 0 || *(uint32_u *)&local_20[12] != 0), 1)) {
         v1 = (struct s_1404b23c0_32 *)a1->f0x20_64;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             v2 = 0;
         } else {
             v2 = v1->f0x60_64;
         }
         v3 = sub_1404b2430(v2);
-        if ((uint8_t)v3 != 0) {
+        if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
             v4 = (v3 & 0xffffffffffffff00) | 1;
         } else {
             v4 = sub_144e8f2f0(a1, &g_1476d4770);
@@ -137,7 +137,7 @@ int8_t sub_1404b2430(uint64_t a1)
         v7 = v2 + (uint64_t)v6 * 272;
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_eq8x16(v8, v_shuffle8x16(v4, v4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             v10 = v7 + 16;
             v11 = (uint16_t)v9;
             do {

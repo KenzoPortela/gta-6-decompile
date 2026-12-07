@@ -74,7 +74,7 @@ int32_t class_1463feeb0::vf5(struct s_14001cf20_0 *a2)
 struct s_141761750_0 *sub_141761750(struct s_141761750_0 *a1, struct class_1463feeb0 *a2)
 {
     *(uint128_t *)a1 = *(uint128_t *)(((char *)((void *)a2)) + 16);
-    a1->f0x10_32 = a2->f0x20_32;
     a1->f0x14_64 = 0;
+    a1->f0x10_32 = a2->f0x20_32;
     return a1;
 }

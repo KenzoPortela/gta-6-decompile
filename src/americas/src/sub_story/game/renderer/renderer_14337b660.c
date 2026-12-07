@@ -76,7 +76,7 @@ void sub_14337b750(void *a1)
     }
     v1 = *(uint32_u *)a1;
     v2 = (struct s_14337b750_32 *)sub_14337b680(v1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return;
     }
     *(ptr_u *)&g_148617b58 = v2;

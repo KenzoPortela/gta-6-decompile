@@ -26,8 +26,8 @@ void class_14667b360::vf19(struct s_1400095e0_32 *a2, uint64_t a3, uint32_t a4)
         v6 = (uint64_t)v3 << 4;
         do {
             v5 = v5 + 1;
-            v7 = this->f0x78_64 + v4;
             v8 = a2->f0x8_64 + v6;
+            v7 = this->f0x78_64 + v4;
             v9 = *(uint32_u *)v8;
             v10 = *(uint32_u *)(v8 + 4);
             v11 = *(uint32_u *)(v8 + 8);

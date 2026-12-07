@@ -24,7 +24,7 @@ void sub_144ec70e0(struct s_144ec70e0_0 *a1, uint128_t a2)
         return;
     }
     v3 = (struct s_144ec70e0_33 *)a1->f0x8_64;
-    if ((int32_t)v3->f0x64_32 >= 1) {
+    if (__builtin_expect(!!((int32_t)v3->f0x64_32 >= 1), 1)) {
         v4 = 0;
         for (;;) {
             v5 = (void *)v1 + v4 * 112;

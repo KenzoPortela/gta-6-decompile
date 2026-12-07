@@ -11,7 +11,7 @@ void sub_1447cdae0(struct s_1447cdae0_0 *a1, void *a2, void *a3)
     a1->f0x14_f32 = *(float_u *)a2 + *(float_u *)a3;
     v1 = *(uint128_t *)a2;
     v2 = v_fcmp_ole32x4(0, v1);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         a1->f0x2c_32 = 0x3d23d70a;
     } else {
         v3 = (void *)a1 + 32;

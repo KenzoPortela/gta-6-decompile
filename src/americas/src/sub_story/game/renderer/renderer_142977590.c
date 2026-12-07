@@ -6,8 +6,8 @@ int8_t sub_142977590(void *a1, void *a2, void *a3, float a4)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11;
 
-    v1 = *(uint128_t *)a1;
     v2 = *(uint128_t *)a3;
+    v1 = *(uint128_t *)a1;
     v3 = v_fsub32x4(*(uint128_t *)a2, v1);
     v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
     v5 = v_shuffle32x4(v_fmul32x4(v3, v_fsub32x4(v2, v1)), 0, 0, 1, 2, 7);
@@ -42,8 +42,8 @@ int32_t sub_142977660(uint32_t a1, void *a2, void *a3, uint128_t a4)
         v1 = (rdi & 0xffffffffffffff00) | 1;
         do {
             v7 = *(uint128_t *)(a2 + ((uint64_t)v4 << 4));
-            local_88 = *(uint128_t *)v5;
             local_78 = v7;
+            local_88 = *(uint128_t *)v5;
             local_98 = v2;
             if ((uint8_t)sub_142977590(&local_78, &local_88, &local_98, a4) != 0) {
                 return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);

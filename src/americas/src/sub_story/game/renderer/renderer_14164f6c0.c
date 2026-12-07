@@ -10,7 +10,7 @@ uint64_t sub_14164f6c0(uint32_t a1, uint32_t a2)
     struct s_14164f6c0_32 *v2;
 
     v1 = a2 & 0x1ffff;
-    if (v1 != 0x1ffff) {
+    if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
         v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((a2 >> 17) & 0x1f) << 3));
         if (v2 != NULL) {
             v3 = v2->f0x30_32;

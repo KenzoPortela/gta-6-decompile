@@ -10,11 +10,11 @@ int8_t sub_1455b7b10(struct s_1455b7b10_0 *a1)
     uint32_t v1, v3;
     struct s_1455b7b10_32 *v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0;
     }
     v1 = a1->f0x8_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return a1->f0x18_32 == 0;
     }
     v2 = *(ptr_u *)&g_14abbe2e8;

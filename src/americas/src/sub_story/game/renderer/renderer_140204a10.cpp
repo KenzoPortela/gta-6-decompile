@@ -89,7 +89,7 @@ void sub_140204b70(struct class_146676580 *a1, struct s_140204b70_1 *a2)
         v2 = atomic_add32((uint64_t)&a2->f0x10_32, 1);
         v1 = (struct s_140204b70_1 *)a1->f0x40_64;
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v1, 0)(v1, 1);

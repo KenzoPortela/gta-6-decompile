@@ -10,7 +10,7 @@ uint64_t sub_1400bd3c0(struct s_1400bd3c0_0 *a1)
     uint8_t v1;
     bool v2, v6;
     uint64_t v3, v7;
-    uint32_t v4, v5;
+    int32_t v4, v5;
 
     if (*(int16_u *)&g_14928d7e8 < 1) {
         return VCALL(a1, 29)(a1);

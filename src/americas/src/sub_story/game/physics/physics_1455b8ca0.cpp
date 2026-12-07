@@ -83,7 +83,7 @@ int8_t class_1463a1580::vf4(struct s_140151410_33 *a2)
             }
         }
     }
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         return 0;
     }
     v18 = v2->f0x178_32;
@@ -99,7 +99,7 @@ int8_t class_1463a1580::vf4(struct s_140151410_33 *a2)
         v24 = ((char *)(v19)) + (uint64_t)v23 * 80;
         v25 = *(uint128_t *)v24;
         v26 = movemask8x16(v_eq8x16(v25, v_shuffle8x16(v21, v21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v26 != 0) {
+        if (__builtin_expect(!!(v26 != 0), 0)) {
             v27 = (uint16_t)v26;
             for (;;) {
                 v28 = ctz32(v27);

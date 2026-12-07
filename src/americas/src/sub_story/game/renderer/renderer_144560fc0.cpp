@@ -69,8 +69,8 @@ uint64_t class_146630d80::vf6(struct s_140196350_32 *a2, uint32_t a3)
         return 0;
     }
     local_40 = 0;
-    v1 = a2->f0x0_32;
     v2 = a2->f0x4_32;
+    v1 = a2->f0x0_32;
     *(uint32_u *)local_48 = v1;
     *(uint32_u *)&local_48[4] = v2;
     if (a3 != 0) {
@@ -138,7 +138,7 @@ uint64_t sub_144561220(struct class_146630d80 *a1, struct s_144561220_1 *a2)
     a2->f0x20_64 = 0;
     v2 = (struct s_144561220_33 *)a2->f0x10_64;
     v3 = v2->f0x14_32;
-    if (v3 == 5) {
+    if (__builtin_expect(!!(v3 == 5), 1)) {
         return sub_1406b9a90(v2);
     }
     if (v3 == 3) {
@@ -165,7 +165,7 @@ uint64_t sub_144561270(struct s_144561270_0 *a1)
     }
     a1->f0x70_32 = 3;
     v3 = a1->f0x8_32;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         return VCALL(a1, 0)(a1, 1);
     }
     return v3;

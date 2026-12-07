@@ -5,7 +5,7 @@
 
 int8_t sub_1455bee50(uint32_t a1)
 {
-    if (((uint8_t)a1 & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)a1 & 1) != 0), 0)) {
         if (((((a1 & 0x7c0000) != 0) | ~*(uint8_t *)&g_148d4229a) & 1) == 0) {
             return (a1 & 0xf800000) == 0;
         }

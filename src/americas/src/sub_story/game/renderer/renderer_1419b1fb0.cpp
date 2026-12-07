@@ -9,7 +9,7 @@ uint64_t class_14632dd90::vf4(struct s_140095400_0 *a2, uint32_t a3)
     uint16_t v3;
     void *v4;
 
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 5))(a2, 4)   == 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a2, 5))(a2, 4)   == 0), 0)) {
         v1 = 0;
     } else {
         v2 = this->f0x8_64;

@@ -23,7 +23,7 @@ int32_t sub_144808220(void *a1, void *a2, float a3, void *a4, uint64_t a5, uint3
         v8 = v_fsub32x4(*(uint128_t *)a2, *(uint128_u *)v2);
         v9 = v_shuffle32x4(v_fmul32x4(v8, v8), 0, 0, 1, 2, 7);
         v10 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
-        if (!(v5 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7))))) {
+        if (__builtin_expect(!!(!(v5 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7))))), 1)) {
             return 0;
         }
     }
@@ -128,17 +128,17 @@ int32_t sub_144808490(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint6
     v4 = (void *)a8;
     v5 = (void *)a6;
     v6 = v1->f0xc_32;
-    if (v6 == 6) {
+    if (__builtin_expect(!!(v6 == 6), 0)) {
         v7 = v3->f0xc_32;
         if (v7 == 6) {
             v8 = *(uint128_t *)a3;
             v9 = *(uint128_t *)a2;
+            v12 = *(uint128_t *)a4;
             v10 = *(uint128_t *)a1;
             v11 = *(uint128_t *)v5;
-            v12 = *(uint128_t *)a4;
             v13 = *(uint128_t *)v1;
-            v14 = v3->f0x0_32;
             local_58 = *(uint128_t *)v4;
+            v14 = v3->f0x0_32;
             local_48 = v11;
             local_68 = v10;
             local_78 = v9;
@@ -158,8 +158,8 @@ int32_t sub_144808490(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint6
         }
         v20 = *(uint128_t *)v1;
         v21 = v3->f0x0_32;
-        v22 = *(uint128_t *)v5;
         v23 = *(uint128_t *)v4;
+        v22 = *(uint128_t *)v5;
         v24 = v_shuffle32x4(v_fmul32x4(v20, v20), 0, 0, 1, 2, 7);
         v25 = v_fadd32x4(v_shuffle32x4(v24, v24, 0, 2, 4, 6), v_shuffle32x4(v24, v24, 1, 3, 5, 7));
         v26 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v25, v25, 0, 2, 4, 6), v_shuffle32x4(v25, v25, 1, 3, 5, 7)));
@@ -183,8 +183,8 @@ int32_t sub_144808490(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint6
             v13 = *(uint128_t *)v3;
             v14 = v1->f0x0_32;
             v38 = *(uint128_t *)a9;
-            v39 = *(uint128_t *)a7;
             local_108 = *(uint128_t *)a3;
+            v39 = *(uint128_t *)a7;
             local_f8 = v37;
             local_118 = v36;
             local_128 = v39;
@@ -199,11 +199,11 @@ int32_t sub_144808490(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint6
             v19 = (uint64_t)&local_118;
             goto L_b12;
         }
-        if (v34 != 0) {
+        if (__builtin_expect(!!(v34 != 0), 0)) {
             return 0;
         }
-        v28 = *(uint128_t *)a1;
         v21 = v3->f0x0_32;
+        v28 = *(uint128_t *)a1;
         v23 = *(uint128_t *)v4;
         v22 = *(uint128_t *)v5;
         v33 = v1->f0x0_32;

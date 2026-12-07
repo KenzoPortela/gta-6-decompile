@@ -76,7 +76,7 @@ void sub_1455d13d0(struct s_1455d13d0_0 *a1, struct s_1455d13d0_1 *a2, struct cl
     v40 = v_fmul32x4(v_fadd32x4(v38, *(uint128_u *)&a3->f0x30_64), u128(0x3f0000003f000000, 0x3f0000003f000000));
     local_68 = v40;
     v41 = (uint64_t)a3->vt->vf4;
-    if (v41 != (uint64_t)sub_1455aae70) {
+    if (__builtin_expect(!!(v41 != (uint64_t)sub_1455aae70), 0)) {
         ((fn_t)v41)(a3, &local_68, u128(0x3f0000003f000000, 0x3f0000003f000000), v25);
         v38 = *(uint128_t *)v39;
     } else {

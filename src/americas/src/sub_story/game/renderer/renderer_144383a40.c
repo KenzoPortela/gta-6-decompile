@@ -6,7 +6,7 @@
 void *class_1465ea9e0__vf1(struct class_1465ea9e0 *self, void *a2, float a3)
 {
     *(uint8_t *)a2 = 1;
-    if (0.0001f > a3) {
+    if (__builtin_expect(!!(0.0001f > a3), 0)) {
         *(uint8_t *)a2 = 0;
         return a2;
     }

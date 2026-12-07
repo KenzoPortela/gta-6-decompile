@@ -7,7 +7,7 @@ void sub_14455af10(struct s_14455af10_0 *a1)
     void *v1, *v3;
     uint64_t v2;
 
-    if (a1->f0x48_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x48_32 != 0), 0)) {
         return;
     }
     v1 = (void *)a1->f0x60_64;
@@ -17,7 +17,7 @@ void sub_14455af10(struct s_14455af10_0 *a1)
     }
     v2 = VCALL(v1, 4)(v1, 1);
     v3 = (void *)a1->f0x60_64;
-    if ((uint8_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0), 1)) {
         if (v3 == NULL) {
             a1->f0x60_64 = 0;
             return;

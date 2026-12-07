@@ -30,7 +30,7 @@
 
 void sub_14405be90(struct s_14080e5f0_0 *a1, struct s_14405be90_1 *a2)
 {
-    uint32_t v1, v6, v7, v10;
+    int32_t v1, v6, v7, v10;
     struct s_14405be90_35 *v2;
     struct s_14405be90_33 *v3;
     void *v4, *v5;
@@ -39,7 +39,7 @@ void sub_14405be90(struct s_14080e5f0_0 *a1, struct s_14405be90_1 *a2)
 
     sub_144ed3870(a1);
     v1 = a2->f0x4_32;
-    if (!((v1 >> 12) & 1)) {
+    if (__builtin_expect(!!(!((v1 >> 12) & 1)), 0)) {
         v2 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4696);
         if ((*(uint8_t *)((v2 != NULL ? (uint64_t)v2 : *(uint64_u *)&g_14abcd240 + 104) + 16) & 0x20) != 0) {
             return;
@@ -235,7 +235,7 @@ struct s_14405c3f0_0 *sub_14405c3f0(struct s_14405c3f0_0 *a1, void *a2)
     uint64_t v5, v7, v11;
     bool v6;
     int32_t v8;
-    uint32_t v9, v10;
+    int32_t v9, v10;
 
     if (a2 == NULL) {
         v1 = 64;
@@ -249,7 +249,7 @@ struct s_14405c3f0_0 *sub_14405c3f0(struct s_14405c3f0_0 *a1, void *a2)
         for (;;) {
             v5 = v3;
             v6 = v3 > 32;
-            if (!v6) {
+            if (__builtin_expect(!!(!v6), 1)) {
                 if (((uint64_t)0x100003600 >> (v5 & 0x3f)) & 1) {
                     v4 = v4 + 1;
                 } else if (v3 == 0) {
@@ -344,7 +344,7 @@ uint64_t sub_14405c5c0(struct s_14405c5c0_0 *a1)
 
     v1 = a1->f0x4_32;
     v2 = (v1 >> 5) & 0x3f;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = v1 & 0x1f;
@@ -389,7 +389,7 @@ uint64_t sub_14405c640(struct s_14405c640_0 *a1)
 
     v1 = a1->f0x4_32;
     v2 = (v1 >> 5) & 0x3f;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         return 0;
     }
     v3 = (void *)a1 + ((uint64_t)(v1 & 0x1f) << 2);
@@ -412,7 +412,7 @@ uint64_t sub_14405c640(struct s_14405c640_0 *a1)
         v5 = (void *)v6 + 4;
     }
     v8 = v5->f0x4_8;
-    if (v8 == 48 && ((uint32_t)v5->f0x5_8 | 0x20) == 120) {
+    if (__builtin_expect(!!(v8 == 48 && ((uint32_t)v5->f0x5_8 | 0x20) == 120), 0)) {
         return _strtoui64((void *)v5 + 6, 0, 16);
     }
     v9 = _strtoui64((void *)v5 + 4 + (v8 == 45), 0, 10);

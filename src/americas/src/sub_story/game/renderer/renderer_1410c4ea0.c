@@ -7,7 +7,7 @@
 
 uint64_t sub_1410c4ea0(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_1410c4ea0_32 *v2;
     uint64_t v3;
     void *v4;

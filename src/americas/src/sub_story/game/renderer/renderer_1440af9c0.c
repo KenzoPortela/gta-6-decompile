@@ -37,7 +37,7 @@ void sub_1440af9e0(uint64_t a1, struct s_1440af9e0_1 *a2)
 
 void sub_1440afa10(uint64_t a1, struct s_145a8abe0_0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_145a8abe0(a2, a1 & 0xfffffffffffffff0); return;
     }
     return;
@@ -58,7 +58,7 @@ int8_t sub_1440afa30(struct s_1440afa30_0 *a1)
     if (v2 == NULL) {
         return 0;
     }
-    if ((uint8_t)sub_1440af9c0(v2) == 0 || v2->f0x64_32 < 2) {
+    if (__builtin_expect(!!((uint8_t)sub_1440af9c0(v2) == 0 || v2->f0x64_32 < 2), 0)) {
         return 0;
     }
     if ((uint8_t)sub_142806c20(v2->f0x140_32, v1) == 0) {

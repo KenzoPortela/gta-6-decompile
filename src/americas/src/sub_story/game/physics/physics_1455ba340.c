@@ -4,7 +4,7 @@
 
 void sub_1455ba340(struct s_1455ba340_0 *a1, float a2)
 {
-    int32_t v1, v6;
+    uint32_t v1, v6;
     uint32_t v2, v7;
     uint64_t v3, v4, v8, v9;
     float v5, v10;
@@ -16,7 +16,7 @@ void sub_1455ba340(struct s_1455ba340_0 *a1, float a2)
         for (;;) {
             v4 = (uint64_t)a1 + ((uint64_t)v2 << 3) + 1652;
             v5 = *(float_u *)v4 - a2;
-            if (0.0f >= v5) {
+            if (__builtin_expect(!!(0.0f >= v5), 0)) {
                 a1->f0x6f0_32 = v3 - 1;
                 *(uint64_u *)((void *)a1 + ((int64_t)(int32_t)v2 << 3) + 1648) = *(uint64_u *)((void *)a1 + ((int64_t)(int32_t)v3 << 3) + 1640);
                 v3 = a1->f0x6f0_32;

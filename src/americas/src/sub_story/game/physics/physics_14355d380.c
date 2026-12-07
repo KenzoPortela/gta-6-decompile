@@ -16,7 +16,7 @@ void sub_14355d380(struct s_14355d380_0 *a1)
     v2 = *(float_u *)(g_14a94c280 + v1);
     v3 = *(float_u *)(g_14a94c284 + v1);
     v4 = v3 - v2;
-    if (*(uint8_t *)(g_14a94c2c4 + v1) != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(g_14a94c2c4 + v1) != 1), 0)) {
         v5 = *(uint128_t *)(g_14a94c100 + v1);
         v6 = v_fmul32x4(v_fsub32x4(v_shuffle32x4(v5, v5, 1, 2, 6, 7), v_shuffle32x4(v5, v5, 0, 3, 6, 7)), u128(0x3f0000003f000000, 0x3f0000003f000000));
         v7 = (uint128_t)as_u32(v2);

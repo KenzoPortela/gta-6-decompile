@@ -6,7 +6,7 @@
 
 int8_t sub_14488fa00(struct s_14488fa00_0 *a1, void *a2)
 {
-    int32_t v1, v6;
+    uint32_t v1, v6;
     uint64_t v2, v3;
     void *v4;
     uint32_t v5, v7, v8, v9, v10;

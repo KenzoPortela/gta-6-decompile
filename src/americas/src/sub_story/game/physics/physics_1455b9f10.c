@@ -5,10 +5,10 @@
 int32_t sub_1455b9f10(uint64_t a1, uint8_t a2, uint8_t a3, uint8_t a4)
 {
     uint64_t rax;
-    uint32_t v1, v2;
+    int32_t v1, v2;
     uint8_t v3;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = (uint32_t)a2 - 1;
         if (v1 > 4) {
             return 0;

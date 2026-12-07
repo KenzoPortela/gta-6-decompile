@@ -38,8 +38,8 @@ uint64_t sub_143bb5590(struct s_143bb5590_0 *a1, struct s_143bb5590_1 *a2)
             v5 = v5 + 4;
         } while (v4 != v5);
     }
-    v6 = a1->f0x0_64;
     v7 = a1->f0x8_16;
+    v6 = a1->f0x0_64;
     v8 = (void *)(v6 + ((uint64_t)v7 << 2));
     if (v7 == 0) {
         return (v6 & 0xffffffffffffff00) | (uint8_t)(v6 != (uint64_t)v8);

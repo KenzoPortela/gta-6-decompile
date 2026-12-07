@@ -11,7 +11,7 @@ uint64_t sub_14405adb0(uint32_t a1)
 
 uint64_t sub_14405adc0(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_14405adc0_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

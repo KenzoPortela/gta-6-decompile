@@ -24,8 +24,8 @@ uint64_t sub_143d53e70(struct s_143d53e70_0 *a1, float a2)
         a1->f0x220_32 = v2 & 0xffdfffff;
         return (v2 >> 27) & 1;
     }
-    a1->f0x484_32 = 0;
     v2 = a1->f0x220_32 & 0xf7ffffff;
+    a1->f0x484_32 = 0;
     a1->f0x220_32 = v2 & 0xffdfffff;
     return (v2 >> 27) & 1;
 }

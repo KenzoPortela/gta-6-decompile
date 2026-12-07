@@ -61,7 +61,7 @@ void class_1465bb960::vf10(uint64_t a2)
         v4 = 0;
         do {
             v5 = *(uint64_u *)(((char *)(v2)) + v4);
-            if (((uint8_t (*)(FD_ANYARGS))self->vt->vf5)(self, v5)   == 0) {
+            if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))self->vt->vf5)(self, v5)   == 0), 0)) {
                 self->vt->vf4(self, v5);
             }
             v4 = v4 + 8;
@@ -90,7 +90,7 @@ void class_1465bb960::vf10(uint64_t a2)
                 v13 = self->f0x28_64;
                 v14 = v12;
                 for (;;) {
-                    if (v13 < 4294967296) {
+                    if (__builtin_expect(!!(v13 < 4294967296), 0)) {
                         pause();
                         v13 = self->f0x28_64;
                     } else {
@@ -143,7 +143,7 @@ void class_1465bc000::vf10(uint64_t a2)
         v4 = 0;
         do {
             v5 = *(uint64_u *)(((char *)(v2)) + v4);
-            if (((uint8_t (*)(FD_ANYARGS))self->vt->vf5)(self, v5)   == 0) {
+            if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))self->vt->vf5)(self, v5)   == 0), 0)) {
                 self->vt->vf4(self, v5);
             }
             v4 = v4 + 8;
@@ -172,7 +172,7 @@ void class_1465bc000::vf10(uint64_t a2)
                 v13 = self->f0x28_64;
                 v14 = v12;
                 for (;;) {
-                    if (v13 < 4294967296) {
+                    if (__builtin_expect(!!(v13 < 4294967296), 0)) {
                         pause();
                         v13 = self->f0x28_64;
                     } else {

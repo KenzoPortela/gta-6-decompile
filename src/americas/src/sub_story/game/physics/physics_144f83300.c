@@ -14,7 +14,7 @@ uint64_t sub_144f83300(struct s_144f83300_0 *a1, void *a2, void *a3, void *a4)
 
     v1 = (struct s_144f83300_32 *)a1->f0x8_64;
     v2 = v1->f0x1d_8;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint32_t)v2 - 1;
         if (v3 > 3) {
             return (uint64_t)v1;

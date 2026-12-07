@@ -14,8 +14,8 @@ void sub_141b79c90(struct class_146637e40 *a1, struct s_141b79c90_1 *a2)
     v3 = sub_141b79d80(v1, v2, a2->f0x4_32);
     v4 = a1->f0x28_64;
     v5 = v2 + 1;
-    if (v2 == -1) {
-        if (v4 >> 1 > v5) {
+    if (__builtin_expect(!!(v2 == -1), 0)) {
+        if (__builtin_expect(!!(v4 >> 1 > v5), 0)) {
             sub_145877710((void *)a1 + 24, v5);
             a1->f0x20_64 = v5;
             v1 = (void *)a1->f0x18_64;
@@ -23,12 +23,12 @@ void sub_141b79c90(struct class_146637e40 *a1, struct s_141b79c90_1 *a2)
             a1->f0x20_64 = v5;
         }
     } else {
-        if (v4 < v5) {
+        if (__builtin_expect(!!(v4 < v5), 0)) {
             sub_145877710((void *)a1 + 24, (v5 >> 2) + v5);
             v1 = (void *)a1->f0x18_64;
         }
         a1->f0x20_64 = v5;
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 1)) {
             *(uint32_u *)(v1 + (v2 << 4) + 4) = 0xffffffff;
         }
     }

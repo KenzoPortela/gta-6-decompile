@@ -20,8 +20,8 @@ uint64_t sub_143bf2730(uint32_t a1, uint64_t a2)
         return 0;
     }
     v2 = *(ptr_u *)&g_1492ab2d8;
-    v3 = a1 >> 7;
     v4 = (uint32_t)a2 >> 7;
+    v3 = a1 >> 7;
     v5 = v2 + ((uint64_t)v1 << 3);
     v6 = (uint8_t)a1 & 0x7f;
     v7 = (uint8_t)a2 & 0x7f;

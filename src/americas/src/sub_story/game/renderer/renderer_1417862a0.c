@@ -28,10 +28,10 @@ int8_t sub_1417862d0(struct s_1417862d0_0 *a1, uint8_t a2, uint8_t a3)
 
     if (a1 != NULL) {
         v1 = (struct s_1417865c0_0 *)sub_144eda820(a1->f0x9c_32);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             if ((uint8_t)sub_141786370(a1) != 0) {
-                local_34 = 0;
                 local_38 = 0;
+                local_34 = 0;
                 sub_1419667b0(a1, a2, &local_34, &local_38, 0);
                 sub_1417865c0(v1, a3, local_34, local_38);
                 sub_141786510(a1->f0x9c_32, a3);

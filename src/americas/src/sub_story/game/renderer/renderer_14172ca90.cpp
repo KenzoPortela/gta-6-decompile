@@ -35,7 +35,7 @@ uint64_t class_14659d690::vf3(struct s_14003aff0_32 *a2, struct class_1462e68f0 
         v1 = (struct s_14172cb40_0 *)(uint64_t)v4;
     } else {
         v1 = (struct s_14172cb40_0 *)sub_144f40eb0(((struct class_1462e6510 *)(a3)));
-        if ((uint8_t)(uint64_t)v1 != 0) {
+        if (__builtin_expect(!!((uint8_t)(uint64_t)v1 != 0), 0)) {
             return ((uint64_t)(sub_14143eab0(a3)));
         }
         a3->f0xb0_32 = v5 | 0x1000000;

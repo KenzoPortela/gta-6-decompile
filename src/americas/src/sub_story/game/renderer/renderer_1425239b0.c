@@ -117,8 +117,8 @@ void *sub_1425239b0(struct s_1425239b0_0 *a1, uint8_t a2, uint32_t a3)
     *(ptr_u *)local_78 = local_50;
     *(ptr_u *)&local_78[8] = (void *)sub_142523ed0;
     *(ptr_u *)local_50 = v8;
-    *(ptr_u *)&local_78[16] = (void *)sub_1408d04c0;
     *(uint8_t *)&local_50[8] = a2;
+    *(ptr_u *)&local_78[16] = (void *)sub_1408d04c0;
     *(ptr_u *)&local_78[24] = (void *)sub_140004380;
     sub_1402e5b80(4, local_78);
     if ((uint8_t)a3 == 0) {

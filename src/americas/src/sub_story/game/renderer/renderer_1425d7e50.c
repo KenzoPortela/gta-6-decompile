@@ -58,9 +58,9 @@ void sub_1425d7e60(struct s_1425d7e60_0 *a1, void *a2, struct s_1425d7e60_2 *a3,
     v8 = *(v256_u *)(a4 + 32);
     *(v256_u *)((void *)a1 + 324) = *(v256_u *)a4;
     *(v256_u *)((void *)a1 + 356) = v8;
-    v9 = *(uint128_t *)v2;
     v10 = *(uint128_t *)v1;
-    if ((v_fcmp_uge32x4(v_shuffle32x4(v9, v9, 0, 0, 5, 5), v_shuffle32x4(v9, v9, 2, 2, 7, 7)) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
+    v9 = *(uint128_t *)v2;
+    if (__builtin_expect(!!((v_fcmp_uge32x4(v_shuffle32x4(v9, v9, 0, 0, 5, 5), v_shuffle32x4(v9, v9, 2, 2, 7, 7)) & u128(0x8000000080000000, 0x8000000080000000)) != 0), 0)) {
         v9 = v10;
     }
     v11 = v_fmuladd32x4(u128(0xbf0000003f000000, 0xbf0000003f000000), v10, u128(0x3f0000003f000000, 0x3f0000003f000000));
@@ -199,8 +199,8 @@ void sub_1425d8030(struct s_1425d8030_0 *a1)
                         break;
                     }
                 }
-                v35 = a1->f0x18c_16;
                 v36 = a1->f0x180_32;
+                v35 = a1->f0x18c_16;
                 local_4e = v35;
                 v37 = ((uint8_t (*)(FD_ANYARGS))VCALL(v30, 50))(v30, v36, v31, v33);
                 a1->f0x18c_16 = a1->f0x18c_16 + v37;
@@ -252,7 +252,7 @@ void sub_1425d8030(struct s_1425d8030_0 *a1)
     if (a1->f0xa8_32 < v51) {
         v52 = (struct s_1452718b0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(8, (uint64_t)v51 * 112, 48);
         v53 = a1->f0xac_32;
-        if (v53 != 0) {
+        if (__builtin_expect(!!(v53 != 0), 0)) {
             memcpy(v52, a1->f0xb0_64, (uint64_t)v53 * 112);
         }
         v54 = a1->f0xb0_64;
@@ -270,8 +270,8 @@ void sub_1425d8030(struct s_1425d8030_0 *a1)
     if (v49 != 0) {
         v55 = 0;
         do {
-            v56 = a1->f0xac_32;
             v57 = v55 + 30;
+            v56 = a1->f0xac_32;
             v58 = (struct s_1452718b0_0 *)a1->f0xb0_64;
             v59 = v57 < v49;
             v60 = v59 ? v57 : v49;
@@ -292,8 +292,8 @@ void sub_1425d8030(struct s_1425d8030_0 *a1)
     if (v50 != 0) {
         v62 = 0;
         do {
-            v63 = a1->f0xac_32;
             v64 = v62 + 30;
+            v63 = a1->f0xac_32;
             v65 = (struct s_1452718b0_0 *)a1->f0xb0_64;
             v66 = v64 < v50;
             v67 = v66 ? v64 : v50;

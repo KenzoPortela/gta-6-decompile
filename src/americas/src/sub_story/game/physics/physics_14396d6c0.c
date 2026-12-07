@@ -18,7 +18,7 @@ int32_t sub_14396d6c0(uint64_t a1)
         v2 = *(ptr_u *)&g_149e40b30;
         v3 = 0;
         for (;;) {
-            if (*(uint64_u *)v2 == a1) {
+            if (__builtin_expect(!!(*(uint64_u *)v2 == a1), 0)) {
                 return v3;
             }
             v3 = v3 + 1;

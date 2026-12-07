@@ -206,10 +206,10 @@ void sub_1427423d0(void)
 
 uint64_t sub_142742520(struct class_1462e68f0 *a1)
 {
-    uint32_t v1, v3;
+    int32_t v1, v3;
     uint64_t v2, v6, v7;
     uint8_t v4;
-    uint16_t v5;
+    int16_t v5;
     void *v8;
 
     v1 = a1->f0x9c_32;

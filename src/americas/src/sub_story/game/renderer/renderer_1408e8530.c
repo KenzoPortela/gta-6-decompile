@@ -17,12 +17,12 @@ void sub_1408e8530(void *a1)
 
     v1 = a1 + 10;
     v2 = a1 + 24;
-    if (*(uint8_t *)v1 != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)v1 != 0), 0)) {
         v3 = v2;
         v4 = 0;
         for (;;) {
-            v5 = v2->f0x5_8;
             v6 = v2->f0x6_16;
+            v5 = v2->f0x5_8;
             v7 = v2->f0x4_8;
             v8 = (uint32_t)v5 & 0x40;
             v9 = v5 & 0x3f;
@@ -32,7 +32,7 @@ void sub_1408e8530(void *a1)
             v2 = (void *)v2 + 8;
             v13 = (((uint32_t)v6 & 0x3ff) << 16) | ((((uint32_t)v5 & 0xffffff80) << 24) | (((uint32_t)(v7 == 14) << 30) | ((v8 << 23) | (((uint32_t)((uint8_t)v11 & 0xf) << 12) | v10))));
             v3->f0x0_32 = v13;
-            if (v12 >= *(uint8_t *)v1) {
+            if (__builtin_expect(!!(v12 >= *(uint8_t *)v1), 0)) {
                 v14 = (void *)v3 + 4;
                 rbp = v13;
                 break;
@@ -78,8 +78,8 @@ void sub_1408e8530(void *a1)
         for (;;) {
             v29 = v2->f0x5_8;
             v30 = v2->f0x6_16;
-            v31 = v2->f0x4_8;
             v32 = (uint32_t)v29 & 0x40;
+            v31 = v2->f0x4_8;
             v33 = v29 & 0x3f;
             v34 = (v16 & 0x1c000800) | (((uint32_t)sub_1408e8930(v2->f0x0_32, 1) >> 2) & 0x7ff);
             v35 = sub_1408e88f0(v31, v33);

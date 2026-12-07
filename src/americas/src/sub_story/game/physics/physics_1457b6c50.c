@@ -10,7 +10,7 @@ double sub_1457b6c50(struct s_1457b6c50_0 *a1)
     void *v3, *v7;
 
     v1 = a1->f0x16c_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = (void *)a1->f0x170_64;

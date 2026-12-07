@@ -29,7 +29,7 @@ int32_t sub_145515110(void *a1, void *a2, void *a3, uint64_t a4)
                 continue;
             }
             v8 = (uint32_t)(uint8_t)v3 - 1;
-            if (v8 <= 29) {
+            if (__builtin_expect(!!(v8 <= 29), 0)) {
                 v9 = v5 + a4;
                 v3 = v9 >> 4;
                 v10 = (*(uint32_u *)(a3 + (v3 << 2)) >> ((uint8_t)(v9 << 1) & 0x1f)) & 3;

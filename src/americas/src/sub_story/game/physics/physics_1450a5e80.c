@@ -11,7 +11,7 @@ void sub_1450a5e80(struct s_1450a5eb0_0 *a1, uint8_t a2, uint64_t a3, uint64_t a
 
     v1 = a5;
     v2 = a2 != 0;
-    if (v2 || (uint8_t)a3 != 0 || (uint8_t)a4 != 0) {
+    if (__builtin_expect(!!(v2 || (uint8_t)a3 != 0 || (uint8_t)a4 != 0), 0)) {
         sub_1450a5eb0(a1, v2 ? v1 : 0, a3, a4); return;
     }
     return;

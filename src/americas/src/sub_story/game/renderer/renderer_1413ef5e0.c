@@ -14,7 +14,7 @@ void sub_1413ef5e0(struct s_1413ef5e0_0 *a1, uint8_t a2)
         return;
     }
     a1->f0x1bc_8 = (v2 & 0xfe) | a2;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         sub_141c716f0(a1); return;
     }
     if (v1 != 0) {

@@ -7,7 +7,7 @@
 
 void sub_14444e0b0(void)
 {
-    if (*(uint8_t *)&g_14a95df10 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14a95df10 == 0), 1)) {
         *(uint8_t *)&g_14a95df10 = 1;
         *(uint32_u *)&g_14a95df14 = 8;
         *(uint32_u *)&g_149fd6aa8 = 8;

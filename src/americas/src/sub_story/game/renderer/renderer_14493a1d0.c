@@ -66,7 +66,7 @@ int8_t sub_14493a1d0(struct s_14493a1d0_0 *a1, void *a2, uint8_t a3)
     v13 = *(uint128_t *)&local_248[32];
     v14 = (struct class_146696f80 *)v4->f0x0_64;
     v15 = v4->f0x8_32;
-    if (v15 == (uint32_t)sub_144e05fa0(v14->f0x8_64)) {
+    if (__builtin_expect(!!(v15 == (uint32_t)sub_144e05fa0(v14->f0x8_64)), 0)) {
         v16 = u128(0x3f80000000000000, 0x0);
     } else {
         v17 = v14->vt->vf30(v14, v15);
@@ -121,14 +121,14 @@ int8_t sub_14493a1d0(struct s_14493a1d0_0 *a1, void *a2, uint8_t a3)
     v56 = v_fmul32x4(v55, u128(0x3f8ccccd3f8ccccd, 0x3f8ccccd3f8ccccd));
     if (a3 == 0) {
         v57 = (void *)a1->f0x0_64;
-        local_118 = *(uint128_t *)v57;
         v58 = *(uint128_t *)a2;
+        local_118 = *(uint128_t *)v57;
         v59 = *(uint128_t *)v2;
         local_178 = v59;
         local_168 = v58;
         local_188 = 0;
         sub_141574310(&local_168, &local_178, &local_108, &local_118, &local_188);
-        if (local_108 != 0) {
+        if (__builtin_expect(!!(local_108 != 0), 0)) {
             if (v41 != 0) {
                 v56 = v_fmul32x4(v55, u128(0xbf0ccccdbf0ccccd, 0xbf0ccccdbf0ccccd));
                 v60 = 1;
@@ -165,7 +165,7 @@ int8_t sub_14493a1d0(struct s_14493a1d0_0 *a1, void *a2, uint8_t a3)
     local_1b8 = 0;
     sub_141574310(&local_198, &local_1a8, local_248, &local_128, &local_1b8);
     v68 = (*(uint128_t *)local_248 != 0) ^ v60;
-    if (v68 == 1) {
+    if (__builtin_expect(!!(v68 == 1), 1)) {
         local_1d8 = *(uint128_t *)(a2 + 16);
         local_1c8 = v58;
         local_1e8 = v67;
@@ -192,8 +192,8 @@ void sub_14493a900(void *a1, void *a2, void *a3, void *a4)
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13;
 
     v1 = *(uint128_t *)a4;
-    v2 = *(uint128_t *)a2;
     v3 = *(uint128_t *)a3;
+    v2 = *(uint128_t *)a2;
     v4 = v_fround_rdn32x4(v_fmul32x4(v1, u128(0x3ea2f9833ea2f983, 0x3ea2f9833ea2f983)));
     v5 = v_fmuladd32x4(v_fadd32x4(v4, u128(0x3f0000003f000000, 0x3f0000003f000000)), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb), v1);
     v6 = v_fmul32x4(v5, v5);

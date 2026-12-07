@@ -13,10 +13,10 @@ int32_t sub_1455b0ca0(struct s_1455b0ca0_0 *a1)
     bool v10;
 
     v1 = as_f32(a1->f0x4_32);
-    v2 = a1->f0x8_f32;
     a1->f0x0_32 = 0;
+    v2 = a1->f0x8_f32;
     v3 = a1->f0x80_32;
-    if (v3 >= 2) {
+    if (__builtin_expect(!!(v3 >= 2), 1)) {
         v4 = (void *)a1 + 16;
         v5 = 1;
         v6 = 0;

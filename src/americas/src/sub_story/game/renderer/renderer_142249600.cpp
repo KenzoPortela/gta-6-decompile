@@ -75,7 +75,7 @@ int32_t class_146197200__vf7(uint64_t a1, struct s_1422f29d0_0 *a2)
     v1 = ((struct s_140004ce0_1 *)(*(ptr_u *)(*(uint64_u *)(((char *)(sub_140016fc0(a2, local_1c))) + 8) + 176)));
     VCALL(v1, 1)(v1, &local_20);
     sub_142249700(&local_24);
-    if (local_20 != local_24) {
+    if (__builtin_expect(!!(local_20 != local_24), 0)) {
         v2 = 0;
     } else {
         v2 = sub_142249710(v1->f0x8_32);
@@ -114,7 +114,7 @@ void *sub_142249740(uint32_t a1)
     struct s_142249740_32 *v1;
     uint32_t v2;
 
-    if (a1 != 0x7fffffff) {
+    if (__builtin_expect(!!(a1 != 0x7fffffff), 0)) {
         v1 = ((struct s_1401da720_32 *)(*(ptr_u *)&g_1490964e0));
         if (v1->f0xc_32 > a1) {
             v2 = a1 & 0xffffff;
@@ -137,7 +137,7 @@ struct class_14659e650 *sub_142249790(void)
 
 void sub_1422497a0(uint64_t a1, struct class_1461971b0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1461971b0 *)(a2))->ctor(); return;
     }
     return;
@@ -203,7 +203,7 @@ struct class_14659e650 *sub_1422498b0(void)
 
 void sub_1422498c0(uint64_t a1, struct class_146197160 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_146197160 *)(a2))->ctor(); return;
     }
     return;
@@ -316,7 +316,7 @@ void sub_142249a50(void *a1)
 
 void sub_142249a60(uint64_t a1, struct class_1461970c0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1461970c0 *)(a2))->ctor(); return;
     }
     return;
@@ -369,7 +369,7 @@ void sub_142249b30(void *a1)
 
 void sub_142249b40(uint64_t a1, struct class_146197070 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_146197070 *)(a2))->ctor(); return;
     }
     return;
@@ -417,7 +417,7 @@ int32_t class_146197070__vf7(uint64_t a1, struct s_1422f29d0_0 *a2)
     v3 = v2->f0x30_8;
     if (v3 == 3) {
         v4 = v2->f0x9c_32;
-        if (sub_144db7b80(v4) == 0) {
+        if (__builtin_expect(!!(sub_144db7b80(v4) == 0), 1)) {
             return ((uint64_t)v2 & 0xffffffffffffff00) | 1;
         }
         if ((uint8_t)sub_144e23920(v4) == 0) {

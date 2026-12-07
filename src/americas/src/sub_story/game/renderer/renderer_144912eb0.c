@@ -17,11 +17,11 @@ void sub_144912eb0(void *a1, struct s_144912eb0_1 *a2)
     }
     v2 = v1->f0x168_f32;
     v3 = *(uint32_u *)a1;
-    if (!(v2 >= 0.0f)) {
+    if (__builtin_expect(!!(!(v2 >= 0.0f)), 0)) {
         v1->f0x158_32 = v3;
     } else {
         v4 = (void *)v1->f0x160_64;
-        if (v4 != NULL) {
+        if (__builtin_expect(!!(v4 != NULL), 0)) {
             v5 = VCALL(v4, 1)(v4);
         } else {
             v5 = (uint128_t)as_u32(v2);

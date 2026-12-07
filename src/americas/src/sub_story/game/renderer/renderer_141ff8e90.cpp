@@ -10,7 +10,7 @@ void class_1463cc7a0::vf1()
 
     this->f0x1c_16 = 0;
     v1 = this->f0x50_f32;
-    if (v1 == 0.0f) {
+    if (__builtin_expect(!!(v1 == 0.0f), 0)) {
         v2 = (void *)this->f0x8_64;
         v3 = *(ptr_u *)v2;
         this->f0x50_32 = ((uint32_t (*)(FD_ANYARGS))VTCALL(v3, 66))(v2, v3);

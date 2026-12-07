@@ -53,13 +53,13 @@ void sub_143b6e820(struct s_143b6e820_0 *a1, uint32_t a2)
                     v16 = (v11 < 2 ? 1 : v11 >> 1) + v11;
                     v10 = (void *)sub_144d9c140(4, (uint64_t)v16 << 2);
                     v17 = a1->f0x10c_32;
-                    if (v17 != 0) {
+                    if (__builtin_expect(!!(v17 != 0), 0)) {
                         v18 = (void *)a1->f0x110_64;
                         local_48 = (uint64_t)v10;
                         memcpy(v10, v18, (uint64_t)v17 << 2);
                     }
                     v19 = a1->f0x110_64;
-                    if (v19 != 0) {
+                    if (__builtin_expect(!!(v19 != 0), 0)) {
                         local_48 = (uint64_t)v10;
                         sub_144d9c130(v19);
                     }
@@ -94,7 +94,7 @@ void *sub_143b6e9c0(uint32_t a1)
 {
     struct s_143b6e9c0_32 *v1;
     uint64_t v2;
-    uint32_t v3, v4, v6, v8, v9, v12, v14, v15, v17;
+    int32_t v3, v4, v6, v8, v9, v12, v14, v15, v17;
     void *v5, *v10, *v13;
     uint128_t v7, v11;
     bool v16;
@@ -146,7 +146,7 @@ void *sub_143b6e9c0(uint32_t a1)
 
 uint64_t sub_143b6eaa0(uint32_t a1, void *a2, uint32_t a3)
 {
-    uint32_t v1, v3, v5, v6, v9, v11, v12, v13;
+    int32_t v1, v3, v5, v6, v9, v11, v12, v13;
     bool v2;
     uint128_t v4, v8;
     void *v7, *v10;

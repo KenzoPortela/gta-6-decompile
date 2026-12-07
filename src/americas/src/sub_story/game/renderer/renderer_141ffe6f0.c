@@ -9,7 +9,7 @@ void sub_141ffe6f0(void)
     struct s_141ffe6f0_32 *v1;
 
     v1 = *(ptr_u *)&g_1493f3648;
-    if ((v1->f0xc1_8 & 1) == 0) {
+    if (__builtin_expect(!!((v1->f0xc1_8 & 1) == 0), 0)) {
         return;
     }
     sub_1402b5780(v1, v1->f0x480_32, 0); return;

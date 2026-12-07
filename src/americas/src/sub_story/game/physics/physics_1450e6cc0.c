@@ -40,7 +40,7 @@ void sub_1450e6cc0(struct s_1450e6cc0_0 *a1, struct s_1450e6cc0_1 *a2, struct s_
     v18 = v_shuffle32x4(v17, v17, 0, 0, 0, 0);
     v19 = a3->f0x2c_32;
     v20 = v_fmin_x86_32x4(v_shuffle32x4(v19, v19, 0, 0, 0, 0), v_fmul32x4(v_fmin_x86_32x4(v18, v16), u128(0x3e8000003e800000, 0x3e8000003e800000)));
-    if (v_fcmp_ole32x4(0, v20) == 0) {
+    if (__builtin_expect(!!(v_fcmp_ole32x4(0, v20) == 0), 0)) {
         a3->f0x2c_32 = 0x3d23d70a;
         v21 = *(uint128_t *)((void *)a3 + 32);
     } else {
@@ -60,7 +60,7 @@ void sub_1450e6cc0(struct s_1450e6cc0_0 *a1, struct s_1450e6cc0_1 *a2, struct s_
     a3->f0x6c_f32 = v24 * 3.1415927f * v25;
     v28 = *(uint128_t *)((void *)a1 + 32);
     v29 = v_fcmp_ole32x4(0, v28);
-    if (v_shuffle32x4(v29, v29, 3, 3, 7, 7) == 0) {
+    if (__builtin_expect(!!(v_shuffle32x4(v29, v29, 3, 3, 7, 7) == 0), 0)) {
         a3->f0x2c_32 = 0x3d23d70a;
     } else {
         *(uint128_t *)v27 = v_shuffle32x4(v28, *(uint128_u *)v27, 4, 5, 6, 3);

@@ -87,9 +87,9 @@ int8_t class_1465ca980::vf1(uint64_t a2, struct s_1442f0bd0_2 *a3, void *a4)
     uint8_t local_f8[16];
 
     v1 = (struct s_1442f0bd0_32 *)a3->f0x40_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = (struct s_1442f0bd0_35 *)a3->f0x38_64;
-        if (v2 == NULL) {
+        if (__builtin_expect(!!(v2 == NULL), 1)) {
             return 0;
         }
         v3 = (struct s_1442f0bd0_36 *)v2->f0x20_64;
@@ -118,13 +118,13 @@ int8_t class_1465ca980::vf1(uint64_t a2, struct s_1442f0bd0_2 *a3, void *a4)
         *(uint64_u *)&local_268[24] = a2;
         for (;;) {
             v10 = v9->f0xc_32;
-            if (v10 != 0) {
+            if (__builtin_expect(!!(v10 != 0), 0)) {
                 v11 = (void *)v9->f0x10_64;
                 v12 = (uint64_t)v10 << 3;
                 v13 = 0;
                 do {
                     v8 = ((struct s_1442c1270_0 *)(*(ptr_u *)(((char *)(v11)) + v13)));
-                    if (v8 != NULL) {
+                    if (__builtin_expect(!!(v8 != NULL), 1)) {
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0x29432610)   != 0) goto break_b20;
                     }
                     v13 = v13 + 8;
@@ -267,8 +267,8 @@ break_b20:
                 v79 = insert128(0xbf000000, as_u32(v76 * v74), 0, 32);
                 v80 = v72 / as_f32((uint32_t)v58);
                 v81 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v74), 0, 32);
-                local_138 = *(uint128_t *)local_268;
                 v82 = *(uint128_t *)v15;
+                local_138 = *(uint128_t *)local_268;
                 v83 = ((char *)((void *)v8)) + 176;
                 local_198 = *(uint128_t *)v83;
                 local_188 = v82;
@@ -277,7 +277,7 @@ break_b20:
                 ((void (*)(FD_ANYARGS))sub_1442c1270)(v8, &local_1a8, 0,   &v84);
                 v85 = f32_max_x86(0.0f, v78 + as_f32((uint32_t)v84));
                 v86 = (struct s_1442f0bd0_38 *)sub_140d61400(v14);
-                if (v86 == NULL) {
+                if (__builtin_expect(!!(v86 == NULL), 0)) {
                     v87 = 0x3f000000;
                 } else {
                     v87 = v86->f0x28_32;
@@ -299,7 +299,7 @@ break_b20:
                 v96 = v8->f0xdc_f32;
                 *(uint8_t *)&local_268[48] = v95;
                 v97 = (struct s_1442f0bd0_32 *)a3->f0x40_64;
-                if (v97 == NULL) {
+                if (__builtin_expect(!!(v97 == NULL), 0)) {
                     v98 = (struct s_1442f0bd0_35 *)a3->f0x38_64;
                     if (v98 == NULL) {
                         v99 = 0;
@@ -333,7 +333,7 @@ break_b20:
                     v106 = (struct s_1442f0bd0_33 *)v97->f0x20_64;
                     for (;;) {
                         v107 = v106->f0xc_32;
-                        if (v107 != 0) {
+                        if (__builtin_expect(!!(v107 != 0), 0)) {
                             v108 = (void *)v106->f0x10_64;
                             v109 = (uint64_t)v107 << 3;
                             v110 = 0;
@@ -507,8 +507,8 @@ break_b20:
     }
     v189 = v_fmuladd32x4(v52, *(uint128_u *)&local_208[80], v_fmuladd32x4(v_shuffle32x4(v25, v25, 1, 1, 5, 5), v51, v_fmul32x4(v50, v_shuffle32x4(v54, v54, 0, 0, 0, 0))));
     v190 = *(uint128_t *)&local_220[8];
-    v191 = v190 ^ *(uint128_u *)&local_268[32];
     v192 = v57 ^ v190;
+    v191 = v190 ^ *(uint128_u *)&local_268[32];
     v193 = 1.34f - as_f32((uint32_t)sub_1442f1c20(((struct class_146699e40 *)(class_1462e6510__vf21((struct class_1462e6510 *)v14)))));
     v194 = v193 + v64;
     v195 = v65 + v193;
@@ -591,7 +591,7 @@ int8_t sub_1442f1bf0(void *a1, uint8_t a2)
 
 float sub_1442f1c20(struct s_1442f1c20_0 *a1)
 {
-    int32_t v1, v2, v10, v11, v19, v20, v28, v29, v38, v39;
+    uint32_t v1, v2, v10, v11, v19, v20, v28, v29, v38, v39;
     uint64_t v3, v4, v12, v21, v30, v53;
     uint128_t v5, v6, v7, v8, v9, v13, v14, v15, v16, v17, v18, v22, v23, v24, v25, v26, v27, v31, v32,
         v33, v34, v35, v36, v37, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v54,

@@ -276,7 +276,7 @@ void sub_142bc1440(void *a1)
 
 void sub_142bc14e0(uint64_t a1)
 {
-    if (*(uint64_u *)&g_14abcdf28 == a1) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_14abcdf28 == a1), 0)) {
         sub_143dde680(&g_14abcded8); return;
     }
     return;
@@ -284,7 +284,7 @@ void sub_142bc14e0(uint64_t a1)
 
 void sub_142bc1500(uint64_t a1)
 {
-    if (*(uint64_u *)&g_14abcde88 == a1) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_14abcde88 == a1), 0)) {
         sub_143dde680(&g_14abcde38); return;
     }
     return;

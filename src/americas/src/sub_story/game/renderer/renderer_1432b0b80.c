@@ -33,8 +33,8 @@ void sub_1432b0b80(struct s_1432b0b80_0 *a1, struct s_1432b0b80_1 *a2, void *a3)
             do {
                 v14 = ctz32(v13);
                 if (*(uint64_u *)(v10 + ((uint64_t)v14 << 3) + 16) != v2) goto continue_1432b0c34;
-                v15 = v1 << 4;
                 v16 = v14 | (v9 << 4);
+                v15 = v1 << 4;
                 if (v16 == v15) {
                     v17 = v15;
                 } else {

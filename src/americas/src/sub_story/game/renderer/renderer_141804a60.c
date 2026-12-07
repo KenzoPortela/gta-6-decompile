@@ -17,11 +17,11 @@ void sub_141804a60(uint32_t a1)
     void *v3, *v5, *v7, *v9, *v11;
     struct s_1400b2470_0 *v12;
     uint16_t v14, v16, v21, v23, v27, v29;
-    uint32_t v17;
+    int32_t v17;
     struct s_1400b2470_0 *v20;
     struct s_1400b2470_0 *v26;
 
-    if (*(uint32_u *)&g_1499d1f04 <= a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_1499d1f04 <= a1), 1)) {
         return;
     }
     v1 = a1;
@@ -123,7 +123,7 @@ void sub_141804c90(void *a1)
     uint64_t v1, v2;
 
     v1 = *(uint64_u *)a1;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = sub_14261f2d0(v1);

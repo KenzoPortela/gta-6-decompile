@@ -49,23 +49,7 @@ int32_t class_14652b700::vf4(void *a2)
     uint32_t v4;
 
     v1 = *(uint8_t *)(*(uint64_u *)a2 + 48);
-    if (v1 == 3) {
-        if (this->f0xc_32 == 0) {
-            return 1;
-        }
-        v2 = 0;
-        do {
-            v3 = *(ptr_u *)(this->f0x10_64 + (v2 << 3));
-            if (v3 == NULL) {
-                return 1;
-            }
-            if ((uint32_t)sub_140591ea0(v3) == 2) {
-                return 2;
-            }
-            v2 = v2 + 1;
-        } while (v2 < this->f0xc_32);
-        v4 = 1;
-    } else {
+    if (!(v1 == 3)) {
         if (v1 != 2) {
             return 1;
         }
@@ -83,6 +67,22 @@ int32_t class_14652b700::vf4(void *a2)
             }
             v5 = v5 + 1;
         } while (v5 < this->f0xc_32);
+        v4 = 1;
+    } else {
+        if (this->f0xc_32 == 0) {
+            return 1;
+        }
+        v2 = 0;
+        do {
+            v3 = *(ptr_u *)(this->f0x10_64 + (v2 << 3));
+            if (__builtin_expect(!!(v6 == NULL), 0)) {
+                return 1;
+            }
+            if ((uint32_t)sub_140591ea0(v3) == 2) {
+                return 2;
+            }
+            v2 = v2 + 1;
+        } while (v2 < this->f0xc_32);
         v4 = 1;
     }
     return v4;

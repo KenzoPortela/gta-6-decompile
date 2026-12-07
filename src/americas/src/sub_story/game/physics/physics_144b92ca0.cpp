@@ -10,9 +10,9 @@ struct class_1466e19f8 *class_1466e19f8::ctor()
 
     *(uint128_u *)(((char *)((void *)this)) + 20) = 0;
     *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    this->f0x24_64 = 0x41200000;
     this->f0x2c_32 = 0;
     this->f0x30_8 = 0;
-    this->f0x24_64 = 0x41200000;
     *(uint128_u *)(((char *)((void *)this)) + 56) = 0;
     this->f0x48_64 = 0x8840021c4;
     this->f0x50_64 = 0;

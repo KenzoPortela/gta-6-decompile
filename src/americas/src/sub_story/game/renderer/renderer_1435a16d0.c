@@ -11,7 +11,7 @@ int32_t sub_1435a16d0(struct s_1435a16d0_0 *a1, struct s_1435a16d0_1 *a2, uint8_
     uint8_t v1, v4, v11;
     uint32_t v2, v3, v6, v13, v19, v20, v21, v22, v24, v25, v26, v27, v32;
     struct s_1435a16d0_32 *v5;
-    uint64_t v7, v10, v23, v29, v30, v31;
+    int64_t v7, v10, v23, v29, v30, v31;
     uint128_t v8, v9, v14, v15, v16, v18;
     uint16_t v12, v17;
     bool v28;
@@ -24,7 +24,7 @@ int32_t sub_1435a16d0(struct s_1435a16d0_0 *a1, struct s_1435a16d0_1 *a2, uint8_
     *(uint32_u *)&g_1492b6104 = v2 + 1;
     a1->f0x68_8 = 1;
     a1->f0x69_8 = a3;
-    if ((v1 | (a3 ^ 1)) != 0) {
+    if (__builtin_expect(!!((v1 | (a3 ^ 1)) != 0), 0)) {
         v3 = 0x1ffff;
     } else {
         v4 = a2->f0x30_8;
@@ -38,8 +38,8 @@ int32_t sub_1435a16d0(struct s_1435a16d0_0 *a1, struct s_1435a16d0_1 *a2, uint8_
     v8 = *(uint128_t *)((void *)a1 + 16);
     v9 = *(uint128_t *)((void *)a1 + 48);
     v10 = a1->f0x40_64;
-    v11 = a1->f0x49_8;
     v12 = a1->f0x4a_16;
+    v11 = a1->f0x49_8;
     v13 = a1->f0x4c_32;
     v14 = *(uint128_t *)((void *)a1 + 80);
     v15 = v_fadd32x4((uint128_t)v7, (uint128_t)v7);

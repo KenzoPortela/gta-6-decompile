@@ -8,7 +8,7 @@ int8_t sub_14543f820(void *a1, void *a2, int32_t a3)
     void *v2;
     float v3;
 
-    if (*(uint8_t *)(*(uint64_u *)(a1 + ((int64_t)a3 << 3)) + 1304) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(a1 + ((int64_t)a3 << 3)) + 1304) == 0), 1)) {
         return 0;
     }
     v1 = 1 - a3;
@@ -20,7 +20,7 @@ int8_t sub_14543f820(void *a1, void *a2, int32_t a3)
     if (v3 == 0.0f) {
         return 0;
     }
-    if ((*(uint8_t *)(v2 + 622) & 2) == 0 || *(uint8_t *)(v2 + 1304) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(v2 + 622) & 2) == 0 || *(uint8_t *)(v2 + 1304) == 0), 0)) {
         return 1;
     }
     return 0;

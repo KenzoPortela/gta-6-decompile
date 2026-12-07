@@ -35,7 +35,7 @@ uint64_t sub_144ec7c90(uint64_t a1, uint32_t a2, uint64_t a3, void *a4)
     uint32_t v6;
 
     v1 = sub_144ec7d70(a1);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         return v1;
     }
     if (*(uint64_u *)&g_1498d2698 != 0) {
@@ -89,15 +89,15 @@ void *sub_144ec7d70(uint64_t a1)
     if (v1 == 0) {
         return NULL;
     }
-    v2 = v1 - 1;
     v3 = ((a1 >> 33) ^ a1) * 0xff51afd7ed558ccd;
-    v4 = *(uint64_u *)&g_1475ddb88;
+    v2 = v1 - 1;
     v5 = ((v3 >> 33) ^ v3) * 0xc4ceb9fe1a85ec53;
+    v4 = *(uint64_u *)&g_1475ddb88;
     v6 = ((uint32_t)(v5 >> 33) ^ (uint32_t)v5) & v2;
     v7 = (void *)(v4 + (v6 << 4));
     v8 = *(uint64_u *)v7;
     v9 = v8 != 0;
-    if (v8 != 0 && v8 != a1) {
+    if (__builtin_expect(!!(v8 != 0 && v8 != a1), 1)) {
         v10 = (void *)(v4 + 16);
         do {
             v6 = (uint32_t)(((v6 << 4) + (uint64_t)v10 - v4) >> 4) & v2;
@@ -107,7 +107,7 @@ void *sub_144ec7d70(uint64_t a1)
             v9 = v12;
         } while ((v12 & (v11 != a1)) != 0);
     }
-    if (v9 == 0) {
+    if (__builtin_expect(!!(v9 == 0), 1)) {
         return NULL;
     }
     v13 = (uint64_t)v7 - v4;
@@ -153,7 +153,7 @@ uint64_t sub_144ec7e70(uint64_t a1, void *a2)
     if (*(uint64_u *)v4 > a1) goto L_b4;
 L_b6:
     v6 = v4->f0x25_8;
-    if (*(uint64_u *)((void *)v4 + (v6 << 3)) >= a1) {
+    if (__builtin_expect(!!(*(uint64_u *)((void *)v4 + (v6 << 3)) >= a1), 1)) {
         v7 = v6 + 1;
         v8 = 0;
         while (*(uint64_u *)((void *)v4 + (v8 << 3)) != a1) {
@@ -170,7 +170,7 @@ L_b6:
         v10 = *(uint64_u *)&g_149c3e108 + ((uint32_t)v9->f0x6_16 << 4);
         v11 = *(uint32_u *)(v10 + 12);
         v12 = *(uint8_t *)(v10 + 14);
-        if ((uint8_t)(v12 < (uint8_t)v11 ? (uint32_t)v12 : v11) == 0) {
+        if (__builtin_expect(!!((uint8_t)(v12 < (uint8_t)v11 ? (uint32_t)v12 : v11) == 0), 1)) {
             return 0;
         }
         return *(uint64_u *)v10;
@@ -194,7 +194,7 @@ L_b4:
 
 void *sub_144ec7f90(void)
 {
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     return (void *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 1728);

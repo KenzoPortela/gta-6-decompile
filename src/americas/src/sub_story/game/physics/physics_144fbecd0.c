@@ -16,7 +16,7 @@ void sub_144fbed00(void *a1, void *a2, uint32_t a3, void *a4)
     uint64_t v6, v7;
     uint128_t v10, v11;
 
-    if (*(uint8_t *)(a1 + (uint64_t)*(uint8_t *)(*(uint64_u *)&g_14a943ab0 + 1) * 0x2d78 + 0x2d74) != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(a1 + (uint64_t)*(uint8_t *)(*(uint64_u *)&g_14a943ab0 + 1) * 0x2d78 + 0x2d74) != 1), 1)) {
         return;
     }
     v1 = *(uint8_t *)(*(uint64_u *)&g_14a943ab0 + 1);

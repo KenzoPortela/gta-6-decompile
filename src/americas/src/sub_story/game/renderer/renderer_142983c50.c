@@ -24,8 +24,8 @@ int8_t sub_142983c50(struct s_142983c50_0 *a1, uint16_t a2)
     if (v4 == 0) {
         return v3;
     }
-    v5 = (void *)v2->f0x20_64;
     v6 = *(uint32_u *)a1->f0x0_64;
+    v5 = (void *)v2->f0x20_64;
     v7 = 0;
     v8 = (uint32_t)v4 - 1;
     for (;;) {

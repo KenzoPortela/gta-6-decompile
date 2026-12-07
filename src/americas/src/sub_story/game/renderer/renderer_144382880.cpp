@@ -7,7 +7,7 @@ int8_t class_1465e6290::vf17()
 {
     void *v1, *v3;
     uint64_t v2, v4;
-    uint8_t v5;
+    int8_t v5;
     uint32_t v6;
     struct class_1465e96e0 *v7;
 

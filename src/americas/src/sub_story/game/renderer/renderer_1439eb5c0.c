@@ -28,7 +28,7 @@ uint64_t sub_1439eb5c0(struct s_1439eb5c0_0 *a1)
     do {
         v3 = v1->f0x44_32;
         v4 = (struct s_1439eb5c0_32 *)sub_141bcae50(v3);
-        if (v4 == NULL) {
+        if (__builtin_expect(!!(v4 == NULL), 0)) {
             v4 = (struct s_1439eb5c0_32 *)sub_1458b32b0();
             v4->f0x10_32 = v3;
             v4->f0x14_32 = (uint32_t)sub_145351dc0(&g_14ab5cdc0, 1970);

@@ -76,7 +76,7 @@ void sub_143b0c130(struct s_143b0c130_0 *a1)
     uint128_t v2, v4, v5;
     struct s_143b0c130_33 *v3, *v7;
     float v6, v8;
-    uint32_t v9, v10;
+    int32_t v9, v10;
     uint128_t local_498;
     uint128_t local_488;
     uint128_t local_478;
@@ -130,7 +130,7 @@ int32_t sub_143b0c350(struct s_143b0c350_0 *a1)
     uint32_t local_14;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
-    if (a1->f0x14_32 != -1) {
+    if (__builtin_expect(!!(a1->f0x14_32 != -1), 0)) {
         return v1;
     }
     v2 = (struct s_143b0c350_32 *)sub_14523f870(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));

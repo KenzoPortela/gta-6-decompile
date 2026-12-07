@@ -47,7 +47,7 @@ int8_t class_146196f30__vf7(uint64_t a1, struct s_1422f29d0_0 *a2)
     sub_141aa7850(&local_14);
     v1 = *(ptr_u *)(*(uint64_u *)(((char *)(sub_140016fc0(a2, local_14))) + 8) + 176);
     v2 = VCALL(v1, 23)(v1);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));

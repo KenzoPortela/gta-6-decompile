@@ -297,7 +297,7 @@ float class_1465eaa80::vf12()
 
     v1 = (void *)this->f0x28_64;
     v2 = this->f0x24_32;
-    if ((this->f0x6c_8 & 1) == 0) {
+    if (__builtin_expect(!!((this->f0x6c_8 & 1) == 0), 0)) {
         if (v2 == 0) {
             v3 = 0.0f;
         } else {

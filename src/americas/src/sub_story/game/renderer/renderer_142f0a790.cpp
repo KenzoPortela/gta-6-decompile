@@ -27,7 +27,7 @@ int8_t sub_142f0a7e0(void *a1, uint32_t a2, uint32_t a3, void *a4)
 {
     struct s_142f0a7e0_32 *v1;
     struct s_142f0a7e0_33 *v2;
-    uint32_t v3, v5, v7, v10, v11, v12, v18, v20, v21;
+    int32_t v3, v5, v7, v10, v11, v12, v18, v20, v21;
     uint64_t v4, v6, v15, v19;
     uint8_t v8;
     void *v9, *v13, *v16, *v17;
@@ -50,7 +50,7 @@ int8_t sub_142f0a7e0(void *a1, uint32_t a2, uint32_t a3, void *a4)
     v6 = v5 & a2;
     v7 = *(uint32_u *)(v4 + (v6 << 3));
     v8 = v7 != 0;
-    if (((v7 == a2) | (v7 == 0)) == 0) {
+    if (__builtin_expect(!!(((v7 == a2) | (v7 == 0)) == 0), 1)) {
         v9 = (void *)(v4 + 8);
         do {
             v6 = (uint32_t)(((uint64_t)v9 + (v6 << 3) - v4) >> 3) & v5;

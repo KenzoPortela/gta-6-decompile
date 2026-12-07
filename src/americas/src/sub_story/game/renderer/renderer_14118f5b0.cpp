@@ -52,7 +52,7 @@ struct class_146716c30 *sub_14118f5b0(struct s_14118f5b0_0 *a1, void *a2)
 
 void sub_14118f650(struct class_14669ee68 *a1)
 {
-    if (a1 == NULL || a1->f0x78_32 != 0xf4cd3218) {
+    if (__builtin_expect(!!(a1 == NULL || a1->f0x78_32 != 0xf4cd3218), 1)) {
         return;
     }
     sub_1431a8650(((struct s_1400525e0_35 *)(((char *)((void *)a1)) + 56))); return;

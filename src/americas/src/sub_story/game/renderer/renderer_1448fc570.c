@@ -70,7 +70,7 @@ L_b13:
 L_b17:
     v17 = v1->f0x22c_f32;
     v18 = v17 * *(float_u *)(sub_141b2ec10(*(uint64_u *)(a2->f0x3b30_64 + 8)) + 472);
-    if (!(v5 > v18)) {
+    if (__builtin_expect(!!(!(v5 > v18)), 0)) {
         return v5 > v18;
     }
     v19 = v6;

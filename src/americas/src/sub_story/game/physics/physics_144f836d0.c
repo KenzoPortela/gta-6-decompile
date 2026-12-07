@@ -10,7 +10,7 @@ uint64_t sub_144f836d0(struct s_144f836d0_0 *a1, void *a2)
     uint64_t v3;
 
     v1 = a1->f0x1d_8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return (uint64_t)a2 + a1->f0x10_64;
     }
     if ((uint32_t)((uint64_t)v1 - 1) <= 4) {

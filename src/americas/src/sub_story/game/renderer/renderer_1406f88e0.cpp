@@ -138,7 +138,7 @@ void sub_1406f8b30(struct s_144ebef90_0 *a1, uint32_t a2, uint128_t a3)
 void sub_1406f8b80(struct s_1452fbe00_1 *a1, void *a2, struct s_1406f8b80_2 *a3)
 {
     if (a3 != NULL) {
-        if (((uint32_t)28 >> (a3->f0x30_32 & 0x1f)) & 1) {
+        if (__builtin_expect(!!(((uint32_t)28 >> (a3->f0x30_32 & 0x1f)) & 1), 1)) {
             sub_140c39280(((void *)(*(uint64_u *)sub_1452fb970(a1, a3))), a2); return;
         }
     }
@@ -320,8 +320,8 @@ break_b47:
     v77 = v76 - 1;
     v78 = ((a1 >> 16) ^ a1) * 0x85ebca6b;
     v79 = ((v78 >> 13) ^ v78) * 0xc2b2ae35;
-    v80 = (v79 >> 16) ^ v79;
     v81 = *(ptr_u *)&g_14759a580;
+    v80 = (v79 >> 16) ^ v79;
     v82 = (uint8_t)v80 & 0x7f;
     v83 = v80 >> 7;
     for (;;) {

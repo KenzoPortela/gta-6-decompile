@@ -158,7 +158,7 @@ void *sub_142847e80(struct s_142847e80_0 *a1)
     void *v1;
 
     v1 = (void *)sub_1450bb780(a1->f0x9c_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v1;
     }
     return VCALL(v1, 59)(v1, 1, 0, 0);
@@ -169,7 +169,7 @@ void *sub_142847ec0(struct s_142847ec0_0 *a1)
     void *v1;
 
     v1 = (void *)sub_1450bb780(a1->f0x9c_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v1;
     }
     return VCALL(v1, 59)(v1, 0, 0, 0);

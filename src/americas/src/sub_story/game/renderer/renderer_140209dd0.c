@@ -7,7 +7,7 @@ float sub_140209dd0(struct s_140209dd0_0 *a1)
 {
     uint32_t v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         v1 = 0;
     } else {
         v1 = a1->f0x14_32;

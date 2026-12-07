@@ -36,8 +36,8 @@ uint64_t class_146530890::vf4(void *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = this->f0x8_64;
     v3 = this->f0x10_16;
+    v2 = this->f0x8_64;
     v4 = (void *)(v2 + ((uint64_t)v3 << 2));
     if (v3 == 0) {
         return (v2 & 0xffffffffffffff00) | (uint8_t)(v2 != (uint64_t)v4);

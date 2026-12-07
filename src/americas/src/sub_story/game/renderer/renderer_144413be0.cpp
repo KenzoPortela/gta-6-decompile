@@ -57,7 +57,7 @@ int32_t class_14660d190::vf4(struct s_14004dc20_0 *a2)
     struct s_144413be0_36 *v20;
     uint16_t v21;
     struct s_144413be0_37 *v22;
-    int32_t v23, v26;
+    uint32_t v23, v26;
     struct s_144413be0_38 *v29;
     struct s_144413be0_39 *v37;
     struct s_144413be0_40 *v41;
@@ -133,14 +133,14 @@ int32_t class_14660d190::vf4(struct s_14004dc20_0 *a2)
                     v19 = v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7));
                     if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v19, v19, 0, 2, 4, 6), v_shuffle32x4(v19, v19, 1, 3, 5, 7))) > v16 * v16) break;
                     v20 = (struct s_144413be0_36 *)sub_144dd7540(v15->f0x9c_32);
-                    if (v20 != NULL) {
+                    if (__builtin_expect(!!(v20 != NULL), 1)) {
                         v21 = v20->f0x10_32;
                         if ((((uint8_t)v21 & 0x20) != 0 && v20->f0x898_64 != 0) || ((v21 >> 11) & 1 && v20->f0x8e8_64 != 0)) goto L_b45;
                     }
-                    if ((uint8_t)sub_144fe0120(v1, v15, 0, ((uint64_t)v11 & 0xffffffffffffff00) | 1, 1, 1) == 0) {
+                    if (__builtin_expect(!!((uint8_t)sub_144fe0120(v1, v15, 0, ((uint64_t)v11 & 0xffffffffffffff00) | 1, 1, 1) == 0), 1)) {
                         if ((uint8_t)sub_144f47340(v15) != 0) {
                             v22 = (struct s_144413be0_37 *)sub_144da10f0(v15->f0x9c_32);
-                            if (v22 == NULL) {
+                            if (__builtin_expect(!!(v22 == NULL), 1)) {
                                 v2 = (v8 & 0xffffffffffffff00) | 1;
                                 return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & (uint8_t)rbp);
                             }
@@ -197,7 +197,7 @@ int32_t class_14660d190::vf4(struct s_14004dc20_0 *a2)
                 L_b45:
                     v7 = ((char *)(v7)) + 4;
                     for (;;) {
-                        if ((uint64_t)v7 == v8) {
+                        if (__builtin_expect(!!((uint64_t)v7 == v8), 1)) {
                             v2 = 0;
                             return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & (uint8_t)rbp);
                         }
@@ -332,7 +332,7 @@ int32_t class_14660d130::vf4(struct s_14004dc20_0 *a2)
     if ((uint8_t)sub_144ef6160(v1) != 0) {
         return 0;
     }
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 1)) {
         if (sub_144f81f90(v3->f0x128_32) != 0) {
             return 0;
         }

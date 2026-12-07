@@ -137,8 +137,8 @@ struct class_1466981e0 *class_1466981e0::ctor(struct class_146698200 *a2)
                 sub_144d9c130(((uint64_t)(v11)));
                 v22 = self->f0x10_32;
             }
-            self->f0x8_64 = (uint64_t)v15;
             v10 = *(uint32_u *)v5 % v22;
+            self->f0x8_64 = (uint64_t)v15;
             v12 = ((struct s_144947190_33 *)(*(ptr_u *)(((char *)(v15)) + (v10 << 3))));
         }
         v23 = (struct s_144947190_35 *)sub_144f97130(24);

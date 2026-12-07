@@ -47,7 +47,7 @@ void sub_14286d040(struct s_14286d040_0 *a1)
 
     sub_140004b40(((struct s_140004b40_0 *)(&g_1499aaa48)));
     v1 = ((struct s_14003bf10_33 *)(*(ptr_u *)&g_148766390));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         sub_144d9dab0(((struct s_140004b40_0 *)(&g_1499aaa48))); return;
     }
     v2 = a1->f0x0_64;
@@ -269,7 +269,7 @@ float sub_14286d4f0(struct s_14286d4f0_0 *a1, void *a2)
     if (v2 == NULL) {
         v3 = a1->f0xd8_8;
         local_78 = *(uint128_t *)(((char *)((void *)a1)) + 192);
-        if ((uint8_t)sub_140c48d00(&local_78, v3) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_140c48d00(&local_78, v3) == 0), 0)) {
             return 0.0f;
         }
         sub_140ef1a90(a1, &local_98);

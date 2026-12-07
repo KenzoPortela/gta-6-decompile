@@ -15,7 +15,7 @@ int32_t sub_1451d2670(void *a1, void *a2, int32_t a3, void *a4, uint32_t a5)
         for (;;) {
             v4 = v2 << 2;
             v5 = ((uint64_t)*(uint32_u *)(a1 + v4) << 32) | *(uint32_u *)(a2 + v4);
-            if (v5 != 0) {
+            if (__builtin_expect(!!(v5 != 0), 0)) {
                 *(uint64_u *)(a4 + ((int64_t)(int32_t)v3 << 3)) = v5;
                 v6 = v3 + 1;
                 if (v6 >= v1) {

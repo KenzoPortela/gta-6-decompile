@@ -98,7 +98,7 @@ void class_146698380::dtor()
 
     this->vt = ((struct class_146698380_vtbl *)((void *)&g_146698380));
     v1 = (struct s_1459747d0_32 *)this->f0x1438_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
         if (v2 == 1) {
             sub_144e3f350(v1);

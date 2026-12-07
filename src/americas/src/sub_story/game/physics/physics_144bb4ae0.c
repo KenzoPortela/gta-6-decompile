@@ -59,7 +59,7 @@ uint64_t sub_144bb4ae0(struct s_144bb4ae0_0 *a1, uint32_t a2, uint64_t a3, uint1
         v22 = a1->f0x0_32 - 1;
         v23 = ((uint32_t)(v21 >> 33) ^ (uint32_t)v21) & v22;
         v24 = (struct s_144bb4ae0_32 *)(v19 + (v23 << 4));
-        if (v24->f0x0_64 != 0) {
+        if (__builtin_expect(!!(v24->f0x0_64 != 0), 0)) {
             v25 = (void *)(v19 + 16);
             do {
                 v23 = (uint32_t)(((v23 << 4) + (uint64_t)v25 - v19) >> 4) & v22;

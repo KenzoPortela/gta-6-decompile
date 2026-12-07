@@ -17,12 +17,12 @@ void sub_1433f4540(struct s_1433f45c0_0 *a1, struct s_1433f4540_1 *a2, uint16_t 
     int32_t v7;
     void *v8;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return;
     }
     v1 = *(ptr_u *)&g_14ab83d78;
-    v2 = a2->f0x4c_16;
     v3 = v1->f0xc_32;
+    v2 = a2->f0x4c_16;
     v4 = v2 - v3;
     if (v2 < v3 || v3 + v1->f0x9c_32 <= v2) {
         v5 = 0;

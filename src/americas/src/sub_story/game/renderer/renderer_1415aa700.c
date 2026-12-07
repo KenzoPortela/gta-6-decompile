@@ -13,7 +13,7 @@ void sub_1415aa700(struct s_1415aa700_0 *a1, struct s_1415aa700_1 *a2)
     uint64_t v3, v5;
 
     a1->f0x0_8 = 0;
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = a2->f0x20_f32;

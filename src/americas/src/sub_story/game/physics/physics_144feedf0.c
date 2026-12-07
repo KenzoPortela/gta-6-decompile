@@ -28,8 +28,8 @@ struct s_144feedf0_16 *sub_144feedf0(struct s_144feedf0_0 *a1, struct s_144feedf
     v15 = v_fmuladd32x4(v8, v_shuffle32x4(v14, v14, 0, 0, 0, 0), *(uint128_u *)((void *)v1 + 48));
     v16 = v_fmuladd32x4(v12, v_shuffle32x4(v5, v5, 0, 0, 0, 0), v_fmuladd32x4(v10, v_shuffle32x4(v4, v4, 0, 0, 0, 0), v_fmul32x4(v8, v_shuffle32x4(v3, v3, 0, 0, 0, 0))));
     v17 = a2->f0x4_32;
-    v18 = v1->f0x48_64;
     a1->f0x2a_8 = 1;
+    v18 = v1->f0x48_64;
     a1->f0x20_64 = v18;
     *(uint128_t *)a1 = v_shuffle32x4(v_fmuladd32x4(v12, v_shuffle32x4(v6, v6, 0, 0, 0, 0), v_fmuladd32x4(v10, v_shuffle32x4(v17, v17, 0, 0, 0, 0), v15)), *(uint128_u *)a1, 0, 1, 2, 7);
     v19 = (void *)a1 + 16;

@@ -18,8 +18,8 @@ uint64_t sub_143bf3e10(uint32_t a1)
         return 0;
     }
     v2 = *(ptr_u *)&g_1492ab2d8;
-    v3 = a1 >> 7;
     v4 = v2 + ((uint64_t)v1 << 3);
+    v3 = a1 >> 7;
     v5 = (uint8_t)a1 & 0x7f;
     do {
         v6 = *(ptr_u *)v2;
@@ -72,8 +72,8 @@ uint64_t sub_143bf3f00(uint64_t a1)
         return 0;
     }
     v2 = *(ptr_u *)&g_1492ab2d8;
-    v3 = (uint32_t)a1 >> 7;
     v4 = v2 + ((uint64_t)v1 << 3);
+    v3 = (uint32_t)a1 >> 7;
     v5 = (uint8_t)a1 & 0x7f;
     do {
         v6 = *(ptr_u *)v2;

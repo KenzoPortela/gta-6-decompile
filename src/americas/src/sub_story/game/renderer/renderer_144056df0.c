@@ -5,7 +5,7 @@
 
 uint64_t sub_144056df0(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2;
     uint64_t v3;
 

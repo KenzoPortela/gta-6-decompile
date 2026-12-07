@@ -7,9 +7,9 @@
 
 void sub_1439d9a30(void)
 {
-    uint32_t v1, v4, v7, v8, v9;
-    int32_t v2;
-    int64_t v3;
+    int32_t v1, v4, v7, v8, v9;
+    uint32_t v2;
+    uint64_t v3;
     uint64_t v5;
     struct s_1439d9a30_32 *v6;
 

@@ -63,7 +63,7 @@ void class_1466264d0::vf1()
         VCALL(v1, 1)(v1);
     }
     v2 = (void *)this->f0x580_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         VCALL(v2, 1)(v2); return;
     }
     return;
@@ -78,7 +78,7 @@ void class_1466266f0::vf1()
         VCALL(v1, 1)(v1);
     }
     v2 = (void *)this->f0x4c0_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         VCALL(v2, 1)(v2); return;
     }
     return;
@@ -86,7 +86,7 @@ void class_1466266f0::vf1()
 
 void class_1466263c0::vf1(uint64_t a2)
 {
-    if (this->f0x4b8_64 == a2) {
+    if (__builtin_expect(!!(this->f0x4b8_64 == a2), 0)) {
         this->f0x4b8_64 = 0;
     }
     return;

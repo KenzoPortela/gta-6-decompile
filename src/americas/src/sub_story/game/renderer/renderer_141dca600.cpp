@@ -268,8 +268,8 @@ void sub_141dca650(void)
 
 struct s_141dcae10_0 *sub_141dcae10(struct s_141dcae10_0 *a1)
 {
-    a1->f0x200_32 = 0;
     a1->f0x22e_8 = a1->f0x22e_8 & 0xef;
+    a1->f0x200_32 = 0;
     sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)a1)) + 552)), 0);
     *(uint128_t *)(((char *)((void *)a1)) + 560) = 0;
     a1->f0x248_64 = 0xffffffffffffffff;

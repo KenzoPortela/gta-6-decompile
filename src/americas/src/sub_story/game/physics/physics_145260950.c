@@ -17,7 +17,7 @@ void sub_145260950(struct s_145260950_0 *a1, struct s_145260950_1 *a2, struct s_
     struct s_145260950_32 *v1;
     void *v2, *v46;
     uint64_t v3, v4, v6, v9;
-    int32_t v5, v8;
+    uint32_t v5, v8;
     uint32_t v7;
     uint128_t v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27,
         v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41, v42, v43, v44, v45, v47,
@@ -55,9 +55,9 @@ void sub_145260950(struct s_145260950_0 *a1, struct s_145260950_1 *a2, struct s_
         }
         v9 = v8;
         v10 = *(uint128_t *)(v2 + (v9 << 4));
-        if (*(uint8_t *)((void *)a2 + v9 + 6660) == 0) {
-            v11 = *(uint128_t *)local_128;
+        if (__builtin_expect(!!(*(uint8_t *)((void *)a2 + v9 + 6660) == 0), 0)) {
             v12 = *(uint128_t *)local_138;
+            v11 = *(uint128_t *)local_128;
             v13 = v_fmul32x4(v12, v11);
             v14 = v_fadd32x4(v_shuffle32x4(v13, v13, 0, 2, 4, 6), v_shuffle32x4(v13, v13, 1, 3, 5, 7));
             v15 = v_select32x4(v_fcmp_olt32x4(v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7)), 0), v11 ^ u128(0x8000000080000000, 0x8000000080000000), v11);
@@ -194,7 +194,7 @@ void sub_145261210(int32_t a1, struct s_144da0e70_0 *a2, uint32_t a3, void *a4)
 
     v1 = *(uint64_u *)(g_146725028 + ((int64_t)a1 << 3));
     local_18 = *(uint128_t *)a4;
-    if (v1 != (uint64_t)sub_1404217d0) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_1404217d0), 0)) {
         if (v1 != (uint64_t)sub_1404217f0) {
             ((fn_t)v1)(a2, a3, &local_18);
         } else {

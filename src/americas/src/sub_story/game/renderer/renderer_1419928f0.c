@@ -93,7 +93,7 @@ void sub_141992940(struct s_141992940_0 *a1, void *a2)
             a1->f0x158_16 = v6 + 1;
             v14 = (void *)(((uint32_t)(uint16_t)v6 << 2) + a1->f0x150_64);
             sub_144fefc40(v14, v7, (__clobbered_r8 & 0xffffffffffff0000) | 39);
-            if ((uint8_t)sub_144e7ac10(v14) == 0) {
+            if (__builtin_expect(!!((uint8_t)sub_144e7ac10(v14) == 0), 0)) {
                 sub_141992af0(a1);
             }
         continue_b9:
@@ -119,7 +119,7 @@ void sub_141992af0(struct s_141992af0_0 *a1)
 void sub_141992b00(struct s_141992b00_0 *a1, void *a2, struct s_141992b00_2 *a3)
 {
     uint128_t xmm6;
-    uint32_t v1, v10, v13;
+    int32_t v1, v10, v13;
     int32_t v2;
     uint64_t v3, v4, v9, v12, v14, v31, v32;
     struct s_141992b00_32 *v5;
@@ -155,9 +155,9 @@ void sub_141992b00(struct s_141992b00_0 *a1, void *a2, struct s_141992b00_2 *a3)
         v6 = (struct s_141992b00_33 *)v5->f0x30_64;
         v7 = (void *)a3->f0x0_64;
         v8 = a3->f0x8_16;
-        if (v8 != 0) {
-            v9 = (uint64_t)v8 << 2;
+        if (__builtin_expect(!!(v8 != 0), 1)) {
             v10 = v6->f0x34_32 & 0xfffffff;
+            v9 = (uint64_t)v8 << 2;
             v11 = v10 != 0xfffffff;
             v12 = 0;
             do {

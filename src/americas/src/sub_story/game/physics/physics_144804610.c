@@ -25,7 +25,7 @@ uint64_t sub_144804610(struct s_144804610_0 *a1, uint64_t a2, uint32_t a3, void 
     struct s_144804610_34 *v6;
     struct s_144804610_35 *v7;
     uint16_t v8, v46, v51, v54;
-    uint64_t v10, v13, v14, v21, v24, v25, v27, v30, v34, v38, v42, v47, v48, v49, v56, v59;
+    int64_t v10, v13, v14, v21, v24, v25, v27, v30, v34, v38, v42, v47, v48, v49, v56, v59;
     v256_t v15, v16;
     struct s_144804610_36 *v26;
     float v28;
@@ -143,7 +143,7 @@ uint64_t sub_144804610(struct s_144804610_0 *a1, uint64_t a2, uint32_t a3, void 
     v18 = ((uint32_t (*)(FD_ANYARGS))VCALL(v7, 2))(v7, trunc128_256(v16));
     v19 = v7->f0x1c_32;
     if (v19 < v18) {
-        if (v7->f0x18_32 >= v18) {
+        if (__builtin_expect(!!(v7->f0x18_32 >= v18), 0)) {
             v20 = v19;
             v21 = v18;
             v22 = (void *)v7->f0x20_64;

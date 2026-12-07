@@ -4,7 +4,7 @@
 
 int32_t sub_141407de0(void *a1)
 {
-    if (*(uint8_t *)(a1 + 12) == 4) {
+    if (__builtin_expect(!!(*(uint8_t *)(a1 + 12) == 4), 0)) {
         if (*(uint8_t *)(a1 + 298) != 0) {
             return 2048;
         }

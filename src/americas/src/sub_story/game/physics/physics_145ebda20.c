@@ -8,7 +8,7 @@ void sub_145ebda20(uint64_t a1, struct _SYSTEMTIME *a2)
     uint8_t local_18[8];
 
     local_20 = a1;
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         a2->f0x0_64 = 0x10000000107bc;
         a2->f0x8_64 = 0;
     } else {

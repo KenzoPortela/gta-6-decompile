@@ -22,7 +22,7 @@ void sub_1447d3880(struct class_14667bc70 *a1, float a2)
     v4 = a1->f0x7c_64;
     v5 = (uint128_t)as_u32(a2);
     v6 = v_shuffle32x4(v5, v5, 0, 0, 0, 0);
-    if (v_fcmp_ole32x4(0, v6) == 0) {
+    if (__builtin_expect(!!(v_fcmp_ole32x4(0, v6) == 0), 0)) {
         a1->f0x2c_32 = 0x3d23d70a;
         v7 = 0.04f;
     } else {

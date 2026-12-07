@@ -8,7 +8,7 @@ int8_t sub_1455bb620(void *a1, uint8_t a2, float a3, float a4, uint8_t a5, uint3
     uint8_t v2, v3;
 
     v1 = as_f32(a6);
-    if ((a5 & 1) == 0) {
+    if (__builtin_expect(!!((a5 & 1) == 0), 1)) {
         return 0;
     }
     if (!(a3 + v1 >= a4)) {

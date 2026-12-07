@@ -43,7 +43,7 @@ int8_t sub_145034300(struct class_14667b360 *a1, struct s_145034300_1 *a2, uint3
     sub_145034870(a1, a2);
     sub_145034ac0(a1, a2->f0x98_16, (uint8_t)a3, v4);
     a1->f0x9a_16 = a2->f0x9a_16;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_1453c6260(a1, 0xffffffffffffffff, 0xffffffffffffffff, v4);
         v5 = (void *)a2->f0x88_64;
         if (v5 != NULL) {
@@ -60,7 +60,7 @@ int8_t sub_145034300(struct class_14667b360 *a1, struct s_145034300_1 *a2, uint3
         v7 = 1;
     }
     v8 = a1->f0x9a_16;
-    if (v8 == 0) {
+    if (__builtin_expect(!!(v8 == 0), 0)) {
         v9 = 0;
     } else if (a4 != 0) {
         v10 = 0;
@@ -80,14 +80,14 @@ int8_t sub_145034300(struct class_14667b360 *a1, struct s_145034300_1 *a2, uint3
         v9 = v8;
         do {
             v14 = *(ptr_u *)(a2->f0x70_64 + (v13 << 3));
-            if (v14 != NULL) {
+            if (__builtin_expect(!!(v14 != NULL), 0)) {
                 sub_1450349c0(a1, (uint16_t)v13, v14, 1, 0);
                 v9 = a1->f0x9a_16;
             }
             v13 = v13 + 1;
         } while (v13 < v9);
     }
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         v15 = v3->f0x8_64;
         if (v15 != 0) {
             sub_14532db80(v3->f0x0_64 - v15, v15);
@@ -168,7 +168,7 @@ int8_t sub_145034300(struct class_14667b360 *a1, struct s_145034300_1 *a2, uint3
     }
     v44 = (struct s_140793860_1 *)a2->f0x90_64;
     if (v44 != NULL) {
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             sub_140793860(a1, v44, v4);
         } else {
             a1->f0x90_64 = (uint64_t)v44;
@@ -186,7 +186,7 @@ struct s_145034810_16 *sub_145034810(struct s_145034810_0 *a1)
 
     v1 = (struct s_145034810_16 *)sub_14017d8b0(a1->f0x10_8);
     v2 = *(uint64_u *)(v1->f0x0_64 + 120);
-    if (v2 != (uint64_t)sub_145034870) {
+    if (__builtin_expect(!!(v2 != (uint64_t)sub_145034870), 0)) {
         if (v2 != (uint64_t)sub_14017d870) {
             ((fn_t)v2)(v1, a1);
         } else {

@@ -12,7 +12,7 @@ struct s_141f70a60_0 *sub_141f70a60(struct s_141f70a60_0 *a1, void *a2, struct s
     a1->f0x0_32 = 0;
     a1->f0x4_32 = *(uint32_u *)a2;
     v1 = a3->f0x0_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = a3->f0x8_64;
         if (v2 == 0) {
             *(uint128_u *)&a1->f0x98_64 = 0;

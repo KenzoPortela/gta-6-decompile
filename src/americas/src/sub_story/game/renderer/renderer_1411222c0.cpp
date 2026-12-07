@@ -17,7 +17,7 @@ void sub_1411222c0(struct s_1411222c0_0 *a1)
     uint64_t v1, v5, v7, v24, v26, v30;
     struct s_1411222c0_32 *v2;
     struct s_1411222c0_33 *v3;
-    uint32_t v4, v8, v9, v10, v11, v12, v14, v15, v18, v20, v21, v22, v23, v27, v28;
+    int32_t v4, v8, v9, v10, v11, v12, v14, v15, v18, v20, v21, v22, v23, v27, v28;
     void *v6, *v16, *v19, *v29;
     uint128_t v13, v17;
     bool v25;
@@ -26,7 +26,7 @@ void sub_1411222c0(struct s_1411222c0_0 *a1)
     if (a1->f0x20_64 == 0) {
         return;
     }
-    if (a1->f0xb8_8 != 0) {
+    if (__builtin_expect(!!(a1->f0xb8_8 != 0), 0)) {
         v1 = 0;
         sub_141122580(((struct s_140683690_44 *)(a1)), v1);
         return;
@@ -44,7 +44,7 @@ void sub_1411222c0(struct s_1411222c0_0 *a1)
         return;
     }
     v4 = v3->f0x8_32;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         v5 = 0xffffffff;
         v6 = (void *)v3->f0x10_64;
         v7 = __clobbered_r8;
@@ -69,8 +69,8 @@ void sub_1411222c0(struct s_1411222c0_0 *a1)
                     v21 = ctz32(v20);
                     if (*(uint32_u *)(((char *)(v19)) + (v21 << 5)) == v9) {
                         v22 = v15 << 4;
-                        v5 = v21 | v22;
                         v7 = v22;
+                        v5 = v21 | v22;
                         goto break_b10;
                     }
                     v23 = (v20 - 1) & v20;
@@ -90,7 +90,7 @@ break_b10:
     v25 = (uint32_t)v5 != -1;
     v26 = v25 ? (v25 ? v24 + ((uint64_t)((uint32_t)v5 >> 4) * 528 + (uint64_t)v6) + 16 : 0) + 8 : (uint64_t)v3 + 24;
     v27 = *(uint32_u *)(v26 + 16);
-    if (v27 == 2) {
+    if (__builtin_expect(!!(v27 == 2), 1)) {
         if ((*(uint32_u *)&g_14ab5cdc0 & 0xfffffffb) != 0) {
             v1 = 0;
             sub_141122580(((struct s_140683690_44 *)(a1)), v1);
@@ -117,14 +117,14 @@ break_b10:
     }
     v29 = *(ptr_u *)(v26 + 8);
     if (v29 != NULL) {
-        if (((uint8_t (*)(FD_ANYARGS))VCALL(v29, 1))(v29, &g_14ab5cdc0, v7, v5)   == 0) {
+        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v29, 1))(v29, &g_14ab5cdc0, v7, v5)   == 0), 1)) {
             v1 = 0;
             sub_141122580(((struct s_140683690_44 *)(a1)), v1);
             return;
         }
         v24 = __clobbered_rdx;
     }
-    if (*(uint64_u *)v26 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)v26 == 0), 0)) {
         v1 = (v24 & 0xffffffffffffff00) | 1;
         sub_141122580(((struct s_140683690_44 *)(a1)), v1);
         return;

@@ -14,7 +14,7 @@
 int8_t class_146277420::vf2(struct s_1426c4830_1 *a2)
 {
     uint64_t v1, v2;
-    int64_t v3;
+    uint64_t v3;
     float v4;
     uint128_t v5, v6, v7, v8;
     uint128_t local_48;

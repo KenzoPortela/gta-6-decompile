@@ -32,8 +32,8 @@ void sub_142475990(void *a1)
             v12 = v9;
         } else {
             *(uint128_u *)a1 = *(uint128_u *)v3;
-            v13 = *(uint32_u *)&g_1475a7ed0;
             v1 = *(uint64_u *)&g_1475a7ed8;
+            v13 = *(uint32_u *)&g_1475a7ed0;
             v12 = v13 - 1;
             v5 = v13;
             a1 = v3;

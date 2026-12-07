@@ -86,7 +86,7 @@ struct class_146535f90 *class_146535f90::deleting_dtor(uint64_t a2)
     this->vt = ((struct class_146535f90_vtbl *)((void *)&g_146535f90));
     v1 = (void *)this->f0x38_64;
     v2 = this->f0x34_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = ((uint64_t)v2 << 8) + ((uint64_t)v2 << 3);
         do {
             VCALL(v1, 0)(v1, 0);
@@ -174,7 +174,7 @@ void sub_143bfaf10(struct s_143bfaf10_0 *a1, uint32_t a2)
         }
     }
     a1->f0x34_32 = a2;
-    if (a1->f0x30_32 <= a2) {
+    if (__builtin_expect(!!(a1->f0x30_32 <= a2), 0)) {
         return;
     }
     if (a2 == 0) {
@@ -346,7 +346,7 @@ void sub_143bfb2c0(struct s_143bfb2c0_0 *a1, uint32_t a2)
 
 uint64_t class_146535f90::vf1(uint32_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
     struct class_146535fa8 *v2;
     uint64_t v3, v4, v6, v7, v8, v9, v10;
     void *v5;
@@ -465,7 +465,7 @@ uint64_t sub_143bfb690(void *a1, uint64_t a2, uint32_t a3)
     v6 = 0;
     do {
         v7 = *(uint64_u *)(((char *)(v3)) + v6 + 80);
-        if (v7 != 0) {
+        if (__builtin_expect(!!(v7 != 0), 1)) {
             v7 = ((fn_t)v7)(((uint64_t)v5 + v6) & 0xfffffffffffffff0, a2, a3);
         }
         v6 = v6 + 104;
@@ -478,7 +478,7 @@ void sub_143bfb6f0(struct s_143bfb6f0_0 *a1, uint32_t a2, uint32_t a3, struct s_
     uint64_t v1, v2, v4;
     uint32_t v3;
 
-    if ((a1->f0x2c1_8 & 0x10) == 0 || a1->f0x8_64 < 16) {
+    if (__builtin_expect(!!((a1->f0x2c1_8 & 0x10) == 0 || a1->f0x8_64 < 16), 1)) {
         return;
     }
     v1 = sub_1452f70d0(a2, a3, 0, 0);
@@ -489,7 +489,7 @@ void sub_143bfb6f0(struct s_143bfb6f0_0 *a1, uint32_t a2, uint32_t a3, struct s_
     if (((a4 == NULL) | ((uint32_t)v1 != 7)) == 0) {
         v3 = a4->f0x78_32;
         if (v3 != -1) {
-            if (((uint8_t)v2 | (uint8_t)sub_143bfae40(a1->f0x134_32, ((struct s_1400554e0_0 *)(a1->f0x138_64)), v3)) == 0) {
+            if (__builtin_expect(!!(((uint8_t)v2 | (uint8_t)sub_143bfae40(a1->f0x134_32, ((struct s_1400554e0_0 *)(a1->f0x138_64)), v3)) == 0), 1)) {
                 return;
             }
             goto L_b9;

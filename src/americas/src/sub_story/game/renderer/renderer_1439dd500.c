@@ -36,7 +36,7 @@ int8_t sub_1439dd580(uint64_t a1)
     uint64_t v3;
 
     v1 = atomic_add32((uint64_t)&g_149188b80, 1);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         __trap("bp");
     }
     if ((uint32_t)a1 == 0) {

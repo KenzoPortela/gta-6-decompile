@@ -48,7 +48,7 @@ void sub_145236bc0(struct s_145236bc0_0 *a1, uint128_t a2)
     v3 = v2 + 156;
     v4 = *(uint32_u *)v3;
     v5 = (struct s_145236bc0_32 *)sub_144fe37f0(v4);
-    if (v5 == NULL) {
+    if (__builtin_expect(!!(v5 == NULL), 0)) {
         v6 = NULL;
     } else {
         v7 = v5->f0x30_32;
@@ -68,7 +68,7 @@ void sub_145236bc0(struct s_145236bc0_0 *a1, uint128_t a2)
                 v17 = v13 + (uint64_t)v16 * 144;
                 v18 = *(uint128_t *)v17;
                 v19 = movemask8x16(v_eq8x16(v18, v_shuffle8x16(v14, v14, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v19 != 0) {
+                if (__builtin_expect(!!(v19 != 0), 0)) {
                     v20 = (uint16_t)v19;
                     do {
                         v21 = ctz32(v20);
@@ -196,7 +196,7 @@ uint128_t sub_145237130(uint64_t a1, struct s_144ec2da0_0 *a2)
 {
     uint8_t local_10[8];
 
-    if ((uint8_t)(*(uint8_t *)((a1 & 0xfffffffffffffff0) + 250) - 9) > 2) {
+    if (__builtin_expect(!!((uint8_t)(*(uint8_t *)((a1 & 0xfffffffffffffff0) + 250) - 9) > 2), 0)) {
         return sub_1450487e0(a2) ^ u128(0x8000000080000000, 0x8000000080000000);
     }
     sub_144ec2da0(a2, local_10, 0x74d5e09100000000);
@@ -250,7 +250,7 @@ void sub_145237270(struct s_145237270_0 *a1, void *a2, uint128_t a3, float a4, u
     v4 = a1->f0xc_f32;
     v5 = a1->f0x4_f32;
     v6 = v4 - v3;
-    if (!(v6 >= 1e-6f)) {
+    if (__builtin_expect(!!(!(v6 >= 1e-6f)), 0)) {
         v7 = as_f32((uint32_t)-(int32_t)(v4 <= a4) & as_u32(v5));
     } else {
         v8 = (a4 - v3) / v6;
@@ -259,7 +259,7 @@ void sub_145237270(struct s_145237270_0 *a1, void *a2, uint128_t a3, float a4, u
     v9 = *(float_u *)((void *)a1 + ((uint32_t)v2 << 4));
     v10 = v9 + v7;
     v11 = a1->f0x0_f32 - v9;
-    if (0.0f > as_f32((uint32_t)a3)) {
+    if (__builtin_expect(!!(0.0f > as_f32((uint32_t)a3)), 0)) {
         v12 = f32_fma(-(v11 + a1->f0x18_f32), as_f32((uint32_t)a3), v10);
     } else {
         v12 = f32_fma(v11 + a1->f0x14_f32, as_f32((uint32_t)a3), v10);
@@ -271,14 +271,14 @@ void sub_145237270(struct s_145237270_0 *a1, void *a2, uint128_t a3, float a4, u
         v16 = f32_fma(v14, v1, v15);
         v17 = !(v16 > v13);
     } else {
-        if (!(v15 > v13)) {
+        if (__builtin_expect(!!(!(v15 > v13)), 1)) {
             return;
         }
         v16 = f32_fma(-v14, v1, v15);
         v17 = !(v13 > v16);
     }
     *(float_u *)a2 = v16;
-    if (v17) {
+    if (__builtin_expect(!!(v17), 1)) {
         return;
     }
     *(float_u *)a2 = v13;

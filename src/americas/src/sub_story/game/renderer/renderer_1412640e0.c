@@ -29,7 +29,7 @@ uint64_t sub_1412640e0(struct s_1412640e0_0 *a1)
     v1 = a1->f0x20_32;
     if (((uint8_t)v1 & 6) != 0) {
         a1->f0x20_32 = v1 & 0xfffffffd;
-        if (((uint8_t)v1 & 4) != 0) {
+        if (__builtin_expect(!!(((uint8_t)v1 & 4) != 0), 0)) {
             a1->f0x20_32 = v1 & 0xfffffff9;
             ((void (*)(FD_ANYARGS))sub_140718800)(a1,   &xmm0);
         }
@@ -39,7 +39,7 @@ uint64_t sub_1412640e0(struct s_1412640e0_0 *a1)
         *(uint128_u *)&a1->f0x8_64 = v_eq32x4(xmm0, xmm0);
     }
     v3 = (struct s_1412643b0_0 *)a1->f0x90_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_1412643b0(v3, a1->f0x98_64);
         *(uint128_t *)&a1->f0x90_64 = 0;
     }
@@ -108,7 +108,7 @@ void sub_141264270(struct s_141264270_0 *a1)
     struct s_14503e5c0_0 *v10;
     struct class_14663bde0 *v11;
 
-    if (a1->f0x30_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x30_64 != 0), 0)) {
         v1 = 0;
         for (;;) {
             sub_141264380(a1->f0x18_64 + 3736, *(uint64_u *)(a1->f0x28_64 + (v1 << 3)));

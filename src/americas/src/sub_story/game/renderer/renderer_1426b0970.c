@@ -5,7 +5,7 @@
 
 void sub_1426b0970(struct s_1426b0970_0 *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         a1->f0x20_8 = a1->f0x20_8 & 0xfd;
     }
     return;

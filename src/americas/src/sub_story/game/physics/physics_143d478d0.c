@@ -38,7 +38,7 @@ int32_t sub_143d47900(struct s_143d47900_0 *a1, uint32_t a2, void *a3)
     }
     v3 = *(ptr_u *)&g_14abbe2e8;
     v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)(v2 & 0x1ffff) << 2));
-    if ((~v4 & v3->f0x30_32) == 0 && (v4 & 0x7fe0000) == (v2 & 0xfffe0000)) {
+    if (__builtin_expect(!!((~v4 & v3->f0x30_32) == 0 && (v4 & 0x7fe0000) == (v2 & 0xfffe0000)), 1)) {
         if (v3->f0x0_64 == 0 || a1->f0xa4_32 == -1) {
             return 0;
         }

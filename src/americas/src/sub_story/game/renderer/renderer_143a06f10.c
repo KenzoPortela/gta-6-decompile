@@ -62,7 +62,7 @@ void sub_143a06f10(uint32_t a1, uint8_t a2, void *a3)
         v23 = *(uint128_t *)(v22 + 48);
         v24 = *(uint128_t *)(v22 + 64);
         v25 = v18->f0x48_16;
-        if ((v25 & 0x20) != 0) {
+        if (__builtin_expect(!!((v25 & 0x20) != 0), 0)) {
             v26 = v_fsub32x4(v24, v23);
             v20 = f32_fma(as_f32((uint32_t)v26) * as_f32((uint32_t)v_shuffle32x4(v26, v26, 1, 1, 3, 3)), as_f32((uint32_t)v_shuffle64x2(v26, v26, 1, 2)), v20);
         } else if ((v25 & 0x10) == 0) {

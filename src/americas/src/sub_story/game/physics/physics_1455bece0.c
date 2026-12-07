@@ -5,7 +5,7 @@
 
 void sub_1455bece0(struct s_1455bece0_0 *a1, void *a2, uint32_t a3)
 {
-    if ((a1->f0x7e_8 & 4) == 0) {
+    if (__builtin_expect(!!((a1->f0x7e_8 & 4) == 0), 0)) {
         *(v256_u *)a2 = v256(0, 0, 0, 0);
         return;
     }

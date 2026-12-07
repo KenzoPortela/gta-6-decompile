@@ -8,7 +8,7 @@ int8_t sub_143bb5f40(void *a1, void *a2)
     uint8_t v1;
     int32_t v2;
 
-    if (a1 == NULL || a2 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL || a2 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = *(uint32_u *)a1;
@@ -28,7 +28,7 @@ void sub_143bb5f60(struct s_143bb5f60_0 *a1, void *a2, void *a3)
     v1 = a3 - 8;
     v2 = a2 + ((int64_t)((uint64_t)a3 - (uint64_t)a2) >> 4 << 3);
     v3 = (int64_t)((uint64_t)v1 - (uint64_t)a2) >> 3;
-    if (v3 < 41) {
+    if (__builtin_expect(!!(v3 < 41), 0)) {
         v4 = *(ptr_u *)a2;
         v5 = *(ptr_u *)v2;
         if ((uint8_t)sub_143bb5f40(v5, v4) != 0) {
@@ -81,7 +81,7 @@ void sub_143bb5f60(struct s_143bb5f60_0 *a1, void *a2, void *a3)
         }
         v24 = v2 + v13;
         v25 = *(ptr_u *)v24;
-        if ((uint8_t)sub_143bb5f40(v25, v21) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_143bb5f40(v25, v21) != 0), 1)) {
             *(ptr_u *)v24 = v21;
             *(ptr_u *)v2 = v25;
             v26 = v2 + (v22 << 3);

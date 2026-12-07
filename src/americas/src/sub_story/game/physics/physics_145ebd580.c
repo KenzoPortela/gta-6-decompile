@@ -12,7 +12,7 @@ void sub_145ebd580(uint32_t a1, void *a2, uint8_t a3)
     v1 = *(ptr_u *)&g_14a4b9c50;
     if (v1->f0x344_32 > a1) {
         v2 = v1->f0x348_64 + ((uint64_t)a1 << 3);
-        if (*(uint64_u *)v2 == 0) {
+        if (__builtin_expect(!!(*(uint64_u *)v2 == 0), 1)) {
             *(uint64_u *)v2 = a3 | ((uint64_t)*(uint32_u *)a2 << 8);
         }
     }

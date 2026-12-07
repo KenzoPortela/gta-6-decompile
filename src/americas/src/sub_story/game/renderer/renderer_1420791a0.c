@@ -11,12 +11,12 @@ int8_t sub_1420791a0(struct s_1420791a0_0 *a1)
     uint64_t v4, v5, v6;
 
     v1 = a1->f0x34_32;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 0)) {
         v2 = 0;
     } else {
         v3 = *(ptr_u *)a1->f0x38_64;
         v4 = VCALL(v3, 8)(v3);
-        if ((uint8_t)v4 != 0) {
+        if (__builtin_expect(!!((uint8_t)v4 != 0), 0)) {
             v2 = 1;
         } else {
             v5 = (int64_t)v1 - 1;

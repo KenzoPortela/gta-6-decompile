@@ -172,8 +172,8 @@ void sub_1415a4580(struct s_1415a4580_0 *a1, uint32_t a2)
         *(uint32_u *)local_88 = 0;
         *(ptr_u *)&local_88[8] = v2;
         v5 = (uint8_t)(v3 >> 55) & 1;
-        *(uint32_u *)&local_68[56] = v4;
         *(uint8_t *)&local_68[80] = v5;
+        *(uint32_u *)&local_68[56] = v4;
         *(uint8_t *)&local_68[81] = (uint8_t)(v3 >> 53) & 1;
         *(uint128_u *)&local_88[16] = *(uint128_u *)((void *)a1 + 80);
         sub_1415a4570(v1, local_68, local_88, ((v3 >> 55) & 0xffffffffffffff00) | v5);

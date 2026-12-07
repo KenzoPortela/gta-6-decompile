@@ -16,15 +16,15 @@ void sub_14118f6e0(struct s_14118f6e0_0 *a1)
     struct s_14118f6e0_36 *v18;
 
     v1 = a1->f0x1c_32;
-    if (v1 != 0) {
-        v2 = (void *)a1->f0x20_64;
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v3 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 5);
+        v2 = (void *)a1->f0x20_64;
         v4 = 0;
         for (;;) {
             v5 = *(ptr_u *)(v2 + v4 + 24);
             if (v5 != NULL) {
                 v6 = atomic_add32((uint64_t)&v5->f0x8_32, 0xffffffff);
-                if (v6 == 1) {
+                if (__builtin_expect(!!(v6 == 1), 0)) {
                     VCALL(v5, 1)(v5);
                     v7 = atomic_add32((uint64_t)&v5->f0xc_32, 0xffffffff);
                     if (v7 == 1) {
@@ -38,7 +38,7 @@ void sub_14118f6e0(struct s_14118f6e0_0 *a1)
     }
     a1->f0x1c_32 = 0;
     v8 = a1->f0x2c_32;
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 0)) {
         v9 = (void *)a1->f0x30_64;
         v10 = ((uint64_t)v8 << 3) + ((uint64_t)v8 << 5);
         v11 = 0;
@@ -80,7 +80,7 @@ void sub_14118f810(struct s_14118f810_0 *a1)
     struct s_14118f810_32 *v12;
 
     v1 = a1->f0x44_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x48_64;
         v3 = (uint64_t)v1 << 4;
         v4 = 0;
@@ -102,7 +102,7 @@ void sub_14118f810(struct s_14118f810_0 *a1)
     }
     a1->f0x44_32 = 0;
     v8 = a1->f0x54_32;
-    if (v8 == 0) {
+    if (__builtin_expect(!!(v8 == 0), 1)) {
         a1->f0x54_32 = 0;
         return;
     }

@@ -10,17 +10,17 @@ void *sub_1430c63e0(void *a1)
     uint32_t v3, v4;
 
     v1 = *(ptr_u *)a1;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return a1;
     }
     v2 = (struct s_1430c63e0_33 *)v1->f0x18_64;
     v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
-    if (v3 == 1) {
+    if (__builtin_expect(!!(v3 == 1), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     if (v2 != NULL) {
         v4 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
-        if (v4 == 1) {
+        if (__builtin_expect(!!(v4 == 1), 0)) {
             VCALL(v2, 0)(v2, 1);
         }
     }

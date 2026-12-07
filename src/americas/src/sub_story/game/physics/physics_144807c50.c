@@ -27,8 +27,8 @@ int32_t sub_144807c50(int32_t a1, void *a2, void *a3, float a4, uint64_t a5, uin
     if (a1 < 1) {
         v10 = 0;
     } else {
-        v11 = a4 + v8;
         v12 = v9 + a4;
+        v11 = a4 + v8;
         v13 = (v7 - v9) * 0.5f * (1.0f / v11);
         v14 = 0;
         v15 = *(uint128_t *)v6;
@@ -38,7 +38,7 @@ int32_t sub_144807c50(int32_t a1, void *a2, void *a3, float a4, uint64_t a5, uin
         v18 = 1;
         do {
             v19 = 0.0f >= v11;
-            if (!v19) {
+            if (__builtin_expect(!!(!v19), 0)) {
                 v20 = v_shuffle32x4(v15 ^ u128(0x8000000080000000, 0x8000000080000000), v15, 0, 1, 2, 7);
                 v21 = v_shuffle32x4(v20, v20, 1, 2, 4, 7);
                 v22 = v_fsub32x4(*(uint128_t *)(a2 + v14), v16);

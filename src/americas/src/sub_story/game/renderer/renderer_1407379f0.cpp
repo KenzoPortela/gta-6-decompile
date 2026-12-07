@@ -19,7 +19,7 @@ int8_t class_1463d97e0::vf13()
     v3 = (uint8_t)v2 << 6;
     v4 = (v2 & 0xffffffffffffff00) | v3;
     this->f0x435_8 = (this->f0x435_8 & 0xbf) | v3;
-    if (*(uint8_t *)&g_149aa53b8 != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_149aa53b8 != 1), 0)) {
         v5 = 1.0f;
     } else {
         v4 = ((int8_t (*)(FD_ANYARGS))sub_14501aca0)(0x168ab7f1, 0.0f,   &v6);

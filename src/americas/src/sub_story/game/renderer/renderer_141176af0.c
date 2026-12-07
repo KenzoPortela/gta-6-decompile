@@ -33,9 +33,9 @@ __regs_t sub_141176af0(struct s_141176af0_0 *a1, struct s_141176af0_1 *a2)
     uint64_t local_40;
 
     v1 = ((uint64_t (*)(FD_ANYARGS))sub_14074bdc0)(a1->f0x8_8, a2,   &v2);
-    if ((uint32_t)v1 != 59) {
-        if ((int32_t)v1 <= 81) {
-            if ((int32_t)v1 >= 81) {
+    if (__builtin_expect(!!((uint32_t)v1 != 59), 0)) {
+        if (__builtin_expect(!!((int32_t)v1 <= 81), 0)) {
+            if (__builtin_expect(!!((int32_t)v1 >= 81), 1)) {
                 a1->f0x78_8 = 0;
                 return __tailcall(sub_141176e60(a1));
             }
@@ -51,7 +51,7 @@ __regs_t sub_141176af0(struct s_141176af0_0 *a1, struct s_141176af0_1 *a2)
         if ((uint32_t)v1 == 84) {
             return __tailcall(sub_141176e60(a1));
         }
-        if ((uint32_t)v1 != 82) {
+        if (__builtin_expect(!!((uint32_t)v1 != 82), 0)) {
             return __regs(  v1,   v2);
         }
         a1->f0x78_8 = 0;
@@ -59,7 +59,7 @@ __regs_t sub_141176af0(struct s_141176af0_0 *a1, struct s_141176af0_1 *a2)
     }
     sub_1411494f0(a1, a2->f0x1c_32);
     ((void (*)(FD_ANYARGS))sub_141176e70)(a1, a2->f0x20_32, 0, (a2->f0x28_8 & 2) >> 1,   &v2);
-    if ((a2->f0x28_8 & 1) != 0) {
+    if (__builtin_expect(!!((a2->f0x28_8 & 1) != 0), 0)) {
         if (a1->f0x78_8 == 0) {
             a1->f0x78_8 = 1;
             sub_1401807d0(local_4c, 0x2b48c234, a1->f0x68_32, 0);
@@ -95,7 +95,7 @@ __regs_t sub_141176af0(struct s_141176af0_0 *a1, struct s_141176af0_1 *a2)
         return __regs(  v12,   v2);
     }
     v13 = (struct s_1454ba180_0 *)sub_14515d910(v11);
-    if (v13 == NULL) {
+    if (__builtin_expect(!!(v13 == NULL), 0)) {
         a1->f0x6c_32 = 0;
         v14 = 0;
     } else {
@@ -140,7 +140,7 @@ __regs_t sub_141176af0(struct s_141176af0_0 *a1, struct s_141176af0_1 *a2)
         sub_1401807d0(local_4c, 0xea5d9ff6, v25, 0);
         ((void (*)(FD_ANYARGS))sub_141176ef0)(local_4c, v24,   &v2,   &v1);
     }
-    if (v21 == 0) {
+    if (__builtin_expect(!!(v21 == 0), 1)) {
         if (as_f32((uint32_t)v24) >= 160.93f) {
             return __regs(  v1,   v2);
         }

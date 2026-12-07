@@ -19,7 +19,7 @@ void sub_14141e340(struct s_14141e340_0 *a1, void *a2, struct s_14141e340_2 *a3,
 
     v1 = a5;
     *(uint128_t *)((void *)a1 + 64) = *(uint128_t *)a2;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(uint128_t *)a3;
         v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);
         v4 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));

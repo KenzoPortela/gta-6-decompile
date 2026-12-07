@@ -9,7 +9,7 @@ void sub_1453f71f0(struct s_1453f71f0_0 *a1, struct s_1453f71f0_1 *a2)
     uint8_t v2;
     float v3;
 
-    if (a2->f0x4_8 != 0) {
+    if (__builtin_expect(!!(a2->f0x4_8 != 0), 0)) {
         v1 = (void *)&g_146b4d748;
         v2 = f32_to_i32_trunc(*(float_u *)&g_146b4d744 * 255.0f);
     } else {

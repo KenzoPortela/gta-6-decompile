@@ -9,7 +9,7 @@ int8_t sub_1430c32d0(struct s_1430c32d0_0 *a1, uint32_t a2, int32_t a3)
     int32_t v2;
 
     v1 = (void *)a1->f0x18_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         return (*(uint32_u *)v1 >> (a2 & 0x1f)) & 1;
     }
     v2 = 0;

@@ -9,8 +9,8 @@ void sub_141987520(struct s_141987520_0 *a1)
     uint32_t v2;
     int32_t v3;
 
-    a1->f0x390_32 = 250;
     v1 = *(uint64_u *)&g_146df5b88;
+    a1->f0x390_32 = 250;
     v2 = *(uint32_u *)&g_149e38ff4;
     v3 = *(uint32_u *)&g_149e38ff8 - v2;
     v4 = (uint64_t)(uint32_t)v1 * 0x5cdcfaa7 + (v1 >> 32);

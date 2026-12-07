@@ -13,7 +13,7 @@
 __regs_t sub_144552ba0(struct s_144552ba0_0 *a1)
 {
     uint128_t xmm0;
-    uint32_t v1, v4, v5, v6, v7;
+    int32_t v1, v4, v5, v6, v7;
     uint64_t v2, v8, v9, v14;
     struct s_144552ba0_32 *v3;
     void *v10, *v11;
@@ -47,16 +47,16 @@ __regs_t sub_144552ba0(struct s_144552ba0_0 *a1)
     v10 = (void *)(v8 + v9);
     v11 = *(ptr_u *)v10;
     v12 = a1->f0x8_32;
-    if ((v12 & 6) != 0) {
+    if (__builtin_expect(!!((v12 & 6) != 0), 0)) {
         v8 = VTCALL(v11, 44)(v10, v9, v11, v7,   &xmm0);
     } else {
         v8 = VTCALL(v11, 45)(v10, 1, v11, v7,   &xmm0);
     }
-    if (v8 == 0) {
+    if (__builtin_expect(!!(v8 == 0), 0)) {
         return __regs(  v8,   xmm0);
     }
     v13 = (struct s_1404cc440_0 *)VCALL(v8, 44)(v8,   &xmm0);
-    if ((v12 & 2) != 0) {
+    if (__builtin_expect(!!((v12 & 2) != 0), 0)) {
         v8 = sub_144dd9c70(v13, 0xd30a036b);
     } else {
         v8 = ((void * (*)(FD_ANYARGS))sub_1452cd000)(v13, 0xd30a036b,   &xmm0);

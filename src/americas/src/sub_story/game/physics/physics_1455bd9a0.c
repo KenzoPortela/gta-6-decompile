@@ -15,7 +15,7 @@ int32_t sub_1455bd9a0(struct s_1455bd9a0_0 *a1)
 
     if ((a1->f0x24_8 & 2) != 0) {
         v1 = *(ptr_u *)&g_14a922f70;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 1)) {
             v2 = (rax & 0xffffffffffff0000) | 0xffff;
         } else {
             v3 = *(uint32_u *)(a1->f0x10_64 + 24);

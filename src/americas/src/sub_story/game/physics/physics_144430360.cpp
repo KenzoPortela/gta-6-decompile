@@ -18,7 +18,7 @@ int8_t class_146622938::vf1(uint64_t a2, struct s_144430360_2 *a3, struct s_1410
         this->f0x70_f32 = f32_min_x86(this->f0x70_f32, v1);
     } else {
         this->f0x70_f32 = v1;
-        if (!(0.0f >= a4->f0x30_f32)) {
+        if (__builtin_expect(!!(!(0.0f >= a4->f0x30_f32)), 0)) {
             v2 = *(uint128_t *)(((char *)((void *)a4)) + 16);
             v3 = ((struct s_1411774d0_35 *)(*(ptr_u *)(*(uint64_u *)(this->f0x8_64 + 8) + 32)));
             if (v3->f0x10_8 == 6) {

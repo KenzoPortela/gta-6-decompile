@@ -9,7 +9,7 @@ int32_t sub_141754280(struct s_141754280_0 *a1)
     uint32_t v2;
     uint64_t v3;
 
-    if (a1->f0x140_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x140_32 != 0), 1)) {
         v1 = (void *)a1 + 128;
         v2 = 0;
         v3 = 0;
@@ -30,7 +30,7 @@ int32_t sub_1417542d0(struct s_1417542d0_0 *a1)
     uint32_t v1;
     uint64_t v2;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 1)) {
         v1 = 0;
         for (;;) {
             v2 = VCALL(a1, 7)(a1);

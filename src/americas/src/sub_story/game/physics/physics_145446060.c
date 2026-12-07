@@ -55,7 +55,7 @@ int32_t sub_145446060(uint128_t a1, uint128_t a2, uint64_t a3, uint128_t a4, uin
         v35 = movemask64x2(v_sext32to64x2((uint64_t)v_eq32x4(v32, 0)));
         v36 = (v35 & 2) != 0 ? 0xffffffff : (uint32_t)(v32 >> 32);
         v37 = (v35 & 1) != 0 ? 0xffffffff : (uint32_t)v32;
-        if ((uint32_t)(v34 >> 32) == v36) {
+        if (__builtin_expect(!!((uint32_t)(v34 >> 32) == v36), 0)) {
             v38 = as_f32((uint32_t)v_shuffle32x4(v28, v28, 1, 1, 3, 3));
             if (((uint8_t)(v31 >> 32) & 1) != 0) {
                 v38 = as_f32(as_u32(v38) ^ 0x80000000);
@@ -76,9 +76,9 @@ int32_t sub_145446060(uint128_t a1, uint128_t a2, uint64_t a3, uint128_t a4, uin
         } else {
             v39 = v36;
         }
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             v41 = as_f32((uint32_t)v_fsub32x4(v25, v27));
-            if (!(f32_max_x86(as_f32(as_u32(v41) ^ 0x80000000), v41) > 1e-5f)) {
+            if (__builtin_expect(!!(!(f32_max_x86(as_f32(as_u32(v41) ^ 0x80000000), v41) > 1e-5f)), 0)) {
                 return 2;
             }
             v42 = *(uint128_t *)v2;

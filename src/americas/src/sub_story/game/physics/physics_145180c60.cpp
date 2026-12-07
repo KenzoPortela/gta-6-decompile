@@ -12,7 +12,7 @@ int8_t class_1464889f0::vf4(uint64_t a2, void *a3)
 
     v1 = this->f0x14_32;
     v2 = ((char *)(a3)) + (uint64_t)*(uint32_u *)a3 * 2520 + 16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return sub_1402b5680(((struct s_1401a3360_32 *)(v2)), this->f0x8_32);
     }
     v3 = (void *)this->f0x18_64;

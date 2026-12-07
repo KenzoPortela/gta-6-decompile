@@ -35,7 +35,7 @@ void sub_14198c080(struct s_14198c080_0 *a1, struct s_14198c080_1 *a2)
 
     a1->f0x18_64 = (uint64_t)a2;
     v1 = a2->f0x60_64;
-    if ((uint8_t)sub_14198c140(v1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14198c140(v1) == 0), 1)) {
         return;
     }
     v2 = (struct s_14198c080_32 *)sub_14198c290(v1);

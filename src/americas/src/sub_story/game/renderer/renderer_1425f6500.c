@@ -17,8 +17,8 @@ int8_t sub_1425f6500(struct s_1425f6500_0 *a1)
     if (*(uint8_t *)&g_1498f6f80 == 1) {
         VCALL(a1, 71)(a1, local_38,   &v1);
         v2 = *(uint128_t *)local_38;
-        v3 = *(uint128_t *)&local_38[16];
         v4 = *(uint128_t *)&g_1498f6f90;
+        v3 = *(uint128_t *)&local_38[16];
         v5 = v_fmul32x4(v4, v4);
         v6 = v_fmax_x86_32x4(0, v_fmuladd32x4(u128(0x3f0000003f000000, 0x3f0000003f000000), v_fsub32x4(v2, v3), v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fadd32x4(v3, v2), v4) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff)));
         v7 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);

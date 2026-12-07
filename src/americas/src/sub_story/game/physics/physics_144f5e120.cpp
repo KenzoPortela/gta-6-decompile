@@ -21,9 +21,9 @@ void class_146209258::sub_144f5e120()
     v1 = (void *)this->f0x48_64;
     v2 = this->f0x44_32;
     if (v2 == 0) {
-        this->f0x1b0_32 = 0;
         v3 = (void *)this->f0x88_64;
         v4 = this->f0x84_32;
+        this->f0x1b0_32 = 0;
         sub_1400c5510(v3, ((char *)(v3)) + (v4 << 3), v4); return;
     }
     v5 = (uint64_t)v2 << 3;
@@ -33,8 +33,8 @@ void class_146209258::sub_144f5e120()
         if ((v6->f0x518_8 & 1) == 0) {
             v8 = (struct s_144f5e120_33 *)v6->f0x100_64;
             v9 = (struct s_144f5e320_1 *)v6->f0x118_64;
-            if (v9 != NULL) {
-                if ((v8->f0x1bc_8 & 0x10) == 0) {
+            if (__builtin_expect(!!(v9 != NULL), 0)) {
+                if (__builtin_expect(!!((v8->f0x1bc_8 & 0x10) == 0), 0)) {
                     sub_141363250(v6);
                     goto L_b8;
                 }
@@ -66,7 +66,7 @@ void class_146209258::sub_144f5e120()
                 goto L_b8;
             }
             v16 = this->f0x84_32;
-            if (v16 == this->f0x80_32) {
+            if (__builtin_expect(!!(v16 == this->f0x80_32), 0)) {
                 sub_145791040(((struct s_140a7ac70_2 *)(((char *)((void *)this)) + 128)), (v16 > 1 ? v16 >> 1 : 1) + v16);
                 v17 = this->f0x84_32;
                 v18 = (void *)this->f0x88_64;
@@ -81,8 +81,8 @@ void class_146209258::sub_144f5e120()
     L_b8:
         v6 = ((struct s_140007c20_0 *)(*(ptr_u *)(((char *)(v1)) + v7)));
         if (v6 == NULL) {
-            this->f0x1b0_32 = 0;
             v3 = (void *)this->f0x88_64;
+            this->f0x1b0_32 = 0;
             v4 = this->f0x84_32;
             sub_1400c5510(v3, ((char *)(v3)) + (v4 << 3), v4); return;
         }
@@ -92,8 +92,8 @@ void class_146209258::sub_144f5e120()
             break;
         }
     }
-    this->f0x1b0_32 = 0;
     v3 = (void *)this->f0x88_64;
+    this->f0x1b0_32 = 0;
     v4 = this->f0x84_32;
     sub_1400c5510(v3, ((char *)(v3)) + (v4 << 3), v4); return;
 }
@@ -107,7 +107,7 @@ int8_t sub_144f5e320(void *a1, struct s_144f5e320_1 *a2)
 {
     uint8_t v1;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return 0;
     }
     v1 = 1;

@@ -11,7 +11,7 @@ uint64_t class_14633c140::vf22()
     uint8_t v3;
 
     v1 = (uint64_t)this->vt->vf4;
-    if (v1 != (uint64_t)sub_145028510) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_145028510), 0)) {
         v2 = ((fn_t)v1)(this, sub_145028510);
     } else {
         v2 = ((uint64_t (*)(FD_ANYARGS))sub_145028510)(this, 16);

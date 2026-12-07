@@ -77,7 +77,7 @@ void sub_140b6a890(struct s_140b6a890_0 *a1, struct s_140b6a890_1 *a2, int32_t a
     struct s_140b6a890_32 *v1;
     uint64_t v2;
 
-    if (a3 != -1 && a1->f0x18_16 > a3) {
+    if (__builtin_expect(!!(a3 != -1 && a1->f0x18_16 > a3), 0)) {
         v1 = (struct s_140b6a890_32 *)((uint64_t)(uint32_t)a3 * 20 + a1->f0x10_64);
     } else {
         v1 = (struct s_140b6a890_32 *)a1->f0x10_64;
@@ -99,11 +99,11 @@ void sub_140b6a8d0(struct class_1465c83c0 *a1, void *a2, struct s_140b6a8d0_2 *a
     uint8_t v13;
     float v15;
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     *(uint32_u *)a2 = 0;
-    if (a4 == NULL) {
+    if (__builtin_expect(!!(a4 == NULL), 0)) {
         return;
     }
     v1 = a3->f0x9c_32;
@@ -116,12 +116,12 @@ void sub_140b6a8d0(struct class_1465c83c0 *a1, void *a2, struct s_140b6a8d0_2 *a
     v8 = ((uint32_t)(uint8_t)v4 << 8) + (uint64_t)((uint32_t)(((uint32_t)((uint8_t)v2 ^ 1) << 4) + ((uint64_t)(uint8_t)v3 << 3) + ((uint64_t)((uint8_t)v3 ^ 1) << 2)) | v7) + 16;
     v9 = ((uint64_t (*)(FD_ANYARGS))sub_140b6ab40)(a3, (uint8_t)v7)   == 0;
     v10 = (uint32_t)(sub_140b6aa90(a3) == 0) << 1;
-    if (v6 == NULL) {
+    if (__builtin_expect(!!(v6 == NULL), 1)) {
         v11 = 0;
     } else {
         v12 = (struct s_140b6a8d0_35 *)v6->f0x8_64;
         v13 = v12->f0x18_8;
-        if ((v13 & 1) != 0) {
+        if (__builtin_expect(!!((v13 & 1) != 0), 0)) {
             v11 = 0;
         } else {
             v14 = v6->f0x58_32;
@@ -149,7 +149,7 @@ L_b9:
     v16 = ((uint32_t)((uint8_t)v5 ^ 1) << 11) ^ ((v10 ^ (v8 | v9)) | v11);
     *(uint32_u *)a2 = v16;
     if ((uint8_t)v2 != 0 && a1->f0x41_8 == 1) {
-        if (sub_144e6ea40(a3->f0x9c_32) != 0) {
+        if (__builtin_expect(!!(sub_144e6ea40(a3->f0x9c_32) != 0), 0)) {
             *(uint32_u *)a2 = v16 & 0xffffffbf;
         }
     }

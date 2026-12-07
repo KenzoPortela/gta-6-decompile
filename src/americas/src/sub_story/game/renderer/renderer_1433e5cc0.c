@@ -21,7 +21,7 @@ void sub_1433e5cc0(void *a1, uint8_t a2, uint64_t a3)
     v4 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3;
     v5 = *(uint32_u *)g_14875c3d0;
     v6 = v5 == 0;
-    if (!v6) {
+    if (__builtin_expect(!!(!v6), 1)) {
         v7 = v5 - 1;
         v8 = ((v4 >> 16) ^ v4) * 0x85ebca6b;
         v9 = ((v8 >> 13) ^ v8) * 0xc2b2ae35;
@@ -54,7 +54,7 @@ void sub_1433e5cc0(void *a1, uint8_t a2, uint64_t a3)
     }
 break_b11:
     v23 = v5 * 1392 / 100;
-    if (*(uint32_u *)&g_14875c3d4 == v23) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14875c3d4 == v23), 0)) {
         return;
     }
     v24 = ((v4 >> 16) ^ v4) * 0x85ebca6b;
@@ -115,7 +115,7 @@ break_b11:
     v46 = (v31 << 4) | v44;
     *(uint8_t *)(v32 + v44) = v28;
     *(uint32_u *)&g_14875c3d4 = v43 + 1;
-    if (v46 == v45) {
+    if (__builtin_expect(!!(v46 == v45), 1)) {
         v47 = v45;
     } else {
         v48 = v46;

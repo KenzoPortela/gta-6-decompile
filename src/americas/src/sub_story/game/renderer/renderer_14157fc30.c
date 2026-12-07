@@ -10,9 +10,9 @@ void sub_14157fc30(void)
     uint64_t v6, v7, v8, v9, v13, v14, v16;
 
     v1 = *(uint32_u *)&g_14a0317b8;
-    v2 = *(ptr_u *)&g_14a0317c0;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    v2 = *(ptr_u *)&g_14a0317c0;
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -43,7 +43,7 @@ void sub_14157fc30(void)
             do {
                 v15 = v12 + v14;
                 v16 = sub_14157fd80(*(uint32_u *)(v15 + 64));
-                if ((int32_t)v16 < 0) {
+                if (__builtin_expect(!!((int32_t)v16 < 0), 0)) {
                     v16 = 0xffffffff;
                 }
                 *(uint32_u *)(v15 + 68) = v16;
@@ -57,7 +57,7 @@ void sub_14157fc30(void)
         v17 = v4 + 1;
         for (;;) {
             if (v17 >= v3) {
-                if (v17 == v3) {
+                if (__builtin_expect(!!(v17 == v3), 1)) {
                     v17 = v3;
                     break;
                 }

@@ -8,7 +8,7 @@
 uint64_t sub_14410c170(struct s_14410c170_0 *a1)
 {
     uint32_t v1;
-    uint16_t v2;
+    int16_t v2;
     struct s_14410c170_32 *v3;
     uint64_t v4;
     void *v5;

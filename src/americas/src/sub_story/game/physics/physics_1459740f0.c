@@ -65,7 +65,7 @@ void sub_145974210(struct s_145974210_0 *a1, uint32_t a2)
     uint32_t v8, v9, v10;
     uint128_t v11, v12, v13, v14, v15, v16;
 
-    if (a2 == 1) {
+    if (__builtin_expect(!!(a2 == 1), 0)) {
         v1 = (void *)&g_1499fca24;
         v2 = (void *)&g_1499fca20;
         v3 = (void *)&g_1499fca38;
@@ -83,11 +83,11 @@ void sub_145974210(struct s_145974210_0 *a1, uint32_t a2)
         v6 = (void *)&g_1499fca44;
         v7 = (void *)&g_1499fca34;
     }
-    v9 = *(uint32_u *)v1;
     v10 = *(uint32_u *)v2;
+    v9 = *(uint32_u *)v1;
     v11 = *(uint32_u *)v3;
-    a1->f0x0_64 = v4;
     v12 = *(uint32_u *)v5;
+    a1->f0x0_64 = v4;
     v13 = *(uint128_u *)&g_1499fca28;
     v14 = *(uint32_u *)v6;
     v15 = v_shuffle32x4(v11, (uint128_t)*(uint32_u *)v7, 0, 4, 2, 3);

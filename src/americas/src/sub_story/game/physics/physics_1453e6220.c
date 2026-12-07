@@ -16,7 +16,7 @@ void sub_1453e6220(struct s_1453e6220_0 *a1, float a2, float a3, float a4, uint8
     a1->f0x10_f32 = a2;
     v3 = a1->f0x0_f32;
     v4 = v3 - a2;
-    if (!(f32_max_x86(f32_max_x86(1.0f, f32_max_x86(as_f32(as_u32(v3) ^ 0x80000000), v3)), f32_max_x86(as_f32(as_u32(a2) ^ 0x80000000), a2)) * 1e-6f >= f32_max_x86(as_f32(as_u32(v4) ^ 0x80000000), v4)) || (v5 = a1->f0x4_f32, !(1e-6f > f32_max_x86(as_f32(as_u32(v5) ^ 0x80000000), v5)))) {
+    if (__builtin_expect(!!(!(f32_max_x86(f32_max_x86(1.0f, f32_max_x86(as_f32(as_u32(v3) ^ 0x80000000), v3)), f32_max_x86(as_f32(as_u32(a2) ^ 0x80000000), a2)) * 1e-6f >= f32_max_x86(as_f32(as_u32(v4) ^ 0x80000000), v4)) || (v5 = a1->f0x4_f32, !(1e-6f > f32_max_x86(as_f32(as_u32(v5) ^ 0x80000000), v5)))), 0)) {
         if (!(1e-6f > a3)) {
             v6 = v2 * a3;
             v7 = a1->f0x4_f32;
@@ -27,8 +27,8 @@ void sub_1453e6220(struct s_1453e6220_0 *a1, float a2, float a3, float a4, uint8
             a1->f0x0_f32 = f32_fma(v7, v2, f32_fma(v3, v9, v10 * a2)) * v11;
             a1->f0x4_f32 = f32_fma(v8, a2 - v3, v7) * v11;
         } else {
-            a1->f0x0_f32 = a2;
             a1->f0x4_32 = 0;
+            a1->f0x0_f32 = a2;
         }
     } else {
         a1->f0x0_f32 = a2;

@@ -44,7 +44,7 @@ int32_t sub_1448076b0(int32_t a1, void *a2, void *a3, float a4, uint64_t a5, uin
             v24 = v_fadd32x4(v23, v23);
             v25 = v_fadd32x4(v_fmuladd32x4(v22, v_shuffle32x4(v24, v24, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v24, v24, 2, 0, 5, 7), v20)), v_fmuladd32x4(v24, v_shuffle32x4(v15, v15, 3, 3, 7, 7), v21));
             v26 = as_f32((uint32_t)v_shuffle32x4(v25, v25, 1, 1, 3, 3));
-            if (!(as_f32(as_u32(v26) & 0x7fffffff) > v12)) {
+            if (__builtin_expect(!!(!(as_f32(as_u32(v26) & 0x7fffffff) > v12)), 1)) {
                 v27 = v_shuffle32x4(v25, 0, 0, 5, 2, 3);
                 v28 = -v13;
                 v29 = v_shuffle32x4(v_fmul32x4(v27, v27), 0, 0, 1, 2, 7);
@@ -73,7 +73,7 @@ int32_t sub_1448076b0(int32_t a1, void *a2, void *a3, float a4, uint64_t a5, uin
             v15 = *(uint128_t *)v6;
             v16 = *(uint128_t *)v5;
         L_b7:
-            if (v18 >= (uint32_t)a1) {
+            if (__builtin_expect(!!(v18 >= (uint32_t)a1), 0)) {
                 return v9;
             }
             v14 = v14 + 16;

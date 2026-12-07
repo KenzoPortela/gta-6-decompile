@@ -42,7 +42,7 @@ int32_t sub_1428ec0c0(void *a1, uint32_t a2, void *a3)
 
     v1 = a2;
     v2 = (uint64_t)a1 + v1 + 272;
-    if (*(uint8_t *)v2 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)v2 == 0), 1)) {
         v3 = *(v256_u *)a3;
         v4 = a1 + (v1 << 6);
         *(v256_u *)(v4 + 48) = *(v256_u *)(a3 + 32);

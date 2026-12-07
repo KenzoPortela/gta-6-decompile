@@ -72,7 +72,7 @@ void sub_145516c80(struct s_145516c80_0 *a1, struct s_145516c80_1 *a2, struct s_
         *(ptr_u *)&local_68[16] = a3;
         sub_1413f5860(a1, v1, a3, local_68);
         v2 = *(uint32_u *)local_68;
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             v3 = *(ptr_u *)&local_68[8];
             v4 = 0;
             v5 = (uint64_t)v2 * 0x2e10 + (uint64_t)v3;
@@ -162,7 +162,7 @@ void sub_145516f10(struct s_145516f10_0 *a1)
                     if (*(uint16_u *)v10 != v8 || *(uint16_u *)(v10 + 512) != *(uint16_u *)(v7 + 512) || *(uint16_u *)(v10 + 1024) != *(uint16_u *)(v7 + 1024) || *(uint16_u *)(v10 + 1536) != *(uint16_u *)(v7 + 1536) || *(uint16_u *)(v10 + 2048) != *(uint16_u *)(v7 + 2048)) goto continue_145516f40;
                     v11 = (void *)a1 + v9;
                     v12 = (void *)a1 + v4;
-                    if (*(uint8_t *)(v11 + 2560) == *(uint8_t *)(v12 + 2560) && *(uint8_t *)(v11 + 3072) == *(uint8_t *)(v12 + 3072) && *(uint8_t *)(v11 + 3328) == *(uint8_t *)(v12 + 3328)) {
+                    if (__builtin_expect(!!(*(uint8_t *)(v11 + 2560) == *(uint8_t *)(v12 + 2560) && *(uint8_t *)(v11 + 3072) == *(uint8_t *)(v12 + 3072) && *(uint8_t *)(v11 + 3328) == *(uint8_t *)(v12 + 3328)), 1)) {
                         *(uint8_t *)(v12 + 3584) = v9;
                         goto continue_b16;
                     }

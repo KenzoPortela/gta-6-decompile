@@ -11,7 +11,7 @@ struct s_1403d2990_0 *sub_1403d2990(struct s_1403d2990_0 *a1, struct s_1403d2990
     uint32_t v2, v3;
 
     v1 = (struct s_1403d2990_1 *)a1->f0x50_64;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 1)) {
         return a1;
     }
     if (a2 != NULL) {

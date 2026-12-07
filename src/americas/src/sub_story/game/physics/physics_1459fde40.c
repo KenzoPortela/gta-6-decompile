@@ -26,7 +26,7 @@ void sub_1459fde40(void *a1, struct s_1459fdf60_1 *a2, uint32_t a3, void *a4)
     v1 = *(uint32_u *)&local_48[12];
     v2 = v1 & 0xf;
     v3 = v1 >> 4;
-    if (*(uint8_t *)&local_48[16] != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&local_48[16] != 1), 0)) {
         v4 = (void *)((v2 << 4) + (v3 * 272 + *(uint64_u *)local_48) + 24);
         v5 = *(ptr_u *)v4;
         if (v5 != NULL) goto L_b5;
@@ -64,7 +64,7 @@ struct s_1459fdf60_0 *sub_1459fdf60(struct s_1459fdf60_0 *a1, struct s_1459fdf60
     struct s_1459fdf60_32 *v3;
 
     a1->f0x0_32 = 0x1ffff;
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = a2->f0x30_8;

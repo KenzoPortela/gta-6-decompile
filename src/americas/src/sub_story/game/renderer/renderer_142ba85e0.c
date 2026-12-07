@@ -23,8 +23,8 @@ int8_t sub_142ba85f0(struct s_142ba85f0_0 *a1, uint64_t a2, struct s_142ba85f0_2
     struct s_142ba85f0_32 *v2, *v4;
 
     if (a1 != NULL) {
-        v1 = a3->f0x4_32;
         v2 = (struct s_142ba85f0_32 *)a3->f0x8_64;
+        v1 = a3->f0x4_32;
         a3->f0x4_32 = v1 + 1;
         if (v2 != NULL) {
             *(ptr_u *)((void *)v2 + ((uint64_t)v1 << 3)) = a1;

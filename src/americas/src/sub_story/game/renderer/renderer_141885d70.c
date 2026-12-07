@@ -5,13 +5,13 @@
 
 void sub_141885d70(void)
 {
-    if (*(uint64_u *)&g_14a49eca0 != 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_14a49eca0 != 0), 0)) {
         sub_143a1d9d0(&g_14a49eca0);
     }
-    if (*(uint64_u *)&g_14a49f310 != 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_14a49f310 != 0), 0)) {
         sub_143a1d9d0(&g_14a49f310);
     }
-    if (*(uint64_u *)&g_14a49f980 != 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_14a49f980 != 0), 0)) {
         sub_143a1d9d0(&g_14a49f980); return;
     }
     return;

@@ -31,7 +31,7 @@ uint64_t class_14667c950::vf8(float a2)
         v13 = *(float_u *)(((char *)(v8)) - 8);
         v14 = *(float_u *)(((char *)(v6)) + v9) - v12;
         v15 = as_f32(as_u32(v14) & 0x7fffffff);
-        if (v15 > v13) {
+        if (__builtin_expect(!!(v15 > v13), 0)) {
             v16 = *(float_u *)(((char *)(v8)) - 4);
             v17 = f32_fma(f32_min_x86(1.0f, a2 * *(float_u *)v8), (1.0f - v13 / v15) * v14, v12);
             v18 = (uint128_t)as_u32(v16) ^ u128(0x8000000080000000, 0x8000000080000000);

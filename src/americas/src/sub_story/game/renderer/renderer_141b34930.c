@@ -6,12 +6,12 @@
 int8_t sub_141b34930(struct s_141b34930_0 *a1, uint32_t a2)
 {
     void *v1, *v3;
-    uint16_t v2, v5;
+    int16_t v2, v5;
     uint64_t v4;
 
     v1 = (void *)a1->f0xb0_64;
     v2 = a1->f0xb8_16;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = v1;
     } else {
         v3 = v1;
@@ -24,7 +24,7 @@ int8_t sub_141b34930(struct s_141b34930_0 *a1, uint32_t a2)
             v4 = v4 - 4;
         }
     }
-    if ((uint64_t)v3 == (uint64_t)v1 + ((uint64_t)v2 << 2)) {
+    if (__builtin_expect(!!((uint64_t)v3 == (uint64_t)v1 + ((uint64_t)v2 << 2)), 0)) {
         return 0;
     }
     v5 = v2 - 1;

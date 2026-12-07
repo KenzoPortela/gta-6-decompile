@@ -26,8 +26,8 @@ uint64_t sub_143ba29b0(void *a1, uint64_t a2, void *a3, uint64_t a4, uint32_t a5
     local_68 = v1;
     v4 = VTCALL(v3, 14)(a1, &local_48, &local_58);
     if ((uint8_t)v4 != 0) {
-        v5 = local_48;
         local_28 = local_58;
+        v5 = local_48;
         local_38 = v5;
         VCALL(a1, 13)(a1, a2, &local_38, &local_28);
         v4 = (uint32_t)v4;

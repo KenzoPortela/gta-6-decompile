@@ -22,7 +22,7 @@ int32_t sub_144d9df10(uint32_t a1, uint8_t a2, uint32_t a3)
     uint32_t v1;
 
     v1 = a1 & ~((uint32_t)1 << (a3 & 0x1f));
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         return v1 | ((uint32_t)1 << ((uint8_t)a3 & 0x1f));
     }
     return v1;

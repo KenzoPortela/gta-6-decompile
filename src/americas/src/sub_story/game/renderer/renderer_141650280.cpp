@@ -7,7 +7,7 @@
 
 uint64_t class_146526900::vf4()
 {
-    int32_t v1, v2;
+    uint32_t v1, v2;
     uint64_t v3, v5, v10, v13;
     uint32_t v4;
     void *v6, *v7, *v9, *v16;
@@ -24,17 +24,17 @@ uint64_t class_146526900::vf4()
     v6 = ((char *)((void *)this)) + v3;
     v7 = ((char *)(v6)) + 237;
     v8 = atomic_cas8((uint64_t)v7, 0, 1);
-    if ((uint8_t)-v8 != 0) {
+    if (__builtin_expect(!!((uint8_t)-v8 != 0), 0)) {
         v9 = ((char *)((void *)this)) + 32;
         v3 = (int64_t)(int32_t)v4 * 28912;
         v10 = (uint64_t)v9 + v3 + 205;
         v11 = atomic_cas8(v10, 0, 1);
-        if ((uint8_t)-v11 != 0) {
+        if (__builtin_expect(!!((uint8_t)-v11 != 0), 0)) {
             v12 = (int8_t)((uint8_t)v4 + 1) % 4;
             v3 = (int64_t)v12 * 28912;
             v13 = (uint64_t)v9 + v3 + 205;
             v14 = atomic_cas8(v13, 0, 1);
-            if ((uint8_t)-v14 == 0) {
+            if (__builtin_expect(!!((uint8_t)-v14 == 0), 0)) {
                 v5 = (v5 & 0xffffffffffffff00) | (uint8_t)v12;
                 v15 = ((struct s_140057810_32 *)(((char *)(v9)) + v3));
             } else {

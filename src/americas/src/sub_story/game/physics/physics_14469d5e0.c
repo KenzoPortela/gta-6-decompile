@@ -38,7 +38,7 @@ void sub_14469d5e0(struct class_146660a50 *a1, struct s_14469d5e0_1 *a2)
             v6 = (uint32_t)v4 == 4;
             a1->f0x33c_8 = (v5 & 0xfb) | (uint8_t)(v6 ? (uint32_t)v4 : (uint32_t)(v5 & 4));
             v7 = v6;
-            if (v7 != 0 || (a1->f0x33c_8 & 4) == 0) {
+            if (__builtin_expect(!!(v7 != 0 || (a1->f0x33c_8 & 4) == 0), 0)) {
                 sub_14469d710(a1, a2); return;
             }
             sub_14546c910(a1, 0); return;

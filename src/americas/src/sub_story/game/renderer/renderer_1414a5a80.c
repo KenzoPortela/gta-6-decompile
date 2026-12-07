@@ -13,8 +13,8 @@ __regs_t sub_1414a5a80(struct s_1414a5ad0_0 *a1, struct s_1414a5a80_1 *a2)
     int32_t v1;
 
     v1 = a2->f0x30_32;
-    if (v1 < 4096) {
-        if (v1 == 512) {
+    if (__builtin_expect(!!(v1 < 4096), 0)) {
+        if (__builtin_expect(!!(v1 == 512), 1)) {
             return __tailcall(sub_1414a5ae0(a1, a2->f0x1ba_8));
         }
         if (v1 == 128) {
@@ -24,10 +24,10 @@ __regs_t sub_1414a5a80(struct s_1414a5ad0_0 *a1, struct s_1414a5a80_1 *a2)
             return __tailcall(sub_1414a5b30(a1));
         }
     } else {
-        if (v1 == 4096) {
+        if (__builtin_expect(!!(v1 == 4096), 0)) {
             return __tailcall(sub_1414a5ad0(a1));
         }
-        if (v1 == 16384) {
+        if (__builtin_expect(!!(v1 == 16384), 0)) {
             return __tailcall(sub_1414a5ad0(a1));
         }
     }

@@ -18,7 +18,7 @@ int8_t sub_1455bf220(void *a1, void *a2, uint64_t a3, uint64_t a4)
     struct s_1455bf220_34 *v7;
 
     v1 = *(ptr_u *)(*(uint64_u *)a1 + 224);
-    if ((((void *)v1 == sub_140004870) | ((void *)v1 == sub_144f6f700)) == 0) {
+    if (__builtin_expect(!!((((void *)v1 == sub_140004870) | ((void *)v1 == sub_144f6f700)) == 0), 0)) {
         if ((void *)v1 == sub_14503f490) {
         L_b14:
             if ((uint32_t)a3 == 64) {

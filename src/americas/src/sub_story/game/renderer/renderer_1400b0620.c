@@ -23,7 +23,7 @@ void sub_1400b0620(struct s_1400b0620_0 *a1, uint8_t a2, uint8_t a3, void *a4)
     a1->f0x11_8 = 0;
     sub_1400b06f0(a2, v1);
     v3 = (void *)a1 + 8280;
-    if ((uint8_t)sub_1400b06c0(v3) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1400b06c0(v3) == 0), 0)) {
         do {
         } while (sub_1455b5f60(v3) != 0);
     }

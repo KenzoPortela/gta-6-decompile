@@ -33,7 +33,7 @@ void sub_140ddc380(void *a1, struct s_1408afb40_0 *a2)
 
     v1 = (struct s_140ddc380_32 *)sub_144e62f40(a1);
     v2 = (struct s_140ddc380_33 *)sub_1453c6d40(v1->f0x88_64);
-    if (v2->f0x30_8 != 3) {
+    if (__builtin_expect(!!(v2->f0x30_8 != 3), 1)) {
         sub_1408afb40(a2); return;
     }
     v3 = v2->f0x9c_32;
@@ -50,7 +50,7 @@ void sub_140ddc380(void *a1, struct s_1408afb40_0 *a2)
             }
             v7 = (void *)v5 + 1600;
             v8 = sub_145203940(v3);
-            if (v8 == 0) {
+            if (__builtin_expect(!!(v8 == 0), 0)) {
                 v9 = 0;
             } else {
                 v9 = (uint8_t)sub_140ddc570(*(uint32_u *)(*(uint64_u *)v8 + 156));
@@ -95,7 +95,7 @@ int32_t sub_140ddc570(uint32_t a1)
 
 int32_t sub_140ddc5b0(uint64_t a1)
 {
-    if ((a1 >> 25) & 1) {
+    if (__builtin_expect(!!((a1 >> 25) & 1), 0)) {
         return (uint32_t)(a1 >> 37) & 1;
     }
     return 0;

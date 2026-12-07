@@ -10,10 +10,10 @@ void sub_1448021c0(struct s_1448021c0_0 *a1, int32_t a2, void *a3, void *a4, uin
     uint128_t v4, v6, v7, v8, v9;
 
     v1 = (void *)a5;
-    if ((int32_t)a1->f0x41c_32 > a2) {
+    if (__builtin_expect(!!((int32_t)a1->f0x41c_32 > a2), 1)) {
         v2 = a1->f0x420_64 + (uint64_t)(uint32_t)a2 * 144;
         v3 = a1->f0x38_64 + ((uint64_t)*(uint16_u *)(v2 + 14) << 2);
-        if (*(uint8_t *)(v3 + 2) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(v3 + 2) == 0), 1)) {
             v4 = *(uint128_t *)(v2 + 64);
             v5 = a1->f0x48_64 + (uint64_t)*(uint8_t *)v3 * 608;
             v6 = v_fadd32x4(*(uint128_t *)(v5 + 496), *(uint128_u *)(v5 + 352));
@@ -28,8 +28,8 @@ void sub_1448021c0(struct s_1448021c0_0 *a1, int32_t a2, void *a3, void *a4, uin
             return;
         }
     }
-    *(uint128_t *)a3 = 0;
     *(uint128_t *)v1 = 0;
+    *(uint128_t *)a3 = 0;
     *(uint128_t *)a4 = *(uint128_t *)v1;
     return;
 }

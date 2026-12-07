@@ -13,7 +13,7 @@ uint64_t sub_145450a70(void *a1)
         v2 = a1 + v1;
         v3 = (void *)((uint64_t)v2 + 0x21d374);
         v4 = *(uint8_t *)v3;
-        if ((v4 & 2) != 0) {
+        if (__builtin_expect(!!((v4 & 2) != 0), 0)) {
             *(uint8_t *)v3 = v4 & 0xf3;
             *(uint32_u *)((uint64_t)v2 + 0x21d370) = 0xc61c4000;
         }

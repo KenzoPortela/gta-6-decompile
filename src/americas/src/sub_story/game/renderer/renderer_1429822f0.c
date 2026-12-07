@@ -17,7 +17,7 @@ uint64_t sub_1429822f0(void *a1)
         v3 = *(uint128_t *)&g_149e71470;
         v4 = *(uint128_t *)&g_149e71460;
         v5 = movemask32x4(v_fcmp_ole32x4(v4, v3));
-        if ((~(uint8_t)v5 & 7) != 0) {
+        if (__builtin_expect(!!((~(uint8_t)v5 & 7) != 0), 0)) {
             v2 = ((uint64_t)v5 & 0xffffffffffffff00) | 1;
         } else {
             v6 = movemask32x4(v_fcmp_ole32x4(v4, v1) & v_fcmp_ole32x4(v1, v3));

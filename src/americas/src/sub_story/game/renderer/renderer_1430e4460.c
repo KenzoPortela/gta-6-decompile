@@ -7,7 +7,7 @@ float sub_1430e4460(struct s_1430e4460_0 *a1)
 {
     uint32_t v1;
 
-    if (a1->f0x2c8_64 == 0 && a1->f0x2d0_64 == 0 && a1->f0x2d8_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x2c8_64 == 0 && a1->f0x2d0_64 == 0 && a1->f0x2d8_64 == 0), 1)) {
         return -1.0f;
     }
     v1 = a1->f0x9c_32;

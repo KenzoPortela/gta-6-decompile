@@ -22,7 +22,7 @@ void sub_1416a9eb0(struct s_1416a9eb0_0 *a1)
             v2 = v2 + 1;
         } while (v2 < v3);
     }
-    if (a1->f0x42_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x42_16 != 0), 0)) {
         v5 = a1->f0x38_64;
         if (v5 != 0) {
             sub_144d9c130(v5);

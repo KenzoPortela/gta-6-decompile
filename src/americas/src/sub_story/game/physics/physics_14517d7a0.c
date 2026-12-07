@@ -8,7 +8,7 @@ void *sub_14517d7a0(uint32_t a1, void *a2, uint32_t a3, uint16_t a4)
     uint128_t v6, v10;
     void *v9, *v12;
 
-    if (a3 == 0x7fffffff) {
+    if (__builtin_expect(!!(a3 == 0x7fffffff), 1)) {
         v1 = 0x7fffffff;
     } else {
         v1 = a4 | (a3 << 16);

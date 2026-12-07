@@ -78,7 +78,7 @@ int32_t sub_143742550(void)
                     } while (v7 < v8);
                 }
                 v11 = v4->f0x40_64;
-                if (v11 != 0) {
+                if (__builtin_expect(!!(v11 != 0), 0)) {
                     sub_144d9c130(v11);
                 }
                 v4->f0x40_64 = 0;
@@ -102,7 +102,7 @@ int32_t sub_143742550(void)
                     } while (v13 < v14);
                 }
                 v17 = v4->f0x20_64;
-                if (v17 != 0) {
+                if (__builtin_expect(!!(v17 != 0), 0)) {
                     sub_144d9c130(v17);
                 }
                 ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 96);

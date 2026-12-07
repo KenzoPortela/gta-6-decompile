@@ -9,7 +9,7 @@ int32_t class_1465fdb90::vf7()
     void *v1;
 
     v1 = (void *)this->f0x10_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (VCALL(v1, 7)(v1, rdx)   != 0) {
             return sub_1453224b0(this);
         }

@@ -23,11 +23,11 @@ void sub_1428f92e0(struct s_1428f92e0_0 *a1)
     a1->f0x10_32 = *(uint32_u *)&g_14ab498b4;
     a1->f0x14_32 = *(uint32_u *)&g_14ab498b8;
     a1->f0x18_32 = *(uint32_u *)&g_14ab498bc;
-    if (v2 > v3) {
+    if (__builtin_expect(!!(v2 > v3), 0)) {
         a1->f0x20_f32 = v3;
         v2 = v3;
     }
-    if (v1 > v2) {
+    if (__builtin_expect(!!(v1 > v2), 0)) {
         a1->f0x1c_f32 = v2;
     }
     return;

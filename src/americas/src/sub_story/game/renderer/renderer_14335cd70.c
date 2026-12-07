@@ -6,7 +6,7 @@
 
 int32_t sub_14335cd70(struct s_14335cd70_0 *a1)
 {
-    uint32_t v1, v4, v9;
+    int32_t v1, v4, v9;
     uint64_t v2, v3, v5, v6, v8, v13, v14;
     bool v7, v16;
     uint16_t v10, v15;

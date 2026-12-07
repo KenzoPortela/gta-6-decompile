@@ -25,7 +25,7 @@ int8_t sub_1430c4cf0(struct s_1430c4cf0_0 *a1, uint8_t a2, struct s_1430c4cf0_2 
         if (((uint8_t)v2 & 8) != 0 && (a1->f0x3a_8 & 2) != 0 && (a1->f0x3e_8 & 0x40) == 0) {
             return v1;
         }
-        if (((uint8_t)v2 & 0x10) != 0) {
+        if (__builtin_expect(!!(((uint8_t)v2 & 0x10) != 0), 0)) {
             if (a1->f0x98_f32 >= a1->f0x50_f32) {
                 return v1;
             }

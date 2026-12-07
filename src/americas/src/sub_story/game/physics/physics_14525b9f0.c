@@ -10,7 +10,7 @@ void sub_14525b9f0(struct s_14525b9f0_0 *a1, struct s_14525b9f0_1 *a2)
     uint8_t local_81[89];
 
     v1 = a2->f0x58_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = a2->f0x50_64;
         *(uint64_u *)&local_81[65] = v2;
         *(uint64_u *)&local_81[73] = 0;

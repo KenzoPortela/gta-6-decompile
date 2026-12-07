@@ -59,7 +59,7 @@ void sub_144058ce0(void)
         v3 = v7;
     }
     sub_1403c9020(local_58);
-    if (v5->f0x94_32 != -1) {
+    if (__builtin_expect(!!(v5->f0x94_32 != -1), 0)) {
         sub_145b6f350(v5);
     }
     if (*(uint16_u *)&g_1499a3ed0 == 0) {

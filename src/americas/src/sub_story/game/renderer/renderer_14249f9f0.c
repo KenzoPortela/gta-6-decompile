@@ -26,7 +26,7 @@ uint64_t sub_14249f9f0(uint32_t a1)
         v4 = v8 >= a1 ? v6 : ~v6 + v4;
         v5 = v8 < a1 ? (uint64_t)v7 + 32 : v5;
     } while ((int64_t)v4 > 0);
-    if (v5 != (uint64_t)v3 + ((uint32_t)v2 << 5) && *(uint32_u *)v5 == a1) {
+    if (__builtin_expect(!!(v5 != (uint64_t)v3 + ((uint32_t)v2 << 5) && *(uint32_u *)v5 == a1), 0)) {
         return v5 + 8;
     }
     return 0;

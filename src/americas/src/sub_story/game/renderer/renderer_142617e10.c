@@ -45,7 +45,7 @@ void sub_142617e90(uint32_t a1)
     do {
         if (*(uint8_t *)(g_147660c74 + v3) != 1) goto continue_142617ebe;
         v4 = v3 + (uint64_t)g_147660be8;
-        if (*(uint32_u *)v4 == a1) {
+        if (__builtin_expect(!!(*(uint32_u *)v4 == a1), 0)) {
             *(uint8_t *)(g_147660c75 + v3) = 0;
             v5 = v3 + (uint64_t)g_147660c70;
             *(uint32_u *)v4 = *(uint32_u *)v5;

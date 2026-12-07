@@ -14,7 +14,7 @@ void sub_1455cd9b0(struct s_1455cd9b0_0 *a1)
     v2 = 0.0f;
     do {
         v3 = v1->f0x38_f32;
-        if (v3 >= 1.0f) {
+        if (__builtin_expect(!!(v3 >= 1.0f), 0)) {
             v2 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < v2), (uint128_t)as_u32(f32_min_x86(v3, v2)), (uint128_t)as_u32(v3)));
         }
         v1 = (struct s_1455cd9b0_0 *)v1->f0x20_64;

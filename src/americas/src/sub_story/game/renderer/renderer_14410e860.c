@@ -12,7 +12,7 @@ uint64_t sub_14410e860(struct s_14410e860_0 *a1)
 
 uint64_t sub_14410e870(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_14410e870_32 *v2;
     uint64_t v3;
     void *v4;

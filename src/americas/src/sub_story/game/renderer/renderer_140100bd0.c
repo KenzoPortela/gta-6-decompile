@@ -12,7 +12,7 @@ float sub_140100bd0(struct s_140100bd0_0 *a1)
         v1 = 0x3f800000;
     } else {
         v2 = (struct s_140100bd0_32 *)a1->f0xe8_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             v1 = v2->f0x8_32;
         } else {
             v1 = 0x3f800000;

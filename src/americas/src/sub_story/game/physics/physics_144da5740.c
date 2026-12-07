@@ -18,7 +18,7 @@ void sub_144da5740(struct s_144da5740_0 *a1, uint64_t a2, void *a3)
     v256_t v17, v18, v25, v26;
     uint128_t v19, v20, v21, v22, v27, v28, v29, v30, v31, v35, v36, v37, v38, v39, v40, v41, v42, v43,
         v44, v45, v46, v47, v48;
-    int16_t v23;
+    uint16_t v23;
     uint64_t local_140;
     uint8_t local_138[96];
     uint8_t local_d8[48];
@@ -126,7 +126,7 @@ void sub_144da5740(struct s_144da5740_0 *a1, uint64_t a2, void *a3)
 
 int32_t sub_144da5a50(struct s_144da5a50_0 *a1, int32_t a2)
 {
-    int32_t v1;
+    uint32_t v1;
     bool v2;
 
     v1 = a1->f0x1d0_32;

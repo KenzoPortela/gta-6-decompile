@@ -20,7 +20,7 @@ int32_t class_1463b7110::vf1()
     do {
         v5 = *(ptr_u *)(((char *)(v2)) + v4);
         rdi = (rdi & 0xffffffffffffff00) | 1;
-        if (v5 == NULL) {
+        if (__builtin_expect(!!(v5 == NULL), 1)) {
             return rdi;
         }
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5)   != 0) {

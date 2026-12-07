@@ -22,7 +22,7 @@ int32_t sub_145439790(struct s_145439790_0 *a1)
         do {
             v5 = *(ptr_u *)((void *)a1 + v4 + 280);
             v6 = *(uint64_u *)(v5->f0x0_64 + 64);
-            if (v6 != (uint64_t)class_14667ae50__vf8) {
+            if (__builtin_expect(!!(v6 != (uint64_t)class_14667ae50__vf8), 0)) {
                 if (v6 != (uint64_t)class_14667cf40__vf8) {
                     v7 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v6))(v5);
                     v2 = v2;

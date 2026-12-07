@@ -6,7 +6,7 @@
 void sub_143a05630(struct s_143a05630_0 *a1, struct s_143a05630_1 *a2)
 {
     uint32_t v1, v2;
-    uint16_t v3, v10, v11, v12;
+    int16_t v3, v10, v11, v12;
     void *v4, *v5, *v9, *v14;
     uint64_t v6, v7, v8, v13;
 

@@ -41,7 +41,7 @@ void class_14658da80::vf12(uint8_t a2)
             v6 = *(uint32_u *)(((char *)(v5)) + 16);
             v7 = ((struct s_1406ae750_34 *)(*(ptr_u *)v5));
             if (v7 != NULL) {
-                if (v7->f0x46_16 > 1) {
+                if (__builtin_expect(!!(v7->f0x46_16 > 1), 0)) {
                     sub_144fb0380(((struct class_1461ecdb0 *)(*(uint64_u *)(this->f0x60_64 + v3))));
                 } else if ((v6 & 0x1fffffff) == 0) {
                     v8 = *(uint64_u *)(this->f0x60_64 + v3);
@@ -71,7 +71,7 @@ void class_14658da80::vf12(uint8_t a2)
                 *(uint64_u *)(((char *)(v2)) + v3 + 24) = 0;
             } else {
                 v12 = ((struct class_1461ecdb0 *)(*(ptr_u *)(((char *)(v9)) + v3 + 32)));
-                if (v12 != NULL) {
+                if (__builtin_expect(!!(v12 != NULL), 0)) {
                     sub_144fb0380(v12);
                     v9 = (void *)this->f0x60_64;
                 }
@@ -98,7 +98,7 @@ void class_14658da80::sub_1413a7ff0()
     void *v1;
 
     v1 = *(ptr_u *)(*(uint64_u *)(this->f0x28_64 + 16) + 88);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 6)(v1, this); return;
     }
     return;
@@ -120,7 +120,7 @@ struct s_1413a8010_0 *sub_1413a8010(struct s_1413a8010_0 *a1, struct class_14658
     if (v1 != NULL) {
         VCALL(v1, 1)(v1);
         v2 = (void *)a1->f0x0_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             VCALL(v2, 2)(v2);
         }
     }
@@ -160,7 +160,7 @@ void sub_1413a80d0(struct s_1413a80d0_0 *a1, void *a2)
     sub_1404333d0(((struct s_1401851d0_1 *)(v1->f0x58_64)));
     v2 = a1->f0x1d8_64;
     v3 = v2 + 1;
-    if (v2 == -1) {
+    if (__builtin_expect(!!(v2 == -1), 0)) {
         v4 = (void *)(a1->f0x1d0_64 - 272);
         v5 = 0xffffffffffffffff;
         do {
@@ -173,7 +173,7 @@ void sub_1413a80d0(struct s_1413a80d0_0 *a1, void *a2)
         } while (v5 != 0);
         if (a1->f0x1e0_64 >> 1 > v3) {
             v7 = a1->f0x1d0_64;
-            if (v7 == 0) {
+            if (__builtin_expect(!!(v7 == 0), 0)) {
                 v8 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
                 local_3c = 67;
                 v9 = v8->vt->vf14__purecall(v8, ((char *)((void *)a1)) + 464, 1088, &local_3c);
@@ -190,7 +190,7 @@ void sub_1413a80d0(struct s_1413a80d0_0 *a1, void *a2)
     a1->f0x1d8_64 = v3;
     v11 = a1->f0x1d0_64;
     v12 = *(ptr_u *)a2;
-    if (v12 == NULL) {
+    if (__builtin_expect(!!(v12 == NULL), 0)) {
         v13 = 0;
     } else {
         VCALL(v12, 1)(v12);

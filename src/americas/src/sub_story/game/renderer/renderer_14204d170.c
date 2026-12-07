@@ -10,7 +10,7 @@ void sub_14204d170(struct s_14204d170_0 *a1, uint32_t a2, uint32_t a3)
 
     v1 = a1->f0x28_32;
     v2 = ((a3 & 0x7ff) << 13) | (a2 & 0x1fff);
-    if (v1 >> 8 == v2) {
+    if (__builtin_expect(!!(v1 >> 8 == v2), 0)) {
         return;
     }
     a1->f0x28_32 = (v2 << 8) | (uint8_t)v1;

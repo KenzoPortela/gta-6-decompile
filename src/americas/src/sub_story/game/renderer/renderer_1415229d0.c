@@ -16,7 +16,7 @@ void sub_1415229d0(void *a1)
     v3 = v2 + 0x1fffff;
     local_8 = v1;
     v4 = (v3 >= v1) & (v2 <= v1);
-    if (v4 == 1) {
+    if (__builtin_expect(!!(v4 == 1), 0)) {
         v5 = *(uint64_u *)&g_14abce1e8;
         v6 = (uint64_t)&local_8 - v5;
         v7 = (uint64_t)&local_8 < v5;

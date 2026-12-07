@@ -78,7 +78,7 @@ void sub_1433eaae0(uint64_t a1)
         v3 = v7;
     }
     sub_1403c9020(local_68);
-    if (v5->f0x94_32 != -1) {
+    if (__builtin_expect(!!(v5->f0x94_32 != -1), 0)) {
         sub_145acca10(v5, a1 + 112); return;
     }
     return;
@@ -237,7 +237,7 @@ break_b10:
         v30 = (*(uint32_u *)(v26->f0x28_64 + v29) & 0xffffff) | (v28 & 0xffffffff00000000);
         v31 = atomic_cas64((uint64_t)&v26->f0x20_64, v28, v30);
         v32 = v28 == v31;
-        if (v28 != v31) {
+        if (__builtin_expect(!!(v28 != v31), 1)) {
             v28 = v32 ? v28 : v31;
         } else {
             v33 = atomic_add32((uint64_t)&v26->f0x10_32, 1);
@@ -248,7 +248,7 @@ break_b10:
             v36 = v26->f0x8_32;
             local_70 = (uint64_t)a1;
             v37 = v35 + v36 * (uint32_t)v28;
-            if (v26->f0x18_64 != 0) {
+            if (__builtin_expect(!!(v26->f0x18_64 != 0), 0)) {
                 sub_14004c030(v26, v37);
                 a3 = (uint32_t)a3;
             }
@@ -265,19 +265,19 @@ break_b10:
                 do {
                     v41 = v40->f0x2940_32;
                     v42 = (void *)v40->f0x2948_64;
-                    if (v41 == 0) {
+                    if (__builtin_expect(!!(v41 == 0), 0)) {
                         v43 = 0;
                         v44 = 0;
                     } else {
-                        v45 = *(uint32_u *)a2;
                         v46 = v41 - 1;
+                        v45 = *(uint32_u *)a2;
                         v47 = (uint8_t)v45 & 0x7f;
                         v48 = (v45 >> 7) & v46;
                         for (;;) {
                             v49 = v42 + (uint64_t)v48 * 272;
                             v50 = *(uint128_t *)v49;
                             v51 = movemask8x16(v_eq8x16(v50, v_shuffle8x16((uint128_t)v47, (uint128_t)v47, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                            if (v51 != 0) {
+                            if (__builtin_expect(!!(v51 != 0), 0)) {
                                 v52 = v49 + 16;
                                 v53 = (uint16_t)v51;
                                 do {

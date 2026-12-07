@@ -83,12 +83,12 @@ void sub_143e09340(void *a1)
     void *v2, *v6;
     struct s_144db8d90_0 *v3;
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
     v2 = *(ptr_u *)v1;
-    if (v2 == NULL || *(uint64_u *)a1 == 0) {
+    if (__builtin_expect(!!(v2 == NULL || *(uint64_u *)a1 == 0), 1)) {
         *(uint64_u *)a1 = 0;
         return;
     }
@@ -130,7 +130,7 @@ void sub_143e09470(struct class_14654fd08 *a1)
     uint32_t v10, v13;
     uint64_t local_20;
 
-    if (a1->f0x18_16 != 111) {
+    if (__builtin_expect(!!(a1->f0x18_16 != 111), 1)) {
         __trap("bp");
     }
     v1 = (struct s_143e09470_32 *)a1->f0x148_64;
@@ -197,7 +197,7 @@ uint64_t sub_143e095d0(uint64_t a1)
         v4 = ((char *)(v2)) + (v3 << 3);
         if (*(uint64_u *)v4 != 0) goto continue_143e095f0;
         v5 = atomic_cas64((uint64_t)v4, 0, a1);
-        if (-v5 == 0) {
+        if (__builtin_expect(!!(-v5 == 0), 1)) {
             return v3;
         }
     continue_143e095f0:
@@ -222,7 +222,7 @@ void sub_143e09610(struct s_143e09610_0 *a1)
 
     sub_140004b40(((struct s_140004b40_0 *)(&g_1498c18a0)));
     v1 = *(uint32_u *)&g_1498c18c0;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         sub_144d9dab0(((struct s_140004b40_0 *)(&g_1498c18a0))); return;
     }
     v2 = a1->f0x10_32;
@@ -305,8 +305,8 @@ void sub_143e09750(struct s_143e09750_0 *a1, uint64_t a2)
                 if (v12 == (uint32_t)v6 * 75 / 100) goto L_b8;
                 *(ptr_u *)v10 = a1;
                 v13 = (uint64_t)v10 - (uint64_t)v5;
-                v14 = v13 >> 4;
                 *(uint32_u *)&g_14aae3874 = v12 + 1;
+                v14 = v13 >> 4;
                 if ((uint32_t)v6 == (uint32_t)(v13 >> 4)) break;
                 for (;;) {
                     v15 = v14;

@@ -82,8 +82,8 @@ void sub_14478b570(struct s_14478b570_0 *a1, struct s_144da0e70_0 *a2, void *a3)
         v10 = v5 - v9;
         *(uint64_u *)local_78 = v10;
         *(uint64_u *)local_68 = v4;
-        *(uint32_u *)&local_78[8] = v8;
         *(uint32_u *)&local_68[8] = v2;
+        *(uint32_u *)&local_78[8] = v8;
         sub_14478bd80(a1, local_68, &local_44, local_78);
         v11 = local_44;
         *(uint64_u *)local_58 = v10;
@@ -164,7 +164,7 @@ void sub_14478b870(void *a1, struct s_14478b870_1 *a2)
     }
 L_b4:
     v14 = *(uint128_t *)a2;
-    if (0.0f > a2->f0xc_f32) {
+    if (__builtin_expect(!!(0.0f > a2->f0xc_f32), 0)) {
         v14 = v14 ^ u128(0x8000000080000000, 0x8000000080000000);
     }
     v15 = v_shuffle32x4(v_fmul32x4(v14, v14), 0, 0, 1, 2, 7);
@@ -399,8 +399,8 @@ void sub_14478c140(struct s_14478c140_0 *a1, struct s_144da0e70_0 *a2, float a3,
         v7 = v_fmul32x4(v4, v_shuffle32x4(v1, v1, 0, 0, 0, 0));
         if (v6 < 1) goto continue_b7;
         v8 = ((int64_t)v6 << 1) + ((int64_t)v6 << 4);
-        v9 = v2 << 4;
         v10 = *(ptr_u *)a4;
+        v9 = v2 << 4;
         v11 = 0;
         do {
             v12 = *(float_u *)v10;
@@ -598,7 +598,7 @@ void sub_14478c6c0(void *a1, struct s_14478c6c0_1 *a2, void *a3)
 {
     uint128_t xmm4;
     uint128_t ymm4h;
-    uint16_t v1, v2;
+    int16_t v1, v2;
     v256_t v3, v5, v6, v8, v9, v10, v12;
     uint64_t v4, v7, v14, v15, v16, v18;
     uint128_t v11;

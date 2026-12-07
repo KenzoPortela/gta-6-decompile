@@ -34,7 +34,7 @@ void sub_145365950(struct s_145365950_0 *a1, struct s_145365950_1 *a2, struct s_
     uint8_t local_88[72];
 
     v1 = (struct s_145365950_32 *)a1->f0x0_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = a2->f0x8_64;
@@ -46,7 +46,7 @@ void sub_145365950(struct s_145365950_0 *a1, struct s_145365950_1 *a2, struct s_
     v3 = (uint32_t)(uint64_t)a1;
     v4 = a1;
     do {
-        if (v1->f0x8b_8 == 0) {
+        if (__builtin_expect(!!(v1->f0x8b_8 == 0), 0)) {
             v5 = (struct s_145365950_32 *)v1->f0x20_64;
         } else {
             v6 = (struct s_145365950_33 *)a3->f0x40_64;
@@ -62,7 +62,7 @@ void sub_145365950(struct s_145365950_0 *a1, struct s_145365950_1 *a2, struct s_
             }
             v10 = v1->f0x28_16;
             v11 = v1->f0x2a_16;
-            if ((v10 == 0xfffe || v10 < v8) && (v11 == 0xfffe || v11 < v7)) {
+            if (__builtin_expect(!!((v10 == 0xfffe || v10 < v8) && (v11 == 0xfffe || v11 < v7)), 1)) {
                 sub_145365b70(a3, v10, local_88);
                 sub_145365b70(a4, v11, local_c8);
                 ((void (*)(FD_ANYARGS))sub_1406894d0)(v1, local_88, local_c8, a3->f0x88_64, a4->f0x88_64,   &v2);

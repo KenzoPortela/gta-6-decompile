@@ -53,7 +53,7 @@ uint64_t sub_141580000(struct s_141580030_0 *a1, void *a2)
     uint64_t v1;
 
     v1 = sub_141580030(a1);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         *(uint128_u *)a1 = *(uint128_u *)a2;
     }
     return v1;
@@ -80,7 +80,7 @@ int8_t sub_1415800c0(struct s_1415800c0_0 *a1, uint64_t a2)
     uint64_t v1;
 
     v1 = sub_1415800f0(a1->f0x0_32, a1->f0x4_32);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         a1->f0x0_64 = a2;
     }
     return v1;
@@ -107,7 +107,7 @@ int8_t sub_141580180(struct s_141580180_0 *a1, uint64_t a2)
     uint64_t v1;
 
     v1 = sub_1415801b0(a1->f0x0_32, a1->f0x4_32);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         a1->f0x0_64 = a2;
     }
     return v1;

@@ -15,7 +15,7 @@ void sub_1426e52e0(uint64_t a1, struct class_1463b7370 *a2, struct s_1426e52e0_2
 
     v1 = a2->f0x118_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 != 0x1ffff) {
+    if (__builtin_expect(!!(v2 != 0x1ffff), 0)) {
         v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
         if (v3 == NULL) {
             v4 = 0;
@@ -27,7 +27,7 @@ void sub_1426e52e0(uint64_t a1, struct class_1463b7370 *a2, struct s_1426e52e0_2
     } else {
         v4 = 0;
     }
-    if (v4 != (uint64_t)a4) {
+    if (__builtin_expect(!!(v4 != (uint64_t)a4), 0)) {
         if (a4 == NULL) {
             a2->f0x118_32 = 0x1ffff;
             a3->f0x0_32 = 17;

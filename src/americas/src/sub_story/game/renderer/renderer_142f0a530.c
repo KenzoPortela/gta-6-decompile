@@ -50,8 +50,8 @@ int8_t sub_142f0a590(uint32_t a1, struct s_142f0a590_1 *a2)
         return 0;
     }
     v2 = *(uint32_u *)&g_149e250b0;
-    v3 = *(ptr_u *)&g_149e250b8;
     v4 = v2 << 4;
+    v3 = *(ptr_u *)&g_149e250b8;
     if (v4 == 0) {
         v5 = 0;
     } else {

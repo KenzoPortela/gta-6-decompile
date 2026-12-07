@@ -14,7 +14,7 @@
 
 uint64_t sub_14376f710(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2;
     uint64_t v3;
 
@@ -78,7 +78,7 @@ void sub_14376f790(struct s_14376f790_0 *a1, void *a2)
     uint16_t v6, v9;
     void *v7;
     uint64_t v8, v10;
-    int64_t v14, v16, v18, v19, v20;
+    uint64_t v14, v16, v18, v19, v20;
     uint64_t local_40;
 
     if (a2 == NULL) {
@@ -128,7 +128,7 @@ void sub_14376f790(struct s_14376f790_0 *a1, void *a2)
             v14 = *(uint64_u *)&g_148fdd488;
             v15 = v13;
             for (;;) {
-                if (v14 < 4294967296) {
+                if (__builtin_expect(!!(v14 < 4294967296), 0)) {
                     pause();
                     v14 = *(uint64_u *)&g_148fdd488;
                 } else {

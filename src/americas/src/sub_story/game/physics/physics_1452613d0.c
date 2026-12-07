@@ -20,7 +20,7 @@ int8_t class_14641a930__vf0(struct class_14641a930 *self, void *a2, struct s_145
     uint8_t local_b4[12];
 
     v1 = (void *)self->f0x50_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, a3)   == 0) {
             *(uint32_u *)a2 = 0x3f800000;
             return 1;
@@ -43,7 +43,7 @@ int8_t class_14641a930__vf0(struct class_14641a930 *self, void *a2, struct s_145
         for (;;) {
             v10 = self->f0x60_64 + v7;
             if (!(v6 * *(float_u *)(v10 - 5) >= v5)) break;
-            if (*(uint8_t *)(v10 - 1) == 1) {
+            if (__builtin_expect(!!(*(uint8_t *)(v10 - 1) == 1), 0)) {
                 if (v8 + 1 >= (uint32_t)v9) {
                     v11 = (uint128_t)as_u32(v5);
                 } else {
@@ -56,7 +56,7 @@ int8_t class_14641a930__vf0(struct class_14641a930 *self, void *a2, struct s_145
             v13 = *(uint64_u *)v12->f0x0_64;
             if (v13 != (uint64_t)class_14641a8f0__vf0) {
                 if (v13 != (uint64_t)class_14641a910__vf0) {
-                    if (v13 != (uint64_t)class_14641a930__vf0) {
+                    if (__builtin_expect(!!(v13 != (uint64_t)class_14641a930__vf0), 0)) {
                         v14 = ((fn_t)v13)(v12, local_b4);
                         v15 = *(float_u *)local_b4;
                         if ((uint8_t)v14 == 0) {
@@ -74,8 +74,8 @@ int8_t class_14641a930__vf0(struct class_14641a930 *self, void *a2, struct s_145
                     }
                 } else {
                     v16 = (void *)v12->f0x30_64;
-                    if (v16 != NULL) {
-                        if (((uint8_t (*)(FD_ANYARGS))VCALL(v16, 1))(v16, a3)   == 0) {
+                    if (__builtin_expect(!!(v16 != NULL), 0)) {
+                        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v16, 1))(v16, a3)   == 0), 1)) {
                             v17 = 40;
                             v2 = (struct s_1452613d0_2 *)__clobbered_r8;
                             a4 = __clobbered_r9;
@@ -94,7 +94,7 @@ int8_t class_14641a930__vf0(struct class_14641a930 *self, void *a2, struct s_145
                         *(uint8_t *)v20 = 1;
                         v21 = *(uint64_u *)&g_148766108;
                         v22 = *(uint64_u *)&g_148766110;
-                        if (v21 != 0) {
+                        if (__builtin_expect(!!(v21 != 0), 0)) {
                             ((fn_t)v22)(v21, (uint32_t)v18);
                             v2 = (struct s_1452613d0_2 *)__clobbered_r8;
                             a4 = __clobbered_r9;
@@ -118,8 +118,8 @@ int8_t class_14641a930__vf0(struct class_14641a930 *self, void *a2, struct s_145
                         v24 = v24 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
                     }
                     if (v12->f0x15_8 == 0) {
-                        v25 = v12->f0x18_f32;
                         v26 = v12->f0x1c_f32;
+                        v25 = v12->f0x18_f32;
                     } else {
                         v25 = v12->f0x18_f32;
                         v27 = v12->f0x1c_f32;
@@ -135,7 +135,7 @@ int8_t class_14641a930__vf0(struct class_14641a930 *self, void *a2, struct s_145
             } else {
                 v29 = (void *)v12->f0x20_64;
                 if (v29 != NULL) {
-                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v29, 1))(v29, a3)   == 0) {
+                    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v29, 1))(v29, a3)   == 0), 1)) {
                         v30 = 24;
                         v2 = (struct s_1452613d0_2 *)__clobbered_r8;
                         a4 = __clobbered_r9;
@@ -154,7 +154,7 @@ int8_t class_14641a930__vf0(struct class_14641a930 *self, void *a2, struct s_145
                     *(uint8_t *)v33 = 1;
                     v34 = *(uint64_u *)&g_148766108;
                     v35 = *(uint64_u *)&g_148766110;
-                    if (v34 != 0) {
+                    if (__builtin_expect(!!(v34 != 0), 0)) {
                         ((fn_t)v35)(v34, (uint32_t)v31);
                         v2 = (struct s_1452613d0_2 *)__clobbered_r8;
                         a4 = __clobbered_r9;

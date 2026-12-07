@@ -21,7 +21,7 @@ void sub_145318400(void)
         v3 = (struct s_145318400_33 *)v1->f0x220_64;
         if (v3 != NULL) {
             v4 = (struct s_145318400_33 *)v3->f0x218_64;
-            if ((uint64_t)v1 == v3->f0x218_64) {
+            if (__builtin_expect(!!((uint64_t)v1 == v3->f0x218_64), 0)) {
                 while (v4 != NULL) {
                     v5 = (struct s_145318400_33 *)v4->f0x210_64;
                     v6 = (struct s_145318400_33 *)atomic_cas64((uint64_t)&v3->f0x218_64, (uint64_t)v4, (uint64_t)v5);

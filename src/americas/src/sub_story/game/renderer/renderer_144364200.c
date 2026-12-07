@@ -21,7 +21,7 @@ void sub_144364200(struct s_144364200_0 *a1, struct s_144364200_1 *a2, uint128_t
     uint128_t xmm4;
     uint128_t ymm4h;
     uint128_t ymm7h;
-    int32_t v1;
+    uint32_t v1;
     uint32_t v2, v4, v6;
     float v3, v91, v92, v95, v96;
     uint64_t v5, v7, v10, v13, v27, v35, v53, v67, v88, v93, v94, v99, v103;
@@ -65,11 +65,11 @@ void sub_144364200(struct s_144364200_0 *a1, struct s_144364200_1 *a2, uint128_t
         v4 = a1->f0x33c_32;
         v5 = (uint32_t)(v1 - 1);
         v6 = v4 & 0x200;
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             v7 = v5 + 7;
             v8 = zext256_64(v5 - 1);
             v9 = v_shuffle64x4(v8, v8, 0, 0, 0, 0);
-            if (v6 != 0) {
+            if (__builtin_expect(!!(v6 != 0), 0)) {
                 v10 = v7 & 0xfffffffffffffff8;
                 v11 = concat256_128(ymm4h, xmm4);
                 v12 = xor256(v9, v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000));

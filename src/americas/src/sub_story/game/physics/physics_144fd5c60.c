@@ -13,7 +13,7 @@ void sub_144fd5c60(struct s_144fd5c60_0 *a1)
     sub_144fd5cd0((void *)a1 + 5296);
     a1->f0x1d1c_32 = 0x3f800000;
     v1 = a1->f0x170_32;
-    if (((uint8_t)v1 & 4) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 4) != 0), 0)) {
         if ((uint8_t)sub_144f87190((__clobbered_rcx & 0xffffffffffffff00) | a1->f0xf45_8, 0) == 0) {
             a1->f0x170_32 = v1 & 0xfffffffb;
         }
@@ -31,7 +31,7 @@ void sub_144fd5cd0(struct s_144fd5cd0_0 *a1)
     if (!f32_lessgreater(v1, 3.0f) && !v2) {
         v3 = a1->f0x34_f32;
         v4 = f32_unordered(v3, 0.0f);
-        if (!f32_lessgreater(v3, 0.0f) && !v4) {
+        if (__builtin_expect(!!(!f32_lessgreater(v3, 0.0f) && !v4), 1)) {
             return;
         }
     }

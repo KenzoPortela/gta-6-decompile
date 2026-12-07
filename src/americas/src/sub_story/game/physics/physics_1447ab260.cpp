@@ -83,7 +83,7 @@ struct class_14667a520 *class_14667a520::vf2()
     struct class_14667a520 *self = this;
     struct class_14667a520 *v1;
     void *v2, *v7, *v8, *v11, *v12, *v16;
-    uint16_t v3, v13;
+    int16_t v3, v13;
     uint64_t v4, v5, v6, v9, v10, v14, v15, v17;
 
     v1 = (struct class_14667a520 *)sub_144f97130(80);
@@ -129,7 +129,7 @@ struct class_14667a520 *class_14667a520::vf2()
     v1->f0x38_64 = 0;
     v1->f0x40_32 = 0;
     v13 = self->f0x40_16;
-    if (v13 != 0) {
+    if (__builtin_expect(!!(v13 != 0), 0)) {
         v1->f0x40_16 = v13;
         v1->f0x42_16 = v13;
         v14 = (uint32_t)v13 << 2;

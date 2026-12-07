@@ -13,7 +13,7 @@ void sub_1451ee960(struct s_1451ee960_0 *a1, void *a2)
         v1 = 0x40c90fdb;
     } else {
         v2 = *(uint64_u *)(a1->f0x0_64 + 136);
-        if (v2 != (uint64_t)class_1466227b0__vf17) {
+        if (__builtin_expect(!!(v2 != (uint64_t)class_1466227b0__vf17), 0)) {
             v1 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v2))(a1, a2, class_1466227b0__vf17);
         } else {
             v1 = a1->f0x68_32;

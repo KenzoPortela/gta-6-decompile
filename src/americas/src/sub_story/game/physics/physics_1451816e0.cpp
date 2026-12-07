@@ -57,7 +57,7 @@ int32_t sub_145181810(struct class_1465f9580 *a1)
     uint32_t v2;
 
     v1 = (struct s_145181810_32 *)sub_145181870(((struct s_140346ef0_32 *)(a1)), 12, 0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0xffffffff;
     } else {
         v2 = v1->f0x120_32;
@@ -100,7 +100,7 @@ void *sub_145181870(struct s_145181870_0 *a1, uint32_t a2, uint32_t a3)
     } else {
         v5 = *(uint8_t *)v4;
     }
-    if (v5 == a2) {
+    if (__builtin_expect(!!(v5 == a2), 0)) {
         if ((uint8_t)a3 == 0) {
             return (void *)a1;
         }
@@ -198,7 +198,7 @@ void *sub_145181870(struct s_145181870_0 *a1, uint32_t a2, uint32_t a3)
         }
     }
     v27 = a1->f0xc4_16;
-    if (v27 != 0xffff) {
+    if (__builtin_expect(!!(v27 != 0xffff), 0)) {
         v28 = *(uint64_u *)v10;
         if (v28 != 0) {
             v12 = (void *)sub_145181870(((struct s_140346ef0_32 *)(v28 + v27 * v8)), a2, a3);
@@ -312,7 +312,7 @@ int32_t sub_145181c40(struct class_1465f9580 *a1, uint32_t a2, void *a3)
         if (v8 == NULL) goto continue_b8;
         v9 = ((char *)(v8)) + v6 * *(uint32_u *)&g_14ab73a88;
         v10 = *(uint8_t *)(((char *)(v9)) + 254) & 3;
-        if (v10 != 2) {
+        if (__builtin_expect(!!(v10 != 2), 0)) {
             v4 = v4 | (v10 == 3);
         } else {
             v11 = *(v256_u *)a3;
@@ -327,7 +327,7 @@ int32_t sub_145181c40(struct class_1465f9580 *a1, uint32_t a2, void *a3)
         v13 = v3 + 1;
         v3 = v13;
     } while (v3 < v5);
-    if ((v4 & (uint8_t)v1 & 1) == 0) {
+    if (__builtin_expect(!!((v4 & (uint8_t)v1 & 1) == 0), 1)) {
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
     v1 = (v1 & 0xffffffffffffff00) | 1;
@@ -350,7 +350,7 @@ int32_t sub_145181c40(struct class_1465f9580 *a1, uint32_t a2, void *a3)
         v18 = *(ptr_u *)(((char *)(v14)) + (uint64_t)a1->f0x7e_8 * 0x8ad0 + 0x8ab8);
         if (v18 == NULL) goto continue_b18;
         v19 = ((char *)(v18)) + v17 * v15;
-        if ((*(uint8_t *)(((char *)(v19)) + 254) & 3) == 2) {
+        if (__builtin_expect(!!((*(uint8_t *)(((char *)(v19)) + 254) & 3) == 2), 0)) {
             v20 = ((char *)(v19)) + 247;
             *(uint8_t *)v20 = *(uint8_t *)v20 | 0x20;
             v5 = a1->f0x184_32;

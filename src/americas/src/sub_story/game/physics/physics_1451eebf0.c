@@ -51,7 +51,7 @@ void sub_1451eebf0(struct s_1451eebf0_0 *a1)
     local_38 = rdi;
     local_40 = rbx;
     v1 = a1->f0xc_32;
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = (uint32_t)(uint8_t)v1 * 208;
@@ -102,7 +102,7 @@ void sub_1451eebf0(struct s_1451eebf0_0 *a1)
             *(uint128_t *)v18 = v_fadd32x4(v19, *(uint128_u *)local_78);
         } while (v14 != v15);
     }
-    if ((v6 & 1) != 0) {
+    if (__builtin_expect(!!((v6 & 1) != 0), 0)) {
         sub_1451eedb0(a1);
         sub_1447b7300(a1);
     }
@@ -180,7 +180,7 @@ void sub_1451eeeb0(struct s_1451eeeb0_0 *a1, void *a2)
     uint8_t local_58[72];
 
     v1 = *(uint64_u *)(a1->f0x0_64 + 8);
-    if (v1 != (uint64_t)class_14667cf40__vf1) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_14667cf40__vf1), 0)) {
         if (v1 != (uint64_t)class_14667ae50__vf1) {
             ((fn_t)v1)(a1, a2, local_58, &local_68, &local_78);
         } else {

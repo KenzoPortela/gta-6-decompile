@@ -215,7 +215,7 @@ uint64_t sub_142eb1e20(void)
     struct class_14659e650 *v1;
 
     v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146d30fc8));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146d30fc8)), ((uint64_t)(sub_1407e13d0)));
         ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_142eb4fc0)), ((uint64_t)(sub_142eb5000)), ((uint64_t)(sub_142513800)));
         ((struct class_14659e650 *)(v1))->sub_1404284e0(sub_145849310());
@@ -247,7 +247,7 @@ void sub_142eb1e80(void)
                 v10 = ((struct s_1408fa190_0 *)(*(ptr_u *)v9));
                 v11 = ((char *)(v7)) + 12;
                 v12 = *(uint32_u *)v11;
-                if (v12 != 0) {
+                if (__builtin_expect(!!(v12 != 0), 0)) {
                     v13 = (uint64_t)v12 * 216;
                     do {
                         sub_144fa98f0(v10);
@@ -257,7 +257,7 @@ void sub_142eb1e80(void)
                     v10 = ((struct s_1408fa190_0 *)(*(ptr_u *)v9));
                 }
                 *(uint32_u *)v11 = 0;
-                if (v10 != NULL) {
+                if (__builtin_expect(!!(v10 != NULL), 0)) {
                     sub_144d9c130(((uint64_t)(v10)));
                 }
                 *(uint32_u *)v8 = 0;
@@ -302,7 +302,7 @@ void sub_142eb1f90(void)
                 v10 = ((struct s_1408fa190_0 *)(*(ptr_u *)v9));
                 v11 = ((char *)(v7)) + 12;
                 v12 = *(uint32_u *)v11;
-                if (v12 != 0) {
+                if (__builtin_expect(!!(v12 != 0), 0)) {
                     v13 = (uint64_t)v12 * 216;
                     do {
                         sub_144fa98f0(v10);
@@ -312,7 +312,7 @@ void sub_142eb1f90(void)
                     v10 = ((struct s_1408fa190_0 *)(*(ptr_u *)v9));
                 }
                 *(uint32_u *)v11 = 0;
-                if (v10 != NULL) {
+                if (__builtin_expect(!!(v10 != NULL), 0)) {
                     sub_144d9c130(((uint64_t)(v10)));
                 }
                 *(uint32_u *)v8 = 0;

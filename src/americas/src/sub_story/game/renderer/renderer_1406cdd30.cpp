@@ -15,7 +15,7 @@ uint64_t class_1463ddef0::vf11()
 {
     uint128_t v1, v2, v3, v4, v5, v8, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23,
         v24, v25, v26, v27;
-    uint64_t v6;
+    int64_t v6;
     void *v7;
     float v9, v10;
     uint64_t local_c8;
@@ -61,7 +61,7 @@ uint64_t class_1463ddef0::vf11()
     *(uint128_t *)local_78 = v27;
     *(uint128_t *)&local_78[16] = v_fmuladd32x4(v_fneg32x4(v20), v_shuffle32x4(v27, v27, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v27, v27, 2, 0, 5, 7), v21));
     sub_144fa32f0(((struct s_140031a00_35 *)(v7)), ((struct s_1401ec2b0_35 *)(local_78)), 0);
-    if (this->f0x735_8 == 0) {
+    if (__builtin_expect(!!(this->f0x735_8 == 0), 0)) {
         *(uint64_u *)local_b8 = 0x3f800000;
         *(uint64_u *)&local_b8[8] = 0;
         *(uint64_u *)&local_b8[16] = 0x3f80000000000000;
@@ -131,8 +131,8 @@ uint64_t sub_1406ce020(struct class_1463ddef0 *a1)
         if (*(uint8_t *)&local_808[1813] == 0) {
             *(uint64_u *)local_888 = 0x3f800000;
             *(uint64_u *)&local_888[8] = 0;
-            *(uint64_u *)&local_888[16] = 0x3f80000000000000;
             *(uint64_u *)&local_888[24] = 0;
+            *(uint64_u *)&local_888[16] = 0x3f80000000000000;
             *(uint64_u *)&local_888[32] = 0;
             *(uint64_u *)&local_888[40] = 0x3f800000;
             *(uint128_t *)&local_888[48] = 0;

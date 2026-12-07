@@ -13,7 +13,7 @@ void sub_1443731f0(struct s_1443731f0_0 *a1, struct s_1443731f0_1 *a2, void *a3)
     uint128_t v11;
 
     v1 = a1->f0x0_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         __trap("bp");
     }
     v2 = *(uint32_u *)a3;
@@ -33,8 +33,8 @@ void sub_1443731f0(struct s_1443731f0_0 *a1, struct s_1443731f0_1 *a2, void *a3)
             do {
                 v14 = ctz32(v13);
                 if (*(uint32_u *)(v10 + ((uint64_t)v14 << 2) + 16) != v2) goto continue_14437329c;
-                v15 = v1 << 4;
                 v16 = v14 | (v9 << 4);
+                v15 = v1 << 4;
                 if (v16 == v15) {
                     v17 = v15;
                 } else {

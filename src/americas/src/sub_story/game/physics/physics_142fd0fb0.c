@@ -8,7 +8,7 @@ int32_t sub_142fd0fb0(void)
     int32_t v1, v2, v3, v4;
 
     v1 = *(uint32_u *)&g_147f01034;
-    if (v1 != 3) {
+    if (__builtin_expect(!!(v1 != 3), 0)) {
         *(uint32_u *)&g_147f01034 = v1 + 1;
         *(uint32_u *)(g_147f01028 + ((int64_t)v1 << 2)) = 0xb6bc7538;
         v2 = *(uint32_u *)&g_147f01034;
@@ -19,7 +19,7 @@ int32_t sub_142fd0fb0(void)
         *(uint32_u *)(g_147f01028 + ((int64_t)v3 << 2)) = 0x71e15fa;
     }
     v4 = *(uint32_u *)&g_147f0103c;
-    if (v4 != 1) {
+    if (__builtin_expect(!!(v4 != 1), 0)) {
         *(uint32_u *)&g_147f0103c = v4 + 1;
         *(uint32_u *)(g_147f01038 + ((int64_t)v4 << 2)) = 0x88ff88ea;
     }

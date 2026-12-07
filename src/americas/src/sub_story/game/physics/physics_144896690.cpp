@@ -9,7 +9,7 @@ int8_t class_14668a250::vf13(uint64_t a2, uint32_t a3)
     uint64_t v1, v2;
 
     v1 = a2 & this->f0x10_64;
-    if (v1 >= this->f0x18_32) {
+    if (__builtin_expect(!!(v1 >= this->f0x18_32), 0)) {
         v1 = 0;
     }
     v2 = this->f0x20_64 + this->f0x1c_32 * v1;

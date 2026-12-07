@@ -15,7 +15,7 @@ uint64_t sub_142492980(struct s_142492980_0 *a1, uint64_t a2, uint64_t a3, uint3
     v1 = a5;
     v2 = a2 == 0;
     v3 = (rax & 0xffffffffffffff00) | v2;
-    if (((a3 == 0) | v2) != 0) {
+    if (__builtin_expect(!!(((a3 == 0) | v2) != 0), 0)) {
         return v3;
     }
     v4 = (struct s_142492980_32 *)a1->f0x8_64;

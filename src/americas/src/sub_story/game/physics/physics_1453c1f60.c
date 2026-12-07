@@ -76,9 +76,9 @@ void sub_1453c1f60(struct s_1453c1f60_0 *a1, struct s_1453c1f60_1 *a2, struct s_
         *(v256_u *)((void *)a2 + 32) = v37;
         break;
     case 4:
+        v40 = *(uint128_t *)&a1->f0x10_32;
         v38 = *(uint128_t *)a1;
         v39 = *(uint128_t *)a3;
-        v40 = *(uint128_t *)&a1->f0x10_32;
         v41 = *(uint128_t *)&a3->f0x10_32;
         v42 = *(uint128_t *)&a1->f0x20_32;
         v43 = *(uint128_t *)&a3->f0x20_32;
@@ -140,8 +140,8 @@ void sub_1453c1f60(struct s_1453c1f60_0 *a1, struct s_1453c1f60_1 *a2, struct s_
         break;
     case 7:
         v86 = *(uint128_t *)a3;
-        v87 = *(uint128_t *)&a3->f0x20_32;
         v88 = *(uint128_t *)&a3->f0x10_32;
+        v87 = *(uint128_t *)&a3->f0x20_32;
         v89 = a1->f0x24_32;
         v90 = a1->f0x20_32;
         v91 = v_shuffle32x4(v86, v87, 0, 4, 1, 5);

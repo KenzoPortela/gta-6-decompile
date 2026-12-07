@@ -23,7 +23,7 @@ void sub_141787af0(struct s_141787af0_0 *a1, struct s_141787af0_1 *a2)
         v3 = v1;
         do {
             v4 = (void *)(a1->f0x78_64 + ((uint64_t)v2 << 3));
-            if (*(uint64_u *)v4 == 0) {
+            if (__builtin_expect(!!(*(uint64_u *)v4 == 0), 0)) {
                 sub_14147b9e0((void *)a1 + 120, v4);
                 v2 = v2 - 1;
                 v3 = a1->f0x80_16;
@@ -35,12 +35,12 @@ void sub_141787af0(struct s_141787af0_0 *a1, struct s_141787af0_1 *a2)
     if (a2 == NULL) {
         return;
     }
-    if (a1->f0x10_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x10_32 == 0), 0)) {
         a1->f0x10_32 = a2->f0x10_32;
     }
     sub_141787c70((void *)a1 + 40, (void *)a2 + 40);
     v6 = a2->f0x80_16;
-    if (v6 == 0) {
+    if (__builtin_expect(!!(v6 == 0), 1)) {
         return;
     }
     v7 = (void *)a2->f0x78_64;
@@ -110,12 +110,12 @@ void sub_141787c70(struct s_141787c70_0 *a1, struct s_141787c70_1 *a2)
         a1->f0x18_32 = a2->f0x18_32;
     }
     v1 = a1->f0x2f_8;
-    if ((v1 < 0 ? (uint32_t)(uint8_t)v1 & 0x7f : (uint32_t)a1->f0x28_16) == 0) {
+    if (__builtin_expect(!!((v1 < 0 ? (uint32_t)(uint8_t)v1 & 0x7f : (uint32_t)a1->f0x28_16) == 0), 0)) {
         v2 = (void *)a2 + 32;
         sub_14047eb00((void *)a1 + 32, v2);
     }
     v3 = a1->f0x3f_8;
-    if ((v3 < 0 ? (uint32_t)(uint8_t)v3 & 0x7f : (uint32_t)a1->f0x38_16) == 0) {
+    if (__builtin_expect(!!((v3 < 0 ? (uint32_t)(uint8_t)v3 & 0x7f : (uint32_t)a1->f0x38_16) == 0), 0)) {
         v4 = (void *)a2 + 48;
         sub_14047eb00((void *)a1 + 48, v4);
     }
@@ -133,16 +133,16 @@ void sub_141787c70(struct s_141787c70_0 *a1, struct s_141787c70_1 *a2)
 
 void sub_141787d50(struct s_141787d50_0 *a1, struct s_141787d50_1 *a2)
 {
-    if (a1->f0x0_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_32 == 0), 0)) {
         a1->f0x0_32 = a2->f0x0_32;
     }
-    if (a1->f0x4_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x4_32 == 0), 0)) {
         a1->f0x4_32 = a2->f0x4_32;
     }
-    if (a1->f0x8_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x8_32 == 0), 0)) {
         a1->f0x8_32 = a2->f0x8_32;
     }
-    if (a1->f0xc_32 == 0) {
+    if (__builtin_expect(!!(a1->f0xc_32 == 0), 1)) {
         a1->f0xc_32 = a2->f0xc_32;
     }
     return;

@@ -7,7 +7,7 @@
 int32_t sub_1435c4510(struct s_1435c4510_0 *a1, uint32_t a2, uint32_t a3, uint8_t a4)
 {
     uint64_t v1, v6, v9;
-    uint32_t v2;
+    int32_t v2;
     void *v3, *v4;
     struct s_1435c4510_32 *v5, *v8;
     struct s_1435c4510_33 *v7;

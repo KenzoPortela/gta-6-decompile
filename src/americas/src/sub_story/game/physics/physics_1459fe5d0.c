@@ -32,7 +32,7 @@ void *sub_1459fe640(void *a1, uint32_t a2, void *a3)
     struct s_1459fe640_32 *v3;
 
     v1 = sub_1459fe690(*(uint32_u *)a3);
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v2 = NULL;
     } else {
         v3 = *(ptr_u *)(a1 + ((uint64_t)((uint32_t)v1 % a2) << 3));
@@ -55,7 +55,7 @@ uint64_t sub_1459fe690(uint32_t a1)
 {
     uint64_t v1;
 
-    if (a1 != 0x47511922) {
+    if (__builtin_expect(!!(a1 != 0x47511922), 0)) {
         if (a1 == 0xb112d58a) {
             return 2;
         }

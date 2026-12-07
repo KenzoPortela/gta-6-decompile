@@ -67,7 +67,7 @@ void sub_144891b00(struct s_144891b00_0 *a1, uint32_t a2)
                                 v28 = *(uint128_t *)v27;
                                 v29 = movemask8x16(v_select8x16(v28, v_neg8x16(v28), v28) & v_ne8x16(v28, 0));
                                 v30 = v29 == 0 ? 16 : ctz32(v29);
-                                if (v21 != v22) {
+                                if (__builtin_expect(!!(v21 != v22), 1)) {
                                     if (v30 == 0) break;
                                     v31 = v24 + 0x1ffffff;
                                     v32 = 0;

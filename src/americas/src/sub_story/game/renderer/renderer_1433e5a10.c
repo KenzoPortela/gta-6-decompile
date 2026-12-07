@@ -14,7 +14,7 @@ int8_t sub_1433e5a10(void *a1, struct s_1433e5a10_1 *a2)
     uint8_t v16, v17;
 
     v1 = *(uint32_u *)(a1 + 72);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         do {
             v3 = *(uint32_u *)(a1 + (v2 << 2) + 40);
@@ -42,7 +42,7 @@ int8_t sub_1433e5a10(void *a1, struct s_1433e5a10_1 *a2)
     }
 break_1433e5a3c:
     v12 = a2->f0xc4_32;
-    if (v12 == 0) {
+    if (__builtin_expect(!!(v12 == 0), 1)) {
         return 0;
     }
     v13 = (void *)a2->f0xc8_64;
@@ -56,7 +56,7 @@ break_1433e5a3c:
             return v16;
         }
         v18 = v15 + 112;
-        if (v14 == v15) {
+        if (__builtin_expect(!!(v14 == v15), 1)) {
             return v16;
         }
         v15 = v18;

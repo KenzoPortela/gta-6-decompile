@@ -31,7 +31,7 @@ uint64_t class_14639dce0__vf54(struct class_14639dce0 *self)
                     v3 = *(uint64_u *)(v2->f0x0_64 + 432);
                     if (v3 == (uint64_t)sub_14503f490) break;
                     if (v3 == (uint64_t)class_14639b670__vf54) goto continue_b10;
-                    if (v3 != (uint64_t)class_14639dce0__vf54) {
+                    if (__builtin_expect(!!(v3 != (uint64_t)class_14639dce0__vf54), 0)) {
                         return ((fn_t)v3)(v2, sub_14503f490, class_14639b670__vf54);
                     }
                     if (v2->f0x35_8 != 0) {

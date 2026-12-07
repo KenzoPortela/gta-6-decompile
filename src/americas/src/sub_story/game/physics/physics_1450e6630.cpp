@@ -18,7 +18,7 @@ void sub_1450e6650(struct s_1450e6650_0 *a1)
     uint64_t v1, v2;
 
     v1 = a1->f0x50_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((fn_t)v1)(((uint64_t)a1 + 55) & 0xfffffffffffffff0);
     }
     a1->f0x50_64 = 0;

@@ -112,7 +112,7 @@ struct class_14667a490 *class_14667a490::vf2()
     v1->f0x48_64 = 0;
     v1->f0x50_32 = 0;
     v8 = self->f0x50_16;
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 0)) {
         v1->f0x50_16 = v8;
         v1->f0x52_16 = v8;
         v9 = (uint32_t)v8 << 2;
@@ -153,7 +153,7 @@ int8_t class_14667a490::vf5(int32_t a2, uint32_t a3, uint64_t a4, uint64_t a5)
     uint32_t local_14;
 
     v1 = (void *)a5;
-    if (a2 < 1888976341) {
+    if (__builtin_expect(!!(a2 < 1888976341), 0)) {
         if (a2 != -1730054900 && a2 != -141448865) {
             if (a2 == 272409482) {
                 return sub_140005970(((uint64_t)this & 0xffffffffffffff00) | this->f0x58_8);
@@ -161,7 +161,7 @@ int8_t class_14667a490::vf5(int32_t a2, uint32_t a3, uint64_t a4, uint64_t a5)
             return sub_140005970(((uint64_t)this & 0xffffffffffffff00) | this->f0x28_8);
         }
     } else {
-        if (a2 <= 2058002271) {
+        if (__builtin_expect(!!(a2 <= 2058002271), 0)) {
             if (a2 == 1888976341 || a2 == 1892841257) {
                 return sub_140005970(((uint64_t)this & 0xffffffffffffff00) | this->f0x58_8);
             }

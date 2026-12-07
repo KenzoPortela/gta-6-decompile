@@ -17,7 +17,7 @@ uint64_t class_146338350::vf5(uint64_t a2, uint64_t a3, uint128_t a4)
 {
     void *v1;
 
-    if (this->f0x21d_8 != 0) {
+    if (__builtin_expect(!!(this->f0x21d_8 != 0), 0)) {
         return ((struct class_1466806f0 *)((struct class_1466806f0 *)this))->vf5(a2, (uint32_t)a3, a4);
     }
     v1 = (void *)this->f0x260_64;
@@ -47,7 +47,7 @@ int8_t class_1466806f0::vf5(uint64_t a2, uint32_t a3, uint128_t a4)
     }
     v1 = ((char *)((void *)this)) + 64;
     ((void (*)(FD_ANYARGS))sub_1417869e0)(v1, a4, 1,   &v2);
-    if (this->f0x259_8 != 1) {
+    if (__builtin_expect(!!(this->f0x259_8 != 1), 0)) {
         v3 = (struct s_141786790_32 *)this->f0x220_64;
         v4 = (struct s_141786790_33 *)v3->f0x8_64;
         if (v4 != NULL) {
@@ -87,7 +87,7 @@ int8_t class_1466806f0::vf5(uint64_t a2, uint32_t a3, uint128_t a4)
                 v18 = *(uint16_u *)(((char *)(v17)) + 10);
                 v19 = *(uint8_t *)(((char *)(v17)) + 8);
                 if (v19 != 4) {
-                    if (v19 != 3) {
+                    if (__builtin_expect(!!(v19 != 3), 1)) {
                         *(uint128_t *)(((char *)(v16)) + (v18 << 2)) = v_eq32x4(v2, v2);
                     } else {
                         *(uint64_u *)(((char *)(v16)) + (v18 << 2)) = 0xffffffffffffffff;

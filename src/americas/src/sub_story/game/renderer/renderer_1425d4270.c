@@ -51,7 +51,7 @@ uint64_t sub_1425d4320(struct s_1425d4320_0 *a1, void *a2, void *a3, void *a4, u
     v5 = a10;
     v6 = as_f32(a6);
     v7 = a1->f0x4c_32;
-    if (((0.0f >= v6) | (v7 > 7)) != 0) {
+    if (__builtin_expect(!!(((0.0f >= v6) | (v7 > 7)) != 0), 0)) {
         return v7;
     }
     v8 = (void *)a1 + (uint64_t)v7 * 80;
@@ -90,7 +90,7 @@ uint64_t sub_1425d43e0(struct s_1425d43e0_0 *a1, void *a2, void *a3, void *a4, u
     v3 = a8;
     v4 = as_f32(a6);
     v5 = a1->f0x2d0_32;
-    if (((0.0f >= v4) | (v5 > 7)) != 0) {
+    if (__builtin_expect(!!(((0.0f >= v4) | (v5 > 7)) != 0), 0)) {
         return v5;
     }
     v6 = (void *)a1 + (uint64_t)v5 * 80;
@@ -284,7 +284,7 @@ void sub_1425d4840(struct s_1425d4840_0 *a1, uint32_t a2)
             if (*(uint32_u *)(v5 + 72) != a2) goto continue_b5;
             v6 = v4 - 1;
             a1->f0x4c_32 = v6;
-            if ((int32_t)v3 >= v6) {
+            if (__builtin_expect(!!((int32_t)v3 >= v6), 1)) {
                 v4 = v6;
             } else {
                 v7 = v2 + (int64_t)v6 * 80;
@@ -488,10 +488,10 @@ uint64_t sub_1425d49a0(struct s_1425d49a0_0 *a1, void *a2)
         v69 = *(ptr_u *)&g_149aae570;
         *(uint128_t *)local_198 = v_fmul32x4(u128(0x3f0000003f000000, 0x3f0000003f000000), *(uint128_u *)local_198);
         v70 = *(uint128_t *)local_198;
-        v71 = a1->f0xc_32;
         v72 = a1->f0x10_8;
-        v73 = a1->f0x8_32;
+        v71 = a1->f0xc_32;
         local_118 = v68;
+        v73 = a1->f0x8_32;
         local_108 = v70;
         VCALL(a2, 15)(a2, local_128);
         v1 = sub_1425d4680(v69, local_128, &local_118, &local_108, v71, v73, v72);

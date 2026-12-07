@@ -41,8 +41,8 @@ int32_t sub_144b84000(uint64_t a1, uint32_t a2, struct s_144b84000_2 *a3)
     v6 = sub_144b840a0(v1->f0x498_64, v4, (uint32_t)v5);
     v7 = v3->f0x4_32;
     if (v7 < v3->f0x0_32) {
-        v3->f0x4_32 = v7 + 1;
         v8 = (void *)v3 + ((uint64_t)v7 << 4);
+        v3->f0x4_32 = v7 + 1;
         *(uint64_u *)(v8 + 8) = v4;
         *(uint32_u *)(v8 + 16) = v6;
         return 1;

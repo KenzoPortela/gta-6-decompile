@@ -22,8 +22,8 @@ int32_t class_14667dae0::vf12(int32_t a2)
         v5 = v4 << 6;
         v6 = ((char *)(v3)) + v4 * 22;
         v7 = ((char *)(v6)) + 14;
-        *(uint64_u *)&local_58[14] = *(uint64_u *)v7;
         *(uint128_t *)local_58 = *(uint128_u *)v6;
+        *(uint64_u *)&local_58[14] = *(uint64_u *)v7;
         v8 = ((char *)(v3)) + (uint64_t)v1 * 22;
         v9 = ((char *)(v8)) + 14;
         *(uint64_u *)v7 = *(uint64_u *)v9;

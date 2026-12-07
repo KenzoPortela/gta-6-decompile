@@ -25,8 +25,8 @@ void sub_141dcdf90(void *a1, uint32_t a2)
         v4 = v4 >> 1;
         v7 = v4 * 2376;
         if (*(uint32_u *)(v5 + v7) < a2) {
-            v4 = ~v4 + v6;
             v5 = v5 + 2376 + v7;
+            v4 = ~v4 + v6;
         }
         v6 = v4;
     } while (v6 > 0);

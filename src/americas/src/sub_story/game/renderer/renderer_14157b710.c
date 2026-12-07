@@ -9,7 +9,7 @@ void *sub_14157b710(struct s_14157b710_0 *a1)
 {
     uint32_t v1, v3;
     uint64_t v2, v6, v7;
-    uint8_t v4;
+    int8_t v4;
     uint16_t v5;
     void *v8;
 

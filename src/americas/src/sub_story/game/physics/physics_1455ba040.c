@@ -6,7 +6,7 @@
 
 uint64_t sub_1455ba040(struct s_1455ba040_0 *a1, struct s_1455ba040_1 *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2, v4, v7, v12, v13;
     int64_t v3;
     void *v5, *v14, *v15;
@@ -33,7 +33,7 @@ uint64_t sub_1455ba040(struct s_1455ba040_0 *a1, struct s_1455ba040_1 *a2)
         }
     }
     v6 = a1->f0xd24_32;
-    if (v6 == 0) {
+    if (__builtin_expect(!!(v6 == 0), 1)) {
         return v6;
     }
     for (;;) {

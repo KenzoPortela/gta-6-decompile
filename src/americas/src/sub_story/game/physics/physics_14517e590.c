@@ -8,7 +8,7 @@
 
 void sub_14517e590(struct s_14517e590_0 *a1, struct s_144e2cc80_0 *a2, float a3)
 {
-    uint8_t v1;
+    int8_t v1;
     uint64_t v2, v4, v5, v15, v17, v18, v22, v25;
     uint128_t v3, v6, v7, v8, v9, v10, v11, v12, v13, v14, v19, v20, v23, v24, v26;
     uint32_t v16, v21;
@@ -28,7 +28,7 @@ void sub_14517e590(struct s_14517e590_0 *a1, struct s_144e2cc80_0 *a2, float a3)
 
     *(uint32_u *)&local_158[16] = 3;
     v1 = a1->f0x48_8;
-    if (v1 < 2) {
+    if (__builtin_expect(!!(v1 < 2), 0)) {
         v2 = 0;
     } else {
         v3 = (uint128_t)as_u32(a3);
@@ -102,7 +102,7 @@ void sub_14517e840(struct s_14517e840_0 *a1, uint32_t a2, void *a3)
     }
     v1 = a1->f0x48_8;
     v2 = (v1 != 4) & (v1 >= a2);
-    if (v2 != 1 || v1 > a2) {
+    if (__builtin_expect(!!(v2 != 1 || v1 > a2), 0)) {
         if (v2 == 0) {
             return;
         }

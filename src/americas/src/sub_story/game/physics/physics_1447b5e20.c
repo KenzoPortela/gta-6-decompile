@@ -6,8 +6,8 @@
 uint128_t sub_1447b5e20(uint128_t a1, struct s_1447b5e20_1 *a2)
 {
     if (a2 != NULL) {
-        *(uint128_t *)a2 = 0;
         a2->f0xc_32 = 0x7f7fffff;
+        *(uint128_t *)a2 = 0;
         a1 = 0;
     }
     return a1;

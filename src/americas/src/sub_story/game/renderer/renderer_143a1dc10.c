@@ -10,7 +10,7 @@ int8_t sub_143a1dc10(void *a1)
     v1 = *(uint128_t *)&g_14a49f2d0;
     v2 = *(uint128_t *)a1;
     v3 = movemask32x4(v_fcmp_oeq32x4(v1, 0));
-    if ((~(uint8_t)v3 & 7) != 0) {
+    if (__builtin_expect(!!((~(uint8_t)v3 & 7) != 0), 1)) {
         v4 = v_fsub32x4(v2, v1);
         v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
         v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));

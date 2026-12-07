@@ -9,7 +9,7 @@ int32_t sub_140034cb0(struct s_140034cb0_0 *a1, struct s_140034cb0_1 *a2, struct
     uint32_t v4, v6;
     void *v5, *v7, *v8;
 
-    if ((a3->f0x4_32 | a2->f0x4_32) != 0) {
+    if (__builtin_expect(!!((a3->f0x4_32 | a2->f0x4_32) != 0), 0)) {
         a2->f0x4_32 = 0;
         a3->f0x4_32 = 0;
     }

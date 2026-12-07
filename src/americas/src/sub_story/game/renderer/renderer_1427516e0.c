@@ -30,7 +30,7 @@ void sub_142751700(struct s_142751700_0 *a1, uint32_t a2)
 {
     struct s_142751700_32 *v1;
     uint32_t v2, v3, v5;
-    int32_t v4;
+    uint32_t v4;
     struct s_142751700_33 *v6;
     uint8_t v7;
 

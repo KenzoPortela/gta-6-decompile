@@ -18,7 +18,7 @@ int8_t sub_141a31cd0(struct class_14665cbc0 *a1, uint32_t a2, struct s_141a31cd0
     uint32_t v1, v3, v4;
     struct s_141a31cd0_32 *v2;
 
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         rax = VCALL(a3, 30)(a3);
         v1 = a3->f0x10_32;
         if ((uint8_t)rax == 0) {
@@ -37,7 +37,7 @@ int8_t sub_141a31cd0(struct class_14665cbc0 *a1, uint32_t a2, struct s_141a31cd0
                 }
             }
         } else {
-            if (v1 != 32) {
+            if (__builtin_expect(!!(v1 != 32), 0)) {
                 if (v1 != 33) {
                     return 1;
                 }
@@ -62,7 +62,7 @@ int8_t sub_141a31d90(uint32_t a1, struct s_141a31d90_1 *a2, void *a3)
     struct s_141a31d90_32 *v3;
     uint8_t v5;
 
-    if (a1 != 1) {
+    if (__builtin_expect(!!(a1 != 1), 0)) {
         if (a2 == NULL) {
             return 0;
         }
@@ -101,7 +101,7 @@ int8_t sub_141a31d90(uint32_t a1, struct s_141a31d90_1 *a2, void *a3)
         return 1;
     }
     v7 = sub_141a31e40(a2);
-    if ((uint8_t)v7 == 0) {
+    if (__builtin_expect(!!((uint8_t)v7 == 0), 1)) {
         return 1;
     }
     *(uint32_u *)a3 = 3;
@@ -114,7 +114,7 @@ int8_t sub_141a31e40(struct s_141a31e40_0 *a1)
     uint32_t v2;
     uint8_t v3;
 
-    if (a1 == NULL || a1->f0x10_32 != 45) {
+    if (__builtin_expect(!!(a1 == NULL || a1->f0x10_32 != 45), 1)) {
         return 0;
     }
     v1 = (struct s_141a31e40_32 *)a1->f0xb0_64;

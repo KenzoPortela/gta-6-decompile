@@ -19,7 +19,7 @@ int8_t sub_140470880(struct s_140470880_0 *a1)
         v4 = *(ptr_u *)((void *)a1 + v3 + 0x2bb0);
         if (v4 == NULL) goto continue_b4;
         v5 = VCALL(v4, 1)(v4, 0xa47eab50);
-        if ((uint8_t)v5 == 0) {
+        if (__builtin_expect(!!((uint8_t)v5 == 0), 0)) {
             return 1;
         }
     continue_b4:

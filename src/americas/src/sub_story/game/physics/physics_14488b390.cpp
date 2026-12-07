@@ -15,7 +15,7 @@ int8_t class_146687f10::vf63()
         this->vt->vf43(this, this->f0x48_64);
         v2 = this->f0x229_8;
     }
-    if ((v2 & 1) == 0) {
+    if (__builtin_expect(!!((v2 & 1) == 0), 0)) {
         return sub_14488b3e0(this, ((void *)(this->f0x8_64 + 144)));
     }
     return v2;

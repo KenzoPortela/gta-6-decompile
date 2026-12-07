@@ -9,7 +9,7 @@ void *sub_141964eb0(struct s_141964eb0_0 *a1, float a2, void *a3)
     float v2;
     uint64_t v3;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         v1 = NULL;
         a1 = NULL;
     } else {

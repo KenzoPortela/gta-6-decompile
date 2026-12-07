@@ -18,7 +18,7 @@ int32_t sub_14545a750(uint64_t a1, void *a2, void *a3, uint32_t a4, uint32_t a5,
         v87, v88, v89, v90, v91, v92, v93, v95, v96, v97;
     v256_t v3, v9;
     uint64_t v4, v29, v37, v41, v53, v57, v73, v82, v101, v104, v106, v107;
-    uint16_t v5, v20, v32, v36, v38, v54, v55, v74, v75, v110, v111;
+    int16_t v5, v20, v32, v36, v38, v54, v55, v74, v75, v110, v111;
     uint32_t v6, v12, v14, v30, v31, v100, v103, v105, v112;
     int32_t v13, v19;
     struct s_14545a750_32 *v15;

@@ -22,8 +22,8 @@ int32_t class_146682770::vf5(uint128_t a2, uint64_t a3)
         do {
             v2->f0x0_64 = a3;
             sub_141b6c200(((struct s_1404eacc0_0 *)(v2)));
-            v1 = this->f0xec_32;
             v3 = v3 + 1;
+            v1 = this->f0xec_32;
             v2 = ((struct s_140094bc0_1 *)(((char *)((void *)v2)) + 40));
         } while (v3 < v1);
     }
@@ -98,7 +98,7 @@ void sub_141b6c200(struct s_141b6c200_0 *a1)
         v14 = *(uint64_u *)&g_14ab7f558;
         v15 = v13;
         while (v15 != 0) {
-            if (v14 < 4294967296) {
+            if (__builtin_expect(!!(v14 < 4294967296), 0)) {
                 pause();
                 v14 = *(uint64_u *)&g_14ab7f558;
             } else {

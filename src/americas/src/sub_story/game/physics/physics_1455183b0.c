@@ -11,7 +11,7 @@ void *class_1462fc810__vf39(struct class_1462fc810 *self)
 
     v1 = (void *)self->f0x8_64;
     v2 = *(uint64_u *)(*(uint64_u *)v1 + 312);
-    if (v2 != (uint64_t)class_1462fcaa0__vf39) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_1462fcaa0__vf39), 0)) {
         return ((fn_t)v2)(v1);
     }
     return v1;

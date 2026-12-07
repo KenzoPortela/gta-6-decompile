@@ -16,11 +16,11 @@ uint64_t sub_143a115f0(void *a1, float a2)
 
     v1 = a2 * a2;
     v2 = *(uint64_u *)&g_14ab83ef0 + 31;
-    if ((v2 & 0x1fffffffe0) == 0) {
+    if (__builtin_expect(!!((v2 & 0x1fffffffe0) == 0), 0)) {
         v3 = 0;
     } else {
-        v4 = *(ptr_u *)&g_14ab83ed8;
         v5 = *(ptr_u *)&g_14ab83ed0;
+        v4 = *(ptr_u *)&g_14ab83ed8;
         v6 = (v2 >> 5) & 0xffffffff;
         v7 = 0;
         v3 = 0;

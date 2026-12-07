@@ -13,7 +13,7 @@
 
 void sub_141dc8440(struct s_141dc8440_0 *a1, struct class_1462e6510 *a2)
 {
-    uint32_t v1, v2, v3, v14, v16, v17;
+    int32_t v1, v2, v3, v14, v16, v17;
     uint8_t v4, v5, v15;
     float v6, v7, v8, v9, v10, v11, v12, v13, v22;
     uint64_t v18, v19;
@@ -32,7 +32,7 @@ void sub_141dc8440(struct s_141dc8440_0 *a1, struct class_1462e6510 *a2)
         a1->f0x38c_32 = v2;
         v4 = v5;
     }
-    if ((v4 & 1) == 0) {
+    if (__builtin_expect(!!((v4 & 1) == 0), 1)) {
         return;
     }
     v6 = *(float_u *)&g_146dd88f0;
@@ -42,7 +42,7 @@ void sub_141dc8440(struct s_141dc8440_0 *a1, struct class_1462e6510 *a2)
     v10 = *(float_u *)&g_146dd8900;
     v11 = *(float_u *)&g_146dd8904;
     v12 = *(float_u *)&g_146dd8908;
-    if (*(uint32_u *)&g_14ab778b0 != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14ab778b0 != 0), 0)) {
         v13 = f32_max_x86(v12, f32_max_x86(v11, f32_max_x86(v10, f32_max_x86(v9, f32_max_x86(v8, f32_max_x86(v7, v6))))));
     } else {
         v13 = f32_min_x86(v12, f32_min_x86(v11, f32_min_x86(v10, f32_min_x86(v9, f32_min_x86(v8, f32_min_x86(v7, v6))))));

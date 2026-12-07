@@ -70,7 +70,7 @@ uint64_t sub_1412765c0(struct s_1412765c0_0 *a1)
         v2 = ((uint64_t)v1 & 0xffffffffffffff00) | 1;
     } else {
         v3 = a1->f0x758_32;
-        if (v3 != 1) {
+        if (__builtin_expect(!!(v3 != 1), 0)) {
             if (v3 == 4) {
                 v4 = (struct s_1412765c0_33 *)a1->f0x38_64;
                 if (((v4 == NULL) | (a1->f0x68_32 < 4)) == 0) {

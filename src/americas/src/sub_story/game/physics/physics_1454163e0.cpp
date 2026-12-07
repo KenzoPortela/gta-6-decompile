@@ -12,8 +12,8 @@ uint64_t class_1461d8dd0::vf23(void *a2, void *a3)
     uint32_t v2, v3;
 
     v1 = (uint64_t)this->vt->vf35;
-    if (v1 != (uint64_t)sub_140004810) {
-        if (v1 != (uint64_t)class_1461d94a0__vf35) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_140004810), 0)) {
+        if (__builtin_expect(!!(v1 != (uint64_t)class_1461d94a0__vf35), 0)) {
             v1 = ((fn_t)v1)(this);
         } else {
             v1 = class_1461d94a0__vf35((struct class_1461d94a0 *)this);

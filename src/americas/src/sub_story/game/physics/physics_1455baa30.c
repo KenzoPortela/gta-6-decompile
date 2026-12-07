@@ -36,17 +36,17 @@ void sub_1455baa30(struct s_1455baa30_0 *a1)
         v7 = v6 + *(uint32_u *)(v3 + ((uint64_t)(uint32_t)v4 << 5) + 20);
         for (;;) {
             v8 = (uint32_t)v4 + 1;
-            if (v8 >= v2) {
-                if (v8 == v2) {
-                    a1->f0x8_32 = v7;
-                    return;
-                }
-                v4 = v8;
-            } else {
+            if (!(v8 >= v2)) {
                 if (*(uint32_u *)(v3 + ((uint64_t)v8 << 5)) != 0) {
                     v4 = v8;
                     v6 = v7;
                     break;
+                }
+                v4 = v8;
+            } else {
+                if (v8 == v2) {
+                    a1->f0x8_32 = v7;
+                    return;
                 }
                 v4 = v8;
             }

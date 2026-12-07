@@ -33,7 +33,7 @@ void sub_141180b30(struct s_141180b30_0 *a1)
 {
     struct s_140c6bac0_16 *v1;
 
-    if (a1->f0x0_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_64 == 0), 1)) {
         return;
     }
     for (;;) {

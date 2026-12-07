@@ -5,7 +5,7 @@
 
 void *sub_1457b6a00(struct s_1457b6a00_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v3, v9, v10, v11, v12, v18, v23, v24;
+    int32_t v1, v2, v3, v9, v10, v11, v12, v18, v23, v24;
     uint64_t v4, v6, v14, v15, v16, v17, v19, v20, v25;
     void *v5, *v7, *v13, *v21, *v26;
     uint128_t v8, v22;
@@ -21,7 +21,7 @@ void *sub_1457b6a00(struct s_1457b6a00_0 *a1, uint32_t a2)
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0));
         v10 = v9 == 0 ? 16 : ctz32(v9);
-        if (v1 != v2) {
+        if (__builtin_expect(!!(v1 != v2), 1)) {
             if (v10 == 0) break;
             v11 = a1->f0x0_32;
             v12 = v11 - 1;
@@ -29,7 +29,7 @@ void *sub_1457b6a00(struct s_1457b6a00_0 *a1, uint32_t a2)
             v14 = 0;
             while ((v15 = *(uint64_u *)v13, v16 = ((v15 >> 33) ^ v15) * 0xff51afd7ed558ccd, v17 = ((v16 >> 33) ^ v16) * 0xc4ceb9fe1a85ec53, v18 = (((uint32_t)(v17 >> 33) ^ (uint32_t)v17) >> 7) & v12, (v2 < v18 ? v11 : 0) + (v2 - v18) > v1 - v18 + (v1 < v18 ? v11 : 0))) {
                 v14 = v14 + 1;
-                if (v10 == v14) {
+                if (__builtin_expect(!!(v10 == v14), 0)) {
                     v19 = v10;
                     goto L_b6;
                 }

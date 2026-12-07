@@ -19,7 +19,7 @@ void sub_1426a1ca0(struct s_1426a1ca0_0 *a1)
     v5 = a1->f0x28_32;
     do {
         v6 = *(uint32_u *)(v2 + v4 + 16);
-        if (v6 < v5) {
+        if (__builtin_expect(!!(v6 < v5), 0)) {
             a1->f0x28_32 = v6;
             v5 = v6;
         }

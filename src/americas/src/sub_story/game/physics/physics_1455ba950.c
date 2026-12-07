@@ -14,7 +14,7 @@ void sub_1455ba950(struct s_1455ba950_0 *a1)
     a1->f0x8_32 = 0;
     v2 = v1->f0x0_32;
     v3 = (void *)v1->f0x8_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v4 = 0;
     } else {
         v5 = v3;
@@ -27,7 +27,7 @@ void sub_1455ba950(struct s_1455ba950_0 *a1)
             v5 = v5 + 32;
         }
     }
-    if ((uint32_t)v4 == v2) {
+    if (__builtin_expect(!!((uint32_t)v4 == v2), 0)) {
         return;
     }
     v6 = 0;

@@ -28,7 +28,7 @@ void sub_1413db7a0(struct s_1413db7a0_0 *a1, struct s_1413db7a0_1 *a2)
             v5 = v5 + 16;
         } while ((uint64_t)v5 != v6);
     }
-    if ((a2->f0x8_8 & 1) == 0) {
+    if (__builtin_expect(!!((a2->f0x8_8 & 1) == 0), 0)) {
         VCALL(a2, 4)(a2);
     }
     a2->f0x8_64 = 0;

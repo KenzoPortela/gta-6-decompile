@@ -26,7 +26,7 @@ void sub_14589d4b0(void *a1)
 
 void sub_14589d500(struct s_142855400_0 *a1, struct s_14589d550_0 *a2)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         sub_142855400(a1); return;
     }
     sub_14589d520(a2); return;
@@ -39,7 +39,7 @@ void sub_14589d520(struct s_14589d550_0 *a1)
 
 void sub_14589d530(struct s_1428553b0_0 *a1, struct s_1416c3fe0_0 *a2, uint32_t a3)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         sub_1428553b0(a1, a3); return;
     }
     sub_1416c3fd0(a2, a3); return;
@@ -52,7 +52,7 @@ void sub_14589d550(struct s_14589d550_0 *a1)
     uint16_t v3;
     uint64_t v4;
 
-    if (a1->f0x1a1_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x1a1_8 == 0), 1)) {
         return;
     }
     a1->f0x1a1_8 = 0;

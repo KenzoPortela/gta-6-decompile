@@ -17,11 +17,11 @@ int32_t sub_14165f490(void *a1, void *a2)
     uint128_t local_58;
     uint8_t local_48[16];
 
-    if (a1 == NULL || a2 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL || a2 == NULL), 0)) {
         return 0;
     }
     v1 = (struct s_14165f490_32 *)sub_14165f570(VCALL(a1, 44)(a1, 0));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = (struct s_14165f490_33 *)v1->f0x48_64;

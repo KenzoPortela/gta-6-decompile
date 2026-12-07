@@ -33,17 +33,17 @@ void sub_143a25820(struct s_143a25820_0 *a1, void *a2, void *a3)
         if (v4 >= *(uint8_t *)a2) {
             v5 = v4;
         } else {
-            v6 = *(uint16_u *)v2;
             *(uint16_u *)v2 = *(uint16_u *)a2;
-            *(uint16_u *)a2 = v6;
+            v6 = *(uint16_u *)v2;
             v5 = *(uint8_t *)v2;
+            *(uint16_u *)a2 = v6;
         }
         if (*(uint8_t *)v1 >= v5) {
             v7 = v2;
             goto L_b26;
         }
-        v8 = *(uint16_u *)v1;
         *(uint16_u *)v1 = *(uint16_u *)v2;
+        v8 = *(uint16_u *)v1;
         *(uint16_u *)v2 = v8;
         if (*(uint8_t *)a2 <= (uint8_t)v8) {
             v7 = v2;
@@ -61,8 +61,8 @@ void sub_143a25820(struct s_143a25820_0 *a1, void *a2, void *a3)
         } else {
             v15 = *(uint16_u *)v9;
             v16 = *(uint16_u *)a2;
-            *(uint16_u *)v9 = v16;
             *(uint16_u *)a2 = v15;
+            *(uint16_u *)v9 = v16;
             v14 = *(uint8_t *)v9;
             rbp = v16;
         }
@@ -96,8 +96,8 @@ void sub_143a25820(struct s_143a25820_0 *a1, void *a2, void *a3)
         }
         v28 = v2 + v12;
         if (*(uint8_t *)v28 < v25) {
-            v29 = *(uint16_u *)v28;
             *(uint16_u *)v28 = *(uint16_u *)v2;
+            v29 = *(uint16_u *)v28;
             *(uint16_u *)v2 = v29;
             v30 = v2 + (v23 << 1);
             if (*(uint8_t *)v30 > (uint8_t)v29) {
@@ -148,8 +148,8 @@ void sub_143a25820(struct s_143a25820_0 *a1, void *a2, void *a3)
             v7 = v2;
             goto L_b26;
         }
-        v46 = *(uint16_u *)v32;
         *(uint16_u *)v32 = *(uint16_u *)v2;
+        v46 = *(uint16_u *)v32;
         *(uint16_u *)v2 = v46;
         if (*(uint8_t *)v9 <= (uint8_t)v46) {
             v7 = v2;

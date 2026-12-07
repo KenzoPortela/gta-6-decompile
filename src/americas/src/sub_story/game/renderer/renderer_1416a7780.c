@@ -9,7 +9,7 @@ int32_t sub_1416a7780(uint32_t a1)
     void *v1;
 
     v1 = (void *)sub_1416a77b0(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return sub_1416a7860(v1, 1);
     }
     return 0;
@@ -20,7 +20,7 @@ void *sub_1416a77b0(uint32_t a1)
     void *v1;
     uint64_t v2;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         v1 = NULL;
     } else if (*(uint32_u *)&g_149df79f4 > (uint16_t)a1) {
         v2 = *(uint64_u *)&g_149df79f8 + (uint64_t)(uint16_t)a1 * 12;

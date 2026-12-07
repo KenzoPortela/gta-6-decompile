@@ -27,7 +27,7 @@ void sub_1428ebe20(struct s_1428ebe20_0 *a1, float a2)
         v13 = *(uint32_u *)&g_14ab49a54;
         v14 = v_shuffle32x4(v_shuffle64x2(v11, 0, 1, 3), v9, 0, 3, 4, 5);
         v15 = v_shuffle32x4(v14, v14, 0, 2, 7, 5);
-        if ((!(v2 > 0.0f) | v10) == 0) {
+        if (__builtin_expect(!!((!(v2 > 0.0f) | v10) == 0), 0)) {
             v3 = v13;
             v5 = v12;
             v7 = v15;

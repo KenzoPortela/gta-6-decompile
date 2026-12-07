@@ -53,7 +53,7 @@ void sub_144554de0(struct s_144554de0_0 *a1, struct s_144554de0_1 *a2, struct s_
         return;
     }
     v4 = *(uint32_u *)&g_14abbef40;
-    if (*(float_u *)(g_149e2f000 + ((uint64_t)*(uint8_t *)&g_149e2f00c << 2)) > v3) {
+    if (__builtin_expect(!!(*(float_u *)(g_149e2f000 + ((uint64_t)*(uint8_t *)&g_149e2f00c << 2)) > v3), 0)) {
         if (*(int32_u *)&g_149e2f0a8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
             sub_1455db8cc(&g_149e2f0a8);
             if (*(uint32_u *)&g_149e2f0a8 == -1) {

@@ -62,7 +62,7 @@ void sub_1437e6300(struct s_1437e6300_0 *a1, struct s_1437e6300_1 *a2, struct s_
         } else {
             v5 = sub_1437e6420(a3, a2->f0x88_64, v4);
             v6 = a3->f0x1c_8 & 0xf0;
-            if ((uint8_t)v5 == 0) {
+            if (__builtin_expect(!!((uint8_t)v5 == 0), 1)) {
                 v7 = v6;
             } else {
                 v7 = v6 | 2;
@@ -94,8 +94,8 @@ int8_t sub_1437e6420(struct s_1408f6a40_0 *a1, uint64_t a2, uint16_t a3)
 {
     uint8_t local_38[16];
 
-    *(uint128_t *)local_38 = 0;
     *(uint8_t *)&local_38[8] = 1;
+    *(uint128_t *)local_38 = 0;
     sub_1408f6a40(a1, local_38);
     sub_14501e9e0(local_38);
     return sub_140c528f0(a1, a2, a3, 1);

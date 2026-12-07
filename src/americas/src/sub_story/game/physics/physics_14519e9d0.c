@@ -17,7 +17,7 @@ void sub_14519e9d0(struct s_14519e9d0_0 *a1)
         sub_14519ea40(a1->f0xf8_64); return;
     }
     v2 = *(uint64_u *)(v1->f0x0_64 + 360);
-    if (v2 != (uint64_t)class_1464801c0__vf45) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_1464801c0__vf45), 0)) {
         if (v2 != (uint64_t)sub_14519e9d0) {
             ((fn_t)v2)(v1, sub_14519e9d0);
         } else {

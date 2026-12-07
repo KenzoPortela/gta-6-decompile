@@ -28,7 +28,7 @@ void sub_1447d3ad0(struct s_1447d3ad0_0 *a1, void *a2)
     }
     v5 = a1->f0x1c_f32;
     v6 = ((uint32_t)v1 >> 4) & 7;
-    if (v6 != 2) {
+    if (__builtin_expect(!!(v6 != 2), 0)) {
         if (v6 != 3) {
             v7 = v_fsub32x4(*(uint128_t *)&local_128[16], xmm1);
             v8 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);
@@ -91,8 +91,8 @@ void sub_1447d3ad0(struct s_1447d3ad0_0 *a1, void *a2)
         }
     } else {
         v62 = *(uint128_t *)&local_128[32];
-        v63 = *(uint128_t *)&local_128[16];
         v64 = *(uint128_t *)&local_128[48];
+        v63 = *(uint128_t *)&local_128[16];
         v65 = v_fsub32x4(v62, xmm1);
         v66 = v_fsub32x4(v64, v63);
         v67 = v_fsub32x4(v63, xmm1);

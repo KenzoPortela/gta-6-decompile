@@ -6,7 +6,7 @@
 
 uint64_t sub_1455bf3b0(uint64_t a1, struct s_1455bf3b0_1 *a2)
 {
-    uint8_t v1;
+    int8_t v1;
     struct s_1455bf3b0_32 *v2;
     uint32_t v3;
 

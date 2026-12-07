@@ -143,8 +143,8 @@ struct class_146698360 *class_146698360::ctor(struct class_146698240 *a2)
                 sub_144d9c130(((uint64_t)(v11)));
                 v22 = self->f0x18_32;
             }
-            self->f0x10_64 = (uint64_t)v15;
             v10 = v4->f0x8_32 % v22;
+            self->f0x10_64 = (uint64_t)v15;
             v12 = ((struct s_144945e10_33 *)(*(ptr_u *)(((char *)(v15)) + (v10 << 3))));
         }
         v23 = (struct s_144945e10_35 *)sub_144f97130(24);
@@ -247,8 +247,8 @@ void class_146698360::vf2(uint64_t a2, uint32_t a3, void *a4)
     v2 = ((struct s_144946140_32 *)(*(ptr_u *)(this->f0x10_64 + ((uint64_t)(a3 % v1) << 3))));
     for (; v2 != NULL; v2 = ((struct s_144946140_32 *)(v2->f0x10_64))) {
         if (v2->f0x0_32 == a3) {
-            v3 = (void *)v2->f0x8_64;
             local_18 = *(uint128_t *)a4;
+            v3 = (void *)v2->f0x8_64;
             VCALL(v3, 2)(v3, &local_18);
             break;
         }

@@ -19,14 +19,14 @@ void sub_140fa4330(struct s_140fa4330_0 *a1, uint8_t a2)
 
     a1->f0x7c_8 = (a2 << 2) | (a1->f0x7c_8 & 0xfb);
     v1 = (struct s_140fa4330_32 *)a1->f0x60_64;
-    if (v1 != NULL && v1->f0x30_8 != 0) {
+    if (__builtin_expect(!!(v1 != NULL && v1->f0x30_8 != 0), 0)) {
         sub_144d9d8a0(v1->f0x52_16, &local_1c);
         v2 = local_1c;
     } else {
         v2 = 0;
     }
     v3 = (struct s_140fa4330_33 *)a1->f0x58_64;
-    if (v3 != NULL && v3->f0x30_8 != 0) {
+    if (__builtin_expect(!!(v3 != NULL && v3->f0x30_8 != 0), 0)) {
         sub_144d9d8a0(v3->f0x52_16, &local_20);
         v4 = local_20;
     } else {

@@ -11,12 +11,12 @@ int8_t class_1463d21c0::vf28()
     uint64_t v2, v3;
 
     v1 = (struct s_141450bf0_32 *)this->f0x90_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return (rax & 0xffffffffffffff00) | 1;
     }
     if (v1->f0x900_32 != 3) {
         v2 = this->vt->vf19(this);
-        if ((uint8_t)v2 != 0) {
+        if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
             v3 = this->vt->vf18(this);
             v2 = (v3 & 0xffffffffffffff00) | 1;
             if ((uint8_t)v3 != 0) {

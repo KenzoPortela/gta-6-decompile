@@ -44,7 +44,7 @@ int32_t sub_144807000(int32_t a1, void *a2, void *a3, float a4, uint64_t a5, uin
             v24 = v_fadd32x4(v23, v23);
             v25 = v_fadd32x4(v_fmuladd32x4(v24, v_shuffle32x4(v15, v15, 3, 3, 7, 7), v21), v_fmuladd32x4(v22, v_shuffle32x4(v24, v24, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v24, v24, 2, 0, 5, 7), v20)));
             v26 = v_shuffle32x4(v25, v25, 1, 1, 3, 3);
-            if (!(as_f32((uint32_t)v26 & 0x7fffffff) > v13)) {
+            if (__builtin_expect(!!(!(as_f32((uint32_t)v26 & 0x7fffffff) > v13)), 1)) {
                 if (!(as_f32((uint32_t)v26) > v5)) {
                     if (!(v11 > as_f32((uint32_t)v26))) {
                         v27 = 0;

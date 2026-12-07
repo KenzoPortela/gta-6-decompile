@@ -34,7 +34,7 @@ int32_t class_14647e580::vf13()
     uint8_t local_ab8[2536];
 
     v1 = (struct s_141b8b850_32 *)self->f0x10_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 0;
     }
     v2 = (struct s_141b8b850_33 *)v1->f0x20_64;
@@ -63,7 +63,7 @@ int32_t class_14647e580::vf13()
                     v14 = ((struct s_141ae9bb0_34 *)(*(ptr_u *)(((char *)(v11)) + v13)));
                     if (v14 == NULL) goto continue_b12;
                     if (((uint8_t (*)(FD_ANYARGS))VCALL(v14, 0))(v14, 0x5c496c1e)   == 0) goto continue_b12;
-                    if (*(uint8_t *)(self->f0x8_64 + 16) == 1) {
+                    if (__builtin_expect(!!(*(uint8_t *)(self->f0x8_64 + 16) == 1), 0)) {
                         v15 = *(uint128_t *)&self->f0x30_32;
                         v16 = *(uint128_t *)(((char *)((void *)self)) + 64);
                         v17 = *(uint128_t *)(((char *)((void *)self)) + 80);

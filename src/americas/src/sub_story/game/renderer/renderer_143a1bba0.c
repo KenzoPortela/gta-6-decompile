@@ -11,7 +11,7 @@ int8_t sub_143a1bba0(void)
     void *v5;
 
     v1 = *(uint32_u *)&g_149187594;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else if (*(uint32_u *)&g_1491875e8 != 0) {
         v2 = 1;

@@ -32,14 +32,14 @@ uint64_t sub_140cdd5c0(struct class_1462f7170 *a1, uint32_t a2)
     }
     a1->f0xe8_32 = ((a2 & 0xf) << 18) | (v1 & 0xfc03ffff) | ((v1 << 4) & 0x3c00000);
     v2 = (struct s_140cdd5c0_32 *)((uint64_t (*)(FD_ANYARGS))sub_144fe4680)(a1, (uint8_t)v1);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = (uint8_t)sub_144e59120(v2->f0x9c_32);
     } else {
         v3 = 0;
     }
     v4 = a1->f0x9c_32;
     v5 = (struct s_140cdd6a0_0 *)sub_144e59120(v4);
-    if (v3 != 0 || (uint8_t)(uint64_t)v5 != 0) {
+    if (__builtin_expect(!!(v3 != 0 || (uint8_t)(uint64_t)v5 != 0), 0)) {
         return (uint64_t)v5;
     }
     v6 = (struct s_140cdd5c0_33 *)sub_1404dd490(v4);

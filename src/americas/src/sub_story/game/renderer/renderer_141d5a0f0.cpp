@@ -22,7 +22,7 @@ void sub_141d5a0f0(struct s_141d5a0f0_0 *a1)
     uint32_t local_34;
     uint64_t local_30;
 
-    if (a1->f0x80_32 != 5) {
+    if (__builtin_expect(!!(a1->f0x80_32 != 5), 1)) {
         return;
     }
     if (a1->f0x88_32 == 0) {
@@ -45,7 +45,7 @@ void sub_141d5a0f0(struct s_141d5a0f0_0 *a1)
     }
     sub_141d5a2b0(&local_30);
     v5 = local_30;
-    if ((uint8_t)sub_141d5a310(((struct s_141d5a310_0 *)(*(uint64_u *)a1->f0x0_64)), v5) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141d5a310(((struct s_141d5a310_0 *)(*(uint64_u *)a1->f0x0_64)), v5) != 0), 0)) {
         v1 = 8;
         a1->f0x80_32 = v1;
         return;
@@ -183,7 +183,7 @@ void sub_141d5a3e0(void *a1, void *a2, uint64_t a3, void *a4)
     v1 = ((struct s_141d5a3e0_32 *)(*(ptr_u *)a1));
     v2 = v1->f0x90_64;
     v3 = *(uint32_u *)(v2 + ((a3 % v1->f0x98_32) << 2));
-    if (v3 == -1) {
+    if (__builtin_expect(!!(v3 == -1), 0)) {
         v4 = v3;
     } else {
         v5 = (void *)v1->f0x80_64;
@@ -207,7 +207,7 @@ void sub_141d5a3e0(void *a1, void *a2, uint64_t a3, void *a4)
 L_b6:
     v8 = VCALL(v1, 33)(v1, v4, v2);
     v9 = ((struct s_141d5a3e0_32 *)(*(ptr_u *)a1));
-    if ((uint32_t)v8 != ((uint32_t (*)(FD_ANYARGS))VCALL(v9, 32))(v9)) {
+    if (__builtin_expect(!!((uint32_t)v8 != ((uint32_t (*)(FD_ANYARGS))VCALL(v9, 32))(v9)), 0)) {
         v10 = ((struct s_141d5a3e0_32 *)(*(ptr_u *)a1));
         VCALL(v10, 28)(v10, a2, 0, a3);
         v11 = *(uint32_u *)a2;

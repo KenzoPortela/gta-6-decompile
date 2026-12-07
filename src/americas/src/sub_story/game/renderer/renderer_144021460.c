@@ -12,7 +12,7 @@ int8_t sub_144021460(struct s_144021460_0 *a1, uint16_t a2)
     uint32_t v3, v4;
 
     v1 = *(ptr_u *)&g_1499aafa0;
-    if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)a2 << 2)) & v1->f0x30_32) != 0 || v1->f0x0_64 == 0) {
+    if (__builtin_expect(!!((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)a2 << 2)) & v1->f0x30_32) != 0 || v1->f0x0_64 == 0), 1)) {
         v2 = 0;
     } else {
         v3 = a2;

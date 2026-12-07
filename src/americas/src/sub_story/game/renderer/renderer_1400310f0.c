@@ -6,7 +6,7 @@ struct s_1400310f0_0 *sub_1400310f0(struct s_1400310f0_0 *a1, struct s_1400310f0
 {
     void *v1;
 
-    if (a1->f0x0_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x0_8 != 1), 0)) {
         a1->f0x0_8 = 1;
         sub_140031150((void *)a1 + 16, a2);
     } else {

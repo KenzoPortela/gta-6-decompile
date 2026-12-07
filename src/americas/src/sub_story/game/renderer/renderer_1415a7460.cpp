@@ -36,7 +36,7 @@ struct class_14633f2b0 *class_14633f2b0::vf0(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -68,7 +68,7 @@ void sub_1415a7560(uint64_t a1)
         v7 = ((char *)(v2)) + (uint64_t)v6 * 272;
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_eq8x16(v8, v_shuffle8x16(v4, v4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             v10 = ((char *)(v7)) + 16;
             v11 = (uint16_t)v9;
             for (;;) {
@@ -87,7 +87,7 @@ void sub_1415a7560(uint64_t a1)
                         v19 = *(uint128_t *)v18;
                         v20 = movemask8x16(v_select8x16(v19, v_neg8x16(v19), v19) & v_ne8x16(v19, 0));
                         v21 = v20 == 0 ? 16 : ctz32(v20);
-                        if (v14 != v15) {
+                        if (__builtin_expect(!!(v14 != v15), 0)) {
                             if (v21 == 0) break;
                             v22 = ((char *)(v18)) + 16;
                             v23 = 0;

@@ -28,7 +28,7 @@ int32_t sub_1459fc450(void)
     uint32_t v1;
 
     v1 = *(uint32_u *)&g_147bde6b0;
-    if (v1 == 16) {
+    if (__builtin_expect(!!(v1 == 16), 0)) {
         return 0xffffffff;
     }
     *(ptr_u *)(g_147bde630 + ((uint64_t)v1 << 3)) = (void *)&g_147bde6b8;

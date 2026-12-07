@@ -11,8 +11,8 @@ struct s_144fdacf0_0 *sub_144fdacf0(struct s_144fdacf0_0 *a1, void *a2, struct c
     a1->f0x0_64 = (uint64_t)a3;
     a1->f0x8_64 = (uint64_t)a2;
     v1 = (uint64_t)a3->vt->vf7;
-    if (v1 != (uint64_t)class_146321c50__vf7) {
-        if (v1 != (uint64_t)sub_140004810) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_146321c50__vf7), 0)) {
+        if (__builtin_expect(!!(v1 != (uint64_t)sub_140004810), 0)) {
             v2 = ((fn_t)v1)(a3);
         } else {
             v2 = 0;

@@ -24,10 +24,10 @@ struct s_144ec7bd0_16 *sub_144ec7bd0(struct class_1466d2390 *a1, struct s_144ec7
     v2 = (uint128_t)as_u32(*(float_u *)(a2->f0x8_64 + 128) * *(float_u *)(a2->f0x0_64 + 692));
     *(uint128_t *)(((char *)(a3)) + 16) = v_shuffle32x4(v2, v2, 0, 0, 0, 0);
     v3 = a1->f0x108_32;
-    if (v3 == 1) {
+    if (__builtin_expect(!!(v3 == 1), 0)) {
         v4 = a2->f0x0_64 + 3132;
     } else {
-        if (v3 != 2) {
+        if (__builtin_expect(!!(v3 != 2), 1)) {
             v5 = ((struct s_140229490_36 *)(*(ptr_u *)(a2->f0x8_64 + 144)));
             *(uint8_t *)(((char *)(a3)) + 32) = v5->f0x411_8 == 1;
             return v5;

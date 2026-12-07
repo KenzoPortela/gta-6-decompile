@@ -12,7 +12,7 @@ int8_t class_1463fe0d0::vf4(struct s_14373f460_1 *a2)
     uint8_t v3;
 
     v1 = (struct s_14373f460_32 *)a2->f0x50_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     if (v1->f0x10_32 == 285 && v1->f0xc4_32 == this->f0x10_32) {

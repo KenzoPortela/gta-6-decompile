@@ -65,7 +65,7 @@ int8_t sub_144896390(struct s_144896390_0 *a1)
             v14 = *(uint64_u *)&g_149fe5bb0;
             v15 = v13;
             for (;;) {
-                if (v14 < 4294967296) {
+                if (__builtin_expect(!!(v14 < 4294967296), 0)) {
                     pause();
                     v14 = *(uint64_u *)&g_149fe5bb0;
                 } else {
@@ -97,7 +97,7 @@ int8_t sub_144896390(struct s_144896390_0 *a1)
 void sub_144896540(void *a1, void *a2)
 {
     uint64_t v1, v2, v3, v7;
-    uint32_t v4, v5;
+    int32_t v4, v5;
     bool v6;
 
     for (;;) {

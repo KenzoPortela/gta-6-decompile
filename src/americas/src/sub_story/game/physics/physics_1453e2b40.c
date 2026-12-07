@@ -58,8 +58,8 @@ void sub_1453e2cc0(void *a1, struct s_1453e2cc0_1 *a2)
         v42, v43, v44;
 
     v1 = a1 + 64;
-    v2 = *(v256_u *)v1;
     *(v256_u *)v1 = *(v256_u *)a1;
+    v2 = *(v256_u *)v1;
     *(v256_u *)a1 = v2;
     v3 = *(uint128_t *)a2;
     v4 = a2->f0x0_32;

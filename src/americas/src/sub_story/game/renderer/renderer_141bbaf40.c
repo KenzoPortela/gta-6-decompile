@@ -31,8 +31,8 @@ int8_t sub_141bbaf40(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64
     v4 = *(uint128_t *)a5;
     v5 = v_shuffle32x4(v_fmul32x4(v3, v2), 0, 0, 1, 2, 7);
     v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
-    v7 = *(uint128_t *)a4;
     local_c8 = v2;
+    v7 = *(uint128_t *)a4;
     v8 = v_fmuladd32x4(v_fneg32x4(v2), v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7)), v3);
     local_d8 = v7;
     local_e8 = v4;

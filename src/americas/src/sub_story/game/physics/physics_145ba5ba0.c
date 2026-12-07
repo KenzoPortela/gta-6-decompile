@@ -11,7 +11,7 @@ uint64_t sub_145ba5ba0(uint32_t a1)
 
 uint64_t sub_145ba5bb0(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_145ba5bb0_32 *v2;
     uint64_t v3;
     void *v4;

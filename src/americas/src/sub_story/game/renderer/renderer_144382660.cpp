@@ -13,7 +13,7 @@ float class_1465ea5a0::vf8()
 
     v1 = (void *)this->f0x28_64;
     v2 = this->f0x24_32;
-    if ((this->f0x54_8 & 1) == 0) {
+    if (__builtin_expect(!!((this->f0x54_8 & 1) == 0), 0)) {
         if (v2 == 0) {
             v3 = 0.0f;
         } else {

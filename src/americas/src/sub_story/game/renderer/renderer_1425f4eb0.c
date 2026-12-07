@@ -28,7 +28,7 @@ int8_t sub_1425f4eb0(void *a1)
 
     v1 = (int64_t)*(int32_u *)&g_14a210d14 * 73296;
     v2 = (*(int32_u *)(g_149191584 + v1) > 0) | *(uint8_t *)(g_149191580 + v1);
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         *(uint8_t *)a1 = (*(uint8_t *)a1 & 0xfe) | v2;
     }
     return v2;

@@ -25,7 +25,7 @@ void sub_1437430d0(struct s_1437430d0_0 *a1, uint32_t a2)
     if (!f32_lessgreater(v5, v6) && !v7) {
         v8 = (float)(int32_t)((v1 >> 16) & 0xff);
         v9 = (float)(int32_t)((a2 >> 16) & 0xff);
-        if (v8 == v9) {
+        if (__builtin_expect(!!(v8 == v9), 0)) {
             return;
         }
     }

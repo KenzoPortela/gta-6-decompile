@@ -11,16 +11,16 @@ int8_t class_146677b00::vf2()
 
     if (this->f0x48_64 != 0) {
         v1 = (void *)this->f0x40_64;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             v2 = NULL;
         } else {
             v2 = ((struct s_140003a10_33 *)(*(ptr_u *)v1));
         }
-        if ((uint64_t)v2 != this->f0x58_64) {
+        if (__builtin_expect(!!((uint64_t)v2 != this->f0x58_64), 0)) {
             this->vt->vf13(this);
         }
     }
-    if (this->f0x61_8 == 0) {
+    if (__builtin_expect(!!(this->f0x61_8 == 0), 0)) {
         v3 = (struct s_1455a2d40_32 *)this->vt->vf10(this, 0);
         if (v3 != NULL) {
             v3->f0x8_8 = v3->f0x8_8 | 0x20;

@@ -55,9 +55,9 @@ uint8_t sub_143f58250(void *a1)
 void sub_143f58290(uint32_t a1, uint64_t a2)
 {
     struct s_143f58290_32 *v1;
-    uint16_t v2, v5, v8, v11, v12;
+    int16_t v2, v5, v8, v11, v12;
     uint32_t v3, v4, v10;
-    uint8_t v6;
+    int8_t v6;
     struct s_145560970_0 *v7;
     uint64_t v9;
     uint8_t local_c8[18];
@@ -82,8 +82,8 @@ void sub_143f58290(uint32_t a1, uint64_t a2)
         v5 = (uint32_t)(v2 + ((uint64_t)(uint8_t)a2 << 2) - 1) / ((uint32_t)(uint8_t)a2 << 2);
         *(ptr_u *)local_c8 = v1;
         *(uint16_u *)&local_c8[8] = v2;
-        *(uint32_u *)&local_c8[12] = a1;
         *(uint16_u *)&local_c8[16] = v5;
+        *(uint32_u *)&local_c8[12] = a1;
         v1->f0x20_16 = 0;
         v6 = (uint8_t)a2 - 1;
         do {

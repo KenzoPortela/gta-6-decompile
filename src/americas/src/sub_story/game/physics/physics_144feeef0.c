@@ -5,7 +5,7 @@
 
 void *sub_144feeef0(struct s_144feeef0_0 *a1, void *a2)
 {
-    uint16_t v1, v6, v8, v9;
+    int16_t v1, v6, v8, v9;
     float v2, v3, v5, v10, v15;
     uint8_t v4;
     void *v7, *v11, *v12;
@@ -29,7 +29,7 @@ void *sub_144feeef0(struct s_144feeef0_0 *a1, void *a2)
                 v6 = a1->f0x1c_16;
                 if (v6 != 0xffff) {
                     v7 = (void *)(((uint32_t)v6 << 6) + a1->f0x0_64);
-                    if (a1->f0x1a_16 == v1) {
+                    if (__builtin_expect(!!(a1->f0x1a_16 == v1), 0)) {
                         *(float_u *)(v7 + 44) = v2;
                         sub_144fef090(a1);
                     }

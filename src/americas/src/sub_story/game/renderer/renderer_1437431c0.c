@@ -17,7 +17,7 @@ void sub_1437431c0(struct s_1437431c0_0 *a1, uint64_t a2)
         v5 = v4;
     } else {
         __unknown("unlifted vcvtps2ph",   v2,   &v6);
-        if ((uint16_t)v6 == (uint16_t)(v1 >> 16)) {
+        if (__builtin_expect(!!((uint16_t)v6 == (uint16_t)(v1 >> 16)), 1)) {
             return;
         }
         v5 = v6;

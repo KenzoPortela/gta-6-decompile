@@ -24,7 +24,7 @@ int8_t sub_144357f00(struct class_1466998a0 *a1, uint32_t a2, struct s_144357f00
     void *v36;
     struct s_144357f00_34 *v43;
     float v53;
-    uint32_t v54, v104, v111, v119;
+    int32_t v54, v104, v111, v119;
     uint8_t v73, v99, v101, v108, v116;
     uint64_t v102, v106, v109, v113, v117, v121;
     struct s_144357f00_47 *v103;
@@ -212,7 +212,7 @@ int8_t sub_144357f00(struct class_1466998a0 *a1, uint32_t a2, struct s_144357f00
         v107 = v_fsub32x4(v105, local_268);
     } else {
         if (a2 != 1) {
-            if (a2 != 2) {
+            if (__builtin_expect(!!(a2 != 2), 0)) {
                 return 0;
             }
             v108 = *(uint8_t *)(sub_144f62e80(((struct class_146696f80 *)(*(uint64_u *)(a1->f0x3b30_64 + 8)))) + 144);
@@ -290,8 +290,8 @@ void sub_1443589b0(struct s_1443589b0_0 *a1, struct s_1443589b0_1 *a2, uint32_t 
     L_b4:
         *(uint128_t *)v1 = v5;
     }
-    v6 = *(uint128_t *)a2;
     v7 = *(uint128_t *)a1;
+    v6 = *(uint128_t *)a2;
     v8 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);
     v9 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);
     v10 = v_shuffle32x4(v_fmul32x4(v7, v6), 0, 0, 1, 2, 7);

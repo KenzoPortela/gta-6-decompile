@@ -6,7 +6,7 @@
 void class_146542650::vf6()
 {
     this->f0x31_8 = 1;
-    if (this->f0x30_8 == 1) {
+    if (__builtin_expect(!!(this->f0x30_8 == 1), 0)) {
         sub_140566510(this, 0); return;
     }
     return;

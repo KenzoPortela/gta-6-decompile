@@ -22,7 +22,7 @@ __regs_t sub_14507c300(struct s_14507c300_0 *a1, void *a2, uint64_t a3, uint64_t
     uint128_t xmm6;
     uint128_t xmm0;
     void *v1, *v6, *v8, *v9, *v12;
-    uint32_t v2, v5;
+    int32_t v2, v5;
     uint16_t v3;
     uint64_t v4, v7, v10, v11, v14;
     uint8_t v13;

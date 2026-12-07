@@ -15,7 +15,7 @@ void sub_141dc09e0(struct s_141dc09e0_0 *a1)
     v1 = a1->f0x0_32;
     v2 = (void *)a1->f0x8_64;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -41,13 +41,13 @@ void sub_141dc09e0(struct s_141dc09e0_0 *a1)
                 v11 = *(ptr_u *)v10;
                 VTCALL(v11, 4)(v10, 1, v11, v9);
             }
-            if (v4 == v3) {
+            if (__builtin_expect(!!(v4 == v3), 0)) {
                 v12 = v3;
                 goto continue_b13;
             }
             v12 = v4 + 1;
             for (;;) {
-                if (v12 >= v3) {
+                if (__builtin_expect(!!(v12 >= v3), 0)) {
                     if (v12 == v3) {
                         v12 = v3;
                         break;
@@ -92,7 +92,7 @@ void sub_141dc09e0(struct s_141dc09e0_0 *a1)
             *(uint8_t *)v21 = 128;
         }
         v22 = v17 + 5;
-        if (!sub_overflow_s8(0, *(uint8_t *)v22)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v22)), 0)) {
             *(uint8_t *)v22 = 128;
         }
         v23 = v17 + 6;

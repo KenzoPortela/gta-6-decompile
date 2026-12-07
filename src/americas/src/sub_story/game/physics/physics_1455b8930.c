@@ -14,7 +14,7 @@ void sub_1455b8930(float a1, float a2, uint128_t a3, float a4, uint64_t a5, uint
     v4 = a4 - a2;
     v5 = !(v3 > 0.0f);
     if (v5 || !(v4 > 0.0f)) {
-        if (!v5) {
+        if (__builtin_expect(!!(!v5), 0)) {
             *(uint32_u *)v1 = 0;
             v6 = v3 / (v3 - v4);
             *(float_u *)v2 = v6;

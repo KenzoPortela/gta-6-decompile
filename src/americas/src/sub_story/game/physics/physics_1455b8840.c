@@ -8,10 +8,10 @@ int8_t sub_1455b8840(int32_t a1, struct s_1455b8840_1 *a2)
     uint64_t v1, v2, v3;
     void *v4;
 
-    if (a1 < 1) {
+    if (__builtin_expect(!!(a1 < 1), 0)) {
         return 0;
     }
-    if (a2->f0x50_32 == 1) {
+    if (__builtin_expect(!!(a2->f0x50_32 == 1), 0)) {
         return 1;
     }
     v1 = (uint32_t)a1;

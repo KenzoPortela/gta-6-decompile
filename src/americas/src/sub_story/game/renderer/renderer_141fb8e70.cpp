@@ -9,7 +9,7 @@ void class_146306bb0::vf11(struct s_141fb8e70_1 *a2, struct s_144f9dd80_2 *a3)
     void *v1;
 
     v1 = (void *)(a2->f0x10_64 + 0xd9a0);
-    if (*(uint8_t *)v1 == 2) {
+    if (__builtin_expect(!!(*(uint8_t *)v1 == 2), 0)) {
         return;
     }
     sub_144f9dd80(this, ((struct s_144f9dd80_1 *)(a2)), a3, v1); return;

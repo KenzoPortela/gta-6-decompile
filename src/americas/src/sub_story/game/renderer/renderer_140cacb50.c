@@ -20,7 +20,7 @@ uint64_t sub_140cacb50(struct s_140cacb50_0 *a1)
     v2 = a1->f0x18_64;
     *(uint64_u *)local_38 = v2;
     a1->f0x18_64 = (uint64_t)local_38;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         a1->f0x18_64 = v2;
         return (uint64_t)v1;
     }

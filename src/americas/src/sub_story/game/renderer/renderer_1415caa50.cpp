@@ -36,7 +36,7 @@ uint64_t class_1465e3950::vf12(void *a2)
     v1 = ((struct s_140218410_32 *)(*(ptr_u *)a2));
     v2 = sub_144efb7e0(((struct class_146696f80 *)(v1->f0x28_64)), 1);
     v3 = (struct s_144efb860_0 *)v1->f0x28_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v4 = (struct s_1415caa50_33 *)sub_144efb7e0(v3, 2);
         if (v4 != NULL) {
             v4 = (struct s_1415caa50_33 *)sub_1415cab90(((struct class_146696f80 *)(v1->f0x28_64)));
@@ -81,7 +81,7 @@ int8_t sub_1415caba0(struct class_1465e3950 *a1, struct s_1415caba0_1 *a2, uint3
     uint128_t v6;
 
     v1 = a3;
-    if (*(uint8_t *)(((char *)((void *)a1)) + v1 + 1840) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(((char *)((void *)a1)) + v1 + 1840) == 0), 0)) {
         v2 = 0;
     } else {
         v3 = *(uint64_u *)(((char *)((void *)a1)) + (v1 << 3) + 768);
@@ -141,7 +141,7 @@ void sub_1415cabf0(struct class_1465e3950 *a1, struct class_1466998a0 *a2, struc
             v14 = v_shuffle32x4(v_fmul32x4(v10, 0), 0, 0, 1, 2, 7);
             v15 = v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7));
             v3 = (v_fcmp_uge32x4(v_fadd32x4(v_shuffle32x4(v15, v15, 0, 2, 4, 6), v_shuffle32x4(v15, v15, 1, 3, 5, 7)), u128(0x3f7c28f63f7c28f6, 0x3f7c28f63f7c28f6)) & u128(0x8000000080000000, 0x8000000080000000)) != 0;
-            if (*(float_u *)(((char *)(v4)) + 392) > 0.0f) {
+            if (__builtin_expect(!!(*(float_u *)(((char *)(v4)) + 392) > 0.0f), 1)) {
                 v9 = *(uint128_t *)(((char *)(v4)) + 384);
             } else {
                 v10 = 0;
@@ -169,7 +169,7 @@ void sub_1415cabf0(struct class_1465e3950 *a1, struct class_1466998a0 *a2, struc
         if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v21, 0)) & 7) == 0) {
             v21 = v16;
         } else {
-            if ((v_fcmp_une32x4(v17, 0) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+            if (__builtin_expect(!!((v_fcmp_une32x4(v17, 0) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 1)) {
                 v22 = *(uint128_t *)(((char *)(v4)) + 416);
                 if (v13 == 0) {
                     v17 = v22;

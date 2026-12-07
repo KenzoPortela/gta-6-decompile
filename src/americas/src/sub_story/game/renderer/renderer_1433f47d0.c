@@ -36,7 +36,7 @@ int8_t sub_1433f47d0(void *a1, void *a2)
     v6 = (void *)v4->f0x28_64;
     v7 = v4->f0x30_32;
     v8 = (void *)v4->f0x0_64;
-    if (((v8 == NULL) | ((~*(uint32_u *)(v6 + ((uint64_t)v5 << 2)) & v7) != 0)) != 0) {
+    if (__builtin_expect(!!(((v8 == NULL) | ((~*(uint32_u *)(v6 + ((uint64_t)v5 << 2)) & v7) != 0)) != 0), 1)) {
         return 0;
     }
     v9 = v4->f0x8_32;
@@ -82,7 +82,7 @@ void sub_1433f4890(void *a1)
         do {
             v6 = (uint64_t)v2 + v5 + 4;
             v7 = *(uint32_u *)v6;
-            if (v7 != 0x1ffff) {
+            if (__builtin_expect(!!(v7 != 0x1ffff), 0)) {
                 v8 = v7 & 0x1ffff;
                 v9 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v8 << 2));
                 if ((v7 ^ v9) > 0x1ffff) {
@@ -118,7 +118,7 @@ void sub_1433f4890(void *a1)
     do {
         v17 = (uint64_t)v13 + v16 + 4;
         v18 = *(uint32_u *)v17;
-        if (v18 != 0x1ffff) {
+        if (__builtin_expect(!!(v18 != 0x1ffff), 0)) {
             v19 = v18 & 0x1ffff;
             v20 = *(uint32_u *)(v14->f0x28_64 + ((uint64_t)v19 << 2));
             if ((v18 ^ v20) > 0x1ffff) {

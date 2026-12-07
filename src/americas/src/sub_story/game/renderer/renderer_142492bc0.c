@@ -14,7 +14,7 @@ struct s_142492bc0_1 *sub_142492bc0(struct s_142492bc0_0 *a1, struct s_142492bc0
     v1 = a7;
     v2 = a5;
     v3 = a6;
-    if (((v2 == v3) | ((a4 == 0) | (a3 == 0))) != 0) {
+    if (__builtin_expect(!!(((v2 == v3) | ((a4 == 0) | (a3 == 0))) != 0), 1)) {
         return a2;
     }
     v4 = a2->f0x49_8;

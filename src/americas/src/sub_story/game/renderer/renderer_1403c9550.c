@@ -9,7 +9,7 @@ int32_t sub_1403c9550(void)
 
     if (*(uint8_t *)(*(uint64_u *)&g_14855f4f0 + 1875) == 1) {
         v1 = *(ptr_u *)&g_14876a0d0;
-        if (v1->f0x751_8 == 0) {
+        if (__builtin_expect(!!(v1->f0x751_8 == 0), 0)) {
             return sub_1403c9580(v1);
         }
     }

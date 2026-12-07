@@ -536,7 +536,10 @@ void class_14651faa0::vf4(struct class_14651fa80 *a2)
     a2->f0xa0_64 = (uint64_t)&g_14651faa0;
     *(uint128_u *)&a2->f0xa8_32 = 0;
     v2 = this->f0x8_64;
-    if ((((uint32_t)v2 != 0) | ((uint32_t)(v2 >> 32) == 0)) != 1) {
+    if (!((((uint32_t)v2 != 0) | ((uint32_t)(v2 >> 32) == 0)) != 1)) {
+        a2->f0xa8_64 = v2;
+        this->f0x8_64 = 0;
+    } else {
         a2->f0xb0_64 = 0;
         a2->f0xa8_32 = 0;
         v3 = (void *)sub_144d9c140(8, (uint64_t)(uint32_t)(v2 >> 32) << 3);
@@ -552,9 +555,6 @@ void class_14651faa0::vf4(struct class_14651fa80 *a2)
         if (v4 != 0) {
             sub_144d9c130(v4);
         }
-    } else {
-        a2->f0xa8_64 = v2;
-        this->f0x8_64 = 0;
     }
     a2->f0xb0_64 = 0;
     a2->f0xb0_64 = this->f0x10_64;

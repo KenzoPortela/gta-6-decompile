@@ -68,10 +68,10 @@ int32_t sub_1453e75f0(struct s_1453e75f0_0 *a1, void *a2, void *a3, void *a4, ui
     v33 = v_shuffle32x4(v_fmul32x4(v25, v7), 0, 0, 1, 2, 7);
     v34 = v_fadd32x4(v_shuffle32x4(v33, v33, 0, 2, 4, 6), v_shuffle32x4(v33, v33, 1, 3, 5, 7));
     v35 = v_fadd32x4(v_shuffle32x4(v34, v34, 0, 2, 4, 6), v_shuffle32x4(v34, v34, 1, 3, 5, 7));
-    if ((v_fcmp_ugt32x4(v32, 0) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
+    if (__builtin_expect(!!((v_fcmp_ugt32x4(v32, 0) & u128(0x8000000080000000, 0x8000000080000000)) != 0), 0)) {
         *(uint128_t *)&local_1f8[16] = v25;
     } else {
-        if ((a1->f0x1f_8 & 0x20) == 0) {
+        if (__builtin_expect(!!((a1->f0x1f_8 & 0x20) == 0), 1)) {
             return 0;
         }
         *(uint128_t *)&local_1f8[16] = v25;
@@ -88,14 +88,14 @@ int32_t sub_1453e75f0(struct s_1453e75f0_0 *a1, void *a2, void *a3, void *a4, ui
     v40 = (uint32_t)v39;
     v41 = v_fcmp_uge32x4(v35, v37);
     v42 = v_eq32x4(v41, v41);
-    if (((v_fcmp_uge32x4(v31, v_fadd32x4(v20, v4)) | v41 | (v_fcmp_uge32x4(0, v32) | (v_eq32x4(v_shuffle32x4(v40, v40, 0, 0, 0, 0) & v_shuffle32x4(v39, v39, 1, 1, 5, 5) & v_shuffle32x4(v39, v39, 2, 2, 6, 6), v42) ^ v42))) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
+    if (__builtin_expect(!!(((v_fcmp_uge32x4(v31, v_fadd32x4(v20, v4)) | v41 | (v_fcmp_uge32x4(0, v32) | (v_eq32x4(v_shuffle32x4(v40, v40, 0, 0, 0, 0) & v_shuffle32x4(v39, v39, 1, 1, 5, 5) & v_shuffle32x4(v39, v39, 2, 2, 6, 6), v42) ^ v42))) & u128(0x8000000080000000, 0x8000000080000000)) != 0), 0)) {
         return 0;
     }
     v43 = v_fadd32x4(v18, *(uint128_u *)&local_1f8[48]);
     v44 = v_fsub32x4(v38, v21);
     local_108 = v1;
-    local_d8 = v7;
     local_f8 = v2;
+    local_d8 = v7;
     local_e8 = v3;
     local_208 = v_fadd32x4(v38, v21);
     v45 = *(uint128_t *)&local_1f8[16];
@@ -128,7 +128,7 @@ int32_t sub_1453e75f0(struct s_1453e75f0_0 *a1, void *a2, void *a3, void *a4, ui
     local_148 = v_fmuladd32x4(v45, v66, v14);
     sub_1453e7bc0(&local_c8, &local_148, &local_138, &local_128, &local_118, &local_108, &local_f8, &local_e8, &local_d8, local_1f8, &local_1b8, &local_1a8);
     v68 = *(uint128_t *)&local_1f8[48];
-    if (local_c8 == 0) {
+    if (__builtin_expect(!!(local_c8 == 0), 1)) {
         return 0;
     }
     v69 = v_fmuladd32x4(v_fsub32x4(v67, v66), local_1a8, v66);

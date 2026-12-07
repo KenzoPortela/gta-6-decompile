@@ -11,7 +11,7 @@ int8_t sub_1430ef200(struct s_1430ef200_0 *a1)
     uint64_t v4;
 
     v1 = a1->f0x14_32;
-    if (v1 < 2) {
+    if (__builtin_expect(!!(v1 < 2), 0)) {
         v2 = 0;
     } else {
         v2 = 1;

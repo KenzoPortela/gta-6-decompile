@@ -18,7 +18,7 @@ struct s_1453ab520_0 *sub_1453ab520(struct s_1453ab520_0 *a1, struct s_1453ab520
     a1->f0x48_64 = (uint64_t)a3;
     v1 = *(ptr_u *)(a2->f0x8_64 + 32);
     a1->f0x8_64 = (uint64_t)v1;
-    if (v1->f0x10_8 != 6) {
+    if (__builtin_expect(!!(v1->f0x10_8 != 6), 0)) {
         v2 = 1;
     } else {
         v2 = v1->f0x9a_16;

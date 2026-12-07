@@ -32,7 +32,7 @@ void sub_145441540(void *a1, void *a2, void *a3, uint32_t a4, uint64_t a5)
     v1 = (void *)a5;
     v2 = a2 + (uint64_t)a4 * 22;
     v3 = *(uint16_u *)(v2 + 4);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (v3 == 0) {
             v4 = u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
             v5 = u128(0xff7fffffff7fffff, 0xff7fffffff7fffff);
@@ -168,11 +168,11 @@ void sub_145441630(int32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64
     *(uint128_t *)local_148 = v43;
     *(uint128_t *)&local_148[16] = v44;
     *(uint128_t *)&local_148[32] = v46;
-    if (!(v47 > 0.0f)) {
+    if (__builtin_expect(!!(!(v47 > 0.0f)), 0)) {
         *(uint32_u *)a4 = 0;
     } else {
         v48 = as_f32(a8);
-        if (!(v48 > 0.0f)) {
+        if (__builtin_expect(!!(!(v48 > 0.0f)), 0)) {
             *(uint32_u *)a4 = 0;
         } else {
             v49 = v_fmul32x4(v35, v32);
@@ -195,7 +195,7 @@ void sub_145441630(int32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64
         }
     }
     v60 = as_f32(a9);
-    if (v60 * v60 >= v11) {
+    if (__builtin_expect(!!(v60 * v60 >= v11), 1)) {
         *(float_u *)v31 = f32_sqrt(v11);
         v59 = f32_sqrt(v12) / *(float_u *)local_168;
         *(float_u *)v30 = v59;
@@ -206,7 +206,7 @@ void sub_145441630(int32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64
     v62 = *(uint128_t *)&local_118[16];
     v63 = *(uint128_t *)&local_118[32];
     v64 = v_fadd32x4(v_fmuladd32x4(v_fneg32x4(v63), v41, v_fneg32x4(v_fmuladd32x4(v62, v40, v_fmul32x4(v39, v61)))), local_158);
-    if (a1 >= 33) {
+    if (__builtin_expect(!!(a1 >= 33), 0)) {
         if (3.4028235e38f > as_f32(a10)) {
             v65 = as_f32(a10);
             v66 = *(uint128_t *)local_168;
@@ -247,7 +247,7 @@ void sub_145441630(int32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64
             return;
         }
     }
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         v83 = 0.0f;
         v84 = 0.0f;
         v85 = as_f32((uint32_t)*(uint128_t *)local_168);

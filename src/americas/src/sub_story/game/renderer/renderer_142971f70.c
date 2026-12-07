@@ -13,7 +13,7 @@ void sub_142971f70(struct s_142971f70_0 *a1, uint64_t a2)
     struct s_142971f70_32 *v7;
 
     v1 = a1->f0x10_32;
-    if (v1 != 0x1ffff) {
+    if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
         v2 = *(ptr_u *)&g_14abbe2e8;
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
@@ -30,7 +30,7 @@ void sub_142971f70(struct s_142971f70_0 *a1, uint64_t a2)
     if (v5 == a2) {
         return;
     }
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v6 = 0x1ffff;
     } else {
         v7 = *(ptr_u *)&g_14abbe2e8;

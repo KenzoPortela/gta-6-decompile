@@ -8,7 +8,7 @@
 
 void class_146697940::vf17(uint32_t a2, struct s_1415f5b40_1 *a3)
 {
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         sub_1415f5b40(this, a3); return;
     }
     if (a2 == 2) {

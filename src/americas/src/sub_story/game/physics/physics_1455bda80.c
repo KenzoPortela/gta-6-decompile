@@ -15,7 +15,7 @@ int32_t sub_1455bda80(struct s_1455bda80_0 *a1)
 
     if ((a1->f0x24_8 & 4) != 0) {
         v1 = *(ptr_u *)&g_148fe1150;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 1)) {
             v2 = (rax & 0xffffffffffff0000) | 0xffff;
         } else {
             v3 = *(uint32_u *)(a1->f0x10_64 + 28);

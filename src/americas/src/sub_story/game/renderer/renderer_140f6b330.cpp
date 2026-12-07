@@ -60,8 +60,8 @@ struct class_14641c978 *class_14641c978::ctor_3(struct s_140acc9a0_0 *a2)
     sub_140f6b540(a2, local_58);
     sub_144e3ba40(a2->f0x108_64, &local_98);
     sub_140e4c230(this, local_98, local_58);
-    v3 = a2->f0x124_32;
     local_88 = *(uint128_t *)v1;
+    v3 = a2->f0x124_32;
     sub_140aa8120(&local_88, v3, &local_68);
     v4 = ((char *)((void *)this)) + 336;
     *(uint128_t *)v4 = v_shuffle32x4(local_68, *(uint128_u *)v4, 0, 1, 2, 7);

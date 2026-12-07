@@ -96,7 +96,7 @@ void class_1462e3f50::sub_142725140()
 
     this->sub_142725250();
     v1 = (struct s_1458fb770_0 *)this->f0x1108_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1458fb770(v1, ((struct s_1419c5fc0_1 *)(((char *)((void *)this)) + 4328)));
     }
     sub_14257f700(((struct s_1401424c0_35 *)(((char *)((void *)this)) + 4136)));

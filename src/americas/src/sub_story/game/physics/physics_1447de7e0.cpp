@@ -156,7 +156,7 @@ void sub_1447dea30(int32_t a1, void *a2, void *a3, struct s_1447dea30_3 *a4, uin
                 v11 = v31;
             } while ((uint32_t)a1 != v10);
             v35 = v8 + 1;
-            if (v35 >= v6) {
+            if (__builtin_expect(!!(v35 >= v6), 0)) {
                 return;
             }
             v8 = v35;

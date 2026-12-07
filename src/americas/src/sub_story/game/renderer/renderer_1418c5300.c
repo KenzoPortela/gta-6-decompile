@@ -60,7 +60,7 @@ void sub_1418c5300(struct s_1418c5300_0 *a1, uint32_t a2)
     }
     v6 = (void *)a1->f0x40_64;
     v7 = (struct s_1418c5300_33 *)sub_144dd9c70(VCALL(v6, 44)(v6), 0x461e92af);
-    if (v7 == NULL) {
+    if (__builtin_expect(!!(v7 == NULL), 1)) {
         return;
     }
     v8 = v7->f0x3878_32;
@@ -257,7 +257,7 @@ void *sub_1418c58b0(struct s_1418c58b0_0 *a1)
         v4 = (struct s_1418c58b0_32 *)sub_144dd9c70(VCALL(v1, 44)(v1, v3), 0xf48be66a);
         if (v4 != NULL) {
             v5 = *(uint16_u *)(v4->f0x48_64 + 30);
-            if ((v5 & 8) != 0) {
+            if (__builtin_expect(!!((v5 & 8) != 0), 1)) {
                 return (void *)((v5 & 4) == 0 ? (uint64_t)v4 + 104 : 0);
             }
         }

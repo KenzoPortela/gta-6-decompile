@@ -298,7 +298,7 @@ void sub_14249f2d0(struct s_14249f2d0_0 *a1)
             v5 = v3;
         } else {
             v6 = v4->f0x0_32;
-            if (v6 <= v3) {
+            if (__builtin_expect(!!(v6 <= v3), 1)) {
                 v5 = v6;
                 goto continue_b11;
             }
@@ -488,7 +488,7 @@ void sub_14249f520(struct s_14249f520_0 *a1)
                 if (a1->f0x60_32 < v2) {
                     v3 = (void *)sub_144d9c140(8, (int64_t)(int32_t)v2 << 3);
                     v4 = a1->f0x64_32;
-                    if (v4 != 0) {
+                    if (__builtin_expect(!!(v4 != 0), 0)) {
                         memcpy(v3, a1->f0x68_64, (uint64_t)v4 << 3);
                     }
                     v5 = a1->f0x68_64;

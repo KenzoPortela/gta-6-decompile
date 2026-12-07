@@ -19,67 +19,67 @@ void sub_1455be0b0(void)
     v4 = 0;
     do {
         v5 = v2 + v4;
-        if (!sub_overflow_s8(0, *(uint8_t *)v5)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v5)), 0)) {
             *(uint8_t *)v5 = 128;
         }
         v6 = v5 + 1;
-        if (!sub_overflow_s8(0, *(uint8_t *)v6)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v6)), 0)) {
             *(uint8_t *)v6 = 128;
         }
         v7 = v5 + 2;
-        if (!sub_overflow_s8(0, *(uint8_t *)v7)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v7)), 0)) {
             *(uint8_t *)v7 = 128;
         }
         v8 = v5 + 3;
-        if (!sub_overflow_s8(0, *(uint8_t *)v8)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v8)), 0)) {
             *(uint8_t *)v8 = 128;
         }
         v9 = v5 + 4;
-        if (!sub_overflow_s8(0, *(uint8_t *)v9)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v9)), 0)) {
             *(uint8_t *)v9 = 128;
         }
         v10 = v5 + 5;
-        if (!sub_overflow_s8(0, *(uint8_t *)v10)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v10)), 0)) {
             *(uint8_t *)v10 = 128;
         }
         v11 = v5 + 6;
-        if (!sub_overflow_s8(0, *(uint8_t *)v11)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v11)), 0)) {
             *(uint8_t *)v11 = 128;
         }
         v12 = v5 + 7;
-        if (!sub_overflow_s8(0, *(uint8_t *)v12)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v12)), 0)) {
             *(uint8_t *)v12 = 128;
         }
         v13 = v5 + 8;
-        if (!sub_overflow_s8(0, *(uint8_t *)v13)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v13)), 0)) {
             *(uint8_t *)v13 = 128;
         }
         v14 = v5 + 9;
-        if (!sub_overflow_s8(0, *(uint8_t *)v14)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v14)), 0)) {
             *(uint8_t *)v14 = 128;
         }
         v15 = v5 + 10;
-        if (!sub_overflow_s8(0, *(uint8_t *)v15)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v15)), 0)) {
             *(uint8_t *)v15 = 128;
         }
         v16 = v5 + 11;
-        if (!sub_overflow_s8(0, *(uint8_t *)v16)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v16)), 0)) {
             *(uint8_t *)v16 = 128;
         }
         v17 = v5 + 12;
-        if (!sub_overflow_s8(0, *(uint8_t *)v17)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v17)), 0)) {
             *(uint8_t *)v17 = 128;
         }
         v18 = v5 + 13;
-        if (!sub_overflow_s8(0, *(uint8_t *)v18)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v18)), 0)) {
             *(uint8_t *)v18 = 128;
         }
         v19 = v5 + 14;
-        if (!sub_overflow_s8(0, *(uint8_t *)v19)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v19)), 0)) {
             *(uint8_t *)v19 = 128;
         }
         v20 = v5 + 15;
-        if (!sub_overflow_s8(0, *(uint8_t *)v20)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v20)), 0)) {
             *(uint8_t *)v20 = 128;
         }
         v4 = v4 + 272;

@@ -12,7 +12,7 @@ void sub_14476d8f0(struct s_14476d8f0_0 *a1, float a2, float a3)
         v1 = a3 - a2;
     }
     v2 = a1->f0x0_f32;
-    if (v2 >= v1) {
+    if (__builtin_expect(!!(v2 >= v1), 0)) {
         a1->f0x0_f32 = v2 - v1;
         a1->f0x6_16 = 2;
     }

@@ -95,8 +95,8 @@ void sub_1417c4470(void *a1)
     v2 = a1 + 16;
     *(uint128_u *)v2 = *(uint128_u *)a1;
     v3 = v1->f0x8_32;
-    v4 = (void *)v1->f0x10_64;
     v5 = v3 << 4;
+    v4 = (void *)v1->f0x10_64;
     if (v5 == 0) {
         v6 = 0;
     } else {
@@ -121,7 +121,7 @@ void sub_1417c4470(void *a1)
         if (v10 != 0) {
             v11 = (uint64_t)(v10 >> 5) << 2;
             if (!((*(uint32_u *)(a1 + v11) >> (v10 & 0x1f)) & 1)) {
-                if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+                if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 1)) {
                     sub_1455db994();
                 }
                 if ((*(uint32_u *)(a1 + 32) & v9->f0x8_32) != 0) {

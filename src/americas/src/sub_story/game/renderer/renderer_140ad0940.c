@@ -15,7 +15,7 @@ float sub_140ad0940(void *a1, struct s_140ad0940_1 *a2)
     v5 = rsqrtps(v4);
     v6 = a2->f0xc_f32;
     v7 = as_f32((uint32_t)v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v4) & (uint32_t)v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v5, v5), v4), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v5, v5), v4));
-    if (v6 >= v7) {
+    if (__builtin_expect(!!(v6 >= v7), 0)) {
         return 6.2831855f;
     }
     return sub_140ad09c0(f32_sqrt(f32_fma(-v6, v6, v7 * v7)) / v7);

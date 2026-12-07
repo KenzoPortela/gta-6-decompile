@@ -30,7 +30,7 @@ void *sub_144fcd1c0(uint32_t a1)
                 v12 = ctz32(v11);
                 if (*(uint32_u *)(v10 + (v12 << 4)) != a1) goto continue_144fcd251;
                 v13 = (v6 << 4) | v12;
-                if (v13 == -1) {
+                if (__builtin_expect(!!(v13 == -1), 1)) {
                     return NULL;
                 }
                 return *(ptr_u *)(v2 + (uint64_t)(v13 >> 4) * 272 + ((v12 & 0xf) << 4) + 24);

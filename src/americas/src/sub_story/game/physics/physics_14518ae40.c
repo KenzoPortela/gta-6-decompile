@@ -18,7 +18,7 @@ void sub_14518ae40(struct s_140de8da0_1 *a1, struct s_14518ae60_2 *a2)
 
 void sub_14518ae60(struct s_14518ae60_0 *a1, struct s_140de8da0_1 *a2, struct s_14518ae60_2 *a3)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v3, v4, v7, v12, v13;
     struct s_14518ae60_32 *v5;
     void *v6, *v10;
@@ -38,12 +38,12 @@ void sub_14518ae60(struct s_14518ae60_0 *a1, struct s_140de8da0_1 *a2, struct s_
     }
     a1->f0x28_16 = a1->f0x28_16 + 1;
     v5->f0x6a_8 = v5->f0x6a_8 & 0xbf;
-    if (*(uint32_u *)(v4 + 8) == -1) {
+    if (__builtin_expect(!!(*(uint32_u *)(v4 + 8) == -1), 0)) {
         sub_140de8da0(a1, a2, v3);
     }
     v6 = (void *)v5->f0x0_64;
     v7 = *(uint64_u *)(v6 + 416);
-    if (v7 != (uint64_t)class_1466357b0__vf52) {
+    if (__builtin_expect(!!(v7 != (uint64_t)class_1466357b0__vf52), 0)) {
         if (((uint8_t (*)(FD_ANYARGS))((fn_t)v7))(v5)   != 0) goto L_b5;
         v6 = (void *)v5->f0x0_64;
     } else if ((uint8_t)class_1466357b0__vf52((struct class_1466357b0 *)v5) != 0) goto L_b5;
@@ -60,23 +60,23 @@ L_b5:
         v9 = a3->f0x62_16;
     }
     v10 = (void *)v5->f0x0_64;
-    if (((uint8_t)v9 & 4) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v9 & 4) != 0), 0)) {
         VTCALL(v10, 4)(v5, (void *)a3 + 32);
         v9 = a3->f0x62_16;
         v10 = (void *)v5->f0x0_64;
     }
-    if ((int8_t)v9 < 0) {
+    if (__builtin_expect(!!((int8_t)v9 < 0), 0)) {
         ((fn_t)*(uint64_u *)(v10 + 136))(v5, a3->f0x64_8);
         v9 = a3->f0x62_16;
         v10 = (void *)v5->f0x0_64;
     }
-    if ((v9 >> 9) & 1) {
+    if (__builtin_expect(!!((v9 >> 9) & 1), 0)) {
         ((fn_t)*(uint64_u *)(v10 + 472))(v5, a3->f0x65_8 != 0);
         v10 = (void *)v5->f0x0_64;
     }
     v11 = (struct s_14518b080_1 *)a3->f0x40_64;
     v12 = *(uint64_u *)(v10 + 456);
-    if (v12 != (uint64_t)class_146635500__vf57) {
+    if (__builtin_expect(!!(v12 != (uint64_t)class_146635500__vf57), 0)) {
         ((fn_t)v12)(v5, v11);
     } else {
         class_146635500__vf57((struct class_146635500 *)v5, v11);

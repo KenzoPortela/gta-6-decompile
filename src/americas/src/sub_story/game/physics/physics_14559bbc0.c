@@ -19,7 +19,7 @@ uint64_t sub_14559bbc0(struct s_14559bbc0_0 *a1, uint32_t a2)
         } else {
             v1 = a1;
         }
-        if (a2 == 0) {
+        if (__builtin_expect(!!(a2 == 0), 0)) {
             v2 = 24;
             v1 = (struct s_14559bbc0_0 *)((fn_t)*(uint64_u *)(v1->f0x0_64 + v2))(v1);
         } else if (v1 == a1) {

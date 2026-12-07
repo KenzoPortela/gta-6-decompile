@@ -10,7 +10,7 @@ uint64_t class_1461d7680__vf36(uint64_t a1, uint32_t a2)
     uint64_t v2;
 
     v1 = (struct s_144e665b0_0 *)sub_1414e8aa0(0x8856f65a);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = sub_144e665b0(v1, a2, 0xffffffff, 0, 0);

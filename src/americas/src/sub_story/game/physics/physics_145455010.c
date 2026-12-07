@@ -21,7 +21,7 @@ void *sub_145455010(struct s_145455010_0 *a1)
 
     v1 = (struct s_145455010_32 *)a1->f0x78_64;
     v2 = (uint32_t)sub_145455200(v1->f0x8_32, v1->f0x30_64, local_88);
-    if (v2 < 1) {
+    if (__builtin_expect(!!(v2 < 1), 1)) {
         return (void *)a1 + 16;
     }
     v3 = (struct s_145455010_33 *)a1->f0xe0_64;
@@ -33,7 +33,7 @@ void *sub_145455010(struct s_145455010_0 *a1)
         v8 = 0;
         do {
             v9 = *(uint16_u *)(local_a8 + (v5 << 1) + 32);
-            if ((*(uint8_t *)(v4 + ((uint64_t)v9 << 2) + 1) & 0x10) != 0) {
+            if (__builtin_expect(!!((*(uint8_t *)(v4 + ((uint64_t)v9 << 2) + 1) & 0x10) != 0), 0)) {
                 v10 = *(uint16_u *)(v1->f0xf0_64 + v6);
                 v11 = v10;
                 v7 = v9 == 0 ? (uint32_t)v10 : v7;
@@ -87,7 +87,7 @@ void *sub_145455010(struct s_145455010_0 *a1)
     v22 = 0;
     do {
         v23 = *(uint16_u *)(local_a8 + (v22 << 1) + 32);
-        if ((*(uint8_t *)(v12 + v23) & 7) == 5) {
+        if (__builtin_expect(!!((*(uint8_t *)(v12 + v23) & 7) == 5), 1)) {
             v24 = 0;
             goto continue_b8;
         }

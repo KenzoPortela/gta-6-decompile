@@ -47,7 +47,7 @@ uint64_t sub_145030cd0(uint64_t a1)
 void sub_145030cf0(void *a1)
 {
     uint64_t v1, v2, v3, v7;
-    uint32_t v4, v5;
+    int32_t v4, v5;
     bool v6;
 
     for (;;) {

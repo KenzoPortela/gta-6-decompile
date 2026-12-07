@@ -65,7 +65,7 @@ void class_1465bbd20::vf10(uint64_t a2)
         v4 = 0;
         do {
             v5 = *(uint64_u *)(((char *)(v2)) + v4);
-            if (((uint8_t (*)(FD_ANYARGS))self->vt->vf5)(self, v5)   == 0) {
+            if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))self->vt->vf5)(self, v5)   == 0), 0)) {
                 self->vt->vf4(self, v5);
             }
             v4 = v4 + 8;
@@ -94,7 +94,7 @@ void class_1465bbd20::vf10(uint64_t a2)
                 v13 = self->f0x28_64;
                 v14 = v12;
                 for (;;) {
-                    if (v13 < 4294967296) {
+                    if (__builtin_expect(!!(v13 < 4294967296), 0)) {
                         pause();
                         v13 = self->f0x28_64;
                     } else {
@@ -134,7 +134,7 @@ void sub_1406e2690(struct s_1406e2690_0 *a1, uint64_t a2, uint8_t a3)
     a1->f0x37c_32 = *(uint32_u *)(a1->f0x0_64 + ((uint64_t)a3 << 2) + 8);
     ((struct class_1465bb960 *)((struct class_1465bb960 *)((uint64_t)a1 + 208)))->vf10(0);
     v1 = a1->f0xb4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0xb8_64;
         v3 = (uint64_t)v1 << 4;
         v4 = 0;
@@ -142,7 +142,7 @@ void sub_1406e2690(struct s_1406e2690_0 *a1, uint64_t a2, uint8_t a3)
         for (;;) {
             v6 = ((char *)(v2)) + v4;
             if (*(uint8_t *)(((char *)(v6)) + 9) != 1) {
-                if ((v5 & 1) == 0) {
+                if (__builtin_expect(!!((v5 & 1) == 0), 0)) {
                     v5 = 0;
                 } else {
                     v5 = *(uint8_t *)(((char *)(v6)) + 8);

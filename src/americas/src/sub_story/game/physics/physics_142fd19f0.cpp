@@ -106,7 +106,7 @@ void *class_1463b09b0::vf6(void *a2, void *a3, struct class_1463b5c60 *a4, uint3
             v5 = sub_14134d000(a4);
         }
         if ((uint8_t)sub_141b2a710(v4, ((void *)(v5))) == 0) {
-            if (a6 == 0 && (this->f0x54_8 & 1) != 0) {
+            if (__builtin_expect(!!(a6 == 0 && (this->f0x54_8 & 1) != 0), 0)) {
                 *(uint128_t *)a2 = *(uint128_t *)a7;
             }
         } else {

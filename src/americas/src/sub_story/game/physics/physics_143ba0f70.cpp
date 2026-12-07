@@ -21,15 +21,15 @@ int8_t class_146531730::vf2(struct s_1401ec2b0_35 *a2, void *a3, void *a4, uint6
     v2 = (void *)a7;
     v3 = v1 * this->f0x8_f32;
     if (((uint8_t (*)(FD_ANYARGS))this->vt->vf3)(this, a2, a3, v1)   == 0) {
-        v4 = *(uint128_t *)a3;
         local_58 = *(uint128_t *)a4;
+        v4 = *(uint128_t *)a3;
         local_48 = v4;
         v5 = sub_143ba11e0(a2, ((struct s_140005a50_0 *)(&local_48)), ((struct s_140005a50_0 *)(&local_58)), v3, ((uint64_t)(v2)));
     } else {
         v6 = (uint128_t)as_u32(v3 * 2.0000002f);
         v7 = v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v6, v6, 0, 0, 0, 0)), *(uint128_t *)a5, *(uint128_u *)a3);
-        local_78 = *(uint128_t *)a4;
         local_68 = v7;
+        local_78 = *(uint128_t *)a4;
         v8 = sub_143ba11e0(a2, ((struct s_140005a50_0 *)(&local_68)), ((struct s_140005a50_0 *)(&local_78)), v3, ((uint64_t)(v2)));
         if ((uint8_t)v8 == 0) {
             *(uint128_t *)v2 = *(uint128_t *)a3;

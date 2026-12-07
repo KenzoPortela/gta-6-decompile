@@ -26,8 +26,8 @@ void sub_1423d1e00(struct class_14655ce30 *a1, struct s_1423d1e00_1 *a2)
         if (v3 == NULL) goto continue_b6;
         if (!(((uint32_t)0x3032 >> (v3->f0x30_32 & 0x1f)) & 1)) {
             VCALL(v3, 51)(v3);
-            v4 = a2->f0x4_32;
             v5 = (void *)a2->f0x8_64;
+            v4 = a2->f0x4_32;
             a2->f0x4_32 = v4 + 1;
             *(ptr_u *)(v5 + ((uint64_t)v4 << 3)) = v3;
         }

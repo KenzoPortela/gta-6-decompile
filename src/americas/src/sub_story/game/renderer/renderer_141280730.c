@@ -26,7 +26,7 @@ int32_t sub_141280730(struct s_141280730_0 *a1, void *a2)
 int32_t sub_141280790(uint8_t a1, uint8_t a2)
 {
     if ((a2 | a1) != 0) {
-        if (a1 > a2) {
+        if (__builtin_expect(!!(a1 > a2), 1)) {
             return 2;
         }
         if (a1 < a2) {

@@ -71,7 +71,7 @@ struct class_14659e650 *sub_145976d20(void)
     struct class_14659e650 *v1;
 
     v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146875130));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return v1;
     }
     return sub_140c884b0(((struct s_140c884b0_0 *)(&g_146875130)), ((uint64_t)(class_1461c1e68__vf1)));
@@ -174,7 +174,7 @@ uint64_t sub_145976fa0(void)
     struct class_14659e650 *v1;
 
     v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146875cd0));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146875cd0)), ((uint64_t)(sub_140979f70)));
         ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_14238cc60)), ((uint64_t)(sub_14238cc90)), ((uint64_t)(sub_140c10490)));
     }

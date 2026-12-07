@@ -70,8 +70,8 @@ void sub_1437a3740(struct s_1437a3740_0 *a1, struct s_1437a3740_0 *a2, uint64_t 
                     v23 = v21 << 4;
                     v24 = (void *)a1 + v23;
                     if (*(uint32_u *)v24 < v19) {
-                        v25 = *(uint64_u *)v24;
                         *(uint64_u *)v24 = v14->f0x0_64;
+                        v25 = *(uint64_u *)v24;
                         v14->f0x0_64 = v25;
                         if ((uint32_t)v25 < a1->f0x0_32) {
                             v14->f0x0_64 = a1->f0x0_64;
@@ -86,13 +86,13 @@ void sub_1437a3740(struct s_1437a3740_0 *a1, struct s_1437a3740_0 *a2, uint64_t 
                         v29 = v4->f0x0_64;
                         v30 = (void *)v4 + (v27 << 3);
                         v4->f0x0_64 = *(uint64_u *)v30;
-                        *(uint64_u *)v30 = v29;
                         v28 = v4->f0x0_32;
+                        *(uint64_u *)v30 = v29;
                     }
                     v31 = (void *)v4 + v17;
                     if (*(uint32_u *)v31 < v28) {
-                        v32 = *(uint64_u *)v31;
                         *(uint64_u *)v31 = v4->f0x0_64;
+                        v32 = *(uint64_u *)v31;
                         v4->f0x0_64 = v32;
                         v33 = (void *)v4 + (v27 << 3);
                         if ((uint32_t)v32 < *(uint32_u *)v33) {
@@ -108,18 +108,18 @@ void sub_1437a3740(struct s_1437a3740_0 *a1, struct s_1437a3740_0 *a2, uint64_t 
                     } else {
                         v38 = *(uint64_u *)v34;
                         v39 = v3 + (v36 << 3);
-                        *(uint64_u *)v34 = *(uint64_u *)v39;
                         *(uint64_u *)v39 = v38;
+                        *(uint64_u *)v34 = *(uint64_u *)v39;
                         v37 = *(uint32_u *)v34;
                     }
                     if (*(uint32_u *)v3 < v37) {
                         v40 = *(uint64_u *)v3;
-                        *(uint64_u *)v3 = *(uint64_u *)v34;
                         *(uint64_u *)v34 = v40;
+                        *(uint64_u *)v3 = *(uint64_u *)v34;
                         v41 = v3 + (v36 << 3);
                         if ((uint32_t)v40 < *(uint32_u *)v41) {
-                            *(uint64_u *)v34 = *(uint64_u *)v41;
                             *(uint64_u *)v41 = v40;
+                            *(uint64_u *)v34 = *(uint64_u *)v41;
                         }
                     }
                     v42 = v4->f0x0_32;
@@ -129,8 +129,8 @@ void sub_1437a3740(struct s_1437a3740_0 *a1, struct s_1437a3740_0 *a2, uint64_t 
                     } else {
                         v45 = v4->f0x0_64;
                         v4->f0x0_32 = v43;
-                        v4->f0x4_32 = v14->f0x4_32;
                         v14->f0x0_64 = v45;
+                        v4->f0x4_32 = v14->f0x4_32;
                         v44 = v4->f0x0_32;
                     }
                     if (*(uint32_u *)v34 >= v44) {
@@ -174,8 +174,8 @@ void sub_1437a3740(struct s_1437a3740_0 *a1, struct s_1437a3740_0 *a2, uint64_t 
                         if (v51 >= v52) {
                             if (v51 > v52) goto L_1437a3a1a;
                             if (v48 != v49) {
-                                v53 = v49->f0x0_64;
                                 v49->f0x0_32 = v52;
+                                v53 = v49->f0x0_64;
                                 v49->f0x4_32 = v48->f0x4_32;
                                 v48->f0x0_64 = v53;
                             }

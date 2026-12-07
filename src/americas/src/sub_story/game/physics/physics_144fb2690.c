@@ -13,7 +13,7 @@ int32_t sub_144fb2690(struct s_144fb2690_0 *a1, uint32_t a2, uint32_t a3)
     uint8_t v20;
     bool v38;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = a1->f0x30_32;
         if (v1 == 0) {
             v2 = 0xffffffff;

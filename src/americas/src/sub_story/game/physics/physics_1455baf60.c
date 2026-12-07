@@ -5,7 +5,7 @@
 void sub_1455baf60(void *a1, void *a2, uint64_t a3, int32_t a4, uint64_t a5, uint32_t a6, uint32_t a7)
 {
     void *v1, *v15, *v17;
-    int32_t v2, v3, v4, v5, v6, v10, v11, v18, v19, v24, v25, v29, v34;
+    uint32_t v2, v3, v4, v5, v6, v10, v11, v18, v19, v24, v25, v29, v34;
     uint32_t v7, v8, v9, v12, v14, v16, v20, v21, v22, v35;
     uint64_t v13, v23, v26, v28, v39;
     uint128_t v27, v30, v31, v32, v33, v36, v37, v38, v40, v41;
@@ -45,7 +45,11 @@ void sub_1455baf60(void *a1, void *a2, uint64_t a3, int32_t a4, uint64_t a5, uin
             v31 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4((uint128_t)*(uint32_u *)(v15 + v26), v30, 0, 4, 2, 3), v27, 0, 1, 4, 3), (uint128_t)*(uint32_u *)(a1 + ((int64_t)(int32_t)(v29 + v21) << 2)), 0, 1, 2, 4);
             v32 = v_fmin_x86_32x4(v31, v_shuffle32x4(v31, v31, 1, 0, 7, 6));
             v33 = v_fmin_x86_32x4(v32, v_shuffle64x2(v32, v32, 1, 2));
-            if (v5 < (int32_t)a3) {
+            if (!(v5 < (int32_t)a3)) {
+                if ((int32_t)v7 >= a4) goto L_b4;
+                v38 = v_shuffle32x4(v_shuffle32x4(v33, v30, 0, 4, 2, 3), (uint128_t)*(uint32_u *)(a1 + ((int64_t)(int32_t)((uint32_t)v23 + (uint32_t)v13) << 2)), 0, 1, 4, 3);
+                v39 = (int32_t)(v29 + v20 * (uint32_t)a3);
+            } else {
                 v34 = (int32_t)v28 < (int32_t)a3 ? (uint32_t)v28 : (uint32_t)a3;
                 if ((int32_t)v7 < a4) {
                     v35 = v20 * (uint32_t)a3;
@@ -56,10 +60,6 @@ void sub_1455baf60(void *a1, void *a2, uint64_t a3, int32_t a4, uint64_t a5, uin
                 }
                 v38 = v_shuffle32x4(v_shuffle32x4(v33, (uint128_t)*(uint32_u *)(a1 + ((int64_t)(int32_t)(v34 + v16) << 2)), 0, 4, 2, 3), v27, 0, 1, 4, 3);
                 v39 = (int32_t)(v34 + v21);
-            } else {
-                if ((int32_t)v7 >= a4) goto L_b4;
-                v38 = v_shuffle32x4(v_shuffle32x4(v33, v30, 0, 4, 2, 3), (uint128_t)*(uint32_u *)(a1 + ((int64_t)(int32_t)((uint32_t)v23 + (uint32_t)v13) << 2)), 0, 1, 4, 3);
-                v39 = (int32_t)(v29 + v20 * (uint32_t)a3);
             }
             v40 = v_shuffle32x4(v38, (uint128_t)*(uint32_u *)(a1 + (v39 << 2)), 0, 1, 2, 4);
             v41 = v_fmin_x86_32x4(v40, v_shuffle32x4(v40, v40, 1, 0, 7, 6));

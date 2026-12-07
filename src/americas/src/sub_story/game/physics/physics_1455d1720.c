@@ -17,12 +17,12 @@ int32_t sub_1455d1720(struct s_1455d1720_0 *a1, void *a2, void *a3, uint64_t a4)
     bool v106;
 
     v1 = a1->f0xd4_32;
-    if ((int32_t)v1 < 1) {
+    if (__builtin_expect(!!((int32_t)v1 < 1), 0)) {
         v2 = 0;
     } else {
         v3 = *(uint128_t *)a3;
-        v4 = (void *)a1->f0xb0_64;
         v5 = *(uint128_t *)a2;
+        v4 = (void *)a1->f0xb0_64;
         v6 = (void *)a1->f0x88_64;
         v7 = *(uint128_t *)((void *)a1 + 144);
         v8 = (double)as_f32((uint32_t)v7);
@@ -112,7 +112,7 @@ int32_t sub_1455d1720(struct s_1455d1720_0 *a1, void *a2, void *a3, uint64_t a4)
             v91 = rsqrtps(v90);
             v92 = v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v90) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v91, v91), v90), u128(0x3f0000003f000000, 0x3f0000003f000000)), v91, v91), v90);
             v93 = ~(v_fcmp_ole32x4(v_fadd32x4(v92, u128(0xbc23d70abc23d70a, 0xbc23d70abc23d70a)), v18) & v_fcmp_ole32x4(v18, v_fadd32x4(v92, u128(0x3c23d70a3c23d70a, 0x3c23d70a3c23d70a))));
-            if (v93 == 0 || (uint8_t)movemask32x4(v_fcmp_uge32x4(v92, v18)) == 0) {
+            if (__builtin_expect(!!(v93 == 0 || (uint8_t)movemask32x4(v_fcmp_uge32x4(v92, v18)) == 0), 0)) {
                 v94 = v_fsub32x4(v33, v29);
                 v95 = v_fsub32x4(v25, v29);
                 v96 = v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v94, v94, 2, 0, 5, 7)), v_shuffle32x4(v95, v95, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v94, v94, 1, 2, 4, 7), v_shuffle32x4(v95, v95, 2, 0, 5, 7)));
@@ -129,7 +129,7 @@ int32_t sub_1455d1720(struct s_1455d1720_0 *a1, void *a2, void *a3, uint64_t a4)
                 v104 = v_fadd32x4(v_shuffle32x4(v103, v103, 0, 2, 4, 6), v_shuffle32x4(v103, v103, 1, 3, 5, 7));
                 v105 = v_fadd32x4(v_shuffle32x4(v104, v104, 0, 2, 4, 6), v_shuffle32x4(v104, v104, 1, 3, 5, 7));
                 v106 = (((v_fcmp_uge32x4(v16, v105) & u128(0x8000000080000000, 0x8000000080000000)) == 0) | (v93 != 0)) != 0;
-                if (!v106) {
+                if (__builtin_expect(!!(!v106), 0)) {
                     v92 = v18;
                     v105 = v16;
                 }
@@ -137,7 +137,7 @@ int32_t sub_1455d1720(struct s_1455d1720_0 *a1, void *a2, void *a3, uint64_t a4)
                 v17 = v106 ? v19 : v17;
                 v18 = v92;
             }
-            if (v1 > (uint16_t)v15) {
+            if (__builtin_expect(!!(v1 > (uint16_t)v15), 1)) {
                 v15 = (uint32_t)v15 + 1;
             } else {
                 break;

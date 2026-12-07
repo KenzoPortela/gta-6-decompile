@@ -17,7 +17,7 @@ uint64_t class_14665a4f0::vf126()
     } else {
         v3 = (void *)this->f0x20_64;
         v4 = this->f0x68_32 == 0;
-        if (((v3 == NULL) | v4) != 0) {
+        if (__builtin_expect(!!(((v3 == NULL) | v4) != 0), 0)) {
             v2 = ((uint64_t)v1 & 0xffffffffffffff00) | v4;
         } else {
             v2 = VCALL(v3, 6)(v3, 1, 0, local_4);

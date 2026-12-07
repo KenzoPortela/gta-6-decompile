@@ -8,7 +8,7 @@ int8_t sub_14488fb10(void *a1, int32_t a2, void *a3, uint32_t a4)
     uint64_t v1, v3, v4;
     void *v2;
 
-    if (((a4 == 0) & (a2 > 0)) != 1) {
+    if (__builtin_expect(!!(((a4 == 0) & (a2 > 0)) != 1), 0)) {
         if (a2 == 0) {
             return 0;
         }

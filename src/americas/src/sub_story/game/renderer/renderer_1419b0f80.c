@@ -24,7 +24,7 @@ void sub_1419b0f80(struct s_1419b0f80_0 *a1, struct s_1419b0fd0_1 *a2)
         v5 = v3 + (v4 << 3);
         if (*(uint64_u *)v5 == (uint64_t)a2) break;
         v4 = v4 + 1;
-        if ((uint64_t)v1 == v4) {
+        if (__builtin_expect(!!((uint64_t)v1 == v4), 1)) {
             v2 = (void *)a1->f0x2ab8_64;
             if (v2 != NULL) {
                 sub_1419b0fd0(v2, a2); return;

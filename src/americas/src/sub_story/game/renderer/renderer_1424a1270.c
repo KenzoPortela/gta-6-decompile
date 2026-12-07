@@ -5,7 +5,7 @@
 
 void sub_1424a1270(struct s_1424a1270_0 *a1)
 {
-    int32_t v1, v5, v6;
+    uint32_t v1, v5, v6;
     void *v2, *v7;
     uint64_t v3;
     struct s_1424a1270_32 *v4;

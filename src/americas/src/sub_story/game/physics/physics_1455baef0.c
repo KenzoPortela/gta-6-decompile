@@ -22,7 +22,7 @@ void sub_1455baef0(void)
     do {
         v6 = v5 & 0xffffff;
         v7 = (void *)v1->f0x0_64;
-        if (((v7 == NULL) | ((~*(uint32_u *)(v3 + ((uint64_t)v6 << 2)) & v4) != 0)) == 0) {
+        if (__builtin_expect(!!(((v7 == NULL) | ((~*(uint32_u *)(v3 + ((uint64_t)v6 << 2)) & v4) != 0)) == 0), 0)) {
             v8 = v7 + v6 * v1->f0x8_32;
             v9 = v8 + 196;
             *(uint16_u *)v9 = *(uint16_u *)v9 & 0xffb3;

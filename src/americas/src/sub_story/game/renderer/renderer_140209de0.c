@@ -20,8 +20,8 @@ int8_t sub_140209de0(struct class_1465fb670 *a1, float a2)
     v3 = v_fsub32x4(*(uint128_t *)&local_48[16], *(uint128_u *)local_48);
     v4 = f32_fma(as_f32((uint32_t)v_shuffle32x4(v3, v3, 1, 1, 3, 3)) * as_f32((uint32_t)v_shuffle64x2(v3, v3, 1, 2)) * (a2 * as_f32((uint32_t)v3)), 0.00020002f, -0.00010001f);
     a1->f0x2b8_f32 = v4;
-    if (!(0.1f > v4)) {
-        if (0.3f > v4) {
+    if (__builtin_expect(!!(!(0.1f > v4)), 0)) {
+        if (__builtin_expect(!!(0.3f > v4), 0)) {
             a1->f0x2bc_8 = 1;
         } else if (0.5f > v4) {
             a1->f0x2bc_8 = 2;

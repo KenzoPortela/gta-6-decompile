@@ -16,7 +16,7 @@ int8_t class_1465b8540::vf9()
     this->f0xb8_8 = v1;
     v3 = this->f0x78_32;
     v4 = this->f0x80_64;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v5 = 0;
     } else {
         v6 = v4;
@@ -65,7 +65,7 @@ L_b4:
                 VCALL(v16, 8)(v16);
             }
             v17 = VCALL(v16, 2)(v16);
-            if ((uint32_t)v17 == 1) {
+            if (__builtin_expect(!!((uint32_t)v17 == 1), 0)) {
                 v18 = this->f0xb8_8;
                 v19 = 32;
                 v20 = (v18 & 0xdf) | v19;

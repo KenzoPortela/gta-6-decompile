@@ -9,7 +9,7 @@ void sub_1448022a0(struct s_1448022a0_0 *a1, void *a2, int32_t a3, float a4)
     uint64_t v2, v3, v4;
     void *v5, *v18, *v20;
 
-    if ((int32_t)a1->f0x41c_32 <= a3) {
+    if (__builtin_expect(!!((int32_t)a1->f0x41c_32 <= a3), 0)) {
         v1 = 0;
     } else {
         v2 = a1->f0x420_64 + (uint64_t)(uint32_t)a3 * 144;
@@ -17,7 +17,7 @@ void sub_1448022a0(struct s_1448022a0_0 *a1, void *a2, int32_t a3, float a4)
         v4 = a1->f0x48_64 + (uint64_t)*(uint8_t *)v3 * 608;
         v5 = (void *)(v4 + 2);
         *(uint16_u *)v5 = *(uint16_u *)v5 + 1;
-        if (*(uint8_t *)(v3 + 2) != 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(v3 + 2) != 0), 0)) {
             v1 = 0;
         } else {
             v6 = *(uint128_t *)(v2 + 64);

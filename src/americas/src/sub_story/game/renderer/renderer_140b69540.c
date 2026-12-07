@@ -71,7 +71,7 @@ void sub_140b69590(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint6
     v30 = v29 != 0 ? (uint32_t)(v22 >> 32) : v24;
     v31 = v29 == 0 ? (uint32_t)(v22 >> 32) : v24;
     local_c4 = v30;
-    if (v31 <= v30 && v28 <= v27) {
+    if (__builtin_expect(!!(v31 <= v30 && v28 <= v27), 1)) {
         local_c8 = v28;
         v32 = v28;
         v33 = v2 >> 32;
@@ -109,8 +109,8 @@ void sub_140b69590(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint6
                 }
                 if (v36 > as_f32((uint32_t)v39)) {
                     *(uint32_u *)a5 = local_bc;
-                    *(uint32_u *)v3 = local_c0;
                     v33 = *(uint32_u *)&g_1476d5b34;
+                    *(uint32_u *)v3 = local_c0;
                     v36 = as_f32((uint32_t)v39);
                 }
                 v44 = (uint32_t)v38 + 1;

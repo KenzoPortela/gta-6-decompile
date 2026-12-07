@@ -14,7 +14,7 @@ struct s_1455be510_0 *sub_1455be510(struct s_1455be510_0 *a1, uint32_t a2, uint3
     a1->f0x2c_8 = 255;
     a1->f0xb0_32 = 0;
     v3 = a1->f0xb4_8;
-    if (v1 != 0 || v2 != 0) {
+    if (__builtin_expect(!!(v1 != 0 || v2 != 0), 0)) {
         v4 = (v2 << 5) | (v1 << 4) | (v3 & 0xc0);
     } else {
         v4 = v3 & 0xc0;

@@ -15,7 +15,7 @@ void sub_1400bc0a0(struct s_1400bc0a0_0 *a1)
         sub_1400bb5d0((void *)a1 + 16);
         v2 = a1->f0x8_8;
     }
-    if ((v2 & 4) == 0) {
+    if (__builtin_expect(!!((v2 & 4) == 0), 0)) {
         return;
     }
     sub_1400bb5d0((void *)a1 + 256); return;

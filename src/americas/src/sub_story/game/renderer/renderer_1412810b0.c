@@ -10,7 +10,7 @@ void sub_1412810b0(void *a1, struct s_1412810b0_1 *a2)
     uint32_t v3, v4, v7, v9, v10, v11, v14, v16;
     void *v8, *v15;
 
-    if (a2->f0x2c_32 + 2 > 2) {
+    if (__builtin_expect(!!(a2->f0x2c_32 + 2 > 2), 0)) {
         if (a2->f0x30_32 + 2 >= 3) {
             return;
         }

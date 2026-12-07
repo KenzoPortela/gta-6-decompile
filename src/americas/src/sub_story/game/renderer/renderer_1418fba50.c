@@ -10,7 +10,7 @@ int8_t sub_1418fba50(uint32_t a1)
     bool v2;
 
     v1 = (struct s_1418fba50_32 *)sub_144dc1e80(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return sub_1418fba90(v1->f0xc4_32, v1->f0xc8_64);
     }
     v2 = *(uint32_u *)(sub_144dc1e60(a1) + 4) != 0;

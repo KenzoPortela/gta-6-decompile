@@ -41,7 +41,7 @@ void sub_1407a0610(struct s_1407a0610_0 *a1)
     if (v3 == NULL) {
         v3 = (struct s_141565b50_1 *)a1->f0x0_64;
     }
-    if ((uint8_t)sub_141565b50(&g_14855f500, v3, v2, v4, v5, 0x3f800000) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141565b50(&g_14855f500, v3, v2, v4, v5, 0x3f800000) != 0), 0)) {
         sub_1428e4ba0(a1); return;
     }
     return;
@@ -49,7 +49,7 @@ void sub_1407a0610(struct s_1407a0610_0 *a1)
 
 int8_t sub_1407a0680(void)
 {
-    if (*(uint8_t *)(g_14856433c + *(uint32_u *)&g_14a210d14) != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(g_14856433c + *(uint32_u *)&g_14a210d14) != 0), 0)) {
         return 0;
     }
     return *(uint8_t *)&g_14856433f & *(uint8_t *)&g_14856433e;

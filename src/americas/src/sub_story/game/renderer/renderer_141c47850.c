@@ -11,7 +11,7 @@ void sub_141c47850(struct s_141c47850_0 *a1, uint64_t a2, struct s_141c47850_2 *
     uint64_t v3, v4, v6, v7, v8, v11, v12, v13, v14, v15;
     struct s_141c47850_32 *v5;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 1)) {
         for (;;) {
             v1 = a1->f0x28_16;
             if (v1 == 0) {
@@ -41,7 +41,7 @@ void sub_141c47850(struct s_141c47850_0 *a1, uint64_t a2, struct s_141c47850_2 *
     }
     for (;;) {
         v9 = a1->f0x28_16;
-        if (v9 == 0) {
+        if (__builtin_expect(!!(v9 == 0), 0)) {
             v10 = 0;
         } else {
             v11 = 1;

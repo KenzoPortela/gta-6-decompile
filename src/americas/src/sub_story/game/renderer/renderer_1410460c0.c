@@ -16,7 +16,7 @@ int32_t sub_141046100(struct s_141046100_0 *a1)
 {
     uint32_t v1, v2, v3;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = a1->f0x1_32;

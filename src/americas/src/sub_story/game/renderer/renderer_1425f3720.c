@@ -54,7 +54,7 @@ void sub_1425f3720(uint32_t a1)
     struct class_146194cc0 *v2;
     uint32_t local_c;
 
-    if (a1 == 4) {
+    if (__builtin_expect(!!(a1 == 4), 0)) {
         sub_1425e28a0(*(uint64_u *)&g_14ab730b8); return;
     }
     if (a1 == 8) {

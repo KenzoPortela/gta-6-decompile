@@ -18,7 +18,7 @@ uint64_t sub_14513a510(struct s_14513a580_0 *a1, struct s_14513a510_1 *a2, struc
     if (v1 > v2) {
         sub_14513a580(a1, a3, a2);
     } else {
-        if (v1 < v2) {
+        if (__builtin_expect(!!(v1 < v2), 0)) {
             sub_14513a580(a1, a2, a3);
             v3 = a3;
             sub_144ed2fc0(v3, a3->f0x34_32 + a2->f0x34_32);
@@ -45,7 +45,7 @@ void sub_14513a580(struct s_14513a580_0 *a1, struct s_14513a580_1 *a2, struct s_
     if (v1 == a3) {
         return;
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_14513a580_1 *)a2->f0x0_64;
         if (v2 != NULL) {
             v3 = (struct s_14513a580_1 *)a2->f0x8_64;
@@ -72,12 +72,12 @@ void sub_14513a580(struct s_14513a580_0 *a1, struct s_14513a580_1 *a2, struct s_
             goto L_b8;
         }
     } else {
-        if (a3 != NULL) {
+        if (__builtin_expect(!!(a3 != NULL), 1)) {
             v6 = (struct s_14513a580_1 *)a2->f0x0_64;
-            if (v6 == NULL) {
+            if (__builtin_expect(!!(v6 == NULL), 0)) {
                 v7 = (struct s_14513a580_1 *)a2->f0x8_64;
                 a1->f0x0_64 = (uint64_t)v7;
-                if (v7 == NULL) {
+                if (__builtin_expect(!!(v7 == NULL), 0)) {
                     a1->f0x8_64 = 0;
                 } else {
                     v7->f0x0_64 = 0;
@@ -122,14 +122,14 @@ void sub_14513a580(struct s_14513a580_0 *a1, struct s_14513a580_1 *a2, struct s_
     *(uint32_u *)v10 = *(uint32_u *)v10 + 1;
     return;
 L_b8:
-    if (a3->f0x10_64 != 0) {
+    if (__builtin_expect(!!(a3->f0x10_64 != 0), 0)) {
         v12 = (struct s_14513a580_1 *)a3->f0x18_64;
         v13 = (struct s_14513a580_1 *)v12->f0x8_64;
         a2->f0x8_64 = (uint64_t)v13;
         *(ptr_u *)(v13 != NULL ? (uint64_t)v13 : (uint64_t)&a3->f0x18_64) = a2;
         v12->f0x8_64 = (uint64_t)a2;
-        a2->f0x0_64 = (uint64_t)v12;
         v10 = (void *)a3 + 32;
+        a2->f0x0_64 = (uint64_t)v12;
         *(uint32_u *)v10 = *(uint32_u *)v10 + 1;
         return;
     }

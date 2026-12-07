@@ -76,8 +76,8 @@ void sub_140cde840(void)
         v15 = v13->f0x60_64;
         if (v15 == 0) goto continue_b18;
         v16 = v14 - 1;
-        v17 = *(uint64_u *)&g_148405580;
         v18 = v16 & (uint32_t)v15;
+        v17 = *(uint64_u *)&g_148405580;
         v19 = *(uint64_u *)(v17 + (v18 << 5));
         v20 = v19 != 0;
         if (v19 != 0 && v19 != v15) {
@@ -214,7 +214,7 @@ void sub_140cde840(void)
         v134 = v_shuffle32x4(v130, v_fmin_x86_32x4(v_fmin_x86_32x4(v_shuffle32x4(v133, v133, 1, 0, 6, 7), v_shuffle32x4(v132, v132, 1, 0, 6, 7)), v_fmin_x86_32x4(v_shuffle32x4(v122, v122, 1, 2, 6, 7), v_shuffle32x4(v126, v126, 1, 2, 6, 7))), 0, 3, 4, 5);
         v135 = v_shuffle32x4(v134, v134, 0, 2, 7, 5);
         local_208 = v135;
-        if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v131, v135)) & 7) == 0) {
+        if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v131, v135)) & 7) == 0), 0)) {
             v136 = v_shuffle32x4(0, local_1c8, 0, 1, 6, 3);
             v137 = v_fmul32x4(v136, u128(0x3f22f9833f22f983, 0x3f22f9833f22f983));
             v138 = v_ftosi_rtz32x4(v_fadd32x4(v137, (v137 & v3) | u128(0x3f0000003f000000, 0x3f0000003f000000)));
@@ -295,8 +295,8 @@ void sub_140cdf480(void *a1, void *a2, uint128_t a3)
     uint128_t local_68;
     uint8_t local_58[80];
 
-    local_68 = *(uint128_t *)a2;
     local_78 = *(uint128_t *)a1;
+    local_68 = *(uint128_t *)a2;
     sub_140cdf520(local_58, &local_78, &local_68, a3);
     v1 = *(uint128_t *)local_58;
     v2 = *(uint128_t *)&local_58[16];

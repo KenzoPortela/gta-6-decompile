@@ -4,13 +4,13 @@
 
 uint64_t sub_1455bc660(uint32_t a1, uint8_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
     bool v2, v3;
     uint64_t v4;
 
     v1 = a1 & 0xfffffffe;
-    v2 = v1 == 2;
     v3 = a1 == 4;
+    v2 = v1 == 2;
     if (a2 != 0) {
         v4 = ((uint64_t)v1 & 0xffffffffffffff00) | (v3 | v2);
     } else if (a1 > 13) {

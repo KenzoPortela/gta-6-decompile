@@ -13,7 +13,7 @@ void *class_14621ad00::vf59(void *a2)
     void *v6, *v10;
 
     v1 = this->f0xb8_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 0)) {
         v2 = 0;
         *(uint128_t *)a2 = v2;
         return a2;

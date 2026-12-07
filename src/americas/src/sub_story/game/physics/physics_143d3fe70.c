@@ -12,7 +12,7 @@ uint64_t sub_143d3fe70(void)
 struct s_143d3fe80_16 *sub_143d3fe80(void)
 {
     struct s_143d3fe80_16 *v1;
-    uint32_t v2, v5, v6, v8, v9, v10, v11, v12;
+    int32_t v2, v5, v6, v8, v9, v10, v11, v12;
     uint64_t v3, v7;
     void *v4;
 

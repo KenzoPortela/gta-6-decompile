@@ -278,7 +278,7 @@ L_b15:
         VCALL(v6, 2)(v6);
     }
     a1->f0x28_64 = 0;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         VCALL(a1, 1)(a1, 0); return;
     }
     return;

@@ -5,7 +5,7 @@
 
 void *sub_141743320(int32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_141743320_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

@@ -27,7 +27,7 @@ int32_t sub_1413eb740(struct s_141a01820_0 *a1, uint64_t a2, uint32_t a3)
             sub_140dc57f0(&local_1c, a3);
             v3 = local_1c;
             v1 = ((uint64_t)&local_1c & 0xffffffffffffff00) | (uint8_t)(v3 != 0);
-            if (v3 == 0) {
+            if (__builtin_expect(!!(v3 == 0), 1)) {
                 return v1;
             }
             a2 = (uint32_t)a2;

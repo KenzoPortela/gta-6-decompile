@@ -7,7 +7,7 @@
 
 void sub_1438e1f40(void *a1, struct s_1438e1f40_1 *a2)
 {
-    uint16_t v1;
+    int16_t v1;
     uint64_t v2, v8, v12;
     uint32_t v3, v11;
     uint128_t v4, v5;
@@ -16,7 +16,7 @@ void sub_1438e1f40(void *a1, struct s_1438e1f40_1 *a2)
     struct s_1438e1f40_35 *v9;
 
     v1 = *(uint16_u *)(a2->f0x1a8_64 + 54);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v2 = 0;
@@ -32,7 +32,7 @@ void sub_1438e1f40(void *a1, struct s_1438e1f40_1 *a2)
             v2 = v3;
         }
     }
-    if ((uint16_t)v2 >= v1) {
+    if (__builtin_expect(!!((uint16_t)v2 >= v1), 0)) {
         v4 = 0;
         v5 = (uint32_t)v4;
         *(uint128_t *)a1 = v_fmul32x4(v_fmin_x86_32x4(v_fmin_x86_32x4(v_shuffle32x4(v5, v5, 0, 0, 0, 0), v_shuffle32x4(v4, v4, 1, 1, 5, 5)), v_shuffle32x4(v4, v4, 2, 2, 6, 6)), u128(0x3f0000003f000000, 0x3f0000003f000000));

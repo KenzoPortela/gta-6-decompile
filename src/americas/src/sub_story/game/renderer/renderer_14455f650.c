@@ -18,9 +18,9 @@ __regs_t class_1466320a0__vf6(uint64_t a1, struct s_14455f650_1 *a2, struct s_14
     if (a3->f0x30_32 != 0) {
         return __regs(  rax,   xmm0);
     }
-    v1 = (void *)a3->f0x0_64;
     v2 = a2->f0x8_32;
-    if (v2 == 1) {
+    v1 = (void *)a3->f0x0_64;
+    if (__builtin_expect(!!(v2 == 1), 0)) {
         v3 = 424;
     } else {
         if (v2 != 2) {

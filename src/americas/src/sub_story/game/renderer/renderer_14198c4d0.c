@@ -8,7 +8,7 @@
 
 void sub_14198c4d0(struct s_142855360_0 *a1, struct s_14198c500_0 *a2, uint32_t a3, uint32_t a4)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         sub_142855360(a1, a3, a4); return;
     }
     sub_14198c4f0(a2, a3, a4); return;
@@ -26,7 +26,7 @@ uint64_t sub_14198c500(struct s_14198c500_0 *a1, uint32_t a2, uint32_t a3)
     bool v3;
     struct s_14198c500_32 *v4;
     void *v5;
-    uint16_t v6;
+    int16_t v6;
     uint64_t v7;
 
     v1 = a1->f0x1a4_8;
@@ -40,7 +40,7 @@ uint64_t sub_14198c500(struct s_14198c500_0 *a1, uint32_t a2, uint32_t a3)
         v4 = (struct s_14198c500_32 *)((rax & 0xffffffffffffff00) | (uint8_t)v3);
     } else {
         v4 = (struct s_14198c500_32 *)a1->f0x180_64;
-        if (v4 != NULL) {
+        if (__builtin_expect(!!(v4 != NULL), 1)) {
             v5 = (void *)v4->f0x38_64;
             if (v5 != NULL) {
                 sub_145308840(v5);

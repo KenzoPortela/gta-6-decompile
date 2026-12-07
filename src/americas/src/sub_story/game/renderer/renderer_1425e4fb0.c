@@ -10,7 +10,7 @@ void sub_1425e4fb0(void)
     uint64_t v3, v4;
 
     v1 = *(uint32_u *)&g_1476514cc;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(ptr_u *)&g_1476514d0;
         v3 = (uint64_t)v1 << 3;
         v4 = 0;

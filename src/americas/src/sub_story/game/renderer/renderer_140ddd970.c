@@ -16,7 +16,7 @@ void sub_140ddd990(struct s_140ddd990_0 *a1, void *a2, void *a3, float a4)
     uint128_t v1, v2, v5, v9, v10, v11, v12, v16, v17, v18, v19, v23, v24, v30, v32, v33, v34, v35, v36,
         v37, v38, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49;
     uint64_t v3;
-    int32_t v4, v6, v8;
+    uint32_t v4, v6, v8;
     void *v7;
     uint32_t v13, v20, v21, v22;
     float v14, v15, v25, v26, v27, v28, v29, v31;
@@ -42,7 +42,7 @@ void sub_140ddd990(struct s_140ddd990_0 *a1, void *a2, void *a3, float a4)
     v13 = (uint32_t)v12 + (uint32_t)(v12 >> 32);
     v14 = *(float_u *)(v7 + ((uint64_t)(v13 + v8) << 2));
     v15 = v14 - a1->f0x40_f32;
-    if (v15 > a4) {
+    if (__builtin_expect(!!(v15 > a4), 1)) {
         v16 = v_shuffle32x4(v5, (uint128_t)a1->f0x48_32, -1, -1, -1, 4);
     } else {
         v17 = v_sitof32x4(insert128(v10, (uint32_t)v8, 64, 32));
@@ -96,9 +96,9 @@ void sub_140ddd990(struct s_140ddd990_0 *a1, void *a2, void *a3, float a4)
 
 float sub_140dddcb0(struct s_140dddcb0_0 *a1, void *a2)
 {
-    uint64_t v1;
+    int64_t v1;
     uint128_t v2, v7, v8, v9, v11, v12, v14, v18;
-    int32_t v3, v4, v6;
+    uint32_t v3, v4, v6;
     void *v5;
     uint32_t v10, v13, v15, v16, v17;
     float v19, v20, v21, v22, v23, v24;

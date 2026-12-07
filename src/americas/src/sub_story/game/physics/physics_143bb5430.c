@@ -11,7 +11,7 @@ void sub_143bb5430(struct s_143bb5430_0 *a1, uint64_t a2, uint16_t a3)
 
     a1->f0xa_16 = a3;
     a1->f0xc_16 = a3;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         a1->f0x10_32 = 0x1ffff;
         v1 = 0x1ffff;
     } else {

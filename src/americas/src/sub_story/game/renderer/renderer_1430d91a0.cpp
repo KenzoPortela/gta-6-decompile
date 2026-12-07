@@ -35,7 +35,7 @@ void sub_1430d9210(struct class_1463cc200 *a1)
 {
     void *v1, *v7, *v19;
     float v2, v10, v13;
-    int32_t v3, v4, v5, v11;
+    uint32_t v3, v4, v5, v11;
     uint32_t v6, v8, v12, v16, v17, v20, v21, v23;
     uint64_t v9, v18, v22;
     uint128_t v14, v15;
@@ -196,8 +196,8 @@ void *class_1463cc200::vf12(void *a2, uint128_t a3, uint128_t a4)
     sub_142e24b40(((struct s_1402b1050_0 *)(v10)), &local_108, &local_118);
     local_138 = v6;
     sub_1451ba8a0(((struct s_1402b1050_0 *)(v10)), &local_128, &local_138);
-    v11 = local_128;
     v12 = local_108;
+    v11 = local_128;
     local_158 = v5;
     v13 = v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v12, v12, 2, 0, 5, 7)), v_shuffle32x4(v11, v11, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v12, v12, 1, 2, 4, 7), v_shuffle32x4(v11, v11, 2, 0, 5, 7)));
     v14 = v_shuffle32x4(v_fmul32x4(v13, v13), 0, 0, 1, 2, 7);
@@ -226,11 +226,11 @@ void *class_1463cc200::vf12(void *a2, uint128_t a3, uint128_t a4)
     v35 = v_fmuladd32x4(v_fneg32x4(v18), v33, v_fmul32x4(v12, v34));
     v36 = v_fmuladd32x4(v12, v33, v_fmul32x4(v18, v34));
     local_178 = local_148;
-    if (v20 == 1) {
+    if (__builtin_expect(!!(v20 == 1), 1)) {
         v37 = this->f0xe4_f32;
-        if (v37 > 0.0f) {
+        if (__builtin_expect(!!(v37 > 0.0f), 1)) {
             v38 = *(float_u *)local_1d8;
-            if (v37 > v38) {
+            if (__builtin_expect(!!(v37 > v38), 1)) {
                 v39 = *(uint128_t *)(((char *)((void *)this)) + 240);
                 v40 = *(uint128_t *)(((char *)((void *)this)) + 256);
                 v41 = v38 / v37;

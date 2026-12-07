@@ -146,7 +146,7 @@ int32_t sub_143ae57f0(void *a1)
     v1 = ((struct s_1400016d0_33 *)(*(ptr_u *)&g_14ab56e38));
     if (v1 != NULL) {
         v2 = (void *)sub_144fc0880(v1);
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 1)) {
             VCALL(v2, 71)(v2, local_58);
             rdi = ((uint64_t)local_58 & 0xffffffffffffff00) | 1;
             if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(*(uint128_t *)a1, *(uint128_u *)&local_58[16]) & v_fcmp_ole32x4(*(uint128_t *)local_58, *(uint128_u *)(((char *)(a1)) + 16))) & 7) == 0) {

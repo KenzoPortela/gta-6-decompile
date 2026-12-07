@@ -8,8 +8,8 @@ void class_14659e650::sub_14405d470(void *a2)
     uint16_t v1;
     void *v2;
 
-    v1 = this->f0x28_16;
     v2 = (void *)this->f0x20_64;
+    v1 = this->f0x28_16;
     this->f0x28_16 = v1 + 1;
     *(ptr_u *)(((char *)(v2)) + ((uint64_t)v1 << 3)) = a2;
     return;

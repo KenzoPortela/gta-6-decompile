@@ -26,7 +26,7 @@ int8_t sub_1453e9da0(uint32_t a1, void *a2)
             v7 = *(ptr_u *)(v4 + v6);
             if (v7 == NULL) goto continue_b7;
             v8 = VCALL(v7, 5)(v7, 0x40059293);
-            if ((uint8_t)v8 != 0) {
+            if (__builtin_expect(!!((uint8_t)v8 != 0), 0)) {
                 return 1;
             }
         continue_b7:

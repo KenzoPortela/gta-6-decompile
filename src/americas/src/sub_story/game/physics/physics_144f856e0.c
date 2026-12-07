@@ -11,7 +11,7 @@ float sub_144f856e0(struct s_144f856e0_0 *a1)
     uint64_t v4, v6;
 
     v1 = a1->f0x94_32;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 0)) {
         v2 = 0.0f;
     } else {
         v3 = (void *)a1->f0x98_64;

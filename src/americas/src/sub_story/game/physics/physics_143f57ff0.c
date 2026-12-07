@@ -10,7 +10,7 @@ void sub_143f57ff0(struct s_143f57ff0_0 *a1)
 {
     struct s_143f57ff0_32 *v1;
     struct s_143f57ff0_33 *v2;
-    uint32_t v3, v5, v6, v7, v8, v9, v10, v12, v13;
+    int32_t v3, v5, v6, v7, v8, v9, v10, v12, v13;
     uint64_t v4;
     int32_t v11;
 

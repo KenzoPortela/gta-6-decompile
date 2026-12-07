@@ -58,8 +58,8 @@ void sub_140b5bb60(void)
         }
         v8 = (uint32_t)v8 - 1;
         v6 = (uint32_t)v6 - v16->f0x2b8_32;
-        v13 = (float)v8 / v20;
         v14 = (float)v6 * 0.00012207031f;
+        v13 = (float)v8 / v20;
     continue_b9:
         v15 = v15 + 1;
     } while (v5 != v15);

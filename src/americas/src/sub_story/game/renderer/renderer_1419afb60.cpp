@@ -57,7 +57,7 @@ uint64_t class_14647ca90::vf4(struct s_14002dec0_36 *a2)
 
 uint64_t sub_1419afc20(uint32_t a1, void *a2, uint64_t a3)
 {
-    uint32_t v1, v3, v4, v7, v9, v10, v11, v12;
+    int32_t v1, v3, v4, v7, v9, v10, v11, v12;
     uint128_t v2, v6;
     void *v5, *v8;
 

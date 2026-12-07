@@ -53,7 +53,7 @@ int8_t sub_1447d4eb0(void *a1, float a2, void *a3, struct s_1447d4eb0_3 *a4, uin
             *(uint128_t *)v1 = v_shuffle32x4(v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v30, v29, u128(0xbf800000bf800000, 0xbf800000bf800000)), v30, v_fneg32x4(v30)), v_fadd32x4(v_fmuladd32x4(v25, v_shuffle32x4(v27, v27, 1, 2, 4, 7), v_fneg32x4(v_fmul32x4(v_shuffle32x4(v27, v27, 2, 0, 5, 7), v24))), v_fmuladd32x4(v_fneg32x4(v27), v12, v_fneg32x4(v17)))), *(uint128_u *)v1, 0, 1, 2, 7);
             v1->f0xc_f32 = v23;
         } else {
-            if (as_f32((uint32_t)v14) > 0.0f) {
+            if (__builtin_expect(!!(as_f32((uint32_t)v14) > 0.0f), 1)) {
                 v31 = 0x3f80000000000000;
             } else {
                 v31 = u128(0x8000000080000000, 0xbf80000080000000);

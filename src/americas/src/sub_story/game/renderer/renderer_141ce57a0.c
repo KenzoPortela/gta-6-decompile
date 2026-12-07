@@ -15,8 +15,8 @@ struct s_141ce57a0_0 *sub_141ce57a0(struct s_141ce57a0_0 *a1)
     a1->f0x4c_16 = 0;
     a1->f0x4e_8 = 0;
     a1->f0x50_64 = 0x3e4ccccd3dcccccd;
-    a1->f0x58_8 = 1;
     a1->f0x5c_64 = 0x3f8000003f000000;
+    a1->f0x58_8 = 1;
     v1 = *(v256_t *)&g_146166a00;
     a1->f0x64_64 = 0x33c23d70a;
     *(uint64_u *)((void *)a1 + 108) = 0x3f0000003e800000;

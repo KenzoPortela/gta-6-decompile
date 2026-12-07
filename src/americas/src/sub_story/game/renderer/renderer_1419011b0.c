@@ -46,7 +46,7 @@ void sub_141901250(uint32_t a1, uint8_t a2)
 
     v1 = a1;
     *(uint8_t *)(g_1497df838 + v1) = 1;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         *(uint8_t *)(g_1497df83b + v1) = 1;
         *(uint8_t *)(g_1497df83e + v1) = 0;
     }

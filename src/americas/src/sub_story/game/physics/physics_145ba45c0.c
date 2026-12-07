@@ -104,7 +104,7 @@ void sub_145ba4770(struct s_145ba4770_0 *a1, struct s_145ba4770_1 *a2)
     uint8_t v2;
     struct s_145ba4770_32 *v3;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = a2->f0x30_8;
@@ -121,7 +121,7 @@ void *sub_145ba47d0(struct class_1465a8b10 *a1, struct s_145ba47d0_1 *a2)
     void *v1;
 
     v1 = (void *)sub_144d9f7c0(a2->f0x9c_32);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return v1;
     }
     sub_14052a0c0(a1, a2, a2->f0xc0_16, 0x2002c, 1, 1, 1, 0, 5);

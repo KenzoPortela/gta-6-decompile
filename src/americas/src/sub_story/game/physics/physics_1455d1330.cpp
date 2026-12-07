@@ -7,13 +7,13 @@ void class_14667b510::vf12(uint64_t a2, uint32_t a3)
 {
     uint128_t xmm4;
     uint128_t ymm4h;
-    uint8_t v1;
+    int8_t v1;
     uint64_t v2, v4, v8;
     v256_t v3, v5, v6, v7, v9;
 
     v1 = this->f0x120_8;
     if ((int32_t)a3 < 0 || v1 <= a3) {
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             v2 = this->f0xf0_64;
             v3 = concat256_128(ymm4h, xmm4);
             v4 = (uint32_t)((uint64_t)v1 + 3) & 0xfffffffc;

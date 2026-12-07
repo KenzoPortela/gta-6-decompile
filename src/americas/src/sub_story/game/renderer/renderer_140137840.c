@@ -9,7 +9,7 @@ uint64_t class_14659e700__vf5(struct class_14659e700 *self)
     void *v3, *v5;
 
     v1 = *(uint8_t *)(self->f0x8_64 + 29);
-    if (v1 == 10) {
+    if (__builtin_expect(!!(v1 == 10), 1)) {
         return 8;
     }
     if (v1 > 12) {

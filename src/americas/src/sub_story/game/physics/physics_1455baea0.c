@@ -9,7 +9,7 @@ int32_t sub_1455baea0(struct s_1455baea0_0 *a1, struct s_1455baea0_1 *a2)
     uint128_t v3, v4, v5, v6;
 
     v1 = (uint32_t)a2->f0x24_8 & 1;
-    if ((a1->f0x24_8 & 1) == 0) {
+    if (__builtin_expect(!!((a1->f0x24_8 & 1) == 0), 0)) {
         v2 = v1 - 1;
     } else if ((uint8_t)v1 == 0) {
         v2 = 1;

@@ -76,7 +76,7 @@ void sub_14180f2f0(struct s_14180f2f0_0 *a1, float a2, void *a3)
     do {
         v5 = *(ptr_u *)(v1->f0x98_64 + (v2 << 3));
         if ((v5->f0x1198_8 & 0x10) == 0) goto continue_b10;
-        if (*(int32_u *)&g_14a01fe48 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+        if (__builtin_expect(!!(*(int32_u *)&g_14a01fe48 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
             sub_1455db8cc(&g_14a01fe48);
             if (*(uint32_u *)&g_14a01fe48 == -1) {
                 sub_140d993b0(&g_14a01fe50);

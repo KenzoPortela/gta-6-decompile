@@ -11,7 +11,7 @@ void class_1465b8540::vf7()
 
     v1 = this->f0x78_32;
     v2 = (void *)this->f0x80_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = v2;
@@ -41,7 +41,7 @@ void class_1465b8540::vf7()
     }
 L_b4:
     v7 = (void *)this->f0x68_64;
-    if (v7 != NULL) {
+    if (__builtin_expect(!!(v7 != NULL), 0)) {
         VCALL(v7, 7)(v7);
     }
     v8 = this->f0x8c_32;
@@ -51,7 +51,7 @@ L_b4:
         v11 = 0;
         for (;;) {
             v12 = *(ptr_u *)(((char *)(v9)) + v11 + 8);
-            if (v12 != NULL) {
+            if (__builtin_expect(!!(v12 != NULL), 0)) {
                 if (((uint32_t (*)(FD_ANYARGS))VCALL(v12, 2))(v12)   == 0) {
                     VCALL(v12, 9)(v12);
                 }

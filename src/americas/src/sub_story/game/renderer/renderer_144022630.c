@@ -17,7 +17,7 @@ int32_t sub_144022630(struct s_144022630_0 *a1, uint16_t a2)
         v3 = a2;
         if (!((*(uint32_u *)(*(uint64_u *)(a1->f0x8_64 + 16) + ((uint64_t)(v3 >> 5) << 2)) >> (v3 & 0x1f)) & 1)) {
             v4 = (void *)(*(uint64_u *)(v2 + v3 * v1->f0x8_32 + 8) & 0xfffffffffffffff0);
-            if (v4 != NULL) {
+            if (__builtin_expect(!!(v4 != NULL), 0)) {
                 return sub_144e98fc0(v4);
             }
         }

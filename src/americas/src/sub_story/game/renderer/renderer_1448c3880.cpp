@@ -11,8 +11,8 @@ struct class_1466940d8 *sub_1448c3880(void)
     v1 = (struct class_1466940d8 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
     if (v1 != NULL) {
         v1->vt = ((struct class_1466940d8_vtbl *)((void *)&g_1466940d8));
-        v1->f0x8_64 = (uint64_t)&g_146720420;
         v1->f0x10_32 = 0;
+        v1->f0x8_64 = (uint64_t)&g_146720420;
         v1->f0x18_32 = 0;
     }
     return v1;
@@ -22,8 +22,8 @@ void sub_1448c38c0(uint64_t a1, struct class_1466940d8 *a2)
 {
     if (a2 != NULL) {
         a2->vt = ((struct class_1466940d8_vtbl *)((void *)&g_1466940d8));
-        a2->f0x8_64 = (uint64_t)&g_146720420;
         a2->f0x10_32 = 0;
+        a2->f0x8_64 = (uint64_t)&g_146720420;
         a2->f0x18_32 = 0;
     }
     return;

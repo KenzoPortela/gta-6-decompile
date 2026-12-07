@@ -24,7 +24,7 @@ void *sub_141dc7840(uint32_t a1, void *a2, uint32_t a3, uint64_t a4)
         v5 = a2 + (uint64_t)v4 * 272;
         v6 = *(uint128_t *)v5;
         v7 = movemask8x16(v_eq8x16(v6, v_shuffle8x16(v2, v2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v7 != 0) {
+        if (__builtin_expect(!!(v7 != 0), 0)) {
             v8 = v5 + 16;
             v9 = (uint16_t)v7;
             do {

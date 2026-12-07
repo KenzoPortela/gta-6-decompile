@@ -20,7 +20,7 @@ void sub_141406390(struct s_141406390_0 *a1)
 
     v1 = (struct s_141406390_32 *)a1->f0x8_64;
     v2 = (struct s_141406390_33 *)a1->f0x10_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1->f0x10_64 = (uint64_t)v2;
     }
     if (v2 != NULL) {

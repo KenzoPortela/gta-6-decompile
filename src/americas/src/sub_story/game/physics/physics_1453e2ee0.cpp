@@ -20,10 +20,10 @@ uint128_t class_14667c550::vf13(void *a2, uint64_t a3, uint64_t a4, uint64_t a5)
     v4 = *(ptr_u *)self->f0x40_64;
     v5 = (struct s_1453e2ee0_32 *)self->f0x8_64;
     v6 = v5 == NULL;
-    if (v6 || self->f0x18_16 != 0) {
+    if (__builtin_expect(!!(v6 || self->f0x18_16 != 0), 0)) {
         v7 = (void *)self->f0x10_64;
         v8 = (uint64_t)self->vt->vf4;
-        if (v8 != (uint64_t)sub_140432eb0) {
+        if (__builtin_expect(!!(v8 != (uint64_t)sub_140432eb0), 0)) {
             v9 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v8))(self);
         } else {
             v9 = *(uint16_u *)(v6 ? (uint64_t)&self->f0x18_16 : (uint64_t)&v5->f0x8_16);
@@ -31,7 +31,7 @@ uint128_t class_14667c550::vf13(void *a2, uint64_t a3, uint64_t a4, uint64_t a5)
     } else {
         v7 = (void *)v5->f0x0_64;
         v10 = (uint64_t)self->vt->vf4;
-        if (v10 != (uint64_t)sub_140432eb0) {
+        if (__builtin_expect(!!(v10 != (uint64_t)sub_140432eb0), 0)) {
             v9 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v10))(self);
         } else {
             v9 = v5->f0x8_16;

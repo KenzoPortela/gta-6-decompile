@@ -13,7 +13,7 @@ void *sub_145454950(struct s_145454950_0 *a1, struct s_145454950_1 *a2)
     a2->f0x0_64 = 0;
     v1 = (void *)a1->f0x380_64;
     v2 = *(uint64_u *)(v1 + 8);
-    if (v2 != (uint64_t)class_146354540__vf1) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_146354540__vf1), 0)) {
         v3 = (void *)((fn_t)v2)((void *)a1 + 896, a2, v1, class_146354540__vf1);
         v1 = (void *)a1->f0x380_64;
     } else {
@@ -21,7 +21,7 @@ void *sub_145454950(struct s_145454950_0 *a1, struct s_145454950_1 *a2)
     }
     a2->f0x8_64 = (uint64_t)v3;
     v4 = *(uint64_u *)(v1 + 16);
-    if (v4 != (uint64_t)class_146354540__vf2) {
+    if (__builtin_expect(!!(v4 != (uint64_t)class_146354540__vf2), 0)) {
         v5 = ((fn_t)v4)((void *)a1 + 896, a2, class_146354540__vf2);
     } else {
         v5 = (uint64_t)a1 + ((int64_t)(int32_t)a1->f0x3e8_32 << 2) + 904;

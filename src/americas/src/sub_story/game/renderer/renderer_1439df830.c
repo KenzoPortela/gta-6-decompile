@@ -20,8 +20,8 @@ void sub_1439df830(void *a1, uint32_t a2, void *a3)
         return;
     }
     v2 = *(ptr_u *)&g_14aaf41f8;
-    v3 = *(ptr_u *)&g_14aaf41e8;
     v4 = (void *)v2 + ((uint64_t)v1 << 3);
+    v3 = *(ptr_u *)&g_14aaf41e8;
     v5 = 0;
     v6 = 0;
     do {
@@ -41,7 +41,7 @@ void sub_1439df830(void *a1, uint32_t a2, void *a3)
             *(uint32_u *)a1 = v13;
             return;
         }
-        if (v6 == 0) {
+        if (__builtin_expect(!!(v6 == 0), 1)) {
             *(uint32_u *)a1 = v13;
             v6 = v13;
         }

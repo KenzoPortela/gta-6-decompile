@@ -11,7 +11,7 @@ void sub_1455c9650(struct s_1455c9650_0 *a1, struct s_1455c9650_1 *a2)
 
     a1->f0x48_8 = 1;
     v1 = a2->f0x8_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = a2->f0x0_64;
         if (v2 == 0) {
             v3 = ((fn_t)v1)();

@@ -19,11 +19,11 @@ void sub_141a3d840(struct class_146308290 *a1)
 {
     uint32_t v1, v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     v1 = *(uint32_u *)&g_1498f7f68;
-    if (v1 != 0 && v1 == a1->f0x348_32) {
+    if (__builtin_expect(!!(v1 != 0 && v1 == a1->f0x348_32), 0)) {
         ((fn_t)*(uint64_u *)(*(uint64_u *)&g_1498f7f60 + 8))(&g_1498f7f60);
     }
     v2 = *(uint32_u *)&g_1498f7f88;
@@ -37,11 +37,11 @@ void sub_141a3d8b0(struct class_146308290 *a1)
 {
     uint32_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     v1 = *(uint32_u *)&g_1498f7928;
-    if (v1 != 0 && v1 == a1->f0x348_32) {
+    if (__builtin_expect(!!(v1 != 0 && v1 == a1->f0x348_32), 0)) {
         ((fn_t)*(uint64_u *)(*(uint64_u *)&g_1498f7920 + 8))(&g_1498f7920);
     }
     v2 = *(uint32_u *)&g_1498f7978;

@@ -12,7 +12,7 @@ void sub_141830f70(uint32_t a1)
     uint32_t v2, v3;
     void *v4;
 
-    if (a1 == 0x1ffff) {
+    if (__builtin_expect(!!(a1 == 0x1ffff), 1)) {
         return;
     }
     v1 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe2e8));

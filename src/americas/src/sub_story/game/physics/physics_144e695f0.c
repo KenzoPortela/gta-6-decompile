@@ -14,9 +14,9 @@ int8_t sub_144e695f0(struct s_144e695f0_0 *a1, void *a2, float a3, uint128_t a4)
     v1 = *(uint128_t *)a2;
     v2 = a1->f0x84_32;
     v3 = as_f32((uint32_t)v_select32x4(insert128(a4, (uint32_t)-(int32_t)(as_f32((uint32_t)a4) == -1.0f), 0, 32), (uint128_t)a1->f0x40_32, a4)) + a3;
-    if (v2 == 2) {
+    if (__builtin_expect(!!(v2 == 2), 1)) {
         v4 = a1->f0x54_f32;
-        if (!(v4 >= 0.01f)) {
+        if (__builtin_expect(!!(!(v4 >= 0.01f)), 0)) {
             v5 = v_fsub32x4(v1, *(uint128_u *)a1);
             v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
             v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));

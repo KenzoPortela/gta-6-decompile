@@ -6,7 +6,7 @@
 
 void sub_143a26670(uint32_t a1)
 {
-    if (a1 == 1) {
+    if (__builtin_expect(!!(a1 == 1), 1)) {
         sub_144056cc0(); return;
     }
     if (a1 == 8) {

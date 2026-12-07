@@ -17,7 +17,7 @@ void sub_14404d2a0(void)
     uint32_t v1, v2;
     uint8_t v3;
 
-    if (*(int32_u *)&g_14999e690 <= *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_14999e690 <= *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 1)) {
         return;
     }
     sub_1455db8cc(&g_14999e690);
@@ -36,8 +36,8 @@ void sub_14404d2a0(void)
     v3 = (uint8_t)sub_1409d3e70(v2 + v1, (__clobbered_rdx & 0xffffffffffffff00) | 1);
     *(uint8_t *)&g_14999e620 = v3;
     *(ptr_u *)&g_14999e5f0 = (void *)&g_1465b5a10;
-    *(ptr_u *)&g_14999e630 = (void *)sub_14404d020;
     *(ptr_u *)&g_14999e678 = (void *)sub_1406127e0;
+    *(ptr_u *)&g_14999e630 = (void *)sub_14404d020;
     *(ptr_u *)&g_14999e680 = (void *)sub_145220e00;
     *(uint64_u *)&g_14999e688 = 0;
     if (v3 == 0) {

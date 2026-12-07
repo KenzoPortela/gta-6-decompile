@@ -10,7 +10,7 @@ void sub_141993490(struct s_1419934a0_0 *a1, struct s_1419934a0_1 *a2)
 struct s_1419934a0_0 *sub_1419934a0(struct s_1419934a0_0 *a1, struct s_1419934a0_1 *a2)
 {
     uint64_t v1;
-    uint32_t v2;
+    int32_t v2;
     v256_t v3, v6;
     uint128_t v4, v5;
 
@@ -37,8 +37,8 @@ struct s_1419934a0_0 *sub_1419934a0(struct s_1419934a0_0 *a1, struct s_1419934a0
     case 5: case 6: case 8: case 11: case 12: case 16:
         return a1;
     case 13:
-        v3 = *(v256_u *)a2;
         *(v256_u *)&a1->f0x10_32 = *(v256_u *)&a2->f0x10_32;
+        v3 = *(v256_u *)a2;
         v4 = trunc128_256(v3);
         v5 = extract128_256(v3, 128);
         break;

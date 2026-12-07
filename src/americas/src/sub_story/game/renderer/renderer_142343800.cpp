@@ -104,7 +104,7 @@ void sub_142343990(struct class_1461b5300 *a1)
 {
     uint64_t local_18;
 
-    if (a1->f0x68_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x68_8 == 0), 1)) {
         if (*(uint128_u *)(((char *)((void *)a1)) + 72) != 0) {
             QueryPerformanceCounter(&local_18);
             if ((float)(int64_t)(local_18 - a1->f0x60_64) * *(float_u *)&g_14abc3ca4 >= (float)(int64_t)(uint64_t)a1->f0x58_32) {

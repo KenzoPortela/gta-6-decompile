@@ -36,7 +36,7 @@ void class_14667cb10::dtor()
     }
     this->f0x28_32 = 0;
     this->f0x30_64 = 0;
-    if (this->f0x1a_16 != 0) {
+    if (__builtin_expect(!!(this->f0x1a_16 != 0), 0)) {
         v2 = this->f0x10_64;
         if (v2 != 0) {
             sub_144d9c130(v2); return;

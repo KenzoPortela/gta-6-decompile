@@ -57,18 +57,18 @@ void sub_141408a10(struct s_141408a10_0 *a1, uint32_t a2)
     struct s_141408a10_32 *v18, *v21;
     struct s_141408a10_33 *v19;
 
-    if (a2 == -1) {
+    if (__builtin_expect(!!(a2 == -1), 1)) {
         return;
     }
     v1 = a1->f0x13040_32;
     if (v1 == 0) {
         return;
     }
-    v2 = v1 - 1;
     v3 = ((a2 >> 16) ^ a2) * 0x85ebca6b;
     v4 = ((v3 >> 13) ^ v3) * 0xc2b2ae35;
-    v5 = (uint64_t)a1 + 0x13048;
+    v2 = v1 - 1;
     v6 = ((v4 >> 16) ^ v4) & v2;
+    v5 = (uint64_t)a1 + 0x13048;
     v7 = ((char *)((void *)a1)) + v6 * 24 + 0x13048;
     v8 = *(uint32_u *)v7;
     v9 = v8 != -1;

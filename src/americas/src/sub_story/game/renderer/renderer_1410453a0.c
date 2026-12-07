@@ -8,7 +8,7 @@
 
 void sub_1410453a0(void)
 {
-    if (*(uint8_t *)&g_149e2abd1 == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_149e2abd1 == 1), 0)) {
         *(uint32_u *)&g_149e27768 = 0xbf800000;
         *(uint32_u *)&g_149e28088 = 0x3f800000;
         sub_141045400(&g_149e26e60);
@@ -62,7 +62,7 @@ void sub_141045400(struct s_141045400_0 *a1)
             v10 = *(uint64_u *)&g_149e2cfd0;
             v11 = v9;
             for (;;) {
-                if (v10 < 4294967296) {
+                if (__builtin_expect(!!(v10 < 4294967296), 0)) {
                     pause();
                     v10 = *(uint64_u *)&g_149e2cfd0;
                 } else {

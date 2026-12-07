@@ -29,7 +29,7 @@ struct s_1428eb6c0_16 *sub_1428eb6c0(void)
     struct s_1428eb6c0_16 *v3, *v11, *v13;
     struct s_1453b60f0_3 *v7;
     struct s_1428eb6c0_36 *v8;
-    uint8_t v9, v15, v16;
+    int8_t v9, v15, v16;
     struct s_14517acd0_3 *v10;
     void *v12;
     struct s_1428eb6c0_40 *v14;
@@ -105,7 +105,7 @@ struct s_1428eb6c0_16 *sub_1428eb6c0(void)
     }
     v11->f0x12530_32 = 0;
     sub_14517acc0(v11, 3, 0);
-    if ((*(uint32_u *)v11->f0x12198_64 & 0xc000000) == 0) {
+    if (__builtin_expect(!!((*(uint32_u *)v11->f0x12198_64 & 0xc000000) == 0), 0)) {
         if ((uint8_t)sub_144e88f60(v11) != 0) {
             v12 = (void *)v11->f0x12198_64;
             while ((*(uint32_u *)v12 & 0xe000000) != 0x2000000) {
@@ -127,7 +127,7 @@ struct s_1428eb6c0_16 *sub_1428eb6c0(void)
                 if (v13->f0x1236c_8 != v16) {
                     v13->f0x1236c_8 = v16;
                     v17 = v13->f0x12520_64;
-                    if (v13->f0x123ec_8 == v16) {
+                    if (__builtin_expect(!!(v13->f0x123ec_8 == v16), 0)) {
                         v18 = v17 & 0xfffffffffff7ffff;
                     } else {
                         v18 = v17 | 0x80000;
@@ -135,12 +135,12 @@ struct s_1428eb6c0_16 *sub_1428eb6c0(void)
                     v13->f0x12520_64 = v18;
                 }
             }
-            if ((v15 & 2) != 0) {
+            if (__builtin_expect(!!((v15 & 2) != 0), 0)) {
                 v19 = v13->f0x12752_16;
                 if (v13->f0x1236e_16 != v19) {
                     v13->f0x1236e_16 = v19;
                     v20 = v13->f0x12520_64;
-                    if (v13->f0x123ee_16 == v19) {
+                    if (__builtin_expect(!!(v13->f0x123ee_16 == v19), 0)) {
                         v21 = v20 & 0xffffffffffefffff;
                     } else {
                         v21 = v20 | 0x100000;
@@ -153,7 +153,7 @@ struct s_1428eb6c0_16 *sub_1428eb6c0(void)
                 if (v13->f0x12368_32 != v22) {
                     v13->f0x12368_32 = v22;
                     v23 = v13->f0x12520_64;
-                    if (v13->f0x123e8_32 == v22) {
+                    if (__builtin_expect(!!(v13->f0x123e8_32 == v22), 0)) {
                         v24 = v23 & 0xfffffffffdffffff;
                     } else {
                         v24 = v23 | 0x2000000;

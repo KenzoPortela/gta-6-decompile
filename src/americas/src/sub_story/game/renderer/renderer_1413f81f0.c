@@ -21,7 +21,7 @@ void sub_1413f81f0(struct s_1413f81f0_0 *a1)
         v3 = v1;
     }
     v4 = (struct s_1413f8240_0 *)sub_144f664d0(v3);
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         sub_1413f8240(v4); return;
     }
     return;
@@ -49,8 +49,8 @@ void sub_1413f8260(struct s_1413f8260_0 *a1)
             v5 = *(ptr_u *)v2;
             if (v5 != NULL) {
                 VCALL(v5, 4)(v5, v3);
-                v4 = a1->f0x1c_32;
                 v3 = (void *)a1->f0x20_64;
+                v4 = a1->f0x1c_32;
             }
             v2 = v2 + 8;
         } while ((uint64_t)v2 != (uint64_t)v3 + ((uint64_t)v4 << 3));

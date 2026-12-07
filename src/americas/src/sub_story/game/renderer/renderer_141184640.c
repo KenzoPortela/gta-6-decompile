@@ -71,7 +71,7 @@ void sub_141184730(void *a1, struct s_141184730_1 *a2)
     uint64_t v2, v3, v4;
 
     v1 = a2->f0x8_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = a2->f0x0_64;
         v3 = (uint64_t)((uint32_t)v1 << 5) * 3;
         for (;;) {

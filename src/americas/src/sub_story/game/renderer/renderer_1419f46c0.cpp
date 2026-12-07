@@ -34,7 +34,7 @@ uint32_t sub_1419f4750(void)
         *(uint32_u *)(g_1491875e8 + (uint64_t)v1 * 80) = 0;
         return v1;
     }
-    if (v1 != 4) {
+    if (__builtin_expect(!!(v1 != 4), 0)) {
         return 0xffffffff;
     }
     if (*(uint32_u *)g_1491875e8 == 0) {

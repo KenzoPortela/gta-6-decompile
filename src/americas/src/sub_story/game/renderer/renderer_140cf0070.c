@@ -39,8 +39,8 @@ int8_t sub_140cf0070(void *a1)
         v14 = 0xffff;
         for (;;) {
             v15 = v13 + ((uint64_t)(uint16_t)v12 << 1);
-            v16 = *(uint16_u *)v15;
             *(uint16_u *)v15 = v14;
+            v16 = *(uint16_u *)v15;
             if (v16 != 0xffff) {
                 v14 = v12;
                 v12 = v16;

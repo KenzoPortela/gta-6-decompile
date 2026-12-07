@@ -14,7 +14,7 @@ void sub_14300aba0(struct s_14300aba0_0 *a1, struct s_14300aba0_1 *a2, void *a3)
 
     v1 = (void *)a1 + 16;
     v2 = a1->f0x0_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         __trap("bp");
     }
     v3 = *(uint32_u *)a3;
@@ -31,8 +31,8 @@ void sub_14300aba0(struct s_14300aba0_0 *a1, struct s_14300aba0_1 *a2, void *a3)
             do {
                 v12 = ctz32(v11);
                 if (*(uint32_u *)(v8 + ((uint64_t)v12 << 2) + 16) != v3) goto continue_14300ac28;
-                v13 = v2 << 4;
                 v14 = v12 | (v7 << 4);
+                v13 = v2 << 4;
                 if (v14 == v13) {
                     v15 = v13;
                 } else {

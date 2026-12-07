@@ -4,10 +4,10 @@
 
 int32_t sub_1453e4e20(int32_t a1)
 {
-    if (a1 == 2134534825) {
+    if (__builtin_expect(!!(a1 == 2134534825), 1)) {
         return 1;
     }
-    if (a1 >= 665093637) {
+    if (__builtin_expect(!!(a1 >= 665093637), 0)) {
         if (a1 <= 927491060) {
             if (a1 == 665093637) {
                 return 1;
@@ -51,7 +51,7 @@ int32_t sub_1453e4e20(int32_t a1)
     }
     if (a1 <= -1127371536) {
         if (a1 <= -1808811987) {
-            if (a1 == -2117310541) {
+            if (__builtin_expect(!!(a1 == -2117310541), 1)) {
                 return 1;
             }
             if (a1 == -1955944796) {
@@ -79,19 +79,19 @@ int32_t sub_1453e4e20(int32_t a1)
         }
         return 1;
     }
-    if (a1 <= 123116703) {
+    if (__builtin_expect(!!(a1 <= 123116703), 1)) {
         if (a1 == -1127371535) {
             return 4;
         }
         if (a1 == -991690865) {
             return 1;
         }
-        if (a1 != -444245681) {
+        if (__builtin_expect(!!(a1 != -444245681), 0)) {
             return 6;
         }
         return 1;
     }
-    if (a1 > 391190404) {
+    if (__builtin_expect(!!(a1 > 391190404), 0)) {
         if (a1 == 391190405) {
             return 1;
         }

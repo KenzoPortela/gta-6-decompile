@@ -103,7 +103,7 @@ void class_146530b10::dtor()
 
     this->vt = ((struct class_146530b10_vtbl *)((void *)&g_146530b10));
     v1 = (struct s_1459af430_0 *)this->f0x48_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = ((char *)((void *)this)) + 40;
         sub_1459af430(v1, ((struct s_1459af430_1 *)(v2)));
         v3 = (struct s_1459af430_0 *)this->f0x48_64;

@@ -15,7 +15,7 @@ void sub_142036370(void)
     struct s_142036370_32 *v20;
 
     v1 = *(uint16_u *)&g_14ab5ce90;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(ptr_u *)&g_14ab5ce88;
         v3 = 0;
         v4 = v1;
@@ -31,13 +31,13 @@ void sub_142036370(void)
         }
     }
     v6 = *(uint16_u *)&g_14ab5cea0;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         v7 = *(ptr_u *)&g_14ab5ce98;
         v8 = 0;
         v9 = v6;
         for (;;) {
             v10 = *(ptr_u *)(v7 + (v8 << 3));
-            if (v10->f0x1c_32 == 4) {
+            if (__builtin_expect(!!(v10->f0x1c_32 == 4), 0)) {
                 VCALL(v10, 6)(v10, v7);
                 v9 = *(uint16_u *)&g_14ab5cea0;
                 v7 = *(ptr_u *)&g_14ab5ce98;
@@ -47,7 +47,7 @@ void sub_142036370(void)
         }
     }
     v11 = *(uint16_u *)&g_14ab5ceb0;
-    if (v11 != 0) {
+    if (__builtin_expect(!!(v11 != 0), 0)) {
         v12 = *(ptr_u *)&g_14ab5cea8;
         v13 = 0;
         v14 = v11;

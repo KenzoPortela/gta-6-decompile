@@ -9,7 +9,7 @@ int8_t sub_1424a1810(uint32_t a1)
     uint8_t v2;
 
     v1 = *(ptr_u *)(g_14763a738 + ((uint64_t)a1 << 3));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if ((int32_t)v1->f0x20_32 > 0) {
             if (v1->f0x4_32 - 1001 >= 0xfffffc18) {
                 v1->f0x4_64 = 0;

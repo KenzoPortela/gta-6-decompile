@@ -9,10 +9,10 @@ uint64_t sub_1451d2030(struct s_1451d2030_0 *a1, struct s_1451d2030_1 *a2)
     uint64_t v1, v2;
 
     v1 = a1->f0x8a8_64;
-    if (((a2 == NULL) | (v1 == 0)) != 0) {
+    if (__builtin_expect(!!(((a2 == NULL) | (v1 == 0)) != 0), 0)) {
         return sub_140313e60(a2);
     }
-    if ((a2->f0x154_8 & 1) == 0) {
+    if (__builtin_expect(!!((a2->f0x154_8 & 1) == 0), 1)) {
         v2 = 0;
     } else {
         v2 = a2->f0x48_64;

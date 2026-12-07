@@ -4,7 +4,7 @@
 
 int8_t sub_140cdcfc0(uint64_t a1)
 {
-    if ((uint8_t)sub_140cdcff0(a1, 0) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140cdcff0(a1, 0) != 0), 0)) {
         return 1;
     }
     return sub_140cdcff0((uint32_t)a1, 1);

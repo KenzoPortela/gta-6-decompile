@@ -9,7 +9,7 @@ void sub_1416f6140(struct s_1416f6140_0 *a1, uint64_t a2, void *a3, uint64_t a4,
 
     v1 = a6;
     v2 = a5;
-    if ((a1->f0x18_8 & 1) != 0) {
+    if (__builtin_expect(!!((a1->f0x18_8 & 1) != 0), 1)) {
         if (v1 != 0) {
             VCALL(a1, 2)(a1, a2, a3, a4); return;
         }

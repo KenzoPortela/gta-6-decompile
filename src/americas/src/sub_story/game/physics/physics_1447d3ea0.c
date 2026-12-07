@@ -27,8 +27,8 @@ void sub_1447d3ea0(int32_t a1, void *a2, void *a3, struct s_1447d3ea0_3 *a4, uin
     v3 = (void *)a7;
     if (a1 >= 1) {
         v4 = a4->f0xc_f32;
-        v5 = a4->f0x18_f32;
         v6 = a4->f0x0_32;
+        v5 = a4->f0x18_f32;
         v7 = a2 + 76;
         v8 = (uint64_t)(uint32_t)a1 << 5;
         v9 = 0;
@@ -38,7 +38,7 @@ void sub_1447d3ea0(int32_t a1, void *a2, void *a3, struct s_1447d3ea0_3 *a4, uin
             v12 = 0.0f;
             do {
                 v13 = v2 + v10;
-                if (!(0.0f >= *(float_u *)(v13 + 12))) {
+                if (__builtin_expect(!!(!(0.0f >= *(float_u *)(v13 + 12))), 0)) {
                     v14 = (int64_t)*(int32_u *)(v11 - 64) << 5;
                     v15 = v1 + v14;
                     v16 = v15 + 16;

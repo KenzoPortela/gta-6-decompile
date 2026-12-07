@@ -14,7 +14,7 @@ uint64_t sub_141754a80(struct class_146342a00 *a1)
     struct s_141754a80_33 *v6;
 
     v1 = a1->f0x10_64;
-    if (a1->f0x31c_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x31c_32 != 0), 0)) {
         v2 = a1->f0x318_32;
         if (v2 == 0x1ffff) {
             sub_141754b70((void *)a1 + 792, 0x77f2286a, v1);
@@ -32,7 +32,7 @@ uint64_t sub_141754a80(struct class_146342a00 *a1)
     } else {
         sub_141754b70((void *)a1 + 792, 0x77f2286a, v1);
     }
-    if (a1->f0x324_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x324_32 == 0), 1)) {
         return sub_141754b70((void *)a1 + 800, 0x5e2c74df, v1);
     }
     v5 = a1->f0x320_32;

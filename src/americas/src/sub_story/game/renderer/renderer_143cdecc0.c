@@ -49,10 +49,10 @@ void sub_143cded40(uint64_t a1, uint64_t a2)
             v4 = v4 + 12;
         } while (v4 != v3);
     }
-    if (v2 == *(uint32_u *)&g_1492dfb08) {
+    if (__builtin_expect(!!(v2 == *(uint32_u *)&g_1492dfb08), 0)) {
         sub_1456f8730(&g_1492dfb08, (v2 > 1 ? v2 >> 1 : 1) + v2);
-        v5 = *(uint32_u *)&g_1492dfb0c;
         v1 = *(ptr_u *)&g_1492dfb10;
+        v5 = *(uint32_u *)&g_1492dfb0c;
         a1 = (uint32_t)a1;
         a2 = (uint32_t)a2;
     } else {

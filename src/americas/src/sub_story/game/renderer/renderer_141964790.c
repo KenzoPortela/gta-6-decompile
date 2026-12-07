@@ -13,7 +13,7 @@ void sub_141964790(struct s_141964790_0 *a1)
         v37, v38, v39, v42, v43, v44, v45, v46, v47, v48, v49, v52, v56, v57;
     uint16_t v21;
 
-    if ((int32_t)a1->f0x4c_32 < 1) {
+    if (__builtin_expect(!!((int32_t)a1->f0x4c_32 < 1), 1)) {
         return;
     }
     v1 = (void *)a1->f0x1d8_64;
@@ -36,8 +36,8 @@ void sub_141964790(struct s_141964790_0 *a1)
         v5 = *(ptr_u *)((void *)a1 + ((int64_t)(int32_t)v4 << 3) + 96);
     L_b4:
         v8 = a1->f0x108_32;
-        if (v8 != 0) {
-            if (v8 != 1) {
+        if (__builtin_expect(!!(v8 != 0), 0)) {
+            if (__builtin_expect(!!(v8 != 1), 0)) {
                 if (v8 != 2) {
                     v9 = (void *)a1->f0x0_64;
                     *(uint32_u *)(v9 + 40) = 48;

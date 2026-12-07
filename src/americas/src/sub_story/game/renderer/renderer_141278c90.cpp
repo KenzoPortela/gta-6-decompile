@@ -20,7 +20,7 @@ void *class_146680580::vf5(void *a2)
     v3 = (void *)v1->f0xf0_64;
     v4 = ((uint64_t)v2 << 4) + ((uint64_t)v2 << 6);
     while (*(uint32_u *)v3 != 0x53609a92) {
-        if (v4 == 80) {
+        if (__builtin_expect(!!(v4 == 80), 1)) {
             *(uint64_u *)a2 = 0;
             *(uint64_u *)(((char *)(a2)) + 8) = 0x3f80000000000000;
             return a2;

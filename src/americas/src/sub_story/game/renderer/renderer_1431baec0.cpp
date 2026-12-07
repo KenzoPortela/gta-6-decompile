@@ -178,8 +178,8 @@ int8_t sub_1431bb400(uint32_t a1, uint32_t a2)
     uint32_t v2, v3;
 
     v1 = 1;
-    v2 = a1 & 0xfffffffe;
     v3 = a2 & 0xfffffffe;
+    v2 = a1 & 0xfffffffe;
     if (((v3 ^ 2) | (v2 ^ 2)) != 0 && ((v3 ^ 4) | (v2 ^ 4)) != 0) {
         v1 = (a2 | a1) < 2;
     }

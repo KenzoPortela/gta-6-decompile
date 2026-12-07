@@ -120,7 +120,7 @@ int32_t class_1464ed1c0::vf4(struct s_14004dc20_0 *a2)
         v11 = v11 + 1;
     continue_b13:
         v9 = v9 + 8;
-        if (v8 == v9) {
+        if (__builtin_expect(!!(v8 == v9), 0)) {
             v13 = 1;
             break;
         }

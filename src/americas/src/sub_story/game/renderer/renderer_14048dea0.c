@@ -20,7 +20,7 @@ int8_t sub_14048ded0(void)
     uint64_t v1;
     uint8_t v2;
 
-    if (*(int32_u *)&g_14a94542c > 0) {
+    if (__builtin_expect(!!(*(int32_u *)&g_14a94542c > 0), 0)) {
         v1 = sub_14048def0();
         v2 = (uint8_t)v1 ^ 1;
     } else {

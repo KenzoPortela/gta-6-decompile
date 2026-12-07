@@ -16,13 +16,13 @@ uint64_t sub_1408cf630(void *a1, uint64_t a2, uint64_t a3)
     local_10 = (uint64_t)a1;
     *(ptr_u *)local_50 = &local_8;
     *(ptr_u *)&local_50[8] = (void *)sub_142495870;
-    *(ptr_u *)&local_50[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_50[24] = (void *)sub_140004380;
+    *(ptr_u *)&local_50[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_50[32] = &local_10;
     *(ptr_u *)&local_50[40] = (void *)sub_142495950;
     *(ptr_u *)&local_50[48] = (void *)sub_1401167b0;
     *(ptr_u *)&local_50[56] = (void *)sub_140004380;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = ((fn_t)a3)(a2, local_50, a3, sub_1401167b0);
     } else {
         v1 = ((fn_t)a3)(local_50, a2, a3, sub_1401167b0);

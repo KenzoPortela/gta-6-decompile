@@ -33,7 +33,7 @@ void sub_1447d49f0(void *a1, void *a2, struct s_1447d49f0_2 *a3, float a4, uint3
     v17 = v_shuffle32x4(v_fmul32x4(v16, v16), 0, 0, 1, 2, 7);
     v18 = v_fadd32x4(v_shuffle32x4(v17, v17, 0, 2, 4, 6), v_shuffle32x4(v17, v17, 1, 3, 5, 7));
     v19 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7)));
-    if (v19 > v15 * v15) {
+    if (__builtin_expect(!!(v19 > v15 * v15), 1)) {
         return;
     }
     if (!(v19 > a4 * a4)) {

@@ -11,7 +11,7 @@ int8_t sub_1455bf690(struct s_1455bf690_0 *a1, struct s_1455bf690_1 *a2)
 
     v1 = a2->f0x0_32;
     v2 = a1->f0x0_32;
-    if (v2 == v1) {
+    if (__builtin_expect(!!(v2 == v1), 0)) {
         v3 = a2->f0x9_8;
         v4 = a1->f0x9_8;
         if (v4 != v3) {

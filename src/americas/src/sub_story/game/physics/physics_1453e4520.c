@@ -98,7 +98,7 @@ void sub_1453e4520(void *a1, void *a2, struct class_1463dec00 *a3)
     }
     local_2d8 = *(uint128_t *)a2;
     sub_1407ee120(&local_2d8);
-    if (*(uint8_t *)&g_147b9a7c8 != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_147b9a7c8 != 0), 0)) {
         v23 = *(uint32_u *)&g_1476b4b58;
         *(uint64_u *)local_2c8 = 0xff7fffff48742400;
         *(uint64_u *)&local_398[40] = 0xff7fffff48742400;
@@ -114,7 +114,7 @@ void sub_1453e4520(void *a1, void *a2, struct class_1463dec00 *a3)
                 v29 = *(float_u *)(g_1476b4b60 + (v24 << 2));
                 if (v29 > *(float_u *)&local_398[40]) goto continue_b31;
                 v30 = *(uint64_u *)(g_1476b4a58 + (v24 << 3));
-                if (v25 == 4) {
+                if (__builtin_expect(!!(v25 == 4), 0)) {
                     if (!(v27 > v29)) {
                         v25 = 4;
                         goto continue_b31;
@@ -131,8 +131,8 @@ void sub_1453e4520(void *a1, void *a2, struct class_1463dec00 *a3)
                         goto continue_b31;
                     }
                     v38 = (uint64_t)local_398 + (v35 << 3) + 48;
-                    v39 = *(uint64_u *)v38;
                     *(uint64_u *)v38 = v30;
+                    v39 = *(uint64_u *)v38;
                     *(float_u *)v36 = v29;
                     v40 = *(float_u *)&local_398[88];
                     v41 = *(float_u *)&local_398[92];
@@ -201,7 +201,7 @@ void sub_1453e4520(void *a1, void *a2, struct class_1463dec00 *a3)
     *(uint32_u *)&local_2c8[224] = 0;
     *(uint128_t *)&local_2c8[240] = v46;
     sub_1407edc70(local_2c8);
-    if (*(uint32_u *)&g_1476b4a30 != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_1476b4a30 != 0), 0)) {
         v47 = 0;
         for (;;) {
             v48 = *(ptr_u *)(g_1476b4a10 + (v47 << 3));
@@ -243,17 +243,17 @@ int8_t sub_1453e4b50(struct s_1453e4b50_0 *a1)
     uint8_t v3;
     void *v4;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v1 = a1->f0x60_64;
     }
     v2 = *(uint16_u *)&g_1476b4c20;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = *(ptr_u *)&g_1476b4c18;
-        if (*(uint64_u *)v4 == v1) {
+        if (__builtin_expect(!!(*(uint64_u *)v4 == v1), 0)) {
             v3 = 1;
         } else {
             v5 = (uint64_t)v2 - 1;

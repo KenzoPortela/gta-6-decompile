@@ -17,7 +17,7 @@ uint64_t sub_14338c180(uint32_t a1, void *a2)
     v1 = *(uint32_u *)&g_149813b18;
     v2 = a1 + v1;
     *(uint32_u *)a2 = v1;
-    if (v2 < 0x2801) {
+    if (__builtin_expect(!!(v2 < 0x2801), 0)) {
         *(uint32_u *)&g_149813b18 = v2;
         return (uint64_t)*(uint32_u *)a2 * 60 + *(uint64_u *)&g_149813b08;
     }
@@ -97,7 +97,7 @@ void sub_14338c1b0(struct s_14338c1b0_0 *a1)
         v8->f0x54_32 = v1->f0x30_32;
         v8->f0x58_32 = v3->f0x60_32;
         v8->f0x6a_8 = v1->f0x48_8;
-        if ((void *)&v8->f0x68_16 != &v1->f0x38_16) {
+        if (__builtin_expect(!!((void *)&v8->f0x68_16 != &v1->f0x38_16), 1)) {
             v17 = v1->f0x38_16;
             if (v17 <= 8963) {
                 v18 = ((uint64_t)v17 << 1) + (uint64_t)g_149e4a210;

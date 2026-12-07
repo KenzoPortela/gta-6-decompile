@@ -15,8 +15,8 @@ void sub_142035810(void *a1)
     v1 = *(uint32_u *)&g_148d3b9cc;
     v2 = *(uint32_u *)&g_148d3b9d0;
     v3 = *(float_u *)&g_148d3b998;
-    v4 = *(float_u *)&g_148d3b99c;
     v5 = *(float_u *)&g_148d3b9a0;
+    v4 = *(float_u *)&g_148d3b99c;
     v6 = *(float_u *)&g_148d3b9b8;
     v7 = *(float_u *)&g_148d3b9bc;
     v8 = *(float_u *)&g_148d3b9c0;
@@ -25,8 +25,8 @@ void sub_142035810(void *a1)
     v11 = *(uint32_u *)&g_148d3b9b4;
     v12 = *(uint32_u *)&g_148d3b9d4;
     v13 = *(uint32_u *)&g_146b52718;
-    v14 = *(uint8_t *)&g_148d3bc1c | *(uint8_t *)&g_148d3bc24;
     *(uint32_u *)&local_e8[64] = *(uint32_u *)&g_148d3b9c8;
+    v14 = *(uint8_t *)&g_148d3bc1c | *(uint8_t *)&g_148d3bc24;
     *(uint32_u *)&local_e8[68] = v1;
     *(uint32_u *)&local_e8[72] = v2;
     v15 = *(float_u *)&g_148d3b9a4;
@@ -37,8 +37,8 @@ void sub_142035810(void *a1)
     *(float_u *)&local_e8[12] = v15 - v5;
     *(uint32_u *)&local_e8[28] = v11;
     *(float_u *)&local_e8[60] = v9 - v8;
-    *(float_u *)&local_e8[56] = v8 - v7;
     *(float_u *)&local_e8[4] = v4 - v3;
+    *(float_u *)&local_e8[56] = v8 - v7;
     *(uint32_u *)&local_e8[20] = v16;
     *(float_u *)&local_e8[52] = v7 - v6;
     *(float_u *)&local_e8[48] = v6;

@@ -11,7 +11,7 @@ void sub_1413f4d30(uint32_t a1, uint32_t a2, uint32_t a3, void *a4, uint64_t a5)
     uint64_t v4, v5, v6;
     uint8_t local_28[32];
 
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v1 = (void *)a5;
         v2 = a1 >= a3 ? a3 : a1;
         v3 = a2 >= a3 ? a3 : a2;
@@ -87,12 +87,12 @@ void sub_1413f4dc0(uint32_t a1, uint32_t a2, uint64_t a3, struct s_1413f4dc0_3 *
             v1 = v4;
         }
     }
-    if (a1 == a2) {
+    if (__builtin_expect(!!(a1 == a2), 0)) {
         v5 = 0;
         do {
             v6 = a4->f0x0_64;
             v7 = a4->f0x8_64;
-            if (v6 == 0) {
+            if (__builtin_expect(!!(v6 == 0), 0)) {
                 ((fn_t)v7)(a3, v5, 1);
             } else {
                 ((fn_t)v7)(v6, a3, v5, 1);
@@ -101,7 +101,7 @@ void sub_1413f4dc0(uint32_t a1, uint32_t a2, uint64_t a3, struct s_1413f4dc0_3 *
             v5 = v8;
         } while (a1 != v5);
     } else {
-        if (a2 > 31) {
+        if (__builtin_expect(!!(a2 > 31), 1)) {
             return;
         }
         v9 = a2;
@@ -143,8 +143,8 @@ void sub_1413f4dc0(uint32_t a1, uint32_t a2, uint64_t a3, struct s_1413f4dc0_3 *
             v34 = (uint64_t)local_118 + (v33 << 2) + 32;
             v32 = (uint64_t)(uint32_t)v32 * 0x5cdcfaa7 + (v32 >> 32);
             v35 = (uint64_t)local_118 + ((uint64_t)f32_to_i32_trunc(v30 * (float)(int32_t)((uint32_t)v32 & 0x7fff)) << 2) + 32;
-            v36 = *(uint32_u *)v35;
             *(uint32_u *)v35 = *(uint32_u *)v34;
+            v36 = *(uint32_u *)v35;
             *(uint32_u *)v34 = v36;
             v33 = v33 + 1;
         } while (v31 != v33);

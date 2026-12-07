@@ -25,8 +25,8 @@ uint64_t class_1465e5b10__vf8(struct class_1465e5b10 *self, void *a2, void *a3)
     } else {
         local_88 = *(uint128_t *)a3;
         v4 = (uint64_t)v1->vt->vf5;
-        if (v4 != (uint64_t)class_146681060__vf5) {
-            if (v4 != (uint64_t)class_1466811f0__vf5) {
+        if (__builtin_expect(!!(v4 != (uint64_t)class_146681060__vf5), 0)) {
+            if (__builtin_expect(!!(v4 != (uint64_t)class_1466811f0__vf5), 0)) {
                 v5 = ((fn_t)v4)(v1, &local_88);
             } else {
                 v5 = class_1466811f0__vf5((struct class_1466811f0 *)v1, &local_88);
@@ -37,7 +37,7 @@ uint64_t class_1465e5b10__vf8(struct class_1465e5b10 *self, void *a2, void *a3)
         v3 = v5;
     }
     v6 = self->f0x40_32;
-    if (v6 != 2) {
+    if (__builtin_expect(!!(v6 != 2), 0)) {
         if (v6 != 1) {
             if (v6 != 0) {
                 v7 = 0;

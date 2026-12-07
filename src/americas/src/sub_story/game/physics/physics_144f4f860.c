@@ -9,7 +9,7 @@ void sub_144f4f860(void *a1, void *a2, int32_t a3, void *a4)
     struct s_144f4f860_32 *v5;
     uint16_t v6;
     void *v8;
-    int16_t v15;
+    uint16_t v15;
 
     if (a1 == NULL) {
         v1 = 0x3f800000;

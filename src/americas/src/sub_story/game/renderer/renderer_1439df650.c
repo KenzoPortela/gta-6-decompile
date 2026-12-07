@@ -19,8 +19,8 @@ void *sub_1439df650(void *a1, uint32_t a2)
     if (v2 == 0) {
         return NULL;
     }
-    v3 = *(ptr_u *)&g_14aaf40f8;
     v4 = *(uint32_u *)v1;
+    v3 = *(ptr_u *)&g_14aaf40f8;
     v5 = v2;
     v6 = v3;
     v7 = v2;
@@ -33,7 +33,7 @@ void *sub_1439df650(void *a1, uint32_t a2)
         }
         v7 = v5;
     } while (v7 > 0);
-    if ((uint64_t)v6 != (uint64_t)v3 + (uint64_t)v2 * 56 && *(uint32_u *)v6 == v4) {
+    if (__builtin_expect(!!((uint64_t)v6 != (uint64_t)v3 + (uint64_t)v2 * 56 && *(uint32_u *)v6 == v4), 0)) {
         return v6 + 8;
     }
     return NULL;

@@ -10,7 +10,7 @@ int8_t sub_140612a60(struct s_140612a60_0 *a1, void *a2)
     struct s_140612a60_32 *v1;
     uint32_t v2;
 
-    if (a1->f0x197_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x197_8 != 1), 0)) {
         return 1;
     }
     v1 = *(ptr_u *)&g_1499ab078;

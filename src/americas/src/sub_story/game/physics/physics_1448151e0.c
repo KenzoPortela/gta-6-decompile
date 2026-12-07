@@ -6,12 +6,12 @@
 
 void sub_1448151e0(struct s_1448151e0_0 *a1, uint128_t a2)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_1448151e0_32 *v2;
     uint64_t v3;
 
     v1 = a1->f0x128_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (struct s_1448151e0_32 *)a1->f0x120_64;

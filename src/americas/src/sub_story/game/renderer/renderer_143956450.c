@@ -56,8 +56,8 @@ struct s_143956450_16 *sub_143956450(void *a1, uint32_t a2, uint64_t a3, uint128
         v21 = v20->f0x0_64;
         if (v21 == 0) goto continue_1439565fe;
         v22 = ((v21 >> 33) ^ v21) * 0xff51afd7ed558ccd;
-        v23 = ((v22 >> 33) ^ v22) * 0xc4ceb9fe1a85ec53;
         v24 = *(uint32_u *)a1 - 1;
+        v23 = ((v22 >> 33) ^ v22) * 0xc4ceb9fe1a85ec53;
         v25 = (uint32_t)(v23 >> 33) ^ (uint32_t)v23;
         for (;;) {
             v26 = (uint64_t)(v25 & v24) << 4;

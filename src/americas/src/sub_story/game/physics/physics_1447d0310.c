@@ -130,14 +130,14 @@ int32_t sub_1447d0310(struct s_1447d0310_0 *a1, uint32_t a2, uint32_t a3)
     L_b23:
         if ((v16 & 2) == 0) {
             v19 = (struct s_1447d0310_32 *)a1->f0xf8_64;
-            if (v19 == NULL) {
+            if (__builtin_expect(!!(v19 == NULL), 0)) {
                 v20 = u128(0x3ecccccd3ecccccd, 0x3ecccccd3ecccccd);
             } else {
                 v21 = v19->f0x34_32;
                 v20 = v_shuffle32x4(v21, v21, 0, 0, 0, 0);
             }
             QueryPerformanceCounter(&local_70);
-            if (0.25f > (float)(int64_t)(local_70 - local_78) * *(float_u *)&g_14abc3ca4) {
+            if (__builtin_expect(!!(0.25f > (float)(int64_t)(local_70 - local_78) * *(float_u *)&g_14abc3ca4), 0)) {
                 local_88 = v20;
                 if ((uint8_t)sub_1409f81b0(a1, &local_88, 0) != 0) {
                     v22 = *(uint64_u *)QueryPerformanceCounter;
@@ -180,8 +180,8 @@ L_b33:
             v30 = (uint32_t)(v28 - 1);
             v31 = v25 + (v30 << 3);
             v32 = *(ptr_u *)v31;
-            v33 = v29->f0x14_32;
             *(uint64_u *)local_98 = v29->f0x18_64;
+            v33 = v29->f0x14_32;
             *(uint32_u *)&local_98[8] = v33;
             sub_1454491d0(v32, local_98, a1);
             v34 = *(ptr_u *)v31;

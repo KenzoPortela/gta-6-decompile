@@ -11,8 +11,8 @@ void sub_142923350(uint32_t a1, uint32_t a2, uint64_t a3)
 
     v1 = *(uint32_u *)&g_1476b25c8;
     if (v1 != 32) {
-        v2 = (int64_t)v1 << 4;
         *(uint32_u *)&g_1476b25c8 = v1 + 1;
+        v2 = (int64_t)v1 << 4;
         *(uint32_u *)(g_1476b23c8 + v2) = a1;
         *(uint32_u *)(g_1476b23cc + v2) = a2;
         *(uint64_u *)(g_1476b23d0 + v2) = a3;

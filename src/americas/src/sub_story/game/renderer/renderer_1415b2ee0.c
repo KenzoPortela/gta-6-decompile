@@ -13,7 +13,7 @@ uint64_t sub_1415b2ee0(struct s_1415b2ee0_0 *a1)
 
 void sub_1415b2f00(struct s_1415b2f00_0 *a1)
 {
-    if (a1->f0x28_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x28_32 != 0), 0)) {
         a1->f0x28_32 = 4;
     }
     return;

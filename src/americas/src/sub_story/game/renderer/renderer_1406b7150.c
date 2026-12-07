@@ -18,7 +18,7 @@ int8_t sub_1406b7180(void *a1, uint32_t a2, uint32_t a3)
 
 int8_t sub_1406b71a0(void *a1, uint32_t a2)
 {
-    if (a2 > 41) {
+    if (__builtin_expect(!!(a2 > 41), 0)) {
         return 0;
     }
     return (*(uint32_u *)(a1 + ((uint64_t)(a2 >> 5) << 2) + 8) >> (a2 & 0x1f)) & 1;

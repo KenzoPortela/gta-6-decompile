@@ -30,7 +30,7 @@ uint64_t sub_1448a5940(void *a1, struct s_1448a5940_1 *a2)
             v6 = (uint64_t)(uint32_t)v5 & 0x7fffffff;
             if (v6 != 0) {
                 v7 = (struct s_1448a5940_33 *)(v6 + *(uint64_u *)(v5 < 0 ? (uint64_t)&g_149fe64f0 : (uint64_t)&g_149fe5f78));
-                if (v1 < 127) {
+                if (__builtin_expect(!!(v1 < 127), 0)) {
                     *(ptr_u *)(v3 + 40) = v7;
                     v1 = v1 + 1;
                     v8 = (uint32_t)v5;

@@ -10,7 +10,7 @@
 void sub_1416212b0(struct s_1416212b0_0 *a1)
 {
     void *v1, *v4, *v5, *v10;
-    uint16_t v2;
+    int16_t v2;
     uint64_t v3, v6, v7, v8, v9;
     struct s_1450cb0e0_0 *v11;
     struct s_1450cb0e0_0 *v12;
@@ -76,7 +76,7 @@ void *sub_1416213b0(void *a1, void *a2)
     }
     v1 = *(uint16_u *)&g_149c3b628;
     v2 = (v1 << 3) + *(uint64_u *)&g_149c3b620;
-    if (v2 != (uint64_t)a2) {
+    if (__builtin_expect(!!(v2 != (uint64_t)a2), 0)) {
         v3 = a2;
         v4 = a1;
         for (;;) {

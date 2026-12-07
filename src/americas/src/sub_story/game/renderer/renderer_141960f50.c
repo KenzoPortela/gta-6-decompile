@@ -16,7 +16,7 @@ uint64_t sub_141960f50(uint32_t a1, struct s_141960fd0_0 *a2, struct s_141960fd0
     uint128_t local_38;
 
     v1 = (struct s_1419611d0_0 *)sub_144f3aef0(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v2 = sub_141961940(a3);
         if ((uint32_t)v2 == 0) {
             v1 = (struct s_1419611d0_0 *)v2;
@@ -34,11 +34,11 @@ uint64_t sub_141960fd0(struct s_141960fd0_0 *a1)
 {
     uint8_t v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return 0;
     }
     v1 = a1->f0x30_8;
-    if (v1 == 3) {
+    if (__builtin_expect(!!(v1 == 3), 1)) {
         return sub_141961940(a1);
     }
     if (v1 == 4) {

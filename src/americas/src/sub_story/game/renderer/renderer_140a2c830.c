@@ -11,7 +11,7 @@ struct s_140a2c830_16 *sub_140a2c830(struct s_140a2c830_0 *a1)
     void *v3;
 
     v1 = a1->f0x9c_32;
-    if (*(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((v1 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 70) << 1)) != 0xffff) {
+    if (__builtin_expect(!!(*(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((v1 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 70) << 1)) != 0xffff), 0)) {
         v2 = *(ptr_u *)&g_14abbeee8;
         if (v2->f0x460_64 != 0) {
             return v2;

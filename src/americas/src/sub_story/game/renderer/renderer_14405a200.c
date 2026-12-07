@@ -11,7 +11,7 @@
 
 void *sub_14405a200(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_14405a200_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;
@@ -47,7 +47,7 @@ void sub_14405a270(void *a1)
     sub_14405a2f0(&local_20);
     v1 = local_1c;
     sub_14405a330(a1, v1, local_20);
-    if (*(uint32_u *)a1 == 0) {
+    if (__builtin_expect(!!(*(uint32_u *)a1 == 0), 0)) {
         sub_14405a330(a1, v1, 0xe4df46d5); return;
     }
     return;

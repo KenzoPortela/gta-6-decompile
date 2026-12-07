@@ -11,7 +11,7 @@ void sub_14290a2d0(uint32_t a1, void *a2)
     if (a1 <= 3) {
         v1 = a1;
         v2 = v1 + (uint64_t)g_149164c40;
-        if (*(uint8_t *)v2 == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)v2 == 0), 1)) {
             *(uint8_t *)v2 = 1;
             v3 = v1 * 112;
             v4 = *(v256_u *)a2;

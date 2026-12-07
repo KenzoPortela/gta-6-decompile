@@ -41,7 +41,7 @@ int8_t sub_1414e8d20(struct s_1414e8d20_0 *a1, uint32_t a2, void *a3)
     v14 = 0;
     while (*(uint64_u *)v13 == 0) {
         v14 = v14 + 1;
-        if (v12 == v14) {
+        if (__builtin_expect(!!(v12 == v14), 0)) {
             v14 = v12;
             break;
         }

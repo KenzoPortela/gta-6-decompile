@@ -16,7 +16,7 @@ uint64_t sub_1453ed290(struct s_1453ed290_0 *a1, struct s_1453ed290_1 *a2)
 
     v1 = a1->f0x40_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 != 0x1ffff) {
+    if (__builtin_expect(!!(v2 != 0x1ffff), 0)) {
         v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
         if (v3 == NULL) {
             v4 = 0;
@@ -30,7 +30,7 @@ uint64_t sub_1453ed290(struct s_1453ed290_0 *a1, struct s_1453ed290_1 *a2)
     }
     v7 = a2->f0x40_32;
     v8 = (uint64_t)v7 & 0x1ffff;
-    if (v8 != 0x1ffff) {
+    if (__builtin_expect(!!(v8 != 0x1ffff), 0)) {
         v9 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v7 >> 17) & 0x1f) << 3));
         if (v9 == NULL) {
             v10 = 0;

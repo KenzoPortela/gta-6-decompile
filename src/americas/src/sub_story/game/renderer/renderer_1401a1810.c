@@ -12,7 +12,7 @@ void *sub_1401a1810(uint32_t a1)
     void *v3, *v4, *v10, *v11, *v19, *v20, *v25, *v28, *v29;
     uint64_t v5, v6, v12, v13, v21, v22, v30, v31;
     struct s_1401a1810_33 *v8;
-    int32_t v9, v18;
+    uint32_t v9, v18;
     struct s_1401a1810_34 *v17;
 
     if (a1 == 0) {
@@ -20,7 +20,7 @@ void *sub_1401a1810(uint32_t a1)
     }
     v1 = *(ptr_u *)&g_14a922fc0;
     if (v1 != NULL) {
-        if (v1->f0x20_8 != 1 || v1->f0x21_8 == 1) {
+        if (__builtin_expect(!!(v1->f0x20_8 != 1 || v1->f0x21_8 == 1), 1)) {
             v2 = v1->f0x14_32;
             if (v2 == 0) goto L_1401a18ca;
             v3 = (void *)v1->f0x18_64;

@@ -58,7 +58,7 @@ void sub_14493e940(struct class_14669b3b0 *a1, uint32_t a2)
         v28, v29, v30, v31, v32, v33, v34, v36, v37, v38, v39, v42, v43, v44, v46, v47, v48, v49, v50,
         v51, v52, v53, v54, v55, v56, v62, v64, v65, v67, v68, v69, v70, v71, v72, v73, v74;
     uint64_t v7, v35, v63, v75, v76;
-    uint32_t v16, v60;
+    int32_t v16, v60;
     struct s_14493e940_45 *v18;
     struct s_14493e940_47 *v41;
     float v45;
@@ -84,7 +84,7 @@ void sub_14493e940(struct class_14669b3b0 *a1, uint32_t a2)
     uint8_t local_3c28[15144];
 
     __chkstk();
-    if (a2 == 6) {
+    if (__builtin_expect(!!(a2 == 6), 1)) {
         sub_141372fb0(((struct s_14036ec40_0 *)(a1)), 0, 0); return;
     }
     if (a2 == 1) {
@@ -153,8 +153,8 @@ void sub_14493e940(struct class_14669b3b0 *a1, uint32_t a2)
                 *(ptr_u *)local_3d58 = local_3c48;
                 *(ptr_u *)&local_3d58[8] = (void *)sub_14493f790;
                 *(ptr_u *)local_3c48 = &local_3d5d;
-                *(ptr_u *)&local_3d58[16] = (void *)sub_1408d04c0;
                 *(ptr_u *)&local_3c48[8] = &local_3d5c;
+                *(ptr_u *)&local_3d58[16] = (void *)sub_1408d04c0;
                 *(ptr_u *)&local_3d58[24] = (void *)sub_140004380;
                 sub_144f65b50(((struct s_144f65b50_0 *)(v41->f0x68_64)), ((struct s_140007b80_0 *)(local_3d58)));
                 if (local_3d5d != 1) {

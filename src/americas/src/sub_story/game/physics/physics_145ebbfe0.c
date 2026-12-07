@@ -14,7 +14,7 @@ void sub_145ebbfe0(void *a1, uint32_t a2)
         v3 = a1 + v2;
         if (*(uint16_u *)(v3 + 10) == 0) goto continue_b2;
         v4 = *(uint64_u *)v3;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             sub_144d9c130(v4);
         }
     continue_b2:

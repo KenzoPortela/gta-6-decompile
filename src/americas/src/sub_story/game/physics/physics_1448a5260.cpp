@@ -22,7 +22,7 @@ int32_t class_14668b1a0::vf1(uint128_t a2, void *a3, void *a4)
     uint64_t local_448;
 
     v1 = this->f0x90_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         local_460 = 0;
@@ -74,8 +74,8 @@ uint64_t class_14668b1a0::vf2(uint128_t a2)
 
     v1 = this->f0x90_64;
     if (v1 != 0) {
-        local_45c = 0;
         local_448 = v1;
+        local_45c = 0;
         ((struct class_14668b1b8 *)((struct class_14668b1b8 *)local_458))->ctor();
         local_45d = this->f0xd5_8 & 1;
         v2 = ((struct class_14668b1b8 *)(local_458))->sub_1448a5450(a2, &local_448, &local_45c, 0, ((uint64_t)(&local_45d)));
@@ -116,8 +116,8 @@ int32_t class_14668b1b8::sub_1448a5450(float a2, void *a3, void *a4, uint32_t a5
     v2 = (uint64_t)*(uint32_u *)a4 << 3;
     v3 = ((struct s_1448a5450_32 *)(*(ptr_u *)(((char *)(a3)) + v2)));
     v4 = a5;
-    *(ptr_u *)local_50 = &local_68;
     *(ptr_u *)local_60 = &local_68;
+    *(ptr_u *)local_50 = &local_68;
     local_68 = (uint64_t)this;
     *(uint32_u *)&local_50[8] = 0x10004;
     *(uint32_u *)&local_60[8] = 0x10005;
@@ -139,8 +139,8 @@ int32_t class_14668b1b8::sub_1448a5450(float a2, void *a3, void *a4, uint32_t a5
             v3->f0xa_16 = v3->f0xa_16 + 1;
             v10 = v3->f0x8_16;
             v11 = v3->f0x16_16;
-            if (((uint8_t)v6 & 1) == 0) {
-                if (a5 == 0 && ((uint32_t)v11 & 8) != 0) {
+            if (__builtin_expect(!!(((uint8_t)v6 & 1) == 0), 1)) {
+                if (__builtin_expect(!!(a5 == 0 && ((uint32_t)v11 & 8) != 0), 0)) {
                     local_94 = v6;
                     *(ptr_u *)local_78 = &local_68;
                     *(uint32_u *)&local_78[8] = 0x10003;
@@ -160,7 +160,7 @@ int32_t class_14668b1b8::sub_1448a5450(float a2, void *a3, void *a4, uint32_t a5
                     local_94 = v6;
                     v16 = VTCALL(v14, 3)(v3, v15, local_78, v6);
                     v6 = local_94;
-                    if ((uint8_t)v16 == 0) {
+                    if (__builtin_expect(!!((uint8_t)v16 == 0), 0)) {
                         v17 = v3->f0xa_16;
                         v3->f0xa_16 = v17 - 1;
                         if (v17 == 1) {

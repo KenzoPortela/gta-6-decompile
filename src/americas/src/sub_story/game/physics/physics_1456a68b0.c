@@ -12,7 +12,7 @@ void sub_1456a68b0(void *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5)
     v1 = a5;
     v2 = a1 + (uint64_t)a2 * 24;
     v3 = *(uint32_u *)(v2 + 328);
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         return;
     }
     v4 = *(ptr_u *)(*(uint64_u *)(v2 + 320) + ((uint64_t)(a3 % v3) << 3));

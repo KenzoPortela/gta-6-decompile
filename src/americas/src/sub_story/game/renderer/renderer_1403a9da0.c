@@ -14,7 +14,7 @@ void sub_1403a9da0(struct s_1403a9da0_0 *a1)
 
     v1 = (struct s_1403a9da0_32 *)a1->f0x0_64;
     v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
-    if (v2 == 1) {
+    if (__builtin_expect(!!(v2 == 1), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     v3 = (struct s_1403a9da0_32 *)a1->f0x0_64;
@@ -78,7 +78,7 @@ void sub_1403a9fa0(uint16_t a1, struct s_1403a9fa0_1 *a2)
 {
     uint16_t v1;
 
-    if (a1 != 0xffff) {
+    if (__builtin_expect(!!(a1 != 0xffff), 0)) {
         v1 = atomic_add16((uint64_t)&a2->f0x22_16, 0xffff);
     }
     return;

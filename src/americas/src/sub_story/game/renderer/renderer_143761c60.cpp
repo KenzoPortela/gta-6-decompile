@@ -34,7 +34,7 @@ struct class_14659e650 *class_146505680__vf4(void)
 
 void sub_143761cd0(uint64_t a1, struct class_1465056e0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1465056e0 *)(a2))->ctor(); return;
     }
     return;
@@ -76,7 +76,7 @@ struct class_1465056e0 *class_1465056e0::deleting_dtor(uint32_t a2)
 
 void sub_143761d80(uint64_t a1, struct class_1465056b0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1465056b0 *)(a2))->ctor(); return;
     }
     return;

@@ -34,7 +34,7 @@ void sub_1440594e0(struct s_1440594e0_0 *a1, float a2, void *a3)
                     if (v7 == 1) goto L_b11;
                     v5 = *(uint128_t *)(v9 - 16);
                     v11 = *(uint128_t *)v9;
-                    if (!(as_f32((uint32_t)v5) > a2)) {
+                    if (__builtin_expect(!!(!(as_f32((uint32_t)v5) > a2)), 0)) {
                         v7 = v10;
                         v8 = as_f32((uint32_t)v5);
                         v9 = v9 + 32;
@@ -58,7 +58,7 @@ L_b11:
     v14 = a1->f0x70_16;
     if (v14 == 0) {
         v15 = (void *)a1->f0x80_64;
-        if (v15 == NULL) {
+        if (__builtin_expect(!!(v15 == NULL), 1)) {
             v16 = 0;
         } else {
             v16 = *(uint128_t *)v15;
@@ -78,7 +78,7 @@ L_b11:
             v22 = v17 + 80;
             for (;;) {
                 v23 = v20 - 1;
-                if (v20 == 1) {
+                if (__builtin_expect(!!(v20 == 1), 0)) {
                     *(uint128_t *)(a3 + 32) = v16;
                     return;
                 }

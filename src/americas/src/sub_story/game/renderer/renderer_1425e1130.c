@@ -15,7 +15,7 @@ float sub_1425e1150(uint128_t a1)
     float v1, v2, v3;
 
     v1 = as_f32((uint32_t)a1) + as_f32((uint32_t)a1);
-    if (1.0f > v1) {
+    if (__builtin_expect(!!(1.0f > v1), 0)) {
         v2 = v1 * v1;
     } else {
         v3 = v1 + -2.0f;

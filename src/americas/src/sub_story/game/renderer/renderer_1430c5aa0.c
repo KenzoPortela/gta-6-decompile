@@ -129,7 +129,7 @@ void sub_1430c5bf0(uint64_t a1, struct s_1430c5bf0_1 *a2)
     uint32_t v7, v8;
 
     v1 = a2->f0xa_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)a2->f0x0_64;
@@ -140,7 +140,7 @@ void sub_1430c5bf0(uint64_t a1, struct s_1430c5bf0_1 *a2)
         if (v5 == NULL) goto continue_b4;
         v6 = (struct s_1430c5bf0_33 *)v5->f0x18_64;
         v7 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
-        if (v7 == 1) {
+        if (__builtin_expect(!!(v7 == 1), 0)) {
             VCALL(v5, 0)(v5, 1);
         }
         if (v6 == NULL) goto continue_b4;

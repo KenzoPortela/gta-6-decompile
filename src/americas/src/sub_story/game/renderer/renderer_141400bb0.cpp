@@ -13,7 +13,7 @@ int8_t class_1466fe170::vf7(struct s_141400bb0_1 *a2)
         return 0;
     }
     v1 = this->f0x18_64;
-    if (v1 == a2->f0x18_64 && this->f0x20_8 == a2->f0x20_8) {
+    if (__builtin_expect(!!(v1 == a2->f0x18_64 && this->f0x20_8 == a2->f0x20_8), 0)) {
         v2 = this->f0x10_32;
         if (v2 != 0) {
             v3 = a2->f0x10_32;

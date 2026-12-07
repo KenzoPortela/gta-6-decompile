@@ -10,7 +10,7 @@ int32_t sub_1455bb6a0(uint16_t a1)
 
     v1 = *(uint16_u *)&g_14840647c;
     v2 = a1 + (uint32_t)v1;
-    if (v2 > 0x8000) {
+    if (__builtin_expect(!!(v2 > 0x8000), 0)) {
         return 0xffff;
     }
     *(uint16_u *)&g_14840647c = v2;

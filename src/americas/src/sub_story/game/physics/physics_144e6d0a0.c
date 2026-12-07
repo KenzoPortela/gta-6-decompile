@@ -28,7 +28,7 @@ void sub_144e6d0a0(void *a1, uint16_t a2, uint64_t a3, uint32_t a4, uint64_t a5)
     *(uint64_u *)local_30 = v8;
     *(uint32_u *)&local_30[8] = v3 & 0xfffffff0;
     v9 = *(ptr_u *)(v4 - 0xae88);
-    if (v7->f0x18_8 != 0) {
+    if (__builtin_expect(!!(v7->f0x18_8 != 0), 0)) {
         VCALL(v7, 17)(v7, local_30, v9);
     } else {
         v9->f0x0_64 = v8 + 0x10000000000000;

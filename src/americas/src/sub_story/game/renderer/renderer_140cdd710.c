@@ -28,7 +28,7 @@ void sub_140cdd720(float a1)
         v4 = 0;
         do {
             v5 = (void *)(*(uint64_u *)&g_1490959c0 + v3);
-            if ((uint8_t)sub_14390e260(*(uint32_u *)(v5 + 40)) == 0) {
+            if (__builtin_expect(!!((uint8_t)sub_14390e260(*(uint32_u *)(v5 + 40)) == 0), 1)) {
                 if ((uint8_t)sub_142064eb0(*(uint64_u *)(v5 + 8)) != 0) goto continue_b5;
             }
             local_68 = v2;
@@ -67,8 +67,8 @@ void sub_140cdd720(float a1)
         *(uint32_u *)&g_1490959c8 = 0;
         return;
     }
-    v12 = *(uint32_u *)&g_1490959dc;
     v13 = *(ptr_u *)&g_1490959c0;
+    v12 = *(uint32_u *)&g_1490959dc;
     v14 = 0;
     v15 = 0;
     v16 = v11;
@@ -82,8 +82,8 @@ void sub_140cdd720(float a1)
             if (v19 != v20) {
                 sub_1450bc1b0(v20, *(uint64_u *)(v19 + 8));
                 v13 = *(ptr_u *)&g_1490959c0;
-                v16 = *(uint32_u *)&g_1490959c8;
                 v12 = *(uint32_u *)&g_1490959dc;
+                v16 = *(uint32_u *)&g_1490959c8;
             }
             *(uint16_u *)(v20 + 80) = *(uint16_u *)(v19 + 80);
             v21 = *(v256_u *)(v19 + 16);

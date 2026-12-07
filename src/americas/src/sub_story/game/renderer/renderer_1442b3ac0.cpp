@@ -244,7 +244,7 @@ uint64_t class_1465cfa70::vf4()
 
     v1 = (struct s_1416fbcb0_0 *)sub_1416fb980(((struct class_1465cf8b0 *)(this)));
     v2 = (struct s_1442b3e60_32 *)this->f0x10_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v1 = (struct s_1416fbcb0_0 *)VCALL(v2, 0)(v2, 0x299c2d7b);
@@ -294,7 +294,7 @@ uint64_t class_1465cfa70::vf4()
     if (v17 == 0) {
         return sub_143653ab0(((struct s_143653ab0_0 *)(v2)), ((char *)((void *)this)) + 232, v2);
     }
-    if (v16->f0x58_32 == 0) {
+    if (__builtin_expect(!!(v16->f0x58_32 == 0), 1)) {
         return sub_143653ab0(((struct s_143653ab0_0 *)(v2)), ((char *)((void *)this)) + 232, v2);
     }
     v18 = (struct s_1442b3e60_37 *)sub_140504440(((void *)(this->f0x30_64)), this->f0x38_32, v17);
@@ -321,7 +321,7 @@ uint64_t class_1465cfa70::vf4()
         if (*(uint64_u *)(((char *)(v25)) + v27) == 0) goto continue_b23;
         v28 = this->f0xf0_16;
         v29 = (void *)this->f0xe8_64;
-        if (v28 != this->f0xf2_16) {
+        if (__builtin_expect(!!(v28 != this->f0xf2_16), 0)) {
             v30 = v28;
         } else {
             v31 = (uint64_t)v28 << 3;

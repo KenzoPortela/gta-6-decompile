@@ -39,7 +39,7 @@ void sub_143ae6090(void *a1)
         return;
     }
     v6 = v5 + v3 * v2->f0x8_32;
-    if ((uint8_t)sub_144e9b250(v6) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e9b250(v6) != 0), 0)) {
         return;
     }
     v7 = *(uint32_u *)(v6 + 156);
@@ -63,7 +63,7 @@ void *sub_143ae6170(struct s_143ae6170_0 *a1)
 {
     uint32_t v1, v3;
     uint64_t v2, v6, v7;
-    uint8_t v4;
+    int8_t v4;
     uint16_t v5;
     void *v8;
 

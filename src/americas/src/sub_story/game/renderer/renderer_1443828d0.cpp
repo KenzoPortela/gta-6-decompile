@@ -30,7 +30,7 @@ uint64_t class_1465e6290::vf2(struct s_140007b80_0 *a2)
     v8 = this->f0x40_64;
     v9 = a2->f0x0_64;
     v10 = a2->f0x8_64;
-    if (v9 == 0) {
+    if (__builtin_expect(!!(v9 == 0), 0)) {
         return ((fn_t)v10)(7, v8);
     }
     return ((fn_t)v10)(v9, 7, v8);

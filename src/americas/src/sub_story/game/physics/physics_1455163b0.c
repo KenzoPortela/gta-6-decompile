@@ -72,7 +72,7 @@ void sub_1455163b0(void)
     }
     v23 = 17;
     do {
-        if (*(uint8_t *)(g_149e50960 + v23) == 1) {
+        if (__builtin_expect(!!(*(uint8_t *)(g_149e50960 + v23) == 1), 0)) {
             v24 = *(uint32_u *)(g_149e5094f + v23);
             v25 = (uint64_t)v24 & 0x1ffff;
             if (v25 != 0x1ffff) {

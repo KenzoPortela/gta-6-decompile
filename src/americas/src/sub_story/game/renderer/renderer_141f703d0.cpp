@@ -8,7 +8,7 @@ uint64_t class_1461dccc0::vf1(int32_t a2, uint64_t a3, uint32_t a4)
     if (a2 < 0) {
         return 0;
     }
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         return 2;
     }
     if (a4 == 1) {

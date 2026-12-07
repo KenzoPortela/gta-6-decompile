@@ -11,7 +11,7 @@ int8_t sub_1432efbf0(void *a1, uint16_t a2)
 
     if (a2 != 0) {
         v1 = *(ptr_u *)a1;
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             v2 = (struct s_1432efbf0_33 *)v1->f0x30_64;
             if (v2 != NULL) {
                 v3 = (struct s_1432efbf0_34 *)v2->f0x10_64;

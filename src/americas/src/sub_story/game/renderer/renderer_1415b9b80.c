@@ -17,7 +17,7 @@ int32_t sub_1415b9ba0(void *a1, uint16_t a2)
     uint64_t v1, v2, v3, v5;
     uint32_t v4;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 1)) {
         v1 = sub_140792680(4);
         v2 = (uint32_t)a2 << 4;
         v3 = 0;

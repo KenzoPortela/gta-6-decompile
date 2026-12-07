@@ -82,7 +82,7 @@ void sub_1415cb330(int32_t a1)
 {
     struct s_1409519a0_0 *v1;
 
-    if (((a1 > 4) | (a1 == -1)) == 0) {
+    if (__builtin_expect(!!(((a1 > 4) | (a1 == -1)) == 0), 0)) {
         v1 = (struct s_1409519a0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144da31b0)((void *)&g_149ce21f0 + ((int64_t)a1 << 3), 8);
         if (v1 != NULL) {
             sub_1409519a0(v1, 1, 0x7585d45d); return;

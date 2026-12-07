@@ -30,14 +30,14 @@ int32_t sub_1451d2460(uint64_t a1, uint64_t a2, struct s_1451d2460_2 *a3, uint64
 
     v1 = a5;
     v2 = (void *)a3->f0x20_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 1)) {
         v3 = (int64_t)(((uint64_t)a3->f0x28_32 << 3) - 8) >> 3;
         v4 = (uint32_t)(a4 >> 12) & 0x3fffff;
         v5 = v3;
         while (v5 >= 1) {
             v3 = v3 >> 1;
             v6 = v2 + (v3 << 3) + 8;
-            if (((uint32_t)(*(uint64_u *)v6 >> 30) & 0x3fffff) <= v4) {
+            if (__builtin_expect(!!(((uint32_t)(*(uint64_u *)v6 >> 30) & 0x3fffff) <= v4), 0)) {
                 v3 = ~v3 + v5;
                 v2 = v6;
             }
@@ -47,7 +47,7 @@ int32_t sub_1451d2460(uint64_t a1, uint64_t a2, struct s_1451d2460_2 *a3, uint64
         v8 = 0;
         v9 = v1;
         for (;;) {
-            if (v1 == v7) {
+            if (__builtin_expect(!!(v1 == v7), 1)) {
                 return v8;
             }
             v10 = v2;

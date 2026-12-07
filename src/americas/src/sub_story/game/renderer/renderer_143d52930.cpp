@@ -18,7 +18,7 @@ void sub_143d52930(struct s_143d52930_0 *a1, float a2)
 
     v1 = a1->f0x460_f32;
     v2 = f32_unordered(v1, a2);
-    if (f32_lessgreater(v1, a2) || v2) {
+    if (__builtin_expect(!!(f32_lessgreater(v1, a2) || v2), 0)) {
         a1->f0x460_f32 = a2;
         return;
     }
@@ -30,7 +30,7 @@ __regs_t sub_143d52950(struct s_143d52950_0 *a1, uint128_t a2)
     uint128_t xmm0;
     uint64_t v1;
     struct s_143d52950_33 *v2;
-    uint8_t v3;
+    int8_t v3;
     struct s_143d52950_35 *v4;
     uint128_t v5;
     float v6;
@@ -38,13 +38,13 @@ __regs_t sub_143d52950(struct s_143d52950_0 *a1, uint128_t a2)
     v1 = a1->f0x8_64 & 0xfffffffffffffff0;
     v2 = (struct s_143d52950_33 *)sub_145056860(*(uint32_u *)(v1 + 156));
     v3 = *(uint8_t *)(v1 + 250);
-    if (v3 > 14 || !(((uint32_t)0x718d >> ((uint32_t)v3 & 0x1f)) & 1)) {
+    if (__builtin_expect(!!(v3 > 14 || !(((uint32_t)0x718d >> ((uint32_t)v3 & 0x1f)) & 1)), 0)) {
         return __regs(  (uint64_t)v2,   xmm0);
     }
-    if (((v2 == NULL) | (v3 > 11)) != 0) {
+    if (__builtin_expect(!!(((v2 == NULL) | (v3 > 11)) != 0), 0)) {
         return __regs(  (uint64_t)v2,   xmm0);
     }
-    if (*(int32_u *)&g_1492e3428 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1492e3428 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_1492e3428);
         if (*(uint32_u *)&g_1492e3428 == -1) {
             ((struct class_146559520 *)((struct class_146559520 *)&g_1492e3330))->ctor();

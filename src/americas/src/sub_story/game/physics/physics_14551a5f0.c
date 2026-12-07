@@ -10,11 +10,11 @@ void sub_14551a5f0(struct s_14551a5f0_0 *a1, void *a2, void *a3)
         v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70,
         v71, v72, v73, v74, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84, v85, v86, v87, v88, v89,
         v90, v91, v92, v93, v94, v95, v96, v97;
-    int32_t v3;
+    uint32_t v3;
     uint64_t v5, v9, v13, v19;
     bool v6;
     void *v15, *v18, *v20;
-    uint32_t v17, v21, v23, v30;
+    int32_t v17, v21, v23, v30;
 
     v1 = a1->f0x2c_32;
     v2 = v_shuffle32x4(v1, v1, 0, 0, 0, 0);
@@ -65,7 +65,7 @@ void sub_14551a5f0(struct s_14551a5f0_0 *a1, void *a2, void *a3)
             }
             v15 = (void *)a1 + 32;
             v16 = *(uint128_t *)v15;
-            if (!v6 && a1->f0x10_8 == 5) {
+            if (__builtin_expect(!!(!v6 && a1->f0x10_8 == 5), 0)) {
                 v17 = a1->f0xd4_32;
                 if ((int32_t)v17 >= 1) {
                     v18 = (void *)a1->f0x88_64;

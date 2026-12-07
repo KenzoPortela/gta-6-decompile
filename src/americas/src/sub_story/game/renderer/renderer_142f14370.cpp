@@ -53,7 +53,7 @@ struct s_140196350_32 *class_14639e980::sub_142f143f0(struct s_140196350_32 *a2)
     uint32_t v2, v4;
 
     v1 = this->f0x18_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = *(uint32_u *)(this->f0x10_64 + ((uint64_t)((uint32_t)v1 - 1) << 2));
         a2->f0x4_32 = 1;
         a2->f0x0_32 = v2;
@@ -100,7 +100,7 @@ struct class_14639e980 *class_14639e980::ctor(struct class_14639e980 *a2)
     this->f0x20_64 = 0;
     this->f0x28_32 = 0;
     v7 = a2->f0x28_16;
-    if (v7 == 0) {
+    if (__builtin_expect(!!(v7 == 0), 1)) {
         return this;
     }
     this->f0x28_16 = v7;

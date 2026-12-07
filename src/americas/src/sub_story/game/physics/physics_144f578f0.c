@@ -18,7 +18,7 @@ int32_t sub_144f578f0(struct s_144f578f0_0 *a1, uint32_t a2, void *a3, void *a4,
     } else {
         v2 = (rax & 0xffffffffffffff00) | (uint8_t)(a2 < 256);
     }
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 1)) {
         v3 = a1->f0x8_16;
         if (v3 <= a2) {
             v2 = v3;

@@ -9,7 +9,7 @@ int8_t class_1466a1b60::vf3(uint32_t a2)
     struct s_14494e3b0_32 *v2;
 
     v1 = 1;
-    if (a2 == 3) {
+    if (__builtin_expect(!!(a2 == 3), 0)) {
         if (this->f0x28_8 == 0) {
             v2 = (struct s_14494e3b0_32 *)this->f0x8_64;
             if (v2->f0x18_32 != 0) {

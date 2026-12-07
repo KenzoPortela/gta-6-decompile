@@ -46,7 +46,7 @@ void sub_1455b8420(void *a1, struct s_1455b8420_1 *a2, struct s_1455b8420_2 *a3,
     v32 = insert128(v24, as_u32(v31), 0, 32);
     v33 = *(uint128_t *)a2;
     v34 = as_f32((uint32_t)v_shuffle32x4(v28, v28, 1, 1, 3, 3));
-    if (!(as_f32((uint32_t)v28) > v34) || !(as_f32((uint32_t)v28) > v26)) {
+    if (__builtin_expect(!!(!(as_f32((uint32_t)v28) > v34) || !(as_f32((uint32_t)v28) > v26)), 0)) {
         v35 = v_shuffle32x4(v12, v12, 1, 1, 3, 3);
         if (!(v34 > v26)) {
             v36 = v_shuffle32x4(v19, v19, 0, 1, 4, 4);

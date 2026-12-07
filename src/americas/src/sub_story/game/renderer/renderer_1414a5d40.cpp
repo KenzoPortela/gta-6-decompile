@@ -13,7 +13,7 @@ int32_t class_1465f9580::vf6(void *a2)
     struct s_1414a5d40_35 *v6;
 
     v1 = this->f0x188_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = v1;
     } else if (sub_145181df0(this->f0x7c_16) == 0) {
         v2 = 0xffffffff;

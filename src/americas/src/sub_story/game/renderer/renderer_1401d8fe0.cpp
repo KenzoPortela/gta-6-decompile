@@ -27,7 +27,7 @@ uint64_t class_1465e7310::vf17(void *a2, void *a3)
     v1 = (void *)this->f0x18_64;
     v2 = VCALL(v1, 27)(v1);
     v3 = (void *)this->f0x20_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         return VCALL(v3, 27)(v3, a2, a3);
     }
     return v2;
@@ -153,7 +153,7 @@ uint64_t class_1465e7430::vf13(void *a2, void *a3)
     v2 = (void *)this->f0x20_64;
     v3 = VCALL(v2, 27)(v2, a2, a3);
     v4 = (void *)this->f0x28_64;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         return VCALL(v4, 27)(v4, a2, a3);
     }
     return v3;

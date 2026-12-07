@@ -10,7 +10,7 @@ int16_t sub_1455d1e20(struct s_1455d1e20_0 *a1, uint32_t a2)
     uint64_t v4, v5;
     uint16_t v7, v8;
 
-    if (a1->f0x10_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x10_32 == 0), 0)) {
         v1 = (void *)a1->f0x28_64;
         v2 = a1->f0x24_32;
         if (v2 == 0) {

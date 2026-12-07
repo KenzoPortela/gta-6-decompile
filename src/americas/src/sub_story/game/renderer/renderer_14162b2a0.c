@@ -28,7 +28,7 @@ int8_t sub_14162b2a0(struct s_14162b2a0_0 *a1)
     ((fn_t)*(uint64_u *)v1)(a1->f0x58_32);
     v3 = (struct s_14162b2a0_32 *)a1->f0x60_64;
     v4 = atomic_add32((uint64_t)v3, 0xffffffff);
-    if (v4 == 0x80000001) {
+    if (__builtin_expect(!!(v4 == 0x80000001), 0)) {
         SetEvent(v3->f0x8_64);
     }
     if (!v2) {
@@ -77,7 +77,7 @@ void sub_14162b370(void)
     v6 = *(uint8_t *)&g_1499fed20;
     v7 = (uint32_t)v6 << 8;
     v8 = sub_144f97130(v7 + 8);
-    if (v8 == 0) {
+    if (__builtin_expect(!!(v8 == 0), 0)) {
         v9 = NULL;
     } else {
         *(uint64_u *)v8 = (uint32_t)v6 << 4;
@@ -155,7 +155,7 @@ void sub_14162b540(struct s_14162b540_0 *a1)
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x0_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 * 272;
         v4 = 0;
         do {
@@ -228,7 +228,7 @@ void sub_14162b540(struct s_14162b540_0 *a1)
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x8_64 = 0;

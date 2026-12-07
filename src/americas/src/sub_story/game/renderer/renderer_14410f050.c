@@ -18,7 +18,7 @@ uint64_t sub_14410f060(struct s_14410f060_0 *a1)
 
 uint64_t sub_14410f070(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_14410f070_32 *v2;
     uint64_t v3;
     void *v4;

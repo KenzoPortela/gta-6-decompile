@@ -22,7 +22,7 @@ void *sub_143345820(uint64_t a1)
     v7 = (void *)(v5 + (v6 << 4));
     v8 = *(uint64_u *)v7;
     v9 = v8 != 0;
-    if (((v8 == a1) | (v8 == 0)) == 0) {
+    if (__builtin_expect(!!(((v8 == a1) | (v8 == 0)) == 0), 0)) {
         v10 = (void *)(v5 + 16);
         do {
             v6 = (uint32_t)(((v6 << 4) + (uint64_t)v10 - v5) >> 4) & v2;
@@ -30,7 +30,7 @@ void *sub_143345820(uint64_t a1)
             v7 = (void *)(v5 + v11);
             v12 = *(uint64_u *)v7;
             v9 = v12 != 0;
-            if (v12 == 0) {
+            if (__builtin_expect(!!(v12 == 0), 0)) {
                 if (v9 != 0) {
                     return v7;
                 }
@@ -38,7 +38,7 @@ void *sub_143345820(uint64_t a1)
             }
         } while (v12 != a1);
     }
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         return v7;
     }
     return NULL;

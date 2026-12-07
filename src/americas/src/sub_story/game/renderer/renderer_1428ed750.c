@@ -33,7 +33,7 @@ void sub_1428ed750(void *a1, uint32_t a2, uint32_t a3, uint64_t a4, uint64_t a5,
     *(uint8_t *)&local_58[36] = 1;
     sub_141d715a0(a1 + 216, 1, a2, a3, a4, local_58, 32);
     v3 = a1 + 128;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         sub_145786330(v3);
     } else {
         v4 = *(v256_u *)v2;
@@ -135,7 +135,7 @@ void sub_1428ed990(struct s_1428ed990_0 *a1, void *a2, struct s_1428ed990_2 *a3,
 {
     struct s_1428ed990_32 *v1;
     uint64_t v2, v18, v19;
-    uint32_t v3, v4, v5;
+    int32_t v3, v4, v5;
     float v6, v7, v14, v16;
     uint128_t v8, v9, v10, v11, v12, v13, v15, v17, v20;
 
@@ -207,9 +207,9 @@ void sub_1428edb90(struct s_1428edb90_0 *a1, struct s_1428edb90_1 *a2)
     sub_1428edb50(a1);
     v1 = (void *)a2 + 32;
     v2 = *(v256_u *)v1;
-    *(v256_u *)a1 = *(v256_u *)a2;
     v3 = a2->f0x40_64;
     v4 = a1->f0x0_64;
+    *(v256_u *)a1 = *(v256_u *)a2;
     *(v256_u *)((void *)a1 + 32) = v2;
     a1->f0x40_64 = v3;
     a1->f0x190_64 = v4;

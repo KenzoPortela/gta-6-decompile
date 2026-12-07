@@ -16,9 +16,9 @@ uint64_t sub_14202d970(struct s_14202d970_0 *a1, uint64_t a2, uint64_t a3)
     v2 = a1->f0x0_64;
     v3 = a1->f0x8_64;
     v4 = v1->f0x8_64;
-    if (v2 == 0) {
-        *(uint16_u *)&local_10[4] = v1->f0x16_16;
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         *(uint32_u *)local_10 = v1->f0x12_32;
+        *(uint16_u *)&local_10[4] = v1->f0x16_16;
         ((fn_t)v3)(v4, local_10, 5, 0);
     } else {
         *(uint16_u *)&local_10[4] = v1->f0x16_16;
@@ -27,9 +27,9 @@ uint64_t sub_14202d970(struct s_14202d970_0 *a1, uint64_t a2, uint64_t a3)
     v5 = *(uint64_u *)&g_14876f790;
     v6 = a1->f0x0_64;
     v7 = a1->f0x8_64;
-    if (v6 == 0) {
-        *(uint32_u *)local_10 = 0xffffffff;
+    if (__builtin_expect(!!(v6 == 0), 0)) {
         *(uint16_u *)&local_10[4] = 0xffff;
+        *(uint32_u *)local_10 = 0xffffffff;
         v8 = ((fn_t)v7)(v5, local_10, 3, 0);
     } else {
         *(uint32_u *)local_10 = 0xffffffff;

@@ -42,7 +42,7 @@ struct class_146409f00 *class_146409f00::ctor(struct s_1404e9720_34 *a2, struct 
     this->f0x410_32 = a3->f0x38_32;
     this->f0x414_32 = 0;
     this->f0x418_32 = a3->f0x34_32;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
@@ -53,8 +53,8 @@ struct class_146409f00 *class_146409f00::ctor(struct s_1404e9720_34 *a2, struct 
     this->f0x430_64 = 0;
     this->f0x438_32 = 0;
     *(uint128_t *)(((char *)((void *)this)) + 1088) = 0;
-    this->f0x428_64 = (uint64_t)&g_1466dff70;
     this->f0x450_64 = a3->f0x8_64;
+    this->f0x428_64 = (uint64_t)&g_1466dff70;
     this->f0x458_32 = 0;
     this->f0x45c_32 = a3->f0x10_32;
     this->f0x460_32 = 0;
@@ -141,8 +141,8 @@ struct class_146477500 *class_146477500::ctor()
     this->f0x8_32 = 0;
     this->vt = ((struct class_146477500_vtbl *)((void *)&g_146477500));
     this->f0x10_64 = 0x3e19999a40200000;
-    this->f0x18_64 = 0x101000040a00000;
     this->f0x20_32 = 0;
+    this->f0x18_64 = 0x101000040a00000;
     return this;
 }
 

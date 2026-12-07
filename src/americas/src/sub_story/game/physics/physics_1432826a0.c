@@ -12,8 +12,8 @@ int32_t sub_1432826a0(struct s_1432826a0_0 *a1, struct s_1432826a0_1 *a2)
     if (v1 != a2->f0xc_8) {
         v2 = -(uint32_t)v1;
     } else {
-        v3 = a1->f0x0_32;
         v4 = a2->f0x0_32;
+        v3 = a1->f0x0_32;
         v5 = (v3 & 6) - 2 < 4;
         if (((v4 & 6) - 6 < 0xfffffffc) ^ v5) {
             v6 = v3 & 0x80;

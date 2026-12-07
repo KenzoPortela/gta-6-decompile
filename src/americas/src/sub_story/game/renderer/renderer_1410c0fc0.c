@@ -21,8 +21,8 @@ int32_t sub_1410c0fd0(struct s_1410c0fd0_0 *a1)
     v2 = a1->f0xac_32;
     v3 = a1->f0x1028_32;
     v4 = a1->f0xb0_32;
-    v5 = a1->f0x12c_32;
     v6 = v2 < v1 ? v2 : v1;
+    v5 = a1->f0x12c_32;
     v7 = v4 > v3 ? v4 : v3;
     v8 = a1->f0x130_32;
     v9 = v5 < v6 ? v5 : v6;

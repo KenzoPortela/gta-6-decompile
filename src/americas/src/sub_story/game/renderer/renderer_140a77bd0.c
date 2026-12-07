@@ -19,7 +19,7 @@ int32_t sub_140a77bd0(struct s_140a77bd0_0 *a1, struct s_140a77bd0_1 *a2)
     uint32_t v2, v3, v4, v8, v11;
     struct s_140a77bd0_32 *v5;
     struct s_140a77bd0_33 *v6;
-    int8_t v7;
+    uint8_t v7;
     void *v9, *v13;
     struct s_140a77dd0_0 *v10;
     struct s_140a77dd0_0 *v14;
@@ -37,7 +37,7 @@ int32_t sub_140a77bd0(struct s_140a77bd0_0 *a1, struct s_140a77bd0_1 *a2)
     if ((uint8_t)v1 == 0) {
         return v2;
     }
-    if ((uint8_t)sub_140a77e60(a1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140a77e60(a1) == 0), 0)) {
         return 0;
     }
     if ((uint8_t)sub_140a77e60(a2) == 0) {
@@ -54,7 +54,7 @@ int32_t sub_140a77bd0(struct s_140a77bd0_0 *a1, struct s_140a77bd0_1 *a2)
     if (a1->f0xeb_8 != 0) {
         return 0;
     }
-    if (a2->f0xeb_8 != 0) {
+    if (__builtin_expect(!!(a2->f0xeb_8 != 0), 0)) {
         return v2;
     }
     v5 = (struct s_140a77bd0_32 *)sub_1408815c0(v3);
@@ -100,14 +100,14 @@ int32_t sub_140a77bd0(struct s_140a77bd0_0 *a1, struct s_140a77bd0_1 *a2)
                 if (((uint8_t)v2 & (uint8_t)v12) != 0) goto L_b21;
             }
         }
-        if (((uint8_t)v12 | (uint8_t)v2) != 0) {
+        if (__builtin_expect(!!(((uint8_t)v12 | (uint8_t)v2) != 0), 1)) {
             return v2;
         }
     }
 L_b21:
     v15 = local_68;
-    v16 = *(uint128_t *)a1;
     local_48 = *(uint128_t *)a2;
+    v16 = *(uint128_t *)a1;
     local_38 = v16;
     local_58 = v15;
     v2 = (uint32_t)sub_140a77ee0(&local_38, &local_48, &local_58);
@@ -135,7 +135,7 @@ int32_t sub_140a77d80(uint32_t a1)
 
 int8_t sub_140a77dd0(struct s_140a77dd0_0 *a1)
 {
-    if ((uint8_t)sub_140a77e00(a1->f0x30_8, a1->f0x9c_32) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140a77e00(a1->f0x30_8, a1->f0x9c_32) != 0), 0)) {
         return 1;
     }
     return sub_140a77e10(a1);
@@ -184,7 +184,7 @@ int8_t sub_140a77e60(void *a1)
     v1 = *(uint32_u *)&g_14ab4344c;
     v2 = a1 + 68;
     sub_145213ee0(v2, local_30);
-    if (*(uint32_u *)local_30 - 1 > 0xfffffffc) {
+    if (__builtin_expect(!!(*(uint32_u *)local_30 - 1 > 0xfffffffc), 0)) {
         v3 = 0;
     } else {
         *(uint64_u *)local_30 = v1 | 0xffffffff00000000;

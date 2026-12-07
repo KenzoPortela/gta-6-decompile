@@ -12,11 +12,11 @@ int8_t sub_140dd7e00(struct s_140dd7e00_0 *a1)
     uint64_t v3, v4;
 
     v1 = (struct s_140dd7e00_32 *)sub_140dd7e40();
-    if (v1 == NULL || (v1->f0x81_8 & 1) == 0) {
+    if (__builtin_expect(!!(v1 == NULL || (v1->f0x81_8 & 1) == 0), 1)) {
         v2 = 0;
     } else {
         v3 = v1->f0x50_64;
-        if (a1 == NULL) {
+        if (__builtin_expect(!!(a1 == NULL), 0)) {
             v4 = 0;
         } else {
             v4 = a1->f0x60_64;
@@ -57,7 +57,7 @@ int8_t sub_140dd7e60(void)
             v10 = (uint16_t)v8;
             do {
                 v11 = ctz32(v10);
-                if (*(uint32_u *)(v9 + (v11 << 4)) == 0xcd7c3697) {
+                if (__builtin_expect(!!(*(uint32_u *)(v9 + (v11 << 4)) == 0xcd7c3697), 0)) {
                     return (v11 | (v5 << 4)) != -1;
                 }
                 v12 = (v10 - 1) & v10;

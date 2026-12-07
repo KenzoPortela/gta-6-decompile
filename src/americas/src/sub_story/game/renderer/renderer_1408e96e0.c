@@ -83,11 +83,11 @@ int16_t sub_1408e97e0(struct s_1408e97e0_0 *a1, struct s_1408e97e0_1 *a2)
 {
     uint64_t v1, v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v1 = sub_1451f9a70(a1->f0x50_64);
-        if (((a2 != NULL) & (uint8_t)v1) == 1) {
+        if (__builtin_expect(!!(((a2 != NULL) & (uint8_t)v1) == 1), 0)) {
             v2 = sub_1408e9830((a2->f0xb4_32 >> 1) & 0x1f);
             v1 = (v2 & 0xffffffffffff0000) | 12;
             if ((uint8_t)v2 != 0) {

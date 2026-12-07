@@ -52,7 +52,7 @@ void sub_142925190(void)
 
 uint64_t sub_142925210(void *a1, uint32_t a2)
 {
-    uint32_t v1, v4;
+    int32_t v1, v4;
     uint8_t v2;
     struct s_142925210_32 *v3;
     uint64_t v5, v6, v10, v15;
@@ -109,12 +109,12 @@ void *sub_1429252f0(struct s_1453ce250_0 *a1, uint32_t a2)
     uint64_t rbp;
     void *v1, *v3;
     uint32_t v2;
-    uint64_t v4, v5, v6;
+    int64_t v4, v5, v6;
     uint8_t local_1548[16];
     uint8_t local_1538[5376];
 
     __chkstk();
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return NULL;
     }
     *(ptr_u *)&local_1548[8] = local_1538;
@@ -145,7 +145,7 @@ void *sub_1429252f0(struct s_1453ce250_0 *a1, uint32_t a2)
         } while (v4 != v6);
     }
     *(uint32_u *)&local_1548[4] = 0;
-    if ((void *)local_1538 != v1 && v1 != NULL) {
+    if (__builtin_expect(!!((void *)local_1538 != v1 && v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     if ((uint8_t)rbp == 0) {
@@ -180,7 +180,7 @@ void sub_142925410(void *a1, uint128_t a2)
         v120, v121, v122, v123, v124, v125, v126, v127, v128;
     uint64_t v29, v54, v64, v65, v93, v118;
 
-    if (as_f32((uint32_t)a2) > *(float_u *)&g_1476b4a50) {
+    if (__builtin_expect(!!(as_f32((uint32_t)a2) > *(float_u *)&g_1476b4a50), 1)) {
         return;
     }
     v1 = *(uint32_u *)&g_1476b4b58;
@@ -188,10 +188,10 @@ void sub_142925410(void *a1, uint128_t a2)
         if (!(*(float_u *)&g_1476b4a54 > as_f32((uint32_t)a2))) {
             return;
         }
-        v2 = *(float_u *)g_1476b4b60;
         v3 = *(float_u *)&g_1476b4b64;
-        v4 = *(float_u *)&g_1476b4b68;
+        v2 = *(float_u *)g_1476b4b60;
         v5 = *(float_u *)&g_1476b4b6c;
+        v4 = *(float_u *)&g_1476b4b68;
         v6 = f32_max_x86(v3, v2);
         v7 = f32_max_x86(v4, v6);
         v8 = *(float_u *)&g_1476b4b70;
@@ -256,9 +256,9 @@ void sub_142925410(void *a1, uint128_t a2)
             return;
         }
         *(ptr_u *)(g_1476b4a58 + (v64 << 3)) = a1;
-        *(uint32_u *)v65 = a2;
         v66 = *(float_u *)g_1476b4b60;
         v67 = *(float_u *)&g_1476b4b64;
+        *(uint32_u *)v65 = a2;
         v68 = *(float_u *)&g_1476b4b68;
         v69 = *(float_u *)&g_1476b4b6c;
         v70 = f32_max_x86(v67, v66);

@@ -6,7 +6,7 @@
 
 int32_t sub_143762860(struct s_143762860_0 *a1)
 {
-    int32_t v1;
+    uint32_t v1;
     uint32_t v2, v3, v4;
 
     v1 = a1->f0xc_32;

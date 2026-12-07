@@ -38,8 +38,8 @@ void sub_1433450f0(uint64_t a1, struct s_1433450f0_1 *a2)
     uint64_t local_50;
     uint64_t local_48;
 
-    v1 = (void *)a2->f0x28_64;
     v2 = a2->f0x20_32;
+    v1 = (void *)a2->f0x28_64;
     if (v2 != 0) {
         local_68 = (uint64_t)a2;
         v3 = (uint64_t)v2 * 784 + (uint64_t)v1;
@@ -60,8 +60,8 @@ void sub_1433450f0(uint64_t a1, struct s_1433450f0_1 *a2)
                 v11 = *(uint32_u *)v10;
                 if (v11 != 0) {
                     local_48 = (uint64_t)v7;
-                    v12 = (uint64_t)v11 * 2064 + (uint64_t)v9;
                     v13 = v9 + 136;
+                    v12 = (uint64_t)v11 * 2064 + (uint64_t)v9;
                     do {
                         v14 = 0;
                         v15 = v13;

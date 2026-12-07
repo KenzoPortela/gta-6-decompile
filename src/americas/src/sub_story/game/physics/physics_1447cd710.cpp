@@ -34,8 +34,8 @@ uint32_t class_14667c1b0::vf19(struct s_140003fc0_0 *a2, struct s_140003fc0_0 *a
     v11 = v_fadd32x4(v10, v4);
     v12 = v_fsub32x4(v4, v10);
     *(uint128_t *)(((char *)(v5)) + ((uint64_t)v2 << 4)) = v11;
-    v13 = a2->f0x4_32;
     v14 = (void *)a2->f0x8_64;
+    v13 = a2->f0x4_32;
     v15 = 1.0f / (float)(int32_t)v1;
     a2->f0x4_32 = v13 + 1;
     *(uint128_t *)(((char *)(v14)) + ((uint64_t)v13 << 4)) = v12;
@@ -82,8 +82,8 @@ uint32_t class_14667c1b0::vf19(struct s_140003fc0_0 *a2, struct s_140003fc0_0 *a
         }
         v33 = v_shuffle32x4((uint128_t)as_u32(v18), (uint128_t)as_u32(v18), 0, 0, 0, 0);
         v34 = v_shuffle32x4((uint128_t)as_u32(v17), (uint128_t)as_u32(v17), 0, 0, 0, 0);
-        v35 = a2->f0x4_32;
         v36 = (void *)a2->f0x8_64;
+        v35 = a2->f0x4_32;
         v37 = v16 + 1;
         v38 = v_fround_rdn32x4(v33);
         v39 = v_fround_rne32x4(v33);
@@ -96,8 +96,8 @@ uint32_t class_14667c1b0::vf19(struct s_140003fc0_0 *a2, struct s_140003fc0_0 *a
         v45 = v_fmuladd32x4(v44, v_fmuladd32x4(v44, v_fmuladd32x4(v44, v_fmuladd32x4(v44, u128(0x3638ef1d3638ef1d, 0x3638ef1d3638ef1d), u128(0xb9500d01b9500d01, 0xb9500d01b9500d01)), u128(0x3c0888893c088889, 0x3c0888893c088889)), u128(0xbe2aaaabbe2aaaab, 0xbe2aaaabbe2aaaab)), u128(0x3f8000003f800000, 0x3f8000003f800000));
         v46 = v_fmul32x4(v_shuffle32x4(v_select32x4(v_eq32x4(v_ftosi_rtz32x4(v39) & u128(0x100000001, 0x100000001), 0), v_fmul32x4(v41, v45), v_fmuladd32x4(v_fneg32x4(v41), v45, u128(0x8000000080000000, 0x8000000080000000))), v_select32x4(v_eq32x4(v_ftosi_rtz32x4(v38) & u128(0x100000001, 0x100000001), 0), v_fmuladd32x4(v_fneg32x4(v40), v43, u128(0x8000000080000000, 0x8000000080000000)), v_fmul32x4(v43, v40)), 0, -1, 4, -1), v_shuffle32x4(v9, v9, 0, 0, 0, 0));
         *(uint128_t *)(((char *)(v36)) + ((uint64_t)v35 << 4)) = v_fadd32x4(v46, v11);
-        v47 = a2->f0x4_32;
         v48 = (void *)a2->f0x8_64;
+        v47 = a2->f0x4_32;
         a2->f0x4_32 = v47 + 1;
         *(uint128_t *)(((char *)(v48)) + ((uint64_t)v47 << 4)) = v_fadd32x4(v46, v12);
         v16 = v37;

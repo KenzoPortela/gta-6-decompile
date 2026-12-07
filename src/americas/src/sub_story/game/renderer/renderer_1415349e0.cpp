@@ -55,7 +55,7 @@ struct class_1465e3310 *sub_141534a70(struct class_1466984a0 *a1, struct s_14000
         *(uint32_u *)&local_28[8] = 1;
         ((struct class_1465e3310 *)(v1))->ctor(((struct s_14001b020_1 *)(local_28)));
     }
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         sub_140b98260(((struct s_14036ec40_0 *)(a1)), ((struct class_1465e2540 *)(v1)));
     } else {
         sub_140004b40(a2);

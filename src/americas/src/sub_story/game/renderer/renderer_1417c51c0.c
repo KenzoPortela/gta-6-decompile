@@ -4,10 +4,10 @@
 
 void *sub_1417c51c0(uint32_t a1, void *a2)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = a1 - 1;
-    if (v1 > 4) {
+    if (__builtin_expect(!!(v1 > 4), 0)) {
         return NULL;
     }
     switch ((uint64_t)v1) {

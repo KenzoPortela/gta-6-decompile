@@ -15,8 +15,8 @@ uint32_t class_1466843e0::vf43()
 
     this->f0x108_64 = 0x4cbebc2000000000;
     v1 = (struct s_14488ced0_32 *)this->f0x8_64;
-    v2 = (void *)v1->f0x50_64;
     v3 = v1->f0x48_32 << 4;
+    v2 = (void *)v1->f0x50_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

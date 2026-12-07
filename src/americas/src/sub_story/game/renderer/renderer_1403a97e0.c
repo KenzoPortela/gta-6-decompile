@@ -11,7 +11,7 @@ void sub_1403a97e0(void)
     void *v9;
 
     v1 = *(uint32_u *)&g_14a933ac4;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         v2 = 0;
         v3 = v1;
         for (;;) {
@@ -35,7 +35,7 @@ void sub_1403a97e0(void)
         }
     }
     v8 = *(uint32_u *)&g_14a933ac0;
-    if (v8 <= 0) {
+    if (__builtin_expect(!!(v8 <= 0), 1)) {
         return;
     }
     v9 = (void *)(uint64_t)(5546130224 - ((int64_t)v8 << 7));

@@ -8,9 +8,9 @@ void sub_141832e90(struct s_141832e90_0 *a1, float a2)
 {
     uint32_t v1, v2, v3;
 
-    if (!(0.0f > a2)) {
+    if (__builtin_expect(!!(!(0.0f > a2)), 0)) {
         v1 = f32_to_i64_trunc(a2 * 1000.0f);
-        if (a1->f0x130_32 != v1) {
+        if (__builtin_expect(!!(a1->f0x130_32 != v1), 0)) {
             a1->f0x130_32 = v1;
         }
         if (a1->f0x278_32 != 0) {

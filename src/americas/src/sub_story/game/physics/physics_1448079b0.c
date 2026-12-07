@@ -26,8 +26,8 @@ int32_t sub_1448079b0(int32_t a1, void *a2, void *a3, float a4, uint64_t a5, uin
         v9 = 0;
     } else {
         v10 = a4 + v8;
-        v11 = a4 + v5;
         v12 = v10 * v10;
+        v11 = a4 + v5;
         v13 = 0;
         v14 = *(uint128_t *)v7;
         v15 = *(uint128_t *)v6;
@@ -63,7 +63,7 @@ int32_t sub_1448079b0(int32_t a1, void *a2, void *a3, float a4, uint64_t a5, uin
             v14 = *(uint128_t *)v7;
             v15 = *(uint128_t *)v6;
         L_b7:
-            if (v17 >= (uint32_t)a1) {
+            if (__builtin_expect(!!(v17 >= (uint32_t)a1), 1)) {
                 return v9;
             }
             v13 = v13 + 16;

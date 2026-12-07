@@ -10,7 +10,7 @@ void sub_144432310(uint64_t a1, void *a2)
     uint64_t v2, v3, v4;
     bool v5;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v1 = *(ptr_u *)&g_149dd71b0;
         v2 = (uint64_t)(uint16_t)(((uint32_t)(uint64_t)a2 - v1->f0x8_32) / v1->f0x14_32) << 32;
         v3 = v1->f0x0_64;

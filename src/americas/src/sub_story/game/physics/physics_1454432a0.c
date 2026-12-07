@@ -29,7 +29,7 @@ int8_t sub_1454432a0(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
     }
     v4 = *(uint32_u *)(*(uint64_u *)(*(uint64_u *)(a1 + ((uint64_t)v2->f0x14_16 << 3) + 3120) + 16) + ((uint64_t)(uint32_t)(int16_t)v2->f0x26_16 << 5) + 4);
     v5 = *(ptr_u *)(a1 + ((uint64_t)(uint16_t)v4 << 3) + 3120);
-    if (v5 == NULL) {
+    if (__builtin_expect(!!(v5 == NULL), 0)) {
         v6 = 0;
     } else {
         v6 = (uint64_t)(v4 >> 16) * 52 + *(uint64_u *)v5;

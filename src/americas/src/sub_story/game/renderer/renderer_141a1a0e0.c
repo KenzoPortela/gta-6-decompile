@@ -19,7 +19,7 @@ void sub_141a1a0e0(struct s_141a1a0e0_0 *a1)
             ((fn_t)*(uint64_u *)v3)();
         }
     } else {
-        if (a1->f0x120_32 < a1->f0x34_32) {
+        if (__builtin_expect(!!(a1->f0x120_32 < a1->f0x34_32), 0)) {
             v4 = (void *)a1->f0x0_64;
             *(uint32_u *)(v4 + 40) = 67;
             VTCALL(v4, 0)(a1);

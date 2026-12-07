@@ -60,7 +60,7 @@ int32_t class_14620c9c0::vf86(struct s_1400016d0_33 *a2)
     uint8_t local_88[64];
 
     v1 = a2->f0x9c_32;
-    if ((uint8_t)sub_144e238f0(v1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e238f0(v1) != 0), 0)) {
         v2 = 61;
     } else if ((uint8_t)sub_144db7b40(v1) != 0) {
         v2 = 9;
@@ -68,7 +68,7 @@ int32_t class_14620c9c0::vf86(struct s_1400016d0_33 *a2)
         v2 = 62;
     } else {
         v3 = sub_144ef6280(v1);
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
             if ((*(uint8_t *)(v3 + 105) & 0x10) != 0 || (*(uint8_t *)(v3 + 245) & 0x10) != 0) {
                 return 63;
             }
@@ -131,7 +131,7 @@ int32_t class_14620c9c0::vf86(struct s_1400016d0_33 *a2)
                     }
                 }
                 v17 = (struct s_14182aef0_0 *)sub_14182aeb0(v1);
-                if (v17 != NULL) {
+                if (__builtin_expect(!!(v17 != NULL), 0)) {
                     sub_14182aef0(v17, this);
                 }
                 if (!v5 && (v4->f0x3c2_8 & 4) != 0) {
@@ -155,7 +155,7 @@ int32_t class_14620c9c0::vf86(struct s_1400016d0_33 *a2)
                 v23 = v_fadd32x4(v_shuffle32x4(v22, v22, 0, 2, 4, 6), v_shuffle32x4(v22, v22, 1, 3, 5, 7));
                 v24 = this->f0xe0_f32 + 10.0f;
                 v25 = (uint128_t)as_u32(v24 * v24);
-                if ((v_fcmp_uge32x4(v_shuffle32x4(v25, v25, 0, 0, 0, 0), v_fadd32x4(v_shuffle32x4(v23, v23, 0, 2, 4, 6), v_shuffle32x4(v23, v23, 1, 3, 5, 7))) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+                if (__builtin_expect(!!((v_fcmp_uge32x4(v_shuffle32x4(v25, v25, 0, 0, 0, 0), v_fadd32x4(v_shuffle32x4(v23, v23, 0, 2, 4, 6), v_shuffle32x4(v23, v23, 1, 3, 5, 7))) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 1)) {
                     return 69;
                 }
                 v26 = a2->f0x9c_32;
@@ -171,7 +171,7 @@ int32_t class_14620c9c0::vf86(struct s_1400016d0_33 *a2)
                             if (v9 == NULL) {
                                 return 71;
                             }
-                            if ((uint8_t)sub_14060de00(((struct class_146376fd0 *)(v29)), v9, 1) == 0) {
+                            if (__builtin_expect(!!((uint8_t)sub_14060de00(((struct class_146376fd0 *)(v29)), v9, 1) == 0), 1)) {
                                 return 71;
                             }
                         }

@@ -13,7 +13,7 @@ void sub_14186cdc0(uint32_t a1, void *a2)
     uint64_t v4, v5, v6, v7;
 
     v1 = a1 << 4;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v2 = 0;
@@ -43,7 +43,7 @@ void sub_14186cdc0(uint32_t a1, void *a2)
         v8 = v2 + 1;
         for (;;) {
             if (v8 >= v1) {
-                if (v8 == v1) {
+                if (__builtin_expect(!!(v8 == v1), 1)) {
                     v8 = v1;
                     break;
                 }

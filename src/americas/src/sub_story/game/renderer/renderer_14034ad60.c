@@ -192,7 +192,7 @@ void sub_14034b130(void *a1, uint16_t a2)
         if (*(uint16_u *)(v3 + 10) == 0) goto continue_b3;
         v4 = *(uint64_u *)v3;
         sub_144fc9930(&local_30, 0);
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             sub_144d9c130(v4);
         }
         sub_144fd9d80(local_30);
@@ -235,7 +235,7 @@ uint32_t sub_14034b1d0(struct s_14034b1d0_0 *a1, uint64_t a2, uint64_t a3, struc
     local_28 = rdi;
     local_30 = rbx;
     v1 = a1->f0x198c4_32;
-    if (v1 == a1->f0x198c0_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x198c0_32), 0)) {
         sub_145cdf060((void *)a1 + 0x198c0, (v1 > 1 ? v1 >> 1 : 1) + v1);
         v2 = a1->f0x198c4_32;
         a2 = (uint32_t)a2;

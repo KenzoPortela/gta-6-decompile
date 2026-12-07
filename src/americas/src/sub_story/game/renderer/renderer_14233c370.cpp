@@ -284,7 +284,7 @@ uint64_t class_1461b5af0::vf15()
 
     ((struct class_1461b4fa0 *)((struct class_1461b4fa0 *)this))->vf15();
     v1 = this->vt->vf28(this);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return this->sub_145774220();
     }
     return v1;
@@ -602,7 +602,7 @@ void class_1461b5c70::vf16(void *a2)
 
     if ((void *)&self->f0x10c_32 == a2) {
         v1 = self->f0x10c_32;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             return;
         }
         if (v1 != -1) {
@@ -629,8 +629,8 @@ struct s_14073c5a0_2 *class_1461b5c70::vf22(struct s_14073c5a0_2 *a2)
     v1 = ((uint64_t)a2 + 15) & 0xfffffffffffffff0;
     if (v1 != 0) {
         v2 = this->f0xf8_64;
-        v3 = this->f0xe0_32;
         v4 = this->f0x108_32;
+        v3 = this->f0xe0_32;
         *(uint64_u *)v1 = this->f0x100_64;
         *(uint64_u *)(v1 + 8) = v2;
         *(uint32_u *)(v1 + 16) = v4;

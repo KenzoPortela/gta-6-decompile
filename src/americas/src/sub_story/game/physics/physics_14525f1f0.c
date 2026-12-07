@@ -12,14 +12,14 @@ uint64_t sub_14525f1f0(struct s_14525f1f0_0 *a1, struct s_14525f1f0_1 *a2, uint3
     uint128_t v6, v7;
     uint32_t v9;
 
-    if (a1->f0x20_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x20_32 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = a1->f0x0_f32;
         v3 = a1->f0x4_f32;
         v4 = a1->f0x8_f32;
         v5 = a1->f0xc_f32;
-        if (a3 > 3) {
+        if (__builtin_expect(!!(a3 > 3), 0)) {
             v6 = (uint128_t)as_u32(v2);
             v7 = (uint128_t)as_u32(v4);
             v8 = v3;

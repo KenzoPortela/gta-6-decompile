@@ -24,7 +24,7 @@ uint64_t class_1463ddd70::vf11()
     uint32_t v2;
     uint128_t v3, v4, v7, v8, v10, v11, v14, v15, v16, v17, v18, v19, v20, v21, v23, v24, v25, v27, v29,
         v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49;
-    uint8_t v5, v53;
+    int8_t v5, v53;
     void *v6, *v50;
     float v9, v12, v13, v22, v26, v28, v30;
     v256_t v51;
@@ -43,7 +43,7 @@ uint64_t class_1463ddd70::vf11()
     sub_140e4b5a0(this, 1, 0);
     v2 = *(uint32_u *)&g_149e6ffc8;
     ((void (*)(FD_ANYARGS))sub_1450cd320)(  &v3);
-    if (v2 == 0 || as_f32((uint32_t)v3) > 0.0f) {
+    if (__builtin_expect(!!(v2 == 0 || as_f32((uint32_t)v3) > 0.0f), 0)) {
         if (as_f32((uint32_t)v3) > 0.0f) goto L_140e4b2a2;
     } else {
         ((int32_t (*)(FD_ANYARGS))sub_145408670)(  &v4);
@@ -69,8 +69,8 @@ L_140e4b2a2:
     v15 = v_shuffle32x4(v14, sub_14329a010(v_shuffle32x4(v11, v11, 1, 1, 3, 3), v13), 0, 4, 2, 3);
     v16 = v_fsub32x4(v7, v8);
     *(float_u *)&local_168[8] = v9 + f32_max_x86(as_f32((uint32_t)v_shuffle64x2(v16, v16, 1, 2)), 20.0f);
-    v17 = *(uint128_t *)local_168;
     v18 = *(uint32_u *)&local_168[4];
+    v17 = *(uint128_t *)local_168;
     v19 = sub_14154f4c0(v8, v10, v17, v18);
     v20 = v_shuffle32x4(v15, v19, 0, 1, 4, 3);
     v21 = sub_1408aedb0(v8, v10, v17, v18);
@@ -115,8 +115,8 @@ L_140e4b2a2:
     if (this->f0x735_8 == 0) {
         *(uint64_u *)local_148 = 0x3f800000;
         *(uint64_u *)&local_148[8] = 0;
-        *(uint64_u *)&local_148[16] = 0x3f80000000000000;
         *(uint64_u *)&local_148[24] = 0;
+        *(uint64_u *)&local_148[16] = 0x3f80000000000000;
         *(uint64_u *)&local_148[32] = 0;
         *(uint64_u *)&local_148[40] = 0x3f800000;
         *(uint128_t *)&local_148[48] = 0;
@@ -148,7 +148,7 @@ void sub_140e4b5a0(struct class_1463ddd70 *a1, uint8_t a2, uint8_t a3)
 
     a1->f0x12_16 = 6;
     v1 = a2 != 0 ? (uint32_t)0x4074 : 112;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v2 = v1 | 4;
     } else {
         v2 = v1;

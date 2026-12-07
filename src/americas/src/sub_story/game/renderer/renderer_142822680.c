@@ -121,7 +121,7 @@ float sub_1428228b0(uint8_t a1, struct s_1428228b0_1 *a2, uint128_t a3)
     uint64_t v1, v2, v3, v4, v5;
     float v6;
 
-    if (0.0f >= as_f32((uint32_t)a3)) {
+    if (__builtin_expect(!!(0.0f >= as_f32((uint32_t)a3)), 1)) {
         return 0.0f;
     }
     v1 = a2->f0xc_32;
@@ -157,7 +157,7 @@ void sub_142822910(void *a1, struct s_1452c44c0_0 *a2, uint32_t a3)
 
 void sub_142822950(struct s_142822950_0 *a1)
 {
-    int32_t v1;
+    uint32_t v1;
 
     if (a1->f0x133_8 == 0) {
         v1 = a1->f0xe4_32;
@@ -179,7 +179,7 @@ void sub_1428229b0(struct s_1428229b0_0 *a1)
     uint64_t v1;
 
     v1 = sub_144e6ea40(a1->f0x9c_32);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_145bc4150(a1, sub_144e6e9f0(v1)); return;
     }
     return;

@@ -50,7 +50,7 @@ void class_1463e5de0::vf26()
     local_28 = rdi;
     local_30 = rbx;
     ((struct class_146501de0 *)((struct class_146501de0 *)this))->vf26();
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 2585;
@@ -73,7 +73,7 @@ void class_1463e5de0::vf26()
     v6 = (uint32_t)(((uint64_t)v5 << 2) + 103) & 0xfffffff0;
     __chkstk();
     v7 = (uint64_t)local_48 - v6;
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         v8 = (void *)(v4->f0x28_64 + 64);
         v9 = 0;
         v10 = 0;
@@ -103,8 +103,8 @@ void class_1463e5de0::vf26()
                 v12 = v12 + 1;
             } while (v12 != 22);
             v11->f0x6fc_16 = (v11->f0x6fc_32 & 0xffffc3ff) | ((v13 & 0xf) << 10);
-            *(uint64_u *)local_40 = v7;
             *(uint32_u *)&local_40[8] = v9;
+            *(uint64_u *)local_40 = v7;
             ((void (*)(FD_ANYARGS))sub_14376cad0)(this, v4, local_40, __noarg);
         }
     }
@@ -117,7 +117,7 @@ void class_1463e5de0::vf26()
     v20 = ((int32_t (*)(FD_ANYARGS))sub_1455187d0)(this, v3, 3);
     this->f0x94_32 = this->f0x94_32 | (uint32_t)v20;
     if (!v2) {
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
         }
         *(uint8_t *)v1 = 0;
@@ -145,7 +145,7 @@ int32_t sub_1455187d0(struct class_1463e5de0 *a1, struct s_1455187d0_1 *a2)
     uint16_t v6, v8, v13, v18, v23;
     uint8_t v7, v14, v19, v24;
 
-    if (*(uint64_u *)a1->f0xf8_64 == 0 || a2 == NULL) {
+    if (__builtin_expect(!!(*(uint64_u *)a1->f0xf8_64 == 0 || a2 == NULL), 1)) {
         return 0;
     }
     v1 = 0;

@@ -33,7 +33,7 @@ void class_1462facd0::vf1()
     v2 = ((struct s_140004ce0_1 *)(((char *)((void *)this)) + 16));
     v3 = (uint64_t)v1 << 6;
     do {
-        if (this->f0x554_8 == 0) {
+        if (__builtin_expect(!!(this->f0x554_8 == 0), 1)) {
             if ((uint8_t)sub_1413f4ab0(v2->f0x8_32) != 0) goto continue_b5;
         }
         VCALL(v2, 1)(v2);

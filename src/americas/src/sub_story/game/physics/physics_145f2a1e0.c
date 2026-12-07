@@ -6,13 +6,13 @@
 uint64_t class_14667dc90__vf7(struct class_14667dc90 *self, void *a2)
 {
     float v1;
-    int32_t v2;
+    uint32_t v2;
     uint64_t v3, v4;
     uint128_t v5, v6;
 
     v1 = *(float_u *)a2;
     v2 = self->f0xc_32;
-    if (v1 == 1.0f) {
+    if (__builtin_expect(!!(v1 == 1.0f), 0)) {
         return memcpy(self->f0x30_64, self->f0x20_64, (int64_t)v2 << 5);
     }
     if (v2 < 1) {

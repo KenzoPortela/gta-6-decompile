@@ -15,19 +15,19 @@ void sub_145336410(struct s_145336410_0 *a1, uint128_t a2, uint32_t a3, uint64_t
     uint128_t xmm15;
     void *v1, *v2, *v28, *v34, *v48;
     float v3, v4, v21, v26, v36, v41, v42, v50, v55, v56;
-    uint32_t v5, v17, v43, v57;
+    int32_t v5, v17, v43, v57;
     uint128_t v6, v7, v8, v9, v14, v15, v16, v23, v24, v29, v30, v31, v33, v35, v37, v38, v39, v40, v44,
         v45, v47, v49, v51, v52, v53, v54;
     uint64_t v10, v11, v12, v13, v18, v19, v25, v27, v32, v46;
     struct s_145336410_32 *v20;
-    uint8_t v22;
+    int8_t v22;
     struct s_145336870_0 *v58;
 
     v1 = (void *)a6;
     v2 = (void *)a5;
-    v3 = *(float_u *)&g_14a95de70;
     v4 = *(float_u *)&g_14a95de74;
-    if ((uint16_t)a1->f0x14_32 == 0) {
+    v3 = *(float_u *)&g_14a95de70;
+    if (__builtin_expect(!!((uint16_t)a1->f0x14_32 == 0), 0)) {
         v5 = 0;
         v6 = 0;
         v7 = 0;
@@ -126,13 +126,13 @@ void sub_145336410(struct s_145336410_0 *a1, uint128_t a2, uint32_t a3, uint64_t
             }
             if ((uint8_t)a4 == 0) {
                 v58 = *(ptr_u *)(v18 + 8);
-                if (v58 != NULL) {
+                if (__builtin_expect(!!(v58 != NULL), 0)) {
                     v15 = insert128(v15, as_u32(f32_max_x86(as_f32((uint32_t)v15), v21 * as_f32((uint32_t)sub_145336870(v58)))), 0, 32);
                     a4 = (uint32_t)a4;
                 }
             }
             v13 = v13 + 1;
-            if (v13 >= (uint16_t)a1->f0x14_32) {
+            if (__builtin_expect(!!(v13 >= (uint16_t)a1->f0x14_32), 0)) {
                 v6 = v_shuffle32x4(v15, v16, 0, 4, 2, 3);
                 v7 = v_shuffle32x4(v14, insert128(xmm15, as_u32((float)(int64_t)(uint64_t)v17), 0, 32), 0, 4, 2, 3);
                 break;
@@ -174,7 +174,7 @@ uint128_t sub_145336870(struct s_145336870_0 *a1)
     uint64_t v6, v7, v9, v13, v14, v16;
 
     v1 = (struct s_145336870_32 *)a1->f0x18_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x16c_32;
     } else {
         v2 = 0;

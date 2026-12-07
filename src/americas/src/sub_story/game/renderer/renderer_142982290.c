@@ -19,7 +19,7 @@ void sub_142982290(struct s_140f480d0_1 *a1, struct s_140f480d0_2 *a2)
         v4 = atomic_add32((uint64_t)&g_147bba4d4, 1);
         v3 = v4;
     }
-    if (v3 > 127) {
+    if (__builtin_expect(!!(v3 > 127), 0)) {
         return;
     }
     sub_140f480d0((void *)&g_147bba4dc + ((int64_t)v3 << 3), a1, a2); return;

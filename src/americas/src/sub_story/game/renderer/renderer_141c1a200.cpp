@@ -50,7 +50,7 @@ void sub_141c1a200(struct s_141c1a200_0 *a1, struct s_141c1a200_1 *a2, void *a3)
             }
             v5 = v10;
             for (;;) {
-                if (*(uint64_u *)(v4 + ((uint64_t)(uint32_t)v5 << 4)) != 0) {
+                if (__builtin_expect(!!(*(uint64_u *)(v4 + ((uint64_t)(uint32_t)v5 << 4)) != 0), 0)) {
                     v11 = v8;
                     goto break_b10;
                 }
@@ -113,7 +113,7 @@ void *sub_141c1a320(uint64_t a1)
         v2 = v4 + v5 * 24;
         v6 = *(uint64_u *)v2;
         v7 = v6 != 0;
-        if (v6 != 0 && v6 != a1) {
+        if (__builtin_expect(!!(v6 != 0 && v6 != a1), 1)) {
             v8 = (void *)(v4 + 24);
             do {
                 v5 = ((uint32_t)(((uint64_t)v8 + v5 * 24 - v4) >> 3) * 0xaaaaaaab) & v3;
@@ -190,7 +190,7 @@ void sub_141c1a420(struct s_141c1a420_0 *a1, uint32_t a2)
         v12 = ((char *)(v12)) + 64;
     } while (v6 != v11);
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(((uint64_t)(v1))); return;
         }
         return;

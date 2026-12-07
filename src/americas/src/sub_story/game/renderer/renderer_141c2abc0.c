@@ -7,7 +7,7 @@ void sub_141c2abc0(struct s_141c2abc0_0 *a1, void *a2, uint32_t a3)
 {
     uint32_t v1;
 
-    if (a1->f0x1a4_32 != 15) {
+    if (__builtin_expect(!!(a1->f0x1a4_32 != 15), 0)) {
         v1 = 0;
     } else {
         v1 = *(uint32_u *)((void *)a1 + (uint64_t)a3 * 24 + 440);

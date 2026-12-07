@@ -9,7 +9,7 @@ void sub_1430c4c80(struct s_1430c4c80_0 *a1, struct s_140665a50_0 *a2)
 {
     void *v1, *v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return;
     }
     v1 = (void *)a1->f0x418_64;

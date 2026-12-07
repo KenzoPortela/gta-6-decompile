@@ -38,7 +38,7 @@ void sub_1415f5950(struct s_1415f5950_0 *a1)
     if (a1->f0x25f_8 == 1) {
         sub_141045dc0((void *)a1 + 392);
     }
-    if (a1->f0x337_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x337_8 == 1), 0)) {
         sub_141045dc0((void *)a1 + 608);
     }
     sub_1415f59a0(a1);

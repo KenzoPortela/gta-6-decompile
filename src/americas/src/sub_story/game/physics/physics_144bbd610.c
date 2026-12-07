@@ -37,7 +37,7 @@ void sub_144bbd610(struct s_144bbd610_0 *a1)
     }
     v12 = a1->f0x200_f32;
     v13 = a1->f0x210_64 == 0;
-    if (!v13) {
+    if (__builtin_expect(!!(!v13), 0)) {
         v3 = v12 + v3;
     }
     if (0.0f >= v3) {

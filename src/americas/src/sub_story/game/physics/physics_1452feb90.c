@@ -15,7 +15,7 @@ void sub_1452feb90(struct s_1452feb90_0 *a1, uint16_t a2)
     v2 = (void *)a1->f0x28_64;
     *(uint16_u *)(v2 + ((uint32_t)v1 << 4) + 10) = a2;
     v3 = a1->f0x10_32;
-    if (v3 != a2) {
+    if (__builtin_expect(!!(v3 != a2), 1)) {
         return;
     }
     v4 = -(int32_t)(v3 == 0);

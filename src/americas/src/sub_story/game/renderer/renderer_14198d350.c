@@ -6,7 +6,7 @@ __regs_t sub_14198d350(struct s_14198d350_0 *a1, uint128_t a2)
 {
     int64_t rax;
     float v1, v5, v9;
-    uint32_t v2, v6;
+    int32_t v2, v6;
     uint128_t v3;
     void *v4;
     uint64_t v7, v8;

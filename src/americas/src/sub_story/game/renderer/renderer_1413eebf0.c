@@ -13,7 +13,7 @@ uint64_t sub_1413eebf0(struct s_1413eebf0_0 *a1, struct s_1413eebf0_1 *a2, uint6
     sub_140696c40(a1, &local_28, a3, (uint16_t)(uint32_t)(a3 >> 32));
     v1 = local_28;
     a2->f0xe0_64 = v1;
-    if ((a2->f0xdc_8 & 4) != 0) {
+    if (__builtin_expect(!!((a2->f0xdc_8 & 4) != 0), 0)) {
         a2->f0xe0_32 = (uint32_t)~(int32_t)-(int32_t)(as_f32((uint32_t)v1) < 0.0f) & as_u32(f32_min_x86(a1->f0xa0_f32, as_f32((uint32_t)v1)));
     }
     return sub_1413eec70(a2, *(uint32_u *)((void *)a1 + ((uint32_t)(uint16_t)(a3 >> 32) << 5) + 124));

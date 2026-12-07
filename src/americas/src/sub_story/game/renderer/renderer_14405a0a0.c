@@ -44,7 +44,7 @@ int32_t sub_14405a0a0(uint64_t a1)
         v12 = *(ptr_u *)&g_1499a4f20;
         v11 = 0;
         for (;;) {
-            if (*(uint32_u *)v12 == v1) {
+            if (__builtin_expect(!!(*(uint32_u *)v12 == v1), 0)) {
                 return v11;
             }
             v11 = v11 + 1;

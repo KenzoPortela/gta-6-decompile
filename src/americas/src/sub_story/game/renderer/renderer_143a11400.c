@@ -9,7 +9,7 @@ void sub_143a11400(struct s_143a11400_0 *a1, struct s_143a11400_1 *a2)
     uint64_t v2, v3;
 
     v1 = (struct s_143a11400_32 *)a1->f0x10_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = a1->f0x18_64;
         if (((((uint8_t)v2 & 1) == 0) | (v2 < 2)) != 0) goto L_143a11447;
         v3 = v2 & 0xfffffffffffffffe;
@@ -25,10 +25,10 @@ void sub_143a11400(struct s_143a11400_0 *a1, struct s_143a11400_1 *a2)
         }
     } else {
         v4 = (struct s_143a11400_32 *)(v1->f0x8_64 & 0xfffffffffffffffe);
-        if (v4 != NULL) {
+        if (__builtin_expect(!!(v4 != NULL), 0)) {
             for (;;) {
                 v6 = (struct s_143a11400_32 *)v4->f0x10_64;
-                if (v6 != NULL) {
+                if (__builtin_expect(!!(v6 != NULL), 1)) {
                     v4 = v6;
                 } else {
                     break;
@@ -37,7 +37,7 @@ void sub_143a11400(struct s_143a11400_0 *a1, struct s_143a11400_1 *a2)
         } else {
             for (;;) {
                 v4 = (struct s_143a11400_32 *)v1->f0x18_64;
-                if (v4 == NULL) {
+                if (__builtin_expect(!!(v4 == NULL), 0)) {
                     a1->f0x10_64 = 0;
                     goto L_143a11447;
                 }

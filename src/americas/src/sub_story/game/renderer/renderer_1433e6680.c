@@ -124,13 +124,13 @@ void *sub_1433e66e0(struct s_1433e66e0_0 *a1)
     }
 break_b19:
     v30 = a1->f0x48_32;
-    if (v30 == 0) {
+    if (__builtin_expect(!!(v30 == 0), 1)) {
         v31 = NULL;
     } else {
         v32 = 0;
         for (;;) {
             v33 = *(uint32_u *)((void *)a1 + (v32 << 2) + 40);
-            if ((v33 & 0x3f8000) == 0xc0000) {
+            if (__builtin_expect(!!((v33 & 0x3f8000) == 0xc0000), 0)) {
                 v34 = *(ptr_u *)&g_14ab7f750;
                 v35 = v33 & 0x7fff;
                 v31 = (void *)((~*(uint32_u *)(v34->f0x28_64 + ((uint64_t)v35 << 2)) & v34->f0x30_32) == 0 ? v35 * v34->f0x8_32 + v34->f0x0_64 : 0);
@@ -237,7 +237,7 @@ int32_t sub_1433e6a70(struct s_1433e6a70_0 *a1)
     uint64_t rdi;
     struct s_1433e6a70_32 *v1;
 
-    if ((a1->f0x70_8 & 0x40) != 0) {
+    if (__builtin_expect(!!((a1->f0x70_8 & 0x40) != 0), 0)) {
         v1 = (struct s_1433e6a70_32 *)sub_1433e6680(a1);
         if (v1 != NULL) {
             if ((uint8_t)sub_1433e6a20(v1->f0x14_32, v1->f0x18_32) != 0) {

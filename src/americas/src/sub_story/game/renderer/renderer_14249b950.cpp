@@ -254,7 +254,7 @@ int32_t sub_14249bd70(struct s_14249bd70_0 *a1, void *a2, void *a3, uint64_t a4)
     v2 = (void *)sub_144f97130((int64_t)v1);
     v3 = sub_1451d2260(a1, v2, (uint32_t)v1);
     sub_140048b50(a1);
-    if ((uint32_t)v3 != (uint32_t)v1) {
+    if (__builtin_expect(!!((uint32_t)v3 != (uint32_t)v1), 0)) {
         v4 = 0;
     } else {
         v4 = (uint32_t)sub_14249ba40(v2, (int64_t)v1, a2, a3, a4);
@@ -299,7 +299,7 @@ uint64_t sub_14249be60(struct s_14249be60_0 *a1, void *a2, uint32_t a3, uint32_t
 
 uint64_t sub_14249bef0(void *a1, uint64_t a2, void *a3, uint32_t a4, uint32_t a5)
 {
-    uint32_t v1, v3, v4;
+    int32_t v1, v3, v4;
     uint64_t v2, v5, v6;
     uint8_t local_528[80];
     uint64_t local_4d8;
@@ -495,7 +495,7 @@ uint64_t sub_14249c220(struct s_14249c220_0 *a1, void *a2, uint64_t a3)
             do {
                 v4 = a1->f0x8_16;
                 v5 = a1->f0xf_8;
-                if (v5 == 28) {
+                if (__builtin_expect(!!(v5 == 28), 1)) {
                     if (v4 == 0) goto continue_b26;
                     v6 = 0;
                     v7 = 0;
@@ -783,8 +783,8 @@ uint64_t sub_14249ca20(struct s_140048b50_0 *a1, uint64_t a2, uint32_t a3, uint3
             *(uint32_u *)&local_58[8] = v7;
             *(uint64_u *)&local_96[46] = v9;
             if (*(uint32_u *)&local_330[152] >= v1) {
-                v10 = *(uint64_u *)&local_58[16];
                 v11 = a3;
+                v10 = *(uint64_u *)&local_58[16];
                 v12 = v10;
             } else {
                 v13 = a3;
@@ -876,7 +876,7 @@ uint64_t sub_14249ca20(struct s_140048b50_0 *a1, uint64_t a2, uint32_t a3, uint3
             v37 = v9 - 40;
             *(uint8_t *)v37 = 0;
             sub_14501f4a0(((struct s_1403441f0_0 *)(local_96)), 71, v33, (uint16_t)v1, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40), __unset(stack_48));
-            if (v29 == 0) {
+            if (__builtin_expect(!!(v29 == 0), 1)) {
                 return 0;
             }
             v38 = *(uint64_u *)local_96;
@@ -890,7 +890,7 @@ uint64_t sub_14249ca20(struct s_140048b50_0 *a1, uint64_t a2, uint32_t a3, uint3
             if (v39 == NULL) {
                 return 0;
             }
-            if (VCALL(v39, 6)(v39)   > v29) {
+            if (__builtin_expect(!!(VCALL(v39, 6)(v39)   > v29), 0)) {
                 sub_140164010(v39);
                 return 0;
             }

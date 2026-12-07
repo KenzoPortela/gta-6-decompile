@@ -42,7 +42,7 @@ void sub_144ecac90(struct s_144ecac90_0 *a1)
         for (;;) {
             if ((uint32_t)v2 != v1) goto continue_144ecacac;
             v3 = atomic_add32((uint64_t)&a1->f0x964c_32, 0xffffffff);
-            if (v3 != 1) {
+            if (__builtin_expect(!!(v3 != 1), 1)) {
                 return;
             }
             a1->f0x8_64 = 6400;
@@ -160,11 +160,11 @@ void sub_144ecaf10(struct s_144ecaf10_0 *a1, void *a2, void *a3, struct s_14501c
     v3 = (struct s_144ecaf10_32 *)sub_14501c2d0(a4, v2, v1);
     v4 = (void *)a1 + 8;
     v5 = sub_14501c400(a4, v3, v2, v1, v4);
-    if ((uint8_t)v5 == 0) {
+    if (__builtin_expect(!!((uint8_t)v5 == 0), 0)) {
         v6 = 3;
     } else {
         v7 = sub_14501c300(a4, v3, v2, v1, v4);
-        if ((uint8_t)v7 == 0) {
+        if (__builtin_expect(!!((uint8_t)v7 == 0), 0)) {
             v6 = 2;
         } else if ((int8_t)v3->f0x1_8 < 0) {
             v6 = 4;

@@ -6,7 +6,7 @@
 
 void sub_14261fa70(uint32_t a1)
 {
-    uint32_t v1, v3, v4, v5, v6, v10, v11, v14, v15, v16, v17, v22, v23;
+    int32_t v1, v3, v4, v5, v6, v10, v11, v14, v15, v16, v17, v22, v23;
     void *v2, *v8;
     uint64_t v7, v12, v13, v18, v19, v20, v24;
     uint128_t v9, v21;
@@ -34,7 +34,7 @@ void sub_14261fa70(uint32_t a1)
                 v17 = ((v16 >> 7) ^ (v16 >> 23)) & v4;
                 if (v5 - v17 + (v5 < v17 ? v1 : 0) <= v3 - v17 + (v3 < v17 ? v1 : 0)) break;
                 v12 = v12 + 1;
-                if (v11 == v12) {
+                if (__builtin_expect(!!(v11 == v12), 0)) {
                     v18 = v11;
                     goto L_b12;
                 }

@@ -33,7 +33,7 @@ void sub_14335a8a0(uint32_t a1, float a2, float a3, float a4)
         v11 = as_f32(atomic_cas32(v8, (uint32_t)v10, as_u32(a3)));
         v12 = (uint32_t)v10 == as_u32(v11);
         v10 = v12 ? v10 : (uint64_t)as_u32(v11);
-        if (f32_lessgreater(v9, as_f32((uint32_t)v10))) {
+        if (__builtin_expect(!!(f32_lessgreater(v9, as_f32((uint32_t)v10))), 1)) {
             v9 = as_f32((uint32_t)v10);
             continue;
         }
@@ -48,7 +48,7 @@ void sub_14335a8a0(uint32_t a1, float a2, float a3, float a4)
         v16 = atomic_cas32(v13, (uint32_t)v15, 0);
         v17 = (uint32_t)v15 == v16;
         v15 = v17 ? v15 : (uint64_t)v16;
-        if (f32_lessgreater(v14, as_f32((uint32_t)v15))) {
+        if (__builtin_expect(!!(f32_lessgreater(v14, as_f32((uint32_t)v15))), 1)) {
             v14 = as_f32((uint32_t)v15);
             continue;
         }

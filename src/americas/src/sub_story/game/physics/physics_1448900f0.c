@@ -8,7 +8,7 @@ uint64_t sub_1448900f0(struct s_1448900f0_0 *a1)
     uint32_t v1;
 
     v1 = a1->f0x110_32;
-    if (v1 == 5) {
+    if (__builtin_expect(!!(v1 == 5), 0)) {
         a1->f0x110_32 = 4;
     } else if (v1 == 6) {
         if (a1->f0x10c_32 == 0) {

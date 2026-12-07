@@ -52,8 +52,8 @@ struct class_1465e5c60 *class_1465e5c60::ctor()
     this->f0x27e_8 = 0;
     this->f0x284_32 = 0;
     this->f0x290_64 = (uint64_t)v2;
-    this->f0x280_32 = 2;
     *(uint64_u *)v2 = 0x8080808080808080;
+    this->f0x280_32 = 2;
     *(uint64_u *)(((char *)(v2)) + 8) = 0x8080808080808080;
     *(uint64_u *)(((char *)((void *)this)) + 816) = 0x8080808080808080;
     *(uint64_u *)(((char *)((void *)this)) + 824) = 0x8080808080808080;

@@ -9,13 +9,13 @@ void class_14650e110::dtor()
     uint64_t v1, v2;
 
     this->vt = ((struct class_14650e110_vtbl *)((void *)&g_14650e110));
-    if (this->f0x2a_16 != 0) {
+    if (__builtin_expect(!!(this->f0x2a_16 != 0), 0)) {
         v1 = this->f0x20_64;
         if (v1 != 0) {
             sub_144d9c130(v1);
         }
     }
-    if (this->f0x1a_16 != 0) {
+    if (__builtin_expect(!!(this->f0x1a_16 != 0), 0)) {
         v2 = this->f0x10_64;
         if (v2 != 0) {
             sub_144d9c130(v2); return;
