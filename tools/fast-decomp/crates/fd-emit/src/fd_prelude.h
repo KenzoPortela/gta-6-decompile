@@ -126,11 +126,11 @@ FD_CLOBBERED_YMMH(FD_CLOBBERED)
 #define __noarg __undef64()
 
 /* Some value: architecturally undefined or not modelled (an `undef` of the IR). */
-uint8_t __undef8(void);
-uint16_t __undef16(void);
-uint32_t __undef32(void);
-uint64_t __undef64(void);
-uint128_t __undef128(void);
+FD_INLINE uint8_t __undef8(void) { _Pragma("clang diagnostic push") _Pragma("clang diagnostic ignored \"-Wuninitialized\"") uint8_t u_; return u_; _Pragma("clang diagnostic pop") }
+FD_INLINE uint16_t __undef16(void) { _Pragma("clang diagnostic push") _Pragma("clang diagnostic ignored \"-Wuninitialized\"") uint16_t u_; return u_; _Pragma("clang diagnostic pop") }
+FD_INLINE uint32_t __undef32(void) { _Pragma("clang diagnostic push") _Pragma("clang diagnostic ignored \"-Wuninitialized\"") uint32_t u_; return u_; _Pragma("clang diagnostic pop") }
+FD_INLINE uint64_t __undef64(void) { _Pragma("clang diagnostic push") _Pragma("clang diagnostic ignored \"-Wuninitialized\"") uint64_t u_; return u_; _Pragma("clang diagnostic pop") }
+FD_INLINE uint128_t __undef128(void) { _Pragma("clang diagnostic push") _Pragma("clang diagnostic ignored \"-Wuninitialized\"") uint128_t u_; return u_; _Pragma("clang diagnostic pop") }
 
 /* ---- reinterpretation ---- */
 
@@ -401,10 +401,16 @@ FD_FLOAT(f64, double, )
 /* Float to integer: round with the named mode; out of range and NaN give the "integer
  * indefinite" value (x86), or with `_sat` the nearest bound and 0 for NaN. */
 /* The results are unsigned like every helper's: `(int32_t)f32_to_i32_trunc(x)` reads them signed. */
+#define FD_FTOI_PLAIN_trunc 1
+#define FD_FTOI_PLAIN_nearest 0
+#define FD_FTOI_PLAIN_floor 0
+#define FD_FTOI_PLAIN_ceil 0
+#define FD_FTOI_PLAIN_away 0
+#define FD_FTOI_PLAIN(M) FD_FTOI_PLAIN_##M
 #define FD_FTOI_MODE(F, FN, W, KIND, T, LO, HI, MAX, INDEF, MODE, ROUND)                           \
     FD_INLINE uint##W##_t F##_to_##KIND##W##_##MODE(FN x) {                                       \
         FN r = ROUND(x);                                                                         \
-        return r >= LO && r < HI ? (uint##W##_t)(T)r : (uint##W##_t)(INDEF);                     \
+        return FD_FTOI_PLAIN(MODE) ? (uint##W##_t)(T)x : r >= LO && r < HI ? (uint##W##_t)(T)r : (uint##W##_t)(INDEF); \
     }                                                                                            \
     FD_INLINE uint##W##_t F##_to_##KIND##W##_##MODE##_sat(FN x) {                                 \
         FN r = ROUND(x);                                                                         \
