@@ -65,13 +65,13 @@ void sub_1430fdc30(uint32_t a1)
         if (v1 == NULL) goto L_b11;
     }
     sub_1421b9400(v1);
-    sub_144d9c130(v1, 56);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 56);
 L_b11:
     v18 = *(ptr_u *)&g_147f0de60;
     *(uint64_u *)&g_14a1e8388 = 0;
     if (v18 != NULL) {
         sub_1421b9400(v18);
-        sub_144d9c130(v18, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 56);
     }
     *(uint64_u *)&g_147f0de60 = 0;
     return;

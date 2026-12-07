@@ -190,7 +190,7 @@ void sub_143808500(struct s_143808500_0 *a1, struct s_143808500_1 *a2)
                 v6 = *(uint128_u *)((void *)a2 + 32);
                 *(uint128_u *)&local_48[20] = *(uint128_u *)((void *)a2 + 20);
                 *(uint128_u *)&local_48[32] = v6;
-                sub_1438085a0(v4 + 120, local_48, v5);
+                ((void (*)(FD_ANYARGS))sub_1438085a0)(v4 + 120, local_48, v5);
             }
         }
     }

@@ -19,7 +19,7 @@ uint64_t sub_142968d40(struct s_142968d40_0 *a1, float a2)
     }
     v2 = f32_unordered(a2, 0.0f);
     if (f32_lessgreater(a2, 0.0f) || v2) {
-        sub_14522cf70(a1,   &v3);
+        ((uint64_t (*)(FD_ANYARGS))sub_14522cf70)(a1,   &v3);
         a1->f0x40_32 = v3;
         a1->f0x44_32 = a1->f0x30_32;
         a1->f0x48_8 = 1;

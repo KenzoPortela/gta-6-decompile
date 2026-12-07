@@ -8,7 +8,7 @@ uint64_t class_14640da50::vf170(struct s_1414c72a0_32 *a2)
 {
     uint64_t v1;
 
-    v1 = *(uint64_u *)(sub_1401d6090(this) + 920);
+    v1 = *(uint64_u *)(((char *)(sub_1401d6090(((struct class_146413570 *)(this))))) + 920);
     a2->f0x398_64 = v1;
     return v1;
 }

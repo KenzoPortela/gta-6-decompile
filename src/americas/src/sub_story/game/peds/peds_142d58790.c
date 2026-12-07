@@ -50,7 +50,7 @@ void sub_142d58790(struct s_141774370_0 *a1, struct s_142d58790_1 *a2)
     }
     v3 = (void *)(v2 + 1232);
     v4 = sub_14068e100(v3, 67);
-    v5 = sub_144dc06c0((uint32_t)v4, 67);
+    v5 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v4, 67);
     if ((uint32_t)v5 > *(uint32_u *)&g_14a94b120) {
         return;
     }

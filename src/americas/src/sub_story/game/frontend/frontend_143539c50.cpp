@@ -11,13 +11,13 @@ uint128_t class_14641c310::vf9(void *a2)
     void *v2, *v6, *v8;
 
     v1 = self->f0x40_32;
-    v2 = a2 + 48;
+    v2 = ((char *)(a2)) + 48;
     v3 = *(uint128_t *)v2;
     v4 = self->f0x44_32;
     v5 = self->f0x48_32;
-    v6 = a2 + 16;
+    v6 = ((char *)(a2)) + 16;
     v7 = rcpps(u128(0x4200000042000000, 0x4200000042000000));
-    v8 = a2 + 32;
+    v8 = ((char *)(a2)) + 32;
     v9 = v_fmuladd32x4(v_shuffle32x4(v5, v5, 0, 0, 0, 0), *(uint128_u *)v8, v_fmuladd32x4(v_shuffle32x4(v4, v4, 0, 0, 0, 0), *(uint128_u *)v6, v_fmuladd32x4(v_shuffle32x4(v1, v1, 0, 0, 0, 0), *(uint128_u *)a2, v3)));
     v10 = v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v7), u128(0x4200000042000000, 0x4200000042000000), u128(0x3f8000003f800000, 0x3f8000003f800000)), v7, v7);
     v11 = v_shuffle32x4(v9, v3, 0, 1, 2, 7);

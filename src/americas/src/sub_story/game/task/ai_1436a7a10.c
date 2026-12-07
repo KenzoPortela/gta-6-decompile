@@ -28,7 +28,7 @@ void class_1464c8b10__vf63(void)
             sub_1414e4fc0(v2, local_50);
         } else {
             sub_140177370(local_50, sub_142433a50(v1, v2->f0x1c0_64), 0xffffffff, 4);
-            sub_14173bd90(v2, local_50, 1, 4);
+            ((void (*)(FD_ANYARGS))sub_14173bd90)(v2, local_50, 1, 4);
         }
     }
     return;

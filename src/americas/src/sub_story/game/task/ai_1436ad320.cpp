@@ -7,5 +7,5 @@
 
 int32_t class_1464b7f40::sub_1436ad320(struct s_1400016d0_33 *a2)
 {
-    return sub_1436a6980(a2, this->vt->vf163__purecall(this));
+    return sub_1436a6980(a2, ((struct class_1463ca1c0 *)(this->vt->vf163__purecall(this))));
 }

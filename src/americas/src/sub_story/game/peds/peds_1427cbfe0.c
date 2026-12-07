@@ -54,7 +54,7 @@ void sub_1427cbfe0(uint32_t a1, uint32_t a2)
     *(uint64_u *)&local_d8[72] = 0;
     *(uint32_u *)&local_d8[80] = 0;
     *(uint8_t *)&local_d8[64] = 1;
-    if ((uint8_t)sub_1427cb890(a1, a2, local_d8, 1)   != 0 && *(uint32_u *)local_d8 != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1427cb890)(a1, a2, local_d8, 1)   != 0 && *(uint32_u *)local_d8 != 0) {
         sub_145449de0(local_80, local_d8);
         sub_143e4af40(local_80);
         *(v256_u *)local_138 = v256(0, 0, 0, 0);

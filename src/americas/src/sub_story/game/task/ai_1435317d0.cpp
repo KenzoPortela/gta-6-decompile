@@ -27,7 +27,7 @@ int32_t sub_1435317d0(struct s_1435317d0_0 *a1, struct s_140c29a80_1 *a2)
     if (v2 == 16) {
         return 0xffffffff;
     }
-    v3 = *(ptr_u *)&g_14a943c70;
+    v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a943c70));
     v4 = v3->f0x20_64;
     for (;;) {
         if ((uint32_t)v4 == 0x1fffe) break;
@@ -41,14 +41,14 @@ int32_t sub_1435317d0(struct s_1435317d0_0 *a1, struct s_140c29a80_1 *a2)
             *(uint32_u *)v10 = *(uint32_u *)v10 | v3->f0x30_32;
             v11 = (void *)v3->f0x0_64;
             if (v11 == NULL) break;
-            v12 = v11 + v3->f0x8_32 * (uint32_t)v4;
+            v12 = ((char *)(v11)) + v3->f0x8_32 * (uint32_t)v4;
             if (v3->f0x18_64 != 0) {
                 sub_14004c030(v3, v12);
             }
             ((struct class_146419750 *)((struct class_146419750 *)v12))->ctor(a2);
             v13 = a1->f0xa98_32;
             a1->f0xa98_32 = v13 + 1;
-            *(ptr_u *)((void *)a1 + ((int64_t)v13 << 3) + 2584) = v12;
+            *(ptr_u *)(((char *)((void *)a1)) + ((int64_t)v13 << 3) + 2584) = v12;
             return (uint64_t)v2;
         }
         v4 = v8 ? v4 : v7;

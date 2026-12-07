@@ -34,5 +34,5 @@ void sub_14338f4e0(struct s_14338f4e0_0 *a1)
     *(uint8_t *)(v4 + 84) = a1->f0x54_8;
     v6 = a1->f0x50_32;
     *(uint32_u *)(v4 + 80) = v6;
-    sub_144d9dab0(&g_149588618, (uint8_t)v6); return;
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149588618, (uint8_t)v6); return;
 }

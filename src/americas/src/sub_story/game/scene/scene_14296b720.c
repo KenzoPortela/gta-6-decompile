@@ -55,7 +55,7 @@ void sub_14296b720(struct s_14296b720_0 *a1)
     *(ptr_u *)&local_48[16] = (void *)sub_141b7b630;
     *(ptr_u *)&local_48[24] = (void *)sub_140004380;
     *(uint64_u *)&local_60[12] = v_shuffle32x4(v10, v10, 1, 0, 6, 7);
-    sub_1402e5b80(4, local_48, (__clobbered_r8 & 0xffffffffffffff00) | v9);
+    ((void * (*)(FD_ANYARGS))sub_1402e5b80)(4, local_48, (__clobbered_r8 & 0xffffffffffffff00) | v9);
     a1->f0x6c_8 = a1->f0x6c_8 & 0xdf;
     a1->f0x6d_8 = (a1->f0x6d_8 & 0xf8) | (v4 & 7);
     return;

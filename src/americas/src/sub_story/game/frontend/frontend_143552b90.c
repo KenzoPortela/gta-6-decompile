@@ -20,7 +20,7 @@ int32_t sub_143552b90(void)
             if (v4 == NULL) goto continue_b5;
             do {
                 v5 = (struct s_143552b90_32 *)v4->f0x8_64;
-                sub_144d9c130(v4, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 16);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = *(uint32_u *)&g_148d3bd50;

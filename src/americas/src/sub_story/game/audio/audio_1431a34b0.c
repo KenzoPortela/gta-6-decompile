@@ -664,7 +664,7 @@ void sub_1431a42c0(void *a1, int64_t a2, uint64_t a3, void *a4)
             v9 = *(uint32_u *)v7;
             *(uint32_u *)v8 = v9;
             *(uint128_u *)(v8 + 8) = *(uint128_u *)(v7 + 8);
-            sub_1411d61d0(v8 + 24, v7 + 24, v9);
+            ((struct s_1411d61d0_0 * (*)(FD_ANYARGS))sub_1411d61d0)(v8 + 24, v7 + 24, v9);
             v4 = v3;
         } while (v4 < v2);
     }

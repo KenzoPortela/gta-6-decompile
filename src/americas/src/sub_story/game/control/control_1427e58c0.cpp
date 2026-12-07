@@ -17,13 +17,13 @@ int8_t class_1462f44d0__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1427e5a40(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1427e5a40)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
     } else {
         local_18 = v2;
-        v3 = sub_14402c660((struct class_146209118 *)__noarg, &local_18);
+        v3 = sub_14402c660(((uint64_t)((struct class_146209118 *)__noarg)), &local_18);
     }
     return v3;
 }
@@ -37,14 +37,14 @@ void *class_1462f44d0__vf2(uint64_t a1, void *a2)
 uint64_t class_1462f44d0::vf10()
 {
     sub_144ec8b40();
-    sub_1427e5980(sub_1452459f0(), 0, 0);
-    return sub_140864100(this, 0x4bcd2941);
+    sub_1427e5980(((struct s_1427e5980_0 *)(sub_1452459f0())), 0, 0);
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_140864100)(((struct class_1462f1ef0 *)(this)), 0x4bcd2941)));
 }
 
 void class_1462f44d0__vf19(void)
 {
     sub_144ec8b40();
-    sub_1427e5980(sub_1452459f0(), 1, 0); return;
+    sub_1427e5980(((struct s_1427e5980_0 *)(sub_1452459f0())), 1, 0); return;
 }
 
 void sub_1427e5980(struct s_1427e5980_0 *a1, uint8_t a2, uint32_t a3)
@@ -93,12 +93,12 @@ void sub_1427e59f0(void *a1, uint8_t a2)
     uint8_t v4;
     uint64_t v5;
 
-    if (*(uint8_t *)(a1 + 24) == 1) {
-        *(uint8_t *)(a1 + 25) = a2;
+    if (*(uint8_t *)(((char *)(a1)) + 24) == 1) {
+        *(uint8_t *)(((char *)(a1)) + 25) = a2;
         return;
     }
-    *(uint8_t *)(a1 + 16) = a2;
-    v1 = *(ptr_u *)&g_14983c0e0;
+    *(uint8_t *)(((char *)(a1)) + 16) = a2;
+    v1 = ((struct s_140040120_33 *)(*(ptr_u *)&g_14983c0e0));
     v2 = v1->f0x8_16;
     if (v2 == 0) {
         return;
@@ -107,9 +107,9 @@ void sub_1427e59f0(void *a1, uint8_t a2)
     v4 = a2 ^ 1;
     v5 = 0;
     do {
-        v6 = *(ptr_u *)(v3 + (v5 << 3));
-        if (*(uint8_t *)(v6 + 1888) == 1) {
-            *(uint8_t *)(v6 + 1875) = v4;
+        v6 = *(ptr_u *)(((char *)(v3)) + (v5 << 3));
+        if (*(uint8_t *)(((char *)(v6)) + 1888) == 1) {
+            *(uint8_t *)(((char *)(v6)) + 1875) = v4;
         }
         v5 = v5 + 1;
     } while (v2 != v5);

@@ -53,11 +53,11 @@ uint64_t class_1463658f0::vf20(struct s_14004dc20_0 *a2)
     v3 = this->f0x24_8;
     local_48 = 0;
     local_4c = (uint32_t)1 << (v3 & 0x1f);
-    v4 = (struct s_141a2a7c0_1 *)sub_142deb4c0(v1, &local_4c, v2, this->f0x28_32, 0, &local_48);
+    v4 = (struct s_141a2a7c0_1 *)sub_142deb4c0(v1, &local_4c, v2, this->f0x28_32, 0, ((uint64_t)(&local_48)));
     if (v4 == NULL) {
         return 0;
     }
-    v5 = *(ptr_u *)&g_14ab56668;
+    v5 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v6 = v5->f0x20_64;
     for (;;) {
         if ((uint32_t)v6 == 0x1fffe) break;
@@ -71,13 +71,13 @@ uint64_t class_1463658f0::vf20(struct s_14004dc20_0 *a2)
             *(uint32_u *)v12 = *(uint32_u *)v12 | v5->f0x30_32;
             v13 = (void *)v5->f0x0_64;
             if (v13 == NULL) break;
-            v14 = v13 + v5->f0x8_32 * (uint32_t)v6;
+            v14 = ((char *)(v13)) + v5->f0x8_32 * (uint32_t)v6;
             if (v5->f0x18_64 != 0) {
                 sub_14004c030(v5, v14);
             }
-            sub_141a2a7c0(local_38, v4);
-            ((struct class_146405550 *)((struct class_146405550 *)v14))->ctor(local_38, 0, 1);
-            sub_143444450(v14, this->f0x28_32);
+            sub_141a2a7c0(((struct s_14055a920_0 *)(local_38)), v4);
+            ((struct class_146405550 *)((struct class_146405550 *)v14))->ctor(((struct s_1400f8e20_33 *)(local_38)), 0, 1);
+            sub_143444450(((struct class_146405550 *)(v14)), this->f0x28_32);
             if (this->f0x2c_8 != 1) {
                 return (uint64_t)v14;
             }
@@ -85,11 +85,11 @@ uint64_t class_1463658f0::vf20(struct s_14004dc20_0 *a2)
             if (v15 == NULL) {
                 return 0;
             }
-            v16 = (struct s_14020d670_0 *)sub_1404820f0(v15->f0x650_64);
+            v16 = (struct s_14020d670_0 *)sub_1404820f0(((struct class_146628a10 *)(v15->f0x650_64)));
             if (v16 == NULL) {
                 return 0;
             }
-            sub_14020d670(v16, v14, 0);
+            sub_14020d670(v16, ((struct class_1463ca1c0 *)(v14)), 0);
             return 0;
         }
         v6 = v10 ? v6 : v9;

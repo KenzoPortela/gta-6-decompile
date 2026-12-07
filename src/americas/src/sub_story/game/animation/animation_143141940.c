@@ -37,7 +37,7 @@ void sub_143141940(struct s_143141940_0 *a1, uint32_t a2)
     }
     *(uint64_u *)v2 = v3->f0x20_64;
     sub_144fefc30((void *)v3 + 24);
-    sub_144d9c130(v3, 40);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 40);
     a1->f0x10_32 = a1->f0x10_32 - 1;
     return;
 }

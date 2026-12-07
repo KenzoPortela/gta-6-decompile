@@ -29,6 +29,6 @@ void class_1464b1d60::vf46(void *a2)
     *(uint16_u *)v3 = v2;
     *(uint8_t *)(v3 + 2) = v4;
     *(uint8_t *)(v3 + 3) = 0;
-    sub_14570ffe0(this, v3);
+    sub_14570ffe0(((struct class_1464de9c0 *)(this)), ((struct s_140143bb0_42 *)(v3)));
     return;
 }

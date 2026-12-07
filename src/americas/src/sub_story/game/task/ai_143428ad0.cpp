@@ -15,11 +15,11 @@ void class_1465f6400::sub_143428ad0()
     if ((uint8_t)this->sub_1410eba20() != 0) {
         return;
     }
-    if ((uint8_t)this->sub_1410eb9d0(&g_146402a80, 1) != 0) {
+    if ((uint8_t)this->sub_1410eb9d0(((void *)(&g_146402a80)), 1) != 0) {
         return;
     }
     if (this->f0x10_f32 > 0.5f) {
-        v1 = *(ptr_u *)&g_14abb6918;
+        v1 = ((struct s_140004ce0_1 *)(*(ptr_u *)&g_14abb6918));
         *(v256_u *)local_28 = *(v256_u *)&g_146402a40;
         if (sub_144dd7510(*(uint32_u *)(v1->f0x0_64 + (this->f0xf4_32 & 0x1ffff) * v1->f0x8_32 + 156)) != 0) {
             *(uint32_u *)local_28 = 5;

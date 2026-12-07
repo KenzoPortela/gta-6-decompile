@@ -75,9 +75,9 @@ void sub_1430a4440(struct s_1430a4440_0 *a1, struct s_1430a4440_1 *a2)
 L_b13:
     v15 = sub_144debca0(v3);
     v16 = sub_144debcd0(v3);
-    sub_144debdd0(v3,   &v17);
-    sub_144debd00(v3,   &v18);
-    sub_144debda0(v3,   &v19);
+    ((void (*)(FD_ANYARGS))sub_144debdd0)(v3,   &v17);
+    ((void (*)(FD_ANYARGS))sub_144debd00)(v3,   &v18);
+    ((int8_t (*)(FD_ANYARGS))sub_144debda0)(v3,   &v19);
     if (as_f32((uint32_t)v10) > 1.0f || 0.0f > as_f32((uint32_t)v10)) {
         v17 = 0;
     } else {

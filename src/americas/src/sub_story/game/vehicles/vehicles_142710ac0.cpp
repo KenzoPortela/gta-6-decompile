@@ -12,7 +12,7 @@
 struct class_1462962f0 *class_1462962f0::ctor_2(struct s_1400016d0_33 *a2, struct class_14637e0e0 *a3, uint64_t a4)
 {
     ((struct class_14628cab0 *)((struct class_14628cab0 *)this))->ctor_2(a2, a3, a4);
-    this->vt = (void *)&g_1462962f0;
+    this->vt = ((struct class_1462962f0_vtbl *)((void *)&g_1462962f0));
     this->f0x10_32 = 394;
     if ((int32_t)a4 < 1730849161) {
         if ((uint32_t)a4 != 0xb262b71f && (uint32_t)a4 != 0x3c7036d9) {

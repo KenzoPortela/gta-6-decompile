@@ -17,9 +17,9 @@ void sub_1431aa940(struct s_144d9e2f0_0 *a1, void *a2, uint32_t a3, uint32_t a4,
     sub_144debac0(&local_50, sub_144d9e2f0(a1, a3));
     sub_144debac0(&local_58, sub_144d9e2f0(a1, a4));
     sub_144debac0(&local_60, sub_144d9e2f0(a1, v1));
-    sub_144debd30(local_50,   &v2);
-    sub_144debd30(local_58,   &v3);
-    sub_144debd30(local_60,   &v4);
+    ((int8_t (*)(FD_ANYARGS))sub_144debd30)(local_50,   &v2);
+    ((int8_t (*)(FD_ANYARGS))sub_144debd30)(local_58,   &v3);
+    ((int8_t (*)(FD_ANYARGS))sub_144debd30)(local_60,   &v4);
     *(uint128_t *)a2 = v_shuffle32x4(v_shuffle32x4(v2, v3, 0, 4, -1, -1), v4, 0, 1, 4, -1);
     return;
 }

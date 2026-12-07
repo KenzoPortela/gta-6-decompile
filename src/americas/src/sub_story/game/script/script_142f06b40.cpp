@@ -29,7 +29,7 @@ void *class_1463acd60::vf3(void *a2, struct s_142f06b40_2 *a3)
         v6 = (uint64_t)v2 << 2;
         v7 = 0;
         do {
-            if (*(uint32_u *)(v5 + v7) == v4) {
+            if (*(uint32_u *)(((char *)(v5)) + v7) == v4) {
                 v3 = this->f0x10_32;
                 *(uint32_u *)a2 = v3;
                 return a2;
@@ -43,20 +43,20 @@ void *class_1463acd60::vf3(void *a2, struct s_142f06b40_2 *a3)
             return a2;
         }
         v9 = (void *)this->f0x28_64;
-        v10 = v9 + ((uint64_t)v8 << 2);
+        v10 = ((char *)(v9)) + ((uint64_t)v8 << 2);
         for (;;) {
             v11 = *(uint32_u *)v9;
             if (v11 == 0) break;
             v12 = 0;
             do {
-                if (*(uint32_u *)(v5 + v12) == v11) {
+                if (*(uint32_u *)(((char *)(v5)) + v12) == v11) {
                     v3 = this->f0x10_32;
                     *(uint32_u *)a2 = v3;
                     return a2;
                 }
                 v12 = v12 + 4;
             } while (v6 != v12);
-            v9 = v9 + 4;
+            v9 = ((char *)(v9)) + 4;
             if (v9 == v10) {
                 v3 = this->f0x14_32;
                 *(uint32_u *)a2 = v3;

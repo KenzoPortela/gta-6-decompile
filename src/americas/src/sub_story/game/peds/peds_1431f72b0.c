@@ -70,5 +70,5 @@ uint64_t sub_1431f72b0(struct s_1431f72b0_0 *a1, uint32_t a2)
     if ((v3 & 1) == 0) {
         return   v2;
     }
-    return sub_140fc8c50(a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140fc8c50)(a1);
 }

@@ -37,8 +37,8 @@ void sub_142d55490(struct s_142d55490_0 *a1)
     }
     if (sub_1454eeef0(v1, 3000, 0) != 0) {
         v4 = sub_1410a9b10(a1);
-        sub_14246ab00(local_268, (uint32_t)v4, a1, v3);
-        sub_140365c60(local_268);
+        sub_14246ab00(((struct class_1466e56c0 *)(local_268)), (uint32_t)v4, a1, v3);
+        sub_140365c60(((struct s_14019a870_32 *)(local_268)));
         ((struct class_1466e56b8 *)((struct class_1466e56b8 *)local_268))->dtor();
     }
     return;

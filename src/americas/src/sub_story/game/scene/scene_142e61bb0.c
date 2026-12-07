@@ -13,7 +13,7 @@ void sub_142e61bb0(uint32_t a1)
         v1 = *(ptr_u *)&g_148765820;
         if (v1 != NULL) {
             sub_142e61bf0(v1);
-            sub_144d9c130(v1, 24);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 24);
         }
         *(uint64_u *)&g_148765820 = 0;
     }
@@ -53,7 +53,7 @@ void sub_142e61bf0(struct s_142e61bf0_0 *a1)
             v6 = (struct s_14256d920_0 *)v5->f0x8_64;
             if (v6 != NULL) {
                 sub_14256d920(v6);
-                sub_144d9c130(v6, 176);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 176);
                 v2 = a1->f0x8_32;
             }
             v5 = (struct s_142e61bf0_32 *)v5->f0x10_64;
@@ -82,7 +82,7 @@ L_b14:
             if (v11 == NULL) goto continue_b19;
             do {
                 v12 = (struct s_142e61bf0_33 *)v11->f0x10_64;
-                sub_144d9c130(v11, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 24);
                 v11 = v12;
             } while (v11 != NULL);
             v2 = a1->f0x8_32;

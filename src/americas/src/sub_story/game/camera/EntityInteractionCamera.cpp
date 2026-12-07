@@ -47,7 +47,7 @@ void class_1463b4f30::vf26(struct s_142f8f340_1 *a2)
     }
     v3 = v1->f0x10_32;
     if (v3 != 0) {
-        v4 = *(ptr_u *)&g_14ab73ae8;
+        v4 = ((struct s_140019090_34 *)(*(ptr_u *)&g_14ab73ae8));
         v5 = v4->f0x20_32;
         if (v5 != 0) {
             v6 = (void *)v4->f0x28_64;
@@ -56,31 +56,31 @@ void class_1463b4f30::vf26(struct s_142f8f340_1 *a2)
             v9 = v3 >> 7;
             for (;;) {
                 v10 = v9 & v7;
-                v11 = v6 + (uint64_t)v10 * 272;
+                v11 = ((char *)(v6)) + (uint64_t)v10 * 272;
                 v12 = *(uint128_t *)v11;
                 v13 = movemask8x16(v_eq8x16(v12, v_shuffle8x16(v8, v8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
                 if (v13 != 0) {
-                    v14 = v11 + 16;
+                    v14 = ((char *)(v11)) + 16;
                     v15 = (uint16_t)v13;
                     do {
                         v16 = ctz32(v15);
-                        if (*(uint32_u *)(v14 + (v16 << 4)) != v3) goto continue_142f8f3fd;
+                        if (*(uint32_u *)(((char *)(v14)) + (v16 << 4)) != v3) goto continue_142f8f3fd;
                         v17 = (v10 << 4) | v16;
                         if (v17 == -1) goto break_b24;
-                        v18 = sub_1403854c0(v6 + (uint64_t)(v17 >> 4) * 272 + ((v16 & 0xf) << 4) + 20, (void *)v1 + 20);
+                        v18 = ((uint64_t)(sub_1403854c0(((struct s_140018d40_32 *)(((char *)(v6)) + (uint64_t)(v17 >> 4) * 272 + ((v16 & 0xf) << 4) + 20)), ((char *)((void *)v1)) + 20)));
                         if (v18 == 0) goto break_b24;
                         v19 = this->f0x27e0_64;
                         if (v19 != 0) {
-                            sub_144165520(sub_144e74840(), v19);
+                            sub_144165520(((struct class_1465add40 *)(sub_144e74840())), v19);
                             this->f0x27e0_64 = 0;
                         }
-                        v20 = (void *)this + 0x27f0;
-                        if ((uint8_t)this->sub_142fb6490(v20, v1) == 0) goto break_b24;
-                        sub_142faf8a0(local_d8, v20, v1);
+                        v20 = ((char *)((void *)this)) + 0x27f0;
+                        if ((uint8_t)this->sub_142fb6490(((struct s_1402da0c0_46 *)(v20)), ((struct s_142fb6490_2 *)(v1))) == 0) goto break_b24;
+                        sub_142faf8a0(local_d8, ((struct s_140380920_0 *)(v20)), v1);
                         v21 = (float)(int64_t)(uint64_t)*(uint32_u *)&g_14a958358 * 0.001f;
-                        sub_144fc2180(0, &g_14678d1bb,   &v22);
-                        sub_144fc2180(0, "EntityInteractionCamera",   &v23);
-                        sub_144fc2180(0, &g_14678d1bb,   &v24);
+                        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v22);
+                        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "EntityInteractionCamera",   &v23);
+                        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v24);
                         *(uint64_u *)local_f8 = 0;
                         *(uint32_u *)&local_f8[8] = v23;
                         *(uint32_u *)&local_f8[12] = v22;
@@ -93,9 +93,9 @@ void class_1463b4f30::vf26(struct s_142f8f340_1 *a2)
                         *(uint64_u *)&local_d8[81] = 0;
                         *(uint32_u *)&local_d8[104] = v24;
                         *(uint64_u *)&local_d8[112] = v18;
-                        sub_1441662c0(sub_144e74840(), local_f8, (void *)this + 0x27e0);
+                        sub_1441662c0(((struct s_140096f50_158 *)(sub_144e74840())), ((struct s_1441662c0_1 *)(local_f8)), ((char *)((void *)this)) + 0x27e0);
                         v25 = (struct s_142f8f340_34 *)sub_144e74840();
-                        v26 = (struct s_142f8f340_35 *)sub_1441656b0(v25->f0x278_64, v25->f0x280_32, this->f0x27e0_64);
+                        v26 = (struct s_142f8f340_35 *)sub_1441656b0(((void *)(v25->f0x278_64)), v25->f0x280_32, this->f0x27e0_64);
                         if (v26 != NULL) {
                             v26->f0x4a1_8 = 1;
                         }

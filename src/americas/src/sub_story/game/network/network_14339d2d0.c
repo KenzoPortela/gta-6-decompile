@@ -52,7 +52,7 @@ void sub_14339d2d0(struct s_14339d2d0_0 *a1, uint8_t a2, uint32_t a3, struct s_1
     v8 = a4->f0x4_32;
     v9 = a4->f0x8_32;
     local_c8 = v_fmuladd32x4(v_shuffle32x4(v9, v9, 0, 0, 0, 0), *(uint128_u *)&local_88[32], v_fmuladd32x4(v_shuffle32x4(v8, v8, 0, 0, 0, 0), *(uint128_u *)&local_88[16], v_fmuladd32x4(*(uint128_t *)local_88, v_shuffle32x4(v7, v7, 0, 0, 0, 0), *(uint128_u *)&local_88[48])));
-    sub_144e75ec0(&local_c8, 0,   &v10);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_c8, 0,   &v10);
     if (as_f32((uint32_t)v10) > 22500.0f) {
         return;
     }

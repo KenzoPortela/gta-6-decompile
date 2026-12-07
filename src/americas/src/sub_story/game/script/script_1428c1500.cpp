@@ -14,22 +14,22 @@ void class_1462fb960::sub_1428c1500(uint32_t a2)
     if (v1 < 1) {
         return;
     }
-    v2 = (void *)this + 16;
-    v3 = (void *)this + (int64_t)v1 * 96 - 12;
+    v2 = ((char *)((void *)this)) + 16;
+    v3 = ((char *)((void *)this)) + (int64_t)v1 * 96 - 12;
     v4 = (int64_t)v1 + 1;
     do {
         if (*(uint32_u *)v3 == a2) {
             v5 = (int64_t)(int32_t)this->f0x5dd0_32 - 1;
             this->f0x5dd0_32 = v5;
-            v6 = v2 + v5 * 96;
+            v6 = ((char *)(v2)) + v5 * 96;
             v7 = *(v256_u *)v6;
-            v8 = *(v256_u *)(v6 + 32);
-            *(v256_u *)(v3 - 4) = *(v256_u *)(v6 + 64);
-            *(v256_u *)(v3 - 36) = v8;
-            *(v256_u *)(v3 - 68) = v7;
+            v8 = *(v256_u *)(((char *)(v6)) + 32);
+            *(v256_u *)(((char *)(v3)) - 4) = *(v256_u *)(((char *)(v6)) + 64);
+            *(v256_u *)(((char *)(v3)) - 36) = v8;
+            *(v256_u *)(((char *)(v3)) - 68) = v7;
         }
         v4 = v4 - 1;
-        v3 = v3 - 96;
+        v3 = ((char *)(v3)) - 96;
     } while (v4 > 1);
     return;
 }

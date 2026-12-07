@@ -189,7 +189,7 @@ void sub_1430ebe30(void)
             v8->f0x278_32 = 0;
             v8->f0x280_64 = 0;
             sub_145223f70(v8);
-            sub_144d9c130(v8, 168);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 168);
         continue_b9:
             v5 = v5 + 1;
             v6 = v6 + 16;

@@ -41,7 +41,7 @@ uint64_t class_1463695f0::vf19(struct s_14004dc20_0 *a2)
         v1 = (struct s_142cbd3d0_32 *)v3;
     }
     if (v3 != NULL) {
-        v1 = (struct s_142cbd3d0_32 *)sub_142dff7b0(v3, v4, this->f0x14_8, this->f0x15_8, this->f0x16_8);
+        v1 = (struct s_142cbd3d0_32 *)sub_142dff7b0(((struct s_1401b13b0_0 *)(v3)), v4, this->f0x14_8, this->f0x15_8, this->f0x16_8);
         if (this->f0x14_8 == 1) {
             v6 = this->f0x10_f32;
             if (v6 > 0.0f) {

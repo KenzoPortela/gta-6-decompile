@@ -19,15 +19,15 @@ float class_1463c1270::vf138()
     uint128_t local_a8;
     uint128_t local_98;
 
-    v1 = sub_144d9f7c0(*(uint32_u *)(this->f0x10_64 + 156));
-    v2 = (struct s_143096a10_33 *)sub_144ecfea0(v1);
+    v1 = ((uint64_t)(sub_144d9f7c0(*(uint32_u *)(this->f0x10_64 + 156))));
+    v2 = (struct s_143096a10_33 *)sub_144ecfea0(((void *)(v1)));
     v3 = v2->f0x10_32;
     local_98 = *(uint128_t *)v2;
-    sub_144edcc50(&local_98, v3, 1,   &v4);
-    v5 = (struct s_143096a10_34 *)sub_145033e90(v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_98, v3, 1,   &v4);
+    v5 = (struct s_143096a10_34 *)sub_145033e90(((void *)(v1)));
     v6 = v5->f0x10_32;
     local_a8 = *(uint128_t *)v5;
-    sub_144edcc50(&local_a8, v6, 1,   &v7);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_a8, v6, 1,   &v7);
     v8 = v_shuffle32x4(v7, v4, 0, 4, 2, 3);
     v9 = v_select32x4(v_fcmp_ole32x4(0, v8), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb));
     v10 = v_fadd32x4(v9, v8);

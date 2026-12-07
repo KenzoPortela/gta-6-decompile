@@ -83,7 +83,7 @@ int8_t sub_143a56df0(struct s_143a56df0_0 *a1, void *a2)
                     *(uint128_t *)local_a8 = *(uint128_t *)((void *)v8 + 48);
                 } else {
                     local_78 = *(uint128_t *)((void *)v8 + 96);
-                    sub_1417b1710(v9, v8->f0x330_64, local_a8, &local_78,   &v8);
+                    ((void (*)(FD_ANYARGS))sub_1417b1710)(v9, v8->f0x330_64, local_a8, &local_78,   &v8);
                 }
             }
         }

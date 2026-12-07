@@ -42,7 +42,7 @@ void sub_142a71b00(struct s_142a71b00_0 *a1, void *a2)
             sub_1458ef820(a1);
         }
         sub_140788ba0(v1);
-        sub_144d9c130(v1, 240);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 240);
     }
     a1->f0x271_8 = 1;
     v2 = *(ptr_u *)&g_149df79c8;

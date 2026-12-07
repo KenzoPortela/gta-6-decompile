@@ -11,7 +11,7 @@ int8_t class_1463b5390::vf30()
     uint8_t v2;
     struct s_142fc0e80_33 *v3;
 
-    v1 = (struct s_142fc0e80_32 *)sub_1412eaae0(this->f0x80_64);
+    v1 = (struct s_142fc0e80_32 *)sub_1412eaae0(((struct s_14006a130_0 *)(this->f0x80_64)));
     if (v1 == NULL || (v1->f0x150_32 & 0x30000) != 0x10000) {
         v2 = 0;
     } else {

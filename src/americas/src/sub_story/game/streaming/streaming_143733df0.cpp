@@ -23,7 +23,7 @@ int8_t class_1464ee890::vf6(uint64_t a2, void *a3)
     }
     local_28 = 0;
     VCALL(v1, 6)(v1, a2, &local_28);
-    v2 = *(ptr_u *)&g_14ab56668;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v3 = v2->f0x20_64;
     for (;;) {
         if ((uint32_t)v3 == 0x1fffe) break;
@@ -37,12 +37,12 @@ int8_t class_1464ee890::vf6(uint64_t a2, void *a3)
             *(uint32_u *)v9 = *(uint32_u *)v9 | v2->f0x30_32;
             v10 = (void *)v2->f0x0_64;
             if (v10 == NULL) break;
-            v11 = v10 + v2->f0x8_32 * (uint32_t)v3;
+            v11 = ((char *)(v10)) + v2->f0x8_32 * (uint32_t)v3;
             if (v2->f0x18_64 != 0) {
                 sub_14004c030(v2, v11);
             }
             v12 = sub_140e4d270(this->f0x18_32, this->f0x1c_32);
-            ((struct class_1463bdc70 *)((struct class_1463bdc70 *)v11))->ctor(local_28, (uint32_t)v12);
+            ((struct class_1463bdc70 *)((struct class_1463bdc70 *)v11))->ctor(((struct s_1400016d0_33 *)(local_28)), (uint32_t)v12);
             *(ptr_u *)a3 = v11;
             return v1 != NULL;
         }

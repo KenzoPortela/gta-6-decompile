@@ -42,7 +42,7 @@ int8_t class_1461a4b20::vf13(struct s_14294dc40_1 *a2, uint64_t a3)
     }
     v8 = this->vt->vf5(this);
     this->vt->vf2(this, local_58, v8);
-    v9 = sub_140ec6200(v2, v6, local_64, v4, v7, local_58, 1, 0);
+    v9 = sub_140ec6200(v2, v6, local_64, v4, v7, ((uint64_t)(local_58)), 1, 0);
     v10 = a2->f0xc8a4_f32;
     v11 = 1;
     if (v10 != -1.0f) {

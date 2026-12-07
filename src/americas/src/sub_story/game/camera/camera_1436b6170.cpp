@@ -18,7 +18,7 @@ uint64_t class_1464adfe0::vf50(void *a2)
     if (v1 == NULL) {
         v2 = 77;
     } else {
-        v3 = (struct s_1436b6170_34 *)sub_144f3ea40(v1->f0x650_64, 132);
+        v3 = (struct s_1436b6170_34 *)sub_144f3ea40(((struct class_146628a10 *)(v1->f0x650_64)), 132);
         if (v3 == NULL) {
             v2 = 65;
         } else {

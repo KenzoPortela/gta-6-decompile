@@ -16,7 +16,7 @@ void class_1463e3b00::vf6()
     struct s_1432cca20_33 *v10;
     int32_t v13;
 
-    v1 = *(ptr_u *)&g_149254a30;
+    v1 = ((struct s_140ed14d0_32 *)(*(ptr_u *)&g_149254a30));
     if (v1 == NULL) {
         return;
     }
@@ -35,8 +35,8 @@ void class_1463e3b00::vf6()
         v7 = (uint64_t)v4 << 2;
         v8 = 0;
         for (;;) {
-            v9 = *(uint32_u *)(v5 + v8);
-            v10 = v6 + v9;
+            v9 = *(uint32_u *)(((char *)(v5)) + v8);
+            v10 = ((struct s_140ed14d0_33 *)(((char *)(v6)) + v9));
             if (*(uint32_u *)((v9 != 0 ? (uint64_t)v10 : (uint64_t)v9) + 32) == v2) {
                 v11 = v4;
                 break;
@@ -58,8 +58,8 @@ void class_1463e3b00::vf6()
         v15 = (uint32_t)v13;
         for (;;) {
             v16 = (uint32_t)(v14 + v15) >> 1;
-            v17 = *(uint32_u *)(v5 + ((uint64_t)v16 << 2));
-            v10 = v6 + v17;
+            v17 = *(uint32_u *)(((char *)(v5)) + ((uint64_t)v16 << 2));
+            v10 = ((struct s_140ed14d0_33 *)(((char *)(v6)) + v17));
             v18 = *(uint32_u *)((v17 != 0 ? (uint64_t)v10 : (uint64_t)v17) + 32);
             if (v18 == v2) {
                 v11 = v12;
@@ -85,7 +85,7 @@ void class_1463e3b00::vf6()
     v20 = v19 - 4;
     v21 = 0;
     for (;;) {
-        v22 = v5 + v21;
+        v22 = ((char *)(v5)) + v21;
         v23 = *(uint32_u *)v22;
         if ((v23 == 0 ? (uint64_t)v23 : (uint64_t)v6 + v23) == (uint64_t)v10) break;
         v21 = v21 + 4;
@@ -94,7 +94,7 @@ void class_1463e3b00::vf6()
         }
     }
     if (v20 != v21) {
-        memmove(v22, v22 + 4, v19 - v21 - 4);
+        memmove(v22, ((char *)(v22)) + 4, v19 - v21 - 4);
         v11 = v1->f0x14_32;
     }
     v1->f0x14_32 = v11 - 1;

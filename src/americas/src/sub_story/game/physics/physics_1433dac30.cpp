@@ -18,12 +18,12 @@ struct class_1463fed20 *class_1463fed20::vf6()
 
 struct class_14659e650 *class_1463fed20__vf8(void)
 {
-    return *(ptr_u *)&g_146b1fcf0;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146b1fcf0));
 }
 
 struct class_1463fed20 *class_1463fed20::ctor(struct class_1463fed20 *a2)
 {
-    this->vt = (void *)&g_1463fed20;
+    this->vt = ((struct class_1463fed20_vtbl *)((void *)&g_1463fed20));
     this->f0xc_32 = 0;
     this->f0x8_32 = a2->f0x8_32;
     this->f0xc_32 = a2->f0xc_32;

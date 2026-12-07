@@ -444,7 +444,7 @@ void sub_1429dfb90(void)
                 if (v77 == NULL) goto continue_b116;
                 do {
                     v78 = (struct s_1429dfb90_48 *)v77->f0x8_64;
-                    sub_144d9c130(v77, 16);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v77, 16);
                     v74 = v74 - 1;
                     v77 = v78;
                 } while (v77 != NULL);
@@ -609,7 +609,7 @@ void sub_1429dfb90(void)
             do {
                 v128 = *(uint64_u *)(v125 + v127 + 8);
                 if (v128 != 0) {
-                    sub_144d9c130(v128, 4);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v128, 4);
                 }
                 v127 = v127 + 16;
             } while (v126 != v127);

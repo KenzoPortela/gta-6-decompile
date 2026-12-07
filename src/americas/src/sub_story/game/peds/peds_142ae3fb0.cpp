@@ -19,7 +19,7 @@ int32_t class_1463246b0::vf25()
         v5 = 0;
         v2 = 0;
         do {
-            v6 = *(ptr_u *)(v3 + v5);
+            v6 = *(ptr_u *)(((char *)(v3)) + v5);
             if (v6 == NULL) {
                 v7 = 0;
             } else {

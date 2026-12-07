@@ -34,8 +34,8 @@ int32_t class_14649e920::vf50(struct s_1436c0590_1 *a2)
     if ((uint8_t)sub_14286be30() == 0) {
         return 180;
     }
-    v1 = *(ptr_u *)&g_14a9b3e18;
-    if ((uint8_t)sub_140bc3240(v1->f0xbf4_32, v1->f0xbf8_64, 0xa549d9fc) != 0) {
+    v1 = ((struct s_140001200_32 *)(*(ptr_u *)&g_14a9b3e18));
+    if ((uint8_t)sub_140bc3240(v1->f0xbf4_32, ((void *)(v1->f0xbf8_64)), 0xa549d9fc) != 0) {
         return 380;
     }
     v2 = (struct s_1436c0590_33 *)a2->f0x0_64;
@@ -65,7 +65,7 @@ int32_t class_14649e920::vf50(struct s_1436c0590_1 *a2)
         if (v6 != NULL) {
             v7 = (struct s_1436c0590_36 *)v6->f0x10_64;
             if (v7 != NULL) {
-                if ((uint8_t)sub_143622e40(v7->f0x18_64) != 0) {
+                if ((uint8_t)sub_143622e40(((struct s_140001140_16 *)(v7->f0x18_64))) != 0) {
                     return 180;
                 }
             }

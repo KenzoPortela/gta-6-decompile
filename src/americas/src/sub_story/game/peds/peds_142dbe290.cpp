@@ -5,5 +5,5 @@
 
 uint64_t class_146378420::vf1()
 {
-    return sub_140ec0930(this);
+    return sub_140ec0930(((struct s_140ec0890_2 *)(this)));
 }

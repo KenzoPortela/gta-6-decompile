@@ -19,7 +19,7 @@ uint64_t sub_142f7bf20(uint32_t a1)
             v2 = *(uint32_u *)v1;
             if (v2 != 0) {
                 sub_141aaa7a0(&local_14, v2, 0);
-                v1 = (struct s_142f7bf20_32 *)sub_1427c5a70(v2, local_14, 0);
+                v1 = (struct s_142f7bf20_32 *)((uint64_t (*)(FD_ANYARGS))sub_1427c5a70)(v2, local_14, 0);
             }
         }
     }

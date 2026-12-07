@@ -20,11 +20,11 @@ int8_t class_1464edd80::vf6(struct s_14004dc20_0 *a2, void *a3)
     uint128_t local_48;
     uint8_t local_38[24];
 
-    v1 = sub_144e6ea00(a2, this->f0x10_32);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
     if (v1 == 0) {
         return v1 != 0;
     }
-    v2 = *(ptr_u *)&g_14ab56668;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v3 = v2->f0x20_64;
     for (;;) {
         if ((uint32_t)v3 == 0x1fffe) break;
@@ -38,7 +38,7 @@ int8_t class_1464edd80::vf6(struct s_14004dc20_0 *a2, void *a3)
             *(uint32_u *)v9 = *(uint32_u *)v9 | v2->f0x30_32;
             v10 = (void *)v2->f0x0_64;
             if (v10 == NULL) break;
-            v11 = v10 + v2->f0x8_32 * (uint32_t)v3;
+            v11 = ((char *)(v10)) + v2->f0x8_32 * (uint32_t)v3;
             if (v2->f0x18_64 != 0) {
                 sub_14004c030(v2, v11);
             }

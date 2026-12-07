@@ -16,7 +16,7 @@ int32_t class_1464ce270::vf50()
     if (v2 == 0x1ffff) {
         v3 = 33;
     } else {
-        v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+        v4 = ((struct s_14000b5b0_33 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
         if (v4 == NULL) {
             v3 = 33;
         } else {

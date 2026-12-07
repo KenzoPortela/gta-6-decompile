@@ -82,7 +82,7 @@ float sub_1438ce660(struct s_1438ce660_0 *a1, uint8_t a2)
             v13 = (void *)v12 + 3288;
             sub_140b8d670(v13, 0);
             v14 = v12->f0xe0e_8;
-            sub_142822850(v13, (uint8_t)(v4 > v14 ? v4 : v14), 1.0f,   &v15);
+            ((void (*)(FD_ANYARGS))sub_142822850)(v13, (uint8_t)(v4 > v14 ? v4 : v14), 1.0f,   &v15);
             v5 = as_u32(f32_min_x86(as_f32(v5), as_f32((uint32_t)v15)));
         }
     }

@@ -16,7 +16,7 @@ void class_1463f5250::vf1()
     uint32_t v3, v4, v6;
     uint32_t local_2c;
 
-    v1 = *(ptr_u *)&g_149dc62b8;
+    v1 = ((struct class_1463a0480 *)(*(ptr_u *)&g_149dc62b8));
     if (v1 == NULL) {
         return;
     }
@@ -43,7 +43,7 @@ void class_1463f5250::vf1()
 
 struct class_14659e650 *class_1463f5250__vf2(void)
 {
-    return *(ptr_u *)&g_146b096a0;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146b096a0));
 }
 
 void sub_143305e30(struct class_1463f5250 *a1, uint32_t a2)

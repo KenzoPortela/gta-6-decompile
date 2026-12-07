@@ -31,8 +31,8 @@ int8_t class_1464f0090::vf4(struct s_14004dc20_0 *a2)
     if (v3 == NULL) {
         return 0;
     }
-    sub_145224aa0(local_78, v2);
-    if ((uint8_t)sub_144a4a340(v1, local_78, 1) != 0) {
+    sub_145224aa0(((struct s_1400ff690_0 *)(local_78)), v2);
+    if ((uint8_t)sub_144a4a340(v1, ((struct s_1401013c0_1 *)(local_78)), 1) != 0) {
         v4 = (struct s_14372da30_33 *)sub_1406b8d70(v3);
         v5 = v4->f0xcc_f32;
         if (this->f0x18_8 != 1) {

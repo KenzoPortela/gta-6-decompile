@@ -76,19 +76,19 @@ L_b13:
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
     v9 = (void *)a2->f0x1e0_64;
-    v10 = (void *)this + 9888;
-    v11 = (void *)this + 9568;
+    v10 = ((char *)((void *)this)) + 9888;
+    v11 = ((char *)((void *)this)) + 9568;
     v12 = (uint32_t)v8 << 3;
     v13 = 0;
     v1 = 0;
     do {
-        v14 = *(ptr_u *)(v9 + v13);
+        v14 = ((struct s_140014c20_0 *)(*(ptr_u *)(((char *)(v9)) + v13)));
         if (v14 == NULL) goto continue_b21;
         v15 = v14->f0x8_32;
         if (v15 == 0x66552816) {
-            sub_142fb65b0(v10, v14, sub_1440b8dc0(v4));
+            sub_142fb65b0(((struct class_1463b44d8 *)(v10)), ((struct s_142fa9960_1 *)(v14)), ((struct s_142fb65b0_2 *)(sub_1440b8dc0(((struct s_1440b8dc0_0 *)(v4))))));
         } else if (v15 == 0x702277e0) {
-            sub_142fb65b0(v11, v14, sub_1418bcb80(v4));
+            sub_142fb65b0(((struct class_1463b44d8 *)(v11)), ((struct s_142fa9960_1 *)(v14)), ((struct s_142fb65b0_2 *)(sub_1418bcb80(v4))));
             this->vt->vf24(this);
             v1 = (v1 & 0xffffffffffffff00) | 1;
         }

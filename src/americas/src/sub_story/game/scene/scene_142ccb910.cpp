@@ -20,7 +20,7 @@ int8_t class_146350040::vf17(struct s_140001440_32 *a2, struct s_140003340_34 *a
     }
     v1 = (struct s_142ccb910_32 *)sub_144da10f0(a2->f0x9c_32);
     if (v1 != NULL) {
-        v2 = (struct s_142ccb910_33 *)sub_1452dd690(v1->f0x650_64);
+        v2 = (struct s_142ccb910_33 *)sub_1452dd690(((struct class_146628a10 *)(v1->f0x650_64)));
         if (v2 != NULL) {
             if ((uint8_t)sub_14053a920((__clobbered_rcx & 0xffffffffffffff00) | v2->f0xa87_8) != 0) {
                 return 1;

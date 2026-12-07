@@ -18,7 +18,7 @@ struct class_146408130 *class_146373ff0__vf11(uint64_t a1, uint64_t a2, struct s
     struct class_146408130 *v10;
     uint8_t local_20[16];
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -32,12 +32,12 @@ struct class_146408130 *class_146373ff0__vf11(uint64_t a1, uint64_t a2, struct s
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_146408130 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
-            sub_14055a8d0(a3->f0x0_64, a3->f0x8_32, local_20);
-            ((struct class_146408130 *)(v10))->ctor_2(local_20, 0);
+            sub_14055a8d0(((void *)(a3->f0x0_64)), a3->f0x8_32, ((struct s_14055a920_0 *)(local_20)));
+            ((struct class_146408130 *)(v10))->ctor_2(((struct s_1400f8e20_33 *)(local_20)), 0);
             return v10;
         }
         v2 = v6 ? v2 : v5;

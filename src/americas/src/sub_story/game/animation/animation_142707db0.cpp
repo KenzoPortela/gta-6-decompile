@@ -12,7 +12,7 @@ struct class_14624ef00 *class_14624ef00::ctor(uint8_t a2)
     this->f0x1c_8 = this->f0x1c_8 & 0xe0;
     this->f0x20_8 = this->f0x20_8 & 0xf0;
     this->f0x10_32 = 0x9fd3d3a9;
-    this->vt = (void *)&g_14624ef00;
+    this->vt = ((struct class_14624ef00_vtbl *)((void *)&g_14624ef00));
     this->f0x28_8 = a2;
     return this;
 }
@@ -29,7 +29,7 @@ struct class_14624ef00 *class_14624ef00::vf1()
         v1->f0x20_8 = v1->f0x20_8 & 0xf0;
         v1->f0x28_8 = this->f0x28_8;
         v1->f0x10_32 = 0x9fd3d3a9;
-        v1->vt = (void *)&g_14624ef00;
+        v1->vt = ((struct class_14624ef00_vtbl *)((void *)&g_14624ef00));
     }
     return v1;
 }

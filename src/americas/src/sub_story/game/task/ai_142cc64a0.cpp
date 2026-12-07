@@ -33,7 +33,7 @@ uint64_t class_146365840::vf19(struct s_14004dc20_0 *a2)
     v3 = this->f0xc_8;
     local_28 = 0;
     local_2c = (uint32_t)1 << (v3 & 0x1f);
-    v4 = (void *)sub_142deb4c0(v1, &local_2c, v2, 0, 0, &local_28);
+    v4 = (void *)sub_142deb4c0(v1, &local_2c, v2, 0, 0, ((uint64_t)(&local_28)));
     if (v4 == NULL) {
         v1 = (struct s_142cc64a0_33 *)v4;
     } else {

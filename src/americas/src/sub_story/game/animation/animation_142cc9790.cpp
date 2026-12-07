@@ -31,7 +31,7 @@ void class_146364080::vf19(struct s_14004dc20_0 *a2)
     } else {
         v4 = v1;
     }
-    v5 = sub_144e6ea00(a2, this->f0x8_32);
+    v5 = ((uint64_t)(sub_144e6ea00(a2, this->f0x8_32)));
     if (v5 == 0) {
         return;
     }
@@ -45,6 +45,6 @@ void class_146364080::vf19(struct s_14004dc20_0 *a2)
     *(uint32_u *)&local_48[16] = v7;
     *(ptr_u *)&local_30[24] = (void *)sub_140004380;
     *(uint32_u *)&local_48[20] = v6;
-    sub_1402e5b80(4, local_30);
+    sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_30)));
     return;
 }

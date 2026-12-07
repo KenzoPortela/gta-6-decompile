@@ -44,7 +44,7 @@ void *class_146483610::vf14(void *a2, struct s_14002dec0_36 *a3)
                 v9 = (uint64_t)v7 << 3;
                 v10 = 0;
                 do {
-                    v11 = *(ptr_u *)(v8 + v10);
+                    v11 = ((struct s_14003b570_1 *)(*(ptr_u *)(((char *)(v8)) + v10)));
                     if (v11 != NULL) {
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 0))(v11, 0x6c0b56e7)   != 0) {
                             v3 = v11->f0x20_32;
@@ -67,7 +67,7 @@ void *class_146483610::vf14(void *a2, struct s_14002dec0_36 *a3)
                 v15 = (uint64_t)v13 << 3;
                 v16 = 0;
                 do {
-                    v11 = *(ptr_u *)(v14 + v16);
+                    v11 = ((struct s_14003b570_1 *)(*(ptr_u *)(((char *)(v14)) + v16)));
                     if (v11 != NULL) {
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 0))(v11, 0x6c0b56e7)   != 0) {
                             v3 = v11->f0x20_32;

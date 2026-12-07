@@ -12,7 +12,7 @@ uint64_t sub_1430524f0(struct s_1430524f0_0 *a1, struct s_1430524f0_1 *a2)
     uint128_t v2;
     struct class_14647d620 *v3;
 
-    v1 = (struct class_14647d620 *)sub_14581e9d0((void *)a1 - 256,   &v2);
+    v1 = (struct class_14647d620 *)((int32_t (*)(FD_ANYARGS))sub_14581e9d0)(((char *)((void *)a1)) - 256,   &v2);
     a2->f0x0_32 = v2;
     if ((a1->f0x48_8 & 8) == 0) {
         v3 = (struct class_14647d620 *)sub_144f97130(24);

@@ -165,7 +165,7 @@ int32_t sub_1430c4470(struct class_1466503a0 *a1)
     v1 = (struct s_1430c4470_32 *)a1->f0x10_64;
     v2 = (struct s_1430c4470_33 *)a1->f0xb68_64;
     if (v2 == NULL) {
-        v2 = (struct s_1430c4470_33 *)sub_144d9c160(40, 8);
+        v2 = (struct s_1430c4470_33 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(40, 8);
         if (v2 == NULL) {
             v3 = (struct s_1430c4470_33 *)a1->f0xb68_64;
             if (v3 == NULL) {
@@ -187,7 +187,7 @@ int32_t sub_1430c4470(struct class_1466503a0 *a1)
             }
         }
         sub_144e510e0(v3);
-        sub_144d9c130(v3, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 40);
         v2 = (struct s_1430c4470_33 *)a1->f0xb68_64;
         if (v2 == NULL) {
             return 0;

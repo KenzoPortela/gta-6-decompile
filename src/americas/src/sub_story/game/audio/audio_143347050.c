@@ -703,7 +703,7 @@ break_b12:
         }
     }
 break_b164:
-    sub_143347e70((void *)a1 + 16, local_90, local_fc,   &v197);
+    ((void (*)(FD_ANYARGS))sub_143347e70)((void *)a1 + 16, local_90, local_fc,   &v197);
     if (*(uint8_t *)&local_90[16] == 1) {
         v198 = *(uint32_u *)&local_90[12];
         v197 = v198 & 0xf;

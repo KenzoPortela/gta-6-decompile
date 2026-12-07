@@ -12,7 +12,7 @@ struct class_14650be00 *sub_143799560(void)
     struct class_14650be00 *v1;
     uint32_t v2;
 
-    v1 = (struct class_14650be00 *)sub_144d9c160(24, 8);
+    v1 = (struct class_14650be00 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(24, 8);
     if (v1 == NULL) {
         return v1;
     }

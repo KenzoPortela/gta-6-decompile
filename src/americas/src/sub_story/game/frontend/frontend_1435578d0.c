@@ -25,7 +25,7 @@ void sub_1435578d0(struct s_1435578d0_0 *a1)
     do {
         v6 = *(uint64_u *)(a1->f0x10_64 + v3);
         if (v6 != 0) {
-            sub_144d9c130(v6, 48);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 48);
             v5 = a1->f0x18_16;
         }
         v4 = v4 + 1;

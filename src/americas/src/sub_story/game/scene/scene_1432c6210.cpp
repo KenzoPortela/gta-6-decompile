@@ -26,9 +26,9 @@ void class_1463e9f00::vf3()
     v4 = (uint64_t)v1 << 2;
     v5 = 0;
     do {
-        v6 = *(uint32_u *)(v2 + v5);
+        v6 = *(uint32_u *)(((char *)(v2)) + v5);
         v7 = (void *)(v6 == 0 ? (uint64_t)v6 : (uint64_t)v3 + v6);
-        v8 = v7 + 26;
+        v8 = ((char *)(v7)) + 26;
         if (*(uint8_t *)v8 == 1) {
             ((struct class_1463e5380 *)((struct class_1463e5380 *)v7))->vf4((uint64_t)(0));
             *(uint8_t *)v8 = 0;

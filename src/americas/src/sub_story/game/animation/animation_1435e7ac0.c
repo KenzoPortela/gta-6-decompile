@@ -20,7 +20,7 @@ int8_t sub_1435e7ac0(struct s_1435e7ac0_0 *a1)
     if (v2->f0x2d_8 != 0) {
         v3 = (uint64_t)sub_1435e7c70;
     } else {
-        sub_141309940(v2->f0x65_8, v2->f0x70_32, 128);
+        ((void (*)(FD_ANYARGS))sub_141309940)(v2->f0x65_8, v2->f0x70_32, 128);
         sub_141643b10(v2);
         v3 = *(uint64_u *)&local_69[65];
     }

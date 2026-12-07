@@ -49,7 +49,7 @@ int32_t class_1464f6410::vf4(struct s_14004dc20_0 *a2)
         return rbx;
     }
     v5 = v4->f0x8_64;
-    v6 = (void *)v4 + 64;
+    v6 = ((char *)((void *)v4)) + 64;
     v7 = sub_144db6280(v5);
     v8 = 0;
     for (;;) {

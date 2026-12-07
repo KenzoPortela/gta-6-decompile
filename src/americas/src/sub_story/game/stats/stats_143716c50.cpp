@@ -61,7 +61,7 @@ int8_t class_1464f96b0::vf4(struct s_14004dc20_0 *a2)
         v2 = this->f0x14_8 == 0;
         return v2;
     }
-    v6 = (struct s_143716c50_32 *)sub_140603290(v4, v1);
+    v6 = (struct s_143716c50_32 *)sub_140603290(((struct s_140049600_0 *)(v4)), ((struct s_1400016d0_33 *)(v1)));
     if ((uint8_t)(uint64_t)v6 != 0) {
         v1 = v6;
         v2 = this->f0x14_8 == 0;
@@ -98,7 +98,7 @@ int8_t class_1464f96b0::vf4(struct s_14004dc20_0 *a2)
         v2 = this->f0x14_8 == 0;
         return v2;
     }
-    v15 = (struct s_143716c50_32 *)sub_144eb37f0((void *)v14 + 64);
+    v15 = (struct s_143716c50_32 *)sub_144eb37f0(((char *)((void *)v14)) + 64);
     if (v15 != v1) {
         v1 = v15;
         v2 = this->f0x14_8 == 0;
@@ -117,7 +117,7 @@ int8_t class_1464f96b0::vf4(struct s_14004dc20_0 *a2)
         return v2;
     }
     if ((uint8_t)(v3->f0xfa_8 - 7) <= 1) {
-        v18 = (struct s_143716c50_32 *)sub_1406e4300(v3);
+        v18 = (struct s_143716c50_32 *)sub_1406e4300(((struct s_1400016d0_33 *)(v3)));
         if ((uint8_t)(uint64_t)v18 != 0) {
             v1 = v18;
             v2 = this->f0x14_8 == 0;
@@ -186,14 +186,14 @@ L_b38:
             if ((uint8_t)sub_141402560(v28) != 0) {
                 v29 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
                 v30 = this->f0x14_8;
-                v1 = (struct s_143716c50_32 *)sub_145d97350(v3, v29);
+                v1 = (struct s_143716c50_32 *)sub_145d97350(((struct s_140049600_0 *)(v3)), v29);
                 v2 = v30 == (uint8_t)(uint64_t)v1;
                 return v2;
             }
             if ((uint8_t)sub_1403f61b0(v28) != 0) {
                 v29 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
                 v30 = this->f0x14_8;
-                v1 = (struct s_143716c50_32 *)sub_145d97350(v3, v29);
+                v1 = (struct s_143716c50_32 *)sub_145d97350(((struct s_140049600_0 *)(v3)), v29);
                 v2 = v30 == (uint8_t)(uint64_t)v1;
                 return v2;
             }
@@ -202,14 +202,14 @@ L_b38:
     if ((v26 & 0x100c0) != 0) {
         v29 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
         v30 = this->f0x14_8;
-        v1 = (struct s_143716c50_32 *)sub_145d97350(v3, v29);
+        v1 = (struct s_143716c50_32 *)sub_145d97350(((struct s_140049600_0 *)(v3)), v29);
         v2 = v30 == (uint8_t)(uint64_t)v1;
         return v2;
     }
     if (((v26 & 0x400) | (v14->f0x14_32 & 0x40)) != 0) {
         v29 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
         v30 = this->f0x14_8;
-        v1 = (struct s_143716c50_32 *)sub_145d97350(v3, v29);
+        v1 = (struct s_143716c50_32 *)sub_145d97350(((struct s_140049600_0 *)(v3)), v29);
         v2 = v30 == (uint8_t)(uint64_t)v1;
         return v2;
     }
@@ -218,10 +218,10 @@ L_b38:
     if (v32 == 0) {
         v33 = v31;
     } else {
-        if ((uint32_t)sub_1450e52e0(v32 + 16, 151) != 0) {
+        if ((uint32_t)sub_1450e52e0(((void *)(v32 + 16)), 151) != 0) {
             v29 = 0;
             v30 = this->f0x14_8;
-            v1 = (struct s_143716c50_32 *)sub_145d97350(v3, v29);
+            v1 = (struct s_143716c50_32 *)sub_145d97350(((struct s_140049600_0 *)(v3)), v29);
             v2 = v30 == (uint8_t)(uint64_t)v1;
             return v2;
         }
@@ -231,11 +231,11 @@ L_b38:
     if (v20 == NULL || ((v20->f0x8b_8 & 1) == 0 && (v20->f0x117_8 & 1) == 0)) {
         v20 = (struct s_143716c50_32 *)sub_144da28f0(v33);
         if ((uint8_t)(uint64_t)v20 != 0) {
-            v20 = (struct s_143716c50_32 *)sub_14092e600(v1, 1, (__clobbered_r8 & 0xffffffffffffff00) | 1, 0);
+            v20 = (struct s_143716c50_32 *)sub_14092e600(((struct s_1400016d0_33 *)(v1)), 1, (__clobbered_r8 & 0xffffffffffffff00) | 1, 0);
             if ((uint8_t)(uint64_t)v20 == 0) {
                 v29 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
                 v30 = this->f0x14_8;
-                v1 = (struct s_143716c50_32 *)sub_145d97350(v3, v29);
+                v1 = (struct s_143716c50_32 *)sub_145d97350(((struct s_140049600_0 *)(v3)), v29);
                 v2 = v30 == (uint8_t)(uint64_t)v1;
                 return v2;
             }

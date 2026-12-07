@@ -270,7 +270,7 @@ uint64_t sub_142e62190(uint32_t a1)
         v3 = *(ptr_u *)(v2 + ((uint64_t)(uint32_t)v1 << 3));
         if (v3 != NULL) {
             sub_142e61ef0(v3);
-            sub_144d9c130(v3, 144);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 144);
             v2 = *(uint64_u *)&g_147c81ff0;
         }
         v4 = *(uint32_u *)&g_147c81ff8 - 1;

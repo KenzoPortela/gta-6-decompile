@@ -17,7 +17,7 @@ void class_1464836f0::vf1(struct s_1400095e0_35 *a2, uint64_t a3, uint32_t a4)
     v2 = (void *)this->f0x8_64;
     v3 = (uint32_t)v1 << 4;
     for (;;) {
-        v4 = v2 + 8;
+        v4 = ((char *)(v2)) + 8;
         v5 = *(ptr_u *)v4;
         if (v5 == NULL) goto continue_b5;
         v6 = *(ptr_u *)v2;
@@ -30,7 +30,7 @@ void class_1464836f0::vf1(struct s_1400095e0_35 *a2, uint64_t a3, uint32_t a4)
         if (v3 == 16) {
             return;
         }
-        v2 = v2 + 16;
+        v2 = ((char *)(v2)) + 16;
         v3 = v3 - 16;
     }
     VCALL(v5, 1)(v5, a2, a3, a4); return;

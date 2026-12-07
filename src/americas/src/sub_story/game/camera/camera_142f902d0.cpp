@@ -13,7 +13,7 @@ int8_t class_1463b5c60::vf60()
 
     v1 = (struct s_1458d0810_0 *)this->f0x2a70_64;
     if (v1 != NULL) {
-        sub_142faf860(this->f0x80_64,   &v2);
+        ((void (*)(FD_ANYARGS))sub_142faf860)(this->f0x80_64,   &v2);
         sub_1458d0810(v1, v2);
     }
     return 1;

@@ -176,7 +176,7 @@ int8_t sub_14305e5c0(uint64_t a1, uint32_t a2, struct s_14305e5c0_2 *a3)
     if (a3 != NULL) {
         v1 = (struct s_14305e5c0_32 *)sub_1403854c0(a3->f0x8_64, &local_14);
         if (v1 != NULL) {
-            sub_14305e2f0(v1, __noarg, a3->f0x14_32,   &v2);
+            ((void (*)(FD_ANYARGS))sub_14305e2f0)(v1, __noarg, a3->f0x14_32,   &v2);
             v3 = (struct s_14305e5c0_32 *)a3->f0x0_64;
             v4 = v3->f0x30_32;
             if (v4 <= 2) {

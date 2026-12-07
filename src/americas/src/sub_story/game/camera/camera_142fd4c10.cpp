@@ -14,5 +14,5 @@ void *class_1463b6740::vf5(uint64_t a2, void *a3, uint64_t a4, uint64_t a5)
     if (v2 == 0 || a3 == NULL || v2 == 0x6d328f52) {
         return v1;
     }
-    return VCALL(a3, 74)(a3, v2, a4, a4);
+    return ((void *)(VCALL(a3, 74)(a3, v2, a4, a4)));
 }

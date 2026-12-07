@@ -6,5 +6,5 @@
 
 int32_t class_1464b27a0::vf50(void *a2)
 {
-    return sub_1436b3be0(this, (void *)this + 48, a2, 0);
+    return sub_1436b3be0(((struct class_146488ca0 *)(this)), ((struct s_1401013c0_1 *)(((char *)((void *)this)) + 48)), a2, 0);
 }

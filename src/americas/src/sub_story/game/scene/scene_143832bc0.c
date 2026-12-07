@@ -49,7 +49,7 @@ struct s_143832bc0_16 *sub_143832bc0(struct s_140830a10_0 *a1)
         sub_141a012f0(v5, v5->f0x20_64);
         sub_141a01300(v5, v3);
     } while (v3 != NULL);
-    return sub_143d13430(v1);
+    return ((struct s_14002eb40_36 * (*)(FD_ANYARGS))sub_143d13430)(v1);
 }
 
 void sub_143832c60(struct s_14105dc80_0 *a1)

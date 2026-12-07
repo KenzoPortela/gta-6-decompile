@@ -23,14 +23,14 @@ int8_t class_14650da80::vf5(struct s_140086830_43 *a2)
     uint128_t local_38;
 
     v1 = a2->f0x8_8;
-    v2 = *(ptr_u *)a2->f0x0_64;
-    v3 = sub_140a22d30(v2, v1);
+    v2 = ((struct s_1406d3150_0 *)(*(ptr_u *)a2->f0x0_64));
+    v3 = ((uint64_t)(sub_140a22d30(v2, v1)));
     v4 = (void *)sub_140a22e50(v2, v1);
-    v5 = sub_142e8e6c0(*(uint64_u *)(*(uint64_u *)&g_14a9ec5b0 + 8), v4, v3);
+    v5 = ((uint64_t)(sub_142e8e6c0(((struct s_140613120_0 *)(*(uint64_u *)(*(uint64_u *)&g_14a9ec5b0 + 8))), v4, v3)));
     if (v5 == 0) {
         v6 = 2;
     } else {
-        local_58 = *(uint128_t *)(v4 + 112);
+        local_58 = *(uint128_t *)(((char *)(v4)) + 112);
         sub_144dc3790(&local_58, &local_38);
         local_68 = *(uint128_t *)(v5 + 112);
         sub_144dc3790(&local_68, &local_48);

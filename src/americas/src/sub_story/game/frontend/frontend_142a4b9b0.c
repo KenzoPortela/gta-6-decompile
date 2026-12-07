@@ -60,9 +60,9 @@ int32_t class_146319480__vf14(uint64_t a1, struct s_142a4ba10_1 *a2)
     v10 = as_f32((uint32_t)-(int32_t)(0.0f < v5) & as_u32(v8));
     v11 = f32_fma(v10, v10, v9 * v9);
     v12 = as_f32(rsqrtss(as_u32(v11)));
-    acosf(f32_fma(-v10, 0.0f, v9) * (v12 * 0.5f) * f32_fma(v12, v11 * v12, -3.0f),   &v13);
+    acosf(f32_fma(-v10, 0.0f, v9) * (v12 * 0.5f) * f32_fma(v12, v11 * v12, -3.0f));
     v14 = insert128(v13, as_u32(as_f32((uint32_t)v13) * 57.295776f), 0, 32);
-    sub_140623aa0(v1->f0x18_64, v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < v10), v14, insert128(0x42652ee0, as_u32(f32_fma(-as_f32((uint32_t)v13), 57.295776f, -0.0f)), 0, 32)), v14);
+    ((void (*)(FD_ANYARGS))sub_140623aa0)(v1->f0x18_64, v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < v10), v14, insert128(0x42652ee0, as_u32(f32_fma(-as_f32((uint32_t)v13), 57.295776f, -0.0f)), 0, 32)), v14);
     return 2;
 }
 

@@ -23,7 +23,7 @@ uint64_t class_1463f5110::vf1()
         return (uint64_t)v1;
     }
     v2 = 0;
-    v3 = (void *)v1 + 536;
+    v3 = ((struct s_1400682f0_33 *)(((char *)((void *)v1)) + 536));
     do {
         v4 = this->f0x28_16;
         if (v4 == 0) goto continue_b8;
@@ -32,7 +32,7 @@ uint64_t class_1463f5110::vf1()
         v7 = v3->f0x8_64 + ((uint64_t)v2 << 3);
         v8 = *(uint32_u *)(v7 + 4);
         v9 = 0;
-        while (*(uint32_u *)(v5 + v9) != v8) {
+        while (*(uint32_u *)(((char *)(v5)) + v9) != v8) {
             v9 = v9 + 4;
             if (v6 == v9) goto continue_b8;
         }

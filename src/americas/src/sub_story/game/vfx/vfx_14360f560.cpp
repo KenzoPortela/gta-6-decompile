@@ -23,10 +23,10 @@ uint64_t class_146479480::vf9(struct s_14360f560_1 *a2)
         v3 = (uint64_t)v1 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v2 + v4);
+            v5 = ((struct s_14020e2e0_33 *)(*(ptr_u *)(((char *)(v2)) + v4)));
             if (v5 == NULL) goto continue_b5;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 0))(v5, 0x24e7293a)   == 0) goto continue_b5;
-            v6 = (struct s_14360f560_33 *)sub_144e6ea00(v5->f0x20_64, 0);
+            v6 = (struct s_14360f560_33 *)sub_144e6ea00(((struct s_14004dc20_0 *)(v5->f0x20_64)), 0);
             if (v6 == NULL) {
                 return 0;
             }

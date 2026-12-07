@@ -48,11 +48,11 @@ int8_t sub_142bc5b70(struct s_142bc5b70_0 *a1, uint32_t a2)
         if (v6 == 0) {
             v3 = v5;
         } else {
-            memcpy(v5, a1->f0x8_64, (uint64_t)v6 << 2,   &v3);
+            ((uint64_t (*)(FD_ANYARGS))memcpy)(v5, a1->f0x8_64, (uint64_t)v6 << 2,   &v3);
         }
         v7 = a1->f0x8_64;
         if (v7 != 0) {
-            sub_144d9c130(v7,   &v3);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v7,   &v3);
         }
         a1->f0x8_64 = (uint64_t)v5;
         a1->f0x0_32 = v4;

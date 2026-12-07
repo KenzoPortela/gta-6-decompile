@@ -15,5 +15,5 @@ struct s_1400016d0_33 *class_1463662a0::vf19(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return v1;
     }
-    return sub_14343a750(v1, this->f0xc_32);
+    return ((struct s_1400016d0_33 *)(uint64_t)(sub_14343a750(v1, this->f0xc_32)).reg[0]);
 }

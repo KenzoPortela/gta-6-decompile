@@ -420,7 +420,7 @@ void sub_142742ff0(struct s_142742ff0_0 *a1)
                 v29 = (v24 << 5) + v27;
                 v30 = (void *)(v29 + 16);
                 *(ptr_u *)local_90 = v30;
-                sub_1403c9020(v30, 0);
+                ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)(v30, 0);
                 v31 = v26 + (uint64_t)v28;
                 v32 = (void *)(v31 + 16);
                 v33 = (void *)(v29 + 32);

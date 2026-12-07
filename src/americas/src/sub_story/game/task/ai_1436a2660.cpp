@@ -20,7 +20,7 @@ uint64_t class_1464e22b0::vf71(struct s_1401af510_1 *a2, struct s_1436a2660_2 *a
     if ((uint64_t)v2 == 0x1ffff) {
         return (uint64_t)v2;
     }
-    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+    v3 = ((struct s_140002320_36 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
     if (v3 == NULL) {
         return (uint64_t)v2;
     }
@@ -34,7 +34,7 @@ uint64_t class_1464e22b0::vf71(struct s_1401af510_1 *a2, struct s_1436a2660_2 *a
     }
     v6 = v3->f0x0_64;
     if (v6 != 0) {
-        v2 = (struct s_1436a2660_33 *)sub_14286ead0(a3->f0x0_64, v6 + (uint32_t)(uint64_t)v2 * v3->f0x8_32);
+        v2 = (struct s_1436a2660_33 *)sub_14286ead0(((struct s_1400016d0_33 *)(a3->f0x0_64)), v6 + (uint32_t)(uint64_t)v2 * v3->f0x8_32);
         if ((uint8_t)(uint64_t)v2 == 0) {
             v2 = (struct s_1436a2660_33 *)a3->f0x8_64;
             if (v2->f0xf00_64 == 0) {

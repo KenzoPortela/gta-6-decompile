@@ -24,11 +24,11 @@ int32_t class_14638b620::vf4()
     }
     v3 = *(uint64_u *)&g_147c82090;
     if (v3 == 0) {
-        v3 = sub_145d13f90();
+        v3 = ((uint64_t)(sub_145d13f90()));
     }
     v4 = v2 ? 0 : (uint32_t)(uint64_t)v1 - *(uint32_u *)&g_14ab83ec0;
     local_14 = v4;
-    sub_145d14050(v3 + 16, &local_14, (uint8_t)v4);
+    ((void (*)(FD_ANYARGS))sub_145d14050)(v3 + 16, &local_14, (uint8_t)v4);
     *(uint8_t *)(v3 + 34) = 1;
     *(uint8_t *)(v3 + 33) = *(uint8_t *)(v3 + 32);
     *(uint8_t *)(v3 + 36) = 1;

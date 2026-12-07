@@ -35,7 +35,7 @@ void sub_1435fa220(struct s_1435fa220_0 *a1)
                 goto continue_b13;
             }
             v9 = (uint64_t)v6 << 3;
-            v10 = (void *)sub_144d9c140(4, v9 + 128, 0);
+            v10 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, v9 + 128, 0);
             if (v6 != 0) {
                 v11 = 0;
                 do {

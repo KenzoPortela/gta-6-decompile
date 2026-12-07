@@ -22,7 +22,7 @@ uint64_t class_1463f91a0::vf10(uint64_t a2, struct s_1400016d0_33 *a3)
     *(uint128_u *)&local_d1[17] = 0;
     *(uint64_u *)&local_61[81] = 0;
     *(uint128_u *)&local_61[65] = 0;
-    sub_1404dd290(local_e4, a3, this->f0x10_32, 0xbc9403c8, 1, 0, local_70, local_e0, local_a8);
+    sub_1404dd290(local_e4, a3, this->f0x10_32, 0xbc9403c8, 1, 0, ((uint64_t)(local_70)), ((uint64_t)(local_e0)), ((uint64_t)(local_a8)));
     v1 = *(uint64_u *)&local_61[81];
     if (v1 != 0) {
         ((fn_t)v1)((uint64_t)local_61 & 0xfffffffffffffff0);

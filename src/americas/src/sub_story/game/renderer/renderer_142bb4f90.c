@@ -123,7 +123,7 @@ void sub_142bb5000(void)
     if (v17 != 0) {
         sub_144d9c130(v17);
     }
-    sub_144d9c130(v1, 184);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 184);
     *(uint64_u *)&g_147c181f8 = 0;
     return;
 }

@@ -36,7 +36,7 @@ int32_t sub_1430da440(struct s_1430da440_0 *a1, void *a2, uint128_t a3)
     v3 = a1->f0x60_32;
     v4 = (void *)a1 + 16;
     sub_140cf6da0(local_148, v1, *(uint64_u *)(*(uint64_u *)(class_1462e6510__vf36((struct class_1462e6510 *)a1->f0x0_64) + 128) + 64), v4, v3, local_c8, (uint8_t)v2, 0);
-    sub_14190d170(a1->f0xe8_64, a1->f0x190_64,   &v5);
+    ((void (*)(FD_ANYARGS))sub_14190d170)(a1->f0xe8_64, a1->f0x190_64,   &v5);
     v6 = sub_14190d380(local_108, v1, *(uint64_u *)(*(uint64_u *)(class_1462e6510__vf36((struct class_1462e6510 *)a1->f0x0_64) + 128) + 64), a3, 0x7e58c0a0, 0x103ca38a, (uint32_t)v5, 1);
     v7 = *(uint128_t *)local_148;
     v8 = *(uint32_u *)local_108;

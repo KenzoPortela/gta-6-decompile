@@ -32,7 +32,7 @@ void class_146505540::sub_143819010(uint32_t a2, uint32_t a3)
     v5 = (uint64_t)v3 << 3;
     v6 = 0;
     for (;;) {
-        v7 = *(ptr_u *)(v4 + v6);
+        v7 = ((struct s_143819010_33 *)(*(ptr_u *)(((char *)(v4)) + v6)));
         sub_140019da0(*(uint32_u *)(v7->f0x10_64 + 12), &local_3c);
         if (local_3c == a3) break;
         v6 = v6 + 8;

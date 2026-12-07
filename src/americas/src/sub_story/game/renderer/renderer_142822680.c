@@ -216,7 +216,7 @@ uint64_t sub_142822a50(struct s_142822a50_0 *a1, struct s_142822a50_1 *a2)
         v2 = *(uint32_u *)&g_14a9b3f50;
         a2->f0x0_32 = (uint32_t)sub_14501bc80(sub_14501bc50(local_28), v2);
         sub_14501bda0(v1->f0x308_64, v1->f0x2a45_8, &local_28, v1->f0x2a6c_16, v1->f0x2a6e_8);
-        v3 = sub_14501bc80(sub_14501bc50(local_28), v2,   &v1);
+        v3 = ((uint128_t (*)(FD_ANYARGS))sub_14501bc80)(sub_14501bc50(local_28), v2,   &v1);
         a2->f0x4_32 = v3 ^ u128(0x8000000080000000, 0x8000000080000000);
     }
     return (uint64_t)v1;

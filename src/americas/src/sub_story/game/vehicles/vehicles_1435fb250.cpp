@@ -36,18 +36,18 @@ int8_t class_146472ae0::vf3(uint64_t a2, uint32_t a3, struct s_140005a50_0 *a4)
     }
     v5 = a4->f0x0_32;
     if (v5 != 0x1ffff) {
-        v6 = *(ptr_u *)&g_14abb6918;
+        v6 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
         v7 = v5 & 0x1ffff;
         v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
         if ((~v8 & v6->f0x30_32) == 0) {
             if ((v8 & 0x7fe0000) == (v5 & 0xfffe0000)) {
                 v9 = (void *)v6->f0x0_64;
                 if (v9 != NULL) {
-                    v10 = (struct s_1435fb250_33 *)sub_144f3aef0(*(uint32_u *)(v9 + v7 * v6->f0x8_32 + 156));
+                    v10 = (struct s_1435fb250_33 *)sub_144f3aef0(*(uint32_u *)(((char *)(v9)) + v7 * v6->f0x8_32 + 156));
                     if (v10 == NULL) {
                         return 0;
                     }
-                    v11 = sub_141ad1580(v10->f0xa50_64);
+                    v11 = sub_141ad1580(((struct s_1401fc5c0_39 *)(v10->f0xa50_64)));
                     return v4 == (uint32_t)v11;
                 }
             }

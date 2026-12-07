@@ -47,9 +47,9 @@ uint64_t class_146369490::vf19(struct s_14004dc20_0 *a2)
                 return v5;
             }
         }
-        v6 = *(ptr_u *)&g_14abbe8c8;
+        v6 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abbe8c8));
         v7 = (uint32_t)((v5 - v6->f0x0_64) / v6->f0x8_32) & 0x1ffff;
-        *(uint32_u *)((void *)v1 + 1696) = (*(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2)) & 0xfffe0000) | v7;
+        *(uint32_u *)(((char *)((void *)v1)) + 1696) = (*(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2)) & 0xfffe0000) | v7;
         v1 = (struct s_142cbd5e0_32 *)(uint64_t)v7;
     }
     return (uint64_t)v1;

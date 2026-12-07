@@ -7,5 +7,5 @@
 void class_1462fbbf0::vf1()
 {
     this->f0xc_32 = 0;
-    sub_143b26fb0((void *)this + 8); return;
+    sub_143b26fb0(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 8))); return;
 }

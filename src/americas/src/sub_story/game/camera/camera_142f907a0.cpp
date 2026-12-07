@@ -36,7 +36,7 @@ int32_t class_1463b5c60::vf86(struct s_1400016d0_33 *a2)
     v5 = (struct s_142f907a0_36 *)v4->f0x28_64;
     if (v5 != NULL) {
         v6 = (void *)v5->f0x10_64;
-        if ((*(uint8_t *)(v6 + 866) & 0x20) != 0 || (*(uint8_t *)(v6 + 845) & 0x10) != 0) {
+        if ((*(uint8_t *)(((char *)(v6)) + 866) & 0x20) != 0 || (*(uint8_t *)(((char *)(v6)) + 845) & 0x10) != 0) {
             return 0;
         }
     }

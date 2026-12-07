@@ -10,12 +10,12 @@
 
 uint64_t class_146625c00::vf4(struct s_1436cc020_0 *a2)
 {
-    return sub_1436cbff0(a2, this->f0x8_32, this->f0xc_32);
+    return ((uint64_t)(sub_1436cbff0(a2, this->f0x8_32, this->f0xc_32)));
 }
 
 struct class_14659e650 *class_146625c00__vf5(void)
 {
-    return *(ptr_u *)&g_146d31a10;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146d31a10));
 }
 
 struct s_1436cbff0_16 *sub_1436cbff0(struct s_1436cc020_0 *a1, uint32_t a2, uint32_t a3)

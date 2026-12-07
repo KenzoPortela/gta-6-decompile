@@ -27,7 +27,7 @@ void sub_14381a6f0(struct s_14381a6f0_0 *a1, struct s_14381a6f0_1 *a2, struct s_
         if (v3 != NULL) {
             v4 = v3->f0xa8_f32;
             if (!(a3->f0x10_f32 >= v4)) {
-                v5 = *(ptr_u *)&g_14ab7f658;
+                v5 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
                 ((struct class_1462505a0 *)((struct class_1462505a0 *)local_e0))->ctor(a1, (uint128_t)(uint32_t)-(int32_t)(0.0f < v4) & (uint128_t)as_u32(v3->f0xa4_f32 / v4));
                 v5->vt->vf1(v5, local_e0, 0);
                 ((struct class_146209880 *)((struct class_146209880 *)local_e0))->dtor();

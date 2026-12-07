@@ -19,6 +19,6 @@ struct s_1400016d0_33 *class_14635f660::vf19(struct s_142cd7250_1 *a2)
     if (v2 == NULL) {
         return v2;
     }
-    v3 = *(ptr_u *)&g_14abb6918;
-    return sub_1404071b0(v2, (v1->f0x0_32 & 0x1ffff) * v3->f0x8_32 + v3->f0x0_64, (void *)this + 8);
+    v3 = ((struct s_140004ce0_1 *)(*(ptr_u *)&g_14abb6918));
+    return ((struct s_1400016d0_33 *)(sub_1404071b0(v2, ((struct s_14003d350_38 *)((v1->f0x0_32 & 0x1ffff) * v3->f0x8_32 + v3->f0x0_64)), ((struct s_1403feb80_0 *)(((char *)((void *)this)) + 8)))));
 }

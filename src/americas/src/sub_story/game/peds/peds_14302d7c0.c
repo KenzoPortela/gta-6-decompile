@@ -13,5 +13,5 @@ uint64_t sub_14302d7c0(struct s_14302d7c0_0 *a1)
     if (v1 == NULL) {
         return   (uint64_t)v1;
     }
-    return sub_1440b93f0(v1, a1->f0x0_32);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1440b93f0)(v1, a1->f0x0_32);
 }

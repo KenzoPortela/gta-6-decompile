@@ -26,7 +26,7 @@ uint64_t class_14637e0e0::vf17(struct s_1400ff690_0 *a2, struct s_1400016d0_33 *
     if (a3 == NULL) {
         return sub_142ddc300(this, a2);
     }
-    local_48 = *(uint128_t *)((void *)a3 + 112);
+    local_48 = *(uint128_t *)(((char *)((void *)a3)) + 112);
     sub_144dc3790(&local_48, &local_38);
     local_58 = local_38;
     v1 = (struct s_145224ba0_1 *)sub_142dfb950(this, &local_58, 3.4028235e38f);
@@ -46,9 +46,9 @@ uint64_t class_14637e0e0::vf17(struct s_1400ff690_0 *a2, struct s_1400016d0_33 *
         if (v1 == NULL) {
             return sub_142ddc300(this, a2);
         }
-        sub_145118560(a2);
+        sub_145118560(((struct s_1401013c0_1 *)(a2)));
     } else {
-        sub_145118560(a2);
+        sub_145118560(((struct s_1401013c0_1 *)(a2)));
     }
-    return sub_145224ba0(a2, v1, 0);
+    return sub_145224ba0(((struct s_1401013c0_1 *)(a2)), v1, 0);
 }

@@ -23,7 +23,7 @@ struct class_14636eaa0 *class_146371380::vf1()
     if (v1 != NULL) {
         ((struct class_14636eaa0 *)(v1))->ctor(local_d8);
     }
-    sub_141a7c310(v1, sub_1413975d0(this->f0x3c0_32));
+    sub_141a7c310(((struct class_14636b4e0 *)(v1)), ((struct s_1400016d0_33 *)(sub_1413975d0(this->f0x3c0_32))));
     ((struct class_1463cf2e0 *)((struct class_1463cf2e0 *)v1))->vf10(this->f0x3d8_32);
     *(ptr_u *)local_d8 = (void *)&g_1466e5550;
     *(uint32_u *)&local_d8[28] = 0;

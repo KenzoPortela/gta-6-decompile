@@ -39,14 +39,14 @@ void class_14635fc90::vf19(struct s_14004dc20_0 *a2)
     if (v1 == NULL || v2 == NULL) {
         return;
     }
-    v4 = *(ptr_u *)&g_14ab72e08;
+    v4 = ((struct s_1400f70b0_0 *)(*(ptr_u *)&g_14ab72e08));
     local_180 = 260;
     local_17c = 260;
     v5 = this->f0x18_32;
     v6 = this->f0x1c_32;
-    local_178 = *(uint128_t *)((void *)v1 + 112);
+    local_178 = *(uint128_t *)(((char *)((void *)v1)) + 112);
     sub_144dc3790(&local_178, local_168);
-    v7 = (uint32_t)sub_1453e2820(v4, local_168, v5, local_158, v6, &local_180, &local_17c, 0);
+    v7 = (uint32_t)sub_1453e2820(v4, local_168, v5, ((uint64_t)(local_158)), v6, ((uint64_t)(&local_180)), ((uint64_t)(&local_17c)), 0);
     if (v7 < 1) {
         return;
     }

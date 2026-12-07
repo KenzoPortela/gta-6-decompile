@@ -58,7 +58,7 @@ int8_t sub_1438cf150(struct s_1438cf150_0 *a1, void *a2, void *a3, struct s_1405
                 }
                 v5 = (struct s_1438cf150_34 *)sub_144fa4cb0(*(uint64_u *)&g_14ab7f650, a4, 0);
                 if (v5 == NULL || (int8_t)v5->f0xa6_8 >= 0) {
-                    sub_14059ed50(&local_148, a4,   &v5);
+                    ((void (*)(FD_ANYARGS))sub_14059ed50)(&local_148, a4,   &v5);
                     if (local_148 == 0) {
                         *(uint32_u *)a2 = 64;
                         return 0;

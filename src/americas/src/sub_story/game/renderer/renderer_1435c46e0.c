@@ -14,7 +14,7 @@ int32_t sub_1435c46e0(struct s_1435c46e0_0 *a1)
         v2 = v1;
         for (;;) {
             a1->f0x8_32 = v2 + 1;
-            sub_1412bba60((void *)a1 + ((uint64_t)(uint32_t)v2 << 4) + 12, __noarg);
+            ((void * (*)(FD_ANYARGS))sub_1412bba60)((void *)a1 + ((uint64_t)(uint32_t)v2 << 4) + 12, __noarg);
             v3 = a1->f0x8_32;
             if (v3 > 6) {
                 v4 = v3;

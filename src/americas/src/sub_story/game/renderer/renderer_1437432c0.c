@@ -16,5 +16,5 @@ void sub_1437432c0(struct s_1437432c0_0 *a1, float a2)
         return;
     }
     a1->f0x2c_32 = ((uint32_t)(uint8_t)f32_to_i64_trunc(a2 * 255.0f) << 16) | (v1 & 0xff00ffff);
-    sub_1450b6bd0(a1, (uint8_t)v1); return;
+    ((int8_t (*)(FD_ANYARGS))sub_1450b6bd0)(a1, (uint8_t)v1); return;
 }

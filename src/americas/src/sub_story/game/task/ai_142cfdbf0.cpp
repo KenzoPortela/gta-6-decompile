@@ -11,7 +11,7 @@ uint64_t class_14634d550::vf59(uint64_t a2, struct s_14118cdc0_2 *a3)
 
     v1 = (void *)this->f0x118_64;
     if (v1 == NULL) {
-        return sub_1458dcd10(__noarg, __noarg, a3);
+        return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_1458dcd10)(__noarg, __noarg, a3)));
     }
     return VCALL(v1, 59)(v1, a2, a3);
 }

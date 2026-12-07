@@ -46,7 +46,7 @@ __regs_t sub_14381a9f0(struct s_14381a9f0_0 *a1, uint64_t a2, struct s_14381a9f0
     uint32_t v7, v8, v10, v12, v13;
     struct s_14381a9f0_33 *v9;
 
-    v1 = (struct s_14381a9f0_32 *)sub_14381a970(a1->f0x8_64 & 0xfffffffffffffff0, a2,   &v2);
+    v1 = (struct s_14381a9f0_32 *)((uint64_t (*)(FD_ANYARGS))sub_14381a970)(a1->f0x8_64 & 0xfffffffffffffff0, a2,   &v2);
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   v2);
     }
@@ -78,7 +78,7 @@ __regs_t sub_14381a9f0(struct s_14381a9f0_0 *a1, uint64_t a2, struct s_14381a9f0
             v8 = v12;
         }
     }
-    sub_14381a980(v1, v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)v5)), v5, v4),   &v2);
+    ((void (*)(FD_ANYARGS))sub_14381a980)(v1, v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)v5)), v5, v4),   &v2);
     v13 = ((a3->f0x8_32 >> 5) & 0x20) | (v1->f0x58_32 & 0xffffffdf);
     v1->f0x58_32 = v13;
     return __regs(  v13,   v2);

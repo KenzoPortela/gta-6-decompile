@@ -27,5 +27,5 @@ struct s_1412da940_0 *class_1462fafd0::vf2()
         sub_142847340(v1, 4);
         sub_142847340(v1, 6);
     }
-    return sub_142847390(v1, (void *)this + 8);
+    return ((struct s_1412da940_0 *)(sub_142847390(v1, ((struct s_140040120_33 *)(((char *)((void *)this)) + 8)))));
 }

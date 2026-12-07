@@ -13,8 +13,8 @@ struct class_14632d520 *class_14632d520::vf1()
     v1 = (struct class_14632d520 *)sub_140871a00();
     if (v1 != NULL) {
         ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
-        v1->vt = (void *)&g_14632d520;
-        *(v256_u *)((void *)v1 + 160) = *(v256_u *)((void *)this + 160);
+        v1->vt = ((struct class_14632d520_vtbl *)((void *)&g_14632d520));
+        *(v256_u *)(((char *)((void *)v1)) + 160) = *(v256_u *)(((char *)((void *)this)) + 160);
         v1->f0x10_32 = 422;
     }
     return v1;

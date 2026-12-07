@@ -23,7 +23,7 @@ int32_t sub_14332a4a0(void)
 void sub_14332a4b0(void *a1, struct s_14161b600_2 *a2, void *a3, uint8_t a4)
 {
     if (a4 == 0) {
-        sub_14332a4c0(a1, a2, a3); return;
+        sub_14332a4c0(((uint64_t)(a1)), a2, a3); return;
     }
     return;
 }
@@ -37,7 +37,7 @@ void sub_14332a4c0(uint64_t a1, struct s_14161b600_2 *a2, void *a3)
     void *v9, *v10;
     uint128_t local_38;
 
-    v1 = *(ptr_u *)&g_148568a78;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_148568a78));
     if (v1 == NULL) {
         return;
     }
@@ -57,13 +57,13 @@ void sub_14332a4c0(uint64_t a1, struct s_14161b600_2 *a2, void *a3)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
             local_38 = *(uint128_t *)a3;
             ((struct class_1463ebb80 *)((struct class_1463ebb80 *)v10))->ctor(a1, a2, &local_38);
-            sub_141158ad0(v10); return;
+            sub_141158ad0(((struct s_140086830_43 *)(v10))); return;
         }
         v2 = v6 ? v2 : v5;
     }
@@ -84,7 +84,7 @@ void sub_14332a5b0(uint64_t a1, struct s_14161b600_2 *a2, void *a3)
     void *v9, *v10;
     uint128_t local_38;
 
-    v1 = *(ptr_u *)&g_148568a78;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_148568a78));
     if (v1 == NULL) {
         return;
     }
@@ -104,14 +104,14 @@ void sub_14332a5b0(uint64_t a1, struct s_14161b600_2 *a2, void *a3)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
             local_38 = *(uint128_t *)a3;
             ((struct class_1463ebb10 *)((struct class_1463ebb10 *)v10))->ctor(a1, a2, &local_38);
             *(ptr_u *)v10 = (void *)&g_1463f7ee0;
-            sub_141158ad0(v10); return;
+            sub_141158ad0(((struct s_140086830_43 *)(v10))); return;
         }
         v2 = v6 ? v2 : v5;
     }

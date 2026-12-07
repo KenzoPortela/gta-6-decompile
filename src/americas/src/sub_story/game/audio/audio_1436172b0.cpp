@@ -20,13 +20,13 @@ void *class_1464759c0::vf1(void *a2, struct s_14004dc20_0 *a3)
         *(uint32_u *)a2 = v2;
         return a2;
     }
-    v3 = sub_144d9f7c0(v1->f0x9c_32);
+    v3 = ((uint64_t)(sub_144d9f7c0(v1->f0x9c_32)));
     if (v3 == 0) {
         v2 = 0;
         *(uint32_u *)a2 = v2;
         return a2;
     }
-    v4 = *(uint32_u *)(sub_144edcaf0(v3) + 12);
+    v4 = *(uint32_u *)(sub_144edcaf0(((void *)(v3))) + 12);
     if (v4 > 4) {
         v2 = 0;
         *(uint32_u *)a2 = v2;

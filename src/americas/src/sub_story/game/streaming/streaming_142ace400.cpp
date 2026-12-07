@@ -14,7 +14,7 @@ int8_t class_14632eaa0::vf6()
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    v1 = sub_142ace460(this->f0x10_32);
+    v1 = ((uint64_t)(sub_142ace460(this->f0x10_32)));
     if (v1 == 0) {
         v2 = 0;
     } else {

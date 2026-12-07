@@ -53,7 +53,7 @@ struct s_14002fc40_0 *class_1463be4b0::vf33()
     if (v1 == NULL) {
         return v1;
     }
-    return sub_1409c4a90(v1, 0, 0);
+    return ((struct s_14002fc40_0 *)(sub_1409c4a90(v1, 0, 0)));
 }
 
 int32_t sub_14304cbb0(struct class_1463be4b0 *a1, struct s_14304cbb0_1 *a2)
@@ -61,10 +61,10 @@ int32_t sub_14304cbb0(struct class_1463be4b0 *a1, struct s_14304cbb0_1 *a2)
     uint32_t v1;
 
     if ((uint8_t)sub_14304cc60(a1->f0x128_32, a2) == 0) {
-        sub_14546c910(a1, 1);
+        sub_14546c910(((struct class_1463ca1c0 *)(a1)), 1);
         v1 = 0;
     } else {
-        sub_1409c4a90(sub_144d9f7c0(a2->f0x9c_32), 0, 0);
+        sub_1409c4a90(((struct s_14002fc40_0 *)(sub_144d9f7c0(a2->f0x9c_32))), 0, 0);
         v1 = 1;
     }
     return v1;

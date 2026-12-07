@@ -30,7 +30,7 @@ void sub_142a45b70(struct s_142a45b70_0 *a1)
 
 uint64_t sub_142a45bd0(void *a1, uint32_t a2)
 {
-    return ((struct class_14631a7b0 *)((struct class_14631a7b0 *)((uint64_t)a1 - 8)))->vf0(a2);
+    return ((uint64_t)(((struct class_14631a7b0 *)((struct class_14631a7b0 *)((uint64_t)a1 - 8)))->vf0(a2)));
 }
 
 void sub_142a45be0(struct s_142a45be0_0 *a1, uint64_t a2)
@@ -103,7 +103,7 @@ struct class_14631a7b0 *class_14631a7b0::vf0(uint32_t a2)
 {
     sub_142a45b70(this);
     if (a2 != 0) {
-        sub_144d9c130(this, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 48);
     }
     return this;
 }

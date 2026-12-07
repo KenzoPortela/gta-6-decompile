@@ -91,8 +91,8 @@ void sub_142d553d0(uint32_t a1)
         v4 = (uint32_t)sub_1439a6a70(v3->f0x680_32) != 0;
     }
     v5 = sub_1410a9b10(v1);
-    sub_14246aac0(local_268, (uint32_t)v5, v1, v4);
-    sub_140365c60(local_268);
+    sub_14246aac0(((struct class_1466e56c0 *)(local_268)), (uint32_t)v5, v1, v4);
+    sub_140365c60(((struct s_14019a870_32 *)(local_268)));
     ((struct class_1466e56b8 *)((struct class_1466e56b8 *)local_268))->dtor();
     return;
 }

@@ -170,7 +170,7 @@ int8_t sub_143623ac0(struct s_143623ac0_0 *a1, struct s_143623ac0_1 *a2, struct 
     v2 = (struct s_143623ac0_32 *)sub_144ecfea0(a1);
     v3 = v2->f0x10_32;
     local_98 = *(uint128_t *)v2;
-    sub_144edcc50(&local_98, v3, 1,   &v4);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_98, v3, 1,   &v4);
     v5 = a4 - as_f32((uint32_t)v4);
     v6 = a3->f0x2d8_32;
     v7 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v5), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
@@ -933,7 +933,7 @@ int8_t sub_143624cb0(struct s_143624cb0_0 *a1)
         v4 = sub_144dc06c0((uint32_t)v6);
         if ((uint32_t)v4 >= v2) {
             v7 = sub_1450e52e0(v5 + 16, 144);
-            v4 = sub_144dc06c0((uint32_t)v7, 144);
+            v4 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v7, 144);
             if ((uint32_t)v4 >= v2) {
                 return 0;
             }

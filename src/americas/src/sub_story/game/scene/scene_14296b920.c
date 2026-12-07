@@ -14,5 +14,5 @@ uint64_t sub_14296b920(struct s_14296b920_0 *a1)
         return   (uint64_t)v1;
     }
     v2 = atomic_and32((uint64_t)&v1->f0x70_32, 0xfffffffe);
-    return sub_142e7eb10(a1->f0x38_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_142e7eb10)(a1->f0x38_64);
 }

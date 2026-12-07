@@ -17,7 +17,7 @@ uint64_t class_1464a5a50::vf63(struct s_1400016d0_33 *a2)
     v1 = (struct s_1436e7500_32 *)sub_144f200a0(this->f0x58_32);
     if (v1 != NULL) {
         v1 = (struct s_1436e7500_32 *)sub_144db7b80(v1->f0x9c_32);
-        if (v1 != NULL && (*(uint8_t *)((void *)v1 + 23) & 4) != 0) {
+        if (v1 != NULL && (*(uint8_t *)(((char *)((void *)v1)) + 23) & 4) != 0) {
             this->f0xee0_8 = 1;
         }
     }

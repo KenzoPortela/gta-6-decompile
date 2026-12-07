@@ -67,7 +67,7 @@ void sub_143839a70(struct s_143839a70_0 *a1, struct s_143839a70_1 *a2, float a3,
         v22 = v_shuffle32x4(v10, v11, 0, 4, 2, 3);
         v23 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v12, v13, 0, 4, 2, 3), v15, 0, 1, 4, 3), v16, 0, 1, 2, 4);
     } else {
-        sub_1450cd320(  &v21);
+        ((void (*)(FD_ANYARGS))sub_1450cd320)(  &v21);
         v22 = a1->f0x20_64;
         v23 = *(uint128_t *)&a1->f0x30_32;
     }

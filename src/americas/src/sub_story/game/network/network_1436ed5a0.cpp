@@ -19,7 +19,7 @@ int32_t class_1464aac10::vf50(void *a2)
     uint32_t v4;
     uint8_t local_38[32];
 
-    v1 = (struct s_1436ed5a0_32 *)sub_144fa45a0(this);
+    v1 = (struct s_1436ed5a0_32 *)sub_144fa45a0(((struct class_1464de9c0 *)(this)));
     if (v1 == NULL) {
         return ((struct class_1464a7070 *)((struct class_1464a7070 *)this))->vf50(a2);
     }
@@ -31,11 +31,11 @@ int32_t class_1464aac10::vf50(void *a2)
     if (v3 == NULL) {
         return ((struct class_1464a7070 *)((struct class_1464a7070 *)this))->vf50(a2);
     }
-    if ((uint8_t)sub_142c11f10(v3, *(uint64_u *)a2) == 0) {
+    if ((uint8_t)sub_142c11f10(((struct s_142c11f10_0 *)(v3)), *(uint64_u *)a2) == 0) {
         if (v3->f0xa8_8 != 1) {
             return ((struct class_1464a7070 *)((struct class_1464a7070 *)this))->vf50(a2);
         }
-        if ((uint8_t)sub_1401af5d0(v3, local_38, __noarg) == 0) {
+        if ((uint8_t)sub_1401af5d0(((struct s_1401af5d0_0 *)(v3)), ((struct s_1401af5d0_1 *)(local_38)), __noarg) == 0) {
             return ((struct class_1464a7070 *)((struct class_1464a7070 *)this))->vf50(a2);
         }
         v4 = 521;

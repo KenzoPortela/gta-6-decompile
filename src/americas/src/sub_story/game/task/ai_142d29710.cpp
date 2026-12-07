@@ -36,8 +36,8 @@ void *class_146375f80__vf3(uint64_t a1, void *a2)
 
 struct class_14636c020 *class_14636c020::ctor(struct class_146375f80 *a2)
 {
-    ((struct class_14636bde0 *)((struct class_14636bde0 *)this))->ctor(a2);
-    this->vt = (void *)&g_14636c020;
+    ((struct class_14636bde0 *)((struct class_14636bde0 *)this))->ctor(((struct class_1466e5550 *)(a2)));
+    this->vt = ((struct class_14636c020_vtbl *)((void *)&g_14636c020));
     this->f0x10_32 = 0;
     return this;
 }

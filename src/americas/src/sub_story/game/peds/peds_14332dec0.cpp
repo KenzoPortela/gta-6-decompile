@@ -15,7 +15,7 @@ struct class_1463ee840 *class_1463ee840::ctor(uint32_t a2, uint32_t a3, uint32_t
     v1 = a6;
     v2 = a5;
     this->f0x8_8 = 0;
-    this->vt = (void *)&g_1463ee840;
+    this->vt = ((struct class_1463ee840_vtbl *)((void *)&g_1463ee840));
     this->f0x10_32 = a2;
     this->f0x14_32 = a3;
     this->f0x18_32 = a4;
@@ -43,7 +43,7 @@ struct class_1463ee8a0 *class_1463ee8a0::ctor(uint32_t a2, uint32_t a3, uint8_t 
     uint8_t v1;
 
     v1 = a5;
-    this->vt = (void *)&g_1463ee8a0;
+    this->vt = ((struct class_1463ee8a0_vtbl *)((void *)&g_1463ee8a0));
     this->f0x10_32 = a2;
     this->f0x14_32 = a3;
     this->f0x18_8 = a4;

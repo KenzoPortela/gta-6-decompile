@@ -26,16 +26,16 @@ uint64_t class_14634c630::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    v1 = *(ptr_u *)((void *)v1 + 4264);
+    v1 = ((struct s_140001440_32 *)(*(ptr_u *)(((char *)((void *)v1)) + 4264)));
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
     v3 = this->f0x8_32;
     if (v3 == 3) {
-        *(uint32_u *)((void *)v1 + 3228) = 1;
-        *(uint8_t *)((void *)v1 + 3250) = *(uint8_t *)((void *)v1 + 3250) & 0xfe;
+        *(uint32_u *)(((char *)((void *)v1)) + 3228) = 1;
+        *(uint8_t *)(((char *)((void *)v1)) + 3250) = *(uint8_t *)(((char *)((void *)v1)) + 3250) & 0xfe;
     } else if (v3 == 0) {
-        *(uint8_t *)((void *)v1 + 3249) = *(uint8_t *)((void *)v1 + 3249) | 0x20;
+        *(uint8_t *)(((char *)((void *)v1)) + 3249) = *(uint8_t *)(((char *)((void *)v1)) + 3249) | 0x20;
     }
     return (uint64_t)v1;
 }

@@ -89,7 +89,7 @@ void class_1464a34d0::vf76()
     *(uint64_u *)&local_a38[2408] = 0x8080808080808080;
     *(uint64_u *)&local_a38[2480] = 0x8080808080808080;
     *(uint64_u *)&local_a38[2488] = 0x8080808080808080;
-    sub_14369c680(this, local_a58);
+    sub_14369c680(((struct class_1464de9c0 *)(this)), ((struct s_1400056a0_0 *)(local_a58)));
     v1 = *(ptr_u *)&local_a58[16];
     v2 = *(uint32_u *)local_a58 << 4;
     if (v2 == 0) {
@@ -97,7 +97,7 @@ void class_1464a34d0::vf76()
     } else {
         v3 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(v1 + (uint64_t)(v3 >> 4) * 80 + (v3 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v1)) + (uint64_t)(v3 >> 4) * 80 + (v3 & 0xf)))) break;
             v4 = v3 + 1;
             if (v2 == v4) {
                 v3 = v2;
@@ -108,13 +108,13 @@ void class_1464a34d0::vf76()
     }
     v5 = (uint64_t)(v3 >> 4) * 80 + ((uint64_t)(v3 & 0xf) << 2);
     if (v5 != (uint64_t)v2 * 5) {
-        v6 = v1 + (v5 + 16);
+        v6 = ((struct s_140143bb0_42 *)(((char *)(v1)) + (v5 + 16)));
         do {
             v7 = (struct s_141b0e410_0 *)this->f0x1f0_64;
             *(uint16_u *)local_a5c = v6->f0x0_16;
             *(uint8_t *)&local_a5c[2] = v6->f0x2_8;
             *(uint8_t *)&local_a5c[3] = 0;
-            sub_141b0e410(v7, local_a5c);
+            sub_141b0e410(v7, ((struct s_140143bb0_42 *)(local_a5c)));
             if (v3 == v2) {
                 v8 = v2;
                 goto continue_b17;
@@ -124,7 +124,7 @@ void class_1464a34d0::vf76()
                 v9 = v8 == v2;
                 if (v8 >= v2) {
                     if (v9) break;
-                } else if (!sub_overflow_s8(0, *(uint8_t *)(v1 + (uint64_t)(v8 >> 4) * 80 + (v8 & 0xf)))) goto continue_b17;
+                } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v1)) + (uint64_t)(v8 >> 4) * 80 + (v8 & 0xf)))) goto continue_b17;
                 v8 = v8 + 1;
             }
             v8 = v2;
@@ -134,7 +134,7 @@ void class_1464a34d0::vf76()
             v3 = v8;
         } while (v10 != (uint64_t)(*(uint32_u *)local_a58 & 0xfffffff) * 80 + *(uint64_u *)&local_a58[16]);
     }
-    sub_1406ac4a0(local_a58);
+    sub_1406ac4a0(((struct s_1400056a0_0 *)(local_a58)));
     v11 = *(uint64_u *)&local_a58[16];
     if ((uint64_t)local_a38 != v11 && v11 != 0) {
         sub_144d9c130(v11);

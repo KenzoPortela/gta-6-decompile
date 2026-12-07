@@ -21,13 +21,13 @@ int8_t class_146483000::vf2(struct s_14003aff0_32 *a2)
     v2 = (void *)this->f0x20_64;
     v3 = (uint64_t)v1 << 3;
     v4 = 0;
-    while (*(uint64_u *)(v2 + v4) != (uint64_t)a2) {
+    while (*(uint64_u *)(((char *)(v2)) + v4) != (uint64_t)a2) {
         v4 = v4 + 8;
         if (v3 == v4) {
             return 0;
         }
     }
-    v5 = sub_140070340(a2);
+    v5 = sub_140070340(((struct class_14647b780 *)(a2)));
     v6 = this->vt->vf1(this, (uint32_t)v5, a2->f0x20_32);
     return (uint8_t)v6 ^ 1;
 }

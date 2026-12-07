@@ -39,7 +39,7 @@ void sub_14336b100(struct s_14336b100_0 *a1, struct s_14336b100_1 *a2)
     *(ptr_u *)&local_81[73] = (void *)sub_140004380;
     *(ptr_u *)&local_81[81] = (void *)sub_140004380;
     if (*(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(128, 128);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(128, 128);
     }
     if (a1 != NULL) {
         v3 = (struct s_14336b100_37 *)a1->f0x8_64;

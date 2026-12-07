@@ -35,8 +35,8 @@ int8_t class_1463952c0::vf11(struct s_142eb41a0_1 *a2)
     v2 = 0;
     do {
         v3 = v2 << 3;
-        v4 = *(ptr_u *)(this->f0x28_64 + v3);
-        v5 = *(ptr_u *)(a2->f0x28_64 + v3);
+        v4 = ((struct s_140003fc0_36 *)(*(ptr_u *)(this->f0x28_64 + v3)));
+        v5 = ((struct s_140003fc0_36 *)(*(ptr_u *)(a2->f0x28_64 + v3)));
         if (v4->f0x8_32 != v5->f0x8_32 || v4->f0xc_32 != v5->f0xc_32) {
             return 0;
         }

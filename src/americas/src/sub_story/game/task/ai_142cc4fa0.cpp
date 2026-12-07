@@ -33,11 +33,11 @@ uint64_t class_146366140::vf19(struct s_14004dc20_0 *a2)
     if (v4 == NULL) {
         return (uint64_t)v4;
     }
-    v5 = sub_1410fe9d0(v4);
+    v5 = ((uint64_t)(sub_1410fe9d0(v4)));
     if (v5 == 0 || this->f0xc_8 == 1) {
-        v1 = (struct s_142cc4fa0_32 *)sub_142dfd340(v3->f0x120_64, v3->f0x128_16, v1, 1, 1, 0, 1, this->f0xe_8, 1);
+        v1 = (struct s_142cc4fa0_32 *)sub_142dfd340(((void *)(v3->f0x120_64)), v3->f0x128_16, v1, 1, 1, 0, 1, this->f0xe_8, 1);
         if (v1 != NULL || this->f0xd_8 == 0) {
-            return sub_14296f020(v4, v1);
+            return sub_14296f020(v4, ((struct s_140055980_32 *)(v1)));
         }
     } else {
         v1 = (struct s_142cc4fa0_32 *)v5;

@@ -13,10 +13,10 @@ struct class_146298900 *class_146298900::ctor_2(struct s_1400016d0_33 *a2, struc
     uint8_t local_38[24];
 
     ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->ctor();
-    this->vt = (void *)&g_146298900;
+    this->vt = ((struct class_146298900_vtbl *)((void *)&g_146298900));
     this->f0x10_32 = 12;
-    local_48 = *(uint128_t *)((void *)a2 + 112);
+    local_48 = *(uint128_t *)(((char *)((void *)a2)) + 112);
     sub_144dc3790(&local_48, local_38);
-    sub_140872830(this, local_38, a3, a2);
+    sub_140872830(((struct class_14625c0a0 *)(this)), local_38, a3, a2);
     return this;
 }

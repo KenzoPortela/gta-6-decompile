@@ -35,7 +35,7 @@ int32_t class_146373eb0__vf38(uint64_t a1, struct s_142d366c0_1 *a2, struct s_14
     }
     v5 = (void *)sub_140504440(a3->f0x0_64, a3->f0x8_32, 0x28e95de7);
     if (v5 == NULL) {
-        return sub_14515d9e0(v3->f0x30_8, v3->f0x9c_32, 231);
+        return ((int8_t (*)(FD_ANYARGS))sub_14515d9e0)(v3->f0x30_8, v3->f0x9c_32, 231);
     }
     v6 = *(ptr_u *)v5;
     v7 = (struct s_142d367a0_0 *)VTCALL(v6, 7)(v5, v6, 0x28e95de7);

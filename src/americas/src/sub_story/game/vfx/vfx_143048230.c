@@ -21,7 +21,7 @@ void sub_143048230(void)
         sub_145c334a0((void *)v1 + 504);
         sub_145c33600((void *)v1 + 240);
         sub_145c33830(v1);
-        sub_144d9c130(v1, 128);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 128);
     }
     *(uint64_u *)&g_14ab7f988 = 0;
     return;

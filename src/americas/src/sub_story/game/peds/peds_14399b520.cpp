@@ -21,22 +21,22 @@ struct class_14651ebd0 *class_14651ebd0::vf0(uint32_t a2)
     this->f0x578_64 = (uint64_t)&g_146562ec0;
     v1 = this->f0x5ac_32;
     if (v1 != 0) {
-        v2 = (void *)this + 1456;
+        v2 = ((char *)((void *)this)) + 1456;
         v3 = (uint64_t)v1 * 168;
         do {
             VCALL(v2, 0)(v2, 0);
-            v2 = v2 + 168;
+            v2 = ((char *)(v2)) + 168;
             v3 = v3 - 168;
         } while (v3 != 0);
     }
     this->f0x5a8_64 = 16;
-    sub_140ca7900((void *)this + 1040);
-    sub_140ca7900((void *)this + 896);
+    sub_140ca7900(((struct class_146354540 *)(((char *)((void *)this)) + 1040)));
+    sub_140ca7900(((struct class_146354540 *)(((char *)((void *)this)) + 896)));
     ((struct class_146376fd0 *)((struct class_146376fd0 *)((uint64_t)this + 24)))->dtor();
     if (a2 == 0) {
         return this;
     }
-    v4 = *(ptr_u *)&g_1499ab0a0;
+    v4 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ab0a0));
     v5 = ((uint64_t)this - v4->f0x0_64) / v4->f0x8_32;
     v6 = (*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & 0xfffe0000) | v5;
     v7 = v6 < 0xfffe0000 ? v6 + 0x20000 : (v5 & 0x1ffff) | 0x20000;

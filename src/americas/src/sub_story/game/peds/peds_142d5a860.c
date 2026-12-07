@@ -39,7 +39,7 @@ int32_t sub_142d5a860(struct s_141774370_0 *a1, struct s_142d5a860_1 *a2, struct
         v9 = (uint8_t)a4 != 0 ? (uint32_t)0x8546cd18 : 0x67a78104;
         *(uint32_u *)&local_1f8[140] = 1;
         *(uint32_u *)&local_d8[16] = v9;
-        v1 = (uint32_t)sub_141774370(a1, local_1f8, 0, (uint8_t)v9);
+        v1 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_141774370)(a1, local_1f8, 0, (uint8_t)v9);
         sub_1403c9020(local_d8);
         if (*(uint16_u *)&local_1f8[226] != 0) {
             v10 = *(uint64_u *)&local_1f8[216];

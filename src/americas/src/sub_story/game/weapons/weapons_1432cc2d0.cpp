@@ -11,7 +11,7 @@ uint64_t class_1463e9220::vf1(struct s_14154a160_1 *a2, struct s_140007b80_0 *a3
     uint64_t v2, v3, v4;
 
     v1 = this->f0x10_32;
-    v2 = sub_14154a1a0(a2->f0x10_64, v1);
+    v2 = ((uint64_t)(sub_14154a1a0(((struct s_140019090_34 *)(a2->f0x10_64)), v1)));
     if (v2 == 0) {
         return v2;
     }

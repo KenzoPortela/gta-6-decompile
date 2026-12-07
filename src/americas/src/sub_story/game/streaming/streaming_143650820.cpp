@@ -18,7 +18,7 @@ uint64_t class_146483380::vf3(uint64_t a2)
     v3 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
     v4 = 0;
     for (;;) {
-        v5 = *(ptr_u *)(v2 + v4 + 16);
+        v5 = *(ptr_u *)(((char *)(v2)) + v4 + 16);
         if (v5 != NULL) break;
         v4 = v4 + 24;
         if (v3 == v4) {

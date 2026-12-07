@@ -285,7 +285,7 @@ void sub_143954cb0(struct s_143954cb0_0 *a1, int32_t a2)
             }
             v28 = (struct s_144e7eea0_0 *)a1->f0x150_64;
             if (((v28 == NULL) | (uint8_t)v24) == 0) {
-                sub_144e7eea0(v28, (uint32_t)(int16_t)a1->f0x192_16, &local_42, 1,   &v24);
+                ((void (*)(FD_ANYARGS))sub_144e7eea0)(v28, (uint32_t)(int16_t)a1->f0x192_16, &local_42, 1,   &v24);
             }
             v29 = v21 + 1;
             v21 = v29;

@@ -7,7 +7,7 @@ void class_1463d05e0::vf4(struct class_1463d05e0 *a2)
 {
     if (a2 != NULL) {
         a2->f0x8_32 = this->f0x8_32;
-        a2->vt = (void *)&g_1463d05e0;
+        a2->vt = ((struct class_1463d05e0_vtbl *)((void *)&g_1463d05e0));
         a2->f0xc_32 = this->f0xc_32;
         a2->f0x10_8 = this->f0x10_8;
     }

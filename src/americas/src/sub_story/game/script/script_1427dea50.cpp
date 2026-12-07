@@ -13,13 +13,13 @@ int8_t class_1462f0670__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1427deaf0(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1427deaf0)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
     } else {
         local_18 = v2;
-        v3 = sub_14402c660((struct class_146209118 *)__noarg, &local_18);
+        v3 = sub_14402c660(((uint64_t)((struct class_146209118 *)__noarg)), &local_18);
     }
     return v3;
 }

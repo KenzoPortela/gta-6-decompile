@@ -5,6 +5,6 @@
 
 int32_t class_1465144d0::vf4(uint32_t a2, float a3)
 {
-    *(float_u *)((void *)this + ((uint64_t)a2 << 2) + 304) = a3;
+    *(float_u *)(((char *)((void *)this)) + ((uint64_t)a2 << 2) + 304) = a3;
     return a2;
 }

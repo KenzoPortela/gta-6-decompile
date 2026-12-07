@@ -9,5 +9,5 @@ void class_1462eb3c0::vf1()
     if (this->f0x20_32 == 0) {
         return;
     }
-    sub_1419483a0((void *)this + 16); return;
+    sub_1419483a0(((struct s_1416aa920_0 *)(((char *)((void *)this)) + 16))); return;
 }

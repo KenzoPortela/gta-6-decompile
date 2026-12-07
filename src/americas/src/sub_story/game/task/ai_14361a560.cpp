@@ -20,8 +20,8 @@ int8_t class_14647a910::vf5(uint32_t a2, struct class_14670d520 *a3)
         sub_14315c5e0(a3, local_d8);
         v1 = *(uint32_u *)local_d8;
         v2 = v1 != 0;
-        sub_140e2db90(local_d8);
-        if ((uint32_t)sub_140e2dbe0(a3, a2, v2, local_d8, 1, 0) == 1) {
+        sub_140e2db90(((struct s_140e2db90_0 *)(local_d8)));
+        if ((uint32_t)sub_140e2dbe0(a3, a2, v2, ((struct s_140e2dbe0_3 *)(local_d8)), 1, 0) == 1) {
             if ((uint8_t)sub_140e2dad0(*(uint32_u *)&local_d8[8], *(uint32_u *)&local_d8[24]) != 0) {
                 sub_14315afb0(local_78, local_d8, v1 == 0);
                 ((struct class_146687ed0 *)((struct class_146687ed0 *)this))->vf7(local_78);

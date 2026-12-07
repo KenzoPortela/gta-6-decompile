@@ -1183,7 +1183,7 @@ void sub_142cf32d0(void)
             *(uint64_u *)v2 = 0;
             v4 = *(uint64_u *)(v2 + 8);
             if (v4 != 0) {
-                sub_144d9c130(v4, 20);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 20);
                 v3 = *(uint32_u *)&g_147c28004;
             }
             v5 = v3 - 1;
@@ -1246,18 +1246,18 @@ void sub_142cf3350(void)
     if (v4 == NULL) {
         v5 = *(ptr_u *)v3;
         *(uint64_u *)v3 = 0;
-        sub_144d9c130(v5, 20);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 20);
         v4 = *(ptr_u *)v3;
     } else {
         memset(v4, 0, 532);
         v6 = *(ptr_u *)v3;
         if (v6 == v4) {
-            sub_144d9c130(v4, 20);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 20);
             v4 = *(ptr_u *)v3;
         } else {
             *(ptr_u *)v3 = v4;
             if (v6 != NULL) {
-                sub_144d9c130(v6, 20);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 20);
                 v4 = *(ptr_u *)v3;
             }
         }
@@ -1315,18 +1315,18 @@ void sub_142cf3350(void)
     if (v29 == NULL) {
         v30 = *(ptr_u *)v28;
         *(uint64_u *)v28 = 0;
-        sub_144d9c130(v30, 20);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v30, 20);
         v29 = *(ptr_u *)v28;
     } else {
         memset(v29, 0, 532);
         v31 = *(ptr_u *)v28;
         if (v31 == v29) {
-            sub_144d9c130(v29, 20);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v29, 20);
             v29 = *(ptr_u *)v28;
         } else {
             *(ptr_u *)v28 = v29;
             if (v31 != NULL) {
-                sub_144d9c130(v31, 20);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v31, 20);
                 v29 = *(ptr_u *)v28;
             }
         }
@@ -1506,7 +1506,7 @@ void sub_142cf3720(struct s_142cf3720_0 *a1, void *a2)
                 v35->f0x8_64 = v38;
                 v39 = *(uint64_u *)v37;
                 if (v39 != 0) {
-                    sub_144d9c130(v39, 20);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v39, 20);
                 }
                 *(uint64_u *)v30 = 0;
             continue_b29:

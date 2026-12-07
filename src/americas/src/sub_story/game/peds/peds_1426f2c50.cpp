@@ -22,7 +22,7 @@ int32_t class_1463b8840::vf86(struct s_140001440_32 *a2)
                 return 470;
             }
         }
-        if (this->f0xd8_32 == 0 || (v3 = v1->f0x158_32, (*(uint32_u *)((void *)this + ((uint64_t)(v3 >> 5) << 2) + 216) >> (v3 & 0x1f)) & 1)) {
+        if (this->f0xd8_32 == 0 || (v3 = v1->f0x158_32, (*(uint32_u *)(((char *)((void *)this)) + ((uint64_t)(v3 >> 5) << 2) + 216) >> (v3 & 0x1f)) & 1)) {
             v2 = 1;
         } else {
             v2 = 471;

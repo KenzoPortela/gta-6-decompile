@@ -240,7 +240,7 @@ void *sub_14388a950(struct s_14388a950_0 *a1)
         return (void *)v3;
     }
     v5 = (void *)(v4 & 0xfffffffffffffff0);
-    v6 = (struct s_144e40a00_0 *)sub_1450bb780(*(uint32_u *)(v5 + 156), 0);
+    v6 = (struct s_144e40a00_0 *)((uint64_t (*)(FD_ANYARGS))sub_1450bb780)(*(uint32_u *)(v5 + 156), 0);
     if (v6 != NULL) {
         v7 = (struct s_14388a950_34 *)a1->f0xd8_64;
         if (v7 != NULL) {

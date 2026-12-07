@@ -20,8 +20,8 @@ uint64_t sub_1433cc570(struct s_1433cc570_0 *a1)
     v1 = a1->f0x0_64 + 220;
     *(uint8_t *)v1 = *(uint8_t *)v1 - 1;
     v2 = a1->f0x20_32;
-    local_18 = *(uint128_t *)((void *)a1 + 16);
-    return sub_1433cc5a0(a1->f0x8_64, &local_18, v2);
+    local_18 = *(uint128_t *)(((char *)((void *)a1)) + 16);
+    return sub_1433cc5a0(((struct class_1462e6510 *)(a1->f0x8_64)), &local_18, v2);
 }
 
 uint64_t sub_1433cc5a0(struct s_1433cc5a0_0 *a1, void *a2, uint128_t a3)
@@ -41,7 +41,7 @@ uint64_t sub_1433cc5a0(struct s_1433cc5a0_0 *a1, void *a2, uint128_t a3)
     ((struct class_1462f7170 *)((struct class_1462f7170 *)a1))->vf48(a3);
     v2 = (struct s_1433cc5a0_32 *)sub_144e63d10(a1->f0x9c_32);
     if (v2 != NULL) {
-        *(uint128_t *)((void *)v2 + 1568) = 0;
+        *(uint128_t *)(((char *)((void *)v2)) + 1568) = 0;
         if ((int8_t)v2->f0x234_8 <= -1) {
             v3 = v2->f0x8_64 & 0xfffffffffffffff0;
             v4 = *(uint8_t *)(v3 + 48);
@@ -51,11 +51,11 @@ uint64_t sub_1433cc5a0(struct s_1433cc5a0_0 *a1, void *a2, uint128_t a3)
                 v7 = atomic_or32(v6, (uint32_t)1 << ((uint8_t)v5 & 0x1f));
             }
         }
-        *(uint128_t *)((void *)v2 + 1584) = 0;
+        *(uint128_t *)(((char *)((void *)v2)) + 1584) = 0;
     }
     *(uint128_t *)local_68 = 0;
     *(uint64_u *)&local_68[16] = 0x3f00000000000000;
     *(uint8_t *)&local_68[24] = 2;
     sub_144e2d0f0(local_68, a3);
-    return sub_144e2c700(v1, local_68);
+    return sub_144e2c700(v1, ((struct s_144e2c710_1 *)(local_68)));
 }

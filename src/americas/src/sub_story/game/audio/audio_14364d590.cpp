@@ -49,16 +49,16 @@ int8_t class_14647cb10::vf6(struct s_14002dec0_36 *a2)
         v6 = (uint64_t)v4 << 3;
         v7 = 0;
         do {
-            v8 = *(ptr_u *)(v5 + v7);
+            v8 = ((struct s_1400535c0_34 *)(*(ptr_u *)(((char *)(v5)) + v7)));
             if (v8 == NULL) goto continue_b7;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0x5392885e)   == 0) goto continue_b7;
-            v9 = *(ptr_u *)(*(uint64_u *)&local_498[48] + 72);
+            v9 = ((struct class_146600350 *)(*(ptr_u *)(*(uint64_u *)&local_498[48] + 72)));
             if (v9 != NULL) {
-                if ((uint8_t)sub_14519fae0(v9, a2) == 0) {
+                if ((uint8_t)sub_14519fae0(v9, ((struct s_1400704c0_1 *)(a2))) == 0) {
                     return 0;
                 }
             }
-            v10 = (struct s_14364d590_37 *)sub_145ee0f20(v1->f0x10_64, v1->f0x18_64);
+            v10 = (struct s_14364d590_37 *)sub_145ee0f20(((struct s_14203e660_36 *)(v1->f0x10_64)), ((struct s_145ee0f20_1 *)(v1->f0x18_64)));
             if (v10 == NULL) {
                 v11 = 0;
             } else {
@@ -83,12 +83,12 @@ int8_t class_14647cb10::vf6(struct s_14002dec0_36 *a2)
                 if (v21 == NULL) {
                     return 0;
                 }
-                v22 = *(ptr_u *)v19;
+                v22 = ((struct class_146600350 *)(*(ptr_u *)v19));
                 if (v22 != NULL) {
-                    if ((uint8_t)sub_14519fae0(v22, a2) == 0) goto continue_b25;
+                    if ((uint8_t)sub_14519fae0(v22, ((struct s_1400704c0_1 *)(a2))) == 0) goto continue_b25;
                     v21 = *(ptr_u *)v20;
                 }
-                if ((*(uint32_u *)(v21 + (v13 << 2) + 28) & v14) == 0) goto continue_b25;
+                if ((*(uint32_u *)(((char *)(v21)) + (v13 << 2) + 28) & v14) == 0) goto continue_b25;
                 if (((uint8_t (*)(FD_ANYARGS))VCALL(v21, 6))(v21, a2)   != 0) {
                     v23 = *(float_u *)(v19 + 48);
                     *(float_u *)v18 = v23;
@@ -119,10 +119,10 @@ int8_t class_14647cb10::vf6(struct s_14002dec0_36 *a2)
                     return 0;
                 }
             }
-            v33 = *(ptr_u *)&local_498[48];
+            v33 = ((struct s_14364d590_40 *)(*(ptr_u *)&local_498[48]));
             v34 = v33->f0x18_32;
-            v35 = *(ptr_u *)(v33->f0x58_64 + v31 * 56 + 32);
-            sub_141b8aaf0(v8, (void *)v33 + 8, v35, VCALL(v35, 4)(v35, a2, v26), v34);
+            v35 = ((struct s_1400535c0_34 *)(*(ptr_u *)(v33->f0x58_64 + v31 * 56 + 32)));
+            sub_141b8aaf0(((struct s_141b8aaf0_0 *)(v8)), ((char *)((void *)v33)) + 8, ((struct s_140003730_35 *)(v35)), VCALL(v35, 4)(v35, a2, v26), v34);
             return 1;
         continue_b7:
             v7 = v7 + 8;

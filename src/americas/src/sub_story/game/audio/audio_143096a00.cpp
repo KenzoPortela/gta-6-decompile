@@ -6,5 +6,5 @@
 
 uint64_t class_1463c1270::vf15()
 {
-    return sub_1401781d0(*(uint32_u *)(this->f0x10_64 + 156));
+    return ((uint64_t)(sub_1401781d0(*(uint32_u *)(this->f0x10_64 + 156))));
 }

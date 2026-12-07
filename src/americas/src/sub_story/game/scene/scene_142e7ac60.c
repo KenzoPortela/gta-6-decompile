@@ -137,14 +137,14 @@ void sub_142e7ae30(void)
         sub_142e7ac60(v1);
         v2 = *(uint64_u *)&g_147ed0450;
         if (v2 != 0) {
-            sub_144d9c130(v2, 8);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 8);
         }
         *(uint64_u *)&g_147ed0450 = 0;
     }
     v3 = *(ptr_u *)&g_147ed0458;
     if (v3 != NULL) {
         sub_1421b9400(v3);
-        sub_144d9c130(v3, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 56);
     }
     *(uint64_u *)&g_147ed0458 = 0;
     return;

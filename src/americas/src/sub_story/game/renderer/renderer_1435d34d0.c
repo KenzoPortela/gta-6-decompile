@@ -187,7 +187,7 @@ int32_t sub_1435d3870(void)
         v8 = *(ptr_u *)(v6 + 8);
         v9 = *(uint16_u *)(v6 + 20);
         v10 = v8->f0x8_32;
-        v11 = sub_144da91d0(*(uint64_u *)v6, v6 + 32, (uint8_t)v10);
+        v11 = ((uint64_t (*)(FD_ANYARGS))sub_144da91d0)(*(uint64_u *)v6, v6 + 32, (uint8_t)v10);
         v12 = sub_14557b0c0(v11, *(uint64_u *)v6, v3, v5);
         v13 = sub_14557b220(v7);
         v14 = ((*(uint32_u *)(*(uint64_u *)v6 + 4) << 16) & 0x7fff0000) | v9;

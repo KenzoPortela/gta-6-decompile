@@ -1355,7 +1355,7 @@ L_b59:
                             goto continue_b260;
                         }
                     }
-                    sub_1451ce040(*(uint64_u *)(*(uint64_u *)&local_258[32] + 8),   &v361);
+                    ((void (*)(FD_ANYARGS))sub_1451ce040)(*(uint64_u *)(*(uint64_u *)&local_258[32] + 8),   &v361);
                     if (v223 == 0) {
                         v361 = insert128(0x40490fdb, as_u32(3.1415927f - as_f32((uint32_t)v361)), 0, 32);
                     }

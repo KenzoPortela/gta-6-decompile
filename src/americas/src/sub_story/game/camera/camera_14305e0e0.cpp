@@ -31,7 +31,7 @@ void sub_14305e0e0(struct class_1463bf160 *a1)
     if (v1 == 0x1ffff) {
         v2 = NULL;
     } else {
-        v3 = *(ptr_u *)&g_14abb6918;
+        v3 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
         v4 = v1 & 0x1ffff;
         v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
         if ((~v5 & v3->f0x30_32) != 0) {
@@ -42,9 +42,9 @@ void sub_14305e0e0(struct class_1463bf160 *a1)
             v2 = (struct s_145224ba0_1 *)(v4 * v3->f0x8_32 + v3->f0x0_64);
         }
     }
-    sub_145224aa0(local_268, v2);
+    sub_145224aa0(((struct s_1400ff690_0 *)(local_268)), v2);
     ((struct class_14666b770 *)((struct class_14666b770 *)local_228))->ctor();
-    sub_1443c0080(local_2a8, 0, 0);
+    sub_1443c0080(((struct s_140005030_32 *)(local_2a8)), 0, 0);
     v6 = *(uint128_u *)local_2a8;
     v7 = *(uint64_u *)&local_2a8[16];
     v8 = *(uint64_u *)&local_228[200];
@@ -55,11 +55,11 @@ void sub_14305e0e0(struct class_1463bf160 *a1)
         *(uint64_u *)&local_228[200] = *(uint64_u *)&local_2a8[16];
         *(uint128_u *)&local_228[184] = v9;
     }
-    if ((uint8_t)sub_1451ab600(local_268, local_148, 1.1920929e-7f) == 0) {
+    if ((uint8_t)sub_1451ab600(((struct s_1401013c0_1 *)(local_268)), ((struct s_1401013c0_1 *)(local_148)), 1.1920929e-7f) == 0) {
         v10 = *(uint128_t *)local_268;
         *(uint64_u *)&local_148[13] = *(uint64_u *)&local_268[13];
         *(uint128_t *)local_148 = v10;
-        sub_1453c60b0(local_130, local_250);
+        sub_1453c60b0(((struct s_1400028d0_0 *)(local_130)), ((struct s_1400028d0_0 *)(local_250)));
         *(uint64_u *)&local_130[24] = *(uint64_u *)&local_250[24];
     }
     v11 = *(float_u *)&local_130[88];
@@ -67,6 +67,6 @@ void sub_14305e0e0(struct class_1463bf160 *a1)
     if (f32_lessgreater(v11, 0.0f) || v12 || *(uint32_u *)&local_130[92] != 3) {
         *(uint64_u *)&local_130[88] = 0x300000000;
     }
-    sub_14020d670(a1, sub_141772960(local_228), 0);
+    sub_14020d670(((struct class_1463ca1c0 *)(a1)), ((struct class_1463ca1c0 *)(sub_141772960(((struct s_1417731a0_1 *)(local_228))))), 0);
     return;
 }

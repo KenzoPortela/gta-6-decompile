@@ -258,7 +258,7 @@ void sub_143941dd0(struct s_143941dd0_0 *a1, int32_t a2)
             }
             v19 = (struct s_144e7eea0_0 *)a1->f0x150_64;
             if (((v19 == NULL) | (uint8_t)v17) == 0) {
-                sub_144e7eea0(v19, (uint32_t)(int16_t)a1->f0x192_16, &local_42, 1,   &v17);
+                ((void (*)(FD_ANYARGS))sub_144e7eea0)(v19, (uint32_t)(int16_t)a1->f0x192_16, &local_42, 1,   &v17);
                 v13 = *(ptr_u *)&g_1499aad98;
             }
             v20 = v14 + 1;

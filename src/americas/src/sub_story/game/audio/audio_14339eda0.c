@@ -245,7 +245,7 @@ uint128_t sub_14339f2a0(struct s_14339f2a0_0 *a1, uint8_t a2, uint32_t a3, uint1
     v2 = a1->f0x137_8;
     v3 = a1->f0x138_8;
     v4 = a1->f0x1c0_64;
-    sub_1450cd320(  &v5);
+    ((void (*)(FD_ANYARGS))sub_1450cd320)(  &v5);
     if ((v4 >> 50) & 1) {
         v6 = *(ptr_u *)&g_14a9b33c0;
         v7 = v4 & v6->f0x10_64;
@@ -652,7 +652,7 @@ L_b28:
             v129 = *(uint32_u *)(*(uint64_u *)&local_6e4[4] + 156);
             v130 = (struct s_14339f3a0_41 *)sub_14506c3d0(v129);
             if (v130 != NULL) {
-                sub_14506cc20(v130->f0xa2_16, 0xefb8b5b4,   &v131);
+                ((void (*)(FD_ANYARGS))sub_14506cc20)(v130->f0xa2_16, 0xefb8b5b4,   &v131);
                 if (as_f32((uint32_t)v131) > 0.0f) {
                     v132 = (struct s_14339f3a0_42 *)sub_14105fd30(*(uint32_u *)v125, 0, 3);
                     if (v132 != NULL) {
@@ -818,7 +818,7 @@ L_b28:
                         v198 = sub_14339f2a0(a1, v193 != 0, v193, *(uint32_u *)local_68c);
                         v199 = *(uint128_t *)&local_68c[4];
                         local_358 = v199;
-                        sub_144e75ec0(&local_358, 0,   &v200);
+                        ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_358, 0,   &v200);
                         v201 = as_f32((uint32_t)*(uint128_t *)&local_68c[20]);
                         v202 = local_6f1;
                         v203 = local_6f5;
@@ -919,7 +919,7 @@ L_b28:
                         if (v213 != NULL) {
                             if ((*(uint32_u *)(v230->f0x20_64 + v231 * v230->f0x1c_32 + 136) & 0x40) != 0) {
                                 local_368 = *(uint128_t *)&local_68c[4];
-                                sub_144e75ec0(&local_368, 0,   &v232);
+                                ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_368, 0,   &v232);
                                 v233 = v213->f0xb0_f32;
                                 if (v233 * v233 >= as_f32((uint32_t)v232)) {
                                     v234 = *(uint64_u *)&g_14ab4e7c0;

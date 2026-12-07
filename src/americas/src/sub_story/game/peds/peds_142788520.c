@@ -60,7 +60,7 @@ void sub_142788520(void *a1, struct s_142788520_1 *a2)
     v31 = 0;
     v6 = u128(0xff7fffffff7fffff, 0xff7fffffff7fffff);
     do {
-        sub_14553f3e0(*(uint64_u *)(v5->f0x98_64 + (v31 << 3)), local_98,   &v32);
+        ((int8_t (*)(FD_ANYARGS))sub_14553f3e0)(*(uint64_u *)(v5->f0x98_64 + (v31 << 3)), local_98,   &v32);
         v33 = *(uint32_u *)local_98;
         v34 = *(uint32_u *)&local_98[4];
         v35 = *(uint32_u *)&local_98[8];

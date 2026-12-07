@@ -529,7 +529,7 @@ void sub_1433b6f30(struct s_1433b6f30_0 *a1)
             v3 = *(ptr_u *)(a1->f0x0_64 + (v2 << 3));
             if (v3 != NULL) {
                 sub_1433b67d0(v3);
-                sub_144d9c130(v3, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 32);
             }
             v2 = v2 + 1;
         } while (v1 != v2);
@@ -551,7 +551,7 @@ void sub_1433b6fa0(uint32_t a1)
         v1 = *(ptr_u *)&g_14875b708;
         if (v1 != NULL) {
             sub_1433b6f30(v1);
-            sub_144d9c130(v1, 24);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 24);
         }
         *(uint64_u *)&g_14875b708 = 0;
     }

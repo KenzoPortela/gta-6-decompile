@@ -19,5 +19,5 @@ void sub_143645790(void *a1)
             VCALL(v1, 0)(v1, 1);
         }
     }
-    sub_144d9c130(a1, 8); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 8); return;
 }

@@ -15,7 +15,7 @@ uint64_t sub_142872220(struct s_142872220_0 *a1)
     if (v1 != NULL) {
         v1 = (struct s_142872220_32 *)sub_145a0de80(v1->f0x70_64, v1->f0x78_64, a1->f0x8_32);
         if (v1 != NULL) {
-            return sub_14282fe00(v1, a1->f0xc_32);
+            return ((uint64_t (*)(FD_ANYARGS))sub_14282fe00)(v1, a1->f0xc_32);
         }
     }
     return   (uint64_t)v1;

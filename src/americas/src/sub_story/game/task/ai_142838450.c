@@ -263,7 +263,7 @@ struct s_142838450_0 *sub_142838450(struct s_142838450_0 *a1)
     a1->f0x3e4_64 = 0;
     a1->f0x3fc_32 = 0;
     a1->f0x51c_8 = 15;
-    a1->f0xf68_8 = ((uint8_t)sub_145ed22b0(v6)   << 6) | 0x38;
+    a1->f0xf68_8 = ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_145ed22b0)(v6)   << 6) | 0x38;
     sub_14592e970(a1);
     a1->f0x190_8 = 0;
     if (*(uint8_t *)&g_149e24f50 == 0) {
@@ -322,7 +322,7 @@ void sub_142838c00(struct s_142838c00_0 *a1)
     v1 = (struct s_144711d10_0 *)a1->f0x258_64;
     if (v1 != NULL) {
         sub_144711d10(v1);
-        sub_144d9c130(v1, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 48);
     }
     v2 = a1->f0x268_64;
     v3 = a1->f0xb9c_32;
@@ -395,7 +395,7 @@ void sub_142838c00(struct s_142838c00_0 *a1)
                     sub_144d9c130(v17);
                 }
             continue_b29:
-                sub_144d9c130(v15, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v15, 32);
                 v15 = v16;
             } while (v15 != NULL);
             v14 = a1->f0xc88_32;
@@ -419,7 +419,7 @@ void sub_142838c00(struct s_142838c00_0 *a1)
             if (v22 == NULL) goto continue_b39;
             do {
                 v23 = (struct s_142838c00_33 *)v22->f0x8_64;
-                sub_144d9c130(v22, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v22, 16);
                 v22 = v23;
             } while (v22 != NULL);
             v21 = a1->f0xc70_32;

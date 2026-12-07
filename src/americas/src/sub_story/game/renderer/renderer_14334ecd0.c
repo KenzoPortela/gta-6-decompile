@@ -34,7 +34,7 @@ int32_t sub_14334ecd0(uint64_t a1, struct s_14334ecd0_1 *a2)
     if ((uint8_t)v1 == 0) {
         return v2;
     }
-    sub_144fc2180(0, a2,   &v3);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a2,   &v3);
     local_cc = v3;
     sub_142581760(&g_148570298, local_e8, &local_cc);
     v4 = *(uint32_u *)&local_e8[12];

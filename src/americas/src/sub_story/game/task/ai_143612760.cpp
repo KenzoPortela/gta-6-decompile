@@ -27,7 +27,7 @@ uint64_t class_146476450::vf1(struct s_143612760_1 *a2)
     if (v1->f0x30_8 != 3) {
         return 0;
     }
-    v2 = *(ptr_u *)&g_14a945390;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a945390));
     v3 = v2->f0x20_64;
     for (;;) {
         if ((uint32_t)v3 == 0x1fffe) break;
@@ -41,7 +41,7 @@ uint64_t class_146476450::vf1(struct s_143612760_1 *a2)
             *(uint32_u *)v9 = *(uint32_u *)v9 | v2->f0x30_32;
             v10 = (void *)v2->f0x0_64;
             if (v10 == NULL) break;
-            v11 = v10 + v2->f0x8_32 * (uint32_t)v3;
+            v11 = ((char *)(v10)) + v2->f0x8_32 * (uint32_t)v3;
             if (v2->f0x18_64 != 0) {
                 sub_14004c030(v2, v11);
             }

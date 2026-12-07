@@ -21,14 +21,14 @@ uint64_t class_14647c290::vf1(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    if (*(uint128_u *)((void *)this + 16) == 0) {
+    if (*(uint128_u *)(((char *)((void *)this)) + 16) == 0) {
         return (uint64_t)v1;
     }
     v2 = -(uint32_t)this->f0x20_8;
     v3 = 0;
     do {
         v4 = (uint64_t)(v3 >> 5) << 2;
-        if ((*(uint32_u *)((void *)this + v4 + 16) >> (v3 & 0x1f)) & 1) {
+        if ((*(uint32_u *)(((char *)((void *)this)) + v4 + 16) >> (v3 & 0x1f)) & 1) {
             v5 = (uint32_t)1 << ((uint8_t)v3 & 0x1f);
             v6 = (uint64_t)v1 + v4 + 544;
             *(uint32_u *)v6 = (v5 & v2) | (~v5 & *(uint32_u *)v6);

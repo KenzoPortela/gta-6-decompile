@@ -33,7 +33,7 @@ int8_t class_1465eec60::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v4 = (void *)this->f0x28_64;
-    v5 = v4 + ((uint64_t)v2 << 2);
+    v5 = ((char *)(v4)) + ((uint64_t)v2 << 2);
     do {
         sub_1406ecfd0(&local_44, v3, *(uint32_u *)v4);
         v6 = local_44;
@@ -44,14 +44,14 @@ int8_t class_1465eec60::vf4(struct s_14004dc20_0 *a2)
         v9 = (uint32_t)v7 << 2;
         v10 = 0;
         do {
-            v11 = sub_1406ecf60(v6, *(uint32_u *)(v8 + v10));
+            v11 = sub_1406ecf60(v6, *(uint32_u *)(((char *)(v8)) + v10));
             if ((uint8_t)v11 != 0) {
                 return 1;
             }
             v10 = v10 + 4;
         } while (v9 != v10);
     continue_b10:
-        v4 = v4 + 4;
+        v4 = ((char *)(v4)) + 4;
     } while (v4 != v5);
     return 0;
 }

@@ -12,7 +12,7 @@ void sub_142f12150(uint64_t a1, struct class_1463aad00 *a2)
         a2->f0x28_32 = 0;
         a2->f0x30_64 = 0;
         a2->f0x38_32 = 0;
-        a2->vt = (void *)&g_1463aad00;
+        a2->vt = ((struct class_1463aad00_vtbl *)((void *)&g_1463aad00));
     }
     return;
 }

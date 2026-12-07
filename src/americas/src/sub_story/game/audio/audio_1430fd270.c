@@ -210,7 +210,7 @@ int8_t sub_1430fd270(struct s_1430fd270_0 *a1, void *a2)
     *(uint32_u *)a2 = v2;
     *(uint32_u *)&g_146ab4290 = *(uint32_u *)&g_146ab4290 | 0x1ffff;
     *(uint32_u *)&g_146ab4294 = 0xffffffff;
-    sub_140cf2580(&g_147f0dcc0,   &v6);
+    ((uint64_t (*)(FD_ANYARGS))sub_140cf2580)(&g_147f0dcc0,   &v6);
     return 1;
 }
 

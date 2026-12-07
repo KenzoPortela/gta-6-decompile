@@ -19,7 +19,7 @@ struct class_1463eb5c0 *class_1463eb5c0::ctor(struct s_1400016d0_33 *a2, struct 
     v1 = a5;
     v2 = a6;
     this->f0x8_8 = 0;
-    this->vt = (void *)&g_1463eb5c0;
+    this->vt = ((struct class_1463eb5c0_vtbl *)((void *)&g_1463eb5c0));
     this->f0x10_64 = 0x1ffff;
     this->f0x18_16 = 2048;
     this->f0x1a_8 = this->f0x1a_8 & 0xfe;
@@ -28,8 +28,8 @@ struct class_1463eb5c0 *class_1463eb5c0::ctor(struct s_1400016d0_33 *a2, struct 
         this->f0x8_8 = 1;
         return this;
     }
-    v3 = sub_1452f7180(a4->f0x4_32);
-    sub_14332a8f0((void *)this + 16, a2, a3, v2, v3, v1);
+    v3 = ((uint64_t)(sub_1452f7180(a4->f0x4_32)));
+    sub_14332a8f0(((struct s_140703c50_45 *)(((char *)((void *)this)) + 16)), a2, a3, v2, v3, v1);
     v4 = (struct s_14332c1e0_32 *)sub_144db7b80(a3->f0x9c_32);
     if (v4 == NULL) {
         this->f0x8_8 = 1;

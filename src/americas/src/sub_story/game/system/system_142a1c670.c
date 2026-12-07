@@ -229,7 +229,7 @@ L_b32:
 L_b43:
     v74 = v10 != -1;
     v75 = *(uint32_u *)(v74 ? (v74 ? (uint64_t)(v10 >> 4) * 208 + (uint64_t)v11 + (uint64_t)(v10 & 0xf) * 12 + 16 : 0) + 8 : (uint64_t)&g_147bc51c8);
-    sub_144d9dab0(&g_149df78b0, __noarg);
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149df78b0, __noarg);
     v76 = (struct s_142a1cb20_0 *)sub_140ee3110(v2, v75);
     if (v76 != NULL) {
         v76 = (struct s_142a1cb20_0 *)sub_142a1cb20(v76, *(uint8_t *)a1->f0x10_64);

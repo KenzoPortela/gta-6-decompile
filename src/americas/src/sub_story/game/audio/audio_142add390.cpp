@@ -27,7 +27,7 @@ void *class_146324a90::vf18(void *a2)
             v8 = 0;
             v9 = 0;
             do {
-                v8 = v_fadd32x4(v8, *(uint128_u *)(v6 + v9));
+                v8 = v_fadd32x4(v8, *(uint128_u *)(((char *)(v6)) + v9));
                 v9 = v9 + 16;
             } while (v7 != v9);
             v10 = (uint128_t)as_u32(f32_fma(this->f0x2c_f32, 0.5f, this->f0x28_f32));

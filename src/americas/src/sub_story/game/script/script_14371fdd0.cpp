@@ -49,15 +49,15 @@ int8_t class_1464f4df0::vf4(struct s_14004dc20_0 *a2)
         v11 = v9 >> 7;
         for (;;) {
             v12 = v11 & v6;
-            v13 = v5 + (uint64_t)v12 * 1808;
+            v13 = ((char *)(v5)) + (uint64_t)v12 * 1808;
             v14 = *(uint128_t *)v13;
             v15 = movemask8x16(v_eq8x16(v14, v_shuffle8x16(v10, v10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
             if (v15 != 0) {
-                v16 = v13 + 16;
+                v16 = ((char *)(v13)) + 16;
                 v17 = (uint16_t)v15;
                 for (;;) {
                     v18 = ctz32(v17);
-                    if (*(uint32_u *)(v16 + (uint64_t)v18 * 112) == (uint32_t)v3) {
+                    if (*(uint32_u *)(((char *)(v16)) + (uint64_t)v18 * 112) == (uint32_t)v3) {
                         v19 = (v12 << 4) | v18;
                         if (v19 == -1) {
                             return 0;
@@ -76,7 +76,7 @@ int8_t class_1464f4df0::vf4(struct s_14004dc20_0 *a2)
                         v25 = (uint64_t)v22 << 2;
                         v26 = 0;
                         for (;;) {
-                            if (*(uint32_u *)(v23 + v26) == (uint32_t)v24) goto break_14371ff34;
+                            if (*(uint32_u *)(((char *)(v23)) + v26) == (uint32_t)v24) goto break_14371ff34;
                             v26 = v26 + 4;
                             if (v25 == v26) {
                                 return 0;
@@ -95,13 +95,13 @@ int8_t class_1464f4df0::vf4(struct s_14004dc20_0 *a2)
         }
     }
 break_14371ff34:
-    v28 = (uint32_t)sub_145351dc0(&g_14ab5cdc0, 1970);
+    v28 = (uint32_t)sub_145351dc0(((struct s_14012ea30_0 *)(&g_14ab5cdc0)), 1970);
     v29 = f32_to_i64_trunc(this->f0x20_f32 * 3600.0f);
     local_54 = v28 < v29 ? 0 : v28 - v29;
     *(ptr_u *)local_50 = &local_54;
     *(ptr_u *)&local_50[8] = (void *)sub_142df6480;
     *(ptr_u *)&local_50[16] = (void *)sub_1413b41f0;
     *(ptr_u *)&local_50[24] = (void *)sub_140004380;
-    v30 = sub_142df6490((uint32_t)v3, local_50);
+    v30 = sub_142df6490((uint32_t)v3, ((struct s_140007b80_0 *)(local_50)));
     return (uint32_t)v30 >= this->f0x1c_32;
 }

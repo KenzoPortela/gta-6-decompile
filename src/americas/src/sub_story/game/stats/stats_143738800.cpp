@@ -21,7 +21,7 @@ uint64_t class_1464ec9c0::vf7()
     v3 = 0;
     v4 = 0.0f;
     do {
-        v5 = *(float_u *)(*(uint64_u *)(v2 + (v3 << 3)) + 24);
+        v5 = *(float_u *)(*(uint64_u *)(((char *)(v2)) + (v3 << 3)) + 24);
         v4 = v5 + v4;
         *(float_u *)(local_48 + (v3 << 2) + 32) = v5;
         v3 = v3 + 1;
@@ -45,7 +45,7 @@ uint64_t class_1464ec9c0::vf7()
             return 0xffffffff;
         }
     }
-    v13 = *(ptr_u *)(v2 + (v11 << 3));
+    v13 = *(ptr_u *)(((char *)(v2)) + (v11 << 3));
     v14 = VCALL(v13, 7)(v13, v1, v11, (uint32_t)v8);
     return v14;
 }

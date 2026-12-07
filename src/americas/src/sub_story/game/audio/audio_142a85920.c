@@ -95,7 +95,7 @@ void sub_142a859e0(struct s_142a859e0_0 *a1, struct s_142a859e0_1 *a2)
         memmove(v8, v9, v6 - (uint64_t)v9);
         a1->f0x4_32 = a1->f0x4_32 - 1;
         if (v10 != 0) {
-            sub_144d9c130(v10, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 16);
         }
         a2->f0x0_64 = 0xffffffff00000000;
     }
@@ -125,7 +125,7 @@ void sub_142a85a90(struct s_142a85a90_0 *a1)
         do {
             v5 = *(uint64_u *)(v1 + v4);
             if (v5 != 0) {
-                sub_144d9c130(v5, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 16);
             }
             v4 = v4 + 8;
         } while (v3 != v4);

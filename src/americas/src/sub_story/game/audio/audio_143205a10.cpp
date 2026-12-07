@@ -59,10 +59,10 @@ int32_t sub_143205a10(struct s_143205a10_0 *a1, float a2)
     if (v4 == NULL) {
         return v3;
     }
-    local_108 = *(uint128_t *)((void *)a1 + 112);
+    local_108 = *(uint128_t *)(((char *)((void *)a1)) + 112);
     sub_144dc3790(&local_108, local_a8);
     sub_144e40a00(v4, local_128);
-    v5 = *(uint128_t *)((void *)a1 + 80);
+    v5 = *(uint128_t *)(((char *)((void *)a1)) + 80);
     v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
     v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
     v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
@@ -87,7 +87,7 @@ int32_t sub_143205a10(struct s_143205a10_0 *a1, float a2)
     v3 = ((uint64_t)local_b8 & 0xffffffffffffff00) | 1;
     v26 = v_fmuladd32x4(v_shuffle32x4(v24, v24, 0, 0, 0, 0), u128(0x3f800000, 0x0), v_fmuladd32x4(v16, v_shuffle32x4(v22, v22, 0, 0, 0, 0), v23));
     local_c8 = v26;
-    if ((uint8_t)sub_144341e10(a1, local_a8, &local_c8, (__clobbered_r9 & 0xffffffffffffff00) | 1, local_138, local_110) != 0) {
+    if ((uint8_t)sub_144341e10(a1, ((struct s_140005a50_0 *)(local_a8)), ((struct s_140005a50_0 *)(&local_c8)), (__clobbered_r9 & 0xffffffffffffff00) | 1, ((uint64_t)(local_138)), ((uint64_t)(local_110))) != 0) {
         if (a2 > as_f32((uint32_t)((uint128_t)as_u32(*(float_u *)&local_138[8] - v25) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff)))) {
             return v3;
         }
@@ -105,7 +105,7 @@ int32_t sub_143205a10(struct s_143205a10_0 *a1, float a2)
     v32 = *(uint32_u *)&local_d8[4];
     local_f8 = v26;
     local_e8 = v_fmuladd32x4(v_shuffle32x4(v32, v32, 0, 0, 0, 0), u128(0x3f800000, 0x0), v_fmuladd32x4(v_shuffle32x4(v31, v31, 0, 0, 0, 0), v16, v23));
-    if ((uint8_t)sub_144341e10(a1, &local_f8, &local_e8, 0, local_138, local_110) != 0) {
+    if ((uint8_t)sub_144341e10(a1, ((struct s_140005a50_0 *)(&local_f8)), ((struct s_140005a50_0 *)(&local_e8)), 0, ((uint64_t)(local_138)), ((uint64_t)(local_110))) != 0) {
         if (a2 > as_f32((uint32_t)((uint128_t)as_u32(*(float_u *)&local_138[8] - v25) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff)))) {
             return v3;
         }

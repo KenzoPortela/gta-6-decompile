@@ -25,7 +25,7 @@ void sub_142defd70(struct s_142defd70_0 *a1, struct s_142defd70_1 *a2)
         return;
     }
     v1->f0x20_8 = v1->f0x20_8 | 2;
-    if ((uint8_t)sub_1406e5f20(v1, 0, 1, 0)   != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1406e5f20)(v1, 0, 1, 0)   != 0) {
         v2 = (struct s_142defd70_33 *)sub_144f3aef0(a2->f0x9c_32);
         if (v2 != NULL) {
             sub_1414a6cf0((void *)v2 + 1232, 87, *(uint32_u *)&g_14abbef40, 0, 0xffffffff);

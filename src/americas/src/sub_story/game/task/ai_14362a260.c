@@ -161,8 +161,8 @@ int32_t sub_14362a530(struct s_14362a530_0 *a1, struct s_14362a530_1 *a2)
     uint128_t local_d8;
     uint128_t local_c8;
 
-    sub_14362a3d0(a2,   &v1);
-    sub_14362a3d0(a1,   &v2);
+    ((uint128_t (*)(FD_ANYARGS))sub_14362a3d0)(a2,   &v1);
+    ((uint128_t (*)(FD_ANYARGS))sub_14362a3d0)(a1,   &v2);
     sub_14362a260(&local_158, a1, 1);
     local_138 = *(uint128_t *)((void *)a2 + 112);
     sub_144dc3790(&local_138, &local_c8);

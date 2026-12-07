@@ -58,7 +58,7 @@ uint64_t sub_1437f4790(struct s_1437f4790_0 *a1)
                 *(uint32_u *)&local_78[96] = ((uint32_t)a1->f0x8_8 ^ 1) << 10;
                 *(uint8_t *)&local_78[104] = 1;
                 *(uint32_u *)&local_78[100] = 0xcc25973c;
-                v2 = (void *)sub_1412854e0(v2, local_78, (uint8_t)v8, 28);
+                v2 = (void *)((uint64_t (*)(FD_ANYARGS))sub_1412854e0)(v2, local_78, (uint8_t)v8, 28);
             }
         }
     }

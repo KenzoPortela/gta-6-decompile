@@ -105,7 +105,7 @@ void sub_142804320(struct s_142804320_0 *a1)
                     if (v21 != NULL) {
                         sub_1450cb0e0(v21, (void *)v19 + 56);
                     }
-                    sub_144d9c130(v19, 112);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v19, 112);
                     a1->f0x10_32 = a1->f0x10_32 - 1;
                 continue_b36:
                     v15 = v15 + 4;
@@ -250,7 +250,7 @@ void sub_142804320(struct s_142804320_0 *a1)
                 if (v51 != NULL) {
                     sub_1450cb0e0(v51, (void *)v49 + 96);
                 }
-                sub_144d9c130(v49, 160);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v49, 160);
                 a1->f0x38_32 = a1->f0x38_32 - 1;
             continue_b94:
                 v45 = v45 + 4;

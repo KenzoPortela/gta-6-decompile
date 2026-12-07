@@ -119,7 +119,7 @@ void sub_1439a97c0(struct s_1439a97c0_0 *a1, struct s_1439a97c0_1 *a2, uint32_t 
                 } else if (v13 == NULL) {
                     v12 = 0x3f000000;
                 } else {
-                    sub_140a69630(v13,   &v12);
+                    ((void (*)(FD_ANYARGS))sub_140a69630)(v13,   &v12);
                 }
             }
         L_b28:

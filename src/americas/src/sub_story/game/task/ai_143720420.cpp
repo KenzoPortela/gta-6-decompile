@@ -34,7 +34,7 @@ int32_t class_1464f4c70::vf4(struct s_14004dc20_0 *a2)
                 v4 = v6;
                 v5 = NULL;
             } else {
-                v5 = (struct s_143720420_33 *)sub_142df0080(v7->f0xf0_64, v7->f0xf8_16, v1, (void *)this + 20);
+                v5 = (struct s_143720420_33 *)sub_142df0080(((void *)(v7->f0xf0_64)), v7->f0xf8_16, v1, ((char *)((void *)this)) + 20);
                 v4 = __clobbered_rcx;
             }
         }

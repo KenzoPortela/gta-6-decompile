@@ -18,5 +18,5 @@ void class_14639cef0::vf51()
     if (v2->f0x18_16 == 0) {
         return;
     }
-    sub_143332f00((void *)v2 + 16); return;
+    sub_143332f00(((char *)((void *)v2)) + 16); return;
 }

@@ -25,14 +25,14 @@ void class_1464951e0::vf63(struct s_1400016d0_33 *a2)
 
     local_100 = 0;
     local_108 = 0;
-    if ((uint32_t)sub_1436c9680(this, a2, &local_100, &local_108) == 1) {
+    if ((uint32_t)sub_1436c9680(this, a2, ((uint64_t)(&local_100)), ((uint64_t)(&local_108))) == 1) {
         v1 = (struct s_1436c9560_32 *)local_108;
         if (v1 != NULL) {
             v2 = (struct s_145270d90_0 *)sub_144eb3780(v1->f0x9c_32);
             if (v2 != NULL) {
                 v3 = sub_145270d90(v2, 1);
-                v4 = *(ptr_u *)&g_14ab7f658;
-                ((struct class_14622fcf0 *)((struct class_14622fcf0 *)local_f8))->ctor(a2, local_100, v1, (int32_t)v3 > 0);
+                v4 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
+                ((struct class_14622fcf0 *)((struct class_14622fcf0 *)local_f8))->ctor(a2, ((struct s_1400016d0_33 *)(local_100)), v1, (int32_t)v3 > 0);
                 v4->vt->vf1(v4, local_f8, 0);
                 ((struct class_146209880 *)((struct class_146209880 *)local_f8))->dtor();
             }

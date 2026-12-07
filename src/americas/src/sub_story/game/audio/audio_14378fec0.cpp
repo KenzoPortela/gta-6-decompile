@@ -20,7 +20,7 @@ int32_t class_14650e200::vf5(struct s_140086830_43 *a2)
     void *v7;
     uint64_t v8, v9;
 
-    v1 = (struct s_14378fec0_32 *)sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8);
+    v1 = (struct s_14378fec0_32 *)sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8);
     v2 = (rbx & 0xffffffffffffff00) | 2;
     if (v1 == NULL) {
         return v2;
@@ -38,7 +38,7 @@ int32_t class_14650e200::vf5(struct s_140086830_43 *a2)
     v7 = (void *)this->f0x10_64;
     v8 = (uint32_t)v5 << 2;
     v9 = 0;
-    while (*(uint32_u *)(v7 + v9) != v6) {
+    while (*(uint32_u *)(((char *)(v7)) + v9) != v6) {
         v9 = v9 + 4;
         if (v8 == v9) {
             return v2;

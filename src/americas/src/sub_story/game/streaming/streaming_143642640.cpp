@@ -11,7 +11,7 @@ struct class_146681100 *class_146681100::vf2()
 
     v1 = (struct class_146681100 *)sub_144f97130(16);
     if (v1 != NULL) {
-        v1->vt = (void *)&g_146681100;
+        v1->vt = ((struct class_146681100_vtbl *)((void *)&g_146681100));
         v1->f0x8_64 = this->f0x8_64;
     }
     return v1;

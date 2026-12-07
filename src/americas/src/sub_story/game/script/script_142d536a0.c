@@ -240,7 +240,7 @@ void sub_142d53960(struct s_142d53960_0 *a1)
                         if ((uint8_t)sub_144e23920(v18) == 0) {
                             if ((uint8_t)sub_144e52850(v18) == 0) {
                                 if ((uint32_t)sub_144e92640(sub_144da10f0(v18) + 848, 398) == -1) {
-                                    sub_1407d1e30(local_238, 142);
+                                    ((struct s_1407d1e30_0 * (*)(FD_ANYARGS))sub_1407d1e30)(local_238, 142);
                                     *(uint32_u *)&local_118[16] = 0xca1c8ce4;
                                     v20 = a1->f0x30_8;
                                     v21 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v20 << 3));

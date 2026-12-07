@@ -42,14 +42,14 @@ void *class_1463ad040::vf3(void *a2, struct s_142f01020_2 *a3)
         v10 = v7 >> 7;
         for (;;) {
             v11 = v10 & v8;
-            v12 = v5 + (uint64_t)v11 * 144;
+            v12 = ((char *)(v5)) + (uint64_t)v11 * 144;
             v13 = *(uint128_t *)v12;
             v14 = movemask8x16(v_eq8x16(v13, v_shuffle8x16(v9, v9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
             if (v14 != 0) {
                 v15 = (uint16_t)v14;
                 do {
                     v16 = ctz32(v15);
-                    if (*(uint32_u *)(v12 + ((uint64_t)v16 << 3) + 16) == v7) {
+                    if (*(uint32_u *)(((char *)(v12)) + ((uint64_t)v16 << 3) + 16) == v7) {
                         v6 = v16 | (v11 << 4);
                         goto break_b11;
                     }
@@ -68,7 +68,7 @@ break_b11:
     v18 = (uint32_t)sub_142b30050(*(uint32_u *)(v6 == -1 ? v3 : (v6 != -1 ? (uint64_t)v5 + (uint64_t)(v6 >> 4) * 144 + ((uint64_t)(v6 & 0xf) << 3) + 16 : 0) + 4)) != 7;
     if (v18) {
         v19 = 16;
-        v2 = *(uint32_u *)((void *)this + v19);
+        v2 = *(uint32_u *)(((char *)((void *)this)) + v19);
         *(uint32_u *)a2 = v2;
         return a2;
     }
@@ -82,7 +82,7 @@ break_b11:
         v22 = (void *)sub_144d9c140(4, (uint64_t)v23 << 2);
         v24 = v1->f0x3c_32;
         if (v24 != 0) {
-            memcpy(v22, v1->f0x40_64, (uint64_t)v24 << 2);
+            memcpy(v22, ((void *)(v1->f0x40_64)), (uint64_t)v24 << 2);
         }
         v25 = v1->f0x40_64;
         if (v25 != 0) {
@@ -93,9 +93,9 @@ break_b11:
         v21 = v1->f0x3c_32;
     }
     v1->f0x3c_32 = v21 + 1;
-    *(uint32_u *)(v22 + ((uint64_t)(uint32_t)v21 << 2)) = this->f0x18_32;
+    *(uint32_u *)(((char *)(v22)) + ((uint64_t)(uint32_t)v21 << 2)) = this->f0x18_32;
     v19 = 20;
-    v2 = *(uint32_u *)((void *)this + v19);
+    v2 = *(uint32_u *)(((char *)((void *)this)) + v19);
     *(uint32_u *)a2 = v2;
     return a2;
 }

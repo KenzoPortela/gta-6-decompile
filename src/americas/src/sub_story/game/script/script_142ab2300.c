@@ -273,7 +273,7 @@ void sub_142ab2710(struct s_142ab2710_0 *a1, struct s_142ab2710_1 *a2, uint8_t a
                     if (v22 == 0) goto continue_b26;
                     v23 = sub_1450e52e0(v22 + 16, 248);
                     if ((uint32_t)v23 == 0) goto continue_b26;
-                    v24 = sub_144dc06c0((uint32_t)v23, 248);
+                    v24 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v23, 248);
                     if ((uint32_t)v24 <= *(uint32_u *)&g_14a94b11c) {
                         if ((uint8_t)sub_141774370(v20, local_2238, 0) != 0) goto L_b40;
                     }

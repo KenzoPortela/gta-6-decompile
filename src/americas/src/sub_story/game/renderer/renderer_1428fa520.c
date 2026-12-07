@@ -335,8 +335,8 @@ void sub_1428faa60(struct s_1428faa60_0 *a1, struct s_141fb4a80_1 *a2, struct s_
     v16 = v_sitof32x4(v15);
     v17 = v_fdiv32x4(v_shuffle64x2(u128(0x3f8000003f800000, 0x3f8000003f800000), (uint128_t)v14, 2, 1), insert128(v_fmul32x4(v16, u128(0x4180000041800000, 0x4180000041800000)), (uint64_t)v16, 64, 64));
     *(uint128_t *)&local_f8[80] = v17;
-    v18 = sub_140a5ccc0(a4->f0x274_32, 176);
-    v19 = sub_140a5cc90(v18, 176);
+    v18 = ((float (*)(FD_ANYARGS))sub_140a5ccc0)(a4->f0x274_32, 176);
+    v19 = ((uint128_t (*)(FD_ANYARGS))sub_140a5cc90)(v18, 176);
     v20 = as_f32((uint32_t)v19) * *(float_u *)&g_1492c76bc;
     *(float_u *)&local_f8[96] = as_f32((uint32_t)v18) * a4->f0x26c_f32;
     v21 = *(uint32_u *)&g_1492c76b4;
@@ -623,7 +623,7 @@ L_b75:
     *(float_u *)&local_f8[56] = (float)v84;
     v85 = (uint32_t)v80 >> ((v76->f0x12_8 >> 1) & 0xf);
     *(float_u *)&local_f8[60] = (float)(int32_t)(v85 + (v85 == 0));
-    sub_141b9f0c0((uint8_t)v84, (uint8_t)v80, v82);
+    ((struct s_141b9f0c0_16 * (*)(FD_ANYARGS))sub_141b9f0c0)((uint8_t)v84, (uint8_t)v80, v82);
     sub_1428fa760(v26, local_f8, *(uint64_u *)&g_1492c7468, (__clobbered_r9 & 0xffffffffffffff00) | *(uint8_t *)&g_1492c7438, 7, *(uint64_u *)&g_1492c76e0);
     v86 = *(ptr_u *)&g_1492c7468;
     v87 = (struct s_1428faa60_69 *)v86->f0x8_64;

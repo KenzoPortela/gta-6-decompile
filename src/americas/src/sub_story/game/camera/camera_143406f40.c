@@ -39,7 +39,7 @@ void sub_143406f40(struct class_146401e50 *a1, struct s_143406f40_1 *a2, struct 
         v12 = 0.0f;
         v13 = (__clobbered_rcx & 0xffffffffffffff00) | (uint8_t)(v2 == 0);
     } else {
-        sub_1451ce040(v10->f0x8_64,   &v14);
+        ((void (*)(FD_ANYARGS))sub_1451ce040)(v10->f0x8_64,   &v14);
         v13 = (__clobbered_rcx & 0xffffffffffffff00) | (uint8_t)(v2 == 0);
         if (v2 != 0) {
             v11 = __clobbered_rdx;

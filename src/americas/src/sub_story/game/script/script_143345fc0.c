@@ -328,7 +328,7 @@ void sub_143346330(uint64_t a1, void *a2, uint32_t a3)
                         }
                         sub_142372260(*(uint32_u *)(v17 + 24)); return;
                     }
-                    sub_142370e70(0);
+                    ((void (*)(FD_ANYARGS))sub_142370e70)(0);
                     sub_142372030(); return;
                 }
                 if (v22 == 0) {

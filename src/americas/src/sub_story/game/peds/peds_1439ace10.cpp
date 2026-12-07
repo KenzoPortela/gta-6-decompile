@@ -22,7 +22,7 @@ struct class_14651f500 *class_14651f500::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_1499ab0e0;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ab0e0));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3;
     v5 = v4 < 0xfffe0000 ? v4 + 0x20000 : (v3 & 0x1ffff) | 0x20000;

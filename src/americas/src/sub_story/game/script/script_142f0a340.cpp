@@ -32,7 +32,7 @@ int8_t class_1463ac680::vf4(struct s_140151410_33 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = *(ptr_u *)v2;
+    v3 = ((struct s_1401416f0_33 *)(*(ptr_u *)v2));
     if (v3 == NULL) {
         return 0;
     }
@@ -40,7 +40,7 @@ int8_t class_1463ac680::vf4(struct s_140151410_33 *a2)
     if (v4 == NULL) {
         return 0;
     }
-    v5 = *(ptr_u *)v4;
+    v5 = ((struct s_142f0a340_33 *)(*(ptr_u *)v4));
     if (v5 == NULL) {
         return 0;
     }
@@ -80,8 +80,8 @@ int8_t class_1463ac680::vf4(struct s_140151410_33 *a2)
     }
     v18 = v12->f0x4_32;
     if (v18 != 0) {
-        sub_1401807d0(local_1c, 0x9164bfef, v18, 0xd609028b);
-        v19 = sub_14332fad0(local_1c, 0x9164bfef);
+        sub_1401807d0(((struct s_1401807d0_0 *)(local_1c)), 0x9164bfef, v18, 0xd609028b);
+        v19 = ((uint64_t (*)(FD_ANYARGS))sub_14332fad0)(local_1c, 0x9164bfef);
         v1 = (uint8_t)v19 != 0;
         goto L_b19;
     }

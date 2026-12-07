@@ -14,7 +14,7 @@ struct class_1464c2eb0 *class_1464c2eb0::ctor(uint32_t a2, struct s_1400beae0_2 
     v1 = a5;
     v2 = a6;
     ((struct class_146488ca0 *)((struct class_146488ca0 *)this))->ctor(a2, a3, a4);
-    this->vt = (void *)&g_1464c2eb0;
+    this->vt = ((struct class_1464c2eb0_vtbl *)((void *)&g_1464c2eb0));
     this->f0x980_32 = v1;
     this->f0x984_32 = v2;
     this->f0x988_32 = 1;

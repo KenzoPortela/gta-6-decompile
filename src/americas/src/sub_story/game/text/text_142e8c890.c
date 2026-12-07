@@ -357,7 +357,7 @@ uint64_t sub_142e8cde0(struct s_142e8cde0_0 *a1)
             } else {
                 v20 = (struct s_142e8cde0_34 *)a1->f0xe8_64;
                 if (((uint32_t)28 >> (v20->f0x30_32 & 0x1f)) & 1) {
-                    v21 = (struct s_142e8cde0_35 *)sub_145464da0(v20, 28);
+                    v21 = (struct s_142e8cde0_35 *)((void * (*)(FD_ANYARGS))sub_145464da0)(v20, 28);
                     if (v21 == NULL) {
                         v19 = 0;
                     } else {
@@ -366,7 +366,7 @@ uint64_t sub_142e8cde0(struct s_142e8cde0_0 *a1)
                             v19 = 0;
                         } else {
                             v23 = sub_1450e52e0(v22 + 16, 118);
-                            v24 = sub_144dc06c0((uint32_t)v23, 118);
+                            v24 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v23, 118);
                             v5 = (struct s_142e8cde0_32 *)a1->f0xf0_64;
                             v19 = (uint32_t)v24 < 1500;
                         }
@@ -927,7 +927,7 @@ int32_t sub_142e8dac0(struct s_142e8dac0_0 *a1)
 
     v1 = (rbx & 0xffffffffffffff00) | 1;
     if (((uint32_t)28 >> (a1->f0x30_32 & 0x1f)) & 1) {
-        v2 = (struct s_144e40a00_0 *)sub_1450bb780(a1->f0x9c_32, 28);
+        v2 = (struct s_144e40a00_0 *)((uint64_t (*)(FD_ANYARGS))sub_1450bb780)(a1->f0x9c_32, 28);
         if (v2 != NULL) {
             sub_144e40a00(v2, &local_28);
             v3 = local_28;
@@ -1483,7 +1483,7 @@ int32_t sub_142e8e850(struct s_140ea4b40_0 *a1, void *a2, void *a3)
     v3 = sub_140ea4b30(a1, a3);
     v4 = (v3 != 0) & (v2 != 0);
     v5 = ((uint64_t)a1 & 0xffffffffffffff00) | ((v2 == v3) & v4);
-    sub_144d9dab0(v1, v4);
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(v1, v4);
     return v5;
 }
 
@@ -1650,7 +1650,7 @@ uint64_t sub_142e8ec90(struct s_142e8ec90_0 *a1)
     a1->f0xe4_8 = 0;
     *(v256_u *)((void *)a1 + 240) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 251) = v256(0, 0, 0, 0);
-    return sub_142e8db30((void *)a1 + 284);
+    return ((uint64_t (*)(FD_ANYARGS))sub_142e8db30)((void *)a1 + 284);
 }
 
 void sub_142e8ed00(struct s_142e8ed00_0 *a1)

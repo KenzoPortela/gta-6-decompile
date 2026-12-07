@@ -66,12 +66,12 @@ int32_t class_1465eda00::vf4(struct s_14373fa00_1 *a2)
     uint64_t v5;
     uint128_t local_38;
 
-    v1 = (struct s_14373fa00_32 *)sub_144e6ea00(a2, 0);
+    v1 = (struct s_14373fa00_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
     if (v1 != NULL) {
         v2 = (struct s_14075e560_0 *)a2->f0x60_64;
         if (v2 != NULL) {
             v3 = atan2f(v1->f0x44_32, v1->f0x54_32);
-            sub_14075e560(v2,   &v4);
+            ((__regs_t (*)(FD_ANYARGS))sub_14075e560)(v2,   &v4);
             local_38 = this->f0x10_64;
             v5 = sub_14373f870(&local_38, v3, v4);
             return v5;

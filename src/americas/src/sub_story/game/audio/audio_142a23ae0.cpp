@@ -16,7 +16,7 @@ struct s_142a23ae0_16 *class_14631ca90::vf1()
     struct s_142a23ae0_35 *v6;
     struct s_142a23ae0_36 *v7;
 
-    v1 = *(ptr_u *)&g_14abcc310;
+    v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
     v2 = (struct s_142a23ae0_16 *)v1->vt->vf10__purecall(v1, 104, 0);
     if (v2 != NULL) {
         ((struct class_1466311e0 *)((struct class_1466311e0 *)v2))->ctor();
@@ -51,5 +51,5 @@ struct s_142a23ae0_16 *class_14631ca90::vf1()
 
 void *class_14631ca90::sub_142a23c20(uint32_t a2)
 {
-    return (void *)this + (a2 < 4 ? ((uint64_t)a2 << 4) + 16 : 80);
+    return ((char *)((void *)this)) + (a2 < 4 ? ((uint64_t)a2 << 4) + 16 : 80);
 }

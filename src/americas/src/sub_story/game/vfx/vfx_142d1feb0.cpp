@@ -17,15 +17,15 @@ uint64_t class_14636b720::vf8(struct s_1400ff690_0 *a2)
     uint128_t local_38;
     uint128_t local_28;
 
-    v1 = (struct s_142d1feb0_32 *)sub_141505900(this->f0x8_64);
+    v1 = (struct s_142d1feb0_32 *)sub_141505900(((void *)(this->f0x8_64)));
     v2 = v1->f0x50_32;
-    v3 = (void *)v1 + 48;
+    v3 = ((char *)((void *)v1)) + 48;
     if (v2 == 0) {
         local_28 = *(uint128_t *)v3;
-        v4 = sub_14096b6e0(a2, this->f0x20_64, &local_28, 0);
+        v4 = sub_14096b6e0(a2, ((struct s_1400016d0_33 *)(this->f0x20_64)), &local_28, 0);
     } else {
         local_38 = *(uint128_t *)v3;
-        v4 = sub_141029040(a2, this->f0x20_64, v2, &local_38);
+        v4 = sub_141029040(a2, ((struct s_1400016d0_33 *)(this->f0x20_64)), v2, &local_38);
     }
     return v4;
 }

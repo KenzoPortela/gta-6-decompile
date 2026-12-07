@@ -23,7 +23,7 @@ int32_t class_146483b70::vf4(struct s_14002dec0_36 *a2)
         if (v2 != NULL) {
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0xa2e57123)   != 0) {
                 v3 = (struct s_143647020_33 *)VCALL(v2, 32)(v2);
-                return sub_1400be6b0(v3->f0x50_64, this->f0x10_32);
+                return sub_1400be6b0(((struct class_14633aab0 *)(v3->f0x50_64)), this->f0x10_32);
             }
         }
     }

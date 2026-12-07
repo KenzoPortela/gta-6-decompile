@@ -66,7 +66,7 @@ uint64_t sub_143324950(struct s_141ab0690_0 *a1, struct s_143324950_1 *a2, float
     case 1:
         *(uint32_u *)&local_68[8] = a2->f0x8_32;
         *(uint64_u *)local_68 = a2->f0x0_64;
-        sub_140affa10(v1, local_68,   &v5);
+        ((uint64_t (*)(FD_ANYARGS))sub_140affa10)(v1, local_68,   &v5);
         *(float_u *)local_c8 = as_f32((uint32_t)v5) - a3;
         v3 = (uint64_t)local_c8;
         local_d8 = a4;

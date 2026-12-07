@@ -30,14 +30,14 @@ int32_t class_1463767a0::vf7(uint64_t a2, uint64_t a3, void *a4)
     uint128_t local_88;
     uint128_t local_78;
 
-    v1 = *(ptr_u *)a4;
-    v2 = (uint32_t)sub_14072fa90(v1->f0x2a070_64);
+    v1 = ((struct s_140358ae0_32 *)(*(ptr_u *)a4));
+    v2 = (uint32_t)sub_14072fa90(((void *)(v1->f0x2a070_64)));
     local_dc = v2;
     if (v2 < 1) {
         v3 = 0;
     } else {
         *(uint64_u *)&local_d8[24] = a3;
-        v4 = (void *)v1 + 880;
+        v4 = ((char *)((void *)v1)) + 880;
         *(uint64_u *)&local_d8[32] = a2;
         *(ptr_u *)&local_d8[16] = v1;
         v5 = 0;
@@ -52,10 +52,10 @@ int32_t class_1463767a0::vf7(uint64_t a2, uint64_t a3, void *a4)
             v7 = *(uint128_t *)local_d8;
             v8 = 0;
             for (;;) {
-                v9 = v4 + v8;
+                v9 = ((char *)(v4)) + v8;
                 if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 2))(v9)   == 0) goto continue_b9;
                 v10 = this->f0x8_64;
-                local_a8 = *(uint64_u *)(v9 + 64);
+                local_a8 = *(uint64_u *)(((char *)(v9)) + 64);
                 local_98 = v10;
                 if ((uint8_t)sub_144eae420(&local_98, &local_a8) == 0) goto continue_b9;
                 VCALL(v9, 4)(v9, &local_88);
@@ -76,7 +76,7 @@ int32_t class_1463767a0::vf7(uint64_t a2, uint64_t a3, void *a4)
                 }
                 v8 = v8 + 272;
             }
-            v1 = *(ptr_u *)&local_d8[16];
+            v1 = ((struct s_140358ae0_32 *)(*(ptr_u *)&local_d8[16]));
         continue_b12:
             v17 = v5 + 1;
             v18 = local_dc;

@@ -29,24 +29,24 @@ void class_14633bd60::vf3(uint8_t a2, int8_t a3)
     case 1: case 2: case 3: case 4: case 5: case 6: case 8: case 9:
         break;
     case 7:
-        if (((uint32_t)*(uint8_t *)((void *)this + ((uint32_t)a3 >> 3) + 728) >> ((uint32_t)(uint8_t)a3 & 7)) & 1) {
+        if (((uint32_t)*(uint8_t *)(((char *)((void *)this)) + ((uint32_t)a3 >> 3) + 728) >> ((uint32_t)(uint8_t)a3 & 7)) & 1) {
             sub_145354c60(this, (uint8_t)a3); return;
         }
         break;
     case 10: case 11:
-        sub_1455b5020(this, 124); return;
+        ((void (*)(FD_ANYARGS))sub_1455b5020)(this, 124); return;
     case 12:
         v3 = (struct s_142ba67b0_32 *)this->f0x348_64;
         if (v3 != NULL) {
-            v3->f0x40_32 = *(uint8_t *)(sub_144db7870(this->f0x8_64, 124)   + 212);
-            sub_141760f30(v3); return;
+            v3->f0x40_32 = *(uint8_t *)(((uint64_t (*)(FD_ANYARGS))sub_144db7870)(this->f0x8_64, 124)   + 212);
+            sub_141760f30(((struct s_140430870_37 *)(v3))); return;
         }
         break;
     case 13:
         v3 = (struct s_142ba67b0_32 *)this->f0x350_64;
         if (v3 != NULL) {
-            v3->f0x40_8 = *(uint8_t *)(sub_144db7870(this->f0x8_64, 124)   + 213) != 0;
-            sub_141760f30(v3); return;
+            v3->f0x40_8 = *(uint8_t *)(((uint64_t (*)(FD_ANYARGS))sub_144db7870)(this->f0x8_64, 124)   + 213) != 0;
+            sub_141760f30(((struct s_140430870_37 *)(v3))); return;
         }
         break;
     default:

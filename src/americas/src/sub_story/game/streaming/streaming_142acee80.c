@@ -67,7 +67,7 @@ void sub_142acee80(void)
                 if (v9 != NULL) {
                     sub_144d9c130(v9);
                 }
-                sub_144d9c130(v8, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 16);
             }
             if (v4 == v3) {
                 v12 = v3;

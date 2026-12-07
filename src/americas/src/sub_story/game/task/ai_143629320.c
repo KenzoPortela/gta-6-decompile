@@ -31,7 +31,7 @@ void sub_143629320(struct s_143629320_0 *a1, void *a2)
     if (v3 == 0) {
         v4 = 1;
     } else {
-        sub_144edcff0(v3 + 5136, 0,   &v5);
+        ((int32_t (*)(FD_ANYARGS))sub_144edcff0)(v3 + 5136, 0,   &v5);
         v4 = (uint32_t)v5 == 0;
     }
     sub_1452a2590(local_438);

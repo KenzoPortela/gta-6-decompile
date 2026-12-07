@@ -24,14 +24,14 @@ int8_t sub_1435e79f0(struct s_1435e79f0_0 *a1)
     if (v2->f0x2d_8 == 0) {
         v3 = (void *)v2 + 48;
         if (v2->f0x60_8 == 0) {
-            if ((uint8_t)sub_141435ae0(v3, (void *)v2 + 208, 128)   != 0 && v2->f0x61_8 == 0) {
+            if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_141435ae0)(v3, (void *)v2 + 208, 128)   != 0 && v2->f0x61_8 == 0) {
                 v2->f0x24_32 = 1;
                 v2->f0x1c_32 = 2;
                 sub_141153280(v2);
                 goto L_b6;
             }
         } else {
-            sub_141153280(v2, 128, 128);
+            ((void (*)(FD_ANYARGS))sub_141153280)(v2, 128, 128);
             sub_141435ae0(v3, (void *)v2 + 208);
         }
         sub_141153280(v2);

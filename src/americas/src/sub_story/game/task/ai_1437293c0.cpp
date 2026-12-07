@@ -30,12 +30,12 @@ int32_t class_1464ecdb0::vf1(struct s_14002dec0_36 *a2, void *a3)
     uint128_t local_58;
     uint8_t local_48[16];
 
-    v1 = (struct s_1437293c0_32 *)sub_144e6ea00(a2, this->f0x10_32);
+    v1 = (struct s_1437293c0_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
     if (v1 == NULL) {
         sub_144ed0120(a3, this->f0x14_32, 0);
         return 0;
     }
-    v2 = (void *)sub_144e6ea20(a2, this->f0xc_32);
+    v2 = (void *)sub_144e6ea20(((struct s_14004dc20_0 *)(a2)), this->f0xc_32);
     if (v2 == NULL) {
         sub_144ed0120(a3, this->f0x14_32, 0);
         return 0;
@@ -47,9 +47,9 @@ int32_t class_1464ecdb0::vf1(struct s_14002dec0_36 *a2, void *a3)
             sub_144ed0120(a3, this->f0x14_32, 0);
             return 0;
         }
-        v4 = (void *)v3 + 16;
+        v4 = ((char *)((void *)v3)) + 16;
         sub_140133280(local_5a, 1, v3->f0x288_32 == 1);
-        v5 = (struct s_1437293c0_34 *)sub_144f01450(v4);
+        v5 = (struct s_1437293c0_34 *)sub_144f01450(((struct s_1402112f0_0 *)(v4)));
         if (v5 == NULL) {
             v6 = NULL;
         } else {
@@ -62,11 +62,11 @@ int32_t class_1464ecdb0::vf1(struct s_14002dec0_36 *a2, void *a3)
     if (v6 != NULL) {
         v7 = this->f0x8_32;
         v8 = this->f0x18_32;
-        local_58 = *(uint128_t *)(v2 + 112);
+        local_58 = *(uint128_t *)(((char *)(v2)) + 112);
         sub_144dc3790(&local_58, local_48);
         v9 = sub_142cd7030(v6, local_48, v7, v2, v8);
         if (v9 != 0) {
-            sub_144ed0120(a3, this->f0x14_32, v9);
+            sub_144ed0120(a3, this->f0x14_32, ((void *)(v9)));
             return ((uint64_t)this & 0xffffffffffffff00) | 1;
         }
     }

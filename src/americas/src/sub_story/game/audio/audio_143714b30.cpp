@@ -40,7 +40,7 @@ int32_t class_1464fa910::vf4(struct s_14004dc20_0 *a2)
     if (v4 == NULL) {
         return 0;
     }
-    v5 = sub_1451c25c0((void *)v3 + 208);
+    v5 = ((uint64_t)(sub_1451c25c0(((struct s_1402f5410_3 *)(((char *)((void *)v3)) + 208)))));
     if (v5 == 0) {
         return 0;
     }

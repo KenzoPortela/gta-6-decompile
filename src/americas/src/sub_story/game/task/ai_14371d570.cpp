@@ -18,7 +18,7 @@ int8_t class_1464f5b10::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
     } else {
         v3 = sub_1451e9e50(v1->f0xf8_16, 0.0f, 1.0f, 0x2780f867);
-        sub_14302a280(v1,   &v4);
+        ((void (*)(FD_ANYARGS))sub_14302a280)(v1,   &v4);
         v2 = as_f32((uint32_t)v4) > as_f32((uint32_t)v3);
     }
     return v2;

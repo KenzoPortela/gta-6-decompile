@@ -19,15 +19,15 @@ uint64_t class_1464a5a50::vf60(struct s_1436a5480_32 *a2)
     uint8_t local_30[32];
 
     ((struct class_1464a6520 *)((struct class_1464a6520 *)this))->vf60(a2);
-    sub_1422dc2f0(a2->f0xc40_64, 1000.0f);
-    v1 = sub_144f200a0(this->f0x58_32);
+    sub_1422dc2f0(((struct s_14042d0f0_0 *)(a2->f0xc40_64)), 1000.0f);
+    v1 = ((uint64_t)(sub_144f200a0(this->f0x58_32)));
     if (v1 != 0) {
         *(ptr_u *)local_30 = &local_38;
         *(ptr_u *)&local_30[8] = (void *)sub_1436e7570;
         local_38 = v1;
         *(ptr_u *)&local_30[16] = (void *)sub_1401167b0;
         *(ptr_u *)&local_30[24] = (void *)sub_140004380;
-        v1 = sub_1402e5b80(4, local_30);
+        v1 = ((uint64_t)(sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_30)))));
     }
     return v1;
 }

@@ -12,13 +12,13 @@ struct class_1462e7b80 *class_1462e7b80::deleting_dtor(uint32_t a2)
     void *v1, *v3;
     uint64_t v2, v4;
 
-    v1 = (void *)this + 0x3b07;
-    this->vt = (void *)&g_1462e7b80;
+    v1 = ((char *)((void *)this)) + 0x3b07;
+    this->vt = ((struct class_1462e7b80_vtbl *)((void *)&g_1462e7b80));
     v2 = 0;
     do {
-        v3 = (void *)this + v2;
-        *(ptr_u *)(v3 + 0x3af0) = (void *)&g_146302060;
-        v4 = *(uint64_u *)(v3 + 0x3b58);
+        v3 = ((char *)((void *)this)) + v2;
+        *(ptr_u *)(((char *)(v3)) + 0x3af0) = (void *)&g_146302060;
+        v4 = *(uint64_u *)(((char *)(v3)) + 0x3b58);
         if (v4 != 0) {
             ((fn_t)v4)(((uint64_t)v1 + v2) & 0xfffffffffffffff0);
         }
@@ -26,7 +26,7 @@ struct class_1462e7b80 *class_1462e7b80::deleting_dtor(uint32_t a2)
     } while (v2 != -14336);
     ((struct class_146187b40 *)((struct class_146187b40 *)this))->ctor();
     if (a2 != 0) {
-        sub_144d9c130(this, 96);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 96);
     }
     return this;
 }

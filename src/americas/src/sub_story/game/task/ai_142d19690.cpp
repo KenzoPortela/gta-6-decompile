@@ -17,7 +17,7 @@ int32_t class_146376ea0::vf3(void *a2, struct s_142d19690_2 *a3)
     if (v1 == NULL || v1->f0x30_16 == 0) {
         v2 = 0;
     } else {
-        v3 = (void *)v1 + 32;
+        v3 = ((struct s_1400682f0_33 *)(((char *)((void *)v1)) + 32));
         v4 = 0;
         v5 = 0;
         do {

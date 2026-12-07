@@ -12,5 +12,5 @@ void sub_1435fbee0(uint64_t a1, struct s_1435fbee0_1 *a2)
     if (v1 == 0) {
         return;
     }
-    sub_144d9c130(v1, 76); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 76); return;
 }

@@ -75,7 +75,7 @@ void sub_143428fe0(struct s_143428fe0_0 *a1)
                     }
                     v19 = v18 + v10->f0x8_32 * (uint32_t)v11;
                     if (v10->f0x18_64 != 0) {
-                        sub_14004c030(v10, v19, 1);
+                        ((uint64_t (*)(FD_ANYARGS))sub_14004c030)(v10, v19, 1);
                     }
                     sub_1450cb0c0(v19, v5, v8->f0x8_16);
                     v20 = *(ptr_u *)&g_14abbf370;

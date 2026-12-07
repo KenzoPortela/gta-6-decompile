@@ -15,7 +15,7 @@ uint64_t class_1462f3ed0::vf2()
 
     v1 = (struct s_1427ec4f0_32 *)this->f0xa0_64;
     sub_1414f55e0(local_1c);
-    v2 = VCALL(&v1->f0x18_64, 2)((void *)v1 + 24, local_1c);
+    v2 = VCALL(&v1->f0x18_64, 2)(((char *)((void *)v1)) + 24, local_1c);
     if ((uint8_t)v2 != 0) {
         v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v3 == 1) {

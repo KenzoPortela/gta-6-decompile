@@ -25,9 +25,9 @@ void class_1462f94e0::vf15()
     uint32_t local_20;
     uint32_t local_1c;
 
-    v1 = (struct s_1427fb6a0_32 *)sub_14504fd40(this->f0x108_64);
+    v1 = (struct s_1427fb6a0_32 *)sub_14504fd40(((struct s_1400016d0_33 *)(this->f0x108_64)));
     if (v1 != NULL) {
-        v2 = (struct s_1427fb6a0_33 *)sub_144e737f0(v1->f0x70_64, v1->f0x78_64, 2);
+        v2 = (struct s_1427fb6a0_33 *)sub_144e737f0(((struct s_14004a9e0_33 *)(v1->f0x70_64)), ((struct s_14004a9e0_33 *)(v1->f0x78_64)), 2);
         if (v2 != NULL) {
             VCALL(v2, 33)(v2, &local_1c, 2);
             if ((uint8_t)sub_140313300(local_1c) != 0) {

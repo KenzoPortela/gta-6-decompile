@@ -7,6 +7,6 @@
 
 struct s_14055a920_0 *class_14636cda0::vf15(struct s_14055a920_0 *a2)
 {
-    sub_14157adc0(a2, (void *)this + 32);
+    sub_14157adc0(a2, ((struct s_1400f8e20_33 *)(((char *)((void *)this)) + 32)));
     return a2;
 }

@@ -26,7 +26,7 @@ int8_t class_1463e45f0::vf4()
         } else {
             v6 = 2 - (uint64_t)v2;
             v7 = 1;
-            v8 = (void *)v4 + 24;
+            v8 = ((char *)((void *)v4)) + 24;
             v9 = v5;
             for (;;) {
                 if (v6 + v7 == 1) {
@@ -36,7 +36,7 @@ int8_t class_1463e45f0::vf4()
                 v10 = *(float_u *)v8;
                 v7 = v7 + 1;
                 if (!(v10 > v9)) break;
-                v8 = v8 + 12;
+                v8 = ((char *)(v8)) + 12;
                 v9 = v10;
             }
             v3 = v7 >= v2;

@@ -19,7 +19,7 @@ void class_1463246b0::vf26(uint64_t a2, uint32_t a3)
     v4 = 0;
     v5 = 0;
     do {
-        v6 = *(ptr_u *)(v2 + v4);
+        v6 = *(ptr_u *)(((char *)(v2)) + v4);
         if (v6 == NULL) {
             v7 = v5;
         } else {

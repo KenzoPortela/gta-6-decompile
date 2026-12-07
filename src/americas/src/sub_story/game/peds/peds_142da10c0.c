@@ -117,7 +117,7 @@ float sub_142da1390(uint8_t a1, float a2)
     if (a2 >= 0.0f) {
         v2 = a2;
     } else {
-        sub_140d0ca20(*(uint64_u *)&g_14ab56e38,   &v3);
+        ((__regs_t (*)(FD_ANYARGS))sub_140d0ca20)(*(uint64_u *)&g_14ab56e38,   &v3);
         v2 = as_f32((uint32_t)v3);
     }
     if (a1 != 0) {
@@ -157,7 +157,7 @@ void sub_142da13f0(struct s_142da13f0_0 *a1)
     }
     local_d8 = *(uint128_t *)((void *)v1 + 112);
     sub_144dc3790(&local_d8, &local_e8);
-    sub_140d0ca20(v1,   &v4);
+    ((__regs_t (*)(FD_ANYARGS))sub_140d0ca20)(v1,   &v4);
     if ((uint8_t)sub_1403132d0() == 0) {
         v5 = (uint32_t)sub_142c10b20();
         if (v5 == 0) {

@@ -488,7 +488,7 @@ L_b47:
     } else {
         v71 = as_f32((uint32_t)v65) / f32_max_x86(v56, v1);
     }
-    sub_140b026f0(a2->f0x9c_32,   &v72);
+    ((void (*)(FD_ANYARGS))sub_140b026f0)(a2->f0x9c_32,   &v72);
     v73 = insert128(v72, as_u32(as_f32((uint32_t)v72) + v71), 0, 32);
     v74 = v_shuffle32x4(v73, v73, -1, -1, 4, -1);
     if ((uint8_t)sub_144ead8e0(a2, 0) == 0) {

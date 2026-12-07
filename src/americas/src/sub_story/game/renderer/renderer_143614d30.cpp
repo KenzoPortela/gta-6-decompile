@@ -17,10 +17,10 @@ uint64_t class_1464760c0::vf6()
     if (v1 != NULL) {
         v1 = (struct s_143614d30_32 *)v1->f0x10_64;
         if (v1 != NULL) {
-            v1 = (struct s_143614d30_32 *)sub_144e6ea40(*(uint32_u *)((void *)v1 + 156));
+            v1 = (struct s_143614d30_32 *)sub_144e6ea40(*(uint32_u *)(((char *)((void *)v1)) + 156));
             if (v1 != NULL) {
                 v2 = (struct s_1400b25e0_0 *)sub_144e6e9f0(v1);
-                sub_140d7dcf0((void *)this + 24, v2);
+                sub_140d7dcf0(((struct s_140d7c6b0_0 *)(((char *)((void *)this)) + 24)), v2);
                 sub_1402191e0(v2, 0xbff67458);
                 sub_140d7dd50(v2, 0x77ddbcff);
                 sub_1400b25e0(v2, 0x682331a3);

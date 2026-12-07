@@ -20,14 +20,14 @@ uint64_t class_146483fd0::vf1(struct s_143640860_1 *a2)
         if (v2 == NULL) {
             return 0;
         }
-        local_38 = *(uint128_t *)((void *)this + 16);
+        local_38 = *(uint128_t *)(((char *)((void *)this)) + 16);
         sub_144381960(v2, this->f0x20_32, &local_38);
     } else {
         if (v2 == NULL) {
             return 0;
         }
-        local_28 = *(uint128_t *)((void *)this + 16);
-        sub_1443819d0(v2, a2->f0x38_32, a2->f0x34_32, this->f0x20_32, &local_28);
+        local_28 = *(uint128_t *)(((char *)((void *)this)) + 16);
+        sub_1443819d0(v2, a2->f0x38_32, a2->f0x34_32, this->f0x20_32, ((uint64_t)(&local_28)));
     }
     return (uint64_t)v2;
 }

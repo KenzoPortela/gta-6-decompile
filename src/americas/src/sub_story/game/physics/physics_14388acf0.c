@@ -71,7 +71,7 @@ void sub_14388acf0(uint128_t a1)
     v2 = v1->f0x1a_16;
     v3 = v1->f0x110_16 + (uint32_t)v2;
     v4 = v3 << 4;
-    __chkstk((uint8_t)v2);
+    ((void (*)(FD_ANYARGS))__chkstk)((uint8_t)v2);
     v5 = (uint64_t)&local_48 - v4;
     v6 = sub_14388ade0(v5, v3);
     v7 = (uint32_t)v6;
@@ -108,7 +108,7 @@ int32_t sub_14388ade0(struct s_14388c320_0 *a1, uint32_t a2)
         v2 = *(ptr_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
         v3 = *(uint16_u *)(*(uint64_u *)v1 + 5026);
         if (v2->f0x8_8 == 0) {
-            sub_1455db994(  &v2);
+            ((void (*)(FD_ANYARGS))sub_1455db994)(  &v2);
         }
     } else {
         v2 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;

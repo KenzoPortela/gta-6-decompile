@@ -63,7 +63,7 @@ void sub_143a12820(struct s_143a12820_0 *a1)
     v4 = v2->f0xc4_32;
     if (v4 - 6 > 4) {
         v5 = v2->f0xd0_f32;
-        sub_1410ced30(v4, v2->f0xd4_32,   &v6);
+        ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v4, v2->f0xd4_32,   &v6);
         v7 = as_f32((uint32_t)v6) * v5;
     } else {
         v7 = as_f32(v2->f0xd8_32);

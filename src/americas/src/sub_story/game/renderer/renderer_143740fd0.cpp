@@ -41,11 +41,11 @@ int8_t class_1465eee40::vf4(struct s_14004dc20_0 *a2)
         v5 = 0;
     } else {
         v6 = (void *)v3->f0x20_64;
-        v7 = v6 + ((uint64_t)v4 << 3);
+        v7 = ((char *)(v6)) + ((uint64_t)v4 << 3);
         v8 = NULL;
         v5 = 0;
         do {
-            v9 = *(ptr_u *)v6;
+            v9 = ((struct class_146400770 *)(*(ptr_u *)v6));
             if ((v9->f0xfc_8 & 1) == 0) {
                 v3 = (struct s_143740fd0_33 *)sub_14526dfb0(v9);
                 if ((uint8_t)(uint64_t)v3 == 0) goto continue_b20;
@@ -56,13 +56,13 @@ int8_t class_1465eee40::vf4(struct s_14004dc20_0 *a2)
             v10 = *(uint32_u *)v9->f0x10_64;
             v11 = 1;
             do {
-                v12 = *(uint32_u *)((void *)v3 + (v11 << 2) - 4);
+                v12 = *(uint32_u *)(((char *)((void *)v3)) + (v11 << 2) - 4);
                 if (v11 >= v2) break;
                 v11 = v11 + 1;
             } while (v12 != v10);
             if (v12 != v10) goto continue_b20;
             if (v8 == NULL) {
-                v8 = (struct s_143740fd0_34 *)sub_143741100(a2);
+                v8 = (struct s_143740fd0_34 *)sub_143741100(((struct s_143741100_0 *)(a2)));
                 if (v8 == NULL) {
                     return 0;
                 }
@@ -73,7 +73,7 @@ int8_t class_1465eee40::vf4(struct s_14004dc20_0 *a2)
                 v15 = *(uint32_u *)v9->f0x10_64;
                 v16 = 0;
                 do {
-                    if (v15 == *(uint32_u *)*(uint64_u *)(v14 + (v16 << 3))) {
+                    if (v15 == *(uint32_u *)*(uint64_u *)(((char *)(v14)) + (v16 << 3))) {
                         return 0;
                     }
                     v16 = v16 + 1;
@@ -82,7 +82,7 @@ int8_t class_1465eee40::vf4(struct s_14004dc20_0 *a2)
             v5 = v5 + 1;
             v3 = (struct s_143740fd0_33 *)(uint64_t)v13;
         continue_b20:
-            v6 = v6 + 8;
+            v6 = ((char *)(v6)) + 8;
         } while (v6 != v7);
     }
     if (v5 == v2) {
@@ -101,7 +101,7 @@ void *sub_143741100(struct s_143741100_0 *a1)
 
     v1 = (struct s_143741100_32 *)a1->f0x58_64;
     if (v1 == NULL || (v1->f0xd0_32 & 0x7ff) != 114) {
-        v2 = (struct s_143741100_34 *)sub_144e6ea00(a1, 0);
+        v2 = (struct s_143741100_34 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a1)), 0);
         if (v2 == NULL) {
             return NULL;
         }

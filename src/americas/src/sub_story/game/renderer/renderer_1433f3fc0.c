@@ -301,7 +301,7 @@ void sub_1433f44d0(uint32_t a1)
         v3 = *(ptr_u *)(v1 + v2);
         if (v3 != NULL) {
             sub_1433f4220(v3);
-            sub_144d9c130(v3, 40);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 40);
             v1 = *(ptr_u *)&g_14875e928;
         }
         *(uint64_u *)(v1 + v2) = 0;

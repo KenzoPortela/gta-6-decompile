@@ -16,7 +16,7 @@ int32_t class_1464c4d90::vf56(void *a2)
     struct s_1436a9620_33 *v3;
     uint8_t v4;
 
-    v1 = *(ptr_u *)a2;
+    v1 = ((struct s_1400016d0_33 *)(*(ptr_u *)a2));
     if ((uint8_t)sub_1452dd5f0(v1->f0x9c_32, 0) != 0) {
         return 1;
     }

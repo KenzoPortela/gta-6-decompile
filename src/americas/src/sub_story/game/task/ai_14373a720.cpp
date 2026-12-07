@@ -22,7 +22,7 @@ int8_t class_146355540::vf4(struct s_14004dc20_0 *a2)
         v2 = v1->f0x9c_32;
         if ((uint8_t)sub_14506d5a0(v2) != 0) {
             v3 = (struct s_14373a720_33 *)sub_144fdf400(v2);
-            sub_1439c0a00(v3->f0x3b0_64, v3->f0x3d0_64, &local_14);
+            sub_1439c0a00(((struct s_140003340_34 *)(v3->f0x3b0_64)), ((struct s_140003340_34 *)(v3->f0x3d0_64)), &local_14);
             return this->f0x10_32 == local_14;
         }
     }

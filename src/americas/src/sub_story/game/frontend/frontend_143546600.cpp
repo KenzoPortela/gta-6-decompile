@@ -13,7 +13,7 @@ struct class_14641c880 *class_14641c880::ctor(struct s_140007b80_0 *a2, void *a3
 
     local_18 = *(uint128_t *)a3;
     ((struct class_14641c4c0 *)((struct class_14641c4c0 *)this))->ctor_2(a2, &local_18);
-    this->vt = (void *)&g_14641c880;
+    this->vt = ((struct class_14641c880_vtbl *)((void *)&g_14641c880));
     sub_143546640(this);
     return this;
 }

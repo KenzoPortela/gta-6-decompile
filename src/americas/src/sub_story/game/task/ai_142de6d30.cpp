@@ -17,7 +17,7 @@ void *class_14637cc70::vf24(void *a2)
         *(uint32_u *)a2 = v2;
         return a2;
     }
-    v3 = *(uint32_u *)VCALL(&self->f0xf0_64, 1)((void *)self + 240, (void *)self + 240);
+    v3 = *(uint32_u *)VCALL(&self->f0xf0_64, 1)(((char *)((void *)self)) + 240, ((char *)((void *)self)) + 240);
     if ((v3 & 1) != 0) {
         v2 = 0xa2929ad0;
         *(uint32_u *)a2 = v2;

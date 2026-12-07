@@ -13,7 +13,7 @@ struct class_146309d60 *class_146309d60::ctor(uint32_t a2)
     uint8_t v2;
 
     ((struct class_146309480 *)((struct class_146309480 *)this))->ctor(23, 0);
-    this->vt = (void *)&g_146309d60;
+    this->vt = ((struct class_146309d60_vtbl *)((void *)&g_146309d60));
     v1 = (struct s_1429ea5c0_32 *)sub_140113960(a2);
     if (v1 == NULL) {
         v1 = (struct s_1429ea5c0_32 *)sub_143c60d80(a2);

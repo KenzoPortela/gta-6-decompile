@@ -33,7 +33,7 @@ void sub_14277ccb0(struct s_14277ccb0_0 *a1)
                     sub_144d9c130(v5);
                 }
             }
-            sub_144d9c130(v4, 56);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 56);
         }
         v6 = v3 + 1;
         if (v6 < v2->f0x10_16) {

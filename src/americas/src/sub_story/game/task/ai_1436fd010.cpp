@@ -17,7 +17,7 @@ uint64_t class_1464d0b70::vf106()
             return 0x332724d4;
         }
     }
-    v2 = (struct s_1436fd010_33 *)sub_1450735b0(this->f0xf0_64, this->f0x1e0_64);
+    v2 = (struct s_1436fd010_33 *)sub_1450735b0(this->f0xf0_64, ((struct s_140100bd0_0 *)(this->f0x1e0_64)));
     if (v2 == NULL) {
         return 0;
     }

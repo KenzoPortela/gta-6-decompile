@@ -24,14 +24,14 @@ int8_t class_1463744f0::vf38(struct s_140001440_32 *a2, struct s_140004ce0_1 *a3
     if (v2 == NULL) {
         return 0;
     }
-    if (sub_144f3ea40(v2->f0x650_64, 157) != 0) {
+    if (sub_144f3ea40(((struct class_146628a10 *)(v2->f0x650_64)), 157) != 0) {
         return 0;
     }
     v3 = (struct s_142d34fc0_33 *)sub_144dd7540(v1);
     if (v3 == NULL) {
         return 0;
     }
-    v4 = sub_142d35050(a3->f0x0_64, a3->f0x8_32);
+    v4 = sub_142d35050(((void *)(a3->f0x0_64)), a3->f0x8_32);
     v5 = v3->f0x10_32;
     v6 = v3->f0x898_64;
     if (v4 != 0) {

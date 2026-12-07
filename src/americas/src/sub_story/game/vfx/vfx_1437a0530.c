@@ -19,7 +19,7 @@ void sub_1437a0530(struct s_1437a0530_0 *a1, struct s_1437a0530_1 *a2)
     if (v1 != a1->f0x0_8) {
         v2 = (rax & 0xffffffffffffff00) | v1;
     } else {
-        sub_140a25a10(a1, (uint8_t)((uint8_t)(v1 > 1 ? (uint32_t)(v1 >> 1) : 1) + v1),   &v3);
+        ((void (*)(FD_ANYARGS))sub_140a25a10)(a1, (uint8_t)((uint8_t)(v1 > 1 ? (uint32_t)(v1 >> 1) : 1) + v1),   &v3);
         v2 = (v3 & 0xffffffffffffff00) | a1->f0x1_8;
     }
     v4 = (void *)a1->f0x8_64;

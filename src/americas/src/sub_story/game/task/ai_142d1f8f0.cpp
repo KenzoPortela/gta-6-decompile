@@ -10,7 +10,7 @@ int32_t class_1463711e0::vf2(struct class_1466e5550 *a2)
     uint32_t v1;
 
     a2->f0x8_32 = this->f0x40_32;
-    sub_142d1f930((void *)this + 80, (void *)a2 + 16);
+    sub_142d1f930(((struct s_142d1e9a0_0 *)(((char *)((void *)this)) + 80)), ((struct s_142d1f930_1 *)(((char *)((void *)a2)) + 16)));
     v1 = this->f0x3a0_32;
     a2->f0xa0_32 = v1;
     return v1;
@@ -25,7 +25,7 @@ void sub_142d1f930(struct s_142d1f930_0 *a1, struct s_142d1f930_1 *a2)
     a2->f0x0_8 = a1->f0x40_8;
     a2->f0x4_32 = a1->f0x58_32;
     if (a1->f0x94_32 != 0) {
-        v1 = (void *)a1 + 168;
+        v1 = ((char *)((void *)a1)) + 168;
         v2 = 0;
         do {
             v3 = *(uint32_u *)v1;
@@ -38,7 +38,7 @@ void sub_142d1f930(struct s_142d1f930_0 *a1, struct s_142d1f930_1 *a2)
                 v6 = (void *)sub_144d9c140(4, (uint64_t)v7 << 2);
                 v8 = a2->f0xc_32;
                 if (v8 != 0) {
-                    memcpy(v6, a2->f0x10_64, (uint64_t)v8 << 2);
+                    memcpy(v6, ((void *)(a2->f0x10_64)), (uint64_t)v8 << 2);
                 }
                 v9 = a2->f0x10_64;
                 if (v9 != 0) {
@@ -50,14 +50,14 @@ void sub_142d1f930(struct s_142d1f930_0 *a1, struct s_142d1f930_1 *a2)
             }
             v2 = v2 + 1;
             a2->f0xc_32 = v5 + 1;
-            *(uint32_u *)(v6 + ((uint64_t)(uint32_t)v5 << 2)) = v3;
-            v1 = v1 + 24;
+            *(uint32_u *)(((char *)(v6)) + ((uint64_t)(uint32_t)v5 << 2)) = v3;
+            v1 = ((char *)(v1)) + 24;
         } while (v2 < a1->f0x94_32);
     }
     a2->f0x18_32 = a1->f0x150_32;
     a2->f0x1c_32 = a1->f0x168_32;
-    *(uint128_t *)((void *)a2 + 32) = *(uint128_t *)((void *)a1 + 384);
-    *(uint128_t *)((void *)a2 + 48) = *(uint128_t *)((void *)a1 + 416);
+    *(uint128_t *)(((char *)((void *)a2)) + 32) = *(uint128_t *)(((char *)((void *)a1)) + 384);
+    *(uint128_t *)(((char *)((void *)a2)) + 48) = *(uint128_t *)(((char *)((void *)a1)) + 416);
     a2->f0x40_32 = a1->f0x1c0_32;
     a2->f0x44_32 = a1->f0x1d8_32;
     a2->f0x48_8 = a1->f0x1f0_8;
@@ -66,7 +66,7 @@ void sub_142d1f930(struct s_142d1f930_0 *a1, struct s_142d1f930_1 *a2)
     a2->f0x72_8 = a1->f0x250_8;
     a2->f0x4c_32 = a1->f0x268_32;
     a2->f0x51_8 = a1->f0x298_8;
-    *(uint128_t *)((void *)a2 + 96) = *(uint128_t *)((void *)a1 + 688);
+    *(uint128_t *)(((char *)((void *)a2)) + 96) = *(uint128_t *)(((char *)((void *)a1)) + 688);
     a2->f0x70_8 = a1->f0x2d0_8;
     a2->f0x71_8 = a1->f0x2e8_8;
     a2->f0x74_32 = a1->f0x300_32;

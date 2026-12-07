@@ -11,7 +11,7 @@ uint64_t class_1464ed490::vf1(void *a2)
 
     v1 = (void *)VCALL(a2, 6)(a2);
     if (v1 != NULL) {
-        sub_144ae0730(local_c8);
+        sub_144ae0730(((struct s_144ae0730_0 *)(local_c8)));
         v1 = (void *)VCALL(v1, 5)(v1, local_c8, this->f0x8_32);
     }
     return (uint64_t)v1;

@@ -26,7 +26,7 @@ void *class_1463acf50::vf3(void *a2, struct s_142f04100_2 *a3)
         v4 = (uint64_t)v2 << 2;
         v5 = 0;
         do {
-            v6 = v3 + v5;
+            v6 = ((char *)(v3)) + v5;
             if (*(uint32_u *)v6 == 0) goto continue_b10;
             v7 = (struct s_142f04100_32 *)a3->f0x128_64;
             v8 = v7->f0xac_32;
@@ -52,7 +52,7 @@ void *class_1463acf50::vf3(void *a2, struct s_142f04100_2 *a3)
                 v9 = v7->f0xac_32;
             }
             v7->f0xac_32 = v9 + 1;
-            *(uint32_u *)(v10 + ((uint64_t)(uint32_t)v9 << 2)) = *(uint32_u *)v6;
+            *(uint32_u *)(((char *)(v10)) + ((uint64_t)(uint32_t)v9 << 2)) = *(uint32_u *)v6;
         continue_b10:
             v5 = v5 + 4;
         } while (v4 != v5);

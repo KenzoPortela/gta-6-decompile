@@ -26,7 +26,7 @@ void class_1463e5b30::vf6()
 
 struct class_14659e650 *class_1463e5b30__vf8(void)
 {
-    return *(ptr_u *)&g_146b06d38;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146b06d38));
 }
 
 void sub_1432c1b20(uint32_t a1)
@@ -41,7 +41,7 @@ void sub_1432c1b20(uint32_t a1)
     if (v1 == NULL) {
         return;
     }
-    v2 = *(ptr_u *)&g_14a922fc0;
+    v2 = ((struct s_140ed14d0_32 *)(*(ptr_u *)&g_14a922fc0));
     if (v2 != NULL) {
         v3 = v2->f0x14_32;
         if (v3 != 0) {
@@ -51,7 +51,7 @@ void sub_1432c1b20(uint32_t a1)
             v7 = v6 - 4;
             v8 = 0;
             for (;;) {
-                v9 = v4 + v8;
+                v9 = ((char *)(v4)) + v8;
                 v10 = *(uint32_u *)v9;
                 if ((v10 == 0 ? (uint64_t)v10 : (uint64_t)v5 + v10) == (uint64_t)v1) break;
                 v8 = v8 + 4;
@@ -60,7 +60,7 @@ void sub_1432c1b20(uint32_t a1)
             if (v7 == v8) {
                 v11 = v3;
             } else {
-                memmove(v9, v9 + 4, v6 - v8 - 4);
+                memmove(v9, ((char *)(v9)) + 4, v6 - v8 - 4);
                 v11 = v2->f0x14_32;
             }
             v2->f0x14_32 = v11 - 1;
@@ -91,5 +91,5 @@ L_b11:
     v1->f0x40_32 = 0;
     v1->f0x48_64 = 0;
     ((struct class_1466c7160 *)((struct class_1466c7160 *)v1))->dtor();
-    sub_144d9c130(v1, 160); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 160); return;
 }

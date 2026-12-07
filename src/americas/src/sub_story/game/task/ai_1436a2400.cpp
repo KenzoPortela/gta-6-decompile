@@ -27,7 +27,7 @@ int32_t class_1464e22b0::vf50(void *a2)
     if (v2 == 0x1ffff) {
         return 33;
     }
-    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+    v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
     if (v3 == NULL) {
         return 33;
     }
@@ -43,9 +43,9 @@ int32_t class_1464e22b0::vf50(void *a2)
     if (v6 == NULL) {
         return 33;
     }
-    v7 = v6 + (uint32_t)v2 * v3->f0x8_32;
-    if (*(uint8_t *)(v7 + 48) == 3) {
-        v8 = v7 + 156;
+    v7 = ((char *)(v6)) + (uint32_t)v2 * v3->f0x8_32;
+    if (*(uint8_t *)(((char *)(v7)) + 48) == 3) {
+        v8 = ((char *)(v7)) + 156;
         v9 = (struct s_1436a2400_33 *)sub_144fab120(*(uint32_u *)v8);
         if (v9 == NULL || v9->f0xec_32 != 1) {
             return 94;
@@ -53,7 +53,7 @@ int32_t class_1464e22b0::vf50(void *a2)
         if (v9->f0x131_8 != 0) {
             return 203;
         }
-        if (sub_1404b8040(*(uint64_u *)a2) == 0) {
+        if (sub_1404b8040(((struct s_1400016d0_33 *)(*(uint64_u *)a2))) == 0) {
             return 69;
         }
         v10 = *(uint32_u *)v8;
@@ -63,10 +63,10 @@ int32_t class_1464e22b0::vf50(void *a2)
         v11 = sub_144da10f0(v10);
         if (v11 != 0) {
             v12 = (void *)(v11 + 288);
-            if ((uint32_t)sub_144e92640(v12, 428) != -1) {
+            if ((uint32_t)sub_144e92640(((struct s_1404e0980_0 *)(v12)), 428) != -1) {
                 return 65;
             }
-            if ((uint32_t)sub_144e92640(v12, 102) != -1) {
+            if ((uint32_t)sub_144e92640(((struct s_1404e0980_0 *)(v12)), 102) != -1) {
                 return 65;
             }
         }
@@ -74,7 +74,7 @@ int32_t class_1464e22b0::vf50(void *a2)
     local_24 = 4;
     local_28 = 0;
     v13 = (void *)sub_14161fd90();
-    if ((uint8_t)sub_141238070(v7, &local_28, &local_24)   == 0) {
+    if ((uint8_t)sub_141238070(((uint64_t)(v7)), ((uint64_t)(&local_28)), ((uint64_t)(&local_24)))   == 0) {
         v14 = 239;
     } else {
         if (v13 != NULL) {

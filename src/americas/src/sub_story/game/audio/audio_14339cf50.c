@@ -32,7 +32,7 @@ void sub_14339cf50(struct s_14339cf50_0 *a1, uint128_t a2)
     }
     local_78 = *(uint128_t *)((void *)a1 + 112);
     sub_144dc3790(&local_78, local_68);
-    sub_144e75ec0(local_68, 0,   &v4);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_68, 0,   &v4);
     if (!(as_f32((uint32_t)v4) > 2500.0f)) {
         v5 = a1->f0x30_8;
         v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v5 << 3));

@@ -53,7 +53,7 @@ int32_t class_1464f8030::vf4(struct s_14004dc20_0 *a2)
     if (v8 == NULL) {
         return 0;
     }
-    v9 = (uint32_t)sub_1451ede30(sub_144db62a0(v7), (uint32_t)v6);
+    v9 = (uint32_t)sub_1451ede30(((struct s_140217560_32 *)(sub_144db62a0(v7))), (uint32_t)v6);
     if ((int32_t)v9 < 0) {
         return 0;
     }

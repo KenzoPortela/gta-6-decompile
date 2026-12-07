@@ -316,12 +316,12 @@ void sub_142e56e30(struct s_142e56e30_0 *a1)
         if (v3 != 0) {
             sub_144d9c130(v3);
         }
-        sub_144d9c130(v1, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 64);
     }
     v4 = (struct s_142e56e30_33 *)a1->f0x18_64;
     if (v4 != NULL) {
         sub_140164010(v4->f0x10_64);
-        sub_144d9c130(v4, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 32);
     }
     v5 = (void *)a1->f0x10_64;
     v6 = a1->f0xc_32;

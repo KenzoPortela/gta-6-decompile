@@ -26,7 +26,7 @@ int32_t sub_1432c1420(void)
                     sub_144d9c130(v6);
                 }
             }
-            sub_144d9c130(v5, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 16);
         continue_b7:
             v4 = v4 + 8;
         } while (v3 != v4);

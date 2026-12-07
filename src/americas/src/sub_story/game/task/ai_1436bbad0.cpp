@@ -21,5 +21,5 @@ uint64_t class_1464a19b0::vf63(struct s_1400016d0_33 *a2)
     *(ptr_u *)&local_28[16] = (void *)sub_1401167b0;
     local_30 = (uint64_t)a2;
     *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-    return sub_1402e5b80(4, local_28);
+    return ((uint64_t)(sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_28)))));
 }

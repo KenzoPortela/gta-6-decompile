@@ -90,7 +90,7 @@ void sub_142912be0(uint32_t a1)
     uint128_t v1;
 
     sub_142912bd0(a1);
-    sub_142912b90(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_142912b90)(a1,   &v1);
     sub_142912c00(v1); return;
 }
 

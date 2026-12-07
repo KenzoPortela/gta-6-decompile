@@ -5,10 +5,10 @@
 
 struct class_1463e3320 *class_1463e3320::ctor()
 {
-    this->vt = (void *)&g_1463e3320;
+    this->vt = ((struct class_1463e3320_vtbl *)((void *)&g_1463e3320));
     this->f0x8_64 = 0;
     this->f0x10_16 = 0;
-    *(uint64_u *)((void *)this + 20) = 0x3f8000003f666666;
-    *(uint64_u *)((void *)this + 28) = 0x402ccccd3f333333;
+    *(uint64_u *)(((char *)((void *)this)) + 20) = 0x3f8000003f666666;
+    *(uint64_u *)(((char *)((void *)this)) + 28) = 0x402ccccd3f333333;
     return this;
 }

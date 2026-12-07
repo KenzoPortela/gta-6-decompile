@@ -45,13 +45,13 @@ void sub_143192c30(struct s_143192c30_0 *a1, uint32_t a2)
     switch ((uint64_t)v8) {
     case 0:
         v9 = a2;
-        sub_140d7dd50(v7, v9, 0); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_140d7dd50)(v7, v9, 0); return;
     case 1:
         v9 = (uint64_t)a2 | 0x100000000;
-        sub_140d7dd50(v7, v9, 0); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_140d7dd50)(v7, v9, 0); return;
     case 2:
         v9 = (uint64_t)a2 | 0x200000000;
-        sub_140d7dd50(v7, v9, 0); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_140d7dd50)(v7, v9, 0); return;
     case 3:
         v10 = 0x300000000;
         v11 = a2;
@@ -74,5 +74,5 @@ void sub_143192c30(struct s_143192c30_0 *a1, uint32_t a2)
         __unreachable();
     }
     v9 = v10 | v11;
-    sub_140d7dd50(v7, v9, 0); return;
+    ((uint64_t (*)(FD_ANYARGS))sub_140d7dd50)(v7, v9, 0); return;
 }

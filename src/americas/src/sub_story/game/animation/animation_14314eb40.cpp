@@ -11,7 +11,7 @@ int8_t class_14671d950::vf2(struct s_140242850_1 *a2)
     uint32_t v2;
     uint64_t local_18;
 
-    sub_140240750(a2->f0x18_64, &local_18, this->f0x10_32, 1, 0);
+    sub_140240750(((struct class_1463cd830 *)(a2->f0x18_64)), &local_18, this->f0x10_32, 1, 0);
     v1 = (struct s_14314eb40_32 *)local_18;
     if (v1 != NULL) {
         if (((uint32_t (*)(FD_ANYARGS))VCALL(v1, 6))(v1)   == 26) {

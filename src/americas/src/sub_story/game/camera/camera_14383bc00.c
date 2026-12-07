@@ -56,7 +56,7 @@ int8_t sub_14383bc90(uint32_t a1, uint32_t a2, uint64_t a3)
     if (v3 == 0) {
         v4 = sub_144fd7720(a2, 0);
         if (v4 == 0) {
-            v5 = sub_144e58980(a2, 0);
+            v5 = ((uint64_t (*)(FD_ANYARGS))sub_144e58980)(a2, 0);
             v6 = v5 != a3;
             if (((v5 != 0) & v6) != 0) {
                 return 0;

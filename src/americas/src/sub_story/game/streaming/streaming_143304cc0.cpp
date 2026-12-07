@@ -45,7 +45,7 @@ void class_1463f1cf0::vf1(uint64_t a2, uint32_t a3)
             v13 = v8 - v10 - 4;
             v14 = ((v13 >> 2) + 8) & 0xfffffffffffffff8;
             v15 = or256(v_lshr64x4(v_shuffle64x4(zext256_64(v13), zext256_64(v13), 0, 0, 0, 0), 2), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000));
-            v16 = v9 + v10;
+            v16 = ((char *)(v9)) + v10;
             v17 = 0;
             do {
                 v18 = v17 + 8;
@@ -57,12 +57,12 @@ void class_1463f1cf0::vf1(uint64_t a2, uint32_t a3)
                 v24 = (((uint128_t)v_truncsats32to16x4(extract128_256(v23, 128)) << 64) | v_truncsats32to16x4(trunc128_256(v23))) & (((uint128_t)v_truncsats32to16x4(extract128_256(v21, 128)) << 64) | v_truncsats32to16x4(trunc128_256(v21)));
                 v25 = v_shl32x8(v_zext16to32x8(v_shuffle32x4(v24, v24, 0, 2, 1, 3)), 31);
                 __unknown("unlifted vpmaskmovd mem=rw",   v16,   0,   trunc128_256(v25),   0,   extract128_256(v25, 128));
-                v16 = v16 + 32;
+                v16 = ((char *)(v16)) + 32;
                 v17 = v18;
             } while (v14 != v17);
         }
         if (v7 != NULL) {
-            sub_144d9c130(v7);
+            sub_144d9c130(((uint64_t)(v7)));
         }
         this->f0x12_16 = v4;
         this->f0x8_64 = (uint64_t)v9;
@@ -73,7 +73,7 @@ void class_1463f1cf0::vf1(uint64_t a2, uint32_t a3)
         return;
     }
     v26 = (void *)v3->f0x8_64;
-    v27 = v26 + ((uint64_t)v5 << 2);
+    v27 = ((char *)(v26)) + ((uint64_t)v5 << 2);
     do {
         v28 = (struct s_143304cc0_33 *)this->f0x20_64;
         v29 = *(uint32_u *)v26;
@@ -84,7 +84,7 @@ void class_1463f1cf0::vf1(uint64_t a2, uint32_t a3)
             v31 = (void *)v28->f0x8_64;
             v32 = (uint32_t)v30 << 2;
             v33 = 0;
-            while (*(uint32_u *)(v31 + v33) != v29) {
+            while (*(uint32_u *)(((char *)(v31)) + v33) != v29) {
                 v33 = v33 + 4;
                 if (v32 == v33) {
                     ((struct class_1463f1c90 *)(this))->sub_143304f50(v29);
@@ -92,7 +92,7 @@ void class_1463f1cf0::vf1(uint64_t a2, uint32_t a3)
                 }
             }
         }
-        v26 = v26 + 4;
+        v26 = ((char *)(v26)) + 4;
     } while (v26 != v27);
     return;
 }

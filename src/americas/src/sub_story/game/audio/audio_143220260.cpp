@@ -26,6 +26,6 @@ void class_1463d9490::vf35(struct s_143220260_1 *a2, uint128_t a3)
         this->f0x3e8_32 = 0;
         v5 = 0;
     }
-    v6 = (void *)this + 32;
+    v6 = ((char *)((void *)this)) + 32;
     sub_145ed6470(v6, v5, sub_14321e820(*(uint32_u *)(this->f0x3e0_64 + 68)), 0.0f); return;
 }

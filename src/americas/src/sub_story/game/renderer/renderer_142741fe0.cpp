@@ -24,5 +24,5 @@ void class_1462e3f50::sub_142742010()
         return;
     }
     this->f0x1126_8 = 1;
-    sub_1402b5780(this, this->f0x1118_32, 0); return;
+    sub_1402b5780(((struct class_146186550 *)(this)), this->f0x1118_32, 0); return;
 }

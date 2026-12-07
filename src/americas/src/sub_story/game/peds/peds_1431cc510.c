@@ -62,9 +62,9 @@ void sub_1431cc510(struct s_1431cc510_0 *a1, struct s_1431cc510_1 *a2, struct s_
     v26 = v_shuffle32x4(v24, v24, 1, 0, 7, 7);
     v27 = v_fadd32x4(v25, v26);
     v28 = v_fadd32x4(v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v26, v25), v27, 0, 4, 1, 5), v_shuffle32x4(v23, v27, 2, 1, 5, 7), 2, 1, 4, 6), *(uint128_u *)a2);
-    sub_145245350(__noarg, v3, v4,   &v29);
+    ((void (*)(FD_ANYARGS))sub_145245350)(__noarg, v3, v4,   &v29);
     sub_1451580f0(&local_168, a2, 0.0f, v29);
-    sub_145245350(&local_168, v4, v3,   &v30);
+    ((void (*)(FD_ANYARGS))sub_145245350)(&local_168, v4, v3,   &v30);
     v31 = local_168;
     v32 = v_fmul32x4(v31, v31);
     v33 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v32, v32, 0, 2, 4, 6), v_shuffle32x4(v32, v32, 1, 3, 5, 7)));

@@ -44,8 +44,8 @@ void sub_142ee76b0(struct s_142ee76b0_0 *a1, struct s_142ee76b0_1 *a2)
             if (v8 != NULL) {
                 sub_142ed43a0(v8, v9);
             }
-            v9 = (void *)v9 + 104;
-            v8 = (void *)v8 + 104;
+            v9 = ((struct s_142ed43a0_0 *)(((char *)((void *)v9)) + 104));
+            v8 = ((struct s_142ed43a0_0 *)(((char *)((void *)v8)) + 104));
         } while ((uint64_t)v9 != v7);
         do {
             v10 = (void *)v3->f0x58_64;
@@ -54,14 +54,14 @@ void sub_142ee76b0(struct s_142ee76b0_0 *a1, struct s_142ee76b0_1 *a2)
                 v12 = ((uint64_t)v11 << 3) + ((uint64_t)v11 << 4);
                 v13 = 0;
                 do {
-                    v14 = v10 + v13;
-                    *(uint32_u *)(v14 + 12) = 0;
-                    v15 = v14 + 16;
+                    v14 = ((char *)(v10)) + v13;
+                    *(uint32_u *)(((char *)(v14)) + 12) = 0;
+                    v15 = ((char *)(v14)) + 16;
                     v16 = *(uint64_u *)v15;
                     if (v16 != 0) {
                         sub_144d9c130(v16);
                     }
-                    *(uint32_u *)(v14 + 8) = 0;
+                    *(uint32_u *)(((char *)(v14)) + 8) = 0;
                     *(uint64_u *)v15 = 0;
                     v13 = v13 + 24;
                 } while (v12 != v13);
@@ -69,13 +69,13 @@ void sub_142ee76b0(struct s_142ee76b0_0 *a1, struct s_142ee76b0_1 *a2)
             }
             v3->f0x54_32 = 0;
             if (v10 != NULL) {
-                sub_144d9c130(v10);
+                sub_144d9c130(((uint64_t)(v10)));
             }
             v3->f0x50_32 = 0;
             v3->f0x58_64 = 0;
-            sub_142ed4670((void *)v3 + 64);
+            sub_142ed4670(((struct s_142ed4670_0 *)(((char *)((void *)v3)) + 64)));
             ((struct class_14655d110 *)((struct class_14655d110 *)((uint64_t)v3 + 24)))->dtor();
-            v3 = (void *)v3 + 104;
+            v3 = ((struct s_142ed43a0_0 *)(((char *)((void *)v3)) + 104));
         } while ((uint64_t)v3 != v7);
     }
 L_b21:

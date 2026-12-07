@@ -22,5 +22,5 @@ void sub_143048000(void *a1)
             sub_144d9c130(v2);
         }
     }
-    sub_144d9c130(v1, 32); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 32); return;
 }

@@ -6,5 +6,5 @@
 
 uint64_t class_14640dfd0::vf169()
 {
-    return sub_1416082c0(this);
+    return ((uint64_t)(sub_1416082c0(this)));
 }

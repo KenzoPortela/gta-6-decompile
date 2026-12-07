@@ -130,7 +130,7 @@ int8_t sub_142bae290(uint32_t a1)
             for (; v14 != NULL; v14 = v14->f0x10_64) {
                 if (v1 == v14->f0x0_32) {
                     v15 = atomic_add32((uint64_t)&v14->f0x8_32, 1);
-                    sub_144d9dab0(&g_14abcd8a8,   &v11);
+                    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_14abcd8a8,   &v11);
                     return 1;
                 }
             }
@@ -141,7 +141,7 @@ int8_t sub_142bae290(uint32_t a1)
         sub_144fefc40(local_28, local_1c, (__clobbered_r8 & 0xffffffffffff0000) | 17);
         sub_142276830(&local_2c, local_28);
         sub_144fefc30(local_28);
-        sub_144d9dab0(&g_14abcd8a8,   &v11);
+        ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_14abcd8a8,   &v11);
         return 1;
     continue_142bae2e0:
         v17 = *(uint32_u *)(v6 + 8);

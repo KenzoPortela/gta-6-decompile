@@ -25,22 +25,22 @@ int32_t class_146372970::vf12(struct s_140001440_32 *a2)
 
     v1 = (struct s_142d3b580_32 *)sub_144fdf400(a2->f0x9c_32);
     if (v1 != NULL) {
-        v2 = (void *)v1 + 768;
-        sub_140004b40(v2);
+        v2 = ((char *)((void *)v1)) + 768;
+        sub_140004b40(((struct s_140004b40_0 *)(v2)));
         v3 = v1->f0x2fc_32;
         if (v3 < 1) {
-            sub_144d9dab0(v2);
+            sub_144d9dab0(((struct s_140004b40_0 *)(v2)));
         } else {
-            v4 = (void *)v1 + 440;
+            v4 = ((char *)((void *)v1)) + 440;
             v5 = 0;
             v6 = 1;
             do {
-                v7 = *(ptr_u *)(v4 + ((uint32_t)*(uint16_u *)((void *)v1 + (v5 << 1) + 732) << 4) + 8);
+                v7 = ((struct s_140003340_34 *)(*(ptr_u *)(((char *)(v4)) + ((uint32_t)*(uint16_u *)(((char *)((void *)v1)) + (v5 << 1) + 732) << 4) + 8)));
                 if (v7 != NULL && v7->f0x10_32 == 45) break;
                 v5 = v5 + 1;
                 v6 = v5 < (uint64_t)v3;
             } while (v5 != (uint64_t)v3);
-            sub_144d9dab0(v2);
+            sub_144d9dab0(((struct s_140004b40_0 *)(v2)));
             if ((v6 & 1) != 0) {
                 return 0;
             }

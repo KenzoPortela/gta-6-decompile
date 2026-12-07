@@ -13,7 +13,7 @@ int8_t class_1463b60c0::vf21()
     struct s_142fffc10_33 *v2;
     uint8_t v3;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     sub_143008bb0(this);
     v1 = sub_1430035e0(this);
     if (this->vf155() != 0) {

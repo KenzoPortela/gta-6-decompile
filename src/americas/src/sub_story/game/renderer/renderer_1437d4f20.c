@@ -270,7 +270,7 @@ L_1437d5242:
                 v80 = (struct s_1437d4f20_38 *)v79->f0x48_64;
                 v81 = v80 == NULL;
                 if (v81 || !(((uint32_t)28 >> (v80->f0x30_32 & 0x1f)) & 1) || (v81 | (v80 == v1)) != 0) goto continue_b41;
-                if ((uint8_t)sub_1438662c0(v1, v80, 28)   == 0) {
+                if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1438662c0)(v1, v80, 28)   == 0) {
                     if ((uint8_t)sub_1437d4f00(v80) != 0) {
                         v82 = (void *)v80->f0x0_64;
                         v83 = a5;

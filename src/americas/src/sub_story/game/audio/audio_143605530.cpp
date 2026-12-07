@@ -17,7 +17,7 @@ void *class_1464782c0::vf1(void *a2, struct s_140096f50_44 *a3)
     struct s_143605530_34 *v5;
     struct s_143605530_35 *v7;
 
-    v1 = (struct s_143605530_32 *)sub_144e6ea00(a3, 0);
+    v1 = (struct s_143605530_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a3)), 0);
     if (v1 == NULL) {
         v2 = 0;
         *(uint32_u *)a2 = v2;
@@ -32,7 +32,7 @@ void *class_1464782c0::vf1(void *a2, struct s_140096f50_44 *a3)
         }
     }
     v6 = this->f0xc_32;
-    v5 = (struct s_143605530_34 *)sub_144ef65c0(v1->f0x20_64, v1->f0x9c_32, this->f0x8_32, v6 - 1 < 2, (v6 & 0xfffffffd) == 0);
+    v5 = (struct s_143605530_34 *)sub_144ef65c0(((struct class_1463e5de0 *)(v1->f0x20_64)), v1->f0x9c_32, this->f0x8_32, v6 - 1 < 2, (v6 & 0xfffffffd) == 0);
     if (v5 == NULL) {
         v2 = 0;
         *(uint32_u *)a2 = v2;

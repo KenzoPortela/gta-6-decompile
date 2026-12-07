@@ -129,7 +129,7 @@ void sub_142d3e180(uint32_t a1)
     if (v26 != 0) {
         sub_144d9c130(v26);
     }
-    sub_144d9c130(v24, 96);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v24, 96);
     *(uint64_u *)&g_14926a9b0 = 0;
     return;
 }

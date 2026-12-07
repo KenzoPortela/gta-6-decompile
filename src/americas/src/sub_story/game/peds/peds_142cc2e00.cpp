@@ -17,9 +17,9 @@ uint64_t class_146366e80::vf19(struct s_14004dc20_0 *a2)
         v1 = (struct s_142cc2e00_32 *)sub_144ef6280(v1->f0x9c_32);
         if (v1 != NULL) {
             v2 = -(uint32_t)this->f0xc_8;
-            *(uint32_u *)((void *)v1 + 16) = (*(uint32_u *)((void *)v1 + 16) & 0xffefffff) | (v2 & 0x100000);
-            *(uint32_u *)((void *)v1 + 32) = (*(uint32_u *)((void *)v1 + 32) & 0xfffdffff) | (v2 & 0x20000);
-            *(uint32_u *)((void *)v1 + 60) = (*(uint32_u *)((void *)v1 + 60) & 0xfbffffff) | (v2 & 0x4000000);
+            *(uint32_u *)(((char *)((void *)v1)) + 16) = (*(uint32_u *)(((char *)((void *)v1)) + 16) & 0xffefffff) | (v2 & 0x100000);
+            *(uint32_u *)(((char *)((void *)v1)) + 32) = (*(uint32_u *)(((char *)((void *)v1)) + 32) & 0xfffdffff) | (v2 & 0x20000);
+            *(uint32_u *)(((char *)((void *)v1)) + 60) = (*(uint32_u *)(((char *)((void *)v1)) + 60) & 0xfbffffff) | (v2 & 0x4000000);
         }
     }
     return (uint64_t)v1;

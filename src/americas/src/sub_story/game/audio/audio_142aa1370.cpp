@@ -6,5 +6,5 @@
 
 void class_14631f590::vf5()
 {
-    sub_142a9e5c0((void *)this + 56); return;
+    sub_142a9e5c0(((struct s_140322280_0 *)(((char *)((void *)this)) + 56))); return;
 }

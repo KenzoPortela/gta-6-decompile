@@ -26,18 +26,18 @@ int32_t class_146356da0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = sub_144f01400(v1->f0x9c_32);
+    v2 = ((uint64_t)(sub_144f01400(v1->f0x9c_32)));
     if (v2 == 0) {
         return 0;
     }
     local_5a = 0;
-    v3 = sub_142cf91c0(v2 + 16, &local_5a);
+    v3 = sub_142cf91c0(((struct s_1402112f0_0 *)(v2 + 16)), &local_5a);
     if (v3 == 0) {
         return 0;
     }
-    local_58 = *(uint128_t *)((void *)v1 + 112);
+    local_58 = *(uint128_t *)(((char *)((void *)v1)) + 112);
     sub_144dc3790(&local_58, &local_38);
-    sub_144f92060(v3, &local_48);
+    sub_144f92060(v3, ((struct s_1401a1ca0_37 *)(&local_48)));
     v4 = v_fsub32x4(local_38, local_48);
     v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
     v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));

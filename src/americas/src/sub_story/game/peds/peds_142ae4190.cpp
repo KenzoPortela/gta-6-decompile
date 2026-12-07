@@ -12,6 +12,6 @@ void sub_142ae4190(uint64_t a1, void *a2)
         return;
     }
     *(uint32_u *)a2 = 0;
-    v1 = a2 + 16;
+    v1 = ((char *)(a2)) + 16;
     ((struct class_1463245e0 *)((struct class_1463245e0 *)v1))->ctor(); return;
 }

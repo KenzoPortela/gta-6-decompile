@@ -15,8 +15,8 @@ void class_146324a90::vf6(uint64_t a2, void *a3, void *a4)
 
     v1 = this->f0x10_16;
     if (v1 != 0) {
-        v2 = *(uint128_t *)(a4 + 32);
-        v3 = *(uint128_t *)(a4 + 16);
+        v2 = *(uint128_t *)(((char *)(a4)) + 32);
+        v3 = *(uint128_t *)(((char *)(a4)) + 16);
         v4 = (void *)this->f0x8_64;
         v5 = (uint32_t)v1 << 4;
         v6 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);
@@ -71,7 +71,7 @@ void class_146324a90::vf6(uint64_t a2, void *a3, void *a4)
         do {
             v55 = this->f0x28_32;
             v56 = *(uint128_t *)a3;
-            v57 = v4 + v54;
+            v57 = ((char *)(v4)) + v54;
             v58 = v_fsub32x4(v_shuffle32x4(v_shuffle32x4(v55, v55, 0, 0, 0, 0), *(uint128_u *)v57, 4, 5, 2, 3), v56);
             v59 = v_fmul32x4(v53, v58);
             v60 = v_fmul32x4(v52, v58);

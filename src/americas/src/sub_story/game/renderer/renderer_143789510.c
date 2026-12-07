@@ -50,7 +50,7 @@ void sub_143789520(struct s_143789520_0 *a1)
         if (v8 != 0) {
             sub_144d9c130(v8);
         }
-        sub_144d9c130(v5, 80);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 80);
         v4 = a1->f0x10_16;
     continue_b10:
         v3 = v3 + 1;

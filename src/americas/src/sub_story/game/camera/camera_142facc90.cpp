@@ -24,7 +24,7 @@ void sub_142facc90(struct s_142facc90_0 *a1)
     if (v2 == 0x1ffff) {
         return;
     }
-    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+    v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
     if (v3 == NULL) {
         return;
     }
@@ -45,7 +45,7 @@ void sub_142facc90(struct s_142facc90_0 *a1)
     if (v8 == 0x1ffff) {
         return;
     }
-    v9 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v7 >> 17) & 0x1f) << 3));
+    v9 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v7 >> 17) & 0x1f) << 3))));
     if (v9 == NULL) {
         return;
     }
@@ -58,13 +58,13 @@ void sub_142facc90(struct s_142facc90_0 *a1)
         return;
     }
     v13 = a1->f0x4_32;
-    v14 = v6 + (uint32_t)v2 * v3->f0x8_32;
-    v15 = v12 + (uint32_t)v8 * v9->f0x8_32;
+    v14 = ((char *)(v6)) + (uint32_t)v2 * v3->f0x8_32;
+    v15 = ((char *)(v12)) + (uint32_t)v8 * v9->f0x8_32;
     v16 = (uint64_t)v13 & 0x1ffff;
     if (v16 == 0x1ffff) {
         v17 = NULL;
     } else {
-        v18 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v13 >> 17) & 0x1f) << 3));
+        v18 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v13 >> 17) & 0x1f) << 3))));
         if (v18 == NULL) {
             v17 = NULL;
         } else {
@@ -73,8 +73,8 @@ void sub_142facc90(struct s_142facc90_0 *a1)
             v17 = (struct s_1426f8140_2 *)((((v13 >> 22) ^ ((v20 >> 17) & 0x3ff)) | ((v20 & v19) ^ v19)) == 0 ? v18->f0x8_32 * (uint32_t)v16 + v18->f0x0_64 : 0);
         }
     }
-    v21 = *(ptr_u *)&g_14ab7f658;
-    ((struct class_14622eb30 *)((struct class_14622eb30 *)local_118))->ctor(v14, v17, v15, (void *)a1 + 16, a1->f0x20_8, a1->f0x24_32, a1->f0x28_32);
+    v21 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
+    ((struct class_14622eb30 *)((struct class_14622eb30 *)local_118))->ctor(((struct s_14003d350_38 *)(v14)), v17, ((struct s_14003d350_38 *)(v15)), ((uint64_t)(((char *)((void *)a1)) + 16)), a1->f0x20_8, a1->f0x24_32, a1->f0x28_32);
     v21->vt->vf1(v21, local_118, 0);
     ((struct class_146209880 *)((struct class_146209880 *)local_118))->dtor();
     return;

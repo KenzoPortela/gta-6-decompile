@@ -20,7 +20,7 @@ void class_1465158d0::vf7(uint64_t a2, uint128_t a3)
             return;
         }
         this->f0xf0_64 = v1;
-        *(uint128_u *)((void *)this + 256) = v_shuffle64x2((uint128_t)v1, (uint128_t)v1, 0, 0);
+        *(uint128_u *)(((char *)((void *)this)) + 256) = v_shuffle64x2((uint128_t)v1, (uint128_t)v1, 0, 0);
         this->f0x8_16 = 257;
         if (((uint32_t (*)(FD_ANYARGS))this->vt->vf18__purecall)(this)   != 0) {
             v3 = 0;
@@ -39,9 +39,9 @@ void class_1465158d0::vf7(uint64_t a2, uint128_t a3)
             ((fn_t)v5)(((uint64_t)this + 47) & 0xfffffffffffffff0, this, this->f0x18_64);
         }
     }
-    if ((uint8_t)sub_1409014c0(this, 0) == 0) {
+    if ((uint8_t)sub_1409014c0(((struct class_146514390 *)(this)), 0) == 0) {
         return;
     }
-    sub_140901480(this);
+    sub_140901480(((struct class_146514390 *)(this)));
     return;
 }

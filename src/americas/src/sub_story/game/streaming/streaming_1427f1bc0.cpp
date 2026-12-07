@@ -12,10 +12,10 @@ struct s_1427f1c00_0 *sub_1427f1bc0(void *a1, uint32_t a2)
 {
     struct s_1427f1c00_0 *v1;
 
-    v1 = a1 - 528;
+    v1 = ((struct s_1427f1c00_0 *)(((char *)(a1)) - 528));
     sub_1427f1c00(v1);
     if (a2 != 0) {
-        sub_144d9c130(v1, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 48);
     }
     return v1;
 }
@@ -42,9 +42,9 @@ void sub_1427f1c00(struct s_1427f1c00_0 *a1)
         v2 = (struct s_1427f1c00_32 *)atomic_cas64((uint64_t)&a1->f0xc18_64, (uint64_t)v1, 0);
         v3 = v1 == v2;
         if ((uint64_t)v1 == (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
-            v4 = (void *)a1 + 3064;
+            v4 = ((char *)((void *)a1)) + 3064;
             v5 = (struct s_1427f1c00_33 *)v1->f0x18_64;
-            for (; v5 != NULL; v5 = v5->f0x0_64) {
+            for (; v5 != NULL; v5 = ((struct s_1427f1c00_33 *)(v5->f0x0_64))) {
                 v6 = (struct s_1427f1c00_34 *)v5->f0x8_64;
                 if (v6 == v4 && (uint64_t)v6 != v5->f0x18_64) {
                     v5->f0x8_64 = v6->f0x10_64;
@@ -89,9 +89,9 @@ void sub_1427f1c00(struct s_1427f1c00_0 *a1)
     if ((uint64_t)v12 != (v14 ? (uint64_t)v12 : (uint64_t)v13)) {
         ((struct class_1463153c0 *)((struct class_1463153c0 *)a1))->dtor(); return;
     }
-    v15 = (void *)a1 + 3024;
+    v15 = ((char *)((void *)a1)) + 3024;
     v16 = (struct s_1427f1c00_40 *)v12->f0x18_64;
-    for (; v16 != NULL; v16 = v16->f0x0_64) {
+    for (; v16 != NULL; v16 = ((struct s_1427f1c00_40 *)(v16->f0x0_64))) {
         v17 = (struct s_1427f1c00_41 *)v16->f0x8_64;
         if (v17 == v15 && (uint64_t)v17 != v16->f0x18_64) {
             v16->f0x8_64 = v17->f0x10_64;
@@ -132,7 +132,7 @@ struct s_1427f1c00_0 *sub_1427f1de0(struct s_1427f1c00_0 *a1, uint32_t a2)
 {
     sub_1427f1c00(a1);
     if (a2 != 0) {
-        sub_144d9c130(a1, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 48);
     }
     return a1;
 }

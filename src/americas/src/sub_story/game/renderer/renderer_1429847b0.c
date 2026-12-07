@@ -97,7 +97,7 @@ L_b15:
                     v21 = v22 == v13->f0x10_64;
                 }
                 if ((v18 & v17) == 1 && v21 != 0) break;
-                sub_1456f7c30(local_68,   &v15);
+                ((struct s_1456f7c30_0 * (*)(FD_ANYARGS))sub_1456f7c30)(local_68,   &v15);
                 v14 = (struct s_1429847b0_34 *)(((uint64_t)*(uint32_u *)&local_68[12] << 5) + *(uint64_u *)local_68);
                 if (v14 == v16) {
                     v13 = NULL;

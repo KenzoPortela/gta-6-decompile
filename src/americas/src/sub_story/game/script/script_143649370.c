@@ -8,7 +8,7 @@ struct s_143649460_0 *sub_143649370(void)
 {
     struct s_143649460_0 *v1;
 
-    v1 = (struct s_143649460_0 *)sub_144d9c160(88, 8);
+    v1 = (struct s_143649460_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(88, 8);
     if (v1 != NULL) {
         sub_143649460(v1);
     }
@@ -40,7 +40,7 @@ void sub_1436493c0(struct s_1436493c0_0 *a1)
     }
     v2 = a1->f0x38_64;
     if (v2 != 0) {
-        sub_144d9c130(v2, 8);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 8);
     }
     v3 = (void *)a1->f0x40_64;
     if (v3 != NULL) {

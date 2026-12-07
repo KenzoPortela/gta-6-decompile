@@ -38,14 +38,14 @@ int32_t class_14649d9c0::vf24(struct s_1400016d0_33 *a2)
 
     v1 = (struct s_1436c3b50_32 *)sub_144f200a0(this->f0x58_32);
     if (v1 != NULL) {
-        sub_145071840(local_78);
-        sub_140fc9250(local_78, v1);
-        v2 = (struct s_1436c3b50_33 *)sub_1419cdaa0(2, a2, local_78, 1);
+        sub_145071840(((struct s_1400ff690_0 *)(local_78)));
+        sub_140fc9250(((struct s_1400ff690_0 *)(local_78)), v1);
+        v2 = (struct s_1436c3b50_33 *)sub_1419cdaa0(2, a2, ((struct s_1401013c0_1 *)(local_78)), 1);
         v3 = ((uint64_t)a2 & 0xffffffffffffff00) | (uint8_t)(v2 != NULL);
         if (v2 == NULL) {
             return v3;
         }
-        sub_144dd57c0(local_d8, 0, sub_1436c3eb0, 0, 0);
+        sub_144dd57c0(((struct s_1401850f0_32 *)(local_d8)), 0, ((uint64_t)(sub_1436c3eb0)), 0, 0);
         *(ptr_u *)&local_d8[24] = (void *)sub_140644000;
         v4 = *(uint128_u *)local_d8;
         v5 = *(uint64_u *)&local_d8[16];
@@ -63,7 +63,7 @@ int32_t class_14649d9c0::vf24(struct s_1400016d0_33 *a2)
             sub_145478af0(v7, 246, *(uint32_u *)&g_14abbef40);
         }
         v2->f0x2230_32 = 0xf7696a19;
-        v8 = *(ptr_u *)&g_14ab56668;
+        v8 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
         v9 = v8->f0x20_64;
         for (;;) {
             if ((uint32_t)v9 == 0x1fffe) break;
@@ -77,12 +77,12 @@ int32_t class_14649d9c0::vf24(struct s_1400016d0_33 *a2)
                 *(uint32_u *)v15 = *(uint32_u *)v15 | v8->f0x30_32;
                 v16 = (void *)v8->f0x0_64;
                 if (v16 == NULL) break;
-                v17 = v16 + v8->f0x8_32 * (uint32_t)v9;
+                v17 = ((char *)(v16)) + v8->f0x8_32 * (uint32_t)v9;
                 if (v8->f0x18_64 != 0) {
                     sub_14004c030(v8, v17);
                 }
                 ((struct class_1463b0070 *)((struct class_1463b0070 *)v17))->ctor(8, v2);
-                sub_1452dfc40((void *)this + 144, v17);
+                sub_1452dfc40(((char *)((void *)this)) + 144, ((struct class_1463ca1c0 *)(v17)));
                 return v3;
             }
             v9 = v13 ? v9 : v12;

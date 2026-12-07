@@ -13,7 +13,7 @@ void sub_14373ef60(void)
     uint64_t v3, v7;
     struct s_14373ef60_33 *v5, *v6;
 
-    v1 = *(ptr_u *)&g_148eff550;
+    v1 = ((struct s_140004ce0_1 *)(*(ptr_u *)&g_148eff550));
     if (v1 == NULL) {
         *(uint64_u *)&g_148eff550 = 0;
         return;
@@ -23,12 +23,12 @@ void sub_14373ef60(void)
         v3 = 0;
         v4 = v2;
         do {
-            v5 = *(ptr_u *)(v1->f0x0_64 + (v3 << 3));
+            v5 = ((struct s_14373ef60_33 *)(*(ptr_u *)(v1->f0x0_64 + (v3 << 3))));
             if (v5 == NULL) goto continue_b6;
             do {
                 v6 = (struct s_14373ef60_33 *)v5->f0x28_64;
                 ((struct class_1464ecba0 *)((struct class_1464ecba0 *)((uint64_t)v5 + 8)))->dtor();
-                sub_144d9c130(v5, 48);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 48);
                 v5 = v6;
             } while (v5 != NULL);
             v4 = v1->f0x8_32;
@@ -40,7 +40,7 @@ void sub_14373ef60(void)
     if (v7 != 0) {
         sub_144d9c130(v7);
     }
-    sub_144d9c130(v1, 24);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 24);
     *(uint64_u *)&g_148eff550 = 0;
     return;
 }

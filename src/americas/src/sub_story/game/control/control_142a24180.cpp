@@ -16,7 +16,7 @@ uint64_t sub_142a24180(uint64_t a1, struct s_142a24180_1 *a2)
     a2->f0x18_64 = (uint64_t)&g_1461aa930;
     a2->f0x20_64 = (uint64_t)&g_1461aa940;
     a2->f0x28_64 = (uint64_t)&g_1461aa950;
-    sub_144fb0750(a2->f0x80_64);
+    sub_144fb0750(((void *)(a2->f0x80_64)));
     a2->f0x0_64 = (uint64_t)&g_1463175c0;
     a2->f0x8_64 = (uint64_t)&g_14619e6c8;
     a2->f0x10_64 = (uint64_t)&g_1461aa920;

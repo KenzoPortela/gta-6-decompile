@@ -42,7 +42,7 @@ uint64_t sub_142b8fa00(void)
         }
     }
     sub_14591efb0(v1);
-    sub_144d9c130(v1, 56);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 56);
     *(uint64_u *)&g_1492de7b8 = 0;
     return sub_144d9dab0(&g_147bdd3c8);
 }

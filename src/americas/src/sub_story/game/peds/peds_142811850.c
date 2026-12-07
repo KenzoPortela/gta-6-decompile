@@ -138,7 +138,7 @@ void sub_142811850(struct s_142811850_0 *a1, struct s_1416e7390_1 *a2, void *a3)
                     if (v47 != NULL) {
                         v48 = v47 + (uint32_t)v43 * v44->f0x8_32;
                         v49 = as_f32((uint32_t)(~insert128(v40, (uint32_t)-(int32_t)(as_f32((uint32_t)v40) < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, as_f32((uint32_t)v40))), 0, 32)));
-                        sub_1427fb420(a1, a2, v48,   &v50);
+                        ((uint128_t (*)(FD_ANYARGS))sub_1427fb420)(a1, a2, v48,   &v50);
                         v51 = as_f32((uint32_t)v50) * v49;
                         v52 = insert128(v50, as_u32(v51), 0, 32);
                         v53 = f32_unordered(v51, 0.0f);

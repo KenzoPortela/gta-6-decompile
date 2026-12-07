@@ -19,22 +19,22 @@ struct class_1464cb930 *class_1464cb930::deleting_dtor(uint32_t a2)
     uint64_t v7, v9, v11;
     bool v12;
 
-    this->vt = (void *)&g_1464cb930;
+    this->vt = ((struct class_1464cb930_vtbl *)((void *)&g_1464cb930));
     v1 = (struct s_1450cb0e0_0 *)this->f0x998_64;
     if (v1 != NULL) {
-        sub_1450cb0e0(v1, (void *)this + 2456);
+        sub_1450cb0e0(v1, ((char *)((void *)this)) + 2456);
     }
     this->f0x998_64 = 0;
     v2 = (struct s_1450cb0e0_0 *)this->f0x990_64;
     if (v2 != NULL) {
-        sub_1450cb0e0(v2, (void *)this + 2448);
+        sub_1450cb0e0(v2, ((char *)((void *)this)) + 2448);
     }
     this->f0x990_64 = 0;
     ((struct class_146488ca0 *)((struct class_146488ca0 *)this))->dtor();
     if (a2 == 0) {
         return this;
     }
-    v3 = *(ptr_u *)&g_14a9b3f48;
+    v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a9b3f48));
     v4 = ((uint64_t)this - v3->f0x0_64) / v3->f0x8_32;
     v5 = (*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000) | v4;
     v6 = v5 < 0xfffe0000 ? v5 + 0x20000 : (v4 & 0x1ffff) | 0x20000;

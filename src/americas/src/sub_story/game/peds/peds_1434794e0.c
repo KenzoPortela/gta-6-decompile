@@ -55,7 +55,7 @@ void sub_1434794e0(struct class_14640ee90 *a1, uint128_t a2, struct class_1461bf
     v5 = (struct s_1434794e0_34 *)sub_144ecfea0(v3);
     v6 = v5->f0x10_32;
     local_128 = *(uint128_t *)v5;
-    sub_144edcc50(&local_128, v6, 1,   &v7);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_128, v6, 1,   &v7);
     v8 = (void *)a3 + 4;
     v9 = atan2f(*(uint128_u *)a3 ^ u128(0x8000000080000000, 0x8000000080000000), *(uint32_u *)v8);
     v10 = as_f32((uint32_t)v7) - as_f32((uint32_t)v9);
@@ -107,8 +107,8 @@ void sub_1434794e0(struct class_14640ee90 *a1, uint128_t a2, struct class_1461bf
     if (!(0.35f > f32_max_x86(as_f32((uint32_t)(v34 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)v34)))) {
         return;
     }
-    sub_14188dc90(a1,   &v35);
-    sub_143478fa0(a1,   &v36);
+    ((uint128_t (*)(FD_ANYARGS))sub_14188dc90)(a1,   &v35);
+    ((__regs_t (*)(FD_ANYARGS))sub_143478fa0)(a1,   &v36);
     if (!(0.0f > as_f32((uint32_t)v35)) || !(as_f32((uint32_t)v35) > -1.5f)) {
         return;
     }
@@ -124,7 +124,7 @@ void sub_1434794e0(struct class_14640ee90 *a1, uint128_t a2, struct class_1461bf
     v40 = (struct s_1434794e0_35 *)sub_144e2c880(v3);
     v41 = v40->f0x10_32;
     local_158 = *(uint128_t *)v40;
-    sub_144edcc50(&local_158, v41, 1,   &v42);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_158, v41, 1,   &v42);
     v43 = cosf(v39);
     v44 = sinf(v39);
     v45 = cosf(v42);

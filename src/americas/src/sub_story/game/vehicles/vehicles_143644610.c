@@ -38,7 +38,7 @@ int8_t class_146483d40__vf1(uint64_t a1, struct s_143644610_1 *a2, void *a3)
             if (((v10 == 4) & (v11 == 0)) != 0 || (((uint32_t)v10 & 0xfffb) == 0 && v11 == 0)) {
                 return v9 & 0;
             }
-            sub_141148da0(v8,   &v12);
+            ((void (*)(FD_ANYARGS))sub_141148da0)(v8,   &v12);
             *(uint32_u *)a3 = v12;
             v9 = 1;
             return v9 & 1;

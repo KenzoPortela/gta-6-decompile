@@ -32,13 +32,13 @@ int32_t class_1464f52d0::vf4(struct s_14004dc20_0 *a2)
     }
     local_28 = 0;
     local_2c = 4;
-    v3 = (void *)sub_142deb4c0(v1, &local_2c, v2, 0, 0, &local_28);
+    v3 = (void *)sub_142deb4c0(v1, &local_2c, v2, 0, 0, ((uint64_t)(&local_28)));
     if (v3 == NULL) {
         return 0;
     }
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 0))(v3, 2)   != 0) {
         v4 = this->f0x14_8;
-        return (uint32_t)(((uint32_t)*(uint8_t *)(v3 + (v4 >> 3) + 220) >> (v4 & 7)) & 1);
+        return (uint32_t)(((uint32_t)*(uint8_t *)(((char *)(v3)) + (v4 >> 3) + 220) >> (v4 & 7)) & 1);
     }
     return 0;
 }

@@ -199,7 +199,7 @@ L_b20:
 break_b30:
     v67 = v50 != -1;
     v68 = *(uint32_u *)(v67 ? (v67 ? (uint64_t)(v50 >> 4) * 208 + (uint64_t)v51 + (uint64_t)(v50 & 0xf) * 12 + 16 : 0) + 8 : (uint64_t)&g_147bc51c8);
-    sub_144d9dab0(&g_149df78b0, __noarg);
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149df78b0, __noarg);
     v69 = (struct s_142a19e40_39 *)sub_140ee3110(v3, v68);
     if (v69 != NULL) {
         if ((uint8_t)sub_140810c60(v69->f0x38_32, 6) != 0) {

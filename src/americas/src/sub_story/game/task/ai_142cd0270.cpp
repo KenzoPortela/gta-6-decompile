@@ -21,7 +21,7 @@ uint64_t class_146361600::vf19(struct s_14004dc20_0 *a2)
         if (v1 != NULL) {
             v1 = (struct s_140a60be0_0 *)VCALL(v1, 9)(v1);
             if (v1 != NULL) {
-                return sub_142ab1630(v1, (void *)this + 12, (__clobbered_r8 & 0xffffffffffffff00) | this->f0x11_8, (__clobbered_r9 & 0xffffffffffffff00) | this->f0x10_8);
+                return sub_142ab1630(((struct s_140300e40_0 *)(v1)), ((char *)((void *)this)) + 12, (__clobbered_r8 & 0xffffffffffffff00) | this->f0x11_8, (__clobbered_r9 & 0xffffffffffffff00) | this->f0x10_8);
             }
         }
     }

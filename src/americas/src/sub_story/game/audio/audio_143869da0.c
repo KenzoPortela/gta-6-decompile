@@ -3964,7 +3964,7 @@ L_b43:
                                                                         do {
                                                                             *(uint64_u *)local_258 = v664;
                                                                             for (; v664 <= 4294967295; v664 = *(uint64_u *)local_258) {
-                                                                                if ((uint8_t)sub_140006180(v651, 1, local_258, 0)   != 0) {
+                                                                                if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140006180)(v651, 1, local_258, 0)   != 0) {
                                                                                     v652 = v655;
                                                                                     goto continue_b460;
                                                                                 }
@@ -7390,7 +7390,7 @@ int32_t sub_1438734c0(void *a1, struct s_1438734c0_1 *a2)
     *(uint16_u *)&local_dd8[40] = 0xffff;
     sub_144f65500(v43, local_dd8, 1, 0);
     *(ptr_u *)(*(uint64_u *)local_8f8 + 16) = local_e08;
-    if ((uint8_t)sub_1400d0610(local_8f8, 0, 1)   == 0) {
+    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1400d0610)(local_8f8, 0, 1)   == 0) {
         v44 = 0;
     } else if (*(float_u *)(*(uint64_u *)local_e08 + 44) > 0.0f) {
         v44 = ((uint64_t)local_8f8 & 0xffffffffffffff00) | 1;
@@ -8076,7 +8076,7 @@ void sub_143873b60(uint64_t a1)
                             do {
                                 *(uint64_u *)local_dd8 = v118;
                                 for (; v118 < v31; v118 = *(uint64_u *)local_dd8, v31 = 0x100000000) {
-                                    if ((uint8_t)sub_140006180(a1, 1, local_dd8, 0)   != 0) {
+                                    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140006180)(a1, 1, local_dd8, 0)   != 0) {
                                         v31 = 0x100000000;
                                         v106 = v107;
                                         goto continue_b43;
@@ -9464,7 +9464,7 @@ void sub_143873b60(uint64_t a1)
                                 do {
                                     *(uint64_u *)local_dd8 = v626;
                                     for (; v626 < v297; v626 = *(uint64_u *)local_dd8, v297 = 0x100000000) {
-                                        if ((uint8_t)sub_140006180(v613, 1, local_dd8, 0)   != 0) {
+                                        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140006180)(v613, 1, local_dd8, 0)   != 0) {
                                             v297 = 0x100000000;
                                             v614 = v617;
                                             goto continue_b379;
@@ -9490,7 +9490,7 @@ void sub_143873b60(uint64_t a1)
                     v632 = *(ptr_u *)(v631 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
                     v633 = *(uint16_u *)(*(uint64_u *)v631 + 5026);
                     if (v632->f0x8_8 == 0) {
-                        sub_1455db994(  &v632);
+                        ((void (*)(FD_ANYARGS))sub_1455db994)(  &v632);
                     }
                 } else {
                     v632 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
@@ -9682,7 +9682,7 @@ void sub_143873b60(uint64_t a1)
                                                     v689 = v683;
                                                     v687 = (uint64_t)local_f58;
                                                 } else {
-                                                    v687 = sub_144d9c140(8, (uint64_t)v688 << 3, 1);
+                                                    v687 = ((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(8, (uint64_t)v688 << 3, 1);
                                                     v689 = *(uint32_u *)&local_f70[12];
                                                     v682 = *(uint64_u *)&local_f70[16];
                                                 }
@@ -11502,7 +11502,7 @@ void sub_143873b60(uint64_t a1)
                             do {
                                 *(uint64_u *)local_dd8 = v1383;
                                 for (; v1383 < v1295; v1383 = *(uint64_u *)local_dd8, v1295 = 0x100000000) {
-                                    if ((uint8_t)sub_140006180(v1370, 1, local_dd8, 0)   != 0) {
+                                    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140006180)(v1370, 1, local_dd8, 0)   != 0) {
                                         v1295 = 0x100000000;
                                         v1371 = v1372;
                                         goto continue_b869;
@@ -12493,7 +12493,7 @@ void sub_143873b60(uint64_t a1)
                                     do {
                                         *(uint64_u *)local_dd8 = v1731;
                                         for (; v1731 < v1494; v1731 = *(uint64_u *)local_dd8, v1494 = 0x100000000) {
-                                            if ((uint8_t)sub_140006180(v1718, 1, local_dd8, 0)   != 0) {
+                                            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140006180)(v1718, 1, local_dd8, 0)   != 0) {
                                                 v1494 = 0x100000000;
                                                 v1719 = v1720;
                                                 goto continue_b1246;
@@ -12843,7 +12843,7 @@ void sub_143873b60(uint64_t a1)
                                     do {
                                         *(uint64_u *)local_dd8 = v1862;
                                         for (; v1862 <= 4294967295; v1862 = *(uint64_u *)local_dd8) {
-                                            if ((uint8_t)sub_140006180(v1850, 1, local_dd8, 0)   != 0) {
+                                            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140006180)(v1850, 1, local_dd8, 0)   != 0) {
                                                 v1851 = v1009;
                                                 goto continue_b1324;
                                             }
@@ -13111,7 +13111,7 @@ void sub_143873b60(uint64_t a1)
                                         do {
                                             *(uint64_u *)local_dd8 = v1962;
                                             for (; v1962 <= 4294967295; v1962 = *(uint64_u *)local_dd8) {
-                                                if ((uint8_t)sub_140006180(v1949, 1, local_dd8, 0)   != 0) {
+                                                if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140006180)(v1949, 1, local_dd8, 0)   != 0) {
                                                     v1950 = v1951;
                                                     goto continue_b1438;
                                                 }
@@ -13387,7 +13387,7 @@ void sub_143873b60(uint64_t a1)
                             do {
                                 *(uint64_u *)local_dd8 = v2062;
                                 for (; v2062 < v1974; v2062 = *(uint64_u *)local_dd8, v1974 = 0x100000000) {
-                                    if ((uint8_t)sub_140006180(v2049, 1, local_dd8, 0)   != 0) {
+                                    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140006180)(v2049, 1, local_dd8, 0)   != 0) {
                                         v1974 = 0x100000000;
                                         v2050 = v2053;
                                         goto continue_b1132;

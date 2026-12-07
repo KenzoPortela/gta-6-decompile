@@ -16,7 +16,7 @@ int8_t class_1463b4f30::sub_142fa9140(uint64_t a2)
     if ((a2 >> 40) & 1) {
         return 0;
     }
-    sub_1412ea550(this, &local_10, &local_18);
+    sub_1412ea550(((struct class_1463b5c60 *)(this)), &local_10, &local_18);
     v1 = (struct s_142fa9140_32 *)local_10;
     if (v1 == NULL || (v1->f0x105_8 & 0x10) == 0) {
         v2 = (struct s_142fa9140_33 *)local_18;

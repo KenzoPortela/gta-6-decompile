@@ -25,7 +25,7 @@ void sub_142bf1910(struct s_142bf1910_0 *a1)
             if (v5 == NULL) goto continue_b8;
             do {
                 v6 = (struct s_142bf1910_32 *)v5->f0x8_64;
-                sub_144d9c130(v5, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 16);
                 v5 = v6;
             } while (v5 != NULL);
             v4 = a1->f0x20_32;
@@ -49,7 +49,7 @@ void sub_142bf1910(struct s_142bf1910_0 *a1)
             if (v11 == NULL) goto continue_b16;
             do {
                 v12 = (struct s_142bf1910_33 *)v11->f0x10_64;
-                sub_144d9c130(v11, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 24);
                 v11 = v12;
             } while (v11 != NULL);
             v10 = a1->f0x8_32;

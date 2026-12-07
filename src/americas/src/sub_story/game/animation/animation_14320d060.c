@@ -602,7 +602,7 @@ void sub_14320d900(void *a1, uint16_t a2, void *a3, void *a4, uint64_t a5, uint6
                 *(v256_u *)local_1d8 = v256(0, 0, 0, 0);
                 v105 = v2->f0xa80_32;
                 *(uint32_u *)&local_1d8[112] = v104 < 28 ? v104 : 28;
-                *(uint8_t *)&local_1d8[128] = (uint8_t)sub_1452654f0(v2->f0xf58_32, 4);
+                *(uint8_t *)&local_1d8[128] = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_1452654f0)(v2->f0xf58_32, 4);
                 if (v105 < 1) {
                     v103 = v102;
                 } else {
@@ -984,7 +984,7 @@ void sub_14320e6c0(void *a1, uint16_t a2, void *a3, void *a4, uint64_t a5, uint3
                 *(v256_u *)local_1d8 = v256(0, 0, 0, 0);
                 v109 = v2->f0xa80_32;
                 *(uint32_u *)&local_1d8[112] = v108 < 28 ? v108 : 28;
-                *(uint8_t *)&local_1d8[128] = (uint8_t)sub_1452654f0(v2->f0xf58_32, 4);
+                *(uint8_t *)&local_1d8[128] = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_1452654f0)(v2->f0xf58_32, 4);
                 if (v109 < 1) {
                     v107 = v106;
                 } else {

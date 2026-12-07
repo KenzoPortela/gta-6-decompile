@@ -25,7 +25,7 @@ void sub_14335b3d0(void *a1)
     uint128_t local_b8;
     uint8_t local_a8[16];
 
-    sub_145408670(  &v1);
+    ((int32_t (*)(FD_ANYARGS))sub_145408670)(  &v1);
     if (as_f32((uint32_t)v1) > 0.0f) {
         return;
     }

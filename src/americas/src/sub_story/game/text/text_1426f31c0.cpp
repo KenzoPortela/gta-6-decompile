@@ -25,11 +25,11 @@ int32_t class_146222830::vf7(struct s_14003aff0_32 *a2, uint32_t a3)
         *(v256_u *)local_38 = v256(0, 0, 0, 0);
         v2 = (struct s_144ef3fe0_0 *)sub_1408866d0(this);
         if (v2 != NULL) {
-            sub_1402a6520(v2, &local_38[16], 2);
+            sub_1402a6520(v2, ((struct s_14007c4d0_32 *)(&local_38[16])), 2);
         }
-        v3 = (struct s_144ef3fe0_0 *)sub_145a4d300(this);
+        v3 = (struct s_144ef3fe0_0 *)sub_145a4d300(((struct class_14620ae90 *)(this)));
         if (v3 != NULL) {
-            sub_1402a6520(v3, local_38, 2);
+            sub_1402a6520(v3, ((struct s_14007c4d0_32 *)(local_38)), 2);
         }
         v4 = this->f0xc0_32;
         *(uint32_u *)&local_38[32] = v4;

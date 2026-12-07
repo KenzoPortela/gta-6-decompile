@@ -16,17 +16,17 @@ uint64_t class_146364a20::vf19(struct s_14004dc20_0 *a2)
     uint8_t local_40[17];
     uint8_t local_28[32];
 
-    v1 = sub_144e6ea00(a2, this->f0x8_32);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x8_32)));
     if (v1 != 0) {
         v2 = this->f0x98_8;
         *(uint64_u *)local_40 = v1;
         *(ptr_u *)local_28 = local_40;
-        *(ptr_u *)&local_40[8] = (void *)this + 12;
+        *(ptr_u *)&local_40[8] = ((char *)((void *)this)) + 12;
         *(ptr_u *)&local_28[8] = (void *)sub_142cc8700;
         *(ptr_u *)&local_28[16] = (void *)sub_141b7b630;
         *(uint8_t *)&local_40[16] = v2;
         *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-        v1 = sub_1402e5b80(4, local_28);
+        v1 = ((uint64_t)(sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_28)))));
     }
     return v1;
 }

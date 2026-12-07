@@ -19,7 +19,7 @@ int8_t class_14637de80::vf4()
     v2 = v1 - 1;
     v3 = 0;
     for (;;) {
-        v4 = (*(uint64_u *)((void *)this + ((uint64_t)((uint32_t)v3 >> 6) << 3) + 280) >> (v3 & 0x3f)) & 1;
+        v4 = (*(uint64_u *)(((char *)((void *)this)) + ((uint64_t)((uint32_t)v3 >> 6) << 3) + 280) >> (v3 & 0x3f)) & 1;
         v5 = !v4;
         if (!v4) break;
         if (v2 != (uint32_t)v3) {

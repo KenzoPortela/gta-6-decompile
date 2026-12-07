@@ -60,7 +60,7 @@ break_b11:
     if (a1->f0x4_32 == v1 * 1392 / 100) {
         return 0;
     }
-    sub_141e49eb0(a1, local_28, &local_2c,   &v15);
+    ((void (*)(FD_ANYARGS))sub_141e49eb0)(a1, local_28, &local_2c,   &v15);
     if (*(uint8_t *)&local_28[16] != 1) {
         return 1;
     }

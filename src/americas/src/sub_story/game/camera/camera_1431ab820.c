@@ -69,10 +69,10 @@ int32_t sub_1431ab900(struct s_144d9e2f0_0 *a1, struct s_144d9e2f0_0 *a2, uint12
     if (a2 == NULL) {
         return v1;
     }
-    sub_1431ab830(a2,   &v2);
-    sub_1431ab870(a2,   &v3);
-    sub_1431ab830(a1,   &v4);
-    sub_1431ab870(a1,   &v5);
+    ((void (*)(FD_ANYARGS))sub_1431ab830)(a2,   &v2);
+    ((void (*)(FD_ANYARGS))sub_1431ab870)(a2,   &v3);
+    ((void (*)(FD_ANYARGS))sub_1431ab830)(a1,   &v4);
+    ((void (*)(FD_ANYARGS))sub_1431ab870)(a1,   &v5);
     v6 = sub_1431ab8b0(a3, v4, v5);
     v7 = sub_1431ab8b0(a3, v2, v3);
     if ((uint8_t)v6 == 0) {

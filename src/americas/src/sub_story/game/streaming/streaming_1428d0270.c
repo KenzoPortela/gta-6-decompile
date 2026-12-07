@@ -33,7 +33,7 @@ __regs_t sub_1428d0300(void *a1, void *a2)
     uint64_t rax;
     uint128_t v1;
 
-    sub_1428d0340(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1428d0340)(a1,   &v1);
     if (a2 == NULL) {
         return __regs(  rax,   v1);
     }

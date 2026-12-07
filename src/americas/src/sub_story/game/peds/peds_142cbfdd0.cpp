@@ -32,12 +32,12 @@ uint64_t class_146368280::vf19(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    v2 = sub_14501bf10(v1);
+    v2 = sub_14501bf10(((struct s_1402ee3f0_37 *)(v1)));
     if ((uint8_t)v2 == 0) {
         return v2;
     }
-    v3 = *(ptr_u *)((void *)v1 + 2200);
-    v4 = (*(uint8_t *)((void *)v1 + 16) & 0x20) == 0;
+    v3 = ((struct s_1400016d0_33 *)(*(ptr_u *)(((char *)((void *)v1)) + 2200)));
+    v4 = (*(uint8_t *)(((char *)((void *)v1)) + 16) & 0x20) == 0;
     if (((v3 == NULL) | v4) != 0) {
         return (v2 & 0xffffffffffffff00) | v4;
     }
@@ -62,7 +62,7 @@ uint64_t class_146368280::vf19(struct s_14004dc20_0 *a2)
     *(uint32_u *)local_1c = v13;
     *(uint32_u *)&local_1c[4] = f32_to_i64_trunc(v11 * 1000.0f);
     *(uint8_t *)&local_1c[8] = 0;
-    v14 = (struct s_142cbfdd0_34 *)sub_140379cb0(local_1c, 0);
+    v14 = (struct s_142cbfdd0_34 *)sub_140379cb0(((struct s_14006aff0_33 *)(local_1c)), 0);
     local_28 = (uint64_t)v14;
     v14->f0x281_8 = 1;
     v1 = (struct s_142cbfdd0_32 *)sub_1412129f0(v3, &local_28);

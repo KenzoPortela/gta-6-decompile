@@ -29,7 +29,7 @@ uint64_t class_146372830::vf5(struct s_140001440_32 *a2, struct s_140004ce0_1 *a
     if (v2 == NULL) {
         return (uint64_t)v2;
     }
-    v3 = (struct s_142d3b7d0_32 *)sub_142d2f2f0(a3->f0x0_64, a3->f0x8_32);
+    v3 = (struct s_142d3b7d0_32 *)sub_142d2f2f0(((void *)(a3->f0x0_64)), a3->f0x8_32);
     if (v3 == NULL) {
         return (uint64_t)v3;
     }
@@ -41,17 +41,17 @@ uint64_t class_146372830::vf5(struct s_140001440_32 *a2, struct s_140004ce0_1 *a
     v6 = (uint64_t)v4 << 3;
     v7 = 0;
     do {
-        v8 = *(ptr_u *)(v5 + v7);
+        v8 = *(ptr_u *)(((char *)(v5)) + v7);
         v9 = VCALL(v8, 1)(v8, 0xf6b29a99);
         if ((uint8_t)v9 == 0) goto continue_b7;
         *(uint64_u *)local_58 = 0;
         local_5c = 0;
         local_60 = 0;
         local_61 = 0;
-        v9 = sub_142d3bc10(this, v8, a3, local_58, &local_5c, &local_60, &local_61);
+        v9 = sub_142d3bc10(((struct class_1463726f0 *)(this)), v8, a3, local_58, ((uint64_t)(&local_5c)), ((uint64_t)(&local_60)), ((uint64_t)(&local_61)));
         if ((uint8_t)v9 != 0) {
             v10 = ((uint8_t (*)(FD_ANYARGS))VCALL(v8, 67))(v8);
-            v9 = sub_143c99860(v2, *(uint64_u *)&local_58[16], *(uint64_u *)local_58, *(uint64_u *)&local_58[8], local_5c, local_60, local_61, v10);
+            v9 = sub_143c99860(v2, *(uint64_u *)&local_58[16], ((struct s_1400016d0_33 *)(*(uint64_u *)local_58)), ((struct s_14003d350_38 *)(*(uint64_u *)&local_58[8])), local_5c, local_60, local_61, v10);
         }
     continue_b7:
         v7 = v7 + 8;

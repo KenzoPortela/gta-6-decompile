@@ -16,7 +16,7 @@ uint64_t class_146520010::vf6(struct s_140040480_32 *a2)
         v2 = v1;
     } else {
         v3 = *(v256_u *)a2;
-        *(v256_u *)&local_38[16] = *(v256_u *)((void *)a2 + 16);
+        *(v256_u *)&local_38[16] = *(v256_u *)(((char *)((void *)a2)) + 16);
         *(v256_u *)local_38 = v3;
         v2 = ((fn_t)this->f0x68_64)(((uint64_t)this + 39) & 0xfffffffffffffff0, local_38, this);
     }

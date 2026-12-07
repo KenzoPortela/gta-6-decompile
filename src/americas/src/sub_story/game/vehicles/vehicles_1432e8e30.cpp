@@ -5,5 +5,5 @@
 
 void *class_146655fc0::sub_1432e8e30(uint64_t x1)
 {
-    return (void *)this + 584;
+    return ((char *)((void *)this)) + 584;
 }

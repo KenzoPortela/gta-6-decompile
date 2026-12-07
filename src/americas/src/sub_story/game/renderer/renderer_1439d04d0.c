@@ -9,7 +9,7 @@ struct s_1458befc0_0 *sub_1439d04d0(void)
 {
     struct s_1458befc0_0 *v1;
 
-    v1 = (struct s_1458befc0_0 *)sub_144d9c160(24, 4);
+    v1 = (struct s_1458befc0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(24, 4);
     if (v1 != NULL) {
         sub_1458befc0(v1);
     }

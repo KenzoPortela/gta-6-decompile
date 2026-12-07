@@ -20,8 +20,8 @@ uint64_t class_14647e1b0::vf1(void *a2)
         *(ptr_u *)local_28 = (void *)&g_146681150;
         *(uint64_u *)&local_28[8] = this->f0x8_64;
         *(uint32_u *)&local_28[16] = v2;
-        sub_144381310(&local_30, local_28);
-        v1 = sub_14595bdb0(a2, local_30);
+        sub_144381310(&local_30, ((struct class_146681150 *)(local_28)));
+        v1 = sub_14595bdb0(a2, ((void *)(local_30)));
         v3 = (void *)local_30;
         if (v3 != NULL) {
             v1 = VCALL(v3, 0)(v3, 1);

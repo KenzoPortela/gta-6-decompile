@@ -72,7 +72,7 @@ void sub_1434296b0(void)
         if (v1 == NULL) goto L_b10;
     }
     sub_1421b9400(v1);
-    sub_144d9c130(v1, 56);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 56);
 L_b10:
     v17 = *(ptr_u *)&g_14abcd238;
     *(uint64_u *)&g_149099b08 = 0;

@@ -26,7 +26,7 @@ struct class_146187b70 *sub_142e65d20(struct class_146187b70 *a1, uint32_t a2)
         }
     }
     if (a2 != 0) {
-        sub_144d9c130(a1, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 24);
     }
     return a1;
 }

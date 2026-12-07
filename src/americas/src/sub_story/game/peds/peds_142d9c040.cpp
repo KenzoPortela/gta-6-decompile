@@ -10,9 +10,9 @@ void sub_142d9c040(void *a1)
     uint128_t v2;
     uint128_t local_28;
 
-    v1 = *(ptr_u *)a1;
+    v1 = ((struct class_1462f7170 *)(*(ptr_u *)a1));
     v2 = atan2f(v1->f0x44_32, v1->f0x54_32);
-    local_28 = *(uint128_t *)(a1 + 16);
+    local_28 = *(uint128_t *)(((char *)(a1)) + 16);
     ((struct class_1462f7170 *)((struct class_1462f7170 *)v1))->vf76(&local_28, v2, (__clobbered_r9 & 0xffffffffffffff00) | 1, 1, 0, 1, 0, 0, 0, 1);
     return;
 }

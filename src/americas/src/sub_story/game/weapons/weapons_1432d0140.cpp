@@ -25,11 +25,11 @@ int32_t class_1463e33c0__vf4_off1(struct s_1459d8dc0_1 *a1)
     }
     v3 = *(uint64_u *)&g_148568278;
     if (v3 == 0) {
-        v3 = sub_145d4e310();
+        v3 = ((uint64_t)(sub_145d4e310()));
     }
     v4 = v2 ? 0 : (uint32_t)(uint64_t)v1 - *(uint32_u *)&g_14ab83ec0;
     local_14 = v4;
-    sub_145d14050(v3 + 16, &local_14, (uint8_t)v4);
+    ((void (*)(FD_ANYARGS))sub_145d14050)(v3 + 16, &local_14, (uint8_t)v4);
     *(uint8_t *)(v3 + 34) = 1;
     *(uint8_t *)(v3 + 33) = *(uint8_t *)(v3 + 32);
     *(uint8_t *)(v3 + 36) = 1;

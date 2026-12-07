@@ -8,9 +8,9 @@ void *class_14636cda0::vf8(uint64_t a2, uint64_t a3)
 {
     void *v1;
 
-    v1 = (void *)sub_14055a9a0((void *)this + 32);
+    v1 = (void *)sub_14055a9a0(((struct s_14055a920_0 *)(((char *)((void *)this)) + 32)));
     if (v1 == NULL) {
         return v1;
     }
-    return VCALL(v1, 17)(v1, a2, a3);
+    return ((void *)(VCALL(v1, 17)(v1, a2, a3)));
 }

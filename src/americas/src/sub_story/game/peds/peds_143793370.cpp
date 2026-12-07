@@ -13,7 +13,7 @@ int32_t class_14650d670::vf5(struct s_140086830_43 *a2)
 {
     uint32_t v1;
 
-    v1 = (__clobbered_rcx & 0xffffffffffffff00) | (uint8_t)(2 - (uint8_t)sub_1437933b0(sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8), (void *)this + 16));
+    v1 = (__clobbered_rcx & 0xffffffffffffff00) | (uint8_t)(2 - (uint8_t)sub_1437933b0(((struct s_140001440_32 *)(sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8))), ((char *)((void *)this)) + 16));
     return v1;
 }
 
@@ -29,7 +29,7 @@ int8_t sub_1437933b0(struct s_1437933b0_0 *a1, void *a2)
         v3 = 1;
     } else {
         v4 = sub_1437933f0(a1->f0x9c_32);
-        v3 = (*(uint32_u *)(a2 + ((uint64_t)((uint32_t)v4 >> 5) << 2)) >> ((uint32_t)v4 & 0x1f)) & 1;
+        v3 = (*(uint32_u *)(((char *)(a2)) + ((uint64_t)((uint32_t)v4 >> 5) << 2)) >> ((uint32_t)v4 & 0x1f)) & 1;
     }
     return v3;
 }

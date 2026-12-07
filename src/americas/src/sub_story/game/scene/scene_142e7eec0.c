@@ -102,7 +102,7 @@ int32_t sub_142e7eec0(void)
             if (v17 == NULL) goto continue_b30;
             do {
                 v18 = (struct s_142e7eec0_35 *)v17->f0x10_64;
-                sub_144d9c130(v17, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v17, 24);
                 v17 = v18;
             } while (v17 != NULL);
             v16 = *(uint32_u *)&g_149e40c60;

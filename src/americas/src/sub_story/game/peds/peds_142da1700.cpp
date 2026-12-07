@@ -20,12 +20,12 @@ struct class_146377920 *class_146377920::vf0(uint32_t a2)
         v2 = 0;
         v3 = v1;
         do {
-            v4 = *(ptr_u *)(this->f0x10_64 + (v2 << 3));
+            v4 = ((struct s_142da1700_32 *)(*(ptr_u *)(this->f0x10_64 + (v2 << 3))));
             if (v4 == NULL) goto continue_b5;
             do {
                 v5 = (struct s_142da1700_32 *)v4->f0x30_64;
-                sub_142da1a30((void *)v4 + 8);
-                sub_144d9c130(v4, 56);
+                sub_142da1a30(((struct s_142da1a30_0 *)(((char *)((void *)v4)) + 8)));
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 56);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = this->f0x18_32;
@@ -43,7 +43,7 @@ struct class_146377920 *class_146377920::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v7 = *(ptr_u *)&g_1499ab1c8;
+    v7 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ab1c8));
     v8 = ((uint64_t)this - v7->f0x0_64) / v7->f0x8_32;
     v9 = (*(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2)) & 0xfffe0000) | v8;
     v10 = v9 < 0xfffe0000 ? v9 + 0x20000 : (v8 & 0x1ffff) | 0x20000;

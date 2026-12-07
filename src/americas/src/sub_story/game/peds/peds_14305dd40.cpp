@@ -14,14 +14,14 @@ int8_t sub_14305dd40(struct s_141316ce0_2 *a1, uint8_t a2)
     uint8_t local_138[40];
     uint8_t local_110[264];
 
-    v1 = (uint32_t)((struct class_1463c0030 *)(*(uint64_u *)&g_148efed98))->sub_141316ce0(local_110, a1);
+    v1 = (uint32_t)((struct class_1463c0030 *)(*(uint64_u *)&g_148efed98))->sub_141316ce0(((struct s_1405a6a00_1 *)(local_110)), a1);
     if (v1 < 1) {
         return 0;
     }
     v2 = (uint32_t)1 << (a2 & 0x1f);
     v3 = 0;
     for (;;) {
-        v4 = *(ptr_u *)(local_138 + (v3 << 3) + 48);
+        v4 = ((struct s_14015e250_0 *)(*(ptr_u *)(local_138 + (v3 << 3) + 48)));
         if (v4 != NULL && (v4->f0x158_32 & v2) != 0) break;
         v3 = v3 + 1;
         if ((uint32_t)v1 == v3) {

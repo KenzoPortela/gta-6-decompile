@@ -30,7 +30,7 @@ int32_t class_1464e8e50::vf50(void *a2)
             }
         }
     }
-    v4 = *(ptr_u *)(sub_145073c10() + 568);
+    v4 = *(ptr_u *)(((char *)(sub_145073c10())) + 568);
     if (v4 == NULL) {
         return 407;
     }

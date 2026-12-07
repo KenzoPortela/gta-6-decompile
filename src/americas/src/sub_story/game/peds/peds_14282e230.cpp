@@ -14,11 +14,11 @@ struct class_1462f7170 *class_1462f7170::deleting_dtor(uint32_t a2)
     uint64_t v3, v7, v9;
     bool v10;
 
-    sub_140e6d470(this);
+    sub_140e6d470(((struct class_1462e6510 *)(this)));
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_14abb6918;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14abb6918));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = v1->f0x20_64;
     v4 = ((*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0x7fe0000) | v2) + 0x20000;

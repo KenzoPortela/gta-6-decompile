@@ -41,7 +41,7 @@ uint64_t sub_142bc26e0(uint32_t a1)
         }
         sub_144de8220((void *)v4 + 8);
         sub_144de8220((void *)v4 + 8);
-        sub_144d9c130(v4, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 24);
         v8 = *(ptr_u *)&g_147bde278;
         v9 = (void *)v8->f0x60_64;
         v10 = v8->f0x68_32 - 1;

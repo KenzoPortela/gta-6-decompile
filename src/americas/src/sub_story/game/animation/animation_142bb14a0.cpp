@@ -15,19 +15,19 @@ uint64_t sub_142bb14a0(void)
 
 uint64_t class_14658fe50::ctor_19()
 {
-    this->vt = (void *)&g_14633ca30;
-    sub_142221110((void *)this + 128);
-    sub_1403c9020((void *)this + 112);
-    sub_1421b9400((void *)this + 56);
-    this->vt = (void *)&g_14658fe50;
-    return sub_1403c9020((void *)this + 24);
+    this->vt = ((struct class_14658fe50_vtbl *)((void *)&g_14633ca30));
+    sub_142221110(((struct s_1417c8b30_0 *)(((char *)((void *)this)) + 128)));
+    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 112)));
+    sub_1421b9400(((struct class_146628a10 *)(((char *)((void *)this)) + 56)));
+    this->vt = ((struct class_14658fe50_vtbl *)((void *)&g_14658fe50));
+    return sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 24)));
 }
 
 struct class_14658fe50 *sub_142bb1510(struct class_14658fe50 *a1, uint32_t a2)
 {
     ((struct class_14658fe50 *)(a1))->ctor_19();
     if (a2 != 0) {
-        sub_144d9c130(a1, 176);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 176);
     }
     return a1;
 }

@@ -128,7 +128,7 @@ void sub_1433d5ea0(struct s_1433d5ea0_0 *a1)
             v5 = *(ptr_u *)(v1 + v4);
             if (v5 != NULL) {
                 sub_1433d5f20(v5);
-                sub_144d9c130(v5, 160);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 160);
             }
             v4 = v4 + 8;
         } while (v3 != v4);

@@ -9,7 +9,7 @@ struct s_14592bee0_0 *sub_1432cc400(struct s_14592bee0_0 *a1, uint32_t a2)
 {
     sub_14592bee0(a1);
     if (a2 != 0) {
-        sub_144d9c130(a1, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 32);
     }
     return a1;
 }

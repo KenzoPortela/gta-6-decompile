@@ -72,18 +72,18 @@ void sub_143462fb0(struct class_1464089a0 *a1)
 {
     struct s_143462fb0_32 *v1;
 
-    v1 = (struct s_143462fb0_32 *)sub_14183f8d0(a1->f0x10_64, (void *)a1 + 288);
+    v1 = (struct s_143462fb0_32 *)sub_14183f8d0(((struct s_1400016d0_33 *)(a1->f0x10_64)), ((struct s_1404e9720_34 *)(((char *)((void *)a1)) + 288)));
     if (v1 == NULL) {
         return;
     }
     v1->f0x2b8_32 = a1->f0x218_32;
-    sub_14020d670(a1, v1, 0); return;
+    sub_14020d670(((struct class_1463ca1c0 *)(a1)), v1, 0); return;
 }
 
 void sub_143463000(struct class_1464089a0 *a1)
 {
     if (a1->f0x68_32 == 0 || a1->f0x20_64 == 0 || (a1->f0xca_8 & 1) != 0) {
-        sub_14546c910(a1, 1); return;
+        sub_14546c910(((struct class_1463ca1c0 *)(a1)), 1); return;
     }
     return;
 }

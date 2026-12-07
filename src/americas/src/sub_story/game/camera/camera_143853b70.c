@@ -63,7 +63,7 @@ L_b10:
     local_69 = 0;
     local_6a = 0;
     sub_141222680(a1, a2, &local_69, &local_6a);
-    sub_140924f90(a2, v9,   &v10);
+    ((void (*)(FD_ANYARGS))sub_140924f90)(a2, v9,   &v10);
     if (as_f32((uint32_t)v10) >= 3.0f) {
         v11 = 4;
     } else if (as_f32((uint32_t)v10) >= 2.0f) {

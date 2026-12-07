@@ -14,7 +14,7 @@ uint64_t class_146483ed0::vf1(void *a2)
     v1 = this->vt->vf2(this);
     if ((uint8_t)v1 != 0) {
         sub_144381410(&local_18);
-        v1 = sub_14595bdb0(a2, local_18);
+        v1 = sub_14595bdb0(a2, ((void *)(local_18)));
         v2 = (void *)local_18;
         if (v2 != NULL) {
             v1 = VCALL(v2, 0)(v2, 1);

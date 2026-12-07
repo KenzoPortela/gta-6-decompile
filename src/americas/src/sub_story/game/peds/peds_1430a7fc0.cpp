@@ -20,10 +20,10 @@ int32_t class_1463c6360::vf166(struct s_140679050_1 *a2)
     uint8_t v8;
     float v9;
 
-    if ((uint8_t)sub_140679520(this, a2) != 0) {
+    if ((uint8_t)sub_140679520(((struct class_1463c2af0 *)(this)), a2) != 0) {
         return 0;
     }
-    v1 = sub_140679260(this);
+    v1 = sub_140679260(((struct class_1463c2af0 *)(this)));
     v2 = (rsi & 0xffffffffffffff00) | 1;
     if ((uint8_t)v1 != 0) {
         return v2;
@@ -92,7 +92,7 @@ int32_t class_1463c6360::vf166(struct s_140679050_1 *a2)
             if ((this->f0x420_8 & 0x10) != 0 || this->f0x802_8 != 0) {
                 return v2;
             }
-            if ((uint8_t)sub_140679420(this) != 0) {
+            if ((uint8_t)sub_140679420(((struct class_1463c2af0 *)(this))) != 0) {
                 return v2;
             }
         }
@@ -142,7 +142,7 @@ int8_t sub_1430a8230(uint32_t a1)
     } else if (v1->f0x13fc_8 != 1) {
         v2 = 0;
     } else {
-        v3 = *(uint128_t *)((void *)v1 + 4944);
+        v3 = *(uint128_t *)(((char *)((void *)v1)) + 4944);
         v4 = v_fmul32x4(v3, v3);
         v2 = 0.0001f >= as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7)));
     }

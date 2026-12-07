@@ -222,7 +222,7 @@ int8_t sub_142baddb0(uint32_t a1)
             for (; v12 != NULL; v12 = v12->f0x10_64) {
                 if (v12->f0x0_32 == a1) {
                     v13 = atomic_add32((uint64_t)&v12->f0xc_32, 1);
-                    sub_144d9dab0(&g_14abcdb78,   &v9);
+                    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_14abcdb78,   &v9);
                     return 1;
                 }
             }
@@ -234,7 +234,7 @@ int8_t sub_142baddb0(uint32_t a1)
         sub_142badf30(&local_2c);
         sub_142276100(&local_2c, local_24);
         sub_144fefc30(local_24);
-        sub_144d9dab0(&g_14abcdb78,   &v9);
+        ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_14abcdb78,   &v9);
         return 1;
     continue_142baddf1:
         v15 = *(uint32_u *)(v4 + 8);

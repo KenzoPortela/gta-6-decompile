@@ -128,7 +128,7 @@ void sub_14320c9b0(void *a1, uint16_t a2, void *a3, void *a4)
                 *(v256_u *)local_c8 = v256(0, 0, 0, 0);
                 v25 = v2->f0xa80_32;
                 *(uint32_u *)&local_c8[76] = v24 < 28 ? v24 : 28;
-                local_c9 = (uint8_t)sub_1452654f0(v2->f0xf58_32, 4);
+                local_c9 = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_1452654f0)(v2->f0xf58_32, 4);
                 if (v25 < 1) {
                     v23 = v22;
                 } else {

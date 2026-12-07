@@ -11,7 +11,7 @@ void class_14639f2f0::vf3(struct s_140001140_32 *a2)
     void *v1, *v2, *v3;
     uint8_t local_14[4];
 
-    ((struct class_1463a0030 *)((struct class_1463a0030 *)this))->vf3(a2);
+    ((struct class_1463a0030 *)((struct class_1463a0030 *)this))->vf3(((struct s_140003c30_33 *)(a2)));
     if (a2 == NULL) {
         return;
     }

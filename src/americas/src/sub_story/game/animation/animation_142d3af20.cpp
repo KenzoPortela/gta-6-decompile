@@ -31,12 +31,12 @@ uint64_t class_146369bd0::vf38(uint64_t a2, uint64_t a3, uint64_t a4, uint32_t a
         *(v256_u *)&local_138[152] = v256(0, 0, 0, 0);
         *(v256_u *)&local_138[184] = v256(0, 0, 0, 0);
         *(v256_u *)&local_138[226] = v256(0, 0, 0, 0);
-        sub_14055a920(local_150);
+        sub_14055a920(((struct s_14055a920_0 *)(local_150)));
         *(uint32_u *)&local_150[16] = v2;
         local_158 = a3;
-        sub_14055a8c0(local_138, &local_158);
-        sub_144ed0120(local_138, 0, a2);
-        v1 = sub_14519fae0(this->f0x28_64, local_138);
+        sub_14055a8c0(((struct s_140096f50_37 *)(local_138)), &local_158);
+        sub_144ed0120(local_138, 0, ((void *)(a2)));
+        v1 = sub_14519fae0(((struct class_146600350 *)(this->f0x28_64)), ((struct s_1400704c0_1 *)(local_138)));
     }
     return v1;
 }

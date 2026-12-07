@@ -19,8 +19,8 @@ int8_t class_1464f6890::vf4(struct s_14004dc20_0 *a2)
     if (((v2 == NULL) | (v1 == NULL)) != 0) {
         v3 = 0;
     } else {
-        v4 = sub_14512aa90(v1, __noarg, __noarg, __noarg);
-        v5 = sub_14512aa90(v2, __noarg, __noarg, __noarg);
+        v4 = ((uint64_t)(sub_14512aa90(v1, ((void *)(__noarg)), ((void *)(__noarg)), __noarg)));
+        v5 = ((uint64_t)(sub_14512aa90(v2, ((void *)(__noarg)), ((void *)(__noarg)), __noarg)));
         v3 = v4 == v5;
     }
     return v3;

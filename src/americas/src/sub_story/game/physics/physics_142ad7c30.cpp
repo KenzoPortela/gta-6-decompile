@@ -7,7 +7,7 @@
 
 void class_14632da70::vf1(void *a2)
 {
-    sub_142ad7c40(*(uint64_u *)a2, this->f0x8_32); return;
+    sub_142ad7c40(((struct s_14008e140_35 *)(*(uint64_u *)a2)), this->f0x8_32); return;
 }
 
 void sub_142ad7c40(struct s_142ad7c40_0 *a1, uint32_t a2)

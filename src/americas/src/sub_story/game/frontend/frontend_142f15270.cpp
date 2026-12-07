@@ -19,8 +19,8 @@ struct class_14639d5d0 *class_14639d5d0::vf4()
 
 struct class_14639d5d0 *class_14639d5d0::ctor(struct class_14639d5d0 *a2)
 {
-    ((struct class_14639b610 *)((struct class_14639b610 *)this))->ctor_2(a2->f0x8_64);
-    this->vt = (void *)&g_14639d5d0;
+    ((struct class_14639b610 *)((struct class_14639b610 *)this))->ctor_2(((void *)(a2->f0x8_64)));
+    this->vt = ((struct class_14639d5d0_vtbl *)((void *)&g_14639d5d0));
     this->f0x10_32 = a2->f0x10_32;
     return this;
 }

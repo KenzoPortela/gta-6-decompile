@@ -56,7 +56,7 @@ int32_t sub_1438aa630(struct class_146519000 *a1)
         sub_141459430(a1, v6);
         return 0;
     }
-    if ((uint8_t)sub_1438b2ef0(v1->f0x9c_32, 0)   == 0) {
+    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1438b2ef0)(v1->f0x9c_32, 0)   == 0) {
         v6 = 0;
         sub_141459430(a1, v6);
         return 0;

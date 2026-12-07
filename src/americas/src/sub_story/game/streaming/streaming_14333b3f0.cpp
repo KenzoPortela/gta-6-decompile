@@ -41,17 +41,17 @@ void *class_14650f5e0::class_1463f8c50__vf4_off1(void *a2, struct s_140007210_32
         *(uint32_u *)a2 = v2;
         return a2;
     }
-    v6 = *(ptr_u *)&g_14ab56e38;
+    v6 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
     if (v6 != NULL) {
         if ((uint8_t)sub_140d15540(v4, v6->f0x9c_32) != 0) {
             v7 = 56;
-            v2 = *(uint32_u *)((void *)this + v7);
+            v2 = *(uint32_u *)(((char *)((void *)this)) + v7);
             *(uint32_u *)a2 = v2;
             return a2;
         }
     }
     v7 = 52;
-    v2 = *(uint32_u *)((void *)this + v7);
+    v2 = *(uint32_u *)(((char *)((void *)this)) + v7);
     *(uint32_u *)a2 = v2;
     return a2;
 }

@@ -15,18 +15,18 @@ int32_t class_146234cd0::vf7(struct s_140003340_34 *a2, uint32_t a3)
     uint32_t v4;
     uint8_t local_30[16];
 
-    v1 = (void *)this + 160;
+    v1 = ((char *)((void *)this)) + 160;
     v2 = *(uint128_u *)v1;
     if (v2 == 0) {
         return 4;
     }
     *(uint64_u *)local_30 = v2;
     *(uint64_u *)&local_30[8] = (uint64_t)(v2 >> 64);
-    v3 = (struct s_1426fcc70_32 *)sub_140445650(local_30);
+    v3 = (struct s_1426fcc70_32 *)sub_140445650(((struct s_1404372d0_0 *)(local_30)));
     if (v3 == NULL) {
         return 4;
     }
-    if (sub_144fdec90(v3->f0x38_64) == 0) {
+    if (sub_144fdec90(((struct s_14012eab0_0 *)(v3->f0x38_64))) == 0) {
         return 4;
     }
     if (a2 == NULL) {

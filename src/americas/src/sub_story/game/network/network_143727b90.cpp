@@ -15,7 +15,7 @@ int8_t class_1464f20f0::vf11(struct s_14004dc20_0 *a2, void *a3)
     uint128_t local_58;
     uint128_t local_48;
 
-    v1 = sub_144e6ea20(a2, this->f0x20_32);
+    v1 = ((uint64_t)(sub_144e6ea20(a2, this->f0x20_32)));
     if (v1 == 0) {
         return 0;
     }
@@ -26,7 +26,7 @@ int8_t class_1464f20f0::vf11(struct s_14004dc20_0 *a2, void *a3)
     }
     local_58 = *(uint128_t *)(v1 + 112);
     sub_144dc3790(&local_58, &local_48);
-    v3 = v_fsub32x4(local_48, *(uint128_u *)(a3 + 0x2ad0));
+    v3 = v_fsub32x4(local_48, *(uint128_u *)(((char *)(a3)) + 0x2ad0));
     v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
     v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
     v6 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7)));

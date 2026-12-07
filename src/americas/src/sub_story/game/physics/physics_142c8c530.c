@@ -174,7 +174,7 @@ void sub_142c8c530(void)
     }
     v17 = sub_1458ef390(v16, v15);
     sub_140788ba0(v16);
-    sub_144d9c130(v16, 240);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 240);
     if ((uint8_t)v17 == 0) {
         return;
     }

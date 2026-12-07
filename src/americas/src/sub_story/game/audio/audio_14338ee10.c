@@ -164,7 +164,7 @@ void sub_14338f020(void *a1)
                     v17 = v16->f0x10_32;
                     *(uint32_u *)&local_130[12] = v15;
                     *(uint32_u *)local_140 = v17;
-                    v18 = sub_144ee1290((uint8_t)v17);
+                    v18 = ((int32_t (*)(FD_ANYARGS))sub_144ee1290)((uint8_t)v17);
                     if (*(uint32_u *)local_140 == (uint32_t)v18) {
                         v19 = (struct s_14338f020_36 *)v16->f0x220_64;
                         v20 = (void *)v19->f0x198_64;

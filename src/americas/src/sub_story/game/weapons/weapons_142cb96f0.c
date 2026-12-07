@@ -130,7 +130,7 @@ void sub_142cb98c0(struct s_142cb98c0_0 *a1)
         v3 = *(ptr_u *)((void *)a1 + (v2 << 3) + 32);
         if (v3 != NULL) {
             sub_142cb9910(v3);
-            sub_144d9c130(v3, 24);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 24);
         }
         v2 = v2 + 1;
     } while ((uint64_t)v1 != v2);

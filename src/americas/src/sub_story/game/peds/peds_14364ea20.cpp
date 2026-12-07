@@ -25,15 +25,15 @@ uint64_t class_14647c410::vf1(struct s_14004dc20_0 *a2)
     do {
         v3 = v2 >> 5;
         v4 = v3 << 2;
-        if (!((*(uint32_u *)((void *)this + v4 + 16) >> (v2 & 0x1f)) & 1)) goto continue_b6;
+        if (!((*(uint32_u *)(((char *)((void *)this)) + v4 + 16) >> (v2 & 0x1f)) & 1)) goto continue_b6;
         v5 = (uint64_t)v1 + v4 + 16;
         v6 = *(uint32_u *)v5;
         v7 = (uint32_t)1 << ((uint8_t)v2 & 0x1f);
         v8 = (-(int32_t)((v6 & v7) == 0) & v7) | (~v7 & v6);
         *(uint32_u *)v5 = v8;
-        v3 = *(uint64_u *)((void *)v1 + 40) | *(uint64_u *)((void *)v1 + 24);
+        v3 = *(uint64_u *)(((char *)((void *)v1)) + 40) | *(uint64_u *)(((char *)((void *)v1)) + 24);
         if (v3 != 0) {
-            v3 = ((fn_t)*(uint64_u *)((void *)v1 + 48))((void *)v1 + 24, v2, v8);
+            v3 = ((fn_t)*(uint64_u *)(((char *)((void *)v1)) + 48))(((char *)((void *)v1)) + 24, v2, v8);
         }
     continue_b6:
         v2 = v2 + 1;

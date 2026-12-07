@@ -150,7 +150,7 @@ int8_t sub_14314b2a0(struct s_14314b2a0_0 *a1, struct s_14314b2a0_1 *a2, struct 
         v8 = (uint128_t)as_u32(v7) ^ u128(0x8000000080000000, 0x8000000080000000);
         v9 = v_select32x4(insert128(v8, (uint32_t)-(int32_t)(as_f32((uint32_t)v8) < v7), 0, 32), v8, u128(0xc0800000c0800000, 0xc0800000c0800000));
         v10 = sub_145100b40(v5);
-        sub_145100b00(v5,   &v11);
+        ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(v5,   &v11);
         if (as_f32((uint32_t)v9) > v6) {
             a2->f0x66_8 = 0;
             return 0;
@@ -245,7 +245,7 @@ L_b8:
                 v57 = 0;
             } else {
                 v60 = sub_145100b40(v58);
-                sub_145100b00(v58,   &v61);
+                ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(v58,   &v61);
                 if (as_f32((uint32_t)v60) - as_f32((uint32_t)v61) >= v59) {
                     local_f78 = 0;
                     local_f88 = v56;
@@ -347,7 +347,7 @@ L_b8:
             v86 = v56;
         } else {
             *(float_u *)local_f28 = v85;
-            sub_144164650(local_f28,   &v87);
+            ((void (*)(FD_ANYARGS))sub_144164650)(local_f28,   &v87);
             if ((uint8_t)v87 != 0) {
                 v88 = *(uint32_u *)local_f28;
                 v86 = v_fmuladd32x4(v_shuffle32x4(v88, v88, 0, 0, 0, 0), v53, v56);
@@ -384,7 +384,7 @@ L_b8:
     *(uint64_u *)&local_10e8[16] = 0;
     *(uint128_t *)local_10e8 = 0;
     *(uint16_u *)&local_10e8[24] = 500;
-    v95 = sub_144883020(*(uint32_u *)(a2->f0x10_64 + 48), 2);
+    v95 = ((float (*)(FD_ANYARGS))sub_144883020)(*(uint32_u *)(a2->f0x10_64 + 48), 2);
     v96 = v93->f0x50_32;
     v97 = (void *)v93->f0x58_64;
     v98 = v96 << 4;
@@ -818,7 +818,7 @@ L_b8:
             }
             *(uint64_u *)&local_10e8[16] = v212;
             *(uint16_u *)&local_10e8[24] = 200;
-            sub_141ab11a0(local_10e8,   &v101);
+            ((void (*)(FD_ANYARGS))sub_141ab11a0)(local_10e8,   &v101);
             v198 = *(uint64_u *)&local_10e8[8];
         }
     }
@@ -827,7 +827,7 @@ L_b169:
     if (v198 == 0) {
         return 1;
     }
-    sub_144d9c130(v198,   &v101);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v198,   &v101);
     return 1;
 }
 

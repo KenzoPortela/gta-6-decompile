@@ -59,7 +59,7 @@ L_b8:
         v13 = (uint32_t)(((uint64_t)a2 - v12->f0x0_64) / v12->f0x8_32) & 0x1ffff;
         a1->f0x40_32 = (((uint32_t)v11 & 0x1f) << 17) | v13 | ((*(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2)) << 5) & 0xffc00000);
         a1->f0x44_32 = 1;
-        sub_140add9b0(a1, 0, __noarg);
+        ((void (*)(FD_ANYARGS))sub_140add9b0)(a1, 0, __noarg);
     }
 L_b12:
     sub_142068d00(a1);

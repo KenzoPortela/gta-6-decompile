@@ -30,5 +30,5 @@ int32_t class_1464ef0d0::vf3(struct s_1400535c0_34 *a2)
     if (v4 == NULL) {
         return ((uint64_t)v1 & 0xffffffffffffff00) | 2;
     }
-    return sub_14372f880(v4, a2);
+    return sub_14372f880(v4, ((struct s_140829800_32 *)(a2)));
 }

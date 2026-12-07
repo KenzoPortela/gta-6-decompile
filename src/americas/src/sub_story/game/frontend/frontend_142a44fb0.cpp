@@ -10,6 +10,6 @@ struct class_146316b60 *class_146316b60::vf7(void *a2)
 
     v1 = (struct class_146316b60 *)sub_142a43440(a2);
     v2 = v1 == NULL ? this : v1;
-    *(uint128_u *)((void *)this + 24) = *(uint128_u *)((void *)v2 + 24);
+    *(uint128_u *)(((char *)((void *)this)) + 24) = *(uint128_u *)(((char *)((void *)v2)) + 24);
     return v2;
 }

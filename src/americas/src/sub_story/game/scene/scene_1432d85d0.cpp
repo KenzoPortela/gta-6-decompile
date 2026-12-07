@@ -21,15 +21,15 @@ int32_t class_1463e8770::vf4()
     v1 = (struct class_1463e2740 *)sub_144f97130(48);
     v2 = v1 == NULL;
     if (!v2) {
-        ((struct class_1463e2740 *)(v1))->ctor_3(this);
+        ((struct class_1463e2740 *)(v1))->ctor_3(((struct class_1463e8720 *)(this)));
     }
     v3 = *(uint64_u *)&g_148568208;
     if (v3 == 0) {
-        v3 = sub_145d4f2e0();
+        v3 = ((uint64_t)(sub_145d4f2e0()));
     }
     v4 = v2 ? 0 : (uint32_t)(uint64_t)v1 - *(uint32_u *)&g_14ab83ec0;
     local_14 = v4;
-    sub_145cf78c0(v3 + 16, &local_14, (uint8_t)v4);
+    ((void (*)(FD_ANYARGS))sub_145cf78c0)(v3 + 16, &local_14, (uint8_t)v4);
     *(uint8_t *)(v3 + 34) = 1;
     *(uint8_t *)(v3 + 33) = *(uint8_t *)(v3 + 32);
     *(uint8_t *)(v3 + 36) = 1;

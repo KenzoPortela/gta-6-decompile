@@ -13,7 +13,7 @@ void sub_142bf6860(void *a1, uint64_t a2, struct s_1400d0320_1 *a3, float a4, ui
     uint8_t local_48[16];
 
     v1 = a5;
-    sub_140b962f0(a3,   &v2);
+    ((struct s_140b962f0_16 * (*)(FD_ANYARGS))sub_140b962f0)(a3,   &v2);
     (void)((uint8_t)sub_142bf68f0(a1, local_48, a3, a2, as_f32((uint32_t)v2) * 0.5f, a4, v1, 1) != 0);
     return;
 }

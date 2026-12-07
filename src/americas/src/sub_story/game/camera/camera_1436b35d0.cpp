@@ -17,7 +17,7 @@ int32_t class_1464b2cc0::vf74(void *a2)
     *(uint16_u *)local_14 = this->f0x2e8_16;
     *(uint8_t *)&local_14[2] = this->f0x2ea_8;
     *(uint8_t *)&local_14[3] = 0;
-    v1 = sub_1436b1b40(a2, local_14, (void *)this + 2432, &local_15);
+    v1 = sub_1436b1b40(a2, ((struct s_140143bb0_42 *)(local_14)), ((struct s_1436b2050_1 *)(((char *)((void *)this)) + 2432)), &local_15);
     if ((uint32_t)v1 == 1) {
         v2 = (struct s_1436b35d0_33 *)sub_1436b1f10(*(uint32_u *)(*(uint64_u *)a2 + 156));
         if (v2 == NULL) {

@@ -96,7 +96,7 @@ int8_t sub_1432bab40(struct s_1432bab40_0 *a1)
     sub_140369a50(*(uint64_u *)v2, 14);
     v3 = *(ptr_u *)&g_149589048;
     local_a8 = v_sitof32x4(v_zext16to32x4((uint64_t)v_umax16x8(v_lshr16x8((uint128_t)*(uint32_u *)(v3->f0x8_64 + 56), (uint64_t)(((uint32_t)v3->f0x12_8 >> 1) & 0xf)), u128(0x1000100010001, 0x1000100010001))));
-    sub_145004770(&local_a8, 1);
+    ((uint64_t (*)(FD_ANYARGS))sub_145004770)(&local_a8, 1);
     if (*(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
@@ -129,8 +129,8 @@ int8_t sub_1432bab40(struct s_1432bab40_0 *a1)
         v6 = a1->f0xc_32;
         v7 = *(int32_u *)&g_14a210d14;
         v8 = sub_1450e52e0(*(uint64_u *)(*(uint64_u *)&g_149c3b740 + 1312), 44);
-        sub_144ff4a70(&local_a8, 44);
-        sub_1400c4de0(0, 44);
+        ((struct s_144ff4a70_0 * (*)(FD_ANYARGS))sub_144ff4a70)(&local_a8, 44);
+        ((int32_t (*)(FD_ANYARGS))sub_1400c4de0)(0, 44);
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
@@ -174,7 +174,7 @@ int8_t sub_1432bab40(struct s_1432bab40_0 *a1)
         sub_1451fab80(0.0);
         v17 = *(ptr_u *)&g_149589048;
         *(uint64_u *)local_e8 = v_sitof32x4(v_zext16to32x4((uint64_t)v_umax16x8(v_lshr16x8((uint128_t)*(uint32_u *)(v17->f0x8_64 + 56), (uint64_t)(((uint32_t)v17->f0x12_8 >> 1) & 0xf)), u128(0x1000100010001, 0x1000100010001))));
-        sub_145004770(local_e8, 1);
+        ((uint64_t (*)(FD_ANYARGS))sub_145004770)(local_e8, 1);
         if ((uint8_t)sub_1435bb0e0() == 0) {
             if ((uint8_t)sub_1417a8730() == 0) {
                 v18 = __clobbered_rdx;
@@ -229,7 +229,7 @@ int8_t sub_1432bab40(struct s_1432bab40_0 *a1)
                 sub_145003ee0((void *)a1 + 5648, __noarg);
                 v30 = *(ptr_u *)&g_149589050;
                 *(uint64_u *)local_e8 = v_sitof32x4(v_zext16to32x4((uint64_t)v_umax16x8(v_lshr16x8((uint128_t)*(uint32_u *)(v30->f0x8_64 + 56), (uint64_t)(((uint32_t)v30->f0x12_8 >> 1) & 0xf)), u128(0x1000100010001, 0x1000100010001))));
-                sub_145004770(local_e8, 1);
+                ((uint64_t (*)(FD_ANYARGS))sub_145004770)(local_e8, 1);
                 if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                     sub_1455db994();
                 }

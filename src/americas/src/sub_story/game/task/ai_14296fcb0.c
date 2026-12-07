@@ -76,11 +76,11 @@ int32_t class_146510420__vf2(uint64_t a1, struct s_14296fd30_1 *a2)
     if ((uint8_t)sub_145264770(v3, 3) == 0) {
         return 0;
     }
-    if (sub_144e58980(v3, 3)   == 0) {
+    if (((uint64_t (*)(FD_ANYARGS))sub_144e58980)(v3, 3)   == 0) {
         return 0;
     }
     v5 = v4->f0x8_64;
-    if ((uint8_t)sub_14296fcf0(v5, 3)   != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_14296fcf0)(v5, 3)   != 0) {
         return 0;
     }
     if ((uint8_t)sub_14296fcb0(v5) != 0) {

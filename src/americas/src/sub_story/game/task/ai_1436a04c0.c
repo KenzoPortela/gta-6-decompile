@@ -67,7 +67,7 @@ L_b5:
         v4 = *(ptr_u *)(v2 + 120);
         v2 = sub_145a0de80(*(uint64_u *)(v2 + 112), v4, 9);
         if (v2 != 0 && (*(uint8_t *)(v2 + 169) & 2) != 0) {
-            return sub_142803550(v2, ((uint64_t)v4 & 0xffffffffffffff00) | 1, 9);
+            return ((int32_t (*)(FD_ANYARGS))sub_142803550)(v2, ((uint64_t)v4 & 0xffffffffffffff00) | 1, 9);
         }
     }
     return v2;

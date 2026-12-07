@@ -23,10 +23,10 @@ void sub_142ae40c0(struct s_142ae40c0_0 *a1)
         v3 = (uint32_t)v1 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v2 + v4);
+            v5 = *(ptr_u *)(((char *)(v2)) + v4);
             if (v5 != NULL) {
                 ((struct class_1463245e0 *)((struct class_1463245e0 *)((uint64_t)v5 + 16)))->dtor();
-                sub_144d9c130(v5, 240);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 240);
             }
             v4 = v4 + 8;
         } while (v3 != v4);

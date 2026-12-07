@@ -16,7 +16,7 @@ uint64_t sub_142c777d0(struct s_1403bee70_0 *a1, struct s_142c777d0_1 *a2)
 
     v1 = (struct s_144d9e2f0_0 *)a2->f0x8_64;
     v2 = sub_1431a99a0(v1);
-    sub_1431a99d0(v1,   &v3);
+    ((void (*)(FD_ANYARGS))sub_1431a99d0)(v1,   &v3);
     v4 = v_eq32x4(__clobbered_xmm1, __clobbered_xmm1);
     *(uint32_u *)local_64 = 3;
     *(uint64_u *)&local_64[4] = 0;

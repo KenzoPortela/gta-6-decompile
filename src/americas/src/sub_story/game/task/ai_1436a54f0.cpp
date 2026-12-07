@@ -32,9 +32,9 @@ int8_t class_1464cdd50::vf146(struct s_140001440_32 *a2, uint64_t a3, uint64_t a
     if (v3 == NULL) {
         v4 = 0;
     } else {
-        v4 = *(uint32_u *)(sub_144fbd2b0(v3) + 20);
+        v4 = *(uint32_u *)(((char *)(sub_144fbd2b0(v3))) + 20);
     }
-    sub_144fa06a0((void *)this + 48, &local_58);
+    sub_144fa06a0(((struct s_1401013c0_1 *)(((char *)((void *)this)) + 48)), &local_58);
     local_68 = local_58;
     return sub_1436a55a0(a2, &local_68, v2, v4, a3, a4);
 }
@@ -60,7 +60,7 @@ int8_t sub_1436a55a0(struct s_1436a55a0_0 *a1, void *a2, uint8_t a3, float a4, u
     if (v3 == NULL) {
         return 0;
     }
-    local_68 = *(uint128_t *)((void *)a1 + 112);
+    local_68 = *(uint128_t *)(((char *)((void *)a1)) + 112);
     sub_144dc3790(&local_68, &local_58);
     v4 = v_fsub32x4(local_58, v1);
     v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);

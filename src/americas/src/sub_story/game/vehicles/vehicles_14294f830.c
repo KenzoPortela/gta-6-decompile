@@ -658,7 +658,7 @@ int32_t sub_1429502f0(struct s_1429502f0_0 *a1, struct s_1429502f0_1 *a2)
             v19 = v30;
             v16 = v16 - 4;
         } while (v18 > 0);
-        sub_14267e260(a2->f0x0_64, a2->f0x8_16, (uint32_t)v4,   &v31);
+        ((uint128_t (*)(FD_ANYARGS))sub_14267e260)(a2->f0x0_64, a2->f0x8_16, (uint32_t)v4,   &v31);
         a1->f0x98_32 = v31;
         a1->f0x8c_32 = 0;
         a1->f0x9c_32 = 0;

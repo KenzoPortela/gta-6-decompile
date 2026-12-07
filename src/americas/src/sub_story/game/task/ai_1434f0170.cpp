@@ -6,5 +6,5 @@
 
 uint64_t class_146663140::vf7()
 {
-    return sub_145311e80((void *)this + 816);
+    return ((uint64_t)(sub_145311e80(((struct s_1401013c0_1 *)(((char *)((void *)this)) + 816)))));
 }

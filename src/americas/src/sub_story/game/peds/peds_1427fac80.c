@@ -12,7 +12,7 @@ uint128_t sub_1427fac80(uint128_t a1)
         v1 = *(uint64_u *)&g_1478b2280;
         *(uint128_u *)&g_1478b2280 = 0;
         if (v1 != 0) {
-            return sub_144d9c130(v1);
+            return ((uint64_t (*)(FD_ANYARGS))sub_144d9c130)(v1);
         }
         a1 = 0;
     }

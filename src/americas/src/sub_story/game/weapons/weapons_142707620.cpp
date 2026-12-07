@@ -15,7 +15,7 @@ int32_t class_146328650::vf7(void *a2, uint32_t a3)
     uint32_t v5, v6;
     v256_t v7, v8;
 
-    v1 = (struct s_140aeb590_16 *)sub_140aeb590(self->f0x104_32, 0, &g_14abc4288);
+    v1 = (struct s_140aeb590_16 *)sub_140aeb590(self->f0x104_32, 0, ((struct s_1408f6da0_32 *)(&g_14abc4288)));
     self->f0xd8_64 = (uint64_t)v1;
     v2 = *(uint64_u *)&g_14abce178;
     if (((v2 + 0x1fffff >= (uint64_t)v1) & (v2 <= (uint64_t)v1)) == 1) {
@@ -27,17 +27,17 @@ int32_t class_146328650::vf7(void *a2, uint32_t a3)
     }
     v5 = self->f0x104_32;
     if (v5 != 0) {
-        memcpy(self->f0xd8_64 + 40, self->f0x108_64, (uint64_t)v5 << 2);
+        memcpy(((void *)(self->f0xd8_64 + 40)), ((void *)(self->f0x108_64)), (uint64_t)v5 << 2);
     }
     if (a2 == NULL) {
         v6 = 1;
     } else if (a3 != 96) {
         v6 = 2;
     } else {
-        v7 = *(v256_u *)((void *)self + 160);
-        v8 = *(v256_u *)((void *)self + 192);
-        *(v256_u *)(a2 + 64) = *(v256_u *)((void *)self + 224);
-        *(v256_u *)(a2 + 32) = v8;
+        v7 = *(v256_u *)(((char *)((void *)self)) + 160);
+        v8 = *(v256_u *)(((char *)((void *)self)) + 192);
+        *(v256_u *)(((char *)(a2)) + 64) = *(v256_u *)(((char *)((void *)self)) + 224);
+        *(v256_u *)(((char *)(a2)) + 32) = v8;
         *(v256_u *)a2 = v7;
         v6 = 0;
     }

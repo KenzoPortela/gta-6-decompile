@@ -5,5 +5,5 @@
 
 void class_14630b050__vf2(void)
 {
-    sub_1429d7a50(__noarg); return;
+    ((void (*)(FD_ANYARGS))sub_1429d7a50)(__noarg); return;
 }

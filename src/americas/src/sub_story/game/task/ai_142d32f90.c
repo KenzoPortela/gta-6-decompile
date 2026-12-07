@@ -29,7 +29,7 @@ uint64_t sub_142d32f90(struct s_142d32f90_0 *a1)
             return sub_141bbd220(v1, v3);
         }
     }
-    sub_142d2d040(a1->f0x8_64, a1->f0x10_32, 0x53f44e2a,   &v4);
+    ((void * (*)(FD_ANYARGS))sub_142d2d040)(a1->f0x8_64, a1->f0x10_32, 0x53f44e2a,   &v4);
     VCALL(v2, 5)(v2, local_48);
     sub_140f3aef0(v1, local_48, v4);
     v5 = (void *)a1->f0x0_64;

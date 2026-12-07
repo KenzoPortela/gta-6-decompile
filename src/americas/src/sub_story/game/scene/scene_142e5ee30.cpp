@@ -8,7 +8,7 @@ struct class_14638aba0 *sub_142e5ee30(void)
 {
     struct class_14638aba0 *v1;
 
-    v1 = (struct class_14638aba0 *)sub_144d9c160(96, 8);
+    v1 = (struct class_14638aba0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(96, 8);
     if (v1 != NULL) {
         ((struct class_14638aba0 *)(v1))->ctor();
     }
@@ -26,16 +26,16 @@ void sub_142e5ee60(uint64_t a1, struct class_14638aba0 *a2)
 struct class_14638aba0 *class_14638aba0::ctor()
 {
     this->f0x8_32 = 0;
-    this->vt = (void *)&g_14638aba0;
-    sub_14281e8b0((void *)this + 16);
-    sub_14281e8b0((void *)this + 24);
-    sub_14281e8b0((void *)this + 32);
-    sub_14281e8b0((void *)this + 40);
-    sub_14281e8b0((void *)this + 48);
+    this->vt = ((struct class_14638aba0_vtbl *)((void *)&g_14638aba0));
+    sub_14281e8b0(((char *)((void *)this)) + 16);
+    sub_14281e8b0(((char *)((void *)this)) + 24);
+    sub_14281e8b0(((char *)((void *)this)) + 32);
+    sub_14281e8b0(((char *)((void *)this)) + 40);
+    sub_14281e8b0(((char *)((void *)this)) + 48);
     this->f0x38_8 = 0;
-    sub_14281e8b0((void *)this + 60);
-    sub_14281e8b0((void *)this + 68);
-    sub_14281e8b0((void *)this + 76);
-    sub_14281e8b0((void *)this + 84);
+    sub_14281e8b0(((char *)((void *)this)) + 60);
+    sub_14281e8b0(((char *)((void *)this)) + 68);
+    sub_14281e8b0(((char *)((void *)this)) + 76);
+    sub_14281e8b0(((char *)((void *)this)) + 84);
     return this;
 }

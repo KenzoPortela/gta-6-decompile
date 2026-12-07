@@ -23,7 +23,7 @@ void sub_142caa210(struct s_142caa210_0 *a1, struct s_145302dc0_1 *a2, struct s_
     }
     v2 = a1->f0x70_64 == (uint64_t)a2 ? a1->f0xe4_32 + 1 : 0;
     a1->f0xe4_32 = v2;
-    sub_145302dc0((void *)a1 + 112, a2, (uint8_t)v2);
+    ((void (*)(FD_ANYARGS))sub_145302dc0)((void *)a1 + 112, a2, (uint8_t)v2);
     v3 = a1->f0x60_32;
     *(uint128_t *)((void *)a1 + 16) = *(uint128_t *)a3;
     a1->f0x1d_64 = a3->f0xd_64;

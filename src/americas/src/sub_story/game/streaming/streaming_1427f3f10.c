@@ -53,7 +53,7 @@ void sub_1427f3f10(void *a1, struct s_1427f3f10_1 *a2)
     if (v5 == NULL) {
         v6 = 0x3f000000;
     } else {
-        v7 = (void *)sub_1405cbb50(v5->f0x70_64, v5->f0x78_64, 2);
+        v7 = (void *)((void * (*)(FD_ANYARGS))sub_1405cbb50)(v5->f0x70_64, v5->f0x78_64, 2);
         if (v7 == NULL) {
             v6 = 0x3f000000;
         } else {

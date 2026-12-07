@@ -7,6 +7,6 @@
 
 void sub_142db3ad0(void *a1)
 {
-    sub_14121cce0(sub_142636e10(*(uint64_u *)a1), 0xb7e686ce, 0);
+    ((uint64_t (*)(FD_ANYARGS))sub_14121cce0)(sub_142636e10(*(uint64_u *)a1), 0xb7e686ce, 0);
     sub_142e012a0(*(uint64_u *)a1); return;
 }

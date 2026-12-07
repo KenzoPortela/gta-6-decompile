@@ -33,7 +33,7 @@ int8_t sub_142f9fd60(uint32_t a1, struct s_142f9fd60_1 *a2, uint8_t a3)
         return 0;
     }
     v2 = (struct s_142f9fd60_33 *)v1->f0x10_64;
-    v3 = (struct s_142f9fd60_34 *)sub_140c59a70(v2->f0x60_32, v2->f0x68_64, a2);
+    v3 = (struct s_142f9fd60_34 *)sub_140c59a70(v2->f0x60_32, ((void *)(v2->f0x68_64)), a2);
     if (v3 == NULL) {
         return 0;
     }

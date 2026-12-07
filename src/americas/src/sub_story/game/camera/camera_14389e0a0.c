@@ -193,7 +193,7 @@ void sub_14389e0a0(struct s_14389e0a0_0 *a1, struct s_1402ca230_0 *a2)
     }
 L_b40:
     if (as_f32((uint32_t)sub_1402ca230(a2, 0)) > 0.0f) {
-        if ((uint8_t)sub_1452efd70(a1->f0x9c_32, 0)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1452efd70)(a1->f0x9c_32, 0)   == 0) {
             sub_1451f54f0(local_708, a2, 0);
             *(ptr_u *)local_730 = local_708;
             *(uint64_u *)&local_730[8] = 0;

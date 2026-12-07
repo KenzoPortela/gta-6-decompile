@@ -16,7 +16,7 @@ void class_14636b960::vf53(struct s_142d1ffc0_1 *a2)
     struct s_145302dc0_1 *v2;
     uint64_t local_18;
 
-    v1 = (struct s_144fc0710_0 *)sub_143c99890(a2->f0x30_64);
+    v1 = (struct s_144fc0710_0 *)sub_143c99890(((struct s_1415059c0_0 *)(a2->f0x30_64)));
     if (v1 == NULL) {
         return;
     }
@@ -24,7 +24,7 @@ void class_14636b960::vf53(struct s_142d1ffc0_1 *a2)
         if ((uint32_t)sub_14522cfb0(v1, &local_18, 1) != 0) {
             v2 = (struct s_145302dc0_1 *)local_18;
             if (v2 != NULL) {
-                sub_141a7c310(this, v2);
+                sub_141a7c310(((struct class_14636b4e0 *)(this)), v2);
                 this->f0x10_32 = 3;
             }
         }

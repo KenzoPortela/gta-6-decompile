@@ -32,7 +32,7 @@ int8_t sub_142cfac00(struct s_142cfac00_0 *a1, struct s_142cfac00_1 *a2)
     }
     sub_1453aaed0(local_1f8, a1->f0x9c_32);
     v2 = sub_1453aaea0(v1->f0x4a8_64, v1->f0x4b0_16, 137, *(uint8_t *)local_1f8);
-    if ((uint32_t)sub_144dc06d0((uint32_t)v2, *(uint32_u *)&g_14abbef40, 137)   < 0xea61) {
+    if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06d0)((uint32_t)v2, *(uint32_u *)&g_14abbef40, 137)   < 0xea61) {
         return 0;
     }
     v3 = (struct s_142cfac00_33 *)sub_144dd30d0(a2->f0x9c_32);

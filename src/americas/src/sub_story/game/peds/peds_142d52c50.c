@@ -32,13 +32,13 @@ void sub_142d52c50(struct s_142d52c50_0 *a1)
         return;
     }
     v2 = *(uint32_u *)&g_14abbef40;
-    if ((uint8_t)sub_1452e9060(2, 141)   == 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1452e9060)(2, 141)   == 0) {
         return;
     }
     if (v2 < *(uint32_u *)&g_147c31fcc) {
         return;
     }
-    if ((uint8_t)sub_140ad67e0(*(uint64_u *)&g_14ab56e38, 141)   == 0) {
+    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_140ad67e0)(*(uint64_u *)&g_14ab56e38, 141)   == 0) {
         v3 = *(uint64_u *)&g_14ab56e38;
         if (v3 == 0) {
             *(uint32_u *)&g_147c31fcc = v2 + *(uint32_u *)&g_14a94b15c;

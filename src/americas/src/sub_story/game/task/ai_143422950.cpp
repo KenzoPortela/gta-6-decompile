@@ -24,7 +24,7 @@ int8_t class_146402540::vf8(uint64_t a2, void *a3)
         if (((v1->f0x50_32 != 0) & (v4 == 0)) == 0) {
             v5 = v1->f0x30_32;
             v6 = v_shuffle32x4(v5, v5, 0, 0, 0, 0);
-            v7 = (void *)v1 + 96;
+            v7 = ((char *)((void *)v1)) + 96;
             v8 = (uint128_t)as_u32(as_f32((uint32_t)v6) * 0.63661975f);
             v9 = v_shuffle32x4(v8, v8, 0, 0, 0, 0);
             v10 = (v9 & u128(0x8000000080000000, 0x8000000080000000)) | u128(0x3f0000003f000000, 0x3f0000003f000000);
@@ -43,7 +43,7 @@ int8_t class_146402540::vf8(uint64_t a2, void *a3)
             v23 = v_fadd32x4(v21, v22);
             local_68 = v_shuffle32x4(v_shuffle32x4(v23, v23, 0, 0, 6, 5), v_fsub32x4(v22, v21), 5, 1, -1, 3);
             local_78 = *(uint128_t *)((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)v7)) & 7) != 0 ? (uint64_t)v7 : (uint64_t)v1 + 16);
-            self = (struct class_146402540 *)(uint64_t)((uint32_t (*)(FD_ANYARGS))VCALL(a3, 9))(a3, v4, &local_78, (void *)v1 + 84, &local_68);
+            self = (struct class_146402540 *)(uint64_t)((uint32_t (*)(FD_ANYARGS))VCALL(a3, 9))(a3, v4, &local_78, ((char *)((void *)v1)) + 84, &local_68);
             v3 = v3;
         } else {
             self = NULL;

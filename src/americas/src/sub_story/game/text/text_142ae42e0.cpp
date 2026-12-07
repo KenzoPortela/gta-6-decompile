@@ -8,7 +8,7 @@ struct class_146324490 *sub_142ae42e0(void)
 {
     struct class_146324490 *v1;
 
-    v1 = (struct class_146324490 *)sub_144d9c160(24, 8);
+    v1 = (struct class_146324490 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(24, 8);
     if (v1 != NULL) {
         ((struct class_146324490 *)(v1))->ctor();
     }

@@ -39,7 +39,7 @@ uint64_t sub_14332a6a0(void)
         v4 = _time64(0);
         *(v256_u *)local_38 = v256(0, 0, 0, 0);
         *(uint32_u *)&local_38[32] = 0;
-        sub_141a32620(v4, local_38);
+        sub_141a32620(v4, ((struct tm *)(local_38)));
         v3 = _mktime64(local_38) - v4;
     }
     return v3;
@@ -60,7 +60,7 @@ void sub_14332a7c0(uint64_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint6
     v3 = (void *)a5;
     *(v256_u *)local_68 = v256(0, 0, 0, 0);
     *(uint32_u *)&local_68[32] = 0;
-    sub_141a32620(a1, local_68);
+    sub_141a32620(a1, ((struct tm *)(local_68)));
     *(uint32_u *)a2 = *(uint32_u *)&local_68[20] + 1900;
     *(uint32_u *)a3 = *(uint32_u *)&local_68[16] + 1;
     *(uint32_u *)a4 = *(uint32_u *)&local_68[12];

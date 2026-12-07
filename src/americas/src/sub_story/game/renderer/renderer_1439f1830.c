@@ -155,7 +155,7 @@ void sub_1439f1830(uint32_t a1)
     *(ptr_u *)&local_859[73] = (void *)sub_140004380;
     *(ptr_u *)&local_859[81] = (void *)sub_140004380;
     if (*(uint8_t *)(*(uint64_u *)(v6 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(128, 128);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(128, 128);
     }
     v10 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4792);
     local_ae0 = (uint64_t)v10;
@@ -815,7 +815,7 @@ void sub_1439f2b90(struct s_144fc6950_2 *a1, void *a2)
     *(ptr_u *)&local_7c1[73] = (void *)sub_140004380;
     *(ptr_u *)&local_7c1[81] = (void *)sub_140004380;
     if (*(uint8_t *)(*(uint64_u *)(v8 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(128, 128);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(128, 128);
     }
     sub_1452d22e0(v9->f0x12a8_64, 26);
     *(ptr_u *)&local_829[65] = (void *)sub_14337df00;
@@ -1095,7 +1095,7 @@ void sub_1439f33e0(uint32_t a1, uint64_t a2)
     v6 = *(uint8_t *)(g_1490c72d0 + v4);
     v7 = *(ptr_u *)(g_1490c72d8 + (v4 << 3));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(208);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(208);
     }
     v8 = (void *)*(uint64_t __seg_gs *)0x58;
     v9 = *(uint64_u *)v8 + 4776;
@@ -1104,7 +1104,7 @@ void sub_1439f33e0(uint32_t a1, uint64_t a2)
     *(ptr_u *)&local_141[73] = (void *)sub_140004380;
     *(ptr_u *)&local_141[81] = (void *)sub_140004380;
     if (*(uint8_t *)(*(uint64_u *)(v8 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(128, 128);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(128, 128);
     }
     v10 = *(ptr_u *)v9;
     local_2a8 = v9;
@@ -1425,7 +1425,7 @@ uint64_t sub_1439f3f80(uint64_t a1, uint64_t a2)
     *(ptr_u *)&local_7b1[73] = (void *)sub_140004380;
     *(ptr_u *)&local_7b1[81] = (void *)sub_140004380;
     if (*(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(128, 128);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(128, 128);
     }
     sub_1452d22e0(*(uint64_u *)v2, 26);
     *(ptr_u *)&local_819[65] = (void *)sub_14337df00;

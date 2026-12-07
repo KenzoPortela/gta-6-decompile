@@ -87,7 +87,7 @@ void sub_143047e40(uint32_t a1)
         v22 = *(ptr_u *)&g_147f039e0;
         if (v22 != NULL) {
             sub_14591efb0(v22);
-            sub_144d9c130(v22, 56);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v22, 56);
         }
         *(uint64_u *)&g_147f039e0 = 0;
     }

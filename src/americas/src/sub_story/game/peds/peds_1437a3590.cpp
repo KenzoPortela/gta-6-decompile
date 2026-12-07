@@ -40,10 +40,10 @@ void *sub_1437a3590(struct s_1437a3590_0 *a1)
     *(uint32_u *)&local_98[96] = 0;
     *(uint64_u *)&local_98[104] = 0x1ffff00000000;
     *(uint64_u *)&local_98[112] = 0;
-    sub_140a0ac80(local_a8);
-    sub_141db0e90(a1, local_a8, 0x638fb734);
+    sub_140a0ac80(((struct s_140a0ac80_0 *)(local_a8)));
+    sub_141db0e90(a1, ((struct s_1437a3260_2 *)(local_a8)), 0x638fb734);
     if (*(uint64_u *)local_a8 != 0) {
-        v1 = *(ptr_u *)&g_14ab56668;
+        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
         v2 = v1->f0x20_64;
         for (;;) {
             if ((uint32_t)v2 == 0x1fffe) break;
@@ -57,12 +57,12 @@ void *sub_1437a3590(struct s_1437a3590_0 *a1)
                 *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
                 v9 = (void *)v1->f0x0_64;
                 if (v9 == NULL) break;
-                v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+                v10 = ((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2;
                 if (v1->f0x18_64 != 0) {
                     sub_14004c030(v1, v10);
                 }
-                ((struct class_1466605f0 *)((struct class_1466605f0 *)v10))->ctor(local_a8, a1->f0x0_64 + 1664, 0, 0);
-                sub_1446411d0(v10, local_98);
+                ((struct class_1466605f0 *)((struct class_1466605f0 *)v10))->ctor(((struct s_144672600_2 *)(local_a8)), ((struct s_1400028d0_0 *)(a1->f0x0_64 + 1664)), 0, 0);
+                sub_1446411d0(((struct s_1446411d0_0 *)(v10)), ((struct s_1446411d0_1 *)(local_98)));
                 goto L_b9;
             }
             v2 = v6 ? v2 : v5;
@@ -71,12 +71,12 @@ void *sub_1437a3590(struct s_1437a3590_0 *a1)
     }
     v10 = NULL;
 L_b9:
-    v11 = *(ptr_u *)&local_a8[8];
+    v11 = ((struct s_1400016d0_33 *)(*(ptr_u *)&local_a8[8]));
     if (v11 != NULL) {
         sub_1450cb0e0(v11, &local_a8[8]);
     }
     *(uint64_u *)&local_a8[8] = 0;
-    v12 = *(ptr_u *)local_a8;
+    v12 = ((struct s_1400016d0_33 *)(*(ptr_u *)local_a8));
     if (v12 != NULL) {
         sub_1450cb0e0(v12, local_a8);
     }

@@ -16,7 +16,7 @@ void sub_142f56350(void)
     v1 = 0;
     do {
         if (sub_144fb58e0(v1) != 0) {
-            sub_14010e5b0(v1, __noarg);
+            ((void (*)(FD_ANYARGS))sub_14010e5b0)(v1, __noarg);
         }
         v1 = v1 + 1;
     } while (v1 != 110);

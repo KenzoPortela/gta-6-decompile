@@ -12,7 +12,7 @@ int8_t class_1463ce260::vf8()
     uint64_t local_10;
 
     if ((uint8_t)sub_1407cecf0(this) != 0) {
-        v1 = *(ptr_u *)(this->f0x18_64 + 72);
+        v1 = ((struct class_1463cd830 *)(*(ptr_u *)(this->f0x18_64 + 72)));
         if (v1 != NULL) {
             sub_140240750(v1, &local_10, *(uint32_u *)(this->f0x8_64 + 56), 1, 0);
             return local_10 != 0;

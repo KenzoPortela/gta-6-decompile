@@ -15,8 +15,8 @@ uint64_t class_1463d27e0::vf8(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5
         v1 = (struct s_143172b10_32 *)v1->f0x228_64;
         if (v1 != NULL) {
             v2 = (void *)a7;
-            local_18 = *(uint128_t *)((void *)this + 16);
-            v1 = (struct s_143172b10_32 *)sub_144fe4690((void *)v1 + (uint64_t)*(uint32_u *)((void *)v1 + 16) * 48 + 24, *(uint32_u *)v2, &local_18);
+            local_18 = *(uint128_t *)(((char *)((void *)this)) + 16);
+            v1 = (struct s_143172b10_32 *)sub_144fe4690(((struct s_14003bdc0_0 *)(((char *)((void *)v1)) + (uint64_t)*(uint32_u *)(((char *)((void *)v1)) + 16) * 48 + 24)), *(uint32_u *)v2, &local_18);
         }
     }
     return (uint64_t)v1;

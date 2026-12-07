@@ -15,10 +15,10 @@ struct s_1401a1ca0_37 *class_14636c920::vf5(struct s_1401a1ca0_37 *a2)
     struct s_142d28ad0_32 *v2;
     uint64_t v3;
 
-    v1 = *(uint128_u *)((void *)this + 32);
+    v1 = *(uint128_u *)(((char *)((void *)this)) + 32);
     if (v1 != 0) {
-        v2 = *(ptr_u *)&g_14ab5d000;
-        v3 = sub_14074a300(v2->f0x0_32, v2->f0x8_64, (uint64_t)v1);
+        v2 = ((struct s_1400262f0_0 *)(*(ptr_u *)&g_14ab5d000));
+        v3 = ((uint64_t)(sub_14074a300(v2->f0x0_32, ((void *)(v2->f0x8_64)), (uint64_t)v1)));
         if (v3 != 0) {
             sub_144f92060(v3, a2);
             return a2;

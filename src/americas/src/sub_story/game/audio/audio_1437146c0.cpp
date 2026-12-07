@@ -41,7 +41,7 @@ uint64_t class_1464fab50::vf4(struct s_14004dc20_0 *a2)
         v6 = (void *)v3->f0x98_64;
         v7 = 0;
         for (;;) {
-            v8 = *(ptr_u *)(v6 + (v7 << 3));
+            v8 = ((struct s_1437146c0_34 *)(*(ptr_u *)(((char *)(v6)) + (v7 << 3))));
             if (v8 != NULL) {
                 v9 = (struct s_1437146c0_35 *)v8->f0x1180_64;
                 v10 = v9->f0x60_f32 - v9->f0x68_f32;
@@ -57,7 +57,7 @@ uint64_t class_1464fab50::vf4(struct s_14004dc20_0 *a2)
             }
         }
     }
-    v8 = *(ptr_u *)(v3->f0x98_64 + ((int64_t)v5 << 3));
+    v8 = ((struct s_1437146c0_34 *)(*(ptr_u *)(v3->f0x98_64 + ((int64_t)v5 << 3))));
     if (v8 == NULL) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);

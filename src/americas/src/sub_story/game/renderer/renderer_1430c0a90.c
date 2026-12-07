@@ -35,7 +35,7 @@ uint64_t sub_1430c0aa0(struct s_1430c0aa0_0 *a1, struct s_1430c0aa0_1 *a2)
     a1->f0x96c_32 = v2;
     sub_1403c60d0(&local_48, v1, 0xb5317599);
     a1->f0xb9c_8 = a1->f0xb9c_8 | 0x10;
-    v3 = (uint32_t)sub_1437b64e0(v1, 0xdb0b92d5, 153);
+    v3 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1437b64e0)(v1, 0xdb0b92d5, 153);
     v4 = v3 < 100000 ? v3 : 100000;
     a1->f0xb90_32 = (~(v4 >> 31) & v4) + *(uint32_u *)&g_14abbef40 + (uint32_t)f32_to_i64_trunc(f32_max_x86(as_f32((uint32_t)((uint128_t)a2->f0x1c_32 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff))) * (*(float_u *)(a2->f0x8_64 + 76) - a2->f0x18_f32), 0.0f) * 1000.0f);
     if (v2 > 1150044448) {

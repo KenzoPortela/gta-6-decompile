@@ -11,7 +11,7 @@ void class_1463ce2f0::vf14()
 
     v1 = this->f0x28_64;
     if (v1 != 0) {
-        sub_14062a550(*(uint64_u *)&g_149fd6650, v1);
+        sub_14062a550(((struct s_14062a550_0 *)(*(uint64_u *)&g_149fd6650)), v1);
     }
     this->f0x28_64 = 0;
     return;

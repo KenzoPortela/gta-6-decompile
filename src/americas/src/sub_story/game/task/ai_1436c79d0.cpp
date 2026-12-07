@@ -15,8 +15,8 @@ int8_t class_146498930::vf180(struct s_1436c7760_1 *a2)
     if (v1 == NULL) {
         return 1;
     }
-    v2 = sub_14286cd80((__clobbered_rcx & 0xffffffffffffff00) | *(uint8_t *)(v1 + 14), a2->f0x20_64);
-    if ((uint8_t)v2 == 0 && (*(uint8_t *)(v1 + 13) != 0 || this->f0xa60_8 != 0)) {
+    v2 = sub_14286cd80((__clobbered_rcx & 0xffffffffffffff00) | *(uint8_t *)(((char *)(v1)) + 14), ((struct s_14000b830_32 *)(a2->f0x20_64)));
+    if ((uint8_t)v2 == 0 && (*(uint8_t *)(((char *)(v1)) + 13) != 0 || this->f0xa60_8 != 0)) {
         return 0;
     }
     v1 = (void *)v2;

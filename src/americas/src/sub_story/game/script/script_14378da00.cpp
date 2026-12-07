@@ -20,13 +20,13 @@ int8_t class_14650ea20::vf5(struct s_140086830_43 *a2, uint64_t a3, uint128_t a4
     float v7, v9, v11;
     uint32_t local_2c;
 
-    v1 = (struct s_14378da00_32 *)sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8);
-    sub_1406d39d0(&local_2c);
-    v2 = sub_1406d39f0(v1->f0x9c_32, &local_2c);
+    v1 = (struct s_14378da00_32 *)sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8);
+    sub_1406d39d0(((struct s_140119bf0_0 *)(&local_2c)));
+    v2 = sub_1406d39f0(v1->f0x9c_32, ((struct s_14001b020_1 *)(&local_2c)));
     if ((uint8_t)v2 == 0) {
         return 2;
     }
-    v3 = (struct s_14378da00_33 *)sub_141968c40(a2->f0x0_64);
+    v3 = (struct s_14378da00_33 *)sub_141968c40(((void *)(a2->f0x0_64)));
     if (v3 == NULL) {
         v4 = *(uint64_u *)&g_146df5b88;
         v5 = (uint64_t)(uint32_t)v4 * 0x5cdcfaa7 + (v4 >> 32);

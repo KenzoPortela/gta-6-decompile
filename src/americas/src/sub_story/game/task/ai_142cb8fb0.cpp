@@ -7,5 +7,5 @@
 uint64_t class_146353550::vf10()
 {
     this->f0x100_64 = 0x1ffff00000000;
-    return sub_14012e600((void *)this + 264);
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_14012e600)(((struct s_14012e600_0 *)(((char *)((void *)this)) + 264)))));
 }

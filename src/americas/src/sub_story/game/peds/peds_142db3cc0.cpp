@@ -40,7 +40,7 @@ uint64_t sub_142db3cc0(struct s_142db3cc0_0 *a1, uint64_t a2)
     v1 = a1->f0x8_64 & 0xfffffffffffffff0;
     v2 = *(uint32_u *)(v1 + 156);
     v3 = (struct s_142db3cc0_32 *)sub_144e59150(v2);
-    v4 = sub_144e23bb0(v2);
+    v4 = ((uint64_t)(sub_144e23bb0(v2)));
     v5 = v3->f0x2b_8;
     if (((((v5 & 2) == 0) | v5) & 1) != 0) {
         if ((uint8_t)sub_144e725b0(v2) != 0) {
@@ -48,7 +48,7 @@ uint64_t sub_142db3cc0(struct s_142db3cc0_0 *a1, uint64_t a2)
                 if (v4 == 0) {
                     v6 = NULL;
                 } else {
-                    v6 = (struct s_142db3cc0_37 *)sub_141b93180(v4);
+                    v6 = (struct s_142db3cc0_37 *)sub_141b93180(((struct class_146377630 *)(v4)));
                     if (v6 != NULL) {
                         v7 = v6->f0x598_64;
                         if (!((v7 >> 55) & 1)) {
@@ -56,7 +56,7 @@ uint64_t sub_142db3cc0(struct s_142db3cc0_0 *a1, uint64_t a2)
                         }
                     }
                 }
-                v8 = *(ptr_u *)&g_14ab56668;
+                v8 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
                 v9 = v8->f0x20_64;
                 for (;;) {
                     if ((uint32_t)v9 == 0x1fffe) {
@@ -79,11 +79,11 @@ uint64_t sub_142db3cc0(struct s_142db3cc0_0 *a1, uint64_t a2)
                 if (v16 == NULL) {
                     __trap("bp");
                 }
-                v17 = v16 + v8->f0x8_32 * (uint32_t)v9;
+                v17 = ((char *)(v16)) + v8->f0x8_32 * (uint32_t)v9;
                 if (v8->f0x18_64 != 0) {
                     sub_14004c030(v8, v17);
                 }
-                ((struct class_1466d3810 *)((struct class_1466d3810 *)v17))->ctor(v6);
+                ((struct class_1466d3810 *)((struct class_1466d3810 *)v17))->ctor(((struct s_1400016d0_33 *)(v6)));
                 return (uint64_t)v17;
             }
         }
@@ -99,10 +99,10 @@ uint64_t sub_142db3cc0(struct s_142db3cc0_0 *a1, uint64_t a2)
         if (v20 == NULL) {
             return 0;
         }
-        if (sub_144fdec90(v20->f0x38_64) == v1) {
-            return sub_141b93070(v20);
+        if (((uint64_t)(sub_144fdec90(((struct s_14012eab0_0 *)(v20->f0x38_64))))) == v1) {
+            return ((uint64_t)(sub_141b93070(v20)));
         }
-        v21 = *(ptr_u *)&g_14ab56668;
+        v21 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
         v22 = v21->f0x20_64;
         for (;;) {
             if ((uint32_t)v22 == 0x1fffe) {
@@ -125,7 +125,7 @@ uint64_t sub_142db3cc0(struct s_142db3cc0_0 *a1, uint64_t a2)
         if (v29 == NULL) {
             __trap("bp");
         }
-        v17 = v29 + v21->f0x8_32 * (uint32_t)v22;
+        v17 = ((char *)(v29)) + v21->f0x8_32 * (uint32_t)v22;
         if (v21->f0x18_64 != 0) {
             sub_14004c030(v21, v17);
         }
@@ -135,7 +135,7 @@ uint64_t sub_142db3cc0(struct s_142db3cc0_0 *a1, uint64_t a2)
     if (v4 == 0) {
         v30 = NULL;
     } else {
-        v30 = (struct s_142db3cc0_35 *)sub_141b93180(v4);
+        v30 = (struct s_142db3cc0_35 *)sub_141b93180(((struct class_146377630 *)(v4)));
         if (v30 != NULL) {
             v31 = v30->f0x598_64;
             if (!((v31 >> 55) & 1)) {
@@ -147,7 +147,7 @@ uint64_t sub_142db3cc0(struct s_142db3cc0_0 *a1, uint64_t a2)
     if (v32 != NULL) {
         return VCALL(v32, 139)(v32, v30);
     }
-    v33 = *(ptr_u *)&g_14ab56668;
+    v33 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v34 = v33->f0x20_64;
     for (;;) {
         if ((uint32_t)v34 == 0x1fffe) {
@@ -170,10 +170,10 @@ uint64_t sub_142db3cc0(struct s_142db3cc0_0 *a1, uint64_t a2)
     if (v41 == NULL) {
         __trap("bp");
     }
-    v17 = v41 + v33->f0x8_32 * (uint32_t)v34;
+    v17 = ((char *)(v41)) + v33->f0x8_32 * (uint32_t)v34;
     if (v33->f0x18_64 != 0) {
         sub_14004c030(v33, v17);
     }
-    ((struct class_146517f10 *)((struct class_146517f10 *)v17))->ctor(v30);
+    ((struct class_146517f10 *)((struct class_146517f10 *)v17))->ctor(((struct s_1400016d0_33 *)(v30)));
     return (uint64_t)v17;
 }

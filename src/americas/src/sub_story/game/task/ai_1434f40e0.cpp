@@ -12,7 +12,7 @@ float class_146415e10::vf152()
     struct s_1434f40e0_33 *v2;
     uint128_t v3;
 
-    if ((*(uint8_t *)(sub_1401d6090(this) + 984) & 1) == 0) {
+    if ((*(uint8_t *)(((char *)(sub_1401d6090(((struct class_146413570 *)(this))))) + 984) & 1) == 0) {
         v1 = 0;
     } else {
         v2 = (struct s_1434f40e0_33 *)this->f0x10_64;
@@ -21,7 +21,7 @@ float class_146415e10::vf152()
                 return 0.0f;
             }
         }
-        sub_145418ed0(v2,   &v3);
+        ((__regs_t (*)(FD_ANYARGS))sub_145418ed0)(v2,   &v3);
         v1 = as_u32(f32_max_x86(as_f32((uint32_t)v3) + as_f32((uint32_t)v3), 1.5f));
     }
     return as_f32(v1);

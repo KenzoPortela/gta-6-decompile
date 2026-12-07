@@ -20,11 +20,11 @@ struct s_142a40ca0_1 *class_146311690::vf95(struct s_142a40ca0_1 *a2, struct s_1
     uint8_t local_108[212];
 
     sub_14230ba70(a2);
-    v1 = (struct s_142a40ca0_32 *)sub_14587b610(self->f0x16c_32, self->f0x170_64);
+    v1 = (struct s_142a40ca0_32 *)sub_14587b610(self->f0x16c_32, ((void *)(self->f0x170_64)));
     if (v1 == NULL) {
         return a2;
     }
-    sub_142a28970(v1, local_108);
+    sub_142a28970(v1, ((struct s_140001830_35 *)(local_108)));
     v2 = *(uint128_u *)local_108;
     a2->f0x10_64 = *(uint64_u *)&local_108[16];
     *(uint128_u *)a2 = v2;
@@ -46,7 +46,7 @@ struct s_142a40ca0_1 *class_146311690::vf95(struct s_142a40ca0_1 *a2, struct s_1
         return a2;
     }
     v4 = *(uint32_u *)&local_108[208];
-    v5 = (void *)self + 696;
+    v5 = ((char *)((void *)self)) + 696;
     self->f0x378_32 = v4;
     if (v4 == 0) {
         v6 = 0;

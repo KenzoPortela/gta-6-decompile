@@ -29,7 +29,7 @@ int32_t class_1464fccb0::vf4(struct s_14004dc20_0 *a2)
             return 0;
         }
     }
-    sub_14037d980(local_78);
-    sub_14037e810(local_78, v1);
+    sub_14037d980(((struct s_14037d980_0 *)(local_78)));
+    sub_14037e810(((struct s_14037d980_0 *)(local_78)), v1);
     return ((uint64_t)v1 & 0xffffffffffffff00) | ((*(uint32_u *)&local_78[12] == this->f0x14_32) & *(uint8_t *)&local_78[72]);
 }

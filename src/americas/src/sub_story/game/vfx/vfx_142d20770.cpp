@@ -15,7 +15,7 @@ void class_14636f3a0::vf53(struct s_142d1ffc0_1 *a2)
     struct s_142d20770_33 *v2;
     struct s_145302dc0_1 *v3;
 
-    v1 = (struct s_142d20770_32 *)sub_143c99890(a2->f0x30_64);
+    v1 = (struct s_142d20770_32 *)sub_143c99890(((struct s_1415059c0_0 *)(a2->f0x30_64)));
     if (v1 == NULL) {
         this->f0x10_32 = 3;
     } else {
@@ -29,7 +29,7 @@ void class_14636f3a0::vf53(struct s_142d1ffc0_1 *a2)
             if (((v3 == NULL) | ((v2->f0x10_8 & 0x20) == 0)) == 1) {
                 v3 = (struct s_145302dc0_1 *)v2->f0x8a8_64;
             }
-            sub_145302dc0((void *)this + 32, v3); return;
+            sub_145302dc0(((char *)((void *)this)) + 32, v3); return;
         }
     }
     return;

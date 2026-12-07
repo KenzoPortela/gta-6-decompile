@@ -20,7 +20,7 @@ float class_14641c130::vf21()
 
     v1 = (struct s_14353e3f0_32 *)this->f0x18_64;
     v2 = v1->f0x9c_32;
-    v3 = *(ptr_u *)(sub_144dd79f0(v2) + 4584);
+    v3 = ((struct s_140014c60_34 *)(*(ptr_u *)(sub_144dd79f0(v2) + 4584)));
     v4 = sub_1406d8a90(v2);
     v5 = this->f0x54_f32;
     v6 = cosf(v5);
@@ -46,9 +46,9 @@ float class_14641c130::vf21()
         v20 = v_fmul32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v18);
         v21 = v_shuffle32x4(v19, v19, 1, 0, 7, 7);
         v22 = (uint32_t)v_fadd32x4(v20, v21);
-        local_98 = *(uint128_t *)((void *)v1 + 112);
+        local_98 = *(uint128_t *)(((char *)((void *)v1)) + 112);
         sub_144dc3790(&local_98, &local_88);
-        v23 = v_shuffle32x4(v_fmul32x4(v_shuffle32x4(v_shuffle32x4(v22, v22, 0, 0, 0, 0), v_fsub32x4(v21, v20), 5, 1, -1, -1), v_fsub32x4(local_88, *(uint128_u *)((void *)this + 48))), 0, 0, 1, 2, 7);
+        v23 = v_shuffle32x4(v_fmul32x4(v_shuffle32x4(v_shuffle32x4(v22, v22, 0, 0, 0, 0), v_fsub32x4(v21, v20), 5, 1, -1, -1), v_fsub32x4(local_88, *(uint128_u *)(((char *)((void *)this)) + 48))), 0, 0, 1, 2, 7);
         v24 = v_fadd32x4(v_shuffle32x4(v23, v23, 0, 2, 4, 6), v_shuffle32x4(v23, v23, 1, 3, 5, 7));
         v25 = v_fadd32x4(v_shuffle32x4(v24, v24, 0, 2, 4, 6), v_shuffle32x4(v24, v24, 1, 3, 5, 7));
         v26 = as_f32((uint32_t)(v25 ^ u128(0x8000000080000000, 0x8000000080000000)));

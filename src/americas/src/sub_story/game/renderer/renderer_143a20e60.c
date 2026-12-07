@@ -102,7 +102,7 @@ int32_t sub_143a20e60(uint64_t a1, struct s_143a20e60_1 *a2)
         if (v6->f0x20_64 == 0) {
             v27 = (v18 & 0xffffffffffffff00) | v6->f0x58_8;
         } else {
-            sub_14157a6d0(v6, local_138,   &v28);
+            ((void (*)(FD_ANYARGS))sub_14157a6d0)(v6, local_138,   &v28);
             v29 = v6->f0x58_8;
             v6->f0x20_64 = 0;
             v27 = (v28 & 0xffffffffffffff00) | (v29 | 2);

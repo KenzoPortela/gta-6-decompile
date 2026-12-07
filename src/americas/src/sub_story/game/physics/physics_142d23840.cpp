@@ -36,13 +36,13 @@ void *class_1463760d0__vf3(uint64_t a1, void *a2)
 
 struct class_14659e650 *class_1463760d0__vf5(void)
 {
-    return *(ptr_u *)&g_146a14868;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146a14868));
 }
 
 struct class_14636e620 *class_14636e620::ctor(struct class_1463760d0 *a2)
 {
     ((struct class_14636d8a0 *)((struct class_14636d8a0 *)this))->ctor(a2);
-    this->vt = (void *)&g_14636e620;
+    this->vt = ((struct class_14636e620_vtbl *)((void *)&g_14636e620));
     this->f0x10_32 = 0;
     return this;
 }

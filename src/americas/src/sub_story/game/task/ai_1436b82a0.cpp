@@ -51,11 +51,11 @@ int32_t class_1464a6000::vf50(void *a2)
     if ((v4->f0x162d_8 & 0x10) == 0) {
         return 61;
     }
-    v5 = (void *)this + 48;
+    v5 = ((char *)((void *)this)) + 48;
     if ((uint32_t)sub_144dc06c0(this->f0xc58_32) < 250) {
         v6 = this->f0xc54_32;
     } else {
-        v7 = (uint32_t)sub_142ff53f0(this->f0x980_64, *(uint64_u *)a2, v5, v5, 4);
+        v7 = (uint32_t)sub_142ff53f0(((struct s_140102410_32 *)(this->f0x980_64)), ((struct s_1400016d0_33 *)(*(uint64_u *)a2)), ((struct s_1401013c0_1 *)(v5)), ((struct s_1401013c0_1 *)(v5)), 4);
         this->f0xc54_32 = v7;
         this->f0xc58_32 = *(uint32_u *)&g_14abbef40;
         v6 = v7;
@@ -69,7 +69,7 @@ int32_t class_1464a6000::vf50(void *a2)
         }
         this->f0xc50_32 = v10;
     }
-    v11 = sub_142ff6aa0(v8, *(uint64_u *)a2, v5, v5, 4, 0);
+    v11 = sub_142ff6aa0(v8, ((struct s_1400016d0_33 *)(*(uint64_u *)a2)), ((struct s_1401013c0_1 *)(v5)), ((struct s_1401013c0_1 *)(v5)), 4, 0);
     v12 = (struct s_1436b82a0_34 *)this->f0x980_64;
     if ((uint32_t)v11 != 1) {
         v13 = sub_142ff6570((uint32_t)v11, v12);
@@ -79,14 +79,14 @@ int32_t class_1464a6000::vf50(void *a2)
         }
         this->f0xc50_32 = v14;
     }
-    v15 = *(ptr_u *)&g_14ab7f650;
-    v16 = *(ptr_u *)a2;
+    v15 = ((struct s_14191feb0_41 *)(*(ptr_u *)&g_14ab7f650));
+    v16 = ((struct s_1400016d0_33 *)(*(ptr_u *)a2));
     *(uint128_u *)local_58 = 0;
-    v17 = (struct s_140739750_2 *)sub_144fa46c0(v15, v12, v16, v1, *(uint64_u *)local_58, *(uint64_u *)&local_58[8]);
-    v18 = sub_140739750(v15->f0x280_64, v15->f0x288_16, v17);
+    v17 = (struct s_140739750_2 *)sub_144fa46c0(((struct s_144fa46c0_0 *)(v15)), v12, v16, v1, *(uint64_u *)local_58, *(uint64_u *)&local_58[8]);
+    v18 = sub_140739750(((struct s_1400262f0_0 *)(v15->f0x280_64)), v15->f0x288_16, v17);
     if (v18 != 0) {
         this->f0xab1_8 = 0;
-        if ((uint8_t)sub_1440c2cc0((void *)this + 2448, *(uint64_u *)a2, v5, v5, 4, v18, (uint8_t)((*(uint32_u *)(this->f0x980_64 + 144) >> 25) & 1)) == 0) {
+        if ((uint8_t)sub_1440c2cc0(((struct s_14003d210_0 *)(((char *)((void *)this)) + 2448)), ((struct s_1400016d0_33 *)(*(uint64_u *)a2)), ((struct s_1401013c0_1 *)(v5)), ((struct s_1401013c0_1 *)(v5)), 4, v18, (uint8_t)((*(uint32_u *)(this->f0x980_64 + 144) >> 25) & 1)) == 0) {
             return 121;
         }
     }

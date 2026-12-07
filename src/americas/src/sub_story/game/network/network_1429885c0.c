@@ -21,7 +21,7 @@ void sub_1429885c0(struct s_1429885c0_0 *a1, uint64_t a2, uint32_t a3, uint32_t 
     v3 = a6;
     v4 = a7;
     a1->f0x10_32 = a4;
-    sub_142988820(a4, v1,   &v5);
+    ((__regs_t (*)(FD_ANYARGS))sub_142988820)(a4, v1,   &v5);
     a1->f0x58_8 = v4;
     sub_14501f4a0(local_68, (uint8_t)v5, (uint16_t)a2, (uint16_t)a3, v3, 0, 255, 1, 1);
     v6 = *(uint64_u *)local_68;

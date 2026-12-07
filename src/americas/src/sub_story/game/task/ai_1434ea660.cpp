@@ -6,5 +6,5 @@
 
 uint64_t class_146414080::vf149()
 {
-    return sub_14546c910(this, this->f0xd4_f32 > 0.0f ? (uint32_t)7 : 13);
+    return sub_14546c910(((struct class_1463ca1c0 *)(this)), this->f0xd4_f32 > 0.0f ? (uint32_t)7 : 13);
 }

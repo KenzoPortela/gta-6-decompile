@@ -15,11 +15,11 @@ int8_t class_1464b08e0::vf147(uint64_t a2, void *a3)
     struct s_1436b4a70_33 *v2;
     struct s_1436b4a70_34 *v3;
 
-    v1 = *(uint32_u *)(sub_144f200a0(this->f0x58_32) + 156);
+    v1 = *(uint32_u *)(((char *)(sub_144f200a0(this->f0x58_32))) + 156);
     if ((uint8_t)sub_144da28f0(v1) != 0) {
         v2 = (struct s_1436b4a70_33 *)sub_144da10f0(v1);
         if (v2 != NULL) {
-            v3 = (struct s_1436b4a70_34 *)sub_144f3ea40(v2->f0x650_64, 102);
+            v3 = (struct s_1436b4a70_34 *)sub_144f3ea40(((struct class_146628a10 *)(v2->f0x650_64)), 102);
             if (v3 != NULL) {
                 *(uint32_u *)a3 = v3->f0x228_32;
                 return 1;

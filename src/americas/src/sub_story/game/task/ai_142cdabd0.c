@@ -24,7 +24,7 @@ uint64_t class_14635db60__vf19(uint64_t a1, struct s_142cdabd0_1 *a2)
     if (v2 != NULL) {
         v2 = (struct s_142cdabd0_33 *)sub_140f371e0(*(uint32_u *)((void *)v2 + 136));
         if (v2 != NULL && *(uint32_u *)((void *)v2 + 0x2b58) == 1) {
-            return sub_142f51b80(v2);
+            return ((uint64_t (*)(FD_ANYARGS))sub_142f51b80)(v2);
         }
     }
     return   (uint64_t)v2;

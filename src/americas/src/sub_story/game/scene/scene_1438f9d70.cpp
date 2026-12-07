@@ -21,7 +21,7 @@ uint64_t class_14651c380::vf86(struct s_14001b020_1 *a2)
             v3 = a2->f0x8_32;
             *(uint64_u *)local_10 = a2->f0x0_64;
             *(uint32_u *)&local_10[8] = v3;
-            v2 = (struct s_141346b20_0 *)sub_141346b20(v2, this, local_10);
+            v2 = (struct s_141346b20_0 *)sub_141346b20(v2, ((struct class_146208640 *)(this)), ((struct s_141346b20_2 *)(local_10)));
         }
     }
     return (uint64_t)v2;

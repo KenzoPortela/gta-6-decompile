@@ -46,7 +46,7 @@ void sub_142928d40(struct s_142928d40_0 *a1)
             if (v8 != NULL) {
                 sub_1403c9020((void *)v8 + 16);
                 sub_1403c9020(v8);
-                sub_144d9c130(v8, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 32);
             }
             if (v4 == v3) {
                 v9 = v3;

@@ -16,7 +16,7 @@ int32_t sub_1431a7540(struct s_144d9e2f0_0 *a1)
     if ((uint8_t)v1 != 0) {
         v2 = (v1 & 0xffffffffffffff00) | 1;
     } else {
-        v2 = sub_1431a7590(a1, 0);
+        v2 = ((int32_t (*)(FD_ANYARGS))sub_1431a7590)(a1, 0);
     }
     return v2;
 }

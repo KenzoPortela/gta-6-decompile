@@ -31,7 +31,7 @@ int8_t class_1464ecdd0::vf1(struct s_14002dec0_36 *a2, uint64_t a3)
     uint128_t local_88;
     uint128_t local_78;
 
-    v1 = (struct s_1437291e0_32 *)sub_144e6ea00(a2, this->f0x8_32);
+    v1 = (struct s_1437291e0_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x8_32);
     if (v1 == NULL) {
         return 0;
     }
@@ -52,25 +52,25 @@ int8_t class_1464ecdd0::vf1(struct s_14002dec0_36 *a2, uint64_t a3)
     if (v5 < 1) {
         return 0;
     }
-    v6 = *(ptr_u *)&g_14abb6918;
+    v6 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
     local_b0 = a3;
     v7 = ((int64_t)v5 << 3) + ((int64_t)v5 << 4);
     v8 = 0;
     v9 = 100000000.0f;
     v10 = 0;
     do {
-        v11 = *(uint32_u *)((void *)v4 + v8 + 0x6180);
+        v11 = *(uint32_u *)(((char *)((void *)v4)) + v8 + 0x6180);
         if (v11 == 0x1ffff) goto continue_b12;
         v12 = v11 & 0x1ffff;
         v13 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v12 << 2));
         if ((~v13 & v6->f0x30_32) != 0 || (v13 & 0x7fe0000) != (v11 & 0xfffe0000)) goto continue_b12;
         v14 = (void *)v6->f0x0_64;
         if (v14 == NULL) goto continue_b12;
-        v15 = v14 + v12 * v6->f0x8_32;
+        v15 = ((char *)(v14)) + v12 * v6->f0x8_32;
         if (v15 != v1) {
-            local_98 = *(uint128_t *)((void *)v1 + 112);
+            local_98 = *(uint128_t *)(((char *)((void *)v1)) + 112);
             sub_144dc3790(&local_98, &local_78);
-            local_a8 = *(uint128_t *)(v15 + 112);
+            local_a8 = *(uint128_t *)(((char *)(v15)) + 112);
             sub_144dc3790(&local_a8, &local_88);
             v16 = v_fsub32x4(local_78, local_88);
             v17 = v_shuffle32x4(v_fmul32x4(v16, v16), 0, 0, 1, 2, 7);
@@ -83,7 +83,7 @@ int8_t class_1464ecdd0::vf1(struct s_14002dec0_36 *a2, uint64_t a3)
         v8 = v8 + 24;
     } while (v7 != v8);
     if (v10 != 0) {
-        sub_144ed0120(local_b0, this->f0xc_32, v10);
+        sub_144ed0120(((void *)(local_b0)), this->f0xc_32, ((void *)(v10)));
         return 1;
     }
     return 0;

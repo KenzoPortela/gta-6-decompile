@@ -21,7 +21,7 @@ int32_t class_14671dad0::vf2(struct s_140241ae0_1 *a2)
     uint64_t v7, v10, v11;
     uint64_t local_38;
 
-    sub_140240750(a2->f0x18_64, &local_38, this->f0x10_32, 1, 0);
+    sub_140240750(((struct class_1463cd830 *)(a2->f0x18_64)), &local_38, this->f0x10_32, 1, 0);
     v1 = (struct s_14314f6b0_32 *)local_38;
     if (v1 == NULL) {
         return 0;
@@ -46,7 +46,7 @@ int32_t class_14671dad0::vf2(struct s_140241ae0_1 *a2)
         v9 = (void *)v5->f0x378_64;
         v10 = 0;
         for (;;) {
-            v11 = sub_141a1b600(*(uint32_u *)(v6 + v10), v8, v9);
+            v11 = sub_141a1b600(*(uint32_u *)(((char *)(v6)) + v10), v8, v9);
             v12 = v11;
             if ((uint8_t)v11 != 0) {
                 return v12;

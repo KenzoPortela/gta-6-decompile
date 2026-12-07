@@ -22,9 +22,9 @@ uint64_t class_1463696a0::vf19(struct s_14004dc20_0 *a2)
     if ((uint8_t)(uint64_t)v1 != 0) {
         v1 = (struct s_142cbd300_32 *)sub_144da6540(v2);
         if (v1 != NULL) {
-            v1 = *(ptr_u *)((void *)v1 + 4248);
+            v1 = ((struct s_140001440_32 *)(*(ptr_u *)(((char *)((void *)v1)) + 4248)));
             if (v1 != NULL) {
-                *(uint8_t *)((void *)v1 + 1086) = 1;
+                *(uint8_t *)(((char *)((void *)v1)) + 1086) = 1;
             }
         }
     }

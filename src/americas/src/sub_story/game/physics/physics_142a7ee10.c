@@ -46,7 +46,7 @@ void sub_142a7ee10(uint64_t a1, void *a2)
     v1 = (struct s_140788ba0_0 *)sub_1459fea40(local_148, 1, &local_14c, 0);
     if (v1 != NULL) {
         v2 = *(ptr_u *)&local_194[4];
-        v3 = sub_1458ef270(v1, v2,   &v4,   &v5);
+        v3 = ((int32_t (*)(FD_ANYARGS))sub_1458ef270)(v1, v2,   &v4,   &v5);
         if ((uint8_t)v3 != 0) {
             v2->f0x38_8 = 1;
             v2->f0x58_16 = 0;
@@ -96,7 +96,7 @@ void sub_142a7ee10(uint64_t a1, void *a2)
                     if (v21 != v2->f0x5a_16) {
                         v23 = v21;
                     } else {
-                        sub_141fbedc0(*(uint64_u *)&local_194[44], (uint64_t)v21 + 16, v21,   &v4,   &v5);
+                        ((void (*)(FD_ANYARGS))sub_141fbedc0)(*(uint64_u *)&local_194[44], (uint64_t)v21 + 16, v21,   &v4,   &v5);
                         v2 = *(ptr_u *)&local_194[4];
                         v23 = v2->f0x58_16;
                     }
@@ -130,7 +130,7 @@ void sub_142a7ee10(uint64_t a1, void *a2)
                 v31 = 0;
             }
             if ((uint16_t)v31 == v2->f0x5a_16) {
-                sub_141fbedc0(*(uint64_u *)&local_194[44], (uint64_t)(uint16_t)v31 + 16, (uint16_t)v31,   &v4,   &v5);
+                ((void (*)(FD_ANYARGS))sub_141fbedc0)(*(uint64_u *)&local_194[44], (uint64_t)(uint16_t)v31 + 16, (uint16_t)v31,   &v4,   &v5);
                 v2 = *(ptr_u *)&local_194[4];
                 v31 = v2->f0x58_16;
             }
@@ -145,7 +145,7 @@ void sub_142a7ee10(uint64_t a1, void *a2)
         }
     L_b16:
         sub_140788ba0(v1);
-        sub_144d9c130(v1, 240);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 240);
     }
     sub_144fcb2d0(local_148, 256, "%s.%s", "platform:/data/ui/loose/map/data/map_interiors_attr", "zmt");
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -159,7 +159,7 @@ void sub_142a7ee10(uint64_t a1, void *a2)
     if (v36 != NULL) {
         sub_1458ef300(v36, *(uint64_u *)&local_194[4] + 152);
         sub_140788ba0(v36);
-        sub_144d9c130(v36, 240);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v36, 240);
     }
     return;
 }

@@ -15,7 +15,7 @@ void *class_14633c140::vf16(void *a2)
     if (v1 == 0) {
         *(uint64_u *)a2 = 0;
     } else {
-        v2 = *(ptr_u *)&g_14ab7ef10;
+        v2 = ((struct class_1463d1380 *)(*(ptr_u *)&g_14ab7ef10));
         v2->vt->vf24(v2, a2, v1);
     }
     return a2;

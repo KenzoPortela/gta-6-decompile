@@ -24,7 +24,7 @@ int8_t sub_142840930(struct s_140082c90_2 *a1, struct s_142840930_1 *a2)
     v3 = (uint32_t)sub_144dc06c0((uint32_t)v2);
     if (v3 <= *(uint32_u *)&g_14a9ae154) {
         v4 = sub_14068e100(v1 + 1232, 48);
-        v5 = sub_144dc06c0((uint32_t)v4, 48);
+        v5 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v4, 48);
         if ((uint32_t)v4 != 0) {
             if ((uint32_t)v5 < v3) {
                 return 1;

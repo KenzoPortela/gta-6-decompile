@@ -21,7 +21,7 @@ void sub_142d02d70(uint32_t a1)
         v1 = *(ptr_u *)&g_149e39e08;
         if (v1 != NULL) {
             sub_145b69270(v1);
-            sub_144d9c130(v1, 32);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 32);
         }
         *(uint64_u *)&g_149e39e08 = 0;
     }
@@ -53,7 +53,7 @@ void sub_142d02de0(struct s_142d02de0_0 *a1)
                 v8 = *(ptr_u *)(a1->f0x10_64 + ((uint64_t)v6 << 3));
                 if (v8 != NULL) {
                     sub_142cba280(v8);
-                    sub_144d9c130(v8, 24);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 24);
                     v6 = *(uint32_u *)v4;
                 }
                 v9 = (uint32_t)a1->f0x18_16 - 1;

@@ -37,7 +37,7 @@ void sub_143a26a90(uint32_t a1, uint128_t a2)
     uint128_t v1, v2;
 
     v1 = sub_143a26a60(a2);
-    sub_14184ff80(a1, ~insert128(v1, (uint32_t)-(int32_t)(as_f32((uint32_t)v1) < 1.0f), 0, 32) & v1,   &v2);
+    ((struct s_14184ffc0_0 * (*)(FD_ANYARGS))sub_14184ff80)(a1, ~insert128(v1, (uint32_t)-(int32_t)(as_f32((uint32_t)v1) < 1.0f), 0, 32) & v1,   &v2);
     sub_143a26ac0(v2); return;
 }
 
@@ -70,7 +70,7 @@ int32_t sub_143a26b30(struct s_143a26b30_0 *a1, struct s_143a26b30_1 *a2)
     uint32_t local_1c;
 
     v1 = a2->f0x8_64;
-    sub_144fc2180(0, (int8_t)a2->f0x17_8 < 0 ? (uint64_t)&a2->f0x8_64 : (v1 != 0 ? v1 : (uint64_t)&g_14678d1bb),   &v2);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, (int8_t)a2->f0x17_8 < 0 ? (uint64_t)&a2->f0x8_64 : (v1 != 0 ? v1 : (uint64_t)&g_14678d1bb),   &v2);
     sub_143a1b4f0(&local_1c, (uint32_t)v2);
     v3 = local_1c;
     a1->f0x8_32 = v3;

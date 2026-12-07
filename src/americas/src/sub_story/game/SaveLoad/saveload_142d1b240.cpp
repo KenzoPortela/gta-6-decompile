@@ -16,7 +16,7 @@ int32_t class_1463767a0::vf3(uint64_t a2, void *a3)
     struct s_142d1b240_33 *v7;
 
     v1 = *(uint64_u *)a3 + 0x2a070;
-    v2 = (uint32_t)sub_14072fa90(*(uint64_u *)v1);
+    v2 = (uint32_t)sub_14072fa90(((void *)(*(uint64_u *)v1)));
     if (v2 < 1) {
         v3 = v2;
     } else {

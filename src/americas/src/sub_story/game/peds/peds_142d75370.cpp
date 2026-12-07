@@ -22,7 +22,7 @@ int32_t class_14653f5f0::sub_142d753a0()
     if (v1 == 0) {
         return 0xffffffff;
     }
-    v2 = (void *)this + 112;
+    v2 = ((char *)((void *)this)) + 112;
     v3 = -3.4028235e38f;
     v4 = 0xffffffff;
     v5 = 0;
@@ -30,7 +30,7 @@ int32_t class_14653f5f0::sub_142d753a0()
         v6 = *(float_u *)v2;
         v7 = v6 > v3 ? (uint32_t)v5 : v4;
         v5 = v5 + 1;
-        v2 = v2 + 96;
+        v2 = ((char *)(v2)) + 96;
         v3 = f32_max_x86(v6, v3);
         v4 = v7;
     } while (v1 != v5);

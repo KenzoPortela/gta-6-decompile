@@ -124,7 +124,7 @@ void sub_143804850(struct s_143804850_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
                             v41 = *(ptr_u *)v29;
                             if (v41 != NULL) {
                                 sub_14131d9d0(v41);
-                                sub_144d9c130(v41, 8);
+                                ((void (*)(FD_ANYARGS))sub_144d9c130)(v41, 8);
                             }
                             *(uint64_u *)v29 = 0;
                             v42 = v25 + 24;

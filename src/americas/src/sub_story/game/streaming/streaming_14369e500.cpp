@@ -29,7 +29,7 @@ int32_t class_1464e8e50::vf48(void *a2, int32_t a3)
         if (a3 != 407) {
             return 1;
         }
-        v2 = *(ptr_u *)(sub_145073c10() + 568);
+        v2 = *(ptr_u *)(((char *)(sub_145073c10())) + 568);
         if (v2 == NULL) {
             return 407;
         }

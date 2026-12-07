@@ -17,5 +17,5 @@ struct s_1401afbd0_36 *class_1463096e0::vf5()
         return v1;
     }
     ((struct class_14619ce68 *)(*(uint64_u *)&g_149e25800))->sub_1406ac820(v1);
-    return VCALL(v1, 0)(v1, 1);
+    return ((struct s_1401afbd0_36 *)(VCALL(v1, 0)(v1, 1)));
 }

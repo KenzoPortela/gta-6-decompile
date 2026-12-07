@@ -72,6 +72,6 @@ void sub_1432e81a0(uint32_t a1)
     }
     v24 = *(ptr_u *)v1;
     VCALL(v24, 5)(v24, v4);
-    sub_144d9c130(v1, 16);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 16);
     sub_144d9dab0(&g_14a4a0368); return;
 }

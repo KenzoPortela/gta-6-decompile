@@ -193,7 +193,7 @@ void sub_142d5d510(void *a1, struct s_142d5d510_1 *a2, struct s_142d5d510_2 *a3,
                                 if (v26 != NULL) {
                                     sub_1453aaed0(local_108, a3->f0x9c_32);
                                     v27 = sub_1453aaea0(v26->f0x4a8_64, v26->f0x4b0_16, 2, *(uint8_t *)local_108);
-                                    sub_1453aaed0(local_108, *(uint32_u *)(local_140 + 156), 2);
+                                    ((void (*)(FD_ANYARGS))sub_1453aaed0)(local_108, *(uint32_u *)(local_140 + 156), 2);
                                     v28 = (uint32_t)sub_1453aaea0(v26->f0x4a8_64, v26->f0x4b0_16, 96, *(uint8_t *)local_108);
                                     a3 = (struct s_142d5d510_2 *)local_140;
                                     v29 = sub_144dc06c0(v28 > (uint32_t)v27 ? v28 : (uint32_t)v27);

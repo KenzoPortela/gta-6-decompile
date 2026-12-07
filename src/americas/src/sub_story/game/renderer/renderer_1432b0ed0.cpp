@@ -8,5 +8,5 @@
 
 uint64_t class_1463de430::vf22(struct s_140096f50_141 *a2)
 {
-    return ((struct class_1463dd810 *)((struct class_1463dd810 *)this))->vf22(a2);
+    return ((uint64_t)(((struct class_1463dd810 *)((struct class_1463dd810 *)this))->vf22(a2)));
 }

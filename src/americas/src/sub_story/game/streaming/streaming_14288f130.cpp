@@ -13,7 +13,7 @@ int32_t class_1462fbaa0::vf2()
         v2 = 0;
         v3 = 0;
         do {
-            sub_1424ef760(this->f0x10_64 + v2);
+            sub_1424ef760(((struct s_1424ef7b0_0 *)(this->f0x10_64 + v2)));
             v1 = this->f0xc_32;
             v3 = v3 + 1;
             v2 = v2 + 32;

@@ -7,7 +7,7 @@ uint64_t class_1461cbe70::vf5(uint32_t a2)
 {
     void *v1;
 
-    v1 = (void *)sub_142a85120(this->f0x8_64);
+    v1 = (void *)sub_142a85120(((void *)(this->f0x8_64)));
     if (v1 == NULL) {
         return 0;
     }

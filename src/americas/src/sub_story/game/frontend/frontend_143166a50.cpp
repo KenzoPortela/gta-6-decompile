@@ -17,7 +17,7 @@ int8_t sub_143166a50(void)
     uint64_t v3, v4;
 
     sub_144fab4b0(0x100000);
-    sub_144c9ed30(0);
+    ((void (*)(FD_ANYARGS))sub_144c9ed30)(0);
     *(uint32_u *)&g_14ab44374 = 0;
     ((struct class_146709eb0 *)(*(uint64_u *)&g_14ab83dc0))->sub_14214a090();
     ((struct class_146709eb0 *)(*(uint64_u *)&g_14ab83dd0))->sub_14214a090();
@@ -27,7 +27,7 @@ int8_t sub_143166a50(void)
         v3 = (uint64_t)v2 << 3;
         v4 = 0;
         do {
-            sub_14488c600(*(uint64_u *)(v1 + v4));
+            sub_14488c600(((struct class_146687600 *)(*(uint64_u *)(((char *)(v1)) + v4))));
             v4 = v4 + 8;
         } while (v3 != v4);
     }

@@ -50,10 +50,10 @@ int8_t class_1464ffa10::vf4(struct s_14004dc20_0 *a2)
     v9 = (uint64_t)((uint32_t)v6 << 7) * 3;
     v10 = 0;
     do {
-        v11 = (void *)v5 + v10;
-        if ((*(uint8_t *)(v11 + 242) & 4) == 0) goto continue_14370a1cf;
+        v11 = ((char *)((void *)v5)) + v10;
+        if ((*(uint8_t *)(((char *)(v11)) + 242) & 4) == 0) goto continue_14370a1cf;
         v12 = v8 > -1;
-        v13 = (struct s_14370a120_35 *)sub_1414f5560(*(uint64_u *)(v11 + 352));
+        v13 = (struct s_14370a120_35 *)sub_1414f5560(((void *)(*(uint64_u *)(((char *)(v11)) + 352))));
         v14 = v13->f0x4_32;
         v15 = v14 > v8;
         if (v14 >= v7 && (v12 & v15) == 0) {

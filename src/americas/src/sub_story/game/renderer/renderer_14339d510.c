@@ -33,7 +33,7 @@ void sub_14339d510(struct s_14339d510_0 *a1, void *a2, void *a3, void *a4)
     uint8_t local_98[64];
 
     local_c8 = *(uint128_t *)a2;
-    sub_144e75ec0(&local_c8, 0,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_c8, 0,   &v1);
     if (as_f32((uint32_t)v1) > 22500.0f) {
         return;
     }

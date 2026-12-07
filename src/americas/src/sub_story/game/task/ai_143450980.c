@@ -101,10 +101,10 @@ struct s_14296fa50_0 *sub_143450a60(struct s_143450a60_0 *a1, uint128_t a2)
         if (v5 != 0) {
             v6 = (void *)(v5 + 8144);
             sub_140a00d80(v6, 0);
-            sub_140a00ca0(v6, 0);
-            sub_140bd3520(v6, 0);
-            sub_140437dc0(v6, 0);
-            sub_140fc8c50(v6, 0);
+            ((void (*)(FD_ANYARGS))sub_140a00ca0)(v6, 0);
+            ((void (*)(FD_ANYARGS))sub_140bd3520)(v6, 0);
+            ((void (*)(FD_ANYARGS))sub_140437dc0)(v6, 0);
+            ((void (*)(FD_ANYARGS))sub_140fc8c50)(v6, 0);
         }
     }
     v7 = (struct s_14296fa50_0 *)sub_14100fa50(a1->f0x9c_32);

@@ -19,7 +19,7 @@ uint64_t class_1463f5370::vf2(struct s_140040120_33 *a2, struct s_1400262f0_0 *a
         return v1;
     }
     v2 = (void *)this->f0x8_64;
-    v3 = v2 + (uint64_t)v1 * 24;
+    v3 = ((char *)(v2)) + (uint64_t)v1 * 24;
     do {
         v4 = *(uint32_u *)v2;
         v5 = a2->f0x8_16;
@@ -28,7 +28,7 @@ uint64_t class_1463f5370::vf2(struct s_140040120_33 *a2, struct s_1400262f0_0 *a
             v7 = (uint32_t)v5 << 2;
             v8 = 0;
             do {
-                if (*(uint32_u *)(v6 + v8) == v4) {
+                if (*(uint32_u *)(((char *)(v6)) + v8) == v4) {
                     v9 = v4;
                     goto continue_b14;
                 }
@@ -70,7 +70,7 @@ uint64_t class_1463f5370::vf2(struct s_140040120_33 *a2, struct s_1400262f0_0 *a
             r10 = __clobbered_r10;
         }
     continue_b14:
-        v2 = v2 + 24;
+        v2 = ((char *)(v2)) + 24;
     } while (v2 != v3);
     return v9;
 }

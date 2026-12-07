@@ -12,8 +12,8 @@ struct class_1463aa910 *class_1463aa910::vf4()
 
     v1 = (struct class_1463aa910 *)sub_144f97130(24);
     if (v1 != NULL) {
-        ((struct class_14639b610 *)((struct class_14639b610 *)v1))->ctor_2(this->f0x8_64);
-        v1->vt = (void *)&g_1463aa910;
+        ((struct class_14639b610 *)((struct class_14639b610 *)v1))->ctor_2(((void *)(this->f0x8_64)));
+        v1->vt = ((struct class_1463aa910_vtbl *)((void *)&g_1463aa910));
         v1->f0x10_32 = this->f0x10_32;
     }
     return v1;

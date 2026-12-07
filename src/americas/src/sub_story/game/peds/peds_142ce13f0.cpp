@@ -13,12 +13,12 @@ uint64_t class_14635c0f0::vf19(struct s_14004dc20_0 *a2)
     uint64_t v1, v3;
     struct s_142ce13f0_32 *v2;
 
-    v1 = sub_144e6ea00(a2, this->f0x8_32);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x8_32)));
     v2 = (struct s_142ce13f0_32 *)sub_144e6ea00(a2, this->f0xc_32);
     if (v2 != NULL) {
         v3 = sub_144e238f0(v2->f0x9c_32);
         if ((uint8_t)v3 != 0) {
-            return sub_143011790(v2, v1);
+            return sub_143011790(v2, ((void *)(v1)));
         }
         v2 = (struct s_142ce13f0_32 *)v3;
     }

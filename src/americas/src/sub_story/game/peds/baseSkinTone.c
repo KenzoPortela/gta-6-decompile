@@ -40,7 +40,7 @@ void sub_143998b20(struct s_143998b20_0 *a1, void *a2)
             *(uint32_u *)a2 = 0;
             return;
         }
-        sub_144fc2180(0, "baseSkinTone",   &v7);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "baseSkinTone",   &v7);
         sub_1407c6fb0(v6->f0x24_16, &local_30, (uint32_t)v7);
         v8 = local_30;
         if (v8 > -613551991) {

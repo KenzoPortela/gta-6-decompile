@@ -6,5 +6,5 @@
 
 void class_1464caef0::vf63()
 {
-    sub_141b3a810((void *)this + 2748); return;
+    sub_141b3a810(((char *)((void *)this)) + 2748); return;
 }

@@ -66,7 +66,7 @@ void sub_1433952c0(struct s_1433952c0_0 *a1, struct s_1433952c0_1 *a2, uint32_t 
     v4 = (void *)v1 + 112;
     local_1a8 = *(uint128_t *)v4;
     sub_144dc3790(&local_1a8, local_158);
-    sub_144e75ec0(local_158, 0,   &v5);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_158, 0,   &v5);
     v6 = v3->f0x4_f32;
     if (as_f32((uint32_t)v5) > v6 * v6) {
         return;
@@ -162,7 +162,7 @@ void sub_1433952c0(struct s_1433952c0_0 *a1, struct s_1433952c0_1 *a2, uint32_t 
             v55 = *(float_u *)&local_198[48];
             *(uint32_u *)&local_238[132] = v48;
             *(uint8_t *)&local_238[136] = 0.0f > v55;
-            sub_143395870(local_238, 0, __noarg);
+            ((void (*)(FD_ANYARGS))sub_143395870)(local_238, 0, __noarg);
         }
     continue_b8:
         v13 = v13 + 1;

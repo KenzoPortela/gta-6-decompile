@@ -22,7 +22,7 @@ int8_t class_1465eeae0::vf4(struct s_14004dc20_0 *a2)
             v3 = 0;
             return (uint8_t)(uint64_t)v2 & v3;
         }
-        v2 = (struct s_143740bd0_33 *)sub_140d6b8e0(v2);
+        v2 = (struct s_143740bd0_33 *)sub_140d6b8e0(((struct s_140117d30_32 *)(v2)));
         if (v2 == NULL) {
             v3 = 0;
             return (uint8_t)(uint64_t)v2 & v3;

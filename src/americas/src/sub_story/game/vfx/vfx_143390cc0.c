@@ -35,7 +35,7 @@ uint64_t sub_143390cc0(struct s_143390cc0_0 *a1)
     *(uint128_t *)local_128 = 0;
     *(uint32_u *)&local_128[16] = 0;
     *(uint64_u *)&local_128[20] = 0xffffffff;
-    sub_141c58180(local_108,   &v2);
+    ((uint64_t (*)(FD_ANYARGS))sub_141c58180)(local_108,   &v2);
     *(uint32_u *)&local_108[24] = 0xfffcffff;
     *(uint32_u *)&local_108[32] = 0;
     *(uint128_u *)&local_108[36] = v_eq32x4(v2, v2);

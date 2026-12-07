@@ -76,7 +76,7 @@ int32_t sub_142e62230(void)
     *(ptr_u *)&g_147c820d8 = (void *)&g_147c820c0;
     *(uint64_u *)&g_147c820c8 = v1;
     *(ptr_u *)&g_147c820e8 = (void *)&g_147c820d0;
-    sub_145ecd350(&g_14a4bc010);
+    sub_145ecd350(((struct s_142e66100_0 *)(&g_14a4bc010)));
     atexit(sub_142e63320);
     v2 = *(uint64_u *)&g_14abce390;
     *(uint64_u *)&g_147c820f8 = 0;

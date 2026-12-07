@@ -27,7 +27,7 @@ struct class_146524520 *class_146375030__vf11(uint64_t a1, struct s_142d322a0_1 
     } else {
         v2 = (struct s_1450caf90_0 *)v1->f0x8a8_64;
     }
-    v3 = *(ptr_u *)&g_14ab56668;
+    v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v4 = v3->f0x20_64;
     for (;;) {
         if ((uint32_t)v4 == 0x1fffe) break;
@@ -41,7 +41,7 @@ struct class_146524520 *class_146375030__vf11(uint64_t a1, struct s_142d322a0_1 
             *(uint32_u *)v10 = *(uint32_u *)v10 | v3->f0x30_32;
             v11 = (void *)v3->f0x0_64;
             if (v11 == NULL) break;
-            v12 = v11 + v3->f0x8_32 * (uint32_t)v4;
+            v12 = ((struct class_146524520 *)(((char *)(v11)) + v3->f0x8_32 * (uint32_t)v4));
             if (v3->f0x18_64 != 0) {
                 sub_14004c030(v3, v12);
             }

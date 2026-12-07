@@ -14,23 +14,23 @@ int8_t class_1465266e0::vf3(uint32_t a2, uint64_t a3)
     uint64_t local_20;
 
     if (this->f0x28_32 == a2) {
-        v1 = (void *)this + 32;
+        v1 = ((struct s_14025b660_32 *)(((char *)((void *)this)) + 32));
         v2 = a3;
     } else if (this->f0x138_32 == a2) {
-        v1 = (void *)this + 304;
+        v1 = ((struct s_14025b660_32 *)(((char *)((void *)this)) + 304));
         v2 = a3;
     } else if (this->f0x248_32 == a2) {
-        v1 = (void *)this + 576;
+        v1 = ((struct s_14025b660_32 *)(((char *)((void *)this)) + 576));
         v2 = a3;
     } else {
         if (this->f0x358_32 != a2) {
             return 0;
         }
-        v1 = (void *)this + 848;
+        v1 = ((struct s_14025b660_32 *)(((char *)((void *)this)) + 848));
         v2 = a3;
     }
     sub_14516b880(&local_20);
-    sub_14025b880(*(uint64_u *)local_20, v1,   &v3);
+    ((void (*)(FD_ANYARGS))sub_14025b880)(*(uint64_u *)local_20, v1,   &v3);
     v4 = 1;
     v5 = atomic_cas8((uint64_t)&v1->f0xcd_8, 2, 4);
     v6 = v5 == 2;

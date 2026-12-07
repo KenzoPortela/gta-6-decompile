@@ -54,7 +54,7 @@ void sub_142f55dc0(struct s_142f55dc0_0 *a1)
     if (v9 != 0) {
         v10 = (struct s_140876f40_0 *)sub_145451dc0(v9);
         if (v8->f0x32c_32 != 0) {
-            sub_140876f40(v10, (void *)v8 + 812, 0, 0);
+            ((uint64_t (*)(FD_ANYARGS))sub_140876f40)(v10, (void *)v8 + 812, 0, 0);
             v8->f0x32c_32 = 0;
         }
         sub_14109b1c0(v10, a1->f0x4_32, (void *)v8 + 812, 0, 5);

@@ -602,7 +602,7 @@ int8_t sub_142e3d750(struct s_142e3d750_0 *a1, void *a2, void *a3, struct s_142e
                     v126 = *(uint32_u *)(v125 + 224);
                     *(uint32_u *)v49 = v126;
                     if (v126 >= 1) {
-                        memcpy(v49 + 16, v125 + 240, (int64_t)v126 << 4,   &v124);
+                        ((uint64_t (*)(FD_ANYARGS))memcpy)(v49 + 16, v125 + 240, (int64_t)v126 << 4,   &v124);
                     }
                     v53 = 1;
                     if (v94) {
@@ -625,7 +625,7 @@ int8_t sub_142e3d750(struct s_142e3d750_0 *a1, void *a2, void *a3, struct s_142e
                         v138 = *(uint32_u *)(v137 + 224);
                         *(uint32_u *)v49 = v138;
                         if (v138 >= 1) {
-                            memcpy(v49 + 16, v137 + 240, (int64_t)v138 << 4,   &v54);
+                            ((uint64_t (*)(FD_ANYARGS))memcpy)(v49 + 16, v137 + 240, (int64_t)v138 << 4,   &v54);
                         }
                         if (v94) {
                             return 1;

@@ -13,7 +13,7 @@ void *class_1463ce590::vf17(void *a2)
     if (v1->f0x30_8 != 1) {
         ((struct class_1463cdf90 *)((struct class_1463cdf90 *)this))->vf17(a2);
     } else {
-        *(uint128_t *)a2 = *(uint128_t *)((void *)v1 + 16);
+        *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)v1)) + 16);
     }
     return a2;
 }

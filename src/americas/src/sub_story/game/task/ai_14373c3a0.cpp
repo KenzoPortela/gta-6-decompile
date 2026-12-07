@@ -16,12 +16,12 @@ int32_t class_146357760::vf4(struct s_14004dc20_0 *a2)
     if (sub_144f01370(a2, 0, 1) == 0) {
         v1 = 0;
     } else {
-        v2 = *(uint32_u *)(sub_144e6ea00(a2, 0) + 156);
+        v2 = *(uint32_u *)(((char *)(sub_144e6ea00(a2, 0))) + 156);
         v3 = sub_144f3aef0(v2);
         if (v3 == 0) {
             v1 = 0;
         } else {
-            v4 = sub_14068e110(v3 + 1232, 3);
+            v4 = sub_14068e110(((void *)(v3 + 1232)), 3);
             v5 = this->f0x10_32;
             v1 = ((uint32_t)v4 == v5) | (((int32_t)v4 > 0) & (v5 == -1));
         }

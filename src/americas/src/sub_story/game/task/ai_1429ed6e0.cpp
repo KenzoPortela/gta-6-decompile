@@ -14,7 +14,7 @@ struct class_14630a370 *class_14630a370::deleting_dtor(uint32_t a2)
 {
     this->sub_1429ed710();
     if (a2 != 0) {
-        sub_144d9c130(this, 0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 0);
     }
     return this;
 }
@@ -61,67 +61,67 @@ void class_14630a370::sub_1429ed710()
         v7 = (uint64_t)v6 * 272;
         v8 = 0;
         do {
-            v9 = v5 + v8;
+            v9 = ((char *)(v5)) + v8;
             if (!sub_overflow_s8(0, *(uint8_t *)v9)) {
                 *(uint8_t *)v9 = 128;
             }
-            v10 = v9 + 1;
+            v10 = ((char *)(v9)) + 1;
             if (!sub_overflow_s8(0, *(uint8_t *)v10)) {
                 *(uint8_t *)v10 = 128;
             }
-            v11 = v9 + 2;
+            v11 = ((char *)(v9)) + 2;
             if (!sub_overflow_s8(0, *(uint8_t *)v11)) {
                 *(uint8_t *)v11 = 128;
             }
-            v12 = v9 + 3;
+            v12 = ((char *)(v9)) + 3;
             if (!sub_overflow_s8(0, *(uint8_t *)v12)) {
                 *(uint8_t *)v12 = 128;
             }
-            v13 = v9 + 4;
+            v13 = ((char *)(v9)) + 4;
             if (!sub_overflow_s8(0, *(uint8_t *)v13)) {
                 *(uint8_t *)v13 = 128;
             }
-            v14 = v9 + 5;
+            v14 = ((char *)(v9)) + 5;
             if (!sub_overflow_s8(0, *(uint8_t *)v14)) {
                 *(uint8_t *)v14 = 128;
             }
-            v15 = v9 + 6;
+            v15 = ((char *)(v9)) + 6;
             if (!sub_overflow_s8(0, *(uint8_t *)v15)) {
                 *(uint8_t *)v15 = 128;
             }
-            v16 = v9 + 7;
+            v16 = ((char *)(v9)) + 7;
             if (!sub_overflow_s8(0, *(uint8_t *)v16)) {
                 *(uint8_t *)v16 = 128;
             }
-            v17 = v9 + 8;
+            v17 = ((char *)(v9)) + 8;
             if (!sub_overflow_s8(0, *(uint8_t *)v17)) {
                 *(uint8_t *)v17 = 128;
             }
-            v18 = v9 + 9;
+            v18 = ((char *)(v9)) + 9;
             if (!sub_overflow_s8(0, *(uint8_t *)v18)) {
                 *(uint8_t *)v18 = 128;
             }
-            v19 = v9 + 10;
+            v19 = ((char *)(v9)) + 10;
             if (!sub_overflow_s8(0, *(uint8_t *)v19)) {
                 *(uint8_t *)v19 = 128;
             }
-            v20 = v9 + 11;
+            v20 = ((char *)(v9)) + 11;
             if (!sub_overflow_s8(0, *(uint8_t *)v20)) {
                 *(uint8_t *)v20 = 128;
             }
-            v21 = v9 + 12;
+            v21 = ((char *)(v9)) + 12;
             if (!sub_overflow_s8(0, *(uint8_t *)v21)) {
                 *(uint8_t *)v21 = 128;
             }
-            v22 = v9 + 13;
+            v22 = ((char *)(v9)) + 13;
             if (!sub_overflow_s8(0, *(uint8_t *)v22)) {
                 *(uint8_t *)v22 = 128;
             }
-            v23 = v9 + 14;
+            v23 = ((char *)(v9)) + 14;
             if (!sub_overflow_s8(0, *(uint8_t *)v23)) {
                 *(uint8_t *)v23 = 128;
             }
-            v24 = v9 + 15;
+            v24 = ((char *)(v9)) + 15;
             if (!sub_overflow_s8(0, *(uint8_t *)v24)) {
                 *(uint8_t *)v24 = 128;
             }
@@ -131,12 +131,12 @@ void class_14630a370::sub_1429ed710()
     }
     this->f0x674_32 = 0;
     if (v5 != NULL) {
-        sub_144d9c130(v5);
+        sub_144d9c130(((uint64_t)(v5)));
     }
     this->f0x670_32 = 0;
     this->f0x678_64 = 0;
-    sub_141f652b0(this->f0x658_64, this->f0x662_16);
-    sub_14257f700((void *)this + 1168);
+    sub_141f652b0(((void *)(this->f0x658_64)), this->f0x662_16);
+    sub_14257f700(((struct s_1401424c0_35 *)(((char *)((void *)this)) + 1168)));
     this->f0x484_32 = 0;
     v25 = this->f0x488_64;
     if (v25 != 0) {
@@ -151,10 +151,10 @@ void sub_1429ed960(void)
 {
     struct s_1429ed710_0 *v1;
 
-    v1 = *(ptr_u *)&g_147bc4ff0;
+    v1 = ((struct class_14630a370 *)(*(ptr_u *)&g_147bc4ff0));
     if (v1 != NULL) {
         ((struct class_14630a370 *)(v1))->sub_1429ed710();
-        sub_144d9c130(v1, 0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 0);
     }
     *(uint64_u *)&g_147bc4ff0 = 0;
     return;

@@ -26,8 +26,8 @@ int32_t class_1463481c0::vf2(struct s_142c22fb0_1 *a2, void *a3, void *a4)
     if (v2 != 0) {
         v3 = (struct s_142c23090_0 *)a2->f0x0_64;
         if (v3 != NULL) {
-            v4 = *(ptr_u *)&g_149dc62c0;
-            v5 = (struct s_142c23090_1 *)sub_1400ff260(v4->f0xf8_64, v4->f0x100_16, v2);
+            v4 = ((struct s_142c22fb0_33 *)(*(ptr_u *)&g_149dc62c0));
+            v5 = (struct s_142c23090_1 *)sub_1400ff260(((struct s_1400262f0_0 *)(v4->f0xf8_64)), v4->f0x100_16, v2);
             if (v5 != NULL) {
                 sub_142c23090(v3, v5, a2->f0x2c_32);
             }

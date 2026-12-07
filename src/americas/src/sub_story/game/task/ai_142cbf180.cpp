@@ -37,8 +37,8 @@ void class_146368960::vf19(struct s_14004dc20_0 *a2)
                 v9 = (uint64_t)(uint32_t)v4 * 0x5cdcfaa7 + (v4 >> 32);
                 *(uint64_u *)&g_146df5b88 = v9;
                 v10 = v8 + f32_to_i32_trunc((float)v7 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v9 & 0x7fff));
-                sub_1453aaed0(&local_19, v2->f0x9c_32, (uint8_t)v9);
-                sub_140733e00(v6, 50, local_19, v10);
+                ((void (*)(FD_ANYARGS))sub_1453aaed0)(&local_19, v2->f0x9c_32, (uint8_t)v9);
+                sub_140733e00(((struct s_140733e00_0 *)(v6)), 50, local_19, v10);
             }
         }
     }

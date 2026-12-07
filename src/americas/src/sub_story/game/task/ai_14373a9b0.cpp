@@ -10,7 +10,7 @@ int32_t class_146355720::vf4(struct s_14004dc20_0 *a2)
 {
     uint64_t v1;
 
-    v1 = sub_144f01370(a2, 0, 1);
+    v1 = ((uint64_t)(sub_144f01370(a2, 0, 1)));
     if (v1 == 0) {
         return 0;
     }

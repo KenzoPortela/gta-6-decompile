@@ -28,7 +28,7 @@ uint64_t sub_1430a4720(struct s_1430a4720_0 *a1, struct s_1430a4720_1 *a2)
     if (v3 == 0) {
         return (uint64_t)v2;
     }
-    sub_1431aabd0(v1,   &v4);
+    ((void (*)(FD_ANYARGS))sub_1431aabd0)(v1,   &v4);
     v2 = (struct s_1430a4720_32 *)a1->f0x10_64;
     if (v2 == NULL) {
         return (uint64_t)v2;

@@ -15,7 +15,7 @@ int8_t class_1463b5c60::vf58()
 
     v1 = (struct s_141ff7b50_0 *)this->f0x2a70_64;
     if (v1 != NULL) {
-        sub_142faf860(this->f0x80_64,   &v2);
+        ((void (*)(FD_ANYARGS))sub_142faf860)(this->f0x80_64,   &v2);
         sub_141ff7b50(v1, v2);
     }
     ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf58();

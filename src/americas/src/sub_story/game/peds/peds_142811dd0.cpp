@@ -53,7 +53,7 @@ uint64_t class_1462f8ca0::vf11()
     if (v6 == NULL) {
         v7 = NULL;
     } else {
-        v7 = (struct s_142811dd0_36 *)sub_144e737f0(v6->f0x70_64, v6->f0x78_64, 9);
+        v7 = (struct s_142811dd0_36 *)sub_144e737f0(((struct s_14004a9e0_33 *)(v6->f0x70_64)), ((struct s_14004a9e0_33 *)(v6->f0x78_64)), 9);
         v6 = (struct s_142811dd0_35 *)v7;
     }
     if (v4 == NULL) {
@@ -114,7 +114,7 @@ uint64_t class_1462f8ca0::vf11()
     v14 = (uint64_t)local_34;
     v15 = (void *)v7->f0x0_64;
 L_b24:
-    ((fn_t)*(uint64_u *)(v15 + 264))(v7, v14);
+    ((fn_t)*(uint64_u *)(((char *)(v15)) + 264))(v7, v14);
     v1 = sub_142910600(*(uint32_u *)v14, 8);
     return v1;
 }

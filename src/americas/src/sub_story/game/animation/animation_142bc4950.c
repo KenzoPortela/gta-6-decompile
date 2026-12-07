@@ -23,7 +23,7 @@ uint64_t sub_142bc4950(void *a1, uint32_t a2)
         if (v6 == 0x3fffff) break;
         v7 = *(uint32_u *)&g_147bdf048;
         v8 = ((*(uint32_u *)&g_147bdf04c & 0x3f) << 22) | v6;
-        return sub_144d9edb0(v7, a1, v8);
+        return ((uint64_t (*)(FD_ANYARGS))sub_144d9edb0)(v7, a1, v8);
     continue_142bc4983:
         v9 = *(uint32_u *)(v4 + 8);
         v3 = v9;
@@ -55,7 +55,7 @@ uint64_t sub_142bc4950(void *a1, uint32_t a2)
         if (v17 != 0x3fffff) {
             v7 = *(uint32_u *)&g_147bdf120;
             v8 = ((*(uint32_u *)&g_147bdf124 & 0x3f) << 22) | v17;
-            return sub_144d9edb0(v7, a1, v8);
+            return ((uint64_t (*)(FD_ANYARGS))sub_144d9edb0)(v7, a1, v8);
         }
         v11 = (void *)(uint64_t)v17;
     }

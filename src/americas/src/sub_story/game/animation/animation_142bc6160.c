@@ -130,7 +130,7 @@ void sub_142bc6410(void)
                         sub_144d9c130(v8);
                     }
                 }
-                sub_144d9c130(v7, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 16);
             }
             if ((uint32_t)v3 == v1) {
                 v6 = v1;
@@ -912,7 +912,7 @@ void sub_142bc73e0(void *a1)
             sub_144d9c130(v37);
         }
     }
-    sub_144d9c130(v12, 16);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v12, 16);
     v38 = *(uint32_u *)&g_147bdf410;
     if (v38 == 0) {
         return;

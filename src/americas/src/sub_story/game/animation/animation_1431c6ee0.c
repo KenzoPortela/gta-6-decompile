@@ -31,7 +31,7 @@ void sub_1431c6ee0(struct s_1431c6ee0_0 *a1)
             v5 = *(ptr_u *)(v2 + ((uint64_t)(uint32_t)v3 << 4) + 8);
             if (v5 != NULL) {
                 sub_1431c6fb0(v5);
-                sub_144d9c130(v5, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 16);
             }
             for (;;) {
                 v6 = (uint32_t)v3 + 1;

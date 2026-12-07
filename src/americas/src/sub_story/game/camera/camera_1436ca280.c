@@ -20,5 +20,5 @@ void class_146491ea0__vf63(void)
     *(uint8_t *)&local_4[2] = v1;
     *(uint8_t *)&local_4[3] = 0;
     sub_1441cc940(&g_14ab77b90, local_4);
-    sub_1422341d0(); return;
+    ((void (*)(FD_ANYARGS))sub_1422341d0)(); return;
 }

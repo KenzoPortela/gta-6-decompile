@@ -48,7 +48,7 @@ void sub_1433a30c0(uint8_t a1)
     }
     v3 = *(uint8_t *)(g_149e6efd0 + v2);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(208);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(208);
     }
     v4 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776;
     v5 = *(ptr_u *)v4;

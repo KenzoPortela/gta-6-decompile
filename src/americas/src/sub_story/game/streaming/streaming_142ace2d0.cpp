@@ -33,7 +33,7 @@ int8_t class_14632eae0::vf6(void *a2)
         if (v3 != NULL && (v3->f0x8_8 & 2) != 0) {
             return 0;
         }
-        v4 = *(ptr_u *)a2;
+        v4 = ((struct s_140001440_32 *)(*(ptr_u *)a2));
         if (v4 == NULL) {
             return 0;
         }
@@ -49,7 +49,7 @@ int8_t class_14632eae0::vf6(void *a2)
         v8 = (void *)v6->f0x8_64;
         v9 = v6->f0x4_32;
         v10 = (uint64_t)v9 << 2;
-        v11 = v8 + v10;
+        v11 = ((char *)(v8)) + v10;
         if (v9 == 0) {
             v12 = v8 == v11;
             return !v12;
@@ -59,7 +59,7 @@ int8_t class_14632eae0::vf6(void *a2)
                 v12 = v8 == v11;
                 return !v12;
             }
-            v8 = v8 + 4;
+            v8 = ((char *)(v8)) + 4;
             v10 = v10 - 4;
         } while (v10 != 0);
         v8 = v11;
@@ -84,12 +84,12 @@ int16_t sub_142ace380(uint32_t a1)
     if (v1 == 0) {
         return v2;
     }
-    v3 = *(ptr_u *)&g_147bd5a28;
+    v3 = ((struct s_140037f30_1 *)(*(ptr_u *)&g_147bd5a28));
     v4 = v1;
     v5 = v3;
     do {
         v6 = v4 >> 1;
-        v7 = (void *)v5 + (v6 << 3);
+        v7 = ((char *)((void *)v5)) + (v6 << 3);
         v8 = *(uint32_u *)v7;
         v4 = v8 >= a1 ? v6 : ~v6 + v4;
         v5 = (struct s_142ace380_32 *)(v8 < a1 ? (uint64_t)v7 + 8 : (uint64_t)v5);

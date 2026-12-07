@@ -28,7 +28,7 @@ void sub_142b01020(struct s_142b01020_0 *a1, uint16_t a2, void *a3, uint64_t a4)
             v1 = v1 - 24;
         } while (v1 != 0);
     }
-    sub_144fc2180(0, &g_14678d1bb,   &v4);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v4);
     v3 = (uint32_t)v4;
 L_b7:
     if ((uint32_t)v3 == 0) {

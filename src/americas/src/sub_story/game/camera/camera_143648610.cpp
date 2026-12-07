@@ -18,11 +18,11 @@ void class_14647d5a0::vf2(struct s_14004dc20_0 *a2, struct s_1402018a0_1 *a3)
     struct s_144e4e3b0_3 *v1;
 
     ((struct class_14647d560 *)((struct class_14647d560 *)this))->vf2(a2, a3);
-    sub_140210930(a3->f0x50_64, 0x75e80e56, 1);
+    sub_140210930(((struct class_14633aab0 *)(a3->f0x50_64)), 0x75e80e56, 1);
     v1 = (struct s_144e4e3b0_3 *)this->f0x18_64;
     if (v1 != NULL) {
-        sub_140b9df60(a3->f0x50_64, 0x739fd261, v1);
+        sub_140b9df60(((struct class_14633aab0 *)(a3->f0x50_64)), 0x739fd261, v1);
     }
-    sub_14042fa70(a3->f0x50_64, 0x99639450, this->f0x10_32);
-    sub_14042fa70(a3->f0x50_64, 0x1c2da949, this->f0x14_32); return;
+    sub_14042fa70(((struct class_14633aab0 *)(a3->f0x50_64)), 0x99639450, this->f0x10_32);
+    sub_14042fa70(((struct class_14633aab0 *)(a3->f0x50_64)), 0x1c2da949, this->f0x14_32); return;
 }

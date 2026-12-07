@@ -1013,7 +1013,7 @@ float sub_142e302d0(struct s_142e302d0_0 *a1)
             if (v2 != 1) {
                 v3 = 0;
             } else {
-                sub_140ec32a0(a1,   &v4);
+                ((uint128_t (*)(FD_ANYARGS))sub_140ec32a0)(a1,   &v4);
                 v3 = as_u32(as_f32((uint32_t)v4) * 1.6f);
             }
         } else {

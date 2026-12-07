@@ -70,7 +70,7 @@ uint64_t sub_143319ac0(struct s_141ab0690_0 *a1, struct s_143319ac0_1 *a2, uint3
     case 1:
         *(uint32_u *)&local_58[8] = a2->f0x8_32;
         *(uint64_u *)local_58 = a2->f0x0_64;
-        sub_140affa10(v1, local_58,   &v5);
+        ((uint64_t (*)(FD_ANYARGS))sub_140affa10)(v1, local_58,   &v5);
         *(uint32_u *)local_b8 = v5;
         if (a3 == 0) goto L_b19;
         v6 = as_f32((uint32_t)v5) - (float)(int64_t)(uint64_t)a3;

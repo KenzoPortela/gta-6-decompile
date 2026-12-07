@@ -20,9 +20,9 @@ uint64_t class_14634ecc0::vf20(struct s_14004dc20_0 *a2)
     void *v13, *v14;
     float v15;
 
-    v1 = sub_144e6ea00(a2, this->f0x20_32);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x20_32)));
     if (v1 != 0) {
-        v2 = *(ptr_u *)&g_14ab56668;
+        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
         v3 = this->f0x2c_8;
         v4 = this->f0x2d_8;
         v5 = this->f0x2e_8;
@@ -39,16 +39,16 @@ uint64_t class_14634ecc0::vf20(struct s_14004dc20_0 *a2)
                 *(uint32_u *)v12 = *(uint32_u *)v12 | v2->f0x30_32;
                 v13 = (void *)v2->f0x0_64;
                 if (v13 == NULL) break;
-                v14 = v13 + v2->f0x8_32 * (uint32_t)v6;
+                v14 = ((char *)(v13)) + v2->f0x8_32 * (uint32_t)v6;
                 if (v2->f0x18_64 != 0) {
                     sub_14004c030(v2, v14);
                 }
-                ((struct class_1466d7400 *)((struct class_1466d7400 *)v14))->ctor(v1, (uint64_t)(((uint32_t)v5 << 21) | (((uint32_t)v3 << 8) | ((uint32_t)v4 << 11))) | 0x4000000002, this->f0x24_32);
+                ((struct class_1466d7400 *)((struct class_1466d7400 *)v14))->ctor(((void *)(v1)), (uint64_t)(((uint32_t)v5 << 21) | (((uint32_t)v3 << 8) | ((uint32_t)v4 << 11))) | 0x4000000002, this->f0x24_32);
                 v15 = this->f0x28_f32;
                 if (!(v15 > 0.0f)) {
                     return (uint64_t)v14;
                 }
-                *(float_u *)(v14 + 2592) = v15;
+                *(float_u *)(((char *)(v14)) + 2592) = v15;
                 return (uint64_t)v14;
             }
             v6 = v10 ? v6 : v9;

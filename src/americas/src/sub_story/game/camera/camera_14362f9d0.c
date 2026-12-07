@@ -58,13 +58,13 @@ int8_t sub_14362f9d0(struct s_14362f9d0_0 *a1, uint8_t a2)
         return (((uint32_t)v8->f0xe40_64 & 0x14) | v9) != 0;
     }
     if ((uint8_t)sub_14527f5c0(a1, 1, 0, 1) == 0) {
-        v11 = sub_140b8eed0(v10, 0, 0);
+        v11 = ((int8_t (*)(FD_ANYARGS))sub_140b8eed0)(v10, 0, 0);
         if ((uint8_t)v11 != 0) {
             return 1;
         }
         v7 = a1->f0x9c_32;
     } else {
-        v12 = sub_140002070(v10->f0x149c_32, v10->f0x14a0_32, 0);
+        v12 = ((int8_t (*)(FD_ANYARGS))sub_140002070)(v10->f0x149c_32, v10->f0x14a0_32, 0);
         v13 = 1;
         if ((uint8_t)v12 == 0) {
             return v13;

@@ -57,7 +57,7 @@ void sub_143645940(struct s_143645940_0 *a1, uint64_t a2)
             VCALL(v5, 0)(v5, 1);
         }
     }
-    sub_144d9c130(v4, 8); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 8); return;
 }
 
 uint64_t sub_1436459b0(struct s_1436459b0_0 *a1)

@@ -16,7 +16,7 @@ int32_t class_14649afb0::vf50(struct s_1436c6120_1 *a2)
     uint64_t v1, v3;
     struct s_1436c65c0_33 *v2;
 
-    v1 = class_14649a570__vf50((struct class_14649a570 *)__noarg, a2);
+    v1 = class_14649a570__vf50(((uint64_t)((struct class_14649a570 *)__noarg)), a2);
     if ((uint32_t)v1 != 1) {
         return v1;
     }
@@ -29,7 +29,7 @@ int32_t class_14649afb0::vf50(struct s_1436c6120_1 *a2)
         if (v3 == 0) {
             return 163;
         }
-        if (*(int32_u *)(sub_141111d50(v3) + 4) < 1) {
+        if (*(int32_u *)(((char *)(sub_141111d50(((void *)(v3))))) + 4) < 1) {
             return 163;
         }
     }

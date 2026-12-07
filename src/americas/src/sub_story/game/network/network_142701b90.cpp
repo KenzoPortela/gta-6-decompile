@@ -17,7 +17,7 @@ int32_t class_14623fa10::vf7(struct s_140001830_35 *a2, uint32_t a3)
     if (v1 == 0x1ffff) {
         v2 = NULL;
     } else {
-        v3 = *(ptr_u *)&g_14abb6918;
+        v3 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
         v4 = v1 & 0x1ffff;
         v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
         if ((~v5 & v3->f0x30_32) != 0) {
@@ -28,11 +28,11 @@ int32_t class_14623fa10::vf7(struct s_140001830_35 *a2, uint32_t a3)
             v2 = (struct s_1408b9200_0 *)(v4 * v3->f0x8_32 + v3->f0x0_64);
         }
     }
-    v6 = (void *)this + 160;
+    v6 = ((char *)((void *)this)) + 160;
     if ((uint8_t)sub_1408b9200(v2) == 0) {
         *(uint128_u *)v6 = 0;
     } else {
-        sub_1402a6520(v2, v6, 2);
+        sub_1402a6520(v2, ((struct s_14007c4d0_32 *)(v6)), 2);
     }
     if (a2 == NULL) {
         v7 = 1;

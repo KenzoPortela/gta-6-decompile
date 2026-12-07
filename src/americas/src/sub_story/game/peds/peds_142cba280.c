@@ -23,7 +23,7 @@ void sub_142cba280(struct s_142cba280_0 *a1)
             v6 = *(ptr_u *)(v4 + v5);
             if (v6 != NULL) {
                 sub_142cba300(v6);
-                sub_144d9c130(v6, 240);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 240);
                 v4 = (void *)a1->f0x8_64;
                 v3 = a1->f0x10_16;
             }

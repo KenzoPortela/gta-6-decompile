@@ -65,6 +65,6 @@ L_b8:
     if (v14 != NULL) {
         sub_1450cb0e0(v14, (void *)a1 + 16);
     }
-    sub_144d9c130(a1, 64);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 64);
     sub_144d9dab0(&g_149090178); return;
 }

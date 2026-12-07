@@ -22,6 +22,6 @@ int8_t class_146397260::vf2(struct s_1408f87b0_35 *a2)
     v4 = this->f0x5c_8;
     *(uint8_t *)&local_40[56] = v4;
     *(uint32_u *)&local_40[52] = this->f0x60_32;
-    sub_142ee3f70(a2, local_40, v4);
+    ((void (*)(FD_ANYARGS))sub_142ee3f70)(a2, local_40, v4);
     return 1;
 }

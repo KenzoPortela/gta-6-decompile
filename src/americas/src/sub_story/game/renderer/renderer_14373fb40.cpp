@@ -40,8 +40,8 @@ int8_t class_1465edb20::vf4(struct s_14004dc20_0 *a2)
     if (v3 == 0) {
         return 0;
     }
-    v4 = *(ptr_u *)&g_149ab14a8;
-    v5 = (struct s_14373fb40_35 *)sub_14513c970(v4->f0x0_32, v4->f0x8_64, v3);
+    v4 = ((struct s_1400262f0_0 *)(*(ptr_u *)&g_149ab14a8));
+    v5 = (struct s_14373fb40_35 *)sub_14513c970(v4->f0x0_32, ((void *)(v4->f0x8_64)), v3);
     if (v5 == NULL) {
         return 0;
     }
@@ -50,11 +50,11 @@ int8_t class_1465edb20::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v7 = (void *)v5->f0x10_64;
-    v8 = *(ptr_u *)&g_14ab5d000;
+    v8 = ((struct s_1400262f0_0 *)(*(ptr_u *)&g_14ab5d000));
     v9 = (uint64_t)v6 << 3;
     v10 = 0;
     do {
-        v11 = (struct s_14075a460_0 *)sub_14513c8c0(v8->f0x0_32, v8->f0x8_64, *(uint64_u *)(v7 + v10));
+        v11 = (struct s_14075a460_0 *)sub_14513c8c0(v8->f0x0_32, ((void *)(v8->f0x8_64)), *(uint64_u *)(((char *)(v7)) + v10));
         if (v11 == NULL) goto continue_14373fbe5;
         v12 = (struct s_14373fb40_37 *)sub_14075a460(v11);
         if (v12 != NULL && ((v12->f0x30_8 == 3) & ((void *)v12 != v1)) != 0) {

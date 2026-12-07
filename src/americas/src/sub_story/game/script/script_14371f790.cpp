@@ -29,19 +29,19 @@ int8_t class_1464f4f70::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = sub_144e6ea00(a2, this->f0x14_32);
+    v2 = ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
     if (v2 != 0) {
         v3 = (struct s_14371f790_33 *)sub_144fe0500(v1->f0x9c_32);
         if (v3 != NULL) {
             v4 = (struct s_14371f790_34 *)sub_1408e7d50(v3->f0x20_32);
             if (v4 != NULL) {
                 v5 = this->f0x18_8;
-                local_48 = *(uint128_t *)((void *)v1 + 112);
+                local_48 = *(uint128_t *)(((char *)((void *)v1)) + 112);
                 sub_144dc3790(&local_48, &local_38);
                 v6 = v4->f0x174_32;
                 v7 = (void *)v4->f0x178_64;
                 local_58 = local_38;
-                v8 = sub_143027a80(v6, v7, &local_58, v5);
+                v8 = ((uint64_t)(sub_143027a80(v6, v7, &local_58, v5)));
                 return v8 == v2;
             }
         }

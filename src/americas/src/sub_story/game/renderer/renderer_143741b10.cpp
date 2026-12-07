@@ -38,14 +38,14 @@ uint64_t class_1465ef200::vf4(struct s_14004dc20_0 *a2)
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
     v5 = (void *)v3->f0x20_64;
-    v6 = (void *)self + 20;
+    v6 = ((char *)((void *)self)) + 20;
     v7 = (uint64_t)v4 << 3;
     v8 = 0;
     do {
-        v9 = *(ptr_u *)(v5 + v8);
+        v9 = ((struct s_141b66840_0 *)(*(ptr_u *)(((char *)(v5)) + v8)));
         if ((uint8_t)sub_141b66840(v9, v6) == 0) goto continue_b6;
         v10 = self->f0x18_64;
-        if ((uint8_t)sub_1433f12c0(v9, (int8_t)self->f0x27_8 < 0 ? (uint64_t)&self->f0x18_64 : (v10 == 0 ? (uint64_t)&g_14678d1bb : v10), &local_44) != 0) {
+        if ((uint8_t)sub_1433f12c0(v9, ((void *)((int8_t)self->f0x27_8 < 0 ? (uint64_t)&self->f0x18_64 : (v10 == 0 ? (uint64_t)&g_14678d1bb : v10))), ((uint64_t)(&local_44))) != 0) {
             v11 = local_44;
             v2 = (uint32_t)(v_fcmp_ole32x4((uint128_t)self->f0x28_32, v11) & v_fcmp_ole32x4(v11, (uint128_t)self->f0x2c_32));
             return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);

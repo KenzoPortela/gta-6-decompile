@@ -40,7 +40,7 @@ void sub_1427efa90(struct s_1427efa90_0 *a1, uint64_t a2)
                 continue;
             }
             sub_1457a9180(v4->f0x8_64);
-            sub_144d9c130(v4, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 16);
         }
         sub_1458a71c0((void *)a1 + 16, v3);
     } while ((uint64_t)v3 != ((uint32_t)a1->f0x18_16 << 3) + a1->f0x10_64);

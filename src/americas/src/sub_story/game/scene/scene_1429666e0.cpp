@@ -33,13 +33,13 @@ uint64_t class_146305880::vf1(uint64_t a2)
                 v10 = (void *)(v5 + v9);
                 if (v10 != NULL) {
                     *(uint128_u *)v10 = 0;
-                    *(uint32_u *)(v10 + 16) = *(uint32_u *)(v7 + v9 + 16);
+                    *(uint32_u *)(((char *)(v10)) + 16) = *(uint32_u *)(((char *)(v7)) + v9 + 16);
                 }
                 v9 = v9 + 24;
             } while (v8 != v9);
         }
         if (v7 != NULL) {
-            sub_144d9c130(v7);
+            sub_144d9c130(((uint64_t)(v7)));
         }
         this->f0x38_64 = v5;
         this->f0x30_32 = a2;
@@ -58,11 +58,11 @@ uint64_t class_146305880::vf1(uint64_t a2)
     for (;;) {
         if (v13 != NULL) {
             *(uint128_u *)v13 = 0;
-            *(uint32_u *)(v13 + 16) = 0;
+            *(uint32_u *)(((char *)(v13)) + 16) = 0;
         }
         v2 = v14 - 24;
         if (v14 != 24) {
-            v13 = v13 + 24;
+            v13 = ((char *)(v13)) + 24;
             v14 = v2;
         } else {
             a2 = v3;

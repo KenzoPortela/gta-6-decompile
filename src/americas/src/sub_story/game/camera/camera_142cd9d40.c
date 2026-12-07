@@ -21,7 +21,7 @@ void sub_142cd9d40(struct s_142cd9d40_0 *a1, uint32_t a2, uint128_t a3)
         sub_140c51d80(v1, a2); return;
     }
     if (as_f32((uint32_t)a3) > 0.0f) {
-        sub_143c96920(v1, a2, a3, 0); return;
+        ((void (*)(FD_ANYARGS))sub_143c96920)(v1, a2, a3, 0); return;
     }
     if (0.0f > as_f32((uint32_t)a3)) {
         sub_143c96950(v1, a2, a3 ^ u128(0x8000000080000000, 0x8000000080000000)); return;

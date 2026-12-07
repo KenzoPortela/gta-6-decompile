@@ -88,7 +88,7 @@ int8_t sub_142b4d630(struct s_142b4d630_0 *a1, uint32_t a2)
         if (v18 != NULL) {
             sub_14547cdc0(v18, local_40);
             sub_1405668f0(local_40, (uint32_t)v3, a1);
-            sub_144e2aa90(local_40,   &v7);
+            ((uint64_t (*)(FD_ANYARGS))sub_144e2aa90)(local_40,   &v7);
             return 1;
         }
         VCALL(v2, 29)(v2, (uint32_t)v3, a1,   &v7);

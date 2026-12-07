@@ -10,7 +10,7 @@ struct class_146515590 *class_146515590::ctor(uint32_t a2, uint32_t a3, uint32_t
     ((struct class_146514a70 *)((struct class_146514a70 *)this))->ctor(a2, a3, a4, a5);
     this->f0x128_64 = (uint64_t)this + 304;
     this->f0x120_64 = 4;
-    this->vt = (void *)&g_146515590;
+    this->vt = ((struct class_146515590_vtbl *)((void *)&g_146515590));
     this->f0x190_64 = 0;
     return this;
 }

@@ -12,5 +12,5 @@ void class_146402000::vf6(int32_t a2)
     uint64_t v1;
 
     v1 = (int64_t)a2 << 6;
-    __indirect_jump(*(uint64_u *)((void *)this + v1 + 40),   this,   (uint32_t)r8,   v1,   r8,   r9,   r10,   r11);
+    __indirect_jump(*(uint64_u *)(((char *)((void *)this)) + v1 + 40),   this,   (uint32_t)r8,   v1,   r8,   r9,   r10,   r11);
 }

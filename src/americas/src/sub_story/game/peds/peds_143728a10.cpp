@@ -33,10 +33,10 @@ int8_t class_1464ecfb0::vf1(struct s_14004dc20_0 *a2, void *a3)
             *(ptr_u *)&local_38[16] = (void *)sub_1408d04c0;
             local_50 = 0;
             *(ptr_u *)&local_38[24] = (void *)sub_140004380;
-            sub_143bfbe10(v2->f0xc4_32, v2->f0xc8_64, local_38);
+            sub_143bfbe10(v2->f0xc4_32, ((void *)(v2->f0xc8_64)), ((struct s_140007b80_0 *)(local_38)));
             v3 = local_50;
             if (v3 != 0) {
-                sub_144ed0120(a3, this->f0x10_32, v3);
+                sub_144ed0120(a3, this->f0x10_32, ((void *)(v3)));
                 return 1;
             }
         }

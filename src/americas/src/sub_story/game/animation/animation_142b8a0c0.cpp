@@ -42,12 +42,12 @@ int32_t class_1463376a0::vf2(uint64_t a2, uint32_t a3)
         return 0;
     }
     v5 = (struct s_142b8a0c0_34 *)sub_14048a190(v3);
-    sub_1402f0930(v4, local_30, a3);
+    sub_1402f0930(v4, ((struct s_14002cac0_1 *)(local_30)), a3);
     v6 = *(uint32_u *)&local_30[4];
     if (((v6 != 0) & *(uint8_t *)local_30) != 1) {
         return 0;
     }
     v7 = (struct s_142b8a0c0_35 *)v5->f0x8_64;
-    v8 = sub_140005d30(v5->f0x0_64, v7->f0x0_64, v7->f0x30_32, 0x56352445, v6, a2);
+    v8 = sub_140005d30(((void *)(v5->f0x0_64)), ((void *)(v7->f0x0_64)), v7->f0x30_32, 0x56352445, v6, a2);
     return v8;
 }

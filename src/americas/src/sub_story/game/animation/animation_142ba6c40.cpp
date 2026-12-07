@@ -18,7 +18,7 @@ void *class_14633c140::vf17(void *a2, uint32_t a3)
         *(uint64_u *)a2 = 0xffffffff00000000;
         return a2;
     }
-    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+    v3 = ((struct s_140002320_36 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
     if (v3 == NULL) {
         *(uint64_u *)a2 = 0xffffffff00000000;
         return a2;
@@ -27,7 +27,7 @@ void *class_14633c140::vf17(void *a2, uint32_t a3)
     if (((v4 >> 17) & 0x3ff) == v1 >> 22 && (v5 = v3->f0x30_32, (v4 & v5) == v5)) {
         v6 = v3->f0x0_64;
         if (v6 != 0) {
-            v7 = *(ptr_u *)&g_14a9b1b48;
+            v7 = ((struct class_1463ce850 *)(*(ptr_u *)&g_14a9b1b48));
             v7->vt->vf83(v7, a2, v6 + (uint32_t)v2 * v3->f0x8_32, a3);
             return a2;
         }

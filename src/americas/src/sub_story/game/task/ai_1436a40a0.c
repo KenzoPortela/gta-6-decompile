@@ -152,7 +152,7 @@ uint64_t sub_1436a42f0(struct s_1436a42f0_0 *a1, struct s_1436a45d0_1 *a2, uint8
     v7 = v_fadd32x4(v_fmuladd32x4(0x4200000042000000, v_shuffle64x2(v4, v4, 1, 3), v1), v_fmuladd32x4(u128(0x8000000080000000, 0xc2000000c2000000), v_shuffle64x2(v5, v5, 1, 3), v_fneg32x4(v2)));
     v8 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);
     v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));
-    v10 = sub_1436a45d0(a1, a2, a3, (__clobbered_r9 & 0xffffffffffffff00) | 1,   &v11);
+    v10 = ((uint64_t)(((__regs_t (*)(FD_ANYARGS))sub_1436a45d0)(a1, a2, a3, (__clobbered_r9 & 0xffffffffffffff00) | 1,   &v11)).reg[0]);
     v12 = f32_max_x86(v6, as_f32((uint32_t)v11));
     if (a3 == 0) {
         v13 = v12;

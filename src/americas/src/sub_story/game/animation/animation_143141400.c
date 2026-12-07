@@ -49,7 +49,7 @@ void sub_143141400(struct s_143141400_0 *a1)
                     v11 = *(ptr_u *)v9;
                     if (v11 != NULL) {
                         sub_14024d710(*(uint64_u *)v11);
-                        sub_144d9c130(v11, 16);
+                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 16);
                         v10 = v7->f0xc_32;
                     }
                     *(uint64_u *)v9 = 0;

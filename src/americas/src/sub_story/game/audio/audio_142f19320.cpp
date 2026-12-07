@@ -10,7 +10,7 @@ int32_t class_14639df50::vf65()
 
     v1 = this->f0x3c_32;
     if (v1 == 1) {
-        if ((uint32_t)sub_144f260b0((void *)this + 56) == 1) {
+        if ((uint32_t)sub_144f260b0(((struct s_1400947e0_0 *)(((char *)((void *)this)) + 56))) == 1) {
             return 0;
         }
     }

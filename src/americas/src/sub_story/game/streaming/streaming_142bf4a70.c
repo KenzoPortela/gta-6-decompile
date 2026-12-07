@@ -32,5 +32,5 @@ uint64_t sub_142bf4a70(struct s_142bf4a70_0 *a1)
     if (v3 >= 1) {
         *(uint32_u *)&local_98[16] = v3;
     }
-    return sub_140adf130(a1->f0x0_64, local_98, 0);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140adf130)(a1->f0x0_64, local_98, 0);
 }

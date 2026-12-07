@@ -15,7 +15,7 @@ int32_t sub_1437abc10(struct s_1437abc10_0 *a1, void *a2)
         v1 = f32_to_i32_trunc(a1->f0xd0_f32);
     }
     if ((uint8_t)sub_1458b2d00(a2, 0x1e120bf9) != 0) {
-        v1 = f32_to_i32_trunc(as_f32((uint32_t)sub_143c8bcc0(a2, 0x1e120bf9)));
+        v1 = f32_to_i32_trunc(as_f32((uint32_t)((uint64_t (*)(FD_ANYARGS))sub_143c8bcc0)(a2, 0x1e120bf9)));
     }
     return v1;
 }

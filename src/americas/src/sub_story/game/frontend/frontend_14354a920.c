@@ -158,7 +158,7 @@ void sub_14354aa30(struct s_14354aa30_0 *a1, void *a2, uint32_t a3)
             v26 = local_2b8;
             sub_145149940(v25, &local_2b8, 3);
             local_298 = v_fadd32x4(v26, local_2b8);
-            sub_1411c7780(v25, &local_298, 3);
+            ((void (*)(FD_ANYARGS))sub_1411c7780)(v25, &local_298, 3);
             v19 = (struct s_14354aa30_32 *)a1->f0xda0_64;
             v1 = v1;
         }
@@ -191,7 +191,7 @@ void sub_14354aa30(struct s_14354aa30_0 *a1, void *a2, uint32_t a3)
         sub_140514830(a1, local_1c8, local_158, local_148, &local_138, 0);
         sub_145149940(v34, &local_2a8, 3);
         local_168 = v_fsub32x4(local_2a8, *(uint128_u *)local_1c8);
-        sub_1411c7780(v34, &local_168, 3);
+        ((void (*)(FD_ANYARGS))sub_1411c7780)(v34, &local_168, 3);
     }
     return;
 }

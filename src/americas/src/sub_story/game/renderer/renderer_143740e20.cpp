@@ -32,7 +32,7 @@ int32_t class_1465eed20::vf4(struct s_14004dc20_0 *a2)
     v5 = ((uint64_t)v2 << 2) - 4;
     v6 = 0;
     for (;;) {
-        sub_1406ecfd0(&local_34, v3, *(uint32_u *)(v4 + v6));
+        sub_1406ecfd0(&local_34, v3, *(uint32_u *)(((char *)(v4)) + v6));
         v7 = sub_1406ecf60(local_34, this->f0x14_32);
         if ((uint8_t)v7 != 0) {
             return v7;

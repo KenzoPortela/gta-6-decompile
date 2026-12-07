@@ -38,7 +38,7 @@ uint64_t class_1463b5c60::vf52(uint8_t a2)
         }
         if ((uint8_t)sub_142f7b0a0(this) == 0) {
             this->vt->vf108(this, __noarg);
-        } else if ((uint8_t)sub_142f9fe30(this->f0x2298_64) == 0) {
+        } else if ((uint8_t)sub_142f9fe30(((void *)(this->f0x2298_64))) == 0) {
             v1 = (struct s_141564050_0 *)this->vt->vf10(this);
             if (v1 != NULL) {
                 v2 = (struct s_142f8ff80_33 *)sub_141564050(v1);
@@ -76,7 +76,7 @@ L_b7:
             }
             if (v7 == v8) {
                 sub_141a8c4b0(v6, 0);
-                sub_140019720((void *)v6 + 856, 0);
+                sub_140019720(((struct s_140019720_0 *)(((char *)((void *)v6)) + 856)), 0);
                 v9 = v6->f0x7f0_64;
                 if ((v9 >> 51) & 1) {
                     v6->f0x7f0_64 = v9 & 0xfff7ffffffffffff;

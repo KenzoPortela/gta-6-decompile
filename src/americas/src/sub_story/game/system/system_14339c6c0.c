@@ -25,7 +25,7 @@ void sub_14339c6c0(void *a1, void *a2, uint128_t a3)
     }
     if (!(*(float_u *)&g_1499a63e0 > as_f32((uint32_t)a3))) {
         local_78 = *(uint128_t *)a1;
-        sub_144e75ec0(&local_78, 0,   &v1);
+        ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_78, 0,   &v1);
         v2 = *(float_u *)&g_1499a63dc;
         if (!(as_f32((uint32_t)v1) > v2 * v2)) {
             v3 = (struct s_140b6c9d0_0 *)sub_14108d5b0(*(uint32_u *)&g_1499a63d0, 0);

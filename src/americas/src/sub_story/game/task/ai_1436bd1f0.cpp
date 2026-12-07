@@ -15,5 +15,5 @@ int32_t class_1464a08d0::vf50(struct s_14014d5f0_0 *a2)
     if ((uint32_t)v1 != 1) {
         return v1;
     }
-    return sub_1436bd2c0(this, a2);
+    return sub_1436bd2c0(((struct s_1400699b0_34 *)(this)), a2);
 }

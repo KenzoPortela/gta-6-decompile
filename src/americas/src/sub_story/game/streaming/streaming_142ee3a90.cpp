@@ -12,7 +12,7 @@ int8_t class_14655d070::vf4(void *a2)
     if ((uint8_t)sub_141237f00(this, a2) == 0) {
         v1 = 0;
     } else {
-        v2 = strcmp((void *)this + 8, a2 + 8);
+        v2 = strcmp(((char *)((void *)this)) + 8, ((char *)(a2)) + 8);
         v1 = (uint32_t)v2 == 0;
     }
     return v1;

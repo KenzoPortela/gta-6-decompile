@@ -16,7 +16,7 @@ void sub_1431c2d20(uint64_t a1, uint16_t a2)
     v1 = (uint64_t)((uint32_t)a2 << 4) * 5;
     v2 = 0;
     do {
-        sub_1431c3060(a1 + v2);
+        sub_1431c3060(((struct s_1431c3060_0 *)(a1 + v2)));
         v2 = v2 + 80;
     } while (v1 != v2);
     if (a1 != 0) {
@@ -152,7 +152,7 @@ struct class_1463d3850 *class_1463d3850::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 48);
     }
     return this;
 }
@@ -170,7 +170,7 @@ void *sub_1431c3040(uint64_t a1, void *a2)
 
 struct class_14659e650 *class_1463d3850__vf4(void)
 {
-    return *(ptr_u *)&g_146acb758;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146acb758));
 }
 
 void sub_1431c3060(struct s_1431c3060_0 *a1)
@@ -182,7 +182,7 @@ void sub_1431c3060(struct s_1431c3060_0 *a1)
     v1 = (struct s_1431c2d70_0 *)a1->f0x20_64;
     if (v1 != NULL) {
         sub_1431c2d70(v1);
-        sub_144d9c130(v1, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 32);
     }
     v2 = (void *)a1->f0x40_64;
     if (v2 != NULL) {
@@ -196,15 +196,15 @@ void sub_1431c3060(struct s_1431c3060_0 *a1)
     }
     v4 = a1->f0x28_64;
     if (v4 != 0) {
-        sub_144d9c130(v4 - 8, 8);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v4 - 8, 8);
     }
     v5 = a1->f0x30_64;
     if (v5 != 0) {
-        sub_144d9c130(v5 - 8, 8);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5 - 8, 8);
     }
     v6 = a1->f0x0_64;
     if (v6 == 0) {
         return;
     }
-    sub_144d9c130(v6 - 8, 8); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v6 - 8, 8); return;
 }

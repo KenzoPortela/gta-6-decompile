@@ -95,8 +95,8 @@ void sub_1439aba80(struct s_1439aba80_0 *a1, struct s_1439aba80_1 *a2, struct s_
             return;
         }
     }
-    if ((uint8_t)sub_1439abcb0(a1, local_b0, 0) != 0) {
-        sub_1439abcf0(a1, local_b0, 0);
+    if ((uint8_t)sub_1439abcb0(((struct s_1439abcb0_0 *)(a1)), ((struct s_141563200_0 *)(local_b0)), 0) != 0) {
+        sub_1439abcf0(a1, ((struct s_141563200_0 *)(local_b0)), 0);
     }
     return;
 }

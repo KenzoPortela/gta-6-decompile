@@ -13,11 +13,11 @@ uint64_t class_1465ab580::vf1(struct s_140003340_34 *a2)
     if ((uint8_t)v1 != 0) {
         v2 = this->f0xc_32;
         this->f0xc_32 = v2 + 1;
-        v3 = (void *)this + (uint64_t)v2 * 20;
-        v4 = v3 + 16;
+        v3 = ((char *)((void *)this)) + (uint64_t)v2 * 20;
+        v4 = ((char *)(v3)) + 16;
         *(uint64_u *)v4 = 0;
-        *(uint64_u *)(v3 + 28) = 0xffffffff;
-        *(uint32_u *)(v3 + 32) = a2->f0x10_32;
+        *(uint64_u *)(((char *)(v3)) + 28) = 0xffffffff;
+        *(uint32_u *)(((char *)(v3)) + 32) = a2->f0x10_32;
         *(uint128_u *)v4 = *(uint128_u *)a2;
         v1 = (uint64_t)v2 * 5;
     }

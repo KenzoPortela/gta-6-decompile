@@ -63,7 +63,7 @@ void sub_142b7ed30(struct s_142b7ed30_0 *a1, uint64_t a2)
                 } else {
                     v21 = v16 >> 1;
                     v22 = (v16 > 1 ? v21 : 1) + v16;
-                    v15 = (void *)sub_144d9c140(4, (uint64_t)v22 << 3, (uint8_t)v21);
+                    v15 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, (uint64_t)v22 << 3, (uint8_t)v21);
                     v23 = a1->f0x14_32;
                     if (v23 != 0) {
                         memcpy(v15, a1->f0x18_64, (uint64_t)v23 << 3);

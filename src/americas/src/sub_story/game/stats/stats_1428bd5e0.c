@@ -184,7 +184,7 @@ void sub_1428bd7e0(void)
         do {
             v8 = (struct s_1428bd7e0_32 *)v7->f0x68_64;
             sub_1403c9020((void *)v7 + 80);
-            sub_144d9c130(v7, 112);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 112);
             v5 = v5 - 1;
             v7 = v8;
         } while (v7 != NULL);
@@ -239,7 +239,7 @@ void sub_1428bd880(uint32_t a1, uint16_t a2)
     }
     *(uint64_u *)v2 = v3->f0x68_64;
     sub_1403c9020((void *)v3 + 80);
-    sub_144d9c130(v3, 112);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 112);
     *(uint32_u *)&g_1478cce60 = *(uint32_u *)&g_1478cce60 - 1;
     return;
 }
@@ -1217,7 +1217,7 @@ uint64_t sub_1428bec10(struct s_1428bec10_0 *a1, uint64_t a2, uint8_t a3, uint64
             v2 = sub_1428bede0(a1->f0x20_8, xmm1, a3, xmm3);
             break;
         case 3:
-            sub_1428bee20(228);
+            ((void (*)(FD_ANYARGS))sub_1428bee20)(228);
             v2 = 0;
             break;
         case 4:
@@ -1230,7 +1230,7 @@ uint64_t sub_1428bec10(struct s_1428bec10_0 *a1, uint64_t a2, uint8_t a3, uint64
             v2 = sub_1428bf0d0((void *)a1 + 4);
             break;
         case 7:
-            v2 = sub_1428bf120(228);
+            v2 = ((int32_t (*)(FD_ANYARGS))sub_1428bf120)(228);
             break;
         case 8:
             v2 = sub_1428bf160(a1->f0x20_8, (a2 & 0xffffffffffffff00) | a1->f0x1e_8, (void *)a1 + 4, xmm3);
@@ -1300,7 +1300,7 @@ uint64_t sub_1428beda0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
         a3 = __clobbered_r8;
         a4 = __clobbered_r9;
     }
-    return sub_1428c0050(a1, v1, a3, a4);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1428c0050)(a1, v1, a3, a4);
 }
 
 int32_t sub_1428bede0(uint64_t a1, uint128_t a2, uint64_t a3, uint128_t a4)
@@ -1454,7 +1454,7 @@ int32_t sub_1428bf120(void)
     }
     sub_1428bd7e0();
     sub_1428959d0(0);
-    return sub_1428bf280(0);
+    return ((int32_t (*)(FD_ANYARGS))sub_1428bf280)(0);
 }
 
 int32_t sub_1428bf160(uint8_t a1, uint32_t a2, struct s_1428bf160_2 *a3, uint128_t a4)
@@ -1564,7 +1564,7 @@ int8_t sub_1428bf4c0(struct s_1428bf4c0_0 *a1)
             return 0;
         }
         sub_1428982b0(a1->f0x0_32, (uint16_t)a1->f0x4_32, local_38);
-        sub_144f66800(2, local_38,   &v2);
+        ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(2, local_38,   &v2);
         v3 = *(uint32_u *)(*(uint64_u *)&g_14ab42f18 + ((v2 % *(uint32_u *)&g_14ab42f20) << 2));
         if (v3 == -1) {
             return 0;
@@ -1885,7 +1885,7 @@ void sub_1428bfcc0(void)
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    sub_1457d8d30(local_108, 0);
+    ((void * (*)(FD_ANYARGS))sub_1457d8d30)(local_108, 0);
     sub_14079e350(&g_1478ce550, local_108);
     return;
 }
@@ -2022,7 +2022,7 @@ __regs_t sub_1428c0050(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
     local_10 = rbx;
     v1 = (void *)*(uint64_t __seg_gs *)0x58;
     if (*(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(  &xmm0);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(  &xmm0);
         v1 = (void *)__clobbered_rdx;
         a3 = __clobbered_r8;
         a4 = __clobbered_r9;
@@ -2037,25 +2037,25 @@ __regs_t sub_1428c0050(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
             break;
         case 1:
             v4 = sub_1428995a0(&g_1478cdd58);
-            v5 = sub_1428995a0(&g_1478cdd88,   &xmm0);
+            v5 = ((int32_t (*)(FD_ANYARGS))sub_1428995a0)(&g_1478cdd88,   &xmm0);
             v6 = (uint32_t)(((uint32_t)v5 == 2) | ((uint32_t)v4 == 2)) + 1;
             if (((uint32_t)v5 | (uint32_t)v4) != 0) {
                 return __regs(  v6,   xmm0);
             }
             sub_1428c0250(&g_1478cdd58);
-            sub_1428c0250(&g_1478cdd88,   &xmm0);
+            ((void (*)(FD_ANYARGS))sub_1428c0250)(&g_1478cdd88,   &xmm0);
             *(uint32_u *)&g_14692cf4c = 2;
             return __regs(  v6,   xmm0);
         case 2:
-            v7 = sub_142627eb0(8,   &xmm0);
+            v7 = ((int8_t (*)(FD_ANYARGS))sub_142627eb0)(8,   &xmm0);
             if ((uint8_t)v7 == 0) {
                 return __regs(  2,   xmm0);
             }
-            sub_142627d60(*(uint32_u *)&g_1478d3cbc, *(uint32_u *)&g_1478d3cc0, __noarg, __noarg,   &xmm0);
+            ((void (*)(FD_ANYARGS))sub_142627d60)(*(uint32_u *)&g_1478d3cbc, *(uint32_u *)&g_1478d3cc0, __noarg, __noarg,   &xmm0);
             *(uint32_u *)&g_14692cf4c = 3;
             return __regs(  1,   xmm0);
         case 3:
-            v8 = sub_142627dd0(8,   &xmm0);
+            v8 = ((int32_t (*)(FD_ANYARGS))sub_142627dd0)(8,   &xmm0);
             v6 = (uint32_t)((uint32_t)v8 == 2) + 1;
             if ((uint32_t)v8 != 0) {
                 return __regs(  v6,   xmm0);
@@ -2065,11 +2065,11 @@ __regs_t sub_1428c0050(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
         case 4:
             sub_1456a30e0(&g_1478cf3a0);
             sub_145cd64b0(&g_1478cf3b0);
-            v9 = sub_142627a70(*(uint32_u *)&g_1478d3cbc, *(uint32_u *)&g_1478d3cc0,   &xmm0);
+            v9 = ((int32_t (*)(FD_ANYARGS))sub_142627a70)(*(uint32_u *)&g_1478d3cbc, *(uint32_u *)&g_1478d3cc0,   &xmm0);
             if ((uint8_t)v9 == 0) {
                 return __regs(  2,   xmm0);
             }
-            sub_1428c0260(*(uint32_u *)&g_1478d3cbc, *(uint32_u *)&g_1478d3cc0,   &xmm0);
+            ((void (*)(FD_ANYARGS))sub_1428c0260)(*(uint32_u *)&g_1478d3cbc, *(uint32_u *)&g_1478d3cc0,   &xmm0);
             *(uint32_u *)&g_14692cf4c = 5;
             return __regs(  1,   xmm0);
         case 5:
@@ -2086,7 +2086,7 @@ __regs_t sub_1428c0050(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
                 v10 = 0;
             }
             sub_1456a30e0(&g_1478cf3a0);
-            sub_145cd64b0(&g_1478cf3b0,   &xmm0);
+            ((void (*)(FD_ANYARGS))sub_145cd64b0)(&g_1478cf3b0,   &xmm0);
             sub_145ebe6f0(&g_1478d3c10, 255);
             return __regs(  v10,   xmm0);
         default:
@@ -2096,7 +2096,7 @@ __regs_t sub_1428c0050(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
         *(uint32_u *)&g_14692cf4c = 0;
         *(uint32_u *)&g_14692cf40 = 1;
     }
-    sub_142627e70(__noarg, __noarg, a3, a4,   &xmm0);
+    ((void (*)(FD_ANYARGS))sub_142627e70)(__noarg, __noarg, a3, a4,   &xmm0);
     *(uint32_u *)&g_14692cf4c = 1;
     return __regs(  1,   xmm0);
 }

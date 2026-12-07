@@ -42,13 +42,13 @@ uint64_t class_1465176b0::vf31()
         *(ptr_u *)&local_38[16] = (void *)sub_1408d04c0;
         *(uint8_t *)&local_48[8] = v3;
         *(ptr_u *)&local_38[24] = (void *)sub_140004380;
-        sub_1402e5b80(4, local_38);
+        sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_38)));
         v4 = (struct s_14098c210_0 *)sub_1450bcca0(v2->f0x9c_32);
         if (v4 != NULL) {
             sub_14098c210(v4, 0, 0);
         }
     }
-    v5 = sub_1417df0c0((void *)this + 264);
+    v5 = sub_1417df0c0(((struct s_140341340_1 *)(((char *)((void *)this)) + 264)));
     this->f0x168_16 = 0;
     this->f0x100_32 = 4;
     return v5;

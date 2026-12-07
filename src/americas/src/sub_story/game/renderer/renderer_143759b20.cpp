@@ -7,5 +7,5 @@
 
 uint64_t class_1465018d0::vf4(struct s_140008d40_0 *a2)
 {
-    return sub_14079e350(a2, (void *)this + 16);
+    return ((uint64_t)(sub_14079e350(a2, ((char *)((void *)this)) + 16)));
 }

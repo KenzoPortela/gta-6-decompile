@@ -13,7 +13,7 @@
 
 uint64_t sub_142dc5d00(void *a1, uint32_t a2)
 {
-    return ((struct class_1463786a0 *)((struct class_1463786a0 *)((uint64_t)a1 - 16)))->vf0(a2);
+    return ((uint64_t)(((struct class_1463786a0 *)((struct class_1463786a0 *)((uint64_t)a1 - 16)))->vf0(a2)));
 }
 
 void sub_142dc5d10(struct s_141d574e0_0 *a1, uint64_t a2, uint64_t a3, struct s_140d2fdb0_0 *a4)
@@ -32,7 +32,7 @@ struct class_1463786a0 *class_1463786a0::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_1499ab268;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ab268));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;

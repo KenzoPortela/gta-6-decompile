@@ -61,7 +61,7 @@ void sub_1438fd730(struct s_140b38ae0_0 *a1, int32_t a2)
     }
 L_b6:
     if ((uint8_t)sub_140679860(*(uint8_t *)(v1 + 428)) != 0) {
-        sub_144e25fc0(a1, (uint32_t)a2,   &v10);
+        ((uint64_t (*)(FD_ANYARGS))sub_144e25fc0)(a1, (uint32_t)a2,   &v10);
         sub_145218bf0(a1);
         sub_140b38ae0(a1, (uint32_t)a2, v10, 0);
     }

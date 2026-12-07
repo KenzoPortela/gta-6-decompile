@@ -13,7 +13,7 @@ void *class_14636b720::vf5(void *a2)
     if (v1 == NULL) {
         *(uint128_t *)a2 = 0;
     } else {
-        local_18 = *(uint128_t *)(v1 + 112);
+        local_18 = *(uint128_t *)(((char *)(v1)) + 112);
         sub_144dc3790(&local_18, a2);
     }
     return a2;

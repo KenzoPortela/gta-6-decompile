@@ -77,7 +77,7 @@ void sub_142df0300(struct s_142df0300_0 *a1, struct s_142df0300_1 *a2, uint8_t a
     if (v1 != 0) {
         v2 = sub_14068e100(v1 + 1232, 80);
         if ((uint32_t)v2 != 0) {
-            if ((uint32_t)sub_144dc06c0((uint32_t)v2, 80)   <= 1999) {
+            if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v2, 80)   <= 1999) {
                 v3 = *(ptr_u *)&g_14abb6918;
                 v4 = (uint32_t)(((uint64_t)a2 - v3->f0x0_64) / v3->f0x8_32) & 0x1ffff;
                 local_34 = (*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000) | v4;
@@ -129,7 +129,7 @@ void sub_142df0450(void *a1)
     v7 = sub_144f3aef0(*(uint32_u *)v6);
     if (v7 != 0) {
         sub_141a5ce40(v7 + 1232, 80);
-        v8 = (struct s_140fbe580_0 *)sub_140fbe600(*(uint32_u *)v6, 80);
+        v8 = (struct s_140fbe580_0 *)((uint64_t (*)(FD_ANYARGS))sub_140fbe600)(*(uint32_u *)v6, 80);
         if (v8 != NULL) {
             if ((uint8_t)sub_145009150(v8, 1, 1) != 0) {
                 sub_140fbe570(v8, 0); return;

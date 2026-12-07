@@ -70,11 +70,11 @@ __regs_t sub_142d52260(struct s_141774370_0 *a1, struct s_142d52260_1 *a2, uint3
     *(uint32_u *)&local_d8[16] = v10;
     sub_141774370(a1, local_1f8, 0);
 L_b7:
-    sub_1403c9020(local_d8,   &v13,   &v14);
+    ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)(local_d8,   &v13,   &v14);
     if (*(uint16_u *)&local_1f8[226] != 0) {
         v15 = *(uint64_u *)&local_1f8[216];
         if (v15 != 0) {
-            sub_144d9c130(v15,   &v14,   &v13);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v15,   &v14,   &v13);
         }
     }
     return __regs(  v13,   v14);

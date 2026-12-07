@@ -21,7 +21,7 @@ struct class_14647b540 *class_14647b720::vf4(uint64_t a2)
     void *v9;
     struct class_14647b540 *v10;
 
-    v1 = *(ptr_u *)&g_149feefc0;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149feefc0));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -35,7 +35,7 @@ struct class_14647b540 *class_14647b720::vf4(uint64_t a2)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_14647b540 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
@@ -49,7 +49,7 @@ struct class_14647b540 *class_14647b720::vf4(uint64_t a2)
 
 struct class_14659e650 *class_14647b720__vf5(void)
 {
-    return *(ptr_u *)&g_146b64140;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146b64140));
 }
 
 struct class_14647b540 *class_14647b540::ctor(uint32_t a2, uint64_t a3)
@@ -58,9 +58,9 @@ struct class_14647b540 *class_14647b540::ctor(uint32_t a2, uint64_t a3)
     uint64_t v2;
     void *v3;
 
-    ((struct class_14647b600 *)((struct class_14647b600 *)this))->ctor(a3);
+    ((struct class_14647b600 *)((struct class_14647b600 *)this))->ctor(((void *)(a3)));
     v1 = a2 + 31;
-    this->vt = (void *)&g_14647b540;
+    this->vt = ((struct class_14647b540_vtbl *)((void *)&g_14647b540));
     this->f0x20_64 = 0;
     this->f0x2a_16 = a2;
     this->f0x28_16 = (uint16_t)(v1 >> 5);
@@ -97,7 +97,7 @@ struct class_14647b540 *class_14647b540::vf3(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_149feefc0;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149feefc0));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -125,7 +125,7 @@ void class_14647b540::ctor_2()
 {
     uint64_t v1;
 
-    this->vt = (void *)&g_14647b540;
+    this->vt = ((struct class_14647b540_vtbl *)((void *)&g_14647b540));
     v1 = this->f0x20_64;
     if (v1 != 0) {
         sub_144d9c130(v1);

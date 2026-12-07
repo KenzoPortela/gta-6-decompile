@@ -28,7 +28,7 @@ int8_t sub_142b6dcb0(struct class_146333ee0 *a1)
         v2 = (struct s_142ff01e0_3 *)sub_142b6e0a0(a1);
         if (v2 != NULL) {
             v3 = a1->f0x2d4_32;
-            sub_141fc6930(a1,   &v4);
+            ((void (*)(FD_ANYARGS))sub_141fc6930)(a1,   &v4);
             v5 = sub_142ff01e0(v1, sub_142b6e0f0(a1), v4, v2, !((v3 >> 8) & 1));
             if ((uint8_t)v5 != 0) {
                 a1->f0x2d5_8 = a1->f0x2d5_8 | 1;

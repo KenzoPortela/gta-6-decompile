@@ -175,7 +175,7 @@ void sub_142de5fd0(struct class_14637ca10 *a1, uint8_t a2)
         *(uint8_t *)local_58 = v3;
         *(uint8_t *)&local_58[1] = v5;
         *(uint16_u *)&local_58[2] = v4;
-        sub_1406ccf10(local_58, v5, (uint8_t)v4);
+        ((int32_t (*)(FD_ANYARGS))sub_1406ccf10)(local_58, v5, (uint8_t)v4);
         a1->f0x160_32 = 0;
     }
     v6 = *(ptr_u *)&g_14ab56e38;

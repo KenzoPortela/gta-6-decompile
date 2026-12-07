@@ -19,13 +19,13 @@ int32_t class_1464839d0::vf1(struct s_14002dec0_36 *a2, struct s_1436488e0_2 *a3
     if (sub_144f96a30(a2->f0x80_64) == 0) {
         return 0;
     }
-    if (sub_144e6ea20(a2, 0) == 0) {
+    if (sub_144e6ea20(((struct s_14004dc20_0 *)(a2)), 0) == 0) {
         return 0;
     }
-    v1 = *(uint32_u *)(sub_144e6ea20(a2, 0) + 156);
+    v1 = *(uint32_u *)(((char *)(sub_144e6ea20(((struct s_14004dc20_0 *)(a2)), 0))) + 156);
     v2 = sub_144e6ea40(v1);
     if (v2 != 0) {
-        v3 = (struct s_14027f120_0 *)sub_144e6e9f0(v2);
+        v3 = (struct s_14027f120_0 *)sub_144e6e9f0(((void *)(v2)));
         v4 = this->f0x8_32;
         local_1c = 0;
         if ((uint8_t)sub_14027f120(v3, v4 | 0x100000000, &local_1c) != 0) {

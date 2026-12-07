@@ -28,15 +28,15 @@ int8_t class_146325880::vf4(void *a2)
     v7 = v1 >> 7;
     for (;;) {
         v8 = v7 & v5;
-        v9 = v4 + (uint64_t)v8 * 528;
+        v9 = ((char *)(v4)) + (uint64_t)v8 * 528;
         v10 = *(uint128_t *)v9;
         v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v11 != 0) {
-            v12 = v9 + 16;
+            v12 = ((char *)(v9)) + 16;
             v13 = (uint16_t)v11;
             do {
                 v14 = ctz32(v13);
-                if (*(uint32_u *)(v12 + (v14 << 5)) == v1) {
+                if (*(uint32_u *)(((char *)(v12)) + (v14 << 5)) == v1) {
                     return (v14 | (v8 << 4)) != -1;
                 }
                 v15 = (v13 - 1) & v13;

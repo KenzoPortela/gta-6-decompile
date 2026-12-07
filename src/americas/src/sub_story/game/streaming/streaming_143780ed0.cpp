@@ -6,6 +6,6 @@
 uint128_t class_14650efa0::vf3()
 {
     this->f0x50_32 = 0;
-    *(uint128_t *)((void *)this + 64) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 64) = 0;
     return 0;
 }

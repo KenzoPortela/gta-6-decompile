@@ -53,7 +53,7 @@ int32_t sub_1438d4ad0(void)
             if (v12 != NULL) {
                 sub_1450cb0e0(v12, (void *)v4 + 16);
             }
-            sub_144d9c130(v4, 64);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 64);
         continue_b14:
             v1 = v1 + 8;
         } while (v1 != v3);
@@ -105,7 +105,7 @@ int32_t sub_1438d4ad0(void)
                     sub_144d9c130(v25);
                 }
             continue_b35:
-                sub_144d9c130(v16, 160);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 160);
                 v16 = v17;
             } while (v16 != NULL);
             v15 = *(uint32_u *)&g_1492ab4a0;

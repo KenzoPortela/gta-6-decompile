@@ -30,15 +30,15 @@ uint64_t sub_14376b2e0(struct s_14376b2e0_0 *a1)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
             ((struct class_1462e74b8 *)((struct class_1462e74b8 *)v10))->ctor();
             *(ptr_u *)v10 = (void *)&g_146504e78;
-            v11 = v10 + 96;
+            v11 = ((char *)(v10)) + 96;
             *(ptr_u *)v11 = (void *)&g_146504e80;
-            *(uint8_t *)(v10 + 104) = 0;
+            *(uint8_t *)(((char *)(v10)) + 104) = 0;
             return v10 == NULL ? (uint64_t)v10 : (uint64_t)v11;
         }
         v2 = v6 ? v2 : v5;

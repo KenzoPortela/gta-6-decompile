@@ -6,9 +6,9 @@
 
 struct class_146546020 *class_146546020::ctor_2(uint64_t a2, void *a3)
 {
-    this->vt = (void *)&g_146546020;
+    this->vt = ((struct class_146546020_vtbl *)((void *)&g_146546020));
     this->f0x8_64 = a2;
     this->f0x10_64 = (uint64_t)a3;
-    *(uint128_u *)((void *)this + 24) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
     return this;
 }

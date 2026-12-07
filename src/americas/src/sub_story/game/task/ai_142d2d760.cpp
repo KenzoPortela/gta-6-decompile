@@ -23,7 +23,7 @@ struct s_14025cfe0_0 *class_1465d24b0::vf2(struct s_14025cfe0_0 *a2, struct s_14
     v2 = a6;
     v3 = a7;
     a2->f0x0_64 = 0x1ffff00000000;
-    *(uint128_u *)((void *)a2 + 8) = 0;
+    *(uint128_u *)(((char *)((void *)a2)) + 8) = 0;
     v4 = *(uint32_u *)v1;
     if (v4 != 0) {
         v5 = v4;

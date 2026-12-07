@@ -28,15 +28,15 @@ int8_t sub_142ace760(uint32_t a1)
     v5 = a1 >> 7;
     for (;;) {
         v6 = v5 & v3;
-        v7 = v2 + (uint64_t)v6 * 1296;
+        v7 = ((char *)(v2)) + (uint64_t)v6 * 1296;
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_eq8x16(v8, v_shuffle8x16(v4, v4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v9 != 0) {
-            v10 = v7 + 16;
+            v10 = ((char *)(v7)) + 16;
             v11 = (uint16_t)v9;
             do {
                 v12 = ctz32(v11);
-                if (*(uint32_u *)(v10 + v12 * 80) == a1) {
+                if (*(uint32_u *)(((char *)(v10)) + v12 * 80) == a1) {
                     return (v12 | (v6 << 4)) != -1;
                 }
                 v13 = (v11 - 1) & v11;

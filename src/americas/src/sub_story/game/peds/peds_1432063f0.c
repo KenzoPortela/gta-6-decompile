@@ -127,7 +127,7 @@ int32_t sub_1432063f0(struct s_1432063f0_0 *a1, void *a2, void *a3)
     v19 = (void *)sub_144febb80(local_de8);
     local_e58 = v_fmuladd32x4(v5, u128(0x4100000041000000, 0x4100000041000000), v4);
     local_e48 = v4;
-    sub_1451ae4b0(v19, &local_e48, &local_e58, 0);
+    ((void (*)(FD_ANYARGS))sub_1451ae4b0)(v19, &local_e48, &local_e58, 0);
     if ((uint8_t)sub_1400d0610(local_de8, 0) != 0) {
         v20 = *(ptr_u *)local_e88;
         v21 = v_shuffle32x4(v_fmul32x4(*(uint128_t *)((void *)v20 + 16), u128(0x3f800000, 0x0)), 0, 0, 1, 2, 7);

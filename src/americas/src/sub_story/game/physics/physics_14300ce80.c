@@ -21,7 +21,7 @@ void sub_14300ce80(struct s_14300ce80_0 *a1, void *a2)
     if (a1->f0x30_8 != 3) {
         if (v1->f0x14c_8 != 1) {
             sub_1440ece90(local_a8, v1, a2);
-            sub_140adf130(a1, local_a8, 0);
+            ((uint64_t (*)(FD_ANYARGS))sub_140adf130)(a1, local_a8, 0);
         } else {
             sub_1440ecdf0(local_a8, v1, a2);
             sub_1412854e0(a1, local_a8);

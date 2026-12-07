@@ -33,9 +33,9 @@ int8_t class_1464faf70::vf4(struct s_14004dc20_0 *a2)
             if (v3 != NULL) {
                 sub_14501bda0(v3->f0x308_64, v3->f0x2a45_8, &local_30, v3->f0x2d2c_16, v3->f0x2d2e_8);
                 v4 = *(uint32_u *)&g_14a9b3f50;
-                v5 = sub_140133970(sub_14501bc50(local_30), v4);
+                v5 = sub_140133970(((struct s_140a04c00_0 *)(sub_14501bc50(((struct s_140250010_38 *)(local_30))))), v4);
                 sub_14501bda0(v3->f0x308_64, v3->f0x2a45_8, &local_30, v3->f0x2d28_16, v3->f0x2d2a_8);
-                v6 = sub_140133970(sub_14501bc50(local_30), v4);
+                v6 = sub_140133970(((struct s_140a04c00_0 *)(sub_14501bc50(((struct s_140250010_38 *)(local_30))))), v4);
                 v7 = as_f32((uint32_t)v5) - as_f32((uint32_t)v6);
                 return f32_max_x86(as_f32((uint32_t)(insert128(v5, as_u32(v7), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000))), v7) > 1e-6f;
             }

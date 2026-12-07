@@ -32,8 +32,8 @@ void class_146205ad0::vf1(void *a2, struct s_1402018a0_1 *a3)
         v3 = v5 | 0x100000000;
         v4 = (uint64_t)&local_11;
     }
-    if ((uint8_t)sub_14004d4a0(v1, v3, v4) != 0) {
-        sub_140210930(a3->f0x50_64, this->f0x8_32, local_11);
+    if ((uint8_t)sub_14004d4a0(v1, v3, ((void *)(v4))) != 0) {
+        sub_140210930(((struct class_14633aab0 *)(a3->f0x50_64)), this->f0x8_32, local_11);
     }
     return;
 }

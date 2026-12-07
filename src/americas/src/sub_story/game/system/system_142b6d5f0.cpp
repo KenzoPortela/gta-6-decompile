@@ -21,10 +21,10 @@ int32_t class_146333ee0::vf29()
     uint16_t v4, v5;
     uint32_t local_28;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = (struct s_1410bf0b0_0 *)this->f0x10_64;
     v2 = this->f0x240_32;
-    sub_140debdb0(v1, v2, &local_28);
+    sub_140debdb0(((struct s_1400016d0_33 *)(v1)), v2, &local_28);
     this->f0x2d4_32 = (this->f0x2d4_32 & 0xfffffff7) + ((uint64_t)((local_28 >> 7) & 1) << 3);
     v3 = (struct s_142b6d5f0_32 *)sub_1410bf0a0(v1, v2);
     if (v3 == NULL) {

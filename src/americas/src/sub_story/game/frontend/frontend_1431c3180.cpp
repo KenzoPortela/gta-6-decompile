@@ -7,7 +7,7 @@
 struct class_1463d3850 *class_1463d3850::ctor()
 {
     this->f0x8_64 = 0;
-    this->vt = (void *)&g_1463d3850;
-    *(v256_u *)((void *)this + 16) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_1463d3850_vtbl *)((void *)&g_1463d3850));
+    *(v256_u *)(((char *)((void *)this)) + 16) = v256(0, 0, 0, 0);
     return this;
 }

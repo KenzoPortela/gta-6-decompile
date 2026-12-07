@@ -742,7 +742,7 @@ __regs_t sub_143011fa0(uint64_t a1, uint64_t a2, struct s_143011fa0_2 *a3)
         }
         *(uint32_u *)&local_29f0[8] = 6;
         *(uint64_u *)&local_29f0[16] = 0;
-        sub_144f67c80(local_3008,   &v164);
+        ((void (*)(FD_ANYARGS))sub_144f67c80)(local_3008,   &v164);
         v165 = (uint32_t)(v13 + 1);
         v166 = (uint8_t)v158 | ((uint32_t)v13 == 3);
         v13 = v165;

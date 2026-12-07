@@ -635,7 +635,7 @@ void sub_1439d24d0(void)
         v2 = *(uint32_u *)&g_14ab839c4;
         v3 = v2 != 31 ? v2 + 1 : 0;
         *(uint32_u *)&g_14ab839c4 = v3;
-        sub_1410607a0(g_14ab7f9c0 + ((int64_t)v3 << 9), (uint8_t)v3); return;
+        ((void (*)(FD_ANYARGS))sub_1410607a0)(g_14ab7f9c0 + ((int64_t)v3 << 9), (uint8_t)v3); return;
     }
     return;
 }
@@ -3524,7 +3524,7 @@ void sub_1439d6450(uint32_t a1)
             do {
                 v68 = *(uint64_u *)(g_14a3b9618 + (v66 << 3));
                 if (v68 != 0) {
-                    sub_144d9c130(v68, 192);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v68, 192);
                     v67 = *(uint32_u *)&g_14a3b9614;
                 }
                 v66 = v66 + 1;
@@ -3554,7 +3554,7 @@ void sub_1439d6450(uint32_t a1)
                 v69->f0x10_64 = 0;
             }
             sub_142495980(v69);
-            sub_144d9c130(v69, 64);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v69, 64);
             *(uint64_u *)&g_14a21b780 = 0;
         }
         v73 = *(ptr_u *)&g_14a21ffb0;
@@ -3575,7 +3575,7 @@ void sub_1439d6450(uint32_t a1)
                 v73->f0x10_64 = 0;
             }
             sub_142495980(v73);
-            sub_144d9c130(v73, 64);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v73, 64);
             *(uint64_u *)&g_14a21ffb0 = 0;
         }
         v77 = *(ptr_u *)&g_14a3b85c0;
@@ -4233,7 +4233,7 @@ void sub_1439d73b0(struct s_1439d73b0_0 *a1)
                                                                 *(v256_u *)local_1f8 = *(v256_u *)v62;
                                                                 *(uint64_u *)&local_1f8[32] = 0x3f8000003f800000;
                                                                 *(uint64_u *)&local_1f8[40] = 0x3f8000003f800000;
-                                                                sub_140134970(local_308, local_1f8, local_1a8, (uint8_t)v67);
+                                                                ((void (*)(FD_ANYARGS))sub_140134970)(local_308, local_1f8, local_1a8, (uint8_t)v67);
                                                                 v70 = *(uint128_t *)&local_308[16];
                                                                 v71 = *(uint128_t *)local_308;
                                                                 v72 = *(uint128_t *)&local_308[32];

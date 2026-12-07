@@ -12,12 +12,12 @@ struct class_1463d7d00 *sub_1431c3dd0(void)
 {
     struct class_1463d7d00 *v1;
 
-    v1 = (struct class_1463d7d00 *)sub_144d9c160(480, 8);
+    v1 = (struct class_1463d7d00 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(480, 8);
     if (v1 == NULL) {
         return v1;
     }
     ((struct class_1463d7d90 *)((struct class_1463d7d90 *)v1))->ctor();
-    v1->vt = (void *)&g_1463d7d00;
+    v1->vt = ((struct class_1463d7d00_vtbl *)((void *)&g_1463d7d00));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

@@ -16,10 +16,10 @@ int32_t class_14631f360::vf4(uint64_t a2, uint64_t a3)
     this->f0x1c_32 = 0x44bb8000;
     this->f0x28_16 = 1;
     this->f0x2a_8 = 0;
-    sub_1407d1e30(local_1e8);
-    sub_142a9a1f0(this->f0x8_64, local_1e8);
-    v1 = sub_142a9a2d0(this, a3 + 16, (void *)this + 48, local_1e8);
-    sub_1403c9020(local_c8);
+    sub_1407d1e30(((struct class_1466e56c0 *)(local_1e8)));
+    sub_142a9a1f0(((struct s_142a99240_0 *)(this->f0x8_64)), ((struct s_142a9a1f0_1 *)(local_1e8)));
+    v1 = sub_142a9a2d0(this, ((void *)(a3 + 16)), ((struct s_140322280_0 *)(((char *)((void *)this)) + 48)), ((struct s_1408b1e60_1 *)(local_1e8)));
+    sub_1403c9020(((struct s_140008d40_0 *)(local_c8)));
     if (*(uint16_u *)&local_1e8[226] != 0) {
         v2 = *(uint64_u *)&local_1e8[216];
         if (v2 != 0) {

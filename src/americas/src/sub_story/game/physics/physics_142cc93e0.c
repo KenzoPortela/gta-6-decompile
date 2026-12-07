@@ -25,7 +25,7 @@ uint64_t sub_142cc93e0(struct s_142cc93e0_0 *a1)
     }
     v2 = (void *)sub_144f013e0(v1);
     if (v2 != NULL) {
-        return sub_140876f40(v3, v2 + 896, 0, 0);
+        return ((uint64_t (*)(FD_ANYARGS))sub_140876f40)(v3, v2 + 896, 0, 0);
     }
     return (uint64_t)v2;
 }

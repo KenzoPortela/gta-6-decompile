@@ -15,7 +15,7 @@ int8_t class_14650d850::vf5(struct s_140086830_43 *a2)
     uint64_t v5, v6;
     uint32_t local_14;
 
-    sub_140d4f600(&local_14, sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8));
+    sub_140d4f600(&local_14, ((struct s_1400016d0_33 *)(sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8))));
     v1 = local_14;
     v2 = 2;
     if (v1 == 0) {
@@ -28,7 +28,7 @@ int8_t class_14650d850::vf5(struct s_140086830_43 *a2)
     v4 = (void *)this->f0x10_64;
     v5 = (uint32_t)v3 << 2;
     v6 = 0;
-    while (*(uint32_u *)(v4 + v6) != v1) {
+    while (*(uint32_u *)(((char *)(v4)) + v6) != v1) {
         v6 = v6 + 4;
         if (v5 == v6) {
             return v2;

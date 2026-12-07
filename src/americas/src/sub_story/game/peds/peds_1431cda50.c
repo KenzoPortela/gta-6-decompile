@@ -81,7 +81,7 @@ void sub_1431cda50(struct s_1431cda50_0 *a1, struct s_1403d1810_2 *a2, struct s_
     v22 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v21, v21, 0, 2, 4, 6), v_shuffle32x4(v21, v21, 1, 3, 5, 7)));
     v23 = as_f32(rsqrtss(as_u32(v22)));
     sub_1451580f0(&local_4e8, a1, sub_145245390(a1->f0xf8_32, insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v22), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v23 * v23 * v22, -0.5f, 0.5f), v23, v23) * v22), 0, 32)), 0.0f);
-    sub_1420040d0(a2, (uint32_t)(v1 >> 32),   &v24);
+    ((void (*)(FD_ANYARGS))sub_1420040d0)(a2, (uint32_t)(v1 >> 32),   &v24);
     v25 = a3->f0x48_16;
     if (v25 != 0) {
         v26 = (void *)a3->f0x40_64;
@@ -632,7 +632,7 @@ int32_t sub_1431cecd0(struct s_1431cecd0_0 *a1, struct s_1431cecd0_1 *a2, struct
     *(uint128_t *)&local_2c8[96] = *(uint128_t *)a2;
     sub_1451580f0(&local_248, a1, sub_145245390(a1->f0xf8_32, insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v24), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v25 * v25 * v24, -0.5f, 0.5f), v25, v25) * v24), 0, 32)), 0.0f);
     v26 = a1->f0x50_32;
-    sub_1420040d0(a1, (uint32_t)(v22 >> 32),   &v27);
+    ((void (*)(FD_ANYARGS))sub_1420040d0)(a1, (uint32_t)(v22 >> 32),   &v27);
     v28 = a2->f0x48_16;
     if (v28 < 3) {
         v29 = 0;
@@ -751,7 +751,7 @@ int32_t sub_1431cf220(struct s_1431cf220_0 *a1, struct s_1431cf220_1 *a2, struct
     v28 = a2->f0x50_32;
     *(uint128_t *)&local_488[80] = v_shuffle32x4(v28, v28, 0, 0, 0, 0);
     sub_1451580f0(&local_3c8, a1, sub_145245390(a1->f0xf8_32, insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v26), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v27 * v27 * v26, -0.5f, 0.5f), v27, v27) * v26), 0, 32)), 0.0f);
-    sub_1420040d0(a1, (uint32_t)(v22 >> 32),   &v29);
+    ((void (*)(FD_ANYARGS))sub_1420040d0)(a1, (uint32_t)(v22 >> 32),   &v29);
     v30 = (uint32_t)v29;
     v31 = v_shuffle32x4(v30, v30, 0, 0, 0, 0);
     v32 = a1->f0x54_32;
@@ -1254,7 +1254,7 @@ int32_t sub_1431d0330(struct s_1431d0330_0 *a1, struct s_1431d0330_1 *a2, struct
     v28 = a2->f0x50_32;
     *(uint128_t *)&local_558[80] = v_shuffle32x4(v28, v28, 0, 0, 0, 0);
     sub_1451580f0(&local_4c8, a1, sub_145245390(a1->f0xf8_32, insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v26), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v27 * v27 * v26, -0.5f, 0.5f), v27, v27) * v26), 0, 32)), 0.0f);
-    sub_1420040d0(a1, (uint32_t)(v22 >> 32),   &v29);
+    ((void (*)(FD_ANYARGS))sub_1420040d0)(a1, (uint32_t)(v22 >> 32),   &v29);
     v30 = (uint32_t)v29;
     v31 = v_shuffle32x4(v30, v30, 0, 0, 0, 0);
     v32 = rcpps(v31);

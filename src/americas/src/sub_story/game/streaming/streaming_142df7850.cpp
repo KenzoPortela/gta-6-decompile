@@ -37,7 +37,7 @@ void class_14637de80::vf28(struct s_140014c20_0 *a2, struct s_1400ca9a0_35 *a3)
     if (v3 != NULL) {
         v4 = v3;
     } else {
-        v4 = *(ptr_u *)&g_14ab56e38;
+        v4 = ((struct s_1400016d0_33 *)(*(ptr_u *)&g_14ab56e38));
     }
     if (v4 != NULL) {
         v5 = (struct s_142df7850_33 *)sub_144f661b0(v4, 1);

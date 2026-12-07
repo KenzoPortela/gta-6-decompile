@@ -54,7 +54,7 @@ int32_t sub_1434e6880(struct s_1434e6880_0 *a1, int32_t a2, void *a3, uint8_t a4
     v13 = *(uint128_t *)(v12 + 608);
     v14 = *(uint128_t *)(v12 + 656);
     local_f18 = *(uint128_t *)(a1->f0x10_64 + 112);
-    sub_144dc3790(&local_f18, &local_f28, 0);
+    ((uint128_t (*)(FD_ANYARGS))sub_144dc3790)(&local_f18, &local_f28, 0);
     if (v2) {
         return 0;
     }

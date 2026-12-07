@@ -50,7 +50,7 @@ void class_146319530::vf6(uint64_t a2, void *a3)
     if (v1 != NULL) {
         ((struct class_14630eb10 *)(v1))->ctor();
     }
-    v2 = *(ptr_u *)a3;
+    v2 = ((struct class_14630eb10 *)(*(ptr_u *)a3));
     if (v2 != NULL) {
         v2->vt->vf4(v2, 1);
     }
@@ -141,7 +141,7 @@ int32_t class_146319530::vf12(void *a2, void *a3)
     if (!(v4 >= (float)(int32_t)(uint32_t)v1)) {
         return 2;
     }
-    v5 = *(ptr_u *)a2;
+    v5 = ((struct s_142a4b7d0_33 *)(*(ptr_u *)a2));
     v6 = this->f0xc_8;
     if ((v6 & 1) != 0) {
         v7 = (struct s_142a4b7d0_34 *)v5->f0x58_64;
@@ -177,7 +177,7 @@ int32_t class_146319530::vf12(void *a2, void *a3)
     if (((v8 | v11 | (v13 | v15)) & 1) == 0) {
         if ((v2 & 1) != 0 && this->f0xd_8 == 0) {
             if (v4 > (float)(int32_t)(this->f0xa_16 + (uint32_t)v1)) {
-                sub_1418ff730(v5);
+                sub_1418ff730(((struct s_1401f1400_1 *)(v5)));
             }
         }
     } else {
@@ -207,7 +207,7 @@ void *sub_142a4b950(struct s_142a4b950_0 *a1)
     v2 = (void *)a1->f0x70_64;
     if (v1 == 1) {
         if (v2 != NULL) {
-            sub_144d9c130(v2, 104);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 104);
         }
         a1->f0x70_64 = 0;
         v2 = NULL;

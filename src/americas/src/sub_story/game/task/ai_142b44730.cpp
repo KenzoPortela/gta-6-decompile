@@ -10,7 +10,7 @@ struct s_142b44780_0 *sub_142b44730(void)
 {
     struct s_142b44780_0 *v1;
 
-    v1 = (struct s_142b44780_0 *)sub_144d9c160(160, 8);
+    v1 = (struct s_142b44780_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(160, 8);
     if (v1 != NULL) {
         sub_142b44780(v1);
     }
@@ -37,11 +37,11 @@ struct s_142b44780_0 *sub_142b44780(struct s_142b44780_0 *a1)
     v1 = *(v256_t *)&g_146165d20;
     a1->f0x10_64 = 0;
     *(uint128_u *)a1 = 0;
-    *(v256_u *)((void *)a1 + 24) = v1;
-    *(uint64_u *)((void *)a1 + 56) = 0x3e8000003ecccccd;
-    *(uint64_u *)((void *)a1 + 64) = 0x3fc000003dcccccd;
+    *(v256_u *)(((char *)((void *)a1)) + 24) = v1;
+    *(uint64_u *)(((char *)((void *)a1)) + 56) = 0x3e8000003ecccccd;
+    *(uint64_u *)(((char *)((void *)a1)) + 64) = 0x3fc000003dcccccd;
     a1->f0x48_16 = 0;
     ((struct class_146333520 *)((struct class_146333520 *)((uint64_t)a1 + 112)))->ctor();
-    *(v256_u *)((void *)a1 + 76) = *(v256_t *)&g_146165d60;
+    *(v256_u *)(((char *)((void *)a1)) + 76) = *(v256_t *)&g_146165d60;
     return a1;
 }

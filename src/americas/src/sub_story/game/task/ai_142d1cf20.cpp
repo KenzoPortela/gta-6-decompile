@@ -11,7 +11,7 @@ struct class_1463720d0 *sub_142d1cf20(void)
 {
     struct class_1463720d0 *v1;
 
-    v1 = (struct class_1463720d0 *)sub_144d9c160(56, 8);
+    v1 = (struct class_1463720d0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(56, 8);
     if (v1 != NULL) {
         ((struct class_1463720d0 *)(v1))->ctor();
     }
@@ -30,7 +30,7 @@ struct class_1463720d0 *class_1463720d0::ctor()
 {
     uint64_t v1, v2;
 
-    this->vt = (void *)&g_1463720d0;
+    this->vt = ((struct class_1463720d0_vtbl *)((void *)&g_1463720d0));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

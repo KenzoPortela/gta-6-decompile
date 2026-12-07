@@ -8,10 +8,10 @@ struct class_146483760 *sub_14364aa50(void)
 {
     struct class_146483760 *v1;
 
-    v1 = (struct class_146483760 *)sub_144d9c160(24, 8);
+    v1 = (struct class_146483760 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(24, 8);
     if (v1 != NULL) {
         ((struct class_14647d1d0 *)((struct class_14647d1d0 *)v1))->ctor();
-        v1->vt = (void *)&g_146483760;
+        v1->vt = ((struct class_146483760_vtbl *)((void *)&g_146483760));
     }
     return v1;
 }

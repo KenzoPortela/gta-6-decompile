@@ -72,7 +72,7 @@ int32_t sub_143602ee0(struct s_143602ee0_0 *a1, uint32_t a2)
     } else {
         v8 = sub_144e6ea40(v1);
         if (v8 != 0) {
-            v9 = (struct s_140264ac0_0 *)sub_144e6e9f0(v8);
+            v9 = (struct s_140264ac0_0 *)sub_144e6e9f0(((void *)(v8)));
             *(uint8_t *)local_59 = 1;
             sub_140264ac0(v9, 0x565acbe2, local_59, 1);
         }
@@ -84,7 +84,7 @@ int32_t sub_143602ee0(struct s_143602ee0_0 *a1, uint32_t a2)
                 *(uint64_u *)&local_59[9] = v12 + ((uint64_t)v11 << 3);
                 do {
                     *(uint64_u *)&local_59[17] = v12;
-                    v13 = *(ptr_u *)v12;
+                    v13 = ((struct s_140006c10_32 *)(*(ptr_u *)v12));
                     do {
                         v14 = v13->f0xc_32;
                         *(ptr_u *)&local_59[1] = v13;
@@ -93,7 +93,7 @@ int32_t sub_143602ee0(struct s_143602ee0_0 *a1, uint32_t a2)
                         v16 = *(ptr_u *)(*(uint64_u *)&local_59[1] + 16);
                         v17 = 0;
                         do {
-                            v18 = *(ptr_u *)(v16 + v17);
+                            v18 = *(ptr_u *)(((char *)(v16)) + v17);
                             if (v18 == NULL) goto continue_b18;
                             if (((uint8_t (*)(FD_ANYARGS))VCALL(v18, 0))(v18, 0x74593e97)   == 0) goto continue_b18;
                             v19 = (struct s_143602ee0_40 *)sub_144f97130(48);
@@ -130,7 +130,7 @@ int32_t sub_143602ee0(struct s_143602ee0_0 *a1, uint32_t a2)
                             v17 = v17 + 8;
                         } while (v15 != v17);
                     continue_b19:
-                        v13 = *(ptr_u *)(*(uint64_u *)&local_59[1] + 40);
+                        v13 = ((struct s_140006c10_32 *)(*(ptr_u *)(*(uint64_u *)&local_59[1] + 40)));
                     } while (v13 != NULL);
                     v12 = *(uint64_u *)&local_59[17] + 8;
                 } while (v12 != *(uint64_u *)&local_59[9]);

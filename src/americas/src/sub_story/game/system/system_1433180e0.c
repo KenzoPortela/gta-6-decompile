@@ -23,7 +23,7 @@ void sub_1433180f0(void *a1, struct s_1433180f0_1 *a2)
     v1 = a2->f0x18_32;
     if (v1 != 0) {
         sub_1401807d0(local_24, 0x9752184e, v1, 0);
-        if ((uint8_t)sub_140b18a70(local_24, 78)   != 0) {
+        if ((uint8_t)((uint64_t (*)(FD_ANYARGS))sub_140b18a70)(local_24, 78)   != 0) {
             sub_141795010(local_24, 1);
         }
     }

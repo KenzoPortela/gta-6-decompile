@@ -27,10 +27,10 @@ void class_1463e9f70::vf3()
     v4 = 0;
     v5 = *(ptr_u *)&g_14ab83ec0;
     do {
-        v6 = *(uint32_u *)(v2 + v4);
+        v6 = *(uint32_u *)(((char *)(v2)) + v4);
         v7 = v6 == 0;
         v8 = (void *)(v7 ? (uint64_t)v6 : (uint64_t)v5 + v6);
-        if (*(uint8_t *)(v8 + 26) == 1) {
+        if (*(uint8_t *)(((char *)(v8)) + 26) == 1) {
             ((struct class_1463e5410 *)((struct class_1463e5410 *)v8))->vf4((uint64_t)(0));
             v5 = *(ptr_u *)&g_14ab83ec0;
             *(uint8_t *)((v7 ? (uint64_t)v6 : (uint64_t)v5 + v6) + 26) = 0;

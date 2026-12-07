@@ -76,7 +76,7 @@ int32_t sub_14353a120(struct s_14353a120_0 *a1, struct s_14541a640_0 *a2)
             } else {
                 v15 = *(ptr_u *)(v7 + 32);
                 v16 = (v15->f0x40_f32 - v15->f0x30_f32) * as_f32((uint32_t)v14);
-                sub_14541a640(a2, 0,   &v17);
+                ((struct s_14541a640_16 * (*)(FD_ANYARGS))sub_14541a640)(a2, 0,   &v17);
                 v1 = v16 > as_f32((uint32_t)v17) + 0.25f;
             }
         }

@@ -1207,7 +1207,7 @@ L_b264:
         case 0:
             if ((uint32_t)v273 >= *(uint32_u *)&g_14ab45e80) goto L_b297;
             if (v270->f0x30_8 != 1) {
-                sub_1423721a0(0, 188);
+                ((void (*)(FD_ANYARGS))sub_1423721a0)(0, 188);
                 sub_142370c10((uint32_t)v273, 0);
                 goto L_b297;
             }
@@ -1268,7 +1268,7 @@ L_b264:
         case 8: case 9: case 10: case 14:
             goto L_b297;
         case 11:
-            sub_1423721a0(v270->f0x30_8, 188);
+            ((void (*)(FD_ANYARGS))sub_1423721a0)(v270->f0x30_8, 188);
             goto L_b297;
         case 12: case 13:
             goto L_b280;
@@ -1287,7 +1287,7 @@ L_b264:
     }
 L_b280:
     sub_1423721a0(0);
-    sub_142370e70(0);
+    ((void (*)(FD_ANYARGS))sub_142370e70)(0);
     sub_142372030();
 L_b297:
     v285 = *(uint64_u *)&local_168[56];

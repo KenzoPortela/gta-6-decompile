@@ -13,7 +13,7 @@ void *class_146622f10::vf10(void *a2)
     uint32_t local_24;
     uint64_t local_20;
 
-    sub_143b253e0((void *)this + 56, &local_20);
+    sub_143b253e0(((struct s_140324ed0_0 *)(((char *)((void *)this)) + 56)), &local_20);
     v1 = local_20;
     local_24 = 0x3fffff;
     sub_1400bf810(v1, &local_24, 0);

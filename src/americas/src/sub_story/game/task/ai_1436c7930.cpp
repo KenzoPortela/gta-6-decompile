@@ -18,9 +18,9 @@ uint64_t class_146498930::vf162()
     struct s_1436c7930_34 *v3;
     uint32_t v4;
 
-    sub_140986710(this);
+    sub_140986710(((struct class_146495c20 *)(this)));
     this->f0xa60_8 = 0;
-    v1 = (struct s_1436c7930_32 *)sub_140629100(*(uint64_u *)&g_14a9b3e18, 0x137e3a95);
+    v1 = (struct s_1436c7930_32 *)sub_140629100(((struct s_140001200_32 *)(*(uint64_u *)&g_14a9b3e18)), 0x137e3a95);
     if (v1 == NULL) {
         return (uint64_t)v1;
     }

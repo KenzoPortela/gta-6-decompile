@@ -42,10 +42,10 @@ void *class_1464779d0::vf14(void *a2, struct s_14002dec0_36 *a3)
                 v9 = (uint64_t)v7 << 3;
                 v10 = 0;
                 do {
-                    v11 = *(ptr_u *)(v8 + v10);
+                    v11 = *(ptr_u *)(((char *)(v8)) + v10);
                     if (v11 != NULL) {
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 0))(v11, 0x500cc463)   != 0) {
-                            v3 = *(uint32_u *)(v11 + ((uint64_t)this->f0x48_32 << 3) + 32);
+                            v3 = *(uint32_u *)(((char *)(v11)) + ((uint64_t)this->f0x48_32 << 3) + 32);
                             *(uint32_u *)a2 = v3;
                             return a2;
                         }
@@ -65,10 +65,10 @@ void *class_1464779d0::vf14(void *a2, struct s_14002dec0_36 *a3)
                 v15 = (uint64_t)v13 << 3;
                 v16 = 0;
                 do {
-                    v11 = *(ptr_u *)(v14 + v16);
+                    v11 = *(ptr_u *)(((char *)(v14)) + v16);
                     if (v11 != NULL) {
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 0))(v11, 0x500cc463)   != 0) {
-                            v3 = *(uint32_u *)(v11 + ((uint64_t)this->f0x48_32 << 3) + 32);
+                            v3 = *(uint32_u *)(((char *)(v11)) + ((uint64_t)this->f0x48_32 << 3) + 32);
                             *(uint32_u *)a2 = v3;
                             return a2;
                         }

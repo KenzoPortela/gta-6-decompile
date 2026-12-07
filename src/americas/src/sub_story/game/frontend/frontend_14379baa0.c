@@ -11,7 +11,7 @@ struct class_14650b430 *sub_14379baa0(void)
     struct class_14650b430 *v1;
     uint32_t v2;
 
-    v1 = (struct class_14650b430 *)sub_144d9c160(24, 8);
+    v1 = (struct class_14650b430 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(24, 8);
     if (v1 == NULL) {
         return v1;
     }

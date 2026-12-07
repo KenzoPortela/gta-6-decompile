@@ -17,7 +17,7 @@ void class_1463246b0::vf6(uint32_t a2, void *a3)
             v3 = (uint32_t)v1 << 3;
             v4 = 0;
             do {
-                v5 = *(ptr_u *)(v2 + v4);
+                v5 = *(ptr_u *)(((char *)(v2)) + v4);
                 local_48 = *(uint128_t *)a3;
                 VCALL(v5, 6)(v5, 0, &local_48);
                 v4 = v4 + 8;

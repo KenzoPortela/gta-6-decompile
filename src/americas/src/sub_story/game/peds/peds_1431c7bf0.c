@@ -47,10 +47,10 @@ void sub_1431c7bf0(struct s_1431c7bf0_0 *a1, uint128_t a2, uint128_t a3)
     v6 = a1->f0x60_32;
     v7 = a1->f0x80_32;
     local_a8 = *(uint128_t *)((void *)a1 + 80);
-    sub_144edcc50(&local_a8, v6, 1,   &v8);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_a8, v6, 1,   &v8);
     v9 = a1->f0xa0_32;
     local_b8 = *(uint128_t *)((void *)a1 + 144);
-    sub_144edcc50(&local_b8, v9, 1,   &v10);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_b8, v9, 1,   &v10);
     v11 = as_f32((uint32_t)v10) + as_f32((uint32_t)v8);
     *(uint128_t *)local_98 = 0;
     *(uint32_u *)&local_98[16] = v7;

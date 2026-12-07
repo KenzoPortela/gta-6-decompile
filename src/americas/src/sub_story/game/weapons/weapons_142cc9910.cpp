@@ -17,10 +17,10 @@ uint64_t class_146363fd0::vf19(struct s_14004dc20_0 *a2)
 
     v1 = (struct s_142cc9910_32 *)sub_144e6ea00(a2, this->f0x8_32);
     if (v1 != NULL) {
-        v1 = (struct s_142cc9910_32 *)sub_14591a360(*(uint64_u *)(sub_144da10f0(v1->f0x9c_32) + 1616));
+        v1 = (struct s_142cc9910_32 *)sub_14591a360(((struct class_146628a10 *)(*(uint64_u *)(sub_144da10f0(v1->f0x9c_32) + 1616))));
         if (v1 != NULL) {
             v2 = sub_140e4d270(this->f0xc_32, this->f0x10_32);
-            return sub_14178f240(v1, (uint32_t)v2, __noarg);
+            return sub_14178f240(((struct class_146404bd0 *)(v1)), (uint32_t)v2, __noarg);
         }
     }
     return (uint64_t)v1;

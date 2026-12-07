@@ -38,14 +38,14 @@ int8_t class_146361fa0::vf21(struct s_14004dc20_0 *a2, struct s_1401013c0_1 *a3)
             sub_145224ba0(a3, v1, 0);
             return 1;
         }
-        v5 = *(ptr_u *)&g_14abbe2e8;
+        v5 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe2e8));
         v6 = v4 & 0x1ffff;
         v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
         if ((~v7 & v5->f0x30_32) == 0) {
             if ((v7 & 0x7fe0000) == (v4 & 0xfffe0000)) {
                 v8 = (void *)v5->f0x0_64;
                 if (v8 != NULL) {
-                    v1 = v8 + v6 * v5->f0x8_32;
+                    v1 = ((struct s_1400016d0_33 *)(((char *)(v8)) + v6 * v5->f0x8_32));
                 }
             }
         }

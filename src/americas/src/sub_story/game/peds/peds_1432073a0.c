@@ -163,8 +163,8 @@ int8_t sub_1432073a0(struct s_1432073a0_0 *a1, void *a2, void *a3, struct s_1432
     }
     v45 = sub_144fbdf10(*(uint8_t *)(v3->f0x50_64 + 2));
     if ((uint8_t)v45 != 0) {
-        sub_144ed97a0(insert128(v29, v3->f0x7c_16, 0, 16),   &v46);
-        sub_144ed97a0(insert128(v46, v3->f0x7a_16, 0, 16),   &v47);
+        ((int16_t (*)(FD_ANYARGS))sub_144ed97a0)(insert128(v29, v3->f0x7c_16, 0, 16),   &v46);
+        ((int16_t (*)(FD_ANYARGS))sub_144ed97a0)(insert128(v46, v3->f0x7a_16, 0, 16),   &v47);
         v48 = 0.17453292f > as_f32((uint32_t)v46);
         v49 = 0.17453292f > as_f32((uint32_t)v47);
         v50 = v20 ? (uint32_t)v48 : (uint32_t)v49;

@@ -23,12 +23,12 @@ void class_14634dc60::vf19(struct s_140afadc0_1 *a2)
             v3 = this->f0xc_32;
             sub_1413a4900(v1, v2, v3, 0); return;
         }
-        v4 = *(ptr_u *)&g_14abb6918;
-        v2 = *(uint32_u *)(sub_144f01400(*(uint32_u *)(v4->f0x0_64 + (v1->f0x0_32 & 0x1ffff) * v4->f0x8_32 + 156)) + 768);
+        v4 = ((struct s_140004ce0_1 *)(*(ptr_u *)&g_14abb6918));
+        v2 = *(uint32_u *)(((char *)(sub_144f01400(*(uint32_u *)(v4->f0x0_64 + (v1->f0x0_32 & 0x1ffff) * v4->f0x8_32 + 156)))) + 768);
     } else {
         v1 = (struct s_142ce81d0_32 *)a2->f0x108_64;
-        v5 = *(ptr_u *)&g_14abb6918;
-        v2 = *(uint32_u *)(sub_144f01400(*(uint32_u *)(v5->f0x0_64 + (v1->f0x0_32 & 0x1ffff) * v5->f0x8_32 + 156)) + 764);
+        v5 = ((struct s_140004ce0_1 *)(*(ptr_u *)&g_14abb6918));
+        v2 = *(uint32_u *)(((char *)(sub_144f01400(*(uint32_u *)(v5->f0x0_64 + (v1->f0x0_32 & 0x1ffff) * v5->f0x8_32 + 156)))) + 764);
     }
     v3 = 0;
     sub_1413a4900(v1, v2, v3, 0); return;

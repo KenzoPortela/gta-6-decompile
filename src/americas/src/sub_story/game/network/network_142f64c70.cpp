@@ -15,7 +15,7 @@ uint64_t class_1463a02f0::vf23()
         v3 = (uint32_t)v1 << 3;
         v4 = 0;
         do {
-            if ((*(uint8_t *)(*(uint64_u *)(v2 + v4) + 32) & 4) != 0) {
+            if ((*(uint8_t *)(*(uint64_u *)(((char *)(v2)) + v4) + 32) & 4) != 0) {
                 return (v3 & 0xffffffffffffff00) | 1;
             }
             v4 = v4 + 8;
@@ -29,7 +29,7 @@ uint64_t class_1463a02f0::vf23()
     v7 = ((uint64_t)v5 << 3) - 8;
     v8 = 0;
     for (;;) {
-        v9 = *(ptr_u *)(v6 + v8);
+        v9 = *(ptr_u *)(((char *)(v6)) + v8);
         v10 = VCALL(v9, 23)(v9);
         if ((uint8_t)v10 != 0) {
             return v10;

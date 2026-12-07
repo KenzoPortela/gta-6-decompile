@@ -34,7 +34,7 @@ struct s_1427f07c0_16 *sub_1427f07c0(void)
 {
     struct s_1427f07c0_16 *v1;
 
-    v1 = (struct s_1427f07c0_16 *)sub_144d9c160(12, 4);
+    v1 = (struct s_1427f07c0_16 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(12, 4);
     if (v1 != NULL) {
         v1->f0x8_32 = 0;
         v1->f0x0_32 = 0;
@@ -102,7 +102,7 @@ void *sub_1427f0910(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(64, 8);
+    v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(64, 8);
     if (v1 != NULL) {
         *(v256_u *)(v1 + 28) = v256(0, 0, 0, 0);
         *(v256_u *)v1 = v256(0, 0, 0, 0);

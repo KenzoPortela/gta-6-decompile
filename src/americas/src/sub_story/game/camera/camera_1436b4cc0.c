@@ -22,6 +22,6 @@ uint64_t class_1464afea0__vf63(uint64_t a1, struct s_1436b4cc0_1 *a2)
     if ((uint8_t)sub_14506d5a0(v1) != 0) {
         sub_145896810(a2);
     }
-    sub_14088b860(a2,   &v3);
+    ((void (*)(FD_ANYARGS))sub_14088b860)(a2,   &v3);
     return sub_14191d9b0(a2, v3, 0);
 }

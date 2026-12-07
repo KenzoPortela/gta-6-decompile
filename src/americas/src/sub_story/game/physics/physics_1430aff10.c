@@ -48,7 +48,7 @@ int8_t sub_1430aff10(struct class_1463c9130 *a1)
     if (0.0f > a1->f0x45c_f32) {
         v1 = 1;
     } else {
-        sub_1430b0890(a1,   &v2);
+        ((void (*)(FD_ANYARGS))sub_1430b0890)(a1,   &v2);
         if (0.0f >= as_f32((uint32_t)v2)) {
             v1 = 0;
         } else {
@@ -354,7 +354,7 @@ L_b5:
     *(uint128_t *)local_e18 = v_fsub32x4(v5, v4);
     local_e28 = v_shuffle32x4(v20, v20, 0, 0, 0, 0);
     *(uint128_t *)&local_e18[16] = v_fadd32x4(v5, v4);
-    sub_1453159b0(v14, local_e18, &local_e28, 0);
+    ((void (*)(FD_ANYARGS))sub_1453159b0)(v14, local_e18, &local_e28, 0);
     v21 = (struct s_140ea24e0_1 *)VCALL(a4, 1)(a4, local_e18, &local_e28, 0);
     if (v21 == NULL) {
         sub_144f64030(local_8e8, a3, 0);

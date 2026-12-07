@@ -24,7 +24,7 @@ struct class_146223e70 *class_146223e70::vf140()
     if (v4 == 0x1ffff) {
         v5 = NULL;
     } else {
-        v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
+        v6 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
         if (v6 == NULL) {
             v5 = NULL;
         } else {
@@ -34,6 +34,6 @@ struct class_146223e70 *class_146223e70::vf140()
         }
     }
     ((struct class_146223e70 *)(v1))->ctor(v5, v3);
-    sub_140871aa0(this, v1);
+    sub_140871aa0(((struct class_146215cb0 *)(this)), ((struct class_1462239f0 *)(v1)));
     return v1;
 }

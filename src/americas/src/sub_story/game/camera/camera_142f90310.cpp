@@ -19,7 +19,7 @@ void class_1463b5c60::vf61(struct s_1400016d0_33 *a2, uint8_t a3, uint8_t a4)
     if (((uint8_t)v1 & 1) == 0) {
         return;
     }
-    if ((uint8_t)sub_14177d840(v1, this->f0x2298_64, a4) == 0) {
+    if ((uint8_t)sub_14177d840(v1, ((struct s_1403c5e10_32 *)(this->f0x2298_64)), a4) == 0) {
         return;
     }
     if ((this->f0x2942_8 & 4) != 0) {
@@ -40,7 +40,7 @@ void class_1463b5c60::vf61(struct s_1400016d0_33 *a2, uint8_t a3, uint8_t a4)
         return;
     }
 L_142f90384:
-    ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf61(sub_14134d000(this), a3, a4);
+    ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf61(((struct s_1400016d0_33 *)(sub_14134d000(this))), a3, a4);
     this->f0x2942_8 = this->f0x2942_8 | 4;
     return;
 }

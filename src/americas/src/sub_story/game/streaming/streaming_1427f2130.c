@@ -45,7 +45,7 @@ struct s_1427f2130_0 *sub_1427f2130(struct s_1427f2130_0 *a1, uint32_t a2)
         }
     }
     if (a2 != 0) {
-        sub_144d9c130(a1, 96);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 96);
     }
     return a1;
 }

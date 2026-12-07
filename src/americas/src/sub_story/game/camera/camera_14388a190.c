@@ -38,7 +38,7 @@ void sub_14388a190(struct s_14388a190_0 *a1, struct s_14388a190_1 *a2)
     }
     sub_14501bda0(a2->f0x308_64, a2->f0x2a45_8, &local_50, a2->f0x2d98_16, a2->f0x2d9a_8);
     v2 = *(uint32_u *)&g_14a9b3f50;
-    sub_144db8640(sub_14501bc50(local_50), 0, v2,   &v3);
+    ((uint64_t (*)(FD_ANYARGS))sub_144db8640)(sub_14501bc50(local_50), 0, v2,   &v3);
     if (!(as_f32((uint32_t)v3) > 0.0f)) {
         return;
     }

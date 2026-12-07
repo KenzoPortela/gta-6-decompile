@@ -88,7 +88,7 @@ void sub_142b08290(struct s_142b08290_0 *a1)
         if (v3 != 0) {
             ((fn_t)v3)(((uint64_t)v2 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v2, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 104);
     }
     v4 = (struct s_142b08290_33 *)sub_144f97130(104);
     if (v4 != NULL) {
@@ -112,7 +112,7 @@ void sub_142b08290(struct s_142b08290_0 *a1)
         if (v7 != 0) {
             ((fn_t)v7)(((uint64_t)v6 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v6, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 104);
     }
     v8 = (struct s_142b08290_36 *)sub_144f97130(104);
     if (v8 != NULL) {
@@ -133,7 +133,7 @@ void sub_142b08290(struct s_142b08290_0 *a1)
         if (v11 != 0) {
             ((fn_t)v11)(((uint64_t)v10 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v10, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 104);
     }
     v12 = (struct s_142b08290_38 *)sub_144f97130(104);
     if (v12 != NULL) {
@@ -155,7 +155,7 @@ void sub_142b08290(struct s_142b08290_0 *a1)
         if (v15 != 0) {
             ((fn_t)v15)(((uint64_t)v14 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v14, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v14, 104);
     }
     v16 = (struct s_142b08290_40 *)sub_144f97130(104);
     if (v16 != NULL) {
@@ -178,7 +178,7 @@ void sub_142b08290(struct s_142b08290_0 *a1)
         if (v19 != 0) {
             ((fn_t)v19)(((uint64_t)v18 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v18, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 104);
     }
     v20 = (struct s_142b08290_42 *)sub_144f97130(104);
     if (v20 != NULL) {
@@ -201,7 +201,7 @@ void sub_142b08290(struct s_142b08290_0 *a1)
         if (v23 != 0) {
             ((fn_t)v23)(((uint64_t)v22 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v22, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v22, 104);
     }
     v24 = (struct s_142b08290_44 *)sub_144f97130(104);
     if (v24 != NULL) {

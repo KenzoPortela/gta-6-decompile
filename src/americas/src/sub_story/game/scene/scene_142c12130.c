@@ -95,7 +95,7 @@ void sub_142c12260(struct s_142c12260_0 *a1, struct s_142c12260_1 *a2, uint32_t 
         local_ec = 0;
         if ((uint8_t)sub_1400746e0(v9, *(uint32_u *)(v5 - 8), &local_ec) == 0) goto continue_b17;
         v10 = local_ec;
-        sub_144e25fc0(a2, v10,   &v11);
+        ((uint64_t (*)(FD_ANYARGS))sub_144e25fc0)(a2, v10,   &v11);
         v12 = f32_unordered(as_f32((uint32_t)v11), v8);
         if (f32_lessgreater(as_f32((uint32_t)v11), v8) || v12) {
             v13 = *(float_u *)v7;

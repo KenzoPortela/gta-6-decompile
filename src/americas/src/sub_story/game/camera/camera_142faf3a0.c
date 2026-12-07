@@ -68,7 +68,7 @@ void sub_142faf3a0(struct s_142faf3a0_0 *a1)
                 }
                 break;
             case 1:
-                if ((uint8_t)sub_145dafbd0(v3, v4) != 0) {
+                if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_145dafbd0)(v3, v4) != 0) {
                     return;
                 }
                 v4 = (struct s_142faf3a0_32 *)a1->f0x8_64;
@@ -94,7 +94,7 @@ void sub_142faf3a0(struct s_142faf3a0_0 *a1)
                 }
                 break;
             case 2:
-                if ((uint8_t)sub_145dafc30(v3, v4) != 0) {
+                if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_145dafc30)(v3, v4) != 0) {
                     return;
                 }
                 v4 = (struct s_142faf3a0_32 *)a1->f0x8_64;

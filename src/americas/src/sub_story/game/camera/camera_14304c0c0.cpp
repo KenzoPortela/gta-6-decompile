@@ -13,7 +13,7 @@ uint64_t class_146623e40::vf132()
     if (v1 != NULL) {
         v1 = (struct s_14304c0c0_32 *)sub_144fdf400(v1->f0x9c_32);
         if (v1 != NULL) {
-            return sub_1404dfa80(v1, this->f0x128_8);
+            return sub_1404dfa80(((struct class_14651f600 *)(v1)), this->f0x128_8);
         }
     }
     return (uint64_t)v1;

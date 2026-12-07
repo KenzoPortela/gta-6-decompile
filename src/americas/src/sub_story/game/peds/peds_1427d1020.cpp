@@ -17,7 +17,7 @@ struct s_144fd9d80_16 *sub_1427d1020(void)
     struct s_144fd9d80_16 *v2;
     uint64_t local_10;
 
-    sub_1427efd10(&g_1478acc88);
+    sub_1427efd10(((struct s_140003fc0_0 *)(&g_1478acc88)));
     v1 = *(uint64_u *)&g_1478acc90;
     sub_144fc9930(&local_10, 0);
     if (v1 != 0) {
@@ -35,7 +35,7 @@ uint64_t sub_1427d1070(void)
 
 uint64_t sub_1427d1080(void)
 {
-    return sub_1406d14d0(&g_146918080);
+    return sub_1406d14d0(((struct s_1410dc7e0_33 *)(&g_146918080)));
 }
 
 uint64_t sub_1427d1090(void)

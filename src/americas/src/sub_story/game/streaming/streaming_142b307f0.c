@@ -40,7 +40,7 @@ void sub_142b307f0(uint32_t a1)
         if (v4 != 0) {
             sub_144d9c130(v4);
         }
-        sub_144d9c130(v1, 80);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 80);
         *(uint64_u *)&g_14a922f78 = 0;
     } else if (a1 == 8) {
         v5 = (void *)(*(uint64_u *)&g_14a922f78 + 32);

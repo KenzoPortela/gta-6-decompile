@@ -7,7 +7,7 @@ struct s_142aea620_0 *sub_142aea5e0(void)
 {
     struct s_142aea620_0 *v1;
 
-    v1 = (struct s_142aea620_0 *)sub_144d9c160(320, 16);
+    v1 = (struct s_142aea620_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(320, 16);
     if (v1 != NULL) {
         sub_142aea620(v1);
     }

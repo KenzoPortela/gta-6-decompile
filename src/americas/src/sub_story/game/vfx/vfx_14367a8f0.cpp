@@ -13,21 +13,21 @@ struct class_146488bd0 *class_146488bd0::deleting_dtor(uint32_t a2)
     uint32_t v2;
     uint64_t v3, v4;
 
-    this->vt = (void *)&g_146484b60;
+    this->vt = ((struct class_146488bd0_vtbl *)((void *)&g_146484b60));
     v1 = (struct s_143180ec0_0 *)this->f0x20_64;
     v2 = this->f0x1c_32;
     if (v2 != 0) {
         v3 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 4);
         do {
             sub_143180ec0(v1);
-            v1 = (void *)v1 + 24;
+            v1 = ((struct s_141191ba0_0 *)(((char *)((void *)v1)) + 24));
             v3 = v3 - 24;
         } while (v3 != 0);
         v1 = (struct s_143180ec0_0 *)this->f0x20_64;
     }
     this->f0x1c_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x18_32 = 0;
     this->f0x20_64 = 0;
@@ -39,7 +39,7 @@ struct class_146488bd0 *class_146488bd0::deleting_dtor(uint32_t a2)
     this->f0x8_32 = 0;
     this->f0x10_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(this, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 56);
     }
     return this;
 }

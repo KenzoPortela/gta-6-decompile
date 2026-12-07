@@ -165,7 +165,7 @@ void sub_143163910(struct s_143163910_0 *a1, uint32_t a2, uint64_t a3)
                     v34 = *(ptr_u *)v22;
                     if (v34 != NULL) {
                         sub_14024d710(*(uint64_u *)v34);
-                        sub_144d9c130(v34, 16);
+                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v34, 16);
                     }
                     *(uint64_u *)v22 = 0;
                     v35 = v22 + 8;

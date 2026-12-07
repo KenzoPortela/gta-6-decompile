@@ -29,7 +29,7 @@ uint64_t class_1464faf10::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL || (uint8_t)(v1->f0xfa_8 - 5) > 1) {
         v2 = 0;
     } else {
-        sub_144e40a00(sub_144db7a10(v1->f0x9c_32), &local_e8);
+        sub_144e40a00(((struct class_14653e240 *)(sub_144db7a10(v1->f0x9c_32))), &local_e8);
         if (this->f0x18_8 == 0) {
             v3 = local_e8;
         } else {
@@ -37,9 +37,9 @@ uint64_t class_1464faf10::vf4(struct s_14004dc20_0 *a2)
             *(uint32_u *)&local_a8[32] = 0x3f800000;
             *(uint128_t *)&local_a8[48] = 0;
             *(v256_u *)local_a8 = v4;
-            local_d8 = *(uint128_t *)((void *)v1 + 112);
+            local_d8 = *(uint128_t *)(((char *)((void *)v1)) + 112);
             sub_144dc3790(&local_d8, local_c8);
-            sub_144e8f840(&local_b8, local_c8, 7, local_a8);
+            sub_144e8f840(&local_b8, local_c8, 7, ((struct s_142371a90_2 *)(local_a8)));
             v5 = local_b8;
             v6 = local_e8;
             v7 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);

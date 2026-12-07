@@ -6,5 +6,5 @@
 
 uint64_t class_146309550::vf5()
 {
-    return sub_142985410(this->f0x10_32);
+    return ((uint64_t)(sub_142985410(this->f0x10_32)));
 }

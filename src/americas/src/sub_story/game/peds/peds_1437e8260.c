@@ -121,5 +121,5 @@ void sub_1437e8480(struct s_14300cfb0_0 *a1, void *a2, uint32_t a3)
         return;
     }
     *(uint64_u *)(a2 + ((uint64_t)(uint32_t)sub_14156cc80(*(uint64_u *)v1) << 3)) = 0;
-    sub_144d9c130(v1, 80); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 80); return;
 }

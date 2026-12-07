@@ -24,7 +24,7 @@ void sub_143617e60(uint32_t a1)
         do {
             v6 = *(uint64_u *)(v3 + v5 + 16);
             if (v6 != 0) {
-                sub_144d9c130(v6, 76);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 76);
             }
             v5 = v5 + 40;
         } while (v4 != v5);
@@ -32,7 +32,7 @@ void sub_143617e60(uint32_t a1)
             sub_144d9c130(v3);
         }
     }
-    sub_144d9c130(v1, 24);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 24);
     *(uint64_u *)&g_148ef8c38 = 0;
     return;
 }

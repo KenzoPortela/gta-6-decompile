@@ -41,7 +41,7 @@ void sub_142f8e380(void *a1, struct s_141083560_0 *a2)
                 v10 = rsqrtps(v9);
                 v11 = v_fcmp_olt32x4(0, v9) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v10, v10), v9), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v10, v10), v6);
                 v12 = atan2f(v11 ^ u128(0x8000000080000000, 0x8000000080000000), v_shuffle32x4(v11, v11, 1, 1, 7, 7));
-                sub_140be3690(  &v13);
+                ((void (*)(FD_ANYARGS))sub_140be3690)(  &v13);
                 v14 = as_f32((uint32_t)v13) + as_f32((uint32_t)v12);
                 v15 = v_select32x4(insert128(v13, (uint32_t)-(int32_t)(v14 <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v14 + 3.1415927f), insert128(v13, as_u32(v14), 0, 32), insert128(v13, as_u32(v14 + 6.2831855f), 0, 32)), insert128(v13, as_u32(v14 + -6.2831855f), 0, 32));
                 v16 = cosf(v15);

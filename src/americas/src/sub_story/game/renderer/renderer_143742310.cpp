@@ -39,7 +39,7 @@ uint64_t class_1465efb60::vf4(struct s_14004dc20_0 *a2)
     }
     v5 = (struct s_143742310_34 *)sub_144da10f0(v3);
     if (v5 != NULL) {
-        v6 = (struct s_140c723d0_0 *)sub_145203960(v5->f0x650_64, v5->f0x660_64, 114, 1);
+        v6 = (struct s_140c723d0_0 *)sub_145203960(((void *)(v5->f0x650_64)), ((void *)(v5->f0x660_64)), 114, 1);
         if (v6 != NULL) {
             v7 = sub_140c723d0(v6, this->f0x1c_8);
             if (!(this->f0x14_f32 > as_f32((uint32_t)v7))) {

@@ -38,7 +38,7 @@ void sub_142751400(struct s_142751400_0 *a1, struct s_142751400_1 *a2, uint8_t a
     if ((v3 & 1) != (uint8_t)v5) {
         v6 = a1->f0x34_32 & 0xfffffffe;
         a1->f0x34_32 = v5 | v6;
-        sub_1409ad760(a1, (uint8_t)v6);
+        ((void (*)(FD_ANYARGS))sub_1409ad760)(a1, (uint8_t)v6);
     }
     if (a3 != 0) {
         v7 = (struct s_142751400_32 *)sub_144f99da0(a1->f0x9c_32);

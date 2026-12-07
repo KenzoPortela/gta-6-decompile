@@ -697,7 +697,7 @@ __regs_t sub_142aa3790(struct s_142aa3790_0 *a1, uint64_t a2, uint32_t a3)
             }
         }
         sub_142aa38e0(local_40, a2, a3);
-        sub_140add3d0(a1, local_40,   &xmm0,   &rax);
+        ((int32_t (*)(FD_ANYARGS))sub_140add3d0)(a1, local_40,   &xmm0,   &rax);
         break;
     continue_142aa37fa:
         v4 = v4 + 144;

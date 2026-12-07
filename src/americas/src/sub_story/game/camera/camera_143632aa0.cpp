@@ -19,7 +19,7 @@ int8_t class_146480500::vf11()
     v3 = (uint64_t)v1 << 3;
     v4 = 0;
     for (;;) {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = ((struct s_140001830_35 *)(*(ptr_u *)(((char *)(v2)) + v4)));
         if (v5 != NULL && v5->f0x10_64 != 0) break;
         v4 = v4 + 8;
         if (v3 == v4) {

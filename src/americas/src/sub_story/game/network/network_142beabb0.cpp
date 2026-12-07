@@ -10,21 +10,21 @@ struct class_14633ed90 *class_14633ed90::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 32);
     }
     return this;
 }
 
 struct class_14659e650 *class_14633ed90__vf2(void)
 {
-    return *(ptr_u *)&g_1469c9428;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_1469c9428));
 }
 
 void class_14633ed90::dtor()
 {
     void *v1, *v2, *v3;
 
-    this->vt = (void *)&g_14633ed90;
+    this->vt = ((struct class_14633ed90_vtbl *)((void *)&g_14633ed90));
     v1 = (void *)this->f0x8_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);

@@ -9,7 +9,7 @@ int32_t class_14636aae0::vf23()
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)(sub_142d2ad20(this->f0x8_64) + 16);
+    v1 = *(uint32_u *)(((char *)(sub_142d2ad20(((void *)(this->f0x8_64))))) + 16);
     return v1;
 }
 
@@ -19,15 +19,15 @@ struct class_1463710d8 *class_14636aae0::vf54()
     struct class_1463710d8 *v2;
     uint32_t v3, v4;
 
-    v1 = (struct s_142d2acb0_32 *)sub_142d2ad20(this->f0x8_64);
+    v1 = (struct s_142d2acb0_32 *)sub_142d2ad20(((void *)(this->f0x8_64)));
     v2 = (struct class_1463710d8 *)sub_144f97130(96);
     if (v2 != NULL) {
         *(v256_u *)&v2->f0x40_32 = v256(0, 0, 0, 0);
-        *(v256_u *)((void *)v2 + 40) = v256(0, 0, 0, 0);
-        *(v256_u *)((void *)v2 + 8) = v256(0, 0, 0, 0);
-        v2->vt = (void *)&g_1463710d8;
+        *(v256_u *)(((char *)((void *)v2)) + 40) = v256(0, 0, 0, 0);
+        *(v256_u *)(((char *)((void *)v2)) + 8) = v256(0, 0, 0, 0);
+        v2->vt = ((struct class_1463710d8_vtbl *)((void *)&g_1463710d8));
         v2->f0x58_32 = 0;
-        *(uint128_u *)((void *)v2 + 72) = 0;
+        *(uint128_u *)(((char *)((void *)v2)) + 72) = 0;
     }
     v3 = v1->f0x8_32;
     if (v3 != 0) {

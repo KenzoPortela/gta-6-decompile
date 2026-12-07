@@ -64,7 +64,7 @@ void sub_1427fb240(struct s_1427fb240_0 *a1, void *a2)
                         v15 = (void *)v12->f0x0_64;
                         if (v15 != NULL) {
                             v16 = v15 + v12->f0x8_32 * (uint32_t)v2;
-                            sub_1427fb420(a1, a2, v16,   &v17);
+                            ((uint128_t (*)(FD_ANYARGS))sub_1427fb420)(a1, a2, v16,   &v17);
                             v18 = as_f32((uint32_t)v10) * as_f32((uint32_t)v17);
                             v19 = insert128(v10, as_u32(v18), 0, 32);
                             v20 = f32_unordered(v18, 0.0f);

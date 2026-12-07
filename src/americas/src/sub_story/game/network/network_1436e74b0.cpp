@@ -14,11 +14,11 @@ uint64_t class_1464a5a50::vf61()
     uint64_t local_28;
     uint8_t local_20[32];
 
-    v1 = sub_144f200a0(this->f0x58_32);
+    v1 = ((uint64_t)(sub_144f200a0(this->f0x58_32)));
     *(ptr_u *)local_20 = &local_28;
     *(ptr_u *)&local_20[8] = (void *)sub_1436e7540;
     local_28 = v1;
     *(ptr_u *)&local_20[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    return sub_1402e5b80(4, local_20);
+    return ((uint64_t)(sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_20)))));
 }

@@ -8,7 +8,7 @@ void *sub_1427ec410(void *a1, uint32_t a2)
 {
     sub_1403c9020(a1 + 128);
     if (a2 != 0) {
-        sub_144d9c130(a1, 152);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 152);
     }
     return a1;
 }

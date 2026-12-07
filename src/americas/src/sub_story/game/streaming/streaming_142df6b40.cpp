@@ -15,7 +15,7 @@ uint64_t class_14637d760::vf29(uint64_t a2, void *a3)
     v1 = *(uint32_u *)a3;
     v2 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)v1 << 4);
     if (*(uint16_u *)(v2 + 8) == (uint16_t)(v1 >> 16)) {
-        v3 = *(ptr_u *)v2;
+        v3 = ((struct s_142df6b40_33 *)(*(ptr_u *)v2));
         if (v3 != NULL) {
             v4 = (struct s_142df6b40_34 *)v3->f0x48_64;
             if (((v4 == NULL) | ((v3->f0x154_8 & 1) == 0)) == 0) {

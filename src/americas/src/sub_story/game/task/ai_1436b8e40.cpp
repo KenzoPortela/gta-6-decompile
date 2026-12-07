@@ -16,5 +16,5 @@ uint64_t class_1464a4a60::vf71(struct s_1401af510_1 *a2, void *a3)
             a2->f0xaf_8 = 0;
         }
     }
-    return sub_141207b90(a2);
+    return sub_141207b90(((struct s_141207b90_0 *)(a2)));
 }

@@ -28,9 +28,9 @@ int8_t class_1464f5d50::vf4(struct s_14004dc20_0 *a2)
     if (v3 != NULL) {
         v4 = sub_144f3aef0(v2);
         if (v4 != 0) {
-            v5 = sub_14068e100(v4 + 1232, 101);
+            v5 = sub_14068e100(((void *)(v4 + 1232)), 101);
             if ((uint32_t)v5 != 0) {
-                v6 = (uint32_t)sub_144dc06c0((uint32_t)v5, 101);
+                v6 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v5, 101);
                 return (float)v6 * 0.001f > v3->f0x3c_f32;
             }
         }

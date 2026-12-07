@@ -23,9 +23,9 @@ int32_t class_1464fc530::vf4(struct s_14004dc20_0 *a2)
     v2 = v1->f0x9c_32;
     v3 = (struct s_143710e40_33 *)sub_144eb3780(v2);
     if (v3 != NULL && (v3->f0x14_8 & 0x20) != 0) {
-        v4 = sub_144eb3550(v2);
+        v4 = ((uint64_t)(sub_144eb3550(v2)));
         if (v4 != 0) {
-            return sub_14505a940(v4 + 128, 13);
+            return sub_14505a940(((void *)(v4 + 128)), 13);
         }
     }
     return 0;

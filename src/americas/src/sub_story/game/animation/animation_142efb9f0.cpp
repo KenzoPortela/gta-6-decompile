@@ -8,5 +8,5 @@
 
 void class_1463adae0::vf1(struct s_140163360_0 *a2)
 {
-    sub_1417ab090(a2, (void *)this + 8, *(uint32_u *)&g_14abbef40); return;
+    sub_1417ab090(a2, ((char *)((void *)this)) + 8, *(uint32_u *)&g_14abbef40); return;
 }

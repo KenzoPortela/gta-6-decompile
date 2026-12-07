@@ -37,7 +37,7 @@ int32_t class_1463af270::vf27(int32_t a2, uint32_t a3)
                 if (a3 != 0) {
                     return 0;
                 }
-                v1 = *(ptr_u *)&g_14ab56668;
+                v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
                 v2 = v1->f0x20_64;
                 for (;;) {
                     if ((uint32_t)v2 == 0x1fffe) {
@@ -60,12 +60,12 @@ int32_t class_1463af270::vf27(int32_t a2, uint32_t a3)
                 if (v9 == NULL) {
                     __trap("bp");
                 }
-                v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+                v10 = ((struct class_1463bbf80 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
                 if (v1->f0x18_64 != 0) {
                     sub_14004c030(v1, v10);
                 }
                 ((struct class_1463bbf80 *)(v10))->ctor(0, 0, 1, 0);
-                sub_14020d670(this, v10, 0);
+                sub_14020d670(((struct class_1463ca1c0 *)(this)), ((struct class_1463ca1c0 *)(v10)), 0);
                 return 0;
             }
             if (a2 != 0) {
@@ -79,13 +79,13 @@ int32_t class_1463af270::vf27(int32_t a2, uint32_t a3)
                 if ((this->f0xca_8 & 1) == 0) {
                     return 0;
                 }
-                sub_14546c910(this, 1);
+                sub_14546c910(((struct class_1463ca1c0 *)(this)), 1);
                 return 0;
             }
             if (a3 != 0) {
                 return 0;
             }
-            v11 = *(ptr_u *)&g_14ab56668;
+            v11 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
             v12 = v11->f0x20_64;
             for (;;) {
                 if ((uint32_t)v12 == 0x1fffe) {
@@ -108,12 +108,12 @@ int32_t class_1463af270::vf27(int32_t a2, uint32_t a3)
             if (v19 == NULL) {
                 __trap("bp");
             }
-            v10 = v19 + v11->f0x8_32 * (uint32_t)v12;
+            v10 = ((struct class_1463bbf80 *)(((char *)(v19)) + v11->f0x8_32 * (uint32_t)v12));
             if (v11->f0x18_64 != 0) {
                 sub_14004c030(v11, v10);
             }
             ((struct class_1466dac00 *)((struct class_1466dac00 *)v10))->ctor_2(0);
-            sub_14020d670(this, v10, 0);
+            sub_14020d670(((struct class_1463ca1c0 *)(this)), ((struct class_1463ca1c0 *)(v10)), 0);
             return 0;
         }
         if (a3 == 1) {

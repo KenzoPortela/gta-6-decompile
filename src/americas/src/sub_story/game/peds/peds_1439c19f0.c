@@ -47,7 +47,7 @@ __regs_t sub_1439c19f0(struct s_1439c19f0_0 *a1, struct s_1439c19f0_1 *a2)
     if ((a1->f0x5_8 & 1) != 0) {
         return __tailcall(sub_140999a30(a1, 2));
     }
-    v5 = sub_1439c1aa0(v2,   &xmm0);
+    v5 = ((int32_t (*)(FD_ANYARGS))sub_1439c1aa0)(v2,   &xmm0);
     if ((uint8_t)v5 == 0) {
         v2 = (struct s_1439c1aa0_0 *)sub_144e23920(a2->f0x9c_32);
         if ((uint8_t)(uint64_t)v2 != 0 || (uint8_t)v4 != 1) {

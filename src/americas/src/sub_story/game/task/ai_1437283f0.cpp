@@ -20,7 +20,7 @@ int32_t class_1464f1d90::vf4()
     struct s_1437283f0_35 *v7;
     uint32_t local_1c;
 
-    v1 = *(ptr_u *)&g_14ab56e38;
+    v1 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
     if (v1 == NULL) {
         return 0;
     }

@@ -5,5 +5,5 @@
 
 void sub_142f56340(void)
 {
-    sub_142f56350(0); return;
+    ((void (*)(FD_ANYARGS))sub_142f56350)(0); return;
 }

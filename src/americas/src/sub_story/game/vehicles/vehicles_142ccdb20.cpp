@@ -17,7 +17,7 @@ void class_1463628c0::vf19(struct s_14004dc20_0 *a2)
     struct s_142ccdb20_33 *v3;
     struct s_142ccdb20_34 *v4;
 
-    v1 = *(uint32_u *)(sub_144e6ea00(a2, this->f0x8_32) + 156);
+    v1 = *(uint32_u *)(((char *)(sub_144e6ea00(a2, this->f0x8_32))) + 156);
     v2 = (struct s_1403e6780_0 *)sub_1403e6730(v1);
     if (v2 == NULL) {
         return;
@@ -26,8 +26,8 @@ void class_1463628c0::vf19(struct s_14004dc20_0 *a2)
     if (v3 != NULL) {
         v4 = (struct s_142ccdb20_34 *)v3->f0x1250_64;
         if (v4 != NULL && v4->f0x480_32 == 13) {
-            sub_141815360(v4, this->f0xc_32);
-            sub_141813f20(v4, this->f0xc_32); return;
+            sub_141815360(((struct class_1465ad3a0 *)(v4)), this->f0xc_32);
+            sub_141813f20(((struct class_1465ad3a0 *)(v4)), this->f0xc_32); return;
         }
     }
     return;

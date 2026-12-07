@@ -31,7 +31,7 @@ int8_t sub_142cef300(struct s_142cef300_0 *a1, uint32_t a2)
     }
     v3 = (struct s_140047dc0_0 *)VCALL(a1, 82)(a1);
     if (v3 != NULL) {
-        sub_14002cac0(v3, local_28, a2,   &v2);
+        ((int8_t (*)(FD_ANYARGS))sub_14002cac0)(v3, local_28, a2,   &v2);
         if (*(uint8_t *)local_28 != 0) {
             return 1;
         }

@@ -82,7 +82,7 @@ void sub_14335bcb0(struct s_14335bcb0_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
     if (v17 != NULL) {
         v18 = (void *)a6;
         *(uint64_u *)v16 = sub_1420ac060(v17);
-        sub_1420abfe0(v17,   &v19);
+        ((void (*)(FD_ANYARGS))sub_1420abfe0)(v17,   &v19);
         *(uint64_u *)*(uint64_u *)&local_84[4] = v19;
         v20 = (void *)a7;
         *(uint32_u *)v18 = v17->f0x8_32;
@@ -102,7 +102,7 @@ L_b16:
     if (local_89 != 0) {
         v23 = (struct s_1420abfe0_0 *)sub_14405b650(v11, 150, 0);
         if (v23 != NULL) {
-            sub_1420abfe0(v23,   &v24);
+            ((void (*)(FD_ANYARGS))sub_1420abfe0)(v23,   &v24);
             if (v24 != 0) {
                 *(uint64_u *)*(uint64_u *)&local_84[4] = v24;
             }

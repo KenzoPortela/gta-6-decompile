@@ -35,7 +35,7 @@ int32_t class_146356d40::vf4(struct s_14004dc20_0 *a2)
     if (v2 == 0x1ffff) {
         v3 = 0;
     } else {
-        v4 = *(ptr_u *)&g_14abb6918;
+        v4 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
         v5 = v2 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
         if ((~v6 & v4->f0x30_32) != 0) {
@@ -47,11 +47,11 @@ int32_t class_146356d40::vf4(struct s_14004dc20_0 *a2)
             if (v7 == NULL) {
                 v3 = 0;
             } else {
-                v8 = (struct s_14373b760_34 *)sub_144fc0920(*(uint32_u *)(v7 + v5 * v4->f0x8_32 + 156));
+                v8 = (struct s_14373b760_34 *)sub_144fc0920(*(uint32_u *)(((char *)(v7)) + v5 * v4->f0x8_32 + 156));
                 if (v8 == NULL) {
                     v3 = 0;
                 } else {
-                    v9 = sub_140113b30(v8->f0x14_32, v8->f0x18_64);
+                    v9 = ((uint64_t)(sub_140113b30(v8->f0x14_32, ((void *)(v8->f0x18_64)))));
                     if (v9 == 0) {
                         v3 = 0;
                     } else {
@@ -60,7 +60,7 @@ int32_t class_146356d40::vf4(struct s_14004dc20_0 *a2)
                         if (v11 == 0x1ffff) {
                             v3 = 0;
                         } else {
-                            v12 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v10 >> 17) & 0x1f) << 3));
+                            v12 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v10 >> 17) & 0x1f) << 3))));
                             if (v12 == NULL) {
                                 v3 = 0;
                             } else {
@@ -78,7 +78,7 @@ int32_t class_146356d40::vf4(struct s_14004dc20_0 *a2)
                                         } else {
                                             v16 = this->f0x10_f32;
                                             v17 = (uint128_t)as_u32(v16 * v16);
-                                            local_58 = *(uint128_t *)(v15 + (uint32_t)v11 * v12->f0x8_32 + 112);
+                                            local_58 = *(uint128_t *)(((char *)(v15)) + (uint32_t)v11 * v12->f0x8_32 + 112);
                                             sub_144dc3790(&local_58, &local_38);
                                             local_68 = *(uint128_t *)(v9 + 112);
                                             sub_144dc3790(&local_68, &local_48);

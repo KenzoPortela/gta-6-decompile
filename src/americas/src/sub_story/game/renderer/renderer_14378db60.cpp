@@ -20,7 +20,7 @@ int8_t class_14650e9d0::vf5(struct s_140086830_43 *a2)
     void *v5;
     uint32_t local_24;
 
-    v1 = (struct s_14378db60_33 *)sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8);
+    v1 = (struct s_14378db60_33 *)sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8);
     v2 = this->f0x14_32;
     if ((v2 & 1) == 0) {
         v3 = v1;
@@ -54,7 +54,7 @@ L_b6:
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
         local_24 = 0;
     }
-    sub_1406d56b0(v3, &local_24);
+    sub_1406d56b0(((struct s_1406d3e40_38 *)(v3)), ((struct s_14004d9c0_0 *)(&local_24)));
     v8 = ~this->f0x10_32 & local_24;
     v3 = (struct s_14378db60_33 *)(((uint64_t)v8 & 0xffffffffffffff00) | 1);
     if (v8 == 0) {

@@ -98,7 +98,7 @@ void sub_142f711b0(struct s_142f711b0_0 *a1)
         }
         if (v6 == *(uint32_u *)&g_147efe960) {
             v12 = v6 >> 1;
-            sub_145d22c90((v6 > 1 ? v12 : 1) + v6, (uint8_t)v12);
+            ((void (*)(FD_ANYARGS))sub_145d22c90)((v6 > 1 ? v12 : 1) + v6, (uint8_t)v12);
             v13 = *(uint32_u *)&g_147efe964;
         } else {
             v13 = v6;
@@ -226,7 +226,7 @@ void sub_142f71390(void)
             v27 = *(ptr_u *)(v18 + v26 + 8);
             if (v27 != NULL) {
                 sub_145abce50(v27);
-                sub_144d9c130(v27, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v27, 32);
             }
             if (v20 == v19) {
                 v28 = v19;

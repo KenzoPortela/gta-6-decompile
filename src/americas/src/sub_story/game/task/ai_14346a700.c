@@ -51,7 +51,7 @@ int8_t sub_14346a700(struct s_14346a700_0 *a1)
             return 0;
         }
     }
-    v9 = sub_1403e6060(v5, 255);
+    v9 = ((int8_t (*)(FD_ANYARGS))sub_1403e6060)(v5, 255);
     if ((uint8_t)v9 != 0) {
         return 1;
     }

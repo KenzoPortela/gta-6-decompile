@@ -34,7 +34,7 @@ uint64_t class_14647a0d0::vf5(struct s_14004dc20_0 *a2, struct s_140007b80_0 *a3
         ((fn_t)v4)(v3, local_38);
     }
     v1 = (struct s_143605ea0_32 *)sub_144f3a1d0(v1->f0x9c_32);
-    if (v1 != NULL && *(uint8_t *)((void *)v1 + 6080) == 1) {
+    if (v1 != NULL && *(uint8_t *)(((char *)((void *)v1)) + 6080) == 1) {
         *(uint32_u *)&local_38[8] = this->f0x48_32;
         v5 = a3->f0x0_64;
         v6 = a3->f0x8_64;

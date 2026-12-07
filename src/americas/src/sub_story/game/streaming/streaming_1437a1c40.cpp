@@ -20,8 +20,8 @@ int32_t class_146505a00::vf12(uint32_t a2)
         v4 = ((uint64_t)v1 << 3) - 8;
         v5 = 0;
         for (;;) {
-            v6 = *(ptr_u *)(v3 + v5);
-            v2 = sub_14378c0e0(v6->f0x0_64, v6->f0x8_16, a2);
+            v6 = ((struct s_140040120_33 *)(*(ptr_u *)(((char *)(v3)) + v5)));
+            v2 = sub_14378c0e0(((void *)(v6->f0x0_64)), v6->f0x8_16, a2);
             if ((uint8_t)v2 != 0) {
                 return v2;
             }

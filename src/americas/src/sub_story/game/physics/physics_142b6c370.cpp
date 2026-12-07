@@ -19,11 +19,11 @@ void class_146333980::sub_142b6c370(struct s_1402f1740_32 *a2, struct s_14000155
 
     sub_145726a50(this);
     v1 = this->f0xa8_32;
-    v2 = *(ptr_u *)&g_14abb6918;
+    v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
     if (v1 != 0x1ffff) {
         v3 = (void *)v2->f0x28_64;
         v4 = v1 & 0x1ffff;
-        v5 = *(uint32_u *)(v3 + ((uint64_t)v4 << 2));
+        v5 = *(uint32_u *)(((char *)(v3)) + ((uint64_t)v4 << 2));
         if ((~v5 & v2->f0x30_32) == 0) {
             if ((v5 & 0x7fe0000) == (v1 & 0xfffe0000)) {
                 if (v4 * v2->f0x8_32 + v2->f0x0_64 == (uint64_t)a2) goto L_b3;
@@ -33,17 +33,17 @@ void class_146333980::sub_142b6c370(struct s_1402f1740_32 *a2, struct s_14000155
         v3 = (void *)v2->f0x28_64;
     }
     v6 = (uint32_t)(((uint64_t)a2 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
-    this->f0xa8_32 = (*(uint32_u *)(v3 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
+    this->f0xa8_32 = (*(uint32_u *)(((char *)(v3)) + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
 L_b3:
     if (a3->f0x4_32 != 0) {
-        v7 = (void *)this + 888;
-        v8 = (void *)a3 + 8;
+        v7 = ((char *)((void *)this)) + 888;
+        v8 = ((char *)((void *)a3)) + 8;
         v9 = 0;
         do {
             local_48 = *(uint128_u *)v8;
-            sub_143064f90(v7, &local_48);
+            sub_143064f90(((struct s_140001550_33 *)(v7)), ((struct s_140007b80_0 *)(&local_48)));
             v9 = v9 + 1;
-            v8 = v8 + 16;
+            v8 = ((char *)(v8)) + 16;
         } while (v9 < a3->f0x4_32);
     }
     this->f0x4b0_64 = 0;

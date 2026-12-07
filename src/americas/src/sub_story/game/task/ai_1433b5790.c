@@ -185,7 +185,7 @@ void sub_1433b5790(struct s_1433b5790_0 *a1, void *a2, void *a3, uint128_t a4, u
     v39 = as_f32(a15);
     v40 = a18;
     v41 = a8;
-    sub_144fac560(VCALL(v3, 31)(v3, local_e68, v36, 0), 0, (__clobbered_r8 & 0xffffffffffff0000) | 0xffff,   &v42);
+    ((uint64_t (*)(FD_ANYARGS))sub_144fac560)(VCALL(v3, 31)(v3, local_e68, v36, 0), 0, (__clobbered_r8 & 0xffffffffffff0000) | 0xffff,   &v42);
     *(uint32_u *)&local_8d0[1120] = v42;
     sub_144f64030(local_8f8, v3, 0);
     if (v35 != 0) {

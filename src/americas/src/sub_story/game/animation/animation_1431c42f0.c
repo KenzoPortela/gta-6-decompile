@@ -49,7 +49,7 @@ void sub_1431c42f0(struct s_1431c42f0_0 *a1)
                         sub_144d9c130(v7);
                     }
                 }
-                sub_144d9c130(v5, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 24);
             }
             for (;;) {
                 v12 = (uint32_t)v3 + 1;

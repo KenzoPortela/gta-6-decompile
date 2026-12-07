@@ -14,7 +14,7 @@ void sub_142a80270(struct s_140591110_0 *a1, struct s_142a80270_1 *a2)
     if (a2->f0x50_64 != 0) {
         sub_145a69210(a1);
         ((struct class_1461aa480 *)((struct class_1461aa480 *)local_30))->ctor(a2);
-        sub_140591110(a1, local_30);
+        sub_140591110(a1, ((uint64_t)(local_30)));
     }
     return;
 }

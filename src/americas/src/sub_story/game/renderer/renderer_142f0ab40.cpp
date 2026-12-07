@@ -13,7 +13,7 @@ int8_t class_1463ac440::vf4(struct s_140151410_33 *a2)
 
     v1 = (void *)a2->f0xd8_64;
     if (v1 != NULL) {
-        v2 = *(ptr_u *)v1;
+        v2 = ((struct s_1400ce2c0_32 *)(*(ptr_u *)v1));
         if (v2 != NULL) {
             v3 = v2->f0x170_32;
             return v3 == this->f0x10_32;

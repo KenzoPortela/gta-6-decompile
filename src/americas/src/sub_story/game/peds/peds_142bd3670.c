@@ -424,7 +424,7 @@ void sub_142bd3d10(void)
     *(uint32_u *)&g_147c177a0 = 0;
     if (v19 != NULL) {
         sub_1421b9400(v19);
-        sub_144d9c130(v19, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v19, 56);
     }
     *(uint64_u *)&g_147c17538 = 0;
     sub_1407ff1c0();
@@ -867,7 +867,7 @@ void sub_142bd4010(struct s_142bd4010_0 *a1, uint64_t a2)
                             v145 = 0;
                         }
                         *(uint8_t *)&local_1d8[234] = ((a1->f0x248_32 != -1) << 1) | v145 | (v143 & 0xdd);
-                        if ((uint8_t)sub_14549a9a0(local_1d8, __noarg)   == 0) {
+                        if ((uint8_t)((uint64_t (*)(FD_ANYARGS))sub_14549a9a0)(local_1d8, __noarg)   == 0) {
                             r13 = v132;
                             v44 = v124;
                         } else {
@@ -1066,7 +1066,7 @@ int8_t sub_142bd5160(uint32_t a1)
         v2 = (struct s_14076a5c0_0 *)sub_1455b5ca0(&g_147c175c8, (uint64_t)a1 | 0x64c97dad00000000, &local_14);
         if (v2 != NULL) {
             v3 = (struct s_14076a5c0_1 *)sub_140874610(a1);
-            sub_14076a5c0(v2, v3 != NULL ? (uint64_t)v3 : (uint64_t)&g_147bdff08,   &v2);
+            ((void (*)(FD_ANYARGS))sub_14076a5c0)(v2, v3 != NULL ? (uint64_t)v3 : (uint64_t)&g_147bdff08,   &v2);
         }
         v1 = local_14;
     }
@@ -1086,7 +1086,7 @@ int8_t sub_142bd51c0(uint32_t a1)
         v2 = (struct s_14074aed0_0 *)sub_1455b5ca0(&g_147c17630, (uint64_t)a1 | 0x61ffdac900000000, &local_14);
         if (v2 != NULL) {
             v3 = (struct s_14074aed0_1 *)sub_14053e4c0(a1);
-            sub_14074aed0(v2, v3 != NULL ? (uint64_t)v3 : (uint64_t)&g_147bdff58,   &v2);
+            ((void (*)(FD_ANYARGS))sub_14074aed0)(v2, v3 != NULL ? (uint64_t)v3 : (uint64_t)&g_147bdff58,   &v2);
         }
         v1 = local_14;
     }
@@ -1918,7 +1918,7 @@ void sub_142bd6520(void *a1)
                     rbp = v49;
                 }
                 v54 = *(uint32_u *)(v48 + 132) / *(uint8_t *)(v48 + 215);
-                v55 = sub_1455b5df0(v54, __noarg);
+                v55 = ((int32_t (*)(FD_ANYARGS))sub_1455b5df0)(v54, __noarg);
                 sub_1455b5d70(local_50, *(uint32_u *)(v48 + 172), *(uint8_t *)(v48 + 229), 0.0f);
                 VCALL(a1, 14)(a1, *(uint32_u *)local_50, *(uint32_u *)&local_50[4], *(uint32_u *)&local_50[8], *(uint32_u *)&local_50[12]);
                 VCALL(a1, 44)(a1, (uint32_t)v55, 1, 1);

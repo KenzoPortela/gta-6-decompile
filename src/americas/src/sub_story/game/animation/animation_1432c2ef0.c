@@ -8,7 +8,7 @@ void *sub_1432c2ef0(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(16, 4);
+    v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 4);
     if (v1 != NULL) {
         *(uint32_u *)v1 = 0;
         sub_1457429e0(v1 + 4);

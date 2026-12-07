@@ -21,7 +21,7 @@ struct class_1464705d0 *class_1464705d0::ctor(uint32_t a2, uint32_t a3, uint32_t
     uint8_t local_34[12];
     uint8_t local_28[28];
 
-    self->vt = (void *)&g_1464705d0;
+    self->vt = ((struct class_1464705d0_vtbl *)((void *)&g_1464705d0));
     self->f0x8_32 = a2;
     self->f0xc_32 = a2;
     self->f0x10_32 = a3;
@@ -31,7 +31,7 @@ struct class_1464705d0 *class_1464705d0::ctor(uint32_t a2, uint32_t a3, uint32_t
     v1 = a3 * a2 * a4;
     self->f0x1c_32 = v1;
     self->f0x20_32 = v1 * 15;
-    self->sub_1435dd9b0((void *)self + 56, (void *)self + 40);
+    self->sub_1435dd9b0(((char *)((void *)self)) + 56, ((char *)((void *)self)) + 40);
     if (self->f0x8_32 == 32) {
         self->f0xc_32 = 64;
     }
@@ -39,18 +39,18 @@ struct class_1464705d0 *class_1464705d0::ctor(uint32_t a2, uint32_t a3, uint32_t
     *(uint64_u *)&local_28[8] = 15;
     *(uint32_u *)&local_28[16] = 4095;
     *(uint64_u *)&local_28[20] = 0xa0000000000;
-    self->f0x40_64 = sub_141647220(self->f0x38_64, local_28, self->f0x40_64);
+    self->f0x40_64 = sub_141647220(((struct class_1461ecdb0 *)(self->f0x38_64)), ((struct s_140f7d260_1 *)(local_28)), ((struct s_1406eb740_2 *)(self->f0x40_64)));
     *(uint32_u *)local_34 = 0;
     *(uint32_u *)&local_34[8] = 0;
     *(uint32_u *)&local_34[4] = self->f0x20_32;
-    self->f0x30_64 = sub_1406eb740(self->f0x28_64, local_34, self->f0x30_64);
+    self->f0x30_64 = ((uint64_t)(sub_1406eb740(((struct class_1461e0350 *)(self->f0x28_64)), ((struct s_14005d3e0_1 *)(local_34)), ((struct s_1406eb740_2 *)(self->f0x30_64)))));
     return self;
 }
 
 void class_1464705d0::sub_1435dd9b0(void *a2, void *a3)
 {
     sub_145d5dea0(a2, (uint16_t)this->f0x8_32, this->f0x10_32, this->f0x14_32);
-    *(uint64_u *)a3 = sub_1406ebaa0(this->f0x20_32, 4, 1, 0, 264, 1, 45, 0, *(uint64_u *)a3);
+    *(uint64_u *)a3 = ((uint64_u)(sub_1406ebaa0(this->f0x20_32, 4, 1, 0, 264, 1, 45, 0, *(uint64_u *)a3)));
     return;
 }
 
@@ -58,7 +58,7 @@ struct class_1464705d0 *class_1464705d0::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 72);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 72);
     }
     return this;
 }
@@ -68,19 +68,19 @@ void class_1464705d0::dtor()
     struct s_141b78860_0 *v1;
     struct s_141b78860_0 *v2;
 
-    this->vt = (void *)&g_1464705d0;
+    this->vt = ((struct class_1464705d0_vtbl *)((void *)&g_1464705d0));
     v1 = (struct s_141b78860_0 *)this->f0x40_64;
     if (v1 != NULL) {
         sub_141b78860(v1);
         this->f0x40_64 = 0;
     }
-    sub_140699250((void *)this + 56);
+    sub_140699250(((char *)((void *)this)) + 56);
     v2 = (struct s_141b78860_0 *)this->f0x30_64;
     if (v2 != NULL) {
         sub_141b78860(v2);
         this->f0x30_64 = 0;
     }
-    sub_144faf600(this->f0x28_64);
+    sub_144faf600(((struct class_1461e0350 *)(this->f0x28_64)));
     this->f0x28_64 = 0;
     return;
 }
@@ -108,7 +108,7 @@ void sub_1435ddaa0(struct s_1435ddaa0_0 *a1)
 void sub_1435ddaf0(struct s_145edeca0_0 *a1)
 {
     sub_145edeca0(a1);
-    *(uint128_u *)((void *)a1 + 32) = 0;
+    *(uint128_u *)(((char *)((void *)a1)) + 32) = 0;
     return;
 }
 
@@ -131,7 +131,7 @@ void sub_1435ddb10(struct s_1435ddb10_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
     *(uint64_u *)(a1->f0x0_64 + ((uint64_t)(uint16_t)(v2 + 1) << 3)) = v1->f0x8_64;
     a1->f0x8_16 = v2 + 2;
     if (a1->f0x1a_16 < 2) {
-        sub_145d5df30((void *)a1 + 16, a1->f0x18_16);
+        sub_145d5df30(((struct s_14025f7b0_0 *)(((char *)((void *)a1)) + 16)), a1->f0x18_16);
     }
     v3 = (struct class_1464705d0 *)sub_144f97130(72);
     if (v3 != NULL) {
@@ -140,7 +140,7 @@ void sub_1435ddb10(struct s_1435ddb10_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
     v4 = a1->f0x18_16;
     v5 = (void *)a1->f0x10_64;
     a1->f0x18_16 = v4 + 1;
-    *(ptr_u *)(v5 + (v4 << 3)) = v3;
+    *(ptr_u *)(((char *)(v5)) + (v4 << 3)) = v3;
     v6 = (struct class_1464705d0 *)sub_144f97130(72);
     if (v6 != NULL) {
         ((struct class_1464705d0 *)(v6))->ctor(a2, a3, a4);
@@ -148,7 +148,7 @@ void sub_1435ddb10(struct s_1435ddb10_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
     v7 = a1->f0x18_16;
     v8 = (void *)a1->f0x10_64;
     a1->f0x18_16 = v7 + 1;
-    *(ptr_u *)(v8 + ((uint64_t)v7 << 3)) = v6;
+    *(ptr_u *)(((char *)(v8)) + ((uint64_t)v7 << 3)) = v6;
     a1->f0x20_32 = 0;
     a1->f0x2c_32 = 1;
     a1->f0x24_64 = 1;

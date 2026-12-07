@@ -19,7 +19,7 @@ int32_t class_1463a02f0::vf33()
         v5 = 0;
         v2 = 0;
         do {
-            v6 = *(ptr_u *)(v3 + v5);
+            v6 = *(ptr_u *)(((char *)(v3)) + v5);
             v2 = v2 + 1 - (((uint32_t (*)(FD_ANYARGS))VCALL(v6, 8))(v6)   == 0);
             v5 = v5 + 8;
         } while (v4 != v5);
@@ -30,7 +30,7 @@ int32_t class_1463a02f0::vf33()
         v9 = (uint32_t)v7 << 3;
         v10 = 0;
         do {
-            v11 = *(ptr_u *)(v8 + v10);
+            v11 = *(ptr_u *)(((char *)(v8)) + v10);
             v2 = v2 + ((uint32_t (*)(FD_ANYARGS))VCALL(v11, 33))(v11);
             v10 = v10 + 8;
         } while (v9 != v10);

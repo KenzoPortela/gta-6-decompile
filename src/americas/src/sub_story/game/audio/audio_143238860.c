@@ -21,7 +21,7 @@ void sub_143238860(struct s_143238860_0 *a1)
             v4 = *(ptr_u *)((void *)a1 + v3 + 8);
             if (v4 != NULL) {
                 sub_143238910(v4);
-                sub_144d9c130(v4, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 24);
             }
             v3 = v3 + 8;
         } while (v2 != v3);
@@ -56,7 +56,7 @@ void sub_143238910(struct s_143238910_0 *a1)
     v1 = (struct s_14257f700_0 *)a1->f0x8_64;
     if (v1 != NULL) {
         sub_14257f700(v1);
-        sub_144d9c130(v1, 192);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 192);
     }
     a1->f0x8_64 = 0;
     return;
@@ -69,7 +69,7 @@ void sub_143238950(void)
     v1 = *(ptr_u *)&g_1480129e8;
     if (v1 != NULL) {
         sub_143238860(v1);
-        sub_144d9c130(v1, 208);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 208);
     }
     *(uint64_u *)&g_1480129e8 = 0;
     return;

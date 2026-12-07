@@ -14,7 +14,7 @@ uint64_t class_1464c6c50__vf30(uint64_t a1, struct s_1436a8620_1 *a2)
     if ((uint8_t)sub_14014c9a0(v1->f0xe94_32, v1->f0xe98_64, 0xd36c97a9) == 0) {
         v2 = a2->f0x1d8_64 == 0 ? (uint32_t)38 : 23;
     } else {
-        v2 = ((uint64_t)(uint8_t)sub_140bc1ed0(a2->f0x10_64, 1, 169)   << 1) + 3;
+        v2 = ((uint64_t)(uint8_t)((int8_t (*)(FD_ANYARGS))sub_140bc1ed0)(a2->f0x10_64, 1, 169)   << 1) + 3;
     }
     return v2;
 }

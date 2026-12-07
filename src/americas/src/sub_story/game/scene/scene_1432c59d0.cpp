@@ -19,7 +19,7 @@ struct class_1463ea000 *class_1463ea000::deleting_dtor(uint32_t a2)
     this->f0x38_64 = 0;
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 64);
     }
     return this;
 }

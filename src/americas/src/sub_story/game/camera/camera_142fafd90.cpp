@@ -7,6 +7,6 @@ uint128_t class_1463b4f30::sub_142fafd90()
 {
     this->f0x19_8 = this->f0x19_8 & 0xf7;
     this->f0x2880_8 = this->f0x2880_8 & 0xfc;
-    *(uint128_t *)((void *)this + 0x2870) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 0x2870) = 0;
     return 0;
 }

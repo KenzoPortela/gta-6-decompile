@@ -27,7 +27,7 @@ void class_1463b5c60::vf55()
     ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf55();
     v1 = (struct s_14151d180_0 *)this->f0x2a70_64;
     if (v1 != NULL) {
-        v2 = (struct s_1451ba480_0 *)sub_1412eaae0(this->f0x80_64);
+        v2 = (struct s_1451ba480_0 *)sub_1412eaae0(((struct s_14006a130_0 *)(this->f0x80_64)));
         if ((this->f0x10_8 & 1) != 0) {
             v3 = (struct s_14151d180_1 *)this->f0x28_64;
         } else {

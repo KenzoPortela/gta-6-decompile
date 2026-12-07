@@ -42,7 +42,7 @@ uint64_t class_146360dc0::vf19(struct s_14004dc20_0 *a2)
         if (v5 == 0) {
             v2 = (void *)v4;
         } else {
-            v6 = sub_143622f00(this->f0x10_32);
+            v6 = ((uint64_t)(sub_143622f00(this->f0x10_32)));
             if (v6 == 0) {
                 v2 = (void *)v6;
             } else {
@@ -53,7 +53,7 @@ uint64_t class_146360dc0::vf19(struct s_14004dc20_0 *a2)
                 *(ptr_u *)&local_50[16] = v2;
                 *(ptr_u *)&local_38[16] = (void *)sub_141b7b630;
                 *(ptr_u *)&local_38[24] = (void *)sub_140004380;
-                v2 = (void *)sub_1402e5b80(4, local_38);
+                v2 = (void *)sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_38)));
             }
         }
     }

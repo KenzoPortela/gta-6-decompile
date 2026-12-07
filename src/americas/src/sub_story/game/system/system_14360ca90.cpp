@@ -25,7 +25,7 @@ void class_1464797f0__vf3(uint64_t a1, struct s_14360ca90_1 *a2, struct s_14360c
     uint32_t local_28;
     uint8_t local_24[12];
 
-    if (sub_144e6ea00(a2->f0x20_64, 0) == 0) {
+    if (sub_144e6ea00(((struct s_14004dc20_0 *)(a2->f0x20_64)), 0) == 0) {
         return;
     }
     v1 = (struct s_14360ca90_33 *)sub_14360cbb0(*(uint64_u *)(a2->f0x20_64 + 128));
@@ -34,9 +34,9 @@ void class_1464797f0__vf3(uint64_t a1, struct s_14360ca90_1 *a2, struct s_14360c
     }
     v2 = *(uint64_u *)&g_146dd0aa8;
     *(uint32_u *)&local_24[8] = 0x3e800000;
-    ((struct class_14659e650 *)(v2))->sub_141942a30("fDefaultMinDuration");
-    ((struct class_14659e650 *)(v2))->sub_141942a30("fDefaultMaxDuration");
-    v3 = *(ptr_u *)&g_14ab56668;
+    ((struct class_14659e650 *)(v2))->sub_141942a30(((void *)("fDefaultMinDuration")));
+    ((struct class_14659e650 *)(v2))->sub_141942a30(((void *)("fDefaultMaxDuration")));
+    v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     *(uint64_u *)local_24 = 0;
     v4 = v3->f0x20_64;
     for (;;) {
@@ -51,13 +51,13 @@ void class_1464797f0__vf3(uint64_t a1, struct s_14360ca90_1 *a2, struct s_14360c
             *(uint32_u *)v10 = *(uint32_u *)v10 | v3->f0x30_32;
             v11 = (void *)v3->f0x0_64;
             if (v11 == NULL) break;
-            v12 = v11 + v3->f0x8_32 * (uint32_t)v4;
+            v12 = ((char *)(v11)) + v3->f0x8_32 * (uint32_t)v4;
             if (v3->f0x18_64 != 0) {
                 sub_14004c030(v3, v12);
             }
             local_28 = v1->f0x20_32;
-            sub_144623d70(v12, &local_28, local_24);
-            sub_1408e2990((void *)a3 + 72, v12);
+            sub_144623d70(((struct class_146652e00 *)(v12)), &local_28, ((struct s_14001b020_1 *)(local_24)));
+            sub_1408e2990(((char *)((void *)a3)) + 72, ((struct s_1400016d0_33 *)(v12)));
             a3->f0x68_8 = 1;
             return;
         }
@@ -95,7 +95,7 @@ void *sub_14360cbb0(uint64_t a1)
             v7 = (uint64_t)v5 << 3;
             v8 = 0;
             do {
-                v9 = *(ptr_u *)(v6 + v8);
+                v9 = *(ptr_u *)(((char *)(v6)) + v8);
                 if (v9 != NULL) {
                     if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 0))(v9, 0xe2ab3146)   != 0) {
                         return v9;
@@ -116,7 +116,7 @@ void *sub_14360cbb0(uint64_t a1)
         v13 = (uint64_t)v11 << 3;
         v14 = 0;
         do {
-            v9 = *(ptr_u *)(v12 + v14);
+            v9 = *(ptr_u *)(((char *)(v12)) + v14);
             if (v9 != NULL) {
                 if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 0))(v9, 0xe2ab3146)   != 0) {
                     return v9;

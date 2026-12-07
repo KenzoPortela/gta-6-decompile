@@ -207,7 +207,7 @@ void sub_142bcc490(uint32_t a1)
     if (v28 != NULL) {
         sub_144d9c130(v28);
     }
-    sub_144d9c130(v1, 64);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 64);
     *(uint64_u *)&g_147bdf870 = 0;
     return;
 }

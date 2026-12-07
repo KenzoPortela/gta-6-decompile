@@ -522,7 +522,7 @@ L_b126:
             v119 = *(ptr_u *)(v30 + (v118 << 3));
             while (v119 != NULL) {
                 v120 = (struct s_14311cc70_47 *)v119->f0x18_64;
-                sub_144d9c130(v119, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v119, 32);
                 v119 = v120;
             }
             v118 = v118 + 1;
@@ -540,7 +540,7 @@ L_b126:
             if (v124 != NULL) {
                 for (;;) {
                     v125 = (struct s_14311cc70_48 *)v124->f0x8_64;
-                    sub_144d9c130(v124, 16);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v124, 16);
                     if (v125 == NULL) break;
                     v124 = v125;
                 }

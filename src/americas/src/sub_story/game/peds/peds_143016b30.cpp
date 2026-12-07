@@ -30,16 +30,16 @@ void sub_143016b30(struct s_143016b30_0 *a1, struct s_143016b30_1 *a2, struct s_
     if ((uint8_t)sub_144e238f0(a2->f0x9c_32) == 0) {
         v1 = (struct s_143016b30_32 *)sub_144fc0920(a1->f0x9c_32);
         if (v1 != NULL) {
-            if ((uint8_t)sub_1403d1eb0(v1->f0x14_32, v1->f0x18_64, a2) != 0) {
+            if ((uint8_t)sub_1403d1eb0(v1->f0x14_32, ((void *)(v1->f0x18_64)), a2) != 0) {
                 return;
             }
         }
     } else if ((uint8_t)sub_144fc0db0(a2, a1) == 0) {
         return;
     }
-    ((struct class_1462638b0 *)((struct class_1462638b0 *)&local_168))->ctor_2(a2, a3, a1);
-    sub_140dbdf50(local_1a0);
-    sub_140dbe000(&local_168, local_1a0);
+    ((struct class_1462638b0 *)((struct class_1462638b0 *)&local_168))->ctor_2(a2, a3, ((struct s_14003d350_38 *)(a1)));
+    sub_140dbdf50(((struct s_140185da0_0 *)(local_1a0)));
+    sub_140dbe000(((struct class_14625c0a0 *)(&local_168)), ((struct s_140057960_0 *)(local_1a0)));
     local_168 = (uint64_t)&g_1467149b0;
     v2 = (struct s_1450cb0e0_0 *)local_68;
     if (v2 != NULL) {

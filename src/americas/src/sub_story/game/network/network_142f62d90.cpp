@@ -20,7 +20,7 @@ void class_14639aa60::sub_142f62d90()
     v2 = v1;
     v3 = 0;
     do {
-        v4 = (void *)sub_14080bb30(v2, this->f0x50_64, v3);
+        v4 = (void *)sub_14080bb30(v2, ((void *)(this->f0x50_64)), v3);
         if (v4 == NULL) goto continue_b7;
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 11))(v4, 3, v3)   != 0) {
             VCALL(v4, 32)(v4);

@@ -38,11 +38,11 @@ int32_t class_1464a24f0::vf74(struct s_1412f5b50_0 *a2)
         return v1;
     }
     local_2d = 0;
-    v2 = sub_140bc9470(a2->f0x0_64, a2->f0x38_64, &local_2d);
+    v2 = sub_140bc9470(((struct s_1400016d0_33 *)(a2->f0x0_64)), ((struct s_1400016d0_33 *)(a2->f0x38_64)), &local_2d);
     v3 = (struct s_1436baa70_33 *)a2->f0x38_64;
     if (v3 != NULL) {
-        v4 = sub_1428407d0(a2->f0x0_64, v3);
-        if ((uint8_t)sub_14223b490(a2->f0x0_64, a2->f0x38_64, (uint8_t)v4, (uint32_t)v2) != 0) {
+        v4 = sub_1428407d0(((struct s_1400016d0_33 *)(a2->f0x0_64)), ((struct s_1400519f0_0 *)(v3)));
+        if ((uint8_t)sub_14223b490(((struct s_1400016d0_33 *)(a2->f0x0_64)), ((struct s_1400016d0_33 *)(a2->f0x38_64)), (uint8_t)v4, (uint32_t)v2) != 0) {
             return 172;
         }
     }
@@ -51,7 +51,7 @@ int32_t class_1464a24f0::vf74(struct s_1412f5b50_0 *a2)
     v7 = 1;
     v8 = 1;
     if (v6 != NULL) {
-        v9 = (struct s_1436baa70_35 *)sub_1452f0240(v6->f0x650_64);
+        v9 = (struct s_1436baa70_35 *)sub_1452f0240(((struct class_146628a10 *)(v6->f0x650_64)));
         if (v9 != NULL) {
             v10 = (struct s_1436baa70_36 *)v9->f0x5f0_64;
             if (v10 != NULL) {
@@ -63,12 +63,12 @@ int32_t class_1464a24f0::vf74(struct s_1412f5b50_0 *a2)
             }
         }
     }
-    v13 = (struct s_1436baa70_38 *)((struct class_146351ac8 *)(*(uint64_u *)&g_14abb6910))->sub_142cbee30(v5, a2->f0x38_64, this->f0x980_32, local_2c, 0);
+    v13 = (struct s_1436baa70_38 *)((struct class_146351ac8 *)(*(uint64_u *)&g_14abb6910))->sub_142cbee30(v5, ((void *)(a2->f0x38_64)), this->f0x980_32, ((uint64_t)(local_2c)), 0);
     if (v13 != NULL) {
         v7 = (v13->f0x12_8 & 0x20) == 0;
     }
     v14 = this->f0x988_8;
-    v15 = sub_142cfba70(a2->f0x0_64, a2->f0x38_64);
+    v15 = sub_142cfba70(((struct s_1400016d0_33 *)(a2->f0x0_64)), ((struct s_1400016d0_33 *)(a2->f0x38_64)));
     if (v7 == 0 && (v8 & ((v14 & 4) >> 2)) == 0) {
         if ((uint8_t)v15 != 0) {
             return 178;

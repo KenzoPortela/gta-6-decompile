@@ -36,9 +36,9 @@ int32_t class_146358f60::vf4(struct s_14004dc20_0 *a2)
     if (v3 == NULL || v4 == NULL) {
         return 0;
     }
-    local_b8 = *(uint128_t *)(v3 + 112);
+    local_b8 = *(uint128_t *)(((char *)(v3)) + 112);
     sub_144dc3790(&local_b8, &local_88);
-    local_c8 = *(uint128_t *)(v4 + 112);
+    local_c8 = *(uint128_t *)(((char *)(v4)) + 112);
     sub_144dc3790(&local_c8, &local_98);
     v5 = local_88;
     v6 = local_98;

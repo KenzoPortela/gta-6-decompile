@@ -27,7 +27,7 @@ void sub_142b7d6e0(struct s_142b7d6e0_0 *a1, void *a2)
             v3->f0x8_64 = 0;
             *(uint64_u *)v5 = v7;
             if (v6 != 0) {
-                sub_144d9c130(v6, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 16);
             }
         continue_b4:
             *(uint32_u *)((void *)v3 - 9) = v3->f0x17_32;

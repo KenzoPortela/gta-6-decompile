@@ -26,8 +26,8 @@ uint64_t sub_14380b160(void *a1, struct s_14380b160_1 *a2)
         if (((v3 == NULL) | v4) == 0) {
             local_58 = 0;
             local_68 = 0;
-            sub_14553f3e0(v2, &local_58,   &v5);
-            v1 = (struct s_1452eb880_0 *)sub_14553f3e0(v3, &local_68,   &v6);
+            ((int8_t (*)(FD_ANYARGS))sub_14553f3e0)(v2, &local_58,   &v5);
+            v1 = (struct s_1452eb880_0 *)((int8_t (*)(FD_ANYARGS))sub_14553f3e0)(v3, &local_68,   &v6);
             v7 = rcpps(u128(0x4000000040000000, 0x4000000040000000));
             v8 = (uint128_t)as_u32((as_f32((uint32_t)v6) + as_f32((uint32_t)v5)) * 0.5f);
             v9 = v_fmuladd32x4(v_fadd32x4(local_58, local_68), v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v7), u128(0x4000000040000000, 0x4000000040000000), u128(0x3f8000003f800000, 0x3f8000003f800000)), v7, v7), v_fneg32x4(v_fmul32x4(v_shuffle32x4(v8, v8, 0, 0, 0, 0), *(uint128_u *)((void *)a2 + 96))));

@@ -113,7 +113,7 @@ __regs_t sub_1432086d0(struct s_1432086d0_0 *a1, uint64_t a2, void *a3, void *a4
     }
     *(uint64_u *)local_168 = 0;
     *(uint64_u *)&local_168[8] = 0x3f80000000000000;
-    v5 = sub_1404b8f60(v3, 0xbcb4023c, local_168,   &xmm0);
+    v5 = ((int32_t (*)(FD_ANYARGS))sub_1404b8f60)(v3, 0xbcb4023c, local_168,   &xmm0);
     if ((uint8_t)v5 == 0) {
         return __regs(  0,   xmm0);
     }
@@ -121,7 +121,7 @@ __regs_t sub_1432086d0(struct s_1432086d0_0 *a1, uint64_t a2, void *a3, void *a4
     v6 = (struct s_1432086d0_32 *)sub_145033e90(v4);
     v7 = v6->f0x10_32;
     local_128 = *(uint128_t *)v6;
-    sub_144edcc50(&local_128, v7, 1,   &v8);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_128, v7, 1,   &v8);
     *(uint32_u *)a3 = v8;
     sub_144fb81a0(sub_144ecfea0(v4), &local_f8, 1);
     sub_140e193b0(local_108, a1);

@@ -13,5 +13,5 @@ uint64_t sub_143203120(struct s_140188ad0_0 *a1, uint32_t a2)
     if (v1 == NULL) {
         return   (uint64_t)v1;
     }
-    return sub_140188ad0(a1, *(uint32_u *)((void *)v1 + ((uint64_t)v1->f0x40_8 << 2) + 20));
+    return ((uint64_t (*)(FD_ANYARGS))sub_140188ad0)(a1, *(uint32_u *)((void *)v1 + ((uint64_t)v1->f0x40_8 << 2) + 20));
 }

@@ -13,7 +13,7 @@ struct class_146387140 *class_146387140::deleting_dtor(uint32_t a2)
     void *v2, *v6, *v7, *v9, *v13, *v14;
     uint32_t v3, v10;
 
-    this->vt = (void *)&g_146387140;
+    this->vt = ((struct class_146387140_vtbl *)((void *)&g_146387140));
     if (this->f0x5a_16 != 0) {
         v1 = this->f0x50_64;
         if (v1 != 0) {
@@ -26,14 +26,14 @@ struct class_146387140 *class_146387140::deleting_dtor(uint32_t a2)
         v4 = ((uint64_t)v3 << 3) + ((uint64_t)v3 << 5);
         v5 = 0;
         do {
-            v6 = v2 + v5;
-            *(uint32_u *)(v6 + 28) = 0;
-            v7 = v6 + 32;
+            v6 = ((char *)(v2)) + v5;
+            *(uint32_u *)(((char *)(v6)) + 28) = 0;
+            v7 = ((char *)(v6)) + 32;
             v8 = *(uint64_u *)v7;
             if (v8 != 0) {
                 sub_144d9c130(v8);
             }
-            *(uint32_u *)(v6 + 24) = 0;
+            *(uint32_u *)(((char *)(v6)) + 24) = 0;
             *(uint64_u *)v7 = 0;
             v5 = v5 + 40;
         } while (v4 != v5);
@@ -41,7 +41,7 @@ struct class_146387140 *class_146387140::deleting_dtor(uint32_t a2)
     }
     this->f0x3c_32 = 0;
     if (v2 != NULL) {
-        sub_144d9c130(v2);
+        sub_144d9c130(((uint64_t)(v2)));
     }
     this->f0x38_32 = 0;
     this->f0x40_64 = 0;
@@ -51,14 +51,14 @@ struct class_146387140 *class_146387140::deleting_dtor(uint32_t a2)
         v11 = ((uint64_t)v10 << 4) + ((uint64_t)v10 << 5);
         v12 = 0;
         do {
-            v13 = v9 + v12;
-            *(uint32_u *)(v13 + 28) = 0;
-            v14 = v13 + 32;
+            v13 = ((char *)(v9)) + v12;
+            *(uint32_u *)(((char *)(v13)) + 28) = 0;
+            v14 = ((char *)(v13)) + 32;
             v15 = *(uint64_u *)v14;
             if (v15 != 0) {
                 sub_144d9c130(v15);
             }
-            *(uint32_u *)(v13 + 24) = 0;
+            *(uint32_u *)(((char *)(v13)) + 24) = 0;
             *(uint64_u *)v14 = 0;
             v12 = v12 + 48;
         } while (v11 != v12);
@@ -66,13 +66,13 @@ struct class_146387140 *class_146387140::deleting_dtor(uint32_t a2)
     }
     this->f0x2c_32 = 0;
     if (v9 != NULL) {
-        sub_144d9c130(v9);
+        sub_144d9c130(((uint64_t)(v9)));
     }
     this->f0x28_32 = 0;
     this->f0x30_64 = 0;
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 136);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 136);
     }
     return this;
 }

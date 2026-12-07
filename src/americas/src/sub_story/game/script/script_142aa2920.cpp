@@ -46,7 +46,7 @@ int8_t class_14631f220::vf8()
             }
         }
     }
-    v3 = sub_1451dc190(this->f0x30_64) == 0;
+    v3 = sub_1451dc190(((struct s_1403222f0_0 *)(this->f0x30_64))) == 0;
     return v3;
 }
 
@@ -61,7 +61,7 @@ int32_t sub_142aa29d0(struct s_1451dc190_0 *a1)
         v2 = v1->f0x1a8_64;
         if (v2 != 0) {
             v3 = (rsi & 0xffffffffffffff00) | 1;
-            if ((uint8_t)sub_145009150(v2, 3, 1) != 0) {
+            if ((uint8_t)sub_145009150(((void *)(v2)), 3, 1) != 0) {
                 return (v3 & 0xffffffffffffff00) | (((uint8_t)v3 | *(uint8_t *)&g_147bc8310) & 1);
             }
         }

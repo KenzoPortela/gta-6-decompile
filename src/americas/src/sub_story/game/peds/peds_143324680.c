@@ -68,7 +68,7 @@ uint64_t sub_1433246c0(struct s_141ab0690_0 *a1, struct s_1433246c0_1 *a2, float
             *(float_u *)local_c8 = a3;
             *(uint64_u *)local_78 = a2->f0x0_64;
             *(uint32_u *)&local_78[8] = a2->f0x8_32;
-            sub_140affa10(v1, local_78,   &v6);
+            ((uint64_t (*)(FD_ANYARGS))sub_140affa10)(v1, local_78,   &v6);
             if (as_f32((uint32_t)v6) > a3) {
                 local_d8 = a4;
                 v7 = (uint64_t)local_c8;

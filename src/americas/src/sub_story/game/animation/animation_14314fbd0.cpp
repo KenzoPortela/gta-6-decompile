@@ -26,9 +26,9 @@ int8_t class_14671a910::vf2(struct s_140242850_1 *a2)
         sub_140019da0(*(uint32_u *)(*(uint64_u *)&g_14aae3b70 + 64), &local_44);
         v2 = local_44;
     }
-    sub_1419bce10(v2 + this->f0x20_32,   &v3);
+    ((void (*)(FD_ANYARGS))sub_1419bce10)(v2 + this->f0x20_32,   &v3);
     v4 = this->f0x24_f32;
-    sub_140240750(a2->f0x18_64, &local_40, this->f0x10_32, 1, 0);
+    sub_140240750(((struct class_1463cd830 *)(a2->f0x18_64)), &local_40, this->f0x10_32, 1, 0);
     v5 = (struct s_14314fbd0_33 *)local_40;
     if (v5 != NULL) {
         if (((uint32_t (*)(FD_ANYARGS))VCALL(v5, 6))(v5)   == 9) {

@@ -31,7 +31,7 @@ void class_146367f10::vf19(struct s_14055b390_1 *a2)
     if (v2 == 0x1ffff) {
         v3 = NULL;
     } else {
-        v4 = *(ptr_u *)&g_14abb6918;
+        v4 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
         v5 = v2 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
         if ((~v6 & v4->f0x30_32) != 0) {
@@ -42,8 +42,8 @@ void class_146367f10::vf19(struct s_14055b390_1 *a2)
             v3 = (struct s_142cc0310_1 *)(v5 * v4->f0x8_32 + v4->f0x0_64);
         }
     }
-    v7 = (struct s_142cc01b0_33 *)sub_144e6ea00(a2, this->f0xc_32);
-    v8 = (struct s_142cc01b0_34 *)sub_144e6ea00(a2, this->f0x8_32);
+    v7 = (struct s_142cc01b0_33 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0xc_32);
+    v8 = (struct s_142cc01b0_34 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x8_32);
     if (v7 == NULL) {
         v9 = NULL;
     } else {
@@ -51,7 +51,7 @@ void class_146367f10::vf19(struct s_14055b390_1 *a2)
         if (v10 == NULL) {
             v9 = NULL;
         } else {
-            v11 = (struct s_142cc01b0_34 *)sub_14532e230(v10);
+            v11 = (struct s_142cc01b0_34 *)sub_14532e230(((struct s_1402112f0_0 *)(v10)));
             if (v11 == NULL) {
                 v9 = NULL;
             } else {
@@ -63,11 +63,11 @@ void class_146367f10::vf19(struct s_14055b390_1 *a2)
     }
     v13 = v8 == NULL;
     if ((v13 | (v9 != NULL)) == 0) {
-        v14 = sub_1413fc6d0(v8, v7);
+        v14 = ((uint64_t)(sub_1413fc6d0(v8, v7)));
         if (v14 == 0) {
             return;
         }
-        v7 = *(ptr_u *)v14;
+        v7 = ((struct s_1400016d0_33 *)(*(ptr_u *)v14));
         if (v7 == NULL) {
             return;
         }
@@ -79,7 +79,7 @@ void class_146367f10::vf19(struct s_14055b390_1 *a2)
     }
     if (!v13 && v9 != NULL && v3 != NULL && v7 != NULL) {
         if ((uint8_t)sub_142cc0310(v7, v3, v8) != 0) {
-            sub_142cc06d0(v9, v3, this->f0x10_8, 0, 13);
+            sub_142cc06d0(((struct s_1402112f0_0 *)(v9)), v3, this->f0x10_8, 0, 13);
         }
     }
     return;

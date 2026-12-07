@@ -27,7 +27,7 @@ void sub_142b895b0(struct s_142b895b0_0 *a1, uint32_t a2)
     *(uint128_u *)&local_78[24] = 0;
     *(uint64_u *)&local_78[40] = 0;
     sub_1403dd990(local_78, &g_14a020cb0, a1, a2);
-    if (sub_145105480(local_78, 176)   == 0) {
+    if (((void * (*)(FD_ANYARGS))sub_145105480)(local_78, 176)   == 0) {
         return;
     }
     v1 = *(ptr_u *)&local_78[40];

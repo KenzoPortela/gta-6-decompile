@@ -18,7 +18,7 @@ void class_1463cf3a0::vf4(struct s_140001440_32 *a2)
 
     v1 = (struct s_14317e120_32 *)this->f0x10_64;
     if (((a2 == NULL) | (v1 == NULL)) == 0) {
-        v2 = *(ptr_u *)&g_14abb6918;
+        v2 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abb6918));
         v3 = (uint32_t)(((uint64_t)a2 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
         this->f0x38_32 = (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3;
         v4 = v1->f0x8_32;

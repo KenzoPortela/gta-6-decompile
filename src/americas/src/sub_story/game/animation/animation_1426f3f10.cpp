@@ -19,11 +19,11 @@ struct class_146225010 *class_146225010::ctor(struct s_1400016d0_33 *a2, struct 
     v1 = a5;
     v2 = a6;
     ((struct class_146209880 *)((struct class_146209880 *)this))->ctor();
-    v3 = (void *)this + 160;
+    v3 = ((char *)((void *)this)) + 160;
     *(v256_u *)v3 = v256(0, 0, 0, 0);
     this->f0x10_32 = 0x3ff5a114;
-    this->vt = (void *)&g_146225010;
-    sub_1402a6520(a2, v3, 2);
+    this->vt = ((struct class_146225010_vtbl *)((void *)&g_146225010));
+    sub_1402a6520(a2, ((struct s_14007c4d0_32 *)(v3)), 2);
     this->f0xb0_32 = a3->f0x0_32;
     this->f0xb4_32 = a3->f0x4_32;
     this->f0xb8_32 = a3->f0x8_32;
@@ -40,7 +40,7 @@ struct class_146225010 *class_146225010::vf1()
 
     v1 = (struct class_146225010 *)sub_140871a00();
     if (v1 != NULL) {
-        ((struct class_146225010 *)(v1))->ctor_2((void *)this + 160);
+        ((struct class_146225010 *)(v1))->ctor_2(((char *)((void *)this)) + 160);
     }
     return v1;
 }
@@ -50,7 +50,7 @@ int8_t sub_1426f3ff0(struct s_1426f3ff0_0 *a1, struct s_1426f3ff0_1 *a2)
     if (a2->f0x10_32 != a1->f0x10_32) {
         return 0;
     }
-    return eq1_256(or256(xor256(*(v256_u *)((void *)a2 + 160), *(v256_u *)((void *)a1 + 160)), xor256(*(v256_u *)((void *)a2 + 184), *(v256_u *)((void *)a1 + 184))), v256(0, 0, 0, 0));
+    return eq1_256(or256(xor256(*(v256_u *)(((char *)((void *)a2)) + 160), *(v256_u *)(((char *)((void *)a1)) + 160)), xor256(*(v256_u *)(((char *)((void *)a2)) + 184), *(v256_u *)(((char *)((void *)a1)) + 184))), v256(0, 0, 0, 0));
 }
 
 struct class_146225010 *class_146225010::ctor_2(void *a2)
@@ -58,11 +58,11 @@ struct class_146225010 *class_146225010::ctor_2(void *a2)
     v256_t v1;
 
     ((struct class_146209880 *)((struct class_146209880 *)this))->ctor();
-    this->vt = (void *)&g_1462b6eb0;
-    v1 = *(v256_u *)(a2 + 24);
-    *(v256_u *)((void *)this + 160) = *(v256_u *)a2;
-    *(v256_u *)((void *)this + 184) = v1;
+    this->vt = ((struct class_146225010_vtbl *)((void *)&g_1462b6eb0));
+    v1 = *(v256_u *)(((char *)(a2)) + 24);
+    *(v256_u *)(((char *)((void *)this)) + 160) = *(v256_u *)a2;
+    *(v256_u *)(((char *)((void *)this)) + 184) = v1;
     this->f0x10_32 = 0x3ff5a114;
-    this->vt = (void *)&g_146225010;
+    this->vt = ((struct class_146225010_vtbl *)((void *)&g_146225010));
     return this;
 }

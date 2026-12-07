@@ -265,7 +265,7 @@ int32_t sub_142ad6730(void *a1)
         } while (v4 != v5);
     }
     if (v2 == *(uint32_u *)&g_14ab7eb78) {
-        sub_145ceb960(&g_14ab7eb78, (v2 > 1 ? v2 >> 1 : 1) + v2, &g_14ab7eb78);
+        ((void (*)(FD_ANYARGS))sub_145ceb960)(&g_14ab7eb78, (v2 > 1 ? v2 >> 1 : 1) + v2, &g_14ab7eb78);
         v6 = *(uint32_u *)&g_14ab7eb7c;
         v1 = *(ptr_u *)&g_14ab7eb80;
     } else {

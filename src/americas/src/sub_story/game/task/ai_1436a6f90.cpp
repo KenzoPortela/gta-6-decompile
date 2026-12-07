@@ -22,8 +22,8 @@ void class_1464caef0::vf61()
         *(ptr_u *)&local_28[8] = (void *)sub_1436a72f0;
         *(ptr_u *)&local_28[16] = (void *)sub_1401167b0;
         *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-        sub_1402e5b80(4, local_28);
+        sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_28)));
     }
-    sub_141b3a810((void *)this + 2748);
+    sub_141b3a810(((char *)((void *)this)) + 2748);
     return;
 }

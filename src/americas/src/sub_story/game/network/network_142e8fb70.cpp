@@ -19,15 +19,15 @@ uint64_t class_1462ea3b0::vf1(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    *(uint32_u *)((void *)v1 + 5584) = (*(uint32_u *)((void *)v1 + 5584) & 0xfffffff7) | (-this->f0x10_8 & 8);
-    *(uint32_u *)((void *)v1 + 5940) = 0x3f800000;
+    *(uint32_u *)(((char *)((void *)v1)) + 5584) = (*(uint32_u *)(((char *)((void *)v1)) + 5584) & 0xfffffff7) | (-this->f0x10_8 & 8);
+    *(uint32_u *)(((char *)((void *)v1)) + 5940) = 0x3f800000;
     v2 = this->f0x8_f32;
     if (v2 > 0.0f) {
-        *(float_u *)((void *)v1 + 5800) = v2;
+        *(float_u *)(((char *)((void *)v1)) + 5800) = v2;
     }
     v3 = this->f0xc_f32;
     if (v3 > 0.0f) {
-        *(float_u *)((void *)v1 + 5816) = v3;
+        *(float_u *)(((char *)((void *)v1)) + 5816) = v3;
     }
     return (uint64_t)v1;
 }

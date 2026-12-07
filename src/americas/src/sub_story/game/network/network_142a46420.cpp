@@ -11,7 +11,7 @@
 
 uint64_t sub_142a46420(uint64_t a1, struct s_142a46450_0 *a2)
 {
-    return sub_142a46450(a2);
+    return ((uint64_t)(sub_142a46450(a2)));
 }
 
 uint64_t sub_142a46430(uint64_t a1, uint32_t a2)
@@ -25,7 +25,7 @@ struct s_144fd9d80_16 *sub_142a46450(struct s_142a46450_0 *a1)
     struct s_144fd9d80_16 *v2;
     uint64_t local_20;
 
-    sub_1422fa620((void *)a1 + 16);
+    sub_1422fa620(((struct s_14148feb0_0 *)(((char *)((void *)a1)) + 16)));
     a1->f0x14_32 = 0;
     v1 = a1->f0x18_64;
     sub_144fc9930(&local_20, 0);
@@ -45,7 +45,7 @@ struct class_14631a710 *class_14631a710::vf0(uint32_t a2)
 {
     sub_142a46450(this);
     if (a2 != 0) {
-        sub_144d9c130(this, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 32);
     }
     return this;
 }

@@ -10,5 +10,5 @@ struct class_146512660 *class_146512660::vf90(uint8_t a2)
     if (a2 == 255) {
         return this;
     }
-    return sub_143832900(sub_1406ca320(this), a2);
+    return ((struct class_146512660 *)(sub_143832900(((struct s_140001440_32 *)(sub_1406ca320(((struct s_1400016d0_33 *)(this))))), a2)));
 }

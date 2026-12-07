@@ -19,7 +19,7 @@ int8_t sub_142d3e020(struct s_144fb8060_0 *a1, void *a2)
         v1 = sub_144fb8060(a1, &local_48, &local_49);
     } else {
         local_38 = *(uint128_t *)a2;
-        v1 = sub_144fb8060(a1, &local_38, &local_49) ^ u128(0x8000000080000000, 0x8000000080000000);
+        v1 = as_u128(sub_144fb8060(a1, &local_38, &local_49)) ^ u128(0x8000000080000000, 0x8000000080000000);
     }
     return (as_f32((uint32_t)v1) >= 1.3962634f) & local_49;
 }

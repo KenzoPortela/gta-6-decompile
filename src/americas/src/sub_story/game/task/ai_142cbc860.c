@@ -154,7 +154,7 @@ struct s_1417bd700_0 *sub_142cbcb00(void)
 {
     struct s_1417bd700_0 *v1;
 
-    v1 = (struct s_1417bd700_0 *)sub_144d9c160(32, 8);
+    v1 = (struct s_1417bd700_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
     if (v1 != NULL) {
         sub_1417bd700(v1);
     }

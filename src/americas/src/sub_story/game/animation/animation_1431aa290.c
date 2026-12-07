@@ -205,20 +205,20 @@ L_b5:
             *(uint128_t *)&g_1480085f0 = 0;
         }
         *(ptr_u *)&g_148008608 = v17;
-        sub_1403bdf80(v17,   &v19);
+        ((void (*)(FD_ANYARGS))sub_1403bdf80)(v17,   &v19);
         *(uint32_u *)&g_1480085c4 = v19;
-        sub_1431aa340(v17,   &v20);
+        ((void (*)(FD_ANYARGS))sub_1431aa340)(v17,   &v20);
         *(uint32_u *)&g_1480085c8 = v20;
         sub_1431aa290(v17, &local_14);
         *(uint32_u *)&g_1480085d8 = local_14;
-        sub_1431aa380(v17,   &v21);
+        ((void (*)(FD_ANYARGS))sub_1431aa380)(v17,   &v21);
         *(uint32_u *)&g_1480085cc = v21;
-        sub_1431aa3c0(v17,   &v22);
+        ((void (*)(FD_ANYARGS))sub_1431aa3c0)(v17,   &v22);
         *(uint32_u *)&g_1480085d0 = v22;
-        sub_1431aa400(v17,   &v23);
+        ((void (*)(FD_ANYARGS))sub_1431aa400)(v17,   &v23);
         *(uint32_u *)&g_1480085d4 = v23;
     }
-    sub_1431aa300(v17,   &v24);
+    ((void (*)(FD_ANYARGS))sub_1431aa300)(v17,   &v24);
     v25 = f32_unordered(as_f32((uint32_t)v24), 0.0f);
     if (f32_lessgreater(as_f32((uint32_t)v24), 0.0f) || v25) {
         v26 = *(float_u *)&g_14abbef4c / as_f32((uint32_t)v24) + *(float_u *)&g_1480085c0;

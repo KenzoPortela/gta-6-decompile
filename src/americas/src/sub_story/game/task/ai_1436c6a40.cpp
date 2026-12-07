@@ -38,14 +38,14 @@ int32_t class_146499fd0::vf74(struct s_1412f5b50_0 *a2)
     if (v2 == NULL) {
         return 644;
     }
-    v3 = (struct s_1436c6a40_33 *)sub_1452cd000(VCALL(v2, 44)(v2), 0xe7f7816e);
+    v3 = (struct s_1436c6a40_33 *)sub_1452cd000(((struct class_1461d2350 *)(VCALL(v2, 44)(v2))), 0xe7f7816e);
     if (v3 == NULL) {
         return 644;
     }
-    if (sub_144da31b0((void *)v3 + 264) != 0) {
+    if (sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)v3)) + 264))) != 0) {
         return 645;
     }
-    if (sub_14546afb0(v3->f0xf8_64) != 0) {
+    if (sub_14546afb0(((struct s_1403222f0_0 *)(v3->f0xf8_64))) != 0) {
         return 645;
     }
     v4 = this->f0x58_32;
@@ -53,7 +53,7 @@ int32_t class_146499fd0::vf74(struct s_1412f5b50_0 *a2)
     if (v5 == 0x1ffff) {
         return ((struct class_146495c20 *)((struct class_146495c20 *)this))->vf74(a2);
     }
-    v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
+    v6 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3))));
     if (v6 == NULL) {
         return ((struct class_146495c20 *)((struct class_146495c20 *)this))->vf74(a2);
     }
@@ -69,17 +69,17 @@ int32_t class_146499fd0::vf74(struct s_1412f5b50_0 *a2)
     if (v9 == NULL) {
         return ((struct class_146495c20 *)((struct class_146495c20 *)this))->vf74(a2);
     }
-    v10 = v9 + (uint32_t)v5 * v6->f0x8_32;
-    if (*(uint8_t *)(v10 + 48) != 3) {
+    v10 = ((char *)(v9)) + (uint32_t)v5 * v6->f0x8_32;
+    if (*(uint8_t *)(((char *)(v10)) + 48) != 3) {
         return ((struct class_146495c20 *)((struct class_146495c20 *)this))->vf74(a2);
     }
-    v11 = v10 + 156;
+    v11 = ((char *)(v10)) + 156;
     v12 = sub_144f3aef0(*(uint32_u *)v11);
     if (v12 == 0) {
         return ((struct class_146495c20 *)((struct class_146495c20 *)this))->vf74(a2);
     }
     v13 = *(uint32_u *)&g_14abbef40;
-    v14 = sub_1450e52e0(v12 + 16, 290);
+    v14 = sub_1450e52e0(((void *)(v12 + 16)), 290);
     if ((uint32_t)sub_144dc06d0((uint32_t)v14, v13) > 7499) {
         return ((struct class_146495c20 *)((struct class_146495c20 *)this))->vf74(a2);
     }
@@ -93,7 +93,7 @@ int32_t class_146499fd0::vf74(struct s_1412f5b50_0 *a2)
     }
     v17 = 0;
     for (;;) {
-        if ((uint32_t)*(uint16_u *)((void *)v15 + (v17 << 2) + 850) << 16 == 0x18e0000) break;
+        if ((uint32_t)*(uint16_u *)(((char *)((void *)v15)) + (v17 << 2) + 850) << 16 == 0x18e0000) break;
         v17 = v17 + 1;
         if ((uint64_t)v16 == v17) {
             return ((struct class_146495c20 *)((struct class_146495c20 *)this))->vf74(a2);

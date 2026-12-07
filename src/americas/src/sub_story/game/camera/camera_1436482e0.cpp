@@ -60,9 +60,9 @@ void class_14647d600::vf1(struct s_14002dec0_36 *a2, struct s_1406508e0_33 *a3, 
     v6 = 0;
     v7 = 0;
     do {
-        v8 = (void *)v3 + v6;
-        if (*(uint32_u *)(v8 + 360) == 0xe4df46d5) {
-            v7 = *(uint32_u *)(v8 + 356);
+        v8 = ((char *)((void *)v3)) + v6;
+        if (*(uint32_u *)(((char *)(v8)) + 360) == 0xe4df46d5) {
+            v7 = *(uint32_u *)(((char *)(v8)) + 356);
         }
         v6 = v6 + 12;
     } while (v5 != v6);
@@ -75,7 +75,7 @@ void class_14647d600::vf1(struct s_14002dec0_36 *a2, struct s_1406508e0_33 *a3, 
     if (v9 == NULL) {
         return;
     }
-    v10 = (struct s_1436482e0_35 *)sub_1403854c0(v9, (void *)this + 12);
+    v10 = (struct s_1436482e0_35 *)sub_1403854c0(v9, ((char *)((void *)this)) + 12);
     if (v10 == NULL) {
         return;
     }
@@ -88,10 +88,10 @@ void class_14647d600::vf1(struct s_14002dec0_36 *a2, struct s_1406508e0_33 *a3, 
         if (v14 != 0) {
             v15 = (struct s_1453de340_3 *)sub_1402a23d0(v14, this->f0x18_32);
             if (v15 != NULL) {
-                sub_140210950(a4->f0x50_64, a3->f0x1c_32, 0x4dbff0f6);
-                sub_140b9df60(a4->f0x50_64, 0x9ea3c634, v10);
-                sub_14042fa70(a4->f0x50_64, 0x7e68c088, this->f0x10_32);
-                sub_140a0d870(a4->f0x50_64, 0xc6380e97, v15);
+                sub_140210950(((struct class_14633aab0 *)(a4->f0x50_64)), a3->f0x1c_32, 0x4dbff0f6);
+                sub_140b9df60(((struct class_14633aab0 *)(a4->f0x50_64)), 0x9ea3c634, v10);
+                sub_14042fa70(((struct class_14633aab0 *)(a4->f0x50_64)), 0x7e68c088, this->f0x10_32);
+                sub_140a0d870(((struct class_14633aab0 *)(a4->f0x50_64)), 0xc6380e97, v15);
                 goto L_b19;
             }
         }
@@ -100,10 +100,10 @@ void class_14647d600::vf1(struct s_14002dec0_36 *a2, struct s_1406508e0_33 *a3, 
         v13 = 0x717ed7d3;
     }
     sub_140210950(v11, v12, v13);
-    sub_140b9df60(a4->f0x50_64, 0x9ea3c634, v10);
-    sub_14042fa70(a4->f0x50_64, 0x7e68c088, this->f0x10_32);
+    sub_140b9df60(((struct class_14633aab0 *)(a4->f0x50_64)), 0x9ea3c634, v10);
+    sub_14042fa70(((struct class_14633aab0 *)(a4->f0x50_64)), 0x7e68c088, this->f0x10_32);
 L_b19:
     v16 = VCALL(v10, 4)(v10);
-    sub_14042fa70(a4->f0x50_64, a3->f0x0_32, insert128(v16, as_u32(as_f32((uint32_t)v16) / this->f0x10_f32), 0, 32));
+    sub_14042fa70(((struct class_14633aab0 *)(a4->f0x50_64)), a3->f0x0_32, insert128(v16, as_u32(as_f32((uint32_t)v16) / this->f0x10_f32), 0, 32));
     return;
 }

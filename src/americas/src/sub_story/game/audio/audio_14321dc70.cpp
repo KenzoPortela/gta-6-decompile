@@ -12,7 +12,7 @@ void class_1463da560::vf6()
     if (this->f0x30_64 == 0) {
         v1 = (struct class_1463da678 *)sub_144f97130(32);
         if (v1 != NULL) {
-            v1->vt = (void *)&g_1463da678;
+            v1->vt = ((struct class_1463da678_vtbl *)((void *)&g_1463da678));
             v1->f0x8_32 = 0;
             v1->f0x10_64 = 0;
             v1->f0x18_32 = 0;

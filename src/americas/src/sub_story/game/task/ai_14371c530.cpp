@@ -21,13 +21,13 @@ int8_t class_1464f62f0::vf4(struct s_14004dc20_0 *a2)
     }
     v2 = (struct s_14371c530_33 *)sub_144dd7510(v1->f0x9c_32);
     if (v2 != NULL) {
-        v3 = sub_144eb3640(v2->f0x9c_32);
+        v3 = ((uint64_t)(sub_144eb3640(v2->f0x9c_32)));
         if (v3 != 0) {
-            v4 = sub_1452e9f30(v3 + 0x3d54);
+            v4 = sub_1452e9f30(((void *)(v3 + 0x3d54)));
             if ((uint8_t)v4 != 0) {
                 return 1;
             }
-            return sub_1452e9f30(v3 + 0x3d62);
+            return sub_1452e9f30(((void *)(v3 + 0x3d62)));
         }
     }
     return 0;

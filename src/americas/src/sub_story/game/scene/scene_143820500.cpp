@@ -33,8 +33,8 @@ struct class_146511f80 *class_146511f80::ctor(uint64_t a2)
     struct s_143820500_44 *v33;
     struct s_143820500_45 *v36;
 
-    ((struct class_146511e90 *)((struct class_146511e90 *)self))->ctor(a2);
-    self->vt = (void *)&g_146511f80;
+    ((struct class_146511e90 *)((struct class_146511e90 *)self))->ctor(((void *)(a2)));
+    self->vt = ((struct class_146511f80_vtbl *)((void *)&g_146511f80));
     ((struct class_14638be70 *)((struct class_14638be70 *)&self->f0x10_64))->ctor();
     ((struct class_14638be80 *)((struct class_14638be80 *)&self->f0x30_64))->ctor();
     ((struct class_14638be90 *)((struct class_14638be90 *)&self->f0x50_64))->ctor();
@@ -82,7 +82,7 @@ struct class_146511f80 *class_146511f80::ctor(uint64_t a2)
                 v3 = (void *)&g_148fe6b20;
                 goto L_b11;
             }
-            v4 = (void *)v4 + 40;
+            v4 = ((struct s_14381aef0_36 *)(((char *)((void *)v4)) + 40));
             v5 = v5 - 40;
         }
         v7 = (void *)v4->f0x18_64;
@@ -95,8 +95,8 @@ struct class_146511f80 *class_146511f80::ctor(uint64_t a2)
         }
     }
 L_b11:
-    v10 = VCALL(&self->f0x10_64, 1)((void *)self + 16);
-    sub_14107a070(v3, VCALL(v3, 1)(v3), 0, (void *)self + 16, v10);
+    v10 = VCALL(&self->f0x10_64, 1)(((char *)((void *)self)) + 16);
+    sub_14107a070(v3, ((struct class_14659e650 *)(VCALL(v3, 1)(v3))), 0, ((char *)((void *)self)) + 16, v10);
     v11 = (struct s_143820500_40 *)sub_1450486d0(*(uint64_u *)(self->f0x8_64 + 8));
     v12 = v11->f0x4_32;
     if (v12 == 0) {
@@ -113,7 +113,7 @@ L_b11:
                 v13 = (void *)&g_148fe6b48;
                 goto L_b18;
             }
-            v14 = (void *)v14 + 40;
+            v14 = ((struct s_14381aef0_36 *)(((char *)((void *)v14)) + 40));
             v15 = v15 - 40;
         }
         v19 = (void *)v14->f0x18_64;
@@ -126,8 +126,8 @@ L_b11:
         }
     }
 L_b18:
-    v22 = VCALL(&self->f0x30_64, 1)((void *)self + 48);
-    sub_14107a070(v13, VCALL(v13, 1)(v13), 0, (void *)self + 48, v22);
+    v22 = VCALL(&self->f0x30_64, 1)(((char *)((void *)self)) + 48);
+    sub_14107a070(v13, ((struct class_14659e650 *)(VCALL(v13, 1)(v13))), 0, ((char *)((void *)self)) + 48, v22);
     v23 = (struct s_143820500_42 *)sub_1450486d0(*(uint64_u *)(self->f0x8_64 + 8));
     v24 = v23->f0x4_32;
     if (v24 == 0) {
@@ -142,7 +142,7 @@ L_b18:
                 v25 = (void *)&g_148fe6b70;
                 goto L_b25;
             }
-            v26 = (void *)v26 + 40;
+            v26 = ((struct s_14381aef0_36 *)(((char *)((void *)v26)) + 40));
             v27 = v27 - 40;
         }
         v29 = (void *)v26->f0x18_64;
@@ -155,8 +155,8 @@ L_b18:
         }
     }
 L_b25:
-    v32 = VCALL(&self->f0x50_64, 1)((void *)self + 80);
-    sub_14107a070(v25, VCALL(v25, 1)(v25), 0, (void *)self + 80, v32);
+    v32 = VCALL(&self->f0x50_64, 1)(((char *)((void *)self)) + 80);
+    sub_14107a070(v25, ((struct class_14659e650 *)(VCALL(v25, 1)(v25))), 0, ((char *)((void *)self)) + 80, v32);
     v33 = (struct s_143820500_44 *)sub_1450486d0(*(uint64_u *)(self->f0x8_64 + 8));
     v34 = v33->f0x4_32;
     if (v34 == 0) {
@@ -171,7 +171,7 @@ L_b25:
                 v35 = (void *)&g_148fe6b98;
                 goto L_b32;
             }
-            v36 = (void *)v36 + 40;
+            v36 = ((struct s_14381aef0_36 *)(((char *)((void *)v36)) + 40));
             v37 = v37 - 40;
         }
         v39 = (void *)v36->f0x18_64;
@@ -184,8 +184,8 @@ L_b25:
         }
     }
 L_b32:
-    v42 = VCALL(&self->f0x70_64, 1)((void *)self + 112);
-    sub_14107a070(v35, VCALL(v35, 1)(v35), 0, (void *)self + 112, v42);
+    v42 = VCALL(&self->f0x70_64, 1)(((char *)((void *)self)) + 112);
+    sub_14107a070(v35, ((struct class_14659e650 *)(VCALL(v35, 1)(v35))), 0, ((char *)((void *)self)) + 112, v42);
     return self;
 }
 
@@ -202,10 +202,10 @@ void *class_146511f80__vf1(uint64_t a1, void *a2)
 
 struct class_146511f80 *class_146511f80::deleting_dtor(uint32_t a2)
 {
-    this->vt = (void *)&g_146511f80;
+    this->vt = ((struct class_146511f80_vtbl *)((void *)&g_146511f80));
     this->f0x98_64 = 6;
     if (a2 != 0) {
-        sub_144d9c130(this, 216);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 216);
     }
     return this;
 }

@@ -24,14 +24,14 @@ void class_1463d2b00::vf8(struct s_1431720f0_1 *a2, uint64_t a3, uint64_t a4, ui
     if (v3 == 0) {
         return;
     }
-    v4 = (struct s_1431720f0_32 *)sub_1431721a0(a2->f0x40_64, a2->f0x48_16, v3, this->f0x8_32, a3, a4);
+    v4 = (struct s_1431720f0_32 *)sub_1431721a0(((struct s_140057970_32 *)(a2->f0x40_64)), a2->f0x48_16, v3, this->f0x8_32, a3, a4);
     if (v4 == NULL) {
         return;
     }
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 3))(v4)   != 0 && v1 != NULL) {
         v5 = (struct s_1431720f0_33 *)v1->f0x228_64;
         if (v5 != NULL) {
-            sub_144e4df00((void *)v5 + (uint64_t)v5->f0x10_32 * 48 + 24, *(uint32_u *)v2, v4->f0x28_32); return;
+            sub_144e4df00(((struct s_14003bdc0_0 *)(((char *)((void *)v5)) + (uint64_t)v5->f0x10_32 * 48 + 24)), *(uint32_u *)v2, v4->f0x28_32); return;
         }
     }
     return;

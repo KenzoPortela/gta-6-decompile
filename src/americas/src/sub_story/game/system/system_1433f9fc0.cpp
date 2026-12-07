@@ -60,7 +60,7 @@ uint64_t class_146401770::sub_1433fa030(int8_t a2)
     uint32_t v7, v8, v9, v11, v13;
 
     v1 = a2 == 0;
-    v2 = (struct s_1419389d0_16 *)sub_1419389d0(this->f0x8_64, (uint8_t)a2, 2);
+    v2 = (struct s_1419389d0_16 *)sub_1419389d0(((void *)(this->f0x8_64)), (uint8_t)a2, 2);
     if (v2 == NULL) {
         return (uint64_t)v2;
     }
@@ -73,7 +73,7 @@ uint64_t class_146401770::sub_1433fa030(int8_t a2)
     if (v3 == 0) {
         v5 = (uint64_t)v2;
     } else {
-        v6 = *(ptr_u *)&g_14abbcf50;
+        v6 = ((struct class_146628a10 *)(*(ptr_u *)&g_14abbcf50));
         v7 = (v3 - v6->f0x0_64) / v6->f0x8_32;
         v8 = (*(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2)) & 0xfffe0000) | v7;
         v9 = v8 < 0xfffe0000 ? v8 + 0x20000 : (v7 & 0x1ffff) | 0x20000;
@@ -93,7 +93,7 @@ uint64_t class_146401770::sub_1433fa030(int8_t a2)
             }
         }
         if (v6->f0x18_64 != 0) {
-            v5 = sub_140189080(v6, v3);
+            v5 = sub_140189080(v6, ((void *)(v3)));
         }
     }
     this->f0x14c_32 = 3;

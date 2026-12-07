@@ -9,10 +9,10 @@ struct class_1464ef1f0 *sub_143730b40(void)
 {
     struct class_1464ef1f0 *v1;
 
-    v1 = (struct class_1464ef1f0 *)sub_144d9c160(32, 8);
+    v1 = (struct class_1464ef1f0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
     if (v1 != NULL) {
         ((struct class_1464ecba0 *)((struct class_1464ecba0 *)v1))->ctor();
-        v1->vt = (void *)&g_1464ef1f0;
+        v1->vt = ((struct class_1464ef1f0_vtbl *)((void *)&g_1464ef1f0));
         v1->f0x18_32 = 0;
     }
     return v1;
@@ -22,7 +22,7 @@ void sub_143730b80(uint64_t a1, struct class_1464ef1f0 *a2)
 {
     if (a2 != NULL) {
         ((struct class_1464ecba0 *)((struct class_1464ecba0 *)a2))->ctor();
-        a2->vt = (void *)&g_1464ef1f0;
+        a2->vt = ((struct class_1464ef1f0_vtbl *)((void *)&g_1464ef1f0));
         a2->f0x18_32 = 0;
     }
     return;

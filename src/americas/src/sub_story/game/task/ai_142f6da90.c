@@ -386,7 +386,7 @@ void sub_142f6e0f0(void)
         if (v8 != NULL) {
             sub_144d9c130(v8);
         }
-        sub_144d9c130(v4, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 32);
     continue_b18:
         v2 = v2 + 8;
     } while (v2 != v3);

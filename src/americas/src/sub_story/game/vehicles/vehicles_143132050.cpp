@@ -30,19 +30,19 @@ uint64_t class_1463ce0c0::vf9()
     if (this->f0x28_64 != 0) {
         return ((struct class_1463cdd50 *)((struct class_1463cdd50 *)this))->vf9();
     }
-    sub_1402499a0(*(uint64_u *)(this->f0x18_64 + 72), &local_60, *(uint32_u *)(this->f0x8_64 + 88), 1, 0);
+    sub_1402499a0(((struct class_1463cd830 *)(*(uint64_u *)(this->f0x18_64 + 72))), &local_60, *(uint32_u *)(this->f0x8_64 + 88), 1, 0);
     v1 = (struct s_143132050_34 *)local_60;
     if (v1 == NULL) {
         this->f0x20_8 = this->f0x20_8 | 1;
         return 0;
     }
     if (((uint32_t (*)(FD_ANYARGS))VCALL(v1, 6))(v1)   == 36) {
-        if ((uint8_t)sub_14488fff0(v1) == 0) {
+        if ((uint8_t)sub_14488fff0(((struct s_14488fc60_0 *)(v1))) == 0) {
             return 0;
         }
         v1->f0x10c_32 = v1->f0x10c_32 + 1;
-        local_38 = *(uint128_u *)((void *)this + 48);
-        sub_140ddef10(this, &local_38);
+        local_38 = *(uint128_u *)(((char *)((void *)this)) + 48);
+        sub_140ddef10(((struct class_1463cdd50 *)(this)), ((struct s_14007c4d0_32 *)(&local_38)));
         return 0;
     }
     VCALL(v1, 39)(v1, &local_68);
@@ -59,11 +59,11 @@ uint64_t class_1463ce0c0::vf9()
     } else {
         VCALL(v1, 39)(v1, &local_70);
         v3 = (void *)local_70;
-        local_48 = *(uint128_u *)((void *)this + 48);
+        local_48 = *(uint128_u *)(((char *)((void *)this)) + 48);
         this->vt->vf17(this, local_58);
-        v4 = (struct s_1410daf60_1 *)sub_143c44a50(v3, *(uint32_u *)(this->f0x8_64 + 96), *(uint64_u *)(*(uint64_u *)(this->f0x18_64 + 8) + 56), local_58, &local_48);
+        v4 = (struct s_1410daf60_1 *)sub_143c44a50(v3, *(uint32_u *)(this->f0x8_64 + 96), *(uint64_u *)(*(uint64_u *)(this->f0x18_64 + 8) + 56), local_58, ((uint64_t)(&local_48)));
         if (v4 != NULL) {
-            this->f0x28_64 = sub_140667370(*(uint64_u *)&g_149fd6650, v4);
+            this->f0x28_64 = sub_140667370(((struct s_140667370_0 *)(*(uint64_u *)&g_149fd6650)), v4);
             return 0;
         }
     }

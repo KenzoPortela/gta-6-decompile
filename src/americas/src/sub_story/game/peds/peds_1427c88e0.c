@@ -39,7 +39,7 @@ void sub_1427c88e0(uint32_t a1, struct s_1427c88e0_1 *a2)
         v6 = v4;
     } while (v6 > 0);
     if ((uint64_t)v5 != (uint64_t)v3 + (uint64_t)v1 * 2376 && *(uint32_u *)v5 == a1) {
-        sub_145b16d10(v5 + 2280, a2, 2376);
+        ((struct s_145b16d10_0 * (*)(FD_ANYARGS))sub_145b16d10)(v5 + 2280, a2, 2376);
     }
     if (a2->f0xa_16 != 0) {
         v2 = a2->f0x0_64;

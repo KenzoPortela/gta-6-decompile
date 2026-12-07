@@ -30,7 +30,7 @@ int8_t sub_143391210(struct s_1452eb880_0 *a1, void *a2, void *a3, uint8_t a4)
         if (v8) {
             v9 = 1.0f;
         } else {
-            sub_14553f3e0(v7, &local_98,   &v10);
+            ((int8_t (*)(FD_ANYARGS))sub_14553f3e0)(v7, &local_98,   &v10);
             *(uint32_u *)a3 = v10;
             v5 = v_fadd32x4(*(uint128_t *)a2, local_98);
             *(uint128_t *)a2 = v5;
@@ -38,7 +38,7 @@ int8_t sub_143391210(struct s_1452eb880_0 *a1, void *a2, void *a3, uint8_t a4)
         }
         v11 = (struct s_14553f3e0_0 *)sub_1452eb880(a1, *(uint32_u *)(v3 + v6));
         if (v11 != NULL) {
-            sub_14553f3e0(v11, &local_98,   &v11,   &v12);
+            ((int8_t (*)(FD_ANYARGS))sub_14553f3e0)(v11, &local_98,   &v11,   &v12);
             *(uint32_u *)a3 = v12;
             v5 = v_fadd32x4(*(uint128_t *)a2, local_98);
         } else {

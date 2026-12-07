@@ -67,7 +67,7 @@ float sub_143a1dce0(struct s_143a1dce0_0 *a1, void *a2, struct s_143a1dce0_2 *a3
         v4 = v2->f0xc4_32;
         if (v4 - 6 > 4) {
             v5 = v2->f0xd0_f32;
-            sub_1410ced30(v4, v2->f0xd4_32,   &v6);
+            ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v4, v2->f0xd4_32,   &v6);
             v7 = as_f32((uint32_t)v6) * v5;
         } else {
             v7 = v2->f0xd8_f32;

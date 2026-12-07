@@ -20,7 +20,7 @@ int32_t class_1464d0b70::vf74(void *a2)
         v1 = (uint8_t)sub_144332530(this->f0x990_32) != 0 ? (uint32_t)230 : 1;
         return v1;
     }
-    v2 = *(ptr_u *)a2;
+    v2 = ((struct s_1400016d0_33 *)(*(ptr_u *)a2));
     v3 = (struct s_1436fce20_33 *)sub_14520f7a0(v2->f0x9c_32);
     if (v3 != NULL) {
         if ((v3->f0x15_8 & 2) != 0) {

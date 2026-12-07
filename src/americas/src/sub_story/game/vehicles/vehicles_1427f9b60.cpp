@@ -17,7 +17,7 @@ struct class_1462f97f0 *sub_1427f9b60(uint64_t a1, struct s_1450caf90_0 *a2, uin
     void *v9;
     struct class_1462f97f0 *v10;
 
-    v1 = *(ptr_u *)&g_1478b0078;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_1478b0078));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0xfffffe) break;
@@ -31,7 +31,7 @@ struct class_1462f97f0 *sub_1427f9b60(uint64_t a1, struct s_1450caf90_0 *a2, uin
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_1462f97f0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
                 a4 = (uint32_t)a4;

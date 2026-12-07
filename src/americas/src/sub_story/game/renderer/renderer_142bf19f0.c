@@ -130,7 +130,7 @@ void sub_142bf19f0(struct s_142bf19f0_0 *a1, void *a2)
             do {
                 v31 = *(ptr_u *)local_250;
                 v32 = v30 * 3;
-                sub_144fc2180(0, *(uint64_u *)(v31 + v30 * 24),   &v33);
+                ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, *(uint64_u *)(v31 + v30 * 24),   &v33);
                 v34 = a1->f0x20_32;
                 if (v34 == 0) {
                     v35 = (uint32_t)sub_1400f6200(10);
@@ -212,13 +212,13 @@ void sub_142bf19f0(struct s_142bf19f0_0 *a1, void *a2)
             do {
                 v59 = *(uint64_u *)&local_250[16] + (v58 << 4);
                 v60 = *(ptr_u *)v59;
-                sub_144fc2180(0, *(uint64_u *)(v59 + 8),   &v61);
+                ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, *(uint64_u *)(v59 + 8),   &v61);
                 v62 = a1->f0x20_32;
                 if (v62 == 0) goto continue_b73;
                 v63 = *(ptr_u *)(a1->f0x18_64 + ((uint64_t)((uint32_t)v61 % v62) << 3));
                 for (; v63 != NULL; v63 = v63->f0x8_64) {
                     if ((uint32_t)v61 != v63->f0x0_32) continue;
-                    sub_144f66800(5, v60,   &v64);
+                    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(5, v60,   &v64);
                     v65 = a1->f0x8_32;
                     if (v65 == 0) {
                         v66 = (uint32_t)sub_1400f6200(10);

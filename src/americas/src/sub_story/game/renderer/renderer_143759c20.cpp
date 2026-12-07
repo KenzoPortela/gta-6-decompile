@@ -11,7 +11,7 @@ int8_t class_1465018d0::vf7(void *a2)
     if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, 0x817788bb)   == 0) {
         v1 = 0;
     } else {
-        v2 = strcmp((void *)this + 16, a2 + 16);
+        v2 = strcmp(((char *)((void *)this)) + 16, ((char *)(a2)) + 16);
         v1 = (uint32_t)v2 == 0;
     }
     return v1;

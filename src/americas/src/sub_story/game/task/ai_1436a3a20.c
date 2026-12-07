@@ -38,7 +38,7 @@ int32_t class_1464d2f50__vf50(uint64_t a1, void *a2)
         }
     }
     if ((uint8_t)sub_1450e1330(v3, 243) == 0) {
-        if ((uint8_t)sub_142559380(v1, 243)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_142559380)(v1, 243)   == 0) {
             return 71;
         }
     }

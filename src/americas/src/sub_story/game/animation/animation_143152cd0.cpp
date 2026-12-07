@@ -21,7 +21,7 @@ int8_t class_14671a890::vf1(struct s_140014c60_34 *a2, void *a3, uint64_t a4)
             v2 = VCALL(v1, 1)(v1, a2, local_58, a4, 0x3f800000);
             if ((uint8_t)v2 != 0) {
                 v3 = this->f0x8_f32;
-                v4 = v_fsub32x4(*(uint128_t *)&local_58[48], *(uint128_u *)(a3 + 48));
+                v4 = v_fsub32x4(*(uint128_t *)&local_58[48], *(uint128_u *)(((char *)(a3)) + 48));
                 v5 = v_fmul32x4(v4, v4);
                 if (v3 * v3 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7)))) {
                     return 1;

@@ -11,7 +11,7 @@ struct class_14651fed0 *class_14651fed0::ctor(struct s_14006be10_32 *a2)
 
     ((struct class_1462fe9d0 *)((struct class_1462fe9d0 *)this))->ctor_2();
     this->f0x10_8 = 1;
-    this->vt = (void *)&g_14651fed0;
+    this->vt = ((struct class_14651fed0_vtbl *)((void *)&g_14651fed0));
     v1 = a2->f0x58_64;
     if (v1 != 0) {
         ((fn_t)v1)(((uint64_t)this + 39) & 0xfffffffffffffff0, ((uint64_t)a2 + 15) & 0xfffffffffffffff0);

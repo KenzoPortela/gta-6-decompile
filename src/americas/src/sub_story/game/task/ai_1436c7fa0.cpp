@@ -63,7 +63,7 @@ int32_t class_146497840::vf74(struct s_1412f5b50_0 *a2)
                     sub_140133280(local_2a, 1, 1);
                     v11 = (struct s_1436c7fa0_34 *)sub_144f01450(v10);
                     if (v11 != NULL) {
-                        v12 = sub_144f200a0(v11->f0x68_32);
+                        v12 = ((uint64_t)(sub_144f200a0(v11->f0x68_32)));
                         if (v12 == a2->f0x0_64 && (v11->f0x12db_8 & 4) != 0) {
                             sub_140133500(*(uint8_t *)local_2a, *(uint8_t *)&local_2a[1]);
                             return 379;
@@ -73,7 +73,7 @@ int32_t class_146497840::vf74(struct s_1412f5b50_0 *a2)
                     v3 = (struct s_1436c7fa0_33 *)a2->f0x0_64;
                     v2 = (struct s_1436c7fa0_32 *)a2->f0x38_64;
                 }
-                v1 = sub_14223a6d0(v3, v2);
+                v1 = sub_14223a6d0(((struct s_1400016d0_33 *)(v3)), ((struct s_1400016d0_33 *)(v2)));
                 if ((uint32_t)v1 != 1) {
                     return v1;
                 }
@@ -107,7 +107,7 @@ int32_t class_146497840::vf74(struct s_1412f5b50_0 *a2)
         } else if (v9 == 0) {
             return 125;
         }
-        sub_1428408d0(v3, v2);
+        sub_1428408d0(((struct s_1400016d0_33 *)(v3)), v2);
         v1 = 125;
     }
     return v1;

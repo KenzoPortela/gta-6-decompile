@@ -22,7 +22,7 @@ uint64_t class_1463b5c60::vf4()
         return ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf4();
     }
     sub_145809ad0(v1);
-    v2 = *(ptr_u *)&g_147f0aa30;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_147f0aa30));
     v3 = ((uint64_t)v1 - v2->f0x0_64) / v2->f0x8_32;
     v4 = (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3;
     v5 = v4 < 0xfffe0000 ? v4 + 0x20000 : (v3 & 0x1ffff) | 0x20000;

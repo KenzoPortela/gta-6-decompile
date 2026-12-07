@@ -29,7 +29,7 @@ uint64_t sub_142ba5f60(void *a1, struct s_142ba5f60_1 *a2)
     v5 = 0;
     do {
         v6 = (void *)(v1->f0x8_64 + v5);
-        sub_1403dfea0(*(uint32_u *)(v6 + 8), v6,   &v7);
+        ((uint64_t (*)(FD_ANYARGS))sub_1403dfea0)(*(uint32_u *)(v6 + 8), v6,   &v7);
         v8 = (void *)(v1->f0x8_64 + v5);
         v9 = *(ptr_u *)v8;
         if ((v9->f0x25_8 & 4) != 0) {

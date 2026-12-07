@@ -81,9 +81,9 @@ void sub_1431ccac0(struct s_1431ccac0_0 *a1, struct s_1431ccac0_1 *a2, struct s_
     v41 = v_fadd32x4(v38, v40);
     v42 = v_fadd32x4(v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v34, v33), v35, 0, 4, 1, 5), v_shuffle32x4(v27, v35, 2, 1, 5, 7), 2, 1, 4, 6), *(uint128_u *)a1);
     v43 = v_fadd32x4(v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v40, v38), v41, 0, 4, 1, 5), v_shuffle32x4(v28, v41, 2, 1, 5, 7), 2, 1, 4, 6), *(uint128_u *)a2);
-    sub_145245350(__noarg, v2, v3,   &v44);
+    ((void (*)(FD_ANYARGS))sub_145245350)(__noarg, v2, v3,   &v44);
     sub_1451580f0(&local_1e8, a2, 0.0f, v44);
-    sub_145245350(&local_1e8, v3, v2,   &v45);
+    ((void (*)(FD_ANYARGS))sub_145245350)(&local_1e8, v3, v2,   &v45);
     v46 = local_1e8;
     v47 = v_fmul32x4(v46, v46);
     v48 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v47, v47, 0, 2, 4, 6), v_shuffle32x4(v47, v47, 1, 3, 5, 7)));

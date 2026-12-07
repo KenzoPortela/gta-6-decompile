@@ -15,5 +15,5 @@ void class_146307100::vf1(uint64_t a2, struct s_1400065c0_32 *a3)
             return;
         }
     }
-    sub_140118360(this, a2, a3); return;
+    sub_140118360(this, ((void *)(a2)), ((struct class_14659e650 *)(a3))); return;
 }

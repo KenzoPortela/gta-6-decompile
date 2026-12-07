@@ -9,7 +9,7 @@ void sub_142dcab40(struct class_1463b7340 *a1, struct s_142dcab40_1 *a2)
 {
     if (a1 != NULL) {
         ((struct class_1463b7340 *)(a1))->ctor(a2);
-        *(v256_u *)((void *)a1 + 384) = *(v256_u *)((void *)a2 + 384);
+        *(v256_u *)(((char *)((void *)a1)) + 384) = *(v256_u *)(((char *)((void *)a2)) + 384);
         a1->f0x1a0_64 = a2->f0x1a0_64;
     }
     return;

@@ -16,5 +16,5 @@ void class_146483890::vf1(uint64_t a2, struct s_1402018a0_1 *a3)
     if (v1 == NULL) {
         return;
     }
-    sub_140a0d870(a3->f0x50_64, this->f0x8_32, v1); return;
+    sub_140a0d870(((struct class_14633aab0 *)(a3->f0x50_64)), this->f0x8_32, v1); return;
 }

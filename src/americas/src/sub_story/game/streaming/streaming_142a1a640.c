@@ -942,7 +942,7 @@ L_b24:
 break_b34:
     v57 = v40 != -1;
     v58 = *(uint32_u *)(v57 ? (v57 ? (uint64_t)(v40 >> 4) * 208 + (uint64_t)v41 + (uint64_t)(v40 & 0xf) * 12 + 16 : 0) + 8 : (uint64_t)&g_147bc51c8);
-    sub_144d9dab0(&g_149df78b0, __noarg);
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149df78b0, __noarg);
     if (v58 == -1) {
         return v6;
     }

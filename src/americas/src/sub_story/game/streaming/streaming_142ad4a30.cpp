@@ -61,7 +61,7 @@ uint64_t class_146325880::vf5(struct s_140007b80_0 *a2)
     } else {
         v14 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(v12 + (uint64_t)(v14 >> 4) * 528 + (v14 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v12)) + (uint64_t)(v14 >> 4) * 528 + (v14 & 0xf)))) break;
             v15 = v14 + 1;
             if (v13 == v15) {
                 v14 = v13;
@@ -79,7 +79,7 @@ uint64_t class_146325880::vf5(struct s_140007b80_0 *a2)
     v19 = v16 + 16;
     v20 = v18 + 16;
     do {
-        v21 = v12 + v20;
+        v21 = ((char *)(v12)) + v20;
         v22 = *(uint32_u *)v21;
         if (v22 < -707594926) {
             if (v22 == -1669844200 || v22 == -1297274647) goto L_b32;
@@ -101,7 +101,7 @@ uint64_t class_146325880::vf5(struct s_140007b80_0 *a2)
             v25 = (uint32_t)v17 == v13;
             if ((uint32_t)v17 >= v13) {
                 if (v25) break;
-            } else if (!sub_overflow_s8(0, *(uint8_t *)(v12 + (uint64_t)((uint32_t)v17 >> 4) * 528 + ((uint32_t)v17 & 0xf)))) goto continue_b40;
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v12)) + (uint64_t)((uint32_t)v17 >> 4) * 528 + ((uint32_t)v17 & 0xf)))) goto continue_b40;
             v17 = (uint32_t)v17 + 1;
         }
         v17 = v13;

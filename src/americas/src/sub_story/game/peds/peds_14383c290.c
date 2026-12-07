@@ -356,13 +356,13 @@ void sub_14383cde0(struct s_14383cde0_0 *a1, void *a2, void *a3)
     v7 = v6 << 3;
     v8 = a2 - v1;
     if (v6 > 511) {
-        v9 = (void *)sub_1456e18f0(v7, 255);
+        v9 = (void *)((void * (*)(FD_ANYARGS))sub_1456e18f0)(v7, 255);
     } else {
         if (v6 == 0) {
             v9 = NULL;
             goto L_b7;
         }
-        v9 = (void *)sub_144f97130(v7, 255);
+        v9 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(v7, 255);
     }
     v8 = v8 + (uint64_t)v9;
     if (v9 != NULL) {
@@ -1185,7 +1185,7 @@ void sub_14383d990(uint32_t a1, struct class_14655f2f0 *a2, void *a3)
             v13 = (int32_t)(v7 + *(uint32_u *)&local_58[12]);
             v14 = v13 / (uint32_t)v8;
             if ((int32_t)v14 != v14) __trap("de");
-            sub_1431aa7b0(v12 + (uint64_t)(uint32_t)(v13 % (uint32_t)v8) * 80,   &v15);
+            ((void (*)(FD_ANYARGS))sub_1431aa7b0)(v12 + (uint64_t)(uint32_t)(v13 % (uint32_t)v8) * 80,   &v15);
             if (v2 != 0) {
                 v16 = 4.0f;
                 *(float_u *)a3 = v16 + *(float_u *)a3;

@@ -24,7 +24,7 @@ uint64_t class_14639f2f0::vf18(void *a2, void *a3, void *a4)
     v5 = (uint32_t)v3 << 3;
     v6 = 0;
     do {
-        v7 = *(ptr_u *)(v4 + v6);
+        v7 = ((struct s_142f12080_32 *)(*(ptr_u *)(((char *)(v4)) + v6)));
         if (v7 == NULL) goto continue_b15;
         v2 = sub_144f61e40((uint8_t)v7->f0x10_32);
         if ((uint8_t)v2 != 0) goto continue_b15;

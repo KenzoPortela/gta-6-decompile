@@ -14,5 +14,5 @@ uint64_t class_1463da560::sub_14321dc40()
     } else {
         v1 = 0;
     }
-    return sub_140813660(this, v1);
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_140813660)(this, v1)));
 }

@@ -13,14 +13,14 @@ int32_t class_14650d6c0::vf5(struct s_140086830_43 *a2)
     struct s_143793260_0 *v1;
     uint32_t v2;
 
-    v1 = (struct s_143793260_0 *)sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8);
+    v1 = (struct s_143793260_0 *)sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8);
     v2 = (__clobbered_rcx & 0xffffffffffffff00) | (uint8_t)(2 - (uint8_t)sub_143793260(v1, this->f0x10_32));
     return v2;
 }
 
 struct class_14659e650 *class_14650d6c0__vf9(void)
 {
-    return *(ptr_u *)&g_146bc04b0;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146bc04b0));
 }
 
 int32_t sub_143793260(struct s_143793260_0 *a1, uint32_t a2)

@@ -10,7 +10,7 @@ int32_t class_1464e27d0::vf40()
 {
     struct s_1436a1710_32 *v1;
 
-    v1 = (struct s_1436a1710_32 *)sub_140a8a5a0(*(uint64_u *)&g_14ab56e38);
+    v1 = (struct s_1436a1710_32 *)sub_140a8a5a0(((struct s_1400016d0_33 *)(*(uint64_u *)&g_14ab56e38)));
     if (v1 != NULL && (v1->f0xa9_8 & 2) == 0) {
         if (v1->f0x118_64 != 0) {
             return 1000;

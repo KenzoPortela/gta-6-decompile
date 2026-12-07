@@ -7,5 +7,5 @@
 
 int8_t class_1462f7170::vf79()
 {
-    return sub_14124ce80(sub_144e59150(this->f0x9c_32), 1);
+    return sub_14124ce80(((struct s_140405da0_33 *)(sub_144e59150(this->f0x9c_32))), 1);
 }

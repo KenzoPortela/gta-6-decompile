@@ -5,7 +5,7 @@
 
 struct class_14647e250 *class_14647e250::ctor()
 {
-    this->vt = (void *)&g_14647e250;
-    *(v256_u *)((void *)this + 16) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_14647e250_vtbl *)((void *)&g_14647e250));
+    *(v256_u *)(((char *)((void *)this)) + 16) = v256(0, 0, 0, 0);
     return this;
 }

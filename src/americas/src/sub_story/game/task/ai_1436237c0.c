@@ -31,7 +31,7 @@ int8_t sub_1436237c0(void *a1)
         v8 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7)));
         v9 = as_f32(rsqrtss(as_u32(v8)));
         if (!(0.01 > (double)as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v8), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v9 * v9 * v8, -0.5f, 0.5f), v9, v9) * v8), 0, 32))))) {
-            sub_140be3690(  &v10);
+            ((void (*)(FD_ANYARGS))sub_140be3690)(  &v10);
             v11 = as_f32((uint32_t)v10) + as_f32((uint32_t)as_u128(atan2f(v4 ^ u128(0x8000000080000000, 0x8000000080000000), v3)));
             *(uint32_u *)a1 = v_select32x4(insert128(v10, (uint32_t)-(int32_t)(v11 <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v11 + 3.1415927f), insert128(v10, as_u32(v11), 0, 32), insert128(v10, as_u32(v11 + 6.2831855f), 0, 32)), insert128(v10, as_u32(v11 + -6.2831855f), 0, 32));
             return 1;

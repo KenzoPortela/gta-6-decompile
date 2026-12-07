@@ -25,7 +25,7 @@ uint64_t sub_1427ef080(uint64_t a1, uint64_t a2)
         }
         *(uint32_u *)&g_1478aef68 = 4;
         *(uint64_u *)v1 = 0xff6220a64bcd2941;
-        *(uint64_u *)((void *)v1 + 8) = 0xf69a44ba8d762502;
+        *(uint64_u *)(((char *)((void *)v1)) + 8) = 0xf69a44ba8d762502;
         *(uint32_u *)&g_1478aef6c = 4;
         atexit(sub_1427ef150);
         sub_1455db934(&g_1478aef78);

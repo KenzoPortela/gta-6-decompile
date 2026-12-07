@@ -34,7 +34,7 @@ void class_1463b5c60::vf41()
         v3 = (struct s_142f8fa60_33 *)self->f0x28_64;
         if (v3 != NULL) {
             if (v3->f0x30_8 == 3) {
-                sub_142f79d90(self, sub_140dfc470(v3, 3));
+                sub_142f79d90(self, ((struct s_1400016d0_33 *)(sub_140dfc470(v3, 3))));
             }
         }
     }

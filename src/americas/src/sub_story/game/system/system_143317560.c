@@ -81,7 +81,7 @@ uint64_t sub_1433175a0(struct s_141ab0690_0 *a1, struct s_1433175a0_1 *a2, uint6
     case 1:
         *(uint32_u *)&local_58[8] = a2->f0x8_32;
         *(uint64_u *)local_58 = a2->f0x0_64;
-        sub_140affa10(v1, local_58,   &v7);
+        ((uint64_t (*)(FD_ANYARGS))sub_140affa10)(v1, local_58,   &v7);
         *(uint32_u *)local_c0 = v7;
         v8 = (int64_t)a3 < 0;
         if (a3 == 0) goto L_b44;

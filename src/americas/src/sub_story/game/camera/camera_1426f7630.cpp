@@ -14,12 +14,12 @@ int32_t class_1462beac0::vf7(void *a2, uint32_t a3)
     if (a3 != 112) {
         v1 = 2;
     } else {
-        v2 = *(v256_u *)((void *)this + 160);
-        v3 = *(v256_u *)((void *)this + 192);
-        v4 = *(v256_u *)((void *)this + 224);
-        *(v256_u *)(a2 + 80) = *(v256_u *)((void *)this + 240);
-        *(v256_u *)(a2 + 64) = v4;
-        *(v256_u *)(a2 + 32) = v3;
+        v2 = *(v256_u *)(((char *)((void *)this)) + 160);
+        v3 = *(v256_u *)(((char *)((void *)this)) + 192);
+        v4 = *(v256_u *)(((char *)((void *)this)) + 224);
+        *(v256_u *)(((char *)(a2)) + 80) = *(v256_u *)(((char *)((void *)this)) + 240);
+        *(v256_u *)(((char *)(a2)) + 64) = v4;
+        *(v256_u *)(((char *)(a2)) + 32) = v3;
         *(v256_u *)a2 = v2;
         v1 = 0;
     }

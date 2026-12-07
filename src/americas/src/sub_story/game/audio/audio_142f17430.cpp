@@ -12,7 +12,7 @@ __regs_t class_14639c1c0::vf63(uint8_t a2)
 
     if (a2 == 0 || this->f0x18_32 == 1) {
         v1 = 1;
-        return __tailcall(sub_140864100(this, v1));
+        return __tailcall(sub_140864100(((struct class_1462f1ef0 *)(this)), v1));
     }
     v2 = this->vt->vf16(this,   &v3);
     if ((uint8_t)v2 == 0) {
@@ -23,5 +23,5 @@ __regs_t class_14639c1c0::vf63(uint8_t a2)
         }
         v1 = 2;
     }
-    return __tailcall(sub_140864100(this, v1));
+    return __tailcall(sub_140864100(((struct class_1462f1ef0 *)(this)), v1));
 }

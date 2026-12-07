@@ -9,7 +9,7 @@ void class_14633bbd0__ctor(struct class_14633bbd0 *self)
 {
     if (self != NULL) {
         ((struct class_14667a2e0 *)((struct class_14667a2e0 *)self))->ctor_2(0xffffffff);
-        self->vt = (void *)&g_14633bbd0;
+        self->vt = ((struct class_14633bbd0_vtbl *)((void *)&g_14633bbd0));
     }
     return;
 }

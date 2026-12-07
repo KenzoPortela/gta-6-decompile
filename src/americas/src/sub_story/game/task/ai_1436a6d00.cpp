@@ -29,7 +29,7 @@ int8_t class_1464bd790::vf55()
         v2 = (struct s_1436a6d00_32 *)sub_145071880();
         sub_14501bda0(v2->f0x308_64, v2->f0x2a45_8, &local_18, this->f0x980_16, this->f0x982_8);
         v3 = *(uint32_u *)&g_14a9b3f50;
-        v4 = (struct s_144db8640_0 *)sub_14501bc50(local_18);
+        v4 = (struct s_144db8640_0 *)sub_14501bc50(((struct s_140250010_38 *)(local_18)));
         v5 = sub_1452d2920(v4, 0, 0.5f, v3);
         if ((uint8_t)v5 != 0) {
             v1 = (v5 & 0xffffffffffffff00) | 1;

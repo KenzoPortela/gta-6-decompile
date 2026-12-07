@@ -11,7 +11,7 @@ struct class_14639d600 *class_14639d600::vf45()
     v1 = (struct class_14639d600 *)sub_144f97130(32);
     if (v1 != NULL) {
         v1->f0x8_64 = this->f0x8_64;
-        v1->vt = (void *)&g_14639d600;
+        v1->vt = ((struct class_14639d600_vtbl *)((void *)&g_14639d600));
         v1->f0x10_64 = this->f0x10_64;
         v1->f0x18_8 = this->f0x18_8;
     }

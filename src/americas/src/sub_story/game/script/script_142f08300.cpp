@@ -27,8 +27,8 @@ int8_t class_1463acbc0::vf4()
     }
     v4 = (struct s_142f08300_33 *)v1->f0x98_64;
     v5 = (void *)this->f0x20_64;
-    v6 = (void *)v4 + (uint64_t)v2 * 40;
-    v7 = v5 + ((uint64_t)v3 << 2);
+    v6 = ((char *)((void *)v4)) + (uint64_t)v2 * 40;
+    v7 = ((char *)(v5)) + ((uint64_t)v3 << 2);
     do {
         v8 = v4->f0x24_32;
         v9 = v5;
@@ -40,16 +40,16 @@ int8_t class_1463acbc0::vf4()
             v12 = (uint64_t)v10 << 2;
             v13 = 0;
             do {
-                v14 = *(uint32_u *)(v11 + v13);
+                v14 = *(uint32_u *)(((char *)(v11)) + v13);
                 if (v14 == 0xe80a86f4 || v14 == 0x589cbab2) {
                     return 1;
                 }
                 v13 = v13 + 4;
             } while (v12 != v13);
         continue_142f0837c:
-            v9 = v9 + 4;
+            v9 = ((char *)(v9)) + 4;
         } while (v9 != v7);
-        v4 = (void *)v4 + 40;
+        v4 = ((struct s_142f08130_33 *)(((char *)((void *)v4)) + 40));
     } while (v4 != v6);
     return 0;
 }

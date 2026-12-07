@@ -13,11 +13,11 @@ uint64_t class_14641aa10::vf1(void *a2)
     float v7, v8, v9;
 
     v1 = this->f0x10_32;
-    v2 = a2 + v1;
-    v3 = v2 + 220;
+    v2 = ((char *)(a2)) + v1;
+    v3 = ((char *)(v2)) + 220;
     if (*(uint8_t *)v3 == 0) {
-        *(uint8_t *)(v2 + 273) = 0;
-        *(uint32_u *)(a2 + ((int64_t)v1 << 2) + 8) = 0xc479c000;
+        *(uint8_t *)(((char *)(v2)) + 273) = 0;
+        *(uint32_u *)(((char *)(a2)) + ((int64_t)v1 << 2) + 8) = 0xc479c000;
         *(uint8_t *)v3 = 1;
         v4 = *(uint64_u *)&g_1487659e0;
         v5 = *(uint64_u *)&g_1487659e8;
@@ -27,11 +27,11 @@ uint64_t class_14641aa10::vf1(void *a2)
             rax = ((fn_t)v5)(v4, (uint32_t)v1, a2);
         }
     }
-    if (*(uint8_t *)(v2 + 273) != 1) {
+    if (*(uint8_t *)(((char *)(v2)) + 273) != 1) {
         v6 = 0;
         return (v6 & 0xffffffffffffff00) | ((uint8_t)v6 & 1);
     }
-    v7 = *(float_u *)(a2 + ((int64_t)v1 << 2) + 8);
+    v7 = *(float_u *)(((char *)(a2)) + ((int64_t)v1 << 2) + 8);
     v8 = this->f0x14_f32;
     v9 = this->f0x18_f32;
     if (v7 > v8) {

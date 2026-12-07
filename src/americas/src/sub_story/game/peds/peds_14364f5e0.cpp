@@ -18,8 +18,8 @@ void class_14647c050::vf1()
     if (v1 == 0) {
         return;
     }
-    v2 = *(ptr_u *)&g_14ab5d000;
-    v3 = (struct s_14364f5e0_33 *)sub_1453b77f0(v2->f0x0_32, v2->f0x8_64, v1);
+    v2 = ((struct s_1400262f0_0 *)(*(ptr_u *)&g_14ab5d000));
+    v3 = (struct s_14364f5e0_33 *)sub_1453b77f0(v2->f0x0_32, ((void *)(v2->f0x8_64)), v1);
     if (v3 == NULL) {
         return;
     }

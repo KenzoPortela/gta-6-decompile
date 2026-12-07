@@ -17,7 +17,7 @@ int8_t class_146345ef0::vf148()
             return 0;
         }
     }
-    if ((uint32_t)sub_142da4bd0(this->f0x10_64) - 2 < 4) {
+    if ((uint32_t)sub_142da4bd0(((struct s_1400016d0_33 *)(this->f0x10_64))) - 2 < 4) {
         return 0;
     }
     v2 = this->vf134(__noarg, __noarg, r9);

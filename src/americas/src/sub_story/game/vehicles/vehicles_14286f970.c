@@ -113,13 +113,13 @@ void sub_14286f970(void)
     v39 = *(ptr_u *)&g_149e24f60;
     if (v39 != NULL) {
         sub_1421b9400(v39);
-        sub_144d9c130(v39, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v39, 56);
     }
     v40 = *(ptr_u *)&g_149e24f58;
     *(uint64_u *)&g_149e24f60 = 0;
     if (v40 != NULL) {
         sub_1421b9400(v40);
-        sub_144d9c130(v40, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v40, 56);
     }
     *(uint64_u *)&g_149e24f58 = 0;
     return;

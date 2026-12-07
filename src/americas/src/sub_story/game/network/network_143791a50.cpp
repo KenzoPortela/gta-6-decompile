@@ -16,7 +16,7 @@ int32_t class_14650dbc0::vf5(struct s_140086830_43 *a2)
     uint64_t v3, v5;
     bool v6;
 
-    v1 = (struct s_143791a50_32 *)sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8);
+    v1 = (struct s_143791a50_32 *)sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8);
     v2 = (rdi & 0xffffffffffffff00) | 2;
     if (v1 == NULL) {
         return v2;
@@ -26,7 +26,7 @@ int32_t class_14650dbc0::vf5(struct s_140086830_43 *a2)
         return v2;
     }
     v4 = this->f0x14_32;
-    v5 = sub_1450e52e0(v3 + 16, this->f0x10_32);
+    v5 = sub_1450e52e0(((void *)(v3 + 16)), this->f0x10_32);
     if (v4 == 0) {
         v6 = (uint32_t)v5 == 0;
     } else {

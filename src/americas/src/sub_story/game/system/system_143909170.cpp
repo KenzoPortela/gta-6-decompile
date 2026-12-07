@@ -34,7 +34,7 @@ int32_t sub_143909170(struct s_143909170_0 *a1)
         v8 = (void *)sub_144d9c140(8, v10 + 128);
         memcpy(v8, v6, v10);
         if (v6 != NULL) {
-            sub_144d9c130(v6);
+            sub_144d9c130(((uint64_t)(v6)));
         }
         a1->f0xa_16 = v5 + 16;
         a1->f0x0_64 = (uint64_t)v8;
@@ -42,6 +42,6 @@ int32_t sub_143909170(struct s_143909170_0 *a1)
         v9 = a1->f0x14_32;
     }
     a1->f0x8_16 = v7 + 1;
-    *(ptr_u *)(v8 + ((uint64_t)(uint16_t)v7 << 3)) = v1;
+    *(ptr_u *)(((char *)(v8)) + ((uint64_t)(uint16_t)v7 << 3)) = v1;
     return v9;
 }

@@ -20,7 +20,7 @@ int8_t sub_143a724c0(struct s_143a724c0_0 *a1, uint64_t a2, uint8_t a3)
     }
     v2 = (void *)a1 + 32;
     sub_14516b880(&local_38);
-    sub_14025b880(*(uint64_u *)local_38, v2,   &v3);
+    ((void (*)(FD_ANYARGS))sub_14025b880)(*(uint64_u *)local_38, v2,   &v3);
     v4 = 1;
     v5 = atomic_cas8((uint64_t)&a1->f0xed_8, 2, 4);
     v6 = v5 == 2;

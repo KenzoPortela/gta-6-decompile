@@ -40,7 +40,7 @@ int8_t sub_142f38ca0(uint32_t a1, void *a2)
             if ((uint32_t)v3 == 0) {
                 return 0;
             }
-            v3 = sub_144dc06c0((uint32_t)v3, 21);
+            v3 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v3, 21);
             if ((uint32_t)v3 > 0x2710) {
                 return 0;
             }

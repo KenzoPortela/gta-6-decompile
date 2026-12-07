@@ -46,7 +46,7 @@ int32_t class_1464f3b90::vf4(struct s_14004dc20_0 *a2)
     }
     local_88 = 0;
     local_cc = 4;
-    v4 = (struct s_143723460_35 *)sub_142deb4c0(v1, &local_cc, v3, 0, 0, &local_88);
+    v4 = (struct s_143723460_35 *)sub_142deb4c0(v1, &local_cc, v3, 0, 0, ((uint64_t)(&local_88)));
     if (v4 == NULL) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
@@ -61,7 +61,7 @@ int32_t class_1464f3b90::vf4(struct s_14004dc20_0 *a2)
     v8 = v7 ? NULL : v4;
     local_98 = *(uint128_t *)(v5 + 112);
     sub_144dc3790(&local_98, local_b8);
-    local_a8 = *(uint128_t *)((void *)v1 + 112);
+    local_a8 = *(uint128_t *)(((char *)((void *)v1)) + 112);
     sub_144dc3790(&local_a8, local_c8);
     v9 = *(uint128_t *)(v5 + 80);
     v10 = v_shuffle32x4(v_fmul32x4(v9, v9), 0, 0, 1, 2, 7);

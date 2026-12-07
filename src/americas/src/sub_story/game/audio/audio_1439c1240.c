@@ -117,7 +117,7 @@ void sub_1439c1240(struct s_1439c1240_0 *a1, uint32_t a2, uint32_t a3, void *a4)
                 v5 = (struct s_1439c1240_32 *)(uint64_t)v28;
                 a4 = (void *)__clobbered_r9;
             } else {
-                sub_1402e3f60((void *)a1 + 152, v3, 1, (__clobbered_r9 & 0xffffffffffff0000) | 0xffff,   &v5);
+                ((void (*)(FD_ANYARGS))sub_1402e3f60)((void *)a1 + 152, v3, 1, (__clobbered_r9 & 0xffffffffffff0000) | 0xffff,   &v5);
                 a1->f0x588_8 = a1->f0x588_8 | 0x10;
                 a4 = (void *)__clobbered_r9;
             }

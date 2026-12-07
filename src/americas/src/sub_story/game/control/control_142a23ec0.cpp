@@ -25,7 +25,7 @@ struct class_14674abf0 *class_14631ca50::vf1()
     sub_140ec0670(&local_6c, this->f0x18_32);
     v6 = local_6c;
     sub_140ec0670(&local_70, this->f0x28_32);
-    v7 = *(ptr_u *)&g_14abcc310;
+    v7 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
     v8 = local_70;
     v9 = (struct class_14674abf0 *)v7->vt->vf10__purecall(v7, 80, 0);
     if (v9 != NULL) {
@@ -44,7 +44,7 @@ struct class_14674abf0 *class_14631ca50::vf1()
         v9->f0x30_32 = v1;
         v9->f0x34_64 = (uint64_t)pshufb(v13, 0x780050603800102) | (uint64_t)pshufb(v13, 0x8004808080008080);
         v9->f0x40_64 = 0;
-        v9->vt = (void *)&g_14674abf0;
+        v9->vt = ((struct class_14674abf0_vtbl *)((void *)&g_14674abf0));
         v15 = sub_145389d90(v14);
         v9->f0x4c_32 = v12;
         v9->f0x48_32 = v15;

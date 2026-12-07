@@ -263,7 +263,7 @@ int32_t sub_1430621c0(struct s_1430621c0_0 *a1, struct s_1430621c0_1 *a2, void *
         *(uint8_t *)&local_de0[36] = 0;
         sub_144f65500(v35, local_db8, 1, 0);
         *(ptr_u *)(*(uint64_u *)local_8a8 + 16) = local_de0;
-        if ((uint8_t)sub_1400d0610(local_8a8, 0, 1)   != 0) {
+        if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1400d0610)(local_8a8, 0, 1)   != 0) {
             a1->f0xc_32 = *(uint32_u *)(*(uint64_u *)local_de0 + 8);
         }
         *(uint128_t *)a1 = v_shuffle32x4(*(uint128_t *)a3, *(uint128_u *)a1, 0, 1, 2, 7);

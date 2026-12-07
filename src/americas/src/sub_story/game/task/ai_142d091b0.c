@@ -116,7 +116,7 @@ void sub_142d091b0(struct s_142d091b0_0 *a1)
     sub_141b7e470(local_120, 4);
     *(uint32_u *)&local_120[92] = 0x3f800000;
     v12 = v10 + 156;
-    v13 = (struct s_142d091b0_33 *)sub_144e24670(*(uint32_u *)v12, 4);
+    v13 = (struct s_142d091b0_33 *)((uint64_t (*)(FD_ANYARGS))sub_144e24670)(*(uint32_u *)v12, 4);
     if (v13 != NULL) {
         v14 = v13->f0x10_32;
         if (!((v14 >> 14) & 1)) {

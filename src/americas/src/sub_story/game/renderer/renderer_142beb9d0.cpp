@@ -9,7 +9,7 @@ struct class_14633ec60 *class_14633ec60::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 32);
     }
     return this;
 }
@@ -21,7 +21,7 @@ void class_14633ec60::dtor()
     uint64_t v6, v7, v8, v9, v14;
     bool v12;
 
-    this->vt = (void *)&g_14633ec60;
+    this->vt = ((struct class_14633ec60_vtbl *)((void *)&g_14633ec60));
     v1 = this->f0x8_32;
     v2 = (void *)this->f0x10_64;
     v3 = v1 << 4;
@@ -30,7 +30,7 @@ void class_14633ec60::dtor()
     } else {
         v4 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 272 + (v4 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v4 >> 4) * 272 + (v4 & 0xf)))) break;
             v5 = v4 + 1;
             if (v3 == v5) {
                 v4 = v3;
@@ -45,7 +45,7 @@ void class_14633ec60::dtor()
         v8 = v6 + 16;
         v9 = v7 + 16;
         do {
-            v10 = *(ptr_u *)(v2 + v9 + 8);
+            v10 = *(ptr_u *)(((char *)(v2)) + v9 + 8);
             if (v10 != NULL) {
                 VCALL(v10, 0)(v10, 1);
             }
@@ -58,7 +58,7 @@ void class_14633ec60::dtor()
                 v12 = v11 == v3;
                 if (v11 >= v3) {
                     if (v12) break;
-                } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v11 >> 4) * 272 + (v11 & 0xf)))) goto continue_b18;
+                } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v11 >> 4) * 272 + (v11 & 0xf)))) goto continue_b18;
                 v11 = v11 + 1;
             }
             v11 = v3;
@@ -71,7 +71,7 @@ void class_14633ec60::dtor()
     if (v13 != NULL) {
         VCALL(v13, 0)(v13, 1);
     }
-    sub_140cb9ac0((void *)this + 8);
+    sub_140cb9ac0(((struct s_140005570_0 *)(((char *)((void *)this)) + 8)));
     v14 = this->f0x10_64;
     if (v14 != 0) {
         sub_144d9c130(v14);

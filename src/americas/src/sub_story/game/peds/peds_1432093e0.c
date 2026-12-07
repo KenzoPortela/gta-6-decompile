@@ -417,7 +417,7 @@ int8_t sub_143209ce0(struct s_143209ce0_0 *a1)
             goto L_b4;
         }
     }
-    sub_1432093e0(v1,   &v4);
+    ((void (*)(FD_ANYARGS))sub_1432093e0)(v1,   &v4);
     if (0.3f > as_f32((uint32_t)v4)) {
         return 0;
     }

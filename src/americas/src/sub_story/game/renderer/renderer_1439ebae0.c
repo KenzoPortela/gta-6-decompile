@@ -202,7 +202,7 @@ int32_t sub_1439ebd70(struct s_1439ebd70_0 *a1)
     }
     if (((uint32_t)28 >> (a1->f0x30_32 & 0x1f)) & 1) {
         v1 = a1->f0x9c_32;
-        v2 = sub_14286eb00(v1, 28);
+        v2 = ((int8_t (*)(FD_ANYARGS))sub_14286eb00)(v1, 28);
         v3 = (rsi & 0xffffffffffffff00) | 1;
         if ((uint8_t)v2 != 0) {
             return v3;
@@ -1324,7 +1324,7 @@ uint64_t sub_1439edc10(void *a1)
         return v7;
     }
     v8 = sub_140de0380(v1);
-    v9 = sub_140de03c0(v1,   &v5);
+    v9 = ((float (*)(FD_ANYARGS))sub_140de03c0)(v1,   &v5);
     v10 = v2->f0xbc_f32;
     v11 = as_f32((uint32_t)v_select32x4(insert128(v8, (uint32_t)-(int32_t)(as_f32((uint32_t)v8) < 100000000.0f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)v9)), v8, 0xbf800000), 0xbf800000));
     if (v10 != v11) {
@@ -1444,7 +1444,7 @@ void sub_1439edd60(struct s_1439edd60_0 *a1, uint32_t a2)
         } else {
             local_88 = *(uint128_t *)(v21 + 112);
             sub_144dc3790(&local_88, local_a8);
-            sub_144e75ec0(local_a8, 0,   &v24);
+            ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_a8, 0,   &v24);
         }
         if (!(v23 * v23 > as_f32((uint32_t)v24))) {
             v22 = 0;
@@ -1492,7 +1492,7 @@ void sub_1439edd60(struct s_1439edd60_0 *a1, uint32_t a2)
             } else {
                 local_b8 = *(uint128_t *)(v46 + 112);
                 sub_144dc3790(&local_b8, local_a8);
-                sub_144e75ec0(local_a8, 0,   &v48);
+                ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_a8, 0,   &v48);
             }
             if (!(v47 * v47 > as_f32((uint32_t)v48))) {
                 v22 = 0;
@@ -1815,7 +1815,7 @@ int32_t sub_1439eec10(struct s_1439eec10_0 *a1, void *a2, uint8_t a3, uint8_t a4
     uint128_t local_38;
 
     local_38 = *(uint128_t *)a1;
-    sub_144e75ec0(&local_38, 0,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_38, 0,   &v1);
     a1->f0x14_32 = v1;
     a1->f0x24_32 = 0;
     a1->f0x18_32 = 0x3f800000;
@@ -1932,7 +1932,7 @@ void sub_1439eef80(struct s_1439eef80_0 *a1, void *a2)
     uint128_t local_28;
 
     local_28 = *(uint128_t *)a1;
-    sub_144e75ec0(&local_28, 0,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_28, 0,   &v1);
     a1->f0x14_32 = v1;
     a1->f0x18_32 = 0x3f800000;
     if (a2 == NULL) {

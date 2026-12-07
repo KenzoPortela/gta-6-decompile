@@ -27,7 +27,7 @@ struct s_1402c5990_0 *class_1462e68f0::vf35(struct s_1402c5990_0 *a2, uint32_t a
             v5 = (uint64_t)v3 << 3;
             v6 = 0;
             do {
-                v7 = *(ptr_u *)*(uint64_u *)(v4 + v6);
+                v7 = ((struct s_14002cd70_0 *)(*(ptr_u *)*(uint64_u *)(((char *)(v4)) + v6)));
                 if (v7 != NULL) {
                     sub_1444560b0(v7, a2, a3);
                     if (a2->f0x0_32 != 0) {
@@ -46,7 +46,7 @@ struct s_1402c5990_0 *class_1462e68f0::vf35(struct s_1402c5990_0 *a2, uint32_t a
             return a2;
         }
     }
-    sub_1444560b0(a4, local_48, a3);
+    sub_1444560b0(a4, ((struct s_1402c5990_0 *)(local_48)), a3);
     if (*(uint32_u *)local_48 == 0) {
         v8 = 0xffffffff00000000;
         a2->f0x0_64 = v8;

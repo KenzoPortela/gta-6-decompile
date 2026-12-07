@@ -8,8 +8,8 @@ uint128_t class_1463248d0::vf7(uint64_t a2, void *a3, void *a4)
     void *v1, *v2;
     uint128_t v3, v4, v5;
 
-    v1 = (void *)this + 32;
-    v2 = (void *)this + 16;
+    v1 = ((char *)((void *)this)) + 32;
+    v2 = ((char *)((void *)this)) + 16;
     v3 = *(uint128_t *)v2;
     *(uint128_t *)v1 = v_fmul32x4(*(uint128_t *)v1, *(uint128_u *)a4);
     v4 = *(uint128_t *)a3;

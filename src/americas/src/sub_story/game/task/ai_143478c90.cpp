@@ -12,12 +12,12 @@ uint64_t class_14640ee90::vf140()
     struct s_143478c90_32 *v4;
     void *v11;
 
-    v1 = sub_145311e60((void *)this + 800);
+    v1 = sub_145311e60(((char *)((void *)this)) + 800);
     if ((uint8_t)v1 != 0) {
         v2 = this->f0x350_32 & 0x7f;
         if (v2 != 4) {
             v3 = this->f0x368_32;
-            v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
+            v4 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3))));
             v5 = v3 & 0x1ffff;
             v6 = v4->f0x30_32;
             v7 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));

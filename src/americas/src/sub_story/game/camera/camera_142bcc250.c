@@ -44,7 +44,7 @@ void sub_142bcc250(uint32_t a1)
         v5 = *(ptr_u *)(v2 + (v3 << 3));
         if (v5 != NULL) {
             sub_14020f230(v5);
-            sub_144d9c130(v5, 8);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 8);
             v4 = *(uint16_u *)&g_147bdf740;
             v2 = *(ptr_u *)&g_147bdf738;
         }

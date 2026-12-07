@@ -29,7 +29,7 @@ void class_1464887f0::vf7(struct s_140003910_0 *a2, struct s_140003910_0 *a3)
         do {
             v5 = *(uint32_u *)(*(uint64_u *)&local_58[8] + (v3 << 2));
             if (v5 == 0) goto continue_b6;
-            if ((uint8_t)sub_1400fd5a0(a2->f0x4_32, a2->f0x8_64, v5) == 0) {
+            if ((uint8_t)sub_1400fd5a0(a2->f0x4_32, ((void *)(a2->f0x8_64)), v5) == 0) {
                 sub_1400fd650(a2, v5);
                 v4 = *(uint32_u *)&local_58[4];
             }
@@ -46,7 +46,7 @@ void class_1464887f0::vf7(struct s_140003910_0 *a2, struct s_140003910_0 *a3)
         do {
             v9 = *(uint32_u *)(*(uint64_u *)&local_68[8] + (v7 << 2));
             if (v9 == 0) goto continue_b12;
-            if ((uint8_t)sub_1400fd5a0(a3->f0x4_32, a3->f0x8_64, v9) == 0) {
+            if ((uint8_t)sub_1400fd5a0(a3->f0x4_32, ((void *)(a3->f0x8_64)), v9) == 0) {
                 sub_1400fd650(a3, v9);
                 v8 = *(uint32_u *)&local_68[4];
             }

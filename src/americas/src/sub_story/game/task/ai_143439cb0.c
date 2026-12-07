@@ -51,10 +51,10 @@ uint64_t sub_143439cb0(struct s_143439cb0_0 *a1)
                 v3 = (struct s_143439cb0_34 *)sub_141154e20(v4, v5);
                 break;
             case 1:
-                v3 = (struct s_143439cb0_34 *)sub_145dafbd0(v4, v5);
+                v3 = (struct s_143439cb0_34 *)((int32_t (*)(FD_ANYARGS))sub_145dafbd0)(v4, v5);
                 break;
             case 2:
-                v3 = (struct s_143439cb0_34 *)sub_145dafc30(v4, v5);
+                v3 = (struct s_143439cb0_34 *)((int32_t (*)(FD_ANYARGS))sub_145dafc30)(v4, v5);
                 break;
             case 3:
                 v3 = (struct s_143439cb0_34 *)sub_141157e30(v4, v5);

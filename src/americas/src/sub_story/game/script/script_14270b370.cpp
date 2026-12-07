@@ -15,7 +15,7 @@ struct class_1462581e0 *class_1462581e0::ctor(uint32_t a2, uint32_t a3, uint32_t
     v3 = a7;
     ((struct class_146209880 *)((struct class_146209880 *)this))->ctor();
     this->f0x10_32 = 535;
-    this->vt = (void *)&g_1462581e0;
+    this->vt = ((struct class_1462581e0_vtbl *)((void *)&g_1462581e0));
     this->f0xa0_32 = a2;
     this->f0xa4_32 = a3;
     this->f0xa8_32 = a4;
@@ -32,11 +32,11 @@ struct class_1462581e0 *class_1462581e0::vf1()
     v1 = (struct class_1462581e0 *)sub_140871a00();
     if (v1 != NULL) {
         ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
-        v1->vt = (void *)&g_1462df680;
-        *(uint128_u *)((void *)v1 + 160) = *(uint128_u *)((void *)this + 160);
+        v1->vt = ((struct class_1462581e0_vtbl *)((void *)&g_1462df680));
+        *(uint128_u *)(((char *)((void *)v1)) + 160) = *(uint128_u *)(((char *)((void *)this)) + 160);
         v1->f0xb0_64 = this->f0xb0_64;
         v1->f0x10_32 = 535;
-        v1->vt = (void *)&g_1462581e0;
+        v1->vt = ((struct class_1462581e0_vtbl *)((void *)&g_1462581e0));
     }
     return v1;
 }
@@ -48,8 +48,8 @@ struct class_1462df680 *class_1462df680::vf1()
     v1 = (struct class_1462df680 *)sub_140871a00();
     if (v1 != NULL) {
         ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
-        v1->vt = (void *)&g_1462df680;
-        *(uint128_u *)((void *)v1 + 160) = *(uint128_u *)((void *)this + 160);
+        v1->vt = ((struct class_1462df680_vtbl *)((void *)&g_1462df680));
+        *(uint128_u *)(((char *)((void *)v1)) + 160) = *(uint128_u *)(((char *)((void *)this)) + 160);
         v1->f0xb0_64 = this->f0xb0_64;
         v1->f0x10_32 = 535;
     }

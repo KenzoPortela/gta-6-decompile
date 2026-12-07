@@ -43,7 +43,7 @@ struct class_14651f5b0 *class_14651f5b0::vf0(uint32_t a2)
                 v4 = self->f0x198_64;
             } else {
                 v5 = (struct s_1439b06b0_34 *)self->f0x1a0_64;
-                for (; v5 != NULL; v5 = v5->f0x0_64) {
+                for (; v5 != NULL; v5 = ((struct s_1439b06b0_34 *)(v5->f0x0_64))) {
                     v6 = (struct s_1439b06b0_35 *)v5->f0x8_64;
                     if ((void *)v1 == v6 && (uint64_t)v6 != v5->f0x18_64) {
                         v5->f0x8_64 = v6->f0x10_64;
@@ -82,7 +82,7 @@ struct class_14651f5b0 *class_14651f5b0::vf0(uint32_t a2)
             if (v4 == 0) break;
         }
     }
-    sub_140ecba40((void *)self + 88);
+    sub_140ecba40(((struct s_1405322e0_0 *)(((char *)((void *)self)) + 88)));
     if (self->f0x48_64 != 0) {
         for (;;) {
             v12 = (struct s_1439b06b0_39 *)self->f0x38_64;
@@ -93,7 +93,7 @@ struct class_14651f5b0 *class_14651f5b0::vf0(uint32_t a2)
                 v15 = self->f0x48_64;
             } else {
                 v16 = (struct s_1439b06b0_40 *)self->f0x50_64;
-                for (; v16 != NULL; v16 = v16->f0x0_64) {
+                for (; v16 != NULL; v16 = ((struct s_1439b06b0_40 *)(v16->f0x0_64))) {
                     v17 = (struct s_1439b06b0_41 *)v16->f0x8_64;
                     if ((void *)v12 == v17 && (uint64_t)v17 != v16->f0x18_64) {
                         v16->f0x8_64 = v17->f0x10_64;
@@ -140,7 +140,7 @@ struct class_14651f5b0 *class_14651f5b0::vf0(uint32_t a2)
             v25 = (uint64_t)&self->f0x18_64 == v24;
             if ((uint64_t)&self->f0x18_64 == (v25 ? (uint64_t)&self->f0x18_64 : v24)) {
                 v26 = (struct s_1439b06b0_46 *)self->f0x30_64;
-                for (; v26 != NULL; v26 = v26->f0x0_64) {
+                for (; v26 != NULL; v26 = ((struct s_1439b06b0_46 *)(v26->f0x0_64))) {
                     v27 = (struct s_1439b06b0_47 *)v26->f0x8_64;
                     if ((void *)v27 == v23 && (uint64_t)v27 != v26->f0x18_64) {
                         v26->f0x8_64 = v27->f0x10_64;
@@ -184,7 +184,7 @@ struct class_14651f5b0 *class_14651f5b0::vf0(uint32_t a2)
     if (a2 == 0) {
         return self;
     }
-    v34 = *(ptr_u *)&g_1499ab0f8;
+    v34 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ab0f8));
     v35 = ((uint64_t)self - v34->f0x0_64) / v34->f0x8_32;
     v36 = (*(uint32_u *)(v34->f0x28_64 + ((uint64_t)v35 << 2)) & 0xfffe0000) | v35;
     v37 = v36 < 0xfffe0000 ? v36 + 0x20000 : (v35 & 0x1ffff) | 0x20000;

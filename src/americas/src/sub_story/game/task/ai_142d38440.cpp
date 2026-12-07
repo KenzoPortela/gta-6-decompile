@@ -19,7 +19,7 @@ struct class_1463fd1f0 *class_146373870__vf11(uint64_t a1, void *a2)
     uint8_t local_38[16];
     uint128_t local_28;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -33,12 +33,12 @@ struct class_1463fd1f0 *class_146373870__vf11(uint64_t a1, void *a2)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_1463fd1f0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
             local_28 = u128(0x41a0000041a00000, 0x41a0000041a00000);
-            local_48 = *(uint128_t *)(a2 + 112);
+            local_48 = *(uint128_t *)(((char *)(a2)) + 112);
             sub_144dc3790(&local_48, local_38);
             ((struct class_1463fd1f0 *)(v10))->ctor(local_38, &local_28, 0, 0xffffffff, 0, 0);
             return v10;

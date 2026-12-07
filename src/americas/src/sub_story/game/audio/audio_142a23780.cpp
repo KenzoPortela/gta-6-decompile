@@ -24,7 +24,7 @@ struct class_14674ac50 *class_14631cab0::vf1()
     v6 = this->f0x2a_8;
     v7 = this->f0x20_32;
     sub_140ec0670(&local_7c, this->f0x8_32);
-    v8 = *(ptr_u *)&g_14abcc310;
+    v8 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
     v9 = local_7c;
     v10 = (struct class_14674ac50 *)v8->vt->vf10__purecall(v8, 80, 0);
     if (v10 != NULL) {
@@ -45,7 +45,7 @@ struct class_14674ac50 *class_14631cab0::vf1()
         v10->f0x34_32 = v14;
         v10->f0x38_32 = 0;
         v10->f0x40_64 = 0;
-        v10->vt = (void *)&g_14674ac50;
+        v10->vt = ((struct class_14674ac50_vtbl *)((void *)&g_14674ac50));
         v17 = sub_145389d90(v15);
         v10->f0x4c_32 = v16;
         v10->f0x48_32 = v17;

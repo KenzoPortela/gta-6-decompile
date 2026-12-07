@@ -2038,7 +2038,7 @@ void *sub_14318bf60(struct s_14318bf60_0 *a1)
         }
     }
     local_18 = *(uint128_t *)(v2->f0xa0_64 + 112);
-    sub_145b20820(&local_18,   &v5);
+    ((void (*)(FD_ANYARGS))sub_145b20820)(&local_18,   &v5);
     *(uint64_u *)a1->f0x8_64 = 0;
     v6 = (void *)a1->f0x8_64;
     *(uint32_u *)v6 = v5;

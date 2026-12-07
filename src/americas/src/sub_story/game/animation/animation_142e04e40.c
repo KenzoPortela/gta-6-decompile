@@ -88,10 +88,10 @@ int8_t sub_142e04e40(struct s_142e04e40_0 *a1, void *a2, uint32_t a3)
     *(uint32_u *)&local_d8[96] = 4;
     *(uint8_t *)&local_d8[145] = *(uint8_t *)&local_d8[145] | 1;
     *(uint8_t *)&local_d8[64] = 1;
-    sub_1415afc70(&local_100, 255);
+    ((struct s_1415afc70_0 * (*)(FD_ANYARGS))sub_1415afc70)(&local_100, 255);
     sub_1404bed70(*(uint32_u *)(v8->f0x10_64 + 16), v8->f0x28_64, local_198);
     local_100 = *(uint32_u *)local_198;
-    sub_1404bf2e0(local_d8, &local_100,   &v18);
+    ((int32_t (*)(FD_ANYARGS))sub_1404bf2e0)(local_d8, &local_100,   &v18);
     v19 = *(uint32_u *)&local_d8[124];
     rbp = (rbp & 0xffffffffffffff00) | (uint8_t)(v19 != -1);
     if (v19 == -1) {

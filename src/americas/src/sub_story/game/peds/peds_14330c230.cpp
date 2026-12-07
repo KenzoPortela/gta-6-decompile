@@ -6,7 +6,7 @@
 
 uint64_t class_1463eacc0::vf2()
 {
-    return sub_14330c280((void *)this + 16, 12);
+    return sub_14330c280(((uint64_t)(((char *)((void *)this)) + 16)), 12);
 }
 
 int8_t class_1463eacc0::vf5()
@@ -31,7 +31,7 @@ uint64_t sub_14330c280(uint64_t a1, uint32_t a2)
     struct class_1463f1b30 *v1;
     void *v2;
 
-    v1 = *(ptr_u *)&g_14a922f98;
+    v1 = ((struct class_1463f1b30 *)(*(ptr_u *)&g_14a922f98));
     v2 = (void *)v1->vt->vf8(v1);
     return VCALL(v2, 7)(v2, a1, a2);
 }

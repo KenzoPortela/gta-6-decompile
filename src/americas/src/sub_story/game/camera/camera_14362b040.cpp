@@ -10,17 +10,17 @@ uint64_t sub_14362b040(uint32_t a1, float a2)
     if (a1 == 1) {
         v1 = (void *)sub_144f97130(24);
         if (v1 != NULL) {
-            *(uint32_u *)(v1 + 8) = 1;
-            *(float_u *)(v1 + 12) = a2;
+            *(uint32_u *)(((char *)(v1)) + 8) = 1;
+            *(float_u *)(((char *)(v1)) + 12) = a2;
             *(ptr_u *)v1 = (void *)&g_14647b1d8;
-            *(uint32_u *)(v1 + 16) = 0;
+            *(uint32_u *)(((char *)(v1)) + 16) = 0;
             return (uint64_t)v1;
         }
     } else if (a1 == 0) {
         v1 = (void *)sub_144f97130(16);
         if (v1 != NULL) {
-            *(uint32_u *)(v1 + 8) = 0;
-            *(float_u *)(v1 + 12) = a2;
+            *(uint32_u *)(((char *)(v1)) + 8) = 0;
+            *(float_u *)(((char *)(v1)) + 12) = a2;
             *(ptr_u *)v1 = (void *)&g_14647b1c8;
             return (uint64_t)v1;
         }

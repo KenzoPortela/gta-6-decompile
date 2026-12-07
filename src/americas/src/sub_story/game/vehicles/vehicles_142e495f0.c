@@ -58,7 +58,7 @@ uint64_t sub_142e495f0(struct s_142e495f0_0 *a1, struct s_142e495f0_1 *a2)
         return (v11 & 0xffffffffffffff00) | (uint8_t)v10;
     case 5:
         local_38 = *(uint128_t *)a2;
-        v16 = sub_144ed86f0((void *)a1 + 80, &local_38, 240);
+        v16 = ((int8_t (*)(FD_ANYARGS))sub_144ed86f0)((void *)a1 + 80, &local_38, 240);
         return v16;
     case 6:
         v17 = *(uint128_t *)((void *)a1 + 32);

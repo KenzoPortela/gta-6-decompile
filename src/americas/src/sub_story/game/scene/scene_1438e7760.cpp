@@ -5,6 +5,6 @@
 
 void *class_146622660::vf22(void *a2)
 {
-    *(uint128_t *)a2 = *(uint128_t *)((void *)this + 368);
+    *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)this)) + 368);
     return a2;
 }

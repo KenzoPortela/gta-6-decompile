@@ -21,7 +21,7 @@ int32_t class_14649d9c0::vf74(void *a2)
     if (v1 == NULL) {
         v2 = 55;
     } else {
-        v3 = *(ptr_u *)a2;
+        v3 = ((struct s_140001440_32 *)(*(ptr_u *)a2));
         v4 = v1->f0x9c_32;
         v5 = sub_144ef6280(v4);
         if (v5 != 0) {
@@ -29,12 +29,12 @@ int32_t class_14649d9c0::vf74(void *a2)
                 return 267;
             }
         }
-        v6 = sub_1450ab0d0(v4);
+        v6 = ((uint64_t)(sub_1450ab0d0(v4)));
         if (v6 == 0) {
             v2 = 308;
         } else {
             v7 = (void *)(v6 + 400);
-            v2 = (uint8_t)sub_1416149b0(v7, sub_141515520(v3->f0x9c_32), 0) != 0 ? (uint32_t)1 : 238;
+            v2 = (uint8_t)sub_1416149b0(((struct class_146396d00 *)(v7)), ((struct s_1400016d0_33 *)(sub_141515520(v3->f0x9c_32))), 0) != 0 ? (uint32_t)1 : 238;
         }
     }
     return v2;

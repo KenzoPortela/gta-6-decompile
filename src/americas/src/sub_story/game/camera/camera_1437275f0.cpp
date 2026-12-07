@@ -12,7 +12,7 @@ int8_t class_1464f24b0::vf11(struct s_14004dc20_0 *a2, void *a3)
     uint64_t v1, v3;
     struct s_1437275f0_32 *v2;
 
-    v1 = sub_144e6ea00(a2, this->f0x20_32);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x20_32)));
     if (v1 == 0) {
         return 0;
     }
@@ -21,7 +21,7 @@ int8_t class_1464f24b0::vf11(struct s_14004dc20_0 *a2, void *a3)
         return 0;
     }
     if (this->f0x24_8 != 0 || (this->f0x25_8 == 1 && v2->f0x6138_64 != 0)) {
-        v3 = sub_140b2f220(v2, v1);
+        v3 = sub_140b2f220(((struct s_140b2f220_0 *)(v2)), ((void *)(v1)));
         if ((uint8_t)v3 != 0) {
             return 1;
         }

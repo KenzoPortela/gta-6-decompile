@@ -6,5 +6,5 @@
 int8_t class_1462f9ae0::vf2(uint32_t a2)
 {
     this->f0x34_32 = 0xffffffff;
-    return sub_140763490(this, a2);
+    return sub_140763490(((struct class_1462f9a60 *)(this)), a2);
 }

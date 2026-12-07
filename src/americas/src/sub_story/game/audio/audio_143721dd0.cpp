@@ -37,7 +37,7 @@ int8_t class_1464f45b0::vf4(struct s_14004dc20_0 *a2)
         v5 = this->f0x14_8;
         v6 = 0;
         do {
-            v7 = *(ptr_u *)(v4 + (v6 << 3));
+            v7 = ((struct s_14004a9e0_33 *)(*(ptr_u *)(((char *)(v4)) + (v6 << 3))));
             if (v7 != NULL && v7->f0x68_32 == 2) {
                 return 1;
             }

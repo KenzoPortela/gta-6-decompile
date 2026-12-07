@@ -31,18 +31,18 @@ void *sub_14376c0f0(struct s_14376c0f0_0 *a1)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
-            v11 = v10 + 16;
+            v11 = ((char *)(v10)) + 16;
             *(v256_u *)v10 = v256(0, 0, 0, 0);
-            *(v256_u *)(v10 + 32) = v256(0, 0, 0, 0);
+            *(v256_u *)(((char *)(v10)) + 32) = v256(0, 0, 0, 0);
             *(ptr_u *)v10 = (void *)&g_146504880;
             ((struct class_14655c360 *)((struct class_14655c360 *)v11))->ctor();
             *(ptr_u *)v11 = (void *)&g_14659d920;
-            *(uint64_u *)(v10 + 48) = 0;
-            *(uint32_u *)(v10 + 56) = 0;
+            *(uint64_u *)(((char *)(v10)) + 48) = 0;
+            *(uint32_u *)(((char *)(v10)) + 56) = 0;
             return v10;
         }
         v2 = v6 ? v2 : v5;

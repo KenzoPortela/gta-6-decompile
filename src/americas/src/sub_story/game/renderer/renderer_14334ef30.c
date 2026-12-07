@@ -21,7 +21,7 @@ void sub_14334ef30(uint64_t a1, struct s_14334ef30_1 *a2)
     if (a2->f0x90_32 != 601) {
         return;
     }
-    sub_144fc2180(0, a2,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a2,   &v1);
     v2 = *(uint32_u *)&g_148570298;
     v3 = *(ptr_u *)&g_1485702a0;
     v4 = v2 == 0;

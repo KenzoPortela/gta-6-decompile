@@ -20,7 +20,7 @@ void sub_142defd00(struct s_142defd00_0 *a1, struct s_1419ceba0_1 *a2)
     v2 = v1->f0x28_32;
     v1->f0x28_32 = v2 + 1;
     if (v2 == 0) {
-        sub_143331980(a2, a1, 4, 0);
+        ((void (*)(FD_ANYARGS))sub_143331980)(a2, a1, 4, 0);
     }
     sub_1419ceba0(a1, a2, 23, 1); return;
 }

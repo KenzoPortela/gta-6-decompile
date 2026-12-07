@@ -23,9 +23,9 @@ uint64_t class_1464ed330::vf1(void *a2)
     if (v2 != NULL) {
         v3 = this->f0xc_32;
         if (v3 == 0) {
-            return sub_140d5d560(v2);
+            return sub_140d5d560(((struct class_14653d730 *)(v2)));
         }
-        return sub_140d5d640(v2, v3);
+        return sub_140d5d640(((struct class_14653d730 *)(v2)), v3);
     }
     return (uint64_t)v2;
 }

@@ -23,5 +23,5 @@ void sub_143743210(struct s_143743210_0 *a1, uint64_t a2)
         v5 = v6;
     }
     a1->f0x28_32 = (v5 << 16) | (uint16_t)v3;
-    sub_1450b6bd0(a1, __noarg); return;
+    ((int8_t (*)(FD_ANYARGS))sub_1450b6bd0)(a1, __noarg); return;
 }

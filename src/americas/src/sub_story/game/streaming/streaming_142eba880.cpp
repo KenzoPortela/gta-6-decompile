@@ -19,14 +19,14 @@ void class_146393bb0::sub_142eba880(uint8_t a2, uint8_t a3)
     uint32_t v1;
 
     if ((a2 | a3) == 1 && this->f0xec_32 == 4) {
-        sub_142eba8f0(this);
+        sub_142eba8f0(((struct class_1463943d0 *)(this)));
         v1 = this->f0x8_32;
         if ((uint8_t)sub_144fa9750(v1) == 0) {
             if ((((v1 & 0xff00) == 0) | (uint8_t)sub_144fc2ca0(v1)) != 1) {
                 return;
             }
         }
-        this->sub_142eba930((void *)this + 8); return;
+        this->sub_142eba930(((struct s_142eba930_1 *)(((char *)((void *)this)) + 8))); return;
     }
     return;
 }
@@ -64,22 +64,22 @@ void class_146393bb0::sub_142eba930(struct s_142eba930_1 *a2)
         v2 = (struct s_140cee0b0_3 *)a2->f0x10_64;
         v3 = (uint64_t)v1 * 216;
         do {
-            v4 = *(ptr_u *)(this->f0x50_64 + 16);
+            v4 = ((struct s_1404dd080_0 *)(*(ptr_u *)(this->f0x50_64 + 16)));
             local_34 = a2->f0x0_32;
-            sub_140cee0b0(v4, a2->f0x48_64, &local_34, v2);
-            v2 = (void *)v2 + 216;
+            sub_140cee0b0(v4, ((void *)(a2->f0x48_64)), &local_34, v2);
+            v2 = ((struct s_140cee0b0_3 *)(((char *)((void *)v2)) + 216));
             v3 = v3 - 216;
         } while (v3 != 0);
     }
-    if ((uint8_t)sub_144fd5ee0(this->f0x50_64) != 0) {
+    if ((uint8_t)sub_144fd5ee0(((struct class_146393b60 *)(this->f0x50_64))) != 0) {
         if (a2->f0x2c_32 != 0) {
             v5 = 0;
             v6 = 0;
             do {
-                v7 = *(ptr_u *)&g_14a922f90;
+                v7 = ((struct s_140101200_32 *)(*(ptr_u *)&g_14a922f90));
                 v8 = *(uint32_u *)(this->vt->vf13__purecall(this)   + 16);
-                sub_140b7cb20(this->f0x50_64);
-                sub_14093e830(v7, a2->f0x30_64 + v5, v8);
+                sub_140b7cb20(((void *)(this->f0x50_64)));
+                sub_14093e830(v7, ((struct s_1400554e0_0 *)(a2->f0x30_64 + v5)), v8);
                 v6 = v6 + 1;
                 v5 = v5 + 12;
             } while (v6 < a2->f0x2c_32);
@@ -89,7 +89,7 @@ void class_146393bb0::sub_142eba930(struct s_142eba930_1 *a2)
         v9 = 0;
         do {
             v10 = a2->f0x40_64 + (v9 << 3);
-            sub_142ebaa30(this->f0x50_64 + 1248, *(uint32_u *)v10, *(uint32_u *)(v10 + 4));
+            sub_142ebaa30(((struct class_146396ba0 *)(this->f0x50_64 + 1248)), *(uint32_u *)v10, *(uint32_u *)(v10 + 4));
             v9 = v9 + 1;
         } while (v9 < a2->f0x3c_32);
     }

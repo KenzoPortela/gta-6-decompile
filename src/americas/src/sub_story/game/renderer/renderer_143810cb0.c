@@ -105,7 +105,7 @@ int32_t sub_143810cb0(struct s_143810cb0_0 *a1, uint64_t a2, struct s_143810cb0_
     v20 = a3->f0x4_32;
     local_ac = v20 % (uint32_t)sub_1455bddd0(*(uint16_u *)(v11->f0x10_64 + 234));
     *(uint128_t *)local_a8 = 0;
-    sub_1438111b0(local_a8, a3,   &v21);
+    ((void (*)(FD_ANYARGS))sub_1438111b0)(local_a8, a3,   &v21);
     if (v2->f0x4_32 == 0) {
         *(uint64_u *)local_b8 = 0;
         local_bc = (v21 & 0xffffffffffff0000) | 0x7c1f;

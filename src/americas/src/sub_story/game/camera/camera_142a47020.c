@@ -234,7 +234,7 @@ void *sub_142a47430(struct s_142a47430_0 *a1)
     v2 = (void *)a1->f0x60_64;
     if (v1 == 1) {
         if (v2 != NULL) {
-            sub_144d9c130(v2, 104);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 104);
         }
         a1->f0x60_64 = 0;
         v2 = NULL;
@@ -335,7 +335,7 @@ struct class_14631a410 *sub_142a475c0(void)
 {
     struct class_14631a410 *v1;
 
-    v1 = (struct class_14631a410 *)sub_144d9c160(40, 8);
+    v1 = (struct class_14631a410 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(40, 8);
     if (v1 != NULL) {
         v1->f0x8_64 = 0;
         v1->f0x10_32 = 0xbf800000;

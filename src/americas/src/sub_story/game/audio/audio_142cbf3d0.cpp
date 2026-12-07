@@ -17,15 +17,15 @@ uint64_t class_146368800::vf19(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    v2 = sub_144e6ea20(a2, this->f0xc_32);
+    v2 = ((uint64_t)(sub_144e6ea20(a2, this->f0xc_32)));
     if (v2 == 0) {
         v1 = (struct s_142cbf3d0_32 *)v2;
     } else {
         v1 = (struct s_142cbf3d0_32 *)sub_141169b70(v1->f0x9c_32);
         if (v1 != NULL) {
-            v1 = (struct s_142cbf3d0_32 *)sub_142af15d0(*(uint32_u *)((void *)v1 + 136), *(uint64_u *)((void *)v1 + 144), v2);
+            v1 = (struct s_142cbf3d0_32 *)sub_142af15d0(*(uint32_u *)(((char *)((void *)v1)) + 136), ((void *)(*(uint64_u *)(((char *)((void *)v1)) + 144))), v2);
             if (v1 != NULL) {
-                return sub_142af1120(v1);
+                return sub_142af1120(((struct s_141669160_34 *)(v1)));
             }
         }
     }

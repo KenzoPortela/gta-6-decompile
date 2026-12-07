@@ -52,7 +52,7 @@ int32_t sub_142d58320(struct s_142d58320_0 *a1, struct s_142d58320_1 *a2, struct
     v7 = sub_14542a040(*(uint32_u *)(a3->f0x20_64 + 92));
     v8 = v3 == (uint64_t)a3;
     v9 = (uint8_t)v7 != 0 ? (v8 ? (uint32_t)0xa0f3ae8c : 0x2510fa12) : (v8 ? (uint32_t)0x599c06ad : 0xd56bf79);
-    sub_1407d1e30(local_1f8, __noarg);
+    ((struct s_1407d1e30_0 * (*)(FD_ANYARGS))sub_1407d1e30)(local_1f8, __noarg);
     v10 = a2->f0x30_8;
     v11 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v10 << 3));
     v12 = (uint32_t)(((uint64_t)a2 - v11->f0x0_64) / v11->f0x8_32) & 0x1ffff;
@@ -128,7 +128,7 @@ void sub_142d58510(struct s_142d58510_0 *a1, struct s_142d58510_1 *a2, struct s_
     v7 = sub_14542a040(*(uint32_u *)(a3->f0x20_64 + 92));
     v8 = v3 == (uint64_t)a3;
     v9 = (uint8_t)v7 != 0 ? (v8 ? (uint32_t)0x6be71082 : 0x9df2ea24) : (v8 ? (uint32_t)0x3fa8a762 : 0x5a07dc41);
-    sub_1407d1e30(local_208, __noarg);
+    ((struct s_1407d1e30_0 * (*)(FD_ANYARGS))sub_1407d1e30)(local_208, __noarg);
     v10 = a2->f0x30_8;
     v11 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v10 << 3));
     v12 = (uint32_t)(((uint64_t)a2 - v11->f0x0_64) / v11->f0x8_32) & 0x1ffff;

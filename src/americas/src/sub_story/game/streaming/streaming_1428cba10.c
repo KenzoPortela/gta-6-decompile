@@ -516,7 +516,7 @@ void sub_1428cba10(void)
     if (v90 != NULL) {
         sub_144d9c130(v90);
     }
-    sub_144d9c130(v1, 80);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 80);
     *(uint64_u *)&g_149e58218 = 0;
     return;
 }

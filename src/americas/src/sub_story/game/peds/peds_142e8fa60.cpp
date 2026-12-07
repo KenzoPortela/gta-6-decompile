@@ -29,18 +29,18 @@ void class_1462ea370::vf1(struct s_14004dc20_0 *a2)
     switch ((uint64_t)v2) {
     case 0:
         if (v1 != NULL) {
-            v3 = (struct s_14121cce0_0 *)sub_1406e43d0(v1->f0x9c_32, 16);
+            v3 = (struct s_14121cce0_0 *)((void * (*)(FD_ANYARGS))sub_1406e43d0)(v1->f0x9c_32, 16);
             if (v3 == NULL) {
-                sub_14052a0c0(*(uint64_u *)&g_14ab56e30, v1, v1->f0xc0_16, 38, 1, 1, 1, 1, 5);
+                sub_14052a0c0(((struct class_1465a8b10 *)(*(uint64_u *)&g_14ab56e30)), v1, v1->f0xc0_16, 38, 1, 1, 1, 1, 5);
                 v3 = (struct s_14121cce0_0 *)sub_1406e43d0(v1->f0x9c_32);
                 if (v3 == NULL) break;
             }
-            sub_14121cce0(v3, this->f0xc_32, 1); return;
+            ((uint64_t (*)(FD_ANYARGS))sub_14121cce0)(v3, this->f0xc_32, 1); return;
         }
         break;
     case 1:
         if (v1 != NULL) {
-            v4 = (struct s_1406e5090_0 *)sub_1406e43d0(v1->f0x9c_32, 16);
+            v4 = (struct s_1406e5090_0 *)((void * (*)(FD_ANYARGS))sub_1406e43d0)(v1->f0x9c_32, 16);
             if (v4 != NULL) {
                 sub_1406e5090(v4, this->f0xc_32, 1); return;
             }
@@ -48,14 +48,14 @@ void class_1462ea370::vf1(struct s_14004dc20_0 *a2)
         break;
     case 2:
         if (v1 != NULL) {
-            v5 = (struct s_14099e680_0 *)sub_1406e43d0(v1->f0x9c_32, 16);
+            v5 = (struct s_14099e680_0 *)((void * (*)(FD_ANYARGS))sub_1406e43d0)(v1->f0x9c_32, 16);
             if (v5 != NULL) {
                 sub_14099e680(v5); return;
             }
         }
         break;
     case 3:
-        sub_141df2a50(this->f0xc_32, 16); return;
+        ((void (*)(FD_ANYARGS))sub_141df2a50)(this->f0xc_32, 16); return;
     default:
         __unreachable();
     }

@@ -109,7 +109,7 @@ uint64_t sub_1429273f0(void)
         v5 = v5 - 1;
     } while (v4 != 19);
     v7 = strlen(local_34);
-    sub_1401bd1f0(&g_147bb4f48, local_34, (uint32_t)v7);
+    sub_1401bd1f0(((struct s_140008d40_0 *)(&g_147bb4f48)), local_34, (uint32_t)v7);
     if (*(uint8_t *)&local_68[51] == 1) {
         v8 = 0xffffffffffffffed;
         do {

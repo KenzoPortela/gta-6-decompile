@@ -18,7 +18,7 @@ int8_t class_1464ee5f0::vf6(struct s_14004dc20_0 *a2)
 
     v1 = (struct s_1437347e0_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 != NULL) {
-        v2 = (struct s_1437347e0_34 *)sub_144eb7510(*(uint64_u *)(sub_144da10f0(v1->f0x9c_32) + 1616), 109);
+        v2 = (struct s_1437347e0_34 *)sub_144eb7510(((struct class_146628a10 *)(*(uint64_u *)(sub_144da10f0(v1->f0x9c_32) + 1616))), 109);
         if (v2 != NULL) {
             v3 = *(float_u *)&g_14a02db3c;
             v4 = *(uint64_u *)&g_146df5b88;

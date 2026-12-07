@@ -34,7 +34,7 @@ uint64_t class_1463f97a0::vf10(uint64_t a2, struct s_140001440_32 *a3)
             local_48 = v4;
             *(ptr_u *)&local_40[16] = (void *)sub_1401167b0;
             *(ptr_u *)&local_40[24] = (void *)sub_140004380;
-            sub_1402e5b80(6, local_40);
+            sub_1402e5b80(6, ((struct s_140007b80_0 *)(local_40)));
             v5 = a3->f0x9c_32;
             if ((uint8_t)sub_144da28f0(v5) == 0) {
                 v3 = v5;
@@ -47,7 +47,7 @@ uint64_t class_1463f97a0::vf10(uint64_t a2, struct s_140001440_32 *a3)
     v6 = sub_144da28f0(v3);
     if ((uint8_t)v6 != 0) {
         v7 = this->vt->vf13(this);
-        v6 = sub_143332500((uint32_t)v7, 0, 0, a2);
+        v6 = sub_143332500((uint32_t)v7, 0, 0, ((void *)(a2)));
     }
     return v6;
 }

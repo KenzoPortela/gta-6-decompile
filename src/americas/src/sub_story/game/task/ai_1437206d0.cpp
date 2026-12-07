@@ -35,7 +35,7 @@ int32_t class_1464f4a90::vf4(struct s_1437206d0_1 *a2)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = (struct s_1437206d0_33 *)sub_144e6ea00(a2, this->f0x10_32);
+        v3 = (struct s_1437206d0_33 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
         if (v3 != NULL) {
             v4 = v3->f0x9c_32;
             v5 = (struct s_1437206d0_34 *)sub_144efb270(v4);
@@ -64,9 +64,9 @@ int32_t class_1464f4a90::vf4(struct s_1437206d0_1 *a2)
                     v13 = (uint64_t)local_58;
                     v14 = (void *)v1->f0x0_64;
                     v15 = v1->f0x130_32;
-                    ((fn_t)*(uint64_u *)(v14 + 472))(v1, v13);
+                    ((fn_t)*(uint64_u *)(((char *)(v14)) + 472))(v1, v13);
                     v16 = v15;
-                    v8 = (struct s_1437206d0_33 *)sub_143720810(v10, v16, v13);
+                    v8 = (struct s_1437206d0_33 *)sub_143720810(v10, v16, ((void *)(v13)));
                     v7 = __clobbered_rcx;
                     return (v7 & 0xffffffffffffff00) | ((v3 != NULL) & (uint8_t)(uint64_t)v8);
                 }
@@ -74,9 +74,9 @@ int32_t class_1464f4a90::vf4(struct s_1437206d0_1 *a2)
                     v13 = (uint64_t)local_48;
                     v17 = (void *)v1->f0x0_64;
                     v18 = v1->f0x134_32;
-                    ((fn_t)*(uint64_u *)(v17 + 472))(v1, v13);
+                    ((fn_t)*(uint64_u *)(((char *)(v17)) + 472))(v1, v13);
                     v16 = v18;
-                    v8 = (struct s_1437206d0_33 *)sub_143720810(v10, v16, v13);
+                    v8 = (struct s_1437206d0_33 *)sub_143720810(v10, v16, ((void *)(v13)));
                     v7 = __clobbered_rcx;
                     return (v7 & 0xffffffffffffff00) | ((v3 != NULL) & (uint8_t)(uint64_t)v8);
                 }
@@ -85,17 +85,17 @@ int32_t class_1464f4a90::vf4(struct s_1437206d0_1 *a2)
                     v13 = (uint64_t)local_38;
                     v19 = (void *)v1->f0x0_64;
                     v20 = v1->f0x134_32;
-                    ((fn_t)*(uint64_u *)(v19 + 472))(v1, v13);
+                    ((fn_t)*(uint64_u *)(((char *)(v19)) + 472))(v1, v13);
                     v16 = v20;
-                    v8 = (struct s_1437206d0_33 *)sub_143720810(v10, v16, v13);
+                    v8 = (struct s_1437206d0_33 *)sub_143720810(v10, v16, ((void *)(v13)));
                     v7 = __clobbered_rcx;
                     return (v7 & 0xffffffffffffff00) | ((v3 != NULL) & (uint8_t)(uint64_t)v8);
                 }
                 if (v12 == 259) {
-                    local_68 = *(uint128_t *)((void *)v1 + 208);
+                    local_68 = *(uint128_t *)(((char *)((void *)v1)) + 208);
                     v16 = 0;
                     v13 = (uint64_t)&local_68;
-                    v8 = (struct s_1437206d0_33 *)sub_143720810(v10, v16, v13);
+                    v8 = (struct s_1437206d0_33 *)sub_143720810(v10, v16, ((void *)(v13)));
                     v7 = __clobbered_rcx;
                     return (v7 & 0xffffffffffffff00) | ((v3 != NULL) & (uint8_t)(uint64_t)v8);
                 }
@@ -103,7 +103,7 @@ int32_t class_1464f4a90::vf4(struct s_1437206d0_1 *a2)
             VCALL(v1, 59)(v1, local_78);
             v13 = (uint64_t)local_78;
             v16 = 0;
-            v8 = (struct s_1437206d0_33 *)sub_143720810(v10, v16, v13);
+            v8 = (struct s_1437206d0_33 *)sub_143720810(v10, v16, ((void *)(v13)));
             v7 = __clobbered_rcx;
             return (v7 & 0xffffffffffffff00) | ((v3 != NULL) & (uint8_t)(uint64_t)v8);
         }
@@ -116,7 +116,7 @@ int32_t class_1464f4a90::vf4(struct s_1437206d0_1 *a2)
 
 struct class_14659e650 *class_1464f4a90__vf10(void)
 {
-    return *(ptr_u *)&g_146b949e8;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146b949e8));
 }
 
 void *sub_143720810(struct s_143720810_0 *a1, uint32_t a2, void *a3)
@@ -124,7 +124,7 @@ void *sub_143720810(struct s_143720810_0 *a1, uint32_t a2, void *a3)
     uint64_t rax;
 
     if (a2 == 0 || a1->f0x184_32 != a2) {
-        return sub_140fb21f0(a1, a3);
+        return ((void *)(sub_140fb21f0(a1, a3)));
     }
     return (void *)((rax & 0xffffffffffffff00) | 1);
 }

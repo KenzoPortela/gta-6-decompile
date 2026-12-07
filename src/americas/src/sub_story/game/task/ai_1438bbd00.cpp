@@ -18,7 +18,7 @@ struct s_140f1af60_33 *class_146516e30::vf31()
     uint8_t local_48[12];
     uint8_t local_38[32];
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     this->f0x12c_16 = 0;
     v1 = this->f0x128_32;
     if (v1 >= 0) {
@@ -30,7 +30,7 @@ struct s_140f1af60_33 *class_146516e30::vf31()
             *(ptr_u *)&local_38[16] = (void *)sub_1408d04c0;
             *(uint32_u *)&local_48[8] = v1;
             *(ptr_u *)&local_38[24] = (void *)sub_140004380;
-            sub_1402e5b80(4, local_38);
+            sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_38)));
         }
         this->f0x128_32 = 0xffffffff;
     }

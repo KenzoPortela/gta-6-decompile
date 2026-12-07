@@ -26,8 +26,8 @@ uint64_t class_146361080::vf19(struct s_14004dc20_0 *a2)
         if ((uint8_t)v3 == 0) {
             v2 = (struct s_145224ba0_1 *)v3;
         } else {
-            sub_145224aa0(local_58, v2);
-            v2 = (struct s_145224ba0_1 *)sub_141426a70(*(uint64_u *)&g_14a9b3e18, 0x98836437, local_58);
+            sub_145224aa0(((struct s_1400ff690_0 *)(local_58)), v2);
+            v2 = (struct s_145224ba0_1 *)sub_141426a70(((struct s_1405054d0_0 *)(*(uint64_u *)&g_14a9b3e18)), 0x98836437, ((struct s_1404e9720_34 *)(local_58)));
         }
     }
     return (uint64_t)v2;

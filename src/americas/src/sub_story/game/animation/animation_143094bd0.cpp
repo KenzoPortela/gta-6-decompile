@@ -27,14 +27,14 @@ int32_t class_1463c8f20::vf6(struct s_1400016d0_33 *a2)
     if (v2 == NULL) {
         return v1;
     }
-    v3 = sub_144e2d5a0(v2 + 5264, a2, local_38, 2, 0);
+    v3 = sub_144e2d5a0(((struct s_140341340_1 *)(((char *)(v2)) + 5264)), a2, local_38, 2, 0);
     if (!(as_f32((uint32_t)v3) > *(float_u *)&g_149a63004)) {
         v4 = (struct s_143094bd0_32 *)sub_1452503a0(a2->f0x9c_32);
         if (v4 == NULL || (v4->f0xd0_32 & 0x7ff) != 281) {
             return v1;
         }
         v5 = v4->f0x798_f32;
-        sub_1452448d0(sub_144ecfea0(v2), local_38);
+        sub_1452448d0(((struct s_140030e40_0 *)(sub_144ecfea0(v2))), local_38);
         v6 = v5 - *(float_u *)&local_38[8];
         if (!(f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v6) ^ u128(0x8000000080000000, 0x8000000080000000))), v6) > 0.5235988f)) {
             return v1;

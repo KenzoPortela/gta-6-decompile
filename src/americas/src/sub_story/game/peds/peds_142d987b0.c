@@ -34,7 +34,7 @@ uint64_t sub_142d987b0(struct s_142d987b0_0 *a1)
         }
         v4 = v3;
     }
-    sub_14121cce0(v1, v4, __noarg);
+    ((uint64_t (*)(FD_ANYARGS))sub_14121cce0)(v1, v4, __noarg);
     v1 = (struct s_142d987b0_33 *)sub_144fd53c0();
     v2->f0xfc_32 = (uint32_t)(uint64_t)v1;
     return (uint64_t)v1;

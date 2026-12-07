@@ -35,6 +35,6 @@ void sub_143030980(struct s_143030980_0 *a1)
     *(uint16_u *)&local_20[14] = v3;
     v4 = *(uint8_t *)&local_34[16];
     *(uint8_t *)&local_20[16] = v4;
-    sub_1418175e0(local_20, v4);
+    ((void (*)(FD_ANYARGS))sub_1418175e0)(local_20, v4);
     return;
 }

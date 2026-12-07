@@ -7,7 +7,7 @@ struct class_1462fbc90 *sub_14287a640(void)
 {
     struct class_1462fbc90 *v1;
 
-    v1 = (struct class_1462fbc90 *)sub_144d9c160(184, 8);
+    v1 = (struct class_1462fbc90 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(184, 8);
     if (v1 != NULL) {
         v1->vt = (void *)&g_1462fbc90;
         *(v256_u *)((void *)v1 + 136) = v256(0, 0, 0, 0);

@@ -10,7 +10,7 @@ int8_t class_1463b4f30::vf87()
     struct s_142f90820_32 *v1;
     uint8_t v2;
 
-    v1 = (struct s_142f90820_32 *)sub_1412eaae0(this->f0x80_64);
+    v1 = (struct s_142f90820_32 *)sub_1412eaae0(((struct s_14006a130_0 *)(this->f0x80_64)));
     if (v1 == NULL || (v1->f0x154_8 & 1) == 0) {
         v2 = 1;
     } else {

@@ -40,6 +40,6 @@ int32_t class_1464fa970::vf4(struct s_14004dc20_0 *a2)
     if (v4 == 0xffff) {
         return 0;
     }
-    v5 = *(ptr_u *)(*(uint64_u *)&g_14a951d08 + ((uint64_t)v4 << 3));
-    return sub_1430f7010(v5->f0x0_64, v5->f0x8_16, v1);
+    v5 = ((struct s_140040120_33 *)(*(ptr_u *)(*(uint64_u *)&g_14a951d08 + ((uint64_t)v4 << 3))));
+    return sub_1430f7010(((void *)(v5->f0x0_64)), v5->f0x8_16, v1);
 }

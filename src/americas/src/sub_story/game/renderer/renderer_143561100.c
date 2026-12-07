@@ -55,7 +55,7 @@ uint64_t sub_143561100(uint8_t a1)
     if (*(uint64_u *)&g_148d59be0 != 0) {
         sub_143562730();
     }
-    return sub_14249d1a0(v1, 0x6a5d7011);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14249d1a0)(v1, 0x6a5d7011);
 }
 
 void sub_143561180(uint8_t a1)
@@ -123,10 +123,10 @@ void sub_143561180(uint8_t a1)
     v3 = (struct s_143561180_35 *)sub_144e6b070();
     v4 = *(uint16_u *)(v3->f0x8_64 + 56);
     v5 = (((uint32_t)v4 >> ((v3->f0x12_8 >> 1) & 0xf) >> 1) + 7) >> 3;
-    v6 = (struct s_143561180_37 *)sub_144e6b070((uint8_t)v4, 1);
+    v6 = (struct s_143561180_37 *)((void * (*)(FD_ANYARGS))sub_144e6b070)((uint8_t)v4, 1);
     v7 = *(uint16_u *)(v6->f0x8_64 + 58);
     v8 = (((uint32_t)v7 >> ((v6->f0x12_8 >> 1) & 0xf) >> 1) + 7) >> 3;
-    sub_143562eb0((uint8_t)v7, 1);
+    ((void (*)(FD_ANYARGS))sub_143562eb0)((uint8_t)v7, 1);
     if (a1 == 0) {
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();

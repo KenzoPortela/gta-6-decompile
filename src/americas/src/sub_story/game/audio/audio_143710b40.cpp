@@ -48,13 +48,13 @@ int8_t class_1464fc6b0::vf4(struct s_14004dc20_0 *a2)
     if (((v8 == NULL) | (*(uint32_u *)(v2 + 2760) == -1)) != 0) {
         return 0;
     }
-    v9 = v8 + (uint64_t)(*(uint32_u *)(v2 + 2748) - 1) * 288;
-    if (*(uint32_u *)(v9 + 256) == v6) {
+    v9 = ((char *)(v8)) + (uint64_t)(*(uint32_u *)(v2 + 2748) - 1) * 288;
+    if (*(uint32_u *)(((char *)(v9)) + 256) == v6) {
         return v7;
     }
-    v10 = *(uint32_u *)(v9 + 268);
+    v10 = *(uint32_u *)(((char *)(v9)) + 268);
     if (v10 != 0) {
-        v11 = *(uint64_u *)(v9 + 272) + (uint64_t)(v10 - 1) * 112;
+        v11 = *(uint64_u *)(((char *)(v9)) + 272) + (uint64_t)(v10 - 1) * 112;
         if (*(uint32_u *)(v11 + 56) != -1 && *(uint32_u *)(v11 + 104) == v6) {
             return v7;
         }

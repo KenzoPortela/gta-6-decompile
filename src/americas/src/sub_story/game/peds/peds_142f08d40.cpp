@@ -29,11 +29,11 @@ int32_t class_1463a1ca0::vf4(struct s_140151410_33 *a2)
     if (v2 != 0) {
         v3 = (void *)a2->f0xd8_64;
         if (v3 != NULL) {
-            v4 = *(ptr_u *)v3;
+            v4 = ((struct s_1401416f0_33 *)(*(ptr_u *)v3));
             if (v4 != NULL) {
                 v5 = (void *)v4->f0x128_64;
                 if (v5 != NULL) {
-                    v6 = *(ptr_u *)v5;
+                    v6 = ((struct s_142f08d40_33 *)(*(ptr_u *)v5));
                     if (v6 != NULL) {
                         v7 = (struct s_142f08d40_34 *)v6->f0x20_64;
                         if (v7 == NULL) {

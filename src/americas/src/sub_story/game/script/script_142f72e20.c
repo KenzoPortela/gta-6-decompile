@@ -287,7 +287,7 @@ L_b68:
             v89 = v88 + v87 * 24;
             v90 = *(uint32_u *)v82;
             *(uint32_u *)(v89 + 16) = v90;
-            sub_142f73430(v89 + 24, v82 + 8, v90, ((uint64_t)v80 & 0xffffffffffffff00) | v86);
+            ((struct s_142f73430_0 * (*)(FD_ANYARGS))sub_142f73430)(v89 + 24, v82 + 8, v90, ((uint64_t)v80 & 0xffffffffffffff00) | v86);
             v71 = *(ptr_u *)&g_147efe988;
             v76 = v71 + v75;
             v91 = *(uint128_t *)v76;

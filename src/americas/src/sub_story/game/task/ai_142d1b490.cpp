@@ -19,7 +19,7 @@ int32_t class_1463767a0::vf11(void *a2, uint64_t a3, void *a4)
     uint128_t local_78;
     uint128_t local_68;
 
-    v1 = (uint32_t)sub_14072fa90(*(uint64_u *)(*(uint64_u *)a2 + 0x2a070));
+    v1 = (uint32_t)sub_14072fa90(((void *)(*(uint64_u *)(*(uint64_u *)a2 + 0x2a070))));
     if (v1 < 1) {
         v2 = 0;
     } else {

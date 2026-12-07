@@ -23,7 +23,7 @@ uint64_t class_1463b6a90::vf7(struct s_1404d4da0_42 *a2)
         v2 = (struct s_1424bb800_1 *)sub_140d6b730(v1->f0x9c_32, 0, 0);
         if (v2 != NULL) {
             local_a = 1;
-            v3 = sub_1424bb800(v1, v2, &local_a);
+            v3 = ((uint64_t)(sub_1424bb800(v1, v2, &local_a)));
             return v3;
         }
     }

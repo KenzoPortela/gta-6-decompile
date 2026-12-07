@@ -158,7 +158,7 @@ uint64_t sub_143340110(struct s_143340110_0 *a1, void *a2)
                 }
             }
             *(uint64_u *)(v1 == v2 ? (uint64_t)&a1->f0x80_64 : (uint64_t)&v3->f0x8_64) = v2->f0x8_64;
-            sub_144d9c130(v2, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 16);
         }
     }
 L_b9:
@@ -178,7 +178,7 @@ L_b9:
                 }
             }
             *(uint64_u *)(v4 == v5 ? (uint64_t)&a1->f0x78_64 : (uint64_t)&v6->f0x8_64) = v5->f0x8_64;
-            sub_144d9c130(v5, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 16);
         }
     }
 L_b18:

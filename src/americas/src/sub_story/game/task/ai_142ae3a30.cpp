@@ -38,7 +38,7 @@ uint64_t class_1463246b0::vf17(uint64_t a2, void *a3, uint64_t a4)
         v4 = NULL;
         v3 = 0.0f;
         do {
-            v10 = *(ptr_u *)(v5 + v7);
+            v10 = *(ptr_u *)(((char *)(v5)) + v7);
             if (v10 == NULL) goto continue_b12;
             v11 = VCALL(v10, 11)(v10);
             if (v2 == (uint32_t)v9) {
@@ -48,14 +48,14 @@ uint64_t class_1463246b0::vf17(uint64_t a2, void *a3, uint64_t a4)
                     memcpy(v12, v4, (uint64_t)v2 << 4);
                 }
                 if (v4 != NULL) {
-                    sub_144d9c130(v4);
+                    sub_144d9c130(((uint64_t)(v4)));
                 }
                 v4 = v12;
             }
             if (v4 != NULL) {
-                v13 = (void *)v4 + ((uint64_t)v2 << 4);
+                v13 = ((char *)((void *)v4)) + ((uint64_t)v2 << 4);
                 *(uint32_u *)v13 = v11;
-                *(ptr_u *)(v13 + 8) = v10;
+                *(ptr_u *)(((char *)(v13)) + 8) = v10;
             }
             v8 = __clobbered_r9;
             xmm1 = __clobbered_xmm1;
@@ -67,7 +67,7 @@ uint64_t class_1463246b0::vf17(uint64_t a2, void *a3, uint64_t a4)
         if (v2 == 1) {
             v14 = (void *)v4->f0x8_64;
             VCALL(v14, 17)(v14);
-            sub_144d9c130(v4);
+            sub_144d9c130(((uint64_t)(v4)));
             return a2;
         }
         a4 = (v8 & 0xffffffffffffff00) | (uint8_t)a4;
@@ -83,7 +83,7 @@ uint64_t class_1463246b0::vf17(uint64_t a2, void *a3, uint64_t a4)
     if (v2 == 0) {
         v18 = (void *)v4->f0x8_64;
         VCALL(v18, 17)(v18);
-        sub_144d9c130(v4);
+        sub_144d9c130(((uint64_t)(v4)));
         return a2;
     }
     v19 = as_f32((uint32_t)v17) * v3;
@@ -91,7 +91,7 @@ uint64_t class_1463246b0::vf17(uint64_t a2, void *a3, uint64_t a4)
     v21 = 0;
     v22 = 0;
     for (;;) {
-        v23 = (void *)v4 + v22;
+        v23 = ((char *)((void *)v4)) + v22;
         v24 = as_f32((uint32_t)v21) + *(float_u *)v23;
         v21 = insert128(v21, as_u32(v24), 0, 32);
         if (v24 >= v19) break;
@@ -99,14 +99,14 @@ uint64_t class_1463246b0::vf17(uint64_t a2, void *a3, uint64_t a4)
         if (v20 == v22) {
             v25 = (void *)v4->f0x8_64;
             VCALL(v25, 17)(v25);
-            sub_144d9c130(v4);
+            sub_144d9c130(((uint64_t)(v4)));
             return a2;
         }
     }
-    v26 = *(ptr_u *)(v23 + 8);
+    v26 = *(ptr_u *)(((char *)(v23)) + 8);
     VCALL(v26, 17)(v26, v21);
     if (v4 != NULL) {
-        sub_144d9c130(v4);
+        sub_144d9c130(((uint64_t)(v4)));
         return a2;
     }
     return a2;

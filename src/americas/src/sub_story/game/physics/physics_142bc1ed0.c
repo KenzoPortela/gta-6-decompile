@@ -316,6 +316,6 @@ void sub_142bc1ef0(struct s_142bc1ef0_0 *a1, uint64_t a2)
     }
     v99 = (struct s_140788ba0_0 *)local_198;
     sub_140788ba0(v99);
-    sub_144d9c130(v99, 240);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v99, 240);
     return;
 }

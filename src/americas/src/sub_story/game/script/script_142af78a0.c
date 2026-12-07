@@ -386,7 +386,7 @@ void sub_142af78a0(struct s_142af78a0_0 *a1)
                     } else {
                         v126 = (void *)v114->f0x90_64;
                         v127 = (uint64_t)v124 << 2;
-                        v125 = (void *)sub_144d9c140(4, v127, 0);
+                        v125 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, v127, 0);
                         *(ptr_u *)&local_e8[8] = v125;
                         if (v125 == NULL) {
                             __trap("bp");

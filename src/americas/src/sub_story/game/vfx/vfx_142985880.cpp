@@ -14,7 +14,7 @@ struct class_146306cf0 *class_146306cf0::ctor(struct s_140123730_33 *a2)
     uint64_t v2, v3, v4, v8, v9, v12;
     void *v5, *v7, *v10, *v11;
 
-    self->vt = (void *)&g_146306cf0;
+    self->vt = ((struct class_146306cf0_vtbl *)((void *)&g_146306cf0));
     self->f0x8_64 = 0;
     self->f0x10_32 = 0;
     self->f0x18_64 = 0;
@@ -35,7 +35,7 @@ struct class_146306cf0 *class_146306cf0::ctor(struct s_140123730_33 *a2)
             do {
                 v5 = (void *)(v3 + v4);
                 if (v5 != NULL) {
-                    sub_140784570(v5);
+                    sub_140784570(((struct s_140784570_0 *)(v5)));
                 }
                 v4 = v4 + 20;
             } while (v2 != v4);
@@ -46,9 +46,9 @@ struct class_146306cf0 *class_146306cf0::ctor(struct s_140123730_33 *a2)
                 v8 = (uint64_t)((uint32_t)v6 << 2) * 5;
                 v9 = 0;
                 do {
-                    v10 = v7 + v9;
+                    v10 = ((char *)(v7)) + v9;
                     v11 = (void *)(v3 + v9);
-                    *(uint32_u *)(v11 + 16) = *(uint32_u *)(v10 + 16);
+                    *(uint32_u *)(((char *)(v11)) + 16) = *(uint32_u *)(((char *)(v10)) + 16);
                     *(uint128_u *)v11 = *(uint128_u *)v10;
                     v9 = v9 + 20;
                 } while (v8 != v9);
@@ -68,7 +68,7 @@ struct class_146306cf0 *class_146306cf0::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 80);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 80);
     }
     return this;
 }
@@ -78,14 +78,14 @@ void class_146306cf0::dtor()
     uint16_t v1;
     uint64_t v2, v3, v4, v5, v6;
 
-    this->vt = (void *)&g_146306cf0;
+    this->vt = ((struct class_146306cf0_vtbl *)((void *)&g_146306cf0));
     v1 = this->f0x32_16;
     if (v1 != 0) {
         v2 = this->f0x28_64;
         v3 = (uint64_t)((uint32_t)v1 << 3) * 3;
         v4 = 0;
         do {
-            sub_1403c9020(v2 + v4);
+            sub_1403c9020(((struct s_140008d40_0 *)(v2 + v4)));
             v4 = v4 + 24;
         } while (v3 != v4);
         if (v2 != 0) {

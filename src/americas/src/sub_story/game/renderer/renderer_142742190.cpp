@@ -25,14 +25,14 @@ void class_1462e68f0::vf51()
     v3 = (uint32_t)1 << ((uint8_t)(v1 >> 1) & 7);
     v4 = v2 >> 3;
     if (((uint8_t)v1 & 1) != 0) {
-        v5 = *(ptr_u *)&g_1498e6408;
+        v5 = ((struct s_140019720_34 *)(*(ptr_u *)&g_1498e6408));
     } else {
-        v5 = *(ptr_u *)&g_1498e6400;
+        v5 = ((struct s_140019720_34 *)(*(ptr_u *)&g_1498e6400));
     }
     if ((v3 & *(uint8_t *)(v5->f0x28_64 + v4)) != 0) {
         v6 = (void *)(v2 * v5->f0x8_32 + v5->f0x0_64);
         if (v6 != NULL) {
-            sub_1450b2310(v6, this); return;
+            sub_1450b2310(((struct s_1400778c0_32 *)(v6)), ((struct class_1462e6510 *)(this))); return;
         }
     }
     if ((int16_t)v1 < 0) {

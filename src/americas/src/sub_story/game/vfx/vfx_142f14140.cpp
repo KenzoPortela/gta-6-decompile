@@ -68,14 +68,14 @@ int8_t sub_142f141f0(uint64_t a1, uint64_t a2)
 
     local_8 = a1;
     local_10 = a2;
-    return sub_140094850(&local_8, &local_10);
+    return sub_140094850(((struct s_1400947e0_0 *)(&local_8)), ((struct s_1400947e0_0 *)(&local_10)));
 }
 
 void class_14639b670::dtor()
 {
     void *v1;
 
-    this->vt = (void *)&g_14639b670;
+    this->vt = ((struct class_14639b670_vtbl *)((void *)&g_14639b670));
     v1 = (void *)this->f0x8_64;
     if (v1 == NULL) {
         return;
@@ -95,7 +95,7 @@ void class_14639b400::sub_142f14250(struct s_140040120_33 *a2, uint32_t a3)
         v3 = (uint32_t)v1 << 3;
         v4 = 0;
         do {
-            this->vt->vf4(this, *(uint64_u *)(v2 + v4), a3);
+            this->vt->vf4(this, *(uint64_u *)(((char *)(v2)) + v4), a3);
             v4 = v4 + 8;
         } while (v3 != v4);
     }

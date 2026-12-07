@@ -22,7 +22,7 @@ void class_146401a80::vf7(uint8_t a2)
     if (v3 == (this->f0x11_8 & 8) >> 3) {
         if (v3 == 0) goto L_b7;
     } else {
-        sub_144ffb0b0(sub_145306040(*(uint64_u *)(this->f0x8_64 + 8), 3), 0x4a5efdab, v3);
+        sub_144ffb0b0(((struct s_14003bdc0_0 *)(sub_145306040(((void *)(*(uint64_u *)(this->f0x8_64 + 8))), 3))), 0x4a5efdab, v3);
         v4 = this->f0x11_8;
         if (v3 == 0) {
             this->f0x11_8 = v4 & 0xf7;
@@ -32,7 +32,7 @@ void class_146401a80::vf7(uint8_t a2)
         v2 = this->f0x44_8;
     }
     v5 = v2 & 1;
-    v6 = (struct s_144e4df70_0 *)sub_145306040(*(uint64_u *)(this->f0x8_64 + 8), 3);
+    v6 = (struct s_144e4df70_0 *)sub_145306040(((void *)(*(uint64_u *)(this->f0x8_64 + 8))), 3);
     sub_144e4e150(v6, 0x8b53b89c, v5);
     sub_144e4df00(v6, 0x2af7d0b6, this->f0x1c_32);
     sub_144e4df00(v6, 0xe41ac2fd, this->f0x20_32);

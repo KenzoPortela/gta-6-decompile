@@ -22,13 +22,13 @@ int32_t class_1464f0450::vf4(struct s_14004dc20_0 *a2)
     v1 = (struct s_14372d320_32 *)sub_144e6ea00(a2, this->f0x10_32);
     v2 = (rbx & 0xffffffffffffff00) | 1;
     if (v1 != NULL) {
-        v3 = sub_1451585e0(v1->f0x9c_32);
+        v3 = ((uint64_t)(sub_1451585e0(v1->f0x9c_32)));
         if (v3 != 0) {
             v4 = *(uint128_t *)(v3 + 4784);
             v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
             v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
             if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7))) > 0.0f) {
-                local_58 = *(uint128_t *)((void *)v1 + 112);
+                local_58 = *(uint128_t *)(((char *)((void *)v1)) + 112);
                 sub_144dc3790(&local_58, &local_48);
                 v7 = v_fsub32x4(v4, local_48);
                 v8 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);

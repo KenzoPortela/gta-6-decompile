@@ -18,7 +18,7 @@ void class_14631a710::vf5()
     v3 = (uint64_t)v1 << 3;
     v4 = 0;
     do {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = *(ptr_u *)(((char *)(v2)) + v4);
         if (v5 == NULL) goto continue_b5;
         local_24 = 0xcbf1c808;
         v6 = (void *)VCALL(v5, 1)(v5, &local_24);

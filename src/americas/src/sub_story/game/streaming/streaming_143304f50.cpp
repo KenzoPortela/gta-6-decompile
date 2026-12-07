@@ -18,7 +18,7 @@ void class_1463f1c90::sub_143304f50(uint64_t a2)
         v3 = (uint64_t)v2 << 2;
         v4 = 0;
         do {
-            if (*(uint32_u *)(v1 + v4) == (uint32_t)a2) {
+            if (*(uint32_u *)(((char *)(v1)) + v4) == (uint32_t)a2) {
                 return;
             }
             v4 = v4 + 4;
@@ -32,11 +32,11 @@ void class_1463f1c90::sub_143304f50(uint64_t a2)
         v8 = (uint64_t)v2 << 2;
         v6 = (void *)sub_144d9c140(4, v8 + 64);
         memcpy(v6, v1, v8);
-        v9 = v6 + v8;
-        v10 = v9 + 28;
+        v9 = ((char *)(v6)) + v8;
+        v10 = ((char *)(v9)) + 28;
         v11 = (uint64_t)v9 + 48;
-        v12 = v9 + 52;
-        v13 = v9 + 60;
+        v12 = ((char *)(v9)) + 52;
+        v13 = ((char *)(v9)) + 60;
         v14 = v_eq64x4(concat256_128(v_shuffle64x2((uint128_t)((uint64_t)v9 + 8), (uint128_t)((uint64_t)v9 + 12), 0, 2), v_shuffle64x2((uint128_t)(uint64_t)v9, (uint128_t)((uint64_t)v9 + 4), 0, 2)), v256(0, 0, 0, 0));
         v15 = concat256_128(v_truncsats32to16x8(v_eq64x4(concat256_128(v_shuffle64x2((uint128_t)((uint64_t)v9 + 24), (uint128_t)(uint64_t)v10, 0, 2), v_shuffle64x2((uint128_t)((uint64_t)v9 + 16), (uint128_t)((uint64_t)v9 + 20), 0, 2)), v256(0, 0, 0, 0))), v_truncsats32to16x8(v14));
         v16 = v_eq32x8(v14, v14);
@@ -53,7 +53,7 @@ void class_1463f1c90::sub_143304f50(uint64_t a2)
         v26 = v_shl32x8(v_zext16to32x8(v_shuffle32x4(v25, v25, 0, 2, 1, 3)), 31);
         __unknown("unlifted vpmaskmovd mem=rw",   v13,   0.0,   trunc128_256(v26),   0,   extract128_256(v26, 128));
         if (v1 != NULL) {
-            sub_144d9c130(v1);
+            sub_144d9c130(((uint64_t)(v1)));
         }
         this->f0x12_16 = v2 + 16;
         this->f0x8_64 = (uint64_t)v6;
@@ -62,6 +62,6 @@ void class_1463f1c90::sub_143304f50(uint64_t a2)
         v7 = v5;
     }
     this->f0x10_16 = (uint32_t)v5 + 1;
-    *(uint32_u *)(v6 + (v7 << 2)) = a2;
+    *(uint32_u *)(((char *)(v6)) + (v7 << 2)) = a2;
     return;
 }

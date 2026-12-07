@@ -21,12 +21,12 @@ int8_t class_146358780::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = sub_144f01400(v1->f0x9c_32);
+    v2 = ((uint64_t)(sub_144f01400(v1->f0x9c_32)));
     if (v2 == 0) {
         return 0;
     }
     sub_140133280(local_a, 1, 1);
-    v3 = (struct s_14373d850_33 *)sub_144f01450(v2 + 16);
+    v3 = (struct s_14373d850_33 *)sub_144f01450(((struct s_1402112f0_0 *)(v2 + 16)));
     if (v3 != NULL && v3->f0x12c2_8 != 0) {
         sub_140133500(*(uint8_t *)local_a, *(uint8_t *)&local_a[1]);
         return 1;

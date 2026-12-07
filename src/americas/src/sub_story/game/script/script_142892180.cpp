@@ -11,17 +11,17 @@ void class_1463a7e00::dtor()
     void *v2, *v5;
     uint64_t v3, v4, v6;
 
-    this->vt = (void *)&g_1463a7e00;
+    this->vt = ((struct class_1463a7e00_vtbl *)((void *)&g_1463a7e00));
     v1 = this->f0x18_16;
     if (v1 != 0) {
         v2 = (void *)this->f0x10_64;
         v3 = (uint32_t)v1 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v2 + v4);
+            v5 = *(ptr_u *)(((char *)(v2)) + v4);
             if (v5 != NULL) {
-                sub_140164010(*(uint64_u *)v5);
-                sub_144d9c130(v5, 16);
+                sub_140164010(((void *)(*(uint64_u *)v5)));
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 16);
             }
             v4 = v4 + 8;
         } while (v3 != v4);

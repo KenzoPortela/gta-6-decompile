@@ -26,13 +26,13 @@ struct class_146414ec0 *class_146414ec0::ctor_19(struct s_140445540_32 *a2)
     void *v12;
 
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = (void *)&g_146414ec0;
-    *(uint128_u *)((void *)this + 256) = 0;
+    this->vt = ((struct class_146414ec0_vtbl *)((void *)&g_146414ec0));
+    *(uint128_u *)(((char *)((void *)this)) + 256) = 0;
     this->f0x110_8 = 0;
-    *(uint128_u *)((void *)this + 280) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 280) = 0;
     this->f0x128_32 = 0;
-    *(uint128_u *)((void *)this + 312) = 0;
-    *(uint128_u *)((void *)this + 321) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 312) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 321) = 0;
     this->f0x130_64 = (uint64_t)&g_1463545f8;
     ((struct class_1461bf888 *)((struct class_1461bf888 *)((uint64_t)this + 344)))->ctor_5();
     this->f0x1e8_64 = 0;
@@ -53,7 +53,7 @@ struct class_146414ec0 *class_146414ec0::ctor_19(struct s_140445540_32 *a2)
     if (this->f0x128_32 != 30) {
         this->f0x128_32 = 30;
     }
-    v4 = *(ptr_u *)&g_14a9e8ad0;
+    v4 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a9e8ad0));
     if (v4->f0xc_32 != v4->f0x10_32) {
         v5 = v4->f0x20_64;
         for (;;) {
@@ -68,13 +68,13 @@ struct class_146414ec0 *class_146414ec0::ctor_19(struct s_140445540_32 *a2)
                 *(uint32_u *)v11 = *(uint32_u *)v11 | v4->f0x30_32;
                 v12 = (void *)v4->f0x0_64;
                 if (v12 == NULL) break;
-                v13 = v12 + v4->f0x8_32 * (uint32_t)v5;
+                v13 = ((struct class_14641c4c0 *)(((char *)(v12)) + v4->f0x8_32 * (uint32_t)v5));
                 if (v4->f0x18_64 != 0) {
                     sub_14004c030(v4, v13);
                 }
-                ((struct class_14641c4c0 *)((struct class_14641c4c0 *)v13))->ctor(a2);
+                ((struct class_14641c4c0 *)((struct class_14641c4c0 *)v13))->ctor(((struct s_140f21460_2 *)(a2)));
                 v13->f0x0_64 = (uint64_t)&g_14641c880;
-                *(uint64_u *)((void *)v13 + 784) = a2->f0x310_64;
+                *(uint64_u *)(((char *)((void *)v13)) + 784) = a2->f0x310_64;
                 if (this->f0x148_64 == (uint64_t)v13) {
                     return this;
                 }

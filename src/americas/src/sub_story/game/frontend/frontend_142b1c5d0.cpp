@@ -9,7 +9,7 @@ void class_146325b90::sub_142b1c5d0()
 {
     uint64_t v1;
 
-    sub_145b95c30((void *)this + 24);
+    sub_145b95c30(((struct s_1411cf890_32 *)(((char *)((void *)this)) + 24)));
     v1 = this->f0x38_64;
     if (v1 != 0) {
         sub_144d9c130(v1);

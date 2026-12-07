@@ -35,8 +35,8 @@ void class_146522ee0::vf12(struct s_140088f00_0 *a2)
         *(uint32_u *)&local_28[8] = *(uint32_u *)&local_38[8];
         *(uint64_u *)local_28 = v3;
         *(uint32_u *)&local_28[12] = v4;
-        sub_1401e3b80(v2, local_28, v4);
-        *(uint128_t *)((void *)v2 + 1568) = *(uint128_t *)local_38;
+        ((uint64_t (*)(FD_ANYARGS))sub_1401e3b80)(v2, local_28, v4);
+        *(uint128_t *)(((char *)((void *)v2)) + 1568) = *(uint128_t *)local_38;
         if ((int8_t)v2->f0x234_8 <= -1) {
             v5 = v2->f0x8_64 & 0xfffffffffffffff0;
             v6 = *(uint8_t *)(v5 + 48);

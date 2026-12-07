@@ -33,7 +33,7 @@ int32_t class_1464f4610::vf4(struct s_140096f50_37 *a2)
     uint128_t local_48;
     uint8_t local_38[24];
 
-    v1 = (struct s_143721bb0_32 *)sub_144e6ea00(a2, 0);
+    v1 = (struct s_143721bb0_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
     if (v1 == NULL) {
         return 0;
     }
@@ -41,9 +41,9 @@ int32_t class_1464f4610::vf4(struct s_140096f50_37 *a2)
     if (v2 != 0) {
         v3 = (void *)a2->f0x98_64;
         if (v3 != NULL) {
-            v4 = *(ptr_u *)v3;
+            v4 = ((struct s_140004ce0_1 *)(*(ptr_u *)v3));
             if (v4 != NULL) {
-                v5 = (void *)sub_140504440(v4->f0x0_64, v4->f0x8_32, v2);
+                v5 = (void *)sub_140504440(((void *)(v4->f0x0_64)), v4->f0x8_32, v2);
                 if (v5 != NULL) {
                     if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 44))(v5, __noarg, v2)   != 0) {
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 50))(v5)   == 0) {
@@ -51,15 +51,15 @@ int32_t class_1464f4610::vf4(struct s_140096f50_37 *a2)
                         }
                         v6 = (struct s_143721bb0_34 *)VCALL(v5, 19)(v5);
                         if (v6 != NULL) {
-                            local_48 = *(uint128_t *)((void *)v1 + 112);
+                            local_48 = *(uint128_t *)(((char *)((void *)v1)) + 112);
                             sub_144dc3790(&local_48, &local_a8);
                             v7 = (void *)v6->f0x18_64;
                             if (v7 == NULL) {
                                 return 0;
                             }
-                            v8 = *(uint128_t *)((void *)v6 + 144);
+                            v8 = *(uint128_t *)(((char *)((void *)v6)) + 144);
                             v9 = local_a8;
-                            local_68 = *(uint128_t *)((void *)v6 + 160);
+                            local_68 = *(uint128_t *)(((char *)((void *)v6)) + 160);
                             local_58 = v8;
                             local_78 = v9;
                             local_88 = v9;
@@ -76,7 +76,7 @@ int32_t class_1464f4610::vf4(struct s_140096f50_37 *a2)
     }
     v11 = (struct s_140fb21f0_0 *)sub_144efb210(v1->f0x9c_32);
     if (v11 != NULL) {
-        local_98 = *(uint128_t *)((void *)v1 + 112);
+        local_98 = *(uint128_t *)(((char *)((void *)v1)) + 112);
         sub_144dc3790(&local_98, local_38);
         v10 = sub_140fb21f0(v11, local_38);
         return v10;

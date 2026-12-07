@@ -24,11 +24,11 @@ uint64_t class_1463ae260::vf17(uint64_t a2, struct s_14001a900_38 *a3)
     uint8_t local_2048[8192];
 
     __chkstk();
-    v1 = *(ptr_u *)&g_14ab72e08;
+    v1 = ((struct s_1400f70b0_0 *)(*(ptr_u *)&g_14ab72e08));
     local_208c = 1;
     local_2090 = 0;
-    *(v256_u *)local_2068 = *(v256_u *)((void *)a3 + 144);
-    v2 = sub_14173ee40(v1, local_2068, local_2048, 1024, &local_208c, &local_2090);
+    *(v256_u *)local_2068 = *(v256_u *)(((char *)((void *)a3)) + 144);
+    v2 = sub_14173ee40(v1, local_2068, local_2048, 1024, ((uint64_t)(&local_208c)), ((uint64_t)(&local_2090)));
     if ((int32_t)v2 < 1) {
         return v2;
     }
@@ -43,7 +43,7 @@ uint64_t class_1463ae260::vf17(uint64_t a2, struct s_14001a900_38 *a3)
         if (v6 == NULL) goto continue_b9;
         v4 = VCALL(v6, 8)(v6, local_2078);
         if ((uint8_t)v4 == 0) goto continue_b9;
-        v4 = sub_144e371c0(*(uint32_u *)(v5 + 156));
+        v4 = ((uint64_t)(sub_144e371c0(*(uint32_u *)(v5 + 156))));
         if (v4 == 0) goto continue_b9;
         if (0.0f >= *(float_u *)(v4 + 36)) {
             *(uint32_u *)(v4 + 44) = 0;

@@ -43,12 +43,12 @@ int8_t class_1464f1890::vf4(struct s_14004dc20_0 *a2)
     if (v4 == NULL) {
         return 0;
     }
-    local_28 = *(uint128_t *)((void *)v1 + 112);
+    local_28 = *(uint128_t *)(((char *)((void *)v1)) + 112);
     sub_144dc3790(&local_28, local_48);
     v5 = (void *)v4->f0x18_64;
     if (v5 != NULL) {
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 8))(v5, local_48)   != 0) {
-            local_38 = *(uint128_t *)((void *)v2 + 112);
+            local_38 = *(uint128_t *)(((char *)((void *)v2)) + 112);
             sub_144dc3790(&local_38, local_58);
             v6 = (void *)v4->f0x18_64;
             if (v6 != NULL) {

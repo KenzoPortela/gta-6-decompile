@@ -19,10 +19,10 @@ __regs_t sub_142789d10(struct s_142789d10_0 *a1)
         if (rax == NULL) {
             v1 = 0;
         } else {
-            sub_145158630(rax, 10, 0,   &rax,   &v2);
-            sub_1451586a0(1,   &v3);
+            ((uint128_t (*)(FD_ANYARGS))sub_145158630)(rax, 10, 0,   &rax,   &v2);
+            ((float (*)(FD_ANYARGS))sub_1451586a0)(1,   &v3);
             v4 = as_f32((uint32_t)v2) - as_f32((uint32_t)v3);
-            sub_1451586a0(4,   &v5);
+            ((float (*)(FD_ANYARGS))sub_1451586a0)(4,   &v5);
             v6 = v4 / (as_f32((uint32_t)v5) - as_f32((uint32_t)v3));
             v1 = ~insert128(v2, (uint32_t)-(int32_t)(v6 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v6)), 0, 32);
         }

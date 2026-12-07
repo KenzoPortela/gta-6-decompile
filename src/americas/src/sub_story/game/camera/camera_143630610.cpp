@@ -41,7 +41,7 @@ uint64_t class_14647c6c0::vf17(void *a2)
     } else {
         v5 = *(uint32_u *)a2;
         v6 = (uint64_t)v2 << 3;
-        v7 = v1 + v6;
+        v7 = ((char *)(v1)) + v6;
         for (;;) {
             v8 = *(ptr_u *)v1;
             if (v8 != NULL) {
@@ -51,7 +51,7 @@ uint64_t class_14647c6c0::vf17(void *a2)
                 v1 = v7;
                 break;
             }
-            v1 = v1 + 8;
+            v1 = ((char *)(v1)) + 8;
             v6 = v6 - 8;
         }
         v3 = this->f0x8c_32;

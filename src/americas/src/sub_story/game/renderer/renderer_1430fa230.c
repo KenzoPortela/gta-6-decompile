@@ -1036,7 +1036,7 @@ void sub_1430fa230(void)
                                                                     }
                                                                     v319 = local_14d8;
                                                                     sub_140950560(v267, local_1438);
-                                                                    sub_1404530e0(v316, *(uint64_u *)local_1538, v317, v318, local_1438, v319, 2, 0,   &v254);
+                                                                    ((uint64_t (*)(FD_ANYARGS))sub_1404530e0)(v316, *(uint64_u *)local_1538, v317, v318, local_1438, v319, 2, 0,   &v254);
                                                                     v242 = local_1558;
                                                                     v234 = *(uint64_u *)local_1560;
                                                                 }
@@ -1544,7 +1544,7 @@ void sub_1430fc1a0(struct s_1430fc1a0_0 *a1, uint64_t a2, uint64_t a3)
                             do {
                                 *(uint64_u *)local_138 = v32;
                                 for (; v32 <= 4294967295; v32 = *(uint64_u *)local_138) {
-                                    if ((uint8_t)sub_140006180(&g_147f4b658, 1, local_138, 0)   != 0) {
+                                    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140006180)(&g_147f4b658, 1, local_138, 0)   != 0) {
                                         v20 = v23;
                                         goto continue_b10;
                                     }
@@ -1689,7 +1689,7 @@ void sub_1430fc1a0(struct s_1430fc1a0_0 *a1, uint64_t a2, uint64_t a3)
                                                 if (*(uint64_u *)local_138 == (uint64_t)v84) goto break_b71;
                                                 break;
                                             }
-                                            if ((uint8_t)sub_1400062d0(&g_147f4b660, 1, local_138, 0)   != 0) goto break_b71;
+                                            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1400062d0)(&g_147f4b660, 1, local_138, 0)   != 0) goto break_b71;
                                             v84 = *(uint64_u *)local_138;
                                         }
                                     }

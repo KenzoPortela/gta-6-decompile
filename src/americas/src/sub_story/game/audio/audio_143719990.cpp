@@ -40,7 +40,7 @@ int8_t class_1464f7e50::vf4(struct s_14004dc20_0 *a2)
     }
     local_28 = 0;
     local_30 = 0;
-    sub_141438da0(v3, v4, (uint32_t)(uint64_t)v1, &local_28, &local_30, this->f0x15_8,   &v1);
+    ((void (*)(FD_ANYARGS))sub_141438da0)(v3, v4, (uint32_t)(uint64_t)v1, &local_28, &local_30, this->f0x15_8,   &v1);
     v5 = (struct s_144dc4670_1 *)local_28;
     if (v5 == NULL) {
         v6 = this->f0x16_8;

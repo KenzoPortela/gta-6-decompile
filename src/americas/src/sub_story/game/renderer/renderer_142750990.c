@@ -33,7 +33,7 @@ uint64_t sub_142750990(struct s_142750990_0 *a1, struct s_1403280a0_0 *a2, uint6
     v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v3 << 3));
     v5 = (uint32_t)(((uint64_t)a1 - v4->f0x0_64) / v4->f0x8_32) & 0x1ffff;
     v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
-    sub_140004b40(&g_147bdd5c8, __noarg);
+    ((void * (*)(FD_ANYARGS))sub_140004b40)(&g_147bdd5c8, __noarg);
     v7 = *(uint32_u *)&g_14abbef44;
     v1->f0xce_8 = v1->f0xce_8 & 0xf3;
     v1->f0x4_32 = v7;

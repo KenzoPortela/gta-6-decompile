@@ -85,14 +85,14 @@ break_b9:
                         v34 = (uint32_t)v21 << 4;
                         v35 = v33 | (v27 << 4);
                         if (v35 == v34) {
-                            sub_142a84850(a1, local_88, a4,   &v36);
+                            ((void (*)(FD_ANYARGS))sub_142a84850)(a1, local_88, a4,   &v36);
                             return v36;
                         }
                         v37 = v34 - 1;
                         v38 = v35;
                         for (;;) {
                             if (!sub_overflow_s8(0, *(uint8_t *)(v22 + (uint64_t)((uint32_t)v38 >> 4) * 208 + ((uint32_t)v38 & 0xf)))) {
-                                sub_142a84850(a1, local_88, a4,   &v36);
+                                ((void (*)(FD_ANYARGS))sub_142a84850)(a1, local_88, a4,   &v36);
                                 return v36;
                             }
                             if (v37 != (uint32_t)v38) {
@@ -101,7 +101,7 @@ break_b9:
                                 break;
                             }
                         }
-                        sub_142a84850(a1, local_88, a4,   &v36);
+                        ((void (*)(FD_ANYARGS))sub_142a84850)(a1, local_88, a4,   &v36);
                         return v36;
                     continue_142a843f6:
                         v39 = (v32 - 1) & v32;
@@ -204,7 +204,7 @@ break_b9:
         sub_144fd9d80(*(uint64_u *)local_80);
         v21 = a1->f0x0_32;
     }
-    sub_142a84850(a1, local_88, a4,   &v36);
+    ((void (*)(FD_ANYARGS))sub_142a84850)(a1, local_88, a4,   &v36);
     return v36;
 }
 

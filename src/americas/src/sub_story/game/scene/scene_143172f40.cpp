@@ -44,14 +44,14 @@ int8_t class_1463d0bd0::vf3(struct s_1431720f0_1 *a2, uint64_t a3, uint64_t a4)
     if ((((v4 == 2) | (v3 == 2)) & ((a4 == 0) | (a3 == 0))) != 0 || ((v5 | v6) & v7) != 0) {
         return 0;
     }
-    v8 = (struct s_143172f40_32 *)sub_1431721a0(a2->f0x40_64, a2->f0x48_16, v2, v3, a3, a4);
+    v8 = (struct s_143172f40_32 *)sub_1431721a0(((struct s_140057970_32 *)(a2->f0x40_64)), a2->f0x48_16, v2, v3, a3, a4);
     if (v8 == NULL) {
         return 0;
     }
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 4))(v8)   == 0) {
         return 0;
     }
-    v9 = (struct s_143172f40_33 *)sub_1431721a0(a2->f0x40_64, a2->f0x48_16, this->f0x10_32, this->f0x14_32, a3, a4);
+    v9 = (struct s_143172f40_33 *)sub_1431721a0(((struct s_140057970_32 *)(a2->f0x40_64)), a2->f0x48_16, this->f0x10_32, this->f0x14_32, a3, a4);
     if (v9 != NULL) {
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 4))(v9)   != 0) {
             v10 = v8->f0x28_32;

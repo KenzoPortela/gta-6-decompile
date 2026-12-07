@@ -42,7 +42,7 @@ int32_t sub_142f345b0(struct s_142f345b0_0 *a1, struct class_1463936e0 *a2)
         sub_14068de80(local_e8, 0x3fffff, 4);
         *(uint64_u *)local_48 = 0;
         *(uint16_u *)&local_48[8] = 1;
-        sub_14068ddf0(&local_f8, 255, 4);
+        ((void (*)(FD_ANYARGS))sub_14068ddf0)(&local_f8, 255, 4);
         local_f8 = 27;
         v4 = (struct s_142f345b0_32 *)sub_144e929d0(a2->f0x40_32);
         v5 = *(v256_u *)local_138;

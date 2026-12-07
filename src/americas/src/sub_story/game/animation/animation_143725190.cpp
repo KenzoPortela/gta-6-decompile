@@ -23,7 +23,7 @@ int8_t class_1464f3530::vf4(struct s_14004dc20_0 *a2)
         if (v2 != NULL) {
             v1 = (struct s_143725190_32 *)VCALL(v2, 0)(v2, 4);
             if ((uint8_t)(uint64_t)v1 != 0) {
-                v1 = (struct s_143725190_32 *)sub_142de86a0(v2->f0xe8_64, v2->f0xf0_16);
+                v1 = (struct s_143725190_32 *)sub_142de86a0(((void *)(v2->f0xe8_64)), v2->f0xf0_16);
                 return (uint8_t)(uint64_t)v1 & 1;
             }
         }

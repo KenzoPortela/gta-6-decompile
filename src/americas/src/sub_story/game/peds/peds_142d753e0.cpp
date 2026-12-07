@@ -16,16 +16,16 @@ int8_t class_14653f5f0::vf13(void *a2)
     if (v1 == 0) {
         return 0;
     }
-    v2 = (void *)this + 48;
+    v2 = ((struct s_1401013c0_1 *)(((char *)((void *)this)) + 48));
     v3 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 6);
     do {
         if ((uint8_t)sub_145311e80(v2) == 0) goto continue_b4;
-        v4 = sub_144f200a0(v2->f0x28_32);
+        v4 = ((uint64_t)(sub_144f200a0(v2->f0x28_32)));
         if (v4 == (uint64_t)a2) {
             return 1;
         }
     continue_b4:
-        v2 = (void *)v2 + 96;
+        v2 = ((struct s_1401013c0_1 *)(((char *)((void *)v2)) + 96));
         v3 = v3 - 96;
     } while (v3 != 0);
     return 0;

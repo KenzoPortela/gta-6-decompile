@@ -17,7 +17,7 @@ void sub_142f7c310(struct s_142f7c310_0 *a1)
     ((struct class_146187b70 *)((struct class_146187b70 *)((uint64_t)a1 + 32)))->dtor_7();
     v1 = (struct s_1450cb0e0_0 *)a1->f0x18_64;
     if (v1 != NULL) {
-        sub_1450cb0e0(v1, (void *)a1 + 24);
+        sub_1450cb0e0(v1, ((char *)((void *)a1)) + 24);
     }
     a1->f0x18_64 = 0;
     v2 = (struct s_1450cb0e0_0 *)a1->f0x0_64;

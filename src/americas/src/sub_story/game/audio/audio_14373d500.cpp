@@ -26,14 +26,14 @@ int32_t class_1463584e0::vf4(struct s_14004dc20_0 *a2)
     }
     v2 = (struct s_14373d500_33 *)sub_144da10f0(v1->f0x9c_32);
     if (v2 != NULL) {
-        v3 = (struct s_14373d500_34 *)sub_144f3ea40(v2->f0x650_64, 207);
+        v3 = (struct s_14373d500_34 *)sub_144f3ea40(((struct class_146628a10 *)(v2->f0x650_64)), 207);
         v4 = (rsi & 0xffffffffffffff00) | 1;
         if (v3 == NULL) {
             return v4;
         }
         v5 = sub_144f1ffd0(v3->f0x2cc_32, v3->f0x480_8);
         if ((uint32_t)v5 != 20) {
-            if ((*(uint8_t *)(sub_144f1ffe0(v1, (uint32_t)v5) + 251) & 0x10) != 0) {
+            if ((*(uint8_t *)(((char *)(sub_144f1ffe0(v1, (uint32_t)v5))) + 251) & 0x10) != 0) {
                 return v4;
             }
         }

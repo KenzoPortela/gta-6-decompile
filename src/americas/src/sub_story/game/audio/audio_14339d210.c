@@ -27,7 +27,7 @@ void sub_14339d210(struct s_14339d210_0 *a1)
     if ((*(uint32_u *)(*(uint64_u *)(g_14ab75fb0 + ((uint32_t)v1 << 4)) + ((uint64_t)(v3 >> 5) << 2)) >> (v3 & 0x1f)) & 1) {
         local_38 = *(uint128_t *)((void *)a1 + 112);
         sub_144dc3790(&local_38, local_28);
-        sub_144e75ec0(local_28, 0,   &v4);
+        ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_28, 0,   &v4);
         if (!(as_f32((uint32_t)v4) > 2500.0f)) {
             v5 = (struct s_140b6c9d0_0 *)sub_14108d5b0(0x7d00dc1, 0);
             if (v5 != NULL) {

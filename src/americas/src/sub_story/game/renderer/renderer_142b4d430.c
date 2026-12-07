@@ -20,7 +20,7 @@ int32_t sub_142b4d430(struct s_142b4d430_0 *a1, struct s_142b4d430_1 *a2)
         *(uint32_u *)local_c8 = 0x3f800000;
         *(uint32_u *)&local_c8[20] = 0x3f800000;
         *(uint32_u *)&local_c8[40] = 0x3f800000;
-        if ((uint8_t)sub_145a0cdd0(a1->f0x9c_32, local_c8, 28)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_145a0cdd0)(a1->f0x9c_32, local_c8, 28)   != 0) {
             v1 = *(uint128_t *)local_c8;
             v2 = *(uint128_t *)&local_c8[16];
             v3 = *(uint128_t *)&local_c8[32];

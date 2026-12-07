@@ -153,7 +153,7 @@ int32_t sub_142bd09b0(void *a1)
             if (v34 == NULL) goto continue_b11;
             do {
                 v35 = (struct s_142bd09b0_33 *)v34->f0x68_64;
-                sub_144d9c130(v34, 112);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v34, 112);
                 v34 = v35;
             } while (v34 != NULL);
             v33 = *(uint32_u *)&local_78[8];

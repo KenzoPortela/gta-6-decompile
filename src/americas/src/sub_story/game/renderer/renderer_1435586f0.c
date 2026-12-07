@@ -45,7 +45,7 @@ int8_t sub_1435586f0(struct s_1435586f0_0 *a1, void *a2)
         v5 = v7;
     }
     *(uint64_u *)v4 = v5->f0x20_64;
-    sub_144d9c130(v5, 40,   &v5);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 40,   &v5);
     v1->f0x10_32 = v1->f0x10_32 - 1;
     return 1;
 }

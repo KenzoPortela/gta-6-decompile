@@ -13,7 +13,7 @@ int8_t sub_142d06d00(uint32_t a1)
     if (v1 != 0) {
         v2 = sub_1450e52e0(v1 + 16, 16);
         if ((uint32_t)v2 != 0) {
-            v3 = sub_144dc06c0((uint32_t)v2, 16);
+            v3 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v2, 16);
             return (uint32_t)v3 < *(uint32_u *)&g_147c2ee34;
         }
     }

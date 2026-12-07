@@ -49,9 +49,9 @@ int8_t class_1464fae50::vf4(struct s_14004dc20_0 *a2)
         *(uint32_u *)&local_78[32] = 0x3f800000;
         *(uint128_t *)&local_78[48] = 0;
         *(v256_u *)local_78 = v5;
-        local_a8 = *(uint128_t *)((void *)v1 + 112);
+        local_a8 = *(uint128_t *)(((char *)((void *)v1)) + 112);
         sub_144dc3790(&local_a8, local_98);
-        sub_144e8f840(&local_88, local_98, 7, local_78);
+        sub_144e8f840(&local_88, local_98, 7, ((struct s_142371a90_2 *)(local_78)));
         v6 = local_88;
         v7 = *(uint128_t *)local_b8;
         v8 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);

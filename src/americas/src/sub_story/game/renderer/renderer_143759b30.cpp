@@ -6,5 +6,5 @@
 
 int8_t class_1465018d0::vf5(void *a2, uint32_t a3)
 {
-    return sub_141504830(a2, a3, (void *)this + 16);
+    return sub_141504830(a2, a3, ((char *)((void *)this)) + 16);
 }

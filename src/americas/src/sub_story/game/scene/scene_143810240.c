@@ -12,7 +12,7 @@ __regs_t sub_143810240(uint32_t a1, uint32_t a2)
     struct s_144553600_0 *rax;
 
     if (a2 == 0) {
-        rax = (struct s_144553600_0 *)sub_14018f470(sub_14506c3d0(a1),   &xmm0);
+        rax = (struct s_144553600_0 *)((uint64_t (*)(FD_ANYARGS))sub_14018f470)(sub_14506c3d0(a1),   &xmm0);
         if (rax != NULL) {
             return __tailcall(sub_144553600(rax));
         }

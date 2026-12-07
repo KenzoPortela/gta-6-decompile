@@ -11,7 +11,7 @@
 void class_146306870::vf11(void *a2, struct s_1429800f0_2 *a3)
 {
     if (this->f0x48_32 == 0) {
-        sub_142980120(this, a3, *(uint64_u *)a2);
+        sub_142980120(this, a3, ((struct s_140a6eb60_34 *)(*(uint64_u *)a2)));
         a3->f0x8b_8 = a3->f0x8b_8 | 0x20;
     }
     return;
@@ -37,7 +37,7 @@ void sub_142980120(struct class_146306870 *a1, struct s_142980120_1 *a2, struct 
         return;
     }
     v2 = a2->f0x8c_32;
-    v3 = sub_144adab50(a1->f0x18_64, a1->f0x20_16, v2);
+    v3 = sub_144adab50(((void *)(a1->f0x18_64)), a1->f0x20_16, v2);
     v4 = a2->f0x3c_32;
     v5 = v_shuffle32x4(v4, v4, 0, 0, 0, 0);
     v6 = (uint32_t)v3 < v1 ? (uint32_t)v3 : (uint32_t)((uint64_t)v1 - 1);
@@ -75,7 +75,7 @@ void sub_142980120(struct class_146306870 *a1, struct s_142980120_1 *a2, struct 
         v37 = v_fmul32x4(v32, v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v36, v36), v35), u128(0x3f0000003f000000, 0x3f0000003f000000)), v36, v36));
         v5 = v_shuffle32x4(v37, v37, 3, 3, 7, 7);
     } else {
-        v37 = *(uint128_t *)((void *)a2 + 48);
+        v37 = *(uint128_t *)(((char *)((void *)a2)) + 48);
     }
     v38 = v_fadd32x4(v37, v37);
     v39 = v_shuffle32x4(v37, v37, 1, 2, 4, 7);
@@ -118,8 +118,8 @@ void sub_142980120(struct class_146306870 *a1, struct s_142980120_1 *a2, struct 
         v67 = (uint16_t)v69;
         v68 = v69 & 0xffff0000;
     }
-    v70 = *(uint128_t *)((void *)a2 + 16);
-    v71 = *(uint64_u *)(v66 + (v6 << 3));
+    v70 = *(uint128_t *)(((char *)((void *)a2)) + 16);
+    v71 = *(uint64_u *)(((char *)(v66)) + (v6 << 3));
     v72 = a2->f0x58_64;
     if ((a2->f0x8b_8 & 0x20) != 0) {
         v73 = a1->f0x50_f32;
@@ -143,7 +143,7 @@ void sub_142980120(struct class_146306870 *a1, struct s_142980120_1 *a2, struct 
     *(uint128_t *)&local_138[48] = v_shuffle32x4(v47, v_shuffle32x4(v44, v45, 0, 5, 2, 3), 4, 5, 2, 3);
     *(uint128_t *)&local_138[64] = v70;
     v83 = *(uint64_u *)&g_14a92da40;
-    v84 = *(ptr_u *)&g_146b16378;
+    v84 = ((struct s_140127200_32 *)(*(ptr_u *)&g_146b16378));
     v85 = (v41 >> 1) & 1;
     __unknown("unlifted vcvtph2ps",   v72,   &v86);
     *(uint32_u *)&local_138[80] = v86;

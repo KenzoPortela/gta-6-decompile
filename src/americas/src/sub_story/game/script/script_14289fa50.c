@@ -41,7 +41,7 @@ int8_t sub_14289fa50(struct s_14289fa50_0 *a1)
         }
         break;
     case 1:
-        v2 = (uint32_t)sub_14289a2b0(168);
+        v2 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_14289a2b0)(168);
         if (v2 == 2) {
             a1->f0x10_64 = 0x200000009;
         } else if (v2 == 0) {
@@ -74,7 +74,7 @@ int8_t sub_14289fa50(struct s_14289fa50_0 *a1)
         }
         break;
     case 5:
-        v4 = (uint32_t)sub_14289a370(168);
+        v4 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_14289a370)(168);
         if (v4 == 2) {
             a1->f0x10_64 = 0x200000009;
         } else if (v4 == 0) {
@@ -96,12 +96,12 @@ int8_t sub_14289fa50(struct s_14289fa50_0 *a1)
             a1->f0x10_64 = 0x200000009;
         } else if (v6 == 0) {
             *(uint32_u *)&g_1478b4ac4 = (uint32_t)sub_14289a450(4);
-            sub_14289fc20(4);
+            ((void (*)(FD_ANYARGS))sub_14289fc20)(4);
             a1->f0x10_32 = 8;
         }
         break;
     case 8:
-        sub_14289fc60(g_1467513a8,   &v7);
+        ((__regs_t (*)(FD_ANYARGS))sub_14289fc60)(g_1467513a8,   &v7);
         if ((uint32_t)v7 == 2) {
             a1->f0x10_64 = 0x200000009;
         } else if ((uint32_t)v7 == 0) {
@@ -135,7 +135,7 @@ void sub_14289fc20(void)
         *(uint32_u *)&g_1478b2cbc = 0;
         *(uint32_u *)&g_1478b2cc0 = 0;
         sub_142894210(8);
-        sub_142893d00(8);
+        ((void (*)(FD_ANYARGS))sub_142893d00)(8);
         *(uint32_u *)&g_1478b2c88 = 1;
     }
     return;
@@ -158,49 +158,49 @@ __regs_t sub_14289fc60(void)
     L_b20:
         return __regs(  v1,   xmm0);
     case 1:
-        v3 = sub_14289fd50(g_1467513d4,   &xmm0);
+        v3 = ((int32_t (*)(FD_ANYARGS))sub_14289fd50)(g_1467513d4,   &xmm0);
         *(uint32_u *)&g_1478b2c88 = v3;
         return __regs(  1,   xmm0);
     case 2:
-        v3 = sub_14289fd90(212,   &xmm0);
+        v3 = ((uint64_t (*)(FD_ANYARGS))sub_14289fd90)(212,   &xmm0);
         *(uint32_u *)&g_1478b2c88 = v3;
         return __regs(  1,   xmm0);
     case 3:
-        v3 = sub_14289fdc0(212,   &xmm0);
+        v3 = ((int32_t (*)(FD_ANYARGS))sub_14289fdc0)(212,   &xmm0);
         *(uint32_u *)&g_1478b2c88 = v3;
         return __regs(  1,   xmm0);
     case 4:
-        v3 = sub_14289fe20(212);
+        v3 = ((int32_t (*)(FD_ANYARGS))sub_14289fe20)(212);
         *(uint32_u *)&g_1478b2c88 = v3;
         return __regs(  1,   xmm0);
     case 5:
-        v3 = sub_14289fe80(212,   &xmm0);
+        v3 = ((int32_t (*)(FD_ANYARGS))sub_14289fe80)(212,   &xmm0);
         *(uint32_u *)&g_1478b2c88 = v3;
         return __regs(  1,   xmm0);
     case 6:
-        v3 = sub_14289fec0(212,   &xmm0);
+        v3 = ((int32_t (*)(FD_ANYARGS))sub_14289fec0)(212,   &xmm0);
         *(uint32_u *)&g_1478b2c88 = v3;
         return __regs(  1,   xmm0);
     case 7:
-        sub_14289ff00(212);
+        ((void (*)(FD_ANYARGS))sub_14289ff00)(212);
         v3 = 8;
         xmm0 = __clobbered_xmm0;
         *(uint32_u *)&g_1478b2c88 = v3;
         return __regs(  1,   xmm0);
     case 8:
-        v3 = sub_14289ff30(212,   &xmm0);
+        v3 = ((int32_t (*)(FD_ANYARGS))sub_14289ff30)(212,   &xmm0);
         *(uint32_u *)&g_1478b2c88 = v3;
         return __regs(  1,   xmm0);
     case 9:
-        v3 = sub_1428a0040(212);
+        v3 = ((uint64_t (*)(FD_ANYARGS))sub_1428a0040)(212);
         *(uint32_u *)&g_1478b2c88 = v3;
         return __regs(  1,   xmm0);
     case 10:
-        v3 = sub_1428a0090(212,   &xmm0);
+        v3 = ((uint64_t (*)(FD_ANYARGS))sub_1428a0090)(212,   &xmm0);
         *(uint32_u *)&g_1478b2c88 = v3;
         return __regs(  1,   xmm0);
     case 11:
-        v3 = sub_1428a00b0(212,   &xmm0);
+        v3 = ((uint64_t (*)(FD_ANYARGS))sub_1428a00b0)(212,   &xmm0);
         *(uint32_u *)&g_1478b2c88 = v3;
         return __regs(  1,   xmm0);
     case 12:
@@ -246,7 +246,7 @@ int32_t sub_14289fd50(void)
     uint64_t v1;
     uint32_t v2;
 
-    sub_142893d60(  &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_142893d60)(  &v1);
     if ((uint32_t)v1 == 0) {
         v2 = 2;
     } else if ((uint32_t)v1 != 2) {
@@ -358,7 +358,7 @@ int32_t sub_14289ff30(void)
         v4 = v1 == v3;
         v5 = v4 ? v1 : v3;
         if (v1 == v5) {
-            sub_144e9b640(&g_1478b2c58, 0);
+            ((void (*)(FD_ANYARGS))sub_144e9b640)(&g_1478b2c58, 0);
             v6 = *(uint32_u *)&g_1478b2c74;
             *(uint32_u *)&g_1478b2c74 = v6 + 1;
             if (v6 == 0) {

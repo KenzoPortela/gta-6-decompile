@@ -22,9 +22,9 @@ uint64_t class_146519000::vf94()
     uint8_t v30;
 
     v1 = this->f0x140_32;
-    v2 = (void *)this + 328;
+    v2 = ((char *)((void *)this)) + 328;
     if (v1 != 0x1ffff) {
-        v3 = *(ptr_u *)&g_14ab7f648;
+        v3 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14ab7f648));
         v4 = v1 & 0x1ffff;
         v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
         if ((v1 ^ v5) > 0x1ffff) {
@@ -40,11 +40,11 @@ uint64_t class_146519000::vf94()
     } else {
         v6 = NULL;
     }
-    sub_1433b88e0(v6, v2);
+    sub_1433b88e0(v6, ((struct s_140001830_35 *)(v2)));
     v8 = this->f0x178_32;
-    v9 = (void *)this + 384;
+    v9 = ((char *)((void *)this)) + 384;
     if (v8 != 0x1ffff) {
-        v10 = *(ptr_u *)&g_14ab7f648;
+        v10 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14ab7f648));
         v11 = v8 & 0x1ffff;
         v12 = *(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2));
         if ((v8 ^ v12) > 0x1ffff) {
@@ -60,11 +60,11 @@ uint64_t class_146519000::vf94()
     } else {
         v13 = NULL;
     }
-    sub_1433b88e0(v13, v9);
+    sub_1433b88e0(v13, ((struct s_140001830_35 *)(v9)));
     v15 = this->f0x198_32;
-    v16 = (void *)this + 416;
+    v16 = ((char *)((void *)this)) + 416;
     if (v15 != 0x1ffff) {
-        v17 = *(ptr_u *)&g_14ab7f648;
+        v17 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14ab7f648));
         v18 = v15 & 0x1ffff;
         v19 = *(uint32_u *)(v17->f0x28_64 + ((uint64_t)v18 << 2));
         if ((v15 ^ v19) > 0x1ffff) {
@@ -80,11 +80,11 @@ uint64_t class_146519000::vf94()
     } else {
         v20 = NULL;
     }
-    sub_1433b88e0(v20, v16);
+    sub_1433b88e0(v20, ((struct s_140001830_35 *)(v16)));
     v22 = this->f0x1e8_32;
-    v23 = (void *)this + 496;
+    v23 = ((char *)((void *)this)) + 496;
     if (v22 != 0x1ffff) {
-        v24 = *(ptr_u *)&g_14ab7f648;
+        v24 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14ab7f648));
         v25 = v22 & 0x1ffff;
         v26 = *(uint32_u *)(v24->f0x28_64 + ((uint64_t)v25 << 2));
         if ((v22 ^ v26) > 0x1ffff) {
@@ -100,7 +100,7 @@ uint64_t class_146519000::vf94()
     } else {
         v27 = NULL;
     }
-    v29 = sub_1433b88e0(v27, v23);
+    v29 = sub_1433b88e0(v27, ((struct s_140001830_35 *)(v23)));
     if ((this->f0xc0_8 & 0x10) != 0) {
         v30 = (this->f0xca_8 >> 1) & 1;
         v29 = (v29 & 0xffffffffffffff00) | v30;

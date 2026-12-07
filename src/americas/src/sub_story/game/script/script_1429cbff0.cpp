@@ -14,12 +14,12 @@ void sub_1429cbff0(struct class_146308360 *a1)
 
 void sub_1429cc000(void)
 {
-    sub_143ddf020(&g_147bc4e58); return;
+    sub_143ddf020(((struct s_14082fee0_0 *)(&g_147bc4e58))); return;
 }
 
 struct class_146308360 *class_146308360::ctor_2()
 {
-    this->vt = (void *)&g_146308360;
+    this->vt = ((struct class_146308360_vtbl *)((void *)&g_146308360));
     this->f0x8_64 = 0;
     return this;
 }

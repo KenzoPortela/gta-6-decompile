@@ -22,7 +22,7 @@ int32_t class_1464e22b0::vf74(void *a2)
     if (v2 == 0x1ffff) {
         return 33;
     }
-    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+    v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
     if (v3 == NULL) {
         return 33;
     }
@@ -38,11 +38,11 @@ int32_t class_1464e22b0::vf74(void *a2)
     if (v6 == NULL) {
         v7 = 33;
     } else {
-        v8 = v6 + (uint32_t)v2 * v3->f0x8_32;
-        if (*(uint8_t *)(v8 + 48) == 2) {
+        v8 = ((char *)(v6)) + (uint32_t)v2 * v3->f0x8_32;
+        if (*(uint8_t *)(((char *)(v8)) + 48) == 2) {
             local_48 = *(uint128_t *)(*(uint64_u *)a2 + 112);
             sub_144dc3790(&local_48, &local_28);
-            local_58 = *(uint128_t *)(v8 + 112);
+            local_58 = *(uint128_t *)(((char *)(v8)) + 112);
             sub_144dc3790(&local_58, &local_38);
             v9 = v_fsub32x4(local_28, local_38);
             v10 = v_shuffle32x4(v_fmul32x4(v9, v9), 0, 0, 1, 2, 7);

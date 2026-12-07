@@ -10,7 +10,7 @@ struct class_14650a460 *class_14650a460::deleting_dtor(uint32_t a2)
     uint64_t v2, v3, v6, v7;
     void *v5;
 
-    this->vt = (void *)&g_14650a460;
+    this->vt = ((struct class_14650a460_vtbl *)((void *)&g_14650a460));
     v1 = this->f0xa8_16;
     if (v1 != 0) {
         v2 = 8;
@@ -39,7 +39,7 @@ struct class_14650a460 *class_14650a460::deleting_dtor(uint32_t a2)
         }
     }
     if (a2 != 0) {
-        sub_144d9c130(this, 176);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 176);
     }
     return this;
 }

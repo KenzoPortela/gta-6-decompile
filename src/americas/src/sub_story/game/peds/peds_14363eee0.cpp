@@ -36,7 +36,7 @@ void class_14647e7d0::vf1(struct s_14002dec0_36 *a2)
             v6 = (uint64_t)v4 << 3;
             v7 = 0;
             do {
-                v8 = *(ptr_u *)(v5 + v7);
+                v8 = ((struct s_141ae9bb0_34 *)(*(ptr_u *)(((char *)(v5)) + v7)));
                 if (v8 != NULL) {
                     if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0x5c496c1e)   == 0) goto continue_b7;
                     v9 = (struct s_140f7b380_0 *)v8->f0x28_64;
@@ -67,7 +67,7 @@ void class_14647e7d0::vf1(struct s_14002dec0_36 *a2)
             v14 = (uint64_t)v12 << 3;
             v15 = 0;
             do {
-                v8 = *(ptr_u *)(v13 + v15);
+                v8 = ((struct s_141ae9bb0_34 *)(*(ptr_u *)(((char *)(v13)) + v15)));
                 if (v8 != NULL) {
                     if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0x5c496c1e)   == 0) goto continue_b16;
                     v9 = (struct s_140f7b380_0 *)v8->f0x28_64;

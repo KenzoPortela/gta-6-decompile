@@ -29,11 +29,11 @@ int8_t sub_1435e7bc0(struct s_1435e7bc0_0 *a1)
         v4 = (void *)v2 + 48;
         if (v2->f0x9c_32 == 0) {
             v5 = (void *)v2 + 176;
-            sub_140004b40(v5, 128, 128);
+            ((void * (*)(FD_ANYARGS))sub_140004b40)(v5, 128, 128);
             sub_14513b900(v4);
             sub_144d9dab0(v5);
         } else {
-            sub_1418104b0(v4, 128, 128);
+            ((void (*)(FD_ANYARGS))sub_1418104b0)(v4, 128, 128);
         }
         sub_141643b10(v2);
         v2->f0x24_32 = 3;

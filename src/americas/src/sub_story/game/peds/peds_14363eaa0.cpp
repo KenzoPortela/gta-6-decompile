@@ -38,10 +38,10 @@ uint64_t class_14647e910::vf1(struct s_14004dc20_0 *a2)
         if (v4 == NULL) {
             return (uint64_t)v4;
         }
-        v5 = sub_144e92640(v4 + 288, 14);
+        v5 = sub_144e92640(((struct s_1404e0980_0 *)(((char *)(v4)) + 288)), 14);
         if ((uint32_t)v5 == -1) {
             return v5;
         }
     }
-    return sub_140f204e0(v1);
+    return sub_140f204e0(((struct s_1403e5eb0_0 *)(v1)));
 }

@@ -15,7 +15,7 @@ int32_t class_14650e340::vf5(struct s_140086830_43 *a2)
     struct s_14378f990_33 *v3;
     uint128_t v4;
 
-    v1 = (struct s_14378f990_32 *)sub_140a21e10(*(uint64_u *)a2->f0x0_64, a2->f0x8_8);
+    v1 = (struct s_14378f990_32 *)sub_140a21e10(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8);
     v2 = (rbx & 0xffffffffffffff00) | 2;
     if (v1 != NULL) {
         v3 = (struct s_14378f990_33 *)sub_144dd1230(v1->f0x9c_32);

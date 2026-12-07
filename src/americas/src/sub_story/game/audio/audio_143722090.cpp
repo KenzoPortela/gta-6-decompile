@@ -54,13 +54,13 @@ int32_t class_1464f4430::vf4(struct s_14004dc20_0 *a2)
     if (v5 == NULL) {
         return 0;
     }
-    v4 = (struct s_143722090_34 *)sub_142dfd340(v5->f0x120_64, v5->f0x128_16, v1, this->f0x18_8, this->f0x19_8, 0, this->f0x1a_8, this->f0x1b_8, 0);
+    v4 = (struct s_143722090_34 *)sub_142dfd340(((void *)(v5->f0x120_64)), v5->f0x128_16, v1, this->f0x18_8, this->f0x19_8, 0, this->f0x1a_8, this->f0x1b_8, 0);
     if (v4 == NULL) {
         return 0;
     }
     rbp = 0;
 L_b6:
-    local_38 = *(uint128_t *)((void *)v1 + 112);
+    local_38 = *(uint128_t *)(((char *)((void *)v1)) + 112);
     sub_144dc3790(&local_38, &local_48);
     VCALL(v4, 15)(v4, &local_68);
     v6 = this->f0x15_8;
@@ -84,7 +84,7 @@ L_b6:
         v7 = (uint64_t)local_58;
         v8 = v2;
     }
-    sub_142e04bc0(v4, v7, v8);
+    sub_142e04bc0(v4, ((void *)(v7)), v8);
     local_68 = *(uint128_t *)v7;
     v9 = sub_142e04c10(v4, v2);
     v10 = local_68;

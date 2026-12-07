@@ -93,7 +93,7 @@ L_b10:
         if (v6 == NULL) goto L_b21;
     }
     sub_1421b9400(v6);
-    sub_144d9c130(v6, 56);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 56);
 L_b21:
     v22 = *(ptr_u *)&g_1492def88;
     *(uint64_u *)&g_14a02e2d0 = 0;
@@ -126,7 +126,7 @@ L_b21:
     if (v26 != 0) {
         sub_144d9c130(v26);
     }
-    sub_144d9c130(v22, 224);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v22, 224);
     *(uint64_u *)&g_1492def88 = 0;
     return;
 }

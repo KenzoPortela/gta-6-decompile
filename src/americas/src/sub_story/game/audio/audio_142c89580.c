@@ -30,7 +30,7 @@ int32_t sub_142c89580(struct s_142c89580_0 *a1, void *a2, void *a3, void *a4, ui
     *(uint32_u *)a3 = 0xffffffff;
     *(uint128_t *)a4 = 0;
     *(uint32_u *)v1 = 0x3f000000;
-    sub_142c42290(a1, 0,   &v2);
+    ((void (*)(FD_ANYARGS))sub_142c42290)(a1, 0,   &v2);
     v3 = a1->f0x828_32;
     v4 = !(as_f32((uint32_t)v2) >= 0.0f) | (v3 < 1);
     v5 = (__clobbered_rdx & 0xffffffffffffff00) | v4;

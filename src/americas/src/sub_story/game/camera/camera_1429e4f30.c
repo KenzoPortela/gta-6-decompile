@@ -128,7 +128,7 @@ void sub_1429e4f30(struct s_1429e4f30_0 *a1)
                             }
                             v42 = v41 + v33->f0x8_32 * (uint32_t)v34;
                             if (v33->f0x18_64 != 0) {
-                                sub_14004c030(v33, v42, 1);
+                                ((uint64_t (*)(FD_ANYARGS))sub_14004c030)(v33, v42, 1);
                             }
                             sub_1450cb0c0(v42, v9, v11->f0x8_16);
                             v43 = *(ptr_u *)&g_14abbf370;

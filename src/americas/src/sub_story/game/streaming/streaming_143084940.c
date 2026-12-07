@@ -136,7 +136,7 @@ int32_t sub_143084a70(struct s_143084a70_0 *a1, struct s_143084a70_1 *a2, uint32
                     if (a1->f0x608_32 != 2) {
                         sub_1453c8340(local_50, "LABEL_TYPE_INSPECTTEXT_HEADER_%d", rbp, v10);
                         v12 = *(uint64_u *)local_50;
-                        sub_144fc2180(0, *(int8_t *)&local_50[15] < 0 ? (uint64_t)local_50 : (v12 == 0 ? (uint64_t)&g_14678d1bb : v12),   &v13);
+                        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, *(int8_t *)&local_50[15] < 0 ? (uint64_t)local_50 : (v12 == 0 ? (uint64_t)&g_14678d1bb : v12),   &v13);
                         local_60 = v13;
                         sub_1403c9020(local_50);
                         v14 = (uint64_t)local_50;
@@ -145,7 +145,7 @@ int32_t sub_143084a70(struct s_143084a70_0 *a1, struct s_143084a70_1 *a2, uint32
                     } else {
                         sub_1453c8340(local_50, "LABEL_TYPE_INSPECTTEXT_HEADER_BACK_%d", rbp, v10);
                         v17 = *(uint64_u *)local_50;
-                        sub_144fc2180(0, *(int8_t *)&local_50[15] < 0 ? (uint64_t)local_50 : (v17 == 0 ? (uint64_t)&g_14678d1bb : v17),   &v18);
+                        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, *(int8_t *)&local_50[15] < 0 ? (uint64_t)local_50 : (v17 == 0 ? (uint64_t)&g_14678d1bb : v17),   &v18);
                         local_60 = v18;
                         sub_1403c9020(local_50);
                         v14 = (uint64_t)local_50;
@@ -154,7 +154,7 @@ int32_t sub_143084a70(struct s_143084a70_0 *a1, struct s_143084a70_1 *a2, uint32
                     }
                     sub_1453c8340(v14, v15, rbp);
                     v19 = *(uint64_u *)v14;
-                    sub_144fc2180(0, *(int8_t *)(v14 + 15) < 0 ? v14 : (v19 == 0 ? v16 : v19),   &v20);
+                    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, *(int8_t *)(v14 + 15) < 0 ? v14 : (v19 == 0 ? v16 : v19),   &v20);
                     local_5c = v20;
                     sub_1403c9020(v14);
                     v21 = v7->f0x18_16;

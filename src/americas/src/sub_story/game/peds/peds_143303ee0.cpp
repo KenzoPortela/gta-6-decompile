@@ -18,7 +18,7 @@ uint64_t class_1463f5330::vf3(uint32_t a2)
         v4 = ((uint64_t)v1 << 2) - 4;
         v5 = 0;
         for (;;) {
-            v2 = sub_143303f40(a2, *(uint32_u *)(v3 + v5));
+            v2 = sub_143303f40(a2, *(uint32_u *)(((char *)(v3)) + v5));
             if ((uint8_t)v2 != 0) {
                 return v2;
             }

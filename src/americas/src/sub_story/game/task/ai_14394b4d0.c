@@ -157,7 +157,7 @@ break_b20:
         return;
     }
     if ((uint8_t)(v11->f0xfa_8 - 9) < 3) {
-        sub_145a67e10(v12,   &v32);
+        ((void (*)(FD_ANYARGS))sub_145a67e10)(v12,   &v32);
         local_164 = v32;
         if ((int32_t)((uint32_t)v32 & 0x7fffffff) >= 2139095040) {
             local_164 = 0xccbebc20;

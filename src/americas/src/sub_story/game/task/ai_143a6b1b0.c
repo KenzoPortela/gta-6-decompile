@@ -44,7 +44,7 @@ void sub_143a6b1b0(void)
                     sub_144d9c130(v9);
                 }
             continue_b6:
-                sub_144d9c130(v7, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 40);
                 v5 = v5 - 1;
                 v7 = v8;
             } while (v7 != NULL);
@@ -126,7 +126,7 @@ void sub_143a6b1b0(void)
                         sub_144d9c130(v27);
                     }
                 continue_b28:
-                    sub_144d9c130(v25, 40);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v25, 40);
                     v25 = v26;
                 } while (v25 != NULL);
                 v24 = *(uint32_u *)&local_f8[8];

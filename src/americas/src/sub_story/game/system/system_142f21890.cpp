@@ -30,23 +30,23 @@ void sub_142f21890(uint32_t a1, uint32_t a2)
         v7 = 16;
         for (;;) {
             if ((uint64_t)v6 == 16) goto continue_b8;
-            *(ptr_u *)((void *)v6 - 16) = (void *)&g_1466731d0;
-            v8 = v1 + v7;
-            v9 = *(ptr_u *)(v8 - 8);
-            v10 = (void *)v6 - 8;
+            *(ptr_u *)(((char *)((void *)v6)) - 16) = (void *)&g_1466731d0;
+            v8 = ((char *)(v1)) + v7;
+            v9 = ((struct s_1400016d0_33 *)(*(ptr_u *)(((char *)(v8)) - 8)));
+            v10 = ((char *)((void *)v6)) - 8;
             *(ptr_u *)v10 = v9;
             if (v9 != NULL) {
                 sub_1450caf90(v9, v10);
             }
-            v11 = *(ptr_u *)v8;
+            v11 = ((struct s_1400016d0_33 *)(*(ptr_u *)v8));
             v6->f0x0_64 = (uint64_t)v11;
             if (v11 != NULL) {
                 sub_1450caf90(v11, v6);
             }
-            v6->f0x8_8 = *(uint8_t *)(v8 + 8);
+            v6->f0x8_8 = *(uint8_t *)(((char *)(v8)) + 8);
         continue_b8:
             if (v7 - v5 != -16) {
-                v6 = (void *)v6 + 32;
+                v6 = ((struct s_140a25a10_32 *)(((char *)((void *)v6)) + 32));
                 v7 = v7 + 32;
             } else {
                 break;
@@ -61,7 +61,7 @@ void sub_142f21890(uint32_t a1, uint32_t a2)
             if (v13 != NULL) {
                 ((struct class_1466731d0 *)(v13))->ctor();
             }
-            v13 = (void *)v13 + 32;
+            v13 = ((struct class_1466731d0 *)(((char *)((void *)v13)) + 32));
             v14 = v14 - 32;
         } while (v14 != 0);
     }
@@ -71,12 +71,12 @@ void sub_142f21890(uint32_t a1, uint32_t a2)
         v17 = (uint32_t)v15 << 5;
         do {
             VCALL(v16, 0)(v16, 0);
-            v16 = v16 + 32;
+            v16 = ((char *)(v16)) + 32;
             v17 = v17 - 32;
         } while (v17 != 0);
     }
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     *(uint16_u *)&g_149e4088a = a1;
     *(uint64_u *)&g_149e40880 = v3;

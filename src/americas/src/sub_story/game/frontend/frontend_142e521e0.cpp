@@ -66,7 +66,7 @@ int8_t sub_142e522f0(void *a1, void *a2, struct class_1462947c0 *a3, void *a4, u
     local_18 = v1;
     local_38 = v2;
     local_48 = v3;
-    return sub_142e521e0(&local_18, &local_28, a3, &local_38, &local_48);
+    return sub_142e521e0(&local_18, &local_28, a3, &local_38, ((uint64_t)(&local_48)));
 }
 
 void sub_142e52350(struct s_142e52350_0 *a1)
@@ -84,15 +84,15 @@ void sub_142e52350(struct s_142e52350_0 *a1)
     uint64_t local_148;
     uint64_t local_48;
 
-    v1 = (struct s_142e52350_32 *)sub_140008bd0(sub_144e24670(a1->f0x9c_32) + 96, 17);
+    v1 = (struct s_142e52350_32 *)sub_140008bd0(((struct s_140008bd0_0 *)(sub_144e24670(a1->f0x9c_32) + 96)), 17);
     if (v1 != NULL) {
-        v2 = *(uint128_t *)((void *)a1 + 80);
-        local_198 = *(uint128_t *)((void *)a1 + 64);
+        v2 = *(uint128_t *)(((char *)((void *)a1)) + 80);
+        local_198 = *(uint128_t *)(((char *)((void *)a1)) + 64);
         local_1a8 = v2;
-        v3 = *(uint128_t *)((void *)a1 + 112);
-        local_1c8 = *(uint128_t *)((void *)v1 + 112);
+        v3 = *(uint128_t *)(((char *)((void *)a1)) + 112);
+        local_1c8 = *(uint128_t *)(((char *)((void *)v1)) + 112);
         local_1b8 = v3;
-        if ((uint8_t)sub_142e522f0(&local_1b8, &local_1c8, &local_148, &local_1a8, &local_198) != 0) {
+        if ((uint8_t)sub_142e522f0(&local_1b8, &local_1c8, ((struct class_1462947c0 *)(&local_148)), &local_1a8, ((uint64_t)(&local_198))) != 0) {
             v4 = (struct s_142e52350_33 *)sub_144eb3750(v1->f0x9c_32);
             if (v4 != NULL) {
                 v5 = (void *)sub_144f3aef0(v4->f0x9c_32);
@@ -103,8 +103,8 @@ void sub_142e52350(struct s_142e52350_0 *a1)
         }
     }
     ((struct class_1462947c0 *)((struct class_1462947c0 *)&local_148))->ctor_2(a1);
-    sub_140dbdf50(local_180);
-    sub_140dbe000(&local_148, local_180);
+    sub_140dbdf50(((struct s_140185da0_0 *)(local_180)));
+    sub_140dbe000(((struct class_14625c0a0 *)(&local_148)), ((struct s_140057960_0 *)(local_180)));
     local_148 = (uint64_t)&g_1467149b0;
     v6 = (struct s_1450cb0e0_0 *)local_48;
     if (v6 != NULL) {

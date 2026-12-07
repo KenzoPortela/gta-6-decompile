@@ -12,7 +12,7 @@ struct class_14636ef20 *class_1466e5580::vf1()
 
     v1 = (struct class_14636ef20 *)sub_144f97130(40);
     if (v1 != NULL) {
-        ((struct class_14636ef20 *)(v1))->ctor(this);
+        ((struct class_14636ef20 *)(v1))->ctor(((struct class_1466e5550 *)(this)));
     }
     return v1;
 }

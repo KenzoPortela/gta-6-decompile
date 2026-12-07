@@ -19,7 +19,7 @@ void sub_142afc410(uint32_t a1)
             v1->f0x8_8 = 0;
             v1->f0xc_32 = 0;
             ((struct class_146258650 *)((struct class_146258650 *)local_c0))->ctor(1, a1, 0);
-            v2 = *(ptr_u *)&g_14ab7f658;
+            v2 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
             v2->vt->vf1(v2, local_c0, 0, 0);
             ((struct class_146209880 *)((struct class_146209880 *)local_c0))->dtor();
         }

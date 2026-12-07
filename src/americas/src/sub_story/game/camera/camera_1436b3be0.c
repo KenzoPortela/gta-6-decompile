@@ -95,7 +95,7 @@ int32_t sub_1436b3be0(struct class_146488ca0 *a1, struct s_1436b3be0_1 *a2, void
     if ((uint8_t)sub_140d8aa30(v10, 0) != 0) {
         return 418;
     }
-    v11 = (struct s_1436b3be0_34 *)sub_1436b1f10(v9, 0);
+    v11 = (struct s_1436b3be0_34 *)((uint64_t (*)(FD_ANYARGS))sub_1436b1f10)(v9, 0);
     if (v11 == NULL) {
         return 331;
     }
@@ -151,7 +151,7 @@ L_b14:
             if (v21 == NULL) {
                 return 344;
             }
-            if (sub_140d90cb0(v21, 0)   != (uint64_t)v10) {
+            if (((uint64_t (*)(FD_ANYARGS))sub_140d90cb0)(v21, 0)   != (uint64_t)v10) {
                 return 344;
             }
             v22 = sub_140a09cc0(v10->f0x138_64, v10->f0x140_16);

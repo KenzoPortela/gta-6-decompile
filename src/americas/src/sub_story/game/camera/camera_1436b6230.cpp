@@ -33,6 +33,6 @@ int8_t class_1464adfe0::vf55(struct s_1436b6230_1 *a2)
 L_b8:
     v5 = (struct s_1436b6230_33 *)a2->f0x10_64;
     sub_14501bda0(v5->f0x308_64, v5->f0x2a45_8, &local_28, this->f0x2e8_16, this->f0x2ea_8);
-    v6 = sub_1407ccb90(local_28);
+    v6 = sub_1407ccb90(((struct s_140250010_38 *)(local_28)));
     return (uint8_t)v6 ^ 1;
 }

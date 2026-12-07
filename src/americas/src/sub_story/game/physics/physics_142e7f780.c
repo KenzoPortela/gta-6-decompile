@@ -59,8 +59,8 @@ float class_146393aa0__vf4(uint64_t a1, struct s_142e7f780_1 *a2)
         return as_f32((uint32_t)0);
     }
     sub_140b7a090(local_260, v1, v4->f0x10_64);
-    sub_140b7a100(local_260,   &v10);
-    sub_140b7a160(local_260,   &v11);
+    ((void (*)(FD_ANYARGS))sub_140b7a100)(local_260,   &v10);
+    ((void (*)(FD_ANYARGS))sub_140b7a160)(local_260,   &v11);
     v12 = (struct s_142e7f780_32 *)a2->f0x8_64;
     v13 = sub_140bff390(v12->f0x54_32, v12->f0x78_64);
     local_298 = *(uint128_t *)(v4->f0x10_64 + 112);

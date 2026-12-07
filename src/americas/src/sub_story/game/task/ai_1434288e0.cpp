@@ -15,13 +15,13 @@ void class_1465f6400::sub_1434288e0()
     if ((uint8_t)this->sub_1410eba20() != 0) {
         return;
     }
-    if ((uint8_t)this->sub_1410eb9d0(&g_146402a80, 1) != 0) {
+    if ((uint8_t)this->sub_1410eb9d0(((void *)(&g_146402a80)), 1) != 0) {
         return;
     }
     if (!(this->f0x10_f32 > 0.5f)) {
         this->sub_1410ebc30(); return;
     }
-    v1 = *(ptr_u *)&g_14abb6918;
+    v1 = ((struct s_140004ce0_1 *)(*(ptr_u *)&g_14abb6918));
     *(v256_u *)local_38 = v256(0, 0, 0, 0);
     *(v256_u *)&local_38[16] = v256(0, 0, 0, 0);
     *(uint32_u *)local_38 = 5;

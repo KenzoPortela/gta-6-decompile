@@ -9,7 +9,7 @@ struct class_1462fb960 *sub_142886390(void)
 {
     struct class_1462fb960 *v1;
 
-    v1 = (struct class_1462fb960 *)sub_144d9c160(0x62a0, 16);
+    v1 = (struct class_1462fb960 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(0x62a0, 16);
     if (v1 != NULL) {
         ((struct class_1462fb960 *)(v1))->ctor();
     }
@@ -31,16 +31,16 @@ struct class_1462fb960 *class_1462fb960::ctor()
     void *v3;
 
     v1 = *(v256_t *)&g_146162ae0;
-    this->vt = (void *)&g_1462fb960;
+    this->vt = ((struct class_1462fb960_vtbl *)((void *)&g_1462fb960));
     v2 = 98;
     do {
-        v3 = (void *)this + v2;
-        *(uint128_t *)(v3 - 82) = 0;
-        *(v256_u *)(v3 - 66) = v1;
-        *(uint64_u *)(v3 - 34) = 0x3f800000;
-        *(uint32_u *)(v3 - 22) = 0;
-        *(uint64_u *)(v3 - 14) = 0x1d632ba100000000;
-        *(uint32_u *)(v3 - 6) = 0;
+        v3 = ((char *)((void *)this)) + v2;
+        *(uint128_t *)(((char *)(v3)) - 82) = 0;
+        *(v256_u *)(((char *)(v3)) - 66) = v1;
+        *(uint64_u *)(((char *)(v3)) - 34) = 0x3f800000;
+        *(uint32_u *)(((char *)(v3)) - 22) = 0;
+        *(uint64_u *)(((char *)(v3)) - 14) = 0x1d632ba100000000;
+        *(uint32_u *)(((char *)(v3)) - 6) = 0;
         *(uint8_t *)v3 = 0;
         v2 = v2 + 96;
     } while (v2 != 0x5e22);

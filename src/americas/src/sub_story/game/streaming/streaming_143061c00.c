@@ -131,7 +131,7 @@ int32_t sub_143061db0(struct s_143061db0_0 *a1, void *a2, uint8_t a3)
         if ((uint32_t)v2 == 0) {
             v3 = 0;
         } else {
-            sub_140081790((uint32_t)v2,   &v3);
+            ((void * (*)(FD_ANYARGS))sub_140081790)((uint32_t)v2,   &v3);
         }
         if ((uint8_t)sub_143061d50(v3, a2, 0)   != 0) {
             rsi = a1;

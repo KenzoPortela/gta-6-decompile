@@ -31,7 +31,7 @@ void sub_1435ff7c0(void *a1, void *a2, void *a3, void *a4)
             v9 = a1 + (v5 << 5);
             v10 = *(uint32_u *)v8;
             *(uint32_u *)v9 = v10;
-            sub_145eaa460(v9 + 8, v8 + 8, v10);
+            ((struct s_145eaa460_0 * (*)(FD_ANYARGS))sub_145eaa460)(v9 + 8, v8 + 8, v10);
             v5 = v4;
         } while (v5 < v3);
     }

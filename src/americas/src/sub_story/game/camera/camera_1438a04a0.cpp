@@ -124,7 +124,7 @@ void sub_1438a04a0(struct s_1438a04a0_0 *a1)
     *(uint32_u *)local_84 = v28;
     *(uint32_u *)&local_84[4] = v25;
     *(uint8_t *)&local_84[8] = 0;
-    v33 = (struct s_1438a04a0_35 *)sub_140379cb0(local_84, 0);
+    v33 = (struct s_1438a04a0_35 *)sub_140379cb0(((struct s_14006aff0_33 *)(local_84)), 0);
     v34 = *(uint64_u *)&g_146df5b88;
     v35 = (uint64_t)(uint32_t)v34 * 0x5cdcfaa7 + (v34 >> 32);
     *(uint64_u *)&g_146df5b88 = v35;
@@ -138,7 +138,7 @@ void sub_1438a04a0(struct s_1438a04a0_0 *a1)
         return;
     }
     ((struct class_1466c1a00 *)((struct class_1466c1a00 *)v33))->dtor();
-    v36 = *(ptr_u *)&g_14ab56668;
+    v36 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v37 = ((uint64_t)v33 - v36->f0x0_64) / v36->f0x8_32;
     v38 = (*(uint32_u *)(v36->f0x28_64 + ((uint64_t)v37 << 2)) & 0xfffe0000) | v37;
     v39 = v38 < 0xfffe0000 ? v38 + 0x20000 : (v37 & 0x1ffff) | 0x20000;

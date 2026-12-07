@@ -20,7 +20,7 @@ void sub_142789c10(struct s_142789c10_0 *a1, float a2)
             v2 = (struct s_14123a7a0_0 *)sub_140512920(v1);
             if (v2 != NULL) {
                 v3 = sub_145158630(v2, 12, 0);
-                sub_14123a7a0(v2, 12, insert128(v3, as_u32(as_f32((uint32_t)v3) + a2), 0, 32), 0); return;
+                ((uint64_t (*)(FD_ANYARGS))sub_14123a7a0)(v2, 12, insert128(v3, as_u32(as_f32((uint32_t)v3) + a2), 0, 32), 0); return;
             }
         }
     }

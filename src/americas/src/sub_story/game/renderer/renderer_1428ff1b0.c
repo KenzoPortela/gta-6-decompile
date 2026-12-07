@@ -259,7 +259,7 @@ void sub_1428ff5c0(uint64_t a1, uint64_t a2, uint64_t a3, uint32_t a4, uint64_t 
     v22 = *(uint8_t *)(g_149588960 + v20);
     v23 = *(ptr_u *)(g_149588988 + (v20 << 3));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(96);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(96);
     }
     sub_14517acd0(v21->f0xc68_64, v21->f0xc70_64, v4->f0x12a8_64, v23, v22, 0);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

@@ -26,7 +26,7 @@ int32_t class_1464b3700::vf74(void *a2)
     *(uint16_u *)local_34 = this->f0x2e8_16;
     *(uint8_t *)&local_34[2] = this->f0x2ea_8;
     *(uint8_t *)&local_34[3] = 0;
-    v1 = sub_1436b1b40(a2, local_34, (void *)this + 2432, &local_35);
+    v1 = sub_1436b1b40(a2, ((struct s_140143bb0_42 *)(local_34)), ((struct s_1436b2050_1 *)(((char *)((void *)this)) + 2432)), &local_35);
     if ((uint32_t)v1 != 1) {
         return v1;
     }
@@ -45,12 +45,12 @@ int32_t class_1464b3700::vf74(void *a2)
         return v1;
     }
     v5 = (void *)v3->f0x138_64;
-    v6 = *(ptr_u *)&g_14ab83d70;
-    v7 = *(ptr_u *)&g_14abbe2e8;
+    v6 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14ab83d70));
+    v7 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abbe2e8));
     v8 = (uint32_t)v4 << 2;
     v9 = 0;
     do {
-        v10 = *(uint32_u *)(v5 + v9);
+        v10 = *(uint32_u *)(((char *)(v5)) + v9);
         if (v10 == 0x1ffff) goto continue_1436b3195;
         v11 = v10 & 0x1ffff;
         v12 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v11 << 2));
@@ -59,11 +59,11 @@ int32_t class_1464b3700::vf74(void *a2)
         if ((v12 & v13) != v13) goto continue_1436b3195;
         v14 = (void *)v6->f0x0_64;
         if (v14 == NULL) goto continue_1436b3195;
-        v15 = v14 + v11 * v6->f0x8_32;
-        v16 = *(uint32_u *)(v15 + 348);
+        v15 = ((char *)(v14)) + v11 * v6->f0x8_32;
+        v16 = *(uint32_u *)(((char *)(v15)) + 348);
         if (v16 == 0x1ffff) goto continue_1436b3195;
         v17 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)(v16 & 0x1ffff) << 2));
-        if ((~v17 & v7->f0x30_32) == 0 && (v17 & 0x7fe0000) == (v16 & 0xfffe0000) && v7->f0x0_64 != 0 && *(uint32_u *)(v15 + 368) == 3 && (*(uint8_t *)(v15 + 253) & 0x10) != 0) {
+        if ((~v17 & v7->f0x30_32) == 0 && (v17 & 0x7fe0000) == (v16 & 0xfffe0000) && v7->f0x0_64 != 0 && *(uint32_u *)(((char *)(v15)) + 368) == 3 && (*(uint8_t *)(((char *)(v15)) + 253) & 0x10) != 0) {
             return 180;
         }
     continue_1436b3195:

@@ -33,12 +33,12 @@ uint64_t sub_14297ede0(void)
                 *(uint32_u *)&g_147bbaaac = v4;
                 v3 = v4;
             }
-            v1 = v1 + 4;
+            v1 = ((char *)(v1)) + 4;
         } while (v3 != 0);
         v1 = *(ptr_u *)&g_147bbaab0;
     }
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     *(uint32_u *)&g_147bbaaa8 = 0;
     *(uint64_u *)&g_147bbaab0 = 0;
@@ -47,11 +47,11 @@ uint64_t sub_14297ede0(void)
         v6 = 0;
         v7 = v5;
         do {
-            v8 = *(ptr_u *)(*(uint64_u *)&g_147bbaa90 + (v6 << 3));
+            v8 = ((struct s_14297ede0_32 *)(*(ptr_u *)(*(uint64_u *)&g_147bbaa90 + (v6 << 3))));
             if (v8 == NULL) goto continue_b14;
             do {
                 v9 = (struct s_14297ede0_32 *)v8->f0x10_64;
-                sub_144d9c130(v8, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 24);
                 v8 = v9;
             } while (v8 != NULL);
             v7 = *(uint32_u *)&g_147bbaa98;
@@ -71,11 +71,11 @@ uint64_t sub_14297ede0(void)
         v12 = 0;
         v13 = v11;
         do {
-            v14 = *(ptr_u *)(*(uint64_u *)&g_147bbaa78 + (v12 << 3));
+            v14 = ((struct s_14297ede0_33 *)(*(ptr_u *)(*(uint64_u *)&g_147bbaa78 + (v12 << 3))));
             if (v14 == NULL) goto continue_b22;
             do {
                 v15 = (struct s_14297ede0_33 *)v14->f0x10_64;
-                sub_144d9c130(v14, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v14, 24);
                 v14 = v15;
             } while (v14 != NULL);
             v13 = *(uint32_u *)&g_147bbaa80;
@@ -95,11 +95,11 @@ uint64_t sub_14297ede0(void)
         v18 = 0;
         v19 = v17;
         do {
-            v20 = *(ptr_u *)(*(uint64_u *)&g_147bbaa60 + (v18 << 3));
+            v20 = ((struct s_14297ede0_34 *)(*(ptr_u *)(*(uint64_u *)&g_147bbaa60 + (v18 << 3))));
             if (v20 == NULL) goto continue_b30;
             do {
                 v21 = (struct s_14297ede0_34 *)v20->f0x8_64;
-                sub_144d9c130(v20, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v20, 16);
                 v20 = v21;
             } while (v20 != NULL);
             v19 = *(uint32_u *)&g_147bbaa68;

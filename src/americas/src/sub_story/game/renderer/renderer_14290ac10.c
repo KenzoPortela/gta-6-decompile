@@ -37,12 +37,12 @@ int32_t sub_14290ac10(struct s_14290ac10_0 *a1, struct s_14290ac10_1 *a2)
     if (a1->f0x62_8 == 0 && (a1->f0x61_8 & 1) == 0) {
         return 0;
     }
-    v1 = sub_140118b80(a1,   &v2);
+    v1 = ((int32_t (*)(FD_ANYARGS))sub_140118b80)(a1,   &v2);
     if ((uint8_t)v1 == 0) {
         return 0;
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(  &v2);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(  &v2);
     }
     v3 = (void *)*(uint64_t __seg_gs *)0x58;
     v4 = (a2->f0x12_8 >> 1) & 0xf;

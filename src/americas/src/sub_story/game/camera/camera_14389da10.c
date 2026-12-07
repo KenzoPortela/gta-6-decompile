@@ -77,7 +77,7 @@ void sub_14389da10(struct s_14389da10_0 *a1, void *a2, struct s_14389da10_2 *a3,
         v29 = (uint128_t)as_u32(v27 / v28);
         v19 = v_fmul32x4(v_shuffle32x4(v29, v29, 0, 0, 0, 0), v19);
     }
-    sub_144dd13d0(v7->f0x8_64,   &v30);
+    ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v7->f0x8_64,   &v30);
     v31 = (uint32_t)v30;
     v32 = v_shuffle32x4(v_fmul32x4(v19, v_shuffle32x4(v31, v31, 0, 0, 0, 0)), 0, 0, 1, 6, 3);
     *(uint128_t *)a4 = *(uint128_t *)a2;

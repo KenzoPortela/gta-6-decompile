@@ -18,7 +18,7 @@ int8_t class_1464d9b30::vf24()
     uint32_t v7;
     void *v9, *v10;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -32,12 +32,12 @@ int8_t class_1464d9b30::vf24()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
-            ((struct class_14666d080 *)((struct class_14666d080 *)v10))->ctor(sub_144fa4640(this->f0x58_32));
-            sub_1452dfc40((void *)this + 144, v10);
+            ((struct class_14666d080 *)((struct class_14666d080 *)v10))->ctor(((struct s_140049600_0 *)(sub_144fa4640(this->f0x58_32))));
+            sub_1452dfc40(((char *)((void *)this)) + 144, ((struct class_1463ca1c0 *)(v10)));
             return this->f0x90_64 != 0;
         }
         v2 = v6 ? v2 : v5;

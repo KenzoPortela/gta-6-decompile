@@ -18,7 +18,7 @@ uint64_t class_146480630::vf6(struct s_140007b80_0 *a2)
     v3 = (uint64_t)v1 * 88 + (uint64_t)v2;
     v4 = v1;
     do {
-        v5 = *(uint64_u *)(v2 + 16);
+        v5 = *(uint64_u *)(((char *)(v2)) + 16);
         if (v5 == 0) goto continue_b7;
         v6 = a2->f0x0_64;
         v7 = a2->f0x8_64;
@@ -29,7 +29,7 @@ uint64_t class_146480630::vf6(struct s_140007b80_0 *a2)
         }
         if ((uint8_t)v4 == 0) break;
     continue_b7:
-        v2 = v2 + 88;
+        v2 = ((char *)(v2)) + 88;
     } while ((uint64_t)v2 != v3);
     return v4;
 }

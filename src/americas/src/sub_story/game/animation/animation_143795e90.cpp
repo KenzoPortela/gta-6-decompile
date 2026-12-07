@@ -17,7 +17,7 @@ int8_t class_14650cb80::vf5(struct s_140086830_43 *a2)
     void *v6, *v13, *v14;
     uint64_t v9, v10, v12, v15, v17, v19;
 
-    v1 = (struct s_143795e90_32 *)sub_140a22e70(a2->f0x0_64, a2->f0x8_8);
+    v1 = (struct s_143795e90_32 *)sub_140a22e70(((void *)(a2->f0x0_64)), a2->f0x8_8);
     v2 = 2;
     if (v1 == NULL) {
         return v2;
@@ -43,7 +43,7 @@ int8_t class_14650cb80::vf5(struct s_140086830_43 *a2)
         v11 = 0;
         for (;;) {
             v12 = v10 + 8;
-            v11 = v11 | (v8 - *(uint32_u *)(v6 + v10 + 4) < v7);
+            v11 = v11 | (v8 - *(uint32_u *)(((char *)(v6)) + v10 + 4) < v7);
             if (v9 == v12) {
                 if ((v11 & 1) == 0) {
                     return v2;
@@ -54,7 +54,7 @@ int8_t class_14650cb80::vf5(struct s_140086830_43 *a2)
         }
     }
     v13 = (void *)this->f0x10_64;
-    v14 = v6 + ((uint64_t)v4 << 3);
+    v14 = ((char *)(v6)) + ((uint64_t)v4 << 3);
     v15 = (uint32_t)v5 << 2;
     if (v7 == 0) {
         v11 = 0;
@@ -62,28 +62,28 @@ int8_t class_14650cb80::vf5(struct s_140086830_43 *a2)
             v16 = *(uint32_u *)v6;
             v17 = 0;
             for (;;) {
-                if (*(uint32_u *)(v13 + v17) == v16) {
+                if (*(uint32_u *)(((char *)(v13)) + v17) == v16) {
                     v11 = 1;
                     break;
                 }
                 v17 = v17 + 4;
                 if (v15 == v17) break;
             }
-            v6 = v6 + 8;
+            v6 = ((char *)(v6)) + 8;
         } while (v6 != v14);
     } else {
         v11 = 0;
         do {
-            if (v8 - *(uint32_u *)(v6 + 4) >= v7) goto continue_b11;
+            if (v8 - *(uint32_u *)(((char *)(v6)) + 4) >= v7) goto continue_b11;
             v18 = *(uint32_u *)v6;
             v19 = 0;
-            while (*(uint32_u *)(v13 + v19) != v18) {
+            while (*(uint32_u *)(((char *)(v13)) + v19) != v18) {
                 v19 = v19 + 4;
                 if (v15 == v19) goto continue_b11;
             }
             v11 = 1;
         continue_b11:
-            v6 = v6 + 8;
+            v6 = ((char *)(v6)) + 8;
         } while (v6 != v14);
     }
     if ((v11 & 1) != 0) {

@@ -91,7 +91,7 @@ void sub_143163da0(struct class_1463cdd30 *a1, uint32_t a2, struct s_1459fdf60_1
     }
     sub_140644b10(&local_40, 2);
     sub_14131d9d0(v3);
-    sub_144d9c130(v3, 8);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 8);
     sub_140644920(&local_40);
     sub_1452ec1a0(g_14ab73240 + (int64_t)(int8_t)v2->f0xe24_8 * 40);
     return;
@@ -366,7 +366,7 @@ L_b58:
     v93 = v76->f0xc_32;
     if (v93 == v76->f0x8_32) {
         v94 = v93 >> 1;
-        sub_145791040((void *)v76 + 8, (v93 > 1 ? v94 : 1) + v93, (uint8_t)v94);
+        ((void * (*)(FD_ANYARGS))sub_145791040)((void *)v76 + 8, (v93 > 1 ? v94 : 1) + v93, (uint8_t)v94);
         v95 = v76->f0xc_32;
     } else {
         v95 = v93;

@@ -183,10 +183,10 @@ L_b11:
                                             v31 = (struct s_142970330_39 *)sub_141154e20(v29, v27);
                                             break;
                                         case 1:
-                                            v31 = (struct s_142970330_39 *)sub_145dafbd0(v29, v27);
+                                            v31 = (struct s_142970330_39 *)((int32_t (*)(FD_ANYARGS))sub_145dafbd0)(v29, v27);
                                             break;
                                         case 2:
-                                            v31 = (struct s_142970330_39 *)sub_145dafc30(v29, v27);
+                                            v31 = (struct s_142970330_39 *)((int32_t (*)(FD_ANYARGS))sub_145dafc30)(v29, v27);
                                             break;
                                         case 3:
                                             v31 = (struct s_142970330_39 *)sub_141157e30(v29, v27);

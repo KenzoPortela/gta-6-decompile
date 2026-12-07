@@ -524,7 +524,7 @@ break_b36:
                         v66 = *(uint32_u *)v60;
                         v67 = v64 * 120 + v65;
                         *(uint32_u *)(v67 + 16) = v66;
-                        sub_143985c70(v67 + 24, v60 + 8, v66, __noarg);
+                        ((struct s_143985c70_0 * (*)(FD_ANYARGS))sub_143985c70)(v67 + 24, v60 + 8, v66, __noarg);
                         v40 = (void *)a1->f0x28_64;
                         v55 = v40 + v54;
                         v68 = *(uint128_t *)v55;

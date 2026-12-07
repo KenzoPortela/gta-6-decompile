@@ -61,7 +61,7 @@ void sub_1433945f0(struct s_1433945f0_0 *a1, uint8_t a2)
     v7 = (void *)a1 + 112;
     local_118 = *(uint128_t *)v7;
     sub_144dc3790(&local_118, local_108);
-    sub_144e75ec0(local_108, 0,   &v8);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_108, 0,   &v8);
     v9 = *(float_u *)(v3 + 8);
     if (as_f32((uint32_t)v8) > v9 * v9) {
         return;

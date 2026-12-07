@@ -30,7 +30,7 @@ uint64_t sub_142e7e730(struct s_142e7e730_0 *a1, uint32_t a2, struct s_142e7c210
     v2->f0x48_64 = (uint64_t)a3;
     v4 = (v2->f0x154_8 & 0xfe) | (a3 != NULL);
     v2->f0x154_8 = v4;
-    sub_140004b40(v3, v4);
+    ((void * (*)(FD_ANYARGS))sub_140004b40)(v3, v4);
     sub_14190f810(*(uint64_u *)&g_149e44ec8, a1->f0x8_64);
     sub_144d9dab0(v3);
     sub_142e7c210(v1, a3, a1->f0x8_64);

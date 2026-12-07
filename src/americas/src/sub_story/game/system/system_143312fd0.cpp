@@ -20,7 +20,7 @@ void class_1463f11e0::vf7(struct s_143312fd0_1 *a2)
     }
     v1 = (uint32_t)sub_14074bdc0(this->f0x8_8, a2) - 31;
     if (v1 > 9) {
-        ((struct class_1463f0340 *)((struct class_1463f0340 *)this))->vf7(a2); return;
+        ((struct class_1463f0340 *)((struct class_1463f0340 *)this))->vf7(((struct s_14179d4f0_1 *)(a2))); return;
     }
     switch ((uint64_t)v1) {
     case 0:
@@ -30,15 +30,15 @@ void class_1463f11e0::vf7(struct s_143312fd0_1 *a2)
         if ((a2->f0x44_32 & 0x7ffff) == 17) {
             return;
         }
-        sub_1457d99b0((void *)this + 56, a2);
+        sub_1457d99b0(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 56)), a2);
         if ((a2->f0x4a_8 & 8) != 0) {
-            sub_1457d99b0((void *)this + 120, a2);
+            sub_1457d99b0(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 120)), a2);
         }
         v2 = a2->f0x49_8;
         if ((v2 & 0x20) != 0) {
             v3 = v2;
         } else {
-            sub_1433130f0((void *)this + 280, a2);
+            sub_1433130f0(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 280)), a2);
             v3 = a2->f0x49_8;
         }
         if ((v3 & 0x40) != 0) {
@@ -46,13 +46,13 @@ void class_1463f11e0::vf7(struct s_143312fd0_1 *a2)
         }
         break;
     case 1: case 2: case 5: case 6: case 7: case 8:
-        ((struct class_1463f0340 *)((struct class_1463f0340 *)this))->vf7(a2); return;
+        ((struct class_1463f0340 *)((struct class_1463f0340 *)this))->vf7(((struct s_14179d4f0_1 *)(a2))); return;
     case 3:
         if (a2->f0x1d_8 != 1 || (a2->f0x19_8 & 4) != 0) {
             return;
         }
         if (a2->f0x1e_8 == 0) {
-            sub_1433130f0((void *)this + 280, a2);
+            sub_1433130f0(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 280)), a2);
         }
         if (a2->f0x1f_8 != 0) {
             return;
@@ -64,18 +64,18 @@ void class_1463f11e0::vf7(struct s_143312fd0_1 *a2)
         }
         break;
     case 9:
-        sub_140203d60((void *)this + 344, (uint32_t)sub_140203d00(100));
-        ((struct class_1463f0340 *)((struct class_1463f0340 *)this))->vf7(a2); return;
+        sub_140203d60(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 344)), (uint32_t)((int32_t (*)(FD_ANYARGS))sub_140203d00)(100));
+        ((struct class_1463f0340 *)((struct class_1463f0340 *)this))->vf7(((struct s_14179d4f0_1 *)(a2))); return;
     default:
         __unreachable();
     }
-    sub_1433130f0((void *)this + 312, a2); return;
+    sub_1433130f0(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 312)), a2); return;
 }
 
 void sub_1433130f0(struct s_140203db0_0 *a1, void *a2)
 {
     if (a2 != NULL) {
-        a1 = (void *)a1 + ((uint32_t)((uint8_t (*)(FD_ANYARGS))VCALL(a2, 9))(a2)   << 4);
+        a1 = ((struct s_1401807d0_0 *)(((char *)((void *)a1)) + ((uint32_t)((uint8_t (*)(FD_ANYARGS))VCALL(a2, 9))(a2)   << 4)));
     }
     sub_1409620b0(a1, 1); return;
 }

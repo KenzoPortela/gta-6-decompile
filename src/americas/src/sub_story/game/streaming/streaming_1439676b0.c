@@ -287,7 +287,7 @@ void sub_143967a40(struct s_143967a40_0 *a1, uint64_t a2)
             if (v27 != 0) {
                 v20 = (v20 & 0xffffffffffffff00) | v27;
             } else {
-                sub_144e7eea0(v26, (uint32_t)(int16_t)a1->f0x192_16, &local_42, 1,   &v23);
+                ((void (*)(FD_ANYARGS))sub_144e7eea0)(v26, (uint32_t)(int16_t)a1->f0x192_16, &local_42, 1,   &v23);
                 v20 = __clobbered_rdx;
             }
             v28 = v19 + 1;

@@ -31,7 +31,7 @@ void sub_142c5a7f0(struct class_146344fb0 *a1)
         if (v6 != NULL) {
             sub_142c5a880(v6);
             sub_144e510e0(v6);
-            sub_144d9c130(v6, 64);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 64);
         }
         *(uint64_u *)v4 = 0;
         v3 = a1->f0xa40_32;

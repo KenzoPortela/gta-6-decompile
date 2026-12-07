@@ -102,7 +102,7 @@ void sub_142cbeb70(struct s_142cbeb70_0 *a1, struct s_142cbeb70_1 *a2, struct s_
     a4->f0x3c_32 = v14;
     if ((uint8_t)sub_144e238f0(v3->f0x9c_32) != 0) {
         sub_141aa9b10(a4, 0x99f7f78a);
-        v23 = (struct s_142cbeb70_38 *)sub_144da6540(v3->f0x9c_32, 138);
+        v23 = (struct s_142cbeb70_38 *)((void * (*)(FD_ANYARGS))sub_144da6540)(v3->f0x9c_32, 138);
         if (v23 != NULL && v23->f0x1098_64 != 0 && ((uint32_t)a2->f0x40_16 & 0x40) == 0) {
             a4->f0x1bf_8 = 1;
         }

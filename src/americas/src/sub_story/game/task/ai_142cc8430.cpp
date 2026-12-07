@@ -24,7 +24,7 @@ uint64_t class_1466c7250::vf1(uint32_t a2)
             v6 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 6) - v4;
             do {
                 v2 = VCALL(v5, 0)(v5, 0);
-                v5 = v5 + 72;
+                v5 = ((char *)(v5)) + 72;
                 v6 = v6 - 72;
             } while (v6 != 0);
         }
@@ -46,16 +46,16 @@ uint64_t class_1466c7250::vf1(uint32_t a2)
                     if (v13 != NULL) {
                         ((struct class_1465c1168 *)((struct class_1465c1168 *)v13))->ctor();
                         *(ptr_u *)v13 = (void *)&g_14653d710;
-                        *(uint128_u *)(v13 + 48) = 0;
-                        v14 = v10 + v12;
-                        *(uint32_u *)(v13 + 64) = *(uint32_u *)(v14 + 64);
-                        *(uint32_u *)(v13 + 68) = *(uint32_u *)(v14 + 68);
+                        *(uint128_u *)(((char *)(v13)) + 48) = 0;
+                        v14 = ((char *)(v10)) + v12;
+                        *(uint32_u *)(((char *)(v13)) + 64) = *(uint32_u *)(((char *)(v14)) + 64);
+                        *(uint32_u *)(((char *)(v13)) + 68) = *(uint32_u *)(((char *)(v14)) + 68);
                     }
                     v12 = v12 + 72;
                 } while (v11 != v12);
                 do {
                     VCALL(v10, 0)(v10, 0);
-                    v10 = v10 + 72;
+                    v10 = ((char *)(v10)) + 72;
                     v11 = v11 - 72;
                 } while (v11 != 0);
             }
@@ -77,15 +77,15 @@ uint64_t class_1466c7250::vf1(uint32_t a2)
         v19 = (v7 << 3) + (v7 << 6) - v17;
         for (;;) {
             if (v18 != NULL) {
-                *(v256_u *)((void *)v18 + 8) = v256(0, 0, 0, 0);
+                *(v256_u *)(((char *)((void *)v18)) + 8) = v256(0, 0, 0, 0);
                 v18->f0x28_32 = 0;
-                v18->vt = (void *)&g_14653d710;
-                *(uint128_u *)((void *)v18 + 48) = 0;
+                v18->vt = ((struct class_14653d710_vtbl *)((void *)&g_14653d710));
+                *(uint128_u *)(((char *)((void *)v18)) + 48) = 0;
                 v18->f0x40_64 = 0x1ffff;
             }
             v2 = v19 - 72;
             if (v19 != 72) {
-                v18 = (void *)v18 + 72;
+                v18 = ((struct class_14653d710 *)(((char *)((void *)v18)) + 72));
                 v19 = v2;
             } else {
                 break;

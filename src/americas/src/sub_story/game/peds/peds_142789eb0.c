@@ -22,7 +22,7 @@ void sub_142789ec0(struct s_142789d10_0 *a1, void *a2, void *a3)
 
     v1 = (struct s_142789ec0_32 *)sub_14501bc50(*(uint64_u *)a2);
     if ((uint8_t)sub_141406220(v1->f0x4_32, v1->f0x8_64) != 0) {
-        sub_142789d10(a1,   &v2);
+        ((__regs_t (*)(FD_ANYARGS))sub_142789d10)(a1,   &v2);
         v3 = *(uint32_u *)&g_14a9b3f50;
         v4 = f32_to_i32_trunc(f32_fma(as_f32((uint32_t)v2), 400.0f, 200.0f));
         if ((uint8_t)sub_1404b7d40(sub_14501bc50(*(uint64_u *)a2), 0, (uint32_t)v4, 0.5f, v3, 1) == 0) {

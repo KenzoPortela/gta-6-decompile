@@ -18,7 +18,7 @@ int8_t class_14671dc80::vf3(struct s_140242850_1 *a2, void *a3)
     uint32_t local_2c;
     uint64_t local_28;
 
-    v1 = *(ptr_u *)&g_14ab5ce10;
+    v1 = ((struct s_1401167c0_32 *)(*(ptr_u *)&g_14ab5ce10));
     local_2c = 0;
     local_2d = 0;
     if ((uint8_t)sub_143150970(v1, this->f0x18_32, &local_2c, &local_2d) == 0) {
@@ -26,7 +26,7 @@ int8_t class_14671dc80::vf3(struct s_140242850_1 *a2, void *a3)
     } else {
         v3 = this->f0x1c_32;
         v4 = 1;
-        sub_140240750(a2->f0x18_64, &local_28, this->f0x10_32, 1, 0,   &v5);
+        ((void (*)(FD_ANYARGS))sub_140240750)(a2->f0x18_64, &local_28, this->f0x10_32, 1, 0,   &v5);
         v6 = (struct s_143150b60_32 *)local_28;
         if (v6 != NULL) {
             v5 = VCALL(v6, 6)(v6);

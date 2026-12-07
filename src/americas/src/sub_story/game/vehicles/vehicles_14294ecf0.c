@@ -154,7 +154,7 @@ uint64_t sub_14294ee70(struct s_14294ee70_0 *a1, uint8_t a2)
                 sub_144d9c130(v9);
             }
         }
-        sub_144d9c130(v7, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 40);
     } else {
         sub_141fb6c50(a1);
     }

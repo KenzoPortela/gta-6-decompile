@@ -5,5 +5,5 @@
 
 uint64_t class_1465018d0::vf8()
 {
-    return strlen((void *)this + 16);
+    return strlen(((char *)((void *)this)) + 16);
 }

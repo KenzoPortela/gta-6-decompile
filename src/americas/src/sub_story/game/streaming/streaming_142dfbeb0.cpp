@@ -11,5 +11,5 @@ uint64_t class_14637d9c0::vf27(uint64_t a2, struct s_140001830_35 *a3)
 
     *(uint64_u *)&local_18[16] = a3->f0x10_64;
     *(uint128_t *)local_18 = *(uint128_u *)a3;
-    return sub_142ddd0d0(this, a2, local_18);
+    return sub_142ddd0d0(((struct class_14637d140 *)(this)), a2, ((struct s_140001830_35 *)(local_18)));
 }

@@ -91,7 +91,7 @@ void sub_14333fa80(void)
             if (v23 == NULL) goto continue_b11;
             do {
                 v24 = (struct s_14333fa80_36 *)v23->f0x8_64;
-                sub_144d9c130(v23, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v23, 16);
                 v23 = v24;
             } while (v23 != NULL);
             v22 = v19->f0x8_32;
@@ -103,7 +103,7 @@ void sub_14333fa80(void)
     if (v25 != 0) {
         sub_144d9c130(v25);
     }
-    sub_144d9c130(v19, 32);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v19, 32);
     *(uint64_u *)&g_14aad4508 = 0;
     return;
 }

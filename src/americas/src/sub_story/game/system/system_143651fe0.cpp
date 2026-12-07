@@ -15,10 +15,10 @@ struct class_14647b4a0 *class_14647b4a0::deleting_dtor(uint32_t a2)
     if (v1 != 0) {
         ((fn_t)v1)(((uint64_t)this + 1455) & 0xfffffffffffffff0);
     }
-    sub_141f652b0(this->f0x588_64, this->f0x592_16);
+    sub_141f652b0(((void *)(this->f0x588_64)), this->f0x592_16);
     ((struct class_146186550 *)((struct class_146186550 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 40);
     }
     return this;
 }

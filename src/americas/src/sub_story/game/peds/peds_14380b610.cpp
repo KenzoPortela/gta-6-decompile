@@ -7,9 +7,9 @@
 
 struct class_1465113e0 *class_1465113e0::vf0(uint32_t a2)
 {
-    sub_14501dbe0(this);
+    sub_14501dbe0(((struct class_14634d450 *)(this)));
     if (a2 != 0) {
-        sub_144d9c130(this, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 64);
     }
     return this;
 }

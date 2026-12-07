@@ -49,7 +49,7 @@ void sub_1437e7330(struct s_1437e7330_0 *a1, uint64_t a2)
                 v14->f0xc_8 = (v14->f0xc_8 & 0xf0) | 4;
                 v16 = (int64_t)(int32_t)a1->f0x0_32 * 584;
                 v17 = (void *)(v16 + 0x148fe6d28);
-                sub_140004b40(v17, __noarg);
+                ((void * (*)(FD_ANYARGS))sub_140004b40)(v17, __noarg);
                 v18 = v16 + (uint64_t)g_148fe6bf0;
                 v19 = *(ptr_u *)v18;
                 v20 = v16 + (uint64_t)g_148fe6bf8;

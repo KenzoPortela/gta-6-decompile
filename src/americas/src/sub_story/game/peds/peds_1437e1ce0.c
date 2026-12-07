@@ -45,7 +45,7 @@ void sub_1437e1ce0(void *a1, struct s_1437e1ce0_1 *a2, struct s_1437e1ce0_2 *a3)
                 *(uint64_u *)local_68 = v9;
                 a2->f0xc_32 = 0;
                 if ((void *)local_58 == v8 || v8 == NULL) goto L_b6;
-                sub_144d9c130(v8, 0);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 0);
                 goto L_b6;
             }
         }
@@ -103,7 +103,7 @@ void sub_1437e1ce0(void *a1, struct s_1437e1ce0_1 *a2, struct s_1437e1ce0_2 *a3)
             *(uint64_u *)local_68 = v20;
             a3->f0xc_32 = 0;
             if ((void *)local_58 == v19 || v19 == NULL) goto L_b15;
-            sub_144d9c130(v19, 0);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v19, 0);
             goto L_b15;
         }
     }
@@ -161,7 +161,7 @@ L_b15:
         *(uint64_u *)local_68 = v30;
         a2->f0xc_32 = 0;
         if ((void *)local_58 != v29 && v29 != NULL) {
-            sub_144d9c130(v29, 0);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v29, 0);
         }
     }
     v31 = (void *)a2 + 24;

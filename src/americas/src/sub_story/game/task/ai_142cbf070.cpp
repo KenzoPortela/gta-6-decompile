@@ -30,7 +30,7 @@ uint64_t class_146368a10::vf19(struct s_14004dc20_0 *a2)
                 v6 = v4 + *(uint32_u *)&g_14abbef40;
                 v7 = (uint64_t)(uint32_t)v3 * 0x5cdcfaa7 + (v3 >> 32);
                 *(uint64_u *)&g_146df5b88 = v7;
-                return sub_145478af0((void *)v2 + 16, 206, v6 + f32_to_i32_trunc((float)v5 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v7 & 0x7fff)), (uint8_t)v7);
+                return ((int32_t (*)(FD_ANYARGS))sub_145478af0)(((char *)((void *)v2)) + 16, 206, v6 + f32_to_i32_trunc((float)v5 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v7 & 0x7fff)), (uint8_t)v7);
             }
         }
     }

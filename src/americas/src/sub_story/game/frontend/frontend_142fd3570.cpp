@@ -13,13 +13,13 @@ int32_t class_1463b0910::vf6(struct s_141b2a550_1 *a2, void *a3)
     uint128_t v3;
 
     if (a2 != NULL) {
-        v1 = (void *)sub_142fd35f0(a2, this->f0x30_32);
+        v1 = (void *)sub_142fd35f0(((struct s_142fd10b0_0 *)(a2)), this->f0x30_32);
         if (v1 != NULL) {
             v2 = VCALL(v1, 0)(v1, 0xb8ae09e7);
             if ((uint8_t)v2 == 0) {
-                v3 = *(uint128_t *)(v1 + 16);
+                v3 = *(uint128_t *)(((char *)(v1)) + 16);
             } else {
-                v3 = *(uint128_t *)(v1 + 48);
+                v3 = *(uint128_t *)(((char *)(v1)) + 48);
             }
             *(uint128_t *)a3 = v3;
             return (v2 & 0xffffffffffffff00) | 1;
@@ -35,7 +35,7 @@ void *sub_142fd35f0(struct s_142fd35f0_0 *a1, uint32_t a2)
     if ((int32_t)a2 < 0 || a1->f0x2864_32 <= a2) {
         v1 = NULL;
     } else {
-        v1 = *(ptr_u *)((void *)a1 + ((uint64_t)a2 << 3) + 0x2868);
+        v1 = *(ptr_u *)(((char *)((void *)a1)) + ((uint64_t)a2 << 3) + 0x2868);
     }
     return v1;
 }

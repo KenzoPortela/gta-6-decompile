@@ -15,7 +15,7 @@ void class_1463ae7f0::vf3()
 
 struct class_14659e650 *class_1463ae7f0__vf4(void)
 {
-    return *(ptr_u *)&g_146a72b18;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146a72b18));
 }
 
 void sub_142ef0ae0(uint32_t a1, uint32_t a2)
@@ -47,9 +47,9 @@ void sub_142ef0ae0(uint32_t a1, uint32_t a2)
         v6 = *(uint32_u *)&g_147eff2ac - 1;
         if (v6 != (uint32_t)v2) {
             v7 = *(ptr_u *)&g_147eff2b0;
-            v8 = v7 + (uint64_t)v6 * 24;
-            v9 = v7 + v2 * 24;
-            *(uint64_u *)(v9 + 16) = *(uint64_u *)(v8 + 16);
+            v8 = ((char *)(v7)) + (uint64_t)v6 * 24;
+            v9 = ((char *)(v7)) + v2 * 24;
+            *(uint64_u *)(((char *)(v9)) + 16) = *(uint64_u *)(((char *)(v8)) + 16);
             *(uint128_u *)v9 = *(uint128_u *)v8;
             v2 = v6;
         }

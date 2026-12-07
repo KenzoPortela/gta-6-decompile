@@ -6,7 +6,7 @@
 uint128_t sub_143400950(void *a1, uint32_t a2)
 {
     if (a1 != NULL) {
-        return sub_1451cc510(a1, a2);
+        return ((uint64_t (*)(FD_ANYARGS))sub_1451cc510)(a1, a2);
     }
     return 0;
 }

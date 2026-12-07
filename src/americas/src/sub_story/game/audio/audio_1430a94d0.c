@@ -42,7 +42,7 @@ int8_t sub_1430a94d0(struct s_1430a94d0_0 *a1, struct s_1430a94d0_1 *a2)
     sub_144dc3790(&local_108, &local_1d8);
     sub_145310bd0(a2, local_1c8);
     sub_144fbdf60(a2, local_d8);
-    sub_1411254c0(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1411254c0)(a1,   &v1);
     v2 = (struct s_1430a94d0_32 *)sub_144d9f7c0(a1->f0x9c_32);
     if (v2 == NULL) {
         v3 = 0.1f;

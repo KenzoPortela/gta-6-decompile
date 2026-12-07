@@ -34,7 +34,7 @@ void sub_1431a8e00(struct s_144d9e2f0_0 *a1, void *a2)
     } else {
         v3 = local_30;
         v4 = v3 != 1 ? v3 + (uint64_t)&local_30 : 0;
-        sub_144fc2180(18, (uint8_t)sub_1402a6b60(v3 == 1 ? v3 : (uint64_t)local_58 - (uint64_t)local_20 + 40 + v3) != 0 ? v4 : (uint64_t)&g_14678d1ba,   &v2);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(18, (uint8_t)sub_1402a6b60(v3 == 1 ? v3 : (uint64_t)local_58 - (uint64_t)local_20 + 40 + v3) != 0 ? v4 : (uint64_t)&g_14678d1ba,   &v2);
     }
     *(uint32_u *)a2 = v2;
     v5 = local_30;

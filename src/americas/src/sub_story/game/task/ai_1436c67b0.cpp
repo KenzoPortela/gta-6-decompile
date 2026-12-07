@@ -8,5 +8,5 @@
 
 void class_14649aa90::vf63(struct s_140001440_32 *a2)
 {
-    class_14649a570__vf163((struct class_14649a570 *)__noarg, 0xc0a7fd80, 2, a2); return;
+    class_14649a570__vf163(((uint64_t)((struct class_14649a570 *)__noarg)), 0xc0a7fd80, 2, a2); return;
 }

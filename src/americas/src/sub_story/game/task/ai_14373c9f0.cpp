@@ -37,12 +37,12 @@ int32_t class_146357b80::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v3 = v2->f0x9c_32;
-    v4 = sub_144f01400(v3);
+    v4 = ((uint64_t)(sub_144f01400(v3)));
     if (v4 == 0) {
         v5 = v3;
     } else {
         sub_140133280(local_1a, 1, 1);
-        v6 = (struct s_144f3add0_0 *)sub_144f01450(v4 + 16);
+        v6 = (struct s_144f3add0_0 *)sub_144f01450(((struct s_1402112f0_0 *)(v4 + 16)));
         if (v6 != NULL) {
             if ((uint8_t)sub_142cfd4e0(v6) != 0) {
                 sub_140133500(*(uint8_t *)local_1a, *(uint8_t *)&local_1a[1]);

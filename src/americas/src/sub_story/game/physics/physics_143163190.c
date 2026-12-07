@@ -200,7 +200,7 @@ break_b26:
     }
     *(uint32_u *)v33 = v35 + 1;
     *(ptr_u *)(v36 + ((uint64_t)(uint32_t)v35 << 3)) = v1;
-    sub_140644920(local_60, __noarg);
+    ((uint64_t (*)(FD_ANYARGS))sub_140644920)(local_60, __noarg);
     return;
 }
 

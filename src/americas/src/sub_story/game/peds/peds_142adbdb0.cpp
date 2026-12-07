@@ -20,7 +20,7 @@ void class_146324a90::vf5(void *a2)
         v4 = (uint32_t)v1 << 4;
         v5 = 0;
         do {
-            v6 = v3 + v5;
+            v6 = ((char *)(v3)) + v5;
             *(uint128_t *)v6 = v_fadd32x4(v2, *(uint128_u *)v6);
             v5 = v5 + 16;
         } while (v4 != v5);

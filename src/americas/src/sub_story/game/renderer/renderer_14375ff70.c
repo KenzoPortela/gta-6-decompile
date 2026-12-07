@@ -33,7 +33,7 @@ void sub_14375ff70(uint64_t a1, struct s_14375ff70_1 *a2)
                     sub_144d9c130(v7);
                 }
             continue_b9:
-                sub_144d9c130(v4, 56);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 56);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = a2->f0x38_32;

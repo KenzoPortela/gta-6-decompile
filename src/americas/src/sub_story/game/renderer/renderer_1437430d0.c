@@ -17,7 +17,7 @@ void sub_1437430d0(struct s_1437430d0_0 *a1, uint32_t a2)
     v4 = f32_unordered(v2, v3);
     if (f32_lessgreater(v2, v3) || v4) {
         a1->f0x20_32 = (a2 & 0xffffff) | (v1 & 0xff000000);
-        sub_1450b6bd0(a1, (uint8_t)a2); return;
+        ((int8_t (*)(FD_ANYARGS))sub_1450b6bd0)(a1, (uint8_t)a2); return;
     }
     v5 = (float)(int32_t)((v1 >> 8) & 0xff);
     v6 = (float)(int32_t)((a2 >> 8) & 0xff);
@@ -30,5 +30,5 @@ void sub_1437430d0(struct s_1437430d0_0 *a1, uint32_t a2)
         }
     }
     a1->f0x20_32 = (a2 & 0xffffff) | (v1 & 0xff000000);
-    sub_1450b6bd0(a1, (uint8_t)a2); return;
+    ((int8_t (*)(FD_ANYARGS))sub_1450b6bd0)(a1, (uint8_t)a2); return;
 }

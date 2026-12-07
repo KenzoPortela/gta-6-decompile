@@ -36,7 +36,7 @@ void sub_1439ce400(struct s_1439ce400_0 *a1)
         if (v6 != 0) {
             sub_144d9c130(v6);
         }
-        sub_144d9c130(v5, 224);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 224);
     continue_b6:
         v4 = v4 + 16;
     } while (v3 != v4);

@@ -45,7 +45,7 @@ int8_t class_1464f1fd0::vf11(uint64_t a2, struct s_143727ea0_2 *a3)
     v29 = v_add32x4(v28 & u128(0xffff0000ffff, 0xffff0000ffff), v_lshr32x4(v28, 16));
     v30 = (uint8_t)((uint8_t)v_add64x2(v29 & u128(0xffffffff, 0xffffffff), v_lshr64x2(v29, 32)) + (uint8_t)v_add64x2(v26 & u128(0xffffffff, 0xffffffff), v_lshr64x2(v26, 32)) + a3->f0x2c7c_8 + a3->f0x2c7d_8) + ((uint8_t)((uint8_t)v_add64x2(v22 & u128(0xffffffff, 0xffffffff), v_lshr64x2(v22, 32)) + (uint8_t)v_add64x2(v17 & u128(0xffffffff, 0xffffffff), v_lshr64x2(v17, 32)) + a3->f0x2c6e_8 + a3->f0x2c6f_8) + (uint32_t)v3);
     v31 = v30 <= v18 ? v18 : v30;
-    v32 = ((uint32_t)v2 >> 24) + ((uint32_t)sub_141fe9f60(a3->f0x18_64, v3, 11, __noarg)   + v5);
+    v32 = ((uint32_t)v2 >> 24) + ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_141fe9f60)(a3->f0x18_64, v3, 11, __noarg)   + v5);
     v33 = v31 - (v32 <= v4 ? (uint32_t)v4 : (uint32_t)v32);
     if (v33 >= (int32_t)this->f0x20_32) {
         v34 = this->f0x24_32;

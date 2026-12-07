@@ -129,17 +129,17 @@ int32_t sub_14302eff0(struct s_14302eff0_0 *a1, struct s_14302eff0_1 *a2, struct
                 return 1;
             }
             sub_14302f3f0((uint32_t)v9, v1, 1);
-            v10 = sub_14302f400(a2, a3, 1);
+            v10 = ((int32_t (*)(FD_ANYARGS))sub_14302f400)(a2, a3, 1);
             if ((uint8_t)sub_14302f3c0((uint32_t)v10, v1, 2) != 0) {
                 return 2;
             }
             sub_14302f3f0((uint32_t)v10, v1, 2);
-            v11 = sub_14302f470(a2, a3, 2);
+            v11 = ((int32_t (*)(FD_ANYARGS))sub_14302f470)(a2, a3, 2);
             if ((uint8_t)sub_14302f3c0((uint32_t)v11, v1, 3) != 0) {
                 return 4;
             }
             sub_14302f3f0((uint32_t)v11, v1, 3);
-            v12 = sub_140a0ae50(a2, 3, 3);
+            v12 = ((int32_t (*)(FD_ANYARGS))sub_140a0ae50)(a2, 3, 3);
             if ((uint8_t)sub_14302f3c0((uint32_t)v12, v1, 4) != 0) {
                 return 3;
             }

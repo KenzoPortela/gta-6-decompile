@@ -170,7 +170,7 @@ void sub_142d0e2d0(void)
     v1 = *(ptr_u *)&g_147c30a20;
     if (v1 != NULL) {
         sub_14591efb0(v1);
-        sub_144d9c130(v1, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 56);
     }
     *(uint64_u *)&g_147c30a20 = 0;
     return;
@@ -221,12 +221,12 @@ void sub_142d0e3d0(void)
     v1 = *(ptr_u *)&g_149aa53b0;
     if (v1 != NULL) {
         sub_142d0e430(v1);
-        sub_144d9c130(v1, 72);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 72);
         *(uint64_u *)&g_149aa53b0 = 0;
     }
     v2 = *(uint64_u *)&g_1498f6ad8;
     if (v2 != 0) {
-        sub_144d9c130(v2, 1);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 1);
         *(uint64_u *)&g_1498f6ad8 = 0;
     }
     sub_142d0e2d0(); return;
@@ -400,7 +400,7 @@ void sub_142d0e430(struct s_142d0e430_0 *a1)
             if (v46 == NULL) goto continue_b63;
             do {
                 v47 = (struct s_142d0e430_33 *)v46->f0x8_64;
-                sub_144d9c130(v46, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v46, 16);
                 v46 = v47;
             } while (v46 != NULL);
             v45 = a1->f0x38_32;

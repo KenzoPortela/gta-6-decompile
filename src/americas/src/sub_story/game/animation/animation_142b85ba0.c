@@ -144,7 +144,7 @@ void sub_142b85c70(struct s_142b85c70_0 *a1, uint16_t a2, uint64_t a3)
         v8 = (uint32_t)(((uint64_t)a1 - v6) / v7) & 0x1ffff;
         v9 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v8 << 2));
         v10 = (v9 & 0xfffe0000) | v8;
-        if ((uint8_t)sub_1451e64e0(v2, __noarg)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1451e64e0)(v2, __noarg)   == 0) {
             v11 = (struct s_142b85c70_35 *)sub_140651480(*(uint64_u *)&g_14ab56e30, a1, 21, 0, 1, 5);
             if (v11 == NULL) {
                 return;

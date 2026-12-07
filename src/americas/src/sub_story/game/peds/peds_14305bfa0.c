@@ -126,7 +126,7 @@ void sub_14305bfa0(struct s_14305bfa0_0 *a1, void *a2, void *a3, uint128_t a4, u
     *(uint128_t *)local_df8 = v23;
     local_e08 = v_shuffle32x4(v25, v25, 0, 0, 0, 0);
     *(uint128_t *)&local_df8[16] = v22;
-    sub_1453159b0(v24, local_df8, &local_e08, 0);
+    ((void (*)(FD_ANYARGS))sub_1453159b0)(v24, local_df8, &local_e08, 0);
     v24->f0x60_8 = 1;
     *(uint64_u *)&local_8c0[1096] = 0x2007fd3f84;
     *(uint64_u *)&local_8c0[1112] = 0x800d0000;

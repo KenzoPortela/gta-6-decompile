@@ -18,12 +18,12 @@ struct class_14630a1e0 *class_14630a1e0::ctor(void *a2, uint8_t a3, uint8_t a4)
     uint128_t local_38;
 
     ((struct class_146309480 *)((struct class_146309480 *)this))->ctor(54, 0);
-    this->vt = (void *)&g_14630a1e0;
+    this->vt = ((struct class_14630a1e0_vtbl *)((void *)&g_14630a1e0));
     local_48 = *(uint128_u *)a2;
     v1 = sub_1429e11e0(&local_48);
     sub_1429e6d40((uint32_t)v1, a3, a4);
     local_38 = *(uint128_u *)a2;
-    sub_14512af20((void *)this + 24, &local_38);
+    sub_14512af20(((struct s_140007b80_0 *)(((char *)((void *)this)) + 24)), ((struct s_1404372d0_0 *)(&local_38)));
     return this;
 }
 
@@ -37,7 +37,7 @@ struct class_14630a1e0 *class_14630a1e0::vf3()
     struct class_14630a1e0 *v11;
 
     v1 = this->vt->vf6(this);
-    v2 = *(ptr_u *)&g_149e24d78;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e24d78));
     v3 = v2->f0x20_64;
     if ((uint8_t)v1 == 0) {
         for (;;) {
@@ -61,7 +61,7 @@ struct class_14630a1e0 *class_14630a1e0::vf3()
         if (v10 == NULL) {
             __trap("bp");
         }
-        v11 = v10 + v2->f0x8_32 * (uint32_t)v3;
+        v11 = ((struct class_14630a1e0 *)(((char *)(v10)) + v2->f0x8_32 * (uint32_t)v3));
         if (v2->f0x18_64 != 0) {
             sub_14004c030(v2, v11);
         }
@@ -88,12 +88,12 @@ struct class_14630a1e0 *class_14630a1e0::vf3()
         if (v18 == NULL) {
             __trap("bp");
         }
-        v11 = v18 + v2->f0x8_32 * (uint32_t)v3;
+        v11 = ((struct class_14630a1e0 *)(((char *)(v18)) + v2->f0x8_32 * (uint32_t)v3));
         if (v2->f0x18_64 != 0) {
             sub_14004c030(v2, v11);
         }
-        ((struct class_146309480 *)((struct class_146309480 *)v11))->ctor_2(this->f0x8_16, (void *)this + 24);
+        ((struct class_146309480 *)((struct class_146309480 *)v11))->ctor_2(this->f0x8_16, ((struct s_1404372d0_0 *)(((char *)((void *)this)) + 24)));
     }
-    v11->vt = (void *)&g_14630a1e0;
+    v11->vt = ((struct class_14630a1e0_vtbl *)((void *)&g_14630a1e0));
     return v11;
 }

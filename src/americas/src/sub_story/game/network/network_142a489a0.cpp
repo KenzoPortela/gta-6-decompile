@@ -29,7 +29,7 @@ struct s_142a489f0_16 *class_146319ff0::vf7(uint64_t a2)
 {
     struct s_142a489f0_16 *v1;
 
-    v1 = (struct s_142a489f0_16 *)sub_140420340(a2);
+    v1 = (struct s_142a489f0_16 *)sub_140420340(((void *)(a2)));
     v1->f0x54_16 = (v1->f0x54_32 & 0xfffffffb) + ((uint64_t)this->f0x8_8 << 2);
     return v1;
 }
@@ -38,7 +38,7 @@ struct s_142a48a20_16 *class_146319ff0__vf8(uint64_t a1, uint64_t a2)
 {
     struct s_142a48a20_16 *v1;
 
-    v1 = (struct s_142a48a20_16 *)sub_140420340(a2);
+    v1 = (struct s_142a48a20_16 *)sub_140420340(((void *)(a2)));
     v1->f0x54_8 = v1->f0x54_8 & 0xfb;
     return v1;
 }

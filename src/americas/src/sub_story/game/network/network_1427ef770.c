@@ -30,7 +30,7 @@ void sub_1427ef770(struct s_1427ef770_0 *a1)
             v6 = *(ptr_u *)(v3 + v5);
             if (v6 != NULL) {
                 sub_1457a9180(v6->f0x8_64);
-                sub_144d9c130(v6, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 16);
             }
             v5 = v5 + 8;
         } while (v4 != v5);
@@ -44,7 +44,7 @@ void sub_1427ef770(struct s_1427ef770_0 *a1)
             v11 = *(uint64_u *)(v8 + v10);
             if (v11 != 0) {
                 sub_1427ef770(v11);
-                sub_144d9c130(v11, 64);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 64);
             }
             v10 = v10 + 8;
         } while (v9 != v10);

@@ -14,11 +14,11 @@ int32_t class_14649bf20::vf50(struct s_1436c6120_1 *a2)
     uint64_t v1;
     struct s_1436c61f0_32 *v2;
 
-    v1 = class_14649a570__vf50((struct class_14649a570 *)__noarg, a2);
+    v1 = class_14649a570__vf50(((uint64_t)((struct class_14649a570 *)__noarg)), a2);
     if ((uint32_t)v1 != 1) {
         return v1;
     }
-    v2 = *(ptr_u *)&g_14ab769a0;
+    v2 = ((struct s_1404f6530_35 *)(*(ptr_u *)&g_14ab769a0));
     if (v2 == NULL) {
         v1 = 126;
     } else if ((uint8_t)sub_140083270(v2->f0x18c_32) == 0) {

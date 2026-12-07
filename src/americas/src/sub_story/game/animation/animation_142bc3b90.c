@@ -100,7 +100,7 @@ int32_t sub_142bc3b90(void *a1)
                     sub_144d9c130(v27);
                 }
             }
-            sub_144d9c130(v18, 80);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 80);
             goto continue_b64;
         L_b27:
             *(uint8_t *)&g_147bdea50 = 0;

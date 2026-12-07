@@ -11,26 +11,26 @@ struct class_14647a2e0 *class_14647a2e0::deleting_dtor(uint32_t a2)
     uint32_t v2;
     uint64_t v3;
 
-    this->vt = (void *)&g_14647a2e0;
+    this->vt = ((struct class_14647a2e0_vtbl *)((void *)&g_14647a2e0));
     v1 = (struct s_143604fc0_0 *)this->f0x10_64;
     v2 = this->f0xc_32;
     if (v2 != 0) {
         v3 = (uint64_t)v2 * 112;
         do {
             sub_143604fc0(v1);
-            v1 = (void *)v1 + 112;
+            v1 = ((struct s_143604fc0_0 *)(((char *)((void *)v1)) + 112));
             v3 = v3 - 112;
         } while (v3 != 0);
         v1 = (struct s_143604fc0_0 *)this->f0x10_64;
     }
     this->f0xc_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x8_32 = 0;
     this->f0x10_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(this, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 24);
     }
     return this;
 }

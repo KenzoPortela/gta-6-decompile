@@ -39,7 +39,7 @@ void sub_14309e750(struct s_14309e750_0 *a1, struct s_14309e750_1 *a2, void *a3)
         sub_1455db8cc(&g_147f04db8);
         if (*(uint32_u *)&g_147f04db8 == -1) {
             *(uint64_u *)&g_147f04db0 = sub_14061b860(1, 1);
-            sub_1455db934(&g_147f04db8, 1);
+            ((uint64_t (*)(FD_ANYARGS))sub_1455db934)(&g_147f04db8, 1);
         }
     }
     v7 = *(float_u *)(a3 + 460);

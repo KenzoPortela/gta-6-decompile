@@ -16,7 +16,7 @@ struct class_1463ee2a0 *class_1463ee2a0::ctor(struct s_140040120_33 *a2)
     uint128_t v17;
 
     this->f0x8_8 = 0;
-    this->vt = (void *)&g_1463ee2a0;
+    this->vt = ((struct class_1463ee2a0_vtbl *)((void *)&g_1463ee2a0));
     this->f0x10_64 = 0;
     this->f0x18_32 = 0;
     v1 = a2->f0x8_16;
@@ -36,7 +36,7 @@ struct class_1463ee2a0 *class_1463ee2a0::ctor(struct s_140040120_33 *a2)
     v9 = 0;
     v10 = 0;
     do {
-        v11 = v2 + v9;
+        v11 = ((char *)(v2)) + v9;
         v9 = v9 + 32;
         v12 = v_shuffle64x4(zext256_64(v10), zext256_64(v10), 0, 0, 0, 0);
         v13 = concat256_128(v_truncsats32to16x8(v_eq64x4(concat256_128(v_shuffle64x2((uint128_t)((uint64_t)v11 + 24), (uint128_t)((uint64_t)v11 + 28), 0, 2), v_shuffle64x2((uint128_t)((uint64_t)v11 + 16), (uint128_t)((uint64_t)v11 + 20), 0, 2)), v256(0, 0, 0, 0))), v_truncsats32to16x8(v_eq64x4(concat256_128(v_shuffle64x2((uint128_t)((uint64_t)v11 + 8), (uint128_t)((uint64_t)v11 + 12), 0, 2), v_shuffle64x2((uint128_t)(uint64_t)v11, (uint128_t)((uint64_t)v11 + 4), 0, 2)), v256(0, 0, 0, 0))));
@@ -55,7 +55,7 @@ struct class_1463ee2a0 *class_1463ee2a0::ctor(struct s_140040120_33 *a2)
         v21 = (uint32_t)v19 << 2;
         v22 = 0;
         do {
-            *(uint32_u *)(v2 + v22) = *(uint32_u *)(v20 + v22);
+            *(uint32_u *)(((char *)(v2)) + v22) = *(uint32_u *)(((char *)(v20)) + v22);
             v22 = v22 + 4;
         } while (v21 != v22);
     }
@@ -75,7 +75,7 @@ struct class_1463ee2a0 *class_1463ee2a0::vf1(uint32_t a2)
     uint32_t v3, v5, v6, v7, v9;
     bool v11;
 
-    this->vt = (void *)&g_1463ee2a0;
+    this->vt = ((struct class_1463ee2a0_vtbl *)((void *)&g_1463ee2a0));
     if (this->f0x1a_16 != 0) {
         v1 = this->f0x10_64;
         if (v1 != 0) {
@@ -85,7 +85,7 @@ struct class_1463ee2a0 *class_1463ee2a0::vf1(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_148568a78;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_148568a78));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = v2->f0x20_64;
     v5 = ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0x7f000000) | v3) + 0x1000000;

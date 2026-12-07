@@ -47,11 +47,11 @@ int32_t class_146479d10__vf3(uint64_t a1, struct s_1436095f0_1 *a2)
     if (!(((uint32_t)28 >> (v3->f0x30_32 & 0x1f)) & 1)) {
         return 0;
     }
-    v4 = (struct s_1436095f0_35 *)sub_144f96a30(a2->f0x80_64, 28);
+    v4 = (struct s_1436095f0_35 *)((void * (*)(FD_ANYARGS))sub_144f96a30)(a2->f0x80_64, 28);
     if (v4 == NULL) {
         return 0;
     }
-    v5 = (struct s_1436095f0_35 *)sub_144e58940(v2->f0x9c_32, 28);
+    v5 = (struct s_1436095f0_35 *)((void * (*)(FD_ANYARGS))sub_144e58940)(v2->f0x9c_32, 28);
     if (v5 == NULL) {
         return 0;
     }

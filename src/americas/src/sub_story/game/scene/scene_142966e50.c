@@ -380,7 +380,7 @@ void sub_142966ff0(struct s_142966ff0_0 *a1)
                 }
             L_b39:
                 sub_144ed0120(local_a48, 1, v59);
-                sub_144ed0150(&local_940, 1);
+                ((void * (*)(FD_ANYARGS))sub_144ed0150)(&local_940, 1);
                 v46 = *(ptr_u *)&local_ac1[17];
                 *(ptr_u *)&local_a48[120] = &local_940;
                 v34 = *(uint8_t *)&local_ac1[12];

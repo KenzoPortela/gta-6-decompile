@@ -18,7 +18,7 @@ int32_t class_14650a880::vf5(struct s_140086830_43 *a2)
     uint8_t v15;
     uint128_t local_28;
 
-    v1 = sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8);
+    v1 = ((uint64_t)(sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8)));
     v2 = (rbx & 0xffffffffffffff00) | 2;
     if (v1 != 0) {
         v3 = this->f0x12_8;
@@ -31,9 +31,9 @@ int32_t class_14650a880::vf5(struct s_140086830_43 *a2)
         v10 = this->f0x19_8 == 0 ? v9 : v9 | 0x100000;
         v11 = this->f0x1a_8 == 0 ? v10 : v10 | 0x400000000;
         v12 = this->f0x1b_8 == 0 ? v11 : v11 | 0x400000000000;
-        v13 = *(ptr_u *)(*(uint64_u *)&g_14a9ec5b0 + 24);
+        v13 = ((struct s_14057d2e0_33 *)(*(ptr_u *)(*(uint64_u *)&g_14a9ec5b0 + 24)));
         local_28 = 0;
-        v14 = (uint32_t)sub_144ef66d0(v13, v1, v12, 0, __unset(stack_28), __unset(stack_30));
+        v14 = (uint32_t)sub_144ef66d0(v13, ((void *)(v1)), v12, 0, __unset(stack_28), __unset(stack_30));
         if ((int32_t)v14 >= this->f0x10_8) {
             v15 = this->f0x11_8;
             v2 = (rbx & 0xffffffffffffff00) | (uint8_t)(((v14 > v15) & (v15 != 0)) + 1);

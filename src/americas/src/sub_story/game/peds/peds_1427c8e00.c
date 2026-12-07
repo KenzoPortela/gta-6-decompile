@@ -772,7 +772,7 @@ int8_t sub_1427c9b70(uint32_t a1, uint32_t a2, uint32_t a3)
                         v16->f0x8_32 = (uint32_t)sub_1427c2f60(a1);
                         v16->f0x10_32 = (uint32_t)sub_1427c2f60(a1);
                         v26 = v16->f0xc_32;
-                        v27 = sub_1427c8e00(a1, v13, a3,   &v28);
+                        v27 = ((float (*)(FD_ANYARGS))sub_1427c8e00)(a1, v13, a3,   &v28);
                         v29 = v16->f0x4_32;
                         *(uint32_u *)&local_98[32] = (v28 & 0xffffffffffffff00) | 1;
                         v30 = sub_1427c8fd0(v29, v27, 1, v26);
@@ -1046,7 +1046,7 @@ int8_t sub_1427ca080(uint32_t a1, int32_t a2)
         v16->f0x4_32 = v20 - 1;
         v16->f0x8_32 = (uint32_t)sub_1427c2f60(v21);
         v16->f0x10_32 = (uint32_t)sub_1427c2f60(v21);
-        v22 = sub_1427c8fd0(v16->f0x4_32, 0.0, 0, 0.0,   &v23);
+        v22 = ((uint128_t (*)(FD_ANYARGS))sub_1427c8fd0)(v16->f0x4_32, 0.0, 0, 0.0,   &v23);
         v11 = v11 + 4;
         v16->f0xc_32 = v22;
         if (v11 == v9) {

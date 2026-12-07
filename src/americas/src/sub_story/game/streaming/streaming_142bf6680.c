@@ -41,7 +41,7 @@ uint64_t sub_142bf6680(struct s_142bf6680_0 *a1, struct s_142bf6680_1 *a2, uint3
         }
         v3 = (struct s_142bf6680_33 *)sub_144d9f7c0(a2->f0x9c_32);
         if ((uint8_t)a3 == 0) {
-            sub_142bf6860(a1, local_88, a2, insert128(0x40400000, as_u32(f32_max_x86(3.0f, *(float_u *)&g_1491ad5dc)), 0, 32), 1,   &v4);
+            ((void (*)(FD_ANYARGS))sub_142bf6860)(a1, local_88, a2, insert128(0x40400000, as_u32(f32_max_x86(3.0f, *(float_u *)&g_1491ad5dc)), 0, 32), 1,   &v4);
             v5 = as_f32((uint32_t)v4);
         } else {
             if (v3 == NULL) {

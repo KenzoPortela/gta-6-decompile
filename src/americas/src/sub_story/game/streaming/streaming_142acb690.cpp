@@ -14,14 +14,14 @@ int32_t class_14632eee0::vf6()
         return 0;
     }
     v2 = *(uint32_u *)&g_147bd67cc;
-    v3 = (void *)this + 24;
+    v3 = ((char *)((void *)this)) + 24;
     v4 = v3;
     v5 = (uint64_t)v1 << 2;
     while (*(uint32_u *)v4 != v2) {
         if (v5 == 4) {
             return 0;
         }
-        v4 = v4 + 4;
+        v4 = ((char *)(v4)) + 4;
         v5 = v5 - 4;
     }
     return !((((uint64_t)v4 - (uint64_t)v3) >> 33) & 1);

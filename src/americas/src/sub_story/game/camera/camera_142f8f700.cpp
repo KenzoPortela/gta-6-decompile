@@ -55,7 +55,7 @@ void class_1463b4f30::vf28(uint32_t a2, void *a3)
             if ((v6 & (v7 ^ 1)) == 0) {
                 v8 = (struct s_142f8f700_35 *)sub_140a0aa60(v5->f0x9c_32);
                 if (v8 == NULL) {
-                    sub_14052a0c0(*(uint64_u *)&g_14ab56e30, v5, v5->f0xc0_16, 34, 1, 1, 1, 1, 5);
+                    sub_14052a0c0(((struct class_1465a8b10 *)(*(uint64_u *)&g_14ab56e30)), v5, v5->f0xc0_16, 34, 1, 1, 1, 1, 5);
                     v8 = (struct s_142f8f700_35 *)sub_140a0aa60(v5->f0x9c_32);
                     if (v8 == NULL) goto L_b19;
                 }
@@ -67,7 +67,7 @@ void class_1463b4f30::vf28(uint32_t a2, void *a3)
                 }
                 v9 = sub_144eb3780(v5->f0x9c_32);
                 if (v9 != 0) {
-                    sub_14402ad20(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 376), v9);
+                    sub_14402ad20(((struct class_1461fd800 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 376))), v9);
                 }
             }
         }

@@ -8,10 +8,10 @@
 
 struct class_1463cc780 *class_1463cc780::deleting_dtor(uint32_t a2)
 {
-    this->vt = (void *)&g_1463cc780;
-    sub_14068ade0((void *)this + 32);
+    this->vt = ((struct class_1463cc780_vtbl *)((void *)&g_1463cc780));
+    sub_14068ade0(((struct s_140322280_0 *)(((char *)((void *)this)) + 32)));
     if (a2 != 0) {
-        sub_144d9c130(this, 80);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 80);
     }
     return this;
 }

@@ -70,7 +70,7 @@ int8_t sub_14380e1e0(struct s_14380e1e0_0 *a1)
     }
     *(uint32_u *)&local_278[4] = 0;
     if ((uint64_t)local_268 != v4 && v4 != 0) {
-        sub_144d9c130(v4,   &v3);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v4,   &v3);
     }
     if (v6 != 0) {
         return 0;

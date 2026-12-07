@@ -31,7 +31,7 @@ void sub_143478d40(struct class_14640ee90 *a1, struct s_143478d40_1 *a2)
     uint128_t local_58;
     uint128_t local_48;
 
-    sub_14188bf70(a1);
+    sub_14188bf70(((struct s_1409f59d0_0 *)(a1)));
     if ((uint8_t)sub_14188ba30(a1) == 0) {
         return;
     }
@@ -54,7 +54,7 @@ void sub_143478d40(struct class_14640ee90 *a1, struct s_143478d40_1 *a2)
     }
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 141))(v3)   != 0) {
         VCALL(v3, 142)(v3, &local_48);
-        v5 = v_fsub32x4(*(uint128_t *)((void *)a1 + 1152), local_48);
+        v5 = v_fsub32x4(*(uint128_t *)(((char *)((void *)a1)) + 1152), local_48);
         v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
         v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
         v8 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7)));
@@ -64,7 +64,7 @@ void sub_143478d40(struct class_14640ee90 *a1, struct s_143478d40_1 *a2)
         }
     }
     sub_14188c450(a1, &local_98);
-    v10 = (struct s_143478d40_33 *)sub_1414c6fc0(a1);
+    v10 = (struct s_143478d40_33 *)sub_1414c6fc0(((struct class_1465f5630 *)(a1)));
     if (v10 != NULL) {
         if (a1->f0x60b_8 == 1) {
             local_78 = local_98;
@@ -75,14 +75,14 @@ void sub_143478d40(struct class_14640ee90 *a1, struct s_143478d40_1 *a2)
         }
     }
     v11 = a2->f0x9c_32;
-    v12 = *(ptr_u *)(sub_144dd79f0(v11) + 4584);
+    v12 = ((struct s_143478d40_35 *)(*(ptr_u *)(sub_144dd79f0(v11) + 4584)));
     if (v12 == NULL || v12->f0x2af0_32 == 2 || (v3->f0xd0_32 & 0x7ff) != 238) {
         local_68 = local_98;
         VCALL(v4, 144)(v4, a2, &local_68, 0);
     } else {
-        v13 = sub_144d9f7c0(v11);
+        v13 = ((uint64_t)(sub_144d9f7c0(v11)));
         if (v13 != 0) {
-            v14 = sub_144e2d5a0(v13 + 5264, a2, local_7c, 2, 0);
+            v14 = sub_144e2d5a0(((struct s_140341340_1 *)(v13 + 5264)), a2, local_7c, 2, 0);
             v15 = (uint128_t)as_u32(f32_max_x86(a1->f0x6a8_f32, 0.5f) * f32_min_x86(6.0f, as_f32((uint32_t)v14)));
             local_58 = local_98;
             ((struct class_146415300 *)((struct class_146415300 *)v3))->vf148(a2, &local_58, v15);

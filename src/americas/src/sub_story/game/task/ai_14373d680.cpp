@@ -27,16 +27,16 @@ int8_t class_1463586c0::vf4(struct s_14004dc20_0 *a2)
     float v30;
 
     v1 = (struct s_14373d680_32 *)sub_144e6ea00(a2, this->f0x10_32);
-    v2 = sub_144e6ea00(a2, this->f0x14_32);
+    v2 = ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
     if (v1 == NULL || v2 == 0) {
         return 0;
     }
     v3 = v1->f0x9c_32;
-    v4 = sub_144f01400(v3);
+    v4 = ((uint64_t)(sub_144f01400(v3)));
     if (v4 == 0) {
         return 0;
     }
-    v5 = (struct s_14373d680_33 *)sub_144f01450(v4 + 16);
+    v5 = (struct s_14373d680_33 *)sub_144f01450(((struct s_1402112f0_0 *)(v4 + 16)));
     if (v5 == NULL) {
         return 0;
     }
@@ -58,15 +58,15 @@ int8_t class_1463586c0::vf4(struct s_14004dc20_0 *a2)
     v15 = v12 >> 7;
     for (;;) {
         v16 = v15 & v9;
-        v17 = v13 + (uint64_t)v16 * 400;
+        v17 = ((char *)(v13)) + (uint64_t)v16 * 400;
         v18 = *(uint128_t *)v17;
         v19 = movemask8x16(v_eq8x16(v18, v_shuffle8x16(v14, v14, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v19 != 0) {
-            v20 = v17 + 16;
+            v20 = ((char *)(v17)) + 16;
             v21 = (uint16_t)v19;
             do {
                 v22 = ctz32(v21);
-                if (*(uint32_u *)(v20 + (uint64_t)v22 * 24) != v8) goto continue_14373d78e;
+                if (*(uint32_u *)(((char *)(v20)) + (uint64_t)v22 * 24) != v8) goto continue_14373d78e;
                 v23 = (v16 << 4) | v22;
                 v24 = (uint64_t)v13 + (uint64_t)(v23 >> 4) * 400 + (uint64_t)(v22 & 0xf) * 24;
                 v25 = v23 != -1 ? v24 + 16 : 0;
@@ -81,7 +81,7 @@ int8_t class_1463586c0::vf4(struct s_14004dc20_0 *a2)
                 if (v27 == 0) {
                     return 0;
                 }
-                v28 = sub_14068e110(v27 + 1232, 0);
+                v28 = sub_14068e110(((void *)(v27 + 1232)), 0);
                 v29 = (uint32_t)v26 - 1;
                 v30 = *(float_u *)(*(uint64_u *)(v25 + 8) + ((uint64_t)((int32_t)v28 < v29 ? (uint32_t)v28 : (uint32_t)v29) << 2));
                 v31 = sub_145255c10(v1->f0xf8_16, 0.0f, 1.0f);

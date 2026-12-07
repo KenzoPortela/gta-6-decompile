@@ -17,14 +17,14 @@ struct class_1462638b0 *class_1462638b0::ctor_2(struct s_1400016d0_33 *a2, struc
     uint8_t local_38[16];
 
     ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->ctor();
-    this->vt = (void *)&g_1462638b0;
+    this->vt = ((struct class_1462638b0_vtbl *)((void *)&g_1462638b0));
     this->f0x130_32 = 0x1ffff;
     this->f0x10_32 = 175;
-    local_48 = *(uint128_t *)((void *)a3 + 112);
+    local_48 = *(uint128_t *)(((char *)((void *)a3)) + 112);
     sub_144dc3790(&local_48, local_38);
-    sub_140872830(this, local_38, a2, a3);
+    sub_140872830(((struct class_14625c0a0 *)(this)), local_38, a2, a3);
     v1 = a4->f0x30_8;
-    v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3));
+    v2 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3))));
     v3 = (uint32_t)(((uint64_t)a4 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
     this->f0x130_32 = (((uint32_t)v1 & 0x1f) << 17) | v3 | ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) << 5) & 0xffc00000);
     return this;

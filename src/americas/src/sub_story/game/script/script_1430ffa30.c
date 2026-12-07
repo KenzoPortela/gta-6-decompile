@@ -354,7 +354,7 @@ void sub_1430ffed0(struct s_1430ffed0_0 *a1, struct s_1430ffed0_1 *a2)
             v10 = (struct s_1430ffed0_34 *)sub_141408330((void *)a1 + 56, v8);
             v11 = sub_14000b810(v10->f0x9c_32);
             if (v11 != (uint64_t)a2) {
-                sub_1452878e0(v5, *(uint32_u *)(a2->f0x20_64 + 92),   &v12);
+                ((float (*)(FD_ANYARGS))sub_1452878e0)(v5, *(uint32_u *)(a2->f0x20_64 + 92),   &v12);
                 if ((uint32_t)sub_14185fc50(a2, v10, 1, v12) != 0) {
                     sub_1409ea760(v10);
                     v13 = (struct s_1430ffed0_39 *)v5->f0x728_64;

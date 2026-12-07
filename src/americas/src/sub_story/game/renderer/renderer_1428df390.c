@@ -178,7 +178,7 @@ void sub_1428df3f0(struct s_1428df3f0_0 *a1)
     v1 = (struct s_14236ed60_0 *)a1->f0x50_64;
     if (v1 != NULL) {
         sub_14236ed60(v1);
-        sub_144d9c130(v1, 120);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 120);
         a1->f0x50_64 = 0;
     }
     *(uint128_u *)((void *)a1 + 196) = 0;
@@ -729,7 +729,7 @@ int32_t sub_1428dffa0(void *a1)
         v2 = 0;
         v4 = 0;
         do {
-            sub_1405dd3c0(v1, (uint32_t)v3,   &v5);
+            ((void (*)(FD_ANYARGS))sub_1405dd3c0)(v1, (uint32_t)v3,   &v5);
             v1 = *(ptr_u *)a1;
             if ((uint8_t)v5 != 0) {
                 v6 = (uint32_t)sub_145321620(v1->f0x120_64 + v4);
@@ -1261,11 +1261,11 @@ void sub_1428e0440(void)
                 local_138 = v49;
                 v77 = as_f32((uint32_t)sub_141fb3900(&local_138, v4));
             }
-            sub_1404f4d40(v48, local_160,   &v78);
+            ((void (*)(FD_ANYARGS))sub_1404f4d40)(v48, local_160,   &v78);
             if (v54 == 0) {
                 v79 = 1.0f;
             } else {
-                sub_1428e1880(  &v80);
+                ((void (*)(FD_ANYARGS))sub_1428e1880)(  &v80);
                 v79 = as_f32((uint32_t)v80);
             }
             v81 = as_f32(rsqrtss(as_u32(v66)));
@@ -3476,7 +3476,7 @@ void sub_1428e4500(void)
         sub_1428e4540(v1);
         v2 = *(uint64_u *)&g_149188c60;
         if (v2 != 0) {
-            sub_144d9c130(v2, 160);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 160);
         }
         *(uint64_u *)&g_149188c60 = 0;
     }
@@ -5614,7 +5614,7 @@ void sub_1428e8350(void)
         sub_1428e8390(v1);
         v2 = *(uint64_u *)&g_149e24e70;
         if (v2 != 0) {
-            sub_144d9c130(v2, 160);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 160);
         }
         *(uint64_u *)&g_149e24e70 = 0;
     }
@@ -5638,7 +5638,7 @@ void sub_1428e83c0(void)
         sub_1428e8400(v1);
         v2 = *(uint64_u *)&g_147b943c8;
         if (v2 != 0) {
-            sub_144d9c130(v2, 88);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 88);
         }
         *(uint64_u *)&g_147b943c8 = 0;
     }

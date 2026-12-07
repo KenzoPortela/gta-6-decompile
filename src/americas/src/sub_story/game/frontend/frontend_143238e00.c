@@ -37,7 +37,7 @@ void sub_143238e00(uint32_t a1, uint128_t a2)
                 v7 = v6 + a1;
                 v8 = *(uint32_u *)&g_148012a2c;
                 *(uint32_u *)&g_148012a3c = v7;
-                sub_14526a080(v8, insert128(a2, as_u32((float)v7 / (float)(int64_t)(uint64_t)v5), 0, 32),   &v9);
+                ((uint64_t (*)(FD_ANYARGS))sub_14526a080)(v8, insert128(a2, as_u32((float)v7 / (float)(int64_t)(uint64_t)v5), 0, 32),   &v9);
                 v10 = *(float_u *)&g_148012a24;
                 v11 = f32_fma(as_f32((uint32_t)v9), v2 - v10, v10);
                 v12 = *(float_u *)&g_1498c16cc;

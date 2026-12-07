@@ -15,7 +15,7 @@ uint64_t sub_14380b920(struct s_14380b920_0 *a1)
     if (v1 != NULL) {
         v2 = sub_1450e1760(sub_1450e17d0(v1, 0), 0, 0xffffffff);
         if ((uint32_t)v2 != -1) {
-            return sub_14528e900(a1, (uint32_t)v2, 255);
+            return ((uint64_t (*)(FD_ANYARGS))sub_14528e900)(a1, (uint32_t)v2, 255);
         }
     }
     return 0;

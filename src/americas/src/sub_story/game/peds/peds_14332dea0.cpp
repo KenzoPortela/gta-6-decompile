@@ -4,7 +4,7 @@
 
 struct class_1463ee7e0 *class_1463ee7e0::ctor(uint32_t a2, uint32_t a3, uint32_t a4)
 {
-    this->vt = (void *)&g_1463ee7e0;
+    this->vt = ((struct class_1463ee7e0_vtbl *)((void *)&g_1463ee7e0));
     this->f0x10_32 = a2;
     this->f0x14_32 = a3;
     this->f0x18_32 = a4;

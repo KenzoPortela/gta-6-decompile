@@ -31,11 +31,11 @@ float class_1462f8ca0::vf23()
                 return as_f32((uint32_t)0x3f800000);
             }
         }
-        v3 = *(float_u *)(sub_140388c40(this) + 64);
+        v3 = *(float_u *)(((char *)(sub_140388c40(((struct s_14026efb0_33 *)(this))))) + 64);
         v4 = this->vt->vf72(this);
         v5 = sub_144dc06d0(this->f0xe0_32, *(uint32_u *)&g_14a943768);
         v2 = ((struct class_1462f76c0 *)((struct class_1462f76c0 *)this))->vf23();
-        if ((uint8_t)sub_14129d230(this) != 0) {
+        if ((uint8_t)sub_14129d230(((struct s_14026efb0_33 *)(this))) != 0) {
             v6 = (float)(int64_t)(uint64_t)(uint32_t)v5 * 0.001f;
             if (v6 > 1.0f) {
                 v7 = v3 / as_f32((uint32_t)v4);

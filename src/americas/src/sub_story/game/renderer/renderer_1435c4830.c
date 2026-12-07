@@ -37,7 +37,7 @@ int32_t sub_1435c4840(void)
             if (v4 == NULL) goto continue_b5;
             do {
                 v5 = (struct s_1435c4840_32 *)v4->f0x20_64;
-                sub_144d9c130(v4, 48);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 48);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = *(uint32_u *)&g_14ab3ccd8;
@@ -61,7 +61,7 @@ int32_t sub_1435c4840(void)
             if (v10 == NULL) goto continue_b13;
             do {
                 v11 = (struct s_1435c4840_33 *)v10->f0xc8_64;
-                sub_144d9c130(v10, 208);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 208);
                 v10 = v11;
             } while (v10 != NULL);
             v9 = *(uint32_u *)&g_14ab3cd08;
@@ -85,7 +85,7 @@ int32_t sub_1435c4840(void)
             if (v16 == NULL) goto continue_b21;
             do {
                 v17 = (struct s_1435c4840_34 *)v16->f0x2a8_64;
-                sub_144d9c130(v16, 176);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 176);
                 v16 = v17;
             } while (v16 != NULL);
             v15 = *(uint32_u *)&g_14ab3cd20;
@@ -109,7 +109,7 @@ int32_t sub_1435c4840(void)
             if (v22 == NULL) goto continue_b29;
             do {
                 v23 = (struct s_1435c4840_35 *)v22->f0x38_64;
-                sub_144d9c130(v22, 64);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v22, 64);
                 v22 = v23;
             } while (v22 != NULL);
             v21 = *(uint32_u *)&g_14ab3cd38;
@@ -133,7 +133,7 @@ int32_t sub_1435c4840(void)
             if (v28 == NULL) goto continue_b37;
             do {
                 v29 = (struct s_1435c4840_36 *)v28->f0x90_64;
-                sub_144d9c130(v28, 152);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v28, 152);
                 v28 = v29;
             } while (v28 != NULL);
             v27 = *(uint32_u *)&g_14ab3cd50;
@@ -158,7 +158,7 @@ int32_t sub_1435c4840(void)
             do {
                 v35 = (struct s_1435c4840_37 *)v34->f0x28_64;
                 sub_1457a7180(v34->f0x10_64, v34->f0x1a_16);
-                sub_144d9c130(v34, 48);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v34, 48);
                 v34 = v35;
             } while (v34 != NULL);
             v33 = *(uint32_u *)&g_14ab3ccf0;

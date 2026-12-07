@@ -18,14 +18,14 @@ struct class_146309d00 *class_146309d00::ctor(uint32_t a2)
     void *v4;
 
     ((struct class_146309480 *)((struct class_146309480 *)this))->ctor(22, 0xffffffff);
-    this->vt = (void *)&g_146309d00;
-    v1 = *(ptr_u *)&g_149e576c8;
+    this->vt = ((struct class_146309d00_vtbl *)((void *)&g_146309d00));
+    v1 = ((struct s_140001440_34 *)(*(ptr_u *)&g_149e576c8));
     v2 = a2 >> 8;
     v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));
     if ((~v3 & v1->f0x30_32) == 0 && ((v3 ^ (a2 << 24)) & 0x7f000000) == 0) {
         v4 = (void *)v1->f0x0_64;
         if (v4 != NULL) {
-            sub_145483220(v4 + v2 * v1->f0x8_32, 4, 4, 0);
+            sub_145483220(((struct s_1407c0290_34 *)(((char *)(v4)) + v2 * v1->f0x8_32)), 4, 4, 0);
             this->f0x10_32 = a2;
         }
     }
@@ -42,7 +42,7 @@ struct class_146309d00 *class_146309d00::vf3()
     struct class_146309d00 *v11;
 
     v1 = this->vt->vf6(this);
-    v2 = *(ptr_u *)&g_149e24d78;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e24d78));
     v3 = v2->f0x20_64;
     if ((uint8_t)v1 == 0) {
         for (;;) {
@@ -66,7 +66,7 @@ struct class_146309d00 *class_146309d00::vf3()
         if (v10 == NULL) {
             __trap("bp");
         }
-        v11 = v10 + v2->f0x8_32 * (uint32_t)v3;
+        v11 = ((struct class_146309d00 *)(((char *)(v10)) + v2->f0x8_32 * (uint32_t)v3));
         if (v2->f0x18_64 != 0) {
             sub_14004c030(v2, v11);
         }
@@ -93,12 +93,12 @@ struct class_146309d00 *class_146309d00::vf3()
         if (v18 == NULL) {
             __trap("bp");
         }
-        v11 = v18 + v2->f0x8_32 * (uint32_t)v3;
+        v11 = ((struct class_146309d00 *)(((char *)(v18)) + v2->f0x8_32 * (uint32_t)v3));
         if (v2->f0x18_64 != 0) {
             sub_14004c030(v2, v11);
         }
-        ((struct class_146309480 *)((struct class_146309480 *)v11))->ctor_2(this->f0x8_16, (void *)this + 24);
+        ((struct class_146309480 *)((struct class_146309480 *)v11))->ctor_2(this->f0x8_16, ((struct s_1404372d0_0 *)(((char *)((void *)this)) + 24)));
     }
-    v11->vt = (void *)&g_146309d00;
+    v11->vt = ((struct class_146309d00_vtbl *)((void *)&g_146309d00));
     return v11;
 }

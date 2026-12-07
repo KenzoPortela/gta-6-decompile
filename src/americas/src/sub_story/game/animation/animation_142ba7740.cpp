@@ -20,7 +20,7 @@ int8_t class_14633c140::vf36(uint32_t a2)
         v3 = 0;
         return v3 & (uint8_t)v1;
     }
-    v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+    v4 = ((struct s_140002320_36 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
     if (v4 == NULL) {
         v3 = 0;
         return v3 & (uint8_t)v1;
@@ -42,7 +42,7 @@ int8_t class_14633c140::vf36(uint32_t a2)
         return v3 & (uint8_t)v7;
     }
     v9 = (uint32_t)v2 * v4->f0x8_32;
-    v10 = *(ptr_u *)&g_14ab7ef10;
+    v10 = ((struct class_1463d1380 *)(*(ptr_u *)&g_14ab7ef10));
     v11 = v10->vt->vf33(v10, v8 + v9, a2, v9);
     v3 = 1;
     return v3 & (uint8_t)v11;

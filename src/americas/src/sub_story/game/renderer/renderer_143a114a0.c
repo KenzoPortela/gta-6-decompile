@@ -18,7 +18,7 @@ int8_t sub_143a114a0(struct s_143a114a0_0 *a1, struct s_143a114a0_1 *a2)
             v2 = a2->f0x124_32;
             v3 = *(uint8_t *)a1->f0x8_64 == 0 ? v2 : v2 | 0x80000;
             a2->f0x124_32 = v3 | 0x200000;
-            sub_1410ce880(a2, (uint8_t)v3);
+            ((int32_t (*)(FD_ANYARGS))sub_1410ce880)(a2, (uint8_t)v3);
         }
     }
     return 1;

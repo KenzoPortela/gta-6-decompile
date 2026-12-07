@@ -155,7 +155,7 @@ int32_t sub_142bc5cf0(void)
             v6->f0x8_32 = 0;
             v6->f0x10_64 = 0;
             sub_144fefc30(v6);
-            sub_144d9c130(v6, 104);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 104);
             v25 = *(uint32_u *)&g_147bdf348;
             v5 = (struct s_142bc5cf0_32 *)v5->f0x10_64;
             if (v5 != NULL) continue;

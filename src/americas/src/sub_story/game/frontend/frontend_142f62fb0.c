@@ -35,7 +35,7 @@ void sub_142f62fb0(struct s_142f62fb0_0 *a1)
                 if (v8 != 0) {
                     sub_144d9c130(v8);
                 }
-                sub_144d9c130(v7, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 40);
                 v4 = v4 - 1;
                 v7 = v9;
             } while (v7 != NULL);
@@ -63,7 +63,7 @@ void sub_142f62fb0(struct s_142f62fb0_0 *a1)
                 if (v17 != 0) {
                     sub_144d9c130(v17);
                 }
-                sub_144d9c130(v16, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 40);
                 v13 = v13 - 1;
                 v16 = v18;
             } while (v16 != NULL);
@@ -91,7 +91,7 @@ void sub_142f62fb0(struct s_142f62fb0_0 *a1)
                 if (v26 != 0) {
                     sub_144d9c130(v26);
                 }
-                sub_144d9c130(v25, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v25, 40);
                 v22 = v22 - 1;
                 v25 = v27;
             } while (v25 != NULL);
@@ -119,7 +119,7 @@ void sub_142f62fb0(struct s_142f62fb0_0 *a1)
                 if (v35 != 0) {
                     sub_144d9c130(v35);
                 }
-                sub_144d9c130(v34, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v34, 40);
                 v31 = v31 - 1;
                 v34 = v36;
             } while (v34 != NULL);
@@ -147,7 +147,7 @@ void sub_142f62fb0(struct s_142f62fb0_0 *a1)
                 if (v44 != 0) {
                     sub_144d9c130(v44);
                 }
-                sub_144d9c130(v43, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v43, 40);
                 v40 = v40 - 1;
                 v43 = v45;
             } while (v43 != NULL);
@@ -175,7 +175,7 @@ void sub_142f62fb0(struct s_142f62fb0_0 *a1)
                 if (v53 != 0) {
                     sub_144d9c130(v53);
                 }
-                sub_144d9c130(v52, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v52, 40);
                 v49 = v49 - 1;
                 v52 = v54;
             } while (v52 != NULL);
@@ -206,7 +206,7 @@ void sub_142f62fb0(struct s_142f62fb0_0 *a1)
             if (v62 != 0) {
                 sub_144d9c130(v62);
             }
-            sub_144d9c130(v61, 40);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v61, 40);
             v58 = v58 - 1;
             v61 = v63;
         } while (v61 != NULL);

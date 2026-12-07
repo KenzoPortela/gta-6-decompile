@@ -38,7 +38,7 @@ int8_t sub_142ee5aa0(uint8_t a1, void *a2, uint32_t a3, uint8_t a4, uint8_t a5, 
         *(uint8_t *)&local_34[9] = v3;
         *(uint8_t *)&local_34[10] = v5;
         *(uint8_t *)&local_34[11] = 1;
-        sub_142edd3c0(v2, local_34, v4);
+        ((void (*)(FD_ANYARGS))sub_142edd3c0)(v2, local_34, v4);
     }
     return 1;
 }

@@ -205,7 +205,7 @@ void sub_1430ff410(struct s_1430ff410_0 *a1)
             v18 = (*(uint32_u *)(v15->f0x28_64 + ((uint64_t)v17 << 2)) & 0xfffe0000) | v17;
             *(uint32_u *)(v12 + 52) = v18;
             *(uint32_u *)(v12 + 48) = a1->f0x2b0_32;
-            sub_145285ab0(local_788, __noarg);
+            ((struct s_145285ab0_0 * (*)(FD_ANYARGS))sub_145285ab0)(local_788, __noarg);
             *(uint16_u *)&local_508[1200] = 16;
             sub_1452859f0(a1, local_788, a1->f0x40_32);
             v19 = (void *)a1 + 736;

@@ -20,12 +20,12 @@ struct s_140247e70_32 *class_14647bb40::vf8()
     v256_t v21, v22, v24, v26, v27, v30, v32, v35, v36, v64, v65, v67, v69, v70, v73, v75, v78, v79;
     struct s_143650980_32 *v82;
 
-    v1 = (struct s_143650980_16 *)sub_1422421d0(this);
+    v1 = (struct s_143650980_16 *)sub_1422421d0(((struct class_14647ba30 *)(this)));
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, 0x1d557a75)   == 0) {
         return v1;
     }
     if ((void *)v1 == this) {
-        sub_140c58d20(v1);
+        sub_140c58d20(((struct class_14647bb40 *)(v1)));
         return v1;
     }
     v2 = v1->f0x1c_32;
@@ -38,7 +38,7 @@ struct s_140247e70_32 *class_14647bb40::vf8()
             v1->f0x1c_32 = v5;
             v4 = v5;
         }
-        v3 = v3 + 8;
+        v3 = ((char *)(v3)) + 8;
     }
     v6 = this->f0x1c_32;
     if (v6 == 0) {
@@ -132,10 +132,10 @@ struct s_140247e70_32 *class_14647bb40::vf8()
             }
             v44 = (void *)(v40 + (v42 << 3));
             *(uint32_u *)v44 = v39;
-            *(uint32_u *)(v44 + 4) = *(uint32_u *)(v38 + 4);
+            *(uint32_u *)(((char *)(v44)) + 4) = *(uint32_u *)(((char *)(v38)) + 4);
             v15 = v15 - 1;
         continue_b37:
-            v38 = v38 + 8;
+            v38 = ((char *)(v38)) + 8;
         } while (v15 != 0);
         v7 = this->f0x1c_32;
     }
@@ -151,7 +151,7 @@ L_b40:
             v1->f0x2c_32 = v48;
             v47 = v48;
         }
-        v46 = v46 + 8;
+        v46 = ((char *)(v46)) + 8;
     }
     v49 = this->f0x2c_32;
     if (v49 == 0) {
@@ -230,7 +230,7 @@ L_b40:
             if (v80 == 0) {
                 v81 = 0;
                 v1->f0x2c_32 = v81;
-                sub_140c58d20(v1);
+                sub_140c58d20(((struct class_14647bb40 *)(v1)));
                 return v1;
             }
             v58 = v80;
@@ -248,14 +248,14 @@ L_b40:
             }
             v88 = (void *)(v84 + (v86 << 3));
             *(uint32_u *)v88 = v83;
-            *(uint8_t *)(v88 + 4) = v82->f0x4_8;
+            *(uint8_t *)(((char *)(v88)) + 4) = v82->f0x4_8;
             v58 = v58 - 1;
         continue_b75:
-            v82 = (void *)v82 + 8;
+            v82 = ((struct s_1400554e0_0 *)(((char *)((void *)v82)) + 8));
         } while (v58 != 0);
         v89 = this->f0x2c_32;
         v1->f0x2c_32 = v89;
     }
-    sub_140c58d20(v1);
+    sub_140c58d20(((struct class_14647bb40 *)(v1)));
     return v1;
 }

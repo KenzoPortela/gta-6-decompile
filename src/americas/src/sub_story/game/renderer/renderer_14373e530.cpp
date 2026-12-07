@@ -19,8 +19,8 @@ uint64_t class_146476fb0::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = (struct s_14373e530_33 *)sub_144f01400(v1->f0x9c_32);
         if (v2 != NULL) {
-            local_18 = *(uint128_u *)((void *)this + 20);
-            v3 = sub_144fdf380(*(uint32_u *)(v2->f0x68_64 + 156), &local_18);
+            local_18 = *(uint128_u *)(((char *)((void *)this)) + 20);
+            v3 = sub_144fdf380(*(uint32_u *)(v2->f0x68_64 + 156), ((struct s_14007c4d0_32 *)(&local_18)));
             return v3;
         }
     }

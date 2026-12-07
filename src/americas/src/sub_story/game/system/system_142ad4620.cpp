@@ -30,14 +30,14 @@ int32_t class_14632dfd0::vf7(void *a2, void *a3, uint64_t a4, uint64_t a5)
         v2 = (struct s_142ad4620_32 *)a5;
         v3 = *(uint32_u *)a3;
         if (v3 == 0x69e56252) {
-            local_38 = *(uint128_t *)(v1 + 112);
+            local_38 = *(uint128_t *)(((char *)(v1)) + 112);
             if ((uint8_t)sub_141fc2710(v2, &local_38, 0.0) != 0) {
                 return 2;
             }
             if ((uint8_t)sub_144f862f0() != 0) {
                 return ((struct class_1463258e0 *)((struct class_1463258e0 *)this))->vf7(a2, a3, __noarg, a5);
             }
-            v4 = *(uint128_t *)((void *)v2 + 144);
+            v4 = *(uint128_t *)(((char *)((void *)v2)) + 144);
             v5 = u128(0x3f0000003f000000, 0x3f0000003f000000);
             v6 = (uint64_t)local_48;
             v7 = v2->f0x88_32;
@@ -45,21 +45,21 @@ int32_t class_14632dfd0::vf7(void *a2, void *a3, uint64_t a4, uint64_t a5)
             if (v3 != 0xe4df46d5) {
                 return ((struct class_1463258e0 *)((struct class_1463258e0 *)this))->vf7(a2, a3, __noarg, a5);
             }
-            local_58 = *(uint128_t *)(v1 + 112);
+            local_58 = *(uint128_t *)(((char *)(v1)) + 112);
             if ((uint8_t)sub_141fc2710(v2, &local_58, 0.0) != 0) {
                 return 2;
             }
             if ((uint8_t)sub_144f862f0() != 0) {
                 return ((struct class_1463258e0 *)((struct class_1463258e0 *)this))->vf7(a2, a3, __noarg, a5);
             }
-            v4 = *(uint128_t *)((void *)v2 + 144);
+            v4 = *(uint128_t *)(((char *)((void *)v2)) + 144);
             v5 = u128(0x3f0000003f000000, 0x3f0000003f000000);
             v6 = (uint64_t)local_68;
             v7 = v2->f0x88_32;
         }
-        v8 = v_fmul32x4(v_fadd32x4(v4, *(uint128_u *)((void *)v2 + 160)), v5);
+        v8 = v_fmul32x4(v_fadd32x4(v4, *(uint128_u *)(((char *)((void *)v2)) + 160)), v5);
         *(uint128_t *)v6 = v_shuffle32x4(v8, v8, 1, 2, 6, 7);
-        if ((uint8_t)sub_144e3bf50(v8, v6, v7) != 0) {
+        if ((uint8_t)sub_144e3bf50(v8, ((void *)(v6)), v7) != 0) {
             return 10;
         }
         return ((struct class_1463258e0 *)((struct class_1463258e0 *)this))->vf7(a2, a3, __noarg, a5);

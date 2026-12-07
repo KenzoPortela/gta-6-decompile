@@ -578,7 +578,7 @@ void sub_142a188c0(struct s_142a188c0_0 *a1, struct s_142a188c0_1 *a2)
         *(uint64_u *)local_70 = v6;
         a1->f0x44_32 = 0;
         if (v5 != 0) {
-            sub_144d9c130(v5, 0);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 0);
         }
     } else {
         *(uint32_u *)local_70 = v4;

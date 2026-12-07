@@ -52,7 +52,7 @@ void sub_14383dee0(struct s_14383dee0_0 *a1, uint32_t a2, void *a3, uint8_t a4)
             v6 = (struct s_14383dee0_32 *)sub_145033e90(v5);
             v7 = v6->f0x10_32;
             local_b8 = *(uint128_t *)v6;
-            sub_144edcc50(&local_b8, v7, 1,   &v8);
+            ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_b8, v7, 1,   &v8);
             *(uint32_u *)a3 = v8;
             return;
         }

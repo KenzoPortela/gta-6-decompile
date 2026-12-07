@@ -17,6 +17,6 @@ void sub_143313130(uint64_t a1, struct s_143313130_1 *a2)
     sub_1401807d0(local_1c, v2, a2->f0x10_32, 0);
     sub_141795010(local_1c, 1);
     sub_1401807d0(local_28, v2, 0, 0);
-    sub_141795010(local_28, 1, 0, 0);
+    ((void (*)(FD_ANYARGS))sub_141795010)(local_28, 1, 0, 0);
     return;
 }

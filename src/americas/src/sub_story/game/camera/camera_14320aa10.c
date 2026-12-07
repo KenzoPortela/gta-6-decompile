@@ -141,7 +141,7 @@ void sub_14320ac80(struct s_14320ac80_0 *a1, uint128_t a2)
     } else {
         v12 = (uint8_t)sub_140a422f0(sub_144e2d5a0((void *)v2 + 5264, v2->f0x8_64 & 0xfffffffffffffff0, local_5c, 0, 0));
     }
-    sub_144edcf90(a1->f0x9c_32, v12,   &v13);
+    ((void (*)(FD_ANYARGS))sub_144edcf90)(a1->f0x9c_32, v12,   &v13);
     local_64 = as_u32(f32_min_x86(v6, as_f32((uint32_t)v13) * 0.1f));
     sub_14017c310(v4, 0xbde3b9d1, &local_64, 10);
     return;

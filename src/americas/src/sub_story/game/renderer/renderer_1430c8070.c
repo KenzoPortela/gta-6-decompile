@@ -43,7 +43,7 @@ int8_t sub_1430c8070(struct s_1430c8070_0 *a1, uint32_t a2, void *a3, uint32_t a
                 v8 = v7->f0x8_32;
                 v9 = (uint32_t)(((uint64_t)a1 - v7->f0x0_64) / v8) & 0x1ffff;
                 v10 = (((uint32_t)v6 & 0x1f) << 17) | v9 | ((*(uint32_u *)(v7->f0x28_64 + ((uint64_t)v9 << 2)) << 5) & 0xffc00000);
-                sub_1404f9e40(v1, v10, v10, v8, v2);
+                ((uint64_t (*)(FD_ANYARGS))sub_1404f9e40)(v1, v10, v10, v8, v2);
             }
         }
     }

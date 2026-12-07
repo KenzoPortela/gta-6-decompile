@@ -10,7 +10,7 @@ struct class_14639eeb0 *class_14639eeb0::vf2()
 
     v1 = (struct class_14639eeb0 *)sub_144f97130(24);
     if (v1 != NULL) {
-        v1->vt = (void *)&g_14639eeb0;
+        v1->vt = ((struct class_14639eeb0_vtbl *)((void *)&g_14639eeb0));
         v1->f0x8_64 = this->f0x8_64;
         v1->f0x10_8 = this->f0x10_8;
     }

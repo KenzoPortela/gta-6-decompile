@@ -48,7 +48,7 @@ int32_t class_146347a40::vf6(struct s_14046d820_33 *a2)
 struct class_146347430 *class_146347430::ctor(struct class_146347a40 *a2, struct s_1400016d0_33 *a3)
 {
     ((struct class_146347340 *)((struct class_146347340 *)this))->ctor(a3);
-    this->vt = (void *)&g_146347430;
+    this->vt = ((struct class_146347430_vtbl *)((void *)&g_146347430));
     this->f0x20_64 = (uint64_t)a2;
     this->f0x28_32 = 0xffffffff;
     this->f0x30_64 = 30;

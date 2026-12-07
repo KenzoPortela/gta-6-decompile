@@ -16,7 +16,7 @@ void class_1463d75f0::vf4()
         v3 = (uint64_t)v1 << 1;
         v4 = 0;
         do {
-            v5 = (void *)sub_145297a90(*(uint16_u *)(v2 + v4));
+            v5 = (void *)sub_145297a90(*(uint16_u *)(((char *)(v2)) + v4));
             VCALL(v5, 4)(v5);
             v4 = v4 + 2;
         } while (v3 != v4);

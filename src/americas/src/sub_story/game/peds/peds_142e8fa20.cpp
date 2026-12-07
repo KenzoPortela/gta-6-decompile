@@ -12,5 +12,5 @@ void *class_1462eb320::vf1(uint64_t a2)
     if (v1 == NULL) {
         return v1;
     }
-    return VCALL(v1, 1)(v1, a2);
+    return ((void *)(VCALL(v1, 1)(v1, a2)));
 }

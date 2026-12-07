@@ -11,14 +11,14 @@
 struct class_1464e2cf0 *class_1464e2cf0::ctor_2(struct s_1400beae0_2 *a2, struct s_1404e9720_34 *a3)
 {
     ((struct class_1464e27d0 *)((struct class_1464e27d0 *)this))->ctor(0x476fd113, a2, a3);
-    this->vt = (void *)&g_1464e2cf0;
+    this->vt = ((struct class_1464e2cf0_vtbl *)((void *)&g_1464e2cf0));
     return this;
 }
 
 struct class_1464e27d0 *class_1464e27d0::ctor(uint32_t a2, struct s_1400beae0_2 *a3, struct s_1404e9720_34 *a4)
 {
     ((struct class_146488ca0 *)((struct class_146488ca0 *)this))->ctor(a2, a3, a4);
-    this->vt = (void *)&g_1464e27d0;
+    this->vt = ((struct class_1464e27d0_vtbl *)((void *)&g_1464e27d0));
     this->f0x980_8 = 0;
     return this;
 }

@@ -41,7 +41,7 @@ uint64_t class_1463a27d0::vf18(uint64_t a2, struct s_142efab10_2 *a3)
             *(uint8_t *)local_48 = v3 ^ 1;
             *(ptr_u *)&local_48[8] = a3;
             *(uint32_u *)&local_48[16] = v4;
-            v2 = (struct s_140047dc0_0 *)sub_1402e5b80(4, local_30);
+            v2 = (struct s_140047dc0_0 *)sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_30)));
         }
     }
     return (uint64_t)v2;

@@ -23,7 +23,7 @@ void class_146365600::vf19(struct s_14004dc20_0 *a2)
         if (v2 != NULL) {
             v3 = (struct s_142cc6870_34 *)sub_140083360(v2->f0x20_32);
             if (v3 != NULL) {
-                sub_142dfc2b0(v3->f0x3e4_32, v3->f0x3e8_64, v1); return;
+                sub_142dfc2b0(v3->f0x3e4_32, ((void *)(v3->f0x3e8_64)), v1); return;
             }
         }
     }

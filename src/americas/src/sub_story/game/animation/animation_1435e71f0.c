@@ -42,13 +42,13 @@ void sub_1435e7250(struct s_1435e7250_0 *a1, struct s_1435e7250_1 *a2, uint8_t a
             if (v2 != 0) {
                 a2->f0x30_32 = a2->f0x30_32 | v1;
             } else {
-                sub_1455db994(1);
+                ((void (*)(FD_ANYARGS))sub_1455db994)(1);
                 a2->f0x30_32 = a2->f0x30_32 | v1;
             }
         } else if (v2 != 0) {
             a2->f0x30_32 = a2->f0x30_32 & ~v1;
         } else {
-            sub_1455db994(1);
+            ((void (*)(FD_ANYARGS))sub_1455db994)(1);
             a2->f0x30_32 = a2->f0x30_32 & ~v1;
         }
     } else {

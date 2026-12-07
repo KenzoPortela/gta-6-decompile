@@ -21,7 +21,7 @@ void class_146374db0::vf10(struct s_140001440_32 *a2)
     if (v2 == NULL) {
         return;
     }
-    *(uint128_t *)((void *)v2 + 48) = 0;
+    *(uint128_t *)(((char *)((void *)v2)) + 48) = 0;
     if (this->f0x28_8 == 1) {
         v3 = v2->f0xf0_64;
         if (v3 != 0) {

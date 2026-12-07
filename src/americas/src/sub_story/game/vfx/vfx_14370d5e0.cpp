@@ -33,7 +33,7 @@ int32_t class_1464fe0f0::vf4(struct s_14004dc20_0 *a2)
         v4 = this->f0x18_32;
         v5 = v3 == NULL;
         if (v5 || this->f0x1c_8 == 0) {
-            local_38 = *(uint128_t *)((void *)v1 + 112);
+            local_38 = *(uint128_t *)(((char *)((void *)v1)) + 112);
             sub_144dc3790(&local_38, local_58);
             if (v5) {
                 v6 = 0x1ffff;
@@ -45,10 +45,10 @@ int32_t class_1464fe0f0::vf4(struct s_14004dc20_0 *a2)
                 sub_140019da0(v7->f0xcc00_32, &local_5c);
                 v4 = local_5c;
             }
-            local_48 = *(uint128_t *)((void *)v1 + 112);
+            local_48 = *(uint128_t *)(((char *)((void *)v1)) + 112);
             sub_144dc3790(&local_48, local_58);
         }
-        v8 = *(ptr_u *)&g_14abb6918;
+        v8 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abb6918));
         v9 = (uint32_t)(((uint64_t)v3 - v8->f0x0_64) / v8->f0x8_32) & 0x1ffff;
         v6 = (*(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2)) & 0xfffe0000) | v9;
     L_b9:

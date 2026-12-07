@@ -23,7 +23,7 @@ void class_14636eaa0::vf53()
         if (v2 == NULL) {
             return;
         }
-        sub_141a7c310(this, v2);
+        sub_141a7c310(((struct class_14636b4e0 *)(this)), v2);
         v1 = 2;
     }
     this->f0x10_32 = v1;

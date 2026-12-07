@@ -8,6 +8,6 @@ uint64_t class_146522430::vf3()
 {
     uint8_t local_58[72];
 
-    sub_145907690(this, local_58, 0);
+    sub_145907690(this, ((struct s_140066da0_32 *)(local_58)), 0);
     return this->vt->vf2__purecall(this, local_58, 0, 0);
 }

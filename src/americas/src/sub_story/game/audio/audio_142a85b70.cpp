@@ -14,7 +14,7 @@ struct s_1401ebae0_34 *class_1463153c0::vf10()
     uint64_t local_18;
 
     this->f0xa3c_32 = 0;
-    memset((void *)this + 536, 0, 2080);
+    memset(((char *)((void *)this)) + 536, 0, 2080);
     v1 = this->f0xa40_64;
     sub_144fc9930(&local_18, 0);
     if (v1 != 0) {

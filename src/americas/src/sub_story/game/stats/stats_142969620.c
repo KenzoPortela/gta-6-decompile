@@ -54,7 +54,7 @@ void sub_142969620(struct s_142969620_0 *a1, uint128_t a2)
 L_142969682:
     local_68 = *(uint128_t *)(v2 + 112);
     sub_144dc3790(&local_68, local_58);
-    sub_14506f480(local_58, 1,   &v8);
+    ((void (*)(FD_ANYARGS))sub_14506f480)(local_58, 1,   &v8);
     a1->f0x3c0_32 = 0;
     sub_141fb7a50(a1);
     a1->f0x72_8 = 0;

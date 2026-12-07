@@ -71,7 +71,7 @@ void sub_14335c540(struct s_14335c540_0 *a1)
     local_1d8 = v3;
     sub_1454f4db0(local_188, &local_1a8, &local_1d8, &local_198);
     v15 = sub_144e8f130(v4, *(uint32_u *)(v8 + 84), *(uint32_u *)(v8 + 88));
-    sub_1450cd320(  &v16);
+    ((void (*)(FD_ANYARGS))sub_1450cd320)(  &v16);
     if ((uint8_t)sub_14515d960(v1) != 0) {
         v16 = 0;
     }

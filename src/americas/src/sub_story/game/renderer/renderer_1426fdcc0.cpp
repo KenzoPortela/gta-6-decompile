@@ -16,15 +16,15 @@ int32_t class_1462374c0::vf7(void *a2, uint64_t a3)
     v1 = this->f0xc0_32;
     v2 = (uint64_t)v1 & 0x1ffff;
     if (v2 != 0x1ffff) {
-        v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+        v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
         if (v3 != NULL) {
             v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
             if (((v4 >> 17) & 0x3ff) == v1 >> 22 && (v5 = v3->f0x30_32, (v4 & v5) == v5)) {
                 v6 = (void *)v3->f0x0_64;
                 if (v6 != NULL) {
-                    v7 = v6 + (uint32_t)v2 * v3->f0x8_32;
-                    v8 = (void *)this + 160;
-                    sub_1402a6520(v7, v8, 2);
+                    v7 = ((char *)(v6)) + (uint32_t)v2 * v3->f0x8_32;
+                    v8 = ((char *)((void *)this)) + 160;
+                    sub_1402a6520(((struct s_1400016d0_33 *)(v7)), ((struct s_14007c4d0_32 *)(v8)), 2);
                     a3 = (uint32_t)a3;
                 }
             }
@@ -35,8 +35,8 @@ int32_t class_1462374c0::vf7(void *a2, uint64_t a3)
     } else if ((uint32_t)a3 != 28) {
         v9 = 2;
     } else {
-        v10 = *(uint128_u *)((void *)this + 160);
-        *(uint128_u *)(a2 + 12) = *(uint128_u *)((void *)this + 172);
+        v10 = *(uint128_u *)(((char *)((void *)this)) + 160);
+        *(uint128_u *)(((char *)(a2)) + 12) = *(uint128_u *)(((char *)((void *)this)) + 172);
         *(uint128_u *)a2 = v10;
         v9 = 0;
     }

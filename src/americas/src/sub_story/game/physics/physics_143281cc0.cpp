@@ -33,8 +33,8 @@ void class_1463def10::sub_143281ce0(struct s_143281ce0_1 *a2)
     this->f0x260_32 = 256;
     this->f0x264_64 = 0xfffffffc;
     this->f0x26c_32 = 0;
-    *(uint64_u *)((void *)this + 580) = 0x3f80000000000003;
-    *(uint64_u *)((void *)this + 588) = 0x100000000;
+    *(uint64_u *)(((char *)((void *)this)) + 580) = 0x3f80000000000003;
+    *(uint64_u *)(((char *)((void *)this)) + 588) = 0x100000000;
     this->f0x25c_32 = this->f0x1a0_32;
     this->f0x19c_8 = 1;
     this->f0x18d_8 = 1;
@@ -49,7 +49,7 @@ void class_1463def10::sub_143281ce0(struct s_143281ce0_1 *a2)
     }
     this->f0x1dc_32 = v5;
     this->f0x1d8_8 = v3 | v4;
-    *(uint128_u *)((void *)this + 480) = insert128(0x3ee666663e666666, (uint64_t)v_select32x4(v_shl32x4(v_shuffle8x16((uint128_t)v4, (uint128_t)v4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 31), u128(0x4000000040000000, 0x4000000040000000), 0x4300000041000000), 64, 64);
+    *(uint128_u *)(((char *)((void *)this)) + 480) = insert128(0x3ee666663e666666, (uint64_t)v_select32x4(v_shl32x4(v_shuffle8x16((uint128_t)v4, (uint128_t)v4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 31), u128(0x4000000040000000, 0x4000000040000000), 0x4300000041000000), 64, 64);
     v6 = (v1 | a2->f0x138_32) != 0;
     this->f0x190_8 = v6;
     v7 = a2->f0x50_32 == 0;
@@ -120,7 +120,7 @@ void class_1463def10::sub_143281e80(uint8_t a2, float a3, float a4, uint32_t a5,
             v9 = v11;
         } else {
             v16 = v4 > 0.0f;
-            v17 = *(uint32_u *)((void *)this + ((uint64_t)v16 << 2) + 368);
+            v17 = *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)v16 << 2) + 368);
             v18 = v1 == 0 ? v17 : (v17 < 3 ? v17 : 3) + 1;
             v19 = (int32_t)v11 < v18 ? (uint32_t)v11 : (uint32_t)v18;
             this->f0x184_32 = v19;
@@ -176,5 +176,5 @@ void class_1463def10::sub_143281e80(uint8_t a2, float a3, float a4, uint32_t a5,
     v33 = v9 < 4 ? v9 : 4;
     this->f0x184_32 = ~(v33 >> 31) & v33;
     this->f0x1a6_8 = (v7 > 0.5f) & this->f0x18e_8;
-    sub_140a554c0((void *)this + 496); return;
+    sub_140a554c0(((struct s_140a554c0_0 *)(((char *)((void *)this)) + 496))); return;
 }

@@ -44,7 +44,7 @@ int32_t class_146324a90::vf21(void *a2, void *a3, void *a4)
         v24 = 0;
         do {
             v25 = v24 + 16;
-            v26 = v_fsub32x4(*(uint128_t *)(v5 + v24), v2);
+            v26 = v_fsub32x4(*(uint128_t *)(((char *)(v5)) + v24), v2);
             v27 = v_fmul32x4(v26, v23);
             v28 = v_fmul32x4(v26, v_shuffle32x4(v22, v22, 1, 0, 6, 7));
             v29 = v_fadd32x4(v_shuffle32x4(v27, v28, 0, 2, 4, 6), v_shuffle32x4(v27, v28, 1, 3, 5, 7));

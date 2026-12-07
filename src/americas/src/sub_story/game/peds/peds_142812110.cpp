@@ -44,8 +44,8 @@ void class_1462f8ca0::vf16(uint8_t a2, uint8_t a3)
         }
     }
     if ((this->f0xa9_8 & 2) != 0) {
-        v3 = *(uint32_u *)(sub_140388c40(this) + 60);
-        v4 = *(uint32_u *)(sub_140388c40(this) + 64);
+        v3 = *(uint32_u *)(((char *)(sub_140388c40(((struct s_14026efb0_33 *)(this))))) + 60);
+        v4 = *(uint32_u *)(((char *)(sub_140388c40(((struct s_14026efb0_33 *)(this))))) + 64);
         sub_142637f80(v4, v3);
     }
     this->f0x5d0_64 = 0;
@@ -55,17 +55,17 @@ void class_1462f8ca0::vf16(uint8_t a2, uint8_t a3)
         v6 = (void *)(this->f0x548_64 + 16);
         v7 = (uint64_t)v5 << 6;
         do {
-            v8 = *(ptr_u *)v6;
+            v8 = ((struct s_1400016d0_33 *)(*(ptr_u *)v6));
             if (v8 != NULL) {
                 sub_1450cb0e0(v8, v6);
             }
             *(uint64_u *)v6 = 0;
-            v6 = v6 + 64;
+            v6 = ((char *)(v6)) + 64;
             v7 = v7 - 64;
         } while (v7 != 0);
     }
     this->f0x544_32 = 0;
-    sub_142813770(this);
+    sub_142813770(((struct s_142813770_0 *)(this)));
     v9 = (struct s_142812110_32 *)this->f0x108_64;
     if ((this->f0x5d9_8 & 2) != 0) {
         v10 = (struct s_14076cdc0_0 *)sub_14197ca00(v9->f0x9c_32);
@@ -75,24 +75,24 @@ void class_1462f8ca0::vf16(uint8_t a2, uint8_t a3)
         }
         v11 = (struct s_142812110_35 *)sub_1451cada0(v9->f0x9c_32);
         if (v11 != NULL) {
-            sub_1413f9c30(v11->f0x15b0_64);
+            sub_1413f9c30(((struct s_140b1cbb0_0 *)(v11->f0x15b0_64)));
             v9 = (struct s_142812110_32 *)this->f0x108_64;
         }
     }
     sub_141031f10(this, v9);
     this->f0x5d9_8 = this->f0x5d9_8 & 0xfd;
-    sub_1410c2ea0((void *)this + 1424);
+    sub_1410c2ea0(((struct s_1410c2ea0_0 *)(((char *)((void *)this)) + 1424)));
     v12 = this->f0x554_32;
     if (v12 != 0) {
         v13 = (void *)this->f0x558_64;
         v14 = (uint64_t)v12 << 3;
         do {
-            v15 = *(ptr_u *)v13;
+            v15 = ((struct s_1400016d0_33 *)(*(ptr_u *)v13));
             if (v15 != NULL) {
                 sub_1450cb0e0(v15, v13);
             }
             *(uint64_u *)v13 = 0;
-            v13 = v13 + 8;
+            v13 = ((char *)(v13)) + 8;
             v14 = v14 - 8;
         } while (v14 != 0);
     }

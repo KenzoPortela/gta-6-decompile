@@ -16,7 +16,7 @@ int32_t class_1463cac30::vf27(int32_t a2, uint32_t a3)
                 if (a3 == 1) {
                     sub_141ff6b30(this);
                 } else if (a3 == 2) {
-                    sub_145a28a60(this);
+                    sub_145a28a60(((struct class_1463ca700 *)(this)));
                 } else {
                     if (a3 != 0) {
                         return 0;

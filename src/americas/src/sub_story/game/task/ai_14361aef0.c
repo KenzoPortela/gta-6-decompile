@@ -32,7 +32,7 @@ int8_t sub_14361aef0(struct s_14361aef0_0 *a1, void *a2, void *a3)
         local_58 = *(uint128_t *)((void *)v1 + 112);
         sub_144dc3790(&local_58, &local_38);
         *(uint128_t *)a2 = v_fmuladd32x4(local_68, u128(0x3fc000003fc00000, 0x3fc000003fc00000), local_38);
-        sub_140d0ce50(*(uint32_u *)(a1->f0xb8_64 + 156),   &v3);
+        ((void (*)(FD_ANYARGS))sub_140d0ce50)(*(uint32_u *)(a1->f0xb8_64 + 156),   &v3);
         local_48 = *(uint128_t *)a2;
         v4 = sub_14361afe0(a1, &local_48, v3 ^ u128(0x8000000080000000, 0x8000000080000000));
         v5 = (uint8_t)v4 ^ 1;

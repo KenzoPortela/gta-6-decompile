@@ -55,7 +55,7 @@ void sub_14399acd0(struct s_14399acd0_0 *a1, struct s_14399acd0_1 *a2)
         v12 = (uint32_t)(((uint64_t)a2 - v11->f0x0_64) / v11->f0x8_32) & 0x1ffff;
         a1->f0x48_32 = (((uint32_t)v8 & 0x1f) << 17) | v12 | ((*(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2)) << 5) & 0xffc00000);
         a1->f0x4c_32 = 1;
-        v13 = (struct s_142967ff0_0 *)sub_144f664d0(a2->f0x9c_32, 0);
+        v13 = (struct s_142967ff0_0 *)((void * (*)(FD_ANYARGS))sub_144f664d0)(a2->f0x9c_32, 0);
         if (v13 != NULL) {
             sub_142967ff0(v13, v9, 0xccaba3d1); return;
         }

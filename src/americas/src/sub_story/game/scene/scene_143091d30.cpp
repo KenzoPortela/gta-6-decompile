@@ -25,11 +25,11 @@ void sub_143091d30(void)
         v3 = 0;
         v4 = v2;
         do {
-            v5 = *(ptr_u *)(*(uint64_u *)&g_1492de9f0 + (v3 << 3));
+            v5 = ((struct s_143091d30_32 *)(*(ptr_u *)(*(uint64_u *)&g_1492de9f0 + (v3 << 3))));
             if (v5 == NULL) goto continue_b7;
             do {
                 v6 = (struct s_143091d30_32 *)v5->f0x148_64;
-                sub_144d9c130(v5, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 80);
                 v5 = v6;
             } while (v5 != NULL);
             v4 = *(uint32_u *)&g_1492de9f8;

@@ -101,7 +101,7 @@ void sub_14311de00(void)
             if (v5 != 0) {
                 sub_144d9c130(v5);
             }
-            sub_144d9c130(v3, 48);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 48);
             v6 = *(ptr_u *)&g_14a922bc0;
             v7 = *(uint32_u *)&g_14a922bc8 - 1;
             *(uint16_u *)&g_14a922bc8 = v7;

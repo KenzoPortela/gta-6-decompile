@@ -84,7 +84,7 @@ L_b16:
             v26 = v25 + 1;
             v27 = v23 + ((uint64_t)v25 << 5) + 32;
             *(uint32_u *)v24 = v26;
-            sub_14354a240(v27, (uint8_t)v26);
+            ((void (*)(FD_ANYARGS))sub_14354a240)(v27, (uint8_t)v26);
             *(v256_u *)v27 = *(v256_u *)a2;
         }
     } else {

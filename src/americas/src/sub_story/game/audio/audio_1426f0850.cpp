@@ -27,7 +27,7 @@ int8_t class_14621c380::vf15()
     if (v2 == 0x1ffff) {
         return this->f0xd8_f32 >= 5.0f;
     }
-    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+    v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
     if (v3 == NULL) {
         return this->f0xd8_f32 >= 5.0f;
     }
@@ -43,7 +43,7 @@ int8_t class_14621c380::vf15()
     if (v6 == NULL) {
         v7 = 5.0f;
     } else {
-        v8 = (struct s_1426f0850_33 *)sub_144dd7540(*(uint32_u *)(v6 + (uint32_t)v2 * v3->f0x8_32 + 156));
+        v8 = (struct s_1426f0850_33 *)sub_144dd7540(*(uint32_u *)(((char *)(v6)) + (uint32_t)v2 * v3->f0x8_32 + 156));
         if (v8 == NULL) {
             v7 = 5.0f;
         } else {

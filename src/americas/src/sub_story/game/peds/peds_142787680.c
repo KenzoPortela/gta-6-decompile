@@ -96,16 +96,16 @@ int8_t sub_1427877c0(struct s_1427877c0_0 *a1, struct s_1427877c0_1 *a2, uint8_t
         v7 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7)));
         v8 = as_f32(rsqrtss(as_u32(v7)));
         if (as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v7), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v8 * v8 * v7, -0.5f, 0.5f), v8, v8) * v7), 0, 32))) > 4.0f) {
-            sub_1406dbf50(a1, -2000.0f,   &v9);
+            ((void (*)(FD_ANYARGS))sub_1406dbf50)(a1, -2000.0f,   &v9);
             sub_1406dbf50(a1, v9);
         }
     }
     v10 = a2->f0x8_16;
     sub_144e523e0(local_1b8, 1);
-    v11 = sub_145031140(0, 1);
+    v11 = ((void * (*)(FD_ANYARGS))sub_145031140)(0, 1);
     v12 = *(uint128_t *)v11;
     v13 = *(uint128_t *)(v11 + 16);
-    v14 = sub_145031140(1, 1);
+    v14 = ((void * (*)(FD_ANYARGS))sub_145031140)(1, 1);
     v15 = *(uint128_t *)v14;
     v16 = *(uint128_t *)(v14 + 16);
     *(uint64_u *)local_1d8 = v10;
@@ -284,7 +284,7 @@ L_b12:
         v58->f0x1c_32 = v91 > 14 ? 0 : (uint32_t)1 << ((uint8_t)v91 & 0x1f);
         v92 = as_f32((uint32_t)sub_1455b0d40(a2->f0x0_64, a2->f0x8_16, (uint32_t)v51));
         a1->f0x108_f32 = v92 - as_f32(local_1dc);
-        sub_14267dfe0(local_1a8,   &v93);
+        ((void (*)(FD_ANYARGS))sub_14267dfe0)(local_1a8,   &v93);
         sub_140606980(a1, v58, v93);
         v94 = local_1dd;
         a1->f0x10c_32 = v58->f0x14_32;

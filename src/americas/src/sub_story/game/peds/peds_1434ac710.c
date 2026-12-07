@@ -278,7 +278,7 @@ void sub_1434acc40(struct class_146412310 *a1, struct s_1434acc40_1 *a2, void *a
     }
     v11 = (void *)a1 + 832;
     *(ptr_u *)&local_178[8] = v11;
-    sub_140be3710(v11,   &v12);
+    ((__regs_t (*)(FD_ANYARGS))sub_140be3710)(v11,   &v12);
     sub_143aa56c0(&local_f8);
     v13 = (uint32_t)v12;
     v14 = local_f8;

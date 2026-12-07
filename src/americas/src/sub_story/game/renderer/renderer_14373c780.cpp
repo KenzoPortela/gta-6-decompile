@@ -27,13 +27,13 @@ int32_t class_146357ac0::vf4(struct s_14004dc20_0 *a2)
     if (v3 == NULL) {
         return 0;
     }
-    v4 = sub_144f01400(v2);
+    v4 = ((uint64_t)(sub_144f01400(v2)));
     if (v4 != 0) {
-        v5 = sub_145456240(v4 + 16);
+        v5 = sub_145456240(((struct s_1402112f0_0 *)(v4 + 16)));
         if (v5 != 0) {
             v6 = sub_144eb3750(v3->f0x9c_32);
             if (((v6 == v5) | (v6 == 0)) == 0) {
-                return sub_144fe0a80(v1, v6);
+                return sub_144fe0a80(v1, ((void *)(v6)));
             }
         }
     }

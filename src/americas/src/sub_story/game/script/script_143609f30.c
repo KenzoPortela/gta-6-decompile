@@ -34,7 +34,7 @@ void *class_146479b30__vf1(uint64_t a1, void *a2, struct s_14004dc20_0 *a3)
     }
     if (((uint32_t)28 >> (v3->f0x30_32 & 0x1f)) & 1) {
         v4 = v3->f0x9c_32;
-        v5 = (struct s_143609f30_33 *)sub_144eb3780(v4, 28);
+        v5 = (struct s_143609f30_33 *)((uint64_t (*)(FD_ANYARGS))sub_144eb3780)(v4, 28);
         if (v5 == NULL) {
             v2 = 0;
         } else {

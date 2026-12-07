@@ -78,7 +78,7 @@ L_b5:
         }
         v12 = sub_1401ff310(v7, 0x6a1a615e);
         if ((uint8_t)v12 != 0) {
-            sub_14013fb30(v7, local_ec, 0x6a1a615e,   &v12);
+            ((void (*)(FD_ANYARGS))sub_14013fb30)(v7, local_ec, 0x6a1a615e,   &v12);
             v11 = *(uint32_u *)local_ec;
         }
         v13 = a1->f0x1f4_8;
@@ -167,5 +167,5 @@ L_b33:
     local_c8 = v36;
     local_b8 = v42;
     v43 = sub_1454a7a90(&local_c8, &local_b8);
-    return sub_1434a7a00(insert128(v43, as_u32(as_f32((uint32_t)v43) * 57.295776f), 0, 32), v14, v4);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1434a7a00)(insert128(v43, as_u32(as_f32((uint32_t)v43) * 57.295776f), 0, 32), v14, v4);
 }

@@ -18,7 +18,7 @@ void class_14633c140::vf19(uint64_t a2, uint64_t a3)
     if (v2 == 0x1ffff) {
         return;
     }
-    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+    v3 = ((struct s_140002320_36 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
     if (v3 == NULL) {
         return;
     }
@@ -32,7 +32,7 @@ void class_14633c140::vf19(uint64_t a2, uint64_t a3)
         if (v6 != 0) {
             v7 = (uint32_t)v2 * v3->f0x8_32;
             if (this->vt->vf8(this)   != 0) {
-                v8 = *(ptr_u *)&g_14ab7ef10;
+                v8 = ((struct class_1463d1380 *)(*(ptr_u *)&g_14ab7ef10));
                 v8->vt->vf32(v8, a2, v6 + v7, a3); return;
             }
         }

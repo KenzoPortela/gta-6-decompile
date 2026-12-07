@@ -37,7 +37,7 @@ uint64_t sub_142d98390(struct s_142d98390_0 *a1)
     do {
         v7 = *(uint32_u *)(v3->f0x8_64 + (v5 << 2));
         if (v7 != 0) {
-            sub_14121cce0(v1, v7, 1);
+            ((uint64_t (*)(FD_ANYARGS))sub_14121cce0)(v1, v7, 1);
             v6 = v3->f0x4_32;
         }
         v5 = v5 + 1;

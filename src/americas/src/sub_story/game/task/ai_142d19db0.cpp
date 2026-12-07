@@ -29,7 +29,7 @@ int32_t class_146376aa0::vf7(void *a2, void *a3, struct s_142d19db0_3 *a4)
         return 0;
     }
     v5 = (uint32_t)v4 % v3;
-    v6 = (void *)v1 + 32;
+    v6 = ((struct s_1400682f0_33 *)(((char *)((void *)v1)) + 32));
     v7 = 0;
     do {
         v8 = v6->f0x8_64 + ((uint64_t)v7 << 6);

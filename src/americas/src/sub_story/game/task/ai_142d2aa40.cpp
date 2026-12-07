@@ -8,7 +8,7 @@
 
 struct s_140003340_34 *class_14636ace0::vf22()
 {
-    return (struct s_142d2aa40_16 *)sub_142d2aad0(this->f0x8_64);
+    return (struct s_142d2aa40_16 *)sub_142d2aad0(((void *)(this->f0x8_64)));
 }
 
 struct class_1463710e8 *class_14636ace0::vf54()
@@ -18,16 +18,16 @@ struct class_1463710e8 *class_14636ace0::vf54()
     void *v3;
     uint32_t v4;
 
-    v1 = (struct s_142d2aa60_32 *)sub_142d2aad0(this->f0x8_64);
+    v1 = (struct s_142d2aa60_32 *)sub_142d2aad0(((void *)(this->f0x8_64)));
     v2 = (struct class_1463710e8 *)sub_144f97130(104);
     if (v2 != NULL) {
-        v3 = (void *)v2 + 72;
+        v3 = ((char *)((void *)v2)) + 72;
         *(v256_u *)v3 = v256(0, 0, 0, 0);
-        *(v256_u *)((void *)v2 + 40) = v256(0, 0, 0, 0);
-        *(v256_u *)((void *)v2 + 8) = v256(0, 0, 0, 0);
-        v2->vt = (void *)&g_1463710e8;
+        *(v256_u *)(((char *)((void *)v2)) + 40) = v256(0, 0, 0, 0);
+        *(v256_u *)(((char *)((void *)v2)) + 8) = v256(0, 0, 0, 0);
+        v2->vt = ((struct class_1463710e8_vtbl *)((void *)&g_1463710e8));
         *(uint128_u *)v3 = 0;
-        *(uint128_u *)((void *)v2 + 85) = 0;
+        *(uint128_u *)(((char *)((void *)v2)) + 85) = 0;
     }
     v4 = v1->f0x8_32;
     if (v4 != 0) {

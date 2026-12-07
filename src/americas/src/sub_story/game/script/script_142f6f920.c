@@ -43,7 +43,7 @@ uint64_t sub_142f6f920(struct s_142f6f920_0 *a1, uint32_t a2)
                 v12 = *(uint32_u *)(v11 + 4);
                 if (v12 < 64) {
                     a1->f0x228_64 = a1->f0x228_64 | ((uint64_t)1 << ((uint8_t)v12 & 0x3f));
-                    return sub_1405e70a0(a1);
+                    return ((uint64_t (*)(FD_ANYARGS))sub_1405e70a0)(a1);
                 }
             continue_142f6f982:
                 v10 = v10 + 8;

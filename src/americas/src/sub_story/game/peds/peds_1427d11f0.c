@@ -23,7 +23,7 @@ void sub_1427d1200(struct s_1427d1200_0 *a1)
         if (v2 != 0) {
             sub_144d9c130(v2);
         }
-        sub_144d9c130(v1, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 24);
     }
     v3 = a1->f0x18_16;
     if (v3 == 0) {
@@ -45,7 +45,7 @@ void sub_1427d1200(struct s_1427d1200_0 *a1)
         if (v8 != 0) {
             sub_144d9c130(v8);
         }
-        sub_144d9c130(v7, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 24);
     continue_b10:
         v6 = v6 + 16;
     } while (v5 != v6);

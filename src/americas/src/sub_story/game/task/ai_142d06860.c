@@ -15,7 +15,7 @@ int8_t sub_142d06860(uint32_t a1, uint32_t a2)
     if (v2 != 0) {
         v3 = sub_1450e52e0(v2 + 16, 31);
         if ((uint32_t)v3 != 0) {
-            v4 = sub_144dc06c0((uint32_t)v3, 31);
+            v4 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v3, 31);
             if ((uint32_t)v4 < v1) {
                 return 1;
             }

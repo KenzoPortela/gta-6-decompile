@@ -11,7 +11,7 @@ uint64_t class_14634c5d0::vf4(struct s_142c2b680_1 *a2)
     v1 = (struct s_142c2b680_32 *)a2->f0xb8_64;
     if (v1 != NULL) {
         v1 = (struct s_142c2b680_32 *)v1->f0x8_64;
-        *(uint32_u *)((void *)v1 + (uint64_t)this->f0x8_32 * 24 + 64) = 0xffffffff;
+        *(uint32_u *)(((char *)((void *)v1)) + (uint64_t)this->f0x8_32 * 24 + 64) = 0xffffffff;
     }
     return (uint64_t)v1;
 }

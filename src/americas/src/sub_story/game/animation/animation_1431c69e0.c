@@ -27,7 +27,7 @@ void sub_1431c69e0(struct s_1431c69e0_0 *a1)
         for (;;) {
             v5 = *(uint64_u *)(v2 + ((uint64_t)(uint32_t)v3 << 4) + 8);
             if (v5 != 0) {
-                sub_144d9c130(v5, 64);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 64);
             }
             for (;;) {
                 v6 = (uint32_t)v3 + 1;

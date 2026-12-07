@@ -58,7 +58,7 @@ void sub_143396670(struct s_143396670_0 *a1)
     v8 = (struct s_143396670_34 *)a1->f0x20_64;
     v9 = (int32_t)a1->f0x64_32;
     v10 = a1->f0x80_8;
-    sub_145408670(  &v11);
+    ((int32_t (*)(FD_ANYARGS))sub_145408670)(  &v11);
     v12 = f32_unordered(as_f32((uint32_t)v11), 0.0f);
     if (!f32_lessgreater(as_f32((uint32_t)v11), 0.0f) && !v12 && v10 == 0) {
         return;

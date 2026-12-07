@@ -22,7 +22,7 @@ void *class_1463246b0::vf14(void *a2, void *a3, uint64_t a4, uint64_t a5)
     v3 = (uint32_t)v1 << 3;
     v4 = 0;
     do {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = *(ptr_u *)(((char *)(v2)) + v4);
         local_5c = 0x7f7fffff;
         v6 = *(ptr_u *)v5;
         local_68 = (uint64_t)&local_5c;

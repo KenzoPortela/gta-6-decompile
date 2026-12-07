@@ -22,7 +22,7 @@ void sub_143533130(void *a1, void *a2, uint32_t a3)
         return;
     }
     v3 = sub_1451586a0(1);
-    sub_142789d10(*(uint64_u *)v2,   &v4);
+    ((__regs_t (*)(FD_ANYARGS))sub_142789d10)(*(uint64_u *)v2,   &v4);
     v5 = 1.0f - as_f32((uint32_t)v3);
     if (v5 != 0.0f) {
         v6 = as_f32((uint32_t)v4) - as_f32((uint32_t)v3);

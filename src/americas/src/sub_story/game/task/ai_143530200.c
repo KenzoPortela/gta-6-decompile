@@ -43,7 +43,7 @@ void sub_143530200(struct s_143530200_0 *a1, struct s_143530200_1 *a2)
         v4 = v5;
     }
     *(uint64_u *)v3 = v4->f0x8_64;
-    sub_144d9c130(v4, 16);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 16);
     a1->f0x17a0_32 = a1->f0x17a0_32 - 1;
     sub_144d9dab0(&g_1499aaa48); return;
 }

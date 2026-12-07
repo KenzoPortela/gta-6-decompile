@@ -65,7 +65,7 @@ void *sub_142a490f0(struct s_142a490f0_0 *a1)
     v2 = (void *)a1->f0x78_64;
     if (v1 == 1) {
         if (v2 != NULL) {
-            sub_144d9c130(v2, 32);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 32);
         }
         a1->f0x78_64 = 0;
         v2 = NULL;

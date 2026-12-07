@@ -12,7 +12,7 @@ int32_t class_14671dbc0::vf2(struct s_14314faa0_1 *a2)
     uint64_t local_20;
 
     v1 = (struct s_14314faa0_32 *)a2->f0x18_64;
-    sub_14023e330(v1->f0x93c_32, v1->f0x940_64, &local_20, v1->f0x9a8_32, 1, 0, 0, 0);
+    sub_14023e330(v1->f0x93c_32, ((void *)(v1->f0x940_64)), &local_20, v1->f0x9a8_32, 1, 0, 0, 0);
     v2 = (struct s_14314faa0_33 *)local_20;
     if (v2 == NULL) {
         v3 = 0;

@@ -94,7 +94,7 @@ int32_t sub_14337d570(struct s_14337d570_0 *a1)
             return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
         }
         v25 = v24 + 156;
-        v26 = (struct s_14337d570_40 *)sub_144e25990(*(uint32_u *)v25, 0);
+        v26 = (struct s_14337d570_40 *)((void * (*)(FD_ANYARGS))sub_144e25990)(*(uint32_u *)v25, 0);
         if (v26 == NULL) {
             v2 = 0;
         } else {

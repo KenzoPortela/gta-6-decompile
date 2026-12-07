@@ -43,13 +43,13 @@ uint64_t class_14647e8d0::vf1(struct s_14004dc20_0 *a2)
     } else {
         v4 = sub_144da10f0(v2);
         if (v4 != 0) {
-            v5 = sub_144e92640(v4 + 288, 14);
+            v5 = sub_144e92640(((struct s_1404e0980_0 *)(v4 + 288)), 14);
             if ((uint32_t)v5 != -1) {
                 return v5;
             }
         }
         ((struct class_14641c458 *)((struct class_14641c458 *)local_378))->ctor_4(25, 0xffffffff, 0);
-        sub_140f20540(v1, local_408, local_378);
+        sub_140f20540(((struct s_1403e5eb0_0 *)(v1)), ((struct class_1461bf888 *)(local_408)), ((struct class_14641c458 *)(local_378)));
         v1 = (struct s_14363eb60_32 *)((struct class_14641c458 *)((struct class_14641c458 *)local_378))->dtor();
     }
     return (uint64_t)v1;

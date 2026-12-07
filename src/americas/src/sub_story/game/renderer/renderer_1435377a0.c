@@ -206,7 +206,7 @@ void sub_1435377a0(void)
             v43 = *(ptr_u *)(v12 + (v42 << 3));
             while (v43 != NULL) {
                 v44 = (struct s_1435377a0_35 *)v43->f0x8_64;
-                sub_144d9c130(v43, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v43, 16);
                 v43 = v44;
             }
             v42 = v42 + 1;

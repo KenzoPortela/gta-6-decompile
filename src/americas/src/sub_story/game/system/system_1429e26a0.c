@@ -61,7 +61,7 @@ void sub_1429e26a0(uint32_t a1, float a2, uint32_t a3, uint8_t a4, uint8_t a5, u
     v4 = a7;
     v5 = insert128(insert128(insert128(0xffffffff, (uint32_t)a4, 32, 32), (uint32_t)v3, 64, 32), (uint32_t)a6, 96, 32);
     local_68 = *(uint128_t *)(v1 + 112);
-    sub_144dc3790(&local_68, &local_58, v3);
+    ((uint128_t (*)(FD_ANYARGS))sub_144dc3790)(&local_68, &local_58, v3);
     v6 = *(uint32_u *)&g_14abbef40;
     *(uint128_t *)((void *)v2 + 16) = local_58;
     v2->f0x20_32 = v6;

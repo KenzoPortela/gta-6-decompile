@@ -7,5 +7,5 @@
 
 int16_t class_1465addd0::vf8(struct class_1465ad8c0 *a2)
 {
-    return sub_1453af8b0((void *)this + 32, a2);
+    return sub_1453af8b0(((struct class_1465ad8c0 *)(((char *)((void *)this)) + 32)), a2);
 }

@@ -24,7 +24,7 @@ void sub_1432ce5f0(struct s_1432ce5f0_0 *a1, uint64_t a2)
             *(v256_u *)&local_88[32] = v256(0, 0, 0, 0);
             *(v256_u *)local_88 = v256(0, 0, 0, 0);
             memcpy(local_88, a2, v1 - a2);
-            sub_144fc2180(0, local_88,   &v4);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_88,   &v4);
             v5 = a1->f0x4_32;
             if (v5 != a1->f0x0_32) {
                 v6 = v5;
@@ -59,7 +59,7 @@ void sub_1432ce5f0(struct s_1432ce5f0_0 *a1, uint64_t a2)
         return;
     }
 L_b15:
-    sub_144fc2180(0, a2,   &v11);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a2,   &v11);
     v12 = a1->f0x4_32;
     if (v12 != a1->f0x0_32) {
         v13 = v12;

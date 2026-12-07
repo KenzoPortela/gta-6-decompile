@@ -27,7 +27,7 @@ void class_146365c90::vf19(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return;
     }
-    v3 = (struct s_142cc5cf0_34 *)sub_144eb7510(v2->f0x650_64, 366);
+    v3 = (struct s_142cc5cf0_34 *)sub_144eb7510(((struct class_146628a10 *)(v2->f0x650_64)), 366);
     if (v3 == NULL) {
         return;
     }

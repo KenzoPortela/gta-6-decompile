@@ -12,7 +12,7 @@
 struct class_146296860 *class_146296860::ctor_2(struct s_1400016d0_33 *a2, struct class_14637e0e0 *a3, uint64_t a4)
 {
     ((struct class_14628cab0 *)((struct class_14628cab0 *)this))->ctor_2(a2, a3, a4);
-    this->vt = (void *)&g_146296860;
+    this->vt = ((struct class_146296860_vtbl *)((void *)&g_146296860));
     this->f0x10_32 = 395;
     return this;
 }

@@ -148,7 +148,7 @@ L_b9:
     if (v26 == NULL) {
         return;
     }
-    v27 = (uint8_t)sub_144ebbed0(v7, 0);
+    v27 = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(v7, 0);
     v28 = v27 == 0 ? (uint32_t)0 : 5000;
     if (v27 != 0) {
         v29 = 0x41f00000;

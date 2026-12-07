@@ -31,11 +31,11 @@ void sub_14308c7b0(struct s_14308c7b0_0 *a1, uint32_t a2, struct s_144d9e2f0_0 *
         sub_1431a7000(a3, &local_7c);
         v1 = (struct s_14308c8f0_0 *)sub_14176ac90(a1->f0x10_64, a1->f0x18_16, local_7c, 0, 1);
         if (v1 != NULL) {
-            sub_1431aaf80(a3,   &v2);
-            sub_1431aaf40(a3,   &v3);
-            sub_1431aaf00(a3,   &v4);
-            sub_1431aaec0(a3,   &v5);
-            sub_1431aae80(a3,   &v6);
+            ((void (*)(FD_ANYARGS))sub_1431aaf80)(a3,   &v2);
+            ((void (*)(FD_ANYARGS))sub_1431aaf40)(a3,   &v3);
+            ((void (*)(FD_ANYARGS))sub_1431aaf00)(a3,   &v4);
+            ((void (*)(FD_ANYARGS))sub_1431aaec0)(a3,   &v5);
+            ((void (*)(FD_ANYARGS))sub_1431aae80)(a3,   &v6);
             sub_1431aad30(a3, local_78);
             v7 = *(uint64_u *)local_78;
             sub_14308c8f0(v1, *(int8_t *)&local_78[15] < 0 ? (uint64_t)local_78 : (v7 != 0 ? v7 : (uint64_t)&g_14678d1bb), v6, v5, (uint32_t)v4, (uint32_t)v3, (uint32_t)v2);

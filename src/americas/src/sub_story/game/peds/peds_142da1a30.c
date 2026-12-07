@@ -37,7 +37,7 @@ void sub_142da1a30(struct s_142da1a30_0 *a1)
             if (v6 == NULL) goto continue_b8;
             do {
                 v7 = (struct s_142da1a30_32 *)v6->f0x18_64;
-                sub_144d9c130(v6, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 32);
                 v6 = v7;
             } while (v6 != NULL);
             v5 = a1->f0x8_32;

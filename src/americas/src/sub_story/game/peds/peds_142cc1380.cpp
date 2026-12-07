@@ -7,5 +7,5 @@
 
 uint64_t class_146367960::vf21(struct s_14004dc20_0 *a2)
 {
-    return sub_144e6ea00(a2, this->f0x8_32);
+    return ((uint64_t)(sub_144e6ea00(a2, this->f0x8_32)));
 }

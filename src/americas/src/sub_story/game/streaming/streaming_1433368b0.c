@@ -20,7 +20,7 @@ void sub_1433368b0(struct s_1433368b0_0 *a1)
             v4 = *(uint64_u *)(a1->f0x28_64 + (v2 << 3));
             if (v4 != 0) {
                 sub_1433368b0(v4);
-                sub_144d9c130(v4, 48);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 48);
                 v3 = a1->f0x24_32;
             }
             v2 = v2 + 1;

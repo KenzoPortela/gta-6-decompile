@@ -21,7 +21,7 @@ uint64_t class_1464841c0::vf1(struct s_1400704c0_1 *a2, uint64_t a3, struct s_14
     v2 = a6;
     v3 = (void *)a7;
     if (this->f0xc_32 == 0) {
-        return sub_1402b5680(v3 + (uint64_t)*(uint32_u *)v3 * 2520 + 16, 0);
+        return sub_1402b5680(((struct s_1401a3360_32 *)(((char *)(v3)) + (uint64_t)*(uint32_u *)v3 * 2520 + 16)), 0);
     }
     v4 = (struct s_14363df50_2 *)VCALL(a4, 5)(a4, 0xcb4d43a7);
     v5 = this->f0xc_32;
@@ -31,32 +31,32 @@ uint64_t class_1464841c0::vf1(struct s_1400704c0_1 *a2, uint64_t a3, struct s_14
     }
     v7 = (void *)this->f0x10_64;
     if (v1 == v2) {
-        v8 = v3 + 16;
+        v8 = ((char *)(v3)) + 16;
         v9 = (uint64_t)v5 << 2;
         for (;;) {
-            v4 = (struct s_14363df50_2 *)sub_1402d7320(v6, v7);
+            v4 = (struct s_14363df50_2 *)sub_1402d7320(((struct s_1402d7320_0 *)(v6)), v7);
             if (v4 == NULL) goto continue_b13;
-            v10 = sub_14363df50(a2, v6, v4, v1, v2, v3);
+            v10 = sub_14363df50(a2, v6, v4, v1, v2, ((uint64_t)(v3)));
             if ((uint8_t)v10 != 0) {
                 v4 = (struct s_14363df50_2 *)v10;
             } else {
-                v4 = (struct s_14363df50_2 *)sub_1402b5680(v8 + (uint64_t)*(uint32_u *)v3 * 2520, *(uint32_u *)((void *)v4 + 16));
+                v4 = (struct s_14363df50_2 *)sub_1402b5680(((struct s_1401a3360_32 *)(((char *)(v8)) + (uint64_t)*(uint32_u *)v3 * 2520)), *(uint32_u *)(((char *)((void *)v4)) + 16));
             }
         continue_b13:
             if (v9 == 4) {
                 return (uint64_t)v4;
             }
-            v7 = v7 + 4;
+            v7 = ((char *)(v7)) + 4;
             v9 = v9 - 4;
         }
     }
     v11 = (uint64_t)v5 << 2;
     do {
-        v4 = (struct s_14363df50_2 *)sub_1402d7320(v6, v7);
+        v4 = (struct s_14363df50_2 *)sub_1402d7320(((struct s_1402d7320_0 *)(v6)), v7);
         if (v4 != NULL) {
-            v4 = (struct s_14363df50_2 *)sub_14363df50(a2, v6, v4, v1, v2, v3);
+            v4 = (struct s_14363df50_2 *)sub_14363df50(a2, v6, v4, v1, v2, ((uint64_t)(v3)));
         }
-        v7 = v7 + 4;
+        v7 = ((char *)(v7)) + 4;
         v11 = v11 - 4;
     } while (v11 != 0);
     return (uint64_t)v4;

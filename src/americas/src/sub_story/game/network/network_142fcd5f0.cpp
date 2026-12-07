@@ -11,7 +11,7 @@ struct class_1465a3d08 *class_1465a3d08::deleting_dtor(uint64_t a2)
     struct s_142fcd5f0_32 *v1;
     uint32_t v2;
 
-    this->vt = (void *)&g_1465a3d08;
+    this->vt = ((struct class_1465a3d08_vtbl *)((void *)&g_1465a3d08));
     v1 = (struct s_142fcd5f0_32 *)this->f0xb0_64;
     if (v1 != NULL) {
         v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
@@ -21,7 +21,7 @@ struct class_1465a3d08 *class_1465a3d08::deleting_dtor(uint64_t a2)
         }
     }
     if ((uint32_t)a2 != 0) {
-        sub_144d9c130(this, 184);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 184);
     }
     return this;
 }

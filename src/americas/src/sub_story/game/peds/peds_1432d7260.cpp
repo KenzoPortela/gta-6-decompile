@@ -20,9 +20,9 @@ int32_t class_1463e2a30::vf4()
 
     v1 = (struct class_1463df760 *)sub_144f97130(40);
     if (v1 != NULL) {
-        ((struct class_1463df760 *)(v1))->ctor(this);
+        ((struct class_1463df760 *)(v1))->ctor(((struct class_1463df710 *)(this)));
     }
-    v2 = *(ptr_u *)&g_1493f35b8;
+    v2 = ((struct s_140a79160_32 *)(*(ptr_u *)&g_1493f35b8));
     if (v2 == NULL) {
         v2 = (struct s_1432d7260_32 *)sub_145d4f0d0();
     }
@@ -39,13 +39,13 @@ int32_t class_1463e2a30::vf4()
             do {
                 v11 = (void *)(v6 + v10);
                 if (v11 != NULL) {
-                    *(uint32_u *)v11 = *(uint32_u *)(v8 + v10);
+                    *(uint32_u *)v11 = *(uint32_u *)(((char *)(v8)) + v10);
                 }
                 v10 = v10 + 4;
             } while (v9 != v10);
         }
         if (v8 != NULL) {
-            sub_144d9c130(v8);
+            sub_144d9c130(((uint64_t)(v8)));
         }
         v2->f0x18_64 = v6;
         v2->f0x10_32 = v5;

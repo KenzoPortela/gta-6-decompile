@@ -14,5 +14,5 @@ uint64_t class_146622ff0::vf4()
     if (v1 == NULL) {
         return 0;
     }
-    return sub_144fdec90(v1->f0x38_64);
+    return ((uint64_t)(sub_144fdec90(((struct s_14012eab0_0 *)(v1->f0x38_64)))));
 }

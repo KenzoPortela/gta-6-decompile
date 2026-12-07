@@ -7,5 +7,5 @@
 
 int32_t class_146398810::vf5(struct class_146398cd8 *a2, uint32_t a3, struct class_146398cb0 *a4, uint64_t a5)
 {
-    return class_1463985b0__vf5((struct class_1463985b0 *)__noarg, a2, a3, a4, a5);
+    return class_1463985b0__vf5(((uint64_t)((struct class_1463985b0 *)__noarg)), a2, a3, a4, a5);
 }

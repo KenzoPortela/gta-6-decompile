@@ -24,7 +24,7 @@ uint64_t class_1462ed470::vf8()
     v1 = (struct s_1422fd830_0 *)sub_14047e780();
     sub_14047e790(v1, &local_c, this->f0x2c_32);
     v2 = sub_1427e8260(this->f0x24_32, this->f0x28_32);
-    v3 = *(ptr_u *)&g_1478aef20;
+    v3 = ((struct s_1422fd7b0_0 *)(*(ptr_u *)&g_1478aef20));
     v4 = *(uint32_u *)&g_147458418;
     v5 = *(uint8_t *)&g_147458428;
     if (this->f0x20_32 == 0) {
@@ -71,7 +71,7 @@ uint64_t sub_1427e8260(uint128_t a1, uint32_t a2)
     uint64_t v1;
 
     if (a2 != 0) {
-        v1 = sub_140591f60(*(uint64_u *)&g_14999abf0, a2);
+        v1 = sub_140591f60(((struct s_1455aabc0_0 *)(*(uint64_u *)&g_14999abf0)), a2);
         if (v1 != 0) {
             a1 = *(uint32_u *)v1;
         }

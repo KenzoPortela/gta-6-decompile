@@ -23,8 +23,8 @@ int32_t class_1464b1840::vf106()
         if (v4 == 0) {
             v2 = 0;
         } else {
-            v5 = sub_144ed25d0(v3, 0);
-            if (((uint8_t)sub_144e72530(v3, 0)   | (uint8_t)v5) == 1) {
+            v5 = ((int8_t (*)(FD_ANYARGS))sub_144ed25d0)(v3, 0);
+            if (((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144e72530)(v3, 0)   | (uint8_t)v5) == 1) {
                 return sub_1406af070(v3, (uint32_t)(uint8_t)v5 + 1);
             }
             v2 = v4;

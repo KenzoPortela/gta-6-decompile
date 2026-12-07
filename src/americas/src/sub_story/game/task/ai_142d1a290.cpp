@@ -32,7 +32,7 @@ int32_t class_146370990::vf20(struct s_142d1a290_1 *a2)
             v3 = 0;
             do {
                 v9 = v8 + 80;
-                v3 = v3 + (*(uint32_u *)(v5 + v8 + 72) == v6);
+                v3 = v3 + (*(uint32_u *)(((char *)(v5)) + v8 + 72) == v6);
                 v8 = v9;
             } while (v7 != v8);
         }

@@ -734,7 +734,7 @@ void sub_142bce680(void)
                                             *(uint16_u *)(v212 + 10) = v213;
                                             v214 = (struct s_144da2980_0 *)v202->f0x20_64;
                                             *(ptr_u *)&local_1438[96] = v214;
-                                            v215 = (uint32_t)sub_14211cbc0(v214, (uint8_t)v213);
+                                            v215 = (uint32_t)((int16_t (*)(FD_ANYARGS))sub_14211cbc0)(v214, (uint8_t)v213);
                                             *(uint32_u *)&local_1438[44] = v215;
                                             if (v215 == 0) goto L_b178;
                                             *(uint64_u *)&local_1438[48] = v174;

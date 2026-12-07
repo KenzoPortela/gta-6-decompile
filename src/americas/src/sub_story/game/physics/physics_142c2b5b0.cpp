@@ -38,6 +38,6 @@ void class_14634c600::vf4(struct s_14004dc20_0 *a2)
     } else {
         v5 = VCALL(v4, 11)(v4);
     }
-    sub_14254fc40(v3, *(uint32_u *)&g_14abbef40, v5);
+    sub_14254fc40(v3, *(uint32_u *)&g_14abbef40, ((void *)(v5)));
     sub_14254fcf0(v3); return;
 }

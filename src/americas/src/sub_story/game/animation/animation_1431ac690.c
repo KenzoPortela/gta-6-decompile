@@ -269,7 +269,7 @@ void sub_1431ac6a0(void)
     v54 = *(ptr_u *)&g_1480086c0;
     if (v54 != NULL) {
         sub_141741e60(v54);
-        sub_144d9c130(v54, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v54, 56);
         *(uint64_u *)&g_1480086c0 = 0;
     }
     if (*(uint64_u *)&g_1480086c8 != 0 && *(uint32_u *)&g_1480086b4 != 0) {

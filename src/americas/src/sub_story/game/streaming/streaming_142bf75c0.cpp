@@ -10,5 +10,5 @@ int32_t class_1462e6510::class_14633e180__vf57_off1(uint8_t a2)
 
     v1 = (a2 - 1) | 1;
     this->f0xb8_8 = this->f0xb8_8 + v1;
-    return sub_145071210(this, v1);
+    return ((int32_t (*)(FD_ANYARGS))sub_145071210)(this, v1);
 }

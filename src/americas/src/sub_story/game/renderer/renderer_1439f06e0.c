@@ -29,7 +29,7 @@ void sub_1439f06e0(void)
             v8 = v5 + 24;
             v9 = *(uint64_u *)v8;
             if (v9 != 0) {
-                sub_144d9c130(v9, 224);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 224);
                 *(uint64_u *)v8 = 0;
             }
             v4 = v4 + 32;
@@ -53,7 +53,7 @@ void sub_1439f06e0(void)
         v17 = v14 + 24;
         v18 = *(uint64_u *)v17;
         if (v18 != 0) {
-            sub_144d9c130(v18, 224);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 224);
             *(uint64_u *)v17 = 0;
         }
         v13 = v13 + 32;

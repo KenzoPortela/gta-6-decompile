@@ -68,7 +68,7 @@ void class_146478940::vf3(struct s_143602290_1 *a2, struct s_14024a040_34 *a3)
             v8 = *(ptr_u *)v5;
             if (v8 != NULL) {
                 a3->f0x68_8 = 1;
-                v9 = (struct s_143602290_34 *)sub_144e6ea00(a2->f0x20_64, 0);
+                v9 = (struct s_143602290_34 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2->f0x20_64)), 0);
                 if (v9 == NULL) {
                     v10 = 0;
                 } else {
@@ -96,8 +96,8 @@ void class_146478940::vf3(struct s_143602290_1 *a2, struct s_14024a040_34 *a3)
                         }
                     }
                 }
-                sub_141d245a0(a3);
-                v18 = *(ptr_u *)&g_14ab56668;
+                sub_141d245a0(((struct s_141d245a0_0 *)(a3)));
+                v18 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
                 v19 = a3->f0x68_8;
                 v20 = v18->f0x20_64;
                 for (;;) {
@@ -112,14 +112,14 @@ void class_146478940::vf3(struct s_143602290_1 *a2, struct s_14024a040_34 *a3)
                         *(uint32_u *)v26 = *(uint32_u *)v26 | v18->f0x30_32;
                         v27 = (void *)v18->f0x0_64;
                         if (v27 == NULL) break;
-                        v28 = v27 + v18->f0x8_32 * (uint32_t)v20;
+                        v28 = ((char *)(v27)) + v18->f0x8_32 * (uint32_t)v20;
                         if (v18->f0x18_64 != 0) {
                             sub_14004c030(v18, v28);
                         }
                         v29 = v19 ^ 1;
-                        v30 = (void *)a3 + 80;
-                        ((struct class_146333ee0 *)((struct class_146333ee0 *)v28))->ctor_2(v30, (uint8_t)(v10 == 0 ? (uint32_t)v29 : (uint32_t)(v29 | 2)));
-                        sub_1408e2990((void *)a3 + 72, v28);
+                        v30 = ((char *)((void *)a3)) + 80;
+                        ((struct class_146333ee0 *)((struct class_146333ee0 *)v28))->ctor_2(((struct s_145868ab0_1 *)(v30)), (uint8_t)(v10 == 0 ? (uint32_t)v29 : (uint32_t)(v29 | 2)));
+                        sub_1408e2990(((char *)((void *)a3)) + 72, ((struct s_1400016d0_33 *)(v28)));
                         VCALL(v8, 2)(v8, v30);
                         goto L_b26;
                     }

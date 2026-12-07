@@ -51,7 +51,7 @@ void sub_142bebe50(struct s_142bebe50_0 *a1)
                     sub_144d9c130(v10);
                 }
             }
-            sub_144d9c130(v4, 160);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 160);
             v3 = a1->f0x48_16;
         continue_b15:
             v2 = v2 + 1;

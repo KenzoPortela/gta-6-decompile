@@ -43,7 +43,7 @@ uint64_t sub_143168010(struct s_143168010_0 *a1)
             v7 = (struct s_143168010_32 *)a1->f0x0_64;
             if (v7 != NULL) {
                 sub_14131d9d0(v7);
-                sub_144d9c130(v7, 8);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 8);
             }
         }
     }

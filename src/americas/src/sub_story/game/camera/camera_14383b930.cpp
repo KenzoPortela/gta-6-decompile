@@ -43,9 +43,9 @@ void sub_14383b930(struct s_14383b930_0 *a1)
         return;
     }
     v4 = (void *)v2->f0x18_64;
-    v5 = v4 + ((uint64_t)v3 << 3);
+    v5 = ((char *)(v4)) + ((uint64_t)v3 << 3);
     do {
-        v6 = *(ptr_u *)v4;
+        v6 = ((struct s_14383b930_34 *)(*(ptr_u *)v4));
         do {
             v7 = v6->f0xc_32;
             if (v7 == 0) goto continue_b10;
@@ -53,7 +53,7 @@ void sub_14383b930(struct s_14383b930_0 *a1)
             v9 = (uint64_t)v7 << 3;
             v10 = 0;
             do {
-                v11 = *(ptr_u *)(v8 + v10);
+                v11 = *(ptr_u *)(((char *)(v8)) + v10);
                 if (v11 == NULL) goto continue_b9;
                 if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 0))(v11, 0x74593e97)   == 0) goto continue_b9;
                 v12 = (struct s_14383b930_35 *)sub_144f97130(48);
@@ -85,7 +85,7 @@ void sub_14383b930(struct s_14383b930_0 *a1)
                 if (v16 == 0) {
                     return;
                 }
-                v17 = (struct s_140264ac0_0 *)sub_144e6e9f0(v16);
+                v17 = (struct s_140264ac0_0 *)sub_144e6e9f0(((void *)(v16)));
                 local_41 = 1;
                 sub_140264ac0(v17, 0x565acbe2, &local_41, 1);
                 return;
@@ -95,7 +95,7 @@ void sub_14383b930(struct s_14383b930_0 *a1)
         continue_b10:
             v6 = (struct s_14383b930_34 *)v6->f0x28_64;
         } while (v6 != NULL);
-        v4 = v4 + 8;
+        v4 = ((char *)(v4)) + 8;
     } while (v4 != v5);
     return;
 }

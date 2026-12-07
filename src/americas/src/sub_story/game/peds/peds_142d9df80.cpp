@@ -18,68 +18,68 @@ struct class_146377890 *class_146377890::vf0(uint32_t a2)
         v2 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 6);
         v3 = 0;
         do {
-            v4 = (void *)this + v3;
-            v5 = v4 + 128;
+            v4 = ((char *)((void *)this)) + v3;
+            v5 = ((char *)(v4)) + 128;
             if (!sub_overflow_s8(0, *(uint8_t *)v5)) {
                 *(uint8_t *)v5 = 128;
             }
-            v6 = v4 + 129;
+            v6 = ((char *)(v4)) + 129;
             if (!sub_overflow_s8(0, *(uint8_t *)v6)) {
                 *(uint8_t *)v6 = 128;
             }
-            v7 = v4 + 130;
+            v7 = ((char *)(v4)) + 130;
             if (!sub_overflow_s8(0, *(uint8_t *)v7)) {
                 *(uint8_t *)v7 = 128;
             }
-            v8 = v4 + 131;
+            v8 = ((char *)(v4)) + 131;
             if (!sub_overflow_s8(0, *(uint8_t *)v8)) {
                 *(uint8_t *)v8 = 128;
             }
-            v9 = v4 + 132;
+            v9 = ((char *)(v4)) + 132;
             if (!sub_overflow_s8(0, *(uint8_t *)v9)) {
                 *(uint8_t *)v9 = 128;
             }
-            v10 = v4 + 133;
+            v10 = ((char *)(v4)) + 133;
             if (!sub_overflow_s8(0, *(uint8_t *)v10)) {
                 *(uint8_t *)v10 = 128;
             }
-            v11 = v4 + 134;
+            v11 = ((char *)(v4)) + 134;
             if (!sub_overflow_s8(0, *(uint8_t *)v11)) {
                 *(uint8_t *)v11 = 128;
             }
-            v12 = v4 + 135;
+            v12 = ((char *)(v4)) + 135;
             if (!sub_overflow_s8(0, *(uint8_t *)v12)) {
                 *(uint8_t *)v12 = 128;
             }
-            v13 = v4 + 136;
+            v13 = ((char *)(v4)) + 136;
             if (!sub_overflow_s8(0, *(uint8_t *)v13)) {
                 *(uint8_t *)v13 = 128;
             }
-            v14 = v4 + 137;
+            v14 = ((char *)(v4)) + 137;
             if (!sub_overflow_s8(0, *(uint8_t *)v14)) {
                 *(uint8_t *)v14 = 128;
             }
-            v15 = v4 + 138;
+            v15 = ((char *)(v4)) + 138;
             if (!sub_overflow_s8(0, *(uint8_t *)v15)) {
                 *(uint8_t *)v15 = 128;
             }
-            v16 = v4 + 139;
+            v16 = ((char *)(v4)) + 139;
             if (!sub_overflow_s8(0, *(uint8_t *)v16)) {
                 *(uint8_t *)v16 = 128;
             }
-            v17 = v4 + 140;
+            v17 = ((char *)(v4)) + 140;
             if (!sub_overflow_s8(0, *(uint8_t *)v17)) {
                 *(uint8_t *)v17 = 128;
             }
-            v18 = v4 + 141;
+            v18 = ((char *)(v4)) + 141;
             if (!sub_overflow_s8(0, *(uint8_t *)v18)) {
                 *(uint8_t *)v18 = 128;
             }
-            v19 = v4 + 142;
+            v19 = ((char *)(v4)) + 142;
             if (!sub_overflow_s8(0, *(uint8_t *)v19)) {
                 *(uint8_t *)v19 = 128;
             }
-            v20 = v4 + 143;
+            v20 = ((char *)(v4)) + 143;
             if (!sub_overflow_s8(0, *(uint8_t *)v20)) {
                 *(uint8_t *)v20 = 128;
             }
@@ -91,7 +91,7 @@ struct class_146377890 *class_146377890::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v21 = *(ptr_u *)&g_1499ab1e8;
+    v21 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ab1e8));
     v22 = ((uint64_t)this - v21->f0x0_64) / v21->f0x8_32;
     v23 = (*(uint32_u *)(v21->f0x28_64 + ((uint64_t)v22 << 2)) & 0xfffe0000) | v22;
     v24 = v23 < 0xfffe0000 ? v23 + 0x20000 : (v22 & 0x1ffff) | 0x20000;

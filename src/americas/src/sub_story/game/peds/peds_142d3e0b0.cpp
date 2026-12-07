@@ -19,14 +19,14 @@ struct class_146369b70 *class_146369b70::ctor_2(struct s_140001440_32 *a2, struc
     v3 = a7;
     v4 = a8;
     ((struct class_146369ab0 *)((struct class_146369ab0 *)this))->ctor(a2);
-    this->vt = (void *)&g_146369b70;
-    *(uint128_u *)((void *)this + 44) = v_eq32x4(xmm0, xmm0);
+    this->vt = ((struct class_146369b70_vtbl *)((void *)&g_146369b70));
+    *(uint128_u *)(((char *)((void *)this)) + 44) = v_eq32x4(xmm0, xmm0);
     this->f0x48_32 = a4;
     this->f0x4c_32 = v1;
     this->f0x50_32 = v2;
     this->f0x54_32 = v3;
-    sub_1406298e0((void *)this + 88);
-    sub_1411e4d50((void *)this + 160, a3);
+    sub_1406298e0(((struct s_1406298e0_0 *)(((char *)((void *)this)) + 88)));
+    sub_1411e4d50(((struct class_1464029b0 *)(((char *)((void *)this)) + 160)), a3);
     this->f0x110_64 = 0;
     this->f0x140_32 = 0;
     this->f0x144_8 = 0;

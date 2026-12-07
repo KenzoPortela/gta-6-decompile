@@ -916,7 +916,7 @@ void sub_142a17150(struct s_142a17150_0 *a1, struct s_142a17150_1 *a2)
             a2->f0x28_64 = v19;
             *(uint32_u *)&local_160[20] = 0;
             if (v18 != 0) {
-                sub_144d9c130(v18, 0);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 0);
             }
         } else {
             a2->f0x28_32 = v16;

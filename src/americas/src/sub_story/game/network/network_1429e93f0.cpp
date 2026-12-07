@@ -11,7 +11,7 @@
 struct class_146309a60 *class_146309a60::ctor(uint32_t a2)
 {
     ((struct class_146309480 *)((struct class_146309480 *)this))->ctor(39, 0xffffffff);
-    this->vt = (void *)&g_146309a60;
+    this->vt = ((struct class_146309a60_vtbl *)((void *)&g_146309a60));
     this->f0x10_32 = a2;
     return this;
 }
@@ -26,7 +26,7 @@ struct class_146309a60 *class_146309a60::vf3()
     struct class_146309a60 *v11;
 
     v1 = this->vt->vf6(this);
-    v2 = *(ptr_u *)&g_149e24d78;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e24d78));
     v3 = v2->f0x20_64;
     if ((uint8_t)v1 == 0) {
         for (;;) {
@@ -50,7 +50,7 @@ struct class_146309a60 *class_146309a60::vf3()
         if (v10 == NULL) {
             __trap("bp");
         }
-        v11 = v10 + v2->f0x8_32 * (uint32_t)v3;
+        v11 = ((struct class_146309a60 *)(((char *)(v10)) + v2->f0x8_32 * (uint32_t)v3));
         if (v2->f0x18_64 != 0) {
             sub_14004c030(v2, v11);
         }
@@ -77,12 +77,12 @@ struct class_146309a60 *class_146309a60::vf3()
         if (v18 == NULL) {
             __trap("bp");
         }
-        v11 = v18 + v2->f0x8_32 * (uint32_t)v3;
+        v11 = ((struct class_146309a60 *)(((char *)(v18)) + v2->f0x8_32 * (uint32_t)v3));
         if (v2->f0x18_64 != 0) {
             sub_14004c030(v2, v11);
         }
-        ((struct class_146309480 *)((struct class_146309480 *)v11))->ctor_2(this->f0x8_16, (void *)this + 24);
+        ((struct class_146309480 *)((struct class_146309480 *)v11))->ctor_2(this->f0x8_16, ((struct s_1404372d0_0 *)(((char *)((void *)this)) + 24)));
     }
-    v11->vt = (void *)&g_146309a60;
+    v11->vt = ((struct class_146309a60_vtbl *)((void *)&g_146309a60));
     return v11;
 }

@@ -15,7 +15,7 @@ struct class_1463b6830 *class_1463b6830::deleting_dtor(uint32_t a2)
 {
     ((struct class_1463b4280 *)((struct class_1463b4280 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 56);
     }
     return this;
 }
@@ -47,7 +47,7 @@ void class_1463b6830::vf4(struct s_1400016d0_33 *a2, uint64_t a3)
         if (v1 == 0) {
             return;
         }
-        v2 = (struct s_140437e10_0 *)sub_144e6e9f0(v1);
+        v2 = (struct s_140437e10_0 *)sub_144e6e9f0(((void *)(v1)));
         sub_140437e10(v2, this->f0x8_32, 0);
         a3 = (uint32_t)a3;
     }
@@ -58,7 +58,7 @@ void class_1463b4280::dtor()
 {
     void *v1, *v2;
 
-    this->vt = (void *)&g_1463b4280;
+    this->vt = ((struct class_1463b4280_vtbl *)((void *)&g_1463b4280));
     v1 = (void *)this->f0x10_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);
@@ -77,14 +77,14 @@ int8_t class_1463b4280__vf1(uint64_t a1, uint32_t a2)
 
 struct class_14659e650 *class_1463b4280__vf8(void)
 {
-    return *(ptr_u *)&g_146a81d70;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146a81d70));
 }
 
 struct class_1463b4370 *sub_142fcfe70(void)
 {
     struct class_1463b4370 *v1;
 
-    v1 = (struct class_1463b4370 *)sub_144d9c160(64, 8);
+    v1 = (struct class_1463b4370 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(64, 8);
     if (v1 != NULL) {
         ((struct class_1463b4370 *)(v1))->ctor();
     }
@@ -102,7 +102,7 @@ void sub_142fcfea0(uint64_t a1, struct class_1463b4370 *a2)
 struct class_1463b4370 *class_1463b4370::ctor()
 {
     ((struct class_1463b4280 *)((struct class_1463b4280 *)this))->ctor();
-    this->vt = (void *)&g_1463b4370;
+    this->vt = ((struct class_1463b4370_vtbl *)((void *)&g_1463b4370));
     this->f0x38_32 = 0;
     return this;
 }
@@ -111,7 +111,7 @@ struct class_1463b4280 *sub_142fcfee0(struct class_1463b4280 *a1, uint32_t a2)
 {
     ((struct class_1463b4280 *)(a1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(a1, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 64);
     }
     return a1;
 }

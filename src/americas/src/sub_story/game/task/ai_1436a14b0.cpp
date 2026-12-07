@@ -40,7 +40,7 @@ uint64_t class_1464e3730::vf71(struct s_1401af510_1 *a2, void *a3)
     if (v5) {
         v6 = 0xffffffff;
     } else {
-        v6 = (uint32_t)sub_1450e1d80((void *)v4 + 64, v1);
+        v6 = (uint32_t)sub_1450e1d80(((struct s_1404e0980_0 *)(((char *)((void *)v4)) + 64)), v1);
     }
     a2->f0x78_32 = 0;
     v1 = (struct s_1436a14b0_32 *)sub_1409713a0(v3, v6);
@@ -48,7 +48,7 @@ uint64_t class_1464e3730::vf71(struct s_1401af510_1 *a2, void *a3)
     if (!v5) {
         v1 = (struct s_1436a14b0_32 *)sub_140974810(v4->f0x8_64, v4->f0x40_8, v6);
         if (v1 != NULL) {
-            v7 = *(uint32_u *)((void *)v1 + 56);
+            v7 = *(uint32_u *)(((char *)((void *)v1)) + 56);
             if (v7 == 0) {
                 v1 = (struct s_1436a14b0_32 *)(uint64_t)v7;
             } else {

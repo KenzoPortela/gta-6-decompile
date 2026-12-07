@@ -76,7 +76,7 @@ int32_t sub_142e50fc0(struct s_142e50fc0_0 *a1, struct s_142e50fc0_1 *a2)
     *(uint64_u *)&local_c0[100] = 0;
     *(uint8_t *)&local_c0[108] = 2;
     *(uint32_u *)&local_c0[112] = 0x3f800000;
-    sub_145224f50(local_158, 0);
+    ((void (*)(FD_ANYARGS))sub_145224f50)(local_158, 0);
     sub_145253c90(local_198, a1);
     v13 = *(v256_u *)local_198;
     *(v256_u *)&local_158[32] = *(v256_u *)&local_198[32];

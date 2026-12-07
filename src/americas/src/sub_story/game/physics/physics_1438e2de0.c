@@ -388,7 +388,7 @@ int8_t sub_1438e3690(uint32_t a1, struct s_1438e3690_1 *a2, void *a3)
     v4 = 48;
     v5 = 0;
     for (;;) {
-        sub_144fc2180(0, *(uint64_u *)(a2->f0x28_64 + v4),   &v6);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, *(uint64_u *)(a2->f0x28_64 + v4),   &v6);
         if ((uint32_t)v6 == a1) break;
         v5 = v5 + 1;
         if (v3 == v5) {

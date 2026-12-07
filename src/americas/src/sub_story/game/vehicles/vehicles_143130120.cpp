@@ -9,7 +9,7 @@
 
 void *class_1463ce370::vf17(void *a2)
 {
-    sub_143130140(this, a2, *(uint32_u *)(this->f0x8_64 + 64));
+    sub_143130140(((struct class_1463cdf90 *)(this)), a2, *(uint32_u *)(this->f0x8_64 + 64));
     return a2;
 }
 
@@ -35,7 +35,7 @@ void sub_143130140(struct class_1463cdf90 *a1, void *a2, uint32_t a3)
             *(uint128_t *)a2 = v1;
             return;
         case 4:
-            sub_140240750(*(uint64_u *)(a1->f0x18_64 + 72), &local_20, *(uint32_u *)(a1->f0x8_64 + 56), 1, 0);
+            sub_140240750(((struct class_1463cd830 *)(*(uint64_u *)(a1->f0x18_64 + 72))), &local_20, *(uint32_u *)(a1->f0x8_64 + 56), 1, 0);
             v2 = (struct s_143130140_34 *)local_20;
             if (v2 == NULL) {
                 v1 = 0;
@@ -54,7 +54,7 @@ void sub_143130140(struct class_1463cdf90 *a1, void *a2, uint32_t a3)
                 *(uint128_t *)a2 = v1;
                 return;
             }
-            v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
+            v5 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3))));
             if (v5 == NULL) {
                 v1 = 0;
                 *(uint128_t *)a2 = v1;
@@ -81,11 +81,11 @@ void sub_143130140(struct class_1463cdf90 *a1, void *a2, uint32_t a3)
             v9 = (struct s_143130140_33 *)a1->f0x8_64;
             v10 = v9->f0x14_32;
             v11 = v9->f0x18_32;
-            v12 = v8 + (uint32_t)v4 * v5->f0x8_32;
-            v13 = *(uint128_t *)(v12 + 112);
+            v12 = ((char *)(v8)) + (uint32_t)v4 * v5->f0x8_32;
+            v13 = *(uint128_t *)(((char *)(v12)) + 112);
             v14 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v13, v13, 4, 12, 5, 13, 6, 14, 7, 15), 16));
             v15 = v9->f0x10_32;
-            *(uint128_t *)a2 = v_fmuladd32x4(v_shuffle32x4(v11, v11, 0, 0, 0, 0), *(uint128_u *)(v12 + 96), v_fmuladd32x4(v_shuffle32x4(v10, v10, 0, 0, 0, 0), *(uint128_u *)(v12 + 80), v_fmuladd32x4(v_shuffle32x4(v15, v15, 0, 0, 0, 0), *(uint128_u *)(v12 + 64), v_fmuladd32x4(v_shuffle64x2(v14, v14, 1, 3), 0x4200000042000000, v13))));
+            *(uint128_t *)a2 = v_fmuladd32x4(v_shuffle32x4(v11, v11, 0, 0, 0, 0), *(uint128_u *)(((char *)(v12)) + 96), v_fmuladd32x4(v_shuffle32x4(v10, v10, 0, 0, 0, 0), *(uint128_u *)(((char *)(v12)) + 80), v_fmuladd32x4(v_shuffle32x4(v15, v15, 0, 0, 0, 0), *(uint128_u *)(((char *)(v12)) + 64), v_fmuladd32x4(v_shuffle64x2(v14, v14, 1, 3), 0x4200000042000000, v13))));
             return;
         default:
             __unreachable();

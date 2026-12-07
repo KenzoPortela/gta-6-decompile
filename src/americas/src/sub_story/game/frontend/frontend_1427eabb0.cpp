@@ -7,6 +7,6 @@
 
 uint64_t sub_1427eabb0(uint64_t a1, struct class_1462ece30 *a2)
 {
-    sub_1427eabd0((void *)a2 + 80);
+    sub_1427eabd0(((struct class_1462f3fc0 *)(((char *)((void *)a2)) + 80)));
     return ((struct class_1462ece30 *)(a2))->dtor();
 }

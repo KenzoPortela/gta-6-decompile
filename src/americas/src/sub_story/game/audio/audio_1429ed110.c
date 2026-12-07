@@ -245,7 +245,7 @@ L_b5:
     sub_1429e5a80(a1->f0x8_16);
     v10 = *(ptr_u *)(v8 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
     if (v10->f0x8_8 == 0) {
-        sub_1455db994(  &v10);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(  &v10);
     }
     *(uint8_t *)v9 = 0;
     v11 = atomic_cas8((uint64_t)&g_1498c1938, 1, 0);

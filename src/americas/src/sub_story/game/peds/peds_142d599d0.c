@@ -68,7 +68,7 @@ int32_t sub_142d599d0(struct s_142d599d0_0 *a1, struct s_142d599d0_1 *a2)
             if ((uint32_t)v11 == 0) {
                 v10 = 0xa55932ea;
             } else {
-                v12 = (uint32_t)sub_144dc06c0((uint32_t)v11, 27);
+                v12 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v11, 27);
                 v10 = v12 <= *(uint32_u *)&g_14a94b1dc ? 0xa55932ea : (v12 >= *(uint32_u *)&g_14a94af00 ? (uint32_t)0xa55932ea : 0xd1178384);
             }
         }

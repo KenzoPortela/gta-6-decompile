@@ -34,7 +34,7 @@ void sub_143560f20(struct s_1455bee20_0 *a1, struct s_143560f20_1 *a2, uint128_t
             v3 = 0x3f800000;
         } else {
             v5 = v4->f0x15c_f32;
-            sub_145576d30(a2,   &v6);
+            ((uint64_t (*)(FD_ANYARGS))sub_145576d30)(a2,   &v6);
             v3 = insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v5 * as_f32((uint32_t)v6))), 0, 32);
         }
     }

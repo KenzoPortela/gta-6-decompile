@@ -25,11 +25,11 @@ void sub_1438ad430(struct class_14651a0e0 *a1)
         v3 = 8;
         sub_140ecd880(a1, v3); return;
     }
-    if ((uint8_t)sub_1451e71c0(v2, 8)   != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1451e71c0)(v2, 8)   != 0) {
         v3 = 1;
         sub_140ecd880(a1, v3); return;
     }
-    sub_140e006c0(a1, 1);
+    ((void (*)(FD_ANYARGS))sub_140e006c0)(a1, 1);
     if (*(uint64_u *)(a1->f0x208_64 + 48) == 0) {
         v4 = (struct s_14529f360_0 *)sub_144dd79f0(*(uint32_u *)(a1->f0x10_64 + 156));
         if (v4 != NULL) {

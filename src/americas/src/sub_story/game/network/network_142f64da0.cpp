@@ -19,7 +19,7 @@ int32_t class_1463a02f0::vf27()
         v5 = 0;
         v2 = 0;
         do {
-            v6 = *(ptr_u *)(v3 + v5);
+            v6 = *(ptr_u *)(((char *)(v3)) + v5);
             v2 = v2 + ((uint32_t (*)(FD_ANYARGS))VCALL(v6, 27))(v6);
             v5 = v5 + 8;
         } while (v4 != v5);

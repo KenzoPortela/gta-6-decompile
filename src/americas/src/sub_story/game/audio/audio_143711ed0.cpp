@@ -38,7 +38,7 @@ int8_t class_1464fbc90::vf4(struct s_14004dc20_0 *a2)
     }
     if (this->f0x17_8 != 1) {
     } else {
-        local_28 = *(uint128_t *)((void *)v3 + 112);
+        local_28 = *(uint128_t *)(((char *)((void *)v3)) + 112);
         v4 = sub_142e48e80(v1, &local_28);
         if ((uint8_t)v4 == 0) {
             return 0;

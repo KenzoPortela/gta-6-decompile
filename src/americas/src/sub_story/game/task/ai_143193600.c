@@ -120,13 +120,13 @@ float sub_143193750(uint32_t a1, uint32_t a2, uint32_t a3)
     switch ((uint64_t)a2) {
     case 0:
         v7 = a3;
-        return sub_1401ff510(v6, v7, 32);
+        return ((float (*)(FD_ANYARGS))sub_1401ff510)(v6, v7, 32);
     case 1:
         v7 = (uint64_t)a3 | 0x100000000;
-        return sub_1401ff510(v6, v7, 32);
+        return ((float (*)(FD_ANYARGS))sub_1401ff510)(v6, v7, 32);
     case 2:
         v7 = (uint64_t)a3 | 0x200000000;
-        return sub_1401ff510(v6, v7, 32);
+        return ((float (*)(FD_ANYARGS))sub_1401ff510)(v6, v7, 32);
     case 3:
         v8 = 0x300000000;
         v9 = a3;
@@ -149,7 +149,7 @@ float sub_143193750(uint32_t a1, uint32_t a2, uint32_t a3)
         __unreachable();
     }
     v7 = v8 | v9;
-    return sub_1401ff510(v6, v7, 32);
+    return ((float (*)(FD_ANYARGS))sub_1401ff510)(v6, v7, 32);
 }
 
 int8_t sub_143193850(uint32_t a1, uint32_t a2, uint32_t a3, void *a4)

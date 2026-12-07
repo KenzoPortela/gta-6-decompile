@@ -14,9 +14,9 @@ struct class_14641ba30 *class_14641ba30::ctor(uint8_t a2, uint8_t a3, void *a4)
     uint128_t local_38;
 
     local_38 = *(uint128_u *)&g_14aaf3f98;
-    ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->ctor(&local_38);
-    this->vt = (void *)&g_14641ba30;
-    *(uint128_t *)((void *)this + 464) = *(uint128_t *)a4;
+    ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->ctor(((struct s_140007b80_0 *)(&local_38)));
+    this->vt = ((struct class_14641ba30_vtbl *)((void *)&g_14641ba30));
+    *(uint128_t *)(((char *)((void *)this)) + 464) = *(uint128_t *)a4;
     this->f0x1e0_8 = a2;
     this->f0x1e1_8 = a3;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x36;

@@ -41,9 +41,9 @@ void sub_1438a8e30(struct class_146519000 *a1, struct s_1438a8e30_1 *a2)
     if (v2 == 2) {
         v3 = a1->f0x198_32;
         if (v3 == 0x1ffff) {
-            sub_14162b0f0(sub_144fa1860(v1->f0x9c_32)); return;
+            sub_14162b0f0(((struct s_14162b0f0_0 *)(sub_144fa1860(v1->f0x9c_32)))); return;
         }
-        v4 = *(ptr_u *)&g_14ab7f648;
+        v4 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14ab7f648));
         v5 = v3 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
         if ((v3 ^ v6) <= 0x1ffff) {
@@ -51,11 +51,11 @@ void sub_1438a8e30(struct class_146519000 *a1, struct s_1438a8e30_1 *a2)
             if ((v6 & v7) == v7) {
                 v8 = (void *)v4->f0x0_64;
                 if (v8 != NULL) {
-                    sub_1438a8fd0(a1, v8 + v5 * v4->f0x8_32, a1->f0x1c8_16, 1);
+                    sub_1438a8fd0(a1, ((struct s_140090fb0_0 *)(((char *)(v8)) + v5 * v4->f0x8_32)), a1->f0x1c8_16, 1);
                 }
             }
         }
-        sub_14162b0f0(sub_144fa1860(v1->f0x9c_32)); return;
+        sub_14162b0f0(((struct s_14162b0f0_0 *)(sub_144fa1860(v1->f0x9c_32)))); return;
     }
     if (v2 != 25 && v2 != 6) {
         return;
@@ -88,7 +88,7 @@ void sub_1438a8e30(struct class_146519000 *a1, struct s_1438a8e30_1 *a2)
                 sub_1438a8fd0(a1, v11, (uint16_t)v12, v13);
                 return;
             }
-            v13 = (uint8_t)sub_140e23980(v14->f0x10_64, v15);
+            v13 = (uint8_t)sub_140e23980(((struct s_1400016d0_33 *)(v14->f0x10_64)), v15);
             sub_1438a8fd0(a1, v11, (uint16_t)v12, v13);
             return;
         }
@@ -108,7 +108,7 @@ void sub_1438a8fd0(struct class_146519000 *a1, struct s_1453b78a0_0 *a2, uint16_
     }
     sub_1408fc8e0(a1);
     if (a2 != NULL) {
-        v1 = (struct s_142d9bce0_0 *)sub_140a11da0(a1->f0x10_64);
+        v1 = (struct s_142d9bce0_0 *)sub_140a11da0(((struct s_1400016d0_33 *)(a1->f0x10_64)));
         if (v1 != NULL) {
             if ((uint8_t)sub_142d9bce0(v1, a2, a3) != 0) {
                 a1->f0x470_8 = 1;

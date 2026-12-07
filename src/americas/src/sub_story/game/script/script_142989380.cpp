@@ -15,11 +15,11 @@ struct class_146307620 *class_146307620::ctor_3(struct s_140014c20_0 *a2)
     struct s_142989380_32 *v2;
     struct s_1414176e0_0 *v5;
 
-    this->vt = (void *)&g_146307620;
+    this->vt = ((struct class_146307620_vtbl *)((void *)&g_146307620));
     this->f0x8_32 = 0x1ffff;
     v1 = a2->f0x8_32;
     if (v1 != 0x1ffff) {
-        v2 = *(ptr_u *)&g_149eddc80;
+        v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_149eddc80));
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
         if ((v1 ^ v4) > 0x1ffff) {
@@ -35,6 +35,6 @@ struct class_146307620 *class_146307620::ctor_3(struct s_140014c20_0 *a2)
     } else {
         v5 = NULL;
     }
-    sub_141417630(this, v5);
+    sub_141417630(((struct s_1402249b0_0 *)(this)), v5);
     return this;
 }

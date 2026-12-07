@@ -11,7 +11,7 @@ uint64_t class_1463cc000::vf1()
     struct s_1430c6440_33 *v2;
     uint32_t v3, v4;
 
-    sub_140c353c0((void *)this + 16);
+    sub_140c353c0(((struct s_140813260_0 *)(((char *)((void *)this)) + 16)));
     this->f0x50_32 = 0;
     this->f0x58_32 = 0x3f800000;
     v1 = (struct s_1430c6440_32 *)this->f0x2a0_64;
@@ -32,5 +32,5 @@ uint64_t class_1463cc000::vf1()
     this->f0x388_64 = 0;
     this->f0x39c_32 = 0;
     this->f0x340_8 = this->f0x340_8 & 0xfc;
-    return sub_140c35400(this);
+    return sub_140c35400(((struct s_140463520_32 *)(this)));
 }

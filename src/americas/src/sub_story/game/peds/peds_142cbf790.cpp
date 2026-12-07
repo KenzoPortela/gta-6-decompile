@@ -15,5 +15,5 @@ struct s_1400016d0_33 *class_146368490::vf19(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return v1;
     }
-    return sub_143bb5a30(v1, 0);
+    return ((struct s_1400016d0_33 *)(sub_143bb5a30(v1, 0)));
 }

@@ -14,7 +14,7 @@ int8_t class_14634c720::vf4(struct s_140096f50_136 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = *(ptr_u *)v1;
+    v2 = ((struct s_140703c50_36 *)(*(ptr_u *)v1));
     if (v2 == NULL) {
         return 0;
     }

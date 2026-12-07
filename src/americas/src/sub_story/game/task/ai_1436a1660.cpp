@@ -14,6 +14,6 @@ void class_1464e3210::vf76()
         return;
     }
     sub_141ba96c0(v1, 129);
-    sub_141ba96c0(this->f0x1f0_64, 130);
-    sub_141ba96c0(this->f0x1f0_64, 92); return;
+    sub_141ba96c0(((struct s_141b0e410_0 *)(this->f0x1f0_64)), 130);
+    sub_141ba96c0(((struct s_141b0e410_0 *)(this->f0x1f0_64)), 92); return;
 }

@@ -19,7 +19,7 @@ void sub_14315a810(struct s_14315a810_0 *a1)
     sub_144fab4b0(0x100000);
     v1 = a1->f0x94_32;
     v2 = v1 < 10 ? v1 : 10;
-    v3 = sub_144dd79e0(0);
+    v3 = ((uint64_t (*)(FD_ANYARGS))sub_144dd79e0)(0);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
         v4 = (void *)*(uint64_t __seg_gs *)0x58;

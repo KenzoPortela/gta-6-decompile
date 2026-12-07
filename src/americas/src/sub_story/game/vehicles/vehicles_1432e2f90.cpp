@@ -7,9 +7,9 @@ struct class_1463e6420 *sub_1432e2f90(void)
 {
     struct class_1463e6420 *v1;
 
-    v1 = (struct class_1463e6420 *)sub_144d9c160(32, 8);
+    v1 = (struct class_1463e6420 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
     if (v1 != NULL) {
-        v1->vt = (void *)&g_1463e6420;
+        v1->vt = ((struct class_1463e6420_vtbl *)((void *)&g_1463e6420));
         v1->f0x8_32 = 0;
         v1->f0x10_64 = 0;
         v1->f0x18_32 = 0;
@@ -20,7 +20,7 @@ struct class_1463e6420 *sub_1432e2f90(void)
 void sub_1432e2fd0(uint64_t a1, struct class_1463e6420 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = (void *)&g_1463e6420;
+        a2->vt = ((struct class_1463e6420_vtbl *)((void *)&g_1463e6420));
         a2->f0x8_32 = 0;
         a2->f0x10_64 = 0;
         a2->f0x18_32 = 0;
@@ -34,23 +34,23 @@ struct class_1463e6420 *class_1463e6420::deleting_dtor(uint32_t a2)
     void *v2, *v5;
     uint64_t v3, v4;
 
-    this->vt = (void *)&g_1463e6420;
+    this->vt = ((struct class_1463e6420_vtbl *)((void *)&g_1463e6420));
     v1 = this->f0x1a_16;
     if (v1 != 0) {
         v2 = (void *)this->f0x10_64;
         v3 = (uint32_t)v1 << 7;
         v4 = 0;
         do {
-            v5 = v2 + v4;
+            v5 = ((char *)(v2)) + v4;
             VCALL(v5, 0)(v5, 0);
             v4 = v4 + 128;
         } while (v3 != v4);
         if (v2 != NULL) {
-            sub_144d9c130(v2);
+            sub_144d9c130(((uint64_t)(v2)));
         }
     }
     if (a2 != 0) {
-        sub_144d9c130(this, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 32);
     }
     return this;
 }

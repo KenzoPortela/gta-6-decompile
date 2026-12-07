@@ -13,7 +13,7 @@ uint64_t class_14650ade0::vf5(struct s_140086830_43 *a2)
     struct s_14379d7e0_33 *v2;
     uint64_t v3, v4, v5;
 
-    v1 = *(uint32_u *)(sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8) + 156);
+    v1 = *(uint32_u *)(((char *)(sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8))) + 156);
     v2 = (struct s_14379d7e0_33 *)sub_144fa1860(v1);
     v3 = ~v2->f0xe40_64 & this->f0x10_64;
     v4 = (v3 & 0xffffffffffffff00) | 2;

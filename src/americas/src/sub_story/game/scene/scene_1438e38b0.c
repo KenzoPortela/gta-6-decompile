@@ -40,7 +40,7 @@ void sub_1438e38b0(struct s_1438e38b0_0 *a1, struct class_146510ac0 *a2, void *a
         return;
     }
     v1 = (void *)a5;
-    sub_144dd13d0(*(uint64_u *)(sub_1450bb780(a2->f0x9c_32) + 8),   &v2);
+    ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(*(uint64_u *)(sub_1450bb780(a2->f0x9c_32) + 8),   &v2);
     a1->f0x0_32 = v2;
     sub_140577660(*(uint64_u *)(sub_1450bb780(a2->f0x9c_32) + 8));
     *(uint128_t *)((void *)a1 + 16) = local_168;

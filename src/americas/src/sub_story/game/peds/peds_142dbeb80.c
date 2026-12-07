@@ -12,5 +12,5 @@ struct s_14121cce0_0 *sub_142dbeb80(struct s_142dbeb80_0 *a1)
     if (v1 == NULL) {
         return v1;
     }
-    return sub_14121cce0(v1, 0x82b5cb06, 1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14121cce0)(v1, 0x82b5cb06, 1);
 }

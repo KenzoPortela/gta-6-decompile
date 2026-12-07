@@ -23,9 +23,9 @@ uint64_t class_1464af460::vf63()
     } else {
         v1 = (struct s_1436b5350_32 *)sub_144da10f0(v1->f0x9c_32);
         if (v1 != NULL) {
-            v1 = (struct s_1436b5350_32 *)sub_144eb7510(*(uint64_u *)((void *)v1 + 1616), 82);
+            v1 = (struct s_1436b5350_32 *)sub_144eb7510(((struct class_146628a10 *)(*(uint64_u *)(((char *)((void *)v1)) + 1616))), 82);
             if (v1 != NULL) {
-                *(uint8_t *)((void *)v1 + 954) = *(uint8_t *)((void *)v1 + 954) | 0x80;
+                *(uint8_t *)(((char *)((void *)v1)) + 954) = *(uint8_t *)(((char *)((void *)v1)) + 954) | 0x80;
             }
         }
     }

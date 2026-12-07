@@ -51,7 +51,7 @@ void sub_14359a6e0(void)
     v6 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
     if ((int32_t)v5 < 0) {
         if (v6 == 0) {
-            sub_1455db994(  &v5);
+            ((void (*)(FD_ANYARGS))sub_1455db994)(  &v5);
         }
         v5 = (v5 & 0xffffffffffffff00) | 2;
     } else if (v6 == 0) {

@@ -31,7 +31,7 @@ uint64_t class_14647c3d0::vf1(struct s_14004dc20_0 *a2)
     do {
         v4 = v3 >> 5;
         v5 = v4 << 2;
-        if (!((*(uint32_u *)((void *)this + v5 + 16) >> (v3 & 0x1f)) & 1)) goto continue_b8;
+        if (!((*(uint32_u *)(((char *)((void *)this)) + v5 + 16) >> (v3 & 0x1f)) & 1)) goto continue_b8;
         v6 = (uint64_t)v1 + v5 + 16;
         v7 = *(uint32_u *)v6;
         v8 = this->f0x18_8;
@@ -40,9 +40,9 @@ uint64_t class_14647c3d0::vf1(struct s_14004dc20_0 *a2)
         if ((uint8_t)v10 == v8) goto continue_b8;
         v11 = (-(uint32_t)v8 & v9) | (~v9 & v7);
         *(uint32_u *)v6 = v11;
-        v4 = *(uint64_u *)((void *)v1 + 40) | *(uint64_u *)((void *)v1 + 24);
+        v4 = *(uint64_u *)(((char *)((void *)v1)) + 40) | *(uint64_u *)(((char *)((void *)v1)) + 24);
         if (v4 != 0) {
-            v4 = ((fn_t)*(uint64_u *)((void *)v1 + 48))((void *)v1 + 24, v3, v11, v10);
+            v4 = ((fn_t)*(uint64_u *)(((char *)((void *)v1)) + 48))(((char *)((void *)v1)) + 24, v3, v11, v10);
         }
     continue_b8:
         v3 = v3 + 1;

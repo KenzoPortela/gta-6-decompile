@@ -25,7 +25,7 @@ uint64_t class_1463f52b0::vf2(struct s_140123730_33 *a2)
         v5 = (uint64_t)v3 << 2;
         v6 = 0;
         do {
-            if (*(uint32_u *)(v2 + v6) == v4) {
+            if (*(uint32_u *)(((char *)(v2)) + v6) == v4) {
                 return v4;
             }
             v6 = v6 + 4;
@@ -39,11 +39,11 @@ uint64_t class_1463f52b0::vf2(struct s_140123730_33 *a2)
         v10 = (uint64_t)v3 << 2;
         v8 = (void *)sub_144d9c140(4, v10 + 64);
         memcpy(v8, v2, v10);
-        v11 = v8 + v10;
-        v12 = v11 + 28;
+        v11 = ((char *)(v8)) + v10;
+        v12 = ((char *)(v11)) + 28;
         v13 = (uint64_t)v11 + 48;
-        v14 = v11 + 52;
-        v15 = v11 + 60;
+        v14 = ((char *)(v11)) + 52;
+        v15 = ((char *)(v11)) + 60;
         v16 = v_eq64x4(concat256_128(v_shuffle64x2((uint128_t)((uint64_t)v11 + 8), (uint128_t)((uint64_t)v11 + 12), 0, 2), v_shuffle64x2((uint128_t)(uint64_t)v11, (uint128_t)((uint64_t)v11 + 4), 0, 2)), v256(0, 0, 0, 0));
         v17 = concat256_128(v_truncsats32to16x8(v_eq64x4(concat256_128(v_shuffle64x2((uint128_t)((uint64_t)v11 + 24), (uint128_t)(uint64_t)v12, 0, 2), v_shuffle64x2((uint128_t)((uint64_t)v11 + 16), (uint128_t)((uint64_t)v11 + 20), 0, 2)), v256(0, 0, 0, 0))), v_truncsats32to16x8(v16));
         v18 = v_eq32x8(v16, v16);
@@ -60,7 +60,7 @@ uint64_t class_1463f52b0::vf2(struct s_140123730_33 *a2)
         v28 = v_shl32x8(v_zext16to32x8(v_shuffle32x4(v27, v27, 0, 2, 1, 3)), 31);
         __unknown("unlifted vpmaskmovd mem=rw",   v15,   0.0,   trunc128_256(v28),   0,   extract128_256(v28, 128));
         if (v2 != NULL) {
-            sub_144d9c130(v2);
+            sub_144d9c130(((uint64_t)(v2)));
         }
         a2->f0xa_16 = v3 + 16;
         a2->f0x0_64 = (uint64_t)v8;
@@ -69,6 +69,6 @@ uint64_t class_1463f52b0::vf2(struct s_140123730_33 *a2)
     }
     a2->f0x8_16 = (uint32_t)v7 + 1;
     v29 = this->f0x8_32;
-    *(uint32_u *)(v8 + (v9 << 2)) = v29;
+    *(uint32_u *)(((char *)(v8)) + (v9 << 2)) = v29;
     return v29;
 }

@@ -26,7 +26,7 @@ int32_t sub_143308420(uint64_t a1, uint8_t a2)
         v2 = *(ptr_u *)&g_14a922f98;
         *(uint32_u *)&local_48[8] = *(uint32_u *)&local_38[8];
         *(uint64_u *)local_48 = *(uint64_u *)local_38;
-        v3 = sub_1419124e0(v2 + 8, local_48, 0, 225);
+        v3 = ((uint64_t (*)(FD_ANYARGS))sub_1419124e0)(v2 + 8, local_48, 0, 225);
         v4 = *(ptr_u *)&g_14a922f98;
         v5 = *(uint64_u *)local_2c;
         *(uint32_u *)&local_48[8] = *(uint32_u *)&local_2c[8];

@@ -20,7 +20,7 @@ struct class_1463ec440 *class_1463ec440::ctor(struct s_14332c980_1 *a2)
     uint32_t local_2c;
 
     this->f0x8_8 = 0;
-    this->vt = (void *)&g_1463ec440;
+    this->vt = ((struct class_1463ec440_vtbl *)((void *)&g_1463ec440));
     this->f0x10_64 = 0xffffffff00000000;
     this->f0x22_8 = 0;
     this->f0x20_8 = 0;
@@ -33,12 +33,12 @@ struct class_1463ec440 *class_1463ec440::ctor(struct s_14332c980_1 *a2)
     if (v1 != NULL) {
         this->f0x18_32 = v1->f0x68_32;
     }
-    sub_140f0ddb0(a2->f0x9c_32, &local_2c, 0, 64);
+    ((void (*)(FD_ANYARGS))sub_140f0ddb0)(a2->f0x9c_32, &local_2c, 0, 64);
     this->f0x10_32 = local_2c;
     v2 = a2->f0xfa_8;
     this->f0x14_32 = v2;
     this->f0x1c_16 = a2->f0xf8_16;
-    v3 = (uint8_t)sub_1412c5350(a2->f0x20_64, a2->f0x9c_32);
+    v3 = (uint8_t)sub_1412c5350(((struct s_14006bfa0_0 *)(a2->f0x20_64)), a2->f0x9c_32);
     this->f0x1e_8 = v3;
     v4 = a2->f0x9c_32;
     v5 = (struct s_14332c980_33 *)sub_144eb3780(v4);

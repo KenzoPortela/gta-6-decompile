@@ -15,7 +15,7 @@ uint64_t class_146484010::vf1(struct s_143640860_1 *a2)
     uint128_t local_78;
     uint128_t local_68;
 
-    v1 = *(uint128_t *)((void *)this + 16);
+    v1 = *(uint128_t *)(((char *)((void *)this)) + 16);
     v2 = a2->f0x30_8;
     v3 = v_fmul32x4(v1, u128(0x3ea2f9833ea2f983, 0x3ea2f9833ea2f983));
     v4 = (v3 & u128(0x8000000080000000, 0x8000000080000000)) | u128(0x3f0000003f000000, 0x3f0000003f000000);
@@ -47,7 +47,7 @@ uint64_t class_146484010::vf1(struct s_143640860_1 *a2)
             return 0;
         }
         local_68 = v20;
-        sub_144381bd0(v21, a2->f0x38_32, a2->f0x34_32, this->f0x20_32, &local_68);
+        sub_144381bd0(v21, a2->f0x38_32, a2->f0x34_32, this->f0x20_32, ((uint64_t)(&local_68)));
     }
     return (uint64_t)v21;
 }

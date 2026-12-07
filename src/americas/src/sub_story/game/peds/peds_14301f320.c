@@ -233,7 +233,7 @@ break_b9:
                     v75 = v74 + 24;
                     *(uint32_u *)(v74 + 16) = v73;
                     *(uint128_u *)v75 = 0;
-                    sub_14301f7d0(v75, v64, v73);
+                    ((void (*)(FD_ANYARGS))sub_14301f7d0)(v75, v64, v73);
                     *(uint8_t *)v62 = 128;
                     v76 = v63 + 16;
                     v77 = *(uint64_u *)v76;

@@ -8,7 +8,7 @@
 
 uint64_t class_1464ec370::vf4(struct class_1464de9c0 *a2)
 {
-    return sub_1436cc130(a2, this->f0x8_8);
+    return ((uint64_t)(sub_1436cc130(a2, this->f0x8_8)));
 }
 
 struct s_1436cc130_16 *sub_1436cc130(struct s_1415be210_0 *a1, uint8_t a2)

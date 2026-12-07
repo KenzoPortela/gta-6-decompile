@@ -68,7 +68,7 @@ void sub_142c130a0(struct s_142c130a0_0 *a1, void *a2, uint32_t a3, uint8_t a4)
                     memmove(v5, v11, v7 + ((uint64_t)(uint32_t)v6 << 3) - (uint64_t)v11);
                     *(uint32_u *)&g_147c229bc = (uint32_t)v6 - 1;
                     sub_14139b230((void *)v8 + 8);
-                    sub_144d9c130(v8, 24);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 24);
                 } else {
                     local_d8 = *(uint128_u *)a2;
                     sub_140644b10(local_c8, v8->f0xc_32);

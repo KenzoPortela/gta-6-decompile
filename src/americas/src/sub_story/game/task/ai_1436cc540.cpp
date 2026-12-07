@@ -9,12 +9,12 @@
 
 uint64_t class_146625a80::vf4(struct class_1464de9c0 *a2)
 {
-    return sub_1436cc560(a2, this->f0x8_64);
+    return ((uint64_t)(sub_1436cc560(a2, this->f0x8_64)));
 }
 
 struct class_14659e650 *class_146625a80__vf5(void)
 {
-    return *(ptr_u *)&g_146d318f8;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146d318f8));
 }
 
 struct s_1436cc560_16 *sub_1436cc560(struct s_1415be210_0 *a1, uint64_t a2)

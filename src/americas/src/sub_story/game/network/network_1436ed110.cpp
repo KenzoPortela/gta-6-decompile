@@ -13,7 +13,7 @@ int32_t class_1464a90c0::vf179(struct s_140001550_33 *a2)
 
     v1 = (struct s_142e06e50_0 *)this->f0xee0_64;
     if (v1 != NULL) {
-        v2 = (void *)sub_144fa45a0(this);
+        v2 = (void *)sub_144fa45a0(((struct class_1464de9c0 *)(this)));
         if (v2 != NULL) {
             sub_142e06e50(v1, a2, v2, 1);
         }

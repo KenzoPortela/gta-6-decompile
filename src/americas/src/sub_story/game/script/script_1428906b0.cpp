@@ -6,5 +6,5 @@
 
 void class_1462fbbf0::vf2()
 {
-    sub_143b27190((void *)this + 8, this->f0x18_8); return;
+    sub_143b27190(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 8)), this->f0x18_8); return;
 }

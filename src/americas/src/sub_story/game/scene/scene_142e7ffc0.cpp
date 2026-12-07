@@ -14,7 +14,7 @@ struct class_1463934e0 *class_1463934e0::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 56);
     }
     return this;
 }
@@ -38,15 +38,15 @@ uint64_t class_1463934e0::vf4(struct s_140a49120_1 *a2)
 
     v1 = this->f0x30_32;
     if (v1 == 2) {
-        v2 = (void *)sub_142e80100(a2);
+        v2 = (void *)sub_142e80100(((struct s_142e80100_0 *)(a2)));
     } else if (v1 == 1) {
-        v2 = (void *)sub_142e800f0(a2->f0x20_64);
+        v2 = (void *)sub_142e800f0(((struct s_14030c2b0_0 *)(a2->f0x20_64)));
     } else {
         if (v1 != 0) {
             v2 = (void *)this->f0x8_64;
             goto L_b15;
         }
-        v2 = (void *)sub_142e800e0(a2->f0x20_64);
+        v2 = (void *)sub_142e800e0(((struct s_14030c2b0_0 *)(a2->f0x20_64)));
     }
     if ((uint32_t)(uint64_t)v2 > 4) {
         return (uint64_t)v2;
@@ -138,7 +138,7 @@ int32_t sub_142e80150(struct s_142e80150_0 *a1)
     if ((a1->f0x75_8 & 0x10) != 0) {
         v1 = a1->f0x70_32;
     } else {
-        v1 = sub_140668f90(sub_140669080(sub_140a38250(a1), 0, 0));
+        v1 = sub_140668f90(((struct s_1400b2bd0_32 *)(sub_140669080(((struct s_1400016d0_33 *)(sub_140a38250(a1))), 0, 0))));
         a1->f0x70_32 = v1;
         a1->f0x75_8 = a1->f0x75_8 | 0x10;
     }
@@ -152,7 +152,7 @@ int32_t sub_142e80190(struct s_142e80190_0 *a1)
     if ((a1->f0x75_8 & 8) != 0) {
         v1 = a1->f0x6c_32;
     } else {
-        v1 = sub_140668f90(sub_140669080(a1->f0x10_64, 0, 0));
+        v1 = sub_140668f90(((struct s_1400b2bd0_32 *)(sub_140669080(((struct s_1400016d0_33 *)(a1->f0x10_64)), 0, 0))));
         a1->f0x6c_32 = v1;
         a1->f0x75_8 = a1->f0x75_8 | 8;
     }
@@ -163,7 +163,7 @@ void class_1463934e0::dtor()
 {
     void *v1, *v2, *v3, *v4, *v5;
 
-    this->vt = (void *)&g_1463934e0;
+    this->vt = ((struct class_1463934e0_vtbl *)((void *)&g_1463934e0));
     v1 = (void *)this->f0x8_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);

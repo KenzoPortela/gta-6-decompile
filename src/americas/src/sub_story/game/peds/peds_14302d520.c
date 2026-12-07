@@ -46,7 +46,7 @@ __regs_t sub_14302d580(struct s_14302d580_0 *a1)
     if (a1 == NULL) {
         return __regs(  rax,   xmm0);
     }
-    rax = sub_14302d780(a1,   &xmm0);
+    rax = ((int32_t (*)(FD_ANYARGS))sub_14302d780)(a1,   &xmm0);
     if ((uint32_t)rax == 0) {
         return __regs(  rax,   xmm0);
     }
@@ -54,7 +54,7 @@ __regs_t sub_14302d580(struct s_14302d580_0 *a1)
     if ((uint8_t)sub_1451a3890(v1) != 0) {
         return __tailcall(sub_1440b93f0(sub_1450da490(v1), (uint32_t)rax));
     }
-    v2 = (struct s_14302d580_32 *)sub_140651480(*(uint64_u *)&g_14ab56e30, a1, 33, 0, 1, 5,   &xmm0);
+    v2 = (struct s_14302d580_32 *)((uint64_t (*)(FD_ANYARGS))sub_140651480)(*(uint64_u *)&g_14ab56e30, a1, 33, 0, 1, 5,   &xmm0);
     if (v2 == NULL) {
         rax = (uint64_t)v2;
         return __regs(  rax,   xmm0);

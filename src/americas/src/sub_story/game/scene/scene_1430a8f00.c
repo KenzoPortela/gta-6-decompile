@@ -34,7 +34,7 @@ int32_t sub_1430a8f00(uint128_t a1, uint32_t a2)
     v7 = v6->f0x10_32;
     v8 = (rsi & 0xffffffffffffff00) | 1;
     local_48 = *(uint128_t *)v6;
-    sub_144edcc50(&local_48, v7, 1,   &v9);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_48, v7, 1,   &v9);
     if (v5 != 0) {
         v10 = as_f32((uint32_t)a1) - as_f32((uint32_t)v9);
         if (f32_max_x86(as_f32((uint32_t)(insert128(a1, as_u32(v10), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000))), v10) > 0.17453292f) {

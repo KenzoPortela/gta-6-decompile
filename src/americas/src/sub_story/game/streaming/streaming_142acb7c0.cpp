@@ -23,7 +23,7 @@ int32_t class_146326fe0::vf6()
     v4 = (void *)this->f0x20_64;
     v5 = this->f0x10_32;
     v6 = *(ptr_u *)&g_14a922ec0;
-    v7 = v4 + ((uint64_t)v1 << 2);
+    v7 = ((char *)(v4)) + ((uint64_t)v1 << 2);
     v8 = v5 >> 1;
     do {
         v9 = ((uint64_t)v5 << 32) | *(uint32_u *)v4;
@@ -34,14 +34,14 @@ int32_t class_146326fe0::vf6()
         v14 = v12 >> 7;
         for (;;) {
             v15 = v14 & v3;
-            v16 = v6 + (uint64_t)v15 * 144;
+            v16 = ((char *)(v6)) + (uint64_t)v15 * 144;
             v17 = *(uint128_t *)v16;
             v18 = movemask8x16(v_eq8x16(v17, v_shuffle8x16(v13, v13, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
             if (v18 != 0) {
                 v19 = (uint16_t)v18;
                 for (;;) {
                     v20 = ctz32(v19);
-                    if (*(uint64_u *)(v16 + ((uint64_t)v20 << 3) + 16) == v9) {
+                    if (*(uint64_u *)(((char *)(v16)) + ((uint64_t)v20 << 3) + 16) == v9) {
                         if ((v20 | (v15 << 4)) == -1) goto break_142acb8aa;
                         return 1;
                     }
@@ -54,7 +54,7 @@ int32_t class_146326fe0::vf6()
             v14 = v15 + 1;
         }
     break_142acb8aa:
-        v4 = v4 + 4;
+        v4 = ((char *)(v4)) + 4;
     } while (v4 != v7);
     return 0;
 }

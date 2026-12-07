@@ -18,7 +18,7 @@ uint64_t class_1463a02f0::vf24()
         v4 = 0;
         do {
             v5 = v4 + 8;
-            v6 = *(uint64_u *)(v3 + v4) + 32;
+            v6 = *(uint64_u *)(((char *)(v3)) + v4) + 32;
             *(uint8_t *)v6 = *(uint8_t *)v6 & 0xfb;
             v4 = v5;
         } while (v2 != v4);
@@ -29,7 +29,7 @@ uint64_t class_1463a02f0::vf24()
         v9 = (uint32_t)v7 << 3;
         v10 = 0;
         do {
-            v11 = *(ptr_u *)(v8 + v10);
+            v11 = *(ptr_u *)(((char *)(v8)) + v10);
             v2 = VCALL(v11, 24)(v11);
             v10 = v10 + 8;
         } while (v9 != v10);

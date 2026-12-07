@@ -18,10 +18,10 @@ __regs_t sub_142d9ca40(void *a1)
     v1 = sub_144e6ea40(*(uint32_u *)(*(uint64_u *)a1 + 156));
     if (v1 != 0) {
         v2 = (struct s_140066b50_0 *)sub_144e6e9f0(v1);
-        v1 = sub_140066b50(v2, 0x294ac70e,   &xmm0);
+        v1 = ((int32_t (*)(FD_ANYARGS))sub_140066b50)(v2, 0x294ac70e,   &xmm0);
         if ((uint8_t)v1 == 0) {
             local_11 = 1;
-            sub_140264ac0(v2, 0x294ac70e, &local_11, 30,   &xmm0);
+            ((uint64_t (*)(FD_ANYARGS))sub_140264ac0)(v2, 0x294ac70e, &local_11, 30,   &xmm0);
             v1 = sub_144d9f7c0(*(uint32_u *)(*(uint64_u *)a1 + 156));
             if (v1 != 0) {
                 return __tailcall(sub_140437dc0(v1 + 8144));

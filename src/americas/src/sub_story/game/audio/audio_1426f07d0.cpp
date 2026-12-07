@@ -11,7 +11,7 @@ int32_t class_1465f5d10::vf95(struct class_1462e6510 *a2)
 
     v1 = (this->f0xd8_32 & 1) | this->f0xa8_32;
     if (v1 != 0) {
-        return sub_140332520(a2, (void *)this + 160);
+        return sub_140332520(a2, ((struct s_1403315c0_1 *)(((char *)((void *)this)) + 160)));
     }
     return v1;
 }

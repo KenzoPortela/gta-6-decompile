@@ -17,9 +17,9 @@ uint64_t class_1464fa6d0::vf4(struct s_14004dc20_0 *a2)
 
     v1 = (struct s_14092e560_0 *)sub_14193e720(a2, this->f0x14_32);
     if (v1 != NULL) {
-        v2 = sub_144e6ea00(a2, this->f0x10_32);
+        v2 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
         if (v2 != 0) {
-            v3 = (struct s_143714f70_32 *)sub_14092e560(v1, v2);
+            v3 = (struct s_143714f70_32 *)sub_14092e560(v1, ((void *)(v2)));
             if (v3 != NULL) {
                 v4 = (v3->f0x58_32 >> 18) & 1;
                 v5 = ((uint64_t)v4 & 0xffffffffffffff00) | ((uint8_t)v4 | *(uint8_t *)(v3->f0x8_64 + 24));

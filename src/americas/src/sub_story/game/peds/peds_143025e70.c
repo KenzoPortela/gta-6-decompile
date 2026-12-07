@@ -23,7 +23,7 @@ struct s_143025e70_0 *sub_143025e70(struct s_143025e70_0 *a1, float a2)
         return a1;
     }
     if (!(v7 > 0.0f)) {
-        return sub_1408dc880(a1, v7 * a2);
+        return ((struct s_1407cb3a0_0 * (*)(FD_ANYARGS))sub_1408dc880)(a1, v7 * a2);
     }
     v8 = ror32(a1->f0x38_32, 20);
     v9 = as_f32(~rol32(ror32(a1->f0x34_32 ^ v8, 16), (uint8_t)(((uint8_t)v8 & 0xf) + 3)));
@@ -89,7 +89,7 @@ void sub_143025ff0(struct s_143025ff0_0 *a1, uint128_t a2)
     if (v4 == -1) {
         v17 = 0;
     } else {
-        sub_1453e9f20(a1->f0x4_32, a1->f0x8_64, v4,   &v17);
+        ((void * (*)(FD_ANYARGS))sub_1453e9f20)(a1->f0x4_32, a1->f0x8_64, v4,   &v17);
     }
     sub_1408dc4a0(a1, v2, v1, v17); return;
 }

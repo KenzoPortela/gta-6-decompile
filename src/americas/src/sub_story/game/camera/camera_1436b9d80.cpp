@@ -33,7 +33,7 @@ int32_t class_1464a39f0::vf74(void *a2)
     }
     if ((uint8_t)sub_141b6f430(v2->f0x58_32) != 0) {
         v3 = (struct s_1436b9d80_34 *)sub_144da10f0(*(uint32_u *)(*(uint64_u *)a2 + 156));
-        v4 = (struct s_1436b9d80_35 *)sub_145203960(v3->f0x650_64, v3->f0x660_64, 459, 1);
+        v4 = (struct s_1436b9d80_35 *)sub_145203960(((void *)(v3->f0x650_64)), ((void *)(v3->f0x660_64)), 459, 1);
         if (v4 != NULL && v4->f0x24a_8 != 0) {
             return 859;
         }

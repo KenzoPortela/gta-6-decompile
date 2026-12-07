@@ -35,9 +35,9 @@ uint64_t sub_143625630(struct s_144d9e2f0_0 *a1)
         return v2;
     }
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0x1f13c983)   == 0) {
-        v2 = sub_1431a8110(a1,   &v5);
+        v2 = ((int8_t (*)(FD_ANYARGS))sub_1431a8110)(a1,   &v5);
     } else {
-        v2 = sub_1403c6620(a1,   &v5);
+        v2 = ((int8_t (*)(FD_ANYARGS))sub_1403c6620)(a1,   &v5);
     }
     if (!(1e-6f >= as_f32((uint32_t)v5))) {
         v2 = sub_14030a660(v4, v3, v5, 1, 0);

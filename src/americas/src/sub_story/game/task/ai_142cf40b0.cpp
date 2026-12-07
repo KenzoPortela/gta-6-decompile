@@ -19,21 +19,21 @@ uint64_t class_146354620::vf1(uint32_t a2)
             v2 = (struct class_14634d520 *)(uint64_t)v1;
         } else {
             v3 = (uint64_t)a2 * 1840;
-            v4 = (void *)this + v3 + 64;
+            v4 = ((char *)((void *)this)) + v3 + 64;
             v5 = (uint64_t)v1 * 1840 - v3;
             do {
                 v2 = (struct class_14634d520 *)VCALL(v4, 0)(v4, 0);
-                v4 = v4 + 1840;
+                v4 = ((char *)(v4)) + 1840;
                 v5 = v5 - 1840;
             } while (v5 != 0);
         }
     } else {
         v6 = (uint64_t)v1 * 1840;
-        v7 = (void *)this + v6 + 64;
+        v7 = ((struct class_14634d520 *)(((char *)((void *)this)) + v6 + 64));
         v8 = (uint64_t)a2 * 1840 - v6;
         do {
             v2 = (struct class_14634d520 *)((struct class_14634d520 *)(v7))->ctor();
-            v7 = (void *)v7 + 1840;
+            v7 = ((struct class_14634d520 *)(((char *)((void *)v7)) + 1840));
             v8 = v8 - 1840;
         } while (v8 != 0);
     }

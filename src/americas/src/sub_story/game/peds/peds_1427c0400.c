@@ -69,7 +69,7 @@ void sub_1427c0400(void)
     *(uint8_t *)&g_1478a9a08 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v2, 0x9d6bb3b4);
     *(uint8_t *)&g_1478a9a09 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v2, 0x2fb45bdf);
     *(uint8_t *)&g_1478a9a0a = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v2, 0x6f45777c);
-    *(uint16_u *)&g_1478a9a20 = (uint16_t)sub_1408e8930(0x8e51b80f, 3, 124);
+    *(uint16_u *)&g_1478a9a20 = (uint16_t)((int32_t (*)(FD_ANYARGS))sub_1408e8930)(0x8e51b80f, 3, 124);
     sub_1415ddf70(&g_1478a9a28, 0x2688a559, 1, 2);
     sub_1415ddf70(&g_1478a9a30, 0x372e00c, 2, 1);
     sub_1415ddf70(&g_1478a9a38, 0x5cd285e0, 1, 2);

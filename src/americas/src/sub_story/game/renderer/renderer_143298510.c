@@ -22,7 +22,7 @@ void *sub_143298510(void *a1, uint64_t a2)
     v2 = *(uint16_u *)(v1->f0x8_64 + 58);
     v3 = (uint32_t)v2 >> ((v1->f0x12_8 >> 1) & 0xf);
     v4 = (float)(int32_t)(v3 + (v3 == 0));
-    v5 = (struct s_143298510_34 *)sub_145b68e80((uint8_t)v2);
+    v5 = (struct s_143298510_34 *)((void * (*)(FD_ANYARGS))sub_145b68e80)((uint8_t)v2);
     v6 = (uint32_t)*(uint16_u *)(v5->f0x8_64 + 56) >> ((v5->f0x12_8 >> 1) & 0xf);
     *(float_u *)local_20 = (float)(int32_t)(v6 + (v6 == 0));
     *(float_u *)&local_20[4] = v4;

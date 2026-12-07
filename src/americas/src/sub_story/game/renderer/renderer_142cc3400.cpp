@@ -18,9 +18,9 @@ uint64_t class_146366b90::vf19(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v1 = (struct s_142cc3400_32 *)sub_144da10f0(v1->f0x9c_32);
         if (v1 != NULL) {
-            v1 = (struct s_142cc3400_32 *)sub_144eb7510(*(uint64_u *)((void *)v1 + 1616), 363);
+            v1 = (struct s_142cc3400_32 *)sub_144eb7510(((struct class_146628a10 *)(*(uint64_u *)(((char *)((void *)v1)) + 1616))), 363);
             if (v1 != NULL) {
-                v1 = (struct s_142cc3400_32 *)sub_140481d80(v1, 1, 0, local_4);
+                v1 = (struct s_142cc3400_32 *)((int32_t (*)(FD_ANYARGS))sub_140481d80)(v1, 1, 0, local_4);
             }
         }
     }

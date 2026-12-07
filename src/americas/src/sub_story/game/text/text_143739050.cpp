@@ -18,7 +18,7 @@ uint64_t class_1464ed450::vf1(void *a2)
     if (v2 != NULL) {
         v2 = (struct s_143739050_32 *)sub_14526f780(v2->f0x9c_32);
         if (v2 != NULL) {
-            return sub_142e8f8c0((void *)v2 + 5408, this->f0xc_8);
+            return sub_142e8f8c0(((struct s_142e8f8c0_0 *)(((char *)((void *)v2)) + 5408)), this->f0xc_8);
         }
     }
     return (uint64_t)v2;

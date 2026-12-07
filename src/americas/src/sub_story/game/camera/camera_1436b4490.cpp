@@ -24,9 +24,9 @@ int32_t class_1464b1320::vf50()
         if (v3 == NULL) {
             v2 = 77;
         } else {
-            v4 = (struct s_1436b4490_34 *)sub_144f3ea40(v3->f0x650_64, 102);
+            v4 = (struct s_1436b4490_34 *)sub_144f3ea40(((struct class_146628a10 *)(v3->f0x650_64)), 102);
             if (v4 != NULL) {
-                sub_1438c0b90(v4->f0x10_64);
+                sub_1438c0b90(((struct s_1400016d0_33 *)(v4->f0x10_64)));
                 return sub_1438c0930(v4, 3);
             }
             v2 = 65;

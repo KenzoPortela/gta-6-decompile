@@ -25,11 +25,11 @@ void sub_142c1e720(struct s_142c1e720_0 *a1)
     }
     v5 = a1->f0x68_64;
     if (v5 != 0) {
-        sub_144d9c130(v5, 28);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 28);
     }
     v6 = a1->f0x70_64;
     if (v6 != 0) {
-        sub_144d9c130(v6, 8);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 8);
     }
     if (a1->f0x52_16 != 0) {
         v7 = a1->f0x48_64;
@@ -72,7 +72,7 @@ struct s_142c1e860_0 *sub_142c1e810(void)
 {
     struct s_142c1e860_0 *v1;
 
-    v1 = (struct s_142c1e860_0 *)sub_144d9c160(120, 8);
+    v1 = (struct s_142c1e860_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(120, 8);
     if (v1 != NULL) {
         sub_142c1e860(v1);
     }

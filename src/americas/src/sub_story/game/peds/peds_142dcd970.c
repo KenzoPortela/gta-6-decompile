@@ -351,24 +351,24 @@ void sub_142dcdf10(struct s_142dcdf10_0 *a1)
     }
     v3 = a1->f0x40_64;
     if (v3 != 0) {
-        sub_144d9c130(v3, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 24);
     }
     v4 = a1->f0x48_64;
     if (v4 != 0) {
-        sub_144d9c130(v4, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 24);
     }
     v5 = (struct s_142dcdf10_32 *)a1->f0x60_64;
     if (v5 != NULL) {
         sub_140164010(v5->f0x10_64);
-        sub_144d9c130(v5, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 32);
     }
     v6 = a1->f0x68_64;
     if (v6 != 0) {
-        sub_144d9c130(v6, 12);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 12);
     }
     v7 = a1->f0x70_64;
     if (v7 != 0) {
-        sub_144d9c130(v7, 4);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 4);
     }
     v8 = (struct s_142dcdf10_33 *)a1->f0x80_64;
     if (v8 != NULL) {
@@ -377,31 +377,31 @@ void sub_142dcdf10(struct s_142dcdf10_0 *a1)
         if (v9 != 0) {
             sub_144d9c130(v9);
         }
-        sub_144d9c130(v8, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 16);
     }
     v10 = a1->f0x88_64;
     if (v10 != 0) {
-        sub_144d9c130(v10, 96);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 96);
     }
     v11 = a1->f0xa0_64;
     if (v11 != 0) {
-        sub_144d9c130(v11, 12);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 12);
     }
     v12 = a1->f0xa8_64;
     if (v12 != 0) {
-        sub_144d9c130(v12, 12);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v12, 12);
     }
     v13 = a1->f0xb0_64;
     if (v13 != 0) {
-        sub_144d9c130(v13, 12);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v13, 12);
     }
     v14 = a1->f0xb8_64;
     if (v14 != 0) {
-        sub_144d9c130(v14, 20);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v14, 20);
     }
     v15 = a1->f0xc0_64;
     if (v15 != 0) {
-        sub_144d9c130(v15, 8);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v15, 8);
     }
     v16 = (struct s_142dcdf10_34 *)a1->f0xc8_64;
     if (v16 != NULL) {
@@ -420,11 +420,11 @@ void sub_142dcdf10(struct s_142dcdf10_0 *a1)
         if (v17 != NULL) {
             sub_144d9c130(v17);
         }
-        sub_144d9c130(v16, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 16);
     }
     v20 = a1->f0xe0_64;
     if (v20 != 0) {
-        sub_144d9c130(v20, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v20, 24);
     }
     v21 = (struct s_142dce220_0 *)a1->f0xd8_64;
     v22 = a1->f0xd4_32;

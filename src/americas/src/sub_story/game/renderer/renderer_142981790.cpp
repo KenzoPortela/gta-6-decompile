@@ -14,7 +14,7 @@ uint64_t class_146306520::vf8(uint32_t a2)
     bool v8, v14;
     uint16_t v11, v13;
 
-    v1 = sub_144da24a0(self, a2);
+    v1 = ((uint64_t)(sub_144da24a0(((struct class_1461ced80 *)(self)), a2)));
     v2 = self->f0x134_32;
     v3 = self->f0x128_64;
     v4 = self->f0x120_64;
@@ -52,9 +52,9 @@ uint64_t class_146306520::vf8(uint32_t a2)
             break;
         }
     }
-    v15 = *(uint32_u *)(*(uint64_u *)sub_144da24a0(self, a2) + 28);
+    v15 = *(uint32_u *)(*(uint64_u *)sub_144da24a0(((struct class_1461ced80 *)(self)), a2) + 28);
     if (sub_14556a4c0(v15) != 0) {
         __trap("bp");
     }
-    return sub_1403e35c0(self, a2);
+    return ((uint64_t)(sub_1403e35c0(((struct class_1461ced80 *)(self)), a2)));
 }

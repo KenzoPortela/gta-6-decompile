@@ -46,9 +46,9 @@ int32_t class_1464f59f0::vf4(struct s_14004dc20_0 *a2)
     v8 = (uint32_t)v6 << 3;
     v9 = 0;
     do {
-        v10 = *(ptr_u *)(v7 + v9);
+        v10 = ((struct s_140d23e40_36 *)(*(ptr_u *)(((char *)(v7)) + v9)));
         if (v10->f0x102_8 != 0) goto continue_14371d89f;
-        if ((uint8_t)sub_142dfd8d0(v10, v3) != 0) {
+        if ((uint8_t)sub_142dfd8d0(((struct s_142c53720_32 *)(v10)), v3) != 0) {
             return 0;
         }
     continue_14371d89f:

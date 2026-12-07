@@ -120,7 +120,7 @@ uint64_t sub_143182b80(void *a1, uint128_t a2, uint128_t a3)
     if (v1 == NULL) {
         return   (uint64_t)v1;
     }
-    return sub_14374b2a0(v1, a2, a3);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14374b2a0)(v1, a2, a3);
 }
 
 uint64_t sub_143182be0(void *a1, uint128_t a2, uint128_t a3)
@@ -131,7 +131,7 @@ uint64_t sub_143182be0(void *a1, uint128_t a2, uint128_t a3)
     if (v1 == NULL) {
         return   (uint64_t)v1;
     }
-    return sub_14144aed0(v1, a2, a3);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14144aed0)(v1, a2, a3);
 }
 
 uint64_t sub_143182c40(void *a1, uint128_t a2, uint128_t a3)
@@ -142,7 +142,7 @@ uint64_t sub_143182c40(void *a1, uint128_t a2, uint128_t a3)
     if (v1 == NULL) {
         return   (uint64_t)v1;
     }
-    return sub_14374b290(v1, a2, a3);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14374b290)(v1, a2, a3);
 }
 
 uint64_t sub_143182ca0(void *a1, uint128_t a2, uint128_t a3)
@@ -153,5 +153,5 @@ uint64_t sub_143182ca0(void *a1, uint128_t a2, uint128_t a3)
     if (v1 == NULL) {
         return   (uint64_t)v1;
     }
-    return sub_14374b2b0(v1, a2, a3);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14374b2b0)(v1, a2, a3);
 }

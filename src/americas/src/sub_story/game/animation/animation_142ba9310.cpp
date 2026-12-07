@@ -7,11 +7,11 @@
 
 struct class_14633b870 *sub_142ba9310(struct class_14633b870 *a1, uint32_t a2)
 {
-    a1->vt = (void *)&g_14633b870;
+    a1->vt = ((struct class_14633b870_vtbl *)((void *)&g_14633b870));
     a1->f0x38_64 = 48;
     ((struct class_14667a2e0 *)((struct class_14667a2e0 *)a1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(a1, 88);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 88);
     }
     return a1;
 }

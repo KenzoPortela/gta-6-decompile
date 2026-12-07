@@ -17,8 +17,8 @@ int32_t class_14641ac70::vf1(struct s_142d6dc30_1 *a2)
     v2 = (struct s_142d6dc30_32 *)a2->f0x410_64;
     v3 = 0;
     for (;;) {
-        if (!(((uint32_t)*(uint8_t *)((void *)this + (v3 >> 3) + 16) >> (v3 & 7)) & 1)) goto continue_142d6dc86;
-        if ((uint8_t)sub_142d1bf30(v2->f0x108_64, v2->f0x110_64, v3) == 0) {
+        if (!(((uint32_t)*(uint8_t *)(((char *)((void *)this)) + (v3 >> 3) + 16) >> (v3 & 7)) & 1)) goto continue_142d6dc86;
+        if ((uint8_t)sub_142d1bf30(((void *)(v2->f0x108_64)), ((void *)(v2->f0x110_64)), v3) == 0) {
             return 0;
         }
     continue_142d6dc86:

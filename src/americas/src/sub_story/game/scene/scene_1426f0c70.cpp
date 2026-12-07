@@ -14,7 +14,7 @@
 struct class_14621cca0 *class_14621cca0::ctor(void *a2, void *a3)
 {
     ((struct class_14620ae90 *)((struct class_14620ae90 *)this))->ctor();
-    this->vt = (void *)&g_14621cca0;
+    this->vt = ((struct class_14621cca0_vtbl *)((void *)&g_14621cca0));
     this->f0xb8_32 = *(uint32_u *)a2;
     this->f0xbc_32 = *(uint32_u *)a3;
     this->f0x10_32 = 53;
@@ -40,20 +40,20 @@ int32_t class_14621cca0::vf86(struct s_140001440_32 *a2)
     }
     v2 = (struct s_1426f0cd0_32 *)sub_1450f21c0(v1);
     if (v2 != NULL) {
-        if ((uint8_t)sub_144ead4e0(v2->f0x8_64, v2->f0x28_64) != 0) {
+        if ((uint8_t)sub_144ead4e0(v2->f0x8_64, ((void *)(v2->f0x28_64))) != 0) {
             return 21;
         }
     }
     v3 = this->f0xb8_32;
     if (v3 != 0x1ffff) {
-        v4 = *(ptr_u *)&g_14abb6918;
+        v4 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
         v5 = v3 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
         if ((~v6 & v4->f0x30_32) == 0) {
             if ((v6 & 0x7fe0000) == (v3 & 0xfffe0000)) {
                 v7 = (void *)v4->f0x0_64;
                 if (v7 != NULL) {
-                    if ((uint8_t)sub_144e52850(*(uint32_u *)(v7 + v5 * v4->f0x8_32 + 156)) != 0) {
+                    if ((uint8_t)sub_144e52850(*(uint32_u *)(((char *)(v7)) + v5 * v4->f0x8_32 + 156)) != 0) {
                         return 61;
                     }
                 }

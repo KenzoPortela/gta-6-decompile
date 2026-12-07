@@ -27,7 +27,7 @@ void *sub_14318da20(struct s_14318da20_0 *a1)
             v3 = (struct s_14318da20_33 *)local_10;
         }
     }
-    sub_143193860(v3->f0x10_32, v3->f0x14_32, v1->f0x8_32,   &v6);
+    ((void (*)(FD_ANYARGS))sub_143193860)(v3->f0x10_32, v3->f0x14_32, v1->f0x8_32,   &v6);
     *(uint64_u *)a1->f0x8_64 = 0;
     v7 = (void *)a1->f0x8_64;
     *(uint32_u *)v7 = v6;

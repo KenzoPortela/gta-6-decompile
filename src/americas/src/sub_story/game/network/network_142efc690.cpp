@@ -30,19 +30,19 @@ void class_1463a1f68::dtor()
     uint32_t v25, v27, v28, v30, v32, v33, v35, v37, v38, v40, v42, v43, v45, v47, v48, v50, v52, v53;
     uint64_t v54;
 
-    self->vt = (void *)&g_1463a1f68;
+    self->vt = ((struct class_1463a1f68_vtbl *)((void *)&g_1463a1f68));
     v1 = (struct s_1458356b0_0 *)self->f0xe8_64;
     if (v1 != NULL) {
-        sub_1458356b0(v1, (void *)self + 200);
+        sub_1458356b0(v1, ((struct s_140268ef0_32 *)(((char *)((void *)self)) + 200)));
     }
     v2 = (struct s_142efc690_32 *)self->f0xc0_64;
     if (v2 != NULL) {
         v3 = (struct s_142efc690_32 *)atomic_cas64((uint64_t)&self->f0xc0_64, (uint64_t)v2, 0);
         v4 = v2 == v3;
         if ((uint64_t)v2 == (v4 ? (uint64_t)v2 : (uint64_t)v3)) {
-            v5 = (void *)self + 160;
+            v5 = ((char *)((void *)self)) + 160;
             v6 = (struct s_142efc690_33 *)v2->f0x18_64;
-            for (; v6 != NULL; v6 = v6->f0x0_64) {
+            for (; v6 != NULL; v6 = ((struct s_142efc690_33 *)(v6->f0x0_64))) {
                 v7 = (struct s_142efc690_34 *)v6->f0x8_64;
                 if (v7 == v5 && (uint64_t)v7 != v6->f0x18_64) {
                     v6->f0x8_64 = v7->f0x10_64;
@@ -83,9 +83,9 @@ void class_1463a1f68::dtor()
         v14 = (struct s_142efc690_39 *)atomic_cas64((uint64_t)&self->f0x98_64, (uint64_t)v13, 0);
         v15 = v13 == v14;
         if ((uint64_t)v13 == (v15 ? (uint64_t)v13 : (uint64_t)v14)) {
-            v16 = (void *)self + 120;
+            v16 = ((char *)((void *)self)) + 120;
             v17 = (struct s_142efc690_40 *)v13->f0x18_64;
-            for (; v17 != NULL; v17 = v17->f0x0_64) {
+            for (; v17 != NULL; v17 = ((struct s_142efc690_40 *)(v17->f0x0_64))) {
                 v18 = (struct s_142efc690_41 *)v17->f0x8_64;
                 if (v18 == v16 && (uint64_t)v18 != v17->f0x18_64) {
                     v17->f0x8_64 = v18->f0x10_64;
@@ -132,10 +132,10 @@ void class_1463a1f68::dtor()
             self->f0x6c_32 = v28;
             v27 = v28;
         }
-        v26 = v26 + 16;
+        v26 = ((char *)(v26)) + 16;
     }
     if (v24 != NULL) {
-        sub_144d9c130(v24);
+        sub_144d9c130(((uint64_t)(v24)));
     }
     self->f0x68_32 = 0;
     self->f0x70_64 = 0;
@@ -150,10 +150,10 @@ void class_1463a1f68::dtor()
             self->f0x5c_32 = v33;
             v32 = v33;
         }
-        v31 = v31 + 16;
+        v31 = ((char *)(v31)) + 16;
     }
     if (v29 != NULL) {
-        sub_144d9c130(v29);
+        sub_144d9c130(((uint64_t)(v29)));
     }
     self->f0x58_32 = 0;
     self->f0x60_64 = 0;
@@ -168,10 +168,10 @@ void class_1463a1f68::dtor()
             self->f0x4c_32 = v38;
             v37 = v38;
         }
-        v36 = v36 + 16;
+        v36 = ((char *)(v36)) + 16;
     }
     if (v34 != NULL) {
-        sub_144d9c130(v34);
+        sub_144d9c130(((uint64_t)(v34)));
     }
     self->f0x48_32 = 0;
     self->f0x50_64 = 0;
@@ -186,10 +186,10 @@ void class_1463a1f68::dtor()
             self->f0x3c_32 = v43;
             v42 = v43;
         }
-        v41 = v41 + 16;
+        v41 = ((char *)(v41)) + 16;
     }
     if (v39 != NULL) {
-        sub_144d9c130(v39);
+        sub_144d9c130(((uint64_t)(v39)));
     }
     self->f0x38_32 = 0;
     self->f0x40_64 = 0;
@@ -204,10 +204,10 @@ void class_1463a1f68::dtor()
             self->f0x2c_32 = v48;
             v47 = v48;
         }
-        v46 = v46 + 16;
+        v46 = ((char *)(v46)) + 16;
     }
     if (v44 != NULL) {
-        sub_144d9c130(v44);
+        sub_144d9c130(((uint64_t)(v44)));
     }
     self->f0x28_32 = 0;
     self->f0x30_64 = 0;
@@ -222,10 +222,10 @@ void class_1463a1f68::dtor()
             self->f0x1c_32 = v53;
             v52 = v53;
         }
-        v51 = v51 + 16;
+        v51 = ((char *)(v51)) + 16;
     }
     if (v49 != NULL) {
-        sub_144d9c130(v49);
+        sub_144d9c130(((uint64_t)(v49)));
     }
     self->f0x18_32 = 0;
     self->f0x20_64 = 0;
@@ -243,7 +243,7 @@ struct class_1463a1f68 *class_1463a1f68::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 240);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 240);
     }
     return this;
 }

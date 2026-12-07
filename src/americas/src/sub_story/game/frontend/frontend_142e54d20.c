@@ -35,5 +35,5 @@ void sub_142e54d20(void)
     if (v2 != NULL) {
         sub_144d9c130(v2);
     }
-    sub_144d9c130(v1, 16); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 16); return;
 }

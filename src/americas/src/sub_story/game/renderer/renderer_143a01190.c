@@ -84,7 +84,7 @@ void *sub_143a01190(void *a1, uint32_t a2)
                     }
                     v16 = *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 2736);
                     if (v16 != 0) {
-                        sub_144d9c130(v16, 64);
+                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 64);
                     }
                     v17 = (void *)*(uint64_t __seg_gs *)0x58;
                     *(ptr_u *)(*(uint64_u *)v17 + 2736) = v15;

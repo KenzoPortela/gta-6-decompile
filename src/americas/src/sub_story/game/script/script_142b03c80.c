@@ -53,7 +53,7 @@ void sub_142b03c80(struct s_142b03c80_0 *a1)
     v7 = v_fsub32x4(local_48, v6);
     v8 = sub_144f7b090(v7, v_shuffle32x4(v7, v7, 1, 1, 3, 3));
     v9 = f32_fma(as_f32((uint32_t)v8), -57.295776f, -180.0f) - v4->f0x24_f32;
-    if (80.0f > as_f32((uint32_t)(sub_14061ba90(v9) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff)))) {
+    if (80.0f > as_f32((uint32_t)(as_u128(sub_14061ba90(v9)) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff)))) {
         *(uint8_t *)(a1->f0x20_64 + 16) = 1;
     }
     return;

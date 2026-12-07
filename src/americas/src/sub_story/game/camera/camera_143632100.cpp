@@ -24,7 +24,7 @@ uint64_t class_146481c70::vf20(struct s_140003fc0_0 *a2)
         v5 = (void *)sub_144d9c140(8, (uint64_t)v3 << 3);
         v6 = a2->f0x4_32;
         if (v6 != 0) {
-            memcpy(v5, a2->f0x8_64, (uint64_t)v6 << 3);
+            memcpy(v5, ((void *)(a2->f0x8_64)), (uint64_t)v6 << 3);
         }
         v7 = a2->f0x8_64;
         if (v7 != 0) {
@@ -42,7 +42,7 @@ uint64_t class_146481c70::vf20(struct s_140003fc0_0 *a2)
     v9 = (uint64_t)v4 << 3;
     v10 = 0;
     do {
-        v11 = *(uint64_u *)(v8 + v10);
+        v11 = *(uint64_u *)(((char *)(v8)) + v10);
         v12 = a2->f0x4_32;
         if (v12 != a2->f0x0_32) {
             v13 = v12;
@@ -52,7 +52,7 @@ uint64_t class_146481c70::vf20(struct s_140003fc0_0 *a2)
             v14 = (void *)sub_144d9c140(8, (uint64_t)v15 << 3);
             v16 = a2->f0x4_32;
             if (v16 != 0) {
-                memcpy(v14, a2->f0x8_64, (uint64_t)v16 << 3);
+                memcpy(v14, ((void *)(a2->f0x8_64)), (uint64_t)v16 << 3);
             }
             v17 = a2->f0x8_64;
             if (v17 != 0) {
@@ -64,7 +64,7 @@ uint64_t class_146481c70::vf20(struct s_140003fc0_0 *a2)
         }
         v10 = v10 + 8;
         a2->f0x4_32 = v13 + 1;
-        *(uint64_u *)(v14 + ((uint64_t)(uint32_t)v13 << 3)) = v11;
+        *(uint64_u *)(((char *)(v14)) + ((uint64_t)(uint32_t)v13 << 3)) = v11;
     } while (v9 != v10);
     return ((struct class_14647c600 *)((struct class_14647c600 *)this))->vf20(a2);
 }

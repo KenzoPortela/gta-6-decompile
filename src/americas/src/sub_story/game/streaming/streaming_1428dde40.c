@@ -13,7 +13,7 @@ struct s_1428dde80_0 *sub_1428dde40(void)
 {
     struct s_1428dde80_0 *v1;
 
-    v1 = (struct s_1428dde80_0 *)sub_144d9c160(2848, 16);
+    v1 = (struct s_1428dde80_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(2848, 16);
     if (v1 != NULL) {
         sub_1428dde80(v1);
     }
@@ -206,5 +206,5 @@ uint64_t sub_1428de240(struct s_1428de000_0 *a1)
     sub_1428de140((void *)a1 + 256);
     sub_1428de190((void *)a1 + 320);
     sub_1428de200((void *)a1 + 400);
-    return sub_1428de230((void *)a1 + 448);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1428de230)((void *)a1 + 448);
 }

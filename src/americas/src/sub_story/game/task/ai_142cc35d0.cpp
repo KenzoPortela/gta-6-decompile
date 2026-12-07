@@ -22,7 +22,7 @@ uint64_t class_146366a30::vf19(struct s_14055b390_1 *a2)
     if (v2 == 0x1ffff) {
         return v1;
     }
-    v3 = *(ptr_u *)&g_14abb6918;
+    v3 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14abb6918));
     v4 = v2 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
     if ((~v5 & v3->f0x30_32) != 0 || (v5 & 0x7fe0000) != (v2 & 0xfffe0000)) {
@@ -42,7 +42,7 @@ uint64_t class_146366a30::vf19(struct s_14055b390_1 *a2)
             *(ptr_u *)&local_20[8] = (void *)sub_142cc3680;
             *(ptr_u *)&local_20[16] = (void *)sub_1408d04c0;
             *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-            v1 = sub_1402e5b80(4, local_20);
+            v1 = ((uint64_t)(sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_20)))));
         }
     }
     return v1;

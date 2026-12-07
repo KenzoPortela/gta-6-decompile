@@ -24,17 +24,17 @@ uint64_t class_14631ebf0::vf1()
     do {
         v5 = (void *)this->f0x38_64;
         v6 = v3 << 3;
-        v7 = *(ptr_u *)(v5 + v6);
+        v7 = ((struct s_142a8fee0_32 *)(*(ptr_u *)(((char *)(v5)) + v6)));
         if (v7 == NULL) goto continue_b5;
         do {
             v8 = (struct s_142a8fee0_32 *)v7->f0x8_64;
-            sub_144d9c130(v7, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 16);
             v4 = v4 - 1;
             v7 = v8;
         } while (v7 != NULL);
         v5 = (void *)this->f0x38_64;
     continue_b5:
-        *(uint64_u *)(v5 + v6) = 0;
+        *(uint64_u *)(((char *)(v5)) + v6) = 0;
         v3 = v3 + 1;
     } while (v3 < v1 && v4 != 0);
     this->f0x48_32 = 0;

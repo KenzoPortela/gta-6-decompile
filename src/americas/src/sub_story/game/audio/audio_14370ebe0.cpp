@@ -47,11 +47,11 @@ int8_t class_1464fd7f0::vf4(struct s_14004dc20_0 *a2)
         *(uint32_u *)&local_70[8] = 23;
         *(uint128_u *)&local_70[12] = 0;
         *(uint32_u *)&local_70[28] = 0x1ffff;
-        sub_14037d510(local_50);
+        sub_14037d510(((struct s_1400601e0_33 *)(local_50)));
         *(uint32_u *)&local_50[12] = (uint32_t)sub_144fd53c0() + 0xdbf37bff;
         *(uint64_u *)&local_50[16] = 0;
         *(uint8_t *)&local_50[32] = *(uint8_t *)&local_50[32] & 0xf8;
-        sub_14037d730(local_70, v3, 0);
+        sub_14037d730(((struct s_140086070_2 *)(local_70)), ((struct s_1400016d0_33 *)(v3)), 0);
         v7 = this->f0x14_32;
         if (v7 != 0) {
             v8 = v7;
@@ -59,9 +59,9 @@ int8_t class_1464fd7f0::vf4(struct s_14004dc20_0 *a2)
             sub_140019da0(v6->f0xcc00_32, &local_74);
             v8 = local_74;
         }
-        v3 = (struct s_14370ebe0_33 *)sub_140086070(v6, v8, local_70, &local_78, 1, 1, 1);
+        v3 = (struct s_14370ebe0_33 *)sub_140086070(((struct s_140007210_32 *)(v6)), v8, ((struct s_140086070_2 *)(local_70)), &local_78, 1, 1, 1);
         if (v3 != NULL && (v3->f0x40_8 & 1) != 0) {
-            v4 = (struct s_14370ebe0_33 *)sub_14037d590(v3, local_70);
+            v4 = (struct s_14370ebe0_33 *)sub_14037d590(v3, ((struct s_140086070_33 *)(local_70)));
             v5 = 1;
             return (uint8_t)(uint64_t)v4 & v5;
         }

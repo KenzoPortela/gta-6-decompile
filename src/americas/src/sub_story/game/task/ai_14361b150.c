@@ -29,6 +29,6 @@ uint128_t sub_14361b150(struct s_141159e50_0 *a1, void *a2, float a3)
     v8 = (struct s_14361b150_32 *)sub_145033e90(sub_141159e20(a1));
     v9 = v8->f0x10_32;
     local_18 = *(uint128_t *)v8;
-    sub_144edcc50(&local_18, v9, 1,   &v10);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_18, v9, 1,   &v10);
     return v10;
 }

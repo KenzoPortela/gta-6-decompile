@@ -37,12 +37,12 @@ void sub_1427f4130(struct s_1427f4130_0 *a1)
     }
     v6 = a1->f0x1a8_64;
     if (v6 != 0) {
-        sub_144d9c130(v6, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 24);
         a1->f0x1a8_64 = 0;
     }
     v7 = a1->f0x1b0_64;
     if (v7 != 0) {
-        sub_144d9c130(v7, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 24);
         a1->f0x1b0_64 = 0;
     }
     if (a1->f0x8_64 != 0) {

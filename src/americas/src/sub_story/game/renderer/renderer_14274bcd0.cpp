@@ -18,12 +18,12 @@ uint64_t class_1462e7b80::vf4()
     if (v1 == this->f0x148_32) {
         return v1;
     }
-    v2 = (void *)this + 320;
+    v2 = ((char *)((void *)this)) + 320;
     local_100 = (uint64_t)&g_146302060;
     *(uint128_u *)&local_e9[65] = 0;
     *(uint64_u *)&local_e9[81] = 0;
     while (this->f0x144_32 != this->f0x148_32) {
-        if ((uint8_t)sub_1458d0b00(v2, &local_100) != 0) {
+        if ((uint8_t)sub_1458d0b00(((struct s_1458d0b00_0 *)(v2)), ((struct class_146302060 *)(&local_100))) != 0) {
             v3 = *(uint64_u *)&local_e9[73];
             *(ptr_u *)&local_e9[89] = (void *)&g_146302060;
             if (v3 != 0) {

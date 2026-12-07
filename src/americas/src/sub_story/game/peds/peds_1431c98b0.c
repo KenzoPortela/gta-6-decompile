@@ -81,13 +81,13 @@ void sub_1431c98b0(uint32_t a1)
         if (v1 == NULL) goto L_b16;
     }
     sub_14591efb0(v1);
-    sub_144d9c130(v1, 56);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 56);
 L_b16:
     v21 = *(ptr_u *)&g_14800a298;
     *(uint64_u *)&g_14800a290 = 0;
     if (v21 != NULL) {
         sub_14591efb0(v21);
-        sub_144d9c130(v21, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v21, 56);
     }
     *(uint64_u *)&g_14800a298 = 0;
     sub_145ed5f50(); return;

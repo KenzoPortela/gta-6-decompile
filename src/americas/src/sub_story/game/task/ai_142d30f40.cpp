@@ -19,7 +19,7 @@ uint64_t class_1463757b0::vf38(struct s_140001440_32 *a2, struct s_140004ce0_1 *
         v3 = (v2 & 0xffffffffffffff00) | 1;
     } else {
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 144))(v2, 1)   == 0) {
-            sub_142d2d040(a3->f0x0_64, a3->f0x8_32, 0xbea14366,   &v4);
+            ((void * (*)(FD_ANYARGS))sub_142d2d040)(a3->f0x0_64, a3->f0x8_32, 0xbea14366,   &v4);
             v3 = this->vt->vf36(this, a2, a3, 1, (uint32_t)v4, 0xbf800000, v1);
             return v3;
         }

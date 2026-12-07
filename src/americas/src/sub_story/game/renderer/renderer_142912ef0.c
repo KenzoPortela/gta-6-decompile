@@ -115,7 +115,7 @@ void sub_142912ef0(void)
             v31 = *(ptr_u *)(v3 + 8);
             if (v31 != NULL) {
                 sub_144fefc30(v31);
-                sub_144d9c130(v31, 4);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v31, 4);
             }
             v32 = *(uint32_u *)&g_147b98dec;
             v2 = v2 + 1;

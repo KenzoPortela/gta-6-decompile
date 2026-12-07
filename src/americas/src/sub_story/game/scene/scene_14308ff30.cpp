@@ -24,26 +24,26 @@ struct class_1463c0d40 *class_1463c0d40::ctor()
     uint64_t v1, v2;
 
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = (void *)&g_1463c0d40;
-    *(uint128_u *)((void *)this + 256) = 0;
+    this->vt = ((struct class_1463c0d40_vtbl *)((void *)&g_1463c0d40));
+    *(uint128_u *)(((char *)((void *)this)) + 256) = 0;
     this->f0x110_8 = 0;
-    sub_1452f06f0((void *)this + 280);
-    sub_1452f06f0((void *)this + 296);
+    sub_1452f06f0(((struct s_140003c80_0 *)(((char *)((void *)this)) + 280)));
+    sub_1452f06f0(((struct s_140003c80_0 *)(((char *)((void *)this)) + 296)));
     ((struct class_14633ab50 *)((struct class_14633ab50 *)((uint64_t)this + 312)))->ctor();
-    sub_1408e4be0((void *)this + 408);
+    sub_1408e4be0(((struct class_1465b4690 *)(((char *)((void *)this)) + 408)));
     this->f0x200_8 = 0;
-    *(uint128_u *)((void *)this + 432) = 0;
-    *(uint128_u *)((void *)this + 444) = 0;
-    *(uint128_u *)((void *)this + 464) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 432) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 444) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 464) = 0;
     this->f0x1e0_32 = 0;
-    *(uint128_u *)((void *)this + 488) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 488) = 0;
     this->f0x1f8_32 = 0;
     this->f0x204_32 = 0x41200000;
     this->f0x208_16 = 0;
     this->f0x20a_8 = 0;
     this->f0x210_64 = 0;
     this->f0x218_8 = 0;
-    *(uint128_u *)((void *)this + 440) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 440) = 0;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x176;
     if ((*(uint8_t *)&g_14a95503e & 0x40) == 0) {
         v1 = atomic_or64((uint64_t)&g_14a955038, 0x40000000000000);
@@ -64,18 +64,18 @@ struct class_1463c0d40 *class_1463c0d40::deleting_dtor(uint32_t a2)
 
     v1 = (struct s_1450cb0e0_0 *)this->f0x210_64;
     if (v1 != NULL) {
-        sub_1450cb0e0(v1, (void *)this + 528);
+        sub_1450cb0e0(v1, ((char *)((void *)this)) + 528);
     }
     this->f0x210_64 = 0;
-    sub_1401bd0a0((void *)this + 408);
+    sub_1401bd0a0(((struct s_1401bd0b0_0 *)(((char *)((void *)this)) + 408)));
     ((struct class_14633ab50 *)((struct class_14633ab50 *)((uint64_t)this + 312)))->dtor();
-    sub_144d9c180((void *)this + 296);
-    sub_144d9c180((void *)this + 280);
+    sub_144d9c180(((struct s_140003c80_0 *)(((char *)((void *)this)) + 296)));
+    sub_144d9c180(((struct s_140003c80_0 *)(((char *)((void *)this)) + 280)));
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->dtor();
     if (a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_14ab56668;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3;
     v5 = v4 < 0xfffe0000 ? v4 + 0x20000 : (v3 & 0x1ffff) | 0x20000;
@@ -108,7 +108,7 @@ struct class_1463c0d40 *class_1463c0d40::vf4()
     void *v9, *v12, *v14;
     struct class_1463c0d40 *v10;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -122,18 +122,18 @@ struct class_1463c0d40 *class_1463c0d40::vf4()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_1463c0d40 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
             ((struct class_1463c0d40 *)(v10))->ctor();
             v11 = this->f0x1f8_32;
-            v12 = (void *)v10 + 504;
+            v12 = ((char *)((void *)v10)) + 504;
             if (*(uint32_u *)v12 != v11) {
                 *(uint32_u *)v12 = v11;
             }
             v13 = this->f0x1e0_32;
-            v14 = (void *)v10 + 480;
+            v14 = ((char *)((void *)v10)) + 480;
             if (*(uint32_u *)v14 != v13) {
                 *(uint32_u *)v14 = v13;
             }

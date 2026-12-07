@@ -15,16 +15,16 @@ uint64_t class_1464805c0::vf6(struct s_140007b80_0 *a2)
         return v1;
     }
     v2 = (void *)this->f0x8_64;
-    v3 = v2 + ((uint64_t)v1 << 3);
+    v3 = ((char *)(v2)) + ((uint64_t)v1 << 3);
     v4 = v1;
     do {
         v5 = *(uint64_u *)v2;
         if (v5 == 0) {
-            v2 = v2 + 8;
+            v2 = ((char *)(v2)) + 8;
         } else {
             v6 = a2->f0x0_64;
             v7 = a2->f0x8_64;
-            v2 = v2 + 8;
+            v2 = ((char *)(v2)) + 8;
             if (v6 == 0) {
                 v4 = ((fn_t)v7)(v5);
             } else {

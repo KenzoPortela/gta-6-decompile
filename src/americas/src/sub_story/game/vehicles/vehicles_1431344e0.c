@@ -129,7 +129,7 @@ void sub_1431344e0(struct s_1431344e0_0 *a1, struct s_1431344e0_1 *a2)
                     if (v36 != 0) {
                         v37 = *(ptr_u *)(v21 + 200);
                         v38 = (uint64_t)v36 << 2;
-                        v39 = (void *)sub_144d9c140(4, v38, 0);
+                        v39 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, v38, 0);
                         *(ptr_u *)(v33 + 216) = v39;
                         if (v39 == NULL) {
                             __trap("bp");

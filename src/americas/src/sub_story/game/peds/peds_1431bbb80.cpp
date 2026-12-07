@@ -19,7 +19,7 @@ float class_1463d6100::vf3()
     if (v1 == 0) {
         v2 = 0x3f800000;
     } else {
-        v3 = (struct s_14027f120_0 *)sub_144e6e9f0(v1);
+        v3 = (struct s_14027f120_0 *)sub_144e6e9f0(((void *)(v1)));
         local_c = 0;
         if ((uint8_t)sub_14027f120(v3, 0xb48f7cec, &local_c) == 0) {
             v2 = 0x3f800000;

@@ -197,7 +197,7 @@ float sub_143a26100(struct s_143a26100_0 *a1)
                 v59 = *(ptr_u *)v58;
                 while (v59 != NULL) {
                     v60 = (struct s_143a26100_35 *)v59->f0x10_64;
-                    sub_144d9c130(v59, 24);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v59, 24);
                     v57 = v57 - 1;
                     v59 = v60;
                 }
@@ -214,7 +214,7 @@ float sub_143a26100(struct s_143a26100_0 *a1)
             v62 = *(ptr_u *)(v30 + (v61 << 3));
             while (v62 != NULL) {
                 v63 = (struct s_143a26100_36 *)v62->f0x10_64;
-                sub_144d9c130(v62, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v62, 24);
                 v62 = v63;
             }
             v61 = v61 + 1;

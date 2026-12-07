@@ -34,7 +34,7 @@ uint64_t sub_14339d8c0(struct s_14339d8c0_0 *a1, void *a2, uint128_t a3, uint32_
     v1 = (void *)a1 + 112;
     local_168 = *(uint128_t *)v1;
     sub_144dc3790(&local_168, &local_188);
-    v2 = (struct s_14339d8c0_32 *)sub_144e75ec0(&local_188, 0,   &v3);
+    v2 = (struct s_14339d8c0_32 *)((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_188, 0,   &v3);
     if (!(as_f32((uint32_t)v3) > 6400.0f)) {
         v4 = *(uint32_u *)&g_1499a6420;
         local_118 = *(uint128_t *)a2;

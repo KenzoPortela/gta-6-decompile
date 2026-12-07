@@ -60,7 +60,7 @@ uint64_t sub_143653b70(void *a1, uint64_t a2, uint64_t a3, uint64_t a4)
     struct s_143653bc0_0 *v1;
     struct s_143653bc0_0 *v2;
 
-    v1 = (struct s_143653bc0_0 *)sub_144d9c160(40, 8);
+    v1 = (struct s_143653bc0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(40, 8);
     if (v1 == NULL) {
         v2 = (struct s_143653bc0_0 *)v1;
     } else {

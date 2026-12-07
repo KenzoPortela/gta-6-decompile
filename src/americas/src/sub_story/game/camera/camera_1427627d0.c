@@ -24,7 +24,7 @@ void sub_1427627d0(void *a1, struct s_1427627d0_1 *a2)
     v3 = (void *)a2->f0x0_64;
     v4 = 0;
     do {
-        if ((uint8_t)sub_140004810(*(uint64_u *)(*(uint64_u *)(v3 + (v4 << 3)) + 8))   != 0) {
+        if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_140004810)(*(uint64_u *)(*(uint64_u *)(v3 + (v4 << 3)) + 8))   != 0) {
             v5 = a1 + ((uint64_t)((uint32_t)v4 >> 5) << 2);
             *(uint32_u *)v5 = *(uint32_u *)v5 | ((uint32_t)1 << ((uint8_t)v4 & 0x1f));
         }

@@ -69,7 +69,7 @@ void sub_1429890a0(void)
     *(uint16_u *)&g_147bc1460 = 0;
     if (v16 != NULL) {
         sub_1421b9400(v16);
-        sub_144d9c130(v16, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 56);
     }
     *(uint64_u *)&g_149eddc80 = 0;
     return;

@@ -73,7 +73,7 @@ uint64_t sub_142968910(struct s_142968910_0 *a1)
             return v4;
         }
     }
-    sub_14522cf70(a1,   &v5);
+    ((uint64_t (*)(FD_ANYARGS))sub_14522cf70)(a1,   &v5);
     v6 = *(v256_u *)(v1 + 96);
     *(v256_u *)local_d8 = *(v256_u *)(v1 + 64);
     *(v256_u *)&local_d8[32] = v6;
@@ -166,7 +166,7 @@ uint128_t sub_142968ba0(struct s_142968ba0_0 *a1, float a2, float a3)
             return (uint128_t)as_u32(v2);
         }
     }
-    sub_14522cf70(a1,   &v4);
+    ((uint64_t (*)(FD_ANYARGS))sub_14522cf70)(a1,   &v4);
     a1->f0x40_32 = v4;
     a1->f0x38_f32 = (float)(int64_t)(uint64_t)*(uint32_u *)&g_14abbef40 * 0.001f;
     a1->f0x3c_f32 = a3;

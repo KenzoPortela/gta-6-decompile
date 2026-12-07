@@ -21,9 +21,9 @@ int32_t sub_142a82620(struct class_146311fe0 *a1, void *a2)
     uint64_t v2;
 
     v1 = (struct s_142a82620_32 *)((struct class_146311fe0 *)(a1))->vf122();
-    v2 = sub_140593280(v1->f0x16c_32, v1->f0x170_64, *(uint32_u *)a2);
+    v2 = ((uint64_t)(sub_140593280(v1->f0x16c_32, ((void *)(v1->f0x170_64)), *(uint32_u *)a2)));
     if (v2 == 0) {
         return 0;
     }
-    return ((struct class_146311fe0 *)(a1))->vf114(v2, 1);
+    return ((struct class_146311fe0 *)(a1))->vf114(((void *)(v2)), 1);
 }

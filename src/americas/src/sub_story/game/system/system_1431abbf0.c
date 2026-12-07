@@ -129,7 +129,7 @@ void sub_1431abbf0(struct s_144d9e2f0_0 *a1, struct s_1431abbf0_1 *a2, struct s_
                 if (v33->f0x4_8 != 1) goto continue_b31;
                 v35 = v33->f0x0_32;
                 sub_144debac0(&local_98, v33);
-                sub_144debd30(local_98,   &v36);
+                ((int8_t (*)(FD_ANYARGS))sub_144debd30)(local_98,   &v36);
                 v37 = a3->f0x4_32;
                 if (v37 != a3->f0x0_32) {
                     v38 = v37;
@@ -265,7 +265,7 @@ void sub_1431abbf0(struct s_144d9e2f0_0 *a1, struct s_1431abbf0_1 *a2, struct s_
             v85 = (void *)v70->f0x8_64;
         } else {
             v86 = (v83 < 2 ? 1 : v83 >> 1) + v83;
-            v85 = (void *)sub_144d9c140(4, (uint64_t)v86 << 3, 0);
+            v85 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, (uint64_t)v86 << 3, 0);
             v87 = v70->f0x4_32;
             if (v87 != 0) {
                 memcpy(v85, v70->f0x8_64, (uint64_t)v87 << 3);

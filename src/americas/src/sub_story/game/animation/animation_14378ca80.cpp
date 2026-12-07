@@ -13,16 +13,16 @@ void *sub_14378ca80(struct class_1466c7160 *a1, uint32_t a2)
     uint64_t v4, v5, v8, v9;
 
     ((struct class_1466c7160 *)(a1))->dtor();
-    v1 = (void *)a1 - 176;
+    v1 = ((char *)((void *)a1)) - 176;
     *(ptr_u *)v1 = (void *)&g_14650a460;
-    v2 = (void *)a1 - 8;
+    v2 = ((char *)((void *)a1)) - 8;
     v3 = *(uint16_u *)v2;
     if (v3 != 0) {
         v4 = 8;
         v5 = 0;
         v6 = v3;
         do {
-            v7 = *(ptr_u *)(*(uint64_u *)((void *)a1 - 16) + v4);
+            v7 = *(ptr_u *)(*(uint64_u *)(((char *)((void *)a1)) - 16) + v4);
             if (v7 != NULL) {
                 VCALL(v7, 0)(v7, 1);
                 v6 = *(uint16_u *)v2;
@@ -31,20 +31,20 @@ void *sub_14378ca80(struct class_1466c7160 *a1, uint32_t a2)
             v4 = v4 + 16;
         } while (v5 < v6);
     }
-    if (*(uint16_u *)((void *)a1 - 6) != 0) {
-        v8 = *(uint64_u *)((void *)a1 - 16);
+    if (*(uint16_u *)(((char *)((void *)a1)) - 6) != 0) {
+        v8 = *(uint64_u *)(((char *)((void *)a1)) - 16);
         if (v8 != 0) {
             sub_144d9c130(v8);
         }
     }
-    if (*(uint16_u *)((void *)a1 - 158) != 0) {
-        v9 = *(uint64_u *)((void *)a1 - 168);
+    if (*(uint16_u *)(((char *)((void *)a1)) - 158) != 0) {
+        v9 = *(uint64_u *)(((char *)((void *)a1)) - 168);
         if (v9 != 0) {
             sub_144d9c130(v9);
         }
     }
     if (a2 != 0) {
-        sub_144d9c130(v1, 208);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 208);
     }
     return v1;
 }

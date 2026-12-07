@@ -72,10 +72,10 @@ void sub_142c1d640(void)
             *(uint32_u *)&g_149fefafc = v5;
             v4 = v5;
         }
-        v3 = v3 + 8;
+        v3 = ((char *)(v3)) + 8;
     }
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     *(uint32_u *)&g_149fefaf8 = 0;
     *(uint64_u *)&g_149fefb00 = 0;

@@ -28,8 +28,8 @@ void sub_1434ea770(struct class_146414080 *a1)
     uint64_t local_158;
     uint8_t local_150[264];
 
-    sub_144ecf9d0(a1);
-    v1 = (struct s_1434ea770_32 *)sub_140e766f0(a1);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(a1)));
+    v1 = (struct s_1434ea770_32 *)sub_140e766f0(((struct class_1465f5630 *)(a1)));
     ((struct class_1466e0250 *)((struct class_1466e0250 *)local_508))->ctor(0);
     *(uint32_u *)&local_150[216] = v1->f0x490_32;
     v2 = v1->f0x60_f32;
@@ -70,8 +70,8 @@ void sub_1434ea770(struct class_146414080 *a1)
     }
 L_b11:
     *(uint32_u *)&local_150[260] = (v3 & 0xffffffdd) | 0x20;
-    sub_1405c23b0(local_508, v1->f0x4b4_32);
-    sub_1443b8a70(a1, local_508);
+    sub_1405c23b0(((struct s_1405c23b0_0 *)(local_508)), v1->f0x4b4_32);
+    sub_1443b8a70(a1, ((struct class_1466e0250 *)(local_508)));
     *(ptr_u *)local_508 = (void *)&g_1466e1680;
     v13 = *(uint16_u *)&local_150[18];
     if (v13 != 0) {
@@ -79,8 +79,8 @@ L_b11:
         v15 = (uint32_t)v13 << 3;
         v16 = 0;
         do {
-            v17 = v14 + v16;
-            v18 = *(ptr_u *)v17;
+            v17 = ((char *)(v14)) + v16;
+            v18 = ((struct s_1400016d0_33 *)(*(ptr_u *)v17));
             if (v18 != NULL) {
                 sub_1450cb0e0(v18, v17);
             }
@@ -88,10 +88,10 @@ L_b11:
             *(uint64_u *)v17 = 0;
         } while (v15 != v16);
         if (v14 != NULL) {
-            sub_144d9c130(v14);
+            sub_144d9c130(((uint64_t)(v14)));
         }
     }
-    v19 = *(ptr_u *)local_150;
+    v19 = ((struct s_1400016d0_33 *)(*(ptr_u *)local_150));
     if (v19 != NULL) {
         sub_1450cb0e0(v19, local_150);
     }

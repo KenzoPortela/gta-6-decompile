@@ -236,7 +236,7 @@ int8_t sub_14383e8c0(struct s_14383e8c0_0 *a1, struct s_14383e8c0_1 *a2)
         L_b48:
             v4 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
             if (v4->f0x8_8 == 0) {
-                sub_1455db994(  &v4);
+                ((void (*)(FD_ANYARGS))sub_1455db994)(  &v4);
             }
             if (*(uint16_u *)v6 == 0) {
                 if ((int32_t)v7 >= 0) {
@@ -298,7 +298,7 @@ int8_t sub_14383e8c0(struct s_14383e8c0_0 *a1, struct s_14383e8c0_1 *a2)
                         v4 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5176);
                     }
                     if (v4 != v41) {
-                        sub_1402c59f0(&g_14a95deb8,   &v4);
+                        ((uint64_t (*)(FD_ANYARGS))sub_1402c59f0)(&g_14a95deb8,   &v4);
                     }
                 }
             }

@@ -9,7 +9,7 @@ struct class_146369930 *class_146369930::vf0(uint32_t a2)
 {
     uint64_t v1;
 
-    this->vt = (void *)&g_14651be60;
+    this->vt = ((struct class_146369930_vtbl *)((void *)&g_14651be60));
     if (this->f0x22_16 != 0) {
         v1 = this->f0x18_64;
         if (v1 != 0) {
@@ -17,7 +17,7 @@ struct class_146369930 *class_146369930::vf0(uint32_t a2)
         }
     }
     if (a2 != 0) {
-        sub_144d9c130(this, 72);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 72);
     }
     return this;
 }

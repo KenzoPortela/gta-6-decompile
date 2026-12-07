@@ -20,7 +20,7 @@ int32_t sub_142723dd0(uint64_t a1, struct s_142723dd0_1 *a2)
             return sub_145c4aa30(a2);
         }
         if (v1 == 110) {
-            sub_1457e1db0(a2,   &v2);
+            ((void (*)(FD_ANYARGS))sub_1457e1db0)(a2,   &v2);
             v3 = (v2 & 0xffffffffffffff00) | 1;
         } else {
             v3 = 0;

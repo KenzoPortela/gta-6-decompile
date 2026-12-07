@@ -21,7 +21,7 @@ struct class_146387380 *class_14638b320::vf4()
     if (v1 != NULL) {
         ((struct class_146387380 *)(v1))->ctor(this);
     }
-    v2 = *(ptr_u *)&g_14908f7f8;
+    v2 = ((struct s_140a79160_32 *)(*(ptr_u *)&g_14908f7f8));
     if (v2 == NULL) {
         v2 = (struct s_142e5b380_32 *)sub_145d14570();
     }
@@ -38,13 +38,13 @@ struct class_146387380 *class_14638b320::vf4()
             do {
                 v11 = (void *)(v6 + v10);
                 if (v11 != NULL) {
-                    *(uint32_u *)v11 = *(uint32_u *)(v8 + v10);
+                    *(uint32_u *)v11 = *(uint32_u *)(((char *)(v8)) + v10);
                 }
                 v10 = v10 + 4;
             } while (v9 != v10);
         }
         if (v8 != NULL) {
-            sub_144d9c130(v8);
+            sub_144d9c130(((uint64_t)(v8)));
         }
         v2->f0x18_64 = v6;
         v2->f0x10_32 = v5;

@@ -11,7 +11,7 @@ int8_t sub_143545e40(struct s_143545e40_0 *a1, struct s_143545e40_1 *a2)
     uint128_t v1;
     uint8_t v2, v3, v4;
 
-    sub_1405cd3b0(a1, 0,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_1405cd3b0)(a1, 0,   &v1);
     a2->f0x60_32 = (uint32_t)sub_141a2e550(a1, v1, 1);
     a2->f0x74_32 = v1;
     a2->f0x5c_32 = 0;

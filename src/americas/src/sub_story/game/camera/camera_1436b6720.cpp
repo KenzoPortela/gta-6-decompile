@@ -17,9 +17,9 @@ uint64_t class_1464adac0::vf71(struct s_1401af510_1 *a2, void *a3)
     a2->f0x1b1_8 = a2->f0x1b1_8 | 0x44;
     v1 = (struct s_1436b6720_33 *)sub_144da10f0(*(uint32_u *)(*(uint64_u *)a3 + 156));
     if (v1 != NULL) {
-        v1 = (struct s_1436b6720_33 *)sub_144f3ea40(v1->f0x650_64, 132);
+        v1 = (struct s_1436b6720_33 *)sub_144f3ea40(((struct class_146628a10 *)(v1->f0x650_64)), 132);
         if (v1 != NULL) {
-            v2 = *(uint32_u *)((void *)v1 + 2324);
+            v2 = *(uint32_u *)(((char *)((void *)v1)) + 2324);
             a2->f0x78_32 = v2;
             a2->f0x17d_8 = 1;
             v1 = (struct s_1436b6720_33 *)(uint64_t)v2;

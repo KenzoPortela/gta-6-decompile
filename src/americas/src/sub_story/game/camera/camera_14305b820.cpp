@@ -29,10 +29,10 @@ int8_t sub_14305b820(struct class_1463bf710 *a1)
     v3 = 0;
     v4 = v1;
     do {
-        v5 = *(uint32_u *)((void *)a1 + (v3 << 2) + 348);
+        v5 = *(uint32_u *)(((char *)((void *)a1)) + (v3 << 2) + 348);
         v6 = (uint64_t)v5 & 0x1ffff;
         if (v6 == 0x1ffff) goto continue_b11;
-        v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3));
+        v7 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3))));
         if (v7 == NULL) goto continue_b11;
         v8 = *(uint32_u *)(v7->f0x28_64 + (v6 << 2));
         if (((v8 >> 17) & 0x3ff) != v5 >> 22) goto continue_b11;
@@ -40,11 +40,11 @@ int8_t sub_14305b820(struct class_1463bf710 *a1)
         if ((v8 & v9) != v9) goto continue_b11;
         v10 = (void *)v7->f0x0_64;
         if (v10 == NULL) goto continue_b11;
-        v11 = v10 + (uint32_t)v6 * v7->f0x8_32;
-        if ((uint8_t)sub_141316830(v11) == 0) goto continue_b11;
+        v11 = ((char *)(v10)) + (uint32_t)v6 * v7->f0x8_32;
+        if ((uint8_t)sub_141316830(((struct s_1400016d0_33 *)(v11))) == 0) goto continue_b11;
         ((struct class_1463bbee0 *)((struct class_1463bbee0 *)local_90))->ctor();
-        v12 = sub_141b472d0(local_98, v11, 0, local_90);
-        sub_1409edeb0(local_90);
+        v12 = sub_141b472d0(((struct s_1400016d0_33 *)(local_98)), ((struct s_1400016d0_33 *)(v11)), 0, ((struct s_144c31770_35 *)(local_90)));
+        sub_1409edeb0(((struct class_146506700 *)(local_90)));
         if ((uint8_t)v12 != 0) {
             return 1;
         }

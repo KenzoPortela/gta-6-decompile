@@ -43,7 +43,7 @@ void class_1463246b0::vf21(void *a2, void *a3, void *a4)
     v17 = v_eq32x4(v_sub32x4(v8, v_eq32x4(v7, v7)) & u128(0x200000002, 0x200000002), 0);
     v18 = 0;
     do {
-        v19 = *(ptr_u *)(v3 + v18);
+        v19 = *(ptr_u *)(((char *)(v3)) + v18);
         if (v19 != NULL) {
             local_e8 = *(uint128_t *)a2;
             VCALL(v19, 21)(v19, &local_e8, &local_108, &local_d8);

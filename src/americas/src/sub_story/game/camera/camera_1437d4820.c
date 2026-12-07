@@ -72,7 +72,7 @@ void sub_1437d4820(struct s_1437d4820_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
                                             continue;
                                         }
                                         sub_14131d9d0(v31);
-                                        sub_144d9c130(v31, 8);
+                                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v31, 8);
                                         v30 = *(uint32_u *)v26;
                                     }
                                     v25->f0x10_64 = 0;
@@ -109,7 +109,7 @@ void sub_1437d4820(struct s_1437d4820_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
                                     v38 = (struct s_1437d4820_34 *)v25->f0x10_64;
                                     if (v38 != NULL) {
                                         sub_14131d9d0(v38);
-                                        sub_144d9c130(v38, 8);
+                                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v38, 8);
                                         v30 = *(uint32_u *)v35;
                                     }
                                     v25->f0x10_64 = 0;

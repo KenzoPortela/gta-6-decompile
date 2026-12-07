@@ -27,7 +27,7 @@ int8_t class_1464efd30::vf4(struct s_14001a900_38 *a2)
             v6 = (uint64_t)v3 - 1;
             v7 = 0;
             for (;;) {
-                v8 = sub_142d04d60(v1, *(uint32_u *)(v5 + (v7 << 2)));
+                v8 = sub_142d04d60(v1, *(uint32_u *)(((char *)(v5)) + (v7 << 2)));
                 v2 = !(v4 > as_f32((uint32_t)v8));
                 if (v4 > as_f32((uint32_t)v8)) {
                     return v2;

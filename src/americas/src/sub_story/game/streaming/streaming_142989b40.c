@@ -79,7 +79,7 @@ struct s_141525690_0 *sub_142989bb0(void)
 {
     struct s_141525690_0 *v1;
 
-    v1 = (struct s_141525690_0 *)sub_144d9c160(12, 4);
+    v1 = (struct s_141525690_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(12, 4);
     if (v1 != NULL) {
         sub_141525690(v1);
     }
@@ -95,7 +95,7 @@ void *sub_142989bf0(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(56, 8);
+    v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(56, 8);
     if (v1 != NULL) {
         *(uint32_u *)v1 = 0;
         *(v256_u *)(v1 + 8) = v256(0, 0, 0, 0);

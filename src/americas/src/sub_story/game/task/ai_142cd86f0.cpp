@@ -23,7 +23,7 @@ uint64_t class_14634f530::vf20(struct s_14004dc20_0 *a2)
 
     v1 = (struct s_1450caf90_0 *)sub_144e6ea00(a2, 1);
     if (v1 != NULL) {
-        v2 = *(ptr_u *)&g_14ab56668;
+        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
         v3 = this->f0x20_8;
         v4 = this->f0x21_8;
         v5 = v2->f0x20_64;
@@ -39,7 +39,7 @@ uint64_t class_14634f530::vf20(struct s_14004dc20_0 *a2)
                 *(uint32_u *)v11 = *(uint32_u *)v11 | v2->f0x30_32;
                 v12 = (void *)v2->f0x0_64;
                 if (v12 == NULL) break;
-                v13 = v12 + v2->f0x8_32 * (uint32_t)v5;
+                v13 = ((char *)(v12)) + v2->f0x8_32 * (uint32_t)v5;
                 if (v2->f0x18_64 != 0) {
                     sub_14004c030(v2, v13);
                 }

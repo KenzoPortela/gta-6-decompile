@@ -46,7 +46,7 @@ int8_t class_146194e60::sub_1428bd2e0(uint64_t x1)
     uint64_t v1;
     uint8_t v2;
 
-    v1 = sub_1428d4ad0(this->f0x38_32, (void *)this + 62);
+    v1 = sub_1428d4ad0(this->f0x38_32, ((char *)((void *)this)) + 62);
     if ((uint8_t)v1 == 0) {
         this->f0x8_32 = 2;
         v2 = 1;
@@ -90,7 +90,7 @@ int8_t class_146194e60::sub_1428bd3a0(uint64_t x1)
     uint64_t local_10;
 
     local_10 = 0;
-    v1 = (uint32_t)sub_14289dbb0(this->f0x38_32, (void *)this + 62, 0, &local_10);
+    v1 = (uint32_t)sub_14289dbb0(this->f0x38_32, ((char *)((void *)this)) + 62, 0, &local_10);
     if (v1 != 2) {
         if (v1 != 0) {
             return this->f0x8_32 == 2;
@@ -113,8 +113,8 @@ int8_t class_146194e60::sub_1428bd410(uint64_t x1)
     uint64_t v2, v3;
 
     v1 = this->f0x2c_32;
-    v2 = sub_140c01760(this->f0x10_64, v1);
-    v3 = sub_1428d4950(this->f0x38_32, (void *)this + 62, v2, v1);
+    v2 = ((uint64_t)(sub_140c01760(this->f0x10_64, v1)));
+    v3 = sub_1428d4950(this->f0x38_32, ((char *)((void *)this)) + 62, v2, v1);
     if ((uint8_t)v3 == 0) {
         sub_1428d4990(this->f0x38_32);
         this->f0x8_32 = 2;
@@ -160,8 +160,8 @@ void class_146194e60::sub_1428bd500(uint32_t a2)
 {
     uint32_t v1;
 
-    sub_144f8dcf0((void *)this + 16, a2);
-    sub_1416e9b30((void *)this + 16, a2);
+    sub_144f8dcf0(((struct s_1408a0000_0 *)(((char *)((void *)this)) + 16)), a2);
+    sub_1416e9b30(((struct s_1408a0000_0 *)(((char *)((void *)this)) + 16)), a2);
     v1 = this->f0x2c_32;
     memset(sub_140c01760(this->f0x10_64, v1), 0, v1); return;
 }

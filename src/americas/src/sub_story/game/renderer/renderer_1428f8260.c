@@ -63,7 +63,7 @@ L_b7:
     if (a5 == 0) {
         v7 = as_f32(a6);
         if (!(v7 > 0.0f)) {
-            sub_14088b860(v1,   &v8);
+            ((void (*)(FD_ANYARGS))sub_14088b860)(v1,   &v8);
             if (!(as_f32((uint32_t)v8) > 0.0f)) {
                 return;
             }

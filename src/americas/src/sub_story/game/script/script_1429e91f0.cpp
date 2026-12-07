@@ -14,5 +14,5 @@ void *class_146309930::vf5()
         return v1;
     }
     sub_1419b36e0(v1);
-    return VCALL(v1, 0)(v1, 1);
+    return ((void *)(VCALL(v1, 0)(v1, 1)));
 }

@@ -29,5 +29,5 @@ void sub_1439a9280(void *a1)
         return;
     }
     v8 = atomic_or32(v4, (uint32_t)1 << ((uint8_t)v3 & 0x1f));
-    sub_144e98dd0((void *)v2 + 2192, v3, 0, __noarg); return;
+    ((void (*)(FD_ANYARGS))sub_144e98dd0)((void *)v2 + 2192, v3, 0, __noarg); return;
 }

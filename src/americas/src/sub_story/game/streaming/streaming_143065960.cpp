@@ -13,12 +13,12 @@ uint64_t class_1463c0030::sub_143065960(void *a2, uint32_t a3)
     struct s_140a35080_2 *v2;
     uint32_t local_1c;
 
-    v1 = sub_1400ff260(this->f0x58_64, this->f0x60_16, a3);
+    v1 = ((uint64_t)(sub_1400ff260(((struct s_1400262f0_0 *)(this->f0x58_64)), this->f0x60_16, a3)));
     if (v1 == 0) {
-        v2 = (struct s_140a35080_2 *)sub_1400ff260(this->f0x88_64, this->f0x90_16, a3);
+        v2 = (struct s_140a35080_2 *)sub_1400ff260(((struct s_1400262f0_0 *)(this->f0x88_64)), this->f0x90_16, a3);
         if (v2 != NULL) {
-            sub_14305b330(&local_1c, a2, 0, v2);
-            v1 = sub_1400ff260(this->f0x58_64, this->f0x60_16, local_1c);
+            sub_14305b330(&local_1c, ((uint64_t)(a2)), 0, v2);
+            v1 = ((uint64_t)(sub_1400ff260(((struct s_1400262f0_0 *)(this->f0x58_64)), this->f0x60_16, local_1c)));
             if (v1 != 0) {
                 return v1;
             }

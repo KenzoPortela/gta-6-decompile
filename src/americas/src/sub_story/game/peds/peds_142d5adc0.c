@@ -57,7 +57,7 @@ void sub_142d5add0(struct s_142d5add0_0 *a1, void *a2)
     v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v4 << 3));
     v6 = (uint32_t)(((uint64_t)v2 - v5->f0x0_64) / v5->f0x8_32) & 0x1ffff;
     *(uint32_u *)&local_238[56] = (((uint32_t)v4 & 0x1f) << 17) | v6 | ((*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) << 5) & 0xffc00000);
-    sub_1459d6cd0(local_428, 0);
+    ((struct s_1459d6cd0_0 * (*)(FD_ANYARGS))sub_1459d6cd0)(local_428, 0);
     *(ptr_u *)&local_308[176] = v2;
     *(uint8_t *)&local_308[192] = 0;
     *(uint32_u *)&local_308[184] = 500;

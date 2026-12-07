@@ -13,14 +13,14 @@ struct class_146402480 *class_146402480::vf0(uint64_t a2)
     struct s_143420d50_32 *v5;
     bool v14;
 
-    this->vt = (void *)&g_14640ac10;
+    this->vt = ((struct class_146402480_vtbl *)((void *)&g_14640ac10));
     v1 = this->f0x24_32;
     if (v1 != 0) {
-        v2 = (void *)this + 48;
+        v2 = ((char *)((void *)this)) + 48;
         v3 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 5);
         for (;;) {
             VCALL(v2, 0)(v2, 0);
-            v2 = v2 + 48;
+            v2 = ((char *)(v2)) + 48;
             a2 = (uint32_t)a2;
             v4 = v3 - 48;
             if (v3 == 48) break;
@@ -31,7 +31,7 @@ struct class_146402480 *class_146402480::vf0(uint64_t a2)
     if ((uint32_t)a2 == 0) {
         return this;
     }
-    v5 = *(ptr_u *)&g_14875f9e0;
+    v5 = ((struct class_146628a10 *)(*(ptr_u *)&g_14875f9e0));
     v6 = ((uint64_t)this - v5->f0x0_64) / v5->f0x8_32;
     v7 = v5->f0x20_64;
     v8 = ((*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0x7f000000) | v6) + 0x1000000;

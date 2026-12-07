@@ -22,7 +22,7 @@ int32_t class_14651c380::vf122(struct s_140734840_0 *a2)
     if (v2 != NULL) {
         VCALL(v2, 51)(v2, this, a2);
     }
-    sub_14521b3c0(v1, 1);
+    sub_14521b3c0(((struct s_14036e160_1 *)(v1)), 1);
     v3 = (struct s_1438f9ce0_33 *)sub_144f515e0(v1);
     if (((v3->f0x31_8 & 0x41) | (v3->f0x36_8 & 6)) != 0 && this->f0x155_8 != 13) {
         sub_1447b73f0(a2);

@@ -40,11 +40,11 @@ void *sub_142f7c360(struct s_142f7c360_0 *a1, void *a2)
     v5 = *(uint32_u *)a2;
     v6 = v5 % v2;
     v7 = (void *)a1->f0x0_64;
-    v8 = *(ptr_u *)(v7 + (v6 << 3));
+    v8 = ((struct s_142f7c360_32 *)(*(ptr_u *)(((char *)(v7)) + (v6 << 3))));
     v9 = v8;
     while (v9 != NULL) {
         if (v5 == v9->f0x0_32) {
-            return (void *)v9 + 8;
+            return ((char *)((void *)v9)) + 8;
         }
         v9 = (struct s_142f7c360_32 *)v9->f0x70_64;
     }
@@ -60,10 +60,10 @@ void *sub_142f7c360(struct s_142f7c360_0 *a1, void *a2)
         memset(v11, 0, v13);
         v14 = 0;
         do {
-            v15 = *(ptr_u *)(v7 + (v14 << 3));
+            v15 = ((struct s_142f7c360_33 *)(*(ptr_u *)(((char *)(v7)) + (v14 << 3))));
             while (v15 != NULL) {
                 v16 = (struct s_142f7c360_33 *)v15->f0x70_64;
-                v17 = v11 + ((uint64_t)(v15->f0x0_32 % v12) << 3);
+                v17 = ((char *)(v11)) + ((uint64_t)(v15->f0x0_32 % v12) << 3);
                 v15->f0x70_64 = *(uint64_u *)v17;
                 *(ptr_u *)v17 = v15;
                 v15 = v16;
@@ -75,26 +75,26 @@ void *sub_142f7c360(struct s_142f7c360_0 *a1, void *a2)
             v18 = v5;
             v19 = v12;
         } else {
-            sub_144d9c130(v7);
+            sub_144d9c130(((uint64_t)(v7)));
             v18 = *(uint32_u *)a2;
             v19 = a1->f0x8_32;
         }
         a1->f0x0_64 = (uint64_t)v11;
         v6 = v18 % v19;
-        v8 = *(ptr_u *)(v11 + (v6 << 3));
+        v8 = ((struct s_142f7c360_32 *)(*(ptr_u *)(((char *)(v11)) + (v6 << 3))));
     }
     v20 = (struct s_142f7c360_34 *)sub_144f97130(120);
     if (v20 != NULL) {
         v20->f0x0_32 = *(uint32_u *)a2;
         v20->f0x8_64 = 0;
         v20->f0x10_32 = 0;
-        *(uint128_u *)((void *)v20 + 24) = 0;
+        *(uint128_u *)(((char *)((void *)v20)) + 24) = 0;
         ((struct class_1463b6720 *)((struct class_1463b6720 *)((uint64_t)v20 + 40)))->ctor();
         v20->f0x68_8 = v20->f0x68_8 & 0xf0;
         v20->f0x70_64 = (uint64_t)v8;
         v11 = (void *)a1->f0x0_64;
     }
     v21 = v6 << 3;
-    *(ptr_u *)(v11 + v21) = v20;
+    *(ptr_u *)(((char *)(v11)) + v21) = v20;
     return (void *)(*(uint64_u *)(a1->f0x0_64 + v21) + 8);
 }

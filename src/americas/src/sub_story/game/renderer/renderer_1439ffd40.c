@@ -185,7 +185,7 @@ void sub_1439ffd40(void)
     v27 = sub_140118b80(local_8a8);
     v28 = (uint32_t)*(uint8_t *)(g_149199ac0 + v12) ^ 1;
     *(uint32_u *)&local_8d8[12] = (uint8_t)v27 != 0 ? v28 : 0;
-    v29 = sub_144fd22c0((uint8_t)v28);
+    v29 = ((int8_t (*)(FD_ANYARGS))sub_144fd22c0)((uint8_t)v28);
     v30 = v21 != NULL;
     *(uint32_u *)&local_8d8[16] = v30 & (uint8_t)v29;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -284,7 +284,7 @@ void sub_1439ffd40(void)
     sub_1454793f0(v54, *(uint64_u *)v6, v55, 0);
     v56 = *(ptr_u *)&g_149e24db8;
     *(uint32_u *)local_908 = *(uint32_u *)&g_1491640d0;
-    sub_144fc2180(0, "COLOR_RED",   &v57);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "COLOR_RED",   &v57);
     sub_1422fd830(v56, (uint32_t)v57, local_908);
     v58 = (void *)*(uint64_t __seg_gs *)0x58;
     local_90c = *(uint32_u *)&g_14a943768;

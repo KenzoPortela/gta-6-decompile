@@ -53,7 +53,7 @@ int32_t sub_14302d190(struct s_14302d190_0 *a1, struct s_14302d190_1 *a2, struct
     v6 = (struct s_14302d190_33 *)sub_140f5f150(v3);
     if (v6 != NULL) {
         local_b8 = 0;
-        sub_142655130(((struct s_142655130_0 *)(local_a0)), v6->f0x10_64, a2, 0, &local_b8);
+        sub_142655130(((struct s_142655130_0 *)(local_a0)), v6->f0x10_64, a2, 0, ((uint64_t)(&local_b8)));
         sub_14265a350(((struct s_142658e60_0 *)(local_a0)));
     }
     v1 = a3->f0x8_32;

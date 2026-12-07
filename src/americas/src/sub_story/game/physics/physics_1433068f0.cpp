@@ -6,5 +6,5 @@
 
 void *class_1463f43c0::vf3(void *a2, uint32_t a3)
 {
-    return (void *)sub_144fcb2d0(a2, a3, "%s", this->vt->vf21(this));
+    return (void *)sub_144fcb2d0(a2, a3, ((void *)("%s")), this->vt->vf21(this));
 }

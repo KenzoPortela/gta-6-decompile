@@ -14,9 +14,9 @@ int8_t class_146374630::vf38(struct s_140001440_32 *a2, struct s_140004ce0_1 *a3
     uint64_t v3, v4;
 
     v1 = a5;
-    v2 = (uint32_t)sub_142d2fd30(a3->f0x0_64, a3->f0x8_32, 0x1026be21, this->f0x28_32);
+    v2 = (uint32_t)sub_142d2fd30(((void *)(a3->f0x0_64)), a3->f0x8_32, 0x1026be21, this->f0x28_32);
     if ((int32_t)v2 >= 0) {
-        v3 = sub_140de5ee0(a2->f0x9c_32);
+        v3 = ((uint64_t)(sub_140de5ee0(a2->f0x9c_32)));
         if (v3 != 0) {
             v4 = sub_144dc06c0(*(uint32_u *)(v3 + (uint64_t)v1 * 1392 + 1308));
             if ((uint32_t)v4 >= v2) {

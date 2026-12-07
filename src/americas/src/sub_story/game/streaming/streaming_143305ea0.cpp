@@ -12,7 +12,7 @@ void class_1463f5230::vf1(void *a2)
 
     v1 = 0;
     do {
-        if (*(uint8_t *)(a2 + v1 + 79) == 1) {
+        if (*(uint8_t *)(((char *)(a2)) + v1 + 79) == 1) {
             sub_140f0dd30(&local_24, (uint32_t)v1);
             ((struct class_1463f31c0 *)(this))->sub_140a0ef30(local_24);
         }

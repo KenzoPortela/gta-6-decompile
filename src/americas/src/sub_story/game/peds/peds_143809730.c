@@ -468,7 +468,7 @@ break_b61:
             v191->f0x98_32 = v195;
             v212 = v119 * v145 * v197->f0xa8_f32;
             v197->f0xa8_32 = 0;
-            sub_144dd13d0(v3->f0x8_64,   &v213);
+            ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v3->f0x8_64,   &v213);
             v214 = (uint128_t)as_u32(v212 * as_f32((uint32_t)v213));
             local_118 = v_fmul32x4(v146, v_shuffle32x4(v214, v214, 0, 0, 0, 0));
             local_178 = *(uint128_t *)((void *)a1 + 112);
@@ -500,7 +500,7 @@ break_b61:
     } else {
         v218 = v217 * 6.6666665f;
     }
-    sub_144dd13d0(*(uint64_u *)(sub_1450bb780(v114) + 8),   &v219);
+    ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(*(uint64_u *)(sub_1450bb780(v114) + 8),   &v219);
     v220 = (uint128_t)as_u32(v119 * -1.5f * (v218 * as_f32((uint32_t)v219)));
     local_148 = v_shuffle32x4(v220, v220, -1, -1, 4, -1);
     sub_14084f010(v3->f0x8_64, &local_148);

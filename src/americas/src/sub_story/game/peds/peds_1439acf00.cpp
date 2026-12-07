@@ -14,5 +14,5 @@ __regs_t class_14651f500::vf2(uint64_t x1)
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   xmm0);
     }
-    return __tailcall(sub_14575c610(v1 + 160));
+    return __tailcall(sub_14575c610(((struct s_14141ac10_35 *)(((char *)(v1)) + 160))));
 }

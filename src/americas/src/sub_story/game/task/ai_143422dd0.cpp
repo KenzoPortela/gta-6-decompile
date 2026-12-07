@@ -10,13 +10,13 @@ struct class_1464025a0 *class_1464025a0::ctor()
 {
     this->f0xd_64 = 0;
     this->f0x8_64 = 0;
-    this->vt = (void *)&g_1464025a0;
-    *(uint128_u *)((void *)this + 24) = 0;
+    this->vt = ((struct class_1464025a0_vtbl *)((void *)&g_1464025a0));
+    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
     this->f0x28_64 = 0;
     this->f0x30_64 = 0x1ffffffff;
     this->f0x38_32 = 0;
     this->f0x3c_8 = 0;
-    *(uint128_t *)((void *)this + 64) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 64) = 0;
     return this;
 }
 
@@ -27,12 +27,12 @@ struct class_1464025a0 *class_1464025a0::vf0(uint32_t a2)
     uint64_t v3, v7, v9;
     bool v10;
 
-    this->vt = (void *)&g_1464025a0;
-    sub_144e510e0((void *)this + 24);
+    this->vt = ((struct class_1464025a0_vtbl *)((void *)&g_1464025a0));
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)this)) + 24)));
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_14875f9d8;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14875f9d8));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = v1->f0x20_64;
     v4 = ((*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0x7f000000) | v2) + 0x1000000;

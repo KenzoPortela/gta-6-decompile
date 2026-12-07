@@ -173,7 +173,7 @@ break_b13:
                 v50 = *(uint32_u *)local_f8;
                 v51 = (uint64_t)v24 + (uint64_t)(v48 >> 4) * 400 + (uint64_t)(v48 & 0xf) * 24;
                 *(uint32_u *)(v51 + 16) = v50;
-                sub_14313fe20(v51 + 24, local_f0, (uint8_t)v50);
+                ((struct s_14313fe20_0 * (*)(FD_ANYARGS))sub_14313fe20)(v51 + 24, local_f0, (uint8_t)v50);
                 break;
             }
             v26 = v43;

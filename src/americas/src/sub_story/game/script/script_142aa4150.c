@@ -29,7 +29,7 @@ __regs_t sub_142aa4160(struct s_142aa4160_0 *a1, uint64_t a2)
     }
     v2 = a1->f0x1e4_32;
     if (v2 < v1) {
-        sub_145ce0630((uint64_t)v2 * 224 + a1->f0x28_64,   &xmm0);
+        ((void (*)(FD_ANYARGS))sub_145ce0630)((uint64_t)v2 * 224 + a1->f0x28_64,   &xmm0);
         a2 = (uint32_t)a2;
     }
     v3 = ~((int32_t)a2 >> 31) & (uint32_t)a2;

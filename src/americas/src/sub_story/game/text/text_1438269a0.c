@@ -265,7 +265,7 @@ uint64_t sub_143826e10(struct s_143826e10_0 *a1, uint32_t a2, uint64_t a3)
     v1 = (struct s_144ec2da0_0 *)sub_144ec2d10(a2);
     if (v1 == NULL) {
         a1->f0x0_32 = 0;
-        return sub_144ec3e30(a1, 0);
+        return ((uint64_t (*)(FD_ANYARGS))sub_144ec3e30)(a1, 0);
     }
     return sub_144ec2da0(v1, a1, a3);
 }

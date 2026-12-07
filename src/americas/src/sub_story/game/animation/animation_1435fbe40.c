@@ -20,7 +20,7 @@ void sub_1435fbe40(uint64_t a1, struct s_1435fbe40_1 *a2)
     do {
         v5 = *(uint64_u *)(v2 + v4 + 16);
         if (v5 != 0) {
-            sub_144d9c130(v5, 76);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 76);
         }
         v4 = v4 + 40;
     } while (v3 != v4);

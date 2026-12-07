@@ -11,7 +11,7 @@ uint64_t class_146471d40::vf2()
     uint64_t v2, v5;
     int64_t v3, v4;
 
-    v1 = (struct s_1435596e0_33 *)sub_14222f8c0(this);
+    v1 = (struct s_1435596e0_33 *)sub_14222f8c0(((struct class_146195670 *)(this)));
     if ((uint8_t)(uint64_t)v1 != 0) {
         return (uint64_t)v1;
     }

@@ -11,14 +11,14 @@ int32_t class_1462296e0::vf7(void *a2, uint32_t a3)
     uint32_t v3;
     uint8_t local_30[16];
 
-    v1 = (void *)this + 160;
+    v1 = ((char *)((void *)this)) + 160;
     v2 = *(uint128_u *)v1;
     if (v2 == 0) {
         return 4;
     }
     *(uint64_u *)local_30 = v2;
     *(uint64_u *)&local_30[8] = (uint64_t)(v2 >> 64);
-    if (sub_14526e340(local_30) == 0) {
+    if (sub_14526e340(((struct s_1404372d0_0 *)(local_30))) == 0) {
         return 4;
     }
     if (a2 == NULL) {

@@ -10,11 +10,11 @@ struct class_14633fb40 *sub_142be7f10(void)
 {
     struct class_14633fb40 *v1;
 
-    v1 = (struct class_14633fb40 *)sub_144d9c160(48, 8);
+    v1 = (struct class_14633fb40 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(48, 8);
     if (v1 != NULL) {
         ((struct class_14633fb00 *)((struct class_14633fb00 *)v1))->ctor();
-        v1->vt = (void *)&g_14633fb40;
-        *(uint128_u *)((void *)v1 + 32) = 0;
+        v1->vt = ((struct class_14633fb40_vtbl *)((void *)&g_14633fb40));
+        *(uint128_u *)(((char *)((void *)v1)) + 32) = 0;
     }
     return v1;
 }
@@ -23,8 +23,8 @@ void sub_142be7f60(uint64_t a1, struct class_14633fb40 *a2)
 {
     if (a2 != NULL) {
         ((struct class_14633fb00 *)((struct class_14633fb00 *)a2))->ctor();
-        a2->vt = (void *)&g_14633fb40;
-        *(uint128_u *)((void *)a2 + 32) = 0;
+        a2->vt = ((struct class_14633fb40_vtbl *)((void *)&g_14633fb40));
+        *(uint128_u *)(((char *)((void *)a2)) + 32) = 0;
     }
     return;
 }
@@ -33,7 +33,7 @@ struct class_14633fb40 *class_14633fb40::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 48);
     }
     return this;
 }
@@ -56,7 +56,7 @@ void *class_14633fb40::vf1(void *a2)
     v4 = (uint64_t)v1 << 3;
     v5 = 0;
     do {
-        v6 = *(ptr_u *)(v3 + v5);
+        v6 = *(ptr_u *)(((char *)(v3)) + v5);
         if (v6 != NULL) {
             VCALL(v6, 1)(v6, &local_31);
             v7 = local_31;
@@ -71,7 +71,7 @@ void *class_14633fb40::vf1(void *a2)
 
 struct class_14659e650 *class_14633fb40__vf2(void)
 {
-    return *(ptr_u *)&g_1469ceb58;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_1469ceb58));
 }
 
 void class_14633fb40::dtor()
@@ -80,7 +80,7 @@ void class_14633fb40::dtor()
     uint64_t v2, v5;
     void *v4;
 
-    this->vt = (void *)&g_14633fb40;
+    this->vt = ((struct class_14633fb40_vtbl *)((void *)&g_14633fb40));
     v1 = this->f0x24_32;
     if (v1 != 0) {
         v2 = 0;

@@ -52,7 +52,7 @@ void *class_146324a90::vf14(void *a2, void *a3, void *a4, uint64_t a5)
         v8 = *(uint128_t *)a4;
         *(uint128_t *)&local_2cc[308] = v8;
         local_f8 = v8;
-        v9 = sub_144ea88a0(this, &local_f8,   &v10);
+        v9 = ((int32_t (*)(FD_ANYARGS))sub_144ea88a0)(this, &local_f8,   &v10);
         if (((uint8_t)v7 | (uint8_t)v9) != 1) {
             v11 = 3.4028235e38f;
         } else {
@@ -108,7 +108,7 @@ void *class_146324a90::vf14(void *a2, void *a3, void *a4, uint64_t a5)
                 v32 = *(uint128_t *)&local_2cc[148];
                 v33 = v_shuffle32x4(v3, *(uint128_u *)v30, 4, 5, 2, 3);
                 *(uint128_t *)&local_2cc[324] = v23;
-                v34 = v_shuffle32x4(v3, *(uint128_u *)(v25 + ((uint64_t)v28 << 4)), 4, 5, 2, 3);
+                v34 = v_shuffle32x4(v3, *(uint128_u *)(((char *)(v25)) + ((uint64_t)v28 << 4)), 4, 5, 2, 3);
                 v35 = v_fsub32x4(v33, v34);
                 *(uint128_t *)&local_2cc[452] = v34;
                 v36 = v_fadd32x4(v_fsub32x4(v32, v34), v33);
@@ -466,7 +466,7 @@ void *class_146324a90::vf14(void *a2, void *a3, void *a4, uint64_t a5)
                 v11 = v29;
                 v352 = v31 + 1;
                 v28 = v31;
-                v30 = v30 + 16;
+                v30 = ((char *)(v30)) + 16;
                 v31 = v352;
             } while (v5 != v31);
         }

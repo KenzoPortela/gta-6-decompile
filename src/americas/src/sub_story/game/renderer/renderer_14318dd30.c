@@ -823,7 +823,7 @@ void *sub_14318eef0(struct s_14318eef0_0 *a1)
             v3 = (struct s_14318eef0_33 *)local_10;
         }
     }
-    sub_143192220(v3->f0x10_32, v3->f0x14_32, v1->f0x8_32,   &v6);
+    ((void (*)(FD_ANYARGS))sub_143192220)(v3->f0x10_32, v3->f0x14_32, v1->f0x8_32,   &v6);
     v7 = (void *)a1->f0x8_64;
     *(uint64_u *)v7 = v6;
     return v7;
@@ -1750,7 +1750,7 @@ int8_t sub_1431903e0(uint32_t a1, uint32_t a2, uint32_t a3)
         v7 = a3;
         break;
     case 4:
-        rax = (struct s_141cc5bd0_0 *)sub_141cc5ff0(a3, 192);
+        rax = (struct s_141cc5bd0_0 *)((int32_t (*)(FD_ANYARGS))sub_141cc5ff0)(a3, 192);
         return (uint8_t)(uint64_t)rax & 1;
     case 5:
         v6 = 0x500000000;
@@ -1966,13 +1966,13 @@ void sub_143190760(struct s_143190760_0 *a1, uint32_t a2)
     switch ((uint64_t)v8) {
     case 0:
         v9 = a2;
-        sub_1431d8020(v7, v9, 32); return;
+        ((void (*)(FD_ANYARGS))sub_1431d8020)(v7, v9, 32); return;
     case 1:
         v9 = (uint64_t)a2 | 0x100000000;
-        sub_1431d8020(v7, v9, 32); return;
+        ((void (*)(FD_ANYARGS))sub_1431d8020)(v7, v9, 32); return;
     case 2:
         v9 = (uint64_t)a2 | 0x200000000;
-        sub_1431d8020(v7, v9, 32); return;
+        ((void (*)(FD_ANYARGS))sub_1431d8020)(v7, v9, 32); return;
     case 3:
         v10 = 0x300000000;
         v11 = a2;
@@ -1995,7 +1995,7 @@ void sub_143190760(struct s_143190760_0 *a1, uint32_t a2)
         __unreachable();
     }
     v9 = v10 | v11;
-    sub_1431d8020(v7, v9, 32); return;
+    ((void (*)(FD_ANYARGS))sub_1431d8020)(v7, v9, 32); return;
 }
 
 void sub_143190870(struct s_143190870_0 *a1, uint32_t a2, void *a3, uint64_t a4)
@@ -2116,7 +2116,7 @@ int8_t sub_1431909a0(uint32_t a1, uint32_t a2, uint32_t a3)
         v7 = a3;
         break;
     case 4:
-        rax = (struct s_141cc56b0_0 *)sub_141cc5de0(a3, 96);
+        rax = (struct s_141cc56b0_0 *)((int32_t (*)(FD_ANYARGS))sub_141cc5de0)(a3, 96);
         return (uint8_t)(uint64_t)rax & 1;
     case 5:
         v6 = 0x500000000;
@@ -2249,13 +2249,13 @@ uint64_t sub_143190c00(uint32_t a1, uint32_t a2, uint32_t a3)
     switch ((uint64_t)a2) {
     case 0:
         v7 = a3;
-        return sub_1431d6090(v6, v7, 160);
+        return ((uint64_t (*)(FD_ANYARGS))sub_1431d6090)(v6, v7, 160);
     case 1:
         v7 = (uint64_t)a3 | 0x100000000;
-        return sub_1431d6090(v6, v7, 160);
+        return ((uint64_t (*)(FD_ANYARGS))sub_1431d6090)(v6, v7, 160);
     case 2:
         v7 = (uint64_t)a3 | 0x200000000;
-        return sub_1431d6090(v6, v7, 160);
+        return ((uint64_t (*)(FD_ANYARGS))sub_1431d6090)(v6, v7, 160);
     case 3:
         v8 = 0x300000000;
         v9 = a3;
@@ -2278,7 +2278,7 @@ uint64_t sub_143190c00(uint32_t a1, uint32_t a2, uint32_t a3)
         __unreachable();
     }
     v7 = v8 | v9;
-    return sub_1431d6090(v6, v7, 160);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1431d6090)(v6, v7, 160);
 }
 
 int8_t sub_143190d00(uint32_t a1, uint32_t a2, uint32_t a3)
@@ -2333,13 +2333,13 @@ void sub_143190d30(struct s_143190d30_0 *a1, uint32_t a2)
     switch ((uint64_t)v8) {
     case 0:
         v9 = a2;
-        sub_1418bf4d0(v7, v9, 192); return;
+        ((void (*)(FD_ANYARGS))sub_1418bf4d0)(v7, v9, 192); return;
     case 1:
         v9 = (uint64_t)a2 | 0x100000000;
-        sub_1418bf4d0(v7, v9, 192); return;
+        ((void (*)(FD_ANYARGS))sub_1418bf4d0)(v7, v9, 192); return;
     case 2:
         v9 = (uint64_t)a2 | 0x200000000;
-        sub_1418bf4d0(v7, v9, 192); return;
+        ((void (*)(FD_ANYARGS))sub_1418bf4d0)(v7, v9, 192); return;
     case 3:
         v10 = 0x300000000;
         v11 = a2;
@@ -2362,7 +2362,7 @@ void sub_143190d30(struct s_143190d30_0 *a1, uint32_t a2)
         __unreachable();
     }
     v9 = v10 | v11;
-    sub_1418bf4d0(v7, v9, 192); return;
+    ((void (*)(FD_ANYARGS))sub_1418bf4d0)(v7, v9, 192); return;
 }
 
 void sub_143190e40(struct s_143190e40_0 *a1, uint32_t a2, uint64_t a3, uint64_t a4)
@@ -2478,13 +2478,13 @@ void sub_143190f80(struct s_143190f80_0 *a1, uint32_t a2)
     switch ((uint64_t)v8) {
     case 0:
         v9 = a2;
-        sub_1431d47f0(v7, v9, 0); return;
+        ((void (*)(FD_ANYARGS))sub_1431d47f0)(v7, v9, 0); return;
     case 1:
         v9 = (uint64_t)a2 | 0x100000000;
-        sub_1431d47f0(v7, v9, 0); return;
+        ((void (*)(FD_ANYARGS))sub_1431d47f0)(v7, v9, 0); return;
     case 2:
         v9 = (uint64_t)a2 | 0x200000000;
-        sub_1431d47f0(v7, v9, 0); return;
+        ((void (*)(FD_ANYARGS))sub_1431d47f0)(v7, v9, 0); return;
     case 3:
         v10 = 0x300000000;
         v11 = a2;
@@ -2507,7 +2507,7 @@ void sub_143190f80(struct s_143190f80_0 *a1, uint32_t a2)
         __unreachable();
     }
     v9 = v10 | v11;
-    sub_1431d47f0(v7, v9, 0); return;
+    ((void (*)(FD_ANYARGS))sub_1431d47f0)(v7, v9, 0); return;
 }
 
 void sub_143191090(struct s_143191090_0 *a1, uint32_t a2, uint64_t a3, uint64_t a4)
@@ -2635,7 +2635,7 @@ int8_t sub_1431911d0(uint32_t a1, uint32_t a2, uint32_t a3)
         v7 = a3;
         break;
     case 4:
-        rax = (struct s_14044d3a0_0 *)sub_14044d670(a3, 64);
+        rax = (struct s_14044d3a0_0 *)((int32_t (*)(FD_ANYARGS))sub_14044d670)(a3, 64);
         return (uint8_t)(uint64_t)rax & 1;
     case 5:
         v6 = 0x500000000;
@@ -2768,13 +2768,13 @@ int32_t sub_143191410(uint32_t a1, uint32_t a2, uint32_t a3)
     switch ((uint64_t)a2) {
     case 0:
         v7 = a3;
-        return sub_140066b50(v6, v7, 128);
+        return ((int32_t (*)(FD_ANYARGS))sub_140066b50)(v6, v7, 128);
     case 1:
         v7 = (uint64_t)a3 | 0x100000000;
-        return sub_140066b50(v6, v7, 128);
+        return ((int32_t (*)(FD_ANYARGS))sub_140066b50)(v6, v7, 128);
     case 2:
         v7 = (uint64_t)a3 | 0x200000000;
-        return sub_140066b50(v6, v7, 128);
+        return ((int32_t (*)(FD_ANYARGS))sub_140066b50)(v6, v7, 128);
     case 3:
         v8 = 0x300000000;
         v9 = a3;
@@ -2797,7 +2797,7 @@ int32_t sub_143191410(uint32_t a1, uint32_t a2, uint32_t a3)
         __unreachable();
     }
     v7 = v8 | v9;
-    return sub_140066b50(v6, v7, 128);
+    return ((int32_t (*)(FD_ANYARGS))sub_140066b50)(v6, v7, 128);
 }
 
 int8_t sub_143191510(uint32_t a1, uint32_t a2, uint32_t a3)
@@ -2852,13 +2852,13 @@ void sub_143191540(struct s_143191540_0 *a1, uint32_t a2)
     switch ((uint64_t)v8) {
     case 0:
         v9 = a2;
-        sub_1419193a0(v7, v9, 160); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_1419193a0)(v7, v9, 160); return;
     case 1:
         v9 = (uint64_t)a2 | 0x100000000;
-        sub_1419193a0(v7, v9, 160); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_1419193a0)(v7, v9, 160); return;
     case 2:
         v9 = (uint64_t)a2 | 0x200000000;
-        sub_1419193a0(v7, v9, 160); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_1419193a0)(v7, v9, 160); return;
     case 3:
         v10 = 0x300000000;
         v11 = a2;
@@ -2881,7 +2881,7 @@ void sub_143191540(struct s_143191540_0 *a1, uint32_t a2)
         __unreachable();
     }
     v9 = v10 | v11;
-    sub_1419193a0(v7, v9, 160); return;
+    ((uint64_t (*)(FD_ANYARGS))sub_1419193a0)(v7, v9, 160); return;
 }
 
 void sub_143191650(struct s_143191650_0 *a1, uint32_t a2, uint8_t a3, uint64_t a4)
@@ -2997,13 +2997,13 @@ void sub_143191790(struct s_143191790_0 *a1, uint32_t a2)
     switch ((uint64_t)v8) {
     case 0:
         v9 = a2;
-        sub_1431d3620(v7, v9, 224); return;
+        ((void (*)(FD_ANYARGS))sub_1431d3620)(v7, v9, 224); return;
     case 1:
         v9 = (uint64_t)a2 | 0x100000000;
-        sub_1431d3620(v7, v9, 224); return;
+        ((void (*)(FD_ANYARGS))sub_1431d3620)(v7, v9, 224); return;
     case 2:
         v9 = (uint64_t)a2 | 0x200000000;
-        sub_1431d3620(v7, v9, 224); return;
+        ((void (*)(FD_ANYARGS))sub_1431d3620)(v7, v9, 224); return;
     case 3:
         v10 = 0x300000000;
         v11 = a2;
@@ -3026,7 +3026,7 @@ void sub_143191790(struct s_143191790_0 *a1, uint32_t a2)
         __unreachable();
     }
     v9 = v10 | v11;
-    sub_1431d3620(v7, v9, 224); return;
+    ((void (*)(FD_ANYARGS))sub_1431d3620)(v7, v9, 224); return;
 }
 
 void sub_1431918a0(struct s_1431918a0_0 *a1, uint32_t a2, uint8_t a3, uint64_t a4)
@@ -3154,7 +3154,7 @@ int8_t sub_1431919e0(uint32_t a1, uint32_t a2, uint32_t a3)
         v7 = a3;
         break;
     case 4:
-        rax = (struct s_1401ff310_0 *)sub_140772f60(a3, 32);
+        rax = (struct s_1401ff310_0 *)((int32_t (*)(FD_ANYARGS))sub_140772f60)(a3, 32);
         return (uint8_t)(uint64_t)rax & 1;
     case 5:
         v6 = 0x500000000;
@@ -3287,13 +3287,13 @@ int32_t sub_143191c30(uint32_t a1, uint32_t a2, uint32_t a3)
     switch ((uint64_t)a2) {
     case 0:
         v7 = a3;
-        return sub_1402648b0(v6, v7, 96);
+        return ((int32_t (*)(FD_ANYARGS))sub_1402648b0)(v6, v7, 96);
     case 1:
         v7 = (uint64_t)a3 | 0x100000000;
-        return sub_1402648b0(v6, v7, 96);
+        return ((int32_t (*)(FD_ANYARGS))sub_1402648b0)(v6, v7, 96);
     case 2:
         v7 = (uint64_t)a3 | 0x200000000;
-        return sub_1402648b0(v6, v7, 96);
+        return ((int32_t (*)(FD_ANYARGS))sub_1402648b0)(v6, v7, 96);
     case 3:
         v8 = 0x300000000;
         v9 = a3;
@@ -3316,7 +3316,7 @@ int32_t sub_143191c30(uint32_t a1, uint32_t a2, uint32_t a3)
         __unreachable();
     }
     v7 = v8 | v9;
-    return sub_1402648b0(v6, v7, 96);
+    return ((int32_t (*)(FD_ANYARGS))sub_1402648b0)(v6, v7, 96);
 }
 
 int8_t sub_143191d30(uint32_t a1, uint32_t a2, uint32_t a3)
@@ -3371,13 +3371,13 @@ void sub_143191d60(struct s_143191d60_0 *a1, uint32_t a2)
     switch ((uint64_t)v8) {
     case 0:
         v9 = a2;
-        sub_1400b25e0(v7, v9, 128); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_1400b25e0)(v7, v9, 128); return;
     case 1:
         v9 = (uint64_t)a2 | 0x100000000;
-        sub_1400b25e0(v7, v9, 128); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_1400b25e0)(v7, v9, 128); return;
     case 2:
         v9 = (uint64_t)a2 | 0x200000000;
-        sub_1400b25e0(v7, v9, 128); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_1400b25e0)(v7, v9, 128); return;
     case 3:
         v10 = 0x300000000;
         v11 = a2;
@@ -3400,7 +3400,7 @@ void sub_143191d60(struct s_143191d60_0 *a1, uint32_t a2)
         __unreachable();
     }
     v9 = v10 | v11;
-    sub_1400b25e0(v7, v9, 128); return;
+    ((uint64_t (*)(FD_ANYARGS))sub_1400b25e0)(v7, v9, 128); return;
 }
 
 void sub_143191e70(struct s_143191e70_0 *a1, uint32_t a2, uint32_t a3, uint64_t a4)
@@ -3590,13 +3590,13 @@ double sub_143192110(uint32_t a1, uint32_t a2, uint32_t a3)
     switch ((uint64_t)a2) {
     case 0:
         v7 = a3;
-        return sub_1431d5500(v6, v7, 224);
+        return ((double (*)(FD_ANYARGS))sub_1431d5500)(v6, v7, 224);
     case 1:
         v7 = (uint64_t)a3 | 0x100000000;
-        return sub_1431d5500(v6, v7, 224);
+        return ((double (*)(FD_ANYARGS))sub_1431d5500)(v6, v7, 224);
     case 2:
         v7 = (uint64_t)a3 | 0x200000000;
-        return sub_1431d5500(v6, v7, 224);
+        return ((double (*)(FD_ANYARGS))sub_1431d5500)(v6, v7, 224);
     case 3:
         v8 = 0x300000000;
         v9 = a3;
@@ -3619,7 +3619,7 @@ double sub_143192110(uint32_t a1, uint32_t a2, uint32_t a3)
         __unreachable();
     }
     v7 = v8 | v9;
-    return sub_1431d5500(v6, v7, 224);
+    return ((double (*)(FD_ANYARGS))sub_1431d5500)(v6, v7, 224);
 }
 
 int8_t sub_143192210(uint32_t a1, uint32_t a2, uint32_t a3, void *a4)
@@ -3757,7 +3757,7 @@ int8_t sub_143192370(uint32_t a1, uint32_t a2, uint32_t a3)
         v7 = a3;
         break;
     case 4:
-        rax = (struct s_14062f3b0_0 *)sub_14062f680(a3, 32);
+        rax = (struct s_14062f3b0_0 *)((int32_t (*)(FD_ANYARGS))sub_14062f680)(a3, 32);
         return (uint8_t)(uint64_t)rax & 1;
     case 5:
         v6 = 0x500000000;
@@ -3985,13 +3985,13 @@ void sub_143192740(struct s_143192740_0 *a1, uint32_t a2)
     switch ((uint64_t)v8) {
     case 0:
         v9 = a2;
-        sub_14017d340(v7, v9, 128); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_14017d340)(v7, v9, 128); return;
     case 1:
         v9 = (uint64_t)a2 | 0x100000000;
-        sub_14017d340(v7, v9, 128); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_14017d340)(v7, v9, 128); return;
     case 2:
         v9 = (uint64_t)a2 | 0x200000000;
-        sub_14017d340(v7, v9, 128); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_14017d340)(v7, v9, 128); return;
     case 3:
         v10 = 0x300000000;
         v11 = a2;
@@ -4014,7 +4014,7 @@ void sub_143192740(struct s_143192740_0 *a1, uint32_t a2)
         __unreachable();
     }
     v9 = v10 | v11;
-    sub_14017d340(v7, v9, 128); return;
+    ((uint64_t (*)(FD_ANYARGS))sub_14017d340)(v7, v9, 128); return;
 }
 
 void sub_143192850(struct s_143192850_0 *a1, uint32_t a2, void *a3, uint64_t a4)

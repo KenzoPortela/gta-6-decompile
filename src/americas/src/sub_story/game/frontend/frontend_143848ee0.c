@@ -60,10 +60,10 @@ uint64_t sub_143848f50(struct s_143848f50_0 *a1, struct s_143848f50_1 *a2, void 
         v4 = *(uint32_u *)&g_14a9b3f50;
         v5 = sub_14501bc80(sub_14501bc50(local_a0), v4);
         sub_14501bda0(v1->f0x308_64, v1->f0x2a45_8, &local_a8, v1->f0x2b54_16, v1->f0x2b56_8);
-        v6 = sub_14501bc80(sub_14501bc50(local_a8), v4,   &v1);
+        v6 = ((uint128_t (*)(FD_ANYARGS))sub_14501bc80)(sub_14501bc50(local_a8), v4,   &v1);
         if (f32_fma(as_f32((uint32_t)v6), as_f32((uint32_t)v6), as_f32((uint32_t)v5) * as_f32((uint32_t)v5)) > 1e-12f) {
             v7 = v5 ^ u128(0x8000000080000000, 0x8000000080000000);
-            sub_140be3690(  &v8);
+            ((void (*)(FD_ANYARGS))sub_140be3690)(  &v8);
             v9 = as_f32((uint32_t)v8) + as_f32((uint32_t)as_u128(atan2f(v6 ^ u128(0x8000000080000000, 0x8000000080000000), v7)));
             v1 = (struct s_143848f50_32 *)a1->f0xa8_64;
             v10 = (uint128_t)as_u32(v9 * 0.63661975f);

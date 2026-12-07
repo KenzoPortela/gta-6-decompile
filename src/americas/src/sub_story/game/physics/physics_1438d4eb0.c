@@ -41,7 +41,7 @@ void sub_1438d4eb0(uint32_t a1, float a2, void *a3, void *a4, uint64_t a5)
                 v11 = *(float_u *)&g_14999f09c;
                 v12 = *(float_u *)&g_14999f0a0;
                 v13 = *(float_u *)&g_14999f0a4;
-                sub_144dd13d0(v7->f0x8_64,   &v14);
+                ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v7->f0x8_64,   &v14);
                 v15 = (as_f32((uint32_t)v14) - v8) / (v9 - v8);
                 v16 = as_f32((uint32_t)~(int32_t)-(int32_t)(v15 < 0.0f) & as_u32(f32_min_x86(1.0f, v15)));
                 v17 = f32_fma(v16, v11 - v10, v10) * a2;

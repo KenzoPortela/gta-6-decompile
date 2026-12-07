@@ -93,7 +93,7 @@ int32_t sub_14283f1b0(struct s_14283f1b0_0 *a1, void *a2)
     *(uint64_u *)local_168 = 0;
     *(uint32_u *)&local_168[8] = 0;
     local_98 = v14;
-    sub_14302c480(local_168, &local_98, v2,   &v15);
+    ((void (*)(FD_ANYARGS))sub_14302c480)(local_168, &local_98, v2,   &v15);
     v16 = *(uint16_u *)&local_168[8];
     v17 = v16 != 0;
     if (v16 == 0) {
@@ -236,7 +236,7 @@ int32_t sub_14283f5b0(struct s_14283f5b0_0 *a1, struct s_14283f5b0_1 *a2, void *
     v10 = *(uint64_u *)atan2f;
     v11 = v_shuffle32x4(v_shuffle32x4(0, v9, 4, 1, 2, 3), v_shuffle32x4(v7, v7, 0, 0, 0, 0), 0, 4, 1, 5);
     v12 = ((fn_t)v10)(v8, v6);
-    sub_140be3690(  &v13);
+    ((void (*)(FD_ANYARGS))sub_140be3690)(  &v13);
     v14 = ((fn_t)v10)(a2->f0x44_32, a2->f0x54_32);
     v15 = v_shuffle32x4(v_fmul32x4(v11, v11), 0, 0, 1, 2, 7);
     v16 = v_fadd32x4(v_shuffle32x4(v15, v15, 0, 2, 4, 6), v_shuffle32x4(v15, v15, 1, 3, 5, 7));
@@ -265,7 +265,7 @@ int32_t sub_14283f5b0(struct s_14283f5b0_0 *a1, struct s_14283f5b0_1 *a2, void *
     v27 = (struct s_14283f5b0_33 *)sub_144dd7540(v26);
     if (v27 == NULL || (v27->f0x12_8 & 0x20) == 0) {
         if (((uint8_t)sub_140b2f3a0(v26) | v17) == 0) {
-            if ((uint8_t)sub_14283f1b0(a1, &local_ac, 0)   != 0) {
+            if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_14283f1b0)(a1, &local_ac, 0)   != 0) {
                 return local_ac;
             }
         }

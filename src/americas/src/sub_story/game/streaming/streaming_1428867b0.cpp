@@ -7,5 +7,5 @@
 uint64_t class_1462fb960::vf2()
 {
     this->sub_14285b460();
-    return sub_1439eb5c0((void *)this + 16);
+    return sub_1439eb5c0(((struct s_1439eb5c0_0 *)(((char *)((void *)this)) + 16)));
 }

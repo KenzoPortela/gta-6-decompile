@@ -55,7 +55,7 @@ int8_t sub_142786e40(struct class_1462ea990 *a1, struct s_142786e40_1 *a2)
     if (!(((uint32_t)98 >> ((uint32_t)v4 & 0x1f)) & 1)) {
         return 0;
     }
-    v5 = (struct s_142786e40_35 *)sub_144f20050(a2->f0x9c_32, 98);
+    v5 = (struct s_142786e40_35 *)((void * (*)(FD_ANYARGS))sub_144f20050)(a2->f0x9c_32, 98);
     if (v5 == NULL) {
         return 0;
     }

@@ -35,7 +35,7 @@ void sub_142db16a0(struct s_142db16a0_0 *a1, float a2)
     uint128_t v1;
     float v2;
 
-    sub_142db1e40(a1->f0x8_64,   &v1);
+    ((void (*)(FD_ANYARGS))sub_142db1e40)(a1->f0x8_64,   &v1);
     if (!(as_f32((uint32_t)v1) > 0.0f)) {
         return;
     }
@@ -98,7 +98,7 @@ void sub_142db1740(struct s_142db1740_0 *a1, float a2)
     v26 = *(uint32_u *)(v12 ? (uint64_t)&g_147c33124 : (uint64_t)&g_147c330e4);
     local_10c = v25;
     v27 = *(uint32_u *)(v12 ? (uint64_t)&g_147c3312c : (uint64_t)&g_147c330ec);
-    sub_141417350(a1->f0x8_64,   &v28);
+    ((void (*)(FD_ANYARGS))sub_141417350)(a1->f0x8_64,   &v28);
     v29 = sub_14061b740(v3, v13, v14, v15, v16, v17, v18, 0);
     if (!(as_f32((uint32_t)v28) > v20)) {
         if (!(v23 > as_f32((uint32_t)v28))) {
@@ -133,7 +133,7 @@ void sub_142db1740(struct s_142db1740_0 *a1, float a2)
     }
     v40 = *(uint32_u *)v5;
     v41 = as_f32((uint32_t)v30) * (as_f32((uint32_t)v29) * a2) * *(float_u *)(sub_144fa1860(v40) + 56);
-    sub_1407079f0(v40,   &v42);
+    ((void (*)(FD_ANYARGS))sub_1407079f0)(v40,   &v42);
     sub_141971180(a1, insert128(v30, as_u32(f32_min_x86(v41 / (as_f32((uint32_t)v42) + 1.0f), v4)), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000), 0); return;
 }
 
@@ -148,7 +148,7 @@ void sub_142db1ae0(struct s_142db1ae0_0 *a1, float a2)
     v2 = sub_144e6ea40(*(uint32_u *)v1);
     if (v2 != 0) {
         sub_14013fb30(sub_144e6e9f0(v2), &local_3c, 0x1348bae2e);
-        sub_142db1ce0(a1->f0x8_64, local_3c,   &v3);
+        ((void (*)(FD_ANYARGS))sub_142db1ce0)(a1->f0x8_64, local_3c,   &v3);
         v4 = as_f32((uint32_t)v3) * a2 * *(float_u *)(sub_144fa1860(*(uint32_u *)v1) + 56);
         sub_141971180(a1, insert128(v3, as_u32(f32_min_x86(v4, *(float_u *)(sub_1405926e0(a1) + 64))), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000), 0);
     }
@@ -228,7 +228,7 @@ void sub_142db1e40(uint64_t a1)
     uint32_t v10, v11, v12;
 
     v1 = sub_144ed25d0(*(uint32_u *)((a1 & 0xfffffffffffffff0) + 156));
-    sub_141417350(a1,   &v2);
+    ((void (*)(FD_ANYARGS))sub_141417350)(a1,   &v2);
     v3 = (uint8_t)v1 != 0;
     v4 = *(float_u *)(v3 ? (uint64_t)&g_147c33080 : (uint64_t)&g_147c33050);
     if (!(as_f32((uint32_t)v2) > v4)) {

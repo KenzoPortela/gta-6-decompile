@@ -6,5 +6,5 @@
 
 uint64_t class_146325b70::vf2()
 {
-    return sub_1410fbf80(this->f0x10_32, 1);
+    return ((uint64_t)(sub_1410fbf80(this->f0x10_32, 1)));
 }

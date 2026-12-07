@@ -16,8 +16,8 @@ void sub_1438d0780(struct class_14651b180 *a1, float a2, float a3, void *a4)
     a1->f0x158_32 = 0;
     a1->f0x12c_32 = as_u32(a2);
     a1->f0x14c_32 = as_u32(a3);
-    sub_1451b9ca0((void *)a1 + 416, a4);
-    *(uint128_t *)((void *)a1 + 448) = *(uint128_t *)((void *)a1 + 432);
+    sub_1451b9ca0(((char *)((void *)a1)) + 416, a4);
+    *(uint128_t *)(((char *)((void *)a1)) + 448) = *(uint128_t *)(((char *)((void *)a1)) + 432);
     return;
 }
 
@@ -32,24 +32,24 @@ struct class_14651b180 *class_14651b180::ctor(uint128_t a2, uint128_t a3, void *
     v2 = a5;
     v3 = a7;
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = (void *)&g_14651b180;
-    *(uint128_t *)((void *)this + 256) = 0;
+    this->vt = ((struct class_14651b180_vtbl *)((void *)&g_14651b180));
+    *(uint128_t *)(((char *)((void *)this)) + 256) = 0;
     this->f0x110_8 = 0;
-    *(uint128_u *)((void *)this + 280) = 0;
-    *(uint128_u *)((void *)this + 293) = 0;
-    *(uint128_u *)((void *)this + 312) = 0;
-    *(uint128_u *)((void *)this + 325) = 0;
-    *(uint128_t *)((void *)this + 352) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 280) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 293) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 312) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 325) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 352) = 0;
     this->f0x170_32 = 0;
     this->f0x174_32 = v2;
     this->f0x178_32 = 0;
     this->f0x17c_8 = 0;
-    *(uint128_t *)((void *)this + 384) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 384) = 0;
     this->f0x190_32 = 0;
     this->f0x194_32 = v1;
     this->f0x198_32 = 0;
     this->f0x19c_8 = 0;
-    *(v256_u *)((void *)this + 416) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 416) = v256(0, 0, 0, 0);
     this->f0x1d0_8 = v3;
     ((struct class_1461bf888 *)((struct class_1461bf888 *)((uint64_t)this + 472)))->ctor_5();
     local_68 = *(uint128_t *)a4;
@@ -75,7 +75,7 @@ struct class_14651b180 *class_14651b180::vf4()
     uint8_t v11;
     uint128_t local_28;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -89,14 +89,14 @@ struct class_14651b180 *class_14651b180::vf4()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_14651b180 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
             v11 = this->f0x1d0_8;
             v12 = this->f0x174_32;
             v13 = this->f0x194_32;
-            local_28 = *(uint128_t *)((void *)this + 432);
+            local_28 = *(uint128_t *)(((char *)((void *)this)) + 432);
             ((struct class_14651b180 *)(v10))->ctor(this->f0x12c_32, this->f0x14c_32, &local_28, v12, v13, v11);
             return v10;
         }

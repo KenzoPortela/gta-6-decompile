@@ -9,6 +9,6 @@
 void sub_143a26bd0(void)
 {
     *(ptr_u *)&g_149aa3920 = (void *)&g_146523c80;
-    sub_14580e990(&g_149aa3988);
+    sub_14580e990(((struct s_14580e990_0 *)(&g_149aa3988)));
     ((struct class_146727710 *)((struct class_146727710 *)&g_149aa3920))->dtor(); return;
 }

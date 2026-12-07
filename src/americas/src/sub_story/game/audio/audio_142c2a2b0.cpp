@@ -13,7 +13,7 @@ void class_1463431d0::vf6()
     void *v3, *v8;
     uint64_t v4, v5, v6, v7;
 
-    v1 = *(ptr_u *)&g_148568430;
+    v1 = ((struct s_140ed14d0_32 *)(*(ptr_u *)&g_148568430));
     if (v1 == NULL) {
         return;
     }
@@ -27,7 +27,7 @@ void class_1463431d0::vf6()
     v6 = v5 - 4;
     v7 = 0;
     for (;;) {
-        v8 = v3 + v7;
+        v8 = ((char *)(v3)) + v7;
         v9 = *(uint32_u *)v8;
         if (v9 != 0 && v9 + v4 == (uint64_t)this) break;
         v7 = v7 + 4;
@@ -38,7 +38,7 @@ void class_1463431d0::vf6()
     if (v6 == v7) {
         v10 = v2;
     } else {
-        memmove(v8, v8 + 4, v5 - v7 - 4);
+        memmove(v8, ((char *)(v8)) + 4, v5 - v7 - 4);
         v10 = v1->f0x14_32;
     }
     v1->f0x14_32 = v10 - 1;

@@ -18,7 +18,7 @@ struct class_1466e5550 *sub_142d22dd0(struct class_1466e5550 *a1, uint32_t a2)
     a1->f0x18_32 = 0;
     a1->f0x20_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(a1, 192);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 192);
     }
     return a1;
 }

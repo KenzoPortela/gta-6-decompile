@@ -106,7 +106,7 @@ void sub_143147f00(struct s_143147f00_0 *a1, uint64_t a2, uint32_t a3, uint32_t 
                 case 1:
                     goto L_14314808e;
                 case 2:
-                    if ((uint8_t)sub_1402430f0(a1, 200)   != 0) goto L_b92;
+                    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1402430f0)(a1, 200)   != 0) goto L_b92;
                     v11 = a1->f0x43c_32;
                     break;
                 case 3:

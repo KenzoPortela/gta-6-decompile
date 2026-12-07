@@ -24,7 +24,7 @@ uint64_t class_146481c70::vf23(struct s_14006be10_32 *a2)
         v5 = (void *)(((uint64_t)a2 + 15) & 0xfffffffffffffff0);
         v6 = 0;
         do {
-            if (((uint8_t (*)(FD_ANYARGS))((fn_t)a2->f0x50_64))(v5, *(uint64_u *)(v3 + v6))   != 0) goto L_b7;
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)a2->f0x50_64))(v5, *(uint64_u *)(((char *)(v3)) + v6))   != 0) goto L_b7;
             v6 = v6 + 8;
         } while (v4 != v6);
     }
@@ -35,7 +35,7 @@ uint64_t class_146481c70::vf23(struct s_14006be10_32 *a2)
     *(uint64_u *)&local_89[65] = a2->f0x50_64;
     *(uint64_u *)&local_89[73] = v7;
     *(uint64_u *)&local_89[81] = a2->f0x60_64;
-    ((struct class_14647c600 *)((struct class_14647c600 *)this))->vf23(local_98);
+    ((struct class_14647c600 *)((struct class_14647c600 *)this))->vf23(((struct s_1402432d0_32 *)(local_98)));
 L_b7:
     v8 = a2->f0x60_64;
     if (v8 != 0) {

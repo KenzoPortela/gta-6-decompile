@@ -13,10 +13,10 @@ struct class_14651ba00 *class_14651ba00::ctor()
     uint64_t v1, v2;
 
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = (void *)&g_14651ba00;
-    *(uint128_u *)((void *)this + 256) = 0;
+    this->vt = ((struct class_14651ba00_vtbl *)((void *)&g_14651ba00));
+    *(uint128_u *)(((char *)((void *)this)) + 256) = 0;
     this->f0x110_8 = 0;
-    *(uint128_u *)((void *)this + 280) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 280) = 0;
     this->f0x128_32 = 0;
     this->f0x12c_64 = 0xbf800000;
     this->f0x134_8 = 0;

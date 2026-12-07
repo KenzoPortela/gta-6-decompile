@@ -15,7 +15,7 @@ struct class_1463edb20 *class_1463edb20::ctor(struct s_14332d970_1 *a2, uint8_t 
     uint32_t local_1c;
 
     this->f0x8_8 = 0;
-    this->vt = (void *)&g_1463edb20;
+    this->vt = ((struct class_1463edb20_vtbl *)((void *)&g_1463edb20));
     this->f0x10_64 = 0;
     this->f0x1c_32 = 0;
     this->f0x20_8 = a3;
@@ -35,7 +35,7 @@ struct class_1463edb20 *class_1463edb20::ctor(struct s_14332d970_1 *a2, uint8_t 
         v2 = local_20;
     }
     this->f0x14_32 = v2;
-    this->f0x1e_8 = (uint8_t)sub_14506c670(a2->f0x20_64, a2->f0x9c_32);
+    this->f0x1e_8 = (uint8_t)sub_14506c670(((struct s_14006bfa0_0 *)(a2->f0x20_64)), a2->f0x9c_32);
     v3 = a2->f0xfa_8;
     if (v3 > 14) {
         v4 = 0;

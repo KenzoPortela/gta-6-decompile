@@ -27,7 +27,7 @@ int8_t sub_1427ef8e0(struct s_1427ef8e0_0 *a1, uint64_t a2)
             v2 = v2 | (a2 == 0);
         } else if (v3->f0x30_64 == a2) {
             sub_1427ef770(v3);
-            sub_144d9c130(v3, 64);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 64);
             v2 = 1;
             if (v1 != 124) {
                 v1 = v1 + 1;

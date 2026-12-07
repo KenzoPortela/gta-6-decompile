@@ -25,8 +25,8 @@ void sub_143809360(struct s_143809360_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
     local_78 = *(uint128_t *)((void *)v1 + 112);
     if ((uint8_t)sub_140786d20(&local_78, v2, &local_7c) != 0) {
         sub_1413dba20(*(uint32_u *)(a1->f0x40_64 + 156), 1, 0);
-        sub_140786ca0(*(uint64_u *)(a1->f0x40_64 + 32),   &v3);
-        sub_140786ce0(*(uint64_u *)(a1->f0x40_64 + 32),   &v4);
+        ((void (*)(FD_ANYARGS))sub_140786ca0)(*(uint64_u *)(a1->f0x40_64 + 32),   &v3);
+        ((void (*)(FD_ANYARGS))sub_140786ce0)(*(uint64_u *)(a1->f0x40_64 + 32),   &v4);
         sub_14085a420(local_68, a1->f0x40_64, a1, local_7c, (uint32_t)v3, (uint32_t)v4, *(uint32_u *)&g_14abbef4c, 0x3f800000);
         v5 = *(v256_u *)local_68;
         *(v256_u *)((void *)a1 + 288) = *(v256_u *)&local_68[32];

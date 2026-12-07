@@ -176,7 +176,7 @@ int32_t sub_142dcb0c0(uint64_t a1)
     if ((uint32_t)sub_144e92640((void *)v3 + 288, 451) != -1) {
         return 0;
     }
-    if ((uint8_t)sub_145a83f40(v1, 195)   != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_145a83f40)(v1, 195)   != 0) {
         return 0;
     }
     v4 = (struct s_1403e9490_0 *)sub_144f3ea40(v3->f0x650_64, 207);

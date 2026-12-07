@@ -26,14 +26,14 @@ int8_t class_146326fa0::vf6()
     v10 = v8 >> 7;
     for (;;) {
         v11 = v10 & v3;
-        v12 = v6 + (uint64_t)v11 * 144;
+        v12 = ((char *)(v6)) + (uint64_t)v11 * 144;
         v13 = *(uint128_t *)v12;
         v14 = movemask8x16(v_eq8x16(v13, v_shuffle8x16(v9, v9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v14 != 0) {
             v15 = (uint16_t)v14;
             for (;;) {
                 v16 = ctz32(v15);
-                if (*(uint64_u *)(v12 + ((uint64_t)v16 << 3) + 16) == v4) {
+                if (*(uint64_u *)(((char *)(v12)) + ((uint64_t)v16 << 3) + 16) == v4) {
                     return this->f0x1c_8 == (uint8_t)((v16 | (v11 << 4)) != -1);
                 }
                 v17 = (v15 - 1) & v15;

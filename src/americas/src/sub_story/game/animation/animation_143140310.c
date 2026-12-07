@@ -408,7 +408,7 @@ L_b16:
         do {
             v17 = (struct s_143140910_33 *)v16->f0x20_64;
             sub_144fefc30((void *)v16 + 24);
-            sub_144d9c130(v16, 40);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 40);
             v13 = v13 - 1;
             v16 = v17;
         } while (v16 != NULL);

@@ -32,7 +32,7 @@ int8_t sub_1438d95d0(struct s_1438d95d0_0 *a1, struct s_1438d95d0_1 *a2)
     }
     if ((uint8_t)sub_144ef4040(v1) == 0) {
         if ((uint8_t)sub_144fe6650(v1->f0x9c_32) == 0) {
-            sub_141285310(v1);
+            sub_141285310(((struct class_1462e6510 *)(v1)));
             ((struct class_1461b0c70 *)((struct class_1461b0c70 *)v1))->vf5();
             a2->f0x48_64 = 0;
             a2->f0x154_8 = a2->f0x154_8 & 0xfe;

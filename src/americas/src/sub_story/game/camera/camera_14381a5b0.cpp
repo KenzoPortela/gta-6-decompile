@@ -33,7 +33,7 @@ void sub_14381a5b0(struct s_14381a5b0_0 *a1, struct s_14381a5b0_1 *a2)
                 sub_140b2cb00(0xb2df0f32, 23, 0, 1.0f, 0);
             }
         }
-        v4 = *(ptr_u *)&g_14ab7f658;
+        v4 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
         ((struct class_1462505a0 *)((struct class_1462505a0 *)local_e0))->ctor(a1, 1.0f);
         v4->vt->vf1(v4, local_e0, 0);
         ((struct class_146209880 *)((struct class_146209880 *)local_e0))->dtor();

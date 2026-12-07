@@ -34,11 +34,11 @@ void sub_14373f330(uint32_t a1)
     }
     v3 = *(uint64_u *)&g_148f00338;
     if (v3 != 0) {
-        sub_144d9c130(v3, 136);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 136);
     }
     v4 = *(uint64_u *)&g_148f00340;
     if (v4 != 0) {
-        sub_144d9c130(v4, 136);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 136);
     }
     *(uint64_u *)&g_148f00338 = 0;
     *(uint64_u *)&g_148f00340 = 0;

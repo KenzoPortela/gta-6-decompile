@@ -42,7 +42,7 @@ void sub_1439ab230(uint64_t a1, struct s_1439ab230_1 *a2)
         }
         local_1c = v6;
         sub_14017c310(v3, 0xc6511142, &local_1c, 0x8000);
-        sub_1432380f0((uint32_t)v5, (__clobbered_rdx & 0xffffffffffffff00) | 1);
+        ((void (*)(FD_ANYARGS))sub_1432380f0)((uint32_t)v5, (__clobbered_rdx & 0xffffffffffffff00) | 1);
     }
     a2->f0x35c15_8 = a2->f0x35c15_8 & 0xf7;
     a2->f0x35bd0_32 = 0;

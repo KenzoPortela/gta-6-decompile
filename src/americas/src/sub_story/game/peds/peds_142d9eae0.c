@@ -69,7 +69,7 @@ uint64_t sub_142d9eb90(uint64_t a1, uint8_t a2)
     if (v1 == NULL) {
         return   (uint64_t)v1;
     }
-    return sub_14136b730(v1 + 24, a2);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14136b730)(v1 + 24, a2);
 }
 
 void sub_142d9ebd0(uint64_t a1, uint8_t a2)

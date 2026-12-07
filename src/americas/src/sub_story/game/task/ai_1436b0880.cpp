@@ -35,14 +35,14 @@ void *class_1464b8470__vf63(uint64_t a1, struct s_1436b0880_1 *a2)
     if ((uint8_t)sub_144f47580(v1, 0, 0) == 0) {
         v2 = (struct s_1436b0880_32 *)sub_144da10f0(v1);
         if (v2 != NULL) {
-            v3 = (struct s_140632300_0 *)sub_1400febc0(v2->f0x650_64, v2->f0x660_64, 16, 0);
+            v3 = (struct s_140632300_0 *)sub_1400febc0(((void *)(v2->f0x650_64)), ((void *)(v2->f0x660_64)), 16, 0);
             if (v3 != NULL) {
                 v4 = (struct s_1436b0880_33 *)sub_144d9f7c0(v1);
                 if (v4 != NULL && v4->f0x1bd0_32 == 2) {
                     sub_141d24590(v4);
                 }
                 if ((uint8_t)sub_140632300(v3) != 0) {
-                    v5 = *(ptr_u *)&g_14ab56668;
+                    v5 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
                     v6 = v5->f0x20_64;
                     for (;;) {
                         if ((uint32_t)v6 == 0x1fffe) break;
@@ -56,14 +56,14 @@ void *class_1464b8470__vf63(uint64_t a1, struct s_1436b0880_1 *a2)
                             *(uint32_u *)v12 = *(uint32_u *)v12 | v5->f0x30_32;
                             v13 = (void *)v5->f0x0_64;
                             if (v13 == NULL) break;
-                            v14 = v13 + v5->f0x8_32 * (uint32_t)v6;
+                            v14 = ((char *)(v13)) + v5->f0x8_32 * (uint32_t)v6;
                             if (v5->f0x18_64 != 0) {
                                 sub_14004c030(v5, v14);
                             }
                             ((struct class_146660100 *)((struct class_146660100 *)v14))->ctor_2(0);
-                            v15 = v14 + 304;
+                            v15 = ((char *)(v14)) + 304;
                             *(uint8_t *)v15 = *(uint8_t *)v15 | 0x10;
-                            sub_145d985d0(v3, v14);
+                            sub_145d985d0(v3, ((struct class_1463ca1c0 *)(v14)));
                             goto L_b7;
                         }
                         v6 = v10 ? v6 : v9;
@@ -79,5 +79,5 @@ L_b7:
         return v16;
     }
     sub_1414eda50(v16, 0x94f4c132, 1);
-    return sub_143c8bd60(v16, *(uint32_u *)&g_14abbef40 + 125, 1);
+    return ((void *)(sub_143c8bd60(v16, *(uint32_u *)&g_14abbef40 + 125, 1)));
 }

@@ -18,7 +18,7 @@ __regs_t sub_143348400(struct s_143348400_0 *a1, uint32_t a2)
 
     v1 = sub_1433472a0();
     v2 = (void *)a1->f0x18_64;
-    v3 = (struct s_143348400_32 *)sub_145ec0b10(a1->f0x10_32, v2, (uint32_t)v1,   &v4);
+    v3 = (struct s_143348400_32 *)((int32_t (*)(FD_ANYARGS))sub_145ec0b10)(a1->f0x10_32, v2, (uint32_t)v1,   &v4);
     if ((uint32_t)(uint64_t)v3 == -1) {
         return __regs(  (uint64_t)v3,   v4);
     }

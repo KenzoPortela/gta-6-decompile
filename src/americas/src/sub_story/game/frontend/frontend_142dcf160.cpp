@@ -24,15 +24,15 @@ uint64_t class_146380340::vf3(uint32_t a2)
         v9 = v7 >> 7;
         for (;;) {
             v10 = v9 & v4;
-            v11 = v3 + (uint64_t)v10 * 1808;
+            v11 = ((char *)(v3)) + (uint64_t)v10 * 1808;
             v12 = *(uint128_t *)v11;
             v13 = movemask8x16(v_eq8x16(v12, v_shuffle8x16(v8, v8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
             if (v13 != 0) {
-                v14 = v11 + 16;
+                v14 = ((char *)(v11)) + 16;
                 v15 = (uint16_t)v13;
                 do {
                     v16 = ctz32(v15);
-                    if (*(uint32_u *)(v14 + (uint64_t)v16 * 112) == a2) {
+                    if (*(uint32_u *)(((char *)(v14)) + (uint64_t)v16 * 112) == a2) {
                         v2 = v16 | (v10 << 4);
                         v17 = v2 == -1;
                         return v17 ? 0 : (v17 ? 0 : (uint64_t)(v2 & 0xf) * 112 + ((uint64_t)(v2 >> 4) * 1808 + (uint64_t)v3) + 16) + 8;

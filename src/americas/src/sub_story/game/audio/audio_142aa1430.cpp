@@ -8,6 +8,6 @@ int8_t class_14631f590::vf8()
 {
     bool v1;
 
-    v1 = sub_1451dc190(this->f0x38_64) == 0;
+    v1 = sub_1451dc190(((struct s_1403222f0_0 *)(this->f0x38_64))) == 0;
     return v1;
 }

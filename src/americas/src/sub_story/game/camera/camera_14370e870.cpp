@@ -15,7 +15,7 @@ int8_t class_1464fd9d0::vf11(uint64_t a2, struct class_146399310 *a3)
     if (a3->f0x2b58_32 != 1) {
         v1 = 0;
     } else {
-        v1 = sub_140b946c0(a3,   &rax);
+        v1 = ((uint128_t (*)(FD_ANYARGS))sub_140b946c0)(a3,   &rax);
     }
     if (as_f32((uint32_t)v1) >= this->f0x20_f32) {
         v2 = this->f0x24_f32;

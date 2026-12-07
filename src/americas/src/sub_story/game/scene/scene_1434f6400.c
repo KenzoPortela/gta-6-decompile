@@ -53,7 +53,7 @@ void sub_1434f6400(struct s_1434f6400_0 *a1)
         *(uint64_u *)&local_f8[176] = 0x4cbebc2000000000;
         *(uint32_u *)&local_f8[184] = 0;
         *(uint32_u *)&local_f8[192] = 0xbf800000;
-        sub_1440d9ec0(v2, local_f8, 1);
+        ((void (*)(FD_ANYARGS))sub_1440d9ec0)(v2, local_f8, 1);
     }
     return;
 }

@@ -22,9 +22,9 @@ struct class_1463157b0 *sub_142a459b0(void)
 {
     struct class_1463157b0 *v1;
 
-    v1 = (struct class_1463157b0 *)sub_144d9c160(24, 8);
+    v1 = (struct class_1463157b0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(24, 8);
     if (v1 != NULL) {
-        v1->vt = (void *)&g_1463157b0;
+        v1->vt = ((struct class_1463157b0_vtbl *)((void *)&g_1463157b0));
         v1->f0x8_64 = (uint64_t)&g_1463157d0;
         v1->f0x10_64 = 0;
     }
@@ -34,7 +34,7 @@ struct class_1463157b0 *sub_142a459b0(void)
 void sub_142a459f0(uint64_t a1, struct class_1463157b0 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = (void *)&g_1463157b0;
+        a2->vt = ((struct class_1463157b0_vtbl *)((void *)&g_1463157b0));
         a2->f0x8_64 = (uint64_t)&g_1463157d0;
         a2->f0x10_64 = 0;
     }
@@ -45,12 +45,12 @@ void *class_1463157d0::vf0(uint32_t a2)
 {
     void *v1;
 
-    v1 = (void *)this - 8;
+    v1 = ((char *)((void *)this)) - 8;
     *(ptr_u *)v1 = (void *)&g_1463157b0;
-    this->vt = (void *)&g_1463157d0;
-    sub_144fb0750(this->f0x8_64);
+    this->vt = ((struct class_1463157d0_vtbl *)((void *)&g_1463157d0));
+    sub_144fb0750(((void *)(this->f0x8_64)));
     if (a2 != 0) {
-        sub_144d9c130(v1, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 24);
     }
     return v1;
 }
@@ -72,18 +72,18 @@ uint64_t class_1463157d0::vf4(void *a2)
 
 struct class_1463157b0 *class_1463157b0::deleting_dtor(uint32_t a2)
 {
-    this->vt = (void *)&g_1463157b0;
+    this->vt = ((struct class_1463157b0_vtbl *)((void *)&g_1463157b0));
     this->f0x8_64 = (uint64_t)&g_1463157d0;
-    sub_144fb0750(this->f0x10_64);
+    sub_144fb0750(((void *)(this->f0x10_64)));
     if (a2 != 0) {
-        sub_144d9c130(this, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 24);
     }
     return this;
 }
 
 struct class_14659e650 *class_1463157b0__vf2(void)
 {
-    return *(ptr_u *)&g_146972e20;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146972e20));
 }
 
 uint64_t sub_142a45b00(uint64_t a1, uint32_t a2)

@@ -135,7 +135,7 @@ void sub_1437d5d80(struct s_1437d5d80_0 *a1)
             a1->f0x108_f32 = v10;
             v12 = v10 / v11;
             v13 = insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v12)), 0, 32);
-            sub_1437d6100(~(uint128_t)(uint32_t)-(int32_t)(v12 < 0.0f) & v13, v13, 0.0, xmm3,   &v14);
+            ((void (*)(FD_ANYARGS))sub_1437d6100)(~(uint128_t)(uint32_t)-(int32_t)(v12 < 0.0f) & v13, v13, 0.0, xmm3,   &v14);
             a1->f0x10c_32 = v14;
             return;
         }
@@ -150,17 +150,17 @@ void sub_1437d5d80(struct s_1437d5d80_0 *a1)
         v20 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v17), 0, 32) & insert128(0xbf000000, as_u32(v19 * v17), 0, 32);
         v21 = (as_f32((uint32_t)v20) + -0.05f) / (a1->f0x118_f32 + 1e-6f);
         v22 = insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v21)), 0, 32);
-        sub_1437d6100(~insert128(v20, (uint32_t)-(int32_t)(v21 < 0.0f), 0, 32) & v22, v22, 1.1754944e-38f, insert128(0xbf000000, as_u32(v19), 0, 32),   &v23);
+        ((void (*)(FD_ANYARGS))sub_1437d6100)(~insert128(v20, (uint32_t)-(int32_t)(v21 < 0.0f), 0, 32) & v22, v22, 1.1754944e-38f, insert128(0xbf000000, as_u32(v19), 0, 32),   &v23);
         v24 = *(uint64_u *)atan2f;
         v25 = ((fn_t)v24)(a1->f0x24_32, a1->f0x34_32);
         v26 = as_f32(((uint32_t (*)(FD_ANYARGS))((fn_t)v24))(a1->f0x64_32, a1->f0x74_32)) - as_f32((uint32_t)v25);
         v27 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v26), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
-        fmodf(v27 + v26, 6.2831855f,   &v28);
+        fmodf(v27 + v26, 6.2831855f);
         v29 = as_f32((uint32_t)v28) - v27;
         v30 = insert128(0x3f22f97d, as_u32(f32_fma(as_f32(as_u32(v29) & 0x7fffffff), 0.6366194f, -3.183097f)), 0, 32);
         v31 = v_select32x4(insert128(v28, (uint32_t)-(int32_t)(v29 <= -3.1415927f), 0, 32), u128(0xbf976fc2bf976fc2, 0xbf976fc2bf976fc2), v30);
         v32 = insert128(0x3f800000, as_u32(f32_min_x86(1.0f, as_f32((uint32_t)v31))), 0, 32);
-        sub_1437d6100(~insert128(v31, (uint32_t)-(int32_t)(as_f32((uint32_t)v31) < 0.0f), 0, 32) & v32, v32, v30,   &v33);
+        ((void (*)(FD_ANYARGS))sub_1437d6100)(~insert128(v31, (uint32_t)-(int32_t)(as_f32((uint32_t)v31) < 0.0f), 0, 32) & v32, v32, v30,   &v33);
         v34 = a1->f0x10c_f32;
         if (!(v34 > 0.0f)) {
             v35 = 0.0f;
@@ -170,7 +170,7 @@ void sub_1437d5d80(struct s_1437d5d80_0 *a1)
             a1->f0x108_f32 = v37;
             v38 = v37 * 0.2f;
             v39 = insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v38)), 0, 32);
-            sub_1437d6100(~(uint128_t)(uint32_t)-(int32_t)(v38 < 0.0f) & v39, v39, 0.0,   &v40);
+            ((void (*)(FD_ANYARGS))sub_1437d6100)(~(uint128_t)(uint32_t)-(int32_t)(v38 < 0.0f) & v39, v39, 0.0,   &v40);
             v35 = as_f32((uint32_t)v40);
             v36 = a1->f0x10c_f32;
         }

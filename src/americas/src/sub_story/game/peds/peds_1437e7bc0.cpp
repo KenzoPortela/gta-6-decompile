@@ -24,22 +24,22 @@ struct class_14650f4e0 *class_14650f4e0::vf0(uint32_t a2)
         v3 = (uint64_t)v2 << 4;
         do {
             sub_14501e9e0(v1);
-            v1 = (void *)v1 + 16;
+            v1 = ((struct s_140324ed0_0 *)(((char *)((void *)v1)) + 16));
             v3 = v3 - 16;
         } while (v3 != 0);
         v1 = (struct s_14501e9e0_0 *)this->f0xa0_64;
     }
     this->f0x9c_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x98_32 = 0;
     this->f0xa0_64 = 0;
-    sub_1401638e0((void *)this + 16);
+    sub_1401638e0(((struct s_14015bd30_0 *)(((char *)((void *)this)) + 16)));
     if (a2 == 0) {
         return this;
     }
-    v4 = *(ptr_u *)&g_1499aae58;
+    v4 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499aae58));
     v5 = ((uint64_t)this - v4->f0x0_64) / v4->f0x8_32;
     v6 = (*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & 0xfffe0000) | v5;
     v7 = v6 < 0xfffe0000 ? v6 + 0x20000 : (v5 & 0x1ffff) | 0x20000;

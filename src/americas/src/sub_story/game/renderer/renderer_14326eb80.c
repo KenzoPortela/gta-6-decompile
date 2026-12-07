@@ -72,7 +72,7 @@ void sub_14326eb80(void *a1, uint32_t a2, uint64_t a3, uint128_t a4)
             v12 = v9 & 0x1f;
             *(uint32_u *)v10 = v11 | shl32(1, v12);
             if (lshr32(v11, v12) & 1) goto continue_b15;
-            sub_145565e70(v7, &local_44, 255, 255);
+            ((uint64_t (*)(FD_ANYARGS))sub_145565e70)(v7, &local_44, 255, 255);
             v13 = local_44;
             if ((~v13 & 0xfffffff) != 0) {
                 v14 = sub_144d9ed20(v7->f0x83_8, v7->f0x84_8);

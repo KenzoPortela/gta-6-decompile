@@ -25,14 +25,14 @@ void class_146321c00::dtor()
     struct s_142aff380_33 *v17;
     struct s_142aff380_34 *v22;
 
-    this->vt = (void *)&g_146321c00;
+    this->vt = ((struct class_146321c00_vtbl *)((void *)&g_146321c00));
     if (this->f0xc_32 != 0) {
         v1 = 0;
         do {
-            v2 = *(ptr_u *)(this->f0x10_64 + (v1 << 3));
+            v2 = ((struct s_140865fa0_32 *)(*(ptr_u *)(this->f0x10_64 + (v1 << 3))));
             if (v2 == NULL) goto continue_b7;
             sub_1408666b0(v2);
-            v3 = *(ptr_u *)&g_147bd2708;
+            v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_147bd2708));
             v4 = ((uint64_t)v2 - v3->f0x0_64) / v3->f0x8_32;
             v5 = (*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000) | v4;
             v6 = v3->f0x20_64;
@@ -60,12 +60,12 @@ void class_146321c00::dtor()
     v13 = (struct s_14445ae80_0 *)this->f0x28_64;
     if (v13 != NULL) {
         sub_14445ae70(v13);
-        sub_144d9c130(v13, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v13, 40);
     }
     this->f0x28_64 = 0;
     v14 = this->f0x90_64;
     if (v14 != 0) {
-        v15 = (void *)this + 136;
+        v15 = ((char *)((void *)this)) + 136;
         do {
             v16 = this->f0x80_64 + 120;
             this->f0x80_64 = *(uint64_u *)v16;
@@ -87,7 +87,7 @@ void class_146321c00::dtor()
     v20 = (void *)this->f0x20_64;
     v21 = this->f0x1c_32;
     if (v21 != 0) {
-        v22 = v20 + 32;
+        v22 = ((struct s_14174afa0_0 *)(((char *)(v20)) + 32));
         v23 = ((uint64_t)v21 << 4) + ((uint64_t)v21 << 5);
         do {
             sub_14174b070(v22);
@@ -96,14 +96,14 @@ void class_146321c00::dtor()
                 sub_144d9c130(v24);
             }
             v22->f0x8_64 = 0;
-            v22 = (void *)v22 + 48;
+            v22 = ((struct s_14174afa0_0 *)(((char *)((void *)v22)) + 48));
             v23 = v23 - 48;
         } while (v23 != 0);
         v20 = (void *)this->f0x20_64;
     }
     this->f0x1c_32 = 0;
     if (v20 != NULL) {
-        sub_144d9c130(v20);
+        sub_144d9c130(((uint64_t)(v20)));
     }
     this->f0x18_32 = 0;
     this->f0x20_64 = 0;

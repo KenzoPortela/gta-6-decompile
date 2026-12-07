@@ -30,7 +30,7 @@ void sub_1433d62a0(struct s_1433d62a0_0 *a1)
             if (v6 != NULL) {
                 VCALL(v6, 0)(v6, 1);
             }
-            sub_144d9c130(v5, 32);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 32);
         continue_b6:
             v4 = v4 + 8;
         } while (v3 != v4);
@@ -52,11 +52,11 @@ void sub_1433d62a0(struct s_1433d62a0_0 *a1)
         if (v8 != NULL) {
             sub_144d9c130(v8);
         }
-        sub_144d9c130(v7, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 32);
     }
     v11 = a1->f0x40_64;
     if (v11 != 0) {
-        sub_144d9c130(v11, 12);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 12);
     }
     a1->f0x34_32 = 0;
     v12 = a1->f0x38_64;

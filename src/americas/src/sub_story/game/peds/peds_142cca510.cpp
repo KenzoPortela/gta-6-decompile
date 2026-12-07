@@ -30,7 +30,7 @@ void class_1463639a0__vf19(uint64_t a1, struct s_142cca510_1 *a2)
     if (v2 == 0x1ffff) {
         v3 = NULL;
     } else {
-        v4 = *(ptr_u *)&g_14abb6918;
+        v4 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
         v5 = v2 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
         if ((~v6 & v4->f0x30_32) != 0) {
@@ -44,8 +44,8 @@ void class_1463639a0__vf19(uint64_t a1, struct s_142cca510_1 *a2)
     v7 = (struct s_140872830_3 *)sub_144f200a0(v1->f0x68_32);
     if (v3 != NULL && v7 != NULL) {
         ((struct class_14627ebc0 *)((struct class_14627ebc0 *)&local_148))->ctor_2(v3, v7);
-        sub_140dbdf50(local_180);
-        sub_140dbe000(&local_148, local_180);
+        sub_140dbdf50(((struct s_140185da0_0 *)(local_180)));
+        sub_140dbe000(((struct class_14625c0a0 *)(&local_148)), ((struct s_140057960_0 *)(local_180)));
         local_148 = (uint64_t)&g_1467149b0;
         v8 = (struct s_1450cb0e0_0 *)local_48;
         if (v8 != NULL) {

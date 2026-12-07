@@ -51,7 +51,7 @@ L_b5:
     sub_143dec110((v5 & 0xffffffffffffff00) | *(uint8_t *)(*(uint64_u *)&g_147bc4ff0 + 1782));
     v9 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
     if (v9->f0x8_8 == 0) {
-        sub_1455db994(  &v9);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(  &v9);
     }
     *(uint8_t *)v8 = 0;
     v10 = atomic_cas8((uint64_t)&g_1498c1938, 1, 0);

@@ -66,7 +66,7 @@ void sub_143731140(struct s_143731140_0 *a1)
     }
     v8 = (void *)v5 + 148;
     for (;;) {
-        sub_144fc2180(0, v5,   &v9);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, v5,   &v9);
         if (a1->f0x1c_32 == (uint32_t)v9) break;
         v10 = *(ptr_u *)&g_14abcd238;
         v11 = v10->f0x4_32;

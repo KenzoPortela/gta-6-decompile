@@ -176,6 +176,6 @@ void sub_1437cc3d0(struct class_14650a320 *a1)
         } while (v3 != v4);
     }
     sub_145309ff0(a1, 2);
-    sub_14019a120(local_88, 2);
+    ((void (*)(FD_ANYARGS))sub_14019a120)(local_88, 2);
     return;
 }

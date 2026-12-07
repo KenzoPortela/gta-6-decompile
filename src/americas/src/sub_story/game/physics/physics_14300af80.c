@@ -871,7 +871,7 @@ L_b46:
             v115 = sub_144dd7540(v114);
             v116 = (struct s_143c92060_0 *)sub_144d9f7c0(v114);
             if (v116 != NULL) {
-                sub_143c92060(v116, (uint8_t)v1,   &v116);
+                ((void (*)(FD_ANYARGS))sub_143c92060)(v116, (uint8_t)v1,   &v116);
             }
             if (v110 == NULL) {
                 local_164 = 0xffffffff;
@@ -887,7 +887,7 @@ L_b46:
                 }
             }
             if (v115 != 0) {
-                sub_142dbbbe0(v115, (uint32_t)v1, local_e8, &local_15c,   &v116);
+                ((void (*)(FD_ANYARGS))sub_142dbbbe0)(v115, (uint32_t)v1, local_e8, &local_15c,   &v116);
             }
             v113 = a1->f0x30_8;
         }

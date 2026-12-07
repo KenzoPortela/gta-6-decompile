@@ -59,7 +59,7 @@ void sub_143193e80(struct s_1427ab7d0_0 *a1, void *a2)
 {
     uint128_t v1;
 
-    sub_1427ab7d0(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1427ab7d0)(a1,   &v1);
     *(uint32_u *)a2 = v1;
     return;
 }

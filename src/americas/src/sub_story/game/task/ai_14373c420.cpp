@@ -17,8 +17,8 @@ int32_t class_146357820::vf4(struct s_14004dc20_0 *a2)
     if (sub_144f01370(a2, 0, 1) == 0) {
         v1 = 0;
     } else {
-        v2 = *(uint32_u *)(sub_144e6ea00(a2, 0) + 156);
-        v3 = (struct s_14373c420_34 *)sub_144f3ea40(*(uint64_u *)(sub_144da10f0(v2) + 1616), 366);
+        v2 = *(uint32_u *)(((char *)(sub_144e6ea00(a2, 0))) + 156);
+        v3 = (struct s_14373c420_34 *)sub_144f3ea40(((struct class_146628a10 *)(*(uint64_u *)(sub_144da10f0(v2) + 1616))), 366);
         if (v3 == NULL) {
             v1 = 0;
         } else {

@@ -26,7 +26,7 @@ uint64_t class_14646cee0::vf15(struct s_141238740_1 *a2)
     } else {
         sub_1455db994();
     }
-    v1 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
+    v1 = ((struct s_1435a18d0_34 *)(*(ptr_u *)*(uint64_t __seg_gs *)0x58));
     v2 = (struct s_1435a18d0_35 *)v1->f0x12a8_64;
     v3 = v2->f0x1236c_8;
     v4 = v3;
@@ -81,7 +81,7 @@ L_b6:
         v11 = (struct s_1435a18d0_35 *)v1->f0x12a8_64;
         v12 = (uint32_t)v10 >> 2;
         sub_144da8e20(v11, v10, sub_144e3d460(v11, v10, &local_2c, 4));
-        *(uint16_u *)((void *)v11 + (v12 << 1) + 0x70c0) = 0;
+        *(uint16_u *)(((char *)((void *)v11)) + (v12 << 1) + 0x70c0) = 0;
     }
-    return sub_141238760(this, a2);
+    return sub_141238760(((struct class_14646f650 *)(this)), a2);
 }

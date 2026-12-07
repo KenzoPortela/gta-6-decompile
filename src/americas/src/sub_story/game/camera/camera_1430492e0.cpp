@@ -15,7 +15,7 @@ int32_t class_1463bbf80::vf21()
     uint32_t v4, v5, v7, v8;
     int32_t v6;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = (struct s_1430492e0_32 *)this->f0x10_64;
     v2 = sub_144ef6280(v1->f0x9c_32);
     if (v2 == 0) {
@@ -50,7 +50,7 @@ int32_t class_1463bbf80::vf21()
     if (v8 != 0) {
         if (((v1 == NULL) | (this->f0x148_32 < v8 - 1)) != 0) goto L_b15;
     L_14304939a:
-        v9 = sub_144e371c0(v1->f0x9c_32) + 98;
+        v9 = ((uint64_t)(((char *)(sub_144e371c0(v1->f0x9c_32))) + 98));
         (void)(atomic_xchg8(v9, 1));
     }
 L_b15:

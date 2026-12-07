@@ -24,7 +24,7 @@ uint64_t class_14650f550::vf6(uint32_t a2)
     *(uint32_u *)&local_34[4] = a2;
     local_68 = 0;
     local_6c = 10;
-    v1 = sub_1401651a0(local_34, &local_6c, &local_68);
+    v1 = sub_1401651a0(((struct s_1401651a0_0 *)(local_34)), &local_6c, ((struct s_140194450_2 *)(&local_68)));
     if ((uint8_t)v1 == 0) {
         return v1;
     }
@@ -50,6 +50,6 @@ uint64_t class_14650f550::vf6(uint32_t a2)
         v5 = (uint64_t)local_28;
     }
     *(uint64_u *)(v5 + 24) = v4;
-    v1 = sub_1402e5b80(4, v5);
+    v1 = ((uint64_t)(sub_1402e5b80(4, ((struct s_140007b80_0 *)(v5)))));
     return v1;
 }

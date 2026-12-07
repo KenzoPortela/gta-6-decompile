@@ -19,15 +19,15 @@ int8_t class_14632df10::vf4(void *a2)
     v6 = v2 >> 7;
     for (;;) {
         v7 = v6 & v4;
-        v8 = v3 + (uint64_t)v7 * 528;
+        v8 = ((char *)(v3)) + (uint64_t)v7 * 528;
         v9 = *(uint128_t *)v8;
         v10 = movemask8x16(v_eq8x16(v9, v_shuffle8x16(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v10 != 0) {
-            v11 = v8 + 16;
+            v11 = ((char *)(v8)) + 16;
             v12 = (uint16_t)v10;
             do {
                 v13 = ctz32(v12);
-                if (*(uint32_u *)(v11 + (v13 << 5)) == v2) {
+                if (*(uint32_u *)(((char *)(v11)) + (v13 << 5)) == v2) {
                     return (v13 | (v7 << 4)) != -1;
                 }
                 v14 = (v12 - 1) & v12;

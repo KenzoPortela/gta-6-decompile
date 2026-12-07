@@ -33,11 +33,11 @@ int32_t class_1464f1b30::vf4(struct s_14004dc20_0 *a2)
     if (((v3 == 0) | (v2 == NULL)) != 0) {
         return v4;
     }
-    v5 = sub_1451d0260(v2, v3);
+    v5 = ((uint64_t)(sub_1451d0260(v2, ((void *)(v3)))));
     if (v5 == 0) {
         return v4;
     }
-    v6 = *(ptr_u *)v5;
+    v6 = ((struct s_140006c10_32 *)(*(ptr_u *)v5));
     if (v6 == NULL) {
         return v4;
     }

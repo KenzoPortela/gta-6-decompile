@@ -93,7 +93,7 @@ void sub_142ca8550(struct s_142ca8550_0 *a1, struct s_142ca8550_1 *a2, void *a3)
     v14 = (struct s_142ca8550_34 *)sub_144ecfea0(sub_144d9f7c0(v13->f0x9c_32));
     v15 = v14->f0x10_32;
     local_88 = *(uint128_t *)v14;
-    sub_144edcc50(&local_88, v15, 1,   &v16);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_88, v15, 1,   &v16);
     v17 = as_f32((uint32_t)v12) - as_f32((uint32_t)v16);
     v18 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v17), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
     v19 = fmodf(v18 + v17, 6.2831855f);

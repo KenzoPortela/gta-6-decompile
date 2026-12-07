@@ -15,7 +15,7 @@ void *class_1463d1380::vf24(void *a2, struct s_140001440_32 *a3)
     struct s_1431858f0_32 *v3;
     int32_t v4, v5;
 
-    if ((uint8_t)class_1463d1380__vf25((struct class_1463d1380 *)__noarg, a3) == 0) {
+    if ((uint8_t)class_1463d1380__vf25(((uint64_t)((struct class_1463d1380 *)__noarg)), ((struct s_14003d350_38 *)(a3))) == 0) {
         v1 = 0;
         *(uint64_u *)a2 = v1;
         return a2;

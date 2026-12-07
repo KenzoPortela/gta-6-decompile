@@ -19,7 +19,7 @@ struct class_14647d7f0 *class_146483a80__vf4(uint64_t a1, uint64_t a2)
     void *v9;
     struct class_14647d7f0 *v10;
 
-    v1 = *(ptr_u *)&g_149feefc0;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149feefc0));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -33,7 +33,7 @@ struct class_14647d7f0 *class_146483a80__vf4(uint64_t a1, uint64_t a2)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_14647d7f0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
@@ -47,9 +47,9 @@ struct class_14647d7f0 *class_146483a80__vf4(uint64_t a1, uint64_t a2)
 
 struct class_14647d7f0 *class_14647d7f0::ctor(uint64_t a2)
 {
-    ((struct class_14647b600 *)((struct class_14647b600 *)this))->ctor(a2);
-    this->vt = (void *)&g_14647d7f0;
-    *(uint128_u *)((void *)this + 32) = 0;
+    ((struct class_14647b600 *)((struct class_14647b600 *)this))->ctor(((void *)(a2)));
+    this->vt = ((struct class_14647d7f0_vtbl *)((void *)&g_14647d7f0));
+    *(uint128_u *)(((char *)((void *)this)) + 32) = 0;
     return this;
 }
 
@@ -71,8 +71,8 @@ struct class_14647d7f0 *class_14647d7f0::vf3(uint32_t a2)
     uint32_t v3, v4, v5, v7, v9;
     bool v11;
 
-    this->vt = (void *)&g_14647d7f0;
-    sub_142afdce0((void *)this + 32);
+    this->vt = ((struct class_14647d7f0_vtbl *)((void *)&g_14647d7f0));
+    sub_142afdce0(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 32)));
     v1 = this->f0x28_64;
     if (v1 != 0) {
         sub_144d9c130(v1);
@@ -82,7 +82,7 @@ struct class_14647d7f0 *class_14647d7f0::vf3(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_149feefc0;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_149feefc0));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3;
     v5 = v4 < 0xfffe0000 ? v4 + 0x20000 : (v3 & 0x1ffff) | 0x20000;

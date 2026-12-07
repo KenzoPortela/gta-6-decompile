@@ -50,7 +50,7 @@ void sub_142bce440(uint8_t a1)
             v6 = *(ptr_u *)(v3 + v5);
             if (v6 != NULL) {
                 sub_14194b0a0(v6);
-                sub_144d9c130(v6, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 16);
             }
             v5 = v5 + 8;
         } while (v4 != v5);

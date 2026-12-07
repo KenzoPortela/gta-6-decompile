@@ -71,7 +71,7 @@ int32_t sub_143209dc0(struct s_143209dc0_0 *a1)
     }
     v11 = v2->f0x1d14_8;
     v12 = (v10 & 0xffffffffffffff00) | v11;
-    sub_143209d70(a1->f0x9c_32,   &v13);
+    ((void (*)(FD_ANYARGS))sub_143209d70)(a1->f0x9c_32,   &v13);
     if (1.0f >= as_f32((uint32_t)v13) && v11 != 0) {
         return 0;
     }

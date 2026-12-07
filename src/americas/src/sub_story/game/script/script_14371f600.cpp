@@ -10,7 +10,7 @@ int8_t class_1464f5030::vf4(struct s_14371f600_1 *a2)
     int32_t v2;
     uint8_t v3;
 
-    if (sub_144e6ea00(a2, this->f0x10_32) == 0) {
+    if (sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32) == 0) {
         return 0;
     }
     v1 = (struct s_14371f600_32 *)a2->f0x50_64;

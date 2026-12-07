@@ -502,7 +502,7 @@ void sub_1437f2750(struct s_1437f2750_0 *a1, void *a2, uint8_t a3)
                                     }
                                     v55 = (uint32_t)v55;
                                     if (v85 != (uint64_t)v98) {
-                                        sub_1402c59f0(&g_14a95deb8,   &v85);
+                                        ((uint64_t (*)(FD_ANYARGS))sub_1402c59f0)(&g_14a95deb8,   &v85);
                                     }
                                 }
                             }
@@ -1077,12 +1077,12 @@ int8_t sub_1437f3bf0(struct s_1437f3bf0_0 *a1)
     v31 = v30 + ((uint64_t)v28 << 3);
     do {
         v32 = *(ptr_u *)v30;
-        sub_144e71130(v32->f0x18_32,   &v29);
+        ((void (*)(FD_ANYARGS))sub_144e71130)(v32->f0x18_32,   &v29);
         v32->f0x1e_16 = 0;
         v32->f0x20_32 = 0;
         v33 = (void *)v32->f0x0_64;
         if (v33 == NULL) goto continue_b37;
-        memset(v33, 0, (uint32_t)v32->f0x1c_16 << 6,   &v29);
+        memset(v33, 0, (uint32_t)v32->f0x1c_16 << 6);
         if (v32->f0x1c_16 == 0) goto continue_b37;
         v34 = 0;
         v29 = 42;

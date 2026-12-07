@@ -19,7 +19,7 @@ struct s_142e0c610_0 *sub_142e0afe0(void)
 {
     struct s_142e0c610_0 *v1;
 
-    v1 = (struct s_142e0c610_0 *)sub_144d9c160(88, 8);
+    v1 = (struct s_142e0c610_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(88, 8);
     if (v1 != NULL) {
         sub_142e0c610(v1);
     }
@@ -1511,7 +1511,7 @@ void *sub_142e0c640(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(96, 8);
+    v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(96, 8);
     if (v1 != NULL) {
         sub_142e0c7e0(v1);
     }

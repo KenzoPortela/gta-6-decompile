@@ -78,7 +78,7 @@ int8_t sub_1438278b0(struct s_1438278b0_0 *a1, void *a2)
     if (v1 < 0) {
         v2 = 0;
     } else {
-        class_1462e6510__vf27((struct class_1462e6510 *)a1, (uint32_t)v1, local_78,   &v3);
+        ((struct s_144ec0a70_0 * (*)(FD_ANYARGS))class_1462e6510__vf27)((struct class_1462e6510 *)a1, (uint32_t)v1, local_78,   &v3);
         v4 = *(float_u *)&local_78[48];
         v5 = f32_unordered(v4, 0.0f);
         if (!f32_lessgreater(v4, 0.0f) && !v5) {
@@ -93,7 +93,7 @@ int8_t sub_1438278b0(struct s_1438278b0_0 *a1, void *a2)
                 } else {
                     v10 = (void *)(v7->f0x28_64 + ((uint32_t)((uint64_t)v9 * 5) << 4));
                     v11 = *(ptr_u *)(v10 + 48);
-                    sub_144fcb040(v10, local_b8, v7,   &v3);
+                    ((void (*)(FD_ANYARGS))sub_144fcb040)(v10, local_b8, v7,   &v3);
                     v4 = f32_fma(v11->f0x58_f32, *(float_u *)&local_b8[32], f32_fma(v11->f0x54_f32, *(float_u *)&local_b8[16], f32_fma(v11->f0x50_f32, *(float_u *)local_b8, *(float_u *)&local_b8[48])));
                 }
             }

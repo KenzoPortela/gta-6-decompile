@@ -57,7 +57,7 @@ void sub_142bc8240(void)
             v7 = *(ptr_u *)(v4 + v6);
             if (v7 != NULL) {
                 sub_140018d70(v7);
-                sub_144d9c130(v7, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 16);
             }
             v6 = v6 + 8;
         } while (v5 != v6);

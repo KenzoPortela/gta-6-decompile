@@ -33,10 +33,10 @@ void class_1463e9980::vf3()
     v4 = 0;
     v5 = *(ptr_u *)&g_14ab83ec0;
     do {
-        v6 = *(uint32_u *)(v2 + v4);
+        v6 = *(uint32_u *)(((char *)(v2)) + v4);
         v7 = v6 == 0;
         v8 = (void *)(v7 ? (uint64_t)v6 : (uint64_t)v5 + v6);
-        if (*(uint8_t *)(v8 + 26) == 1) {
+        if (*(uint8_t *)(((char *)(v8)) + 26) == 1) {
             ((struct class_1463e47f0 *)((struct class_1463e47f0 *)v8))->vf4((uint64_t)(0));
             v5 = *(ptr_u *)&g_14ab83ec0;
             *(uint8_t *)((v7 ? (uint64_t)v6 : (uint64_t)v5 + v6) + 26) = 0;
@@ -60,7 +60,7 @@ int8_t class_1463e47f0::vf4(uint64_t x1)
     uint64_t local_30;
     uint64_t local_28;
 
-    v1 = *(ptr_u *)&g_1485683d8;
+    v1 = ((struct s_140049890_33 *)(*(ptr_u *)&g_1485683d8));
     v2 = (struct s_1432c7910_33 *)this->f0x10_64;
     if (v1 == NULL) {
         v3 = NULL;
@@ -80,8 +80,8 @@ int8_t class_1463e47f0::vf4(uint64_t x1)
                 v8 = (uint64_t)v5 << 2;
                 v9 = 0;
                 for (;;) {
-                    v10 = *(uint32_u *)(v6 + v9);
-                    v11 = v7 + v10;
+                    v10 = *(uint32_u *)(((char *)(v6)) + v9);
+                    v11 = ((struct s_1404a22b0_33 *)(((char *)(v7)) + v10));
                     if (*(uint64_u *)((v10 != 0 ? (uint64_t)v11 : (uint64_t)v10) + 32) == v4) break;
                     v9 = v9 + 4;
                     if (v8 == v9) {
@@ -101,8 +101,8 @@ int8_t class_1463e47f0::vf4(uint64_t x1)
                 v16 = (uint32_t)v12;
                 for (;;) {
                     v17 = (uint32_t)(v15 + v16) >> 1;
-                    v18 = *(uint32_u *)(v13 + ((uint64_t)v17 << 2));
-                    v11 = v14 + v18;
+                    v18 = *(uint32_u *)(((char *)(v13)) + ((uint64_t)v17 << 2));
+                    v11 = ((struct s_1404a22b0_33 *)(((char *)(v14)) + v18));
                     v19 = *(uint64_u *)((v18 != 0 ? (uint64_t)v11 : (uint64_t)v18) + 32);
                     if (v19 == v4) break;
                     if (v19 > v4) {

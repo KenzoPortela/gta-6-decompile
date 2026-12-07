@@ -29,9 +29,9 @@ void sub_143086050(struct class_1463c0050 *a1)
     v2 = (struct s_143086050_33 *)a1->f0x10_64;
     if (v2 != NULL) {
         v3 = v2->f0x9c_32;
-        if ((uint8_t)sub_144da28f0(v3, 32)   != 0) {
-            v4 = sub_144f20050(v3, 32);
-            v5 = (struct s_14297e780_0 *)sub_144f99170(v3, 32);
+        if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_144da28f0)(v3, 32)   != 0) {
+            v4 = ((void * (*)(FD_ANYARGS))sub_144f20050)(v3, 32);
+            v5 = (struct s_14297e780_0 *)((void * (*)(FD_ANYARGS))sub_144f99170)(v3, 32);
             if (((v5 == NULL) | (v4 == 0)) == 0) {
                 sub_14297e810(v5, 0x35232442);
                 sub_14297e780(v5, 0x35232442);

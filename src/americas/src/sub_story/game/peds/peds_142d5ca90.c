@@ -95,7 +95,7 @@ int8_t sub_142d5ca90(struct s_142d5ca90_0 *a1)
         v26 = sub_1450e52e0(v21, 45);
         v27 = (uint32_t)sub_1450e52e0(v23, 45);
         v28 = v27 > (uint32_t)v26 ? v27 : (uint32_t)v26;
-        v29 = sub_144dc06c0(v25 > v28 ? v25 : v28, 45);
+        v29 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)(v25 > v28 ? v25 : v28, 45);
         v1 = ((uint32_t)v29 <= a1->f0xc_32) & ((uint32_t)v29 >= a1->f0x8_32);
     }
     return v1;

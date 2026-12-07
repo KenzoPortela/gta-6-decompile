@@ -23,7 +23,7 @@ void sub_14334ec60(struct s_14334ec60_0 *a1)
     do {
         v5 = *(uint64_u *)(a1->f0x18_64 + v4 + 8);
         if (v5 != 0) {
-            sub_144d9c130(v5, 56);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 56);
         }
         v4 = v4 + 16;
     } while (v3 != v4);

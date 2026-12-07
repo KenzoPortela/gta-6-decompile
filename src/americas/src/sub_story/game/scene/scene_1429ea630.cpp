@@ -17,10 +17,10 @@ struct s_1412d1f00_0 *class_146309d60::vf5()
         return v1;
     }
     if ((v1->f0x148_8 & 1) != 0) {
-        if ((uint8_t)sub_140a813b0(v1) != 0) {
-            return sub_145efc290(v1, 1);
+        if ((uint8_t)sub_140a813b0(((struct s_140032130_34 *)(v1))) != 0) {
+            return ((struct s_1412d1f00_0 *)(sub_145efc290(v1, 1)));
         }
-        return sub_143c61640(v1);
+        return ((struct s_1412d1f00_0 *)(sub_143c61640(v1)));
     }
     return v1;
 }

@@ -293,7 +293,7 @@ int8_t sub_1432eef70(struct s_1432eef70_0 *a1, struct s_1432eef70_1 *a2, struct 
         if (v45 == NULL) {
             return 1;
         }
-        sub_144d9c130(v45,   &v47);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v45,   &v47);
         return 1;
     }
     a3->f0x10_64 = a2->f0x10_64;
@@ -370,6 +370,6 @@ int8_t sub_1432eef70(struct s_1432eef70_0 *a1, struct s_1432eef70_1 *a2, struct 
     v23 = (uint64_t)local_1fc;
 L_b31:
     *(uint32_u *)v23 = v22;
-    sub_14120ddb0(a4, a3, v23,   &v47);
+    ((void (*)(FD_ANYARGS))sub_14120ddb0)(a4, a3, v23,   &v47);
     return 1;
 }

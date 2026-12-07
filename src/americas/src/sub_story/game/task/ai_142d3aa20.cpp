@@ -50,7 +50,7 @@ uint64_t class_146372bf0::vf11(struct s_140001440_32 *a2)
     if (v5 == 0x1ffff) {
         return 0;
     }
-    v6 = *(ptr_u *)&g_14abb6918;
+    v6 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14abb6918));
     v7 = v5 & 0x1ffff;
     v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
     if ((~v8 & v6->f0x30_32) != 0 || (v8 & 0x7fe0000) != (v5 & 0xfffe0000)) {
@@ -62,7 +62,7 @@ uint64_t class_146372bf0::vf11(struct s_140001440_32 *a2)
     }
     v10 = v9 + v7 * v6->f0x8_32;
     if (this->f0x2d_8 != 1) {
-        v11 = *(ptr_u *)&g_14ab56668;
+        v11 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
         v12 = v11->f0x20_64;
         for (;;) {
             if ((uint32_t)v12 == 0x1fffe) {
@@ -85,18 +85,18 @@ uint64_t class_146372bf0::vf11(struct s_140001440_32 *a2)
         if (v19 == NULL) {
             __trap("bp");
         }
-        v20 = v19 + v11->f0x8_32 * (uint32_t)v12;
+        v20 = ((char *)(v19)) + v11->f0x8_32 * (uint32_t)v12;
         if (v11->f0x18_64 != 0) {
             sub_14004c030(v11, v20);
         }
-        ((struct class_1466d8180 *)((struct class_1466d8180 *)v20))->ctor(v2, v10, 0);
+        ((struct class_1466d8180 *)((struct class_1466d8180 *)v20))->ctor(((void *)(v2)), ((void *)(v10)), 0);
         if (this->f0x2c_8 != 1) {
             return (uint64_t)v20;
         }
-        *(uint8_t *)(v20 + 866) = 1;
+        *(uint8_t *)(((char *)(v20)) + 866) = 1;
         return (uint64_t)v20;
     }
-    v21 = *(ptr_u *)&g_14ab56668;
+    v21 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v22 = this->f0x2c_8;
     v23 = v21->f0x20_64;
     for (;;) {
@@ -118,11 +118,11 @@ uint64_t class_146372bf0::vf11(struct s_140001440_32 *a2)
     *(uint32_u *)v29 = *(uint32_u *)v29 | v21->f0x30_32;
     v30 = (void *)v21->f0x0_64;
     if (v30 != NULL) {
-        v20 = v30 + v21->f0x8_32 * (uint32_t)v23;
+        v20 = ((char *)(v30)) + v21->f0x8_32 * (uint32_t)v23;
         if (v21->f0x18_64 != 0) {
             sub_14004c030(v21, v20);
         }
-        ((struct class_1466d7400 *)((struct class_1466d7400 *)v20))->ctor(v10, (uint64_t)((uint32_t)v22 << 15) | 0x102, 1.5f);
+        ((struct class_1466d7400 *)((struct class_1466d7400 *)v20))->ctor(((void *)(v10)), (uint64_t)((uint32_t)v22 << 15) | 0x102, 1.5f);
         return (uint64_t)v20;
     }
     __trap("bp");

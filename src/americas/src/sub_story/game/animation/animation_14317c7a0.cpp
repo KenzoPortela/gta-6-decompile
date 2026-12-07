@@ -42,7 +42,7 @@ void class_1463cf2e0::vf2(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5)
         *(uint64_u *)&local_58[24] = v1;
         *(ptr_u *)&local_38[16] = (void *)sub_1403a85f0;
         *(ptr_u *)&local_38[24] = (void *)sub_140004380;
-        sub_1402e5b80(4, local_38);
+        sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_38)));
     }
     return;
 }

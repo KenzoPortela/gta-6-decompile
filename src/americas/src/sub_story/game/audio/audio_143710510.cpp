@@ -16,7 +16,7 @@ int8_t class_1464fcad0::vf4(struct s_14004dc20_0 *a2)
     void *v3;
     uint32_t v4;
 
-    v1 = sub_144e6ea00(a2, this->f0x14_32);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
     if (v1 == 0) {
         return 0;
     }
@@ -30,7 +30,7 @@ int8_t class_1464fcad0::vf4(struct s_14004dc20_0 *a2)
     }
     v4 = this->f0x18_32;
     if (v4 != 2) {
-        v5 = sub_14161fe70(v3, 0);
+        v5 = ((uint64_t)(sub_14161fe70(v3, 0)));
         if (v5 == v1) {
             return 1;
         }
@@ -38,7 +38,7 @@ int8_t class_1464fcad0::vf4(struct s_14004dc20_0 *a2)
             return 0;
         }
     }
-    v5 = sub_14161fe70(v3, 1);
+    v5 = ((uint64_t)(sub_14161fe70(v3, 1)));
     if (v5 == v1) {
         return 1;
     }

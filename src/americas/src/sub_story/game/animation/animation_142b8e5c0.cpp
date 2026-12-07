@@ -11,7 +11,7 @@ uint64_t class_146337cc0::vf8(uint64_t a2, struct s_140026270_2 *a3)
     uint32_t v2;
     uint64_t v3;
 
-    v1 = (struct s_142b8e5c0_32 *)sub_143626330(this->f0x8_32, this->f0x18_64, a3);
+    v1 = (struct s_142b8e5c0_32 *)sub_143626330(this->f0x8_32, ((struct s_14004a9e0_33 *)(this->f0x18_64)), a3);
     if (v1 == NULL) {
         v2 = 0x3e800000;
         v3 = 0xadd23fff;

@@ -140,7 +140,7 @@ void sub_143453f60(struct class_146404350 *a1)
         v22 = local_db8;
         local_df8 = local_da8;
         local_de8 = v22;
-        sub_1451ae4b0(v21, &local_de8, &local_df8, 0);
+        ((void (*)(FD_ANYARGS))sub_1451ae4b0)(v21, &local_de8, &local_df8, 0);
         *(uint64_u *)&local_880[1104] = 0x800000;
         *(uint64_u *)&local_880[1096] = 0x4103a84;
         *(uint64_u *)&local_880[1112] = 0x80050000;

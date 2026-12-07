@@ -21,11 +21,11 @@ int8_t class_1464eec10::vf6(struct s_14004dc20_0 *a2, void *a3)
     void *v17, *v18;
     uint64_t local_48;
 
-    v1 = sub_144e6ea00(a2, this->f0x10_32);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
     v2 = this->f0x14_32;
     local_48 = v1;
     v3 = (struct s_143a5a490_2 *)sub_144e6ea20(a2, v2);
-    v4 = *(ptr_u *)&g_14ab56668;
+    v4 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v5 = this->f0x18_8;
     v6 = this->f0x19_8;
     v7 = this->f0x1a_8;
@@ -44,7 +44,7 @@ int8_t class_1464eec10::vf6(struct s_14004dc20_0 *a2, void *a3)
             *(uint32_u *)v16 = *(uint32_u *)v16 | v4->f0x30_32;
             v17 = (void *)v4->f0x0_64;
             if (v17 == NULL) break;
-            v18 = v17 + v4->f0x8_32 * (uint32_t)v10;
+            v18 = ((char *)(v17)) + v4->f0x8_32 * (uint32_t)v10;
             if (v4->f0x18_64 != 0) {
                 sub_14004c030(v4, v18);
             }

@@ -68,7 +68,7 @@ uint64_t sub_142d6d7c0(uint32_t a1)
             *(uint16_u *)&g_147c324b0 = 0;
             if (v13 != NULL) {
                 sub_14591efb0(v13);
-                sub_144d9c130(v13, 56);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v13, 56);
             }
             *(uint64_u *)&g_1499748e8 = 0;
             sub_140465670(&g_147c32228);

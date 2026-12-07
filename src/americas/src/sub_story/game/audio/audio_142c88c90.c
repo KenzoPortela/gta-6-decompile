@@ -86,7 +86,7 @@ int32_t sub_142c88c90(struct s_142c88c90_0 *a1, void *a2, uint32_t a3)
                 VCALL(v8, 70)(v8, local_108);
                 v11 = v_fsub32x4(*(uint128_t *)&local_108[16], *(uint128_u *)local_108);
                 v12 = f32_max_x86(as_f32((uint32_t)v11), as_f32((uint32_t)v_shuffle32x4(v11, v11, 1, 1, 3, 3)));
-                class_1462e68f0__vf66((struct class_1462e68f0 *)v1,   &v13);
+                ((struct s_144f2b490_16 * (*)(FD_ANYARGS))class_1462e68f0__vf66)((struct class_1462e68f0 *)v1,   &v13);
                 v10 = f32_fma(v12, 0.5f, as_f32((uint32_t)v13));
                 local_138 = *(uint128_t *)(v8 + 112);
                 sub_144dc3790(&local_138, &local_118);

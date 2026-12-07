@@ -15,16 +15,16 @@ int8_t class_146477e40::vf5()
     uint64_t v1, v2;
 
     class_14647da00__vf5((struct class_14647da00 *)self);
-    if ((uint8_t)sub_14360d980(self->f0x10_64) != 0) {
+    if ((uint8_t)sub_14360d980(((struct s_140214df0_32 *)(self->f0x10_64))) != 0) {
         return 1;
     }
     v1 = sub_14360d9c0(self, 0);
     v2 = sub_14360d9c0(self, 1);
     if ((uint8_t)v1 != 0) {
-        VCALL(&self->f0x18_64, 0)((void *)self + 24, self, *(uint32_u *)&g_148ef8da0, 0);
+        VCALL(&self->f0x18_64, 0)(((char *)((void *)self)) + 24, self, *(uint32_u *)&g_148ef8da0, 0);
     }
     if ((uint8_t)v2 != 0) {
-        VCALL(&self->f0x18_64, 0)((void *)self + 24, self, *(uint32_u *)&g_148ef8dd0, 0);
+        VCALL(&self->f0x18_64, 0)(((char *)((void *)self)) + 24, self, *(uint32_u *)&g_148ef8dd0, 0);
     }
     return 1;
 }
@@ -32,8 +32,8 @@ int8_t class_146477e40::vf5()
 uint64_t class_146477e40::vf6()
 {
     struct class_146477e40 *self = this;
-    VCALL(&self->f0x18_64, 1)((void *)self + 24, self, *(uint32_u *)&g_148ef8da0, 0);
-    return VCALL(&self->f0x18_64, 1)((void *)self + 24, self, *(uint32_u *)&g_148ef8dd0, 0);
+    VCALL(&self->f0x18_64, 1)(((char *)((void *)self)) + 24, self, *(uint32_u *)&g_148ef8da0, 0);
+    return VCALL(&self->f0x18_64, 1)(((char *)((void *)self)) + 24, self, *(uint32_u *)&g_148ef8dd0, 0);
 }
 
 int32_t sub_14360d980(struct s_144db7a60_0 *a1)
@@ -41,7 +41,7 @@ int32_t sub_14360d980(struct s_144db7a60_0 *a1)
     uint64_t rsi;
     uint32_t v1;
 
-    v1 = *(uint32_u *)(sub_144db7a60(a1) + 156);
+    v1 = *(uint32_u *)(((char *)(sub_144db7a60(a1))) + 156);
     if ((uint8_t)sub_144e238f0(v1) != 0) {
         if ((uint8_t)sub_145073ad0(1, 1, 0) != 0) {
             return 0;

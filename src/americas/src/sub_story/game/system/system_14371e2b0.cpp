@@ -41,7 +41,7 @@ int32_t class_1464f5750::vf4(struct s_14004dc20_0 *a2)
     if (v4 == NULL) {
         return 0;
     }
-    v5 = (void *)v4 + 64;
+    v5 = ((char *)((void *)v4)) + 64;
     v6 = 0;
     for (;;) {
         v7 = (uint32_t)sub_144db6280(v4->f0x8_64);

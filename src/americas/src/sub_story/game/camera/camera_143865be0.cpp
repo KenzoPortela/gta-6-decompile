@@ -21,15 +21,15 @@ struct class_146514430 *class_14638aef0::vf1(uint64_t a2, uint32_t a3)
 struct class_146514430 *class_146514430::ctor(uint64_t a2, struct class_14638aef0 *a3, uint32_t a4)
 {
     ((struct class_1465158d0 *)((struct class_1465158d0 *)this))->ctor(a2, a3, a4);
-    this->vt = (void *)&g_146514430;
-    *(v256_u *)((void *)this + 240) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_146514430_vtbl *)((void *)&g_146514430));
+    *(v256_u *)(((char *)((void *)this)) + 240) = v256(0, 0, 0, 0);
     this->f0x110_64 = 0;
     return this;
 }
 
 struct class_1465158d0 *class_1465158d0::ctor(uint64_t a2, struct class_14638aef0 *a3, uint32_t a4)
 {
-    ((struct class_146514310 *)((struct class_146514310 *)this))->ctor(a2, a3, a4);
-    this->vt = (void *)&g_1465158d0;
+    ((struct class_146514310 *)((struct class_146514310 *)this))->ctor(a2, ((struct class_14638ae70 *)(a3)), a4);
+    this->vt = ((struct class_1465158d0_vtbl *)((void *)&g_1465158d0));
     return this;
 }

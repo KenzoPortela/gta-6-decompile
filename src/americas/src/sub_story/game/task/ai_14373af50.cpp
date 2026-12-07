@@ -29,7 +29,7 @@ int32_t class_1463563e0::vf4(struct s_14004dc20_0 *a2)
         if (v3 == NULL) {
             return 0;
         }
-        v4 = sub_1416701e0(v3->f0x12f0_64, v3->f0x12f8_32, this->f0x14_32);
+        v4 = ((uint64_t)(sub_1416701e0(((void *)(v3->f0x12f0_64)), v3->f0x12f8_32, this->f0x14_32)));
         if (v4 != 0) {
             v5 = v2->f0x18cc_32;
             return (uint32_t)(((uint32_t)v5 == *(uint32_u *)v4) & (v5 > -1));

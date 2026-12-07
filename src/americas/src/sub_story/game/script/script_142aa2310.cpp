@@ -25,23 +25,23 @@ int8_t class_14631f2c0::vf8()
     if (v1 == NULL) {
         return v2;
     }
-    v3 = *(ptr_u *)&g_14ab56e38;
+    v3 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
     if (v3 == NULL) {
         return v2;
     }
     v4 = (struct s_142aa2310_33 *)sub_144da6540(v3->f0x9c_32);
     if (v4 == NULL) {
-        v5 = sub_1451dc190(this->f0x30_64);
+        v5 = ((uint64_t)(sub_1451dc190(((struct s_1403222f0_0 *)(this->f0x30_64)))));
         return v5 == 0;
     }
     v6 = (struct s_142aa2310_34 *)v4->f0x1070_64;
     if (v6 == NULL) {
-        v5 = sub_1451dc190(this->f0x30_64);
+        v5 = ((uint64_t)(sub_1451dc190(((struct s_1403222f0_0 *)(this->f0x30_64)))));
         return v5 == 0;
     }
     v7 = v6->f0x14_32;
     if (v7 == 0) {
-        v5 = sub_1451dc190(this->f0x30_64);
+        v5 = ((uint64_t)(sub_1451dc190(((struct s_1403222f0_0 *)(this->f0x30_64)))));
         return v5 == 0;
     }
     if (v7 < 8001) {

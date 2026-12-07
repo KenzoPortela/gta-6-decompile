@@ -27,14 +27,14 @@ int32_t class_1464ee350::vf6(struct s_143734dc0_1 *a2, void *a3)
     uint8_t local_58[16];
 
     v1 = (struct s_143734dc0_32 *)a2->f0x50_64;
-    v2 = (struct s_143734dc0_33 *)sub_144e6ea00(a2, 0);
+    v2 = (struct s_143734dc0_33 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
     if (((v1 == NULL) | (v2 == NULL)) != 0) {
         return 0;
     }
     if (v1->f0x10_32 == 116) {
-        v3 = (void *)sub_1405c7460(*(uint64_u *)(sub_144da10f0(v2->f0x9c_32) + 1632));
+        v3 = (void *)sub_1405c7460(((struct class_146628a10 *)(*(uint64_u *)(sub_144da10f0(v2->f0x9c_32) + 1632))));
         v4 = VCALL(v3, 52)(v3);
-        v5 = *(ptr_u *)&g_14ab56668;
+        v5 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
         v6 = v5->f0x20_64;
         for (;;) {
             if ((uint32_t)v6 == 0x1fffe) break;
@@ -48,7 +48,7 @@ int32_t class_1464ee350::vf6(struct s_143734dc0_1 *a2, void *a3)
                 *(uint32_u *)v12 = *(uint32_u *)v12 | v5->f0x30_32;
                 v13 = (void *)v5->f0x0_64;
                 if (v13 == NULL) break;
-                v14 = v13 + v5->f0x8_32 * (uint32_t)v6;
+                v14 = ((char *)(v13)) + v5->f0x8_32 * (uint32_t)v6;
                 if (v5->f0x18_64 != 0) {
                     sub_14004c030(v5, v14);
                 }
@@ -56,8 +56,8 @@ int32_t class_1464ee350::vf6(struct s_143734dc0_1 *a2, void *a3)
                 v15 = v1->f0xd0_f32;
                 v16 = *(ptr_u *)(sub_144e63d10(v2->f0x9c_32) + 2344);
                 v17 = VCALL(v16, 8)(v16);
-                local_68 = *(uint128_t *)((void *)v1 + 192);
-                ((struct class_1466d42c0 *)((struct class_1466d42c0 *)v14))->ctor(this->f0x10_32, &local_68, insert128(v17, as_u32(as_f32((uint32_t)v17) + v15), 0, 32), local_58);
+                local_68 = *(uint128_t *)(((char *)((void *)v1)) + 192);
+                ((struct class_1466d42c0 *)((struct class_1466d42c0 *)v14))->ctor(this->f0x10_32, &local_68, insert128(v17, as_u32(as_f32((uint32_t)v17) + v15), 0, 32), ((uint64_t)(local_58)));
                 *(ptr_u *)a3 = v14;
                 return (v4 & 0xffffffffffffff00) | 1;
             }

@@ -15,7 +15,7 @@ int8_t class_14671dd80::vf2(struct s_140242850_1 *a2)
     uint8_t v4;
     uint64_t local_10;
 
-    sub_140240750(a2->f0x18_64, &local_10, this->f0x10_32, 1, 0);
+    sub_140240750(((struct class_1463cd830 *)(a2->f0x18_64)), &local_10, this->f0x10_32, 1, 0);
     v1 = (struct s_143152e20_32 *)local_10;
     if (v1 == NULL) {
         return 0;
@@ -26,7 +26,7 @@ int8_t class_14671dd80::vf2(struct s_140242850_1 *a2)
             v3 = v2;
             v4 = __clobbered_rcx;
         } else {
-            v3 = (struct s_144e8f3d0_0 *)sub_144e8f2f0(v2, &g_14ab45dd0);
+            v3 = (struct s_144e8f3d0_0 *)sub_144e8f2f0(v2, ((struct s_140001830_35 *)(&g_14ab45dd0)));
             v4 = (uint8_t)(uint64_t)v3;
         }
         return (v2 != NULL) & v4;

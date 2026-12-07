@@ -36,8 +36,8 @@ void class_1463cdf00::vf1()
             v5 = (struct s_144e25940_0 *)v3->f0x170_64;
             v6 = v3->f0x1a0_64;
             if (sub_144e25940(v5, v6) != 0) {
-                v7 = (struct s_141678f00_0 *)sub_1451e6d40(v2->f0x170_64, v4);
-                sub_141678f00(v7, sub_144e25940(v5, v6)); return;
+                v7 = (struct s_141678f00_0 *)sub_1451e6d40(((struct s_140007c20_0 *)(v2->f0x170_64)), v4);
+                sub_141678f00(v7, ((struct class_146699e40 *)(sub_144e25940(v5, v6)))); return;
             }
         }
     }
