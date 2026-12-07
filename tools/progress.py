@@ -56,24 +56,42 @@ def report():
 
 def source_tree():
     src = os.path.join(ROOT, "src")
-    orig = unsorted = 0
+    sym = os.path.join(ROOT, "tools", "symbols")
+    placed = set()
+    tus = os.path.join(sym, "tus.tsv")
+    if os.path.exists(tus):
+        with open(tus) as f:
+            head = f.readline().rstrip("\n").split("\t")
+            pi, ei = head.index("path"), head.index("evidence")
+            for line in f:
+                v = line.rstrip("\n").split("\t")
+                if v[ei].startswith("placed"):
+                    placed.add(os.path.splitext(v[pi])[0])
+    orig = guessed = unsorted = 0
     if os.path.isdir(src):
         for d, _, files in os.walk(src):
+            rel = os.path.relpath(d, src)
             for f in files:
                 if not f.endswith((".c", ".cc", ".cpp")):
                     continue
-                if os.path.relpath(d, src).split(os.sep)[0] == "unsorted":
+                if rel.split(os.sep)[0] == "unsorted":
                     unsorted += 1
+                elif os.path.splitext(os.path.join(rel, f))[0] in placed:
+                    guessed += 1
                 else:
                     orig += 1
     confirmed = 0
-    sym = os.path.join(ROOT, "tools", "symbols")
     for name in ("rtti_classes.tsv", "paths.tsv", "imports.tsv", "exports.tsv", "xsapi_names.tsv", "xsapi_map.tsv"):
         p = os.path.join(sym, name)
         if os.path.exists(p):
             with open(p) as f:
                 confirmed += sum(1 for line in f if "\tconfirmed\t" in line)
-    return orig, unsorted, confirmed
+    inferred = 0
+    ann = os.path.join(sym, "game.fdproj", "annotations.jsonl")
+    if os.path.exists(ann):
+        with open(ann) as f:
+            inferred = sum(1 for line in f if '"name"' in line and "inferred" in line)
+    return orig, guessed, unsorted, confirmed, inferred
 
 
 def changelog():
@@ -115,10 +133,10 @@ def table(rows, head):
 def main(since, decompiler, blocked, nxt):
     rep = report()
     o = rep["overall"]
-    orig, unsorted, confirmed = source_tree()
+    orig, guessed, unsorted, confirmed, inferred = source_tree()
     status = (f"Covered: {o['covered']}/{o['functions']} functions ({o['coverage_pct']:.2f}%), exact: {o['exact']}, "
               f"avg similarity: {o['avg_similarity']:.2f}%\n"
-              f"Source tree: {orig} files in original paths, {unsorted} in unsorted/, {confirmed} names confirmed\n"
+              f"Source tree: {orig} files in original paths, {guessed} at guessed paths, {unsorted} in unsorted/, {confirmed} names confirmed, {inferred} inferred\n"
               f"Since last: {since}\nDecompiler: {decompiler}\nBlocked: {blocked}\nNext: {nxt}")
     secs = [(k, v["functions"], v["covered"], f"{v['coverage_pct']:.2f}%", v["exact"], f"{v['avg_similarity']:.2f}%",
              f"{v['avg_similarity_covered']:.2f}%") for k, v in rep["sections"].items()]
@@ -153,7 +171,7 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 | Original compiler and flags identified, candidates compared | done: clang 19.1.7 (RSG-LLVM 0.0.105) from `.xbld`; GDK April 2026 Update 5 props confirm `-march=znver2` and `/fp:fast`; upstream LLVM 19.1.7 chosen; `-Os` beat `-O2`, `-ffast-math` scored lower, `-fno-inline-functions` scored higher for whole files |
 | Per-function diff tool and `tools/report` | done |
 | Source traces mined into `tools/symbols/` with confirmed/inferred marks | done: RTTI, imports, exports, paths, `.CRT$XCU` initializers, library matches, and Xbox services source paths from the PC library's debug info (`xsapi_map.tsv`) |
-| Original folder structure and file names | partial: {orig} files at recovered paths, {unsorted} in `unsorted/` |
+| Original folder structure and file names | partial: {orig} files at recovered paths, {guessed} at paths guessed from strings, imports, classes and neighbours (`tools/symbols/places.tsv`), {unsorted} in `unsorted/` |
 | Translation units recovered from `.text` layout | partial: runs joined by calls, shared data and the `.CRT$XCU` initializer table; runs that share an Xbox services source file are merged; still over-split |
 | Original names and naming conventions | partial: RTTI, import and library names used; placeholder names do not follow the original conventions yet |
 | C vs C++, classes, templates, header layout | partial: {cpp_files} C++ files; methods of recovered classes are member functions declared inside their class (`tools/cpp.py`), C++ casts repaired from clang diagnostics (`tools/cppfix.py`); templates not recovered yet |
