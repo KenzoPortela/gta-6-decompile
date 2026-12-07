@@ -22,7 +22,7 @@ int32_t sub_1420411a0(struct s_1420411a0_0 *a1)
     if (v2 == NULL || (void *)v2 == v3 || v3 == NULL || (v2->f0xc0_32 & 4) != 0) {
         return 0;
     }
-    if ((uint8_t)sub_1424b8c70(v1, 1)   != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1424b8c70)(v1, 1)   != 0) {
         v4 = 1;
     } else {
         v5 = (struct s_1420411a0_34 *)sub_140a09cc0(v3->f0x138_64, v3->f0x140_16);

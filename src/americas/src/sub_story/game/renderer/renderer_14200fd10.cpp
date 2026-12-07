@@ -40,14 +40,14 @@ int32_t class_1463decb0::vf17()
     if ((uint8_t)v1 == 0) {
         v5 = v6;
     }
-    v7 = (void *)this + 1920;
+    v7 = ((char *)((void *)this)) + 1920;
     this->f0xeb0_32 = v5;
     v8 = sub_144dacd70();
     v9 = (this->f0xeb4_8 & 0xfd) | ((uint8_t)v8 << 1);
     this->f0xeb4_8 = v9;
-    v10 = (void *)memcpy(v7, (void *)this + 32, 1840);
+    v10 = (void *)memcpy(v7, ((char *)((void *)this)) + 32, 1840);
     if ((*(uint8_t *)&g_1475311d0 & 1) == 0) {
-        v10 = (void *)sub_145408670(  &v11);
+        v10 = (void *)((int32_t (*)(FD_ANYARGS))sub_145408670)(  &v11);
         v12 = this->f0xeb4_8;
         if (!(as_f32((uint32_t)v11) > 0.0f)) {
             v13 = v12 & 0xfb;

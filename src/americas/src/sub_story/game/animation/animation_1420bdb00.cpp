@@ -18,17 +18,17 @@ struct class_1465cfc30 *class_1465cfc30::vf3(uint32_t a2)
     struct s_1420bdb00_33 *v7;
     bool v16;
 
-    this->vt = (void *)&g_1465d2440;
+    this->vt = ((struct class_1465cfc30_vtbl *)((void *)&g_1465d2440));
     v1 = this->f0x20_32;
     if (v1 != 0) {
         v2 = 0;
         v3 = v1;
         do {
-            v4 = *(ptr_u *)(this->f0x18_64 + (v2 << 3));
+            v4 = ((struct s_1420bdb00_32 *)(*(ptr_u *)(this->f0x18_64 + (v2 << 3))));
             if (v4 == NULL) goto continue_b5;
             do {
                 v5 = (struct s_1420bdb00_32 *)v4->f0x10_64;
-                sub_144d9c130(v4, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 24);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = this->f0x20_32;
@@ -47,7 +47,7 @@ struct class_1465cfc30 *class_1465cfc30::vf3(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v7 = *(ptr_u *)&g_14a945390;
+    v7 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a945390));
     v8 = ((uint64_t)this - v7->f0x0_64) / v7->f0x8_32;
     v9 = (*(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2)) & 0xfffe0000) | v8;
     v10 = v9 < 0xfffe0000 ? v9 + 0x20000 : (v8 & 0x1ffff) | 0x20000;

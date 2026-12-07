@@ -68,7 +68,7 @@ float sub_14208ece0(struct class_146545240 *a1, uint32_t a2, uint8_t a3)
         if (sub_144db7a10(a2) == 0 && (v4->f0xa0_8 & 2) != 0) {
             return as_f32(v4->f0x1c_32);
         }
-        sub_144dd13d0(v1,   &v21);
+        ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v1,   &v21);
         if (!(17000.0f > as_f32((uint32_t)v21))) {
             return 1.0f;
         }

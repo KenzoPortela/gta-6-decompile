@@ -247,7 +247,7 @@ void sub_141eb80e0(struct class_1461cf360 *a1, struct s_141eb80e0_1 *a2)
         v28->f0x238_32 = v29;
         v28->f0x228_64 = v35;
         v28->f0x230_64 = (uint64_t)local_5c;
-        sub_1452718b0(v28, 8, 72, 4);
+        ((void (*)(FD_ANYARGS))sub_1452718b0)(v28, 8, 72, 4);
         v41 = *(uint32_u *)local_74;
         while (v41 != 8) {
             Sleep(1);

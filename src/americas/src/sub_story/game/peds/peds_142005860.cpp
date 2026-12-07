@@ -17,7 +17,7 @@ uint64_t class_1463d75f0::vf9()
         v3 = ((uint64_t)v1 << 1) - 2;
         v4 = 0;
         for (;;) {
-            v5 = ((struct class_1463d74d0 *)((struct class_1463d74d0 *)sub_145297a90(*(uint16_u *)(v2 + v4))))->vf8();
+            v5 = ((struct class_1463d74d0 *)((struct class_1463d74d0 *)sub_145297a90(*(uint16_u *)(((char *)(v2)) + v4))))->vf8();
             if ((uint8_t)v5 == 0) {
                 return v5;
             }

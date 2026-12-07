@@ -23,7 +23,7 @@ int32_t class_1463f5150::vf1(struct s_140145360_1 *a2)
     v2 = (void *)a2->f0x80_64;
     v3 = 0;
     for (;;) {
-        v4 = *(ptr_u *)(v2 + (v3 << 3));
+        v4 = ((struct s_1420131e0_32 *)(*(ptr_u *)(((char *)(v2)) + (v3 << 3))));
         if (v4 != NULL) {
             v5 = v1;
             break;
@@ -43,7 +43,7 @@ int32_t class_1463f5150::vf1(struct s_140145360_1 *a2)
                 v10 = (uint32_t)v7 << 2;
                 v11 = 0;
                 do {
-                    if (*(uint32_u *)(v8 + v11) == v9) {
+                    if (*(uint32_u *)(((char *)(v8)) + v11) == v9) {
                         ((struct class_1463f31c0 *)(this))->sub_140a0ef30(v6->f0x0_32);
                         v5 = a2->f0x88_32;
                         break;
@@ -61,7 +61,7 @@ int32_t class_1463f5150::vf1(struct s_140145360_1 *a2)
             if (v3 >= (int32_t)v5) {
                 return v5;
             }
-            v4 = *(ptr_u *)(v12 + (v13 << 3) + 8);
+            v4 = ((struct s_1420131e0_32 *)(*(ptr_u *)(((char *)(v12)) + (v13 << 3) + 8)));
             if (v4 != NULL) break;
             v13 = v3;
         }

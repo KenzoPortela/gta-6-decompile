@@ -152,7 +152,7 @@ int32_t sub_1420cec30(struct s_1420cec30_0 *a1, void *a2, void *a3, void *a4, ui
         v51 = v44 + 46;
         v52 = *(uint16_u *)v51;
         v53 = *(uint128_t *)(g_1466dea90 + ((uint32_t)*(uint8_t *)(v44 + 50) << 4));
-        sub_14541a640(a1, 0,   &v54);
+        ((struct s_14541a640_16 * (*)(FD_ANYARGS))sub_14541a640)(a1, 0,   &v54);
         v55 = (uint32_t)v54;
         v56 = v_fmax_x86_32x4(v_shuffle32x4(v55, v55, 0, 0, 0, 0), v_fmul32x4(v_sitof32x4(v_zext8to32x4((uint32_t)v52)), u128(0x3d8000003d800000, 0x3d8000003d800000)));
         if ((*(uint8_t *)(v17->f0x528_64 + 32) & 2) != 0) {
@@ -202,14 +202,14 @@ int32_t sub_1420cec30(struct s_1420cec30_0 *a1, void *a2, void *a3, void *a4, ui
             v76 = v_fadd32x4(v_shuffle32x4(v75, v75, 0, 2, 4, 6), v_shuffle32x4(v75, v75, 1, 3, 5, 7));
             if (0.0f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v76, v76, 0, 2, 4, 6), v_shuffle32x4(v76, v76, 1, 3, 5, 7)))) {
                 v77 = (uint128_t)as_u32(f32_fma(0.0625f, (float)(int32_t)(uint32_t)*(uint8_t *)v51, 0.1f));
-                sub_14060a900(v66, v77, 144);
+                ((int32_t (*)(FD_ANYARGS))sub_14060a900)(v66, v77, 144);
                 *(uint128_t *)(a2 + ((uint64_t)(*(uint32_u *)a3 - 2) << 4)) = v_fmuladd32x4(v_fneg32x4(v73), v_shuffle32x4(v77, v77, 0, 0, 0, 0), v67);
             }
             v78 = v_shuffle32x4(v_fmul32x4(v74, v_fsub32x4(v68, v45)), 0, 0, 1, 2, 7);
             v79 = v_fadd32x4(v_shuffle32x4(v78, v78, 0, 2, 4, 6), v_shuffle32x4(v78, v78, 1, 3, 5, 7));
             if (0.0f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v79, v79, 0, 2, 4, 6), v_shuffle32x4(v79, v79, 1, 3, 5, 7)))) {
                 v80 = (uint128_t)as_u32(f32_fma(0.0625f, (float)(int32_t)(uint32_t)*(uint8_t *)(v44 + 47), 0.1f));
-                sub_14060a8c0(v66, v80, 144);
+                ((int32_t (*)(FD_ANYARGS))sub_14060a8c0)(v66, v80, 144);
                 *(uint128_t *)(a4 + ((uint64_t)(*(uint32_u *)v2 - 2) << 4)) = v_fmuladd32x4(v_shuffle32x4(v80, v80, 0, 0, 0, 0), v73, v67);
             }
         }

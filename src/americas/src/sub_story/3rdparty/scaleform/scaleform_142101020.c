@@ -23,12 +23,12 @@ __regs_t sub_142101020(struct s_142101020_0 *a1, uint64_t a2, void *a3, uint32_t
     v1 = a4;
     if ((uint64_t)((int64_t)(a2 - (uint64_t)a3 + 32) >> 5) <= v1) {
         sub_1417f52e0(local_20, 2006, *(uint64_u *)(a1->f0x10_64 + 536));
-        sub_145b86540(a1, local_20,   &v2,   &v3);
+        ((void (*)(FD_ANYARGS))sub_145b86540)(a1, local_20,   &v2,   &v3);
         v4 = *(ptr_u *)&local_20[8];
         v5 = v4->f0x18_32;
         v4->f0x18_32 = v5 - 1;
         if (v5 == 1) {
-            sub_140d0a190(v4, __noarg,   &v3,   &v2);
+            ((struct s_140d0a190_0 * (*)(FD_ANYARGS))sub_140d0a190)(v4, __noarg,   &v3,   &v2);
         }
     } else {
         v6 = (struct s_142101020_32 *)a1->f0x58_64;

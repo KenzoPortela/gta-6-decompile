@@ -15,7 +15,7 @@ int32_t class_1465f4d30::vf4()
     if (v1 != 0) {
         v2 = v1;
     } else {
-        v2 = sub_144e59e00(*(uint64_u *)&g_14a923120);
+        v2 = sub_144e59e00(((struct s_14005b720_0 *)(*(uint64_u *)&g_14a923120)));
         this->f0x8_16 = v2;
     }
     return v2;

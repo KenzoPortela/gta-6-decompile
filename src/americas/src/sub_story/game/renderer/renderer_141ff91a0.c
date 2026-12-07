@@ -9,7 +9,7 @@ float sub_141ff91a0(uint32_t a1, uint8_t a2, float a3, float a4, uint32_t a5)
     uint128_t v2, v7, v10, v11, v13, v15, v17;
 
     v1 = as_f32(a5);
-    sub_144fe3520(a1, a2,   &v2);
+    ((uint64_t (*)(FD_ANYARGS))sub_144fe3520)(a1, a2,   &v2);
     v3 = f32_max_x86(v1 + -1.0f, 0.0f);
     v4 = a3 - a4;
     v5 = as_f32((uint32_t)v2) * v3;

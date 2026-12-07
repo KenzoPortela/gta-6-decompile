@@ -183,7 +183,7 @@ void *sub_142039fc0(struct s_142039fc0_0 *a1, void *a2, struct s_142039fc0_2 *a3
     } else {
         v70 = f32_min_x86(v67, v27);
     }
-    sub_141a58220(a1, &local_198, local_1b8, &local_1c8,   &v72);
+    ((void (*)(FD_ANYARGS))sub_141a58220)(a1, &local_198, local_1b8, &local_1c8,   &v72);
     v73 = v_fsub32x4(v12, *(uint128_u *)local_1b8);
     v74 = a1->f0x30_8;
     v75 = v_fmul32x4(v73, v73);

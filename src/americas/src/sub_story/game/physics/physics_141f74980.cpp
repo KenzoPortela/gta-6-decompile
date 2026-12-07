@@ -28,7 +28,7 @@ void class_1461d94a0::vf68(uint64_t a2, uint64_t a3)
             v2 = v1->f0x30_8;
             v3 = (struct s_1407e3090_0 *)sub_1453df200(v2);
             if (v3 != NULL) {
-                v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v2 << 3));
+                v4 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v2 << 3))));
                 v5 = (uint32_t)(((uint64_t)v1 - v4->f0x0_64) / v4->f0x8_32) & 0x1ffff;
                 v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
                 *(ptr_u *)local_38 = local_44;

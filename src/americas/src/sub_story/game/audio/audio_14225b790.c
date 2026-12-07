@@ -47,7 +47,7 @@ struct s_14225b790_0 *sub_14225b790(struct s_14225b790_0 *a1, uint32_t a2)
     }
     sub_14225ba30((void *)a1 + 8);
     if (a2 != 0) {
-        sub_144d9c130(a1, 88);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 88);
     }
     return a1;
 }

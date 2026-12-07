@@ -51,6 +51,6 @@ void class_146397030::vf3(struct s_141fe6980_1 *a2)
         local_38 = 0x66426219;
         v6 = (uint64_t)&local_2c;
     }
-    sub_140a28620(v5, v6, v1, v4, local_38);
+    sub_140a28620(v5, ((void *)(v6)), v1, v4, local_38);
     return;
 }

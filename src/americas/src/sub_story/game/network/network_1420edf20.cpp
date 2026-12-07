@@ -24,19 +24,19 @@ int32_t class_146600b90::vf4(struct s_14004dc20_0 *a2)
     if ((uint8_t)sub_1452cbad0(v1->f0x9c_32) == 0) {
         return 0;
     }
-    sub_145324580(local_28, v1);
-    v2 = (struct s_1420edf20_33 *)sub_145324560(local_28);
+    sub_145324580(((struct s_140d885d0_0 *)(local_28)), v1);
+    v2 = (struct s_1420edf20_33 *)sub_145324560(((struct s_140d885d0_0 *)(local_28)));
     if (v2 != NULL) {
         v3 = v2->f0x20_32;
         v4 = this->f0x14_32;
         if (((v4 > -1) & (v3 < v4)) == 0) {
             v5 = this->f0x18_32;
             v6 = ((uint64_t)this & 0xffffffffffffff00) | ((v3 <= v5) | (v5 < 0));
-            sub_145324a90(local_28);
+            sub_145324a90(((struct s_140006c10_32 *)(local_28)));
             return v6;
         }
     }
     v6 = 0;
-    sub_145324a90(local_28);
+    sub_145324a90(((struct s_140006c10_32 *)(local_28)));
     return v6;
 }

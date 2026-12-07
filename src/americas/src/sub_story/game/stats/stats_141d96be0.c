@@ -120,7 +120,7 @@ int32_t sub_141d96be0(struct s_141d96be0_0 *a1)
     v33 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v32 << 3));
     v34 = (uint32_t)(((uint64_t)v25 - v33->f0x0_64) / v33->f0x8_32) & 0x1ffff;
     a1->f0x4_32 = (((uint32_t)v32 & 0x1f) << 17) | v34 | ((*(uint32_u *)(v33->f0x28_64 + ((uint64_t)v34 << 2)) << 5) & 0xffc00000);
-    v35 = (struct s_141d96be0_38 *)sub_144ed2270(a1->f0x0_32, 0);
+    v35 = (struct s_141d96be0_38 *)((void * (*)(FD_ANYARGS))sub_144ed2270)(a1->f0x0_32, 0);
     if (v35 != NULL && (v35->f0x0_32 == *(uint32_u *)local_68 || v35->f0x8_64 == v7)) {
         v36 = *(uint8_t *)v31;
         v37 = v35->f0x4_32;

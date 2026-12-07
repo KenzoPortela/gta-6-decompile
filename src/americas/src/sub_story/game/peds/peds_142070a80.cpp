@@ -11,17 +11,17 @@ int8_t class_146526800::vf2()
     uint8_t v5, v6, v8, v10, v13, v15, v17, v18, v19, v20, v21;
     bool v11, v14, v16;
 
-    v1 = (void *)this + 32;
+    v1 = ((char *)((void *)this)) + 32;
     this->f0xa420_8 = 1;
     v2 = 0;
     do {
-        v3 = v1 + v2 * 1312;
-        v4 = v3 + 205;
+        v3 = ((char *)(v1)) + v2 * 1312;
+        v4 = ((char *)(v3)) + 205;
         if ((uint8_t)(*(uint8_t *)v4 - 3) < 2) {
-            *(uint32_u *)(v3 + 8) = 0;
+            *(uint32_u *)(((char *)(v3)) + 8) = 0;
             *(uint8_t *)v4 = 0;
-            *(uint8_t *)(v3 + 206) = 0;
-            *(uint64_u *)(v3 + 184) = 0x1ffff0001ffff;
+            *(uint8_t *)(((char *)(v3)) + 206) = 0;
+            *(uint64_u *)(((char *)(v3)) + 184) = 0x1ffff0001ffff;
         }
         v5 = atomic_cas8((uint64_t)v4, 0, 1);
         if ((uint8_t)-v5 == 0) goto continue_b3;
@@ -55,20 +55,20 @@ int8_t class_146526800::vf2()
             if (v18 != 0) {
                 v7 = (v12 & 0xffffffffffffff00) | v17;
             } else {
-                *(uint32_u *)(v3 + 8) = 0;
+                *(uint32_u *)(((char *)(v3)) + 8) = 0;
                 v19 = atomic_xchg8((uint64_t)v4, 0);
-                *(uint8_t *)(v3 + 206) = 0;
-                *(uint64_u *)(v3 + 184) = 0x1ffff0001ffff;
+                *(uint8_t *)(((char *)(v3)) + 206) = 0;
+                *(uint64_u *)(((char *)(v3)) + 184) = 0x1ffff0001ffff;
                 v7 = v19;
             }
         } while (*(uint8_t *)v4 != 0);
         v20 = atomic_cas8((uint64_t)v4, 0, 1);
     continue_b3:
         VCALL(v3, 1)(v3);
-        *(uint64_u *)(v3 + 8) = 0x800000000;
+        *(uint64_u *)(((char *)(v3)) + 8) = 0x800000000;
         v21 = atomic_xchg8((uint64_t)v4, 0);
-        *(uint8_t *)(v3 + 206) = 0;
-        *(uint64_u *)(v3 + 184) = 0x1ffff0001ffff;
+        *(uint8_t *)(((char *)(v3)) + 206) = 0;
+        *(uint64_u *)(((char *)(v3)) + 184) = 0x1ffff0001ffff;
         v2 = v2 + 1;
         rdx = __clobbered_rdx;
     } while (v2 != 32);

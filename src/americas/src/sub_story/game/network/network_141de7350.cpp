@@ -13,7 +13,7 @@ struct class_14652e090 *class_14652e090::ctor()
     uint8_t local_68[53];
     uint8_t local_33[35];
 
-    sub_144fc2180(0, "Task Tuning");
+    sub_144fc2180(0, ((void *)("Task Tuning")));
     *(uint32_u *)&local_68[48] = 0x59cbc2c9;
     *(uint64_u *)&local_68[32] = 0xb4b5bfbdaebeb58f;
     *(uint64_u *)&local_68[40] = 0xb6a873c0c0b9c3af;
@@ -26,7 +26,7 @@ struct class_14652e090 *class_14652e090::ctor()
         v1 = v1 + 1;
         v2 = v2 - 1;
     } while (v1 != 20);
-    this->vt = (void *)&g_146727710;
+    this->vt = ((struct class_14652e090_vtbl *)((void *)&g_146727710));
     this->f0x8_32 = 0xd64e6bde;
     sub_141279100(this, local_33, 1);
     if (*(uint8_t *)&local_68[52] == 1) {
@@ -36,6 +36,6 @@ struct class_14652e090 *class_14652e090::ctor()
             v4 = v4 + 1;
         } while (v4 != 0);
     }
-    this->vt = (void *)&g_14652e090;
+    this->vt = ((struct class_14652e090_vtbl *)((void *)&g_14652e090));
     return this;
 }

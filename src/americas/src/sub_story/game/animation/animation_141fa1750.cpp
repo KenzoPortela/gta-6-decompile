@@ -17,7 +17,7 @@ struct class_146225470 *class_146225470::ctor_2(struct s_14007c4d0_32 *a2, uint3
     ((struct class_146209880 *)((struct class_146209880 *)self))->ctor();
     *(uint128_u *)&self->f0xa0_32 = 0;
     self->f0x10_32 = 0x4b5556da;
-    self->vt = (void *)&g_146225470;
+    self->vt = ((struct class_146225470_vtbl *)((void *)&g_146225470));
     self->f0xa0_32 = a2->f0x0_32;
     self->f0xa4_32 = a2->f0x4_32;
     self->f0xa8_32 = a2->f0x8_32;

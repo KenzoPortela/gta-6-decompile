@@ -8,11 +8,11 @@ void sub_142078220(uint64_t a1, struct class_14652b658 *a2)
 {
     if (a2 != NULL) {
         ((struct class_14652a428 *)((struct class_14652a428 *)a2))->ctor();
-        a2->vt = (void *)&g_14652b658;
+        a2->vt = ((struct class_14652b658_vtbl *)((void *)&g_14652b658));
         a2->f0x30_32 = 0;
         a2->f0x50_64 = 0;
         a2->f0x58_32 = 0;
-        *(uint128_u *)((void *)a2 + 56) = 0;
+        *(uint128_u *)(((char *)((void *)a2)) + 56) = 0;
         a2->f0x48_8 = 1;
         a2->f0x60_32 = 0;
     }

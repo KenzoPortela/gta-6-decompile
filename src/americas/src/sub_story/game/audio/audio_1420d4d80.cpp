@@ -19,10 +19,10 @@ void class_1465f8980::vf15()
     }
     v3 = 0;
     do {
-        v4 = *(uint16_u *)((void *)this + (v3 << 1) + 180);
+        v4 = *(uint16_u *)(((char *)((void *)this)) + (v3 << 1) + 180);
         if (v4 != 0xffff) {
             v5 = (void *)(v4 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8));
-            sub_144de2690(v5);
+            sub_144de2690(((struct class_1465f7e20 *)(v5)));
             v2 = this->f0x224_8;
         }
         v3 = v3 + 1;

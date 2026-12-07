@@ -63,7 +63,7 @@ uint128_t sub_141e249a0(void *a1, uint64_t a2, uint8_t a3, uint8_t a4, uint8_t a
     }
     v9 = (struct s_140070620_0 *)sub_144d9f7c0(v5->f0x9c_32);
     if (v9 != NULL) {
-        return sub_140070290(v9);
+        return ((uint64_t (*)(FD_ANYARGS))sub_140070290)(v9);
     }
 L_b5:
     v10 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v7, v7, 4, 12, 5, 13, 6, 14, 7, 15), 16));

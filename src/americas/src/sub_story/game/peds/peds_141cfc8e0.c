@@ -161,7 +161,7 @@ L_b19:
     }
 break_b29:
     v53 = *(uint32_u *)(v36 != -1 ? (v36 == -1 ? 0 : (uint64_t)(v36 >> 4) * 208 + (uint64_t)v37 + (uint64_t)(v36 & 0xf) * 12 + 16) + 8 : (uint64_t)&g_147bc51c8);
-    sub_144d9dab0(&g_149df78b0, __noarg);
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149df78b0, __noarg);
     sub_142999c70(a1, v53, 0, 0, 0, 0);
     return;
 }

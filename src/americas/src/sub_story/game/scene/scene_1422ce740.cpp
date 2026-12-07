@@ -20,6 +20,6 @@ int8_t class_1461a6d30::vf7()
     local_39 = 0;
     *(ptr_u *)&local_38[8] = &local_39;
     *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-    sub_1450556f0(this, local_28);
+    sub_1450556f0(this, ((uint64_t)(local_28)));
     return local_39;
 }

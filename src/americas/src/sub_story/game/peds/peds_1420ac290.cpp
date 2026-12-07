@@ -15,7 +15,7 @@ int8_t class_14659fed0::vf56(uint64_t a2, struct s_14100aec0_32 *a3)
     v1 = this->f0x28_8;
     v2 = (rax & 0xffffffffffffff00) | v1;
     if (v1 == 1) {
-        sub_140c10480(sub_14019ae30(a3->f0x8_64, a2));
+        sub_140c10480(((struct s_140055dd0_32 *)(sub_14019ae30(((struct s_14004bc60_32 *)(a3->f0x8_64)), ((void *)(a2))))));
         v2 = v2;
     }
     return (uint8_t)v2 ^ 1;

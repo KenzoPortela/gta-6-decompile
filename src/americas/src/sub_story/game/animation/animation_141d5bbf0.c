@@ -197,7 +197,7 @@ void sub_141d5bbf0(struct s_141d5bbf0_0 *a1)
         v66 = a1->f0x54_f32;
         v67 = v65 | a1->f0x58_64;
         if (!(v66 >= 0.0f)) {
-            class_1462e68f0__vf66((struct class_1462e68f0 *)v26,   &v68);
+            ((struct s_144f2b490_16 * (*)(FD_ANYARGS))class_1462e68f0__vf66)((struct class_1462e68f0 *)v26,   &v68);
         } else {
             v68 = (uint128_t)as_u32(v66);
         }

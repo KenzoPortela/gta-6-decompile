@@ -261,7 +261,7 @@ uint64_t sub_141c6ee90(struct class_146722510 *a1, struct s_144f64640_0 *a2)
     v101 = v100 ? (uint64_t)&g_1467224e0 : (uint64_t)&g_146722350;
     v102 = v100 ? (uint64_t)&g_1467224d0 : (uint64_t)&g_146722340;
     v103 = v100 ? (uint64_t)&g_1467224c0 : (uint64_t)&g_146722330;
-    v104 = sub_141c6edd0(*(uint8_t *)&local_6a8[39], 128, v98);
+    v104 = ((int32_t (*)(FD_ANYARGS))sub_141c6edd0)(*(uint8_t *)&local_6a8[39], 128, v98);
     v105 = *(uint128_t *)v102;
     v106 = *(uint128_t *)v103;
     *(uint128_t *)local_1e8 = v17;
@@ -863,11 +863,11 @@ void sub_141c711c0(struct s_141c711c0_0 *a1, struct s_141c711c0_1 *a2, struct s_
 
     v1 = a1->f0x4_32;
     v2 = a1->f0x8_32;
-    sub_144fb8420(a1->f0x0_32, a2->f0x0_32, a3->f0x0_32,   &v3);
+    ((uint128_t (*)(FD_ANYARGS))sub_144fb8420)(a1->f0x0_32, a2->f0x0_32, a3->f0x0_32,   &v3);
     a1->f0x0_32 = v3;
-    sub_144fb8420(v1, a2->f0x4_32, a3->f0x4_32,   &v4);
+    ((uint128_t (*)(FD_ANYARGS))sub_144fb8420)(v1, a2->f0x4_32, a3->f0x4_32,   &v4);
     a1->f0x4_32 = v4;
-    sub_144fb8420(v2, a2->f0x8_32, a3->f0x8_32,   &v5);
+    ((uint128_t (*)(FD_ANYARGS))sub_144fb8420)(v2, a2->f0x8_32, a3->f0x8_32,   &v5);
     a1->f0x8_32 = v5;
     return;
 }

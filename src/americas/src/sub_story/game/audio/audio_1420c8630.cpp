@@ -13,7 +13,7 @@ int32_t class_1465e2860::vf16(struct s_1420c8630_1 *a2)
     uint64_t v5;
 
     v1 = this->f0x30_f32;
-    v2 = (uint16_t)sub_14536c1f0(*(uint64_u *)(a2->f0x3b30_64 + 16));
+    v2 = (uint16_t)sub_14536c1f0(((void *)(*(uint64_u *)(a2->f0x3b30_64 + 16))));
     v3 = (int32_t)v2 - 1;
     if (v2 != 1) {
         v4 = 0;

@@ -148,7 +148,7 @@ L_b15:
     }
 L_b25:
     if ((uint8_t)sub_140d8aa30(v11, 0) == 0) {
-        if ((uint8_t)sub_141a61f30(v11, 0)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_141a61f30)(v11, 0)   == 0) {
             if (((uint8_t)v3 & v14) != 1) {
                 if ((v15 & v10) != 1) {
                     v12 = 0;

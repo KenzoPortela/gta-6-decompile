@@ -53,7 +53,7 @@ int32_t class_1463dc840::vf3(uint32_t a2)
                 v11 = (void *)sub_144f97130(v10);
             }
             memcpy(v11, v8, v9);
-            v12 = v11 + v9;
+            v12 = ((char *)(v11)) + v9;
             this->f0x68_64 = (uint64_t)v12 + 1;
             *(ptr_u *)this->f0x20_64 = v11;
             *(ptr_u *)this->f0x40_64 = v12;
@@ -73,13 +73,13 @@ int32_t class_1463dc840::vf3(uint32_t a2)
             v16 = this->f0x70_32;
             if (((uint8_t)v16 & 1) != 0) {
                 if (v9 >= 4096) {
-                    v17 = v8 - 8;
+                    v17 = ((char *)(v8)) - 8;
                     v8 = *(ptr_u *)v17;
                     if ((uint64_t)v17 - (uint64_t)v8 > 31) {
                         _invalid_parameter_noinfo_noreturn();
                     }
                 }
-                sub_144d9c130(v8);
+                sub_144d9c130(((uint64_t)(v8)));
                 v18 = this->f0x70_32;
             } else {
                 v18 = v16;
@@ -89,7 +89,7 @@ int32_t class_1463dc840::vf3(uint32_t a2)
             *(uint32_u *)v19 = *(uint32_u *)v19 - 1;
             v20 = (void *)this->f0x40_64;
             v21 = *(ptr_u *)v20;
-            *(ptr_u *)v20 = v21 + 1;
+            *(ptr_u *)v20 = ((char *)(v21)) + 1;
             *(uint8_t *)v21 = a2;
         }
         v1 = a2;

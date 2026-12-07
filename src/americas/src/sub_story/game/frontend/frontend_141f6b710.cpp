@@ -12,6 +12,6 @@ void sub_141f6b710(struct s_141f6b710_0 *a1)
     ((struct class_146315380 *)((struct class_146315380 *)local_28))->ctor(a1);
     *(ptr_u *)local_28 = (void *)&g_1461af280;
     *(uint8_t *)&local_28[16] = 0;
-    sub_140c80cb0(a1->f0x78_64, local_28);
+    sub_140c80cb0(((struct s_140669d40_32 *)(a1->f0x78_64)), ((uint64_t)(local_28)));
     return;
 }

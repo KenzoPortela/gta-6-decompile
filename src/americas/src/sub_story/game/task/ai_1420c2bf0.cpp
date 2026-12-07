@@ -11,11 +11,11 @@ uint64_t class_1465c8a60::vf4()
 {
     uint64_t v1, v2;
 
-    v1 = sub_144db7a60(this->f0x10_64) + 156;
-    v2 = sub_144d9f7c0(*(uint32_u *)v1);
+    v1 = ((uint64_t)(((char *)(sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64))))) + 156));
+    v2 = ((uint64_t)(sub_144d9f7c0(*(uint32_u *)v1)));
     if (v2 != 0) {
-        sub_14118c4a0(v2 + 8144, this, 0);
-        v2 = sub_144e371c0(*(uint32_u *)v1);
+        sub_14118c4a0(((struct s_140030170_0 *)(v2 + 8144)), this, 0);
+        v2 = ((uint64_t)(sub_144e371c0(*(uint32_u *)v1)));
         if (v2 != 0) {
             *(uint8_t *)(v2 + 98) = 1;
         }

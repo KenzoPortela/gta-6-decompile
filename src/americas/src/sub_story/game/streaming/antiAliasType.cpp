@@ -22,7 +22,7 @@ void class_1461b6690::vf7()
         this->f0x60_f32 = this->f0x60_f32 - *(float_u *)&g_14a943794;
     }
     sub_14233e330(this);
-    sub_14233e390(this->f0x30_64); return;
+    sub_14233e390(((struct s_140669d40_32 *)(this->f0x30_64))); return;
 }
 
 uint64_t class_1461b6690::vf8(struct class_1463178b0 *a2)
@@ -33,7 +33,7 @@ uint64_t class_1461b6690::vf8(struct class_1463178b0 *a2)
     sub_140591570(local_1c);
     v1 = a2->vt->vf0(a2, local_1c);
     if ((uint8_t)v1 != 0) {
-        v1 = sub_14233e470(this, a2->f0x10_64);
+        v1 = sub_14233e470(this, ((struct s_14052fd40_0 *)(a2->f0x10_64)));
     }
     return v1;
 }
@@ -51,28 +51,28 @@ void class_1461b6690::vf13()
     struct class_1461b6690 *self = this;
     uint128_t v1, v2, v3, v4, v5, v6, v7;
 
-    sub_14233e240(self->f0x48_32,   &v1);
+    ((void (*)(FD_ANYARGS))sub_14233e240)(self->f0x48_32,   &v1);
     self->f0x64_32 = v1;
-    sub_14233e240(self->f0x4c_32,   &v2);
+    ((void (*)(FD_ANYARGS))sub_14233e240)(self->f0x4c_32,   &v2);
     self->f0x68_32 = v2;
-    sub_14233e240(self->f0x44_32,   &v3);
+    ((void (*)(FD_ANYARGS))sub_14233e240)(self->f0x44_32,   &v3);
     self->f0x70_32 = v3;
-    sub_14233e240(self->f0x50_32,   &v4);
+    ((void (*)(FD_ANYARGS))sub_14233e240)(self->f0x50_32,   &v4);
     self->f0x74_32 = v4;
-    sub_14233e240(self->f0x54_32,   &v5);
+    ((void (*)(FD_ANYARGS))sub_14233e240)(self->f0x54_32,   &v5);
     self->f0x78_32 = v5;
     v6 = self->f0x70_32;
     v7 = v_shuffle32x4(*(uint128_u *)&self->f0x74_32, v5, 0, 4, 2, 3);
     self->f0x7c_64 = (uint64_t)v_fcmp_uge32x4(v_fmax_x86_32x4(v7 ^ u128(0x8000000080000000, 0x8000000080000000), v7), u128(0x358637bd358637bd, 0x358637bd358637bd)) & (uint64_t)v_fdiv32x4(v_shuffle32x4(v6, v6, 0, 0, 0, 0), v7);
     sub_14233e290(self);
-    sub_141601be0(self); return;
+    sub_141601be0(((struct class_1461b4570 *)(self))); return;
 }
 
 void sub_14233e240(uint32_t a1)
 {
     if (a1 != 0) {
         sub_144ec8b40();
-        (void)(sub_140591f60(sub_141cc8300(), a1) == 0);
+        (void)(sub_140591f60(((struct s_1455aabc0_0 *)(sub_141cc8300())), a1) == 0);
     }
     return;
 }
@@ -109,7 +109,7 @@ uint64_t sub_14233e300(struct s_14233e300_0 *a1)
     a1->f0x58_32 = 0xffffffff;
     a1->f0x60_32 = 0;
     sub_14233e330(a1);
-    return sub_14233e390(a1->f0x30_64);
+    return sub_14233e390(((struct s_140669d40_32 *)(a1->f0x30_64)));
 }
 
 void sub_14233e330(struct s_14233e330_0 *a1)
@@ -130,7 +130,7 @@ void sub_14233e330(struct s_14233e330_0 *a1)
 
 uint64_t sub_14233e390(struct s_14530dc70_0 *a1)
 {
-    return sub_14076c100(sub_14530dc70(a1), 32);
+    return sub_14076c100(((struct s_14050c330_0 *)(sub_14530dc70(a1))), 32);
 }
 
 int8_t sub_14233e3b0(struct s_14233e3b0_0 *a1)
@@ -150,7 +150,7 @@ void sub_14233e3e0(struct s_14233e3e0_0 *a1)
     v1 = a1->f0x58_32;
     v2 = v1 + 1;
     a1->f0x58_32 = v2;
-    sub_14233e450(a1,   &v3);
+    ((int8_t (*)(FD_ANYARGS))sub_14233e450)(a1,   &v3);
     a1->f0x5c_32 = v3;
     if ((uint8_t)sub_14233e460(((uint64_t)a1 & 0xffffffffffffff00) | a1->f0x42_8, v2, (uint8_t)v1 & 1) == 0) {
         v4 = as_f32((uint32_t)v3) + a1->f0x84_f32;
@@ -163,7 +163,7 @@ void sub_14233e3e0(struct s_14233e3e0_0 *a1)
 
 int8_t sub_14233e450(void *a1)
 {
-    return *(int32_u *)(a1 + 88) > 0;
+    return *(int32_u *)(((char *)(a1)) + 88) > 0;
 }
 
 int8_t sub_14233e460(uint8_t a1, int32_t a2, uint8_t a3)
@@ -188,18 +188,18 @@ int32_t sub_14233e470(struct s_14233e470_0 *a1, struct s_1405949f0_0 *a2)
         v2 = a1->f0x58_32;
         if (v2 < 0) {
             v3 = 0;
-            sub_1410db410(a2, "scrollH", f32_to_i32_trunc(as_f32((uint32_t)v_select32x4(insert128(v3, (uint32_t)-(int32_t)(as_f32((uint32_t)v3) < 0.0f), 0, 32), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000))) + as_f32((uint32_t)v3)), 0);
+            sub_1410db410(a2, ((uint64_t)("scrollH")), f32_to_i32_trunc(as_f32((uint32_t)v_select32x4(insert128(v3, (uint32_t)-(int32_t)(as_f32((uint32_t)v3) < 0.0f), 0, 32), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000))) + as_f32((uint32_t)v3)), 0);
             v1 = (void *)"normal";
-            return sub_1410db4c0(a2, "antiAliasType", v1, 0);
+            return sub_1410db4c0(a2, ((uint64_t)("antiAliasType")), v1, 0);
         }
         v4 = (uint8_t)v2 & 1;
         if ((uint8_t)sub_14233e460(((uint64_t)a1 & 0xffffffffffffff00) | a1->f0x42_8, (uint32_t)v2, v4 == 0) != 0) {
             v3 = 0;
-            sub_1410db410(a2, "scrollH", f32_to_i32_trunc(as_f32((uint32_t)v_select32x4(insert128(v3, (uint32_t)-(int32_t)(as_f32((uint32_t)v3) < 0.0f), 0, 32), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000))) + as_f32((uint32_t)v3)), 0);
+            sub_1410db410(a2, ((uint64_t)("scrollH")), f32_to_i32_trunc(as_f32((uint32_t)v_select32x4(insert128(v3, (uint32_t)-(int32_t)(as_f32((uint32_t)v3) < 0.0f), 0, 32), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000))) + as_f32((uint32_t)v3)), 0);
             v1 = (void *)"normal";
-            return sub_1410db4c0(a2, "antiAliasType", v1, 0);
+            return sub_1410db4c0(a2, ((uint64_t)("antiAliasType")), v1, 0);
         }
-        sub_14233e450(a1,   &v5);
+        ((int8_t (*)(FD_ANYARGS))sub_14233e450)(a1,   &v5);
         v6 = a1->f0x60_f32;
         if (as_f32((uint32_t)v5) >= v6) {
             v7 = a1->f0x6c_32;
@@ -223,8 +223,8 @@ int32_t sub_14233e470(struct s_14233e470_0 *a1, struct s_1405949f0_0 *a2)
             v7 = (uint128_t)as_u32(v12 - as_f32((uint32_t)v7));
         }
         v3 = ~insert128(v7, (uint32_t)-(int32_t)(as_f32((uint32_t)v7) < 0.0f), 0, 32) & (uint128_t)as_u32(f32_min_x86(v12, as_f32((uint32_t)v7)));
-        sub_1410db410(a2, "scrollH", f32_to_i32_trunc(as_f32((uint32_t)v_select32x4(insert128(v3, (uint32_t)-(int32_t)(as_f32((uint32_t)v3) < 0.0f), 0, 32), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000))) + as_f32((uint32_t)v3)), 0);
+        sub_1410db410(a2, ((uint64_t)("scrollH")), f32_to_i32_trunc(as_f32((uint32_t)v_select32x4(insert128(v3, (uint32_t)-(int32_t)(as_f32((uint32_t)v3) < 0.0f), 0, 32), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000))) + as_f32((uint32_t)v3)), 0);
         v1 = (void *)"normal";
     }
-    return sub_1410db4c0(a2, "antiAliasType", v1, 0);
+    return sub_1410db4c0(a2, ((uint64_t)("antiAliasType")), v1, 0);
 }

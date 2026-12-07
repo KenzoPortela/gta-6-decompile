@@ -58,7 +58,7 @@ struct s_141f6fba0_0 *sub_141f6fba0(struct s_141f6fba0_0 *a1, uint32_t a2)
             }
             v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
-                sub_14004c030(v1, v10, 1);
+                ((uint64_t (*)(FD_ANYARGS))sub_14004c030)(v1, v10, 1);
             }
             sub_1412263c0(v10, a1);
             a1->f0x80_64 = (uint64_t)v10;
@@ -87,7 +87,7 @@ struct s_141f6fba0_0 *sub_141f6fba0(struct s_141f6fba0_0 *a1, uint32_t a2)
             }
             v20 = v19 + v11->f0x8_32 * (uint32_t)v12;
             if (v11->f0x18_64 != 0) {
-                sub_14004c030(v11, v20, 1);
+                ((uint64_t (*)(FD_ANYARGS))sub_14004c030)(v11, v20, 1);
             }
             sub_1412263c0(v20, a1);
             a1->f0x88_64 = (uint64_t)v20;

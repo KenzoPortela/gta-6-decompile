@@ -24,7 +24,7 @@ void sub_141d4a510(struct s_141d4a510_0 *a1, struct s_141d4a510_1 *a2, struct s_
         if (v3 == NULL) {
             v4 = v3;
         } else {
-            memset(v3, 0, v2,   &v4);
+            memset(v3, 0, v2);
         }
         a1->f0x8_64 = (uint64_t)v3;
         a1->f0x10_32 = v1;
@@ -73,7 +73,7 @@ void sub_141d4a510(struct s_141d4a510_0 *a1, struct s_141d4a510_1 *a2, struct s_
         if (v14 == NULL) {
             v15 = v14;
         } else {
-            memset(v14, 0, v13,   &v15);
+            memset(v14, 0, v13);
         }
         a1->f0x48_64 = (uint64_t)v14;
         a1->f0x50_32 = v12;
@@ -122,7 +122,7 @@ void sub_141d4a510(struct s_141d4a510_0 *a1, struct s_141d4a510_1 *a2, struct s_
         if (v25 == NULL) {
             v26 = v25;
         } else {
-            memset(v25, 0, v24,   &v26);
+            memset(v25, 0, v24);
         }
         a1->f0x88_64 = (uint64_t)v25;
         a1->f0x90_32 = v23;
@@ -173,7 +173,7 @@ void sub_141d4a510(struct s_141d4a510_0 *a1, struct s_141d4a510_1 *a2, struct s_
     if (v36 == NULL) {
         v37 = v36;
     } else {
-        memset(v36, 0, v35,   &v37);
+        memset(v36, 0, v35);
     }
     a1->f0xc8_64 = (uint64_t)v36;
     a1->f0xd0_32 = v34;

@@ -198,6 +198,6 @@ uint64_t sub_142393c10(struct s_142392aa0_0 *a1, uint64_t a2, uint64_t a3, uint6
     sub_1423928e0(a1);
     *(ptr_u *)local_738 = (void *)&g_14655b9a0;
     *(ptr_u *)&local_738[1104] = (void *)&g_14655b9b0;
-    sub_1403c9020(local_d0,   &v19);
+    ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)(local_d0,   &v19);
     return v19;
 }

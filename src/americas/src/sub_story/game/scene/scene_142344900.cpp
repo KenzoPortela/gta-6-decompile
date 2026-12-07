@@ -11,7 +11,7 @@ void sub_142344900(uint64_t a1, struct class_1461bb650 *a2)
 {
     if (a2 != NULL) {
         ((struct class_1461b4dc0 *)((struct class_1461b4dc0 *)a2))->ctor();
-        a2->vt = (void *)&g_1461bb650;
+        a2->vt = ((struct class_1461bb650_vtbl *)((void *)&g_1461bb650));
         a2->f0x8_64 = (uint64_t)&g_1461bb6f0;
         a2->f0x10_64 = (uint64_t)&g_1461bb700;
         a2->f0x18_64 = (uint64_t)&g_1461bb710;

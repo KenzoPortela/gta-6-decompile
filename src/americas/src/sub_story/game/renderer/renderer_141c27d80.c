@@ -98,7 +98,7 @@ int32_t class_1465eafb0__vf11(uint64_t a1, struct s_141c27d80_1 *a2)
         }
         v7 = ((uint64_t)local_188 & 0xffffffffffffff00) | 1;
         if (a2->f0x58_8 == 1) {
-            sub_14169f830(v1, v1->f0x258_32,   &v29);
+            ((void (*)(FD_ANYARGS))sub_14169f830)(v1, v1->f0x258_32,   &v29);
             v3->f0x1c_32 = v29;
         }
     L_b8:

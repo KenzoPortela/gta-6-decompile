@@ -19,9 +19,9 @@ int8_t class_146526c30::vf3(uint64_t a2, uint8_t a3)
     if (v1 != (uint32_t)a2) {
         return v1 == (uint32_t)a2;
     }
-    v2 = (void *)self + 32;
+    v2 = ((char *)((void *)self)) + 32;
     sub_14516b880(&local_38);
-    sub_14025b880(*(uint64_u *)local_38, v2,   &v3);
+    ((void (*)(FD_ANYARGS))sub_14025b880)(*(uint64_u *)local_38, v2,   &v3);
     v4 = 1;
     v5 = atomic_cas8((uint64_t)&self->f0xed_8, 2, 4);
     v6 = v5 == 2;

@@ -13,7 +13,7 @@ uint64_t class_14654dc10::vf11(uint64_t a2)
         return v1;
     }
     if (v1 != 3) {
-        return sub_141921790(this, 0, this->f0x124_32);
+        return sub_141921790(((struct class_14654bc50 *)(this)), 0, this->f0x124_32);
     }
-    return sub_141921780(this, (a2 & 0xffffffffffffff00) | 1);
+    return sub_141921780(((struct class_14654bc50 *)(this)), (a2 & 0xffffffffffffff00) | 1);
 }

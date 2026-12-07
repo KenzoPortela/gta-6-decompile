@@ -10,5 +10,5 @@ uint64_t class_1461cc060::vf1(uint32_t a2)
     struct s_14238e440_32 *v1;
 
     v1 = (struct s_14238e440_32 *)sub_140203e00();
-    return sub_14332f770(v1->f0x280_64, v1->f0x288_16, a2);
+    return sub_14332f770(((struct s_141d269b0_37 *)(v1->f0x280_64)), v1->f0x288_16, a2);
 }

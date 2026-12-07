@@ -11,9 +11,9 @@ uint64_t class_14619e0d0::vf4(void *a2)
     uint64_t v1;
     uint64_t local_18;
 
-    v1 = sub_1410fbf80(this->f0x2c_32, 0);
+    v1 = ((uint64_t)(sub_1410fbf80(this->f0x2c_32, 0)));
     if (v1 == 0) {
-        v1 = sub_1410fbf80(this->f0x28_32, 0);
+        v1 = ((uint64_t)(sub_1410fbf80(this->f0x28_32, 0)));
         if (v1 == 0) {
             return v1;
         }

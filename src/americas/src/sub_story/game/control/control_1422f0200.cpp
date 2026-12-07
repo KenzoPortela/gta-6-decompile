@@ -9,7 +9,7 @@
 
 uint64_t class_1461aef30::dtor()
 {
-    this->vt = (void *)&g_1461aef30;
-    sub_144fefc30((void *)this + 32);
+    this->vt = ((struct class_1461aef30_vtbl *)((void *)&g_1461aef30));
+    sub_144fefc30(((char *)((void *)this)) + 32);
     return ((struct class_146209118 *)((struct class_146209118 *)this))->dtor();
 }

@@ -12,19 +12,19 @@ struct class_1465f7d30 *class_1465f7d30::ctor()
     uint32_t v1;
 
     ((struct class_1465f9120 *)((struct class_1465f9120 *)this))->ctor_2();
-    this->vt = (void *)&g_1465f7d30;
+    this->vt = ((struct class_1465f7d30_vtbl *)((void *)&g_1465f7d30));
     this->f0x100_32 = 0xffffffff;
-    sub_144f86dc0((void *)this + 272);
-    sub_144f86dc0((void *)this + 328);
-    sub_144f86dc0((void *)this + 384);
+    sub_144f86dc0(((struct s_140004c80_0 *)(((char *)((void *)this)) + 272)));
+    sub_144f86dc0(((struct s_140004c80_0 *)(((char *)((void *)this)) + 328)));
+    sub_144f86dc0(((struct s_140004c80_0 *)(((char *)((void *)this)) + 384)));
     this->f0x227_16 = 0;
     this->f0x1b8_64 = 0x3f8000003f800000;
     this->f0x1c0_32 = 0x3f800000;
-    *(uint64_u *)((void *)this + 452) = 0;
-    *(uint64_u *)((void *)this + 460) = 0xffffffff00000000;
+    *(uint64_u *)(((char *)((void *)this)) + 452) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 460) = 0xffffffff00000000;
     this->f0x1d4_64 = 0xffffffffffffffff;
-    *(v256_u *)((void *)this + 480) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 496) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 480) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 496) = v256(0, 0, 0, 0);
     this->f0x229_8 = 4;
     v1 = this->f0x22a_16;
     this->f0x224_16 = 0xffff;

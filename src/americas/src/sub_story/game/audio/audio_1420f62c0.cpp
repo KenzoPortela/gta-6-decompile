@@ -20,7 +20,7 @@ int32_t class_146627b50::vf7()
         }
     } else {
         if ((uint8_t)sub_144ddb170(this->f0x90_16) == 0) {
-            sub_140c40cf0((void *)this + 144);
+            sub_140c40cf0(((char *)((void *)this)) + 144);
         }
         v2 = (struct s_1401276e0_0 *)this->f0xa0_64;
         if (v2 != NULL) {

@@ -17,7 +17,7 @@ int8_t class_146196f80__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_14224a220(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_14224a220)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
@@ -56,7 +56,7 @@ int8_t class_146196f80::vf7()
         *(ptr_u *)&local_28[8] = (void *)sub_14224a190;
         *(ptr_u *)&local_28[16] = (void *)sub_141b7b630;
         *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-        sub_145741550(v2, local_28);
+        sub_145741550(v2, ((struct s_140007b80_0 *)(local_28)));
         v1 = local_45;
     }
     return v1;
@@ -83,7 +83,7 @@ int32_t sub_14224a190(struct s_14224a190_0 *a1, struct s_14224a190_1 *a2)
     v6 = (uint32_t)v2 << 2;
     v7 = 0;
     for (;;) {
-        if ((uint8_t)sub_140c1aad0(v4, v5, *(uint32_u *)(v3 + v7)) != 0) break;
+        if ((uint8_t)sub_140c1aad0(v4, v5, *(uint32_u *)(((char *)(v3)) + v7)) != 0) break;
         v7 = v7 + 4;
         if (v6 == v7) {
             return 0;

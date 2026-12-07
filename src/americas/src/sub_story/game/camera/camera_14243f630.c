@@ -428,7 +428,7 @@ uint64_t sub_14243fcf0(struct s_14243fcf0_0 *a1)
             v34 = (void *)sub_144d9c140(4, v33 + 64);
             v35 = (void *)memcpy(v34, v31, v33);
             if (v31 != NULL) {
-                sub_144d9c130(v31,   &v35);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v31,   &v35);
             }
             v36 = (uint32_t)v30 + 16;
             *(uint16_u *)v28 = v36;

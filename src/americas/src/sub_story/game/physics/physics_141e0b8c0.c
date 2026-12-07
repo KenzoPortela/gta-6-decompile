@@ -93,7 +93,7 @@ uint64_t sub_141e0b8c0(void)
         }
     L_b15:
         sub_142be8a60(v9);
-        sub_144d9c130(v9, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 40);
     L_b16:
         v13 = *(ptr_u *)&g_14abcd238;
         v14 = v13->f0x4_32;

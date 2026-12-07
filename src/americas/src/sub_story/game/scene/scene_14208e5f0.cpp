@@ -15,7 +15,7 @@ uint64_t class_1465d15b0::vf30()
 
     v1 = (struct s_14208e5f0_32 *)self->f0x248_64;
     if (v1 == NULL) {
-        return sub_1408ff770(self);
+        return sub_1408ff770(((struct class_14632f570 *)(self)));
     }
     v1->f0x0_64 = 0;
     v2 = (struct s_14208e5f0_33 *)v1->f0x10_64;
@@ -29,7 +29,7 @@ uint64_t class_1465d15b0::vf30()
             }
         }
     }
-    *(uint128_u *)((void *)v1 + 8) = 0;
+    *(uint128_u *)(((char *)((void *)v1)) + 8) = 0;
     v5 = (struct s_14208e5f0_34 *)self->f0x250_64;
     if (v5 != NULL) {
         v6 = atomic_add32((uint64_t)&v5->f0x8_32, 0xffffffff);
@@ -42,5 +42,5 @@ uint64_t class_1465d15b0::vf30()
         }
     }
     *(uint128_u *)&self->f0x248_64 = 0;
-    return sub_1408ff770(self);
+    return sub_1408ff770(((struct class_14632f570 *)(self)));
 }

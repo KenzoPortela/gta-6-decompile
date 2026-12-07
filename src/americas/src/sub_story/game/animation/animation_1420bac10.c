@@ -21,7 +21,7 @@ void sub_1420bac10(struct class_1465bf0d0 *a1, uint32_t a2, uint32_t a3)
     }
     v4 = v_shuffle32x4(v3, (uint128_t)a1->f0x208_32, 0, 4, 2, 3);
     v5 = v_fmax_x86_32x4(v4 ^ u128(0x8000000080000000, 0x8000000080000000), v4);
-    sub_140b6a2b0((void *)a1 + 520, v3, *(uint32_u *)(v2 + ((uint64_t)!(as_f32((uint32_t)v5) > as_f32((uint32_t)v_shuffle32x4(v5, v5, 1, 1, 3, 3))) << 2) + 656), 1.0f, 0,   &v6);
+    ((void (*)(FD_ANYARGS))sub_140b6a2b0)((void *)a1 + 520, v3, *(uint32_u *)(v2 + ((uint64_t)!(as_f32((uint32_t)v5) > as_f32((uint32_t)v_shuffle32x4(v5, v5, 1, 1, 3, 3))) << 2) + 656), 1.0f, 0,   &v6);
     a1->f0x148_32 = v6;
     return;
 }

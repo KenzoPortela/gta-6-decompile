@@ -19,7 +19,7 @@ void sub_141c2b830(struct s_141c2b830_0 *a1, struct s_141c2b830_1 *a2, struct s_
     v1 = a7;
     v2 = a6;
     v3 = a5;
-    sub_14062de50(a3,   &v4);
+    ((void * (*)(FD_ANYARGS))sub_14062de50)(a3,   &v4);
     v5 = a2->f0x48_64;
     *(uint64_u *)&local_78[16] = a1->f0x88_64;
     *(uint128_t *)local_78 = *(uint128_u *)((void *)a1 + 120);
@@ -39,7 +39,7 @@ void sub_141c2b830(struct s_141c2b830_0 *a1, struct s_141c2b830_1 *a2, struct s_
     }
     sub_141c2ba20(a3, v9, local_78, a4, v5, v3, v2, v1);
     a2->f0x8_8 = (a2->f0x8_8 & 0xcb) | 0x20;
-    sub_14062de50(a3,   &v12);
+    ((void * (*)(FD_ANYARGS))sub_14062de50)(a3,   &v12);
     a2->f0x10_f32 = as_f32((uint32_t)v4) - as_f32((uint32_t)v12);
     a2->f0x14_32 = 0;
     if ((a2->f0x9_8 & 2) == 0) {

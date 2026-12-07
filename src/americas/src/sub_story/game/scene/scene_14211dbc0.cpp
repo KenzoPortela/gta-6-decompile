@@ -14,7 +14,7 @@ void *class_1461dcb20::sub_14211dbc0()
     struct s_14211dbc0_33 *v3;
     uint64_t v4;
 
-    v1 = *(ptr_u *)&g_14ab56e38;
+    v1 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
     if (v1 == NULL) {
         return NULL;
     }

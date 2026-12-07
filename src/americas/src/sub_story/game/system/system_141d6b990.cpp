@@ -16,12 +16,12 @@ int32_t sub_141d6b990(struct s_141d6b990_0 *a1)
         v2 = 0;
         v3 = v1;
         do {
-            v4 = *(ptr_u *)(a1->f0x0_64 + (v2 << 3));
+            v4 = ((struct s_141d6b990_32 *)(*(ptr_u *)(a1->f0x0_64 + (v2 << 3))));
             if (v4 == NULL) goto continue_b5;
             do {
                 v5 = (struct s_141d6b990_32 *)v4->f0x30_64;
                 ((struct class_1465c32d0 *)((struct class_1465c32d0 *)((uint64_t)v4 + 8)))->dtor();
-                sub_144d9c130(v4, 56);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 56);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = a1->f0x8_32;

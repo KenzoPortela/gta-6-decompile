@@ -27,9 +27,9 @@ void sub_142356180(uint64_t a1, struct s_142356180_1 *a2)
     if ((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
         ((struct class_1461b2890 *)((struct class_1461b2890 *)a2))->dtor(); return;
     }
-    v4 = (void *)a2 + 128;
+    v4 = ((char *)((void *)a2)) + 128;
     v5 = (struct s_142356180_33 *)v1->f0x18_64;
-    for (; v5 != NULL; v5 = v5->f0x0_64) {
+    for (; v5 != NULL; v5 = ((struct s_142356180_33 *)(v5->f0x0_64))) {
         v6 = (struct s_142356180_34 *)v5->f0x8_64;
         if (v6 == v4 && (uint64_t)v6 != v5->f0x18_64) {
             v5->f0x8_64 = v6->f0x10_64;

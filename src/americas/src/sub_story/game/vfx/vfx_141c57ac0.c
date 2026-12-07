@@ -116,5 +116,5 @@ void sub_141c57c10(struct s_141c57c10_0 *a1)
     if (v1 != NULL) {
         sub_1450cb0e0(v1, (void *)a1 + 16);
     }
-    sub_144d9c130(a1, 72); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 72); return;
 }

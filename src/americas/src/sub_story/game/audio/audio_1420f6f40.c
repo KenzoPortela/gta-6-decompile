@@ -32,7 +32,7 @@ int8_t sub_1420f6f40(struct class_146629a40 *a1, void *a2)
         sub_144dd3330(*(uint32_u *)(a2 + (v2 << 2) + 8), &local_4c);
         v5 = (struct s_1420f6f40_32 *)sub_144dd3550(v4, local_4c, 285);
         if (v5 == NULL) goto continue_b8;
-        sub_14506cc20(a1->f0xa2_16, v5->f0x8_32,   &v6);
+        ((void (*)(FD_ANYARGS))sub_14506cc20)(a1->f0xa2_16, v5->f0x8_32,   &v6);
         if (as_f32((uint32_t)v6) > 0.0f) {
             v7 = v3 + 1;
             if (v7 >= *(uint8_t *)(a2 + 4)) {

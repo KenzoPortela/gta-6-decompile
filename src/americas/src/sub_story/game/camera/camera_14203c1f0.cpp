@@ -8,5 +8,5 @@
 
 uint64_t class_14647e3f0::vf7()
 {
-    return sub_1454bf620(*(uint64_u *)(*(uint64_u *)&g_149feefc8 + 328), this, *(uint32_u *)&g_148efbcf8);
+    return sub_1454bf620(((void *)(*(uint64_u *)(*(uint64_u *)&g_149feefc8 + 328))), ((struct class_14647da00 *)(this)), *(uint32_u *)&g_148efbcf8);
 }

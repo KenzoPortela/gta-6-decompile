@@ -26,33 +26,33 @@ uint64_t class_14647c1d0::vf1(struct s_14004dc20_0 *a2)
     }
     v3 = -(uint32_t)this->f0x14_8;
     if (((uint8_t)v2 & 1) != 0) {
-        *(uint32_u *)((void *)v1 + 360) = (*(uint32_u *)((void *)v1 + 360) & 0xfffffffe) | (v3 & 1);
+        *(uint32_u *)(((char *)((void *)v1)) + 360) = (*(uint32_u *)(((char *)((void *)v1)) + 360) & 0xfffffffe) | (v3 & 1);
         v4 = this->f0x10_32;
     } else {
         v4 = v2;
     }
     if ((v4 & 2) != 0) {
-        *(uint32_u *)((void *)v1 + 360) = (*(uint32_u *)((void *)v1 + 360) & 0xfffffffd) | (v3 & 2);
+        *(uint32_u *)(((char *)((void *)v1)) + 360) = (*(uint32_u *)(((char *)((void *)v1)) + 360) & 0xfffffffd) | (v3 & 2);
         v4 = this->f0x10_32;
     }
     if ((v4 & 4) != 0) {
-        *(uint32_u *)((void *)v1 + 360) = (*(uint32_u *)((void *)v1 + 360) & 0xfffffffb) | (v3 & 4);
+        *(uint32_u *)(((char *)((void *)v1)) + 360) = (*(uint32_u *)(((char *)((void *)v1)) + 360) & 0xfffffffb) | (v3 & 4);
         v4 = this->f0x10_32;
     }
     if ((v4 & 8) != 0) {
-        *(uint32_u *)((void *)v1 + 360) = (*(uint32_u *)((void *)v1 + 360) & 0xfffffff7) | (v3 & 8);
+        *(uint32_u *)(((char *)((void *)v1)) + 360) = (*(uint32_u *)(((char *)((void *)v1)) + 360) & 0xfffffff7) | (v3 & 8);
         v4 = this->f0x10_32;
     }
     if ((v4 & 0x10) != 0) {
-        *(uint32_u *)((void *)v1 + 360) = (*(uint32_u *)((void *)v1 + 360) & 0xffffffef) | (v3 & 0x10);
+        *(uint32_u *)(((char *)((void *)v1)) + 360) = (*(uint32_u *)(((char *)((void *)v1)) + 360) & 0xffffffef) | (v3 & 0x10);
         v4 = this->f0x10_32;
     }
     if ((v4 & 0x20) != 0) {
-        *(uint32_u *)((void *)v1 + 360) = (*(uint32_u *)((void *)v1 + 360) & 0xffffffdf) | (v3 & 0x20);
+        *(uint32_u *)(((char *)((void *)v1)) + 360) = (*(uint32_u *)(((char *)((void *)v1)) + 360) & 0xffffffdf) | (v3 & 0x20);
         v4 = this->f0x10_32;
     }
     if ((v4 & 0x40) != 0) {
-        *(uint32_u *)((void *)v1 + 360) = (*(uint32_u *)((void *)v1 + 360) & 0xffffffbf) | (v3 & 0x40);
+        *(uint32_u *)(((char *)((void *)v1)) + 360) = (*(uint32_u *)(((char *)((void *)v1)) + 360) & 0xffffffbf) | (v3 & 0x40);
     }
     return (uint64_t)v1;
 }

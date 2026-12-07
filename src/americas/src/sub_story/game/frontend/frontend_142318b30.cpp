@@ -10,8 +10,8 @@ struct class_1461acf90 *class_1461acf90::ctor(uint64_t a2)
     void *v1;
     uint64_t local_20;
 
-    v1 = (void *)this + 8;
-    this->vt = (void *)&g_1461acf90;
+    v1 = ((char *)((void *)this)) + 8;
+    this->vt = ((struct class_1461acf90_vtbl *)((void *)&g_1461acf90));
     local_20 = (uint64_t)&g_1474e0010;
     sub_144dac8f0(v1, &local_20, 128);
     sub_1454f9210(v1);

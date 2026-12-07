@@ -19,7 +19,7 @@ uint64_t class_14647bfd0::vf1(struct s_14004dc20_0 *a2)
     }
     v1 = (struct s_14203d990_32 *)sub_144f3aef0(v1->f0x9c_32);
     if (v1 != NULL) {
-        v2 = (void *)v1 + 16;
+        v2 = ((char *)((void *)v1)) + 16;
         if (this->f0x18_8 != 0) {
             v3 = 0;
         } else {

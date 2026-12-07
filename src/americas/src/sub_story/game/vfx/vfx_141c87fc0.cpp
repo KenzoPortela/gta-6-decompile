@@ -21,28 +21,28 @@ void *sub_141c87fc0(struct s_141c87fc0_0 *a1)
     v2 = sub_142bb5ca0(v1);
     v3 = v2 != a1->f0x0_64;
     v4 = (uint64_t)((uint32_t)*(uint8_t *)&g_14abbf378 << 1) * 3;
-    v5 = v1 + v4;
-    v6 = *(uint8_t *)(v5 + 24);
+    v5 = ((char *)(v1)) + v4;
+    v6 = *(uint8_t *)(((char *)(v5)) + 24);
     if (v6 != 30) {
         v7 = v6;
     } else {
-        v8 = *(uint8_t *)(v5 + 25);
+        v8 = *(uint8_t *)(((char *)(v5)) + 25);
         if (v8 != 30) {
             v7 = v8;
         } else {
-            v9 = *(uint8_t *)(v5 + 26);
+            v9 = *(uint8_t *)(((char *)(v5)) + 26);
             if (v9 != 30) {
                 v7 = v9;
             } else {
-                v10 = *(uint8_t *)(v5 + 27);
+                v10 = *(uint8_t *)(((char *)(v5)) + 27);
                 if (v10 != 30) {
                     v7 = v10;
                 } else {
-                    v11 = *(uint8_t *)(v5 + 28);
+                    v11 = *(uint8_t *)(((char *)(v5)) + 28);
                     if (v11 != 30) {
                         v7 = v11;
                     } else {
-                        v12 = *(uint8_t *)(v5 + 29);
+                        v12 = *(uint8_t *)(((char *)(v5)) + 29);
                         if (v12 == 30) {
                             return NULL;
                         }
@@ -52,12 +52,12 @@ void *sub_141c87fc0(struct s_141c87fc0_0 *a1)
             }
         }
     }
-    v13 = *(ptr_u *)(v1 + ((uint64_t)v7 << 3) + 160);
+    v13 = *(ptr_u *)(((char *)(v1)) + ((uint64_t)v7 << 3) + 160);
     if (v13 == NULL) {
         return NULL;
     }
     v14 = (uint64_t)v3 * 3;
-    v15 = *(ptr_u *)&g_14abbd498;
+    v15 = ((struct class_146628a10 *)(*(ptr_u *)&g_14abbd498));
     v16 = v15->f0x20_64;
     for (;;) {
         if ((uint32_t)v16 == 0x1fffe) {
@@ -77,7 +77,7 @@ void *sub_141c87fc0(struct s_141c87fc0_0 *a1)
     v22 = v15->f0x28_64 + v17;
     *(uint32_u *)v22 = *(uint32_u *)v22 | v15->f0x30_32;
     v23 = (void *)v15->f0x0_64;
-    v24 = v23 + v15->f0x8_32 * (uint32_t)v16;
+    v24 = ((char *)(v23)) + v15->f0x8_32 * (uint32_t)v16;
     if (v23 == NULL || v15->f0x18_64 == 0) {
         if (v23 == NULL) {
             return NULL;
@@ -90,6 +90,6 @@ void *sub_141c87fc0(struct s_141c87fc0_0 *a1)
         VCALL(v24, 0)(v24, 1);
         return NULL;
     }
-    *(uint64_u *)(v24 + 56) = a1->f0x8_64;
+    *(uint64_u *)(((char *)(v24)) + 56) = a1->f0x8_64;
     return v24;
 }

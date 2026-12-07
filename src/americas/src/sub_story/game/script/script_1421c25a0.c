@@ -39,7 +39,7 @@ struct s_1421c25a0_16 *sub_1421c25a0(struct s_1421c25a0_0 *a1, uint8_t a2, uint3
         if (v3 != 0) {
             ((fn_t)v3)(((uint64_t)v2 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v2, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 104);
     }
     v4 = (struct s_1421c25a0_32 *)sub_144f97130(104);
     if (v4 != NULL) {

@@ -17,7 +17,7 @@ void class_1461a3e80::sub_1422b6220()
         sub_1457176e0(this);
     }
     this->sub_14597f1c0();
-    sub_1406c5220((void *)this + 664, this->f0x1a4_32);
-    sub_1406c5220((void *)this + 808, this->f0x180_32);
-    sub_1406c5220((void *)this + 904, this->f0x1ac_32); return;
+    sub_1406c5220(((struct s_14052fd40_0 *)(((char *)((void *)this)) + 664)), this->f0x1a4_32);
+    sub_1406c5220(((struct s_14052fd40_0 *)(((char *)((void *)this)) + 808)), this->f0x180_32);
+    sub_1406c5220(((struct s_14052fd40_0 *)(((char *)((void *)this)) + 904)), this->f0x1ac_32); return;
 }

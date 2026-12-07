@@ -24,7 +24,7 @@ void sub_1423de860(struct s_1423de860_0 *a1, uint64_t a2, uint8_t a3)
     }
     v1 = (struct s_1423de860_32 *)a1->f0x240_64;
     if (v1 == NULL) {
-        v1 = (struct s_1423de860_32 *)sub_144d9c160(16, 8);
+        v1 = (struct s_1423de860_32 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 8);
         if (v1 == NULL) {
             v2 = (struct s_1423de860_32 *)a1->f0x240_64;
             if (v2 == NULL) {
@@ -44,7 +44,7 @@ void sub_1423de860(struct s_1423de860_0 *a1, uint64_t a2, uint8_t a3)
             }
         }
         CloseHandle(v2->f0x8_64);
-        sub_144d9c130(v2, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 16);
         v1 = (struct s_1423de860_32 *)a1->f0x240_64;
     }
 L_b12:

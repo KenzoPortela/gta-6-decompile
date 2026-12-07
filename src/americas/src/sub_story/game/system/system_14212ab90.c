@@ -18,7 +18,7 @@ void sub_14212ab90(struct s_14212ab90_0 *a1, void *a2, void *a3, void *a4, uint6
     if (v3 == a1->f0x0_32) {
         v4 = v3 >> 1;
         v5 = (v3 > 1 ? v4 : 1) + v3;
-        v6 = (void *)sub_144d9c140(8, ((uint64_t)v5 << 3) + ((uint64_t)v5 << 5), (uint8_t)v4);
+        v6 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(8, ((uint64_t)v5 << 3) + ((uint64_t)v5 << 5), (uint8_t)v4);
         v7 = a1->f0x4_32;
         if (v7 != 0) {
             memcpy(v6, a1->f0x8_64, ((uint64_t)v7 << 3) + ((uint64_t)v7 << 5));

@@ -10,7 +10,7 @@ void sub_141fcc4d0(struct s_141fcc4d0_0 *a1)
 
     v1 = a1->f0xf8_64;
     if (v1 != 0) {
-        sub_144d9c130(v1, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 48);
     }
     a1->f0xf8_64 = 0;
     return;

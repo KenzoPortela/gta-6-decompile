@@ -27,7 +27,7 @@ void sub_141d8f720(struct s_141d8f720_0 *a1)
         sub_141d650f0(sub_14154c9a0(), 0);
         a1->f0x1ae_8 = 0;
     }
-    sub_144fc2180(0, &g_14678d1bb,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v1);
     sub_142afea70(a1, (uint32_t)v1);
     a1->f0x70_32 = a1->f0x74_32;
     a1->f0x74_32 = 3;

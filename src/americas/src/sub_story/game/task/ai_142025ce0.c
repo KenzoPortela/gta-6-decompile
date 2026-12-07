@@ -37,7 +37,7 @@ uint64_t sub_142025ce0(struct class_14640f810 *a1, struct s_142025ce0_1 *a2, flo
     sub_144ed0120(local_140, 0, a1->f0x10_64);
     v1 = (struct s_1452cd0d0_0 *)sub_145311f50(*(uint32_u *)(a1->f0x10_64 + 156));
     if (v1 != NULL) {
-        v2 = sub_1452cd0d0(v1, 0);
+        v2 = ((void * (*)(FD_ANYARGS))sub_1452cd0d0)(v1, 0);
         if (v2 != 0) {
             sub_144ed0120(local_140, 1, v2);
         }

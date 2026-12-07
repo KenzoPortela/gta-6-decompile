@@ -74,7 +74,7 @@ void sub_141d723f0(void)
     v9 = *(ptr_u *)&g_147c332e8;
     if (v9 != NULL) {
         sub_142513d70(v9);
-        sub_144d9c130(v9, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 16);
     }
     *(uint64_u *)&g_147c332e8 = 0;
     return;

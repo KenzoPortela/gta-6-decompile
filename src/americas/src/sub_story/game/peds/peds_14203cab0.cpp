@@ -6,5 +6,5 @@
 
 void class_146483850::vf1(uint64_t a2, struct s_1402018a0_1 *a3)
 {
-    sub_1402f0750(a3->f0x50_64, this->f0x8_32); return;
+    sub_1402f0750(((struct class_14633aab0 *)(a3->f0x50_64)), this->f0x8_32); return;
 }

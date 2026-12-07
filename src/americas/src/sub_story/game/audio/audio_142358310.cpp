@@ -23,16 +23,16 @@ struct s_142358310_0 *sub_142358310(struct s_142358310_0 *a1, uint32_t a2)
 
     v1 = (struct s_142358310_32 *)a1->f0x178_64;
     sub_1414f55e0(&local_38);
-    v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(&v1->f0x18_64, 2))((void *)v1 + 24, &local_38)   != 0 ? (uint64_t)v1 - 8 : 0;
+    v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(&v1->f0x18_64, 2))(((char *)((void *)v1)) + 24, &local_38)   != 0 ? (uint64_t)v1 - 8 : 0;
     if (*(uint64_u *)(v2 + 1208) != 0 && *(uint64_u *)(v2 + 1216) != 0) {
-        v3 = *(ptr_u *)&g_149e24da8;
+        v3 = ((struct s_140787a70_0 *)(*(ptr_u *)&g_149e24da8));
         if (v3 != NULL) {
             v4 = (struct s_142358310_33 *)a1->f0x180_64;
             local_38 = *(uint128_u *)&a1->f0x178_64;
             if (v4 != NULL) {
                 v5 = atomic_add32((uint64_t)&v4->f0x8_32, 1);
             }
-            sub_1422f3700(v3, &local_38);
+            sub_1422f3700(v3, ((struct s_1422f3700_1 *)(&local_38)));
         }
     }
     v6 = (struct s_142358310_33 *)a1->f0x180_64;
@@ -48,7 +48,7 @@ struct s_142358310_0 *sub_142358310(struct s_142358310_0 *a1, uint32_t a2)
     }
     ((struct class_1463158c0 *)((struct class_1463158c0 *)((uint64_t)a1 + 24)))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(a1, 136);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 136);
     }
     return a1;
 }

@@ -15,7 +15,7 @@ int32_t class_146718720::vf45()
         sub_14193f370(v1);
         this->f0xac_32 = 0;
     }
-    v2 = (void *)this + 152;
+    v2 = ((char *)((void *)this)) + 152;
     v3 = sub_1417b8410(v2);
     if ((uint8_t)v3 != 0) {
         return sub_14193f330(v2);

@@ -51,7 +51,7 @@ int32_t sub_142008090(struct s_140e16e20_0 *a1, struct s_142008090_1 *a2, struct
                 v5 = *(uint128_t *)((void *)a2 + 0x306f0);
             }
             v6 = (void *)a2 + 0x308d0;
-            sub_1434e3c10(a1,   &v7);
+            ((void (*)(FD_ANYARGS))sub_1434e3c10)(a1,   &v7);
             local_78 = v5;
             v8 = sub_140e1b420(v6, &local_78, v7);
             local_88 = v5;

@@ -21,9 +21,9 @@ int32_t class_146213c70::vf97(struct s_1400016d0_33 *a2)
     uint128_t local_b8;
     uint8_t local_a8[112];
 
-    v1 = (void *)this + 192;
+    v1 = ((char *)((void *)this)) + 192;
     v2 = *(uint128_t *)v1;
-    local_d8 = *(uint128_t *)((void *)a2 + 112);
+    local_d8 = *(uint128_t *)(((char *)((void *)a2)) + 112);
     sub_144dc3790(&local_d8, &local_b8);
     v3 = v_fsub32x4(local_b8, v2);
     v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
@@ -34,10 +34,10 @@ int32_t class_146213c70::vf97(struct s_1400016d0_33 *a2)
         v8 = (struct s_140315fb0_0 *)sub_14531ddb0(a2->f0x9c_32);
         if (v8 != NULL) {
             local_c8 = *(uint128_t *)v1;
-            sub_140316b40(local_a8, 0, 0, &local_c8, 16, 3, 2000, 0);
-            sub_1451d3090(v8, local_a8);
+            sub_140316b40(((struct s_140316b40_0 *)(local_a8)), 0, 0, &local_c8, 16, 3, 2000, 0);
+            sub_1451d3090(v8, ((struct s_140315ed0_1 *)(local_a8)));
         }
     }
-    sub_140d27cf0(this, a2);
+    sub_140d27cf0(((struct class_14626b050 *)(this)), a2);
     return 7;
 }

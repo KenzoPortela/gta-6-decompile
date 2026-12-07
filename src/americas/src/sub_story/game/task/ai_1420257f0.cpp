@@ -15,7 +15,7 @@ int32_t class_14640da50::vf20(uint128_t a2)
     uint8_t v5;
     uint8_t local_48[16];
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = *(uint32_u *)(this->f0x10_64 + 156);
     v2 = (struct s_1420257f0_33 *)sub_144dd79f0(v1);
     if (v2 == NULL) {
@@ -29,7 +29,7 @@ int32_t class_14640da50::vf20(uint128_t a2)
         if (v5 == 1) {
             if ((uint8_t)sub_1414c6f90(this->f0x278_8, v5, v2) != 0) {
                 sub_1414c8640(this, v1, a2);
-                sub_1414c6d40(this, local_48, v2, v4);
+                sub_1414c6d40(this, ((struct s_1414c6d40_1 *)(local_48)), v2, v4);
                 v3 = ((uint64_t)this & 0xffffffffffffff00) | 1;
                 sub_144ecf9b0();
                 return v3;

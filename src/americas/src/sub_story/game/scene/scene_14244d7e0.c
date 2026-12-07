@@ -817,7 +817,7 @@ L_b48:
     sub_140952dd0(local_140, 0x2b56b5f7, v44);
     v46 = v4 - 4;
     v47 = v46 < 3;
-    sub_1451e3ee0(v47 ? (uint32_t)0xa5a84d24 : 0x49fe19e5, 247,   &v48);
+    ((uint64_t (*)(FD_ANYARGS))sub_1451e3ee0)(v47 ? (uint32_t)0xa5a84d24 : 0x49fe19e5, 247,   &v48);
     sub_140952dd0(local_140, 0x66c9a772, v48);
     sub_140952dd0(local_140, 0x5c942bf8, a2->f0x30_32);
     sub_140952dd0(local_140, 0x40f57733, v45);

@@ -11,7 +11,7 @@ void sub_14205ceb0(struct s_14205ceb0_0 *a1, uint32_t a2, struct s_14205ceb0_2 *
     uint128_t v1;
     float v2, v3, v4;
 
-    sub_14524fbf0(a2,   &v1);
+    ((void (*)(FD_ANYARGS))sub_14524fbf0)(a2,   &v1);
     v2 = as_f32((uint32_t)v1) + as_f32((uint32_t)v1);
     v3 = a3->f0x0_f32 * 0.01f * as_f32((uint32_t)v_select32x4(insert128(v1, (uint32_t)-(int32_t)(v2 < 0.0f), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), ~insert128(0x3f800000, (uint32_t)-(int32_t)(1.0f < v2), 0, 32) & insert128(0x3f800000, as_u32(1.0f - v2), 0, 32)));
     if (v3 > 0.0f) {

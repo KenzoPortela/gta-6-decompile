@@ -22,6 +22,6 @@ void sub_14206d6b0(uint32_t a1, uint32_t a2, void *a3, struct s_14206d6b0_3 *a4)
     a4->f0x10_32 = a2;
     a4->f0x14_32 = 1;
     a4->f0x18_32 = (uint32_t)(uint8_t)((uint32_t)1 << ((uint8_t)a2 & 0x1f)) | 0x100;
-    a4->f0x1c_32 = (uint32_t)sub_1450e52e0(*(uint64_u *)(*(uint64_u *)&g_149c3b740 + 1312), a1, (uint8_t)v4, v2);
+    a4->f0x1c_32 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1450e52e0)(*(uint64_u *)(*(uint64_u *)&g_149c3b740 + 1312), a1, (uint8_t)v4, v2);
     return;
 }

@@ -12,7 +12,7 @@ void class_146484810::vf7(uint64_t a2, struct s_140003910_0 *a3)
 
     v1 = this->f0x8_32;
     if (v1 != 0) {
-        if ((uint8_t)sub_1400fd5a0(a3->f0x4_32, a3->f0x8_64, v1) == 0) {
+        if ((uint8_t)sub_1400fd5a0(a3->f0x4_32, ((void *)(a3->f0x8_64)), v1) == 0) {
             sub_1400fd650(a3, v1); return;
         }
     }

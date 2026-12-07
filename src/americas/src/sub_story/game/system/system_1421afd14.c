@@ -1110,7 +1110,7 @@ int32_t sub_1421b3add(uint64_t a1, uint64_t a2, struct s_1421b3add_2 *a3, struct
         *(v256_u *)local_168 = v_sub32x8(v19, v10);
         *(uint32_u *)&local_168[32] = v20;
         *(uint32_u *)&local_168[36] = v16 - v18;
-        sub_1421b415d(local_1a8, local_138, local_d8, (uint8_t)v20);
+        ((void (*)(FD_ANYARGS))sub_1421b415d)(local_1a8, local_138, local_d8, (uint8_t)v20);
         sub_1421b415d(local_1d8, local_1d8, local_168);
         sub_1421b4a29(local_138, local_168);
         sub_1421b4a29(local_168, local_d8);
@@ -1127,7 +1127,7 @@ int32_t sub_1421b3add(uint64_t a1, uint64_t a2, struct s_1421b3add_2 *a3, struct
         *(uint32_u *)&local_1d8[32] = v23 - v24;
         *(uint32_u *)&local_1d8[36] = v25 - v26;
         *(v256_u *)local_108 = v_add32x8(v22, v21);
-        sub_1421b415d(local_d8, local_168, local_138, (uint8_t)v27);
+        ((void (*)(FD_ANYARGS))sub_1421b415d)(local_d8, local_168, local_138, (uint8_t)v27);
         sub_1421b4a29(local_1d8, local_1d8);
         v28 = *(v256_u *)local_138;
         v29 = *(uint64_u *)&local_138[32];

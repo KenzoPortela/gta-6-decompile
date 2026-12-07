@@ -32,7 +32,7 @@ uint64_t class_14661ac50::vf4(struct s_14004dc20_0 *a2)
         v5 = v4->f0xfb0_32;
         v6 = (uint64_t)v5 & 0x1ffff;
         if (v6 != 0x1ffff) {
-            v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3));
+            v7 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3))));
             if (v7 != NULL) {
                 v8 = v7->f0x30_32;
                 v9 = *(uint32_u *)(v7->f0x28_64 + (v6 << 2));

@@ -572,7 +572,7 @@ break_b10:
             sub_144d9c130(v20);
         }
         sub_144fd9d80(*(uint64_u *)local_88);
-        sub_144d9c130(v19, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v19, 64);
         v17 = 0;
         sub_144d9dab0(v1);
         return v17;
@@ -1065,6 +1065,6 @@ int8_t sub_142262a00(struct s_142262a00_0 *a1, uint32_t a2, uint32_t a3)
         sub_144d9c130(v11);
     }
     sub_144fd9d80(local_38);
-    sub_144d9c130(v1, 64,   &v10);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 64,   &v10);
     return 1;
 }

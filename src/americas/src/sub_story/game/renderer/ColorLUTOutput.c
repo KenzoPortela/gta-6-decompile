@@ -19,11 +19,11 @@ struct s_141e37a20_0 *sub_141e37a20(struct s_141e37a20_0 *a1, uint64_t a2, uint3
     a1->f0x0_64 = a2;
     a1->f0x8_32 = a3;
     a1->f0xc_32 = 0xb74ae82e;
-    sub_144fc2180(0, "g_BakeLUTData",   &v7);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "g_BakeLUTData",   &v7);
     a1->f0x10_32 = v7;
-    sub_144fc2180(0, "ColorLUTOutput",   &v8);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "ColorLUTOutput",   &v8);
     a1->f0x14_32 = v8;
-    sub_144fc2180(0, "ColorLUTOutputTexture",   &v9);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "ColorLUTOutputTexture",   &v9);
     a1->f0x18_32 = v9;
     a1->f0x1c_32 = a4;
     a1->f0x20_64 = 0;

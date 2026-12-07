@@ -18,7 +18,7 @@ int8_t sub_1422d2d10(struct s_1422d2d10_0 *a1, struct s_1422d2d10_1 *a2)
         v2 = a1->f0xc_32;
         if (v2 == a1->f0x8_32) {
             v3 = v2 >> 1;
-            sub_1457647d0((void *)a1 + 8, (v2 > 1 ? v3 : 1) + v2, (uint8_t)v3);
+            ((void (*)(FD_ANYARGS))sub_1457647d0)((void *)a1 + 8, (v2 > 1 ? v3 : 1) + v2, (uint8_t)v3);
             v4 = a1->f0xc_32;
         } else {
             v4 = v2;

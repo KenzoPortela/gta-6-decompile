@@ -24,7 +24,7 @@ int32_t sub_141f6caa0(void *a1, struct s_1402eb370_0 *a2, uint8_t a3)
             return 0;
         }
     }
-    sub_140d141a0(v1, 1,   &v2);
+    ((void * (*)(FD_ANYARGS))sub_140d141a0)(v1, 1,   &v2);
     v3 = (uint128_t)as_u32(as_f32((uint32_t)v2) * as_f32((uint32_t)v2));
     sub_140d141e0(v1, &local_38);
     v4 = v_fsub32x4(*(uint128_t *)a1, local_38);

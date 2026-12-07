@@ -109,7 +109,7 @@ void sub_141cba190(struct class_14665a4f0 *a1)
                     v16 = (uint32_t)(((uint64_t)v2 - v15->f0x0_64) / v15->f0x8_32) & 0x1ffff;
                     *(uint32_u *)&local_408[40] = (((uint32_t)v14 & 0x1f) << 17) | v16 | ((*(uint32_u *)(v15->f0x28_64 + ((uint64_t)v16 << 2)) << 5) & 0xffc00000);
                     *(uint8_t *)&local_2f8[172] = 1;
-                    sub_1459d6cd0(local_228, 0);
+                    ((struct s_1459d6cd0_0 * (*)(FD_ANYARGS))sub_1459d6cd0)(local_228, 0);
                     *(ptr_u *)&local_108[176] = v2;
                     *(uint8_t *)&local_108[192] = 0;
                     *(uint32_u *)&local_108[16] = 0x8df15f8f;

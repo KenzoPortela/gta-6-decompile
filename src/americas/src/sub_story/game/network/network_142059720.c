@@ -51,7 +51,7 @@ void sub_142059720(struct s_142059720_0 *a1, uint32_t a2)
             v23 = v22 + v21 * 24;
             v24 = *(uint32_u *)v13;
             *(uint32_u *)(v23 + 16) = v24;
-            sub_145ef4270(v23 + 24, v13 + 8, v24, ((uint64_t)v12 & 0xffffffffffffff00) | v20);
+            ((struct s_145ef4270_0 * (*)(FD_ANYARGS))sub_145ef4270)(v23 + 24, v13 + 8, v24, ((uint64_t)v12 & 0xffffffffffffff00) | v20);
             v7 = (void *)(a1->f0x8_64 + v6);
             v25 = *(uint128_t *)v7;
             v26 = movemask8x16(v_select8x16(v25, v_neg8x16(v25), v25) & v_ne8x16(v25, 0));

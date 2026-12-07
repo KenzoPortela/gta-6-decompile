@@ -15,7 +15,7 @@ struct class_14637e340 *class_14637e340::vf2(uint32_t a2)
     uint32_t v4, v6, v7, v8, v10;
     bool v12;
 
-    this->vt = (void *)&g_14637e340;
+    this->vt = ((struct class_14637e340_vtbl *)((void *)&g_14637e340));
     if (this->f0xea_16 != 0) {
         v1 = this->f0xe0_64;
         if (v1 != 0) {
@@ -28,12 +28,12 @@ struct class_14637e340 *class_14637e340::vf2(uint32_t a2)
             sub_144d9c130(v2);
         }
     }
-    this->vt = (void *)&g_1463803e0;
+    this->vt = ((struct class_14637e340_vtbl *)((void *)&g_1463803e0));
     ((struct class_14637d140 *)((struct class_14637d140 *)this))->ctor_2();
     if (a2 == 0) {
         return this;
     }
-    v3 = *(ptr_u *)&g_147c342c0;
+    v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_147c342c0));
     v4 = ((uint64_t)this - v3->f0x0_64) / v3->f0x8_32;
     v5 = v3->f0x20_64;
     v6 = ((*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0x7f000000) | v4) + 0x1000000;

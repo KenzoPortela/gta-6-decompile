@@ -133,7 +133,7 @@ void sub_141e70010(void)
     *(uint64_u *)&g_147663ba0 = 0x1d0000001c;
     *(uint64_u *)((void *)&g_147663ba0 + 8) = 0x40000000400;
     *(uint32_u *)&g_147663b80 = 0xfd2bc1fd;
-    sub_144f66800(5, "GenericVehicle",   &v8);
+    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(5, "GenericVehicle",   &v8);
     *(uint64_u *)&g_147663b78 = v8;
     *(uint16_u *)&g_147663bf0 = 44;
     *(uint8_t *)&g_147663be7 = *(uint8_t *)&g_147663be7 | 0x40;

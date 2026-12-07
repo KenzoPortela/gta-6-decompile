@@ -34,7 +34,7 @@ int8_t class_1464f8e70::vf4(struct s_14004dc20_0 *a2)
                 v4 = __clobbered_rcx;
                 return v3 & v4;
             }
-            v6 = (struct s_142046840_33 *)sub_14503f360(v5);
+            v6 = (struct s_142046840_33 *)sub_14503f360(((struct s_1404e0980_0 *)(v5)));
             if (v6 == NULL) {
                 v3 = 0;
                 v4 = __clobbered_rcx;

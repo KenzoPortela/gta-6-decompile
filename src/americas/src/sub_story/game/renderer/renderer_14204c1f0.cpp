@@ -30,10 +30,10 @@ int32_t class_1463fdf50::vf4(struct s_14204c1f0_1 *a2)
     } else {
         v3 = 452;
     }
-    if (*(uint32_u *)((void *)v1 + v3) != this->f0x10_32) {
+    if (*(uint32_u *)(((char *)((void *)v1)) + v3) != this->f0x10_32) {
         return 0;
     }
-    v4 = (struct s_14204c1f0_33 *)sub_144e6ea00(a2, 0);
+    v4 = (struct s_14204c1f0_33 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
     if (v4 == NULL) {
         return 0;
     }
@@ -47,7 +47,7 @@ int32_t class_1463fdf50::vf4(struct s_14204c1f0_1 *a2)
         v8 = 0;
         v9 = 0;
         for (;;) {
-            v10 = (uint32_t)*(uint16_u *)((void *)v5 + (v8 << 2) + 850) << 16 == 0x720000;
+            v10 = (uint32_t)*(uint16_u *)(((char *)((void *)v5)) + (v8 << 2) + 850) << 16 == 0x720000;
             v9 = (v9 & 0xffffffffffffff00) | v10;
             if (((v7 == v8) | v10) != 1) {
                 v8 = v8 + 1;

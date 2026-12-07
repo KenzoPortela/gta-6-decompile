@@ -178,7 +178,7 @@ void sub_141dfcc30(struct s_141dfcc30_0 *a1, struct s_141dfcc30_1 *a2)
                             do {
                                 v24 = v21 + v23;
                                 if (v24 != NULL) {
-                                    sub_140d9ec70(v24,   &v18);
+                                    ((struct s_140d9ec70_0 * (*)(FD_ANYARGS))sub_140d9ec70)(v24,   &v18);
                                 }
                                 v23 = v23 + 20;
                             } while (v22 != v23);

@@ -39,5 +39,5 @@ void sub_1421055b0(void *a1, void *a2)
     *(uint32_u *)v3 = v10 + 1;
     v11 = *(uint32_u *)a2;
     *(uint32_u *)(v6 + ((uint64_t)(uint32_t)v10 << 2)) = v11;
-    sub_144d9dab0(&g_149e38b68, (uint8_t)v11); return;
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149e38b68, (uint8_t)v11); return;
 }

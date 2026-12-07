@@ -15,8 +15,8 @@ int32_t class_14662c150::vf34(uint64_t a2, struct s_1404a7dc0_0 *a3)
     if (v1 > 10) {
         v2 = v1;
     } else {
-        local_18 = *(uint128_t *)((void *)this + ((uint64_t)v1 << 4) + 224);
-        v2 = sub_145020110(a3, &local_18, 1);
+        local_18 = *(uint128_t *)(((char *)((void *)this)) + ((uint64_t)v1 << 4) + 224);
+        v2 = sub_145020110(((struct s_14501fd90_1 *)(a3)), &local_18, 1);
     }
     return v2;
 }

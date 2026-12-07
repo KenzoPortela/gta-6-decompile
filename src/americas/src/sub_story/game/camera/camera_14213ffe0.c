@@ -44,6 +44,6 @@ int32_t sub_14213ffe0(struct s_14213ffe0_0 *a1, struct s_14213ffe0_1 *a2)
     v6 = *(ptr_u *)&g_14a958350;
     *(uint32_u *)&g_14a95834c = v5 + 1;
     *(ptr_u *)(v6 + ((uint64_t)(uint32_t)v5 << 3)) = a1;
-    sub_144d9dab0(&g_14a958318, __noarg);
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_14a958318, __noarg);
     return v3;
 }

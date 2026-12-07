@@ -11,6 +11,6 @@ uint64_t sub_14233e5f0(uint64_t a1, struct s_14233e5f0_1 *a2)
 {
     a2->f0x40_64 = (uint64_t)&g_146316cb0;
     a2->f0x130_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(a2->f0x140_64);
+    sub_144fb0750(((void *)(a2->f0x140_64)));
     return ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)a2))->dtor();
 }

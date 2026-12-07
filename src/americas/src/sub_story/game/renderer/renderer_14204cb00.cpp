@@ -22,10 +22,10 @@ int32_t class_1465ee900::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = (struct s_14204cb00_33 *)sub_144da10f0(v1->f0x9c_32);
         if (v2 != NULL) {
-            v3 = (struct s_14204cb00_34 *)sub_144f3ea40(v2->f0x650_64, 114);
+            v3 = (struct s_14204cb00_34 *)sub_144f3ea40(((struct class_146628a10 *)(v2->f0x650_64)), 114);
             if (v3 != NULL) {
                 v4 = (rsi & 0xffffffffffffff00) | 1;
-                if ((uint8_t)sub_14534e130(v3->f0xd0_32, v3->f0x748_64, (__clobbered_r8 & 0xffffffffffffff00) | 1) != 0) {
+                if ((uint8_t)sub_14534e130(v3->f0xd0_32, ((struct s_14036b000_0 *)(v3->f0x748_64)), (__clobbered_r8 & 0xffffffffffffff00) | 1) != 0) {
                     return v4;
                 }
             }

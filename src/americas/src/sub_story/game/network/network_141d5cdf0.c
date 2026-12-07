@@ -102,7 +102,7 @@ void sub_141d5cdf0(void)
         } else if ((uint8_t)sub_1425967d0(v16) != 0) {
             sub_1406b9940(v16);
             sub_144fefc30(v16);
-            sub_144d9c130(v16, 8);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 8);
             sub_145d52c90(*(uint64_u *)&g_14abb9ae0 + v13);
         }
         v21 = *(uint64_u *)&local_251[529];

@@ -35,7 +35,7 @@ uint64_t sub_141c89ea0(void *a1, uint32_t a2, uint32_t a3)
             } else {
                 rax = (struct s_141c89ea0_33 *)sub_144f68b80(*(uint32_u *)(v4 + v2 * v1->f0x8_32 + 156));
                 if (rax != NULL) {
-                    return sub_140019da0(rax->f0xcc00_32, a1);
+                    return ((uint64_t (*)(FD_ANYARGS))sub_140019da0)(rax->f0xcc00_32, a1);
                 }
             }
         }

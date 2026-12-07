@@ -31,7 +31,7 @@ int32_t class_1466c1120::vf27(uint32_t a2, uint32_t a3)
         switch ((uint64_t)a2) {
         case 0:
             if (a3 == 1) {
-                sub_1459b8cf0(this, v1);
+                sub_1459b8cf0(this, ((struct s_140081520_33 *)(v1)));
                 return 0;
             }
             if (a3 != 2) {
@@ -44,7 +44,7 @@ int32_t class_1466c1120::vf27(uint32_t a2, uint32_t a3)
             break;
         case 1:
             if (a3 == 1) {
-                sub_1459b8730(this, v1);
+                sub_1459b8730(this, ((struct s_140001440_32 *)(v1)));
                 return 0;
             }
             if (a3 != 2) {
@@ -61,7 +61,7 @@ int32_t class_1466c1120::vf27(uint32_t a2, uint32_t a3)
                 return 0;
             }
             if (a3 == 1) {
-                sub_1459b8870(this, v1);
+                sub_1459b8870(this, ((struct s_140001440_32 *)(v1)));
                 return 0;
             }
             if (a3 != 0) {
@@ -71,7 +71,7 @@ int32_t class_1466c1120::vf27(uint32_t a2, uint32_t a3)
             return 0;
         case 3:
             if (a3 == 1) {
-                return sub_141ca7820(this);
+                return sub_141ca7820(((struct class_1466c1a00 *)(this)));
             }
             if (a3 != 2) {
                 if (a3 != 0) {

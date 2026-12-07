@@ -9,9 +9,9 @@ uint64_t class_1466b1e60::vf138()
 {
     uint64_t v1;
 
-    v1 = sub_144dc4490(*(uint32_u *)(this->f0x10_64 + 156));
+    v1 = ((uint64_t)(sub_144dc4490(*(uint32_u *)(this->f0x10_64 + 156))));
     if (v1 == 0) {
         return v1;
     }
-    return sub_14000a670(v1 + 0x3d38, 3, 3);
+    return sub_14000a670(((void *)(v1 + 0x3d38)), 3, 3);
 }

@@ -151,7 +151,7 @@ int32_t sub_141cb2660(void *a1, void *a2)
     local_e08 = v_shuffle32x4(v23, v23, 0, 0, 0, 0);
     *(uint128_t *)local_df8 = v_shuffle32x4(v5, v_fadd32x4(v5, v_shuffle32x4(v7, v7, 0, 0, 0, 0)), 0, 1, 6, 3);
     *(uint128_t *)&local_df8[16] = v_shuffle32x4(v5, v_fsub32x4(v5, v_shuffle32x4(v6, v6, 0, 0, 0, 0)), 0, 1, 6, 3);
-    sub_1453159b0(v17, local_df8, &local_e08, 0);
+    ((void (*)(FD_ANYARGS))sub_1453159b0)(v17, local_df8, &local_e08, 0);
     *(uint64_u *)local_df8 = 0;
     *(ptr_u *)&local_df8[8] = (void *)sub_141ff6970;
     sub_1451ae490(local_8e8, local_df8);

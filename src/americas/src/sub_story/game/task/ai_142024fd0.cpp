@@ -13,7 +13,7 @@ int32_t class_146404350::vf20()
     uint64_t v1, v3;
     uint32_t v2;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     if ((this->f0xd0_32 & 0x1fc0000) == 0x40000) {
         v1 = sub_1418118d0(this);
         v2 = (rdi & 0xffffffffffffff00) | 1;
@@ -25,7 +25,7 @@ int32_t class_146404350::vf20()
             sub_144ecf9b0();
             return v2;
         }
-        v3 = sub_144e371c0(*(uint32_u *)(this->f0x10_64 + 156)) + 98;
+        v3 = ((uint64_t)(((char *)(sub_144e371c0(*(uint32_u *)(this->f0x10_64 + 156)))) + 98));
         (void)(atomic_xchg8(v3, 1));
     }
     v2 = 0;

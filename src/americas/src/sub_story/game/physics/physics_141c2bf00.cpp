@@ -23,7 +23,7 @@ int32_t class_146674170::vf136(struct s_1400016d0_33 *a2)
     uint8_t local_128[136];
     uint8_t local_98[100];
 
-    sub_140c13470(local_228);
+    sub_140c13470(((struct s_140c13470_0 *)(local_228)));
     this->vf147(&local_22c);
     *(uint32_u *)&local_228[56] = local_22c;
     *(uint32_u *)&local_228[124] = 11;
@@ -40,7 +40,7 @@ int32_t class_146674170::vf136(struct s_1400016d0_33 *a2)
     }
     v2 = *(uint128_u *)&local_228[12];
     v3 = *(v256_u *)&local_228[32];
-    v4 = (void *)this + 816;
+    v4 = ((char *)((void *)this)) + 816;
     *(uint64_u *)local_128 = *(uint64_u *)local_228;
     *(uint32_u *)&local_128[8] = *(uint32_u *)&local_228[8];
     *(uint128_u *)&local_128[12] = v2;
@@ -53,11 +53,11 @@ int32_t class_146674170::vf136(struct s_1400016d0_33 *a2)
     *(uint64_u *)&local_128[64] = *(uint64_u *)&local_228[64];
     *(v256_u *)&local_128[72] = v5;
     *(v256_u *)&local_128[104] = v6;
-    sub_145072400(local_98, local_198);
+    sub_145072400(((struct s_1400ff690_0 *)(local_98)), ((struct s_1404e9720_34 *)(local_198)));
     v7 = *(v256_u *)&local_198[64];
     *(uint32_u *)&local_98[96] = *(uint32_u *)&local_198[96];
     *(v256_u *)&local_98[64] = v7;
-    sub_14179b2e0(v4, a2, local_128, 0);
+    sub_14179b2e0(((struct class_1461f5dd0 *)(v4)), a2, ((struct s_14179b2e0_2 *)(local_128)), 0);
     v8 = this->f0x130_32;
     if ((v8 >> 8) & 1) {
         v9 = v8;

@@ -18,7 +18,7 @@ void class_1466cd1d0::vf4()
     this->f0x140_32 = 0x1ffff;
     v1 = (struct s_142139890_33 *)sub_144eb3750(*(uint32_u *)(this->f0x8_64 + 156));
     if (v1 != NULL) {
-        sub_14541a710(v1->f0x9c_32, (void *)this + 316, 0); return;
+        sub_14541a710(v1->f0x9c_32, ((char *)((void *)this)) + 316, 0); return;
     }
     return;
 }

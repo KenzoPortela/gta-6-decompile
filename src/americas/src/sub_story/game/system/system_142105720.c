@@ -38,8 +38,8 @@ void sub_142105720(struct s_142105720_0 *a1, struct s_142105720_1 *a2, void *a3,
         return;
     }
     v4 = (struct s_142105720_34 *)a5;
-    v5 = (struct s_142105720_35 *)sub_144eda820(v1, 4);
-    v6 = sub_144e3fa30(v1, 4);
+    v5 = (struct s_142105720_35 *)((void * (*)(FD_ANYARGS))sub_144eda820)(v1, 4);
+    v6 = ((int8_t (*)(FD_ANYARGS))sub_144e3fa30)(v1, 4);
     v7 = v4 == NULL;
     if ((v7 | ((uint8_t)v6 ^ 1)) == 0 && v4->f0x30_8 == 2) {
         if ((uint8_t)sub_140b29550(*(uint32_u *)(v4->f0x20_64 + 1028), v4->f0x9c_32, 0xffffffff00000000) == 0) {

@@ -19,5 +19,5 @@ uint64_t class_146718720::vf44()
     v6 = *(uint32_u *)&g_14ab4e7b8;
     this->f0xa0_32 = v6;
     *(uint32_u *)&g_14ab4e7b8 = v6 + 1;
-    return sub_140c92be0(this, 1);
+    return sub_140c92be0(((struct class_146707380 *)(this)), 1);
 }

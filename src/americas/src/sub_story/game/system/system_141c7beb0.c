@@ -69,7 +69,7 @@ void sub_141c7beb0(struct s_141c7beb0_0 *a1)
         v3 = v3 + 1;
         v4 = v4 - 1;
     } while (v3 != 38);
-    sub_1459559c0(local_81, local_100,   &v6,   &v7);
+    ((void (*)(FD_ANYARGS))sub_1459559c0)(local_81, local_100,   &v6,   &v7);
     if (*(uint8_t *)&local_a8[38] == 1) {
         v8 = 0xffffffffffffffda;
         do {
@@ -171,7 +171,7 @@ void sub_141c7beb0(struct s_141c7beb0_0 *a1)
     }
     if (a1->f0x78_32 != 0) {
         if (v39 != NULL) {
-            sub_144d9c130(v39,   &v42);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v39,   &v42);
         }
         a1->f0x80_64 = 0;
         a1->f0x78_32 = 0;

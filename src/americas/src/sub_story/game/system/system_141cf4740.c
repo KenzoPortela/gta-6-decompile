@@ -100,7 +100,7 @@ void sub_141cf4740(struct s_141cf4740_0 *a1, struct s_145123680_0 *a2, uint64_t 
                 *(ptr_u *)&local_139[249] = (void *)sub_1438508c0;
                 *(ptr_u *)&local_139[257] = (void *)sub_14107ad00;
                 if (v9 != NULL) {
-                    sub_144d9c130(v9, 192);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 192);
                 }
                 v16 = (uint64_t)&local_258[7] & 0xfffffffffffffff0;
                 if (v16 != 0) {

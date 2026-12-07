@@ -29,7 +29,7 @@ void sub_141c3a570(void *a1, struct s_141c3a570_1 *a2, void *a3)
         } else {
             v4 = (void *)v3 + 40;
         }
-        sub_144fc2180(8, v4,   &v5);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(8, v4,   &v5);
         *(uint32_u *)a1 = v5;
         if ((uint32_t)v5 != 0) {
             return;

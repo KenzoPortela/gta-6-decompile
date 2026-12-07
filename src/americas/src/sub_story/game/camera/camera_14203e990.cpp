@@ -18,7 +18,7 @@ uint64_t class_14647b8b0::vf7(struct s_1405e0540_0 *a2)
     if (v1 == 0) {
         v2 = 0;
     } else {
-        v2 = sub_144db9180(&local_10, 8, sub_145232960((void *)this + 32, 4));
+        v2 = sub_144db9180(((struct s_140008d40_0 *)(&local_10)), 8, sub_145232960(((struct s_140008d40_0 *)(((char *)((void *)this)) + 32)), 4));
     }
     return v2;
 }

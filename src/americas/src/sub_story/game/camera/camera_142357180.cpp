@@ -34,9 +34,9 @@ uint64_t class_1461b2580::vf3()
         v3 = self->f0x8_32;
         break;
     case 2:
-        return sub_142910600(v1, 0, 132);
+        return ((uint64_t (*)(FD_ANYARGS))sub_142910600)(v1, 0, 132);
     case 3:
-        return sub_140b2c820(v1, 0, 132);
+        return ((uint64_t (*)(FD_ANYARGS))sub_140b2c820)(v1, 0, 132);
     default:
         __unreachable();
     }

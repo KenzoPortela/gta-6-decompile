@@ -16,13 +16,13 @@ void sub_141bf7100(struct class_1466adb10 *a1)
     if (v1 == NULL) {
         ((struct class_1466aadb0 *)((struct class_1466aadb0 *)a1))->dtor(); return;
     }
-    v2 = v1 - 8;
+    v2 = ((char *)(v1)) - 8;
     v3 = *(uint64_u *)v2;
     if (v3 != 0) {
-        v4 = v1 - 40;
+        v4 = ((char *)(v1)) - 40;
         v5 = (v3 << 3) + (v3 << 5);
         do {
-            sub_144e510e0(v4 + v5);
+            sub_144e510e0(((struct class_1463708a0 *)(((char *)(v4)) + v5)));
             v5 = v5 - 40;
         } while (v5 != 0);
     }

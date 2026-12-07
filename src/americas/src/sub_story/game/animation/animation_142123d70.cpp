@@ -28,9 +28,9 @@ int8_t class_1466854c0::vf73(struct s_140001440_32 *a2, uint32_t a3)
             return 0;
         }
     }
-    v2 = sub_1450a16e0(a2->f0x9c_32);
+    v2 = ((uint64_t)(sub_1450a16e0(a2->f0x9c_32)));
     if (v2 != 0) {
-        v3 = sub_140abf950(v2);
+        v3 = sub_140abf950(((void *)(v2)));
         v4 = 1;
         if ((uint8_t)v3 != 0) {
             return v4;

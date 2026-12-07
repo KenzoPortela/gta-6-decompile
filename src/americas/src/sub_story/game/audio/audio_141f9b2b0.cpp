@@ -13,8 +13,8 @@ int8_t class_146287920::vf164(void *a2, void *a3)
     uint128_t local_68;
     uint128_t local_58;
 
-    v1 = sub_14060d540(this);
-    v2 = v_shuffle32x4(*(uint128_t *)((void *)this + 192), v1, 0, 1, 2, 4);
+    v1 = sub_14060d540(((struct class_1467149b0 *)(this)));
+    v2 = v_shuffle32x4(*(uint128_t *)(((char *)((void *)this)) + 192), v1, 0, 1, 2, 4);
     v3 = VCALL(a2, 122)(a2, 0);
     VCALL(a2, 72)(a2, &local_58);
     v4 = v_shuffle32x4(local_58, v3, 0, 1, 2, 4);
@@ -35,7 +35,7 @@ int8_t class_146287920::vf164(void *a2, void *a3)
     if (30.0f >= v16) {
         this->f0x4c_f32 = v16;
     }
-    sub_14123cd20(this, *(uint32_u *)&g_1477b99c8);
+    sub_14123cd20(((struct class_1467149b0 *)(this)), *(uint32_u *)&g_1477b99c8);
     this->f0x110_16 = this->f0x110_16 + 1;
     *(uint8_t *)a3 = 1;
     return 1;

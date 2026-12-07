@@ -24,8 +24,8 @@ uint64_t sub_141c82b20(uint64_t a1)
 
     v1 = sub_1422161f0(sub_14258b000);
     *(uint8_t *)&g_14ab731e0 = 1;
-    if ((uint32_t)sub_1409daac0(0)   == 1) {
-        sub_1414b29a0(sub_144d9eda0(0), (uint16_t)a1);
+    if ((uint32_t)((int8_t (*)(FD_ANYARGS))sub_1409daac0)(0)   == 1) {
+        sub_1414b29a0(((void * (*)(FD_ANYARGS))sub_144d9eda0)(0), (uint16_t)a1);
         if ((uint16_t)a1 != 0xffff) {
             sub_141f8ae00((uint16_t)a1);
             v2 = 0;

@@ -31,7 +31,7 @@ void sub_141dc5300(struct s_142afd0e0_0 *a1, uint32_t a2, uint64_t a3, struct s_
     if (v2 != 0) {
         v4 = 0;
     } else {
-        sub_144f61e80(&local_6c, 0);
+        ((uint64_t (*)(FD_ANYARGS))sub_144f61e80)(&local_6c, 0);
         v4 = local_6c;
         a3 = (uint32_t)a3;
     }

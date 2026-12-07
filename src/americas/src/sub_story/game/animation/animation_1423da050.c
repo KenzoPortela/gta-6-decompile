@@ -477,7 +477,7 @@ void sub_1423da8b0(uint32_t a1)
                 v35 = v34 + v33 * 24;
                 v36 = *(uint32_u *)v24;
                 *(uint32_u *)(v35 + 16) = v36;
-                sub_1423dae80(v35 + 24, v24 + 8, v36, ((uint64_t)v22 & 0xffffffffffffff00) | v32);
+                ((struct s_1423dae80_0 * (*)(FD_ANYARGS))sub_1423dae80)(v35 + 24, v24 + 8, v36, ((uint64_t)v22 & 0xffffffffffffff00) | v32);
                 v13 = *(ptr_u *)&g_14aad4018;
                 v18 = v13 + v17;
                 v37 = *(uint128_t *)v18;

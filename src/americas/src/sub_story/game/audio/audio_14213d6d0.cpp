@@ -10,7 +10,7 @@ void class_1465f5140::vf2()
     uint32_t v1;
 
     if (this->f0x2b0_8 == 1) {
-        sub_140059dd0((void *)this + 32);
+        sub_140059dd0(((struct s_140040ec0_0 *)(((char *)((void *)this)) + 32)));
         v1 = this->f0x2a8_32;
         if (v1 != -1) {
             sub_1456db100(v1);

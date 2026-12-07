@@ -25,10 +25,10 @@ int8_t class_14627aff0::vf163(struct s_1400189b0_35 *a2)
     if ((uint8_t)sub_144fc30b0(v1) != 0 || this->f0x10_32 != a2->f0x10_32) {
         return 0;
     }
-    v2 = sub_145245780(this);
+    v2 = ((uint64_t)(sub_145245780(((struct class_14626b050 *)(this)))));
     if (v2 == VCALL(a2, 58)(a2)) {
         if ((this->f0x112_8 & 2) != 0) {
-            sub_1404b1f10(this, &local_28);
+            sub_1404b1f10(((struct class_146209ce0 *)(this)), &local_28);
             VCALL(a2, 72)(a2, &local_38);
             v3 = v_fsub32x4(local_28, local_38);
             v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
@@ -38,7 +38,7 @@ int8_t class_14627aff0::vf163(struct s_1400189b0_35 *a2)
                 return 1;
             }
         } else {
-            v7 = this->vf61();
+            v7 = ((uint64_t)(this->vf61()));
             v8 = VCALL(a2, 61)(a2);
             if (v7 == v8) {
                 return 1;

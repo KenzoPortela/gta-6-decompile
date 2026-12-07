@@ -34,9 +34,9 @@ void *class_1461ba7c0__vf1(uint64_t a1, void *a2)
 
 struct class_1461ba7c0 *class_1461ba7c0::vf4(uint32_t a2)
 {
-    sub_142300ee0(this->f0x8_64);
+    sub_142300ee0(((void *)(this->f0x8_64)));
     if (a2 != 0) {
-        sub_144d9c130(this, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 24);
     }
     return this;
 }

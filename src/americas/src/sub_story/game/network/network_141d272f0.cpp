@@ -28,7 +28,7 @@ int8_t class_14667c1b0::vf16(struct class_14667b360 *a2, struct s_140005a50_0 *a
     v10 = v_fmax_x86_32x4(v4, v6);
     v11 = v_fmin_x86_32x4(v4, v6);
     v12 = a2->f0x20_64;
-    v13 = *(uint128_t *)((void *)a2 + 64);
+    v13 = *(uint128_t *)(((char *)((void *)a2)) + 64);
     v14 = (uint64_t)v13;
     v15 = v_fmul32x4(v_fsub32x4(v_shuffle64x2(v12, v12, 0, 0), v_shuffle64x2(v14, v14, 0, 0)), v_shuffle32x4(v_select32x4(v_fcmp_olt32x4(v_fsub32x4(v11, v7) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), v_fsub32x4(v10, v7) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff)), v10, v11), v_shuffle32x4(v9, v9, 0, 0, 0, 0), 0, 4, 1, 5));
     v16 = (uint8_t)movemask32x4(v_fcmp_ole32x4(v_fadd32x4(v8, u128(0xb727c5acb727c5ac, 0xb727c5acb727c5ac)), v15) & v_fcmp_ole32x4(v15, v_fadd32x4(v8, u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac)))) & 3;
@@ -59,9 +59,9 @@ int8_t class_14667c1b0::vf16(struct class_14667b360 *a2, struct s_140005a50_0 *a
     self->f0x14_32 = rcpss(rsqrtss((uint32_t)v_fadd32x4(v_shuffle32x4(v26, v26, 0, 2, 4, 6), v_shuffle32x4(v26, v26, 1, 3, 5, 7))));
     v28 = v_shuffle32x4(v15, v15, 1, 1, 3, 3);
     v29 = as_f32((uint32_t)v28) + as_f32((uint32_t)v28);
-    sub_1450e6ed0(v15, insert128(v28, as_u32(v29), 0, 32), (void *)self + 96);
+    sub_1450e6ed0(v15, insert128(v28, as_u32(v29), 0, 32), ((char *)((void *)self)) + 96);
     self->f0x6c_f32 = as_f32((uint32_t)v26) * 3.1415927f * v29;
-    local_78 = v_fmul32x4(*(uint128_t *)((void *)a2 + 80), *(uint128_u *)a3);
+    local_78 = v_fmul32x4(*(uint128_t *)(((char *)((void *)a2)) + 80), *(uint128_u *)a3);
     sub_144ee47b0(self, &local_78);
     return v16 != 3;
 }

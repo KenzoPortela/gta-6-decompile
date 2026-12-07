@@ -28,7 +28,7 @@ void sub_14210b5b0(struct s_14210b5b0_0 *a1, struct s_14210b5b0_1 *a2, uint128_t
     if ((int32_t)a2->f0x1c98_32 < 1) {
         return;
     }
-    v1 = (void *)a2 + 5336;
+    v1 = ((char *)((void *)a2)) + 5336;
     v2 = 0;
     v3 = 0;
     do {
@@ -45,21 +45,21 @@ void sub_14210b5b0(struct s_14210b5b0_0 *a1, struct s_14210b5b0_1 *a2, uint128_t
         }
     continue_b8:
         v3 = v3 + 1;
-        v1 = v1 + 40;
+        v1 = ((char *)(v1)) + 40;
     } while (v3 < (int32_t)a2->f0x1c98_32);
     *(uint32_u *)&local_360[800] = v2;
     if ((int32_t)v2 < 1) {
         return;
     }
     v7 = v2;
-    sub_1446a83c0(local_360, local_388 + (v7 << 4) + 40, v7);
+    sub_1446a83c0(((struct s_1415d6110_105 *)(local_360)), ((struct s_1415d6110_105 *)(local_388 + (v7 << 4) + 40)), v7);
     if (*(int32_u *)&local_360[800] < 1) {
         return;
     }
     v8 = (uint64_t)local_360;
     v9 = 0;
     do {
-        sub_140d00480(*(uint64_u *)v8, 52);
+        sub_140d00480(((struct s_1400016d0_33 *)(*(uint64_u *)v8)), 52);
         if (v9 > 2) {
             return;
         }

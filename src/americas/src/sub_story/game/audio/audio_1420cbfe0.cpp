@@ -16,5 +16,5 @@ void class_1465e6d20::vf27(struct s_1400715f0_33 *a2, struct s_145097b50_2 *a3)
     if (this->f0x48_8 != 2) {
         return;
     }
-    sub_145097b50(a2, this->f0x40_64, a3); return;
+    sub_145097b50(a2, ((struct class_1465ea210 *)(this->f0x40_64)), a3); return;
 }

@@ -51,18 +51,18 @@ int32_t class_1466067d0::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
 L_1420eae82:
-    sub_144f92f10(local_30, v1);
-    if ((uint8_t)sub_144f93220(local_30) == 0) {
-        sub_1450422a0(local_30);
+    sub_144f92f10(((struct s_140d885d0_0 *)(local_30)), v1);
+    if ((uint8_t)sub_144f93220(((struct s_140d885d0_0 *)(local_30))) == 0) {
+        sub_1450422a0(((struct s_140d885d0_0 *)(local_30)));
         return 0;
     }
     if (this->f0x18_8 == 0) {
-        v7 = (struct s_1420eae50_33 *)sub_145042180(local_30);
+        v7 = (struct s_1420eae50_33 *)sub_145042180(((struct s_140d885d0_0 *)(local_30)));
         if (v7 == NULL || v7->f0xc_32 < 2) {
-            sub_1450422a0(local_30);
+            sub_1450422a0(((struct s_140d885d0_0 *)(local_30)));
             return 0;
         }
     }
-    sub_1450422a0(local_30);
+    sub_1450422a0(((struct s_140d885d0_0 *)(local_30)));
     return ((uint64_t)local_30 & 0xffffffffffffff00) | 1;
 }

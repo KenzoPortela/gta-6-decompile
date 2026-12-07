@@ -15,7 +15,7 @@ uint64_t class_146636ac0::vf32(float a2)
 
     this->f0x21f3_8 = f32_to_i32_trunc(a2 * 255.0f);
     v1 = (struct s_14515ba70_0 *)this->f0x90_64;
-    v2 = *(uint32_u *)(sub_145159620(v1) + 204);
+    v2 = *(uint32_u *)(((char *)(sub_145159620(v1))) + 204);
     if (v2 == this->f0x21f0_32) {
         v3 = (struct s_1420ffb00_33 *)(uint64_t)v2;
     } else {

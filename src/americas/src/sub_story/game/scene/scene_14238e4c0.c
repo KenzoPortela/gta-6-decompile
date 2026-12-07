@@ -14,7 +14,7 @@ int8_t class_1461cc040__vf1(uint64_t a1, uint32_t a2)
         v1 = 0;
     } else {
         sub_1401807d0(local_14, 0x88b7a27f, 0, a2);
-        v2 = sub_14332fad0(local_14, 0x88b7a27f, 0);
+        v2 = ((uint64_t (*)(FD_ANYARGS))sub_14332fad0)(local_14, 0x88b7a27f, 0);
         v1 = (uint8_t)v2 != 0;
     }
     return v1;

@@ -218,7 +218,7 @@ int32_t sub_141ff2bc0(struct class_1463c0050 *a1)
                     *(uint64_u *)&local_1b8[48] = a1->f0x20_64;
                 }
                 if (*(uint64_u *)&local_1b8[40] == 0) {
-                    sub_141ff1da0(*(uint64_u *)&local_1b8[48], v37->f0x44_32, 255);
+                    ((void (*)(FD_ANYARGS))sub_141ff1da0)(*(uint64_u *)&local_1b8[48], v37->f0x44_32, 255);
                     goto continue_b56;
                 }
                 v44 = *(ptr_u *)(*(uint64_u *)&local_1b8[40] + 3136);

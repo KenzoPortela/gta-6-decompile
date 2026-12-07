@@ -18,7 +18,7 @@ void sub_141da5200(uint64_t a1, uint64_t a2)
     }
     if (*(uint64_u *)&g_14712b5f8 == 0) {
         v1 = sub_144f97130(0x100000);
-        v2 = (struct class_146187fe0 *)sub_144d9c160(4736, 8);
+        v2 = (struct class_146187fe0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(4736, 8);
         if (v2 != NULL) {
             ((struct class_146187fe0 *)(v2))->ctor(v1, 0x100000);
         }

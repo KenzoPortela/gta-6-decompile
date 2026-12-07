@@ -54,7 +54,7 @@ void sub_1423074c0(struct s_1423074c0_0 *a1, uint64_t a2, void *a3)
             v7 = (void *)v2 + 16;
             goto L_b4;
         }
-        sub_1402675a0(&g_146dd5b58, 1, __noarg, 401, 0xfa7f0d6e, 3, 16);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146dd5b58, 1, __noarg, 401, 0xfa7f0d6e, 3, 16);
         a2 = (uint32_t)a2;
     }
     v7 = (struct s_1423074c0_33 *)sub_144fac3c0(a1->f0x28_64, 96, 16);

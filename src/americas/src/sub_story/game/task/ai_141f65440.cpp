@@ -20,7 +20,7 @@ uint64_t class_146186520::vf3(struct s_14003aff0_32 *a2, struct class_1462e6510 
         a3->f0x96_16 = ((uint32_t)a3->f0x96_16 & 0xfffffff0) + 1;
         v2 = sub_14014f6f0(a3);
         if ((uint8_t)v2 != 0) {
-            return sub_14066f2f0(this, a3);
+            return sub_14066f2f0(this, ((struct s_1400016d0_33 *)(a3)));
         }
     }
     return v2;

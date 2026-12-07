@@ -17,7 +17,7 @@ struct class_146399040 *class_146399040::ctor(struct s_1400016d0_33 *a2, void *a
     v2 = a5;
     local_18 = *(uint128_t *)a3;
     ((struct class_146398d60 *)((struct class_146398d60 *)this))->ctor_2(a2, &local_18, 2, a4, v2, v1);
-    this->vt = (void *)&g_146399040;
+    this->vt = ((struct class_146399040_vtbl *)((void *)&g_146399040));
     this->f0x8_64 = (uint64_t)"pH";
     this->f0x2cc0_32 = 0x3fff;
     this->f0x2cd0_64 = 0;

@@ -20,7 +20,7 @@ void sub_142231240(struct s_142231240_0 *a1)
     } else {
         v3 = ((uint32_t (*)(FD_ANYARGS))((fn_t)a1->f0x28_64))((void *)a1 + 16);
     }
-    sub_1419bce10(v3 + v2,   &v4);
+    ((void (*)(FD_ANYARGS))sub_1419bce10)(v3 + v2,   &v4);
     *(uint32_u *)v1 = v4;
     return;
 }

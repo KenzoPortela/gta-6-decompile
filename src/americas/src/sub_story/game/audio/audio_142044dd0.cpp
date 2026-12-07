@@ -23,7 +23,7 @@ int32_t class_1464fc2f0::vf4(struct s_14004dc20_0 *a2)
         if (v3 == 0) {
             v2 = 0;
         } else {
-            v4 = (struct s_140140130_0 *)sub_144e6e9f0(v3);
+            v4 = (struct s_140140130_0 *)sub_144e6e9f0(((void *)(v3)));
             local_28 = 0;
             sub_140140130(v4, 0xed9a9404, &local_28);
             v5 = local_28;

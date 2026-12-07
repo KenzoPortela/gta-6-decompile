@@ -17,14 +17,14 @@ void sub_141cf8f00(void)
     uint8_t local_30[24];
     uint8_t local_18[13];
 
-    if ((int32_t)sub_1455e0e30(local_18)   < 0) {
+    if ((int32_t)((int32_t (*)(FD_ANYARGS))sub_1455e0e30)(local_18)   < 0) {
         return;
     }
     if (*(uint8_t *)&local_18[12] != 0) {
         return;
     }
     ((struct class_146187a88 *)((struct class_146187a88 *)local_30))->ctor();
-    if ((uint8_t)sub_141d109e0(local_30, 3, 3) == 0) {
+    if ((uint8_t)sub_141d109e0(((struct class_146187a88 *)(local_30)), 3, 3) == 0) {
         ((struct class_146187a88 *)((struct class_146187a88 *)local_30))->dtor();
         return;
     }
@@ -32,11 +32,11 @@ void sub_141cf8f00(void)
     if (v1 == NULL) {
         GetLastError();
     } else {
-        if ((int32_t)sub_1455e0ea0(*(uint64_u *)&local_30[16], v1, sub_1422188a0, &local_38) >= 0) {
+        if ((int32_t)sub_1455e0ea0(*(uint64_u *)&local_30[16], v1, ((uint64_t)(sub_1422188a0)), ((uint64_t)(&local_38))) >= 0) {
             if ((uint32_t)WaitForSingleObjectEx(v1, 0xffffffff, 0) != 0) {
                 GetLastError();
             }
-            sub_1455e0f44(local_38, 1);
+            ((void (*)(FD_ANYARGS))sub_1455e0f44)(local_38, 1);
         }
         CloseHandle(v1);
     }

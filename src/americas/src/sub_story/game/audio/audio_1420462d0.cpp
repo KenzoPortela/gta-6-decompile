@@ -61,19 +61,19 @@ int8_t class_1464f9650::vf4(struct s_14004dc20_0 *a2)
         v2 = this->f0x15_8 == 0;
         return v2;
     }
-    v6 = (struct s_1420462d0_32 *)sub_140603290(v5, v1);
+    v6 = (struct s_1420462d0_32 *)sub_140603290(v5, ((struct s_1400016d0_33 *)(v1)));
     if ((uint8_t)(uint64_t)v6 == 0) {
         v1 = v6;
         v2 = this->f0x15_8 == 0;
         return v2;
     }
-    v7 = (struct s_1420462d0_32 *)sub_145923980(v4, v1);
+    v7 = (struct s_1420462d0_32 *)sub_145923980(v4, ((struct s_1400016d0_33 *)(v1)));
     if ((uint8_t)(uint64_t)v7 != 0) {
         v1 = v7;
         v2 = this->f0x15_8 == 0;
         return v2;
     }
-    v8 = (struct s_1420462d0_32 *)sub_140e8c730(v4);
+    v8 = (struct s_1420462d0_32 *)sub_140e8c730(((struct s_1400016d0_33 *)(v4)));
     if ((uint8_t)(uint64_t)v8 == 0) {
         v1 = v8;
         v2 = this->f0x15_8 == 0;
@@ -115,7 +115,7 @@ int8_t class_1464f9650::vf4(struct s_14004dc20_0 *a2)
     }
     v21 = sub_144f3aef0(v15);
     if (v21 != 0) {
-        v21 = sub_1450e52e0(v21 + 16, 151);
+        v21 = sub_1450e52e0(((void *)(v21 + 16)), 151);
         if ((uint32_t)v21 != 0) {
             v22 = 0;
             v23 = this->f0x15_8;

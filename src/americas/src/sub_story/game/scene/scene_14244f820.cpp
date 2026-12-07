@@ -9,7 +9,7 @@ struct class_1461d7910 *class_1461d7910::ctor(uint64_t a2)
     uint8_t v1;
 
     ((struct class_1461d2110 *)((struct class_1461d2110 *)this))->ctor(a2);
-    this->vt = (void *)&g_1461d7910;
+    this->vt = ((struct class_1461d7910_vtbl *)((void *)&g_1461d7910));
     this->f0x68_32 = 0;
     this->f0x6c_16 = this->f0x6c_16 | 0x7ff;
     v1 = (this->f0x76_8 & 0xe0) | 0xf;
@@ -26,10 +26,10 @@ struct class_1461d7910 *class_1461d7910::ctor(uint64_t a2)
     this->f0x88_64 = 0;
     this->f0x94_64 = 0;
     this->f0x9c_32 = 0xffffffff;
-    *(v256_u *)((void *)this + 208) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 176) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 208) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 176) = v256(0, 0, 0, 0);
     this->f0xf0_32 = 0xfffcffff;
-    *(uint128_t *)((void *)this + 160) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 160) = 0;
     this->f0xf4_64 = 0;
     this->f0xfc_8 = 0;
     return this;

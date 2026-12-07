@@ -48,7 +48,7 @@ uint64_t class_1461cd650::vf3(uint64_t a2, uint64_t a3, uint8_t a4, uint64_t a5,
     *(uint16_u *)&local_48[4] = v2;
     this->vt->vf7__purecall(this, local_50);
     v7 = this->vt->vf6__purecall(this);
-    if ((uint32_t)sub_140592930(&local_84, 4, (uint32_t)v7, local_50, v5, v4, v3, local_48) == 0) {
+    if ((uint32_t)sub_140592930(((struct s_14127ac00_0 *)(&local_84)), 4, (uint32_t)v7, ((struct s_140063cc0_0 *)(local_50)), v5, v4, v3, ((uint64_t)(local_48))) == 0) {
         v8 = __clobbered_r8;
     } else {
         v9 = this->f0x18_32;
@@ -72,7 +72,7 @@ uint64_t class_1461cd650::vf3(uint64_t a2, uint64_t a3, uint8_t a4, uint64_t a5,
                     v21 = (uint16_t)v20;
                     do {
                         v22 = ctz32(v21);
-                        if (*(uint32_u *)(v18 + ((uint64_t)v22 << 3) + 16) != v10) goto continue_14237cb9a;
+                        if (*(uint32_u *)(((char *)(v18)) + ((uint64_t)v22 << 3) + 16) != v10) goto continue_14237cb9a;
                         v23 = (v17 << 4) | v22;
                         if (v23 == -1) goto break_b11;
                         v24 = v8 + (uint64_t)(v23 >> 4) * 144 + ((uint64_t)(v22 & 0xf) << 3) + 20;
@@ -109,7 +109,7 @@ break_b11:
         *(uint8_t *)&local_70[4] = v6->f0x4_8;
         v32 = (struct s_14127ac00_0 *)local_98;
         *(uint8_t *)&local_70[5] = v6->f0x5_8;
-        v33 = sub_14100c3a0(v32, v30, v31, local_70, v5, v4, v3, local_68);
+        v33 = sub_14100c3a0(v32, v30, v31, ((struct s_140063cc0_0 *)(local_70)), v5, v4, v3, ((uint64_t)(local_68)));
         return v33;
     }
     this->vt->vf9__purecall(this, local_58);
@@ -125,6 +125,6 @@ break_b11:
     v28 = (uint64_t)local_60;
 L_b13:
     *(uint8_t *)(v28 + 5) = v27;
-    v33 = sub_140592930(local_98, local_90, (__clobbered_r8 & 0xffffffffffffff00) | local_99, v28, local_c8, local_c0, local_b8, local_b0);
+    v33 = sub_140592930(((struct s_14127ac00_0 *)(local_98)), local_90, (__clobbered_r8 & 0xffffffffffffff00) | local_99, ((struct s_140063cc0_0 *)(v28)), local_c8, local_c0, local_b8, local_b0);
     return v33;
 }

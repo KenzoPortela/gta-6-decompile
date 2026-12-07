@@ -271,7 +271,7 @@ void sub_1421aef60(void *a1, struct s_1421aef60_1 *a2, uint64_t a3, float a4, ui
             sub_14217ac20(&local_1c8, &local_128);
             sub_14217a5b0(&local_1c8, local_138);
             *(uint128_t *)local_1b8 = *(uint128_u *)sub_14217a900(local_138, &g_145fc6fa0);
-            v29 = sub_14217abe0(local_1b8, 160);
+            v29 = ((float (*)(FD_ANYARGS))sub_14217abe0)(local_1b8, 160);
             if (!(1e-7f > as_f32(as_u32(v8) & 0x7fffffff))) {
                 v30 = (v27 - v3) * as_f32(local_1e0);
                 v31 = -(int32_t)(v30 < 0.0f);

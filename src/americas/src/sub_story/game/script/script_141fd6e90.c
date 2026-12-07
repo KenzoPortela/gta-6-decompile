@@ -34,7 +34,7 @@ int8_t sub_141fd6e90(struct s_141fd6e90_0 *a1)
         v4 = sub_144f3aef0(v1);
         if (v4 != 0) {
             v5 = sub_1450e52e0(v4 + 16, 45);
-            v6 = sub_144dc06c0((uint32_t)v5, 45);
+            v6 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v5, 45);
             return (uint32_t)v6 >= *(uint32_u *)&g_14a94b44c;
         }
     }

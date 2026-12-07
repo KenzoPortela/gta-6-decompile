@@ -6,7 +6,7 @@
 
 float class_1466985d0::vf1()
 {
-    sub_140864100(this, 0x2325cf56);
+    sub_140864100(((struct class_1462f1ef0 *)(this)), 0x2325cf56);
     this->f0x90_64 = 0xbf800000;
     return -1.0f;
 }

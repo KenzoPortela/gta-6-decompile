@@ -95,7 +95,7 @@ void *sub_141e44870(struct s_141e44870_0 *a1, uint32_t a2)
             v20 = v30 >> 4;
             v33 = v20 * 400 + (uint64_t)v8 + v32 * 24;
             *(uint32_u *)(v33 + 16) = v1;
-            sub_140438820(v33 + 24, __noarg);
+            ((void * (*)(FD_ANYARGS))sub_140438820)(v33 + 24, __noarg);
             break;
         }
         v26 = 0;

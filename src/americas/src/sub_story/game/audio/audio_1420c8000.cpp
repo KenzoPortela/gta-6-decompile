@@ -28,13 +28,13 @@ int8_t sub_1420c8000(struct s_1420c8000_0 *a1, void *a2, struct s_1420c8000_2 *a
     uint8_t local_3b78[15152];
 
     __chkstk();
-    if ((uint8_t)sub_14069fd50(*(uint64_u *)(a4->f0x3b30_64 + 16)) != 0) {
-        if ((uint8_t)sub_14069fde0(*(uint64_u *)(a4->f0x3b30_64 + 16)) != 0) {
-            ((struct class_146696f80 *)((struct class_146696f80 *)&local_3b88))->ctor_2(a1->f0x1e0_64 + 32, a3);
-            sub_14540f110(&local_3b88, local_3c18, 0);
-            v1 = *(ptr_u *)local_3c18;
+    if ((uint8_t)sub_14069fd50(((void *)(*(uint64_u *)(a4->f0x3b30_64 + 16)))) != 0) {
+        if ((uint8_t)sub_14069fde0(((void *)(*(uint64_u *)(a4->f0x3b30_64 + 16)))) != 0) {
+            ((struct class_146696f80 *)((struct class_146696f80 *)&local_3b88))->ctor_2(((struct class_146696f80 *)(a1->f0x1e0_64 + 32)), a3);
+            sub_14540f110(((struct class_146696f80 *)(&local_3b88)), ((struct s_14001cf40_32 *)(local_3c18)), 0);
+            v1 = ((struct s_14001bfc0_32 *)(*(ptr_u *)local_3c18));
             v2 = *(uint32_u *)&local_3c18[8];
-            if (v2 == (uint32_t)sub_144e05fa0(v1->f0x8_64)) {
+            if (v2 == (uint32_t)sub_144e05fa0(((struct class_146699e40 *)(v1->f0x8_64)))) {
                 v3 = 0;
             } else {
                 v4 = VCALL(v1, 30)(v1, v2);
@@ -56,11 +56,11 @@ int8_t sub_1420c8000(struct s_1420c8000_0 *a1, void *a2, struct s_1420c8000_2 *a
             v15 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v14, v14, 4, 12, 5, 13, 6, 14, 7, 15), 16));
             *(uint128_t *)a2 = v_fmuladd32x4(v_shuffle64x2(v15, v15, 1, 3), 0x4200000042000000, v14);
             local_3b88 = (uint64_t)&g_146696f80;
-            sub_144e2aa90(local_3b78,   &v16);
+            ((uint64_t (*)(FD_ANYARGS))sub_144e2aa90)(local_3b78,   &v16);
             return (v16 & 0xffffffffffffff00) | 1;
         }
     }
     v17 = (struct s_1420c8000_33 *)a3->f0x8_64;
-    v18 = sub_1401cfec0(a3->f0x0_64, v17->f0x0_64, v17->f0x30_32, 0xc68a48f6, 0xa8096a03, a2);
+    v18 = sub_1401cfec0(((void *)(a3->f0x0_64)), ((void *)(v17->f0x0_64)), v17->f0x30_32, 0xc68a48f6, 0xa8096a03, ((uint64_t)(a2)));
     return v18;
 }

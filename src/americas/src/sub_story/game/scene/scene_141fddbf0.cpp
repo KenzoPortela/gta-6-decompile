@@ -6,5 +6,5 @@
 
 void class_14659ef10::sub_141fddbf0(uint64_t a2)
 {
-    sub_144fc5a80(this, a2, *(uint64_u *)&g_146a233b0); return;
+    sub_144fc5a80(((struct class_146307100 *)(this)), ((void *)(a2)), ((struct class_14659e650 *)(*(uint64_u *)&g_146a233b0))); return;
 }

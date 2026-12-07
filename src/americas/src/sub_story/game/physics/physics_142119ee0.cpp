@@ -20,21 +20,21 @@ struct class_1465a1bc0 *class_1465a1bc0::ctor_5(struct s_1400ebd90_0 *a2, uint32
     this->f0x18_32 = 0;
     this->f0x1c_32 = a3;
     this->f0x20_32 = a2->f0x300_32;
-    this->vt = (void *)&g_1465a1bc0;
+    this->vt = ((struct class_1465a1bc0_vtbl *)((void *)&g_1465a1bc0));
     v1 = *(ptr_u *)(a2->f0x2f8_64 + 8);
-    v2 = (struct s_142119ee0_33 *)sub_144f70230(a2->f0x108_64, v1, a3);
+    v2 = (struct s_142119ee0_33 *)sub_144f70230(((void *)(a2->f0x108_64)), v1, a3);
     v3 = v2->f0x6c_32;
     if (v3 < 1) {
         return this;
     }
     v4 = 14;
     for (;;) {
-        v5 = (void *)v2 + (v4 << 3);
+        v5 = ((char *)((void *)v2)) + (v4 << 3);
         v6 = *(ptr_u *)v5;
         if (((uint32_t (*)(FD_ANYARGS))VCALL(v6, 3))(v6, v1)   != 2) {
             v7 = NULL;
         } else {
-            v7 = *(ptr_u *)v5;
+            v7 = ((struct s_1400ebf50_33 *)(*(ptr_u *)v5));
         }
         v8 = v7 == NULL;
         v1 = (void *)((__clobbered_rdx & 0xffffffffffffff00) | (uint8_t)v8);

@@ -13,7 +13,7 @@ uint64_t class_1465cf0a0::vf13(uint8_t a2)
     struct s_1420c07a0_33 *v2;
     struct s_1404f6e60_2 *v3;
 
-    v1 = (struct s_1420c07a0_32 *)sub_144db7a60(this->f0x10_64);
+    v1 = (struct s_1420c07a0_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
@@ -26,7 +26,7 @@ uint64_t class_1465cf0a0::vf13(uint8_t a2)
         if (a2 == 0) {
             return sub_1404f6e60(this, v1, v3);
         }
-        return sub_1404f6fc0(this, v1, v3);
+        return ((uint64_t)(sub_1404f6fc0(this, v1, v3)));
     }
     return (uint64_t)v2;
 }

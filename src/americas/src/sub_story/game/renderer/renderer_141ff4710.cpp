@@ -14,10 +14,10 @@ int32_t class_1463c30a0::class_1463c2550__vf166_off1(struct s_140679050_1 *a2)
     struct s_141ff4710_33 *v3;
     int32_t v4;
 
-    if ((uint8_t)sub_140679520(this, a2) != 0) {
+    if ((uint8_t)sub_140679520(((struct class_1463c2af0 *)(this)), a2) != 0) {
         return 0;
     }
-    v1 = sub_140679260(this);
+    v1 = sub_140679260(((struct class_1463c2af0 *)(this)));
     v2 = (rsi & 0xffffffffffffff00) | 1;
     if ((uint8_t)v1 != 0 || this->f0x48a_8 != 0) {
         return v2;
@@ -92,7 +92,7 @@ int32_t class_1463c30a0::class_1463c2550__vf166_off1(struct s_140679050_1 *a2)
     if (this->f0x420_8 > 31) {
         return v2;
     }
-    if ((uint8_t)sub_140679420(this) != 0) {
+    if ((uint8_t)sub_140679420(((struct class_1463c2af0 *)(this))) != 0) {
         return v2;
     }
     if (this->f0x838_8 != 0) {

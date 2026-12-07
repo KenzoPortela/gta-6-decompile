@@ -157,7 +157,7 @@ uint64_t class_1461ae860::vf6(uint64_t a2, struct s_14127ac00_0 *a3, uint64_t a4
         *(uint32_u *)local_40 = v21->f0x0_32;
         *(uint8_t *)&local_40[4] = v21->f0x4_8;
         *(uint8_t *)&local_40[5] = v21->f0x5_8;
-        v1 = sub_140592930(a3, a4, v22, local_40, &local_50, v33, 11, local_38);
+        v1 = sub_140592930(a3, a4, v22, ((struct s_140063cc0_0 *)(local_40)), ((uint64_t)(&local_50)), v33, 11, ((uint64_t)(local_38)));
     }
     return v1;
 }

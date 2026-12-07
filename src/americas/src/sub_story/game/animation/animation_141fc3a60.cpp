@@ -15,7 +15,7 @@ void class_14632d9f0::vf1()
         v3 = (uint32_t)v1 << 3;
         v4 = 0;
         do {
-            sub_141736ad0(*(uint64_u *)(v2 + v4), 0);
+            sub_141736ad0(*(uint64_u *)(((char *)(v2)) + v4), 0);
             v4 = v4 + 8;
         } while (v3 != v4);
     }
@@ -25,7 +25,7 @@ void class_14632d9f0::vf1()
         v7 = (uint32_t)v5 << 3;
         v8 = 0;
         for (;;) {
-            sub_141736ad0(*(uint64_u *)(v6 + v8), 1);
+            sub_141736ad0(*(uint64_u *)(((char *)(v6)) + v8), 1);
             v8 = v8 + 8;
             if (v7 == v8) break;
         }

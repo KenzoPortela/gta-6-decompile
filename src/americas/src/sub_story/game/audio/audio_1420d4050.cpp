@@ -37,7 +37,7 @@ int32_t class_1465f84d0::vf11(uint64_t a2, struct s_140140740_2 *a3, struct s_14
         v4 = (void *)self->vt->vf9(self, *(uint32_u *)(v3 + 10), 0, 0);
         self->f0x1a8_64 = (uint64_t)v4;
         if (v4 != NULL) {
-            v5 = f32_to_i32_trunc(as_f32((uint32_t)sub_144ddfdc0(self, v4, __noarg, __noarg)));
+            v5 = f32_to_i32_trunc(as_f32((uint32_t)sub_144ddfdc0(((struct s_1404a5170_0 *)(self)), v4, __noarg, __noarg)));
         } else {
             v5 = *(int16_u *)v3;
         }
@@ -61,9 +61,9 @@ int32_t class_1465f84d0::vf11(uint64_t a2, struct s_140140740_2 *a3, struct s_14
             self->f0x1b8_32 = v14 < 1024 ? v14 : 1024;
         }
         self->f0x1bc_32 = *(uint16_u *)(v3 + 4);
-        sub_144dd3330(*(uint32_u *)(v3 + 6), &local_44);
+        sub_144dd3330(((void *)(*(uint32_u *)(v3 + 6))), &local_44);
         self->f0x1b0_32 = local_44;
-        sub_144dd3330(*(uint32_u *)(v3 + 18), &local_48);
+        sub_144dd3330(((void *)(*(uint32_u *)(v3 + 18))), &local_48);
         self->f0x1b4_32 = local_48;
         v15 = self->f0x38_64;
         self->f0x1c8_8 = (v15 & 0xc000000000) == 0x4000000000;
@@ -75,18 +75,18 @@ int32_t class_1465f84d0::vf11(uint64_t a2, struct s_140140740_2 *a3, struct s_14
         }
         v17 = (void *)(v3 + 14);
         v18 = a5;
-        if ((uint32_t)sub_144e66270(*(uint32_u *)v17, 0)   != 0) {
-            sub_144dd3330(*(uint32_u *)v17, local_4c);
+        if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144e66270)(*(uint32_u *)v17, 0)   != 0) {
+            sub_144dd3330(((void *)(*(uint32_u *)v17)), local_4c);
             v19 = (uint64_t)local_4c;
         } else {
             v19 = (uint64_t)&self->f0x1b0_32;
         }
         v20 = *(uint32_u *)v19;
-        v21 = (struct s_1420d4050_32 *)sub_14528e0b0(v20, self, a3, a4, v18);
+        v21 = (struct s_1420d4050_32 *)sub_14528e0b0(v20, ((struct class_1465f9120 *)(self)), a3, a4, v18);
         if (v21 == NULL) {
-            v2 = sub_144dd3390(sub_144ddb100(1), v20) != 0 ? (uint32_t)1 : 15;
+            v2 = sub_144dd3390(((struct s_144dd3390_0 *)(sub_144ddb100(1))), v20) != 0 ? (uint32_t)1 : 15;
         } else {
-            sub_144ed3190(self, 0, v21);
+            sub_144ed3190(((struct class_1465f9850 *)(self)), 0, v21);
             if ((v21->f0xf9_8 & 1) != 0 && v21->f0x9e_16 == 0 && v21->f0x8c_16 == 0 && v21->f0x84_32 == 0) {
                 sub_144dde560(v21);
                 v2 = 0;

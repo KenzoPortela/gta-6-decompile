@@ -33,7 +33,7 @@ int32_t sub_14206b190(void)
         v10 = v1 == v9;
         v11 = v10 ? (uint64_t)v1 : (uint64_t)v9;
         if (v1 == v11) {
-            v12 = (uint32_t)sub_144e4ba80(255);
+            v12 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_144e4ba80)(255);
             if (v4) {
                 __trap("bp");
             }

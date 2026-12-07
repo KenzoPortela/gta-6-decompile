@@ -36,7 +36,7 @@ uint64_t class_1461b7930::vf8(struct class_1463178b0 *a2)
         if (v2 != local_30) {
             return v1;
         }
-        v1 = sub_140c80c60(sub_14530dc70(this->f0x30_64));
+        v1 = sub_140c80c60(((struct s_14050c330_0 *)(sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64))))));
         if ((uint8_t)v1 == 0) {
             return v1;
         }

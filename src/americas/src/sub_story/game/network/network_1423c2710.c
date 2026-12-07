@@ -275,7 +275,7 @@ __regs_t sub_1423c2b90(struct s_1423c2b90_0 *a1)
 
     if ((uint8_t)sub_140bbaf40(a1->f0x50_32, a1->f0x54_32) != 0) {
         v1 = (void *)a1 + 72;
-        sub_1423c2bf0(v1,   &xmm0);
+        ((void (*)(FD_ANYARGS))sub_1423c2bf0)(v1,   &xmm0);
         sub_1458e53c0(v1);
     }
     v2 = sub_140006170(a1->f0x58_32);
@@ -290,7 +290,7 @@ void sub_1423c2bf0(struct s_1423c2bf0_0 *a1)
 {
     uint128_t v1;
 
-    sub_1443dfad0(a1->f0xc_32, a1->f0x8_32,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_1443dfad0)(a1->f0xc_32, a1->f0x8_32,   &v1);
     sub_141d28d60(&g_14ab43450, a1->f0x8_32, a1->f0xc_32, 0, 0, (uint32_t)v1);
     return;
 }

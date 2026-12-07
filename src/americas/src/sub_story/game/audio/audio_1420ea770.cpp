@@ -21,7 +21,7 @@ int32_t class_146607490::vf4(struct s_14004dc20_0 *a2)
         if (v3 == 0) {
             v2 = 0;
         } else {
-            sub_14013fb30(sub_144e6e9f0(v3), &local_14, 0x739c90e9);
+            sub_14013fb30(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v3))))), &local_14, 0x739c90e9);
             v2 = ((uint64_t)&local_14 & 0xffffffffffffff00) | (uint8_t)(local_14 == this->f0x10_32);
         }
     }

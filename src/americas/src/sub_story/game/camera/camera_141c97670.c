@@ -107,12 +107,12 @@ void sub_141c976c0(struct s_141c976c0_0 *a1, uint32_t a2, uint32_t a3)
     v5 = (struct s_141c976c0_34 *)sub_145033e90(v4);
     v6 = v5->f0x10_32;
     local_98 = *(uint128_t *)v5;
-    sub_144edcc50(&local_98, v6, 1,   &v7);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_98, v6, 1,   &v7);
     v8 = (struct s_141c976c0_35 *)sub_144ecfea0(v4);
     v9 = v8->f0x10_32;
     v10 = (__clobbered_r8 & 0xffffffffffffff00) | 1;
     local_a8 = *(uint128_t *)v8;
-    sub_144edcc50(&local_a8, v9, 1,   &v11);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_a8, v9, 1,   &v11);
     v12 = (struct s_141c976c0_36 *)sub_144e63d10(v3);
     v13 = (struct s_141c976c0_37 *)sub_144dd7540(v3);
     if (v13 == NULL || ((uint32_t)v13->f0x10_16 & 0x820) == 0) {

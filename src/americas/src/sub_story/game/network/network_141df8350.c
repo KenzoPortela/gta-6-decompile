@@ -43,7 +43,7 @@ void sub_141df8350(struct s_141df8350_0 *a1, struct s_141df8350_1 *a2, void *a3,
     }
     if (v2 == a1->f0x40_32) {
         v6 = v2 >> 1;
-        sub_145795050((void *)a1 + 64, (v2 > 1 ? v6 : 1) + v2, (uint8_t)v6);
+        ((void (*)(FD_ANYARGS))sub_145795050)((void *)a1 + 64, (v2 > 1 ? v6 : 1) + v2, (uint8_t)v6);
         v7 = a1->f0x44_32;
     } else {
         v7 = v2;

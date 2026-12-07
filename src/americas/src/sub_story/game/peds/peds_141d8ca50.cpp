@@ -12,7 +12,7 @@ struct class_14634d150 *class_14634d150::ctor()
     uint8_t local_68[58];
     uint8_t local_2e[30];
 
-    sub_144fc2180(0, "Avoidance");
+    sub_144fc2180(0, ((void *)("Avoidance")));
     *(uint64_u *)&local_68[41] = 0x541f63606a5c5e62;
     *(uint64_u *)&local_68[49] = 0x87a6b7166647076;
     *(uint64_u *)&local_68[32] = 0x6d37155966646038;
@@ -26,7 +26,7 @@ struct class_14634d150 *class_14634d150::ctor()
         v1 = v1 + 1;
         v2 = v2 - 1;
     } while (v1 != 25);
-    this->vt = (void *)&g_146727710;
+    this->vt = ((struct class_14634d150_vtbl *)((void *)&g_146727710));
     this->f0x8_32 = 0x5008a8;
     sub_141279100(this, local_2e, 1);
     if (*(uint8_t *)&local_68[57] == 1) {
@@ -36,6 +36,6 @@ struct class_14634d150 *class_14634d150::ctor()
             v4 = v4 + 1;
         } while (v4 != 0);
     }
-    this->vt = (void *)&g_14634d150;
+    this->vt = ((struct class_14634d150_vtbl *)((void *)&g_14634d150));
     return this;
 }

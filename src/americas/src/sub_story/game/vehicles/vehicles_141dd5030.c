@@ -59,7 +59,7 @@ void sub_141dd5030(struct s_141dd5030_0 *a1, uint8_t a2, uint32_t a3, uint32_t a
     if (f32_lessgreater(v3, -1.0f) || v4) {
         v5 = (uint128_t)as_u32(v3);
     } else {
-        sub_14167e900(*(uint32_u *)(v1->f0x20_64 + 612),   &v5);
+        ((void (*)(FD_ANYARGS))sub_14167e900)(*(uint32_u *)(v1->f0x20_64 + 612),   &v5);
     }
     v6 = a1->f0xc_32;
     local_48 = *(uint128_t *)((void *)a1 + 112);
@@ -80,7 +80,7 @@ void sub_141dd5030(struct s_141dd5030_0 *a1, uint8_t a2, uint32_t a3, uint32_t a
                     }
                 }
             }
-            sub_1420c6500(a1->f0x90_64,   &v10);
+            ((void (*)(FD_ANYARGS))sub_1420c6500)(a1->f0x90_64,   &v10);
             if (v9 > as_f32((uint32_t)v10)) {
                 sub_1458fff20(*(uint32_u *)(a1->f0x90_64 + 156), 500, 0xffffffff, 64);
                 a1->f0x24_8 = a1->f0x24_8 | 0x20;

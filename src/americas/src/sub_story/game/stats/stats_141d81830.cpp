@@ -22,14 +22,14 @@ void class_1463ea450::sub_141d81830()
         v1->f0x10_64 = (uint64_t)this;
         v1->f0x18_32 = 256;
         v1->f0x20_32 = v2;
-        v1->vt = (void *)&g_1463ea4a0;
+        v1->vt = ((struct class_1463ea4a0_vtbl *)((void *)&g_1463ea4a0));
     }
     v3 = *(uint64_u *)&g_1485682d0;
     if (v3 == 0) {
-        v3 = sub_145d4bdf0();
+        v3 = ((uint64_t)(sub_145d4bdf0()));
     }
     local_1c = v1 != NULL ? (uint32_t)(uint64_t)v1 - *(uint32_u *)&g_14ab83ec0 : 0;
-    sub_1458abf20(v3 + 16, &local_1c);
+    sub_1458abf20(((struct s_140003fc0_0 *)(v3 + 16)), &local_1c);
     *(uint8_t *)(v3 + 34) = 1;
     *(uint8_t *)(v3 + 33) = *(uint8_t *)(v3 + 32);
     *(uint8_t *)(v3 + 36) = 1;

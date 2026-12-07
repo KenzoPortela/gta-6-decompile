@@ -30,7 +30,7 @@ int8_t sub_141c39ab0(struct class_146397b60 *a1)
         local_41 = 0;
         local_40 = (uint64_t)&local_41;
         *(ptr_u *)&local_38[24] = (void *)sub_140004380;
-        sub_14292f4b0(v2, local_38,   &v4);
+        ((void (*)(FD_ANYARGS))sub_14292f4b0)(v2, local_38,   &v4);
         v5 = local_41;
         a1->f0x60_8 = v5;
         a1->f0x62_8 = 1;

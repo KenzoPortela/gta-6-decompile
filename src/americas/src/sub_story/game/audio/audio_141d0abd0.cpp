@@ -4,9 +4,9 @@
 
 struct class_1465c33e8 *class_1465c33e8::ctor()
 {
-    this->vt = (void *)&g_1465c33e8;
-    *(v256_u *)((void *)this + 8) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 36) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_1465c33e8_vtbl *)((void *)&g_1465c33e8));
+    *(v256_u *)(((char *)((void *)this)) + 8) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 36) = v256(0, 0, 0, 0);
     this->f0x44_64 = 0x3f8000003f800000;
     this->f0x4c_8 = 0;
     return this;

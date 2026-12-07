@@ -44,7 +44,7 @@ void sub_1420b3f90(struct class_1465ad3a0 *a1, struct s_1420b3f90_1 *a2, struct 
     if (v1 != NULL) {
         v2 = v1->f0x164_32;
         if (v2 != 0x1ffff) {
-            v3 = *(ptr_u *)&g_14abbe2e8;
+            v3 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abbe2e8));
             v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)(v2 & 0x1ffff) << 2));
             if ((~v4 & v3->f0x30_32) == 0) {
                 if ((v4 & 0x7fe0000) == (v2 & 0xfffe0000) && v3->f0x0_64 != 0) {
@@ -132,7 +132,7 @@ void sub_1420b3f90(struct class_1465ad3a0 *a1, struct s_1420b3f90_1 *a2, struct 
     if (v28 == NULL) {
         return;
     }
-    if (sub_144f3ea40(v28->f0x650_64, 1) == 0) {
+    if (sub_144f3ea40(((struct class_146628a10 *)(v28->f0x650_64)), 1) == 0) {
         return;
     }
     *(uint8_t *)a6 = 1;

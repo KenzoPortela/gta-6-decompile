@@ -49,7 +49,7 @@ void sub_1423d91c0(void)
     sub_142221110((void *)v1 + 56);
     v1->vt = (void *)&g_14658fe50;
     sub_1403c9020((void *)v1 + 24);
-    sub_144d9c130(v1, 96);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 96);
     *(uint64_u *)&g_148fdce30 = 0;
     return;
 }

@@ -49,7 +49,7 @@ int32_t sub_141e6fdd0(struct s_141e6fdd0_0 *a1, struct s_141e6fdd0_1 *a2)
         v6 = a2;
         v7 = 0;
     } else {
-        v8 = sub_144ebbed0(a1, 0);
+        v8 = ((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(a1, 0);
         sub_1407d1e30(local_1f8);
         v6 = (uint8_t)v8 != 0 ? v5 : a2;
         v7 = v8;

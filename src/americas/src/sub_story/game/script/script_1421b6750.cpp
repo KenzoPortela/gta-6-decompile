@@ -7,8 +7,8 @@
 void class_146501850::vf4(struct class_146501850 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = (void *)&g_146501850;
-        *(uint128_u *)((void *)a2 + 8) = *(uint128_u *)((void *)this + 8);
+        a2->vt = ((struct class_146501850_vtbl *)((void *)&g_146501850));
+        *(uint128_u *)(((char *)((void *)a2)) + 8) = *(uint128_u *)(((char *)((void *)this)) + 8);
     }
     return;
 }

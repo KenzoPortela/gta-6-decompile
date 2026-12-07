@@ -25,14 +25,14 @@ uint64_t class_146192730::vf4()
     if (sub_140a54d90() == 0) {
         return ((struct class_1461886f0 *)((struct class_1461886f0 *)this))->vf4();
     }
-    v1 = *(uint32_u *)(sub_140a54d90() + 28);
+    v1 = *(uint32_u *)(((char *)(sub_140a54d90())) + 28);
     if (v1 == 0) {
         return ((struct class_1461886f0 *)((struct class_1461886f0 *)this))->vf4();
     }
     v2 = (struct s_142238d60_36 *)sub_144f61f30(v1);
     if (v2 != NULL && v2->f0x344_8 != 7) {
-        v3 = *(uint32_u *)(sub_140a54d90() + 28);
-        v4 = *(uint32_u *)(sub_144f61f30(v3) + 840);
+        v3 = *(uint32_u *)(((char *)(sub_140a54d90())) + 28);
+        v4 = *(uint32_u *)(((char *)(sub_144f61f30(v3))) + 840);
         v5 = this->sub_141a59d70(v4);
         if ((uint8_t)v5 == 0) {
             return v5;

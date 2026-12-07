@@ -331,15 +331,15 @@ void sub_141ee7bc0(struct s_141ee7bc0_0 *a1)
     v37 = v35->f0x0_32;
     v38 = v35->f0x4_32;
     v39 = (uint32_t)(v37 + sub_1407b4dc0(v36) - 1) / v37;
-    v40 = (uint32_t)(v37 + sub_1407b4d80(v36, __noarg)   - 1) / v37;
+    v40 = (uint32_t)(v37 + ((int32_t (*)(FD_ANYARGS))sub_1407b4d80)(v36, __noarg)   - 1) / v37;
     *(uint64_u *)&local_118[104] = v39;
     v41 = *(uint32_u *)&g_146b4dc88;
     *(uint64_u *)&local_118[56] = v40;
     *(uint64_u *)&local_118[160] = v37;
     v42 = v39 * v38 * v40;
     v43 = v41 >= v37 ? v37 : v41;
-    v44 = (uint32_t)(v43 + sub_1407b4dc0(v36, __noarg)   - 1) / v43;
-    v45 = v43 + sub_1407b4d80(v36, __noarg)   - 1;
+    v44 = (uint32_t)(v43 + ((int32_t (*)(FD_ANYARGS))sub_1407b4dc0)(v36, __noarg)   - 1) / v43;
+    v45 = v43 + ((int32_t (*)(FD_ANYARGS))sub_1407b4d80)(v36, __noarg)   - 1;
     *(uint64_u *)&local_118[152] = v43;
     v46 = v45 / v43;
     *(uint64_u *)&local_118[144] = v46;
@@ -351,7 +351,7 @@ void sub_141ee7bc0(struct s_141ee7bc0_0 *a1)
     v49 = v44 * v38 * v46;
     v50 = *(uint64_u *)&g_14876a390;
     *(uint8_t *)&local_198[47] = v35->f0x10_8;
-    v51 = (uint32_t)sub_144d9f3c0(42, __noarg)   >> 3;
+    v51 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144d9f3c0)(42, __noarg)   >> 3;
     v52 = (struct s_1406eb740_0 *)sub_141d47da0(0x490046, v48, (uint16_t)v51, 42, 136, 255, v50);
     v53 = *(ptr_u *)&g_14876a398;
     *(ptr_u *)&g_14876a390 = v52;

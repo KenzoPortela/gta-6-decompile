@@ -27,11 +27,11 @@ int32_t class_146221150::vf55(struct s_140001440_32 *a2)
         L_b16:
             return v1;
         }
-        v3 = sub_1450e52e0(v2 + 16, 25);
+        v3 = sub_1450e52e0(((void *)(v2 + 16)), 25);
         if ((uint32_t)v3 == 0) {
             return 58;
         }
-        if ((uint32_t)sub_144dc06c0((uint32_t)v3, 25)   > 5000) {
+        if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v3, 25)   > 5000) {
             return 58;
         }
         v4 = this->f0xb8_32;
@@ -43,7 +43,7 @@ int32_t class_146221150::vf55(struct s_140001440_32 *a2)
             }
             return ((uint32_t)this->f0xb3_8 >> 1) & 1;
         }
-        v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
+        v7 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3))));
         if (v7 == NULL) {
             v6 = *(uint32_u *)&g_14875f7d0;
             if (v6 < 10 || v6 + *(uint32_u *)&g_14875f7cc < 25) {
@@ -65,21 +65,21 @@ int32_t class_146221150::vf55(struct s_140001440_32 *a2)
             if (v10 != NULL) {
                 v11 = (uint32_t)v5 * v7->f0x8_32;
                 local_1c = 0;
-                v12 = v10 + v11;
-                if ((uint8_t)sub_1410381a0(v12, sub_1408866d0(this), &local_1c) == 0) {
+                v12 = ((char *)(v10)) + v11;
+                if ((uint8_t)sub_1410381a0(((struct s_1400016d0_33 *)(v12)), ((struct s_1400016d0_33 *)(sub_1408866d0(this))), &local_1c) == 0) {
                     return 28;
                 }
-                v13 = sub_144f3aef0(*(uint32_u *)(v12 + 156));
+                v13 = sub_144f3aef0(*(uint32_u *)(((char *)(v12)) + 156));
                 if (v13 == 0) {
                     v1 = 23;
                     goto L_b16;
                 }
-                v14 = sub_1450e52e0(v13 + 16, 25);
+                v14 = sub_1450e52e0(((void *)(v13 + 16)), 25);
                 if ((uint32_t)v14 == 0) {
                     v1 = 23;
                     goto L_b16;
                 }
-                if ((uint32_t)sub_144dc06c0((uint32_t)v14, 25)   > 5000) {
+                if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v14, 25)   > 5000) {
                     v1 = 23;
                     goto L_b16;
                 }

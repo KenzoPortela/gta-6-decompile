@@ -22,13 +22,13 @@ int8_t class_1461bc9d0__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_142351b70(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_142351b70)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
     } else {
         local_18 = v2;
-        v3 = class_1461b2890__vf1((struct class_1461b2890 *)__noarg, &local_18);
+        v3 = class_1461b2890__vf1(((uint64_t)((struct class_1461b2890 *)__noarg)), &local_18);
     }
     return v3;
 }
@@ -54,8 +54,8 @@ int32_t class_1461bc9d0::vf7(struct s_140003730_35 *a2)
     if ((uint8_t)sub_142351b20(v1) == 0) {
         v2 = 0;
     } else {
-        sub_142309db0(local_3c, v1);
-        if ((uint8_t)((struct class_1461a9480 *)((struct class_1461a9480 *)this))->vf7(local_3c, (uint64_t)(0))   == 0) {
+        sub_142309db0(((struct s_14014ede0_33 *)(local_3c)), v1);
+        if ((uint8_t)((struct class_1461a9480 *)((struct class_1461a9480 *)this))->vf7(((struct s_140003730_35 *)(local_3c)), (uint64_t)(0))   == 0) {
             v2 = 0;
         } else {
             v3 = sub_142351b50(v1);
@@ -70,7 +70,7 @@ int32_t class_1461bc9d0::vf8()
     uint64_t v1;
 
     v1 = ((struct class_1461a9480 *)((struct class_1461a9480 *)this))->vf8();
-    sub_142397330((void *)this + 128);
+    sub_142397330(((struct s_142397270_0 *)(((char *)((void *)this)) + 128)));
     return v1;
 }
 
@@ -78,7 +78,7 @@ void *class_1461bc9d0__vf30(uint64_t a1, void *a2)
 {
     uint64_t v1;
 
-    sub_144fc2180(8, "saveload_scene",   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(8, "saveload_scene",   &v1);
     *(uint32_u *)a2 = v1;
     return a2;
 }
@@ -94,7 +94,7 @@ void sub_142351ac0(struct s_142351ac0_0 *a1, struct s_142351ac0_1 *a2)
 
     sub_1423c25a0(local_1c);
     if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_1c)   == 0) {
-        sub_142397690((void *)a1 + 128, a2);
+        sub_142397690(((struct s_142397270_0 *)(((char *)((void *)a1)) + 128)), a2);
     } else if ((uint8_t)sub_145229600(a1->f0x22_8) != 0) {
         sub_1422fd260(a1, 0);
     }

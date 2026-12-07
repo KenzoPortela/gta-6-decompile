@@ -66,7 +66,7 @@ int8_t sub_1422a2c90(void *a1, uint32_t a2)
     v12 = *(uint32_u *)&g_14ab56f20 == 0;
     v13 = v1 + 3590;
     *(uint8_t *)v13 = ((uint8_t)v11 ^ 1) | v12;
-    v14 = sub_144f862e0(v12);
+    v14 = ((int8_t (*)(FD_ANYARGS))sub_144f862e0)(v12);
     v15 = (*(uint32_u *)&g_14ab56f20 != 0) | ((uint8_t)((uint8_t)v14 - 7) < 251);
     *(uint8_t *)(v1 + 3591) = v15;
     *(uint8_t *)(v1 + 3592) = 1;

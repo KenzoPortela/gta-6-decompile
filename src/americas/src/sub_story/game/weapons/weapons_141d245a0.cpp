@@ -39,7 +39,7 @@ void sub_141d245a0(struct s_141d245a0_0 *a1)
         v6 = (struct class_14633d7c0 *)sub_144f97130(24);
         if (v6 != NULL) {
             v6->f0x8_64 = 0x100000001;
-            v6->vt = (void *)&g_14633d7c0;
+            v6->vt = ((struct class_14633d7c0_vtbl *)((void *)&g_14633d7c0));
             v6->f0x10_64 = (uint64_t)v1;
             a1->f0x58_64 = (uint64_t)v6;
             return;

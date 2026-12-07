@@ -28,7 +28,7 @@ int8_t sub_141f698e0(void)
             sub_1455db994();
         }
     }
-    sub_1404bd680(2,   &v5);
+    ((void (*)(FD_ANYARGS))sub_1404bd680)(2,   &v5);
     v6 = atomic_cas8((uint64_t)&g_1498c1938, 1, 0);
     v7 = v6 == 1;
     if (((uint8_t)(v7 ? (v5 & 0xffffffffffffff00) | 1 : (v5 & 0xffffffffffffff00) | v6) & 1) != 0) {

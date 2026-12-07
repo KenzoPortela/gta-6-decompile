@@ -24,7 +24,7 @@ void sub_141dd52a0(int32_t a1, void *a2, uint32_t a3, uint32_t a4, uint64_t a5)
 
     v1 = a5;
     if (*(uint64_u *)&g_14ab46988 == 0) {
-        v2 = sub_144d9c160(0x479020, 32);
+        v2 = ((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(0x479020, 32);
         if (v2 == 0) {
             v3 = NULL;
         } else {
@@ -276,7 +276,7 @@ void sub_141dd5580(uint64_t a1)
             if (v9 == NULL) goto continue_b13;
             do {
                 v10 = (struct s_141dd5580_32 *)v9->f0x8_64;
-                sub_144d9c130(v9, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 16);
                 v9 = v10;
             } while (v9 != NULL);
             v8 = *(uint32_u *)&local_4b8[8];

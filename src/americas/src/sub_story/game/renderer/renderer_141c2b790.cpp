@@ -14,7 +14,7 @@ uint64_t sub_141c2b790(struct s_141c2b790_0 *a1)
     uint8_t v4, v5, v9;
     bool v6, v8;
 
-    v1 = (struct class_1461e0720 *)sub_145861ba0(0x47180, 128);
+    v1 = (struct class_1461e0720 *)((uint64_t (*)(FD_ANYARGS))sub_145861ba0)(0x47180, 128);
     if (v1 != NULL) {
         ((struct class_1461e0720 *)(v1))->ctor(a1->f0x8_64);
     }
@@ -32,7 +32,7 @@ uint64_t sub_141c2b790(struct s_141c2b790_0 *a1)
         }
     }
     v8 = v1 == NULL;
-    v9 = (uint8_t)sub_141f75f60((void *)v1 + 0x12300, (uint8_t)(12 - (uint8_t)(clz32((uint32_t)v4) - 24)));
+    v9 = (uint8_t)sub_141f75f60(((struct s_141b4d920_0 *)(((char *)((void *)v1)) + 0x12300)), (uint8_t)(12 - (uint8_t)(clz32((uint32_t)v4) - 24)));
     if ((v8 | v9) != 0) {
         v10 = v9 != 0 ? (uint64_t)v1 : 0;
     } else {

@@ -35,7 +35,7 @@ int32_t sub_14231eb10(void)
     *(uint32_u *)&local_4c[24] = 0;
     *(uint64_u *)&local_4c[32] = 0;
     *(uint8_t *)&local_4c[40] = 0;
-    sub_14554d7d0(v5);
+    ((void (*)(FD_ANYARGS))sub_14554d7d0)(v5);
     v6 = *(uint8_t *)&g_1475ddbf0;
     v7 = (v1 & 0xffffffffffffff00) | 1;
     if (*(uint32_u *)(g_1475ddc08 + (v6 << 2)) <= v4) {

@@ -28,14 +28,14 @@ uint64_t class_146648990::vf14(uint64_t a2)
         return (uint64_t)v2;
     }
     v3 = VCALL(v2, 144)(v2, 1);
-    v4 = *(uint128_t *)((void *)v2 + 80);
-    v5 = (void *)v2 + 96;
+    v4 = *(uint128_t *)(((char *)((void *)v2)) + 80);
+    v5 = ((char *)((void *)v2)) + 96;
     v6 = *(uint128_t *)v5;
     v7 = v2->f0x58_32;
     v8 = v_shuffle32x4(v7, v7, 0, 0, 0, 0);
     v9 = *(uint32_u *)&g_14abbef40;
     v10 = v1->f0x6c_8;
-    v11 = *(uint32_u *)((void *)v1 + ((uint64_t)(uint8_t)v3 << 2) + 88);
+    v11 = *(uint32_u *)(((char *)((void *)v1)) + ((uint64_t)(uint8_t)v3 << 2) + 88);
     v12 = v_fmul32x4(v4, v4);
     v13 = (uint32_t)v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7));
     v14 = v_shuffle32x4(v13, v13, 0, 0, 0, 0);
@@ -68,7 +68,7 @@ uint64_t class_146648990::vf14(uint64_t a2)
         this->f0x88_32 = 0;
         v6 = *(uint128_t *)v5;
     }
-    v32 = *(uint128_t *)((void *)v2 + 64);
+    v32 = *(uint128_t *)(((char *)((void *)v2)) + 64);
     v33 = v_fcmp_olt32x4(v6, 0);
     v34 = v9 - this->f0x94_32;
     v35 = v_fmul32x4(v32, v32);

@@ -22,15 +22,15 @@ void class_1466857a0::vf52(uint8_t a2, uint64_t a3)
     struct s_143d457e0_0 *v5;
 
     if ((uint32_t)a3 == 1) {
-        sub_1458ce710(this->f0x8_64, this->f0x110_32);
+        sub_1458ce710(((struct s_140064f50_34 *)(this->f0x8_64)), this->f0x110_32);
         if ((*(uint8_t *)(this->f0x8_64 + 104) & 0x20) != 0) {
-            if ((uint8_t)sub_14186adf0(this) != 0) {
+            if ((uint8_t)sub_14186adf0(((struct class_1466851e0 *)(this))) != 0) {
                 this->f0x430_8 = this->f0x430_8 | 0x10;
             }
         }
-        ((struct class_1466851e0 *)((struct class_1466851e0 *)this))->vf52(__noarg, 1); return;
+        ((struct class_1466851e0 *)((struct class_1466851e0 *)this))->vf52(((void *)(__noarg)), 1); return;
     }
-    ((struct class_1466851e0 *)((struct class_1466851e0 *)this))->vf52(a2, a3);
+    ((struct class_1466851e0 *)((struct class_1466851e0 *)this))->vf52(((void *)(a2)), a3);
     if ((uint32_t)a3 != 0) {
         return;
     }

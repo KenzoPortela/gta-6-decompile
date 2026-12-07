@@ -24,9 +24,9 @@ int32_t class_1465a0740::vf5(void *a2, uint64_t a3, uint32_t a4)
         v1 = this->f0x90_32;
     }
     if (this->f0xad_8 == 0) {
-        sub_1451d2070(this, local_2e, local_30, local_2c, local_28, 0);
+        sub_1451d2070(this, local_2e, local_30, local_2c, ((uint64_t)(local_28)), 0);
         this->f0xad_8 = 1;
-        sub_1451d2260(this->f0x8_64, (void *)this + 168, 4);
+        sub_1451d2260(((struct s_140006410_0 *)(this->f0x8_64)), ((char *)((void *)this)) + 168, 4);
         a3 = (uint32_t)a3;
     }
     v2 = this->f0xa8_32;
@@ -42,16 +42,16 @@ int32_t class_1465a0740::vf5(void *a2, uint64_t a3, uint32_t a4)
         case 0:
             v6 = (uint32_t)a3 - 2;
             v7 = v6 >= v2 ? v2 : v6;
-            sub_1451d2260(this->f0x8_64, a2, (uint32_t)v7 & 0xfffffffe);
+            sub_1451d2260(((struct s_140006410_0 *)(this->f0x8_64)), a2, (uint32_t)v7 & 0xfffffffe);
             if ((uint32_t)v7 != this->f0xa8_32) {
                 v5 = v7;
                 this->f0xa8_32 = this->f0xa8_32 - v5;
                 return v5;
             }
-            v8 = a2 + v7;
+            v8 = ((char *)(a2)) + v7;
             *(uint8_t *)v8 = 0;
             this->f0xa8_32 = this->f0xa8_32 + 1;
-            *(uint8_t *)(v8 + 1) = 0;
+            *(uint8_t *)(((char *)(v8)) + 1) = 0;
             v5 = v7 + 2;
             this->f0xa8_32 = this->f0xa8_32 + 1;
             this->f0xa8_32 = this->f0xa8_32 - v5;
@@ -88,13 +88,13 @@ int32_t class_1465a0740::vf5(void *a2, uint64_t a3, uint32_t a4)
 L_1420ac8f0:
     v13 = (uint32_t)a3 - 1;
     v14 = v13 >= v2 ? v2 : v13;
-    sub_1451d2260(this->f0x8_64, a2, v14);
+    sub_1451d2260(((struct s_140006410_0 *)(this->f0x8_64)), a2, v14);
     if (v14 != this->f0xa8_32) {
         v5 = v14;
         this->f0xa8_32 = this->f0xa8_32 - v5;
         return v5;
     }
-    *(uint8_t *)(a2 + (int32_t)v14) = 0;
+    *(uint8_t *)(((char *)(a2)) + (int32_t)v14) = 0;
     v5 = v14 + 1;
     this->f0xa8_32 = this->f0xa8_32 + 1;
     this->f0xa8_32 = this->f0xa8_32 - v5;

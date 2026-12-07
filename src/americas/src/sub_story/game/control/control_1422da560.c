@@ -32,7 +32,7 @@ int32_t sub_1422da5a0(struct s_1422da5a0_0 *a1, struct class_1461b9f10 *a2)
         v3 = v2;
     } else {
         v4 = v2 >> 1;
-        sub_1422be480((void *)a1 + 40, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
+        ((void (*)(FD_ANYARGS))sub_1422be480)((void *)a1 + 40, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
         v3 = a1->f0x2c_32;
     }
     v5 = (void *)a1->f0x30_64;

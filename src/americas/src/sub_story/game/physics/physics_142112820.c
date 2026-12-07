@@ -17,7 +17,7 @@ void *sub_142112820(struct s_140468ae0_0 *a1, struct s_142112820_1 *a2)
     v2 = *(float_u *)v1;
     if (v2 > 0.0f) {
         a2->f0xc_32 = *(uint32_u *)(sub_140468ae0(a1, 0x7570e9f7) + 4);
-        return sub_1406edf20(a2, v2, 0);
+        return ((void * (*)(FD_ANYARGS))sub_1406edf20)(a2, v2, 0);
     }
     return v1;
 }

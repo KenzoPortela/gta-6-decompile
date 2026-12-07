@@ -33,8 +33,8 @@ void class_146325b90::sub_141daad20(int32_t a2)
             return;
         }
     }
-    v1 = *(ptr_u *)&g_14abcd238;
-    sub_1401bd1f0(local_68, 0, 0);
+    v1 = ((struct s_140072420_39 *)(*(ptr_u *)&g_14abcd238));
+    sub_1401bd1f0(((struct s_140008d40_0 *)(local_68)), 0, 0);
     *(uint64_u *)&local_68[29] = 0;
     *(uint64_u *)&local_68[24] = 0;
     *(uint32_u *)&local_68[37] = 1;
@@ -54,7 +54,7 @@ void class_146325b90::sub_141daad20(int32_t a2)
     for (;;) {
         v6 = v4 - 1;
         if (v4 < 2) {
-            v7 = (void *)v1 + 96;
+            v7 = ((struct s_14041bc50_35 *)(((char *)((void *)v1)) + 96));
             break;
         }
         v8 = v1->f0x8_64;
@@ -66,12 +66,12 @@ void class_146325b90::sub_141daad20(int32_t a2)
         v4 = v6;
         v5 = v9;
     }
-    sub_1403c9020(local_68);
+    sub_1403c9020(((struct s_140008d40_0 *)(local_68)));
     for (;;) {
     continue_b6:
         if (v7->f0x94_32 == -1) break;
-        sub_145b959c0(this, v7);
-        v10 = *(ptr_u *)&g_14abcd238;
+        sub_145b959c0(this, ((uint64_t)(v7)));
+        v10 = ((struct s_140072420_39 *)(*(ptr_u *)&g_14abcd238));
         v11 = v7->f0x94_32;
         v12 = v10->f0x4_32;
         if (v11 < 0) {
@@ -94,9 +94,9 @@ void class_146325b90::sub_141daad20(int32_t a2)
             v15 = v17;
             v16 = v19;
         }
-        v7 = (void *)v10 + 96;
+        v7 = ((struct s_14041bc50_35 *)(((char *)((void *)v10)) + 96));
     }
-    sub_141daaee0((void *)this + 24); return;
+    sub_141daaee0(((struct s_1411cf890_32 *)(((char *)((void *)this)) + 24))); return;
 }
 
 void sub_141daaee0(struct s_141daaee0_0 *a1)
@@ -141,19 +141,19 @@ void sub_141daaee0(struct s_141daaee0_0 *a1)
         return;
     }
     v10 = (void *)a1->f0x8_64;
-    v11 = v10 + (v3 << 3);
+    v11 = ((char *)(v10)) + (v3 << 3);
     v12 = 0;
     for (;;) {
         v13 = *(uint32_u *)(*(uint64_u *)v10 + 8);
         if (v13 - 1 > 1022) {
-            v10 = v10 + 8;
+            v10 = ((char *)(v10)) + 8;
             if (v10 == v11) break;
             v12 = 1;
         } else {
             v14 = (uint64_t)local_438 + v13 + 32;
             v15 = *(uint8_t *)v14;
             v16 = v12 | v15;
-            v10 = v10 + 8;
+            v10 = ((char *)(v10)) + 8;
             *(uint8_t *)v14 = v15 == 0 ? 1 : (uint32_t)v15;
             if (v10 == v11) {
                 if ((v16 & 1) != 0) break;

@@ -33,7 +33,7 @@ int8_t class_14671da10::vf2(struct s_140242850_1 *a2)
         v6 = 0;
     } else {
         if (v3 == 0) {
-            v7 = (void *)this + 24;
+            v7 = ((char *)((void *)this)) + 24;
         } else {
             v7 = (void *)(v3 + 264);
         }
@@ -41,7 +41,7 @@ int8_t class_14671da10::vf2(struct s_140242850_1 *a2)
         if (v5 != 0) {
             v9 = (void *)(v5 + 264);
         } else {
-            v9 = (void *)this + 24;
+            v9 = ((char *)((void *)this)) + 24;
         }
         v6 = v8 == *(uint32_u *)v9;
     }

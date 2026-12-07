@@ -6,5 +6,5 @@
 
 void class_1461d7530::vf5(void *a2)
 {
-    sub_1425abd90(this->f0x8_64, a2, 1); return;
+    sub_1425abd90(((struct s_141208150_0 *)(this->f0x8_64)), a2, 1); return;
 }

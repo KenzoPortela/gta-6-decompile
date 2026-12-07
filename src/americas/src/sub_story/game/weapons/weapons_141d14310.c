@@ -272,7 +272,7 @@ uint64_t sub_141d14710(struct s_141d14710_0 *a1, struct s_145224ba0_1 *a2, struc
     }
     if (((uint8_t)v4 & 0x10) != 0) {
         v8 = v7->f0x9c_32;
-        v9 = sub_144f9f020(v8, 28);
+        v9 = ((int8_t (*)(FD_ANYARGS))sub_144f9f020)(v8, 28);
         if ((uint8_t)v9 == 0 && (v4 & 0x20) != 0) {
             v10 = v8;
             v9 = sub_144ff68e0(v10);

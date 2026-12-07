@@ -26,7 +26,7 @@ void sub_1422d3d40(struct s_1422d3d40_0 *a1, uint64_t a2)
     }
     v5 = (uint64_t)v3 - (uint64_t)v2;
     if ((uint32_t)(~v5 >> 3) != 0) {
-        sub_14147b9e0((void *)a1 + 40, v2 + ((int64_t)(int32_t)(uint32_t)(v5 >> 3) << 3), __noarg); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_14147b9e0)((void *)a1 + 40, v2 + ((int64_t)(int32_t)(uint32_t)(v5 >> 3) << 3), __noarg); return;
     }
     return;
 }

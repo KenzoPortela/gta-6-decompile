@@ -29,20 +29,20 @@ void class_146325520::vf1(struct s_141fc3820_1 *a2)
     v7 = v3 >> 7;
     for (;;) {
         v8 = v7 & v5;
-        v9 = v4 + (uint64_t)v8 * 272;
+        v9 = ((char *)(v4)) + (uint64_t)v8 * 272;
         v10 = *(uint128_t *)v9;
         v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v11 != 0) {
-            v12 = v9 + 16;
+            v12 = ((char *)(v9)) + 16;
             v13 = (uint16_t)v11;
             do {
                 v14 = ctz32(v13);
-                if (*(uint32_u *)(v12 + (v14 << 4)) != v3) goto continue_141fc388c;
+                if (*(uint32_u *)(((char *)(v12)) + (v14 << 4)) != v3) goto continue_141fc388c;
                 v15 = (v8 << 4) | v14;
                 if (v15 == -1) {
                     return;
                 }
-                v16 = *(ptr_u *)(v4 + (uint64_t)(v15 >> 4) * 272 + ((v14 & 0xf) << 4) + 24);
+                v16 = *(ptr_u *)(((char *)(v4)) + (uint64_t)(v15 >> 4) * 272 + ((v14 & 0xf) << 4) + 24);
                 if (v16 == NULL) {
                     return;
                 }
@@ -53,7 +53,7 @@ void class_146325520::vf1(struct s_141fc3820_1 *a2)
                 *(ptr_u *)&local_38[24] = (void *)sub_140004380;
                 v17 = *(ptr_u *)v16;
                 v18 = VTCALL(v17, 3)(v16, v10, v17, sub_140004380);
-                sub_1413f4d30(this->f0xc_32, this->f0x10_32, (uint32_t)v18, a2, local_38);
+                sub_1413f4d30(this->f0xc_32, this->f0x10_32, (uint32_t)v18, a2, ((uint64_t)(local_38)));
                 return;
             continue_141fc388c:
                 v19 = (v13 - 1) & v13;

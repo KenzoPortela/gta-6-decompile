@@ -60,7 +60,7 @@ uint64_t class_146500a50::vf2(struct s_14204f370_1 *a2, uint64_t a3, uint128_t a
         self->f0x24_32 = v7;
         self->f0x28_32 = v5;
         self->f0x2c_f32 = v9;
-        sub_1450b6bd0(self);
+        sub_1450b6bd0(((struct class_1465006b0 *)(self)));
     }
     v10 = (struct s_14204f370_34 *)v2->f0x250_64;
     v11 = self->f0x30_f32;
@@ -68,7 +68,7 @@ uint64_t class_146500a50::vf2(struct s_14204f370_1 *a2, uint64_t a3, uint128_t a
     v13 = f32_unordered(v11, v12);
     if (f32_lessgreater(v11, v12) || v13) {
         self->f0x30_f32 = v12;
-        sub_1450b6bd0(self);
+        sub_1450b6bd0(((struct class_1465006b0 *)(self)));
         v10 = (struct s_14204f370_34 *)v2->f0x250_64;
     }
     v14 = v10->f0x60_f32;
@@ -76,7 +76,7 @@ uint64_t class_146500a50::vf2(struct s_14204f370_1 *a2, uint64_t a3, uint128_t a
     v16 = f32_unordered(v15, v14);
     if (f32_lessgreater(v15, v14) || v16) {
         self->f0x34_f32 = v14;
-        sub_1450b6bd0(self);
+        sub_1450b6bd0(((struct class_1465006b0 *)(self)));
     }
     v17 = a2->f0x88_16;
     v18 = self->f0x38_f32;
@@ -84,7 +84,7 @@ uint64_t class_146500a50::vf2(struct s_14204f370_1 *a2, uint64_t a3, uint128_t a
     v20 = f32_unordered(v18, v19);
     if (f32_lessgreater(v18, v19) || v20) {
         self->f0x38_f32 = v19;
-        return sub_1450b6bd0(self);
+        return sub_1450b6bd0(((struct class_1465006b0 *)(self)));
     }
     return v17;
 }

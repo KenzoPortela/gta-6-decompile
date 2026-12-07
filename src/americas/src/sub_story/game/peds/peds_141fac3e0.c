@@ -61,7 +61,7 @@ void sub_141fac3e0(struct class_1462f94e0 *a1, struct s_141fac3e0_1 *a2)
     uint128_t local_8f8;
     uint8_t local_8e8[2048];
 
-    sub_140d0ca20(a2,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_140d0ca20)(a2,   &v1);
     if (a1->f0x301_8 != 0) {
         v2 = 0x3fc00000;
     } else {

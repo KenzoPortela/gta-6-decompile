@@ -179,7 +179,7 @@ void sub_141eb6880(struct s_141eb6880_0 *a1)
                             *(uint64_u *)local_98 = v60;
                             *(uint32_u *)v54 = 0;
                             if (v59 != 0) {
-                                sub_144d9c130(v59, 0);
+                                ((void (*)(FD_ANYARGS))sub_144d9c130)(v59, 0);
                             }
                         } else {
                             *(uint32_u *)local_98 = v57;

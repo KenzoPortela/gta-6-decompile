@@ -41,7 +41,7 @@ int8_t class_146607070::vf4(struct s_14004dc20_0 *a2)
     v5 = this->f0x20_16;
     v6 = (void *)this->f0x18_64;
     v7 = (uint32_t)v5 << 2;
-    v8 = v6 + v7;
+    v8 = ((char *)(v6)) + v7;
     v9 = (uint32_t)(v4 - 1);
     v10 = this->f0x2c_32;
     v11 = 0;
@@ -61,7 +61,7 @@ int8_t class_146607070::vf4(struct s_14004dc20_0 *a2)
                     v14 = v8;
                     break;
                 }
-                v14 = v14 + 4;
+                v14 = ((char *)(v14)) + 4;
                 v15 = v15 - 4;
             }
         }

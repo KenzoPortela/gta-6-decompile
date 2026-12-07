@@ -41,7 +41,7 @@ int8_t class_1466463c0::vf4(struct s_14004dc20_0 *a2)
     v7 = ((uint64_t)v4 << 2) - 4;
     v8 = 0;
     for (;;) {
-        v9 = *(uint32_u *)(v5 + v8) == v6;
+        v9 = *(uint32_u *)(((char *)(v5)) + v8) == v6;
         v3 = (struct s_1421028a0_33 *)(((uint64_t)v3 & 0xffffffffffffff00) | (uint8_t)v9);
         if (v9) {
             return (uint64_t)v3;

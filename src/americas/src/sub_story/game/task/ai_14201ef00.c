@@ -80,7 +80,7 @@ L_b8:
     if (v19 == NULL) {
         v20 = 1.0f;
     } else {
-        sub_14522cf70(v19,   &v21);
+        ((uint64_t (*)(FD_ANYARGS))sub_14522cf70)(v19,   &v21);
         v20 = as_f32((uint32_t)v21);
     }
     v22 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7))) / v20;

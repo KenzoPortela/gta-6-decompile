@@ -8,8 +8,8 @@
 struct class_1461ae470 *class_1461ae470::ctor()
 {
     this->f0x28_64 = 0;
-    *(v256_u *)((void *)this + 8) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 8) = v256(0, 0, 0, 0);
     ((struct class_1461ae6b0 *)((struct class_1461ae6b0 *)this))->ctor();
-    this->vt = (void *)&g_1461ae470;
+    this->vt = ((struct class_1461ae470_vtbl *)((void *)&g_1461ae470));
     return this;
 }

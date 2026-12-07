@@ -9,8 +9,8 @@ float class_146260250::vf122()
     uint128_t v1, v3;
     float v2;
 
-    sub_1453388c0(this,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_1453388c0)(this,   &v1);
     v2 = this->f0xf8_f32;
-    sub_14060d590(this,   &v3);
+    ((struct s_14060d590_16 * (*)(FD_ANYARGS))sub_14060d590)(this,   &v3);
     return (as_f32((uint32_t)v3) + v2) * as_f32((uint32_t)v1);
 }

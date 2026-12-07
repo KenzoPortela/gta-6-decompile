@@ -47,7 +47,7 @@ int8_t sub_141fb2600(void *a1, void *a2, uint64_t a3, void *a4, uint64_t a5, uin
             return 1;
         }
         v10 = v8 - v9;
-        v11 = sub_144d9c160(v10, 1);
+        v11 = ((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(v10, 1);
         v12 = *(uint64_u *)a2;
         if (v12 == v11) {
             if (v11 != 0) {

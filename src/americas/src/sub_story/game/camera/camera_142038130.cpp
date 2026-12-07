@@ -22,7 +22,7 @@ void sub_142038130(struct class_146477030 *a1)
     if (v1 == NULL) {
         return;
     }
-    v2 = sub_144db7a60(v1);
+    v2 = ((uint64_t)(sub_144db7a60(v1)));
     if (v2 == 0) {
         return;
     }
@@ -35,7 +35,7 @@ void sub_142038130(struct class_146477030 *a1)
     v6 = (uint32_t)v4 << 3;
     v7 = 0;
     for (;;) {
-        v8 = *(uint64_u *)(v5 + v7);
+        v8 = *(uint64_u *)(((char *)(v5)) + v7);
         v9 = (struct class_146477010 *)sub_144f97130(64);
         ((struct class_146477010 *)(v9))->ctor(v8, a1->f0x10_64);
         sub_1436111e0(v9, v2);
@@ -43,13 +43,13 @@ void sub_142038130(struct class_146477030 *a1)
         if (v10 != a1->f0x18_32) {
             v11 = v10;
         } else {
-            sub_140fdaec0((void *)a1 + 24, (v10 < 2 ? 1 : v10 >> 1) + v10);
+            sub_140fdaec0(((struct s_14065f9a0_0 *)(((char *)((void *)a1)) + 24)), (v10 < 2 ? 1 : v10 >> 1) + v10);
             v11 = a1->f0x1c_32;
         }
         v12 = (void *)a1->f0x20_64;
         v7 = v7 + 8;
         a1->f0x1c_32 = v11 + 1;
-        *(ptr_u *)(v12 + ((uint64_t)(uint32_t)v11 << 3)) = v9;
+        *(ptr_u *)(((char *)(v12)) + ((uint64_t)(uint32_t)v11 << 3)) = v9;
         if (v6 == v7) break;
     }
     return;

@@ -12,7 +12,7 @@ struct class_146538820 *class_146538820::ctor()
     uint8_t local_68[53];
     uint8_t local_33[35];
 
-    sub_144fc2180(0, "Ped Population");
+    sub_144fc2180(0, ((void *)("Ped Population")));
     *(uint32_u *)&local_68[48] = 0x7be1e7e1;
     *(uint64_u *)&local_68[32] = 0xddddd6e0ccd6ceba;
     *(uint64_u *)&local_68[40] = 0xe5ebc994e3dbd9e3;
@@ -25,7 +25,7 @@ struct class_146538820 *class_146538820::ctor()
         v1 = v1 + 1;
         v2 = v2 - 1;
     } while (v1 != 20);
-    this->vt = (void *)&g_146727710;
+    this->vt = ((struct class_146538820_vtbl *)((void *)&g_146727710));
     this->f0x8_32 = 0x4481ab47;
     sub_141279100(this, local_33, 1);
     if (*(uint8_t *)&local_68[52] == 1) {
@@ -35,7 +35,7 @@ struct class_146538820 *class_146538820::ctor()
             v4 = v4 + 1;
         } while (v4 != 0);
     }
-    this->vt = (void *)&g_146538820;
+    this->vt = ((struct class_146538820_vtbl *)((void *)&g_146538820));
     this->f0x10_32 = 0;
     return this;
 }

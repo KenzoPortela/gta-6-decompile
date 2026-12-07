@@ -29,10 +29,10 @@ void class_1463d7d90::vf9(void *a2, struct s_142003720_2 *a3, uint32_t a4, uint3
     v1 = (struct s_142003720_32 *)a3->f0x0_64;
     v2 = a5;
     v3 = (struct s_142003720_33 *)sub_144d9f7c0(v1->f0x9c_32);
-    v4 = sub_14512fe80(this, a4, v2);
-    v5 = sub_140066b50(sub_144e6e9f0(sub_144e6ea40(v1->f0x9c_32)), 0xb3c4e059);
+    v4 = ((uint64_t)(sub_14512fe80(((struct s_14026bba0_0 *)(this)), a4, v2)));
+    v5 = sub_140066b50(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(sub_144e6ea40(v1->f0x9c_32)))))), 0xb3c4e059);
     sub_140fcd9e0(this, local_c8, v1, (uint8_t)v5);
-    sub_1452448d0(sub_144ecfea0(v3), local_d8);
+    sub_1452448d0(((struct s_140030e40_0 *)(sub_144ecfea0(v3))), local_d8);
     v6 = a3->f0xbc8_32;
     v7 = *(float_u *)local_c8 - *(float_u *)local_d8;
     v8 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v7), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
@@ -81,11 +81,11 @@ void class_1463d7d90::vf9(void *a2, struct s_142003720_2 *a3, uint32_t a4, uint3
     sub_140b3f0a0(a2, 0x6f50198b, v_shuffle64x2(v27, v27, 1, 2));
     sub_140b3f0a0(a2, 0x1e2277f5, sub_1451b8f90((uint8_t)v3->f0x174_32, v3->f0x1560_32));
     sub_140b3f0a0(a2, 0x95e21490, sub_1451b8fa0((uint16_t)v3->f0x174_32, v3->f0x1564_32));
-    local_b8 = *(uint128_t *)((void *)a3 + 2480);
+    local_b8 = *(uint128_t *)(((char *)((void *)a3)) + 2480);
     sub_140b400a0(a2, 0xc90eacc2, &local_b8);
     sub_140b3f0a0(a2, 0x58314e50, a3->f0x9b8_32);
     sub_140b3f0a0(a2, 0xc822bf3b, a3->f0x9f0_32);
     sub_140b3f0a0(a2, 0xeb5a6ad6, a3->f0x9f4_32);
-    sub_140b3f240(this, a2, a3->f0x0_64, v19, 0xffffffff);
+    sub_140b3f240(((struct class_1463d5c40 *)(this)), a2, ((struct s_1400016d0_33 *)(a3->f0x0_64)), v19, 0xffffffff);
     return;
 }

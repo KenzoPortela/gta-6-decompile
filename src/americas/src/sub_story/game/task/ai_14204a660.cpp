@@ -29,11 +29,11 @@ uint64_t class_146354a60::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    v4 = sub_144f01400(v3->f0x9c_32);
+    v4 = ((uint64_t)(sub_144f01400(v3->f0x9c_32)));
     if (v4 != 0) {
-        v5 = (struct s_14204a660_33 *)sub_144f01450(v4 + 16);
+        v5 = (struct s_14204a660_33 *)sub_144f01450(((struct s_1402112f0_0 *)(v4 + 16)));
         if (v5 != NULL) {
-            v6 = (struct s_14204a660_34 *)sub_14546afb0(v5->f0xfe8_64);
+            v6 = (struct s_14204a660_34 *)sub_14546afb0(((struct s_1403222f0_0 *)(v5->f0xfe8_64)));
             if (v6 != NULL) {
                 v7 = v6->f0x250_32;
                 v2 = (uint32_t)(v_fcmp_olt32x4((uint128_t)this->f0x14_32, v7) & v_fcmp_olt32x4(v7, (uint128_t)this->f0x18_32));

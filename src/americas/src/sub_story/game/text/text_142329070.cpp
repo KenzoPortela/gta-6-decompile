@@ -61,12 +61,12 @@ int32_t class_1461ba700::sub_142329110(void *a2, uint8_t a3)
 
     if ((a3 & 8) != 0) {
         sub_1407cc710(&local_38);
-        v1 = *(ptr_u *)&g_14999abe0;
+        v1 = ((struct s_14230bbe0_32 *)(*(ptr_u *)&g_14999abe0));
         sub_14402d560(&local_3c, a2, 0);
-        sub_14402d580(v1->f0x348_64, v1->f0x350_32, local_30, local_3c);
+        sub_14402d580(((void *)(v1->f0x348_64)), v1->f0x350_32, local_30, local_3c);
         sub_145de0890(&local_38, local_30);
         sub_145879e50(local_30);
-        v2 = sub_144043390(local_38, this->f0x8_32);
+        v2 = sub_144043390(((struct s_14088b410_0 *)(local_38)), this->f0x8_32);
         sub_145879e50(&local_38);
         v3 = (uint8_t)v2;
     } else {

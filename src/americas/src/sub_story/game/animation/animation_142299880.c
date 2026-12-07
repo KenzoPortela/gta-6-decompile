@@ -42,7 +42,7 @@ struct s_141c86590_16 *sub_142299880(struct class_14619bac0 *a1, void *a2)
         if (v3 != 0) {
             ((fn_t)v3)(((uint64_t)v2 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v2, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 104);
     }
     v4 = (struct s_142299880_33 *)sub_144f97130(104);
     if (v4 != NULL) {
@@ -86,7 +86,7 @@ struct s_141c86590_16 *sub_142299880(struct class_14619bac0 *a1, void *a2)
         if (v14 != 0) {
             ((fn_t)v14)(((uint64_t)v13 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v13, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v13, 104);
     }
     v15 = (struct s_142299880_38 *)sub_144f97130(104);
     if (v15 != NULL) {

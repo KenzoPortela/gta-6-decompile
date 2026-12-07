@@ -196,7 +196,7 @@ L_b8:
                     if (!(f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v66) ^ u128(0x8000000080000000, 0x8000000080000000))), v66) >= 4.0f)) {
                         v67 = (struct s_144e40a00_0 *)sub_1450bb780(v65->f0x9c_32);
                         if (v67 != NULL) {
-                            sub_144e40a00(v67, &local_1b8,   &v4);
+                            ((void (*)(FD_ANYARGS))sub_144e40a00)(v67, &local_1b8,   &v4);
                             v68 = v_shuffle32x4(v_fmul32x4(v24, local_1b8), 0, 0, 1, 2, 7);
                             v69 = v_fadd32x4(v_shuffle32x4(v68, v68, 0, 2, 4, 6), v_shuffle32x4(v68, v68, 1, 3, 5, 7));
                             if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v69, v69, 0, 2, 4, 6), v_shuffle32x4(v69, v69, 1, 3, 5, 7))) >= -0.2f) goto L_b24;
@@ -206,7 +206,7 @@ L_b8:
                         local_1d8 = v53;
                         local_1f8 = v70;
                         v71 = f32_sqrt(as_f32((uint32_t)sub_145054730(&local_1d8, &local_1e8, &local_1f8)));
-                        class_1462e6510__vf70((struct class_1462e6510 *)v65, local_218,   &v4);
+                        ((void * (*)(FD_ANYARGS))class_1462e6510__vf70)((struct class_1462e6510 *)v65, local_218,   &v4);
                         if (!(v71 >= v44 + *(float_u *)&local_218[16])) {
                             return 0;
                         }

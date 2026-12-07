@@ -15,7 +15,7 @@ uint64_t class_146478d00::vf6()
     if (v1 != NULL) {
         v1 = (struct s_142038cd0_32 *)v1->f0x10_64;
         if (v1 != NULL) {
-            v1 = (struct s_142038cd0_32 *)sub_144e6ea40(*(uint32_u *)((void *)v1 + 156));
+            v1 = (struct s_142038cd0_32 *)sub_144e6ea40(*(uint32_u *)(((char *)((void *)v1)) + 156));
             if (v1 != NULL) {
                 v2 = (struct s_1400b25e0_0 *)sub_144e6e9f0(v1);
                 sub_1400b25e0(v2, 0x5f1f63a3);

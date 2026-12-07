@@ -263,7 +263,7 @@ void sub_141d405a0(struct s_141d405a0_0 *a1)
                 v33 = (uint32_t)(((uint64_t)v29 - v32->f0x0_64) / v32->f0x8_32) & 0x1ffff;
                 *(uint32_u *)&local_438[56] = (((uint32_t)v31 & 0x1f) << 17) | v33 | ((*(uint32_u *)(v32->f0x28_64 + ((uint64_t)v33 << 2)) << 5) & 0xffc00000);
                 *(uint8_t *)&local_438[25] = 1;
-                sub_1459d6cd0(&local_248, 0);
+                ((struct s_1459d6cd0_0 * (*)(FD_ANYARGS))sub_1459d6cd0)(&local_248, 0);
                 *(ptr_u *)&local_128[176] = v29;
                 *(uint32_u *)&local_128[184] = 500;
                 *(uint8_t *)&local_128[192] = 0;

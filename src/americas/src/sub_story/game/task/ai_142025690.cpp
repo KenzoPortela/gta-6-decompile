@@ -17,9 +17,9 @@ int32_t class_14640cc30::vf28()
     uint32_t v2, v3;
     struct s_142025690_33 *v4;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = (struct s_142025690_32 *)this->f0x10_64;
-    if (sub_140fc33d0(this) == 0) {
+    if (sub_140fc33d0(((struct class_1463ca1c0 *)(this))) == 0) {
         v2 = 1;
         sub_144ecf9b0();
         return v2;

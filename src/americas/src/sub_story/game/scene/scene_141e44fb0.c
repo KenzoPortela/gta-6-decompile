@@ -56,7 +56,7 @@ void sub_141e44fb0(uint64_t a1, uint8_t a2)
     v4 = ((uint64_t)(v2 >> 5) << 2) + (uint64_t)g_147bd6178;
     *(uint32_u *)v4 = (*(uint32_u *)v4 & ~((uint32_t)1 << ((uint32_t)a1 & 0x1f))) | (((uint32_t)1 << ((uint8_t)a1 & 0x1f)) & -(uint32_t)v3);
     if (v3 != 0) {
-        sub_145bddd90(local_70, local_c1, 120);
+        ((void (*)(FD_ANYARGS))sub_145bddd90)(local_70, local_c1, 120);
         v5 = *(uint32_u *)&local_70[12];
         *(uint64_u *)&local_c1[1] = (uint64_t)(v5 >> 4) * 400 + *(uint64_u *)local_70 + (uint64_t)(v5 & 0xf) * 24 + 24;
     } else {

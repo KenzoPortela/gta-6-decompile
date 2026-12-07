@@ -70,7 +70,7 @@ int32_t class_146607790::vf4(struct s_14004dc20_0 *a2)
     } else {
         v5 = 9864;
     }
-    v6 = *(ptr_u *)((void *)v2 + v5);
+    v6 = ((struct s_140014c20_0 *)(*(ptr_u *)(((char *)((void *)v2)) + v5)));
     if (v6 == NULL) {
         return 0;
     }
@@ -82,7 +82,7 @@ int32_t class_146607790::vf4(struct s_14004dc20_0 *a2)
         v11 = 0;
         v12 = 0;
         for (;;) {
-            v13 = v8 == *(uint32_u *)(v9 + (v11 << 2));
+            v13 = v8 == *(uint32_u *)(((char *)(v9)) + (v11 << 2));
             v12 = (v12 & 0xffffffffffffff00) | v13;
             if (((v10 == v11) | v13) != 1) {
                 v11 = v11 + 1;

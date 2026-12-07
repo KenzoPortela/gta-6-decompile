@@ -9,7 +9,7 @@ float sub_141fc7ac0(struct s_1407bc510_0 *a1)
 {
     uint128_t v1, v2;
 
-    sub_14088b860(a1,   &v1);
-    sub_1407bc500(a1,   &v2);
+    ((void (*)(FD_ANYARGS))sub_14088b860)(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1407bc500)(a1,   &v2);
     return as_f32((uint32_t)v1) - as_f32((uint32_t)v2);
 }

@@ -41,7 +41,7 @@ int32_t class_1464831a0::vf4(struct s_14002dec0_36 *a2)
         } else {
             v7 = ((uint8_t (*)(FD_ANYARGS))VCALL(v6, 0))(v6, 0x30141933)   != 0 ? v6 : NULL;
         }
-        v5 = (struct s_14203e710_34 *)sub_140e474f0(v2, v7);
+        v5 = (struct s_14203e710_34 *)sub_140e474f0(((struct s_1401bcff0_0 *)(v2)), v7);
     }
     if (v5 != NULL) {
         v3 = v5->f0x48_32;

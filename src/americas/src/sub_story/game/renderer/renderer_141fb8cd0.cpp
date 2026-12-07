@@ -56,9 +56,9 @@ uint64_t class_146306c50::vf7(struct s_140c9ef60_32 *a2, struct s_140dda4f0_34 *
         return v5;
     case 3: case 4: case 5:
         v7 = *(uint64_u *)&g_14a92da40;
-        v8 = *(ptr_u *)&g_146b16378;
+        v8 = ((struct s_14005bce0_47 *)(*(ptr_u *)&g_146b16378));
         local_3c = 0;
-        local_38 = *(uint128_t *)((void *)a3 + 560);
+        local_38 = *(uint128_t *)(((char *)((void *)a3)) + 560);
         v5 = ((fn_t)v8->f0x50_64)(v7, &local_38, &local_3c);
         if ((uint8_t)v5 != 0) {
             v6 = local_3c;

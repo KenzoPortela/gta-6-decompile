@@ -14,7 +14,7 @@ int8_t class_1461a6150__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1422d1ab0(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1422d1ab0)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
@@ -39,16 +39,16 @@ void sub_1422d1ab0(void *a1)
 
 struct class_14659e650 *class_1461a6100__vf8(void)
 {
-    return *(ptr_u *)&g_14684f7f0;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_14684f7f0));
 }
 
 struct class_1461a6100 *sub_1422d1ad0(void)
 {
     struct class_1461a6100 *v1;
 
-    v1 = (struct class_1461a6100 *)sub_144d9c160(8, 8);
+    v1 = (struct class_1461a6100 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(8, 8);
     if (v1 != NULL) {
-        v1->vt = (void *)&g_1461a6100;
+        v1->vt = ((struct class_1461a6100_vtbl *)((void *)&g_1461a6100));
     }
     return v1;
 }
@@ -56,7 +56,7 @@ struct class_1461a6100 *sub_1422d1ad0(void)
 void sub_1422d1b00(uint64_t a1, struct class_1461a6100 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = (void *)&g_1461a6100;
+        a2->vt = ((struct class_1461a6100_vtbl *)((void *)&g_1461a6100));
     }
     return;
 }
@@ -68,7 +68,7 @@ int8_t class_1461a6100__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1422d1b90(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1422d1b90)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
@@ -103,13 +103,13 @@ void sub_1422d1b90(void *a1)
 
 struct class_14659e650 *sub_1422d1ba0(void)
 {
-    return *(ptr_u *)&g_14684f7d0;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_14684f7d0));
 }
 
 void sub_1422d1bb0(uint64_t a1, struct class_1461a60b0 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = (void *)&g_1461a60b0;
+        a2->vt = ((struct class_1461a60b0_vtbl *)((void *)&g_1461a60b0));
     }
     return;
 }
@@ -121,7 +121,7 @@ int8_t class_1461a60b0__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1422d1c50(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1422d1c50)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;

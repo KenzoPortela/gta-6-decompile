@@ -44,7 +44,7 @@ void sub_142018d80(struct s_142018d80_0 *a1, struct s_14095b900_0 *a2)
     v9 = a1->f0xb0_32;
     v10 = a1->f0xbc_8;
     *(uint128_t *)local_168 = *(uint128_t *)((void *)a1 + 144);
-    sub_144e75ec0(local_168, 0,   &v11);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_168, 0,   &v11);
     v12 = v2->f0xa0_f32;
     if (as_f32((uint32_t)v11) > v12 * v12) {
         return;

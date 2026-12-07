@@ -89,7 +89,7 @@ void sub_141cd1910(void *a1, struct s_141cd1910_1 *a2)
         v8 = v8 - 1;
     }
     v37 = (uint32_t)v7;
-    sub_141cd1ec0(local_2b8, local_2b8 + v37 * 48, v37, 255);
+    ((void (*)(FD_ANYARGS))sub_141cd1ec0)(local_2b8, local_2b8 + v37 * 48, v37, 255);
     v38 = *(uint32_u *)&local_2c8[4];
     if (v38 == 0) {
         v39 = 0.5f;

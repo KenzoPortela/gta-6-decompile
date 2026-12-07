@@ -32,7 +32,7 @@ int32_t sub_141ff3470(struct s_141ff3470_0 *a1, struct s_141ff3470_1 *a2)
     if ((uint8_t)sub_140d8aa30(a1, 0) != 0) {
         return 0;
     }
-    if ((uint8_t)sub_1414a0460(v1, 0)   == 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1414a0460)(v1, 0)   == 0) {
         return 0;
     }
     v2 = a2->f0x9c_32;

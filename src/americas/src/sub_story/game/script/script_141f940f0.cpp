@@ -17,23 +17,23 @@ struct class_1466e5460 *class_1466e5460::vf0(uint64_t a2)
     uint64_t v5, v9, v11;
     bool v12;
 
-    this->vt = (void *)&g_1466e5460;
+    this->vt = ((struct class_1466e5460_vtbl *)((void *)&g_1466e5460));
     v1 = (struct s_1450cb0e0_0 *)this->f0x318_64;
     if (v1 != NULL) {
-        sub_1450cb0e0(v1, (void *)this + 792);
+        sub_1450cb0e0(v1, ((char *)((void *)this)) + 792);
         a2 = (uint32_t)a2;
     }
     this->f0x318_64 = 0;
     v2 = (struct s_1450cb0e0_0 *)this->f0x310_64;
     if (v2 != NULL) {
-        sub_1450cb0e0(v2, (void *)this + 784);
+        sub_1450cb0e0(v2, ((char *)((void *)this)) + 784);
         a2 = (uint32_t)a2;
     }
     this->f0x310_64 = 0;
     if ((uint32_t)a2 == 0) {
         return this;
     }
-    v3 = *(ptr_u *)&g_14a9e8ad0;
+    v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a9e8ad0));
     v4 = ((uint64_t)this - v3->f0x0_64) / v3->f0x8_32;
     v5 = v3->f0x20_64;
     v6 = ((*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0x7f000000) | v4) + 0x1000000;

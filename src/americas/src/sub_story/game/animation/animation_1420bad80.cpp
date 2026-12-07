@@ -23,10 +23,10 @@ uint64_t class_1465ba5a0::vf8()
     v3 = this->vt->vf2(this);
     if ((uint8_t)v1 == 0 || v2 != 0) {
         if ((uint32_t)v3 != 2) {
-            sub_14425bc00(this->f0x30_32, this->f0x48_64);
+            sub_14425bc00(this->f0x30_32, ((struct class_146647560 *)(this->f0x48_64)));
             v3 = this->vt->vf2(this);
             if ((uint32_t)v3 == 2) {
-                return sub_141484dd0(this);
+                return sub_141484dd0(((struct s_140007f80_0 *)(this)));
             }
         }
     } else if ((uint32_t)v3 != 2) {

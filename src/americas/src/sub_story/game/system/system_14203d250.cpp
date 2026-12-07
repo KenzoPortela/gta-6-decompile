@@ -27,15 +27,15 @@ uint64_t class_14647c4d0::vf1(struct s_14004dc20_0 *a2)
     v2 = 0;
     do {
         if (!((this->f0x14_32 >> (v2 & 0x1f)) & 1)) goto continue_b5;
-        v3 = *(uint32_u *)((void *)v1 + 16);
+        v3 = *(uint32_u *)(((char *)((void *)v1)) + 16);
         v4 = this->f0x18_8;
         v5 = (uint32_t)1 << ((uint8_t)v2 & 0x1f);
         v6 = (v3 & v5) != 0;
         if ((uint8_t)v6 == v4) goto continue_b5;
         v7 = (-(uint32_t)v4 & v5) | (~v5 & v3);
-        *(uint32_u *)((void *)v1 + 16) = v7;
-        if ((*(uint64_u *)((void *)v1 + 40) | *(uint64_u *)((void *)v1 + 24)) != 0) {
-            ((fn_t)*(uint64_u *)((void *)v1 + 48))((void *)v1 + 24, v2, v7, v6);
+        *(uint32_u *)(((char *)((void *)v1)) + 16) = v7;
+        if ((*(uint64_u *)(((char *)((void *)v1)) + 40) | *(uint64_u *)(((char *)((void *)v1)) + 24)) != 0) {
+            ((fn_t)*(uint64_u *)(((char *)((void *)v1)) + 48))(((char *)((void *)v1)) + 24, v2, v7, v6);
         }
     continue_b5:
         v2 = v2 + 1;

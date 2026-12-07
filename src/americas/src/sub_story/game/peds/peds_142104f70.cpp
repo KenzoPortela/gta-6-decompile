@@ -13,7 +13,7 @@ int8_t class_1466423c0::vf4()
     uint8_t v5, v7;
     struct s_142104f70_33 *v6;
 
-    sub_144ed0ab0(0,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(0,   &v1);
     v2 = (struct s_142104f70_32 *)sub_145073c10();
     v3 = this->f0x10_32;
     v4 = v3 != 0;

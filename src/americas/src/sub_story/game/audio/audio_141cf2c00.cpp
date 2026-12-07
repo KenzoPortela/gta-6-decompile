@@ -20,9 +20,9 @@ void sub_141cf2c00(uint32_t a1, void *a2)
     v1 = (uint64_t)a1 << 3;
     v2 = 0;
     do {
-        v3 = *(ptr_u *)(a2 + v2);
+        v3 = *(ptr_u *)(((char *)(a2)) + v2);
         if (v3 != NULL) {
-            sub_141fc53a0(&local_48, v3);
+            sub_141fc53a0(((struct class_146307100 *)(&local_48)), v3);
         }
         v2 = v2 + 8;
     } while (v1 != v2);

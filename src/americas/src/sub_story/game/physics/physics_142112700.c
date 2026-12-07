@@ -33,7 +33,7 @@ void sub_142112700(struct s_140468ae0_0 *a1, struct s_142112700_1 *a2)
         v3 = v2;
     } else {
         v4 = v2 >> 1;
-        sub_1454770a0((void *)a2 + 56, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
+        ((void (*)(FD_ANYARGS))sub_1454770a0)((void *)a2 + 56, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
         v3 = a2->f0x3c_32;
     }
     v5 = (void *)a2->f0x40_64;

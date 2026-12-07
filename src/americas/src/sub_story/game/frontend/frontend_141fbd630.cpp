@@ -29,7 +29,7 @@ void class_1463112e0::vf16(struct s_140591190_1 *a2)
         sub_142a42690(this);
         ((struct class_146310f80 *)(this))->sub_141b15150();
     } else {
-        sub_140591190(this, a2);
+        sub_140591190(((struct s_14050c330_0 *)(this)), a2);
     }
     return;
 }

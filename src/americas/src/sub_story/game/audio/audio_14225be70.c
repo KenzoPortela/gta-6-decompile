@@ -171,7 +171,7 @@ void sub_14225c120(struct s_14225c120_0 *a1)
             do {
                 v6 = (struct s_14225c120_33 *)v5->f0x20_64;
                 sub_14237fc30((void *)v5 + 8);
-                sub_144d9c130(v5, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 40);
                 v5 = v6;
             } while (v5 != NULL);
             v4 = v1->f0x8_32;
@@ -183,7 +183,7 @@ void sub_14225c120(struct s_14225c120_0 *a1)
     if (v7 != 0) {
         sub_144d9c130(v7);
     }
-    sub_144d9c130(v1, 24);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 24);
     a1->f0x1448_64 = 0;
     return;
 }

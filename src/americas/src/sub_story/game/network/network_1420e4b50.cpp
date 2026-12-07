@@ -23,7 +23,7 @@ int8_t class_146610fd0::vf4(struct s_14004dc20_0 *a2)
             v4 = -1.0f;
             return v4 >= this->f0x14_f32;
         }
-        v3 = (struct s_1420e4b50_33 *)sub_144f3ea40(v3->f0x668_64, 61);
+        v3 = (struct s_1420e4b50_33 *)sub_144f3ea40(((struct class_146628a10 *)(v3->f0x668_64)), 61);
         if (v3 != NULL && (this->f0x18_8 != 1 || (v3->f0xd0_32 & 0x1fc0000) == 0xc0000)) {
             v3 = (struct s_1420e4b50_33 *)v3->f0x488_64;
             v4 = v3->f0x284_f32;

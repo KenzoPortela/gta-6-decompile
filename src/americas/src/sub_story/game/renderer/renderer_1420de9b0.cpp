@@ -58,7 +58,7 @@ L_b6:
         v6 = 1;
         return (v6 & 0xffffffffffffff00) | 1;
     }
-    if (sub_144dc05e0(v5->f0x9c_32, 0, 0) != (uint64_t)v2) {
+    if (((uint64_t)(sub_144dc05e0(v5->f0x9c_32, 0, 0))) != (uint64_t)v2) {
         v6 = 0;
         return (v6 & 0xffffffffffffff00) | 1;
     }

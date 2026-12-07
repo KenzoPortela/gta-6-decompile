@@ -26,12 +26,12 @@ int32_t class_1465f7d30::vf6(void *a2)
     if (v1 != 0xffff) {
         v2 = *(ptr_u *)&g_14ab73aa0;
         if (v2 != NULL) {
-            v3 = *(ptr_u *)(v2 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
+            v3 = *(ptr_u *)(((char *)(v2)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
             if (v3 != NULL) {
                 v4 = v1 * *(uint32_u *)&g_14ab73a88;
                 local_39 = 0;
-                v5 = (uint32_t)sub_144f1eaf0(v3 + v4, &local_39);
-                sub_144fb8c70(this, &local_2c, &local_30, local_24, &local_28, &local_34);
+                v5 = (uint32_t)sub_144f1eaf0(((struct class_1465f7e20 *)(((char *)(v3)) + v4)), &local_39);
+                sub_144fb8c70(this, &local_2c, &local_30, local_24, ((uint64_t)(&local_28)), ((uint64_t)(&local_34)));
                 v6 = local_28;
                 if (v6 < 0) {
                     v7 = v5;

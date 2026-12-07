@@ -26,9 +26,9 @@ struct class_1461b2790 *class_1461b2790::deleting_dtor(uint32_t a2)
         v2 = (struct s_142355b70_32 *)atomic_cas64((uint64_t)&self->f0xa0_64, (uint64_t)v1, 0);
         v3 = v1 == v2;
         if ((uint64_t)v1 == (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
-            v4 = (void *)self + 128;
+            v4 = ((char *)((void *)self)) + 128;
             v5 = (struct s_142355b70_33 *)v1->f0x18_64;
-            for (; v5 != NULL; v5 = v5->f0x0_64) {
+            for (; v5 != NULL; v5 = ((struct s_142355b70_33 *)(v5->f0x0_64))) {
                 v6 = (struct s_142355b70_34 *)v5->f0x8_64;
                 if (v6 == v4 && (uint64_t)v6 != v5->f0x18_64) {
                     v5->f0x8_64 = v6->f0x10_64;
@@ -66,7 +66,7 @@ struct class_1461b2790 *class_1461b2790::deleting_dtor(uint32_t a2)
     }
     ((struct class_1461b2890 *)((struct class_1461b2890 *)self))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(self, 184);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(self, 184);
     }
     return self;
 }

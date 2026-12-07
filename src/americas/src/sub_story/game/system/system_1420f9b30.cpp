@@ -19,5 +19,5 @@ struct s_1400b2010_0 *class_14662d490::vf31()
     if (v3 == NULL) {
         return v3;
     }
-    return sub_1452cda60(v3, v2, 0, 1);
+    return ((struct s_1400b2010_0 *)(sub_1452cda60(v3, v2, 0, 1)));
 }

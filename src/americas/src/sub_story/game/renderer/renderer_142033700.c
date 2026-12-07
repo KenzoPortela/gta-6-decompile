@@ -258,7 +258,7 @@ L_b28:
     v55 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v54 << 3));
     v56 = (uint32_t)(((uint64_t)a1 - v55->f0x0_64) / v55->f0x8_32) & 0x1ffff;
     *(uint32_u *)v47 = (((uint32_t)v54 & 0x1f) << 17) | v56 | ((*(uint32_u *)(v55->f0x28_64 + ((uint64_t)v56 << 2)) << 5) & 0xffc00000);
-    sub_144d9dab0(&g_148d3b758, 0, __noarg); return;
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_148d3b758, 0, __noarg); return;
 }
 
 void sub_142033bc0(struct s_142033bc0_0 *a1)

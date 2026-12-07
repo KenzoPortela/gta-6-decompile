@@ -21,7 +21,7 @@ struct s_14235be00_0 *sub_14235bc10(struct s_14235be00_0 *a1, uint32_t a2)
 {
     sub_14235be00(a1);
     if (a2 != 0) {
-        sub_144d9c130(a1, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 48);
     }
     return a1;
 }

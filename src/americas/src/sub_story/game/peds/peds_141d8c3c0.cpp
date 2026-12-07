@@ -11,7 +11,7 @@ void sub_141d8c3c0(uint64_t a1)
 
     ((struct class_1463cdd30 *)((struct class_1463cdd30 *)local_20))->ctor(a1);
     if ((uint8_t)sub_144da3550(*(uint64_u *)&local_20[8]) != 0) {
-        sub_14315bd90(local_20);
+        sub_14315bd90(((struct s_140014c20_0 *)(local_20)));
     }
     return;
 }

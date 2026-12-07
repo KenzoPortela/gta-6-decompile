@@ -25,7 +25,7 @@ int32_t class_1465cb300::vf4(struct s_14004dc20_0 *a2)
     v1 = (struct s_1420c1f30_32 *)sub_144e6ea00(a2, 0);
     if (this->f0x10_8 == 1) {
         v2 = v1->f0x9c_32;
-        sub_141334060(v2,   &v3);
+        ((void (*)(FD_ANYARGS))sub_141334060)(v2,   &v3);
         v4 = this->f0x14_f32;
         if (as_f32((uint32_t)v3) > v4 * v4) {
             return 0;

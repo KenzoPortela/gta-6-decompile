@@ -6,5 +6,5 @@
 
 int32_t class_1461abc90::vf13()
 {
-    return sub_141077b30((void *)this + 616);
+    return sub_141077b30(((struct s_141077b30_0 *)(((char *)((void *)this)) + 616)));
 }

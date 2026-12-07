@@ -24,7 +24,7 @@ struct class_14620c0a0 *class_14620c0a0::vf140()
     if (v3 == 0x1ffff) {
         v4 = NULL;
     } else {
-        v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
+        v5 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
         if (v5 == NULL) {
             v4 = NULL;
         } else {

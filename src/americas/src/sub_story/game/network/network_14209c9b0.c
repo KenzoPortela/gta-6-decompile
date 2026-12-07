@@ -38,7 +38,7 @@ void sub_14209c9b0(void)
                 *(uint64_u *)(g_1498c934c + v1) = 0xffffffff;
                 v1 = v1 + 32;
             } while (v1 != 1180);
-            sub_1455db934(&g_1498c97d0, 0, 255);
+            ((uint64_t (*)(FD_ANYARGS))sub_1455db934)(&g_1498c97d0, 0, 255);
         }
     }
     local_48 = 0x49268;

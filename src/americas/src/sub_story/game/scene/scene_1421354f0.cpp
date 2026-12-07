@@ -30,7 +30,7 @@ int32_t class_1466b34f0::vf28()
     v2 = v1->f0x9c_32;
     v3 = (struct s_1421354f0_33 *)sub_144fe39f0(v2);
     if (v3 != NULL) {
-        if ((uint8_t)sub_14019bd10(v3->f0x80_64, 0xffffffff) != 0) {
+        if ((uint8_t)sub_14019bd10(((struct class_146628a10 *)(v3->f0x80_64)), 0xffffffff) != 0) {
             return 0;
         }
     }
@@ -50,7 +50,7 @@ int32_t class_1466b34f0::vf28()
             *(uint8_t *)&local_30[12] = 1;
             *(uint8_t *)&local_30[9] = 1;
         }
-        sub_1410483d0(&g_14a4a2a00, v1, local_30);
+        sub_1410483d0(((struct s_1410483d0_0 *)(&g_14a4a2a00)), v1, ((struct s_1410483d0_2 *)(local_30)));
     }
     return 0;
 }

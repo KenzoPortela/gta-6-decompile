@@ -27,10 +27,10 @@ struct s_141e32360_0 *sub_141e32360(struct s_141e32360_0 *a1, uint32_t a2)
 
 struct class_14634d970 *class_14634d970::ctor(uint32_t a2)
 {
-    this->vt = (void *)&g_146727710;
+    this->vt = ((struct class_14634d970_vtbl *)((void *)&g_146727710));
     this->f0x8_32 = a2;
-    sub_141279100(this, "Behaviour Actions", 1);
-    this->vt = (void *)&g_14634d970;
+    sub_141279100(this, ((void *)("Behaviour Actions")), 1);
+    this->vt = ((struct class_14634d970_vtbl *)((void *)&g_14634d970));
     return this;
 }
 
@@ -53,7 +53,7 @@ struct class_146353c00 *class_146353c00::ctor()
         v1 = v1 + 1;
         v2 = v2 - 1;
     } while (v1 != 22);
-    this->vt = (void *)&g_146727710;
+    this->vt = ((struct class_146353c00_vtbl *)((void *)&g_146727710));
     this->f0x8_32 = 0x2714201f;
     sub_141279100(this, local_21, 4);
     if (*(uint8_t *)&local_58[54] == 1) {
@@ -63,7 +63,7 @@ struct class_146353c00 *class_146353c00::ctor()
             v4 = v4 + 1;
         } while (v4 != 0);
     }
-    this->vt = (void *)&g_146353c00;
+    this->vt = ((struct class_146353c00_vtbl *)((void *)&g_146353c00));
     this->f0xb0_32 = 0;
     return this;
 }
@@ -75,7 +75,7 @@ struct class_146352360 *class_146352360::ctor()
     uint8_t local_68[54];
     uint8_t local_32[34];
 
-    sub_144fc2180(0, "Animals");
+    sub_144fc2180(0, ((void *)("Animals")));
     *(uint64_u *)&local_68[32] = 0xe4bc07fb060105d7;
     *(uint64_u *)&local_68[40] = 0x1af8c30e02020e0a;
     *(uint64_u *)&local_68[45] = 0xaa101610141af8c3;
@@ -88,7 +88,7 @@ struct class_146352360 *class_146352360::ctor()
         v1 = v1 + 1;
         v2 = v2 - 1;
     } while (v1 != 21);
-    this->vt = (void *)&g_146727710;
+    this->vt = ((struct class_146352360_vtbl *)((void *)&g_146727710));
     this->f0x8_32 = 0xe801307e;
     sub_141279100(this, local_32, 0xffffffff);
     if (*(uint8_t *)&local_68[53] == 1) {
@@ -98,7 +98,7 @@ struct class_146352360 *class_146352360::ctor()
             v4 = v4 + 1;
         } while (v4 != 0);
     }
-    this->vt = (void *)&g_146352360;
+    this->vt = ((struct class_146352360_vtbl *)((void *)&g_146352360));
     return this;
 }
 
@@ -109,7 +109,7 @@ struct class_146354440 *class_146354440::ctor()
     uint8_t local_68[56];
     uint8_t local_30[32];
 
-    sub_144fc2180(0, "A.I.");
+    sub_144fc2180(0, ((void *)("A.I.")));
     *(uint64_u *)&local_68[32] = 0xef9cb0e201719e9;
     *(uint64_u *)&local_68[40] = 0x2a08d3241617101c;
     *(uint64_u *)&local_68[47] = 0xbc2e1f251a18242a;
@@ -122,7 +122,7 @@ struct class_146354440 *class_146354440::ctor()
         v1 = v1 + 1;
         v2 = v2 - 1;
     } while (v1 != 23);
-    this->vt = (void *)&g_146727710;
+    this->vt = ((struct class_146354440_vtbl *)((void *)&g_146727710));
     this->f0x8_32 = 0x969a63e3;
     sub_141279100(this, local_30, 0xffffffff);
     if (*(uint8_t *)&local_68[55] == 1) {
@@ -132,7 +132,7 @@ struct class_146354440 *class_146354440::ctor()
             v4 = v4 + 1;
         } while (v4 != 0);
     }
-    this->vt = (void *)&g_146354440;
+    this->vt = ((struct class_146354440_vtbl *)((void *)&g_146354440));
     return this;
 }
 
@@ -146,7 +146,7 @@ void sub_141e325c0(void)
     memset(g_149977350, 0, 1024);
     v1 = 0;
     do {
-        sub_14055b1e0((void *)&g_149977750 + v1);
+        sub_14055b1e0(((struct s_14001b020_1 *)(((char *)((void *)&g_149977750)) + v1)));
         v1 = v1 + 12;
     } while (v1 != 3072);
     *(uint32_u *)&g_149977330 = 256;

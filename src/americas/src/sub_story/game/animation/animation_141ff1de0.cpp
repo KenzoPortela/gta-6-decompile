@@ -23,19 +23,19 @@ struct class_1463c04f0 *class_1463c04f0::deleting_dtor(uint32_t a2)
 
     v1 = (struct s_1450cb0e0_0 *)this->f0x2a8_64;
     if (v1 != NULL) {
-        sub_1450cb0e0(v1, (void *)this + 680);
+        sub_1450cb0e0(v1, ((char *)((void *)this)) + 680);
     }
     this->f0x2a8_64 = 0;
-    sub_144fefc30((void *)this + 612);
-    sub_144fefc30((void *)this + 608);
-    sub_144fefc30((void *)this + 604);
-    sub_144fefc30((void *)this + 600);
+    sub_144fefc30(((char *)((void *)this)) + 612);
+    sub_144fefc30(((char *)((void *)this)) + 608);
+    sub_144fefc30(((char *)((void *)this)) + 604);
+    sub_144fefc30(((char *)((void *)this)) + 600);
     ((struct class_14651fb48 *)((struct class_14651fb48 *)((uint64_t)this + 272)))->dtor();
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->dtor();
     if (a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_14ab56668;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3;
     v5 = v4 < 0xfffe0000 ? v4 + 0x20000 : (v3 & 0x1ffff) | 0x20000;

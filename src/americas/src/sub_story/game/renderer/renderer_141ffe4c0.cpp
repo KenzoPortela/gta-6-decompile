@@ -15,7 +15,7 @@ int8_t class_14671a6d0::vf2(struct s_140241ae0_1 *a2)
     uint32_t v4;
     uint64_t local_20;
 
-    sub_140240750(a2->f0x18_64, &local_20, this->f0x10_32, 1, 0);
+    sub_140240750(((struct class_1463cd830 *)(a2->f0x18_64)), &local_20, this->f0x10_32, 1, 0);
     v1 = (struct s_141ffe4c0_32 *)local_20;
     if (v1 == NULL) {
         return 0;

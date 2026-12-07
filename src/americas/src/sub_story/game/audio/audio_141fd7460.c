@@ -25,7 +25,7 @@ int8_t sub_141fd7460(void *a1, struct s_141fd7460_1 *a2)
 
     v1 = *(ptr_u *)a1;
     v2 = sub_144f1fce0(a2->f0x4c_16, 0);
-    v3 = sub_144f1b9b0((uint16_t)v2, 0);
+    v3 = ((uint64_t (*)(FD_ANYARGS))sub_144f1b9b0)((uint16_t)v2, 0);
     if (v3 == 0) {
         v4 = __clobbered_rcx;
     } else {

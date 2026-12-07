@@ -11,9 +11,9 @@ void *class_14667ad00::vf20(void *a2, uint64_t a3)
 
     v1 = (uint8_t)sub_145022fb0(this, a3);
     if (v1 == 255) {
-        v2 = (void *)this + 352;
+        v2 = ((char *)((void *)this)) + 352;
     } else {
-        v2 = (void *)(*(uint64_u *)((void *)this + ((uint64_t)v1 << 3) + 784) + 336);
+        v2 = (void *)(*(uint64_u *)(((char *)((void *)this)) + ((uint64_t)v1 << 3) + 784) + 336);
     }
     *(uint128_t *)a2 = *(uint128_t *)v2;
     return a2;

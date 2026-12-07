@@ -11,7 +11,7 @@ struct class_146648250 *class_146648c50::vf1()
     if (v1 != NULL) {
         v1->f0x8_64 = (uint64_t)this;
         v1->f0x10_32 = 0x3f800000;
-        v1->vt = (void *)&g_146648250;
+        v1->vt = ((struct class_146648250_vtbl *)((void *)&g_146648250));
     }
     return v1;
 }

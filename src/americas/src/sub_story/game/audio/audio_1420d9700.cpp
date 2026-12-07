@@ -11,10 +11,10 @@
 struct class_1465f9a30 *class_1465f9a30::ctor()
 {
     ((struct class_1465f9120 *)((struct class_1465f9120 *)this))->ctor_2();
-    this->vt = (void *)&g_1465f9a30;
+    this->vt = ((struct class_1465f9a30_vtbl *)((void *)&g_1465f9a30));
     this->f0x128_64 = 0;
     this->f0x100_64 = (uint64_t)&g_146650370;
-    *(v256_u *)((void *)this + 264) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 264) = v256(0, 0, 0, 0);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

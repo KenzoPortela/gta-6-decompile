@@ -57,7 +57,7 @@ uint64_t sub_141e3cfc0(struct s_141e3cfc0_0 *a1)
     }
     v7 = *(ptr_u *)(a1->f0x8_64 + 64);
     v8 = (struct s_141e3cfc0_36 *)sub_144dd9c70(VCALL(v7, 44)(v7), 0x1324c9da);
-    sub_145350910((void *)a1 + 2408, a1->f0xa94_32, *(uint32_u *)&g_14abbef40,   &v9);
+    ((int8_t (*)(FD_ANYARGS))sub_145350910)((void *)a1 + 2408, a1->f0xa94_32, *(uint32_u *)&g_14abbef40,   &v9);
     v10 = (struct s_141e3cfc0_37 *)a1->f0xa40_64;
     if (v10 == NULL) {
         sub_145c45bd0((void *)a1 + 1936);

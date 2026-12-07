@@ -6,7 +6,7 @@
 
 void *class_1465eb060::vf17(void *a2, struct s_1420c6ed0_2 *a3)
 {
-    sub_14153edf0(__noarg, a2, a3);
+    sub_14153edf0(__noarg, a2, ((struct s_14153edf0_2 *)(a3)));
     if (*(int32_u *)(a3->f0x10_64 + 32) < 4) {
         *(uint8_t *)a2 = *(uint8_t *)a2 | 4;
     }

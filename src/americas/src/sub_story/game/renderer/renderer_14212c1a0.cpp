@@ -14,7 +14,7 @@ uint64_t class_1466985d0::vf18(struct s_14212c1a0_1 *a2)
         v1 = (rax & 0xffffffffffffff00) | 1;
     } else {
         if ((uint8_t)sub_140fbcbe0(this) != 0) {
-            return sub_1414508c0(*(uint64_u *)(a2->f0x3b30_64 + 8));
+            return sub_1414508c0(((struct class_146696f80 *)(*(uint64_u *)(a2->f0x3b30_64 + 8))));
         }
         v1 = 0;
     }

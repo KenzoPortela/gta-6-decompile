@@ -15,8 +15,8 @@ struct class_14655f050 *class_14655f050::ctor()
     bool v16;
 
     ((struct class_14655f048 *)((struct class_14655f048 *)self))->ctor();
-    v1 = (void *)self + 4152;
-    self->vt = (void *)&g_14655f050;
+    v1 = ((char *)((void *)self)) + 4152;
+    self->vt = ((struct class_14655f050_vtbl *)((void *)&g_14655f050));
     self->f0x101c_64 = 0;
     memset(v1, 0, 2048);
     self->f0x1018_32 = 512;
@@ -27,7 +27,7 @@ struct class_14655f050 *class_14655f050::ctor()
     v4 = 1038;
     do {
         v5 = concat256_128(v3, v2);
-        *(v256_u *)((void *)self + (v4 << 2)) = v5;
+        *(v256_u *)(((char *)((void *)self)) + (v4 << 2)) = v5;
         v6 = v_add32x8(v5, v256(0x800000008, 0x800000008, 0x800000008, 0x800000008));
         v2 = trunc128_256(v6);
         v3 = extract128_256(v6, 128);

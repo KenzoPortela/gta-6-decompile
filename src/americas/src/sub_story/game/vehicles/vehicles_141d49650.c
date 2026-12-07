@@ -145,7 +145,7 @@ void sub_141d49650(uint64_t a1)
                 sub_1412e3400(v26);
                 sub_1412e3400((void *)v24 + 32);
                 sub_1412e3400(v24);
-                sub_144d9c130(v24, 128);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v24, 128);
             }
         } else {
             *(ptr_u *)v25 = v24;

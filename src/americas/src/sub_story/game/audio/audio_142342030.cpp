@@ -12,18 +12,18 @@ struct class_1461a9ca0 *class_1461bb918::vf0(uint32_t a2)
 {
     struct class_1461a9ca0 *v1;
 
-    v1 = (void *)this - 16;
-    v1->vt = (void *)&g_1461bb870;
-    *(ptr_u *)((void *)this - 8) = (void *)&g_1461bb908;
-    this->vt = (void *)&g_1461bb918;
+    v1 = ((struct class_1461a9ca0 *)(((char *)((void *)this)) - 16));
+    v1->vt = ((struct class_1461a9ca0_vtbl *)((void *)&g_1461bb870));
+    *(ptr_u *)(((char *)((void *)this)) - 8) = (void *)&g_1461bb908;
+    this->vt = ((struct class_1461bb918_vtbl *)((void *)&g_1461bb918));
     this->f0x8_64 = (uint64_t)&g_1461bb928;
     this->f0x10_64 = (uint64_t)&g_1461bb938;
     this->f0x18_64 = (uint64_t)&g_1461bb948;
     this->f0x40_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(this->f0x50_64);
+    sub_144fb0750(((void *)(this->f0x50_64)));
     sub_14232d3e0(v1);
     if (a2 != 0) {
-        sub_144d9c130(v1, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 104);
     }
     return v1;
 }

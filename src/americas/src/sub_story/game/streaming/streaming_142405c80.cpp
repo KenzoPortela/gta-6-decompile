@@ -9,7 +9,7 @@ void *sub_142405c80(void *a1, uint32_t a2)
 {
     ((struct class_1465fb480 *)((struct class_1465fb480 *)((uint64_t)a1 + 32)))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(a1, 80);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 80);
     }
     return a1;
 }

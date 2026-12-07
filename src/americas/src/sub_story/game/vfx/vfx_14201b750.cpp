@@ -14,10 +14,10 @@ uint64_t class_1463fcbc0::vf30(uint64_t a2, uint64_t a3, uint64_t a4)
 
     v1 = (struct s_140482540_0 *)this->f0x118_64;
     if (v1 != NULL) {
-        sub_1454d6430((void *)this + 280, 0);
+        sub_1454d6430(((char *)((void *)this)) + 280, 0);
         sub_140482540(v1);
         a4 = __clobbered_r9;
     }
-    sub_140c3b120((void *)this + 400, __noarg, __noarg, a4);
-    return sub_1408ff6b0(this);
+    sub_140c3b120(((struct class_1465b4690 *)(((char *)((void *)this)) + 400)), __noarg, __noarg, a4);
+    return sub_1408ff6b0(((struct class_14632f570 *)(this)));
 }

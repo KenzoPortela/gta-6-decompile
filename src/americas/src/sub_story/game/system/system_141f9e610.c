@@ -24,7 +24,7 @@ void sub_141f9e610(struct s_141f9e610_0 *a1, uint32_t a2)
         if (v2 != NULL) {
             v3 = v2->f0x40_f32;
             if (v3 > 0.0f) {
-                sub_143c96920(v1, 3, v3, 0); return;
+                ((void (*)(FD_ANYARGS))sub_143c96920)(v1, 3, v3, 0); return;
             }
         }
     }

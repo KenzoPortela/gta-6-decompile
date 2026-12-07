@@ -27,7 +27,7 @@ int32_t class_14660a5b0::vf4(struct s_14004dc20_0 *a2)
         v4 = ((uint64_t)v2 << 2) - 4;
         v5 = 0;
         for (;;) {
-            v6 = sub_140225380(v1, *(uint32_u *)(v3 + v5));
+            v6 = sub_140225380(v1, *(uint32_u *)(((char *)(v3)) + v5));
             if ((uint8_t)v6 != 0) {
                 return v6;
             }

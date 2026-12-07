@@ -63,7 +63,7 @@ int32_t sub_142026590(struct class_146411980 *a1, float a2, struct s_142026590_2
     v9 = v8->f0x10_32;
     v10 = ((uint64_t)a1 & 0xffffffffffffff00) | 1;
     local_28 = *(uint128_t *)v8;
-    sub_144edcc50(&local_28, v9, 1,   &v11);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_28, v9, 1,   &v11);
     *(uint32_u *)a4 = v11;
     return v10;
 }

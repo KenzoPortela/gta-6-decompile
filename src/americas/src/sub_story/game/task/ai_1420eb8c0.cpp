@@ -25,7 +25,7 @@ uint64_t class_146604df0::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    v3 = (struct s_144e40a00_0 *)sub_1450bb780(v1->f0x9c_32, 28);
+    v3 = (struct s_144e40a00_0 *)((uint64_t (*)(FD_ANYARGS))sub_1450bb780)(v1->f0x9c_32, 28);
     if (v3 == NULL) {
         v4 = 0;
     } else {

@@ -42,11 +42,11 @@ void class_14638d570::vf11()
         v6 = (struct s_141fe3e30_35 *)sub_144ebbf10(v5->f0x9c_32);
         if (v6 == NULL || (uint8_t)(*(uint8_t *)((v6->f0x8_64 & 0xfffffffffffffff0) + 250) - 5) > 1) goto continue_b6;
         if ((uint8_t)sub_14208ebc0(v6, v3) == 0) goto continue_b6;
-        sub_1402b3f60(this, 0);
+        sub_1402b3f60(((struct s_1402b2330_0 *)(this)), 0);
         v7 = v2->f0x3c_8;
         local_38 = *(uint128_t *)v2;
-        sub_1408001c0(&local_40, this, v7, &local_38);
-        v8 = *(ptr_u *)&g_149e44ec8;
+        sub_1408001c0(((struct s_140005030_32 *)(&local_40)), this, v7, &local_38);
+        v8 = ((struct s_140066da0_32 *)(*(ptr_u *)&g_149e44ec8));
         v9 = local_40;
         v10 = v8->f0x20_64;
         v11 = v8->f0x28_64;

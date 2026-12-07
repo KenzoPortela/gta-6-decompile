@@ -16,7 +16,7 @@ void sub_141d66210(uint32_t a1, void *a2)
     } else {
         v2 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(a2 + (uint64_t)(v2 >> 4) * 656 + (v2 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(a2)) + (uint64_t)(v2 >> 4) * 656 + (v2 & 0xf)))) break;
             v3 = v2 + 1;
             if (v1 == v3) {
                 v2 = v1;
@@ -33,7 +33,7 @@ void sub_141d66210(uint32_t a1, void *a2)
     v6 = v4 + 16;
     v7 = v5 + 16;
     do {
-        v8 = *(ptr_u *)(a2 + v7 + 16);
+        v8 = ((struct class_1462fd480 *)(*(ptr_u *)(((char *)(a2)) + v7 + 16)));
         if (v8 != NULL) {
             if (((uint8_t (*)(FD_ANYARGS))v8->vt->vf58)(v8)   != 0) {
                 if (((uint32_t (*)(FD_ANYARGS))v8->vt->vf59)(v8)   == 9) {
@@ -54,7 +54,7 @@ void sub_141d66210(uint32_t a1, void *a2)
                     v9 = v1;
                     break;
                 }
-            } else if (!sub_overflow_s8(0, *(uint8_t *)(a2 + (uint64_t)(v9 >> 4) * 656 + (v9 & 0xf)))) break;
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(a2)) + (uint64_t)(v9 >> 4) * 656 + (v9 & 0xf)))) break;
             v9 = v9 + 1;
         }
     continue_b11:

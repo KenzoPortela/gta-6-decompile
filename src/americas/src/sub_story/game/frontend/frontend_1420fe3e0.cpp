@@ -24,7 +24,7 @@ uint64_t class_146632900::vf2(uint64_t a2, struct class_14663fbb0 *a3, uint16_t 
     if (v3) {
         v5 = v1;
     } else {
-        v5 = sub_1401834d0(this, a2, a3, a4, 1);
+        v5 = sub_1401834d0(((struct class_1466327a0 *)(this)), ((void *)(a2)), a3, a4, 1);
     }
     return v5;
 }

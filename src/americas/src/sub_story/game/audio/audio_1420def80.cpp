@@ -21,7 +21,7 @@ int32_t class_14661d1d0::vf4(struct s_14004dc20_0 *a2)
         if (v3 == NULL || *(uint64_u *)&g_14ab760c8 != (uint64_t)v3) {
             v2 = 0;
         } else {
-            v2 = sub_145234970(v3, 0, 0) == (uint64_t)v1;
+            v2 = ((uint64_t)(sub_145234970(v3, 0, 0))) == (uint64_t)v1;
         }
     }
     return v2;

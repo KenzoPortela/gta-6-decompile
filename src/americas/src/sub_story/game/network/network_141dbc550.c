@@ -32,7 +32,7 @@ int32_t sub_141dbc550(uint32_t a1)
             sub_144d9dab0(&g_149ab35f0);
             return v3;
         }
-        sub_144d9c130(v2, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 56);
     }
     v3 = 0;
     sub_144d9dab0(&g_149ab35f0);

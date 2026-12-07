@@ -19,20 +19,20 @@ int8_t class_14619ab60::vf17()
     if (v1 == 0) {
         return this->f0xc_32 != 0;
     }
-    v2 = *(ptr_u *)&g_14999aa00;
+    v2 = ((struct s_14032f010_1 *)(*(ptr_u *)&g_14999aa00));
     v3 = this->f0x8_32;
     v4 = v1;
     v5 = v2;
     do {
         v6 = v4 >> 1;
-        v7 = (void *)v5 + v6 * 40;
+        v7 = ((char *)((void *)v5)) + v6 * 40;
         v8 = *(uint32_u *)v7;
         v4 = v8 >= v3 ? v6 : ~v6 + v4;
         v5 = (struct s_141f68cb0_32 *)(v8 < v3 ? (uint64_t)v7 + 40 : (uint64_t)v5);
     } while ((int64_t)v4 > 0);
     if ((uint64_t)v5 != (uint64_t)v2 + (uint64_t)v1 * 40 && v5->f0x0_32 == v3) {
         v5->f0x20_8 = 1;
-        sub_1406d25e0(&g_14999ab60, local_30, (void *)this + 8);
+        sub_1406d25e0(((struct s_14016dd30_0 *)(&g_14999ab60)), ((struct s_1400155c0_1 *)(local_30)), ((char *)((void *)this)) + 8);
         if (*(uint8_t *)&local_30[16] == 1) {
             v9 = *(uint32_u *)&local_30[12];
             *(uint32_u *)((uint64_t)(v9 >> 4) * 80 + *(uint64_u *)local_30 + ((uint64_t)(v9 & 0xf) << 2) + 16) = this->f0x8_32;

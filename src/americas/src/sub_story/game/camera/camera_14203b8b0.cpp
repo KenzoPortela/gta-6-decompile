@@ -12,7 +12,7 @@ void sub_14203b8b0(struct s_14203b8b0_0 *a1)
     struct s_14203b8b0_32 *v1;
 
     ((struct class_14647f600 *)((struct class_14647f600 *)a1))->vf8();
-    sub_145301fc0(a1, a1->f0xc8_64 + 88);
+    sub_145301fc0(a1, ((struct s_1400095e0_32 *)(a1->f0xc8_64 + 88)));
     v1 = (struct s_14203b8b0_32 *)a1->f0xc8_64;
-    sub_140559e70(a1, v1->f0x8c_32, v1->f0x90_64); return;
+    sub_140559e70(a1, v1->f0x8c_32, ((void *)(v1->f0x90_64))); return;
 }

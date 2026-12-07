@@ -11,12 +11,12 @@ struct class_1463cda80 *class_1463cda80::ctor()
     void *v3;
     uint16_t v4;
 
-    self->vt = (void *)&g_1463cda80;
-    *(v256_u *)((void *)self + 8) = v256(0, 0, 0, 0);
-    *(uint64_u *)((void *)self + 40) = 1;
-    *(uint64_u *)((void *)self + 48) = 50;
-    *(uint128_u *)((void *)self + 456) = 0;
-    *(uint128_u *)((void *)self + 468) = 0;
+    self->vt = ((struct class_1463cda80_vtbl *)((void *)&g_1463cda80));
+    *(v256_u *)(((char *)((void *)self)) + 8) = v256(0, 0, 0, 0);
+    *(uint64_u *)(((char *)((void *)self)) + 40) = 1;
+    *(uint64_u *)(((char *)((void *)self)) + 48) = 50;
+    *(uint128_u *)(((char *)((void *)self)) + 456) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 468) = 0;
     self->f0x1e8_16 = 0;
     self->f0x1ea_16 = 0;
     self->f0x1ec_16 = 0;
@@ -27,7 +27,7 @@ struct class_1463cda80 *class_1463cda80::ctor()
         if (v1 != 0) {
             v3 = (void *)(v1 + v2);
             *(uint128_u *)v3 = 0;
-            *(uint64_u *)(v3 + 16) = 0;
+            *(uint64_u *)(((char *)(v3)) + 16) = 0;
         }
         v2 = v2 + 168;
     } while (v2 != 0xa8090);
@@ -46,7 +46,7 @@ struct class_1463cda80 *class_1463cda80::ctor()
     }
     self->f0x1d8_64 = v1;
     self->f0x1e0_32 = 0x10001000;
-    memset((void *)self + 496, 0, 264);
+    memset(((char *)((void *)self)) + 496, 0, 264);
     self->f0x210_64 = (uint64_t)&self->f0x1d8_64;
     self->f0x230_64 = (uint64_t)&self->f0x1d8_64;
     self->f0x238_64 = (uint64_t)&self->f0x1d8_64;

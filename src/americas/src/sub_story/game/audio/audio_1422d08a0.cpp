@@ -18,7 +18,7 @@ int8_t class_14619c8c0__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1422d0950(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1422d0950)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
@@ -63,13 +63,13 @@ void sub_1422d0950(void *a1)
 
 struct class_14659e650 *sub_1422d0960(void)
 {
-    return *(ptr_u *)&g_14684fdb0;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_14684fdb0));
 }
 
 void sub_1422d0970(uint64_t a1, struct class_1461a6790 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = (void *)&g_1461a6790;
+        a2->vt = ((struct class_1461a6790_vtbl *)((void *)&g_1461a6790));
     }
     return;
 }
@@ -81,7 +81,7 @@ int8_t class_1461a6790__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1422d09e0(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1422d09e0)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
@@ -106,7 +106,7 @@ void sub_1422d09e0(void *a1)
 
 struct class_14659e650 *sub_1422d09f0(void)
 {
-    return *(ptr_u *)&g_14684fd90;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_14684fd90));
 }
 
 void sub_1422d0a00(uint64_t a1, struct class_14619c870 *a2)
@@ -124,7 +124,7 @@ int8_t class_14619c870__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1422d0a70(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1422d0a70)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;

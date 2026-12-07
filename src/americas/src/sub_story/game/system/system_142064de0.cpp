@@ -15,5 +15,5 @@ void class_14651c9a0::sub_142064de0()
     v1 = (int32_t)this->f0x968_32;
     v2 = (uint64_t)this + (v1 << 4) + 2464;
     v3 = atomic_add32(v2, 1);
-    sub_1402b5780(this, *(uint32_u *)((void *)this + (v1 << 2) + 2416), 0); return;
+    sub_1402b5780(((struct class_146186550 *)(this)), *(uint32_u *)(((char *)((void *)this)) + (v1 << 2) + 2416), 0); return;
 }

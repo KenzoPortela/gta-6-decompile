@@ -20,7 +20,7 @@ int32_t class_14631faf0::vf9()
     if (this->f0x20_64 == 0) {
         return 0;
     }
-    sub_140347fd0(&local_10, &g_147bc8d00);
+    sub_140347fd0(&local_10, ((struct s_1400716e0_0 *)(&g_147bc8d00)));
     v1 = (struct s_141fc06d0_32 *)this->f0x20_64;
     v2 = (struct s_141fc06d0_33 *)v1->f0x1c8_64;
     if (v2 != NULL) {
@@ -33,9 +33,9 @@ int32_t class_14631faf0::vf9()
                 v3 = ((uint64_t)this & 0xffffffffffffff00) | v4->f0x12a_8;
             }
         }
-        sub_1402c59f0(local_10);
+        sub_1402c59f0(((struct s_140007c20_0 *)(local_10)));
         return v3;
     }
-    sub_1402c59f0(local_10);
+    sub_1402c59f0(((struct s_140007c20_0 *)(local_10)));
     return 0;
 }

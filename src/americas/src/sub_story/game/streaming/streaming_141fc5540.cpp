@@ -12,8 +12,8 @@ struct class_146329cf0 *sub_141fc5540(void *a1)
     v1 = (struct class_146329cf0 *)sub_140871a00();
     if (v1 != NULL) {
         ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
-        v1->vt = (void *)&g_146329cf0;
-        *(uint128_u *)((void *)v1 + 160) = *(uint128_u *)(a1 + 160);
+        v1->vt = ((struct class_146329cf0_vtbl *)((void *)&g_146329cf0));
+        *(uint128_u *)(((char *)((void *)v1)) + 160) = *(uint128_u *)(((char *)(a1)) + 160);
         v1->f0x10_32 = 287;
     }
     return v1;

@@ -72,7 +72,7 @@ void sub_142259160(struct s_142259160_0 *a1, uint32_t a2)
         switch ((uint64_t)v1) {
         case 0:
             if (a1->f0x10_32 == 0) {
-                sub_144ec8b40(0);
+                ((void (*)(FD_ANYARGS))sub_144ec8b40)(0);
                 sub_1423b1790(sub_1422d33c0());
             }
             sub_144ec8b40();
@@ -82,14 +82,14 @@ void sub_142259160(struct s_142259160_0 *a1, uint32_t a2)
             v2 = 0x1e98871d;
             goto L_b14;
         case 1:
-            sub_144ec8b40(0);
+            ((void (*)(FD_ANYARGS))sub_144ec8b40)(0);
             sub_1422de070(sub_14178a960(), 1);
             sub_144ec8b40();
             sub_1422dddf0(sub_14178a960());
             v2 = 0xa2299e97;
             goto L_b14;
         case 2:
-            sub_144ec8b40(0);
+            ((void (*)(FD_ANYARGS))sub_144ec8b40)(0);
             sub_1422ddea0(sub_14178a960());
             sub_1403888b0(a1->f0x0_32);
             a1->f0x8_32 = 0;
@@ -126,7 +126,7 @@ void sub_142259160(struct s_142259160_0 *a1, uint32_t a2)
             sub_1422de070(sub_14178a960(), 0);
             sub_144ec8b40();
             sub_1422dddf0(sub_14178a960());
-            sub_144fc2180(0, "Expand_Enter",   &v12);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Expand_Enter",   &v12);
             sub_1443dd870((uint32_t)v12, "HUD_Map_Expand_Reveal_Sounds", 0);
             a1->f0x10_32 = a2;
             a1->f0x19_8 = 1;
@@ -153,7 +153,7 @@ void sub_142259160(struct s_142259160_0 *a1, uint32_t a2)
             sub_1422b4110(sub_14178a960());
             sub_144ec8b40();
             sub_1422ddea0(sub_14178a960());
-            sub_144fc2180(0, "Expand_Exit",   &v21);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Expand_Exit",   &v21);
             sub_1443dd870((uint32_t)v21, "HUD_Map_Expand_Reveal_Sounds", 0);
             sub_140addfd0(*(uint64_u *)&g_14a9b3e18, 9, 0x9235d667);
             sub_1441cb830(&g_14ab77b90, &local_14, 2);
@@ -197,6 +197,6 @@ void sub_142259540(uint32_t a1)
     if (a1 == 0) {
         return;
     }
-    sub_144fc2180(0, "Reveal",   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Reveal",   &v1);
     sub_1443dd870((uint32_t)v1, "HUD_Map_Expand_Reveal_Sounds", 0); return;
 }

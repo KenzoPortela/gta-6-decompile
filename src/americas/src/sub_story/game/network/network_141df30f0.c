@@ -199,7 +199,7 @@ int32_t sub_141df30f0(struct class_1466e07f0 *a1, void *a2, uint32_t a3, uint32_
         if (v28 == NULL) {
             v29 = v24;
         } else {
-            sub_1451ce040(v28->f0x8_64,   &v30);
+            ((void (*)(FD_ANYARGS))sub_1451ce040)(v28->f0x8_64,   &v30);
             if ((~a1->f0x158_32 & 0xc0000) == 0) {
                 v31 = sub_1411adf00(v3->f0x9c_32);
                 if ((a1->f0x15a_8 & 0x10) != 0) {

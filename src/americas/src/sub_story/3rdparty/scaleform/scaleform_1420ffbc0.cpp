@@ -25,7 +25,7 @@ struct class_146638538 *class_146638538::ctor_2(struct class_146638538 *a2)
     struct s_14503e5c0_0 *v14;
 
     self->f0x8_32 = 1;
-    self->vt = (void *)&g_146638538;
+    self->vt = ((struct class_146638538_vtbl *)((void *)&g_146638538));
     *(v256_u *)&self->f0x10_64 = v256(0, 0, 0, 0);
     *(v256_u *)&self->f0x30_64 = v256(0, 0, 0, 0);
     v1 = (struct s_14503e5b0_0 *)a2->f0x10_64;

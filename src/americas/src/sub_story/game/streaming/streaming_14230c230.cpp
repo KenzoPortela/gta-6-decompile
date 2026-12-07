@@ -32,7 +32,7 @@ void *class_1461af3b0__vf1(uint64_t a1, void *a2)
 void class_1461af3b0::vf8(struct class_1461af3b0 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = (void *)&g_1461af3b0;
+        a2->vt = ((struct class_1461af3b0_vtbl *)((void *)&g_1461af3b0));
         a2->f0x8_32 = this->f0x8_32;
         a2->f0xc_32 = this->f0xc_32;
         a2->f0x10_32 = this->f0x10_32;

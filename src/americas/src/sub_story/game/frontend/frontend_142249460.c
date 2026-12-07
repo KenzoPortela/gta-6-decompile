@@ -21,7 +21,7 @@ struct s_1459f4190_0 *sub_142249490(void)
 {
     struct s_1459f4190_0 *v1;
 
-    v1 = (struct s_1459f4190_0 *)sub_144d9c160(124, 4);
+    v1 = (struct s_1459f4190_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(124, 4);
     if (v1 != NULL) {
         sub_1459f4190(v1);
     }
@@ -50,7 +50,7 @@ struct s_1459f41f0_0 *sub_142249500(void)
 {
     struct s_1459f41f0_0 *v1;
 
-    v1 = (struct s_1459f41f0_0 *)sub_144d9c160(84, 4);
+    v1 = (struct s_1459f41f0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(84, 4);
     if (v1 != NULL) {
         sub_1459f41c0(v1);
     }

@@ -18,8 +18,8 @@ uint64_t class_1465cbf60::vf4(struct s_140a7ba40_1 *a2)
     uint32_t v7, v8, v9, v12, v16, v18, v19, v20, v21;
     float v13, v17;
 
-    v1 = (struct s_1420c1540_32 *)sub_140a7bac0(a2->f0x90_64);
-    v2 = (struct s_1420c1540_33 *)sub_1404f17e0(a2);
+    v1 = (struct s_1420c1540_32 *)sub_140a7bac0(((struct s_140a7bac0_0 *)(a2->f0x90_64)));
+    v2 = (struct s_1420c1540_33 *)sub_1404f17e0(((struct s_14002dec0_36 *)(a2)));
     if (v1 == NULL) {
         if (v2 == NULL) {
             v3 = 0;

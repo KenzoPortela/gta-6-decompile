@@ -33,5 +33,5 @@ uint64_t sub_141dc5240(struct s_1405f0ff0_0 *a1, void *a2, void *a3, void *a4, u
     v4->f0x30_32 = 0;
     v4->f0x8_64 = 0x100000001;
     v4->vt = (void *)&g_1463cb880;
-    return sub_1405f0ff0(a1, (void *)v4 + 16, v4);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1405f0ff0)(a1, (void *)v4 + 16, v4);
 }

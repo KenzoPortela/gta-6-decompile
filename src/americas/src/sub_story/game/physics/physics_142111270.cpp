@@ -49,8 +49,8 @@ void sub_1421112e0(struct s_144e28fc0_0 *a1, uint32_t a2, void *a3)
 
 uint64_t class_146676370__vf3(uint64_t a1, void *a2)
 {
-    sub_144ea3380(*(uint64_u *)a2, 0x10013);
-    return sub_144ea3380(*(uint64_u *)a2, 0x10014);
+    sub_144ea3380(((struct s_1400535c0_34 *)(*(uint64_u *)a2)), 0x10013);
+    return sub_144ea3380(((struct s_1400535c0_34 *)(*(uint64_u *)a2)), 0x10014);
 }
 
 struct class_146676330 *class_146676330::deleting_dtor(uint32_t a2)
@@ -73,7 +73,7 @@ struct class_146676330 *class_146676330::deleting_dtor(uint32_t a2)
 
 uint64_t sub_142111390(uint64_t a1, void *a2)
 {
-    return sub_144ea3380(*(uint64_u *)a2, 0x10009);
+    return sub_144ea3380(((struct s_1400535c0_34 *)(*(uint64_u *)a2)), 0x10009);
 }
 
 struct s_1421113a0_16 *sub_1421113a0(struct s_1421113a0_0 *a1)

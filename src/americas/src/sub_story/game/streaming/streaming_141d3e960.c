@@ -38,7 +38,7 @@ int8_t sub_141d3e960(void)
             if ((uint32_t)v6 == 1) {
                 return 1;
             }
-            sub_1402675a0(&g_146c69b08, 4, __noarg, 1902, 0x39607ed8, 2, (uint32_t)v6);
+            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c69b08, 4, __noarg, 1902, 0x39607ed8, 2, (uint32_t)v6);
             v1 = (struct s_1457d1ec0_0 *)&g_146c69b08;
             v2 = 1;
             v3 = 1902;

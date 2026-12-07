@@ -13,10 +13,10 @@ struct class_1461ab7f8 *class_1461ab7f8::ctor(void *a2, void *a3, uint32_t a4, u
     uint32_t local_24;
 
     v1 = (void *)a5;
-    self->vt = (void *)&g_1461981b8;
+    self->vt = ((struct class_1461ab7f8_vtbl *)((void *)&g_1461981b8));
     local_24 = *(uint32_u *)a2;
     ((struct class_1461aad00 *)((struct class_1461aad00 *)&self->f0x8_64))->ctor(&local_24);
-    self->vt = (void *)&g_1461ab7f8;
+    self->vt = ((struct class_1461ab7f8_vtbl *)((void *)&g_1461ab7f8));
     self->f0x8_64 = (uint64_t)&g_1461ab800;
     self->f0x20_64 = (uint64_t)&g_1461ab880;
     self->f0x4b8_64 = (uint64_t)&g_1461ab950;
@@ -24,6 +24,6 @@ struct class_1461ab7f8 *class_1461ab7f8::ctor(void *a2, void *a3, uint32_t a4, u
     self->f0x4c8_64 = 0;
     self->f0x4d0_32 = a4;
     self->f0x4d4_32 = *(uint32_u *)v1;
-    sub_1457510f0((void *)self + 1224, (void *)self + 1228, *(uint64_u *)a3, 0);
+    sub_1457510f0(((char *)((void *)self)) + 1224, ((char *)((void *)self)) + 1228, *(uint64_u *)a3, 0);
     return self;
 }

@@ -16,7 +16,7 @@ int8_t sub_141fefa20(struct s_141fefa20_0 *a1)
         return 0;
     }
     if ((uint8_t)sub_1406618e0(*(uint32_u *)(*(uint64_u *)&g_14a02e2c8 + 328), 2) == 0) {
-        v1 = (struct s_141fefa20_33 *)sub_1450da490(a1->f0x9c_32, 2);
+        v1 = (struct s_141fefa20_33 *)((void * (*)(FD_ANYARGS))sub_1450da490)(a1->f0x9c_32, 2);
         if (v1 == NULL || (int8_t)v1->f0x10_8 >= 0) {
             return 1;
         }

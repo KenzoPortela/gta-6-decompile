@@ -25,7 +25,7 @@ int32_t class_146517ad0::vf35()
             v4 = (int64_t)v3 + 1;
             v5 = 0;
             do {
-                v6 = *(uint64_u *)((void *)this + (v4 << 3) + 16);
+                v6 = *(uint64_u *)(((char *)((void *)this)) + (v4 << 3) + 16);
                 if (v6 != 0) {
                     *(uint64_u *)(local_138 + ((int64_t)v5 << 3) + 32) = v6;
                     v5 = v5 + 1;
@@ -34,14 +34,14 @@ int32_t class_146517ad0::vf35()
             } while (v4 > 1);
             if (v5 != 0) {
                 for (;;) {
-                    v7 = *(ptr_u *)(local_138 + ((int64_t)v5 << 3) + 24);
+                    v7 = ((struct s_140f2a460_35 *)(*(ptr_u *)(local_138 + ((int64_t)v5 << 3) + 24)));
                     if ((v7->f0xd0_32 & 0x7ff) == 114) break;
                     v8 = v7->f0x68_32;
                     v5 = v5 - 1;
                     if (v8 < 1) goto continue_b14;
                     v9 = (int64_t)v8 + 1;
                     do {
-                        v10 = *(uint64_u *)((void *)v7 + (v9 << 3) + 16);
+                        v10 = *(uint64_u *)(((char *)((void *)v7)) + (v9 << 3) + 16);
                         if (v10 != 0) {
                             *(uint64_u *)(local_138 + ((int64_t)v5 << 3) + 32) = v10;
                             v5 = v5 + 1;

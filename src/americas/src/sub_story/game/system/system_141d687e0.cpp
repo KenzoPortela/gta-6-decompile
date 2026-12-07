@@ -16,8 +16,8 @@ void sub_141d687e0(struct class_14639a458 *a1)
     struct class_1465f52e0 *v1;
     struct s_141d687e0_32 *v2;
 
-    a1->f0x188_64 = sub_144fac3c0(sub_144fc99c0(0, 0), 0x6400, 16);
-    v1 = (struct class_1465f52e0 *)sub_145a51130((void *)a1 + 392);
+    a1->f0x188_64 = ((uint64_t)(sub_144fac3c0(((struct class_1461ecb50 *)(sub_144fc99c0(0, 0))), 0x6400, 16)));
+    v1 = (struct class_1465f52e0 *)sub_145a51130(((char *)((void *)a1)) + 392);
     a1->f0x190_64 = (uint64_t)v1;
     ((struct class_146187c20 *)(v1))->sub_145abce40();
     a1->f0x14c_32 = 400;
@@ -49,5 +49,5 @@ void sub_141d687e0(struct class_14639a458 *a1)
     v2->f0x160_64 = (uint64_t)&v2->f0x170_64;
     v2->f0x170_64 = (uint64_t)&v2->f0x180_64;
     v2->f0x180_64 = 0;
-    sub_141da7b20((void *)a1 + 352, 25, 0); return;
+    sub_141da7b20(((struct s_1407d81a0_0 *)(((char *)((void *)a1)) + 352)), 25, 0); return;
 }

@@ -10,7 +10,7 @@
 struct class_14655be00 *class_14655be00::ctor()
 {
     ((struct class_14655c9a0 *)((struct class_14655c9a0 *)this))->ctor();
-    this->vt = (void *)&g_14655be00;
+    this->vt = ((struct class_14655be00_vtbl *)((void *)&g_14655be00));
     this->f0x170_64 = 0;
     this->f0x178_32 = 0;
     this->f0x180_64 = 0;
@@ -47,11 +47,11 @@ struct class_14655be00 *class_14655be00::ctor()
     this->f0x278_32 = 0;
     this->f0x280_64 = 0;
     this->f0x288_32 = 0;
-    sub_140af7c60((void *)this + 656);
-    sub_145dc2960((void *)this + 968);
+    sub_140af7c60(((struct s_140af7c60_0 *)(((char *)((void *)this)) + 656)));
+    sub_145dc2960(((char *)((void *)this)) + 968);
     this->f0x450_64 = 0;
     this->f0x458_32 = 0;
-    *(v256_u *)((void *)this + 1040) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 1068) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 1040) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 1068) = v256(0, 0, 0, 0);
     return this;
 }

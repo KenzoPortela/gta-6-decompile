@@ -13,7 +13,7 @@ struct class_146536f90 *class_146536f90::vf0(uint32_t a2)
     this->f0xbc_64 = 16;
     this->f0x24_64 = 16;
     if (a2 != 0) {
-        sub_144d9c130(this, 80);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 80);
     }
     return this;
 }

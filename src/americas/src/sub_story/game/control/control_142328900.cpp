@@ -58,7 +58,7 @@ void class_1461bef50::sub_142328970(struct s_14050c330_0 *a2, uint64_t x1)
         *(ptr_u *)local_28 = (void *)&g_146316f10;
         *(uint8_t *)&local_28[8] = 1;
     }
-    sub_140591110(v1, local_28);
+    sub_140591110(v1, ((uint64_t)(local_28)));
     return;
 }
 

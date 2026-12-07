@@ -22,10 +22,10 @@ int32_t class_14662f0b0::vf24()
     v4 = (uint64_t)v1 << 6;
     v5 = 0;
     for (;;) {
-        v6 = v3 + v5;
-        local_38 = *(uint128_t *)(v6 + 32);
+        v6 = ((char *)(v3)) + v5;
+        local_38 = *(uint128_t *)(((char *)(v6)) + 32);
         if ((uint8_t)sub_140c3d2d0(&local_38) != 0) break;
-        if (*(uint32_u *)&g_14abbef40 - *(uint32_u *)(v6 + 48) < 150) break;
+        if (*(uint32_u *)&g_14abbef40 - *(uint32_u *)(((char *)(v6)) + 48) < 150) break;
         v5 = v5 + 64;
         if (v4 == v5) {
             return v2;

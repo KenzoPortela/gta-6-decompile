@@ -9,7 +9,7 @@ struct s_140e14d70_35 *class_14662d7f0::vf29()
 {
     struct s_1420f9840_16 *v1;
 
-    this->f0xb0_64 = sub_140007d70(this->f0x40_64);
+    this->f0xb0_64 = sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64)));
     v1 = (struct s_1420f9840_16 *)this->f0x48_64;
     this->f0x80_64 = v1->f0x10_64;
     v1->f0x1f_8 = v1->f0x1f_8 | 2;

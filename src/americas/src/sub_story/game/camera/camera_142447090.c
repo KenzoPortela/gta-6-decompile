@@ -45,7 +45,7 @@ void sub_142447090(struct s_142447090_0 *a1, struct s_142447090_1 *a2)
             if (v12 == NULL) goto continue_b14;
             v13 = v9 * v8->f0x8_32;
             local_29 = 0;
-            sub_1417131b0(v12 + v13, 7, &local_29,   &v5);
+            ((void (*)(FD_ANYARGS))sub_1417131b0)(v12 + v13, 7, &local_29,   &v5);
             if (local_29 == 1) {
                 *(uint32_u *)v6 = 0x1ffff;
             }

@@ -22,7 +22,7 @@ struct class_1462215f0 *class_1462215f0::vf140()
     v3 = this->f0xc0_32;
     v4 = (uint64_t)v2 & 0x1ffff;
     if (v4 != 0x1ffff) {
-        v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
+        v5 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
         if (v5 != NULL) {
             v6 = v5->f0x30_32;
             v7 = *(uint32_u *)(v5->f0x28_64 + (v4 << 2));

@@ -55,7 +55,7 @@ void sub_141f8ef60(struct s_141f8ef60_0 *a1, uint32_t a2)
                 v5->f0x11c_32 = v10;
                 v6->f0x11c_32 = 0;
                 if (v9 != NULL) {
-                    sub_144d9c130(v9, 0);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 0);
                 }
             } else {
                 v5->f0x118_32 = v8;

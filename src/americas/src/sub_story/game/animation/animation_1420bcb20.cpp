@@ -24,7 +24,7 @@ uint64_t class_1465d9950::vf2()
     v4 = (uint64_t)v2 << 3;
     v5 = 0;
     do {
-        v1 = *(ptr_u *)(v3 + v5);
+        v1 = ((struct s_140003340_34 *)(*(ptr_u *)(((char *)(v3)) + v5)));
         if (v1->f0x10_32 == 0xe4df46d5) {
             return (uint64_t)v1;
         }

@@ -30,7 +30,7 @@ int8_t sub_141fd0cc0(struct s_141fd0cc0_0 *a1)
     if ((uint8_t)sub_14014c9a0(v2->f0xe94_32, v2->f0xe98_64, 0x5a3f8886) == 0) {
         return 0;
     }
-    if ((uint8_t)sub_1450aa5d0(v1, 1, 134)   == 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1450aa5d0)(v1, 1, 134)   == 0) {
         v3 = (struct s_142b4c7b0_0 *)sub_140d2e5c0(a1->f0x30_8, a1->f0x9c_32);
         if (v3 != NULL) {
             v4 = sub_142b4c7b0(v3, 0);

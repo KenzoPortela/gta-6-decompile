@@ -190,6 +190,6 @@ uint64_t sub_1423989e0(float a1, float a2)
     v1->vt->vf8(v1, local_750);
     *(ptr_u *)local_750 = (void *)&g_14655b9a0;
     *(ptr_u *)&local_750[1104] = (void *)&g_14655b9b0;
-    sub_1403c9020(local_e8,   &v19);
+    ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)(local_e8,   &v19);
     return v19;
 }

@@ -22,7 +22,7 @@ uint64_t class_146632a80::vf1(struct s_1420fe4b0_1 *a2)
     if (v1 == NULL) {
         v2 = a2->f0x10_32;
         if (v2 > 126) {
-            v3 = *(ptr_u *)&g_14abcc310;
+            v3 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
             v4 = a2->f0x20_64;
             local_1c = 2;
             v1 = (struct class_146632a80 *)v3->vt->vf14__purecall(v3, v4, 0x6f28, &local_1c);
@@ -37,21 +37,21 @@ uint64_t class_146632a80::vf1(struct s_1420fe4b0_1 *a2)
                 return 0;
             }
             a2->f0x10_32 = v2 + 1;
-            v1 = (void *)v6 + (uint64_t)v2 * 224;
+            v1 = ((struct class_146632a80 *)(((char *)((void *)v6)) + (uint64_t)v2 * 224));
         }
     } else {
         a2->f0x18_64 = (uint64_t)v1->vt;
     }
     v1->f0x8_32 = this->f0x8_32;
-    v1->vt = (void *)&g_14663fbb0;
-    v7 = *(v256_u *)((void *)this + 32);
-    *(v256_u *)((void *)v1 + 16) = *(v256_u *)((void *)this + 16);
-    *(v256_u *)((void *)v1 + 32) = v7;
-    sub_14507ac70((void *)v1 + 64, (void *)this + 64);
-    *(v256_u *)((void *)v1 + 80) = *(v256_u *)((void *)this + 80);
-    *(uint128_t *)((void *)v1 + 112) = *(uint128_t *)((void *)this + 112);
-    *(uint128_t *)((void *)v1 + 128) = *(uint128_t *)((void *)this + 128);
-    v1->vt = (void *)&g_146632a80;
+    v1->vt = ((struct class_146632a80_vtbl *)((void *)&g_14663fbb0));
+    v7 = *(v256_u *)(((char *)((void *)this)) + 32);
+    *(v256_u *)(((char *)((void *)v1)) + 16) = *(v256_u *)(((char *)((void *)this)) + 16);
+    *(v256_u *)(((char *)((void *)v1)) + 32) = v7;
+    sub_14507ac70(((struct s_140d46430_0 *)(((char *)((void *)v1)) + 64)), ((struct s_14030c430_0 *)(((char *)((void *)this)) + 64)));
+    *(v256_u *)(((char *)((void *)v1)) + 80) = *(v256_u *)(((char *)((void *)this)) + 80);
+    *(uint128_t *)(((char *)((void *)v1)) + 112) = *(uint128_t *)(((char *)((void *)this)) + 112);
+    *(uint128_t *)(((char *)((void *)v1)) + 128) = *(uint128_t *)(((char *)((void *)this)) + 128);
+    v1->vt = ((struct class_146632a80_vtbl *)((void *)&g_146632a80));
     v8 = (struct s_14503e5b0_0 *)this->f0x90_64;
     if (v8 == NULL) {
         v9 = 0;

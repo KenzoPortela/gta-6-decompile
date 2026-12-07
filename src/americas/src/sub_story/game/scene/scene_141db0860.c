@@ -58,7 +58,7 @@ int32_t sub_141db0860(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64
         v5 = *(uint8_t *)v1;
         *(uint64_u *)local_80b0 = 0;
         if (v5 != 0) {
-            sub_144fc2180(0, v1,   &v6);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, v1,   &v6);
             *(uint64_u *)local_80b0 = (v6 & 0xffffffffffffff00) | 1;
             v4 = (uint32_t)v6;
         } else {

@@ -21,7 +21,7 @@ void class_1465d1de0::vf5(struct s_140001440_32 *a2)
                 this->f0x60_32 = v2->f0xd4_32;
                 this->f0x58_8 = 0.8f > v3;
                 this->f0x59_8 = 1;
-                sub_140562dc0(this, a2); return;
+                sub_140562dc0(((struct class_1465c7020 *)(this)), a2); return;
             }
         }
     }

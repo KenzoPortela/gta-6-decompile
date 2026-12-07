@@ -163,7 +163,7 @@ void sub_141d6b320(struct s_141d6b320_0 *a1)
                                                 if (v48 != NULL) {
                                                     v48->f0x1608_64 = 123;
                                                     sub_1404b6840(v48);
-                                                    sub_144d9c130(v48, 48);
+                                                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v48, 48);
                                                 }
                                                 *(uint64_u *)v47 = 0;
                                                 v3 = a1->f0x554_32;
@@ -243,7 +243,7 @@ void sub_141d6b320(struct s_141d6b320_0 *a1)
             if (v66 != NULL) {
                 v66->f0x1608_64 = 123;
                 sub_1404b6840(v66);
-                sub_144d9c130(v66, 48);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v66, 48);
             }
             v65 = v65 + 8;
         } while (v65 != 0);

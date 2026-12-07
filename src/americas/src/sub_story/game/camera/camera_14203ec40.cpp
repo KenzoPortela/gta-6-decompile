@@ -9,12 +9,12 @@
 struct class_146187b70 *class_146187b70::ctor_7()
 {
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->ctor();
-    this->vt = (void *)&g_146187b70;
+    this->vt = ((struct class_146187b70_vtbl *)((void *)&g_146187b70));
     this->f0x10_32 = 0xffffffff;
-    *(v256_u *)((void *)this + 24) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 24) = v256(0, 0, 0, 0);
     this->f0x38_32 = 3;
     this->f0x3c_8 = 0;
-    *(v256_u *)((void *)this + 64) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 64) = v256(0, 0, 0, 0);
     this->f0x60_32 = 3;
     this->f0x64_8 = 0;
     this->f0x70_64 = 127;

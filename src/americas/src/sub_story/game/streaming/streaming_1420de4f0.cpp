@@ -20,7 +20,7 @@ int8_t class_14661edf0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = sub_144da6540(v1->f0x9c_32);
+    v2 = ((uint64_t)(sub_144da6540(v1->f0x9c_32)));
     if (v2 == 0) {
         return 0;
     }
@@ -37,7 +37,7 @@ int8_t class_14661edf0::vf4(struct s_14004dc20_0 *a2)
                 v8 = *(uint32_u *)(v2 + 3628);
                 v9 = v7 - 1;
                 v10 = (uint32_t)v7 + v8;
-                v11 = sub_144dc06c0(*(uint32_u *)(v2 + ((int64_t)(int32_t)(v10 - ((v10 > -1 ? (uint32_t)v10 : (uint32_t)(v7 + v8 + 15)) & 0xfffffff0)) << 2) + 3560), __noarg);
+                v11 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)(*(uint32_u *)(v2 + ((int64_t)(int32_t)(v10 - ((v10 > -1 ? (uint32_t)v10 : (uint32_t)(v7 + v8 + 15)) & 0xfffffff0)) << 2) + 3560), __noarg);
                 v4 = v4 + (uint32_t)((uint32_t)v11 < v6);
                 if ((uint32_t)v7 < 2) break;
                 v7 = v9;

@@ -14,8 +14,8 @@ struct s_1401ebae0_34 *class_1461b1a00::dtor()
     struct s_144fd9d80_16 *v2;
     uint64_t local_18;
 
-    this->vt = (void *)&g_1461b1a00;
-    sub_1422625b0((void *)this + 24);
+    this->vt = ((struct class_1461b1a00_vtbl *)((void *)&g_1461b1a00));
+    sub_1422625b0(((struct s_141f69030_32 *)(((char *)((void *)this)) + 24)));
     v1 = this->f0x20_64;
     sub_144fc9930(&local_18, 0);
     if (v1 != 0) {

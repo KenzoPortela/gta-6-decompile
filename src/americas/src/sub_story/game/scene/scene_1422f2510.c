@@ -32,7 +32,7 @@ struct s_144fd9d80_16 *sub_1422f2510(struct s_1422f2510_0 *a1)
             v7 = *(uint64_u *)(v3 + v6);
             if (v7 != 0) {
                 sub_1422f2510(v7);
-                sub_144d9c130(v7, 56);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 56);
             }
             v6 = v6 + 8;
         } while (v5 != v6);

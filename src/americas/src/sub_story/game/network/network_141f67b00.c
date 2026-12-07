@@ -27,6 +27,6 @@ uint64_t sub_141f67b00(struct s_141f67b00_0 *a1)
     *(uint32_u *)&local_18[8] = v4;
     *(uint32_u *)&local_18[12] = (uint32_t)(v4 >> 32);
     v3 = (void *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 1344);
-    sub_14011bcf0(local_18, v3, 200, v1 >> 32);
+    ((void (*)(FD_ANYARGS))sub_14011bcf0)(local_18, v3, 200, v1 >> 32);
     return (uint64_t)v3;
 }

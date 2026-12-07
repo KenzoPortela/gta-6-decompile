@@ -43,12 +43,12 @@ void class_146703e10::sub_1421486a0(struct s_14023cbc0_0 *a2)
             }
             v7 = (struct s_1421486a0_34 *)sub_1455c2b30(v1->f0x9c_32);
             if (v7 == NULL) {
-                v8 = (uint32_t)(uint8_t)sub_140188120(this->f0x8_64, this->f0x48_64) | 2;
+                v8 = (uint32_t)(uint8_t)sub_140188120(((struct s_140188120_0 *)(this->f0x8_64)), ((struct class_1463cda20 *)(this->f0x48_64))) | 2;
                 this->f0x1d0_16 = v8;
                 return;
             }
             if ((v5 & 0x10) != 0) {
-                v9 = sub_140188120(this->f0x8_64, this->f0x48_64);
+                v9 = sub_140188120(((struct s_140188120_0 *)(this->f0x8_64)), ((struct class_1463cda20 *)(this->f0x48_64)));
             } else {
                 v9 = 0;
             }
@@ -56,14 +56,14 @@ void class_146703e10::sub_1421486a0(struct s_14023cbc0_0 *a2)
             v11 = v7->f0x38_32;
             v7->f0x10_32 = ((uint32_t)((uint8_t)v10 ^ (uint8_t)v9) & 1) ^ v10;
             v7->f0x38_32 = v11 > 2 ? v11 : 2;
-            sub_142dbe1a0(v7, (uint8_t)v11, __noarg);
-            if ((uint8_t)sub_140188120(this->f0x8_64, this->f0x48_64) != 0) {
+            ((void (*)(FD_ANYARGS))sub_142dbe1a0)(v7, (uint8_t)v11, __noarg);
+            if ((uint8_t)sub_140188120(((struct s_140188120_0 *)(this->f0x8_64)), ((struct class_1463cda20 *)(this->f0x48_64))) != 0) {
                 v12 = 0xbf800000;
             } else {
                 v12 = 0x40800000;
             }
             v7->f0x40_32 = v12;
-            v8 = (uint32_t)(uint8_t)sub_140188120(this->f0x8_64, this->f0x48_64) | 2;
+            v8 = (uint32_t)(uint8_t)sub_140188120(((struct s_140188120_0 *)(this->f0x8_64)), ((struct class_1463cda20 *)(this->f0x48_64))) | 2;
             this->f0x1d0_16 = v8;
             return;
         }
@@ -73,7 +73,7 @@ void class_146703e10::sub_1421486a0(struct s_14023cbc0_0 *a2)
         this->f0x1d0_16 = v8;
         return;
     }
-    v8 = (uint32_t)(uint8_t)sub_140188120(this->f0x8_64, this->f0x48_64) | 2;
+    v8 = (uint32_t)(uint8_t)sub_140188120(((struct s_140188120_0 *)(this->f0x8_64)), ((struct class_1463cda20 *)(this->f0x48_64))) | 2;
     this->f0x1d0_16 = v8;
     return;
 }

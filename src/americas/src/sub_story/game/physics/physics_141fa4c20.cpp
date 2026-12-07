@@ -16,8 +16,8 @@ void class_1462a9160::vf95(struct s_140001440_32 *a2)
     uint128_t local_48;
     uint128_t local_38;
 
-    v1 = *(uint128_t *)((void *)this + 208);
-    local_48 = *(uint128_t *)((void *)a2 + 112);
+    v1 = *(uint128_t *)(((char *)((void *)this)) + 208);
+    local_48 = *(uint128_t *)(((char *)((void *)a2)) + 112);
     sub_144dc3790(&local_48, &local_38);
     v2 = v_fsub32x4(local_38, v1);
     v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);

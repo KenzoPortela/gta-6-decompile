@@ -68,7 +68,7 @@ void sub_141fb5180(void)
     v3 = *(uint16_u *)&local_138[134];
     v4 = v3 * 22;
     v5 = (uint32_t)(v4 + 15) & 0x3ffff0;
-    __chkstk(v3 * 5);
+    ((void (*)(FD_ANYARGS))__chkstk)(v3 * 5);
     v6 = (uint64_t)local_528 - v5;
     local_238 = v6;
     sub_1411bf390(local_520, local_138, 22, &local_238);

@@ -28,7 +28,7 @@ void class_1463254a0::vf1(uint64_t a2)
         v3 = (uint32_t)v1 << 2;
         v4 = 0;
         do {
-            v5 = (struct s_141110fc0_0 *)sub_144fcd1c0(*(uint32_u *)(v2 + v4));
+            v5 = (struct s_141110fc0_0 *)sub_144fcd1c0(*(uint32_u *)(((char *)(v2)) + v4));
             if (v5 != NULL) {
                 sub_141110fc0(v5, 0);
             }
@@ -41,7 +41,7 @@ void class_1463254a0::vf1(uint64_t a2)
         v8 = (uint32_t)v6 << 2;
         v9 = 0;
         do {
-            v10 = (struct s_141fc3940_32 *)sub_144fcd1c0(*(uint32_u *)(v7 + v9));
+            v10 = (struct s_141fc3940_32 *)sub_144fcd1c0(*(uint32_u *)(((char *)(v7)) + v9));
             if (v10 == NULL) goto continue_b11;
             if (this->f0x50_8 == 1) {
                 v11 = (struct s_142858050_0 *)v10->f0x180_64;
@@ -59,14 +59,14 @@ void class_1463254a0::vf1(uint64_t a2)
     *(ptr_u *)&local_50[16] = (void *)sub_1401167b0;
     local_58 = (uint64_t)this;
     *(ptr_u *)&local_50[24] = (void *)sub_140004380;
-    sub_1413f4d30(this->f0x38_32, this->f0x3c_32, this->f0x30_16, a2, local_50);
+    sub_1413f4d30(this->f0x38_32, this->f0x3c_32, this->f0x30_16, ((void *)(a2)), ((uint64_t)(local_50)));
     v12 = this->f0x48_16;
     if (v12 != 0) {
         v13 = (void *)this->f0x40_64;
         v14 = (uint32_t)v12 << 2;
         v15 = 0;
         for (;;) {
-            sub_141110f60(*(uint32_u *)(v13 + v15));
+            sub_141110f60(*(uint32_u *)(((char *)(v13)) + v15));
             v15 = v15 + 4;
             if (v14 == v15) break;
         }

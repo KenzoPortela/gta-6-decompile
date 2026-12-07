@@ -22,7 +22,7 @@ int8_t class_1462a87e0::vf40(struct s_140001440_32 *a2, struct s_1403e32e0_2 *a3
         v2 = this->f0xb8_32;
         v3 = (uint64_t)v2 & 0x1ffff;
         if (v3 != 0x1ffff) {
-            v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
+            v4 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
             if (v4 == NULL) {
                 v5 = 0;
             } else {
@@ -38,11 +38,11 @@ int8_t class_1462a87e0::vf40(struct s_140001440_32 *a2, struct s_1403e32e0_2 *a3
                         if (v8 == NULL) {
                             v5 = 0;
                         } else {
-                            v9 = v8 + (uint32_t)v3 * v4->f0x8_32;
-                            if (*(uint8_t *)(v9 + 48) != 3) {
+                            v9 = ((char *)(v8)) + (uint32_t)v3 * v4->f0x8_32;
+                            if (*(uint8_t *)(((char *)(v9)) + 48) != 3) {
                                 v5 = 0;
                             } else {
-                                v5 = (uint8_t)sub_144e238f0(*(uint32_u *)(v9 + 156));
+                                v5 = (uint8_t)sub_144e238f0(*(uint32_u *)(((char *)(v9)) + 156));
                             }
                         }
                     }
@@ -53,15 +53,15 @@ int8_t class_1462a87e0::vf40(struct s_140001440_32 *a2, struct s_1403e32e0_2 *a3
         }
         v10 = (struct s_141fa4920_32 *)sub_1405e46f0(a3->f0x58_32);
         if (v10 == NULL) {
-            return sub_1403e3370(this, a2, a3);
+            return sub_1403e3370(((struct class_146209ce0 *)(this)), a2, a3);
         }
         if ((v5 | ((uint8_t)sub_144e238f0(v10->f0x9c_32) ^ 1)) != 0) {
-            return sub_1403e3370(this, a2, a3);
+            return sub_1403e3370(((struct class_146209ce0 *)(this)), a2, a3);
         }
         v11 = 0;
     } else {
         if (v1 != 47) {
-            return sub_1403e3370(this, a2, a3);
+            return sub_1403e3370(((struct class_146209ce0 *)(this)), a2, a3);
         }
         v11 = 1;
     }

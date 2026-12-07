@@ -19,6 +19,6 @@ void sub_14207c1f0(struct s_14207c1f0_0 *a1)
     v4 = (*(uint32_u *)&g_14ab5cdc4 << 16) | ((*(uint32_u *)&g_14ab5cdd0 >> 2) & 0xffff);
     *(uint32_u *)local_10 = v3;
     *(uint32_u *)&local_10[4] = v4;
-    v5 = sub_1401df760(local_10, 2, (uint8_t)v2, (uint8_t)v3);
+    v5 = ((int32_t (*)(FD_ANYARGS))sub_1401df760)(local_10, 2, (uint8_t)v2, (uint8_t)v3);
     sub_144e52400((void *)a1 + 176, (uint32_t)v5); return;
 }

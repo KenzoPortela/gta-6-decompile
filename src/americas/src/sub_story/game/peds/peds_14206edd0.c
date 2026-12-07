@@ -39,7 +39,7 @@ void sub_14206edd0(struct class_146523ca0 *a1)
         return;
     }
     local_978 = *(uint128_t *)((void *)v1 + 112);
-    sub_144dc3790(&local_978, &local_958, 0);
+    ((uint128_t (*)(FD_ANYARGS))sub_144dc3790)(&local_978, &local_958, 0);
     sub_145225c60(sub_144fa1020(v1->f0x9c_32), &local_968, 0);
     v2 = local_958;
     v3 = local_968;

@@ -48,7 +48,7 @@ uint64_t class_1466486c0::vf14()
         v7 = 0.0f;
     }
     this->f0x60_f32 = v7;
-    v13 = sub_1401ff510(v3, 0xc598b5f7,   &v2);
+    v13 = ((float (*)(FD_ANYARGS))sub_1401ff510)(v3, 0xc598b5f7,   &v2);
     if (!(f32_max_x86(as_f32((uint32_t)v13 ^ 0x80000000), as_f32((uint32_t)v13)) > v1->f0x48_f32)) {
         return (uint64_t)v2;
     }

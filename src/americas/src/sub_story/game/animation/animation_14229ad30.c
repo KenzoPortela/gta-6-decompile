@@ -98,7 +98,7 @@ void sub_14229ad30(struct class_14619bac0 *a1, void *a2, void *a3)
         if (v19 != 0) {
             ((fn_t)v19)(((uint64_t)v18 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v18, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 104);
     }
     v20 = (struct s_14229ad30_39 *)sub_144f97130(104);
     if (v20 != NULL) {
@@ -136,6 +136,6 @@ void sub_14229ad30(struct class_14619bac0 *a1, void *a2, void *a3)
     *(uint8_t *)(v29 + 115) = 1;
     v30 = v29 + 217;
     *(uint8_t *)v30 = *(uint8_t *)v30 & 0x7f;
-    sub_141794930(254, __noarg);
+    ((void (*)(FD_ANYARGS))sub_141794930)(254, __noarg);
     return;
 }

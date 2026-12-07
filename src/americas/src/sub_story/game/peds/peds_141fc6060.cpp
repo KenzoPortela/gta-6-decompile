@@ -16,7 +16,7 @@ int32_t class_14632f570::vf28()
     uint8_t local_68[32];
     uint8_t local_48[56];
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = (struct s_141fc6060_32 *)this->f0x10_64;
     if (v1 == NULL) {
         sub_144ecf9b0();
@@ -30,7 +30,7 @@ int32_t class_14632f570::vf28()
     if (v2 != 0) {
         v3 = 0;
         do {
-            sub_1425f6a50(*(uint64_u *)(local_68 + (v3 << 3) + 32));
+            sub_1425f6a50(((struct s_14003d350_38 *)(*(uint64_u *)(local_68 + (v3 << 3) + 32))));
             v3 = v3 + 1;
         } while (v2 != v3);
     }

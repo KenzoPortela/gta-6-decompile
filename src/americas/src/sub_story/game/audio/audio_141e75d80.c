@@ -270,7 +270,7 @@ void sub_141e75d80(void)
         *(uint32_u *)(g_149e01780 + v1) = 0xffffffff;
         v1 = v1 + 32;
     } while (v1 != 8192);
-    sub_145c550b0(80);
+    ((void (*)(FD_ANYARGS))sub_145c550b0)(80);
     *(ptr_u *)&g_149e1d9d0 = (void *)&g_1466230b0;
     *(uint128_u *)&g_149e1d9d8 = 0;
     sub_145c55020(); return;

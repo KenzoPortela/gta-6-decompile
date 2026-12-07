@@ -18,7 +18,7 @@ uint64_t sub_141d106a0(uint32_t a1, uint8_t a2)
     v1 = (struct s_141d106a0_32 *)sub_143da13e0(a1);
     v2 = *(uint32_u *)&g_1498ada7c;
     if ((uint64_t)v1 == v2 * 9 + v2 * 18 + v2 + *(uint64_u *)&g_1498ada80) {
-        sub_1402675a0(&g_146c31f18, 4, __noarg, 687, 0x7b1d8ab2, 3, a1);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31f18, 4, __noarg, 687, 0x7b1d8ab2, 3, a1);
         sub_1457d1ec0(&g_146c31f18, 1, 687, 0x42979237);
     } else {
         v1->f0x18_8 = a2;

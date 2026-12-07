@@ -36,7 +36,7 @@ int32_t class_146609e90::vf4(struct s_14004dc20_0 *a2)
         } else {
             v4 = VCALL(v3, 6)(v3);
         }
-        if (!((*(uint32_u *)((void *)self + ((uint64_t)((uint32_t)v4 >> 5) << 2) + 20) >> ((uint32_t)v4 & 0x1f)) & 1)) {
+        if (!((*(uint32_u *)(((char *)((void *)self)) + ((uint64_t)((uint32_t)v4 >> 5) << 2) + 20) >> ((uint32_t)v4 & 0x1f)) & 1)) {
             return 0;
         }
     }

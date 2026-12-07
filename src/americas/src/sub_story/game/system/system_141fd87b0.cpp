@@ -18,7 +18,7 @@ void sub_141fd87b0(struct s_141fd87b0_0 *a1)
     a1->f0x58d_8 = 0;
     v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
     sub_1416d5420(a1, 0, 0, 0);
-    v2 = (struct s_141fd87b0_32 *)sub_144e63d10(*(uint32_u *)(v1 + 156));
+    v2 = (struct s_141fd87b0_32 *)sub_144e63d10(*(uint32_u *)(((char *)(v1)) + 156));
     if (v2 != NULL) {
         v2->f0x237_8 = v2->f0x237_8 & 0xef;
     }

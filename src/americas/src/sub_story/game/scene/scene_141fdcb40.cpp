@@ -22,13 +22,13 @@ int8_t class_14637d720::sub_141fdcb40()
     v3 = (uint32_t)v1 << 3;
     v4 = 0;
     for (;;) {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = ((struct s_141fdcb40_32 *)(*(ptr_u *)(((char *)(v2)) + v4)));
         if (this->f0x168_64 != 0 && (v5->f0xcc_8 & 0x7e) != 0) break;
-        rax = (void *)VCALL(&v5->f0xf0_64, 1)((void *)v5 + 240);
+        rax = (void *)VCALL(&v5->f0xf0_64, 1)(((char *)((void *)v5)) + 240);
         if ((*(uint8_t *)rax & 1) != 0) {
             return 1;
         }
-        rax = (void *)VCALL(&v5->f0xf0_64, 1)((void *)v5 + 240);
+        rax = (void *)VCALL(&v5->f0xf0_64, 1)(((char *)((void *)v5)) + 240);
         if ((*(uint8_t *)rax & 4) != 0) {
             return 1;
         }

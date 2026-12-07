@@ -10,9 +10,9 @@ void *class_1461cf360::vf28(void *a2)
     uint32_t v2;
     uint64_t v3;
 
-    v1 = (struct s_141f6f310_32 *)sub_1401377e0((void *)this + 96, 48);
+    v1 = (struct s_141f6f310_32 *)sub_1401377e0(((struct class_14618dfd0 *)(((char *)((void *)this)) + 96)), 48);
     if (v1 != NULL) {
-        *(uint128_u *)((void *)v1 + 12) = 0;
+        *(uint128_u *)(((char *)((void *)v1)) + 12) = 0;
         *(uint128_u *)v1 = 0;
         v1->f0x1c_32 = 1;
         v1->f0x20_64 = 0;

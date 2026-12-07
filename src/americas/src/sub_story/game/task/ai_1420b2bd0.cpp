@@ -12,5 +12,5 @@ uint64_t class_1465ab680::vf1()
     if (v1 == NULL) {
         return 0;
     }
-    return sub_140007d70(v1->f0x40_64);
+    return sub_140007d70(((struct class_1465fb480 *)(v1->f0x40_64)));
 }

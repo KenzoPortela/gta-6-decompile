@@ -20,7 +20,7 @@ void sub_141d2b210(void)
 
     v1 = *(uint64_u *)&g_147c82150;
     if (v1 != 0) {
-        sub_144d9c130(v1,   &rax);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1,   &rax);
     }
     v2 = *(v256_u *)&g_14638d864;
     *(uint64_u *)&g_147c82150 = 0;

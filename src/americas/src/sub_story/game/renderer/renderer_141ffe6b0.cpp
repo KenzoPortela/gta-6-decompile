@@ -17,7 +17,7 @@ float class_14671a460::vf4(uint64_t a2, void *a3)
         v2 = 0;
     } else {
         local_11 = 0;
-        sub_140d8c210(v1, a2, &local_11,   &v3);
+        ((void (*)(FD_ANYARGS))sub_140d8c210)(v1, a2, &local_11,   &v3);
         *(uint8_t *)a3 = *(uint8_t *)a3 | local_11;
         v2 = as_u32(1.0f - as_f32((uint32_t)v3));
     }

@@ -23,13 +23,13 @@ struct class_1461a9ca0 *sub_14234d3e0(struct s_14234d3e0_0 *a1, uint32_t a2)
     struct s_14234d3e0_35 *v10;
     uint64_t local_30;
 
-    v1 = (void *)a1 - 24;
+    v1 = ((struct class_1461a9ca0 *)(((char *)((void *)a1)) - 24));
     a1->f0x90_64 = (uint64_t)&g_146316cb0;
     a1->f0x180_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(a1->f0x190_64);
+    sub_144fb0750(((void *)(a1->f0x190_64)));
     v2 = (struct s_14234d3e0_32 *)a1->f0x88_64;
     if (v2 != NULL) {
-        v3 = (void *)a1 + 104;
+        v3 = ((char *)((void *)a1)) + 104;
         local_30 = (uint64_t)v3;
         if ((uint64_t)a1 != 0xffffffffffffff98) {
             v4 = (struct s_14234d3e0_32 *)atomic_cas64((uint64_t)&a1->f0x88_64, (uint64_t)v2, 0);
@@ -71,7 +71,7 @@ struct class_1461a9ca0 *sub_14234d3e0(struct s_14234d3e0_0 *a1, uint32_t a2)
     }
     ((struct class_1461a9ca0 *)(v1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(v1, 184);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 184);
     }
     return v1;
 }

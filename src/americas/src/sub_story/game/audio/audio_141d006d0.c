@@ -154,7 +154,7 @@ uint64_t sub_141d006d0(struct s_141d006d0_0 *a1, struct s_141d006d0_1 *a2, void 
             v37 = v37 + 16;
         } while (v37 != -16);
         if (v33 != NULL) {
-            sub_144d9c130(v33, 0);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v33, 0);
         }
         a1->f0x12_16 = v20;
         a1->f0x8_64 = (uint64_t)v34;

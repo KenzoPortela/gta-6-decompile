@@ -72,7 +72,7 @@ void class_146651b80::vf193()
         *(uint32_u *)&local_1b8[224] = 0xffffff;
         *(uint128_u *)&local_1b8[232] = 0;
         *(uint64_u *)&local_1b8[248] = 0x1ffff;
-        if ((uint8_t)sub_1412dd620(v1, v4, local_1b8) == 0) goto continue_b11;
+        if ((uint8_t)sub_1412dd620(v1, v4, ((struct class_14665a2d0 *)(local_1b8))) == 0) goto continue_b11;
         v5 = sub_144de7c70(*(uint32_u *)&local_1b8[248]);
         if (v5 == this->f0x6d0_64) {
             sub_1417fb6b0(v1, 10, v4);

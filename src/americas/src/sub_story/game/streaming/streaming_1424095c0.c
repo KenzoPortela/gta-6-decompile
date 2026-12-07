@@ -35,8 +35,8 @@ void sub_1424095c0(uint32_t a1, float a2)
         v3 = (void *)&g_14650f53c;
     }
     v4 = *(uint32_u *)v3;
-    sub_144db33a0(*(uint64_u *)&g_14759fd28, v4,   &v5);
-    sub_144db33a0(*(uint64_u *)&g_14759fd30, v4,   &v6);
+    ((void (*)(FD_ANYARGS))sub_144db33a0)(*(uint64_u *)&g_14759fd28, v4,   &v5);
+    ((void (*)(FD_ANYARGS))sub_144db33a0)(*(uint64_u *)&g_14759fd30, v4,   &v6);
     sub_144f1a900(local_68, 0.0f, v5, 0.0f, (uint32_t)v6, a2);
     return;
 }

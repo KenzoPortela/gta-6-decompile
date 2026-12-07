@@ -24,16 +24,16 @@ int8_t class_1464efaf0::vf4(struct s_14004dc20_0 *a2)
     v2 = v1->f0x9c_32;
     v3 = (struct s_14204a380_33 *)sub_144fc0920(v2);
     if (v3 != NULL) {
-        v4 = sub_140113b30(v3->f0x14_32, v3->f0x18_64);
+        v4 = ((uint64_t)(sub_140113b30(v3->f0x14_32, ((void *)(v3->f0x18_64)))));
         if (v4 != 0) {
-            v5 = sub_144e6ea00(a2, this->f0x14_32);
+            v5 = ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
             return (v4 == v5) | ((v5 == (uint64_t)v1) | (v5 == 0));
         }
     }
     if (this->f0x18_8 == 1) {
-        v4 = sub_144fc0fb0(v1->f0x30_8, v2);
+        v4 = ((uint64_t)(sub_144fc0fb0(v1->f0x30_8, v2)));
         if (v4 != 0) {
-            v5 = sub_144e6ea00(a2, this->f0x14_32);
+            v5 = ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
             return (v4 == v5) | ((v5 == (uint64_t)v1) | (v5 == 0));
         }
     }

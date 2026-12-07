@@ -21,9 +21,9 @@ int32_t class_146527878::sub_141df13e0()
         this->f0xf8_64 = 0;
         this->f0x100_32 = 0;
         if (v1 != 0) {
-            sub_145bf66b0((void *)this + 248, v1, 0);
+            sub_145bf66b0(((struct s_140145b90_0 *)(((char *)((void *)this)) + 248)), v1, 0);
             if (v1 > this->f0x102_16) {
-                sub_145bf66b0((void *)this + 248, v1, this->f0x100_16);
+                sub_145bf66b0(((struct s_140145b90_0 *)(((char *)((void *)this)) + 248)), v1, this->f0x100_16);
             }
         }
         this->f0x100_16 = v1;
@@ -44,15 +44,15 @@ int32_t class_146527878::sub_141df13e0()
         this->f0x118_64 = 0;
         this->f0x120_32 = 0;
         if (v1 != 0) {
-            sub_14042a0a0((void *)this + 280, v1, 0);
+            sub_14042a0a0(((struct s_140145b90_0 *)(((char *)((void *)this)) + 280)), v1, 0);
             if (v1 > this->f0x122_16) {
-                sub_14042a0a0((void *)this + 280, v1, this->f0x120_16);
+                sub_14042a0a0(((struct s_140145b90_0 *)(((char *)((void *)this)) + 280)), v1, this->f0x120_16);
             }
         }
         this->f0x120_16 = v1;
     }
     if (!v3) {
-        memset(this->f0x118_64, 0, v1);
+        memset(((void *)(this->f0x118_64)), 0, v1);
     }
     this->f0x328_32 = 0;
     this->f0x52c_32 = 0;

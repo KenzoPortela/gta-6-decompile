@@ -34,7 +34,7 @@ void sub_1420f5d50(struct class_146627a50 *a1, struct s_1420f5d50_1 *a2)
             v6 = (uint64_t)(uint32_t)v5 * 0x5cdcfaa7 + (v5 >> 32);
             *(uint64_u *)&g_146df5b88 = v6;
             v7 = f32_to_i32_trunc((float)v4 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v6 & 0x7fff));
-            v8 = (struct s_144dd3390_0 *)sub_144ddb100(2, (uint8_t)v6);
+            v8 = (struct s_144dd3390_0 *)((void * (*)(FD_ANYARGS))sub_144ddb100)(2, (uint8_t)v6);
             sub_144ffdf80(v8, *(uint32_u *)(v2 + ((int64_t)v7 << 2) + 12), a2); return;
         }
     }

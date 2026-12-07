@@ -13,15 +13,15 @@ struct class_1463f1b30 *class_1463f1b30::ctor()
     uint64_t v1;
 
     ((struct class_1463f1ac0 *)((struct class_1463f1ac0 *)self))->ctor();
-    self->vt = (void *)&g_1463f1b30;
+    self->vt = ((struct class_1463f1b30_vtbl *)((void *)&g_1463f1b30));
     self->f0x4e0_64 = 0;
     self->f0x4e8_32 = 0;
     v1 = 1264;
     do {
-        *(uint128_u *)((void *)self + v1) = 0;
+        *(uint128_u *)(((char *)((void *)self)) + v1) = 0;
         v1 = v1 + 16;
     } while (v1 != 5120);
-    sub_141c9ae00((void *)self + 5120);
+    sub_141c9ae00(((struct s_140005030_32 *)(((char *)((void *)self)) + 5120)));
     self->f0x2014_64 = 0;
     self->f0x201c_32 = 0;
     ((struct class_1463948f0 *)((struct class_1463948f0 *)&self->f0x2020_64))->ctor();
@@ -60,8 +60,8 @@ struct s_141c9ae00_0 *sub_141c9ae00(struct s_141c9ae00_0 *a1)
     a1->f0x4_32 = 0;
     v1 = 129;
     do {
-        *(uint32_u *)((void *)a1 + (v1 << 2) - 508) = v1 - 129;
-        *(uint64_u *)((void *)a1 + (v1 << 3)) = 0;
+        *(uint32_u *)(((char *)((void *)a1)) + (v1 << 2) - 508) = v1 - 129;
+        *(uint64_u *)(((char *)((void *)a1)) + (v1 << 3)) = 0;
         v1 = v1 + 1;
     } while (v1 != 385);
     return a1;

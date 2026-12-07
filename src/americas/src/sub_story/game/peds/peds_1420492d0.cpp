@@ -17,11 +17,11 @@ int8_t class_1464f2870::vf11(struct s_14004dc20_0 *a2, void *a3)
     uint128_t local_58;
     uint128_t local_48;
 
-    v1 = sub_144e6ea00(a2, this->f0x20_32);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x20_32)));
     if (v1 == 0) {
         return 0;
     }
-    sub_140d141a0(a3, this->f0x2f_8,   &v2);
+    ((void * (*)(FD_ANYARGS))sub_140d141a0)(a3, this->f0x2f_8,   &v2);
     if (this->f0x2c_8 == 1) {
         v3 = VCALL(a3, 39)(a3);
         if (v3 != 0) {
@@ -50,7 +50,7 @@ int8_t class_1464f2870::vf11(struct s_14004dc20_0 *a2, void *a3)
             }
         }
     }
-    v14 = a3 + 0x2ad0;
+    v14 = ((char *)(a3)) + 0x2ad0;
     v15 = this->f0x2e_8 == 0 ? (uint64_t)v14 : (uint64_t)a3 + 0x2b00;
     local_58 = *(uint128_t *)(v1 + 112);
     sub_144dc3790(&local_58, &local_68);

@@ -20,7 +20,7 @@ int8_t class_14619c780__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1422d1ef0(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1422d1ef0)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
@@ -48,7 +48,7 @@ int8_t class_14619c780::vf7()
     uint16_t v6;
     bool v12;
 
-    v1 = *(ptr_u *)&g_14ab56e38;
+    v1 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
     if (v1 == NULL) {
         return 0;
     }

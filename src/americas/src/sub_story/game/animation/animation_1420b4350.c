@@ -26,7 +26,7 @@ void sub_1420b4350(void *a1, struct s_1420b4350_1 *a2, int32_t a3)
 
     v1 = a1 + 32;
     if (a3 > 1) {
-        v2 = (struct s_1420b4350_34 *)sub_144dd79f0(a2->f0x9c_32, 0);
+        v2 = (struct s_1420b4350_34 *)((uint64_t (*)(FD_ANYARGS))sub_144dd79f0)(a2->f0x9c_32, 0);
         if (v2 == NULL) {
             v3 = 0;
         } else {

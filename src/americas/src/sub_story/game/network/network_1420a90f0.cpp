@@ -38,7 +38,7 @@ uint64_t class_1465046a0::vf3(struct s_1420a90f0_1 *a2)
         }
         self->f0x10_32 = v2;
     }
-    v7 = (void *)memcpy(self->f0x18_64, v3, v4);
+    v7 = (void *)memcpy(((void *)(self->f0x18_64)), v3, v4);
     self->f0x14_32 = v2;
     return (uint64_t)v7;
 }

@@ -6,5 +6,5 @@
 
 uint64_t class_146197250::vf25()
 {
-    return this->vf23();
+    return ((uint64_t)(this->vf23()));
 }

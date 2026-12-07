@@ -18,10 +18,10 @@ uint64_t class_14619d8f0::vf58()
     v2 = sub_140299090(v1);
     if ((uint8_t)v2 != 0) {
         sub_1415a37c0(local_1c);
-        v2 = sub_14066b190(v1, local_1c);
+        v2 = ((uint64_t)(sub_14066b190(v1, local_1c)));
         if (v2 != 0) {
-            sub_14076c100(this, 1024);
-            return sub_14076c100(this, 512);
+            sub_14076c100(((struct s_14050c330_0 *)(this)), 1024);
+            return sub_14076c100(((struct s_14050c330_0 *)(this)), 512);
         }
     }
     return v2;

@@ -17,11 +17,11 @@ uint64_t class_1461dc670::vf33()
     struct s_141307e40_0 *v3;
 
     this->f0x118_8 = 0;
-    sub_141307e10((void *)this + 104);
-    v1 = (struct s_141f71aa0_32 *)sub_144dd26c0(this->f0x40_64);
-    v2 = sub_1453df200(v1->f0x30_8);
+    sub_141307e10(((struct s_1404ce510_0 *)(((char *)((void *)this)) + 104)));
+    v1 = (struct s_141f71aa0_32 *)sub_144dd26c0(((struct class_1465fb480 *)(this->f0x40_64)));
+    v2 = ((uint64_t)(sub_1453df200(v1->f0x30_8)));
     if (v2 != 0) {
-        v3 = *(ptr_u *)&g_149fd6820;
+        v3 = ((struct class_1461ddc20 *)(*(ptr_u *)&g_149fd6820));
         if (v3 != NULL) {
             return sub_141307e40(v3, v1);
         }

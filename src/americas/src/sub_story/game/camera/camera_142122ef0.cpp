@@ -6,5 +6,5 @@
 
 uint64_t class_1466865e0::vf43()
 {
-    return sub_140a21bd0((void *)this + 328);
+    return sub_140a21bd0(((char *)((void *)this)) + 328);
 }

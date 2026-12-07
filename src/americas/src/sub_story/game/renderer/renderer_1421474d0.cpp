@@ -37,9 +37,9 @@ uint64_t class_1467071a0::vf44(struct s_1421474d0_1 *a2)
         v9 = (uint64_t)v7 << 3;
         v10 = 0;
         do {
-            v11 = *(ptr_u *)(v8 + v10);
+            v11 = *(ptr_u *)(((char *)(v8)) + v10);
             VCALL(v11, 5)(v11);
-            sub_140a22220(v11, this);
+            sub_140a22220(v11, ((struct class_146703960 *)(this)));
             v10 = v10 + 8;
         } while (v9 != v10);
     }
@@ -55,10 +55,10 @@ uint64_t class_1467071a0::vf44(struct s_1421474d0_1 *a2)
         v16 = (uint64_t)v14 << 3;
         v17 = 0;
         for (;;) {
-            v18 = *(ptr_u *)(v15 + v17);
+            v18 = ((struct s_1421474d0_35 *)(*(ptr_u *)(((char *)(v15)) + v17)));
             VCALL(v18, 5)(v18);
-            sub_140a22220(v18, this);
-            v19 = *(ptr_u *)(v18->f0x8_64 + 40);
+            sub_140a22220(v18, ((struct class_146703960 *)(this)));
+            v19 = ((struct s_14007c4d0_32 *)(*(ptr_u *)(v18->f0x8_64 + 40)));
             if (v19 != NULL && v19->f0x0_32 != 0 && v19->f0x4_32 != 0 && v19->f0x8_32 != 0 && v19->f0xc_32 != 0) {
                 this->f0x9d4_8 = this->f0x9d4_8 | 8;
                 if (v13 != 0) {
@@ -69,18 +69,18 @@ uint64_t class_1467071a0::vf44(struct s_1421474d0_1 *a2)
             if (v16 == v17) break;
         }
     }
-    sub_145100c00(this->f0x48_64, &local_48);
+    sub_145100c00(((struct class_1463cda20 *)(this->f0x48_64)), &local_48);
     v20 = *(ptr_u *)(this->f0x8_64 + 200);
     if (v20 != NULL && *(uint32_u *)v20 != 0) {
         v21 = (struct s_1421474d0_38 *)local_48;
         if (v21 != NULL) {
-            if ((uint8_t)sub_144c5aff0(v21->f0x8_64) != 0) {
+            if ((uint8_t)sub_144c5aff0(((void *)(v21->f0x8_64))) != 0) {
                 this->f0x9d4_8 = this->f0x9d4_8 | 4;
                 v21->f0x9d4_8 = v21->f0x9d4_8 | 2;
             }
         }
     }
-    v22 = sub_145227d00((void *)this + 80, &local_40);
+    v22 = sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_40);
     v23 = (struct s_1421474d0_34 *)local_40;
     if (v23 != NULL) {
         v22 = VCALL(v23, 17)(v23);

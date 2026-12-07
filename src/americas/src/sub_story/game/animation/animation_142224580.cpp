@@ -12,7 +12,7 @@ void class_146187b70::dtor_2()
     uint64_t v3, v7;
     struct s_142224580_32 *v5, *v6;
 
-    this->vt = (void *)&g_146187b70;
+    this->vt = ((struct class_146187b70_vtbl *)((void *)&g_146187b70));
     v1 = (void *)this->f0x20_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);
@@ -22,11 +22,11 @@ void class_146187b70::dtor_2()
         v3 = 0;
         v4 = v2;
         do {
-            v5 = *(ptr_u *)(this->f0x8_64 + (v3 << 3));
+            v5 = ((struct s_142224580_32 *)(*(ptr_u *)(this->f0x8_64 + (v3 << 3))));
             if (v5 == NULL) goto continue_b7;
             do {
                 v6 = (struct s_142224580_32 *)v5->f0x8_64;
-                sub_144d9c130(v5, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 16);
                 v5 = v6;
             } while (v5 != NULL);
             v4 = this->f0x10_32;

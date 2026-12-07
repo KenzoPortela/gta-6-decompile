@@ -6,5 +6,5 @@
 
 uint64_t class_14659e8a0::vf3(uint64_t x1)
 {
-    return sub_144e4f060(*(uint64_u *)(this->f0x30_64 + 8), *(uint64_u *)(this->f0x38_64 + 8), this->f0x40_32);
+    return ((uint64_t)(sub_144e4f060(((void *)(*(uint64_u *)(this->f0x30_64 + 8))), *(uint64_u *)(this->f0x38_64 + 8), this->f0x40_32)));
 }

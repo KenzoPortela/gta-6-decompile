@@ -45,7 +45,7 @@ void *sub_141dc7920(struct s_142aee1d0_0 *a1, uint32_t a2, struct s_141dc7920_2 
     v5 = v3->f0x4_32;
     if (v5 == v3->f0x0_32) {
         v6 = v5 >> 1;
-        sub_145791040(v3, (v5 > 1 ? v6 : 1) + v5, (uint8_t)v6);
+        ((void * (*)(FD_ANYARGS))sub_145791040)(v3, (v5 > 1 ? v6 : 1) + v5, (uint8_t)v6);
         v7 = v3->f0x4_32;
     } else {
         v7 = v5;

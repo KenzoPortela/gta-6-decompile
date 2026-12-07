@@ -28,7 +28,7 @@ void sub_141e23040(struct s_141e23040_0 *a1, uint32_t a2, struct s_141e23040_2 *
     if (a1->f0x2f0_32 != a2) {
         a1->f0x2f0_32 = a2;
     }
-    v2 = *(ptr_u *)&g_14a9e8ad0;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a9e8ad0));
     v3 = v2->f0x20_64;
     for (;;) {
         if ((uint32_t)v3 == 0xfffffe) break;
@@ -42,22 +42,22 @@ void sub_141e23040(struct s_141e23040_0 *a1, uint32_t a2, struct s_141e23040_2 *
             *(uint32_u *)v9 = *(uint32_u *)v9 | v2->f0x30_32;
             v10 = (void *)v2->f0x0_64;
             if (v10 == NULL) break;
-            v11 = v10 + v2->f0x8_32 * (uint32_t)v3;
+            v11 = ((struct class_1465c1168 *)(((char *)(v10)) + v2->f0x8_32 * (uint32_t)v3));
             if (v2->f0x18_64 != 0) {
                 sub_14004c030(v2, v11);
             }
             ((struct class_1465c1168 *)((struct class_1465c1168 *)v11))->ctor();
             v11->f0x0_64 = (uint64_t)&g_1466dffe0;
-            *(uint128_t *)((void *)v11 + 48) = *(uint128_t *)((void *)a3 + 48);
-            v12 = (void *)v11 + 64;
+            *(uint128_t *)(((char *)((void *)v11)) + 48) = *(uint128_t *)(((char *)((void *)a3)) + 48);
+            v12 = ((char *)((void *)v11)) + 64;
             *(ptr_u *)v12 = (void *)&g_1466e16e8;
-            *(uint32_u *)((void *)v11 + 80) = a3->f0x50_32;
-            sub_1411e4d50((void *)v11 + 96, (void *)a3 + 96);
-            v13 = *(v256_u *)((void *)a3 + 228);
-            *(v256_u *)((void *)v11 + 208) = *(v256_u *)((void *)a3 + 208);
-            *(v256_u *)((void *)v11 + 228) = v13;
+            *(uint32_u *)(((char *)((void *)v11)) + 80) = a3->f0x50_32;
+            sub_1411e4d50(((struct class_1464029b0 *)(((char *)((void *)v11)) + 96)), ((struct s_1411e4d50_1 *)(((char *)((void *)a3)) + 96)));
+            v13 = *(v256_u *)(((char *)((void *)a3)) + 228);
+            *(v256_u *)(((char *)((void *)v11)) + 208) = *(v256_u *)(((char *)((void *)a3)) + 208);
+            *(v256_u *)(((char *)((void *)v11)) + 228) = v13;
             *(ptr_u *)v12 = (void *)&g_1466e16e8;
-            *(uint32_u *)((void *)v11 + 272) = a3->f0x110_32;
+            *(uint32_u *)(((char *)((void *)v11)) + 272) = a3->f0x110_32;
             if (a1->f0x48_64 != (uint64_t)v11) {
                 a1->f0x48_64 = (uint64_t)v11;
                 a1->f0x50_8 = 0;

@@ -52,6 +52,6 @@ int8_t class_1465c8d80::vf5()
         v12 = as_f32((uint32_t)v11) - v10;
         v8 = v_select32x4(insert128(v11, (uint32_t)-(int32_t)(v12 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v11, as_u32(v12), 0, 32));
     }
-    sub_14042fa70(*(uint64_u *)(sub_14523f890(v1) + 80), 0x6f50198b, v8);
+    sub_14042fa70(((struct class_14633aab0 *)(*(uint64_u *)(sub_14523f890(v1) + 80))), 0x6f50198b, v8);
     return 1;
 }

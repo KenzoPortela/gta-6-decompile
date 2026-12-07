@@ -20,7 +20,7 @@ void sub_142316f60(struct s_142316f60_0 *a1)
 struct class_1461ac910 *class_1461ac910::ctor(uint32_t a2)
 {
     ((struct class_1461ad830 *)((struct class_1461ad830 *)this))->ctor(a2);
-    this->vt = (void *)&g_1461ac910;
+    this->vt = ((struct class_1461ac910_vtbl *)((void *)&g_1461ac910));
     this->f0x18_8 = 0;
     return this;
 }

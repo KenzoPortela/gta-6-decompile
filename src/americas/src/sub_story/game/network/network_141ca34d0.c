@@ -126,7 +126,7 @@ int32_t sub_141ca34d0(struct class_1463c0050 *a1)
                                             if ((v32 & v33) != v33) goto continue_141ca386e;
                                             v34 = (void *)v27->f0x0_64;
                                             if (v34 != NULL) {
-                                                sub_1418d8ed0(v34 + v31 * v27->f0x8_32, 1, 255);
+                                                ((void (*)(FD_ANYARGS))sub_1418d8ed0)(v34 + v31 * v27->f0x8_32, 1, 255);
                                             }
                                         continue_141ca386e:
                                             v29 = v29 + 4;
@@ -138,7 +138,7 @@ int32_t sub_141ca34d0(struct class_1463c0050 *a1)
                         if (v22 == 0) {
                             return 0;
                         }
-                        sub_141ca3910(v17, v21, 0,   &v35);
+                        ((void (*)(FD_ANYARGS))sub_141ca3910)(v17, v21, 0,   &v35);
                         a1->f0x424_32 = v35;
                         if ((uint8_t)sub_144da28f0(v21->f0x9c_32) != 0 && v17->f0x1c_f32 >= 0.0f) {
                             v36 = as_f32((uint32_t)v35);

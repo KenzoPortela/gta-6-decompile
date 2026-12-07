@@ -34,7 +34,7 @@ int8_t class_1464f6dd0::vf4(struct s_14004dc20_0 *a2)
         v4 = (void *)v3->f0x38_64;
         v5 = (uint32_t)sub_14519e820(v3->f0x30_32, v4, *(uint32_u *)(*(uint64_u *)&g_146c4e370 + 104));
         if (v5 != -1) {
-            v6 = *(uint32_u *)(v4 + (uint64_t)(v5 >> 4) * 144 + ((uint64_t)(v5 & 0xf) << 3) + 20);
+            v6 = *(uint32_u *)(((char *)(v4)) + (uint64_t)(v5 >> 4) * 144 + ((uint64_t)(v5 & 0xf) << 3) + 20);
             return *(uint64_u *)(v3->f0x28_64 + (v6 << 3)) != 0;
         }
     }

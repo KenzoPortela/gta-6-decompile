@@ -18,7 +18,7 @@ void *sub_1421133a0(struct s_140468ae0_0 *a1, struct s_1421133a0_1 *a2)
     v2 = (void *)sub_1404f7be0(*(uint64_u *)&g_149e48788, a1, a2);
     if (*(uint32_u *)v2 != 0) {
         a2->f0xc_32 = v1->f0x4_32;
-        return sub_1406edf20(a2, 1000.0f, 0);
+        return ((void * (*)(FD_ANYARGS))sub_1406edf20)(a2, 1000.0f, 0);
     }
     return v2;
 }

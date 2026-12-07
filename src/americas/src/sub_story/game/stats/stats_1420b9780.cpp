@@ -20,8 +20,8 @@ void class_1465b7d70::sub_1420b9780()
     bool v8, v10;
 
     v1 = sub_1450a0bf0(this);
-    v2 = sub_1450ea1c0();
-    if (v2 == sub_144e6be00()) {
+    v2 = ((uint64_t)(sub_1450ea1c0()));
+    if (v2 == ((uint64_t)(sub_144e6be00()))) {
         v3 = (uint8_t)sub_140885d90();
     } else {
         v3 = 0;

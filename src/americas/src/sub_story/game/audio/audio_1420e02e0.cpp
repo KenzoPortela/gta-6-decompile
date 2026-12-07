@@ -27,9 +27,9 @@ int8_t class_1465fdce0::vf4(struct s_14004dc20_0 *a2)
             v4 = v3;
             v5 = __clobbered_rcx;
         } else {
-            v6 = (void *)this + 24;
-            sub_144ef63d0(local_40, v3);
-            v4 = (struct s_144ef63d0_1 *)sub_140081f60(v6, local_40);
+            v6 = ((char *)((void *)this)) + 24;
+            sub_144ef63d0(((struct s_144ef63d0_0 *)(local_40)), v3);
+            v4 = (struct s_144ef63d0_1 *)sub_140081f60(((struct s_140081f60_0 *)(v6)), ((struct s_140081f60_1 *)(local_40)));
             v5 = (uint8_t)(uint64_t)v4;
         }
         v2 = (v3 != NULL) & v5;

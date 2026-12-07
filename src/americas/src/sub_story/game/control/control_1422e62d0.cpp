@@ -32,12 +32,12 @@ uint64_t class_1461b1bb0::vf6(uint64_t a2, struct s_14127ac00_0 *a3, uint64_t a4
     }
     v4 = this->f0x34_32;
     local_40 = 0;
-    sub_14224c010(&local_40, v4 != 1 ? (v4 == 2 ? (uint64_t)"%.2f%%" : (uint64_t)"%.0f%%") : (uint64_t)"%.1f%%", (double)v1);
+    sub_14224c010(&local_40, ((void *)(v4 != 1 ? (v4 == 2 ? (uint64_t)"%.2f%%" : (uint64_t)"%.0f%%") : (uint64_t)"%.1f%%")), (double)v1);
     *(uint32_u *)local_48 = 0;
     *(uint16_u *)&local_48[4] = 0xff01;
     v5 = (uint32_t)sub_14100beb0(&local_40);
     *(uint32_u *)local_50 = v2->f0x0_32;
     *(uint8_t *)&local_50[4] = v2->f0x4_8;
     *(uint8_t *)&local_50[5] = v2->f0x5_8;
-    return sub_140592930(a3, a4, v3, local_50, &local_40, v5, 11, local_48);
+    return sub_140592930(a3, a4, v3, ((struct s_140063cc0_0 *)(local_50)), ((uint64_t)(&local_40)), v5, 11, ((uint64_t)(local_48)));
 }

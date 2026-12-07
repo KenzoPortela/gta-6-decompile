@@ -16,7 +16,7 @@ struct class_1465f8e30 *class_1465f8e30::ctor()
     uint128_t v3;
 
     ((struct class_1465f9120 *)((struct class_1465f9120 *)self))->ctor_2();
-    self->vt = (void *)&g_1465f8e30;
+    self->vt = ((struct class_1465f8e30_vtbl *)((void *)&g_1465f8e30));
     self->f0x128_32 = 0;
     self->f0x144_32 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -39,9 +39,9 @@ struct class_1465f8e30 *class_1465f8e30::ctor()
     }
     self->f0x15c_64 = 0xffffffffffffffff;
     self->f0x164_64 = 0x3f8000003f800000;
-    *(uint64_u *)((void *)self + 364) = 0xffffffff00000000;
-    *(uint64_u *)((void *)self + 372) = 0x3f800000;
-    sub_144ddb0d0((void *)self + 380);
+    *(uint64_u *)(((char *)((void *)self)) + 364) = 0xffffffff00000000;
+    *(uint64_u *)(((char *)((void *)self)) + 372) = 0x3f800000;
+    sub_144ddb0d0(((char *)((void *)self)) + 380);
     self->f0x17e_64 = 0xffffffffffffffff;
     self->f0x186_8 = 255;
     self->f0x187_64 = 0xa8000ffffff0000;
@@ -49,9 +49,9 @@ struct class_1465f8e30 *class_1465f8e30::ctor()
     self->f0x190_8 = (self->f0x190_8 & 0x80) | 8;
     *(uint128_u *)&self->f0x148_64 = 0;
     self->f0x158_8 = 0;
-    *(uint128_u *)((void *)self + 408) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 408) = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(  &v3);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(  &v3);
     } else {
         v3 = 0;
     }
@@ -62,8 +62,8 @@ struct class_1465f8e30 *class_1465f8e30::ctor()
     self->f0x1f0_64 = 0;
     self->f0x1f8_32 = 0xffffffff;
     self->f0x1d8_32 = 0;
-    *(uint128_u *)((void *)self + 456) = v_eq32x4(v3, v3);
-    *(uint128_u *)((void *)self + 428) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 456) = v_eq32x4(v3, v3);
+    *(uint128_u *)(((char *)((void *)self)) + 428) = 0;
     self->f0x200_64 = 0;
     self->f0x20c_8 = self->f0x20c_8 & 0x9b;
     return self;

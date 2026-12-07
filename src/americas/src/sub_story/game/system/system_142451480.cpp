@@ -25,7 +25,7 @@ int8_t class_1461d7c70::vf10(uint32_t a2)
     v4 = (uint64_t)v2 << 2;
     v5 = 0;
     for (;;) {
-        v6 = (struct s_142451480_32 *)sub_144dd9c90(this, *(uint32_u *)(v3 + v5));
+        v6 = (struct s_142451480_32 *)sub_144dd9c90(((struct class_146629d10 *)(this)), *(uint32_u *)(((char *)(v3)) + v5));
         if (v6 != NULL && (v6->f0x1e_8 & 8) != 0) break;
         v5 = v5 + 4;
         if (v4 == v5) {

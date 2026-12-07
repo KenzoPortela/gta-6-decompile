@@ -23,7 +23,7 @@ uint64_t class_146602270::vf4(struct s_14004dc20_0 *a2)
     }
     v2 = (struct s_1420ed170_33 *)sub_144da10f0(v1->f0x9c_32);
     if (v2 != NULL) {
-        v3 = (struct s_1420ed170_34 *)sub_144f3ea40(v2->f0x650_64, 114);
+        v3 = (struct s_1420ed170_34 *)sub_144f3ea40(((struct class_146628a10 *)(v2->f0x650_64)), 114);
         if (v3 != NULL) {
             v4 = (struct s_140a0e620_0 *)v3->f0x630_64;
             if (v4 != NULL) {

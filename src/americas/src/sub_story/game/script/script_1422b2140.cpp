@@ -9,13 +9,13 @@
 
 struct class_14619be70 *class_14619be70::deleting_dtor(uint32_t a2)
 {
-    sub_14257f700((void *)this + 1624);
-    sub_14257f700((void *)this + 1432);
-    this->vt = (void *)&g_14619c0e0;
-    this->class_14619c180_base.vt = (void *)&g_14619c180;
+    sub_14257f700(((struct s_1401424c0_35 *)(((char *)((void *)this)) + 1624)));
+    sub_14257f700(((struct s_1401424c0_35 *)(((char *)((void *)this)) + 1432)));
+    this->vt = ((struct class_14619be70_vtbl *)((void *)&g_14619c0e0));
+    this->class_14619c180_base.vt = ((struct class_14619c180_vtbl *)((void *)&g_14619c180));
     ((struct class_146186550 *)((struct class_146186550 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 24);
     }
     return this;
 }

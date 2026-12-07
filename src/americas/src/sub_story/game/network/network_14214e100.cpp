@@ -9,8 +9,8 @@
 void class_146721db0::vf12(struct class_146696f80 *a2, uint16_t a3)
 {
     if (a3 == 15) {
-        sub_14122a030((void *)this + 80, a2);
-        sub_14122a030((void *)this + 240, a2); return;
+        sub_14122a030(((char *)((void *)this)) + 80, a2);
+        sub_14122a030(((char *)((void *)this)) + 240, a2); return;
     }
     return;
 }

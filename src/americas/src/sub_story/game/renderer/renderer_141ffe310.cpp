@@ -21,7 +21,7 @@ int8_t class_14671d770::vf2(struct s_1403930b0_47 *a2)
     v3 = (uint64_t)v1 << 3;
     v4 = 0;
     do {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = ((struct class_14671a240 *)(*(ptr_u *)(((char *)(v2)) + v4)));
         if (v5 == NULL) break;
         v6 = sub_145102de0(v5, a2);
         if ((uint8_t)v6 != 0) {

@@ -12,8 +12,8 @@ void class_14619d8f0::vf16(void *a2)
     if (this->f0x25e_8 == 1 && this->f0x160_64 != 0) {
         sub_140593950(local_1c);
         if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_1c)   != 0) {
-            sub_14076c100(this, 1024);
-            sub_14076c100(this, 512);
+            sub_14076c100(((struct s_14050c330_0 *)(this)), 1024);
+            sub_14076c100(((struct s_14050c330_0 *)(this)), 512);
         }
     }
     return;

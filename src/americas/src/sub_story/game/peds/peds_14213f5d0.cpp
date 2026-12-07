@@ -43,7 +43,7 @@ int32_t sub_14213f5d0(struct s_14213f5d0_0 *a1, struct s_14213f5d0_1 *a2)
     if ((int32_t)v4->f0x2a20_32 >= 0 && v4->f0x2a28_8 != 1) {
         return 0;
     }
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)((void *)v4 + 0x2a30))) & 7) == 0 || (int32_t)v4->f0x2a4c_32 < 0 || (int32_t)v4->f0x2a44_32 < 0 || v4->f0x2a50_8 != 0) {
+    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)(((char *)((void *)v4)) + 0x2a30))) & 7) == 0 || (int32_t)v4->f0x2a4c_32 < 0 || (int32_t)v4->f0x2a44_32 < 0 || v4->f0x2a50_8 != 0) {
         return v2;
     }
     return 0;

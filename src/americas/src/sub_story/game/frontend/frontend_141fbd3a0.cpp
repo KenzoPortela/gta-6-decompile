@@ -16,7 +16,7 @@ uint64_t class_146317ad0::vf16(struct s_140591190_1 *a2)
     uint64_t local_40;
     uint8_t local_38[32];
 
-    sub_140591190(this, a2);
+    sub_140591190(((struct s_14050c330_0 *)(this)), a2);
     VCALL(a2, 1)(a2, local_38);
     sub_140591240(&local_44);
     v1 = *(uint32_u *)local_38;
@@ -26,7 +26,7 @@ uint64_t class_146317ad0::vf16(struct s_140591190_1 *a2)
         *(ptr_u *)&local_38[16] = (void *)sub_1401167b0;
         local_40 = (uint64_t)this;
         *(ptr_u *)&local_38[24] = (void *)sub_140004380;
-        v2 = sub_142a2d420(this, local_38);
+        v2 = sub_142a2d420(this, ((uint64_t)(local_38)));
         this->f0x1f0_32 = 0xffffffff;
     } else {
         v2 = v1;

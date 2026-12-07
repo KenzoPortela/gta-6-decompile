@@ -658,8 +658,8 @@ void sub_14242a590(uint32_t a1, uint32_t a2, uint64_t a3, uint64_t a4, uint64_t 
                     v177 = (void *)sub_144febb80(local_94a8);
                     local_9a18 = v176;
                     local_9a08 = v175;
-                    sub_1451ae4b0(v177, &local_9a08, &local_9a18, 0);
-                    sub_144f64030(local_94a8, v138, 0, 0);
+                    ((void (*)(FD_ANYARGS))sub_1451ae4b0)(v177, &local_9a08, &local_9a18, 0);
+                    ((void (*)(FD_ANYARGS))sub_144f64030)(local_94a8, v138, 0, 0);
                     sub_1400d0610(local_94a8, 1);
                     *(uint64_u *)&local_8e78[48] = 128;
                     *(uint32_u *)&local_9008[388] = 0;

@@ -17,7 +17,7 @@ struct class_1461b7e30 *sub_142339170(void)
 {
     struct class_1461b7e30 *v1;
 
-    v1 = (struct class_1461b7e30 *)sub_144d9c160(128, 8);
+    v1 = (struct class_1461b7e30 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(128, 8);
     if (v1 != NULL) {
         ((struct class_1461b7e30 *)(v1))->ctor();
     }
@@ -56,31 +56,31 @@ struct class_1461b7e30 *class_1461b7e30::ctor()
 {
     ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)this))->ctor();
     this->f0x40_64 = 0;
-    this->vt = (void *)&g_1461b7e30;
+    this->vt = ((struct class_1461b7e30_vtbl *)((void *)&g_1461b7e30));
     this->f0x8_64 = (uint64_t)&g_1461b7ec8;
     this->f0x10_64 = (uint64_t)&g_1461b7ed8;
     this->f0x18_64 = (uint64_t)&g_1461b7ee8;
     this->f0x20_64 = (uint64_t)&g_1461b7ef8;
     this->f0x28_64 = (uint64_t)&g_1461b7f08;
-    *(uint64_u *)((void *)this + 72) = 0xffffffff00000000;
-    *(uint64_u *)((void *)this + 80) = 0xffffffff;
+    *(uint64_u *)(((char *)((void *)this)) + 72) = 0xffffffff00000000;
+    *(uint64_u *)(((char *)((void *)this)) + 80) = 0xffffffff;
     this->f0x58_32 = 0;
     this->f0x70_64 = 0;
-    *(uint128_u *)((void *)this + 96) = 0;
-    sub_1405d1570((void *)this + 120);
+    *(uint128_u *)(((char *)((void *)this)) + 96) = 0;
+    sub_1405d1570(((char *)((void *)this)) + 120);
     return this;
 }
 
 uint64_t sub_1423392c0(void *a1, uint32_t a2)
 {
-    return ((struct class_1461b7e30 *)((struct class_1461b7e30 *)((uint64_t)a1 - 40)))->deleting_dtor(a2);
+    return ((uint64_t)(((struct class_1461b7e30 *)((struct class_1461b7e30 *)((uint64_t)a1 - 40)))->deleting_dtor(a2)));
 }
 
 struct class_1461b7e30 *class_1461b7e30::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 128);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 128);
     }
     return this;
 }
@@ -89,7 +89,7 @@ void class_1461b7e30::dtor()
 {
     void *v1, *v2, *v3;
 
-    this->vt = (void *)&g_1461b7e30;
+    this->vt = ((struct class_1461b7e30_vtbl *)((void *)&g_1461b7e30));
     this->f0x8_64 = (uint64_t)&g_1461b7ec8;
     this->f0x10_64 = (uint64_t)&g_1461b7ed8;
     this->f0x18_64 = (uint64_t)&g_1461b7ee8;

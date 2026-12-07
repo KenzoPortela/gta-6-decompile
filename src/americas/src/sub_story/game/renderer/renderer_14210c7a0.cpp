@@ -14,7 +14,7 @@ int32_t class_14666a670::vf28()
     if (v1 == NULL) {
         v2 = 1;
     } else {
-        v2 = (*(uint32_u *)(sub_144db6340(v1->f0x9c_32) + 1696) >> 2) & 1;
+        v2 = (*(uint32_u *)(((char *)(sub_144db6340(v1->f0x9c_32))) + 1696) >> 2) & 1;
     }
     return v2;
 }

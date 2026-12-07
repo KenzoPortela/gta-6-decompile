@@ -19,7 +19,7 @@ int8_t class_14662deb0::vf24()
         if (f32_lessgreater(v2, 0.0f) || v3) {
             v1 = 0;
         } else {
-            v4 = sub_144da31b0((void *)this + 104);
+            v4 = sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 104)));
             v1 = v4 == 0;
         }
     }

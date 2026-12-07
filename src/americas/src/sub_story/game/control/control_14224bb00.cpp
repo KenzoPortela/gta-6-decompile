@@ -11,5 +11,5 @@ uint64_t class_14619a940::vf11(struct s_140231120_60 *a2)
     uint32_t v1;
 
     v1 = a2->f0x140_32;
-    return sub_1416c3360(sub_142a73190(), v1);
+    return ((uint64_t)(sub_1416c3360(sub_142a73190(), v1)));
 }

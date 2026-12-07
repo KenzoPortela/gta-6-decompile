@@ -9,5 +9,5 @@
 
 struct s_14032b530_0 *class_1463ddc10::vf13()
 {
-    return (struct s_144ff03c0_16 *)sub_144ff02e0(this, 1, sub_1415b4aa0, 0, 0);
+    return (struct s_144ff03c0_16 *)sub_144ff02e0(((struct class_1463dd760 *)(this)), 1, ((uint64_t)(sub_1415b4aa0)), 0, 0);
 }

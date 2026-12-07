@@ -109,7 +109,7 @@ void sub_141e28400(void)
             if (v13 != NULL) {
                 sub_144d9c130(v13);
             }
-            sub_144d9c130(v9, 32);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 32);
         } else {
             v19 = *(uint32_u *)&g_14a95165c;
             if (v19 == *(uint32_u *)&g_14a951658) {

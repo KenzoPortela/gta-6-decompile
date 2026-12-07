@@ -15,14 +15,14 @@ struct class_1461d2930 *class_1461d2930::vf0(uint32_t a2)
     struct s_141f712e0_32 *v4;
     bool v13;
 
-    this->vt = (void *)&g_1461d2930;
+    this->vt = ((struct class_1461d2930_vtbl *)((void *)&g_1461d2930));
     this->f0x1390_64 = 16;
     v1 = this->f0x84_32;
     if (v1 != 0) {
         v2 = (uint64_t)v1 * 304;
         v3 = 0;
         do {
-            *(uint64_u *)((void *)this + v3 + 144) = 4;
+            *(uint64_u *)(((char *)((void *)this)) + v3 + 144) = 4;
             v3 = v3 + 304;
         } while (v2 != v3);
     }
@@ -31,7 +31,7 @@ struct class_1461d2930 *class_1461d2930::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v4 = *(ptr_u *)&g_1499fc8f8;
+    v4 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499fc8f8));
     v5 = ((uint64_t)this - v4->f0x0_64) / v4->f0x8_32;
     v6 = v4->f0x20_64;
     v7 = ((*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & 0x7f000000) | v5) + 0x1000000;

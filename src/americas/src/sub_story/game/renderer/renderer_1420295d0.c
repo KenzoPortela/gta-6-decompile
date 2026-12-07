@@ -80,7 +80,7 @@ int32_t sub_1420295d0(void *a1, uint32_t a2)
         return 0;
     }
     v12 = (struct s_144f3ea40_0 *)v1->f0x650_64;
-    v13 = (struct s_1420295d0_34 *)sub_1452dd690(v12, 142);
+    v13 = (struct s_1420295d0_34 *)((uint64_t (*)(FD_ANYARGS))sub_1452dd690)(v12, 142);
     if (v13 == NULL) {
         v14 = (struct s_1420295d0_35 *)sub_144f3ea40(v12, 427);
         if (v14 == NULL) {

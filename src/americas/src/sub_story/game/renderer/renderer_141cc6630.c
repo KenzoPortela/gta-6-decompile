@@ -71,7 +71,7 @@ void sub_141cc6630(struct class_146660100 *a1, struct s_141cc6630_1 *a2)
     v10 = v9->f0xbc_32;
     if ((v10 >> 16) & 1) {
         v11 = a1->f0x1a0_32;
-        if ((uint8_t)sub_14501bbd0(v11, a1->f0x1f0_8, 255)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_14501bbd0)(v11, a1->f0x1f0_8, 255)   == 0) {
             v12 = v10;
         } else {
             v13 = v11 & 0x1ffff;

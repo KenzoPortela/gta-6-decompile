@@ -8,7 +8,7 @@
 struct class_146209118 *class_146209118::ctor_12()
 {
     this->ctor_14();
-    this->vt = (void *)&g_146209118;
+    this->vt = ((struct class_146209118_vtbl *)((void *)&g_146209118));
     if (this->f0x18_16 < 103) {
         __trap("bp");
     }

@@ -63,7 +63,7 @@ uint64_t sub_141cb6480(void *a1)
         v9 = 0;
         v10 = NULL;
     } else {
-        v11 = (uint32_t)sub_140048a50(v8->f0x0_64, v8->f0x8_64);
+        v11 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_140048a50)(v8->f0x0_64, v8->f0x8_64);
         v10 = (void *)sub_144f97130((v11 + 3) & 0xfffffffc);
         sub_1451d2260(v8, v10, v11);
         sub_140048b50(v8);

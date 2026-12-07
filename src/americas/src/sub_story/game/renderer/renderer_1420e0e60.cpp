@@ -17,7 +17,7 @@ int32_t class_146619d50::vf4(struct s_1420e0e60_1 *a2)
 
     v1 = (struct s_1420e0e60_32 *)a2->f0xe0_64;
     if (v1 == NULL) {
-        v2 = (struct s_1420e0e60_33 *)sub_144e6ea00(a2, this->f0x10_32);
+        v2 = (struct s_1420e0e60_33 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
         if (v2 == NULL) {
             return 0;
         }

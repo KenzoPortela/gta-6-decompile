@@ -27,10 +27,10 @@ void *class_1461cc3a0__vf1(uint64_t a1, void *a2)
 
 struct class_1461cc3a0 *class_1461cc3a0::vf4(uint32_t a2)
 {
-    sub_144fb0750(this->f0x20_64);
-    sub_144fb0750(this->f0x10_64);
+    sub_144fb0750(((void *)(this->f0x20_64)));
+    sub_144fb0750(((void *)(this->f0x10_64)));
     if (a2 != 0) {
-        sub_144d9c130(this, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 48);
     }
     return this;
 }

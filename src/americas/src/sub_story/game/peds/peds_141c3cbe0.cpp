@@ -30,12 +30,12 @@ int32_t class_146619b70::vf4(struct s_14004dc20_0 *a2)
     if (v3 != NULL) {
         v4 = (struct s_141c3cbe0_34 *)sub_144f3e9a0(v3->f0x9c_32, 0, 0xffffffff);
         if (v4 != NULL) {
-            v5 = sub_1413dadb0(v4->f0x138_64, v4->f0x140_16);
+            v5 = sub_1413dadb0(((void *)(v4->f0x138_64)), v4->f0x140_16);
             rdi = (rdi & 0xffffffffffffff00) | 1;
             if ((uint32_t)v5 != 0) {
                 return rdi;
             }
-            if ((uint8_t)sub_141c3cc80(v4->f0x1e0_64) != 0) {
+            if ((uint8_t)sub_141c3cc80(((struct class_146628a10 *)(v4->f0x1e0_64))) != 0) {
                 return rdi;
             }
         }

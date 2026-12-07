@@ -30,7 +30,7 @@ uint64_t class_1466cad90::vf30()
                 }
             }
         }
-        *(uint128_u *)((void *)v1 + 8) = 0;
+        *(uint128_u *)(((char *)((void *)v1)) + 8) = 0;
         v5 = (struct s_142137a20_34 *)self->f0x1b0_64;
         if (v5 != NULL) {
             v6 = atomic_add32((uint64_t)&v5->f0x8_32, 0xffffffff);
@@ -55,6 +55,6 @@ uint64_t class_1466cad90::vf30()
             }
         }
     }
-    *(uint128_t *)((void *)self + 528) = 0;
-    return sub_1408ff6b0(self);
+    *(uint128_t *)(((char *)((void *)self)) + 528) = 0;
+    return sub_1408ff6b0(((struct class_14632f570 *)(self)));
 }

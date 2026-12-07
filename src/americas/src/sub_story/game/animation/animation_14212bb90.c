@@ -33,7 +33,7 @@ int32_t sub_14212bb90(struct class_1466988f0 *a1, struct s_14212bb90_1 *a2)
     v4 = *(ptr_u *)(sub_144f62370(*(uint64_u *)(a2->f0x3b30_64 + 8)) + 144);
     v5 = v4->f0x911_8;
     if (v5 != 255) {
-        sub_1448ef610(a2, (void *)v4 + (uint64_t)v5 * 112 + 896, (void *)v3 + 44, local_34,   &v6);
+        ((void (*)(FD_ANYARGS))sub_1448ef610)(a2, (void *)v4 + (uint64_t)v5 * 112 + 896, (void *)v3 + 44, local_34,   &v6);
         v7 = v5;
     } else {
         if (((uint8_t)v2 & 1) != 0 || v3->f0x190_8 == 0) {

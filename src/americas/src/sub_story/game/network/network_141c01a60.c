@@ -359,7 +359,7 @@ void sub_141c01a60(struct s_141c01a60_0 *a1)
                                 *(uint32_u *)&local_138[8] = v67;
                                 *(uint32_u *)&local_138[16] = v63;
                                 if (v60 == 0) {
-                                    sub_1455db994(0);
+                                    ((void (*)(FD_ANYARGS))sub_1455db994)(0);
                                     v68 = *(v256_u *)local_188;
                                     v69 = *(v256_u *)&local_188[16];
                                     v70 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
@@ -486,7 +486,7 @@ L_b103:
         do {
             v105 = (struct s_141c01a60_63 *)v104->f0x70_64;
             sub_142f7c310((void *)v104 + 8);
-            sub_144d9c130(v104, 120);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v104, 120);
             v101 = v101 - 1;
             v104 = v105;
         } while (v104 != NULL);

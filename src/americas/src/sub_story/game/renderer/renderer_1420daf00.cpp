@@ -8,7 +8,7 @@
 struct class_1465fa6f0 *class_1465fa6f0::ctor()
 {
     ((struct class_1465fb480 *)((struct class_1465fb480 *)this))->ctor();
-    this->vt = (void *)&g_1465fa6f0;
+    this->vt = ((struct class_1465fa6f0_vtbl *)((void *)&g_1465fa6f0));
     this->f0x100_64 = 0x1000000000000;
     this->f0x144_32 = 0;
     this->f0x148_16 = this->f0x148_16 | 0x7ff;
@@ -21,7 +21,7 @@ struct class_1465fa6f0 *class_1465fa6f0::ctor()
     this->f0x16c_64 = 0xffffffff00000000;
     this->f0x164_64 = 0x451c4000;
     this->f0x17c_32 = 0;
-    *(uint128_u *)((void *)this + 340) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 340) = 0;
     this->f0x181_16 = 0;
     return this;
 }

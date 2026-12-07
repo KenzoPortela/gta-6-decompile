@@ -65,7 +65,7 @@ void sub_141d17c90(struct s_141d17c90_0 *a1, uint64_t a2)
         local_168 = 1;
         *(uint64_u *)&local_159[1] = 0;
         *(ptr_u *)&local_159[9] = a1;
-        sub_141785bf0(&local_168);
+        sub_141785bf0(((struct s_141785bf0_0 *)(&local_168)));
         sub_141785c80(a1);
         sub_145edb9d0(a1);
         sub_145cc3030(a1);
@@ -144,7 +144,7 @@ void sub_141d17c90(struct s_141d17c90_0 *a1, uint64_t a2)
         } else if (v30 != 0x80004000) {
             *(v256_u *)local_b8 = v256(0, 0, 0, 0);
         } else {
-            v32 = (void *)sub_142b02290(a1);
+            v32 = (void *)sub_142b02290(((struct s_14057b330_32 *)(a1)));
             v33 = *(v256_u *)&local_159[97];
             if (v32 == NULL) {
                 v17 = trunc128_256(v33);
@@ -186,7 +186,7 @@ void sub_141d17c90(struct s_141d17c90_0 *a1, uint64_t a2)
         v38 = concat256_128(v_truncsats32to16x8(v_sgt64x4(*(v256_u *)&local_b8[64], v256(0, 0, 0, 0))), v_truncsats32to16x8(v_sgt64x4(concat256_128(v10, v17), v256(0, 0, 0, 0))));
         v39 = v_shuffle64x4(v38, v38, 0, 2, 1, 3);
         v40 = movemask32x8(v_shuffle64x4(v39, v39, 0, 2, 1, 3));
-        sub_142672ed0(a1, v29, (v40 & 0x40) >> 6, 1, (v40 & 2) >> 1, (v40 & 0x20) >> 5, v40 >> 7, local_b8);
+        sub_142672ed0(a1, v29, (v40 & 0x40) >> 6, 1, (v40 & 2) >> 1, (v40 & 0x20) >> 5, v40 >> 7, ((uint64_t)(local_b8)));
         v41 = *(uint64_u *)&local_159[81];
         if (v41 != 0) {
             ((fn_t)v41)((uint64_t)local_159 & 0xfffffffffffffff0);
@@ -282,8 +282,8 @@ void sub_141d17c90(struct s_141d17c90_0 *a1, uint64_t a2)
         *(uint8_t *)&local_159[45] = 1;
     } else if (v68 == 0) goto L_b40;
     v78 = v_truncsats32to16x4(v_sgt64x2(v17, 0));
-    sub_141c2afe0(&local_168, (uint8_t)(v_truncsats32to16x4(((uint128_t)v78 << 64) | v78) >> 16) & 1);
-    v79 = *(ptr_u *)&local_159[25];
+    sub_141c2afe0(((struct s_141733170_1 *)(&local_168)), (uint8_t)(v_truncsats32to16x4(((uint128_t)v78 << 64) | v78) >> 16) & 1);
+    v79 = ((struct s_1400016d0_33 *)(*(ptr_u *)&local_159[25]));
     if (v79 != NULL) {
         sub_1450cb0e0(v79, &local_159[25]);
     }
@@ -324,8 +324,8 @@ L_b40:
         sub_142035e20(a1);
         return;
     }
-    sub_1409aa770(&local_168);
-    v82 = *(ptr_u *)&local_159[25];
+    sub_1409aa770(((struct s_1409aa530_1 *)(&local_168)));
+    v82 = ((struct s_1400016d0_33 *)(*(ptr_u *)&local_159[25]));
     if (v82 == NULL) {
         sub_142035e20(a1);
         return;

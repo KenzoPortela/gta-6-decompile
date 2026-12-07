@@ -64,7 +64,7 @@ int32_t sub_1422d3170(struct s_1422d3170_0 *a1, uint32_t a2, uint32_t a3, uint8_
     }
     if (v2 == a1->f0x28_32) {
         v17 = v2 >> 1;
-        sub_145c9c180((void *)a1 + 40, (v2 > 1 ? v17 : 1) + v2, (uint8_t)v17);
+        ((void (*)(FD_ANYARGS))sub_145c9c180)((void *)a1 + 40, (v2 > 1 ? v17 : 1) + v2, (uint8_t)v17);
         v18 = a1->f0x2c_32;
         v3 = (void *)a1->f0x30_64;
         v4 = (uint32_t)v4;

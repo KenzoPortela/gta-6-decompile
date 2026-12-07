@@ -97,7 +97,7 @@ void sub_141cb3070(struct s_141cb3070_0 *a1, uint32_t a2, uint32_t a3)
         goto L_b13;
     }
     ((struct class_1462e6510 *)((struct class_1462e6510 *)a1))->class_14633e180__vf64_off1(3);
-    if ((uint8_t)sub_145ea6940(a1->f0xf0_64) == 0) {
+    if ((uint8_t)sub_145ea6940(((struct class_146568df0 *)(a1->f0xf0_64))) == 0) {
         sub_140ae0b10(a1, 0);
     }
 L_b13:

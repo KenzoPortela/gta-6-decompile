@@ -40,8 +40,8 @@ void *class_14653e240::vf20(void *a2, struct s_14002cd70_0 *a3, void *a4, uint32
             v3 = (struct s_142089ba0_33 *)sub_144e98ba0(v1->f0x9c_32);
             if (v3 != NULL && (v3->f0x10_8 & 0x20) != 0) {
                 v4 = a5;
-                sub_1409b4560(&local_58, *(uint64_u *)((this->f0x8_64 & 0xfffffffffffffff0) + 56), v4);
-                sub_141237900(&local_48, *(uint64_u *)((this->f0x8_64 & 0xfffffffffffffff0) + 56), v4);
+                sub_1409b4560(&local_58, ((struct s_14002cd70_0 *)(*(uint64_u *)((this->f0x8_64 & 0xfffffffffffffff0) + 56))), v4);
+                sub_141237900(&local_48, ((struct s_14002cd70_0 *)(*(uint64_u *)((this->f0x8_64 & 0xfffffffffffffff0) + 56))), v4);
                 v5 = local_48;
                 v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
                 v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));

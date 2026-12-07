@@ -42,7 +42,7 @@ int8_t sub_14226ed40(struct s_14226ed40_0 *a1, void *a2)
         v2 = (void *)v1->f0x18_64;
         v3 = VCALL(v2, 0)(v2, 0xc31e8875);
         if ((uint8_t)v3 != 0) {
-            v4 = *(uint128_t *)(v2 + 48);
+            v4 = *(uint128_t *)(((char *)(v2)) + 48);
             *(uint128_t *)a2 = v_fadd32x4(v4, v4);
             return 1;
         }

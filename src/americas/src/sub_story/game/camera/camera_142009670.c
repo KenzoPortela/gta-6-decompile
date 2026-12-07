@@ -61,5 +61,5 @@ L_b4:
     *(uint8_t *)&g_1480129de = v13;
     *(uint8_t *)&g_1480129df = v13;
     *(uint8_t *)&g_1480129e0 = v14 != 2 ? 0 : v15;
-    sub_140831510(v13); return;
+    ((void (*)(FD_ANYARGS))sub_140831510)(v13); return;
 }

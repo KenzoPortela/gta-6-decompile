@@ -21,7 +21,7 @@ float sub_1420ac830(struct s_1420ac830_0 *a1)
     do {
         v6 = v5 + 4;
         if (*(uint32_u *)v5 == 0x1e720953) {
-            sub_145270e30(v6, 0,   &v7);
+            ((uint64_t (*)(FD_ANYARGS))sub_145270e30)(v6, 0,   &v7);
             return (float)as_f64((uint64_t)v7);
         }
         v5 = v6;

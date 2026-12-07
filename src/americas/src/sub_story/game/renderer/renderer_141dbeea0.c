@@ -43,5 +43,5 @@ uint64_t sub_141dbeea0(uint64_t a1)
     }
     sub_1458207f0(a1);
     *(uint32_u *)&g_14692cf48 = 0xffffffff;
-    return sub_145ebd8f0();
+    return ((uint64_t (*)(FD_ANYARGS))sub_145ebd8f0)();
 }

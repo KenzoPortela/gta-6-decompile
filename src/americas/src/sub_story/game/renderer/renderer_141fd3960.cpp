@@ -17,7 +17,7 @@ int32_t class_14634d550::vf28()
     void *v6;
     uint8_t local_24[4];
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = this->f0x10_64 + 156;
     v2 = *(uint32_u *)v1;
     if ((uint8_t)sub_144f474e0(v2, 0) != 0) {

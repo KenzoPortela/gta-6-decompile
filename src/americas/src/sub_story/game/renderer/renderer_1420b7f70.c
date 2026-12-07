@@ -23,7 +23,7 @@ void sub_1420b7f70(struct class_1465b6020 *a1, struct s_1420b7f70_1 *a2)
             v4 = 0x3dcccccd;
             v5 = v2;
         } else {
-            sub_14501aca0(0x909c5d2c, 0.0f,   &v4);
+            ((int8_t (*)(FD_ANYARGS))sub_14501aca0)(0x909c5d2c, 0.0f,   &v4);
             v5 = a2->f0x9c_32;
         }
         v6 = insert128(v4, as_u32(as_f32((uint32_t)v4) + v1), 0, 32);
@@ -38,7 +38,7 @@ void sub_1420b7f70(struct class_1465b6020 *a1, struct s_1420b7f70_1 *a2)
     if ((v3 & 1) == 0) {
         v7 = 0x3dcccccd;
     } else {
-        sub_14501aca0(0x4d3acd61, 0.0f,   &v7);
+        ((int8_t (*)(FD_ANYARGS))sub_14501aca0)(0x4d3acd61, 0.0f,   &v7);
     }
     v6 = insert128(v7, as_u32(as_f32((uint32_t)v7) + as_f32((uint32_t)v6)), 0, 32);
     a1->f0xc0_32 = ~insert128(v6, (uint32_t)-(int32_t)(as_f32((uint32_t)v6) < 0.0f), 0, 32) & insert128(0x42c80000, as_u32(f32_min_x86(100.0f, as_f32((uint32_t)v6))), 0, 32);

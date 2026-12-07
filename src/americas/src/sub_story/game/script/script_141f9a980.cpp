@@ -14,7 +14,7 @@ int32_t class_14629bf60::vf8()
     struct s_141f9a980_32 *v1;
     uint64_t v2;
 
-    v1 = (struct s_141f9a980_32 *)sub_145245780(this);
+    v1 = (struct s_141f9a980_32 *)sub_145245780(((struct class_14626b050 *)(this)));
     if (v1 != NULL) {
         v2 = sub_1454387b0(v1->f0x9c_32);
         if ((uint8_t)v2 != 0) {

@@ -14,7 +14,7 @@ uint64_t class_1465cc3e0::vf7()
     uint64_t v5, v6;
     struct s_1420c0f90_34 *v7;
 
-    VCALL(&self->f0x18_64, 1)((void *)self + 24, self, *(uint32_u *)&g_149aa0608, 0);
+    VCALL(&self->f0x18_64, 1)(((char *)((void *)self)) + 24, self, *(uint32_u *)&g_149aa0608, 0);
     v1 = (struct s_1420c0f90_32 *)self->f0x10_64;
     if (v1 == NULL) {
         return (uint64_t)v1;
@@ -27,7 +27,7 @@ uint64_t class_1465cc3e0::vf7()
         v5 = (uint64_t)v3 << 3;
         v6 = 0;
         do {
-            v7 = *(ptr_u *)(v4 + v6);
+            v7 = ((struct s_1420c0ea0_34 *)(*(ptr_u *)(((char *)(v4)) + v6)));
             if (v7 == NULL) goto continue_b6;
             v1 = (struct s_1420c0f90_32 *)VCALL(v7, 0)(v7, 0x715b8007);
             if ((uint8_t)(uint64_t)v1 == 0) goto continue_b6;
@@ -36,7 +36,7 @@ uint64_t class_1465cc3e0::vf7()
                 v1 = (struct s_1420c0f90_32 *)((fn_t)v1)(((uint64_t)v7 + 95) & 0xfffffffffffffff0);
             }
             v7->f0x78_64 = 0;
-            *(uint128_u *)((void *)v7 + 104) = 0;
+            *(uint128_u *)(((char *)((void *)v7)) + 104) = 0;
             return (uint64_t)v1;
         continue_b6:
             v6 = v6 + 8;

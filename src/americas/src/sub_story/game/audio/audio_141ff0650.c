@@ -20,7 +20,7 @@ void sub_141ff0650(struct s_140754ea0_0 *a1, uint16_t a2, struct s_141ff0650_2 *
     if ((uint8_t)sub_140754e70(a1) == 0 && a3->f0x30_8 == 3 && (a2 >> 9) & 1) {
         if (as_f32((uint32_t)sub_1404c8310(a3)) > 0.0f) {
             sub_141fc7af0(a3, 0);
-            sub_14088b860(a3,   &v1);
+            ((void (*)(FD_ANYARGS))sub_14088b860)(a3,   &v1);
             sub_14191d9b0(a3, v1, 0);
             sub_142b84670(a3);
             sub_143bb59c0(a3);

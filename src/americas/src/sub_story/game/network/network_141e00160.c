@@ -97,7 +97,7 @@ void sub_141e00160(void)
             if (v13 == NULL) goto continue_b14;
             do {
                 v14 = (struct s_141e00160_36 *)v13->f0x8_64;
-                sub_144d9c130(v13, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v13, 16);
                 v13 = v14;
             } while (v13 != NULL);
             v12 = v9->f0x10_32;
@@ -109,7 +109,7 @@ void sub_141e00160(void)
     if (v15 != 0) {
         sub_144d9c130(v15);
     }
-    sub_144d9c130(v9, 48);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 48);
     *(uint64_u *)&g_149e40d38 = 0;
     return;
 }

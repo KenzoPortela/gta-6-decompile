@@ -189,13 +189,13 @@ void sub_1421c1c80(void)
     *(uint32_u *)&g_1471277c8 = 0;
     if (v2 != NULL) {
         sub_1421b9400(v2);
-        sub_144d9c130(v2, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 56);
     }
     v3 = *(ptr_u *)&g_149975388;
     *(uint64_u *)&g_149a631e0 = 0;
     if (v3 != NULL) {
         sub_14580d500(v3);
-        sub_144d9c130(v3, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 64);
     }
     *(uint64_u *)&g_149975388 = 0;
     return;

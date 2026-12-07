@@ -24,14 +24,14 @@ uint64_t class_1461b65a0::vf10(void *a2)
     if (v1 != local_20) {
         return v1;
     }
-    v2 = (struct s_14066a890_0 *)sub_1422af170(sub_14530dc70(this->f0x30_64));
+    v2 = (struct s_14066a890_0 *)sub_1422af170(sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64))));
     if (v2 == NULL) {
         return (uint64_t)v2;
     }
     if (this->f0x175_8 != 1) {
-        sub_140b84d20(v2, this->f0x168_64);
+        sub_140b84d20(v2, ((void *)(this->f0x168_64)));
     } else {
-        sub_1422dd890(v2, this->f0x160_32);
+        sub_1422dd890(((struct class_1461a2c90 *)(v2)), this->f0x160_32);
     }
     v2 = (struct s_14066a890_0 *)sub_14076c100(v2, 1536);
     return (uint64_t)v2;

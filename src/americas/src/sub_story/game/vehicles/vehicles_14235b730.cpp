@@ -18,10 +18,10 @@ void sub_14235b730(struct s_14235b730_0 *a1)
     uint8_t local_20[16];
 
     ((struct class_1461969b0 *)((struct class_1461969b0 *)local_20))->ctor(a1);
-    v1 = *(uint32_u *)(sub_14530dc70(a1->f0x30_64) + 128);
+    v1 = *(uint32_u *)(((char *)(sub_14530dc70(((struct s_140669d40_32 *)(a1->f0x30_64))))) + 128);
     sub_144ec8b40();
     v2 = (struct s_14583ef00_0 *)sub_1411407a0();
     local_24 = v1;
-    sub_14583ef00(v2, local_20, &local_24);
+    sub_14583ef00(v2, ((uint64_t)(local_20)), &local_24);
     return;
 }

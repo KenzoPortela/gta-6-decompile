@@ -13,8 +13,8 @@ uint64_t class_1466d9f80::vf30()
 
     v1 = (struct s_140482540_0 *)this->f0x190_64;
     if (v1 != NULL) {
-        sub_1454d6430((void *)this + 400, 0);
+        sub_1454d6430(((char *)((void *)this)) + 400, 0);
         sub_140482540(v1);
     }
-    return sub_1408ff6b0(this);
+    return sub_1408ff6b0(((struct class_14632f570 *)(this)));
 }

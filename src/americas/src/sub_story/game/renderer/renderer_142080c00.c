@@ -20,7 +20,7 @@ int8_t sub_142080c00(struct s_142080c00_0 *a1)
     if (((v1 == NULL) | v2) == 0) {
         v3 = v1->f0x30_32;
         if (((uint32_t)28 >> (v3 & 0x1f)) & 1) {
-            rax = sub_144fe47a0(v1, 28);
+            rax = ((uint64_t (*)(FD_ANYARGS))sub_144fe47a0)(v1, 28);
             if (rax != 0) {
                 return 0;
             }

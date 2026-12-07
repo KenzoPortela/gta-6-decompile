@@ -690,7 +690,7 @@ int32_t sub_1422e27e0(void *a1, uint64_t a2, void *a3)
     uint32_t v2, v3;
 
     if (((a1 != NULL) & (a2 != 0)) != 0) {
-        sub_144fc2180(0, a1,   &v1);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a1,   &v1);
         if (*(uint32_u *)a3 == (uint32_t)v1) {
             return 1;
         }

@@ -18,14 +18,14 @@ int32_t class_1465e2860::vf11(struct s_1420c85c0_1 *a2)
     if (v1 == 0.0f) {
         return v2;
     }
-    v3 = (uint16_t)sub_14536c1f0(*(uint64_u *)(a2->f0x3b30_64 + 16));
+    v3 = (uint16_t)sub_14536c1f0(((void *)(*(uint64_u *)(a2->f0x3b30_64 + 16))));
     if (v3 == 1) {
         return v2;
     }
     v4 = (int32_t)v3 - 2;
     v5 = 0;
     for (;;) {
-        v6 = *(float_u *)((void *)this + ((int64_t)(int32_t)v5 << 3) + 60);
+        v6 = *(float_u *)(((char *)((void *)this)) + ((int64_t)(int32_t)v5 << 3) + 60);
         v2 = 0.0f == v6;
         v7 = f32_unordered(v6, 0.0f);
         if (f32_lessgreater(v6, 0.0f) || v7) break;

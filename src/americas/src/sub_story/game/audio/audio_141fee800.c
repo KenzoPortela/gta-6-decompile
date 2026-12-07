@@ -11,6 +11,6 @@ void sub_141fee800(void)
     v1 = *(uint16_u *)&g_147f02688;
     *(uint64_u *)local_10 = *(uint64_u *)&g_147f02680;
     *(uint32_u *)&local_10[8] = v1;
-    sub_14044d9e0(local_10, (uint8_t)v1);
+    ((void (*)(FD_ANYARGS))sub_14044d9e0)(local_10, (uint8_t)v1);
     return;
 }

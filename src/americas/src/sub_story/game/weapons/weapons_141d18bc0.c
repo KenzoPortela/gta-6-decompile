@@ -104,7 +104,7 @@ int32_t sub_141d18bc0(struct s_141d18bc0_0 *a1, struct s_141d18bc0_1 *a2)
         }
         v30 = v25->f0x1c_32;
         v31 = (void *)v25->f0x20_64;
-        v32 = sub_144dd7660(*(uint32_u *)(v31 + v29 * v30 + 64), 2, 255);
+        v32 = ((int8_t (*)(FD_ANYARGS))sub_144dd7660)(*(uint32_u *)(v31 + v29 * v30 + 64), 2, 255);
         v33 = a2->f0x60_64;
         v34 = v27 & v33;
         if (v34 >= v28) {

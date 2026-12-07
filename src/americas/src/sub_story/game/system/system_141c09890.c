@@ -162,7 +162,7 @@ int8_t sub_141c09890(struct s_141c09890_0 *a1)
         v19 = 0;
     } else {
         v20 = (uint32_t)(((uint64_t)v17 << 1) + 15) & 0xfffffff0;
-        __chkstk(0);
+        ((void (*)(FD_ANYARGS))__chkstk)(0);
         v19 = v14 - v20;
         v21 = (void *)(v11->f0x28_64 + 72);
         v22 = 0;

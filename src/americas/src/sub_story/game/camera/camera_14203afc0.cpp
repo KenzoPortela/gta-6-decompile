@@ -36,7 +36,7 @@ void class_1465d21c0::vf4(struct s_1400095e0_32 *a2)
         }
         self->f0x8_32 = v1;
     }
-    memcpy(self->f0x10_64, v2, v3);
+    memcpy(((void *)(self->f0x10_64)), v2, v3);
     self->f0xc_32 = v1;
     return;
 }

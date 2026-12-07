@@ -22,7 +22,7 @@ struct s_141ca7ba0_16 *sub_141ca7ba0(void)
 
     v1 = (struct s_141ca7ba0_16 *)sub_140794050(0);
     if (v1 == NULL) {
-        v2 = *(ptr_u *)&g_1499fcb70;
+        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499fcb70));
         v3 = v2->f0x20_64;
         for (;;) {
             if ((uint32_t)v3 == 0x1fffe) break;
@@ -36,7 +36,7 @@ struct s_141ca7ba0_16 *sub_141ca7ba0(void)
                 *(uint32_u *)v9 = *(uint32_u *)v9 | v2->f0x30_32;
                 v10 = (void *)v2->f0x0_64;
                 if (v10 == NULL) break;
-                v1 = v10 + v2->f0x8_32 * (uint32_t)v3;
+                v1 = ((struct class_1465ad820 *)(((char *)(v10)) + v2->f0x8_32 * (uint32_t)v3));
                 if (v2->f0x18_64 != 0) {
                     sub_14004c030(v2, v1);
                 }

@@ -39,7 +39,7 @@ void sub_1420da4d0(struct s_1420da4d0_0 *a1, uint32_t a2)
             v5->f0x6_8 = v10;
             v5->f0x8_64 = 0;
             *(uint128_t *)((void *)v5 - 24) = 0;
-            v11 = (struct s_1409519a0_0 *)sub_144da31b0(v7, v10);
+            v11 = (struct s_1409519a0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144da31b0)(v7, v10);
             if (v11 != NULL) {
                 sub_1409519a0(v11, 1, 0x7585d45d);
             }

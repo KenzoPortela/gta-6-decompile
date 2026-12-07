@@ -31,8 +31,8 @@ uint64_t class_146685a80::vf44()
         v5 = v6;
     }
     v7 = (struct s_1421239f0_33 *)this->f0x48_64;
-    if ((uint8_t)sub_145359720(v3, v7, 4) == 0) {
-        if ((uint8_t)sub_145228e20(v7->f0x8_64, v7->f0x48_32, 4)   != 0) {
+    if ((uint8_t)sub_145359720(((struct s_14023e560_33 *)(v3)), v7, 4) == 0) {
+        if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_145228e20)(v7->f0x8_64, v7->f0x48_32, 4)   != 0) {
             this->f0x78_32 = v5 | 2;
         }
     }

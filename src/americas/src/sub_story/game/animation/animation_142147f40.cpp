@@ -19,10 +19,10 @@ uint64_t class_146712330::vf14(struct s_1400525e0_33 *a2)
         v2 = 5;
     } else {
         v3 = (struct s_144d9f880_0 *)VCALL(v1, 1)(v1);
-        if ((uint8_t)sub_144d9f880(v3, *(uint64_u *)&g_146dd9c58) != 0) {
+        if ((uint8_t)sub_144d9f880(v3, ((void *)(*(uint64_u *)&g_146dd9c58))) != 0) {
             v4 = *(ptr_u *)(this->f0x8_64 + 56);
             v5 = sub_140341f90(a2->f0x78_32, 0);
-            v2 = (uint64_t)((uint8_t)sub_143153170(v4 + 16, (uint16_t)v5) ^ 1) * 3 + 2;
+            v2 = (uint64_t)((uint8_t)sub_143153170(((char *)(v4)) + 16, (uint16_t)v5) ^ 1) * 3 + 2;
         } else {
             v2 = 0;
         }

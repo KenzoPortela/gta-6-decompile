@@ -34,7 +34,7 @@ int32_t class_14661e430::vf4(struct s_14004dc20_0 *a2)
         if (v5 == NULL) {
             v6 = 0;
         } else {
-            v6 = (uint32_t)sub_1405df8c0(v5->f0xb04_32, v5->f0xb08_64, local_21);
+            v6 = (uint32_t)sub_1405df8c0(v5->f0xb04_32, ((void *)(v5->f0xb08_64)), local_21);
         }
         v7 = this->f0x1c_32;
         v4 = (v6 & 0xffffffffffffff00) | (((int32_t)v6 >= (int32_t)this->f0x18_32) & (((int32_t)v6 <= v7) | (v7 < 0)));

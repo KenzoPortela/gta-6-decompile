@@ -185,7 +185,7 @@ L_b35:
                     if (v38 == 0) break;
                 }
             continue_b59:
-                sub_144d9c130(v26, 48);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v26, 48);
                 v23 = v23 - 1;
                 v26 = v27;
             } while (v26 != NULL);

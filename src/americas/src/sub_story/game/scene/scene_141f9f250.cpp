@@ -10,7 +10,7 @@ struct s_1400095e0_35 *class_146209ce0::vf101(struct s_140001440_32 *a2)
 {
     struct s_141f9f250_16 *v1;
 
-    v1 = *(ptr_u *)(sub_144da10f0(a2->f0x9c_32) + 1616);
+    v1 = ((struct s_1400095e0_35 *)(*(ptr_u *)(sub_144da10f0(a2->f0x9c_32) + 1616)));
     if (v1->f0x20_64 != 0) {
         this->f0x14_32 = 0;
     }

@@ -17,7 +17,7 @@ int32_t sub_141fe91a0(struct s_141fe91a0_0 *a1, uint64_t a2)
         if (v1 != 2) {
             v2 = v1;
         } else {
-            v2 = sub_1400947e0(&local_10,   &v3);
+            v2 = ((int32_t (*)(FD_ANYARGS))sub_1400947e0)(&local_10,   &v3);
             a1->f0x0_32 = as_u32(f32_max_x86(as_f32(a1->f0x0_32), as_f32((uint32_t)v3)));
         }
     } else {

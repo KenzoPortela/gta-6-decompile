@@ -24,7 +24,7 @@ void sub_14209b6f0(void)
                 *(uint64_u *)(g_1498caf9c + v1) = 0xffffffff;
                 v1 = v1 + 32;
             } while (v1 != 1884);
-            sub_1455db934(&g_1498cb6e0, 0, 255);
+            ((uint64_t (*)(FD_ANYARGS))sub_1455db934)(&g_1498cb6e0, 0, 255);
         }
     }
     local_28 = 433;

@@ -27,23 +27,23 @@ void *class_146306300::vf1(uint64_t a2)
     *(v256_u *)&local_128[152] = v256(0, 0, 0, 0);
     *(v256_u *)&local_128[184] = v256(0, 0, 0, 0);
     *(v256_u *)&local_128[226] = v256(0, 0, 0, 0);
-    sub_144ed0120(local_128, 0, a2);
+    sub_144ed0120(local_128, 0, ((void *)(a2)));
     v1 = self->f0x4c_32;
     if (v1 == 0) {
-        return (void *)self + 8;
+        return ((char *)((void *)self)) + 8;
     }
     v2 = (struct class_146306300 *)self->f0x50_64;
     v3 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 6);
     for (;;) {
         v4 = (struct class_146600350 *)(uint64_t)v2->vt;
         if (v4 == NULL) break;
-        if ((uint8_t)sub_14519fae0(v4, local_128) != 0) break;
+        if ((uint8_t)sub_14519fae0(v4, ((struct s_1400704c0_1 *)(local_128))) != 0) break;
         if (v3 == 72) {
-            return (void *)self + 8;
+            return ((char *)((void *)self)) + 8;
         }
-        v2 = (void *)v2 + 72;
+        v2 = ((struct class_146306300 *)(((char *)((void *)v2)) + 72));
         v3 = v3 - 72;
     }
     self = v2;
-    return (void *)self + 8;
+    return ((char *)((void *)self)) + 8;
 }

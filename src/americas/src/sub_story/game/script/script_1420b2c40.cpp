@@ -15,7 +15,7 @@ int8_t class_1465ab680::vf9()
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = sub_140007d70(v1->f0x40_64);
+        v3 = sub_140007d70(((struct class_1465fb480 *)(v1->f0x40_64)));
         v2 = v3 != 0;
     }
     return v2;

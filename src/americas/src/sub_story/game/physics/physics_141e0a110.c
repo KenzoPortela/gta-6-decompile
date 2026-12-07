@@ -15,7 +15,7 @@ void sub_141e0a110(struct s_141e0a110_0 *a1)
 
     v1 = a1->f0x8_16;
     if (v1 != 0) {
-        sub_142589b30(*(uint16_u *)&g_14a9e8c8a + (uint32_t)v1, *(uint16_u *)&g_14a9e8c88,   &v2);
+        ((void (*)(FD_ANYARGS))sub_142589b30)(*(uint16_u *)&g_14a9e8c8a + (uint32_t)v1, *(uint16_u *)&g_14a9e8c88,   &v2);
         v3 = *(uint16_u *)&g_14a9e8c88;
         v4 = 0;
         v5 = *(ptr_u *)&g_14a9e8c80;
@@ -43,7 +43,7 @@ void sub_141e0a110(struct s_141e0a110_0 *a1)
     if (v11 == 0) {
         return;
     }
-    sub_141e0a290(*(uint16_u *)&g_14a9e8c9a + (uint32_t)v11, *(uint16_u *)&g_14a9e8c98,   &v12);
+    ((void (*)(FD_ANYARGS))sub_141e0a290)(*(uint16_u *)&g_14a9e8c9a + (uint32_t)v11, *(uint16_u *)&g_14a9e8c98,   &v12);
     v13 = 0;
     v14 = *(uint16_u *)&g_14a9e8c98;
     v15 = *(ptr_u *)&g_14a9e8c90;

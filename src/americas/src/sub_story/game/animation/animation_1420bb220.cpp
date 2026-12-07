@@ -16,7 +16,7 @@ void *class_1466c7160::sub_1420bb220()
         v4 = v1;
     } else {
         v5 = (uint64_t)v2 << 3;
-        v6 = v1 + v5;
+        v6 = ((char *)(v1)) + v5;
         for (;;) {
             v7 = *(ptr_u *)v1;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 17))(v7)   != 0) break;
@@ -24,7 +24,7 @@ void *class_1466c7160::sub_1420bb220()
                 v1 = v6;
                 break;
             }
-            v1 = v1 + 8;
+            v1 = ((char *)(v1)) + 8;
             v5 = v5 - 8;
         }
         v3 = this->f0x14_32;

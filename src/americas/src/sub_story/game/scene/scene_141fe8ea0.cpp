@@ -14,7 +14,7 @@ struct class_1463aa260 *class_1463aa260::vf1()
         ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
         v1->f0xa0_32 = this->f0xa0_32;
         v1->f0x10_32 = 332;
-        v1->vt = (void *)&g_1463aa260;
+        v1->vt = ((struct class_1463aa260_vtbl *)((void *)&g_1463aa260));
     }
     return v1;
 }

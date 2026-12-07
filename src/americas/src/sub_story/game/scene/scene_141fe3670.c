@@ -20,7 +20,7 @@ void *sub_141fe3670(struct s_141fe3670_0 *a1, int32_t a2)
     if (a1->f0x30_8 != 2) {
         return NULL;
     }
-    v1 = (struct s_141fe3670_32 *)sub_144fe37f0(a1->f0x9c_32, 0);
+    v1 = (struct s_141fe3670_32 *)((void * (*)(FD_ANYARGS))sub_144fe37f0)(a1->f0x9c_32, 0);
     v2 = v1->f0x30_32;
     if (v2 == 0) {
         return NULL;

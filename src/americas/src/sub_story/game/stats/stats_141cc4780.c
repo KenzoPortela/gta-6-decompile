@@ -67,7 +67,7 @@ int8_t sub_141cc4780(struct s_141cc4780_0 *a1, struct s_141cc4780_1 *a2, struct 
         if ((uint8_t)v6 == 0) {
             v5 = v7;
         } else {
-            v8 = (struct s_141cc4780_35 *)sub_144f3a1d0(v7, 4);
+            v8 = (struct s_141cc4780_35 *)((void * (*)(FD_ANYARGS))sub_144f3a1d0)(v7, 4);
             if (v8 == NULL) {
                 v5 = v7;
             } else {

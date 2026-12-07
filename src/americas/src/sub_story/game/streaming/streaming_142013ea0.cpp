@@ -17,10 +17,10 @@ void class_1463f1140::vf3()
         v2 = 48;
     } else {
         v3 = (uint32_t)v1;
-        sub_1409620b0((void *)this + 16, v3);
+        sub_1409620b0(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 16)), v3);
         v4 = this->f0x50_8;
         if ((v4 & 8) != 0) {
-            sub_1409620b0((void *)this + 32, v3);
+            sub_1409620b0(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 32)), v3);
             v5 = this->f0x50_8;
         } else {
             v5 = v4;
@@ -30,5 +30,5 @@ void class_1463f1140::vf3()
         }
         v2 = 64;
     }
-    sub_1409620b0((void *)this + v2, (uint32_t)v1); return;
+    sub_1409620b0(((struct s_1401807d0_0 *)(((char *)((void *)this)) + v2)), (uint32_t)v1); return;
 }

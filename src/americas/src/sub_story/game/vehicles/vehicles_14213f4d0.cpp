@@ -52,7 +52,7 @@ int32_t sub_14213f4d0(struct class_1466d89c0 *a1)
     }
     v7 = (struct s_14213f4d0_35 *)sub_144da10f0(v4);
     if (v7 != NULL) {
-        if (sub_144f3ea40(v7->f0x660_64, 256) != 0) {
+        if (sub_144f3ea40(((struct class_146628a10 *)(v7->f0x660_64)), 256) != 0) {
             return v3;
         }
     }

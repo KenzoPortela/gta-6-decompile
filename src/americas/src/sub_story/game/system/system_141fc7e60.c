@@ -13,7 +13,7 @@ uint64_t sub_141fc7e60(struct s_141fc7e60_0 *a1)
     if (a1 != NULL) {
         rax = (struct s_1404f2ef0_0 *)sub_1450bcca0(a1->f0x9c_32);
         if (rax != NULL) {
-            return sub_1404f2ef0(rax, 0x8ab01550);
+            return ((uint64_t (*)(FD_ANYARGS))sub_1404f2ef0)(rax, 0x8ab01550);
         }
     }
     return   (uint64_t)rax;

@@ -26,7 +26,7 @@ void sub_141d94680(uint8_t a1)
         if (v4 != 0) {
             ((fn_t)v4)(((uint64_t)v3 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v3, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 104);
     }
     v5 = (struct s_141d94680_35 *)sub_144f97130(104);
     if (v5 != NULL) {

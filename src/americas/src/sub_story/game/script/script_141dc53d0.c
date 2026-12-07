@@ -34,7 +34,7 @@ void sub_141dc53d0(struct s_142afd0e0_0 *a1, uint32_t a2, uint64_t a3, struct s_
     if (v2 != 0) {
         v4 = 0;
     } else {
-        sub_144f61e80(&local_70, 0);
+        ((uint64_t (*)(FD_ANYARGS))sub_144f61e80)(&local_70, 0);
         v4 = local_70;
         a3 = (uint32_t)a3;
     }

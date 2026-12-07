@@ -18,17 +18,17 @@ struct class_14652c520 *class_14652c520::deleting_dtor(uint32_t a2)
     uint64_t v6, v8, v10;
     bool v11;
 
-    this->vt = (void *)&g_14652c520;
+    this->vt = ((struct class_14652c520_vtbl *)((void *)&g_14652c520));
     v1 = (struct s_1450cb0e0_0 *)this->f0x80_64;
     if (v1 != NULL) {
-        sub_1450cb0e0(v1, (void *)this + 128);
+        sub_1450cb0e0(v1, ((char *)((void *)this)) + 128);
     }
     this->f0x80_64 = 0;
     ((struct class_14652c220 *)((struct class_14652c220 *)this))->dtor();
     if (a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_149275078;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_149275078));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3;
     v5 = v4 < 0xfffe0000 ? v4 + 0x20000 : (v3 & 0x1ffff) | 0x20000;

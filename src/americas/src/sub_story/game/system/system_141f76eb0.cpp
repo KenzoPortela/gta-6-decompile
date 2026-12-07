@@ -8,7 +8,7 @@ int32_t class_1461e0370::vf1()
 {
     uint64_t v1;
 
-    v1 = sub_144fb0380(this);
+    v1 = sub_144fb0380(((struct class_1461ecdb0 *)(this)));
     if ((uint32_t)v1 != 0) {
         __trap("bp");
     }

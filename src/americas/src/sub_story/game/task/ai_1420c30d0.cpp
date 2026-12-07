@@ -10,11 +10,11 @@ uint64_t class_1465c7fa0::vf6()
 {
     struct s_1420c30d0_32 *v1;
 
-    v1 = (struct s_1420c30d0_32 *)sub_144db7a60(this->f0x10_64);
+    v1 = (struct s_1420c30d0_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
     if (v1 != NULL) {
         v1 = (struct s_1420c30d0_32 *)sub_1450f21c0(v1->f0x9c_32);
         if (v1 != NULL) {
-            *(uint8_t *)((void *)v1 + 18) = *(uint8_t *)((void *)v1 + 18) & 0xf9;
+            *(uint8_t *)(((char *)((void *)v1)) + 18) = *(uint8_t *)(((char *)((void *)v1)) + 18) & 0xf9;
         }
     }
     return (uint64_t)v1;

@@ -67,7 +67,7 @@ void sub_141ddf000(uint32_t a1)
             *(uint8_t *)v11 = 128;
             v27 = *(uint64_u *)v25;
             if (v27 != 0) {
-                sub_144d9c130(v27, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v27, 40);
             }
         continue_b9:
             v10 = v10 + 1;

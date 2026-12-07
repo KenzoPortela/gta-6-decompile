@@ -182,7 +182,7 @@ L_b14:
     }
     v20 = *(uint32_u *)v10;
     if ((uint8_t)sub_144f47310(v20, 1) == 0) {
-        v21 = (struct s_141fd6060_38 *)sub_145311f50(v20, 1);
+        v21 = (struct s_141fd6060_38 *)((void * (*)(FD_ANYARGS))sub_145311f50)(v20, 1);
         if (v21 != NULL) {
             v22 = v21->f0x2d8_16;
             *(uint32_u *)&local_218[68] = *(uint8_t *)&local_1a8[24];
@@ -229,7 +229,7 @@ L_b14:
                 if (*(uint16_u *)&local_218[44] == 1 && (uint8_t)v33 != 0) {
                     v34 = (struct s_141fd6060_44 *)sub_1404c2c70(v21);
                     if (v34 != NULL) {
-                        if ((uint8_t)sub_144ebbed0(v34, 0)   != 0) {
+                        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(v34, 0)   != 0) {
                             if ((uint8_t)sub_144ef6160(v34) != 0) {
                                 v35 = *(uint32_u *)v10;
                                 if (sub_144dd7510(v35) == 0) {
@@ -343,7 +343,7 @@ L_b16:
     if (v69 != 0) {
         v72 = sub_1450e52e0(v69 + 16, 204);
         if ((uint32_t)v72 != 0) {
-            v73 = sub_144dc06c0((uint32_t)v72, 204);
+            v73 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v72, 204);
             v71 = (uint32_t)v73 > *(uint32_u *)&local_1a8[48];
         }
     }
@@ -371,7 +371,7 @@ L_b16:
                     v81 = v77 * v77;
                     v82 = v_shuffle32x4(v_fmul32x4(v78, v78), 0, 0, 1, 2, 7);
                     v83 = v_fadd32x4(v_shuffle32x4(v82, v82, 0, 2, 4, 6), v_shuffle32x4(v82, v82, 1, 3, 5, 7));
-                    v84 = sub_144dc06c0((uint32_t)v80, 125);
+                    v84 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v80, 125);
                     if (v81 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v83, v83, 0, 2, 4, 6), v_shuffle32x4(v83, v83, 1, 3, 5, 7))) && (uint32_t)v84 > *(uint32_u *)&local_1a8[76]) {
                         v2 = (struct s_141fd6060_33 *)sub_142d49600(v3, v9, 0x872bfa9, 0);
                         if ((uint8_t)(uint64_t)v2 != 0) {

@@ -14,8 +14,8 @@ struct class_146197490 *class_146197490::ctor(struct s_14226d430_1 *a2)
 
     v1 = *(uint128_t *)a2;
     v2 = (struct s_14226d430_32 *)a2->f0x8_64;
-    this->vt = (void *)&g_146197490;
-    *(uint128_u *)((void *)this + 8) = v1;
+    this->vt = ((struct class_146197490_vtbl *)((void *)&g_146197490));
+    *(uint128_u *)(((char *)((void *)this)) + 8) = v1;
     if (v2 != NULL) {
         v3 = atomic_add32((uint64_t)&v2->f0xc_32, 1);
     }
@@ -27,7 +27,7 @@ struct class_146197490 *class_146197490::deleting_dtor(uint64_t a2)
     struct s_14226d460_32 *v1;
     uint32_t v2;
 
-    this->vt = (void *)&g_146197490;
+    this->vt = ((struct class_146197490_vtbl *)((void *)&g_146197490));
     v1 = (struct s_14226d460_32 *)this->f0x10_64;
     if (v1 != NULL) {
         v2 = atomic_add32((uint64_t)&v1->f0xc_32, 0xffffffff);
@@ -37,7 +37,7 @@ struct class_146197490 *class_146197490::deleting_dtor(uint64_t a2)
         }
     }
     if ((uint32_t)a2 != 0) {
-        sub_144d9c130(this, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 24);
     }
     return this;
 }

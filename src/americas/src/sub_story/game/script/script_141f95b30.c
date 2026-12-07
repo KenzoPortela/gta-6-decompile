@@ -79,11 +79,11 @@ void sub_141f95b30(struct s_141f95b30_0 *a1, uint32_t a2)
         }
     }
     if (v2 == 0) {
-        sub_144f1b5f0(v14, 0, 17, 192);
+        ((uint64_t (*)(FD_ANYARGS))sub_144f1b5f0)(v14, 0, 17, 192);
     } else {
         v21 = v14->f0xec_32;
         v14->f0xec_32 = v21 | 0x40000;
-        sub_144f1b5f0(v14, 0, 17, 192);
+        ((uint64_t (*)(FD_ANYARGS))sub_144f1b5f0)(v14, 0, 17, 192);
         v14->f0xec_32 = (v14->f0xec_32 & 0xfffbffff) | (v21 & 0x40000);
     }
     *(uint8_t *)(*(uint64_u *)&g_1498f6098 + (v6 << 3) + 4) = 1;

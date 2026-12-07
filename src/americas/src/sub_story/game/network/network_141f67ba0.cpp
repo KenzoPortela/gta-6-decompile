@@ -8,9 +8,9 @@
 
 struct class_14618c280 *class_14618c280::ctor_2(uint64_t a2)
 {
-    this->vt = (void *)&g_14618c280;
-    *(uint128_u *)((void *)this + 8) = 0;
+    this->vt = ((struct class_14618c280_vtbl *)((void *)&g_14618c280));
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
     this->f0x18_64 = a2;
-    sub_145290d80(sub_144e3bfa0(a2), this);
+    sub_145290d80(sub_144e3bfa0(((void *)(a2))), this);
     return this;
 }

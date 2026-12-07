@@ -167,7 +167,7 @@ void sub_1422b1860(struct s_1422b1860_0 *a1, uint32_t a2)
     local_48 = 0;
     local_4c = 0;
     local_50 = 0;
-    sub_144f21e60(v1, &local_44, &local_48, &local_4c, &local_50,   &v2);
+    ((void (*)(FD_ANYARGS))sub_144f21e60)(v1, &local_44, &local_48, &local_4c, &local_50,   &v2);
     v3 = local_4c;
     v4 = local_44;
     v5 = v3 - v4;

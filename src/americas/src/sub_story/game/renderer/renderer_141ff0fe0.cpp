@@ -6,5 +6,5 @@
 
 void class_1463bbf80::vf31()
 {
-    sub_140c3b8c0((void *)this + 400); return;
+    sub_140c3b8c0(((struct s_14067fcb0_0 *)(((char *)((void *)this)) + 400))); return;
 }

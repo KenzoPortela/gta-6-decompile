@@ -45,7 +45,7 @@ int32_t sub_141ddfd40(struct s_141ddfd40_0 *a1)
                 v4 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
                 if (v3 == 0.0f) {
                     a1->f0x11c_32 = v2;
-                    sub_140bbe510(*(uint32_u *)(v4 + 156), *(uint8_t *)(v4 + 250), 0,   &v5);
+                    ((void (*)(FD_ANYARGS))sub_140bbe510)(*(uint32_u *)(v4 + 156), *(uint8_t *)(v4 + 250), 0,   &v5);
                     v6 = as_f32((uint32_t)v2) * -0.017453292f;
                     v7 = insert128(v2, as_u32(v6), 0, 32);
                     a1->f0x120_f32 = v6 * as_f32((uint32_t)v5);
@@ -110,7 +110,7 @@ int32_t sub_141ddfd40(struct s_141ddfd40_0 *a1)
                 v58 = a1->f0x124_f32 + *(float_u *)&g_14abbef4c;
                 a1->f0x124_f32 = v58;
                 v59 = ~(uint128_t)(uint32_t)-(int32_t)(v58 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v58)), 0, 32);
-                sub_14526a080(5, v59,   &v60);
+                ((uint64_t (*)(FD_ANYARGS))sub_14526a080)(5, v59,   &v60);
                 v61 = v1->f0x4_f32;
                 v62 = a1->f0x11c_f32;
                 *(uint32_u *)local_e0 = 0;
@@ -131,7 +131,7 @@ int32_t sub_141ddfd40(struct s_141ddfd40_0 *a1)
                 if (v68 == NULL) {
                     return v69;
                 }
-                sub_14526a080(3, v59,   &v70);
+                ((uint64_t (*)(FD_ANYARGS))sub_14526a080)(3, v59,   &v70);
                 v71 = a1->f0x120_f32;
                 v68->f0x46c_f32 = f32_fma(-as_f32((uint32_t)v70), as_f32((uint32_t)as_u128(fmodf(v71, 6.2831855f))), v71);
                 return v69;

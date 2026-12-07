@@ -20,5 +20,5 @@ int32_t class_1466d1380::vf6(void *a2, uint64_t a3)
         v2 = 0xd810;
     }
     v3 = (void *)(a3 + v2);
-    return sub_14500d330(a2, v3);
+    return sub_14500d330(a2, ((struct s_140052c00_37 *)(v3)));
 }

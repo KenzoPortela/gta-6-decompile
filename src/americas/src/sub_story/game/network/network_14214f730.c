@@ -12,7 +12,7 @@ void sub_14214f730(struct s_14214f730_0 *a1, struct s_14214f730_1 *a2)
 
     v1 = a1->f0x320_64;
     if (v1 != 0) {
-        sub_144d9c130(v1, 224);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 224);
         a1->f0x320_64 = 0;
     }
     if ((a2->f0x274_32 & 0xfffffffe) != 4 && (a2->f0x2c4_32 & 0xfffffffe) != 4 && (a2->f0x29c_32 & 0xfffffffe) != 4 && (a2->f0x1c_32 & 0xfffffffe) != 4 && (a2->f0x44_32 & 0xfffffffe) != 4 && (a2->f0x94_32 & 0xfffffffe) != 4 && (a2->f0x6c_32 & 0xfffffffe) != 4 && (a2->f0x184_32 & 0xfffffffe) != 4) {

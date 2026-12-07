@@ -41,7 +41,7 @@ void sub_14209c030(void)
                 *(uint64_u *)(g_1498c66ec + v1) = 0xffffffff;
                 v1 = v1 + 32;
             } while (v1 != 1212);
-            sub_1455db934(&g_1498c6b90, 0, 255);
+            ((uint64_t (*)(FD_ANYARGS))sub_1455db934)(&g_1498c6b90, 0, 255);
         }
     }
     local_40 = 4712;

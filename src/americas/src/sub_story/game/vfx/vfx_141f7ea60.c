@@ -31,7 +31,7 @@ void sub_141f7ea60(uint32_t a1)
     if (v4 != 0) {
         sub_144d9c130(v4);
     }
-    sub_144d9c130(v2, 40);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 40);
     *(uint64_u *)v1 = 0;
     return;
 }

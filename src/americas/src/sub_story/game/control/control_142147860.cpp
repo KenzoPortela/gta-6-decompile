@@ -19,7 +19,7 @@ void class_146706dd0::vf3(uint64_t a2, uint8_t a3)
     if (a3 == 0) {
         v1 = (struct s_1413754a0_1 *)sub_140bbcd70(this);
         if (v1 != NULL) {
-            sub_1453588a0(this->f0x48_64, local_20);
+            sub_1453588a0(((struct class_1463cda20 *)(this->f0x48_64)), local_20);
             this->sub_1413754a0(v1, __noarg); return;
         }
     }

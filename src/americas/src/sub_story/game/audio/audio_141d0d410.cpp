@@ -52,14 +52,14 @@ void sub_141d0d410(struct class_146697800 *a1, struct class_1466998a0 *a2)
         v4 = a1->f0x1060_32;
     }
     v5 = 1 - v4;
-    v6 = *(uint8_t *)(sub_144f62e80(*(uint64_u *)(a2->f0x3b30_64 + 8)) + (int32_t)(5 - v4) + 140);
+    v6 = *(uint8_t *)(sub_144f62e80(((struct class_146696f80 *)(*(uint64_u *)(a2->f0x3b30_64 + 8)))) + (int32_t)(5 - v4) + 140);
     ((struct class_146698b00 *)((struct class_146698b00 *)local_f8))->ctor_2(a2, v6, v5);
     *(ptr_u *)local_f8 = (void *)&g_14669b0e0;
-    v7 = sub_144f62e80(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&local_f8[8] + 0x3b30) + 8));
-    v8 = *(ptr_u *)&local_f8[8];
+    v7 = sub_144f62e80(((struct class_146696f80 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&local_f8[8] + 0x3b30) + 8))));
+    v8 = ((struct class_146696f80 *)(*(ptr_u *)&local_f8[8]));
     v9 = *(uint32_u *)(v7 + ((int64_t)*(int32_u *)&local_f8[24] << 2) + 76);
-    sub_1451e9330(v8, v9, local_1a8, 0);
-    sub_1418cab40(local_1a8, local_d8);
+    sub_1451e9330(v8, v9, ((struct s_14031f560_33 *)(local_1a8)), 0);
+    sub_1418cab40(((struct s_1400e24b0_2 *)(local_1a8)), local_d8);
     v10 = *(uint128_t *)local_d8;
     v11 = *(uint128_t *)&local_d8[16];
     v12 = *(uint128_t *)&local_d8[32];
@@ -116,14 +116,14 @@ void sub_141d0d410(struct class_146697800 *a1, struct class_1466998a0 *a2)
     } else {
         v58 = a1->f0x1060_32;
     }
-    v59 = (struct class_1465e27c0 *)sub_145a8b710(a1, 25 - v58);
+    v59 = (struct class_1465e27c0 *)sub_145a8b710(((struct s_14036ec40_0 *)(a1)), 25 - v58);
     *(uint64_u *)local_1a8 = 0x3f800000;
     *(uint64_u *)&local_1a8[8] = 0;
     *(uint64_u *)&local_1a8[16] = 0x3f80000000000000;
     *(uint64_u *)&local_1a8[24] = 0;
     *(uint64_u *)&local_1a8[32] = 0;
     *(uint64_u *)&local_1a8[40] = 0x3f800000;
-    sub_1451e9330(v8, v9, local_110, 0);
+    sub_1451e9330(v8, v9, ((struct s_14031f560_33 *)(local_110)), 0);
     sub_1451e9320(*(uint64_u *)&local_110[8], &local_1b0);
     v60 = local_1b0;
     local_138 = v15;
@@ -132,6 +132,6 @@ void sub_141d0d410(struct class_146697800 *a1, struct class_1466998a0 *a2)
     local_158 = v52;
     local_168 = v54;
     local_178 = v57;
-    sub_145a8b7a0(v59, v60, 0xffffffff00000000, &local_128, &local_138, local_1a8, local_d8, &local_148, &local_158, &local_168, &local_178);
+    sub_145a8b7a0(((struct class_1465e25e0 *)(v59)), v60, ((void *)(0xffffffff00000000)), &local_128, ((uint64_t)(&local_138)), ((uint64_t)(local_1a8)), ((uint64_t)(local_d8)), ((uint64_t)(&local_148)), ((uint64_t)(&local_158)), ((uint64_t)(&local_168)), ((uint64_t)(&local_178)));
     return;
 }

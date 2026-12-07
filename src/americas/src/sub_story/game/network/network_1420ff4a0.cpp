@@ -23,8 +23,8 @@ int32_t class_146638f40::vf8(struct s_1407d6e00_0 *a2)
     }
     v5 = (void *)v2->f0x60_64;
     v6 = (uint32_t)v4 + 2;
-    v7 = *(uint8_t *)(v5 + (uint32_t)v4);
-    v8 = *(uint8_t *)(v5 + (uint32_t)(v4 + 1));
+    v7 = *(uint8_t *)(((char *)(v5)) + (uint32_t)v4);
+    v8 = *(uint8_t *)(((char *)(v5)) + (uint32_t)(v4 + 1));
     v2->f0x4c_32 = v6;
     this->f0x8_16 = (v8 << 8) | v7;
     return v6;

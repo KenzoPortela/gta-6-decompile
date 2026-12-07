@@ -17,9 +17,9 @@ int32_t class_14626fc80::vf86(struct s_1400016d0_33 *a2)
         return v1;
     }
     v2 = (struct s_145282ce0_0 *)sub_1408866d0(this);
-    v3 = sub_145282ce0(a2, 1, 0, 0);
+    v3 = ((uint64_t)(sub_145282ce0(a2, 1, 0, 0)));
     if (((v2 == NULL) | (v3 == 0)) == 0) {
-        if (sub_145282ce0(v2, 1, 0, 0) != v3) {
+        if (((uint64_t)(sub_145282ce0(v2, 1, 0, 0))) != v3) {
             return 176;
         }
     }

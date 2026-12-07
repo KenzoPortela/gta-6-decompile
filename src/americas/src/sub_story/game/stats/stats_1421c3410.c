@@ -59,7 +59,7 @@ struct s_1421c3410_16 *sub_1421c3410(struct class_1461fd800 *a1, void *a2, uint3
         if (v10 != 0) {
             ((fn_t)v10)(((uint64_t)v9 + 15) & 0xfffffffffffffff0, v1, v8);
         }
-        sub_144d9c130(v9, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 104);
     }
     v11 = (struct s_1421c3410_33 *)sub_144f97130(104);
     if (v11 != NULL) {

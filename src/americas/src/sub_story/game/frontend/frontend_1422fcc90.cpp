@@ -52,7 +52,7 @@ uint64_t sub_1422fcd00(struct s_1422fcd00_0 *a1, uint8_t a2)
 struct class_1461ac970 *class_1461ac970::ctor(uint32_t a2, uint8_t a3)
 {
     ((struct class_1461ad520 *)((struct class_1461ad520 *)this))->ctor_2(a2);
-    this->vt = (void *)&g_1461ac970;
+    this->vt = ((struct class_1461ac970_vtbl *)((void *)&g_1461ac970));
     this->f0x10_8 = a3;
     return this;
 }

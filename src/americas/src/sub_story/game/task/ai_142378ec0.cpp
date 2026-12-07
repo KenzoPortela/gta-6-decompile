@@ -43,13 +43,13 @@ int32_t sub_142378ec0(uint32_t a1, uint32_t a2, uint64_t a3)
     do {
         v4 = *(uint32_u *)(v2 + v3);
         if (v4 == 0x1ffff) goto continue_142378f56;
-        v5 = *(ptr_u *)&g_14abb6918;
+        v5 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
         v6 = v4 & 0x1ffff;
         v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
         if ((~v7 & v5->f0x30_32) != 0 || (v7 & 0x7fe0000) != (v4 & 0xfffe0000)) goto continue_142378f56;
         v8 = (void *)v5->f0x0_64;
         if (v8 == NULL) goto continue_142378f56;
-        if ((uint8_t)sub_142366a90(*(uint32_u *)(v8 + v6 * v5->f0x8_32 + 156), a2, a3) != 0) {
+        if ((uint8_t)sub_142366a90(*(uint32_u *)(((char *)(v8)) + v6 * v5->f0x8_32 + 156), a2, a3) != 0) {
             return 1;
         }
     continue_142378f56:
@@ -79,7 +79,7 @@ int32_t sub_142378f80(uint32_t a1, uint32_t a2, uint64_t a3)
     if (v3 == 0) {
         return 0;
     }
-    v4 = (void *)v2 + 64;
+    v4 = ((char *)((void *)v2)) + 64;
     v5 = 0;
     do {
         v6 = (struct s_142378f80_34 *)sub_144db6390(v4, (uint32_t)v5);
@@ -177,7 +177,7 @@ void sub_1423791b0(struct s_142377c00_0 *a1, struct s_1423791b0_1 *a2, void *a3)
     uint64_t v1;
     uint32_t v2;
 
-    v1 = sub_142377c00(a1, a3);
+    v1 = ((uint64_t)(sub_142377c00(a1, a3)));
     if (a2 == NULL || a2->f0x30_8 != 3) {
         if (v1 == 0) {
             return;
@@ -217,12 +217,12 @@ void sub_142379290(void *a1, struct s_142379290_1 *a2)
     uint32_t local_1c;
 
     local_20 = 0;
-    if ((uint8_t)sub_142366a90(a2->f0x9c_32, 0, &local_20) != 0) {
+    if ((uint8_t)sub_142366a90(a2->f0x9c_32, 0, ((uint64_t)(&local_20))) != 0) {
         v1 = 0;
-    } else if ((uint8_t)sub_142378ec0(a2->f0x9c_32, 0, &local_20) != 0) {
+    } else if ((uint8_t)sub_142378ec0(a2->f0x9c_32, 0, ((uint64_t)(&local_20))) != 0) {
         v1 = 0;
     } else {
-        v2 = sub_142378f80(a2->f0x9c_32, 0, &local_20);
+        v2 = sub_142378f80(a2->f0x9c_32, 0, ((uint64_t)(&local_20)));
         v1 = (uint8_t)v2 ^ 1;
     }
     local_1c = local_20;

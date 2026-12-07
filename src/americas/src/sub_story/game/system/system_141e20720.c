@@ -88,7 +88,7 @@ void sub_141e20720(struct s_141e20720_0 *a1)
                     if (v14 != 0) {
                         ((fn_t)v14)(((uint64_t)v13 + 15) & 0xfffffffffffffff0);
                     }
-                    sub_144d9c130(v13, 104);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v13, 104);
                 }
                 v15 = (struct s_141e20720_36 *)sub_144f97130(104);
                 if (v15 != NULL) {

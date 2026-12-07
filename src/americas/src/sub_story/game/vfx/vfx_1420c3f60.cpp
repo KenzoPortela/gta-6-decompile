@@ -48,10 +48,10 @@ int32_t class_1465c7ce0::vf5()
         if (v1 == NULL) {
             if (v6 != 0) goto L_b5;
         } else if ((!(as_f32((uint32_t)sub_1406d1ee0(v1->f0x4c_32)) > 6.0f) | v6) != 0) goto L_b5;
-        v7 = (void *)this + 72;
+        v7 = ((char *)((void *)this)) + 72;
         local_30 = 0xbf80000000000100;
-        sub_140767660(v5, &local_30);
-        sub_1401bd0b0(v7);
+        sub_140767660(v5, ((struct s_140767660_1 *)(&local_30)));
+        sub_1401bd0b0(((struct s_1401bd0b0_0 *)(v7)));
         return 0;
     }
 L_b5:
@@ -67,7 +67,7 @@ L_b5:
     if (!((v10 >> 24) & 1)) {
         v9->f0x10_32 = v10 | 0x1000000;
         if ((v9->f0x28_64 | v9->f0x18_64) != 0) {
-            ((fn_t)v9->f0x30_64)((void *)v9 + 24, 24);
+            ((fn_t)v9->f0x30_64)(((char *)((void *)v9)) + 24, 24);
         }
     }
     return 0;

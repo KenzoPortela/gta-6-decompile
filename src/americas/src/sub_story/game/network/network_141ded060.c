@@ -24,7 +24,7 @@ void sub_141ded060(uint32_t a1)
         do {
             v5 = *(uint64_u *)(v2 + v4 + 8);
             if (v5 != 0) {
-                sub_144d9c130(v5, 4);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 4);
             }
             v4 = v4 + 16;
         } while (v3 != v4);

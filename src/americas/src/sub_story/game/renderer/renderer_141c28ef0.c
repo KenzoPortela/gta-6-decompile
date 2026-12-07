@@ -32,7 +32,7 @@ int32_t sub_141c28ef0(struct class_146663950 *a1)
     v6 = v5->f0x30_32;
     v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v4 << 2));
     v8 = v7 >> 17;
-    v9 = (struct s_141c28ef0_33 *)sub_140803d20((((v1 >> 22) ^ (v8 & 0x3ff)) | ((v7 & v6) ^ v6)) != 0 ? 0 : v4 * v5->f0x8_32 + v5->f0x0_64, v3, (uint8_t)v8, (uint8_t)v6);
+    v9 = (struct s_141c28ef0_33 *)((uint64_t (*)(FD_ANYARGS))sub_140803d20)((((v1 >> 22) ^ (v8 & 0x3ff)) | ((v7 & v6) ^ v6)) != 0 ? 0 : v4 * v5->f0x8_32 + v5->f0x0_64, v3, (uint8_t)v8, (uint8_t)v6);
     if (v9 == NULL) {
         return 0;
     }

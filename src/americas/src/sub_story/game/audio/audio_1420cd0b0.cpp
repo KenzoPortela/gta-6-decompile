@@ -22,17 +22,17 @@ void class_146400e18::sub_1420cd0b0()
     v2 = (void *)this->f0xa0_64;
     v3 = 0;
     do {
-        v4 = *(ptr_u *)(v2 + (v3 << 3));
+        v4 = ((struct s_14004cb50_0 *)(*(ptr_u *)(((char *)(v2)) + (v3 << 3))));
         v5 = v4->f0xc_32;
         if (v5 < 1) goto continue_b7;
         v6 = (void *)v4->f0x10_64;
         v7 = ((int64_t)v5 << 3) + ((int64_t)v5 << 4);
         v8 = 0;
         do {
-            v9 = v6 + v8;
-            v10 = *(ptr_u *)v9;
+            v9 = ((char *)(v6)) + v8;
+            v10 = ((struct s_140014c20_0 *)(*(ptr_u *)v9));
             if (v10 != NULL) {
-                *(uint16_u *)(v9 + 12) = (uint16_t)sub_1403d5620(this, v10->f0x8_32, 0);
+                *(uint16_u *)(((char *)(v9)) + 12) = (uint16_t)sub_1403d5620(((struct s_1403d5620_0 *)(this)), v10->f0x8_32, 0);
             }
             v8 = v8 + 24;
         } while (v7 != v8);

@@ -7,6 +7,6 @@ int8_t class_1463c0040::sub_141ff18d0(uint64_t a2)
 {
     uint8_t v1;
 
-    v1 = (uint8_t)sub_1409cca30(this, a2) ^ 1;
+    v1 = (uint8_t)sub_1409cca30(((struct class_146628a10 *)(this)), ((void *)(a2))) ^ 1;
     return v1;
 }

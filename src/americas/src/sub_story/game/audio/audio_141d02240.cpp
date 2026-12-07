@@ -17,18 +17,18 @@ struct class_1465b5a10 *class_1465b5a10::ctor(uint32_t a2, uint32_t a3, struct s
     uint8_t v8;
 
     ((struct class_14630bae0 *)((struct class_14630bae0 *)self))->ctor(a3);
-    self->vt = (void *)&g_146719cd0;
+    self->vt = ((struct class_1465b5a10_vtbl *)((void *)&g_146719cd0));
     self->f0x30_8 = a2;
     self->f0x31_8 = 0;
     v1 = self->f0xc_32;
     if ((self->f0x20_64 | self->f0x10_64) == 0) {
         v2 = self->f0x8_32;
     } else {
-        v2 = ((uint32_t (*)(FD_ANYARGS))((fn_t)self->f0x28_64))((void *)self + 16);
+        v2 = ((uint32_t (*)(FD_ANYARGS))((fn_t)self->f0x28_64))(((char *)((void *)self)) + 16);
     }
     v3 = sub_1409d3e70(v2 + v1, a2);
     self->f0x30_8 = v3;
-    self->vt = (void *)&g_1465b5a10;
+    self->vt = ((struct class_1465b5a10_vtbl *)((void *)&g_1465b5a10));
     v4 = a4->f0x0_64;
     if (v4 == 0) {
         v5 = a4->f0x8_64;

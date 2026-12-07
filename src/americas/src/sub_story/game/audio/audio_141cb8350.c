@@ -27,7 +27,7 @@ uint64_t sub_141cb8350(void *a1)
                 v4 = *(ptr_u *)&g_14abbe8c8;
                 v5 = (uint32_t)(((uint64_t)a1 - v4->f0x0_64) / v4->f0x8_32) & 0x1ffff;
                 local_34 = (*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & 0xfffe0000) | v5;
-                sub_141c9d520(&local_34, __noarg);
+                ((void (*)(FD_ANYARGS))sub_141c9d520)(&local_34, __noarg);
                 return sub_140465670(&g_147c73a38);
             }
             v1 = v3 ? (uint64_t)v1 : (uint64_t)v2;

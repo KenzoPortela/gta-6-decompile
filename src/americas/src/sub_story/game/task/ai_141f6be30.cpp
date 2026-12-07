@@ -26,7 +26,7 @@ uint64_t class_1461b58a0::vf8(struct class_1463178b0 *a2)
     if (v1 == local_58) {
         v2 = this->f0x40_64;
         if (this->f0x48_32 == 1) {
-            v3 = (struct s_141f6be30_32 *)sub_14530dc70(this->f0x30_64);
+            v3 = (struct s_141f6be30_32 *)sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64)));
             v4 = (struct s_14530e230_0 *)v3->f0x70_64;
             local_48 = v3->f0x108_64;
             sub_14530e230(v4, &local_48, &local_50);

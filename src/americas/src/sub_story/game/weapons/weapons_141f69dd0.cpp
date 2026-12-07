@@ -14,5 +14,5 @@ uint64_t class_1461a16d0::vf39()
     *(ptr_u *)&local_20[8] = (void *)sub_1422c2a90;
     *(ptr_u *)&local_20[16] = (void *)sub_140004380;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    return this->sub_1405c61a0(local_20);
+    return this->sub_1405c61a0(((struct s_140007b80_0 *)(local_20)));
 }

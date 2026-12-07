@@ -88,7 +88,7 @@ void sub_141f98300(struct s_141f98300_0 *a1, struct s_141f98300_1 *a2)
             if (v28 == NULL) break;
             v29 = v28 + v20->f0x8_32 * (uint32_t)v21;
             if (v20->f0x18_64 != 0) {
-                sub_14004c030(v20, v29, 1);
+                ((uint64_t (*)(FD_ANYARGS))sub_14004c030)(v20, v29, 1);
             }
             sub_1450cb0c0(v29, (void *)a1 + 8, a2->f0x8_16);
             v30 = *(ptr_u *)&g_14abbf370;

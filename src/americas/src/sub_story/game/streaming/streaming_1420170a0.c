@@ -207,7 +207,7 @@ void sub_1420170a0(void *a1, void *a2, void *a3, void *a4)
     *(uint64_u *)&local_10d8[2016] = 0xffffffff00000000;
     *(uint16_u *)&local_10d8[2024] = 0xffff;
     if (*(uint32_u *)&local_1108[32] == 3) {
-        sub_144e710b0(local_1108, 255);
+        ((void (*)(FD_ANYARGS))sub_144e710b0)(local_1108, 255);
     }
     v9 = *(uint64_u *)local_1108;
     if (v9 == 0) {
@@ -238,7 +238,7 @@ void sub_1420170a0(void *a1, void *a2, void *a3, void *a4)
     v17 = (void *)sub_144febb80(local_8d8);
     local_1128 = v16;
     local_1118 = v15;
-    sub_1451ae4b0(v17, &local_1118, &local_1128, 0);
+    ((void (*)(FD_ANYARGS))sub_1451ae4b0)(v17, &local_1118, &local_1128, 0);
     *(uint64_u *)&local_8b0[1096] = 0x2000001400;
     if ((uint8_t)sub_1400d0610(local_8d8, 0) != 0) {
         v18 = *(uint16_u *)&local_1108[30];

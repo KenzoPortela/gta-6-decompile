@@ -10,10 +10,10 @@ int32_t class_1466753e0::vf3(void *a2, void *a3)
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9;
     uint8_t local_58[32];
 
-    v1 = sub_144f64580(this->f0x20_64, this->f0x60_32, local_58);
+    v1 = sub_144f64580(((struct class_146696f80 *)(this->f0x20_64)), this->f0x60_32, local_58);
     v2 = *(uint128_t *)&local_58[16];
     *(uint128_t *)a2 = v2;
-    v3 = *(uint128_t *)((void *)this + 64);
+    v3 = *(uint128_t *)(((char *)((void *)this)) + 64);
     v4 = *(uint128_t *)local_58;
     v5 = v_shuffle32x4(v4, v4, 1, 2, 4, 7);
     v6 = v_fneg32x4(v_shuffle32x4(v4, v4, 2, 0, 5, 7));

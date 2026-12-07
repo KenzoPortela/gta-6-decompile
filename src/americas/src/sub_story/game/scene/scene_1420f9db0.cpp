@@ -28,7 +28,7 @@ int32_t class_14662d250::vf34(uint64_t a2, struct s_1404a7dc0_0 *a3)
         case 0: case 3: case 4: case 7: case 8: case 9: case 10:
             break;
         case 1: case 5: case 6:
-            v3 = sub_144da3240(this->f0x40_64);
+            v3 = sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64)));
             v4 = this->f0x1060_32;
             v5 = this->f0x1064_32;
             v6 = this->f0x1068_32;
@@ -37,7 +37,7 @@ int32_t class_14662d250::vf34(uint64_t a2, struct s_1404a7dc0_0 *a3)
             v9 = v_shuffle32x4(v6, v6, 0, 0, 0, 0);
             goto L_b4;
         case 2:
-            v3 = sub_144da3240(this->f0x40_64);
+            v3 = sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64)));
             v10 = this->f0x10f0_32;
             v11 = this->f0x10f4_32;
             v12 = this->f0x10f8_32;
@@ -46,7 +46,7 @@ int32_t class_14662d250::vf34(uint64_t a2, struct s_1404a7dc0_0 *a3)
             v9 = v_shuffle32x4(v12, v12, 0, 0, 0, 0);
             goto L_b4;
         case 11:
-            local_38 = *(uint128_t *)(sub_144da3240(this->f0x40_64) + 112);
+            local_38 = *(uint128_t *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))) + 112);
             sub_144dc3790(&local_38, &local_28);
             v13 = local_28;
             goto L_b5;
@@ -54,7 +54,7 @@ int32_t class_14662d250::vf34(uint64_t a2, struct s_1404a7dc0_0 *a3)
             __unreachable();
         }
     }
-    v3 = sub_144da3240(this->f0x40_64);
+    v3 = sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64)));
     v14 = this->f0xfd0_32;
     v15 = this->f0xfd4_32;
     v16 = this->f0xfd8_32;
@@ -73,6 +73,6 @@ L_b4:
     v13 = v_fmuladd32x4(v_shuffle64x2(v24, v24, 1, 3), 0x4200000042000000, v23);
 L_b5:
     local_48 = v13;
-    v25 = sub_145020110(a3, &local_48, 1);
+    v25 = sub_145020110(((struct s_14501fd90_1 *)(a3)), &local_48, 1);
     return v25;
 }

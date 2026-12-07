@@ -13,10 +13,10 @@ int8_t class_146606c50::vf4()
     void *v3, *v4;
     uint64_t v5;
 
-    v1 = *(ptr_u *)&g_149dc62b8;
+    v1 = ((struct s_140080c20_0 *)(*(ptr_u *)&g_149dc62b8));
     if (v1 != NULL) {
         v2 = this->f0x10_32;
-        v3 = (void *)sub_140504440(v1->f0x48_64, v1->f0x50_32, v2);
+        v3 = (void *)sub_140504440(((void *)(v1->f0x48_64)), v1->f0x50_32, v2);
         if (v3 != NULL) {
             v4 = *(ptr_u *)v3;
             v5 = VTCALL(v4, 4)(v3, v4, v2);

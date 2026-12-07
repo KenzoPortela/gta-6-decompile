@@ -41,7 +41,7 @@ void sub_141dd1f20(void)
     *(uint64_u *)&g_1492aefa0 = 0;
     *(uint32_u *)&g_1492aefa8 = 0;
     *(uint8_t *)&g_1492aef98 = 1;
-    sub_141dd2050(&g_1492aefb0, 200, 0, 0);
+    ((struct s_141dd2050_0 * (*)(FD_ANYARGS))sub_141dd2050)(&g_1492aefb0, 200, 0, 0);
     sub_141dd2050(&g_1492b0450);
     *(uint64_u *)&g_1492b18f0 = 128;
     *(uint64_u *)&g_1492b6100 = 0;

@@ -256,7 +256,7 @@ void sub_141d6d670(struct s_141d6d670_0 *a1, void *a2, void *a3, void *a4, uint6
                                 if (v56 != NULL) {
                                     v57 = v53 * v52->f0x8_32;
                                     v58 = *(ptr_u *)&local_339[65];
-                                    if ((uint8_t)sub_14378b930(v58->f0x68_32, v58->f0x70_64, v43, 255)   != 0) {
+                                    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_14378b930)(v58->f0x68_32, v58->f0x70_64, v43, 255)   != 0) {
                                         v59 = (struct s_141d6d670_44 *)a6;
                                         if (v59 == NULL || (v59->f0x31_8 & 1) == 0) {
                                             v12 = a5;

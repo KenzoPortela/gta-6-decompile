@@ -27,7 +27,7 @@ int8_t class_14660f170::vf4(struct s_14004dc20_0 *a2)
         if (v3 < 5) {
             v4 = v3;
         } else {
-            v4 = sub_140a422f0(sub_144e2d5a0((void *)v2 + 5264, v2->f0x8_64 & 0xfffffffffffffff0, local_c, 0, 0));
+            v4 = sub_140a422f0(sub_144e2d5a0(((struct s_140341340_1 *)(((char *)((void *)v2)) + 5264)), ((struct s_1400016d0_33 *)(v2->f0x8_64 & 0xfffffffffffffff0)), local_c, 0, 0));
         }
         return (uint8_t)v4 == this->f0x14_8;
     }

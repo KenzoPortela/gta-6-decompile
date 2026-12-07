@@ -12,8 +12,8 @@ void sub_141f77ad0(void *a1)
     v1 = (struct class_1461ece00 *)sub_144f97130(352);
     if (v1 != NULL) {
         ((struct class_1461e0250 *)((struct class_1461e0250 *)v1))->ctor();
-        v1->vt = (void *)&g_1461ece00;
-        *(uint128_u *)((void *)v1 + 328) = 0;
+        v1->vt = ((struct class_1461ece00_vtbl *)((void *)&g_1461ece00));
+        *(uint128_u *)(((char *)((void *)v1)) + 328) = 0;
     }
     *(ptr_u *)a1 = v1;
     return;

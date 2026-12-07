@@ -28,11 +28,11 @@ int8_t class_1466037d0::vf4(struct s_14004dc20_0 *a2)
     v4 = ((uint64_t)v2 << 2) - 4;
     v5 = 0;
     for (;;) {
-        v6 = *(uint32_u *)(v3 + v5);
+        v6 = *(uint32_u *)(((char *)(v3)) + v5);
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 81))(v1)   == 0) {
             return 0;
         }
-        sub_14006e840(VCALL(v1, 21)(v1), local_38, v6);
+        sub_14006e840(((struct class_146699e40 *)(VCALL(v1, 21)(v1))), ((struct s_14002cac0_1 *)(local_38)), v6);
         if (*(uint8_t *)local_38 == 0) {
             return 0;
         }

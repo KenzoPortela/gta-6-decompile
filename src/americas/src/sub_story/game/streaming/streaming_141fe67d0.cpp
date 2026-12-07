@@ -34,7 +34,7 @@ struct class_1463947e0 *class_1463947e0::vf3(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v4 = *(ptr_u *)&g_147ed1610;
+    v4 = ((struct class_146628a10 *)(*(ptr_u *)&g_147ed1610));
     v5 = ((uint64_t)this - v4->f0x0_64) / v4->f0x8_32;
     v6 = (*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & 0xfffe0000) | v5;
     v7 = v6 < 0xfffe0000 ? v6 + 0x20000 : (v5 & 0x1ffff) | 0x20000;

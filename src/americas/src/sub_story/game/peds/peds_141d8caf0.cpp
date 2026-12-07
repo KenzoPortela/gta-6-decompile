@@ -12,7 +12,7 @@ struct class_14634d210 *class_14634d210::ctor()
     uint8_t local_68[64];
     uint8_t local_28[32];
 
-    sub_144fc2180(0, "A.I.");
+    sub_144fc2180(0, ((void *)("A.I.")));
     *(uint64_u *)&local_68[47] = 0xca95e0e2e4e5dede;
     *(uint64_u *)&local_68[55] = 0x7ef0e1e7dcdae6ec;
     *(uint64_u *)&local_68[32] = 0xd7b985c9d6d4d0a8;
@@ -26,7 +26,7 @@ struct class_14634d210 *class_14634d210::ctor()
         v1 = v1 + 1;
         v2 = v2 - 1;
     } while (v1 != 0);
-    this->vt = (void *)&g_146727710;
+    this->vt = ((struct class_14634d210_vtbl *)((void *)&g_146727710));
     this->f0x8_32 = 0x32ea2004;
     sub_141279100(this, local_28, 1);
     if (*(uint8_t *)&local_68[63] == 1) {
@@ -36,7 +36,7 @@ struct class_14634d210 *class_14634d210::ctor()
             v4 = v4 + 1;
         } while (v4 != 0);
     }
-    this->vt = (void *)&g_14634d210;
+    this->vt = ((struct class_14634d210_vtbl *)((void *)&g_14634d210));
     this->f0x10_64 = 0;
     this->f0x18_32 = 0;
     this->f0x140_32 = 0;

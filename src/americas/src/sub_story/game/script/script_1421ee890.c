@@ -385,7 +385,7 @@ void sub_1421eeef0(struct s_1421eeef0_0 *a1, int32_t a2)
                             if (v18 == 0 || (v16->f0x41c_32 == v17 && v18 == v16->f0x428_32)) {
                                 v12 = (struct s_1421eeef0_32 *)(uint64_t)v17;
                             } else {
-                                sub_142bb3900(v16,   &v12);
+                                ((void (*)(FD_ANYARGS))sub_142bb3900)(v16,   &v12);
                             }
                         }
                     }

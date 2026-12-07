@@ -23,7 +23,7 @@ struct s_141c7e730_0 *sub_141c7e730(struct s_141c7e730_0 *a1, struct s_141c17100
     if (v3 != NULL) {
         ((struct class_1465e8530 *)(v3))->ctor();
     }
-    sub_141c17100(a1, 0, v3, a2);
+    sub_141c17100(a1, 0, ((struct class_1465eaa20 *)(v3)), a2);
     v4 = *(ptr_u *)a3;
     v5 = (struct s_141c7e730_32 *)a1->f0x20_64;
     v5->f0x50_64 = VCALL(v4, 2)(v4);

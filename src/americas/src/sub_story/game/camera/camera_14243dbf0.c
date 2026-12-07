@@ -24,7 +24,7 @@ void sub_14243dbf0(struct s_14243dbf0_0 *a1, struct s_1452cd690_0 *a2)
         v2 = v1 > 0;
         a1->f0x8_32 = v2 ? v1 : 0;
         if (!v2) {
-            sub_142428cf0(3,   &v3);
+            ((void (*)(FD_ANYARGS))sub_142428cf0)(3,   &v3);
             if (0.125f > as_f32((uint32_t)v3)) {
                 sub_142409420(a1, 0, a2); return;
             }

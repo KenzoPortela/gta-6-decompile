@@ -18,7 +18,7 @@ uint64_t class_1466d21b0::vf13(void *a2, struct s_14213da20_2 *a3)
     struct s_14526f7b0_2 *v6, *v14;
     struct s_14526f7b0_0 *v11;
 
-    v1 = (struct s_14213da20_32 *)sub_14043a730(*(uint64_u *)a2, 0);
+    v1 = (struct s_14213da20_32 *)sub_14043a730(((void *)(*(uint64_u *)a2)), 0);
     v2 = this->f0x10_32;
     while (v1 != NULL) {
         if (v1->f0x0_8 != 3) goto continue_b7;
@@ -30,8 +30,8 @@ uint64_t class_1466d21b0::vf13(void *a2, struct s_14213da20_2 *a3)
         v6 = (struct s_14526f7b0_2 *)a3->f0x0_64;
         v7 = (int64_t)v4 * 176;
         do {
-            sub_14526f790(*(uint64_u *)a2, v6, v5);
-            v6 = (void *)v6 + 176;
+            sub_14526f790(((void *)(*(uint64_u *)a2)), v6, ((struct s_14526f7b0_0 *)(v5)));
+            v6 = ((struct s_14000b830_32 *)(((char *)((void *)v6)) + 176));
             v7 = v7 - 176;
         } while (v7 != 0);
     continue_b7:
@@ -54,8 +54,8 @@ uint64_t class_1466d21b0::vf13(void *a2, struct s_14213da20_2 *a3)
                 v14 = (struct s_14526f7b0_2 *)a3->f0x0_64;
                 v15 = (int64_t)v12 * 176;
                 do {
-                    v11 = (struct s_14526f7b0_0 *)sub_14526f790(*(uint64_u *)a2, v14, v13);
-                    v14 = (void *)v14 + 176;
+                    v11 = (struct s_14526f7b0_0 *)sub_14526f790(((void *)(*(uint64_u *)a2)), v14, ((struct s_14526f7b0_0 *)(v13)));
+                    v14 = ((struct s_14000b830_32 *)(((char *)((void *)v14)) + 176));
                     v15 = v15 - 176;
                 } while (v15 != 0);
             }

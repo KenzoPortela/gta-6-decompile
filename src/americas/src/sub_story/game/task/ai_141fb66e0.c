@@ -150,7 +150,7 @@ void sub_141fb66e0(uint32_t a1)
     } while (v3 != 0x5200);
 L_b5:
     if (v1 != NULL) {
-        sub_144d9c130(v1, 239);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 239);
     }
     *(uint16_u *)&g_147665d8a = 32;
     *(ptr_u *)&g_147665d80 = v2;

@@ -17,5 +17,5 @@ uint64_t class_1461ced80::vf8(uint32_t a2)
     if (v2 != 0) {
         ((fn_t)v2)(v1);
     }
-    return sub_1403e35c0(this, a2);
+    return ((uint64_t)(sub_1403e35c0(this, a2)));
 }

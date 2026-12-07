@@ -25,7 +25,7 @@ int8_t sub_142139790(struct s_142139790_0 *a1, struct s_144eb41a0_0 *a2)
     local_b8 = *(uint128_t *)((void *)a2 + 112);
     sub_144dc3790(&local_b8, &local_a8);
     v3 = local_a8;
-    sub_140d6f820(a2,   &v4);
+    ((uint128_t (*)(FD_ANYARGS))sub_140d6f820)(a2,   &v4);
     if (0.5f >= as_f32((uint32_t)v4)) {
         v2 = v3;
     }

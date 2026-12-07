@@ -65,7 +65,7 @@ void sub_142428790(struct class_1461dc790 *a1, struct s_142428790_1 *a2)
         v4 = *(uint32_u *)(g_14615bae0 + ((uint64_t)v3 << 2));
     }
     sub_14544b920(local_3d8, 0x11ec0317, v4, 1);
-    sub_141248b20(a1, 23);
+    ((void (*)(FD_ANYARGS))sub_141248b20)(a1, 23);
     *(uint64_u *)&local_798[16] = a2->f0x44_64;
     *(uint128_t *)local_798 = *(uint128_u *)((void *)a2 + 52);
     sub_1412b1fd0(a1, local_798, v2, local_3d8, 1);

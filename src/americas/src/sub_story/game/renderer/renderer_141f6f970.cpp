@@ -19,7 +19,7 @@ uint64_t class_1466dfc30::vf24(void *a2, void *a3)
     *(uint64_u *)a3 = v6;
     v7 = f32_fma(1.1920929e-7f, (float)(int32_t)((uint32_t)v3 & 0x7fffff), -0.5f);
     v8 = f32_fma(1.1920929e-7f, (float)(int32_t)((uint32_t)v6 & 0x7fffff), -0.5f);
-    sub_144ea79f0(this, local_88);
+    sub_144ea79f0(((struct class_1466d3c90 *)(this)), local_88);
     *(uint128_t *)a2 = v_fmuladd32x4(v_shuffle32x4((uint128_t)as_u32(v8), (uint128_t)as_u32(v8), 0, 0, 0, 0), *(uint128_u *)&local_88[32], v_fmuladd32x4(v_shuffle32x4((uint128_t)as_u32(v7), (uint128_t)as_u32(v7), 0, 0, 0, 0), *(uint128_u *)&local_88[16], v_fmuladd32x4(*(uint128_t *)local_88, v_shuffle32x4((uint128_t)as_u32(v5), (uint128_t)as_u32(v5), 0, 0, 0, 0), *(uint128_u *)&local_88[48])));
     return v4;
 }

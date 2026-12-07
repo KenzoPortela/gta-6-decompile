@@ -12,7 +12,7 @@ void class_14669b8d0::sub_141c53e30(struct s_141c53e30_1 *a2)
     v256_t v6, v7, v8;
 
     v1 = (struct s_141c53e30_32 *)a2->f0x0_64;
-    *(uint128_t *)((void *)this + 16) = *(uint128_t *)v1;
+    *(uint128_t *)(((char *)((void *)this)) + 16) = *(uint128_t *)v1;
     v2 = (struct s_141c53e30_33 *)v1->f0x10_64;
     v3 = (struct s_141c53e30_33 *)this->f0x20_64;
     if (v3 != v2) {
@@ -28,18 +28,18 @@ void class_14669b8d0::sub_141c53e30(struct s_141c53e30_1 *a2)
         }
         this->f0x20_64 = (uint64_t)v2;
     }
-    *(v256_u *)((void *)this + 40) = *(v256_u *)((void *)v1 + 24);
+    *(v256_u *)(((char *)((void *)this)) + 40) = *(v256_u *)(((char *)((void *)v1)) + 24);
     this->f0x48_64 = v1->f0x38_64;
     this->f0x50_64 = v1->f0x40_64;
     this->f0x58_64 = v1->f0x48_64;
     this->f0x60_64 = v1->f0x50_64;
-    v6 = *(v256_u *)((void *)v1 + 88);
-    v7 = *(v256_u *)((void *)v1 + 120);
-    v8 = *(v256_u *)((void *)v1 + 180);
-    *(v256_u *)((void *)this + 168) = *(v256_u *)((void *)v1 + 152);
-    *(v256_u *)((void *)this + 136) = v7;
-    *(v256_u *)((void *)this + 104) = v6;
-    *(v256_u *)((void *)this + 196) = v8;
+    v6 = *(v256_u *)(((char *)((void *)v1)) + 88);
+    v7 = *(v256_u *)(((char *)((void *)v1)) + 120);
+    v8 = *(v256_u *)(((char *)((void *)v1)) + 180);
+    *(v256_u *)(((char *)((void *)this)) + 168) = *(v256_u *)(((char *)((void *)v1)) + 152);
+    *(v256_u *)(((char *)((void *)this)) + 136) = v7;
+    *(v256_u *)(((char *)((void *)this)) + 104) = v6;
+    *(v256_u *)(((char *)((void *)this)) + 196) = v8;
     this->f0xe4_32 = v1->f0xd4_32;
     this->f0xf4_64 = a2->f0x8_64;
     this->f0xf0_32 = a2->f0x10_32;

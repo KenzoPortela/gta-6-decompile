@@ -46,7 +46,7 @@ int32_t class_1466082d0::vf4(struct s_14004dc20_0 *a2)
             v9 = (void *)this->f0x18_64;
             v10 = 0;
             for (;;) {
-                if (*(uint8_t *)(v9 + v10) == v7) {
+                if (*(uint8_t *)(((char *)(v9)) + v10) == v7) {
                     v5 = 0;
                     v6 = this->f0x15_8;
                     return this->f0x38_8 != 0 ? (uint32_t)(v5 >= v6) : (uint32_t)(v5 == v6);
@@ -63,7 +63,7 @@ int32_t class_1466082d0::vf4(struct s_14004dc20_0 *a2)
     }
     v12 = (void *)this->f0x28_64;
     v13 = 0;
-    while (*(uint8_t *)(v12 + v13) != v4) {
+    while (*(uint8_t *)(((char *)(v12)) + v13) != v4) {
         v13 = v13 + 1;
         if (v11 == v13) {
             v6 = this->f0x15_8;

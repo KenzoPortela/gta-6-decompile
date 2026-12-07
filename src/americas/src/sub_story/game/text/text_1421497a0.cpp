@@ -12,11 +12,11 @@ uint64_t class_14670d370::vf44()
     bool v4;
 
     this->f0x80_8 = this->f0x80_8 | 0x10;
-    sub_145100b00(this,   &v1);
-    v2 = sub_145100b40(this,   &v3);
+    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v1);
+    v2 = ((float (*)(FD_ANYARGS))sub_145100b40)(this,   &v3);
     v4 = f32_unordered(as_f32((uint32_t)v1), as_f32((uint32_t)v2));
     if (f32_lessgreater(as_f32((uint32_t)v1), as_f32((uint32_t)v2)) || v4) {
         return v3;
     }
-    return sub_140c92be0(this, 1);
+    return sub_140c92be0(((struct class_146707380 *)(this)), 1);
 }

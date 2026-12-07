@@ -46,7 +46,7 @@ void sub_14209ab80(uint64_t a1)
                 *(uint64_u *)(g_1498c8d5c + v1) = 0xffffffff;
                 v1 = v1 + 32;
             } while (v1 != 1404);
-            sub_1455db934(&g_1498c92c0, 0, 255);
+            ((uint64_t (*)(FD_ANYARGS))sub_1455db934)(&g_1498c92c0, 0, 255);
         }
     }
     *(uint64_u *)local_50 = 54;

@@ -18,7 +18,7 @@ int8_t class_146687850::vf0(void *a2)
         v2 = (rax & 0xffffffffffffff00) | 1;
     } else {
         local_20 = v1;
-        v2 = class_1466878a0__vf0((struct class_1466878a0 *)__noarg, &local_20);
+        v2 = class_1466878a0__vf0(((uint64_t)((struct class_1466878a0 *)__noarg)), &local_20);
     }
     return v2;
 }
@@ -62,6 +62,6 @@ void *class_146687990__vf1(uint64_t a1, void *a2)
 
 void *sub_14235a6a0(uint64_t a1, void *a2)
 {
-    class_146687850__vf1((struct class_146687850 *)__noarg, a2);
+    class_146687850__vf1(((uint64_t)((struct class_146687850 *)__noarg)), a2);
     return a2;
 }

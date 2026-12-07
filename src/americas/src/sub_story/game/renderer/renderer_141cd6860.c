@@ -25,15 +25,15 @@ __regs_t sub_141cd6860(struct class_1463dbf88 *a1)
     if ((uint32_t)v1 > 3) {
         return __regs(  v1,   xmm0);
     }
-    v2 = sub_140660a70(  &xmm0);
+    v2 = ((int32_t (*)(FD_ANYARGS))sub_140660a70)(  &xmm0);
     if ((uint8_t)v2 == 0) {
         return __regs(  v2,   xmm0);
     }
-    v3 = sub_140555560(  &xmm0);
+    v3 = ((int32_t (*)(FD_ANYARGS))sub_140555560)(  &xmm0);
     if ((uint8_t)v3 == 0) {
         return __regs(  v3,   xmm0);
     }
-    v1 = sub_145902fc0((uint32_t)v1,   &xmm0);
+    v1 = ((int32_t (*)(FD_ANYARGS))sub_145902fc0)((uint32_t)v1,   &xmm0);
     if ((uint32_t)v1 == 0) {
         return __regs(  v1,   xmm0);
     }
@@ -59,7 +59,7 @@ __regs_t sub_141cd6860(struct class_1463dbf88 *a1)
             if (v9 == NULL) goto continue_b13;
             v1 = sub_145ed6bb0(v9->f0x5a_8, v9->f0x5c_8);
             if ((uint8_t)v1 != 0 && v9->f0x28_8 == 0) {
-                v1 = sub_14323e750(v9,   &xmm0);
+                v1 = ((uint64_t (*)(FD_ANYARGS))sub_14323e750)(v9,   &xmm0);
             }
         continue_b13:
             v8 = v8 + 8;

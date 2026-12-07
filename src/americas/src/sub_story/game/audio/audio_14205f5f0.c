@@ -10,7 +10,7 @@ int8_t sub_14205f5f0(uint32_t a1, uint8_t a2)
     uint8_t v2;
 
     if (((a2 != 3) | (uint8_t)sub_144e238f0(a1)) == 0) {
-        sub_143857240(a1,   &v1);
+        ((void (*)(FD_ANYARGS))sub_143857240)(a1,   &v1);
         v2 = as_f32((uint32_t)v1) >= 0.7f;
     } else {
         v2 = 0;

@@ -57,7 +57,7 @@ int32_t sub_1420bf680(struct s_1420bf680_0 *a1, struct s_1420bf680_1 *a2, struct
         v21 = v20 ? 0 : (v20 ? 0 : (uint64_t)(v3 >> 4) * 400 + (uint64_t)v4 + (uint64_t)(v3 & 0xf) * 24 + 16) + 8;
         v22 = *(uint64_u *)v21;
         if (v22 != 0) {
-            sub_144d9c130(v22, 200);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v22, 200);
             *(uint64_u *)v21 = 0;
         }
     } else {

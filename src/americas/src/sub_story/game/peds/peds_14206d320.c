@@ -15,7 +15,7 @@ void sub_14206d320(void)
     uint32_t v6;
     uint64_t v7, v8, v9, v10;
 
-    v1 = (struct s_14206d320_32 *)sub_145171180(  &v2);
+    v1 = (struct s_14206d320_32 *)((void * (*)(FD_ANYARGS))sub_145171180)(  &v2);
     v3 = (float)(int64_t)(uint64_t)v1->f0x58_32;
     v4 = v_shuffle32x4((uint128_t)as_u32(v3), (uint128_t)as_u32(v3), 0, 0, 0, 0);
     v5 = (v4 & u128(0x7fffff007fffff, 0x7fffff007fffff)) | u128(0x3f8000003f800000, 0x3f8000003f800000);

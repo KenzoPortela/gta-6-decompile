@@ -12,9 +12,9 @@ uint64_t class_14654fde0::vf22(struct s_142099370_1 *a2)
     if (a2->f0x21_8 == 1) {
         this->f0x90_64 = a2->f0x28_64;
         this->f0x80_64 = a2->f0x30_64;
-        v2 = *(uint128_u *)((void *)a2 + 56);
-        *(uint128_u *)((void *)this + 104) = v_shuffle32x4(v2, v2, 2, 3, 0, 1);
-        *(uint128_u *)((void *)this + 72) = *(uint128_u *)((void *)a2 + 72);
+        v2 = *(uint128_u *)(((char *)((void *)a2)) + 56);
+        *(uint128_u *)(((char *)((void *)this)) + 104) = v_shuffle32x4(v2, v2, 2, 3, 0, 1);
+        *(uint128_u *)(((char *)((void *)this)) + 72) = *(uint128_u *)(((char *)((void *)a2)) + 72);
         v1 = a2->f0x58_64;
         this->f0x40_64 = v1;
     }

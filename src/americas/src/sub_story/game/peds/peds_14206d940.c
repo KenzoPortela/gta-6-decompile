@@ -32,7 +32,7 @@ void sub_14206d940(struct class_146522430 *a1, void *a2, struct s_14206d940_2 *a
         return;
     }
     v3 = sub_144e2d5a0(v2 + 5264, v1, &local_48, 2, 0);
-    sub_141c21250(*(uint32_u *)(a1->f0x828_64 + 156), 1,   &v4);
+    ((void (*)(FD_ANYARGS))sub_141c21250)(*(uint32_u *)(a1->f0x828_64 + 156), 1,   &v4);
     if (as_f32((uint32_t)v4) > as_f32((uint32_t)v3)) {
         return;
     }

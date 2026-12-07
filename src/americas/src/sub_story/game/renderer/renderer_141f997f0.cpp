@@ -13,15 +13,15 @@ uint64_t class_146209560::vf2()
     int64_t v4;
     v256_t v7;
 
-    v1 = (void *)this + 336;
-    sub_140004b40(v1);
+    v1 = ((char *)((void *)this)) + 336;
+    sub_140004b40(((struct s_140004b40_0 *)(v1)));
     v2 = this->f0x14c_32;
     if (v2 > 0) {
-        v3 = (void *)this + 8;
+        v3 = ((char *)((void *)this)) + 8;
         v4 = 0;
         v5 = v2;
         for (;;) {
-            v6 = *(ptr_u *)(v3 + ((uint32_t)*(uint16_u *)((void *)this + (v4 << 1) + 300) << 4) + 8);
+            v6 = *(ptr_u *)(((char *)(v3)) + ((uint32_t)*(uint16_u *)(((char *)((void *)this)) + (v4 << 1) + 300) << 4) + 8);
             if (v6 != NULL) {
                 VCALL(v6, 0)(v6, 1);
                 v5 = this->f0x14c_32;
@@ -32,7 +32,7 @@ uint64_t class_146209560::vf2()
     }
     v7 = *(v256_t *)&g_14615c000;
     this->f0x14c_32 = 0;
-    *(v256_u *)((void *)this + 264) = v7;
+    *(v256_u *)(((char *)((void *)this)) + 264) = v7;
     this->f0x128_16 = 16;
-    return sub_144d9dab0(v1);
+    return ((uint64_t)(sub_144d9dab0(((struct s_140004b40_0 *)(v1)))));
 }

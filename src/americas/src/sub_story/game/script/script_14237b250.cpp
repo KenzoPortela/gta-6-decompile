@@ -22,5 +22,5 @@ uint64_t class_1461c9f90::vf4()
         }
         v2 = 3;
     }
-    return sub_1419699b0(this, v2);
+    return sub_1419699b0(((struct class_1461ade80 *)(this)), v2);
 }

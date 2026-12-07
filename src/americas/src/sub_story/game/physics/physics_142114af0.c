@@ -22,7 +22,7 @@ void *sub_142114af0(struct s_140468ae0_0 *a1, struct s_142114af0_1 *a2)
     v4 = f32_unordered(v3, -1.0f);
     if (f32_lessgreater(v3, -1.0f) || v4) {
         a2->f0xc_32 = v1->f0x4_32;
-        return sub_1406edf20(a2, v3, 2);
+        return ((void * (*)(FD_ANYARGS))sub_1406edf20)(a2, v3, 2);
     }
     return v2;
 }

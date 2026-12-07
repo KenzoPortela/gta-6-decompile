@@ -13,7 +13,7 @@
 struct class_146208c80 *class_146208c80::ctor()
 {
     ((struct class_14651ccc0 *)((struct class_14651ccc0 *)this))->ctor();
-    this->vt = (void *)&g_146208c80;
+    this->vt = ((struct class_146208c80_vtbl *)((void *)&g_146208c80));
     ((struct class_1466227b0 *)((struct class_1466227b0 *)((uint64_t)this + 368)))->ctor_2();
     ((struct class_14667b360 *)((struct class_14667b360 *)((uint64_t)this + 480)))->ctor();
     this->f0x290_8 = this->f0x290_8 & 0xfe;

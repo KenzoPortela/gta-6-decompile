@@ -16,7 +16,7 @@ struct s_14050c330_0 *class_1461ca0a0::vf9()
     uint32_t local_10;
     uint32_t local_c;
 
-    sub_144f16940((void *)this + 32, &local_c);
+    sub_144f16940(((char *)((void *)this)) + 32, &local_c);
     v1 = local_c;
     if ((~v1 & 0xfffffff) == 0) {
         v2 = 0x3fffff;
@@ -28,5 +28,5 @@ struct s_14050c330_0 *class_1461ca0a0::vf9()
     if (v3 == NULL) {
         return v3;
     }
-    return sub_142a56560(v3);
+    return ((struct s_14050c330_0 *)(sub_142a56560(v3)));
 }

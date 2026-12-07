@@ -17,14 +17,14 @@ struct class_146622f10 *class_146622f10::vf0(uint32_t a2)
     uint64_t v4, v8, v10;
     bool v11;
 
-    v1 = (void *)this + 56;
-    this->vt = (void *)&g_146622f10;
-    sub_1452d56f0((void *)this + 72);
-    sub_14501e9e0(v1);
+    v1 = ((char *)((void *)this)) + 56;
+    this->vt = ((struct class_146622f10_vtbl *)((void *)&g_146622f10));
+    sub_1452d56f0(((struct s_1404dfad0_0 *)(((char *)((void *)this)) + 72)));
+    sub_14501e9e0(((struct s_140324ed0_0 *)(v1)));
     if (a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_149e24d78;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e24d78));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = v2->f0x20_64;
     v5 = ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0x7f000000) | v3) + 0x1000000;

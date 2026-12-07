@@ -44,12 +44,12 @@ void sub_141c7b900(void)
         sub_145c0f150(v2);
     }
     *(ptr_u *)&g_149975a40 = v2;
-    v3 = *(ptr_u *)&g_14abbeef0;
-    v4 = sub_1450cef40(v3->f0x8_64, v3->f0x10_32, 0x6586f87c, 1);
+    v3 = ((struct s_14003afa0_32 *)(*(ptr_u *)&g_14abbeef0));
+    v4 = sub_1450cef40(((void *)(v3->f0x8_64)), v3->f0x10_32, 0x6586f87c, 1);
     sub_141d4a990();
     v5 = (struct s_1448b3d50_0 *)sub_144f97130(56);
     if (v5 != NULL) {
-        sub_1448b3d50(v5, &g_14633b9d0, (int64_t)(int32_t)v4);
+        sub_1448b3d50(v5, ((struct s_14003aff0_32 *)(&g_14633b9d0)), (int64_t)(int32_t)v4);
     }
     *(ptr_u *)&g_147c17970 = v5;
     sub_14107fff0();

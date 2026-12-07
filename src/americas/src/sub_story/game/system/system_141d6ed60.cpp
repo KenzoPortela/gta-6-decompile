@@ -14,7 +14,7 @@ uint64_t class_146400e18::sub_141d6ed60(uint16_t a2)
     v2 = a2;
     v3 = v2 - v1;
     if (v2 < v1 || this->f0x9c_32 + v1 <= v2) {
-        v4 = sub_144f1ba00(v1, this->f0x10_64, a2);
+        v4 = ((uint64_t)(sub_144f1ba00(v1, ((void *)(this->f0x10_64)), a2)));
         if (v4 == 0) {
             return 0x6c8555b7;
         }

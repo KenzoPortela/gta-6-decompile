@@ -8,7 +8,7 @@ void sub_1423430e0(uint64_t a1, struct class_1461bd9d0 *a2)
 {
     if (a2 != NULL) {
         ((struct class_1461b3da0 *)((struct class_1461b3da0 *)a2))->ctor();
-        a2->vt = (void *)&g_1461bd9d0;
+        a2->vt = ((struct class_1461bd9d0_vtbl *)((void *)&g_1461bd9d0));
         a2->f0x8_64 = (uint64_t)&g_1461b3e50;
         a2->f0x10_64 = (uint64_t)&g_1461b3e60;
         a2->f0x18_64 = (uint64_t)&g_1461b3e70;

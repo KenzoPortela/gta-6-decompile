@@ -21,7 +21,7 @@ struct s_141a3f520_0 *sub_1422f9220(void)
 {
     struct s_141a3f520_0 *v1;
 
-    v1 = (struct s_141a3f520_0 *)sub_144d9c160(232, 8);
+    v1 = (struct s_141a3f520_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(232, 8);
     if (v1 != NULL) {
         sub_141a3f520(v1);
     }

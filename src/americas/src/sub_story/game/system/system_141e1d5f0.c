@@ -234,7 +234,7 @@ float sub_141e1d5f0(struct s_141e1d5f0_0 *a1, struct s_141e1d5f0_1 *a2)
                                                             v9 = v24;
                                                         } else {
                                                             v36 = sub_1450e52e0(v35 + 16, 54);
-                                                            if ((uint32_t)sub_144dc06c0((uint32_t)v36, 54)   > 199) {
+                                                            if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v36, 54)   > 199) {
                                                                 v9 = v24;
                                                             } else {
                                                                 v9 = v24 * *(float_u *)&g_149e39228;

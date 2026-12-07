@@ -11,8 +11,8 @@ struct class_1466b9f50 *class_1466b9f50::ctor(struct s_140fdecc0_1 *a2)
     uint64_t v1, v2;
 
     ((struct class_1466c1a00 *)((struct class_1466c1a00 *)this))->ctor(a2);
-    this->vt = (void *)&g_1466b9f50;
-    *(uint128_t *)((void *)this + 592) = 0;
+    this->vt = ((struct class_1466b9f50_vtbl *)((void *)&g_1466b9f50));
+    *(uint128_t *)(((char *)((void *)this)) + 592) = 0;
     this->f0x260_64 = 0;
     this->f0x268_64 = 0x1ffffffff;
     this->f0x270_32 = 0;

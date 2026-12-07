@@ -17,11 +17,11 @@ void sub_14211ae50(struct s_14211ae50_0 *a1)
             do {
                 v4 = *(uint64_u *)v2;
                 if (v4 != 0) {
-                    sub_144d9c130(v4, 64);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 64);
                 }
                 v5 = *(uint64_u *)(v2 + 8);
                 if (v5 != 0) {
-                    sub_144d9c130(v5, 8);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 8);
                 }
                 v2 = v2 + 16;
             } while ((uint64_t)v2 != v3);

@@ -31,7 +31,7 @@ int32_t sub_141dcc720(uint64_t a1)
             }
         continue_b2:
             if (v4 == 760) {
-                sub_144d9dab0(&g_14abcdd58, 208);
+                ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_14abcdd58, 208);
                 return v3;
             }
             v4 = v4 + 24;
@@ -50,6 +50,6 @@ int32_t sub_141dcc720(uint64_t a1)
     continue_b9:
         v2 = v2 + 24;
     } while (v2 != 784);
-    sub_144d9dab0(&g_14abcdd58, 208);
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_14abcdd58, 208);
     return v3;
 }

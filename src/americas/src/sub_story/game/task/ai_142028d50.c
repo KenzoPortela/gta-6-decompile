@@ -29,7 +29,7 @@ int8_t sub_142028d50(struct s_14504fd40_0 *a1, struct s_142028d50_1 *a2)
     if (v2 != NULL) {
         v3 = (struct s_142028d50_33 *)sub_1411a3b20(v2);
         if (v3 != NULL) {
-            sub_1401a8ac0(v3->f0x24_32,   &v4);
+            ((float (*)(FD_ANYARGS))sub_1401a8ac0)(v3->f0x24_32,   &v4);
             v5 = 1;
             if (as_f32((uint32_t)v4) > 1e-6f) {
                 return v5;

@@ -19,22 +19,22 @@ struct class_1461d81c0 *class_1461d81c0::deleting_dtor(uint32_t a2)
     uint64_t v4, v8, v10;
     bool v11;
 
-    this->vt = (void *)&g_1461d81c0;
-    sub_144e510e0((void *)this + 2320);
+    this->vt = ((struct class_1461d81c0_vtbl *)((void *)&g_1461d81c0));
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)this)) + 2320)));
     this->f0x700_64 = 128;
     this->f0x6c4_32 = 0;
     v1 = (void *)this->f0x6c8_64;
     if ((uint64_t)this + 1744 != (uint64_t)v1 && v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x6c0_32 = 6;
     this->f0x6c8_64 = 0;
-    sub_144f67c80((void *)this + 160);
-    sub_14098eee0(this);
+    sub_144f67c80(((struct s_140095710_0 *)(((char *)((void *)this)) + 160)));
+    sub_14098eee0(((struct class_146307400 *)(this)));
     if (a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_1475a0b30;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_1475a0b30));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = v2->f0x20_64;
     v5 = ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0x7f000000) | v3) + 0x1000000;

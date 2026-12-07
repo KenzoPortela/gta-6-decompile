@@ -66,7 +66,7 @@ int32_t sub_141c05d30(struct s_141c05d30_0 *a1)
             if ((uint32_t)v6 == 0) {
                 return 0;
             }
-            if ((uint32_t)sub_144dc06c0((uint32_t)v6, 47)   > 2000) {
+            if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v6, 47)   > 2000) {
                 return 0;
             }
             v3 = a1->f0x9c_32;

@@ -22,10 +22,10 @@ void class_14631faf0::vf2()
         v3 = (int64_t)v2 << 2;
         v4 = 0;
         do {
-            if (*(uint32_u *)((void *)v1 + v4 + 648) == 0x3755f240) {
+            if (*(uint32_u *)(((char *)((void *)v1)) + v4 + 648) == 0x3755f240) {
                 v5 = this->f0xc_64;
-                sub_140073530(local_20, v5, v5 >> 32);
-                sub_140522670(local_20, 30, 1);
+                sub_140073530(((struct class_14670d520 *)(local_20)), v5, v5 >> 32);
+                sub_140522670(((struct s_140014c20_0 *)(local_20)), 30, 1);
                 v1 = (struct s_141fc0640_32 *)this->f0x20_64;
                 break;
             }

@@ -19,9 +19,9 @@ uint64_t class_1463445a0::vf160()
     }
     v2 = (struct s_141fd1010_32 *)this->f0x2e0_64;
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0x63bf4545)   != 0) {
-        v2->f0x60_64 = sub_144edcb00((void *)this + 336);
-        sub_145201e10(this, local_e8);
-        v2->f0x9c_32 = (uint32_t)sub_145202190(local_e8, 2);
+        v2->f0x60_64 = ((uint64_t)(sub_144edcb00(((char *)((void *)this)) + 336)));
+        sub_145201e10(this, ((struct s_145201e10_1 *)(local_e8)));
+        v2->f0x9c_32 = (uint32_t)sub_145202190(((struct s_14013d760_0 *)(local_e8)), 2);
     }
     v3 = (struct s_141fd1010_32 *)this->f0x2e0_64;
     v4 = VCALL(v3, 0)(v3, 0x6f8e42f9);

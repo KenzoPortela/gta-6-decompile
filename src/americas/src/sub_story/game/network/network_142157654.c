@@ -975,7 +975,7 @@ int32_t sub_142158744(struct s_142157654_0 *a1, void *a2, uint64_t a3, struct s_
     }
     v4 = (void *)a7;
     v5 = a2 + 2;
-    sub_142157654(a1, v5, a2 + a3 - (uint64_t)v5 - 4, a4, a5, &local_38, v4,   &v6);
+    ((__regs_t (*)(FD_ANYARGS))sub_142157654)(a1, v5, a2 + a3 - (uint64_t)v5 - 4, a4, a5, &local_38, v4,   &v6);
     if ((uint32_t)v6 != 0) {
         return v6;
     }

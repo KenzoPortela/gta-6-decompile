@@ -11,7 +11,7 @@ void class_1465b8b00::vf4()
     float v9, v10, v11, v12, v13, v14, v15, v16, v17, v18;
     uint128_t local_18;
 
-    v1 = *(uint128_t *)((void *)this + 3600);
+    v1 = *(uint128_t *)(((char *)((void *)this)) + 3600);
     v2 = *(uint128_t *)this->f0xdf0_64;
     v3 = v_sub16x8(v2, v1);
     local_18 = v3;

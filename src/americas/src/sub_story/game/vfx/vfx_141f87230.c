@@ -25,5 +25,5 @@ uint64_t sub_141f87230(struct s_141f87230_0 *a1, struct s_141f87230_1 *a2)
     } else {
         v4 = as_f32(a1->f0x30_32);
     }
-    return sub_144db6270(a2, f32_min_x86(v4, *(float_u *)(v2 + (v3 << 2))) * a2->f0x40_f32);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144db6270)(a2, f32_min_x86(v4, *(float_u *)(v2 + (v3 << 2))) * a2->f0x40_f32);
 }

@@ -18,5 +18,5 @@ uint64_t class_1463100a0::vf47()
         }
         this->f0xf0_64 = (uint64_t)v1;
     }
-    return sub_14066bb50(v1);
+    return ((uint64_t)(sub_14066bb50(v1)));
 }

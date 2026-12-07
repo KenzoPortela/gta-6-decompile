@@ -15,10 +15,10 @@ struct class_1463e2310 *class_1463e2310::ctor(struct class_1463e2240 *a2)
     this->f0x10_64 = (uint64_t)a2;
     this->f0x18_32 = 256;
     this->f0x20_32 = v1;
-    this->vt = (void *)&g_1463e2310;
+    this->vt = ((struct class_1463e2310_vtbl *)((void *)&g_1463e2310));
     this->f0x72_8 = 0;
-    *(v256_u *)((void *)this + 72) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 40) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 81) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 72) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 40) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 81) = v256(0, 0, 0, 0);
     return this;
 }

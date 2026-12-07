@@ -26,7 +26,7 @@ void class_14637d140::sub_141fdd510()
         *(v256_u *)&local_110[152] = v256(0, 0, 0, 0);
         *(v256_u *)&local_110[184] = v256(0, 0, 0, 0);
         *(v256_u *)&local_110[226] = v256(0, 0, 0, 0);
-        if ((uint8_t)sub_14519fae0(v1, local_110) != 0) {
+        if ((uint8_t)sub_14519fae0(v1, ((struct s_1400704c0_1 *)(local_110))) != 0) {
             sub_142df0af0(this, 3, 1, 0);
             this->f0x123_8 = this->f0x123_8 | 1;
             return;
@@ -48,7 +48,7 @@ void class_14637d140::sub_141fdd510()
     *(v256_u *)&local_110[152] = v256(0, 0, 0, 0);
     *(v256_u *)&local_110[184] = v256(0, 0, 0, 0);
     *(v256_u *)&local_110[226] = v256(0, 0, 0, 0);
-    if ((uint8_t)sub_14519fae0(v2, local_110) == 0) {
+    if ((uint8_t)sub_14519fae0(v2, ((struct s_1400704c0_1 *)(local_110))) == 0) {
         return;
     }
     sub_142df0af0(this, 2, 1, 0);

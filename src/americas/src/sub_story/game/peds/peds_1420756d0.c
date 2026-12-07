@@ -10,7 +10,7 @@ uint128_t sub_1420756d0(struct s_1406ffbb0_0 *a1, uint8_t a2)
     uint128_t v1;
     bool v2;
 
-    sub_1406ffbb0(a1, a2, -1.0f, -1.0f, 1,   &v1);
+    ((int32_t (*)(FD_ANYARGS))sub_1406ffbb0)(a1, a2, -1.0f, -1.0f, 1,   &v1);
     v2 = a2 != 0;
     if (v2) {
         if ((uint8_t)sub_145073ad0(1, 1, 0) != 0) {

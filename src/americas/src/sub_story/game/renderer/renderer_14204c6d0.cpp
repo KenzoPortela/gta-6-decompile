@@ -30,7 +30,7 @@ int8_t class_1465ee3c0::vf4(struct s_14004dc20_0 *a2)
     v2 = v1->f0x9c_32;
     v3 = (struct s_14204c6d0_33 *)sub_144f3e9a0(v2, 0, 0xffffffff);
     if (v3 != NULL) {
-        v4 = sub_1452fec40(v3->f0xd0_32, v3->f0x1e0_64, 0);
+        v4 = sub_1452fec40(v3->f0xd0_32, ((struct class_146628a10 *)(v3->f0x1e0_64)), 0);
         v5 = 1;
         if ((uint8_t)v4 != 0) {
             return v5;
@@ -40,7 +40,7 @@ int8_t class_1465ee3c0::vf4(struct s_14004dc20_0 *a2)
     if (v6 == NULL || (v6->f0x10_32 & 0xd) != 1) {
         return 0;
     }
-    v7 = sub_144feb630(v6, 0);
+    v7 = ((uint64_t)(sub_144feb630(v6, 0)));
     v8 = (struct s_14204c6d0_35 *)sub_144f1b9b0((uint16_t)v7);
     if (v8 != NULL) {
         v9 = VCALL(v8, 1)(v8, 0xa8d9022d);

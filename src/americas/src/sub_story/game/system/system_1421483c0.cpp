@@ -14,7 +14,7 @@ int32_t class_146704570::vf15()
     uint32_t v4;
     uint32_t local_1c;
 
-    v1 = (void *)this + 152;
+    v1 = ((char *)((void *)this)) + 152;
     sub_144f16940(v1, &local_1c);
     if ((~local_1c & 0xfffffff) != 0) {
         v2 = sub_144e7ac10(v1);

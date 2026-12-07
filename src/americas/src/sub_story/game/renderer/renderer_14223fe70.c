@@ -246,7 +246,7 @@ void sub_1422402f0(uint32_t a1)
             v23 = v22 + v21 * 24;
             v24 = *(uint32_u *)v13;
             *(uint32_u *)(v23 + 16) = v24;
-            sub_1422404e0(v23 + 24, v13 + 8, v24, ((uint64_t)v11 & 0xffffffffffffff00) | v20);
+            ((struct s_1422404e0_0 * (*)(FD_ANYARGS))sub_1422404e0)(v23 + 24, v13 + 8, v24, ((uint64_t)v11 & 0xffffffffffffff00) | v20);
             v2 = *(ptr_u *)&g_147453c00;
             v7 = v2 + v6;
             v25 = *(uint128_t *)v7;

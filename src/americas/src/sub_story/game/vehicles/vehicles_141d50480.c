@@ -56,7 +56,7 @@ uint64_t sub_141d50480(struct s_141d50480_0 *a1, void *a2, uint64_t a3)
             goto continue_b9;
         }
         if ((v9 >> 9) & 1) {
-            sub_141a1bbd0(local_60,   &v1);
+            ((uint128_t (*)(FD_ANYARGS))sub_141a1bbd0)(local_60,   &v1);
         } else {
             v1 = sub_145282af0(local_60);
         }

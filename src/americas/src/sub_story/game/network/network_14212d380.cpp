@@ -6,6 +6,6 @@
 
 uint64_t class_146697e90::vf4()
 {
-    sub_140c2e1d0((void *)this + 968);
-    return sub_140c2e1d0((void *)this + 984);
+    sub_140c2e1d0(((struct s_140c2e1d0_0 *)(((char *)((void *)this)) + 968)));
+    return sub_140c2e1d0(((struct s_140c2e1d0_0 *)(((char *)((void *)this)) + 984)));
 }

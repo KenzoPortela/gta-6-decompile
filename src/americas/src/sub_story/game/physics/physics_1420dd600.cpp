@@ -38,17 +38,17 @@ int32_t class_146620290::vf4(struct s_14004dc20_0 *a2)
             v4 = 0;
         } else {
             v6 = (void *)v5->f0x10_64;
-            if ((*(uint8_t *)(v6 + 866) & 0x20) != 0) {
+            if ((*(uint8_t *)(((char *)(v6)) + 866) & 0x20) != 0) {
                 v7 = v5->f0x118_16;
                 if (v7 == 0) {
                     v4 = 0;
                 } else {
-                    v8 = *(ptr_u *)v5->f0x110_64;
+                    v8 = ((struct s_1420dd600_37 *)(*(ptr_u *)v5->f0x110_64));
                     if (v8 == NULL) {
                         v4 = 0;
                     } else if ((*(uint32_u *)(v8->f0x10_64 + 28) & 0xfffffffe) != 2) {
                         v4 = 0;
-                    } else if (*(int8_t *)(v6 + 842) > -1) {
+                    } else if (*(int8_t *)(((char *)(v6)) + 842) > -1) {
                         v4 = 0;
                     } else {
                         v4 = ((uint64_t)this & 0xffffffffffffff00) | (uint8_t)(v5->f0x38_32 < v7);

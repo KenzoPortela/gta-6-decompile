@@ -18,9 +18,9 @@ uint64_t sub_14237b0e0(struct class_1461aef30 *a1)
 
 struct class_1461c9fd0 *class_1461c9fd0::deleting_dtor(uint32_t a2)
 {
-    sub_14237b0e0(this);
+    sub_14237b0e0(((struct class_1461aef30 *)(this)));
     if (a2 != 0) {
-        sub_1400bc0e0(this);
+        sub_1400bc0e0(((uint64_t)(this)));
     }
     return this;
 }

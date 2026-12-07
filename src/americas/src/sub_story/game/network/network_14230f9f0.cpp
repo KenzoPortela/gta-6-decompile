@@ -9,7 +9,7 @@ int8_t class_1461abc90::vf16()
     float v3, v4;
     bool v5;
 
-    v1 = *(uint128_t *)((void *)this + 192);
+    v1 = *(uint128_t *)(((char *)((void *)this)) + 192);
     v2 = v_fmul32x4(v1, v1);
     v3 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v2, v2, 0, 2, 4, 6), v_shuffle32x4(v2, v2, 1, 3, 5, 7)));
     v4 = as_f32(rsqrtss(as_u32(v3)));

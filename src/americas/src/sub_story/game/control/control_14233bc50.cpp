@@ -23,7 +23,7 @@ uint64_t class_1461b6ee0::dtor()
     struct s_14233bc50_36 *v9, *v10;
     struct s_14233bc50_37 *v11;
 
-    self->vt = (void *)&g_1461b6ee0;
+    self->vt = ((struct class_1461b6ee0_vtbl *)((void *)&g_1461b6ee0));
     self->f0x8_64 = (uint64_t)&g_1461a2320;
     self->f0x10_64 = (uint64_t)&g_1461aa310;
     self->f0x18_64 = (uint64_t)&g_1461aa320;
@@ -38,9 +38,9 @@ uint64_t class_1461b6ee0::dtor()
     if ((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
         return ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)self))->dtor();
     }
-    v4 = (void *)self + 64;
+    v4 = ((char *)((void *)self)) + 64;
     v5 = (struct s_14233bc50_33 *)v1->f0x18_64;
-    for (; v5 != NULL; v5 = v5->f0x0_64) {
+    for (; v5 != NULL; v5 = ((struct s_14233bc50_33 *)(v5->f0x0_64))) {
         v6 = (struct s_14233bc50_34 *)v5->f0x8_64;
         if (v6 == v4 && (uint64_t)v6 != v5->f0x18_64) {
             v5->f0x8_64 = v6->f0x10_64;

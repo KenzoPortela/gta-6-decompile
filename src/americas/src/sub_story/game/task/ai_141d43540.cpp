@@ -26,7 +26,7 @@ struct s_141d43540_0 *sub_141d43540(struct s_141d43540_0 *a1)
 {
     a1->f0x0_32 = 0xffffffff;
     a1->f0x4_64 = 0x3f800000;
-    *(uint128_t *)((void *)a1 + 16) = 0;
+    *(uint128_t *)(((char *)((void *)a1)) + 16) = 0;
     return a1;
 }
 
@@ -139,16 +139,16 @@ void sub_141d436e0(void)
     *(uint64_u *)&g_149e6fc38 = 0xffffffff00004000;
     *(uint32_u *)&g_149e6fc40 = 0x1010100;
     *(uint64_u *)&g_149e6fc44 = 0xbf80000040400000;
-    *(uint64_u *)((void *)&g_149e6fc44 + 8) = 0;
+    *(uint64_u *)(((char *)((void *)&g_149e6fc44)) + 8) = 0;
     sub_145af7db0(&g_149e6fc58);
     *(uint32_u *)&g_149e6fdb0 = 0;
     *(uint64_u *)&g_149e6fe20 = 0;
     *(uint32_u *)&g_149e6fdc8 = 0;
     *(uint128_u *)&g_149e6fdb8 = 0;
     *(uint64_u *)&g_149e6fe30 = 0x3f8000003f800000;
-    *(uint64_u *)((void *)&g_149e6fe30 + 8) = 0x3f8000003f800000;
+    *(uint64_u *)(((char *)((void *)&g_149e6fe30)) + 8) = 0x3f8000003f800000;
     *(uint64_u *)&g_149e6fe40 = 0x3f8000003f800000;
-    *(uint64_u *)((void *)&g_149e6fe40 + 8) = 0x3f8000003f800000;
+    *(uint64_u *)(((char *)((void *)&g_149e6fe40)) + 8) = 0x3f8000003f800000;
     *(uint64_u *)&g_149e6fe50 = 0x3ba3d70a3ca3d70a;
     *(uint32_u *)&g_149e6fe58 = 0;
     *(uint64_u *)&g_149e6fe80 = 0;
@@ -157,7 +157,7 @@ void sub_141d436e0(void)
     *(uint8_t *)&g_149e6fec1 = 0;
     *(uint32_u *)&g_149e6ffc8 = 0;
     *(uint64_u *)&g_149e6ffd0 = 0xbf800000bf800000;
-    *(uint64_u *)((void *)&g_149e6ffd0 + 8) = 0x3f800000bf800000;
+    *(uint64_u *)(((char *)((void *)&g_149e6ffd0)) + 8) = 0x3f800000bf800000;
     *(uint64_u *)&g_149e6ffe0 = 0xbf800000bf800000;
     *(uint64_u *)&g_149e6ffe8 = 0xffffffff;
     *(uint8_t *)&g_149e6fff0 = 0;
@@ -250,7 +250,7 @@ void sub_141d43920(uint128_t a1)
         v3 = v3 + 160;
     } while (v3 != 5120);
     *(uint32_u *)&g_14a9b04f0 = 0;
-    sub_145af7e30(192,   &v4,   &v5);
+    ((void (*)(FD_ANYARGS))sub_145af7e30)(192,   &v4,   &v5);
     v6 = concat256_128(v4, v5);
     v7 = v_eq32x8(v6, v6);
     *(uint32_u *)&g_14a9b0590 = 0;

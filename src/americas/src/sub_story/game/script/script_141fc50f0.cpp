@@ -14,10 +14,10 @@ struct class_14632d0b0 *class_14632d0b0::vf1()
     if (v1 != NULL) {
         v2 = this->f0xc0_32;
         ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
-        v1->vt = (void *)&g_14632d520;
-        *(v256_u *)((void *)v1 + 160) = *(v256_u *)((void *)this + 160);
+        v1->vt = ((struct class_14632d0b0_vtbl *)((void *)&g_14632d520));
+        *(v256_u *)(((char *)((void *)v1)) + 160) = *(v256_u *)(((char *)((void *)this)) + 160);
         v1->f0x10_32 = 422;
-        v1->vt = (void *)&g_14632d0b0;
+        v1->vt = ((struct class_14632d0b0_vtbl *)((void *)&g_14632d0b0));
         v1->f0xc0_32 = v2;
         v1->f0x20_8 = v1->f0x20_8 | 8;
     }

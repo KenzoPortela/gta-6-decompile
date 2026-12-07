@@ -53,7 +53,7 @@ void sub_142077030(struct s_142077030_0 *a1)
     if (v4 == NULL) {
         return;
     }
-    v5 = (struct s_142077030_34 *)sub_140113b30(v4->f0x14_32, v4->f0x18_64);
+    v5 = (struct s_142077030_34 *)sub_140113b30(v4->f0x14_32, ((void *)(v4->f0x18_64)));
     if (v5 == NULL) {
         return;
     }
@@ -73,20 +73,20 @@ void sub_142077030(struct s_142077030_0 *a1)
             return;
         }
     }
-    sub_144ee9d60(&local_558, v1);
+    sub_144ee9d60(((struct s_144ee9d60_0 *)(&local_558)), v1);
     v8 = local_558;
     if (v8 == 0) {
         return;
     }
-    if ((uint8_t)sub_14033e5b0(v8, 0x7fff) == 0) {
+    if ((uint8_t)sub_14033e5b0(((void *)(v8)), 0x7fff) == 0) {
         return;
     }
-    sub_140acc3f0(&local_558, local_6d8, 0);
+    sub_140acc3f0(((struct s_140acc3f0_0 *)(&local_558)), ((struct s_1404610f0_1 *)(local_6d8)), 0);
     if (*(uint32_u *)&local_5d8[16] == 0 || *(uint32_u *)&local_5d8[20] == 0) {
         return;
     }
-    v9 = sub_140bc7340(local_558);
-    sub_1451f5440(local_6d8);
+    v9 = sub_140bc7340(((struct s_140bc7340_0 *)(local_558)));
+    sub_1451f5440(((struct s_1404610f0_1 *)(local_6d8)));
     if ((uint32_t)v9 == 0) {
         return;
     }
@@ -98,11 +98,11 @@ void sub_142077030(struct s_142077030_0 *a1)
     v14 = as_f32(rsqrtss(as_u32(v13)));
     if (!(5.0f > as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v13), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v14 * v14 * v13, -0.5f, 0.5f), v14, v14) * v13), 0, 32))))) {
         ((struct class_1462a7840 *)((struct class_1462a7840 *)local_6d8))->ctor_2(v1, v5);
-        sub_140dbdf50(local_590);
-        sub_140dbe000(local_6d8, local_590);
+        sub_140dbdf50(((struct s_140185da0_0 *)(local_590)));
+        sub_140dbe000(((struct class_14625c0a0 *)(local_6d8)), ((struct s_140057960_0 *)(local_590)));
         a1->f0x160_32 = *(uint32_u *)&g_14abbef40;
         *(ptr_u *)local_6d8 = (void *)&g_1467149b0;
-        v15 = *(ptr_u *)local_5d8;
+        v15 = ((struct s_1400016d0_33 *)(*(ptr_u *)local_5d8));
         if (v15 != NULL) {
             sub_1450cb0e0(v15, local_5d8);
         }

@@ -26,7 +26,7 @@ int8_t class_1465ff870::vf4()
     uint128_t local_88;
     uint128_t local_78;
 
-    v1 = *(ptr_u *)&g_14a02ceb8;
+    v1 = ((struct s_1401338a0_32 *)(*(ptr_u *)&g_14a02ceb8));
     v2 = v1->f0xc_32;
     if (v2 == 0) {
         v3 = 0;
@@ -35,7 +35,7 @@ int8_t class_1465ff870::vf4()
         v5 = v1->f0x30_32;
         v3 = 0;
         for (;;) {
-            if ((~*(uint32_u *)(v4 + ((uint64_t)((uint32_t)v3 & 0x1ffff) << 2)) & v5) == 0) break;
+            if ((~*(uint32_u *)(((char *)(v4)) + ((uint64_t)((uint32_t)v3 & 0x1ffff) << 2)) & v5) == 0) break;
             v6 = (uint32_t)v3 + 1;
             if (v2 == v6) {
                 return 0;
@@ -50,10 +50,10 @@ int8_t class_1465ff870::vf4()
     v8 = v2;
     for (;;) {
         v9 = (void *)(v1->f0x0_64 + v1->f0x8_32 * (uint32_t)v3);
-        v10 = *(uint32_u *)(v9 + 0x2b58);
-        if ((*(uint32_u *)((void *)this + ((uint64_t)(v10 >> 5) << 2) + 20) >> (v10 & 0x1f)) & 1) {
+        v10 = *(uint32_u *)(((char *)(v9)) + 0x2b58);
+        if ((*(uint32_u *)(((char *)((void *)this)) + ((uint64_t)(v10 >> 5) << 2) + 20) >> (v10 & 0x1f)) & 1) {
             v11 = this->f0x20_32;
-            if (((v10 != 1) | (v11 == 0)) == 0 && *(uint32_u *)(v9 + 0xb224) < v11) {
+            if (((v10 != 1) | (v11 == 0)) == 0 && *(uint32_u *)(((char *)(v9)) + 0xb224) < v11) {
                 return 0;
             }
             if (v7 == NULL) {
@@ -71,10 +71,10 @@ int8_t class_1465ff870::vf4()
                 v12 = as_u32(f32_max_x86(as_f32((uint32_t)v14) + v13, 0.0f));
             }
             v15 = local_d8;
-            v16 = *(uint128_t *)((void *)v7 + 144);
+            v16 = *(uint128_t *)(((char *)((void *)v7)) + 144);
             v17 = v12;
             v18 = v_shuffle32x4(v17, v17, 0, 0, 0, 0);
-            local_a8 = *(uint128_t *)((void *)v7 + 160);
+            local_a8 = *(uint128_t *)(((char *)((void *)v7)) + 160);
             local_98 = v16;
             local_b8 = v_fsub32x4(v15, v18);
             local_c8 = v_fadd32x4(v15, v18);

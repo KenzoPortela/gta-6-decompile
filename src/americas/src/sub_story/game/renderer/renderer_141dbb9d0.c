@@ -12,7 +12,7 @@ uint64_t sub_141dbb9d0(struct s_1425eed50_0 *a1, uint32_t a2, uint32_t a3)
     uint64_t v1;
     struct s_141dbb9d0_33 *v2;
 
-    v1 = sub_1425eed50(a1, a2, (a3 + 15) >> 4, 16, 1, 4);
+    v1 = ((int32_t (*)(FD_ANYARGS))sub_1425eed50)(a1, a2, (a3 + 15) >> 4, 16, 1, 4);
     if ((uint8_t)v1 != 0) {
         return v1;
     }

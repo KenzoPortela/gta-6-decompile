@@ -12,13 +12,13 @@ int8_t class_1461b3ea0__vf3(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_14234e7c0(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_14234e7c0)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
     } else {
         local_18 = v2;
-        v3 = class_1461a9ca0__vf3((struct class_1461a9ca0 *)__noarg, &local_18);
+        v3 = class_1461a9ca0__vf3(((uint64_t)((struct class_1461a9ca0 *)__noarg)), &local_18);
     }
     return v3;
 }
@@ -50,19 +50,19 @@ void *class_1461b3ea0::vf20(void *a2)
     v9 = v7 >> 7;
     for (;;) {
         v10 = v9 & v4;
-        v11 = v3 + (uint64_t)v10 * 144;
+        v11 = ((char *)(v3)) + (uint64_t)v10 * 144;
         v12 = *(uint128_t *)v11;
         v13 = movemask8x16(v_eq8x16(v12, v_shuffle8x16(v8, v8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v13 != 0) {
             v14 = (uint16_t)v13;
             do {
                 v15 = ctz32(v14);
-                if (*(uint32_u *)(v11 + ((uint64_t)v15 << 3) + 16) != v2) goto continue_14234e77a;
+                if (*(uint32_u *)(((char *)(v11)) + ((uint64_t)v15 << 3) + 16) != v2) goto continue_14234e77a;
                 v16 = (v10 << 4) | v15;
                 if (v16 == -1) {
                     return a2;
                 }
-                *(uint32_u *)a2 = *(uint32_u *)(v3 + (uint64_t)(v16 >> 4) * 144 + ((uint64_t)(v15 & 0xf) << 3) + 20);
+                *(uint32_u *)a2 = *(uint32_u *)(((char *)(v3)) + (uint64_t)(v16 >> 4) * 144 + ((uint64_t)(v15 & 0xf) << 3) + 20);
                 return a2;
             continue_14234e77a:
                 v17 = (v14 - 1) & v14;

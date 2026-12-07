@@ -9,7 +9,7 @@ uint64_t sub_14238f200(uint64_t a1, uint64_t a2)
 
     v1 = 32;
     do {
-        sub_1403c9020(a2 + v1,   &v2);
+        ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)(a2 + v1,   &v2);
         v1 = v1 - 24;
     } while (v1 != -16);
     return v2;

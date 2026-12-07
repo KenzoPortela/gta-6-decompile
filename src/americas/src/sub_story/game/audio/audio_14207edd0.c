@@ -250,7 +250,7 @@ int32_t sub_14207edd0(struct class_146530210 *a1, struct s_14207edd0_1 *a2, int3
     *(uint128_t *)local_e38 = v_fmuladd32x4(v_fneg32x4(v22), u128(0x80000000bf800000, 0x8000000080000000), v29);
     local_b8 = v_shuffle32x4(v39, v39, 0, 0, 0, 0);
     *(uint128_t *)&local_e38[16] = v_fmuladd32x4(v21, u128(0x80000000bf800000, 0x8000000080000000), v29);
-    sub_1453159b0(v40, local_e38, &local_b8, 0);
+    ((void (*)(FD_ANYARGS))sub_1453159b0)(v40, local_e38, &local_b8, 0);
     v41 = (struct s_14207edd0_36 *)sub_144febb80(local_16a8);
     v42 = sub_14010a570(local_928);
     v43 = v41->f0xe8_8;
@@ -314,7 +314,7 @@ int32_t sub_14207edd0(struct class_146530210 *a1, struct s_14207edd0_1 *a2, int3
     *(uint128_t *)local_e38 = v_fmuladd32x4(u128(0x3f800000, 0x0), v22, v55);
     *(uint128_t *)&local_e38[16] = v_fmuladd32x4(u128(0x80000000bf800000, 0x8000000080000000), v21, v55);
     local_b8 = v_shuffle32x4(v64, v64, 0, 0, 0, 0);
-    sub_1453159b0(v40, local_e38, &local_b8, 0);
+    ((void (*)(FD_ANYARGS))sub_1453159b0)(v40, local_e38, &local_b8, 0);
     v65 = v41->f0xe8_8;
     v66 = (void *)v41->f0xc0_64;
     v41->f0xe8_8 = v65 + 1;

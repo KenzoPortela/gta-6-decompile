@@ -32,7 +32,7 @@ uint128_t sub_141ffa450(struct s_141ffa450_0 *a1)
         v8 = a1->f0x50_32;
         break;
     case 2:
-        v9 = (struct s_141ffa450_32 *)sub_144f1f810(a1->f0x58_32, 92);
+        v9 = (struct s_141ffa450_32 *)((void * (*)(FD_ANYARGS))sub_144f1f810)(a1->f0x58_32, 92);
         if (v9 == NULL) {
             v8 = 0;
         } else {

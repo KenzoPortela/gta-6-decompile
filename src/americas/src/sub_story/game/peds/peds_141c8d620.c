@@ -208,6 +208,6 @@ L_b14:
     *(uint16_u *)&local_50[14] = v13;
     v14 = *(uint8_t *)&local_64[16];
     *(uint8_t *)&local_50[16] = v14;
-    sub_1418175e0(local_50, v14);
+    ((void (*)(FD_ANYARGS))sub_1418175e0)(local_50, v14);
     return;
 }

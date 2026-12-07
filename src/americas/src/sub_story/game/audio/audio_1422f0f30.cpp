@@ -7,6 +7,6 @@
 
 uint64_t class_1461b10e0::vf6()
 {
-    sub_1409b31b0((void *)this + 24);
-    return sub_1419699b0(this, 0);
+    sub_1409b31b0(((struct s_140196350_32 *)(((char *)((void *)this)) + 24)));
+    return sub_1419699b0(((struct class_1461ade80 *)(this)), 0);
 }

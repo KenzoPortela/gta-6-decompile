@@ -55,7 +55,7 @@ int32_t class_1463f9520::vf9(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a
                     v4 = 0;
                 } else {
                     sub_142ffa4a0(&local_30, a2);
-                    v6 = (struct s_1420148a0_34 *)sub_140312600(*(uint64_u *)&g_14abb81f8, local_30);
+                    v6 = (struct s_1420148a0_34 *)sub_140312600(((struct s_140067900_33 *)(*(uint64_u *)&g_14abb81f8)), local_30);
                     if (v6 == NULL) {
                         v4 = 0;
                     } else {
@@ -70,9 +70,9 @@ int32_t class_1463f9520::vf9(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a
                             v12 = 0;
                             v4 = 0;
                             do {
-                                v13 = v9 + v12;
+                                v13 = ((char *)(v9)) + v12;
                                 if (*(uint32_u *)v13 == v2) {
-                                    v14 = f32_to_i64_trunc(f32_round_floor(v8 * (float)*(int32_u *)(v13 + 8)));
+                                    v14 = f32_to_i64_trunc(f32_round_floor(v8 * (float)*(int32_u *)(((char *)(v13)) + 8)));
                                     v4 = v14 <= v10 ? v10 : v14;
                                 }
                                 v12 = v12 + 48;

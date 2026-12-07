@@ -22,7 +22,7 @@ void sub_141f7fcf0(struct s_141f7fcf0_0 *a1, struct s_141f7fcf0_1 *a2, float a3,
     if (a1->f0x10_64 == 0 || a1->f0xec_8 == 0) {
         a2->f0x0_32 = 0;
         a2->f0x4_f32 = f32_max_x86(f32_fma(v1 * -0.2f, a1->f0x70_f32, v2), 0.0f);
-        v3 = (void *)a2 + 12;
+        v3 = ((char *)((void *)a2)) + 12;
     } else {
         v4 = a1->f0x70_f32;
         if (v4 > a4) {
@@ -43,7 +43,7 @@ void sub_141f7fcf0(struct s_141f7fcf0_0 *a1, struct s_141f7fcf0_1 *a2, float a3,
         a2->f0x0_f32 = v7;
         sub_14519c830(a1, a2, v1);
         sub_145199370(a1, a2, a2->f0xc_32, 0.0f, v1);
-        v3 = (void *)a2 + 12;
+        v3 = ((char *)((void *)a2)) + 12;
     }
     *(uint32_u *)v3 = 0;
     return;

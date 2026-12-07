@@ -23,7 +23,7 @@ int8_t sub_142136360(struct class_1466cb1e0 *a1)
     v4 = VCALL(v2, 4)(v2, 1.0f);
     v5 = as_f32((uint32_t)v4) * v3;
     v6 = insert128(v4, as_u32(v5), 0, 32);
-    sub_14503fbb0(a1,   &v7);
+    ((void (*)(FD_ANYARGS))sub_14503fbb0)(a1,   &v7);
     if (f32_lessgreater(as_f32((uint32_t)v7), 0.0f) || f32_unordered(as_f32((uint32_t)v7), 0.0f)) {
         v8 = as_f32((uint32_t)v7);
     } else {

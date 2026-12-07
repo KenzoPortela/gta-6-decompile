@@ -39,7 +39,7 @@ int8_t class_146603170::vf4(struct s_14004dc20_0 *a2)
     v8 = (uint64_t)v5 - 1;
     v9 = 0;
     for (;;) {
-        v10 = v4 == *(uint32_u *)(v7 + (v9 << 2));
+        v10 = v4 == *(uint32_u *)(((char *)(v7)) + (v9 << 2));
         v3 = (v3 & 0xffffffffffffff00) | v10;
         if (((v8 == v9) | v10) == 0) {
             v9 = v9 + 1;

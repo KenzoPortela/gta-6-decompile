@@ -52,10 +52,10 @@ uint64_t sub_1422db5b0(struct s_1422db5b0_0 *a1, uint32_t a2, struct s_143bea330
         }
         local_228 = 0;
         local_22a = 0;
-        sub_14079e350(a1, (uint8_t)sub_143bea330(a3, local_438, &local_22a, 0) != 0 ? (uint64_t)&local_228 : (uint64_t)local_438);
+        sub_14079e350(((struct s_140008d40_0 *)(a1)), ((void *)((uint8_t)sub_143bea330(a3, local_438, &local_22a, 0) != 0 ? (uint64_t)&local_228 : (uint64_t)local_438)));
         a1->f0x10_32 = a2;
         *(ptr_u *)local_448 = (void *)&g_1467165d0;
-        v5 = *(ptr_u *)&local_448[8];
+        v5 = ((struct class_1465018d0 *)(*(ptr_u *)&local_448[8]));
         if (v5 == NULL) {
             v2 = (struct s_1422db5b0_0 *)&g_1467165d0;
         } else {

@@ -9,7 +9,7 @@ uint64_t class_14667ca90::vf12()
 
     v1 = this->f0x2c_32;
     if (v1 != 0) {
-        memset(this->f0x30_64, 0, ((uint64_t)v1 << 5) + ((uint64_t)v1 << 7));
+        memset(((void *)(this->f0x30_64)), 0, ((uint64_t)v1 << 5) + ((uint64_t)v1 << 7));
     }
     return this->vt->vf4(this);
 }

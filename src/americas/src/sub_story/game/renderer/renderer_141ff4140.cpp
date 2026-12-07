@@ -7,6 +7,6 @@
 
 uint64_t class_1463c1d50::vf30()
 {
-    sub_14020f240((void *)this + 560);
-    return sub_1408ff770(this);
+    sub_14020f240(((struct s_1400196d0_0 *)(((char *)((void *)this)) + 560)));
+    return sub_1408ff770(((struct class_14632f570 *)(this)));
 }

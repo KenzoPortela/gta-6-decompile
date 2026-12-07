@@ -22,7 +22,7 @@ int32_t class_146706f70::vf14()
     if (v2->f0x84_32 == 0 || v2->f0x80_32 == 0) {
         return v1;
     }
-    v3 = sub_145103520((void *)this + 368, &local_9, 0);
+    v3 = sub_145103520(((struct s_140188290_0 *)(((char *)((void *)this)) + 368)), &local_9, 0);
     v1 = (uint32_t)v1;
     if ((uint8_t)v3 != 0 || local_9 == 0) {
         return v1;

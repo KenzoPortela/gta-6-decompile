@@ -51,7 +51,7 @@ int32_t class_1464f3d10::vf4(struct s_14004dc20_0 *a2)
     v5 = v3->f0xf8_16;
     v6 = (void *)v3->f0xf0_64;
     if (this->f0x15_8 != 1) {
-        v7 = sub_1406e5ea0(v6, v5, v1, 0);
+        v7 = ((uint64_t)(sub_1406e5ea0(v6, v5, v1, 0)));
         return (v7 & 0xffffffffffffff00) | (uint8_t)(v7 != 0);
     }
     v8 = sub_1406e5e60(v6, v5, v1, 0, 0);

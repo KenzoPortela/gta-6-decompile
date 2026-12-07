@@ -15,5 +15,5 @@ void *class_1466cd020::vf4()
     if (v1 == NULL) {
         return v1;
     }
-    return sub_14505a970(v1 + 128, 2, 0);
+    return ((void *)(sub_14505a970(((char *)(v1)) + 128, 2, 0)));
 }

@@ -9,7 +9,7 @@ uint64_t class_146196140::dtor()
     void *v1;
     uint64_t v2;
 
-    this->vt = (void *)&g_146196140;
+    this->vt = ((struct class_146196140_vtbl *)((void *)&g_146196140));
     v1 = (void *)this->f0x8_64;
     if (v1 == NULL) {
         v2 = (uint64_t)&g_146196140;

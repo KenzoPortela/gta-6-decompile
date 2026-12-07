@@ -24,7 +24,7 @@ int8_t class_1464f72b0::vf4(struct s_14004dc20_0 *a2)
         if (v2->f0xec_32 != 0) {
             v3 = v2->f0xc4_32;
             if (v3 != 0) {
-                v4 = sub_144e68600(v3, v2->f0xc8_64);
+                v4 = sub_144e68600(v3, ((void *)(v2->f0xc8_64)));
                 return this->f0x14_f32 >= as_f32((uint32_t)v4);
             }
         }

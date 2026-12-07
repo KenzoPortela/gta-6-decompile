@@ -14,7 +14,7 @@ int8_t sub_141c84dc0(void *a1, struct s_141c84dc0_1 *a2, uint64_t a3, uint32_t a
     v1 = (void *)a5;
     v2 = (void *)a6;
     if (a2 == NULL) {
-        sub_1402675a0(&g_146c31f30, 4, __noarg, 637, 0x139735b7, 8, a1);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31f30, 4, __noarg, 637, 0x139735b7, 8, a1);
         sub_1457d1ec0(&g_146c31f30, 1, 637, 0xc47d48a);
     } else if (((a3 == 0) | (a2->f0x2c_32 <= a4)) == 0) {
         v3 = a2->f0x0_64 + (uint64_t)a4 * 80;

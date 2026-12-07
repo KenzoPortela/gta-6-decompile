@@ -18,5 +18,5 @@ uint64_t sub_1420327b0(struct s_1405f0ff0_0 *a1, void *a2)
         v1->f0x8_64 = 0x100000001;
         v1->vt = (void *)&g_146471ae0;
     }
-    return sub_1405f0ff0(a1, v2, v1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1405f0ff0)(a1, v2, v1);
 }

@@ -12,14 +12,14 @@ struct class_1463c2550 *class_1463c2550::ctor(uint64_t a2, uint64_t a3)
     uint64_t v1, v2;
 
     ((struct class_1463c30a0 *)((struct class_1463c30a0 *)this))->ctor(a2, a3);
-    this->vt = (void *)&g_1463c2550;
-    *(v256_u *)((void *)this + 1936) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 1952) = v256(0, 0, 0, 0);
-    sub_145127760((void *)this + 1984);
-    sub_141221e80((void *)this + 2032);
+    this->vt = ((struct class_1463c2550_vtbl *)((void *)&g_1463c2550));
+    *(v256_u *)(((char *)((void *)this)) + 1936) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 1952) = v256(0, 0, 0, 0);
+    sub_145127760(((struct s_140066dc0_0 *)(((char *)((void *)this)) + 1984)));
+    sub_141221e80(((struct s_140030e40_0 *)(((char *)((void *)this)) + 2032)));
     this->f0x830_64 = 0;
     this->f0x835_64 = 0;
-    *(v256_u *)((void *)this + 2112) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 2112) = v256(0, 0, 0, 0);
     this->f0x860_64 = 0x20ffffffff;
     this->f0x868_32 = 0;
     this->f0x86c_8 = 0;

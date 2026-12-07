@@ -27,7 +27,7 @@ int32_t class_1465c6900::vf4(struct s_14004dc20_0 *a2)
     if (v2 == 0) {
         return 0;
     }
-    v3 = (struct s_1420c4ef0_33 *)sub_144e6e9f0(v2);
+    v3 = (struct s_1420c4ef0_33 *)sub_144e6e9f0(((void *)(v2)));
     v4 = v3->f0x3690_32;
     if (v4 == 0) {
         return 0;
@@ -37,16 +37,16 @@ int32_t class_1465c6900::vf4(struct s_14004dc20_0 *a2)
     v7 = 0x5dc3a;
     for (;;) {
         v8 = v7 & v6;
-        v9 = v5 + (uint64_t)v8 * 400;
+        v9 = ((char *)(v5)) + (uint64_t)v8 * 400;
         v10 = *(uint128_t *)v9;
         v11 = movemask8x16(v_eq8x16(v10, u128(0x4444444444444444, 0x4444444444444444)));
         if (v11 != 0) {
-            v12 = v9 + 16;
+            v12 = ((char *)(v9)) + 16;
             v13 = (uint16_t)v11;
             for (;;) {
                 v14 = ctz32(v13);
-                v15 = v12 + (uint64_t)v14 * 24;
-                if (*(uint32_u *)(v15 + 4) == 0 && *(uint32_u *)v15 == 0xd58a98c3) {
+                v15 = ((char *)(v12)) + (uint64_t)v14 * 24;
+                if (*(uint32_u *)(((char *)(v15)) + 4) == 0 && *(uint32_u *)v15 == 0xd58a98c3) {
                     v16 = (v8 << 4) | v14;
                     if (v16 == -1) {
                         return 0;
@@ -55,13 +55,13 @@ int32_t class_1465c6900::vf4(struct s_14004dc20_0 *a2)
                     if (*(uint16_u *)(v17 + 34) == 0) {
                         return 0;
                     }
-                    v18 = *(ptr_u *)(v17 + 24);
+                    v18 = ((struct s_1420c4ef0_34 *)(*(ptr_u *)(v17 + 24)));
                     if (v18 == NULL) {
                         return 0;
                     }
                     v19 = this->f0x10_32;
                     if (v19 == 1) {
-                        v20 = sub_140a61d90(v18->f0x20_32, v18->f0x28_64, this->f0x14_32);
+                        v20 = ((uint64_t)(sub_140a61d90(v18->f0x20_32, ((void *)(v18->f0x28_64)), this->f0x14_32)));
                         if ((uint32_t)v20 != this->f0x18_32) {
                             return 0;
                         }
@@ -71,7 +71,7 @@ int32_t class_1465c6900::vf4(struct s_14004dc20_0 *a2)
                         if (v19 != 3) {
                             return 0;
                         }
-                        v21 = sub_14430d290(v18->f0x58_32, v18->f0x60_64, this->f0x14_32);
+                        v21 = sub_14430d290(v18->f0x58_32, ((void *)(v18->f0x60_64)), this->f0x14_32);
                     } else {
                         v21 = sub_14430d280(v18->f0x38_32, v18->f0x3c_32, this->f0x14_32);
                     }

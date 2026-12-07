@@ -21,7 +21,7 @@ void sub_141df5040(void)
     v1 = sub_140075140();
     v2 = (uint8_t)v1 << 6;
     *(uint8_t *)&g_14a15e238 = (*(uint8_t *)&g_14a15e238 & 0xbf) | v2;
-    sub_145efeee0((uint8_t)v1, v2);
+    ((void (*)(FD_ANYARGS))sub_145efeee0)((uint8_t)v1, v2);
     v3 = *(v256_u *)&g_14a15e0e0;
     *(v256_u *)&g_14a15e160 = v3;
     v4 = *(v256_u *)&g_14a15e0c0;

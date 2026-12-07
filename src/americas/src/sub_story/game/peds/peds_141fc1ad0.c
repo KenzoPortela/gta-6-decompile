@@ -33,11 +33,11 @@ int32_t sub_141fc1ad0(uint32_t a1)
     if ((uint8_t)sub_144dd0c40(v1, 3, v2, 0) != 0) {
         return v4;
     }
-    if ((uint8_t)sub_1451a38f0(a1, 3)   == 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1451a38f0)(a1, 3)   == 0) {
         return 0;
     }
-    if ((uint8_t)sub_144dd09f0(a1, 3)   != 0) {
-        v5 = (struct s_141fc1ad0_32 *)sub_144dd1230(a1, 3);
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144dd09f0)(a1, 3)   != 0) {
+        v5 = (struct s_141fc1ad0_32 *)((uint64_t (*)(FD_ANYARGS))sub_144dd1230)(a1, 3);
         if (v5 == NULL) {
             return v4;
         }

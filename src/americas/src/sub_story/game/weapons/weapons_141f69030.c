@@ -29,7 +29,7 @@ void sub_141f69030(struct s_141f69030_0 *a1)
         if ((uint8_t)sub_1422620d0(v6) != 0) {
             sub_1422625b0(v6);
             sub_145507240(v6->f0x8_64);
-            sub_144d9c130(v6, 64);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 64);
             v7 = (void *)(a1->f0x20_64 + v5);
             memmove(v7 - 8, v7, v4 + ((uint64_t)a1->f0x1c_32 << 3));
             a1->f0x1c_32 = a1->f0x1c_32 - 1;

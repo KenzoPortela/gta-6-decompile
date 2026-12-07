@@ -299,7 +299,7 @@ void sub_141c8a420(struct s_141c8a420_0 *a1, void *a2, struct s_141c8a420_2 *a3)
         v74 = (void *)sub_144febb80(local_e28);
         local_ea8 = v73;
         local_e98 = v11;
-        sub_1451ae4b0(v74, &local_e98, &local_ea8, 0);
+        ((void (*)(FD_ANYARGS))sub_1451ae4b0)(v74, &local_e98, &local_ea8, 0);
         *(uint64_u *)&local_a00[72] = 0xc112b44;
         *(uint32_u *)&local_7f8[568] = 2;
         v75 = *(ptr_u *)local_e28;

@@ -16,20 +16,20 @@ struct class_1463bbf80 *class_1463bbf80::ctor(uint32_t a2, uint32_t a3, uint8_t 
 
     v1 = a5;
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = (void *)&g_1463bbf80;
-    *(uint128_t *)((void *)this + 256) = 0;
+    this->vt = ((struct class_1463bbf80_vtbl *)((void *)&g_1463bbf80));
+    *(uint128_t *)(((char *)((void *)this)) + 256) = 0;
     this->f0x110_8 = 0;
-    *(uint128_u *)((void *)this + 280) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 280) = 0;
     this->f0x128_32 = a2;
-    *(uint128_t *)((void *)this + 304) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 304) = 0;
     this->f0x140_32 = a3;
     this->f0x14c_64 = 0;
     this->f0x154_16 = 0;
-    *(uint128_u *)((void *)this + 344) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 344) = 0;
     this->f0x168_8 = a4;
-    *(uint128_t *)((void *)this + 368) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 368) = 0;
     this->f0x180_8 = v1;
-    sub_141392430((void *)this + 400);
+    sub_141392430(((struct s_14067fcb0_0 *)(((char *)((void *)this)) + 400)));
     v2 = this->f0x128_32;
     if (v2 > -1) {
         this->f0x14c_32 = *(uint32_u *)&g_14abbef40;

@@ -22,8 +22,8 @@ struct class_1461f6548 *class_1461f6548::ctor_2(struct class_1461f6830 *a2, stru
     self->f0x8_64 = (uint64_t)a2;
     self->f0x10_64 = (uint64_t)a3;
     self->f0x18_8 = 1;
-    self->vt = (void *)&g_1461f6548;
-    *(uint128_u *)((void *)self + 32) = 0;
+    self->vt = ((struct class_1461f6548_vtbl *)((void *)&g_1461f6548));
+    *(uint128_u *)(((char *)((void *)self)) + 32) = 0;
     self->f0x30_32 = 0;
     *(uint128_u *)&self->f0x38_64 = 0;
     self->f0x48_64 = 0;
@@ -47,7 +47,7 @@ struct class_1461f6548 *class_1461f6548::ctor_2(struct class_1461f6830 *a2, stru
             v6 = (void *)sub_144d9c140(2, (uint64_t)v4 << 1);
             v7 = self->f0x44_32;
             if (v7 != 0) {
-                memcpy(v6, self->f0x48_64, (uint64_t)v7 << 1);
+                memcpy(v6, ((void *)(self->f0x48_64)), (uint64_t)v7 << 1);
             }
             v8 = self->f0x48_64;
             if (v8 != 0) {
@@ -62,12 +62,12 @@ struct class_1461f6548 *class_1461f6548::ctor_2(struct class_1461f6830 *a2, stru
             v10 = (uint64_t)v5 << 3;
             v11 = 0;
             do {
-                v12 = *(uint16_u *)(v9 + v11 + 4);
+                v12 = *(uint16_u *)(((char *)(v9)) + v11 + 4);
                 v13 = self->f0x44_32;
                 v14 = (void *)self->f0x48_64;
                 v11 = v11 + 8;
                 self->f0x44_32 = v13 + 1;
-                *(uint16_u *)(v14 + ((uint64_t)v13 << 1)) = v12;
+                *(uint16_u *)(((char *)(v14)) + ((uint64_t)v13 << 1)) = v12;
             } while (v10 != v11);
         }
     } else {
@@ -77,7 +77,7 @@ struct class_1461f6548 *class_1461f6548::ctor_2(struct class_1461f6830 *a2, stru
             v15 = (void *)sub_144d9c140(2, 2);
             v16 = self->f0x44_32;
             if (v16 != 0) {
-                memcpy(v15, self->f0x48_64, (uint64_t)v16 << 1);
+                memcpy(v15, ((void *)(self->f0x48_64)), (uint64_t)v16 << 1);
             }
             v17 = self->f0x48_64;
             if (v17 != 0) {
@@ -88,7 +88,7 @@ struct class_1461f6548 *class_1461f6548::ctor_2(struct class_1461f6830 *a2, stru
         }
         v18 = self->f0x44_32;
         self->f0x44_32 = v18 + 1;
-        *(uint16_u *)(v15 + ((uint64_t)v18 << 1)) = a2->f0x8c_16;
+        *(uint16_u *)(((char *)(v15)) + ((uint64_t)v18 << 1)) = a2->f0x8c_16;
     }
     return self;
 }

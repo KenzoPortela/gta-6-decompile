@@ -17,7 +17,7 @@ int8_t class_1461ac9f0__vf0(uint64_t a1, void *a2)
         v2 = (rax & 0xffffffffffffff00) | 1;
     } else {
         local_18 = v1;
-        v2 = class_1461ad950__vf0((struct class_1461ad950 *)__noarg, &local_18);
+        v2 = class_1461ad950__vf0(((uint64_t)((struct class_1461ad950 *)__noarg)), &local_18);
     }
     return v2;
 }
@@ -30,7 +30,7 @@ void *class_1461ac9f0__vf1(uint64_t a1, void *a2)
 
 void *class_1461ac9f0::vf2(void *a2)
 {
-    class_1461ad950__vf1((struct class_1461ad950 *)__noarg, a2);
+    class_1461ad950__vf1(((uint64_t)((struct class_1461ad950 *)__noarg)), a2);
     return a2;
 }
 

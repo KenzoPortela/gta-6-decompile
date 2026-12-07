@@ -30,7 +30,7 @@ int32_t class_14660a790::vf4(struct s_14004dc20_0 *a2)
     v4 = this->f0x1b_8;
     v5 = this->f0x1c_8;
     v6 = this->f0x1d_8;
-    v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v3 << 3));
+    v7 = ((struct s_14001b020_1 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v3 << 3))));
     v8 = (uint32_t)(((uint64_t)v1 - v7->f0x0_64) / v7->f0x8_32) << 2;
     if (this->f0x1a_8 == 1) {
         if (v4 == 0) {

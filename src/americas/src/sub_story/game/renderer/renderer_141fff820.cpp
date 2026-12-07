@@ -52,7 +52,7 @@ uint64_t class_1463cf2e0::vf3(struct s_140001440_32 *a2)
                 }
             }
         }
-        sub_140073530(&local_48, (uint32_t)v2, this->f0x24_32);
+        sub_140073530(((struct class_14670d520 *)(&local_48)), (uint32_t)v2, this->f0x24_32);
         ((struct class_14670d520 *)((struct class_14670d520 *)&local_48))->vf3();
     }
     sub_14525fbb0(&local_48);

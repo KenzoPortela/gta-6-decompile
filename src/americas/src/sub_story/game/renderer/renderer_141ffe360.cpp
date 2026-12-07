@@ -23,7 +23,7 @@ int32_t class_14671d7a0::vf2(struct s_1403930b0_47 *a2)
     v4 = (uint64_t)v1 << 3;
     v5 = 0;
     for (;;) {
-        v6 = *(ptr_u *)(v3 + v5);
+        v6 = ((struct class_14671a240 *)(*(ptr_u *)(((char *)(v3)) + v5)));
         if (v6 == NULL) break;
         if ((uint8_t)sub_145102de0(v6, a2) == 0) break;
         v5 = v5 + 8;

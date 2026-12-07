@@ -8,9 +8,9 @@ void *class_146316660::vf16(void *a2)
 {
     void *v1;
 
-    v1 = (void *)this + 64;
+    v1 = ((char *)((void *)this)) + 64;
     if (v1 == a2) {
-        return sub_1411ff9e0(this->f0x30_64);
+        return ((void *)(sub_1411ff9e0(((struct s_140669d40_32 *)(this->f0x30_64)))));
     }
     return v1;
 }

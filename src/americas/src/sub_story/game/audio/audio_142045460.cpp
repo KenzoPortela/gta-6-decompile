@@ -27,7 +27,7 @@ uint64_t class_1464fb510::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return ((uint64_t)v1 & 0xffffffffffffff00) | (uint8_t)(this->f0x27_8 == 0);
     }
-    sub_144ec2da0(v1, local_20, (uint64_t)this->f0x14_32 << 32);
+    sub_144ec2da0(((struct s_14006d010_1 *)(v1)), ((struct s_140005030_32 *)(local_20)), (uint64_t)this->f0x14_32 << 32);
     v2 = *(uint32_u *)&local_20[4];
     v1 = (struct s_142045460_32 *)sub_144df8950(v2);
     if ((uint8_t)(uint64_t)v1 == 0) {

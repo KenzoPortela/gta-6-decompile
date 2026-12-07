@@ -171,7 +171,7 @@ L_b19:
 break_b29:
     v52 = v35 != -1;
     v53 = *(uint32_u *)(v52 ? (v52 ? (uint64_t)(v35 >> 4) * 208 + (uint64_t)v36 + (uint64_t)(v35 & 0xf) * 12 + 16 : 0) + 8 : (uint64_t)&g_147bc51c8);
-    sub_144d9dab0(&g_149df78b0, __noarg);
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149df78b0, __noarg);
     v54 = (void *)sub_140ee3110(a1, v53);
     if (v54 != NULL) {
         if (v1 == 0) {

@@ -16,7 +16,7 @@ uint64_t class_1466d6640::vf31()
     struct s_14213eac0_33 *v1;
     struct s_14160e510_0 *v2;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     if (this->f0x208_32 != 0) {
         sub_140255b70();
         this->f0x208_32 = 0;
@@ -29,5 +29,5 @@ uint64_t class_1466d6640::vf31()
         }
     }
     ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31();
-    return sub_144ecf9b0();
+    return ((uint64_t)(sub_144ecf9b0()));
 }

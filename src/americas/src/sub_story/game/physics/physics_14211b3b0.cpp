@@ -14,21 +14,21 @@ uint128_t class_14667f460::vf6(struct s_140001140_32 *a2, struct s_140001140_32 
     v1 = this->f0x18_16;
     v2 = (void *)a2->f0x8_64;
     v3 = (void *)this->f0x10_64;
-    sub_14512ae40(v3, v1, v2, 0,   &v4);
-    sub_14512ae40(v3, v1, v2, 1,   &v5);
-    sub_14512ae40(v3, v1, v2, 2,   &v6);
-    sub_14512ae40(v3, v1, v2, 3,   &v7);
-    v8 = *(uint128_u *)((void *)this + 84);
-    v9 = *(uint128_u *)((void *)this + 88);
+    ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v2, 0,   &v4);
+    ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v2, 1,   &v5);
+    ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v2, 2,   &v6);
+    ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v2, 3,   &v7);
+    v8 = *(uint128_u *)(((char *)((void *)this)) + 84);
+    v9 = *(uint128_u *)(((char *)((void *)this)) + 88);
     v10 = this->f0x68_32;
     v11 = this->f0x6c_32;
     v12 = this->f0x70_32;
     if (a3 != NULL) {
         v13 = (void *)a3->f0x8_64;
-        sub_14512ae40(v3, v1, v13, 0,   &v14);
-        sub_14512ae40(v3, v1, v13, 1,   &v15);
-        sub_14512ae40(v3, v1, v13, 2,   &v16);
-        sub_14512ae40(v3, v1, v13, 3,   &v17);
+        ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v13, 0,   &v14);
+        ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v13, 1,   &v15);
+        ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v13, 2,   &v16);
+        ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v13, 3,   &v17);
         v18 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v14, v16, 0, 4, 2, 3), v15, 0, 1, 4, 3), v17, 0, 1, 2, 4);
     } else {
         v18 = u128(0x3f8000003f800000, 0x3f8000003f800000);

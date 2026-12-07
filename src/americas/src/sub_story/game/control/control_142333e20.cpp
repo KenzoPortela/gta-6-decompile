@@ -23,13 +23,13 @@ int8_t class_1461b92c0__vf3(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_142333fb0(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_142333fb0)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
     } else {
         local_18 = v2;
-        v3 = class_1461b44b0__vf3((struct class_1461b44b0 *)__noarg, &local_18);
+        v3 = class_1461b44b0__vf3(((uint64_t)((struct class_1461b44b0 *)__noarg)), &local_18);
     }
     return v3;
 }
@@ -42,7 +42,7 @@ void *class_1461b92c0__vf4(uint64_t a1, void *a2)
 
 void *sub_142333e80(uint64_t a1, void *a2)
 {
-    class_1461b44b0__vf4((struct class_1461b44b0 *)__noarg, a2);
+    class_1461b44b0__vf4(((uint64_t)((struct class_1461b44b0 *)__noarg)), a2);
     return a2;
 }
 
@@ -71,7 +71,7 @@ void sub_142333ed0(struct class_1461b92c0 *a1)
     uint32_t v3;
     uint8_t local_28[12];
 
-    v1 = (struct s_142a26980_0 *)sub_14530dc70(a1->f0x30_64);
+    v1 = (struct s_142a26980_0 *)sub_14530dc70(((struct s_140669d40_32 *)(a1->f0x30_64)));
     sub_141998570(local_28);
     v2 = (struct s_140591110_0 *)sub_142a26980(v1, local_28);
     if (v2 == NULL) {
@@ -87,7 +87,7 @@ void sub_142333ed0(struct class_1461b92c0 *a1)
         *(ptr_u *)local_28 = (void *)&g_146316f10;
         *(uint8_t *)&local_28[8] = 1;
     }
-    sub_140591110(v2, local_28);
+    sub_140591110(v2, ((uint64_t)(local_28)));
     return;
 }
 
@@ -121,13 +121,13 @@ int8_t class_1461b44b0__vf3(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_142333f80(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_142333f80)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
     } else {
         local_18 = v2;
-        v3 = class_1461a9ca0__vf3((struct class_1461a9ca0 *)__noarg, &local_18);
+        v3 = class_1461a9ca0__vf3(((uint64_t)((struct class_1461a9ca0 *)__noarg)), &local_18);
     }
     return v3;
 }

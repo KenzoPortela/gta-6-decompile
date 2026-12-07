@@ -25,7 +25,7 @@ void sub_142083660(struct s_142083660_0 *a1, uint8_t a2)
     if (v3 != NULL) {
         if (((uint32_t)28 >> (v3->f0x30_32 & 0x1f)) & 1) {
             v4 = v3->f0x9c_32;
-            if ((uint8_t)sub_144f9f790(v4, 28)   != 0) {
+            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144f9f790)(v4, 28)   != 0) {
                 *(uint8_t *)(sub_144dc3fe0(v4) + 473) = a2;
             }
         }

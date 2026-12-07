@@ -7,7 +7,7 @@
 float class_14627fc10::vf122()
 {
     if (this->f0x14b_8 == 0) {
-        return sub_14060d540(this);
+        return sub_14060d540(((struct class_1467149b0 *)(this)));
     }
     return 8.0f;
 }

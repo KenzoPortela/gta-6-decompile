@@ -93,7 +93,7 @@ void sub_141e07970(struct s_141e07970_0 *a1, struct s_141e07970_1 *a2)
         *(uint128_t *)(v12 + 48) = v4;
         *(uint128_t *)(v12 + 64) = v8;
         v13 = *(uint128_t *)local_178;
-        sub_144e40a00(sub_144dd11e0(a2->f0x9c_32, __noarg), &local_168);
+        sub_144e40a00(((void * (*)(FD_ANYARGS))sub_144dd11e0)(a2->f0x9c_32, __noarg), &local_168);
         v14 = local_168;
         v15 = a1->f0x38_16;
         if (v15 == a1->f0x3a_16) {

@@ -107,32 +107,32 @@ void sub_141c9c1e0(struct s_141c9c1e0_0 *a1)
     a1->f0x44_32 = 0;
     v21 = a1->f0x58_64;
     if (v21 != 0) {
-        sub_144d9c130(v21, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v21, 104);
     }
     a1->f0x58_64 = 0;
     v22 = a1->f0x60_64;
     if (v22 != 0) {
-        sub_144d9c130(v22, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v22, 104);
     }
     a1->f0x60_64 = 0;
     v23 = a1->f0x68_64;
     if (v23 != 0) {
-        sub_144d9c130(v23, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v23, 104);
     }
     a1->f0x68_64 = 0;
     v24 = a1->f0x70_64;
     if (v24 != 0) {
-        sub_144d9c130(v24, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v24, 104);
     }
     a1->f0x70_64 = 0;
     v25 = a1->f0x78_64;
     if (v25 != 0) {
-        sub_144d9c130(v25, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v25, 32);
     }
     a1->f0x78_64 = 0;
     v26 = a1->f0x80_64;
     if (v26 != 0) {
-        sub_144d9c130(v26, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v26, 32);
     }
     a1->f0x80_64 = 0;
     a1->f0x88_32 = 0;

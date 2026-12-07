@@ -76,7 +76,7 @@ void sub_141cd9270(struct class_146660100 *a1, void *a2, struct s_141cd9270_2 *a
         v19 = a1->f0x540_32;
         if (v19 == 0x1e120bf9 || v19 == 0x5891fda9) {
             v20 = v_shuffle32x4(v3, (uint128_t)a1->f0x8f4_32, -1, 4, -1, -1);
-            sub_145a3b4f0(*(uint64_u *)(*(uint64_u *)&g_14a9ec5b0 + 8), a1->f0x10_64,   &v21);
+            ((void (*)(FD_ANYARGS))sub_145a3b4f0)(*(uint64_u *)(*(uint64_u *)&g_14a9ec5b0 + 8), a1->f0x10_64,   &v21);
             v22 = as_f32((uint32_t)v21) + a1->f0x59c_f32;
             v23 = as_f32((uint32_t)v_select32x4(insert128(v21, (uint32_t)-(int32_t)(v22 <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v22 + 3.1415927f), insert128(v21, as_u32(v22), 0, 32), insert128(v21, as_u32(v22 + 6.2831855f), 0, 32)), insert128(v21, as_u32(v22 + -6.2831855f), 0, 32)));
             v24 = (uint128_t)as_u32(v23 * 0.63661975f);

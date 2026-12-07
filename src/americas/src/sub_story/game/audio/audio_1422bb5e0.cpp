@@ -9,10 +9,10 @@ struct class_146310470 *sub_1422bb5e0(void *a1, uint32_t a2)
 {
     struct class_146310470 *v1;
 
-    v1 = a1 - 40;
+    v1 = ((struct class_146310470 *)(((char *)(a1)) - 40));
     ((struct class_146310470 *)(v1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(v1, 200);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 200);
     }
     return v1;
 }

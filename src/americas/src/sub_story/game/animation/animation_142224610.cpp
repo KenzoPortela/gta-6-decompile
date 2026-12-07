@@ -30,7 +30,7 @@ void class_14618d9a0::sub_142224660(void *a2, int32_t a3)
     uint32_t v2;
     int32_t v3, v4, v5;
 
-    v1 = *(ptr_u *)(this->f0x8_64 + 56);
+    v1 = ((struct s_14004cb50_0 *)(*(ptr_u *)(this->f0x8_64 + 56)));
     if (v1 == NULL) {
         v2 = 0;
     } else {

@@ -25,7 +25,7 @@ void sub_141d0e940(void)
         v2 = v1->f0x0_32;
         *(uint32_u *)local_138 = v2;
         *(uint64_u *)&local_138[4] = v1->f0x4_64;
-        sub_141d0ea20(local_138, (uint8_t)v2);
+        ((void (*)(FD_ANYARGS))sub_141d0ea20)(local_138, (uint8_t)v2);
         v3 = *(uint32_u *)&g_147f4b644;
         v4 = v3 - 1;
         if (v3 != 1) {

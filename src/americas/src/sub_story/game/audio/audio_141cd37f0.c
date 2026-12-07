@@ -48,7 +48,7 @@ int8_t sub_141cd37f0(void *a1)
                     v19 = *(float_u *)(v15 + 208);
                     *(uint64_u *)&local_b4[12] = v6;
                     *(ptr_u *)&local_b4[4] = v5;
-                    sub_1410ced30(v17, v18,   &v20);
+                    ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v17, v18,   &v20);
                     v21 = v19 * as_f32((uint32_t)v20);
                     v5 = *(ptr_u *)&local_b4[4];
                     v6 = *(uint64_u *)&local_b4[12];
@@ -126,7 +126,7 @@ void sub_141cd3a40(struct s_141cd3a40_0 *a1, struct s_141cd3a40_1 *a2)
     v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
     if (v3 - 6 > 4) {
         v7 = a2->f0xd0_f32;
-        sub_1410ced30(v3, a2->f0xd4_32,   &v8);
+        ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v3, a2->f0xd4_32,   &v8);
         v9 = as_f32((uint32_t)v8) * v7;
     } else {
         v9 = as_f32(a2->f0xd8_32);

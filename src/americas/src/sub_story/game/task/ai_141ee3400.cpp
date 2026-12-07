@@ -143,7 +143,7 @@ uint64_t sub_141ee3400(void)
         v1 = v1 + 56;
     } while (v1 != 1832);
     *(uint32_u *)&g_147c349d0 = 1;
-    atexit(sub_142dcceb0, 176, 0);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_142dcceb0, 176, 0);
     *(v256_u *)&g_147c349e0 = v256(0, 0, 0, 0);
     *(uint64_u *)&g_147c34a00 = 0;
     *(ptr_u *)&g_147c349e8 = (void *)sub_140b4bcc0;

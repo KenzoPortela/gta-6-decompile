@@ -9,7 +9,7 @@
 
 void class_14652df90::vf18()
 {
-    sub_1408491a0(this);
+    sub_1408491a0(((struct s_1408491a0_0 *)(this)));
     this->f0x6168_8 = this->f0x6168_8 | 0x10;
     sub_141d13150(this); return;
 }

@@ -152,7 +152,7 @@ void sub_141da4c80(struct s_141da4c80_0 *a1, struct s_141da4c80_1 *a2)
                             v24 = (struct s_141da4c80_38 *)sub_144edcb10(v22);
                             v25 = v24->f0x10_32;
                             local_88 = *(uint128_t *)v24;
-                            sub_144edcc50(&local_88, v25, 1,   &v23);
+                            ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_88, v25, 1,   &v23);
                         }
                         v26 = cosf(v23);
                         v27 = as_u128(sinf(v23)) ^ u128(0x8000000080000000, 0x8000000080000000);

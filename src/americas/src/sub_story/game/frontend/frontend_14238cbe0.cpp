@@ -32,7 +32,7 @@ struct class_1461c22c0 *sub_14238cc60(void)
 {
     struct class_1461c22c0 *v1;
 
-    v1 = (struct class_1461c22c0 *)sub_144d9c160(96, 8);
+    v1 = (struct class_1461c22c0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(96, 8);
     if (v1 != NULL) {
         ((struct class_1461c22c0 *)(v1))->ctor();
     }
@@ -49,12 +49,12 @@ void sub_14238cc90(uint64_t a1, struct class_1461c22c0 *a2)
 
 struct class_14659e650 *sub_14238cca0(void)
 {
-    return *(ptr_u *)&g_146875a78;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146875a78));
 }
 
 struct class_14659e650 *sub_14238ccb0(void)
 {
-    return *(ptr_u *)&g_146875a08;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146875a08));
 }
 
 uint64_t sub_14238ccc0(uint64_t a1, uint32_t a2)
@@ -159,7 +159,7 @@ uint64_t sub_14238cf20(uint64_t a1, uint32_t a2)
 
 struct class_14659e650 *sub_14238cf40(void)
 {
-    return *(ptr_u *)&g_146875238;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146875238));
 }
 
 uint64_t sub_14238cf50(uint64_t a1, uint32_t a2)

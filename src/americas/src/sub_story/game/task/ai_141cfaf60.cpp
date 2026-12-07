@@ -34,13 +34,13 @@ uint64_t class_1465cf990::vf11()
     if (v3 == NULL) {
         return (uint64_t)v3;
     }
-    v4 = sub_144db7a60(v1);
-    v5 = sub_1414f2f30(v3->f0x20_64, v3->f0x28_16, v4);
+    v4 = ((uint64_t)(sub_144db7a60(v1)));
+    v5 = sub_1414f2f30(((void *)(v3->f0x20_64)), v3->f0x28_16, v4);
     if ((uint32_t)v5 > 7) {
         return v5;
     }
     v6 = *(uint32_u *)(this->f0xe0_64 + 84);
-    v7 = (struct s_141cfaf60_35 *)sub_140504440(this->f0x30_64, this->f0x38_32, v6);
+    v7 = (struct s_141cfaf60_35 *)sub_140504440(((void *)(this->f0x30_64)), this->f0x38_32, v6);
     if (v7 == NULL) {
         return (uint64_t)v7;
     }
@@ -55,7 +55,7 @@ uint64_t class_1465cf990::vf11()
             v13 = rol8(254, (uint8_t)v5 & 0x1f);
             v14 = 0;
             do {
-                v15 = *(ptr_u *)(v11 + v14);
+                v15 = ((struct s_14000e2a0_37 *)(*(ptr_u *)(((char *)(v11)) + v14)));
                 if (v15 != NULL) {
                     v15->f0x14_8 = v15->f0x14_8 & v13;
                 }

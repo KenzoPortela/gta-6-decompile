@@ -43,7 +43,7 @@ uint64_t class_1461b1850::vf3(struct s_14127ac00_0 *a2, uint64_t a3, uint32_t a4
     *(uint16_u *)&local_50[4] = 2049;
     *(uint32_u *)local_48 = v7;
     *(uint16_u *)&local_48[4] = v2;
-    if ((uint32_t)sub_140592930(&local_88, 4, ((uint64_t)local_48 & 0xffffffffffffff00) | 11, local_50, v5, v4, v3, local_48) != 0) {
+    if ((uint32_t)sub_140592930(((struct s_14127ac00_0 *)(&local_88)), 4, ((uint64_t)local_48 & 0xffffffffffffff00) | 11, ((struct s_140063cc0_0 *)(local_50)), v5, v4, v3, ((uint64_t)(local_48))) != 0) {
         v8 = this->f0x18_32;
         if (v8 != 0) {
             v9 = local_88;
@@ -53,17 +53,17 @@ uint64_t class_1461b1850::vf3(struct s_14127ac00_0 *a2, uint64_t a3, uint32_t a4
             v13 = v9 >> 7;
             for (;;) {
                 v14 = v13 & v11;
-                v15 = v10 + (uint64_t)v14 * 144;
+                v15 = ((char *)(v10)) + (uint64_t)v14 * 144;
                 v16 = *(uint128_t *)v15;
                 v17 = movemask8x16(v_eq8x16(v16, v_shuffle8x16(v12, v12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
                 if (v17 != 0) {
                     v18 = (uint16_t)v17;
                     do {
                         v19 = ctz32(v18);
-                        if (*(uint32_u *)(v15 + ((uint64_t)v19 << 3) + 16) != v9) goto continue_1422ec066;
+                        if (*(uint32_u *)(((char *)(v15)) + ((uint64_t)v19 << 3) + 16) != v9) goto continue_1422ec066;
                         v20 = (v14 << 4) | v19;
                         if (v20 == -1) goto break_b11;
-                        v21 = *(uint32_u *)(v10 + (uint64_t)(v20 >> 4) * 144 + ((uint64_t)(v19 & 0xf) << 3) + 20);
+                        v21 = *(uint32_u *)(((char *)(v10)) + (uint64_t)(v20 >> 4) * 144 + ((uint64_t)(v19 & 0xf) << 3) + 20);
                         *(uint32_u *)local_78 = 12;
                         *(uint16_u *)&local_78[4] = 2049;
                         local_84 = v21;
@@ -93,7 +93,7 @@ break_b11:
         *(uint32_u *)local_70 = v6->f0x0_32;
         *(uint8_t *)&local_70[4] = v6->f0x4_8;
         *(uint8_t *)&local_70[5] = v6->f0x5_8;
-        v25 = sub_14100c3a0(a2, a3, a4, local_70, a6, v4, v3, local_68);
+        v25 = sub_14100c3a0(a2, a3, a4, ((struct s_140063cc0_0 *)(local_70)), a6, v4, v3, ((uint64_t)(local_68)));
         return v25;
     }
     *(uint32_u *)local_58 = 12;
@@ -106,6 +106,6 @@ break_b11:
     *(uint8_t *)&local_60[5] = v26;
     v23 = (uint64_t)local_60;
 L_b13:
-    v25 = sub_140592930(a2, a3, a4, v23, local_a8, 4, 11, local_90);
+    v25 = sub_140592930(a2, a3, a4, ((struct s_140063cc0_0 *)(v23)), local_a8, 4, 11, local_90);
     return v25;
 }

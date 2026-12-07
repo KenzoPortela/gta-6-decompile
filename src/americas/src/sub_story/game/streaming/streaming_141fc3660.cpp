@@ -36,21 +36,21 @@ void class_146325580::vf1(struct s_141fc3660_1 *a2)
     v7 = v3 >> 7;
     for (;;) {
         v8 = v7 & v5;
-        v9 = v4 + (uint64_t)v8 * 272;
+        v9 = ((char *)(v4)) + (uint64_t)v8 * 272;
         v10 = *(uint128_t *)v9;
         v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v11 != 0) {
-            v12 = v9 + 16;
+            v12 = ((char *)(v9)) + 16;
             v13 = (uint16_t)v11;
             do {
                 v14 = ctz32(v13);
-                if (*(uint32_u *)(v12 + (v14 << 4)) != v3) goto continue_141fc36db;
+                if (*(uint32_u *)(((char *)(v12)) + (v14 << 4)) != v3) goto continue_141fc36db;
                 v15 = (v8 << 4) | v14;
                 if (v15 == -1) {
                     return;
                 }
                 v16 = (uint64_t)(v15 >> 4) * 272;
-                v17 = *(ptr_u *)(v4 + v16 + ((v14 & 0xf) << 4) + 24);
+                v17 = *(ptr_u *)(((char *)(v4)) + v16 + ((v14 & 0xf) << 4) + 24);
                 if (v17 == NULL) {
                     return;
                 }
@@ -66,7 +66,7 @@ void class_146325580::vf1(struct s_141fc3660_1 *a2)
                     *(ptr_u *)&local_60[16] = (void *)sub_1408d04c0;
                     *(ptr_u *)&local_60[24] = (void *)sub_140004380;
                     v19 = VCALL(v17, 3)(v17, sub_140004380, sub_1408d04c0);
-                    sub_1413f4d30(this->f0xc_32, this->f0x10_32, (uint32_t)v19, a2, local_60);
+                    sub_1413f4d30(this->f0xc_32, this->f0x10_32, (uint32_t)v19, a2, ((uint64_t)(local_60)));
                     return;
                 }
                 v20 = v18->f0x10_16;
@@ -77,15 +77,15 @@ void class_146325580::vf1(struct s_141fc3660_1 *a2)
                 v22 = (uint32_t)v20 << 2;
                 v23 = 0;
                 do {
-                    v24 = *(uint32_u *)(v21 + v23);
+                    v24 = *(uint32_u *)(((char *)(v21)) + v23);
                     v25 = this->f0x14_32;
                     *(uint32_u *)local_70 = 0;
                     *(uint32_u *)&local_70[4] = v24;
                     v26 = (struct s_141fc3660_34 *)a2->f0x0_64;
                     v27 = v24 != v25;
                     sub_140019da0(v26->f0x10_32, local_70);
-                    v28 = (void *)this + (v27 << 3);
-                    sub_141905830(v26, local_70, *(uint32_u *)(v28 + 24), *(uint32_u *)(v28 + 28));
+                    v28 = ((char *)((void *)this)) + (v27 << 3);
+                    sub_141905830(((struct s_140868c30_0 *)(v26)), local_70, *(uint32_u *)(((char *)(v28)) + 24), *(uint32_u *)(((char *)(v28)) + 28));
                     v23 = v23 + 4;
                 } while (v22 != v23);
                 return;

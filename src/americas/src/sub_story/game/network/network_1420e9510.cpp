@@ -45,7 +45,7 @@ int8_t class_146608270::vf4(struct s_14004dc20_0 *a2)
     v8 = 0;
     v9 = 1;
     for (;;) {
-        v10 = *(uint8_t *)(v6 + v8);
+        v10 = *(uint8_t *)(((char *)(v6)) + v8);
         v11 = local_22;
         v9 = v10 != v11;
         if (v10 == v11) {

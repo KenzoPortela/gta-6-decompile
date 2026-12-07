@@ -28,7 +28,7 @@ uint64_t class_146608db0::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    v4 = (struct s_1420e9100_34 *)sub_144f3ea40(v3->f0x650_64, 445);
+    v4 = (struct s_1420e9100_34 *)sub_144f3ea40(((struct class_146628a10 *)(v3->f0x650_64)), 445);
     if (v4 != NULL) {
         v5 = sub_142c452d0(v4->f0x588_32);
         v6 = this->f0x14_f32;

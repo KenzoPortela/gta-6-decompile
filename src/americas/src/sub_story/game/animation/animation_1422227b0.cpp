@@ -19,7 +19,7 @@ struct class_1463b9670 *class_1463b9670::vf2()
     if (v1 == NULL) {
         return v1;
     }
-    v1->vt = (void *)&g_1463b9670;
+    v1->vt = ((struct class_1463b9670_vtbl *)((void *)&g_1463b9670));
     v1->f0x8_64 = 0;
     v1->f0x10_32 = 0;
     v2 = this->f0x10_16;
@@ -78,7 +78,7 @@ struct class_1463b9670 *class_1463b9670::vf2()
     v21 = (void *)this->f0x8_64;
     v22 = 0;
     do {
-        *(uint64_u *)(v3 + v22) = *(uint64_u *)(v21 + v22);
+        *(uint64_u *)(v3 + v22) = *(uint64_u *)(((char *)(v21)) + v22);
         v22 = v22 + 8;
     } while (v20 != v22);
     return v1;

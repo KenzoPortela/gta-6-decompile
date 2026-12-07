@@ -12,17 +12,17 @@
 
 struct class_14619d8f0 *class_14619d8f0::deleting_dtor(uint32_t a2)
 {
-    sub_140c1b950((void *)this + 552);
+    sub_140c1b950(((char *)((void *)this)) + 552);
     ((struct class_1461ac380 *)((struct class_1461ac380 *)((uint64_t)this + 440)))->dtor();
     ((struct class_1461ac380 *)((struct class_1461ac380 *)((uint64_t)this + 424)))->dtor();
     ((struct class_1461ac380 *)((struct class_1461ac380 *)((uint64_t)this + 408)))->dtor();
     ((struct class_1461ac380 *)((struct class_1461ac380 *)((uint64_t)this + 392)))->dtor();
     ((struct class_1461ac380 *)((struct class_1461ac380 *)((uint64_t)this + 376)))->dtor();
     ((struct class_1461ac380 *)((struct class_1461ac380 *)((uint64_t)this + 360)))->dtor();
-    sub_144fb0750(this->f0x160_64);
+    sub_144fb0750(((void *)(this->f0x160_64)));
     ((struct class_14630f060 *)((struct class_14630f060 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 96);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 96);
     }
     return this;
 }

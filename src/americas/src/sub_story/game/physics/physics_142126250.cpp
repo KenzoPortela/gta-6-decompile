@@ -6,5 +6,5 @@
 
 uint64_t class_14668b920::vf13()
 {
-    return sub_144dbac00((void *)this + 64);
+    return sub_144dbac00(((struct s_140311890_0 *)(((char *)((void *)this)) + 64)));
 }

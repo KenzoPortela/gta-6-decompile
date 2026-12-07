@@ -24,7 +24,7 @@ struct class_146309800 *class_146309800::ctor()
     uint32_t local_14;
 
     ((struct class_146309480 *)((struct class_146309480 *)this))->ctor(3, 0xffffffff);
-    this->vt = (void *)&g_146309800;
+    this->vt = ((struct class_146309800_vtbl *)((void *)&g_146309800));
     if (*(uint32_u *)&g_146dc49b4 != -1) {
         return this;
     }
@@ -34,8 +34,8 @@ struct class_146309800 *class_146309800::ctor()
         return this;
     }
     *(uint8_t *)(g_149e1dae0 + (uint32_t)v1) = 1;
-    sub_14173f940(g_149e1db60 + (uint64_t)(uint32_t)v1 * 216);
-    sub_145b271a0(g_149e1db60 + (int64_t)(int32_t)this->f0x10_32 * 216);
+    sub_14173f940(((struct s_14173f940_0 *)(g_149e1db60 + (uint64_t)(uint32_t)v1 * 216)));
+    sub_145b271a0(((struct s_14006a130_0 *)(g_149e1db60 + (int64_t)(int32_t)this->f0x10_32 * 216)));
     sub_144f61e80(&local_14);
     v2 = local_14;
     if (v2 == 0) {

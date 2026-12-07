@@ -19,7 +19,7 @@ int8_t class_1461ace90__vf0(uint64_t a1, void *a2)
         v2 = (rax & 0xffffffffffffff00) | 1;
     } else {
         local_18 = v1;
-        v2 = class_1461adb10__vf0((struct class_1461adb10 *)__noarg, &local_18);
+        v2 = class_1461adb10__vf0(((uint64_t)((struct class_1461adb10 *)__noarg)), &local_18);
     }
     return v2;
 }
@@ -32,7 +32,7 @@ void *class_1461ace90__vf1(uint64_t a1, void *a2)
 
 void *class_1461ace90::vf2(void *a2)
 {
-    class_1461adb10__vf1((struct class_1461adb10 *)__noarg, a2);
+    class_1461adb10__vf1(((uint64_t)((struct class_1461adb10 *)__noarg)), a2);
     return a2;
 }
 
@@ -44,7 +44,7 @@ int32_t class_1461adb10__vf3(void)
 struct class_1461adb10 *class_1461adb10::deleting_dtor(uint32_t a2)
 {
     if (a2 != 0) {
-        sub_144d9c130(this, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 16);
     }
     return this;
 }

@@ -12,7 +12,7 @@ int8_t class_1461bcfd0__vf3(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_14234d950(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_14234d950)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
@@ -31,7 +31,7 @@ void *class_1461bcfd0__vf4(uint64_t a1, void *a2)
 
 uint64_t class_1461bcfd0::vf14()
 {
-    return sub_141601e30((void *)this + 112);
+    return sub_141601e30(((struct s_14148ff70_34 *)(((char *)((void *)this)) + 112)));
 }
 
 void sub_14234d950(void *a1)

@@ -27,7 +27,7 @@ struct s_1459f5590_0 *sub_1422c35a0(void)
 {
     struct s_1459f5590_0 *v1;
 
-    v1 = (struct s_1459f5590_0 *)sub_144d9c160(64, 8);
+    v1 = (struct s_1459f5590_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(64, 8);
     if (v1 != NULL) {
         sub_1459f5590(v1);
     }
@@ -101,7 +101,7 @@ struct class_14659e650 *sub_1422c3730(void)
 
 uint64_t sub_1422c3740(void)
 {
-    return sub_144d9c160(2, 1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(2, 1);
 }
 
 uint64_t sub_1422c3750(uint64_t a1, uint32_t a2)

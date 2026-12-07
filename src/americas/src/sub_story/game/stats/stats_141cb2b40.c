@@ -49,7 +49,7 @@ int8_t sub_141cb2b40(struct s_14106bcb0_2 *a1, void *a2, uint64_t a3)
     local_e28 = 0;
     local_e38 = 0;
     sub_14106c710(a1, a2, (a3 & 0xffffffffffffff00) | 1, &local_e28, &local_e38);
-    sub_1411254c0(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1411254c0)(a1,   &v1);
     sub_14106c060(local_e48, a2, &local_e28, &local_e38);
     v2 = *(uint32_u *)&g_149a63084;
     v3 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);
@@ -129,7 +129,7 @@ int8_t sub_141cb2b40(struct s_14106bcb0_2 *a1, void *a2, uint64_t a3)
     *(uint128_t *)local_e08 = v_shuffle32x4(v4, v_fadd32x4(v3, v4), 0, 1, 6, 3);
     local_e18 = v_shuffle32x4(v22, v22, 0, 0, 0, 0);
     *(uint128_t *)&local_e08[16] = v_shuffle32x4(v4, v5, 0, 1, 4, 3);
-    sub_1453159b0(v16, local_e08, &local_e18, 0);
+    ((void (*)(FD_ANYARGS))sub_1453159b0)(v16, local_e08, &local_e18, 0);
     *(uint64_u *)local_e08 = 0;
     *(ptr_u *)&local_e08[8] = (void *)sub_141ff6970;
     sub_1451ae490(local_8f8, local_e08);

@@ -20,7 +20,7 @@ int32_t class_1465e29a0::vf11(struct s_1420c92f0_1 *a2)
     if (v1 == 0.0f) {
         return v2;
     }
-    v3 = (uint16_t)sub_14536c1f0(*(uint64_u *)(a2->f0x3b30_64 + 16));
+    v3 = (uint16_t)sub_14536c1f0(((void *)(*(uint64_u *)(a2->f0x3b30_64 + 16))));
     v4 = (int32_t)v3 - 1;
     if (v3 == 1) {
         return v2;

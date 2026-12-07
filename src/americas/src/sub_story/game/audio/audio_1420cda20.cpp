@@ -29,11 +29,11 @@ int32_t class_1465f49e0::vf4()
             if (v6 > 3) {
                 v3 = v6;
             } else {
-                v7 = *(ptr_u *)&g_14a923120;
+                v7 = ((struct s_14005b720_0 *)(*(ptr_u *)&g_14a923120));
                 v8 = 0;
                 do {
                     v3 = sub_144e59e00(v7);
-                    *(uint16_u *)((void *)this + (v8 << 1) + 8) = v3;
+                    *(uint16_u *)(((char *)((void *)this)) + (v8 << 1) + 8) = v3;
                     v8 = v8 + 1;
                 } while (v5 != v8);
             }

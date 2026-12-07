@@ -9,7 +9,7 @@ uint64_t class_1463a7c80::vf22()
     uint32_t v1;
     uint64_t v2;
 
-    sub_14588ccc0((void *)this + 88);
+    sub_14588ccc0(((struct s_14173cb00_0 *)(((char *)((void *)this)) + 88)));
     v1 = this->f0x34_32;
     if (v1 == 0x9840eeb7) {
         v2 = 0x92b9ae96;

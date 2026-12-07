@@ -75,7 +75,7 @@ void sub_1423adab0(struct s_1423adab0_0 *a1, struct s_1423adab0_1 *a2, uint64_t 
             v4 = v2;
         } else {
             v5 = v2 >> 1;
-            sub_1423addb0((void *)a1 + 312, (v2 > 1 ? v5 : 1) + v2, (uint8_t)v5);
+            ((void (*)(FD_ANYARGS))sub_1423addb0)((void *)a1 + 312, (v2 > 1 ? v5 : 1) + v2, (uint8_t)v5);
             v4 = a1->f0x13c_32;
             v1 = (void *)a1->f0x140_64;
         }
@@ -145,7 +145,7 @@ void sub_1423adcd0(struct s_1423adcd0_0 *a1, struct s_1423adcd0_1 *a2)
         v2 = v1;
     } else {
         v3 = v1 >> 1;
-        sub_1423addb0((void *)a1 + 312, (v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
+        ((void (*)(FD_ANYARGS))sub_1423addb0)((void *)a1 + 312, (v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = a1->f0x13c_32;
     }
     v4 = (void *)a1->f0x140_64;

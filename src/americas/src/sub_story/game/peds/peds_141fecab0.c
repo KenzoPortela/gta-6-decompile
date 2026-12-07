@@ -105,7 +105,7 @@ int32_t sub_141fecab0(struct s_141fecab0_0 *a1, struct s_141fecab0_1 *a2, void *
     v31 = (struct s_141fecab0_33 *)sub_144ecfea0(v23);
     v32 = v31->f0x10_32;
     local_98 = *(uint128_t *)v31;
-    sub_144edcc50(&local_98, v32, 1,   &v33);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_98, v32, 1,   &v33);
     v34 = as_f32((uint32_t)v30) - as_f32((uint32_t)v33);
     v35 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v34), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
     v36 = fmodf(v35 + v34, 6.2831855f);

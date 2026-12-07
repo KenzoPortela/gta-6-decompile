@@ -107,7 +107,7 @@ struct s_141fbb710_0 *sub_141fbb710(struct s_141fbb710_0 *a1, struct s_141fbb710
         a1->f0x4_32 = v6;
         a2->f0x4_32 = 0;
         if (v1 != 0) {
-            sub_144d9c130(v1, 0);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 0);
         }
         a1->f0x8_64 = 0;
         a1->f0x8_64 = a2->f0x8_64;

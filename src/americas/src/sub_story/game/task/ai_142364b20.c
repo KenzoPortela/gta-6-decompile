@@ -72,7 +72,7 @@ int32_t sub_142364b20(void *a1, uint32_t a2, struct s_142362640_2 *a3, uint32_t 
     *(uint8_t *)&local_98[17] = v4;
     *(uint8_t *)&local_98[18] = a2;
     *(uint8_t *)&local_98[19] = v7;
-    v11 = (uint32_t)sub_1409abdc0(local_98, (uint8_t)v8);
+    v11 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1409abdc0)(local_98, (uint8_t)v8);
     if (v11 == -1) {
         v12 = *(uint32_u *)&g_14751a4cc;
         if (v12 < 1) {

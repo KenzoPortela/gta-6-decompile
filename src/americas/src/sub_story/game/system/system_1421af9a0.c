@@ -139,7 +139,7 @@ int32_t sub_1421afbe6(struct s_1421afbe6_0 *a1, struct s_1421afbe6_1 *a2, struct
     if (a1->f0xe28_32 == 0) {
         return 0xfffffe8f;
     }
-    v1 = (uint32_t)sub_14216dd54(local_258, a1->f0x50_64, (uint8_t)a1->f0x10cc_32);
+    v1 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_14216dd54)(local_258, a1->f0x50_64, (uint8_t)a1->f0x10cc_32);
     if (v1 != 0) {
         return v1;
     }

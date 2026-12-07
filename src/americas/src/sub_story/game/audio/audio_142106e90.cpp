@@ -15,7 +15,7 @@ void class_1466527e0::vf12()
 
     v1 = (struct s_142106e90_32 *)this->f0x378_64;
     if (v1 != NULL && (v1->f0x22c_8 & 2) != 0) {
-        sub_14112fc80(v1, &local_14, 0x1abf7885);
+        sub_14112fc80(((struct class_14633aab0 *)(v1)), &local_14, 0x1abf7885);
         if (local_14 == 0xa0dd802f) {
             v2 = (struct s_142106e90_34 *)sub_1450f21c0(*(uint32_u *)(this->f0x10_64 + 156));
             if (v2 != NULL) {

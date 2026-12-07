@@ -10,11 +10,11 @@ struct class_1461a9ca0 *sub_14230ad30(struct s_14230ad30_0 *a1, uint32_t a2)
 {
     struct class_1461a9ca0 *v1;
 
-    v1 = (void *)a1 - 16;
-    sub_141d82410(a1->f0x30_64, a1->f0x3a_16);
+    v1 = ((struct class_1461a9ca0 *)(((char *)((void *)a1)) - 16));
+    sub_141d82410(((void *)(a1->f0x30_64)), a1->f0x3a_16);
     ((struct class_1461a9ca0 *)(v1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(v1, 80);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 80);
     }
     return v1;
 }

@@ -12,7 +12,7 @@ struct class_1461a9ca0 *sub_1423504f0(struct s_1423504f0_0 *a1, uint32_t a2)
     struct class_1461a9ca0 *v1;
     uint64_t v2;
 
-    v1 = (void *)a1 - 8;
+    v1 = ((struct class_1461a9ca0 *)(((char *)((void *)a1)) - 8));
     if (a1->f0x20a_16 != 0) {
         v2 = a1->f0x200_64;
         if (v2 != 0) {
@@ -22,7 +22,7 @@ struct class_1461a9ca0 *sub_1423504f0(struct s_1423504f0_0 *a1, uint32_t a2)
     ((struct class_146310470 *)((struct class_146310470 *)((uint64_t)a1 + 56)))->dtor();
     sub_14232d3e0(v1);
     if (a2 != 0) {
-        sub_144d9c130(v1, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 32);
     }
     return v1;
 }

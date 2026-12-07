@@ -27,7 +27,7 @@ void sub_142043120(struct class_1464caef0 *a1)
         ((struct class_14667b290 *)(v1))->ctor();
     }
     a1->f0xa38_64 = (uint64_t)v1;
-    v2 = *(ptr_u *)&g_14ab56e38;
+    v2 = ((struct class_1462f7170 *)(*(ptr_u *)&g_14ab56e38));
     if (v2 == NULL) {
         return;
     }
@@ -42,11 +42,11 @@ void sub_142043120(struct class_1464caef0 *a1)
         if (v5 != 4) {
             v7 = 0;
         } else {
-            v7 = *(uint32_u *)(*(uint64_u *)(*(uint64_u *)(((struct class_1462f7170 *)((struct class_1462f7170 *)v2))->vf31() + 8) + 32) + 40);
+            v7 = *(uint32_u *)(*(uint64_u *)(*(uint64_u *)(((char *)(((struct class_1462f7170 *)((struct class_1462f7170 *)v2))->vf31())) + 8) + 32) + 40);
         }
     } else {
         v7 = v4->f0xb0_32;
     }
     v8 = VCALL(v4, 8)(v4, v6);
-    sub_14517f870(a1->f0xa38_64, v8, v7); return;
+    sub_14517f870(((struct class_14667b290 *)(a1->f0xa38_64)), v8, v7); return;
 }

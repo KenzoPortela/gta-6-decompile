@@ -9,7 +9,7 @@ void class_1461b65a0::vf14()
 {
     uint64_t v1;
 
-    sub_141601e30((void *)this + 336);
+    sub_141601e30(((struct s_14148ff70_34 *)(((char *)((void *)this)) + 336)));
     v1 = this->f0x168_64;
     if (v1 != 0) {
         sub_144d9c130(v1);

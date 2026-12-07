@@ -34,39 +34,39 @@ void sub_141c47130(struct s_141c47130_0 *a1, uint8_t a2, uint8_t a3, void *a4)
     }
     switch ((uint64_t)v1) {
     case 0:
-        sub_14489db30(a1, 4); return;
+        ((void (*)(FD_ANYARGS))sub_14489db30)(a1, 4); return;
     case 1:
-        sub_14489d200(a1, 4); return;
+        ((void (*)(FD_ANYARGS))sub_14489d200)(a1, 4); return;
     case 2:
-        sub_1448a0f30(a1, 4); return;
+        ((void (*)(FD_ANYARGS))sub_1448a0f30)(a1, 4); return;
     case 3:
-        sub_14489db30(a1, 4); return;
+        ((void (*)(FD_ANYARGS))sub_14489db30)(a1, 4); return;
     case 4:
-        sub_14489d160(a1, 4); return;
+        ((void (*)(FD_ANYARGS))sub_14489d160)(a1, 4); return;
     case 5:
-        sub_144897d80(a1, 4); return;
+        ((void (*)(FD_ANYARGS))sub_144897d80)(a1, 4); return;
     case 6:
-        sub_14489db30(a1, 4);
+        ((void (*)(FD_ANYARGS))sub_14489db30)(a1, 4);
         a1 = (void *)a1 + 592;
-        sub_14489db30(a1, 4); return;
+        ((void (*)(FD_ANYARGS))sub_14489db30)(a1, 4); return;
     case 7:
-        sub_14489e010(a1, 4); return;
+        ((void (*)(FD_ANYARGS))sub_14489e010)(a1, 4); return;
     case 8:
-        sub_14489dde0(a1, 4); return;
+        ((void (*)(FD_ANYARGS))sub_14489dde0)(a1, 4); return;
     case 9:
-        sub_14489d110(a1, 4); return;
+        ((void (*)(FD_ANYARGS))sub_14489d110)(a1, 4); return;
     case 10:
-        sub_1448a0d50(a1, 4); return;
+        ((void (*)(FD_ANYARGS))sub_1448a0d50)(a1, 4); return;
     case 11:
         *(uint128_t *)((void *)a1 + 512) = *(uint128_t *)a1->f0x210_64;
         *(uint128_t *)((void *)a1 + 1104) = *(uint128_t *)a1->f0x460_64;
         break;
     case 12:
-        sub_14489cad0(a1, 4); return;
+        ((void (*)(FD_ANYARGS))sub_14489cad0)(a1, 4); return;
     case 13:
-        sub_1448a1e10(a1, 4); return;
+        ((void (*)(FD_ANYARGS))sub_1448a1e10)(a1, 4); return;
     case 14:
-        sub_1448a35e0(a1, 4); return;
+        ((void (*)(FD_ANYARGS))sub_1448a35e0)(a1, 4); return;
     case 15:
         v2 = a1->f0x0_32;
         v3 = (v2 & 1) == 0;
@@ -80,7 +80,7 @@ void sub_141c47130(struct s_141c47130_0 *a1, uint8_t a2, uint8_t a3, void *a4)
         break;
     case 16:
         a1 = (void *)a1 + 32;
-        sub_144897d80(a1, 4); return;
+        ((void (*)(FD_ANYARGS))sub_144897d80)(a1, 4); return;
     case 17: case 18:
         break;
     case 19:

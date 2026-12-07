@@ -5,9 +5,9 @@
 
 struct class_14647d4b0 *class_14647d4b0::ctor()
 {
-    this->vt = (void *)&g_14647d4b0;
+    this->vt = ((struct class_14647d4b0_vtbl *)((void *)&g_14647d4b0));
     this->f0xc_8 = 0;
-    sub_140805b00((void *)this + 16);
+    sub_140805b00(((struct s_1403c7870_36 *)(((char *)((void *)this)) + 16)));
     this->f0x8_32 = 0xe36964b6;
     return this;
 }

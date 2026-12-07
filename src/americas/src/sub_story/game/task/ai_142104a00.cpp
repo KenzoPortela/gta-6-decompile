@@ -11,11 +11,11 @@ int8_t class_14664aa70::vf4()
     uint8_t v2;
     uint64_t v3;
 
-    v1 = *(ptr_u *)(sub_145073c10() + 2320);
+    v1 = ((struct s_1400016d0_33 *)(*(ptr_u *)(((char *)(sub_145073c10())) + 2320)));
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = sub_14050e960(v1, this->f0x10_32);
+        v3 = ((uint64_t)(sub_14050e960(v1, this->f0x10_32)));
         v2 = v3 != 0;
     }
     return v2;

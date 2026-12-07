@@ -12,7 +12,7 @@ uint64_t class_14661fab0::vf11(struct s_1403504e0_0 *a2)
 
     v1 = (struct s_1451f5360_0 *)sub_1450e13c0(a2);
     if (v1 != NULL) {
-        return sub_1451f5360(v1, (void *)this + 48);
+        return sub_1451f5360(v1, ((struct s_140577b10_1 *)(((char *)((void *)this)) + 48)));
     }
     return 0;
 }

@@ -48,7 +48,7 @@ int32_t sub_1420988a0(struct s_1420988a0_0 *a1, struct s_1404e33d0_0 *a2, struct
     case 2:
         v8 = a3->f0x0_64;
         if ((v4 & (v8 == 0)) == 0) {
-            return sub_1404e5310(a2, v1, v8, v5);
+            return ((int8_t (*)(FD_ANYARGS))sub_1404e5310)(a2, v1, v8, v5);
         }
         v7 = 1;
         break;
@@ -126,7 +126,7 @@ int32_t sub_1420988a0(struct s_1420988a0_0 *a1, struct s_1404e33d0_0 *a2, struct
     case 11:
         v8 = a3->f0x0_64;
         if ((v4 & (v8 == 0)) == 0) {
-            return sub_1404e5310(a2, v1, v8, v5);
+            return ((int8_t (*)(FD_ANYARGS))sub_1404e5310)(a2, v1, v8, v5);
         }
         v7 = 1;
         break;
@@ -135,7 +135,7 @@ int32_t sub_1420988a0(struct s_1420988a0_0 *a1, struct s_1404e33d0_0 *a2, struct
         v16 = a3->f0x8_64;
         if ((v4 & (v16 <= v15)) == 0) {
             v8 = v16 >= v15 ? v16 - v15 : 0;
-            return sub_1404e5310(a2, v1, v8, v5);
+            return ((int8_t (*)(FD_ANYARGS))sub_1404e5310)(a2, v1, v8, v5);
         }
         v7 = 1;
         break;

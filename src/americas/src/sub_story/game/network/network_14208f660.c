@@ -176,7 +176,7 @@ break_b11:
                             }
                             if (v48->f0x8c_8 == 0) {
                                 v49 = a1->f0x8_64 & 0xfffffffffffffff0;
-                                sub_144fe3520(*(uint32_u *)(v49 + 156), *(uint8_t *)(v49 + 250),   &v50);
+                                ((uint64_t (*)(FD_ANYARGS))sub_144fe3520)(*(uint32_u *)(v49 + 156), *(uint8_t *)(v49 + 250),   &v50);
                                 v51 = *(float_u *)(*(uint64_u *)(v49 + 32) + 536);
                                 v52 = v51 * as_f32((uint32_t)v50);
                                 v53 = f32_fma(-as_f32((uint32_t)v50), v51, -0.0f);

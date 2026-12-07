@@ -21,7 +21,7 @@ void sub_14236d550(void *a1, struct s_1402eb370_0 *a2)
     if (v1 == NULL) {
         v2 = 0xffffffff;
     } else {
-        sub_140c22eb0(v1,   &v3);
+        ((uint64_t (*)(FD_ANYARGS))sub_140c22eb0)(v1,   &v3);
         v4 = f32_max_x86(as_f32((uint32_t)v3), 1.0f);
         local_58 = *(uint128_t *)((void *)a2 + 112);
         sub_144dc3790(&local_58, &local_48);

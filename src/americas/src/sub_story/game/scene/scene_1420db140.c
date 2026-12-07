@@ -41,7 +41,7 @@ void sub_1420db140(struct s_1450bc1b0_1 *a1, void *a2, uint8_t a3, uint32_t a4)
         v1 = (uint64_t)local_3e0;
     } else {
         v2 = *(ptr_u *)&g_149ce23a8;
-        v3 = (uint32_t)sub_1451fcdb0(v2, 222);
+        v3 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1451fcdb0)(v2, 222);
         if (v3 != 0 && v2 != NULL) {
             v4 = 0;
             v5 = v3 - 1;

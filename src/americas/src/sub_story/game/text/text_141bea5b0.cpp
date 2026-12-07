@@ -233,7 +233,7 @@ void class_146697940::vf3()
                 *(uint64_u *)&local_3c60[36] = 0;
                 *(uint32_u *)&local_3c60[44] = 0x3edf66f3;
                 local_3bf8 = u128(0x3f80000000000000, 0x0);
-                sub_14536c320(((struct s_1401a1530_0 *)(((char *)((void *)this)) + 1440)), 0, 4, -0.5235988f, 0x3f060a92, ((uint64_t)(local_3c60)), &local_3bf8);
+                sub_14536c320(((struct s_1401a1530_0 *)(((char *)((void *)this)) + 1440)), 0, 4, -0.5235988f, 0x3f060a92, ((uint64_t)(local_3c60)), ((uint64_t)(&local_3bf8)));
                 sub_1415f72b0(this, v30);
                 sub_141beae70(((struct s_1415fe650_0 *)(((char *)((void *)this)) + 1040)));
             }

@@ -138,7 +138,7 @@ void sub_141c2a8d0(struct s_141c2a8d0_0 *a1, uint64_t a2, uint8_t a3)
         memmove(v12, v27, v26 - (uint64_t)v27);
         a1->f0x64_32 = a1->f0x64_32 - 1;
         sub_1456d9210(v8);
-        sub_144d9c130(v8, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 24);
         v19 = a1->f0x64_32;
         v12 = (void *)a1->f0x68_64;
         sub_14589dc80((uint32_t)v19, v12);
@@ -148,7 +148,7 @@ L_b13:
     sub_14420b0c0(v8, a2);
     if (v8->f0xc_32 == 0) {
         sub_1456d9210(v8);
-        sub_144d9c130(v8, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 24);
         v28 = v4 + 8;
         memmove(v4, v28, ((uint64_t)a1->f0x64_32 << 3) + a1->f0x68_64 - (uint64_t)v28);
         a1->f0x64_32 = a1->f0x64_32 - 1;

@@ -130,7 +130,7 @@ void sub_1424296c0(struct s_1424296c0_0 *a1, struct s_1424296c0_1 *a2, uint32_t 
     a1->f0x0_32 = ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) << 5) & 0xffc00000) | ((((uint32_t)v1 & 0x1f) << 17) | v3);
     a1->f0x1d0_32 = a3;
     a1->f0x1d4_32 = a4;
-    sub_140963410((void *)a1 + 16, __noarg);
+    ((void (*)(FD_ANYARGS))sub_140963410)((void *)a1 + 16, __noarg);
     a1->f0x1d9_8 = 0;
     return;
 }

@@ -21,7 +21,7 @@ void class_1465f9940::vf15()
         if (v3 == NULL) {
             v4 = NULL;
         } else {
-            v4 = (struct s_144de2690_0 *)(v1 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(v3 + v2 * 0x8ad0 + 0x8ab8));
+            v4 = (struct s_144de2690_0 *)(v1 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(((char *)(v3)) + v2 * 0x8ad0 + 0x8ab8));
         }
     } else {
         v4 = NULL;

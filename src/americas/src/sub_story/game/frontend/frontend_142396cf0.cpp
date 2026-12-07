@@ -15,7 +15,7 @@ struct class_1461c3820 *class_1461c3820::ctor()
     self->f0x18_64 = 0;
     self->f0x20_32 = 0;
     self->f0x28_8 = 0;
-    self->vt = (void *)&g_1461c3820;
+    self->vt = ((struct class_1461c3820_vtbl *)((void *)&g_1461c3820));
     self->f0x10_64 = (uint64_t)&g_1461af828;
     self->f0x30_32 = 0;
     return self;

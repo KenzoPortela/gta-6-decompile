@@ -23,7 +23,7 @@ struct class_1461a9ca0 *sub_142337660(struct s_142337660_0 *a1, uint32_t a2)
     sub_144fb0750(a1->f0x20_64);
     sub_14232d3e0(v2);
     if (a2 != 0) {
-        sub_144d9c130(v2, 136);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 136);
     }
     return v2;
 }

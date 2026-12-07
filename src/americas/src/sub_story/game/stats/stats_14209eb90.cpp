@@ -10,10 +10,10 @@ struct class_146559960 *class_146559960::vf3()
 
     v1 = (struct class_146559960 *)sub_144f97130(56);
     if (v1 != NULL) {
-        v1->vt = (void *)&g_146559960;
-        v2 = *(v256_u *)((void *)this + 20);
-        *(v256_u *)((void *)v1 + 8) = *(v256_u *)((void *)this + 8);
-        *(v256_u *)((void *)v1 + 20) = v2;
+        v1->vt = ((struct class_146559960_vtbl *)((void *)&g_146559960));
+        v2 = *(v256_u *)(((char *)((void *)this)) + 20);
+        *(v256_u *)(((char *)((void *)v1)) + 8) = *(v256_u *)(((char *)((void *)this)) + 8);
+        *(v256_u *)(((char *)((void *)v1)) + 20) = v2;
     }
     return v1;
 }

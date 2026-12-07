@@ -8,9 +8,9 @@ void *class_1463a2390::vf2(void *a2)
 {
     void *v1;
 
-    v1 = (void *)sub_1404e2b20(this, *(uint64_u *)a2);
+    v1 = (void *)sub_1404e2b20(this, ((void *)(*(uint64_u *)a2)));
     if (v1 != NULL) {
-        return VCALL(v1, 2)(v1, a2);
+        return ((void *)(VCALL(v1, 2)(v1, a2)));
     }
     return v1;
 }

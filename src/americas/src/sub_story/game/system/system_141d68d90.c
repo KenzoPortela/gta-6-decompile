@@ -68,7 +68,7 @@ void sub_141d68d90(struct s_141d68d90_0 *a1, struct s_141d68d90_1 *a2, struct s_
         v12 = a1->f0xfc_32;
         if (v12 == a1->f0xf8_32) {
             v13 = v12 >> 1;
-            sub_140542700((void *)a1 + 248, (v12 > 1 ? v13 : 1) + v12, v13);
+            ((void (*)(FD_ANYARGS))sub_140542700)((void *)a1 + 248, (v12 > 1 ? v13 : 1) + v12, v13);
             v14 = a1->f0xfc_32;
         } else {
             v14 = v12;

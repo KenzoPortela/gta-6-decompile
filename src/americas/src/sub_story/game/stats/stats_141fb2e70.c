@@ -88,5 +88,5 @@ void sub_141fb2e70(void)
     *(uint64_u *)&g_147b94ce0 = 0x4348000040800000;
     *(uint64_u *)&g_147b94ce8 = 0x13f000000;
     *(uint64_u *)((void *)&g_147b94ce8 + 8) = 0xffffffff3f800000;
-    sub_145b92530(&g_147b94594, 0); return;
+    ((void (*)(FD_ANYARGS))sub_145b92530)(&g_147b94594, 0); return;
 }

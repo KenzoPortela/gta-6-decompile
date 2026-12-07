@@ -8,7 +8,7 @@ struct class_1465fe220 *class_1465fe220::ctor()
     this->f0x8_32 = 0xffff0000;
     this->f0xc_8 = 1;
     this->f0x10_32 = 0;
-    this->vt = (void *)&g_1465fe220;
+    this->vt = ((struct class_1465fe220_vtbl *)((void *)&g_1465fe220));
     this->f0x18_64 = 0;
     this->f0x20_16 = 257;
     this->f0x28_8 = 0;

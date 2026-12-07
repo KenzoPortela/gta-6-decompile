@@ -24,12 +24,12 @@ void sub_141cf89e0(uint32_t a1, uint64_t a2)
     *(uint128_u *)(g_149e71a10 + v3) = 0;
     *(uint8_t *)(g_149e71a20 + v3) = 1;
     if ((uint32_t)a2 == 0) {
-        sub_141b710b0(v1,   &v4);
+        ((__regs_t (*)(FD_ANYARGS))sub_141b710b0)(v1,   &v4);
         if (v4 == NULL) {
             return;
         }
         v5 = v4 + 4;
-        sub_144fc2180(18, v5,   &v6);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(18, v5,   &v6);
         if ((uint32_t)v6 == 0) {
             return;
         }

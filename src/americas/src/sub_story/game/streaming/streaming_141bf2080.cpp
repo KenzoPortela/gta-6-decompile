@@ -18,7 +18,7 @@ uint64_t class_1466ccba0::vf4()
     struct s_141bf2130_0 *v9;
     uint8_t local_3c[4];
 
-    v1 = (struct s_1402f1ec0_0 *)sub_144dc2c90(this->f0x18_32, this->f0x20_64);
+    v1 = (struct s_1402f1ec0_0 *)sub_144dc2c90(this->f0x18_32, ((struct s_1414e0810_1 *)(this->f0x20_64)));
     if (v1 != NULL) {
         sub_1402f1ec0(v1);
     }
@@ -28,7 +28,7 @@ uint64_t class_1466ccba0::vf4()
     if (v3 == 0) {
         return (uint64_t)v2;
     }
-    v4 = (void *)this + 72;
+    v4 = ((char *)((void *)this)) + 72;
     v5 = *(uint32_u *)&g_14a9516a8;
     v6 = *(ptr_u *)&g_14a9516b0;
     v7 = 0;
@@ -43,7 +43,7 @@ uint64_t class_1466ccba0::vf4()
         }
         v7 = v7 + 1;
         v2 = (struct s_141bf2080_32 *)(uint64_t)v8;
-        v4 = v4 + 64;
+        v4 = ((char *)(v4)) + 64;
     } while (v7 < (uint64_t)v2);
     return (uint64_t)v2;
 }

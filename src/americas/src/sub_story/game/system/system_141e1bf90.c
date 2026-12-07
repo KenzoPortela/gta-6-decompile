@@ -61,7 +61,7 @@ void sub_141e1bf90(struct s_141e1bf90_0 *a1, struct s_141e1bf90_1 *a2)
             }
             if ((uint32_t)v11 != -1) {
                 v17 = (void *)v6 + ((uint64_t)(uint32_t)v11 << 4) + 8;
-                sub_143048040(v17, 255);
+                ((void (*)(FD_ANYARGS))sub_143048040)(v17, 255);
                 goto continue_b52;
             }
         L_b15:

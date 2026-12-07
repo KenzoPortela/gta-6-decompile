@@ -10,12 +10,12 @@ struct class_1465470f0 *class_1465470f0::ctor()
     void *v2;
 
     ((struct class_146547000 *)((struct class_146547000 *)this))->ctor();
-    this->vt = (void *)&g_1465470f0;
+    this->vt = ((struct class_1465470f0_vtbl *)((void *)&g_1465470f0));
     v1 = 48;
     do {
-        v2 = (void *)this + v1;
-        *(uint64_u *)(v2 - 16) = 0xffffffff;
-        *(uint64_u *)(v2 - 8) = 0;
+        v2 = ((char *)((void *)this)) + v1;
+        *(uint64_u *)(((char *)(v2)) - 16) = 0xffffffff;
+        *(uint64_u *)(((char *)(v2)) - 8) = 0;
         *(uint8_t *)v2 = 0;
         v1 = v1 + 24;
     } while (v1 != 6192);

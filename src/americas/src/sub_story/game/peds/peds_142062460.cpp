@@ -30,8 +30,8 @@ uint64_t class_14651ad40::vf33()
                 v2 = (struct s_140e5d2f0_0 *)(uint64_t)v4;
             } else {
                 ((struct class_1461bf888 *)((struct class_1461bf888 *)local_b0))->ctor_5();
-                v2 = (struct s_140e5d2f0_0 *)sub_140e5d2f0(v2, &local_c8, local_b0);
-                *(uint128_t *)((void *)this + 496) = local_c8;
+                v2 = (struct s_140e5d2f0_0 *)sub_140e5d2f0(v2, &local_c8, ((struct class_1461bf888 *)(local_b0)));
+                *(uint128_t *)(((char *)((void *)this)) + 496) = local_c8;
                 this->f0x2a8_8 = this->f0x2a8_8 | 0x10;
             }
         } else {

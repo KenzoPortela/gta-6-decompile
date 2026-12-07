@@ -17,7 +17,7 @@ int32_t class_14650cc20::vf5(struct s_140086830_43 *a2)
     struct s_142056f70_33 *v5;
 
     v1 = a2->f0x8_8;
-    v2 = *(ptr_u *)a2->f0x0_64;
+    v2 = ((struct s_1406d3150_0 *)(*(ptr_u *)a2->f0x0_64));
     if (this->f0x15_8 != 1) {
         v3 = (struct s_142056f70_32 *)sub_140a22d30(v2, v1);
     } else {

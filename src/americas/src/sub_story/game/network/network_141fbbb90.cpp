@@ -18,7 +18,7 @@ struct class_146309480 *class_146309740::vf3()
     void *v9;
     struct class_146309480 *v10;
 
-    v1 = *(ptr_u *)&g_149e24d78;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e24d78));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0xfffffe) break;
@@ -32,13 +32,13 @@ struct class_146309480 *class_146309740::vf3()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_146309480 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
             ((struct class_146309480 *)(v10))->ctor(this->f0x8_16, this->f0x10_32);
-            v10->vt = (void *)&g_146309740;
-            *(uint8_t *)((void *)v10 + 56) = this->f0x38_8;
+            v10->vt = ((struct class_146309480_vtbl *)((void *)&g_146309740));
+            *(uint8_t *)(((char *)((void *)v10)) + 56) = this->f0x38_8;
             return v10;
         }
         v2 = v6 ? v2 : v5;

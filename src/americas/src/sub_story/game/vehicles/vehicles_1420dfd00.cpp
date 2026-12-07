@@ -27,7 +27,7 @@ int8_t class_1465fe8e0::vf4(struct s_14004dc20_0 *a2)
     if (v2 == 0) {
         return 0;
     }
-    v3 = (struct s_140140130_0 *)sub_144e6e9f0(v2);
+    v3 = (struct s_140140130_0 *)sub_144e6e9f0(((void *)(v2)));
     local_c = 0;
     if ((uint8_t)sub_140a29070(v3, this->f0x10_32, this->f0x20_32, &local_c) != 0) {
         v4 = local_c;

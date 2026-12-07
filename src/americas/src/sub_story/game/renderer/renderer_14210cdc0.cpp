@@ -24,7 +24,7 @@ int32_t class_146669e00::vf28()
     struct s_14210cdc0_36 *v8;
     struct s_14210cdc0_35 *v10;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = (struct s_14210cdc0_32 *)this->f0x10_64;
     if (v1 == NULL) {
         v2 = 1;

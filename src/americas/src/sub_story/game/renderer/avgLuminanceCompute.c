@@ -201,7 +201,7 @@ uint64_t sub_141dc9460(struct s_141dc9460_0 *a1, uint8_t a2)
     sub_140704900(sub_140643cd0());
     v32 = (struct s_141dc9460_32 *)a1->f0x90_64;
     a1->f0x98_8 = (uint8_t)sub_144f28cd0(v32->f0xc80_64, v32->f0xcf8_16, 0xb71584aa);
-    a1->f0x0_16 = (uint16_t)sub_1408e8930(0x39169f08, 3, 170);
+    a1->f0x0_16 = (uint16_t)((int32_t (*)(FD_ANYARGS))sub_1408e8930)(0x39169f08, 3, 170);
     a1->f0xa4_16 = (uint16_t)sub_1408e8930(0x40d6cb7b, 0);
     a1->f0xa6_16 = (uint16_t)sub_1408e8930(0x37847962, 0);
     a1->f0x9c_16 = (uint16_t)sub_1408e8930(0x8cd7ea24, 0);

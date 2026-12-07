@@ -28,19 +28,19 @@ int8_t class_146601bb0::vf4(struct s_14004dc20_0 *a2)
     }
     v4 = this->f0x14_32;
     v5 = v3 - 1;
-    v6 = (void *)v2 + 5168;
+    v6 = ((char *)((void *)v2)) + 5168;
     v7 = (uint8_t)v4 & 0x7f;
     v8 = v4 >> 7;
     for (;;) {
         v9 = v8 & v5;
-        v10 = v6 + (uint64_t)v9 * 144;
+        v10 = ((char *)(v6)) + (uint64_t)v9 * 144;
         v11 = *(uint128_t *)v10;
         v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v12 != 0) {
             v13 = (uint16_t)v12;
             for (;;) {
                 v14 = ctz32(v13);
-                if (*(uint32_u *)(v10 + ((uint64_t)v14 << 3) + 16) == v4) {
+                if (*(uint32_u *)(((char *)(v10)) + ((uint64_t)v14 << 3) + 16) == v4) {
                     return (v14 | (v9 << 4)) != -1;
                 }
                 v15 = (v13 - 1) & v13;

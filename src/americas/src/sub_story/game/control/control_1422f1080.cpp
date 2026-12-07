@@ -9,10 +9,10 @@
 
 struct class_1461adf90 *class_1461adf90::deleting_dtor(uint32_t a2)
 {
-    sub_1456f3600((void *)this + 24);
+    sub_1456f3600(((char *)((void *)this)) + 24);
     ((struct class_146209118 *)((struct class_146209118 *)this))->dtor();
     if (a2 != 0) {
-        sub_1400bc0e0(this);
+        sub_1400bc0e0(((uint64_t)(this)));
     }
     return this;
 }

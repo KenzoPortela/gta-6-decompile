@@ -17,7 +17,7 @@ uint64_t class_1466867e0::vf43()
     } else {
         v4 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 272 + (v4 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v4 >> 4) * 272 + (v4 & 0xf)))) break;
             v5 = v4 + 1;
             if (v3 == v5) {
                 v4 = v3;
@@ -35,7 +35,7 @@ uint64_t class_1466867e0::vf43()
     v9 = v6 + 16;
     v10 = v8 + 16;
     do {
-        v11 = *(ptr_u *)(v2 + v10 + 8);
+        v11 = *(ptr_u *)(((char *)(v2)) + v10 + 8);
         if (v11 != NULL) {
             VCALL(v11, 5)(v11);
         }
@@ -50,7 +50,7 @@ uint64_t class_1466867e0::vf43()
                     v7 = v3;
                     break;
                 }
-            } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)((uint32_t)v7 >> 4) * 272 + ((uint32_t)v7 & 0xf)))) break;
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)((uint32_t)v7 >> 4) * 272 + ((uint32_t)v7 & 0xf)))) break;
             v7 = (uint32_t)v7 + 1;
         }
     continue_b16:

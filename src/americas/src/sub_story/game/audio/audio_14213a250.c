@@ -26,7 +26,7 @@ int8_t sub_14213a250(void *a1, void *a2)
     v3 = local_8c;
     local_88 = v_fadd32x4(v2, v1);
     v4 = v3 / 0x451900;
-    sub_144e532a0(&local_90, &local_88,   &v5);
+    ((void (*)(FD_ANYARGS))sub_144e532a0)(&local_90, &local_88,   &v5);
     v6 = local_90;
     v7 = v6 / 0x451900;
     if (v4 > v7) {

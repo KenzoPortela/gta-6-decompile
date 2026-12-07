@@ -22,7 +22,7 @@ void class_14655ce30::vf15()
     for (;;) {
         if (v2 >= this->f0x10_32) goto continue_b6;
         v3 = v2 << 3;
-        v4 = *(ptr_u *)(this->f0x8_64 + v3);
+        v4 = ((struct s_14003d350_38 *)(*(ptr_u *)(this->f0x8_64 + v3)));
         if (v4 != NULL && v4->f0x30_8 == 6) {
             this->vt->vf17__purecall(this, v4);
             *(uint64_u *)(this->f0x8_64 + v3) = 0;

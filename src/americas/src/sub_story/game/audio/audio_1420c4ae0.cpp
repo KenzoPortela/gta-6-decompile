@@ -46,7 +46,7 @@ int32_t class_1465d4110::vf4(struct s_14004dc20_0 *a2)
         v9 = 0;
         v10 = 0;
         for (;;) {
-            v11 = *(uint32_u *)(v6 + v9) == v7;
+            v11 = *(uint32_u *)(((char *)(v6)) + v9) == v7;
             v10 = (v10 & 0xffffffffffffff00) | (uint8_t)v11;
             if (v11) {
                 return v10;

@@ -106,7 +106,7 @@ void sub_1422da760(struct s_1422da760_0 *a1, struct class_1461b9f10 *a2)
         v3 = a1->f0x2c_32 - 1;
     }
     a1->f0x2c_32 = v3;
-    sub_144d9c130(v5, 16); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 16); return;
 }
 
 void sub_1422da800(struct s_1422be0e0_0 *a1, struct class_1461b9f10 *a2)

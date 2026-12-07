@@ -14,7 +14,7 @@ uint64_t class_146706f70::vf15(struct s_14023cbc0_0 *a2)
     local_11 = 0;
     v1 = (struct s_142147730_32 *)this->f0x8_64;
     if (v1->f0x84_32 != 0 && v1->f0x80_32 != 0) {
-        if ((uint8_t)sub_140241810((void *)this + 368, &local_11) == 0) {
+        if ((uint8_t)sub_140241810(((struct s_140188290_0 *)(((char *)((void *)this)) + 368)), &local_11) == 0) {
             return (uint64_t)local_11 * 3 + 2;
         }
     }

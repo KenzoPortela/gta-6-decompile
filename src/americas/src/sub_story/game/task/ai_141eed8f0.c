@@ -622,7 +622,7 @@ uint64_t sub_141eed8f0(struct s_141eed8f0_0 *a1)
         *(uint128_t *)local_118 = 0;
         v79 = (uint32_t)4 << ((uint8_t)v76 & 0x1f);
         v80 = (int32_t)((uint32_t)v79 + sub_1407b4d80(v78) - 1) / v79;
-        v81 = (int32_t)((uint32_t)v79 + sub_1407b4dc0(v78, __noarg)   - 1) / v79;
+        v81 = (int32_t)((uint32_t)v79 + ((int32_t (*)(FD_ANYARGS))sub_1407b4dc0)(v78, __noarg)   - 1) / v79;
         sub_14501f4a0(local_ee, 42, (uint16_t)v81, v80, 1, 0, 255, 1, 1);
         v82 = v77 + (uint64_t)g_14849b590;
         v83 = *(ptr_u *)v82;
@@ -663,7 +663,7 @@ uint64_t sub_141eed8f0(struct s_141eed8f0_0 *a1)
         *(uint128_t *)local_118 = 0;
         v93 = (uint32_t)4 << ((uint8_t)v90 & 0x1f);
         v94 = (int32_t)((uint32_t)v93 + sub_1407b4d80(v92) - 1) / v93;
-        v95 = (int32_t)((uint32_t)v93 + sub_1407b4dc0(v92, __noarg)   - 1) / v93;
+        v95 = (int32_t)((uint32_t)v93 + ((int32_t (*)(FD_ANYARGS))sub_1407b4dc0)(v92, __noarg)   - 1) / v93;
         sub_14501f4a0(local_ee, 42, (uint16_t)v95, v94, 1, 0, 255, 1, 1);
         v96 = v91 + (uint64_t)g_14849b610;
         v97 = *(ptr_u *)v96;

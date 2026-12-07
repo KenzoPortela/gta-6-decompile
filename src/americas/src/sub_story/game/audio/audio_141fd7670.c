@@ -25,7 +25,7 @@ int32_t sub_141fd7670(struct s_141fd7670_0 *a1)
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
     if ((uint32_t)sub_144e92640((void *)v2 + 288, 366) == -1) {
-        v3 = (struct s_141fd7670_33 *)sub_1452e3580(v2->f0x650_64, 110);
+        v3 = (struct s_141fd7670_33 *)((uint64_t (*)(FD_ANYARGS))sub_1452e3580)(v2->f0x650_64, 110);
         if (v3 == NULL) {
             return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
         }

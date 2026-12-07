@@ -105,7 +105,7 @@ void sub_141d89ab0(uint8_t a1, uint32_t a2, uint8_t a3, uint32_t a4)
                                 sub_144d9c130(v24);
                             }
                         }
-                        sub_144d9c130(v21, 56);
+                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v21, 56);
                     }
                     v25 = *(uint32_u *)&g_149165ab0;
                     if (v25 == 0) {

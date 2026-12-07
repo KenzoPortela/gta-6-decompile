@@ -16,6 +16,6 @@ void sub_141f8b4f0(struct s_141f8b4f0_0 *a1, void *a2)
         __trap("bp");
     }
     v2 = ((uint64_t)a2 - v1->f0x18_64) / v1->f0x20_32;
-    a1->f0xe_16 = (uint16_t)sub_144db6ef0(v2, __noarg);
+    a1->f0xe_16 = (uint16_t)((int32_t (*)(FD_ANYARGS))sub_144db6ef0)(v2, __noarg);
     return;
 }

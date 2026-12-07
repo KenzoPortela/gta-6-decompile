@@ -199,7 +199,7 @@ L_b16:
                 v44 = atomic_add32((uint64_t)&a1->f0x9a0_32, 0xffffffff);
             } else {
                 v45 = atomic_or32(v41, (uint32_t)1 << ((uint8_t)v40 & 0x1f));
-                sub_144e98dd0(v38, v40, 0, __noarg);
+                ((void (*)(FD_ANYARGS))sub_144e98dd0)(v38, v40, 0, __noarg);
             }
         }
     }

@@ -38,7 +38,7 @@ int8_t class_146376ea0::vf11(struct s_141fd5560_1 *a2, uint64_t a3, struct s_140
         return 0;
     }
     v2 = local_38;
-    v3 = (void *)v1 + 32;
+    v3 = ((struct s_1400682f0_33 *)(((char *)((void *)v1)) + 32));
     v4 = 0;
     for (;;) {
         v5 = v3->f0x8_64 + ((uint64_t)v4 << 6);

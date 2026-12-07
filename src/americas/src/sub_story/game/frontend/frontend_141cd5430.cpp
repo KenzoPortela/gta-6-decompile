@@ -8,9 +8,9 @@ struct class_1465fe340 *class_1465fe340::ctor()
     this->f0x8_32 = 0xffff0000;
     this->f0xc_8 = 1;
     this->f0x10_32 = 0;
-    this->vt = (void *)&g_1465fe340;
+    this->vt = ((struct class_1465fe340_vtbl *)((void *)&g_1465fe340));
     this->f0x18_32 = 0;
-    *(v256_u *)((void *)this + 32) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 32) = v256(0, 0, 0, 0);
     this->f0x40_32 = 0x1010101;
     this->f0x44_16 = 257;
     this->f0x46_8 = 0;

@@ -10,6 +10,6 @@ int8_t class_146682210::vf12()
     uint128_t local_28;
 
     v1 = sub_144ec37c0(&local_28);
-    *(uint128_t *)((void *)this + 2016) = local_28;
+    *(uint128_t *)(((char *)((void *)this)) + 2016) = local_28;
     return v1;
 }

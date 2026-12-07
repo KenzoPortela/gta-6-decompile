@@ -17,5 +17,5 @@ uint64_t sub_1420158e0(void *a1)
     v2 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776);
     *(uint8_t *)(v2 + 0x12741) = 0;
     *(uint8_t *)(v2 + 0x12742) = v1;
-    return sub_14013a6f0(v1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14013a6f0)(v1);
 }

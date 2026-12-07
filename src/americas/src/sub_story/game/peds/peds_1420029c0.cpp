@@ -8,7 +8,7 @@ struct s_1420029c0_16 *class_1463d7200::vf1(uint64_t a2)
     struct s_1420029c0_16 *v1;
     uint32_t v2;
 
-    v1 = (struct s_1420029c0_16 *)sub_1417c51c0(this->f0xc_32, a2);
+    v1 = (struct s_1420029c0_16 *)sub_1417c51c0(this->f0xc_32, ((void *)(a2)));
     if (v1 == NULL) {
         return v1;
     }

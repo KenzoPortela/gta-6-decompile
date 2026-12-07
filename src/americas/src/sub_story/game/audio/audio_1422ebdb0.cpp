@@ -37,7 +37,7 @@ uint64_t class_1461b1880::vf3(struct s_14127ac00_0 *a2, uint64_t a3, uint8_t a4,
     *(uint32_u *)local_48 = v5;
     *(uint16_u *)&local_48[4] = v6;
     *(uint128_u *)local_88 = v2;
-    sub_140592930(&local_64, 4, (a3 & 0xffffffffffffff00) | 5, local_50, *(uint64_u *)local_88, *(uint64_u *)&local_88[8], v3, local_48);
+    sub_140592930(((struct s_14127ac00_0 *)(&local_64)), 4, (a3 & 0xffffffffffffff00) | 5, ((struct s_140063cc0_0 *)(local_50)), *(uint64_u *)local_88, *(uint64_u *)&local_88[8], v3, ((uint64_t)(local_48)));
     v7 = local_64;
     v8 = this->f0x2c_32;
     v9 = this->f0x28_32;
@@ -48,5 +48,5 @@ uint64_t class_1461b1880::vf3(struct s_14127ac00_0 *a2, uint64_t a3, uint8_t a4,
     *(uint32_u *)local_60 = v4->f0x0_32;
     *(uint8_t *)&local_60[4] = v4->f0x4_8;
     *(uint8_t *)&local_60[5] = v4->f0x5_8;
-    return sub_140592930(a2, a3, v10, local_60, local_48, 4, 5, local_58);
+    return sub_140592930(a2, a3, v10, ((struct s_140063cc0_0 *)(local_60)), ((uint64_t)(local_48)), 4, 5, ((uint64_t)(local_58)));
 }

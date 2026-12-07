@@ -6,5 +6,5 @@
 
 uint64_t class_14662dc70::vf33()
 {
-    return sub_141947c10((void *)this + 104);
+    return ((uint64_t)(sub_141947c10(((char *)((void *)this)) + 104)));
 }

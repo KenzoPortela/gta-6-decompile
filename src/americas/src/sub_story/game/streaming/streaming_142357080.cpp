@@ -12,7 +12,7 @@ int8_t class_1461b2600::vf4(void *a2)
     if (this->f0x14_8 != 1) {
         v1 = 1;
     } else {
-        v2 = sub_140591f20(this);
+        v2 = sub_140591f20(((struct s_1401a3360_32 *)(this)));
         v1 = *(float_u *)a2 >= as_f32((uint32_t)v2);
     }
     return v1;

@@ -7,7 +7,7 @@ void *class_1463536a0::vf16(void *a2)
 {
     void *v1, *v2;
 
-    v1 = (void *)this + 480;
+    v1 = ((char *)((void *)this)) + 480;
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)v1)) & 7) != 0) {
         *(uint128_t *)a2 = *(uint128_t *)v1;
     } else {

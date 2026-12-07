@@ -52,7 +52,7 @@ __regs_t class_1465d4da0__vf1(uint64_t a1, struct s_1420c27c0_1 *a2)
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   xmm0);
     }
-    v8 = (struct s_1420c27c0_35 *)sub_141ba2b30(*(uint64_u *)((void *)v1 + 32),   &xmm0);
+    v8 = (struct s_1420c27c0_35 *)((void * (*)(FD_ANYARGS))sub_141ba2b30)(*(uint64_u *)((void *)v1 + 32),   &xmm0);
     if (v8 == NULL) {
         return __regs(  (uint64_t)v8,   xmm0);
     }

@@ -25,7 +25,7 @@ void class_146209260::sub_141f97620(uint32_t a2)
             v5 = (void *)sub_144d9c140(16, v3 << 7);
             v6 = this->f0x74_32;
             if (v6 != 0) {
-                memcpy(v5, this->f0x78_64, (uint64_t)v6 << 7);
+                memcpy(v5, ((void *)(this->f0x78_64)), (uint64_t)v6 << 7);
             }
             v7 = this->f0x78_64;
             if (v7 != 0) {
@@ -37,21 +37,21 @@ void class_146209260::sub_141f97620(uint32_t a2)
         }
         if (v4 != a2) {
             v8 = (v3 << 7) + (uint64_t)v5;
-            v9 = v5 + ((uint64_t)v4 << 7);
+            v9 = ((char *)(v5)) + ((uint64_t)v4 << 7);
             do {
                 *(uint128_t *)v9 = 0;
-                *(uint64_u *)(v9 + 16) = 0;
-                *(uint64_u *)(v9 + 24) = 0x3f80000000000000;
-                *(uint128_t *)(v9 + 32) = 0;
-                *(uint64_u *)(v9 + 48) = 0;
-                *(uint64_u *)(v9 + 56) = 0x3f80000000000000;
-                *(uint128_t *)(v9 + 64) = 0;
-                *(uint64_u *)(v9 + 80) = 0;
-                *(uint64_u *)(v9 + 88) = 0x3f80000000000000;
-                *(uint128_t *)(v9 + 96) = 0;
-                *(uint64_u *)(v9 + 112) = 0;
-                *(uint64_u *)(v9 + 120) = 0x3f80000000000000;
-                v9 = v9 + 128;
+                *(uint64_u *)(((char *)(v9)) + 16) = 0;
+                *(uint64_u *)(((char *)(v9)) + 24) = 0x3f80000000000000;
+                *(uint128_t *)(((char *)(v9)) + 32) = 0;
+                *(uint64_u *)(((char *)(v9)) + 48) = 0;
+                *(uint64_u *)(((char *)(v9)) + 56) = 0x3f80000000000000;
+                *(uint128_t *)(((char *)(v9)) + 64) = 0;
+                *(uint64_u *)(((char *)(v9)) + 80) = 0;
+                *(uint64_u *)(((char *)(v9)) + 88) = 0x3f80000000000000;
+                *(uint128_t *)(((char *)(v9)) + 96) = 0;
+                *(uint64_u *)(((char *)(v9)) + 112) = 0;
+                *(uint64_u *)(((char *)(v9)) + 120) = 0x3f80000000000000;
+                v9 = ((char *)(v9)) + 128;
             } while ((uint64_t)v9 != v8);
         }
     }
@@ -70,7 +70,7 @@ void class_146209260::sub_141f97620(uint32_t a2)
         v16 = (void *)sub_144d9c140(2, (uint64_t)v17 << 1);
         v18 = this->f0x54_32;
         if (v18 != 0) {
-            memcpy(v16, this->f0x58_64, (uint64_t)v18 << 1);
+            memcpy(v16, ((void *)(this->f0x58_64)), (uint64_t)v18 << 1);
         }
         v19 = this->f0x58_64;
         if (v19 != 0) {
@@ -82,7 +82,7 @@ void class_146209260::sub_141f97620(uint32_t a2)
         v15 = this->f0x26_16;
     }
     this->f0x54_32 = v14 + 1;
-    *(uint16_u *)(v16 + ((uint64_t)(uint32_t)v14 << 1)) = v15;
+    *(uint16_u *)(((char *)(v16)) + ((uint64_t)(uint32_t)v14 << 1)) = v15;
     v20 = this->f0x26_16;
     v21 = v1->f0x38_16;
     v22 = v20 + 1;
@@ -96,16 +96,16 @@ void class_146209260::sub_141f97620(uint32_t a2)
             v27 = (uint64_t)v24 << 1;
             v28 = 0;
             do {
-                if (v26 != *(uint16_u *)(v25 + v28)) goto continue_141f977c3;
+                if (v26 != *(uint16_u *)(((char *)(v25)) + v28)) goto continue_141f977c3;
                 if (v24 != this->f0x50_32) {
                     v29 = v24;
                 } else {
-                    sub_1452febe0((void *)this + 80, (v24 == 1 ? v24 : v24 >> 1) + v24);
+                    sub_1452febe0(((struct s_140054850_0 *)(((char *)((void *)this)) + 80)), (v24 == 1 ? v24 : v24 >> 1) + v24);
                     v29 = this->f0x54_32;
                     v25 = (void *)this->f0x58_64;
                 }
                 this->f0x54_32 = (uint32_t)v29 + 1;
-                *(uint16_u *)(v25 + (v29 << 1)) = v22;
+                *(uint16_u *)(((char *)(v25)) + (v29 << 1)) = v22;
                 v23 = v1->f0x38_16;
                 break;
             continue_141f977c3:
@@ -118,10 +118,10 @@ void class_146209260::sub_141f97620(uint32_t a2)
     }
     v30 = (void *)v1->f0x30_64;
     v31 = (uint64_t)*(uint16_u *)(this->f0x58_64 + ((uint64_t)(this->f0x54_32 - 1) << 1)) * 22;
-    v32 = *(uint16_u *)(v30 + (uint64_t)(uint16_t)v20 * 22 + 6);
+    v32 = *(uint16_u *)(((char *)(v30)) + (uint64_t)(uint16_t)v20 * 22 + 6);
     this->f0x28_16 = v32;
-    v33 = v30 + v31;
-    v34 = *(uint16_u *)(v33 + 4) + *(uint16_u *)(v33 + 6);
+    v33 = ((char *)(v30)) + v31;
+    v34 = *(uint16_u *)(((char *)(v33)) + 4) + *(uint16_u *)(((char *)(v33)) + 6);
     this->f0x2a_16 = v34;
     v35 = v34 - (uint32_t)v32;
     if (this->f0x64_32 >= v35) {
@@ -135,7 +135,7 @@ void class_146209260::sub_141f97620(uint32_t a2)
     v36 = (void *)sub_144d9c140(16, (uint64_t)v35 << 4);
     v37 = this->f0x64_32;
     if (v37 != 0) {
-        memcpy(v36, this->f0x68_64, (uint64_t)v37 << 4);
+        memcpy(v36, ((void *)(this->f0x68_64)), (uint64_t)v37 << 4);
     }
     v38 = this->f0x68_64;
     if (v38 != 0) {

@@ -12,11 +12,11 @@ struct s_14006b090_34 *class_146186e20::vf4(struct s_140141810_42 *a2)
 {
     struct s_141f673d0_16 *v1;
 
-    sub_144da7430(this, a2, 0);
+    ((uint64_t (*)(FD_ANYARGS))sub_144da7430)(this, a2, 0);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    v1 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
+    v1 = ((struct s_14006b090_34 *)(*(ptr_u *)*(uint64_t __seg_gs *)0x58));
     v1->f0x10a9_8 = 1;
     return v1;
 }

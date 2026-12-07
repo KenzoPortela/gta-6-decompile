@@ -16,7 +16,7 @@ int8_t class_1463ae880::vf2()
         v3 = (uint64_t)v1 << 2;
         v4 = 0;
         for (;;) {
-            if ((uint8_t)sub_1400fce80(*(uint32_u *)(v2 + v4)) != 0) {
+            if ((uint8_t)sub_1400fce80(*(uint32_u *)(((char *)(v2)) + v4)) != 0) {
                 return 0;
             }
             v4 = v4 + 4;
@@ -29,7 +29,7 @@ int8_t class_1463ae880::vf2()
         v7 = (uint64_t)v5 << 2;
         v8 = 0;
         for (;;) {
-            if ((uint8_t)sub_1400fce80(*(uint32_u *)(v6 + v8)) == 0) {
+            if ((uint8_t)sub_1400fce80(*(uint32_u *)(((char *)(v6)) + v8)) == 0) {
                 return 0;
             }
             v8 = v8 + 4;
@@ -44,7 +44,7 @@ int8_t class_1463ae880::vf2()
     v11 = ((uint64_t)v9 << 2) - 4;
     v12 = 0;
     for (;;) {
-        v13 = sub_1400fce80(*(uint32_u *)(v10 + v12));
+        v13 = sub_1400fce80(*(uint32_u *)(((char *)(v10)) + v12));
         if ((uint8_t)v13 != 0) {
             return v13;
         }

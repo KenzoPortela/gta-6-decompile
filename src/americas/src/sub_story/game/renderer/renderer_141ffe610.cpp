@@ -26,10 +26,10 @@ int32_t class_14671d7a0::vf3(uint64_t a2, void *a3)
         v3 = (rdi & 0xffffffffffffff00) | 1;
         v7 = 1;
         do {
-            v8 = *(ptr_u *)(v4 + v6);
+            v8 = ((struct s_140086830_43 *)(*(ptr_u *)(((char *)(v4)) + v6)));
             if (v8 == NULL) goto continue_b6;
             local_41 = 0;
-            v9 = sub_1400f0ea0(v8, a2, &local_41);
+            v9 = sub_1400f0ea0(v8, a2, ((uint64_t)(&local_41)));
             v10 = local_41;
             if ((uint8_t)v9 == 0 && (v10 & 1) != 0) {
                 *(uint8_t *)a3 = 1;

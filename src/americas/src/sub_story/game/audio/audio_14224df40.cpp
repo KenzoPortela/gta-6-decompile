@@ -46,23 +46,23 @@ int32_t class_146199e10__vf14(uint64_t a1, struct s_14224df90_1 *a2, void *a3)
         return 2;
     }
     v1 = (struct s_14224df90_33 *)a2->f0x10_64;
-    sub_14052fbe0(v1->f0x0_32, v1->f0x8_64, local_48, 0);
-    v2 = (uint8_t)sub_14530d6f0(local_48);
+    sub_14052fbe0(v1->f0x0_32, ((void *)(v1->f0x8_64)), ((struct class_14658ff50 *)(local_48)), 0);
+    v2 = (uint8_t)sub_14530d6f0(((struct s_14052fd40_0 *)(local_48)));
     if (v2 == 0) {
-        sub_141fbdca0(v1, local_48, "rockstar.display.StealthRings", "stealth_object");
-        v3 = *(ptr_u *)&local_48[8];
+        sub_141fbdca0(v1, ((struct s_14052fd40_0 *)(local_48)), ((uint64_t)("rockstar.display.StealthRings")), ((uint64_t)("stealth_object")));
+        v3 = ((struct s_14052fd70_32 *)(*(ptr_u *)&local_48[8]));
         local_38 = u128(0x4000000040000000, 0x4000000040000000);
         sub_140623460(v3, &local_38);
-        sub_1405305f0(v1, 0, local_48, 3, 1, 0);
+        sub_1405305f0(v1, 0, ((struct s_140007210_32 *)(local_48)), 3, 1, 0);
     }
-    if ((uint8_t)sub_14530d6f0(local_48) != 0) {
-        v4 = *(ptr_u *)a3;
+    if ((uint8_t)sub_14530d6f0(((struct s_14052fd40_0 *)(local_48))) != 0) {
+        v4 = ((struct s_140003a10_33 *)(*(ptr_u *)a3));
         if (v4 != NULL) {
             v5 = v4->f0x8_8;
             v6 = v1->f0x4a_8;
             v1->f0x4a_8 = v5;
             if ((v2 & (v6 == v5)) == 0) {
-                sub_1410db410(local_48, "state", v5, 1);
+                sub_1410db410(((struct s_14052fd40_0 *)(local_48)), ((uint64_t)("state")), v5, 1);
             }
         }
     }

@@ -9,14 +9,14 @@ struct class_14670ca10 *sub_142149920(uint64_t a1, void *a2)
 {
     struct class_14670ca10 *v1;
 
-    v1 = *(ptr_u *)a2;
-    ((struct class_1463cd890 *)((struct class_1463cd890 *)v1))->ctor(a1);
+    v1 = ((struct class_14670ca10 *)(*(ptr_u *)a2));
+    ((struct class_1463cd890 *)((struct class_1463cd890 *)v1))->ctor(((void *)(a1)));
     v1->f0xa0_64 = a1 + 56;
     v1->f0xa8_8 = v1->f0xa8_8 & 0xfc;
     v1->f0xb0_64 = 0;
     v1->f0x98_64 = (uint64_t)&g_14670be20;
-    *(uint128_u *)((void *)v1 + 184) = 0;
-    v1->vt = (void *)&g_14670ca10;
+    *(uint128_u *)(((char *)((void *)v1)) + 184) = 0;
+    v1->vt = ((struct class_14670ca10_vtbl *)((void *)&g_14670ca10));
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 208;
     return v1;

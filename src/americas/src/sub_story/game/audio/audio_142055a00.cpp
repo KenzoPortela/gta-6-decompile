@@ -13,7 +13,7 @@ struct class_14659dbc0 *class_14659dbc0::vf0(uint32_t a2)
     uint32_t v3, v5, v6, v7, v9;
     bool v11;
 
-    this->vt = (void *)&g_14659dbc0;
+    this->vt = ((struct class_14659dbc0_vtbl *)((void *)&g_14659dbc0));
     if (this->f0x12_16 != 0) {
         v1 = this->f0x8_64;
         if (v1 != 0) {
@@ -23,7 +23,7 @@ struct class_14659dbc0 *class_14659dbc0::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_14999e800;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14999e800));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = v2->f0x20_64;
     v5 = ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0x7fe0000) | v3) + 0x20000;

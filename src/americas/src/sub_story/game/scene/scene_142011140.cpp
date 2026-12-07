@@ -18,7 +18,7 @@ struct class_1463e2290 *class_1463e2290::ctor(struct class_1463e82c0 *a2)
     this->f0x10_64 = (uint64_t)a2;
     this->f0x18_32 = 256;
     this->f0x20_32 = v1;
-    this->vt = (void *)&g_1463e2290;
+    this->vt = ((struct class_1463e2290_vtbl *)((void *)&g_1463e2290));
     v2 = a2->f0x14_32;
     if (v2 == 0) {
         return this;
@@ -34,13 +34,13 @@ struct class_1463e2290 *class_1463e2290::ctor(struct class_1463e82c0 *a2)
         v9 = 0;
         do {
             if (v5 <= 3) {
-                *(uint32_u *)((void *)this + ((int64_t)v5 << 2) + 40) = *(uint32_u *)(v7 + v9);
+                *(uint32_u *)(((char *)((void *)this)) + ((int64_t)v5 << 2) + 40) = *(uint32_u *)(((char *)(v7)) + v9);
                 v5 = v5 + 1;
             }
             v9 = v9 + 4;
         } while (v8 != v9);
     continue_b7:
-        v3 = (void *)v3 + 16;
+        v3 = ((struct s_1400095e0_32 *)(((char *)((void *)v3)) + 16));
     } while ((uint64_t)v3 != v4);
     return this;
 }

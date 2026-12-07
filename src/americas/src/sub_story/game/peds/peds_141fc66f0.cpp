@@ -15,7 +15,7 @@ int32_t class_146330040::vf28()
     uint128_t local_38;
     uint128_t local_28;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = (struct s_141fc66f0_32 *)this->f0x10_64;
     if (v1 == NULL) {
         sub_144ecf9b0();

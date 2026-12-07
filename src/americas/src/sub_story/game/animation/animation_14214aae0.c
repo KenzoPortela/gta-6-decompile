@@ -5,5 +5,5 @@
 
 uint64_t sub_14214aae0(void *a1, struct s_14214aae0_1 *a2)
 {
-    return sub_141104aa0(a2->f0x40_64, *(uint8_t *)a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_141104aa0)(a2->f0x40_64, *(uint8_t *)a1);
 }

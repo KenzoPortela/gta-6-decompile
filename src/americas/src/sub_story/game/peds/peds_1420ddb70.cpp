@@ -56,7 +56,7 @@ int8_t class_14661fd50::vf4(struct s_14004dc20_0 *a2)
             v8 = 0;
             v9 = (uint64_t)v5 * 9;
             for (;;) {
-                v10 = *(uint32_u *)(v6 + v8 + 28) == v3;
+                v10 = *(uint32_u *)(((char *)(v6)) + v8 + 28) == v3;
                 v9 = v10;
                 if (v10) {
                     return v9;
@@ -73,7 +73,7 @@ int8_t class_14661fd50::vf4(struct s_14004dc20_0 *a2)
             v13 = 0;
             v9 = (uint64_t)v5 * 9;
             for (;;) {
-                v14 = *(uint32_u *)(v6 + v13 + 24) == v2;
+                v14 = *(uint32_u *)(((char *)(v6)) + v13 + 24) == v2;
                 v9 = v14;
                 if (v14) {
                     return v9;
@@ -88,9 +88,9 @@ int8_t class_14661fd50::vf4(struct s_14004dc20_0 *a2)
         v16 = ((uint64_t)v5 << 3) + ((uint64_t)v5 << 6);
         v17 = 0;
         do {
-            v18 = v6 + v17;
-            if (*(uint32_u *)(v18 + 24) == v2) {
-                if (*(uint32_u *)(v18 + 28) == v3) {
+            v18 = ((char *)(v6)) + v17;
+            if (*(uint32_u *)(((char *)(v18)) + 24) == v2) {
+                if (*(uint32_u *)(((char *)(v18)) + 28) == v3) {
                     return 1;
                 }
             }
@@ -102,7 +102,7 @@ int8_t class_14661fd50::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v19 = sub_1450e1520(v1->f0x9c_32);
+    v19 = ((uint64_t)(sub_1450e1520(v1->f0x9c_32)));
     if (v19 == 0) {
         return 0;
     }
@@ -134,10 +134,10 @@ int8_t class_14661fd50::vf4(struct s_14004dc20_0 *a2)
         if (v3 == 0) {
             return 0;
         }
-        v28 = (struct s_1420ddb70_37 *)sub_140a1bb10(v19 + 88, v26, v27, 0);
+        v28 = (struct s_1420ddb70_37 *)sub_140a1bb10(((struct s_1405322e0_0 *)(v19 + 88)), v26, v27, 0);
         v29 = v3 == v28->f0x10_32;
     } else {
-        v30 = *(ptr_u *)sub_140a1bb10(v19 + 88, v26, v27, 1);
+        v30 = ((struct s_140052c00_37 *)(*(ptr_u *)sub_140a1bb10(((struct s_1405322e0_0 *)(v19 + 88)), v26, v27, 1)));
         if (v30 == NULL) {
             v28 = NULL;
         } else {

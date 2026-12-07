@@ -25,6 +25,6 @@ int8_t sub_142234970(struct s_142234970_0 *a1)
 void sub_1422349b0(void)
 {
     sub_144fab4b0(0x200000);
-    sub_1422347d0(0);
+    ((void (*)(FD_ANYARGS))sub_1422347d0)(0);
     sub_144da28d0(0x200000); return;
 }

@@ -23,12 +23,12 @@ uint64_t sub_14234d070(uint64_t a1, struct s_14234d070_1 *a2)
 
     a2->f0xa8_64 = (uint64_t)&g_146316cb0;
     a2->f0x198_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(a2->f0x1a8_64);
+    sub_144fb0750(((void *)(a2->f0x1a8_64)));
     v1 = (struct s_14234d070_32 *)a2->f0xa0_64;
     if (v1 == NULL) {
         return ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)a2))->dtor();
     }
-    v2 = (void *)a2 + 128;
+    v2 = ((char *)((void *)a2)) + 128;
     local_20 = (uint64_t)v2;
     v3 = (struct s_14234d070_32 *)atomic_cas64((uint64_t)&a2->f0xa0_64, (uint64_t)v1, 0);
     v4 = v1 == v3;

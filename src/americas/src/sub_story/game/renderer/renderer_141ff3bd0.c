@@ -27,7 +27,7 @@ void sub_141ff3bd0(void *a1, struct s_141ff3bd0_1 *a2, struct s_141ff3bd0_2 *a3)
     if (v1 == NULL) {
         return;
     }
-    sub_1452c2560(*(uint64_u *)a1, v1,   &v2);
+    ((void (*)(FD_ANYARGS))sub_1452c2560)(*(uint64_u *)a1, v1,   &v2);
     local_2c = v2;
     v3 = sub_144e6ea40(a2->f0x9c_32);
     if (v3 == 0) {

@@ -18,7 +18,7 @@ int8_t class_146287920::vf40(struct s_140001440_32 *a2, struct s_1403e32e0_2 *a3
     v1 = a3->f0x40_32;
     if (v1 != 126) {
         if (v1 != 244) {
-            return sub_1403e3370(this, a2, a3);
+            return sub_1403e3370(((struct class_146209ce0 *)(this)), a2, a3);
         }
         v2 = (struct s_141f9b150_32 *)sub_1408866d0(this);
         v3 = (struct s_141f9b150_33 *)sub_140b5c2a0(a3->f0x70_32);
@@ -29,7 +29,7 @@ int8_t class_146287920::vf40(struct s_140001440_32 *a2, struct s_1403e32e0_2 *a3
                 }
             }
         }
-        return sub_1403e3370(this, a2, a3);
+        return sub_1403e3370(((struct class_146209ce0 *)(this)), a2, a3);
     }
     return 1;
 }

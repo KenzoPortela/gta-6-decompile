@@ -18,8 +18,8 @@ uint64_t class_14662fc70__vf1(uint64_t a1, uint64_t a2)
     uint32_t v7;
     void *v9, *v10;
 
-    sub_140004b40(&g_14aa4d630);
-    v1 = *(ptr_u *)&g_149e2de80;
+    sub_140004b40(((struct s_140004b40_0 *)(&g_14aa4d630)));
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e2de80));
     if (v1->f0xc_32 != v1->f0x10_32) {
         v2 = v1->f0x20_64;
         for (;;) {
@@ -34,12 +34,12 @@ uint64_t class_14662fc70__vf1(uint64_t a1, uint64_t a2)
                 *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
                 v9 = (void *)v1->f0x0_64;
                 if (v9 == NULL) break;
-                v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+                v10 = ((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2;
                 if (v1->f0x18_64 != 0) {
                     sub_14004c030(v1, v10);
                 }
                 ((struct class_14662b170 *)((struct class_14662b170 *)v10))->ctor(a2);
-                sub_144d9dab0(&g_14aa4d630);
+                sub_144d9dab0(((struct s_140004b40_0 *)(&g_14aa4d630)));
                 return (uint64_t)v10;
             }
             v2 = v6 ? v2 : v5;
@@ -47,7 +47,7 @@ uint64_t class_14662fc70__vf1(uint64_t a1, uint64_t a2)
         __trap("bp");
     }
     v10 = NULL;
-    sub_144d9dab0(&g_14aa4d630);
+    sub_144d9dab0(((struct s_140004b40_0 *)(&g_14aa4d630)));
     return (uint64_t)v10;
 }
 
@@ -56,7 +56,7 @@ struct class_14662b170 *class_14662b170::ctor(uint64_t a2)
     uint8_t v1;
 
     ((struct class_1461d2110 *)((struct class_1461d2110 *)this))->ctor(a2);
-    this->vt = (void *)&g_14662b170;
+    this->vt = ((struct class_14662b170_vtbl *)((void *)&g_14662b170));
     this->f0x68_32 = 0;
     this->f0x6c_16 = this->f0x6c_16 | 0x7ff;
     v1 = (this->f0x82_8 & 0xe0) | 0xf;
@@ -135,8 +135,8 @@ struct class_14662b170 *class_14662b170::ctor(uint64_t a2)
     this->f0x1e4_64 = 0;
     this->f0x1ec_16 = this->f0x1ec_16 | 0x7ff;
     this->f0x1ee_8 = (this->f0x1ee_8 & 0xe0) | 0xf;
-    *(uint64_u *)((void *)this + 496) = 0;
-    *(uint64_u *)((void *)this + 504) = 0xbf80000000000000;
+    *(uint64_u *)(((char *)((void *)this)) + 496) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 504) = 0xbf80000000000000;
     this->f0x204_8 = 0;
     return this;
 }

@@ -10,6 +10,6 @@ void sub_14235a4e0(uint8_t a1)
     uint8_t local_20[24];
 
     ((struct class_1461ca1c0 *)((struct class_1461ca1c0 *)local_20))->ctor(a1);
-    sub_14224cd60(sub_1458a6500(), local_20);
+    sub_14224cd60(((struct s_14224cd60_0 *)(sub_1458a6500())), ((struct s_140004ce0_1 *)(local_20)));
     return;
 }

@@ -21,7 +21,7 @@ int8_t class_1461d7c70::vf9(uint32_t a2)
             v4 = (uint64_t)v2 << 2;
             v5 = 0;
             do {
-                if (*(uint32_u *)(v3 + v5) == a2) {
+                if (*(uint32_u *)(((char *)(v3)) + v5) == a2) {
                     return 1;
                 }
                 v5 = v5 + 4;
@@ -39,7 +39,7 @@ int8_t class_1461d7c70::vf9(uint32_t a2)
     v8 = ((uint64_t)v6 << 2) - 4;
     v9 = 0;
     for (;;) {
-        v10 = *(uint32_u *)(v7 + v9) == a2;
+        v10 = *(uint32_u *)(((char *)(v7)) + v9) == a2;
         if (v10) break;
         if (v8 != v9) {
             v9 = v9 + 4;

@@ -18,7 +18,7 @@ int8_t sub_142002850(void *a1)
             return 0;
         }
         if (*(uint32_u *)&g_14ab56f70 == 0) {
-            sub_144f8c5c0(&local_18,   &rax);
+            ((uint64_t (*)(FD_ANYARGS))sub_144f8c5c0)(&local_18,   &rax);
             *(uint128_t *)a1 = local_18;
             return 2;
         }

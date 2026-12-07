@@ -22,12 +22,12 @@ uint64_t class_146665ff0::vf31()
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    if ((*(uint8_t *)((void *)v1 + 1361) & 8) != 0 || (*(uint8_t *)((void *)v1 + 1367) & 0x40) != 0) {
+    if ((*(uint8_t *)(((char *)((void *)v1)) + 1361) & 8) != 0 || (*(uint8_t *)(((char *)((void *)v1)) + 1367) & 0x40) != 0) {
         v1 = (struct s_14210eaf0_32 *)sub_1451565c0(this->f0x258_32, this->f0x270_32);
         if ((uint8_t)(uint64_t)v1 != 0) {
             v1 = (struct s_14210eaf0_32 *)sub_144dd79f0(v2);
             if (v1 != NULL) {
-                return sub_1419f18e0(v1, (void *)this + 536);
+                return sub_1419f18e0(((struct s_1403e5eb0_0 *)(v1)), ((struct class_1461bf888 *)(((char *)((void *)this)) + 536)));
             }
         }
     }

@@ -64,7 +64,7 @@ void *sub_1420bf3f0(uint32_t a1, uint32_t a2, void *a3, uint8_t a4)
             v26 = v25 ? 0 : (v25 ? 0 : (uint64_t)a3 + (uint64_t)(v23 >> 4) * 400 + (uint64_t)(v23 & 0xf) * 24 + 16) + 8;
             v27 = *(uint64_u *)v26;
             if (v27 != 0) {
-                sub_144d9c130(v27, 200);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v27, 200);
                 *(uint64_u *)v26 = 0;
             }
             v15 = (struct s_1420bf3f0_32 *)sub_144f97130(712);

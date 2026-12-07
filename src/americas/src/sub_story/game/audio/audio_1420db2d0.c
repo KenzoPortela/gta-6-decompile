@@ -420,7 +420,7 @@ void sub_1420db9e0(struct s_1420db9e0_0 *a1, struct s_1420db9e0_1 *a2, uint32_t 
         if (a2 == NULL) {
             return;
         }
-        if ((uint8_t)sub_144da28f0(a2->f0x9c_32, 4)   == 0) {
+        if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_144da28f0)(a2->f0x9c_32, 4)   == 0) {
             return;
         }
         v7 = *(uint32_u *)&g_14a99c044;

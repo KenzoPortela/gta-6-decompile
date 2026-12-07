@@ -13,7 +13,7 @@ uint64_t class_1461dc9d0::vf15(uint32_t a2)
     if (v1 == 0) {
         v2 = 0;
     } else {
-        v2 = sub_142418d40(v1, a2, local_4);
+        v2 = sub_142418d40(((void *)(v1)), a2, local_4);
     }
     return v2;
 }

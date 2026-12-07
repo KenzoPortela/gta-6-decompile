@@ -23,9 +23,9 @@ struct s_1420b3200_16 *class_1465a9c60::vf29()
     struct s_1420b3200_16 *v11;
     uint32_t local_3c;
 
-    v1 = *(ptr_u *)(this->f0x48_64 + 16);
-    sub_145412a40((void *)this + 952, (uint64_t)v1->f0xc_32 | 0xffffffff00000000);
-    sub_1453c08a0((void *)this + 976, v1->f0x14_64);
+    v1 = ((struct s_1420b3200_32 *)(*(ptr_u *)(this->f0x48_64 + 16)));
+    sub_145412a40(((struct s_140b4ce50_0 *)(((char *)((void *)this)) + 952)), (uint64_t)v1->f0xc_32 | 0xffffffff00000000);
+    sub_1453c08a0(((struct s_14132ad80_0 *)(((char *)((void *)this)) + 976)), v1->f0x14_64);
     this->f0x450_32 = 0;
     v2 = (struct s_1451e3ff0_1 *)this->f0x3b8_64;
     v3 = (uint32_t)sub_145352f90(v2);
@@ -53,17 +53,17 @@ struct s_1420b3200_16 *class_1465a9c60::vf29()
         v4 = 0xffffffff;
     }
 L_b10:
-    v9 = sub_144dd3550(sub_144ddb100(0), v4, 214);
+    v9 = ((uint64_t)(sub_144dd3550(((struct s_140258b20_0 *)(sub_144ddb100(0))), v4, 214)));
     v10 = *(v256_t *)&g_14617ab00;
     this->f0x388_64 = v9;
     this->f0x4a9_8 = this->f0x4a9_8 & 0xf9;
     this->f0x4aa_8 = this->f0x4aa_8 & 0xfb;
     this->f0x47c_64 = 0;
     this->f0x460_32 = 0;
-    *(uint128_u *)((void *)this + 332) = 0;
-    *(v256_u *)((void *)this + 348) = v256(0x0, 0x5dc0, 0x0, 0x5dc0);
+    *(uint128_u *)(((char *)((void *)this)) + 332) = 0;
+    *(v256_u *)(((char *)((void *)this)) + 348) = v256(0x0, 0x5dc0, 0x0, 0x5dc0);
     this->f0x17c_64 = 0x5dc0;
-    *(v256_u *)((void *)this + 388) = v10;
+    *(v256_u *)(((char *)((void *)this)) + 388) = v10;
     this->f0x1a4_64 = 0x500000005;
     this->f0x1ac_32 = 5;
     this->f0x454_32 = 0xe38fcf16;
@@ -74,6 +74,6 @@ L_b10:
     v11 = (struct s_1420b3200_16 *)this->f0x48_64;
     v11->f0x1e_16 = v11->f0x1e_16 | 0x200;
     this->f0x4a0_32 = 0;
-    sub_14007b780((void *)this + 720, 0.01f, 0.001f, 0.0f, 0x40000000);
+    sub_14007b780(((struct s_14007b770_0 *)(((char *)((void *)this)) + 720)), 0.01f, 0.001f, 0.0f, 0x40000000);
     return v11;
 }

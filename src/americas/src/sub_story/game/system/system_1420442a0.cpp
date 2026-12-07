@@ -67,7 +67,7 @@ int32_t class_1464fd1f0::vf4(struct s_14004dc20_0 *a2)
         }
     }
     if (this->f0x21_8 == 1) {
-        v7 = sub_1419696a0(v4->f0x118_32, v1);
+        v7 = sub_1419696a0(v4->f0x118_32, ((uint64_t)(v1)));
         v5 = (v5 & 0xffffffffffffff00) | 1;
         if ((uint8_t)v7 != 0) {
             return v5;

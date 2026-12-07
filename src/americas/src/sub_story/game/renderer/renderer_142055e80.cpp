@@ -13,18 +13,18 @@ struct class_146504880 *class_146504880::vf0(uint32_t a2)
     uint32_t v3, v5, v6, v7, v9;
     bool v11;
 
-    this->vt = (void *)&g_146504880;
+    this->vt = ((struct class_146504880_vtbl *)((void *)&g_146504880));
     this->f0x10_64 = (uint64_t)&g_14659d920;
     if (this->f0x3a_16 != 0) {
         v1 = this->f0x30_64;
         if (v1 != 0) {
-            sub_144d9c130(v1, 32);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 32);
         }
     }
     if (a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_14999b298;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14999b298));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = v2->f0x20_64;
     v5 = ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0x7fe0000) | v3) + 0x20000;

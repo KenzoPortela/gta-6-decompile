@@ -48,7 +48,7 @@ struct s_142391750_0 *sub_142391750(struct s_142391750_0 *a1, uint32_t a2)
     sub_144fb0750(a1->f0x10_64);
     sub_144fb0750(a1->f0x8_64);
     if (a2 != 0) {
-        sub_144d9c130(a1, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 56);
     }
     return a1;
 }

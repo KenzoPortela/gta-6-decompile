@@ -11,10 +11,10 @@ void sub_142263da0(struct s_142263da0_0 *a1, uint64_t a2)
     struct class_146194cc0 *v2;
 
     if ((uint32_t)a2 == 1) {
-        *(uint128_t *)((void *)a1 + 4160) = 0;
+        *(uint128_t *)(((char *)((void *)a1)) + 4160) = 0;
         if (a1->f0x1070_64 != 0) {
-            v1 = (void *)a1 + 4200;
-            v2 = *(ptr_u *)(*(uint64_u *)&g_14aad3ce0 + 8);
+            v1 = ((char *)((void *)a1)) + 4200;
+            v2 = ((struct class_146194cc0 *)(*(ptr_u *)(*(uint64_u *)&g_14aad3ce0 + 8)));
             v2->vt->vf28(v2, v1, v2);
             *(uint128_u *)v1 = 0;
             a2 = (uint32_t)a2;

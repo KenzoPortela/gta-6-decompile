@@ -38,7 +38,7 @@ void sub_1422a1690(struct s_1422a1690_0 *a1, struct s_1422a1690_1 *a2)
         if (v3 != 0) {
             ((fn_t)v3)(((uint64_t)v2 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v2, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 104);
     }
     v4 = (struct s_1422a1690_33 *)sub_144f97130(104);
     if (v4 != NULL) {

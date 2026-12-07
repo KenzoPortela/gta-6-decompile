@@ -31,8 +31,8 @@ int32_t class_1465a16c0::vf64(struct s_1401851d0_32 *a2, uint64_t a3, uint64_t a
             a2->f0x8_32 = 0;
             return 0;
         case 1: case 11:
-            sub_1402945d0(v1, this->f0x8_64, 0, 0x146762607);
-            sub_1404e6030(a3, 0, *(uint32_u *)(v1->f0x8_64 + 44), v1);
+            sub_1402945d0(v1, ((void *)(this->f0x8_64)), 0, 0x146762607);
+            sub_1404e6030(((void *)(a3)), 0, *(uint32_u *)(v1->f0x8_64 + 44), v1);
             return 0;
         case 2: case 4: case 9: case 10:
             return v3;
@@ -48,7 +48,7 @@ int32_t class_1465a16c0::vf64(struct s_1401851d0_32 *a2, uint64_t a3, uint64_t a
             break;
         case 6: case 7: case 8:
             a2->f0x0_64 = 0;
-            sub_141585b70(v1->f0x8_64, this->f0x8_64, 0, 168);
+            ((void (*)(FD_ANYARGS))sub_141585b70)(v1->f0x8_64, this->f0x8_64, 0, 168);
             return 0;
         default:
             __unreachable();

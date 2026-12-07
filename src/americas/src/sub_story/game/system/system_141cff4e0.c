@@ -56,7 +56,7 @@ uint64_t sub_141cff4e0(struct s_141cff4e0_0 *a1)
         v11 = a1->f0x44_32;
         if (v11 == a1->f0x40_32) {
             v12 = v11 >> 1;
-            sub_145791040((void *)a1 + 64, (v11 > 1 ? v12 : 1) + v11, (uint8_t)v12);
+            ((void * (*)(FD_ANYARGS))sub_145791040)((void *)a1 + 64, (v11 > 1 ? v12 : 1) + v11, (uint8_t)v12);
             v13 = a1->f0x44_32;
         } else {
             v13 = v11;

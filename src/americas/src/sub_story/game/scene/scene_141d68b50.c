@@ -31,7 +31,7 @@ void sub_141d68b50(uint32_t a1, uint64_t a2, uint64_t a3)
         v8 = *(ptr_u *)(g_149e540f8 + v3);
     } else {
         v9 = (v5 > 1 ? v5 >> 1 : 1) + v5;
-        v8 = (void *)sub_144d9c140(8, (uint64_t)v9 << 3, 240);
+        v8 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(8, (uint64_t)v9 << 3, 240);
         v10 = *(uint32_u *)v4;
         if (v10 != 0) {
             memcpy(v8, *(uint64_u *)(g_149e540f8 + v3), (uint64_t)v10 << 3);

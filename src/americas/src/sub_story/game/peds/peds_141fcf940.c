@@ -68,8 +68,8 @@ struct s_141fcf940_16 *sub_141fcf940(void *a1, uint64_t a2, struct s_141fcf940_2
         }
     }
 L_b2:
-    sub_144ed97a0(v7,   &v24);
-    sub_144ed97a0(v2,   &v25);
+    ((int16_t (*)(FD_ANYARGS))sub_144ed97a0)(v7,   &v24);
+    ((int16_t (*)(FD_ANYARGS))sub_144ed97a0)(v2,   &v25);
     v26 = (struct s_141fcf940_32 *)a3->f0x40_64;
     if ((uint8_t)sub_144fbdf20(v26, a3->f0x50_64) != 0) {
         v27 = as_f32((uint32_t)v25 ^ 0x80000000);

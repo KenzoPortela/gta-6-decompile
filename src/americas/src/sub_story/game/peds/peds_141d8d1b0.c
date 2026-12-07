@@ -416,7 +416,7 @@ break_b24:
     if (((uint8_t (*)(FD_ANYARGS))v33->vt->vf3)(v33)   != 0) {
         v56 = (struct class_1463cbb20 *)a1->f0x7d0_64;
         if (v56->f0x137_8 == 1) {
-            sub_141148da0(v56,   &v57);
+            ((void (*)(FD_ANYARGS))sub_141148da0)(v56,   &v57);
             *(uint32_u *)&local_1a8[36] = v57;
         }
     }

@@ -38,11 +38,11 @@ int32_t class_146263340::vf97(struct s_1400016d0_33 *a2)
         v3 = (struct s_1419fbcb0_0 *)sub_14154dce0(v2->f0x128_32);
         if (v3 != NULL) {
             sub_14068a740(this, local_78);
-            sub_14060d1c0(local_68, local_78);
-            sub_1419fbab0(v3, local_68, 0, 0, 0);
-            sub_1418ff2b0(v3, local_68, 0, 0);
+            sub_14060d1c0(((struct s_14060d1c0_0 *)(local_68)), local_78);
+            sub_1419fbab0(v3, ((struct s_1401013c0_1 *)(local_68)), 0, 0, 0);
+            sub_1418ff2b0(v3, ((struct s_1401013c0_1 *)(local_68)), 0, 0);
         }
     }
-    sub_140d27cf0(this, a2);
+    sub_140d27cf0(((struct class_14626b050 *)(this)), a2);
     return 7;
 }

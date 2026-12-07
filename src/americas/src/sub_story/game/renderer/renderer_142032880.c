@@ -12,5 +12,5 @@ struct s_142032880_0 *sub_142032880(struct s_142032880_0 *a1)
     if (v1 == 0) {
         return a1;
     }
-    return sub_144e4b670(v1, a1->f0x80_32);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144e4b670)(v1, a1->f0x80_32);
 }

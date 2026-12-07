@@ -201,7 +201,7 @@ __regs_t sub_141d47ba0(struct s_141d47ba0_0 *a1, uint64_t a2, uint32_t a3)
                         v17 = (v10 << 4) | v16;
                         if (v17 == -1) goto break_b16;
                         sub_141225ad0(v6 + (uint64_t)(v17 >> 4) * 784 + (v16 & 0xf) * 48 + 24, a2);
-                        sub_141fd2d30(v2,   &v6);
+                        ((void (*)(FD_ANYARGS))sub_141fd2d30)(v2,   &v6);
                         goto break_b16;
                     continue_141d47c73:
                         v18 = (v15 - 1) & v15;

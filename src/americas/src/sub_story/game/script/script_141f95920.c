@@ -19,7 +19,7 @@ void sub_141f95920(struct s_141f95920_0 *a1)
     v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3));
     v3 = (uint32_t)(((uint64_t)a1 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    sub_140004b40(&g_1476d55a8, __noarg);
+    ((void * (*)(FD_ANYARGS))sub_140004b40)(&g_1476d55a8, __noarg);
     v5 = *(uint32_u *)&g_1476d559c;
     if (v5 == 0) {
         sub_144d9dab0(&g_1476d55a8); return;

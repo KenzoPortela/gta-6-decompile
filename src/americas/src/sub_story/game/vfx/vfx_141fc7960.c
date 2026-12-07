@@ -36,9 +36,9 @@ void sub_141fc7960(struct s_141fc7960_0 *a1, uint8_t a2)
             sub_14138dae0(v3, v4); return;
         }
         if ((v2->f0x17_8 & 0x10) != 0) {
-            sub_14062de50(a1, 5,   &v5);
+            ((void * (*)(FD_ANYARGS))sub_14062de50)(a1, 5,   &v5);
         } else {
-            sub_142b829c0(a1, 5,   &v5);
+            ((void (*)(FD_ANYARGS))sub_142b829c0)(a1, 5,   &v5);
         }
         v4 = (uint32_t)sub_141033f30(a1, v5);
         sub_14138dae0(v3, v4); return;

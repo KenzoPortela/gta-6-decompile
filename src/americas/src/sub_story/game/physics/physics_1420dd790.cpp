@@ -39,7 +39,7 @@ int32_t class_146620110::vf4(struct s_14004dc20_0 *a2)
             v5 = 0;
             return (uint32_t)(v5 == this->f0x14_32);
         }
-        v4 = *(ptr_u *)v7->f0x110_64;
+        v4 = ((struct s_1420dd790_34 *)(*(ptr_u *)v7->f0x110_64));
         if (v4 == NULL) {
             v5 = 0;
             return (uint32_t)(v5 == this->f0x14_32);

@@ -11,8 +11,8 @@ uint64_t class_14619d8f0::vf9()
 
     v1 = ((struct class_14630f060 *)((struct class_14630f060 *)this))->vf9();
     if (this->f0x25e_8 == 1) {
-        sub_14076c100(this, 1024);
-        return sub_14076c100(this, 512);
+        sub_14076c100(((struct s_14050c330_0 *)(this)), 1024);
+        return sub_14076c100(((struct s_14050c330_0 *)(this)), 512);
     }
     return v1;
 }

@@ -19,7 +19,7 @@ struct class_1464843c0 *class_1464843c0::vf3(uint32_t a2)
     uint64_t v6, v8, v10;
     bool v11;
 
-    this->vt = (void *)&g_1464843c0;
+    this->vt = ((struct class_1464843c0_vtbl *)((void *)&g_1464843c0));
     v1 = (struct s_1452e2b10_0 *)this->f0x20_64;
     if (v1 != NULL) {
         sub_1452e2b10(v1, this->f0x18_16);
@@ -29,7 +29,7 @@ struct class_1464843c0 *class_1464843c0::vf3(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_14a945390;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a945390));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3;
     v5 = v4 < 0xfffe0000 ? v4 + 0x20000 : (v3 & 0x1ffff) | 0x20000;

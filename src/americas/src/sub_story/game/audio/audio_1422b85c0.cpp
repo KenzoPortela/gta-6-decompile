@@ -20,7 +20,7 @@ uint64_t class_1461a2c90::vf1(void *a2)
             local_20 = v1;
             self = (struct class_1461a2c90 *)((struct class_14630f060 *)((struct class_14630f060 *)self))->vf1(&local_20);
         } else {
-            self = (void *)self + 344;
+            self = ((struct class_1461a2c90 *)(((char *)((void *)self)) + 344));
         }
     }
     return (uint64_t)self;

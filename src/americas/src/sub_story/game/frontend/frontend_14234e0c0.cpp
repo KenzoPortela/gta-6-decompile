@@ -12,13 +12,13 @@ struct class_1461b6a70 *sub_14234e0c0(struct s_14234e0c0_0 *a1, uint32_t a2)
 {
     struct class_1461b6a70 *v1;
 
-    v1 = (void *)a1 - 16;
+    v1 = ((struct class_1461b6a70 *)(((char *)((void *)a1)) - 16));
     a1->f0x48_64 = (uint64_t)&g_146316cb0;
     a1->f0x138_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(a1->f0x148_64);
+    sub_144fb0750(((void *)(a1->f0x148_64)));
     ((struct class_1461b6a70 *)(v1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(v1, 128);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 128);
     }
     return v1;
 }

@@ -8,6 +8,6 @@ int8_t class_14662c810::vf24()
 {
     uint64_t v1;
 
-    v1 = sub_144da31b0((void *)this + 108);
+    v1 = sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 108)));
     return (this->f0x68_32 == 2) & (v1 == 0);
 }

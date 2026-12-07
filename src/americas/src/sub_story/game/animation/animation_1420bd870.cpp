@@ -18,12 +18,12 @@ struct class_1465cfd10 *class_1465cfd10::vf3(uint32_t a2)
     struct s_1420bd870_33 *v14;
     bool v23;
 
-    this->vt = (void *)&g_1465cfd10;
+    this->vt = ((struct class_1465cfd10_vtbl *)((void *)&g_1465cfd10));
     this->f0xb0_64 = (uint64_t)&g_1465d24b0;
     this->f0xc4_32 = 0;
     v1 = this->f0xc8_64;
     if (v1 != 0) {
-        sub_144d9c130(v1, 176);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 176);
     }
     this->f0xc0_32 = 0;
     this->f0xc8_64 = 0;
@@ -69,17 +69,17 @@ struct class_1465cfd10 *class_1465cfd10::vf3(uint32_t a2)
     }
     this->f0x50_32 = 0;
     this->f0x58_64 = 0;
-    this->vt = (void *)&g_1465d2440;
+    this->vt = ((struct class_1465cfd10_vtbl *)((void *)&g_1465d2440));
     v8 = this->f0x20_32;
     if (v8 != 0) {
         v9 = 0;
         v10 = v8;
         do {
-            v11 = *(ptr_u *)(this->f0x18_64 + (v9 << 3));
+            v11 = ((struct s_1420bd870_32 *)(*(ptr_u *)(this->f0x18_64 + (v9 << 3))));
             if (v11 == NULL) goto continue_b13;
             do {
                 v12 = (struct s_1420bd870_32 *)v11->f0x10_64;
-                sub_144d9c130(v11, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 24);
                 v11 = v12;
             } while (v11 != NULL);
             v10 = this->f0x20_32;
@@ -98,7 +98,7 @@ struct class_1465cfd10 *class_1465cfd10::vf3(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v14 = *(ptr_u *)&g_14a945390;
+    v14 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a945390));
     v15 = ((uint64_t)this - v14->f0x0_64) / v14->f0x8_32;
     v16 = (*(uint32_u *)(v14->f0x28_64 + ((uint64_t)v15 << 2)) & 0xfffe0000) | v15;
     v17 = v16 < 0xfffe0000 ? v16 + 0x20000 : (v15 & 0x1ffff) | 0x20000;

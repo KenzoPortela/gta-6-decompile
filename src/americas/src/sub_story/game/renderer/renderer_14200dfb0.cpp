@@ -6,5 +6,5 @@
 
 uint64_t class_1463ddb40::vf15()
 {
-    return sub_14032b490(this, 83);
+    return ((uint64_t)(sub_14032b490(((struct class_1463dd810 *)(this)), 83)));
 }

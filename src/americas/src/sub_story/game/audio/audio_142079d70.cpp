@@ -17,7 +17,7 @@ int8_t class_14652c220::sub_142079d70()
     if (v1 == 0) {
         v2 = 0;
     } else {
-        v3 = *(ptr_u *)&g_14ab7f648;
+        v3 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14ab7f648));
         v4 = (uint32_t)((v1 - v3->f0x0_64) / v3->f0x8_32) & 0x1ffff;
         v2 = *(uint32_u *)&g_146c133e8 == ((*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000) | v4);
     }

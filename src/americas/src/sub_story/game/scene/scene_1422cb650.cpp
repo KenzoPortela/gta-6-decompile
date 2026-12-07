@@ -15,18 +15,18 @@ uint64_t class_14619d8f0::vf44(void *a2)
     if (v1 > 1631720027) {
         if (v1 == 1631720028 || v1 == 1764618177) {
             v2 = 1024;
-            return sub_14076c100(this, v2);
+            return sub_14076c100(((struct s_14050c330_0 *)(this)), v2);
         }
     } else {
         if (v1 == -393196819) {
             v2 = 1024;
-            return sub_14076c100(this, v2);
+            return sub_14076c100(((struct s_14050c330_0 *)(this)), v2);
         }
         if (v1 == -45042681) {
             v2 = 512;
-            return sub_14076c100(this, v2);
+            return sub_14076c100(((struct s_14050c330_0 *)(this)), v2);
         }
     }
     local_4 = v1;
-    return sub_142a224f0(this, &local_4);
+    return sub_142a224f0(((struct class_14630f060 *)(this)), &local_4);
 }

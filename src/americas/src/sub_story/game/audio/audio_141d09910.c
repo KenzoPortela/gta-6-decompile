@@ -30,7 +30,7 @@ void sub_141d09910(struct s_141d09910_0 *a1, struct s_141d09910_1 *a2, uint64_t 
     v3 = a1->f0x112_8;
     if ((v2 | (uint8_t)a3 | ((v1 & v3) ^ 1)) == 0) {
         v4 = a1->f0xe8_f32;
-        sub_144de4b40(a1->f0xe0_32, a1->f0xe4_32, __noarg, a4,   &v5);
+        ((void (*)(FD_ANYARGS))sub_144de4b40)(a1->f0xe0_32, a1->f0xe4_32, __noarg, a4,   &v5);
         a3 = (uint32_t)a3;
         if (v4 - as_f32((uint32_t)v5) > 2.2f) {
             sub_141d09ac0(a1->f0x128_8);

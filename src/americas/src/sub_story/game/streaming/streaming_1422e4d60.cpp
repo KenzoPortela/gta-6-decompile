@@ -42,7 +42,7 @@ int32_t sub_1422e4d80(void *a1, void *a2)
             *(uint32_u *)local_130 = 0;
             local_154 = v4;
             *(uint16_u *)&local_130[4] = 0xff00;
-            ((struct class_1461ab4b0 *)((struct class_1461ab4b0 *)local_128))->ctor(v3, &local_154, local_130);
+            ((struct class_1461ab4b0 *)((struct class_1461ab4b0 *)local_128))->ctor(v3, ((uint64_t)(&local_154)), ((struct s_140063cc0_0 *)(local_130)));
             VCALL(a2, 14)(a2, &local_148);
             VCALL(local_128, 14)(local_128, &local_150);
             v5 = local_148;
@@ -69,20 +69,20 @@ struct class_1461ab4b0 *class_1461ab4b0::ctor(struct s_1422e4eb0_1 *a2, uint64_t
     int32_t v2;
     void *v3, *v6;
 
-    self->vt = (void *)&g_1461ab020;
+    self->vt = ((struct class_1461ab4b0_vtbl *)((void *)&g_1461ab020));
     self->f0x8_64 = a2->f0x8_64;
-    *(v256_u *)((void *)self + 176) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 176) = v256(0, 0, 0, 0);
     *(v256_u *)&self->f0x10_64 = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)self + 48) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)self + 80) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)self + 112) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)self + 144) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)self + 196) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 48) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 80) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 112) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 144) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 196) = v256(0, 0, 0, 0);
     if ((void *)a2 == self) {
         v1 = (uint64_t)&g_1461ab020;
     } else {
         v2 = a2->f0xe0_32;
-        v3 = (void *)self + 32;
+        v3 = ((char *)((void *)self)) + 32;
         self->f0xe0_32 = v2;
         if (v2 == 0) {
             v4 = 0;
@@ -91,7 +91,7 @@ struct class_1461ab4b0 *class_1461ab4b0::ctor(struct s_1422e4eb0_1 *a2, uint64_t
             v5 = (int64_t)v2 << 2;
             v1 = 0;
             do {
-                *(uint32_u *)(v3 + v1) = *(uint32_u *)((void *)a2 + v1 + 32);
+                *(uint32_u *)(((char *)(v3)) + v1) = *(uint32_u *)(((char *)((void *)a2)) + v1 + 32);
                 v1 = v1 + 4;
             } while (v5 != v1);
             v4 = (int32_t)self->f0xe0_32;
@@ -99,11 +99,11 @@ struct class_1461ab4b0 *class_1461ab4b0::ctor(struct s_1422e4eb0_1 *a2, uint64_t
         self->f0x10_64 = (uint64_t)v3;
         self->f0x18_64 = v4;
     }
-    self->vt = (void *)&g_1461ab4b0;
+    self->vt = ((struct class_1461ab4b0_vtbl *)((void *)&g_1461ab4b0));
     self->f0xe8_64 = a3;
     self->f0xf0_64 = 4;
     v6 = (void *)a2->f0x0_64;
-    VTCALL(v6, 15)(a2, (void *)self + 248, v6, v1);
+    VTCALL(v6, 15)(a2, ((char *)((void *)self)) + 248, v6, v1);
     self->f0xfc_8 = 6;
     self->f0x100_32 = a4->f0x0_32;
     self->f0x104_8 = a4->f0x4_8;

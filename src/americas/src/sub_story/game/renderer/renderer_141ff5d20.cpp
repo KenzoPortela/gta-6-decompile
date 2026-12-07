@@ -12,7 +12,7 @@ int8_t class_1463c6360::vf21()
 
     v1 = ((struct class_1463c2af0 *)((struct class_1463c2af0 *)this))->vf21();
     if (this->f0x85e_8 == 1) {
-        sub_14175f450(this,   &v2);
+        ((void (*)(FD_ANYARGS))sub_14175f450)(this,   &v2);
         v1 = (v2 & 0xffffffffffffff00) | 1;
     }
     return v1;

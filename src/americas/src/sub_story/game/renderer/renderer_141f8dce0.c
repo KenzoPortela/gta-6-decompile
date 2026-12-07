@@ -66,7 +66,7 @@ void sub_141f8dce0(struct s_141f8dce0_0 *a1)
     a1->f0x98c8_8 = (uint8_t)sub_144f28cd0(v6->f0xc80_64, v7, 0xa1533e32);
     a1->f0x98c9_8 = (uint8_t)sub_144f28cd0(v6->f0xc80_64, v7, 0xe47ba4f3);
     a1->f0x98ca_8 = (uint8_t)sub_144f28cd0(v6->f0xc80_64, v7, 0xa6657f3c);
-    a1->f0x98ce_16 = (uint16_t)sub_1408e8930(0x11682b79, 0, 60);
+    a1->f0x98ce_16 = (uint16_t)((int32_t (*)(FD_ANYARGS))sub_1408e8930)(0x11682b79, 0, 60);
     a1->f0x98d0_16 = (uint16_t)sub_1408e8930(0x2391cfcc, 0);
     a1->f0x98d2_16 = (uint16_t)sub_1408e8930(0xb321f09, 0);
     a1->f0x98d4_16 = (uint16_t)sub_1408e8930(0x13f83095, 0);

@@ -11,5 +11,5 @@ void sub_142156530(struct s_142156530_0 *a1, uint64_t a2, uint64_t a3)
     if (a1->f0x50_64 == 0) {
         return;
     }
-    ((fn_t)a3)(a2, (void *)a1 + 80); return;
+    ((fn_t)a3)(a2, ((char *)((void *)a1)) + 80); return;
 }

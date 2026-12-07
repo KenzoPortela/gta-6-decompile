@@ -31,7 +31,7 @@ uint64_t sub_14242ca40(uint32_t a1)
         }
     }
     *(uint32_u *)&g_14aa56d20 = v1 + 1;
-    sub_141d63060((void *)&g_14aa56660 + (uint64_t)v2, a1, 192);
+    ((void (*)(FD_ANYARGS))sub_141d63060)((void *)&g_14aa56660 + (uint64_t)v2, a1, 192);
     v6 = (void *)g_14aa56688 + (uint64_t)v2;
     *(uint32_u *)v6 = *(uint32_u *)v6 + 1;
     v7 = *(ptr_u *)(g_14aa56668 + (uint64_t)v2);

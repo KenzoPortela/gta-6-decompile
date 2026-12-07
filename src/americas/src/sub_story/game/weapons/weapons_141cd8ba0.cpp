@@ -18,20 +18,20 @@ struct class_1465b8340 *class_1465b8340::ctor(struct class_146645ea0 *a2)
     void *v5;
 
     ((struct class_1465bdbe0 *)((struct class_1465bdbe0 *)self))->ctor(a2);
-    self->vt = (void *)&g_1465b8340;
+    self->vt = ((struct class_1465b8340_vtbl *)((void *)&g_1465b8340));
     *(v256_u *)&self->f0x40_32 = v256(0, 0, 0, 0);
-    *(uint64_u *)((void *)self + 96) = 0x1ffff;
-    *(uint64_u *)((void *)self + 104) = 0x1ffff;
+    *(uint64_u *)(((char *)((void *)self)) + 96) = 0x1ffff;
+    *(uint64_u *)(((char *)((void *)self)) + 104) = 0x1ffff;
     if (a2->f0x20_16 != 0) {
         v1 = 0;
         do {
             v2 = (struct s_141cd8ba0_32 *)sub_144f97130(80);
             if (v2 != NULL) {
                 *(uint64_u *)v2 = 0x4880000048800000;
-                *(uint64_u *)((void *)v2 + 8) = 0x4880000046a8c000;
-                *(uint64_u *)((void *)v2 + 16) = 0x4880000048800000;
-                *(uint64_u *)((void *)v2 + 24) = 0x4880000046a8c000;
-                *(uint128_t *)((void *)v2 + 32) = 0;
+                *(uint64_u *)(((char *)((void *)v2)) + 8) = 0x4880000046a8c000;
+                *(uint64_u *)(((char *)((void *)v2)) + 16) = 0x4880000048800000;
+                *(uint64_u *)(((char *)((void *)v2)) + 24) = 0x4880000046a8c000;
+                *(uint128_t *)(((char *)((void *)v2)) + 32) = 0;
                 v2->f0x30_64 = 0;
                 v2->f0x38_64 = 0x20ffffffff;
                 v2->f0x40_32 = 0;
@@ -46,7 +46,7 @@ struct class_1465b8340 *class_1465b8340::ctor(struct class_146645ea0 *a2)
                 v5 = (void *)sub_144d9c140(8, (uint64_t)v6 << 3);
                 v7 = self->f0x44_32;
                 if (v7 != 0) {
-                    memcpy(v5, self->f0x48_64, (uint64_t)v7 << 3);
+                    memcpy(v5, ((void *)(self->f0x48_64)), (uint64_t)v7 << 3);
                 }
                 v8 = self->f0x48_64;
                 if (v8 != 0) {
@@ -58,7 +58,7 @@ struct class_1465b8340 *class_1465b8340::ctor(struct class_146645ea0 *a2)
             }
             v9 = v1 + 1;
             self->f0x44_32 = v4 + 1;
-            *(ptr_u *)(v5 + ((uint64_t)(uint32_t)v4 << 3)) = v2;
+            *(ptr_u *)(((char *)(v5)) + ((uint64_t)(uint32_t)v4 << 3)) = v2;
             v1 = v9;
         } while (v1 < a2->f0x20_16);
     }

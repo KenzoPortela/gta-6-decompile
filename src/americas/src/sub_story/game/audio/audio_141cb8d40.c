@@ -14,7 +14,7 @@ void sub_141cb8d40(void *a1, struct s_141cb8d40_1 *a2, uint128_t a3)
     uint128_t local_38;
 
     local_38 = *(uint128_t *)a1;
-    sub_144e75ec0(&local_38, 0,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_38, 0,   &v1);
     v2 = *(float_u *)&g_1499a46ec;
     if (as_f32((uint32_t)v1) > v2 * v2) {
         return;

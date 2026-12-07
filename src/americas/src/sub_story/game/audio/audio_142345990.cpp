@@ -12,7 +12,7 @@ struct class_1461b4b90 *sub_142345990(void)
 {
     struct class_1461b4b90 *v1;
 
-    v1 = (struct class_1461b4b90 *)sub_144d9c160(224, 8);
+    v1 = (struct class_1461b4b90 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(224, 8);
     if (v1 != NULL) {
         ((struct class_1461b4b90 *)(v1))->ctor();
     }
@@ -29,28 +29,28 @@ void sub_1423459c0(uint64_t a1, struct class_1461b4b90 *a2)
 
 uint64_t sub_1423459d0(uint64_t a1, struct class_1461b4740 *a2)
 {
-    sub_1419e9a40((void *)a2 + 168);
-    sub_1419e9a40((void *)a2 + 144);
-    sub_1419e9a40((void *)a2 + 120);
-    sub_1419e9a40((void *)a2 + 96);
+    sub_1419e9a40(((struct s_1404f4210_37 *)(((char *)((void *)a2)) + 168)));
+    sub_1419e9a40(((struct s_1404f4210_37 *)(((char *)((void *)a2)) + 144)));
+    sub_1419e9a40(((struct s_1404f4210_37 *)(((char *)((void *)a2)) + 120)));
+    sub_1419e9a40(((struct s_1404f4210_37 *)(((char *)((void *)a2)) + 96)));
     return ((struct class_1461b4740 *)(a2))->dtor();
 }
 
 struct class_1461b4b90 *class_1461b4b90::ctor()
 {
     ((struct class_1461b4740 *)((struct class_1461b4740 *)this))->ctor();
-    this->vt = (void *)&g_1461b4b90;
+    this->vt = ((struct class_1461b4b90_vtbl *)((void *)&g_1461b4b90));
     this->f0x8_64 = (uint64_t)&g_1461b4c38;
     this->f0x10_64 = (uint64_t)&g_1461b4c48;
     this->f0x18_64 = (uint64_t)&g_1461b4c58;
     this->f0x20_64 = (uint64_t)&g_1461b4c68;
     this->f0x28_64 = (uint64_t)&g_1461b4c78;
-    sub_14132b730((void *)this + 96);
-    sub_14132b730((void *)this + 120);
-    sub_14132b730((void *)this + 144);
-    sub_14132b730((void *)this + 168);
-    *(uint128_u *)((void *)this + 192) = 0;
-    *(uint128_u *)((void *)this + 201) = 0;
+    sub_14132b730(((struct s_14132b730_0 *)(((char *)((void *)this)) + 96)));
+    sub_14132b730(((struct s_14132b730_0 *)(((char *)((void *)this)) + 120)));
+    sub_14132b730(((struct s_14132b730_0 *)(((char *)((void *)this)) + 144)));
+    sub_14132b730(((struct s_14132b730_0 *)(((char *)((void *)this)) + 168)));
+    *(uint128_u *)(((char *)((void *)this)) + 192) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 201) = 0;
     this->f0xd9_32 = 513;
     return this;
 }

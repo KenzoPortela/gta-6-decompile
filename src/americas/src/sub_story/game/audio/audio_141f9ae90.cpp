@@ -33,7 +33,7 @@ int32_t class_146288970::vf86(struct s_1400016d0_33 *a2)
     struct s_141f9ae90_34 *v11;
     uint8_t local_39;
 
-    v1 = (struct s_141f9ae90_32 *)sub_145245780(this);
+    v1 = (struct s_141f9ae90_32 *)sub_145245780(((struct class_14626b050 *)(this)));
     if (v1 == NULL) {
         v2 = 333;
     } else {
@@ -45,7 +45,7 @@ int32_t class_146288970::vf86(struct s_1400016d0_33 *a2)
             v6 = (struct s_141f9ae90_35 *)sub_144dd7540(a2->f0x9c_32);
             v7 = (struct s_141f9ae90_36 *)v4->f0x898_64;
             if (v6 != NULL && (v6->f0x10_8 & 0x20) != 0) {
-                if (sub_1453fb7b0(v6) == (uint64_t)v7) {
+                if (((uint64_t)(sub_1453fb7b0(v6))) == (uint64_t)v7) {
                     v5 = v3;
                     goto L_b3;
                 }
@@ -73,13 +73,13 @@ int32_t class_146288970::vf86(struct s_1400016d0_33 *a2)
         }
     L_b3:
         v9 = a2->f0x9c_32;
-        v10 = sub_144efb210(v9);
-        if (v10 == sub_144efb210(v5)) {
+        v10 = ((uint64_t)(sub_144efb210(v9)));
+        if (v10 == ((uint64_t)(sub_144efb210(v5)))) {
             if ((uint8_t)sub_144e238f0(v5) != 0) {
                 v11 = (struct s_141f9ae90_34 *)sub_144f3aef0(v9);
                 if (v11 != NULL) {
                     sub_1453aaed0(&local_39, v5);
-                    v12 = sub_1453aaea0(v11->f0x4a8_64, v11->f0x4b0_16, 96, local_39);
+                    v12 = sub_1453aaea0(((void *)(v11->f0x4a8_64)), v11->f0x4b0_16, 96, local_39);
                     if ((uint32_t)sub_144dc06c0((uint32_t)v12) < 3000) {
                         return 490;
                     }

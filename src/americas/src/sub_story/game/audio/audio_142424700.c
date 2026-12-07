@@ -692,8 +692,8 @@ void sub_142425490(struct s_142425490_0 *a1, void *a2)
     }
     v26 = *(uint32_u *)&g_14aa31a7c;
     if (!((float)(int64_t)(uint64_t)(v26 - v2->f0x8_32) > *(float_u *)(g_1475916f0 + ((uint64_t)*(uint8_t *)&g_1475916fc << 2)))) {
-        if (sub_142425c60((void *)v25 + 16, v25->f0xc_16, 176)   != 0) {
-            v27 = (struct s_142424cb0_0 *)sub_144e7de50(a1, 0xffffffff, 176);
+        if (((uint64_t (*)(FD_ANYARGS))sub_142425c60)((void *)v25 + 16, v25->f0xc_16, 176)   != 0) {
+            v27 = (struct s_142424cb0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144e7de50)(a1, 0xffffffff, 176);
             if (v27 != NULL) {
                 local_68 = *(uint128_t *)((void *)a1 + 112);
                 sub_144dc3790(&local_68, local_58);

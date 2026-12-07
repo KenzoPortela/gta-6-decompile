@@ -128,7 +128,7 @@ break_b10:
     *(uint32_u *)(v35 + 36) = a3->f0x4_32;
     *(uint32_u *)(v35 + 40) = a3->f0x8_32;
     *(uint32_u *)(v35 + 44) = a3->f0xc_32;
-    sub_14546b690(v35 + 48, a4, (uint8_t)v34);
+    ((void (*)(FD_ANYARGS))sub_14546b690)(v35 + 48, a4, (uint8_t)v34);
     local_c8 = *(uint128_t *)((void *)a4 + 112);
     sub_144dc3790(&local_c8, &local_b8);
     *(uint128_t *)(v35 + 64) = local_b8;

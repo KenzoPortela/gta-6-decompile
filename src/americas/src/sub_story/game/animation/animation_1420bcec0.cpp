@@ -26,17 +26,17 @@ int8_t class_1465d0960::vf5()
     v1 = (struct s_1420bcec0_33 *)this->f0x8_64;
     v2 = (void *)(this->f0x10_64 + 32);
     for (;;) {
-        v3 = *(ptr_u *)v2;
+        v3 = ((struct s_14004cb50_0 *)(*(ptr_u *)v2));
         v4 = v3->f0xc_32;
         if (v4 == 0) goto continue_b6;
         v5 = (void *)v3->f0x10_64;
         v6 = (uint64_t)v4 << 3;
         v7 = 0;
         do {
-            v8 = *(ptr_u *)(v5 + v7);
+            v8 = ((struct s_14020e2e0_33 *)(*(ptr_u *)(((char *)(v5)) + v7)));
             if (v8 == NULL) goto continue_b5;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0xc9b753b4)   == 0) goto continue_b5;
-            v9 = (struct s_1420bcec0_36 *)sub_144e6ea00(v8->f0x20_64, v1->f0x10_32);
+            v9 = (struct s_1420bcec0_36 *)sub_144e6ea00(((struct s_14004dc20_0 *)(v8->f0x20_64)), v1->f0x10_32);
             if (v9 == NULL) {
                 return 1;
             }
@@ -48,20 +48,20 @@ int8_t class_1465d0960::vf5()
             if (v11->f0x1c_8 == 1) {
                 v12 = (struct s_1420bcec0_32 *)this->f0x10_64;
                 if (v12 != NULL) {
-                    v13 = (struct s_1420bcec0_37 *)sub_1442b0430(v12->f0x20_64);
+                    v13 = (struct s_1420bcec0_37 *)sub_1442b0430(((struct s_1442b0430_0 *)(v12->f0x20_64)));
                     if (v13 != NULL) {
-                        v13->f0x38_32 = *(uint32_u *)((void *)v10 + ((int64_t)(int32_t)v11->f0x18_32 << 2) + 0x10ca0);
+                        v13->f0x38_32 = *(uint32_u *)(((char *)((void *)v10)) + ((int64_t)(int32_t)v11->f0x18_32 << 2) + 0x10ca0);
                     }
                 }
             }
             if (v11->f0x1d_8 == 1) {
-                sub_141884260(v10, v11->f0x14_32, v11->f0x18_32);
+                sub_141884260(((struct class_14653d730 *)(v10)), v11->f0x14_32, v11->f0x18_32);
             }
             return 1;
         continue_b5:
             v7 = v7 + 8;
         } while (v6 != v7);
     continue_b6:
-        v2 = (void *)v3 + 40;
+        v2 = ((char *)((void *)v3)) + 40;
     }
 }

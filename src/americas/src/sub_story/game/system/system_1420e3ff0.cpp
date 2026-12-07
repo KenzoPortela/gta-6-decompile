@@ -27,7 +27,7 @@ int8_t class_146612c50::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = (struct s_1420e3ff0_34 *)sub_1452e3580(v2->f0x650_64);
+    v3 = (struct s_1420e3ff0_34 *)sub_1452e3580(((struct class_146628a10 *)(v2->f0x650_64)));
     if (v3 == NULL) {
         return 0;
     }
@@ -37,7 +37,7 @@ int8_t class_146612c50::vf4(struct s_14004dc20_0 *a2)
         v6 = (void *)this->f0x18_64;
         v7 = 0;
         for (;;) {
-            if (v4 == *(uint32_u *)(v6 + (v7 << 2))) {
+            if (v4 == *(uint32_u *)(((char *)(v6)) + (v7 << 2))) {
                 return 1;
             }
             v7 = v7 + 1;

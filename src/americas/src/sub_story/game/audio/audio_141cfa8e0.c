@@ -19,7 +19,7 @@ void sub_141cfa8e0(struct s_141cfa8e0_0 *a1)
         v2 = v1;
     }
     a1->f0x8_16 = v2 + 1;
-    sub_144ddb0d0(((uint32_t)(uint16_t)v2 << 1) + a1->f0x0_64, __noarg); return;
+    ((void * (*)(FD_ANYARGS))sub_144ddb0d0)(((uint32_t)(uint16_t)v2 << 1) + a1->f0x0_64, __noarg); return;
 }
 
 void sub_141cfa930(struct s_141cfa930_0 *a1, uint32_t a2, uint32_t a3)

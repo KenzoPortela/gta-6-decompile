@@ -27,8 +27,8 @@ float sub_142074140(struct s_142074140_0 *a1, struct s_142074140_1 *a2, void *a3
         if (a2->f0x1c_f32 > a2->f0x18_f32) {
             v3 = (uint32_t)sub_143626050(a2->f0x0_32);
             v4 = sub_143626050(a2->f0x4_32);
-            sub_141c21250(a1->f0x9c_32, v3,   &v5);
-            sub_144edcf90(a1->f0x9c_32, (uint32_t)v4,   &v6);
+            ((void (*)(FD_ANYARGS))sub_141c21250)(a1->f0x9c_32, v3,   &v5);
+            ((void (*)(FD_ANYARGS))sub_144edcf90)(a1->f0x9c_32, (uint32_t)v4,   &v6);
             v7 = *(uint128_t *)a4;
             v8 = *(uint128_t *)a3;
             v9 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);

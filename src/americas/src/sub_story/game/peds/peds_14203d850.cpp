@@ -25,7 +25,7 @@ uint64_t class_14647c150::vf1(struct s_14004dc20_0 *a2)
     v2 = -(uint64_t)this->f0x24_8;
     v3 = 0;
     for (;;) {
-        if ((*(uint32_u *)((void *)this + ((uint64_t)((uint32_t)v3 >> 5) << 2) + 16) >> ((uint32_t)v3 & 0x1f)) & 1) {
+        if ((*(uint32_u *)(((char *)((void *)this)) + ((uint64_t)((uint32_t)v3 >> 5) << 2) + 16) >> ((uint32_t)v3 & 0x1f)) & 1) {
             v4 = (uint64_t)v1 + ((uint64_t)((uint32_t)v3 >> 6) << 3) + 3648;
             *(uint64_u *)v4 = (*(uint64_u *)v4 & ~((uint64_t)1 << (v3 & 0x3f))) | (((uint64_t)1 << ((uint8_t)v3 & 0x3f)) & v2);
         }

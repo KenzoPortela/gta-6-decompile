@@ -76,7 +76,7 @@ uint64_t sub_141cbe3f0(void)
         *(uint128_t *)((void *)v1 + 1248) = 0;
         v1->f0x4f8_64 = 0x3e2c226800000000;
         v1->f0x500_16 = 0;
-        sub_141cbe8e0((void *)v1 + 1296, 1);
+        ((struct s_141cbe8e0_0 * (*)(FD_ANYARGS))sub_141cbe8e0)((void *)v1 + 1296, 1);
         sub_14536c310((void *)v1 + 2128);
         sub_14536c310((void *)v1 + 2256);
         sub_14536c310((void *)v1 + 2384);

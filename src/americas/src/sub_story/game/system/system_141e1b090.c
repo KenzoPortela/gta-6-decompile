@@ -59,7 +59,7 @@ void sub_141e1b090(struct s_141e1b090_0 *a1, struct s_141e1b090_1 *a2)
             }
             if ((uint32_t)v11 != -1) {
                 v17 = v6 + ((uint64_t)(uint32_t)v11 << 4) + 8;
-                sub_145d27e30(v17, 255);
+                ((void (*)(FD_ANYARGS))sub_145d27e30)(v17, 255);
                 goto continue_b52;
             }
         L_b15:

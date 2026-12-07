@@ -59,7 +59,7 @@ int8_t sub_141fddc00(struct s_141fddc00_0 *a1, void *a2, void *a3)
                         if (v13 != NULL) {
                             if (a1->f0x184_32 == v13->f0x13c_32) {
                                 local_41 = 0;
-                                sub_142dd7320(a1, v10, &local_41, 0,   &v14);
+                                ((int32_t (*)(FD_ANYARGS))sub_142dd7320)(a1, v10, &local_41, 0,   &v14);
                                 if ((local_41 & 1) != 0) break;
                             } else if ((uint8_t)sub_1406e5e60(a1->f0xf0_64, a1->f0xf8_16, v10, 0, 0) != 0) {
                                 local_41 = 0;

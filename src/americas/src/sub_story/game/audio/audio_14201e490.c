@@ -55,7 +55,7 @@ uint64_t sub_14201e490(struct s_14201e490_0 *a1, uint8_t a2, uint32_t a3)
             if (a2 == 0) {
                 v4 = (struct s_14201e490_32 *)sub_14300de70(v8, v13);
             } else {
-                v4 = (struct s_14201e490_32 *)sub_14300dae0(v8, v13);
+                v4 = (struct s_14201e490_32 *)((uint64_t (*)(FD_ANYARGS))sub_14300dae0)(v8, v13);
             }
         continue_b26:
             v12 = v12 + 4;
@@ -82,7 +82,7 @@ uint64_t sub_14201e490(struct s_14201e490_0 *a1, uint8_t a2, uint32_t a3)
             v20 = *(uint32_u *)(v15 + v18);
             if (v20 != 0) {
                 if (a2 == 0) {
-                    v19 = sub_1416703d0(v4, v20, a3);
+                    v19 = ((uint64_t (*)(FD_ANYARGS))sub_1416703d0)(v4, v20, a3);
                 } else {
                     v19 = sub_141670590(v4, v20, 1, v17);
                 }

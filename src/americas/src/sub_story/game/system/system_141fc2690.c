@@ -17,7 +17,7 @@ __regs_t sub_141fc2690(struct s_141fc2690_0 *a1)
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, 0)) & 7) != 0) {
         v2 = a1->f0x8_64;
         local_28 = v1;
-        v3 = sub_1455293a0(v2, &local_28,   &v4);
+        v3 = ((void * (*)(FD_ANYARGS))sub_1455293a0)(v2, &local_28,   &v4);
         if (v3 != 0) {
             sub_145051b80(&local_2c, v3, 0);
             v5 = local_2c;

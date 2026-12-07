@@ -31,20 +31,20 @@ uint64_t class_1466309d0::vf14(struct s_14011bbf0_32 *a2, void *a3)
     if (v2 == 0) {
         return 0;
     }
-    v3 = (void *)this + 208;
+    v3 = ((struct s_140837590_37 *)(((char *)((void *)this)) + 208));
     v4 = ((uint64_t)v2 << 4) + ((uint64_t)v2 << 7);
     for (;;) {
-        v5 = (void *)v3 - 16;
+        v5 = ((char *)((void *)v3)) - 16;
         v6 = *(uint64_u *)v5;
         if (v6 == 0) goto continue_b8;
         v7 = sub_144da31b0(v3);
-        if (v7 != sub_144da31b0(a2)) goto continue_b8;
-        v8 = *(ptr_u *)((void *)v3 - 24);
+        if (v7 != sub_144da31b0(((struct s_140837590_37 *)(a2)))) goto continue_b8;
+        v8 = ((struct s_14018d860_45 *)(*(ptr_u *)(((char *)((void *)v3)) - 24)));
         if (v8 != NULL) {
-            if ((uint8_t)sub_1452b2e40(v8->f0x10_64, v8->f0x1c_32) == 0) goto continue_b8;
+            if ((uint8_t)sub_1452b2e40(((struct class_1465f4550 *)(v8->f0x10_64)), v8->f0x1c_32) == 0) goto continue_b8;
             v6 = *(uint64_u *)v5;
         }
-        return sub_1424110f0(v6, v1, a3);
+        return sub_1424110f0(((void *)(v6)), v1, a3);
     continue_b8:
         if (v4 == 144) {
             if (this->f0x74_32 == 0) {
@@ -56,14 +56,14 @@ uint64_t class_1466309d0::vf14(struct s_14011bbf0_32 *a2, void *a3)
             }
             v9 = (struct s_142423e30_33 *)this->f0xb8_64;
             if (v9 == NULL) break;
-            if ((uint8_t)sub_1452b2e40(v9->f0x10_64, v9->f0x1c_32) == 0) {
+            if ((uint8_t)sub_1452b2e40(((struct class_1465f4550 *)(v9->f0x10_64)), v9->f0x1c_32) == 0) {
                 return 0;
             }
             v6 = this->f0xc0_64;
             break;
         }
-        v3 = (void *)v3 + 144;
+        v3 = ((struct s_140837590_37 *)(((char *)((void *)v3)) + 144));
         v4 = v4 - 144;
     }
-    return sub_1424110f0(v6, v1, a3);
+    return sub_1424110f0(((void *)(v6)), v1, a3);
 }

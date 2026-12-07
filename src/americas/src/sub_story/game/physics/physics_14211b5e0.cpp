@@ -15,17 +15,17 @@ float class_14667f3f0::vf6(struct s_140001140_32 *a2, struct s_140001140_32 *a3)
     v1 = this->f0x18_16;
     v2 = (void *)a2->f0x8_64;
     v3 = (void *)this->f0x10_64;
-    sub_14512ae40(v3, v1, v2, 0,   &v4);
-    sub_14512ae40(v3, v1, v2, 1,   &v5);
-    sub_14512ae40(v3, v1, v2, 2,   &v6);
-    v7 = *(uint128_u *)((void *)this + 148);
-    v8 = *(uint128_u *)((void *)this + 152);
+    ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v2, 0,   &v4);
+    ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v2, 1,   &v5);
+    ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v2, 2,   &v6);
+    v7 = *(uint128_u *)(((char *)((void *)this)) + 148);
+    v8 = *(uint128_u *)(((char *)((void *)this)) + 152);
     v9 = this->f0xa8_32;
     if (a3 != NULL) {
         v10 = (void *)a3->f0x8_64;
-        sub_14512ae40(v3, v1, v10, 0,   &v11);
-        sub_14512ae40(v3, v1, v10, 1,   &v12);
-        sub_14512ae40(v3, v1, v10, 2,   &v13);
+        ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v10, 0,   &v11);
+        ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v10, 1,   &v12);
+        ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v10, 2,   &v13);
         v14 = v_shuffle32x4(v11, v13, 0, 4, 2, 3);
         v15 = as_f32((uint32_t)v12);
     } else {

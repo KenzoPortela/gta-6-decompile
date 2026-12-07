@@ -30,7 +30,7 @@ int32_t class_146672cc0::vf55(struct s_1400016d0_33 *a2)
             if (v3 == 0x1ffff) {
                 return 4;
             }
-            v4 = *(ptr_u *)&g_14abb6918;
+            v4 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
             v5 = v3 & 0x1ffff;
             v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
             if ((~v6 & v4->f0x30_32) != 0) {
@@ -43,8 +43,8 @@ int32_t class_146672cc0::vf55(struct s_1400016d0_33 *a2)
             if (v7 == NULL) {
                 return 4;
             }
-            v8 = v7 + v5 * v4->f0x8_32;
-            v9 = (struct s_141fa0580_33 *)sub_144f68b80(*(uint32_u *)(v8 + 156));
+            v8 = ((char *)(v7)) + v5 * v4->f0x8_32;
+            v9 = (struct s_141fa0580_33 *)sub_144f68b80(*(uint32_u *)(((char *)(v8)) + 156));
             if (v9 == NULL) {
                 v1 = 8;
             } else {

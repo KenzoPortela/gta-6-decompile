@@ -27,7 +27,7 @@ int32_t sub_141ca3c30(struct class_14654d6e0 *a1)
         v5 = v4 ? 1 : (uint64_t)v3;
         v2 = (uint32_t)v2;
         if (!v4) {
-            sub_1402675a0(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, v5);
+            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, v5);
         }
     }
     return v2;

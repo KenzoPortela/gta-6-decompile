@@ -15,7 +15,7 @@ uint64_t class_1464ba8b0::vf162()
     uint32_t v5;
 
     this->f0xb30_8 = 0;
-    v1 = (struct s_142040ec0_32 *)sub_140040480(*(uint64_u *)&g_14a9b3e18, 0xd1c15681);
+    v1 = (struct s_142040ec0_32 *)sub_140040480(((struct s_140040480_0 *)(*(uint64_u *)&g_14a9b3e18)), 0xd1c15681);
     if (v1 == NULL) {
         return (uint64_t)v1;
     }

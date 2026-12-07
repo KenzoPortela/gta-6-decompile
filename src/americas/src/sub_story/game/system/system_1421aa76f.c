@@ -73,7 +73,7 @@ int32_t sub_1421aa774(struct s_1421aa774_0 *a1, void *a2, uint32_t a3, void *a4,
         if ((uint32_t)sub_142158e45(a1) == 0) {
             v12 = a3 - v9;
             v13 = a2 + v9;
-            sub_14215dece(a1, v13, v12,   &v14);
+            ((__regs_t (*)(FD_ANYARGS))sub_14215dece)(a1, v13, v12,   &v14);
             v15 = (uint32_t)v14 == 0;
             v6 = v15 ? (uint32_t)v14 : 0xffffff62;
             v7 = v15 ? a1 : NULL;
@@ -101,7 +101,7 @@ int32_t sub_1421aa774(struct s_1421aa774_0 *a1, void *a2, uint32_t a3, void *a4,
     } else {
         v18 = (void *)a1 + 1040;
         if ((uint32_t)sub_142158e45(v18) == 0) {
-            sub_14215dece(v18, a4, v8,   &v19);
+            ((__regs_t (*)(FD_ANYARGS))sub_14215dece)(v18, a4, v8,   &v19);
             v20 = (uint32_t)v19 == 0;
             v21 = v3 != NULL;
             if ((v21 & v20) != 1) {
@@ -111,7 +111,7 @@ int32_t sub_1421aa774(struct s_1421aa774_0 *a1, void *a2, uint32_t a3, void *a4,
                 v17 = v22 == 0 ? v22 : 0xffffff92;
             }
             if (((v17 == 0) & v21) == 1) {
-                sub_14215dece((void *)a1 + 2080, v3, local_48,   &v23);
+                ((__regs_t (*)(FD_ANYARGS))sub_14215dece)((void *)a1 + 2080, v3, local_48,   &v23);
                 if ((uint32_t)v23 == 0) {
                     a1->f0xc38_32 = v1;
                     return 0;

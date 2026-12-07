@@ -11,5 +11,5 @@ int32_t class_146211490::vf86(struct s_140001440_32 *a2)
     if ((uint8_t)sub_144db7b20(a2->f0x9c_32) != 0) {
         return 9;
     }
-    return sub_145245880(this);
+    return sub_145245880(((struct class_14620b310 *)(this)));
 }

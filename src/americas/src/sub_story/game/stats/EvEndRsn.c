@@ -187,14 +187,14 @@ void sub_141d774e0(struct s_143dd8e50_0 *a1)
     uint64_t local_48;
 
     if (a1 == NULL) {
-        sub_1402675a0(&g_146c31f30, 4, __noarg, 1056, 0x71478a18, 3, 0x87b92255);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31f30, 4, __noarg, 1056, 0x71478a18, 3, 0x87b92255);
         sub_1457d1ec0(&g_146c31f30, 1, 1056, 0x1f11073a); return;
     }
     sub_140004b40(&g_1498c0e70);
     v1 = (struct s_141d774e0_32 *)sub_141d774b0(0x87b92255);
     if (v1 != NULL) {
         if (v1->f0x2c_32 != 14) {
-            sub_1402675a0(&g_146c31f30, 4, __noarg, 1065, 0x86684398, 3, 0x87b92255);
+            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31f30, 4, __noarg, 1065, 0x86684398, 3, 0x87b92255);
             v2 = (struct s_1457d1ec0_0 *)&g_146c31f30;
             v3 = 1;
             v4 = 1065;
@@ -233,7 +233,7 @@ void sub_141d774e0(struct s_143dd8e50_0 *a1)
             if ((uint8_t)sub_143dd8e50((void *)a1 + 1040, (void *)v6 + 1040) != 0) goto L_b17;
             v7 = 13;
         }
-        sub_1402675a0(&g_146c31f30, 4, __noarg, 1069, 0xab7f642a, 51, 0x87b92255, v7);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31f30, 4, __noarg, 1069, 0xab7f642a, 51, 0x87b92255, v7);
         v2 = (struct s_1457d1ec0_0 *)&g_146c31f30;
         v3 = 1;
         v4 = 1069;
@@ -244,7 +244,7 @@ void sub_141d774e0(struct s_143dd8e50_0 *a1)
 L_b17:
     v8 = *(uint32_u *)&g_1498c0e60;
     if (v8 > 7) {
-        sub_1402675a0(&g_146c31f30, 4, __noarg, 1073, 0xe732c39b, 3, 0x87b92255);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31f30, 4, __noarg, 1073, 0xe732c39b, 3, 0x87b92255);
         v2 = (struct s_1457d1ec0_0 *)&g_146c31f30;
         v3 = 1;
         v4 = 1073;
@@ -254,7 +254,7 @@ L_b17:
     }
     v9 = *(uint32_u *)&g_1498c0e64;
     if (v9 + 14 > 256) {
-        sub_1402675a0(&g_146c31f30, 4, __noarg, 1074, 0x33e85e82, 3, 0x87b92255);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31f30, 4, __noarg, 1074, 0x33e85e82, 3, 0x87b92255);
         v2 = (struct s_1457d1ec0_0 *)&g_146c31f30;
         v3 = 1;
         v4 = 1074;
@@ -296,7 +296,7 @@ L_b17:
                 v25 = (struct s_141d774e0_34 *)sub_141d774b0(v24);
                 *(ptr_u *)v23 = v25;
                 if (v25 == NULL) {
-                    sub_1402675a0(&g_146c31f30, 1, __noarg, 1100, 0x29410f13, 51, 0x87b92255, v24);
+                    ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31f30, 1, __noarg, 1100, 0x29410f13, 51, 0x87b92255, v24);
                     v14 = __clobbered_rcx;
                     v15 = 0;
                     goto continue_b25;

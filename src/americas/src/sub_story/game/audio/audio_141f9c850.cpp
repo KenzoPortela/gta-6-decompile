@@ -25,5 +25,5 @@ struct s_1400c02e0_32 *class_14626fc80::vf122()
             }
         }
     }
-    return sub_14060d540(this);
+    return ((struct s_1400c02e0_32 *)(((struct s_1400c02e0_32 * (*)(FD_ANYARGS))sub_14060d540)(((struct class_1467149b0 *)(this)))));
 }

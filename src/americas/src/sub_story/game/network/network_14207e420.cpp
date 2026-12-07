@@ -34,9 +34,9 @@ int8_t class_1465345d0::vf4()
             v2 = 1;
             v3 = 0;
         } else {
-            v7 = sub_1450e52e0(v6 + 16, 63);
+            v7 = sub_1450e52e0(((void *)(v6 + 16)), 63);
             if ((uint32_t)v7 != 0) {
-                v8 = sub_144dc06c0((uint32_t)v7, 63);
+                v8 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v7, 63);
                 v2 = 1;
                 v3 = 1;
                 if ((uint32_t)v8 <= this->f0x10_32) {

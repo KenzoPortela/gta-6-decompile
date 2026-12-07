@@ -13,5 +13,5 @@ uint64_t class_146704d40::vf44()
     if (*(uint32_u *)(this->f0x8_64 + 76) <= 1) {
         this->f0x80_32 = v1 | 0x28;
     }
-    return sub_140a21bd0((void *)this + 152);
+    return sub_140a21bd0(((char *)((void *)this)) + 152);
 }

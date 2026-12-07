@@ -58,7 +58,7 @@ int8_t class_146675520::vf3(struct class_146696f80 *a2, struct s_14070ba40_32 *a
         }
         this->f0x15c_f32 = v24;
     }
-    v25 = (uint8_t)sub_144e0b820(a2, (void *)this + 32) ^ 1;
+    v25 = (uint8_t)sub_144e0b820(a2, ((struct s_14478e820_2 *)(((char *)((void *)this)) + 32))) ^ 1;
     this->f0x8_16 = v25;
     return v25;
 }

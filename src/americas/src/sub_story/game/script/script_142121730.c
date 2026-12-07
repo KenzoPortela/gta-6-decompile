@@ -110,7 +110,7 @@ void sub_142121730(void)
         }
     L_1421219e6:
         local_9c = 0xff7fffff;
-        sub_144de4b40(v3, v1, __noarg, __noarg,   &v18);
+        ((void (*)(FD_ANYARGS))sub_144de4b40)(v3, v1, __noarg, __noarg,   &v18);
         local_78 = *(uint128_t *)local_98;
         if ((uint8_t)sub_14134a000(&local_78, &local_9c, 6.0f, 0) != 0) {
             v19 = local_9c;

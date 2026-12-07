@@ -24,7 +24,7 @@ uint64_t class_1465d4d20__vf1(uint64_t a1, struct s_14004dc20_0 *a2)
         return (uint64_t)v2;
     }
     v2->f0x4dc_32 = 3;
-    v3 = sub_144ebbed0(v1, 0);
+    v3 = ((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(v1, 0);
     if ((uint8_t)v3 != 0) {
         v1 = (struct s_1420c28f0_32 *)sub_144e371c0(v1->f0x9c_32);
         if (v1 != NULL && (*(uint8_t *)((void *)v1 + 99) & 2) == 0) {

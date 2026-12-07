@@ -16,7 +16,7 @@ void class_14618d9a0::vf6(uint64_t a2, uint32_t a3)
     if (a3 == 0) {
         return;
     }
-    v1 = *(ptr_u *)(this->f0x8_64 + 56);
+    v1 = ((struct s_14004cb50_0 *)(*(ptr_u *)(this->f0x8_64 + 56)));
     if (v1 == NULL) {
         return;
     }
@@ -31,7 +31,7 @@ void class_14618d9a0::vf6(uint64_t a2, uint32_t a3)
         if (v5 == 4) {
             return;
         }
-        v4 = v4 + 4;
+        v4 = ((char *)(v4)) + 4;
         v5 = v5 - 4;
     }
     v6 = (uint32_t)(((uint64_t)v4 - (uint64_t)v3) >> 2);
@@ -49,13 +49,13 @@ void class_14618d9a0::vf6(uint64_t a2, uint32_t a3)
         if (v10 == 4) {
             return;
         }
-        v9 = v9 + 4;
+        v9 = ((char *)(v9)) + 4;
         v10 = v10 - 4;
     }
     v11 = (uint64_t)v9 - (uint64_t)v8;
     v12 = v11 >> 2;
     if ((uint32_t)(v11 >> 2) != -1) {
-        sub_140188ad0(this, v12);
+        sub_140188ad0(((struct s_140188ad0_0 *)(this)), v12);
         this->f0x34_8 = 1;
     }
     return;

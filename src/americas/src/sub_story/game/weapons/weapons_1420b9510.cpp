@@ -37,14 +37,14 @@ void class_1465b7d20::sub_1420b9510(struct s_1400016d0_33 *a2, struct s_14114ab6
     v5 = v4->f0x5f8_32;
     if (((v5 == v1) | (v5 < 0)) == 0) {
         this->f0xb8_32 = v5;
-        this->f0xb0_64 = sub_14114ac30(a3->f0x20_64, a4->f0x8_64, (uint32_t)v5);
+        this->f0xb0_64 = ((uint64_t)(sub_14114ac30(((struct s_14000b830_32 *)(a3->f0x20_64)), a4->f0x8_64, (uint32_t)v5)));
         v6 = (struct s_1420b9510_33 *)this->f0xa0_64;
         if (v6 == NULL) {
             v7 = 0;
         } else {
             v7 = v6->f0x44_32;
         }
-        sub_14573e2d0(a4->f0x8_64, (uint32_t)v5, v7,   &v8);
+        ((uint128_t (*)(FD_ANYARGS))sub_14573e2d0)(a4->f0x8_64, (uint32_t)v5, v7,   &v8);
         this->f0xbc_32 = v8;
         v3 = ((int32_t)this->f0xb8_32 > -1) << 6;
         this->f0x132_8 = (this->f0x132_8 & 0xbf) | (uint8_t)(v2 > -1 ? 0 : (uint32_t)v3);

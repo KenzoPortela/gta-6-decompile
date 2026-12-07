@@ -414,7 +414,7 @@ uint64_t sub_142320160(void)
     *(ptr_u *)&g_1474fac48 = (void *)&g_1474fac30;
     *(ptr_u *)&g_1474fac38 = (void *)&g_1474fac20;
     *(ptr_u *)&g_14abce390 = (void *)&g_1474fac40;
-    sub_1451d17a0(&g_1474fac50);
+    sub_1451d17a0(((struct s_140031a00_35 *)(&g_1474fac50)));
     v5 = *(uint64_u *)&g_14abce390;
     *(uint64_u *)&g_1474fb800 = 0;
     *(uint64_u *)&g_1474fb8a0 = 0;

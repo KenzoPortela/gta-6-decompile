@@ -21,7 +21,7 @@ uint64_t class_1465c9da0::vf1(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    v2 = *(ptr_u *)(sub_144da10f0(v1->f0x9c_32) + 1616);
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)(sub_144da10f0(v1->f0x9c_32) + 1616)));
     v1 = (struct s_1420c26b0_32 *)sub_144eb7510(v2, 157);
     if (v1 == NULL) {
         v1 = (struct s_1420c26b0_32 *)sub_144eb7510(v2, 2);
@@ -31,9 +31,9 @@ uint64_t class_1465c9da0::vf1(struct s_14004dc20_0 *a2)
     }
     v3 = 0;
     do {
-        v4 = *(uint32_u *)((void *)this + ((uint64_t)(v3 >> 5) << 2) + 16);
+        v4 = *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)(v3 >> 5) << 2) + 16);
         if ((v4 >> (v3 & 0x1f)) & 1) {
-            v5 = (void *)sub_141801ff0(v1, v3, this->f0x28_8);
+            v5 = (void *)sub_141801ff0(((struct s_1411d1260_0 *)(v1)), v3, this->f0x28_8);
         } else {
             v5 = (void *)(uint64_t)v4;
         }

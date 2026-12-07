@@ -8,5 +8,5 @@
 
 uint64_t class_1465304f0::sub_142019750(struct class_14621da60 *a2)
 {
-    return sub_141523bb0((void *)this - 416, a2);
+    return sub_141523bb0(((struct s_140321750_0 *)(((char *)((void *)this)) - 416)), a2);
 }

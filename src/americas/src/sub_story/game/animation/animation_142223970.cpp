@@ -30,7 +30,7 @@ void class_14630aa00::vf3()
         v3 = (void *)this->f0x28_64;
         v4 = 0;
         for (;;) {
-            v5 = *(ptr_u *)(v3 + (v4 << 3));
+            v5 = ((struct s_142223970_32 *)(*(ptr_u *)(((char *)(v3)) + (v4 << 3))));
             if (v5 != NULL) {
                 v2 = v1;
                 break;
@@ -55,7 +55,7 @@ void class_14630aa00::vf3()
             v8 = (void *)this->f0x28_64;
             v9 = (int64_t)v7 + 1;
             for (;;) {
-                v5 = *(ptr_u *)(v8 + (v9 << 3) - 8);
+                v5 = ((struct s_142223970_32 *)(*(ptr_u *)(((char *)(v8)) + (v9 << 3) - 8)));
                 if (v5 != NULL) break;
                 if (v9 < (int32_t)v2) {
                     v9 = v9 + 1;
@@ -74,32 +74,32 @@ L_b15:
         do {
             v13 = (void *)this->f0x28_64;
             v14 = v11 << 3;
-            v15 = *(ptr_u *)(v13 + v14);
+            v15 = ((struct s_142223970_33 *)(*(ptr_u *)(((char *)(v13)) + v14)));
             if (v15 == NULL) goto continue_b20;
             do {
                 v16 = (struct s_142223970_33 *)v15->f0x10_64;
-                sub_144d9c130(v15, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v15, 24);
                 v12 = v12 - 1;
                 v15 = v16;
             } while (v15 != NULL);
             v13 = (void *)this->f0x28_64;
         continue_b20:
-            *(uint64_u *)(v13 + v14) = 0;
+            *(uint64_u *)(((char *)(v13)) + v14) = 0;
             v11 = v11 + 1;
         } while (v11 < v2 && v12 != 0);
     }
     this->f0x38_32 = 0;
     this->f0xa_8 = 0;
-    v17 = *(ptr_u *)&g_147445e88;
+    v17 = ((struct class_146628a10 *)(*(ptr_u *)&g_147445e88));
     if (v17 != NULL) {
         sub_14591efb0(v17);
-        sub_144d9c130(v17, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v17, 56);
     }
-    v18 = *(ptr_u *)&g_147bc5d78;
+    v18 = ((struct class_146628a10 *)(*(ptr_u *)&g_147bc5d78));
     *(uint64_u *)&g_147445e88 = 0;
     if (v18 != NULL) {
         sub_14591efb0(v18);
-        sub_144d9c130(v18, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 56);
     }
     *(uint64_u *)&g_147bc5d78 = 0;
     this->f0x8_8 = 0;

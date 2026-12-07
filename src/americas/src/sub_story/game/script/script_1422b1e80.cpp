@@ -14,11 +14,11 @@ struct class_14619c010 *class_14619c010::deleting_dtor(uint32_t a2)
     if (v1 != 0) {
         ((fn_t)v1)(((uint64_t)this + 1447) & 0xfffffffffffffff0);
     }
-    this->vt = (void *)&g_14619c0e0;
-    this->class_14619c180_base.vt = (void *)&g_14619c180;
+    this->vt = ((struct class_14619c010_vtbl *)((void *)&g_14619c0e0));
+    this->class_14619c180_base.vt = ((struct class_14619c180_vtbl *)((void *)&g_14619c180));
     ((struct class_146186550 *)((struct class_146186550 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 0);
     }
     return this;
 }

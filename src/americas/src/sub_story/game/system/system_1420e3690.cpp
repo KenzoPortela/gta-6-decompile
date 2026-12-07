@@ -28,11 +28,11 @@ int8_t class_146613f10::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = (struct s_1420e3690_34 *)sub_145097680((void *)v2 + 5136, 0);
+    v3 = (struct s_1420e3690_34 *)sub_145097680(((struct s_140407090_0 *)(((char *)((void *)v2)) + 5136)), 0);
     if (v3 == NULL) {
         return 0;
     }
-    v4 = (struct s_1420e3690_35 *)sub_1450976f0(v3->f0x20_64, v3->f0x70_64);
+    v4 = (struct s_1420e3690_35 *)sub_1450976f0(((struct s_1401ee830_0 *)(v3->f0x20_64)), ((struct s_1401ee830_0 *)(v3->f0x70_64)));
     if (v4 == NULL || *(int8_t *)(v4->f0x10_64 + 849) < 0) {
         return 0;
     }

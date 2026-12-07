@@ -17,7 +17,7 @@ void class_146398d60::sub_141fe9f00()
         this->f0x2c23_8 = v1 & 0xfc;
         this->f0x2b54_32 = 0xffffffff;
     } else {
-        sub_140d141a0(this, 0,   &v2);
+        ((void * (*)(FD_ANYARGS))sub_140d141a0)(this, 0,   &v2);
         if (0.0f >= as_f32((uint32_t)v2)) {
             this->f0x2c23_8 = this->f0x2c23_8 & 0xfc;
         }

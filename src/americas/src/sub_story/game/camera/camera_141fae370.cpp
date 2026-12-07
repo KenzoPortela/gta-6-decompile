@@ -40,7 +40,7 @@ void class_1462f9a60::vf3(struct s_1400016d0_33 *a2, uint64_t a3)
         } else {
             sub_14501bda0(v1->f0x308_64, v1->f0x2a45_8, &local_38, v1->f0x2b10_16, v1->f0x2b12_8);
             v5 = *(uint32_u *)&g_14a9b3f50;
-            if ((uint8_t)sub_1452d2920(sub_14501bc50(local_38), 0, 0.5f, v5) != 0) {
+            if ((uint8_t)sub_1452d2920(((struct s_140a04c00_0 *)(sub_14501bc50(((struct s_140250010_38 *)(local_38))))), 0, 0.5f, v5) != 0) {
                 this->f0x3c_32 = 0xffffffff;
                 goto L_b14;
             }

@@ -18,7 +18,7 @@ int32_t class_146597c20::vf2()
     if (v1 != 0) {
         v2 = 1;
         for (;;) {
-            sub_144e8abe0(self->f0xd8_64 + (v1 << 6) - 64);
+            sub_144e8abe0(((struct s_140b96f50_2 *)(self->f0xd8_64 + (v1 << 6) - 64)));
             v1 = self->f0xe0_64;
             if (v1 > v2) {
                 v2 = v2 + 1;
@@ -30,7 +30,7 @@ int32_t class_146597c20::vf2()
             if (self->f0xe8_64 >= 2) {
                 v3 = self->f0xd8_64;
                 if (v3 != 0) {
-                    v4 = *(ptr_u *)&g_14abcc310;
+                    v4 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
                     v4->vt->vf12__purecall(v4, v3);
                     self->f0xd8_64 = 0;
                 }

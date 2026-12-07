@@ -15,7 +15,7 @@ int8_t class_14629f5c0::vf8()
     uint32_t v4;
     uint64_t v5;
 
-    v1 = (struct s_141f9a5c0_32 *)sub_145245780(this);
+    v1 = (struct s_141f9a5c0_32 *)sub_145245780(((struct class_14626b050 *)(this)));
     if (v1 == NULL) {
         v2 = NULL;
     } else {

@@ -143,7 +143,7 @@ int32_t sub_141e288f0(void *a1)
             if (v32 == NULL) goto continue_b11;
             do {
                 v33 = (struct s_141e288f0_33 *)v32->f0x20_64;
-                sub_144d9c130(v32, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v32, 40);
                 v32 = v33;
             } while (v32 != NULL);
             v31 = *(uint32_u *)&local_88[8];

@@ -10,7 +10,7 @@ uint64_t sub_1422a2b50(uint64_t a1, uint32_t a2)
     struct s_1422a2b50_32 *v1;
     uint32_t v2, v3, v4, v5, v6;
 
-    v1 = *(ptr_u *)&g_147455e68;
+    v1 = ((struct s_14110c770_0 *)(*(ptr_u *)&g_147455e68));
     v2 = v1->f0x4cc_32;
     v3 = v2 + 6;
     v4 = v3 / 7;

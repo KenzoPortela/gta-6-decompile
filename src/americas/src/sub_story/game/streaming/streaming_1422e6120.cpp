@@ -31,7 +31,7 @@ int32_t class_1461b1bb0::vf3(uint64_t a2, uint64_t a3, uint8_t a4, uint64_t a5, 
     *(uint16_u *)&local_48[4] = 0xff00;
     *(uint32_u *)local_54 = v6;
     *(uint16_u *)&local_54[4] = v2;
-    sub_140592930(&local_4c, 4, (a3 & 0xffffffffffffff00) | 7, local_48, v4, v5, v3, local_54);
+    sub_140592930(((struct s_14127ac00_0 *)(&local_4c)), 4, (a3 & 0xffffffffffffff00) | 7, ((struct s_140063cc0_0 *)(local_48)), v4, v5, v3, ((uint64_t)(local_54)));
     if (a4 != 11) {
         v7 = 0;
     } else {
@@ -57,7 +57,7 @@ int32_t class_1461b1bb0::vf3(uint64_t a2, uint64_t a3, uint8_t a4, uint64_t a5, 
             *(uint32_u *)local_54 = v15;
             v18 = a6;
             *(uint16_u *)&local_54[4] = v14;
-            sub_140592930(&local_4c, 4, (__clobbered_r8 & 0xffffffffffffff00) | 7, local_48, v18, v5, a8, local_54);
+            sub_140592930(((struct s_14127ac00_0 *)(&local_4c)), 4, (__clobbered_r8 & 0xffffffffffffff00) | 7, ((struct s_140063cc0_0 *)(local_48)), v18, v5, a8, ((uint64_t)(local_54)));
             v19 = as_f32(local_4c);
             v20 = this->f0x2c_f32;
             v21 = this->f0x28_f32;

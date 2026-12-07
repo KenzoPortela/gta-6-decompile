@@ -14,10 +14,10 @@ int8_t class_14662f420::vf25()
     uint128_t local_38;
     uint8_t local_28[16];
 
-    if (*(uint8_t *)(sub_144da3240(this->f0x40_64) + 250) == 1) {
-        local_38 = *(uint128_t *)(sub_144da3240(this->f0x40_64) + 112);
+    if (*(uint8_t *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))) + 250) == 1) {
+        local_38 = *(uint128_t *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))) + 112);
         sub_144dc3790(&local_38, local_28);
-        sub_144ea5f40(local_28,   &v1);
+        ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(local_28,   &v1);
         v2 = !(400.0f > f32_sqrt(as_f32((uint32_t)v1)));
     } else {
         v2 = 1;

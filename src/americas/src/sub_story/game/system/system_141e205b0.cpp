@@ -14,8 +14,8 @@ struct class_14647b4a0 *class_14647b4a0::ctor(void *a2, void *a3)
     uint16_t v4;
 
     ((struct class_146186550 *)((struct class_146186550 *)self))->ctor(0x279e5899, &g_148efa140, *(uint64_u *)&g_149975388, 1);
-    self->vt = (void *)&g_14647b4a0;
-    memset((void *)self + 1152, 0, 276);
+    self->vt = ((struct class_14647b4a0_vtbl *)((void *)&g_14647b4a0));
+    memset(((char *)((void *)self)) + 1152, 0, 276);
     self->f0x598_16 = 0;
     self->f0x59a_16 = 0;
     self->f0x59c_16 = 0;
@@ -26,7 +26,7 @@ struct class_14647b4a0 *class_14647b4a0::ctor(void *a2, void *a3)
         if (v1 != 0) {
             v3 = (void *)(v1 + v2);
             *(uint128_u *)v3 = 0;
-            *(uint64_u *)(v3 + 16) = 0;
+            *(uint64_u *)(((char *)(v3)) + 16) = 0;
         }
         v2 = v2 + 168;
     } while (v2 != 0x2a90);
@@ -46,7 +46,7 @@ struct class_14647b4a0 *class_14647b4a0::ctor(void *a2, void *a3)
     self->f0x588_64 = v1;
     self->f0x590_32 = 0x400040;
     self->f0x600_64 = 0;
-    *(uint128_u *)((void *)self + 1520) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 1520) = 0;
     self->f0x608_64 = (uint64_t)a2;
     self->f0x610_64 = (uint64_t)a3;
     self->f0x618_32 = 0xffffffff;

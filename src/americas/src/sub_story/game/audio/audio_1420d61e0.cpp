@@ -18,14 +18,14 @@ int32_t class_1465f8d40::vf13(uint32_t a2, uint64_t a3, uint128_t a4)
 
     v1 = (void *)this->f0x1b8_64;
     if (v1 != NULL) {
-        this->f0x1a0_32 = f32_to_i32_trunc(as_f32((uint32_t)sub_144ddfdc0(this, v1, (uint8_t)a3, a4)));
+        this->f0x1a0_32 = f32_to_i32_trunc(as_f32((uint32_t)sub_144ddfdc0(((struct s_1404a5170_0 *)(this)), v1, (uint8_t)a3, a4)));
         a3 = __clobbered_r8;
         a4 = __clobbered_xmm3;
     }
     v2 = (void *)this->f0x1b0_64;
     if (v2 != NULL) {
-        v3 = sub_144ddfdc0(this, v2, a3, a4);
-        v4 = (uint32_t)sub_1451e15b0(this->f0x18_64, this->f0xfc_16, f32_to_i64_trunc(as_f32((uint32_t)v3) * 1000.0f));
+        v3 = sub_144ddfdc0(((struct s_1404a5170_0 *)(this)), v2, a3, a4);
+        v4 = (uint32_t)sub_1451e15b0(((void *)(this->f0x18_64)), this->f0xfc_16, f32_to_i64_trunc(as_f32((uint32_t)v3) * 1000.0f));
         this->f0x19c_32 = v4;
         v5 = v4;
     } else {

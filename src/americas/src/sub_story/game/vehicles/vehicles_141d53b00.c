@@ -681,7 +681,7 @@ break_b74:
     v158 = a1->f0x24afc_32;
     if (v158 == a1->f0x24af8_32) {
         v159 = v158 >> 1;
-        sub_145cda7c0((void *)a1 + 0x24af8, (v158 > 1 ? v159 : 1) + v158, (uint8_t)v159);
+        ((void (*)(FD_ANYARGS))sub_145cda7c0)((void *)a1 + 0x24af8, (v158 > 1 ? v159 : 1) + v158, (uint8_t)v159);
         v160 = a1->f0x24afc_32;
         v161 = v154->f0x4_32;
     } else {

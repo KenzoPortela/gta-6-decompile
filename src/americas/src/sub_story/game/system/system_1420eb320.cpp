@@ -33,7 +33,7 @@ int8_t class_1466062f0::vf4(struct s_14004dc20_0 *a2)
     if (v3 == NULL) {
         return 0;
     }
-    v4 = (struct s_1420eb320_35 *)sub_140113b30(v3->f0x14_32, v3->f0x18_64);
+    v4 = (struct s_1420eb320_35 *)sub_140113b30(v3->f0x14_32, ((void *)(v3->f0x18_64)));
     if (v4 == NULL) {
         return 0;
     }

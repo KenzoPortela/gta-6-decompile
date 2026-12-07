@@ -17,12 +17,12 @@ void *class_1465e5b10::vf7(void *a2, void *a3)
         VCALL(a3, 37)(a3, a2);
         this->vt->vf5(this, local_c8, a3);
         v1 = *(uint128_t *)local_c8;
-        v2 = a2 + 16;
+        v2 = ((char *)(a2)) + 16;
         v3 = *(uint128_t *)v2;
-        v4 = a2 + 32;
+        v4 = ((char *)(a2)) + 32;
         v5 = *(uint128_t *)v4;
         v6 = *(uint128_t *)a2;
-        v7 = a2 + 48;
+        v7 = ((char *)(a2)) + 48;
         v8 = *(uint128_t *)v7;
         v9 = v_shuffle32x4(v_fmul32x4(v1, v1), 0, 0, 1, 2, 7);
         v10 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));

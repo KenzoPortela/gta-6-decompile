@@ -24,7 +24,7 @@ struct s_1422d2c80_0 *sub_1422d2c80(struct s_1422d2c80_0 *a1, uint32_t a2)
     sub_144fd9d80(local_28);
     a1->f0x10_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(a1, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 24);
     }
     return a1;
 }

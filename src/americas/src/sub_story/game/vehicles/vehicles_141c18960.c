@@ -44,7 +44,7 @@ int32_t sub_141c18960(struct s_141c18960_0 *a1, struct s_141c18960_1 *a2, void *
         }
     }
     *(uint32_u *)a3 = v1;
-    sub_141b98a30(a2,   &v4);
+    ((void (*)(FD_ANYARGS))sub_141b98a30)(a2,   &v4);
     *(float_u *)a3 = *(float_u *)a3 / as_f32((uint32_t)v4);
     return (v2 & 0xffffffffffffff00) | 1;
 }

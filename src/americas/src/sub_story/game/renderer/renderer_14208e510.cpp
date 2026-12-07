@@ -20,7 +20,7 @@ void class_146542840::vf4(uint64_t a2, uint64_t a3)
     v3 = (uint32_t)v1 << 3;
     v4 = 0;
     do {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = ((struct s_14208e510_32 *)(*(ptr_u *)(((char *)(v2)) + v4)));
         if (v5 == NULL) goto continue_b6;
         v6 = (struct s_14208e510_33 *)v5->f0x8_64;
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 2))(v6, 0xa872f7b8)   == 0) goto continue_b6;

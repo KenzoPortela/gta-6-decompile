@@ -12,10 +12,10 @@ struct class_1461bc550 *sub_142354040(void)
 {
     struct class_1461bc550 *v1;
 
-    v1 = (struct class_1461bc550 *)sub_144d9c160(1808, 8);
+    v1 = (struct class_1461bc550 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(1808, 8);
     if (v1 != NULL) {
         ((struct class_1461b2890 *)((struct class_1461b2890 *)v1))->ctor();
-        v1->vt = (void *)&g_1461bc550;
+        v1->vt = ((struct class_1461bc550_vtbl *)((void *)&g_1461bc550));
         ((struct class_1461c5130 *)((struct class_1461c5130 *)((uint64_t)v1 + 128)))->ctor();
     }
     return v1;

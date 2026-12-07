@@ -24,7 +24,7 @@ int32_t class_146266430::vf8()
         return v2;
     }
     if ((uint8_t)sub_144fc30b0((__clobbered_rcx & 0xffffffffffffff00) | this->f0x112_8) == 0) {
-        v3 = (struct s_141f98870_32 *)sub_145245780(this);
+        v3 = (struct s_141f98870_32 *)sub_145245780(((struct class_14626b050 *)(this)));
         if (v3 == NULL) {
             return v2;
         }
@@ -39,7 +39,7 @@ int32_t class_146266430::vf8()
         v6 = (int64_t)v5 - 1;
         v7 = 0;
         for (;;) {
-            v8 = (uint32_t)*(uint16_u *)((void *)v4 + (v7 << 2) + 850) << 16;
+            v8 = (uint32_t)*(uint16_u *)(((char *)((void *)v4)) + (v7 << 2) + 850) << 16;
             v2 = (v2 & 0xffffffffffffff00) | (uint8_t)(v8 != 0x520000);
             if (v8 == 0x520000) {
                 return v2;

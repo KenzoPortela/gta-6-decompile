@@ -14,8 +14,8 @@ struct class_1463cde98 *class_1463cde98::ctor(struct class_1463cd830 *a2)
     uint64_t v1, v2;
 
     self->f0x8_64 = 0;
-    self->vt = (void *)&g_1463cde98;
-    sub_140784570((void *)self + 32);
+    self->vt = ((struct class_1463cde98_vtbl *)((void *)&g_1463cde98));
+    sub_140784570(((struct s_140784570_0 *)(((char *)((void *)self)) + 32)));
     self->f0x38_16 = 0;
     self->f0x3c_32 = 0;
     self->f0x48_64 = 0;
@@ -36,7 +36,7 @@ struct class_1463cde98 *class_1463cde98::ctor(struct class_1463cd830 *a2)
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v2 >> 9)) = 1;
         }
     }
-    *(v256_u *)((void *)self + 176) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)self + 144) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 176) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 144) = v256(0, 0, 0, 0);
     return self;
 }

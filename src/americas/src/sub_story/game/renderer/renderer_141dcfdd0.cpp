@@ -27,9 +27,9 @@ int32_t sub_141dcfdd0(struct s_141dcfdd0_0 *a1)
             v6 = 0;
             v3 = ((uint64_t)a1 & 0xffffffffffffff00) | 1;
             do {
-                v7 = v4 + v6;
-                v8 = *(ptr_u *)&g_1499aa6b8;
-                local_2c = *(uint32_u *)(v7 + 4);
+                v7 = ((char *)(v4)) + v6;
+                v8 = ((struct s_14292eff0_0 *)(*(ptr_u *)&g_1499aa6b8));
+                local_2c = *(uint32_u *)(((char *)(v7)) + 4);
                 v3 = (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & (uint8_t)((struct class_146301050 *)(v8))->sub_14292eff0(*(uint32_u *)v7, &local_2c));
                 v6 = v6 + 8;
             } while (v5 != v6);

@@ -6,5 +6,5 @@
 
 uint64_t class_1466255f0::vf13(void *a2)
 {
-    return sub_140c1b970((void *)this + 24, a2);
+    return sub_140c1b970(((char *)((void *)this)) + 24, a2);
 }

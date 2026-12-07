@@ -47,7 +47,7 @@ void sub_14205b870(struct s_14205b870_0 *a1, struct s_14205b870_1 *a2)
     }
     sub_1453c8340(local_38, "%d_Network", *(uint32_u *)a1->f0x18_64);
     v6 = *(uint64_u *)local_38;
-    sub_144fc2180(0, *(int8_t *)&local_38[15] < 0 ? (uint64_t)local_38 : (v6 != 0 ? v6 : (uint64_t)&g_14678d1bb),   &v7);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, *(int8_t *)&local_38[15] < 0 ? (uint64_t)local_38 : (v6 != 0 ? v6 : (uint64_t)&g_14678d1bb),   &v7);
     sub_1403c9020(local_38);
     v8 = a1->f0x14_32;
     if (v8 != a1->f0x10_32) {

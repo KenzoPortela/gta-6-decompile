@@ -104,7 +104,7 @@ uint64_t sub_141fe4e70(struct s_141fe4e70_0 *a1, struct s_141fe4e70_1 *a2)
             sub_1408fa300(local_a8, *(uint64_u *)v12, a2->f0x48_64, *(uint32_u *)&local_1e8[36], 2);
             sub_140ce0d30(local_180, local_a8, 0);
             sub_14095c8b0(local_190, *(uint32_u *)&local_1e8[36], 0, 0);
-            sub_14095c8c0(local_a8, local_190, 0, 0);
+            ((void (*)(FD_ANYARGS))sub_14095c8c0)(local_a8, local_190, 0, 0);
             sub_140ce0d70(local_180, local_a8);
             sub_1408f9d20(a2, local_180);
             sub_144fa9910(local_a8);

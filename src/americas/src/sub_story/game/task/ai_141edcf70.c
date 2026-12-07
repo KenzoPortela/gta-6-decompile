@@ -408,7 +408,7 @@ void sub_141edcf70(struct s_141edcf70_0 *a1, struct s_141edcf70_1 *a2, uint64_t 
                                 if (*(uint16_u *)(v107 + 6) == 0) {
                                     v109 = sub_140117500(0);
                                     v110 = (uint32_t)(((uint64_t)v108 << 3) + 15) & 0xfffffff0;
-                                    __chkstk(0);
+                                    ((void (*)(FD_ANYARGS))__chkstk)(0);
                                     v75 = v75 - v110;
                                     v111 = *(uint8_t *)&local_178[16];
                                     *(uint64_u *)local_1a8 = 0;

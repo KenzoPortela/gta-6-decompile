@@ -17,7 +17,7 @@ int8_t class_14619b210__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_14224a320(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_14224a320)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
@@ -44,7 +44,7 @@ int32_t class_14619b210::vf7(struct s_140003730_35 *a2)
     uint32_t local_1c;
 
     sub_141aa7850(&local_1c);
-    v1 = *(ptr_u *)(*(uint64_u *)(sub_140016fc0(a2, local_1c) + 8) + 176);
+    v1 = *(ptr_u *)(*(uint64_u *)(((char *)(sub_140016fc0(a2, local_1c))) + 8) + 176);
     v2 = (struct s_14224a2a0_34 *)VCALL(v1, 23)(v1);
     if (v2 == NULL || v2->f0x30_8 != 3) {
         v3 = 0;

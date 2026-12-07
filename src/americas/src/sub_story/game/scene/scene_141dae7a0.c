@@ -382,7 +382,7 @@ void sub_141dae7a0(uint32_t a1, struct s_141dae7a0_1 *a2)
                     sub_144e40a00(v30, local_c8);
                     v132 = v19->f0x40_32;
                     v133 = *(uint128_t *)local_c8;
-                    sub_144dd13d0(v30->f0x8_64,   &v134);
+                    ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v30->f0x8_64,   &v134);
                     v135 = *(uint64_u *)&g_146df5b88;
                     v136 = v19->f0x44_64;
                     v137 = (uint128_t)as_u32(as_f32(v132 ^ 0x80000000) * as_f32((uint32_t)v134));

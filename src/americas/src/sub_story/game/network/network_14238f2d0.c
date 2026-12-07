@@ -52,7 +52,7 @@ uint64_t sub_14238f2d0(struct s_14231e040_0 *a1)
         v2 = v4;
         v3 = v7;
     }
-    sub_1403c9020(local_68,   &v8);
+    ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)(local_68,   &v8);
     for (;;) {
     continue_b6:
         if (v5->f0x94_32 == -1) break;

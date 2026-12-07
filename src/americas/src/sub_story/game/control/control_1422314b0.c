@@ -98,7 +98,7 @@ uint64_t sub_1422314b0(struct s_1457d37e0_0 *a1)
     *(uint16_u *)local_8c = v17->f0x0_16;
     *(uint8_t *)&local_8c[2] = v18;
     *(uint8_t *)&local_8c[3] = 0;
-    sub_1419589b0(local_8c, local_88, v18);
+    ((void (*)(FD_ANYARGS))sub_1419589b0)(local_8c, local_88, v18);
     return sub_140644920(local_94);
 }
 

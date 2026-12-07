@@ -32,7 +32,7 @@ void class_1465d0960::vf6()
             v5 = (uint64_t)v3 << 3;
             v6 = 0;
             do {
-                v7 = *(ptr_u *)(v4 + v6);
+                v7 = ((struct s_141884160_38 *)(*(ptr_u *)(((char *)(v4)) + v6)));
                 if (v7 == NULL) goto continue_b13;
                 if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 0))(v7, 0xb29ebe07)   != 0) {
                     v7->f0x38_32 = 0;
@@ -46,7 +46,7 @@ void class_1465d0960::vf6()
         } while (v2 != NULL);
     }
 L_b7:
-    v8 = (struct s_1420bcfb0_35 *)sub_144db7a60(this->f0x10_64);
+    v8 = (struct s_1420bcfb0_35 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
     if (v8 == NULL) {
         return;
     }

@@ -10,7 +10,7 @@ struct class_1461a9aa0 *class_1461a9aa0::ctor(uint32_t a2)
 
     local_c = a2;
     ((struct class_1466878a0 *)((struct class_1466878a0 *)this))->ctor(&local_c);
-    this->vt = (void *)&g_1461a9aa0;
+    this->vt = ((struct class_1461a9aa0_vtbl *)((void *)&g_1461a9aa0));
     this->f0x10_8 = 0;
     return this;
 }
@@ -18,9 +18,9 @@ struct class_1461a9aa0 *class_1461a9aa0::ctor(uint32_t a2)
 void class_1461a9aa0::vf8(struct class_1461a9aa0 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = (void *)&g_1466878a0;
+        a2->vt = ((struct class_1461a9aa0_vtbl *)((void *)&g_1466878a0));
         a2->f0x8_32 = this->f0x8_32;
-        a2->vt = (void *)&g_1461a9aa0;
+        a2->vt = ((struct class_1461a9aa0_vtbl *)((void *)&g_1461a9aa0));
         a2->f0x10_8 = this->f0x10_8;
     }
     return;

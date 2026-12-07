@@ -12,14 +12,14 @@ struct class_146186550 *class_14619c180::class_14619be70__vf0_off1152(uint32_t a
 {
     struct class_146186550 *v1;
 
-    v1 = (void *)this - 1152;
-    sub_14257f700((void *)this + 472);
-    sub_14257f700((void *)this + 280);
-    v1->vt = (void *)&g_14619c0e0;
-    this->vt = (void *)&g_14619c180;
+    v1 = ((struct class_146186550 *)(((char *)((void *)this)) - 1152));
+    sub_14257f700(((struct s_1401424c0_35 *)(((char *)((void *)this)) + 472)));
+    sub_14257f700(((struct s_1401424c0_35 *)(((char *)((void *)this)) + 280)));
+    v1->vt = ((struct class_146186550_vtbl *)((void *)&g_14619c0e0));
+    this->vt = ((struct class_14619c180_vtbl *)((void *)&g_14619c180));
     ((struct class_146186550 *)(v1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(v1, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 24);
     }
     return v1;
 }

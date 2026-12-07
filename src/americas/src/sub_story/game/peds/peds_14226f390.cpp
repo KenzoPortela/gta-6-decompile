@@ -12,7 +12,7 @@ int8_t class_14632a2f0::vf17(void *a2, void *a3)
     uint128_t v3, v4, v5;
     uint128_t local_38;
 
-    v1 = (void *)this + 16;
+    v1 = ((char *)((void *)this)) + 16;
     *(uint128_t *)a2 = *(uint128_t *)v1;
     v2 = sub_144e4ba30(this->f0x8_16, a3);
     if (this->f0x20_8 == 0) {

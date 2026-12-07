@@ -38,7 +38,7 @@ int8_t class_146534580::vf4()
             v7 = (void *)(v6 + 16);
             v8 = sub_1450e52e0(v7, 54);
             if ((uint32_t)v8 != 0) {
-                v5 = (struct s_14207e4b0_33 *)sub_144dc06c0((uint32_t)v8, 54);
+                v5 = (struct s_14207e4b0_33 *)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v8, 54);
                 if ((uint32_t)(uint64_t)v5 <= this->f0x10_32) {
                     v2 = 1;
                     return v2 & 1;

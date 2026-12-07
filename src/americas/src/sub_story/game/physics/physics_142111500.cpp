@@ -9,12 +9,12 @@ struct class_146679d90 *sub_142111500(void)
 {
     struct class_146679d90 *v1;
 
-    v1 = (struct class_146679d90 *)sub_144d9c160(40, 8);
+    v1 = (struct class_146679d90 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(40, 8);
     if (v1 != NULL) {
         ((struct class_146675ce0 *)((struct class_146675ce0 *)v1))->ctor();
-        v1->vt = (void *)&g_146679d90;
+        v1->vt = ((struct class_146679d90_vtbl *)((void *)&g_146679d90));
         v1->f0x20_64 = 0;
-        *(uint128_u *)((void *)v1 + 16) = 0;
+        *(uint128_u *)(((char *)((void *)v1)) + 16) = 0;
     }
     return v1;
 }

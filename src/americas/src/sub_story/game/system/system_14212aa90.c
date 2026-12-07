@@ -7,7 +7,7 @@
 void sub_14212aa90(struct s_14001aef0_0 *a1, uint32_t a2)
 {
     if ((uint8_t)sub_144df8330(a1, 1) != 0) {
-        if ((uint8_t)sub_144df8cc0(*(uint64_u *)(sub_144dfd5e0(a1, 1)   + 16), a2, 21) != 0) {
+        if ((uint8_t)sub_144df8cc0(*(uint64_u *)(((void * (*)(FD_ANYARGS))sub_144dfd5e0)(a1, 1)   + 16), a2, 21) != 0) {
             sub_14001aef0(a1); return;
         }
     }

@@ -231,7 +231,7 @@ uint64_t sub_142358900(struct s_142358900_0 *a1, uint64_t a2)
     if (v5 != 0) {
         v6 = v5;
     } else {
-        sub_144fc2180(0, v3->f0x8_64,   &v7);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, v3->f0x8_64,   &v7);
         v6 = (uint32_t)v7;
     }
     sub_142358c30(a1, v6, *(uint32_u *)&g_14a943788 - *(uint32_u *)(a1->f0x48_64 + (v4 << 2)), (uint32_t)v4);
@@ -580,7 +580,7 @@ void sub_142358f30(uint64_t a1, uint64_t a2, uint32_t a3, uint32_t a4, uint64_t 
     *(uint8_t *)&local_98[76] = v13;
     *(uint32_u *)&local_98[80] = v1;
     *(uint8_t *)&local_98[84] = v14;
-    sub_142359100(local_a0, local_98, v13, v12);
+    ((void (*)(FD_ANYARGS))sub_142359100)(local_a0, local_98, v13, v12);
     sub_144fb0750(v10);
     sub_144fb0750(v9);
     sub_144fb0750(0);
@@ -635,7 +635,7 @@ void sub_142359100(struct s_142359100_0 *a1, struct s_142359100_1 *a2)
             if (v16 != (uint32_t)v9) {
                 if (v16 == v15) {
                     v17 = v16 >> 1;
-                    sub_1457647d0((void *)a1 + 64, (v16 > 1 ? v17 : 1) + v16, (uint8_t)v17);
+                    ((void (*)(FD_ANYARGS))sub_1457647d0)((void *)a1 + 64, (v16 > 1 ? v17 : 1) + v16, (uint8_t)v17);
                     v14 = (void *)a1->f0x48_64;
                     v18 = a1->f0x44_32;
                 } else {
@@ -932,7 +932,7 @@ uint64_t sub_1423597e0(uint64_t a1, uint32_t a2, void *a3, uint32_t a4, uint32_t
     uint64_t v2, v3;
 
     v1 = a5;
-    sub_144fc2180(0, a3,   &v2);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a3,   &v2);
     v3 = ((uint64_t)a2 << 32) | (uint32_t)v2;
     sub_142358e10(a1, v3, a2, 0, a3, (uint16_t)a4, 2, v1);
     sub_144fb0750(0);
@@ -956,7 +956,7 @@ uint64_t sub_1423598b0(void *a1, uint32_t a2, void *a3, uint64_t a4, uint8_t a5,
 
     v1 = a6;
     v2 = a5;
-    sub_144fc2180(0, a3,   &v3);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a3,   &v3);
     v4 = ((uint64_t)a2 << 32) | (uint32_t)v3;
     sub_142358f30(a1, v4, a2, 0, a3, a4, v2, v1, 0);
     sub_144fb0750(0);

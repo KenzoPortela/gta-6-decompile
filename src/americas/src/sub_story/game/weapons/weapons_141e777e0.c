@@ -142,14 +142,14 @@ void sub_141e777e0(uint32_t a1)
         sub_145aeaec0();
         sub_145a587f0(*(uint32_u *)&g_148fdc558, *(uint32_u *)&g_148fdc55c);
         v5 = *(ptr_u *)&g_148564288;
-        sub_144fc2180(0, "postfx_exposure_compensation_ev",   &v6);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "postfx_exposure_compensation_ev",   &v6);
         *(uint32_u *)local_158 = v6;
-        sub_144fc2180(0, "CompensationEV_Dyn",   &v7);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "CompensationEV_Dyn",   &v7);
         sub_1428fcb70(v5, (uint32_t)v7, 2, local_158);
         v8 = *(ptr_u *)&g_148564288;
-        sub_144fc2180(0, "postfx_tonemap_curve",   &v9);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "postfx_tonemap_curve",   &v9);
         *(uint32_u *)local_158 = v9;
-        sub_144fc2180(0, "Tonemapping_Dyn",   &v10);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Tonemapping_Dyn",   &v10);
         sub_1428fcb70(v8, (uint32_t)v10, 3, local_158);
         v11 = (struct s_140715f40_0 *)sub_140643cd0();
         *(uint64_u *)local_158 = 0xf130f0512fe080b;

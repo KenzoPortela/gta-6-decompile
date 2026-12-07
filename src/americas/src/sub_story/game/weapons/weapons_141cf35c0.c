@@ -165,7 +165,7 @@ uint64_t sub_141cf35c0(struct s_141cf35c0_0 *a1, struct s_141cf35c0_1 *a2, uint6
         v40 = *(uint32_u *)v39;
         v41 = (v40 > 1 ? v40 : 1) - 1;
         *(uint32_u *)v39 = v41;
-        v38 = (void *)sub_144d9dab0(&g_14ab56438, (uint8_t)v41);
+        v38 = (void *)((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_14ab56438, (uint8_t)v41);
     }
     a1->f0xa8_32 = 0xbf800000;
     a1->f0xb1_16 = 1;

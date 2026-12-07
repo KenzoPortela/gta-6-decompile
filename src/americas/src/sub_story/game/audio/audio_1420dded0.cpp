@@ -24,7 +24,7 @@ int8_t class_14661f9f0::vf4(struct s_14004dc20_0 *a2)
     uint32_t v8;
 
     v1 = (struct s_1420dded0_32 *)sub_144e6ea20(a2, this->f0x10_32);
-    v2 = sub_144e6ea20(a2, this->f0x14_32);
+    v2 = ((uint64_t)(sub_144e6ea20(a2, this->f0x14_32)));
     if (v1 == NULL) {
         return 0;
     }
@@ -34,11 +34,11 @@ int8_t class_14661f9f0::vf4(struct s_14004dc20_0 *a2)
     if ((((uint32_t)1 << (v1->f0x30_8 & 0x1f)) & 0x1c) == 0) {
         return 0;
     }
-    v3 = (struct s_1420dded0_33 *)sub_1451e6790(v1->f0x9c_32, 1);
+    v3 = (struct s_1420dded0_33 *)((void * (*)(FD_ANYARGS))sub_1451e6790)(v1->f0x9c_32, 1);
     if (v3 == NULL) {
         return 0;
     }
-    v4 = (struct s_1420dded0_34 *)sub_145245750(v3->f0x10_64, v2);
+    v4 = (struct s_1420dded0_34 *)sub_145245750(((struct s_140327dc0_0 *)(v3->f0x10_64)), v2);
     if (v4 == NULL) {
         return 0;
     }

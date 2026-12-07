@@ -35,13 +35,13 @@ int32_t class_146615710::vf4(struct s_14004dc20_0 *a2)
     if (((uint32_t (*)(FD_ANYARGS))VCALL(v3, 6))(v3)   != 2) {
         return 0;
     }
-    sub_14059ed50(&local_1c, sub_1416a4a50(v2));
+    sub_14059ed50(&local_1c, ((struct s_1400016d0_33 *)(sub_1416a4a50(v2))));
     v4 = ((uint64_t)&local_1c & 0xffffffffffffff00) | 1;
     if (local_1c != 0) {
         return v4;
     }
     if (this->f0x14_8 == 1) {
-        sub_14059ed50(&local_20, sub_1412f15d0(v2->f0x158_64, v2->f0x3a4_32));
+        sub_14059ed50(&local_20, ((struct s_1400016d0_33 *)(sub_1412f15d0(v2->f0x158_64, v2->f0x3a4_32))));
         if (local_20 != 0) {
             return v4;
         }

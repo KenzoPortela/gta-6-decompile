@@ -45,7 +45,7 @@ uint64_t class_1465b2120::vf4()
             goto L_b7;
         }
     }
-    v7 = this->sub_145a08a60((void *)this + 212, (void *)this + 208, (__clobbered_r9 & 0xffffffffffffff00) | 1, 0);
+    v7 = ((uint64_t)(this->sub_145a08a60(((char *)((void *)this)) + 212, ((char *)((void *)this)) + 208, (__clobbered_r9 & 0xffffffffffffff00) | 1, 0)));
     v9 = this->f0xd0_32;
 L_b7:
     if (v7 != 0 || v9 != -1) {
@@ -56,7 +56,7 @@ L_b7:
         return this->vt->vf16(this);
     }
     VCALL(v10, 13)(v10);
-    sub_145a08b80(this->f0xe0_64);
+    sub_145a08b80(((struct s_14014ca00_0 *)(this->f0xe0_64)));
     v11 = (struct s_141df7f80_33 *)this->f0xe0_64;
     v12 = (struct s_1415adb50_0 *)v11->f0x18_64;
     if (v12 == NULL) {

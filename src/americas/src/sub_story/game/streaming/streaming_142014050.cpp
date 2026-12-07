@@ -7,6 +7,6 @@ int8_t class_1463f0ec0::vf5()
 {
     uint8_t v1;
 
-    v1 = *(uint8_t *)(sub_1450c9710(this->f0x8_8) + 286);
+    v1 = *(uint8_t *)(((char *)(sub_1450c9710(this->f0x8_8))) + 286);
     return v1;
 }

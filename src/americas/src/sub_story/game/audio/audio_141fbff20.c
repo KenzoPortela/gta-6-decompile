@@ -51,7 +51,7 @@ void sub_141fbff20(struct s_141fbff20_0 *a1)
         return;
     }
     local_58 = *(uint128_t *)a1;
-    sub_1413c9a60(v4, &local_58, local_48,   &v5);
+    ((void (*)(FD_ANYARGS))sub_1413c9a60)(v4, &local_58, local_48,   &v5);
     if (!(as_f32((uint32_t)v5) > 0.0f)) {
         a1->f0x2b0_8 = a1->f0x2b0_8 | 2;
         return;

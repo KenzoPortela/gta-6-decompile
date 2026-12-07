@@ -28,7 +28,7 @@ void class_1463e5de0::vf28()
     }
     v3 = v1->f0x0_64;
     if (v3 != 0) {
-        v4 = *(ptr_u *)&g_148fe0848;
+        v4 = ((struct class_146628a10 *)(*(ptr_u *)&g_148fe0848));
         v5 = (v3 - v4->f0x0_64) / v4->f0x8_32;
         v6 = (*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & 0xfffe0000) | v5;
         v7 = v6 < 0xfffe0000 ? v6 + 0x20000 : (v5 & 0x1ffff) | 0x20000;
@@ -47,11 +47,11 @@ void class_1463e5de0::vf28()
             }
         }
         if (v4->f0x18_64 != 0) {
-            sub_140189080(v4, v3);
+            sub_140189080(v4, ((void *)(v3)));
         }
         *(uint64_u *)this->f0xf8_64 = 0;
     }
-    sub_1452497b0(this);
+    sub_1452497b0(((struct class_146501de0 *)(this)));
     v14 = (struct s_1420568f0_32 *)this->f0xf8_64;
     v15 = v14->f0x8a0_64;
     if (v15 != 0) {

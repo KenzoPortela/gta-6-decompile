@@ -95,7 +95,7 @@ uint64_t sub_141fba230(struct s_141fba230_0 *a1, uint32_t a2)
     v32 = (void *)(v31 * 80 + v30 + 48);
     v33 = *(ptr_u *)v32;
     if (v33 != NULL) {
-        v30 = sub_1450cb0e0(v33, v32, 16);
+        v30 = ((uint64_t (*)(FD_ANYARGS))sub_1450cb0e0)(v33, v32, 16);
     }
     *(uint64_u *)v32 = 0;
     a1->f0x4_32 = a1->f0x4_32 - 1;

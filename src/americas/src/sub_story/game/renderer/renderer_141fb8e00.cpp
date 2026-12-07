@@ -6,6 +6,6 @@
 
 void class_146306c50::vf18()
 {
-    sub_145098bb0((void *)this + 16, &g_147bbd1c0);
-    sub_145098bb0((void *)this + 80, &g_147bbd1e0); return;
+    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 16)), ((uint64_t)(&g_147bbd1c0)));
+    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 80)), ((uint64_t)(&g_147bbd1e0))); return;
 }

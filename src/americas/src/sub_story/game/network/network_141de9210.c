@@ -229,7 +229,7 @@ void sub_141de9210(struct s_141de9210_0 *a1, void *a2, int64_t a3)
                             v61 = (void *)(v52 + v57 * 24);
                             v62 = *(uint32_u *)v60;
                             *(uint32_u *)v61 = v62;
-                            sub_140dcda90(v61 + 8, v60 + 8, v62);
+                            ((struct s_140dcda90_0 * (*)(FD_ANYARGS))sub_140dcda90)(v61 + 8, v60 + 8, v62);
                             v52 = local_b0;
                             v57 = v56;
                         } while (v57 < v55);

@@ -32,7 +32,7 @@ struct s_1420994f0_0 *sub_1420994f0(struct s_1420994f0_0 *a1)
     v3 = a1->f0x4_32;
     if (v3 == a1->f0x0_32) {
         v4 = v3 >> 1;
-        sub_1456ddd60(a1, (v3 > 1 ? v4 : 1) + v3, (uint8_t)v4);
+        ((void (*)(FD_ANYARGS))sub_1456ddd60)(a1, (v3 > 1 ? v4 : 1) + v3, (uint8_t)v4);
         v5 = a1->f0x4_32;
     } else {
         v5 = v3;
@@ -47,7 +47,7 @@ struct s_1420994f0_0 *sub_1420994f0(struct s_1420994f0_0 *a1)
     v8 = a1->f0x4_32;
     if (v8 == a1->f0x0_32) {
         v9 = v8 >> 1;
-        sub_1456ddd60(a1, (v8 > 1 ? v9 : 1) + v8, (uint8_t)v9);
+        ((void (*)(FD_ANYARGS))sub_1456ddd60)(a1, (v8 > 1 ? v9 : 1) + v8, (uint8_t)v9);
         v10 = a1->f0x4_32;
     } else {
         v10 = v8;

@@ -17,7 +17,7 @@ int32_t class_146517f10::vf14()
     local_18 = 0;
     local_20 = 0;
     if ((uint8_t)sub_140af4c40(v1, &local_18, &local_20) != 0 && (this->f0xd0_32 & 0x1fc0000) == 0x40000) {
-        if ((uint8_t)sub_14048d110(v1, local_18, local_20, (__clobbered_r9 & 0xffffffffffffff00) | 1) != 0) {
+        if ((uint8_t)sub_14048d110(v1, ((struct s_14048d110_1 *)(local_18)), local_20, (__clobbered_r9 & 0xffffffffffffff00) | 1) != 0) {
             this->f0x34f_8 = 1;
         }
     }

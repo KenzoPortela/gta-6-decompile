@@ -12,7 +12,7 @@ int8_t class_1466427e0::vf4()
     struct s_142104c80_33 *v4;
 
     v1 = sub_144eb0860();
-    v2 = *(uint8_t *)(sub_145073c10() + 3055);
+    v2 = *(uint8_t *)(((char *)(sub_145073c10())) + 3055);
     v3 = *(uint8_t *)(v1 + 341);
     if (this->f0x10_8 == 0) {
         v4 = (struct s_142104c80_33 *)sub_145073c10();

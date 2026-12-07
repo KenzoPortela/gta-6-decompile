@@ -1096,7 +1096,7 @@ L_b327:
         if (*(int32_u *)&g_1487ba1f8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
             sub_1455db8cc(&g_1487ba1f8);
             if (*(uint32_u *)&g_1487ba1f8 == -1) {
-                v260 = (struct s_141c8c100_0 *)sub_144d9c160(192, 8);
+                v260 = (struct s_141c8c100_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(192, 8);
                 if (v260 != NULL) {
                     sub_141c8c100(v260);
                 }
@@ -1113,7 +1113,7 @@ L_b327:
         if (*(int32_u *)&g_1487ba208 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
             sub_1455db8cc(&g_1487ba208);
             if (*(uint32_u *)&g_1487ba208 == -1) {
-                v262 = (struct s_145bb2080_0 *)sub_144d9c160(672, 4);
+                v262 = (struct s_145bb2080_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(672, 4);
                 if (v262 != NULL) {
                     sub_145bb2080(v262);
                 }
@@ -1130,7 +1130,7 @@ L_b327:
         if (*(int32_u *)&g_1487ba218 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
             sub_1455db8cc(&g_1487ba218);
             if (*(uint32_u *)&g_1487ba218 == -1) {
-                v264 = (struct s_145ede930_0 *)sub_144d9c160(52, 4);
+                v264 = (struct s_145ede930_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(52, 4);
                 if (v264 != NULL) {
                     sub_145ede930(v264);
                 }
@@ -1149,7 +1149,7 @@ L_b327:
     if (*(int32_u *)&g_1487ba228 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
         sub_1455db8cc(&g_1487ba228);
         if (*(uint32_u *)&g_1487ba228 == -1) {
-            v266 = (struct s_1435581c0_0 *)sub_144d9c160(136, 4);
+            v266 = (struct s_1435581c0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(136, 4);
             if (v266 != NULL) {
                 sub_1435581c0(v266);
             }

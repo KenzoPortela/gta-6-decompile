@@ -11,17 +11,17 @@ struct class_1461a2120 *class_1461a8170::vf0(uint32_t a2)
 {
     struct class_1461a2120 *v1;
 
-    v1 = (void *)this - 16;
-    v1->vt = (void *)&g_1461a7f60;
-    *(ptr_u *)((void *)this - 8) = (void *)&g_1461a8160;
-    this->vt = (void *)&g_1461a8170;
+    v1 = ((struct class_1461a2120 *)(((char *)((void *)this)) - 16));
+    v1->vt = ((struct class_1461a2120_vtbl *)((void *)&g_1461a7f60));
+    *(ptr_u *)(((char *)((void *)this)) - 8) = (void *)&g_1461a8160;
+    this->vt = ((struct class_1461a8170_vtbl *)((void *)&g_1461a8170));
     this->f0x8_64 = (uint64_t)&g_1461a8180;
     this->f0x10_64 = (uint64_t)&g_1461a8190;
     this->f0x18_64 = (uint64_t)&g_1461a81a0;
-    sub_144fb0750(this->f0x168_64);
+    sub_144fb0750(((void *)(this->f0x168_64)));
     ((struct class_1461a2120 *)(v1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(v1, 136);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 136);
     }
     return v1;
 }

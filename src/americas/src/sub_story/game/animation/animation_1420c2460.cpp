@@ -16,7 +16,7 @@ uint64_t class_1465ca040::vf1(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v1 = (struct s_1420c2460_32 *)sub_144d9f7c0(v1->f0x9c_32);
         if (v1 != NULL) {
-            v1 = *(ptr_u *)((void *)v1 + 7856);
+            v1 = ((struct s_140001440_32 *)(*(ptr_u *)(((char *)((void *)v1)) + 7856)));
             if (v1 != NULL) {
                 v2 = *(uint32_u *)&g_147c24d48;
                 v3 = v2 + 1;

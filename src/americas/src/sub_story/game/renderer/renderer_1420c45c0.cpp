@@ -17,12 +17,12 @@ uint64_t class_1465c78c0::vf6()
     uint8_t local_1a;
     uint8_t local_19;
 
-    v1 = *(uint32_u *)(sub_144db7a60(this->f0x10_64) + 156);
-    v2 = sub_144d9f7c0(v1);
+    v1 = *(uint32_u *)(((char *)(sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64))))) + 156);
+    v2 = ((uint64_t)(sub_144d9f7c0(v1)));
     if (v2 != 0) {
         v2 = sub_144e6ea40(v1);
         if (v2 != 0) {
-            v3 = (struct s_140264ac0_0 *)sub_144e6e9f0(v2);
+            v3 = (struct s_140264ac0_0 *)sub_144e6e9f0(((void *)(v2)));
             local_19 = 0;
             sub_140264ac0(v3, 0x35104be48, &local_19, 10);
             local_1a = 0;

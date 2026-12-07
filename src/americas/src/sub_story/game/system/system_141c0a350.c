@@ -66,5 +66,5 @@ void sub_141c0a350(struct s_141c0a350_0 *a1)
     if (v13 != 0) {
         sub_144d9c130(v13);
     }
-    sub_144d9c130(a1, 176); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 176); return;
 }

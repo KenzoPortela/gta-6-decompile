@@ -39,7 +39,7 @@ int8_t sub_14226ead0(struct s_14226ead0_0 *a1, void *a2)
         v2 = (void *)v1->f0x18_64;
         v3 = VCALL(v2, 0)(v2, 0x20dae4b4);
         if ((uint8_t)v3 != 0) {
-            *(uint128_t *)a2 = *(uint128_t *)(v2 + 32);
+            *(uint128_t *)a2 = *(uint128_t *)(((char *)(v2)) + 32);
             return 1;
         }
     }

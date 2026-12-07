@@ -10,7 +10,7 @@ struct s_142031c90_16 *sub_142031c90(uint128_t a1)
     uint128_t v2;
     v256_t v3, v4;
 
-    v1 = (struct s_142031c90_16 *)sub_144e333d0(1008, 0, 8, 0,   &v2);
+    v1 = (struct s_142031c90_16 *)((void * (*)(FD_ANYARGS))sub_144e333d0)(1008, 0, 8, 0,   &v2);
     if (v1 != NULL) {
         v3 = concat256_128(v2, a1);
         v4 = v_eq32x8(v3, v3);

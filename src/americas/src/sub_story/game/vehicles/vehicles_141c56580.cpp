@@ -67,7 +67,7 @@ int32_t class_146670a50::vf27(uint32_t a2, uint32_t a3)
             if (a3 != 0) {
                 return 0;
             }
-            sub_14472f3f0(this->f0x10_64, this->f0x3e8_8);
+            sub_14472f3f0(((struct class_1462e6510 *)(this->f0x10_64)), this->f0x3e8_8);
             return 0;
         case 4:
             if (a3 == 2) {

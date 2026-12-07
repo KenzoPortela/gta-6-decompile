@@ -16,6 +16,6 @@ uint64_t class_14666b350::vf30()
         sub_140482540(v1);
         this->f0x170_64 = 0;
     }
-    sub_144d9c190((void *)this + 496);
-    return sub_1408ff6b0(this);
+    sub_144d9c190(((struct s_140003c80_0 *)(((char *)((void *)this)) + 496)));
+    return sub_1408ff6b0(((struct class_14632f570 *)(this)));
 }

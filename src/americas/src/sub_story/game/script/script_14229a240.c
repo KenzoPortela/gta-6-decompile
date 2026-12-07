@@ -76,7 +76,7 @@ uint64_t sub_14229a240(struct class_14619bac0 *a1, void *a2)
         if (v13 != 0) {
             ((fn_t)v13)(((uint64_t)v12 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v12, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v12, 104);
     }
     v14 = (struct s_14229a240_38 *)sub_144f97130(104);
     if (v14 != NULL) {

@@ -162,7 +162,7 @@ L_b10:
                     v38 = atomic_add32((uint64_t)&v37->f0x30_32, 0xffffffff);
                     if (v38 == 1) {
                         sub_144e3f350(v37);
-                        sub_144d9c130(v37, 64);
+                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v37, 64);
                     }
                 }
                 v36 = v36 + 8;

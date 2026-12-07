@@ -74,7 +74,7 @@ void sub_141da57e0(struct s_141da57e0_0 *a1)
                 v29 = v28 + 24;
                 *(uint32_u *)(v28 + 16) = v27;
                 *(uint128_u *)v29 = 0;
-                sub_141da5980(v29, v12 + 24, v27);
+                ((void (*)(FD_ANYARGS))sub_141da5980)(v29, v12 + 24, v27);
                 v2 = v2 - 1;
             continue_b9:
                 v10 = v10 + 1;

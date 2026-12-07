@@ -22,11 +22,11 @@ int8_t class_14661cc90::vf4(struct s_14004dc20_0 *a2)
     struct s_14014da20_0 *v10;
 
     v1 = (struct s_1420df0a0_32 *)sub_144e6ea00(a2, this->f0x10_32);
-    v2 = sub_144e6ea20(a2, this->f0x14_32);
+    v2 = ((uint64_t)(sub_144e6ea20(a2, this->f0x14_32)));
     if ((this->f0x19_8 & 1) == 0) {
         v3 = NULL;
     } else {
-        v3 = *(ptr_u *)&g_14ab56e38;
+        v3 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
     }
     v4 = v1 != NULL ? v1 : v3;
     if (v2 == 0 || v4 == NULL) {
@@ -52,7 +52,7 @@ int8_t class_14661cc90::vf4(struct s_14004dc20_0 *a2)
     } else if (v7 != NULL) {
         v10 = (struct s_14014da20_0 *)v7->f0x10e8_64;
         if (v10 != NULL) {
-            v9 = sub_14014da20(v10, 0, 0, 0);
+            v9 = ((uint64_t)(sub_14014da20(v10, 0, 0, 0)));
             if (v9 == v2) {
                 return 1;
             }

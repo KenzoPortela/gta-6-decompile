@@ -21,7 +21,7 @@ void class_146659830::sub_142107060(void *a2)
         *(uint64_u *)a2 = 0xffffffff00000000;
         return;
     }
-    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+    v3 = ((struct s_14000b5b0_33 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
     if (v3 == NULL) {
         *(uint64_u *)a2 = 0xffffffff00000000;
         return;

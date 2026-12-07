@@ -331,7 +331,7 @@ void sub_141c6d9b0(void *a1, void *a2, struct s_141c6d9b0_2 *a3, struct s_141c6d
                 v95 = as_f32(rsqrtss((uint32_t)v94));
                 v96 = sub_141a3bd50(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= as_f32((uint32_t)v94)), 0, 32) & insert128(v94, as_u32(f32_fma(f32_fma(v95 * v95 * as_f32((uint32_t)v94), -0.5f, 0.5f), v95, v95) * as_f32((uint32_t)v94)), 0, 32), v88, v89);
                 v97 = *(ptr_u *)*(uint64_u *)&local_591[9];
-                sub_140d613d0(v97,   &v98);
+                ((struct s_140d613d0_16 * (*)(FD_ANYARGS))sub_140d613d0)(v97,   &v98);
                 v99 = (uint32_t)v24 + 1;
                 *(float_u *)&local_518[96] = f32_max_x86(0.0f, v90 - (as_f32((uint32_t)v96) + (v91 + as_f32((uint32_t)v98))));
                 v100 = *(v256_u *)local_518;

@@ -101,7 +101,7 @@ int32_t sub_1420249d0(struct class_146404bd0 *a1, void *a2)
         if (v15->f0x14b4_8 != 1) {
             return v2;
         }
-        sub_141453960(v15,   &v16);
+        ((void (*)(FD_ANYARGS))sub_141453960)(v15,   &v16);
         if (!(as_f32((uint32_t)v16) > 3.0f)) {
             return v2;
         }

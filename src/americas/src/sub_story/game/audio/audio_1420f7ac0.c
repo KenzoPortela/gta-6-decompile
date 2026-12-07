@@ -38,7 +38,7 @@ void sub_1420f7ac0(struct s_1420f7ac0_0 *a1)
         v7 = (void *)a1 + 2516;
         sub_144ef0d70(v7, v6 * 0.0015f, v6 * 0.00075f);
         v8 = a1->f0x9dc_f32;
-        sub_145123bd0(v7, v2, *(uint32_u *)&g_14abbef40,   &v9);
+        ((int8_t (*)(FD_ANYARGS))sub_145123bd0)(v7, v2, *(uint32_u *)&g_14abbef40,   &v9);
         if (v8 > as_f32((uint32_t)v9)) {
             if (0.3f >= as_f32((uint32_t)v2)) {
                 v10 = a1->f0xa78_f32;

@@ -14,7 +14,7 @@
 struct class_14652d5d0 *class_14652d5d0::ctor(struct s_1404e9720_34 *a2)
 {
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->ctor();
-    this->vt = (void *)&g_14652e540;
+    this->vt = ((struct class_14652d5d0_vtbl *)((void *)&g_14652e540));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
@@ -22,8 +22,8 @@ struct class_14652d5d0 *class_14652d5d0::ctor(struct s_1404e9720_34 *a2)
         this->f0x10_32 = 0;
     }
     this->f0x14_8 = 0;
-    sub_145072400((void *)this + 32, a2);
-    this->vt = (void *)&g_14652d5d0;
+    sub_145072400(((struct s_1400ff690_0 *)(((char *)((void *)this)) + 32)), a2);
+    this->vt = ((struct class_14652d5d0_vtbl *)((void *)&g_14652d5d0));
     this->f0x60_64 = 0;
     this->f0x68_32 = 0xffffffff;
     this->f0x6c_32 = (uint32_t)sub_144fd53c0() + 0xdbf37bff;

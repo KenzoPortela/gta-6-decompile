@@ -29,5 +29,5 @@ void sub_1422d65b0(struct s_1422d65b0_0 *a1)
             VCALL(v2, 3)(v2, 1);
         }
     }
-    sub_144d9c130(a1, 48); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 48); return;
 }

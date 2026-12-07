@@ -70,7 +70,7 @@ void sub_1422744b0(struct s_1422744b0_0 *a1, uint8_t a2)
         *(uint128_t *)v14 = local_d8;
         *(uint128_t *)(v14 + 16) = local_c8;
         *(v256_u *)(v14 + 32) = *(v256_u *)local_b8;
-        sub_14139e130(v14 + 64, local_98, __noarg);
+        ((struct s_14139e130_0 * (*)(FD_ANYARGS))sub_14139e130)(v14 + 64, local_98, __noarg);
         *(uint128_t *)(v14 + 80) = *(uint128_t *)&local_98[16];
         *(uint32_u *)&local_98[4] = 0;
         v15 = *(uint64_u *)&local_98[8];

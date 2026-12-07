@@ -25,7 +25,7 @@ uint64_t class_1461cda00::vf9()
     if ((uint8_t)(uint64_t)v2 == 0) {
         return (uint64_t)v2;
     }
-    v2 = *(ptr_u *)sub_14003b530(&g_14abcc4b8, v1);
+    v2 = *(ptr_u *)sub_14003b530(((struct class_146306520 *)(&g_14abcc4b8)), v1);
     if (v2 == NULL) {
         return (uint64_t)v2;
     }
@@ -40,17 +40,17 @@ uint64_t class_1461cda00::vf9()
     *(ptr_u *)&local_79[65] = (void *)sub_14237a930;
     *(ptr_u *)&local_79[73] = (void *)sub_1401167b0;
     *(ptr_u *)&local_79[81] = (void *)sub_140004380;
-    v4 = *(uint32_u *)(v2 + 12);
+    v4 = *(uint32_u *)(((char *)(v2)) + 12);
     if (v4 == 0) {
         v5 = (uint64_t)sub_140004380;
         v2 = (void *)((fn_t)v5)(v3);
         return (uint64_t)v2;
     }
-    v6 = *(ptr_u *)(v2 + 16);
+    v6 = *(ptr_u *)(((char *)(v2)) + 16);
     v7 = (uint64_t)v4 << 3;
     v8 = 0;
     do {
-        v9 = *(uint64_u *)(v6 + v8);
+        v9 = *(uint64_u *)(((char *)(v6)) + v8);
         if (v9 != 0) {
             v2 = (void *)((fn_t)*(uint64_u *)&local_79[65])(v3, v9);
         }

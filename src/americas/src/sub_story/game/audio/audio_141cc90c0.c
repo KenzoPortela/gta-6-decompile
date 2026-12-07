@@ -125,7 +125,7 @@ void sub_141cc90c0(void *a1, struct s_1411254c0_0 *a2, struct s_141cc90c0_2 *a3,
             local_168 = v22;
             local_188 = v20;
             if ((uint8_t)v21 == (uint8_t)sub_140c84c60(&local_168, &local_178, &local_188)) {
-                sub_1411254c0(a2,   &v23);
+                ((void (*)(FD_ANYARGS))sub_1411254c0)(a2,   &v23);
                 v24 = sub_1430a94d0(a2, v17);
                 v25 = *(uint128_t *)v10;
                 local_249 = v24;

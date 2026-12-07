@@ -19,16 +19,16 @@ void class_146187b40::ctor()
     struct s_142218b10_37 *v11;
     uint64_t v12, v13;
 
-    self->vt = (void *)&g_146187b40;
-    CloseHandle(self->f0x38_64);
+    self->vt = ((struct class_146187b40_vtbl *)((void *)&g_146187b40));
+    CloseHandle(((void *)(self->f0x38_64)));
     v1 = (struct s_142218b10_32 *)self->f0x138_64;
     if (v1 != NULL) {
         v2 = (struct s_142218b10_32 *)atomic_cas64((uint64_t)&self->f0x138_64, (uint64_t)v1, 0);
         v3 = v1 == v2;
         if ((uint64_t)v1 == (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
-            v4 = (void *)self + 280;
+            v4 = ((char *)((void *)self)) + 280;
             v5 = (struct s_142218b10_33 *)v1->f0x18_64;
-            for (; v5 != NULL; v5 = v5->f0x0_64) {
+            for (; v5 != NULL; v5 = ((struct s_142218b10_33 *)(v5->f0x0_64))) {
                 v6 = (struct s_142218b10_34 *)v5->f0x8_64;
                 if (v6 == v4 && (uint64_t)v6 != v5->f0x18_64) {
                     v5->f0x8_64 = v6->f0x10_64;

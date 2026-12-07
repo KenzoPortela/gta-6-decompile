@@ -33,7 +33,7 @@ uint64_t class_1465ae260::vf13()
     v5 = 0;
     do {
         v6 = (void *)v1->f0x330_64;
-        v7 = *(ptr_u *)(v6 + v5 + 16);
+        v7 = ((struct s_144a1dd30_0 *)(*(ptr_u *)(((char *)(v6)) + v5 + 16)));
         if (v7 != NULL) {
             v6 = (void *)sub_144a1dd30(v7);
         }

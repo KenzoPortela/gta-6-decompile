@@ -34,7 +34,7 @@ int32_t class_14626d670::vf86(struct s_1400016d0_33 *a2)
     if (v6 == 0x1ffff) {
         return 1;
     }
-    v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3));
+    v7 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3))));
     if (v7 == NULL) {
         return 1;
     }
@@ -50,7 +50,7 @@ int32_t class_14626d670::vf86(struct s_1400016d0_33 *a2)
     if (v10 == NULL) {
         return 1;
     }
-    v11 = (struct s_141f98e70_34 *)sub_144dd7540(*(uint32_u *)(v10 + (uint32_t)v6 * v7->f0x8_32 + 156));
+    v11 = (struct s_141f98e70_34 *)sub_144dd7540(*(uint32_u *)(((char *)(v10)) + (uint32_t)v6 * v7->f0x8_32 + 156));
     if (v4 != 0 && v11 != NULL) {
         v12 = v11->f0x898_64;
         if (v12 != 0) {
@@ -59,11 +59,11 @@ int32_t class_14626d670::vf86(struct s_1400016d0_33 *a2)
             }
         }
     }
-    v13 = sub_144de6230(v2);
+    v13 = ((uint64_t)(sub_144de6230(v2)));
     if (v11 != NULL && v13 != 0) {
         v14 = v11->f0x898_64;
         if (v14 != 0) {
-            if (sub_144de6230(v2) == v14) {
+            if (((uint64_t)(sub_144de6230(v2))) == v14) {
                 return 356;
             }
         }

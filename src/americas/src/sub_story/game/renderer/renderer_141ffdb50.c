@@ -67,7 +67,7 @@ void sub_141ffdb50(struct s_141ffdb50_0 *a1, uint32_t a2)
             v32 = v17 + 8;
             *(uint32_u *)(v30 + 16) = v29;
             *(uint128_u *)v31 = 0;
-            sub_1458f2590(v31, v32, (uint8_t)v29);
+            ((void (*)(FD_ANYARGS))sub_1458f2590)(v31, v32, (uint8_t)v29);
             *(uint8_t *)v16 = 128;
             *(uint32_u *)(v17 + 12) = 0;
             v33 = v17 + 16;

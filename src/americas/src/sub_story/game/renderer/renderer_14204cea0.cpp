@@ -33,7 +33,7 @@ int8_t class_1465ef440::vf4(struct s_14004dc20_0 *a2)
     if (this->f0x1a_8 == 1) {
         v3 = sub_1458bba00(v2->f0x8_64);
     } else {
-        v3 = sub_144feb630(v2, this->f0x18_8);
+        v3 = ((uint64_t)(sub_144feb630(v2, this->f0x18_8)));
     }
     v4 = (struct s_14204cea0_34 *)sub_144f1b9b0((uint16_t)v3);
     if (v4 != NULL) {

@@ -7,7 +7,7 @@ uint64_t class_1463f0f80::vf5()
 {
     uint64_t v1, v2;
 
-    v1 = sub_1450c9710(this->f0x8_8);
+    v1 = ((uint64_t)(sub_1450c9710(this->f0x8_8)));
     if (((*(uint8_t *)(v1 + 190) | *(uint8_t *)(v1 + 288)) & 1) == 0 || *(uint8_t *)(v1 + 185) != 0) {
         v2 = 0;
     } else {

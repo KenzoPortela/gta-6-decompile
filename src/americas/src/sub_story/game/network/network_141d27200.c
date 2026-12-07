@@ -26,7 +26,7 @@ int8_t sub_141d27200(struct s_141d27200_0 *a1, struct s_141d27200_1 *a2)
         do {
             v5 = *(ptr_u *)(v2 + (v4 << 3));
             if (v5->f0xd8_64 == v3 && v5->f0x1b8_8 == 0) {
-                sub_145a69f00(v5, a2,   &v6);
+                ((void (*)(FD_ANYARGS))sub_145a69f00)(v5, a2,   &v6);
                 return 1;
             }
             v4 = v4 + 1;
@@ -37,13 +37,13 @@ int8_t sub_141d27200(struct s_141d27200_0 *a1, struct s_141d27200_1 *a2)
     if ((uint8_t)sub_145a69970(v7, a1, a2) == 0) {
         sub_145a09f90(v7);
         sub_145a4e1b0(v7);
-        sub_144d9c130(v7, 192);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 192);
         return 0;
     }
     v8 = a1->f0x654_32;
     if (v8 == a1->f0x650_32) {
         v9 = v8 >> 1;
-        sub_145791040((void *)a1 + 1616, (v8 > 1 ? v9 : 1) + v8, (uint8_t)v9);
+        ((void * (*)(FD_ANYARGS))sub_145791040)((void *)a1 + 1616, (v8 > 1 ? v9 : 1) + v8, (uint8_t)v9);
         v10 = a1->f0x654_32;
     } else {
         v10 = v8;

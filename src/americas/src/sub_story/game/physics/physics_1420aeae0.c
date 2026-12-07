@@ -53,7 +53,7 @@ int8_t sub_1420aeae0(struct s_1420aeae0_0 *a1, uint8_t a2, uint8_t a3, struct s_
         }
     }
     if (a2 != 0) {
-        sub_1406e5a30((void *)v2 + 1600, local_48,   &v4);
+        ((uint64_t (*)(FD_ANYARGS))sub_1406e5a30)((void *)v2 + 1600, local_48,   &v4);
         if (-1000000.0f >= *(float_u *)&local_48[8]) {
             return 0;
         }

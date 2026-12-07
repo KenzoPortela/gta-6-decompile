@@ -27,7 +27,7 @@ uint64_t sub_141ff05d0(struct s_140754ea0_0 *a1, uint64_t a2, struct s_141ff05d0
         }
     }
     sub_141fc7af0(a3, 6);
-    v1 = sub_14062de50(a3,   &v2);
+    v1 = ((void * (*)(FD_ANYARGS))sub_14062de50)(a3,   &v2);
     if (as_f32((uint32_t)v2) > 0.0f) {
         v3 = sub_144e23920(a3->f0x9c_32);
         return sub_14191d9b0(a3, 0.0, (uint8_t)v3);

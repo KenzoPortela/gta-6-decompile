@@ -27,7 +27,7 @@ void class_14659d2d0::vf3(struct s_1405ef460_32 *a2)
         v3 = (uint32_t)(uint16_t)v2 << 2;
         v4 = (void *)sub_144f97130(v3);
         self->f0x8_64 = (uint64_t)v4;
-        memcpy(v4, a2->f0x20_64, v3); return;
+        memcpy(v4, ((void *)(a2->f0x20_64)), v3); return;
     }
     self->f0x8_64 = 0;
     return;

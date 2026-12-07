@@ -32,7 +32,7 @@ void sub_142307850(struct s_142307850_0 *a1, uint8_t a2)
         v5 = (uint64_t)(v3 >> 4) * 400 + *(uint64_u *)local_38 + (uint64_t)(v3 & 0xf) * 24;
         *(uint32_u *)(v5 + 16) = v4;
         *(ptr_u *)(v5 + 24) = v2;
-        v6 = (struct class_1461af030 *)sub_144f97130(24, (uint8_t)v4);
+        v6 = (struct class_1461af030 *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(24, (uint8_t)v4);
         if (v6 != NULL) {
             v6->f0x8_64 = 0x100000001;
             v6->vt = (void *)&g_1461af030;

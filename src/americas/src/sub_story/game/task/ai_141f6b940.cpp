@@ -13,8 +13,8 @@ struct class_1461ac550 *class_1461ac550::ctor(uint64_t a2, void *a3, struct s_14
     uint64_t v3;
 
     v1 = a5;
-    ((struct class_146635500 *)((struct class_146635500 *)this))->ctor(a2, a3, 0x40000);
-    this->vt = (void *)&g_1461ac550;
+    ((struct class_146635500 *)((struct class_146635500 *)this))->ctor(a2, ((uint64_t)(a3)), 0x40000);
+    this->vt = ((struct class_1461ac550_vtbl *)((void *)&g_1461ac550));
     this->f0x18_64 = (uint64_t)&g_1461ac7f0;
     a4->f0x18_64 = a4->f0x18_64 + 1;
     v2 = (struct s_141f6b940_3 *)this->f0x48_64;
@@ -22,7 +22,7 @@ struct class_1461ac550 *class_1461ac550::ctor(uint64_t a2, void *a3, struct s_14
         v3 = v2->f0x18_64;
         v2->f0x18_64 = v3 - 1;
         if (v3 == 1) {
-            sub_1402bd1e0(v2);
+            sub_1402bd1e0(((struct s_14025e3c0_34 *)(v2)));
         }
     }
     this->f0x48_64 = (uint64_t)a4;

@@ -24,7 +24,7 @@ int32_t class_1461cbf30::vf2(void *a2, void *a3, struct s_14127ac00_0 *a4)
     if (v1 == NULL) {
         v2 = 1;
     } else {
-        v3 = (uint8_t)sub_142383270(v1->f0x10_64, v1->f0x1c_32);
+        v3 = (uint8_t)sub_142383270(((void *)(v1->f0x10_64)), v1->f0x1c_32);
         local_44 = v3;
         if (this->f0x10_8 == 1) {
             local_44 = v3 ^ 1;
@@ -33,7 +33,7 @@ int32_t class_1461cbf30::vf2(void *a2, void *a3, struct s_14127ac00_0 *a4)
         *(uint32_u *)local_40 = 0;
         *(uint16_u *)&local_38[4] = 0xff00;
         *(uint16_u *)&local_40[4] = 0xff00;
-        v2 = (uint32_t)sub_14100c3a0(a4, VCALL(a3, 11)(a3), 0, local_40, &local_44, 1, 0, local_38);
+        v2 = (uint32_t)sub_14100c3a0(a4, VCALL(a3, 11)(a3), 0, ((struct s_140063cc0_0 *)(local_40)), ((uint64_t)(&local_44)), 1, 0, ((uint64_t)(local_38)));
     }
     return v2;
 }

@@ -21,7 +21,7 @@ void class_1466ccd50::vf4()
     uint8_t v8;
     uint64_t v9;
 
-    v1 = (struct s_1402f1ec0_0 *)sub_144dc2c90(this->f0x18_32, this->f0x20_64);
+    v1 = (struct s_1402f1ec0_0 *)sub_144dc2c90(this->f0x18_32, ((struct s_1414e0810_1 *)(this->f0x20_64)));
     if (v1 != NULL) {
         sub_1402f1ec0(v1);
     }
@@ -34,7 +34,7 @@ void class_1466ccd50::vf4()
     if (v4 == NULL) {
         v5 = v3;
     } else {
-        v6 = (struct s_142139530_34 *)sub_1408835d0(v4->f0x8_64, v4->f0x78_64);
+        v6 = (struct s_142139530_34 *)sub_1408835d0(v4->f0x8_64, ((struct class_146628a10 *)(v4->f0x78_64)));
         if (v6 == NULL) {
             v5 = v3;
         } else {
@@ -50,7 +50,7 @@ void class_1466ccd50::vf4()
     }
     v9 = sub_144e24670(v5);
     if (v9 != 0) {
-        sub_1419b5530(v9 + 3272);
+        sub_1419b5530(((struct s_1408a3b40_0 *)(v9 + 3272)));
         v2 = (struct s_142139530_32 *)this->f0x8_64;
     }
     sub_1404f0b00(57, v2); return;

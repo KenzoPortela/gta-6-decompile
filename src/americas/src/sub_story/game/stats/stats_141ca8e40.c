@@ -202,7 +202,7 @@ void sub_141ca8e40(struct s_141ca8e40_0 *a1, struct class_1466998a0 *a2)
     v42 = (struct class_1466998a0 *)local_3a0;
     v43 = (struct s_141ca8e40_38 *)sub_144f62e80(*(uint64_u *)(v42->f0x3b30_64 + 8));
     v44 = *(ptr_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152);
-    sub_1418df550(v43->f0x30_64, *(uint64_u *)(v44 + ((uint64_t)*(uint8_t *)(v44 + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 32,   &v45);
+    ((void (*)(FD_ANYARGS))sub_1418df550)(v43->f0x30_64, *(uint64_u *)(v44 + ((uint64_t)*(uint8_t *)(v44 + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 32,   &v45);
     v46 = (uint32_t)v45;
     v47 = v_shuffle32x4(v46, v46, 0, 0, 0, 0);
     v48 = *(uint32_u *)(sub_144f62e80(*(uint64_u *)(v42->f0x3b30_64 + 8)) + 56);

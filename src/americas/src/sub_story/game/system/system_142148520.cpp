@@ -22,8 +22,8 @@ void class_146711e40::vf42(struct s_14023f840_40 *a2, uint32_t a3)
     if (a3 != 0) {
         return;
     }
-    v1 = (void *)this + 80;
-    sub_145227d00(v1, &local_40);
+    v1 = ((char *)((void *)this)) + 80;
+    sub_145227d00(((struct s_1403805c0_0 *)(v1)), &local_40);
     v2 = (void *)local_40;
     if (v2 == NULL) {
         return;
@@ -31,8 +31,8 @@ void class_146711e40::vf42(struct s_14023f840_40 *a2, uint32_t a3)
     if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   != 20) {
         return;
     }
-    if ((uint8_t)sub_14503fa60(v1, 20) != 0) {
-        sub_145100600(v1, &local_48);
+    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v1)), 20) != 0) {
+        sub_145100600(((struct s_1403805c0_0 *)(v1)), &local_48);
         v3 = (struct s_140a1ad40_0 *)local_48;
         if (v3 != NULL) {
             sub_140a1ad40(v3, 0);

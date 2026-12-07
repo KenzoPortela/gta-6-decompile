@@ -13,7 +13,7 @@ void sub_141fef840(struct class_1465007f0 *a1)
     void *v4, *v8, *v9;
     uint64_t v6, v7, v10;
 
-    v1 = *(uint32_u *)(((struct class_1465007f0 *)(a1))->vf5() + 4) - 1;
+    v1 = *(uint32_u *)(((char *)(((struct class_1465007f0 *)(a1))->vf5())) + 4) - 1;
     if (v1 > -1) {
         v2 = v1;
         for (;;) {
@@ -29,14 +29,14 @@ void sub_141fef840(struct class_1465007f0 *a1)
         v6 = (uint64_t)v5 << 5;
         v7 = 0;
         do {
-            v8 = v4 + v7;
-            *(uint32_u *)(v8 + 12) = 0;
-            v9 = v8 + 16;
+            v8 = ((char *)(v4)) + v7;
+            *(uint32_u *)(((char *)(v8)) + 12) = 0;
+            v9 = ((char *)(v8)) + 16;
             v10 = *(uint64_u *)v9;
             if (v10 != 0) {
                 sub_144d9c130(v10);
             }
-            *(uint32_u *)(v8 + 8) = 0;
+            *(uint32_u *)(((char *)(v8)) + 8) = 0;
             *(uint64_u *)v9 = 0;
             v7 = v7 + 32;
         } while (v6 != v7);
@@ -44,7 +44,7 @@ void sub_141fef840(struct class_1465007f0 *a1)
     }
     a1->f0x174_32 = 0;
     if (v4 != NULL) {
-        sub_144d9c130(v4);
+        sub_144d9c130(((uint64_t)(v4)));
     }
     a1->f0x178_64 = 0;
     a1->f0x170_32 = 0;

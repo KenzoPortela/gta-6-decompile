@@ -30,7 +30,7 @@ void sub_141d27140(struct s_141d27140_0 *a1)
             v4 = v3 + 1;
             *(uint32_u *)local_50 = v4;
             *(uint64_u *)&local_50[8] = v2;
-            v5 = sub_14199c560(a1, (uint8_t)v4);
+            v5 = ((uint128_t (*)(FD_ANYARGS))sub_14199c560)(a1, (uint8_t)v4);
             v6 = *(ptr_u *)&g_14ab73228;
             *(double_u *)&local_50[16] = as_f64((uint64_t)v5) + a1->f0x468_f64;
             if ((uint8_t)sub_145ab6930(v6, local_50) != 0) {

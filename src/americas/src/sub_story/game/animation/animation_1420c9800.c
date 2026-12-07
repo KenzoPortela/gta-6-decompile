@@ -37,7 +37,7 @@ void sub_1420c9800(struct s_1420c9800_0 *a1, void *a2, uint64_t a3)
                 v5 = atomic_add32((uint64_t)&v4->f0x30_32, 0xffffffff);
                 if (v5 == 1) {
                     sub_144e3f350(v4);
-                    sub_144d9c130(v4, 64);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 64);
                 }
             }
             v3 = v3 + 8;
@@ -104,7 +104,7 @@ void sub_1420c9800(struct s_1420c9800_0 *a1, void *a2, uint64_t a3)
                                 v31 = atomic_add32((uint64_t)&v30->f0x30_32, 0xffffffff);
                                 if (v31 == 1) {
                                     sub_144e3f350(v30);
-                                    sub_144d9c130(v30, 64);
+                                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v30, 64);
                                 }
                             continue_b17:
                                 *(ptr_u *)v28 = v17;

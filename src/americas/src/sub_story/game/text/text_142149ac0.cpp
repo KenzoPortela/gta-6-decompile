@@ -11,7 +11,7 @@ void class_14670c880::vf13()
     uint64_t local_10;
 
     if ((this->f0x88_8 & 8) != 0) {
-        sub_145227d00((void *)this + 80, &local_10);
+        sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_10);
         v1 = (struct s_142149ac0_32 *)local_10;
         if (v1 != NULL) {
             if (((uint32_t (*)(FD_ANYARGS))VCALL(v1, 6))(v1)   == 4) {

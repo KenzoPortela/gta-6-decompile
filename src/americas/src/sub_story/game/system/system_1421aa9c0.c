@@ -649,7 +649,7 @@ void sub_1421aaf90(struct s_1421aaf90_0 *a1, void *a2, void *a3, uint128_t a4, u
                             v126 = (struct s_1421aaf90_32 *)a1->f0x100_64;
                             if (v126 != NULL) {
                                 VCALL(v126, 0)(v126, 0);
-                                sub_14087ea40(a1->f0x100_64,   &v124);
+                                ((void (*)(FD_ANYARGS))sub_14087ea40)(a1->f0x100_64,   &v124);
                                 a1->f0x100_64 = 0;
                             }
                         }
@@ -1425,7 +1425,7 @@ int8_t sub_1421ad3a0(struct s_1421ad3a0_0 *a1, struct s_142179cd0_0 *a2, uint64_
     v26 = *(ptr_u *)v25;
     if (v26 != NULL) {
         VCALL(v26, 0)(v26, 0);
-        sub_14087ea40(*(uint64_u *)v25,   &v21);
+        ((void (*)(FD_ANYARGS))sub_14087ea40)(*(uint64_u *)v25,   &v21);
         *(uint64_u *)v25 = 0;
         v19 = (void *)a1->f0x48_64;
     }

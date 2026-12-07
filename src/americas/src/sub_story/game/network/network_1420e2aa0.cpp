@@ -40,7 +40,7 @@ int8_t class_146616290::vf4(struct s_14004dc20_0 *a2)
         v6 = (int64_t)v5 - 1;
         v7 = 0;
         for (;;) {
-            v8 = (uint32_t)*(uint16_u *)((void *)v4 + (v7 << 2) + 850) << 16;
+            v8 = (uint32_t)*(uint16_u *)(((char *)((void *)v4)) + (v7 << 2) + 850) << 16;
             v9 = v8 == 0x120000;
             v10 = v9;
             if (v9) {

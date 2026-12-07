@@ -29,11 +29,11 @@ int32_t class_1463a3790::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    sub_144ee9d60(local_568, v1);
+    sub_144ee9d60(((struct s_144ee9d60_0 *)(local_568)), v1);
     if ((uint8_t)sub_144ee9de0(*(uint64_u *)local_568, *(uint32_u *)&local_568[20]) == 0) {
         return 0;
     }
-    sub_140acc3f0(local_568, local_7a8, 0);
+    sub_140acc3f0(((struct s_140acc3f0_0 *)(local_568)), ((struct s_1404610f0_1 *)(local_7a8)), 0);
     v2 = *(uint32_u *)&local_7a8[276];
     v3 = *(uint32_u *)&local_7a8[272] != 0;
     v4 = (v2 != 0) & v3;
@@ -41,7 +41,7 @@ int32_t class_1463a3790::vf4(struct s_14004dc20_0 *a2)
         v5 = v3;
         return ((uint64_t)local_7a8 & 0xffffffffffffff00) | (v4 & v5);
     }
-    v6 = *(uint128_t *)((void *)this + 32);
+    v6 = *(uint128_t *)(((char *)((void *)this)) + 32);
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v6, 0)) & 7) != 0) {
         v7 = this->f0x30_f32;
         if (v7 > -1.0f) {
@@ -68,9 +68,9 @@ int32_t class_1463a3790::vf4(struct s_14004dc20_0 *a2)
     }
     if (this->f0x40_64 != 0) {
         memcpy(&local_678, a2, 264);
-        v13 = sub_1451f53e0(v2);
-        sub_144ed0120(&local_678, this->f0x38_32, v13);
-        v12 = sub_14519fae0(this->f0x40_64, &local_678);
+        v13 = ((uint64_t)(sub_1451f53e0(v2)));
+        sub_144ed0120(&local_678, this->f0x38_32, ((void *)(v13)));
+        v12 = sub_14519fae0(((struct class_146600350 *)(this->f0x40_64)), ((struct s_1400704c0_1 *)(&local_678)));
         if ((uint8_t)v12 == 0) {
             v5 = 0;
             return ((uint64_t)local_7a8 & 0xffffffffffffff00) | (v4 & v5);

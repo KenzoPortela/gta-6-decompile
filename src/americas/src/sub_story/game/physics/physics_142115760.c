@@ -22,7 +22,7 @@ void *sub_142115760(struct s_140468ae0_0 *a1, struct s_142115760_1 *a2)
     if (*(uint8_t *)v2 == 1) {
         a2->f0xc_32 = v1->f0x4_32;
         v3 = *(uint32_u *)sub_145250ed0(*(uint64_u *)&g_149e49748, a1, a2);
-        return sub_1406edf20(a2, v3, 1);
+        return ((void * (*)(FD_ANYARGS))sub_1406edf20)(a2, v3, 1);
     }
     return v2;
 }

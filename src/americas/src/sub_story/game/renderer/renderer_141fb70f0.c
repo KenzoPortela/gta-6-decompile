@@ -52,7 +52,7 @@ int32_t sub_141fb70f0(struct s_141fb70f0_0 *a1)
     v11 = v10->f0x30_32;
     v12 = *(uint32_u *)(v10->f0x28_64 + (v2 << 2));
     v13 = v12 >> 17;
-    v14 = (struct s_141fb70f0_37 *)sub_144da10f0(*(uint32_u *)(((((v1 >> 22) ^ (v13 & 0x3ff)) | ((v12 & v11) ^ v11)) != 0 ? 0 : v10->f0x8_32 * (uint32_t)v2 + v10->f0x0_64) + 156), (uint8_t)v13);
+    v14 = (struct s_141fb70f0_37 *)((uint64_t (*)(FD_ANYARGS))sub_144da10f0)(*(uint32_u *)(((((v1 >> 22) ^ (v13 & 0x3ff)) | ((v12 & v11) ^ v11)) != 0 ? 0 : v10->f0x8_32 * (uint32_t)v2 + v10->f0x0_64) + 156), (uint8_t)v13);
     if (v9 == NULL) {
         v15 = 0;
     } else {

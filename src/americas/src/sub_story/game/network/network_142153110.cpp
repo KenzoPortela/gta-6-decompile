@@ -26,48 +26,48 @@ struct s_140057c80_38 *class_146725b40::vf6(struct s_140003fc0_0 *a2)
     struct s_142153110_16 *v15;
 
     sub_1408a9fb0(a2, 11);
-    sub_1408a9d80(a2, 0, 0,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 0, 0,   &v1);
     v1->f0x1c_32 = 0x6686685c;
     v2 = this->f0x335_8;
-    sub_1408a9d80(a2, 1, 3,   &v3);
+    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 1, 3,   &v3);
     if ((v2 & 1) == 0) {
         v3->f0x38_32 = 0x2b3fa955;
         v3->f0x10_16 = 4;
-        sub_1408a9d80(a2, 2, 3,   &v4);
+        ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 2, 3,   &v4);
         v4->f0x38_64 = 0x2b3fa95534c53e77;
         v4->f0x40_8 = v4->f0x40_8 | 1;
-        sub_1408a9d80(a2, 7, 2,   &v5);
+        ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 7, 2,   &v5);
         v5->f0x24_32 = 0xa49bbd43;
         v5->f0x10_16 = 3;
-        sub_1408a9d80(a2, 8, 2,   &v6);
+        ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 8, 2,   &v6);
         v6->f0x24_32 = 0xb35aba83;
         v6->f0x10_16 = 3;
-        sub_1408a9d80(a2, 9, 0,   &v7);
+        ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 9, 0,   &v7);
         v7->f0x1c_32 = 0xa49bbd43;
-        sub_1408a9d80(a2, 10, 0,   &v8);
+        ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 10, 0,   &v8);
         v8->f0x1c_32 = 0xb35aba83;
     } else {
         v3->f0x38_32 = 0xa54d1d66;
         v3->f0x10_16 = 6;
-        sub_1408a9d80(a2, 2, 3,   &v9);
+        ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 2, 3,   &v9);
         v9->f0x38_32 = 0x34c53e77;
         v9->f0x10_16 = 4;
-        sub_1408a9d80(a2, 7, 3,   &v10);
+        ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 7, 3,   &v10);
         v10->f0x38_32 = 0xa49bbd43;
         v10->f0x10_16 = 5;
-        sub_1408a9d80(a2, 8, 3,   &v11);
+        ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 8, 3,   &v11);
         v11->f0x38_32 = 0xb35aba83;
         v11->f0x10_16 = 5;
     }
-    sub_1408a9d80(a2, 3, 2,   &v12);
+    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 3, 2,   &v12);
     v12->f0x24_32 = 0x3ec3bb37;
     v12->f0x10_16 = 3;
-    sub_1408a9d80(a2, 4, 2,   &v13);
+    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 4, 2,   &v13);
     v13->f0x24_32 = 0xafce3373;
     v13->f0x10_16 = 3;
-    sub_1408a9d80(a2, 5, 0,   &v14);
+    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 5, 0,   &v14);
     v14->f0x1c_32 = 0x3ec3bb37;
-    sub_1408a9d80(a2, 6, 0,   &v15);
+    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 6, 0,   &v15);
     v15->f0x1c_32 = 0xafce3373;
     return v15;
 }

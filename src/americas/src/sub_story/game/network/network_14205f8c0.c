@@ -43,7 +43,7 @@ int32_t sub_14205f8c0(struct s_1450718c0_0 *a1, void *a2)
             v10 = *(float_u *)&g_14abbe218;
             if (!(v10 * v10 > f32_fma(as_f32((uint32_t)v9), as_f32((uint32_t)v9), as_f32((uint32_t)v8) * as_f32((uint32_t)v8)))) {
                 v11 = v8 ^ u128(0x8000000080000000, 0x8000000080000000);
-                sub_140be3690(  &v12);
+                ((void (*)(FD_ANYARGS))sub_140be3690)(  &v12);
                 v13 = atan2f(v9 ^ u128(0x8000000080000000, 0x8000000080000000), v11);
                 v14 = as_f32((uint32_t)v13) + as_f32((uint32_t)v12);
                 v15 = v_select32x4(insert128(v13, (uint32_t)-(int32_t)(v14 <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v14 + 3.1415927f), insert128(v13, as_u32(v14), 0, 32), insert128(v13, as_u32(v14 + 6.2831855f), 0, 32)), insert128(v13, as_u32(v14 + -6.2831855f), 0, 32));

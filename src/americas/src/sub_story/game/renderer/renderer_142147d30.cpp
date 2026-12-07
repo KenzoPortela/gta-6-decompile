@@ -20,8 +20,8 @@ uint64_t class_1467065b0::vf44()
     v6 = sub_14544ed30((uint32_t)v5, 1024);
     v7 = sub_14544ed30((uint32_t)v6, 2048);
     this->f0x80_32 = this->f0x80_32 | (uint32_t)v7;
-    sub_140c92be0(this, 1);
-    v8 = sub_145227d00((void *)this + 80, &local_18);
+    sub_140c92be0(((struct class_146707380 *)(this)), 1);
+    v8 = sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_18);
     v9 = (struct s_142147d30_32 *)local_18;
     if (v9 != NULL) {
         v8 = VCALL(v9, 17)(v9);

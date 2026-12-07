@@ -34,8 +34,8 @@ int32_t class_1465a5750::vf29()
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 47))(v1)   != 0) {
             v2 = (struct s_140e76d90_0 *)VCALL(v1, 52)(v1);
             if (v2 != NULL) {
-                sub_140e76d90(v2, &local_48);
-                ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf137(&local_48);
+                sub_140e76d90(v2, ((struct s_14055a920_0 *)(&local_48)));
+                ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf137(((struct s_1409027d0_1 *)(&local_48)));
             }
         }
     }
@@ -46,12 +46,12 @@ int32_t class_1465a5750::vf29()
             v5 = (struct s_1420ae9e0_34 *)sub_144ecfea0(v4);
             v6 = v5->f0x10_32;
             local_28 = *(uint128_t *)v5;
-            sub_144edcc50(&local_28, v6, 1,   &v7);
+            ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_28, v6, 1,   &v7);
             local_48 = v7;
             v8 = (struct s_1420ae9e0_35 *)sub_145033e90(v4);
             v9 = v8->f0x10_32;
             local_38 = *(uint128_t *)v8;
-            sub_144edcc50(&local_38, v9, 1,   &v10);
+            ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_38, v9, 1,   &v10);
             v11 = as_f32((uint32_t)sub_14461be50(&local_48, v10, 2.0f));
             if (!f32_unordered(v11, v11)) {
                 v4->f0x1654_f32 = v11;

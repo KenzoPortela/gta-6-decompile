@@ -75,7 +75,7 @@ void sub_141c886d0(void *a1, struct s_141c886d0_1 *a2, struct s_141c886d0_2 *a3)
             *(uint32_u *)&local_88[44] = v3;
             v4 = a2->f0x164_16;
             v5 = (((uint64_t)(a2->f0x8c_16 - (uint32_t)v4) << 3) + 15) & 0xfffffffffffffff0;
-            __chkstk((uint8_t)v4);
+            ((void (*)(FD_ANYARGS))__chkstk)((uint8_t)v4);
             v6 = (uint64_t)local_108 - v5;
             v7 = a3->f0x8_32;
             *(uint64_u *)&local_88[24] = v6;

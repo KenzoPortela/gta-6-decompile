@@ -19,7 +19,7 @@ struct s_14225df00_0 *sub_14225dd10(struct s_14225df00_0 *a1, uint32_t a2)
 {
     sub_14225df00(a1);
     if (a2 != 0) {
-        sub_144d9c130(a1, 112);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 112);
     }
     return a1;
 }

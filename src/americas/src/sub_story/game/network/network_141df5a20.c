@@ -31,7 +31,7 @@ void sub_141df5a20(struct s_141df5a20_0 *a1)
             if (v8 != 0) {
                 sub_144d9c130(v8);
             }
-            sub_144d9c130(v7, 32);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 32);
             v4 = v4 - 1;
             v7 = v9;
         } while (v7 != NULL);

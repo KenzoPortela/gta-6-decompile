@@ -8,7 +8,7 @@ struct s_1423ce670_16 *sub_1423ce670(void)
     struct s_1423ce670_16 *v1;
     uint128_t v2;
 
-    v1 = (struct s_1423ce670_16 *)sub_144d9c160(64, 16);
+    v1 = (struct s_1423ce670_16 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(64, 16);
     if (v1 != NULL) {
         __unknown("unlifted vcvtps2ph",   0.0,   &v2);
         *(v256_u *)((void *)v1 + 28) = v256(0, 0, 0, 0);

@@ -18,18 +18,18 @@ void sub_1420ca070(void *a1)
 
     v1 = *(uint32_u *)a1;
     if (v1 == 0) {
-        *(uint32_u *)(a1 + 4) = 0;
+        *(uint32_u *)(((char *)(a1)) + 4) = 0;
         return;
     }
     v2 = (uint64_t)a1 + (uint64_t)v1 * 1040 + 16;
-    v3 = a1 + 40;
+    v3 = ((struct class_14669e990 *)(((char *)(a1)) + 40));
     v4 = a1;
-    v5 = a1 + 16;
+    v5 = ((char *)(a1)) + 16;
     do {
         v6 = 16;
         v7 = v3;
         do {
-            v8 = v4 + v6;
+            v8 = ((char *)(v4)) + v6;
             if (sub_overflow_s8(0, *(uint8_t *)v8)) goto continue_b4;
             *(uint8_t *)v8 = 128;
             v7->f0x0_64 = (uint64_t)&g_14669e990;
@@ -51,15 +51,15 @@ void sub_1420ca070(void *a1)
                 }
             }
             v7->f0x0_64 = (uint64_t)&g_146209118;
-            sub_144faf870(v7);
+            sub_144faf870(((struct class_146209118 *)(v7)));
         continue_b4:
             v6 = v6 + 1;
-            v7 = (void *)v7 + 64;
+            v7 = ((struct class_14669e990 *)(((char *)((void *)v7)) + 64));
         } while (v6 != 32);
-        v5 = v5 + 1040;
-        v3 = (void *)v3 + 1040;
-        v4 = v4 + 1040;
+        v5 = ((char *)(v5)) + 1040;
+        v3 = ((struct class_14669e990 *)(((char *)((void *)v3)) + 1040));
+        v4 = ((char *)(v4)) + 1040;
     } while ((uint64_t)v5 != v2);
-    *(uint32_u *)(a1 + 4) = 0;
+    *(uint32_u *)(((char *)(a1)) + 4) = 0;
     return;
 }

@@ -21,7 +21,7 @@ void class_146396e20::vf1(struct s_141d0a970_1 *a2)
     }
     v2 = (struct s_141d0a970_32 *)a2->f0x8_64;
     sub_1408fa480(v2, &local_24);
-    if ((uint8_t)sub_141046ed0(*(uint64_u *)&g_14a922bd8, local_24) != 0) {
+    if ((uint8_t)sub_141046ed0(((struct class_146395130 *)(*(uint64_u *)&g_14a922bd8)), local_24) != 0) {
         v3 = (void *)this->f0x8_64;
         v4 = a2->f0x10_32;
         if (v4 != ((uint32_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3)) {

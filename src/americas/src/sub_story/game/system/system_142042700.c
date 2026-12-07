@@ -34,7 +34,7 @@ void sub_142042700(struct s_142042700_0 *a1)
                 }
             } else {
                 sub_1436d2070(v6);
-                sub_144d9c130(v6, 176);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 176);
                 v7 = (void *)(a1->f0x7cb8_64 + v5);
                 memmove(v7 - 8, v7, v4 + ((uint64_t)a1->f0x7cb4_32 << 3));
                 a1->f0x7cb4_32 = a1->f0x7cb4_32 - 1;

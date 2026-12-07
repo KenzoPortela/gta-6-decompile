@@ -19,7 +19,7 @@ void class_1465b7d70::sub_1420b96e0()
         if (v2 == NULL) {
             v1 = 0;
         } else if (*(uint8_t *)v2 == 1) {
-            v3 = sub_144e761d0();
+            v3 = ((uint64_t)(sub_144e761d0()));
             v1 = (*(uint8_t *)(v3 + 1015) ^ 1) | ((*(uint8_t *)(v3 + 1014) & 0x60) == 0);
         } else {
             v1 = 0;

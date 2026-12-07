@@ -16,15 +16,15 @@ uint64_t class_146530bd0::vf5(uint64_t a2, struct s_1406d6e90_2 *a3)
         return v1;
     }
     v2 = (void *)this->f0x28_64;
-    v3 = v2 + ((uint64_t)v1 << 2);
+    v3 = ((char *)(v2)) + ((uint64_t)v1 << 2);
     for (;;) {
         v4 = (struct s_1406d6e90_0 *)sub_1406d6e40(*(uint32_u *)v2);
         if (v4 == NULL) {
-            v2 = v2 + 4;
+            v2 = ((char *)(v2)) + 4;
             if (v2 == v3) break;
         } else {
-            v4 = (struct s_1406d6e90_0 *)sub_1406d6e90(v4, a2, a3);
-            v2 = v2 + 4;
+            v4 = (struct s_1406d6e90_0 *)sub_1406d6e90(v4, ((void *)(a2)), a3);
+            v2 = ((char *)(v2)) + 4;
             if (((v2 == v3) | (uint8_t)(uint64_t)v4) != 0) break;
         }
     }

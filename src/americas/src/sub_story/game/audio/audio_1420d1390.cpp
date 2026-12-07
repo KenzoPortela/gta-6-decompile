@@ -22,14 +22,14 @@ void class_1465f7880::vf15()
         if (v4 == NULL) {
             v3 = NULL;
         } else {
-            v3 = (struct s_144de2690_0 *)(v1 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(v4 + v2 * 0x8ad0 + 0x8ab8));
+            v3 = (struct s_144de2690_0 *)(v1 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(((char *)(v4)) + v2 * 0x8ad0 + 0x8ab8));
         }
     }
     v5 = this->f0xb6_16;
     if (v5 != 0xffff) {
         v6 = *(ptr_u *)&g_14ab73aa0;
         if (v6 != NULL) {
-            v7 = (struct s_144de2690_0 *)(v5 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(v6 + v2 * 0x8ad0 + 0x8ab8));
+            v7 = (struct s_144de2690_0 *)(v5 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(((char *)(v6)) + v2 * 0x8ad0 + 0x8ab8));
             if (v3 != NULL) {
                 sub_144de2690(v3); return;
             }

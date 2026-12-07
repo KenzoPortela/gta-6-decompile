@@ -51,15 +51,15 @@ uint64_t sub_141bf2430(struct class_1465c0100 *a1)
         if (v3->f0x4_f32 >= 0.0f) {
             v4 = (void *)((struct class_1466c7160 *)(a1))->sub_141bd9130(v2);
             v5 = (struct s_141bf2430_33 *)a1->f0x58_64;
-            sub_140bd14b0(v5->f0x1dc_32, v5->f0x1e0_64, 73, (void *)a1 + 112, v4);
+            sub_140bd14b0(v5->f0x1dc_32, ((void *)(v5->f0x1e0_64)), 73, ((char *)((void *)a1)) + 112, ((uint64_t)(v4)));
             v6 = (struct s_141bf2430_33 *)a1->f0x58_64;
-            sub_140bd14b0(v6->f0x1dc_32, v6->f0x1e0_64, 114, (void *)a1 + 160, v4);
-            *(uint64_u *)((void *)a1 + 144) = 0x3f8000003f800000;
-            *(uint64_u *)((void *)a1 + 152) = 0x3f8000003f800000;
+            sub_140bd14b0(v6->f0x1dc_32, ((void *)(v6->f0x1e0_64)), 114, ((char *)((void *)a1)) + 160, ((uint64_t)(v4)));
+            *(uint64_u *)(((char *)((void *)a1)) + 144) = 0x3f8000003f800000;
+            *(uint64_u *)(((char *)((void *)a1)) + 152) = 0x3f8000003f800000;
             a1->f0xb8_32 = 0;
             a1->f0x11c_32 = 0;
             a1->f0x30_32 = 0;
-            sub_1458dbdf0(a1, v3);
+            sub_1458dbdf0(a1, ((struct s_141164b30_0 *)(v3)));
             if ((uint8_t)sub_141165220(a1) != 0) {
                 sub_141164c50(a1);
                 v7 = *(uint128_t *)(sub_145220e30() + 128);

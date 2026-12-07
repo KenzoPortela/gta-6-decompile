@@ -9,9 +9,9 @@
 struct class_1461b0070 *class_1461b0070::deleting_dtor(uint32_t a2)
 {
     this->f0xf0_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(this->f0x100_64);
+    sub_144fb0750(((void *)(this->f0x100_64)));
     if (a2 != 0) {
-        sub_144d9c130(this, 8);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 8);
     }
     return this;
 }

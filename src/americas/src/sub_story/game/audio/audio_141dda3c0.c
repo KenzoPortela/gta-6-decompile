@@ -169,7 +169,7 @@ int8_t sub_141dda3c0(void *a1)
     v28 = (void *)sub_144febb80(local_8a8);
     local_dd8 = v_fadd32x4(v8, u128(0x40a00000, 0x0));
     local_dc8 = v8;
-    sub_1451ae4b0(v28, &local_dc8, &local_dd8, 0);
+    ((void (*)(FD_ANYARGS))sub_1451ae4b0)(v28, &local_dc8, &local_dd8, 0);
     sub_1400d0610(local_8a8, 1);
     *(uint64_u *)&local_278[48] = 128;
     *(uint32_u *)&local_408[388] = 0;

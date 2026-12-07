@@ -11,5 +11,5 @@ void class_14646eb40::vf6(struct s_140066290_1 *a2)
         return;
     }
     sub_140066200(a2->f0x0_32);
-    sub_140066290(this, a2, (void *)this + 352, (void *)this + 480); return;
+    sub_140066290(((struct class_14646e7e0 *)(this)), a2, ((char *)((void *)this)) + 352, ((char *)((void *)this)) + 480); return;
 }

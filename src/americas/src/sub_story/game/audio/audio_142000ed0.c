@@ -9,7 +9,7 @@ void sub_142000ed0(struct s_14148e130_0 *a1, uint32_t a2)
 {
     if (a2 == 2 && a1 != NULL) {
         sub_14148e130(a1);
-        sub_144d9c130(a1, 16); return;
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 16); return;
     }
     return;
 }

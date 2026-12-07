@@ -61,7 +61,7 @@ void sub_1423c1290(struct s_1423c1290_0 *a1)
         return;
     }
     sub_144ec8b40();
-    sub_144fc2180(0, "persistent_assets/fps_counter",   &v6);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "persistent_assets/fps_counter",   &v6);
     v7 = sub_14169da90((uint32_t)v6);
     sub_141baef90(a1, v7 == 0 ? v7 : v7 + 216);
     if (a1->f0x8_64 == 0) {

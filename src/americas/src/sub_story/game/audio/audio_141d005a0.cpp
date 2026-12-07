@@ -26,21 +26,21 @@ void *sub_141d005a0(uint32_t a1, float a2, uint32_t a3, uint8_t a4, uint8_t a5, 
     v2 = a5;
     v3 = (struct class_14669c498 *)sub_144f97130(128);
     ((struct class_1466950a0 *)((struct class_1466950a0 *)v3))->ctor();
-    v3->vt = (void *)&g_14669c498;
+    v3->vt = ((struct class_14669c498_vtbl *)((void *)&g_14669c498));
     v3->f0x20_64 = 0;
     v3->f0x28_32 = 0;
     v3->f0x18_8 = 1;
     v3->f0x38_64 = 0;
     v3->f0x40_32 = 0;
     v3->f0x30_8 = 1;
-    *(uint128_u *)((void *)v3 + 72) = 0;
+    *(uint128_u *)(((char *)((void *)v3)) + 72) = 0;
     sub_1411b3760(v3);
     local_88 = (uint64_t)v3;
     local_64 = 0xffffffff3f800000;
     local_7c = a1;
-    sub_141d006d0((void *)v3 + 24, local_78, &local_7c, &local_64);
+    sub_141d006d0(((struct s_1411b4a70_33 *)(((char *)((void *)v3)) + 24)), ((struct s_140086830_43 *)(local_78)), &local_7c, ((struct s_14001b020_1 *)(&local_64)));
     if (*(uint8_t *)&local_78[8] == 0) {
-        v4 = *(ptr_u *)local_78;
+        v4 = ((struct s_1400947e0_0 *)(*(ptr_u *)local_78));
         v4->f0x0_f32 = f32_min_x86(v4->f0x0_f32, 1.0f);
         v5 = v4->f0x4_32;
         v4->f0x4_32 = v5 > -1 ? v5 : -1;

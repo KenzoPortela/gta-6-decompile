@@ -49,7 +49,7 @@ int32_t class_1463c1270::vf132(int32_t a2)
         }
         if (a2 != -1871534317 && a2 != -1415276238 && a2 != -1401977097) goto L_141d4d341;
     }
-    if ((uint8_t)sub_145b16f60(this->f0x10_64, this->f0xd0_32) == 0) {
+    if ((uint8_t)sub_145b16f60(((struct s_1400016d0_33 *)(this->f0x10_64)), this->f0xd0_32) == 0) {
         return 0;
     }
 L_141d4d341:
@@ -60,7 +60,7 @@ L_141d4d341:
     v3 = 0;
     v4 = v2;
     for (;;) {
-        v5 = *(ptr_u *)((void *)this + (v3 << 3) + 32);
+        v5 = *(ptr_u *)(((char *)((void *)this)) + (v3 << 3) + 32);
         if (v5 != NULL) {
             v6 = VCALL(v5, 132)(v5, (uint32_t)a2);
             if ((uint8_t)v6 != 0) {

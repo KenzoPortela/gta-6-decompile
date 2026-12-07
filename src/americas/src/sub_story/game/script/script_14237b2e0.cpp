@@ -19,5 +19,5 @@ uint64_t class_1461c9f90::vf6()
     if ((uint8_t)v2 == 0) {
         return v2;
     }
-    return sub_1419699b0(this, 0);
+    return sub_1419699b0(((struct class_1461ade80 *)(this)), 0);
 }

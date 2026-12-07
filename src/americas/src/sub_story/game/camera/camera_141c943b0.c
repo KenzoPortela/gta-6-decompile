@@ -39,7 +39,7 @@ void sub_141c943b0(void *a1, void *a2, uint32_t a3)
         v14 = v4 - 24;
         if (*(uint32_u *)v14 != 0) {
             v15 = a1 + 16;
-            sub_144a25c20(*(uint32_u *)(*(uint64_u *)v15 + 16), (uint32_t)(v1 - 30), a3, a1 + 96,   &v16);
+            ((void (*)(FD_ANYARGS))sub_144a25c20)(*(uint32_u *)(*(uint64_u *)v15 + 16), (uint32_t)(v1 - 30), a3, a1 + 96,   &v16);
             v17 = 1.0f - as_f32((uint32_t)v16);
             *(uint32_u *)v4 = *(uint32_u *)v4 - (uint32_t)f32_to_i64_trunc(*(float_u *)(*(uint64_u *)v15 + 16) * 1000.0f * as_f32((uint32_t)~(int32_t)-(int32_t)(v17 < 0.0f) & as_u32(f32_min_x86(1.0f, v17))));
         }

@@ -6,5 +6,5 @@
 
 uint64_t sub_142334790(void *a1, uint32_t a2)
 {
-    return ((struct class_1461b8f10 *)((struct class_1461b8f10 *)((uint64_t)a1 - 8)))->deleting_dtor(a2);
+    return ((uint64_t)(((struct class_1461b8f10 *)((struct class_1461b8f10 *)((uint64_t)a1 - 8)))->deleting_dtor(a2)));
 }

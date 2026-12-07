@@ -10,8 +10,8 @@ void class_1465bba50::sub_1420b7d30(void *a2)
     uint64_t v1;
     uint8_t v2;
 
-    v1 = sub_1414b4ac0(this, a2);
+    v1 = sub_1414b4ac0(((struct class_1465bb960 *)(this)), ((uint64_t)(a2)));
     v2 = this->f0x40_8;
     this->f0x40_8 = (v2 & 0xfd) | (uint8_t)((uint8_t)v1 == 0 ? (uint32_t)(v2 & 2) : 2);
-    sub_141a5e7e0(this->f0x38_64, a2, 1); return;
+    sub_141a5e7e0(((struct s_1406534e0_32 *)(this->f0x38_64)), ((uint64_t)(a2)), 1); return;
 }

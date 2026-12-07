@@ -30,7 +30,7 @@ void *class_1461ba890__vf1(uint64_t a1, void *a2)
 
 struct class_14659e650 *class_1461ba890__vf7(void)
 {
-    return *(ptr_u *)&g_1468693f8;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_1468693f8));
 }
 
 int32_t class_1461ba890::vf8(uint64_t a2, uint64_t a3, uint64_t a4, uint32_t a5)
@@ -52,9 +52,9 @@ int32_t class_1461ba890::sub_142328ad0(uint8_t a2)
         if (v2 == 0) {
             v1 = 0;
         } else {
-            v3 = *(ptr_u *)&g_14999abd8;
+            v3 = ((struct s_14131c200_0 *)(*(ptr_u *)&g_14999abd8));
             v4 = this->f0x14_8;
-            sub_142309db0(local_44, this->f0x10_32);
+            sub_142309db0(((struct s_14014ede0_33 *)(local_44)), this->f0x10_32);
             v1 = (uint32_t)sub_1423098a0(v3, v2, this->f0xc_32, local_44, v4) == 0;
         }
     }

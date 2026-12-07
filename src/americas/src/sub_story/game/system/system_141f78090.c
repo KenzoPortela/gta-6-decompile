@@ -254,7 +254,7 @@ uint64_t sub_141f78090(struct s_141f78090_0 *a1, struct s_141f78090_1 *a2, struc
                 sub_144dbd700(v77, 1, v40, local_f0, (uint16_t)v10);
                 *(uint64_u *)&local_d0[56] = *(uint64_u *)(*(uint64_u *)&g_14a943ac0 + ((uint64_t)v40->f0x12_16 << 3) - 8);
                 *(uint64_u *)&local_d0[80] = v77->f0x12190_32;
-                sub_144dbe170(local_d0, local_e2, v40,   &a2);
+                ((uint64_t (*)(FD_ANYARGS))sub_144dbe170)(local_d0, local_e2, v40,   &a2);
                 v78 = *(uint16_u *)&local_e2[2];
                 v79 = *(uint32_u *)&local_f0[8];
                 if (v78 >= 32) {

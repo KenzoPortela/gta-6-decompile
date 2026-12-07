@@ -15,7 +15,7 @@ void class_14667eec0::vf7(struct s_1400262f0_0 *a2)
     }
     v2 = a2->f0x0_32;
     if (v2 != 0) {
-        memset(a2->f0x8_64, 0, (uint64_t)v2 << 2); return;
+        memset(((void *)(a2->f0x8_64)), 0, (uint64_t)v2 << 2); return;
     }
     return;
 }

@@ -15,11 +15,11 @@ uint64_t class_146703960::vf44(uint64_t a2)
     v4 = sub_14544ed30((uint32_t)v3, 2);
     v5 = sub_14544ed30((uint32_t)v4, 4);
     this->f0x80_32 = this->f0x80_32 | (uint32_t)v5;
-    v6 = sub_140a21bd0((void *)this + 152);
+    v6 = sub_140a21bd0(((char *)((void *)this)) + 152);
     v7 = (void *)this->f0xd0_64;
     if (v7 != NULL) {
         VCALL(v7, 5)(v7, a2);
-        return sub_140a22220(this->f0xd0_64, this);
+        return sub_140a22220(((void *)(this->f0xd0_64)), this);
     }
     return v6;
 }

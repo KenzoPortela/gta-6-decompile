@@ -32,7 +32,7 @@ uint64_t class_14633ee30::vf3(struct s_14000a5e0_0 *a2)
     v7 = (struct s_142080c90_32 *)a2->f0x8_64;
     v8 = (struct s_142080c90_33 *)sub_140a0aa60(v7->f0x9c_32);
     if (v8 == NULL) {
-        sub_14052a0c0(*(uint64_u *)&g_14ab56e30, v7, v7->f0xc0_16, 34, 1, 1, 1, 1, 5);
+        sub_14052a0c0(((struct class_1465a8b10 *)(*(uint64_u *)&g_14ab56e30)), v7, v7->f0xc0_16, 34, 1, 1, 1, 1, 5);
         v8 = (struct s_142080c90_33 *)sub_140a0aa60(v7->f0x9c_32);
         if (v8 == NULL) {
             return (uint64_t)v8;

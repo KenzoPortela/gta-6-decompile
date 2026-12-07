@@ -8,9 +8,9 @@ void sub_142351ff0(uint64_t a1, struct class_1461bc950 *a2)
     void *v1;
 
     if (a2 != NULL) {
-        v1 = (void *)a2 + 24;
-        *(uint128_u *)((void *)a2 + 8) = 0;
-        a2->vt = (void *)&g_1461bc950;
+        v1 = ((char *)((void *)a2)) + 24;
+        *(uint128_u *)(((char *)((void *)a2)) + 8) = 0;
+        a2->vt = ((struct class_1461bc950_vtbl *)((void *)&g_1461bc950));
         memset(v1, 0, 2760);
         ((struct class_1461bc850 *)((struct class_1461bc850 *)v1))->ctor(); return;
     }

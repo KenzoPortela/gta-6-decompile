@@ -48,7 +48,7 @@ void sub_1420baac0(struct class_1465bf0d0 *a1, struct s_145282ce0_0 *a2, struct 
     } else {
         v12 = insert128(xmm4, as_u32(f32_fma(v6, (float)(int64_t)(uint64_t)v10 + -1.0f, 1.0f)), 0, 32);
     }
-    sub_140b6a2b0((void *)a1 + 492, v12, *(uint32_u *)(v2 + 664), 1.0f, 0,   &v13);
+    ((void (*)(FD_ANYARGS))sub_140b6a2b0)((void *)a1 + 492, v12, *(uint32_u *)(v2 + 664), 1.0f, 0,   &v13);
     v14 = (uint32_t)v13;
     *(uint128_t *)((void *)a1 + 128) = v_shuffle32x4(v14, v14, 0, 0, 0, 0);
     return;

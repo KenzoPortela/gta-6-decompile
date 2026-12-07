@@ -200,7 +200,7 @@ void sub_141fc8da0(struct s_141fc8da0_0 *a1, struct s_141fc8da0_1 *a2, struct s_
     *(uint32_u *)&local_b0[4] = 0;
     v2 = a2->f0x0_32 * 1392 / 100;
     v3 = v2 << 4;
-    __chkstk(__noarg);
+    ((void (*)(FD_ANYARGS))__chkstk)(__noarg);
     v4 = (uint64_t)local_118 - v3;
     *(uint64_u *)&local_b0[8] = v4;
     *(uint32_u *)local_b0 = v2;

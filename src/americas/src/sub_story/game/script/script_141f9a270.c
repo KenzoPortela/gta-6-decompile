@@ -110,7 +110,7 @@ void sub_141f9a270(void *a1, uint64_t a2, void *a3, void *a4, uint64_t a5)
         local_20f8 = v14;
         local_2118 = v20;
         v21 = sub_14516af60(&local_20f8, &local_2108, &local_2118);
-        sub_14534ea50(v9 + 24, 0, 2,   &v22);
+        ((void * (*)(FD_ANYARGS))sub_14534ea50)(v9 + 24, 0, 2,   &v22);
         if (!(as_f32((uint32_t)v21) > as_f32((uint32_t)v22))) {
             v23 = *(ptr_u *)&local_2178[48];
             v24 = (struct s_1404d0e10_2 *)v23->f0xe0_64;

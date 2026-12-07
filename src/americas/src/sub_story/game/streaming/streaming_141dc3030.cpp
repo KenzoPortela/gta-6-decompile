@@ -34,44 +34,44 @@ uint64_t class_146681fd0::vf1()
             v4 = (void *)self->f0x840_64;
             v5 = self->f0x83c_32;
             if (v5 != 0) {
-                v6 = v4 + 8;
+                v6 = ((char *)(v4)) + 8;
                 v7 = (uint64_t)v5 << 4;
                 do {
                     sub_144fefc30(v6);
-                    v6 = v6 + 16;
+                    v6 = ((char *)(v6)) + 16;
                     v7 = v7 - 16;
                 } while (v7 != 0);
                 v4 = (void *)self->f0x840_64;
             }
             self->f0x83c_32 = 0;
             if (v4 != NULL) {
-                sub_144d9c130(v4);
+                sub_144d9c130(((uint64_t)(v4)));
             }
             self->f0x840_64 = 0;
             self->f0x838_32 = 0;
             v8 = self->f0x64_32;
             if (v8 != 0) {
-                sub_145bf1cb0((void *)self + 2104, v8);
+                sub_145bf1cb0(((struct s_140003fc0_0 *)(((char *)((void *)self)) + 2104)), v8);
             }
             v9 = (void *)self->f0x850_64;
             v10 = self->f0x84c_32;
             if (v10 != 0) {
-                v11 = v9 + 8;
+                v11 = ((char *)(v9)) + 8;
                 v12 = (uint64_t)v10 << 4;
                 do {
                     sub_144fefc30(v11);
-                    v11 = v11 + 16;
+                    v11 = ((char *)(v11)) + 16;
                     v12 = v12 - 16;
                 } while (v12 != 0);
                 v9 = (void *)self->f0x850_64;
             }
             self->f0x84c_32 = 0;
             if (v9 != NULL) {
-                sub_144d9c130(v9);
+                sub_144d9c130(((uint64_t)(v9)));
             }
             self->f0x850_64 = 0;
             self->f0x848_32 = 0;
-            return sub_140465670((void *)self + 960);
+            return ((uint64_t)(sub_140465670(((struct s_14002cd70_36 *)(((char *)((void *)self)) + 960)))));
         }
         v13 = v1;
         v14 = atomic_cas32((uint64_t)&self->f0x3c0_32, v1, v1 + 0x10000);
@@ -103,7 +103,7 @@ uint64_t class_146681fd0::vf1()
         do {
             local_40 = v22;
             for (; v22 <= 4294967295; v22 = local_40) {
-                if ((uint8_t)sub_140006180((void *)self + 976, 1, &local_40) != 0) goto L_b17;
+                if ((uint8_t)sub_140006180(((char *)((void *)self)) + 976, 1, &local_40) != 0) goto L_b17;
             }
             v23 = atomic_cas64((uint64_t)&self->f0x3d0_64, (uint64_t)v22, (uint64_t)(v22 + -4294967296));
             v24 = v22 == v23;

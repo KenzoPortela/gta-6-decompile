@@ -23,7 +23,7 @@ uint64_t class_1465096a0::vf3(struct s_1405e0540_0 *a2)
     v4 = (uint32_t)v2 << 3;
     v5 = 0;
     do {
-        v6 = *(ptr_u *)(v3 + v5);
+        v6 = *(ptr_u *)(((char *)(v3)) + v5);
         if (v6 != NULL) {
             v1 = (struct s_1405e0460_1 *)VCALL(v6, 3)(v6, a2);
         }
@@ -40,5 +40,5 @@ struct s_1400535c0_34 *class_146509660::vf3(struct s_1405e0540_0 *a2)
     if (v1 == NULL) {
         return v1;
     }
-    return sub_1405e0460(a2, v1);
+    return ((struct s_1400535c0_34 *)(sub_1405e0460(a2, v1)));
 }

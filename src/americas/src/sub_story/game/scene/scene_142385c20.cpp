@@ -10,7 +10,7 @@ struct class_1461cc900 *sub_142385c20(void)
 {
     struct class_1461cc900 *v1;
 
-    v1 = (struct class_1461cc900 *)sub_144d9c160(56, 8);
+    v1 = (struct class_1461cc900 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(56, 8);
     if (v1 != NULL) {
         ((struct class_1461cc900 *)(v1))->ctor();
     }
@@ -34,7 +34,7 @@ struct class_1461cc900 *class_1461cc900::ctor()
     self->f0x18_64 = 0;
     self->f0x20_32 = 0;
     self->f0x28_8 = 0;
-    self->vt = (void *)&g_1461cc900;
+    self->vt = ((struct class_1461cc900_vtbl *)((void *)&g_1461cc900));
     self->f0x10_64 = (uint64_t)&g_1461af828;
     self->f0x30_32 = 0;
     return self;

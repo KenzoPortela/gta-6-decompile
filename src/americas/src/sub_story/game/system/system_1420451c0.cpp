@@ -29,7 +29,7 @@ int8_t class_1464fb9f0::vf4(struct s_14004dc20_0 *a2)
         }
         v4 = v1->f0x728_32;
     } else {
-        sub_140b1ad60(v1->f0x730_32, v1->f0x738_64, &local_14, v1->f0x544_32);
+        sub_140b1ad60(v1->f0x730_32, ((void *)(v1->f0x738_64)), &local_14, v1->f0x544_32);
         v4 = local_14;
     }
     v3 = v4 == this->f0x1c_32;

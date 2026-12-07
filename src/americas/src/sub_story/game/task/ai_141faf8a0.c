@@ -12,7 +12,7 @@ float sub_141faf8a0(uint32_t a1, struct s_145309310_1 *a2)
     float v2, v4;
     struct s_141faf8a0_33 *v3;
 
-    sub_140e04e60(a1, a2,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_140e04e60)(a1, a2,   &v1);
     v2 = *(float_u *)(sub_1453883a0() + 68);
     v3 = (struct s_141faf8a0_33 *)sub_145309310(a1, a2);
     if (v3 != NULL) {

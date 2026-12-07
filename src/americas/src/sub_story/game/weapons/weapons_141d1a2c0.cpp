@@ -6,11 +6,11 @@
 struct class_1465cc770 *class_1465cc770::ctor()
 {
     this->f0x8_32 = 0;
-    this->vt = (void *)&g_1465cc770;
+    this->vt = ((struct class_1465cc770_vtbl *)((void *)&g_1465cc770));
     this->f0x10_32 = 0;
-    sub_145f07880((void *)this + 20);
-    sub_145f07880((void *)this + 32);
-    sub_145f07880((void *)this + 44);
+    sub_145f07880(((struct s_14001b020_1 *)(((char *)((void *)this)) + 20)));
+    sub_145f07880(((struct s_14001b020_1 *)(((char *)((void *)this)) + 32)));
+    sub_145f07880(((struct s_14001b020_1 *)(((char *)((void *)this)) + 44)));
     this->f0x38_32 = 0x460a966e;
     return this;
 }

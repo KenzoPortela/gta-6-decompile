@@ -30,9 +30,9 @@ void sub_1423513b0(struct s_1423513b0_0 *a1)
         ((struct class_1461cba80 *)((struct class_1461cba80 *)((uint64_t)a1 + 128)))->dtor();
         ((struct class_1461b2890 *)((struct class_1461b2890 *)a1))->dtor(); return;
     }
-    v4 = (void *)a1 + 7184;
+    v4 = ((char *)((void *)a1)) + 7184;
     v5 = (struct s_1423513b0_33 *)v1->f0x18_64;
-    for (; v5 != NULL; v5 = v5->f0x0_64) {
+    for (; v5 != NULL; v5 = ((struct s_1423513b0_33 *)(v5->f0x0_64))) {
         v6 = (struct s_1423513b0_34 *)v5->f0x8_64;
         if (v6 == v4 && (uint64_t)v6 != v5->f0x18_64) {
             v5->f0x8_64 = v6->f0x10_64;

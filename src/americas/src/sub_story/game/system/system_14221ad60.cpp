@@ -11,7 +11,7 @@
 struct class_146187fe0 *class_146187fe0::ctor_2(uint64_t a2)
 {
     ((struct class_146187c20 *)((struct class_146187c20 *)this))->ctor();
-    this->vt = (void *)&g_146187fe0;
+    this->vt = ((struct class_146187fe0_vtbl *)((void *)&g_146187fe0));
     this->f0x125c_8 = 0;
     this->f0x1268_64 = 127;
     this->f0x1260_64 = 0xffffffff00000000;

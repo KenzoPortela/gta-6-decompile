@@ -18,13 +18,13 @@ int32_t class_1466d9f80::vf28()
     if ((this->f0xc0_8 & 8) != 0) {
         return 1;
     }
-    v1 = (void *)this + 304;
-    if ((uint8_t)sub_145311e80(v1) == 0) {
+    v1 = ((char *)((void *)this)) + 304;
+    if ((uint8_t)sub_145311e80(((struct s_1401013c0_1 *)(v1))) == 0) {
         return 1;
     }
     local_28 = *(uint128_t *)(this->f0x10_64 + 112);
     sub_144dc3790(&local_28, &local_38);
-    sub_144fa06a0(v1, &local_48);
+    sub_144fa06a0(((struct s_1401013c0_1 *)(v1)), &local_48);
     v2 = this->f0x17c_f32;
     if (v2 > 0.0f) {
         v3 = v_fsub32x4(local_38, local_48);

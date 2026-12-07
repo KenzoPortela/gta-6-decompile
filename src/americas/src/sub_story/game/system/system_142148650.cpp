@@ -14,7 +14,7 @@ uint64_t class_146704030::vf44(struct s_140a22ab0_1 *a2)
     uint64_t local_18;
 
     ((struct class_146705a30 *)((struct class_146705a30 *)this))->vf44(a2);
-    sub_145100c00(this->f0x48_64, &local_18);
+    sub_145100c00(((struct class_1463cda20 *)(this->f0x48_64)), &local_18);
     v1 = (void *)local_18;
     if (v1 != NULL) {
         v2 = VCALL(v1, 6)(v1, &local_18);
@@ -22,5 +22,5 @@ uint64_t class_146704030::vf44(struct s_140a22ab0_1 *a2)
             return v2;
         }
     }
-    return sub_140249fd0(this, 1);
+    return sub_140249fd0(((struct class_146707380 *)(this)), 1);
 }

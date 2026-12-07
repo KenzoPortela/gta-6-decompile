@@ -25,13 +25,13 @@ int8_t class_1461b4cd0__vf3(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1423456f0(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1423456f0)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
     } else {
         local_18 = v2;
-        v3 = class_1461a9ca0__vf3((struct class_1461a9ca0 *)__noarg, &local_18);
+        v3 = class_1461a9ca0__vf3(((uint64_t)((struct class_1461a9ca0 *)__noarg)), &local_18);
     }
     return v3;
 }
@@ -79,11 +79,11 @@ uint64_t class_1461b4cd0::vf8(struct class_1463178b0 *a2)
     v9 = v3->f0x80_64;
     v10 = (struct s_1411cf320_0 *)sub_14080b2c0(v2);
     *(uint32_u *)&local_70[8] = this->f0x48_32;
-    *(uint64_u *)&local_70[16] = sub_144fb5bf0(this->f0x50_64, 0xffffffff);
+    *(uint64_u *)&local_70[16] = sub_144fb5bf0(((void *)(this->f0x50_64)), 0xffffffff);
     *(ptr_u *)local_70 = (void *)&g_146317120;
     v11 = (struct class_146528770 *)sub_1411cf280(v10, local_70);
     *(ptr_u *)local_70 = (void *)&g_146317150;
-    sub_144fb0750(*(uint64_u *)&local_70[16]);
+    sub_144fb0750(((void *)(*(uint64_u *)&local_70[16])));
     if (v11 == NULL) {
         v12 = 0;
     } else {
@@ -94,7 +94,7 @@ uint64_t class_1461b4cd0::vf8(struct class_1463178b0 *a2)
             v12 = (uint128_t)as_u32(v13 + v13);
         }
     }
-    v1 = (void *)sub_142a842c0(*(uint64_u *)&g_147bc7ed8, v8, v12, (uint32_t)(v9 >> 32));
+    v1 = (void *)sub_142a842c0(((struct s_142a842c0_0 *)(*(uint64_u *)&g_147bc7ed8)), v8, v12, (uint32_t)(v9 >> 32));
     this->f0x58_64 = v4;
     return (uint64_t)v1;
 }
@@ -103,8 +103,8 @@ void class_1461b4cd0::vf14()
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)(sub_14530dc70(this->f0x30_64) + 132);
-    sub_142a84870(*(uint64_u *)&g_147bc7ed8, v1); return;
+    v1 = *(uint32_u *)(((char *)(sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64))))) + 132);
+    sub_142a84870(((struct s_142a842c0_0 *)(*(uint64_u *)&g_147bc7ed8)), v1); return;
 }
 
 void sub_1423456f0(void *a1)

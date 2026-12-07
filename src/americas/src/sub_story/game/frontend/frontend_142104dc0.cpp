@@ -13,12 +13,12 @@ int8_t class_146642480::vf4()
     uint8_t v3;
     uint32_t v4;
 
-    v1 = *(ptr_u *)(sub_144fd3950() + 120);
+    v1 = ((struct s_1401774e0_33 *)(*(ptr_u *)(sub_144fd3950() + 120)));
     v2 = sub_140005970((__clobbered_rcx & 0xffffffffffffff00) | v1->f0x60_8);
     if ((uint8_t)v2 != 0) {
         v3 = 1;
     } else {
-        v4 = *(uint32_u *)&g_14a958358 - *(uint32_u *)((void *)v1 + ((uint64_t)this->f0x14_8 << 2) + 80);
+        v4 = *(uint32_u *)&g_14a958358 - *(uint32_u *)(((char *)((void *)v1)) + ((uint64_t)this->f0x14_8 << 2) + 80);
         v3 = v4 <= this->f0x10_32;
     }
     return v3;

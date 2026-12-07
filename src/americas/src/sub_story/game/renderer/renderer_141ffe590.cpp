@@ -23,10 +23,10 @@ int8_t class_14671d770::vf3(uint64_t a2, void *a3)
         v5 = 0;
         v6 = 1;
         do {
-            v7 = *(ptr_u *)(v3 + v5);
+            v7 = ((struct s_140086830_43 *)(*(ptr_u *)(((char *)(v3)) + v5)));
             if (v7 == NULL) goto continue_b5;
             local_39 = 0;
-            v8 = sub_1400f0ea0(v7, a2, &local_39);
+            v8 = sub_1400f0ea0(v7, a2, ((uint64_t)(&local_39)));
             v9 = local_39;
             if ((uint8_t)v8 != 0) {
                 *(uint8_t *)a3 = v9;

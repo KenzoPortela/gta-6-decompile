@@ -67,7 +67,7 @@ void sub_14205ea00(struct s_14205ea00_0 *a1, struct s_140b79f20_1 *a2, uint32_t 
         if (((uint32_t)a1->f0xfa_8 | 4) != 5) {
             if ((uint8_t)sub_144e52850(v5) == 0 && (*(uint32_u *)(local_5c8 + 232) & 0x380000) != 0x180000) {
                 v7 = (struct s_14062de50_0 *)local_5c8;
-                sub_14062de50(v7,   &v8);
+                ((void * (*)(FD_ANYARGS))sub_14062de50)(v7,   &v8);
                 if (*(float_u *)(sub_140b44ec0(v7) + 32) >= as_f32((uint32_t)v8)) {
                     if (v6 == NULL) {
                         v9 = *(uint64_u *)&g_146df5b88;

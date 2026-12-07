@@ -6,6 +6,6 @@
 
 int32_t class_146660a50::vf28()
 {
-    sub_1451ba480(this, 4);
+    sub_1451ba480(((struct class_1463ca1c0 *)(this)), 4);
     return 0;
 }

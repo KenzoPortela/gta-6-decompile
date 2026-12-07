@@ -24,11 +24,11 @@ int32_t class_146617a30::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v2 = (struct s_1451d0260_0 *)sub_145311f50(v1->f0x9c_32);
-    v3 = sub_144e6ea20(a2, this->f0x14_32);
+    v3 = ((uint64_t)(sub_144e6ea20(a2, this->f0x14_32)));
     if (((v3 == 0) | (v2 == NULL)) != 0) {
         return 0;
     }
-    v4 = (struct s_1420e19a0_33 *)sub_1451d0260(v2, v3);
+    v4 = (struct s_1420e19a0_33 *)sub_1451d0260(v2, ((void *)(v3)));
     if (v4 == NULL) {
         return 0;
     }

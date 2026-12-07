@@ -72,7 +72,7 @@ void sub_141e816a0(struct class_14652e0f0 *a1)
         v15 = (uint64_t)(uint32_t)v14 * 0x5cdcfaa7 + (v14 >> 32);
         *(uint64_u *)&g_146df5b88 = v15;
         v16 = f32_to_i32_trunc((float)(int32_t)((uint32_t)v15 & 0x7fff) * 0.61035156f);
-        v13 = sub_144fd53c0((uint8_t)v15)   + v16 + 0x61a8;
+        v13 = ((int32_t (*)(FD_ANYARGS))sub_144fd53c0)((uint8_t)v15)   + v16 + 0x61a8;
     }
     if (a1->f0x7d0_32 == v13) {
         return;

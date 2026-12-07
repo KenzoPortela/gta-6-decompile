@@ -92,7 +92,7 @@ int8_t sub_142082c90(void *a1, float a2, uint32_t a3, void *a4)
     if (*(uint16_u *)&local_340[10] != 0) {
         v12 = *(uint64_u *)local_340;
         if (v12 != 0) {
-            sub_144d9c130(v12,   &v11);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v12,   &v11);
         }
     }
     if (v5 == 0) {

@@ -65,7 +65,7 @@ float sub_142079ad0(struct s_142079ad0_0 *a1)
         *(uint64_u *)&g_146df5b88 = v13;
         a1->f0x78_32 = (uint32_t)v13 & 0x7fff;
     }
-    sub_1404f7f90(a1,   &v14);
+    ((void (*)(FD_ANYARGS))sub_1404f7f90)(a1,   &v14);
     v15 = sub_140b9cbb0(a1->f0xc_32, v14);
     return as_f32((uint32_t)v15) + v11;
 }

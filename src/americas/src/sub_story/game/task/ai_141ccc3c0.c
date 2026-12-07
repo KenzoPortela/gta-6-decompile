@@ -182,7 +182,7 @@ void sub_141ccc7f0(struct s_141ccc7f0_0 *a1)
         v5 = atomic_add32((uint64_t)&v4->f0x30_32, 0xffffffff);
         if (v5 == 1) {
             sub_144e3f350(v4);
-            sub_144d9c130(v4, 64);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 64);
         }
     continue_b4:
         v3 = v3 + 8;

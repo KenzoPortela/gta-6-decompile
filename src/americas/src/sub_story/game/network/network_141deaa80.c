@@ -283,7 +283,7 @@ void sub_141deaa80(struct s_141deaa80_0 *a1, uint32_t a2, uint64_t a3)
                     v85 = v76 + 4;
                     v86 = v80 + v83 * 12;
                     *(uint32_u *)(v86 + 16) = v84;
-                    sub_144036090(v86 + 20, v85, (uint8_t)v84);
+                    ((void * (*)(FD_ANYARGS))sub_144036090)(v86 + 20, v85, (uint8_t)v84);
                     *(uint8_t *)v74 = 128;
                     sub_14131d9b0(v85);
                 continue_b20:

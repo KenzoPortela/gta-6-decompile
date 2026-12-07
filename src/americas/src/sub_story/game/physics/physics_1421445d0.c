@@ -41,7 +41,7 @@ void sub_1421445d0(struct s_1421445d0_0 *a1, uint32_t a2)
                 return;
             }
         }
-        sub_14154d220(v5, v4, 1); return;
+        ((int32_t (*)(FD_ANYARGS))sub_14154d220)(v5, v4, 1); return;
     }
     return;
 }

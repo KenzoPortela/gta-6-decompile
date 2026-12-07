@@ -20,7 +20,7 @@ int32_t sub_142026c30(struct s_142026c30_0 *a1)
     }
     v1 = *(uint32_u *)&g_14abbef40;
     if (v1 - *(uint32_u *)&g_1487654b8 > 499) {
-        sub_142f8e380(&local_28, a1, 0);
+        ((void (*)(FD_ANYARGS))sub_142f8e380)(&local_28, a1, 0);
         if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, local_28)) & 7) == 0) {
             return 0;
         }

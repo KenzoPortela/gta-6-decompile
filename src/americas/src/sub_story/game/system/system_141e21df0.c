@@ -422,7 +422,7 @@ L_b7:
                 v100 = (void *)v12->f0x50_64;
                 v101 = (uint64_t)v99 << 4;
                 sub_142779200((void *)v44 + 72, v99);
-                memcpy(v44->f0x50_64, v100, v101,   &v10);
+                ((uint64_t (*)(FD_ANYARGS))memcpy)(v44->f0x50_64, v100, v101,   &v10);
                 v44->f0x4c_32 = v99;
             }
         }

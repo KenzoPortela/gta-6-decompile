@@ -29,7 +29,7 @@ struct s_141bfd230_0 *sub_141bfd230(struct s_141bfd230_0 *a1, uint64_t a2, int32
     v4 = v3 * 720;
     a1->f0xbc_32 = v2;
     a1->f0xc0_32 = v1;
-    v5 = sub_144f97130(mulhi_u64(v3, 720) != 0 ? 0xffffffffffffffff : (v4 > 0xffffffffffffffef ? 0xffffffffffffffff : v4 + 16), (uint8_t)v1, (uint8_t)v2);
+    v5 = ((uint64_t (*)(FD_ANYARGS))sub_144f97130)(mulhi_u64(v3, 720) != 0 ? 0xffffffffffffffff : (v4 > 0xffffffffffffffef ? 0xffffffffffffffff : v4 + 16), (uint8_t)v1, (uint8_t)v2);
     if (v5 == 0) {
         v6 = NULL;
     } else {

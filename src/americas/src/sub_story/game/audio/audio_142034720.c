@@ -132,7 +132,7 @@ void sub_142034720(struct s_142034720_0 *a1, int32_t a2, uint32_t a3)
     *(uint32_u *)&local_168[8] = 0xbf800000;
     *(float_u *)&local_168[120] = v17;
     *(float_u *)&local_168[12] = v17;
-    sub_1411bdee0(local_4d0, 0, local_168,   &v18);
+    ((void (*)(FD_ANYARGS))sub_1411bdee0)(local_4d0, 0, local_168,   &v18);
     v19 = v15 * -0.70710677f;
     v20 = v15 * 1.4142135f;
     *(uint128_t *)&local_230[168] = v16;

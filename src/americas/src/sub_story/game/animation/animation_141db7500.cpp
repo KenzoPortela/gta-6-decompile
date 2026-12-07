@@ -137,42 +137,42 @@ uint64_t class_1462e7bd0::sub_141db7500(uint32_t a2)
         v45 = 0;
         do {
             *(uint64_u *)(v44 + v45) = 0x8080808080808080;
-            *(uint64_u *)((void *)(v44 + v45) + 8) = 0x8080808080808080;
+            *(uint64_u *)(((char *)((void *)(v44 + v45))) + 8) = 0x8080808080808080;
             v45 = v45 + 1168;
         } while (v43 != v45);
         if (v6 != 0) {
             v46 = (void *)local_f0;
             v47 = (uint64_t)v6 * 1168 + (uint64_t)v46;
             do {
-                v48 = v46 + 16;
+                v48 = ((char *)(v46)) + 16;
                 v49 = 0;
                 do {
-                    v50 = v46 + v49;
+                    v50 = ((char *)(v46)) + v49;
                     if (sub_overflow_s8(0, *(uint8_t *)v50)) goto continue_b28;
                     v51 = *(ptr_u *)&g_1477e6f28;
-                    v52 = v48 + v49 * 72;
+                    v52 = ((char *)(v48)) + v49 * 72;
                     v53 = *(uint32_u *)v52;
                     v54 = *(uint32_u *)&g_1477e6f20 - 1;
                     v55 = (v53 >> 7) & v54;
                     for (;;) {
-                        v56 = v51 + v55 * 1168;
+                        v56 = ((char *)(v51)) + v55 * 1168;
                         v57 = *(uint128_t *)v56;
                         v58 = movemask8x16(v_select8x16(v57, v_neg8x16(v57), v57) & v_ne8x16(v57, 0));
                         if (v58 != 0) break;
                         v55 = ((uint32_t)v55 + 1) & v54;
                     }
                     v59 = ctz32(v58);
-                    v60 = v52 + 8;
-                    *(uint8_t *)(v56 + v59) = (uint8_t)v53 & 0x7f;
-                    v61 = v56 + v59 * 72;
-                    *(uint32_u *)(v61 + 16) = *(uint32_u *)v52;
-                    v62 = v61 + 80;
+                    v60 = ((char *)(v52)) + 8;
+                    *(uint8_t *)(((char *)(v56)) + v59) = (uint8_t)v53 & 0x7f;
+                    v61 = ((char *)(v56)) + v59 * 72;
+                    *(uint32_u *)(((char *)(v61)) + 16) = *(uint32_u *)v52;
+                    v62 = ((char *)(v61)) + 80;
                     *(uint64_u *)v62 = 0;
-                    v63 = v52 + 64;
+                    v63 = ((char *)(v52)) + 64;
                     v64 = *(ptr_u *)v63;
                     if (v64 != NULL) {
                         if (v64 == v60) {
-                            *(uint64_u *)v62 = VCALL(v64, 1)(v64, v61 + 24, v55, v54);
+                            *(uint64_u *)v62 = VCALL(v64, 1)(v64, ((char *)(v61)) + 24, v55, v54);
                             v65 = *(ptr_u *)v63;
                             if (v65 != NULL) {
                                 VCALL(v65, 4)(v65, v65 != v60);
@@ -192,7 +192,7 @@ uint64_t class_1462e7bd0::sub_141db7500(uint32_t a2)
                 continue_b28:
                     v49 = v49 + 1;
                 } while (v49 != 16);
-                v46 = v46 + 1168;
+                v46 = ((char *)(v46)) + 1168;
             } while ((uint64_t)v46 != v47);
         }
         v67 = local_f0;

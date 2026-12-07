@@ -112,7 +112,7 @@ break_b7:
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
     local_49 = 0;
-    sub_1416ee420(v17, &local_49,   &v20);
+    ((void (*)(FD_ANYARGS))sub_1416ee420)(v17, &local_49,   &v20);
     v21 = sub_145430cf0(v17, 3);
     if ((uint8_t)v21 != 0) {
         v22 = v18->f0x8_64;

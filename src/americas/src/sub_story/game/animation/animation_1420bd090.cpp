@@ -28,7 +28,7 @@ int32_t class_1465d0900::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v3 = this->f0x10_32;
-    if (this->f0x14_32 == *(uint32_u *)(v2 + ((int64_t)v3 << 2) + 0x10c90)) {
+    if (this->f0x14_32 == *(uint32_u *)(((char *)(v2)) + ((int64_t)v3 << 2) + 0x10c90)) {
         v4 = sub_143c8bda0(v2, (uint32_t)v3);
         v5 = this->f0x18_32;
         v6 = *(uint32_u *)&g_14abbef40;

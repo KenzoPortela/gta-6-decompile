@@ -16,21 +16,21 @@ struct class_146402420 *class_146402420::vf0(uint32_t a2)
     struct s_142022480_32 *v5;
     bool v14;
 
-    this->vt = (void *)&g_146402420;
+    this->vt = ((struct class_146402420_vtbl *)((void *)&g_146402420));
     this->f0xa18_64 = (uint64_t)&g_14640abf0;
-    sub_140c47c70((void *)this + 2592);
+    sub_140c47c70(((struct s_1403fb050_0 *)(((char *)((void *)this)) + 2592)));
     this->f0x958_64 = (uint64_t)&g_14640aac0;
-    sub_144e510e0((void *)this + 2496);
-    sub_144e510e0((void *)this + 2448);
-    sub_144e510e0((void *)this + 2400);
-    this->vt = (void *)&g_14640ab70;
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)this)) + 2496)));
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)this)) + 2448)));
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)this)) + 2400)));
+    this->vt = ((struct class_146402420_vtbl *)((void *)&g_14640ab70));
     v1 = this->f0x24_32;
     if (v1 != 0) {
-        v2 = (void *)this + 48;
+        v2 = ((char *)((void *)this)) + 48;
         v3 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 6);
         for (;;) {
             VCALL(v2, 0)(v2, 0);
-            v2 = v2 + 96;
+            v2 = ((char *)(v2)) + 96;
             v4 = v3 - 96;
             if (v3 == 96) break;
             v3 = v4;
@@ -40,7 +40,7 @@ struct class_146402420 *class_146402420::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v5 = *(ptr_u *)&g_14875f9e0;
+    v5 = ((struct class_146628a10 *)(*(ptr_u *)&g_14875f9e0));
     v6 = ((uint64_t)this - v5->f0x0_64) / v5->f0x8_32;
     v7 = v5->f0x20_64;
     v8 = ((*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0x7f000000) | v6) + 0x1000000;

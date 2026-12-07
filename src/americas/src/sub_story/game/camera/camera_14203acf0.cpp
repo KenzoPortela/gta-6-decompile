@@ -29,7 +29,7 @@ float sub_14203acf0(uint32_t a1, float a2)
             } else {
                 v4 = (uint128_t)as_u32(a2);
                 local_d8 = v_shuffle32x4(v4, v4, 0, 0, 0, 0);
-                sub_140e5d3b0(v3, local_c8, 1, &local_d8);
+                sub_140e5d3b0(((struct s_140e5d3b0_0 *)(v3)), local_c8, 1, &local_d8);
                 v2 = *(uint32_u *)local_c8;
             }
         }

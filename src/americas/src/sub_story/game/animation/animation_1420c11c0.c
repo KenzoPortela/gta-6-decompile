@@ -29,7 +29,7 @@ uint64_t sub_1420c11c0(struct s_1420c11c0_0 *a1, uint128_t a2, struct s_1420c11c
 
     v1 = (struct s_1420c11c0_32 *)a1->f0x10_64;
     v2 = v1->f0x4c_32;
-    v3 = sub_1406d1ee0(v2,   &v4);
+    v3 = ((float (*)(FD_ANYARGS))sub_1406d1ee0)(v2,   &v4);
     if (a3->f0x10_f32 > as_f32((uint32_t)v3)) {
         return v4;
     }
@@ -169,7 +169,7 @@ uint64_t sub_1420c11c0(struct s_1420c11c0_0 *a1, uint128_t a2, struct s_1420c11c
         }
     }
     v70 = v10->f0x234_32 & 0x4000020;
-    v71 = sub_1406d1ee0(v2,   &v4);
+    v71 = ((float (*)(FD_ANYARGS))sub_1406d1ee0)(v2,   &v4);
     v72 = insert128(a2, as_u32(as_f32((uint32_t)a2) + a1->f0x84_f32), 0, 32);
     if ((v12 & 1) != 0) {
         v73 = 0;

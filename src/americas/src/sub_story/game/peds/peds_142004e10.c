@@ -45,11 +45,11 @@ void sub_142004e10(struct class_1463d6d70 *a1, float a2, struct s_142004e10_2 *a
     v2 = (struct s_142004e10_32 *)sub_144edcb10(a3);
     v3 = v2->f0x10_32;
     local_88 = *(uint128_t *)v2;
-    sub_144edcc50(&local_88, v3, 1,   &v4);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_88, v3, 1,   &v4);
     v5 = (struct s_142004e10_33 *)sub_144ecfea0(a3);
     v6 = v5->f0x10_32;
     local_98 = *(uint128_t *)v5;
-    sub_144edcc50(&local_98, v6, 1,   &v7);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_98, v6, 1,   &v7);
     v8 = as_f32((uint32_t)v7) - as_f32((uint32_t)v4);
     v9 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v8), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
     v10 = fmodf(v9 + v8, 6.2831855f);

@@ -24,14 +24,14 @@ uint64_t class_1465f8f20::vf16(uint64_t a2, uint8_t a3)
         v6 = 1;
         v7 = v1;
         do {
-            v8 = *(uint16_u *)((void *)this + (v5 << 1) + 180);
+            v8 = *(uint16_u *)(((char *)((void *)this)) + (v5 << 1) + 180);
             if (v8 == 0xffff) goto continue_b7;
             v9 = *(ptr_u *)&g_14ab73aa0;
             if (v9 == NULL) goto continue_b7;
-            v10 = *(ptr_u *)(v9 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
+            v10 = *(ptr_u *)(((char *)(v9)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
             if (v10 == NULL) goto continue_b7;
             v11 = v8 * *(uint32_u *)&g_14ab73a88;
-            v4 = sub_144de14c0(v10 + v11, a2, (v11 & 0xffffffffffffff00) | ((this->f0xf8_8 & 0x20) >> 5), a3, ((uint32_t)this->f0xfe_8 >> 4) & 3);
+            v4 = ((uint64_t)(sub_144de14c0(((struct class_1465f7e20 *)(((char *)(v10)) + v11)), ((void *)(a2)), (v11 & 0xffffffffffffff00) | ((this->f0xf8_8 & 0x20) >> 5), a3, ((uint32_t)this->f0xfe_8 >> 4) & 3)));
             if ((int32_t)v4 > 1) {
                 return v4;
             }

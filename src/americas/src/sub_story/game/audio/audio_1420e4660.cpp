@@ -33,7 +33,7 @@ int32_t class_146611930::vf4(struct s_14004dc20_0 *a2)
     if (this->f0x20_16 == 0) {
         return v2;
     }
-    v3 = (struct s_14120a580_1 *)sub_14546d520(v1, 28);
+    v3 = (struct s_14120a580_1 *)((void * (*)(FD_ANYARGS))sub_14546d520)(v1, 28);
     if (v3 == NULL) {
         return 0;
     }
@@ -44,7 +44,7 @@ int32_t class_146611930::vf4(struct s_14004dc20_0 *a2)
         v6 = local_14;
         v7 = 0;
         do {
-            if (v6 == *(uint32_u *)(v5 + (v7 << 2))) {
+            if (v6 == *(uint32_u *)(((char *)(v5)) + (v7 << 2))) {
                 return v2;
             }
             v7 = v7 + 1;

@@ -10,5 +10,5 @@ void class_14670cba0::vf41(struct s_14023cbc0_0 *a2, uint32_t a3)
     if (a3 != 1) {
         return;
     }
-    sub_1404ae8f0(a2, this); return;
+    sub_1404ae8f0(a2, ((struct class_146707380 *)(this))); return;
 }

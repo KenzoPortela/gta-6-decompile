@@ -26,11 +26,11 @@ uint64_t class_146621670::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = sub_144e71260(v2->f0x1ea8_32, v2->f0x1eb0_64);
+    v3 = ((uint64_t)(sub_144e71260(v2->f0x1ea8_32, v2->f0x1eb0_64)));
     if (v3 == 0) {
         return 0;
     }
-    v4 = *(ptr_u *)(this->f0x40_8 == 0 ? v3 + 32 : v3 + 120);
+    v4 = ((struct s_140ef6360_33 *)(*(ptr_u *)(this->f0x40_8 == 0 ? v3 + 32 : v3 + 120)));
     if (v4 == NULL) {
         return 0;
     }

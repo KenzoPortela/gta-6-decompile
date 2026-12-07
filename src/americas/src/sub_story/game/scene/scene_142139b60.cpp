@@ -38,7 +38,7 @@ __regs_t class_1466cd920::vf12()
     if (v3 == 0x1ffff) {
         return __regs(  (uint64_t)rax,   xmm0);
     }
-    v4 = *(ptr_u *)&g_14abbe8c8;
+    v4 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abbe8c8));
     v5 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)(v3 & 0x1ffff) << 2));
     if ((~v5 & v4->f0x30_32) != 0) {
         return __regs(  (uint64_t)rax,   xmm0);
@@ -53,7 +53,7 @@ __regs_t class_1466cd920::vf12()
             sub_1403797b0(v7);
         }
         sub_141884de0(this);
-        return __tailcall(sub_140271460(sub_144da0df0(*(uint32_u *)(this->f0x8_64 + 156)), 0));
+        return __tailcall(sub_140271460(((struct class_1465435f0 *)(sub_144da0df0(*(uint32_u *)(this->f0x8_64 + 156)))), 0));
     }
     xmm0 = (uint128_t)as_u32(v6);
     return __regs(  (uint64_t)rax,   xmm0);

@@ -20,14 +20,14 @@ uint64_t sub_142357430(uint64_t a1, uint32_t a2)
 
 struct class_14659e650 *sub_142357450(void)
 {
-    return *(ptr_u *)&g_1468607c8;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_1468607c8));
 }
 
 struct s_141cbfb40_0 *sub_142357460(void)
 {
     struct s_141cbfb40_0 *v1;
 
-    v1 = (struct s_141cbfb40_0 *)sub_144d9c160(368, 8);
+    v1 = (struct s_141cbfb40_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(368, 8);
     if (v1 != NULL) {
         sub_141cbfb40(v1);
     }

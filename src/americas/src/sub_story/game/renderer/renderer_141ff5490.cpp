@@ -16,7 +16,7 @@ int32_t class_1463c4cc0::vf27(int32_t a2, uint32_t a3)
     if (a2 >= 0) {
         if (a2 == 1) {
             if (a3 == 1) {
-                sub_1408d0550(this);
+                sub_1408d0550(((struct class_1463ca1c0 *)(this)));
                 return 0;
             }
             if (a3 != 0) {
@@ -34,12 +34,12 @@ int32_t class_1463c4cc0::vf27(int32_t a2, uint32_t a3)
                 return 1;
             }
             if (a3 == 1) {
-                sub_144ecf9d0(this);
+                sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
                 sub_144ecf9b0();
                 return 1;
             }
         } else if (a3 == 1) {
-            return sub_1408d0590(this);
+            return sub_1408d0590(((struct class_1463c2af0 *)(this)));
         }
     }
     if ((a3 & 0xfffffffd) == 0) {

@@ -32,7 +32,7 @@ uint64_t sub_142449b00(void *a1)
         } else {
             v6 = (void *)v2->f0x0_64;
             if (v6 != NULL) {
-                return sub_142449c30(v6 + v3 * v2->f0x8_32);
+                return ((uint64_t (*)(FD_ANYARGS))sub_142449c30)(v6 + v3 * v2->f0x8_32);
             }
             rax = v3;
         }

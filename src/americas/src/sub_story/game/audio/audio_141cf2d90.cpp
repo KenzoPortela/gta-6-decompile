@@ -10,7 +10,7 @@ void sub_141cf2d90(void *a1, void *a2)
 {
     struct class_146694670 *v1;
 
-    v1 = *(ptr_u *)a1;
+    v1 = ((struct class_146694670 *)(*(ptr_u *)a1));
     if (a2 == NULL) {
         if (v1 != NULL) {
             v1->vt->vf0_deleting_dtor(v1, 1);

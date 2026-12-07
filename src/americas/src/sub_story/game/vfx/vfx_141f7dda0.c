@@ -196,7 +196,7 @@ void sub_141f7dda0(void *a1, struct s_141f7dda0_1 *a2, void *a3, struct s_141f7d
     } else if (v6 == 1) {
         v127 = (struct s_140070620_0 *)sub_144d9f7c0(a2->f0x9c_32);
         if (v127 != NULL) {
-            sub_140070290(v127,   &v128);
+            ((void (*)(FD_ANYARGS))sub_140070290)(v127,   &v128);
             v129 = (uint32_t)v128;
             v130 = (uint128_t)as_u32(as_f32((uint32_t)v128) * 0.63661975f);
             v131 = v_shuffle32x4(v130, v130, 0, 0, 0, 0);

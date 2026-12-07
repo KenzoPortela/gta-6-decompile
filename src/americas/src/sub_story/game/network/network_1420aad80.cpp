@@ -25,7 +25,7 @@ uint64_t class_146504c60::vf3(struct s_140080e00_33 *a2, struct s_140026960_0 *a
     v1 = a2->f0x28_16;
     if (v1 != 0) {
         v2 = (void *)a2->f0x20_64;
-        v3 = v2 + ((uint64_t)v1 << 2);
+        v3 = ((char *)(v2)) + ((uint64_t)v1 << 2);
         v4 = *(uint32_u *)&g_14999e788;
         do {
             if ((uint32_t)v4 == 0) {
@@ -64,12 +64,12 @@ uint64_t class_146504c60::vf3(struct s_140080e00_33 *a2, struct s_140026960_0 *a
                 v4 = *(uint32_u *)&g_14999e788;
             }
             v17 = *(uint64_u *)(v16 + 16);
-            v2 = v2 + 4;
+            v2 = ((char *)(v2)) + 4;
             *(uint128_t *)&self->f0x10_64 = *(uint128_t *)&self->f0x10_64 | *(uint128_u *)v16;
             self->f0x20_64 = self->f0x20_64 | v17;
         } while (v2 != v3);
     }
-    v18 = (struct s_1420aad80_34 *)sub_144e8f430(a3->f0x20_64 + 16, *(uint32_u *)&g_14999e7ac);
+    v18 = (struct s_1420aad80_34 *)sub_144e8f430(((void *)(a3->f0x20_64 + 16)), *(uint32_u *)&g_14999e7ac);
     if (v18 != NULL) {
         self->f0x10_64 = self->f0x10_64 | v18->f0x10_64;
         self->f0x18_64 = self->f0x18_64 | v18->f0x18_64;

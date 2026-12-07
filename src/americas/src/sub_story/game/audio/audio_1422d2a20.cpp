@@ -14,7 +14,7 @@ int8_t class_1461a5cf0__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1422d2aa0(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1422d2aa0)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
@@ -36,7 +36,7 @@ int32_t class_1461a5cf0::vf7()
     struct s_1423096d0_0 *v1;
     uint32_t v2;
 
-    v1 = *(ptr_u *)&g_14999abd8;
+    v1 = ((struct s_1400c69e0_33 *)(*(ptr_u *)&g_14999abd8));
     v2 = this->f0x8_32;
     if (v2 == 0) {
         return sub_1423096d0(v1);

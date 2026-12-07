@@ -15,20 +15,20 @@ uint64_t sub_141d0cb60(struct s_141d0cb60_0 *a1, void *a2)
     uint32_t v5;
 
     if (a2 == a1) {
-        return sub_145712920(a1, 0);
+        return ((uint64_t (*)(FD_ANYARGS))sub_145712920)(a1, 0);
     }
     sub_1457128c0(a1);
     if (a2 == NULL) {
-        return sub_145712920(a1, 0);
+        return ((uint64_t (*)(FD_ANYARGS))sub_145712920)(a1, 0);
     }
     v1 = sub_1454579f0(a2);
     if ((uint8_t)v1 == 255) {
-        return sub_145712920(a1, 0);
+        return ((uint64_t (*)(FD_ANYARGS))sub_145712920)(a1, 0);
     }
     sub_1458355d0(a1, (uint8_t)v1);
     a1->f0x50_64 = (uint64_t)a2;
     if (*(uint16_u *)&g_146cece24 == 0) {
-        return sub_145712920(a1, 0);
+        return ((uint64_t (*)(FD_ANYARGS))sub_145712920)(a1, 0);
     }
     v2 = 4;
     v3 = 0;
@@ -41,5 +41,5 @@ uint64_t sub_141d0cb60(struct s_141d0cb60_0 *a1, void *a2)
         v3 = v3 + 1;
         v2 = v2 + 12;
     } while (v3 < *(uint16_u *)&g_146cece24);
-    return sub_145712920(a1, 0);
+    return ((uint64_t (*)(FD_ANYARGS))sub_145712920)(a1, 0);
 }

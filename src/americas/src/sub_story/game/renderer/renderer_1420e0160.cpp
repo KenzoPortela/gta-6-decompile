@@ -22,7 +22,7 @@ int8_t class_1465fdf80::vf4(struct s_14004dc20_0 *a2)
             v3 = 0;
             return (uint8_t)(uint64_t)v2 & v3;
         }
-        v2 = *(ptr_u *)((void *)v2 + ((int64_t)(int32_t)this->f0x14_32 << 3) + 48);
+        v2 = ((struct s_1420e0160_33 *)(*(ptr_u *)(((char *)((void *)v2)) + ((int64_t)(int32_t)this->f0x14_32 << 3) + 48)));
         if (v2 == NULL) {
             v3 = 0;
             return (uint8_t)(uint64_t)v2 & v3;
@@ -52,25 +52,25 @@ int8_t class_1465fdf80::vf4(struct s_14004dc20_0 *a2)
                 v6 = v2->f0x28_32;
                 break;
             case 5:
-                v2 = *(ptr_u *)(v2->f0x10_64 + 16);
+                v2 = ((struct s_1420e0160_33 *)(*(ptr_u *)(v2->f0x10_64 + 16)));
                 v6 = (uint32_t)v2->f0x10_16 - 1;
                 break;
             case 6:
                 v7 = v2->f0x20_32;
                 v8 = v2->f0x28_32;
-                v9 = *(ptr_u *)(v2->f0x10_64 + 16);
+                v9 = ((struct s_1420e0160_33 *)(*(ptr_u *)(v2->f0x10_64 + 16)));
                 v10 = v7 < 0 ? 0 : (v7 < v8 ? v7 : v8);
                 v2 = (struct s_1420e0160_33 *)v9->f0x8_64;
                 v11 = (uint32_t)v9->f0x10_16 - 1;
-                v6 = *(uint32_u *)((void *)v2 + ((uint64_t)(uint32_t)(v10 < 0 ? 0 : (v10 < v11 ? v10 : v11)) << 2));
+                v6 = *(uint32_u *)(((char *)((void *)v2)) + ((uint64_t)(uint32_t)(v10 < 0 ? 0 : (v10 < v11 ? v10 : v11)) << 2));
                 break;
             case 7:
                 v12 = v2->f0x28_32;
-                v13 = *(ptr_u *)(v2->f0x10_64 + 16);
+                v13 = ((struct s_1420e0160_33 *)(*(ptr_u *)(v2->f0x10_64 + 16)));
                 v14 = ~(v12 >> 31) & v12;
                 v2 = (struct s_1420e0160_33 *)v13->f0x8_64;
                 v15 = (uint32_t)v13->f0x10_16 - 1;
-                v6 = *(uint32_u *)((void *)v2 + ((uint64_t)(uint32_t)(v14 < v15 ? v14 : v15) << 2));
+                v6 = *(uint32_u *)(((char *)((void *)v2)) + ((uint64_t)(uint32_t)(v14 < v15 ? v14 : v15) << 2));
                 break;
             default:
                 __unreachable();

@@ -6,5 +6,5 @@
 
 uint64_t class_1461ade40::vf3()
 {
-    return sub_1419699b0(this, 3);
+    return sub_1419699b0(((struct class_1461ade80 *)(this)), 3);
 }

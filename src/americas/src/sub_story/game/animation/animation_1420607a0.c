@@ -50,7 +50,7 @@ void sub_1420607a0(struct s_1420607a0_0 *a1, struct s_1420607a0_1 *a2)
                 v10 = a2->f0x4_32;
                 if (v10 == a2->f0x0_32) {
                     v11 = v10 >> 1;
-                    sub_140fdaec0(a2, (v10 > 1 ? v11 : 1) + v10, (uint8_t)v11);
+                    ((void (*)(FD_ANYARGS))sub_140fdaec0)(a2, (v10 > 1 ? v11 : 1) + v10, (uint8_t)v11);
                     v12 = a2->f0x4_32;
                 } else {
                     v12 = v10;

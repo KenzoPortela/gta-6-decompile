@@ -76,7 +76,7 @@ __regs_t sub_142134b00(struct class_1466beb80 *a1, struct s_142134b00_1 *a2)
         }
     }
     local_38 = *(uint128_t *)((void *)v2 + 48);
-    sub_14000b050(v3, &local_38, 0,   &v14);
-    sub_1451afc10(a2, 5.0f, as_f32((uint32_t)v14) - v6, 1.0f, 0,   &v15);
+    ((uint64_t (*)(FD_ANYARGS))sub_14000b050)(v3, &local_38, 0,   &v14);
+    ((uint128_t (*)(FD_ANYARGS))sub_1451afc10)(a2, 5.0f, as_f32((uint32_t)v14) - v6, 1.0f, 0,   &v15);
     return __tailcall(sub_1453e5ef0(v1, insert128(v15, as_u32(f32_min_x86(as_f32((uint32_t)v15) * *(float_u *)(a1->f0x3a8_64 + 3280), v1->f0x1d4_f32)), 0, 32)));
 }

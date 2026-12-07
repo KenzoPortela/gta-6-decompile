@@ -19,24 +19,24 @@ struct class_146330040 *class_146330040::ctor(struct s_1400016d0_33 *a2, uint8_t
     uint64_t v1, v2;
 
     ((struct class_1466503a0 *)((struct class_1466503a0 *)this))->ctor();
-    this->vt = (void *)&g_146330040;
+    this->vt = ((struct class_146330040_vtbl *)((void *)&g_146330040));
     this->f0x230_8 = a3;
     this->f0x231_8 = 0;
     this->f0x238_64 = (uint64_t)a2;
     if (a2 != NULL) {
-        sub_1450caf90(a2, (void *)this + 568);
+        sub_1450caf90(a2, ((char *)((void *)this)) + 568);
     }
     ((struct class_14633ab50 *)((struct class_14633ab50 *)((uint64_t)this + 576)))->ctor();
     ((struct class_1463b6720 *)((struct class_1463b6720 *)((uint64_t)this + 672)))->ctor();
     this->f0x2f0_64 = 0;
-    *(uint128_t *)((void *)this + 736) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 736) = 0;
     this->f0x2f0_32 = 12;
     this->f0x328_64 = 12;
     this->f0x3f0_32 = 3;
     this->f0x3f4_8 = 0;
-    sub_1452f06f0((void *)this + 1016);
-    sub_1452f06f0((void *)this + 1032);
-    sub_1452f06f0((void *)this + 1048);
+    sub_1452f06f0(((struct s_140003c80_0 *)(((char *)((void *)this)) + 1016)));
+    sub_1452f06f0(((struct s_140003c80_0 *)(((char *)((void *)this)) + 1032)));
+    sub_1452f06f0(((struct s_140003c80_0 *)(((char *)((void *)this)) + 1048)));
     this->f0x428_64 = 12;
     this->f0x460_64 = 12;
     this->f0x528_32 = 3;
@@ -44,10 +44,10 @@ struct class_146330040 *class_146330040::ctor(struct s_1400016d0_33 *a2, uint8_t
     this->f0x530_64 = 0xbf800000bf800000;
     this->f0x538_32 = 0xbf800000;
     this->f0x580_64 = 0;
-    sub_1411c52c0((void *)this + 1344);
+    sub_1411c52c0(((struct s_1401bd0b0_0 *)(((char *)((void *)this)) + 1344)));
     this->f0x5b0_32 = 0;
-    *(v256_u *)((void *)this + 1424) = v256(0, 0, 0, 0);
-    *(uint128_u *)((void *)this + 1463) = 0;
+    *(v256_u *)(((char *)((void *)this)) + 1424) = v256(0, 0, 0, 0);
+    *(uint128_u *)(((char *)((void *)this)) + 1463) = 0;
     this->f0x5c7_8 = 0;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x142;
     if ((*(uint8_t *)&g_14a955038 & 4) == 0) {

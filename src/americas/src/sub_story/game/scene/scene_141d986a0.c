@@ -24,7 +24,7 @@ __regs_t sub_141d986a0(struct s_141d986a0_0 *a1, struct s_141d986a0_1 *a2)
         v3 = 1092;
         v4 = 0x1a85d438;
     } else {
-        v5 = sub_1419f1a00(a1, a2,   &v6);
+        v5 = ((int8_t (*)(FD_ANYARGS))sub_1419f1a00)(a1, a2,   &v6);
         if ((uint8_t)v5 == 0) {
             v1 = (struct s_1457d1ec0_0 *)&g_146dd5b58;
             v2 = 1;
@@ -37,7 +37,7 @@ __regs_t sub_141d986a0(struct s_141d986a0_0 *a1, struct s_141d986a0_1 *a2)
                 a1->f0x4_16 = bswap16(v8);
                 return __regs(  v8,   v6);
             }
-            sub_1402675a0(&g_146dd5b58, 4, __noarg, 1105, 0xafdc3286, 3, v7);
+            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146dd5b58, 4, __noarg, 1105, 0xafdc3286, 3, v7);
             v1 = (struct s_1457d1ec0_0 *)&g_146dd5b58;
             v2 = 1;
             v3 = 1105;

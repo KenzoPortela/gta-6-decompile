@@ -41,7 +41,7 @@ uint64_t class_1461b1750::vf2(void *a2, void *a3, struct s_14127ac00_0 *a4)
                     local_44 = v6;
                     VCALL(a3, 13)(a3, local_40);
                     v7 = VCALL(a3, 12)(a3);
-                    v2 = sub_140592930(a4, VCALL(a3, 5)(a3), (uint32_t)v7, local_40, &local_44, 4, 11, local_38);
+                    v2 = sub_140592930(a4, VCALL(a3, 5)(a3), (uint32_t)v7, ((struct s_140063cc0_0 *)(local_40)), ((uint64_t)(&local_44)), 4, 11, ((uint64_t)(local_38)));
                 }
             }
         }

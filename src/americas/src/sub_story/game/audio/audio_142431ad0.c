@@ -234,7 +234,7 @@ double sub_142431e90(struct s_142431e90_0 *a1, uint32_t a2)
             v2 = 0xbff0000000000000;
         } else {
             v4 = v1->f0x10_f64;
-            sub_1409d2090(v3,   &v5);
+            ((void * (*)(FD_ANYARGS))sub_1409d2090)(v3,   &v5);
             v2 = as_u64(f64_max_x86(as_f64((uint64_t)v5) - v1->f0x0_f64, 0.0) + v4);
         }
     }

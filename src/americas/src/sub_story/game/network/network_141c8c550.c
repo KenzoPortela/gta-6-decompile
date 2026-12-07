@@ -216,7 +216,7 @@ int32_t sub_141c8c550(struct s_141c8c550_0 *a1, struct s_141c8c550_1 *a2, struct
         v37 = v35 + ((uint64_t)v34 << 4);
         *(ptr_u *)v37 = v31;
         *(uint32_u *)(v37 + 8) = v26;
-        sub_144d9dab0(&g_149271d80, (uint8_t)v36);
+        ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149271d80, (uint8_t)v36);
     }
     v38 = *(uint64_u *)&local_299[65];
     if (v38 != 0) {

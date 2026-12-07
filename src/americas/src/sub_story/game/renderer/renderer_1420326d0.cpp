@@ -14,17 +14,17 @@ struct class_146470ec0 *class_146470ec0::deleting_dtor(uint32_t a2)
     void *v1, *v3;
     uint64_t v2;
 
-    self->vt = (void *)&g_14646f4c0;
-    sub_140ad4f60((void *)self + 2064);
-    self->vt = (void *)&g_14646f330;
+    self->vt = ((struct class_146470ec0_vtbl *)((void *)&g_14646f4c0));
+    sub_140ad4f60(((char *)((void *)self)) + 2064);
+    self->vt = ((struct class_146470ec0_vtbl *)((void *)&g_14646f330));
     self->f0x384_32 = 0;
     v1 = (void *)self->f0x388_64;
     if ((uint64_t)self + 912 != (uint64_t)v1 && v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     self->f0x380_32 = 48;
     self->f0x388_64 = 0;
-    self->vt = (void *)&g_14646d210;
+    self->vt = ((struct class_146470ec0_vtbl *)((void *)&g_14646d210));
     v2 = self->f0x328_64;
     if (v2 != 0) {
         sub_144d9c130(v2);
@@ -36,7 +36,7 @@ struct class_146470ec0 *class_146470ec0::deleting_dtor(uint32_t a2)
     }
     ((struct class_14646d8b0 *)((struct class_14646d8b0 *)self))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(self, 144);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(self, 144);
     }
     return self;
 }

@@ -65,7 +65,7 @@ uint64_t sub_141e754c0(void)
         v2 = v4;
         v3 = v7;
     }
-    sub_1403c9020(local_a8,   &v8);
+    ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)(local_a8,   &v8);
     if (v5->f0x94_32 != -1) {
         v8 = sub_143b6fe00(*(uint64_u *)&g_14abcd240, v5, *(uint64_u *)&g_149276cf0);
     }

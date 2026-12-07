@@ -17,7 +17,7 @@ int32_t class_14628e5e0::vf86(struct s_1400016d0_33 *a2)
     int32_t v3;
     uint64_t v4;
 
-    v1 = (struct s_144ef6160_0 *)sub_140aed2d0(this);
+    v1 = (struct s_144ef6160_0 *)sub_140aed2d0(((struct class_14625ec90 *)(this)));
     if (((v1 == NULL) | ((uint8_t)sub_144ef6160(a2) ^ 1)) == 0) {
         if ((uint8_t)sub_144ef6160(v1) != 0) {
             return ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf86(a2);
@@ -36,7 +36,7 @@ int32_t class_14628e5e0::vf86(struct s_1400016d0_33 *a2)
     }
     v4 = 0;
     for (;;) {
-        if ((uint32_t)*(uint16_u *)((void *)v2 + (v4 << 2) + 290) << 16 == 0x1920000) break;
+        if ((uint32_t)*(uint16_u *)(((char *)((void *)v2)) + (v4 << 2) + 290) << 16 == 0x1920000) break;
         v4 = v4 + 1;
         if ((uint64_t)v3 == v4) {
             return ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf86(a2);

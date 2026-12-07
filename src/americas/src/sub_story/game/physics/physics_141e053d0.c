@@ -55,7 +55,7 @@ void sub_141e053d0(struct s_141e053d0_0 *a1, struct s_141e053d0_1 *a2, uint8_t a
     v4 = (void *)(a1->f0x8_64 + 4592);
     *(uint32_u *)v4 = 0;
     *(uint32_u *)&local_128[8] = 8;
-    sub_1454190d0(v1, (void *)a1 + 0x28a0,   &v5);
+    ((void * (*)(FD_ANYARGS))sub_1454190d0)(v1, (void *)a1 + 0x28a0,   &v5);
     *(uint32_u *)local_128 = v5;
     v6 = a1->f0x18_64;
     *(uint32_u *)&local_128[4] = v6 == 0 ? (uint32_t)v3 : 0;

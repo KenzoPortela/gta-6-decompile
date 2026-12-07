@@ -14,7 +14,7 @@ struct class_146625320 *class_146625320::deleting_dtor(uint32_t a2)
     uint32_t v4, v7;
     uint64_t v5, v6;
 
-    this->vt = (void *)&g_146625320;
+    this->vt = ((struct class_146625320_vtbl *)((void *)&g_146625320));
     v1 = (void *)this->f0x28_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);
@@ -23,7 +23,7 @@ struct class_146625320 *class_146625320::deleting_dtor(uint32_t a2)
     for (;;) {
         v2 = this->f0x20_16;
         if (v2 == 0) break;
-        v3 = *(ptr_u *)this->f0x18_64;
+        v3 = ((struct s_140705c60_3 *)(*(ptr_u *)this->f0x18_64));
         if (v3 == NULL) continue;
         v4 = (uint32_t)v2 - 1;
         if (v2 != 1) {
@@ -44,7 +44,7 @@ struct class_146625320 *class_146625320::deleting_dtor(uint32_t a2)
     }
     ((struct class_146625350 *)((struct class_146625350 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 48);
     }
     return this;
 }

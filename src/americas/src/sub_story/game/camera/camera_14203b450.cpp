@@ -10,6 +10,6 @@ int32_t sub_14203b450(struct s_14203b450_0 *a1)
     struct s_14203b450_32 *v1;
 
     v1 = (struct s_14203b450_32 *)a1->f0x110_64;
-    sub_140828ac0(a1, v1->f0x8c_32, v1->f0x90_64);
+    sub_140828ac0(a1, v1->f0x8c_32, ((void *)(v1->f0x90_64)));
     return ((struct class_14647f7a0 *)((struct class_14647f7a0 *)a1))->vf6();
 }

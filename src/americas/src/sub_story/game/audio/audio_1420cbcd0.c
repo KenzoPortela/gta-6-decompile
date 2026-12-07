@@ -14,7 +14,7 @@ void *class_1465ea650__vf19(struct class_1465ea650 *self, void *a2, uint64_t a3)
     v2 = *(uint64_u *)(v1->f0x0_64 + 152);
     if (v2 != (uint64_t)class_1465e6e10__vf19) {
         if (v2 == (uint64_t)sub_144e47ed0) {
-            sub_144e47ed0(v1, a2, a3, sub_144e47ed0);
+            ((void * (*)(FD_ANYARGS))sub_144e47ed0)(v1, a2, a3, sub_144e47ed0);
         } else if (v2 != (uint64_t)sub_144e48520) {
             ((fn_t)v2)(v1, a2, a3, sub_144e48520);
         } else {

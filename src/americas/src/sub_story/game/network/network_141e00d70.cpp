@@ -17,10 +17,10 @@ struct class_14630a370 *class_14630a370::ctor()
     uint16_t v4;
 
     ((struct class_146186550 *)((struct class_146186550 *)self))->ctor(0x2eee4644, &g_147bc4ff8, *(uint64_u *)&g_149975388, 1);
-    self->vt = (void *)&g_14630a370;
-    *(uint128_u *)((void *)self + 1152) = 0;
-    sub_1412ec560((void *)self + 1168);
-    memset((void *)self + 1360, 0, 276);
+    self->vt = ((struct class_14630a370_vtbl *)((void *)&g_14630a370));
+    *(uint128_u *)(((char *)((void *)self)) + 1152) = 0;
+    sub_1412ec560(((struct s_1401424c0_35 *)(((char *)((void *)self)) + 1168)));
+    memset(((char *)((void *)self)) + 1360, 0, 276);
     self->f0x668_16 = 0;
     self->f0x66a_16 = 0;
     self->f0x66c_16 = 0;
@@ -31,7 +31,7 @@ struct class_14630a370 *class_14630a370::ctor()
         if (v1 != 0) {
             v3 = (void *)(v1 + v2);
             *(uint128_u *)v3 = 0;
-            *(uint64_u *)(v3 + 16) = 0;
+            *(uint64_u *)(((char *)(v3)) + 16) = 0;
         }
         v2 = v2 + 168;
     } while (v2 != 0x5490);
@@ -50,10 +50,10 @@ struct class_14630a370 *class_14630a370::ctor()
     }
     self->f0x658_64 = v1;
     self->f0x660_32 = 0x800080;
-    *(v256_u *)((void *)self + 1712) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)self + 1648) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)self + 1680) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)self + 1736) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 1712) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 1648) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 1680) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 1736) = v256(0, 0, 0, 0);
     self->f0x6e8_64 = 0xffffffffffffffff;
     self->f0x6f0_32 = 0xffffffff;
     self->f0x6f6_8 = 0;

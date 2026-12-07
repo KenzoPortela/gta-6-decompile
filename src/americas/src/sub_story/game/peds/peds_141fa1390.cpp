@@ -11,7 +11,7 @@ struct class_14621fea0 *class_14621fea0::vf140()
 
     v1 = (struct class_14621fea0 *)sub_140871a00();
     if (v1 != NULL) {
-        ((struct class_14621fea0 *)(v1))->ctor((void *)this + 192, sub_140f371e0(this->f0xd0_32));
+        ((struct class_14621fea0 *)(v1))->ctor(((char *)((void *)this)) + 192, ((uint64_t)(sub_140f371e0(this->f0xd0_32))));
     }
     return v1;
 }

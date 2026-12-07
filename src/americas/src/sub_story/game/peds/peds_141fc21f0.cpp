@@ -35,14 +35,14 @@ int32_t class_14632efa0::vf6(struct s_1400f0f10_33 *a2)
         v12 = v10 >> 7;
         for (;;) {
             v13 = v12 & v5;
-            v14 = v7 + (uint64_t)v13 * 144;
+            v14 = ((char *)(v7)) + (uint64_t)v13 * 144;
             v15 = *(uint128_t *)v14;
             v16 = movemask8x16(v_eq8x16(v15, v_shuffle8x16(v11, v11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
             if (v16 != 0) {
                 v17 = (uint16_t)v16;
                 for (;;) {
                     v18 = ctz32(v17);
-                    if (*(uint64_u *)(v14 + ((uint64_t)v18 << 3) + 16) == v6) {
+                    if (*(uint64_u *)(((char *)(v14)) + ((uint64_t)v18 << 3) + 16) == v6) {
                         if ((v18 | (v13 << 4)) != -1) {
                             return 0;
                         }

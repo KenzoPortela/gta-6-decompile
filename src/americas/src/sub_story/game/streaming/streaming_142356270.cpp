@@ -9,9 +9,9 @@ void sub_142356270(uint64_t a1, struct class_1461bc450 *a2)
     void *v1;
 
     if (a2 != NULL) {
-        *(uint128_u *)((void *)a2 + 8) = 0;
-        a2->vt = (void *)&g_1461bc450;
-        v1 = (void *)a2 + 24;
+        *(uint128_u *)(((char *)((void *)a2)) + 8) = 0;
+        a2->vt = ((struct class_1461bc450_vtbl *)((void *)&g_1461bc450));
+        v1 = ((char *)((void *)a2)) + 24;
         ((struct class_1461b2670 *)((struct class_1461b2670 *)v1))->ctor(); return;
     }
     return;

@@ -57,7 +57,7 @@ int32_t sub_141d40270(struct s_1401761e0_0 *a1, uint32_t a2)
     } else {
         sub_1407d50f0(v3);
         sub_1441e44c0(&local_198, &g_146c32008);
-        sub_1407d50f0(v3, 8);
+        ((void (*)(FD_ANYARGS))sub_1407d50f0)(v3, 8);
     }
     v6 = (uint64_t)local_179 & 0xfffffffffffffff0;
     if (v6 != 0) {

@@ -60,7 +60,7 @@ int32_t class_1465febb0::vf4(struct s_14004dc20_0 *a2)
             if (v7 || v6 == NULL) {
                 return v2;
             }
-            sub_144e40a00(sub_1450bb780(v6->f0x9c_32), &local_38);
+            sub_144e40a00(((struct class_14653e240 *)(sub_1450bb780(v6->f0x9c_32))), &local_38);
             v11 = local_38;
             v12 = v_fmul32x4(v11, v11);
             v13 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7)));

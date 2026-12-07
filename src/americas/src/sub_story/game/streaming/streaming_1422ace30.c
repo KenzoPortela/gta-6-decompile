@@ -80,7 +80,7 @@ struct s_1422ace30_0 *sub_1422ace30(struct s_1422ace30_0 *a1, uint32_t a2)
             if (v16 == NULL) goto continue_b24;
             do {
                 v17 = (struct s_1422ace30_39 *)v16->f0x8_64;
-                sub_144d9c130(v16, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 16);
                 v16 = v17;
             } while (v16 != NULL);
             v15 = a1->f0x240_32;
@@ -97,7 +97,7 @@ struct s_1422ace30_0 *sub_1422ace30(struct s_1422ace30_0 *a1, uint32_t a2)
     a1->f0x240_32 = 0;
     sub_1422a41f0((void *)a1 + 64);
     if (a2 != 0) {
-        sub_144d9c130(a1, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 16);
     }
     return a1;
 }

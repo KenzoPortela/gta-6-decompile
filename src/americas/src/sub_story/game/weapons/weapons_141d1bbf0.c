@@ -17,7 +17,7 @@ int32_t sub_141d1bbf0(struct s_141d1bbf0_0 *a1, struct s_1404e39e0_0 *a2, struct
 
     if (a1->f0x0_32 != 0) {
         if (a3->f0x18_32 != 0) {
-            sub_144fc2180(0, "Frame",   &v1);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Frame",   &v1);
             v2 = a3->f0x18_32;
             if (v2 != 0) {
                 v3 = (int64_t)v2 << 2;
@@ -29,14 +29,14 @@ int32_t sub_141d1bbf0(struct s_141d1bbf0_0 *a1, struct s_1404e39e0_0 *a2, struct
                 }
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, "Frame", a1->f0x0_32)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, "Frame", a1->f0x0_32)   == 0) {
             return 0;
         }
     }
 L_b3:
     if (a1->f0x4_32 != 0) {
         if (a3->f0x18_32 != 0) {
-            sub_144fc2180(0, "Frame2",   &v5);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Frame2",   &v5);
             v6 = a3->f0x18_32;
             if (v6 != 0) {
                 v7 = (int64_t)v6 << 2;
@@ -47,14 +47,14 @@ L_b3:
                 } while (v7 != v8);
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, "Frame2", a1->f0x4_32)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, "Frame2", a1->f0x4_32)   == 0) {
             return 0;
         }
     }
 L_b4:
     if (a1->f0x8_32 != 0) {
         if (a3->f0x18_32 != 0) {
-            sub_144fc2180(0, "Mag",   &v9);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Mag",   &v9);
             v10 = a3->f0x18_32;
             if (v10 != 0) {
                 v11 = (int64_t)v10 << 2;
@@ -66,14 +66,14 @@ L_b4:
                 }
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, "Mag", a1->f0x8_32)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, "Mag", a1->f0x8_32)   == 0) {
             return 0;
         }
     }
 L_b7:
     if (a1->f0xc_32 != 0) {
         if (a3->f0x18_32 != 0) {
-            sub_144fc2180(0, "Muzzle",   &v13);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Muzzle",   &v13);
             v14 = a3->f0x18_32;
             if (v14 != 0) {
                 v15 = (int64_t)v14 << 2;
@@ -85,14 +85,14 @@ L_b7:
                 }
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, "Muzzle", a1->f0xc_32)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, "Muzzle", a1->f0xc_32)   == 0) {
             return 0;
         }
     }
 L_b8:
     if (a1->f0x10_32 != 0) {
         if (a3->f0x18_32 != 0) {
-            sub_144fc2180(0, "Accs",   &v17);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Accs",   &v17);
             v18 = a3->f0x18_32;
             if (v18 != 0) {
                 v19 = (int64_t)v18 << 2;
@@ -103,14 +103,14 @@ L_b8:
                 } while (v19 != v20);
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, "Accs", a1->f0x10_32)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, "Accs", a1->f0x10_32)   == 0) {
             return 0;
         }
     }
 L_b9:
     if (a1->f0x14_32 != 0) {
         if (a3->f0x18_32 != 0) {
-            sub_144fc2180(0, "Barrel",   &v21);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Barrel",   &v21);
             v22 = a3->f0x18_32;
             if (v22 != 0) {
                 v23 = (int64_t)v22 << 2;
@@ -122,14 +122,14 @@ L_b9:
                 }
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, "Barrel", a1->f0x14_32)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, "Barrel", a1->f0x14_32)   == 0) {
             return 0;
         }
     }
 L_b12:
     if (a1->f0x18_32 != 0) {
         if (a3->f0x18_32 != 0) {
-            sub_144fc2180(0, "Bolt",   &v25);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Bolt",   &v25);
             v26 = a3->f0x18_32;
             if (v26 != 0) {
                 v27 = (int64_t)v26 << 2;
@@ -141,14 +141,14 @@ L_b12:
                 }
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, "Bolt", a1->f0x18_32)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, "Bolt", a1->f0x18_32)   == 0) {
             return 0;
         }
     }
 L_b15:
     if (a1->f0x1c_32 != 0) {
         if (a3->f0x18_32 != 0) {
-            sub_144fc2180(0, "Stock",   &v29);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Stock",   &v29);
             v30 = a3->f0x18_32;
             if (v30 != 0) {
                 v31 = (int64_t)v30 << 2;
@@ -160,14 +160,14 @@ L_b15:
                 }
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, "Stock", a1->f0x1c_32)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, "Stock", a1->f0x1c_32)   == 0) {
             return 0;
         }
     }
 L_b18:
     if (a1->f0x20_32 != 0) {
         if (a3->f0x18_32 != 0) {
-            sub_144fc2180(0, "Sight",   &v33);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Sight",   &v33);
             v34 = a3->f0x18_32;
             if (v34 != 0) {
                 v35 = (int64_t)v34 << 2;
@@ -179,14 +179,14 @@ L_b18:
                 }
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, "Sight", a1->f0x20_32)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, "Sight", a1->f0x20_32)   == 0) {
             return 0;
         }
     }
 L_b21:
     if (a1->f0x24_32 != 0) {
         if (a3->f0x18_32 != 0) {
-            sub_144fc2180(0, "Grip",   &v37);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Grip",   &v37);
             v38 = a3->f0x18_32;
             if (v38 != 0) {
                 v39 = (int64_t)v38 << 2;
@@ -198,14 +198,14 @@ L_b21:
                 }
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, "Grip", a1->f0x24_32)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, "Grip", a1->f0x24_32)   == 0) {
             return 0;
         }
     }
 L_b24:
     if (a1->f0x28_32 != 0) {
         if (a3->f0x18_32 != 0) {
-            sub_144fc2180(0, "Trigger",   &v41);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Trigger",   &v41);
             v42 = a3->f0x18_32;
             if (v42 != 0) {
                 v43 = (int64_t)v42 << 2;
@@ -217,14 +217,14 @@ L_b24:
                 }
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, "Trigger", a1->f0x28_32)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, "Trigger", a1->f0x28_32)   == 0) {
             return 0;
         }
     }
 L_b27:
     if (a1->f0x2c_32 != 0) {
         if (a3->f0x18_32 != 0) {
-            sub_144fc2180(0, "Under",   &v45);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Under",   &v45);
             v46 = a3->f0x18_32;
             if (v46 != 0) {
                 v47 = (int64_t)v46 << 2;
@@ -235,7 +235,7 @@ L_b27:
                 } while (v47 != v48);
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, "Under", a1->f0x2c_32)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, "Under", a1->f0x2c_32)   == 0) {
             return 0;
         }
     }
@@ -245,7 +245,7 @@ L_b28:
         return v49;
     }
     if (a3->f0x18_32 != 0) {
-        sub_144fc2180(0, "Size",   &v50);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Size",   &v50);
         v51 = a3->f0x18_32;
         if (v51 != 0) {
             v52 = (int64_t)v51 << 2;
@@ -258,7 +258,7 @@ L_b28:
             } while (v52 != v53);
         }
     }
-    if ((uint8_t)sub_1404e39d0(a2, "Size", a1->f0x30_32)   != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, "Size", a1->f0x30_32)   != 0) {
         return v49;
     }
     return 0;

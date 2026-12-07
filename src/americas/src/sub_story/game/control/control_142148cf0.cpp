@@ -8,9 +8,9 @@ struct class_146711020 *sub_142148cf0(uint64_t a1, void *a2)
 {
     struct class_146711020 *v1;
 
-    v1 = *(ptr_u *)a2;
-    ((struct class_1463cd890 *)((struct class_1463cd890 *)v1))->ctor(a1);
-    v1->vt = (void *)&g_146711020;
+    v1 = ((struct class_146711020 *)(*(ptr_u *)a2));
+    ((struct class_1463cd890 *)((struct class_1463cd890 *)v1))->ctor(((void *)(a1)));
+    v1->vt = ((struct class_146711020_vtbl *)((void *)&g_146711020));
     v1->f0x98_8 = 0;
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 160;

@@ -19,9 +19,9 @@ int32_t class_14662f420::vf33()
     this->f0x70_64 = 0;
     this->f0x68_32 = 0;
     this->f0x39a0_32 = 0;
-    sub_141614570((void *)this + 528);
-    sub_141614570((void *)this + 3344);
-    sub_141614570((void *)this + 6160);
-    sub_141614570((void *)this + 8976);
-    return sub_141614570((void *)this + 0x2e10);
+    sub_141614570(((struct s_1404edde0_0 *)(((char *)((void *)this)) + 528)));
+    sub_141614570(((struct s_1404edde0_0 *)(((char *)((void *)this)) + 3344)));
+    sub_141614570(((struct s_1404edde0_0 *)(((char *)((void *)this)) + 6160)));
+    sub_141614570(((struct s_1404edde0_0 *)(((char *)((void *)this)) + 8976)));
+    return sub_141614570(((struct s_1404edde0_0 *)(((char *)((void *)this)) + 0x2e10)));
 }

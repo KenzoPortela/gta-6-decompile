@@ -76,7 +76,7 @@ void sub_142077260(struct s_142077260_0 *a1, struct s_142077260_1 *a2)
     if (v11 != NULL) {
         if ((*(uint8_t *)(v11->f0x10_64 + 867) & 2) != 0) {
             if ((uint8_t)sub_144eb1320(a2->f0x9c_32) != 0) {
-                sub_14062de50(a2,   &v12);
+                ((void * (*)(FD_ANYARGS))sub_14062de50)(a2,   &v12);
                 v13 = v9->f0x10_32;
                 *(uint32_u *)&local_598[24] = 0;
                 v14 = f32_max_x86(0.0f, as_f32((uint32_t)v12));

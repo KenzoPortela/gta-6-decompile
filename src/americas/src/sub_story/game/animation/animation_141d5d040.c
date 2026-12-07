@@ -41,7 +41,7 @@ void sub_141d5d040(uint32_t a1)
     sub_144ec8b40();
     sub_141b50840(sub_140539010(), 7);
     if (*(uint64_u *)&g_147453e88 != 0) {
-        sub_145c8f5f0(&g_147453e68, 7);
+        ((uint64_t (*)(FD_ANYARGS))sub_145c8f5f0)(&g_147453e68, 7);
     }
     if (*(uint32_u *)&g_147453ed0 - 2 <= 3) {
         *(uint8_t *)&g_1492e0460 = 1;

@@ -13,7 +13,7 @@ uint64_t class_1461a2c90::vf9()
     ((struct class_14630f060 *)((struct class_14630f060 *)this))->vf9();
     v1 = sub_140594270(this);
     if ((uint8_t)v1 != 0) {
-        return sub_14076c100(this, 1536);
+        return sub_14076c100(((struct s_14050c330_0 *)(this)), 1536);
     }
     return v1;
 }

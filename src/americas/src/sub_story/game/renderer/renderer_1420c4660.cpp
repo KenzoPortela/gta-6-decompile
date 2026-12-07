@@ -11,6 +11,6 @@ void *class_1465c7a10::vf4()
     uint64_t local_18;
 
     local_18 = 0;
-    local_20 = sub_140bdcb00(this, sub_14112dc20, 0, &local_18);
-    return (void *)sub_140bdcb40(this, &local_20);
+    local_20 = ((uint64_t)(sub_140bdcb00(this, ((uint64_t)(sub_14112dc20)), 0, &local_18)));
+    return (void *)sub_140bdcb40(((struct s_14016e410_0 *)(this)), &local_20);
 }

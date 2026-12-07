@@ -16,6 +16,6 @@ uint64_t class_14631cdd0::vf87(uint32_t a2)
     if (v1 != NULL) {
         *(uint8_t *)v1 = 0;
     }
-    sub_144f66800(1, local_108,   &v2);
+    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(1, local_108,   &v2);
     return v2;
 }

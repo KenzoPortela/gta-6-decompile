@@ -13,15 +13,15 @@ struct class_146186550 *class_14619c180::class_14619c010__vf0_off1152(uint32_t a
     struct class_146186550 *v2;
 
     v1 = this->f0x178_64;
-    v2 = (void *)this - 1152;
+    v2 = ((struct class_146186550 *)(((char *)((void *)this)) - 1152));
     if (v1 != 0) {
         ((fn_t)v1)(((uint64_t)this + 295) & 0xfffffffffffffff0);
     }
-    v2->vt = (void *)&g_14619c0e0;
-    this->vt = (void *)&g_14619c180;
+    v2->vt = ((struct class_146186550_vtbl *)((void *)&g_14619c0e0));
+    this->vt = ((struct class_14619c180_vtbl *)((void *)&g_14619c180));
     ((struct class_146186550 *)(v2))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(v2, 0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 0);
     }
     return v2;
 }

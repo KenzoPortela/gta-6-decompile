@@ -13,5 +13,5 @@ uint64_t class_1461d9250::vf32()
     if (v1 == NULL) {
         return 0;
     }
-    return sub_145020220(v1->f0x30_8, v1->f0x9c_32);
+    return ((uint64_t)(sub_145020220(v1->f0x30_8, v1->f0x9c_32)));
 }

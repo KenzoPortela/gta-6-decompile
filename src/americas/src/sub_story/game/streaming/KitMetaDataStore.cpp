@@ -388,7 +388,7 @@ int32_t sub_141ed0060(void)
     do {
         v6 = v4 + 4096;
         *(uint16_u *)v5 = v6;
-        v5 = v5 + 4;
+        v5 = ((char *)(v5)) + 4;
         v4 = v4 + 1;
     } while (v4 != 0);
     *(uint16_u *)v5 = 0xffff;
@@ -1503,6 +1503,6 @@ int32_t sub_141ed0060(void)
     *(ptr_u *)&g_1498d4980 = (void *)&g_1498d4968;
     *(ptr_u *)&g_1498d49a0 = (void *)&g_1498d4988;
     *(ptr_u *)&g_1498d49c0 = (void *)&g_1498d49a8;
-    ((struct class_1461cf6b0 *)((struct class_1461cf6b0 *)&g_1498d49e0))->ctor("KitMetaDataStore", 113);
+    ((struct class_1461cf6b0 *)((struct class_1461cf6b0 *)&g_1498d49e0))->ctor(((void *)("KitMetaDataStore")), 113);
     return atexit(sub_143e22270);
 }

@@ -32,7 +32,7 @@ void class_14619ce68::sub_1422d4180(void *a2)
     v2 = (void *)this->f0xf68_64;
     v3 = 0;
     for (;;) {
-        v4 = *(ptr_u *)(v2 + (v3 << 3));
+        v4 = ((struct s_1422d4180_32 *)(*(ptr_u *)(((char *)(v2)) + (v3 << 3))));
         if (v4 != NULL) break;
         v3 = v3 + 1;
         if ((uint32_t)v1 == v3) {
@@ -43,7 +43,7 @@ void class_14619ce68::sub_1422d4180(void *a2)
         if (v4->f0x18_64 == (uint64_t)a2) {
             v4->f0x18_64 = 0;
         }
-        if (sub_1422d4500((void *)v4 + 16) == (uint64_t)a2) {
+        if (sub_1422d4500(((struct s_14041e7b0_33 *)(((char *)((void *)v4)) + 16))) == (uint64_t)a2) {
             v4->f0xf0_64 = 0;
         }
         v4 = (struct s_1422d4180_32 *)v4->f0x120_64;
@@ -54,7 +54,7 @@ void class_14619ce68::sub_1422d4180(void *a2)
                 v7 = (void *)this->f0xf68_64;
                 v8 = (int64_t)v6 + 1;
                 for (;;) {
-                    v4 = *(ptr_u *)(v7 + (v8 << 3) - 8);
+                    v4 = ((struct s_1422d4180_32 *)(*(ptr_u *)(((char *)(v7)) + (v8 << 3) - 8)));
                     if (v4 != NULL) break;
                     if (v8 < v5) {
                         v8 = v8 + 1;
@@ -187,10 +187,10 @@ void sub_1422d4460(struct s_1422d4460_0 *a1, uint32_t a2)
     if (v3 != 0) {
         v5 = 0;
         do {
-            v6 = *(ptr_u *)(v4 + (v5 << 3));
+            v6 = ((struct s_1422d4460_32 *)(*(ptr_u *)(((char *)(v4)) + (v5 << 3))));
             while (v6 != NULL) {
                 v7 = (struct s_1422d4460_32 *)v6->f0xa0_64;
-                v8 = v2 + ((uint64_t)(v6->f0x0_32 % a2) << 3);
+                v8 = ((char *)(v2)) + ((uint64_t)(v6->f0x0_32 % a2) << 3);
                 v6->f0xa0_64 = *(uint64_u *)v8;
                 *(ptr_u *)v8 = v6;
                 v6 = v7;
@@ -200,7 +200,7 @@ void sub_1422d4460(struct s_1422d4460_0 *a1, uint32_t a2)
     }
     a1->f0x8_32 = a2;
     if (v4 != NULL) {
-        sub_144d9c130(v4);
+        sub_144d9c130(((uint64_t)(v4)));
     }
     a1->f0x0_64 = (uint64_t)v2;
     return;
@@ -212,7 +212,7 @@ uint64_t sub_1422d4500(struct s_1422d4500_0 *a1)
 
     v1 = a1->f0xe0_64;
     if (v1 != 0) {
-        if ((uint8_t)((struct class_14619ce68 *)(*(uint64_u *)&g_149e25800))->sub_1422d4540(v1) != 0) {
+        if ((uint8_t)((struct class_14619ce68 *)(*(uint64_u *)&g_149e25800))->sub_1422d4540(((void *)(v1))) != 0) {
             return a1->f0xe0_64;
         }
     }

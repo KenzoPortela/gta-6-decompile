@@ -48,7 +48,7 @@ uint64_t sub_142027f80(struct s_142027f80_0 *a1, struct s_14050e550_1 *a2)
                 case 1: case 3:
                     return sub_14350c240(a2, a1->f0x119_8);
                 case 2:
-                    return sub_14050e110(a2, 16);
+                    return ((uint64_t (*)(FD_ANYARGS))sub_14050e110)(a2, 16);
                 default:
                     __unreachable();
                 }

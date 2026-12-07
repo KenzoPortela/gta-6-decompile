@@ -7,7 +7,7 @@
 
 int32_t class_1465d03a0::vf4(uint64_t a2, uint64_t a3)
 {
-    ((struct class_14647b600 *)((struct class_14647b600 *)this))->vf4(a2, a3);
+    ((struct class_14647b600 *)((struct class_14647b600 *)this))->vf4(((void *)(a2)), a3);
     this->f0x20_8 = 0;
     this->f0x38_64 = 0;
     this->f0x40_32 = 0;

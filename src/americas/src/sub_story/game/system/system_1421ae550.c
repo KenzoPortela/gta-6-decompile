@@ -19,7 +19,7 @@ struct s_1421ae550_0 *sub_1421ae550(struct s_1421ae550_0 *a1, struct s_1421ae550
     v1 = a2->f0x8_64;
     if (v1 != 0) {
         if (v1 > 0x555555555555555) {
-            sub_14217bc60(86);
+            ((void (*)(FD_ANYARGS))sub_14217bc60)(86);
             __trap("bp");
         }
         v2 = (v1 << 4) + (v1 << 5);

@@ -46,7 +46,7 @@ int32_t class_14619a940::vf14(struct s_14224bb20_1 *a2)
         return 2;
     }
     v1 = *(uint32_u *)(a2->f0x0_64 + 320);
-    v2 = *(ptr_u *)&g_1474f8aa0;
+    v2 = ((struct s_1400262f0_0 *)(*(ptr_u *)&g_1474f8aa0));
     v3 = v2->f0x0_32;
     v4 = (void *)v2->f0x8_64;
     *(ptr_u *)&local_80[24] = v2;
@@ -60,19 +60,19 @@ int32_t class_14619a940::vf14(struct s_14224bb20_1 *a2)
     }
     v9 = (struct s_14224bb20_35 *)a2->f0x10_64;
     v10 = (__clobbered_r9 & 0xffffffffffff0000) | 12;
-    sub_14052fbe0(v9->f0x0_32, v9->f0x8_64, local_50, 12);
+    sub_14052fbe0(v9->f0x0_32, ((void *)(v9->f0x8_64)), ((struct class_14658ff50 *)(local_50)), 12);
     v11 = sub_1422dee40();
-    v12 = (uint8_t)sub_14530d6f0(local_50) == 0;
+    v12 = (uint8_t)sub_14530d6f0(((struct s_14052fd40_0 *)(local_50))) == 0;
     if (v12) {
-        sub_145b5a5d0(v9, local_50, "pingOverlay");
-        sub_1423179d0(*(uint64_u *)&local_50[8], local_60);
-        sub_1405305f0(v9, 12, local_50, 0, 0, *(uint32_u *)local_60);
+        sub_145b5a5d0(v9, ((struct s_14052fd40_0 *)(local_50)), ((uint64_t)("pingOverlay")));
+        sub_1423179d0(((struct s_140003340_34 *)(*(uint64_u *)&local_50[8])), local_60);
+        sub_1405305f0(v9, 12, ((struct s_140007210_32 *)(local_50)), 0, 0, *(uint32_u *)local_60);
     }
-    if ((uint8_t)sub_14530d6f0(local_50) == 0) {
+    if ((uint8_t)sub_14530d6f0(((struct s_14052fd40_0 *)(local_50))) == 0) {
         ((struct class_1461ac380 *)((struct class_1461ac380 *)local_50))->dtor();
         return 2;
     }
-    sub_14047e790(*(uint64_u *)&g_149e24db8, &local_94, this->f0x8_32);
+    sub_14047e790(((struct s_141b714b0_0 *)(*(uint64_u *)&g_149e24db8)), &local_94, this->f0x8_32);
     sub_1422dee00(local_9c);
     sub_1422dedc0(&local_a0);
     *(uint8_t *)local_60 = 0;
@@ -99,17 +99,17 @@ int32_t class_14619a940::vf14(struct s_14224bb20_1 *a2)
         for (;;) {
             v20 = v15 != 0 ? v17 : v18;
             if (v15 != 0 && local_a9 == 0) {
-                v21 = *(ptr_u *)&local_80[24];
-                v22 = sub_1422dfe70(v21->f0x0_32, v21->f0x8_64, *(uint32_u *)&local_9c[4], v19);
+                v21 = ((struct s_1400262f0_0 *)(*(ptr_u *)&local_80[24]));
+                v22 = sub_1422dfe70(v21->f0x0_32, ((void *)(v21->f0x8_64)), *(uint32_u *)&local_9c[4], v19);
                 v20 = (uint8_t)v22 != 0 ? local_a4 : v18;
             }
             ((struct class_1461ac380 *)((struct class_1461ac380 *)local_80))->ctor();
             *(ptr_u *)local_80 = (void *)&g_14658ff50;
             sub_14224c000(&local_90);
-            sub_142a4a310(v9->f0x0_32, v9->f0x8_64, &local_90, 12, local_90 + v19);
-            sub_14052fcd0(local_80, &local_90);
+            sub_142a4a310(v9->f0x0_32, ((void *)(v9->f0x8_64)), ((struct class_14658ff50 *)(&local_90)), 12, local_90 + v19);
+            sub_14052fcd0(((struct s_14052fd40_0 *)(local_80)), ((struct s_14052fd10_1 *)(&local_90)));
             ((struct class_1461ac380 *)((struct class_1461ac380 *)&local_90))->dtor();
-            sub_1406c5220(local_80, v20);
+            sub_1406c5220(((struct s_14052fd40_0 *)(local_80)), v20);
             ((struct class_1461ac380 *)((struct class_1461ac380 *)local_80))->dtor();
             v23 = v19 + 1;
             if (local_a8 == v23) {
@@ -129,9 +129,9 @@ int32_t class_14619a940::vf14(struct s_14224bb20_1 *a2)
             sub_14224c000(&local_90);
             v27 = local_90 + v26;
             sub_1422dee60(&local_90, v26);
-            sub_14224c010(local_60, "%s_%i", "pingOverlay", v26);
-            sub_141d737e0(v9, local_90, local_60, v10, local_80, v27, 0, 0);
-            sub_1406c5220(local_80, v24);
+            sub_14224c010(local_60, ((void *)("%s_%i")), "pingOverlay", v26);
+            sub_141d737e0(v9, local_90, ((uint64_t)(local_60)), v10, ((uint64_t)(local_80)), v27, 0, 0);
+            sub_1406c5220(((struct s_14052fd40_0 *)(local_80)), v24);
             ((struct class_1461ac380 *)((struct class_1461ac380 *)local_80))->dtor();
             v28 = v26 + 1;
             if (v25 == v28) {
@@ -151,9 +151,9 @@ int32_t class_14619a940::vf14(struct s_14224bb20_1 *a2)
             sub_14224c000(&local_90);
             v32 = local_90 + v31;
             sub_1422dee60(&local_90, v31);
-            sub_14224c010(local_60, "%s_%i", "pingOverlay", v31);
-            sub_141d737e0(v9, local_90, local_60, v10, local_80, v32, 0, 0);
-            sub_1406c5220(local_80, v29);
+            sub_14224c010(local_60, ((void *)("%s_%i")), "pingOverlay", v31);
+            sub_141d737e0(v9, local_90, ((uint64_t)(local_60)), v10, ((uint64_t)(local_80)), v32, 0, 0);
+            sub_1406c5220(((struct s_14052fd40_0 *)(local_80)), v29);
             ((struct class_1461ac380 *)((struct class_1461ac380 *)local_80))->dtor();
             v33 = v31 + 1;
             if (v30 == v33) {
@@ -172,8 +172,8 @@ int32_t class_14619a940::vf14(struct s_14224bb20_1 *a2)
         if (local_a9 == 0) {
             v37 = v35;
         } else {
-            v38 = *(ptr_u *)&local_80[24];
-            v39 = sub_1422dfe70(v38->f0x0_32, v38->f0x8_64, *(uint32_u *)&local_9c[4], v36);
+            v38 = ((struct s_1400262f0_0 *)(*(ptr_u *)&local_80[24]));
+            v39 = sub_1422dfe70(v38->f0x0_32, ((void *)(v38->f0x8_64)), *(uint32_u *)&local_9c[4], v36);
             v37 = (uint8_t)v39 != 0 ? local_a4 : *(uint32_u *)&local_80[20];
         }
         ((struct class_1461ac380 *)((struct class_1461ac380 *)local_80))->ctor();
@@ -181,9 +181,9 @@ int32_t class_14619a940::vf14(struct s_14224bb20_1 *a2)
         sub_14224c000(&local_90);
         v40 = local_90 + v36;
         sub_1422dee60(&local_90, v36);
-        sub_14224c010(local_60, "%s_%i", "pingOverlay", v36);
-        sub_141d737e0(v9, local_90, local_60, v10, local_80, v40, 0, 0);
-        sub_1406c5220(local_80, v37);
+        sub_14224c010(local_60, ((void *)("%s_%i")), "pingOverlay", v36);
+        sub_141d737e0(v9, local_90, ((uint64_t)(local_60)), v10, ((uint64_t)(local_80)), v40, 0, 0);
+        sub_1406c5220(((struct s_14052fd40_0 *)(local_80)), v37);
         ((struct class_1461ac380 *)((struct class_1461ac380 *)local_80))->dtor();
         v41 = v36 + 1;
         v36 = v41;

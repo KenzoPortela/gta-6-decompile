@@ -12,7 +12,7 @@ void class_14651c9a0::sub_142064e30()
     if (self->f0xa30_32 != 0) {
         v1 = atomic_add32((uint64_t)&self->f0xa30_32, 0x80000000);
         if (v1 != 0) {
-            sub_1401784d0(self->f0xa38_64);
+            sub_1401784d0(((void *)(self->f0xa38_64)));
         }
         self->f0xa30_32 = 0;
     }

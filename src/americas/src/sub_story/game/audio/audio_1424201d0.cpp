@@ -26,7 +26,7 @@ void class_1461de610::vf3()
     }
     v4 = 0;
     do {
-        v5 = *(uint32_u *)((void *)v1 + (v4 << 2) + 38);
+        v5 = *(uint32_u *)(((char *)((void *)v1)) + (v4 << 2) + 38);
         v6 = (void *)&g_146682a80;
         v7 = 0;
         for (;;) {
@@ -34,13 +34,13 @@ void class_1461de610::vf3()
             v8 = this->f0x160_32;
             if (v8 == 32) break;
             this->f0x160_32 = v8 + 1;
-            *(uint32_u *)((void *)this + ((int64_t)v8 << 2) + 224) = v7;
+            *(uint32_u *)(((char *)((void *)this)) + ((int64_t)v8 << 2) + 224) = v7;
             sub_144859480(v7, 1);
             v3 = v1->f0x25_8;
             break;
         continue_142420204:
             if (v7 == 84) break;
-            v6 = v6 + 4;
+            v6 = ((char *)(v6)) + 4;
             v7 = v7 + 1;
         }
         v4 = v4 + 1;

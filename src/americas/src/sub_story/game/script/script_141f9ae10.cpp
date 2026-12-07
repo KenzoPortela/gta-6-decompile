@@ -18,7 +18,7 @@ int8_t class_14626b050::vf112(struct s_1400016d0_33 *a2, struct s_140003c30_33 *
     v1 = (struct s_140f7ef20_1 *)this->vf57();
     if (v1 != NULL) {
         a3->f0x10_8 = a3->f0x10_8 | 0x10;
-        local_48 = *(uint128_t *)((void *)v1 + 112);
+        local_48 = *(uint128_t *)(((char *)((void *)v1)) + 112);
         sub_144dc3790(&local_48, &local_38);
         *(uint128_t *)a3 = local_38;
         v2 = sub_140f7ef20(a2, v1, this->f0x158_8);

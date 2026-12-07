@@ -25,7 +25,7 @@ int32_t sub_142131500(struct s_142131500_0 *a1)
             v3 = (struct s_142131500_33 *)local_10;
         }
     }
-    v6 = sub_140591ea0(v3->f0x10_64, v1->f0x8_32);
+    v6 = ((uint64_t (*)(FD_ANYARGS))sub_140591ea0)(v3->f0x10_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint32_t)v6;
     return v6;
 }

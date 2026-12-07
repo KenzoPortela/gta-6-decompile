@@ -20,7 +20,7 @@ int32_t class_14651ccc0::vf41(void *a2)
     uint128_t local_b8;
     uint8_t local_a8[16];
 
-    v1 = *(ptr_u *)(this->f0x8_64 + 32);
+    v1 = ((struct s_14056d9a0_40 *)(*(ptr_u *)(this->f0x8_64 + 32)));
     if (v1->f0x10_8 != 6) {
         v2 = 0;
     } else {
@@ -28,13 +28,13 @@ int32_t class_14651ccc0::vf41(void *a2)
         if (v3 == 0) {
             v2 = (rbx & 0xffffffffffff0000) | 0xfffe;
         } else {
-            v4 = (void *)this + 80;
+            v4 = ((char *)((void *)this)) + 80;
             v5 = *(uint128_t *)v4;
-            v6 = (void *)this + 128;
+            v6 = ((char *)((void *)this)) + 128;
             v7 = *(uint128_t *)v6;
-            v8 = (void *)this + 96;
+            v8 = ((char *)((void *)this)) + 96;
             v9 = *(uint128_t *)v8;
-            v10 = (void *)this + 112;
+            v10 = ((char *)((void *)this)) + 112;
             v11 = *(uint128_t *)v10;
             local_d0 = (uint64_t)a2;
             v12 = v_shuffle32x4(v9, 0, 0, 4, 1, 5);

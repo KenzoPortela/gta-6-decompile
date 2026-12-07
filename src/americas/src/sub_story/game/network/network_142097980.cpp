@@ -35,5 +35,5 @@ void class_146546bd0::sub_142097980()
     this->f0x5db_8 = 1;
     *(uint8_t *)&g_14999b0f8 = 0;
     sub_1451ee600();
-    sub_14509b3e0(this); return;
+    sub_14509b3e0(((struct class_146186300 *)(this))); return;
 }

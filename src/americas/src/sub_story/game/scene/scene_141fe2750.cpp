@@ -12,7 +12,7 @@ void class_14638d650::vf5()
     v1 = atomic_add16((uint64_t)&self->f0x6c_16, 0xffff);
     if (v1 == 1) {
         if ((self->f0x68_32 & 0x1fffffff) != 0) {
-            sub_144e3af50((void *)self + 104);
+            sub_144e3af50(((char *)((void *)self)) + 104);
             self->f0x6e_8 = 0;
         }
     }

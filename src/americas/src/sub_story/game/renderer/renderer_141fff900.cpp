@@ -15,11 +15,11 @@ int32_t class_1463cf2e0::vf6()
     if (this->f0x2c_8 != 0) {
         v1 = (rax & 0xffffffffffffff00) | 1;
     } else {
-        sub_140073530(local_18, this->f0x20_32, this->f0x24_32);
+        sub_140073530(((struct class_14670d520 *)(local_18)), this->f0x20_32, this->f0x24_32);
         if ((uint8_t)sub_144da3550(*(uint64_u *)&local_18[8]) == 0) {
             v1 = 0;
         } else {
-            v1 = sub_1451036c0(local_18);
+            v1 = sub_1451036c0(((struct class_14670d520 *)(local_18)));
         }
     }
     return v1;

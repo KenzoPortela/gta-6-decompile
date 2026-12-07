@@ -8,7 +8,7 @@ void class_146709eb0::sub_14214a090()
 {
     uint32_t v1, v2;
 
-    sub_140004b40(&g_14ab44350);
+    sub_140004b40(((struct s_140004b40_0 *)(&g_14ab44350)));
     if (this->f0xc_32 != 0) {
         if (this->f0x10_32 != 0) {
             this->vt->vf1(this);
@@ -22,5 +22,5 @@ void class_146709eb0::sub_14214a090()
     }
     this->f0x14_8 = 0;
     this->f0xc_32 = 0;
-    sub_144d9dab0(&g_14ab44350); return;
+    sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab44350))); return;
 }

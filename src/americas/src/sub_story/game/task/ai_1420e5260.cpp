@@ -36,7 +36,7 @@ uint64_t class_1466104f0::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    v6 = (struct s_1420e5260_35 *)sub_144f3ea40(v4->f0x668_64, 61);
+    v6 = (struct s_1420e5260_35 *)sub_144f3ea40(((struct class_146628a10 *)(v4->f0x668_64)), 61);
     if (v6 == NULL) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);

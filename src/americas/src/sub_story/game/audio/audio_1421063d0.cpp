@@ -17,5 +17,5 @@ struct s_14004d0d0_32 *class_146656b30::vf133(struct s_14002ff10_1 *a2)
     if (v2 == NULL || v2->f0x62f9_8 != 1) {
         return v2;
     }
-    return sub_140030310(v1, a2);
+    return ((struct s_14004d0d0_32 *)(sub_140030310(v1, a2)));
 }

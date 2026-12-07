@@ -60,7 +60,7 @@ int8_t sub_142014ce0(void *a1)
     do {
         v21 = v20 & 0xffffff;
         if ((~*(uint32_u *)(v17 + ((uint64_t)v21 << 2)) & v18) == 0) {
-            sub_143340f70(v16 + v21 * v19, &local_88, 0,   &v10);
+            ((void * (*)(FD_ANYARGS))sub_143340f70)(v16 + v21 * v19, &local_88, 0,   &v10);
             v22 = v_fsub32x4(local_88, v2);
             v23 = v_shuffle32x4(v_fmul32x4(v22, v22), 0, 0, 1, 2, 7);
             v24 = v_fadd32x4(v_shuffle32x4(v23, v23, 0, 2, 4, 6), v_shuffle32x4(v23, v23, 1, 3, 5, 7));

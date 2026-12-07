@@ -69,7 +69,7 @@ __regs_t sub_1422da980(struct s_1422da980_0 *a1, uint64_t a2, uint32_t a3)
     sub_1422da9e0((void *)a1 + 972, a2);
     v1 = ((uint64_t)(uint32_t)a2 & 0xffffffffffffff00) | ((uint8_t)a2 ^ 3);
     sub_142a7eab0(a1->f0x1c0_64, a1->f0x3cc_8);
-    sub_1422c6c00(a1, v1, a3,   &v2,   &v3);
+    ((void (*)(FD_ANYARGS))sub_1422c6c00)(a1, v1, a3,   &v2,   &v3);
     if ((uint8_t)a3 == 0) {
         return __tailcall(sub_142a7eac0(a1->f0x1c0_64, 1));
     }

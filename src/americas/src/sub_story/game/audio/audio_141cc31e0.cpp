@@ -12,12 +12,12 @@ struct class_1465bc570 *class_1465bc570::ctor(struct class_146648c70 *a2)
     uint64_t v3, v4, v6, v8, v12;
     uint32_t v7, v10, v11;
 
-    self->vt = (void *)&g_1465bc570;
+    self->vt = ((struct class_1465bc570_vtbl *)((void *)&g_1465bc570));
     self->f0x8_64 = (uint64_t)a2;
     *(uint128_u *)&self->f0x10_32 = 0;
     self->f0x20_32 = 0;
     self->f0x48_64 = 0;
-    *(v256_u *)((void *)self + 40) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 40) = v256(0, 0, 0, 0);
     self->f0x50_8 = self->f0x50_8 & 0x90;
     v1 = a2->f0x18_16;
     if (v1 == 0) {
@@ -27,7 +27,7 @@ struct class_1465bc570 *class_1465bc570::ctor(struct class_146648c70 *a2)
     v3 = (uint32_t)v1 << 3;
     v4 = 0;
     do {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = *(ptr_u *)(((char *)(v2)) + v4);
         v6 = VCALL(v5, 1)(v5);
         v7 = self->f0x14_32;
         if (v7 != self->f0x10_32) {
@@ -38,7 +38,7 @@ struct class_1465bc570 *class_1465bc570::ctor(struct class_146648c70 *a2)
             v9 = (void *)sub_144d9c140(8, (uint64_t)v10 << 3);
             v11 = self->f0x14_32;
             if (v11 != 0) {
-                memcpy(v9, self->f0x18_64, (uint64_t)v11 << 3);
+                memcpy(v9, ((void *)(self->f0x18_64)), (uint64_t)v11 << 3);
             }
             v12 = self->f0x18_64;
             if (v12 != 0) {
@@ -50,7 +50,7 @@ struct class_1465bc570 *class_1465bc570::ctor(struct class_146648c70 *a2)
         }
         v4 = v4 + 8;
         self->f0x14_32 = v8 + 1;
-        *(uint64_u *)(v9 + ((uint64_t)(uint32_t)v8 << 3)) = v6;
+        *(uint64_u *)(((char *)(v9)) + ((uint64_t)(uint32_t)v8 << 3)) = v6;
     } while (v3 != v4);
     return self;
 }

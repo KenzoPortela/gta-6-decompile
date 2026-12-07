@@ -25,8 +25,8 @@ uint64_t class_1465d4d60::vf1(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v1 = (struct s_1420c2870_32 *)sub_145451d80(v1);
         if (v3 != 0 && v1 != NULL) {
-            v4 = (struct s_1404b8950_0 *)sub_144e6e9f0(v3);
-            return sub_1404b8950(v4, (uint64_t)this->f0x10_32 | 0x100000000, (void *)v1 + 20, 3);
+            v4 = (struct s_1404b8950_0 *)sub_144e6e9f0(((void *)(v3)));
+            return sub_1404b8950(v4, (uint64_t)this->f0x10_32 | 0x100000000, ((char *)((void *)v1)) + 20, 3);
         }
     }
     return (uint64_t)v1;

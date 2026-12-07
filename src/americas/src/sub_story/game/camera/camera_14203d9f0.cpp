@@ -63,10 +63,10 @@ L_b6:
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 0))(v3, 0x693343f5)   != 0) {
         v9 = (void *)v1->f0x18_64;
         if (v9 != NULL) {
-            sub_14519f660(v3, *(uint64_u *)(VCALL(v9, 16)(v9)   + 8));
+            sub_14519f660(((struct class_14647c8f0 *)(v3)), *(uint64_u *)(VCALL(v9, 16)(v9)   + 8));
         }
     }
     v10 = (void *)v3->f0x0_64;
     v11 = ((uint32_t)this->f0x10_8 ^ 1) << 4;
-    __indirect_jump(*(uint64_u *)(v10 + v11 + 48),   v11,   v3,   v10);
+    __indirect_jump(*(uint64_u *)(((char *)(v10)) + v11 + 48),   v11,   v3,   v10);
 }

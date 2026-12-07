@@ -13,7 +13,7 @@ int8_t sub_142062500(uint32_t a1)
     if (v1 != 0) {
         v2 = sub_1450e52e0(v1 + 16, 54);
         if ((uint32_t)v2 != 0) {
-            v3 = sub_144dc06c0((uint32_t)v2, 54);
+            v3 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v2, 54);
             if ((uint32_t)v3 < 8000) {
                 return 1;
             }

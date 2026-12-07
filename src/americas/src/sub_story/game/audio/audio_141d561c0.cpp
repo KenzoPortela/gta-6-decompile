@@ -7,7 +7,7 @@
 
 struct class_14630bae0 *class_14630bae0::ctor(uint32_t a2)
 {
-    this->vt = (void *)&g_14630bae0;
+    this->vt = ((struct class_14630bae0_vtbl *)((void *)&g_14630bae0));
     this->f0x8_32 = 0xe3afc5bd;
     this->f0xc_32 = a2;
     this->f0x10_64 = 0;

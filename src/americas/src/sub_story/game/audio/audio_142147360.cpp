@@ -13,11 +13,11 @@ uint64_t class_146707560::vf7()
 
     v1 = this->f0x90_32;
     this->f0x90_32 = v1 | 0x40201;
-    sub_1453588a0(this->f0x48_64, &local_20);
+    sub_1453588a0(((struct class_1463cda20 *)(this->f0x48_64)), &local_20);
     v2 = (struct s_142147360_32 *)local_20;
     if ((v2->f0x4a_8 & 0x40) == 0) {
         v2 = (struct s_142147360_32 *)this->f0x8_64;
-        if ((*(uint8_t *)((void *)v2 + 64) & 0x10) == 0) {
+        if ((*(uint8_t *)(((char *)((void *)v2)) + 64) & 0x10) == 0) {
             return (uint64_t)v2;
         }
     }

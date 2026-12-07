@@ -195,7 +195,7 @@ void sub_141c39590(struct s_141c39590_0 *a1, void *a2)
     v6 = (void *)a1 + ((int64_t)v4 << 5);
     a1->f0x2ec0_32 = v5;
     *(uint32_u *)(v6 + 0x2cc0) = v3;
-    sub_144fdb1c0(v6 + 0x2cc8, 0, (uint8_t)v5);
+    ((void (*)(FD_ANYARGS))sub_144fdb1c0)(v6 + 0x2cc8, 0, (uint8_t)v5);
     *(uint32_u *)(v6 + 0x2cd8) = 0;
     return;
 }

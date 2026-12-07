@@ -116,7 +116,7 @@ void sub_141e761e0(struct s_141e761e0_0 *a1)
             if (v23 == NULL) goto continue_b19;
             do {
                 v24 = (struct s_141e761e0_38 *)v23->f0x8_64;
-                sub_144d9c130(v23, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v23, 16);
                 v20 = v20 - 1;
                 v23 = v24;
             } while (v23 != NULL);
@@ -145,7 +145,7 @@ void sub_141e761e0(struct s_141e761e0_0 *a1)
                     sub_144d9c130(v33);
                 }
             continue_b27:
-                sub_144d9c130(v31, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v31, 32);
                 v28 = v28 - 1;
                 v31 = v32;
             } while (v31 != NULL);

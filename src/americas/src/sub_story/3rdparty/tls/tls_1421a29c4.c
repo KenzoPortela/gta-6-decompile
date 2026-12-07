@@ -53,7 +53,7 @@ int32_t sub_1421a2a53(struct s_1421a2a53_0 *a1, void *a2, uint32_t a3, void *a4)
     *(v256_u *)&local_108[64] = v256(0, 0, 0, 0);
     *(v256_u *)&local_108[32] = v256(0, 0, 0, 0);
     *(v256_u *)local_108 = v256(0, 0, 0, 0);
-    v1 = (uint32_t)sub_1421a6bb0(local_108, a1->f0x68_64, 254);
+    v1 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1421a6bb0)(local_108, a1->f0x68_64, 254);
     if (v1 < 0) {
         v2 = v1;
     } else {
@@ -110,7 +110,7 @@ int32_t sub_1421a2b21(void *a1, uint32_t a2, struct s_1421b1c35_0 *a3, void *a4,
         *(v256_u *)&local_268[32] = v256(0, 0, 0, 0);
         *(v256_u *)local_268 = v256(0, 0, 0, 0);
         *(uint8_t *)&local_2a8[31] = (v7 & 0x3f) | 0x40;
-        v8 = (uint32_t)sub_1421a6bb0(local_268, v1->f0x68_64, 254);
+        v8 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1421a6bb0)(local_268, v1->f0x68_64, 254);
         if (v8 < 0) {
             return v8;
         }
@@ -167,7 +167,7 @@ int32_t sub_1421a2b21(void *a1, uint32_t a2, struct s_1421b1c35_0 *a3, void *a4,
             *(v256_u *)&local_268[64] = v256(0, 0, 0, 0);
             *(v256_u *)&local_268[32] = v256(0, 0, 0, 0);
             *(v256_u *)local_268 = v256(0, 0, 0, 0);
-            v13 = (uint32_t)sub_1421a6bb0(local_268, v1->f0x68_64, 254);
+            v13 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1421a6bb0)(local_268, v1->f0x68_64, 254);
             if (v13 < 0) {
                 return v13;
             }
@@ -267,7 +267,7 @@ int32_t sub_1421a2f1a(struct s_1421a2f1a_0 *a1, uint32_t a2, void *a3, uint32_t 
     *(v256_u *)&local_2b8[64] = v256(0, 0, 0, 0);
     *(v256_u *)&local_2b8[32] = v256(0, 0, 0, 0);
     *(v256_u *)local_2b8 = v256(0, 0, 0, 0);
-    v5 = (uint32_t)sub_1421a6bb0(local_2b8, v1->f0x68_64, 254);
+    v5 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1421a6bb0)(local_2b8, v1->f0x68_64, 254);
     if (v5 < 0) {
         v6 = v5;
     } else {

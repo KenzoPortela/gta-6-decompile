@@ -14,7 +14,7 @@ struct s_140001830_35 *class_1461d8dd0::vf50(struct s_140001830_35 *a2)
         a2->f0x10_64 = v1->f0x10_64;
         *(uint128_u *)a2 = *(uint128_u *)v1;
     } else {
-        sub_14502ca00(a2);
+        sub_14502ca00(((struct s_1404179a0_1 *)(a2)));
     }
     return a2;
 }

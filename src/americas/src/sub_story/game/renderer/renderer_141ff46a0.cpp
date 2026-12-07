@@ -11,7 +11,7 @@ int32_t class_1463c30a0::sub_141ff46a0()
     uint64_t v2;
     uint8_t v3;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     if (this->f0x290_64 == 0) {
         v1 = 1;
     } else {

@@ -54,7 +54,7 @@ void sub_141ccf8b0(struct s_141ccf8b0_0 *a1, struct s_141ccf8b0_1 *a2)
                 goto continue_b8;
             }
             v8 = (uint64_t)v5 << 2;
-            v9 = (struct s_141cd0f00_0 *)sub_144d9c140(4, (v8 + 64) * 3, 0);
+            v9 = (struct s_141cd0f00_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, (v8 + 64) * 3, 0);
             v10 = v8 + ((uint64_t)v5 << 3);
             memcpy(v9, v6, v10);
             v11 = v10 + (uint64_t)v9;
@@ -133,7 +133,7 @@ void sub_141ccfa50(struct s_141ccfa50_0 *a1, struct s_141ccfa50_1 *a2)
                 goto continue_b8;
             }
             v8 = (uint64_t)v5 << 2;
-            v9 = (struct s_141cd0f00_0 *)sub_144d9c140(4, (v8 + 64) * 3, 0);
+            v9 = (struct s_141cd0f00_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, (v8 + 64) * 3, 0);
             v10 = v8 + ((uint64_t)v5 << 3);
             memcpy(v9, v6, v10);
             v11 = v10 + (uint64_t)v9;

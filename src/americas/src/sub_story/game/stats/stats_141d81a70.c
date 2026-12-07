@@ -116,7 +116,7 @@ void sub_141d81a70(struct class_1461d8910 *a1, struct s_141d81a70_1 *a2)
         sub_141417630(a1, v16);
         sub_144d9dab0(&g_149e71c20); return;
     }
-    sub_14173f740(v9, 0);
+    ((uint64_t (*)(FD_ANYARGS))sub_14173f740)(v9, 0);
     if ((uint8_t)sub_141417580(v9) == 0) {
         v16 = NULL;
         sub_141417630(a1, v16);

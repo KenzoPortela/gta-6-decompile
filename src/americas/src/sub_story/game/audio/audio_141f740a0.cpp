@@ -23,18 +23,18 @@ int32_t class_1461d8520::vf7(struct s_140001550_33 *a2)
 
     v1 = this->f0x30_32;
     v2 = (struct s_144dd3550_0 *)sub_144ddb100(0);
-    sub_144dd3330(v1, &local_4c);
+    sub_144dd3330(((void *)(v1)), &local_4c);
     v3 = (struct s_141f740a0_32 *)sub_144dd3550(v2, local_4c, 203);
     if (v3 == NULL) {
         return 0;
     }
     if (v3->f0x4_8 != 0) {
-        v4 = (void *)this + 32;
+        v4 = ((char *)((void *)this)) + 32;
         v5 = 0;
         do {
             v6 = this->f0x34_32;
             v7 = this->f0x38_32;
-            v8 = *(uint8_t *)((void *)v3 + v5 + 5);
+            v8 = *(uint8_t *)(((char *)((void *)v3)) + v5 + 5);
             v9 = this->f0x40_32 != 0;
             local_48 = *(uint128_t *)v4;
             sub_141471d30(&local_48, v8, 0, v6, v7, v9);

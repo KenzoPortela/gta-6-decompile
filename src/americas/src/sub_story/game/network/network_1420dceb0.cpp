@@ -18,5 +18,5 @@ int32_t class_146620ef0::vf4(struct s_14004dc20_0 *a2)
     }
     v2 = ((this->f0x1a_8 ^ 1) << 1) | 5;
     v3 = this->f0x19_8 == 0 ? (uint32_t)v2 : (uint32_t)(v2 & 3);
-    return sub_1452d9960(v1->f0x9c_32, (uint8_t)(this->f0x18_8 == 0 ? v3 : (uint32_t)((uint8_t)v3 & 6)), (void *)this + 20);
+    return sub_1452d9960(v1->f0x9c_32, (uint8_t)(this->f0x18_8 == 0 ? v3 : (uint32_t)((uint8_t)v3 & 6)), ((char *)((void *)this)) + 20);
 }

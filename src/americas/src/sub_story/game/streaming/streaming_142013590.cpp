@@ -8,7 +8,7 @@
 struct class_1463ec920 *class_1463ec920::ctor(struct s_140001440_32 *a2, uint32_t a3)
 {
     this->f0x8_8 = 0;
-    this->vt = (void *)&g_1463ec920;
+    this->vt = ((struct class_1463ec920_vtbl *)((void *)&g_1463ec920));
     if (a2 != NULL) {
         if ((uint8_t)sub_144da28f0(a2->f0x9c_32) != 0 && a3 + 2000 < *(uint32_u *)&g_14abbef40) {
             this->f0x8_8 = 1;

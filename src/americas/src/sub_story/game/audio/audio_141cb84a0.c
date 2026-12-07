@@ -107,7 +107,7 @@ void sub_141cb84a0(struct s_141cb84a0_0 *a1)
     v18 = v8->f0x19_8;
     v19 = *(uint32_u *)((void *)v8 + v17);
     local_5f8 = v5;
-    sub_144e75ec0(&local_5f8, v18,   &v20);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_5f8, v18,   &v20);
     if ((uint8_t)sub_140057660(v19, (void *)v8 + 88, v20, 0) == 0) {
         return;
     }

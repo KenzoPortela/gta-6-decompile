@@ -15,7 +15,7 @@ int32_t class_1466d3c90::vf29(void *a2, uint32_t a3)
         v1 = 0;
     } else {
         v2 = a3 < 9 ? a3 : 9;
-        *(uint128_t *)a2 = *(uint128_t *)((void *)this + 160);
+        *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)this)) + 160);
         if (a3 == 1) {
             v1 = v2;
         } else {
@@ -38,11 +38,11 @@ int32_t class_1466d3c90::vf29(void *a2, uint32_t a3)
             v19 = v_select32x4(v_eq32x4(v16, 0), v17, v15);
             v20 = v_select32x4(v_eq32x4(v11 & u128(0x200000002, 0x200000002), 0), v19, v19 ^ u128(0x8000000080000000, 0x8000000080000000));
             v21 = v_select32x4(v_eq32x4(v_sub32x4(v11, v_eq32x4(v10, v10)) & u128(0x200000002, 0x200000002), 0), v18, v18 ^ u128(0x8000000080000000, 0x8000000080000000));
-            v22 = *(uint128_t *)((void *)this + 128);
+            v22 = *(uint128_t *)(((char *)((void *)this)) + 128);
             v23 = 0;
-            v24 = *(uint128_t *)((void *)this + 144);
+            v24 = *(uint128_t *)(((char *)((void *)this)) + 144);
             do {
-                *(uint128_t *)(a2 + v23 + 16) = v22;
+                *(uint128_t *)(((char *)(a2)) + v23 + 16) = v22;
                 v23 = v23 + 16;
                 v25 = v_fmuladd32x4(v24, v20, v_fmul32x4(v21, v22));
                 v24 = v_fmuladd32x4(v_fneg32x4(v20), v22, v_fmul32x4(v21, v24));

@@ -8,5 +8,5 @@
 
 int8_t class_14634d350::vf7(struct s_140051d40_34 *a2)
 {
-    return class_146354540__vf7((struct class_146354540 *)__noarg, a2);
+    return class_146354540__vf7(((uint64_t)((struct class_146354540 *)__noarg)), a2);
 }

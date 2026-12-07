@@ -46,19 +46,19 @@ int32_t class_14627fc10::vf97(struct s_1400016d0_33 *a2)
     uint128_t local_58;
     uint128_t local_48;
 
-    sub_140d27cf0(this, a2);
+    sub_140d27cf0(((struct class_14626b050 *)(this)), a2);
     v1 = sub_144f3aef0(a2->f0x9c_32);
     v2 = v1 == 0;
     if (!v2) {
-        sub_145478af0(v1 + 16, 191, *(uint32_u *)&g_14abbef40);
+        sub_145478af0(((void *)(v1 + 16)), 191, *(uint32_u *)&g_14abbef40);
     }
-    v3 = (struct s_141c9a510_32 *)sub_145245780(this);
+    v3 = (struct s_141c9a510_32 *)sub_145245780(((struct class_14626b050 *)(this)));
     if (v3 == NULL) {
         return 7;
     }
-    local_48 = *(uint128_t *)((void *)a2 + 112);
+    local_48 = *(uint128_t *)(((char *)((void *)a2)) + 112);
     sub_144dc3790(&local_48, &local_68);
-    local_58 = *(uint128_t *)((void *)v3 + 112);
+    local_58 = *(uint128_t *)(((char *)((void *)v3)) + 112);
     sub_144dc3790(&local_58, &local_78);
     v4 = (uint8_t)sub_144e238f0(v3->f0x9c_32);
     if (v4 != 0) {
@@ -69,7 +69,7 @@ int32_t class_14627fc10::vf97(struct s_1400016d0_33 *a2)
             sub_1414029f0(a2, 102, v3);
         }
     }
-    v8 = (struct s_141c9a510_33 *)sub_14060e450(this);
+    v8 = (struct s_141c9a510_33 *)sub_14060e450(((struct class_14625ec90 *)(this)));
     if (v8 == NULL) {
         return 7;
     }
@@ -78,7 +78,7 @@ int32_t class_14627fc10::vf97(struct s_1400016d0_33 *a2)
         v9 = (struct s_141111d60_0 *)sub_144fe0500(v8->f0x9c_32);
         if (v9 != NULL) {
             if ((uint8_t)sub_141111d60(v9, 1) != 0) {
-                sub_145478af0(v1 + 16, 264, *(uint32_u *)&g_14abbef40);
+                sub_145478af0(((void *)(v1 + 16)), 264, *(uint32_u *)&g_14abbef40);
             }
         }
     }
@@ -140,16 +140,16 @@ void sub_141c9a670(struct s_141c9a670_0 *a1, struct s_141c9a670_1 *a2, struct s_
     if (v9 == NULL) {
         return;
     }
-    v10 = (struct s_141c9a670_36 *)sub_144f3ea40(v8->f0x650_64, 132);
+    v10 = (struct s_141c9a670_36 *)sub_144f3ea40(((struct class_146628a10 *)(v8->f0x650_64)), 132);
     if (v10 != NULL) {
         if (v10->f0xd8_f32 > 3.5f) {
             sub_14195f600(v9->f0x14_32, 96, 0);
-            v11 = (void *)v9 + 20;
+            v11 = ((char *)((void *)v9)) + 20;
             v12 = 97;
             sub_14195f600(*(uint32_u *)v11, v12, 0); return;
         }
     }
-    v11 = (void *)v9 + 20;
+    v11 = ((char *)((void *)v9)) + 20;
     v12 = 94;
     sub_14195f600(*(uint32_u *)v11, v12, 0); return;
 }

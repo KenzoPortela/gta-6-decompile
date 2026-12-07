@@ -15,13 +15,13 @@ uint64_t class_14670cd30::vf44()
     v1 = this->f0x80_32;
     this->f0x80_32 = v1 | 8;
     v2 = (void *)this->f0x8_64;
-    if (*(uint8_t *)(v2 + 60) != 0 || *(uint8_t *)(v2 + 61) == 1) {
+    if (*(uint8_t *)(((char *)(v2)) + 60) != 0 || *(uint8_t *)(((char *)(v2)) + 61) == 1) {
         this->f0x80_32 = v1 | 0x28;
     }
-    sub_145100b00(this,   &v3);
-    v4 = sub_145100b40(this,   &v5);
+    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v3);
+    v4 = ((float (*)(FD_ANYARGS))sub_145100b40)(this,   &v5);
     if (f32_lessgreater(as_f32((uint32_t)v3), as_f32((uint32_t)v4)) || f32_unordered(as_f32((uint32_t)v3), as_f32((uint32_t)v4))) {
         return v5;
     }
-    return sub_140c92be0(this, 1);
+    return sub_140c92be0(((struct class_146707380 *)(this)), 1);
 }

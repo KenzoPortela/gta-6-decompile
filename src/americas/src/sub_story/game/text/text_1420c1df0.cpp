@@ -66,9 +66,9 @@ int32_t class_1465cb360::vf4(struct s_14004dc20_0 *a2)
     }
     v4 = (struct s_1420c1df0_34 *)sub_144da10f0(v1->f0x9c_32);
     if (v4 != NULL) {
-        v5 = (struct s_1420c1df0_35 *)sub_144f3ea40(v4->f0x668_64, 61);
+        v5 = (struct s_1420c1df0_35 *)sub_144f3ea40(((struct class_146628a10 *)(v4->f0x668_64)), 61);
         if (v5 != NULL) {
-            if ((uint32_t)sub_143a521f0(v5->f0x498_64) - 5 > 2) {
+            if ((uint32_t)sub_143a521f0(((struct s_1400016d0_33 *)(v5->f0x498_64))) - 5 > 2) {
                 return 0;
             }
         }

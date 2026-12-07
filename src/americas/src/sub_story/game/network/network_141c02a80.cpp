@@ -27,7 +27,7 @@ int32_t class_1465f7260::vf3()
     this->f0x124c_64 = 0;
     this->f0x3808_32 = 0;
     this->f0x3800_64 = 0;
-    memset((void *)this + 32, 0, 4100);
+    memset(((char *)((void *)this)) + 32, 0, 4100);
     v1 = 0;
     v2 = 0;
     v3 = 2400;
@@ -35,7 +35,7 @@ int32_t class_1465f7260::vf3()
         if (v1 <= 2399) {
             v4 = v2 == 2399 ? 0 : v2 + 1;
             v5 = v1 + 1;
-            *(uint32_u *)((void *)this + ((int64_t)v4 << 2) + 4736) = 0;
+            *(uint32_u *)(((char *)((void *)this)) + ((int64_t)v4 << 2) + 4736) = 0;
             this->f0x3800_32 = v4;
             this->f0x3808_32 = v5;
             v1 = v5;

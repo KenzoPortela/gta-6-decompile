@@ -5,5 +5,5 @@
 
 uint64_t sub_1423852d0(uint64_t a1, struct class_1461ccba0 *a2)
 {
-    return ((struct class_1461ccba0 *)(a2))->dtor();
+    return ((uint64_t)(((struct class_1461ccba0 *)(a2))->dtor()));
 }

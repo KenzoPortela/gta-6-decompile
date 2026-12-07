@@ -79,7 +79,7 @@ void sub_141ffbde0(struct s_141ffbde0_0 *a1, uint32_t a2)
             *(uint128_u *)(v26 + 24) = *(uint128_u *)(v25 + 24);
             v27 = *(uint8_t *)(v25 + 40);
             *(uint8_t *)(v26 + 40) = v27;
-            sub_1452578f0(v26 + 48, v25 + 48, v27);
+            ((void (*)(FD_ANYARGS))sub_1452578f0)(v26 + 48, v25 + 48, v27);
             v28 = v26 + 2464;
             *(uint64_u *)v28 = 16;
             v29 = v25 + 2464;

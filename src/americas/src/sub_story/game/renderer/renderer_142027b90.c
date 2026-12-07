@@ -90,9 +90,9 @@ int32_t sub_142027b90(struct s_142027b90_0 *a1, struct s_142027b90_1 *a2, uint64
         rbx = 0;
         return rbx;
     }
-    v8 = (struct s_142027b90_37 *)sub_14520f7a0(a1->f0x9c_32, 213);
+    v8 = (struct s_142027b90_37 *)((void * (*)(FD_ANYARGS))sub_14520f7a0)(a1->f0x9c_32, 213);
     if (v8 == NULL || (int8_t)v8->f0x11_8 >= 0) {
-        v9 = (void *)sub_140a31b90(a1, 213);
+        v9 = (void *)((void * (*)(FD_ANYARGS))sub_140a31b90)(a1, 213);
         v10 = 1;
         if (v9 != NULL) {
             sub_1406c11e0(v9);

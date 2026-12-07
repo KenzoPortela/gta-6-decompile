@@ -19,7 +19,7 @@ int8_t class_1461ca1c0::vf0(void *a2)
         v2 = (rax & 0xffffffffffffff00) | 1;
     } else {
         local_20 = v1;
-        v2 = class_1461ca140__vf0((struct class_1461ca140 *)__noarg, &local_20);
+        v2 = class_1461ca140__vf0(((uint64_t)((struct class_1461ca140 *)__noarg)), &local_20);
     }
     return v2;
 }

@@ -43,7 +43,7 @@ uint64_t sub_141c6e830(struct class_146722510 *a1)
     }
     v4 = (struct s_141c6e830_33 *)a1->f0xb58_64;
     v5 = v4->f0x9c_32;
-    v6 = (struct s_141c6e830_34 *)sub_1450f21c0(v5, 13);
+    v6 = (struct s_141c6e830_34 *)((void * (*)(FD_ANYARGS))sub_1450f21c0)(v5, 13);
     if (v6 == NULL) {
         v7 = 13;
         v8 = 0;

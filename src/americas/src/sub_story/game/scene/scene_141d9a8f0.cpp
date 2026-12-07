@@ -46,6 +46,6 @@ void sub_141d9a8f0(uint32_t a1)
     }
     *(ptr_u *)&g_14a9b1b48 = v1;
     sub_145942300();
-    sub_144953bf0(*(uint64_u *)&g_14a9b1b48, 1);
-    sub_144953bf0(*(uint64_u *)&g_14a9b1b48, 6); return;
+    sub_144953bf0(((struct class_1463ce850 *)(*(uint64_u *)&g_14a9b1b48)), 1);
+    sub_144953bf0(((struct class_1463ce850 *)(*(uint64_u *)&g_14a9b1b48)), 6); return;
 }

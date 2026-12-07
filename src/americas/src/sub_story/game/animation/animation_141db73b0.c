@@ -52,7 +52,7 @@ uint64_t sub_141db73b0(void)
         v2 = v4;
         v3 = v7;
     }
-    sub_1403c9020(local_58,   &v8);
+    ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)(local_58,   &v8);
     if (v5->f0x94_32 != -1) {
         return sub_145a55de0(*(uint64_u *)&g_14abcd240, v5);
     }

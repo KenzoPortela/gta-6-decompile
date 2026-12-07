@@ -313,8 +313,8 @@ void sub_141db0280(struct s_141db0280_0 *a1, int32_t a2)
     }
     sub_144149300(a1, 19);
     v18 = v9 + 156;
-    v19 = sub_144e725b0(*(uint32_u *)v18, 19);
-    sub_141498100(v15, 19);
+    v19 = ((int8_t (*)(FD_ANYARGS))sub_144e725b0)(*(uint32_u *)v18, 19);
+    ((void (*)(FD_ANYARGS))sub_141498100)(v15, 19);
     v20 = *(uint32_u *)v2;
     if (v20 == 0x1ffff) {
         v21 = 0;

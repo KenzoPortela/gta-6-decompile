@@ -9,9 +9,9 @@ uint64_t class_146697fb0::vf4()
 {
     uint64_t v1;
 
-    v1 = sub_145028490(this->f0x148_64);
+    v1 = sub_145028490(((struct s_14016dc20_32 *)(this->f0x148_64)));
     if ((uint8_t)v1 != 0) {
-        return sub_140a63270((void *)this + 328);
+        return sub_140a63270(((char *)((void *)this)) + 328);
     }
     return v1;
 }

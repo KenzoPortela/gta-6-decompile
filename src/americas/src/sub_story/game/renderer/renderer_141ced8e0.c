@@ -98,7 +98,7 @@ L_b16:
             v18 = v17;
         } else {
             v19 = v17 >> 1;
-            sub_145a4cf30((v17 > 1 ? v19 : 1) + v17, (uint8_t)v19);
+            ((void (*)(FD_ANYARGS))sub_145a4cf30)((v17 > 1 ? v19 : 1) + v17, (uint8_t)v19);
             v18 = *(uint32_u *)&g_14a9f3f7c;
         }
         v20 = *(ptr_u *)&g_14a9f3f80;

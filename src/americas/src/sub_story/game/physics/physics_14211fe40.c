@@ -73,7 +73,7 @@ void sub_14211fe40(struct s_14211fe40_0 *a1, uint32_t a2)
             v28 = *(uint32_u *)(v27 + 16);
             v29 = v7 + v26 * 24;
             *(uint32_u *)(v29 + 16) = v28;
-            sub_141b774b0(v29 + 24, v27 + 24, __noarg, v28);
+            ((struct s_141b774b0_0 * (*)(FD_ANYARGS))sub_141b774b0)(v29 + 24, v27 + 24, __noarg, v28);
             v2 = v4;
             v3 = v25;
         } else {

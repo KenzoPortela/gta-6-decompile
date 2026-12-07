@@ -22,15 +22,15 @@ void class_1461a2c90::sub_141f69aa0(struct s_14052fd40_0 *a2, void *a3, uint8_t 
         sub_1410db4c0(a2, v1, a3, 1); return;
     }
     if (a4 != 0) {
-        sub_1458719f0(a2, "applyNewTextFormat", 0);
+        sub_1458719f0(a2, ((uint64_t)("applyNewTextFormat")), 0);
     }
     if (this->f0x1df_8 == 1) {
-        if ((uint8_t)sub_1409e4610(a2, "setRichText") != 0) {
+        if ((uint8_t)sub_1409e4610(a2, ((uint64_t)("setRichText"))) != 0) {
             sub_142318320(a2, a3);
             sub_1409e4590(a2, 0); return;
         }
     }
-    if ((uint8_t)sub_1409e4610(a2, "setText") == 0) {
+    if ((uint8_t)sub_1409e4610(a2, ((uint64_t)("setText"))) == 0) {
         return;
     }
     sub_142317d80(a2, a3);

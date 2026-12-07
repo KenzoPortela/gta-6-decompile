@@ -16,12 +16,12 @@ void class_1463f5270::vf1()
     void *v7;
     bool v11;
 
-    v1 = *(ptr_u *)&g_1498f7fb8;
+    v1 = ((struct s_14004d0b0_0 *)(*(ptr_u *)&g_1498f7fb8));
     if (v1->f0x18_16 == 0) {
         return;
     }
     v2 = 0;
-    v3 = (void *)v1 + 8;
+    v3 = ((struct s_1400682f0_33 *)(((char *)((void *)v1)) + 8));
     do {
         v4 = (uint64_t)v2 * 2856;
         ((struct class_1463f31c0 *)(this))->sub_140a0ef30(*(uint32_u *)(v3->f0x8_64 + v4 + 16));
@@ -32,7 +32,7 @@ void class_1463f5270::vf1()
         v8 = ((int64_t)v6 << 8) + ((int64_t)v6 << 3);
         v9 = 0;
         do {
-            ((struct class_1463f31c0 *)(this))->sub_140a0ef30(*(uint32_u *)(v7 + v9));
+            ((struct class_1463f31c0 *)(this))->sub_140a0ef30(*(uint32_u *)(((char *)(v7)) + v9));
             v9 = v9 + 264;
         } while (v8 != v9);
     continue_b5:

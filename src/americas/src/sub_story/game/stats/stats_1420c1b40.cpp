@@ -33,8 +33,8 @@ int8_t class_1465cb480::vf4(struct s_140a7ba40_1 *a2)
     struct s_1420c1b40_39 *v15;
     uint32_t v16, v17, v18;
 
-    v1 = (struct s_1420c1b40_32 *)sub_144e6ea00(a2, 0);
-    v2 = sub_140ab8580(v1->f0x20_64, v1->f0x9c_32);
+    v1 = (struct s_1420c1b40_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
+    v2 = sub_140ab8580(((struct class_1463e5de0 *)(v1->f0x20_64)), v1->f0x9c_32);
     v3 = (struct s_140a7bac0_0 *)a2->f0x90_64;
     v4 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)v2)), insert128(0x3f800000, as_u32(1.0f / as_f32((uint32_t)v2)), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000));
     v5 = (struct s_1420c1b40_33 *)sub_1413f9830(v3);
@@ -49,7 +49,7 @@ int8_t class_1465cb480::vf4(struct s_140a7ba40_1 *a2)
             } else {
                 v11 = (struct s_1420c1b40_36 *)sub_14032b2c0(v1);
                 if (v11 == NULL) {
-                    v12 = (struct s_1420c1b40_37 *)sub_1404f17e0(a2);
+                    v12 = (struct s_1420c1b40_37 *)sub_1404f17e0(((struct s_14002dec0_36 *)(a2)));
                     if (v12 == NULL) {
                         v13 = 0;
                         return v13 & (uint8_t)__clobbered_rcx;
@@ -72,7 +72,7 @@ int8_t class_1465cb480::vf4(struct s_140a7ba40_1 *a2)
                         v8 = (__clobbered_r9 & 0xffffffffffffff00) | this->f0x18_8;
                         v9 = this->f0x10_32;
                         v10 = this->f0x14_32;
-                        v20 = sub_1412a94d0(v19, v9, v10, v8);
+                        v20 = ((uint64_t)(sub_1412a94d0(v19, v9, v10, v8)));
                         v13 = 1;
                         return v13 & (uint8_t)v20;
                     }
@@ -85,7 +85,7 @@ int8_t class_1465cb480::vf4(struct s_140a7ba40_1 *a2)
                 v10 = this->f0x14_32;
             }
             v19 = v7->f0x90_32;
-            v20 = sub_1412a94d0(v19, v9, v10, v8);
+            v20 = ((uint64_t)(sub_1412a94d0(v19, v9, v10, v8)));
             v13 = 1;
             return v13 & (uint8_t)v20;
         }
@@ -96,7 +96,7 @@ int8_t class_1465cb480::vf4(struct s_140a7ba40_1 *a2)
     v8 = (__clobbered_r9 & 0xffffffffffffff00) | this->f0x18_8;
     v9 = this->f0x10_32;
     v10 = this->f0x14_32;
-    v20 = sub_1412a94d0(v19, v9, v10, v8);
+    v20 = ((uint64_t)(sub_1412a94d0(v19, v9, v10, v8)));
     v13 = 1;
     return v13 & (uint8_t)v20;
 }

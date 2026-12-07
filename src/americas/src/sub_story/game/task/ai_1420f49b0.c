@@ -43,7 +43,7 @@ int32_t sub_1420f49b0(uint8_t a1)
     if (v4 == NULL) {
         return 0;
     }
-    v5 = sub_144e92640((void *)v4 + 848, 19, 0);
+    v5 = ((int32_t (*)(FD_ANYARGS))sub_144e92640)((void *)v4 + 848, 19, 0);
     v1 = (struct s_1420f49b0_32 *)(((uint64_t)v1 & 0xffffffffffffff00) | 1);
     if ((uint32_t)v5 != -1) {
         return (uint64_t)v1;

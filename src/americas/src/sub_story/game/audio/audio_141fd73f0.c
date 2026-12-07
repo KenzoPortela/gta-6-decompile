@@ -12,7 +12,7 @@ int32_t sub_141fd73f0(void *a1, struct s_141fd73f0_1 *a2)
     uint32_t v3;
 
     v1 = sub_144f1fce0(a2->f0x4c_16, 0);
-    v2 = (struct s_141fd73f0_32 *)sub_144f1b9b0((uint16_t)v1, 0);
+    v2 = (struct s_141fd73f0_32 *)((uint64_t (*)(FD_ANYARGS))sub_144f1b9b0)((uint16_t)v1, 0);
     if (v2 == NULL) {
         return 0;
     }

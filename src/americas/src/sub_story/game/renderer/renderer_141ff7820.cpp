@@ -20,7 +20,7 @@ void class_14670fb80::vf11()
     if (v2 == 0x1ffff) {
         return;
     }
-    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+    v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
     if (v3 == NULL) {
         return;
     }
@@ -42,7 +42,7 @@ void class_14670fb80::vf11()
     v7 = (uint32_t)v2 * v3->f0x8_32;
     if (((uint8_t (*)(FD_ANYARGS))this->vt->vf19)(this)   != 0 && (this->f0x1c0_8 & 2) == 0) {
         sub_14081e140(this, 1, 0);
-        v8 = (struct s_141ff7820_33 *)sub_1451b7e20(*(uint32_u *)(v6 + v7 + 156));
+        v8 = (struct s_141ff7820_33 *)sub_1451b7e20(*(uint32_u *)(((char *)(v6)) + v7 + 156));
         if (v8 != NULL) {
             v8->f0x89_8 = v8->f0x89_8 | 1;
         }

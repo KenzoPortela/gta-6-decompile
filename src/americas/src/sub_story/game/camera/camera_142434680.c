@@ -61,7 +61,7 @@ void sub_1424346c0(uint32_t a1)
         v2 = v1->f0x8_8;
         if (v2 != 0) {
             if (*(uint32_u *)(g_14759a17c + ((uint64_t)v2 << 2)) != 0) {
-                sub_142434720(v1, 124); return;
+                ((void (*)(FD_ANYARGS))sub_142434720)(v1, 124); return;
             }
         }
     }

@@ -66,7 +66,7 @@ int32_t sub_141d93920(struct class_14654d6e0 *a1)
                     if ((uint8_t)sub_1404e4b00(local_88, 0) == 0) {
                         v2 = v1->f0x110_32;
                         v3 = ((uint32_t (*)(FD_ANYARGS))v1->vt->vf7)(v1);
-                        sub_1402675a0(v1->vt->vf8(v1), 4, __noarg, 486, 0xa9b21fac, 51, v3, v2);
+                        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(v1->vt->vf8(v1), 4, __noarg, 486, 0xa9b21fac, 51, v3, v2);
                         v4 = (struct s_1457d1ec0_0 *)&g_146cb4b88;
                         v5 = 486;
                         v6 = 0x66fd3c48;
@@ -93,7 +93,7 @@ int32_t sub_141d93920(struct class_14654d6e0 *a1)
                                         v14 = *(uint32_u *)&local_88[24];
                                         v15 = v1->f0x110_32;
                                         v16 = ((uint32_t (*)(FD_ANYARGS))v1->vt->vf7)(v1);
-                                        sub_1402675a0(v1->vt->vf8(v1), 4, __noarg, 509, 0x9447939e, 563, v16, v15, v14);
+                                        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(v1->vt->vf8(v1), 4, __noarg, 509, 0x9447939e, 563, v16, v15, v14);
                                         v4 = (struct s_1457d1ec0_0 *)&g_146cb4b88;
                                         v5 = 509;
                                         v6 = 0xd72b02fb;
@@ -102,7 +102,7 @@ int32_t sub_141d93920(struct class_14654d6e0 *a1)
                                     if ((uint8_t)sub_143dabd50(v1, local_100, 1) == 0) {
                                         v17 = v1->f0x110_32;
                                         v18 = ((uint32_t (*)(FD_ANYARGS))v1->vt->vf7)(v1);
-                                        sub_1402675a0(v1->vt->vf8(v1), 4, __noarg, 512, 0x398e70b5, 51, v18, v17);
+                                        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(v1->vt->vf8(v1), 4, __noarg, 512, 0x398e70b5, 51, v18, v17);
                                         v4 = (struct s_1457d1ec0_0 *)&g_146cb4b88;
                                         v5 = 512;
                                         v6 = 0xdcb664b4;
@@ -154,7 +154,7 @@ int32_t sub_141d93920(struct class_14654d6e0 *a1)
                         }
                         v29 = v1->f0x110_32;
                         v30 = ((uint32_t (*)(FD_ANYARGS))v1->vt->vf7)(v1);
-                        sub_1402675a0(v1->vt->vf8(v1), 4, __noarg, 501, 0xad59449a, 51, v30, v29);
+                        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(v1->vt->vf8(v1), 4, __noarg, 501, 0xad59449a, 51, v30, v29);
                         v4 = (struct s_1457d1ec0_0 *)&g_146cb4b88;
                         v5 = 501;
                         v6 = 0xd18f07b6;
@@ -171,7 +171,7 @@ int32_t sub_141d93920(struct class_14654d6e0 *a1)
     v31 = (struct class_14654d6e0 *)local_150;
     v32 = v31->f0x110_32;
     v33 = ((uint32_t (*)(FD_ANYARGS))v31->vt->vf7)(v31);
-    sub_1402675a0(v31->vt->vf8(v31), 4, __noarg, 458, 0x93dae62b, 51, v33, v32);
+    ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(v31->vt->vf8(v31), 4, __noarg, 458, 0x93dae62b, 51, v33, v32);
     sub_1457d1ec0(&g_146cb4b88, 1, 458, 0x4ef0a136);
 L_b17:
     sub_143dac030();

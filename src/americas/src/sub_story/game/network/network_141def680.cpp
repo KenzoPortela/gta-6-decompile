@@ -29,7 +29,7 @@ int32_t sub_141def680(struct s_1406d3c30_1 *a1, struct s_141def680_1 *a2, uint32
     if (a2->f0x30_8 != 3) {
         return v4;
     }
-    v5 = sub_1406d3c30(a2, a1, v3);
+    v5 = sub_1406d3c30(a2, a1, ((struct s_1400016d0_33 *)(v3)));
     if (a3 == 1) {
         return v4;
     }
@@ -90,7 +90,7 @@ int32_t sub_141def680(struct s_1406d3c30_1 *a1, struct s_141def680_1 *a2, uint32
             case 1: case 4:
                 break;
             case 2:
-                if (v1 == NULL || (*(uint8_t *)(v1 + 56) & 2) == 0) {
+                if (v1 == NULL || (*(uint8_t *)(((char *)(v1)) + 56) & 2) == 0) {
                     return 0;
                 }
                 return v4;
@@ -100,7 +100,7 @@ int32_t sub_141def680(struct s_1406d3c30_1 *a1, struct s_141def680_1 *a2, uint32
                 if (v12 == 0x1ffff) {
                     v13 = 0;
                 } else {
-                    v14 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v11 >> 17) & 0x1f) << 3));
+                    v14 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v11 >> 17) & 0x1f) << 3))));
                     if (v14 == NULL) {
                         v13 = 0;
                     } else {
@@ -115,13 +115,13 @@ int32_t sub_141def680(struct s_1406d3c30_1 *a1, struct s_141def680_1 *a2, uint32
                 if ((uint32_t)sub_1452f70d0(a4->f0xa8_32, a4->f0xac_32, 0, 0) != 2 && (v3->f0x7d_8 & 1) == 0) {
                     return v4;
                 }
-                if (v1 == NULL || (*(uint8_t *)(v1 + 56) & 2) == 0) {
+                if (v1 == NULL || (*(uint8_t *)(((char *)(v1)) + 56) & 2) == 0) {
                     return 0;
                 }
                 if ((v3->f0xb7_8 & 4) == 0) {
                     return v4;
                 }
-                if (*(int8_t *)(v1 + 59) > -1) {
+                if (*(int8_t *)(((char *)(v1)) + 59) > -1) {
                     return 0;
                 }
                 return v4;

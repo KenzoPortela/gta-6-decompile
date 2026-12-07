@@ -13,10 +13,10 @@ void class_146517f10::vf33(uint64_t a2, struct s_140003340_34 *a3)
         this->f0x557_8 = this->f0x557_8 & 0xef;
     }
     if (this->f0x1b0_64 != 0) {
-        sub_1438c2ec0(this);
+        sub_1438c2ec0(((struct s_140632300_0 *)(this)));
     }
-    if ((uint8_t)sub_140632350(this->f0x188_64, this->f0x358_32) != 0) {
-        sub_140b953c0(this); return;
+    if ((uint8_t)sub_140632350(((void *)(this->f0x188_64)), this->f0x358_32) != 0) {
+        sub_140b953c0(((struct s_140632300_0 *)(this))); return;
     }
     return;
 }

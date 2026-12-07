@@ -20,7 +20,7 @@ void sub_141d10750(struct s_141d10750_0 *a1)
     *(uint128_u *)&g_147133fc8 = *(uint128_u *)a1;
     sub_145ea65b0();
     v1 = *(uint8_t *)&g_147133fc8;
-    v2 = *(ptr_u *)&g_149df7870;
+    v2 = ((struct class_1462b0640 *)(*(ptr_u *)&g_149df7870));
     v3 = *(uint8_t *)&g_147133fdc;
     v4 = *(uint32_u *)&g_147133fcc;
     v5 = *(uint64_u *)&g_147133fd4;

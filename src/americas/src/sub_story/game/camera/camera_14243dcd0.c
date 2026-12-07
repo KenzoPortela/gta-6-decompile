@@ -148,7 +148,7 @@ void *sub_14243de60(uint8_t a1)
                         if ((v16 >> 19) & 1) {
                             local_98 = *(uint128_t *)((void *)v11 + 112);
                             sub_144dc3790(&local_98, local_78);
-                            sub_144ea5f40(local_78,   &v20);
+                            ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(local_78,   &v20);
                             if (100.0f > as_f32((uint32_t)v20)) {
                                 *(uint128_t *)local_b8 = 0;
                                 VCALL(v11, 68)(v11, local_b8);
@@ -329,7 +329,7 @@ void *sub_14243e380(struct s_14243e380_0 *a1, void *a2)
         if ((uint8_t)sub_1453e1030(&local_88) != 0) {
             local_98 = *(uint128_t *)(v3 + 112);
             sub_144dc3790(&local_98, local_78);
-            sub_144ea5f40(local_78,   &v12);
+            ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(local_78,   &v12);
             v11 = v10 > as_f32((uint32_t)v12) ? v9 : (uint32_t)v11;
             v10 = f32_min_x86(as_f32((uint32_t)v12), v10);
         }

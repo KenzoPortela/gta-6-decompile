@@ -6,5 +6,5 @@
 
 int32_t class_1463c6ea0::vf170()
 {
-    return sub_14067a450(this->f0x10_64, this->f0x310_32);
+    return sub_14067a450(((struct s_1400016d0_33 *)(this->f0x10_64)), this->f0x310_32);
 }

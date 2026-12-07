@@ -40,7 +40,7 @@ void sub_141dfd0b0(void)
             v5 = v5 + 1;
         } while (v5 != 0);
     continue_141dfd169:
-        sub_144fc2180(0, local_58,   &v6);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_58,   &v6);
         v7 = sub_1454aaa40(&g_149e520f0, (uint32_t)v6, 0x26e44587, 0);
         v8 = v1 != 24;
         v1 = v1 + 1;

@@ -65,7 +65,7 @@ void sub_141bf32b0(void *a1, uint32_t a2, void *a3)
     }
     if (v4 == *(uint32_u *)&g_149e253a8) {
         v11 = v4 >> 1;
-        sub_145d22b50((v4 > 1 ? v11 : 1) + v4, (uint8_t)v11);
+        ((void (*)(FD_ANYARGS))sub_145d22b50)((v4 > 1 ? v11 : 1) + v4, (uint8_t)v11);
         v12 = *(uint32_u *)&g_149e253ac;
         v3 = *(ptr_u *)&g_149e253b0;
     } else {

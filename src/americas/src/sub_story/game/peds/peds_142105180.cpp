@@ -17,8 +17,8 @@ int32_t class_146642300::vf4()
             return 0;
         }
     }
-    if (*(uint8_t *)(v2 + 48) != 2) {
+    if (*(uint8_t *)(((char *)(v2)) + 48) != 2) {
         return 0;
     }
-    return (uint32_t)(this->f0x10_32 == *(uint8_t *)(v2 + 250));
+    return (uint32_t)(this->f0x10_32 == *(uint8_t *)(((char *)(v2)) + 250));
 }

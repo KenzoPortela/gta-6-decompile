@@ -12,7 +12,7 @@ void sub_141d650f0(struct s_141d650f0_0 *a1, uint8_t a2)
     v1 = (struct s_145bb6da0_0 *)a1->f0x0_64;
     if (v1 != NULL) {
         sub_145bb6da0(v1);
-        sub_144d9c130(v1, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 40);
     }
     a1->f0x0_64 = 0;
     *(uint8_t *)*(uint64_u *)&g_147bb4f20 = 0;

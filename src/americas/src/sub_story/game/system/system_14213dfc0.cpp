@@ -13,7 +13,7 @@ int32_t class_1466d1b60::vf11(struct s_14213dfc0_1 *a2, struct s_1401803e0_3 *a3
     a3->f0x7a_8 = v1;
     a3->f0x7b_8 = v1;
     if (this->f0x55_8 != 0) {
-        sub_145173b10(this, a2->f0x78_32, a2->f0x7c_32, a3);
+        sub_145173b10(((struct s_1401803e0_32 *)(this)), a2->f0x78_32, a2->f0x7c_32, a3);
     }
-    return sub_1451733d0(this, a2, a3);
+    return sub_1451733d0(((struct s_1401803e0_32 *)(this)), a2, a3);
 }

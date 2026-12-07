@@ -15,5 +15,5 @@ int32_t class_1461da3a0::vf7()
     if (v1 == NULL) {
         return 2;
     }
-    return sub_1401276e0(v1 + 16);
+    return sub_1401276e0(((struct class_146627d10 *)(((char *)(v1)) + 16)));
 }

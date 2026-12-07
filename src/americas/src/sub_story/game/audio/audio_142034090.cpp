@@ -17,30 +17,30 @@ struct class_14646fb50 *class_14646fb50::ctor(uint32_t a2, void *a3, void *a4)
     uint8_t local_98[8];
 
     ((struct class_1462e68f0 *)((struct class_1462e68f0 *)this))->ctor(10, a2);
-    this->vt = (void *)&g_14646fb50;
-    *(v256_u *)((void *)this + 224) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_14646fb50_vtbl *)((void *)&g_14646fb50));
+    *(v256_u *)(((char *)((void *)this)) + 224) = v256(0, 0, 0, 0);
     this->f0x100_64 = (uint64_t)a3;
     this->f0x10c_8 = 1;
     this->f0x10d_8 = (this->f0x10d_8 & 0xa1) | 0x10;
     this->f0x10e_8 = 4;
-    *(uint64_u *)((void *)this + 272) = 0x7f7fffff7f7fffff;
-    *(uint64_u *)((void *)this + 280) = 0x7f7fffff7f7fffff;
-    *(uint64_u *)((void *)this + 288) = 0xff7fffffff7fffff;
-    *(uint64_u *)((void *)this + 296) = 0xff7fffffff7fffff;
+    *(uint64_u *)(((char *)((void *)this)) + 272) = 0x7f7fffff7f7fffff;
+    *(uint64_u *)(((char *)((void *)this)) + 280) = 0x7f7fffff7f7fffff;
+    *(uint64_u *)(((char *)((void *)this)) + 288) = 0xff7fffffff7fffff;
+    *(uint64_u *)(((char *)((void *)this)) + 296) = 0xff7fffffff7fffff;
     this->f0x34_32 = this->f0x34_32 | 0x20100;
-    sub_145071240(this, 1);
+    sub_145071240(((struct s_1400016d0_33 *)(this)), 1);
     this->f0x9a_16 = 8;
     v1 = this->f0x10d_8 & 0xfe;
-    this->f0x10c_8 = (this->f0x10c_8 & 0x7f) | (*(uint8_t *)(a4 + 37) << 7);
-    v2 = v1 | *(uint8_t *)(a4 + 38);
+    this->f0x10c_8 = (this->f0x10c_8 & 0x7f) | (*(uint8_t *)(((char *)(a4)) + 37) << 7);
+    v2 = v1 | *(uint8_t *)(((char *)(a4)) + 38);
     this->f0x10d_8 = v2;
-    v3 = (v2 & 0xf7) | (*(uint8_t *)(a4 + 39) << 3);
+    v3 = (v2 & 0xf7) | (*(uint8_t *)(((char *)(a4)) + 39) << 3);
     this->f0x10d_8 = v3;
-    this->f0x10d_8 = (v3 & 0xbf) | (*(uint8_t *)(a4 + 40) << 6);
+    this->f0x10d_8 = (v3 & 0xbf) | (*(uint8_t *)(((char *)(a4)) + 40) << 6);
     if (a3 == NULL) {
         v4 = 0.0f;
     } else {
-        local_a8 = *(uint128_t *)(a3 + 112);
+        local_a8 = *(uint128_t *)(((char *)(a3)) + 112);
         sub_144dc3790(&local_a8, local_98);
         v5 = *(uint32_u *)&local_98[4];
         v6 = v_shuffle32x4(v5, v5, 0, 0, 0, 0);

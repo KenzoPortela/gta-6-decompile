@@ -26,16 +26,16 @@ int8_t class_14660a730::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL || v2 == NULL) {
         return 0;
     }
-    v3 = sub_144f20050(v1->f0x9c_32);
+    v3 = ((uint64_t)(sub_144f20050(v1->f0x9c_32)));
     if (v3 == 0) {
         v4 = 60.0f;
     } else {
-        sub_14534ea50(v3 + 24, v2, this->f0x18_32,   &v3,   &v5);
+        ((void * (*)(FD_ANYARGS))sub_14534ea50)(v3 + 24, v2, this->f0x18_32,   &v3,   &v5);
         v4 = as_f32((uint32_t)v5);
     }
-    local_58 = *(uint128_t *)((void *)v1 + 112);
+    local_58 = *(uint128_t *)(((char *)((void *)v1)) + 112);
     sub_144dc3790(&local_58, &local_38);
-    local_68 = *(uint128_t *)((void *)v2 + 112);
+    local_68 = *(uint128_t *)(((char *)((void *)v2)) + 112);
     sub_144dc3790(&local_68, &local_48);
     v6 = v_fsub32x4(local_38, local_48);
     v7 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);

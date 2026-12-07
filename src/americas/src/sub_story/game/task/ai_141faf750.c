@@ -47,6 +47,6 @@ uint128_t sub_141faf750(struct s_141faf750_0 *a1)
         }
     }
     v25 = sub_140e8fd60(a1);
-    sub_140e919a0(a1->f0x80_64, a1->f0x88_64,   &v26);
+    ((uint64_t (*)(FD_ANYARGS))sub_140e919a0)(a1->f0x80_64, a1->f0x88_64,   &v26);
     return insert128(v26, as_u32(as_f32((uint32_t)v26) * (float)(int32_t)(uint32_t)(uint8_t)v25), 0, 32);
 }

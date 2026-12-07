@@ -19,7 +19,7 @@ float sub_142144450(struct s_142144450_0 *a1)
             v1 = 0;
         } else {
             v3 = sub_1450e52e0(v2 + 16, 45);
-            v1 = as_u32((float)(int64_t)(uint64_t)(uint32_t)sub_144dc06c0((uint32_t)v3, 45)   * 0.001f);
+            v1 = as_u32((float)(int64_t)(uint64_t)(uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v3, 45)   * 0.001f);
         }
     }
     return as_f32(v1);

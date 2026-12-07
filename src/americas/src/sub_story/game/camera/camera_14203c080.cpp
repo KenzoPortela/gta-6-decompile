@@ -13,7 +13,7 @@ struct s_140050480_35 *class_14647dfd0::vf4()
     if (v1->f0x14_32 == 0) {
         return v1;
     }
-    return VCALL(&self->f0x18_64, 0)((void *)self + 24, self, *(uint32_u *)&g_148efb988, 0);
+    return ((struct s_140050480_35 *)(VCALL(&self->f0x18_64, 0)(((char *)((void *)self)) + 24, self, *(uint32_u *)&g_148efb988, 0)));
 }
 
 struct s_140050480_35 *class_14647dfd0::vf6()
@@ -25,5 +25,5 @@ struct s_140050480_35 *class_14647dfd0::vf6()
     if (v1->f0x14_32 == 0) {
         return v1;
     }
-    return VCALL(&self->f0x18_64, 1)((void *)self + 24, self, *(uint32_u *)&g_148efb988, 0);
+    return ((struct s_140050480_35 *)(VCALL(&self->f0x18_64, 1)(((char *)((void *)self)) + 24, self, *(uint32_u *)&g_148efb988, 0)));
 }

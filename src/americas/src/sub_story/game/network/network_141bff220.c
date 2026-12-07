@@ -22,7 +22,7 @@ void sub_141bff220(void *a1, struct s_141bff220_1 *a2, uint8_t a3, uint32_t a4, 
     if (a3 == 0) {
         v1 = 0;
     } else {
-        sub_141bff0c0(a2,   &v2);
+        ((int32_t (*)(FD_ANYARGS))sub_141bff0c0)(a2,   &v2);
         v1 = v2;
     }
     v3 = a5;

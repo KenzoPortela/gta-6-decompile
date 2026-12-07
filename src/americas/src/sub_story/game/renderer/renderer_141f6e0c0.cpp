@@ -5,5 +5,5 @@
 
 uint64_t class_1461d0ed0::vf13(uint32_t a2)
 {
-    return *(uint64_u *)sub_144da24a0(this, a2);
+    return *(uint64_u *)sub_144da24a0(((struct class_1461ced80 *)(this)), a2);
 }

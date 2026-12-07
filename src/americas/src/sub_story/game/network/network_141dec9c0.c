@@ -10,6 +10,7 @@
 #include "americas/src/sub_story/game/renderer/renderer_144e4cc20.h"
 #include "americas/src/sub_story/game/vehicles/vehicles_144f97130.h"
 #include "americas/src/sub_story/game/network/network_1457d1ec0.h"
+uint64_t g_146cb4ba0(FD_ANYARGS);
 
 void sub_141dec9c0(void)
 {
@@ -41,7 +42,7 @@ void sub_141dec9c0(void)
         v6 = (void *)sub_140968480(local_118, 1);
         *(ptr_u *)&g_1498ad790 = v6;
         if (v6 == NULL) {
-            sub_1402675a0(&g_146cb4b88, 4, __noarg, 3017, 0x33c8a666, 8, local_118);
+            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4b88, 4, __noarg, 3017, 0x33c8a666, 8, local_118);
             v2 = (struct s_1457d1ec0_0 *)&g_146cb4b88;
             v3 = 1;
             v4 = 3017;
@@ -69,7 +70,7 @@ void sub_141dec9c0(void)
                         sub_144d9c130(v1);
                         return;
                     }
-                    sub_1402675a0(&g_146cb4b88, 4, __noarg, 3026, 0x990258a4, 2, v10);
+                    ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4b88, 4, __noarg, 3026, 0x990258a4, 2, v10);
                     v2 = (struct s_1457d1ec0_0 *)&g_146cb4b88;
                     v3 = 1;
                     v4 = 3026;

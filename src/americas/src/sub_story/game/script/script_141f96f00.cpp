@@ -29,7 +29,7 @@ int32_t class_146208640::vf99(uint64_t a2, uint64_t a3, float a4)
     }
     if ((*(uint8_t *)(this->f0x1a8_64 + 187) & 2) == 0) {
         sub_140193d70(this, a2, 1);
-        v4 = sub_144e98ae0(this->f0x170_64) == 0;
+        v4 = sub_144e98ae0(((struct s_140007c20_0 *)(this->f0x170_64))) == 0;
         return v4;
     }
     return 0;

@@ -9,9 +9,9 @@
 
 struct class_146695010 *class_146695010::ctor()
 {
-    this->vt = (void *)&g_146695010;
+    this->vt = ((struct class_146695010_vtbl *)((void *)&g_146695010));
     this->f0x8_64 = 0x10000007f;
-    sub_14055fef0((void *)this + 16);
+    sub_14055fef0(((struct s_14002aae0_0 *)(((char *)((void *)this)) + 16)));
     this->f0x20_64 = 0;
     this->f0x30_64 = 0;
     this->f0x54_32 = 4;
@@ -22,7 +22,7 @@ struct class_146695010 *class_146695010::ctor()
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
         this->f0x62_8 = 0;
     }
-    *(uint128_u *)((void *)this + 113) = 0;
-    *(uint128_u *)((void *)this + 104) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 113) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 104) = 0;
     return this;
 }

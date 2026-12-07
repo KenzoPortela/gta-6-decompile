@@ -11,14 +11,14 @@ void class_1465bc570::ctor_2()
     uint32_t v2;
     uint64_t v3, v4;
 
-    this->vt = (void *)&g_1465bc570;
+    this->vt = ((struct class_1465bc570_vtbl *)((void *)&g_1465bc570));
     v1 = (void *)this->f0x18_64;
     v2 = this->f0x14_32;
     if (v2 != 0) {
         v3 = (uint64_t)v2 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v1 + v4);
+            v5 = *(ptr_u *)(((char *)(v1)) + v4);
             if (v5 != NULL) {
                 VCALL(v5, 0)(v5, 1);
             }
@@ -28,7 +28,7 @@ void class_1465bc570::ctor_2()
     }
     this->f0x14_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x10_32 = 0;
     this->f0x18_64 = 0;

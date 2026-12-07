@@ -14,10 +14,10 @@ struct class_1461a2120 *class_1461a89b0::vf0(uint32_t a2)
     uint64_t v2;
     uint64_t local_30;
 
-    v1 = (void *)this - 16;
-    v1->vt = (void *)&g_1461a87a0;
-    *(ptr_u *)((void *)this - 8) = (void *)&g_1461a89a0;
-    this->vt = (void *)&g_1461a89b0;
+    v1 = ((struct class_1461a2120 *)(((char *)((void *)this)) - 16));
+    v1->vt = ((struct class_1461a2120_vtbl *)((void *)&g_1461a87a0));
+    *(ptr_u *)(((char *)((void *)this)) - 8) = (void *)&g_1461a89a0;
+    this->vt = ((struct class_1461a89b0_vtbl *)((void *)&g_1461a89b0));
     this->f0x8_64 = (uint64_t)&g_1461a89c0;
     this->f0x10_64 = (uint64_t)&g_1461a89d0;
     this->f0x18_64 = (uint64_t)&g_1461a89e0;
@@ -35,7 +35,7 @@ struct class_1461a2120 *class_1461a89b0::vf0(uint32_t a2)
     this->f0x170_64 = 0;
     ((struct class_1461a2120 *)(v1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(v1, 144);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 144);
     }
     return v1;
 }

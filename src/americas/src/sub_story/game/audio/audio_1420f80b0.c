@@ -40,7 +40,7 @@ uint64_t sub_1420f80b0(struct s_1420f80b0_0 *a1)
             *(uint8_t *)&local_5e[28] = *(uint8_t *)&local_5e[28] | 2;
             *(uint8_t *)&local_5e[22] = 0;
             *(uint32_u *)&local_3d8[768] = (uint32_t)sub_140638fe0((uint8_t)a1->f0xa28_32, 22, 1);
-            sub_1451e3e90(0xb0a66d45, (*(uint8_t *)(*(uint64_u *)(a1->f0x8_64 + 64) + 1664) & 0x10) >> 4,   &v8);
+            ((void (*)(FD_ANYARGS))sub_1451e3e90)(0xb0a66d45, (*(uint8_t *)(*(uint64_u *)(a1->f0x8_64 + 64) + 1664) & 0x10) >> 4,   &v8);
             *(uint32_u *)&local_5e[18] = v8;
             sub_1404a72c0(a1->f0x8_64, v4, 0, local_3d8, 1);
             sub_144de1380(local_5e);

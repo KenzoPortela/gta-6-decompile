@@ -21,7 +21,7 @@ struct s_1402c5990_0 *class_146208640::vf125(struct s_1402c5990_0 *a2, uint64_t 
         a2->f0x0_64 = 0xffffffff00000000;
         return a2;
     }
-    v3 = *(ptr_u *)v2;
+    v3 = ((struct s_141f97000_33 *)(*(ptr_u *)v2));
     if (v3 == NULL) {
         a2->f0x0_64 = 0xffffffff00000000;
         return a2;

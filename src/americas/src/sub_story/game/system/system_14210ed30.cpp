@@ -15,7 +15,7 @@ uint64_t class_14666e750::vf30()
     struct s_140482540_0 *v1;
     struct s_140482540_0 *v2;
 
-    sub_144d9c190((void *)this + 288);
+    sub_144d9c190(((struct s_140003c80_0 *)(((char *)((void *)this)) + 288)));
     v1 = (struct s_140482540_0 *)this->f0x158_64;
     if (v1 != NULL) {
         ((struct class_1463dbfc0 *)((struct class_1463dbfc0 *)((uint64_t)this + 320)))->vf1(0);
@@ -23,8 +23,8 @@ uint64_t class_14666e750::vf30()
     }
     v2 = (struct s_140482540_0 *)this->f0x130_64;
     if (v2 != NULL) {
-        sub_1452dfc40((void *)this + 304, 0);
+        sub_1452dfc40(((char *)((void *)this)) + 304, 0);
         sub_140482540(v2);
     }
-    return sub_1408ff6b0(this);
+    return sub_1408ff6b0(((struct class_14632f570 *)(this)));
 }

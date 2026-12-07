@@ -19,7 +19,7 @@ int32_t class_1465c7350::vf6(struct s_140320ed0_0 *a2, uint8_t a3, void *a4)
     }
     v3 = *(float_u *)(this->f0x20_64 + 40);
     if (v3 != 0.0f) {
-        *(uint32_u *)a4 = (uint32_t)sub_1451dbb80(a2, *(uint32_u *)a4, v3, 0);
+        *(uint32_u *)a4 = (uint32_t)sub_1451dbb80(((struct s_140025f40_2 *)(a2)), *(uint32_u *)a4, v3, 0);
     } else {
         v2 = 0;
     }

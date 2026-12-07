@@ -12,7 +12,7 @@ uint128_t sub_142213a00(struct s_142213a00_0 *a1)
         sub_1455dcac0();
         v1 = a1->f0x10_64;
         if (v1 != 0) {
-            sub_144d9c130(v1, 56);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 56);
         }
         a1->f0x10_64 = 0;
     }

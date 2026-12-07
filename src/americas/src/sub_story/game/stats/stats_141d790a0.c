@@ -26,7 +26,7 @@ uint64_t sub_141d790a0(struct s_141d790a0_0 *a1, void *a2)
         a1->f0xa0_32 = 2;
     }
     if (a2 != NULL) {
-        sub_144d9c130(a2, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a2, 56);
     }
     return sub_144d9dab0(&g_1479f76f8);
 }

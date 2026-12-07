@@ -15,7 +15,7 @@ int8_t class_1461a6b00__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1422cf450(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1422cf450)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
@@ -40,13 +40,13 @@ void sub_1422cf450(void *a1)
 
 struct class_14659e650 *sub_1422cf460(void)
 {
-    return *(ptr_u *)&g_1468500c0;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_1468500c0));
 }
 
 void sub_1422cf470(uint64_t a1, struct class_1461a6ab0 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = (void *)&g_1461a6ab0;
+        a2->vt = ((struct class_1461a6ab0_vtbl *)((void *)&g_1461a6ab0));
     }
     return;
 }
@@ -58,7 +58,7 @@ int8_t class_1461a6ab0__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1422cf500(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1422cf500)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
@@ -92,14 +92,14 @@ void sub_1422cf500(void *a1)
 
 struct class_14659e650 *class_14619ca00__vf8(void)
 {
-    return *(ptr_u *)&g_1468500a0;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_1468500a0));
 }
 
 struct class_14619ca00 *sub_1422cf520(void)
 {
     struct class_14619ca00 *v1;
 
-    v1 = (struct class_14619ca00 *)sub_144d9c160(8, 8);
+    v1 = (struct class_14619ca00 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(8, 8);
     if (v1 != NULL) {
         ((struct class_14619ca00 *)(v1))->ctor();
     }
@@ -116,7 +116,7 @@ void sub_1422cf550(uint64_t a1, struct class_14619ca00 *a2)
 
 struct class_14619ca00 *class_14619ca00::ctor()
 {
-    this->vt = (void *)&g_14619ca00;
+    this->vt = ((struct class_14619ca00_vtbl *)((void *)&g_14619ca00));
     return this;
 }
 
@@ -127,7 +127,7 @@ int8_t class_14619ca00__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1422cf5d0(&local_14,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1422cf5d0)(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;

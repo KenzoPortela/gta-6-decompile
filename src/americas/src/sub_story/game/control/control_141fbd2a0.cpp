@@ -26,7 +26,7 @@ uint64_t class_14630f060::sub_141fbd2a0()
     *(uint8_t *)&local_40[24] = v1;
     *(ptr_u *)local_40 = (void *)&g_146625380;
     *(ptr_u *)&local_40[16] = (void *)&g_1461af0a8;
-    sub_140591110(this, &local_50);
+    sub_140591110(((struct s_14050c330_0 *)(this)), ((uint64_t)(&local_50)));
     *(ptr_u *)local_40 = (void *)&g_146209118;
-    return sub_144faf870(local_40);
+    return sub_144faf870(((struct class_146209118 *)(local_40)));
 }
